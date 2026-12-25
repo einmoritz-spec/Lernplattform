@@ -47,6 +47,13 @@
 .ast .pfo-fehlt.da{display:grid}
 .ast .pfo-tun{margin-top:14px}
 .ast .pfo-plus{z-index:1}
+.pfo-seite .ast-text{font-size:15.5px;color:var(--tinte)}
+/* Zeichnungen auf hellem Grau und ganz zu sehen, auch im dunklen Design; links und rechts Platz für den Knopf */
+.ast-zeichnung :is(.pfo-bild,.pfo-buehne,.pfo-streifen button){background:#edf0f2}
+.ast-zeichnung .pfo-buehne img{object-fit:contain;padding:22px 22px 58px;box-sizing:border-box}
+.ast-zeichnung .pfo-bild{box-shadow:inset 0 0 0 1px var(--linie)}
+.ast-zeichnung .pfo-bild img{object-fit:contain;padding:14px 46px}
+@media (max-width:640px){.ast-zeichnung .pfo-bild img{padding:12px 54px 12px 12px}}
 /* Fest auf der Themenseite */
 .ast .pfo.ein .pfo-gross{height:540px;grid-template-columns:minmax(0,1fr) 370px}
 @media (max-width:900px){

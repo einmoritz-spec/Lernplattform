@@ -7,6 +7,8 @@
    Fotos: iNaturalist, nur CC BY und CC0, von Hand ausgesucht. Töne: bei Vögeln xeno-canto, ausgesucht mit tools/artenstimmen.py,
    bei den übrigen Tieren iNaturalist (js: woher). Tiere ohne Aufnahme haben toene: [] und zeigen nur Fotos.
    Nichts davon liegt im Repo, der Browser lädt beides erst beim Ansehen und Abspielen.
+   Feste Sammlungen (Wolken, Verkehrszeichen; tools/bildsammlungen.py) haben am Foto statt id ein n: Pfad unter bilder/. Bei ihnen ist latein die Unterzeile,
+   dazu kommen x (kurzer Text für die Großansicht) und wort (weitere Suchwörter). was am Foto sagt bei allen Sammlungen, was es zeigt.
    Andere Vögel findet die Suche live über die offene Datenbank GBIF (ohne Schlüssel). Bei den übrigen Tieren nicht (live: false):
    Dort sind unter den Treffern viele tote Tiere, deshalb gibt es nur die ausgesuchten. */
 window.Artenstimmen = (() => {
@@ -20,6 +22,8 @@ const TON = "b1047888-ae52-4179-9dd5-5448ea342a24", FOTO = "50c9509d-22c7-4a22-a
 const ZEICHEN = {
   vogel: '<svg viewBox="0 0 24 24"><path d="M20.5 8.5 17.6 7A4.3 4.3 0 0 0 9.5 8.7c0 1.7-1.3 2.5-3 3.5L3 14.3c1.7 3 4.5 4.7 8 4.7 4.3 0 7-3 7-7.2V9.6z"/><path d="M14.3 7.7v.1M10.5 19v2M13.5 18.7V21"/></svg>',
   tier: '<svg viewBox="0 0 24 24"><path d="M5.5 10 4.7 4.3l4.5 2.5a9 9 0 0 1 5.6 0l4.5-2.5-.8 5.7c.7 1 1 2 1 3.2 0 3.8-3.3 6.5-7.5 6.5s-7.5-2.7-7.5-6.5c0-1.2.3-2.2 1-3.2z"/><path d="M9.3 12.3v.1M14.7 12.3v.1M10.9 15.7 12 16.6l1.1-.9"/></svg>',
+  wolke: '<svg viewBox="0 0 24 24"><path d="M7 18.5a4 4 0 0 1-.4-8 5.5 5.5 0 0 1 10.6-1.2A4.6 4.6 0 0 1 17 18.5z"/></svg>',
+  schild: '<svg viewBox="0 0 24 24"><path d="M12 3.6 21 19H3z"/><path d="M12 9.2v4.6M12 16.3v.1"/></svg>',
 };
 /* Sammlungen: Reiter, Zeichen und ob es Töne gibt (für js/natur.js), Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche.
    paar: Sammlungen, zu denen die Großansicht einen Knopf zeigt, wenn dieselbe Art (latein) auch dort steht; „hin“ ist die Aufschrift dieses Knopfs. */
@@ -33,6 +37,12 @@ const SAMMLUNG = {
     "sachunterricht/meer-kueste": "meer", "sachunterricht/saeugetiere-am-wasser": "wassersaeuger", "sachunterricht/amphibien": "amphibien", "sachunterricht/kleintiere-im-wasser": "wasserklein",
     "sachunterricht/nahrungskette": "", "sachunterricht/landwirtschaft": "hof", "sachunterricht/milch": "hof",
     "schulgarten/nuetzlinge": "garten", "schulgarten/bienenfreundlich": "insekten", "schulgarten/boden-kompost": "boden", "schulgarten/lebensraeume-biotope": "garten" } },
+  /* Feste Sammlungen mit eigenen Texten (tools/bildsammlungen.py), fuss = Fußzeile, zeichnung = Bilder ganz zeigen statt beschneiden */
+  wolken: { reiter: "Wolken", zeichen: ZEICHEN.wolke, ton: false, knopf: "Wolken", kurz: "Wolken", ic: "foto", live: false, tier: "Wolke", tiere: "Wolken", themen: { "sachunterricht/wetter": "" },
+    fuss: '<span>Fotos: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, Urheber und Lizenz stehen bei jedem Foto</span><span>Texte nach dem <a href="https://www.dwd.de/DE/service/lexikon/lexikon_node.html" target="_blank" rel="noopener noreferrer">Wetterlexikon des Deutschen Wetterdienstes</a></span>' },
+  verkehrszeichen: { reiter: "Verkehrszeichen", zeichen: ZEICHEN.schild, ton: false, zeichnung: true, knopf: "Verkehrszeichen", kurz: "Verkehrszeichen", ic: "foto", live: false, tier: "Verkehrszeichen", tiere: "Verkehrszeichen",
+    themen: { "sachunterricht/schulweg": "fuss", "sachunterricht/fahrrad": "rad" },
+    fuss: '<span>Zeichnungen: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, gemeinfrei</span><span>Texte nach der <a href="https://www.gesetze-im-internet.de/stvo_2013/" target="_blank" rel="noopener noreferrer">Straßenverkehrs-Ordnung</a></span>' },
 };
 
 const svg = d => `<svg viewBox="0 0 24 24">${d}</svg>`;
@@ -47,13 +57,13 @@ const IC = {
   pause: '<svg class="voll" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>',
 };
 const zeit = s => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
-const bildUrl = (f, gr) => BILDER + f.id.replace(/(\d+)\.(\w+)$/, `$1/${gr}.$2`);
+const bildUrl = (f, gr) => f.n ? (gr === "small" || gr === "medium" ? window.kleinBild("bilder/" + f.n) : "bilder/" + f.n) : BILDER + f.id.replace(/(\d+)\.(\w+)$/, `$1/${gr}.$2`);
 /* Foto als Bild für Arbeitsblatt und Tafel (js/fremdbild.js), an der Tafel mit Aufnahme t */
 const nachweis = x => ({ a: "netz", w: x.w, l: x.l, u: web(x.o) });
-const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), titel: a.name + (f.was ? ": " + f.was : ""), bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
+const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), ...(f.breite ? { breite: f.breite } : {}), titel: a.name + (f.was ? ": " + f.was : ""), bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
   hole: async () => { const r = await fetch(bildUrl(f, "original"), { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); } });
 /* Fundort einer Aufnahme oder eines Fotos */
-const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : "iNaturalist";
+const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : /^https:\/\/commons\.wikimedia\.org\//.test(x.o || "") ? "Wikimedia Commons" : "iNaturalist";
 const web = u => /^https?:\/\//.test(u || "") ? u : "";
 
 /* ---------- Daten ---------- */
@@ -117,15 +127,15 @@ function css() { for (const h of ["css/pflanzenfotos.css", "css/artenstimmen.css
 function flaeche(el, ein, S) {
 let lauf = 0, Zs = null, nimmt = null;
 const $ = s => el.querySelector(s);
-css(); el.classList.add("ast");
+css(); el.classList.add("ast"); el.classList.toggle("ast-zeichnung", !!S.zeichnung);
 el.innerHTML = `<div class="pfo${ein ? " ein" : ""}" ${ein ? "" : `role="dialog" aria-modal="true" aria-label="${esc(S.knopf)}"`}>
     <header class="pfo-kopf">${ein ? "" : `<h2 class="pfo-titel">${IC[S.ic]}<span>${esc(S.knopf)}</span></h2>`}
-      <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="${esc(S.tier)} suchen" aria-label="${esc(S.tier)} suchen, deutscher oder lateinischer Name"><button class="pfo-los">Suchen</button></form>
+      <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="${esc(S.tier)} suchen" aria-label="${esc(S.tier)} suchen${S.fuss ? "" : ", deutscher oder lateinischer Name"}"><button class="pfo-los">Suchen</button></form>
       ${ein ? "" : `<button class="pfo-zu" type="button" data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>`}</header>
     <div class="pfo-chips" role="group" aria-label="Gruppen"></div>
     <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
     <div class="pfo-gross" hidden></div>
-    <footer class="pfo-fuss"><span>${S.live ? `Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: ` : S.ton ? "Fotos und Aufnahmen: " : "Fotos: "}<a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto${S.ton ? " und jeder Aufnahme" : ""}</span></footer>
+    <footer class="pfo-fuss">${S.fuss || `<span>${S.live ? `Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: ` : S.ton ? "Fotos und Aufnahmen: " : "Fotos: "}<a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto${S.ton ? " und jeder Aufnahme" : ""}</span>`}</footer>
   </div>`;
 el.addEventListener("click", klick);
 $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); if (!Zs?.alle.length) return; const q = $(".pfo-suche input").value.trim(); if (q.length < 2) return $(".pfo-suche input").focus(); if (matchMedia("(hover:none)").matches) $(".pfo-suche input").blur(); suche(q); });
@@ -177,7 +187,7 @@ const hinweis = (titel, text, knoepfe = "") => `<div class="pfo-leer">${IC[S.ic]
 const lade = () => { $(".pfo-inhalt").innerHTML = `<div class="pfo-raster lade" role="status" aria-label="Wird geladen">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(8)}</div>`; };
 const fehler = q => { $(".pfo-inhalt").innerHTML = hinweis("Die Suche antwortet gerade nicht", navigator.onLine === false ? "Du bist offline." : "", `<button type="button" class="knopf" data-nochmal="${esc(q)}">Noch einmal versuchen</button>`); };
 const chips = g => el.querySelectorAll(".pfo-chips button").forEach(b => { const an = b.dataset.g === g; b.classList.toggle("an", an); b.setAttribute("aria-pressed", an); });
-const eigene = q => { const w = norm(q); return Zs.alle.filter(a => norm(a.name).includes(w) || norm(a.latein).includes(w)).sort((a, b) => norm(b.name).startsWith(w) - norm(a.name).startsWith(w)); };
+const eigene = q => { const w = norm(q); return Zs.alle.filter(a => [a.name, a.latein, a.wort].some(x => norm(x).includes(w))).sort((a, b) => norm(b.name).startsWith(w) - norm(a.name).startsWith(w)); };
 
 function zeigeListe(l) {
   Zs.liste = l; const box = $(".pfo-inhalt"), kurz = ein && l.length > ERST + 3 && !Zs.ganz; box.scrollTop = 0;
@@ -207,7 +217,7 @@ async function gross(a) {
   if (Zs.art !== a) still();
   Zs.art = a; Zs.bild = 0; const g = $(".pfo-gross");
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo-inhalt").scrollTop && (Zs.y = $(".pfo-inhalt").scrollTop);
-  const kopf = `<button type="button" class="pfo-zurueck">${IC.links}${Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + esc(S.tiere)}</button><h3>${esc(a.name)}</h3><i>${esc(a.latein)}</i>`;
+  const kopf = `<button type="button" class="pfo-zurueck">${IC.links}${Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + esc(S.tiere)}</button><h3>${esc(a.name)}</h3><i>${esc(a.latein)}</i>${a.x ? `<p class="ast-text">${esc(a.x)}</p>` : ""}`;
   if (!a.toene || !a.fotos) {
     g.innerHTML = `<div class="pfo-buehne"></div><aside class="pfo-seite">${kopf}<p role="status">Fotos und Aufnahmen werden gesucht …</p></aside>`;
     try { await nachladen(a); } catch { if (Zs?.art === a) $(".pfo-seite p").outerHTML = `<p>Die Suche antwortet gerade nicht.</p><div class="pfo-tun"><button type="button" class="knopf" data-wieder>Noch einmal versuchen</button></div>`; return; }
@@ -269,7 +279,7 @@ function zeigeBild() {
   $(".pfo-buehne").classList.remove("fehlt");
   img.src = bildUrl(f, "medium"); img.alt = `${a.name}, ${f.was ? f.was + ", " : ""}Foto ${Zs.bild + 1}`;   // klein sofort, groß sobald geladen
   const v = new Image(); v.referrerPolicy = "no-referrer"; v.onload = () => { if (Zs?.art === a && a.fotos[Zs.bild] === f) { img.src = v.src; $(".pfo-buehne").classList.remove("fehlt"); } }; v.src = bildUrl(f, "large");
-  $(".ast-foto").innerHTML = `${f.was ? `<b>${esc(f.was)}</b>` : ""}<a href="${esc(web(f.o))}" target="_blank" rel="noopener noreferrer">Foto: ${esc(f.w)}, ${esc(f.l)}</a><button type="button" data-kopie="f" aria-label="Quelle des Fotos kopieren" data-tip="Quelle kopieren">${IC.kopie}</button>`;
+  $(".ast-foto").innerHTML = `${f.was ? `<b>${esc(f.was)}</b>` : ""}<a href="${esc(web(f.o))}" target="_blank" rel="noopener noreferrer">${S.zeichnung ? "Bild" : "Foto"}: ${esc(f.w)}, ${esc(f.l)}</a><button type="button" data-kopie="f" aria-label="Quelle des Fotos kopieren" data-tip="Quelle kopieren">${IC.kopie}</button>`;
   el.querySelectorAll(".pfo-streifen button").forEach((x, j) => x.classList.toggle("an", j === Zs.bild)); zeigeAb();
 }
 function blaettern(s) { const l = Zs.art.fotos.length; if (l < 2) return; Zs.bild = (Zs.bild + s + l) % l; zeigeBild(); }
@@ -282,7 +292,7 @@ function zurueck(hin = true) {
 const heute = () => new Date().toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
 const quelle = (a, x, was) => `${was}: ${a.name} (${a.latein}). ${x.w}, ${woher(x)}, ${x.l}. ${x.o} (abgerufen am ${heute()})`;
 async function kopieren(k) {
-  const a = Zs.art, w = k.dataset.kopie, text = w === "f" ? quelle(a, a.fotos[Zs.bild], "Foto") : quelle(a, a.toene[+w.slice(1)], "Tonaufnahme");
+  const a = Zs.art, w = k.dataset.kopie, text = w === "f" ? quelle(a, a.fotos[Zs.bild], S.zeichnung ? "Bild" : "Foto") : quelle(a, a.toene[+w.slice(1)], "Tonaufnahme");
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true; } catch { const f = document.createElement("textarea"); f.value = text; k.after(f); f.select(); try { ok = document.execCommand("copy"); } catch { } f.remove(); }
   if (ok) { k.innerHTML = IC.haken; setTimeout(() => { if (k.isConnected) k.innerHTML = IC.kopie; }, 1600); }
