@@ -51,6 +51,28 @@
 .bb-fremd svg{width:17px;height:17px}
 @media (hover:none){.bb-fremd button{height:42px;border-radius:21px}}
 
+/* Datenbanken (js/bilddatenbanken.js): Treffer eingrenzen, Fotos füllen die Kachel */
+.bb-filter{flex:none;display:flex;align-items:center;gap:6px;padding:8px 18px;border-bottom:1px solid var(--linie);overflow-x:auto;scrollbar-width:none}
+.bb-filter[hidden]{display:none}
+.bb-filter button{flex:none;height:34px;padding:0 14px;border-radius:17px;font-size:14px;font-weight:700;white-space:nowrap;color:var(--grau);background:var(--flaeche)}
+.bb-filter button:hover{color:var(--tinte)}
+.bb-filter button[aria-pressed="true"]{color:var(--akzent);background:var(--akzent-hell)}
+.bb-filter i{font-style:normal;font-weight:600;opacity:.75;margin-left:2px}
+.bb-warte{flex:none;width:18px;height:18px;margin-left:4px;border-radius:50%;border:2.5px solid var(--linie);border-top-color:var(--akzent);animation:bb-dreh .8s linear infinite}
+@keyframes bb-dreh{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.bb-warte{animation-duration:3s}}
+@media (hover:none){.bb-filter button{height:42px;border-radius:21px}}
+.bb-rahmen img.foto{object-fit:cover;padding:0}
+.bb-mosaik img.foto{object-fit:cover;padding:0}
+.bb-rahmen.fehlt img{visibility:hidden}
+.bb-rahmen.fehlt::after{content:"Lässt sich nicht laden";position:absolute;inset:0;display:grid;place-items:center;padding:8px;text-align:center;font-size:12px;color:#6b7280}
+.bb-warnung{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:700;color:#fff;background:#b3261e}
+.bb-rahmen .bb-warnung{position:absolute;left:6px;bottom:6px}
+.bb-hinweis{margin:0 0 12px;font-size:13.5px;line-height:1.4;color:var(--grau)}
+.bb-mehr{display:inline-flex;align-items:center;gap:7px;margin:0 0 16px}
+.bb-mehr svg{width:17px;height:17px}
+.bb-alle{display:block;margin:14px 0 20px}
+
 /* Handy: wischbare Zeilen */
 .bb-zeilen{display:none}
 
@@ -126,6 +148,7 @@
   .bb-chip.aktiv{background:var(--akzent-hell);color:var(--akzent)}
   .bb-zeile+.bb-zeile .bb-chip{font-weight:600;font-size:12.5px}
   .bb-kopf{padding:0 6px 0 14px}
+  .bb-filter{padding:8px 12px}
   .bb-inhalt{padding:12px 12px 24px}
   .bb-ug{margin:0 -12px 8px;padding:10px 12px 6px;top:-12px}
   .bb-box{width:100vw;height:100%;max-height:100dvh;border-radius:0}

@@ -86,8 +86,9 @@ const ANTWORT = {
     const p = await seite(true, "sachunterricht/voegel"); pruefe("nichts bei anderen Themen", await p.locator("#med-weltraum").count() === 0);
     await p.evaluate(async () => { await Portal.blattKern(); const d = ABSpeicher.aktuell(); d.bs.push(AB.vorschlagBaustein({ typ: "bild", d: {} })); ABSpeicher.speichere(d); location.hash = "#/arbeitsblatt"; });
     await p.waitForSelector('[data-bildwahl="src"]', { state: "attached", timeout: 30000 }); await p.locator('[data-bildwahl="src"]').first().click({ force: true });
-    if (!await p.waitForSelector('[data-fremd="weltraum"]', { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector('[data-fremd="weltraum"]'); }
-    await p.click('[data-fremd="weltraum"]'); await p.waitForSelector(FEN + ".pfo-k[data-i]"); await p.click(FEN + ".pfo-titel"); await p.keyboard.press("Delete"); pruefe("Entf löscht nicht den Baustein dahinter", (await blatt(p)).length === 1);
+    if (!await p.waitForSelector('.bb-ordner[data-k="db"]', { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector('.bb-ordner[data-k="db"]'); }
+    await p.click('.bb-ordner[data-k="db"]'); await p.click('.bb-ordner[data-k="db-weltraum"]');
+    await p.click('[data-mehr="db-weltraum"]'); await p.waitForSelector(FEN + ".pfo-k[data-i]"); await p.click(FEN + ".pfo-titel"); await p.keyboard.press("Delete"); pruefe("Entf löscht nicht den Baustein dahinter", (await blatt(p)).length === 1);
     await p.click(FEN + ".pfo-k"); pruefe("Editor: Knopf heißt Einfügen", await p.textContent(FEN + ".pfo-haupt") === "Einfügen");
     await p.click(FEN + ".pfo-haupt"); await p.waitForFunction(() => ABSpeicher.aktuell().bs[0].src); const [x] = await blatt(p);
     pruefe("Editor: Bild mit Quelle im gewählten Baustein", x.bq?.a === "netz" && x.src.startsWith("data:image/") && await p.isHidden("#weltraumbilder"));

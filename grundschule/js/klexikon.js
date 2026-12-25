@@ -473,6 +473,14 @@ async function karten(thema, q) {
   const l = q ? await suche(q) : await kacheln(artikelZu(thema));
   return l.map(k => ({ titel: k.titel, bild: k.bild, text: k.satz, art: "Klexikon", o: { titel: k.titel }, fern: true }));
 }
-window.Mediathek.anmelden({ id: "klexikon", name: "Klexikon", titel: "Klexikon", ic: IC.buch, da: thema => thema in THEMEN, karten, einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.titel) });
+/* Bilder aus den passenden Artikeln, für die Suche im Bildbrowser (js/bilddatenbanken.js). Ohne Urheber kommt kein Bild mit */
+async function live(q) {
+  const w = q.trim().toLowerCase(), l = (await suche(q)).filter(k => k.titel.toLowerCase().includes(w) || w.startsWith(k.titel.toLowerCase())).slice(0, 3);
+  return (await Promise.all(l.map(async k => {
+    const [a, n] = await Promise.all([artikel(k.titel), nachweise(k.titel)]);
+    return a.absch.flatMap(x => x.bilder).filter(b => !b.eigen && n.get(b.name)?.u).map(b => ({ titel: b.titel || a.titel, kopf: a.titel, kurz: b.titel, klein: b.klein, gross: b.gross, ganz: /\.(svg|png|gif)$/i.test(b.name), fremd: () => alsFremd(a, b, n.get(b.name)) }));
+  }))).flat();
+}
+window.Mediathek.anmelden({ id: "klexikon", live, name: "Klexikon", titel: "Klexikon", ic: IC.buch, da: thema => thema in THEMEN, karten, einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.titel) });
 return { THEMEN, artikelZu, artikel, nachweise, alsFremd, suche, kacheln, seiten, lesen, einbau, anDieTafel, bildFehler, LIZENZ, IC, css };
 })();
