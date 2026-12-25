@@ -18,8 +18,8 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
     await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector('.abschnitt[data-key="sachinfo"]', { timeout: 30000 });
     return p;
   };
-  const E = '.abschnitt[data-key="tierfotos"] ', F = "#artenstimmen ", ruhe = p => p.waitForTimeout(350);
-  const hin = async p => { await p.locator(E + ".ast-platz").scrollIntoViewIfNeeded(); await p.waitForSelector(E + ".ast-k"); };
+  const E = '#med-tiere ', F = "#artenstimmen ", ruhe = p => p.waitForTimeout(350);
+  const hin = async p => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="tiere"]'); await p.waitForSelector(E + ".ast-k"); };
   const teil1 = (async () => {
     const p = await seite("sachunterricht/haustiere"); await hin(p);
     const d = await p.evaluate(async () => (await (await fetch("daten/arten/tiere.json")).json()));
@@ -30,7 +30,7 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
     pruefe("Haustiere: Gruppe ist gewählt, nur Haus- und Hoftiere", await p.getAttribute(E + '[data-g="haustiere"]', "aria-pressed") === "true" && await p.locator(E + ".pfo-chips button").nth(1).getAttribute("data-g") === "haustiere" && await p.locator(E + ".ast-k").count() === d.arten.filter(a => a.g.includes("haustiere")).length);
     await p.locator(E + ".pfo-k", { hasText: "Meerschweinchen" }).click(); await p.waitForSelector(E + ".pfo-buehne img");
     pruefe("Tier ohne Aufnahme: nur Fotos, kein leerer Tonteil", await p.locator(E + ".ast-ton").count() === 0 && !/Keine passende/.test(await p.textContent(E + ".pfo-gross")));
-    await p.fill(E + ".pfo-suche input", "Elefant"); await p.press(E + ".pfo-suche input", "Enter"); await ruhe(p);
+    await p.fill(".med-suche input", "Elefant"); await p.press(".med-suche input", "Enter"); await p.waitForSelector(E + ".pfo-leer");
     pruefe("nicht in der Sammlung: Hinweis, keine Suche im Netz", /Elefant/.test(await p.textContent(E + ".pfo-leer")) && gbif === 0);
     await p.click(E + ".pfo-leer [data-g]"); pruefe("von dort zu allen Tieren", await p.locator(E + ".ast-k").count() >= 12);
   })();
@@ -49,12 +49,12 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
   const teil3 = (async () => {
     const p = await seite("sachunterricht/amphibien"); await p.locator(".arb-k", { hasText: "Grasfrosch" }).first().click(); await p.click('.arb-fotos-knopf[data-sammlung="tiere"]'); await p.waitForSelector(F + ".pfo-seite h3");
     pruefe("Steckbrief öffnet das Tier", await p.textContent(F + ".pfo-seite h3") === "Grasfrosch");
-    const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator(".ast-platz").count() === 0);
+    const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator("#medPlatz [data-med=tiere]").count() === 0);
   })();
   const teil4 = (async () => {
     for (const [name, g] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {
       const p = await seite("sachunterricht/wald", g); await hin(p); await p.locator(E + ".pfo-k").first().click(); await p.waitForSelector(E + ".pfo-buehne img");
-      pruefe(name + ": nichts ragt aus dem Kasten", await p.evaluate(() => { const w = document.querySelector('.abschnitt[data-key="tierfotos"] .pfo.ein'), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".ast-ton, .pfo-buehne, .pfo-tun .knopf, .ast-foto")].every(x => x.getBoundingClientRect().right <= r + 1); }));
+      pruefe(name + ": nichts ragt aus dem Kasten", await p.evaluate(() => { const w = document.querySelector('#med-tiere .pfo.ein'), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".ast-ton, .pfo-buehne, .pfo-tun .knopf, .ast-foto")].every(x => x.getBoundingClientRect().right <= r + 1); }));
     }
   })();
   await Promise.all([teil1, teil2, teil3, teil4]); await b.close();

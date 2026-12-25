@@ -269,7 +269,9 @@ function taste(e) {
   if (e.key === "Escape" && offen && (!ein || $(".pfo-gross").matches(":hover, :focus-within"))) { zurueck(); return true; }
   return false;
 }
-return { el, start, ende, taste, laeuft: () => !!Zs };
+/* ein Bild der Auswahl gleich groß zeigen */
+async function zeige(id) { await start(); if (!Zs?.d) return; Zs.l = Zs.d.bilder; const i = Zs.l.findIndex(b => b.id === id); markiere(""); if (i >= 0) oeffne(i); }
+return { el, start, zeige, ende, taste, laeuft: () => !!Zs };
 }
 
 /* ---------- Als Fenster ---------- */
@@ -293,9 +295,6 @@ function einbau(el) {
   platz = flaeche(el, true);
   const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start(); }, { rootMargin: "500px" });
   b.observe(el);
-  /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten zu den Bildern */
-  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
-  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.planet + "<span>Weltraumbilder</span>"; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
 }
 
 /* Vor den Tasten der Seite: Esc (auch die Zurück-Taste) schließt erst die Großansicht, ←/→ blättert */
@@ -313,5 +312,7 @@ document.addEventListener("keydown", e => {
 }, true);
 
 window.Fremdbild.anmelden({ id: "weltraum", name: "Weltraumbilder", ic: IC.planet, da: () => true, waehlen });
+window.Mediathek.anmelden({ id: "weltraum", name: "Weltraum", titel: "Weltraumbilder", ic: IC.planet, da: thema => thema === THEMA, einbau, zeige: (el, o) => platz.zeige(o.id),
+  karten: async (thema, q) => { const { bilder } = await daten(), w = q.toLowerCase(); return bilder.filter(b => !q || b.t.toLowerCase().includes(w)).map(b => ({ titel: b.t, bild: b.klein, art: b.a || "Foto", dunkel: true, o: { id: b.id }, fremd: () => alsFremd(b) })); } });
 return { THEMA, waehlen, einbau, aufEnglisch, ausSuche };
 })();

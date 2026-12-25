@@ -1280,6 +1280,7 @@ html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--
 .si-raster.ein{display:block}
 .si-raster.ein .si-b+.si-b{margin-top:26px}
 .si-b{min-width:0;display:flow-root}
+.si-b>h4{overflow-wrap:anywhere;hyphens:auto}
 .si-b>h4:first-child{margin:0 0 8px;padding-top:16px;border-top:1px solid var(--linie)}
 .si-b :is(p,ul,ol):last-child{margin-bottom:0}
 .si-b.breit .si-rand{float:right;clear:right;width:min(46%,560px);margin:4px 0 14px 34px}
