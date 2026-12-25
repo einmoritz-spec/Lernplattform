@@ -76,6 +76,146 @@
   "ezb": [
    "Euro-Motive: Europäische Zentralbank und Europäische Union",
    "Euro-Motive"
+  ],
+  "nasa-jpl": [
+   "NASA/JPL, images.nasa.gov",
+   "NASA/JPL"
+  ],
+  "nasa-sdog": [
+   "NASA/Goddard/SDO, images.nasa.gov",
+   "NASA/Goddard/SDO"
+  ],
+  "nasa-sdo": [
+   "NASA/SDO, images.nasa.gov",
+   "NASA/SDO"
+  ],
+  "nasa-nasa": [
+   "NASA, images.nasa.gov",
+   "NASA"
+  ],
+  "nasa-merkur": [
+   "NASA/Johns Hopkins APL/Carnegie Institution, images.nasa.gov",
+   "NASA/Johns Hopkins APL/Carnegie Institution"
+  ],
+  "nasa-duber": [
+   "NASA/Goddard/SDO/Genna Duberstein, images.nasa.gov",
+   "NASA/Goddard/SDO/Genna Duberstein"
+  ],
+  "nasa-jplc": [
+   "NASA/JPL-Caltech, images.nasa.gov",
+   "NASA/JPL-Caltech"
+  ],
+  "nasa-usgs": [
+   "NASA/JPL/USGS, images.nasa.gov",
+   "NASA/JPL/USGS"
+  ],
+  "nasa-noaa": [
+   "NASA/NOAA, images.nasa.gov",
+   "NASA/NOAA"
+  ],
+  "nasa-suomi": [
+   "NASA/NOAA/Suomi NPP, images.nasa.gov",
+   "NASA/NOAA/Suomi NPP"
+  ],
+  "nasa-lroc": [
+   "NASA/Goddard/Arizona State University, images.nasa.gov",
+   "NASA/Goddard/Arizona State University"
+  ],
+  "nasa-svs": [
+   "NASA/Goddard Scientific Visualization Studio, images.nasa.gov",
+   "NASA/Goddard Scientific Visualization Studio"
+  ],
+  "nasa-gemi": [
+   "NASA/Aubrey Gemignani, images.nasa.gov",
+   "NASA/Aubrey Gemignani"
+  ],
+  "nasa-kowsky": [
+   "NASA/Joel Kowsky, images.nasa.gov",
+   "NASA/Joel Kowsky"
+  ],
+  "nasa-bord": [
+   "NASA/Eric Bordelon, images.nasa.gov",
+   "NASA/Eric Bordelon"
+  ],
+  "nasa-hubblem": [
+   "NASA, ESA, Hubble Heritage Team (STScI/AURA), J. Bell, M. Wolff, images.nasa.gov",
+   "NASA, ESA, Hubble Heritage Team (STScI/AURA), J. Bell, M. Wolff"
+  ],
+  "nasa-tamu": [
+   "NASA/JPL-Caltech/MSSS/Texas A&M Univ., images.nasa.gov",
+   "NASA/JPL-Caltech/MSSS/Texas A&M Univ."
+  ],
+  "nasa-msss": [
+   "NASA/JPL-Caltech/MSSS, images.nasa.gov",
+   "NASA/JPL-Caltech/MSSS"
+  ],
+  "nasa-gsfca": [
+   "NASA/JPL-Caltech/GSFC/Univ. of Arizona, images.nasa.gov",
+   "NASA/JPL-Caltech/GSFC/Univ. of Arizona"
+  ],
+  "nasa-arizona": [
+   "NASA/JPL-Caltech/University of Arizona, images.nasa.gov",
+   "NASA/JPL-Caltech/University of Arizona"
+  ],
+  "nasa-arizonaj": [
+   "NASA/JPL/University of Arizona, images.nasa.gov",
+   "NASA/JPL/University of Arizona"
+  ],
+  "nasa-hubble": [
+   "NASA, ESA und A. Simon, images.nasa.gov",
+   "NASA, ESA und A. Simon"
+  ],
+  "nasa-dlr": [
+   "NASA/JPL/DLR, images.nasa.gov",
+   "NASA/JPL/DLR"
+  ],
+  "nasa-ssi": [
+   "NASA/JPL/Space Science Institute, images.nasa.gov",
+   "NASA/JPL/Space Science Institute"
+  ],
+  "nasa-ssic": [
+   "NASA/JPL-Caltech/Space Science Institute, images.nasa.gov",
+   "NASA/JPL-Caltech/Space Science Institute"
+  ],
+  "nasa-hubbleu": [
+   "NASA, ESA, A. Simon u. a., images.nasa.gov",
+   "NASA, ESA, A. Simon u. a."
+  ],
+  "nasa-pluto": [
+   "NASA/Johns Hopkins APL/Southwest Research Institute, images.nasa.gov",
+   "NASA/Johns Hopkins APL/Southwest Research Institute"
+  ],
+  "nasa-dawn": [
+   "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, images.nasa.gov",
+   "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA"
+  ],
+  "nasa-shelton": [
+   "NASA/George Shelton, images.nasa.gov",
+   "NASA/George Shelton"
+  ],
+  "nasa-ingalls": [
+   "NASA/Bill Ingalls, images.nasa.gov",
+   "NASA/Bill Ingalls"
+  ],
+  "nasa-webb": [
+   "NASA, ESA, CSA, STScI, images.nasa.gov",
+   "NASA, ESA, CSA, STScI"
+  ],
+  "nasa-saeulen": [
+   "NASA, ESA, Hubble Heritage Team (STScI/AURA), images.nasa.gov",
+   "NASA, ESA, Hubble Heritage Team (STScI/AURA)"
+  ],
+  "nasa-orion": [
+   "NASA/JPL-Caltech/STScI, images.nasa.gov",
+   "NASA/JPL-Caltech/STScI"
+  ],
+  "nasa-marko": [
+   "NASA/Robert Markowitz, images.nasa.gov",
+   "NASA/Robert Markowitz"
+  ],
+  "nasa-valcarcel": [
+   "NASA/Josh Valcarcel, images.nasa.gov",
+   "NASA/Josh Valcarcel"
   ]
  },
  "ordner": {
@@ -649,7 +789,99 @@
   "werken/ueberhandknoten-foto.webp": "wmparkis",
   "werken/ueberhandknoten-zeichnung.webp": "wmbuz",
   "werken/zopf-foto.webp": "wmchris",
-  "werken/zopf-zeichnung.webp": "wmstil"
+  "werken/zopf-zeichnung.webp": "wmstil",
+  "sachunterricht/weltraum/planeten-reihe.webp": "nasa-jpl",
+  "sachunterricht/weltraum/planeten-montage.webp": "nasa-jpl",
+  "sachunterricht/weltraum/planeten-komet.webp": "nasa-jpl",
+  "sachunterricht/weltraum/sonne.webp": "nasa-sdog",
+  "sachunterricht/weltraum/sonnenflecken.webp": "nasa-sdo",
+  "sachunterricht/weltraum/sonne-ausbruch.webp": "nasa-nasa",
+  "sachunterricht/weltraum/merkur.webp": "nasa-merkur",
+  "sachunterricht/weltraum/merkur-farben.webp": "nasa-merkur",
+  "sachunterricht/weltraum/merkur-krater.webp": "nasa-merkur",
+  "sachunterricht/weltraum/merkur-sonne.webp": "nasa-duber",
+  "sachunterricht/weltraum/venus.webp": "nasa-jplc",
+  "sachunterricht/weltraum/venus-oberflaeche.webp": "nasa-jpl",
+  "sachunterricht/weltraum/erde.webp": "nasa-nasa",
+  "sachunterricht/weltraum/erde-afrika-europa.webp": "nasa-nasa",
+  "sachunterricht/weltraum/erde-mond.webp": "nasa-usgs",
+  "sachunterricht/weltraum/erde-mond-davor.webp": "nasa-noaa",
+  "sachunterricht/weltraum/erdaufgang.webp": "nasa-nasa",
+  "sachunterricht/weltraum/polarlicht.webp": "nasa-nasa",
+  "sachunterricht/weltraum/erde-nacht.webp": "nasa-suomi",
+  "sachunterricht/weltraum/italien-nacht.webp": "nasa-nasa",
+  "sachunterricht/weltraum/sonnenaufgang.webp": "nasa-nasa",
+  "sachunterricht/weltraum/mond.webp": "nasa-usgs",
+  "sachunterricht/weltraum/mond-rueckseite.webp": "nasa-lroc",
+  "sachunterricht/weltraum/mond-krater.webp": "nasa-lroc",
+  "sachunterricht/weltraum/mond-atmosphaere.webp": "nasa-nasa",
+  "sachunterricht/weltraum/phase-neumond.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-zunehmende-sichel.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-erstes-viertel.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-zunehmender-mond.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-vollmond.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-abnehmender-mond.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-letztes-viertel.webp": "nasa-svs",
+  "sachunterricht/weltraum/phase-abnehmende-sichel.webp": "nasa-svs",
+  "sachunterricht/weltraum/sonnenfinsternis.webp": "nasa-gemi",
+  "sachunterricht/weltraum/sonnenfinsternis-teilweise.webp": "nasa-kowsky",
+  "sachunterricht/weltraum/mondfinsternis.webp": "nasa-kowsky",
+  "sachunterricht/weltraum/mondfinsternis-ablauf.webp": "nasa-bord",
+  "sachunterricht/weltraum/mars.webp": "nasa-usgs",
+  "sachunterricht/weltraum/mars-hubble.webp": "nasa-hubblem",
+  "sachunterricht/weltraum/mars-vulkan.webp": "nasa-usgs",
+  "sachunterricht/weltraum/mars-sonnenuntergang.webp": "nasa-tamu",
+  "sachunterricht/weltraum/mars-rover-hubschrauber.webp": "nasa-msss",
+  "sachunterricht/weltraum/mars-rover.webp": "nasa-msss",
+  "sachunterricht/weltraum/mars-monde.webp": "nasa-gsfca",
+  "sachunterricht/weltraum/mars-phobos.webp": "nasa-arizona",
+  "sachunterricht/weltraum/jupiter.webp": "nasa-arizonaj",
+  "sachunterricht/weltraum/jupiter-hubble.webp": "nasa-hubble",
+  "sachunterricht/weltraum/jupiter-monde.webp": "nasa-dlr",
+  "sachunterricht/weltraum/jupiter-familie.webp": "nasa-dlr",
+  "sachunterricht/weltraum/saturn.webp": "nasa-ssi",
+  "sachunterricht/weltraum/saturn-abschied.webp": "nasa-ssic",
+  "sachunterricht/weltraum/saturn-gegenlicht.webp": "nasa-ssic",
+  "sachunterricht/weltraum/saturn-monde.webp": "nasa-ssic",
+  "sachunterricht/weltraum/uranus.webp": "nasa-jplc",
+  "sachunterricht/weltraum/uranus-hubble.webp": "nasa-hubbleu",
+  "sachunterricht/weltraum/neptun.webp": "nasa-jpl",
+  "sachunterricht/weltraum/neptun-wolken.webp": "nasa-jpl",
+  "sachunterricht/weltraum/neptun-triton.webp": "nasa-usgs",
+  "sachunterricht/weltraum/pluto.webp": "nasa-pluto",
+  "sachunterricht/weltraum/ceres.webp": "nasa-dawn",
+  "sachunterricht/weltraum/vesta.webp": "nasa-dawn",
+  "sachunterricht/weltraum/komet.webp": "nasa-shelton",
+  "sachunterricht/weltraum/komet-neowise.webp": "nasa-ingalls",
+  "sachunterricht/weltraum/sternschnuppe.webp": "nasa-ingalls",
+  "sachunterricht/weltraum/milchstrasse.webp": "nasa-jplc",
+  "sachunterricht/weltraum/milchstrasse-iss.webp": "nasa-nasa",
+  "sachunterricht/weltraum/sternspuren.webp": "nasa-nasa",
+  "sachunterricht/weltraum/carinanebel.webp": "nasa-webb",
+  "sachunterricht/weltraum/saeulen.webp": "nasa-saeulen",
+  "sachunterricht/weltraum/orionnebel.webp": "nasa-orion",
+  "sachunterricht/weltraum/apollo-mannschaft.webp": "nasa-nasa",
+  "sachunterricht/weltraum/fussabdruck.webp": "nasa-nasa",
+  "sachunterricht/weltraum/astronaut-mond.webp": "nasa-nasa",
+  "sachunterricht/weltraum/landefaehre.webp": "nasa-nasa",
+  "sachunterricht/weltraum/rueckflug-mond.webp": "nasa-nasa",
+  "sachunterricht/weltraum/mondauto.webp": "nasa-nasa",
+  "sachunterricht/weltraum/iss.webp": "nasa-nasa",
+  "sachunterricht/weltraum/aussenbordeinsatz.webp": "nasa-nasa",
+  "sachunterricht/weltraum/haare.webp": "nasa-nasa",
+  "sachunterricht/weltraum/wasserkugel.webp": "nasa-nasa",
+  "sachunterricht/weltraum/schlafen.webp": "nasa-nasa",
+  "sachunterricht/weltraum/sport.webp": "nasa-nasa",
+  "sachunterricht/weltraum/pflanzen-iss.webp": "nasa-nasa",
+  "sachunterricht/weltraum/gerst.webp": "nasa-marko",
+  "sachunterricht/weltraum/gerst-versuch.webp": "nasa-nasa",
+  "sachunterricht/weltraum/raketenstart.webp": "nasa-kowsky",
+  "sachunterricht/weltraum/raketenstart-turm.webp": "nasa-ingalls",
+  "sachunterricht/weltraum/spaceshuttle.webp": "nasa-ingalls",
+  "sachunterricht/weltraum/sojus.webp": "nasa-ingalls",
+  "sachunterricht/weltraum/hubble-teleskop.webp": "nasa-nasa",
+  "sachunterricht/weltraum/voyager.webp": "nasa-jplc",
+  "sachunterricht/weltraum/landung-fallschirm.webp": "nasa-valcarcel"
  },
  "offen": {}
 }

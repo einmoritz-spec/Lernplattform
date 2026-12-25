@@ -126,6 +126,10 @@ def themen():
                     rein(src, tit, g)
             if t.get("bild"):
                 rein(t["bild"], t["titel"], g)
+            if (fach, t["id"]) == ("sachunterricht", "sonnensystem"):   # Auswahl aus der Bilddatenbank der NASA (tools/weltraum.py)
+                w = json.loads((DATEN / "weltraum.json").read_text(encoding="utf-8"))
+                for x in w["bilder"]:
+                    rein(w["ordner"] + x["n"] + ".webp", x["t"], g, "Weltraumbilder")
 
 
 def js_daten(datei, name):
