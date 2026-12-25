@@ -30,7 +30,7 @@ const D = JSON.parse(fs.readFileSync(W + "daten/arten/frueher.json")), jahr = s 
     await foto(p, thema);
     if (thema === "frueher-heute") {
       const a = D.arten.find(a => a.name === "Wäsche waschen"); await oeffne(p, a.name);
-      pruefe("Kachel und Großansicht zeigen die Jahre", (await p.textContent(E + ".pfo-seite")).includes(a.latein) && await p.locator(E + ".ast-folge li").count() === 3 && await p.locator(E + ".pfo-streifen").count() === 0);
+      pruefe("Kachel und Großansicht zeigen die Jahre", (await p.textContent(E + ".pfo-gkopf")).includes(a.latein) && await p.locator(E + ".ast-folge li").count() === 3 && await p.locator(E + ".pfo-streifen").count() === 0);
       pruefe("Nachweis mit Bundesarchiv und Signatur", /Bundesarchiv, B 145 Bild-F\d+-\d+ \/ .+, CC BY-SA 3\.0 de/.test(await p.textContent(E + ".ast-foto"))); await foto(p, "waschen");
       await p.click(E + '[data-reihe="blatt"]'); await p.waitForSelector(E + ".ast-reihe .pfo-drauf");
       const [r] = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bildergeschichte"));

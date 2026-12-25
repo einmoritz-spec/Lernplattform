@@ -56,12 +56,12 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
     const p = await seite("sachunterricht/tiere-winter"); pruefe("Spuren bei Tiere im Winter vorn", /^Alles,Spuren,Tiere/.test(await arten(p)));
     await hin(p); await p.click('[data-med="spuren"]'); await p.waitForSelector("#med-spuren .pfo-k"); await p.locator("#med-spuren .pfo-k").first().click(); await p.waitForSelector("#med-spuren .ast-foto b");
     pruefe("Foto sagt, was es zeigt; kein leerer Tonteil", (await p.textContent("#med-spuren .ast-foto b")).length > 3 && await p.locator("#med-spuren .ast-ton").count() === 0);
-    await p.waitForSelector('#med-spuren [data-paar="tiere"]'); const name = await p.textContent("#med-spuren h3"); await p.click('#med-spuren [data-paar="tiere"]'); await p.waitForSelector("#med-tiere .pfo-seite h3"); pruefe("von der Spur zum Tier", await offen(p) === "med-tiere" && await p.textContent("#med-tiere .pfo-seite h3") === name);
+    await p.waitForSelector('#med-spuren [data-paar="tiere"]'); const name = await p.textContent("#med-spuren h3"); await p.click('#med-spuren [data-paar="tiere"]'); await p.waitForSelector("#med-tiere .pfo-gkopf h3"); pruefe("von der Spur zum Tier", await offen(p) === "med-tiere" && await p.textContent("#med-tiere .pfo-gkopf h3") === name);
     await p.waitForSelector('#med-tiere [data-paar="spuren"]'); pruefe("und zurück: Knopf ist da", true);
   })();
   const teil4 = (async () => {
     const p = await seite("sachunterricht/wald?abschnitt=klexikon"); await p.waitForSelector("#med-klexikon .kx-k"); pruefe("Link auf einen früheren Abschnitt öffnet ihn in der Mediathek", await offen(p) === "med-klexikon");
-    await p.waitForTimeout(600); await p.click("#med-klexikon .kx-k >> text=Reh"); await p.waitForSelector("#med-klexikon .kx-tiere button"); await p.click("#med-klexikon .kx-tiere button"); await p.waitForSelector("#med-tiere .pfo-seite h3"); pruefe("vom Artikel zu Fotos und Stimmen", await p.textContent("#med-tiere .pfo-seite h3") === "Reh");
+    await p.waitForTimeout(600); await p.click("#med-klexikon .kx-k >> text=Reh"); await p.waitForSelector("#med-klexikon .kx-tiere button"); await p.click("#med-klexikon .kx-tiere button"); await p.waitForSelector("#med-tiere .pfo-gkopf h3"); pruefe("vom Artikel zu Fotos und Stimmen", await p.textContent("#med-tiere .pfo-gkopf h3") === "Reh");
   })();
   const teil5 = (async () => {
     for (const [name, groesse] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {

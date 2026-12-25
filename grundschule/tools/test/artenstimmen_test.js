@@ -56,7 +56,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
   })();
   const teil3 = (async () => {
     const p = await seite("sachunterricht/wasservoegel"); await (async () => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="voegel"]'); })(); await p.waitForSelector(E + ".ast-k"); pruefe("Wasservögel: Gruppe ist gewählt", await p.getAttribute('[data-g="wasser"]', "aria-pressed") === "true");
-    await p.locator(".arb-k", { hasText: "Stockente" }).first().click(); await p.click(".arb-fotos-knopf[data-stimmen]"); await p.waitForSelector(F + ".ast-ton"); pruefe("Steckbrief öffnet den Vogel", await p.textContent(F + ".pfo-seite h3") === "Stockente"); await p.keyboard.press("Escape"); await p.keyboard.press("Escape");
+    await p.locator(".arb-k", { hasText: "Stockente" }).first().click(); await p.click(".arb-fotos-knopf[data-stimmen]"); await p.waitForSelector(F + ".ast-ton"); pruefe("Steckbrief öffnet den Vogel", await p.textContent(F + ".pfo-gkopf h3") === "Stockente"); await p.keyboard.press("Escape"); await p.keyboard.press("Escape");
     const l = await p.evaluate(async () => { const da = new Set((await (await fetch("daten/index.json")).json()).map(t => t.fach + "/" + t.id)); return Object.values(Artenstimmen.SAMMLUNG).flatMap(s => Object.keys(s.themen)).filter(k => !da.has(k)); });
     pruefe("alle Themen der Liste gibt es " + l, !l.length);
     const d = await p.evaluate(async () => (await (await fetch("daten/arten/voegel.json")).json()));

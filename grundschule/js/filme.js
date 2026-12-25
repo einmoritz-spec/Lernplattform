@@ -156,9 +156,8 @@ const karte = f => `<div class="pfo-karte"><button type="button" class="pfo-k" d
 /* ---------- Film groß ---------- */
 function gross(id) {
   const f = film(id), g = $(".pfo-gross"), bild = Zs.nimmt === "bild"; still(); Zs.akt = f;
-  g.innerHTML = `<div class="pfo-buehne fil-buehne"></div>
-    <aside class="pfo-seite"><button type="button" class="pfo-zurueck">${IC.links}Alle Filme</button>
-      <h3>${esc(f.t)}</h3><p class="fil-kurz">${esc(f.k)}</p>
+  g.innerHTML = `<header class="pfo-gkopf"><button type="button" class="pfo-zurueck" aria-label="Alle Filme" data-tip="Alle Filme">${IC.links}</button><div><h3>${esc(f.t)}</h3></div></header><div class="pfo-buehne fil-buehne"></div>
+    <aside class="pfo-seite"><p class="fil-kurz">${esc(f.k)}</p>
       <div class="pfo-tun">${bild ? `<button type="button" class="knopf pfo-haupt" data-bild="nimm">${IC.bild}<span>Dieses Bild einfügen</span></button><p class="fil-tipp">Halte den Film an der passenden Stelle an.</p>`
         : Zs.nimmt === "qr" ? `<button type="button" class="knopf pfo-haupt" data-qr="nimm">${IC.qr}<span>QR-Code einfügen</span></button><p class="fil-tipp">Beim Scannen öffnet sich dieser Film.</p>`
         : `<button type="button" class="knopf pfo-haupt" data-tafel>${window.TafelBild.IC}<span>Film an die Tafel</span></button>
