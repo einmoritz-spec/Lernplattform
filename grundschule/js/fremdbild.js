@@ -99,7 +99,9 @@ function anBild(img, kn) {
     const w = img.naturalWidth, h = img.naturalHeight, ort = kn.offsetParent; if (!w || !h || !ort || !img.clientWidth) return;
     const s = getComputedStyle(img), z = x => parseFloat(s[x]) || 0, r = img.getBoundingClientRect(), o = ort.getBoundingClientRect();
     const b = r.width - z("paddingLeft") - z("paddingRight"), hh = r.height - z("paddingTop") - z("paddingBottom"), m = Math.min(b / w, hh / h);
-    kn.style.right = Math.max(0, o.right - r.right + z("paddingRight") + (b - w * m) / 2) + 8 + "px"; kn.style.top = Math.max(0, r.top - o.top + z("paddingTop") + (hh - h * m) / 2) + 8 + "px";
+    const dx = (b - w * m) / 2, dy = (hh - h * m) / 2, setz = (n, x) => kn.style.setProperty(n, Math.max(0, x) + "px");   // Abstände des sichtbaren Bilds zum Rand, css/pflanzenfotos.css rechnet damit
+    setz("--br", o.right - r.right + z("paddingRight") + dx); setz("--bl", r.left - o.left + z("paddingLeft") + dx); setz("--bo", r.top - o.top + z("paddingTop") + dy);
+    const e = dx < 1 && dy < 1 ? Math.max(...[img, img.parentElement].map(x => parseFloat(getComputedStyle(x).borderTopLeftRadius) || 0)) : 0; kn.style.setProperty("--be", `${e}px ${e}px 0 0`);
   };
   img.addEventListener("load", setze); const b = new ResizeObserver(setze); b.observe(img); b.observe(kn.parentElement);
 }

@@ -92,10 +92,11 @@
 
 /* Aufs Arbeitsblatt */
 .pfo-karte{position:relative;min-width:0;display:flex;flex-direction:column}
-/* Symbole „Tafel“ und „Blatt“ oben rechts auf jedem Bild (Fremdbild.knoepfe): nur das Zeichen, weiß auf dunklen, schwarz auf hellen Stellen.
-   Das macht der Browser selbst: Das Stück Bild hinter dem Zeichen wird zu einer Farbe verwischt, zu Schwarz oder Weiß verstärkt und umgekehrt. Geht so auch bei fremden Bildern, die sich nicht auslesen lassen.
+/* Symbole „Tafel“ und „Blatt“ oben rechts auf jedem Bild (Fremdbild.knoepfe): nur das Zeichen.
+   Mit der Maus: weiß, erst beim Überfahren des Bildes, darunter ein leichter Schatten am oberen Bildrand (Block „(pointer:fine)“ unten).
+   Handy und Tablet: immer da, weiß auf dunklen, schwarz auf hellen Stellen. Das macht der Browser selbst: Das Stück Bild hinter dem Zeichen wird zu einer Farbe verwischt, zu Schwarz oder Weiß verstärkt und umgekehrt. Geht so auch bei fremden Bildern, die sich nicht auslesen lassen.
    Eltern der Zeichen dürfen weder opacity noch filter haben, sonst sieht der Filter das Bild nicht mehr. */
-.bild-kn{position:absolute;top:8px;right:8px;z-index:1;display:flex;gap:10px}
+.bild-kn{position:absolute;top:calc(var(--bo,0px) + 8px);right:calc(var(--br,0px) + 8px);z-index:1;display:flex;gap:10px}
 .pfo-plus{position:relative;display:block;width:22px;height:22px}
 .pfo-plus::before{content:"";position:absolute;inset:-9px -5px}   /* Tippfläche größer als das Zeichen */
 /* größer als das Zeichen, weil das Verwischen am Rand der Fläche durchsichtig wird */
@@ -105,7 +106,13 @@ html.bk-ganz .pfo-plus i{--hell-dunkel:blur(16px) url(#bk-deckend) grayscale(1) 
 .z-tafel{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='12' rx='1.5'/%3E%3Cpath d='M8 20l4-4 4 4'/%3E%3C/svg%3E")}
 .z-blatt{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 3v5h5M12 11v6M9 14h6'/%3E%3C/svg%3E")}
 .z-haken{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E")}
-@media (hover:hover){.pfo-plus:hover i{scale:1.18}}
+@media (hover:hover) and (pointer:fine){
+  .bild-kn{top:var(--bo,0px);right:var(--br,0px);left:var(--bl,0px);height:76px;max-height:100%;box-sizing:border-box;padding:8px;justify-content:flex-end;border-radius:var(--be,14px 14px 0 0);background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.37) 38%,rgba(0,0,0,.11) 74%,transparent);pointer-events:none;opacity:0;transition:opacity .15s}
+  .bild-kn .pfo-plus{pointer-events:auto}
+  :is(.pfo-karte,.med-k):has(:is(.pfo-bild,.med-ton):hover)>.bild-kn,:not(.pfo-karte,.med-k):hover>.bild-kn,.bild-kn:is(:hover,:has(:focus-visible,.laeuft)){opacity:1}
+  .bild-kn .pfo-plus i{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .pfo-plus:hover i{scale:1.18}
+}
 .bild-kn .pfo-plus:last-child::after{left:auto;right:0;transform:none}   /* Hinweis ragt sonst am Handy über den Rand */
 .laeuft{cursor:progress}
 .pfo .laeuft{opacity:.6}
