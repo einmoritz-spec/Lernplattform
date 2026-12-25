@@ -19,7 +19,7 @@ const D = JSON.parse(fs.readFileSync(W + "daten/arten/frueher.json")), jahr = s 
     p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
     await c.route(u => u.protocol === "https:", r => r.abort());
     await p.goto(BASIS + "#/thema/sachunterricht/" + thema); await p.waitForSelector(".med", { timeout: 30000 });
-    await p.click("[data-med=frueher]"); await p.evaluate(() => document.querySelector(".med").scrollIntoView()); await p.waitForSelector(E + ".ast-k"); return p;
+    if (dunkel) await p.evaluate(() => document.documentElement.classList.add("gs-dunkel")); await p.click("[data-med=frueher]"); await p.evaluate(() => document.querySelector(".med").scrollIntoView()); await p.waitForSelector(E + ".ast-k"); return p;
   };
   const foto = async (p, name, s = ".med") => { if (ZIEL) { await p.waitForTimeout(800); await (s ? p.locator(s) : p).screenshot({ path: path.join(ZIEL, name + ".png") }); } };
   const oeffne = async (p, name) => { await p.fill(".med-suche input", name); await p.waitForTimeout(700); if (!await p.locator(E + ".ast-text").count()) await p.locator(E + ".pfo-k").filter({ has: p.locator("b", { hasText: new RegExp(`^${name}$`) }) }).click(); await p.waitForSelector(E + ".ast-folge"); };
