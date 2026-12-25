@@ -5,10 +5,12 @@
 (() => {
   const { $, $$, ic, esc, einst, speichern } = KL;
   const TB = () => window.TafelBild;
+  const fremd = () => window.Fremdbild?.sammlungen() || [];   // Pflanzenfotos usw. (js/fremdbild.js)
+  const IC_AN = ic("M8 5v14l11-7z"), IC_HALT = ic("M8 5v14M16 5v14");
   const alle = new Map();
 
   function Instanz(el, nr) {
-    const E = () => einst(nr ? "bild" + (nr + 1) : "bild", { src: "", titel: "", quelle: "" });
+    const E = () => einst(nr ? "bild" + (nr + 1) : "bild", { src: "", titel: "", quelle: "", bq: null, ton: null });
     let ro = null, roT = 0, nat = null, z = { s: 1, x: 0, y: 0 };
     const I = { el };
 
@@ -19,6 +21,7 @@
         <div class="kw-bi-quellen">
           <button class="kw-knopf" data-q="alle">${ic("M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4")}Alle Bilder</button>
           <button class="kw-knopf leise" data-q="eigen">${ic("M12 16V4M7 9l5-5 5 5M4 17v2h16v-2")}Vom Gerät</button>
+          ${fremd().map(s => `<button class="kw-knopf leise" data-fremd="${esc(s.id)}">${s.ic}${esc(s.name)}</button>`).join("")}
         </div>
         ${l.length ? `<h3>Zuletzt an der Tafel</h3><div class="kw-bi-raster">${l.map((b, i) => `<div class="kw-bi-kachel" data-i="${i}"><img alt="" data-s="${esc(b.src)}"><span>${esc(b.titel || "")}</span><button data-x="${i}" data-tip="Aus der Liste">${ic("M6 6l12 12M18 6 6 18")}</button></div>`).join("")}</div>`
           : `<p class="kw-bl-nix">Auch aus jedem Thema: im Abschnitt „Bilder“ ein Bild überfahren (auf dem Tablet lange drücken) und ${TB().IC.replace("<svg", '<svg class="kw-bi-inline"')} tippen.</p>`}</div>`;
@@ -27,24 +30,34 @@
         const x = ev.target.closest("[data-x]");
         if (x) { ev.stopPropagation(); TB().entfernen(l[+x.dataset.x].src); return wahl(); }
         const k = ev.target.closest("[data-i]"); if (k) return nimm(l[+k.dataset.i]);
+        const fr = ev.target.closest("[data-fremd]");
+        if (fr) { const f = await fremd().find(s => s.id === fr.dataset.fremd).waehlen(); if (f) nimmFremd(f); return; }
         const q = ev.target.closest("[data-q]")?.dataset.q;
-        if (q === "alle" && window.Bildbrowser) Bildbrowser.oeffnen({ hochladen: TB().hochladen, waehlen: b => nimm({ src: b.src, titel: b.titel }) });
+        if (q === "alle" && window.Bildbrowser) Bildbrowser.oeffnen({ hochladen: TB().hochladen, fremd: nimmFremd, waehlen: b => nimm({ src: b.src, titel: b.titel }) });
         else if (q === "alle" || q === "eigen") { const b = await TB().hochladen(); if (b) nimm(b); }
       };
     }
-    function nimm(b) { TB().aufnehmen(b); Object.assign(E(), { src: b.src, titel: b.titel || "", quelle: b.quelle || "" }); speichern(); zeichne(); }
+    function nimm(b) { TB().aufnehmen(b); Object.assign(E(), { src: b.src, titel: b.titel || "", quelle: b.quelle || "", bq: b.bq || null, ton: b.ton || null }); speichern(); zeichne(); }
+
+    async function nimmFremd(f) {
+      el.innerHTML = `<div class="kw-leer"><b>Das Bild wird geholt …</b></div>`;
+      try { const b = await Fremdbild.fuerTafel(f); if (el.isConnected) nimm(b); } catch { if (el.isConnected) { await wahl(); KL.hinweis?.("Das Bild ließ sich nicht laden"); } }
+    }
 
     /* ---------- Bild ---------- */
     async function zeichne() {
       const e = E(); if (!e.src) return wahl();
-      const l = TB().liste(), i = l.findIndex(x => x.src === e.src);
+      const l = TB().liste(), i = l.findIndex(x => x.src === e.src), nachweis = window.Fremdbild?.nachweis(e.bq) || "";
+      const ton = /^https:\/\//.test(e.ton?.src || "") ? e.ton.src : "", tonNachweis = ton && window.Fremdbild?.nachweis(e.ton.bq) || "";
+      still();
       el.innerHTML = `<div class="kw-werk kw-bild">
-        <div class="kw-buehne"><div class="kw-bi-rahmen kw-stift-ziel" data-stift-k="bild:${esc(e.src).slice(0, 200)}"><img alt="" draggable="false"></div></div>
+        <div class="kw-buehne"><div class="kw-bi-rahmen kw-stift-ziel" data-stift-k="bild:${esc(e.src).slice(0, 200)}"><img alt="" draggable="false">${nachweis ? `<small class="kw-bi-nachweis">${esc(nachweis)}</small>` : ""}</div></div>
         <div class="kw-dock">
           <button class="kw-rund" data-t="zurueck" data-tip="Voriges Bild (←)" ${i > 0 ? "" : "disabled"}>${ic("M15 5l-7 7 7 7")}</button>
           <span class="kw-bi-titel">${esc(e.titel || "Bild")}</span>
           <button class="kw-rund" data-t="vor" data-tip="Nächstes Bild (→)" ${i >= 0 && i < l.length - 1 ? "" : "disabled"}>${ic("M9 5l7 7-7 7")}</button>
           ${LPPruefen.adresse(e.quelle) && !/^#\/klasse/.test(e.quelle) ? `<a class="kw-rund leise" href="${esc(e.quelle)}" data-tip="Zur Seite des Bildes">${ic("M14 4h6v6M20 4l-9 9M18 14v5H5V6h5")}</a>` : ""}
+          ${ton ? `<button class="kw-rund" data-t="ton" data-tip="${esc("Anhören" + (tonNachweis ? ` (${tonNachweis})` : ""))}" aria-label="Anhören">${IC_AN}</button>` : ""}
           <button class="kw-rund leise" data-t="wahl" data-tip="Anderes Bild">${ic("M4 5h16v14H4zM4 15l5-5 4 4 3-3 4 4")}</button>
         </div></div>`;
       const img = $(".kw-bi-rahmen img", el);
@@ -54,9 +67,21 @@
       $(".kw-dock", el).onclick = ev => {
         const t = ev.target.closest("[data-t]")?.dataset.t;
         if (t === "vor" || t === "zurueck") blaettern(t === "vor" ? 1 : -1);
-        else if (t === "wahl") wahl();
+        else if (t === "wahl") { still(); wahl(); }
+        else if (t === "ton") spielen(ton, ev.target.closest("[data-t]"));
       };
       binden();
+    }
+    /* Aufnahme zum Bild (z. B. Vogelstimme): Tippen spielt ab, noch einmal hält an */
+    let klang = null;
+    const still = () => { klang?.pause(); klang = null; };
+    function spielen(src, k) {
+      if (klang && !klang.paused) { klang.pause(); return; }
+      if (!klang) {
+        klang = new Audio(src); klang.onplay = () => { k.innerHTML = IC_HALT; }; klang.onpause = () => { k.innerHTML = IC_AN; };
+        klang.onended = () => { k.innerHTML = IC_AN; klang = null; };
+      }
+      klang.play().catch(e => { if (e.name === "AbortError") return; klang = null; k.innerHTML = IC_AN; k.dataset.tip = "Die Aufnahme lässt sich nicht laden"; });
     }
     /* Rahmen genau so groß wie das Bild im Feld (damit die Stift-Ebene zum Bild passt) */
     function passen() {
@@ -89,7 +114,7 @@
     }
     function blaettern(d) {
       const l = TB().liste(), i = l.findIndex(x => x.src === E().src), b = l[i + d]; if (!b) return;
-      Object.assign(E(), { src: b.src, titel: b.titel || "", quelle: b.quelle || "" }); speichern(); z = { s: 1, x: 0, y: 0 }; zeichne();
+      Object.assign(E(), { src: b.src, titel: b.titel || "", quelle: b.quelle || "", bq: b.bq || null, ton: b.ton || null }); speichern(); z = { s: 1, x: 0, y: 0 }; zeichne();
     }
 
     I.taste = ev => {
@@ -103,7 +128,7 @@
       zeichne();
       ro = new ResizeObserver(() => { clearTimeout(roT); roT = setTimeout(passen, 80); }); ro.observe(el);
     };
-    I.weg = () => { ro?.disconnect(); clearTimeout(roT); };
+    I.weg = () => { still(); ro?.disconnect(); clearTimeout(roT); };
     return I;
   }
 

@@ -1,4 +1,5 @@
-/* Fenster „Vogelstimmen“: Fotos und Tonaufnahmen zu Tierarten, aufgebaut wie die Pflanzenfotos (css/pflanzenfotos.css).
+/* „Vogelstimmen“: Fotos und Tonaufnahmen zu Tierarten, fest auf der Themenseite unter den Bildern und als Fenster,
+   aufgebaut wie die Pflanzenfotos (css/pflanzenfotos.css). An die Tafel und aufs Arbeitsblatt über js/fremdbild.js.
    Je Tiergruppe eine Datei daten/arten/<sammlung>.json:
      { titel, gruppen: [[id, Name]], arten: [{ name, latein, key, g: [gruppen], fotos: [{ id, w, l, o }], toene: [{ u, art, s, w, l, o }] }] }
    key = Nummer der Art bei GBIF, w = Urheber, l = Lizenz, o = Seite des Originals, s = Sekunden.
@@ -14,7 +15,7 @@ const TON = "b1047888-ae52-4179-9dd5-5448ea342a24", FOTO = "50c9509d-22c7-4a22-a
 
 /* Sammlungen: Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche */
 const SAMMLUNG = {
-  voegel: { knopf: "Vogelstimmen", tier: "Vogel", klasse: 212, tip: "Fotos und Aufnahmen heimischer Vögel", themen: {
+  voegel: { knopf: "Vogelstimmen", tier: "Vogel", tiere: "Vögel", klasse: 212, themen: {
     "sachunterricht/voegel": "", "sachunterricht/tiere-winter": "garten", "sachunterricht/wald": "wald", "sachunterricht/wiese": "feld",
     "sachunterricht/wasservoegel": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/meer-kueste": "wasser" } },
 };
@@ -25,12 +26,16 @@ const IC = {
   suche: svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
   zu: svg('<path d="M6 6l12 12M18 6 6 18"/>'), links: svg('<path d="m15 6-6 6 6 6"/>'), rechts: svg('<path d="m9 6 6 6-6 6"/>'),
   kopie: svg('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/>'),
-  haken: svg('<path d="m5 12 5 5 9-10"/>'), raus: svg('<path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>'),
+  haken: svg('<path d="m5 12 5 5 9-10"/>'), blatt: svg('<path d="M6 3h8l4 4v14H6zM14 3v4h4M12 11v6M9 14h6"/>'), raus: svg('<path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>'),
   spiel: '<svg class="voll" viewBox="0 0 24 24"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5a.8.8 0 0 0-1.2.7z"/></svg>',
   pause: '<svg class="voll" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>',
 };
 const zeit = s => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
 const bildUrl = (f, gr) => BILDER + f.id.replace(/(\d+)\.(\w+)$/, `$1/${gr}.$2`);
+/* Foto als Bild für Arbeitsblatt und Tafel (js/fremdbild.js), an der Tafel mit Aufnahme t */
+const nachweis = x => ({ a: "netz", w: x.w, l: x.l, u: web(x.o) });
+const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), titel: a.name, bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
+  hole: async () => { const r = await fetch(bildUrl(f, "original"), { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); } });
 const web = u => /^https?:\/\//.test(u || "") ? u : "";
 
 /* ---------- Daten ---------- */
@@ -66,8 +71,7 @@ function nachladen(a) {
   })().catch(e => { merk.delete(a.key); throw e; }));
   return merk.get(a.key);
 }
-async function fremde(q) {
-  const S = SAMMLUNG[Zs.s];
+async function fremde(q, S) {
   const d = await holeJson(GBIF + "species/search?" + new URLSearchParams([["rank", "SPECIES"], ["status", "ACCEPTED"], ["highertaxonKey", S.klasse], ["datasetKey", TAXA], ["qField", "VERNACULAR"], ["qField", "SCIENTIFIC"], ["limit", 30], ["q", q]]));
   const w = norm(q), aus = [];
   for (const x of d.results || []) {
@@ -77,8 +81,9 @@ async function fremde(q) {
   return aus.sort((a, b) => (norm(b.name) === w) - (norm(a.name) === w) || a.name.length - b.name.length).slice(0, 12);
 }
 
-/* ---------- Abspielen: ein Ton für das ganze Fenster ---------- */
+/* ---------- Abspielen: ein Ton für alles ---------- */
 const ton = new Audio(); ton.preload = "none";
+const flaechen = () => [fenster, ...plaetze].filter(Boolean), malen = () => flaechen().forEach(f => f.malen());
 let laeuft = null;   // die Aufnahme, die gerade geladen ist
 function spiele(t) {
   if (laeuft === t && !ton.paused) { ton.pause(); return; }
@@ -88,16 +93,41 @@ function spiele(t) {
 }
 function still() { ton.pause(); if (laeuft) { laeuft = null; ton.removeAttribute("src"); ton.load(); } malen(); }
 ["play", "pause", "waiting", "playing", "timeupdate", "ended", "error"].forEach(e => ton.addEventListener(e, () => { if (e === "error" && laeuft) laeuft.fehlt = true; if (e === "ended") ton.currentTime = 0; malen(); }));
+/* ---------- Oberfläche, fest auf der Seite (ein) oder als Fenster ---------- */
+const ERST = 12;   // so viele Tiere zeigt die Themenseite, bis alle verlangt werden
+function css() { for (const h of ["css/pflanzenfotos.css", "css/artenstimmen.css"]) if (!document.querySelector(`link[href="${h}"]`)) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = h; document.head.appendChild(l); } }
+function flaeche(el, ein, S) {
+let lauf = 0, Zs = null, nimmt = null;
+const $ = s => el.querySelector(s);
+css(); el.classList.add("ast");
+el.innerHTML = `<div class="pfo${ein ? " ein" : ""}" ${ein ? "" : `role="dialog" aria-modal="true" aria-label="${esc(S.knopf)}"`}>
+    <header class="pfo-kopf">${ein ? "" : `<h2 class="pfo-titel">${IC.ton}<span>${esc(S.knopf)}</span></h2>`}
+      <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="${esc(S.tier)} suchen" aria-label="${esc(S.tier)} suchen, deutscher oder lateinischer Name"><button class="pfo-los">Suchen</button></form>
+      ${ein ? "" : `<button class="pfo-zu" type="button" data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>`}</header>
+    <div class="pfo-chips" role="group" aria-label="Lebensraum"></div>
+    <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
+    <div class="pfo-gross" hidden></div>
+    <footer class="pfo-fuss"><span>Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: <a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto und jeder Aufnahme</span></footer>
+  </div>`;
+el.addEventListener("click", klick);
+$(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); if (!Zs?.alle.length) return; const q = $(".pfo-suche input").value.trim(); if (q.length < 2) return $(".pfo-suche input").focus(); if (matchMedia("(hover:none)").matches) $(".pfo-suche input").blur(); suche(q); });
+$(".pfo-suche input").addEventListener("input", e => { if (!Zs?.alle.length) return; const q = e.target.value.trim(); if (!q) gruppe(Zs.g); else if (q.length > 1) { const l = eigene(q); if (l.length) { zurueck(false); lauf++; chips(null); zeigeListe(l); } } });
+el.addEventListener("input", e => { if (!e.target.matches(".ast-ton input") || !isFinite(ton.duration)) return; ton.currentTime = e.target.value / 1000 * ton.duration; });
+el.addEventListener("error", e => { if (e.target.matches?.("img")) e.target.closest(".pfo-bild, .pfo-buehne, .pfo-streifen button")?.classList.add("fehlt"); }, true);
+let x0 = null;   // Wischen in der Großansicht
+el.addEventListener("touchstart", e => { x0 = e.touches.length === 1 && e.target.closest(".pfo-buehne") ? e.touches[0].clientX : null; }, { passive: true });
+el.addEventListener("touchend", e => { if (x0 == null || !Zs?.art?.fotos) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 45) blaettern(d < 0 ? 1 : -1); }, { passive: true });
+
 function malen() {
-  if (!el || el.hidden) return;
+  if (!Zs) return;
   const an = laeuft && !ton.paused && !laeuft.fehlt;
   el.querySelectorAll("[data-ton]").forEach(k => {
-    const t = tonVon(k), mein = !!t && t === laeuft, zeile = k.closest(".ast-ton");
+    const t = tonVon(k), mein = t === laeuft, zeile = k.closest(".ast-ton"); if (!t) return;
     const auf = mein && an;
     if (k.dataset.an !== String(auf)) { k.dataset.an = auf; k.innerHTML = auf ? IC.pause : IC.spiel; k.setAttribute("aria-label", (auf ? "Anhalten: " : "Abspielen: ") + k.dataset.was); }
     k.classList.toggle("wartet", auf && ton.readyState < 3);
-    if (!zeile) return k.classList.toggle("fehlt", !!t?.fehlt);
-    zeile.classList.toggle("an", mein && !t.fehlt); zeile.classList.toggle("fehlt", !!t?.fehlt);
+    if (!zeile) return k.classList.toggle("fehlt", !!t.fehlt);
+    zeile.classList.toggle("an", mein && !t.fehlt); zeile.classList.toggle("fehlt", !!t.fehlt);
     const l = mein && ton.duration > 0 && isFinite(ton.duration) ? ton.duration : t.s, jetzt = mein ? ton.currentTime : 0;
     zeile.querySelector(".ast-zeit").textContent = mein && jetzt ? zeit(jetzt) + " / " + zeit(l) : zeit(l);
     const r = zeile.querySelector("input"); if (document.activeElement !== r || !r.matches(":active")) r.value = l ? jetzt / l * 1000 : 0; r.style.setProperty("--p", r.value / 10 + "%");
@@ -105,48 +135,21 @@ function malen() {
 }
 const tonVon = k => { const [i, j] = k.dataset.ton.split("|"); return (i === "g" ? Zs?.art : Zs?.liste[i])?.toene?.[j]; };
 
-/* ---------- Fenster ---------- */
-let el = null, lauf = 0, Zs = null, vorher = null;
-const $ = s => el.querySelector(s);
-function bauen() {
-  for (const h of ["css/pflanzenfotos.css", "css/artenstimmen.css"]) if (!document.querySelector(`link[href="${h}"]`)) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = h; document.head.appendChild(l); }
-  el = document.createElement("div"); el.className = "overlay"; el.id = "artenstimmen"; el.hidden = true;
-  el.innerHTML = `<div class="pfo" role="dialog" aria-modal="true" aria-labelledby="astTitel">
-    <header class="pfo-kopf"><h2 id="astTitel">${IC.ton}<span></span></h2>
-      <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off"><button class="pfo-los">Suchen</button></form>
-      <button class="pfo-zu" type="button" data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button></header>
-    <div class="pfo-chips" role="group" aria-label="Lebensraum"></div>
-    <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
-    <div class="pfo-gross" hidden></div>
-    <footer class="pfo-fuss"><span>Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: <a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto und jeder Aufnahme</span></footer>
-  </div>`;
-  document.body.appendChild(el);
-  el.addEventListener("click", klick);
-  $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); const q = $(".pfo-suche input").value.trim(); if (q.length < 2) return $(".pfo-suche input").focus(); if (matchMedia("(hover:none)").matches) $(".pfo-suche input").blur(); suche(q); });
-  $(".pfo-suche input").addEventListener("input", e => { if (!Zs) return; const q = e.target.value.trim(); if (!q) gruppe(Zs.g); else if (q.length > 1) { const l = eigene(q); if (l.length) { zurueck(); lauf++; chips(null); zeigeListe(l); } } });
-  el.addEventListener("input", e => { if (!e.target.matches(".ast-ton input") || !isFinite(ton.duration)) return; ton.currentTime = e.target.value / 1000 * ton.duration; });
-  el.addEventListener("error", e => { if (e.target.matches?.("img")) e.target.closest(".pfo-bild, .pfo-buehne, .pfo-streifen button")?.classList.add("fehlt"); }, true);
-  new MutationObserver(() => { if (el.hidden && Zs) { lauf++; still(); Zs = null; vorher?.isConnected && vorher.focus({ preventScroll: true }); } }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
-}
-
-/* o: { sammlung: "voegel", thema: "sachunterricht/wald", latein, name } – mit latein gleich die Großansicht dieser Art */
-async function auf(o = {}) {
-  if (!el) bauen();
-  const s = o.sammlung || "voegel", S = SAMMLUNG[s];
-  vorher = document.activeElement; const nr = ++lauf;
-  Zs = { s, g: S.themen[o.thema] || "", alle: [], liste: [], art: null, bild: 0 };
-  $("#astTitel span").textContent = S.knopf; const ein = $(".pfo-suche input"); ein.value = ""; ein.placeholder = "Deutscher oder lateinischer Name"; ein.setAttribute("aria-label", S.tier + " suchen");
-  $(".pfo-gross").hidden = true; $(".pfo").classList.remove("mit-gross", "eine"); $(".pfo-chips").innerHTML = ""; lade();
-  el.hidden = false; $(".pfo-inhalt").focus({ preventScroll: true });
+/* o: { thema: "sachunterricht/wald", latein, name } – mit latein gleich die Großansicht dieser Art,
+   nimmt(bild): Foto auswählen statt aufs Blatt legen */
+async function start(o) {
+  const nr = ++lauf, ein0 = $(".pfo-suche input"); nimmt = o.nimmt || null;
+  Zs = { g: S.themen[o.thema] || "", alle: [], liste: [], art: null, bild: 0 }; ein0.value = "";
+  $(".pfo-gross").hidden = true; $(".pfo-gross").innerHTML = ""; $(".pfo").classList.remove("mit-gross"); $(".pfo-chips").innerHTML = ""; lade();
   let d;
-  try { d = await daten(s); } catch { if (nr === lauf) $(".pfo-inhalt").innerHTML = hinweis("Die Liste lässt sich gerade nicht laden", "", `<button type="button" class="knopf" data-neu>Noch einmal versuchen</button>`); Zs && (Zs.start = o); return; }
+  try { d = await daten(S.id); } catch { if (nr === lauf) $(".pfo-inhalt").innerHTML = hinweis("Die Liste lässt sich gerade nicht laden", "", `<button type="button" class="knopf" data-neu>Noch einmal versuchen</button>`); Zs && (Zs.start = o); return; }
   if (nr !== lauf) return;
-  Zs.alle = d.arten; Zs.gruppen = d.gruppen;
+  Zs.alle = d.arten;
   $(".pfo-chips").innerHTML = [["", "Alle"], ...d.gruppen].map(([k, n]) => `<button type="button" data-g="${esc(k)}">${esc(n)}</button>`).join("");
   gruppe(Zs.g);
   if (o.latein) {
     const a = d.arten.find(x => x.latein === o.latein); if (a) return gross(a);
-    ein.value = o.name || o.latein; lade();
+    ein0.value = o.name || o.latein; lade();
     try { const m = await holeJson(GBIF + "species/match?" + new URLSearchParams({ kingdom: "Animalia", name: o.latein })); if (nr !== lauf) return; if (!m.usageKey) throw 0; chips(null); const a = { name: o.name || o.latein, latein: o.latein, key: m.acceptedUsageKey || m.usageKey, g: [] }; zeigeListe([a]); gross(a); }
     catch { if (nr === lauf) fehler(o.name || o.latein); }
   }
@@ -158,20 +161,23 @@ const chips = g => el.querySelectorAll(".pfo-chips button").forEach(b => { const
 const eigene = q => { const w = norm(q); return Zs.alle.filter(a => norm(a.name).includes(w) || norm(a.latein).includes(w)).sort((a, b) => norm(b.name).startsWith(w) - norm(a.name).startsWith(w)); };
 
 function zeigeListe(l) {
-  Zs.liste = l; const box = $(".pfo-inhalt"); box.scrollTop = 0;
-  box.innerHTML = `<div class="pfo-raster">${l.map((a, i) => { const f = a.fotos?.[0], t = a.toene?.[0]; return `<div class="ast-k">
-    <button type="button" class="pfo-k" data-i="${i}"><span class="pfo-bild${f ? "" : " ohne"}">${f ? `<img src="${esc(bildUrl(f, "medium"))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : IC.ton}</span><b>${esc(a.name)}</b><i>${esc(a.latein)}</i></button>
-    ${t ? `<button type="button" class="ast-spiel" data-ton="${i}|0" data-was="${esc(a.name)}, ${esc(t.art)}"></button>` : ""}</div>`; }).join("")}</div>`;
+  Zs.liste = l; const box = $(".pfo-inhalt"), kurz = ein && l.length > ERST + 3 && !Zs.ganz; box.scrollTop = 0;
+  box.innerHTML = `<div class="pfo-raster">${l.slice(0, kurz ? ERST : l.length).map(karte).join("")}</div>${kurz ? `<button type="button" class="knopf pfo-mehr">Alle ${l.length} ${esc(S.tiere)} zeigen</button>` : ""}`;
   malen();
 }
-function gruppe(g) { lauf++; zurueck(); still(); Zs.g = g; $(".pfo-suche input").value = ""; chips(g); zeigeListe(g ? Zs.alle.filter(a => a.g.includes(g)) : Zs.alle); }
+const karte = (a, i) => { const f = a.fotos?.[0], t = a.toene?.[0], an = f && !nimmt && Fremdbild.istDrauf(alsFremd(a, f)); return `<div class="ast-k">
+    <button type="button" class="pfo-k" data-i="${i}"><span class="pfo-bild${f ? "" : " ohne"}">${f ? `<img src="${esc(bildUrl(f, "medium"))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : IC.ton}</span><b>${esc(a.name)}</b><i>${esc(a.latein)}</i></button>
+    ${f ? `<button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${an ? "Auf dem Arbeitsblatt" : nehmText()}" aria-label="${esc(a.name)}: ${an ? "auf dem Arbeitsblatt" : nehmText()}">${an ? IC.haken : IC.blatt}</button>` : ""}
+    ${t ? `<button type="button" class="ast-spiel" data-ton="${i}|0" data-was="${esc(a.name)}, ${esc(t.art)}"></button>` : ""}</div>`; };
+const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
+function gruppe(g) { lauf++; zurueck(false); still(); Zs.g = g; $(".pfo-suche input").value = ""; chips(g); zeigeListe(g ? Zs.alle.filter(a => a.g.includes(g)) : Zs.alle); }
 async function suche(q) {
-  zurueck(); still(); chips(null); const nr = ++lauf, l = eigene(q);
+  zurueck(false); still(); chips(null); const nr = ++lauf, l = eigene(q);
   if (l.length) { zeigeListe(l); if (l.length === 1) gross(l[0]); return; }
   lade();
   try {
-    const f = await fremde(q); if (nr !== lauf) return;
-    if (!f.length) { $(".pfo-inhalt").innerHTML = hinweis(`Kein ${esc(SAMMLUNG[Zs.s].tier)} mit dem Namen „${esc(q)}“ gefunden`, "Versuch es mit einem Teil des Namens oder mit dem lateinischen Namen."); return; }
+    const f = await fremde(q, S); if (nr !== lauf) return;
+    if (!f.length) { $(".pfo-inhalt").innerHTML = hinweis(`Kein ${esc(S.tier)} mit dem Namen „${esc(q)}“ gefunden`, "Versuch es mit einem Teil des Namens oder mit dem lateinischen Namen."); return; }
     zeigeListe(f); if (f.length === 1) gross(f[0]);
   } catch { if (nr === lauf) fehler(q); }
 }
@@ -181,7 +187,7 @@ async function gross(a) {
   if (Zs.art !== a) still();
   Zs.art = a; Zs.bild = 0; const g = $(".pfo-gross");
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo-inhalt").scrollTop && (Zs.y = $(".pfo-inhalt").scrollTop);
-  const kopf = `<button type="button" class="pfo-zurueck">${IC.links}Alle Vögel</button><h3>${esc(a.name)}</h3><i>${esc(a.latein)}</i>`.replace("Alle Vögel", Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + (Zs.s === "voegel" ? "Vögel" : "Tiere"));
+  const kopf = `<button type="button" class="pfo-zurueck">${IC.links}${Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + esc(S.tiere)}</button><h3>${esc(a.name)}</h3><i>${esc(a.latein)}</i>`;
   if (!a.toene || !a.fotos) {
     g.innerHTML = `<div class="pfo-buehne"></div><aside class="pfo-seite">${kopf}<p role="status">Fotos und Aufnahmen werden gesucht …</p></aside>`;
     try { await nachladen(a); } catch { if (Zs?.art === a) $(".pfo-seite p").outerHTML = `<p>Die Suche antwortet gerade nicht.</p><div class="pfo-tun"><button type="button" class="knopf" data-wieder>Noch einmal versuchen</button></div>`; return; }
@@ -190,13 +196,41 @@ async function gross(a) {
   const viele = a.fotos.length > 1; let art = "";
   g.innerHTML = `<div class="pfo-buehne">${a.fotos.length ? `<img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span>
       ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button>` : ""}<span class="ast-foto"></span>` : `<span class="pfo-fehlt da">Kein freies Foto gefunden</span>`}</div>
-    <aside class="pfo-seite">${kopf}
+    <aside class="pfo-seite">${kopf}${a.fotos.length ? `<div class="pfo-tun"><span class="pfo-ab"></span></div>` : ""}
       <div class="ast-toene">${a.toene.map((t, j) => { const neu = t.art !== art; art = t.art; return `${neu ? `<h4>${esc(t.art)}</h4>` : ""}<div class="ast-ton"><button type="button" data-ton="g|${j}" data-was="${esc(t.art)}, ${esc(t.w)}"></button>
         <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei xeno-canto öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
         <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || `<p>Keine passende Aufnahme gefunden.</p>`}</div>
       ${viele ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join("")}</div>` : ""}</aside>`;
   if (a.fotos.length) zeigeBild(); malen();
   $(".pfo-zurueck").focus({ preventScroll: true });
+  if (ein) { const o = g.getBoundingClientRect().top; if (o < 130 || o > innerHeight - 200) el.scrollIntoView({ block: "center" }); }
+}
+/* Aufnahme für die Tafel: die zuletzt gehörte dieser Art, sonst die erste */
+const tonDazu = a => a.toene?.includes(Zs.gehoert) ? Zs.gehoert : a.toene?.[0];
+function zeigeAb() {
+  const a = Zs.art, an = !nimmt && Fremdbild.istDrauf(alsFremd(a, a.fotos[Zs.bild]));
+  $(".pfo-ab").innerHTML = (an ? `<span class="pfo-drauf" role="status">${IC.haken}Auf dem Arbeitsblatt</span><a class="knopf" href="#/arbeitsblatt">Öffnen</a>`
+    : `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>${nehmText()}</span></button>`)
+    + (nimmt ? "" : `<button type="button" class="knopf pfo-tafel" data-tafel data-tip="${a.toene.length ? "Foto mit der zuletzt gehörten Aufnahme" : "Foto"}">${window.TafelBild.IC}<span>An die Tafel</span></button>`);
+}
+/* Der Knopf zeigt, was gerade passiert; der Zustand am Ende kommt aus dem Blatt selbst */
+async function nimm(k, a, j) {
+  const f = alsFremd(a, a.fotos[j], tonDazu(a)), klein = k.classList.contains("pfo-plus"), tafel = k.matches("[data-tafel]");
+  if (!nimmt && !tafel && Fremdbild.istDrauf(f)) { if (klein) gross(a); return; }
+  if (nimmt) { nimmt(f); return; }
+  const nr = lauf; k.disabled = true; k.classList.add("laeuft"); if (!klein) k.querySelector("span").textContent = "Wird geholt …";
+  try {
+    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs?.art === a) { const quelle = location.hash; still(); if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
+    await Fremdbild.aufsBlatt(f);
+    if (nr !== lauf || !Zs) return;
+    const i = Zs.liste.indexOf(a), kn = j === 0 && $(`.pfo-plus[data-nimm="${i}"]`);
+    if (kn) kn.closest(".ast-k").outerHTML = karte(a, i);
+    if (Zs.art === a && Zs.bild === j) zeigeAb();
+    malen();
+  } catch (e) {
+    console.error(e); if (!k.isConnected) return;
+    k.disabled = false; k.classList.remove("laeuft"); if (klein) k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; else k.querySelector("span").textContent = "Noch einmal versuchen";
+  }
 }
 function zeigeBild() {
   const a = Zs.art, f = a.fotos[Zs.bild], img = $(".pfo-buehne img");
@@ -204,13 +238,14 @@ function zeigeBild() {
   img.src = bildUrl(f, "medium"); img.alt = `${a.name}, Foto ${Zs.bild + 1}`;   // klein sofort, groß sobald geladen
   const v = new Image(); v.referrerPolicy = "no-referrer"; v.onload = () => { if (Zs?.art === a && a.fotos[Zs.bild] === f) { img.src = v.src; $(".pfo-buehne").classList.remove("fehlt"); } }; v.src = bildUrl(f, "large");
   $(".ast-foto").innerHTML = `<a href="${esc(web(f.o))}" target="_blank" rel="noopener noreferrer">Foto: ${esc(f.w)}, ${esc(f.l)}</a><button type="button" data-kopie="f" aria-label="Quelle des Fotos kopieren" data-tip="Quelle kopieren">${IC.kopie}</button>`;
-  el.querySelectorAll(".pfo-streifen button").forEach((x, j) => x.classList.toggle("an", j === Zs.bild));
+  el.querySelectorAll(".pfo-streifen button").forEach((x, j) => x.classList.toggle("an", j === Zs.bild)); zeigeAb();
 }
 function blaettern(s) { const l = Zs.art.fotos.length; if (l < 2) return; Zs.bild = (Zs.bild + s + l) % l; zeigeBild(); }
-function zurueck() {
+function zurueck(hin = true) {
   const g = $(".pfo-gross"); if (g.hidden) return;
   const i = Zs.liste.indexOf(Zs.art); g.hidden = true; g.innerHTML = ""; $(".pfo").classList.remove("mit-gross"); Zs.art = null; still();
-  $(".pfo-inhalt").scrollTop = Zs.y || 0; Zs.y = 0; $(`.pfo-k[data-i="${i}"]`)?.focus({ preventScroll: true });
+  $(".pfo-inhalt").scrollTop = Zs.y || 0; Zs.y = 0; if (!hin) return;
+  const k = $(`.pfo-k[data-i="${i}"]`); k?.focus({ preventScroll: true }); if (ein) k?.scrollIntoView({ block: "nearest" });
 }
 const heute = () => new Date().toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
 const quelle = (a, x, was) => `${was}: ${a.name} (${a.latein}). ${x.w}, ${was === "Foto" ? "iNaturalist" : "xeno-canto"}, ${x.l}. ${x.o} (abgerufen am ${heute()})`;
@@ -223,8 +258,12 @@ async function kopieren(k) {
 
 function klick(e) {
   const t = e.target, b = s => t.closest(s); let k;
-  if (t === el || b(".pfo-zu")) el.hidden = true;
-  else if (k = b("[data-ton]")) { const x = tonVon(k); x && spiele(x); }
+  if (!ein && (t === el || b(".pfo-zu, .pfo-ab a"))) el.hidden = true;
+  else if (k = b("[data-ton]")) { const x = tonVon(k); if (x) { if (k.dataset.ton[0] === "g" || k.closest(".ast-k")) Zs.gehoert = x; spiele(x); } }
+  else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, Zs.liste[+k.dataset.nimm], 0) : nimm(k, Zs.art, Zs.bild);
+  else if (k = b("[data-tafel]")) nimm(k, Zs.art, Zs.bild);
+  else if (b(".pfo-mehr")) { Zs.ganz = true; zeigeListe(Zs.liste); $(`.pfo-k[data-i="${ERST}"]`)?.focus({ preventScroll: true }); }
+  else if (ein && b(".pfo-buehne img")) window.Portal.lupe(bildUrl(Zs.art.fotos[Zs.bild], "large"), Zs.art.name);
   else if (k = b("[data-g]")) gruppe(k.dataset.g);
   else if (k = b(".pfo-k[data-i]")) gross(Zs.liste[+k.dataset.i]);
   else if (b(".pfo-zurueck")) Zs.liste.length > 1 ? zurueck() : gruppe(Zs.g);
@@ -233,34 +272,63 @@ function klick(e) {
   else if (k = b("[data-kopie]")) kopieren(k);
   else if (k = b("[data-nochmal]")) suche(k.dataset.nochmal);
   else if (b("[data-wieder]")) gross(Zs.art);
-  else if (b("[data-neu]")) auf(Zs.start);
+  else if (b("[data-neu]")) start(Zs.start);
 }
+/* true = Taste verbraucht */
+function taste(e) {
+  const offen = !$(".pfo-gross").hidden, pfeil = e.key === "ArrowLeft" || e.key === "ArrowRight";
+  if (offen && pfeil && !e.target.matches?.("input") && Zs.art?.fotos && (!ein || $(".pfo-gross").matches(":hover, :focus-within"))) { blaettern(e.key === "ArrowRight" ? 1 : -1); return true; }
+  if (e.key === "Escape" && offen && (!ein || $(".pfo-gross").matches(":focus-within"))) { zurueck(); return true; }
+  return false;
+}
+return { el, S, start, malen, taste, ende: () => { lauf++; still(); Zs = null; }, laeuft: () => !!Zs };
+}
+
+/* ---------- Als Fenster ---------- */
+let fenster = null, plaetze = [], vorher = null, beiZu = null;
+/* o: { sammlung: "voegel", … } und alles, was start() kennt */
+function auf(o = {}) {
+  const S = SAMMLUNG[o.sammlung || "voegel"];
+  if (fenster?.S !== S) {
+    fenster?.el.remove();
+    const el = document.createElement("div"); el.className = "overlay"; el.id = "artenstimmen"; el.hidden = true; document.body.appendChild(el);
+    const f = fenster = flaeche(el, false, S);
+    new MutationObserver(() => { if (!el.hidden || !f.laeuft()) return; f.ende(); beiZu?.(); beiZu = null; vorher?.isConnected && vorher.focus({ preventScroll: true }); }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
+  }
+  still(); vorher = document.activeElement; fenster.el.hidden = false; fenster.start(o);
+  fenster.el.querySelector(".pfo-inhalt").focus({ preventScroll: true });
+}
+/* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
+const waehlen = sammlung => new Promise(ok => { auf({ sammlung, nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
+
+/* ---------- Auf der Themenseite, eigener Abschnitt unter „Bilder“ ---------- */
+function einbau(el, thema) {
+  const S = SAMMLUNG[el.dataset.sammlung], p = flaeche(el, true, S);
+  plaetze = plaetze.filter(x => x.el.isConnected); plaetze.push(p);
+  const b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
+  b.observe(el);
+  /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten */
+  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
+  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.ton + `<span>${S.knopf}</span>`; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
+}
+addEventListener("hashchange", still);
+
 /* Vor den Tasten der Seite: Esc (auch die Zurück-Taste) schließt erst die Großansicht, ←/→ blättert durch die Fotos */
 document.addEventListener("keydown", e => {
-  if (!el || el.hidden || !Zs) return;
-  const offen = !$(".pfo-gross").hidden;
-  if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); offen ? zurueck() : el.hidden = true; }
-  else if (offen && (e.key === "ArrowLeft" || e.key === "ArrowRight") && !e.target.matches?.("input") && Zs.art?.fotos) { e.preventDefault(); e.stopImmediatePropagation(); blaettern(e.key === "ArrowRight" ? 1 : -1); }
-  else if (e.key === "Tab") {   // im Fenster bleiben
-    const l = [...el.querySelectorAll("a[href], button, input")].filter(x => !x.disabled && x.getClientRects().length), i = l.indexOf(document.activeElement);
-    if (e.shiftKey && i <= 0) { e.preventDefault(); l.at(-1)?.focus(); } else if (!e.shiftKey && i === l.length - 1) { e.preventDefault(); l[0]?.focus(); }
-  }
+  if (fenster && !fenster.el.hidden) {
+    const el = fenster.el;
+    if (fenster.taste(e)) e.preventDefault();
+    else if (e.key === "Escape") { e.preventDefault(); el.hidden = true; }
+    else if (e.key === "Tab") {   // im Fenster bleiben
+      const l = [...el.querySelectorAll("a[href], button, input")].filter(x => !x.disabled && x.getClientRects().length && getComputedStyle(x).visibility !== "hidden"), i = l.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); l.at(-1)?.focus(); } else if (!e.shiftKey && i === l.length - 1) { e.preventDefault(); l[0]?.focus(); }
+    }
+    e.stopImmediatePropagation();   // sonst löscht z. B. die Rücktaste den gewählten Baustein im Blatt dahinter
+  } else if (!document.querySelector(".overlay:not([hidden])")) { const p = plaetze.find(x => x.el.isConnected && x.laeuft() && x.taste(e)); if (p) { e.preventDefault(); e.stopImmediatePropagation(); } }
 }, true);
-let x0 = null;
-document.addEventListener("touchstart", e => { x0 = e.touches.length === 1 && e.target.closest?.("#artenstimmen .pfo-buehne") ? e.touches[0].clientX : null; }, { passive: true });
-document.addEventListener("touchend", e => { if (x0 == null || !Zs?.art?.fotos) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 45) blaettern(d < 0 ? 1 : -1); }, { passive: true });
 
-/* ---------- Einstiege ---------- */
-/* Themenseite: Knopf neben der Überschrift „Sachinfo“, bei Pflanzenthemen neben „Pflanzenfotos“ */
-function themenKnopf(key) {
-  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2'); if (!h) return;
-  for (const [s, S] of Object.entries(SAMMLUNG)) {
-    if (!(key in S.themen) || h.querySelector(`[data-stimmen="${s}"]`)) continue;
-    const b = document.createElement("button"); b.type = "button"; b.className = "knopf pfo-knopf"; b.dataset.stimmen = s; b.dataset.tip = S.tip;
-    b.innerHTML = IC.ton + `<span>${S.knopf}</span>`; b.onclick = () => auf({ sammlung: s, thema: key }); h.appendChild(b);
-  }
-}
 /* Steckbrief: lateinischer Name (Gattung und Art), wenn das Tier zu einer Sammlung gehört, sonst leer */
 const suchwort = a => /^Vögel$/.test(a.gruppe || "") && a.latein ? a.latein.split(/[,(]/)[0].trim().split(/\s+/).slice(0, 2).join(" ") : "";
-return { auf, themenKnopf, suchwort, SAMMLUNG };
+for (const [id, S] of Object.entries(SAMMLUNG)) { S.id = id; window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC.ton, da: () => true, waehlen: () => waehlen(id) }); }
+return { auf, waehlen, einbau, suchwort, SAMMLUNG };
 })();

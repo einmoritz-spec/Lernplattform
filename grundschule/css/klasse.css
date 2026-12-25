@@ -1203,6 +1203,8 @@ body.kw-stift-an:not(.kw-stift-hand) :is(.kw-feld-kopf,.kw-dock,.kw-mini-timer){
 .kw-bi-rahmen.weich{transition:transform .35s cubic-bezier(.3,.7,.2,1)}
 .kw-bild.gezoomt .kw-bi-rahmen{cursor:grab}
 .kw-bi-rahmen>img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.kw-bi-nachweis{position:absolute;right:0;bottom:0;padding:2px 8px;border-radius:7px 0 6px 0;background:rgba(20,24,32,.6);color:#fff;font:600 12px Nunito,sans-serif;pointer-events:none}
+.kw-bi-quellen .kw-knopf svg{flex:none}
 .kw-bi-titel{font:800 13.5px Nunito,sans-serif;color:var(--grau);max-width:min(46cqw,520px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 4px}
 .kw-bi-quellen{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .kw-bi-wahl h3{font:800 12px Nunito,sans-serif;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;margin:6px 0 8px}

@@ -43,6 +43,13 @@
 .bb-kn:disabled{opacity:.35;pointer-events:none}
 .bb-kn svg{width:19px;height:19px}
 .bb-kn[data-a="kleiner"] svg{width:17px;height:17px}
+/* Fremde Sammlungen (js/fremdbild.js) */
+.bb-fremd{flex:none;display:flex;align-items:center;gap:6px;padding:8px 18px;border-bottom:1px solid var(--linie);overflow-x:auto;scrollbar-width:none}
+.bb-fremd span{font-size:13.5px;font-weight:700;color:var(--grau);white-space:nowrap;margin-right:4px}
+.bb-fremd button{display:flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:17px;font-size:14px;font-weight:700;white-space:nowrap;flex:none;color:var(--akzent);background:var(--akzent-hell)}
+.bb-fremd button:hover{filter:brightness(.97)}
+.bb-fremd svg{width:17px;height:17px}
+@media (hover:none){.bb-fremd button{height:42px;border-radius:21px}}
 
 /* Handy: wischbare Zeilen */
 .bb-zeilen{display:none}

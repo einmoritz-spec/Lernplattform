@@ -1,6 +1,6 @@
-/* Fenster „Vogelstimmen“ (js/artenstimmen.js). Rahmen, Raster und Großansicht kommen aus css/pflanzenfotos.css */
+/* „Vogelstimmen“ als Fenster und fest auf der Themenseite (js/artenstimmen.js). Rahmen, Raster und Großansicht kommen aus css/pflanzenfotos.css */
 #artenstimmen{padding:0;align-items:center;z-index:120}
-#artenstimmen svg.voll{fill:currentColor;stroke:none}
+.ast svg.voll{fill:currentColor;stroke:none}
 .ast-k{position:relative;min-width:0}
 .ast-k .pfo-k{width:100%}
 .ast-k .pfo-bild img{object-position:50% 28%}   /* bei Hochformat bleibt der Kopf im Bild */
@@ -15,8 +15,8 @@
 .pfo .ast-spiel:focus-visible{outline:0}
 .ast-spiel:focus-visible svg{outline:2.5px solid var(--akzent);outline-offset:2px}
 
-#artenstimmen .pfo-gross{grid-template-columns:minmax(0,1fr) 400px}
-#artenstimmen .pfo-seite h4{margin:18px 0 6px;font-size:13px;font-weight:800;color:var(--grau)}
+.ast .pfo-gross{grid-template-columns:minmax(0,1fr) 400px}
+.ast .pfo-seite h4{margin:18px 0 6px;font-size:13px;font-weight:800;color:var(--grau)}
 .ast-toene h4:first-child{margin-top:16px!important}
 .ast-ton{display:grid;grid-template-columns:40px minmax(0,1fr) auto 32px;align-items:center;gap:0 10px;padding:7px 4px 7px 7px;border-radius:12px}
 .ast-ton.an{background:var(--akzent-hell)}
@@ -31,7 +31,7 @@
 .ast-ton input::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--akzent);opacity:0}
 .ast-ton.an input::-webkit-slider-thumb{opacity:1}
 .ast-ton.an input::-moz-range-thumb{opacity:1}
-.ast-wer{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12.5px;line-height:1.35;color:var(--grau)}
+.ast-wer{display:block;overflow-wrap:anywhere;font-size:12.5px;line-height:1.35;color:var(--grau)}
 .ast-wer a{color:inherit}
 .ast-wer a:hover{color:var(--akzent)}
 .ast-zeit{font-size:13px;font-variant-numeric:tabular-nums;color:var(--grau)}
@@ -43,12 +43,20 @@
 .ast-foto a{padding:6px 2px 6px 11px;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ast-foto button{display:grid;place-items:center;width:32px;height:30px;flex:none;color:#fff}
 .ast-foto svg{width:15px;height:15px}
-#artenstimmen .pfo-fehlt.da{display:grid}
-.abschnitt>h2 .pfo-knopf~.pfo-knopf{margin-left:0}
+.ast .pfo-fehlt.da{display:grid}
+.ast .pfo-tun{margin-top:14px}
+.ast .pfo-plus{z-index:1}
+/* Fest auf der Themenseite */
+.ast .pfo.ein .pfo-gross{height:540px;grid-template-columns:minmax(0,1fr) 370px}
 @media (max-width:900px){
-  #artenstimmen .pfo-gross{grid-template-columns:1fr;grid-template-rows:minmax(0,40%) minmax(0,1fr)}
+  .ast .pfo-gross{grid-template-columns:1fr;grid-template-rows:minmax(0,40%) minmax(0,1fr)}
+  .ast .pfo.ein .pfo-gross{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:min(62vw,420px) auto}
   .ast-ton{grid-template-columns:44px minmax(0,1fr) auto 40px}
   .ast-ton>[data-ton]{width:44px;height:44px}
   .ast-kopie,.ast-foto button{width:40px;height:40px}
 }
-@media (max-width:900px) and (orientation:landscape){#artenstimmen .pfo-gross{grid-template-columns:minmax(0,1fr) minmax(300px,46%);grid-template-rows:minmax(0,1fr)}}
+@media (max-width:900px) and (orientation:landscape){.ast .pfo-gross{grid-template-columns:minmax(0,1fr) minmax(300px,46%);grid-template-rows:minmax(0,1fr)}}
+@media (max-width:600px){
+  .ast-spiel svg{right:auto;left:8px;bottom:8px}   /* rechts oben sitzt „Aufs Arbeitsblatt“ */
+  .ast .pfo.ein.mit-gross .pfo-kopf{display:none}
+}

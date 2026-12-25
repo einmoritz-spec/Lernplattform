@@ -1,8 +1,11 @@
-/* Pflanzenfotos: Foto-Datenbank von botanikus.de (Uwe Lochstampfer, über 9500 Fotos zu über 3500 Arten) als Fenster in der App.
+/* Pflanzenfotos: Foto-Datenbank von botanikus.de (Uwe Lochstampfer, über 9500 Fotos zu über 3500 Arten) in der App.
    Gesucht wird über den Worker (Hefte.holen → /grundschule/pflanzenfotos, siehe botanikus.js im privaten Repo), die Fotos selbst
    kommen direkt von botanikus.de. Nichts davon liegt im Repo: Das Urheberrecht bleibt beim Fotografen, Schulen dürfen die
    Bilder für rein schulische Zwecke kostenlos verwenden. Ohne Freischaltung führt die Suche auf die Seite selbst.
-   Knopf neben „Sachinfo“ auf den Pflanzenthemen (THEMEN), „Fotos“ in den Steckbriefen von Pflanzen (js/artenbrowser.js).
+   Drei Einstiege mit derselben Oberfläche (flaeche): als eigener Abschnitt unter „Bilder“ auf den Pflanzenthemen (einbau, THEMEN), als Fenster
+   aus den Steckbriefen von Pflanzen (auf, js/artenbrowser.js) und beim Einfügen eines Bilds im Arbeitsblatt und in der Tafelkarte „Bild“ (waehlen).
+   Aufs Arbeitsblatt und an die Tafel kommt ein Foto über js/fremdbild.js: eingebettet und mit Quelle. Der Worker reicht es dafür
+   durch (/grundschule/pflanzenfotos/bild), weil botanikus.de anderen Seiten das Auslesen nicht erlaubt.
    Vorschläge: „Anzeige=Suchwort“; die Suchworte sind am 25.12.2026 geprüft, jedes liefert Treffer. */
 window.Pflanzenfotos = (() => {
 "use strict";
@@ -61,7 +64,8 @@ const THEMEN = {
   "schulgarten/ernte-verwertung": mal(OBST, 6) + "|" + mal(GEMUESE, 7),
   "werken/holz-baum-brett": BAEUME,
 };
-const vorschlaege = thema => (THEMEN[thema] || "").split("|").filter(Boolean).map(x => x.split("="));
+const MISCHUNG = [FRUEH, BAEUME, WIESE, OBST, GEMUESE].map(l => mal(l, 5)).join("|");
+const vorschlaege = (thema, sonst = "") => (THEMEN[thema] || sonst).split("|").filter(Boolean).map(x => x.split("="));
 
 const IC = {
   foto: '<svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.3" cy="9.7" r="1.6"/><path d="m4 17.5 5-4.7 3.3 3 3.2-3.3 5 5"/></svg>',
@@ -70,6 +74,7 @@ const IC = {
   links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
   rechts: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
   kopie: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>',
+  blatt: '<svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/></svg>',
   haken: '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>',
   raus: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>',
 };
@@ -106,52 +111,59 @@ async function hole(q, seite = 1) {
   merk.set(k, d); return d;
 }
 
-/* ---------- Fenster ---------- */
-let el = null, lauf = 0, Zs = null, vorher = null;
-const $ = s => el.querySelector(s);
+/* ---------- Für Arbeitsblatt und Tafel (js/fremdbild.js) ---------- */
+const alsFremd = (t, b) => ({
+  id: b.gross, titel: namen(t).haupt, bq: { a: "netz", w: "Uwe Lochstampfer", l: "", u: b.gross },
+  hole: async () => { const r = await window.Hefte.holen("grundschule/pflanzenfotos/bild?" + new URLSearchParams({ u: b.gross })); if (!r.ok) throw new Error("fehler"); return r.blob(); },
+});
+
+/* ---------- Oberfläche ---------- */
 const frei = () => !!window.Hefte?.frei?.() && !!window.Hefte.holen;
 const css = () => { if (document.querySelector('link[href="css/pflanzenfotos.css"]')) return; const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/pflanzenfotos.css"; document.head.appendChild(l); };
 
-function bauen() {
-  css();
-  el = document.createElement("div"); el.className = "overlay"; el.id = "pflanzenfotos"; el.hidden = true;
-  el.innerHTML = `<div class="pfo" role="dialog" aria-modal="true" aria-labelledby="pfoTitel">
+/* el: Fenster (.overlay) oder Platz auf der Themenseite (ein = true) */
+function flaeche(el, ein) {
+let lauf = 0, Zs = null, nimmt = null;
+const $ = s => el.querySelector(s);
+css();
+el.innerHTML = `<div class="pfo${ein ? " ein" : ""}" ${ein ? "" : 'role="dialog" aria-modal="true" aria-label="Pflanzenfotos"'}>
     <header class="pfo-kopf">
-      <h2 id="pfoTitel">${IC.foto}<span>Pflanzenfotos</span></h2>
-      <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="Deutscher oder botanischer Name" aria-label="Pflanze suchen"><button class="pfo-los">Suchen</button></form>
-      <button class="pfo-zu" type="button" data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>
+      ${ein ? "" : `<h2 class="pfo-titel">${IC.foto}<span>Pflanzenfotos</span></h2>`}
+      <form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="Pflanze suchen" aria-label="Pflanze suchen, deutscher oder botanischer Name"><button class="pfo-los">Suchen</button></form>
+      ${ein ? "" : `<button class="pfo-zu" type="button" data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>`}
     </header>
-    <div class="pfo-chips" role="group" aria-label="Pflanzen zum Thema"></div>
+    <div class="pfo-chips" role="group" aria-label="Vorschläge"></div>
     <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
     <div class="pfo-gross" hidden></div>
     <footer class="pfo-fuss"><span>Fotos: © Uwe Lochstampfer, <a href="${SEITE}" target="_blank" rel="noopener noreferrer">botanikus.de</a></span><span>Für rein schulische Zwecke kostenlos</span></footer>
   </div>`;
-  document.body.appendChild(el);
-  el.addEventListener("click", klick);
-  $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); const q = $("input").value.trim(); if (q.length < 2) return $("input").focus(); if (matchMedia("(hover:none)").matches) $("input").blur(); suche(q); });
-  el.addEventListener("error", e => { if (e.target.matches?.("img")) e.target.closest(".pfo-bild, .pfo-buehne, .pfo-streifen button")?.classList.add("fehlt"); }, true);
-  new MutationObserver(() => { if (el.hidden && Zs) { lauf++; Zs = null; vorher?.isConnected && vorher.focus({ preventScroll: true }); } }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
-}
+el.addEventListener("click", klick);
+$(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); const q = $("input").value.trim(); if (q.length < 2) return $("input").focus(); if (matchMedia("(hover:none)").matches) $("input").blur(); suche(q); });
+el.addEventListener("error", e => { if (e.target.matches?.("img")) e.target.closest(".pfo-bild, .pfo-buehne, .pfo-streifen button")?.classList.add("fehlt"); }, true);
+let x0 = null;   // Wischen in der Großansicht
+el.addEventListener("touchstart", e => { x0 = e.touches.length === 1 && e.target.closest(".pfo-buehne") ? e.touches[0].clientX : null; }, { passive: true });
+el.addEventListener("touchend", e => { if (x0 == null || !Zs || Zs.akt < 0) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 45) blaettern(d < 0 ? 1 : -1); }, { passive: true });
 
-/* o: { thema: "sachunterricht/wiese" } für die Vorschläge, q: Suchwort, name: Anzeige im Suchfeld */
-function auf(o = {}) {
-  if (!el) bauen();
-  vorher = document.activeElement;
-  Zs = { v: vorschlaege(o.thema), q: "", treffer: [], seite: 1, seiten: 1, akt: -1, bild: 0 };
+/* o: { thema: "sachunterricht/wiese" } für die Vorschläge, q: Suchwort, name: Anzeige im Suchfeld,
+   nimmt(foto): Foto auswählen statt aufs Blatt legen */
+function start(o) {
+  nimmt = o.nimmt || null;
+  Zs = { v: o.nimmt ? vorschlaege(o.thema, MISCHUNG) : vorschlaege(o.thema), q: "", treffer: [], seite: 1, seiten: 1, akt: -1, bild: 0 };
   $(".pfo-chips").innerHTML = Zs.v.map(([n, q]) => `<button type="button" data-q="${esc(q)}">${esc(n)}</button>`).join("");
   $(".pfo-chips").hidden = !Zs.v.length; $(".pfo-chips").scrollLeft = 0;
   $(".pfo-gross").hidden = true; $("input").value = "";
-  el.hidden = false;
   if (o.q) suche(o.q, o.name); else if (Zs.v.length) suche(Zs.v[0][1], Zs.v[0][0]);
   else $(".pfo-inhalt").innerHTML = "";
-  matchMedia("(hover:none)").matches ? $(".pfo-inhalt").focus({ preventScroll: true }) : $("input").focus({ preventScroll: true });
 }
+const ende = () => { lauf++; Zs = null; };
 
 const hinweis = (titel, text, knoepfe) => `<div class="pfo-leer">${IC.foto}<b>${titel}</b>${text ? `<p>${text}</p>` : ""}<div>${knoepfe}</div></div>`;
 const extern = (q, text = "Bei Botanikus suchen") => `<a class="knopf" href="${esc(sucheBei(q))}" target="_blank" rel="noopener noreferrer">${esc(text)}${IC.raus}</a>`;
-const karte = (t, i) => { const n = namen(t); return `<button type="button" class="pfo-k" data-i="${i}">
+/* Knopf „Aufs Arbeitsblatt“ am Foto: j = Nummer des Fotos bei Pflanze i */
+const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
+const karte = (t, i) => { const n = namen(t), an = !nimmt && Fremdbild.istDrauf(alsFremd(t, t.bilder[0])); return `<div class="pfo-karte"><button type="button" class="pfo-k" data-i="${i}">
     <span class="pfo-bild"><img src="${esc(t.bilder[0].klein)}" alt="" loading="lazy" referrerpolicy="no-referrer">${t.bilder.length > 1 ? `<small>${IC.foto}${t.bilder.length}</small>` : ""}</span>
-    <b>${esc(n.haupt)}</b><i>${esc(t.latein)}</i></button>`; };
+    <b>${esc(n.haupt)}</b><i>${esc(t.latein.split(" (")[0])}</i></button><button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${an ? "Auf dem Arbeitsblatt" : nehmText()}" aria-label="${esc(n.haupt)}: ${an ? "auf dem Arbeitsblatt" : nehmText()}">${an ? IC.haken : IC.blatt}</button></div>`; };
 
 /* gesuchter Name zuerst („Krokus“ vor „Echter Safran“), sonst Reihenfolge der Datenbank */
 function ordnen(l, name) {
@@ -168,7 +180,7 @@ async function suche(q, name) {
   if (chip) { const c = $(".pfo-chips"); c.scrollTo({ left: chip.offsetLeft - c.clientWidth / 2 + chip.offsetWidth / 2, behavior: "smooth" }); }
   box.scrollTop = 0;
   if (!frei()) { box.innerHTML = hinweis("Hier geht es bei Botanikus weiter", "Die Suche direkt in der App gibt es auf freigeschalteten Geräten.", extern(q)); return; }
-  box.innerHTML = `<div class="pfo-raster lade" role="status" aria-label="Fotos werden gesucht">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(8)}</div>`;
+  box.innerHTML = `<div class="pfo-raster lade" role="status" aria-label="Fotos werden gesucht">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(ein ? 4 : 8)}</div>`;
   try {
     let d = await hole(q), suchwort = q;
     const strich = d.treffer.length ? "" : mitStrich(q);
@@ -211,10 +223,34 @@ function gross(i) {
       ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button><span class="pfo-nr"></span>` : ""}</div>
     <aside class="pfo-seite">${Zs.eine ? "" : `<button type="button" class="pfo-zurueck">${IC.links}Alle Treffer</button>`}
       <h3>${esc(n.haupt)}</h3><i>${esc(t.latein)}</i>${t.familie ? `<p class="pfo-fam">${esc(t.familie)}</p>` : ""}${n.auch ? `<p class="pfo-auch">auch: ${esc(n.auch)}</p>` : ""}
-      <div class="pfo-tun"><button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" data-voll target="_blank" rel="noopener noreferrer">${IC.raus}Foto öffnen</a></div>
+      <div class="pfo-tun"><span class="pfo-ab"></span><button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" data-voll target="_blank" rel="noopener noreferrer">${IC.raus}Foto öffnen</a></div>
       ${viele ? `<div class="pfo-streifen">${t.bilder.map((b, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(b.klein)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join("")}</div>` : ""}</aside>`;
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo").classList.toggle("eine", !!Zs.eine); zeigeBild();
-  $(".pfo-zurueck")?.focus({ preventScroll: true });
+  if (el.contains(document.activeElement) || !ein) $(".pfo-zurueck")?.focus({ preventScroll: true });
+}
+function zeigeAb() {
+  const t = Zs.treffer[Zs.akt], an = !nimmt && Fremdbild.istDrauf(alsFremd(t, t.bilder[Zs.bild]));
+  $(".pfo-ab").innerHTML = an ? `<span class="pfo-drauf" role="status">${IC.haken}Auf dem Arbeitsblatt</span><a class="knopf" href="#/arbeitsblatt">Öffnen</a>`
+    : `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>${nehmText()}</span></button>`;
+  if (!nimmt) $(".pfo-ab").insertAdjacentHTML("beforeend", `<button type="button" class="knopf pfo-tafel" data-tafel>${window.TafelBild.IC}<span>An die Tafel</span></button>`);
+}
+/* i, j: Pflanze und Foto. Der Knopf zeigt, was gerade passiert; der Zustand am Ende kommt aus dem Blatt selbst */
+async function nimm(k, i, j) {
+  const f = alsFremd(Zs.treffer[i], Zs.treffer[i].bilder[j]), klein = k.classList.contains("pfo-plus"), tafel = k.matches("[data-tafel]");
+  if (!nimmt && !tafel && Fremdbild.istDrauf(f)) { if (klein) gross(i); return; }
+  const nr = lauf; k.disabled = true; k.classList.add("laeuft"); if (!klein) k.querySelector("span").textContent = "Wird geholt …";
+  try {
+    if (nimmt) { nimmt(f); return; }
+    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs.akt === i) { const quelle = location.hash; if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
+    await Fremdbild.aufsBlatt(f);
+    if (nr !== lauf) return;
+    const kn = $(`.pfo-plus[data-nimm="${i}"]`);
+    if (j === 0 && kn) { kn.disabled = false; kn.className = "pfo-plus an"; kn.innerHTML = IC.haken; kn.dataset.tip = "Auf dem Arbeitsblatt"; kn.setAttribute("aria-label", namen(Zs.treffer[i]).haupt + ": auf dem Arbeitsblatt"); }
+    if (Zs.akt === i && Zs.bild === j) zeigeAb();
+  } catch (e) {
+    console.error(e); if (!k.isConnected) return;
+    k.disabled = false; k.classList.remove("laeuft"); if (klein) k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; else k.querySelector("span").textContent = "Noch einmal versuchen";
+  }
 }
 function zeigeBild() {
   const t = Zs.treffer[Zs.akt], b = t.bilder[Zs.bild], img = $(".pfo-buehne img"), n = namen(t);
@@ -222,10 +258,10 @@ function zeigeBild() {
   /* das kleine Bild steht sofort da, das große ersetzt es, sobald es geladen ist */
   img.src = b.klein; img.alt = `${n.haupt} (${t.latein}), Foto ${Zs.bild + 1}`;
   const v = new Image(); v.referrerPolicy = "no-referrer"; v.onload = () => { if (Zs && Zs.akt >= 0 && Zs.treffer[Zs.akt]?.bilder[Zs.bild] === b) { img.src = b.gross; $(".pfo-buehne").classList.remove("fehlt"); } }; v.src = b.gross;
-  $("[data-voll]").href = b.gross;
+  $("[data-voll]").href = b.gross; zeigeAb();
   if ($(".pfo-nr")) $(".pfo-nr").textContent = `${Zs.bild + 1} / ${t.bilder.length}`;
   const s = $(".pfo-streifen");
-  s?.querySelectorAll("button").forEach((x, j) => { x.classList.toggle("an", j === Zs.bild); if (j === Zs.bild && !matchMedia("(max-width:900px)").matches) x.scrollIntoView({ block: "nearest", inline: "nearest" }); });
+  s?.querySelectorAll("button").forEach((x, j) => { x.classList.toggle("an", j === Zs.bild); if (j === Zs.bild && !ein && !matchMedia("(max-width:900px)").matches) x.scrollIntoView({ block: "nearest", inline: "nearest" }); });
 }
 function blaettern(s) { const l = Zs.treffer[Zs.akt].bilder.length; if (l < 2) return; Zs.bild = (Zs.bild + s + l) % l; zeigeBild(); }
 function zurueck() {
@@ -246,40 +282,71 @@ async function kopieren(k) {
 
 function klick(e) {
   const t = e.target, b = s => t.closest(s);
-  if (t === el || b(".pfo-zu")) { el.hidden = true; return; }
+  if (!ein && (t === el || b(".pfo-zu, .pfo-ab a"))) { el.hidden = true; return; }
   let k;
   if (k = b(".pfo-chips button")) suche(k.dataset.q, k.textContent);
   else if (k = b(".pfo-k[data-i]")) gross(+k.dataset.i);
+  else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, +k.dataset.nimm, 0) : nimm(k, Zs.akt, Zs.bild);
+  else if (k = b("[data-tafel]")) nimm(k, Zs.akt, Zs.bild);
   else if (k = b(".pfo-mehr")) mehr(k);
+  else if (ein && b(".pfo-buehne img")) { const f = Zs.treffer[Zs.akt]; window.Portal.lupe(f.bilder[Zs.bild].gross, namen(f).haupt); }
   else if (b("[data-nochmal]")) suche(Zs.q, $("input").value);
   else if (b(".pfo-zurueck")) zurueck();
   else if (k = b("[data-s]")) blaettern(+k.dataset.s);
   else if (k = b("[data-b]")) { Zs.bild = +k.dataset.b; zeigeBild(); }
   else if (k = b("[data-kopie]")) kopieren(k);
 }
+/* true = Taste verbraucht */
+function taste(e) {
+  const offen = !$(".pfo-gross").hidden, pfeil = e.key === "ArrowLeft" || e.key === "ArrowRight";
+  if (offen && pfeil && !e.target.matches?.("input") && (!ein || $(".pfo-gross").matches(":hover, :focus-within"))) { blaettern(e.key === "ArrowRight" ? 1 : -1); return true; }
+  if (e.key === "Escape" && offen && !Zs.eine && (!ein || $(".pfo-gross").matches(":focus-within"))) { zurueck(); return true; }
+  return false;
+}
+return { el, start, ende, taste, laeuft: () => !!Zs };
+}
+
+/* ---------- Als Fenster ---------- */
+let fenster = null, vorher = null, beiZu = null;
+function auf(o = {}) {
+  if (!fenster) {
+    const el = document.createElement("div"); el.className = "overlay"; el.id = "pflanzenfotos"; el.hidden = true; document.body.appendChild(el);
+    fenster = flaeche(el, false);
+    new MutationObserver(() => { if (!el.hidden || !fenster.laeuft()) return; fenster.ende(); beiZu?.(); beiZu = null; vorher?.isConnected && vorher.focus({ preventScroll: true }); }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
+  }
+  vorher = document.activeElement; const el = fenster.el;
+  el.hidden = false; fenster.start(o);
+  el.querySelector(matchMedia("(hover:none)").matches ? ".pfo-inhalt" : "input").focus({ preventScroll: true });
+}
+/* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
+const waehlen = () => new Promise(ok => { auf({ nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
+
+/* ---------- Auf der Themenseite, eigener Abschnitt unter „Bilder“ ---------- */
+let platz = null;
+function einbau(el, thema) {
+  platz = flaeche(el, true);
+  const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
+  b.observe(el);
+  /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten zu den Fotos */
+  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
+  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.foto + "<span>Pflanzenfotos</span>"; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
+}
+
 /* Vor den Tasten der Seite: Esc (auch die Zurück-Taste) schließt erst die Großansicht, ←/→ blättert */
 document.addEventListener("keydown", e => {
-  if (!el || el.hidden || !Zs) return;
-  const offen = !$(".pfo-gross").hidden;
-  if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); offen && !Zs.eine ? zurueck() : el.hidden = true; }
-  else if (offen && (e.key === "ArrowLeft" || e.key === "ArrowRight") && !e.target.matches?.("input")) { e.preventDefault(); e.stopImmediatePropagation(); blaettern(e.key === "ArrowRight" ? 1 : -1); }
-  else if (e.key === "Tab") {   // im Fenster bleiben
-    const l = [...el.querySelectorAll("a[href], button, input")].filter(x => !x.disabled && x.getClientRects().length && getComputedStyle(x).visibility !== "hidden"), i = l.indexOf(document.activeElement);
-    if (e.shiftKey && i <= 0) { e.preventDefault(); l.at(-1)?.focus(); } else if (!e.shiftKey && i === l.length - 1) { e.preventDefault(); l[0]?.focus(); }
-  }
+  if (fenster && !fenster.el.hidden) {
+    const el = fenster.el;
+    if (fenster.taste(e)) e.preventDefault();
+    else if (e.key === "Escape") { e.preventDefault(); el.hidden = true; }
+    else if (e.key === "Tab") {   // im Fenster bleiben
+      const l = [...el.querySelectorAll("a[href], button, input")].filter(x => !x.disabled && x.getClientRects().length && getComputedStyle(x).visibility !== "hidden"), i = l.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); l.at(-1)?.focus(); } else if (!e.shiftKey && i === l.length - 1) { e.preventDefault(); l[0]?.focus(); }
+    }
+    e.stopImmediatePropagation();   // sonst löscht z. B. die Rücktaste den gewählten Baustein im Blatt dahinter
+  } else if (platz?.el.isConnected && platz.laeuft() && !document.querySelector(".overlay:not([hidden])") && platz.taste(e)) { e.preventDefault(); e.stopImmediatePropagation(); }
 }, true);
-/* Wischen in der Großansicht */
-let x0 = null;
-document.addEventListener("touchstart", e => { x0 = e.touches.length === 1 && e.target.closest?.(".pfo-buehne") ? e.touches[0].clientX : null; }, { passive: true });
-document.addEventListener("touchend", e => { if (x0 == null || !Zs || Zs.akt < 0) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 45) blaettern(d < 0 ? 1 : -1); }, { passive: true });
 
-/* ---------- Einstiege ---------- */
-/* Themenseite: Knopf neben der Überschrift „Sachinfo“ */
-function themenKnopf(key) {
-  const h = THEMEN[key] && document.querySelector('.abschnitt[data-key="sachinfo"]>h2'); if (!h || h.querySelector(".pfo-knopf")) return;
-  const b = document.createElement("button"); b.type = "button"; b.className = "knopf pfo-knopf"; b.innerHTML = IC.foto + "<span>Pflanzenfotos</span>";
-  b.dataset.tip = "Foto-Datenbank von botanikus.de"; b.onclick = () => auf({ thema: key }); h.appendChild(b);
-}
+/* ---------- Steckbriefe ---------- */
 /* Steckbrief einer Pflanze: Suchwort aus dem botanischen Namen (Gattung und Art), sonst leer */
 const PFLANZE = /^Pflanzen$|bäume|getreide|nutzpflanzen|grünland|ackerkräuter|gemüse|kohl und|^obst$|wein und|blumen|beeren|baumobst|ureinwohner|stauden|kräuter|giftpflanzen/i;
 function suchwort(a) {
@@ -288,5 +355,6 @@ function suchwort(a) {
   const w = a.latein.split(/[,(]/)[0].replace(/\b(spec|sect|spp|sp)\b\.?|[×]|\bx\b/g, " ").trim().split(/\s+/);
   return /[×]|\bx\b/.test(a.latein) ? w[0] : w.slice(0, 2).join(" ");
 }
-return { auf, themenKnopf, suchwort, vorschlaege, THEMEN, mitStrich, namen };
+window.Fremdbild.anmelden({ id: "pflanzenfotos", name: "Pflanzenfotos", ic: IC.foto, da: frei, waehlen });
+return { auf, waehlen, einbau, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
 })();
