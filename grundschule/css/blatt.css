@@ -194,7 +194,7 @@ body.ab-zieht,body.ab-zieht *{cursor:grabbing!important;user-select:none}
 .ab-meldung.weg{opacity:0}
 
 /* geteilte Ansicht: nur Logo, Werkzeuge und Blatt */
-body.ab-geteilt #reiter,body.ab-geteilt .knoepfe,body.ab-geteilt .land-knopf{visibility:hidden}
+body.ab-geteilt #reiter,body.ab-geteilt .knoepfe{visibility:hidden}
 body.ab-geteilt .ab-editor,body.ab-geteilt .ab-editor.bib-zu,body.ab-geteilt .ab-editor.eig-zu{grid-template-columns:1fr}
 body.ab-geteilt .ab-bib,body.ab-geteilt .ab-eig{display:none}
 body.ab-geteilt .ab-bs{cursor:default}

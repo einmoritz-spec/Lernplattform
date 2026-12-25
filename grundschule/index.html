@@ -28,6 +28,7 @@
 <link rel="stylesheet" href="css/mobil.css">
 <link rel="stylesheet" href="css/dunkel.css">
 <link rel="stylesheet" href="css/hintergrund.css">
+<link rel="stylesheet" href="css/thema-navigation.css">
 <script src="js/frueh-kopf.js"></script>
 </head>
 <body>
@@ -36,23 +37,21 @@
   <div class="kopf-zeile">
     <div class="logo-wahl">
       <a href="#/" class="logo fw-marke" data-fachwahl aria-label="Startseite"><svg aria-hidden="true" viewBox="0 0 32 32" style="stroke:none"><rect width="32" height="32" rx="9" fill="#2d6cdf"/><g transform="rotate(45 16 16)"><rect x="13" y="5" width="6" height="16" rx="1" fill="#fff"/><rect x="13" y="5" width="6" height="3.2" rx="1" fill="#f6c445"/><path d="M13 21h6l-3 5.5z" fill="#fff"/><path d="M15 24.2h2l-1 1.9z" fill="#0f172a"/></g></svg><span>Grundschule</span></a>
-      <button class="land-knopf" id="landKnopf" aria-haspopup="true"><span id="landKurz"></span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg></button>
-      <div class="land-menue" id="landMenue" hidden></div>
     </div>
     <nav class="reiter" id="reiter"></nav>
     <div class="knoepfe">
       <a class="blatt-chip" id="blattChip" href="#/arbeitsblatt" data-tip="Arbeitsblatt weiterbearbeiten" hidden><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg><span id="blattChipName"></span><b id="blattChipZahl"></b></a>
-      <button data-tip="Klassenwerkzeuge (k)" id="kKlasse"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M7 8l3 3 3-2 4 3"/></svg></button>
       <button data-tip="Suche (f)" id="kSuche"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
-      <button data-gs-dunkel data-tip="Dunkler Modus (d)" aria-label="Dunkler Modus"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
       <button data-tip="Menü" id="kMenue" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="menue-punkt" id="menuePunkt" hidden></span></button>
     </div>
     <nav class="gs-menue" id="gsMenue" hidden>
+      <button class="gs-menue-eintrag" id="kKlasse"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M7 8l3 3 3-2 4 3"/></svg>Klassenwerkzeuge</button>
       <button class="gs-menue-eintrag" id="kBlatt"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg>Arbeitsblatt<span class="zaehler" id="blattZahl"></span></button>
       <button class="gs-menue-eintrag" id="kMerk"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Merkliste<span class="zaehler" id="merkZahl"></span></button>
       <div class="gs-menue-zeile"><button class="gs-menue-eintrag" id="kZettelListe"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>Notizen<span class="zaehler" data-zettel-zahl></span></button><button class="gs-menue-neben" id="kZettelNeu" data-zettel-neu data-tip="Notiz anheften" aria-label="Notiz anheften"><svg viewBox="0 0 24 24"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg></button></div>
       <hr class="gs-menue-trenner">
       <button class="gs-menue-eintrag" id="kLehrplan"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 4z"/><path d="M8.5 10.5l1.2 1.2 2-2.2M8.5 15.5l1.2 1.2 2-2.2M13.5 11h2.5M13.5 16h2.5"/></svg>Lehrplan</button>
+      <div class="gm-land" id="landMenue" role="group" aria-label="Bundesland" hidden></div>
       <button class="gs-menue-eintrag" id="kFach"><svg viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 0 2 2h12v-4"/><path d="M9 8h5M9 11h3"/></svg>Wortschatz</button>
       <button class="gs-menue-eintrag" id="kZeitschriften"><svg viewBox="0 0 24 24"><path d="M4 4h12v16H6a2 2 0 0 1-2-2z"/><path d="M16 8h4v10a2 2 0 0 1-4 0M7 8h6M7 12h6M7 16h4"/></svg>Zeitschriften<svg class="hs-zu" viewBox="0 0 24 24" aria-label="gesperrt"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></button>
       <button class="gs-menue-eintrag" id="kGalerie"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Galerie</button>
@@ -65,6 +64,7 @@
       <hr class="gs-menue-trenner">
       <button class="gs-menue-eintrag" id="kFarbe" data-gs-farbwahl aria-haspopup="true"><span class="gsd-menue-punkt"></span>Farbe</button>
       <button class="gs-menue-eintrag" id="kHintergrund"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/></svg>Hintergrund</button>
+      <button class="gs-menue-eintrag" id="kMDunkel"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Dunkler Modus<span class="m-schalter"><i></i></span></button>
       <button class="gs-menue-eintrag" id="kFaecher"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 17h6M18 7h2M14 17h6"/><circle cx="16" cy="7" r="2"/><circle cx="12" cy="17" r="2"/></svg>Einstellungen</button>
       <hr class="gs-menue-trenner">
       <button class="gs-menue-eintrag" id="kRundgang"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Rundgang</button>
@@ -125,6 +125,7 @@
 <script src="js/start.js"></script>
 <script src="js/wortbrowser.js"></script>
 <script src="js/suche.js"></script>
+<script src="js/thema-navigation.js"></script>
 <script src="js/thema-hefte.js"></script>
 <script src="js/thema-blaetter.js"></script>
 <script src="js/app.js"></script>

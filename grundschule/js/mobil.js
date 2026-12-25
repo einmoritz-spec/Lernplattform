@@ -111,6 +111,7 @@
     leisteBeob?.disconnect(); leisteBeob = null;
     $$(".m-inhalt").forEach(x => x.remove());
     const leiste = $("#leiste"), wrap = $("#mitLeiste");
+    if (window.ThemaNav?.aktiv()) return;   // Themenseite: Knopf in der Kopfzeile (inhaltAuf)
     if (!leiste || !wrap || !$(".eintrag", leiste)) return;
     const bar = document.createElement("button");
     bar.className = "m-inhalt"; bar.type = "button";
@@ -154,11 +155,21 @@
       if (n.dataset.ziel) springe(document.getElementById(n.dataset.ziel)); else Portal.zuReiter(n.getAttribute("href"));
     });
   }
+  /* Themenseite am Handy: Liste der Abschnitte als Blatt von unten */
+  function inhaltAuf() {
+    const l = document.createElement("div"); l.className = "m-liste m-tn"; l.innerHTML = ThemaNav.listeHtml();
+    blatt("Inhalt", l, { klasse: "m-inhaltblatt" }); $(".an", l)?.scrollIntoView({ block: "center" });
+    l.addEventListener("click", e => {
+      const z = e.target.closest("[data-ziel]"); if (!z) return;
+      e.preventDefault(); blattZu();
+      const ziel = document.getElementById(z.dataset.ziel); ziel?.closest(".si-b.zu")?._knopf?.click(); springe(ziel);
+    });
+  }
   /* zu einem Abschnitt springen: Kopfzeile weg, Abschnitt direkt unter der Inhaltsleiste */
   function springe(el) {
     if (!el) return;
     if (handy()) { kopfSperre = Date.now(); document.body.classList.add("kopf-weg"); kopfHoehe(); }
-    const leiste = $(".m-inhalt"), rand = (leiste && getComputedStyle(leiste).display !== "none" ? leiste.offsetHeight : 0) + (handy() ? 10 + ($("#themaReiter")?.offsetHeight || 0) : 0);
+    const leiste = $(".m-inhalt"), rand = (leiste && getComputedStyle(leiste).display !== "none" ? leiste.offsetHeight : 0) + (handy() ? 10 : 0);
     const y = el.getBoundingClientRect().top + scrollY - rand - (handy() ? 0 : ($("#kopf")?.offsetHeight || 0) + 70);
     scrollTo({ top: Math.max(0, y), behavior: "smooth" });
   }
@@ -208,31 +219,24 @@
     });
   }
 
-  /* Handy: Dunkler Modus aus der Kopfzeile ins Menü (sonst wird der Fachname abgeschnitten) */
-  function darstellungEintraege() {
-    const m = $("#gsMenue"); if (!m || $("#kMDunkel")) return;
-    const kD = $(".knoepfe [data-gs-dunkel]");
-    if (kD) {
-      const b = document.createElement("button");
-      b.className = "gs-menue-eintrag m-nur-handy"; b.id = "kMDunkel";
-      b.innerHTML = `<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Dunkler Modus<span class="m-schalter"><i></i></span>`;
-      ($("#kHintergrund") || $("#kFarbe")).after(b);
-      const malen = () => b.classList.toggle("an", document.documentElement.classList.contains("gs-dunkel"));
-      malen(); new MutationObserver(malen).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-      b.addEventListener("click", () => kD.click());
-    }
+  /* Dunkler Modus: Schalter im Menü */
+  function dunkelEintrag() {
+    const b = $("#kMDunkel"); if (!b || b.onclick) return;
+    const malen = () => { const an = GSD.istDunkel(); b.classList.toggle("an", an); b.setAttribute("aria-pressed", an); };
+    malen(); document.addEventListener("gs-darstellung", malen);
+    b.onclick = () => GSD.setzeDunkel(!GSD.istDunkel());
   }
 
   /* ---------- nach jedem Seitenwechsel ---------- */
   let kopfRO = null;
   function nachRoute() {
     if (!kopfRO && $("#kopf")) { kopfRO = new ResizeObserver(kopfHoehe); kopfRO.observe($("#kopf")); }
-    fachKnopf(); fachKnopfText(); inhaltsleiste(); desktopEintrag(); darstellungEintraege(); reiterPruefen();
+    fachKnopf(); fachKnopfText(); inhaltsleiste(); desktopEintrag(); dunkelEintrag(); reiterPruefen();
     document.fonts?.ready.then(reiterPruefen);
     document.body.classList.remove("kopf-weg"); kopfHoehe();
   }
   new ResizeObserver(kopfHoehe).observe(document.documentElement);
   HANDY.addEventListener?.("change", () => { document.body.classList.remove("kopf-weg"); kopfHoehe(); });
 
-  window.Mobil = { vpPortal, desktop, unterleiste, nachRoute, blatt, blattZu, handy, inhaltsleiste };
+  window.Mobil = { vpPortal, desktop, unterleiste, nachRoute, blatt, blattZu, handy, inhaltsleiste, inhaltAuf };
 })();

@@ -203,7 +203,6 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const ST=[
 {g:"Orientierung",id:"start",ziel:"#/",f:"var(--mathe)",t:"Startseite",weg:"Logo antippen",img:"start",p:[
  [96,28,"Logo und Fachwechsel","Ein Klick aufs Logo führt immer zur Startseite zurück, über den kleinen Pfeil daneben wechselt man zu Mathe oder Englisch der Lernplattform."],
- [230,28,"Bundesland","Hessen, Thüringen, Sachsen-Anhalt oder alle. Das Land bestimmt, welche Themen, Lehrplanbezüge und Fächer (Schulgarten, Werken nur Thüringen) erscheinen."],
  [1040,98,"Suche","Findet Themen, Bausteine, eigene Arbeitsblätter, Planungen und Zettel, Lehrplan, Klassenleben und Zeitschriften. Überall auch mit f erreichbar."],
  [640,838,"Fächer","Mathematik, Deutsch, Sachunterricht, Schulgarten, Werken und Unterricht gestalten als Leiste am unteren Rand; der Name erscheint beim Überfahren. Ohne Widgets stehen die Fächer groß in der Mitte unter Datum und Suche."],
  [938,838,"Arbeitsblätter","Meine Blätter und ein neues Blatt."],
@@ -213,10 +212,8 @@ const ST=[
  [1175,256,"Heute und morgen","Der heutige Tag ist hervorgehoben, der nächste Schultag markiert. Ein Tag öffnet seine Stunden – freie Stunden lassen sich dort planen, „Woche öffnen“ springt in die Stundenplanung."],
  [1296,296,"Stunde planen","Gestrichelt = laut Stundenplan noch nicht geplant. Antippen schlägt das laufende Thema aus dem Jahresplan vor."],
  [720,540,"Zu erledigen","Offene Reflexionen und ungeplante Stunden der nächsten Schultage."],
- [1271,28,"Klassenwerkzeuge","Timer, Lautstärke, Gruppen, Tagesplan – die Tafel für den Unterricht (k)."],
- [1313,28,"Suche","Die große Suche als Fenster über jeder Seite (f)."],
- [1355,28,"Dunkler Modus","Der Mond- bzw. Sonnenknopf schaltet hell und dunkel (d)."],
- [1397,28,"Menü","In Gruppen geordnet: Arbeitsblatt, Merkliste und Notizen · Lehrplan, Wortschatz, Zeitschriften, Galerie und Referendariat · Sichern & Laden, Teilen und Offline · Farbe, Hintergrund und Einstellungen · Rundgang und Info. Die Farbe der Bedienelemente wählt man nur hier im Menü."]],
+ [1355,28,"Suche","Die große Suche als Fenster über jeder Seite (f)."],
+ [1397,28,"Menü","In Gruppen geordnet: Klassenwerkzeuge, Arbeitsblatt, Merkliste und Notizen · Lehrplan mit Bundesland, Wortschatz, Zeitschriften, Galerie und Referendariat · Sichern & Laden, Teilen und Offline · Farbe, Hintergrund, dunkler Modus und Einstellungen · Rundgang und Info. Die Farbe der Bedienelemente wählt man nur hier im Menü."]],
  geht:["Fach wählen und loslegen","Widgets nach Wunsch zusammenstellen: Kalender, Als Nächstes, Weiterarbeiten, Gerade dran, Zu erledigen, Idee für zwischendurch, Bis zu den Ferien, Arbeitsblätter, Zettel, Schnellstart, Merkliste","Arbeitsblätter als Stapel mit echter Vorschau: mit den Pfeilen oder per Wischen blättern, Weiter öffnet das Blatt, Drucken direkt den Druck; in M und L daneben alle zuletzt bearbeiteten zum Auswählen","Als Nächstes: Während der Stunde stehen dort die Restzeit und die aktuelle Phase","Zu erledigen: Fach antippen und die Stunde direkt planen","Idee für zwischendurch: mit einem Klick an die Tafel","Zettel: Kästchen direkt abhaken, Antippen springt zur Stelle, an der der Zettel klebt; + klebt einen neuen auf","Im Kalender auf einen Tag tippen und direkt eine Stunde planen","Am Handy: Fächer als Leiste unten (langer Druck zeigt den Namen), im Kalender die Wochentage zum Antippen"],k:"Strg + ← / → wechselt die Fächer"},
 {g:"Orientierung",id:"hintergrund",ziel:"#/|hintergrund",f:"var(--zs-fm)",t:"Hintergrund",weg:"Menü › Hintergrund",img:"hintergrund",p:[
  [1302,93,"Hell und Dunkel","Beide Modi haben ihre eigenen Einstellungen. Der Umschalter wechselt den Modus der ganzen App – eingestellt wird immer der, der gerade zu sehen ist."],
@@ -235,15 +232,16 @@ const ST=[
  [168,463,"Klassen","Unten auf jeder Karte: für welche Klassen das Thema gedacht ist."]],
  geht:["Bereich wählen statt lange zu scrollen","Mehrere Klassen gleichzeitig filtern","Mit ← / → durch die Bereiche blättern","Ganz rechts „Fachdidaktik“: Grundlagenbeiträge und Praxis aus den Zeitschriften, die zu keinem einzelnen Thema gehören"],k:"← / → wechselt die Bereiche"},
 {g:"Inhalte",id:"thema",ziel:"#/thema/mathe/einmaleins",f:"var(--mathe)",t:"Themenseite",weg:"Fach › Thema",img:"thema",p:[
- [740,140,"Titel und Kurzinfo","Darunter die Klassen und gebündelte Quellen, z. B. der aufklappbare Chip „PIKAS (8)“."],
- [290,291,"Reiter","Das Thema nach Planungsschritten: Sachinfos (mit typischen Fehlern und Mediathek), Unterricht (Ausprobieren, Ideen, Versuche, Spiele, Differenzierung), Aufgaben & Material (fertige Arbeitsblätter nach Klasse mit Lösung, Aufgaben zum Zusammenstellen, Bücher und Medien) und Einordnung (Lehrplan nach Ländern, Perspektivrahmen, Bildungsstandards, Quellen). ← / → wechselt."],
- [126,472,"Seitenleiste","Die Abschnitte des gewählten Reiters, bei den Sachinfos mit ihren Unterthemen. Mit ‹ einklappbar."],
- [536,420,"Seitenangaben","Kleine „S.“-Verweise hinter Überschriften öffnen die Fachliteratur im PDF-Leser – direkt an der richtigen Seite, die passende Stelle ist markiert. Beim Überfahren steht, wozu sie gehören – bei Zeitschriften Heft und Beitrag, ein Klick öffnet das Heft an der Seite."],
- [1297,141,"An die Tafel","Öffnet das Thema im Tafeltool – dort Bilder aus den Quellen, Spiele und eigene Arbeitsblätter an die Tafel holen (t)."],
- [1339,141,"Notiz","Einen Zettel genau an diese Stelle heften."],
- [1381,141,"Merken","Thema auf die Merkliste setzen (m öffnet sie)."],
- [900,620,"Sachinfos","Fachlich belegte Hintergründe, ein Block je Unterthema nebeneinander – gelesen wird Block für Block. Auf breiten Bildschirmen drei oder vier Spalten."]],
- geht:["Sachanalyse mit Seitenverweis vorbereiten","Im Kopf neben den Büchern: „Grundschulmagazin (n)“ – alle Hefte, aus denen das Thema belegt ist, mit Seiten","Unter „Unterricht“ die Ideen-Gruppe „Aus dem Grundschulmagazin“","Unter „Einordnung“ die Quellen: alle als APA-Literaturverzeichnis zum Kopieren","Bei Sachunterricht-Themen: Steckbriefe als Mini-Browser, Exkursionsaufträge, Versuche","Bienenfreundlich gärtnern: Pflanzenfinder mit Blühkalender – Monat anklicken zeigt, was blüht; Filter nach Licht, Topf, Pollen und Nektar; Sterne sammeln eine Auswahl, Lücken im Blühjahr sind markiert; die Tabelle gibt es als Pop-up"],k:"← / → wechselt die Reiter, ↑ / ↓ springt durch die Abschnitte, < klappt die Seitenleiste ein"},
+ [640,98,"Titel und Kurzinfo","Darunter die Klassen und alle Quellen des Themas in einem Chip zum Aufklappen. Beim Lesen rollt der Titel weg und steht dann klein oben im Kopf."],
+ [151,28,"Zurück zur Übersicht","Der Pfeil führt zu allen Themen des Bereichs – von dort geht es zu anderen Themen und Fächern."],
+ [496,28,"Reiter","Das Thema nach Planungsschritten: Sachinfos (mit typischen Fehlern und Mediathek), Unterricht (Ausprobieren, Ideen, Versuche, Spiele, Differenzierung), Aufgaben & Material (fertige Arbeitsblätter nach Klasse mit Lösung, Aufgaben zum Zusammenstellen, Bücher und Medien) und Einordnung (Lehrplan nach Ländern, Perspektivrahmen, Bildungsstandards, Quellen). ← / → wechselt."],
+ [76,220,"Leiste","Die Abschnitte des gewählten Reiters als kurze Wörter; darunter steht klein, welches Unterkapitel gerade zu sehen ist. Ein Tipp auf den aktiven Eintrag öffnet die Liste aller Unterkapitel."],
+ [420,202,"Seitenangaben","Kleine „S.“-Verweise hinter Überschriften öffnen die Fachliteratur im PDF-Leser – direkt an der richtigen Seite, die passende Stelle ist markiert. Beim Überfahren steht, wozu sie gehören – bei Zeitschriften Heft und Beitrag, ein Klick öffnet das Heft an der Seite."],
+ [1339,98,"An die Tafel","Öffnet das Thema im Tafeltool – dort Bilder aus den Quellen, Spiele und eigene Arbeitsblätter an die Tafel holen (t)."],
+ [1244,98,"Stunde planen","Legt zu diesem Thema eine neue Stunde in der Planung an."],
+ [1381,98,"Merken","Thema auf die Merkliste setzen (m öffnet sie)."],
+ [780,620,"Sachinfos","Fachlich belegte Hintergründe, ein Block je Unterthema nebeneinander – gelesen wird Block für Block. Auf breiten Bildschirmen drei oder vier Spalten."]],
+ geht:["Sachanalyse mit Seitenverweis vorbereiten","Klassenfilter neben „Arbeitsblätter“ und „Aus Zeitschriften“","Themen eines Themenfelds (z. B. Am und im Wasser) stehen als Reihe unter dem Titel","Unter „Unterricht“ die Ideen-Gruppe „Aus dem Grundschulmagazin“","Unter „Einordnung“ die Quellen: alle als APA-Literaturverzeichnis zum Kopieren","Bei Sachunterricht-Themen: Steckbriefe als Mini-Browser, Exkursionsaufträge, Versuche","Bienenfreundlich gärtnern: Pflanzenfinder mit Blühkalender – Monat anklicken zeigt, was blüht; Filter nach Licht, Topf, Pollen und Nektar; Sterne sammeln eine Auswahl, Lücken im Blühjahr sind markiert; die Tabelle gibt es als Pop-up"],k:"← / → wechselt die Reiter, ↑ / ↓ springt durch die Abschnitte"},
 {g:"Inhalte",id:"pdfleser",ziel:"#/thema/schulgarten/aussaat-keimung",f:"var(--sg)",t:"PDF-Leser",weg:"Thema › „S.“-Angabe anklicken",img:"pdfleser",p:[
  [168,38,"Buch und Seite","Jede „S.“-Angabe öffnet die Quelle hier im Fenster, direkt an der Seite – auf breiten Bildschirmen als Doppelseite."],
  [1196,385,"Die passende Stelle","Der Absatz, zu dem die Seitenangabe gehört, ist dezent in der Akzentfarbe markiert, bis man in die PDF klickt. Ist die Stelle nicht eindeutig, bleibt nichts markiert."],
@@ -253,14 +251,14 @@ const ST=[
  [1340,38,"Zoom, Drucken, Browser","Größer/kleiner (auch Strg+Mausrad), drucken oder wie früher im Browser öffnen."]],
  geht:["Sachanalyse: Stelle im Buch sofort finden","← / → blättert, Esc schließt","Am Handy im Vollbild, zoomen mit zwei Fingern"],k:"f sucht · n Zettel · Esc schließt"},
 {g:"Inhalte",id:"ausprobieren",ziel:"#/thema/mathe/einmaleins?abschnitt=werkzeug",f:"var(--mathe)",t:"Ausprobieren",weg:"Thema › Unterricht › Ausprobieren",img:"werkzeug",p:[
- [553,438,"Interaktive Übung","Zu vielen Themen gibt es Werkzeuge zum Mitmachen – hier die Einmaleins-Reihen mit Reihenwahl und „Neu“."],
- [1123,444,"Rechentrainer","Immer neue Aufgaben, direkt am Bildschirm lösbar – gut für die Tafel."],
- [553,860,"Hundertertafel","Reihen einfärben lassen oder selbst markieren."]],
+ [466,295,"Interaktive Übung","Zu vielen Themen gibt es Werkzeuge zum Mitmachen – hier die Einmaleins-Reihen mit Reihenwahl und „Neu“."],
+ [1094,301,"Rechentrainer","Immer neue Aufgaben, direkt am Bildschirm lösbar – gut für die Tafel."],
+ [466,744,"Hundertertafel","Reihen einfärben lassen oder selbst markieren."]],
  geht:["Zwanzigerfeld, Hundertertafel, Stellenwerttafel, Uhr, Zahlenmauer, Zahlenstrahl, Würfel","Rechentrainer für alle Grundrechenarten, Runden, Geld, Längen, Gewichte","In Werken: Arbeitsschritte ordnen, Maßstab, Stromkreis, Riemen, Roboter"]},
 {g:"Inhalte",id:"aufgaben",ziel:"#/thema/mathe/einmaleins?abschnitt=aufgaben",f:"var(--mathe)",t:"Aufgaben zum Zusammenstellen",weg:"Thema › Aufgaben & Material",img:"aufgaben",p:[
- [458,401,"Aufgabe als Vorschau","Jede Aufgabe ist schon ein fertiger Arbeitsblatt-Baustein mit Vorschau."],
- [616,507,"Aufs Blatt","Das Plus legt die Aufgabe auf das gerade bearbeitete Arbeitsblatt – oben in der Kopfzeile erscheint es mit der Zahl der Aufgaben."],
- [582,507,"Auswählen","Mehrere Aufgaben markieren und gemeinsam übernehmen."]],
+ [361,258,"Aufgabe als Vorschau","Jede Aufgabe ist schon ein fertiger Arbeitsblatt-Baustein mit Vorschau."],
+ [539,364,"Aufs Blatt","Das Plus legt die Aufgabe auf das gerade bearbeitete Arbeitsblatt – oben in der Kopfzeile erscheint es mit der Zahl der Aufgaben."],
+ [505,364,"Auswählen","Mehrere Aufgaben markieren und gemeinsam übernehmen."]],
  geht:["Passende Aufgaben in einem Rutsch auf ein Blatt","Danach im Editor anpassen, Lösung kommt automatisch mit"],k:"a öffnet das Arbeitsblatt"},
 {g:"Inhalte",id:"tafel",ziel:"#/klasse/thema",f:"var(--mathe)",t:"Thema an der Tafel",weg:"Tafeltool › Thema",img:"tafel",p:[
  [62,46,"Alle Themen","Zurück zur Übersicht: alle Themen mit Bildern aus Büchern und Fibeln, Spielen oder eigenen Blättern – mit Suche, Fach- und Klassenfilter (Esc)."],
@@ -276,12 +274,14 @@ const ST=[
  [1048,587,"Alle zeigen","Steht eine Zahl daneben, gibt es mehr Treffer in diesem Bereich."]],
  geht:["Mit ↑ / ↓ und Enter ganz ohne Maus, Tab wechselt den Bereich","Findet auch Werkzeuge und Seiten, z. B. „Sitzplan“ oder „Merkliste“","Tier- und Pflanzenarten, Lehrplanstellen und der Volltext der Zeitschriften","Beobachtungen zu Kindern erscheinen hier nie"],k:"f öffnet, Esc schließt"},
 {g:"Inhalte",id:"menue",ziel:"#/mathe|menue",f:"var(--mathe)",t:"Menü",weg:"☰ oben rechts",img:"menue",p:[
- [1400,122,"Arbeitsblatt, Merkliste, Notizen","Der Editor mit allen Blättern und die gemerkten Themen und Ideen. „Notizen“ zeigt alle Zettel gesammelt mit Herkunft, das Symbol rechts daneben heftet eine neue Notiz an (n)."],
- [1400,300,"Nachschlagen","Lehrpläne von Hessen, Thüringen, Sachsen-Anhalt mit Perspektivrahmen und KMK-Bildungsstandards, der Wortschatz aller Themen mit den Grammatik-Fachbegriffen, alle Friedrich-Hefte, alle Bilder der App und das Referendariat mit Fahrplan, Prüfungshilfen und Unterlagen."],
- [1400,501,"Sichern & Laden, Teilen, Offline, Papierkorb","Geräte synchronisieren, alles als Datei sichern oder als Link mit Passwort weitergeben; einen Link nur für die Grundschule oder die ganze Plattform teilen – auch als QR-Code; Inhalte fürs Arbeiten ohne Netz speichern. Der Papierkorb hält Gelöschtes 30 Tage bereit."],
- [1400,617,"Farbe und Einstellungen","Die Farbe der Bedienelemente wählt man nur hier. Desktop-Ansicht fürs Handy; in den Einstellungen „Meine Fächer“ und Bundesländer."],
- [1400,659,"Hintergrund","Verlauf oder eigenes Foto und Glas-Stil der Startseite, für Hell und Dunkel getrennt – mit Werkzeug für eigene Verläufe."],
- [1400,817,"Rundgang und Info","Dieser Rundgang und die Infos zur App."]],
+ [1400,122,"Klassenwerkzeuge, Arbeitsblatt, Merkliste, Notizen","Oben die Tafel für den Unterricht (k). Der Editor mit allen Blättern und die gemerkten Themen und Ideen. „Notizen“ zeigt alle Zettel gesammelt mit Herkunft, das Symbol rechts daneben heftet eine neue Notiz an (n)."],
+ [1400,386,"Nachschlagen","Lehrpläne von Hessen, Thüringen, Sachsen-Anhalt mit Perspektivrahmen und KMK-Bildungsstandards, der Wortschatz aller Themen mit den Grammatik-Fachbegriffen, alle Friedrich-Hefte, alle Bilder der App und das Referendariat mit Fahrplan, Prüfungshilfen und Unterlagen."],
+ [1400,302,"Bundesland","Hessen, Thüringen, Sachsen-Anhalt oder alle. Das Land bestimmt, welche Themen, Lehrplanbezüge und Fächer (Schulgarten, Werken nur Thüringen) erscheinen."],
+ [1400,565,"Sichern & Laden, Teilen, Offline, Papierkorb","Geräte synchronisieren, alles als Datei sichern oder als Link mit Passwort weitergeben; einen Link nur für die Grundschule oder die ganze Plattform teilen – auch als QR-Code; Inhalte fürs Arbeiten ohne Netz speichern. Der Papierkorb hält Gelöschtes 30 Tage bereit."],
+ [1400,700,"Farbe und Einstellungen","Die Farbe der Bedienelemente wählt man nur hier. Desktop-Ansicht fürs Handy; in den Einstellungen „Meine Fächer“ und Bundesländer."],
+ [1400,742,"Hintergrund","Verlauf oder eigenes Foto und Glas-Stil der Startseite, für Hell und Dunkel getrennt – mit Werkzeug für eigene Verläufe."],
+ [1400,787,"Dunkler Modus","Schaltet hell und dunkel (d)."],
+ [1400,870,"Einstellungen, Rundgang und Info","Ganz unten im Menü, je nach Bildschirm etwas rollen: Dieser Rundgang und die Infos zur App."]],
  geht:["Ein Gerät auf ein Fach beschränken (Teilen)","Sichern, Teilen und Synchronisieren: eigene Station unter „Unterwegs“","Einstellungen › Halbjahr unterscheiden: Klassen zeigen „1. Hj“ bzw. „2. Hj“ (ab 1. Februar von selbst, in der Klasse änderbar); Zahlenräume im Arbeitsblatt folgen"],k:"m Merkliste · n Zettel · a Arbeitsblatt"},
 {g:"Inhalte",id:"lehrplan",ziel:"#/lehrplan/mathe",f:"var(--mathe)",t:"Lehrplan",weg:"Menü › Lehrplan",img:"lehrplan_th",p:[
  [153,78,"Länder und Rahmen","Hessen, Thüringen, Sachsen-Anhalt, im Sachunterricht der Perspektivrahmen, in Mathe und Deutsch die KMK-Bildungsstandards."],
@@ -436,7 +436,7 @@ const ST=[
  [110,345,"Datei und Link","Blatt als Datei sichern oder laden, als Link teilen, als Vorlage speichern."],
  [92,494,"Exportieren und Drucken","Auch von hier aus."]],
  geht:["Mehrere markieren: Strg+Klick einzeln, Umschalt+Klick einen Bereich, Strg+A alle; Entf löscht, Esc hebt auf","Baustein-Verzeichnis: ausgeblendete Bausteine wieder einblenden, ganze Bücher an- und ausschalten"]},
-{g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Klassenwerkzeuge",weg:"Taste k oder Tafelknopf oben",img:"kl_timer",p:[
+{g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Klassenwerkzeuge",weg:"Taste k oder Menü › Klassenwerkzeuge",img:"kl_timer",p:[
  [724,36,"Werkzeugleiste","Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen, Sitzplan, Aktivierung, Arbeitsblatt, Thema, Bild, Tafel, Anordnung, Klassenliste."],
  [1317,36,"Stift, Teilen, Anordnen, Schließen","Auf der Tafel zeichnen, nur das Tafeltool teilen, mehrere Werkzeuge nebeneinander."],
  [600,290,"Uhr füllt sich","Die helle Fläche ist die eingestellte Zeit, die Farbe füllt sie auf. Vor dem Start am Zeigerende ziehen; Rechtsklick ändert das Aussehen."],
@@ -490,15 +490,14 @@ const ST=[
  geht:["Am Handy „Code anzeigen“, am Laptop „Mit Code verbinden“ – oder den QR-Code daneben scannen","Ändert man auf zwei Geräten verschiedene Dinge, bleibt beides erhalten","Dieselbe Stunde oder dasselbe Blatt auf zwei Geräten geändert: die neuere Fassung gilt, die andere liegt im Papierkorb","Kommen Änderungen von einem anderen Gerät, während man arbeitet: unten erscheint „Aktualisieren“","Synchronisieren auf einem Gerät beenden: die Daten bleiben dort und auf den anderen Geräten"]},
 {g:"Unterwegs",id:"handy",f:"var(--sg)",t:"Am Handy",weg:"Gleiche Adresse, eigene Ansicht",handy:["mobil_start","mobil_thema"],p:[
  [0,32,3,"Fächer ▾","Fachwahl sitzt direkt am Logo."],
- [1,37,2.7,"Fach ▾","Zeigt das aktuelle Fach, Tippen wechselt."],
- [1,24,8.6,"Bereich ▾ und Klassen","Bereiche als Auswahl, Klassen als Knöpfe daneben."],
- [1,50,55,"Reiter","Sachinfos, Unterricht, Material, Einordnung – bleiben beim Scrollen oben stehen."],
- [1,89,60.5,"Abschnitt 1/4 ▾","Die Seitenleiste wird zur Auswahl darunter – wie in Apps."],
- [1,82,15.4,"Tafel, Notiz, Merken","Dieselben Knöpfe wie am Rechner."]],
+ [1,24.9,3.1,"Zurück zur Übersicht","Der Pfeil führt zu allen Themen des Bereichs. Beim Lesen steht hier der Titel des Themas."],
+ [1,50,96.3,"Reiter","Sachinfos, Unterricht, Zeitschriften, Material und Einordnung liegen fest am unteren Rand."],
+ [1,71,3.1,"Inhalt","Öffnet die Liste aller Abschnitte und Unterkapitel."],
+ [1,83.3,11,"Stunde planen, Tafel, Merken","Dieselben Knöpfe wie am Rechner."]],
  geht:["Zettel erscheinen eingeklappt als Ohr","„S.“-Links öffnen im eingebauten PDF-Leser","Menü › Desktop-Ansicht schaltet die große Ansicht ein"]}
 ];
 const IMG={w:1440,h:900};
-const PL={"start":[[96,56],[230,52],[1040,98],[640,768],[987,789],[1408,98],[260,180],[1200,214],[1175,218],[1296,256],[720,540],[1271,58],[1313,58],[1355,58],[1397,58]],"hintergrund":[[1302,131],[1254,130],[1294,269],[1233,311],[1214,417],[1294,417],[1349,508]],"fach":[[776,28],[400,120],[1320,120],[202,286],[168,463]],"thema":[[740,140],[246,335],[175,521],[536,370],[1297,179],[1339,179],[1381,179],[900,642]],"pdfleser":[[168,16],[1196,327],[240,362],[568,556],[1263,38],[1340,86]],"ausprobieren":[[545,438],[1117,444],[553,798]],"aufgaben":[[420,401],[616,507],[582,507]],"tafel":[[20,46],[1294,110],[805,110]],"suche":[[720,138],[700,150],[560,242],[560,429],[600,612],[1048,613]],"menue":[[1400,122],[1400,300],[1400,501],[1400,617],[1400,659],[1400,817]],"lehrplan":[[101,78],[1056,133],[1259,121],[1345,121],[274,260],[240,381]],"lehrplanbereich":[[112,137],[1058,121],[838,170],[699,367],[1270,533],[1308,858]],"klassenleben":[[152,330],[540,260],[1382,268],[456,407]],"idee":[[480,256],[211,359],[1000,342],[1006,606],[1020,132]],"didaktik":[[120,136],[208,245],[161,223]],"jahr":[[75,116],[170,116],[284,188],[577,300],[579,379],[1293,238],[150,338],[1050,298],[1421,148]],"beobachtungen":[[518,310],[381,120],[220,511],[518,598],[1210,344],[1231,208],[1420,148]],"woche":[[75,200],[193,120],[510,234],[844,373],[1264,290],[1304,792],[206,852]],"einheit":[[1243,186],[96,246],[300,415],[1140,267],[757,293],[720,722],[1420,148]],"lernziele":[[1370,144],[1351,224],[1280,226],[1402,612],[460,448],[476,676],[540,318]],"verlauf":[[174,201],[133,520],[840,190],[826,324],[980,336],[1246,80],[1340,80],[338,344],[458,142],[1090,336]],"lernvoraussetzungen":[[180,150],[180,216],[388,379],[1289,102]],"reflexion":[[961,190],[829,245],[1326,291],[378,687],[540,756],[1119,416],[1333,188]],"halten":[[720,48],[720,300],[736,495],[720,733],[720,859],[1309,35]],"editor":[[149,13],[266,120],[500,102],[690,102],[790,102],[930,102],[1345,79],[60,300],[210,260],[771,320],[1300,373],[1270,818],[80,850]],"bausteine":[[180,120],[68,168],[196,300]],"vorlesen":[[929,275],[1120,557],[1292,604],[1238,756],[1420,738],[1342,790],[552,840]],"blaetter":[[140,132],[900,74],[1320,70],[380,400],[147,382],[92,546]],"klasse":[[724,106],[1317,106],[604,290],[1316,514],[1110,28],[615,792],[1054,790],[1274,790]],"sitzplan":[[720,140],[552,357],[552,430],[553,788],[702,788],[817,788],[869,788],[921,788]],"anordnung":[[340,80],[432,80],[365,814],[1080,450]],"zeitschriften":[[700,118],[240,181],[540,212],[445,340]],"referendariat":[[1085,77],[1275,138],[362,243],[238,305],[282,820]],"galerie":[[160,150],[430,84],[360,211],[1348,84]],"sichern":[[893,170],[888,278],[804,296],[903,296],[884,475]],"handy":[[32.05,5.98],[37.05,5.92],[23.97,5.98],[50.0,59.95],[81.03,60.49],[82.05,18.48]]};
+const PL={"start":[[96,56],[1040,98],[640,768],[987,789],[1408,98],[260,180],[1200,214],[1175,218],[1296,256],[720,540],[1355,58],[1397,58]],"hintergrund":[[1302,131],[1254,130],[1294,269],[1233,311],[1214,417],[1294,417],[1349,508]],"fach":[[776,28],[400,120],[1320,120],[202,286],[168,463]],"thema":[[505,98],[151,58],[496,58],[118,220],[420,176],[1339,132],[1244,132],[1381,132],[780,620]],"pdfleser":[[168,16],[1196,327],[240,362],[568,556],[1263,38],[1340,86]],"ausprobieren":[[466,295],[1094,301],[466,700]],"aufgaben":[[361,258],[552,392],[492,392]],"tafel":[[20,46],[1294,110],[805,110]],"suche":[[720,138],[700,150],[560,242],[560,429],[600,612],[1048,613]],"menue":[[1400,122],[1400,386],[1424,302],[1400,565],[1400,700],[1400,742],[1360,787],[1400,870]],"lehrplan":[[101,78],[1056,133],[1259,121],[1345,121],[274,260],[240,381]],"lehrplanbereich":[[112,137],[1058,121],[838,170],[699,367],[1270,533],[1308,858]],"klassenleben":[[152,330],[540,260],[1382,268],[456,407]],"idee":[[480,256],[211,359],[1000,342],[1006,606],[1020,132]],"didaktik":[[120,136],[208,245],[161,223]],"jahr":[[75,116],[170,116],[284,188],[577,300],[579,379],[1293,238],[150,338],[1050,298],[1421,148]],"beobachtungen":[[518,310],[381,120],[220,511],[518,598],[1210,344],[1231,208],[1420,148]],"woche":[[75,200],[193,120],[510,234],[844,373],[1264,290],[1304,792],[206,852]],"einheit":[[1243,186],[96,246],[300,415],[1140,267],[757,293],[720,722],[1420,148]],"lernziele":[[1370,144],[1351,224],[1280,226],[1402,612],[460,448],[476,676],[540,318]],"verlauf":[[174,201],[133,520],[840,190],[826,324],[980,336],[1246,80],[1340,80],[338,344],[458,142],[1090,336]],"lernvoraussetzungen":[[180,150],[180,216],[388,379],[1289,102]],"reflexion":[[961,190],[829,245],[1326,291],[378,687],[540,756],[1119,416],[1333,188]],"halten":[[720,48],[720,300],[736,495],[720,733],[720,859],[1309,35]],"editor":[[149,13],[266,120],[500,102],[690,102],[790,102],[930,102],[1345,79],[60,300],[210,260],[771,320],[1300,373],[1270,818],[80,850]],"bausteine":[[180,120],[68,168],[196,300]],"vorlesen":[[929,275],[1120,557],[1292,604],[1238,756],[1420,738],[1342,790],[552,840]],"blaetter":[[140,132],[900,74],[1320,70],[380,400],[147,382],[92,546]],"klasse":[[724,106],[1317,106],[604,290],[1316,514],[1110,28],[615,792],[1054,790],[1274,790]],"sitzplan":[[720,140],[552,357],[552,430],[553,788],[702,788],[817,788],[869,788],[921,788]],"anordnung":[[340,80],[432,80],[365,814],[1080,450]],"zeitschriften":[[700,118],[240,181],[540,212],[445,340]],"referendariat":[[1085,77],[1275,138],[362,243],[238,305],[282,820]],"galerie":[[160,150],[430,84],[360,211],[1348,84]],"sichern":[[893,170],[888,278],[804,296],[903,296],[884,475]],"handy":[[32.05,5.98],[15,8],[50,91],[71,8],[83,15.5]]};
 let akt=0,pAkt=-1;
 // Stationen
 let gAlt="";
@@ -549,7 +548,7 @@ $("#wege").addEventListener("click",e=>{const b=e.target.closest("[data-st]");if
 
 // Tasten
 const T=[
- ["←  →","Bereiche wechseln","Blättert in der Unterleiste: Bereiche eines Fachs, Länder im Lehrplan, Unterpunkte bei Unterricht gestalten. Im Thema: die Reiter Sachinfos, Unterricht, Material, Einordnung. In Ideen und Zeitschriften: nächster Eintrag.","Überall mit Unterleiste",["ArrowLeft","ArrowRight"]],
+ ["←  →","Bereiche wechseln","Blättert in der Unterleiste: Bereiche eines Fachs, Länder im Lehrplan, Unterpunkte bei Unterricht gestalten. Im Thema: die Reiter Sachinfos, Unterricht, Zeitschriften, Material, Einordnung. In Ideen und Zeitschriften: nächster Eintrag.","Überall mit Unterleiste",["ArrowLeft","ArrowRight"]],
  ["↑  ↓","Seitenleiste","Springt durch die Abschnitte der Seitenleiste, z. B. von Sachinfos zu Typische Fehler.","Themen, Lehrplan, Klassenleben",["ArrowUp","ArrowDown"]],
  ["Strg ←→","Fach wechseln","Wechselt die Reiter der Kopfzeile: Mathematik, Deutsch, Sachunterricht …","Überall",[]],
  ["Esc","Zurück","Schließt offene Fenster, sonst eine Ebene zurück – vom Thema zum Bereich, vom Bereich zum Fach.","Überall",["Escape"]],
@@ -585,7 +584,7 @@ document.addEventListener("keydown",e=>{
 const W=[
  ["Ein Thema für morgen vorbereiten","Startseite › Fach › Bereich › Thema; Sachinfos, Ideen, Differenzierung","thema"],
  ["Nur Themen für Klasse 3 sehen","Klassenfilter oben rechts in der Unterleiste","fach"],
- ["Mein Bundesland einstellen","Knopf neben dem Logo; Menü › Einstellungen für mehrere Länder","start"],
+ ["Mein Bundesland einstellen","Menü, direkt unter Lehrplan; für mehrere Länder Menü › Einstellungen","menue"],
  ["Den Lehrplan nachlesen","Menü › Lehrplan; Fassung 2026/2010 umschaltbar, PDF an der Seite","lehrplan"],
  ["Quellen für die Sachanalyse","Themenseite ganz unten › Quellen: APA-Verzeichnis zum Kopieren","thema"],
  ["Literatur an der Seite öffnen","Die kleinen „S.“-Links hinter Überschriften","thema"],

@@ -37,14 +37,6 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .logo-wahl{position:relative;display:flex;align-items:center;gap:2px;flex:none}
 .logo svg{width:30px;height:30px}
 .logo span{color:var(--tinte)}
-.land-knopf{display:flex;align-items:center;gap:2px;height:30px;margin-left:6px;padding:0 4px 0 8px;border-radius:8px;color:var(--grau);font-size:12px;font-weight:700;letter-spacing:.04em}
-.land-knopf svg{width:16px;height:16px}
-.land-knopf:hover{background:var(--flaeche);color:var(--tinte)}
-.land-menue{position:absolute;top:40px;left:0;background:var(--karte);border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.14);padding:6px;min-width:230px;z-index:60}
-.land-menue button{display:flex;width:100%;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;text-align:left}
-.land-menue button:hover{background:var(--flaeche)}
-.land-menue button.aktiv{color:var(--akzent);font-weight:700}
-.land-menue small{margin-left:auto;color:var(--hell);font-size:12px}
 .reiter{display:flex;align-content:flex-end;align-self:stretch;gap:clamp(0px,.3vw,4px);flex:1;min-width:0}
 .reiter a{min-height:calc(var(--kopf) - 8px)}
 @media (max-width:900px){.logo-wahl .logo span{display:none}}
@@ -142,27 +134,6 @@ kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;b
 .zuletzt a img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:var(--flaeche);padding:3px}
 
 /* ---------- Themenseite ---------- */
-.thema-kopf{position:sticky;top:calc(var(--kopf) + var(--unter));z-index:20;background:var(--papier);padding:22px 40px 16px;display:flex;align-items:center;gap:24px;transition:padding .2s;border-bottom:1px solid transparent}
-body.kopf-weg .thema-kopf{top:0}
-.thema-kopf .tbild{width:96px;height:96px;flex:none;border-radius:18px;background:var(--akzent-hell);display:grid;place-items:center;overflow:hidden;transition:width .2s,height .2s}
-.thema-kopf .tbild img{max-width:84%;max-height:84%}
-.thema-kopf h1{margin:0;font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.01em;transition:font-size .2s}
-.thema-kopf .kurz{color:var(--grau);margin-top:3px;font-size:13.5px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
-.thema-kopf .kurz.ganz{white-space:normal}
-.thema-kopf .meta{display:flex;align-items:center;gap:10px;margin-top:8px}
-.thema-kopf .aktionen{margin-left:auto;display:flex;gap:4px;align-self:flex-start}
-.thema-kopf .aktionen button{position:relative;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--grau)}
-.thema-kopf .aktionen button:hover{background:var(--flaeche);color:var(--tinte)}
-.thema-kopf .aktionen button.an{color:var(--akzent)}
-.thema-kopf .aktionen button.an svg{fill:currentColor}
-.thema-kopf .aktionen svg{width:20px;height:20px}
-.thema-kopf .aktionen button.plan-knopf{width:auto;display:flex;align-items:center;gap:6px;padding:0 12px;font:800 13.5px Nunito,sans-serif;white-space:nowrap}
-.thema-kopf .aktionen .plan-knopf[data-tip]::after{content:none}
-@media(max-width:700px){.thema-kopf .aktionen button.plan-knopf{width:40px;padding:0;justify-content:center}.thema-kopf .aktionen .plan-knopf span{display:none}}
-.thema-kopf.klein{padding-top:10px;padding-bottom:10px;border-bottom-color:var(--linie)}
-.thema-kopf.klein .tbild{width:44px;height:44px;border-radius:10px}
-.thema-kopf.klein h1{font-size:21px}
-.thema-kopf.klein .kurz,.thema-kopf.klein .meta{display:none}
 .notiz{margin:0 40px 0 calc(40px + 96px + 24px);display:none}
 .notiz.offen{display:block}
 .notiz textarea{width:100%;min-height:90px;border:1px solid var(--linie);border-radius:12px;padding:12px 14px;font:15px/1.5 Nunito;background:#fffdf6;resize:vertical}
@@ -530,11 +501,6 @@ html.gs-dunkel .lp-zi p,html.gs-dunkel .lp-zi ul{color:#c9ced5}
 .ew-chip.an svg{opacity:1}
 .ew-chip:hover{border-color:var(--akzent)}
 .ew-leer{color:var(--hell);font-size:13px;padding:4px 0}
-.land-knopf:disabled{cursor:default;padding-right:8px}
-.land-knopf:disabled svg{display:none}
-.land-knopf:disabled:hover{background:none;color:var(--grau)}
-.land-menue .lm-wahl{margin-top:4px;border-top:1px solid var(--linie);border-radius:0 0 8px 8px;color:var(--grau);font-size:13px;padding-top:10px}
-.land-menue .lm-wahl svg{width:16px;height:16px}
 .off-punkt{width:7px;height:7px;border-radius:50%;background:var(--akzent);margin-left:auto;animation:off-puls 1.2s ease-in-out infinite}
 @keyframes off-puls{50%{opacity:.3}}
 #lupe{align-items:center;padding:0;cursor:zoom-out}
@@ -775,7 +741,6 @@ body.ab-modus .blatt-chip{display:none}
 .ql-titel{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--hell);margin:6px 0 0 2px}
 .ql-titel:first-child{margin-top:0}
 .quelle.web svg{vertical-align:-1px}
-.thema-kopf .meta{flex-wrap:wrap}
 .lit{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:8px 0;border-top:1px solid #0001}
 .lit small{display:block;color:var(--grau);font-size:12px;margin-top:2px}
 .lit .knopf{white-space:nowrap;flex:none}
@@ -1239,7 +1204,7 @@ html.gs-dunkel #rundgang.overlay{background:#15171c}
 .iz.ohne-t .iz-t{display:none}.iz.ohne-t .iz-text{color:var(--tinte)}
 
 /* Geteilte Stundenplanung (…/grundschule/?planung): nur Logo und Planung, kein Portal */
-body.nur-planung #reiter,body.nur-planung .land-knopf,body.nur-planung #kKlasse,body.nur-planung #kSuche,body.nur-planung #kMenue,body.nur-planung #blattChip,body.nur-planung .m-fach,body.nur-planung .fw-knopf,body.nur-planung .fw-menue{display:none!important}
+body.nur-planung #reiter,body.nur-planung #kKlasse,body.nur-planung #kSuche,body.nur-planung #kMenue,body.nur-planung #blattChip,body.nur-planung .m-fach,body.nur-planung .fw-knopf,body.nur-planung .fw-menue{display:none!important}
 body.nur-planung .pl-bezug a,body.nur-planung .pl-chip a,body.nur-planung .pl-sach .seite-link{pointer-events:none}
 body.nur-planung .knoepfe{margin-left:auto}
 body.nur-planung #unterleiste{display:none}
@@ -1247,20 +1212,6 @@ body.nur-planung .logo-wahl .logo span{display:inline!important;font-size:17px}
 
 /* ---------- Themenseite: Reiter nach Planungsschritt, Sachinfo als Raster, einheitliche Listen ---------- */
 .ideen-mauer{row-gap:0}
-.mit-leiste.thema-seite{max-width:none}
-.thema-kopf:has(.th-reiter){flex-wrap:wrap;row-gap:0;padding-bottom:0;border-bottom:1px solid var(--linie)}
-.thema-kopf:has(.th-reiter).klein{padding-bottom:0}
-.thema-kopf:has(.th-reiter)>div:nth-child(2){flex:1;min-width:0}
-.th-reiter{flex-basis:100%;display:flex;flex-wrap:wrap;gap:2px;margin:16px 0 -1px -12px}
-.th-reiter a{position:relative;padding:9px 14px 12px;font-weight:800;font-size:15.5px;color:var(--grau);text-decoration:none;border-radius:9px 9px 0 0;transition:color .15s}
-.th-reiter a:hover{color:var(--tinte)}
-.th-reiter a.aktiv{color:var(--akzent)}
-.th-reiter a.aktiv::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
-.thema-kopf.klein .th-reiter{margin-top:8px}
-.thema-kopf.klein .th-reiter a{padding:7px 14px 10px;font-size:15px}
-html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--thk-klein, 112px) + 18px)}
-.mit-leiste.thema-seite{padding-top:26px}
-.thema-seite .seitenleiste{--lt:calc(var(--thk-h, 112px) + 18px)}
 .abschnitt[hidden]{display:none}
 .abschnitt>h2 .h2-zusatz{font-size:12px;font-weight:800;color:var(--hell);letter-spacing:.06em}
 .abschnitt>h2 #quKopie{margin-left:auto;font-size:13.5px}
@@ -1306,7 +1257,6 @@ html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--
   .thema-seite .bilder figure.bild[style*="--q"]{flex:var(--q) 1 calc(var(--q) * 250px);max-width:calc(var(--q) * 330px);padding:10px}
   .thema-seite .bilder figure.bild[style*="--q"] img{height:auto;max-height:none;aspect-ratio:var(--q);border-radius:6px}
 }
-.thema-kopf.messen,.thema-kopf.messen *{transition:none!important}
 /* Deutsch › Literatur: Bücherregal */
 .rb-filter{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:-4px 0 14px}
 .rb-chips{display:flex;flex-wrap:wrap;gap:6px}

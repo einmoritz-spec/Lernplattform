@@ -1,0 +1,134 @@
+/* Themenseite: Kopfzeile mit Reitern, Titel auf der Seite, schmale Leiste links, Handy-Reiter unten (js/thema-navigation.js) */
+
+/* ---------- Kopfzeile ---------- */
+html.thema{--unter:0px;scroll-padding-top:calc(var(--kopf) + 22px)}
+html.thema #kopf{border-bottom:1px solid var(--linie)}
+html.thema .kopf-zeile{height:var(--kopf);gap:0}
+html.thema #reiter,html.thema .m-fach,html.thema .fw-knopf,html.thema .logo span{display:none!important}
+.tn-zurueck{display:flex;align-items:center;gap:2px;flex:none;height:40px;margin:0 10px 0 8px;padding:0 10px 0 4px;border-radius:10px;font-size:15px;font-weight:700;color:var(--grau);text-decoration:none;white-space:nowrap}
+.tn-zurueck:hover{background:var(--flaeche);color:var(--tinte)}
+.tn-zurueck svg{width:22px;height:22px;flex:none;stroke-width:2.2}
+.tn-zurueck span{overflow:hidden;text-overflow:ellipsis}
+.th-reiter{display:flex;align-self:stretch;flex:none}
+.th-reiter a{position:relative;display:flex;align-items:center;gap:6px;padding:0 14px;font-size:15.5px;font-weight:800;color:var(--grau);text-decoration:none;white-space:nowrap;transition:color .15s}
+.th-reiter a:hover{color:var(--tinte)}
+.th-reiter a.aktiv{color:var(--akzent-text)}
+.th-reiter a.aktiv::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
+.th-reiter small{font-size:12.5px;font-weight:700;color:var(--hell);font-variant-numeric:tabular-nums}
+.th-reiter svg,.th-reiter .r-kurz,.tn-inhalt{display:none!important}
+.tn-titel{flex:1;min-width:0;display:flex;justify-content:flex-end;padding:0 14px 0 20px;font-size:14.5px;font-weight:800;line-height:1.2;text-align:right;color:var(--tinte);opacity:0;visibility:hidden;transform:translateY(5px);transition:opacity .15s,transform .15s,visibility .15s}
+.tn-titel span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html.titel-weg .tn-titel{opacity:1;visibility:visible;transform:none}
+
+/* ---------- Titel auf der Seite ---------- */
+.thema-kopf{padding:22px 40px 2px;display:flex;align-items:center;gap:18px}
+.thema-kopf .tbild{width:68px;height:68px;flex:none;border-radius:16px;background:var(--akzent-hell);display:grid;place-items:center;overflow:hidden}
+.thema-kopf .tbild img{max-width:84%;max-height:84%}
+.thema-kopf .tn-text{flex:1;min-width:0}
+.thema-kopf h1{margin:0;font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.thema-kopf .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:7px}
+.thema-kopf .kurz{color:var(--grau);font-size:14px;line-height:1.35}
+.thema-kopf .aktionen{display:flex;gap:4px;align-self:flex-start;flex:none}
+.thema-kopf .aktionen button{position:relative;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--grau)}
+.thema-kopf .aktionen button:hover{background:var(--flaeche);color:var(--tinte)}
+.thema-kopf .aktionen button.an{color:var(--akzent)}
+.thema-kopf .aktionen button.an svg{fill:currentColor}
+.thema-kopf .aktionen svg{width:20px;height:20px}
+.thema-kopf .aktionen button.plan-knopf{width:auto;display:flex;align-items:center;gap:6px;padding:0 12px;font:800 13.5px Nunito,sans-serif;white-space:nowrap}
+.thema-kopf .aktionen .plan-knopf[data-tip]::after{content:none}
+/* Themenfeld (z. B. Am und im Wasser): die Themen darin, rollt mit der Seite weg */
+.unterleiste.th-feld{height:auto;flex-wrap:wrap;gap:6px;padding:14px 40px 0;background:none}
+.unterleiste.th-feld .ul-l{min-height:34px;padding:0 13px;border-radius:99px;background:var(--flaeche);font-size:14px}
+.unterleiste.th-feld .ul-l.aktiv{background:var(--akzent-hell)}
+.unterleiste.th-feld .aktiv::after{content:none}
+
+/* ---------- Leiste links ---------- */
+.mit-leiste.thema-seite{grid-template-columns:116px minmax(0,1fr);gap:26px;padding:22px 40px 100px 18px;max-width:none}
+.mit-leiste.thema-seite.ohne-leiste{grid-template-columns:minmax(0,1fr);padding-left:40px}
+.mit-leiste.ohne-leiste>.seitenleiste{display:none}
+.thema-seite>.seitenleiste,body.kopf-weg .thema-seite>.seitenleiste{top:calc(var(--kopf) + 22px);max-height:none;overflow:visible;z-index:15}
+body.kopf-weg .thema-seite>.seitenleiste{top:22px}
+.tn-leiste{display:flex;flex-direction:column;gap:2px}
+.thema-seite .seitenleiste .eintrag{position:relative;padding:7px 14px 7px 12px;border-radius:0 9px 9px 0;font-size:14px;line-height:1.25;overflow-wrap:break-word}
+.thema-seite .seitenleiste .eintrag::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:3px;border-radius:3px;background:transparent}
+.thema-seite .seitenleiste .eintrag.aktiv{background:none;font-weight:800}
+.thema-seite .seitenleiste .eintrag.aktiv::before{background:var(--akzent)}
+.thema-seite .seitenleiste .eintrag.mehr:hover,.seitenleiste.offen .eintrag.mehr{background:var(--flaeche)}
+.thema-seite .seitenleiste .eintrag i{font-style:normal;font-size:11px;color:var(--hell)}
+.thema-seite .seitenleiste .eintrag small{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;font-size:12px;font-weight:600;line-height:1.3;color:var(--grau);hyphens:auto}
+.thema-seite .seitenleiste .eintrag small:empty{display:none}
+/* kleiner Pfeil: hier steckt die Liste der Unterkapitel */
+.thema-seite .seitenleiste .eintrag.mehr::after{content:"";position:absolute;right:5px;top:13px;width:5px;height:5px;border:solid currentColor;border-width:1.8px 1.8px 0 0;transform:rotate(45deg);opacity:.75}
+.tn-liste{position:absolute;left:calc(100% + 8px);top:-8px;width:300px;max-height:calc(100dvh - var(--kopf) - 36px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:10px;background:var(--karte);border:1px solid var(--linie);border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.2)}
+.tn-liste a,.m-tn a{display:block;border-radius:9px;text-decoration:none;line-height:1.3}
+.tn-liste a{padding:7px 12px;font-size:14px}
+.tn-a{font-weight:800;color:var(--tinte)}
+.tn-liste .tn-u{padding-left:26px;font-weight:600;color:var(--grau)}
+.tn-liste a:hover{background:var(--flaeche);color:var(--tinte)}
+.tn-liste a.an,.m-tn a.an{background:var(--akzent-hell);color:var(--akzent-text);font-weight:800}
+/* Klassenwahl neben den Überschriften, für die sie gilt */
+.abschnitt>h2 .klassen{margin-left:auto;font-weight:700;letter-spacing:0}
+.abschnitt>h2 .klassen button{background:var(--flaeche)}.abschnitt>h2 .klassen button.an{background:var(--akzent)}
+/* Der Reiter heißt schon „Sachinfos“: Überschrift nur für Vorleseprogramme */
+@media (min-width:701px){
+  .thema-seite .abschnitt[data-key="sachinfo"]>h2{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media (min-width:701px) and (max-width:1100px){
+  .kopf-zeile:has(.th-reiter) .blatt-chip span{display:none}
+  .thema-kopf{padding:20px 24px 2px}
+  .unterleiste.th-feld{padding:12px 24px 0}
+  .mit-leiste.thema-seite{grid-template-columns:104px minmax(0,1fr);gap:18px;padding:20px 24px 90px 12px}
+  .mit-leiste.thema-seite.ohne-leiste{padding-left:24px}
+}
+@media (min-width:701px) and (max-width:1020px){
+  .kopf-zeile:has(.th-reiter){padding:0 8px}
+  html.thema .logo-wahl{display:none}
+  .tn-zurueck{margin:0 2px 0 0;max-width:150px}
+  .th-reiter a{padding:0 9px;font-size:14.5px}.th-reiter a.aktiv::after{left:8px;right:8px}
+  .th-reiter .r-lang,.th-reiter small{display:none}.th-reiter .r-kurz{display:inline!important}
+  .tn-titel{font-size:13px;padding:0 6px 0 10px}
+  .thema-kopf .aktionen .plan-knopf span{display:none}.thema-kopf .aktionen button.plan-knopf{width:38px;padding:0;justify-content:center}
+}
+@media (min-width:701px) and (max-width:800px){.tn-zurueck{max-width:112px}.th-reiter a{padding:0 7px;font-size:14px}.th-reiter a.aktiv::after{left:6px;right:6px}}
+
+/* ---------- Handy ---------- */
+@media (max-width:700px){
+  :root{--tn-unten:calc(62px + env(safe-area-inset-bottom))}
+  html.thema{scroll-padding-top:calc(var(--kopf-h,52px) + 14px)}
+  html.thema .logo-wahl{display:none}
+  .tn-inhalt{display:grid!important}.tn-inhalt[hidden]{display:none!important}
+  .tn-zurueck{margin:0;padding:0 6px 0 0;max-width:60%;font-size:16px;flex:0 1 auto;min-width:0}
+  .tn-titel{justify-content:flex-start;text-align:left;padding:0 6px 0 0;font-size:14px}
+  html.titel-weg .tn-zurueck{padding:0;flex:none}html.titel-weg .tn-zurueck span{display:none}
+  .th-reiter{position:fixed;left:0;right:0;bottom:0;z-index:45;height:var(--tn-unten);padding:0 4px env(safe-area-inset-bottom);background:var(--karte);border-top:1px solid var(--linie)}
+  .th-reiter a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:1px;padding:0;font-size:11.5px;font-weight:700}
+  .th-reiter svg{display:block!important;width:52px;height:28px;padding:3px 0;border-radius:14px;transition:background .15s}
+  .th-reiter a.aktiv{font-weight:800}.th-reiter a.aktiv svg{background:var(--akzent-hell)}
+  .th-reiter a.aktiv::after,.th-reiter .r-lang,.th-reiter small{display:none}.th-reiter .r-kurz{display:block!important}
+  html.thema body{padding-bottom:var(--tn-unten)}
+  html.thema :is(.zt-toast,.ab-meldung,.lpm-toast,.rg-zurueck,.arb-wahl){bottom:calc(var(--tn-unten) + 12px)}
+  .thema-kopf{padding:14px 16px 2px;gap:12px;flex-wrap:wrap;align-items:center}
+  .thema-kopf .tbild{width:52px;height:52px;border-radius:12px}
+  .thema-kopf h1{font-size:20px;line-height:1.2}
+  .thema-kopf .tn-text{display:contents}
+  .thema-kopf h1{flex:1 1 0;min-width:0}
+  .thema-kopf .meta{order:3;flex-basis:100%;margin:0;position:relative}
+  .thema-kopf .kurz{display:none}
+  .thema-kopf .aktionen{gap:0;margin-right:-8px;align-self:center}
+  .thema-kopf .aktionen button,.thema-kopf .aktionen button.plan-knopf{width:38px;height:40px;padding:0;justify-content:center}
+  .thema-kopf .aktionen .plan-knopf span{display:none}
+  .thema-kopf .chip-gruppe{position:static}
+  .thema-kopf .gruppe-liste{left:0;right:0;width:auto;max-width:none;max-height:55vh}
+  .unterleiste.th-feld{height:var(--ul-h,44px);margin:6px 16px 0;padding:0;border-radius:11px;background:var(--akzent-hell)}
+  .unterleiste.th-feld .ul-wahl{flex:1;justify-content:space-between}.unterleiste.th-feld .ul-wahl::after{content:none}
+  .mit-leiste.thema-seite,.mit-leiste.thema-seite.ohne-leiste{display:block;padding:16px 16px 60px}
+  .m-tn a{padding:12px 20px;border-radius:0;font-size:16px}.m-tn .tn-u{padding:9px 20px 9px 38px;font-size:14.5px;font-weight:600;color:var(--grau)}
+}
+@media print{.th-reiter{display:none!important}}
+
+/* ---------- Menü: Bundesland der Lehrpläne ---------- */
+.gm-land{display:flex;align-items:center;gap:8px;padding:4px 12px 6px 42px}
+.gm-land div{display:flex;flex:1;gap:2px;padding:3px;border-radius:9px;background:var(--flaeche)}
+.gm-land button{flex:1;min-width:34px;height:28px;padding:0 6px;border-radius:7px;font-size:12.5px;font-weight:800;color:var(--grau)}
+.gm-land button.aktiv{background:var(--karte);color:var(--akzent-text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+@media (max-width:700px){.gm-land button{height:36px}}
