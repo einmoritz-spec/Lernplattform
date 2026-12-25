@@ -341,7 +341,7 @@ function baueBrowser(wurzel, opt) {
   });
   wurzel.addEventListener("change", e => { const s = e.target.closest?.("[data-sieb]"); if (s) { z.sieb[s.dataset.sieb] = s.value; zeichneInhalt(); } });
   let suchUhr = 0;
-  inp.addEventListener("input", () => { clearTimeout(suchUhr); suchUhr = setTimeout(() => { const neu = !z.q.trim(); z.q = inp.value; if (!z.q.trim()) z.filter = "alles"; else if (neu && eigene().some(k => k.id === z.wahl)) z.filter = "meine"; zeichneInhalt(); }, 120); });
+  inp.addEventListener("input", () => { clearTimeout(suchUhr); suchUhr = setTimeout(() => { if (!z.d) return; const neu = !z.q.trim(); z.q = inp.value; if (!z.q.trim()) z.filter = "alles"; else if (neu && eigene().some(k => k.id === z.wahl)) z.filter = "meine"; zeichneInhalt(); }, 120); });
   /* Wikimedia bremst bei vielen Bildern auf einmal und nennt 10 Sekunden Wartezeit: danach genau einmal neu versuchen */
   inhalt.addEventListener("error", e => {
     const i = e.target, r = i.closest?.(".bb-rahmen"); if (!r || !i.matches("img")) return;

@@ -92,14 +92,16 @@
 
 /* Aufs Arbeitsblatt */
 .pfo-karte{position:relative;min-width:0;display:flex;flex-direction:column}
-/* Symbole „Tafel“ und „Blatt“ oben rechts auf jedem Bild (Fremdbild.knoepfe): immer weiß mit dunklem Rand, auch im dunklen Design, damit sie auf jedem Foto zu sehen sind */
-.bild-kn{position:absolute;top:8px;right:8px;z-index:1;display:flex;gap:6px}
-.pfo-plus{position:relative;display:grid;place-items:center;width:34px;height:34px;box-sizing:border-box;border:1px solid #1b2029;border-radius:9px;background:#fff;color:#1b2029}
-.pfo-plus::before{content:"";position:absolute;inset:-6px -4px}   /* Tippfläche größer als das Symbol */
-.bild-kn .pfo-plus svg{width:20px;height:20px}
+/* Symbole „Tafel“ und „Blatt“ oben rechts auf jedem Bild (Fremdbild.knoepfe): nur das Zeichen, weiß auf dunkler Form, damit es auf hellen und dunklen Bildern zu sehen ist */
+.bild-kn{position:absolute;top:8px;right:8px;z-index:1;display:flex;gap:10px}
+.pfo-plus{position:relative;display:block;width:22px;height:22px;color:#fff}
+.pfo-plus::before{content:"";position:absolute;inset:-9px -5px}   /* Tippfläche größer als das Zeichen */
+.bild-kn .pfo-plus svg{display:block;width:22px;height:22px;stroke-width:2;overflow:visible}
+.pfo-plus .rand{fill:#12161d;stroke:#12161d;stroke-width:4.4}
+.pfo-plus.an{color:#7df0a4}
+.pfo-plus.an .rand{fill:none}
+@media (hover:hover){.pfo-plus:hover .rand{stroke:var(--akzent)}}
 .bild-kn .pfo-plus:last-child::after{left:auto;right:0;transform:none}   /* Hinweis ragt sonst am Handy über den Rand */
-.pfo-plus.an{background:var(--akzent);color:#fff}
-@media (hover:hover){.pfo-plus:hover{background:var(--akzent);color:#fff}}
 .laeuft{cursor:progress}
 .pfo .laeuft{opacity:.6}
 .pfo-plus.laeuft svg{opacity:.35}
@@ -140,7 +142,6 @@ html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
   .pfo.ein .pfo-zurueck{position:static}
   .pfo.ein .pfo-streifen{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76px;overflow-x:auto;padding:4px;margin:16px -4px 0}
   .pfo.ein .pfo-fuss{padding-bottom:10px}
-  .pfo-plus{width:36px;height:36px}
   .pfo-teile{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .pfo-teile::-webkit-scrollbar{display:none}
   .pfo-teile button{height:42px}
@@ -164,8 +165,5 @@ html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
   .pfo-zurueck{top:-8px}
   .pfo.ein .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pfo-tun .knopf{flex:1 1 auto;justify-content:center}
-  .pfo-raster .bild-kn{top:6px;right:6px;gap:4px}
-  .pfo-raster .pfo-plus{width:32px;height:32px}
-  .pfo-raster .pfo-plus::before{inset:-6px -2px}
 }
 @media (prefers-reduced-motion:reduce){.pfo,.pfo *{animation:none!important;transition:none!important}}

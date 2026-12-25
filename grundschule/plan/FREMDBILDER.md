@@ -33,7 +33,7 @@ Vorbild: `js/pflanzenfotos.js` (`alsFremd`, `waehlen`). Test: `tools/test/pflanz
 
 ## Symbole „Tafel“ und „Blatt“ auf den Bildern
 
-Wunsch von Moritz (25.12.2026): überall kleine Symbole ohne Beschriftung oben rechts auf dem Bild, weiß mit dünnem dunklem Rand, statt eigener Knöpfe darunter.
+Wunsch von Moritz (25.12.2026): überall kleine Symbole ohne Beschriftung oben rechts auf dem Bild, nur das Zeichen selbst ohne Kästchen, weiß mit dunkler Kontur, statt eigener Knöpfe darunter.
 
 - `<span class="bild-kn">${Fremdbild.knoepfe(name, { tafel: "data-tafel", blatt: "data-nimm", an })}</span>` in das Element mit dem Bild setzen (`position: relative`).
 - `Fremdbild.knopfTut(k, async () => …)` sperrt das Symbol, solange etwas läuft, `Fremdbild.knopfDrauf(k)` zeigt den Haken. Ein Tipp auf den Haken öffnet das Arbeitsblatt.

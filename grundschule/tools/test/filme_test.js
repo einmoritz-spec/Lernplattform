@@ -83,7 +83,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
 
   const teil5 = (async () => {
     const p = await seite("#/thema/sachunterricht/insekten-bienen"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".med-film");
-    const k = p.locator(".med-k", { has: p.locator(".med-film") }).first(), t = await k.locator(".pfo-k b").textContent(); pruefe("„Alles“: Filmkarte mit Länge und Abspielzeichen", /^\d:\d\d$/.test(await k.locator("small").textContent()));
+    const k = p.locator(".med-k", { has: p.locator(".med-film") }).first(), t = await k.locator("b").textContent(); pruefe("„Alles“: Filmkarte mit Länge und Abspielzeichen", /^\d:\d\d$/.test(await k.locator("small").textContent()));
     await k.locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Karte: Video-QR-Code liegt auf dem Blatt", await p.evaluate(() => ABSpeicher.aktuell().bs.at(-1).qrSym === "video"));
     await k.locator(".pfo-k").click(); await p.waitForFunction(v => document.querySelector(v + "video")?.readyState >= 2, EIN); pruefe("Karte öffnet genau diesen Film", await p.textContent(EIN + "h3") === t);
     await p.evaluate(v => document.querySelector(v + "video").play(), EIN); await p.evaluate(v => { window.__v = document.querySelector(v + "video"); }, EIN); await p.click('[data-med="alles"]'); pruefe("Wechsel hält den Film an", await p.evaluate(() => __v.paused));
