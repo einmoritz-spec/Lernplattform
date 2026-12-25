@@ -1,0 +1,53 @@
+/* „Filme“ auf der Themenseite und als Fenster (js/filme.js), baut auf css/pflanzenfotos.css auf */
+#filmfenster{padding:0;align-items:center;z-index:120}
+.fil .pfo-bild{aspect-ratio:16/9}
+.fil .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.pfo.fil.ein .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.fil .pfo-k i{font-style:normal}
+.fil-play{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
+.pfo .fil-play svg{width:22px;height:22px;fill:currentColor;stroke:none;margin-left:2px}
+.pfo-k:is(:hover,:focus-visible) .fil-play{background:var(--akzent)}
+
+.fil-buehne{display:grid;place-items:center;overflow:hidden}
+.fil-buehne video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#14171d}
+.fil-fehlt{display:grid;justify-items:center;gap:14px;padding:20px;color:#fff;text-align:center}
+.fil-kurz{font-size:15px!important}
+.fil-stand{flex-basis:100%;margin-top:6px;padding:12px 14px 14px;border-radius:12px;background:var(--flaeche)}
+.fil-stand>b{display:block;font-size:14.5px}
+.fil-stand>span,.fil-tipp{font-size:13.5px;color:var(--grau);line-height:1.45}
+.fil-stand>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.fil .fil-stand .knopf{background:var(--karte)}
+.fil .fil-tipp{margin:0}
+.fil-stand .fil-meldung{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:10px 0 0;font-size:13.5px;color:var(--tinte)}
+.fil-stand .fil-meldung:empty{display:none}
+.fil-meldung a,.fil-quelle a{color:var(--akzent);font-weight:700}
+.fil-meldung svg{color:var(--akzent)}
+.pfo-seite .fil-woerter{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
+.fil-woerter b{flex-basis:100%;color:var(--tinte);font-size:14.5px}
+.fil-woerter span{padding:3px 10px;border-radius:9px;background:var(--flaeche);color:var(--tinte);font-size:13.5px;font-weight:600}
+.fil-text{margin-top:16px;font-size:14px;line-height:1.55}
+.fil-text summary{cursor:pointer;font-weight:700;color:var(--akzent)}
+.fil-text div{margin-top:8px}
+.fil-text small{display:block;margin-top:8px;font-size:12.5px;color:var(--grau)}
+.pfo-seite .fil-quelle{margin-top:16px;font-size:13px}
+.fil-wege{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pfo.fil.ein .pfo-gross{height:auto;min-height:0;grid-template-columns:minmax(0,1fr) 320px}
+/* auf der Themenseite ohne schwarze Balken: der Film liegt oben auf der Karte, breit stehen darunter Wörter und Text */
+.pfo.fil.ein .fil-buehne{display:block;background:none;overflow:auto;scrollbar-width:thin}
+.pfo.fil.ein .fil-buehne video{display:block;position:static;height:auto;aspect-ratio:16/9}
+.pfo.fil.ein .fil-fehlt{aspect-ratio:16/9;align-content:center;background:#14171d}
+.fil-buehne .fil-woerter{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px;margin:16px 0 0}
+.fil-buehne .fil-text{text-align:left}
+.fil-buehne .fil-woerter b{flex:none;margin-right:4px}
+@media (min-width:901px){.pfo.fil.ein .fil-buehne{padding:18px 0 18px 18px}.pfo.fil.ein :is(.fil-buehne video,.fil-fehlt){border-radius:12px}}
+html.gs-dunkel .fil .fil-stand .knopf:hover{background:var(--linie)}
+
+@media (max-width:900px){
+  .fil .pfo-gross{grid-template-rows:min(56.25vw,46vh) minmax(0,1fr)}
+  .pfo.fil.ein .pfo-gross{height:auto;min-height:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+}
+@media (max-width:900px) and (orientation:landscape){.pfo.fil:not(.ein) .pfo-gross{grid-template-columns:minmax(0,1fr) 280px;grid-template-rows:minmax(0,1fr)}}
+@media (max-width:600px){
+  .pfo.fil .pfo-raster,.pfo.fil.ein .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fil-play{width:40px;height:40px;margin:-20px 0 0 -20px}
+}
