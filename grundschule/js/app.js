@@ -510,6 +510,7 @@ async function zeigeThema(fach, id) {
   });
   themaListen();
   sachinfoRaster();
+  window.Pflanzenfotos?.themenKnopf(key);
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab = q.get("abschnitt");
     const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
     const g = ziel ? reiterVon(ziel.closest(".abschnitt")?.dataset.key) : sessionStorage.getItem("gsp.reiter." + key);

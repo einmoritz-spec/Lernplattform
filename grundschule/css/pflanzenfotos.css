@@ -1,0 +1,109 @@
+/* Fenster „Pflanzenfotos“ (js/pflanzenfotos.js): Foto-Datenbank von botanikus.de */
+#pflanzenfotos{padding:0;align-items:center;z-index:120}
+.pfo{position:relative;display:flex;flex-direction:column;width:min(1240px,94vw);height:min(860px,90vh);background:var(--karte);border-radius:20px;box-shadow:0 24px 80px rgba(15,20,30,.28);overflow:hidden;animation:pfo-auf .18s ease-out}
+@keyframes pfo-auf{from{opacity:0;transform:translateY(10px)}}
+.pfo svg{width:18px;height:18px;flex:none}
+
+.pfo-kopf{display:flex;align-items:center;gap:20px;padding:18px 20px 14px 24px;flex:none}
+.pfo-kopf h2{display:flex;align-items:center;gap:10px;margin:0;font-size:21px;font-weight:800;white-space:nowrap}
+.pfo-kopf h2 svg{width:24px;height:24px;color:var(--akzent)}
+.pfo-suche{position:relative;display:flex;align-items:center;flex:1;min-width:0;max-width:560px;margin-left:auto;height:44px;padding:0 5px 0 14px;gap:10px;border-radius:12px;background:var(--flaeche);color:var(--grau);box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .15s}
+.pfo-suche:focus-within{box-shadow:inset 0 0 0 1.5px var(--akzent)}
+.pfo-suche input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;font:inherit;font-size:16px;color:var(--tinte)}
+.pfo-suche input::-webkit-search-cancel-button{filter:grayscale(1);opacity:.55;cursor:pointer}
+.pfo-los{height:34px;padding:0 14px;border-radius:9px;background:var(--akzent);color:#fff;font-size:14px;font-weight:700}
+.pfo-los:hover{filter:brightness(1.06)}
+.pfo-zu{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:10px;color:var(--grau)}
+.pfo-zu:hover{background:var(--flaeche);color:var(--tinte)}
+.pfo-zu svg{width:22px;height:22px}
+
+.pfo-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 24px 14px;flex:none;position:relative}
+.pfo-chips button{height:32px;padding:0 13px;border-radius:16px;background:var(--flaeche);color:var(--grau);font-size:14px;font-weight:700;white-space:nowrap;flex:none}
+.pfo-chips button:hover{color:var(--tinte)}
+.pfo-chips button.an{background:var(--akzent);color:#fff}
+
+.pfo-inhalt{flex:1;min-height:0;overflow:auto;padding:4px 24px 24px;outline:0;border-top:1px solid var(--linie);scrollbar-width:thin}
+.pfo-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px 18px;padding-top:16px}
+.pfo-k{display:flex;flex-direction:column;min-width:0;text-align:left;border-radius:14px}
+.pfo-k b{font-size:15.5px;line-height:1.3;margin-top:9px}
+.pfo-k i{font-size:13.5px;line-height:1.35;color:var(--hell);margin-top:1px}
+.pfo-bild{position:relative;display:block;width:100%;aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:var(--flaeche)}
+.pfo-bild img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.pfo-k:hover .pfo-bild img{transform:scale(1.035)}
+.pfo-bild small{position:absolute;right:8px;bottom:8px;display:flex;align-items:center;gap:4px;height:24px;padding:0 8px;border-radius:12px;background:rgba(20,24,32,.68);color:#fff;font-size:12.5px;font-weight:700}
+.pfo-bild small svg{width:14px;height:14px}
+.pfo-bild.fehlt img,.pfo-streifen .fehlt img{visibility:hidden}
+.pfo :is(button,a):focus-visible{outline:2.5px solid var(--akzent);outline-offset:2px}
+.pfo-mehr{display:flex;margin:26px auto 0;height:40px;padding:0 20px;font-size:14.5px}
+
+.lade .pfo-bild,.lade b,.lade i{animation:pfo-puls 1.3s ease-in-out infinite alternate}
+.lade b,.lade i{height:14px;width:70%;border-radius:5px;background:var(--flaeche)}
+.lade i{height:11px;width:45%;margin-top:7px}
+@keyframes pfo-puls{to{opacity:.45}}
+
+.pfo-leer{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100%;padding:30px 10px;text-align:center}
+.pfo-leer>svg{width:44px;height:44px;stroke-width:1.4;color:var(--akzent);margin-bottom:12px}
+.pfo-leer b{font-size:18px}
+.pfo-leer p{max-width:46ch;margin:6px 0 0;color:var(--grau);font-size:15px;line-height:1.55}
+.pfo-leer>div{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.pfo .knopf{height:38px;padding:0 14px;font-size:14px}
+
+.pfo-fuss{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:10px 24px;border-top:1px solid var(--linie);font-size:13px;color:var(--grau);flex:none}
+.pfo-fuss a{color:var(--akzent);font-weight:700}
+
+/* Großansicht: Foto links, Angaben und weitere Fotos rechts */
+.pfo.mit-gross>.pfo-inhalt{display:none}
+.pfo-gross{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:minmax(0,1fr)}
+.pfo-buehne{position:relative;min-height:0;background:#14171d;touch-action:pan-y pinch-zoom}
+.pfo-buehne img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.pfo-fehlt{display:none;position:absolute;inset:0;place-content:center;color:#d5d9e0;font-size:15px}
+.pfo-buehne.fehlt img{visibility:hidden}
+.pfo-buehne.fehlt .pfo-fehlt{display:grid}
+.pfo-pf{position:absolute;top:50%;display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:rgba(20,24,32,.6);color:#fff}
+.pfo-pf:hover{background:rgba(20,24,32,.88)}
+.pfo-pf.l{left:14px}.pfo-pf.r{right:14px}
+.pfo-pf svg{width:24px;height:24px}
+.pfo-nr{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:3px 11px;border-radius:12px;background:rgba(20,24,32,.68);color:#fff;font-size:13px;font-weight:700}
+.pfo-seite{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:14px 20px 20px;scrollbar-width:thin}
+.pfo-zurueck{display:flex;align-items:center;gap:4px;align-self:flex-start;height:36px;margin:0 0 10px -6px;padding:0 10px 0 4px;border-radius:9px;color:var(--akzent);font-size:14.5px;font-weight:700;flex:none}
+.pfo-zurueck:hover{background:var(--akzent-hell)}
+.pfo-seite h3{margin:0;font-size:22px;font-weight:800;line-height:1.25}
+.pfo-seite>i{color:var(--grau);font-size:15.5px;line-height:1.4;margin-top:2px}
+.pfo-seite p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--grau)}
+.pfo-seite p+p{margin-top:4px}
+.pfo-tun{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pfo-streifen{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.pfo-streifen button{aspect-ratio:1;border-radius:9px;overflow:hidden;background:var(--flaeche)}
+.pfo-streifen img{width:100%;height:100%;object-fit:cover;display:block}
+.pfo-streifen button.an{outline:2.5px solid var(--akzent);outline-offset:2px}
+
+html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
+
+@media (max-width:900px){
+  .pfo{width:100%;height:100dvh;border-radius:0;padding-top:env(safe-area-inset-top)}
+  .pfo-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .pfo-chips::-webkit-scrollbar{display:none}
+  .pfo-chips button{height:38px;border-radius:19px}
+  .pfo-gross{grid-template-columns:1fr;grid-template-rows:minmax(0,54%) minmax(0,1fr)}
+  .pfo-streifen{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}
+  .pfo .knopf{height:44px}
+  .pfo-zurueck{position:sticky;top:-14px;z-index:1;height:44px;background:var(--karte)}
+  .pfo-fuss{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+}
+@media (max-width:900px) and (orientation:landscape){.pfo-gross{grid-template-columns:minmax(0,1fr) 280px;grid-template-rows:minmax(0,1fr)}}
+@media (max-width:600px){
+  .pfo-kopf{flex-wrap:wrap;gap:8px 10px;padding:10px 10px 12px 16px}
+  .pfo-kopf h2{flex:1;font-size:19px}
+  .pfo-zu{width:44px;height:44px}
+  .pfo-suche{order:3;flex-basis:100%;max-width:none;margin:0 6px 0 0}
+  .pfo-chips{padding:0 16px 12px}
+  .pfo-inhalt{padding:0 16px 20px}
+  .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;padding-top:14px}
+  .pfo-k b{font-size:14.5px}
+  .pfo-k i{font-size:13px}
+  .pfo-fuss{padding-left:16px;padding-right:16px;font-size:12.5px}
+  .pfo-seite{padding:8px 16px 16px}
+  .pfo.mit-gross:not(.eine) :is(.pfo-suche,.pfo-chips){display:none}
+  .pfo-zurueck{top:-8px}
+}
+@media (prefers-reduced-motion:reduce){.pfo,.pfo *{animation:none!important;transition:none!important}}
