@@ -139,6 +139,7 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .m-inhalt small{font-size:12px;font-weight:700;color:var(--hell);flex:none}
   .m-inhalt svg{width:18px;height:18px;flex:none;stroke-width:2.4}
   .mit-leiste,.mit-leiste.zu{display:block;padding:0 16px 80px;max-width:none}
+  .abschnitt>h2 .pfo-hin{display:flex}
   .mit-leiste>.seitenleiste{display:none}
 
   /* Seiten */

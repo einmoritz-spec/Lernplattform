@@ -1269,8 +1269,6 @@ html:has(.th-reiter){scroll-padding-top:calc(var(--kopf) + var(--unter) + var(--
 .abschnitt[hidden]{display:none}
 .abschnitt>h2 .h2-zusatz{font-size:12px;font-weight:800;color:var(--hell);letter-spacing:.06em}
 .abschnitt>h2 #quKopie{margin-left:auto;font-size:13.5px}
-.abschnitt>h2 .pfo-knopf{margin-left:auto;height:36px;color:var(--akzent);background:var(--akzent-hell)}
-.abschnitt>h2 .pfo-knopf:hover{color:var(--akzent);filter:brightness(.97)}
 .apa-inline{background:none;padding:0;max-height:none;font-size:15px;line-height:1.6}
 .apa-inline p{margin:0 0 9px;padding-left:2.2em;text-indent:-2.2em}
 
@@ -1552,3 +1550,4 @@ h4 .h-q{display:inline-block;margin-left:8px}h4 .h-q .quelle:first-child{margin-
 .dg-m[open]>summary,.dg-m>.dg-in{padding-right:12px}
 .dg-m>.dg-in{padding-left:12px;padding-bottom:6px}
 .dg-nix{color:var(--grau)}
+.abschnitt>h2 .pfo-hin{display:none;margin-left:auto;height:40px;color:var(--akzent);background:var(--akzent-hell)}

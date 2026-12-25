@@ -47,7 +47,7 @@ window.TafelBild = (() => {
   /* ---------- in die Liste und ans Tafeltool ---------- */
   function aufnehmen(b) {
     const l = liste().filter(x => x.src !== b.src);
-    l.unshift({ src: b.src, titel: b.titel || "", quelle: b.quelle || "", t: Date.now() });
+    l.unshift({ src: b.src, titel: b.titel || "", quelle: b.quelle || "", bq: b.bq || null, ton: b.ton || null, t: Date.now() });
     /* aus der Liste gefallene eigene Bilder auch aus IndexedDB löschen */
     l.slice(MAX).forEach(x => loeschen(x.src));
     merken(l);
@@ -58,7 +58,7 @@ window.TafelBild = (() => {
   }
   function senden(b) {
     aufnehmen(b);
-    const neu = { src: b.src, titel: b.titel || "", quelle: b.quelle || "" };
+    const neu = { src: b.src, titel: b.titel || "", quelle: b.quelle || "", bq: b.bq || null, ton: b.ton || null };   // bq: Nachweis fremder Bilder, ton: Aufnahme dazu (js/fremdbild.js)
     if (window.KL?.einst) { Object.assign(KL.einst("bild", {}), neu); KL.speichern(); }
     else try {
       const D = JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}"), k = (D.klassen || []).find(x => x.id === D.aktiv), ort = k ? (k.einst ||= {}) : (D.einst ||= {});

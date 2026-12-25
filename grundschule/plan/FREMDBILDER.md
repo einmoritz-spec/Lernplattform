@@ -1,0 +1,31 @@
+# Fremde Sammlungen: aufs Arbeitsblatt und an die Tafel
+
+Wunsch von Moritz (25.12.2026): Was in Sammlungen wie den Pflanzenfotos zu sehen ist, soll sich direkt aufs Arbeitsblatt und richtig integriert ins Tafeltool bringen lassen. Die Quelle kommt immer mit.
+Alles Gemeinsame steht in `js/fremdbild.js`. Eine neue Sammlung baut keine eigene Übernahme.
+
+## Ein Bild beschreiben
+```js
+const f = {
+  id: "https://…/foto.jpg",                 // feste Adresse, daran wird das Bild wiedererkannt
+  titel: "Schneeglöckchen",
+  bq: { a: "netz", w: "Urheber", l: "CC BY 4.0", u: "https://Seite-des-Originals" },
+  hole: async () => (await fetch(adresse)).blob(),
+  gross: true,                              // wahlweise: volle Blattbreite, z. B. Karten
+  ton: { src: "https://…/ruf.mp3", bq },    // wahlweise: Aufnahme, an der Tafel mit Abspielknopf
+};
+```
+`w` und `l` sind freier Text. Gezeigt wird „w, l, domain von u“, auf dem Blatt unten und an der Tafel klein im Bild.
+Erlaubt die fremde Seite das Auslesen nicht (kein CORS), reicht der Worker im privaten Repo das Bild durch: eigene Route in `worker.js`, Adresse streng auf die eigene Sammlung prüfen, dann `fremdbild(ziel, kopf, antwort)` aus `fremdbild.js` aufrufen (Vorbild: `pflanzenbild` in `botanikus.js`). In der App dann `Hefte.holen("grundschule/…/bild?u=…")`.
+
+## Knöpfe in der eigenen Oberfläche
+- `await Fremdbild.aufsBlatt(f)` legt es auf das aktuelle Arbeitsblatt, `Fremdbild.istDrauf(f)` sagt, ob es dort schon liegt.
+- `await Fremdbild.anDieTafel(f)` öffnet das Tafeltool mit dem Bild. Ein eigenes Fenster vorher schließen.
+- Beide werfen einen Fehler, wenn das Bild nicht zu holen ist. Den Knopf dann wieder freigeben.
+
+## Beim Bildeinfügen und im Tafeltool zur Wahl stehen
+```js
+Fremdbild.anmelden({ id: "pflanzenfotos", name: "Pflanzenfotos", ic: "<svg …>", da: () => bool, waehlen: () => Promise<f | null> });
+```
+Damit erscheint die Sammlung von selbst im Bildbrowser des Arbeitsblatts und in der Tafelkarte „Bild“. `waehlen` öffnet das Fenster der Sammlung und liefert das gewählte `f`, beim Schließen `null`. `js/fremdbild.js` steht in `index.html` vor den Sammlungen.
+
+Vorbild: `js/pflanzenfotos.js` (`alsFremd`, `waehlen`). Test: `tools/test/pflanzenfotos_test.js`.
