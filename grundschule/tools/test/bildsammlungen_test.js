@@ -21,7 +21,7 @@ const DATEN = Object.fromEntries(["wolken", "verkehrszeichen"].map(s => [s, JSON
     await c.route(u => u.protocol === "https:", r => r.abort());
     await p.goto(BASIS + "#/thema/sachunterricht/" + thema); await p.waitForSelector(".med", { timeout: 30000 }); return p;
   };
-  const hin = async (p, s) => { const r = p.locator(`[data-med=${s}]`); if (await r.count()) await r.click(); await p.locator("#med-" + s).scrollIntoViewIfNeeded(); await p.waitForSelector(`#med-${s} .ast-k`); };
+  const hin = async (p, s) => { const r = p.locator(`[data-med=${s}]`); if (await r.count()) await r.click(); await p.evaluate(() => document.querySelector(".med").scrollIntoView()); await p.waitForSelector(`#med-${s} .ast-k`); };
   const foto = async (p, s, name) => { if (ZIEL) { await p.waitForTimeout(700); await p.locator(s).screenshot({ path: path.join(ZIEL, name + ".png") }); } };
   for (const [s, thema, name, wort, treffer] of FAELLE) {
     if (!DATEN[s].arten.length) continue;

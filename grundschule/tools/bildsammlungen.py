@@ -50,12 +50,44 @@ cumulonimbus | Gewitterwolke | Cumulonimbus | turm | Gewitter Amboss Blitz Hagel
 nebel | Nebel | Wolke am Boden | mehr | Dunst | Nebel besteht aus winzigen Wassertröpfchen in der Luft am Boden. Man sieht weniger als einen Kilometer weit.
 kondensstreifen | Kondensstreifen | Wolke vom Flugzeug | mehr | Flugzeug Streifen | Diese Wolken macht der Mensch: Der Wasserdampf in den Abgasen von Flugzeugen wird zu Tröpfchen, die schnell zu Eiskristallen gefrieren.
 """
-# Dateiname | Wolke | Datei bei Commons
+# Dateiname | Wolke | Datei bei Commons | was das Foto zeigt (freiwillig)
 WOLKENBILDER = """
+cumulus-1 | cumulus | Cumulus humilis Schönwald im Schwarzwald 20180810.jpg | 
+cumulus-2 | cumulus | Cumulus humilis clouds.jpg | 
+cumulus-3 | cumulus | Cumulus mediocris-1.jpg | 
+stratus-1 | stratus | Cloud layer above Badderfjorden, Kvænangen, Troms, Norway, 2014 August.jpg | 
+stratus-2 | stratus | 2019-11-30 12 58 05 Stratus clouds over a field along Old Ox Road in the Dulles section of Sterling, Loudoun County, Virginia.jpg | 
+stratus-3 | stratus | 2020-05-18 09 13 58 Stratus clouds with bases that are about 700 feet above ground level over the KLWX WSR-88D NEXRAD in the Dulles section of Sterling, Loudoun County, Virginia.jpg | 
+stratocumulus-1 | stratocumulus | Stratocumulus and cumulus over Gåseberg.jpg | 
+stratocumulus-2 | stratocumulus | Stratocumulus-Mixtur über den Rhön, 4. Juli 2020 II.jpg | 
+altocumulus-1 | altocumulus | Altocumulus and cumulus over Gåseberg.jpg | 
+altocumulus-2 | altocumulus | Altocumulus-Tag in Limburg am 19.05.2020 X.jpg | 
+altostratus-1 | altostratus | Astranslucidus01.jpg | 
+altostratus-2 | altostratus | Cirrostratus transformiert zu Altostratus III.jpg | 
+cirrus-1 | cirrus | Cirrus clouds with 3D look.jpg | 
+cirrus-2 | cirrus | Cirrus Sierra.JPG | 
+cirrocumulus-1 | cirrocumulus | Cirrocumulus clouds Thousand Oaks July 2010.jpg | 
+cirrocumulus-2 | cirrocumulus | 2025-07-29 11 09 00 Cirrocumulus clouds viewed from Ann M. Banchoff Park in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg | 
+cirrostratus-1 | cirrostratus | 22°-Ring in Cirrostratus, Weitwinkelaufnahme.jpg | 
+cirrostratus-2 | cirrostratus | Cirrostratus transformiert zu Altostratus II.jpg | 
+nimbostratus-1 | nimbostratus | Nimbostratus praecipitatio.JPG | 
+nimbostratus-2 | nimbostratus | Nimbostratus over Tartu.JPG | 
+cumulonimbus-1 | cumulonimbus | Cumulonimbus incus over Warsaw, Poland.jpg | 
+cumulonimbus-2 | cumulonimbus | Cumulonimbus-incus.JPG | 
+cumulonimbus-3 | cumulonimbus | Cumulonimbus capillatus incus-pjt.jpg | aus dem Flugzeug
+cumulonimbus-4 | cumulonimbus | Four Cumulonimbus Incus.jpg | vier in einer Reihe
+nebel-1 | nebel | Dülmen, Leuste, Bäume im Nebel -- 2020 -- 5041.jpg | 
+nebel-2 | nebel | Landguet Ried im Nebel 01.jpg | 
+nebel-3 | nebel | Truppachtal Nebel 2043513.jpg | im Tal
+kondensstreifen-1 | kondensstreifen | Plane contrail in Esbjerg.jpg | 
+kondensstreifen-2 | kondensstreifen | Contrail, clearer plane, sep 11 2026.jpg | 
 """
 
 # passender Klexikon-Artikel (danach tools/klexikon.py), bei allen anderen Wolken „Wolke“
 KLEXIKON = {"nebel": "Nebel", "cumulonimbus": "Gewitter", "350": "Zebrastreifen", "131": "Ampel"}
+
+# von Commons als fertig gerechnetes Bild geholt, die SVG-Datei war nicht zu bekommen
+ALS_WEBP = {"123", "133", "151", "308"}
 
 ZEICHEN_GRUPPEN = [("fuss", "Zu Fuß"), ("rad", "Mit dem Rad"), ("vorfahrt", "Vorfahrt"), ("gefahr", "Gefahrzeichen"), ("gebot", "Gebote"), ("verbot", "Verbote"), ("hinweis", "Hinweise")]
 # Nummer | Name | Gruppen | Suchwörter | Text | Datei bei Commons (ohne „Zeichen “ und „.svg“)
@@ -127,14 +159,14 @@ def hole(u):
     sys.exit("Commons antwortet nicht: " + u)
 
 
-def angaben(datei):
+def angaben(datei, svg=False):
     """Adresse, Urheber und Lizenz einer Datei bei Commons"""
     q = json.loads(hole(COMMONS + "w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo", "titles": "File:" + datei,
         "iiprop": "url|extmetadata", "iiurlwidth": MAX, "iiextmetadatafilter": "Artist|LicenseShortName"})))
     i = q["query"]["pages"][0]["imageinfo"][0]
     wert = lambda k: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", i["extmetadata"].get(k, {}).get("value", "")))).strip()
-    return {"bild": i["url"] if datei.endswith(".svg") else i["thumburl"], "w": wert("Artist"), "l": wert("LicenseShortName"), "o": i["descriptionurl"]}
+    return {"bild": i["url"] if svg else i["thumburl"], "w": wert("Artist"), "l": wert("LicenseShortName"), "o": i["descriptionurl"]}
 
 
 def lizenz(l):
@@ -174,13 +206,17 @@ def bild(ordner, name, datei, merk):
         print("fehlt noch", name)
         return []
     if not m or not ziel.exists():
-        a = angaben(datei)
+        a = angaben(datei, ziel.suffix == ".svg")
         roh = hole(a.pop("bild"))
         ziel.parent.mkdir(parents=True, exist_ok=True)
         if ziel.suffix == ".svg":
             ziel.write_text(svg_putzen(roh.decode("utf-8"), name), encoding="utf-8")
             a["w"] = zeichner(a["w"])
+        elif ordner.endswith("verkehrszeichen"):
+            Image.open(io.BytesIO(roh)).convert("RGBA").save(ziel, "WEBP", lossless=True, method=6)
+            a["w"] = zeichner(a["w"])
         else:
+            a["w"] = a["w"].split(" --")[0].strip()
             im = ImageOps.exif_transpose(Image.open(io.BytesIO(roh))).convert("RGB")
             im.thumbnail((MAX, MAX), Image.LANCZOS)
             im.save(ziel, "WEBP", quality=GUETE, method=6)
@@ -201,9 +237,9 @@ def schreibe(id, titel, gruppen, arten):
 def main():
     merk = json.loads(MERK.read_text(encoding="utf-8")) if MERK.exists() else {}
     wolken = [{"name": n, "latein": u, "kx": KLEXIKON.get(k, "Wolke"), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
-        b for d, k2, c in zeilen(WOLKENBILDER, 3) if k2 == k for b in bild("sachunterricht/wolken", d + ".webp", c, merk)]} for k, n, u, g, w, x in zeilen(WOLKEN, 6)]
+        {**b, **({"was": was} if was else {})} for d, k2, c, was in zeilen(WOLKENBILDER, 4) if k2 == k for b in bild("sachunterricht/wolken", d + ".webp", c, merk)]} for k, n, u, g, w, x in zeilen(WOLKEN, 6)]
     zeichen = [{"name": n, "latein": "Zeichen " + nr, **({"kx": KLEXIKON[nr]} if nr in KLEXIKON else {}), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
-        {**b, "breite": 30} for b in bild("sachunterricht/verkehrszeichen", nr + ".svg", f"Zeichen {c}.svg", merk)]} for nr, n, g, w, x, c in zeilen(ZEICHEN, 6)]
+        {**b, "breite": 30} for b in bild("sachunterricht/verkehrszeichen", nr + (".webp" if nr in ALS_WEBP else ".svg"), f"Zeichen {c}.svg", merk)]} for nr, n, g, w, x, c in zeilen(ZEICHEN, 6)]
     wolken, zeichen = ([a for a in l if a["fotos"]] for l in (wolken, zeichen))
     schreibe("wolken", "Wolken", WOLKEN_GRUPPEN, wolken)
     schreibe("verkehrszeichen", "Verkehrszeichen", ZEICHEN_GRUPPEN, zeichen)

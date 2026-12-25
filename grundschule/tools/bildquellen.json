@@ -233,6 +233,94 @@
    "NASA/Josh Valcarcel, images.nasa.gov",
    "NASA/Josh Valcarcel"
   ],
+  "commons-uoaei1-cc-by-sa-4-0": [
+   "Uoaei1, CC BY-SA 4.0, commons.wikimedia.org",
+   "Uoaei1, CC BY-SA 4.0"
+  ],
+  "commons-toby-hudson-cc-by-sa-3-0": [
+   "Toby Hudson, CC BY-SA 3.0, commons.wikimedia.org",
+   "Toby Hudson, CC BY-SA 3.0"
+  ],
+  "commons-kreuzschnabel-cc-by-sa-3-0": [
+   "Kreuzschnabel, CC BY-SA 3.0, commons.wikimedia.org",
+   "Kreuzschnabel, CC BY-SA 3.0"
+  ],
+  "commons-ximonic-simo-r-s-nen-cc-by-sa-4-0": [
+   "Ximonic (Simo Räsänen), CC BY-SA 4.0, commons.wikimedia.org",
+   "Ximonic (Simo Räsänen), CC BY-SA 4.0"
+  ],
+  "commons-famartin-cc-by-sa-4-0": [
+   "Famartin, CC BY-SA 4.0, commons.wikimedia.org",
+   "Famartin, CC BY-SA 4.0"
+  ],
+  "commons-w-carter-cc-by-sa-4-0": [
+   "W.carter, CC BY-SA 4.0, commons.wikimedia.org",
+   "W.carter, CC BY-SA 4.0"
+  ],
+  "commons-gerritr-cc-by-sa-4-0": [
+   "GerritR, CC BY-SA 4.0, commons.wikimedia.org",
+   "GerritR, CC BY-SA 4.0"
+  ],
+  "commons-rollcloud-cc-by-sa-3-0": [
+   "Rollcloud, CC BY-SA 3.0, commons.wikimedia.org",
+   "Rollcloud, CC BY-SA 3.0"
+  ],
+  "commons-simon-a-eugster-cc-by-sa-3-0": [
+   "Simon A. Eugster, CC BY-SA 3.0, commons.wikimedia.org",
+   "Simon A. Eugster, CC BY-SA 3.0"
+  ],
+  "commons-jebulon-cc-by-sa-3-0": [
+   "Jebulon, CC BY-SA 3.0, commons.wikimedia.org",
+   "Jebulon, CC BY-SA 3.0"
+  ],
+  "commons-king-of-hearts-cc-by-sa-3-0": [
+   "King of Hearts, CC BY-SA 3.0, commons.wikimedia.org",
+   "King of Hearts, CC BY-SA 3.0"
+  ],
+  "commons-simon-eugster-cc-by-sa-3-0": [
+   "Simon Eugster, CC BY-SA 3.0, commons.wikimedia.org",
+   "Simon Eugster, CC BY-SA 3.0"
+  ],
+  "commons-j-ri-kamenik-cc-by-sa-3-0": [
+   "Jüri Kamenik, CC BY-SA 3.0, commons.wikimedia.org",
+   "Jüri Kamenik, CC BY-SA 3.0"
+  ],
+  "commons-kamil-nowacki-cc-by-sa-4-0": [
+   "Kamil Nowacki, CC BY-SA 4.0, commons.wikimedia.org",
+   "Kamil Nowacki, CC BY-SA 4.0"
+  ],
+  "commons-c-messier-cc-by-sa-3-0": [
+   "C messier, CC BY-SA 3.0, commons.wikimedia.org",
+   "C messier, CC BY-SA 3.0"
+  ],
+  "commons-pjt56-cc-by-sa-4-0": [
+   "Pjt56, CC BY-SA 4.0, commons.wikimedia.org",
+   "Pjt56, CC BY-SA 4.0"
+  ],
+  "commons-peter-broster-cc0": [
+   "Peter Broster, CC0, commons.wikimedia.org",
+   "Peter Broster, CC0"
+  ],
+  "commons-dietmar-rabich-cc-by-sa-4-0": [
+   "Dietmar Rabich, CC BY-SA 4.0, commons.wikimedia.org",
+   "Dietmar Rabich, CC BY-SA 4.0"
+  ],
+  "commons-kritzolina-cc-by-sa-4-0": [
+   "Kritzolina, CC BY-SA 4.0, commons.wikimedia.org",
+   "Kritzolina, CC BY-SA 4.0"
+  ],
+  "commons-ermell-cc-by-sa-4-0": [
+   "Ermell, CC BY-SA 4.0, commons.wikimedia.org",
+   "Ermell, CC BY-SA 4.0"
+  ],
+  "commons-kent-madsen-cc-by-sa-2-0": [
+   "Kent Madsen, CC BY-SA 2.0, commons.wikimedia.org",
+   "Kent Madsen, CC BY-SA 2.0"
+  ],
+  "commons-logan-m-diel-cc0": [
+   "Logan M Diel, CC0, commons.wikimedia.org",
+   "Logan M Diel, CC0"
+  ],
   "commons-zeichnung-nach-stvo-gemeinfrei": [
    "Zeichnung nach StVO, gemeinfrei, commons.wikimedia.org",
    "Zeichnung nach StVO, gemeinfrei"
@@ -914,6 +1002,35 @@
   "sachunterricht/weltraum/hubble-teleskop.webp": "nasa-nasa",
   "sachunterricht/weltraum/voyager.webp": "nasa-jplc",
   "sachunterricht/weltraum/landung-fallschirm.webp": "nasa-valcarcel",
+  "sachunterricht/wolken/cumulus-1.webp": "commons-uoaei1-cc-by-sa-4-0",
+  "sachunterricht/wolken/cumulus-2.webp": "commons-toby-hudson-cc-by-sa-3-0",
+  "sachunterricht/wolken/cumulus-3.webp": "commons-kreuzschnabel-cc-by-sa-3-0",
+  "sachunterricht/wolken/stratus-1.webp": "commons-ximonic-simo-r-s-nen-cc-by-sa-4-0",
+  "sachunterricht/wolken/stratus-2.webp": "commons-famartin-cc-by-sa-4-0",
+  "sachunterricht/wolken/stratus-3.webp": "commons-famartin-cc-by-sa-4-0",
+  "sachunterricht/wolken/stratocumulus-1.webp": "commons-w-carter-cc-by-sa-4-0",
+  "sachunterricht/wolken/stratocumulus-2.webp": "commons-gerritr-cc-by-sa-4-0",
+  "sachunterricht/wolken/altocumulus-1.webp": "commons-w-carter-cc-by-sa-4-0",
+  "sachunterricht/wolken/altocumulus-2.webp": "commons-gerritr-cc-by-sa-4-0",
+  "sachunterricht/wolken/altostratus-1.webp": "commons-rollcloud-cc-by-sa-3-0",
+  "sachunterricht/wolken/altostratus-2.webp": "commons-gerritr-cc-by-sa-4-0",
+  "sachunterricht/wolken/cirrus-1.webp": "commons-simon-a-eugster-cc-by-sa-3-0",
+  "sachunterricht/wolken/cirrus-2.webp": "commons-jebulon-cc-by-sa-3-0",
+  "sachunterricht/wolken/cirrocumulus-1.webp": "commons-king-of-hearts-cc-by-sa-3-0",
+  "sachunterricht/wolken/cirrocumulus-2.webp": "commons-famartin-cc-by-sa-4-0",
+  "sachunterricht/wolken/cirrostratus-1.webp": "commons-gerritr-cc-by-sa-4-0",
+  "sachunterricht/wolken/cirrostratus-2.webp": "commons-gerritr-cc-by-sa-4-0",
+  "sachunterricht/wolken/nimbostratus-1.webp": "commons-simon-eugster-cc-by-sa-3-0",
+  "sachunterricht/wolken/nimbostratus-2.webp": "commons-j-ri-kamenik-cc-by-sa-3-0",
+  "sachunterricht/wolken/cumulonimbus-1.webp": "commons-kamil-nowacki-cc-by-sa-4-0",
+  "sachunterricht/wolken/cumulonimbus-2.webp": "commons-c-messier-cc-by-sa-3-0",
+  "sachunterricht/wolken/cumulonimbus-3.webp": "commons-pjt56-cc-by-sa-4-0",
+  "sachunterricht/wolken/cumulonimbus-4.webp": "commons-peter-broster-cc0",
+  "sachunterricht/wolken/nebel-1.webp": "commons-dietmar-rabich-cc-by-sa-4-0",
+  "sachunterricht/wolken/nebel-2.webp": "commons-kritzolina-cc-by-sa-4-0",
+  "sachunterricht/wolken/nebel-3.webp": "commons-ermell-cc-by-sa-4-0",
+  "sachunterricht/wolken/kondensstreifen-1.webp": "commons-kent-madsen-cc-by-sa-2-0",
+  "sachunterricht/wolken/kondensstreifen-2.webp": "commons-logan-m-diel-cc0",
   "sachunterricht/verkehrszeichen/350.svg": "commons-zeichnung-nach-stvo-gemeinfrei",
   "sachunterricht/verkehrszeichen/239.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/237.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
@@ -929,6 +1046,7 @@
   "sachunterricht/verkehrszeichen/131.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/259.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/201.svg": "commons-mediatus-gemeinfrei",
+  "sachunterricht/verkehrszeichen/151.webp": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/206.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/205.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/301.svg": "commons-mediatus-gemeinfrei",
@@ -936,6 +1054,7 @@
   "sachunterricht/verkehrszeichen/307.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/102.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/208.svg": "commons-mediatus-gemeinfrei",
+  "sachunterricht/verkehrszeichen/308.webp": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/244.1.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/254.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/250.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
@@ -946,10 +1065,12 @@
   "sachunterricht/verkehrszeichen/215.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/277.1.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/138.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
+  "sachunterricht/verkehrszeichen/133.webp": "commons-mariansigler-und-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/101.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/114.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/112.svg": "commons-mariansigler-und-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/108.svg": "commons-mediatus-gemeinfrei",
+  "sachunterricht/verkehrszeichen/123.webp": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/142.svg": "commons-zeichnung-nach-stvo-gemeinfrei",
   "sachunterricht/verkehrszeichen/274.svg": "commons-mediatus-gemeinfrei",
   "sachunterricht/verkehrszeichen/274.1.svg": "commons-mediatus-gemeinfrei",

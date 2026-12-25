@@ -51,7 +51,7 @@ const SAMMLUNG = {
     "sachunterricht/tiere-winter": "schnee", "sachunterricht/wald": "wald", "sachunterricht/wiese": "wiese", "sachunterricht/voegel": "vogel",
     "sachunterricht/saeugetiere-am-wasser": "wasser", "schulgarten/lebensraeume-biotope": "garten" } },
   /* Feste Sammlungen mit eigenen Texten (tools/bildsammlungen.py), fuss = Fußzeile, zeichnung = Bilder ganz zeigen statt beschneiden */
-  wolken: { reiter: "Wolken", zeichen: ZEICHEN.wolke, ton: false, knopf: "Wolken", kurz: "Wolken", ic: "foto", live: false, tier: "Wolke", tiere: "Wolken", themen: { "sachunterricht/wetter": "" },
+  wolken: { reiter: "Wolken", teil: "Foto", zeichen: ZEICHEN.wolke, ton: false, knopf: "Wolken", kurz: "Wolken", ic: "foto", live: false, tier: "Wolke", tiere: "Wolken", themen: { "sachunterricht/wetter": "" },
     fuss: '<span>Fotos: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, Urheber und Lizenz stehen bei jedem Foto</span><span>Texte nach dem <a href="https://www.dwd.de/DE/service/lexikon/lexikon_node.html" target="_blank" rel="noopener noreferrer">Wetterlexikon des Deutschen Wetterdienstes</a></span>' },
   verkehrszeichen: { reiter: "Verkehrszeichen", zeichen: ZEICHEN.schild, ton: false, zeichnung: true, teil: "Zeichen", knopf: "Verkehrszeichen", kurz: "Verkehrszeichen", ic: "foto", live: false, tier: "Verkehrszeichen", tiere: "Verkehrszeichen",
     themen: { "sachunterricht/schulweg": "fuss", "sachunterricht/fahrrad": "rad" },
