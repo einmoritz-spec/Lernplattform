@@ -93,7 +93,7 @@ const ANTWORT = {
     pruefe("Editor: Bild mit Quelle im gewählten Baustein", x.bq?.a === "netz" && x.src.startsWith("data:image/") && await p.isHidden("#weltraumbilder"));
   })();
   const teil5 = (async () => {
-    const p = await seite(true, "sachunterricht/sonnensystem", { width: 390, height: 844 }); await p.click(".pfo-hin"); await hin(p);
+    const p = await seite(true, "sachunterricht/sonnensystem", { width: 390, height: 844 }); await p.click('.pfo-hin:has-text("Weltraumbilder")'); await hin(p);
     pruefe("Handy: Knopf bei Sachinfo führt zu den Bildern", await p.locator("#wrPlatz").evaluate(async e => { await new Promise(r => setTimeout(r, 1200)); return e.getBoundingClientRect().top < innerHeight; }));
     await p.click(".wr .pfo-k"); pruefe("Handy: nichts ragt aus dem Kasten", await p.evaluate(() => { const r = document.querySelector(".pfo.ein").getBoundingClientRect().right; return document.documentElement.scrollWidth <= innerWidth && [...document.querySelectorAll(".pfo-buehne, .pfo-pf.r, .pfo-tun .knopf")].every(x => x.getBoundingClientRect().right <= r + 1); }));
   })();
