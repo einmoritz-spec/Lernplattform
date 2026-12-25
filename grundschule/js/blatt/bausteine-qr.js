@@ -57,7 +57,7 @@ const qrPlan = (text, mitSym) => {
   if (m && m.length > 61) { m = matrix(text, "Q"); a = .2; }
   return m && { m, loch: lochVon(m.length, a), platz: lochVon(m.length, a) };
 };
-const RAND = 2, QR_SYM_FARBE = "#2f3a46", VIDEO_FARBE = "#1f5fd0";
+const RAND = 2, QR_SYM_FARBE = "#2f3a46", VIDEO_FARBE = "#000";
 /* Symbole für das Feld im Code: Medien zuerst (Auswahl beim Antippen des Felds) */
 AB.QR_SYMBOLE = ["vorlesen", "video", "internet"];
 /* Code zeichnen; mit Symbol ein hellgraues, abgerundetes Feld mit dem Symbol darin (heller Rahmen statt dunkler Linie:
