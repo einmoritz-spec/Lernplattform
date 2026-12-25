@@ -29,7 +29,7 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
     await c.route(u => u.protocol === "https:", r => /inaturalist-open-data/.test(r.request().url()) ? r.fulfill({ contentType: "image/png", headers: { "Access-Control-Allow-Origin": "*" }, body: BILD }) : r.abort());
     await p.goto(BASIS + "#/thema/" + weg); await p.waitForSelector("#medPlatz", { state: "attached", timeout: 30000 }); return p;
   };
-  const hin = async (p, id) => { const r = p.locator(`[data-med="${id}"]`); if (await r.count()) await r.click(); await p.locator("#med-" + id).scrollIntoViewIfNeeded(); await p.waitForSelector(`#med-${id} .ast-k`); };
+  const hin = async (p, id) => { const r = p.locator(`[data-med="${id}"]`); if (await r.count()) await r.click(); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(`#med-${id} .ast-k`); };
   const T = "#med-tiere ", P = "#med-pilze ", chips = (p, w) => p.locator(w + ".pfo-chips button").evaluateAll(l => l.map(x => x.dataset.g));
 
   const teil1 = (async () => {

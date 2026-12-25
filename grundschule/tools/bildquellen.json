@@ -37,6 +37,10 @@
    "Jo-Jo Mathe 3, Kopiervorlagen (Cornelsen 2019)",
    "Jo-Jo Mathe 3"
   ],
+  "idawal": [
+   "Gugger und Röthlisberger, Memo zu „Ida und der fliegende Wal“ (NordSüd 2018)",
+   "Memo zu „Ida und der fliegende Wal“"
+  ],
   "siem": [
    "Siemens Stiftung 2015, CC BY-SA 4.0",
    "Siemens Stiftung"
@@ -258,6 +262,7 @@
   "sachunterricht/exkursion/barfuss*": "hbp",
   "sachunterricht/muell": "pg25",
   "mathe/symmetrie": "siem",
+  "druckvorlagen/ida-wal": "idawal",
   "praxis/sitzpositionen": "pg25",
   "praxis/j*": "jojo",
   "praxis/m[012]?.webp": "pg25",

@@ -478,7 +478,7 @@ const TEILBAR = new Set(["umschreiben", "markieren", "text", "linien", "lesetext
 function layout(doc, o = {}) {
   if (!doc.s?.lhSeiten || !AB.lesehilfeVon?.(doc, {})) return layoutEinfach(doc, o);
   const L1 = layoutEinfach({ ...doc, s: { ...doc.s, lh: null, lhVokale: "aus" } }, o), L2 = layoutEinfach(doc, o), n = L1.seiten.length;
-  return { ...L1, seiten: [...L1.seiten, ...L2.seiten.map(p => Object.assign(p, { orig: p.nr, nr: p.nr + n, lhTeil: true }))] };
+  return { ...L1, seiten: [...L1.seiten, ...L2.seiten.filter(p => !p.vorlage).map((p, i) => Object.assign(p, { orig: p.nr, nr: i + n, lhTeil: true }))] };
 }
 function layoutEinfach(doc, o = {}) {
   const s = doc.s, m = s.rand ?? 14;
@@ -504,9 +504,9 @@ function layoutEinfach(doc, o = {}) {
   for (const b of doc.bs) {
     const def = B[b.typ]; if (!def) continue;
     // frei platzierte Textfelder: nicht im Ablauf, liegen an ihrer Stelle auf der Seite
-    if (b.frei && !def.umbruch) { freie.push(b); continue; }
+    if (b.frei && !def.umbruch && !def.druckvorlage) { freie.push(b); continue; }
     if (def.umbruch) { if (b.fmt === "hoch" || b.fmt === "quer") G = geo(b.fmt); zeilen.push({ umbruch: true, b, G }); zeile = null; continue; }
-    const f = bruch(b);
+    const f = def.druckvorlage ? 1 : bruch(b);
     if (!zeile || summe + f > 1.001 || f > .999 || b.nz) { zeile = { teile: [], G }; zeilen.push(zeile); summe = 0; }
     zeile.teile.push({ b, f }); summe += f;
     if (f > .999) zeile = null;
@@ -587,8 +587,21 @@ function layoutEinfach(doc, o = {}) {
   /* nächste freie Fläche: unter dem nächsten Bild derselben Seite, sonst neue Seite */
   const weiter = unten => { const e = bandEnde(y, unten); if (e < unten - .01) { y = frei(e); if (y < unten - 8) return false; } seite = neueSeite(); y = frei(oben(seite.nr)); return true; };
   const amAnfang = unten => y <= oben(seite.nr) + .01 && bandEnde(y, unten) >= unten - .01;
+  /* Druckvorlagen (r.vorlage = [{ src, klein } oder null = leere Seite]): jede Seite füllt ein ganzes Blatt Papier, ohne Kopf, Rand und Seitenzahl.
+     Beidseitig (r.beidseitig) beginnt die Vorlage immer auf einer Vorderseite, davor bleibt notfalls eine Rückseite leer. */
+  const vorlageSeite = leer => { if (seite.stuecke.length || seite.vorlage) seite = neueSeite(); Object.assign(seite, masse({ ...s, format: "hoch" }), { fmt: "hoch", vorlage: { leer } }); };
+  const setzeVorlage = t => {
+    if (t.r.beidseitig && (seite.nr + (seite.stuecke.length || seite.vorlage ? 1 : 0)) % 2) vorlageSeite(true);
+    t.r.vorlage.forEach((v, i) => {
+      vorlageSeite(!v);
+      const { W, H } = seite, r = { ...t.r, br: [], zonen: [], svg: v ? S.bild(v.src, 0, 0, W, H) : "" };
+      seite.stuecke.push({ b: t.b, x: 0, y: 0, w: W, off: i * H, h: H, ganz: t.r.vorlage.length * H, r, nr: 0, sp: seite, vorlage: v || {} });
+    });
+    y = 1e6;   // was folgt, beginnt auf einer neuen Seite
+  };
   y = frei(y);
   for (const z of zeilen) {
+    if (z.teile?.[0].r.vorlage) { setzeVorlage(z.teile[0]); continue; }
     if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: seite.cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(z.G, z.b.id); y = frei(oben(seite.nr)); continue; }
     /* Ausschneidebögen füllen die ganze Seite bis zum Rand; ihre Seiten bekommen keine Seitenzahl */
     const untenV = () => seite.unten + (s.seitenzahl && z.teile.some(t => t.r.bogen) ? 4 : 0);
@@ -630,6 +643,7 @@ function layoutEinfach(doc, o = {}) {
   const maxS = Math.max(-1, ...freie.map(b => +b.frei.seite || 0)); while (seiten.length <= maxS) seite = neueSeite();
   // Seiten an die Heftkante schieben
   for (const p of seiten) {
+    if (p.vorlage) { p.dx = p.dy = 0; p.heftSeite = null; continue; }
     const vorn = !s.duplex || p.nr % 2 === 0;
     p.dx = !heftOben && vorn ? heft : 0; p.dy = heftOben && vorn ? heft : 0;
     p.heftSeite = !heft ? null : heftOben ? (vorn ? "oben" : "unten") : (vorn ? "links" : "rechts");
@@ -639,7 +653,7 @@ function layoutEinfach(doc, o = {}) {
     const p = seiten[Math.max(0, Math.min(seiten.length - 1, b.frei.seite || 0))], g = freiGeo(b, p, p.dx || 0);
     p.stuecke.push({ b, x: g.x, y: g.y, w: g.w, off: 0, h: g.r.h, ganz: g.r.h, r: g.r, nr: 0, sp: p, frei: true });
   }
-  return { W, H, m, cw, kopf: k, seiten, unten, heft, heftMass: s.loch ? Math.max(m, s.heft ?? 25) : 0 };
+  return { W, H, m, cw, kopf: seiten[0].vorlage ? { h: 0, svg: "" } : k, seiten, unten, heft, heftMass: s.loch ? Math.max(m, s.heft ?? 25) : 0 };
 }
 
 /* SVG einer Seite */
@@ -650,6 +664,7 @@ function seiteSvg(L0, p, doc, o = {}) {
   const hinten = st => st.frei && st.b.umfluss === "hinter";
   [...p.stuecke.map((st, i) => [st, i]).filter(([st]) => hinten(st)), ...p.stuecke.map((st, i) => [st, i]).filter(([st]) => !hinten(st))].forEach(([st, i]) => {
     if (!st.h && !st.r.svg) return;
+    if (st.vorlage) { if (st.vorlage.src) svg += o.id === "e" ? S.bild(st.vorlage.klein, 0, 0, L.W, L.H) : st.r.svg; return; }   // auf dem Bildschirm genügt die kleinere Fassung
     if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
     else {
       const id = `c${p.nr}_${i}_${o.id || ""}`;
@@ -687,7 +702,8 @@ function seiteSvg(L0, p, doc, o = {}) {
   }
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
-  if (doc.s.seitenzahl && L.seiten.length > 1 && !bg) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
+  if (p.vorlage?.leer && o.id === "e") svg += txt(L.W / 2, L.H / 2, "Diese Seite bleibt leer", { fam: "Andika", size: 12, farbe: FARBE.grau, anchor: "mitte" });   // nur im Editor
+  if (doc.s.seitenzahl && L.seiten.length > 1 && !bg && !p.vorlage) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
   if (AB.bq && !o.ohneQuellen) svg += AB.bq.seitenzeile(L, p, doc, doc.s.seitenzahl && L.seiten.length > 1 && !bg ? doc.s.szPos || "m" : "");
   return sauber(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0" style="font-kerning:none">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="${AB.farbeNorm?.(doc.s.bg) || "#fff"}"/>${svg}</svg>`);
 }
