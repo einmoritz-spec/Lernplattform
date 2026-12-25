@@ -29,6 +29,8 @@ const REIHE = ["bilder", "filme", "wolken", "verkehrszeichen", "frueher", "weltr
 /* Themen, bei denen etwas anderes vorn steht, danach folgt REIHE */
 const VORN = {
   "sachunterricht/tiere-winter": ["spuren", "tiere", "voegel"], "sachunterricht/voegel": ["voegel"], "sachunterricht/wasservoegel": ["voegel"],
+  "sachunterricht/baeume": ["pflanzen"], "sachunterricht/wald": ["pflanzen"], "sachunterricht/obst-gemuese": ["pflanzen"], "sachunterricht/nutzpflanzen": ["pflanzen"], "sachunterricht/saison-region": ["pflanzen"],
+  "schulgarten/obst-beeren": ["pflanzen"], "schulgarten/gemueseanbau": ["pflanzen"],
   "sachunterricht/haustiere": ["tiere"], "sachunterricht/insekten-bienen": ["tiere"], "sachunterricht/amphibien": ["tiere"],
 };
 /* Wessen Foto und Name die gemeinsame Karte bekommt, wenn mehrere Sammlungen dieselbe Sache haben */
@@ -142,8 +144,10 @@ function einbau(el, thema, t) {
     feld.placeholder = s ? s.name + " durchsuchen" : "In allem suchen";
     if (!sicht) return zeigeFlaeche(id);
     if (!s) { zeigeFlaeche("alles"); return alles(); }
-    const p = $("#med-" + id); let z = offen.get(id);
-    if (!z || (!o && z.q !== q && !q)) { p.innerHTML = ""; offen.set(id, z = { q: "", f: s.einbau(p, thema, t) }); }
+    let p = $("#med-" + id), z = offen.get(id);
+    if (!z || (!o && z.q !== q && !q)) {   // immer ein frisches Element: am alten hängen noch die Klicks der vorigen Ansicht, sonst landet ein Bild doppelt auf dem Blatt
+      const neu = p.cloneNode(false); p.replaceWith(neu); p = neu; offen.set(id, z = { q: "", f: s.einbau(p, thema, t) });
+    }
     if (o) { zeigeFlaeche(id); z.q = q; return s.zeige(p, o, thema, z.f); }
     if (!q || z.q === q) return zeigeFlaeche(id);
     const f = p.querySelector(".pfo-suche input");
@@ -197,7 +201,8 @@ function einbau(el, thema, t) {
 function hin() { const a = da.el.closest(".abschnitt") || da.el, y = a.getBoundingClientRect().top; if (y < 0 || y > innerHeight * .6) a.scrollIntoView({ block: "start" }); }
 
 /* von außen: Eintrag oder nur die Sammlung öffnen, false = gibt es auf dieser Seite nicht */
-function oeffne(id, o) { if (!da?.el.isConnected || !da.l.some(s => s.id === id)) return false; da.oeffne(id, o); return true; }
+function oeffne(id, o) { if (!hat(id)) return false; da.oeffne(id, o); return true; }
+const hat = id => !!da?.el.isConnected && da.l.some(s => s.id === id);
 document.addEventListener("DOMContentLoaded", () => window.Artenstimmen?.beiTon(() => { if (da?.el.isConnected) da.malen?.(); }));
-return { anmelden, fuer, titel, einbau, oeffne, istDrauf, aufsBlatt, anDieTafel, REIHE };
+return { anmelden, fuer, titel, einbau, oeffne, hat, istDrauf, aufsBlatt, anDieTafel, REIHE };
 })();
