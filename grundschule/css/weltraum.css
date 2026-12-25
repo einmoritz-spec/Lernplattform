@@ -1,0 +1,21 @@
+/* „Weltraumbilder“ (js/weltraum.js): baut auf css/pflanzenfotos.css auf */
+#weltraumbilder{padding:0;align-items:center;z-index:120}
+.wr .pfo-bild{background:#0b0d12}
+.wr .lade .pfo-bild{background:var(--flaeche)}
+.wr .pfo-bild.ganz img{object-fit:contain}
+.wr-tun{position:absolute;top:8px;right:8px;display:flex;gap:6px}
+.wr-tun .pfo-plus{position:static}
+.wr-kopf{margin-top:30px;padding-top:20px;border-top:1px solid var(--linie)}
+.wr-live:first-child .wr-kopf{margin-top:0;padding-top:16px;border:0}
+.wr-kopf h3{margin:0;font-size:17px;font-weight:800}
+.wr-kopf p{margin:3px 0 0;font-size:14px;color:var(--grau)}
+.pfo-seite .wr-text{font-size:15.5px;color:var(--tinte)}
+.pfo-seite .wr-hin{flex-basis:100%;margin:0}
+.wr .pfo-buehne{background:#0b0d12}
+/* Handy: Knöpfe unter dem Titel, sonst verdecken sie das halbe Bild */
+@media (max-width:600px){
+  .wr-tun{position:static;margin-top:auto;padding-top:8px}
+  .wr-tun .pfo-plus{background:var(--flaeche);box-shadow:none}
+  .wr-tun .pfo-plus:is(:active,.an){background:var(--akzent)}
+  .pfo.wr.ein.mit-gross .pfo-kopf{display:none}
+}
