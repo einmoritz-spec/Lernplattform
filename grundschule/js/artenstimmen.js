@@ -28,6 +28,8 @@ const ZEICHEN = {
   pilz: '<svg viewBox="0 0 24 24"><path d="M3.5 12.3C3.5 7.4 7.3 4 12 4s8.5 3.4 8.5 8.3c0 .7-.5 1.2-1.2 1.2H4.7c-.7 0-1.2-.5-1.2-1.2z"/><path d="M9.7 13.5c.2 2.2-.1 3.9-.9 5.4-.3.6.1 1.3.8 1.3h4.8c.7 0 1.1-.7.8-1.3-.8-1.5-1.1-3.2-.9-5.4M9 8.3v.1M14.7 9.6v.1"/></svg>',
   tier: '<svg viewBox="0 0 24 24"><path d="M5.5 10 4.7 4.3l4.5 2.5a9 9 0 0 1 5.6 0l4.5-2.5-.8 5.7c.7 1 1 2 1 3.2 0 3.8-3.3 6.5-7.5 6.5s-7.5-2.7-7.5-6.5c0-1.2.3-2.2 1-3.2z"/><path d="M9.3 12.3v.1M14.7 12.3v.1M10.9 15.7 12 16.6l1.1-.9"/></svg>',
   wolke: '<svg viewBox="0 0 24 24"><path d="M7 18.5a4 4 0 0 1-.4-8 5.5 5.5 0 0 1 10.6-1.2A4.6 4.6 0 0 1 17 18.5z"/></svg>',
+  /* Foto mit Zeitpfeil */
+  damals: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9L4 8.5M4 4v4.5h4.5"/><path d="M12 7.8V12l3 2"/></svg>',
   schild: '<svg viewBox="0 0 24 24"><path d="M12 3.6 21 19H3z"/><path d="M12 9.2v4.6M12 16.3v.1"/></svg>',
   spur: '<svg viewBox="0 0 24 24"><path d="M12 12.2c-2.6 0-5 2.6-5 5 0 1.7 1.2 2.8 2.7 2.8.9 0 1.5-.4 2.3-.4s1.4.4 2.3.4c1.5 0 2.7-1.1 2.7-2.8 0-2.4-2.4-5-5-5z"/><ellipse cx="5.3" cy="11.3" rx="1.6" ry="2.2" transform="rotate(-20 5.3 11.3)"/><ellipse cx="9.3" cy="6.3" rx="1.7" ry="2.5"/><ellipse cx="14.7" cy="6.3" rx="1.7" ry="2.5"/><ellipse cx="18.7" cy="11.3" rx="1.6" ry="2.2" transform="rotate(20 18.7 11.3)"/></svg>',
 };
@@ -56,6 +58,11 @@ const SAMMLUNG = {
   verkehrszeichen: { reiter: "Verkehrszeichen", zeichen: ZEICHEN.schild, ton: false, zeichnung: true, teil: "Zeichen", knopf: "Verkehrszeichen", kurz: "Verkehrszeichen", ic: "foto", live: false, tier: "Verkehrszeichen", tiere: "Verkehrszeichen",
     themen: { "sachunterricht/schulweg": "fuss", "sachunterricht/fahrrad": "rad" },
     fuss: '<span>Zeichnungen: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, gemeinfrei</span><span>Texte nach der <a href="https://www.gesetze-im-internet.de/stvo_2013/" target="_blank" rel="noopener noreferrer">Straßenverkehrs-Ordnung</a></span>' },
+  /* Zeitreihen (tools/frueher.py): ein Eintrag je Sache, die Fotos vom ältesten zum neuesten, was = Jahr. reihe = Wörter für die Zeitreihe (folge) */
+  frueher: { reiter: "Früher und heute", teil: "Damals", zeichen: ZEICHEN.damals, ton: false, zeiten: true, knopf: "Früher und heute", kurz: "Früher und heute", ic: "foto", live: false, tier: "Thema", tiere: "Themen", themen: {
+    "sachunterricht/frueher-heute": "", "sachunterricht/ortsgeschichte": "orte", "sachunterricht/lebensgeschichte": "kindheit", "sachunterricht/erfindungen": "technik" },
+    reihe: { titel: "Zeitreihe", anw: "Ordne die Bilder nach der Zeit. Das älteste Bild bekommt die 1. Schreibe die passende Jahreszahl darunter." },
+    fuss: '<span>Alte Fotos: <a href="https://www.bundesarchiv.de" target="_blank" rel="noopener noreferrer">Bundesarchiv</a>, alle Fotos über <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span><span>Urheber und Lizenz stehen bei jedem Foto</span>' },
 };
 
 const svg = d => `<svg viewBox="0 0 24 24">${d}</svg>`;
@@ -217,7 +224,7 @@ function zeigeListe(l) {
   malen();
 }
 const karte = (a, i) => { const f = a.fotos?.[vorn(a)], t = a.toene?.[0], an = f && !nimmt && Fremdbild.istDrauf(alsFremd(a, f)); return `<div class="ast-k">
-    <button type="button" class="pfo-k" data-i="${i}"><span class="pfo-bild${f ? f.was ? " mitte" : "" : " ohne"}">${f ? `<img src="${esc(bildUrl(f, "medium"))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : IC.ton}${a.gift ? `<small class="ast-gift">${esc(a.gift)}</small>` : ""}</span><b>${esc(a.name)}</b>${a.folge && Zs.g === "entwicklung" ? `<i class="ast-stadien">${esc(a.folge.filter(x => x[0] != null).map(x => x[1]).join(", "))}</i>` : f?.was ? `<i class="was">${esc(f.was)}</i>` : `<i>${esc(a.latein)}</i>`}</button>
+    <button type="button" class="pfo-k" data-i="${i}"><span class="pfo-bild${f ? f.was ? " mitte" : "" : " ohne"}">${f ? `<img src="${esc(bildUrl(f, "medium"))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : IC.ton}${a.gift ? `<small class="ast-gift">${esc(a.gift)}</small>` : ""}</span><b>${esc(a.name)}</b>${a.folge && Zs.g === "entwicklung" ? `<i class="ast-stadien">${esc(a.folge.filter(x => x[0] != null).map(x => x[1]).join(", "))}</i>` : f?.was && !S.zeiten ? `<i class="was">${esc(f.was)}</i>` : `<i>${esc(a.latein)}</i>`}</button>
     ${f ? `<button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${an ? "Auf dem Arbeitsblatt" : nehmText()}" aria-label="${esc(a.name)}: ${an ? "auf dem Arbeitsblatt" : nehmText()}">${an ? IC.haken : IC.blatt}</button>` : ""}
     ${t ? `<button type="button" class="ast-spiel" data-ton="${i}|0" data-was="${esc(a.name)}, ${esc(t.art)}"></button>` : ""}</div>`; };
 const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
@@ -252,13 +259,13 @@ async function gross(a, nr) {
       <div class="ast-toene">${a.toene.map((t, j) => { const neu = t.art !== art; art = t.art; return `${neu ? `<h4>${esc(t.art)}</h4>` : ""}<div class="ast-ton"><button type="button" data-ton="g|${j}" data-was="${esc(t.art)}, ${esc(t.w)}"></button>
         <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei ${woher(t)} öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
         <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>
-      ${viele ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer">${f.was ? `<small>${esc(f.was)}</small>` : ""}</button>`).join("")}</div>` : ""}</aside>`;
+      ${viele && !(S.zeiten && a.folge) ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer">${f.was ? `<small>${esc(f.was)}</small>` : ""}</button>`).join("")}</div>` : ""}</aside>`;
   if (a.fotos.length) zeigeBild(); if (a.folge) folgeKnoepfe(a); malen(); paare(a); lexikon(a);
   $(".pfo-zurueck").focus({ preventScroll: true });
   if (ein) { const o = g.getBoundingClientRect().top; if (o < 130 || o > innerHeight - 200) el.scrollIntoView({ block: "center" }); }
 }
 /* Entwicklungsreihe: ein Foto je Stadium, als Ganzes aufs Arbeitsblatt (zum Ordnen) und an die Tafel (zum Blättern) */
-const folge = a => `<h4>Entwicklung</h4><ol class="ast-folge">${a.folge.map(([j, n]) => `<li>${j == null ? `<span>kein freies Foto</span>` : `<button type="button" data-b="${j}" aria-label="${esc(n)} zeigen"><img src="${esc(bildUrl(a.fotos[j], "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`}<b>${esc(n)}</b></li>`).join("")}</ol>${nimmt ? "" : `<div class="pfo-tun ast-reihe"></div>`}`;
+const folge = a => `<h4>${S.reihe?.titel || "Entwicklung"}</h4><ol class="ast-folge">${a.folge.map(([j, n]) => `<li>${j == null ? `<span>kein freies Foto</span>` : `<button type="button" data-b="${j}" aria-label="${esc(n)} zeigen"><img src="${esc(bildUrl(a.fotos[j], "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`}<b>${esc(n)}</b></li>`).join("")}</ol>${nimmt ? "" : `<div class="pfo-tun ast-reihe"></div>`}`;
 const reihe = a => a.folge.filter(x => x[0] != null).map(([j, n]) => ({ ...alsFremd(a, a.fotos[j]), titel: `${a.name}: ${n}`, wort: n }));
 function folgeKnoepfe(a) {
   if (nimmt) return; const an = Fremdbild.reiheIstDrauf(reihe(a));
@@ -269,7 +276,7 @@ async function nimmReihe(k, a) {
   const nr = lauf, l = reihe(a), tafel = k.dataset.reihe === "tafel"; k.disabled = true; k.classList.add("laeuft"); k.querySelector("span").textContent = "Wird geholt …";
   try {
     if (tafel) { const b = await Fremdbild.reiheFuerTafel(l); if (nr === lauf && Zs?.art === a) { const quelle = location.hash; still(); if (!ein) el.hidden = true; Fremdbild.reiheSenden(b, quelle); } return; }
-    await Fremdbild.reiheAufsBlatt(l);
+    await Fremdbild.reiheAufsBlatt(l, S.reihe?.anw);
     if (nr === lauf && Zs?.art === a) folgeKnoepfe(a);
   } catch (e) { console.error(e); if (k.isConnected) { k.disabled = false; k.classList.remove("laeuft"); k.querySelector("span").textContent = "Noch einmal versuchen"; } }
 }
@@ -343,7 +350,7 @@ function zurueck(hin = true) {
   const k = $(`.pfo-k[data-i="${i}"]`); k?.focus({ preventScroll: true }); if (ein) k?.scrollIntoView({ block: "nearest" });
 }
 const heute = () => new Date().toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" });
-const quelle = (a, x, was) => `${was}: ${a.name} (${a.latein}). ${x.w}, ${woher(x)}, ${x.l}. ${x.o} (abgerufen am ${heute()})`;
+const quelle = (a, x, was) => `${was}: ${a.name} (${S.zeiten ? x.was : a.latein}). ${x.w}, ${woher(x)}, ${x.l}. ${x.o} (abgerufen am ${heute()})`;
 async function kopieren(k) {
   const a = Zs.art, w = k.dataset.kopie, text = w === "f" ? quelle(a, a.fotos[Zs.bild], S.zeichnung ? "Bild" : "Foto") : quelle(a, a.toene[+w.slice(1)], "Tonaufnahme");
   let ok = false;

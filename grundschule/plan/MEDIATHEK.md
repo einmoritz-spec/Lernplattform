@@ -58,6 +58,15 @@ Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json
 - Pl@ntNet erlaubt das Auslesen im Browser nicht. Aufs Blatt und an die Tafel gehen diese Fotos über `plantnet.js` im privaten Repo.
 - Die genaue Fassung der Lizenz nennt Pl@ntNet bei GBIF nicht, deshalb steht dort nur „CC BY-SA“.
 
+## Früher und heute
+
+`tools/frueher.py` schreibt `daten/arten/frueher.json`: 47 Themen mit 120 Fotos, die alten aus dem Bundesarchiv, die neuen von Wikimedia Commons. Neues Thema: Zeile in `THEMEN`, Fotos in `FOTOS`, dann das Werkzeug laufen lassen.
+
+- Jedes Foto vorher ansehen. Nicht aufnehmen: Propaganda, Uniformen und Zeichen der NS-Zeit, Kriegsbilder, gut erkennbare Kindergesichter auf Fotos von heute.
+- Das Jahr kommt aus der Beschreibung des Archivs. Der Text nennt nur, was auf den Fotos zu sehen ist oder in der Beschreibung steht, und nur Jahre, zu denen es ein Foto gibt.
+- Nachweis alter Fotos: „Bundesarchiv, Signatur / Name“, ohne Namen „o. Ang.“.
+- Ab zwei Fotos entsteht von selbst eine Zeitreihe (`folge`, `SAMMLUNG.frueher.reihe`): aufs Arbeitsblatt zum Ordnen mit den Jahreszahlen als Wortspeicher, an die Tafel zum Blättern.
+
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`, `frueher_test.js`.
