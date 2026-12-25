@@ -111,7 +111,8 @@ html.gs-dunkel table.nb th,html.gs-dunkel table.nb td{border-color:#454a52}
 html.gs-dunkel table.nb td.nb-x{background:#3a3f46}
 /* Arbeitsblatt-Einstieg auf der Startseite */
 html.gs-dunkel .blatt-chip:hover{filter:brightness(1.15)}
-/* Arten-Browser */
+/* Arten-Browser: Das dunkle Grün des Kopfes ist als Schrift auf dunkler Karte nicht zu lesen */
+html.gs-dunkel .arb-rahmen{--arb-t:#7cc7a1}
 html.gs-dunkel .arb-chip,html.gs-dunkel .arb-k b,html.gs-dunkel .arb-detail,html.gs-dunkel .arb-dfuss button{background:var(--karte)}
 html.gs-dunkel .arb-bild,html.gs-dunkel .arb-hoch{background:#30343a}
 html.gs-dunkel .arb-bild.zeichnung{background:#d9dde2}
