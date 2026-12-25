@@ -20,6 +20,7 @@ const IC = {
   zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
   rechts: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
+  foto: '<svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.3" cy="9.7" r="1.6"/><path d="m4 17.5 5-4.7 3.3 3 3.2-3.3 5 5"/></svg>',
   blatt: '<svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg>',
   haken: '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>',
   stern: '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>',
@@ -84,6 +85,9 @@ function einBild(b, rahmen) {
   return passt ? `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`
     : `<span class="ganz"><img class="hg" src="${esc(kleinBild(b.src))}" alt="" loading="lazy"><img class="vg" src="${esc(kleinBild(b.src))}" alt="" loading="lazy"></span>`;
 }
+
+/* Pflanzen: Knopf zur Foto-Datenbank (js/pflanzenfotos.js) */
+const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-fotos="${esc(q)}" data-tip="Fotos bei botanikus.de">${IC.foto}Fotos</button>` : ""; };
 
 /* ---------- Browser ---------- */
 const offen = new Set();
@@ -175,7 +179,7 @@ function init(el) {
       const fotos = bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
       return `<div class="arb-dkopf">
           <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
-          <div class="arb-dknopf">${a.beleg}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
+          <div class="arb-dknopf">${fotoKnopf(a)}${a.beleg}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
           ${a.felder.length ? `<dl class="arb-felder">${a.felder.map(([k, v]) => feld(k, v, true)).join("")}</dl>` : ""}
           ${a.text ? `<p class="arb-text">${a.text}</p>` : ""}
@@ -205,7 +209,7 @@ function init(el) {
       const seite = a.seiten ? `<a class="quelle" href="#" data-buch="${esc(werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="${esc(d.kurz)}">S. ${esc(a.seiten)}</a>` : "";
       detail.innerHTML = `<div class="arb-dkopf">
           <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
-          <div class="arb-dknopf">${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
+          <div class="arb-dknopf">${fotoKnopf(a)}${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
           <div class="arb-marken">${a.lr.map(k => `<span class="lr-${k} an">${IC[LR[k][1]]}${LR[k][0]}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
           ${fd.length ? `<dl class="arb-felder">${fd.map(([k, v]) => feld(k, v)).join("")}</dl>` : ""}
@@ -266,6 +270,7 @@ function init(el) {
         }
         zeige(Zs.akt === a ? null : a, false); return;
       }
+      const fo = t.closest("[data-fotos]"); if (fo) { Pflanzenfotos.auf({ thema: (/^#\/thema\/([^/?]+\/[^/?]+)/.exec(location.hash) || [])[1], q: fo.dataset.fotos, name: Zs.akt?.name }); return; }
       if (t.closest(".arb-zu")) { zeige(null); return; }
       if (t.closest(".arb-vor")) { blaettern(-1); return; }
       if (t.closest(".arb-nach")) { blaettern(1); return; }

@@ -60,5 +60,5 @@
     // neue Inhalte gleich bei diesem Start zeigen; bei langsamem Netz nicht warten (dann ab dem nächsten Start)
     else await Promise.race([liste(s).catch(() => { }), new Promise((ok) => setTimeout(ok, 1500))]);
   })();
-  window.Hefte = { frei: () => !!lies(), oeffnen, sperren, bereit };
+  window.Hefte = { frei: () => !!lies(), holen: (pfad) => holen(pfad, lies()), oeffnen, sperren, bereit };
 })();
