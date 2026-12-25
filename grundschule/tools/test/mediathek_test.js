@@ -29,17 +29,22 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
     await karte(p, "Reh").locator("[data-ton]").click(); await p.waitForSelector(".med-ton.an"); pruefe("Stimme spielt auf der Karte", await p.locator(".med-ton.an").count() === 1 && await offen(p) === "med-alles");
     await karte(p, "Reh").locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Foto liegt mit Quelle auf dem Blatt", await p.evaluate(() => { const b = ABSpeicher.aktuell().bs.at(-1); return b.src.startsWith("data:") && !!b.bq.w; }));
     await karte(p, "Waldameise").locator("[data-blatt]").click(); await p.waitForFunction(() => document.querySelectorAll(".med-k .pfo-plus.an").length === 2); pruefe("Bild der App liegt mit seinem Pfad auf dem Blatt", await p.evaluate(() => /^bilder\/.*\.webp$/.test(ABSpeicher.aktuell().bs.at(-1).src)));
+    pruefe("Tafel und Blatt sitzen oben rechts auf dem Bild", await karte(p, "Waldameise").evaluate(k => { const b = k.querySelector(".pfo-bild").getBoundingClientRect(), l = [...k.querySelectorAll(".bild-kn button")].map(x => x.getBoundingClientRect()); return l.length === 2 && l.every(r => r.top - b.top === 8 && r.left > b.left && r.bottom < b.bottom) && b.right - l[1].right === 8; }));
     await karte(p, "Reh").locator(".pfo-k").click(); await p.waitForSelector("#med-tiere .ast-ton"); pruefe("Karte öffnet das Tier, Ton hört auf", await p.textContent("#med-tiere h3") === "Reh" && await p.locator(".med-ton.an, .ast-ton.an").count() === 0);
     await p.waitForSelector("[data-lex]"); await p.click("[data-lex]"); await p.waitForSelector(".ast-lex .kx-artikel h3"); pruefe("Klexikon-Artikel klappt unter dem Foto auf", await p.textContent(".ast-lex .kx-artikel h3") === "Reh" && await p.isVisible("#med-tiere .pfo-buehne"));
     await p.click(".ast-lex .kx-text a"); await p.waitForFunction(() => document.querySelector(".ast-lex .kx-artikel h3")?.textContent === "Tiere"); await p.keyboard.press("Escape"); await p.waitForFunction(() => document.querySelector(".ast-lex .kx-artikel h3")?.textContent === "Reh");
     pruefe("Verweis im Artikel, Esc führt zurück zum ersten", true); await p.keyboard.press("Escape"); pruefe("Esc klappt zu, das Tier bleibt", await p.locator(".ast-lex .kx-artikel").count() === 0 && await p.isVisible("#med-tiere .pfo-gross"));
+  })();
+  const teil7 = (async () => {
+    const p = await seite("sachunterricht/wald"); await hin(p); await p.click("#med-alles .pfo-mehr"); await karte(p, "Reh").locator("[data-tafel]").click(); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    pruefe("von der Karte an die Tafel, mit Nachweis", /CC/.test(await p.textContent(".kw-bi-nachweis")));
   })();
   const teil2 = (async () => {
     const p = await seite("sachunterricht/wald"); await hin(p);
     await sucht(p, "specht"); const l = await p.locator(".med-k b").allTextContents(); pruefe("Suche findet in allem: " + l, l.includes("Buntspecht") && l.some(x => /Specht/i.test(x)) && l.length >= 3);
     await p.click('[data-med="voegel"]'); await p.waitForFunction(() => document.querySelectorAll("#med-voegel .ast-k").length === 3); pruefe("Knopf „Vögel“ übernimmt das Suchwort", true);
     await p.click('[data-med="bilder"]'); await p.waitForSelector("#med-alles .med-k"); pruefe("Bilder: nur Treffer unter den Bildern", (await p.locator(".med-k .med-teile").allTextContents()).every(x => x === "Bild"));
-    await p.fill(".med-suche input", ""); await p.waitForSelector("#med-bilder .bviewer"); pruefe("ohne Suchwort wieder der Betrachter mit Tafel und Arbeitsblatt", await p.locator("#med-bilder .bv-tun .knopf").count() === 2);
+    await p.fill(".med-suche input", ""); await p.waitForSelector("#med-bilder .bviewer"); pruefe("ohne Suchwort wieder der Betrachter mit Tafel und Arbeitsblatt", await p.locator("#med-bilder .bild-kn button").count() === 2);
     await p.click('[data-med="alles"]'); await sucht(p, "Quatschwort"); pruefe("nichts gefunden: Hinweis", /Quatschwort/.test(await p.textContent("#med-alles")));
     await sucht(p, "<img src=x onerror=window.boese=1>"); pruefe("Suchwort bleibt Text", !(await p.evaluate(() => window.boese)));
     await p.fill(".med-suche input", ""); await ruhe(p); await p.focus('[data-med="alles"]'); await p.keyboard.press("End"); await ruhe(p); pruefe("Tastatur: Ende-Taste öffnet den letzten Knopf", await offen(p) === "med-wortschatz" && await p.evaluate(() => document.activeElement.dataset.med) === "wortschatz");
@@ -73,6 +78,6 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
       return aus; });
     pruefe("alle Themen: jede Sammlung liefert brauchbare Karten " + f.slice(0, 12).join(" | ") + (f.length > 12 ? " … " + f.length : ""), !f.length);
   })();
-  await Promise.all([teil1, teil2, teil3, teil4, teil5, teil6]); await b.close();
+  await Promise.all([teil1, teil2, teil3, teil4, teil5, teil6, teil7]); await b.close();
   console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

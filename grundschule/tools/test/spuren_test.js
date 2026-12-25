@@ -26,9 +26,9 @@ const BILD = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQV
     await p.locator(S + ".pfo-k", { hasText: "Buntspecht" }).click(); pruefe("und die Großansicht beginnt damit", await p.textContent(S + ".ast-foto b") === "Feder");
     await p.click(S + ".pfo-zurueck"); await p.fill(".med-suche input", "gewölle"); await p.waitForTimeout(900);
     pruefe("Suche findet, was zu sehen ist", await p.locator(S + ".ast-k").count() === 3 && (await p.locator(S + ".was").allTextContents()).every(t => /Gewölle/.test(t)));
-    await p.fill(".med-suche input", ""); await p.waitForTimeout(900); await p.click(S + '[data-g=""]'); const bk = p.locator(S + ".ast-k", { hasText: "Biber" }); await bk.locator(".pfo-plus").click(); await p.waitForSelector(S + ".pfo-plus.an");
+    await p.fill(".med-suche input", ""); await p.waitForTimeout(900); await p.click(S + '[data-g=""]'); const bk = p.locator(S + ".ast-k", { hasText: "Biber" }); await bk.locator("[data-nimm]").click(); await p.waitForSelector(S + ".pfo-plus.an");
     const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(x => x.typ === "bild")); pruefe("Kachel aufs Blatt, mit Quelle", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.u.includes("inaturalist") && !!l[0].bq.w && /^CC/.test(l[0].bq.l));
-    await bk.locator(".pfo-k").click(); await p.click(S + "[data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    await bk.locator(".pfo-k").click(); await p.click(S + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe("an die Tafel: Tier, Spur und Nachweis", /^Biber: ./.test(await p.textContent(".kw-bi-titel")) && /CC.*inaturalist\.org/.test(await p.textContent(".kw-bi-nachweis")));
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="artenstimmen-spuren"]'); await p.waitForSelector(F + ".ast-k");
     await p.locator(F + ".pfo-k", { hasText: "Dachs" }).first().click(); await p.click(F + ".pfo-haupt"); await p.waitForFunction(() => /^Dachs: /.test(document.querySelector(".kw-bi-titel")?.textContent)); pruefe("im Tafeltool ausgesucht", await p.isHidden("#artenstimmen"));

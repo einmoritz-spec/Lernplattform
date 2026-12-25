@@ -70,9 +70,38 @@ function nachweis(q) {
   return [q.w, q.l, ort].map(x => String(x || "").trim()).filter(Boolean).join(", ");
 }
 
+/* ---------- Symbole „Tafel“ und „Blatt“ oben rechts auf den Bildern ---------- */
+/* knoepfe(name, { tafel, blatt, an, text }) → HTML für <span class="bild-kn">. tafel und blatt sind die Attribute, an denen die Sammlung den Klick erkennt, leer = kein Knopf;
+   an = liegt schon auf dem Blatt, text = anderer Hinweis als „Aufs Arbeitsblatt“. Aussehen: css/pflanzenfotos.css */
+const zeichen = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`, IC_BLATT = zeichen('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/>'), IC_HAKEN = zeichen('<path d="m5 12 5 5 9-10"/>');
+const sicher = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const DRAUF = "Auf dem Arbeitsblatt";
+function knoepfe(name, { tafel, blatt, an, text = "Aufs Arbeitsblatt" }) {
+  const k = (attr, tip, ic, kl = "") => `<button type="button" class="pfo-plus${kl}" ${attr} data-tip="${tip}" aria-label="${sicher(name ? name + ": " : "")}${tip}">${ic}</button>`;
+  return (tafel ? k(tafel, "An die Tafel", window.TafelBild.IC) : "") + (blatt ? k(blatt, an ? DRAUF : text, an ? IC_HAKEN : IC_BLATT, an ? " an" : "") : "");
+}
+/* Knopf auf „liegt auf dem Blatt“ stellen */
+function knopfDrauf(k) { if (!k) return; k.setAttribute("aria-label", k.getAttribute("aria-label").replace(k.dataset.tip, DRAUF)); k.dataset.tip = DRAUF; k.classList.add("an"); k.innerHTML = IC_HAKEN; }
+/* Knopf sperren, solange tun() läuft; bei einem Fehler bleibt er nutzbar */
+async function knopfTut(k, tun) {
+  const aktiv = document.activeElement === k; k.disabled = true; k.classList.add("laeuft");
+  try { await tun(); } catch (e) { console.error(e); k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; }
+  k.disabled = false; k.classList.remove("laeuft"); if (aktiv && k.isConnected && document.activeElement === document.body) k.focus({ preventScroll: true });
+}
+/* Knöpfe in die Ecke des sichtbaren Bilds setzen, wenn es seine Fläche nicht ausfüllt (object-fit: contain) */
+function anBild(img, kn) {
+  const setze = () => {
+    const w = img.naturalWidth, h = img.naturalHeight, ort = kn.offsetParent; if (!w || !h || !ort || !img.clientWidth) return;
+    const s = getComputedStyle(img), z = x => parseFloat(s[x]) || 0, r = img.getBoundingClientRect(), o = ort.getBoundingClientRect();
+    const b = r.width - z("paddingLeft") - z("paddingRight"), hh = r.height - z("paddingTop") - z("paddingBottom"), m = Math.min(b / w, hh / h);
+    kn.style.right = Math.max(0, o.right - r.right + z("paddingRight") + (b - w * m) / 2) + 8 + "px"; kn.style.top = Math.max(0, r.top - o.top + z("paddingTop") + (hh - h * m) / 2) + 8 + "px";
+  };
+  img.addEventListener("load", setze); const b = new ResizeObserver(setze); b.observe(img); b.observe(kn.parentElement);
+}
+
 /* ---------- Sammlungen ---------- */
 const alle = [];
 const anmelden = s => { const i = alle.findIndex(x => x.id === s.id); i < 0 ? alle.push(s) : alle[i] = s; };
 const sammlungen = () => alle.filter(s => { try { return s.da(); } catch { return false; } });
-return { alsBild, aufsBlatt, istDrauf, anDieTafel, fuerTafel, reiheAufsBlatt, reiheIstDrauf, reiheFuerTafel, reiheSenden, nachweis, anmelden, sammlungen };
+return { alsBild, aufsBlatt, istDrauf, anDieTafel, fuerTafel, reiheAufsBlatt, reiheIstDrauf, reiheFuerTafel, reiheSenden, nachweis, knoepfe, knopfDrauf, knopfTut, anBild, anmelden, sammlungen };
 })();

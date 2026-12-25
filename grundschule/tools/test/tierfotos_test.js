@@ -39,9 +39,9 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
     await p.locator(E + ".pfo-k", { hasText: "Laubfrosch" }).click(); await p.waitForSelector(E + ".ast-ton");
     pruefe("Quelle der Aufnahme heißt iNaturalist", /iNaturalist/.test(await p.getAttribute(E + ".ast-wer a", "data-tip")) && !/xeno-canto/.test(await p.innerHTML(E + ".pfo")));
     await p.locator(E + ".ast-ton [data-ton]").first().click(); await p.waitForFunction(() => /^0:0[1-4] \//.test(document.querySelector(".ast-ton.an .ast-zeit")?.textContent), null, { timeout: 6000 }); pruefe("Aufnahme spielt", true);
-    await p.click(E + ".pfo-haupt"); await p.waitForSelector(E + ".pfo-drauf"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
+    await p.click(E + ".pfo-buehne [data-nimm]"); await p.waitForSelector(E + ".pfo-buehne .an"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
     pruefe("aufs Blatt, mit Quelle", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.a === "netz" && !!l[0].bq.w && /^CC/.test(l[0].bq.l) && l[0].bq.u.includes("inaturalist"));
-    await p.click(E + "[data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    await p.click(E + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe("an die Tafel: Foto, Name, Nachweis, Aufnahme", await p.textContent(".kw-bi-titel") === "Laubfrosch" && /CC.*inaturalist\.org/.test(await p.textContent(".kw-bi-nachweis")) && /CC.*inaturalist\.org/.test(await p.getAttribute('[data-t="ton"]', "data-tip")));
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="artenstimmen-tiere"]'); await p.waitForSelector(F + ".ast-k");
     await p.locator(F + ".pfo-k", { hasText: "Igel" }).first().click(); await p.click(F + ".pfo-haupt"); await p.waitForFunction(() => document.querySelector(".kw-bi-titel")?.textContent === "Igel"); pruefe("im Tafeltool ausgesucht", await p.isHidden("#artenstimmen"));

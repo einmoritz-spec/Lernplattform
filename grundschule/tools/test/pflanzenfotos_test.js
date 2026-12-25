@@ -45,11 +45,11 @@ const ANTWORT = {
     await p.hover(".pfo-buehne"); await p.keyboard.press("ArrowRight"); pruefe("Pfeiltaste blättert", await p.textContent(".pfo-nr") === "2 / 5");
     await p.click(".pfo-pf.l"); await p.click(".pfo-pf.l"); pruefe("blättert im Kreis", await p.textContent(".pfo-nr") === "5 / 5");
     pruefe("Themenreiter wechselt dabei nicht", await p.getAttribute("#themaReiter a.aktiv", "data-g") === "sachanalyse");
-    await p.click(".pfo-haupt"); await p.waitForSelector(".pfo-drauf"); let l = await blatt(p);
+    await p.click(".pfo-buehne [data-nimm]"); await p.waitForSelector(".pfo-buehne .an"); let l = await blatt(p);
     pruefe("Foto liegt eingebettet auf dem Arbeitsblatt", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].ratio === 1);
     pruefe("Quelle kommt mit", await p.evaluate(() => { const b = ABSpeicher.aktuell().bs.find(x => x.typ === "bild"); return AB.bq.text(AB.bq.quelle(b, b.src)); }) === "Uwe Lochstampfer, botanikus.de" && l[0].bq.u.endsWith("nivalis4.jpg"));
-    await p.click(".pfo-pf.r"); pruefe("anderes Foto: Knopf wieder frei", await p.isVisible(".pfo-haupt"));
-    await p.click(".pfo-pf.l"); pruefe("dasselbe Foto: Haken bleibt", await p.isVisible(".pfo-drauf"));
+    await p.click(".pfo-pf.r"); pruefe("anderes Foto: Knopf wieder frei", await p.isVisible(".pfo-buehne [data-nimm]:not(.an)"));
+    await p.click(".pfo-pf.l"); pruefe("dasselbe Foto: Haken bleibt", await p.isVisible(".pfo-buehne .an"));
     await p.click('.pfo-chips button:has-text("Krokus")'); await p.waitForSelector('.pfo-raster:not(.lade) .pfo-k[data-i="1"]');
     pruefe("gesuchter Name steht vorn", await p.textContent("#med-pflanzen .pfo-k b") === "Krokus");
     await p.click('#med-pflanzen .pfo-plus[data-nimm="0"]'); await p.waitForSelector("#med-pflanzen .pfo-plus.an"); pruefe("direkt aus der Übersicht aufs Blatt", (await blatt(p)).length === 2);
@@ -93,12 +93,12 @@ const ANTWORT = {
     pruefe("Editor: Foto mit Quelle im gewählten Baustein", b.bq?.a === "netz" && b.src.startsWith("data:image/") && await p.isHidden("#pflanzenfotos"));
   })();
   const teil6 = (async () => {
-    const p = await seite(true, "sachunterricht/fruehblueher", { width: 390, height: 844 }); await p.click(".pfo-hin"); await hin(p); await p.waitForSelector(EIN + ".pfo-haupt");
+    const p = await seite(true, "sachunterricht/fruehblueher", { width: 390, height: 844 }); await p.click(".pfo-hin"); await hin(p); await p.waitForSelector(EIN + ".pfo-buehne [data-nimm]");
     pruefe("Handy: Knopf bei Sachinfo führt zu den Fotos", await p.locator("#med-pflanzen").evaluate(async e => { await new Promise(r => setTimeout(r, 900)); return e.getBoundingClientRect().top < innerHeight; }));
     pruefe("Handy: nichts ragt aus dem Kasten", await p.evaluate(() => { const r = document.querySelector(".pfo.ein").getBoundingClientRect().right; return [...document.querySelectorAll(".pfo-buehne, .pfo-pf.r, .pfo-tun .knopf, .pfo-streifen")].every(x => x.getBoundingClientRect().right <= r + 1); }));
   })();
   const teil7 = (async () => {
-    const p = await seite(true); await hin(p); await p.click(EIN + ".pfo-tafel"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    const p = await seite(true); await hin(p); await p.click(EIN + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe("An die Tafel: Tafeltool zeigt das Foto mit Nachweis", /#\/klasse\/bild/.test(p.url()) && await p.textContent(".kw-bi-nachweis") === "Uwe Lochstampfer, botanikus.de" && await p.textContent(".kw-bi-titel") === "Schneeglöckchen");
     pruefe("Foto liegt in der Bildablage, nicht als Adresse", await p.evaluate(() => TafelBild.liste()[0].src.startsWith("idb:f")));
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="pflanzenfotos"]'); await p.waitForSelector(FEN + ".pfo-teile");
@@ -119,7 +119,7 @@ const ANTWORT = {
     pruefe("Übersicht zeigt 12 Bäume, dann alle", await p.locator(EIN + ".pfo-k").count() === 12); await p.click(EIN + "[data-alle]"); await p.waitForFunction(() => document.querySelectorAll(".pfo.ein .pfo-k").length > 20);
     await p.click(EIN + '[data-teil="rinde"]'); await p.waitForSelector(EIN + '[data-teil="rinde"].an'); pruefe("Teil Rinde: nur Bäume mit Rindenfoto", await p.locator(EIN + ".pfo-k").count() === d.rinde);
     await p.click(EIN + ".pfo-k"); await p.waitForSelector(EIN + ".pfo-was b"); pruefe("Großansicht beginnt beim gewählten Teil, Fotos je Teil sortiert", /Rinde/.test(await p.textContent(EIN + ".pfo-was b")) && await p.locator(EIN + ".pfo-gruppen h4").count() > 2);
-    await p.click(EIN + ".pfo-haupt"); await p.waitForSelector(EIN + ".pfo-drauf"); pruefe("Pl@ntNet-Rinde kommt über den Worker aufs Blatt, mit Quelle", anfragen.some(x => x.startsWith("https://bs.plantnet.org/image/o/")) && await p.evaluate(() => /CC BY-SA, identify\.plantnet\.org/.test(AB.bq.text(ABSpeicher.aktuell().bs.at(-1).bq))));
+    await p.click(EIN + ".pfo-buehne [data-nimm]"); await p.waitForSelector(EIN + ".pfo-buehne .an"); pruefe("Pl@ntNet-Rinde kommt über den Worker aufs Blatt, mit Quelle", anfragen.some(x => x.startsWith("https://bs.plantnet.org/image/o/")) && await p.evaluate(() => /CC BY-SA, identify\.plantnet\.org/.test(AB.bq.text(ABSpeicher.aktuell().bs.at(-1).bq))));
     await p.keyboard.press("Escape"); pruefe("Zurück bleibt bei Rinde", await p.isVisible(EIN + '[data-teil="rinde"].an'));
     await p.click(EIN + '[data-teil="frucht"]'); await p.waitForSelector(EIN + '[data-teil="frucht"].an'); await p.click(EIN + '.pfo-plus[data-nimm="0"]'); await p.waitForSelector(EIN + ".pfo-plus.an");
     pruefe("aus der Übersicht kommt das gezeigte Foto aufs Blatt", await p.evaluate(async () => { const a = (await (await fetch("daten/arten/pflanzen.json")).json()).arten[0], f = a.fotos.find(x => x.t === "frucht"); return ABSpeicher.aktuell().bs.at(-1).bq.u.endsWith(f.b || f.o); }));

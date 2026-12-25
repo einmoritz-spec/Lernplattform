@@ -33,7 +33,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     pruefe("gesprochener Text ohne Zeitmarken, mit Herkunft", !/-->|NOTE|WEBVTT/.test(await p.textContent(EIN + ".fil-text div")) && /mitgeschrieben|Wikimedia Commons/.test(await p.textContent(EIN + ".fil-text small")));
     await p.click(EIN + '[data-qr="blatt"]'); await p.waitForSelector(EIN + '[data-qr="blatt"].an'); pruefe("aufs Arbeitsblatt kommt ein QR-Code, kein Standbild", await p.evaluate(() => ABSpeicher.aktuell().bs.map(x => x.typ + x.qrSym).join() === "qrvideo"));
     await p.click(EIN + ".pfo-zurueck"); pruefe("zurück zur Übersicht", await p.isVisible(EIN + ".pfo-raster") && !await p.locator(EIN + "video").count());
-    await auf(p, EIN); await stelle(p, 9, EIN + "video"); await p.click(EIN + "[data-tafel]");
+    await auf(p, EIN); await stelle(p, 9, EIN + "video"); await p.click(EIN + ".pfo-gross [data-tafel]");
     await p.waitForFunction(() => document.querySelector(".kw-film video")?.readyState >= 2 && Math.abs(document.querySelector(".kw-film video").currentTime - 9) < .6);
     pruefe("Film an der Tafel, an derselben Stelle", /klasse\/film/.test(p.url()));
     await p.keyboard.press("Space"); await p.waitForSelector(".kw-film.laeuft"); await p.keyboard.press("Space"); await p.waitForSelector(".kw-film:not(.laeuft)"); pruefe("Leertaste startet und hält an", true);

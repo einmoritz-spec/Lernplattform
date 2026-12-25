@@ -4,7 +4,7 @@
 .fil .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .pfo.fil.ein .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
 .fil .pfo-k i{font-style:normal}
-.fil-play{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
+.fil-play{position:absolute;left:8px;bottom:8px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
 .pfo .fil-play svg{width:22px;height:22px;fill:currentColor;stroke:none;margin-left:2px}
 .pfo-k:is(:hover,:focus-visible) .fil-play{background:var(--akzent)}
 
@@ -49,6 +49,6 @@ html.gs-dunkel .fil .fil-stand .knopf:hover{background:var(--linie)}
 @media (max-width:900px) and (orientation:landscape){.pfo.fil:not(.ein) .pfo-gross{grid-template-columns:minmax(0,1fr) 280px;grid-template-rows:minmax(0,1fr)}}
 @media (max-width:600px){
   .pfo.fil .pfo-raster,.pfo.fil.ein .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .fil-play{width:40px;height:40px;margin:-20px 0 0 -20px}
+  .fil-play{width:36px;height:36px}
 }
 .fil .pfo-tun .knopf.an{color:var(--akzent)}
