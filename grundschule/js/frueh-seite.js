@@ -1,5 +1,5 @@
 /* Sofort beim Start, sobald es <body> gibt */
-if(document.documentElement.classList.contains("gs-dunkel"))document.body.classList.add("ab-dunkel")
+if(document.documentElement.classList.contains("gs-dunkel"))document.body.classList.add("ab-dunkel");
 /* Touch-Geräte: Textfelder nie von selbst öffnen (Tastatur) – erst nach eigenem Antippen.
    Erlaubt bleibt Fokus, solange schon getippt wird (Enter → nächste Zeile, Neuzeichnen beim Tippen),
    und wenn gerade direkt daneben getippt wurde (z. B. „Inhalt“-Platzhalter, „+ Teilziel“). Neu geöffnete Fenster fokussieren nichts. */
