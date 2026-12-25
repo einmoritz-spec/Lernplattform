@@ -89,13 +89,14 @@ KLEXIKON = {"nebel": "Nebel", "cumulonimbus": "Gewitter", "350": "Zebrastreifen"
 # von Commons als fertig gerechnetes Bild geholt, die SVG-Datei war nicht zu bekommen
 ALS_WEBP = {"123", "133", "151", "308"}
 
-ZEICHEN_GRUPPEN = [("fuss", "Zu Fuß"), ("rad", "Mit dem Rad"), ("vorfahrt", "Vorfahrt"), ("gefahr", "Gefahrzeichen"), ("gebot", "Gebote"), ("verbot", "Verbote"), ("hinweis", "Hinweise")]
-# Nummer | Name | Gruppen | Suchwörter | Text | Datei bei Commons (ohne „Zeichen “ und „.svg“)
+ZEICHEN_GRUPPEN = [("fuss", "Zu Fuß"), ("rad", "Mit dem Rad"), ("vorfahrt", "Vorfahrt"), ("gefahr", "Gefahrzeichen"), ("gebot", "Gebote"), ("verbot", "Verbote"), ("hinweis", "Hinweise"), ("zusatz", "Zusatzschilder")]
+# Nummer | Name | Gruppen | Suchwörter | Text | Datei bei Commons (ohne „Zeichen “ oder „Zusatzzeichen “ und „.svg“); vierstellige Nummern sind Zusatzzeichen
 ZEICHEN = """
 350 | Fußgängerüberweg | fuss rad hinweis | Zebrastreifen | Hier ist ein Zebrastreifen. Fahrzeuge müssen anhalten, wenn jemand über die Straße gehen möchte. | 350-10 - Fußgängerüberweg (rechts), StVO 1992
 239 | Gehweg | fuss gebot | Fußweg | Dieser Weg ist für Menschen zu Fuß. Kinder müssen hier bis zum 8. Geburtstag und dürfen bis zum 10. Geburtstag auch Rad fahren. | 239 - Sonderweg Fußgänger, StVO 1992
 237 | Radweg | rad gebot | Fahrrad | Wer Rad fährt, muss diesen Radweg benutzen. Zu Fuß darf man hier nicht gehen. | 237 - Sonderweg Radfahrer, StVO 1992
 240 | Gemeinsamer Geh- und Radweg | fuss rad gebot | Fußweg Fahrrad | Alle teilen sich den Weg. Wer Rad fährt, muss ihn benutzen und auf Menschen zu Fuß Rücksicht nehmen. | 240 - Gemeinsamer Fuß- und Radweg, StVO 1992
+245 | Busspur | rad gebot | Bus Bussonderfahrstreifen Linienbus | Diese Spur ist für Linienbusse. Rad fahren darf man hier nur, wenn ein Schild darunter es erlaubt. | 245 - Bussonderfahrstreifen, StVO 2013
 241 | Getrennter Rad- und Gehweg | fuss rad gebot | Fußweg Fahrrad | Der Weg ist geteilt. Wer Rad fährt, muss die Seite mit dem Fahrrad benutzen, wer geht, die andere Seite. | 241-30 - getrennter Rad- und Fußweg, StVO 1992
 242.1 | Fußgängerzone | fuss rad gebot | Innenstadt | Hier beginnt ein Bereich für Menschen zu Fuß. Rad fahren darf man nur, wenn ein Schild darunter es erlaubt. | 242.1 - Beginn einer Fußgängerzone, StVO 2009
 325.1 | Verkehrsberuhigter Bereich | fuss rad hinweis | Spielstraße | Hier darf man auf der ganzen Straße gehen und spielen. Fahrzeuge fahren nur so schnell, wie man zu Fuß geht. | 325.1 - Beginn eines verkehrsberuhigten Bereichs, StVO 2009
@@ -117,11 +118,13 @@ ZEICHEN = """
 208 | Vorrang des Gegenverkehrs | rad vorfahrt gebot | Engstelle | An einer engen Stelle dürfen die zuerst fahren, die entgegenkommen. | 208 - Dem Gegenverkehr Vorrang gewähren! StVO 1970
 308 | Vorrang vor dem Gegenverkehr | rad vorfahrt hinweis | Engstelle | An einer engen Stelle darf man zuerst fahren. Wer entgegenkommt, wartet. | 308 - Vorrang vor dem Gegenverkehr, StVO 1992
 244.1 | Fahrradstraße | rad gebot | Fahrrad | Diese Straße ist für Fahrräder da. Autos dürfen nur hinein, wenn ein Schild darunter es erlaubt. Niemand darf schneller als 30 fahren. | 244.1 - Beginn einer Fahrradstraße, StVO 2013
+244.3 | Fahrradzone | rad gebot | Fahrrad Zone | Hier beginnt ein Gebiet mit lauter Straßen für Fahrräder. Autos dürfen nur hinein, wenn ein Schild darunter es erlaubt. Niemand darf schneller als 30 fahren. | 244.3 - Beginn einer Fahrradzone, StVO 2020
 254 | Verbot für Radverkehr | rad verbot | Fahrrad | Hier darf man nicht Rad fahren. | 254 - Verbot für Radfahrer, StVO 1992
 250 | Verbot für Fahrzeuge aller Art | rad verbot | Durchfahrt verboten | Hier darf niemand fahren, auch nicht mit dem Rad. Das Fahrrad schieben ist erlaubt. | 250 - Verbot für Fahrzeuge aller Art, StVO 1992
 267 | Verbot der Einfahrt | rad verbot | Einbahnstraße Einfahrt verboten | Hier darf man nicht hineinfahren, auch nicht mit dem Rad. Oft ist es das Ende einer Einbahnstraße. | 267 - Verbot der Einfahrt, StVO 1970
 220 | Einbahnstraße | rad gebot | Pfeil | In dieser Straße fahren alle nur in die Richtung, in die der Pfeil zeigt. | 220-20 - Einbahnstraße, rechtsweisend, StVO 2017
 209 | Vorgeschriebene Fahrtrichtung: rechts | rad gebot | abbiegen Pfeil | Hier muss man nach rechts fahren. | 209 - vorgeschriebene Fahrtrichtung (rechts), StVO 1970
+214-10 | Vorgeschriebene Fahrtrichtung: geradeaus oder links | rad gebot | abbiegen Pfeil | Hier darf man geradeaus fahren oder nach links abbiegen, aber nicht nach rechts. | 214-10 - Vorgeschriebene Fahrtrichtung, Geradeaus oder links, StVO 2017
 222 | Rechts vorbei | rad gebot | Pfeil Hindernis | An einem Hindernis muss man rechts vorbeifahren. | 222 - Vorgeschriebene Vorbeifahrt, Rechts vorbei, StVO 2017
 215 | Kreisverkehr | rad vorfahrt gebot | Kreisel | Hier fahren alle rechts herum um die Mitte. | 215 - Kreisverkehr, StVO 2000
 277.1 | Zweiräder nicht überholen | rad verbot | Überholverbot Abstand | Autos dürfen hier keine Fahrräder und Motorräder überholen. | 277.1 - Verbot des Überholens von einspurigen Fahrzeugen für mehrspurige Kraftfahrzeuge und Krafträdern mit Beiwagen; StVO 2020
@@ -130,6 +133,7 @@ ZEICHEN = """
 101 | Gefahrstelle | rad gefahr | Achtung Ausrufezeichen Vorsicht | Achtung, hier ist es gefährlich. Ein Schild darunter kann sagen, was los ist. | 101 - Gefahrstelle, StVO 1970
 114 | Schleuder- oder Rutschgefahr | rad gefahr | rutschig glatt Nässe | Achtung, hier kann es rutschig sein, zum Beispiel bei Nässe oder Schmutz. | 114 - Schleuder- oder Rutschgefahr, StVO 2013
 112 | Unebene Fahrbahn | rad gefahr | Buckel holprig | Achtung, die Straße ist hier holprig. | 112 – Unebene Fahrbahn, StVO 1970
+120 | Verengte Fahrbahn | rad gefahr | Engstelle eng schmal | Achtung, die Straße wird schmaler. | 120 - Verengte Fahrbahn, StVO 1970
 108 | Gefälle | rad gefahr | bergab steil Berg | Achtung, hier geht es steil bergab. | 108-10 - Gefälle, StVO 2017
 123 | Arbeitsstelle | fuss rad gefahr | Baustelle Bauarbeiten | Achtung, hier wird gebaut oder gearbeitet. | 123 - Arbeitsstelle, StVO 2013
 142 | Wildwechsel | gefahr | Reh Hirsch Tiere | Achtung, hier laufen oft wilde Tiere über die Straße. | 142-10 - Wildwechsel, Aufstellung rechts, StVO 1992
@@ -140,7 +144,16 @@ ZEICHEN = """
 286 | Eingeschränktes Haltverbot | verbot | Halteverbot Parkverbot | Autos dürfen hier höchstens drei Minuten halten. Länger geht es nur zum Ein- und Aussteigen, Beladen oder Entladen. | 286-50 - Eingeschränktes Halteverbot (ohne Richtungspfeil), StVO 1992
 314 | Parken | hinweis | Parkplatz | Hier dürfen Autos parken. | 314 - Parken, StVO 2017
 357 | Sackgasse | rad hinweis | | Diese Straße hat am Ende keine Durchfahrt. | 357 - Sackgasse, StVO 1992
+357-50 | Sackgasse mit Durchgang | fuss rad hinweis | durchlässig Schleichweg | Autos kommen hier am Ende nicht weiter. Zu Fuß und mit dem Rad geht es weiter. | 357-50 - Durchlässige Sackgasse für Fußgänger und Radverkehr, StVO 2009
 310 | Ortstafel | hinweis | Ortsschild gelb | Hier beginnt ein Ort. Ab hier gelten die Regeln für Straßen im Ort. | 310 - Ortstafel Vorderseite, StVO 2017
+311 | Ortsende | hinweis | Ortsschild Ortstafel gelb Rückseite | Hier endet der Ort. Oben steht, welcher Ort als Nächstes kommt. | 311 - Ortstafel Rückseite, StVO 2017
+330.1 | Autobahn | fuss rad hinweis | Auto | Hier beginnt eine Autobahn. Zu Fuß oder mit dem Rad darf man nicht hinein. | 330.1 - Autobahn, StVO 2013
+331.1 | Kraftfahrstraße | fuss rad hinweis | Auto Schnellstraße | Diese Straße ist nur für schnelle Fahrzeuge. Zu Fuß oder mit dem Rad darf man nicht hinein. | 331.1 - Kraftfahrstraße, StVO 2013
+1022-10 | Radverkehr frei | rad zusatz | Radfahrer frei Fahrrad | Das Schild darüber gilt nicht für Fahrräder. Unter dem Schild „Gehweg“ heißt es: Rad fahren ist erlaubt, aber nur so schnell, wie man zu Fuß geht. | 1022-10 - Radfahrer frei, StVO 1992
+1000-32 | Radverkehr von links und rechts | rad zusatz | Fahrrad Pfeile beide Richtungen | Achtung, hier kommen Fahrräder aus beiden Richtungen. | 1000-32 - Radfahrer kreuzen von rechts und links, StVO 1997
+1012-32 | Radfahrer absteigen | rad zusatz | Fahrrad schieben Baustelle | Hier soll man absteigen und das Fahrrad schieben, zum Beispiel an einer Baustelle. | 1012-32 - Radfahrer absteigen (420x231), StVO 1992
+1002-10 | Abknickende Vorfahrt | rad vorfahrt zusatz | Vorfahrtstraße abbiegen Kurve | Die dicke Linie zeigt, wo die Vorfahrtstraße weitergeht. Hier biegt sie nach links ab. | 1002-10 - Verlauf der Vorfahrtsstraße an Kreuzungen (von unten nach links), StVO 1992
+1020-30 | Anlieger frei | rad zusatz | Anwohner | Wer hier wohnt oder jemanden besucht, darf trotz des Schildes darüber hineinfahren. | 1020-30 - Anlieger frei (600x330), StVO 1992
 """
 
 
@@ -198,6 +211,10 @@ def zeilen(t, n):
         yield f
 
 
+def art(nr):
+    return "Zusatzzeichen " if re.match(r"\d{4}", nr) else "Zeichen "
+
+
 def bild(ordner, name, datei, merk):
     """→ [Eintrag für „fotos“]; lädt die Datei, wenn sie fehlt, mit --ohne-netz bleibt sie dann weg"""
     ziel = WURZEL / "bilder" / ordner / name
@@ -238,8 +255,8 @@ def main():
     merk = json.loads(MERK.read_text(encoding="utf-8")) if MERK.exists() else {}
     wolken = [{"name": n, "latein": u, "kx": KLEXIKON.get(k, "Wolke"), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
         {**b, **({"was": was} if was else {})} for d, k2, c, was in zeilen(WOLKENBILDER, 4) if k2 == k for b in bild("sachunterricht/wolken", d + ".webp", c, merk)]} for k, n, u, g, w, x in zeilen(WOLKEN, 6)]
-    zeichen = [{"name": n, "latein": "Zeichen " + nr, **({"kx": KLEXIKON[nr]} if nr in KLEXIKON else {}), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
-        {**b, "breite": 30} for b in bild("sachunterricht/verkehrszeichen", nr + (".webp" if nr in ALS_WEBP else ".svg"), f"Zeichen {c}.svg", merk)]} for nr, n, g, w, x, c in zeilen(ZEICHEN, 6)]
+    zeichen = [{"name": n, "latein": art(nr) + nr, **({"kx": KLEXIKON[nr]} if nr in KLEXIKON else {}), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
+        {**b, "breite": 30} for b in bild("sachunterricht/verkehrszeichen", nr + (".webp" if nr in ALS_WEBP else ".svg"), f"{art(nr)}{c}.svg", merk)]} for nr, n, g, w, x, c in zeilen(ZEICHEN, 6)]
     wolken, zeichen = ([a for a in l if a["fotos"]] for l in (wolken, zeichen))
     schreibe("wolken", "Wolken", WOLKEN_GRUPPEN, wolken)
     schreibe("verkehrszeichen", "Verkehrszeichen", ZEICHEN_GRUPPEN, zeichen)
