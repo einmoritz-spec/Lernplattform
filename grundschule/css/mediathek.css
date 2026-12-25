@@ -1,0 +1,86 @@
+/* Mediathek auf der Themenseite (js/mediathek.js). Raster, Karten und Suchfeld kommen aus css/pflanzenfotos.css */
+.med{border-radius:18px;background:var(--karte);box-shadow:var(--schatten);padding:18px 0 4px}
+.med svg{width:18px;height:18px;flex:none}
+.med svg.voll{fill:currentColor;stroke:none}
+.med-suche.pfo-suche{max-width:none;height:48px;margin:0 18px;font-size:16px}
+.med-suche svg{width:20px;height:20px}
+.med-arten{display:flex;gap:6px;padding:12px 18px 14px;overflow-x:auto;scrollbar-width:none;position:relative}
+.med-arten::-webkit-scrollbar{display:none}
+.med-arten button{display:flex;align-items:center;gap:7px;height:42px;padding:0 15px 0 12px;border-radius:21px;background:var(--flaeche);color:var(--grau);font-size:15px;font-weight:700;white-space:nowrap;flex:none}
+.med-arten button:hover{color:var(--tinte)}
+.med-arten button.an{background:var(--akzent);color:#fff}
+.med button:focus-visible{outline:2.5px solid var(--akzent);outline-offset:2px}
+.med-flaeche{border-top:1px solid var(--linie);padding:0 18px 18px}
+.med-flaeche[hidden]{display:none}
+
+/* Karten in „Alles“ */
+.med .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:20px 16px}
+.med-k{position:relative;min-width:0;display:flex;flex-direction:column}
+.med-k .pfo-k{width:100%}
+.med-k .pfo-bild img{object-position:50% 30%}
+.med-k .pfo-bild.ganz{background:#fff}
+.med-k .pfo-bild.ganz img{object-fit:contain;padding:6px;box-sizing:border-box}
+.med-k .pfo-bild.dunkel{background:#0b0d12}
+.med-k .pfo-bild.text{background:var(--akzent-hell)}
+.med-k .pfo-bild.text span{position:absolute;inset:12px 14px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.42;color:var(--tinte)}
+.med-k b i{font-style:normal;font-weight:600;font-size:inherit;color:var(--grau)}
+.med-teile{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.med-teile button{height:26px;padding:0 9px;border-radius:13px;background:var(--flaeche);color:var(--grau);font-size:12.5px;font-weight:700}
+.med-teile button:hover{background:var(--akzent-hell);color:var(--akzent)}
+.med-ton{position:absolute;left:8px;top:8px;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(20,24,32,.72);color:#fff}
+.med-ton:hover,.med-ton.an{background:var(--akzent)}
+.med .pfo-mehr{display:flex;align-items:center;margin:24px auto 6px;height:42px;padding:0 20px}
+.med-alles .pfo-leer{padding:46px 10px}
+
+/* Ansichten der Sammlungen: ohne eigenen Kasten und ohne eigenes Suchfeld */
+.med .pfo.ein{background:none;box-shadow:none;border-radius:0;margin:0 -18px -18px;padding-top:14px}
+.med .pfo.ein .pfo-kopf,.med .wb-such{display:none}
+.med .pfo.ein .pfo-inhalt{border-top:0;padding-top:0}
+.med .pfo.ein .pfo-raster{padding-top:2px}
+.med .pfo.ein.mit-gross:not(.eine) .pfo-chips{display:none}
+.med .bviewer,.med .wbm,.med .bilder{padding-top:16px}
+.med .bv-buehne{box-shadow:none}
+.bv-tun{display:flex;justify-content:center;gap:8px;margin:0 0 12px}
+.bv-tun .knopf svg{width:18px;height:18px}
+.bv-tun .laeuft{opacity:.6}
+
+/* Klexikon in der Großansicht eines Tiers */
+.ast-lex{border-top:1px solid var(--linie);flex:none}
+.ast-lex[hidden]{display:none}
+.ast-lex>header{display:flex;align-items:center;gap:14px;padding:14px 18px}
+.ast-lex>header>svg{width:26px;height:26px;color:var(--akzent)}
+.ast-lex>header>div{flex:1;min-width:0}
+.ast-lex>header b{font-size:15.5px}
+.ast-lex>header p{margin:2px 0 0;font-size:14.5px;line-height:1.45;color:var(--grau)}
+.pfo.ein .ast-lex .kx.pfo.ein{margin:0;padding-top:0}
+.ast-lex .kx.pfo{animation:none}
+#artenstimmen .pfo.liest>.pfo-gross{display:none}
+#artenstimmen .pfo.liest>.ast-lex{flex:1;min-height:0;display:flex;flex-direction:column}
+#artenstimmen .pfo.liest .ast-lex-text{flex:1;min-height:0;overflow:auto}
+.kx-tiere{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 4px}
+.kx-tiere[hidden]{display:none}
+.kx-tiere b{font-size:14px;color:var(--grau);margin-right:4px}
+.kx-tiere button{display:flex;align-items:center;gap:8px;height:44px;padding:0 14px 0 5px;border-radius:22px;background:var(--flaeche);font-size:14.5px;font-weight:700}
+.kx-tiere button:hover{color:var(--akzent)}
+.kx-tiere img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+
+@media (max-width:900px){
+  .med-arten button{height:44px}
+  .med-teile button{height:32px;padding:0 11px;border-radius:16px;font-size:13px}
+  .med-ton{width:44px;height:44px}
+}
+@media (max-width:600px){
+  .med{margin:0 -4px;padding-top:14px}
+  .med-suche.pfo-suche{margin:0 14px}
+  .med-arten{padding:10px 14px 12px}
+  .med-flaeche{padding:0 14px 14px}
+  .med .pfo.ein{margin:0 -14px -14px}
+  .med .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}
+  .med-k .pfo-bild.text span{font-size:12.5px;inset:9px 10px;-webkit-line-clamp:5}
+  .ast-lex>header{flex-wrap:wrap;padding:14px 16px}
+  .ast-lex>header .knopf{width:100%;justify-content:center}
+}
+/* Karte eines Films (js/filme.js) */
+.med .med-film{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:42px;height:42px;margin:-21px 0 0 -21px;padding:0;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
+.med .med-film svg{width:20px;height:20px;margin-left:2px}
+.med .pfo-k:is(:hover,:focus-visible) .med-film{background:var(--akzent)}

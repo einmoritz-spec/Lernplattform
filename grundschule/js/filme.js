@@ -1,6 +1,6 @@
 /* Filme: kurze Clips von Terra X (ZDF) unter CC BY oder CC BY-SA, abgespielt direkt von Wikimedia Commons.
    Ausgewählt von Hand für die Grundschule. Im Repo liegen nur Angaben (daten/filme.json), Vorschaubilder und Untertitel (daten/filme/).
-   Einstiege mit derselben Oberfläche (flaeche): eigener Abschnitt „Filme“ auf den Themenseiten (einbau, THEMEN) und als Fenster mit Suche,
+   Einstiege mit derselben Oberfläche (flaeche): Knopf „Filme“ in der Mediathek der Themenseiten (einbau, THEMEN) und als Fenster mit Suche,
    aus der Tafelkarte „Film“ (waehleFilm, js/klasse/film.js) und beim Einfügen eines Bilds (waehlen: Standbild).
    Standbilder gehen über js/fremdbild.js aufs Arbeitsblatt und an die Tafel, eingebettet und mit Quelle.
    Auswahl, Regeln und Werkzeug: plan/FILME.md, tools/filme.py */
@@ -147,10 +147,10 @@ el.innerHTML = `<div class="pfo fil${ein ? " ein" : ""}" ${ein ? "" : 'role="dia
     <div class="pfo-gross" hidden></div>
     <footer class="pfo-fuss"><span>Filme: Terra X (ZDF), über <a href="https://commons.wikimedia.org/wiki/Category:Videos_by_Terra_X" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span><span>Frei nutzbar mit Quelle, zum Abspielen brauchst du Internet</span></footer>
   </div>`;
-el.addEventListener("click", klick);
+(ein ? el.firstElementChild : el).addEventListener("click", klick);
 if (!ein) { $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); if (matchMedia("(hover:none)").matches) $("input").blur(); }); $("input").addEventListener("input", () => { zurueck(); Zs.bereich = ""; chips(); liste(); }); }
 
-/* o: { thema } auf der Themenseite; im Fenster { nimmt: "film" | "bild", fertig(…) } */
+/* o: { thema, film: gleich öffnen } auf der Themenseite; im Fenster { nimmt: "film" | "bild", fertig(…) } */
 async function start(o = {}) {
   still(); Zs = { ...o, l: [], bereich: "", akt: null }; const Z = Zs;
   $(".pfo-gross").hidden = true; $(".pfo").classList.remove("mit-gross");
@@ -158,9 +158,9 @@ async function start(o = {}) {
   $(".pfo-inhalt").innerHTML = `<div class="pfo-raster lade" role="status" aria-label="Filme werden geladen">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(ein ? Math.min(4, THEMEN[o.thema]?.length || 4) : 8)}</div>`;
   try { await daten(); } catch { if (Zs === Z) $(".pfo-inhalt").innerHTML = `<div class="pfo-leer">${IC.film}<b>Die Filme lassen sich gerade nicht laden</b><div><button type="button" class="knopf" data-nochmal>Noch einmal versuchen</button></div></div>`; return; }
   if (Zs !== Z) return;
-  chips(); liste();
+  chips(); liste(); if (o.film && film(o.film)) gross(o.film);
 }
-function ende() { still(); Zs = null; $(".pfo-gross").innerHTML = ""; }
+function ende() { still(); Zs = null; const g = $(".pfo-gross"); if (g) g.innerHTML = ""; }
 const still = () => { v?.pause(); v = null; };
 
 function chips() {
@@ -279,14 +279,13 @@ const waehlen = () => aussuchen("bild"), waehleFilm = () => aussuchen("film");
 
 /* ---------- Auf der Themenseite ---------- */
 let platz = null;
-/* Der Platz darf auch ein verborgener Reiter sein: Geladen wird erst, wenn er in Sicht kommt. Beim Wechseln Filme.still() rufen, dann hält der Film an */
+/* baut die Ansicht in der Mediathek (js/mediathek.js), geladen wird erst, wenn sie in Sicht kommt */
 function einbau(el, thema) {
-  platz = flaeche(el, true);
-  const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
+  platz?.ende(); platz = flaeche(el, true);
+  const p = platz, b = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) los(); }, { rootMargin: "500px" });
+  const los = o => { b.disconnect(); if (el.isConnected) return p.start({ thema, ...o }); };
   b.observe(el);
-  /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten zu den Filmen */
-  const h = el.id === "filPlatz" && document.querySelector('.abschnitt[data-key="sachinfo"]>h2');   // als Reiter in einem gemeinsamen Abschnitt hat dieser den Knopf
-  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.film + "<span>Filme</span>"; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
+  return { zeige: id => los({ film: id }) };
 }
 document.addEventListener("keydown", e => {
   if (fenster && !fenster.el.hidden) {
@@ -301,6 +300,11 @@ document.addEventListener("keydown", e => {
 }, true);
 addEventListener("hashchange", () => { if (platz && !platz.el.isConnected) { platz.ende(); platz = null; } });
 
+/* Suche der Mediathek: Wortanfänge, im Titel auch mitten im Wort, in allen Filmen */
+const treffer = q => { const w = norm(q).split(/\s+/).filter(Boolean); return alle.filter(f => { const t = norm(f.t), x = " " + norm([f.t, f.b, ...f.w].join(" ")).replace(/[^a-z0-9ß]+/g, " "); return w.every(y => x.includes(" " + y) || y.length > 3 && t.includes(y)); }); };
+window.Mediathek.anmelden({ id: "filme", name: "Filme", titel: "Filme", ic: IC.film, da: thema => thema in THEMEN,
+  karten: async (thema, q) => { await daten(); return (q ? treffer(q) : vonThema(thema)).map(f => ({ titel: f.t, bild: poster(f), film: dauer(f.s), art: "Film", o: { film: f.id }, fremd: () => alsFremd(f) })); },
+  einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.film), still: () => platz?.pause() });
 window.Fremdbild.anmelden({ id: "filme", name: "Standbild aus Film", ic: IC.film, da: () => navigator.onLine !== false, waehlen });
 return { THEMEN, IC, daten, film, vonThema, video, beiFehler, alsFremd, poster, dauer, seite, lizenz, anDieTafel, waehlen, waehleFilm, einbau, still: () => platz?.pause(), auf, norm };
 })();

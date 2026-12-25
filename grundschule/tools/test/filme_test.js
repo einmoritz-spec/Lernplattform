@@ -17,15 +17,15 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     });
     await p.goto(BASIS + ziel); return p;
   };
-  const thema = async (weg, o) => { const p = await seite("#/thema/" + weg, o); await p.waitForSelector("#filPlatz", { timeout: 30000, state: "attached" }); await p.locator("#filPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(EIN + ".pfo-raster:not(.lade) .pfo-k"); return p; };
-  const EIN = '.abschnitt[data-key="filme"] .pfo.ein ', FEN = "#filmfenster:not([hidden]) ";
+  const thema = async (weg, o) => { const p = await seite("#/thema/" + weg, o); await p.waitForSelector("#medPlatz [data-med]", { timeout: 30000 }); await p.click('#medPlatz [data-med="filme"]'); await p.locator("#med-filme").scrollIntoViewIfNeeded(); await p.waitForSelector(EIN + ".pfo-raster:not(.lade) .pfo-k"); return p; };
+  const EIN = "#med-filme .pfo.ein ", FEN = "#filmfenster:not([hidden]) ";
   const auf = async (p, vor) => { await p.click(vor + ".pfo-k"); await p.waitForFunction(v => document.querySelector(v + "video")?.readyState >= 2, vor); };
   const stelle = (p, s, sel) => p.evaluate(([x, q]) => new Promise(ok => { const v = document.querySelector(q); v.pause(); v.addEventListener("seeked", ok, { once: true }); v.currentTime = x; }), [s, sel]);
   const blatt = p => p.evaluate(() => (ABSpeicher.aktuell()?.bs || []).filter(x => x.typ === "bild"));
 
   const teil1 = (async () => {
     const p = await thema("sachunterricht/insekten-bienen");
-    pruefe("eigener Abschnitt im Reiter Sachanalyse", await p.isVisible('.abschnitt[data-key="filme"]') && await p.locator(EIN + ".pfo-k").count() >= 2);
+    pruefe("Knopf in der Mediathek, kein eigener Abschnitt", await p.locator('.abschnitt[data-key="filme"]').count() === 0 && await p.locator(EIN + ".pfo-k").count() >= 2);
     pruefe("ohne Klick lädt nichts von Wikimedia", !p.zustand.abrufe.some(u => u.includes(".webm")));
     pruefe("Vorschaubilder sind da", await p.evaluate(async s => { const l = [...document.querySelectorAll(s)]; await Promise.all(l.map(i => { i.loading = "eager"; return i.decode(); })); return l.every(i => i.naturalWidth === 640); }, EIN + ".pfo-bild img"));
     await auf(p, EIN); pruefe("Film öffnet sich, startet nicht von allein", await p.evaluate(s => document.querySelector(s).paused, EIN + "video"));
@@ -85,6 +85,18 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
       await p.context().close();
     }
   })();
-  const erg = await Promise.allSettled([teil1, teil2, teil3, teil4]); erg.forEach((e, i) => e.status === "rejected" && pruefe(`Teil ${i + 1}: ${e.reason}`, false));
+
+  const teil5 = (async () => {
+    const p = await seite("#/thema/sachunterricht/insekten-bienen"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".med-film");
+    const k = p.locator(".med-k", { has: p.locator(".med-film") }).first(), t = await k.locator(".pfo-k b").textContent(); pruefe("„Alles“: Filmkarte mit Länge und Abspielzeichen", /^\d:\d\d$/.test(await k.locator("small").textContent()));
+    await k.locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Bild aus dem Film liegt mit Quelle auf dem Blatt", /Standbild aus/.test((await blatt(p)).at(-1).bq.w));
+    await k.locator(".pfo-k").click(); await p.waitForFunction(v => document.querySelector(v + "video")?.readyState >= 2, EIN); pruefe("Karte öffnet genau diesen Film", await p.textContent(EIN + "h3") === t);
+    await p.evaluate(v => document.querySelector(v + "video").play(), EIN); await p.evaluate(v => { window.__v = document.querySelector(v + "video"); }, EIN); await p.click('[data-med="alles"]'); pruefe("Wechsel hält den Film an", await p.evaluate(() => __v.paused));
+    await p.click('[data-med="filme"]'); await p.click('[data-med="filme"]'); await p.waitForSelector(EIN + ".pfo-raster:not(.lade) .pfo-k"); await auf(p, EIN); pruefe("neu aufgebaut: ein Klick, ein Film", await p.locator(EIN + "video").count() === 1);
+    await p.fill(".med-suche input", "katze"); await p.press(".med-suche input", "Enter"); await p.waitForFunction(() => { const l = [...document.querySelectorAll("#med-alles .med-k")]; return l.length && l.every(x => x.querySelector(".med-film")); }); pruefe("Suche findet Filme auch aus anderen Themen", true);
+    await p.click("#med-alles .pfo-k"); await p.waitForSelector(EIN + "video"); pruefe("Treffer öffnet den Film", /Katze/i.test(await p.textContent(EIN + "h3")));
+    await p.context().close();
+  })();
+  const erg = await Promise.allSettled([teil1, teil2, teil3, teil4, teil5]); erg.forEach((e, i) => e.status === "rejected" && pruefe(`Teil ${i + 1}: ${e.reason}`, false));
   await b.close(); console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })();

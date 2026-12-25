@@ -21,7 +21,7 @@
       el.innerHTML = `<div class="kla-wahl kw-fi-wahl"><h2>Film wählen</h2>
         <div class="kw-bi-quellen"><button class="kw-knopf" data-t="suchen">${F().IC.film}Alle Filme</button></div>
         ${l.length ? `<h3>Zuletzt an der Tafel</h3><div class="kw-bi-raster">${l.map(x => `<button class="kw-bi-kachel" data-film="${esc(x.id)}"><img alt="" src="${F().poster(x)}"><span>${esc(x.t)}</span></button>`).join("")}</div>`
-          : `<p class="kw-bl-nix">Kurze Filme von Terra X, zum Beispiel zu Wetter, Bienen und Strom. Du findest sie auch bei den Themen im Abschnitt „Filme“.</p>`}</div>`;
+          : `<p class="kw-bl-nix">Kurze Filme von Terra X, zum Beispiel zu Wetter, Bienen und Strom. Du findest sie auch bei den Themen in der Mediathek.</p>`}</div>`;
       el.querySelector(".kla-wahl").onclick = async ev => {
         const k = ev.target.closest("[data-film]"); if (k) return nimm(k.dataset.film);
         if (ev.target.closest("[data-t]")) { const x = await F().waehleFilm(); if (x && el.isConnected) nimm(x.id); }

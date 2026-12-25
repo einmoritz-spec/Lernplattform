@@ -4,6 +4,7 @@ Wunsch von Moritz (25.12.2026): kurze Filme von Terra X bei den Themen, klar zu 
 
 - **Herkunft:** Creative-Commons-Clips von Terra X (ZDF), abgespielt von Wikimedia Commons (Kategorie „Videos by Terra X“). Lizenz CC BY 4.0 oder CC BY-SA 4.0, sie steht je Film auf der Dateiseite. Im Repo liegen keine Filme, nur Angaben, Vorschaubilder und Untertitel.
 - **Dateien:** `js/filme.js` (Themen, Fenster, Player, Standbild), `css/filme.css`, `daten/filme.json` (Angaben), `daten/filme/<id>.webp` (640 × 360) und `<id>.vtt`, `js/klasse/film.js` (Tafelkarte „Film“), Reiter „Filme“ in `js/klasse/thema.js`.
+- **Themenseite:** Knopf „Filme“ in der Mediathek (`MEDIATHEK.md`), kein eigener Abschnitt. Ohne Suchwort stehen dort die Filme des Themas, die Suche findet alle.
 - **Standbilder** gehen über `js/fremdbild.js` aufs Arbeitsblatt und an die Tafel, eingebettet und mit Quelle. Sie kommen in der besten Fassung vom Film, nicht vom kleinen Player auf der Seite.
 - **An der Tafel** hängen Striche mit dem Stift am Film und an der Sekunde. Solange er läuft, sind sie weg.
 
