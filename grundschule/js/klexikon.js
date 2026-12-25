@@ -343,12 +343,13 @@ const IC = {
 const css = () => { for (const h of ["css/pflanzenfotos.css", "css/klexikon.css"]) if (!document.querySelector(`link[href="${h}"]`)) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = h; document.head.appendChild(l); } };
 const ANFANG = 8;
 
-function einbau(el, key) {
+/* key = Thema. nur = Artikelname: zeigt allein diesen Artikel ohne Suche und Übersicht (Großansicht der Tiere) */
+function einbau(el, key, nur) {
   css();
   const eigene = artikelZu(key), $ = s => el.querySelector(s);
   let lauf = 0, liste = null, weg = [], akt = null, wahl = null;   // liste = { q, treffer, alle }, weg = Artikel, von denen man kam
   el.innerHTML = `<div class="pfo ein kx">
-    <header class="pfo-kopf"><form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="Im ganzen Klexikon suchen" aria-label="Im Klexikon suchen"><button class="pfo-los">Suchen</button></form></header>
+    <header class="pfo-kopf"${nur ? " hidden" : ""}><form class="pfo-suche" role="search">${IC.suche}<input type="search" maxlength="60" enterkeyhint="search" autocomplete="off" placeholder="Im ganzen Klexikon suchen" aria-label="Im Klexikon suchen"><button class="pfo-los">Suchen</button></form></header>
     <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
     <footer class="pfo-fuss"><span>Texte: <a href="${SEITE}" target="_blank" rel="noopener noreferrer">klexikon.zum.de</a>, <a href="${LIZENZ_URL}" target="_blank" rel="noopener noreferrer">${LIZENZ}</a></span><span>Das Lexikon für Kinder</span></footer></div>`;
   const box = $(".pfo-inhalt"), feld = $("input");
@@ -382,7 +383,7 @@ function einbau(el, key) {
   const zurueckText = () => weg.length ? `Zurück zu „${weg[weg.length - 1]}“` : liste?.q ? "Alle Treffer" : "Alle Artikel";
   async function zeige(titel, rueck) {
     const nr = ++lauf; if (akt && !rueck) weg.push(akt.titel); akt = null; wahl = null;
-    const kopf = `<div class="kx-oben"><button type="button" class="pfo-zurueck" data-zurueck>${IC.links}${esc(zurueckText())}</button></div>`;
+    const kopf = nur && !weg.length ? "" : `<div class="kx-oben"><button type="button" class="pfo-zurueck" data-zurueck>${IC.links}${esc(zurueckText())}</button></div>`;
     box.innerHTML = kopf + `<div class="kx-lade" role="status">Der Artikel wird geladen …</div>`; obenHin();
     let a; try { a = await artikel(titel); } catch (e) {
       if (nr !== lauf) return;
@@ -391,11 +392,17 @@ function einbau(el, key) {
     if (nr !== lauf) return;
     akt = a;
     box.innerHTML = kopf + `<article class="kx-artikel"><h3>${esc(a.titel)}</h3><div class="kx-leiste"></div>
-      ${a.absch.map((s, i) => `<section class="${s.bilder.length ? "mit-bild" : ""}">${s.h ? `<header><h4>${esc(s.h)}</h4><button type="button" class="kx-ab" data-tafel="${i}" data-tip="Ab hier an die Tafel" aria-label="„${esc(s.h)}“ an die Tafel">${window.TafelBild.IC}</button></header>` : ""}
+      ${nur ? "" : '<div class="kx-tiere" hidden></div>'}${a.absch.map((s, i) => `<section class="${s.bilder.length ? "mit-bild" : ""}">${s.h ? `<header><h4>${esc(s.h)}</h4><button type="button" class="kx-ab" data-tafel="${i}" data-tip="Ab hier an die Tafel" aria-label="„${esc(s.h)}“ an die Tafel">${window.TafelBild.IC}</button></header>` : ""}
         <div class="kx-text">${s.teile.map((t, j) => teilHtml(t, i, j)).join("")}</div>${s.bilder.length ? `<div class="kx-bilder">${s.bilder.map((b, j) => bildHtml(b, i, j)).join("")}</div>` : ""}</section>`).join("")}</article>`;
-    leiste(); $("[data-zurueck]").focus({ preventScroll: true });
-    bildKnoepfe();
+    leiste(); ($("[data-zurueck]") || box).focus({ preventScroll: true });
+    bildKnoepfe(); if (!nur) tiere(a);
     nachweise(a.titel).then(m => { if (akt === a) { a.bq = m; box.querySelectorAll(".kx-bild").forEach(f => { const b = zuBild(f), q = m.get(b.name); f.querySelector("small").innerHTML = q ? `Bild: ${esc(Fremdbild.nachweis({ ...q, u: "" }))}${q.u ? ` <a href="${esc(q.u)}" target="_blank" rel="noopener noreferrer">Bildseite</a>` : ""}` : ""; }); } }).catch(() => { });
+  }
+  /* Fotos und Stimmen zu diesem Artikel (js/artenstimmen.js) */
+  async function tiere(a) {
+    const l = await window.Artenstimmen?.zuArtikel(a.titel).catch(() => []), k = $(".kx-tiere"); if (akt !== a || !k || !l?.length) return;
+    k.innerHTML = `<b>Fotos und Stimmen</b>${l.map((x, i) => `<button type="button" data-tier="${i}"><img src="${esc(x.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">${esc(x.name)}</button>`).join("")}`; k.hidden = false;
+    k.onclick = e => { const x = l[e.target.closest("[data-tier]")?.dataset.tier]; if (x && !window.Mediathek?.oeffne(x.sammlung, x)) Artenstimmen.auf(x); };
   }
   function zurueck() { if (wahl) { wahl = null; return leiste(); } if (weg.length) return zeige(weg.pop(), true); const t = akt?.titel; uebersicht(t || " "); }
 
@@ -433,7 +440,7 @@ function einbau(el, key) {
   el.addEventListener("submit", e => { e.preventDefault(); const q = feld.value.trim(); if (!q) { liste = null; return uebersicht(); } if (q.length < 2) return feld.focus(); if (matchMedia("(hover:none)").matches) feld.blur(); weg = []; suchen(q); });
   feld.addEventListener("search", () => { if (!feld.value && liste?.q) { liste = null; uebersicht(); } });
   el.addEventListener("click", e => {
-    const b = s => e.target.closest(s); let k;
+    const b = s => e.target.closest(s); let k; if (nur) e.stopPropagation();   // sonst reagiert die Großansicht des Tiers auf dieselben Knöpfe
     if (wahl && (k = b(".kx-teil"))) { e.preventDefault(); return umschalten(k); }
     if (k = b("[data-a]")) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); zeige(k.dataset.a); }
     else if (b("[data-zurueck]")) zurueck();
@@ -453,12 +460,19 @@ function einbau(el, key) {
     else if (e.key === "Escape" && (wahl || box.querySelector("[data-zurueck]"))) { e.preventDefault(); e.stopPropagation(); zurueck(); }
   });
 
-  /* Handy: Sprung von „Sachinfo“ hierher, wie bei den Pflanzenfotos */
-  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
-  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.buch + "<span>Klexikon</span>"; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
+  if (nur) zeige(nur); else {
   const b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected && !liste && !akt && !lauf) uebersicht(); }, { rootMargin: "500px" });
   b.observe(el);
+  }
+  /* zurueck(): einen Schritt zurück, false = es gibt keinen */
+  return { zeige: t => { weg = []; akt = null; zeige(t); }, zurueck: () => { if (!wahl && nur && !weg.length) return false; zurueck(); return true; } };
 }
 
+/* Karten für die gemeinsame Übersicht und Suche (js/mediathek.js) */
+async function karten(thema, q) {
+  const l = q ? await suche(q) : await kacheln(artikelZu(thema));
+  return l.map(k => ({ titel: k.titel, bild: k.bild, text: k.satz, art: "Klexikon", o: { titel: k.titel }, fern: true }));
+}
+window.Mediathek.anmelden({ id: "klexikon", name: "Klexikon", titel: "Klexikon", ic: IC.buch, da: thema => thema in THEMEN, karten, einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.titel) });
 return { THEMEN, artikelZu, artikel, nachweise, alsFremd, suche, kacheln, seiten, lesen, einbau, anDieTafel, bildFehler, LIZENZ, IC, css };
 })();
