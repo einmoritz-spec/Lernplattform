@@ -63,7 +63,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     pruefe("Daten: jedes Foto und jeder Ton mit Urheber, Lizenz und Original " + schlecht, !schlecht.length);
   })();
   const teil4 = (async () => {
-    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pflanzenfotos und Vogelstimmen untereinander", await p.evaluate(() => { const l = [...document.querySelectorAll("#mitLeiste .abschnitt")].map(x => x.dataset.key); return l[l.indexOf("pflanzenfotos") + 1] === "vogelstimmen"; }));
+    const p = await seite("sachunterricht/wald"); pruefe("Wald: Pflanzenfotos, Tierfotos und Vogelstimmen untereinander", await p.evaluate(() => { const l = [...document.querySelectorAll("#mitLeiste .abschnitt")].map(x => x.dataset.key); const i = l.indexOf("pflanzenfotos"); return i > 0 && l.slice(i, i + 3).join() === "pflanzenfotos,tierfotos,vogelstimmen"; }));
     const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator(".ast-platz").count() === 0);
   })();
   const teil5 = (async () => {
