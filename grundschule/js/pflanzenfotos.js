@@ -2,7 +2,7 @@
    Gesucht wird über den Worker (Hefte.holen → /grundschule/pflanzenfotos, siehe botanikus.js im privaten Repo), die Fotos selbst
    kommen direkt von botanikus.de. Nichts davon liegt im Repo: Das Urheberrecht bleibt beim Fotografen, Schulen dürfen die
    Bilder für rein schulische Zwecke kostenlos verwenden. Ohne Freischaltung führt die Suche auf die Seite selbst.
-   Drei Einstiege mit derselben Oberfläche (flaeche): als eigener Abschnitt unter „Bilder“ auf den Pflanzenthemen (einbau, THEMEN), als Fenster
+   Drei Einstiege mit derselben Oberfläche (flaeche): im Reiter „Pflanzen“ auf den Themenseiten (einbau, THEMEN, js/natur.js), als Fenster
    aus den Steckbriefen von Pflanzen (auf, js/artenbrowser.js) und beim Einfügen eines Bilds im Arbeitsblatt und in der Tafelkarte „Bild“ (waehlen).
    Aufs Arbeitsblatt und an die Tafel kommt ein Foto über js/fremdbild.js: eingebettet und mit Quelle. Der Worker reicht es dafür
    durch (/grundschule/pflanzenfotos/bild), weil botanikus.de anderen Seiten das Auslesen nicht erlaubt.
@@ -321,15 +321,12 @@ function auf(o = {}) {
 /* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
 const waehlen = () => new Promise(ok => { auf({ nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
 
-/* ---------- Auf der Themenseite, eigener Abschnitt unter „Bilder“ ---------- */
+/* ---------- Auf der Themenseite, eine Fläche in js/natur.js ---------- */
 let platz = null;
 function einbau(el, thema) {
   platz = flaeche(el, true);
   const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
   b.observe(el);
-  /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten zu den Fotos */
-  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
-  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.foto + "<span>Pflanzenfotos</span>"; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
 }
 
 /* Vor den Tasten der Seite: Esc (auch die Zurück-Taste) schließt erst die Großansicht, ←/→ blättert */

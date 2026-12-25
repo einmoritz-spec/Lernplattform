@@ -1,8 +1,9 @@
 /* „Vogelstimmen“ und „Tierfotos und Tierstimmen“: Fotos und Tonaufnahmen zu Tierarten, fest auf der Themenseite unter den Bildern und als Fenster,
    aufgebaut wie die Pflanzenfotos (css/pflanzenfotos.css). An die Tafel und aufs Arbeitsblatt über js/fremdbild.js.
    Je Tiergruppe eine Datei daten/arten/<sammlung>.json:
-     { titel, gruppen: [[id, Name]], arten: [{ name, latein, key, g: [gruppen], fotos: [{ id, w, l, o }], toene: [{ u, art, s, w, l, o }] }] }
-   key = Nummer der Art bei GBIF, w = Urheber, l = Lizenz, o = Seite des Originals, s = Sekunden.
+     { titel, gruppen: [[id, Name]], arten: [{ name, latein, key, g: [gruppen], fotos: [{ id, w, l, o, was }], toene: [{ u, art, s, w, l, o }] }] }
+   key = Nummer der Art bei GBIF, w = Urheber, l = Lizenz, o = Seite des Originals, s = Sekunden,
+   was = was das Foto zeigt, wenn es nicht das Tier selbst ist (freiwillig, z. B. „Abdruck im Schnee“). Sammlung ohne Töne: toene: [].
    Fotos: iNaturalist, nur CC BY und CC0, von Hand ausgesucht. Töne: bei Vögeln xeno-canto, ausgesucht mit tools/artenstimmen.py,
    bei den übrigen Tieren iNaturalist (js: woher). Tiere ohne Aufnahme haben toene: [] und zeigen nur Fotos.
    Nichts davon liegt im Repo, der Browser lädt beides erst beim Ansehen und Abspielen.
@@ -15,12 +16,18 @@ const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ
 const GBIF = "https://api.gbif.org/v1/", BILDER = "https://inaturalist-open-data.s3.amazonaws.com/photos/";
 const TON = "b1047888-ae52-4179-9dd5-5448ea342a24", FOTO = "50c9509d-22c7-4a22-a47d-8c48425ef4a7", TAXA = "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c";
 
-/* Sammlungen: Abschnitt auf der Themenseite, Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche */
+/* Zeichen der Reiter in js/natur.js */
+const ZEICHEN = {
+  vogel: '<svg viewBox="0 0 24 24"><path d="M20.5 8.5 17.6 7A4.3 4.3 0 0 0 9.5 8.7c0 1.7-1.3 2.5-3 3.5L3 14.3c1.7 3 4.5 4.7 8 4.7 4.3 0 7-3 7-7.2V9.6z"/><path d="M14.3 7.7v.1M10.5 19v2M13.5 18.7V21"/></svg>',
+  tier: '<svg viewBox="0 0 24 24"><path d="M5.5 10 4.7 4.3l4.5 2.5a9 9 0 0 1 5.6 0l4.5-2.5-.8 5.7c.7 1 1 2 1 3.2 0 3.8-3.3 6.5-7.5 6.5s-7.5-2.7-7.5-6.5c0-1.2.3-2.2 1-3.2z"/><path d="M9.3 12.3v.1M14.7 12.3v.1M10.9 15.7 12 16.6l1.1-.9"/></svg>',
+};
+/* Sammlungen: Reiter, Zeichen und ob es Töne gibt (für js/natur.js), Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche.
+   paar: Sammlungen, zu denen die Großansicht einen Knopf zeigt, wenn dieselbe Art (latein) auch dort steht; „hin“ ist die Aufschrift dieses Knopfs. */
 const SAMMLUNG = {
-  voegel: { abschnitt: "vogelstimmen", knopf: "Vogelstimmen", kurz: "Vogelstimmen", ic: "ton", live: true, tier: "Vogel", tiere: "Vögel", klasse: 212, themen: {
+  voegel: { reiter: "Vögel", zeichen: ZEICHEN.vogel, ton: true, paar: ["spuren"], knopf: "Vogelstimmen", kurz: "Vogelstimmen", ic: "ton", live: true, tier: "Vogel", tiere: "Vögel", klasse: 212, themen: {
     "sachunterricht/voegel": "", "sachunterricht/tiere-winter": "garten", "sachunterricht/wald": "wald", "sachunterricht/wiese": "feld",
     "sachunterricht/wasservoegel": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/meer-kueste": "wasser" } },
-  tiere: { abschnitt: "tierfotos", knopf: "Tierfotos und Tierstimmen", kurz: "Tierfotos", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
+  tiere: { reiter: "Tiere", zeichen: ZEICHEN.tier, ton: true, paar: ["spuren"], knopf: "Tierfotos und Tierstimmen", kurz: "Tierfotos", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
     "sachunterricht/tiere-winter": "winter", "sachunterricht/haustiere": "haustiere", "sachunterricht/wiese": "wiese", "sachunterricht/insekten-bienen": "insekten",
     "sachunterricht/wald": "wald", "sachunterricht/gewaesser": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/gewaesser-erkunden": "wasser",
     "sachunterricht/meer-kueste": "meer", "sachunterricht/saeugetiere-am-wasser": "wassersaeuger", "sachunterricht/amphibien": "amphibien", "sachunterricht/kleintiere-im-wasser": "wasserklein",
@@ -43,7 +50,7 @@ const zeit = s => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 6
 const bildUrl = (f, gr) => BILDER + f.id.replace(/(\d+)\.(\w+)$/, `$1/${gr}.$2`);
 /* Foto als Bild für Arbeitsblatt und Tafel (js/fremdbild.js), an der Tafel mit Aufnahme t */
 const nachweis = x => ({ a: "netz", w: x.w, l: x.l, u: web(x.o) });
-const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), titel: a.name, bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
+const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), titel: a.name + (f.was ? ": " + f.was : ""), bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
   hole: async () => { const r = await fetch(bildUrl(f, "original"), { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); } });
 /* Fundort einer Aufnahme oder eines Fotos */
 const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : "iNaturalist";
@@ -118,7 +125,7 @@ el.innerHTML = `<div class="pfo${ein ? " ein" : ""}" ${ein ? "" : `role="dialog"
     <div class="pfo-chips" role="group" aria-label="Gruppen"></div>
     <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
     <div class="pfo-gross" hidden></div>
-    <footer class="pfo-fuss"><span>${S.live ? `Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: ` : "Fotos und Aufnahmen: "}<a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto und jeder Aufnahme</span></footer>
+    <footer class="pfo-fuss"><span>${S.live ? `Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: ` : S.ton ? "Fotos und Aufnahmen: " : "Fotos: "}<a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto${S.ton ? " und jeder Aufnahme" : ""}</span></footer>
   </div>`;
 el.addEventListener("click", klick);
 $(".pfo-suche").addEventListener("submit", e => { e.preventDefault(); if (!Zs?.alle.length) return; const q = $(".pfo-suche input").value.trim(); if (q.length < 2) return $(".pfo-suche input").focus(); if (matchMedia("(hover:none)").matches) $(".pfo-suche input").blur(); suche(q); });
@@ -214,9 +221,21 @@ async function gross(a) {
         <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei ${woher(t)} öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
         <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>
       ${viele ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join("")}</div>` : ""}</aside>`;
-  if (a.fotos.length) zeigeBild(); malen();
+  if (a.fotos.length) zeigeBild(); malen(); paare(a);
   $(".pfo-zurueck").focus({ preventScroll: true });
   if (ein) { const o = g.getBoundingClientRect().top; if (o < 130 || o > innerHeight - 200) el.scrollIntoView({ block: "center" }); }
+}
+/* Dieselbe Art in einer anderen Sammlung, z. B. die Spur zum Tier: Knopf unter den übrigen */
+async function paare(a) {
+  if (nimmt) return;
+  for (const P of (S.paar || []).map(id => SAMMLUNG[id]).filter(Boolean)) {
+    const d = await daten(P.id).catch(() => null), hier = Zs?.art === a && $(".pfo-tun");
+    if (hier && d?.arten.some(x => x.latein === a.latein)) hier.insertAdjacentHTML("beforeend", `<button type="button" class="knopf" data-paar="${P.id}">${P.zeichen}<span>${esc(P.hin || P.reiter)}</span></button>`);
+  }
+}
+function zumPaar(id) {
+  const o = { latein: Zs.art.latein, name: Zs.art.name };
+  if (!(ein && window.Natur?.zeige(id, o))) auf({ ...o, sammlung: id });
 }
 /* Aufnahme für die Tafel: die zuletzt gehörte dieser Art, sonst die erste */
 const tonDazu = a => a.toene?.includes(Zs.gehoert) ? Zs.gehoert : a.toene?.[0];
@@ -248,9 +267,9 @@ async function nimm(k, a, j) {
 function zeigeBild() {
   const a = Zs.art, f = a.fotos[Zs.bild], img = $(".pfo-buehne img");
   $(".pfo-buehne").classList.remove("fehlt");
-  img.src = bildUrl(f, "medium"); img.alt = `${a.name}, Foto ${Zs.bild + 1}`;   // klein sofort, groß sobald geladen
+  img.src = bildUrl(f, "medium"); img.alt = `${a.name}, ${f.was ? f.was + ", " : ""}Foto ${Zs.bild + 1}`;   // klein sofort, groß sobald geladen
   const v = new Image(); v.referrerPolicy = "no-referrer"; v.onload = () => { if (Zs?.art === a && a.fotos[Zs.bild] === f) { img.src = v.src; $(".pfo-buehne").classList.remove("fehlt"); } }; v.src = bildUrl(f, "large");
-  $(".ast-foto").innerHTML = `<a href="${esc(web(f.o))}" target="_blank" rel="noopener noreferrer">Foto: ${esc(f.w)}, ${esc(f.l)}</a><button type="button" data-kopie="f" aria-label="Quelle des Fotos kopieren" data-tip="Quelle kopieren">${IC.kopie}</button>`;
+  $(".ast-foto").innerHTML = `${f.was ? `<b>${esc(f.was)}</b>` : ""}<a href="${esc(web(f.o))}" target="_blank" rel="noopener noreferrer">Foto: ${esc(f.w)}, ${esc(f.l)}</a><button type="button" data-kopie="f" aria-label="Quelle des Fotos kopieren" data-tip="Quelle kopieren">${IC.kopie}</button>`;
   el.querySelectorAll(".pfo-streifen button").forEach((x, j) => x.classList.toggle("an", j === Zs.bild)); zeigeAb();
 }
 function blaettern(s) { const l = Zs.art.fotos.length; if (l < 2) return; Zs.bild = (Zs.bild + s + l) % l; zeigeBild(); }
@@ -275,6 +294,7 @@ function klick(e) {
   else if (k = b("[data-ton]")) { const x = tonVon(k); if (x) { if (k.dataset.ton[0] === "g" || k.closest(".ast-k")) Zs.gehoert = x; spiele(x); } }
   else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, Zs.liste[+k.dataset.nimm], 0) : nimm(k, Zs.art, Zs.bild);
   else if (k = b("[data-tafel]")) nimm(k, Zs.art, Zs.bild);
+  else if (k = b("[data-paar]")) zumPaar(k.dataset.paar);
   else if (b(".pfo-mehr")) { Zs.ganz = true; zeigeListe(Zs.liste); $(`.pfo-k[data-i="${ERST}"]`)?.focus({ preventScroll: true }); }
   else if (ein && b(".pfo-buehne img")) window.Portal.lupe(bildUrl(Zs.art.fotos[Zs.bild], "large"), Zs.art.name);
   else if (k = b("[data-g]")) gruppe(k.dataset.g);
@@ -314,16 +334,15 @@ function auf(o = {}) {
 /* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
 const waehlen = sammlung => new Promise(ok => { auf({ sammlung, nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
 
-/* ---------- Auf der Themenseite, eigener Abschnitt unter „Bilder“ ---------- */
+/* ---------- Auf der Themenseite, eine Fläche in js/natur.js ---------- */
 function einbau(el, thema) {
   const S = SAMMLUNG[el.dataset.sammlung], p = flaeche(el, true, S);
   plaetze = plaetze.filter(x => x.el.isConnected); plaetze.push(p);
-  const b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
+  const b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected && !p.laeuft()) p.start({ thema }); }, { rootMargin: "500px" });
   b.observe(el);
-  /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten */
-  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
-  if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC[S.ic] + `<span>${S.kurz}</span>`; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
 }
+/* Fläche auf der Themenseite gleich bei einer Art öffnen */
+function zeige(el, o) { plaetze.find(p => p.el === el)?.start(o); }
 addEventListener("hashchange", still);
 
 /* Vor den Tasten der Seite: Esc (auch die Zurück-Taste) schließt erst die Großansicht, ←/→ blättert durch die Fotos */
@@ -349,5 +368,5 @@ function suchwort(a) {
   return !latein ? null : a.gruppe === "Vögel" ? { sammlung: "voegel", latein } : inTiere.has(latein) ? { sammlung: "tiere", latein } : null;
 }
 for (const [id, S] of Object.entries(SAMMLUNG)) { S.id = id; window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC[S.ic], da: () => true, waehlen: () => waehlen(id) }); }
-return { auf, waehlen, einbau, suchwort, bereit, SAMMLUNG };
+return { auf, waehlen, einbau, zeige, still, suchwort, bereit, SAMMLUNG };
 })();

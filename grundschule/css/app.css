@@ -1550,4 +1550,17 @@ h4 .h-q{display:inline-block;margin-left:8px}h4 .h-q .quelle:first-child{margin-
 .dg-m[open]>summary,.dg-m>.dg-in{padding-right:12px}
 .dg-m>.dg-in{padding-left:12px;padding-bottom:6px}
 .dg-nix{color:var(--grau)}
+/* Natursammlungen (js/natur.js): ein Reiter je Sammlung über der Karte */
+.nat-reiter{display:flex;gap:4px;width:fit-content;max-width:100%;margin-bottom:14px;padding:4px;border-radius:14px;background:var(--flaeche);overflow-x:auto;scrollbar-width:none}
+.nat-reiter::-webkit-scrollbar{display:none}
+.nat-reiter button{display:flex;align-items:center;gap:8px;height:42px;padding:0 18px 0 14px;border-radius:11px;color:var(--grau);font-size:15.5px;font-weight:800;white-space:nowrap;flex:none;transition:background .15s,color .15s}
+.nat-reiter svg{width:21px;height:21px;flex:none;stroke-width:1.8}
+.nat-reiter button:hover{color:var(--tinte)}
+.nat-reiter button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 4px rgba(15,20,30,.12)}
+.nat-reiter button:focus-visible{outline:2.5px solid var(--akzent);outline-offset:-2px}
+@media (max-width:600px){
+  .nat-reiter{width:auto}
+  .nat-reiter button{flex:1 0 auto;justify-content:center;height:46px;padding:0 10px;gap:6px;font-size:14.5px}
+}
+@media (max-width:480px){.nat-reiter:has(button:nth-child(4)) svg{display:none}}
 .abschnitt>h2 .pfo-hin{display:none;margin-left:auto;height:40px;color:var(--akzent);background:var(--akzent-hell)}

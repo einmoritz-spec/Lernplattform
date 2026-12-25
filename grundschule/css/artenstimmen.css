@@ -40,6 +40,7 @@
 .ast-ton.fehlt .ast-wer{font-size:0}
 .ast-ton.fehlt .ast-wer::after{content:"Lässt sich nicht abspielen";font-size:12.5px}
 .ast-foto{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;max-width:calc(100% - 24px);border-radius:10px;background:rgba(20,24,32,.68);color:#fff;font-size:12.5px}
+.ast-foto b{padding-left:11px;white-space:nowrap}
 .ast-foto a{padding:6px 2px 6px 11px;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ast-foto button{display:grid;place-items:center;width:32px;height:30px;flex:none;color:#fff}
 .ast-foto svg{width:15px;height:15px}
