@@ -20,6 +20,7 @@ const IC = {
   zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
   rechts: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
+  ton: '<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></svg>',
   foto: '<svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.3" cy="9.7" r="1.6"/><path d="m4 17.5 5-4.7 3.3 3 3.2-3.3 5 5"/></svg>',
   blatt: '<svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg>',
   haken: '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>',
@@ -87,7 +88,9 @@ function einBild(b, rahmen) {
 }
 
 /* Pflanzen: Knopf zur Foto-Datenbank (js/pflanzenfotos.js) */
-const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-fotos="${esc(q)}" data-tip="Fotos bei botanikus.de">${IC.foto}Fotos</button>` : ""; };
+const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-fotos="${esc(q)}" data-tip="Fotos bei botanikus.de">${IC.foto}Fotos</button>` : stimmenKnopf(a); };
+/* Vögel: Knopf zu Fotos und Stimmen (js/artenstimmen.js) */
+const stimmenKnopf = a => { const q = window.Artenstimmen?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-stimmen="${esc(q)}" data-tip="Fotos und Vogelstimmen">${IC.ton}Stimmen</button>` : ""; };
 
 /* ---------- Browser ---------- */
 const offen = new Set();
@@ -271,6 +274,7 @@ function init(el) {
         zeige(Zs.akt === a ? null : a, false); return;
       }
       const fo = t.closest("[data-fotos]"); if (fo) { Pflanzenfotos.auf({ thema: (/^#\/thema\/([^/?]+\/[^/?]+)/.exec(location.hash) || [])[1], q: fo.dataset.fotos, name: Zs.akt?.name }); return; }
+      const st = t.closest("[data-stimmen]"); if (st) { Artenstimmen.auf({ latein: st.dataset.stimmen, name: Zs.akt?.name }); return; }
       if (t.closest(".arb-zu")) { zeige(null); return; }
       if (t.closest(".arb-vor")) { blaettern(-1); return; }
       if (t.closest(".arb-nach")) { blaettern(1); return; }
