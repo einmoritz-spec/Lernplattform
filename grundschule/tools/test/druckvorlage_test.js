@@ -27,7 +27,7 @@ async function seite(br, s, traege) {
   });
   return p;
 }
-const DUPLEX = "1 - 2 6 3 6 4 6 5 9", NORMAL = "1 2 3 4 5 6 6 6 9";
+const DUPLEX = "1 - 2 6 3 6 4 6 5 9", NORMAL = "1 2 3 4 5 6 6 6 9", OHNE = "2 6 3 6 4 6 5 9";
 (async () => {
   const br = await chromium.launch(), s = await server(true), s0 = await server(false);
   try {
@@ -45,6 +45,14 @@ const DUPLEX = "1 - 2 6 3 6 4 6 5 9", NORMAL = "1 2 3 4 5 6 6 6 9";
     if (AUS) await p.screenshot({ path: AUS + "/editor-normal.png" });
     await kn("duplex").click(); await W(); ok("Zurück auf Duplex", await folge() === DUPLEX);
 
+    const anl = p.locator('#abEig label:has([data-k="anleitung"])');
+    ok("Anleitung ist an", await anl.locator("input").isChecked());
+    await anl.click(); await W(); ok("Duplex ohne Anleitung", await folge() === OHNE, await folge());
+    ok("Acht Seiten im Editor", await p.locator(".ab-seite").count() === 8);
+    if (AUS) await p.screenshot({ path: AUS + "/editor-ohne-anleitung.png" });
+    await kn("normal").click(); await W(); ok("Normal ohne Anleitung", await folge() === "2 3 4 5 6 6 6 9", await folge());
+    await kn("duplex").click(); await W(); await anl.click(); await W(); ok("Anleitung wieder da", await folge() === DUPLEX, await folge());
+
     /* Zusammen mit anderen Bausteinen und Einstellungen */
     const F = (bs, set) => p.evaluate(([bs, set]) => T.folge(T.bau(bs, set)), [bs, set]);
     const m = { typ: "druckvorlage" }, t = { typ: "text", text: "Hallo" }, u = { typ: "umbruch" };
@@ -53,6 +61,7 @@ const DUPLEX = "1 - 2 6 3 6 4 6 5 9", NORMAL = "1 2 3 4 5 6 6 6 9";
     ok("Danach beginnt eine neue Seite", await F([m, t]) === DUPLEX + " AB");
     ok("Seitenumbruch davor und danach", await F([t, u, m, u, t]) === "AB - " + DUPLEX + " AB", await F([t, u, m, u, t]));
     ok("Normal ohne Leerseiten", await F([t, { ...m, druck: "normal" }, t]) === "AB " + NORMAL + " AB");
+    ok("Ohne Anleitung hinter einer Seite", await F([t, { ...m, anleitung: false }, t]) === "AB - " + OHNE + " AB");
     ok("Zwei hintereinander", await F([m, { ...m, druck: "normal" }]) === DUPLEX + " " + NORMAL);
     ok("Kleiner gezogen und frei gestellt: ohne Wirkung", await F([{ ...m, bf: .5, sk: .5, frei: { seite: 0, x: 5, y: 5 } }]) === DUPLEX);
     const roh = await p.evaluate(() => { const d = T.bau([{ typ: "druckvorlage" }], { format: "quer", loch: true, seitenzahl: true, titel: "Titel", kopfAn: true, rand: 20 }), L = AB.layout(d, { loes: false }); return L.seiten.map(p => ({ w: p.W, h: p.H, svg: AB.seiteSvg(L, p, d, { id: "a" }) })); });

@@ -6,20 +6,26 @@
 const { txt, S, FARBE, baustein } = AB;
 const DV = AB.DRUCKVORLAGEN || {};
 const IC = "M7 3h11v14H7zM4 7v14h11M10 7h5M10 11h5";
+/* Seitenfolge; ohne Anleitung fällt im Duplexdruck das ganze Blatt weg (Vorder- und Rückseite), damit die Paare stimmen */
+const folge = (v, beidseitig, mitAnleitung) => {
+  const f = beidseitig ? v.duplex : v.normal, weg = n => (v.anleitung || []).includes(n);
+  return mitAnleitung ? f : f.filter((n, i) => !weg(beidseitig ? f[i - i % 2] : n));
+};
 const seite = (v, n) => n == null ? null : { src: `${v.ordner}${n}.webp`, klein: `${v.ordner}${n}-k.webp` };
 baustein("druckvorlage", {
   name: "Druckvorlage", kat: "material", versteckt: true, ohneBeispiel: true, druckvorlage: true, ic: IC, such: "druckvorlage original pdf duplex beidseitig",
   unter: d => DV[d.vorlage]?.name || "",   // steht im Bearbeiten-Menü unter dem Namen
   /* herkunftAus: Die Seiten kommen genau wie im Original aufs Papier; „Quelle anzeigen“ lässt sich einschalten */
-  neu: () => ({ vorlage: Object.keys(DV)[0] || "", druck: "duplex", herkunftAus: true }),
+  neu: () => ({ vorlage: Object.keys(DV)[0] || "", druck: "duplex", anleitung: true, herkunftAus: true }),
   f: [
     { t: "wahl", k: "druck", l: "Druck", gruppe: "aufgabe", o: [["duplex", "Duplex"], ["normal", "Normal"]], std: "duplex" },
+    { t: "an", k: "anleitung", l: "Anleitung mitdrucken", standard: true, gruppe: "aufgabe", wenn: d => !!DV[d.vorlage]?.anleitung },
     { t: "info", gruppe: "aufgabe", wenn: d => d.druck !== "normal", l: "Vorder- und Rückseiten wechseln sich ab. Im Druckdialog beidseitig drucken und über die lange Kante spiegeln." },
-    { t: "info", gruppe: "aufgabe", wenn: d => d.druck === "normal", l: "Alle Seiten in der Reihenfolge der Originaldatei." },
+    { t: "info", gruppe: "aufgabe", wenn: d => d.druck === "normal", l: "Die Seiten in der Reihenfolge der Originaldatei." },
   ],
   render(d, c) {
     const v = DV[d.vorlage]; if (!v) return { h: 10, svg: txt(0, 6, "Diese Druckvorlage gibt es nur mit Code.", { fam: c.fam, size: c.size, farbe: FARBE.grau }) };
-    const beidseitig = d.druck !== "normal", vorlage = (beidseitig ? v.duplex : v.normal).map(n => seite(v, n));
+    const beidseitig = d.druck !== "normal", vorlage = folge(v, beidseitig, d.anleitung !== false).map(n => seite(v, n));
     /* kleine Übersicht für Bausteinliste und Themenseite; auf dem Blatt zeichnet layout.js die ganzen Seiten */
     const bilder = v.vorschau.map(n => seite(v, n).klein), g = 4, w = (c.w - g * (bilder.length - 1)) / bilder.length, h = w * 297 / 210;
     return { h, vorlage, beidseitig, svg: bilder.map((b, i) => S.bild(b, i * (w + g), 0, w, h) + S.rect(i * (w + g), 0, w, h, { farbe: FARBE.hell })).join("") };
