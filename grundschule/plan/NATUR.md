@@ -16,11 +16,16 @@ Wunsch von Moritz (25.12.2026): Sammlungen sinnvoll kombinieren, unten bei den F
      "sachunterricht/wald": "",   // Wert = Gruppe, die zuerst offen ist, leer = alle
    } },
    ```
+   Soll neben der offenen Gruppe noch eine zweite vorn stehen: `"insekten,entwicklung"`. `hinweis` ist ein Satz, der in der ganzen Sammlung stehen bleibt.
 3. Zeichen für den Reiter in `ZEICHEN` (24 × 24, nur Linien).
-4. Neue `id` in `REIHE` (`js/natur.js`) einordnen, falls sie dort fehlt. `spuren` und `pilze` stehen schon drin.
+4. Neue `id` in `REIHE` (`js/natur.js`) einordnen, falls sie dort fehlt. `spuren` steht schon drin.
 
 Reiter, Bildbrowser im Arbeitsblatt, Auswahl im Tafeltool, Suche und Großansicht entstehen daraus von selbst.
 
 **Paare:** Steht dieselbe Art (`latein`, genau gleich geschrieben) in einer Sammlung aus `paar`, zeigt die Großansicht dorthin einen Knopf. `hin` ist seine Aufschrift. Tiere und Vögel nennen `spuren` schon.
 
-Tests: `tools/test/natur_test.js`, dazu `artenstimmen_test.js`, `tierfotos_test.js`, `pflanzenfotos_test.js`.
+**Entwicklungsreihen:** `folge` an einer Tierart (`[[4,"Eier"],[6,"Raupe"],[8,"Puppe"],[0,"Falter"]]`, Zahl = Nummer des Fotos) zeigt in der Großansicht die Stadien nebeneinander. Als Ganzes kommen sie aufs Arbeitsblatt (Bilder ordnen und beschriften) und an die Tafel (mit den Pfeilen blättern). Gibt es zu einem Stadium kein gutes freies Foto, steht `null` statt der Zahl, dann wird die Lücke benannt. Eine Reihe braucht mindestens drei Fotos und die Gruppe `entwicklung`.
+
+**Pilze:** `gift` steht als Warnung auf Kachel und Großansicht, nur wenn es belegt ist: Giftpilzliste der Deutschen Gesellschaft für Mykologie (dgfm-ev.de) und Bundesinstitut für Risikobewertung (bfr.bund.de). Nie eintragen, dass ein Pilz essbar ist.
+
+Tests: `tools/test/pilze_entwicklung_test.js`, `tools/test/natur_test.js`, dazu `artenstimmen_test.js`, `tierfotos_test.js`, `pflanzenfotos_test.js`.

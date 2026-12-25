@@ -30,8 +30,8 @@ const EINTRAG = `spuren: { reiter: "Spuren", zeichen: ZEICHEN.tier, paar: ["tier
     await p.click('[data-nat="voegel"]'); await p.waitForSelector("#nat-voegel .ast-k"); await p.locator("#nat-voegel .ast-spiel svg").first().click(); await p.waitForSelector('#nat-voegel [data-an="true"]');
     await p.focus('[data-nat="voegel"]'); await p.keyboard.press("ArrowLeft"); await ruhe(p);
     pruefe("Pfeiltaste wechselt den Reiter, Ton hört auf", await offen(p) === "tiere" && await p.locator('[data-an="true"]').count() === 0 && await p.evaluate(() => document.activeElement.dataset.nat) === "tiere");
-    await p.keyboard.press("End"); pruefe("Ende-Taste: letzter Reiter", await offen(p) === "voegel" && await p.getAttribute('[data-nat="voegel"]', "aria-selected") === "true");
-    await p.reload(); await p.waitForSelector(N + "[role=tab]"); pruefe("gewählter Reiter bleibt gemerkt", await offen(p) === "voegel");
+    await p.keyboard.press("End"); pruefe("Ende-Taste: letzter Reiter", await offen(p) === "pilze" && await p.getAttribute('[data-nat="pilze"]', "aria-selected") === "true");
+    await p.reload(); await p.waitForSelector(N + "[role=tab]"); pruefe("gewählter Reiter bleibt gemerkt", await offen(p) === "pilze");
   })();
   const teil2 = (async () => {
     const p = await seite("sachunterricht/tiere-winter", { spuren: true }); pruefe("neue Sammlung erscheint von selbst, bei Tiere im Winter vorn", /^Spuren,Tiere/.test(await reiter(p)) && await offen(p) === "spuren");
