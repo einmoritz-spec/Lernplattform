@@ -33,6 +33,7 @@ const VORN = {
   "sachunterricht/baeume": ["pflanzen"], "sachunterricht/wald": ["pflanzen"], "sachunterricht/obst-gemuese": ["pflanzen"], "sachunterricht/nutzpflanzen": ["pflanzen"], "sachunterricht/saison-region": ["pflanzen"],
   "schulgarten/obst-beeren": ["pflanzen"], "schulgarten/gemueseanbau": ["pflanzen"],
   "sachunterricht/haustiere": ["tiere"], "sachunterricht/insekten-bienen": ["tiere"], "sachunterricht/amphibien": ["tiere"],
+  "sachunterricht/wetter": ["wolken"], "sachunterricht/schulweg": ["verkehrszeichen"], "sachunterricht/fahrrad": ["verkehrszeichen"],
 };
 /* Wessen Foto und Name die gemeinsame Karte bekommt, wenn mehrere Sammlungen dieselbe Sache haben */
 const RANG = ["tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "klexikon", "wortschatz"];
