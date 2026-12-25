@@ -73,9 +73,9 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     await p.click(E + '.pfo-plus[data-nimm="0"]'); await p.waitForSelector(E + ".pfo-plus.an"); let l = await blatt(p);
     pruefe("direkt aus der Übersicht aufs Blatt, mit Quelle", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.a === "netz" && !!l[0].bq.w && /^CC/.test(l[0].bq.l) && l[0].bq.u.includes("inaturalist"));
     p.weg = true; await p.click(E + '.pfo-plus[data-nimm="1"]'); await p.waitForSelector(E + '.pfo-plus[data-tip^="Hat nicht"]'); p.weg = false; pruefe("Fehler beim Holen: Knopf bleibt nutzbar, Blatt unverändert", (await blatt(p)).length === 1 && await p.isEnabled(E + '.pfo-plus[data-nimm="1"]'));
-    await p.click(E + '.pfo-k[data-i="0"]'); await p.waitForSelector(E + ".pfo-drauf"); await p.click(E + ".pfo-pf.r"); pruefe("anderes Foto: Knopf wieder frei", await p.isVisible(E + ".pfo-haupt"));
+    await p.click(E + '.pfo-k[data-i="0"]'); await p.waitForSelector(E + ".pfo-buehne .an"); await p.click(E + ".pfo-pf.r"); pruefe("anderes Foto: Knopf wieder frei", await p.isVisible(E + ".pfo-buehne [data-nimm]:not(.an)"));
     await p.click(E + '.ast-ton [data-ton="g|1"]'); await ruhe(p); const name = await p.textContent(E + "h3"), soll = await p.evaluate(async n => (await (await fetch("daten/arten/voegel.json")).json()).arten.find(a => a.name === n).toene[1].u, name);
-    await p.click(E + "[data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    await p.click(E + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe("An die Tafel: Foto, Name, Nachweis", /#\/klasse\/bild/.test(p.url()) && await p.textContent(".kw-bi-titel") === name && /CC.*inaturalist\.org/.test(await p.textContent(".kw-bi-nachweis")));
     pruefe("An der Tafel: die zuletzt gehörte Aufnahme mit Nachweis", await p.evaluate(() => TafelBild.liste()[0].ton.src) === soll && /CC.*xeno-canto\.org/.test(await p.getAttribute('[data-t="ton"]', "data-tip")));
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="artenstimmen-voegel"]'); await p.waitForSelector(F + ".ast-k");

@@ -225,7 +225,7 @@ function zeigeListe(l) {
 }
 const karte = (a, i) => { const f = a.fotos?.[vorn(a)], t = a.toene?.[0], an = f && !nimmt && Fremdbild.istDrauf(alsFremd(a, f)); return `<div class="ast-k">
     <button type="button" class="pfo-k" data-i="${i}"><span class="pfo-bild${f ? f.was ? " mitte" : "" : " ohne"}">${f ? `<img src="${esc(bildUrl(f, "medium"))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : IC.ton}${a.gift ? `<small class="ast-gift">${esc(a.gift)}</small>` : ""}</span><b>${esc(a.name)}</b>${a.folge && Zs.g === "entwicklung" ? `<i class="ast-stadien">${esc(a.folge.filter(x => x[0] != null).map(x => x[1]).join(", "))}</i>` : f?.was && !S.zeiten ? `<i class="was">${esc(f.was)}</i>` : `<i>${esc(a.latein)}</i>`}</button>
-    ${f ? `<button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${an ? "Auf dem Arbeitsblatt" : nehmText()}" aria-label="${esc(a.name)}: ${an ? "auf dem Arbeitsblatt" : nehmText()}">${an ? IC.haken : IC.blatt}</button>` : ""}
+    ${f ? `<span class="bild-kn">${Fremdbild.knoepfe(a.name, { tafel: nimmt ? "" : `data-tafel="${i}"`, blatt: `data-nimm="${i}"`, an, text: nehmText() })}</span>` : ""}
     ${t ? `<button type="button" class="ast-spiel" data-ton="${i}|0" data-was="${esc(a.name)}, ${esc(t.art)}"></button>` : ""}</div>`; };
 const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
 function gruppe(g) { lauf++; zurueck(false); still(); Zs.g = g; Zs.q = ""; $(".pfo-suche input").value = ""; chips(g); zeigeListe(g ? Zs.alle.filter(a => a.g.includes(g)) : Zs.alle); }
@@ -254,13 +254,13 @@ async function gross(a, nr) {
   }
   const viele = a.fotos.length > 1; let art = "";
   g.innerHTML = `<div class="pfo-buehne">${a.fotos.length ? `<img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span>
-      ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button>` : ""}<span class="ast-foto"></span>` : `<span class="pfo-fehlt da">Kein freies Foto gefunden</span>`}</div>
-    <aside class="pfo-seite">${kopf}${a.fotos.length ? `<div class="pfo-tun"><span class="pfo-ab"></span></div>` : ""}${a.folge ? folge(a) : ""}
+      ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button>` : ""}<span class="ast-foto"></span><span class="bild-kn"></span>` : `<span class="pfo-fehlt da">Kein freies Foto gefunden</span>`}</div>
+    <aside class="pfo-seite">${kopf}${a.fotos.length ? `<div class="pfo-tun">${nimmt ? `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>Einfügen</span></button>` : ""}</div>` : ""}${a.folge ? folge(a) : ""}
       <div class="ast-toene">${a.toene.map((t, j) => { const neu = t.art !== art; art = t.art; return `${neu ? `<h4>${esc(t.art)}</h4>` : ""}<div class="ast-ton"><button type="button" data-ton="g|${j}" data-was="${esc(t.art)}, ${esc(t.w)}"></button>
         <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei ${woher(t)} öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
         <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>
       ${viele && !(S.zeiten && a.folge) ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer">${f.was ? `<small>${esc(f.was)}</small>` : ""}</button>`).join("")}</div>` : ""}</aside>`;
-  if (a.fotos.length) zeigeBild(); if (a.folge) folgeKnoepfe(a); malen(); paare(a); lexikon(a);
+  if (a.fotos.length) { zeigeBild(); Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn")); } if (a.folge) folgeKnoepfe(a); malen(); paare(a); lexikon(a);
   $(".pfo-zurueck").focus({ preventScroll: true });
   if (ein) { const o = g.getBoundingClientRect().top; if (o < 130 || o > innerHeight - 200) el.scrollIntoView({ block: "center" }); }
 }
@@ -310,29 +310,20 @@ function zumPaar(id) {
 /* Aufnahme für die Tafel: die zuletzt gehörte dieser Art, sonst die erste */
 const tonDazu = a => a.toene?.includes(Zs.gehoert) ? Zs.gehoert : a.toene?.[0];
 function zeigeAb() {
-  const a = Zs.art, an = !nimmt && Fremdbild.istDrauf(alsFremd(a, a.fotos[Zs.bild]));
-  $(".pfo-ab").innerHTML = (an ? `<span class="pfo-drauf" role="status">${IC.haken}Auf dem Arbeitsblatt</span><a class="knopf" href="#/arbeitsblatt">Öffnen</a>`
-    : `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>${nehmText()}</span></button>`)
-    + (nimmt ? "" : `<button type="button" class="knopf pfo-tafel" data-tafel data-tip="${a.toene.length ? "Foto mit der zuletzt gehörten Aufnahme" : "Foto"}">${window.TafelBild.IC}<span>An die Tafel</span></button>`);
+  if (nimmt) return; const a = Zs.art;
+  $(".pfo-buehne .bild-kn").innerHTML = Fremdbild.knoepfe(a.name, { tafel: "data-tafel", blatt: "data-nimm", an: Fremdbild.istDrauf(alsFremd(a, a.fotos[Zs.bild])) });
 }
 /* Der Knopf zeigt, was gerade passiert; der Zustand am Ende kommt aus dem Blatt selbst */
 async function nimm(k, a, j) {
-  const f = alsFremd(a, a.fotos[j], tonDazu(a)), klein = k.classList.contains("pfo-plus"), tafel = k.matches("[data-tafel]");
-  if (!nimmt && !tafel && Fremdbild.istDrauf(f)) { if (klein) gross(a); return; }
+  const f = alsFremd(a, a.fotos[j], tonDazu(a)), tafel = k.matches("[data-tafel]"), nr = lauf, offen = Zs.art;
   if (nimmt) { nimmt(f); return; }
-  const nr = lauf; k.disabled = true; k.classList.add("laeuft"); if (!klein) k.querySelector("span").textContent = "Wird geholt …";
-  try {
-    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs?.art === a) { const quelle = location.hash; still(); if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
-    await Fremdbild.aufsBlatt(f);
-    if (nr !== lauf || !Zs) return;
-    const i = Zs.liste.indexOf(a), kn = j === vorn(a) && $(`.pfo-plus[data-nimm="${i}"]`);
-    if (kn) kn.closest(".ast-k").outerHTML = karte(a, i);
-    if (Zs.art === a && Zs.bild === j) zeigeAb();
-    malen();
-  } catch (e) {
-    console.error(e); if (!k.isConnected) return;
-    k.disabled = false; k.classList.remove("laeuft"); if (klein) k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; else k.querySelector("span").textContent = "Noch einmal versuchen";
-  }
+  if (!tafel && Fremdbild.istDrauf(f)) { still(); if (!ein) el.hidden = true; location.hash = "#/arbeitsblatt"; return; }
+  Fremdbild.knopfTut(k, async () => {
+    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs?.art === offen) { const quelle = location.hash; still(); if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
+    await Fremdbild.aufsBlatt(f); if (nr !== lauf || !Zs) return;
+    if (j === vorn(a)) Fremdbild.knopfDrauf($(`.ast-k [data-nimm="${Zs.liste.indexOf(a)}"]`));
+    if (Zs.art === a && Zs.bild === j) Fremdbild.knopfDrauf($(".pfo-buehne [data-nimm]"));
+  });
 }
 function zeigeBild() {
   const a = Zs.art, f = a.fotos[Zs.bild], img = $(".pfo-buehne img");
@@ -360,10 +351,9 @@ async function kopieren(k) {
 
 function klick(e) {
   const t = e.target, b = s => t.closest(s); let k;
-  if (!ein && (t === el || b(".pfo-zu, .pfo-ab a, .ast-reihe a"))) el.hidden = true;
+  if (!ein && (t === el || b(".pfo-zu, .ast-reihe a"))) el.hidden = true;
   else if (k = b("[data-ton]")) { const x = tonVon(k); if (x) { if (k.dataset.ton[0] === "g" || k.closest(".ast-k")) Zs.gehoert = x; spiele(x); } }
-  else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, Zs.liste[+k.dataset.nimm], vorn(Zs.liste[+k.dataset.nimm])) : nimm(k, Zs.art, Zs.bild);
-  else if (k = b("[data-tafel]")) nimm(k, Zs.art, Zs.bild);
+  else if (k = b("[data-nimm], [data-tafel]")) { const a = Zs.liste[k.dataset.nimm || k.dataset.tafel || -1]; a ? nimm(k, a, vorn(a)) : nimm(k, Zs.art, Zs.bild); }
   else if (k = b("[data-reihe]")) nimmReihe(k, Zs.art);
   else if (k = b("[data-paar]")) zumPaar(k.dataset.paar);
   else if (b("[data-lex]")) lexAuf();

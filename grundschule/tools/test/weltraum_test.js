@@ -49,7 +49,7 @@ const ANTWORT = {
     await p.click('.wr .pfo-chips button:has-text("Mars")'); await karte(p, "Mars").locator(".pfo-k").click();
     const t1 = await p.textContent(".pfo-nr"); await p.hover(".pfo-buehne"); await p.keyboard.press("ArrowRight"); pruefe("Pfeiltaste blättert", t1.startsWith("1 /") && (await p.textContent(".pfo-nr")).startsWith("2 /"));
     pruefe("Themenreiter wechselt dabei nicht", await p.getAttribute("#themaReiter a.aktiv", "data-g") === "sachanalyse");
-    await p.click(".pfo-pf.l"); await p.click(".pfo-haupt"); await p.waitForSelector(".pfo-drauf"); const [l] = await blatt(p);
+    await p.click(".pfo-pf.l"); await p.click(".pfo-buehne [data-nimm]"); await p.waitForSelector(".pfo-buehne .an"); const [l] = await blatt(p);
     pruefe("Bild liegt ohne Freischaltung eingebettet auf dem Arbeitsblatt", l.src.startsWith("data:image/") && l.ratio > .2);
     pruefe("Quelle kommt mit", await p.evaluate(() => { const b = ABSpeicher.aktuell().bs.find(x => x.typ === "bild"); return AB.bq.text(AB.bq.quelle(b, b.src)); }) === "NASA/JPL/USGS, images.nasa.gov" && l.bq.u === "https://images.nasa.gov/details/PIA00407");
     await p.keyboard.press("Escape"); pruefe("Esc schließt die Großansicht, Thema bleibt", await p.isHidden(".pfo-gross") && /sonnensystem/.test(p.url()));
@@ -61,7 +61,7 @@ const ANTWORT = {
     pruefe("fremder Text bleibt Text", !(await p.evaluate(() => window.boese)));
     pruefe("ohne Freischaltung kein Arbeitsblatt-Knopf an Bildern aus der Suche", await p.locator(".wr-live [data-nimm]").count() === 0 && await p.locator(".wr-live [data-tafel]").count() === 4);
     await karte(p, "Title ingalls").locator(".pfo-k").click(); pruefe("Hinweis in der Großansicht, Urheber genannt", await p.isVisible(".wr-hin") && /NASA\/Bill Ingalls/.test(await p.textContent(".pfo-seite")));
-    await p.click(".pfo-tafel"); await p.waitForSelector(".kw-bi-rahmen img"); pruefe("ohne Freischaltung trotzdem an die Tafel, mit Nachweis", await p.getAttribute(".kw-bi-rahmen img", "src") === "https://images-assets.nasa.gov/image/ingalls/ingalls~large.jpg" && await p.textContent(".kw-bi-nachweis") === "NASA/Bill Ingalls, images.nasa.gov");
+    await p.click(".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img"); pruefe("ohne Freischaltung trotzdem an die Tafel, mit Nachweis", await p.getAttribute(".kw-bi-rahmen img", "src") === "https://images-assets.nasa.gov/image/ingalls/ingalls~large.jpg" && await p.textContent(".kw-bi-nachweis") === "NASA/Bill Ingalls, images.nasa.gov");
   })();
   const teil2 = (async () => {
     const p = await seite(true); await hin(p); await p.click('.wr .pfo-chips button:has-text("Finsternisse")'); const vor = await p.locator(".wr .pfo-k").count();

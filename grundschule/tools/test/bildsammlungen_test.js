@@ -31,9 +31,9 @@ const DATEN = Object.fromEntries(["wolken", "verkehrszeichen"].map(s => [s, JSON
     await p.fill(".med-suche input", name); await p.waitForTimeout(900); if (await p.locator(E + ".ast-text").count() === 0) await p.locator(E + ".pfo-k").filter({ has: p.locator("b", { hasText: new RegExp(`^${name}$`) }) }).click(); await p.waitForSelector(E + ".ast-text");
     const a = DATEN[s].arten.find(a => a.name === name);
     pruefe(`${thema}: Text und Nachweis in der Großansicht`, await p.textContent(E + ".ast-text") === a.x && (await p.textContent(E + ".ast-foto")).includes(a.fotos[0].l) && await p.locator(E + ".ast-ton").count() === 0); await foto(p, ".med", thema + "-gross");
-    await p.click(E + ".pfo-haupt"); await p.waitForSelector(E + ".pfo-drauf"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
+    await p.click(E + ".pfo-buehne [data-nimm]"); await p.waitForSelector(E + ".pfo-buehne .an"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
     pruefe(`${thema}: aufs Blatt, mit Quelle`, l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.w === a.fotos[0].w && l[0].bq.u === a.fotos[0].o);
-    await p.click(E + "[data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    await p.click(E + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe(`${thema}: an die Tafel, mit Nachweis`, await p.textContent(".kw-bi-titel") === name && /commons\.wikimedia\.org/.test(await p.textContent(".kw-bi-nachweis"))); if (ZIEL) { await p.waitForTimeout(800); await p.screenshot({ path: path.join(ZIEL, thema + "-tafel.png") }); }
     await p.click('[data-t="wahl"]'); await p.click(`.kw-bi-quellen [data-fremd="artenstimmen-${s}"]`); await p.waitForSelector("#artenstimmen .ast-k"); pruefe(`${s}: steht im Tafeltool zur Wahl`, true);
     if (ZIEL) { await p.goto(BASIS + "#/arbeitsblatt"); await p.waitForTimeout(2500); await p.screenshot({ path: path.join(ZIEL, thema + "-blatt.png") }); }

@@ -203,7 +203,7 @@ body.kopf-weg .seitenleiste{top:var(--lt);max-height:calc(100vh - var(--lt) - 14
 .merke::before{content:"!";position:absolute;left:14px;top:11px;width:20px;height:20px;border-radius:50%;background:var(--akzent);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
 figure.bild{margin:0;break-inside:avoid}
 .bilder{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
-.bilder figure.bild{background:var(--karte);border-radius:14px;padding:14px;box-shadow:var(--schatten);cursor:zoom-in;flex:1 1 300px;max-width:520px}
+.bilder figure.bild{position:relative;background:var(--karte);border-radius:14px;padding:14px;box-shadow:var(--schatten);cursor:zoom-in;flex:1 1 300px;max-width:520px}
 .bilder figure.bild img{display:block;width:100%;height:240px;object-fit:contain}
 .bilder figure.bild.breit{flex:1 1 calc(50% - 9px);max-width:none}
 .bilder figure.bild.ganz{flex:1 1 100%;max-width:680px}
@@ -1169,14 +1169,6 @@ h4 .quelle[data-tip]::after{left:0;transform:none}
 @media (max-width:640px){.sp-detail .sp-kopf{grid-template-columns:1fr}}
 @media (max-width:560px){.spiel-raster{grid-template-columns:repeat(2,1fr);gap:10px}.spiel .sp-text{padding:8px 10px 10px}.spiel .sp-text b{font-size:14px}.spiel .sp-text small{display:none}.spiel .sp-chip:not(.sp-dauer){display:none}}
 
-/* „An die Tafel“ über jedem Bild (js/tafelbild.js): kleiner runder Knopf oben rechts, Beschriftung klappt beim Überfahren auf */
-.tafelbild-knopf{position:fixed;z-index:400;display:flex;align-items:center;gap:0;height:32px;min-width:32px;padding:0 7px;border:0;border-radius:16px;background:rgba(255,255,255,.94);color:var(--tinte);box-shadow:0 2px 10px rgba(30,38,51,.18),0 0 0 1px rgba(30,38,51,.06);cursor:pointer;font:700 12.5px Nunito,sans-serif;opacity:0;pointer-events:none;transform:scale(.85);transition:opacity .15s,transform .15s,gap .15s}
-.tafelbild-knopf.da{opacity:1;pointer-events:auto;transform:none}
-.tafelbild-knopf svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.tafelbild-knopf span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .2s}
-.tafelbild-knopf:hover,.tafelbild-knopf.fest{gap:6px;color:var(--akzent)}
-.tafelbild-knopf:hover span,.tafelbild-knopf.fest span{max-width:110px}
-html.gs-dunkel .tafelbild-knopf{background:rgba(40,44,52,.94);color:#eee}
 
 /* ---------- Rundgang (Menü › Rundgang): Vollbild-Rahmen und Rückweg-Knopf ---------- */
 #rundgang.overlay{padding:0;align-items:stretch;justify-content:stretch;background:#f7f6f2;backdrop-filter:none;z-index:150}

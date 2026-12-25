@@ -42,7 +42,7 @@ const html = t => `<div class="mw-parser-output">${fig("Eins.jpg", "Ein Tier")}<
     await p.click("[data-waehlen]"); pruefe("Einleitung ist vorgewählt", await p.locator(".kx-teil.an").count() === 2);
     await p.click('.kx-teil[data-t="1.1"]'); await p.click("[data-legen]"); await p.waitForSelector(".pfo-drauf");
     const d = await p.evaluate(() => ABSpeicher.aktuell().bs.at(-1)); pruefe("Text liegt mit Quelle auf dem Blatt", d.typ === "text" && d.text.startsWith("**Insekten**") && d.text.includes("**Wie leben sie?**\n– Punkt A") && d.herkunft === "klexikon.zum.de, „Insekten“ (Auszug), CC BY-SA 4.0");
-    await p.click(".kx-bild [data-bb]"); await p.waitForSelector(".kx-tun .drauf"); const f = await p.evaluate(() => ABSpeicher.aktuell().bs.at(-1)); pruefe("Bild liegt eingebettet mit Quelle auf dem Blatt", f.typ === "bild" && f.src.startsWith("data:") && f.bq.w === "Kim Foto");
+    await p.click(".kx-bild [data-bb]"); await p.waitForSelector(".kx-bild .pfo-plus.an"); const f = await p.evaluate(() => ABSpeicher.aktuell().bs.at(-1)); pruefe("Bild liegt eingebettet mit Quelle auf dem Blatt", f.typ === "bild" && f.src.startsWith("data:") && f.bq.w === "Kim Foto");
     await p.click('.kx-ab[data-tafel="1"]'); await p.waitForSelector(".kw-kx-seite"); pruefe("Abschnitt an der Tafel", await p.textContent(".kw-kx-seite h2") === "Wie leben sie?");
     await p.reload(); await p.waitForSelector(".kw-kx-seite"); pruefe("bleibt nach dem Neuladen stehen", await p.textContent(".kw-kx-seite h2") === "Wie leben sie?");
   }, async () => {

@@ -151,7 +151,7 @@ function liste() {
 }
 const karte = f => `<div class="pfo-karte"><button type="button" class="pfo-k" data-film="${f.id}">
     <span class="pfo-bild"><img src="${poster(f)}" alt="" loading="lazy"><span class="fil-play">${IC.play}</span><small>${dauer(f.s)}</small></span>
-    <b>${esc(f.t)}</b><i>${f.leicht ? "leicht verständlich" : "mit Fachwörtern"}</i></button></div>`;
+    <b>${esc(f.t)}</b><i>${f.leicht ? "leicht verständlich" : "mit Fachwörtern"}</i></button>${Zs.nimmt ? "" : `<span class="bild-kn">${Fremdbild.knoepfe(f.t, { tafel: `data-tafel="${f.id}"`, blatt: `data-qr="${f.id}"`, an: Fremdbild.istDrauf(alsFremd(f)), text: "QR-Code aufs Blatt" })}</span>`}</div>`;
 
 /* ---------- Film groß ---------- */
 function gross(id) {
@@ -186,12 +186,17 @@ function zurueck() {
   if (g.contains(document.activeElement) || document.activeElement === document.body) $(`.pfo-k[data-film="${id}"]`)?.focus({ preventScroll: true });
 }
 const blattKnopf = f => { const an = Fremdbild.istDrauf(alsFremd(f)); return `<button type="button" class="knopf${an ? " an" : ""}" data-qr="blatt">${an ? IC.haken : IC.qr}<span>${an ? "Auf dem Arbeitsblatt" : "QR-Code aufs Arbeitsblatt"}</span></button>`; };
+/* Symbol auf einer Karte der Übersicht */
+function karteAufsBlatt(k) {
+  const b = alsFremd(film(k.dataset.qr)); if (Fremdbild.istDrauf(b)) { if (!ein) el.hidden = true; location.hash = "#/arbeitsblatt"; return; }
+  Fremdbild.knopfTut(k, async () => { await Fremdbild.aufsBlatt(b); Fremdbild.knopfDrauf(k); });
+}
 async function qrCode(k) {
   const f = Zs.akt, b = alsFremd(f);
   if (k.dataset.qr === "nimm") { v?.pause(); Zs.fertig(b); return; }
   if (Fremdbild.istDrauf(b)) { v?.pause(); if (!ein) el.hidden = true; location.hash = "#/arbeitsblatt"; return; }
   k.disabled = true;
-  try { await Fremdbild.aufsBlatt(b); if (k.isConnected) k.outerHTML = blattKnopf(f); }
+  try { await Fremdbild.aufsBlatt(b); if (k.isConnected) k.outerHTML = blattKnopf(f); Fremdbild.knopfDrauf($(`.pfo-karte [data-qr="${f.id}"]`)); }
   catch (e) { console.error(e); if (k.isConnected) { k.disabled = false; k.querySelector("span").textContent = "Noch einmal versuchen"; } }
 }
 async function standbild(k) {
@@ -217,6 +222,8 @@ function klick(e) {
   if (k = b("[data-film]")) { if (Zs.nimmt === "film") Zs.fertig(film(k.dataset.film)); else gross(k.dataset.film); }
   else if (k = b(".pfo-chips [data-b]")) { zurueck(); Zs.bereich = k.dataset.b; $("input").value = ""; chips(); liste(); }
   else if (b(".pfo-zurueck")) zurueck();
+  else if ((k = b(".pfo-karte [data-tafel]"))) { if (!ein) el.hidden = true; anDieTafel(k.dataset.tafel); }
+  else if ((k = b(".pfo-karte [data-qr]"))) karteAufsBlatt(k);
   else if (b("[data-tafel]")) { const id = Zs.akt.id, s = v?.currentTime || 0; still(); if (!ein) el.hidden = true; anDieTafel(id, s); }
   else if (k = b("[data-bild]")) standbild(k);
   else if (k = b("[data-qr]")) qrCode(k);

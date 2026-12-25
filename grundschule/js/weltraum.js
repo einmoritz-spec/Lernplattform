@@ -140,9 +140,9 @@ const leer = n => '<span class="pfo-k"><span class="pfo-bild"></span><b></b></sp
 const hinweis = (titel, text, knoepfe) => `<div class="pfo-leer">${IC.planet}<b>${titel}</b>${text ? `<p>${text}</p>` : ""}<div>${knoepfe}</div></div>`;
 const extern = q => `<a class="knopf" href="${esc(SEITE + "search?" + new URLSearchParams({ q, media: "image" }))}" target="_blank" rel="noopener noreferrer">Bei der NASA suchen${IC.raus}</a>`;
 const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
-const plus = (b, i) => { if (!aufsBlattGeht(b)) return ""; const an = !nimmt && Fremdbild.istDrauf(alsFremd(b)), t = an ? "Auf dem Arbeitsblatt" : nehmText(); return `<button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${t}" aria-label="${esc(b.t)}: ${t}">${an ? IC.haken : IC.blatt}</button>`; };
+const symbole = (b, i) => Fremdbild.knoepfe(b.t, { tafel: nimmt ? "" : `data-tafel="${i}"`, blatt: aufsBlattGeht(b) ? `data-nimm="${i}"` : "", an: !nimmt && Fremdbild.istDrauf(alsFremd(b)), text: nehmText() });
 const karte = (b, i) => `<div class="pfo-karte"><button type="button" class="pfo-k" data-i="${i}"><span class="pfo-bild${b.hoch ? " ganz" : ""}"><img src="${esc(b.klein)}" alt="" loading="lazy" referrerpolicy="no-referrer">${b.a ? `<small>${esc(b.a)}</small>` : ""}</span><b${b.en ? ' lang="en"' : ""}>${esc(b.t)}</b></button>
-    <span class="wr-tun">${nimmt ? "" : `<button type="button" class="pfo-plus" data-tafel="${i}" data-tip="An die Tafel" aria-label="${esc(b.t)}: An die Tafel">${window.TafelBild.IC}</button>`}${plus(b, i)}</span></div>`;
+    <span class="bild-kn">${symbole(b, i)}</span></div>`;
 
 function markiere(g) {
   let chip = null;
@@ -194,43 +194,24 @@ async function live() {
 /* ---------- Großansicht ---------- */
 function gross(i) {
   Zs.akt = i; const b = Zs.l[i], g = $(".pfo-gross"), en = b.en ? ' lang="en"' : "";
-  g.innerHTML = `<div class="pfo-buehne"><img alt="${esc(b.t)}" src="${esc(b.klein)}" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Bild lässt sich nicht laden</span>
+  g.innerHTML = `<div class="pfo-buehne"><img alt="${esc(b.t)}" src="${esc(b.klein)}" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Bild lässt sich nicht laden</span>${nimmt ? "" : `<span class="bild-kn">${symbole(b, i)}</span>`}
       ${Zs.l.length > 1 ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Bild">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Bild">${IC.rechts}</button><span class="pfo-nr">${i + 1} / ${Zs.l.length}</span>` : ""}</div>
     <aside class="pfo-seite"><button type="button" class="pfo-zurueck">${IC.links}Alle Bilder</button>
       <h3${en}>${esc(b.t)}</h3>${b.x ? `<p class="wr-text"${en}>${esc(b.x)}</p>` : ""}<p>${b.a ? esc(b.a) + ". " : ""}Bild: ${esc(b.w)}</p>
-      <div class="pfo-tun"><span class="pfo-ab"></span><button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" href="${esc(b.link)}" target="_blank" rel="noopener noreferrer">${IC.raus}Bei der NASA öffnen</a></div></aside>`;
-  g.hidden = false; $(".pfo").classList.add("mit-gross"); zeigeAb();
+      <div class="pfo-tun">${nimmt && aufsBlattGeht(b) ? `<button type="button" class="knopf pfo-haupt" data-nimm="${i}">${IC.blatt}<span>Einfügen</span></button>` : ""}${aufsBlattGeht(b) ? "" : '<p class="wr-hin">Aufs Arbeitsblatt geht dieses Bild auf freigeschalteten Geräten.</p>'}<button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" href="${esc(b.link)}" target="_blank" rel="noopener noreferrer">${IC.raus}Bei der NASA öffnen</a></div></aside>`;
+  g.hidden = false; $(".pfo").classList.add("mit-gross"); if (!nimmt) Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn"));
   /* das kleine Bild steht sofort da, das große ersetzt es, sobald es geladen ist */
   const img = $(".pfo-buehne img"), v = new Image(); v.referrerPolicy = "no-referrer"; v.onload = () => { if (img.isConnected) { img.src = b.gross; $(".pfo-buehne").classList.remove("fehlt"); } }; v.src = b.gross;
 }
-function zeigeAb() {
-  const b = Zs.l[Zs.akt], an = !nimmt && Fremdbild.istDrauf(alsFremd(b));
-  $(".pfo-ab").innerHTML = (an ? `<span class="pfo-drauf" role="status">${IC.haken}Auf dem Arbeitsblatt</span><a class="knopf" href="#/arbeitsblatt">Öffnen</a>`
-    : aufsBlattGeht(b) ? `<button type="button" class="knopf pfo-haupt" data-nimm="${Zs.akt}">${IC.blatt}<span>${nehmText()}</span></button>` : "")
-    + (nimmt ? "" : `<button type="button" class="knopf pfo-tafel" data-tafel="${Zs.akt}">${window.TafelBild.IC}<span>An die Tafel</span></button>`)
-    + (aufsBlattGeht(b) ? "" : '<p class="wr-hin">Aufs Arbeitsblatt geht dieses Bild auf freigeschalteten Geräten.</p>');
-}
 /* Der Knopf zeigt, was gerade passiert; der Zustand am Ende kommt aus dem Blatt selbst */
 async function nimm(k, i, tafel) {
-  const b = Zs.l[i], f = alsFremd(b), klein = k.classList.contains("pfo-plus");
+  const b = Zs.l[i], f = alsFremd(b), nr = lauf, akt = Zs.akt;
   if (nimmt) { nimmt(f); return; }
-  if (!tafel && Fremdbild.istDrauf(f)) { if (klein) oeffne(i); return; }
-  const nr = lauf, akt = Zs.akt; k.disabled = true; k.classList.add("laeuft"); if (!klein) k.querySelector("span").textContent = "Wird geholt …";
-  const fertig = () => { k.disabled = false; k.classList.remove("laeuft"); };
-  try {
-    if (tafel) {
-      const t = await fuerTafel(b); if (nr !== lauf || Zs.akt !== akt || !el.isConnected) return;
-      const quelle = location.hash; fertig(); if (!klein) k.querySelector("span").textContent = "An die Tafel"; if (!ein) el.hidden = true;
-      window.TafelBild.senden({ ...t, quelle }); return;
-    }
-    await Fremdbild.aufsBlatt(f);
-    if (nr !== lauf) return;
-    const kn = $(`.pfo-plus[data-nimm="${i}"]`); if (kn) kn.outerHTML = plus(b, i);
-    if (Zs.akt === i) zeigeAb();
-  } catch (e) {
-    console.error(e); if (!k.isConnected) return;
-    fertig(); if (klein) k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; else k.querySelector("span").textContent = "Noch einmal versuchen";
-  }
+  if (!tafel && Fremdbild.istDrauf(f)) { if (!ein) el.hidden = true; location.hash = "#/arbeitsblatt"; return; }
+  Fremdbild.knopfTut(k, async () => {
+    if (tafel) { const t = await fuerTafel(b); if (nr !== lauf || Zs.akt !== akt || !el.isConnected) return; const quelle = location.hash; if (!ein) el.hidden = true; window.TafelBild.senden({ ...t, quelle }); return; }
+    await Fremdbild.aufsBlatt(f); if (nr === lauf) el.querySelectorAll(`[data-nimm="${i}"]`).forEach(Fremdbild.knopfDrauf);
+  });
 }
 function oeffne(i) { gross(i); $(".pfo-zurueck").focus({ preventScroll: true }); if (ein) { const o = $(".pfo").getBoundingClientRect().top; if (o < 0) $(".pfo").scrollIntoView({ block: "start" }); } }
 function blaettern(s) { const l = Zs.l.length, f = document.activeElement?.dataset?.s; if (l < 2) return; gross((Zs.akt + s + l) % l); (f && $(`[data-s="${f}"]`))?.focus({ preventScroll: true }); }
@@ -249,7 +230,7 @@ async function kopieren(k) {
 
 function klick(e) {
   const t = e.target, b = s => t.closest(s);
-  if (!ein && (t === el || b(".pfo-zu, .pfo-ab a"))) { el.hidden = true; return; }
+  if (!ein && (t === el || b(".pfo-zu"))) { el.hidden = true; return; }
   let k;
   if (k = b(".pfo-chips button")) gruppe(k.dataset.g);
   else if (k = b(".pfo-k[data-i]")) oeffne(+k.dataset.i);

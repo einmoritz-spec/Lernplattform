@@ -38,8 +38,8 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
     pruefe("Hinweis zu Speisepilzen steht da", /Nicht zum Bestimmen/.test(await p.textContent(P + ".ast-hinweis")) && await p.isVisible(P + ".ast-hinweis"));
     const k = p.locator(P + ".ast-k", { hasText: "Fliegenpilz" }); pruefe("Kachel warnt", await k.locator(".ast-gift").textContent() === "giftig");
     await k.locator(".pfo-k").click(); await p.waitForSelector(P + ".pfo-seite .ast-gift"); pruefe("Großansicht warnt, Hinweis bleibt", await p.isVisible(P + ".pfo-seite .ast-gift") && await p.isVisible(P + ".ast-hinweis"));
-    await p.click(P + ".pfo-haupt"); await p.waitForSelector(P + ".pfo-drauf"); pruefe("Pilz aufs Blatt, mit Quelle", await p.evaluate(() => { const l = ABSpeicher.aktuell().bs; return l.length === 1 && /inaturalist/.test(l[0].bq.u); }));
-    await p.click(P + "[data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']"); pruefe("Pilz an die Tafel", await p.textContent(".kw-bi-titel") === "Fliegenpilz" && /CC.*inaturalist/.test(await p.textContent(".kw-bi-nachweis")));
+    await p.click(P + ".pfo-buehne [data-nimm]"); await p.waitForSelector(P + ".pfo-buehne .an"); pruefe("Pilz aufs Blatt, mit Quelle", await p.evaluate(() => { const l = ABSpeicher.aktuell().bs; return l.length === 1 && /inaturalist/.test(l[0].bq.u); }));
+    await p.click(P + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']"); pruefe("Pilz an die Tafel", await p.textContent(".kw-bi-titel") === "Fliegenpilz" && /CC.*inaturalist/.test(await p.textContent(".kw-bi-nachweis")));
     await p.click('[data-t="wahl"]'); pruefe("Pilze stehen im Tafeltool zur Wahl", await p.locator('.kw-bi-quellen [data-fremd="artenstimmen-pilze"]').count() === 1);
     const q = await seite("schulgarten/boden-kompost"); await hin(q, "pilze"); pruefe("Boden und Kompost: Zersetzer sind offen", await q.getAttribute(P + '[data-g="zersetzer"]', "aria-pressed") === "true");
   })();

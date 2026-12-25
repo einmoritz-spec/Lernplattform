@@ -1452,13 +1452,14 @@ function themaBilder(el, t) {
   el.innerHTML = t.abschnitte.filter(a => a.key === "bilder").map(a => `<div class="bilder">${kleinBilder(a.html)}</div>`).join("");
   $$(".bilder figure", el).forEach(f => {
     f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
-    const img = f.querySelector("img");
+    const img = f.querySelector("img"), kn = document.createElement("span"), voll = img.dataset.gross || img.getAttribute("src"), name = (f.querySelector("figcaption")?.textContent || img.alt || t.titel).trim();
+    let zeigt = voll; kn.className = "bild-kn"; img.after(kn); const symbole = bildSymbole(img, kn, () => ({ eigen: zeigt, titel: name }));
     if (f.dataset.leer && !f.querySelector(".bild-wahl")) {
       /* Fassung zum Beschriften: Umschalter in der Bildleiste statt eigenem Bild */
-      const voll = img.dataset.gross || img.getAttribute("src"), cap = f.querySelector("figcaption");
+      const cap = f.querySelector("figcaption");
       cap.innerHTML = `<span>${cap.innerHTML}</span><span class="bild-wahl"><button class="an" data-tip="Mit Beschriftung">Beschriftet</button><button data-tip="Ohne Wörter, zum Beschriften">Leer</button></span>`;
       cap.querySelectorAll(".bild-wahl button").forEach((k, i) => k.onclick = e => {
-        e.stopPropagation(); img.src = i ? f.dataset.leer : voll;
+        e.stopPropagation(); img.src = zeigt = i ? f.dataset.leer : voll; symbole();
         cap.querySelectorAll(".bild-wahl button").forEach((x, j) => x.classList.toggle("an", j === i));
       });
     }
@@ -1472,33 +1473,36 @@ function themaBilder(el, t) {
   });
   return { zeige: src => $$(".bilder figure", el).find(f => (f.querySelector("img").dataset.gross || f.querySelector("img").getAttribute("src")) === src)?.scrollIntoView({ block: "nearest" }) };
 }
+/* Symbole „Tafel“ und „Blatt“ auf einem Bild der App, eigen() = das gezeigte Bild wie in js/mediathek.js → neu zeichnen, wenn es wechselt */
+function bildSymbole(img, kn, eigen) {
+  const zeichne = () => { const f = eigen(); kn.innerHTML = Fremdbild.knoepfe(f.titel, { tafel: "data-tafel", blatt: "data-blatt", an: Mediathek.istDrauf(f) }); };
+  kn.onclick = e => {
+    e.stopPropagation(); const b = e.target.closest("button"), f = eigen(); if (!b) return;
+    if ("tafel" in b.dataset) Fremdbild.knopfTut(b, () => Mediathek.anDieTafel(f));
+    else if (Mediathek.istDrauf(f)) location.hash = "#/arbeitsblatt";
+    else Fremdbild.knopfTut(b, async () => { await Mediathek.aufsBlatt(f); Fremdbild.knopfDrauf(b); });
+  };
+  Fremdbild.anBild(img, kn); zeichne(); return zeichne;
+}
 function bildViewer(box, B) {
   {
     const v = document.createElement("div"); v.className = "bviewer"; v.tabIndex = 0;
-    v.innerHTML = `<div class="bv-buehne"><button class="bv-pf l" aria-label="Zurück" data-tip="Zurück (←)">‹</button><img class="bv-bild" alt=""><button class="bv-pf r" aria-label="Weiter" data-tip="Weiter (→)">›</button></div>
+    v.innerHTML = `<div class="bv-buehne"><button class="bv-pf l" aria-label="Zurück" data-tip="Zurück (←)">‹</button><img class="bv-bild" alt=""><button class="bv-pf r" aria-label="Weiter" data-tip="Weiter (→)">›</button><span class="bild-kn"></span></div>
       <div class="bv-raster" hidden>${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div>
       <div class="bv-unter"></div>
-      <div class="bv-tun"><button type="button" class="knopf" data-bv="tafel">${TafelBild.IC}<span>An die Tafel</span></button><button type="button" class="knopf" data-bv="blatt">${ICON.blatt}<span>Aufs Arbeitsblatt</span></button></div>
       <div class="bv-leiste"><button class="bv-gitter" data-tip="Übersicht aller Bilder" aria-label="Übersicht"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>
       <div class="bv-streifen">${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div></div>`;
     box.replaceWith(v);
     let i = 0;
     const bild = $(".bv-bild", v), unter = $(".bv-unter", v), streifen = $(".bv-streifen", v), raster = $(".bv-raster", v), buehne = $(".bv-buehne", v);
-    const tun = $(".bv-tun", v), eigen = () => ({ eigen: B[i].gross, titel: B[i].t }), kn = $('[data-bv="blatt"]', v);
-    const blattKnopf = () => { const an = Mediathek.istDrauf(eigen()); kn.innerHTML = (an ? ICON.haken : ICON.blatt) + `<span>${an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt"}</span>`; };
-    tun.onclick = async e => {
-      const b = e.target.closest("[data-bv]"); if (!b) return;
-      if (b !== kn) return Mediathek.anDieTafel(eigen());
-      if (Mediathek.istDrauf(eigen())) { location.hash = "#/arbeitsblatt"; return; }
-      kn.disabled = true; try { await Mediathek.aufsBlatt(eigen()); blattKnopf(); } catch (x) { console.error(x); $("span", kn).textContent = "Noch einmal versuchen"; } kn.disabled = false;
-    };
+    const symbole = bildSymbole(bild, $(".bild-kn", v), () => ({ eigen: B[i].gross, titel: B[i].t }));
     const zeig = n => {
       i = (n + B.length) % B.length;
-      bild.src = B[i].gross; unter.textContent = B[i].t; blattKnopf();
+      bild.src = B[i].gross; unter.textContent = B[i].t; symbole();
       streifen.querySelectorAll("button").forEach((b, j) => b.classList.toggle("an", j === i));
       const b = streifen.children[i]; streifen.scrollTo({ left: b.offsetLeft - streifen.clientWidth / 2 + b.offsetWidth / 2, behavior: "smooth" });
     };
-    const gitter = an => { raster.hidden = !an; buehne.hidden = an; unter.hidden = an; tun.hidden = an; $(".bv-gitter", v).classList.toggle("an", an); };
+    const gitter = an => { raster.hidden = !an; buehne.hidden = an; unter.hidden = an; $(".bv-gitter", v).classList.toggle("an", an); };
     $(".bv-pf.l", v).onclick = () => zeig(i - 1);
     $(".bv-pf.r", v).onclick = () => zeig(i + 1);
     bild.onclick = () => lupe(B[i].gross, B[i].t);

@@ -27,15 +27,13 @@
 .kx-teil{padding:5px 0}
 .kx-bilder{display:flex;flex-direction:column;gap:20px;padding-top:8px}
 .kx-bild{margin:0;min-width:0}
+.kx-rahmen{position:relative}
 .kx-foto{display:block;width:100%;border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in}
 .kx-foto img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
 .kx-bild.fehlt{display:none}
 .kx-bild figcaption{margin-top:7px;font-size:14px;line-height:1.4;color:var(--tinte)}
 .kx-bild small{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:var(--grau);overflow-wrap:anywhere}
 .kx-bild small a{color:var(--akzent)}
-.kx-tun{display:flex;gap:6px;margin-top:8px}
-.kx.pfo .kx-tun .knopf{height:36px;padding:0 11px 0 9px;font-size:13.5px}
-.kx .kx-tun .drauf{color:var(--akzent)}
 
 /* Absätze fürs Arbeitsblatt antippen */
 .waehlt .kx-leiste{position:sticky;top:calc(var(--kopf) + var(--unter) + 92px);z-index:3;padding:10px 12px;border-radius:14px;background:var(--karte);box-shadow:0 4px 20px rgba(15,20,30,.16),0 0 0 1px var(--linie)}
@@ -47,12 +45,11 @@
 .waehlt .kx-teil.an::before{border-color:var(--akzent);background:var(--akzent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/13px no-repeat}
 .waehlt .kx-teil a{pointer-events:none;text-decoration:none}
 .waehlt .kx-teil:focus-visible{outline:2.5px solid var(--akzent);outline-offset:2px}
-.waehlt :is(.kx-tun,.kx-ab){visibility:hidden}
+.waehlt :is(.bild-kn,.kx-ab){visibility:hidden}
 
 @media (max-width:900px){
   .kx-artikel section{grid-template-columns:minmax(0,1fr) 210px;gap:0 22px}
   .kx-ab{width:44px;height:44px}
-  .kx.pfo .kx-tun .knopf{height:44px}
 }
 @media (max-width:600px){
   .kx-artikel h3{font-size:24px}

@@ -218,7 +218,7 @@ const extern = (q, text = "Bei Botanikus suchen") => `<a class="knopf" href="${e
 const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
 const karte = (t, i) => { const n = namen(t), b = t.bilder[t.j || 0], an = !nimmt && Fremdbild.istDrauf(alsFremd(t, b)); return `<div class="pfo-karte"><button type="button" class="pfo-k" data-i="${i}">
     <span class="pfo-bild"><img src="${esc(b.klein)}"${t.fest && !b.w ? ` data-voll="${esc(b.gross)}"` : ""} alt="" loading="lazy" referrerpolicy="no-referrer">${t.bilder.length > 1 ? `<small>${IC.foto}${t.bilder.length}</small>` : ""}</span>
-    <b>${esc(n.haupt)}</b><i>${esc(t.latein.split(" (")[0])}</i></button><button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${an ? "Auf dem Arbeitsblatt" : nehmText()}" aria-label="${esc(n.haupt)}: ${an ? "auf dem Arbeitsblatt" : nehmText()}">${an ? IC.haken : IC.blatt}</button></div>`; };
+    <b>${esc(n.haupt)}</b><i>${esc(t.latein.split(" (")[0])}</i></button><span class="bild-kn">${Fremdbild.knoepfe(n.haupt, { tafel: nimmt ? "" : `data-tafel="${i}"`, blatt: `data-nimm="${i}"`, an, text: nehmText() })}</span></div>`; };
 
 /* Von den meisten Botanikus-Fotos gibt es klein nur ein Bildchen von 135 Pixeln: Das große kommt nach, sobald die Karte zu sehen ist */
 const schaerfer = new IntersectionObserver(es => es.forEach(e => {
@@ -307,13 +307,13 @@ async function mehr(k) {
 function gross(i) {
   Zs.akt = i; Zs.bild = Zs.treffer[i].j || 0;
   const t = Zs.treffer[i], n = namen(t), g = $(".pfo-gross"), viele = t.bilder.length > 1;
-  g.innerHTML = `<div class="pfo-buehne"><img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span>
+  g.innerHTML = `<div class="pfo-buehne"><img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span><span class="bild-kn"></span>
       ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button><span class="pfo-nr"></span>` : ""}</div>
     <aside class="pfo-seite">${Zs.eine ? "" : `<button type="button" class="pfo-zurueck">${IC.links}Alle Treffer</button>`}
       <h3>${esc(n.haupt)}</h3><i>${esc(t.latein)}</i>${t.familie ? `<p class="pfo-fam">${esc(t.familie)}</p>` : ""}${n.auch ? `<p class="pfo-auch">auch: ${esc(n.auch)}</p>` : ""}
-      ${t.fest ? `<p class="pfo-was"></p>` : ""}<div class="pfo-tun"><span class="pfo-ab"></span><button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" data-voll target="_blank" rel="noopener noreferrer">${IC.raus}Foto öffnen</a></div>
+      ${t.fest ? `<p class="pfo-was"></p>` : ""}<div class="pfo-tun">${nimmt ? `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>Einfügen</span></button>` : ""}<button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" data-voll target="_blank" rel="noopener noreferrer">${IC.raus}Foto öffnen</a></div>
       ${viele ? streifen(t) : ""}${t.beiBotanikus && frei() ? `<button type="button" class="knopf pfo-mehrbot" data-live>${IC.suche}<span>Mehr bei Botanikus</span></button>` : ""}${ein && t.kx && window.Mediathek.hat("klexikon") ? `<button type="button" class="knopf pfo-mehrbot" data-lexikon>${IC.buch}<span>Klexikon: ${esc(t.kx)}</span></button>` : ""}</aside>`;
-  g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo").classList.toggle("eine", !!Zs.eine); zeigeBild();
+  g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo").classList.toggle("eine", !!Zs.eine); zeigeBild(); Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn"));
   if (el.contains(document.activeElement) || !ein) $(".pfo-zurueck")?.focus({ preventScroll: true });
 }
 /* Weitere Fotos, bei den ausgesuchten Pflanzen je Teil mit Überschrift */
@@ -324,28 +324,20 @@ function streifen(t) {
   return `<div class="pfo-gruppen">${teile.map(k => `<div><h4>${esc(t.bilder.find(b => b.t === k).teil)}</h4><div class="pfo-streifen">${t.bilder.map((b, j) => b.t === k ? knopf(b, j) : "").join("")}</div></div>`).join("")}</div>`;
 }
 function zeigeAb() {
-  const t = Zs.treffer[Zs.akt], an = !nimmt && Fremdbild.istDrauf(alsFremd(t, t.bilder[Zs.bild]));
-  $(".pfo-ab").innerHTML = an ? `<span class="pfo-drauf" role="status">${IC.haken}Auf dem Arbeitsblatt</span><a class="knopf" href="#/arbeitsblatt">Öffnen</a>`
-    : `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>${nehmText()}</span></button>`;
-  if (!nimmt) $(".pfo-ab").insertAdjacentHTML("beforeend", `<button type="button" class="knopf pfo-tafel" data-tafel>${window.TafelBild.IC}<span>An die Tafel</span></button>`);
+  if (nimmt) return; const t = Zs.treffer[Zs.akt];
+  $(".pfo-buehne .bild-kn").innerHTML = Fremdbild.knoepfe(namen(t).haupt, { tafel: "data-tafel", blatt: "data-nimm", an: Fremdbild.istDrauf(alsFremd(t, t.bilder[Zs.bild])) });
 }
 /* i, j: Pflanze und Foto. Der Knopf zeigt, was gerade passiert; der Zustand am Ende kommt aus dem Blatt selbst */
 async function nimm(k, i, j) {
-  const f = alsFremd(Zs.treffer[i], Zs.treffer[i].bilder[j]), klein = k.classList.contains("pfo-plus"), tafel = k.matches("[data-tafel]");
-  if (!nimmt && !tafel && Fremdbild.istDrauf(f)) { if (klein) gross(i); return; }
-  const nr = lauf; k.disabled = true; k.classList.add("laeuft"); if (!klein) k.querySelector("span").textContent = "Wird geholt …";
-  try {
-    if (nimmt) { nimmt(f); return; }
-    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs.akt === i) { const quelle = location.hash; if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
-    await Fremdbild.aufsBlatt(f);
-    if (nr !== lauf) return;
-    const kn = $(`.pfo-plus[data-nimm="${i}"]`);
-    if (j === (Zs.treffer[i].j || 0) && kn) { kn.disabled = false; kn.className = "pfo-plus an"; kn.innerHTML = IC.haken; kn.dataset.tip = "Auf dem Arbeitsblatt"; kn.setAttribute("aria-label", namen(Zs.treffer[i]).haupt + ": auf dem Arbeitsblatt"); }
-    if (Zs.akt === i && Zs.bild === j) { zeigeAb(); if (document.activeElement === document.body) $(".pfo-ab a")?.focus({ preventScroll: true }); }   // der Knopf ist weg, sonst liefe Esc ins Leere
-  } catch (e) {
-    console.error(e); if (!k.isConnected) return;
-    k.disabled = false; k.classList.remove("laeuft"); if (klein) k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; else k.querySelector("span").textContent = "Noch einmal versuchen";
-  }
+  const f = alsFremd(Zs.treffer[i], Zs.treffer[i].bilder[j]), tafel = k.matches("[data-tafel]"), nr = lauf, akt = Zs.akt;
+  if (nimmt) { nimmt(f); return; }
+  if (!tafel && Fremdbild.istDrauf(f)) { if (!ein) el.hidden = true; location.hash = "#/arbeitsblatt"; return; }
+  Fremdbild.knopfTut(k, async () => {
+    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs.akt === akt) { const quelle = location.hash; if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
+    await Fremdbild.aufsBlatt(f); if (nr !== lauf) return;
+    if (j === (Zs.treffer[i].j || 0)) Fremdbild.knopfDrauf($(`.pfo-karte [data-nimm="${i}"]`));
+    if (Zs.akt === i && Zs.bild === j) Fremdbild.knopfDrauf($(".pfo-buehne [data-nimm]"));
+  });
 }
 function zeigeBild() {
   const t = Zs.treffer[Zs.akt], b = t.bilder[Zs.bild], img = $(".pfo-buehne img"), n = namen(t);
@@ -380,12 +372,11 @@ async function kopieren(k) {
 
 function klick(e) {
   const t = e.target, b = s => t.closest(s);
-  if (!ein && (t === el || b(".pfo-zu, .pfo-ab a"))) { el.hidden = true; return; }
+  if (!ein && (t === el || b(".pfo-zu"))) { el.hidden = true; return; }
   let k;
   if (k = b(".pfo-chips button")) suche(k.dataset.q, k.textContent, true);
   else if (k = b(".pfo-k[data-i]")) gross(+k.dataset.i);
-  else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, +k.dataset.nimm, Zs.treffer[+k.dataset.nimm].j || 0) : nimm(k, Zs.akt, Zs.bild);
-  else if (k = b("[data-tafel]")) nimm(k, Zs.akt, Zs.bild);
+  else if (k = b("[data-nimm], [data-tafel]")) (x => x ? nimm(k, +x, Zs.treffer[+x].j || 0) : nimm(k, Zs.akt, Zs.bild))(k.dataset.nimm || k.dataset.tafel);
   else if (k = b("[data-teil]")) sorte(Zs.sorte, k.dataset.teil).then(() => $(`[data-teil="${k.dataset.teil}"]`)?.focus({ preventScroll: true }));
   else if (b("[data-live]")) { const f = Zs.akt >= 0 && Zs.treffer[Zs.akt]; f ? suche(f.latein.replace(/ (subsp|var|sect)\..*|'.*|[×]/g, "").replace(/\s+/g, " ").trim(), namen(f).haupt, true) : suche(Zs.q, "", true); }
   else if (b("[data-lexikon]")) window.Mediathek.oeffne("klexikon", { titel: Zs.treffer[Zs.akt].kx });

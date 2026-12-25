@@ -1,6 +1,5 @@
-/* „An die Tafel“ für die Bilder im Abschnitt „Bilder“ unten in jedem Thema (.bilder): Beim Überfahren eines Bildes erscheint oben rechts ein kleiner Tafel-Knopf
-   (Handy/Tablet: Bild lange drücken). Ein Tipp legt das Bild in die Tafelkarte „Bild“ (js/klasse/bild.js) und öffnet das Tafeltool;
-   Esc führt zurück. Alle so gezeigten Bilder sammeln sich in „Zuletzt an der Tafel“ (je Gerät, gsp.tafel.bilder).
+/* Bilder an die Tafel: senden(b) legt ein Bild in die Tafelkarte „Bild“ (js/klasse/bild.js) und öffnet das Tafeltool, Esc führt zurück.
+   Die Symbole dafür sitzen oben rechts auf den Bildern, siehe js/fremdbild.js. Alle so gezeigten Bilder sammeln sich in „Zuletzt an der Tafel“ (je Gerät, gsp.tafel.bilder).
    Eigene Bilder (hochgeladen) liegen in IndexedDB und werden als „idb:<id>“ verwiesen – so bleibt der localStorage klein. */
 window.TafelBild = (() => {
   const LS = "gsp.tafel.bilder", MAX = 40;
@@ -68,66 +67,6 @@ window.TafelBild = (() => {
     location.hash = "#/klasse/bild";
   }
   const $ = s => document.querySelector(s);
-
-  /* ---------- Knopf über Bildern ---------- */
-  const MIN = 72;
-  let knopf = null, ziel = null, wegT = 0;
-  const erlaubt = img => {
-    if (!(img instanceof HTMLImageElement) || !img.isConnected) return false;
-    if (document.body.classList.contains("kw-modus") || document.body.classList.contains("nur-tafel")) return false;
-    if (!img.closest(".bilder")) return false; /* nur die Bilder im Themenbereich „Bilder“, nicht überall in der App */
-    if (img.closest(".ab-rahmen, header, .kopf, #kopf, .logo, button, .tb-knopf, [data-keine-tafel]")) return false;
-    const r = img.getBoundingClientRect(); if (r.width < MIN || r.height < MIN * .6) return false;
-    const s = img.currentSrc || img.src; return !!s && !/\.ico$|icon/i.test(s);
-  };
-  function titelVon(img) {
-    const fig = img.closest("figure"), cap = fig?.querySelector("figcaption")?.textContent.trim();
-    if (img.alt?.trim()) return img.alt.trim();
-    if (cap) return cap.replace(/\s+/g, " ").slice(0, 120);
-    if (img.title) return img.title;
-    const k = img.closest("[data-titel]")?.dataset.titel; if (k) return k;
-    const sek = img.closest("section, article, .karte, .vk, .kl-pop, .bb-vorschau");
-    const h = sek?.querySelector("h1, h2, h3, h4, b"); return h?.textContent.trim().replace(/\s+/g, " ").slice(0, 120) || document.querySelector("h1")?.textContent.trim() || "";
-  }
-  function quelleVon(img) {
-    const b = { src: img.dataset.gross || img.currentSrc || img.src, titel: titelVon(img), quelle: location.hash };
-    try { const u = new URL(b.src, location.href); if (u.origin === location.origin) b.src = u.pathname.replace(/^.*?\/grundschule\//, "") + u.search; } catch { }
-    return b;
-  }
-  function zeige(img, fest) {
-    if (!knopf) {
-      knopf = document.createElement("button"); knopf.className = "tafelbild-knopf"; knopf.innerHTML = IC + "<span>An die Tafel</span>";
-      knopf.setAttribute("aria-label", "An die Tafel");
-      knopf.addEventListener("pointerdown", e => e.stopPropagation(), true);
-      knopf.onclick = e => { e.preventDefault(); e.stopPropagation(); const i = ziel; verstecken(); if (i?.isConnected) senden(quelleVon(i)); };
-      knopf.onmouseenter = () => clearTimeout(wegT);
-      knopf.onmouseleave = () => planeWeg();
-      document.body.append(knopf);
-    }
-    ziel = img; clearTimeout(wegT);
-    const r = img.getBoundingClientRect(), k = knopf;
-    k.classList.toggle("fest", !!fest);
-    k.style.right = Math.max(6, Math.min(innerWidth - 40, innerWidth - r.right + 8)) + "px"; // rechtsbündig: die Beschriftung klappt nach links auf
-    k.style.top = Math.max(6, Math.min(innerHeight - 40, r.top + 8)) + "px";
-    k.classList.add("da");
-    if (fest) wegT = setTimeout(verstecken, 4000);
-  }
-  function verstecken() { clearTimeout(wegT); knopf?.classList.remove("da", "fest"); ziel = null; }
-  const planeWeg = () => { clearTimeout(wegT); wegT = setTimeout(verstecken, 220); };
-
-  document.addEventListener("mouseover", e => {
-    const img = e.target.closest?.("img");
-    if (img && erlaubt(img)) zeige(img);
-    else if (ziel && !e.target.closest?.(".tafelbild-knopf") && e.target !== ziel) planeWeg();
-  }, { passive: true });
-  /* Touch: Bild lange drücken */
-  document.addEventListener("contextmenu", e => {
-    const img = e.target.closest?.("img");
-    if (!img || !erlaubt(img) || !matchMedia("(pointer: coarse)").matches) return;
-    e.preventDefault(); zeige(img, true);
-  });
-  addEventListener("scroll", () => ziel && !knopf?.classList.contains("fest") && verstecken(), { passive: true, capture: true });
-  addEventListener("hashchange", verstecken);
 
   /* ein mitgeschicktes eigenes Bild ablegen (Teilen im Tafeltool) – gibt den Verweis zurück, unter dem es hier liegt */
   async function ablegen(src, daten) {

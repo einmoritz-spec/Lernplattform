@@ -35,7 +35,7 @@ const D = JSON.parse(fs.readFileSync(W + "daten/arten/frueher.json")), jahr = s 
       await p.click(E + '[data-reihe="blatt"]'); await p.waitForSelector(E + ".ast-reihe .pfo-drauf");
       const [r] = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bildergeschichte"));
       pruefe("Zeitreihe aufs Blatt: Jahre als Wörter, eigene Anweisung, Quelle je Bild", r.wortspeicher === "1957, 1961, 2023" && /älteste/.test(r.anw) && r.bilder.every((x, i) => x.bq.w === a.fotos[i].w));
-      await p.click(E + ".pfo-haupt"); await p.waitForSelector(E + ".pfo-ab .pfo-drauf");
+      await p.click(E + ".pfo-buehne [data-nimm]"); await p.waitForSelector(E + ".pfo-buehne .an");
       const [e] = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild")); pruefe("einzelnes Foto aufs Blatt, mit Quelle", e.src.startsWith("data:image/") && e.bq.u === a.fotos[0].o);
       await p.click(E + '[data-reihe="tafel"]'); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
       pruefe("Zeitreihe an die Tafel, ältestes Bild zuerst, mit Nachweis", await p.textContent(".kw-bi-titel") === "Wäsche waschen: 1957" && /Bundesarchiv/.test(await p.textContent(".kw-bi-nachweis"))); await foto(p, "tafel", null);

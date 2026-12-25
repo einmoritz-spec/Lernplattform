@@ -30,3 +30,12 @@ Fremdbild.anmelden({ id: "pflanzenfotos", name: "Pflanzenfotos", ic: "<svg …>"
 Damit erscheint die Sammlung von selbst in der Tafelkarte „Bild“. Im Bildbrowser des Arbeitsblatts steht sie mit ihren Bildern im Ordner „Datenbanken“ (`MEDIATHEK.md`, „Beim Bildeinfügen“); gibt sie dort keine Bilder an, bekommt sie einen eigenen Knopf. `waehlen` öffnet das Fenster der Sammlung und liefert das gewählte `f`, beim Schließen `null`. `js/fremdbild.js` steht in `index.html` vor den Sammlungen.
 
 Vorbild: `js/pflanzenfotos.js` (`alsFremd`, `waehlen`). Test: `tools/test/pflanzenfotos_test.js`.
+
+## Symbole „Tafel“ und „Blatt“ auf den Bildern
+
+Wunsch von Moritz (25.12.2026): überall kleine Symbole ohne Beschriftung oben rechts auf dem Bild, weiß mit dünnem dunklem Rand, statt eigener Knöpfe darunter.
+
+- `<span class="bild-kn">${Fremdbild.knoepfe(name, { tafel: "data-tafel", blatt: "data-nimm", an })}</span>` in das Element mit dem Bild setzen (`position: relative`).
+- `Fremdbild.knopfTut(k, async () => …)` sperrt das Symbol, solange etwas läuft, `Fremdbild.knopfDrauf(k)` zeigt den Haken. Ein Tipp auf den Haken öffnet das Arbeitsblatt.
+- `Fremdbild.anBild(img, kn)` setzt die Symbole auf die Ecke des sichtbaren Bilds, wenn es seine Fläche nicht ausfüllt.
+- Beim Aussuchen eines Bilds (`nimmt`) bleibt es beim beschrifteten Knopf „Einfügen“.

@@ -40,9 +40,6 @@
 .med .pfo.ein.mit-gross:not(.eine) .pfo-chips{display:none}
 .med .bviewer,.med .wbm,.med .bilder{padding-top:16px}
 .med .bv-buehne{box-shadow:none}
-.bv-tun{display:flex;justify-content:center;gap:8px;margin:0 0 12px}
-.bv-tun .knopf svg{width:18px;height:18px}
-.bv-tun .laeuft{opacity:.6}
 
 /* Klexikon in der Großansicht eines Tiers */
 .ast-lex{border-top:1px solid var(--linie);flex:none}
@@ -81,6 +78,7 @@
   .ast-lex>header .knopf{width:100%;justify-content:center}
 }
 /* Karte eines Films (js/filme.js) */
-.med .med-film{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:42px;height:42px;margin:-21px 0 0 -21px;padding:0;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
+/* Abspielzeichen unten links, oben rechts sitzen die Symbole */
+.med .med-film{position:absolute;left:8px;bottom:8px;display:grid;place-items:center;width:38px;height:38px;padding:0;border-radius:50%;background:rgba(20,24,32,.62);color:#fff;transition:background .15s}
 .med .med-film svg{width:20px;height:20px;margin-left:2px}
 .med .pfo-k:is(:hover,:focus-visible) .med-film{background:var(--akzent)}

@@ -48,7 +48,6 @@
 .ast-foto svg{width:15px;height:15px}
 .ast .pfo-fehlt.da{display:grid}
 .ast .pfo-tun{margin-top:14px}
-.ast .pfo-plus{z-index:1}
 .pfo-seite .ast-text{font-size:15.5px;color:var(--tinte)}
 /* Zeichnungen auf hellem Grau und ganz zu sehen, auch im dunklen Design; links und rechts Platz für den Knopf */
 .ast-zeichnung :is(.pfo-bild,.pfo-buehne,.pfo-streifen button){background:#edf0f2}

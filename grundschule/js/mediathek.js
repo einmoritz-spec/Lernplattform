@@ -22,7 +22,6 @@ const IC = {
   alles: svg('<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'),
   bild: svg('<rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m4 17 5-4 3.5 2.5L16 12l4.5 4"/>'), wort: svg('<path d="M4 18 9 6l5 12M5.8 14h6.4"/><circle cx="17.5" cy="15" r="3"/><path d="M20.5 12v6"/>'),
   suche: svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'), zu: svg('<path d="M6 6l12 12M18 6 6 18"/>'),
-  blatt: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/>'), haken: svg('<path d="m5 12 5 5 9-10"/>'),
   spiel: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', pause: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>',
 };
 
@@ -70,7 +69,7 @@ async function aufsBlatt(f) {
   const ratio = i.naturalHeight / i.naturalWidth, doc = ABSpeicher.aktuell();
   doc.bs.push(AB.vorschlagBaustein({ typ: "bild", d: { src: f.eigen, ratio, breite: ratio > 1 ? 45 : 70 } })); ABSpeicher.speichere(doc); window.Portal.zaehler();
 }
-async function anDieTafel(f) { return f.eigen ? window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle: location.hash }) : Fremdbild.anDieTafel(f); }
+async function anDieTafel(f) { return f.video ? window.Filme.anDieTafel(f.video.id) : f.eigen ? window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle: location.hash }) : Fremdbild.anDieTafel(f); }
 
 /* ---------- Karten zusammenführen ---------- */
 /* paare = [[Sammlung, Karten]] → [{ …Karte, id, teile: [{ id, art, o }] }], abwechselnd aus allen Sammlungen, nächste Reihenfolge wie die Knöpfe */
@@ -114,10 +113,10 @@ function einbau(el, thema, t) {
 
   /* ---------- „Alles“ und Treffer ---------- */
   const karteHtml = (k, i) => {
-    const f = k.fremd?.(), an = f && istDrauf(f), ti = an ? "Auf dem Arbeitsblatt" : f?.video ? "QR-Code aufs Blatt" : "Aufs Arbeitsblatt";
+    const f = k.fremd?.();
     return `<div class="med-k" data-i="${i}">
       <button type="button" class="pfo-k" data-teil="0"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button>
-      ${f ? `<button type="button" class="pfo-plus${an ? " an" : ""}" data-blatt data-tip="${ti}" aria-label="${esc(k.titel)}: ${ti}">${an ? IC.haken : IC.blatt}</button>` : ""}
+      ${f ? `<span class="bild-kn">${Fremdbild.knoepfe(k.titel, { tafel: "data-tafel", blatt: "data-blatt", an: istDrauf(f), text: f.video ? "QR-Code aufs Blatt" : undefined })}</span>` : ""}
       ${k.ton ? `<button type="button" class="med-ton" data-ton aria-label="${esc(k.titel)}: ${esc(k.ton.art)} abspielen">${IC.spiel}</button>` : ""}
       <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span></div>`;
   };
@@ -178,17 +177,15 @@ function einbau(el, thema, t) {
     e.preventDefault(); e.stopPropagation(); const x = k[(n + k.length) % k.length]; zeigeArt(x.dataset.med); x.focus();
   });
   box.addEventListener("error", e => { if (e.target.matches?.("img")) e.target.closest(".pfo-bild")?.classList.add("fehlt"); }, true);
-  box.addEventListener("click", async e => {
+  box.addEventListener("click", e => {
     if (e.target.closest(".pfo-mehr")) { const ab = zahl; zahl += MEHR; raster(); box.querySelector(`.med-k[data-i="${ab}"] .pfo-k`)?.focus({ preventScroll: true }); return; }
     const k = karten[e.target.closest(".med-k")?.dataset.i], b = e.target.closest("button"); if (!k || !b) return;
     if ("teil" in b.dataset) { const x = k.teile[b.dataset.teil]; oeffne(x.id, x.o); }
     else if ("ton" in b.dataset) window.Artenstimmen.spiele(k.ton);
     else if ("blatt" in b.dataset) {
       const f = k.fremd(); if (istDrauf(f)) { location.hash = "#/arbeitsblatt"; return; }
-      b.disabled = true; b.classList.add("laeuft");
-      try { await aufsBlatt(f); b.innerHTML = IC.haken; b.classList.add("an"); b.dataset.tip = "Auf dem Arbeitsblatt"; } catch (x) { console.error(x); b.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; }
-      b.disabled = false; b.classList.remove("laeuft");
-    }
+      Fremdbild.knopfTut(b, async () => { await aufsBlatt(f); Fremdbild.knopfDrauf(b); });
+    } else if ("tafel" in b.dataset) Fremdbild.knopfTut(b, () => anDieTafel(k.fremd()));
   });
   function malen() {
     const t = window.Artenstimmen?.spielt();

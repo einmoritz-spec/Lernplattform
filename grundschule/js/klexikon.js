@@ -378,8 +378,8 @@ function einbau(el, key, nur) {
   /* ---------- Artikel ---------- */
   const htmlLaeufe = l => l.map(([t, a]) => a ? `<a href="${esc(adresse(a))}" data-a="${esc(a)}">${esc(t)}</a>` : esc(t)).join("");
   const teilHtml = (t, i, j) => `<div class="kx-teil" data-t="${i}.${j}">${t.p ? `<p>${htmlLaeufe(t.p)}</p>` : `<ul>${t.l.map(x => `<li>${htmlLaeufe(x)}</li>`).join("")}</ul>`}</div>`;
-  const bildHtml = (b, i, j) => `<figure class="kx-bild" data-b="${i}.${j}"><button type="button" class="kx-foto" aria-label="Bild vergrößern"><img src="${esc(b.klein)}" alt="${esc(b.titel)}" loading="lazy" referrerpolicy="no-referrer"${b.b && b.h ? ` style="aspect-ratio:${b.b}/${b.h}"` : ""}></button>
-      <figcaption>${esc(b.titel)}<small></small></figcaption>${b.eigen ? "" : `<div class="kx-tun"><button type="button" class="knopf" data-bt>${window.TafelBild.IC}<span>Tafel</span></button><button type="button" class="knopf" data-bb>${IC.blatt}<span>Blatt</span></button></div>`}</figure>`;
+  const bildHtml = (b, i, j) => `<figure class="kx-bild" data-b="${i}.${j}"><div class="kx-rahmen"><button type="button" class="kx-foto" aria-label="Bild vergrößern"><img src="${esc(b.klein)}" alt="${esc(b.titel)}" loading="lazy" referrerpolicy="no-referrer"${b.b && b.h ? ` style="aspect-ratio:${b.b}/${b.h}"` : ""}></button>${b.eigen ? "" : `<span class="bild-kn">${Fremdbild.knoepfe(b.titel, { tafel: "data-bt", blatt: "data-bb" })}</span>`}</div>
+      <figcaption>${esc(b.titel)}<small></small></figcaption></figure>`;
   const zurueckText = () => weg.length ? `Zurück zu „${weg[weg.length - 1]}“` : liste?.q ? "Alle Treffer" : "Alle Artikel";
   async function zeige(titel, rueck) {
     const nr = ++lauf; if (akt && !rueck) weg.push(akt.titel); akt = null; wahl = null;
@@ -395,7 +395,7 @@ function einbau(el, key, nur) {
       ${nur ? "" : '<div class="kx-tiere" hidden></div>'}${a.absch.map((s, i) => `<section class="${s.bilder.length ? "mit-bild" : ""}">${s.h ? `<header><h4>${esc(s.h)}</h4><button type="button" class="kx-ab" data-tafel="${i}" data-tip="Ab hier an die Tafel" aria-label="„${esc(s.h)}“ an die Tafel">${window.TafelBild.IC}</button></header>` : ""}
         <div class="kx-text">${s.teile.map((t, j) => teilHtml(t, i, j)).join("")}</div>${s.bilder.length ? `<div class="kx-bilder">${s.bilder.map((b, j) => bildHtml(b, i, j)).join("")}</div>` : ""}</section>`).join("")}</article>`;
     leiste(); ($("[data-zurueck]") || box).focus({ preventScroll: true });
-    bildKnoepfe(); if (!nur) tiere(a);
+    box.querySelectorAll(".kx-rahmen .bild-kn").forEach(k => Fremdbild.anBild(k.parentNode.querySelector("img"), k)); bildKnoepfe(); if (!nur) tiere(a);
     nachweise(a.titel).then(m => { if (akt === a) { a.bq = m; box.querySelectorAll(".kx-bild").forEach(f => { const b = zuBild(f), q = m.get(b.name); f.querySelector("small").innerHTML = q ? `Bild: ${esc(Fremdbild.nachweis({ ...q, u: "" }))}${q.u ? ` <a href="${esc(q.u)}" target="_blank" rel="noopener noreferrer">Bildseite</a>` : ""}` : ""; }); } }).catch(() => { });
   }
   /* Fotos und Stimmen zu diesem Artikel (js/artenstimmen.js) */
@@ -427,13 +427,13 @@ function einbau(el, key, nur) {
 
   /* Knopf zeigt, was passiert; bei Fehler wieder frei */
   async function tun(k, was, danach) {
-    const s = k.querySelector("span"), alt = s?.textContent; k.disabled = true; k.classList.add("laeuft"); if (s && alt.length > 6) s.textContent = "Wird geholt …";
+    const s = k.querySelector("span"), alt = s?.textContent; k.disabled = true; k.classList.add("laeuft"); if (s) s.textContent = "Wird geholt …";
     try { await was(); if (k.isConnected) { k.disabled = false; k.classList.remove("laeuft"); if (s) s.textContent = alt; danach?.(); } }
-    catch (e) { console.error(e); if (!k.isConnected) return; k.disabled = false; k.classList.remove("laeuft"); if (s) s.textContent = alt.length > 6 ? "Noch einmal versuchen" : "Nochmal"; k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; }
+    catch (e) { console.error(e); if (!k.isConnected) return; k.disabled = false; k.classList.remove("laeuft"); if (s) s.textContent = "Noch einmal versuchen"; k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; }
   }
   const zuBild = f => { const [i, j] = f.dataset.b.split("."); return akt.absch[i].bilder[j]; };
   const fremd = b => alsFremd(akt, b, akt.bq?.get(b.name));
-  const bildKnoepfe = () => box.querySelectorAll(".kx-bild [data-bb]").forEach(k => { const an = Fremdbild.istDrauf(fremd(zuBild(k.closest(".kx-bild")))); k.classList.toggle("drauf", an); if (an) k.innerHTML = IC.haken + "<span>Auf dem Blatt</span>"; });
+  const bildKnoepfe = () => box.querySelectorAll(".kx-bild [data-bb]").forEach(k => { if (Fremdbild.istDrauf(fremd(zuBild(k.closest(".kx-bild"))))) Fremdbild.knopfDrauf(k); });
   /* Quelle muss mit: erst den Nachweis abwarten */
   const mitQuelle = async (a, b) => { const m = a.bq || await nachweise(a.titel).catch(() => null); return alsFremd(a, b, m?.get(b.name)); };
 
