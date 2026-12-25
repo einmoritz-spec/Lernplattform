@@ -28,6 +28,8 @@ Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathe
 
 Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im Tafeltool entstehen daraus von selbst.
 
+**Bilder fest im Repo** (Wolken, Verkehrszeichen): am Foto `n` (Pfad unter `bilder/`) statt `id`. Dazu gibt es am Eintrag `x` (kurzer Text in der Großansicht) und `wort` (weitere Suchwörter), in `SAMMLUNG` `fuss` (eigene Fußzeile mit Quelle), `teil` (Aufschrift auf der Karte) und `zeichnung: true` (Bild ganz zeigen statt beschneiden). `tools/bildsammlungen.py` erzeugt beide Sammlungen aus Tabellen: Zeile ergänzen, laufen lassen, danach die im Kopf genannten Werkzeuge. Bei Verkehrszeichen auf die Jahreszahl im Dateinamen achten, bei Commons liegen auch alte Fassungen.
+
 **Paare:** Steht dieselbe Art (`latein`, genau gleich geschrieben) in einer Sammlung aus `paar`, zeigt die Großansicht dorthin einen Knopf. `hin` ist seine Aufschrift. Tiere und Vögel nennen `spuren` schon.
 
 **Entwicklungsreihen:** `folge` an einer Tierart (`[[4,"Eier"],[6,"Raupe"],[8,"Puppe"],[0,"Falter"]]`, Zahl = Nummer des Fotos) zeigt in der Großansicht die Stadien nebeneinander. Als Ganzes kommen sie aufs Arbeitsblatt (Bilder ordnen und beschriften) und an die Tafel (mit den Pfeilen blättern). Gibt es zu einem Stadium kein gutes freies Foto, steht `null` statt der Zahl, dann wird die Lücke benannt. Eine Reihe braucht mindestens drei Fotos und die Gruppe `entwicklung`.
@@ -60,4 +62,4 @@ Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json
 
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `bildsammlungen_test.js` (Wolken, Verkehrszeichen), `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
