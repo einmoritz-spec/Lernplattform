@@ -74,6 +74,7 @@ function freiDaten(el) {
 const RAHMEN = 16 / 9;
 function bildHtml(a, gross) {
   const bl = a.bilder || [];
+  if (a.frei && bl[0]?.foto) return `<span class="arb-bild foto">${einBild(bl[0], 4 / 3)}</span>`;
   if (a.frei) return bl.length ? `<span class="arb-bild zeichnung">${bl.slice(0, 1).map(b => `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`).join("")}</span>` : `<span class="arb-bild leer"></span>`;
   if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="${esc(kleinBild("bilder/" + f))}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
   const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
@@ -179,7 +180,9 @@ function init(el) {
     /* freier Steckbrief: Zeichnung(en) ganz auf Weiß, Text und Felder als fertiges HTML */
     function freiDetail(a) {
       const bl = a.bilder || [];
-      const fotos = bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
+      const nachweis = b => `Foto: ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto)}`;
+      const fotos = bl[0]?.foto ? `<div class="arb-fotos"><figure data-lupe="0"><img src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}"><figcaption>${nachweis(bl[0])}</figcaption></figure></div>`
+        : bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
       return `<div class="arb-dkopf">
           <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
           <div class="arb-dknopf">${fotoKnopf(a)}${a.beleg}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
@@ -280,7 +283,7 @@ function init(el) {
       if (t.closest(".arb-nach")) { blaettern(1); return; }
       const bb = t.closest("[data-bild]"); if (bb) { Zs.bild = +bb.dataset.bild; zeichneDetail(); return; }
       const lu = t.closest("[data-lupe]");
-      if (lu && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name] : [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto]).filter(Boolean).join(" · ")); return; }
+      if (lu && !t.closest("a") && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name, x.foto && "Foto: " + x.foto] : [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto]).filter(Boolean).join(" · ")); return; }
       if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(true); zeichneWahl(); zeichneDetail(); return; }
       const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
       const pe = t.closest("[data-ps]"); if (pe) { Zs.ps = +pe.dataset.ps; zeichneWahl(); return; }
