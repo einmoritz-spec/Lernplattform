@@ -25,7 +25,7 @@ const DATEN = Object.fromEntries(["wolken", "verkehrszeichen"].map(s => [s, JSON
   const foto = async (p, s, name) => { if (ZIEL) { await p.waitForTimeout(700); await p.locator(s).screenshot({ path: path.join(ZIEL, name + ".png") }); } };
   for (const [s, thema, name, wort, treffer] of FAELLE) {
     if (!DATEN[s].arten.length) continue;
-    const E = `#med-${s} `, p = await seite(thema, { width: 1280, height: 900 }); await hin(p, s); await foto(p, ".med", thema + "-uebersicht");
+    const E = `#med-${s} `, p = await seite(thema, { width: 1280, height: ZIEL ? 1300 : 900 }); await hin(p, s); await foto(p, ".med", thema + "-uebersicht");
     pruefe(`${thema}: Bilder laden`, await p.waitForFunction(E => { const l = [...document.querySelectorAll(E + ".pfo-bild img")].slice(0, 4); return l.length && l.every(i => i.complete && i.naturalWidth > 20); }, E, { timeout: 8000 }).then(() => true, () => false));
     await p.fill(".med-suche input", wort); await p.waitForTimeout(900); pruefe(`${thema}: Suchwort „${wort}“ findet etwas`, await p.locator(E + ".ast-k").count() > 0 && (await p.textContent(E + ".pfo-raster")).includes(treffer));
     await p.fill(".med-suche input", name); await p.waitForTimeout(900); if (await p.locator(E + ".ast-text").count() === 0) await p.locator(E + ".pfo-k").filter({ has: p.locator("b", { hasText: new RegExp(`^${name}$`) }) }).click(); await p.waitForSelector(E + ".ast-text");
