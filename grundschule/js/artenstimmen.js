@@ -1,8 +1,9 @@
 /* „Vogelstimmen“ und „Tierfotos und Tierstimmen“: Fotos und Tonaufnahmen zu Tierarten, fest auf der Themenseite unter den Bildern und als Fenster,
    aufgebaut wie die Pflanzenfotos (css/pflanzenfotos.css). An die Tafel und aufs Arbeitsblatt über js/fremdbild.js.
    Je Tiergruppe eine Datei daten/arten/<sammlung>.json:
-     { titel, gruppen: [[id, Name]], arten: [{ name, latein, key, g: [gruppen], fotos: [{ id, w, l, o, was, g }], toene: [{ u, art, s, w, l, o }] }] }
+     { titel, gruppen: [[id, Name]], arten: [{ name, latein, kx, key, g: [gruppen], fotos: [{ id, w, l, o, was, g }], toene: [{ u, art, s, w, l, o }] }] }
    key = Nummer der Art bei GBIF, w = Urheber, l = Lizenz, o = Seite des Originals, s = Sekunden,
+   kx = Artikel im Klexikon zu diesem Tier oder seiner Gruppe (freiwillig, danach python3 tools/klexikon.py),
    was = was das Foto zeigt, wenn es nicht das Tier selbst ist (freiwillig, z. B. „Abdruck im Schnee“). Sammlung ohne Töne: toene: [].
    g am Foto = Gruppen, zu denen genau dieses Foto gehört (freiwillig, z. B. „federn“): Ist so eine Gruppe gewählt, steht es vorn.
    Fotos: iNaturalist, nur CC BY und CC0, von Hand ausgesucht. Töne: bei Vögeln xeno-canto, ausgesucht mit tools/artenstimmen.py,
@@ -17,14 +18,15 @@ const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ
 const GBIF = "https://api.gbif.org/v1/", BILDER = "https://inaturalist-open-data.s3.amazonaws.com/photos/";
 const TON = "b1047888-ae52-4179-9dd5-5448ea342a24", FOTO = "50c9509d-22c7-4a22-a47d-8c48425ef4a7", TAXA = "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c";
 
-/* Zeichen der Reiter in js/natur.js */
+/* Zeichen der Knöpfe in js/mediathek.js */
 const ZEICHEN = {
   vogel: '<svg viewBox="0 0 24 24"><path d="M20.5 8.5 17.6 7A4.3 4.3 0 0 0 9.5 8.7c0 1.7-1.3 2.5-3 3.5L3 14.3c1.7 3 4.5 4.7 8 4.7 4.3 0 7-3 7-7.2V9.6z"/><path d="M14.3 7.7v.1M10.5 19v2M13.5 18.7V21"/></svg>',
   tier: '<svg viewBox="0 0 24 24"><path d="M5.5 10 4.7 4.3l4.5 2.5a9 9 0 0 1 5.6 0l4.5-2.5-.8 5.7c.7 1 1 2 1 3.2 0 3.8-3.3 6.5-7.5 6.5s-7.5-2.7-7.5-6.5c0-1.2.3-2.2 1-3.2z"/><path d="M9.3 12.3v.1M14.7 12.3v.1M10.9 15.7 12 16.6l1.1-.9"/></svg>',
   spur: '<svg viewBox="0 0 24 24"><path d="M12 12.2c-2.6 0-5 2.6-5 5 0 1.7 1.2 2.8 2.7 2.8.9 0 1.5-.4 2.3-.4s1.4.4 2.3.4c1.5 0 2.7-1.1 2.7-2.8 0-2.4-2.4-5-5-5z"/><ellipse cx="5.3" cy="11.3" rx="1.6" ry="2.2" transform="rotate(-20 5.3 11.3)"/><ellipse cx="9.3" cy="6.3" rx="1.7" ry="2.5"/><ellipse cx="14.7" cy="6.3" rx="1.7" ry="2.5"/><ellipse cx="18.7" cy="11.3" rx="1.6" ry="2.2" transform="rotate(20 18.7 11.3)"/></svg>',
 };
-/* Sammlungen: Reiter, Zeichen und ob es Töne gibt (für js/natur.js), Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche.
-   paar: Sammlungen, zu denen die Großansicht einen Knopf zeigt, wenn dieselbe Art (latein) auch dort steht; „hin“ ist die Aufschrift dieses Knopfs. */
+/* Sammlungen: Reiter, Zeichen und ob es Töne gibt (für js/mediathek.js), Beschriftung, Themen mit der Gruppe, die zuerst offen ist, und die Tierklasse für die freie Suche.
+   paar: Sammlungen, zu denen die Großansicht einen Knopf zeigt, wenn dieselbe Art (latein) auch dort steht; „hin“ ist die Aufschrift dieses Knopfs.
+   teil: Aufschrift auf der gemeinsamen Karte, sonst „Foto“ oder was das Foto zeigt. */
 const SAMMLUNG = {
   voegel: { reiter: "Vögel", zeichen: ZEICHEN.vogel, ton: true, paar: ["spuren"], hin: "Vogel ansehen", knopf: "Vogelstimmen", kurz: "Vogelstimmen", ic: "ton", live: true, tier: "Vogel", tiere: "Vögel", klasse: 212, themen: {
     "sachunterricht/voegel": "", "sachunterricht/tiere-winter": "garten", "sachunterricht/wald": "wald", "sachunterricht/wiese": "feld",
@@ -35,7 +37,7 @@ const SAMMLUNG = {
     "sachunterricht/meer-kueste": "meer", "sachunterricht/saeugetiere-am-wasser": "wassersaeuger", "sachunterricht/amphibien": "amphibien", "sachunterricht/kleintiere-im-wasser": "wasserklein",
     "sachunterricht/nahrungskette": "", "sachunterricht/landwirtschaft": "hof", "sachunterricht/milch": "hof",
     "schulgarten/nuetzlinge": "garten", "schulgarten/bienenfreundlich": "insekten", "schulgarten/boden-kompost": "boden", "schulgarten/lebensraeume-biotope": "garten" } },
-  spuren: { reiter: "Spuren", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
+  spuren: { reiter: "Spuren", teil: "Spur", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
     "sachunterricht/tiere-winter": "schnee", "sachunterricht/wald": "wald", "sachunterricht/wiese": "wiese", "sachunterricht/voegel": "vogel",
     "sachunterricht/saeugetiere-am-wasser": "wasser", "schulgarten/lebensraeume-biotope": "garten" } },
 };
@@ -59,6 +61,10 @@ const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), titel: a.name + (f.
   hole: async () => { const r = await fetch(bildUrl(f, "original"), { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); } });
 /* Fundort einer Aufnahme oder eines Fotos */
 const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : "iNaturalist";
+/* Suche: im Namen oder in dem, was ein Foto zeigt („Feder“) */
+const passt = (a, w) => norm(a.name).includes(w) || norm(a.latein).includes(w), zeigt = (a, w) => !!a.fotos?.some(f => norm(f.was).includes(w));
+/* Welches Foto einer Art vorn steht: das zum Suchwort w oder zur Gruppe g passende, sonst das erste */
+const fotoNr = (a, g, w) => { const l = a.fotos || []; return Math.max(0, w && !passt(a, w) ? l.findIndex(f => norm(f.was).includes(w)) : g ? l.findIndex(f => f.g?.includes(g)) : 0); };
 const web = u => /^https?:\/\//.test(u || "") ? u : "";
 
 /* ---------- Daten ---------- */
@@ -106,7 +112,8 @@ async function fremde(q, S) {
 
 /* ---------- Abspielen: ein Ton für alles ---------- */
 const ton = new Audio(); ton.preload = "none";
-const flaechen = () => [fenster, ...plaetze].filter(Boolean), malen = () => flaechen().forEach(f => f.malen());
+const extra = [];   // js/mediathek.js zeichnet seine Abspielknöpfe mit
+const flaechen = () => [fenster, ...plaetze, ...extra].filter(Boolean), malen = () => flaechen().forEach(f => f.malen());
 let laeuft = null;   // die Aufnahme, die gerade geladen ist
 function spiele(t) {
   if (laeuft === t && !ton.paused) { ton.pause(); return; }
@@ -130,6 +137,7 @@ el.innerHTML = `<div class="pfo${ein ? " ein" : ""}" ${ein ? "" : `role="dialog"
     <div class="pfo-chips" role="group" aria-label="Gruppen"></div>
     <div class="pfo-inhalt" tabindex="-1" aria-live="polite"></div>
     <div class="pfo-gross" hidden></div>
+    <section class="ast-lex" hidden></section>
     <footer class="pfo-fuss"><span>${S.live ? `Aufnahmen: <a href="https://xeno-canto.org" target="_blank" rel="noopener noreferrer">xeno-canto.org</a>, Fotos: ` : S.ton ? "Fotos und Aufnahmen: " : "Fotos: "}<a href="https://www.inaturalist.org" target="_blank" rel="noopener noreferrer">iNaturalist</a></span><span>Urheber und Lizenz stehen bei jedem Foto${S.ton ? " und jeder Aufnahme" : ""}</span></footer>
   </div>`;
 el.addEventListener("click", klick);
@@ -163,7 +171,7 @@ const tonVon = k => { const [i, j] = k.dataset.ton.split("|"); return (i === "g"
 async function start(o) {
   const nr = ++lauf, ein0 = $(".pfo-suche input"); nimmt = o.nimmt || null;
   Zs = { g: S.themen[o.thema] || "", alle: [], liste: [], art: null, bild: 0 }; ein0.value = "";
-  $(".pfo-gross").hidden = true; $(".pfo-gross").innerHTML = ""; $(".pfo").classList.remove("mit-gross"); $(".pfo-chips").innerHTML = ""; lade();
+  $(".pfo-gross").hidden = true; $(".pfo-gross").innerHTML = ""; lexZu(true); $(".pfo").classList.remove("mit-gross"); $(".pfo-chips").innerHTML = ""; lade();
   let d;
   try { d = await daten(S.id); } catch { if (nr === lauf) $(".pfo-inhalt").innerHTML = hinweis("Die Liste lässt sich gerade nicht laden", "", `<button type="button" class="knopf" data-neu>Noch einmal versuchen</button>`); Zs && (Zs.start = o); return; }
   if (nr !== lauf) return;
@@ -172,7 +180,7 @@ async function start(o) {
   $(".pfo-chips").innerHTML = [["", "Alle"], ...d.gruppen.filter(g => g[0] === Zs.g), ...d.gruppen.filter(g => g[0] !== Zs.g)].map(([k, n]) => `<button type="button" data-g="${esc(k)}">${esc(n)}</button>`).join("");
   gruppe(Zs.g);
   if (o.latein) {
-    const a = d.arten.find(x => x.latein === o.latein); if (a) return gross(a);
+    const a = d.arten.find(x => x.latein === o.latein); if (a) return gross(a, o.foto);
     ein0.value = o.name || o.latein; lade();
     try { const m = await holeJson(GBIF + "species/match?" + new URLSearchParams({ kingdom: "Animalia", name: o.latein })); if (nr !== lauf) return; if (!m.usageKey) throw 0; chips(null); const a = { name: o.name || o.latein, latein: o.latein, key: m.acceptedUsageKey || m.usageKey, g: [] }; zeigeListe([a]); gross(a); }
     catch { if (nr === lauf) fehler(o.name || o.latein); }
@@ -182,10 +190,8 @@ const hinweis = (titel, text, knoepfe = "") => `<div class="pfo-leer">${IC[S.ic]
 const lade = () => { $(".pfo-inhalt").innerHTML = `<div class="pfo-raster lade" role="status" aria-label="Wird geladen">${'<span class="pfo-k"><span class="pfo-bild"></span><b></b><i></i></span>'.repeat(8)}</div>`; };
 const fehler = q => { $(".pfo-inhalt").innerHTML = hinweis("Die Suche antwortet gerade nicht", navigator.onLine === false ? "Du bist offline." : "", `<button type="button" class="knopf" data-nochmal="${esc(q)}">Noch einmal versuchen</button>`); };
 const chips = g => el.querySelectorAll(".pfo-chips button").forEach(b => { const an = b.dataset.g === g; b.classList.toggle("an", an); b.setAttribute("aria-pressed", an); });
-/* Welches Foto einer Art vorn steht: das zur Suche oder zur gewählten Gruppe passende, sonst das erste */
-const passt = (a, w) => norm(a.name).includes(w) || norm(a.latein).includes(w);
-const vorn = a => { const l = a.fotos || [], i = Zs.q && !passt(a, Zs.q) ? l.findIndex(f => norm(f.was).includes(Zs.q)) : Zs.g ? l.findIndex(f => f.g?.includes(Zs.g)) : 0; return Math.max(0, i); };
-const eigene = q => { const w = Zs.q = norm(q); return Zs.alle.filter(a => passt(a, w) || a.fotos?.some(f => norm(f.was).includes(w))).sort((a, b) => norm(b.name).startsWith(w) - norm(a.name).startsWith(w)); };
+const vorn = a => fotoNr(a, Zs.g, Zs.q);
+const eigene = q => { const w = Zs.q = norm(q); return Zs.alle.filter(a => passt(a, w) || zeigt(a, w)).sort((a, b) => norm(b.name).startsWith(w) - norm(a.name).startsWith(w)); };
 
 function zeigeListe(l) {
   Zs.liste = l; const box = $(".pfo-inhalt"), kurz = ein && l.length > ERST + 3 && !Zs.ganz; box.scrollTop = 0;
@@ -211,9 +217,9 @@ async function suche(q) {
 }
 
 /* ---------- Großansicht ---------- */
-async function gross(a) {
+async function gross(a, nr) {
   if (Zs.art !== a) still();
-  Zs.art = a; Zs.bild = a.fotos ? vorn(a) : 0; const g = $(".pfo-gross");
+  Zs.art = a; Zs.bild = nr ?? (a.fotos ? vorn(a) : 0); const g = $(".pfo-gross");
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo-inhalt").scrollTop && (Zs.y = $(".pfo-inhalt").scrollTop);
   const kopf = `<button type="button" class="pfo-zurueck">${IC.links}${Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + esc(S.tiere)}</button><h3>${esc(a.name)}</h3><i>${esc(a.latein)}</i>`;
   if (!a.toene || !a.fotos) {
@@ -229,9 +235,24 @@ async function gross(a) {
         <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei ${woher(t)} öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
         <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>
       ${viele ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join("")}</div>` : ""}</aside>`;
-  if (a.fotos.length) zeigeBild(); malen(); paare(a);
+  if (a.fotos.length) zeigeBild(); malen(); paare(a); lexikon(a);
   $(".pfo-zurueck").focus({ preventScroll: true });
   if (ein) { const o = g.getBoundingClientRect().top; if (o < 130 || o > innerHeight - 200) el.scrollIntoView({ block: "center" }); }
+}
+/* Artikel aus dem Klexikon zum selben Tier: ein Satz unter der Großansicht, der ganze Artikel klappt an Ort und Stelle auf */
+let kx = null;
+async function lexikon(a) {
+  const box = $(".ast-lex"); lexZu(true); if (nimmt || !a.kx || !window.Klexikon) return;
+  const [k] = await window.Klexikon.kacheln([a.kx]); if (Zs?.art !== a) return;
+  box.innerHTML = `<header>${window.Klexikon.IC.buch}<div><b>Klexikon: ${esc(a.kx)}</b>${k.satz ? `<p>${esc(k.satz)}</p>` : ""}</div><button type="button" class="knopf" data-lex aria-expanded="false">Artikel lesen</button></header><div class="ast-lex-text"></div>`; box.hidden = false;
+}
+function lexAuf() {
+  const k = $("[data-lex]"); if (kx) return lexZu();
+  kx = window.Klexikon.einbau($(".ast-lex-text"), "", Zs.art.kx); $(".pfo").classList.add("liest"); k.textContent = ein ? "Zuklappen" : "Zu Fotos und Stimmen"; k.setAttribute("aria-expanded", true);
+}
+function lexZu(leer) {
+  kx = null; $(".pfo").classList.remove("liest"); if (leer) { $(".ast-lex").hidden = true; $(".ast-lex").innerHTML = ""; return; }
+  $(".ast-lex-text").replaceWith(Object.assign(document.createElement("div"), { className: "ast-lex-text" })); const k = $("[data-lex]"); k.textContent = "Artikel lesen"; k.setAttribute("aria-expanded", false); k.focus({ preventScroll: true });
 }
 /* Dieselbe Art in einer anderen Sammlung, z. B. die Spur zum Tier: Knopf unter den übrigen */
 async function paare(a) {
@@ -243,7 +264,7 @@ async function paare(a) {
 }
 function zumPaar(id) {
   const o = { latein: Zs.art.latein, name: Zs.art.name };
-  if (!(ein && window.Natur?.zeige(id, o))) auf({ ...o, sammlung: id });
+  if (!(ein && window.Mediathek?.oeffne(id, o))) auf({ ...o, sammlung: id });
 }
 /* Aufnahme für die Tafel: die zuletzt gehörte dieser Art, sonst die erste */
 const tonDazu = a => a.toene?.includes(Zs.gehoert) ? Zs.gehoert : a.toene?.[0];
@@ -283,7 +304,7 @@ function zeigeBild() {
 function blaettern(s) { const l = Zs.art.fotos.length; if (l < 2) return; Zs.bild = (Zs.bild + s + l) % l; zeigeBild(); }
 function zurueck(hin = true) {
   const g = $(".pfo-gross"); if (g.hidden) return;
-  const i = Zs.liste.indexOf(Zs.art); g.hidden = true; g.innerHTML = ""; $(".pfo").classList.remove("mit-gross"); Zs.art = null; still();
+  const i = Zs.liste.indexOf(Zs.art); g.hidden = true; g.innerHTML = ""; lexZu(true); $(".pfo").classList.remove("mit-gross"); Zs.art = null; still();
   $(".pfo-inhalt").scrollTop = Zs.y || 0; Zs.y = 0; if (!hin) return;
   const k = $(`.pfo-k[data-i="${i}"]`); k?.focus({ preventScroll: true }); if (ein) k?.scrollIntoView({ block: "nearest" });
 }
@@ -303,6 +324,7 @@ function klick(e) {
   else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, Zs.liste[+k.dataset.nimm], vorn(Zs.liste[+k.dataset.nimm])) : nimm(k, Zs.art, Zs.bild);
   else if (k = b("[data-tafel]")) nimm(k, Zs.art, Zs.bild);
   else if (k = b("[data-paar]")) zumPaar(k.dataset.paar);
+  else if (b("[data-lex]")) lexAuf();
   else if (b(".pfo-mehr")) { Zs.ganz = true; zeigeListe(Zs.liste); $(`.pfo-k[data-i="${ERST}"]`)?.focus({ preventScroll: true }); }
   else if (ein && b(".pfo-buehne img")) window.Portal.lupe(bildUrl(Zs.art.fotos[Zs.bild], "large"), Zs.art.name);
   else if (k = b("[data-g]")) gruppe(k.dataset.g);
@@ -319,6 +341,7 @@ function klick(e) {
 function taste(e) {
   const offen = !$(".pfo-gross").hidden, pfeil = e.key === "ArrowLeft" || e.key === "ArrowRight";
   if (offen && pfeil && !e.target.matches?.("input") && Zs.art?.fotos && (!ein || $(".pfo-gross").matches(":hover, :focus-within"))) { blaettern(e.key === "ArrowRight" ? 1 : -1); return true; }
+  if (e.key === "Escape" && kx && $(".ast-lex").contains(e.target)) { kx.zurueck() || lexZu(); return true; }
   if (e.key === "Escape" && offen && (!ein || $(".pfo-gross").matches(":focus-within"))) { zurueck(); return true; }
   return false;
 }
@@ -342,7 +365,7 @@ function auf(o = {}) {
 /* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
 const waehlen = sammlung => new Promise(ok => { auf({ sammlung, nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
 
-/* ---------- Auf der Themenseite, eine Fläche in js/natur.js ---------- */
+/* ---------- Auf der Themenseite, eine Fläche in js/mediathek.js ---------- */
 function einbau(el, thema) {
   const S = SAMMLUNG[el.dataset.sammlung], p = flaeche(el, true, S);
   plaetze = plaetze.filter(x => x.el.isConnected); plaetze.push(p);
@@ -375,6 +398,20 @@ function suchwort(a) {
   const latein = (a.latein || "").split(/[,(]/)[0].trim().split(/\s+/).slice(0, 2).join(" ");
   return !latein ? null : a.gruppe === "Vögel" ? { sammlung: "voegel", latein } : inTiere.has(latein) ? { sammlung: "tiere", latein } : null;
 }
-for (const [id, S] of Object.entries(SAMMLUNG)) { S.id = id; window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC[S.ic], da: () => true, waehlen: () => waehlen(id) }); }
-return { auf, waehlen, einbau, zeige, still, suchwort, bereit, SAMMLUNG };
+/* Tiere, zu denen ein Klexikon-Artikel gehört → [{ sammlung, latein, name, bild }] */
+async function zuArtikel(titel) {
+  const l = await Promise.all(Object.values(SAMMLUNG).filter(S => S.ton).map(async S => (await daten(S.id)).arten.filter(a => a.kx === titel && a.fotos.length).map(a => ({ sammlung: S.id, latein: a.latein, name: a.name, bild: bildUrl(a.fotos[0], "small") }))));
+  return l.flat();
+}
+/* Karten für die gemeinsame Übersicht und Suche (js/mediathek.js) */
+async function karten(S, thema, q) {
+  const { arten } = await daten(S.id), g = S.themen[thema], w = norm(q);
+  const l = q ? arten.filter(a => passt(a, w) || zeigt(a, w)) : arten.filter(a => !g || a.g.includes(g));
+  return l.filter(a => a.fotos.length).map(a => { const nr = fotoNr(a, g, w), f = a.fotos[nr]; return { titel: a.name, bild: bildUrl(f, "medium"), art: S.teil || f.was || "Foto", o: { latein: a.latein, name: a.name, foto: nr }, fremd: () => alsFremd(a, f, a.toene?.[0]), ton: a.toene?.[0], kx: a.kx }; });
+}
+for (const [id, S] of Object.entries(SAMMLUNG)) {
+  S.id = id; window.Mediathek.anmelden({ id, name: S.reiter, titel: S.knopf, ic: S.zeichen, da: thema => thema in S.themen, karten: (thema, q) => karten(S, thema, q), still, zeige: (el, o, thema) => zeige(el, { ...o, thema }),
+    einbau: (el, thema) => { el.dataset.sammlung = id; einbau(el, thema); } }); window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC[S.ic], da: () => true, waehlen: () => waehlen(id) }); }
+const spielt = () => laeuft && !ton.paused && !laeuft.fehlt ? laeuft : null;
+return { auf, waehlen, zuArtikel, still, spiele, spielt, beiTon: malen => extra.push({ malen }), suchwort, bereit, SAMMLUNG };
 })();

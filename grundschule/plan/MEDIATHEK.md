@@ -1,0 +1,48 @@
+# Mediathek
+
+Wunsch von Moritz (25.12.2026): unten auf der Themenseite nicht mehrere Datenbanken untereinander, sondern alles zusammen, auch Klexikon, vorhandene Bilder und Wortschatz. Bilder direkt aufs Arbeitsblatt und an die Tafel, Quelle immer dabei.
+
+Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathek.js`, `css/mediathek.css`). Neue Sammlungen bekommen dort einen Knopf, nie einen eigenen Abschnitt.
+
+- **Ein Suchfeld** sucht in allem. Ist eine Sammlung gewählt, sucht es nur darin.
+- **„Alles“** zeigt Karten aus allen Sammlungen abwechselnd. Dieselbe Sache liegt auf einer Karte (Reh: Foto, Stimme, Klexikon, Bild). Zusammengeführt wird über den Namen (Einzahl und Mehrzahl zählen gleich) und über `kx`, den Klexikon-Artikel zum Tier.
+- `REIHE` ist die übliche Reihenfolge der Knöpfe, `VORN` nennt Themen, bei denen etwas anderes vorn steht. `RANG` legt fest, wessen Foto und Name eine gemeinsame Karte bekommt.
+- Hat ein Thema nur eine Sammlung, steht sie ohne Knöpfe unter ihrem eigenen Namen.
+- Geladen wird erst, was zu sehen ist. Beim Wechsel hört ein laufender Ton auf. Der gewählte Knopf bleibt je Thema gemerkt, bis der Tab geschlossen wird.
+- Alte Links wie `?abschnitt=klexikon` öffnen die passende Sammlung.
+- Großansicht eines Tiers: Der Klexikon-Artikel klappt darunter auf. Im Artikel stehen umgekehrt „Fotos und Stimmen“.
+
+## Neue Sammlung mit Fotos oder Tönen
+
+1. Datei `daten/arten/<id>.json` im Format aus dem Kopf von `js/artenstimmen.js`. Ohne Töne: `toene: []`. `was` am Foto sagt, was es zeigt („Trittsiegel“, „Raupe“). Jedes Foto braucht Urheber, Lizenz und Original. Zeigen die Fotos einer Art Verschiedenes, bekommt jedes sein eigenes `g` (Gruppen): In der Gruppe „Federn“ steht dann die Feder vorn, nicht der Abdruck. „was“ steht auf der Kachel und wird von der Suche gefunden. `kx` ist der genaue Titel des Klexikon-Artikels, falls es einen gibt; danach `python3 tools/klexikon.py`.
+2. Eintrag in `SAMMLUNG` (`js/artenstimmen.js`):
+
+   ```js
+   spuren: { reiter: "Spuren", teil: "Spur", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
+     "sachunterricht/wald": "",   // Wert = Gruppe, die zuerst offen ist, leer = alle
+   } },
+   ```
+3. Zeichen in `ZEICHEN` (24 × 24, nur Linien).
+4. `id` in `REIHE` und `RANG` einordnen. `filme`, `wolken`, `verkehrszeichen`, `frueher`, `spuren` und `pilze` stehen schon drin. Soll sie bei einem Thema vorn stehen: `VORN`.
+
+Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im Tafeltool entstehen daraus von selbst.
+
+**Paare:** Steht dieselbe Art (`latein`, genau gleich geschrieben) in einer Sammlung aus `paar`, zeigt die Großansicht dorthin einen Knopf. `hin` ist seine Aufschrift. Tiere und Vögel nennen `spuren` schon.
+
+## Sammlung mit eigener Oberfläche (zum Beispiel Filme)
+
+`Mediathek.anmelden({ … })` am Ende der eigenen Datei, Felder im Kopf von `js/mediathek.js`. Dabei beachten:
+
+- Das Skript steht in `index.html` nach `js/mediathek.js`.
+- `einbau` und `zeige` bekommen mehr Werte übergeben, als manche Funktion erwartet. Eigene Zusatzwerte deshalb ausdrücklich weiterreichen: `einbau: (el, thema) => einbau(el, thema)`.
+- Eine eigene Suche (`.pfo-suche` in `.pfo-kopf`) wird ausgeblendet und vom gemeinsamen Suchfeld bedient. Solange die Liste lädt, ist `.pfo-inhalt` leer oder enthält `.lade`. Ohne eigene Suche zeigt die Mediathek die Treffer aus `karten(thema, q, t)`.
+- `karten` liefert ohne `q` die Auswahl zum Thema und mit `q` die Treffer. Fehler dürfen fliegen, dann fehlt nur diese Sammlung.
+- `fremd` ist das Bild für `js/fremdbild.js` (`FREMDBILDER.md`), sonst fehlt der Knopf fürs Arbeitsblatt.
+
+## Tierspuren
+
+`daten/arten/spuren.json`: 54 Tiere mit 241 Fotos von Abdrücken, Fraßspuren, Nestern und Bauen, Federn, Kot und Gewöllen. Quelle iNaturalist, gefunden über GBIF (`dynamicProperties`, Feld `evidenceOfPresence`), nur CC BY und CC0. Jedes Foto wurde angesehen; aussortiert sind unklare Bilder und solche, bei denen die Finder selbst zweifelten.
+
+## Tests
+
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.

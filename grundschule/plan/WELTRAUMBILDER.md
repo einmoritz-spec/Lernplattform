@@ -4,7 +4,7 @@ Wunsch von Moritz (25.12.2026): Die Bilddatenbank der NASA in die App einbauen, 
 
 ## Aufbau
 - `tools/weltraum.py`: Tabelle `LISTE` mit der festen Auswahl. Erzeugt `bilder/sachunterricht/weltraum/`, `daten/weltraum.json` und die Einträge `nasa-…` in `tools/bildquellen.json`.
-- `js/weltraum.js`, `css/weltraum.css`: Abschnitt auf der Themenseite und Fenster beim Bildeinfügen. Die Übernahme läuft über `js/fremdbild.js` (siehe `FREMDBILDER.md`).
+- `js/weltraum.js`, `css/weltraum.css`: Knopf „Weltraum“ in der Mediathek (`MEDIATHEK.md`) und Fenster beim Bildeinfügen. Die Übernahme läuft über `js/fremdbild.js` (siehe `FREMDBILDER.md`).
 - Suche in der ganzen Datenbank: direkt aus dem Browser bei `images-api.nasa.gov`, ohne Schlüssel, nur auf Englisch. `WOERTER` in `js/weltraum.js` übersetzt, `MEHR` hält je Gruppe ein Suchwort bereit.
 - `nasa.js` im privaten Repo reicht Bilder aus der Suche durch, weil `images-assets.nasa.gov` das Auslesen im Browser nicht erlaubt. Ohne Freischaltung gehen sie nur an die Tafel. Die feste Auswahl braucht das nicht.
 

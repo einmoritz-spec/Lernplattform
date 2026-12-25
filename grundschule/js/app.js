@@ -31,12 +31,12 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "klexikon", "bilder", "natur", "weltraum", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", klexikon: "Klexikon", bilder: "Bilder", natur: "Natur in Bildern und Tönen", weltraum: "Weltraumbilder", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
-  blaetter: "Arbeitsblätter", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", mediathek: "Mediathek", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
+  blaetter: "Arbeitsblätter", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
 const THEMA_REITER = [
-  ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "klexikon", "bilder", "natur", "weltraum"]],
+  ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek"]],
   ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
   ["hefte", "Zeitschriften", ["zeitschriften"]],
   ["material", "Aufgaben & Material", ["blaetter", "aufgaben", "medien"]],
@@ -369,25 +369,17 @@ async function zeigeThema(fach, id) {
   const kmkRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "kmk" && planAn(r.land, r.key));
   const prRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "pr" && planAn(r.land, r.key)).sort((a, b) => prRang(a.k.id) - prRang(b.k.id));
 
-  const bvListe = []; { const g = new Set(); for (const b of t.bilder || []) if (b.src && !g.has(b.src)) { g.add(b.src); bvListe.push({ gross: b.src, klein: kleinBild(b.src), t: (b.titel || "").trim() }); } }
-  const bvOben = bvListe.length >= 5;
   const teile = [];
-  const natur = window.Natur?.fuer(key) || [], mitKlexikon = !!window.Klexikon?.THEMEN[key];
-  const mitWeltraum = window.Weltraum?.THEMA === key;
+  const tm = { ...t, abschnitte }, medien = window.Mediathek?.fuer(key, tm) || [];
   /* Heftbeiträge stehen nur im Reiter „Zeitschriften“; Ideen im Text, die einen davon beschreiben, kommen dort dazu */
   const heftListe = Z.zsThema[id] || [], heftIdeen = new Map(), nIdeen = heftListe.filter(a => a.art === "Unterrichtsidee").length;
   const ideenVerweis = nIdeen ? `<button class="th-verweis" data-heftideen>${nIdeen === 1 ? "Eine Unterrichtsidee" : nIdeen + " Unterrichtsideen"} aus Zeitschriften${ICON.rechts}</button>` : "";
   for (const key of ABSCHNITT_REIHE) {
-    if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
-    if (key === "klexikon") { if (mitKlexikon) teile.push({ key, html: '<div id="kxPlatz"></div>' }); continue; }   // Kinderlexikon (js/klexikon.js)
-    if (key === "natur") { if (natur.length) teile.push({ key, name: Natur.titel(natur), html: '<div id="naturPlatz"></div>' }); continue; }   // Pflanzen, Tiere, Vögel … unter den Bildern (js/natur.js)
-    if (key === "weltraum") { if (mitWeltraum) teile.push({ key, html: '<div id="wrPlatz"></div>' }); continue; }   // Bilddatenbank der NASA (js/weltraum.js)
+    if (key === "mediathek") { if (medien.length) teile.push({ key, name: Mediathek.titel(medien), html: '<div id="medPlatz"></div>' }); continue; }   // Bilder, Klexikon, Tiere, Wortschatz … (js/mediathek.js)
     if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
     if (key === "blaetter") { teile.push({ key, html: `<div id="themaBlaetter" class="tb-warten"></div>` }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
-    else if (key === "wortschatz" && t.wortschatz.length)
-      teile.push({ key, html: `<div class="wb-slot"></div>` });
     else if (key === "zeitschriften" && heftListe.length) teile.push({ key, html: `<div id="themaHefte"></div>` });
     else if (key === "ideen" && heftListe.length) {
       const da = abschnitte.filter(a => a.key === key).map(a => {
@@ -409,7 +401,7 @@ async function zeigeThema(fach, id) {
         <a class="lp-ref" href="#/lehrplan/${r.key}/pr/${r.k.id}"><span class="lk">${esc(prKurz(r))}</span>
         <span><b>${esc(prTitel(r))}</b><small>${esc(r.kurz)} · S. ${esc(r.k.seite)}</small></span></a>`).join("")}</div>` });
     else for (const a of abschnitte.filter(a => a.key === key)) {
-      const inner = key === "bilder" ? `<div class="bilder">${kleinBilder(a.html)}</div>` : `<div class="text">${kleinBilder(a.html, "steck-klein")}</div>`;
+      const inner = `<div class="text">${kleinBilder(a.html, "steck-klein")}</div>`;
       teile.push({ key, land: a.land, html: inner });
     }
   }
@@ -433,12 +425,13 @@ async function zeigeThema(fach, id) {
       <nav class="seitenleiste" id="leiste"></nav>
       <div class="inhalt">${teile.map((s, i) => `
         <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-name="${esc((s.name || ABSCHNITT_NAME[s.key]) + (s.land ? " " + LAENDER[s.land][1] : ""))}">
-          <h2>${s.name || ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}${s.key === "klexikon" ? '<span class="h2-zusatz">Lexikon für Kinder</span>' : ""}</h2>${s.html}</section>`).join("")}
+          <h2>${s.name || ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}</h2>${s.html}</section>`).join("")}
       </div>
     </div>`;
 
-  if (bvOben) bildViewer($(".bv-slot"), bvListe);
-  if ($(".wb-slot") && window.Wortbrowser) Wortbrowser.thema($(".wb-slot"), t);
+  { const p = $("#medPlatz"); if (p) { Mediathek.einbau(p, key, tm);
+    const h = $('.abschnitt[data-key="sachinfo"]>h2');   // Handy: Dort gibt es keine Seitenleiste, der Knopf springt nach unten
+    if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = medien[0].ic + `<span>${esc(Mediathek.titel(medien))}</span>`; k.onclick = () => p.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); } } }
   if (t.werkzeuge.length && window.Werkzeuge) {
     const box = $("#werkzeuge");
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
@@ -493,35 +486,13 @@ async function zeigeThema(fach, id) {
   });
   ideenKacheln();
 
-  $$(".bilder figure").forEach(f => {
-    f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
-    const img = f.querySelector("img");
-    if (f.dataset.leer && !f.querySelector(".bild-wahl")) {
-      /* Fassung zum Beschriften: Umschalter in der Bildleiste statt eigenem Bild */
-      const voll = img.dataset.gross || img.getAttribute("src"), cap = f.querySelector("figcaption");
-      cap.innerHTML = `<span>${cap.innerHTML}</span><span class="bild-wahl"><button class="an" data-tip="Mit Beschriftung">Beschriftet</button><button data-tip="Ohne Wörter, zum Beschriften">Leer</button></span>`;
-      cap.querySelectorAll(".bild-wahl button").forEach((k, i) => k.onclick = e => {
-        e.stopPropagation(); img.src = i ? f.dataset.leer : voll;
-        cap.querySelectorAll(".bild-wahl button").forEach((x, j) => x.classList.toggle("an", j === i));
-      });
-    }
-    const form = () => {
-      const q = img.naturalWidth / img.naturalHeight;
-      if (f.closest(".bilder")) f.style.setProperty("--q", q.toFixed(3));
-      f.classList.toggle("breit", q > 1.8 && q <= 2.6);
-      f.classList.toggle("ganz", q > 2.6);
-    };
-    img.complete && img.naturalWidth ? form() : img.addEventListener("load", form, { once: true });
-  });
   themaListen();
   sachinfoRaster();
-  { const p = $("#kxPlatz"); if (p) Klexikon.einbau(p, key); }
-  { const p = $("#naturPlatz"); if (p) Natur.einbau(p, key); }
-  { const p = $("#wrPlatz"); if (p) Weltraum.einbau(p); }
-  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab = q.get("abschnitt");
+  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab0 = q.get("abschnitt"), inMed = medien.some(s => s.id === ab0), ab = inMed ? "mediathek" : ab0;
     const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
     const g = ziel ? reiterVon(ziel.closest(".abschnitt")?.dataset.key) : sessionStorage.getItem("gsp.reiter." + key);
     themaReiter(reiter.some(r => r[0] === g) ? g : reiter[0]?.[0], false);
+    if (inMed && ziel) Mediathek.oeffne(ab0);
     if (ziel) setTimeout(() => { ziel.scrollIntoView({ block: k ? "center" : "start" }); if (k) spielAuf(k); }, 60); }
   { const kopfT = $("#themaKopf"), nav = $("#themaReiter");
     const wurzel = document.documentElement.style;
@@ -1474,24 +1445,60 @@ async function blattUebernehmen() {
   try { localStorage.removeItem("gsp.blatt"); } catch {}
 }
 /* Bildbetrachter oben auf der Themenseite (ab 5 Bildern): großes Bild mit Beschriftung, darunter Leiste mit allen Bildern (Raster-Knopf links) */
+/* Bilder eines Themas (js/mediathek.js): ab fünf als Betrachter mit Leiste, sonst nebeneinander → { zeige(src) } */
+function themaBilder(el, t) {
+  const g = new Set(), l = (t.bilder || []).filter(b => b.src && !g.has(b.src) && g.add(b.src)).map(b => ({ gross: b.src, klein: kleinBild(b.src), t: (b.titel || "").trim() }));
+  if (l.length >= 5) { el.innerHTML = "<div></div>"; const v = bildViewer(el.firstChild, l); return { zeige: src => v.zeig(Math.max(0, l.findIndex(b => b.gross === src))) }; }
+  el.innerHTML = t.abschnitte.filter(a => a.key === "bilder").map(a => `<div class="bilder">${kleinBilder(a.html)}</div>`).join("");
+  $$(".bilder figure", el).forEach(f => {
+    f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
+    const img = f.querySelector("img");
+    if (f.dataset.leer && !f.querySelector(".bild-wahl")) {
+      /* Fassung zum Beschriften: Umschalter in der Bildleiste statt eigenem Bild */
+      const voll = img.dataset.gross || img.getAttribute("src"), cap = f.querySelector("figcaption");
+      cap.innerHTML = `<span>${cap.innerHTML}</span><span class="bild-wahl"><button class="an" data-tip="Mit Beschriftung">Beschriftet</button><button data-tip="Ohne Wörter, zum Beschriften">Leer</button></span>`;
+      cap.querySelectorAll(".bild-wahl button").forEach((k, i) => k.onclick = e => {
+        e.stopPropagation(); img.src = i ? f.dataset.leer : voll;
+        cap.querySelectorAll(".bild-wahl button").forEach((x, j) => x.classList.toggle("an", j === i));
+      });
+    }
+    const form = () => {
+      const q = img.naturalWidth / img.naturalHeight;
+      if (f.closest(".bilder")) f.style.setProperty("--q", q.toFixed(3));
+      f.classList.toggle("breit", q > 1.8 && q <= 2.6);
+      f.classList.toggle("ganz", q > 2.6);
+    };
+    img.complete && img.naturalWidth ? form() : img.addEventListener("load", form, { once: true });
+  });
+  return { zeige: src => $$(".bilder figure", el).find(f => (f.querySelector("img").dataset.gross || f.querySelector("img").getAttribute("src")) === src)?.scrollIntoView({ block: "nearest" }) };
+}
 function bildViewer(box, B) {
   {
     const v = document.createElement("div"); v.className = "bviewer"; v.tabIndex = 0;
     v.innerHTML = `<div class="bv-buehne"><button class="bv-pf l" aria-label="Zurück" data-tip="Zurück (←)">‹</button><img class="bv-bild" alt=""><button class="bv-pf r" aria-label="Weiter" data-tip="Weiter (→)">›</button></div>
       <div class="bv-raster" hidden>${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div>
       <div class="bv-unter"></div>
+      <div class="bv-tun"><button type="button" class="knopf" data-bv="tafel">${TafelBild.IC}<span>An die Tafel</span></button><button type="button" class="knopf" data-bv="blatt">${ICON.blatt}<span>Aufs Arbeitsblatt</span></button></div>
       <div class="bv-leiste"><button class="bv-gitter" data-tip="Übersicht aller Bilder" aria-label="Übersicht"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></button>
       <div class="bv-streifen">${B.map((b, i) => `<button data-i="${i}" title="${esc(b.t)}"><img src="${esc(b.klein)}" alt="" loading="lazy"></button>`).join("")}</div></div>`;
     box.replaceWith(v);
     let i = 0;
     const bild = $(".bv-bild", v), unter = $(".bv-unter", v), streifen = $(".bv-streifen", v), raster = $(".bv-raster", v), buehne = $(".bv-buehne", v);
+    const tun = $(".bv-tun", v), eigen = () => ({ eigen: B[i].gross, titel: B[i].t }), kn = $('[data-bv="blatt"]', v);
+    const blattKnopf = () => { const an = Mediathek.istDrauf(eigen()); kn.innerHTML = (an ? ICON.haken : ICON.blatt) + `<span>${an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt"}</span>`; };
+    tun.onclick = async e => {
+      const b = e.target.closest("[data-bv]"); if (!b) return;
+      if (b !== kn) return Mediathek.anDieTafel(eigen());
+      if (Mediathek.istDrauf(eigen())) { location.hash = "#/arbeitsblatt"; return; }
+      kn.disabled = true; try { await Mediathek.aufsBlatt(eigen()); blattKnopf(); } catch (x) { console.error(x); $("span", kn).textContent = "Noch einmal versuchen"; } kn.disabled = false;
+    };
     const zeig = n => {
       i = (n + B.length) % B.length;
-      bild.src = B[i].gross; unter.textContent = B[i].t;
+      bild.src = B[i].gross; unter.textContent = B[i].t; blattKnopf();
       streifen.querySelectorAll("button").forEach((b, j) => b.classList.toggle("an", j === i));
       const b = streifen.children[i]; streifen.scrollTo({ left: b.offsetLeft - streifen.clientWidth / 2 + b.offsetWidth / 2, behavior: "smooth" });
     };
-    const gitter = an => { raster.hidden = !an; buehne.hidden = an; unter.hidden = an; $(".bv-gitter", v).classList.toggle("an", an); };
+    const gitter = an => { raster.hidden = !an; buehne.hidden = an; unter.hidden = an; tun.hidden = an; $(".bv-gitter", v).classList.toggle("an", an); };
     $(".bv-pf.l", v).onclick = () => zeig(i - 1);
     $(".bv-pf.r", v).onclick = () => zeig(i + 1);
     bild.onclick = () => lupe(B[i].gross, B[i].t);
@@ -1507,6 +1514,7 @@ function bildViewer(box, B) {
       e.preventDefault(); e.stopImmediatePropagation(); zeig(i + (e.key === "ArrowRight" ? 1 : -1));
     }, true);
     zeig(0);
+    return { zeig: n => { gitter(false); zeig(n); } };
   }
 }
 
@@ -2268,7 +2276,7 @@ function zsKlassenleben(katId) {
   }
   return out;
 }
-window.Portal = { ladeSkript, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
+window.Portal = { ladeSkript, themaBilder, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
   /* Klassenleben-Einträge auf der Merkliste („kl:<id>“) */
   merkListe: () => Z.merk,
   merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },

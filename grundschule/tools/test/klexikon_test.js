@@ -27,7 +27,7 @@ const html = t => `<div class="mw-parser-output">${fig("Eins.jpg", "Ein Tier")}<
     if (einst) await c.addInitScript(e => { if (!localStorage.getItem("gsp.klassenwerkzeuge")) localStorage.setItem("gsp.klassenwerkzeuge", JSON.stringify({ aktiv: "a", klassen: [{ id: "a", name: "3a", kinder: [], spalten: [], regeln: [], weg: { datum: "", ids: [] }, gezogen: [], verlauf: [], teams: [], einst: e }] })); }, einst);
     await p.goto(BASIS + hash); return p;
   };
-  const thema = async () => { const p = await seite("#/thema/sachunterricht/insekten-bienen"); await p.waitForSelector("#kxPlatz"); await p.locator("#kxPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".kx-k"); return p; };
+  const thema = async () => { const p = await seite("#/thema/sachunterricht/insekten-bienen"); await p.waitForSelector("#medPlatz"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="klexikon"]'); await p.waitForSelector(".kx-k"); return p; };
   const teile = [async () => {
     const p = await thema();
     pruefe("Kacheln mit Satz und Bild, erst 8", await p.locator(".kx-k").count() === 8 && (await p.textContent(".kx-satz")).length > 20);
@@ -46,7 +46,7 @@ const html = t => `<div class="mw-parser-output">${fig("Eins.jpg", "Ein Tier")}<
     await p.click('.kx-ab[data-tafel="1"]'); await p.waitForSelector(".kw-kx-seite"); pruefe("Abschnitt an der Tafel", await p.textContent(".kw-kx-seite h2") === "Wie leben sie?");
     await p.reload(); await p.waitForSelector(".kw-kx-seite"); pruefe("bleibt nach dem Neuladen stehen", await p.textContent(".kw-kx-seite h2") === "Wie leben sie?");
   }, async () => {
-    const p = await thema(), such = async q => { await p.fill(".kx input", q); await p.press(".kx input", "Enter"); };
+    const p = await thema(), such = async q => { await p.fill(".med-suche input", q); await p.press(".med-suche input", "Enter"); await p.waitForFunction(([b, q]) => document.querySelector(b + " .pfo-suche input")?.value === q && !document.querySelector(b + " .lade"), ["#med-klexikon", q]); };
     await such("Wolf"); await p.waitForSelector(".kx-zeile"); pruefe("Suche: genauer Name vorn, Übersichtsseiten fehlen", (await p.locator(".kx-k b").allTextContents()).join() === "Wolf,Etwas über Wolf");
     pruefe("Bild der Suche ohne Anhängsel", (await p.getAttribute(".kx-k >> nth=1 >> img", "src")).endsWith("/a/ab/X.jpg/330px-X.jpg"));
     await such("Nichts"); await p.waitForSelector(".kx .pfo-leer"); pruefe("nichts gefunden: Hinweis", true);
