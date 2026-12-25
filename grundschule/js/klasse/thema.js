@@ -1,8 +1,9 @@
 /* Klassenwerkzeug Thema: aus einem Thema gezielt etwas an die Tafel holen – nur Belegtes:
    Quellenbilder (Bücher, Fibeln, Duden; nie selbst gezeichnete SVG), Spiele aus dem Klassenleben mit Tafelansicht,
    eigene Arbeitsblätter, die dem Thema zugeordnet sind (doc.s.themen = ["fach/id"]).
-   Ablauf: Übersicht (Kacheln, Suche, Fach-/Klassenfilter) → Thema (Reiter Bilder / Spiele / Arbeitsblätter) → an der Tafel.
-   Blatt und Spiel laufen eingebettet mit den vorhandenen Werkzeugen (js/klasse/blatt.js, js/kl-tafel.js).
+   dazu die passenden Artikel aus dem Klexikon (js/klexikon.js).
+   Ablauf: Übersicht (Kacheln, Suche, Fach-/Klassenfilter) → Thema (Reiter Bilder / Klexikon / Spiele / Arbeitsblätter) → an der Tafel.
+   Blatt, Artikel und Spiel laufen eingebettet mit den vorhandenen Werkzeugen (js/klasse/blatt.js, js/kl-tafel.js).
    Auswahl je Klasse und Feld (einst „thema“, weitere Felder „thema2“ …). Plan: plan/TAFEL_THEMA_PLAN.md. */
 (() => {
   const { $, $$, ic, esc, einst, speichern, W } = KL;
@@ -22,6 +23,7 @@
   /* ---------- Daten ---------- */
   const bilderVon = t => window.Tafel.quellBilder(t);
   const blaetterVon = key => (window.ABSpeicher?.liste() || []).filter(d => (d.s?.themen || []).includes(key) && (d.bs || []).length);
+  const artikelVon = key => window.Klexikon?.artikelZu(key) || [];
   const spieleVon = key => spieleJe?.get(key) || [];
   function vorbereiten() {
     return laden ||= Promise.all([
@@ -45,7 +47,7 @@
   }
 
   function Instanz(el, nr) {
-    const E = () => einst(nr ? "thema" + (nr + 1) : "thema", { fach: "", id: "", reiter: "", i: -1, blatt: "", spiel: "", fachF: "alle", klF: "" });
+    const E = () => einst(nr ? "thema" + (nr + 1) : "thema", { fach: "", id: "", reiter: "", i: -1, blatt: "", spiel: "", artikel: "", fachF: "alle", klF: "" });
     let q = "", ro = null, roT = 0, nat = null, z = { s: 1, x: 0, y: 0 };
     const I = { el };
     const thema = () => { const e = E(); return index.find(t => t.fach === e.fach && t.id === e.id); };
@@ -53,6 +55,7 @@
     function zeichne() {
       const e = E(), t = e.id && thema();
       if (!t) { e.id = ""; return uebersicht(); }
+      if (e.artikel && W.klexikon) return artikelZeigen(t);
       if (e.blatt && ABSpeicher.holen(e.blatt)) return blattZeigen(t);
       if (e.spiel && spieleVon(t.fach + "/" + t.id).some(s => s.id === e.spiel)) return spielZeigen(t);
       e.blatt = e.spiel = "";
@@ -104,14 +107,14 @@
           <div>${ohne.sort((a, b) => a.titel.localeCompare(b.titel, "de")).map(t => `<button data-k="${esc(t.fach)}/${esc(t.id)}" style="--f:var(--${esc(t.fach)})"><i></i>${esc(kurzTitel(t.titel))}</button>`).join("")}</div></details>` : "");
       box.onclick = ev => {
         const k = ev.target.closest("[data-k]")?.dataset.k; if (!k) return;
-        const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "" }); speichern(); zeichne();
+        const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "", artikel: "" }); speichern(); zeichne();
       };
     }
 
     /* ---------- Thema: Reiter Bilder / Spiele / Arbeitsblätter ---------- */
     function themaZeigen(t) {
       const e = E(), key = t.fach + "/" + t.id, bi = bilderVon(t), sp = spieleVon(key), bl = blaetterVon(key);
-      const reiter = [["bilder", "Bilder", bi.length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
+      const reiter = [["bilder", "Bilder", bi.length], ["klexikon", "Klexikon", artikelVon(key).length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
       if (!reiter.some(([r, , n]) => r === e.reiter && (n || r === "blaetter"))) e.reiter = (reiter.find(([, , n]) => n) || ["blaetter"])[0];
       el.innerHTML = `<div class="kw-th kw-th-thema" style="--f:var(--${esc(t.fach)})">
         <div class="kw-th-kopf">
@@ -132,6 +135,11 @@
       if (e.reiter === "bilder") {
         box.innerHTML = `<div class="kw-th-bilder">${bilderVon(t).map((b, i) => `<button data-i="${i}"><span><img alt="" loading="lazy" src="${esc(klein(b.src))}"></span>${b.titel ? `<small>${esc(b.titel)}</small>` : ""}</button>`).join("")}</div>`;
         box.onclick = ev => { const b = ev.target.closest("[data-i]"); if (!b) return; e.i = +b.dataset.i; z = { s: 1, x: 0, y: 0 }; speichern(); zeichne(); };
+      } else if (e.reiter === "klexikon") {
+        box.innerHTML = `<div class="kw-kx-raster"></div>`;
+        Klexikon.bildFehler($(".kw-kx-raster", box), i => i.remove());
+        Klexikon.kacheln(artikelVon(key)).then(l => { const r = $(".kw-kx-raster", box); if (r) r.innerHTML = l.map(k => `<button class="kw-kx-k" data-a="${esc(k.titel)}"><span>${ic(W.klexikon.ic)}${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</span><b>${esc(k.titel)}</b></button>`).join(""); });
+        box.onclick = ev => { const b = ev.target.closest("[data-a]"); if (!b) return; e.artikel = b.dataset.a; speichern(); zeichne(); };
       } else if (e.reiter === "spiele") {
         box.innerHTML = `<div class="kw-th-spiele">${spieleVon(key).map(s => `<button data-s="${esc(s.id)}"><b>${esc(s.titel)}</b><small>${esc(s.kurz || s.unter || "")}</small></button>`).join("")}</div>`;
         box.onclick = ev => { const b = ev.target.closest("[data-s]"); if (!b) return; e.spiel = b.dataset.s; speichern(); zeichne(); };
@@ -194,7 +202,7 @@
       zoomBinden();
     }
     function blaettern(d) { const e = E(), t = thema(), n = bilderVon(t).length, i = e.i + d; if (i < 0 || i >= n) return; e.i = i; z = { s: 1, x: 0, y: 0 }; speichern(); bildZeigen(t); }
-    function zurRaster() { E().i = -1; E().blatt = E().spiel = ""; speichern(); zeichne(); }
+    function zurRaster() { E().i = -1; E().blatt = E().spiel = E().artikel = ""; speichern(); zeichne(); }
     /* Rahmen so groß wie das Bild im Feld (damit die Stift-Ebene zum Bild passt) */
     function passen() {
       const bu = $(".kw-th-bild .kw-buehne", el), r = $(".kw-bi-rahmen", el); if (!bu || !r || !nat) return;
@@ -238,6 +246,12 @@
       // „Anderes Blatt“ führt zurück zu den Blättern des Themas
       box.addEventListener("click", ev => { if (ev.target.closest('[data-t="wahl"]')) { ev.stopPropagation(); zurRaster(); } }, true);
       W.blatt.zeige(box, { nr: EINBETT + nr });
+    }
+    function artikelZeigen(t) {
+      const e = E(), box = einbett(t, "klexikon"), k = einst("klexikon" + (EINBETT + nr + 1), { titel: "", seite: 0, zuletzt: [] });
+      if (k.titel !== e.artikel && k.von !== e.artikel) Object.assign(k, { titel: e.artikel, seite: 0 });
+      k.von = e.artikel;   // Weiterleitungen: der Artikel kann etwas anders heißen als der Verweis
+      W.klexikon.zeige(box, { nr: EINBETT + nr, zurueck: zurRaster });
     }
     async function spielZeigen(t) {
       const e = E(), s = spieleVon(t.fach + "/" + t.id).find(x => x.id === e.spiel), box = einbett(t, "spiel");

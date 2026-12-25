@@ -16,6 +16,7 @@ const ANTWORT = {
   const seite = async (frei, weg = "sachunterricht/fruehblueher", groesse = { width: 1280, height: 860 }) => {
     const c = await b.newContext({ viewport: groesse, serviceWorkers: "block" }), p = await c.newPage();
     p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.stack, false));
+    await c.route("**/js/klexikon.js", r => r.abort());   // nutzt denselben Rahmen, hat einen eigenen Test (klexikon_test.js)
     await c.route("https://botanikus.de/**", r => r.fulfill({ contentType: "image/png", body: BILD }));
     await c.route(SERVER + "/**", r => {
       const u = new URL(r.request().url()), kopf = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Authorization" };

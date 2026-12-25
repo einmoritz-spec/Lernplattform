@@ -31,12 +31,12 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "pflanzenfotos", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", pflanzenfotos: "Pflanzenfotos", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "klexikon", "bilder", "pflanzenfotos", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", klexikon: "Klexikon", bilder: "Bilder", pflanzenfotos: "Pflanzenfotos", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
   blaetter: "Arbeitsblätter", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
 const THEMA_REITER = [
-  ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "bilder", "pflanzenfotos"]],
+  ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "klexikon", "bilder", "pflanzenfotos"]],
   ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
   ["hefte", "Zeitschriften", ["zeitschriften"]],
   ["material", "Aufgaben & Material", ["blaetter", "aufgaben", "medien"]],
@@ -372,12 +372,13 @@ async function zeigeThema(fach, id) {
   const bvListe = []; { const g = new Set(); for (const b of t.bilder || []) if (b.src && !g.has(b.src)) { g.add(b.src); bvListe.push({ gross: b.src, klein: kleinBild(b.src), t: (b.titel || "").trim() }); } }
   const bvOben = bvListe.length >= 5;
   const teile = [];
-  const mitPflanzenfotos = !!window.Pflanzenfotos?.THEMEN[key];
+  const mitPflanzenfotos = !!window.Pflanzenfotos?.THEMEN[key], mitKlexikon = !!window.Klexikon?.THEMEN[key];
   /* Heftbeiträge stehen nur im Reiter „Zeitschriften“; Ideen im Text, die einen davon beschreiben, kommen dort dazu */
   const heftListe = Z.zsThema[id] || [], heftIdeen = new Map(), nIdeen = heftListe.filter(a => a.art === "Unterrichtsidee").length;
   const ideenVerweis = nIdeen ? `<button class="th-verweis" data-heftideen>${nIdeen === 1 ? "Eine Unterrichtsidee" : nIdeen + " Unterrichtsideen"} aus Zeitschriften${ICON.rechts}</button>` : "";
   for (const key of ABSCHNITT_REIHE) {
     if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
+    if (key === "klexikon") { if (mitKlexikon) teile.push({ key, html: '<div id="kxPlatz"></div>' }); continue; }   // Kinderlexikon (js/klexikon.js)
     if (key === "pflanzenfotos") { if (mitPflanzenfotos) teile.push({ key, html: '<div id="pfoPlatz"></div>' }); continue; }   // Foto-Datenbank unter den Bildern (js/pflanzenfotos.js)
     if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
     if (key === "blaetter") { teile.push({ key, html: `<div id="themaBlaetter" class="tb-warten"></div>` }); continue; }
@@ -430,7 +431,7 @@ async function zeigeThema(fach, id) {
       <nav class="seitenleiste" id="leiste"></nav>
       <div class="inhalt">${teile.map((s, i) => `
         <section class="abschnitt" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}" data-name="${esc(ABSCHNITT_NAME[s.key] + (s.land ? " " + LAENDER[s.land][1] : ""))}">
-          <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}</h2>${s.html}</section>`).join("")}
+          <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}${s.key === "quellen" ? `<span class="h2-zusatz">APA</span><button class="knopf leise" id="quKopie">${ICON.kopie}<span>Kopieren</span></button>` : ""}${s.key === "klexikon" ? '<span class="h2-zusatz">Lexikon für Kinder</span>' : ""}</h2>${s.html}</section>`).join("")}
       </div>
     </div>`;
 
@@ -512,6 +513,7 @@ async function zeigeThema(fach, id) {
   });
   themaListen();
   sachinfoRaster();
+  { const p = $("#kxPlatz"); if (p) Klexikon.einbau(p, key); }
   { const p = $("#pfoPlatz"); if (p) Pflanzenfotos.einbau(p, key); }
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab = q.get("abschnitt");
     const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
@@ -1978,7 +1980,7 @@ addEventListener("hashchange", e => {
 /* Arbeitsblatt schließen (X): zur Seite, von der aus der Editor geöffnet wurde – andere Blätter dazwischen zählen nicht */
 const istBlatt = h => /^#\/arbeitsblatt/.test(h);
 window.abSchliessen = () => { const z = window.LP_ZURUECK?.herkunft(h => !istBlatt(h)) || "#/"; if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "thema", "bild", "brett", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "brett", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
   const da = document.querySelector(`link[href="${href}"]`);

@@ -335,3 +335,8 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .si-pfeil svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(180deg)}
   .si-b.zu .si-pfeil svg{transform:none}
 }
+/* mehrere Sprungknöpfe bei „Sachinfo“ (Klexikon, Pflanzenfotos): eigene Zeile unter der Überschrift */
+@media (max-width:900px){
+  .abschnitt>h2:has(.pfo-hin~.pfo-hin){flex-wrap:wrap}
+  .abschnitt>h2:has(.pfo-hin~.pfo-hin) .pfo-hin{flex:1 1 calc(50% - 8px);min-width:0;margin-left:0;justify-content:center}
+}
