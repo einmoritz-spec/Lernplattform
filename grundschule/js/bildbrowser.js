@@ -2,9 +2,9 @@
    mit Suche, Ordner-Kacheln, Vorschau und Tastatursteuerung.
    Daten: daten/bilder.json (erzeugt von tools/bildindex.py).
 
-   Bildbrowser.oeffnen({ waehlen(bild), hochladen?: async () => bild|null, eigene?: [{src, titel}], pflanzen?: () => Foto-Datenbank })  – als Fenster (Arbeitsblatt)
+   Bildbrowser.oeffnen({ waehlen(bild), hochladen?: async () => bild|null, eigene?: [{src, titel}], fremd?: (f) => … })  – als Fenster (Arbeitsblatt)
    Bildbrowser.einbetten(element, { vorschau: true })                                                   – als Seite (Galerie)
-   bild = { src, titel } */
+   bild = { src, titel }; fremd zeigt die angemeldeten fremden Sammlungen, f wie in js/fremdbild.js */
 window.Bildbrowser = (() => {
 "use strict";
 const $ = (s, r = document) => r.querySelector(s);
@@ -67,6 +67,7 @@ const merkeZuletzt = b => { if (!b?.src || b.src.startsWith("data:")) return; ls
 /* ---------- Oberfläche ---------- */
 function baueBrowser(wurzel, opt) {
   const z = { d: null, wahl: null, q: "", offen: new Set(), gr: ls.get("groesse", 1), leiste: ls.get("leiste", true), liste: [], vorschauI: -1 };
+  const fremd = opt.fremd ? window.Fremdbild?.sammlungen() || [] : [];   // Pflanzenfotos usw. (js/fremdbild.js)
   wurzel.classList.add("bb");
   wurzel.innerHTML = `
     <aside class="bb-leiste"><div class="bb-baum"></div></aside>
@@ -78,10 +79,10 @@ function baueBrowser(wurzel, opt) {
           <button class="bb-kn" data-a="kleiner" data-tip="Kleiner" aria-label="Kleiner">${IC.klein}</button>
           <button class="bb-kn" data-a="groesser" data-tip="Größer" aria-label="Größer">${IC.gross}</button>
           ${opt.hochladen ? `<button class="bb-kn" data-a="hochladen" data-tip="Eigenes Bild hochladen" aria-label="Eigenes Bild hochladen">${IC.hoch}</button>` : ""}
-          ${opt.pflanzen ? `<button class="bb-kn bb-pflanzen" data-a="pflanzen" data-tip="Foto-Datenbank von botanikus.de">${IC.steck}<span>Pflanzenfotos</span></button>` : ""}
           ${opt.schliessen ? `<button class="bb-kn" data-a="zu" data-tip="Schließen" aria-label="Schließen">${IC.zu}</button>` : ""}
         </div>
       </div>
+      ${fremd.length ? `<div class="bb-fremd"><span>Mehr Bilder</span>${fremd.map(s => `<button type="button" data-fremd="${esc(s.id)}">${s.ic}${esc(s.name)}</button>`).join("")}</div>` : ""}
       <div class="bb-zeilen"></div>
       <div class="bb-inhalt" tabindex="-1"><div class="bb-laden">Bilder werden geladen …</div></div>
     </section>
@@ -218,12 +219,13 @@ function baueBrowser(wurzel, opt) {
     const v = t.closest("[data-v]");
     if (v) { const a = v.dataset.v; if (a === "zu") vorschauZu(); else if (a === "nehmen") nehmen(z.vorschauI); else { const n = z.vorschauI + +a; if (z.liste[n]) vorschau(n); } return; }
     if (t === vor) { vorschauZu(); return; }
+    const fr = t.closest("[data-fremd]");
+    if (fr) { const s = fremd.find(x => x.id === fr.dataset.fremd); opt.schliessen(); s.waehlen().then(f => f && opt.fremd(f)); return; }
     const kn = t.closest("[data-a]");
     if (kn) {
       const a = kn.dataset.a;
       if (a === "kleiner" || a === "groesser") { z.gr = Math.max(0, Math.min(GROESSEN.length - 1, z.gr + (a === "kleiner" ? -1 : 1))); ls.set("groesse", z.gr); setzeGroesse(); }
       else if (a === "hochladen") { const r = await opt.hochladen(); if (r) { merkeZuletzt(r); opt.waehlen(r, true); } }
-      else if (a === "pflanzen") { opt.schliessen(); opt.pflanzen(); }
       else if (a === "zu") opt.schliessen();
       return;
     }

@@ -15,7 +15,7 @@ const ANTWORT = {
   const b = await chromium.launch(), anfragen = [];
   const seite = async (frei, weg = "sachunterricht/fruehblueher", groesse = { width: 1280, height: 860 }) => {
     const c = await b.newContext({ viewport: groesse, serviceWorkers: "block" }), p = await c.newPage();
-    p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
+    p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.stack, false));
     await c.route("https://botanikus.de/**", r => r.fulfill({ contentType: "image/png", body: BILD }));
     await c.route(SERVER + "/**", r => {
       const u = new URL(r.request().url()), kopf = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Authorization" };
@@ -36,7 +36,7 @@ const ANTWORT = {
   const hin = async p => { await p.locator("#pfoPlatz").scrollIntoViewIfNeeded(); };
   const blatt = p => p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
   const teil1 = (async () => {
-    const p = await seite(true); pruefe("lädt erst beim Hinscrollen", !anfragen.includes("Galanthus nivalis"));
+    const p = await seite(true); pruefe("lädt erst beim Hinscrollen", await p.locator(".pfo-chips button").count() === 0);
     await hin(p); await p.waitForSelector(EIN + ".pfo-buehne");
     pruefe("eigener Abschnitt direkt unter den Bildern, eigener Eintrag in der Seitenleiste", await p.evaluate(() => { const a = document.querySelector('.abschnitt[data-key="pflanzenfotos"]'), l = [...document.querySelectorAll("#mitLeiste .abschnitt")].map(x => x.dataset.key); return l[l.indexOf("bilder") + 1] === "pflanzenfotos" && !!document.querySelector(`#leiste [data-ziel="${a.id}"]`); }));
     pruefe("eine Pflanze: gleich groß, alle Fotos dabei", await p.locator(".pfo-streifen button").count() === 5 && await p.locator(".pfo-zurueck").count() === 0);
@@ -44,7 +44,7 @@ const ANTWORT = {
     await p.click(".pfo-pf.l"); await p.click(".pfo-pf.l"); pruefe("blättert im Kreis", await p.textContent(".pfo-nr") === "5 / 5");
     pruefe("Themenreiter wechselt dabei nicht", await p.getAttribute("#themaReiter a.aktiv", "data-g") === "sachanalyse");
     await p.click(".pfo-haupt"); await p.waitForSelector(".pfo-drauf"); let l = await blatt(p);
-    pruefe("Foto liegt eingebettet auf dem Arbeitsblatt", l.length === 1 && l[0].src.startsWith("data:image/jpeg") && l[0].ratio === 1);
+    pruefe("Foto liegt eingebettet auf dem Arbeitsblatt", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].ratio === 1);
     pruefe("Quelle kommt mit", await p.evaluate(() => { const b = ABSpeicher.aktuell().bs.find(x => x.typ === "bild"); return AB.bq.text(AB.bq.quelle(b, b.src)); }) === "Uwe Lochstampfer, botanikus.de" && l[0].bq.u.endsWith("nivalis4.jpg"));
     await p.click(".pfo-pf.r"); pruefe("anderes Foto: Knopf wieder frei", await p.isVisible(".pfo-haupt"));
     await p.click(".pfo-pf.l"); pruefe("dasselbe Foto: Haken bleibt", await p.isVisible(".pfo-drauf"));
@@ -82,17 +82,30 @@ const ANTWORT = {
     /* Bild einfügen im Arbeitsblatt */
     await p.evaluate(async () => { await Portal.blattKern(); const d = ABSpeicher.aktuell(); d.bs.push(AB.vorschlagBaustein({ typ: "bild", d: {} })); ABSpeicher.speichere(d); location.hash = "#/arbeitsblatt"; });
     await p.waitForSelector('[data-bildwahl="src"]', { state: "attached", timeout: 30000 }); await p.locator('[data-bildwahl="src"]').first().click({ force: true });
-    if (!await p.waitForSelector(".bb-pflanzen", { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector(".bb-pflanzen"); }
-    await p.click(".bb-pflanzen"); await p.waitForSelector(FEN + ".pfo-haupt"); pruefe("Editor: Knopf heißt Einfügen", await p.textContent(FEN + ".pfo-haupt") === "Einfügen");
+    if (!await p.waitForSelector('[data-fremd="pflanzenfotos"]', { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector('[data-fremd="pflanzenfotos"]'); }
+    await p.click('[data-fremd="pflanzenfotos"]'); await p.waitForSelector(FEN + ".pfo-haupt"); pruefe("Editor: Knopf heißt Einfügen", await p.textContent(FEN + ".pfo-haupt") === "Einfügen");
     await p.click(FEN + ".pfo-titel"); await p.keyboard.press("Delete"); pruefe("Entf löscht nicht den Baustein dahinter", (await blatt(p)).length === 1);
     await p.click(FEN + ".pfo-haupt"); await p.waitForFunction(() => ABSpeicher.aktuell().bs[0].src); const [b] = await blatt(p);
-    pruefe("Editor: Foto mit Quelle im gewählten Baustein", b.bq?.a === "netz" && b.src.startsWith("data:image/jpeg") && await p.isHidden("#pflanzenfotos"));
+    pruefe("Editor: Foto mit Quelle im gewählten Baustein", b.bq?.a === "netz" && b.src.startsWith("data:image/") && await p.isHidden("#pflanzenfotos"));
   })();
   const teil6 = (async () => {
     const p = await seite(true, "sachunterricht/fruehblueher", { width: 390, height: 844 }); await p.click(".pfo-hin"); await hin(p); await p.waitForSelector(EIN + ".pfo-haupt");
     pruefe("Handy: Knopf bei Sachinfo führt zu den Fotos", await p.locator("#pfoPlatz").evaluate(async e => { await new Promise(r => setTimeout(r, 900)); return e.getBoundingClientRect().top < innerHeight; }));
     pruefe("Handy: nichts ragt aus dem Kasten", await p.evaluate(() => { const r = document.querySelector(".pfo.ein").getBoundingClientRect().right; return [...document.querySelectorAll(".pfo-buehne, .pfo-pf.r, .pfo-tun .knopf, .pfo-streifen")].every(x => x.getBoundingClientRect().right <= r + 1); }));
   })();
-  await Promise.all([teil1, teil2, teil3, teil4, teil5, teil6]); await b.close();
+  const teil7 = (async () => {
+    const p = await seite(true); await hin(p); await p.click(EIN + ".pfo-tafel"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    pruefe("An die Tafel: Tafeltool zeigt das Foto mit Nachweis", /#\/klasse\/bild/.test(p.url()) && await p.textContent(".kw-bi-nachweis") === "Uwe Lochstampfer, botanikus.de" && await p.textContent(".kw-bi-titel") === "Schneeglöckchen");
+    pruefe("Foto liegt in der Bildablage, nicht als Adresse", await p.evaluate(() => TafelBild.liste()[0].src.startsWith("idb:f")));
+    await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="pflanzenfotos"]'); await p.waitForSelector(FEN + ".pfo-haupt");
+    await p.click(FEN + '.pfo-chips button:has-text("Krokus")'); await p.click(FEN + '.pfo-plus[data-nimm="0"]'); await p.waitForFunction(() => document.querySelector(".kw-bi-titel")?.textContent === "Krokus");
+    pruefe("Im Tafeltool ausgesucht: Nachweis und Zuletzt-Liste stimmen", await p.isVisible(".kw-bi-nachweis") && await p.evaluate(() => TafelBild.liste().length === 2 && TafelBild.liste()[0].bq.a === "netz"));
+    await p.evaluate(() => { TafelBild.senden({ src: "bilder/x.webp", titel: "App-Bild" }); });
+    pruefe("Nachweis hängt nicht am nächsten Bild", await p.evaluate(() => KL.einst("bild", {}).bq === null));
+    await p.evaluate(async () => { window.Audio = class { constructor(s) { this.src = s; this.paused = true; window.klang = this; } play() { this.paused = false; this.onplay(); return Promise.resolve(); } pause() { this.paused = true; this.onpause(); } }; const b = { ...TafelBild.liste().find(x => x.titel === "Krokus"), ton: { src: "https://botanikus.de/t.mp3", bq: { a: "netz", w: "Test", l: "CC BY 4.0", u: "https://xeno-canto.org/1" } } }; location.hash = "#/"; await new Promise(r => setTimeout(r, 300)); TafelBild.senden(b); });
+    await p.click('[data-t="ton"]'); pruefe("Aufnahme zum Bild: abspielen mit Nachweis", await p.evaluate(() => !klang.paused) && /Test, CC BY 4.0, xeno-canto.org/.test(await p.getAttribute('[data-t="ton"]', "data-tip")));
+    await p.click('[data-t="ton"]'); pruefe("noch einmal tippen hält an", await p.evaluate(() => klang.paused));
+  })();
+  await Promise.all([teil1, teil2, teil3, teil4, teil5, teil6, teil7]); await b.close();
   console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

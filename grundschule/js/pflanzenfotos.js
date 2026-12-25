@@ -3,9 +3,9 @@
    kommen direkt von botanikus.de. Nichts davon liegt im Repo: Das Urheberrecht bleibt beim Fotografen, Schulen dürfen die
    Bilder für rein schulische Zwecke kostenlos verwenden. Ohne Freischaltung führt die Suche auf die Seite selbst.
    Drei Einstiege mit derselben Oberfläche (flaeche): als eigener Abschnitt unter „Bilder“ auf den Pflanzenthemen (einbau, THEMEN), als Fenster
-   aus den Steckbriefen von Pflanzen (auf, js/artenbrowser.js) und beim Einfügen eines Bilds im Arbeitsblatt (waehlen).
-   Aufs Arbeitsblatt kommt ein Foto als eingebettetes Bild, immer mit Quelle (bq, plan/BILDQUELLEN.md). Der Worker reicht es
-   dafür durch (/grundschule/pflanzenfotos/bild), weil botanikus.de anderen Seiten das Auslesen nicht erlaubt.
+   aus den Steckbriefen von Pflanzen (auf, js/artenbrowser.js) und beim Einfügen eines Bilds im Arbeitsblatt und in der Tafelkarte „Bild“ (waehlen).
+   Aufs Arbeitsblatt und an die Tafel kommt ein Foto über js/fremdbild.js: eingebettet und mit Quelle. Der Worker reicht es dafür
+   durch (/grundschule/pflanzenfotos/bild), weil botanikus.de anderen Seiten das Auslesen nicht erlaubt.
    Vorschläge: „Anzeige=Suchwort“; die Suchworte sind am 25.12.2026 geprüft, jedes liefert Treffer. */
 window.Pflanzenfotos = (() => {
 "use strict";
@@ -111,27 +111,11 @@ async function hole(q, seite = 1) {
   merk.set(k, d); return d;
 }
 
-/* ---------- Aufs Arbeitsblatt ---------- */
-/* Foto als eingebettetes Bild mit Quelle: { src, ratio, bq } wie ein hochgeladenes Bild im Editor */
-async function alsBild(b) {
-  const r = await window.Hefte.holen("grundschule/pflanzenfotos/bild?" + new URLSearchParams({ u: b.gross }));
-  if (!r.ok) throw new Error("fehler");
-  const url = URL.createObjectURL(await r.blob());
-  try {
-    const i = new Image(); await new Promise((ok, nein) => { i.onload = ok; i.onerror = nein; i.src = url; });
-    const s = Math.min(1, 1400 / Math.max(i.naturalWidth, i.naturalHeight)), c = document.createElement("canvas");
-    c.width = Math.round(i.naturalWidth * s); c.height = Math.round(i.naturalHeight * s);
-    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height);
-    return { src: c.toDataURL("image/jpeg", .85), ratio: c.height / c.width, bq: { a: "netz", w: "Uwe Lochstampfer", l: "", u: b.gross } };
-  } finally { URL.revokeObjectURL(url); }
-}
-const drauf = new Map();   // Foto → Baustein, der daraus entstanden ist
-const istDrauf = b => drauf.has(b.gross) && !!window.ABSpeicher?.aktuell()?.bs.some(x => x.id === drauf.get(b.gross));
-async function aufsBlatt(b) {
-  const [bild] = await Promise.all([alsBild(b), window.Portal.blattKern()]);
-  const doc = ABSpeicher.aktuell(), neu = AB.vorschlagBaustein({ typ: "bild", d: { ...bild, breite: bild.ratio > 1 ? 45 : 70 } });
-  doc.bs.push(neu); ABSpeicher.speichere(doc); window.Portal.zaehler(); drauf.set(b.gross, neu.id);
-}
+/* ---------- Für Arbeitsblatt und Tafel (js/fremdbild.js) ---------- */
+const alsFremd = (t, b) => ({
+  id: b.gross, titel: namen(t).haupt, bq: { a: "netz", w: "Uwe Lochstampfer", l: "", u: b.gross },
+  hole: async () => { const r = await window.Hefte.holen("grundschule/pflanzenfotos/bild?" + new URLSearchParams({ u: b.gross })); if (!r.ok) throw new Error("fehler"); return r.blob(); },
+});
 
 /* ---------- Oberfläche ---------- */
 const frei = () => !!window.Hefte?.frei?.() && !!window.Hefte.holen;
@@ -161,7 +145,7 @@ el.addEventListener("touchstart", e => { x0 = e.touches.length === 1 && e.target
 el.addEventListener("touchend", e => { if (x0 == null || !Zs || Zs.akt < 0) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 45) blaettern(d < 0 ? 1 : -1); }, { passive: true });
 
 /* o: { thema: "sachunterricht/wiese" } für die Vorschläge, q: Suchwort, name: Anzeige im Suchfeld,
-   nimmt(bild): Foto auswählen statt aufs Blatt legen */
+   nimmt(foto): Foto auswählen statt aufs Blatt legen */
 function start(o) {
   nimmt = o.nimmt || null;
   Zs = { v: o.nimmt ? vorschlaege(o.thema, MISCHUNG) : vorschlaege(o.thema), q: "", treffer: [], seite: 1, seiten: 1, akt: -1, bild: 0 };
@@ -177,7 +161,7 @@ const hinweis = (titel, text, knoepfe) => `<div class="pfo-leer">${IC.foto}<b>${
 const extern = (q, text = "Bei Botanikus suchen") => `<a class="knopf" href="${esc(sucheBei(q))}" target="_blank" rel="noopener noreferrer">${esc(text)}${IC.raus}</a>`;
 /* Knopf „Aufs Arbeitsblatt“ am Foto: j = Nummer des Fotos bei Pflanze i */
 const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
-const karte = (t, i) => { const n = namen(t), an = !nimmt && istDrauf(t.bilder[0]); return `<div class="pfo-karte"><button type="button" class="pfo-k" data-i="${i}">
+const karte = (t, i) => { const n = namen(t), an = !nimmt && Fremdbild.istDrauf(alsFremd(t, t.bilder[0])); return `<div class="pfo-karte"><button type="button" class="pfo-k" data-i="${i}">
     <span class="pfo-bild"><img src="${esc(t.bilder[0].klein)}" alt="" loading="lazy" referrerpolicy="no-referrer">${t.bilder.length > 1 ? `<small>${IC.foto}${t.bilder.length}</small>` : ""}</span>
     <b>${esc(n.haupt)}</b><i>${esc(t.latein.split(" (")[0])}</i></button><button type="button" class="pfo-plus${an ? " an" : ""}" data-nimm="${i}" data-tip="${an ? "Auf dem Arbeitsblatt" : nehmText()}" aria-label="${esc(n.haupt)}: ${an ? "auf dem Arbeitsblatt" : nehmText()}">${an ? IC.haken : IC.blatt}</button></div>`; };
 
@@ -245,18 +229,20 @@ function gross(i) {
   if (el.contains(document.activeElement) || !ein) $(".pfo-zurueck")?.focus({ preventScroll: true });
 }
 function zeigeAb() {
-  const b = Zs.treffer[Zs.akt].bilder[Zs.bild], an = !nimmt && istDrauf(b);
+  const t = Zs.treffer[Zs.akt], an = !nimmt && Fremdbild.istDrauf(alsFremd(t, t.bilder[Zs.bild]));
   $(".pfo-ab").innerHTML = an ? `<span class="pfo-drauf" role="status">${IC.haken}Auf dem Arbeitsblatt</span><a class="knopf" href="#/arbeitsblatt">Öffnen</a>`
     : `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>${nehmText()}</span></button>`;
+  if (!nimmt) $(".pfo-ab").insertAdjacentHTML("beforeend", `<button type="button" class="knopf pfo-tafel" data-tafel>${window.TafelBild.IC}<span>An die Tafel</span></button>`);
 }
 /* i, j: Pflanze und Foto. Der Knopf zeigt, was gerade passiert; der Zustand am Ende kommt aus dem Blatt selbst */
 async function nimm(k, i, j) {
-  const b = Zs.treffer[i].bilder[j], klein = k.classList.contains("pfo-plus");
-  if (!nimmt && istDrauf(b)) { if (klein) gross(i); return; }
+  const f = alsFremd(Zs.treffer[i], Zs.treffer[i].bilder[j]), klein = k.classList.contains("pfo-plus"), tafel = k.matches("[data-tafel]");
+  if (!nimmt && !tafel && Fremdbild.istDrauf(f)) { if (klein) gross(i); return; }
   const nr = lauf; k.disabled = true; k.classList.add("laeuft"); if (!klein) k.querySelector("span").textContent = "Wird geholt …";
   try {
-    if (nimmt) { const f = nimmt, bild = await alsBild(b); if (nr === lauf && nimmt === f) f(bild); return; }
-    await aufsBlatt(b);
+    if (nimmt) { nimmt(f); return; }
+    if (tafel) { const b = await Fremdbild.fuerTafel(f); if (nr === lauf && Zs.akt === i) { const quelle = location.hash; if (!ein) el.hidden = true; window.TafelBild.senden({ ...b, quelle }); } return; }
+    await Fremdbild.aufsBlatt(f);
     if (nr !== lauf) return;
     const kn = $(`.pfo-plus[data-nimm="${i}"]`);
     if (j === 0 && kn) { kn.disabled = false; kn.className = "pfo-plus an"; kn.innerHTML = IC.haken; kn.dataset.tip = "Auf dem Arbeitsblatt"; kn.setAttribute("aria-label", namen(Zs.treffer[i]).haupt + ": auf dem Arbeitsblatt"); }
@@ -301,6 +287,7 @@ function klick(e) {
   if (k = b(".pfo-chips button")) suche(k.dataset.q, k.textContent);
   else if (k = b(".pfo-k[data-i]")) gross(+k.dataset.i);
   else if (k = b("[data-nimm]")) k.dataset.nimm ? nimm(k, +k.dataset.nimm, 0) : nimm(k, Zs.akt, Zs.bild);
+  else if (k = b("[data-tafel]")) nimm(k, Zs.akt, Zs.bild);
   else if (k = b(".pfo-mehr")) mehr(k);
   else if (ein && b(".pfo-buehne img")) { const f = Zs.treffer[Zs.akt]; window.Portal.lupe(f.bilder[Zs.bild].gross, namen(f).haupt); }
   else if (b("[data-nochmal]")) suche(Zs.q, $("input").value);
@@ -331,7 +318,7 @@ function auf(o = {}) {
   el.hidden = false; fenster.start(o);
   el.querySelector(matchMedia("(hover:none)").matches ? ".pfo-inhalt" : "input").focus({ preventScroll: true });
 }
-/* Foto für das Arbeitsblatt aussuchen → { src, ratio, bq } oder null */
+/* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
 const waehlen = () => new Promise(ok => { auf({ nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
 
 /* ---------- Auf der Themenseite, eigener Abschnitt unter „Bilder“ ---------- */
@@ -368,5 +355,6 @@ function suchwort(a) {
   const w = a.latein.split(/[,(]/)[0].replace(/\b(spec|sect|spp|sp)\b\.?|[×]|\bx\b/g, " ").trim().split(/\s+/);
   return /[×]|\bx\b/.test(a.latein) ? w[0] : w.slice(0, 2).join(" ");
 }
+window.Fremdbild.anmelden({ id: "pflanzenfotos", name: "Pflanzenfotos", ic: IC.foto, da: frei, waehlen });
 return { auf, waehlen, einbau, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
 })();
