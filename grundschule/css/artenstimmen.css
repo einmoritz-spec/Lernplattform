@@ -4,6 +4,8 @@
 .ast-k{position:relative;min-width:0}
 .ast-k .pfo-k{width:100%}
 .ast-k .pfo-bild img{object-position:50% 28%}   /* bei Hochformat bleibt der Kopf im Bild */
+.ast-k .pfo-bild.mitte img{object-position:50% 50%}
+.ast-k .pfo-k i.was{font-style:normal}
 .pfo-bild.ohne{display:grid;place-items:center;color:var(--hell)}
 .pfo-bild.ohne svg{width:38px;height:38px;stroke-width:1.4}
 /* Knopf sitzt unten rechts auf dem Foto (Verhältnis 3 zu 2) */
