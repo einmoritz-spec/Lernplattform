@@ -33,7 +33,7 @@
 .fil-wege{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .pfo.fil.ein .pfo-gross{height:auto;min-height:0;grid-template-columns:minmax(0,1fr) 320px}
 /* auf der Themenseite ohne schwarze Balken: der Film liegt oben auf der Karte, breit stehen darunter Wörter und Text */
-.pfo.fil.ein .fil-buehne{display:block;background:none;overflow:auto;scrollbar-width:thin}
+.pfo.fil.ein .fil-buehne{display:block;place-items:normal;background:none;overflow:auto;scrollbar-width:thin}
 .pfo.fil.ein .fil-buehne video{display:block;position:static;height:auto;aspect-ratio:16/9}
 .pfo.fil.ein .fil-fehlt{aspect-ratio:16/9;align-content:center;background:#14171d}
 .fil-buehne .fil-woerter{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px;margin:16px 0 0}
