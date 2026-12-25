@@ -17,7 +17,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     });
     await p.goto(BASIS + ziel); return p;
   };
-  const thema = async (weg, o) => { const p = await seite("#/thema/" + weg, o); await p.waitForSelector("#medPlatz [data-med]", { timeout: 30000 }); await p.click('#medPlatz [data-med="filme"]'); await p.locator("#med-filme").scrollIntoViewIfNeeded(); await p.waitForSelector(EIN + ".pfo-raster:not(.lade) .pfo-k"); return p; };
+  const thema = async (weg, o) => { const p = await seite("#/thema/" + weg, o); await p.waitForSelector("#medPlatz [data-med]", { timeout: 30000 }); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('#medPlatz [data-med="filme"]'); await p.waitForSelector(EIN + ".pfo-raster:not(.lade) .pfo-k"); return p; };
   const EIN = "#med-filme .pfo.ein ", FEN = "#filmfenster:not([hidden]) ";
   const auf = async (p, vor) => { await p.click(vor + ".pfo-k"); await p.waitForFunction(v => document.querySelector(v + "video")?.readyState >= 2, vor); };
   const stelle = (p, s, sel) => p.evaluate(([x, q]) => new Promise(ok => { const v = document.querySelector(q); v.pause(); v.addEventListener("seeked", ok, { once: true }); v.currentTime = x; }), [s, sel]);
