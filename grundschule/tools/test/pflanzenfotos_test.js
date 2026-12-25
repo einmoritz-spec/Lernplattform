@@ -85,8 +85,9 @@ const ANTWORT = {
     /* Bild einfügen im Arbeitsblatt */
     await p.evaluate(async () => { await Portal.blattKern(); const d = ABSpeicher.aktuell(); d.bs.push(AB.vorschlagBaustein({ typ: "bild", d: {} })); ABSpeicher.speichere(d); location.hash = "#/arbeitsblatt"; });
     await p.waitForSelector('[data-bildwahl="src"]', { state: "attached", timeout: 30000 }); await p.locator('[data-bildwahl="src"]').first().click({ force: true });
-    if (!await p.waitForSelector('[data-fremd="pflanzenfotos"]', { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector('[data-fremd="pflanzenfotos"]'); }
-    await p.click('[data-fremd="pflanzenfotos"]'); await p.click(FEN + '.pfo-chips button:has-text("Schneeglöckchen")'); await p.waitForSelector(FEN + ".pfo-haupt"); pruefe("Editor: Knopf heißt Einfügen", await p.textContent(FEN + ".pfo-haupt") === "Einfügen");
+    if (!await p.waitForSelector('.bb-ordner[data-k="db"]', { timeout: 4000 }).catch(() => null)) { await p.locator('[data-a="galerie"]').first().click(); await p.waitForSelector('.bb-ordner[data-k="db"]'); }
+    await p.click('.bb-ordner[data-k="db"]'); await p.click('.bb-ordner[data-k="db-pflanzen"]');
+    await p.click('[data-mehr="db-pflanzen"]'); await p.click(FEN + '.pfo-chips button:has-text("Schneeglöckchen")'); await p.waitForSelector(FEN + ".pfo-haupt"); pruefe("Editor: Knopf heißt Einfügen", await p.textContent(FEN + ".pfo-haupt") === "Einfügen");
     await p.click(FEN + ".pfo-titel"); await p.keyboard.press("Delete"); pruefe("Entf löscht nicht den Baustein dahinter", (await blatt(p)).length === 1);
     await p.click(FEN + ".pfo-haupt"); await p.waitForFunction(() => ABSpeicher.aktuell().bs[0].src); const [b] = await blatt(p);
     pruefe("Editor: Foto mit Quelle im gewählten Baustein", b.bq?.a === "netz" && b.src.startsWith("data:image/") && await p.isHidden("#pflanzenfotos"));

@@ -475,7 +475,17 @@ async function karten(thema, q) {
   await (l.length ? Promise.race([alle, new Promise(ok => setTimeout(ok, 1000))]) : alle);
   return [...l, ...live.filter(Boolean)];
 }
+/* Für den Bildbrowser (js/bilddatenbanken.js): alle ausgesuchten Fotos nach Sorte, bei der Suche dazu Botanikus */
+async function fotos() {
+  return { gruppen: Object.entries(SORTEN).map(([id, s]) => [id, FEST[id].split("=")[0] || s.viele]), bilder: (await feste()).flatMap(t => t.bilder.map(b => ({
+    titel: titel(t, b), kopf: namen(t).haupt, kurz: b.was || b.teil || "", auch: t.name + " " + t.latein + " " + (b.teil || ""), g: t.g, klein: b.klein, gross: b.gross, fremd: () => alsFremd(t, b) }))) };
+}
+async function live(q) {
+  if (!frei()) return [];
+  let d = await hole(q); if (!d.treffer.length && mitStrich(q)) d = await hole(mitStrich(q));
+  return ordnen(d.treffer, q).slice(0, 8).flatMap(t => t.bilder.slice(0, 6).map(b => ({ titel: titel(t, b), kopf: namen(t).haupt, kurz: "", klein: b.klein, gross: b.gross, fremd: () => alsFremd(t, b) })));
+}
 const PFLANZE_IC = '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 13c0-4.2-2.8-6.6-7.5-6.8C4.5 10.6 7.2 13 12 13z"/><path d="M12 10.5c0-3.6 2.5-6.2 7.5-6.5 0 4.6-2.7 6.9-7.5 6.5z"/></svg>';
-window.Mediathek.anmelden({ id: "pflanzen", name: "Pflanzen", titel: "Pflanzenfotos", ic: PFLANZE_IC, da: thema => thema in THEMEN, einbau, karten, zeige: (el, o, thema) => platz.start({ ...o, thema }) });
+window.Mediathek.anmelden({ id: "pflanzen", fotos, live, mehr: { id: "pflanzenfotos", text: "Bei Botanikus suchen" }, name: "Pflanzen", titel: "Pflanzenfotos", ic: PFLANZE_IC, da: thema => thema in THEMEN, einbau, karten, zeige: (el, o, thema) => platz.start({ ...o, thema }) });
 return { auf, waehlen, einbau, karten, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
 })();

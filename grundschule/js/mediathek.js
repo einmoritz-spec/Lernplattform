@@ -6,7 +6,8 @@
        karten: async (thema, q, t) => [Karte],      ohne q die Auswahl für „Alles“, mit q die Treffer
        einbau: (el, thema, t) => f,                 baut die eigene Ansicht, sobald sie zum ersten Mal geöffnet wird
        zeige: (el, o, thema, f) => {},              öffnet darin einen Eintrag, f = Rückgabe von einbau
-       still: () => {} })                           freiwillig: Ton oder Film anhalten
+       still: () => {},                             freiwillig: Ton oder Film anhalten
+       fotos, live, mehr })                         Bilder beim Einfügen ins Arbeitsblatt und an der Tafel, siehe js/bilddatenbanken.js
      Karte = { titel, bild, art: „Foto“, o: für zeige, fremd: () => Bild für js/fremdbild.js }, freiwillig dazu
              text (statt Bild), ganz (Bild nicht beschneiden), dunkel (dunkler Grund), ton (Aufnahme aus js/artenstimmen.js), film (Länge „1:23“, zeigt ein Abspielzeichen), kx (Klexikon-Artikel dazu)
    Eine eigene Suche in der Ansicht (.pfo-suche) wird ausgeblendet, das gemeinsame Suchfeld bedient sie. Beschreibung: plan/MEDIATHEK.md */
@@ -45,6 +46,7 @@ function fuer(thema, t) {
   const reihe = [...new Set([...(VORN[thema] || []), ...REIHE])];
   return [...alle.values()].filter(s => s.da(thema, t)).sort((a, b) => platzIn(reihe, a.id) - platzIn(reihe, b.id));
 }
+const quellen = () => [...alle.values()].sort((a, b) => platzIn(REIHE, a.id) - platzIn(REIHE, b.id));
 const titel = l => l.length === 1 ? l[0].titel : "Mediathek";
 
 /* ---------- Bilder der App und Wortschatz ---------- */
@@ -206,5 +208,5 @@ function hin() { const a = da.el.closest(".abschnitt") || da.el, y = a.getBoundi
 function oeffne(id, o) { if (!hat(id)) return false; da.oeffne(id, o); return true; }
 const hat = id => !!da?.el.isConnected && da.l.some(s => s.id === id);
 document.addEventListener("DOMContentLoaded", () => window.Artenstimmen?.beiTon(() => { if (da?.el.isConnected) da.malen?.(); }));
-return { anmelden, fuer, titel, einbau, oeffne, hat, istDrauf, aufsBlatt, anDieTafel, REIHE };
+return { anmelden, fuer, quellen, titel, einbau, oeffne, hat, istDrauf, aufsBlatt, anDieTafel, REIHE };
 })();

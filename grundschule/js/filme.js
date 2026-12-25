@@ -302,7 +302,9 @@ addEventListener("hashchange", () => { if (platz && !platz.el.isConnected) { pla
 
 /* Suche der Mediathek: Wortanfänge, im Titel auch mitten im Wort, in allen Filmen */
 const treffer = q => { const w = norm(q).split(/\s+/).filter(Boolean); return alle.filter(f => { const t = norm(f.t), x = " " + norm([f.t, f.b, ...f.w].join(" ")).replace(/[^a-z0-9ß]+/g, " "); return w.every(y => x.includes(" " + y) || y.length > 3 && t.includes(y)); }); };
-window.Mediathek.anmelden({ id: "filme", name: "Filme", titel: "Filme", ic: IC.film, da: thema => thema in THEMEN,
+window.Mediathek.anmelden({ id: "filme", mehr: { id: "filme", text: "Anderes Standbild aussuchen" },
+  fotos: async () => { const l = await daten(); return { gruppen: [...new Set(l.map(f => f.b))].map(b => [b, b]), bilder: l.map(f => ({ titel: f.t, kopf: f.t, kurz: "", g: [f.b], auch: f.w.join(" "), klein: poster(f), gross: poster(f), fremd: () => alsFremd(f) })) }; },
+   name: "Filme", titel: "Filme", ic: IC.film, da: thema => thema in THEMEN,
   karten: async (thema, q) => { await daten(); return (q ? treffer(q) : vonThema(thema)).map(f => ({ titel: f.t, bild: poster(f), film: dauer(f.s), art: "Film", o: { film: f.id }, fremd: () => alsFremd(f) })); },
   einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.film), still: () => platz?.pause() });
 window.Fremdbild.anmelden({ id: "filme", name: "Standbild aus Film", ic: IC.film, da: () => navigator.onLine !== false, waehlen });

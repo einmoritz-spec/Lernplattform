@@ -451,8 +451,15 @@ async function karten(S, thema, q) {
   const l = q ? arten.filter(a => passt(a, w) || zeigt(a, w)) : arten.filter(a => !g || a.g.includes(g));
   return l.filter(a => a.fotos.length).map(a => { const nr = fotoNr(a, g, w), f = a.fotos[nr]; return { titel: a.name, bild: bildUrl(f, "medium"), ganz: !!S.zeichnung, art: (S.teil || f.was || "Foto") + (a.gift ? ", " + a.gift : ""), o: { latein: a.latein, name: a.name, foto: nr }, fremd: () => alsFremd(a, f, a.toene?.[0]), ton: a.toene?.[0], kx: a.kx }; });
 }
+/* Alle Fotos für den Bildbrowser (js/bilddatenbanken.js). Zeigt ein Foto nur eine der Gruppen seiner Art (g am Foto), steht es nur dort */
+async function fotos(S) {
+  const { gruppen, arten } = await daten(S.id);
+  return { gruppen, hinweis: S.hinweis, bilder: arten.flatMap(a => { const eigen = new Set((a.fotos || []).flatMap(f => f.g || [])); return (a.fotos || []).map(f => ({
+    titel: a.name + (f.was ? ": " + f.was : ""), kopf: a.name, kurz: f.was || "", auch: [a.latein, a.wort].filter(Boolean).join(" "), g: a.g.filter(g => !eigen.has(g) || f.g?.includes(g)),
+    klein: bildUrl(f, "medium"), gross: bildUrl(f, "large"), ganz: !!S.zeichnung, warnung: a.gift || "", fremd: () => alsFremd(a, f, a.toene?.[0]) })); }) };
+}
 for (const [id, S] of Object.entries(SAMMLUNG)) {
-  S.id = id; window.Mediathek.anmelden({ id, name: S.reiter, titel: S.knopf, ic: S.zeichen, da: thema => thema in S.themen, karten: (thema, q) => karten(S, thema, q), still, zeige: (el, o, thema) => zeige(el, { ...o, thema }),
+  S.id = id; window.Mediathek.anmelden({ id, fotos: () => fotos(S), mehr: { id: "artenstimmen-" + id, text: S.live ? "Andere " + S.tiere + " suchen" : "" }, name: S.reiter, titel: S.knopf, ic: S.zeichen, da: thema => thema in S.themen, karten: (thema, q) => karten(S, thema, q), still, zeige: (el, o, thema) => zeige(el, { ...o, thema }),
     einbau: (el, thema) => { el.dataset.sammlung = id; einbau(el, thema); } }); window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC[S.ic], da: () => true, waehlen: () => waehlen(id) }); }
 const spielt = () => laeuft && !ton.paused && !laeuft.fehlt ? laeuft : null;
 return { auf, waehlen, zuArtikel, still, spiele, spielt, beiTon: malen => extra.push({ malen }), suchwort, bereit, SAMMLUNG };

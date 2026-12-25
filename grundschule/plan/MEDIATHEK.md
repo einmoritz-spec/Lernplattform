@@ -47,6 +47,15 @@ Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im T
 - `film: "1:23"` an einer Karte zeigt Abspielzeichen und Länge (`js/filme.js`).
 - `fremd` ist das Bild für `js/fremdbild.js` (`FREMDBILDER.md`), sonst fehlt der Knopf fürs Arbeitsblatt.
 
+## Beim Bildeinfügen
+
+Wunsch von Moritz (25.12.2026): beim Einfügen eines Fotos nicht nur die Bilder der Plattform, sondern alle Datenbanken zusammen durchsuchen. Das macht `js/bilddatenbanken.js` für den Bildbrowser (`js/bildbrowser.js`), im Arbeitsblatt und im Tafeltool.
+
+- Ordner „Datenbanken“ mit einem Unterordner je Sammlung und deren Gruppen. Zu jeder Art stehen alle Fotos da, nicht nur das erste.
+- Die Suche zeigt zwei Reihen aus den Datenbanken und darunter die Bilder der Plattform. „Alles“, „Plattform“ und „Datenbanken“ grenzen ein. Klexikon und Botanikus antworten aus dem Netz und kommen kurz danach dazu; wer schon scrollt, dem verrutscht nichts.
+- Sammlungen aus `SAMMLUNG` (`js/artenstimmen.js`) sind von selbst dabei. Eine Sammlung mit eigener Oberfläche gibt bei `Mediathek.anmelden` zusätzlich `fotos` an, freiwillig `live` und `mehr` (Felder im Kopf von `js/bilddatenbanken.js`).
+- Test: `tools/test/bilddatenbanken_test.js`.
+
 ## Tierspuren
 
 `daten/arten/spuren.json`: 54 Tiere mit 241 Fotos von Abdrücken, Fraßspuren, Nestern und Bauen, Federn, Kot und Gewöllen. Quelle iNaturalist, gefunden über GBIF (`dynamicProperties`, Feld `evidenceOfPresence`), nur CC BY und CC0. Jedes Foto wurde angesehen; aussortiert sind unklare Bilder und solche, bei denen die Finder selbst zweifelten.

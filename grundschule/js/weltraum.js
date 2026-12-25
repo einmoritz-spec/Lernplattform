@@ -312,7 +312,9 @@ document.addEventListener("keydown", e => {
 }, true);
 
 window.Fremdbild.anmelden({ id: "weltraum", name: "Weltraumbilder", ic: IC.planet, da: () => true, waehlen });
-window.Mediathek.anmelden({ id: "weltraum", name: "Weltraum", titel: "Weltraumbilder", ic: IC.planet, da: thema => thema === THEMA, einbau, zeige: (el, o) => platz.zeige(o.id),
+window.Mediathek.anmelden({ id: "weltraum", mehr: { id: "weltraum", text: "Bei der NASA suchen" },
+  fotos: async () => { const { gruppen, bilder } = await daten(); return { gruppen, bilder: bilder.map(b => ({ titel: b.t, kopf: b.t, kurz: "", g: b.g, auch: "Weltall " + gruppen.filter(g => b.g.includes(g[0])).map(g => g[1]).join(" "), klein: b.klein, gross: b.gross, app: b.gross, fremd: () => alsFremd(b) })) }; },
+   name: "Weltraum", titel: "Weltraumbilder", ic: IC.planet, da: thema => thema === THEMA, einbau, zeige: (el, o) => platz.zeige(o.id),
   karten: async (thema, q) => { const { bilder } = await daten(), w = q.toLowerCase(); return bilder.filter(b => !q || b.t.toLowerCase().includes(w)).map(b => ({ titel: b.t, bild: b.klein, art: b.a || "Foto", dunkel: true, o: { id: b.id }, fremd: () => alsFremd(b) })); } });
 return { THEMA, waehlen, einbau, aufEnglisch, ausSuche };
 })();
