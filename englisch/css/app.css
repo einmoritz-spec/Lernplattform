@@ -1857,8 +1857,8 @@ a.bz-row:hover{background:var(--surface-2)}
 }
 .ar-head > div{min-width:0;max-width:100%}
 /* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
-html:has(.overlay:not([hidden])){overflow:hidden}
-.overlay,.overlay *{overscroll-behavior:contain}
+/* nicht .overlay *{overscroll-behavior:contain}: dann schluckt jede Kachel mit overflow:hidden das Wischen, und die Liste scrollt nicht */
+html:has(.overlay:not([hidden])){overflow:hidden;overscroll-behavior:none}
 
 /* ---------- Schreibheft (neu) */
 .wc-nb{margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none}

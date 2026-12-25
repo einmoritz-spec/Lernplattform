@@ -648,8 +648,8 @@ body[data-fach=gestalten] .unterleiste a{min-height:44px;padding:0 11px}
   .vt-bilder.mittel,.vt-bilder.hoch,.vt-kasten.steckbrief{float:none;width:auto;margin:6px 0 16px}
 }
 /* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
-html:has(.overlay:not([hidden])){overflow:hidden}
-.overlay,.overlay *{overscroll-behavior:contain}
+/* nicht .overlay *{overscroll-behavior:contain}: dann schluckt jede Kachel mit overflow:hidden das Wischen, und die Liste scrollt nicht */
+html:has(.overlay:not([hidden])){overflow:hidden;overscroll-behavior:none}
 /* Passende Arbeitsblatt-Bausteine auf den Themenseiten */
 .vorschlaege{margin:0 0 26px}
 .vs-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
