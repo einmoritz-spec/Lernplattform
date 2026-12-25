@@ -26,7 +26,7 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
     const gr = new Set(d.gruppen.map(g => g[0])), schlecht = d.arten.filter(a => a.fotos.length < 2 || !a.g.length || a.g.some(g => !gr.has(g)) || a.fotos.some(f => !f.w || !/^CC(0| BY 4\.0)$/.test(f.l) || !f.o)
       || a.toene.some(t => !t.w || !t.art || !(t.s > 0) || !/^CC/.test(t.l) || !t.o.startsWith("https://www.inaturalist.org/") || !t.u.startsWith("https://static.inaturalist.org/sounds/"))).map(a => a.name);
     pruefe("Daten: jedes Foto und jeder Ton mit Urheber, Lizenz und Original " + schlecht, !schlecht.length);
-    const leer = await p.evaluate(d => Object.entries(Artenstimmen.SAMMLUNG.tiere.themen).filter(([, g]) => g && !d.arten.some(a => a.g.includes(g))).map(x => x[0]), d); pruefe("jedes Thema öffnet eine gefüllte Gruppe " + leer, !leer.length);
+    const leer = await p.evaluate(d => Object.entries(Artenstimmen.SAMMLUNG.tiere.themen).filter(([, l]) => l && !l.split(",").every(g => d.arten.some(a => a.g.includes(g)))).map(x => x[0]), d); pruefe("jedes Thema öffnet eine gefüllte Gruppe " + leer, !leer.length);
     pruefe("Haustiere: Gruppe ist gewählt, nur Haus- und Hoftiere", await p.getAttribute(E + '[data-g="haustiere"]', "aria-pressed") === "true" && await p.locator(E + ".pfo-chips button").nth(1).getAttribute("data-g") === "haustiere" && await p.locator(E + ".ast-k").count() === d.arten.filter(a => a.g.includes("haustiere")).length);
     await p.locator(E + ".pfo-k", { hasText: "Meerschweinchen" }).click(); await p.waitForSelector(E + ".pfo-buehne img");
     pruefe("Tier ohne Aufnahme: nur Fotos, kein leerer Tonteil", await p.locator(E + ".ast-ton").count() === 0 && !/Keine passende/.test(await p.textContent(E + ".pfo-gross")));

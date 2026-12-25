@@ -24,6 +24,7 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
     pruefe("Wald: ein Bereich, „Alles“ offen, lädt erst beim Hinscrollen", await p.locator('.abschnitt[data-key="mediathek"]').count() === 1 && await offen(p) === "med-alles" && await p.locator(".med-k").count() === 0);
     await hin(p); const teile = await p.locator(".med-k").evaluateAll(l => [...new Set(l.flatMap(k => [...k.querySelectorAll("[data-teil]")].map(x => x.textContent)))]);
     pruefe("„Alles“ mischt Fotos, Bilder, Klexikon und Wörter", ["Foto", "Bild", "Klexikon", "Wort"].every(x => teile.includes(x)));
+    await p.click("#med-alles .pfo-mehr");   // mit Pilzen und Spuren steht das Reh nicht mehr unter den ersten Karten
     pruefe("gleiche Sache, eine Karte: Reh mit Foto, Klexikon, Spur und Bild", (await karte(p, "Reh").locator(".med-teile button").allTextContents()).join() === "Foto,Klexikon,Spur,Bild");
     await karte(p, "Reh").locator("[data-ton]").click(); await p.waitForSelector(".med-ton.an"); pruefe("Stimme spielt auf der Karte", await p.locator(".med-ton.an").count() === 1 && await offen(p) === "med-alles");
     await karte(p, "Reh").locator("[data-blatt]").click(); await p.waitForSelector(".med-k .pfo-plus.an"); pruefe("Foto liegt mit Quelle auf dem Blatt", await p.evaluate(() => { const b = ABSpeicher.aktuell().bs.at(-1); return b.src.startsWith("data:") && !!b.bq.w; }));

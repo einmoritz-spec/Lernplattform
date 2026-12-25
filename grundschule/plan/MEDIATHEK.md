@@ -22,12 +22,17 @@ Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathe
      "sachunterricht/wald": "",   // Wert = Gruppe, die zuerst offen ist, leer = alle
    } },
    ```
+   Sollen neben der offenen Gruppe weitere vorn stehen: `"insekten,entwicklung"`. `hinweis` ist ein Satz, der in der ganzen Sammlung stehen bleibt.
 3. Zeichen in `ZEICHEN` (24 × 24, nur Linien).
-4. `id` in `REIHE` und `RANG` einordnen. `filme`, `wolken`, `verkehrszeichen`, `frueher`, `spuren` und `pilze` stehen schon drin. Soll sie bei einem Thema vorn stehen: `VORN`.
+4. `id` in `REIHE` und `RANG` einordnen. `filme`, `wolken`, `verkehrszeichen`, `frueher` stehen schon drin. Soll sie bei einem Thema vorn stehen: `VORN`.
 
 Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im Tafeltool entstehen daraus von selbst.
 
 **Paare:** Steht dieselbe Art (`latein`, genau gleich geschrieben) in einer Sammlung aus `paar`, zeigt die Großansicht dorthin einen Knopf. `hin` ist seine Aufschrift. Tiere und Vögel nennen `spuren` schon.
+
+**Entwicklungsreihen:** `folge` an einer Tierart (`[[4,"Eier"],[6,"Raupe"],[8,"Puppe"],[0,"Falter"]]`, Zahl = Nummer des Fotos) zeigt in der Großansicht die Stadien nebeneinander. Als Ganzes kommen sie aufs Arbeitsblatt (Bilder ordnen und beschriften) und an die Tafel (mit den Pfeilen blättern). Gibt es zu einem Stadium kein gutes freies Foto, steht `null` statt der Zahl, dann wird die Lücke benannt. Eine Reihe braucht mindestens drei Fotos und die Gruppe `entwicklung`.
+
+**Pilze:** `gift` steht als Warnung auf Kachel, Karte und Großansicht, nur wenn es belegt ist: Giftpilzliste der Deutschen Gesellschaft für Mykologie (dgfm-ev.de) und Bundesinstitut für Risikobewertung (bfr.bund.de). Nie eintragen, dass ein Pilz essbar ist.
 
 ## Sammlung mit eigener Oberfläche (zum Beispiel Filme)
 
@@ -54,4 +59,4 @@ Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json
 
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
