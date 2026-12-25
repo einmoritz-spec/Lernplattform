@@ -5,7 +5,7 @@ Moritz hat aus drei Mockups Variante A gewählt: **Reiter nach Planungsschritt**
 ## Reiter
 | Reiter | Abschnitte |
 |---|---|
-| Sachanalyse | Sachinfo, Steckbriefe, Pflanzenlexikon, Typische Fehler, Wortschatz, Bilder |
+| Sachinfos (Schlüssel `sachanalyse`) | Sachinfos (Schlüssel `sachinfo`), Steckbriefe, Pflanzenlexikon, Typische Fehler, Mediathek |
 | Unterricht | Ausprobieren, Unterrichtsideen, Versuche, Exkursion, Rezepte, Spiele und Methoden, Differenzierung |
 | Zeitschriften | Aus Zeitschriften (Plan: `THEMA_ZEITSCHRIFTEN_PLAN.md`) |
 | Aufgaben & Material | Arbeitsblätter (fertig, nach Klasse), Aufgaben zum Zusammenstellen, Bücher und Medien |

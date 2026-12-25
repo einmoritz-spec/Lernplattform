@@ -236,13 +236,13 @@ const ST=[
  geht:["Bereich wählen statt lange zu scrollen","Mehrere Klassen gleichzeitig filtern","Mit ← / → durch die Bereiche blättern","Ganz rechts „Fachdidaktik“: Grundlagenbeiträge und Praxis aus den Zeitschriften, die zu keinem einzelnen Thema gehören"],k:"← / → wechselt die Bereiche"},
 {g:"Inhalte",id:"thema",ziel:"#/thema/mathe/einmaleins",f:"var(--mathe)",t:"Themenseite",weg:"Fach › Thema",img:"thema",p:[
  [740,140,"Titel und Kurzinfo","Darunter die Klassen und gebündelte Quellen, z. B. der aufklappbare Chip „PIKAS (8)“."],
- [290,291,"Reiter","Das Thema nach Planungsschritten: Sachanalyse (Sachinfo, typische Fehler, Wortschatz, Bilder), Unterricht (Ausprobieren, Ideen, Versuche, Spiele, Differenzierung), Aufgaben & Material (fertige Arbeitsblätter nach Klasse mit Lösung, Aufgaben zum Zusammenstellen, Bücher und Medien) und Einordnung (Lehrplan nach Ländern, Perspektivrahmen, Bildungsstandards, Quellen). ← / → wechselt."],
- [126,472,"Seitenleiste","Die Abschnitte des gewählten Reiters, bei der Sachinfo mit ihren Unterthemen. Mit ‹ einklappbar."],
+ [290,291,"Reiter","Das Thema nach Planungsschritten: Sachinfos (mit typischen Fehlern und Mediathek), Unterricht (Ausprobieren, Ideen, Versuche, Spiele, Differenzierung), Aufgaben & Material (fertige Arbeitsblätter nach Klasse mit Lösung, Aufgaben zum Zusammenstellen, Bücher und Medien) und Einordnung (Lehrplan nach Ländern, Perspektivrahmen, Bildungsstandards, Quellen). ← / → wechselt."],
+ [126,472,"Seitenleiste","Die Abschnitte des gewählten Reiters, bei den Sachinfos mit ihren Unterthemen. Mit ‹ einklappbar."],
  [536,420,"Seitenangaben","Kleine „S.“-Verweise hinter Überschriften öffnen die Fachliteratur im PDF-Leser – direkt an der richtigen Seite, die passende Stelle ist markiert. Beim Überfahren steht, wozu sie gehören – bei Zeitschriften Heft und Beitrag, ein Klick öffnet das Heft an der Seite."],
  [1297,141,"An die Tafel","Öffnet das Thema im Tafeltool – dort Bilder aus den Quellen, Spiele und eigene Arbeitsblätter an die Tafel holen (t)."],
  [1339,141,"Notiz","Einen Zettel genau an diese Stelle heften."],
  [1381,141,"Merken","Thema auf die Merkliste setzen (m öffnet sie)."],
- [900,620,"Sachinfo","Fachlich belegte Hintergründe, ein Block je Unterthema nebeneinander – gelesen wird Block für Block. Auf breiten Bildschirmen drei oder vier Spalten."]],
+ [900,620,"Sachinfos","Fachlich belegte Hintergründe, ein Block je Unterthema nebeneinander – gelesen wird Block für Block. Auf breiten Bildschirmen drei oder vier Spalten."]],
  geht:["Sachanalyse mit Seitenverweis vorbereiten","Im Kopf neben den Büchern: „Grundschulmagazin (n)“ – alle Hefte, aus denen das Thema belegt ist, mit Seiten","Unter „Unterricht“ die Ideen-Gruppe „Aus dem Grundschulmagazin“","Unter „Einordnung“ die Quellen: alle als APA-Literaturverzeichnis zum Kopieren","Bei Sachunterricht-Themen: Steckbriefe als Mini-Browser, Exkursionsaufträge, Versuche","Bienenfreundlich gärtnern: Pflanzenfinder mit Blühkalender – Monat anklicken zeigt, was blüht; Filter nach Licht, Topf, Pollen und Nektar; Sterne sammeln eine Auswahl, Lücken im Blühjahr sind markiert; die Tabelle gibt es als Pop-up"],k:"← / → wechselt die Reiter, ↑ / ↓ springt durch die Abschnitte, < klappt die Seitenleiste ein"},
 {g:"Inhalte",id:"pdfleser",ziel:"#/thema/schulgarten/aussaat-keimung",f:"var(--sg)",t:"PDF-Leser",weg:"Thema › „S.“-Angabe anklicken",img:"pdfleser",p:[
  [168,38,"Buch und Seite","Jede „S.“-Angabe öffnet die Quelle hier im Fenster, direkt an der Seite – auf breiten Bildschirmen als Doppelseite."],
@@ -492,7 +492,7 @@ const ST=[
  [0,32,3,"Fächer ▾","Fachwahl sitzt direkt am Logo."],
  [1,37,2.7,"Fach ▾","Zeigt das aktuelle Fach, Tippen wechselt."],
  [1,24,8.6,"Bereich ▾ und Klassen","Bereiche als Auswahl, Klassen als Knöpfe daneben."],
- [1,50,55,"Reiter","Sachanalyse, Unterricht, Material, Einordnung – bleiben beim Scrollen oben stehen."],
+ [1,50,55,"Reiter","Sachinfos, Unterricht, Material, Einordnung – bleiben beim Scrollen oben stehen."],
  [1,89,60.5,"Abschnitt 1/4 ▾","Die Seitenleiste wird zur Auswahl darunter – wie in Apps."],
  [1,82,15.4,"Tafel, Notiz, Merken","Dieselben Knöpfe wie am Rechner."]],
  geht:["Zettel erscheinen eingeklappt als Ohr","„S.“-Links öffnen im eingebauten PDF-Leser","Menü › Desktop-Ansicht schaltet die große Ansicht ein"]}
@@ -539,7 +539,7 @@ $("#bb").addEventListener("mouseover",e=>{const li=e.target.closest("li[data-p]"
 
 // Wege
 const WEGE=[
- {t:"Spontane Stunde",f:"var(--mathe)",s:[["Fach auf der Startseite wählen","start"],["Klasse oben rechts filtern","fach"],["Thema öffnen, Sachinfo und Unterrichtsideen lesen","thema"],["Aufgaben-Bausteine mit + aufs Blatt legen","aufgaben"],["Mit t an die Tafel","tafel"]]},
+ {t:"Spontane Stunde",f:"var(--mathe)",s:[["Fach auf der Startseite wählen","start"],["Klasse oben rechts filtern","fach"],["Thema öffnen, Sachinfos und Unterrichtsideen lesen","thema"],["Aufgaben-Bausteine mit + aufs Blatt legen","aufgaben"],["Mit t an die Tafel","tafel"]]},
  {t:"Arbeitsblatt bauen",f:"var(--deutsch)",s:[["a drücken, neues Blatt","editor"],["Klasse wählen – Zahlenräume passen sich an","editor"],["Baustein aus der Liste antippen","bausteine"],["Rechts einstellen: Aufbau, Anzahl, Hilfen","editor"],["Lösungen an, als PDF oder Word exportieren","editor"]]},
  {t:"Stunde im Klassenraum",f:"var(--su)",s:[["k drücken, Klasse anlegen","klasse"],["Tagesplan mit Beispieltag beginnen","klasse"],["Anordnung: Arbeitsform und Timer nebeneinander","anordnung"],["v für Vollbild, Timer starten","klasse"]]},
  {t:"Bewegungspause",f:"var(--gest)",s:[["Unterricht gestalten › Klassenleben","klassenleben"],["Filter „bis 5 Min.“ und „Wach“","klassenleben"],["Idee öffnen, Ablauf lesen","idee"],["„An der Tafel zeigen“","idee"]]}];
@@ -549,8 +549,8 @@ $("#wege").addEventListener("click",e=>{const b=e.target.closest("[data-st]");if
 
 // Tasten
 const T=[
- ["←  →","Bereiche wechseln","Blättert in der Unterleiste: Bereiche eines Fachs, Länder im Lehrplan, Unterpunkte bei Unterricht gestalten. Im Thema: die Reiter Sachanalyse, Unterricht, Material, Einordnung. In Ideen und Zeitschriften: nächster Eintrag.","Überall mit Unterleiste",["ArrowLeft","ArrowRight"]],
- ["↑  ↓","Seitenleiste","Springt durch die Abschnitte der Seitenleiste, z. B. von Sachinfo zu Aufgaben.","Themen, Lehrplan, Klassenleben",["ArrowUp","ArrowDown"]],
+ ["←  →","Bereiche wechseln","Blättert in der Unterleiste: Bereiche eines Fachs, Länder im Lehrplan, Unterpunkte bei Unterricht gestalten. Im Thema: die Reiter Sachinfos, Unterricht, Material, Einordnung. In Ideen und Zeitschriften: nächster Eintrag.","Überall mit Unterleiste",["ArrowLeft","ArrowRight"]],
+ ["↑  ↓","Seitenleiste","Springt durch die Abschnitte der Seitenleiste, z. B. von Sachinfos zu Typische Fehler.","Themen, Lehrplan, Klassenleben",["ArrowUp","ArrowDown"]],
  ["Strg ←→","Fach wechseln","Wechselt die Reiter der Kopfzeile: Mathematik, Deutsch, Sachunterricht …","Überall",[]],
  ["Esc","Zurück","Schließt offene Fenster, sonst eine Ebene zurück – vom Thema zum Bereich, vom Bereich zum Fach.","Überall",["Escape"]],
  ["f","Suche","Öffnet die große Suche über allen Inhalten. Im PDF-Leser: sucht im Dokument.","Überall",["f"]],
@@ -583,7 +583,7 @@ document.addEventListener("keydown",e=>{
 
 // Ich will
 const W=[
- ["Ein Thema für morgen vorbereiten","Startseite › Fach › Bereich › Thema; Sachinfo, Ideen, Differenzierung","thema"],
+ ["Ein Thema für morgen vorbereiten","Startseite › Fach › Bereich › Thema; Sachinfos, Ideen, Differenzierung","thema"],
  ["Nur Themen für Klasse 3 sehen","Klassenfilter oben rechts in der Unterleiste","fach"],
  ["Mein Bundesland einstellen","Knopf neben dem Logo; Menü › Einstellungen für mehrere Länder","start"],
  ["Den Lehrplan nachlesen","Menü › Lehrplan; Fassung 2026/2010 umschaltbar, PDF an der Seite","lehrplan"],

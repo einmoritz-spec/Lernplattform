@@ -32,11 +32,12 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
 const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", mediathek: "Mediathek", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
+const ABSCHNITT_NAME = { sachinfo: "Sachinfos", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", mediathek: "Mediathek", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
   blaetter: "Arbeitsblätter", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
-/* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
+/* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter.
+   Der Schlüssel "sachanalyse" bleibt: Der zuletzt gewählte Reiter ist darunter gespeichert */
 const THEMA_REITER = [
-  ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek"]],
+  ["sachanalyse", "Sachinfos", ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek"]],
   ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
   ["hefte", "Zeitschriften", ["zeitschriften"]],
   ["material", "Aufgaben & Material", ["blaetter", "aufgaben", "medien"]],
