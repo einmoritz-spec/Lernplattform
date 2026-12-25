@@ -14,20 +14,25 @@ Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathe
 
 ## Neue Sammlung mit Fotos oder Tönen
 
-1. Datei `daten/arten/<id>.json` im Format aus dem Kopf von `js/artenstimmen.js`. Ohne Töne: `toene: []`. `was` am Foto sagt, was es zeigt („Trittsiegel“, „Raupe“). Jedes Foto braucht Urheber, Lizenz und Original. `kx` ist der genaue Titel des Klexikon-Artikels, falls es einen gibt; danach `python3 tools/klexikon.py`.
+1. Datei `daten/arten/<id>.json` im Format aus dem Kopf von `js/artenstimmen.js`. Ohne Töne: `toene: []`. `was` am Foto sagt, was es zeigt („Trittsiegel“, „Raupe“). Jedes Foto braucht Urheber, Lizenz und Original. Zeigen die Fotos einer Art Verschiedenes, bekommt jedes sein eigenes `g` (Gruppen): In der Gruppe „Federn“ steht dann die Feder vorn, nicht der Abdruck. „was“ steht auf der Kachel und wird von der Suche gefunden. `kx` ist der genaue Titel des Klexikon-Artikels, falls es einen gibt; danach `python3 tools/klexikon.py`.
 2. Eintrag in `SAMMLUNG` (`js/artenstimmen.js`):
 
    ```js
-   spuren: { reiter: "Spuren", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
+   spuren: { reiter: "Spuren", teil: "Spur", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
      "sachunterricht/wald": "",   // Wert = Gruppe, die zuerst offen ist, leer = alle
    } },
    ```
+   Sollen neben der offenen Gruppe weitere vorn stehen: `"insekten,entwicklung"`. `hinweis` ist ein Satz, der in der ganzen Sammlung stehen bleibt.
 3. Zeichen in `ZEICHEN` (24 × 24, nur Linien).
-4. `id` in `REIHE` und `RANG` einordnen. `filme`, `wolken`, `verkehrszeichen`, `frueher`, `spuren` und `pilze` stehen schon drin. Soll sie bei einem Thema vorn stehen: `VORN`.
+4. `id` in `REIHE` und `RANG` einordnen. `filme`, `wolken`, `verkehrszeichen`, `frueher` stehen schon drin. Soll sie bei einem Thema vorn stehen: `VORN`.
 
 Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im Tafeltool entstehen daraus von selbst.
 
 **Paare:** Steht dieselbe Art (`latein`, genau gleich geschrieben) in einer Sammlung aus `paar`, zeigt die Großansicht dorthin einen Knopf. `hin` ist seine Aufschrift. Tiere und Vögel nennen `spuren` schon.
+
+**Entwicklungsreihen:** `folge` an einer Tierart (`[[4,"Eier"],[6,"Raupe"],[8,"Puppe"],[0,"Falter"]]`, Zahl = Nummer des Fotos) zeigt in der Großansicht die Stadien nebeneinander. Als Ganzes kommen sie aufs Arbeitsblatt (Bilder ordnen und beschriften) und an die Tafel (mit den Pfeilen blättern). Gibt es zu einem Stadium kein gutes freies Foto, steht `null` statt der Zahl, dann wird die Lücke benannt. Eine Reihe braucht mindestens drei Fotos und die Gruppe `entwicklung`.
+
+**Pilze:** `gift` steht als Warnung auf Kachel, Karte und Großansicht, nur wenn es belegt ist: Giftpilzliste der Deutschen Gesellschaft für Mykologie (dgfm-ev.de) und Bundesinstitut für Risikobewertung (bfr.bund.de). Nie eintragen, dass ein Pilz essbar ist.
 
 ## Sammlung mit eigener Oberfläche (zum Beispiel Filme)
 
@@ -39,6 +44,19 @@ Knopf, Karten, Suche, Großansicht, Bildbrowser im Arbeitsblatt und Auswahl im T
 - `karten` liefert ohne `q` die Auswahl zum Thema und mit `q` die Treffer. Fehler dürfen fliegen, dann fehlt nur diese Sammlung.
 - `fremd` ist das Bild für `js/fremdbild.js` (`FREMDBILDER.md`), sonst fehlt der Knopf fürs Arbeitsblatt.
 
+## Tierspuren
+
+`daten/arten/spuren.json`: 54 Tiere mit 241 Fotos von Abdrücken, Fraßspuren, Nestern und Bauen, Federn, Kot und Gewöllen. Quelle iNaturalist, gefunden über GBIF (`dynamicProperties`, Feld `evidenceOfPresence`), nur CC BY und CC0. Jedes Foto wurde angesehen; aussortiert sind unklare Bilder und solche, bei denen die Finder selbst zweifelten.
+
+## Bäume, Obst und Gemüse
+
+Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json`, Format im Kopf von `js/pflanzenfotos.js`. Jede Pflanze hat Fotos nach Teilen (Blatt, Blüte, Frucht, Rinde, ganze Pflanze).
+
+- Einem Thema zuordnen: in `THEMEN` (`js/pflanzenfotos.js`) `FEST.baum`, `FEST.strauch`, `FEST.obst` oder `FEST.gemuese` eintragen. `#baum/rinde` öffnet gleich die Rinde.
+- Von Botanikus stehen nur Pfade in der Datei, nie die Fotos selbst. Sie erscheinen nur auf freigeschalteten Geräten.
+- Pl@ntNet erlaubt das Auslesen im Browser nicht. Aufs Blatt und an die Tafel gehen diese Fotos über `plantnet.js` im privaten Repo.
+- Die genaue Fassung der Lizenz nennt Pl@ntNet bei GBIF nicht, deshalb steht dort nur „CC BY-SA“.
+
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`.
