@@ -616,7 +616,7 @@ def md(text):
     def steckbrief(kopf, zeilen):
         m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
         name, beleg = m.group(1).strip(), m.group(2).strip()
-        bild = gruppe = art = latein = bildtitel = ""
+        bild = gruppe = art = latein = bildtitel = foto = foto_url = ""
         daten, absatz = [], ""
         for z in zeilen:
             mz = re.match(r"^([^:]{1,40}):\s*(.*)$", z.strip())
@@ -629,6 +629,7 @@ def md(text):
             elif k == "Art": art = v
             elif k == "Latein": latein = v
             elif k == "bildtitel": bildtitel = v
+            elif k == "foto": foto, _, foto_url = (x.strip() for x in v.partition("|"))   # Nachweis: „Urheber, Lizenz, Fundort | Adresse“
             elif v: daten.append((k, v))
         img = kl = ""
         for i, b_ in enumerate([x.strip() for x in bild.split(",") if x.strip()]):
@@ -663,10 +664,10 @@ def md(text):
         masse = [list(webp_groesse(ROOT / "bilder" / x.strip())) for x in bild.split(",") if x.strip()]
         STECK_AKT.append({"id": sid, "masse": masse, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
                           "bilder": [x.strip() for x in bild.split(",") if x.strip()],
-                          "felder": [[k, re.sub(r"\s*\[\[[^\]]*\]\]", "", v)] for k, v in daten], "text": re.sub(r"\s*\[\[[^\]]*\]\]", "", absatz),
+                          "felder": [[k, re.sub(r"\s*\[\[[^\]]*\]\]", "", v)] for k, v in daten], "text": re.sub(r"\s*\[\[[^\]]*\]\]", "", absatz), **({"fotos": [foto]} if foto else {}),
                           "quelle": (_werke().get(mq.group(1), {}).get("kurz", mq.group(1)) + " S. " + mq.group(2)) if mq else ""})
         steck_puffer.append((gruppe, h, {"id": sid, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
-            "bilder": [{"src": "bilder/" + x.strip(), "titel": (bildtitel if i == 0 and bildtitel else ""), "b": m_[0], "h": m_[1]}
+            "bilder": [{"src": "bilder/" + x.strip(), "titel": (bildtitel if i == 0 and bildtitel else ""), "b": m_[0], "h": m_[1], **({"foto": foto, "url": foto_url} if foto and i == 0 else {})}
                        for i, (x, m_) in enumerate(zip([x for x in bild.split(",") if x.strip()], masse))],
             "felder": [[k, inline(v)] for k, v in daten], "text": inline(absatz), "beleg": inline(beleg)}))
 
