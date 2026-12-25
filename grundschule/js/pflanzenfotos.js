@@ -2,7 +2,7 @@
    Gesucht wird über den Worker (Hefte.holen → /grundschule/pflanzenfotos, siehe botanikus.js im privaten Repo), die Fotos selbst
    kommen direkt von botanikus.de. Nichts davon liegt im Repo: Das Urheberrecht bleibt beim Fotografen, Schulen dürfen die
    Bilder für rein schulische Zwecke kostenlos verwenden. Ohne Freischaltung führt die Suche auf die Seite selbst.
-   Drei Einstiege mit derselben Oberfläche (flaeche): im Reiter „Pflanzen“ auf den Themenseiten (einbau, THEMEN, js/natur.js), als Fenster
+   Drei Einstiege mit derselben Oberfläche (flaeche): im Reiter „Pflanzen“ auf den Themenseiten (einbau, THEMEN, js/mediathek.js), als Fenster
    aus den Steckbriefen von Pflanzen (auf, js/artenbrowser.js) und beim Einfügen eines Bilds im Arbeitsblatt und in der Tafelkarte „Bild“ (waehlen).
    Aufs Arbeitsblatt und an die Tafel kommt ein Foto über js/fremdbild.js: eingebettet und mit Quelle. Der Worker reicht es dafür
    durch (/grundschule/pflanzenfotos/bild), weil botanikus.de anderen Seiten das Auslesen nicht erlaubt.
@@ -418,7 +418,7 @@ function auf(o = {}) {
 /* Foto aussuchen, für Arbeitsblatt und Tafel → Bild wie in js/fremdbild.js oder null */
 const waehlen = () => new Promise(ok => { auf({ nimmt: b => { beiZu = null; fenster.el.hidden = true; ok(b); } }); beiZu = () => ok(null); });
 
-/* ---------- Auf der Themenseite, eine Fläche in js/natur.js ---------- */
+/* ---------- Auf der Themenseite, eine Fläche in js/mediathek.js ---------- */
 let platz = null;
 function einbau(el, thema) {
   platz = flaeche(el, true);
@@ -450,5 +450,15 @@ function suchwort(a) {
   return /[×]|\bx\b/.test(a.latein) ? w[0] : w.slice(0, 2).join(" ");
 }
 window.Fremdbild.anmelden({ id: "pflanzenfotos", name: "Pflanzenfotos", ic: IC.foto, da: frei, waehlen });
+/* Karten für die gemeinsame Übersicht und Suche: je Vorschlag das erste Foto, nur auf freigeschalteten Geräten */
+async function karten(thema, q) {
+  if (!frei()) return [];
+  const karte = (t, name) => t && { titel: name || namen(t).haupt, bild: t.bilder[0].klein, art: "Foto", o: { q: t.latein.split(" (")[0], name: name || namen(t).haupt }, fremd: () => alsFremd(t, t.bilder[0]) };
+  if (q) { let d = await hole(q); if (!d.treffer.length && mitStrich(q)) d = await hole(mitStrich(q)); return ordnen(d.treffer, q).slice(0, 12).map(t => karte(t)); }
+  const l = await Promise.all(vorschlaege(thema).slice(0, 6).map(([n, s]) => hole(s).then(d => { const k = karte(ordnen(d.treffer, n)[0], n); return k && { ...k, o: { q: s, name: n } }; }).catch(() => null)));
+  return l.filter(Boolean);
+}
+const PFLANZE_IC = '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 13c0-4.2-2.8-6.6-7.5-6.8C4.5 10.6 7.2 13 12 13z"/><path d="M12 10.5c0-3.6 2.5-6.2 7.5-6.5 0 4.6-2.7 6.9-7.5 6.5z"/></svg>';
+window.Mediathek.anmelden({ id: "pflanzen", name: "Pflanzen", titel: "Pflanzenfotos", ic: PFLANZE_IC, da: thema => thema in THEMEN, einbau, karten, zeige: (el, o, thema) => platz.start({ ...o, thema }) });
 return { auf, waehlen, einbau, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
 })();
