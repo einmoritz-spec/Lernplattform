@@ -39,7 +39,7 @@ const klexikon = u => {
 
   const teil1 = (async () => {
     const [p] = await kontext(); await blattMitBild(p);
-    pruefe("Datenbanken stehen gleich hinter den Themen", (await p.locator(".bb-baum .bb-name").allTextContents())[1] === "Datenbanken" && await p.locator(".bb-fremd").count() === 0);
+    pruefe("Datenbanken stehen gleich hinter den Themen", (await p.locator(".bb-baum .bb-name").allTextContents())[1] === "Datenbanken" && await p.locator('[data-fremd]:not([data-fremd="meine"])').count() === 0);
     await suche(p, "Reh"); let t = await titel(p);
     pruefe("Suche: Reh aus zwei Sammlungen und von der Plattform auf einer Seite", t[0] === "Reh" && t.some(x => /Abdruck/.test(x)) && await zahl(p, "app") > 0 && await p.locator(".bb-ug").count() > 1);
     await suche(p, "Eiche"); t = await titel(p); pruefe("„Eiche“ zeigt vorn Eichen, nicht Eichhörnchen oder Blindschleichen: " + t[0], /[Ee]iche\b/.test(t[0]) && !t.some(x => /Blind/.test(x)));

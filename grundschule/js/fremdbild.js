@@ -11,6 +11,7 @@
    hole() muss die Bilddaten selbst liefern: Erlaubt die fremde Seite das Auslesen nicht (CORS), über den Worker im privaten Repo.
    Meldet sich die Sammlung einmal an, steht sie beim Bildeinfügen im Arbeitsblatt und in der Tafelkarte „Bild“ von selbst zur Wahl:
      Fremdbild.anmelden({ id, name, ic: SVG, da: () => bool, waehlen: () => Promise<f | null> })
+   drin: () => bool (freiwillig) = steht im Bildbrowser schon als Ordner, dort also kein eigener Knopf
    Plan und Beispiel: plan/FREMDBILDER.md, js/pflanzenfotos.js */
 window.Fremdbild = (() => {
 "use strict";

@@ -34,6 +34,7 @@
     return FAECHER[f] ? f : '';
   };
   const HEFTE = 'lernplattform:hefte'; // Schlüssel für die Zeitschrifteninhalte: bleibt auf dem Gerät (gemeinsam/hefte.js)
+  const NURHIER = [HEFTE, 'lernplattform:meinefotos']; // ebenso die Verbindung zur eigenen Foto-Website (grundschule/js/meinefotos.js)
   const gesperrt = () => { try { const f = localStorage.getItem(SPERRE) || ''; return FAECHER[f] ? f : ''; } catch { return ''; } };
 
   /* ---------- Kodieren ---------- */
@@ -154,8 +155,8 @@
     window.Zusammen?.alleSichern?.(); await window.ABSpeicher?.fluss?.();
     const offen = window.Speicherwache?.offen?.() || [];
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MELDEN) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
-    for (const [k, v] of Object.entries(window.Zusammen?.ungespeichert?.() || {})) if (k !== SPERRE && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MELDEN) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = v;
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && !NURHIER.includes(k) && !k.startsWith(SYNC) && !k.startsWith(MELDEN) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (const [k, v] of Object.entries(window.Zusammen?.ungespeichert?.() || {})) if (k !== SPERRE && !NURHIER.includes(k) && !k.startsWith(SYNC) && !k.startsWith(MELDEN) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = v;
     const dbs = [];
     for (const name of (await dbNamen()).filter((n) => (!fach || inFach(fach, n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
       const d = await dbLesen(name).catch(() => null);
@@ -269,12 +270,12 @@
     // Beobachtungen: bleiben, wenn die Sicherung keine enthält oder dieselben (gleiche Schlüsselkennung) – Einträge hier sind dann nie älter
     const kid = (t) => { try { return JSON.parse(t).kid; } catch { return null; } }, hierK = localStorage.getItem(BEOB + 'k'), dortK = d.localStorage[BEOB + 'k'];
     const beobBleibt = !!hierK && (!dortK || kid(hierK) === kid(dortK));
-    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k === HEFTE || k?.startsWith(SYNC) || k?.startsWith(MELDEN) || k?.startsWith(MERKER) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
+    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (NURHIER.includes(k) || k?.startsWith(SYNC) || k?.startsWith(MELDEN) || k?.startsWith(MERKER) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
     const lsSetzen = () => {
       if (fach) {
         for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
       } else localStorage.clear();
-      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k === HEFTE || k.startsWith(SYNC) || k.startsWith(MELDEN) || k.startsWith(MERKER) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || NURHIER.includes(k) || k.startsWith(SYNC) || k.startsWith(MELDEN) || k.startsWith(MERKER) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
       if (nur) localStorage.setItem(SPERRE, nur);
       if (fest && fest !== '[]') localStorage.setItem(ZETTEL_FEST, fest);
       for (const [k, v] of Object.entries(geraet)) localStorage.setItem(k, v);

@@ -9,7 +9,7 @@
   const moeglich = 'serviceWorker' in navigator && 'caches' in window && /^https?:$/.test(location.protocol);
   const json = (d) => new Response(typeof d === 'string' ? d : JSON.stringify(d), { headers: { 'Content-Type': 'application/json' } });
   const melden = () => navigator.serviceWorker.controller?.postMessage('hefte-neu');
-  const holen = (pfad, s) => fetch(server() + '/' + pfad, { headers: { Authorization: 'Bearer ' + s }, cache: 'no-store' });
+  const holen = (pfad, s, o = {}) => fetch(server() + '/' + pfad, { cache: 'no-store', ...o, headers: { Authorization: 'Bearer ' + s, ...o.headers } });
 
   /* Liste der geschützten Dateien erneuern, wenn es eine neue gibt */
   async function liste(s) {
@@ -60,5 +60,5 @@
     // neue Inhalte gleich bei diesem Start zeigen; bei langsamem Netz nicht warten (dann ab dem nächsten Start)
     else await Promise.race([liste(s).catch(() => { }), new Promise((ok) => setTimeout(ok, 1500))]);
   })();
-  window.Hefte = { frei: () => !!lies(), holen: (pfad) => holen(pfad, lies()), oeffnen, sperren, bereit };
+  window.Hefte = { frei: () => !!lies(), holen: (pfad, o) => holen(pfad, lies(), o), adresse: (pfad) => server() + '/' + pfad, oeffnen, sperren, bereit };
 })();

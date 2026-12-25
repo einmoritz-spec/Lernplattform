@@ -56,6 +56,17 @@ Wunsch von Moritz (25.12.2026): beim Einfügen eines Fotos nicht nur die Bilder 
 - Sammlungen aus `SAMMLUNG` (`js/artenstimmen.js`) sind von selbst dabei. Eine Sammlung mit eigener Oberfläche gibt bei `Mediathek.anmelden` zusätzlich `fotos` an, freiwillig `live` und `mehr` (Felder im Kopf von `js/bilddatenbanken.js`).
 - Test: `tools/test/bilddatenbanken_test.js`.
 
+## Meine Fotos
+
+Wunsch von Moritz (25.12.2026): die eigene Foto-Website („natur“) mit Passwort verknüpfen und alle Fotos von dort per Suche und Filter einfügen. App: `js/meinefotos.js`, Worker: `meinefotos.js` im privaten Repo, an der Foto-Website selbst ist nichts geändert.
+
+- Verbunden wird einmal je Gerät, nur auf freigeschalteten Geräten und nur mit dem Besitzer-Passwort (der Gästecode reicht nicht). Das Passwort wird nirgends gespeichert. Auf dem Gerät liegen zwei Zufallswerte (`lernplattform:meinefotos`), die nur lesen können; sie gehen nicht in Sicherung oder Sync.
+- `eigen: true` bei `Mediathek.anmelden` macht daraus einen eigenen Ordner neben den „Datenbanken“ statt eines Unterordners, `sieb` nennt die Filter, je Bild stehen die Werte in `f`.
+- Auf dem Blatt gilt ein Foto als „Selbst gemacht“ (`{ a: "eigen" }`), es steht also keine Quelle darunter. Adressen mit Zugang (`?b=…`) dürfen nie in ein Blatt oder in `gsp.…`, dafür gibt es `src`.
+- Ausgeblendete Fotos, Papierkorb, Originaldateien, Aufnahmeort (GPS) und Geschichten gibt der Worker nicht heraus.
+- Kommen auf der Foto-Website Bereiche oder Lebensräume dazu, `BEREICH` und `RAUM` im Worker und `BEREICHE` in der App ergänzen.
+- Test: `tools/test/meinefotos_test.js`.
+
 ## Tierspuren
 
 `daten/arten/spuren.json`: 54 Tiere mit 241 Fotos von Abdrücken, Fraßspuren, Nestern und Bauen, Federn, Kot und Gewöllen. Quelle iNaturalist, gefunden über GBIF (`dynamicProperties`, Feld `evidenceOfPresence`), nur CC BY und CC0. Jedes Foto wurde angesehen; aussortiert sind unklare Bilder und solche, bei denen die Finder selbst zweifelten.
