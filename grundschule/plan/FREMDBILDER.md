@@ -37,5 +37,5 @@ Wunsch von Moritz (25.12.2026): überall kleine Symbole ohne Beschriftung oben r
 
 - `<span class="bild-kn">${Fremdbild.knoepfe(name, { tafel: "data-tafel", blatt: "data-nimm", an })}</span>` in das Element mit dem Bild setzen (`position: relative`).
 - `Fremdbild.knopfTut(k, async () => …)` sperrt das Symbol, solange etwas läuft, `Fremdbild.knopfDrauf(k)` zeigt den Haken. Ein Tipp auf den Haken öffnet das Arbeitsblatt.
-- `Fremdbild.anBild(img, kn)` setzt die Symbole auf die Ecke des sichtbaren Bilds, wenn es seine Fläche nicht ausfüllt.
+- `Fremdbild.anBild(img, kn)` setzt die Symbole auf die Ecke des sichtbaren Bilds, wenn es seine Fläche nicht ausfüllt. In der Großansicht (`.pfo-buehne`) liegen danach auch Pfeile, Zähler und Quelle auf dem Bild. Um das Bild kommt kein dunkler Kasten (Wunsch von Moritz, 25.12.2026).
 - Beim Aussuchen eines Bilds (`nimmt`) bleibt es beim beschrifteten Knopf „Einfügen“.

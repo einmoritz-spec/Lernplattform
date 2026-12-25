@@ -199,7 +199,7 @@ function gross(i) {
     <aside class="pfo-seite"><button type="button" class="pfo-zurueck">${IC.links}Alle Bilder</button>
       <h3${en}>${esc(b.t)}</h3>${b.x ? `<p class="wr-text"${en}>${esc(b.x)}</p>` : ""}<p>${b.a ? esc(b.a) + ". " : ""}Bild: ${esc(b.w)}</p>
       <div class="pfo-tun">${nimmt && aufsBlattGeht(b) ? `<button type="button" class="knopf pfo-haupt" data-nimm="${i}">${IC.blatt}<span>Einfügen</span></button>` : ""}${aufsBlattGeht(b) ? "" : '<p class="wr-hin">Aufs Arbeitsblatt geht dieses Bild auf freigeschalteten Geräten.</p>'}<button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" href="${esc(b.link)}" target="_blank" rel="noopener noreferrer">${IC.raus}Bei der NASA öffnen</a></div></aside>`;
-  g.hidden = false; $(".pfo").classList.add("mit-gross"); if (!nimmt) Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn"));
+  g.hidden = false; $(".pfo").classList.add("mit-gross"); Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn"));
   /* das kleine Bild steht sofort da, das große ersetzt es, sobald es geladen ist */
   const img = $(".pfo-buehne img"), v = new Image(); v.referrerPolicy = "no-referrer"; v.onload = () => { if (img.isConnected) { img.src = b.gross; $(".pfo-buehne").classList.remove("fehlt"); } }; v.src = b.gross;
 }

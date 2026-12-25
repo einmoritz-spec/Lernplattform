@@ -54,16 +54,18 @@
 /* Großansicht: Foto links, Angaben und weitere Fotos rechts */
 .pfo.mit-gross>.pfo-inhalt{display:none}
 .pfo-gross{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:minmax(0,1fr)}
-.pfo-buehne{position:relative;min-height:0;background:#14171d;touch-action:pan-y pinch-zoom}
-.pfo-buehne img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.pfo-fehlt{display:none;position:absolute;inset:0;place-content:center;color:#d5d9e0;font-size:15px}
+/* Kein dunkler Kasten um das Foto: Es sitzt oben, clip-path rundet genau das sichtbare Bild ab, und Pfeile, Zähler und Quelle liegen auf dem Bild (Abstände --bo usw. aus Fremdbild.anBild) */
+.pfo-buehne{position:relative;min-height:0;margin:14px 0 14px 14px;--ecke:14px;--be:14px 14px 0 0;touch-action:pan-y pinch-zoom}
+.pfo-buehne img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 0%;clip-path:inset(var(--bo,0px) var(--br,0px) var(--bu,0px) var(--bl,0px) round var(--ecke))}
+.pfo-buehne .bild-kn{border-radius:var(--ecke) var(--ecke) 0 0}
+.pfo-fehlt{display:none;position:absolute;inset:0;place-content:center;border-radius:14px;background:var(--flaeche);color:var(--grau);font-size:15px}
 .pfo-buehne.fehlt img{visibility:hidden}
 .pfo-buehne.fehlt .pfo-fehlt{display:grid}
-.pfo-pf{position:absolute;top:50%;display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:rgba(20,24,32,.6);color:#fff}
+.pfo-pf{position:absolute;top:calc(50% + (var(--bo,0px) - var(--bu,0px))/2);display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:rgba(20,24,32,.6);color:#fff}
 .pfo-pf:hover{background:rgba(20,24,32,.88)}
-.pfo-pf.l{left:14px}.pfo-pf.r{right:14px}
+.pfo-pf.l{left:calc(var(--bl,0px) + 14px)}.pfo-pf.r{right:calc(var(--br,0px) + 14px)}
 .pfo-pf svg{width:24px;height:24px}
-.pfo-nr{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:3px 11px;border-radius:12px;background:rgba(20,24,32,.68);color:#fff;font-size:13px;font-weight:700}
+.pfo-nr{position:absolute;left:calc(50% + (var(--bl,0px) - var(--br,0px))/2);bottom:calc(var(--bu,0px) + 14px);transform:translateX(-50%);padding:3px 11px;border-radius:12px;background:rgba(20,24,32,.68);color:#fff;font-size:13px;font-weight:700}
 .pfo-seite{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:14px 20px 20px;scrollbar-width:thin}
 .pfo-zurueck{display:flex;align-items:center;gap:4px;align-self:flex-start;height:36px;margin:0 0 10px -6px;padding:0 10px 0 4px;border-radius:9px;color:var(--akzent);font-size:14.5px;font-weight:700;flex:none}
 .pfo-zurueck:hover{background:var(--akzent-hell)}
@@ -131,6 +133,7 @@ html.bk-ganz .pfo-plus i{--hell-dunkel:blur(16px) url(#bk-deckend) grayscale(1) 
 .pfo.ein .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 .pfo.ein .pfo-leer{min-height:0}
 .pfo.ein .pfo-gross{flex:none;height:440px;grid-template-columns:minmax(0,1fr) 300px}
+.pfo.ein .pfo-buehne{margin:0 0 18px 18px}
 .pfo.ein .pfo-buehne img{cursor:zoom-in}
 .pfo.ein .pfo-fuss{padding:10px 18px}
 
@@ -142,6 +145,7 @@ html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
   .pfo-chips::-webkit-scrollbar{display:none}
   .pfo-chips button{height:38px;border-radius:19px}
   .pfo-gross{grid-template-columns:1fr;grid-template-rows:minmax(0,54%) minmax(0,1fr)}
+  .pfo-buehne{margin:0 16px}
   .pfo-streifen{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}
   .pfo .knopf{height:44px}
   .pfo-zurueck{position:sticky;top:-14px;z-index:1;height:44px;background:var(--karte)}
@@ -150,6 +154,7 @@ html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
 @media (max-width:900px){
   .pfo.ein{height:auto;border-radius:16px;padding-top:0}
   .pfo.ein .pfo-gross{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:min(56vw,400px) auto}
+  .pfo.ein .pfo-buehne{margin:0 16px}
   .pfo.ein .pfo-seite{overflow:visible;min-width:0}
   .pfo.ein .pfo-zurueck{position:static}
   .pfo.ein .pfo-streifen{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76px;overflow-x:auto;padding:4px;margin:16px -4px 0}

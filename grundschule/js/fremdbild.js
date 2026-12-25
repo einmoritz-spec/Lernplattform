@@ -93,17 +93,18 @@ async function knopfTut(k, tun) {
   try { await tun(); } catch (e) { console.error(e); k.dataset.tip = "Hat nicht geklappt, noch einmal versuchen"; }
   k.disabled = false; k.classList.remove("laeuft"); if (aktiv && k.isConnected && document.activeElement === document.body) k.focus({ preventScroll: true });
 }
-/* Knöpfe in die Ecke des sichtbaren Bilds setzen, wenn es seine Fläche nicht ausfüllt (object-fit: contain) */
+/* Knöpfe in die Ecke des sichtbaren Bilds setzen, wenn es seine Fläche nicht ausfüllt (object-fit: contain). Die Abstände zum Rand stehen als --bo, --br, --bu, --bl am Kasten;
+   in der Großansicht richten sich danach auch Pfeile, Zähler und Quelle. kn darf fehlen */
 function anBild(img, kn) {
   const setze = () => {
-    const w = img.naturalWidth, h = img.naturalHeight, ort = kn.offsetParent; if (!w || !h || !ort || !img.clientWidth) return;
+    const w = img.naturalWidth, h = img.naturalHeight, ort = (kn || img).offsetParent; if (!w || !h || !ort || !img.clientWidth) return;
     const s = getComputedStyle(img), z = x => parseFloat(s[x]) || 0, r = img.getBoundingClientRect(), o = ort.getBoundingClientRect();
     const b = r.width - z("paddingLeft") - z("paddingRight"), hh = r.height - z("paddingTop") - z("paddingBottom"), m = Math.min(b / w, hh / h);
-    const dx = (b - w * m) / 2, dy = (hh - h * m) / 2, setz = (n, x) => kn.style.setProperty(n, Math.max(0, x) + "px");   // Abstände des sichtbaren Bilds zum Rand, css/pflanzenfotos.css rechnet damit
-    setz("--br", o.right - r.right + z("paddingRight") + dx); setz("--bl", r.left - o.left + z("paddingLeft") + dx); setz("--bo", r.top - o.top + z("paddingTop") + dy);
-    const e = dx < 1 && dy < 1 ? Math.max(...[img, img.parentElement].map(x => parseFloat(getComputedStyle(x).borderTopLeftRadius) || 0)) : 0; kn.style.setProperty("--be", `${e}px ${e}px 0 0`);
+    const lage = s.objectPosition.split(" ").map(x => /%$/.test(x) ? parseFloat(x) / 100 : .5), fx = b - w * m, fy = hh - h * m, dx = fx * lage[0], dy = fy * lage[1], setz = (n, x) => ort.style.setProperty(n, Math.max(0, x) + "px");
+    setz("--br", o.right - r.right + z("paddingRight") + fx - dx); setz("--bu", o.bottom - r.bottom + z("paddingBottom") + fy - dy); setz("--bl", r.left - o.left + z("paddingLeft") + dx); setz("--bo", r.top - o.top + z("paddingTop") + dy);
+    const e = fx < 2 && fy < 2 ? Math.max(...[img, img.parentElement].map(x => parseFloat(getComputedStyle(x).borderTopLeftRadius) || 0)) : 0; ort.style.setProperty("--be", `${e}px ${e}px 0 0`);
   };
-  img.addEventListener("load", setze); const b = new ResizeObserver(setze); b.observe(img); b.observe(kn.parentElement);
+  img.addEventListener("load", setze); const b = new ResizeObserver(setze); b.observe(img); b.observe((kn || img).parentElement);
 }
 
 /* ---------- Sammlungen ---------- */

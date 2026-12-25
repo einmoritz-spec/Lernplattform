@@ -9,7 +9,6 @@
 .wr-kopf p{margin:3px 0 0;font-size:14px;color:var(--grau)}
 .pfo-seite .wr-text{font-size:15.5px;color:var(--tinte)}
 .pfo-seite .wr-hin{flex-basis:100%;margin:0}
-.wr .pfo-buehne{background:#0b0d12}
 @media (max-width:600px){
   .pfo.wr.ein.mit-gross .pfo-kopf{display:none}
 }
