@@ -193,6 +193,7 @@ function thema(el, t) {
   });
   inp?.addEventListener("input", zeichne);
   zeichne();
+  return { zeige: wort => { gr = ""; el.querySelectorAll(".wbm-gr button").forEach((x, i) => x.classList.toggle("an", !i)); offen = WS.findIndex(w => w.w === wort); zeichne(); raster.querySelector(".wbm-k.auf")?.scrollIntoView({ block: "nearest" }); } };
 }
 
 /* ---------- Gesamtbrowser (Burger): dasselbe schlanke Raster über alle Fächer ---------- */

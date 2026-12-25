@@ -53,6 +53,18 @@
    "GDSU 2013",
    "Perspektivrahmen Sachunterricht"
   ],
+  "inat-stieglitz": [
+   "Alexis Tinker-Tsavalas, CC BY 4.0 (Ausschnitt), iNaturalist, Beobachtung 337450745",
+   "Alexis Tinker-Tsavalas"
+  ],
+  "inat-neuntoeter": [
+   "Dietmar K. L. Moser, CC BY 4.0 (Ausschnitt), iNaturalist, Beobachtung 295455443",
+   "Dietmar K. L. Moser"
+  ],
+  "inat-gruenspecht": [
+   "nbasargin, CC BY 4.0 (Ausschnitt), iNaturalist, Beobachtung 341763894",
+   "nbasargin"
+  ],
   "wmparkis": [
    "Parkis, CC BY-SA 3.0, Wikimedia Commons",
    "Parkis"
@@ -798,6 +810,9 @@
   "schulgarten/verwerten/goethe-joghurt-essbare-blueten.webp": "lkb 166",
   "schulgarten/verwerten/pizza-zucchini.webp": "lkb 168",
   "schulgarten/verwerten/teekraeuter-getrocknet.webp": "lkb 167",
+  "sachunterricht/voegel/stieglitz.webp": "inat-stieglitz",
+  "sachunterricht/voegel/neuntoeter.webp": "inat-neuntoeter",
+  "sachunterricht/voegel/gruenspecht.webp": "inat-gruenspecht",
   "werken/ueberhandknoten-foto.webp": "wmparkis",
   "werken/ueberhandknoten-zeichnung.webp": "wmbuz",
   "werken/zopf-foto.webp": "wmchris",

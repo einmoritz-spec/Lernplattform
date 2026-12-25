@@ -54,6 +54,9 @@ kondensstreifen | Kondensstreifen | Wolke vom Flugzeug | mehr | Flugzeug Streife
 WOLKENBILDER = """
 """
 
+# passender Klexikon-Artikel (danach tools/klexikon.py), bei allen anderen Wolken „Wolke“
+KLEXIKON = {"nebel": "Nebel", "cumulonimbus": "Gewitter", "350": "Zebrastreifen", "131": "Ampel"}
+
 ZEICHEN_GRUPPEN = [("fuss", "Zu Fuß"), ("rad", "Mit dem Rad"), ("vorfahrt", "Vorfahrt"), ("gefahr", "Gefahrzeichen"), ("gebot", "Gebote"), ("verbot", "Verbote"), ("hinweis", "Hinweise")]
 # Nummer | Name | Gruppen | Suchwörter | Text | Datei bei Commons (ohne „Zeichen “ und „.svg“)
 ZEICHEN = """
@@ -197,9 +200,9 @@ def schreibe(id, titel, gruppen, arten):
 
 def main():
     merk = json.loads(MERK.read_text(encoding="utf-8")) if MERK.exists() else {}
-    wolken = [{"name": n, "latein": u, "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
+    wolken = [{"name": n, "latein": u, "kx": KLEXIKON.get(k, "Wolke"), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
         b for d, k2, c in zeilen(WOLKENBILDER, 3) if k2 == k for b in bild("sachunterricht/wolken", d + ".webp", c, merk)]} for k, n, u, g, w, x in zeilen(WOLKEN, 6)]
-    zeichen = [{"name": n, "latein": "Zeichen " + nr, "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
+    zeichen = [{"name": n, "latein": "Zeichen " + nr, **({"kx": KLEXIKON[nr]} if nr in KLEXIKON else {}), "x": x, "wort": w, "g": g.split(), "toene": [], "fotos": [
         {**b, "breite": 30} for b in bild("sachunterricht/verkehrszeichen", nr + ".svg", f"Zeichen {c}.svg", merk)]} for nr, n, g, w, x, c in zeilen(ZEICHEN, 6)]
     wolken, zeichen = ([a for a in l if a["fotos"]] for l in (wolken, zeichen))
     schreibe("wolken", "Wolken", WOLKEN_GRUPPEN, wolken)

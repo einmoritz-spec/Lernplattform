@@ -19,18 +19,18 @@ const DATEN = Object.fromEntries(["wolken", "verkehrszeichen"].map(s => [s, JSON
     const c = await b.newContext({ viewport, serviceWorkers: "block", colorScheme: dunkel ? "dark" : "light", deviceScaleFactor: ZIEL ? 2 : 1 }), p = await c.newPage();
     p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
     await c.route(u => u.protocol === "https:", r => r.abort());
-    await p.goto(BASIS + "#/thema/sachunterricht/" + thema); await p.waitForSelector("#naturPlatz", { timeout: 30000 }); return p;
+    await p.goto(BASIS + "#/thema/sachunterricht/" + thema); await p.waitForSelector(".med", { timeout: 30000 }); return p;
   };
-  const hin = async (p, s) => { const r = p.locator(`[data-nat=${s}]`); if (await r.count()) await r.click(); await p.locator("#nat-" + s).scrollIntoViewIfNeeded(); await p.waitForSelector(`#nat-${s} .ast-k`); };
+  const hin = async (p, s) => { const r = p.locator(`[data-med=${s}]`); if (await r.count()) await r.click(); await p.locator("#med-" + s).scrollIntoViewIfNeeded(); await p.waitForSelector(`#med-${s} .ast-k`); };
   const foto = async (p, s, name) => { if (ZIEL) { await p.waitForTimeout(700); await p.locator(s).screenshot({ path: path.join(ZIEL, name + ".png") }); } };
   for (const [s, thema, name, wort, treffer] of FAELLE) {
     if (!DATEN[s].arten.length) continue;
-    const E = `#nat-${s} `, p = await seite(thema, { width: 1280, height: 900 }); await hin(p, s); await foto(p, "#naturPlatz", thema + "-uebersicht");
+    const E = `#med-${s} `, p = await seite(thema, { width: 1280, height: 900 }); await hin(p, s); await foto(p, ".med", thema + "-uebersicht");
     pruefe(`${thema}: Bilder laden`, await p.waitForFunction(E => { const l = [...document.querySelectorAll(E + ".pfo-bild img")].slice(0, 4); return l.length && l.every(i => i.complete && i.naturalWidth > 20); }, E, { timeout: 8000 }).then(() => true, () => false));
-    await p.fill(E + ".pfo-suche input", wort); await p.waitForTimeout(200); pruefe(`${thema}: Suchwort „${wort}“ findet etwas`, await p.locator(E + ".ast-k").count() > 0 && (await p.textContent(E + ".pfo-raster")).includes(treffer));
-    await p.fill(E + ".pfo-suche input", name); await p.waitForTimeout(200); await p.locator(E + ".pfo-k").filter({ has: p.locator("b", { hasText: new RegExp(`^${name}$`) }) }).click(); await p.waitForSelector(E + ".ast-text");
+    await p.fill(".med-suche input", wort); await p.waitForTimeout(900); pruefe(`${thema}: Suchwort „${wort}“ findet etwas`, await p.locator(E + ".ast-k").count() > 0 && (await p.textContent(E + ".pfo-raster")).includes(treffer));
+    await p.fill(".med-suche input", name); await p.waitForTimeout(900); if (await p.locator(E + ".ast-text").count() === 0) await p.locator(E + ".pfo-k").filter({ has: p.locator("b", { hasText: new RegExp(`^${name}$`) }) }).click(); await p.waitForSelector(E + ".ast-text");
     const a = DATEN[s].arten.find(a => a.name === name);
-    pruefe(`${thema}: Text und Nachweis in der Großansicht`, await p.textContent(E + ".ast-text") === a.x && (await p.textContent(E + ".ast-foto")).includes(a.fotos[0].l) && await p.locator(E + ".ast-ton").count() === 0); await foto(p, "#naturPlatz", thema + "-gross");
+    pruefe(`${thema}: Text und Nachweis in der Großansicht`, await p.textContent(E + ".ast-text") === a.x && (await p.textContent(E + ".ast-foto")).includes(a.fotos[0].l) && await p.locator(E + ".ast-ton").count() === 0); await foto(p, ".med", thema + "-gross");
     await p.click(E + ".pfo-haupt"); await p.waitForSelector(E + ".pfo-drauf"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
     pruefe(`${thema}: aufs Blatt, mit Quelle`, l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.w === a.fotos[0].w && l[0].bq.u === a.fotos[0].o);
     await p.click(E + "[data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
@@ -39,7 +39,7 @@ const DATEN = Object.fromEntries(["wolken", "verkehrszeichen"].map(s => [s, JSON
     if (ZIEL) { await p.goto(BASIS + "#/arbeitsblatt"); await p.waitForTimeout(2500); await p.screenshot({ path: path.join(ZIEL, thema + "-blatt.png") }); }
     await p.context().close();
     for (const [g, w, h] of [["Handy", 390, 844], ["Tablet", 820, 1180]]) {
-      const q = await seite(thema, { width: w, height: h }, g === "Tablet"); await hin(q, s); await foto(q, "#naturPlatz", `${thema}-${g}`); await q.locator(E + ".pfo-k").first().click(); await q.waitForSelector(E + ".ast-text"); await foto(q, "#naturPlatz", `${thema}-${g}-gross`);
+      const q = await seite(thema, { width: w, height: h }, g === "Tablet"); await hin(q, s); await foto(q, ".med", `${thema}-${g}`); await q.locator(E + ".pfo-k").first().click(); await q.waitForSelector(E + ".ast-text"); await foto(q, ".med", `${thema}-${g}-gross`);
       pruefe(`${thema}, ${g}: nichts ragt aus dem Kasten`, await q.evaluate(E => { const k = document.querySelector(E + ".pfo.ein"), r = k.getBoundingClientRect().right; return r <= innerWidth && [...k.querySelectorAll(".pfo-buehne, .pfo-tun .knopf, .ast-foto, .ast-text")].every(x => x.getBoundingClientRect().right <= r + 1); }, E));
       await q.context().close();
     }
