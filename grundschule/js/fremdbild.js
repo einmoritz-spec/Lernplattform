@@ -5,8 +5,8 @@
      Fremdbild.aufsBlatt(f)   legt es als Baustein „Bild“ auf das aktuelle Arbeitsblatt
      Fremdbild.istDrauf(f)    liegt es dort schon?
      Fremdbild.anDieTafel(f)  öffnet das Tafeltool mit dem Bild
-     Fremdbild.reiheAufsBlatt(l), reiheIstDrauf(l), reiheFuerTafel(l) und reiheSenden(b, quelle)
-                              mehrere Bilder in fester Reihenfolge, je mit f.wort (z. B. „Raupe“): auf dem Blatt eine Aufgabe zum Ordnen, an der Tafel zum Blättern
+     Fremdbild.reiheAufsBlatt(l, anw), reiheIstDrauf(l), reiheFuerTafel(l) und reiheSenden(b, quelle)
+                              mehrere Bilder in fester Reihenfolge, je mit f.wort (z. B. „Raupe“): auf dem Blatt eine Aufgabe zum Ordnen (anw = eigene Anweisung), an der Tafel zum Blättern
      Fremdbild.alsBild(f)     nur einbetten → { src: data-Adresse, ratio, titel, bq }
    hole() muss die Bilddaten selbst liefern: Erlaubt die fremde Seite das Auslesen nicht (CORS), über den Worker im privaten Repo.
    Meldet sich die Sammlung einmal an, steht sie beim Bildeinfügen im Arbeitsblatt und in der Tafelkarte „Bild“ von selbst zur Wahl:
@@ -39,11 +39,11 @@ async function aufsBlatt(f) {
 
 /* Reihe als Baustein „Bildergeschichte“: gemischt, zum Nummerieren und Beschriften. Die Wörter stehen nach dem Alphabet, damit sie nichts verraten */
 const reihenId = l => "reihe:" + l.map(f => f.id).join("|"), reiheIstDrauf = l => istDrauf({ id: reihenId(l) });
-async function reiheAufsBlatt(l) {
+async function reiheAufsBlatt(l, anw) {
   const [bilder] = await Promise.all([Promise.all(l.map(f => alsBild(f, 1000))), window.Portal.blattKern()]);
   const doc = ABSpeicher.aktuell(), neu = AB.vorschlagBaustein({ typ: "bildergeschichte", d: { modus: "ordnen", anzahl: l.length, sp: l.length % 3 ? 2 : 3, zl: 1, ueber: false,
     bilder: bilder.map(({ src, ratio, bq }) => ({ src, ratio, bq })), wortspeicher: l.map(f => f.wort).sort((a, b) => a.localeCompare(b, "de")).join(", "),
-    anw: "Nummeriere die Bilder in der richtigen Reihenfolge. Schreibe das passende Wort darunter." } });
+    anw: anw || "Nummeriere die Bilder in der richtigen Reihenfolge. Schreibe das passende Wort darunter." } });
   doc.bs.push(neu); ABSpeicher.speichere(doc); window.Portal.zaehler(); drauf.set(reihenId(l), neu.id);
 }
 

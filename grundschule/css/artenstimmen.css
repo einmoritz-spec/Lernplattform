@@ -89,3 +89,5 @@
   .ast-spiel svg{right:auto;left:8px;bottom:8px}   /* rechts oben sitzt „Aufs Arbeitsblatt“ */
   .ast .pfo.ein.mit-gross .pfo-kopf{display:none}
 }
+/* Zeitreihe mit mehr als drei Bildern: umbrechen statt winzig werden */
+.ast-folge:has(li:nth-child(4)){display:grid;grid-template-columns:repeat(3,1fr);row-gap:12px}
