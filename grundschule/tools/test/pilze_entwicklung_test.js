@@ -46,7 +46,7 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
   const teil2 = (async () => {
     const p = await seite("sachunterricht/insekten-bienen"); await hin(p, "tiere");
     pruefe("Insekten: Entwicklung steht gleich dahinter", (await chips(p, T)).slice(0, 3).join() === ",insekten,entwicklung");
-    await p.click(T + '[data-g="entwicklung"]'); pruefe("Kachel nennt die Stadien", await p.locator(T + ".ast-k", { hasText: "Tagpfauenauge" }).locator("i").textContent() === "Eier, Raupe, Puppe, Falter");
+    await p.click(T + '[data-g="entwicklung"]'); pruefe("Kachel nennt die Stadien", await p.locator(T + ".ast-k", { hasText: "Tagpfauenauge" }).locator(".ast-stadien").textContent() === "Eier, Raupe, Puppe, Falter");
     await p.locator(T + ".pfo-k", { hasText: "Tagpfauenauge" }).click(); await p.waitForSelector(T + ".ast-folge");
     await p.locator(T + ".ast-folge button").nth(1).click(); pruefe("Stadium antippen zeigt das Foto", await p.textContent(T + ".ast-foto b") === "Raupe" && await p.locator(T + ".ast-folge button.an").count() === 1);
     await p.click(T + '[data-reihe="blatt"]'); await p.waitForSelector(T + ".ast-reihe .pfo-drauf");

@@ -73,15 +73,20 @@ function nachweis(q) {
 /* ---------- Symbole „Tafel“ und „Blatt“ oben rechts auf den Bildern ---------- */
 /* knoepfe(name, { tafel, blatt, an, text }) → HTML für <span class="bild-kn">. tafel und blatt sind die Attribute, an denen die Sammlung den Klick erkennt, leer = kein Knopf;
    an = liegt schon auf dem Blatt, text = anderer Hinweis als „Aufs Arbeitsblatt“. Aussehen: css/pflanzenfotos.css */
-const zeichen = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`, IC_BLATT = zeichen('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/>'), IC_HAKEN = zeichen('<path d="m5 12 5 5 9-10"/>');
 const sicher = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+/* Filter für die Farbe der Zeichen (css/pflanzenfotos.css): Safari und Firefox können SVG-Filter hier nicht und nehmen die einfache Fassung */
+if (navigator.userAgentData || /Chrome\//.test(navigator.userAgent)) {
+  document.documentElement.classList.add("bk-ganz");
+  const setze = () => document.body.insertAdjacentHTML("beforeend", '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="bk-deckend" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="0" y="0" width="44" height="44"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 255 0" x="22" y="22" width="1" height="1"/><feTile x="0" y="0" width="44" height="44"/></filter></svg>');
+  document.body ? setze() : addEventListener("DOMContentLoaded", setze);
+}
 const DRAUF = "Auf dem Arbeitsblatt";
 function knoepfe(name, { tafel, blatt, an, text = "Aufs Arbeitsblatt" }) {
-  const k = (attr, tip, ic, kl = "") => `<button type="button" class="pfo-plus${kl}" ${attr} data-tip="${tip}" aria-label="${sicher(name ? name + ": " : "")}${tip}">${ic}</button>`;
-  return (tafel ? k(tafel, "An die Tafel", window.TafelBild.IC) : "") + (blatt ? k(blatt, an ? DRAUF : text, an ? IC_HAKEN : IC_BLATT, an ? " an" : "") : "");
+  const k = (attr, tip, ic, kl = "") => `<button type="button" class="pfo-plus${kl}" ${attr} data-tip="${tip}" aria-label="${sicher(name ? name + ": " : "")}${tip}"><i class="${ic}"></i></button>`;
+  return (tafel ? k(tafel, "An die Tafel", "z-tafel") : "") + (blatt ? k(blatt, an ? DRAUF : text, an ? "z-haken" : "z-blatt", an ? " an" : "") : "");
 }
 /* Knopf auf „liegt auf dem Blatt“ stellen */
-function knopfDrauf(k) { if (!k) return; k.setAttribute("aria-label", k.getAttribute("aria-label").replace(k.dataset.tip, DRAUF)); k.dataset.tip = DRAUF; k.classList.add("an"); k.innerHTML = IC_HAKEN; }
+function knopfDrauf(k) { if (!k) return; k.setAttribute("aria-label", k.getAttribute("aria-label").replace(k.dataset.tip, DRAUF)); k.dataset.tip = DRAUF; k.classList.add("an"); k.firstElementChild.className = "z-haken"; }
 /* Knopf sperren, solange tun() läuft; bei einem Fehler bleibt er nutzbar */
 async function knopfTut(k, tun) {
   const aktiv = document.activeElement === k; k.disabled = true; k.classList.add("laeuft");
@@ -94,7 +99,9 @@ function anBild(img, kn) {
     const w = img.naturalWidth, h = img.naturalHeight, ort = kn.offsetParent; if (!w || !h || !ort || !img.clientWidth) return;
     const s = getComputedStyle(img), z = x => parseFloat(s[x]) || 0, r = img.getBoundingClientRect(), o = ort.getBoundingClientRect();
     const b = r.width - z("paddingLeft") - z("paddingRight"), hh = r.height - z("paddingTop") - z("paddingBottom"), m = Math.min(b / w, hh / h);
-    kn.style.right = Math.max(0, o.right - r.right + z("paddingRight") + (b - w * m) / 2) + 8 + "px"; kn.style.top = Math.max(0, r.top - o.top + z("paddingTop") + (hh - h * m) / 2) + 8 + "px";
+    const dx = (b - w * m) / 2, dy = (hh - h * m) / 2, setz = (n, x) => kn.style.setProperty(n, Math.max(0, x) + "px");   // Abstände des sichtbaren Bilds zum Rand, css/pflanzenfotos.css rechnet damit
+    setz("--br", o.right - r.right + z("paddingRight") + dx); setz("--bl", r.left - o.left + z("paddingLeft") + dx); setz("--bo", r.top - o.top + z("paddingTop") + dy);
+    const e = dx < 1 && dy < 1 ? Math.max(...[img, img.parentElement].map(x => parseFloat(getComputedStyle(x).borderTopLeftRadius) || 0)) : 0; kn.style.setProperty("--be", `${e}px ${e}px 0 0`);
   };
   img.addEventListener("load", setze); const b = new ResizeObserver(setze); b.observe(img); b.observe(kn.parentElement);
 }

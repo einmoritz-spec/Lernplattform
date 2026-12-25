@@ -115,10 +115,11 @@ function einbau(el, thema, t) {
   const karteHtml = (k, i) => {
     const f = k.fremd?.();
     return `<div class="med-k" data-i="${i}">
-      <button type="button" class="pfo-k" data-teil="0"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button>
+      <button type="button" class="pfo-k" data-teil="0" aria-label="${esc(k.titel)}"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span></button>
       ${f ? `<span class="bild-kn">${Fremdbild.knoepfe(k.titel, { tafel: "data-tafel", blatt: "data-blatt", an: istDrauf(f), text: f.video ? "QR-Code aufs Blatt" : undefined })}</span>` : ""}
       ${k.ton ? `<button type="button" class="med-ton" data-ton aria-label="${esc(k.titel)}: ${esc(k.ton.art)} abspielen">${IC.spiel}</button>` : ""}
-      <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span></div>`;
+      <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span>
+      <button type="button" class="med-titel" data-teil="0" tabindex="-1"><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button></div>`;
   };
   const raster = () => {
     box.innerHTML = karten.length ? `<div class="pfo-raster">${karten.slice(0, zahl).map(karteHtml).join("")}</div>${karten.length > zahl ? `<button type="button" class="knopf pfo-mehr">Mehr zeigen</button>` : ""}`
