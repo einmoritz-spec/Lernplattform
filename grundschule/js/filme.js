@@ -244,7 +244,7 @@ function taste(e) {
   if (e.key === "Escape" && Zs?.akt && (!ein || $(".pfo-gross").matches(":focus-within"))) { zurueck(); return true; }
   return false;
 }
-return { el, start, ende, taste, laeuft: () => !!Zs };
+return { el, start, ende, taste, pause: () => v?.pause(), laeuft: () => !!Zs };
 }
 /* Wer den Text geschrieben hat, steht als NOTE vorn in der Datei */
 const vttHer = t => { const u = /^NOTE Untertitel: .*?(https:\S+)/m.exec(t); return u ? `Text: <a href="${esc(u[1])}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0` : "Automatisch mitgeschrieben, kleine Fehler sind möglich."; };
@@ -279,12 +279,13 @@ const waehlen = () => aussuchen("bild"), waehleFilm = () => aussuchen("film");
 
 /* ---------- Auf der Themenseite ---------- */
 let platz = null;
+/* Der Platz darf auch ein verborgener Reiter sein: Geladen wird erst, wenn er in Sicht kommt. Beim Wechseln Filme.still() rufen, dann hält der Film an */
 function einbau(el, thema) {
   platz = flaeche(el, true);
   const p = platz, b = new IntersectionObserver(es => { if (!es.some(x => x.isIntersecting)) return; b.disconnect(); if (el.isConnected) p.start({ thema }); }, { rootMargin: "500px" });
   b.observe(el);
   /* Handy: Dort gibt es keine Seitenleiste, der Knopf bei „Sachinfo“ springt nach unten zu den Filmen */
-  const h = document.querySelector('.abschnitt[data-key="sachinfo"]>h2');
+  const h = el.id === "filPlatz" && document.querySelector('.abschnitt[data-key="sachinfo"]>h2');   // als Reiter in einem gemeinsamen Abschnitt hat dieser den Knopf
   if (h) { const k = document.createElement("button"); k.type = "button"; k.className = "knopf pfo-hin"; k.innerHTML = IC.film + "<span>Filme</span>"; k.onclick = () => el.closest(".abschnitt").scrollIntoView({ behavior: "smooth" }); h.appendChild(k); }
 }
 document.addEventListener("keydown", e => {
@@ -301,5 +302,5 @@ document.addEventListener("keydown", e => {
 addEventListener("hashchange", () => { if (platz && !platz.el.isConnected) { platz.ende(); platz = null; } });
 
 window.Fremdbild.anmelden({ id: "filme", name: "Standbild aus Film", ic: IC.film, da: () => navigator.onLine !== false, waehlen });
-return { THEMEN, IC, daten, film, vonThema, video, beiFehler, alsFremd, poster, dauer, seite, lizenz, anDieTafel, waehlen, waehleFilm, einbau, auf, norm };
+return { THEMEN, IC, daten, film, vonThema, video, beiFehler, alsFremd, poster, dauer, seite, lizenz, anDieTafel, waehlen, waehleFilm, einbau, still: () => platz?.pause(), auf, norm };
 })();
