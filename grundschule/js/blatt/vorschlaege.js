@@ -72,7 +72,7 @@ const SPEZIAL = {
   "deutsch/wortfamilien": [["rechtschreibung", { modus: "wortfamilie" }, "Wortfamilie"]],
   "deutsch/s-laute": [["sortieren", { art: "muster", muster: ["ß", "Doppelkonsonant"] }, "ß und ss"]],
   "deutsch/doppelkonsonant-dehnung": [["worthaus", {}, "Hüte und Hütte"], ["worthaus", { satz: "ie" }, "ie oder i"], ["sortieren", { art: "muster", muster: ["Doppelkonsonant", "ie", "ck"] }, "Rechtschreibmuster"]],
-  "deutsch/bilderbuch": [["wasdenken", {}]],
+  "deutsch/bilderbuch": [["wasdenken", {}], ...(AB.druckvorlagenFuer?.("deutsch", "bilderbuch") || [])],
   "deutsch/sprachvielfalt": [["vielwort", {}], ["tierruf", {}], ["schriften", {}], ["regionalwort", {}]],
   "deutsch/grossschreibung": [["treppensatz", {}], ["treppensatz", { art: "gross", anw: "Groß oder klein? Probiere aus." }, "Groß oder klein? Mit Testwort"], ["fehlertext", {}], ["sortieren", { art: "nomen" }, "Nomen-Beweise"], ["sortieren", { art: "silben" }, "Nach Silben"]],
   "deutsch/nomen": [["nomen", { modus: "mehrzahl", merk: "oben" }, "mit Merkkasten"], ["nomen", { modus: "artikel", merk: "oben" }, "mit Merkkasten"], ["tabelle", {}, "Einzahl und Mehrzahl"], ["abc", {}]],

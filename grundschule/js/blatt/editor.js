@@ -212,7 +212,7 @@ function kopfFuerBogen(b) {
 /* Maße einer einzelnen Seite (Hoch- oder Querformat je Abschnitt) */
 function L0Seiten() { return L.seiten; }
 /* Hoch-/Querformat einer einzelnen Seite (bzw. ihres Abschnitts bis zum nächsten Seitenumbruch) umschalten */
-const formatKnopf = p => geteilt || p.lhTeil ? "" : `<button class="ab-fmt" data-fmtseite="${p.nr}" data-tip="${p.fmt === "quer" ? "Hochformat" : "Querformat"}">${p.fmt === "quer" ? IC.hochf : IC.querf}</button>`
+const formatKnopf = p => geteilt || p.lhTeil || p.vorlage ? "" : `<button class="ab-fmt" data-fmtseite="${p.nr}" data-tip="${p.fmt === "quer" ? "Hochformat" : "Querformat"}">${p.fmt === "quer" ? IC.hochf : IC.querf}</button>`
   + (L.seiten.length > 1 ? `<button class="ab-fmt ab-seite-weg" data-seiteweg="${p.nr}" data-tip="Seite löschen">${IC.muell}</button>` : "");
 /* ganze Seite löschen: Bausteine, die auf dieser Seite beginnen, freie Elemente der Seite und ein Seitenumbruch */
 function seiteLoeschen(nr) {
@@ -686,11 +686,11 @@ function auswahlFelder() {
   if (def.stufen) vorne.push({ t: "stufe" });
   if (hatBeispiel(b)) vorne.push({ t: "an", k: "bsp", l: "Erstes als Beispiel ausfüllen" });
   if (AB.formatNeuer?.(b)) vorne.unshift({ t: "knopf", a: "fmtNeu", l: "Auf neue Fassung aktualisieren" });
-  const hinten = def.umbruch ? [] : [{ t: "breite" }];
+  const hinten = def.umbruch || def.druckvorlage ? [] : [{ t: "breite" }];
   if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
   if (b.typ === "bild" && !b.frei) hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (b.frei) hinten.push({ t: "knopf", a: "ablauf", l: "Zurück in den Ablauf" });
-  if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
+  if (AB.lesehilfeVon?.(doc, {}) && !def.druckvorlage) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   hinten.push(...quellenFelder(b));
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
   // Ein Feld in einer Zeile: „a), b), c)“ Aus | Teil | Reihe | Spalte
@@ -855,7 +855,7 @@ function hinweiseVon(b) {
   const w = def?.warnung?.(b); if (w) out.push(w);
   const sts = L?.seiten.flatMap(p => p.stuecke.filter(st => st.b.id === b.id)) || [];
   if (sts.some(st => st.neuSeite)) out.push("Passt nicht mehr auf die Seite und beginnt deshalb auf der nächsten.");
-  if (sts.length > 1) out.push("Geht über " + sts.length + " Seiten.");
+  if (sts.length > 1 && !def?.druckvorlage) out.push("Geht über " + sts.length + " Seiten.");
   const r = sts[0]?.r;
   if (r?.eng) out.push("Schmaler geht dieser Baustein nicht sinnvoll – mach ihn breiter.");
   else if (r?.autoSk && r.autoSk < .97) out.push(`Wird auf ${Math.round(r.autoSk * 100)} % verkleinert, damit alles hineinpasst.`);
@@ -1102,7 +1102,7 @@ function menueHtml(A, d, def, box) {
   const W = menueBreite(box), sichtbar = menueFelder(A, d, def), { G, haupt } = AB.menue.ordne(d.typ, sichtbar);
   const hw = hinweiseVon(d), abw = abweichungen(d);
   const mo = d.typ === "material" && AB.materialSatz?.(d.blatt)?.ort, FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sache: "Sachunterricht", bewertung: "Bewertung" };
-  const unter = mo ? [FACHNAME[mo.fach], mo.ta ? "Textaufgaben" : mo.bereich].filter(Boolean).join(" · ") || "Kopiervorlage" : "";
+  const unter = mo ? [FACHNAME[mo.fach], mo.ta ? "Textaufgaben" : mo.bereich].filter(Boolean).join(" · ") || "Kopiervorlage" : def.unter?.(d) || "";
   const AUSWAHL_NAME = { Text: "Textauswahl", "Sätze": "Satzauswahl", Bilder: "Bildauswahl", "Wörter": "Wortauswahl" };   // gleicher Name wie das Textfeld darunter
   let nr = 0; const html = (f, o) => menueFeld(f, d, "m" + nr++, W, o);
   const ALLG = /^(Aufbau|Art|Aufgabe|Aufgabentyp|Modus|Was tun\??|)$/;
@@ -2728,13 +2728,13 @@ function zeichne() {
   const seitlich = wzSeitlich();
   const L0 = L;
   box.innerHTML = L0.seiten.map(p => { const L = seiteL(p); return `<div class="ab-seite ${p.fmt === "quer" ? "quer" : "hoch"}" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L0, p, doc, { id: "e" })}${formatKnopf(p)}
-    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt && beruehrung() ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${[...p.stuecke].sort((a, b) => (b.frei && b.b.umfluss === "hinter") - (a.frei && a.b.umfluss === "hinter")).map(st => {
+    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt && !p.vorlage ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt && beruehrung() ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${[...p.stuecke].sort((a, b) => (b.frei && b.b.umfluss === "hinter") - (a.frei && a.b.umfluss === "hinter")).map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${esc(st.b.id)}" data-typ="${esc(st.b.typ)}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
-        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? (st.b.typ === "bild" ? ["ol", "or", "ul", "ur"].map(e => `<span class="ab-rand ab-reck ${e}" data-rand="${e[1]}"${e[0] === "o" ? " data-oben" : ""}></span>`).join("") : `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>`) : griffe(st.b)) : ""}
+        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? (st.b.typ === "bild" ? ["ol", "or", "ul", "ur"].map(e => `<span class="ab-rand ab-reck ${e}" data-rand="${e[1]}"${e[0] === "o" ? " data-oben" : ""}></span>`).join("") : `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>`) : def?.druckvorlage ? "" : griffe(st.b)) : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
@@ -5450,6 +5450,7 @@ function ausgabeMenue(knopf, fn) {
 function seitenFuer(art) {
   const out = [];
   const L1 = layout(doc, { loes: false }), L2 = art !== "blatt" ? layout(doc, { loes: true }) : null;
+  if (L2) { const ohne = L2.seiten.filter(p => !p.vorlage); if (ohne.length) L2.seiten = ohne; else if (art === "beide") L2.seiten = []; }   // Druckvorlagen haben keine Lösung
   const dims = [];
   if (art !== "loes") L1.seiten.forEach(p => { out.push(seiteSvg(L1, p, doc, { id: "a" })); dims.push([p.W, p.H]); });
   if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: AB.FAM[doc.s.schrift] || "GS", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
@@ -5485,7 +5486,12 @@ async function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z.
   document.body.classList.add("ab-druckt");
   const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); document.title = titel0; window.removeEventListener("afterprint", fertig); };
   window.addEventListener("afterprint", fertig);
-  setTimeout(() => window.print(), 60);
+  /* erst drucken, wenn alle Bilder da sind: Druckvorlagen zeigt der Editor nur in kleiner Fassung, die großen lädt erst der Druck */
+  const srcs = [...new Set([...box.querySelectorAll("image")].map(i => i.getAttribute("href")).filter(h => h && !h.startsWith("data:")))], bilder = srcs.map(h => Object.assign(new Image(), { src: h }));
+  const warten = bilder.some(i => !i.complete) ? arbeitet("Druck wird vorbereitet …") : null;
+  if (warten) await Promise.race([Promise.all(bilder.map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))), new Promise(r => setTimeout(r, 20000))]);
+  warten?.fertig();
+  if (box.isConnected) setTimeout(() => window.print(), 60);
 }
 async function exportieren(wie, art, seiten) {
   if (wie === "word" && doc.s.papier === "a2" && !doc.s.mitskal) { meldung("Word kann höchstens 55,8 cm – A2 bitte als PDF"); return; }

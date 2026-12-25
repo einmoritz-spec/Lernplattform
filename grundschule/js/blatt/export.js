@@ -283,7 +283,7 @@ AB.exportWord = async (doc, art) => {
     for (const b of doc.bs) {
       const def = B[b.typ]; if (!def) continue;
       if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
-      const f = bruch(b);
+      const f = def.druckvorlage ? 1 : bruch(b);
       if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
       const hatNr = s.nummern !== false && b.nr !== false && (def.nummer || (def.anw !== undefined && (b.anw || "").trim()));
       zeile.teile.push({ b, f, nr: hatNr ? ++nr : 0 }); summe += f;
@@ -373,6 +373,20 @@ AB.exportWord = async (doc, art) => {
     const quellen = AB.bq.zeile(Lx.seiten.flatMap(p => AB.bq.seite(doc, p).qs));
     const fuss = () => quellen ? { footers: { default: new D.Footer({ children: [new D.Paragraph({ spacing: { before: 0, after: 0 }, children: [new D.TextRun({ text: quellen, font: "Andika", size: 11, color: hex(FARBE.grau) })] })] }) } } : {};
     const props = () => ({ page: { size: { width: TW(AB.masse({ papier: s.papier }).W), height: TW(AB.masse({ papier: s.papier }).H), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft), ...(quellen ? { footer: TW(Math.min(5, m * .6)) } : {}) } } });
+    /* Druckvorlage: jede Seite ein eigener Abschnitt ohne Rand, das Bild füllt das Papier; beidseitig beginnt sie auf einer Vorderseite */
+    const vorlage = async (b, zuerst) => {
+      if (zuerst) kinder.length = 0;   // kein Blattkopf vor der Vorlage
+      if (kinder.length) teile.push({ properties: props(), ...fuss(), children: kinder.splice(0) });
+      const { W: w, H: h } = AB.masse({ papier: s.papier }), r = B[b.typ].render(b, { ...AB.ctxBaustein(c0, b, cw) });
+      for (const [i, v] of (r.vorlage || []).entries()) {
+        const kids = [];
+        if (v) { const url = await rastern(pfad(v.src), w, h, 12 * 210 / w); if (!url) throw new Error("Bild fehlt: " + v.src);
+          kids.push(new D.ImageRun({ type: "png", data: Uint8Array.from(atob(url.split(",")[1]), x => x.charCodeAt(0)), transformation: { width: PX(w), height: PX(h) },
+            floating: { horizontalPosition: { relative: D.HorizontalPositionRelativeFrom.PAGE, offset: 0 }, verticalPosition: { relative: D.VerticalPositionRelativeFrom.PAGE, offset: 0 }, wrap: { type: D.TextWrappingType.NONE } } })); }
+        teile.push({ properties: { type: !i && r.beidseitig && teile.length ? D.SectionType.ODD_PAGE : D.SectionType.NEXT_PAGE, page: { size: { width: TW(w), height: TW(h) }, margin: { top: 0, bottom: 0, left: 0, right: 0, header: 0, footer: 0, gutter: 0 } } },
+          footers: { default: new D.Footer({ children: [new D.Paragraph("")] }) }, children: [new D.Paragraph({ children: kids })] });
+      }
+    };
     for (const z of zeilen) {
       if (z.umbruch) {
         const f = z.b?.fmt;
@@ -380,6 +394,7 @@ AB.exportWord = async (doc, art) => {
         else kinder.push(new D.Paragraph({ children: [new D.PageBreak()] }));
         continue;
       }
+      if (B[z.teile[0].b.typ].druckvorlage) { await vorlage(z.teile[0].b, z === zeilen[0]); continue; }
       if (z.teile.length === 1 && z.teile[0].f > .999) kinder.push(...await baustein(z.teile[0], cw));
       else {
         const breiten = z.teile.map(t => t.f * (cw + ABSTAND) - ABSTAND), rest = cw - breiten.reduce((a, b) => a + b, 0) - ABSTAND * (z.teile.length - 1);
@@ -395,7 +410,7 @@ AB.exportWord = async (doc, art) => {
       kinder.push(W.leer(4));
     }
     if (freiVor.has("_ende")) kinder.push(await freiAbsatz(freiVor.get("_ende")));
-    teile.push({ properties: props(), ...fuss(), children: kinder });
+    if (kinder.length || !teile.length) teile.push({ properties: props(), ...fuss(), children: kinder });
     return teile;
   }
 
