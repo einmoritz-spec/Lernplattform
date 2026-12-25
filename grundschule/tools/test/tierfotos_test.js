@@ -47,8 +47,8 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
     await p.locator(F + ".pfo-k", { hasText: "Igel" }).first().click(); await p.click(F + ".pfo-haupt"); await p.waitForFunction(() => document.querySelector(".kw-bi-titel")?.textContent === "Igel"); pruefe("im Tafeltool ausgesucht", await p.isHidden("#artenstimmen"));
   })();
   const teil3 = (async () => {
-    const p = await seite("sachunterricht/amphibien"); await p.locator(".arb-k", { hasText: "Grasfrosch" }).first().click(); await p.click('.arb-fotos-knopf[data-sammlung="tiere"]'); await p.waitForSelector(F + ".pfo-seite h3");
-    pruefe("Steckbrief öffnet das Tier", await p.textContent(F + ".pfo-seite h3") === "Grasfrosch");
+    const p = await seite("sachunterricht/amphibien"); await p.locator(".arb-k", { hasText: "Grasfrosch" }).first().click(); await p.click('.arb-fotos-knopf[data-sammlung="tiere"]'); await p.waitForSelector(F + ".pfo-gkopf h3");
+    pruefe("Steckbrief öffnet das Tier", await p.textContent(F + ".pfo-gkopf h3") === "Grasfrosch");
     const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator("#medPlatz [data-med=tiere]").count() === 0);
   })();
   const teil4 = (async () => {

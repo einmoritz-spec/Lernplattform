@@ -246,20 +246,20 @@ async function gross(a, nr) {
   if (Zs.art !== a) still();
   Zs.art = a; Zs.bild = nr ?? (a.fotos ? vorn(a) : 0); const g = $(".pfo-gross");
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo-inhalt").scrollTop && (Zs.y = $(".pfo-inhalt").scrollTop);
-  const kopf = `<button type="button" class="pfo-zurueck">${IC.links}${Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + esc(S.tiere)}</button><h3>${esc(a.name)}</h3><i>${esc(a.latein)}</i>${a.gift ? `<b class="ast-gift">${esc(a.gift)}</b>` : ""}${a.x ? `<p class="ast-text">${esc(a.x)}</p>` : ""}`;
+  const hin = Zs.liste.length > 1 ? "Zur Übersicht" : "Alle " + esc(S.tiere), kopf = `<header class="pfo-gkopf"><button type="button" class="pfo-zurueck" aria-label="${hin}" data-tip="${hin}">${IC.links}</button><div><h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.gift ? `<b class="ast-gift">${esc(a.gift)}</b>` : ""}</div><div class="pfo-tun">${nimmt && a.fotos?.length ? `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>Einfügen</span></button>` : ""}</div></header>`;
   if (!a.toene || !a.fotos) {
-    g.innerHTML = `<div class="pfo-buehne"></div><aside class="pfo-seite">${kopf}<p role="status">Fotos und Aufnahmen werden gesucht …</p></aside>`;
+    g.innerHTML = `${kopf}<div class="pfo-buehne"></div><aside class="pfo-seite"><p role="status">Fotos und Aufnahmen werden gesucht …</p></aside>`;
     try { await nachladen(a); } catch { if (Zs?.art === a) $(".pfo-seite p").outerHTML = `<p>Die Suche antwortet gerade nicht.</p><div class="pfo-tun"><button type="button" class="knopf" data-wieder>Noch einmal versuchen</button></div>`; return; }
     if (Zs?.art !== a) return;
   }
   const viele = a.fotos.length > 1; let art = "";
-  g.innerHTML = `<div class="pfo-buehne">${a.fotos.length ? `<img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span>
+  /* Weitere Fotos: neben Aufnahmen als Leiste unter dem Bild, sonst ist rechts Platz dafür */
+  const leiste = viele && !(S.zeiten && a.folge) ? `<div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer">${f.was ? `<small>${esc(f.was)}</small>` : ""}</button>`).join("")}</div>` : "", unten = a.toene.length || a.folge;
+  g.innerHTML = `${kopf}<div class="pfo-buehne">${a.fotos.length ? `<img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span>
       ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button>` : ""}<span class="ast-foto"></span><span class="bild-kn"></span>` : `<span class="pfo-fehlt da">Kein freies Foto gefunden</span>`}</div>
-    <aside class="pfo-seite">${kopf}${a.fotos.length ? `<div class="pfo-tun">${nimmt ? `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>Einfügen</span></button>` : ""}</div>` : ""}${a.folge ? folge(a) : ""}
-      <div class="ast-toene">${a.toene.map((t, j) => { const neu = t.art !== art; art = t.art; return `${neu ? `<h4>${esc(t.art)}</h4>` : ""}<div class="ast-ton"><button type="button" data-ton="g|${j}" data-was="${esc(t.art)}, ${esc(t.w)}"></button>
+    ${leiste && unten ? `<div class="pfo-leiste">${leiste}</div>` : ""}<aside class="pfo-seite">${a.x ? `<p class="ast-text">${esc(a.x)}</p>` : ""}${a.folge ? folge(a) : ""}<div class="ast-toene">${a.toene.map((t, j) => { const neu = t.art !== art; art = t.art; return `${neu ? `<h4>${esc(t.art)}</h4>` : ""}<div class="ast-ton"><button type="button" data-ton="g|${j}" data-was="${esc(t.art)}, ${esc(t.w)}"></button>
         <div><input type="range" min="0" max="1000" value="0" aria-label="Stelle in der Aufnahme"><span class="ast-wer"><a href="${esc(web(t.o))}" target="_blank" rel="noopener noreferrer" data-tip="Aufnahme bei ${woher(t)} öffnen">${esc(t.w)}</a>, ${esc(t.l)}</span></div>
-        <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>
-      ${viele && !(S.zeiten && a.folge) ? `<h4>Fotos</h4><div class="pfo-streifen">${a.fotos.map((f, j) => `<button type="button" data-b="${j}" aria-label="Foto ${j + 1}"><img src="${esc(bildUrl(f, "small"))}" alt="" loading="lazy" referrerpolicy="no-referrer">${f.was ? `<small>${esc(f.was)}</small>` : ""}</button>`).join("")}</div>` : ""}</aside>`;
+        <span class="ast-zeit"></span><button type="button" class="ast-kopie" data-kopie="t${j}" aria-label="Quelle der Aufnahme kopieren" data-tip="Quelle kopieren">${IC.kopie}</button></div>`; }).join("") || (S.live ? `<p>Keine passende Aufnahme gefunden.</p>` : "")}</div>${leiste && !unten ? `<h4>Fotos</h4>${leiste}` : ""}</aside>`;
   if (a.fotos.length) { zeigeBild(); Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn")); } if (a.folge) folgeKnoepfe(a); malen(); paare(a); lexikon(a);
   $(".pfo-zurueck").focus({ preventScroll: true });
   if (ein) { const o = g.getBoundingClientRect().top; if (o < 130 || o > innerHeight - 200) el.scrollIntoView({ block: "center" }); }

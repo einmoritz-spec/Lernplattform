@@ -194,10 +194,9 @@ async function live() {
 /* ---------- Großansicht ---------- */
 function gross(i) {
   Zs.akt = i; const b = Zs.l[i], g = $(".pfo-gross"), en = b.en ? ' lang="en"' : "";
-  g.innerHTML = `<div class="pfo-buehne"><img alt="${esc(b.t)}" src="${esc(b.klein)}" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Bild lässt sich nicht laden</span>${nimmt ? "" : `<span class="bild-kn">${symbole(b, i)}</span>`}
+  g.innerHTML = `<header class="pfo-gkopf"><button type="button" class="pfo-zurueck" aria-label="Alle Bilder" data-tip="Alle Bilder">${IC.links}</button><div><h3${en}>${esc(b.t)}</h3></div></header><div class="pfo-buehne"><img alt="${esc(b.t)}" src="${esc(b.klein)}" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Bild lässt sich nicht laden</span>${nimmt ? "" : `<span class="bild-kn">${symbole(b, i)}</span>`}
       ${Zs.l.length > 1 ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Bild">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Bild">${IC.rechts}</button><span class="pfo-nr">${i + 1} / ${Zs.l.length}</span>` : ""}</div>
-    <aside class="pfo-seite"><button type="button" class="pfo-zurueck">${IC.links}Alle Bilder</button>
-      <h3${en}>${esc(b.t)}</h3>${b.x ? `<p class="wr-text"${en}>${esc(b.x)}</p>` : ""}<p>${b.a ? esc(b.a) + ". " : ""}Bild: ${esc(b.w)}</p>
+    <aside class="pfo-seite">${b.x ? `<p class="wr-text"${en}>${esc(b.x)}</p>` : ""}<p>${b.a ? esc(b.a) + ". " : ""}Bild: ${esc(b.w)}</p>
       <div class="pfo-tun">${nimmt && aufsBlattGeht(b) ? `<button type="button" class="knopf pfo-haupt" data-nimm="${i}">${IC.blatt}<span>Einfügen</span></button>` : ""}${aufsBlattGeht(b) ? "" : '<p class="wr-hin">Aufs Arbeitsblatt geht dieses Bild auf freigeschalteten Geräten.</p>'}<button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" href="${esc(b.link)}" target="_blank" rel="noopener noreferrer">${IC.raus}Bei der NASA öffnen</a></div></aside>`;
   g.hidden = false; $(".pfo").classList.add("mit-gross"); Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn"));
   /* das kleine Bild steht sofort da, das große ersetzt es, sobald es geladen ist */
