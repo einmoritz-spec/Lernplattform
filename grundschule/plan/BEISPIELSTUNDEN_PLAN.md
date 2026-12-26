@@ -22,7 +22,7 @@ Seit Dezember 2026 kommen Stunden zu wichtigen Bereichen dazu, die ein Thema noc
 - Einstieg, Methode und Produkt unterscheiden sich von allen vorhandenen Stunden des Themas.
 - Ein fertiges Blatt der Themenseite darf unverändert mit. Dann trägt es das Feld `von` (`"von": "ab:<fach>/<id>#<blatt>"`), damit das Verzeichnis es nicht doppelt zeigt. Wird es geändert, fällt `von` weg.
 - Schrift in eigenen Zeichnungen auf Blättern: `font-family="sans-serif"`. Andere Schriften (etwa Nunito) werden nicht durch die Schrift des Blatts ersetzt.
-- Eigene Zeichnungen liegen als SVG in der Stunde. Fremde Bilder nur aus `bilder/`, damit ihre Quelle bekannt ist.
+- Sachbilder nicht selbst zeichnen, siehe `BILDQUELLEN.md` („Eigene Zeichnungen auf Blättern“). Erlaubte Zeichnungen liegen als SVG in der Stunde. Fremde Bilder nur aus `bilder/`, damit ihre Quelle bekannt ist.
 
 ## Zweite Stunde je Thema (`<id>-2.json`)
 Alle Regeln unten gelten auch hier. Dazu kommt:

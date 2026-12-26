@@ -24,6 +24,11 @@ Schalter: `b.herkunftAus` (ein Baustein), `doc.s.bqAus` (ganzes Blatt). Fehlen d
 Neues Bild: Zeile `"ordner/bild.webp": "kürzel seite"` eintragen. Ein Werk, das nicht in `daten/literatur.json` steht, kommt unter `werke`.
 Unter `offen` stehen Ordner, deren Quelle bei Moritz erfragt ist.
 
+## Eigene Zeichnungen auf Blättern
+Regel von Moritz (25.12.2026): Sachbilder nicht selbst zeichnen. Ist ein Bild die Grundlage des Blatts (Bau eines Tiers, Schaubild, Werkzeug, Vorgang zum Beschriften), muss es ein echtes Foto oder eine richtige Zeichnung mit Quelle sein. Einzelnes Beiwerk darf gezeichnet sein, ebenso Kästchen, Pfeile, Zahlenstrahl, Raster und Umrisse zum Ausmalen.
+- `tools/blattbild.py` setzt Bilder aus `bilder/` mit Linien, Nummern und Schreibkästen zusammen und trägt die Quellen als `bq` ein. Neue Bilder liegen unter `bilder/blaetter/`.
+- Freigestelltes vergrößert prüfen. Nie zwei Aufgaben auf ein Foto legen. Zeigt das Foto die Sache nicht deutlicher als die Zeichnung, bleibt die Zeichnung.
+
 ## Prüfen
 - `python3 tools/bildquellen_pruefen.py`: Bilder ohne Quelle, Angaben ohne Bild, eingebettete Bilder ohne `bq` in fertigen Blättern.
 - `node grundschule/tools/test/bildquellen_test.js` (Server auf Port 8766).
