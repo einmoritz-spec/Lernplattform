@@ -193,12 +193,13 @@
     l.hidden = x.hidden = false;
     const k = klasse(), handy = istHandy(); warHandy = handy;
     document.body.classList.toggle("kw-handy", handy); l.classList.toggle("knapp", handy && $("#kwMini")?.hidden === false);
-    if (handy) { obenHandy(l, x); return; }
-    l.innerHTML = `<nav>${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" id="kwVL-${w}" data-w="${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+    if (handy) { l.classList.remove("eng", "links", "menue"); document.body.classList.remove("kw-oben-links"); obenHandy(l, x); return; }
+    l.innerHTML = `${menueKnopf()}<nav>${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" id="kwVL-${w}" data-w="${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
       ${aktivW === "raster" && KL.rasterWahl ? `<button class="kw-ra-knopf" id="kwRaWahl" data-tip="Anordnung wählen">${KL.rasterBild()}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
     x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}${tvGeht() ? `<button class="kw-x-tv" data-tip="Auf zweitem Bildschirm zeigen">${ic(Bildschirm.IC)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
+    $("#kwMenue", l).onclick = e => menueHandy(e.currentTarget);
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     $("nav", l).oncontextmenu = e => { const a = e.target.closest("a[data-w]"); if (a) { e.preventDefault(); werkzeugMenue(a); } };
     $("#kwRaWahl", l)?.addEventListener("click", e => KL.rasterWahl(e.currentTarget));
@@ -214,12 +215,14 @@
   /* Handy: statt der Leiste oben links ein Knopf mit dem Werkzeugnamen und Pfeil, rechts nur Schließen.
      Der Pfeil klappt alles andere auf: Werkzeuge, Anordnung, Klasse, Timer, Stift, zweiter Bildschirm, Teilen, Vollbild. */
   const PFEIL = "M7 10l5 5 5-5";
+  const menueKnopf = () => `<button class="kw-menue-knopf" id="kwMenue" aria-haspopup="true" aria-label="${esc(W[aktivW].name)}, Menü öffnen">${ic(W[aktivW].ic || "M4 4h16v16H4z")}<b>${esc(W[aktivW].name)}</b>${ic(PFEIL, ' class="pf"')}</button>`;
   function obenHandy(l, x) {
-    l.innerHTML = `<button class="kw-menue-knopf" id="kwMenue" aria-haspopup="true" aria-label="${esc(W[aktivW].name)}, Menü öffnen">${ic(W[aktivW].ic || "M4 4h16v16H4z")}<b>${esc(W[aktivW].name)}</b>${ic(PFEIL, ' class="pf"')}</button>`;
+    l.innerHTML = menueKnopf();
     x.innerHTML = nurTafel() ? "" : `<button class="kw-x-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`;
     $("#kwMenue", l).onclick = e => menueHandy(e.currentTarget);
     $(".kw-x-zu", x)?.addEventListener("click", verlassen);
   }
+  /* Tablet: Passen die Werkzeuge nicht in die Leiste, klappt derselbe Knopf nur die Werkzeuge auf; alles andere steht daneben (eng) */
   function menueHandy(knopf) {
     const k = klasse(), tun = { uhr: miniAuf, stift: () => KL.stift.schalten(), tv: aufTv, teilen, voll: () => echt(!fsEl()), klasse: () => klassenWahl(knopf), raster: () => KL.rasterWahl(knopf) };
     const unten = [
@@ -230,9 +233,9 @@
       fsGeht() && ["voll", fsEl() ? IC.vollAus : IC.voll, fsEl() ? "Verkleinern" : "Vollbild"],
     ].filter(Boolean);
     pop(knopf, `<nav class="kw-me-werkz">${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" data-w="${w}"${w === aktivW ? ' class="aktiv" aria-current="page"' : ""}>${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span></a>`).join("")}</nav>
-      ${aktivW === "raster" || k ? `<div class="kw-me-zeilen">${aktivW === "raster" ? `<button data-m="raster">${KL.rasterBild()}<span>Anordnung wählen</span>${ic(PFEIL, ' class="pf"')}</button>` : ""}
+      ${!warHandy ? "" : `${aktivW === "raster" || k ? `<div class="kw-me-zeilen">${aktivW === "raster" ? `<button data-m="raster">${KL.rasterBild()}<span>Anordnung wählen</span>${ic(PFEIL, ' class="pf"')}</button>` : ""}
         ${k ? `<button data-m="klasse">${ic(KIDS)}<span>${esc(k.name)}</span>${ic(PFEIL, ' class="pf"')}</button>` : ""}</div>` : ""}
-      <div class="kw-me-tun">${unten.map(([m, bild, t]) => `<button data-m="${m}"${m === "stift" && KL.stift.an ? ' class="an"' : ""}>${bild}<span>${t}</span></button>`).join("")}</div>`, p => {
+      <div class="kw-me-tun">${unten.map(([m, bild, t]) => `<button data-m="${m}"${m === "stift" && KL.stift.an ? ' class="an"' : ""}>${bild}<span>${t}</span></button>`).join("")}</div>`}`, p => {
       p.classList.add("kw-me-pop");
       p.style.left = p.style.top = ""; p.classList.remove("oben"); // Platz steht im CSS: immer unter dem Pfeil
       p.onclick = ev => {
@@ -607,11 +610,20 @@
   /* ist ein Werkzeug gerade zu sehen (allein oder in der Anordnung)? */
   const sichtbar = w => aktivW === w || (aktivW === "raster" && !!KL.inRaster?.(w));
 
-  /* reicht der Platz nicht, zeigt die Leiste nur Symbole (Name beim Überfahren) */
+  /* Die Leiste nimmt die erste Stufe, in der jedes Werkzeug zu sehen ist: mittig mit Namen, mittig nur Symbole (Name beim Überfahren),
+     links beginnend nur Symbole (nutzt den ganzen Platz bis zu den Knöpfen rechts), sonst ein Knopf mit Pfeil wie am Handy.
+     Mit Touch entfällt die dritte Stufe: Ohne Überfahren sieht man dort keine Namen, das Menü hat welche. */
+  const STUFEN = ["", "eng", "eng links", "links menue"], TOUCH = matchMedia("(pointer:coarse)");
   function eng() {
-    const l = $("#kwVL"), nav = $("nav", l || document.createElement("i")); if (!nav) return;
-    l.classList.remove("eng");
-    if (nav.scrollWidth > nav.clientWidth + 1) l.classList.add("eng");
+    const l = $("#kwVL"), nav = l && $("nav", l); if (!nav) return;
+    for (const stufe of STUFEN) {
+      if (stufe === "eng links" && TOUCH.matches) continue;
+      l.classList.remove("eng", "links", "menue"); if (stufe) l.classList.add(...stufe.split(" "));
+      const a = nav.lastElementChild; // nicht scrollWidth: darin zählen auch die Namensschilder zum Überfahren mit
+      if (!a || a.getBoundingClientRect().right <= nav.getBoundingClientRect().right + 1) break;
+    }
+    document.body.classList.toggle("kw-oben-links", l.classList.contains("links"));
+    if (!l.classList.contains("menue")) $(".kw-me-pop")?.remove();
   }
   const istHandy = () => matchMedia("(max-width:600px), (max-height:500px) and (pointer:coarse)").matches; // hochkant und quer
   let warHandy = false;
@@ -623,7 +635,7 @@
     if (!an && obenWeg) return; // Ausblenden läuft schon – jede weitere Mausbewegung soll es nicht immer wieder hinausschieben
     clearTimeout(obenT); obenWeg = !an;
     if (an) { document.body.classList.add("kw-oben"); if (dauer) obenT = setTimeout(() => obenZeigen(false), dauer); }
-    else obenT = setTimeout(() => { obenWeg = false; if (!$(".kw-vl:hover, .kw-x:hover, .kw-kw-pop")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, warte);
+    else obenT = setTimeout(() => { obenWeg = false; if (!$(".kw-vl:hover, .kw-x:hover, .kw-kw-pop, .kw-me-pop")) document.body.classList.remove("kw-oben"); else obenZeigen(true, 1500); }, warte);
   }
   /* Die Leiste erscheint nur ganz am oberen Rand (Maus an den Bildschirmrand), nicht schon über den Bedienelementen der Werkzeuge
      darunter (z. B. Reiter „Rufer | Regeln“ einer Aktivierung) – sonst schiebt sie sich genau über das, was man anklicken will.
@@ -665,7 +677,7 @@
     else if (e.key === "?" || (e.key === "ß" && e.shiftKey)) { e.preventDefault(); e.stopPropagation(); hilfe(); }
     else if (e.key === "k" && D.klassen.length) {
       e.preventDefault(); e.stopPropagation(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
-      setTimeout(() => { const b = $("#kwKlasse, #kwMenue"); if (b) klassenWahl(b); else geh("#/klasse/liste"); }, da ? 0 : 260);
+      setTimeout(() => { const b = $("#kwKlasse") || $("#kwMenue"); if (b) klassenWahl(b); else geh("#/klasse/liste"); }, da ? 0 : 260);
     }
   }, true);
   /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Tafelansicht und Vollbild beenden */
@@ -673,7 +685,7 @@
     if (!/^#\/klasse/.test(location.hash)) {
       if (aktivW) W[aktivW].weg?.(); aktivW = null; bildschirmAus();
       try { localStorage.removeItem("gsp.kwOffen"); } catch { }
-      document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben", "kw-handy");
+      document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben", "kw-oben-links", "kw-handy");
       if (fsEl()) echt(false);
       $(".kw-pop")?.remove(); $(".kw-ov")?.remove(); oben();
     }
