@@ -24,7 +24,7 @@ const BILD = {
   namen: "~M5 19L12 5l7 14M7.5 14h9~", oben: "~M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z~<circle cx=\"12\" cy=\"12\" r=\"3\"/>", leer: "~M5 12a7 7 0 1 0 2.5-5.300M5 4v4h4~",
   "r-wuerfel": "~M4 8l8-4 8 4v8l-8 4-8-4z~~M10 10.500a2 2 0 1 1 2.5 2v1.500M12.5 16.500v.1~", "r-gegen": satt("M12 3l2.7 5.9 6.3.7-4.7 4.3 1.3 6.3-5.6-3.2-5.6 3.2 1.3-6.300L3 9.600l6.3-.7z"), "r-koerper": "~M3 20h8v-8H3zM13 20l4.5-8 4.5 8z~<circle cx=\"12\" cy=\"6\" r=\"3.5\"/>" };
 const weich = t => t * t * (3 - 2 * t), misch = (a, b, t) => a + (b - a) * t, eins = v => Math.max(0, Math.min(1, v)), zufall = l => l[Math.floor(Math.random() * l.length)];
-const winzig = z => { const b = Math.max(...z.map(c => c[0])) + 1, h = Math.max(...z.map(c => c[1])) + 1, g = 5; return `<svg viewBox="${(b - g) / 2} ${(h - g) / 2} ${g} ${g}" aria-hidden="true">${z.map(([x, y]) => `<rect x="${x + .05}" y="${y + .05}" width=".9" height=".9" rx=".12"/>`).join("")}</svg>`; };
+const winzig = z => { const b = Math.max(...z.map(c => c[0])) + 1, h = Math.max(...z.map(c => c[1])) + 1, g = 5; return `<svg viewBox="${(b - g) / 2} ${(h - g) / 2} ${g} ${g}" aria-hidden="true" style="fill:currentColor;stroke:none">${z.map(([x, y]) => `<rect x="${x + .06}" y="${y + .06}" width=".88" height=".88" rx=".1"/>`).join("")}</svg>`; };
 
 /* ---------- Geometrie ---------- */
 const geo = (p, uv) => { const g = new T.BufferGeometry(); g.setAttribute("position", new T.Float32BufferAttribute(p, 3)); if (uv) g.setAttribute("uv", new T.Float32BufferAttribute(uv, 2)); g.computeVertexNormals(); return g; };
@@ -173,12 +173,12 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   let laufend = [], ablauf = 0;
   const bewege = (ms, f, art) => new Promise(ok => { laufend.push({ t: 0, ms: ruhig ? 1 : ms, f, ok, art }); neu(); });
   const halte = () => { const l = laufend; laufend = []; ablauf++; for (const b of l) { if (b.art !== "klapp") b.f(1); b.ok(false); } ding.position.x = 0; };
-  async function falten(zu, ms = 1500) { const von = teile.map(x => x.t), l = teile, w = Math.max(...von.map(t => Math.abs(t - zu)), 0); return w < 1e-4 ? true : bewege(ms * (.35 + .65 * w), k => { l.forEach((x, i) => { x.t = k === 1 ? zu : misch(von[i], zu, weich(k)); }); werteRegler(); }, "klapp"); }
+  async function falten(zu, ms = 3000) { const von = teile.map(x => x.t), l = teile, w = Math.max(...von.map(t => Math.abs(t - zu)), 0); return w < 1e-4 ? true : bewege(ms * (.35 + .65 * w), k => { l.forEach((x, i) => { x.t = k === 1 ? zu : misch(von[i], zu, weich(k)); }); werteRegler(); }, "klapp"); }
   /* Fertig gefaltet bleibt der Körper ruhig stehen (Wunsch von Moritz, 26.12.2026). Nur ein falsches Netz ruckelt kurz. */
   const ruetteln = () => bewege(500, k => { ding.position.x = Math.sin(k * 25) * .06 * (1 - k); });
   const istZu = () => teile.length > 0 && teile.every(x => (!x.achse && !x.rund) || x.t > .999), istAuf = () => teile.every(x => x.t < .001);
   async function geschlossen() { ergebnis(); if (N.faltung && !N.faltung.gut) await ruetteln(); }
-  async function ganz(zu) { halte(); const ich = ablauf; if (Z.ansicht === "bauen") { Z.oben = !zu; schalte(); fliege(ziel(), 1300); } if (zu) loesche(); else { mal.visible = false; schalte(); } const ok = await falten(zu ? 1 : 0); if (!ok || ich !== ablauf) return false; zeigeRegler(); if (zu) await geschlossen(); else aufgeklappt(); return ich === ablauf; }
+  async function ganz(zu) { halte(); const ich = ablauf; if (Z.ansicht === "bauen") { Z.oben = !zu; schalte(); fliege(ziel(), 2600); } if (zu) loesche(); else { mal.visible = false; schalte(); } const ok = await falten(zu ? 1 : 0); if (!ok || ich !== ablauf) return false; zeigeRegler(); if (zu) await geschlossen(); else aufgeklappt(); return ich === ablauf; }
   function aufgeklappt() { teile.forEach(x => { x.rot = false; }); faerbe(); loesche(); if (Z.ansicht === "bauen") plaetze(); melden(); }
   const loesche = () => leere(mal);
 
@@ -202,7 +202,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   function baue(neueZelle) { halte(); spruch = null; if (!istAuf()) { Z.oben = true; fliege(ziel(), 700); } lege(wuerfelnetz(zellen, { mittig: false })); plaetze(); leiste(); if (neueZelle) { const x = teile[zellen.length - 1]; x.fall = .9; bewege(260, k => { x.fall = .9 * (1 - k * k); }); } }
   async function wechsle(netz) {   // von Netz zu Netz über den fertigen Würfel
     halte(); spruch = null; const ich = ablauf;
-    if (N?.art === "wuerfel" && !ruhig) { if (!await falten(1, 750) || ich !== ablauf) return; lege(netz, 1); leiste(); await falten(0, 1300); } else { lege(netz); leiste(); }
+    if (N?.art === "wuerfel" && !ruhig) { if (!await falten(1, 1500) || ich !== ablauf) return; lege(netz, 1); leiste(); await falten(0, 2600); } else { lege(netz); leiste(); }
     if (ich === ablauf) zeigeRegler();
   }
   function zeige(a) { halte(); loesche(); spruch = null; A = null; const vor = Z.ansicht; Z.ansicht = a; Z.oben = a === "bauen" || a === "raetsel";
@@ -221,7 +221,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
     if (Z.raetsel === "gegen") { A.antwort = N.flaechen[A.stern].gegen; if (!richtig) A.falsch = w; }
     const dazu = Z.raetsel === "koerper" ? KOERPER[A.loesung].name : Z.raetsel === "gegen" ? (richtig ? "" : "Die grüne Fläche liegt gegenüber") : A.loesung ? "Das ist ein Würfelnetz" : warum();
     spruch = [(richtig ? "Richtig!" : "Leider nein.") + (dazu ? " " + dazu : ""), richtig ? "gut" : "nein"];
-    faerbe(); leiste(); Z.oben = false; schalte(); fliege(ziel(), 1500); await ganz(true);
+    faerbe(); leiste(); Z.oben = false; schalte(); fliege(ziel(), 2600); await ganz(true);
   }
 
   /* ---------- Bedienung ---------- */
@@ -276,7 +276,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
     const t = teile[o.userData.i]; if (!t.achse && !t.rund) return true;
     if (laufend.length) halte(); const von = t.t, zu = von > .5 ? 0 : 1, war = istZu();
     if (war) { loesche(); teile.forEach(x => { x.rot = false; }); faerbe(); }
-    bewege(700, k => { t.t = k === 1 ? zu : misch(von, zu, weich(k)); zeigeRegler(); }, "klapp").then(ok => { if (ok && istZu()) geschlossen(); }); return true;
+    bewege(1400, k => { t.t = k === 1 ? zu : misch(von, zu, weich(k)); zeigeRegler(); }, "klapp").then(ok => { if (ok && istZu()) geschlossen(); }); return true;
   }
 
   /* ---------- Blick: drehen, zoomen, ausrollen ---------- */
