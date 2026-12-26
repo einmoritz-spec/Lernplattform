@@ -1264,6 +1264,98 @@
   "wm-89252d44": [
    "Nizil Shah, CC BY-SA 4.0, commons.wikimedia.org",
    "Nizil Shah, CC BY-SA 4.0"
+  ],
+  "wm-eef78c6d": [
+   "Sanjay Acharya, CC BY-SA 4.0, commons.wikimedia.org",
+   "Sanjay Acharya, CC BY-SA 4.0"
+  ],
+  "wm-00773037": [
+   "Tiia Monto, CC BY-SA 4.0, commons.wikimedia.org",
+   "Tiia Monto, CC BY-SA 4.0"
+  ],
+  "wm-939ea400": [
+   "Ulivinico, CC BY-SA 4.0, commons.wikimedia.org",
+   "Ulivinico, CC BY-SA 4.0"
+  ],
+  "wm-ddf44fc1": [
+   "Mx. Granger, CC0, commons.wikimedia.org",
+   "Mx. Granger, CC0"
+  ],
+  "wm-65d69f6d": [
+   "Judgefloro, CC0, commons.wikimedia.org",
+   "Judgefloro, CC0"
+  ],
+  "wm-e10aaa74": [
+   "Alexis Doine, CC0, commons.wikimedia.org",
+   "Alexis Doine, CC0"
+  ],
+  "wm-b78a938f": [
+   "Solakay, CC BY-SA 4.0, commons.wikimedia.org",
+   "Solakay, CC BY-SA 4.0"
+  ],
+  "wm-c5b03c22": [
+   "Lablascovegmenu, CC BY 2.0, commons.wikimedia.org",
+   "Lablascovegmenu, CC BY 2.0"
+  ],
+  "wm-438e5d88": [
+   "Maduixa at Serbian Wikipedia, gemeinfrei, commons.wikimedia.org",
+   "Maduixa at Serbian Wikipedia, gemeinfrei"
+  ],
+  "wm-71a93c94": [
+   "fireworks, CC0, commons.wikimedia.org",
+   "fireworks, CC0"
+  ],
+  "wm-233ffd85": [
+   "Ocdp, CC0, commons.wikimedia.org",
+   "Ocdp, CC0"
+  ],
+  "wm-b888b7a0": [
+   "Tomasz Sienicki, CC BY 4.0, commons.wikimedia.org",
+   "Tomasz Sienicki, CC BY 4.0"
+  ],
+  "wm-9fc4fbf2": [
+   "Elke Wetzig (Elya), CC BY-SA 3.0, commons.wikimedia.org",
+   "Elke Wetzig (Elya), CC BY-SA 3.0"
+  ],
+  "wm-d88df25f": [
+   "ORUM 2 ZEOWM, CC0 (Ausschnitt), commons.wikimedia.org",
+   "ORUM 2 ZEOWM, CC0 (Ausschnitt)"
+  ],
+  "wm-dc6318b5": [
+   "Popo le Chien, CC0, commons.wikimedia.org",
+   "Popo le Chien, CC0"
+  ],
+  "wm-3f8233d5": [
+   "Lmbuga (Luis Miguel Bugallo Sánchez), CC BY-SA 4.0, commons.wikimedia.org",
+   "Lmbuga (Luis Miguel Bugallo Sánchez), CC BY-SA 4.0"
+  ],
+  "wm-db4a526a": [
+   "Divya Thakur, CC BY-SA 2.0, commons.wikimedia.org",
+   "Divya Thakur, CC BY-SA 2.0"
+  ],
+  "wm-e51da64a": [
+   "Mangosapiens, CC BY-SA 4.0, commons.wikimedia.org",
+   "Mangosapiens, CC BY-SA 4.0"
+  ],
+  "wm-bc52c1e2": [
+   "Department of Foreign Affairs and Trade, CC BY 2.0, commons.wikimedia.org",
+   "Department of Foreign Affairs and Trade, CC BY 2.0"
+  ],
+  "wm-10150420": [
+   "Fumikas Sagisavas, CC0, commons.wikimedia.org",
+   "Fumikas Sagisavas, CC0"
+  ],
+  "wm-7a86f18d": [
+   "Karikkan, CC BY-SA 4.0, commons.wikimedia.org",
+   "Karikkan, CC BY-SA 4.0"
+  ],
+  "wm-a416af3e": [
+   "Elisardojm, CC BY-SA 4.0, commons.wikimedia.org",
+   "Elisardojm, CC BY-SA 4.0"
+  ],
+  "wm-67e8f97f": [
+   "James St. John, CC BY 2.0, commons.wikimedia.org",
+   "James St. John, CC BY 2.0"
   ]
  },
  "ordner": {
@@ -2568,7 +2660,30 @@
   "blaetter/werken/drillbohrer.webp": "wm-9bc401af",
   "blaetter/werken/schleifklotz.webp": "wm-2d946739",
   "blaetter/sachunterricht/seerose-bau.webp": "wm-d379db72",
-  "blaetter/sachunterricht/milchzahn-roentgen.webp": "wm-89252d44"
+  "blaetter/sachunterricht/milchzahn-roentgen.webp": "wm-89252d44",
+  "sachunterricht/ernaehrung/kichererbsen.webp": "wm-eef78c6d",
+  "sachunterricht/ernaehrung/kidneybohnen.webp": "wm-00773037",
+  "sachunterricht/ernaehrung/weisse-bohnen.webp": "wm-939ea400",
+  "sachunterricht/ernaehrung/trockenerbsen.webp": "wm-ddf44fc1",
+  "sachunterricht/ernaehrung/sojabohnen.webp": "wm-65d69f6d",
+  "sachunterricht/ernaehrung/edamame.webp": "wm-e10aaa74",
+  "sachunterricht/ernaehrung/ackerbohnen.webp": "wm-b78a938f",
+  "sachunterricht/ernaehrung/suesslupinen.webp": "wm-c5b03c22",
+  "sachunterricht/ernaehrung/mungbohnen.webp": "wm-438e5d88",
+  "sachunterricht/ernaehrung/tofu.webp": "wm-71a93c94",
+  "sachunterricht/ernaehrung/tempeh.webp": "wm-233ffd85",
+  "sachunterricht/ernaehrung/seitan.webp": "wm-b888b7a0",
+  "sachunterricht/ernaehrung/sojaschnetzel.webp": "wm-9fc4fbf2",
+  "sachunterricht/ernaehrung/sojadrink.webp": "wm-d88df25f",
+  "sachunterricht/ernaehrung/hummus.webp": "wm-dc6318b5",
+  "sachunterricht/ernaehrung/walnuss-foto.webp": "wm-3f8233d5",
+  "sachunterricht/ernaehrung/haselnuss-foto.webp": "wm-db4a526a",
+  "sachunterricht/ernaehrung/mandel.webp": "wm-e51da64a",
+  "sachunterricht/ernaehrung/erdnuss.webp": "wm-bc52c1e2",
+  "sachunterricht/ernaehrung/cashew.webp": "wm-10150420",
+  "sachunterricht/ernaehrung/pistazie.webp": "wm-7a86f18d",
+  "sachunterricht/ernaehrung/esskastanie.webp": "wm-a416af3e",
+  "sachunterricht/ernaehrung/kokosnuss.webp": "wm-67e8f97f"
  },
  "offen": {}
 }

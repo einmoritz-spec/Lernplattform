@@ -35,8 +35,8 @@ const kontrast = p => p.evaluate(() => {
     if (ZIEL) await p.screenshot({ path: ZIEL + "/uebersicht.png" });
     for (const [n, w] of [["Stieglitz", "Alexis Tinker-Tsavalas"], ["Neuntöter", "Dietmar K. L. Moser"], ["Grünspecht", "nbasargin"]]) {
       await p.locator(".arb-k", { hasText: n }).click(); await p.waitForFunction(() => document.querySelector(".arb-fotos img")?.naturalWidth > 0);
-      const t = await p.textContent(".arb-fotos figcaption");
-      pruefe(n + ": Foto mit Urheber und Lizenz", t.includes(w) && t.includes("CC BY 4.0") && /inaturalist\.org\/observations/.test(await p.getAttribute(".arb-fotos figcaption a", "href")));
+      const t = await p.textContent(".arb-quellen");
+      pruefe(n + ": Foto mit Urheber und Lizenz", t.includes(w) && t.includes("CC BY 4.0") && /inaturalist\.org\/observations/.test(await p.getAttribute(".arb-quellen a[href^=http]", "href")));
       const k = await kontrast(p); pruefe(`${n}: Schrift im dunklen Design, kleinster Kontrast ${k[0].toFixed(1)} (${k[2]})`, k[0] >= 4.5);
       if (ZIEL) await p.screenshot({ path: `${ZIEL}/${n === "Stieglitz" ? "stieglitz" : n === "Neuntöter" ? "neuntoeter" : "gruenspecht"}.png` });
       await p.click(".arb-zu");
