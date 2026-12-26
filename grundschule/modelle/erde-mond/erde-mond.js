@@ -11,6 +11,7 @@
    Flüssig bleibt es so: gezeichnet wird nur, wenn sich etwas ändert; in Bewegung sinkt bei Bedarf die Auflösung, im Stand ist sie wieder voll;
    graue Bilder liegen einkanalig im Grafikspeicher (ein Viertel des Platzes); erst kommen kleine Bilder, dann die feinen. */
 import * as T from "../three-klein.js";
+import { ECK, ERDE, WOLKEN, LUFT, MOND, SONNE } from "./flaechen.js";
 
 const RAD = Math.PI / 180, MOND_R = 1737.4 / 6371, MOND_NAH = 4.2, MOND_ECHT = 384400 / 6371, SCHIEFE = 23.44 * RAD, BAHN = 5.14 * RAD, BAHN_NAH = 28 * RAD, MONAT = 29.53;
 const SONNE_R = 109.2, SONNE_NAH = 11.5, SONNE_KLEIN = 2.7, SONNE_WEIT = 2400;
@@ -32,107 +33,13 @@ const phase = tag => { const a = ((tag / MONAT) % 1 + 1) % 1; for (const [m, n] 
 const ort = (lat, lon, r = 1) => new T.Vector3(Math.cos(lat * RAD) * Math.cos(lon * RAD) * r, Math.sin(lat * RAD) * r, -Math.cos(lat * RAD) * Math.sin(lon * RAD) * r);
 const weich = t => t * t * (3 - 2 * t), misch = (a, b, t) => a + (b - a) * t;
 
-/* ---------- Oberflächen ---------- */
-const ECK = `varying vec2 vUv; varying vec2 vTag; varying vec3 vN; varying vec3 vP;
-#ifdef KACHEL
-uniform vec4 stueck;
-#endif
-void main(){ vUv=uv; vTag=uv;
-#ifdef KACHEL
-  vUv=stueck.xy+uv*stueck.zw;
-#endif
- vN=normalize(mat3(modelMatrix)*normal); vec4 p=modelMatrix*vec4(position,1.); vP=p.xyz; gl_Position=projectionMatrix*viewMatrix*p; }`;
-const GEMEINSAM = `varying vec2 vUv; varying vec2 vTag; varying vec3 vN; varying vec3 vP; uniform vec3 sonne; uniform vec3 achse; uniform float kraft;
-/* Neigung des Geländes: Ost- und Nordanteil aus zwei grauen Bildern (128 = eben) */
-vec3 gelaende(sampler2D o, sampler2D n, float k){
-  vec3 N=normalize(vN); vec3 ost=cross(achse,N); float l=length(ost); if(l<.02) return N; ost/=l; vec3 nord=cross(N,ost);
-  vec2 d=(vec2(texture2D(o,vUv).r,texture2D(n,vUv).r)-128./255.)*2.*k; return normalize(N-ost*d.x-nord*d.y); }
-/* Anteil der Sonne, der bei Abstand d von der Schattenachse noch zu sehen ist */
-float frei(float d, float kern, float halb){ float x=clamp((d-kern)/(halb-kern),0.,1.); return 1.-.63662*(acos(x)-x*sqrt(1.-x*x)); }
-vec3 quer(vec3 p){ return p-sonne*dot(p,sonne); }
-vec3 film(vec3 c){ return clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.); }`;
-const ERDE = GEMEINSAM + `
-uniform sampler2D tag, nacht, wolken, wasser, no, nn; uniform float wAn, relief; uniform vec4 schatten; uniform vec2 kegel;
-void main(){
-  vec3 G=normalize(vN), N=gelaende(no,nn,relief), V=normalize(cameraPosition-vP), H=normalize(sonne+V);
-  float roh=dot(G,sonne), hell=max(dot(N,sonne),0.)*smoothstep(-.06,.12,roh), w=texture2D(wasser,vUv).r;
-  vec3 b=texture2D(tag,vTag).rgb; b=mix(b,mix(vec3(dot(b,vec3(.3,.59,.11))),b,.85)*vec3(1.05,1.25,1.3)+vec3(.0,.006,.016),w);
-  /* Wolkenschatten: ein Stück in Richtung Sonne versetzt nachsehen */
-  vec3 ost=normalize(cross(achse,G)+1e-5), nord=cross(G,ost); float c=max(sqrt(max(1.-G.y*G.y,0.)),.15);
-  vec2 v=vec2(dot(sonne,ost)/(6.2832*c),dot(sonne,nord)/3.1416)*.011;
-  float s=texture2D(wolken,vUv+v).r*wAn; hell*=1.-.62*s;
-  vec3 licht=mix(vec3(1.,.52,.28),vec3(1.,.985,.95),smoothstep(0.,.3,roh))*kraft;
-  if(schatten.w>.5) licht*=frei(length(quer(vP)-schatten.xyz),kegel.x,kegel.y);
-  vec3 f=b*licht*hell*2.1;
-  /* Sonnenglanz auf dem Meer: schmaler Kern, breiter Schimmer, am Rand stärker */
-  float nh=max(dot(G,H),0.), fr=.04+.96*pow(1.-max(dot(V,H),0.),5.);
-  f+=w*licht*(pow(nh,420.)*.55+pow(nh,70.)*.22+pow(nh,14.)*.05)*(.6+fr*3.)*smoothstep(0.,.15,roh)*(1.-.8*s);
-  float dunkel=max(smoothstep(.06,-.14,roh),1.-kraft), li=texture2D(nacht,vUv).r;
-  float wo=texture2D(wolken,vUv).r*wAn;
-  f+=dunkel*(vec3(1.,.72,.38)*pow(li,1.7)*2.3*(1.-.75*wo)+b*vec3(.018,.026,.05));
-  /* Luft vor der Oberfläche */
-  float rand=pow(1.-max(dot(G,V),0.),3.2); f=mix(f,vec3(.24,.5,1.)*smoothstep(-.12,.5,roh)*1.15*kraft,rand*.72*max(kraft,.3));
-  gl_FragColor=vec4(film(f),1.);
-  #include <colorspace_fragment>
-}`;
-const WOLKEN = GEMEINSAM + `
-uniform sampler2D wolken; uniform float wAn; uniform vec4 schatten; uniform vec2 kegel;
-void main(){
-  vec3 G=normalize(vN), V=normalize(cameraPosition-vP); float roh=dot(G,sonne), d=texture2D(wolken,vUv).r;
-  vec3 ost=normalize(cross(achse,G)+1e-5), nord=cross(G,ost); vec2 v=vec2(dot(sonne,ost),dot(sonne,nord))*.0016;
-  float dick=d-texture2D(wolken,vUv+v).r;                       // zur Sonne hin dünner = beleuchtete Flanke
-  vec3 licht=mix(vec3(1.,.46,.24),vec3(1.),smoothstep(-.02,.3,roh))*kraft; if(schatten.w>.5) licht*=frei(length(quer(vP)-schatten.xyz),kegel.x,kegel.y);
-  vec3 f=licht*(max(roh,0.)*1.75+.03)*(1.+clamp(dick*1.6,-.38,.3))+vec3(.012,.018,.035);
-  float rand=pow(1.-max(dot(G,V),0.),3.); f=mix(f,vec3(.3,.55,1.)*smoothstep(-.1,.5,roh)*kraft,rand*.6);
-  gl_FragColor=vec4(film(f),smoothstep(.04,.85,d)*.96*wAn*mix(.35,1.,smoothstep(-.15,.1,roh)));
-  #include <colorspace_fragment>
-}`;
-const LUFT = GEMEINSAM + `
-uniform float radius;
-void main(){
-  /* Weg des Blicks durch die Lufthülle: dicht am Boden hell, nach außen weich ins Schwarz */
-  vec3 V=normalize(vP-cameraPosition); float b=length(cross(cameraPosition,V)), t=clamp((radius-b)/(radius-1.),0.,1.);
-  vec3 q=normalize(cameraPosition+V*-dot(cameraPosition,V)); float roh=dot(q,sonne);
-  float a=pow(t,2.6)*smoothstep(-.28,.45,roh)*kraft;
-  vec3 f=mix(vec3(1.,.42,.16),vec3(.27,.56,1.),smoothstep(-.16,.2,roh));
-  gl_FragColor=vec4(f*a*1.15,a);
-  #include <colorspace_fragment>
-}`;
-const MOND = GEMEINSAM + `
-uniform sampler2D tag, no, nn; uniform float relief; uniform vec3 erde; uniform float schein; uniform float finster; uniform vec2 kegel;
-void main(){
-  vec3 G=normalize(vN), N=gelaende(no,nn,relief), V=normalize(cameraPosition-vP);
-  float a=texture2D(tag,vUv).r; a=pow(a,3.)*1.25;
-  /* Mondstaub streut fast gleichmäßig (Lommel-Seeliger): Der Vollmond wirkt flach wie in echt, nicht wie eine Billardkugel */
-  float l=max(dot(N,sonne),0.)*smoothstep(-.01,.05,dot(G,sonne)), v=max(dot(N,V),.05), h=mix(l,l/(l+v)*1.25,.55);
-  vec3 f=a*vec3(1.03,1.,.95)*h*1.75*kraft;
-  if(finster>.5){                                              // im Erdschatten: rotes Restlicht, das die Lufthülle der Erde hineinlenkt
-    float d=length(quer(vP)), k=smoothstep(kegel.x+.015,kegel.x-.015,d);
-    f=f*frei(d,kegel.x,kegel.y)*(1.-k)+f*k*mix(mix(vec3(.3,.02,0.),vec3(.42,.105,.002),smoothstep(0.,.35,d)),vec3(.5,.33,.17),smoothstep(.3,.65,d))*1.15; }   // Farben nach modelle/mondfinsternis/licht.js
-  f+=a*vec3(.5,.7,1.)*max(dot(G,erde),0.)*schein*.95*kraft;               // Erdschein auf der Nachtseite
-  gl_FragColor=vec4(film(f),1.);
-  #include <colorspace_fragment>
-}`;
-
-const SONNE = GEMEINSAM + `
-uniform sampler2D tag; uniform float gluehen;
-void main(){
-  vec3 G=normalize(vN), V=normalize(cameraPosition-vP); float m=max(dot(G,V),0.), a=texture2D(tag,vUv).r;
-  /* Aufnahme in ultraviolettem Licht, die Farben sind gewählt: dunkles Orange bis fast Weiß */
-  float h=pow(a,1.35); vec3 f=mix(vec3(.72,.13,.006),vec3(1.,.46,.045),smoothstep(0.,.38,h)); f=mix(f,vec3(1.,.93,.62),smoothstep(.3,.95,h));
-  f*=mix(.72,1.22,pow(m,.55)); f+=vec3(1.,.42,.08)*pow(1.-m,3.)*.75;
-  f=mix(f*1.25,vec3(1.35,1.12,.72)*(.75+.5*m),gluehen);
-  gl_FragColor=vec4(mix(vec3(.03,.028,.027)*(.4+a),f,kraft),1.);
-  #include <colorspace_fragment>
-}`;
-
 /* stand: Ansicht, mit der es losgeht (Rückgabe von lage()); beiRege, beiRuhe: das Modell bewegt sich, steht wieder still (für Striche an der Tafel und zum Merken) */
 export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, beiRuhe = null } = {}) {
   const el = document.createElement("div"); el.className = "em";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell von Sonne, Erde und Mond"></canvas><div class="em-schilder" aria-hidden="true"></div>
     <div class="em-licht" hidden><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M2 12h50M43 4l9 8-9 8"/></svg><span>150 Mio. km</span></div><div class="em-fenster" hidden><canvas width="460" height="460"></canvas><span></span></div>
     <div class="em-oben"><div class="em-ansicht" role="group" aria-label="Ansicht">
-      <button data-a="sonne">Sonne</button><button data-a="erde">Erde</button><button data-a="mond">Mond</button><button data-a="alle">Zusammen</button></div>
+      <button data-a="sonne">Sonne</button><button data-a="erde">Erde</button><button data-a="mond">Mond</button><button data-a="alle">Zusammen</button><button data-a="magnet">Magnetfeld</button></div>
       <div class="em-ansicht em-modus" role="group" aria-label="Was willst du sehen?"><button data-m="phasen">Phasen</button><button data-m="sofi">Sonnenfinsternis</button><button data-m="mofi">Mondfinsternis</button></div></div>
     <div class="em-unten"><div class="em-wert" aria-live="off"></div><div class="em-zeit" aria-live="off"><span></span><span></span></div>
       <div class="em-regler"><button class="em-lauf"></button><input type="range"></div><div class="em-schalter"></div></div>
@@ -335,7 +242,7 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
   regler.oninput = () => { Z.laeuft = false; REGLER[art()][1](+regler.value); werte(); neu(); };
   /* Beim Mond bleibt der Blick von der Erde aus stehen, während er weiterwandert */
   const mitMond = f => { const v = mondWinkel(); f(); if (Z.ansicht === "mond") { B.az += mondWinkel() - v; if (flug) { flug.von.az += mondWinkel() - v; flug.zu.az += mondWinkel() - v; } } };
-  $(".em-oben").onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.a) zeige(b.dataset.a); else { Z.modus = b.dataset.m; Z.aus = false; if (Z.modus !== "phasen") Z.echt = false; zeige("alle"); } };
+  $(".em-oben").onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.a === "magnet") magnetAuf(); else if (b.dataset.a) zeige(b.dataset.a); else { Z.modus = b.dataset.m; Z.aus = false; if (Z.modus !== "phasen") Z.echt = false; zeige("alle"); } };
   function zeige(a, sofort) { Z.ansicht = a; Z.laeuft = false; if (a !== "alle" && a !== "mond") Z.aus = false; abstand = abZiel(); leiste(); stelle(); const z = ziel(); if (sofort) { B = z; flug = null; } else { B = { ...z, ab: z.ab * 1.3 }; fluege(z, 700); if (a === "sonne" && !Z.vergleich && !matchMedia("(prefers-reduced-motion:reduce)").matches) lauf(); } neu(); }   // „Sonne“ läuft gleich los, sonst sieht man das Kreisen nicht
   $(".em-schalter").onclick = e => { const k = e.target.closest("[data-s]")?.dataset.s; if (!k) return; if (k === "rot") return void warumRot(); if (k.startsWith("j-")) Z.jahr = k.slice(2); else Z[k] = !Z[k]; const alt = grundAlt; leiste(); $(`[data-s="${k}"]`)?.focus({ preventScroll: true }); if (k === "echt") { B.ab *= alt / grund(); fluege(ziel(), 2600); } if (k === "vergleich") zeige("sonne"); neu(); };
 
@@ -426,7 +333,8 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
     for (const k of ["zeiten", "vergleich", "wolken", "namen", "echt", "licht", "kegel", "aus", "blickHier"]) if (typeof l[k] === "boolean") Z[k] = l[k];
     for (const k of ["sofi", "mofi"]) if (zahl(l[k], -3, 3)) Z.std[k] = l[k];
     abstand = abZiel(); kraft.value = Z.aus ? 0 : 1; leiste(); stelle(); B = ziel(); if (zahl(l.az, -1e6, 1e6)) B.az = l.az; if (zahl(l.ho, -88, 88)) B.ho = l.ho; if (zahl(l.ab, .01, 3)) B.ab = l.ab; flug = null; neu();
-    if (rotLaedt) rotZu(); if (l.rot === true && Z.ansicht === "alle" && Z.modus === "mofi") warumRot(Object.fromEntries(ROT.map(k => [k, l[gross1(k)]])));
+    if (nebenLaedt) { nebenZu(); neu(); } const von = art => Object.fromEntries(NEBEN[art].werte.map(k => [k, l[mitVor(art, k)]]));
+    if (l.magnet === true) magnetAuf(l.magnetAnsicht ? von("magnet") : null); else if (l.rot === true && Z.ansicht === "alle" && Z.modus === "mofi") warumRot(von("rot"));
   }
   /* Das Bild ohne Leisten, so wie es gerade zu sehen ist */
   function aufnahme() {
@@ -436,21 +344,26 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
     let bild = c; if (Z.ansicht !== "alle" && Z.ansicht !== "sonne" && c.width > h) { bild = document.createElement("canvas"); bild.width = bild.height = h; bild.getContext("2d").drawImage(c, Math.round((h - c.width) / 2), 0); }
     return new Promise((ok, nein) => bild.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92));
   }
-  /* „Warum rot?“: eigene Ansicht der Mondfinsternis (modelle/mondfinsternis) im selben Feld. Solange sie zu sehen ist, ruht dieses Modell;
-     ihre Werte stehen mit „rot…“ davor im selben flachen Stand */
-  const ROT = ["ansicht", "std", "luft", "az", "ho", "ab"], gross1 = k => "rot" + k[0].toUpperCase() + k.slice(1); let rot = null, rotStand = null, rotLaedt = null;
-  const jetzt = () => { const l = rot?.lage() || rotStand; return l ? { ...stand0(), rot: true, ...Object.fromEntries(ROT.filter(k => k in l).map(k => [gross1(k), l[k]])) } : stand0(); };
-  function warumRot(l = { std: Math.min(Math.max(Z.std.mofi, -2.7), 2.7) }) {
-    if (rotLaedt) return rotLaedt; if (Z.laeuft) lauf(); rotStand = l;
-    return rotLaedt = (async () => {
+  /* Zwei Ansichten sind eigene Modelle im selben Feld: „Warum rot?“ (modelle/mondfinsternis) und „Magnetfeld“ (modelle/magnetfeld).
+     Solange eine zu sehen ist, ruht dieses Modell; ihre Werte stehen mit „rot…“ oder „magnet…“ davor im selben flachen Stand */
+  const NEBEN = { rot: { ordner: "mondfinsternis", css: "mondfinsternis.css", werte: ["ansicht", "std", "luft", "az", "ho", "ab"] },
+    magnet: { ordner: "magnetfeld", css: "", werte: ["ansicht", "wind", "uhr", "film", "nacht", "sued", "namen", "linien", "az", "ho", "ab"] } };
+  const mitVor = (art, k) => art + k[0].toUpperCase() + k.slice(1); let neben = null, nebenArt = "", nebenStand = null, nebenLaedt = null;
+  const jetzt = () => { const l = neben?.lage() || nebenStand; return l ? { ...stand0(), [nebenArt]: true, ...Object.fromEntries(NEBEN[nebenArt].werte.filter(k => k in l).map(k => [mitVor(nebenArt, k), l[k]])) } : stand0(); };
+  function nebenAuf(art, l, zurueck) {
+    if (nebenLaedt) return nebenLaedt; if (Z.laeuft) lauf(); nebenStand = l || {}; nebenArt = art; const { ordner, css } = NEBEN[art];
+    const versuch = nebenLaedt = (async () => {
       try {
-        const href = new URL("../mondfinsternis/mondfinsternis.css", import.meta.url).href, da = [...document.querySelectorAll("link[rel=stylesheet]")].some(x => x.href === href);
-        const [mod] = await Promise.all([import("../mondfinsternis/mondfinsternis.js"), da || new Promise((ok, nein) => { const x = document.createElement("link"); x.rel = "stylesheet"; x.href = href; x.onload = ok; x.onerror = () => { x.remove(); nein(new Error("Gestaltung fehlt")); }; document.head.append(x); })]);
-        if (tot) return; el.hidden = true; const r = mod.mondfinsternis(feld, { stand: rotStand, zurueck: rotZu, beiRege, beiRuhe: beiRuhe && (() => beiRuhe(jetzt())) }); rot = r; if (r.fehler) throw r.fehler;
-      } catch (e) { console.error(e); if (!tot) { rotZu(); const k = $('[data-s="rot"]'); if (k) k.textContent = "Lässt sich nicht laden"; } }
+        const href = css && new URL(`../${ordner}/${css}`, import.meta.url).href, da = !css || [...document.querySelectorAll("link[rel=stylesheet]")].some(x => x.href === href);
+        const [mod] = await Promise.all([import(`../${ordner}/${ordner}.js`), da || new Promise((ok, nein) => { const x = document.createElement("link"); x.rel = "stylesheet"; x.href = href; x.onload = ok; x.onerror = () => { x.remove(); nein(new Error("Gestaltung fehlt")); }; document.head.append(x); })]);
+        if (tot || nebenLaedt !== versuch) return; el.hidden = true; const r = mod[ordner](feld, { stand: l, zurueck, beiRege, beiRuhe: beiRuhe && (() => beiRuhe(jetzt())), tempo }); neben = r; if (r.fehler) throw r.fehler;
+      } catch (e) { console.error(e); if (!tot && nebenLaedt === versuch) { nebenZu(); const k = $(art === "rot" ? '[data-s="rot"]' : '[data-a="magnet"]'); if (k) k.textContent = "Lässt sich nicht laden"; } }
     })();
+    return versuch;
   }
-  function rotZu() { const l = rot?.fehler ? null : rot?.lage?.(); rot?.weg(); rot = rotStand = rotLaedt = null; el.hidden = false; if (l) Z.std.mofi = l.std; bewegtSich = null; leiste(); neu(); $('[data-s="rot"]')?.focus({ preventScroll: true }); }
+  function nebenZu() { const l = neben?.fehler ? null : neben?.lage?.(); neben?.weg(); neben = nebenStand = nebenLaedt = null; el.hidden = false; bewegtSich = null; return l; }
+  const warumRot = (l = { std: Math.min(Math.max(Z.std.mofi, -2.7), 2.7) }) => nebenAuf("rot", l, () => { const n = nebenZu(); if (n) Z.std.mofi = n.std; leiste(); neu(); $('[data-s="rot"]')?.focus({ preventScroll: true }); });
+  const magnetAuf = l => nebenAuf("magnet", l, a => { nebenZu(); messeRand(); zeige(a); $(`[data-a="${a}"]`)?.focus({ preventScroll: true }); });
 
   let id = 0, zuletzt = 0, dichte = 1, voll = 1, glatt = 0, stillAb = 0, bilder = 0, gesetzt = 0, langsam = 0, schnell = 0;
   const neu = () => { if (!id && !tot && !el.hidden) { id = requestAnimationFrame(schritt); } };
@@ -498,7 +411,7 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
   ro.observe(el);
   zeige("erde", true); if (stand) wieder(stand);
 
-  return { el, Z, fertig, lage: jetzt, wieder, foto: async () => { await rotLaedt; return rot ? rot.foto() : aufnahme(); }, halt: () => { rot?.halt(); if (Z.laeuft) lauf(); }, rot: () => rot, kacheln: () => [...kacheln.values()].filter(q => q.netz?.visible).map(q => q.k), ruhig: () => !klaeuft && !id, zeige: a => zeige(a, true), setze: o => { Object.assign(Z, o); abstand = abZiel(); kraft.value = Z.aus ? 0 : 1; leiste(); stelle(); B = ziel(); flug = null; neu(); },
+  return { el, Z, fertig, lage: jetzt, wieder, foto: async () => { await nebenLaedt; return neben ? neben.foto() : aufnahme(); }, halt: () => { neben?.halt(); if (Z.laeuft) lauf(); }, neben: () => neben, kacheln: () => [...kacheln.values()].filter(q => q.netz?.visible).map(q => q.k), ruhig: () => !klaeuft && !id, zeige: a => zeige(a, true), setze: o => { Object.assign(Z, o); abstand = abZiel(); kraft.value = Z.aus ? 0 : 1; leiste(); stelle(); B = ziel(); flug = null; neu(); },
     blick: b => { Object.assign(B, b); grenzen(); neu(); }, bilder: () => bilder, male, geometrie: () => { stelle(); szene.updateMatrixWorld(); return { achse: achseE.value.toArray(), mond: mondOrt.toArray(), sonne: sonne.toArray(), versatz: ['sofi', 'mofi'].map(k => versatz(k).toArray()), ort: (la, lo) => ort(la, lo).applyMatrix4(dreht.matrixWorld).toArray(), mondVorn: new T.Vector3(1, 0, 0).applyQuaternion(mond.quaternion).toArray() }; },
-    weg() { tot = true; rot?.weg(); cancelAnimationFrame(id); ro.disconnect(); texturen.forEach(t => t.dispose()); kacheln.forEach(q => q.netz?.material.uniforms.tag.value.dispose()); kugel.dispose(); R.dispose(); R.forceContextLoss(); el.remove(); } };
+    weg() { tot = true; neben?.weg(); cancelAnimationFrame(id); ro.disconnect(); texturen.forEach(t => t.dispose()); kacheln.forEach(q => q.netz?.material.uniforms.tag.value.dispose()); kugel.dispose(); R.dispose(); R.forceContextLoss(); el.remove(); } };
 }
