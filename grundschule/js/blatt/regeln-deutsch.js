@@ -176,7 +176,7 @@ function mitRegel(b, c, r, orig) {
       return { ...m, h: Math.max(m.h, k.h), svg: m.svg + `<g transform="translate(${r2(dx)} 0)">${k.svg}</g>`, br: (m.br || []).filter(y => y >= k.h), zonen: [...(m.zonen || []), ...k.zonen.map(z => ({ ...z, x: (z.x || 0) + dx }))] }; }
   }
   const k = regelKasten(R[id], c, o), off = k.h + 3, sh = z => ({ ...z, y: (z.y || 0) + off });
-  return { ...r, h: r.h + off, svg: k.svg + `<g transform="translate(0 ${r2(off)})">${r.svg}</g>`, br: (r.br || []).map(y => y + off), zonen: [...k.zonen, ...(r.zonen || []).map(sh)] };
+  return { ...r, h: r.h + off, oben: off, svg: k.svg + `<g transform="translate(0 ${r2(off)})">${r.svg}</g>`, br: (r.br || []).map(y => y + off), zonen: [...k.zonen, ...(r.zonen || []).map(sh)] };
 }
 /* Word: mit Blattsprache wie auf dem Blatt (Bild mit Textfeldern), sonst fehlt dort die Übersetzung */
 const regelUebersetzt = (rg, c) => { const L = AB.blattSprache?.(c); return !!L && [rg.titel, rg.text].some(t => t && AB.uebersetze?.(t, L.code)); };

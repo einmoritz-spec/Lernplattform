@@ -589,19 +589,6 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
   .kw-vl a{padding:0 10px}
 }
 @media (max-width:600px){
-  body{--kw-xb:44px}
-  .kw-x{right:max(10px,env(safe-area-inset-right));gap:6px}
-  .kw-x button{width:var(--kw-xb);height:var(--kw-xb)}
-  .kw-vl{left:max(10px,env(safe-area-inset-left));right:calc(max(10px,env(safe-area-inset-right)) + var(--kw-xn,2) * (var(--kw-xb) + 6px) + 2px);
-    width:auto;max-width:none;margin-inline:0;height:var(--kw-xb);box-sizing:border-box;padding:3px;border-radius:16px}
-  .kw-vl nav{flex:1;min-width:0}
-  .kw-vl a{flex:1 1 0;min-width:0;justify-content:center;padding:0;height:36px}
-  /* Klassenwahl am Handy: kurzer Name ohne Symbol */
-  .kw-vl .kw-klassenwahl{flex:none;height:36px;padding:0 6px 0 8px;gap:3px;font-size:13px}
-  .kw-vl .kw-klassenwahl>svg:first-child{display:none}
-  .kw-vl .kw-klassenwahl b{max-width:6ch}
-}
-@media (max-width:600px){
   .kw-seite{padding:12px}
   .kw-dock{border-radius:18px;padding:8px;gap:8px}
   .kw-dock .kw-seg{justify-content:center}
@@ -901,7 +888,6 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-g-raster.verteilt li.da{visibility:visible}
 
 /* ---------- Teilen-Fenster ---------- */
-.kw-vl-name{display:none}
 .kw-teilen .kw-ov-karte{width:min(720px,100%)}
 .kw-teilen .kw-ov-zu{background:var(--flaeche);color:var(--grau)}
 .kw-te{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center}
@@ -921,23 +907,41 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-te-qr{width:min(250px,34vw)}
 .kw-te-qr svg{display:block;width:100%;height:auto;border-radius:12px}
 .kw-te-qr:empty{display:none}
-.kw-x-mehr{color:var(--grau)!important}
 
-/* ---------- Handy: obere Leiste in zwei Zeilen – oben Werkzeugname, Klasse, ⋯ und Schließen; darunter die Werkzeuge ---------- */
+/* ---------- Handy: statt der Leiste oben links ein Knopf mit Pfeil (js/klasse/kern.js, obenHandy), rechts nur Schließen ---------- */
+.kw-handy .kw-vl{left:max(10px,env(safe-area-inset-left));right:auto;top:max(8px,env(safe-area-inset-top));margin:0;padding:0;border-radius:15px;max-width:calc(100vw - 76px)}
+.kw-menue-knopf{display:flex;align-items:center;gap:8px;height:44px;min-width:0;padding:0 10px 0 13px;border:0;border-radius:15px;background:none;color:var(--tinte);font:800 16px Nunito,sans-serif;cursor:pointer}
+.kw-menue-knopf b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kw-menue-knopf svg{flex:none;width:20px;height:20px;color:var(--akzent)}
+.kw-menue-knopf svg.pf{color:var(--grau);stroke-width:2.6}
+.kw-vl.knapp .kw-menue-knopf b{display:none}
+.kw-handy .kw-x{top:max(8px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right))}
+.kw-handy .kw-x button{width:44px;height:44px}
+/* die kleine Uhr steht zwischen Pfeil und Schließen */
+body.kw-handy .kw-mini-timer,body.kw-handy.kw-oben .kw-mini-timer{left:auto;right:calc(max(10px,env(safe-area-inset-right)) + 52px);top:max(8px,env(safe-area-inset-top));height:44px;box-sizing:border-box;transform:none}
+.kw-pop.kw-me-pop{left:max(10px,env(safe-area-inset-left));top:calc(max(8px,env(safe-area-inset-top)) + 50px);box-sizing:border-box;width:min(380px,calc(100vw - 20px));max-width:none;
+  max-height:calc(100dvh - max(8px,env(safe-area-inset-top)) - 60px - env(safe-area-inset-bottom));padding:8px;gap:8px;border-radius:18px;overscroll-behavior:contain}
+.kw-me-pop>*{flex:none}
+.kw-me-werkz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+.kw-me-werkz a,.kw-me-zeilen button{display:flex;align-items:center;gap:10px;min-width:0;height:44px;padding:0 10px;box-sizing:border-box;border:0;border-radius:12px;background:none;color:var(--tinte);font:700 15px Nunito,sans-serif;text-align:left;text-decoration:none;cursor:pointer;-webkit-touch-callout:none}
+.kw-me-werkz a.aktiv{background:var(--akzent-hell);color:var(--akzent)}
+.kw-me-werkz span,.kw-me-zeilen span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kw-me-pop svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--grau)}
+.kw-me-werkz a.aktiv svg,.kw-me-tun .an svg{color:inherit}
+.kw-me-zeilen,.kw-me-tun{border-top:1px solid var(--linie);padding-top:8px}
+.kw-me-zeilen button{width:100%}
+.kw-me-zeilen .pf{width:16px;height:16px;margin-left:auto}
+.kw-me-tun{display:flex;gap:2px}
+.kw-me-tun button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:54px;padding:0;border:0;border-radius:12px;background:none;color:var(--tinte);font:700 12px Nunito,sans-serif;cursor:pointer}
+.kw-me-tun .an{background:var(--akzent-hell);color:var(--akzent)}
+:is(.kw-me-werkz a,.kw-me-zeilen button,.kw-me-tun button):active{background:var(--flaeche)}
+@media (min-width:601px){.kw-pop.kw-me-pop{width:min(620px,calc(100vw - 20px))}.kw-me-werkz{grid-template-columns:repeat(4,minmax(0,1fr))}.kw-me-werkz a{height:36px;font-size:14px;gap:8px;padding:0 8px}
+  .kw-me-zeilen{display:flex}.kw-me-zeilen button{height:36px}.kw-me-tun button{flex-direction:row;height:40px;gap:8px;font-size:13.5px}}
+/* hochkant hat der Knopf seine eigene Zeile und verdeckt nichts: Er ist da, sobald man die Tafel berührt, und geht in Ruhe mit der Steuerleiste weg */
 @media (max-width:600px){
-  .kw-vl{left:max(8px,env(safe-area-inset-left));right:max(8px,env(safe-area-inset-right));width:auto;max-width:none;margin-inline:0;height:auto;flex-wrap:wrap;gap:2px 4px;padding:4px;border-radius:20px}
-  .kw-vl-name{display:block;order:-3;flex:1 1 0;min-width:0;padding:0 4px 0 12px;font:800 16px/42px Nunito,sans-serif;color:var(--tinte);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .kw-vl .kw-ra-knopf{order:-2;height:36px;margin:0}
-  .kw-vl .kw-klassenwahl{order:-2;height:36px;margin:0;padding:0 8px 0 10px;gap:4px;font-size:14px;background:var(--flaeche)}
-  .kw-vl .kw-klassenwahl::before{display:none}
-  .kw-vl .kw-klassenwahl b{max-width:9ch}
-  .kw-vl::after{content:"";order:-1;flex:none;width:calc(var(--kw-xn,2) * 42px)}
-  .kw-vl nav{order:5;flex:1 0 100%;border-top:1px solid var(--linie);padding-top:3px;gap:0}
-  .kw-vl nav a{flex:1 1 0;min-width:0;height:44px;padding:0;justify-content:center;border-radius:14px}
-  .kw-vl nav a svg{width:21px;height:21px}
-  .kw-x{top:calc(max(14px,env(safe-area-inset-top)) + 5px);right:calc(max(8px,env(safe-area-inset-right)) + 5px);gap:2px}
-  .kw-x button{width:40px;height:40px;background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}
-  body.kw-oben .kw-mini-timer{transform:translateY(104px)}
+  body.kw-voll.kw-handy{--kw-zeile:calc(max(8px,env(safe-area-inset-top)) + 46px);--kw-h:calc(100dvh - var(--kw-zeile))}
+  body.kw-voll.kw-handy .kw-seite{margin-top:var(--kw-zeile)}
+  body.kw-handy:not(.kw-ruhig) :is(.kw-vl,.kw-x){opacity:1;transform:none;pointer-events:auto}
   .kw-te{grid-template-columns:1fr}
   .kw-te-qr{width:min(230px,62vw);justify-self:center}
   .kw-leer b{font-size:19px;max-width:16em}
@@ -1017,7 +1021,7 @@ body.kw-stift-an:not(.kw-stift-hand) :is(.kw-feld-kopf,.kw-dock,.kw-mini-timer){
 @media (max-width:600px){.kw-stift-leiste{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);flex-direction:row;max-width:calc(100vw - 16px);overflow-x:auto}.kw-stift-leiste button{width:36px;height:36px;flex:none}.kw-stift-leiste i{width:1px;height:22px;margin:0 2px}.kw-stift-leiste [data-tip]::after{display:none}}
 @media (max-width:440px){.kw-stift-leiste{gap:2px;padding:5px;overflow:visible}.kw-stift-leiste button{width:clamp(23px,calc((100vw - 66px) / 12),30px);height:32px;border-radius:10px}.kw-stift-leiste svg{width:18px;height:18px}.kw-stift-leiste .farbe span{width:17px;height:17px}.kw-stift-leiste i{margin:0 1px}}
 /* Handy: mit der Hand klappt die Leiste klein nach oben, sonst läge sie auf den Knöpfen unten */
-@media (max-width:600px){body.kw-stift-hand .kw-stift-leiste{top:calc(env(safe-area-inset-top) + 44px);bottom:auto;padding:3px}body.kw-stift-hand .kw-stift-leiste>:not([data-h],[data-w="stift"],[data-aus]){display:none}}
+@media (max-width:600px){body.kw-stift-hand .kw-stift-leiste{top:calc(max(8px,env(safe-area-inset-top)) + 50px);bottom:auto;padding:3px}body.kw-stift-hand .kw-stift-leiste>:not([data-h],[data-w="stift"],[data-aus]){display:none}}
 .kw-bl-flaeche svg{fill:#16202b;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter}
 
 /* ---------- Thema (js/klasse/thema.js): Übersicht, Thema mit Reitern, Bild groß, Blatt/Spiel eingebettet ---------- */

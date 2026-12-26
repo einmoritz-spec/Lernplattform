@@ -164,3 +164,10 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Stift: Jedes Fenster speichert nur die Karten, die es selbst geändert hat, und übernimmt den Rest vom anderen. Rückgängig wirkt nur auf Sichtbares.
 - Gruppen: Wer später kommt, steht unter „Noch ohne Gruppe“ (antippen oder ziehen); wer fehlt, behält seine Gruppe.
 - Tests: `tafel_funktionen.py` nimmt Namen einzelner Teile, `tafelkarten.py` nimmt `--nur 1366|1920|tablet|handy` – so laufen sie nebeneinander.
+
+## 11. Obere Leiste am Handy (26. Dez. 2026)
+
+- Am Handy (bis 600 px Breite, quer bis 500 px Höhe mit Touch) steht statt der Leiste oben links ein Knopf mit Werkzeugname und Pfeil, rechts nur „Schließen“.
+  Der Pfeil klappt alle Werkzeuge mit Namen auf, darunter Anordnung, Klasse, Timer, Stift, zweiter Bildschirm, Teilen und Vollbild (`obenHandy`, `menueHandy` in `kern.js`).
+- Hochkant hat der Knopf eine eigene Zeile und blendet sich wie die Steuerleiste nur in Ruhe aus. Quer erscheint er wie bisher beim Antippen einer freien Stelle.
+- Ab Tablet bleibt die Leiste. Test: `tafel_handy_test.js`.
