@@ -275,7 +275,7 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),
 @keyframes kwWackel{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
 .kw-l-rechts{display:flex;flex-direction:column;gap:clamp(20px,3cqh,36px);width:fit-content;max-width:42cqw;min-width:min(420px,36cqw)}
 .kw-l-status b{display:block;font:800 clamp(46px,6.6cqw,130px)/1 Nunito,sans-serif;letter-spacing:-.02em;transition:color .35s}
-.kw-l-status span{display:block;margin-top:.4em;font:700 clamp(18px,1.9cqw,32px)/1.2 Nunito,sans-serif;color:var(--grau)}
+.kw-l-status span{display:block;min-height:1.2em;margin-top:.4em;font:700 clamp(18px,1.9cqw,32px)/1.2 Nunito,sans-serif;color:var(--grau)} /* Höhe bleibt auch leer (Leise), sonst springt die Ampel beim Wechsel */
 [data-stufe=gruen] .kw-l-status b{color:#1f8f52}
 .kw-l-status b{font-size:clamp(46px,6.6cqw,140px)}
 [data-stufe=gelb] .kw-l-status b{color:#c48a00}
