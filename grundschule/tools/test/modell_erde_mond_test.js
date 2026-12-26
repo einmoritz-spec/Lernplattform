@@ -36,6 +36,13 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
   const lage = () => p.$eval(".em-schild.ort", e => e.style.transform + e.style.opacity); const vor = await lage();
   await p.mouse.move(640, 300); await p.mouse.down(); await p.mouse.move(560, 320, { steps: 5 }); await p.mouse.up(); await p.waitForTimeout(400); pruef("Ziehen dreht", vor !== await lage());
   await p.waitForTimeout(3000); await p.mouse.dblclick(640, 300); await p.waitForTimeout(3500); pruef("Doppeltippen stellt zurück", vor === await lage());
+  /* Zeitzeile: Zeitpunkt und Tempo. Das genannte Tempo muss beim Abspielen stimmen */
+  for (const [z, zeit, tempo, feld, je] of [[{ ansicht: "alle", modus: "phasen", tag: 8 }, "Tag 8 von 29½", "2 Tage", "tag", 2], [{ ansicht: "alle", modus: "sofi", std: { sofi: 0, mofi: 0 } }, "2. August 2027, 12:05 Uhr", "30 Minuten", "sofi", .5],
+    [{ ansicht: "alle", modus: "mofi" }, "31. Dezember 2028, 17:50 Uhr", "30 Minuten", "mofi", .5], [{ ansicht: "sonne", jahrtag: 100, vergleich: false }, "", "10 Tage", "jahrtag", 10], [{ ansicht: "erde", zeit: 9.5, jahr: "sommer" }, "", "1 Stunde", "zeit", 1]]) {
+    const l = await p.evaluate(z => { modell.setze({ ...z, laeuft: false }); return [...document.querySelectorAll(".em-zeit span")].map(x => x.textContent); }, z);
+    const v = await p.evaluate(async f => { const warte = ms => new Promise(r => setTimeout(r, ms)), lies = () => new Promise(r => requestAnimationFrame(t => r([t, modell.lage()[f]]))); document.querySelector(".em-lauf").click(); await warte(400); const a = await lies(); await warte(1500); const b = await lies(); document.querySelector(".em-lauf").click(); return (b[1] - a[1]) / (b[0] - a[0]) * 1000; }, feld);
+    pruef(`Zeitzeile ${feld}: „${l.join(" | ")}“`, l[0] === zeit && l[1] === "1 Sekunde = " + tempo && Math.abs(v / je - 1) < .15, v.toFixed(2)); }
+  await p.evaluate(() => modell.setze({ ansicht: "erde", zeit: 9.5 }));
   await p.click(".em-lauf"); await p.waitForTimeout(1200); await p.click(".em-lauf"); pruef("Abspielen lässt die Zeit laufen", !(await p.textContent(".em-wert")).startsWith("9:30"));
   await p.focus("canvas"); const v3 = await lage(); await p.keyboard.press("ArrowLeft"); await p.waitForTimeout(500); pruef("Pfeiltasten drehen", v3 !== await lage());
   /* Ansicht „Sonne“: läuft beim Antippen los, die Erde kommt in einem Jahr einmal um die Sonne, der Mond dabei gut zwölfmal um die Erde */
@@ -52,7 +59,7 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
     const q = await auf({ viewport: { width, height }, deviceScaleFactor, hasTouch: true });
     for (const a of ["sonne", "erde", "mond", "phasen", "sofi", "mofi", "vergleich"]) {
       await q.evaluate(a => modell.setze({ ...(a === "vergleich" ? { ansicht: "sonne", vergleich: true } : /sonne|erde|mond/.test(a) ? { ansicht: a, vergleich: false } : { ansicht: "alle", modus: a, licht: a === "phasen" }), tag: 9 }), a); await q.waitForTimeout(900);
-      const raus = await q.$$eval(".em button, .em input, .em-wert", l => l.filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.left < 0 || r.top < 0 || r.right > innerWidth + .5 || r.bottom > innerHeight + .5); }).map(e => e.textContent));
+      const raus = await q.$$eval(".em button, .em input, .em-wert, .em-zeit span", l => l.filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.left < 0 || r.top < 0 || r.right > innerWidth + .5 || r.bottom > innerHeight + .5); }).map(e => e.textContent));
       const klein = await q.$$eval(".em button", l => l.filter(e => e.offsetParent && e.offsetHeight < 44).length);
       pruef(`${n} ${a}: alles im Bild und groß genug`, !raus.length && !klein, raus.join());
       if (bilder) await q.screenshot({ path: `${bilder}/${n}-${a}.png` });

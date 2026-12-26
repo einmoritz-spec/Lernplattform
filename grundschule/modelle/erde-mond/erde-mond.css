@@ -32,6 +32,8 @@
 .em-mehr{color:#c9d3e2}
 .em-satz{text-wrap:pretty}
 .em-wert{font-size:14px;line-height:1;text-align:center;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px #000,0 0 8px #000a}
+/* echte Zeit und wie schnell sie beim Abspielen vergeht */
+.em-zeit{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:5px -40px 0;font-size:12.5px;line-height:1.3;white-space:nowrap;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px #000,0 0 8px #000a}.em-zeit[hidden]{display:none}.em-zeit span:last-child{opacity:.7}.em-zeit span:empty{display:none}
 .em-regler{display:flex;align-items:center;width:min(380px,100%)}
 .em-regler input{flex:1;min-width:0;height:44px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
 .em-regler input::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:#ffffff4d}
@@ -53,4 +55,4 @@
 .em-tempo{position:absolute;left:12px;top:72px;font:13px/1.4 ui-monospace,monospace;background:#000a;padding:6px 8px;border-radius:6px;white-space:pre;pointer-events:none}
 @container (max-width:560px){.em-schalter button{padding:0 9px}.em-schalter button[aria-pressed=true]::after{left:9px;right:9px}.em-modus button{padding:0 9px}.em-modus button[aria-pressed=true]::after{left:9px;right:9px}}
 @container (max-height:480px) and (min-width:700px){.em-oben{flex-direction:row;justify-content:center;gap:16px}.em-modus{margin-top:0}}
-@container (min-width:1500px) and (min-height:800px){.em-oben,.em-unten{font-size:17px}.em-wert{font-size:17px}.em-modus,.em-schalter,.em-schild{font-size:16px}.em button{min-height:50px}.em-regler{width:min(520px,100%)}.em-fenster span{font-size:14px}.em-info{font-size:17px;width:380px}.em-klein{font-size:14px}}
+@container (min-width:1500px) and (min-height:800px){.em-oben,.em-unten{font-size:17px}.em-wert{font-size:17px}.em-zeit{font-size:15px}.em-modus,.em-schalter,.em-schild{font-size:16px}.em button{min-height:50px}.em-regler{width:min(520px,100%)}.em-fenster span{font-size:14px}.em-info{font-size:17px;width:380px}.em-klein{font-size:14px}}
