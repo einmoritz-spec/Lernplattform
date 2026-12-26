@@ -30,6 +30,7 @@ void main(){ float neu, x; vec4 p=linie(wo.x,wo.y,punkt,wo.z,wo.w,neu); float r=
   float haupt=(wo.z<.1||wo.z>11.9)?.8:.45; vec3 c=mix(auf,zu,1.-min(abs(p.w-1.),1.));
   float a=bl*haupt*(.4+.6*exp(-(r-1.)*.07))*mix(.22,1.,smoothstep(1.,5.5,r))*smoothstep(-56.,-18.,p.x)*smoothstep(1.,1.06,r)*(1.-smoothstep(24.,31.,length(p.yz)));
   a*=p.w>.5&&p.w<1.5?1.:.8; c+=neu*vec3(1.,.75,.5)*1.6*smoothstep(3.,8.,r); a*=1.+neu*1.2;
+  a*=smoothstep(.12,.55,gl_Position.w/length(cameraPosition));   // was dicht vor der Kamera liegt, würde das Bild zustellen
   float welle=exp(-abs(p.x-front)*.5)*step(front,40.)*smoothstep(-60.,-40.,front); c+=welle*vec3(1.,.6,.3); vF=vec4(c,a*(1.+welle)*kraft); }`;
 export const FELD_F = `varying vec4 vF; varying float vS; void main(){ float k=1.-abs(vS); float g=smoothstep(.55,1.,k)*.9+k*k*.28; gl_FragColor=vec4(vF.rgb*g*vF.a*1.1,1.); }`;
 
