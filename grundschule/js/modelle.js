@@ -14,7 +14,7 @@ const IC = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L1
 /* themen: Thema → Stand, mit dem das Modell dort beginnt */
 const LISTE = [
   { id: "erde-mond", t: "Sonne, Erde und Mond", ordner: "modelle/erde-mond/", datei: "erde-mond.js", fn: "erdeMond", css: "erde-mond.css", bild: "vorschau.webp",
-    w: ["Weltraum", "Planet", "Mondphasen", "Vollmond", "Neumond", "Sonnenfinsternis", "Mondfinsternis", "Schatten", "Jahreszeiten", "Tag und Nacht", "Kontinente", "Globus"],
+    w: ["Weltraum", "Planet", "Mondphasen", "Vollmond", "Neumond", "Sonnenfinsternis", "Mondfinsternis", "Blutmond", "Kernschatten", "Schatten", "Lufthülle", "Atmosphäre", "Lichtbrechung", "Jahreszeiten", "Tag und Nacht", "Kontinente", "Globus"],
     bq: { a: "netz", w: "3D-Modell mit Bildern der NASA (Earth Observatory, Scientific Visualization Studio, SDO, STEREO)", l: "", u: "https://svs.gsfc.nasa.gov/4720" },
     themen: { "sachunterricht/sonnensystem": null, "sachunterricht/licht-schatten": { ansicht: "alle", modus: "sofi" } } },
   { id: "koerpernetze", t: "Körpernetze", ordner: "modelle/koerpernetze/", datei: "koerpernetze.js", fn: "koerpernetze", css: "koerpernetze.css", bild: "vorschau.webp",
