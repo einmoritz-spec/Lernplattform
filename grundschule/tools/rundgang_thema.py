@@ -20,7 +20,7 @@ async def main():
         pg = await b.new_page(viewport={"width": 1440, "height": 900})
         await pg.goto(BASIS + "#/thema/mathe/einmaleins"); await pg.wait_for_timeout(3500)
         await aufnahme(pg, "thema")
-        lagen = {s: await pg.evaluate(LAGE, s) for s in ["#themaKopf h1", "#themaReiter", "#leiste", "#a-sachinfo .quelle", "#tafelKnopf", "#notizKnopf", "#merkKnopf", "#a-sachinfo .si-raster"]}
+        lagen = {s: await pg.evaluate(LAGE, s) for s in ["#themaZurueck", "#themaKopf h1", "#themaReiter", "#leiste", "#a-sachinfo .quelle", "#tafelKnopf", "#planKnopf", "#merkKnopf", "#a-sachinfo .si-raster"]}
         print("thema", json.dumps(lagen))
         for name, ab, sel in [("werkzeug", "werkzeug", ["#werkzeuge > :nth-child(1)", "#werkzeuge > :nth-child(2)", "#werkzeuge > :nth-child(3)"]),
                               ("aufgaben", "aufgaben", [".vk", ".vk .vk-plus", ".vk .vk-neu"])]:
@@ -31,7 +31,7 @@ async def main():
         await m.goto(BASIS + "#/thema/mathe/einmaleins"); await m.wait_for_timeout(3500)
         await aufnahme(m, "mobil_thema")
         pr = """sel => { const e = document.querySelector(sel); if (!e) return null; const r = e.getBoundingClientRect(); return [+(100 * (r.left + r.width / 2) / innerWidth).toFixed(1), +(100 * (r.top + r.height / 2) / innerHeight).toFixed(1)]; }"""
-        print("mobil_thema", json.dumps({s: await m.evaluate(pr, s) for s in ["#themaReiter", ".m-inhalt", "#themaKopf .aktionen"]}))
+        print("mobil_thema", json.dumps({s: await m.evaluate(pr, s) for s in ["#themaZurueck", "#themaReiter", "#themaInhalt", "#themaKopf .aktionen"]}))
         await b.close()
 
 asyncio.run(main())

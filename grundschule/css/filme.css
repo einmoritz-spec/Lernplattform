@@ -8,6 +8,8 @@
 .pfo .fil-play svg{width:22px;height:22px;fill:currentColor;stroke:none;margin-left:2px}
 .pfo-k:is(:hover,:focus-visible) .fil-play{background:var(--akzent)}
 
+.pfo.fil .pfo-buehne.fil-buehne{margin:0}
+.fil-buehne{background:#14171d}
 .fil-buehne{display:grid;place-items:center;overflow:hidden}
 .fil-buehne video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#14171d}
 .fil-fehlt{display:grid;justify-items:center;gap:14px;padding:20px;color:#fff;text-align:center}
@@ -31,22 +33,21 @@
 .fil-text small{display:block;margin-top:8px;font-size:12.5px;color:var(--grau)}
 .pfo-seite .fil-quelle{margin-top:16px;font-size:13px}
 .fil-wege{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.pfo.fil.ein .pfo-gross{height:auto;min-height:0;grid-template-columns:minmax(0,1fr) 320px}
 /* auf der Themenseite ohne schwarze Balken: der Film liegt oben auf der Karte, breit stehen darunter Wörter und Text */
-.pfo.fil.ein .fil-buehne{display:block;place-items:normal;background:none;overflow:auto;scrollbar-width:thin}
+.pfo.fil.ein .fil-buehne{aspect-ratio:auto;max-height:none;display:block;place-items:normal;background:none;overflow:auto;scrollbar-width:thin}
 .pfo.fil.ein .fil-buehne video{display:block;position:static;height:auto;aspect-ratio:16/9}
 .pfo.fil.ein .fil-fehlt{aspect-ratio:16/9;align-content:center;background:#14171d}
 .fil-buehne .fil-woerter{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:6px;margin:16px 0 0}
 .fil-buehne .fil-text{text-align:left}
 .fil-buehne .fil-woerter b{flex:none;margin-right:4px}
-@media (min-width:901px){.pfo.fil.ein .fil-buehne{padding:18px 0 18px 18px}.pfo.fil.ein :is(.fil-buehne video,.fil-fehlt){border-radius:12px}}
+@media (min-width:901px){.pfo.fil.ein .fil-buehne{padding:0 0 18px 18px}.pfo.fil.ein :is(.fil-buehne video,.fil-fehlt){border-radius:12px}}
 html.gs-dunkel .fil .fil-stand .knopf:hover{background:var(--linie)}
 
 @media (max-width:900px){
-  .fil .pfo-gross{grid-template-rows:min(56.25vw,46vh) minmax(0,1fr)}
-  .pfo.fil.ein .pfo-gross{height:auto;min-height:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+  .pfo.fil:not(.ein) .pfo-gross{grid-template-rows:auto min(56.25vw,46vh) auto minmax(0,1fr)}
+  .pfo.fil .pfo-seite{padding-top:14px}
 }
-@media (max-width:900px) and (orientation:landscape){.pfo.fil:not(.ein) .pfo-gross{grid-template-columns:minmax(0,1fr) 280px;grid-template-rows:minmax(0,1fr)}}
+@media (max-width:900px) and (orientation:landscape){.pfo.fil:not(.ein) .pfo-gross{grid-template-rows:auto minmax(0,1fr) auto}}
 @media (max-width:600px){
   .pfo.fil .pfo-raster,.pfo.fil.ein .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
   .fil-play{width:36px;height:36px}

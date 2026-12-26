@@ -33,9 +33,9 @@ Vorbild: `js/pflanzenfotos.js` (`alsFremd`, `waehlen`). Test: `tools/test/pflanz
 
 ## Symbole „Tafel“ und „Blatt“ auf den Bildern
 
-Wunsch von Moritz (25.12.2026): überall kleine Symbole ohne Beschriftung oben rechts auf dem Bild, weiß mit dünnem dunklem Rand, statt eigener Knöpfe darunter.
+Wunsch von Moritz (25.12.2026): überall kleine Symbole ohne Beschriftung oben rechts auf dem Bild, nur das Zeichen selbst ohne Kästchen, statt eigener Knöpfe darunter. Mit der Maus erscheinen sie weiß beim Überfahren des Bildes, mit einem leichten Schatten am oberen Bildrand. Auf Handy und Tablet sind sie immer da, weiß auf dunklen und schwarz auf hellen Stellen (macht das CSS über `backdrop-filter`).
 
 - `<span class="bild-kn">${Fremdbild.knoepfe(name, { tafel: "data-tafel", blatt: "data-nimm", an })}</span>` in das Element mit dem Bild setzen (`position: relative`).
 - `Fremdbild.knopfTut(k, async () => …)` sperrt das Symbol, solange etwas läuft, `Fremdbild.knopfDrauf(k)` zeigt den Haken. Ein Tipp auf den Haken öffnet das Arbeitsblatt.
-- `Fremdbild.anBild(img, kn)` setzt die Symbole auf die Ecke des sichtbaren Bilds, wenn es seine Fläche nicht ausfüllt.
+- `Fremdbild.anBild(img, kn)` setzt die Symbole auf die Ecke des sichtbaren Bilds, wenn es seine Fläche nicht ausfüllt. In der Großansicht (`.pfo-buehne`) liegen danach auch Pfeile, Zähler und Quelle auf dem Bild. Um das Bild kommt kein dunkler Kasten (Wunsch von Moritz, 25.12.2026).
 - Beim Aussuchen eines Bilds (`nimmt`) bleibt es beim beschrifteten Knopf „Einfügen“.

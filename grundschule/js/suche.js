@@ -29,7 +29,7 @@ window.Suche = (() => {
     ["Merkliste", "#/merkliste", "lesez", "gemerkt"], ["Zettel", "#/zettel", "notiz", "notizen post-it"], ["Galerie", "#/galerie", "bild", "bilder fotos"], ["Referendariat", "#/referendariat", "buch", "seminar unterlagen prüfung formulare"],
     ["Einstellungen", "@#kFaecher", "regler", "bundesland länder lehrpläne fächer ausblenden ändern"], ["Lehrplan", "@#kLehrplan", "buch", "lehrpläne kompetenzen bildungsstandards perspektivrahmen mathe deutsch sachunterricht"],
     ["Wortschatz", "@#kFach", "buch", "fachwörter wörter wortkarten"], ["Zeitschriften", "#/zeitschriften", "buch", "hefte grundschulmagazin artikel"], ["Sichern & Laden", "@#kSichern", "disk", "backup datensicherung speichern sync synchronisieren übertragen"],
-    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Dunkler Modus", "@[data-gs-dunkel]", "mond", "heller nachtmodus darstellung"]];
+    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
 
   /* Füllwörter sind keine Pflicht („Einmaleins Arbeitsblatt“, „die Uhr“), „Klasse 2“ sortiert nur */
   const FUELL = new Set("ab arbeitsblatt arbeitsblaetter klasse kl und oder der die das den dem des ein eine zum zur zu fuer im in am an mit von auf".split(" "));

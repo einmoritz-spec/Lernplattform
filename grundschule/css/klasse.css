@@ -1358,6 +1358,17 @@ body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett .kw-br-raum{inset:0 48p
 /* hochkant: Bild über dem Text */
 @media (max-aspect-ratio:1/1){.kw-seite>.kw-kx .kw-kx-seite.mit-bild{grid-template:auto minmax(0,.8fr) minmax(0,1fr) auto/minmax(0,1fr)}.kw-seite>.kw-kx .mit-bild figure{grid-row:2}.kw-seite>.kw-kx .mit-bild.gross{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}}
 @container feld (max-aspect-ratio:1/1){.kw-kx-seite.mit-bild{grid-template:auto minmax(0,.8fr) minmax(0,1fr) auto/minmax(0,1fr)}.kw-kx-seite.mit-bild figure{grid-row:2}.kw-kx-seite.mit-bild.gross{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}}
+/* 3D-Modell (js/klasse/modell.js) */
+.kw-seite.kw-modell:has(>.kw-mo){padding:0;height:var(--kw-h);min-height:0}
+.kw-mo{container-type:size;position:relative;width:100%;height:100%;min-height:0;overflow:hidden;background:#03050a}
+.kw-mo-feld{position:absolute;inset:0}
+/* Handy: Die Knöpfe der Karte lägen sonst auf den Ansichten des Modells */
+@container (max-width:620px) and (min-height:481px){.kw-mo-feld{top:48px}}
+.kw-mo.laeuft .kw-stift-ziel>.kw-stift-ebene{display:none}
+.kw-mo-kn{position:absolute;left:6px;top:6px;display:flex;z-index:4}
+.kw-mo-kn>*{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:#ffffffbf;cursor:pointer}
+.kw-mo-kn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.kw-mo-wahl button.kw-bi-kachel{border:0;padding:0;font:inherit;text-align:left;cursor:pointer}
 /* Film (js/klasse/film.js) */
 .kw-film .kw-bi-rahmen{cursor:default;touch-action:auto;background:#14171d;overflow:hidden}
 .kw-film video{display:block;width:100%;height:100%;object-fit:contain;background:#14171d}

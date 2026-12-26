@@ -1,0 +1,17 @@
+/* 3D-Modelle in der Mediathek (js/modelle.js) */
+.mod{position:relative;overflow:hidden;border-radius:14px;background:#03050a;aspect-ratio:16/9;max-height:80vh;width:100%}
+.mod+.mod{margin-top:20px}
+.mod-start{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;color:#fff;font:700 15px Nunito,sans-serif;cursor:pointer}
+.mod-start img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .2s}
+.mod-start span{position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:8px;text-shadow:0 1px 4px #000}
+.mod-start svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;flex:none}
+.mod-start.laedt img{opacity:.45}
+.mod-start:focus-visible{outline:3px solid var(--akzent);outline-offset:-3px}
+.z-teilen{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='18' cy='5' r='2.5'/%3E%3Ccircle cx='6' cy='12' r='2.5'/%3E%3Ccircle cx='18' cy='19' r='2.5'/%3E%3Cpath d='M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4'/%3E%3C/svg%3E")}
+.mod-feld{position:absolute;inset:0}
+/* im offenen Modell sitzt oben rechts dessen „i“, die Symbole rücken nach links */
+.mod.offen .mod-kn{right:auto;left:8px;opacity:1}
+@media (max-width:700px){.mod{aspect-ratio:auto;height:min(72vh,560px)}.mod:not(.offen){height:auto;aspect-ratio:16/9}}
+/* Handy: Symbole unter dem Modell, oben wäre kein Platz neben den Ansichten */
+@media (max-width:700px){.mod.offen{height:calc(min(72vh,560px) + 48px);border-radius:0;background:none}.mod.offen .mod-feld{bottom:48px;border-radius:14px;overflow:hidden}
+  .mod.offen .mod-kn{top:auto;bottom:0;left:auto;right:4px;height:44px;align-items:center;padding:0;background:none}}

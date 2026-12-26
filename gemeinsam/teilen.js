@@ -137,7 +137,7 @@
     if (opt.flaeche) ov.style.setProperty('--lpt-f', opt.flaeche);
     ov.innerHTML = `<div class="lpt-box" role="dialog" aria-label="Teilen"><div class="lpt-kopf"><h2>${esc(opt.titel || 'Teilen')}</h2><button class="lpt-zu" data-t="zu" aria-label="Schließen">${IK.zu}</button></div>
       <div class="lpt-wahl">${opt.wahl.map((w) => `<button data-w="${esc(w.id)}">${w.icon ? `<span class="lpt-ik">${w.icon}</span>` : ''}<b>${esc(w.titel)}</b><small>${esc(w.klein || '')}</small></button>`).join('')}</div>
-      <div class="lpt-teilen"><div class="lpt-qr"></div><div class="lpt-rechts"><div class="lpt-url"></div>
+      <div class="lpt-teilen"><button class="lpt-qr" data-t="gross" aria-label="QR-Code groß zeigen" title="Groß zeigen"></button><div class="lpt-rechts"><div class="lpt-url"></div>
         <div class="lpt-knoepfe"><button class="lpt-k lpt-p" data-t="kopieren">${IK.kopie}<span>Link kopieren</span></button>${navigator.share ? `<button class="lpt-k" data-t="senden">${IK.senden}<span>Senden</span></button>` : ''}</div></div></div></div>`;
     ov.addEventListener('mousedown', (e) => { if (e.target === ov) schliessen(); });
     addEventListener('keydown', taste, true);
@@ -160,6 +160,7 @@
       const w = e.target.closest('[data-w]'); if (w) { if (w.dataset.w !== id) { id = w.dataset.w; neu(); } return; }
       const t = e.target.closest('[data-t]')?.dataset.t;
       if (t === 'zu') { schliessen(); return; }
+      if (t === 'gross') { if (qr.querySelector('svg')) ov.classList.toggle('gross'); return; } // groß, damit eine ganze Klasse ihn von der Tafel scannen kann
       if (!url) return;
       if (t === 'kopieren') {
         const kop = e.target.closest('[data-t]');

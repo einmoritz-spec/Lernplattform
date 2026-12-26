@@ -25,9 +25,10 @@ const IC = {
   spiel: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', pause: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>',
 };
 
-const REIHE = ["bilder", "filme", "wolken", "verkehrszeichen", "frueher", "weltraum", "tiere", "voegel", "pflanzen", "spuren", "pilze", "klexikon", "wortschatz"];
+const REIHE = ["bilder", "filme", "modelle", "wolken", "verkehrszeichen", "frueher", "weltraum", "tiere", "voegel", "pflanzen", "spuren", "pilze", "klexikon", "wortschatz"];
 /* Themen, bei denen etwas anderes vorn steht, danach folgt REIHE */
 const VORN = {
+  "sachunterricht/sonnensystem": ["modelle"],
   "sachunterricht/tiere-winter": ["spuren", "tiere", "voegel"], "sachunterricht/voegel": ["voegel"], "sachunterricht/wasservoegel": ["voegel"],
   "sachunterricht/baeume": ["pflanzen"], "sachunterricht/wald": ["pflanzen"], "sachunterricht/obst-gemuese": ["pflanzen"], "sachunterricht/nutzpflanzen": ["pflanzen"], "sachunterricht/saison-region": ["pflanzen"],
   "schulgarten/obst-beeren": ["pflanzen"], "schulgarten/gemueseanbau": ["pflanzen"],
@@ -36,7 +37,7 @@ const VORN = {
   "sachunterricht/frueher-heute": ["frueher"], "sachunterricht/ortsgeschichte": ["frueher"], "sachunterricht/lebensgeschichte": ["frueher"], "sachunterricht/erfindungen": ["frueher"],
 };
 /* Wessen Foto und Name die gemeinsame Karte bekommt, wenn mehrere Sammlungen dieselbe Sache haben */
-const RANG = ["tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "klexikon", "wortschatz"];
+const RANG = ["tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "modelle", "klexikon", "wortschatz"];
 const platzIn = (reihe, id) => { const i = reihe.indexOf(id); return i < 0 ? reihe.length : i; };
 
 const alle = new Map();
@@ -69,7 +70,7 @@ async function aufsBlatt(f) {
   const ratio = i.naturalHeight / i.naturalWidth, doc = ABSpeicher.aktuell();
   doc.bs.push(AB.vorschlagBaustein({ typ: "bild", d: { src: f.eigen, ratio, breite: ratio > 1 ? 45 : 70 } })); ABSpeicher.speichere(doc); window.Portal.zaehler();
 }
-async function anDieTafel(f) { return f.video ? window.Filme.anDieTafel(f.video.id) : f.eigen ? window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle: location.hash }) : Fremdbild.anDieTafel(f); }
+async function anDieTafel(f) { return f.modell ? window.Modelle.anDieTafel(f.modell.id, f.modell.stand) : f.video ? window.Filme.anDieTafel(f.video.id) : f.eigen ? window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle: location.hash }) : Fremdbild.anDieTafel(f); }
 
 /* ---------- Karten zusammenführen ---------- */
 /* paare = [[Sammlung, Karten]] → [{ …Karte, id, teile: [{ id, art, o }] }], abwechselnd aus allen Sammlungen, nächste Reihenfolge wie die Knöpfe */
@@ -115,10 +116,11 @@ function einbau(el, thema, t) {
   const karteHtml = (k, i) => {
     const f = k.fremd?.();
     return `<div class="med-k" data-i="${i}">
-      <button type="button" class="pfo-k" data-teil="0"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button>
+      <button type="button" class="pfo-k" data-teil="0" aria-label="${esc(k.titel)}"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span></button>
       ${f ? `<span class="bild-kn">${Fremdbild.knoepfe(k.titel, { tafel: "data-tafel", blatt: "data-blatt", an: istDrauf(f), text: f.video ? "QR-Code aufs Blatt" : undefined })}</span>` : ""}
       ${k.ton ? `<button type="button" class="med-ton" data-ton aria-label="${esc(k.titel)}: ${esc(k.ton.art)} abspielen">${IC.spiel}</button>` : ""}
-      <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span></div>`;
+      <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span>
+      <button type="button" class="med-titel" data-teil="0" tabindex="-1"><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button></div>`;
   };
   const raster = () => {
     box.innerHTML = karten.length ? `<div class="pfo-raster">${karten.slice(0, zahl).map(karteHtml).join("")}</div>${karten.length > zahl ? `<button type="button" class="knopf pfo-mehr">Mehr zeigen</button>` : ""}`

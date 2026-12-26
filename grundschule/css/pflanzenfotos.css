@@ -51,32 +51,46 @@
 .pfo-fuss{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:10px 24px;border-top:1px solid var(--linie);font-size:13px;color:var(--grau);flex:none}
 .pfo-fuss a{color:var(--akzent);font-weight:700}
 
-/* Großansicht: Foto links, Angaben und weitere Fotos rechts */
+/* Großansicht: oben Zurück und Name über die ganze Breite, links Foto mit Leiste, rechts Angaben und Aufnahmen */
 .pfo.mit-gross>.pfo-inhalt{display:none}
-.pfo-gross{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:minmax(0,1fr)}
-.pfo-buehne{position:relative;min-height:0;background:#14171d;touch-action:pan-y pinch-zoom}
-.pfo-buehne img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.pfo-fehlt{display:none;position:absolute;inset:0;place-content:center;color:#d5d9e0;font-size:15px}
+.pfo-gross{flex:1;min-height:0;display:grid;grid-template:"k k" auto "b s" minmax(0,1fr) "l s" auto/minmax(0,1fr) 340px}
+.pfo-gross[hidden]{display:none}
+.pfo-gkopf{grid-area:k;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:14px 18px}
+.pfo-gkopf>div:not(.pfo-tun){display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;flex:1 0 min-content;min-width:0;max-width:calc(100% - 52px)}
+.pfo-gkopf h3{overflow-wrap:break-word;margin:0;font-size:22px;font-weight:800;line-height:1.25}
+.pfo-gkopf i{color:var(--grau);font-size:15.5px;line-height:1.4}
+.pfo-gkopf .pfo-tun{margin:0;flex:none}
+.pfo-leiste{grid-area:l;min-width:0;max-height:190px;margin:0 0 14px 14px;overflow:auto;scrollbar-width:thin}
+/* Kein dunkler Kasten um das Foto: Es sitzt oben, clip-path rundet genau das sichtbare Bild ab, und Pfeile, Zähler und Quelle liegen auf dem Bild (Abstände --bo usw. aus Fremdbild.anBild) */
+.pfo-buehne{position:relative;min-height:0;grid-area:b;margin:0 0 14px 14px;--ecke:14px;--be:14px 14px 0 0;touch-action:pan-y pinch-zoom}
+.pfo-buehne img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 0%;clip-path:inset(var(--bo,0px) var(--br,0px) var(--bu,0px) var(--bl,0px) round var(--ecke))}
+.pfo-buehne .bild-kn{border-radius:var(--ecke) var(--ecke) 0 0}
+.pfo-fehlt{display:none;position:absolute;inset:0;place-content:center;border-radius:14px;background:var(--flaeche);color:var(--grau);font-size:15px}
 .pfo-buehne.fehlt img{visibility:hidden}
 .pfo-buehne.fehlt .pfo-fehlt{display:grid}
-.pfo-pf{position:absolute;top:50%;display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:rgba(20,24,32,.6);color:#fff}
+.pfo-pf{position:absolute;top:calc(50% + (var(--bo,0px) - var(--bu,0px))/2);display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:50%;background:rgba(20,24,32,.6);color:#fff}
 .pfo-pf:hover{background:rgba(20,24,32,.88)}
-.pfo-pf.l{left:14px}.pfo-pf.r{right:14px}
+.pfo-pf.l{left:calc(var(--bl,0px) + 14px)}.pfo-pf.r{right:calc(var(--br,0px) + 14px)}
 .pfo-pf svg{width:24px;height:24px}
-.pfo-nr{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:3px 11px;border-radius:12px;background:rgba(20,24,32,.68);color:#fff;font-size:13px;font-weight:700}
-.pfo-seite{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:14px 20px 20px;scrollbar-width:thin}
+.pfo-nr{position:absolute;left:calc(50% + (var(--bl,0px) - var(--br,0px))/2);bottom:calc(var(--bu,0px) + 14px);transform:translateX(-50%);padding:3px 11px;border-radius:12px;background:rgba(20,24,32,.68);color:#fff;font-size:13px;font-weight:700}
+.pfo-seite{grid-area:s;display:flex;flex-direction:column;min-height:0;overflow:auto;padding:0 18px 18px 24px;scrollbar-width:thin}
 .pfo-zurueck{display:flex;align-items:center;gap:4px;align-self:flex-start;height:36px;margin:0 0 10px -6px;padding:0 10px 0 4px;border-radius:9px;color:var(--akzent);font-size:14.5px;font-weight:700;flex:none}
 .pfo-zurueck:hover{background:var(--akzent-hell)}
-.pfo-seite h3{margin:0;font-size:22px;font-weight:800;line-height:1.25}
-.pfo-seite>i{color:var(--grau);font-size:15.5px;line-height:1.4;margin-top:2px}
+.pfo-gkopf .pfo-zurueck{display:grid;place-items:center;align-self:auto;width:40px;height:40px;margin:0;padding:0;border-radius:50%;background:var(--flaeche);color:var(--tinte)}
+.pfo-gkopf .pfo-zurueck:hover{background:var(--akzent-hell);color:var(--akzent)}
 .pfo-seite p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--grau)}
 .pfo-seite p+p{margin-top:4px}
+.pfo-seite>:first-child{margin-top:0}
 .pfo-tun{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .pfo-tun:empty{display:none}
 .pfo-streifen{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
 .pfo-streifen button{aspect-ratio:1;border-radius:9px;overflow:hidden;background:var(--flaeche)}
 .pfo-streifen img{width:100%;height:100%;object-fit:cover;display:block}
 .pfo-streifen button.an{outline:2.5px solid var(--akzent);outline-offset:2px}
+.pfo .pfo-leiste.pfo-leiste .pfo-streifen{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:5px}
+.pfo-leiste .pfo-streifen button{flex:none;width:64px}
+.pfo .pfo-leiste.pfo-leiste .pfo-gruppen{flex-flow:row wrap;gap:8px 14px;margin:0;overflow:visible}
+.pfo-leiste .pfo-gruppen h4{margin:0 0 2px 5px}
 
 /* Ausgesuchte Pflanzen: Teil wählen, Fotos je Teil */
 .pfo-teile{margin-bottom:12px;display:flex;flex-wrap:wrap;gap:4px;padding-top:14px}
@@ -92,17 +106,31 @@
 
 /* Aufs Arbeitsblatt */
 .pfo-karte{position:relative;min-width:0;display:flex;flex-direction:column}
-/* Symbole „Tafel“ und „Blatt“ oben rechts auf jedem Bild (Fremdbild.knoepfe): immer weiß mit dunklem Rand, auch im dunklen Design, damit sie auf jedem Foto zu sehen sind */
-.bild-kn{position:absolute;top:8px;right:8px;z-index:1;display:flex;gap:6px}
-.pfo-plus{position:relative;display:grid;place-items:center;width:34px;height:34px;box-sizing:border-box;border:1px solid #1b2029;border-radius:9px;background:#fff;color:#1b2029}
-.pfo-plus::before{content:"";position:absolute;inset:-6px -4px}   /* Tippfläche größer als das Symbol */
-.bild-kn .pfo-plus svg{width:20px;height:20px}
+/* Symbole „Tafel“ und „Blatt“ oben rechts auf jedem Bild (Fremdbild.knoepfe): nur das Zeichen.
+   Mit der Maus: weiß, erst beim Überfahren des Bildes, darunter ein leichter Schatten am oberen Bildrand (Block „(pointer:fine)“ unten).
+   Handy und Tablet: immer da, weiß auf dunklen, schwarz auf hellen Stellen. Das macht der Browser selbst: Das Stück Bild hinter dem Zeichen wird zu einer Farbe verwischt, zu Schwarz oder Weiß verstärkt und umgekehrt. Geht so auch bei fremden Bildern, die sich nicht auslesen lassen.
+   Eltern der Zeichen dürfen weder opacity noch filter haben, sonst sieht der Filter das Bild nicht mehr. */
+.bild-kn{position:absolute;top:calc(var(--bo,0px) + 8px);right:calc(var(--br,0px) + 8px);z-index:1;display:flex;gap:10px}
+.pfo-plus{position:relative;display:block;width:22px;height:22px}
+.pfo-plus::before{content:"";position:absolute;inset:-9px -5px}   /* Tippfläche größer als das Zeichen */
+/* größer als das Zeichen, weil das Verwischen am Rand der Fläche durchsichtig wird */
+.pfo-plus i{position:absolute;inset:-11px;pointer-events:none;-webkit-mask:var(--z) center/22px no-repeat;mask:var(--z) center/22px no-repeat;--hell-dunkel:blur(6px) grayscale(1) brightness(1.08) contrast(9999) invert(1);-webkit-backdrop-filter:var(--hell-dunkel);backdrop-filter:var(--hell-dunkel);transition:scale .15s}
+/* Chrome, Edge, Android: #bk-deckend (js/fremdbild.js) nimmt die Farbe in der Mitte für das ganze Zeichen, damit es auch auf unruhigen Bildern einfarbig bleibt */
+html.bk-ganz .pfo-plus i{--hell-dunkel:blur(16px) url(#bk-deckend) grayscale(1) brightness(1.08) contrast(9999) invert(1)}
+.z-tafel{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='12' rx='1.5'/%3E%3Cpath d='M8 20l4-4 4 4'/%3E%3C/svg%3E")}
+.z-blatt{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 3v5h5M12 11v6M9 14h6'/%3E%3C/svg%3E")}
+.z-haken{--z:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E")}
+@media (hover:hover) and (pointer:fine){
+  .bild-kn{top:var(--bo,0px);right:var(--br,0px);left:var(--bl,0px);height:76px;max-height:100%;box-sizing:border-box;padding:8px;justify-content:flex-end;border-radius:var(--be,14px 14px 0 0);background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.37) 38%,rgba(0,0,0,.11) 74%,transparent);pointer-events:none;opacity:0;transition:opacity .15s}
+  .bild-kn .pfo-plus{pointer-events:auto}
+  :is(.pfo-karte,.med-k):has(:is(.pfo-bild,.med-ton):hover)>.bild-kn,:not(.pfo-karte,.med-k):hover>.bild-kn,.bild-kn:is(:hover,:has(:focus-visible,.laeuft)){opacity:1}
+  .bild-kn .pfo-plus i{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .pfo-plus:hover i{scale:1.18}
+}
 .bild-kn .pfo-plus:last-child::after{left:auto;right:0;transform:none}   /* Hinweis ragt sonst am Handy über den Rand */
-.pfo-plus.an{background:var(--akzent);color:#fff}
-@media (hover:hover){.pfo-plus:hover{background:var(--akzent);color:#fff}}
 .laeuft{cursor:progress}
 .pfo .laeuft{opacity:.6}
-.pfo-plus.laeuft svg{opacity:.35}
+.pfo-plus.laeuft i{animation:pfo-puls .6s ease-in-out infinite alternate}
 .pfo .pfo-plus.laeuft{opacity:1}
 .pfo .pfo-haupt{background:var(--akzent);color:#fff}
 .pfo .pfo-haupt:hover,html.gs-dunkel .pfo .pfo-haupt:hover{background:var(--akzent);color:#fff;filter:brightness(1.06)}
@@ -116,7 +144,11 @@
 .pfo.ein .pfo-inhalt{overflow:visible;padding:0 18px 20px}
 .pfo.ein .pfo-raster{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 .pfo.ein .pfo-leer{min-height:0}
-.pfo.ein .pfo-gross{flex:none;height:440px;grid-template-columns:minmax(0,1fr) 300px}
+.pfo.ein .pfo-gross{flex:none;grid-template:"k k" auto "b s" auto "l s" 1fr/minmax(0,1fr) 320px}
+.pfo.ein .pfo-gross:not([hidden]):has(>.pfo-seite:empty){grid-template-columns:minmax(0,1fr) 0}
+.pfo.ein .pfo-buehne{margin:0 0 14px 18px;aspect-ratio:3/2;max-height:500px}
+.pfo.ein .pfo-leiste{max-height:none;margin:-5px 0 13px 13px}
+.pfo.ein .pfo-seite{overflow:visible}
 .pfo.ein .pfo-buehne img{cursor:zoom-in}
 .pfo.ein .pfo-fuss{padding:10px 18px}
 
@@ -127,27 +159,31 @@ html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
   .pfo-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .pfo-chips::-webkit-scrollbar{display:none}
   .pfo-chips button{height:38px;border-radius:19px}
-  .pfo-gross{grid-template-columns:1fr;grid-template-rows:minmax(0,54%) minmax(0,1fr)}
+  .pfo-gross{grid-template:"k" auto "b" minmax(0,46%) "l" auto "s" minmax(0,1fr)/minmax(0,1fr)}
+  .pfo-gkopf{padding:10px 16px}
+  .pfo-buehne{margin:0 16px 10px}
+  .pfo-leiste{margin:0 11px 8px;max-height:none}
+  .pfo .pfo-leiste.pfo-leiste :is(.pfo-streifen,.pfo-gruppen){flex-wrap:nowrap}
+  .pfo-seite{padding:4px 16px 16px}
   .pfo-streifen{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}
   .pfo .knopf{height:44px}
-  .pfo-zurueck{position:sticky;top:-14px;z-index:1;height:44px;background:var(--karte)}
   .pfo-fuss{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 }
 @media (max-width:900px){
   .pfo.ein{height:auto;border-radius:16px;padding-top:0}
-  .pfo.ein .pfo-gross{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:min(56vw,400px) auto}
-  .pfo.ein .pfo-seite{overflow:visible;min-width:0}
-  .pfo.ein .pfo-zurueck{position:static}
+  .pfo.ein .pfo-gross,.pfo.ein .pfo-gross:not([hidden]):has(>.pfo-seite:empty){grid-template:"k" auto "b" auto "l" auto "s" auto/minmax(0,1fr)}
+  .pfo.ein .pfo-buehne{margin:0 16px 10px}
+  .pfo.ein .pfo-leiste{margin:0 11px 8px}
+  .pfo.ein .pfo-seite{min-width:0}
   .pfo.ein .pfo-streifen{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76px;overflow-x:auto;padding:4px;margin:16px -4px 0}
   .pfo.ein .pfo-fuss{padding-bottom:10px}
-  .pfo-plus{width:36px;height:36px}
   .pfo-teile{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .pfo-teile::-webkit-scrollbar{display:none}
   .pfo-teile button{height:42px}
   .pfo.ein .pfo-gruppen{flex-direction:row;overflow-x:auto;gap:16px}
   .pfo.ein .pfo-gruppen .pfo-streifen{margin:0 -4px;overflow:visible}
 }
-@media (max-width:900px) and (orientation:landscape){.pfo-gross{grid-template-columns:minmax(0,1fr) 280px;grid-template-rows:minmax(0,1fr)}}
+@media (max-width:900px) and (orientation:landscape){.pfo:not(.ein) .pfo-gross{grid-template:"k k" auto "b s" minmax(0,1fr) "l s" auto/minmax(0,1fr) 280px}}
 @media (max-width:600px){
   .pfo-kopf{flex-wrap:wrap;gap:8px 10px;padding:10px 10px 12px 16px}
   .pfo-titel{flex:1;font-size:19px}
@@ -159,13 +195,8 @@ html.gs-dunkel .pfo .knopf:hover{background:var(--linie)}
   .pfo-k b{font-size:14.5px}
   .pfo-k i{font-size:13px}
   .pfo-fuss{padding-left:16px;padding-right:16px;font-size:12.5px}
-  .pfo-seite{padding:8px 16px 16px}
   .pfo.mit-gross:not(.eine) :is(.pfo-suche,.pfo-chips){display:none}
-  .pfo-zurueck{top:-8px}
   .pfo.ein .pfo-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pfo-tun .knopf{flex:1 1 auto;justify-content:center}
-  .pfo-raster .bild-kn{top:6px;right:6px;gap:4px}
-  .pfo-raster .pfo-plus{width:32px;height:32px}
-  .pfo-raster .pfo-plus::before{inset:-6px -2px}
 }
 @media (prefers-reduced-motion:reduce){.pfo,.pfo *{animation:none!important;transition:none!important}}

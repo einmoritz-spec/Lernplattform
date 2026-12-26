@@ -307,12 +307,11 @@ async function mehr(k) {
 function gross(i) {
   Zs.akt = i; Zs.bild = Zs.treffer[i].j || 0;
   const t = Zs.treffer[i], n = namen(t), g = $(".pfo-gross"), viele = t.bilder.length > 1;
-  g.innerHTML = `<div class="pfo-buehne"><img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span><span class="bild-kn"></span>
+  g.innerHTML = `<header class="pfo-gkopf">${Zs.eine ? "" : `<button type="button" class="pfo-zurueck" aria-label="Alle Treffer" data-tip="Alle Treffer">${IC.links}</button>`}<div><h3>${esc(n.haupt)}</h3><i>${esc(t.latein)}</i></div></header><div class="pfo-buehne"><img alt="" referrerpolicy="no-referrer"><span class="pfo-fehlt">Dieses Foto lässt sich nicht laden</span><span class="bild-kn"></span>
       ${viele ? `<button type="button" class="pfo-pf l" data-s="-1" aria-label="Voriges Foto">${IC.links}</button><button type="button" class="pfo-pf r" data-s="1" aria-label="Nächstes Foto">${IC.rechts}</button><span class="pfo-nr"></span>` : ""}</div>
-    <aside class="pfo-seite">${Zs.eine ? "" : `<button type="button" class="pfo-zurueck">${IC.links}Alle Treffer</button>`}
-      <h3>${esc(n.haupt)}</h3><i>${esc(t.latein)}</i>${t.familie ? `<p class="pfo-fam">${esc(t.familie)}</p>` : ""}${n.auch ? `<p class="pfo-auch">auch: ${esc(n.auch)}</p>` : ""}
+    ${viele ? `<div class="pfo-leiste">${streifen(t)}</div>` : ""}<aside class="pfo-seite">${t.familie ? `<p class="pfo-fam">${esc(t.familie)}</p>` : ""}${n.auch ? `<p class="pfo-auch">auch: ${esc(n.auch)}</p>` : ""}
       ${t.fest ? `<p class="pfo-was"></p>` : ""}<div class="pfo-tun">${nimmt ? `<button type="button" class="knopf pfo-haupt" data-nimm>${IC.blatt}<span>Einfügen</span></button>` : ""}<button type="button" class="knopf" data-kopie>${IC.kopie}<span>Quelle kopieren</span></button><a class="knopf" data-voll target="_blank" rel="noopener noreferrer">${IC.raus}Foto öffnen</a></div>
-      ${viele ? streifen(t) : ""}${t.beiBotanikus && frei() ? `<button type="button" class="knopf pfo-mehrbot" data-live>${IC.suche}<span>Mehr bei Botanikus</span></button>` : ""}${ein && t.kx && window.Mediathek.hat("klexikon") ? `<button type="button" class="knopf pfo-mehrbot" data-lexikon>${IC.buch}<span>Klexikon: ${esc(t.kx)}</span></button>` : ""}</aside>`;
+      ${t.beiBotanikus && frei() ? `<button type="button" class="knopf pfo-mehrbot" data-live>${IC.suche}<span>Mehr bei Botanikus</span></button>` : ""}${ein && t.kx && window.Mediathek.hat("klexikon") ? `<button type="button" class="knopf pfo-mehrbot" data-lexikon>${IC.buch}<span>Klexikon: ${esc(t.kx)}</span></button>` : ""}</aside>`;
   g.hidden = false; $(".pfo").classList.add("mit-gross"); $(".pfo").classList.toggle("eine", !!Zs.eine); zeigeBild(); Fremdbild.anBild($(".pfo-buehne img"), $(".pfo-buehne .bild-kn"));
   if (el.contains(document.activeElement) || !ein) $(".pfo-zurueck")?.focus({ preventScroll: true });
 }

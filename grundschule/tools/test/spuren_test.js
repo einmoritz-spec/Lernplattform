@@ -38,8 +38,8 @@ const BILD = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQV
     await k.locator("[data-teil]", { hasText: "Spur" }).first().click(); await p.waitForSelector(S + ".ast-foto b"); pruefe("Suche in „Alles“ führt zum passenden Foto", /Gewölle/.test(await p.textContent(S + ".ast-foto b")));
   })();
   const teil2 = (async () => {
-    const p = await seite("sachunterricht/voegel"); await hin(p); await p.locator(S + ".pfo-k", { hasText: "Eichelhäher" }).click(); await p.click(S + '[data-paar="voegel"]'); await p.waitForSelector("#med-voegel .pfo-seite h3");
-    pruefe("von der Feder zum Vogel", await p.textContent("#med-voegel .pfo-seite h3") === "Eichelhäher"); await p.click('#med-voegel [data-paar="spuren"]'); await p.waitForFunction(() => document.querySelector("#med-spuren .pfo-seite h3")?.textContent === "Eichelhäher"); pruefe("und zurück", true);
+    const p = await seite("sachunterricht/voegel"); await hin(p); await p.locator(S + ".pfo-k", { hasText: "Eichelhäher" }).click(); await p.click(S + '[data-paar="voegel"]'); await p.waitForSelector("#med-voegel .pfo-gkopf h3");
+    pruefe("von der Feder zum Vogel", await p.textContent("#med-voegel .pfo-gkopf h3") === "Eichelhäher"); await p.click('#med-voegel [data-paar="spuren"]'); await p.waitForFunction(() => document.querySelector("#med-spuren .pfo-gkopf h3")?.textContent === "Eichelhäher"); pruefe("und zurück", true);
   })();
   const teil3 = (async () => {
     for (const [name, g] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {

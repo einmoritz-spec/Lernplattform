@@ -16,7 +16,7 @@ body.hg.hg-ton-hell{--hg-t:#1e2633;--hg-t2:rgba(30,38,51,.66);--hg-schatten:none
 body.hg{--hg-kt:#fff;--hg-kt2:rgba(255,255,255,.82);--hg-khover:rgba(255,255,255,.16)}
 body.hg.hg-oben-hell{--hg-kt:#1e2633;--hg-kt2:rgba(30,38,51,.66);--hg-khover:rgba(30,38,51,.07)}
 body.hg #kopf{background:transparent;transition:transform .25s,background .2s,box-shadow .2s}
-body.hg #kopf .logo,body.hg #kopf .m-fach,body.hg .land-knopf,body.hg .knoepfe{--tinte:var(--hg-kt);--grau:var(--hg-kt2);--flaeche:var(--hg-khover)}
+body.hg #kopf .logo,body.hg #kopf .m-fach,body.hg .knoepfe{--tinte:var(--hg-kt);--grau:var(--hg-kt2);--flaeche:var(--hg-khover)}
 body.hg:not(.hg-oben-hell) #kopf .logo span{text-shadow:0 1px 10px rgba(0,0,0,.22)}
 /* gescrollt: Kopfzeile wird selbst zu Glas */
 body.hg.hg-scroll{--hg-kt:var(--g-t);--hg-kt2:var(--g-t2);--hg-khover:var(--g-hover)}

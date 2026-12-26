@@ -38,6 +38,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
     await p.fill(F + ".pfo-suche input", "gruen"); await p.fill(F + ".pfo-suche input", "grün"); pruefe("Tippen filtert die Liste", (await p.locator(F + ".pfo-k b").allTextContents()).join() === "Grünfink,Grünspecht");
     await p.locator(F + ".pfo-k", { hasText: "Grünspecht" }).click(); await p.locator(F + '.ast-ton [data-ton]').first().click(); await p.waitForFunction(() => /^0:0[1-4] \//.test(document.querySelector(".ast-ton.an .ast-zeit")?.textContent), null, { timeout: 6000 });
     pruefe("Großansicht spielt mit laufender Zeit", true);
+    pruefe("Großansicht ohne dunklen Kasten, Quelle liegt auf dem Bild", await p.evaluate(F => { const b = document.querySelector(F + ".pfo-buehne"), i = b.querySelector("img"), r = b.getBoundingClientRect(), q = b.querySelector(".ast-foto").getBoundingClientRect(), h = i.naturalWidth ? Math.min(r.height, r.width * i.naturalHeight / i.naturalWidth) : r.height; return getComputedStyle(b).backgroundColor === "rgba(0, 0, 0, 0)" && Math.abs(r.top + h - 12 - q.bottom) < 2; }, F));
     const alt = await p.getAttribute(F + ".pfo-buehne img", "src"); await p.locator(F + ".ast-toene h4").first().click(); await p.keyboard.press("ArrowRight"); await ruhe(p); pruefe("Pfeiltaste blättert durch die Fotos", alt !== await p.getAttribute(F + ".pfo-buehne img", "src"));
     await p.keyboard.press("Escape"); pruefe("Esc führt zur Übersicht, Ton hört auf", await p.isHidden(F + ".pfo-gross") && await p.locator('[data-an="true"]').count() === 0);
     await p.keyboard.press("Escape"); pruefe("Esc schließt das Fenster, Thema bleibt", await p.isHidden("#artenstimmen") && /voegel/.test(p.url()));
@@ -55,7 +56,7 @@ const foto = (nr, mehr = {}, m = {}) => ({ references: "https://www.inaturalist.
   })();
   const teil3 = (async () => {
     const p = await seite("sachunterricht/wasservoegel"); await (async () => { await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.click('[data-med="voegel"]'); })(); await p.waitForSelector(E + ".ast-k"); pruefe("Wasservögel: Gruppe ist gewählt", await p.getAttribute('[data-g="wasser"]', "aria-pressed") === "true");
-    await p.locator(".arb-k", { hasText: "Stockente" }).first().click(); await p.click(".arb-fotos-knopf[data-stimmen]"); await p.waitForSelector(F + ".ast-ton"); pruefe("Steckbrief öffnet den Vogel", await p.textContent(F + ".pfo-seite h3") === "Stockente"); await p.keyboard.press("Escape"); await p.keyboard.press("Escape");
+    await p.locator(".arb-k", { hasText: "Stockente" }).first().click(); await p.click(".arb-fotos-knopf[data-stimmen]"); await p.waitForSelector(F + ".ast-ton"); pruefe("Steckbrief öffnet den Vogel", await p.textContent(F + ".pfo-gkopf h3") === "Stockente"); await p.keyboard.press("Escape"); await p.keyboard.press("Escape");
     const l = await p.evaluate(async () => { const da = new Set((await (await fetch("daten/index.json")).json()).map(t => t.fach + "/" + t.id)); return Object.values(Artenstimmen.SAMMLUNG).flatMap(s => Object.keys(s.themen)).filter(k => !da.has(k)); });
     pruefe("alle Themen der Liste gibt es " + l, !l.length);
     const d = await p.evaluate(async () => (await (await fetch("daten/arten/voegel.json")).json()));
