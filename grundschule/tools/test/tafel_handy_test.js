@@ -1,4 +1,4 @@
-/* Tafeltool am Handy: oben links ein Knopf mit Pfeil statt der Leiste, darin alle Werkzeuge und Funktionen; ab Tablet bleibt die Leiste.
+/* Tafeltool am Handy: oben links ein Knopf mit Pfeil statt der Leiste, darin alle Werkzeuge und Funktionen; ab Tablet die Leiste, wenn alle Werkzeuge hineinpassen, sonst derselbe Knopf neben Klasse und runden Knöpfen.
    Aufruf: Server im Wurzelordner auf Port 8765, dann  node grundschule/tools/test/tafel_handy_test.js [Bilderordner] */
 const { chromium } = require("playwright");
 const BASIS = "http://localhost:8765/grundschule/index.html", ORDNER = process.argv[2];
@@ -51,11 +51,40 @@ const pruefe = (n, ok, mehr = "") => { if (!ok) fehler++; console.log(ok ? "ok  
   const quer = async () => {
     const p = await seite("quer", 844, 390); await p.touchscreen.tap(100, 150); await p.waitForTimeout(400); await p.auf(); const m = await menueMass(p); pruefe("quer: Menü passt", gut(m), m); await p.bild("offen");
   };
-  const gross = async () => {
-    for (const [n, w, h, touch] of [["tablet", 820, 1180, true], ["rechner", 1366, 768, false]]) {
-      const p = await seite(n, w, h, { touch }); pruefe(n + ": Leiste bleibt", await p.evaluate(() => !document.querySelector("#kwMenue") && document.querySelectorAll("#kwVL nav a").length === KL.liste().length && !document.body.classList.contains("kw-handy")));
+  /* ab 601 px: Entweder steht jedes Werkzeug in der Leiste oder sie wird zum Knopf mit Pfeil; nie abgeschnitten, nie unter den Knöpfen rechts */
+  const lage = p => p.evaluate(() => {
+    const sicht = s => { const e = document.querySelector(s); return e && e.offsetWidth ? e.getBoundingClientRect() : null; }, l = sicht("#kwVL"), x = sicht("#kwX"), nav = document.querySelector("#kwVL nav"), m = sicht("#kwMini");
+    const kn = [...document.querySelectorAll("#kwVL > button")].filter(b => b.offsetWidth).map(b => b.getBoundingClientRect());
+    return { menue: !!sicht("#kwMenue"), luft: Math.round(x.left - l.right), links: l.left, fehlt: nav.offsetWidth ? Math.round(nav.lastElementChild.getBoundingClientRect().right - nav.getBoundingClientRect().right) : 0, raus: kn.some((r, i) => r.right > l.right + 1 || (i && r.left < kn[i - 1].right)),
+      uhr: m && getComputedStyle(document.querySelector("#kwMini")).opacity !== "0" ? m.top >= l.bottom || m.right <= l.left : true };
+  });
+  const heil = o => o.luft >= 6 && o.links >= 0 && o.fehlt <= 1 && !o.raus && o.uhr;
+  const zeigen = async p => { await p.evaluate(() => { clearInterval(window.halt); window.halt = setInterval(() => document.body.classList.add("kw-oben"), 20); }); await p.waitForTimeout(500); };
+  const groesse = (n, w, h, touch, menue) => async () => {
+    const p = await seite(n, w, h, { touch });
+    for (const werkzeug of ["timer", "raster", "laut"]) {
+      await p.evaluate(x => { location.hash = "#/klasse/" + x; }, werkzeug); await p.waitForFunction(x => KL.aktiv === x, werkzeug); await zeigen(p);
+      const o = await lage(p); pruefe(`${n} ${w}, ${werkzeug}: alles zu sehen, nichts überlappt`, heil(o) && o.menue === menue, o);
     }
+    await p.evaluate(() => document.querySelector(".kw-x-uhr").click()); await p.waitForTimeout(300); await p.keyboard.press("Escape"); await p.waitForTimeout(400);
+    const u = await lage(p); pruefe(`${n} ${w}: mit kleiner Uhr`, heil(u), u);
+    if (!menue) {
+      if (!touch) { await p.hover("#kwVL nav a:nth-child(9)"); await p.waitForTimeout(500); }
+      await p.bild("leiste"); return;
+    }
+    await p.auf(); const m = await menueMass(p); pruefe(`${n} ${w}: Menü passt`, gut(m) && !await p.locator(".kw-me-pop [data-m]").count(), m); await p.bild("menue");
+    await p.tap(".kw-me-pop [data-w=raster]"); await p.waitForFunction(() => KL.aktiv === "raster"); pruefe(`${n} ${w}: Werkzeug gewechselt`, !await p.locator(".kw-pop").count());
+    await p.tap("#kwKlasse"); await p.tap(".kw-kw-pop [data-k=b]"); pruefe(`${n} ${w}: Klasse neben dem Knopf`, await p.evaluate(() => KL.klasse().name) === "4b");
   };
-  await Promise.all([hoch, klein, quer, gross].map(f => f().catch(e => pruefe(f.name + ": " + e.message.slice(0, 300), false))));
+  const drehen = async () => {
+    const p = await seite("drehen", 1366, 1024, { touch: false }); await zeigen(p); const a = await lage(p);
+    await p.setViewportSize({ width: 820, height: 1180 }); await p.waitForTimeout(400); const b1 = await lage(p); await p.click("#kwMenue"); const auf = await p.locator(".kw-me-pop").count();
+    await p.setViewportSize({ width: 1366, height: 1024 }); await p.waitForTimeout(400); const c = await lage(p);
+    pruefe("Größe ändern: Leiste, Menü, Leiste", heil(a) && !a.menue && heil(b1) && b1.menue && auf === 1 && heil(c) && !c.menue && !await p.locator(".kw-me-pop").count(), [a, b1, auf, c]);
+    await p.setViewportSize({ width: 390, height: 844 }); await p.waitForTimeout(400); pruefe("Größe ändern: Handy ohne Reste", await p.evaluate(() => document.querySelector("#kwVL").className.trim() === "kw-vl" && !document.body.classList.contains("kw-oben-links")));
+  };
+  const gross = [["schmal", 601, 962, true, true], ["mini", 744, 1133, true, true], ["tablet", 820, 1180, true, true], ["tablet-quer", 1180, 820, true, true], ["pro", 1024, 1366, true, true], ["rechner", 1366, 768, false, false], ["tafel", 1920, 1080, true, false]].map(a => groesse(...a));
+  const laeufe = [hoch, klein, quer, drehen, ...gross], einer = async () => { for (let f; (f = laeufe.shift());) await f().catch(e => pruefe(f.name + ": " + e.message.slice(0, 300), false)); };
+  await Promise.all([1, 2, 3, 4].map(einer)); // vier zugleich
   await b.close(); console.log(fehler ? fehler + " Fehler" : "alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })();
