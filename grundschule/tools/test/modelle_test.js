@@ -1,5 +1,5 @@
 /* 3D-Modelle in der App (js/modelle.js): Mediathek, Tafelkarte „Modell“ (js/klasse/modell.js), Reiter „3D“ und Arbeitsblatt.
-   Vorher im Repo-Ordner: python3 -m http.server 8765 – dann: node grundschule/tools/test/modelle_test.js [Ordner für Bilder] */
+   Vorher im Repo-Ordner: python3 -m http.server 8765 – dann: node grundschule/tools/test/modelle_test.js [Ordner für Bilder] [teilen]   (teilen: nur dieser Teil) */
 const { chromium } = require("playwright");
 const BASIS = process.env.BASIS || "http://localhost:8765/grundschule/", ORDNER = process.argv[2];
 let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHLER") + " " + was); if (!ok) fehler++; };
@@ -16,6 +16,29 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   const thema = async (weg, o) => { const p = await seite("#/thema/" + weg, o); await p.waitForSelector('#medPlatz [data-med="modelle"]', { timeout: 30000 }); await p.click('#medPlatz [data-med="modelle"]'); await p.waitForSelector(".mod-start"); return p; };
   const merke = p => p.evaluate(() => JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}"));
 
+  /* Teilen: Link aus dem Fenster holen und so öffnen, wie ihn ein Kind öffnet */
+  const teil9 = async () => {
+    const p = await thema("mathe/koerpernetze"); await p.click(".mod-kn [data-teilen]"); await p.waitForSelector(".lpt-qr svg"); const url = () => p.$eval(".lpt-url", e => e.title);
+    pruefe("Teilen: ganzes Modell und sechs Aufgaben", await p.locator(".lpt-wahl button").count() === 7 && /zeigen\/\?m=koerpernetze$/.test(await url())); await bild(p, "teilen");
+    await p.click('.lpt-wahl [data-w="gegen"]'); await p.waitForFunction(() => /nur=gegen/.test(document.querySelector(".lpt-url").title)); const ziel = await url(); await p.context().close();
+    for (const [n, o] of [["handy", { groesse: { width: 390, height: 844 }, handy: true }], ["tablet", { groesse: { width: 1180, height: 820 } }]]) {
+      const auf = async u => { const k = await seite(u.replace(BASIS, ""), o); await k.waitForFunction(() => window.modell?.ruht?.()); return k; }, k = await auf(ziel);
+      pruefe(n + ": nur die Aufgabe, bildschirmfüllend, ohne Wege woandershin", await k.evaluate(() => { const c = document.querySelector("canvas").getBoundingClientRect(); return c.width === innerWidth && c.height === innerHeight && modell.raetsel().stern >= 0 && !document.querySelector(".kn-oben").offsetHeight && !document.querySelector("[data-r]") && !document.querySelector("a,#kopf"); }));
+      await bild(k, "zeigen-gegen-" + n);
+      const w = await k.evaluate(() => modell.ort(modell.teile()[modell.raetsel().stern].F.gegen)); await k.mouse.click(...w); await k.waitForFunction(() => modell.ruht()); pruefe(n + ": Aufgabe lässt sich lösen, dann kommt die nächste", /^Richtig/.test(await k.textContent(".kn-wert"))); await bild(k, "zeigen-gelöst-" + n);
+      await k.click("[data-w=neu]"); await k.waitForFunction(() => modell.ruht()); pruefe(n + ": nächste Aufgabe derselben Art", await k.evaluate(() => modell.raetsel().stern >= 0 && !modell.raetsel().fertig)); await k.context().close();
+      await Promise.all([["finden", "bauen"], ["wuerfel", "raetsel"], ["raten", "raetsel"], ["netze", "netze"], ["koerper", "koerper"]].map(async ([id, a]) => { const x = await auf(ziel.replace("gegen", id)); pruefe(`${n}: Link „${id}“ öffnet das Richtige`, await x.evaluate(() => modell.Z.ansicht) === a); await bild(x, `zeigen-${id}-${n}`); await x.context().close(); }));
+      const g = await auf(ziel.replace("&nur=gegen", "")); pruefe(n + ": ganzes Modell mit allen Ansichten", await g.isVisible("[data-a=raetsel]")); await bild(g, "zeigen-ganz-" + n); await g.context().close();
+    }
+    const f = await seite("modelle/zeigen/?m=__proto__"); await f.waitForSelector(".hinweis"); pruefe("kaputter Link: klarer Hinweis", /gibt es nicht/.test(await f.textContent(".hinweis"))); await f.context().close();
+  };
+  const teil10 = async () => {
+    const p = await seite("#/klasse/modell"); await p.click('[data-m="erde-mond"]'); await fein(p, ".kw-mo"); await p.click('.kw-mo [data-a="alle"]'); await p.click('.kw-mo [data-m="mofi"]'); await p.click('.kw-mo [data-s="rot"]'); await p.waitForFunction(() => document.querySelector(".kw-mo .mf")?.dataset.stand === "fein", null, { timeout: 60000 }); await p.waitForTimeout(800);
+    await p.click('.kw-mo-kn [data-t="teilen"]'); await p.click('.lpt-wahl [data-w="ansicht"]'); await p.waitForFunction(() => /&s=/.test(document.querySelector(".lpt-url").title)); await p.waitForSelector(".lpt-qr svg"); const u = await p.$eval(".lpt-url", e => e.title); await bild(p, "teilen-tafel"); await p.click(".lpt-qr"); pruefe("QR-Code lässt sich groß zeigen", (await p.locator(".lpt-qr").boundingBox()).width > 500); await bild(p, "teilen-gross"); console.log("      " + u.length + " Zeichen: " + u); await p.context().close();
+    const k = await seite(u.replace(BASIS, ""), { groesse: { width: 390, height: 844 }, handy: true }); await k.waitForFunction(() => document.querySelector(".mf")?.dataset.stand === "fein", null, { timeout: 60000 }); await k.waitForTimeout(600); await bild(k, "zeigen-rot"); pruefe("Handy: Vollbildknopf verdeckt nichts", await k.evaluate(() => document.querySelector("#modell").getBoundingClientRect().top >= 44));
+    const t = await seite("#/klasse/modell", { groesse: { width: 390, height: 844 }, handy: true }); await t.click('[data-m="erde-mond"]'); await fein(t, ".kw-mo"); await t.waitForTimeout(500); await bild(t, "tafel-handy"); pruefe("Tafel am Handy: Knöpfe verdecken nichts", await t.evaluate(() => document.querySelector(".kw-mo-kn").getBoundingClientRect().bottom <= document.querySelector(".em-ansicht").getBoundingClientRect().top + 6)); await t.context().close(); pruefe("Teilen mit Ansicht: „Warum rot?“ öffnet sich beim Empfänger", true); await k.context().close();
+  };
+  const nur = process.argv[3]; if (nur === "teilen") { for (const e of await Promise.allSettled([teil9(), teil10()])) if (e.status === "rejected") pruefe("Teilen: " + e.reason, false); await b.close(); console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0); }
   const teil1 = (async () => {
     const p = await thema("sachunterricht/sonnensystem"), geladen = []; p.on("request", r => geladen.push(r.url()));
     pruefe("Mediathek: vor dem Antippen lädt kein 3D", await p.locator(".mod canvas").count() === 0);
@@ -84,6 +107,6 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     const p = await seite("#/klasse/modell", { ohne3d: true }); await p.click('[data-m="koerpernetze"]'); await p.waitForSelector(".kw-leer"); pruefe("Gerät ohne 3D: klarer Hinweis", /lässt sich hier nicht öffnen/.test(await p.textContent(".kw-leer")));
     await p.context().close();
   })();
-  const erst = await Promise.allSettled([teil1, teil2, teil3, teil4, teil5, teil6, teil7]); [...erst, ...await Promise.allSettled([teil8()])].forEach((e, i) => e.status === "rejected" && pruefe(`Teil ${i + 1}: ${e.reason}`, false));
+  const erst = await Promise.allSettled([teil1, teil2, teil3, teil4, teil5, teil6, teil7]); [...erst, ...await Promise.allSettled([teil8()]), ...await Promise.allSettled([teil9(), teil10()])].forEach((e, i) => e.status === "rejected" && pruefe(`Teil ${i + 1}: ${e.reason}`, false));
   await b.close(); console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })();

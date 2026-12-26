@@ -9,6 +9,8 @@ Bewegliche Modelle für Themenseite, Tafel und Arbeitsblatt. Regel von Moritz (2
 - **Tafelkarte „Thema“**, Reiter „3D“.
 - **Arbeitsblatt**: Bild der gezeigten Ansicht mit Quelle, über `Fremdbild`.
 
+- **Geteilter Link** (`modelle/zeigen/`): nur das Modell, bildschirmfüllend, ohne App, Tafel und Anmeldung. Knopf „Teilen“ in Mediathek und Tafelkarte, mit QR-Code.
+
 Mit dem Stift hält das Abspielen an. Striche gehören zur gezeigten Ansicht und verschwinden, sobald sich das Modell ändert.
 
 ## Neues Modell
@@ -23,7 +25,10 @@ Mit dem Stift hält das Abspielen an. Striche gehören zur gezeigten Ansicht und
 | `lage()` | gezeigte Ansicht als einfaches Objekt, wird gespeichert und als `stand` wieder übergeben. Beim Lesen jeden Wert prüfen |
 | `foto()` | Bild der Ansicht ohne Knöpfe als Blob |
 | `halt()` | Abspielen anhalten |
+| `aufgabe()` | nur mit `aufgaben`: Kennung der offenen Aufgabe, sonst leer |
 | `fehler` | gesetzt, wenn das Gerät kein 3D kann |
+
+**Teilen:** Das ganze Modell geht von selbst, ohne `aufgaben` auch mit der gezeigten Ansicht (`lage()` steht im Link). Einzelne Teile stehen als `aufgaben: [{ id, t }]` in `LISTE`; das Modul bekommt dann `nur: id` und lässt alle Wege zu anderen Teilen weg. Kennungen nicht mehr ändern, sie stehen in verschickten Links.
 
 `beiRege()` meldet, dass es sich bewegt, `beiRuhe(lage)` jede neue Ansicht im Stillstand, auch nach Reglern und Schaltern.
 
