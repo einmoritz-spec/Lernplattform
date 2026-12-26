@@ -86,7 +86,7 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   }
 
   /* Feldlinien: 6 Breiten, 8 Ortszeiten, je Nord- und Südhälfte */
-  const netz = u(schwarz), bandU = { feld: u(new T.Vector2(1, 1)) }, zeit = u(0), gsm = u(new Matrix3()), linienU = { netz, s: u(0), tilt: u(0), dehnung: u(1), riss: u(0), sturm: u(0), zeit, gsm };
+  const netz = u(schwarz), bandU = { feld: u(new T.Vector2(1, 1)) }, zeit = u(0), gsm = u(new Matrix3()), linienU = { netz, s: u(0), tilt: u(0), dehnung: u(0), sturm: u(0), zeit, gsm };
   const feldU = { ...linienU, ...bandU, dicke: u(2), kraft: u(1), front: u(99), alle: u(0), blickG: u(new T.Vector2(0, 1)), grenze: u(new T.Vector2(10, .57)) }, linienListe = []; for (const b of [0, 2, 4, 5, 6, 8]) for (let m = 0; m < MLTS; m += 2) for (const spiegel of m % (MLTS - 1) ? [1, -1] : [1]) for (const h of [0, 1]) linienListe.push([b * MLTS + m, h, m * 1.5, -spiegel]);
   { const g = new T.BufferGeometry(), n = linienListe.length * PUNKTE * 2, wo = new Float32Array(n * 4), pk = new Float32Array(n), se = new Float32Array(n), ix = []; let v = 0;
     for (const l of linienListe) for (let k = 0; k < PUNKTE; k++) { if (k) ix.push(v - 2, v - 1, v, v, v - 1, v + 1); for (const s of [-1, 1]) { wo.set(l, v * 4); pk[v] = k; se[v++] = s; } }
@@ -130,8 +130,8 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   }
   function stelle() {
     const a = Z.ansicht, t = T_(), film = a === "sturm", s = film ? S.zustand(t) : a === "licht" ? 2.9 : Z.wind * 3, kp = film ? S.kpBei(t) : a === "licht" ? 8 : S.zustandKp(s), x = film ? S.front(t) : -99, stark = film ? weich(S.STOSS - .02, S.STOSS + .1, t) : s / 3; sNun = s;
-    erdeDrehen(t); takt3 = S.teilsturm(zeit.value); const { r0, a: al } = S.grenzeBei(s);
-    linienU.s.value = Math.min(s, 2.999); linienU.dehnung.value = misch(1, takt3.dehnung, weich(.8, 2.2, s)); linienU.sturm.value = stark; linienU.riss.value = takt3.riss * weich(.8, 2.2, s);
+    erdeDrehen(film ? S.ENDE - 2.5 * (1 - Z.film) : t); /* im Film dreht sich die Erde nur wenig: Sonst schaukelt das Magnetfeld mit der schiefen Achse mit */ takt3 = S.teilsturm(zeit.value); const { r0, a: al } = S.grenzeBei(s);
+    linienU.s.value = Math.min(s, 2.999); linienU.dehnung.value = takt3.dehnung * weich(1.6, 2.8, s); linienU.sturm.value = stark;
     feldU.front.value = film ? x : 99; feldU.grenze.value.set(r0, al);
     windU.mass.value = r0 / 10; windU.front.value = film ? Math.max(x, -120) : -200; windU.vorher.value = .15; windU.stark.value = film ? misch(1, .75, weich(56, 60, t)) : misch(.1, 1, Z.wind);
     haut.forEach((h, i) => { const w = h.material.uniforms; w.r0.value = O * r0 * (i ? S.GRENZE.stoss : 1); w.al.value = i ? S.GRENZE.stossA : al; w.sturm.value = stark; w.front.value = film ? x * O : -99; });
@@ -170,9 +170,9 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
     strahlU.inv.value.multiplyMatrices(kam.matrixWorld, kam.projectionMatrixInverse);
     /* aus der Nähe zählt das Licht, von weitem das Feld */
     const fernheit = weich(1.6, 6, p.length()), an = Z.ansicht === "licht" ? (Z.linien ? .5 : 0) : .25 + .75 * weich(3, 10, p.length()); feldU.kraft.value = an; linien.visible = an > .01;
-    { const e = gsm.value.elements, h = l.r, y = h.y * e[4] + h.z * e[5], n = Math.hypot(h.x, y) || 1, q = Math.hypot(h.y, h.z); feldU.blickG.value.set(h.x / n, y / n); feldU.alle.value = Z.ansicht === "licht" ? 1 : 0; windU.auge.value.set(weich(.25, .6, q), h.y / (q || 1), h.z / (q || 1)); }
+    { const e = gsm.value.elements, h = l.r, y = h.y * e[4] + h.z * e[5], n = Math.hypot(h.x, y) || 1, q = Math.hypot(h.y, h.z); if (Z.ansicht === "sturm") feldU.blickG.value.set(0, 1); else feldU.blickG.value.set(h.x / n, y / n); feldU.alle.value = Z.ansicht === "licht" ? 1 : 0; windU.auge.value.set(weich(.25, .6, q), h.y / (q || 1), h.z / (q || 1)); }
     el.classList.toggle("verstellt", Math.abs(B.az) > 1 || Math.abs(B.ho) > 1 || Math.abs(B.ab - 1) > .03);
-    windU.kraft.value = Z.ansicht === "licht" ? 0 : weich(8, 16, p.length()); wind.visible = windU.kraft.value > .01; haut.forEach(h => { h.material.uniforms.kraft.value = Z.ansicht === "licht" ? 0 : weich(4, 10, p.length()); h.visible = h.material.uniforms.kraft.value > .01; });
+    windU.kraft.value = Z.ansicht === "licht" ? 0 : weich(8, 16, p.length()); wind.visible = windU.kraft.value > .01; haut.forEach(h => { h.material.uniforms.kraft.value = Z.ansicht === "licht" ? 0 : weich(8, 15, p.length()); h.visible = h.material.uniforms.kraft.value > .01; });
     regenU.kraft.value = Z.ansicht === "licht" ? (Z.linien ? .5 : 0) : misch(.35, 1, fernheit) * weich(2.4, 4.5, p.length()); regen.visible = regenU.kraft.value > .01 && regenU.schub.value > .02 && p.length() < 120;
     lichtU.ueber.value = kurve([[1.2, 1.15], [2.5, 1.35], [6, 2.4], [16, 5.5], [30, 7]], p.length()); lichtU.kraft.value = kurve([[1.2, .62], [2.2, .8], [3.2, 1.5], [8, 3.2], [20, 6]], p.length());
     himmelU.kraft.value = Z.ansicht === "licht" ? 1 : misch(.4, 1, weich(8, 3, p.length())); sternU.kraft.value = .9; fern.position.copy(p).addScaledVector(sonne, 900); fern.scale.setScalar(210);

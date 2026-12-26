@@ -19,8 +19,9 @@ Abgerufen am 26.12.2026.
 
 - Der echte Sturm lag außerhalb des Bereichs, für den das Feldmodell von 1996 bestimmt wurde. Gezeichnet ist dessen Grenze. Der Vergleich mit Shue (1998) zeigt: In echt war das Feld auf der Sonnenseite zeitweise noch stärker zusammengedrückt.
 - Gezeichnet sind wenige der gerechneten Feldlinien. Hell ist nur die Schnittebene, die am ehesten quer zum Blick steht. Linien, die in den Sonnenwind hinausführen, enden vor dem Rand des Magnetfelds, damit das Bild ruhig bleibt.
-- Zwischen den vier Zuständen wird überblendet. Der Verlauf dazwischen ist nach den Dst-Werten geschätzt, ebenso der Kp-Wert für den Ring.
-- Dehnen und Zurückschnappen des Schweifs (Teilstürme) laufen in festem Takt von 11 Sekunden, in echt dauern sie Stunden und kommen unregelmäßig.
+- Zwischen den vier Zuständen wird überblendet, nur in eine Richtung von ruhig bis Sturm. Die Schwankungen des echten Sturms (Dst-Werte) sind weggelassen, damit die Linien nicht springen. Der Kp-Wert für den Ring ist geschätzt.
+- Teilstürme: Geschlossene Linien hinter der Erde dehnen sich und ziehen sich wieder zusammen, danach fliegen Teilchen zur Erde. Das läuft in festem Takt von 11 Sekunden, in echt dauert es Stunden und kommt unregelmäßig. Das Reißen und Neuverbinden der Linien ist nicht einzeln gezeichnet.
+- Im Film dreht sich die Erde nur um knapp 40 Grad statt fast dreimal ganz, sonst würde das Magnetfeld mit der schiefen Achse schaukeln.
 - Der Sonnenwind strömt auf vereinfachten, rundum gleichen Bahnen um das Feld (Fluss zwischen Stoßwelle und Magnetopause bleibt erhalten). Größe der Stoßwelle: 1,3-mal der Abstand der Magnetopause.
 - Wunsch von Moritz (26.12.2026): Es soll der Veranschaulichung für Grundschulkinder dienen, Verhältnisse müssen nicht stimmen. Deshalb Magnetfeld im Maßstab 0,33 zur Erde, Sonne im Abstand 17 statt 23.500 Erdradien, Radius 4 statt 109. Der Ausbruch zeigt zur Kamera, in echt lag er auf der anderen Seite der Sonnenscheibe.
 - Sonnenwind: 24 gedachte Ströme statt unzähliger Teilchen. Die Sonnenwolke staut sich am Magnetfeld und umfließt es, das ist vereinfacht dargestellt.

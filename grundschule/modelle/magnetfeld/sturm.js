@@ -12,9 +12,8 @@ export const zeitBei = u => kurve(ACHSE, u), reglerBei = t => kurve(ACHSE.map(([
 /* Vorderkante der Sonnenwolke: bis kurz vor der Erde im verkürzten Abstand, dann in echtem Tempo (600 km/s = 339 Erdradien je Stunde) */
 const NAH = STOSS - 10 / 339;
 export const front = t => t <= NAH ? misch(SONNE_X - SONNE_R, 20, t / NAH) : 20 - (t - NAH) * 339;
-/* Zustand des Magnetfelds, 0 = ruhig bis 3 = Hauptteil des Sturms (Zustände aus tools/modell_magnetfeld.py), nach dem Verlauf des Dst-Werts:
-   zusammengedrückt, −80 nT gegen 10 Uhr UT, kurze Erholung, −223 nT spät am Abend */
-export const zustand = t => kurve([[STOSS - .01, 0], [STOSS + .06, 1], [54, 1.3], [56, 2.2], [57.8, 1.7], [60.5, 2.6], [64, 3], [ENDE, 2.8]], t);
+/* Zustand des Magnetfelds, 0 = ruhig bis 3 = Hauptteil des Sturms (Zustände aus tools/modell_magnetfeld.py). Geht nur in eine Richtung, damit die Linien nicht hin und her springen */
+export const zustand = t => kurve([[STOSS - .01, 0], [STOSS + .06, 1], [58, 3]], t);
 export const kpBei = t => kurve([[STOSS, 2], [51.3, 4.7], [54, 5.3], [57, 6.4], [60, 7.6], [64, 8], [ENDE, 7.7]], t);
 export const tempoBei = t => kurve([[STOSS - .1, 1], [STOSS + .1, 1.45]], t);
 export const zustandKp = s => kurve([[0, 2], [1, 5], [2, 6.8], [3, 8]], s);
@@ -45,9 +44,9 @@ export function strom(b, punkte = 72) {
   const l = [0]; for (let i = 1; i <= N; i++) l.push(l[i - 1] + Math.hypot(weg[i][0] - weg[i - 1][0], weg[i][1] - weg[i - 1][1]) * (Math.abs(weg[i][0]) < 16 ? 3 : 1)); let k = 0;
   return Array.from({ length: punkte }, (_, i) => { const z = i / (punkte - 1) * l[N]; while (k < N - 1 && l[k + 1] < z) k++; const f = klemm((z - l[k]) / (l[k + 1] - l[k]), 0, 1); return weg[k].map((v, n) => misch(v, weg[k + 1][n], f)); });
 }
-/* Teilsturm: Der Schweif wird gedehnt, dann reißen die Feldlinien und schnappen zurück. dehnung 0 bis 1, schub = Teilchen, die danach zur Erde fliegen */
+/* Teilsturm: Der Schweif wird langsam gedehnt und zieht sich wie ein Gummiband wieder zusammen. dehnung 0 bis 1, schub = Teilchen, die danach zur Erde fliegen */
 export const TAKT = 11;
-export function teilsturm(t) { const p = ((t % TAKT) + TAKT) % TAKT / TAKT; return { p, dehnung: p < .62 ? weich(0, .62, p) : 1 - weich(.62, .7, p), schub: p < .62 ? .25 * (1 - p / .62) : Math.exp(-(((p - .74) / .14) ** 2)), riss: Math.exp(-(((p - .64) / .035) ** 2)) }; }
+export function teilsturm(t) { const p = ((t % TAKT) + TAKT) % TAKT / TAKT; return { p, dehnung: p < .6 ? weich(0, .6, p) : 1 - weich(.6, .8, p), schub: Math.max(.25 * (1 - weich(0, .5, p)), weich(.6, .72, p) * (1 - .75 * weich(.86, 1, p))) }; }
 
 /* Text unter dem Bild und Uhrzeit */
 export const SATZ = t => t < 4 ? "Die Sonne schleudert eine riesige Wolke ins All" : t < NAH ? "Die Wolke fliegt zur Erde, etwa zwei Tage lang" : t < 51.3 ? "Das Magnetfeld schützt die Erde wie ein Schild" : t < 58 ? "Die meisten Teilchen fliegen außen vorbei" : t < 65 ? "Einige Teilchen flitzen von hinten zu den Polen" : "Dort bringen sie die Luft zum Leuchten: Polarlicht";

@@ -11,17 +11,17 @@ float wolke(vec3 p){ return n3(p)*.5+n3(p*2.1+7.)*.27+n3(p*4.3+3.)*.15+n3(p*8.7)
 
 /* ---------- Feldlinien ----------
    netz: je Zeile eine halbe Linie in einem Zustand (Spalte 0 am Boden). s = Zustand 0..3, tilt = Achsneigung −1..1 */
-const LINIE = `uniform highp sampler2D netz; uniform float s, tilt, dehnung, zeit, sturm, riss; uniform mat3 gsm; const float NL=ZEILEN., LETZT=47.; float blende;
+const LINIE = `uniform highp sampler2D netz; uniform float s, tilt, dehnung, zeit, sturm; uniform mat3 gsm; const float NL=ZEILEN., LETZT=47.; float blende;
 vec3 stelle(float z, float n, float l, float h, float k){ return texelFetch(netz, ivec2(int(k), int(((z*2.+n)*NL+l)*2.+h)), 0).xyz; }
-/* Zustand einer Linie: Auf der Nachtseite dehnt und entspannt sich der Schweif im Takt der Teilstürme */
-float lage(float mlt){ float nacht=smoothstep(6.5,2.,mlt); return clamp(s-nacht*(1.-dehnung)*min(s,1.2),0.,2.9999); }
-vec4 linie(float l, float h, float k, float mlt, float spiegel, out float neu){
-  float q=lage(mlt), z=floor(q), f=q-z, t=tilt*.5+.5; vec4 zu; for(int i=0;i<4;i++) zu[i]=texelFetch(netz,ivec2(0,int((((z+float(i/2))*2.+float(i-i/2*2))*NL+l)*2.+h)),0).w;
+vec4 linie(float l, float h, float k, float mlt, float spiegel){
+  float q=clamp(s,0.,2.9999), z=floor(q), f=q-z, t=tilt*.5+.5; vec4 zu; for(int i=0;i<4;i++) zu[i]=texelFetch(netz,ivec2(0,int((((z+float(i/2))*2.+float(i-i/2*2))*NL+l)*2.+h)),0).w;
   /* offen oder geschlossen: Dazwischen gibt es nichts, die Linie blendet kurz aus und erscheint in der neuen Form */
-  float da=1.; neu=0.; if(abs(zu.x-zu.y)+abs(zu.z-zu.w)>.5){ da*=smoothstep(.0,.12,abs(t-.5)); t=step(.5,t); } if(abs(mix(zu.x,zu.y,t)-mix(zu.z,zu.w,t))>.5){ da*=smoothstep(.0,.08,abs(f-.5)); neu=riss*step(mlt,5.)*step(min(abs(zu.x-1.),min(abs(zu.y-1.),min(abs(zu.z-1.),abs(zu.w-1.)))),.5); f=step(.5,f); }
+  float da=1.; if(abs(zu.x-zu.y)+abs(zu.z-zu.w)>.5){ da*=smoothstep(.0,.2,abs(t-.5)); t=step(.5,t); } if(abs(mix(zu.x,zu.y,t)-mix(zu.z,zu.w,t))>.5){ da*=smoothstep(.0,.2,abs(f-.5)); f=step(.5,f); }
   float k0=min(floor(k),LETZT-1.), kf=k-k0; vec3 p=mix(mix(stelle(z,0.,l,h,k0),stelle(z,1.,l,h,k0),t),mix(stelle(z+1.,0.,l,h,k0),stelle(z+1.,1.,l,h,k0),t),f);
   if(kf>0.){ vec3 p2=mix(mix(stelle(z,0.,l,h,k0+1.),stelle(z,1.,l,h,k0+1.),t),mix(stelle(z+1.,0.,l,h,k0+1.),stelle(z+1.,1.,l,h,k0+1.),t),f); p=mix(p,p2,kf); }
-  p.y*=spiegel; float r=length(p); p+=normalize(p+1e-4)*sin(r*.9-zeit*3.+mlt)*smoothstep(2.,9.,r)*.09*sturm; blende=da; return vec4(gsm*p,mix(mix(zu.x,zu.y,t),mix(zu.z,zu.w,t),f)); }`;
+  p.y*=spiegel; float r=length(p); p+=normalize(p+1e-4)*sin(r*.9-zeit*3.+mlt)*smoothstep(2.,9.,r)*.03*sturm; blende=da;
+  /* Gummiband: Geschlossene Linien auf der Nachtseite dehnen sich langsam nach hinten und ziehen sich wieder zusammen, ohne zu springen */
+  p.x-=dehnung*smoothstep(2.5,14.,-p.x)*max(-p.x-2.5,0.)*.45*(1.-min(abs(mix(mix(zu.x,zu.y,t),mix(zu.z,zu.w,t),f)-1.),1.)); return vec4(gsm*p,mix(mix(zu.x,zu.y,t),mix(zu.z,zu.w,t),f)); }`;
 /* Die Erde ist gegenüber dem Magnetfeld dreimal zu groß: außen gilt der Maßstab O, zum Boden hin geht er in 1 über */
 const NAH = `const float O=.33; vec3 bild(vec3 p){ float r=length(p); return p*(O+(1.-O)*exp(-(r-1.)/6.)/r); }`;
 export const linienTeil = n => NAH + LINIE.replace("ZEILEN", n);
@@ -31,12 +31,12 @@ export const FELD_E = n => linienTeil(n) + BAND + `attribute vec4 wo; attribute 
 /* Ruhiges Bild: Hell ist nur die Schnittebene, die am ehesten quer zum Blick steht; von den anderen bleiben wenige zarte Linien */
 float quer(float w){ return abs(dot(vec2(-sin(w),cos(w)),blickG))*(abs(sin(w))<.01?1.15:1.); }
 float ebene(){ float w=(wo.z-12.)*.261799*1., m=0.; w*=wo.w; for(int i=0;i<4;i++) m=max(m,quer(float(i)*.785398)); float l=floor(wo.x/MLTS+.01), zart=l==2.||l==5.||l==7.?.1:0.; return mix(max(zart,smoothstep(.84,.99,quer(w)/max(m,1e-3))),.45,alle); }
-void main(){ float neu, x; vec4 p=linie(wo.x,wo.y,punkt,wo.z,wo.w,neu); float r=length(p.xyz); vec4 q=linie(wo.x,wo.y,punkt<LETZT-.5?punkt+1.:punkt-1.,wo.z,wo.w,x);
+void main(){ vec4 p=linie(wo.x,wo.y,punkt,wo.z,wo.w); float r=length(p.xyz); vec4 q=linie(wo.x,wo.y,punkt<LETZT-.5?punkt+1.:punkt-1.,wo.z,wo.w);
   gl_Position=band(bild(p.xyz),bild(q.xyz),punkt<LETZT-.5?seite:-seite,1.); float bl=blende; vS=seite;
   vec3 zu=mix(vec3(.12,.42,1.),vec3(.35,.85,1.),exp(-(r-1.)*.22)), auf=mix(vec3(.42,.3,1.),vec3(.55,.62,1.),exp(-(r-1.)*.2));
   float haupt=ebene(); vec3 c=mix(auf,zu,1.-min(abs(p.w-1.),1.));
   float a=bl*haupt*(.4+.6*exp(-(r-1.)*.07))*mix(.22,1.,smoothstep(1.,5.5,r))*smoothstep(-56.,-18.,p.x)*smoothstep(1.,1.06,r)*(1.-smoothstep(24.,31.,length(p.yz)));
-  a*=p.w>.5&&p.w<1.5?1.:.8; c+=neu*vec3(1.,.75,.5)*1.6*smoothstep(3.,8.,r); a*=1.+neu*1.2;
+  a*=p.w>.5&&p.w<1.5?1.:.8;
   a*=smoothstep(.12,.55,gl_Position.w/length(cameraPosition));   // was dicht vor der Kamera liegt, würde das Bild zustellen
   /* außerhalb des Magnetfelds, im Sonnenwind, enden die Linien */ float zurGrenze=r/(grenze.x*pow(2./(1.+max(p.x/r,-.96)),grenze.y)), hinaus=smoothstep(2.,3.,p.w); a*=1.-smoothstep(mix(1.,.45,hinaus),mix(1.06,.8,hinaus),zurGrenze);
   float welle=exp(-abs(p.x-front)*.5)*step(front,40.)*smoothstep(-60.,-40.,front); c+=welle*vec3(1.,.6,.3); vF=vec4(c,a*(1.+welle)*kraft); }`;
@@ -44,7 +44,7 @@ export const FELD_F = `varying vec4 vF; varying float vS; void main(){ float k=1
 
 /* Teilchen, die aus dem Schweif an den Feldlinien entlang zur Erde rasen */
 export const REGEN_E = n => linienTeil(n) + BAND + `attribute vec4 wo; attribute vec4 zufall; attribute float seite; attribute float ende; varying vec4 vF; varying float vS; varying float vE; uniform float kraft, schub, uhr, nah;
-vec3 ort(float q){ float k=(LETZT-1.)*max(1.-q,0.), n; vec4 a=linie(wo.x,wo.y,k,wo.z,wo.w,n), b=linie(wo.x+1.,wo.y,k,wo.z+1.5,wo.w,n), c=linie(wo.x+MLTS,wo.y,k,wo.z,wo.w,n); vec3 p=a.xyz+(b.xyz-a.xyz)*zufall.x+(c.xyz-a.xyz)*zufall.y*.9; return p; }
+vec3 ort(float q){ float k=(LETZT-1.)*max(1.-q,0.); vec4 a=linie(wo.x,wo.y,k,wo.z,wo.w), b=linie(wo.x+1.,wo.y,k,wo.z+1.5,wo.w), c=linie(wo.x+MLTS,wo.y,k,wo.z,wo.w); vec3 p=a.xyz+(b.xyz-a.xyz)*zufall.x+(c.xyz-a.xyz)*zufall.y*.9; return p; }
 void main(){ float q=fract(uhr*(.30+.12*zufall.z)+zufall.w), l=mix(.035,.012,q); vec3 a=ort(max(q-l*ende,0.)), b=ort(min(max(q-l*ende,0.)+.01,1.)); float r=length(a);
   gl_Position=band(bild(a),bild(b),seite,mix(1.5,1.1,q)*nah); vS=seite; vE=ende;
   vec3 c=mix(vec3(1.,.55,.25),mix(vec3(1.,.85,.6),vec3(.5,1.,.65),smoothstep(5.,1.4,r)),smoothstep(0.,.5,q));
