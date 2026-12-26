@@ -20,9 +20,9 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
   const g = await geo({ ansicht: "alle", modus: "sofi", echt: false, std: { sofi: 0, mofi: 0 } }, 25.5, 33.2), w = g.versatz[0];
   pruef("Sonnenfinsternis: Schattenmitte bei 25,5° N 33,2° O", Math.hypot(g.ort[1] - w[1], g.ort[2] - w[2]) < .03 && g.ort[0] > 0, [g.ort, w].map(v => v.map(x => x.toFixed(3))).join(" | "));
   const wert = async z => { await p.evaluate(z => modell.setze(z), z); return p.textContent(".em-wert"); };
-  pruef("Luxor: total", /Totale Sonnen/.test(await wert({ blickHier: false }))); pruef("Deutschland: teilweise", /Teilweise/.test(await wert({ blickHier: true })));
+  pruef("Luxor: total", /^Total/.test(await wert({ blickHier: false }))); pruef("Deutschland: teilweise", /Teilweise/.test(await wert({ blickHier: true })));
   pruef("vorher: Sonne ganz zu sehen", /ganz/.test(await wert({ blickHier: false, std: { sofi: -2.8, mofi: 0 } })));
-  pruef("Mondfinsternis total in der Mitte, nicht am Anfang", /Totale Mond/.test(await wert({ modus: "mofi", std: { sofi: 0, mofi: 0 } })) && !/Totale/.test(await wert({ std: { sofi: 0, mofi: -3 } })));
+  pruef("Mondfinsternis total in der Mitte, nicht am Anfang", /^Total/.test(await wert({ modus: "mofi", std: { sofi: 0, mofi: 0 } })) && !/^Total/.test(await wert({ std: { sofi: 0, mofi: -3 } })));
   /* Der Mond leuchtet nur mit der Sonne: Helligkeit im Fenster „So sehen wir den Mond“ */
   const hell = async z => { await p.evaluate(z => modell.setze(z), z); await p.waitForTimeout(900); const r = await p.$eval(".em-fenster", e => { const b = e.getBoundingClientRect(); return { x: b.x + b.width * .35, y: b.y + b.width * .35, width: b.width * .3, height: b.width * .3 }; }); const d = (await p.screenshot({ clip: r })).toString("base64");
     return p.evaluate(async d => { const i = new Image(); i.src = "data:image/png;base64," + d; await i.decode(); const c = document.createElement("canvas"); c.width = i.width; c.height = i.height; const x = c.getContext("2d"); x.drawImage(i, 0, 0); const a = x.getImageData(0, 0, c.width, c.height).data; let s = 0; for (let k = 0; k < a.length; k += 4) s += a[k] + a[k + 1] + a[k + 2]; return s / a.length * 4 / 3; }, d); };
@@ -38,6 +38,7 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
   await p.waitForTimeout(3000); await p.mouse.dblclick(640, 300); await p.waitForTimeout(3500); pruef("Doppeltippen stellt zurück", vor === await lage());
   await p.click(".em-lauf"); await p.waitForTimeout(1200); await p.click(".em-lauf"); pruef("Abspielen lässt die Zeit laufen", !(await p.textContent(".em-wert")).startsWith("9:30"));
   await p.focus("canvas"); const v3 = await lage(); await p.keyboard.press("ArrowLeft"); await p.waitForTimeout(500); pruef("Pfeiltasten drehen", v3 !== await lage());
+  await p.click(".em-i"); pruef("Erklärung öffnet mit Quelle", await p.isVisible(".em-info a")); await p.mouse.click(640, 300); pruef("Tipp aufs Modell schließt sie", !await p.isVisible(".em-info")); await p.waitForTimeout(400);
   for (const [t, a] of [["Sonne", "sonne"], ["Mond", "mond"], ["Zusammen", "alle"], ["Erde", "erde"]]) { await p.click(`[data-a=${a}]`); await p.waitForTimeout(300); pruef("Ansicht " + t, await p.evaluate(a => modell.Z.ansicht === a, a)); }
   pruef("keine Fehler", !p.fehler.length, p.fehler.join(" | ")); await p.context().close();
   const GR = [["tafel", 1920, 1080, 1], ["tablet-hoch", 820, 1180, 2], ["handy", 390, 844, 2], ["feld", 480, 360, 1], ["quer", 844, 390, 2]];
