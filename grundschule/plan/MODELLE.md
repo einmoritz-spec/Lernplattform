@@ -54,8 +54,11 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - **Größe** (Moritz, 26.12.2026: „dass es nicht riesig wird“): höchstens etwa 3 MB und 250.000 Dreiecke je Modell. Der Körper hat 1,4 MB und 215.000 Dreiecke.
 - **Namen** stehen nur an Teilen, die von der gezeigten Seite zu sehen sind. Verdecktes bekäme sonst eine Linie zum falschen Teil.
 - **Farben:** je Teil eine Farbe im Plan, bei Bedarf dazu Farben je Punkt in der Datei (Blüte). Mehrzahl mit `pl`, sonst sagt das Suchspiel „Das ist die Kelchblätter“.
-- **Vorlagen** liegen nicht im Repository. Die Skripte `tools/modell_koerper.py`, `modell_zahn.py`, `modell_bluete.py` und `modell_dampfmaschine.py` machen daraus die kleinen Dateien, die Herkunft steht im jeweiligen `QUELLEN.md`.
-- Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete|dampfmaschine]`.
+- **Vorlagen** liegen nicht im Repository. Die Skripte `tools/modell_koerper.py`, `modell_zahn.py`, `modell_bluete.py`, `modell_dampfmaschine.py`, `modell_auge.py` und `modell_ohr.py` machen daraus die kleinen Dateien, die Herkunft steht im jeweiligen `QUELLEN.md`.
+- Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete|dampfmaschine|auge|ohr]`.
+- **Auge und Ohr** (`modelle/auge/`, `modelle/ohr/`): gebaut mit `tools/modell_auge.py` und `modell_ohr.py`, gemeinsame Helfer in `modell_sinne.py` (Abstandsfelder, geschlossene Schnitte, Rohre). Alle Vorlagen sind ohne Konto ladbar, die Adressen stehen in den Skripten.
+- **Durchsichtiges** bekommt `klar` (Deckkraft), schmale Schichten im Schnitt `schmal`, damit sie ihren Namen behalten. `hoch` ist ein eigener Weg fürs Hochformat, sonst liegen am Handy die Namen auf den Teilen.
+- **Schnittflächen** zeigen nach vorn (−y in der Datei). Das Einsetzen legt die Teile nebeneinander, von der Seite gesehen lägen sie hintereinander.
 - **Maschinen, die laufen** (Vorbild `modelle/dampfmaschine/`): Der Plan bekommt `gang` (Bewegungen über eine Umdrehung) und `ms` (Dauer). Im Schalter „Namen“ und in den Spielen steht die Maschine still. Während sie läuft, meldet der Betrachter kein `beiRege`, damit Striche an der Tafel liegen bleiben.
 
 ## Würfelgebäude
