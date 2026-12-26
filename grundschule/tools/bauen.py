@@ -85,11 +85,25 @@ def arbeitsordner(ziel, voll):
         einblenden(DATEIEN / "grundschule" / "bilder", g / "bilder")
         if (QUELLEN / "heftmaterial").is_dir(): (g / "heftmaterial").symlink_to(QUELLEN / "heftmaterial")
         for r in PRIV_JS: shutil.copy(QUELLEN / r, g / r)
+        if (QUELLEN / "druckmaterial.json").exists(): druckmaterial(g)
         c = DATEIEN / "grundschule" / "daten" / "cover.json"
         if c.exists(): shutil.copy(c, g / "daten" / "cover.json")
     else:
         (g / "daten" / "cover.json").write_text("{}\n", encoding="utf-8")
     return g
+
+
+def druckmaterial(g):
+    """„Zum Ausdrucken“ (plan/DRUCKMATERIAL.md): Angaben von Hand und Kartenrahmen zusammenlegen, nur in der vollständigen Fassung"""
+    from druckmaterial import seiten, pruefen
+    d = json.loads((QUELLEN / "druckmaterial.json").read_text(encoding="utf-8")); pruefen(d)
+    k = json.loads((QUELLEN / "druckmaterial-karten.json").read_text(encoding="utf-8")); aus = []
+    for m in d:
+        teile = [[t[0], seiten(t[1]), *t[2:]] for t in m["teile"]]
+        fehlt = [s for t in teile for s in t[1] if not (DATEIEN / "grundschule" / "druckmaterial" / m["id"] / f"{s}.webp").exists()]
+        if m["id"] not in k or fehlt: sys.exit(f"Druckmaterial „{m['id']}“ ist nicht vorbereitet: python3 tools/druckmaterial.py <ordner>")
+        aus.append({**{x: y for x, y in m.items() if x != "tafel"}, "teile": teile, **{x: y for x, y in k[m["id"]].items() if x != "mb"}})
+    (g / "daten" / "druckmaterial.json").write_text(json.dumps(aus, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def lauf(g, *befehl):
