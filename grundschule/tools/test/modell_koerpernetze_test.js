@@ -21,7 +21,7 @@ async function rechnen() {
   const tippe = async (p, i) => { const o = await p.evaluate(i => modell.ort(i), i); await p.mouse.click(...o); };
   const bedienung = async () => {
     const p = await auf(klein);
-    await p.click(".kn-lauf"); await p.ruh(); pruef("Falten schließt den Würfel", (await p.t()).every((t, i) => t === 1 || i === 2)); pruef("Knopf heißt danach Aufklappen", await p.getAttribute(".kn-lauf", "title") === "Aufklappen");
+    await p.click(".kn-lauf"); await p.waitForFunction(() => modell.teile().every((x, i) => x.t === 1 || !x.achse)); const steht = () => p.evaluate(() => { const l = document.querySelector(".kn"), m = modell.teile()[0].m.parent; return [m.position.x, m.position.y, m.position.z, m.rotation.y].join() + l.className; }), da = []; for (let i = 0; i < 6; i++) { da.push(await steht()); await p.waitForTimeout(120); } await p.ruh(); pruef("fertiger Würfel steht ruhig, ohne Drehung", da.every(x => x.startsWith("0,0,0,0")), da[2]); pruef("Falten schließt den Würfel", (await p.t()).every((t, i) => t === 1 || i === 2)); pruef("Knopf heißt danach Aufklappen", await p.getAttribute(".kn-lauf", "title") === "Aufklappen");
     await p.click(".kn-lauf"); await p.ruh(); pruef("Aufklappen öffnet", (await p.t()).every(t => t === 0));
     await tippe(p, 0); await p.ruh(); const t = await p.t(); pruef("Antippen klappt nur diese Fläche", t[0] === 1 && t.filter(x => x).length === 1, t.join());
     await p.$eval(".kn-regler input", e => { e.value = .5; e.dispatchEvent(new Event("input")); e.dispatchEvent(new Event("change")); }); pruef("Regler faltet alles halb", (await p.t()).every(x => x === .5)); await p.ruh();
