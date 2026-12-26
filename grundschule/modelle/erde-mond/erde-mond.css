@@ -1,0 +1,56 @@
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(../../fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+/* Alles unter .em rechnet mit der Größe des Feldes, nicht des Fensters: So passt das Modell später auch in ein Feld der Tafel. */
+.em{position:relative;width:100%;height:100%;container-type:size;overflow:hidden;background:#03050a;color:#fff;font:600 14px/1.4 Nunito,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.em *{box-sizing:border-box}
+.em>canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-4px}
+.em canvas:active{cursor:grabbing}
+.em [hidden]{display:none!important}
+.em-schilder{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.em-schild{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;font-weight:600;text-shadow:0 0 3px #000,0 1px 6px #000;transition:opacity .15s;will-change:transform}
+.em-schild i{position:absolute;left:0;top:0;width:max-content;transform:translate(-50%,-50%);font-style:normal;text-align:center}
+.em-schild.meer{color:#a9d8ff;font-weight:600}
+.em-schild.ort{color:#ffd84d}
+.em-schild.ort::before{content:"";position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#ffd84d;box-shadow:0 0 0 2px #0009}
+.em-schild.ort i{left:14px;transform:translateY(-50%);width:auto}
+.em-schild.ort.links i{left:auto;right:14px}
+.em-ansicht{display:flex;pointer-events:auto}
+.em button{font:inherit;color:#ffffffbf;border:0;background:none;cursor:pointer;min-height:44px;padding:0 11px;white-space:nowrap;touch-action:manipulation;text-shadow:0 1px 3px #000,0 0 8px #000a;position:relative}
+.em-modus{font-size:13px;margin-top:-10px}
+.em button:focus-visible,.em input:focus-visible,.em canvas:focus-visible{outline:3px solid #ffd84d;outline-offset:2px}
+.em button[aria-pressed=true]{color:#fff}
+.em button[aria-pressed=true]::after{content:"";position:absolute;left:11px;right:11px;bottom:9px;height:1.5px;border-radius:1px;background:currentColor}
+.em-i{position:absolute!important;right:2px;top:4px;width:44px;padding:0!important;display:grid;place-items:center;transition:opacity .25s}
+.em-i svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.em-info{position:absolute;right:12px;top:50px;width:min(300px,calc(100% - 24px));max-height:calc(100% - 64px);overflow:auto;padding:12px 14px;border-radius:12px;background:#0d121ceb;font-size:14px}
+.em-info p{margin:0}.em-info p+p:not(:empty){margin-top:6px}
+.em.dreht .em-oben,.em.dreht .em-unten,.em.dreht .em-i{opacity:.2}
+.em-unten{position:absolute;left:0;right:0;bottom:0;padding:20px 48px 4px;background:linear-gradient(#03050a00,#03050aa6);display:grid;justify-items:center;pointer-events:none;transition:opacity .25s}
+.em-unten>*{pointer-events:auto}
+.em-schild.stumm i{visibility:hidden}
+.em-oben{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;padding:4px 8px 16px;background:linear-gradient(#03050a99,#03050a00);pointer-events:none;transition:opacity .25s}
+.em-mehr{color:#c9d3e2}
+.em-satz{text-wrap:pretty}
+.em-wert{font-size:14px;line-height:1;text-align:center;font-variant-numeric:tabular-nums;text-shadow:0 1px 3px #000,0 0 8px #000a}
+.em-regler{display:flex;align-items:center;width:min(380px,100%)}
+.em-regler input{flex:1;min-width:0;height:44px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
+.em-regler input::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:#ffffff4d}
+.em-regler input::-moz-range-track{height:3px;border-radius:2px;background:#ffffff4d}
+.em-regler input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-6.5px;border-radius:50%;background:#fff;border:0}
+.em-regler input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:0}
+.em .em-lauf{width:44px;height:44px;padding:0;color:#fff;flex:none;display:grid;place-items:center}
+.em-lauf svg{width:20px;height:20px;fill:currentColor}
+.em-schalter{display:flex;flex-wrap:wrap;justify-content:center;font-size:13px;margin:-8px -44px 0}
+.em-klein{font-size:12px;color:#aab6c8}
+.em-klein a{color:inherit}
+.em-lade{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;pointer-events:none}
+.em-fenster{position:absolute;pointer-events:none;border-radius:50%;box-shadow:0 0 0 2px #ffffff59;display:block}
+.em-fenster canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%}
+.em-schild.zeit{color:#ffdf94}
+.em-fenster span{position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);width:max-content;font-size:12px;color:#ffffffa6;text-shadow:0 1px 4px #000}
+.em-licht{position:absolute;left:0;top:0;display:grid;justify-items:center;gap:2px;color:#ffe08a;font-size:12px;pointer-events:none;text-shadow:0 1px 4px #000}
+.em-licht svg{width:40px;height:16px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.em-tempo{position:absolute;left:12px;top:72px;font:13px/1.4 ui-monospace,monospace;background:#000a;padding:6px 8px;border-radius:6px;white-space:pre;pointer-events:none}
+@container (max-width:560px){.em-schalter button{padding:0 9px}.em-schalter button[aria-pressed=true]::after{left:9px;right:9px}.em-modus button{padding:0 9px}.em-modus button[aria-pressed=true]::after{left:9px;right:9px}}
+@container (max-height:480px) and (min-width:700px){.em-oben{flex-direction:row;justify-content:center;gap:16px}.em-modus{margin-top:0}}
+@container (min-width:1500px) and (min-height:800px){.em-oben,.em-unten{font-size:17px}.em-wert{font-size:17px}.em-modus,.em-schalter,.em-schild{font-size:16px}.em button{min-height:50px}.em-regler{width:min(520px,100%)}.em-fenster span{font-size:14px}.em-info{font-size:17px;width:380px}.em-klein{font-size:14px}}
