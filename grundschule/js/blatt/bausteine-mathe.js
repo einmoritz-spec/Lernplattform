@@ -916,16 +916,20 @@ baustein("hundertertafel", {
 });
 
 /* ---------- Stellenwerttafel ---------- */
-const STELLEN = { HZE: ["H", "Z", "E"], ZE: ["Z", "E"], THZE: ["T", "H", "Z", "E"], ZTTHZE: ["ZT", "T", "H", "Z", "E"], HTZTTHZE: ["HT", "ZT", "T", "H", "Z", "E"] };
-const STW_ANW = { zahl: "Trage die Zahlen in die Stellenwerttafel ein.", ziffern: "Schreibe die Zahlen.", punkte: "Schreibe die Zahlen.", summe: "Lege mit den Plättchen verschiedene Zahlen.", dazu: "Ein Plättchen kommt dazu. Schreibe die Zahlen.", verschieben: "Ein Plättchen wird verschoben. Schreibe die Zahlen." };
-const STW_FRAGE = { zahl: "Was fällt dir auf?", ziffern: "Was fällt dir auf?", punkte: "Was fällt dir auf?", summe: "Wie viele Zahlen gibt es? Wie weißt du, dass du alle hast?", dazu: "Wie verändert sich die Zahl? Begründe.", verschieben: "Um wie viel verändert sich die Zahl? Begründe." };
+const STELLEN = { HZE: ["H", "Z", "E"], ZE: ["Z", "E"], THZE: ["T", "H", "Z", "E"], ZTTHZE: ["ZT", "T", "H", "Z", "E"], HTZTTHZE: ["HT", "ZT", "T", "H", "Z", "E"], MHTZTTHZE: ["M", "HT", "ZT", "T", "H", "Z", "E"] };
+const STW_ANW = { zahl: "Trage die Zahlen in die Stellenwerttafel ein.", ziffern: "Schreibe die Zahlen.", punkte: "Schreibe die Zahlen.", summe: "Lege mit den Plättchen verschiedene Zahlen.", dazu: "Ein Plättchen kommt dazu. Schreibe die Zahlen.", verschieben: "Ein Plättchen wird verschoben. Schreibe die Zahlen.",
+  kleer: "Schreibe auf jedes Kärtchen eine Zahl. Schneide aus.", kzahl: "Trage die Zahlen in die Stellenwerttafel ein. Schneide aus.", kziffern: "Schreibe die Zahlen. Schneide aus." };
+const STW_FRAGE = { zahl: "Was fällt dir auf?", ziffern: "Was fällt dir auf?", punkte: "Was fällt dir auf?", summe: "Wie viele Zahlen gibt es? Wie weißt du, dass du alle hast?", dazu: "Wie verändert sich die Zahl? Begründe.", verschieben: "Um wie viel verändert sich die Zahl? Begründe.", kleer: "Wie hast du die Kärtchen geordnet?", kzahl: "Wie hast du die Kärtchen geordnet?", kziffern: "Wie hast du die Kärtchen geordnet?" };
+/* Aufgabe als Schlüssel für Anweisung und Forscherfrage; Kärtchen haben eigene */
+const stwArt = (d, m) => d.form !== "karten" ? m : stwLeer(d) ? "kleer" : m === "zahl" ? "kzahl" : m === "ziffern" || m === "punkte" ? "kziffern" : m;
 function stwGen(d) {
   const st = STELLEN[d.stellen] || STELLEN.HZE, n = st.length, m = d.modus || "zahl", anz = d.n || 4;
-  standards(d, STW_ANW, STW_FRAGE, m);
+  standards(d, STW_ANW, STW_FRAGE, stwArt(d, m));
   const ziffern = v => String(v).padStart(n, "0").split("").map(Number);
   if (m === "summe") {
     const p = Math.max(1, +d.plaettchen || 3), alle = [];
-    for (let v = 1; v < 10 ** n && alle.length < 5000; v++) if (ziffern(v).reduce((a, b) => a + b, 0) === p) alle.push(v);
+    const lege = (v, rest, stelle) => { if (stelle === 1) { alle.push(v * 10 + rest); return; } for (let k = 0; k <= rest; k++) lege(v * 10 + k, rest - k, stelle - 1); };
+    lege(0, p, n);   // p ist höchstens 9, passt also immer auf eine Stelle
     d.anzahlMoeglich = alle.length;
     d.items = mischen(alle).slice(0, anz).sort((x, y) => y - x);
     return;
@@ -948,21 +952,55 @@ function stwGen(d) {
 }
 /* Farben je Stelle: Ziffern in der Farbe ihrer Stelle (Standard Einer grün, Zehner blau, Hunderter rot …), je Stelle änderbar */
 const STW_PALETTE = [["#2e9e4f", "Grün"], ["#2d6cdf", "Blau"], ["#d23c3c", "Rot"], ["#e0a400", "Gelb"], ["#8b5cf6", "Lila"], ["#f08a24", "Orange"], ["#8a939d", "Grau"]];
-const STW_STD = { E: "#2e9e4f", Z: "#2d6cdf", H: "#d23c3c", T: "#2e9e4f", ZT: "#2d6cdf", HT: "#d23c3c" };
+const STW_STD = { E: "#2e9e4f", Z: "#2d6cdf", H: "#d23c3c", T: "#2e9e4f", ZT: "#2d6cdf", HT: "#d23c3c", M: "#2e9e4f" };
 const stwFarbe = (d, x) => d.farben && d.farben !== "aus" ? (d["f" + x] || STW_STD[x]) : null;
 const hell = (hex, a = .13) => { const n = parseInt(hex.slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255, m = v => Math.round(255 - (255 - v) * a); return `rgb(${m(r)},${m(g)},${m(b)})`; };
+const stwLeer = d => d.form === "karten" && !!d.leer && !d.eigenAn;   // eigene Zahlen gehen vor
+/* Kärtchen zum Ausschneiden: je Kärtchen eine kleine Stellenwerttafel und eine Schreiblinie für die Zahl; je mehr Stellen, desto breiter */
+function stwKarten(d, c, art, loesArt) {
+  const st = STELLEN[d.stellen] || STELLEN.HZE, n = st.length, fb = st.map(x => stwFarbe(d, x)), leer = stwLeer(d), fs = Math.min(c.size, 5.4 / PT), o = { fam: c.fam, size: fs };
+  const lt = 3, innen = 4, anzahl = leer ? d.n || 4 : d.items.length, je = Math.max(1, Math.min(n > 4 ? 2 : 3, Math.floor((c.w + lt) / (n * 10 + 2 * innen + lt))));
+  const kw = Math.min(je === 1 ? 110 : 90, (c.w - (je - 1) * lt) / je), zw = (kw - 2 * innen) / n, kh = 9, rh = 15, KH = innen + kh + rh + 15, ox = (c.w - je * kw - (je - 1) * lt) / 2, br = [];
+  let svg = "";
+  for (let i = 0; i < anzahl; i++) {
+    const x = ox + (i % je) * (kw + lt), y = Math.floor(i / je) * (KH + lt), tx = x + innen, ty = y + innen, zy = ty + kh + rh + 10.5, v = leer ? null : d.items[i];
+    svg += S.rect(x, y, kw, KH, { farbe: "#777777", d: .3, strich: "2.4 1.6" });
+    st.forEach((s, k) => {
+      const cx = tx + k * zw;
+      svg += S.rect(cx, ty, zw, kh, { fill: fb[k] ? hell(fb[k], .22) : "#eef1f4", d: .35 }) + S.rect(cx, ty + kh, zw, rh, { d: .35 }) + txt(cx + zw / 2, ty + kh * .72, s, { ...o, b: true, anchor: "mitte", farbe: fb[k] || FARBE.tinte });
+    });
+    const zt = "Zahl", zb = txtBreite(zt, o) + 2.5;
+    svg += txt(tx, zy, zt, o) + S.linie(tx + zb, zy + .8, x + kw - innen, zy + .8, { d: .35 });
+    if (v != null) {
+      const da = art !== "leer" ? art : c.loes ? loesArt : null, dg = String(v).padStart(n, " "); let t = "";
+      if (da) [...dg].forEach((ch, k) => {
+        if (ch === " ") return;
+        const cx = tx + k * zw + zw / 2, cy = ty + kh + rh / 2, farbe = art === "leer" ? L : fb[k] || FARBE.linie;
+        if (da === "ziffern") t += txt(cx, cy + fs * PT * .35, ch, { ...o, anchor: "mitte", farbe });
+        else for (let j = 0; j < +ch; j++) { const inZeile = Math.min(3, +ch - Math.floor(j / 3) * 3); t += S.kreis(cx + (j % 3 - (inZeile - 1) / 2) * 3, cy + (Math.floor(j / 3) - (Math.ceil(+ch / 3) - 1) / 2) * 3.6, 1.2, { fill: farbe, farbe: "none" }); }
+      });
+      if (d.modus === "zahl" || !d.modus || c.loes) t += txt((tx + zb + x + kw - innen) / 2, zy, zahl(v), { ...o, anchor: "mitte", farbe: d.modus === "zahl" || !d.modus ? FARBE.tinte : L });
+      svg += t;
+      if (!i) svg += `<rect data-bsp="1" x="${tx.toFixed(2)}" y="${(ty + kh).toFixed(2)}" width="${(kw - 2 * innen).toFixed(2)}" height="${(rh + 12).toFixed(2)}" fill="#fff" fill-opacity="0"/>`;
+    }
+    if (i % je === je - 1 || i === anzahl - 1) br.push(y + KH + lt);
+  }
+  return { h: br[br.length - 1], svg, br };
+}
 baustein("stellenwert", {
-  name: "Stellenwerttafel", kat: "mathe", such: "stellentafel hunderter zehner einer plättchen", ic: "M3 6h18v12H3zM3 10h18M9 6v12M15 6v12",
+  name: "Stellenwerttafel", kat: "mathe", such: "stellentafel hunderter zehner einer plättchen zahlenkärtchen kärtchen ausschneiden million", ic: "M3 6h18v12H3zM3 10h18M9 6v12M15 6v12",
   neu: () => ({ anw: STW_ANW.zahl, stellen: "HZE", n: 4, modus: "zahl", plaettchen: 3, spalte: "E", frage: false, fz: 2 }),
   anw: STW_ANW.zahl,
-  f: [{ t: "wahl", k: "stellen", l: "Stellen", o: [["ZE", "Z E"], ["HZE", "H Z E"], ["THZE", "T H Z E"], ["ZTTHZE", "bis ZT"], ["HTZTTHZE", "bis HT"]], gen: true },
-    { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Übertragen", [["zahl", "Zahl gegeben: in die Tafel"], ["ziffern", "Ziffern gegeben: Zahl schreiben"], ["punkte", "Plättchen gegeben: Zahl schreiben"]]], ["Entdecken", [["summe", "Zahlen mit n Plättchen finden"], ["dazu", "Ein Plättchen dazulegen"], ["verschieben", "Ein Plättchen nach links verschieben"]]]], gen: true },
-    { t: "zahl", k: "plaettchen", l: "Plättchen", min: 1, max: 9, gen: true, wenn: d => d.modus === "summe" },
-    { t: "eigen", k: "spalte", l: "Stelle", html: d => `<div class="ab-seg" data-k="spalte" data-gen>${(STELLEN[d.stellen] || STELLEN.HZE).slice(d.modus === "verschieben" ? 1 : 0).map(x => `<button data-v="${x}" class="${(d.spalte || "E") === x ? "an" : ""}">${x}</button>`).join("")}</div>`, wenn: d => d.modus === "dazu" || d.modus === "verschieben" },
+  f: [{ t: "wahl", k: "stellen", l: "Stellen", o: [["ZE", "Z E"], ["HZE", "H Z E"], ["THZE", "T H Z E"], ["ZTTHZE", "bis ZT"], ["HTZTTHZE", "bis HT"], ["MHTZTTHZE", "bis M"]], gen: true },
+    { t: "wahl", k: "form", l: "Form", o: [["tafel", "Tafel"], ["karten", "Kärtchen"]], std: "tafel", gen: true },
+    { t: "an", k: "leer", l: "Leere Kärtchen", wenn: d => d.form === "karten", gen: true },
+    { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Übertragen", [["zahl", "Zahl gegeben: in die Tafel"], ["ziffern", "Ziffern gegeben: Zahl schreiben"], ["punkte", "Plättchen gegeben: Zahl schreiben"]]], ["Entdecken", [["summe", "Zahlen mit n Plättchen finden"], ["dazu", "Ein Plättchen dazulegen"], ["verschieben", "Ein Plättchen nach links verschieben"]]]], gen: true, wenn: d => !stwLeer(d) },
+    { t: "zahl", k: "plaettchen", l: "Plättchen", min: 1, max: 9, gen: true, wenn: d => d.modus === "summe" && !stwLeer(d) },
+    { t: "eigen", k: "spalte", l: "Stelle", html: d => `<div class="ab-seg" data-k="spalte" data-gen>${(STELLEN[d.stellen] || STELLEN.HZE).slice(d.modus === "verschieben" ? 1 : 0).map(x => `<button data-v="${x}" class="${(d.spalte || "E") === x ? "an" : ""}">${x}</button>`).join("")}</div>`, wenn: d => (d.modus === "dazu" || d.modus === "verschieben") && !stwLeer(d) },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true },
-    { t: "info", wenn: d => (d.modus === "dazu" || d.modus === "verschieben") && d.n > 10, html: () => `<div class="ab-warn"><small>Höchstens 10 Zeilen, dann ist die Stelle voll.</small></div>` },
-    { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]], std: "rechts" },
-    { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]], std: "aus" },
+    { t: "info", wenn: d => !stwLeer(d) && (d.modus === "dazu" || d.modus === "verschieben") && d.n > 10, html: () => `<div class="ab-warn"><small>Höchstens 10 Zeilen, dann ist die Stelle voll.</small></div>` },
+    { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]], std: "rechts", wenn: d => d.form !== "karten" },
+    { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]], std: "aus", wenn: d => d.form !== "karten" },
     { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["an", "An"]], std: "aus" },
     { t: "eigen", k: "stwFarben", l: "Farbe je Stelle", wenn: d => d.farben && d.farben !== "aus", html: d => (STELLEN[d.stellen] || STELLEN.HZE).map(x => `<div class="ab-f reihe"><label style="min-width:28px">${x}</label><div class="ab-seg ab-farbseg" data-k="f${x}">${STW_PALETTE.map(([v, n]) => `<button data-v="${v}" data-tip="${n}" class="${stwFarbe(d, x) === v ? "an" : ""}" style="--f:${v}"></button>`).join("")}</div></div>`).join("") },
     { t: "wuerfel" }],
@@ -978,6 +1016,11 @@ baustein("stellenwert", {
     const st = STELLEN[d.stellen] || STELLEN.HZE, n = st.length, m = d.modus || "zahl";
     const tafel = { zahl: "leer", ziffern: "ziffern", punkte: "punkte", summe: "leer", dazu: "punkte", verschieben: "punkte" }[m] || "leer";
     const loesTafel = m === "summe" ? "punkte" : "ziffern", zahlDa = m === "zahl";
+    if (d.form === "karten") {
+      const k = stwKarten(d, c, tafel, loesTafel);
+      if (m === "summe" && c.loes && !stwLeer(d)) { k.svg += txt(c.w / 2, k.h + 3, `Es gibt ${d.anzahlMoeglich} Zahlen mit ${d.plaettchen} Plättchen.`, { fam: c.fam, size: c.size * .75, farbe: L, anchor: "mitte" }); k.h += 5; }
+      return k;
+    }
     const pk = tafel === "punkte" || loesTafel === "punkte" && c.loes;
     const zw = Math.min(30, (c.w * .62) / n), zahlW = Math.min(45, c.w - n * zw), rh = pk ? 12 : 9, kh = 8;
     const W = n * zw + zahlW, ox = (c.w - W) / 2, fs = Math.min(c.size, 5.4 / PT);
@@ -1951,7 +1994,7 @@ AB.stufeKlasse = (typ, st, klasse) => {
   if (typ === "hundertertafel") deckel("start", lim > 100 ? lim - 99 : 1);
   if (typ === "schriftlich" && klasse == 3) deckel("stellen", 3);
   if (typ === "zwanzigerfeld" && lim < 100) deckel("feld", 20);
-  if (typ === "stellenwert" || typ === "wuerfelmaterial") { const reihe = ["ZE", "HZE", "THZE", "ZTTHZE", "HTZTTHZE"], hoch = AB.KLASSEN.stellenwert[klasse].stellen; if (reihe.indexOf(w.stellen) > reihe.indexOf(hoch)) w.stellen = hoch; }
+  if (typ === "stellenwert" || typ === "wuerfelmaterial") { const reihe = ["ZE", "HZE", "THZE", "ZTTHZE", "HTZTTHZE", "MHTZTTHZE"], hoch = AB.KLASSEN.stellenwert[klasse].stellen; if (reihe.indexOf(w.stellen) > reihe.indexOf(hoch)) w.stellen = hoch; }
   if (typ === "zahlenstrahl" && lim < 1000) { const k = AB.KLASSEN.zahlenstrahl[klasse]; w.schritt = k.schritt; w.beschr = k.beschr; }
   if (typ === "paeckchen" && w.art) w.art = w.art.replace(/\d+$/, z => Math.min(+z, lim));
   return w;

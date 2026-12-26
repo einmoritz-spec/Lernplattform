@@ -586,20 +586,17 @@
    },
    "bs": [
     {
-     "text": "Schreibe jede Zahl mit 7 Teilen auf ein Kärtchen. Schneide aus.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 232'%3E%3Cg id='k'%3E%3Crect x='2' y='2' width='56' height='54' fill='none' stroke='%23777' stroke-width='.5' stroke-dasharray='3 2'/%3E%3Crect x='6' y='6' width='16' height='11' fill='%23eef1f4' stroke='%23333' stroke-width='.6'/%3E%3Ctext x='14' y='14.5' font-family='Arial' font-size='9' font-weight='bold' text-anchor='middle' fill='%23d23c3c'%3EH%3C/text%3E%3Crect x='6' y='17' width='16' height='17' fill='%23fff' stroke='%23333' stroke-width='.6'/%3E%3Crect x='22' y='6' width='16' height='11' fill='%23eef1f4' stroke='%23333' stroke-width='.6'/%3E%3Ctext x='30' y='14.5' font-family='Arial' font-size='9' font-weight='bold' text-anchor='middle' fill='%232d6cdf'%3EZ%3C/text%3E%3Crect x='22' y='17' width='16' height='17' fill='%23fff' stroke='%23333' stroke-width='.6'/%3E%3Crect x='38' y='6' width='16' height='11' fill='%23eef1f4' stroke='%23333' stroke-width='.6'/%3E%3Ctext x='46' y='14.5' font-family='Arial' font-size='9' font-weight='bold' text-anchor='middle' fill='%232e9e4f'%3EE%3C/text%3E%3Crect x='38' y='17' width='16' height='17' fill='%23fff' stroke='%23333' stroke-width='.6'/%3E%3Ctext x='6' y='48' font-family='Arial' font-size='7'%3EZahl:%3C/text%3E%3Cpath d='M22 49H54' stroke='%23333' stroke-width='.6'/%3E%3C/g%3E%3Cuse href='%23k' x='60' y='0'/%3E%3Cuse href='%23k' x='120' y='0'/%3E%3Cuse href='%23k' x='0' y='58'/%3E%3Cuse href='%23k' x='60' y='58'/%3E%3Cuse href='%23k' x='120' y='58'/%3E%3Cuse href='%23k' x='0' y='116'/%3E%3Cuse href='%23k' x='60' y='116'/%3E%3Cuse href='%23k' x='120' y='116'/%3E%3Cuse href='%23k' x='0' y='174'/%3E%3Cuse href='%23k' x='60' y='174'/%3E%3Cuse href='%23k' x='120' y='174'/%3E%3C/svg%3E",
-     "ratio": 1.288888888888889,
-     "breite": 92,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
+     "anw": "Schreibe jede Zahl mit 7 Teilen auf ein Kärtchen. Schneide aus.",
+     "stellen": "HZE",
+     "form": "karten",
+     "leer": true,
+     "n": 12,
+     "modus": "zahl",
+     "farben": "an",
+     "frage": false,
+     "fz": 2,
+     "items": [],
+     "typ": "stellenwert"
     }
    ]
   },

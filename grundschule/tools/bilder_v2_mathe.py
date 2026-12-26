@@ -181,17 +181,16 @@ def geld():
 
 @bild("mathe/hundertertafel", 240, 160)
 def hundertertafel():
+    """Alle Zahlen bis 100, die Fünferreihe hervorgehoben (so heißt das Bild auf den Themenseiten). Farben wie im 3D-Modell „Stellenwerte“."""
     o = ""
-    s, x0, y0 = 13, 55, 14
+    s, x0, y0 = 15, 45, 5
+    o += R(x0 - 2, y0 - 2, 10 * s + 4, 10 * s + 4, "#1f57b8", 4, "none", 0)
     for r in range(10):
         for c in range(10):
             n = r * 10 + c + 1
-            f = "#dbe8fb" if c == 6 else ("#fde3a0" if r == 4 else "#ffffff")
-            if c == 6 and r == 4:
-                f = "#2d6cdf"
-            o += R(x0 + c * s, y0 + r * s, s, s, f, 0, "#94a3b8", 1)
-    o += R(x0, y0, 10 * s, 10 * s, "none", 2, INK, 2.4)
-    o += T("47", x0 + 6.5 * s, y0 + 4.5 * s + 3.5, 8.5, "#ffffff", "middle", 800)
+            f = "#3f86f0" if n % 10 == 0 else "#a9c8fa" if n % 5 == 0 else "#ffffff"
+            o += R(x0 + c * s + .35, y0 + r * s + .35, s - .7, s - .7, f, 1.4, "none", 0)
+            o += T(str(n), x0 + (c + .5) * s, y0 + r * s + 10.1, 7.4 if n < 100 else 6.4, "#ffffff" if n % 10 == 0 else "#173d8f" if n % 5 == 0 else TXT, "middle", 800)
     return o
 
 
@@ -451,62 +450,12 @@ def schriftlich_geteilt():
     return schriftlich(z, [(-1, 1, 49), (-1, 2, 93), (1, 3, 137)], 46, 0, s_, 16, gx=10, gy=6, gw=224, gh=150)
 
 
-@bild("mathe/stellenwerttafel", 240, 160)
-def stellenwerttafel():
-    o = ""
-    kopf = ["M", "HT", "ZT", "T", "H", "Z", "E"]
-    farben = ["#ddd3fd", "#fbd5cf", "#fde3a0", "#c9ecd3", "#cfe0fb", "#fbd5cf", "#fde3a0"]
-    zahl = ["", "4", "0", "7", "2", "5", "3"]
-    w, x0 = 30, 15
-    for i, (k, f, z) in enumerate(zip(kopf, farben, zahl)):
-        x = x0 + i * w
-        o += R(x, 24, w, 26, f, 0, INK, 2) + T(k, x + w / 2, 42, 12, TXT, "middle", 800)
-        o += R(x, 50, w, 34, "#ffffff", 0, INK, 2) + T(z, x + w / 2, 75, 20, BLAU, "middle", 800)
-    o += L(x0 + 4 * w, 20, x0 + 4 * w, 88, INK, 3.4)
-    o += T("407 253", 120, 128, 26, TXT, "middle", 800)
-    return o
-
-
+# stellenwerttafel, stellenwerttafel-1000 und wuerfelmaterial kommen aus dem 3D-Modell: tools/bilder_stellenwerte.js
 @bild("mathe/symmetrie")
 def symmetrie():
     o = ""
     o += schmetterling2(150, 104, 2.2, "#8b5cf6", "#f6a8c8")
     o += L(150, 14, 150, 190, ROT, 2.6, ' stroke-dasharray="7 6"')
-    return o
-
-
-@bild("mathe/tausenderbuch", 240, 160)
-def tausenderbuch():
-    """Mehrsystemblöcke: Hunderterplatte, Zehnerstangen, Einerwürfel (Schrägbild)."""
-    o = schatten(120, 140, 108, 5)
-    a = 6.2
-    dx, dy = a * .5, -a * .5
-    # Hunderterplatte 10x10x1 (liegend, Schrägbild)
-    X, Y = 18, 128
-    w, d = 10 * a, 10
-    top = ""
-    for i in range(10):
-        for j in range(10):
-            x = X + i * a + j * dx
-            y = Y - a - j * (-dy) * 1
-            top += P(f"M{x} {y} L{x + a} {y} L{x + a + dx} {y + dy} L{x + dx} {y + dy} Z", "#fde3a0", "#d9a21b", .8)
-    front = "".join(R(X + i * a, Y - a, a, a, "#f6c445", 0, "#c9922b", .8) for i in range(10))
-    right = "".join(P(f"M{X + w + j * dx} {Y + j * dy} L{X + w + (j + 1) * dx} {Y + (j + 1) * dy} L{X + w + (j + 1) * dx} {Y - a + (j + 1) * dy} L{X + w + j * dx} {Y - a + j * dy} Z", "#d9a21b", "#b8841e", .8) for j in range(10))
-    o += top + front + right
-    o += P(f"M{X} {Y} L{X + w} {Y} L{X + w + 10 * dx} {Y + 10 * dy} L{X + w + 10 * dx} {Y - a + 10 * dy} L{X + 10 * dx} {Y - a + 10 * dy} L{X} {Y - a} Z", "none", INK, 2)
-    # Zehnerstangen (2)
-    for k in range(2):
-        X2, Y2 = 126 + k * 14, 128 - k * 0
-        for i in range(10):
-            o += wuerfel_oblique(X2 + 0, Y2 - i * a, a, BLAU, dx, dy) if False else ""
-        o += P(f"M{X2} {Y2} L{X2 + a} {Y2} L{X2 + a} {Y2 - 10 * a} L{X2} {Y2 - 10 * a} Z", BLAU, INK, 1.8)
-        o += P(f"M{X2} {Y2 - 10 * a} L{X2 + a} {Y2 - 10 * a} L{X2 + a + dx} {Y2 - 10 * a + dy} L{X2 + dx} {Y2 - 10 * a + dy} Z", hell(BLAU, .35), INK, 1.8)
-        o += P(f"M{X2 + a} {Y2} L{X2 + a + dx} {Y2 + dy} L{X2 + a + dx} {Y2 - 10 * a + dy} L{X2 + a} {Y2 - 10 * a} Z", dunkel(BLAU, .2), INK, 1.8)
-        o += "".join(L(X2, Y2 - i * a, X2 + a + dx, Y2 - i * a + (dy if False else 0), hell(BLAU, .5), .8) for i in range(1, 10))
-    # Einerwürfel (3)
-    for k in range(3):
-        o += wuerfel_oblique(176 + k * 12, 128, a + 2, ROT, (a + 2) * .5, -(a + 2) * .5)
-    o += T("H", 50, 154, 14, TXT, "middle", 800) + T("Z", 140, 154, 14, TXT, "middle", 800) + T("E", 196, 154, 14, TXT, "middle", 800)
     return o
 
 
