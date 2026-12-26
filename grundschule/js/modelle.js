@@ -47,6 +47,11 @@ const LISTE = [
     w: ["Zähne", "Backenzahn", "Zahnschmelz", "Zahnbein", "Zahnmark", "Zahnfleisch", "Kieferknochen", "Zahnwurzel", "Karies", "Nerv", "Gebiss"],
     bq: { a: "netz", w: "3D-Modell nach „Inside my Tooth“ von R-LAB (Sketchfab), stark bearbeitet", l: "CC BY 4.0", u: "https://sketchfab.com/3d-models/inside-my-tooth-5ebeadf0b40940ca93a4ced5cfe0abb2" },
     themen: { "sachunterricht/zaehne": null } },
+  { id: "berge", t: "Berge und Karte", ordner: "modelle/berge/", datei: "berge.js", fn: "berge", css: "berge.css", bild: "vorschau.webp",
+    w: ["Höhenlinien", "Höhenschichten", "Landkarte", "Kartenlesen", "Relief", "Landschaft", "Gebirge", "Mittelgebirge", "Gipfel", "Höhe", "Brocken", "Harz", "Inselsberg", "Thüringer Wald", "Wasserkuppe", "Rhön", "Satellitenbild", "Maßstab"],
+    bq: { a: "netz", w: "3D-Modell. Höhen: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Bild: enthält veränderte Copernicus-Sentinel-Daten 2018 und 2019", l: "", u: "https://registry.opendata.aws/copernicus-dem/" },
+    aufgaben: [{ id: "finden", t: "Wo steht die Fahne?" }, { id: "hoeher", t: "Welcher Punkt liegt höher?" }, { id: "steil", t: "Welcher Weg ist steiler?" }, { id: "passt", t: "Welche Karte passt zum Berg?" }],
+    themen: { "sachunterricht/plaene-karten": null, "sachunterricht/bundesland-lsa": { ort: "brocken" }, "sachunterricht/bundesland-th": { ort: "inselsberg" }, "sachunterricht/bundesland-he": { ort: "wasserkuppe" }, "sachunterricht/deutschland": null } },
   { id: "dampfmaschine", t: "Dampfmaschine", ordner: "modelle/dampfmaschine/", datei: "dampfmaschine.js", fn: "dampfmaschine", css: "../zerleg/zerleg.css", bild: "vorschau.webp",
     w: ["Dampf", "James Watt", "Erfindung", "Kolben", "Zylinder", "Schwungrad", "Kurbel", "Pleuelstange", "Balancier", "Kondensator", "Maschine", "Industrie"],
     bq: { a: "netz", w: "3D-Modell nach „Model of the Watt Steam Engine“ von Virtual Museums of Małopolska (Sketchfab), verkleinert und bearbeitet", l: "CC BY 4.0", u: "https://sketchfab.com/3d-models/model-of-the-watt-steam-engine-with-animation-36e57c231b6546b7bdd19bf4dba8063d" },
@@ -55,6 +60,9 @@ const LISTE = [
     w: ["Pflanze", "Blume", "Blütenblatt", "Kelchblatt", "Staubblatt", "Stempel", "Narbe", "Griffel", "Fruchtknoten", "Samenanlagen", "Bestäubung", "Pollen"],
     bq: { a: "netz", w: "3D-Modell nach „Anatomy of a flower“ von arloopa (Sketchfab), in Teile zerlegt und bearbeitet", l: "CC BY 4.0", u: "https://sketchfab.com/3d-models/anatomy-of-a-flower-4ce0afd091d742e286a0de156e183d95" },
     themen: { "sachunterricht/pflanzen-wachstum": null, "sachunterricht/fruehblueher": null, "sachunterricht/insekten-bienen": null, "schulgarten/blumen-zierpflanzen": null } },
+  { id: "bohne", t: "Eine Bohne wächst", ordner: "modelle/bohne/", datei: "bohne.js", fn: "bohne", css: "bohne.css", bild: "vorschau.webp",
+    w: ["Pflanze", "Samen", "Keimung", "keimen", "Keimling", "Keimwurzel", "Keimblatt", "Samenschale", "Wurzel", "Stängel", "Laubblatt", "Blüte", "Hülse", "Buschbohne", "Gartenbohne", "Wachstum", "Erde", "Boden", "Lebenskreislauf"], bq: { a: "eigen" },
+    themen: { "sachunterricht/pflanzen-wachstum": null, "schulgarten/aussaat-keimung": null, "schulgarten/gemueseanbau": { tag: 58 }, "schulgarten/saatgut-vermehrung": { tag: 100 } } },
 ];
 const modell = id => LISTE.find(m => m.id === id);
 const vonThema = thema => LISTE.filter(m => thema in m.themen);
