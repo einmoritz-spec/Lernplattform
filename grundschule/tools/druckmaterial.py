@@ -77,7 +77,7 @@ def main(args):
         if t := m.get("tafel"):
             ohne, karten = set(map(tuple, t.get("ohne", []))), []
             for s in seiten(t["seiten"]):
-                k = rahmen(pdf[s - 1], *t["raster"], *([t["ab"]] if "ab" in t else [])) if t.get("raster") else [[0, 0, 1, 1]]
+                k = rahmen(pdf[s - 1], *t["raster"], *([t["ab"]] if "ab" in t else [])) if t.get("raster") else [t.get("ausschnitt", [0, 0, 1, 1])]
                 karten += [[s, *b] for i, b in enumerate(k, 1) if (s, i) not in ohne]
             e["karten"] = karten
         print(f"{m['id']:28} {len(n):3} Seiten {len(e.get('karten', [])):3} Karten {e['mb']:6} MB{'  gesperrt' if e['gesperrt'] else ''}")

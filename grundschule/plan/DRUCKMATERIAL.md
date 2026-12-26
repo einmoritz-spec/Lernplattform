@@ -13,7 +13,7 @@ Nur mit Zugangscode, nur für den eigenen Unterricht. **Titel, Texte, Bilder und
 
 ## Neues Material aufnehmen
 1. PDF ansehen: fachlich richtig, sauberer Druck, keine Doppelung. Sonst weglassen.
-2. Eintrag in `druckmaterial.json`: `id`, `titel`, `fach`, `art`, `klassen`, `kurz`, `von`, `teile` (`[Name, "3-6,9", 0]`, die 0 heißt „nicht vorausgewählt“), `orte` (`kl:<Kategorie>`, `eintrag:<id>`, `thema:<fach>/<id>`), wahlweise `tipp`, `hinweis`, `tafel`.
+2. Eintrag in `druckmaterial.json`: `id`, `titel`, `fach`, `art`, `klassen`, `kurz`, `von`, `teile` (`[Name, "3-6,9", 0]`, die 0 heißt „nicht vorausgewählt“), `orte` (`kl:<Kategorie>`, `eintrag:<id>`, `thema:<fach>/<id>`), wahlweise `tipp`, `hinweis`, `tafel`, `massstab` (einzelne Seiten ohne Rand in Originalgröße, etwa für ein Lineal). Bei Buchmodellen ist jede Kopiervorlage ein eigener Teil und nichts vorausgewählt.
 3. `python3 tools/druckmaterial.py <Ordner mit <id>.pdf>`, danach `python3 tools/bauen.py`.
 4. PDF hochladen: `tools/heftmaterial/hochladen.py druck` (Ablauf steht im Kopf der Datei).
 
@@ -24,7 +24,7 @@ Nur mit Zugangscode, nur für den eigenen Unterricht. **Titel, Texte, Bilder und
 - PDFs mit Sperre gegen Ändern bleiben, wie sie sind. pdf-lib liefert dort leere Seiten.
 
 ## Tafel
-`js/klasse/karten.js` zeigt einzelne Karten. Die Rahmen findet `tools/druckmaterial.py` über `tafel` (Seiten, Raster, ausgelassene Felder).
+`js/klasse/karten.js` zeigt einzelne Karten. Die Rahmen findet `tools/druckmaterial.py` über `tafel` (Seiten, Raster, ausgelassene Felder). Ohne Raster ist jede Seite eine Karte, `ausschnitt` `[x0, y0, x1, y1]` schneidet Kopf und Fuß ab.
 
 ## Test
 `LP_HEFTE=… LP_MATERIAL=… node tools/test/druckmaterial_test.js [Ordner für Bilder]`
