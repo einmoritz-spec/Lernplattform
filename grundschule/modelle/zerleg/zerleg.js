@@ -5,8 +5,8 @@
 
    plan = { titel, dateien: [url], info: html, start, teile: { id: {…} }, ansichten: [{ k, t, teile: [id], geist: [id], az, ho, setzen }] }
      teile: t Name, a Artikel für „Finde …“, pl Mehrzahl, f Farbe, sch Farbe im Schatten, stoff Eintrag aus STOFF, w [x, hoch, vor] Weg beim Herausnehmen in mm,
-            fest beim Einsetzen schon da, klar Stoffe, die durchsichtig sind (Antippen und Namen gehen hindurch),
-            mit [id] hängt fest daran (Farbe mitF), wege { Ansicht: Weg } für eine Ansicht mit eigenem Weg
+            fest beim Einsetzen schon da, klar Deckkraft (0 bis 1) für Durchsichtiges wie die Hornhaut, zu [Farbe, Deckkraft] an seinem Platz (Durchsichtiges im dunklen Augeninneren), schmal: Auch ein schmaler Streifen (Schicht im Schnitt) bekommt seinen Namen,
+            mit [id] hängt fest daran (Farbe mitF), wege { Ansicht: Weg } für eine Ansicht mit eigenem Weg, hoch Weg im Hochformat (Handy)
      gang, ms: Maschine, die läuft (dampfmaschine). Netze heißen dann Teil.Stoff.Gang, gang[n - 1] = { d, w, x, y } sind Fourierreihen über eine Umdrehung in ms.
      dazu(T, teile) → { stelle(phase, zeit), zeigt(an), weg() } ergänzt eigene Dinge wie Dampf
    Dateien: tools/modell_packen.py. Achsen dort in mm, x nach links aus Sicht der Person, y nach hinten, z nach oben. */
@@ -48,7 +48,7 @@ float zf(vec3 p){ p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y
 float rausch(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
   return mix(mix(mix(zf(i), zf(i + vec3(1,0,0)), f.x), mix(zf(i + vec3(0,1,0)), zf(i + vec3(1,1,0)), f.x), f.y), mix(mix(zf(i + vec3(0,0,1)), zf(i + vec3(1,0,1)), f.x), mix(zf(i + vec3(0,1,1)), zf(i + vec3(1,1,1)), f.x), f.y), f.z); }
 `;
-function haut(farbe, tief, art, bunt = false) {
+function haut(farbe, tief, art, bunt = false, klar = 0) {
   const s = STOFF[art] || STOFF.matt, m = new T.MeshPhysicalMaterial({ color: farbe, roughness: s.r, clearcoat: s.k, clearcoatRoughness: s.kr, metalness: s.m || 0 }), dunkel = new T.Color(tief ?? new T.Color(farbe).multiplyScalar(.3)), art4 = new T.Vector4(s.fein, s.fleck, s.tief, 0);
   m.onBeforeCompile = p => {
     p.uniforms.uTief = { value: dunkel }; p.uniforms.uArt = { value: art4 };
@@ -64,7 +64,7 @@ function haut(farbe, tief, art, bunt = false) {
       .replace("#include <aomap_fragment>", `#include <aomap_fragment>
         float zu = .25 + .75 * vOffen; reflectedLight.indirectDiffuse *= zu; reflectedLight.indirectSpecular *= vOffen; clearcoatSpecularIndirect *= vOffen; clearcoatSpecularDirect *= vOffen;`);
   };
-  m.customProgramCacheKey = () => bunt ? "zerleg-bunt" : "zerleg"; if (bunt || s.m) m.side = T.DoubleSide; return m;
+  m.customProgramCacheKey = () => bunt ? "zerleg-bunt" : "zerleg"; if (bunt || s.m) m.side = T.DoubleSide; if (klar) Object.assign(m, { transparent: true, opacity: klar, depthWrite: false }); return m;
 }
 /* Umgebung zum Spiegeln: ein dunkler Raum mit weichen Leuchtflächen */
 function umgebung(R) {
@@ -99,7 +99,7 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
   const geist = merke(new T.MeshStandardMaterial({ color: 0xcfe0f5, roughness: .7, transparent: true, opacity: .13 })), glas = plan.gang && merke(new T.MeshPhysicalMaterial({ color: 0xdbeaf7, roughness: .06, clearcoat: 1, clearcoatRoughness: .03, transparent: true, opacity: .17, side: T.DoubleSide, depthWrite: false }));
   const teile = new Map(); let bereit = false, tot = false;
   const ansicht = () => plan.ansichten.find(a => a.k === Zu.ansicht), aktiv = () => ansicht().teile.map(id => teile.get(id)).filter(Boolean);
-  const wegVon = x => { const w = x.p.wege?.[Zu.ansicht] || x.p.w; return x.ziel.set(w[0] / 100, w[1] / 100, w[2] / 100); };
+  const wegVon = x => { const w = (H > W * 1.2 && x.p.hoch) || x.p.wege?.[Zu.ansicht] || x.p.w; return x.ziel.set(w[0] / 100, w[1] / 100, w[2] / 100); };
 
   /* Lage eines Netzes bei einer Kurbelstellung (0 bis 1). Alle Bewegungen liegen in der Ebene von Balken und Schwungrad */
   const reihe = (c, t) => { let s = c[0]; for (let k = 1; 2 * k < c.length; k++) s += c[2 * k - 1] * Math.cos(k * t) + c[2 * k] * Math.sin(k * t); return s; };
@@ -123,8 +123,8 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
   function baue(geo) {
     if (plan.gang) return baueMaschine(geo);
     for (const [id, p] of Object.entries(plan.teile)) {
-      const g = new T.Group(), stoff = merke(haut(p.f ?? 0xffffff, p.sch, p.stoff, !!geo[id]?.attributes.farbe)), netze = [], box = new T.Vector3(), min = new T.Vector3(1e9, 1e9, 1e9), max = new T.Vector3(-1e9, -1e9, -1e9);
-      for (const n of [id, ...(p.mit || [])]) { const ge = geo[n]; if (!ge) continue; merke(ge); const s = n === id ? stoff : merke(p.mitF?.[n] ? haut(p.mitF[n], null, p.stoff) : haut(0xf4efe2, 0xb99b70, "zahn")), m = new T.Mesh(ge, s); m.userData = { id, stoff: s }; g.add(m); netze.push(m); min.min(ge.boundingBox.min); max.max(ge.boundingBox.max); }
+      const g = new T.Group(), stoff = merke(haut(p.f ?? 0xffffff, p.sch, p.stoff, !!geo[id]?.attributes.farbe, p.klar)), netze = [], box = new T.Vector3(), min = new T.Vector3(1e9, 1e9, 1e9), max = new T.Vector3(-1e9, -1e9, -1e9);
+      for (const n of [id, ...(p.mit || [])]) { const ge = geo[n]; if (!ge) continue; merke(ge); const s = n === id ? stoff : merke(p.mitF?.[n] ? haut(p.mitF[n], null, p.stoff) : haut(0xf4efe2, 0xb99b70, "zahn")), m = new T.Mesh(ge, s); m.userData = { id, stoff: s, ord: p.klar && n === id ? 4 : 0 }; g.add(m); netze.push(m); min.min(ge.boundingBox.min); max.max(ge.boundingBox.max); }
       if (!netze.length) continue; const schemen = new T.Group(); for (const m of netze) { const o = new T.Mesh(m.geometry, geist); o.renderOrder = 2; schemen.add(o); } schemen.visible = false; szene.add(schemen); box.addVectors(min, max).multiplyScalar(.5);
       szene.add(g); teile.set(id, { id, p, g, schemen, gross: netze.reduce((s, m) => s + flaeche(m.geometry), 0) / 4, netze, min, max, mitte: box, t: 0, an: 0, frei: new T.Vector3(), los: false, ziel: new T.Vector3(), leucht: 0 });
     }
@@ -174,12 +174,13 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
         if (x.t !== x.an) { const s = dt / dauer, d = x.an - x.t; x.t = Math.abs(d) <= s ? x.an : x.t + Math.sign(d) * s; if (zieht) x.t = x.an; ruht = false; }
         const t = weich(x.t); x.g.position.copy(wegVon(x)).multiplyScalar(t); x.g.position.z += Math.sin(Math.PI * t) * (x.p.bogen ?? .5);
       }
+      if (x.p.zu) { const m = x.netze[0].userData.stoff, k = eins(x.los ? 1 : x.t * 2); m.color.set(x.p.zu[0]).lerp(farbe.set(x.p.f), k); m.opacity = misch(x.p.zu[1], x.p.klar, k); }
       const l = x.leuchtSoll || 0; if (Math.abs(l - x.leucht) > .01) { x.leucht += (l - x.leucht) * Math.min(1, dt / 120); ruht = false; } else x.leucht = l;
       for (const m of x.netze) { if (m.material === geist) continue; m.material.emissive?.setHex(x.farbe || 0x2f7dff); if (m.material.emissive) m.material.emissiveIntensity = m.material === glas ? 0 : x.leucht; }
     }
     return ruht;
   }
-  let zieht = false, letzte = null;
+  const farbe = new T.Color(); let zieht = false, letzte = null;
   const drin = x => !x.los && x.an < .02, raus = (x, an) => { x.los = false; x.an = an; if (an) { letzte = x; } else if (letzte === x) letzte = null; };
   function alle(t, sofort) { letzte = null; for (const x of aktiv()) { x.los = false; x.an = t; if (sofort) x.t = t; } fertigGestellt(); }
   const mittel = () => { const l = aktiv(); return l.reduce((s, x) => s + (x.los ? 1 : x.an), 0) / Math.max(1, l.length); };
@@ -286,7 +287,7 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
     n.forEach(p => { p.x /= p.n; p.y /= p.n; });
     /* die Stelle nahe der Mitte, die nicht am Rand des Teils liegt */
     for (let y = 2; y < h - 2; y++) for (let x = 2; x < b - 2; x++) { const i = wer(x, y), p = n[i]; if (!p) continue; let innen = 0; for (const [u, v] of [[2, 0], [-2, 0], [0, 2], [0, -2]]) if (wer(x + u, y + v) === i) innen++; const d = Math.hypot(x - p.x, y - p.y) + (4 - innen) * 7; if (d < p.d) { p.d = d; p.px = x; p.py = y; } }
-    return l.map((x, i) => ({ x, n: n[i].n, px: (n[i].px + .5) / b * W, py: (1 - (n[i].py + .5) / h) * H })).filter(p => p.n > 8 && p.n > .07 * p.x.gross * (h / (2 * Math.tan(kam.fov * RAD / 2) * abstand)) ** 2 && p.px >= 0);   // ein schmaler Rest eines verdeckten Teils zählt nicht
+    return l.map((x, i) => ({ x, n: n[i].n, px: (n[i].px + .5) / b * W, py: (1 - (n[i].py + .5) / h) * H })).filter(p => p.n > 8 && p.n > (p.x.p.schmal ? .004 : .07) * p.x.gross * (h / (2 * Math.tan(kam.fov * RAD / 2) * abstand)) ** 2 && p.px >= 0);   // ein schmaler Rest eines verdeckten Teils zählt nicht
   }
   function beschrifte(ruht) {
     const an = Zu.namen && !Zu.spiel; el.classList.toggle("namen", an && ruht); if (!an || !ruht) return;
@@ -337,7 +338,7 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
   const aufnahme = () => { if (!bereit) return Promise.reject(new Error("noch nicht geladen")); setzeDichte(voll); szene.updateMatrixWorld(); R.render(szene, kam); return new Promise((ok, nein) => lw.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92)); };
   const messeRand = () => { rand.o = $(".zl-oben").offsetHeight; rand.u = Math.max($(".zl-unten").offsetHeight, W < 681 && H > 480 ? H - $(".zl-schalter").offsetTop : 0); rand.r = Zu.namen && !Zu.spiel ? (W < 700 ? 82 : 190) : W < 700 ? 16 : 70; };
   const halt = () => { schwung.x = schwung.y = 0; if (flug) { Object.assign(B, flug.zu); flug = null; } for (const x of teile.values()) x.t = x.an; if (soll && sicht) { sicht.m.copy(soll.m); sicht.g.copy(soll.g); } neu(); };
-  const ro = new ResizeObserver(() => { W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); voll = Math.min(devicePixelRatio || 1, 2, Math.sqrt(5e6 / (W * H))); dichte = Math.min(dichte === 1 ? voll : dichte, voll); gesetzt = 0; messeRand(); neu(); }); ro.observe(el);
+  const ro = new ResizeObserver(() => { W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); voll = Math.min(devicePixelRatio || 1, 2, Math.sqrt(5e6 / (W * H))); dichte = Math.min(dichte === 1 ? voll : dichte, voll); gesetzt = 0; messeRand(); neuerRahmen(); neu(); }); ro.observe(el);
   const io = plan.gang && new IntersectionObserver(l => { imBild = l[l.length - 1].isIntersecting; if (imBild) neu(); }); io && io.observe(el);
 
   const geladen = Promise.all(plan.dateien.map(lese)).then(async g => { if (tot) return; baue(Object.assign({}, ...g)); bereit = true; leiste(); if (stand) wieder(stand); else { B = ziel(); fertigGestellt(); }
