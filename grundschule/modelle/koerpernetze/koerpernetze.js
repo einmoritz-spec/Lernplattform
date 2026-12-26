@@ -119,7 +119,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   const sternStoff = merke(new T.MeshStandardMaterial({ map: sternBild, transparent: true, roughness: .8, side: T.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2 })), sternForm = merke(new T.PlaneGeometry(.66, .66));
 
   /* ---------- Das liegende Netz ---------- */
-  let N = null, teile = [], mitte = [new T.Vector3(), new T.Vector3()], radius = [3, 1.2], wackel = 0;
+  let N = null, teile = [], mitte = [new T.Vector3(), new T.Vector3()], radius = [3, 1.2];
   const M1 = new T.Matrix4(), M2 = new T.Matrix4(), v1 = new T.Vector3(), v2 = new T.Vector3(), v3 = new T.Vector3();
   function leere(g) { for (const o of [...g.children]) { leere(o); if (o.userData.eigen) { o.geometry.dispose(); o.material.dispose?.(); } else if (o.userData.form) o.geometry.dispose(); g.remove(o); } }
   function lege(netz, t = 0) {
@@ -169,16 +169,15 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
     }
   }
 
-  /* ---------- Bewegungen: Klappen, Hüpfen, Fallen ---------- */
+  /* ---------- Bewegungen: Klappen, Ruckeln, Fallen ---------- */
   let laufend = [], ablauf = 0;
   const bewege = (ms, f, art) => new Promise(ok => { laufend.push({ t: 0, ms: ruhig ? 1 : ms, f, ok, art }); neu(); });
-  const halte = () => { const l = laufend; laufend = []; ablauf++; for (const b of l) { if (b.art !== "klapp") b.f(1); b.ok(false); } ding.position.y = 0; ding.rotation.y = 0; ding.position.x = ding.position.z = 0; wackel = 0; };
+  const halte = () => { const l = laufend; laufend = []; ablauf++; for (const b of l) { if (b.art !== "klapp") b.f(1); b.ok(false); } ding.position.x = 0; };
   async function falten(zu, ms = 1500) { const von = teile.map(x => x.t), l = teile, w = Math.max(...von.map(t => Math.abs(t - zu)), 0); return w < 1e-4 ? true : bewege(ms * (.35 + .65 * w), k => { l.forEach((x, i) => { x.t = k === 1 ? zu : misch(von[i], zu, weich(k)); }); werteRegler(); }, "klapp"); }
-  /* Fertig gefaltet: Der Körper hüpft und dreht sich einmal, damit man ihn von allen Seiten sieht */
-  const huepfen = () => { const c = mitte[1].clone(); return bewege(1100, k => { const w = weich(k) * 2 * Math.PI, s = Math.sin(w), q = Math.cos(w); ding.rotation.y = k === 1 ? 0 : w; ding.position.set(k === 1 ? 0 : c.x - (c.x * q + c.z * s), Math.sin(Math.PI * k) * .75, k === 1 ? 0 : c.z - (-c.x * s + c.z * q)); }); };
+  /* Fertig gefaltet bleibt der Körper ruhig stehen (Wunsch von Moritz, 26.12.2026). Nur ein falsches Netz ruckelt kurz. */
   const ruetteln = () => bewege(500, k => { ding.position.x = Math.sin(k * 25) * .06 * (1 - k); });
   const istZu = () => teile.length > 0 && teile.every(x => (!x.achse && !x.rund) || x.t > .999), istAuf = () => teile.every(x => x.t < .001);
-  async function geschlossen() { ergebnis(); await (N.faltung && !N.faltung.gut ? ruetteln() : huepfen()); }
+  async function geschlossen() { ergebnis(); if (N.faltung && !N.faltung.gut) await ruetteln(); }
   async function ganz(zu) { halte(); const ich = ablauf; if (Z.ansicht === "bauen") { Z.oben = !zu; schalte(); fliege(ziel(), 1300); } if (zu) loesche(); else { mal.visible = false; schalte(); } const ok = await falten(zu ? 1 : 0); if (!ok || ich !== ablauf) return false; zeigeRegler(); if (zu) await geschlossen(); else aufgeklappt(); return ich === ablauf; }
   function aufgeklappt() { teile.forEach(x => { x.rot = false; }); faerbe(); loesche(); if (Z.ansicht === "bauen") plaetze(); melden(); }
   const loesche = () => leere(mal);
