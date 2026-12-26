@@ -20,7 +20,8 @@ def farbraum(d, x):
     return wert.strip()
 
 
-def bilder(d):
+def bilder(d, ab=330, auf=300, guete=82):
+    """Bilder über „ab“ dpi auf „auf“ dpi, als JPEG mit der Güte „guete“"""
     dpi = {}
     for p in d:
         for i in p.get_image_info(xrefs=True):
@@ -40,8 +41,8 @@ def bilder(d):
         if pm.alpha: pm = fz.Pixmap(pm, 0)
         if pm.n < 3: continue
         pm = fz.Pixmap(fz.csRGB, pm); m = Image.frombytes("RGB", (pm.width, pm.height), pm.samples)
-        if q > 330: m = m.resize((max(1, round(m.width * 300 / q)), max(1, round(m.height * 300 / q))), Image.LANCZOS)
-        b = io.BytesIO(); m.save(b, "JPEG", quality=82, optimize=True); b = b.getvalue()
+        if q > ab: m = m.resize((max(1, round(m.width * auf / q)), max(1, round(m.height * auf / q))), Image.LANCZOS)
+        b = io.BytesIO(); m.save(b, "JPEG", quality=guete, subsampling=0 if guete > 90 else -1, optimize=True); b = b.getvalue()
         if len(b) > roh * .9: continue
         d.update_stream(x, b, new=False, compress=False)
         for n, w in (("Filter", "/DCTDecode"), ("DecodeParms", "null"), ("ColorSpace", "/DeviceRGB"), ("BitsPerComponent", "8"), ("Width", str(m.width)), ("Height", str(m.height)), ("Intent", "null")):
@@ -71,8 +72,8 @@ def abweichung(a, b):
     return w
 
 
-def pdf(quelle, ziel):
-    """→ (Seiten, Stufe)"""
+def pdf(quelle, ziel, **wie):
+    """→ (Seiten, Stufe); wie = Angaben für bilder()"""
     original = fz.open(quelle); roh = Path(quelle).read_bytes()
     def rand(d):
         for p in d:
@@ -81,7 +82,7 @@ def pdf(quelle, ziel):
     for stufe in ("klein", "vorsichtig"):
         try:
             d = fz.open(stream=roh)
-            if stufe == "klein": bilder(d)
+            if stufe == "klein": bilder(d, **wie)
             profile(d)
             try: d.subset_fonts()
             except Exception: d = None

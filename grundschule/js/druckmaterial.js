@@ -114,8 +114,8 @@ window.Druckmaterial = (() => {
   }
   async function drucken(m, seiten, o, melde, laeuft) {
     if (!m.gesperrt && o.pro === 1 && !o.grau && navigator.pdfViewerEnabled !== false) {
-      melde(0); const b = await auszug(m, seiten); if (!laeuft()) return;
-      const u = URL.createObjectURL(b); window.PdfLeser.drucken(u); setTimeout(() => URL.revokeObjectURL(u), 300000); return;
+      melde(0); const b = await auszug(m, seiten).catch(e => { console.warn("Auszug geht nicht, Seiten werden gerendert", e); return null; }); if (!laeuft()) return;
+      if (b) { const u = URL.createObjectURL(b); window.PdfLeser.drucken(u); setTimeout(() => URL.revokeObjectURL(u), 300000); return; }
     }
     const { html, urls } = await bogen(m, seiten, o, melde, laeuft), weg = () => { f.remove(); urls.forEach(u => URL.revokeObjectURL(u)); };
     const f = document.createElement("iframe"); f.className = "pdl-druck"; document.body.append(f);

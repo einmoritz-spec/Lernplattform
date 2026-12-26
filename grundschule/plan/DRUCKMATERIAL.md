@@ -18,7 +18,7 @@ Nur mit Zugangscode, nur für den eigenen Unterricht. **Titel, Texte, Bilder und
 4. PDF hochladen: `tools/heftmaterial/hochladen.py druck` (Ablauf steht im Kopf der Datei).
 
 ## Drucken
-- Immer die Originaldatei, nie eine verkleinerte.
+- Immer die Originaldatei. Einzige Ausnahme: `"kleiner": true` bei riesigen Dateien (über 50 MB), Bilder dann mit 450 dpi. Danach mit dem Original in 300 dpi vergleichen.
 - Ohne Sperre, eine Seite pro Blatt, farbig: Auszug aus dem Original, ohne Umrechnung.
 - Sonst (gesperrt, 2 oder 4 pro Blatt, schwarz-weiß, Browser ohne PDF-Anzeige): Seiten mit 300 dpi gerendert, 5 mm Rand.
 - PDFs mit Sperre gegen Ändern bleiben, wie sie sind. pdf-lib liefert dort leere Seiten.

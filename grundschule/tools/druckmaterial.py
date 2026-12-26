@@ -5,7 +5,7 @@
   python3 tools/druckmaterial.py --pruefen                 nur Angaben prüfen
 
 Quelle:   lernplattform-privat/quellen/grundschule/druckmaterial.json   (von Hand, Titel und Texte nur dort)
-Ergebnis: <Ablage>/druck/<id>.pdf                                       Original, Byte für Byte, zum Hochladen (tools/heftmaterial/hochladen.py druck)
+Ergebnis: <Ablage>/druck/<id>.pdf                                       Original, Byte für Byte (außer mit "kleiner": true), zum Hochladen (tools/heftmaterial/hochladen.py druck)
           lernplattform-privat/dateien/grundschule/druckmaterial/<id>/<Seite>.webp   kleine Vorschau je ausgewählter Seite
           lernplattform-privat/quellen/grundschule/druckmaterial-karten.json          Seitenmaße, Sperre, Kartenrahmen für die Tafel
 """
@@ -40,11 +40,11 @@ def streifen(maske):
     return [x for x in aus if x[1] - x[0] > .03]
 
 
-def rahmen(seite, spalten, zeilen):
-    """Kartenrahmen einer Seite [x0, y0, x1, y1] in Anteilen, zeilenweise"""
+def rahmen(seite, spalten, zeilen, ab=.012):
+    """Kartenrahmen einer Seite [x0, y0, x1, y1] in Anteilen, zeilenweise; ab = Anteil belegter Punkte, ab dem eine Zeile zählt (kleiner bei dünnen Rändern)"""
     import numpy as np, pymupdf as fz
     p = seite.get_pixmap(dpi=72, colorspace=fz.csRGB); belegt = np.frombuffer(p.samples, np.uint8).reshape(p.height, p.width, p.n).min(2) < 246
-    z, s = streifen(belegt.mean(1) > .012), streifen(belegt.mean(0) > .012)
+    z, s = streifen(belegt.mean(1) > ab), streifen(belegt.mean(0) > ab)
     if (len(s), len(z)) != (spalten, zeilen): sys.exit(f"S. {seite.number + 1}: {len(s)} × {len(z)} Karten gefunden, erwartet {spalten} × {zeilen}")
     return [[round(v, 4) for v in (x0, y0, x1, y1)] for y0, y1 in z for x0, x1 in s]
 
@@ -65,17 +65,19 @@ def main(args):
     for m in d:
         q = ordner / f"{m['id']}.pdf"
         if not q.exists(): continue
-        shutil.copyfile(q, ABLAGE / q.name)
+        if m.get("kleiner"):   # riesige Dateien: Bilder auf 450 dpi, feiner als jeder übliche Drucker sie zeigt
+            sys.path.insert(0, str(GS / "tools/heftmaterial")); import klein; klein.pdf(q, ABLAGE / q.name, ab=500, auf=450, guete=95)
+        else: shutil.copyfile(q, ABLAGE / q.name)
         pdf, n = fz.open(q), alle_seiten(m); ziel = BILDER / m["id"]
         shutil.rmtree(ziel, ignore_errors=True); ziel.mkdir(parents=True)
         for s in n:
             r = pdf[s - 1].rect; p = pdf[s - 1].get_pixmap(matrix=fz.Matrix(*[560 / max(r.width, r.height)] * 2), colorspace=fz.csRGB)
             Image.frombytes("RGB", (p.width, p.height), p.samples).save(ziel / f"{s}.webp", quality=78, method=6)
-        e = aus[m["id"]] = {"mass": {str(s): [round(pdf[s - 1].rect.width), round(pdf[s - 1].rect.height)] for s in n}, "gesperrt": not pdf.permissions & 8, "mb": round(q.stat().st_size / 1e6, 1)}
+        e = aus[m["id"]] = {"mass": {str(s): [round(pdf[s - 1].rect.width), round(pdf[s - 1].rect.height)] for s in n}, "gesperrt": bool(pdf.metadata.get("encryption")), "mb": round((ABLAGE / q.name).stat().st_size / 1e6, 1)}
         if t := m.get("tafel"):
             ohne, karten = set(map(tuple, t.get("ohne", []))), []
             for s in seiten(t["seiten"]):
-                k = rahmen(pdf[s - 1], *t["raster"]) if t.get("raster") else [[0, 0, 1, 1]]
+                k = rahmen(pdf[s - 1], *t["raster"], *([t["ab"]] if "ab" in t else [])) if t.get("raster") else [[0, 0, 1, 1]]
                 karten += [[s, *b] for i, b in enumerate(k, 1) if (s, i) not in ohne]
             e["karten"] = karten
         print(f"{m['id']:28} {len(n):3} Seiten {len(e.get('karten', [])):3} Karten {e['mb']:6} MB{'  gesperrt' if e['gesperrt'] else ''}")
