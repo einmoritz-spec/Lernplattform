@@ -31,16 +31,16 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek", "beispiel", "werkzeug", "blaetter", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek", "beispiel", "werkzeug", "blaetter", "ausdrucken", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfos", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", mediathek: "Mediathek", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
-  blaetter: "Arbeitsblätter", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
+  blaetter: "Arbeitsblätter", ausdrucken: "Zum Ausdrucken", aufgaben: "Aufgaben zum Zusammenstellen", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter.
    Der Schlüssel "sachanalyse" bleibt: Der zuletzt gewählte Reiter ist darunter gespeichert */
 const THEMA_REITER = [
   ["sachanalyse", "Sachinfos", ["sachinfo", "steckbriefe", "lexikon", "fehler", "mediathek"]],
   ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
   ["hefte", "Zeitschriften", ["zeitschriften"]],
-  ["material", "Aufgaben & Material", ["blaetter", "aufgaben", "medien"]],
+  ["material", "Aufgaben & Material", ["blaetter", "ausdrucken", "aufgaben", "medien"]],
   ["einordnung", "Einordnung", ["lehrplan", "perspektivrahmen", "bildungsstandards", "ziele", "quellen"]]];
 const reiterVon = key => (THEMA_REITER.find(r => r[2].includes(key)) || THEMA_REITER[0])[0];
 
@@ -369,6 +369,7 @@ async function zeigeThema(fach, id) {
   const kmkRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "kmk" && planAn(r.land, r.key));
   const prRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "pr" && planAn(r.land, r.key)).sort((a, b) => prRang(a.k.id) - prRang(b.k.id));
 
+  const druckmat = await (window.Druckmaterial?.daten() || []), druckOrt = "thema:" + key; if (!da()) return;   // fertiges Material, nur mit Code (js/druckmaterial.js)
   const teile = [];
   const tm = { ...t, abschnitte }, medien = window.Mediathek?.fuer(key, tm) || [];
   /* Heftbeiträge stehen nur im Reiter „Zeitschriften“; Ideen im Text, die einen davon beschreiben, kommen dort dazu */
@@ -378,6 +379,7 @@ async function zeigeThema(fach, id) {
     if (key === "mediathek") { if (medien.length) teile.push({ key, name: Mediathek.titel(medien), html: '<div id="medPlatz"></div>' }); continue; }   // Bilder, Klexikon, Tiere, Wortschatz … (js/mediathek.js)
     if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
     if (key === "blaetter") { teile.push({ key, html: `<div id="themaBlaetter" class="tb-warten"></div>` }); continue; }
+    if (key === "ausdrucken") { if (druckmat.some(m => m.orte.includes(druckOrt))) teile.push({ key, html: `<div id="themaDruck"></div>` }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "zeitschriften" && heftListe.length) teile.push({ key, html: `<div id="themaHefte"></div>` });
@@ -442,6 +444,7 @@ async function zeigeThema(fach, id) {
   { const box = $("#themaBeispiel"); if (box) Promise.all([cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]).then(() => Beispielstunden.themenKarte(box, key)).catch(() => box.closest(".abschnitt")?.remove()); }
   { const box = $("#themaBlaetter"); if (box) ersteSicht(box).then(() => Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]))
     .then(() => box.isConnected && ThemaBlaetter.zeige(box, { key, titel: t.titel, klassen: Z.klassen, kern: blattKern })).catch(e => { console.error(e); box.closest(".abschnitt")?.remove(); }); }
+  { const box = $("#themaDruck"); if (box) Druckmaterial.einbau(box, druckOrt); }
   vorschlaegeZeigen(t, key);
   if ($("#themaHefte")) {
     const zeigen = () => ThemaHefte.zeige($("#themaHefte"), { thema: id, liste: heftListe, ideen: heftIdeen, klassenwahl: Z.klassen, chips: a => zsThemenChips(a, id),
@@ -1847,9 +1850,9 @@ async function klassenleben() {
 }
 async function zeigeGestalten(teil, schluessel, eintrag, unter) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
-  const bereich = ["didaktik", "planung", "jahr", "beobachtungen"].includes(teil) ? teil : "klassenleben";
+  const bereich = ["didaktik", "planung", "jahr", "beobachtungen", "ausdrucken"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
-  unterleiste((NUR_PLANUNG ? [["planung", "Stundenplanung"]] : [["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"], ["beobachtungen", "Beobachtungen"]]).map(([k, n]) =>
+  unterleiste((NUR_PLANUNG ? [["planung", "Stundenplanung"]] : [["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Stundenplanung"], ["jahr", "Jahresplan"], ["beobachtungen", "Beobachtungen"], ...(window.Druckmaterial?.frei() ? [["ausdrucken", "Zum Ausdrucken"]] : [])]).map(([k, n]) =>
     `<a href="#/gestalten/${k}" class="ul-l ${bereich === k ? "aktiv" : ""}">${n}</a>`).join(""));
   const da = nochDa();
   if (bereich === "didaktik") {
@@ -1868,6 +1871,7 @@ async function zeigeGestalten(teil, schluessel, eintrag, unter) {
     if (!da()) return;
     return Beobachtungen.zeige(haupt(), schluessel, eintrag, { Z, LAENDER, fachAn });
   }
+  if (bereich === "ausdrucken") return Druckmaterial.seite(haupt());
   const kl = await klassenleben(); if (!da()) return;
   const kat = kl.kategorien.find(k => k.id === schluessel);
   const anzahl = k => kl.eintraege.filter(e => e.kategorie === k.id || e.auch?.some(a => a[0] === k.id)).length;
@@ -1962,7 +1966,7 @@ addEventListener("hashchange", e => {
 /* Arbeitsblatt schließen (X): zur Seite, von der aus der Editor geöffnet wurde – andere Blätter dazwischen zählen nicht */
 const istBlatt = h => /^#\/arbeitsblatt/.test(h);
 window.abSchliessen = () => { const z = window.LP_ZURUECK?.herkunft(h => !istBlatt(h)) || "#/"; if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "film", "modell", "brett", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "film", "modell", "karten", "brett", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
   const da = document.querySelector(`link[href="${href}"]`);

@@ -103,8 +103,10 @@
       ${alle.some(e => e.art !== "wissen") ? filterLeiste(sichtbar.length) : ""}
       ${gruppenHtml(mit.filter(([, l]) => l.length), kat)}
       ${alle.length && !sichtbar.length ? `<div class="kl-nichts">Keine Idee passt zu diesen Filtern. <button class="kl-chip" data-zuruecksetzen>Filter aus</button></div>` : ""}
+      <section class="kl-gruppe" data-dm-ort hidden><h3>Zum Ausdrucken<span data-dm-n></span></h3><div data-dm-raster></div></section>
       ${zsGr.length ? `<section class="kl-zs"><h2>Aus den Zeitschriften</h2>${zsGr.map(([u, l]) => `<h3 class="gs-gruppe">${esc(u)}</h3>${window.Portal.zsKarten(l)}`).join("")}</section>` : ""}
       ${leer.length ? `<div class="kl-leer${alle.length ? "" : " nur"}">${alle.length ? "<span>Noch leer</span>" : ""}${leer.map(u => `<b>${esc(u)}</b>`).join("")}</div>` : ""}`;
+    { const p = $("[data-dm-ort]", ziel); window.Druckmaterial ? Druckmaterial.einbau(p, "kl:" + kat.id) : p.remove(); }
     ziel.onclick = klick;
   }
   function klick(ev) {
@@ -185,9 +187,11 @@
       ${e.link ? `<a class="kl-extern" href="${esc(e.link.url)}" target="_blank" rel="noopener">${IC.extern}${esc(e.link.text)}</a>` : ""}
       <div class="kl-spalten">${e.art === "wissen" ? `<div>${wl}</div><div>${wr}</div>` : `<div>${links}</div><div>${rechts}</div>`}</div>
       ${abc}
+      <section class="kl-ab dm-ab" data-dm-ort hidden><h3>Zum Ausdrucken</h3><div data-dm-raster></div></section>
       <footer class="kl-box-fuss">${quelleHtml(e)}${e.geaendert ? `<details><summary>Gegenüber der Vorlage geändert</summary>${e.geaendert}</details>` : ""}</footer>
     </article>`;
     document.body.append(el);
+    { const p = $("[data-dm-ort]", el); window.Druckmaterial ? Druckmaterial.einbau(p, "eintrag:" + e.id) : p.remove(); }
     document.body.classList.add("kl-pop-offen");
     offen = { el, e, gepusht: neuerEintrag, katHash: `#/gestalten/klassenleben/${katId}` };
     el.addEventListener("click", ev => {
@@ -219,7 +223,7 @@
     location.hash = "#/klasse/aktiv";
   }
   addEventListener("keydown", ev => {
-    if (!offen) return;
+    if (!offen || window.Druckmaterial?.offen()) return;   // das Druckfenster liegt darüber
     if (ev.key === "Escape") { ev.preventDefault(); ev.stopImmediatePropagation(); zu(); }
     else if (ev.key === "t" && !ev.ctrlKey && !ev.metaKey && hatTafel(offen.e)) { ev.preventDefault(); ev.stopImmediatePropagation(); tafel(offen.e); }
     else if (!ev.target.closest?.(".kl-pop")) ev.stopImmediatePropagation();

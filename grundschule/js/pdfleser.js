@@ -671,5 +671,8 @@
     return teile.join(" ").replace(/\bS\.\s*[\d–-]+/g, " ").slice(0, 15000);
   }
 
-  window.PdfLeser = { oeffne, drucken, oeffneZettel, schliessen, kontextVon, vorladen: () => { pdfjs().catch(() => { }); cssLaden(); }, _test: { zeilenAus, bewerte, flaechen, woerter } };
+  /* PDF nur zum Rendern (js/druckmaterial.js): holt bloß die gebrauchten Teile der Datei */
+  const dokument = async url => (await pdfjs()).getDocument({ url, standardFontDataUrl: LIB + "standard_fonts/", isEvalSupported: false, disableAutoFetch: true, disableStream: true, rangeChunkSize: 524288 }).promise;
+
+  window.PdfLeser = { oeffne, dokument, drucken, oeffneZettel, schliessen, kontextVon, vorladen: () => { pdfjs().catch(() => { }); cssLaden(); }, _test: { zeilenAus, bewerte, flaechen, woerter } };
 })();

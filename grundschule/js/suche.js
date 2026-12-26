@@ -19,7 +19,7 @@ window.Suche = (() => {
   };
   /* Bereiche in fester Reihenfolge; n = Treffer in „Alles“ */
   const BEREICHE = [["themen", "Themen", 6], ["auf", "Öffnen", 3], ["blaetter", "Meine Arbeitsblätter", 4], ["planung", "Meine Planungen", 4], ["zettel", "Zettel und Notizen", 4],
-    ["stunden", "Beispielstunden", 3], ["bausteine", "Bausteine", 5], ["klassenleben", "Klassenleben", 4], ["referendariat", "Referendariat", 4], ["arten", "Arten", 4], ["lehrplan", "Lehrplan", 4], ["zeitschriften", "Zeitschriften", 4]];
+    ["stunden", "Beispielstunden", 3], ["bausteine", "Bausteine", 5], ["klassenleben", "Klassenleben", 4], ["druck", "Zum Ausdrucken", 4], ["referendariat", "Referendariat", 4], ["arten", "Arten", 4], ["lehrplan", "Lehrplan", 4], ["zeitschriften", "Zeitschriften", 4]];
   const KURZ = { blaetter: "Arbeitsblätter", planung: "Planungen", zettel: "Zettel" };
   /* Werkzeuge und Seiten: [Name, Adresse bzw. „@Knopf“, Zeichen, Stichwörter] */
   const SEITEN = [["Beispielstunden", "#/gestalten/planung/beispiele", "tafel", "beispielstunde fertige stunde unterrichtsentwurf stundenentwurf musterstunde vorlage"], ["Timer", "#/klasse/timer", "timer", "uhr stoppuhr zeit tafel"], ["Lautstärke-Ampel", "#/klasse/laut", "tafel", "laut leise mikrofon"], ["Arbeitsform", "#/klasse/arbeit", "tafel", "einzelarbeit partnerarbeit auftrag"],
@@ -130,6 +130,7 @@ window.Suche = (() => {
   const themen = () => Q.themen ||= Z.index.map(t => feld({ t, kurz: glatt(t.kurz) }, t.titel, t.text));
   const lehrplan = () => Q.lehrplan ||= Object.values(Z.knoten).map(r => feld({ r }, r.k.titel, r.text));
   const auf = () => Q.auf ||= SEITEN.map(([b, href, ic, s]) => feld({ href: href[0] === "@" ? "#" : href, knopf: href[0] === "@" ? href.slice(1) : "", b, ic: IC[ic], f: "var(--akzent)", k: /^#\/klasse/.test(href) ? "Tafeltool" : /^#\/gestalten/.test(href) ? "Unterricht gestalten" : "" }, b, s));
+  const druck = () => (window.Druckmaterial?.liste() || []).map(m => ({ m, ti: glatt(m.titel), tx: glatt(Druckmaterial.suchtext(m) + " ausdrucken druckmaterial kopiervorlage"), kl: m.klassen, titel0: m.titel }));   // nur mit Code
   const klassenl = () => Q.kl ||= !Z.kl?.eintraege ? null : Z.kl.eintraege.map(e => {
     const kat = [[e.kategorie, ""], ...(e.auch || [])].flatMap(([id, u]) => [Z.kl.kategorien.find(k => k.id === id)?.name, u]);
     const roh = ohneHtml([...(e.kinder || []), ...(e.abschnitte || []).map(a => a.html)].join(" · "));
@@ -199,6 +200,7 @@ window.Suche = (() => {
     /* Name der Kategorie („Vertretungsstunden“) zählt wie ein Titel */
     for (const t of E.klassenleben) if (t.w.every(x => t.x.kat.includes(" " + x))) { t.s += 6; t.rang = 2; }
     E.klassenleben.sort((a, b) => b.s - a.s);
+    E.druck = top(druck(), F);
     E.referendariat = top(referendariat(), F);
     E.arten = top(arten(), F, x => x.x.a.kern ? .5 : 0);
     E.lehrplan = top(lehrplan().filter(({ r }) => (Z.land === "alle" || r.land === Z.land || RAHMEN[r.land]) && planAn(r.land, r.key) && !(r.fach && FAECHER[r.fach] && !fachAn(r.fach))), F);
@@ -261,6 +263,7 @@ window.Suche = (() => {
     bausteine: ({ x, titel }, w) => { const v = titel ? null : x.v.find(([, g]) => w.some(y => g.includes(y))); return zeile(`href="${esc(x.href)}"`, kachel(x.ic, x.f), markiere(x.b, w), esc(x.k) + (v ? " · " + markiere(ohneHtml(v[0]), w) : "")); },
     stunden: ({ x: { s, t }, titel }, w) => zeile(`href="#/gestalten/planung/beispiele/${s.id}"`, kachel(IC.tafel, fachFarbe(s.thema.split("/")[0])), markiere(s.titel, w), `${esc(t?.titel || "")} · Kl. ${esc(s.klasse)} · ${s.dauer} Min. · ${!titel && auszug(s.kurz, w) || esc(s.kurz)}`),
     klassenleben: ({ x: { e, roh }, titel }, w) => { const k = Z.kl.kategorien.find(y => y.id === e.kategorie); return zeile(`href="${e.sammlung ? `#/thema/${e.sammlung}?abschnitt=exkursion` : `#/gestalten/klassenleben/${e.kategorie}/${e.id}`}"`, `<span class="su-k bild"><img src="bilder/gestalten/${e.kategorie}.svg" alt="" loading="lazy"></span>`, markiere(e.titel, w), `${esc(k?.name || "")} · ${esc(e.unter)} · ${!titel && !w.some(x => glatt(e.kurz).includes(x)) && auszug(roh, w) || esc(e.kurz)}`); },
+    druck: ({ x: { m } }, w) => zeile(`href="#" data-dm="${esc(m.id)}"`, `<span class="su-k bild"><img src="${Druckmaterial.bild(m, m.teile[0][1][0])}" alt="" loading="lazy"></span>`, markiere(m.titel, w), `${esc(m.art)} · Klasse ${esc(m.klassen)} · ${esc(m.kurz)}`),
     arten: ({ x: { x: { a, thema } } }, w) => zeile(`href="#/thema/sachunterricht/${thema}?art=${encodeURIComponent(a.id)}"`, `<span class="su-k foto">${a.bilder[0] ? `<img src="${esc(a.bilder[0].src)}" alt="" loading="lazy">` : ""}</span>`, markiere(a.name, w), esc([a.latein, a.gruppe, a.untergruppe].filter(Boolean).join(" · "))),
     lehrplan: ({ x: { r } }, w) => zeile(`href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"`, `<span class="su-k kurz" style="--f:${fachFarbe(r.fach)}">${lpName(r.land)[1]}</span>`, markiere(r.k.titel, w), `${r.plan.fassung ? esc(r.plan.fassung) + " · " : ""}${esc(r.stufe)} · ${auszug(r.text, w) || esc(r.bereich)}`),
     zeitschriften: ({ x: { a }, v }, w) => zeile(`href="#" data-zs="${a.heft.id}|${a.seite}"`, `<span class="su-k kurz" style="--f:var(--zs-${a.heft.reihe})">${zsHeftName(a.heft).replace(" ", "<br>")}</span>`, markiere(a.titel, w), `${esc(a.art)}${a.klassen ? " · " + zsKlasse(a) : ""} · ${v ? auszug(v.roh, w) : esc(ohneHtml(a.text).slice(0, 110)) + "…"}`),
@@ -305,6 +308,7 @@ window.Suche = (() => {
     setTimeout(() => { themen(); lehrplan(); }, 30);   // Thementexte schon vor dem ersten Buchstaben vorbereiten
     themenTexte();
     if (!bs) fetch("daten/bausteine-suche.json").then(r => r.json()).then(d => { bs = d; bausteine(); eigenes(); nachladen(); }).catch(() => { });
+    if (window.Druckmaterial && !Druckmaterial.liste().length) Druckmaterial.daten().then(l => { if (l.length) nachladen(); });
     if (!Z.kl) klassenleben().then(nachladen).catch(() => { });
     /* Beispielstunden und Referendariat erst jetzt laden */
     if (!stundenRoh) fetch("daten/beispielstunden.json").then(r => r.json()).then(d => { stundenRoh = d; Q.stunden = null; nachladen(); }).catch(() => { });
