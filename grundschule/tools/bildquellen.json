@@ -1202,12 +1202,16 @@
    "Peer Grimm, CC BY-SA 3.0 de"
   ],
   "wm-1c914b52": [
-   "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., CC BY-SA 3.0, commons.wikimedia.org",
-   "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., CC BY-SA 3.0"
+   "Lear 21, CC BY-SA 3.0, commons.wikimedia.org",
+   "Lear 21, CC BY-SA 3.0"
   ],
   "nasa-heritage": [
    "NASA, Hubble Heritage Team (STScI/AURA), images.nasa.gov",
    "NASA, Hubble Heritage Team (STScI/AURA)"
+  ],
+  "wm-8093df08": [
+   "National Archives, gemeinfrei, commons.wikimedia.org",
+   "National Archives, gemeinfrei"
   ]
  },
  "ordner": {
@@ -2274,17 +2278,14 @@
   "blaetter/mathe/m1-schere.webp": "openmoji",
   "blaetter/mathe/m1-buch.webp": "openmoji",
   "blaetter/mathe/m1-glas.webp": "openmoji",
-  "blaetter/x/nix.webp": "inat-604481663",
   "blaetter/deutsch/emma-ente.webp": "inat-615986649",
   "blaetter/deutsch/reh-nah.webp": "inat-608694556",
   "blaetter/deutsch/reh-weit.webp": "inat-609728858",
-  "blaetter/x/nix2.webp": "inat-610410484",
   "blaetter/deutsch/d1-mouse.webp": "mulberry",
   "blaetter/deutsch/d1-table.webp": "mulberry",
   "blaetter/deutsch/d1-basket_2.webp": "mulberry",
   "blaetter/deutsch/d1-dog.webp": "mulberry",
   "blaetter/deutsch/d1-ice_lolly.webp": "mulberry",
-  "blaetter/deutsch/d1-spider.webp": "mulberry",
   "blaetter/symbole/om-pferd.webp": "openmoji",
   "blaetter/deutsch/d1-om-1F466.webp": "openmoji",
   "blaetter/symbole/om-dampflok.webp": "openmoji",
@@ -2303,7 +2304,6 @@
   "blaetter/symbole/om-loeffel.webp": "openmoji",
   "blaetter/symbole/om-buch.webp": "openmoji",
   "blaetter/deutsch/d1-om-1F466-b.webp": "openmoji",
-  "blaetter/deutsch/d1-talk_4.webp": "mulberry",
   "blaetter/deutsch/d1-om-1F9CD.webp": "openmoji",
   "blaetter/deutsch/d1-om-1F68F.webp": "openmoji",
   "blaetter/deutsch/d1-om-1F302.webp": "openmoji",
@@ -2338,7 +2338,6 @@
   "blaetter/schulgarten/g1-dahlie-gefuellt.webp": "inat-321861221",
   "blaetter/schulgarten/g1-salat-klein.webp": "inat-382089091",
   "blaetter/schulgarten/g1-salat-fertig.webp": "inat-236423818",
-  "blaetter/schulgarten/g1-salat-schiesst.webp": "inat-355253231",
   "blaetter/schulgarten/g1-ringelblume-samen-c.webp": "inat-757312092",
   "blaetter/schulgarten/g1-salat-geschossen.webp": "inat-213517030",
   "blaetter/sachunterricht/s4-windsack-haengt.webp": "wm-47ad058c",
@@ -2370,7 +2369,6 @@
   "blaetter/sachunterricht/m1-baumscheibe.webp": "wm-55dd7e61",
   "blaetter/sachunterricht/m1-molchei.webp": "wm-ef3e5353",
   "blaetter/sachunterricht/m1-froschlaich.webp": "wm-c563856e",
-  "blaetter/sachunterricht/m1-kroetenlaich.webp": "wm-3196fdd4",
   "blaetter/sachunterricht/m1-buche-sommer.webp": "wm-b971eb8e",
   "blaetter/sachunterricht/m1-kroetenschnuere.webp": "wm-cd1e74d2",
   "blaetter/deutsch/d2-trousers.webp": "mulberry",
@@ -2406,14 +2404,12 @@
   "blaetter/symbole/d3-bowl.webp": "mulberry",
   "blaetter/deutsch/d2-nase.webp": "openmoji",
   "blaetter/deutsch/d2-jeans.webp": "openmoji",
-  "blaetter/symbole/d3-string.webp": "mulberry",
   "blaetter/symbole/d3-bus.webp": "mulberry",
   "blaetter/deutsch/d2-sofa.webp": "openmoji",
   "blaetter/symbole/d3-mug_2.webp": "mulberry",
   "blaetter/deutsch/d2-hut.webp": "openmoji",
   "blaetter/symbole/d3-point.webp": "mulberry",
   "blaetter/deutsch/d2-besteck.webp": "openmoji",
-  "blaetter/symbole/d3-open-door.webp": "mulberry",
   "blaetter/deutsch/d2-lupe.webp": "openmoji",
   "blaetter/deutsch/d2-auto.webp": "openmoji",
   "blaetter/symbole/d3-kick.webp": "mulberry",
@@ -2438,7 +2434,6 @@
   "blaetter/symbole/mul-clamp.webp": "mulberry",
   "blaetter/symbole/mul-table.webp": "mulberry",
   "blaetter/symbole/mul-school-bag.webp": "mulberry",
-  "blaetter/symbole/mul-desk.webp": "mulberry",
   "blaetter/sachunterricht/s5-bohne-keimt.webp": "wm-ede05981",
   "blaetter/sachunterricht/s5-zitrone.webp": "wm-e6a1a550",
   "blaetter/symbole/s5-kind.webp": "mulberry",
@@ -2507,7 +2502,8 @@
   "blaetter/symbole/om-eisscholle.webp": "openmoji",
   "blaetter/symbole/mul-teich.webp": "mulberry",
   "blaetter/symbole/mul-sonne.webp": "mulberry",
-  "blaetter/symbole/mul-gefrierschrank.webp": "mulberry"
+  "blaetter/symbole/mul-gefrierschrank.webp": "mulberry",
+  "blaetter/sachunterricht/mauerbau-1961.webp": "wm-8093df08"
  },
  "offen": {}
 }
