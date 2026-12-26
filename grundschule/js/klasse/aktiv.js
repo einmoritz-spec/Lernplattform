@@ -61,7 +61,7 @@
   }
 
   KL.werkzeug("aktiv", {
-    name: "Spiele und Rituale", ic: '<circle cx="12" cy="5" r="2.2"/><path d="M12 8v7M12 10l-5-3M12 10l5-3M12 15l-3.5 6M12 15l3.5 6"/>',
+    name: "Spiele & mehr", ic: '<circle cx="12" cy="5" r="2.2"/><path d="M12 8v7M12 10l-5-3M12 10l5-3M12 15l-3.5 6M12 15l3.5 6"/>',
     tasten: [["Leertaste", "Weiter"], ["→ / ←", "Vor / zurück"], ["1 – 9", "Ansicht wechseln"]],
     zeige(seite) {
       el = seite; el.classList.add("kla");

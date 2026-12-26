@@ -94,7 +94,7 @@ Grundsatz: Die Tafel liefert, was die Lehrkraft in dem Moment braucht (Fragen, W
 ## Immer auch im Tafeltool
 
 Jeder Eintrag mit Tafelansicht (eigenes Werkzeug über `tafel:` oder mindestens „Für die Kinder“-Regeln) erscheint automatisch im
-Tafeltool unter „Spiele und Rituale“ (`js/klasse/aktiv.js`) – allein oder als Feld in der Anordnung neben Timer, Ampel usw. In der
+Tafeltool unter „Spiele & mehr“ (`js/klasse/aktiv.js`) – allein oder als Feld in der Anordnung neben Timer, Ampel usw. In der
 Detailkarte legt der Knopf „Ins Tafeltool legen“ den Eintrag direkt dorthin. Die Auswahl wird je Klasse gespeichert.
 Für neue Einträge heißt das: Kinderregeln und, wo es etwas zu zeigen gibt, ein eigenes Tafel-Werkzeug gehören von Anfang an dazu;
 Bilder und Symbole werden so lange nachgebessert, bis Kinder sie ohne Erklärung verstehen. Die Tafelansicht muss auch verkleinert
