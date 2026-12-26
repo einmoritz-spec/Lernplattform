@@ -51,7 +51,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     await p.context().close();
   })();
   const teil2 = (async () => {
-    const p = await seite("#/klasse/modell"); await p.waitForSelector(".kw-mo-wahl button"); pruefe("Tafelkarte: alle Modelle zur Wahl", await p.locator(".kw-mo-wahl button").count() === 3);
+    const p = await seite("#/klasse/modell"); await p.waitForSelector(".kw-mo-wahl button"); pruefe("Tafelkarte: alle Modelle zur Wahl", await p.locator(".kw-mo-wahl button").count() === 5);
     await p.click('[data-m="koerpernetze"]'); await p.waitForSelector(".kw-mo .kn canvas"); await p.waitForTimeout(900);
     await p.keyboard.press("s"); if (!await p.evaluate(() => document.body.classList.contains("kw-stift-an"))) await p.locator('[data-t="stift"],[data-a="stift"],[aria-label*="Stift"],[aria-label*="tift"]').first().click();
     pruefe("Stift lässt sich einschalten", await p.evaluate(() => document.body.classList.contains("kw-stift-an")));
@@ -63,7 +63,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     pruefe("andere Ansicht: Strich ist weg", await p.evaluate(k => document.querySelector(".kw-mo-feld").dataset.stiftK !== k, k1) && await zahl() === 0);
     await p.waitForTimeout(600); await p.reload(); await p.waitForSelector(".kw-mo .kn canvas"); await p.waitForTimeout(900);
     pruefe("nach dem Neuladen: gefaltet wie vorher", await p.evaluate(() => +document.querySelector(".kw-mo .kn-regler input").value > .95));
-    await p.click('.kw-mo-kn [data-t="wahl"]'); pruefe("anderes Modell wählen", await p.locator(".kw-mo-wahl button").count() === 3 && !await p.locator(".kn").count());
+    await p.click('.kw-mo-kn [data-t="wahl"]'); pruefe("anderes Modell wählen", await p.locator(".kw-mo-wahl button").count() === 5 && !await p.locator(".kn").count());
     await p.context().close();
   })();
   const teil3 = (async () => {
@@ -76,7 +76,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     const p = await thema("sachunterricht/sonnensystem"); await p.click(".mod-start"); await fein(p, ".mod"); await p.waitForTimeout(600);
     await p.click(".mod-kn [data-blatt]"); await p.waitForSelector(".mod-kn [data-blatt].an"); const x = await p.evaluate(() => ABSpeicher.aktuell().bs.at(-1));
     pruefe("Arbeitsblatt: Bild mit Quelle NASA", x.typ === "bild" && /NASA/.test(JSON.stringify(x.bq || "")));
-    await p.click('.mod [data-a="mond"]'); await p.waitForTimeout(2500); pruefe("andere Ansicht darf noch einmal aufs Blatt", !await p.locator(".mod-kn [data-blatt].an").count());
+    await p.click('.mod [data-a="mond"]'); await p.waitForFunction(() => !document.querySelector(".mod-kn [data-blatt].an"), null, { timeout: 20000 }).catch(() => {}); pruefe("andere Ansicht darf noch einmal aufs Blatt", !await p.locator(".mod-kn [data-blatt].an").count());
     await p.context().close();
   })();
   const teil5 = (async () => {
@@ -92,7 +92,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   })();
   const teil11 = async () => {   // „Mein Körper“ (modelle/zerleg)
     const da = (p, v) => p.waitForFunction(v => document.querySelector(v + " .zl")?.dataset.stand === "fertig", v, { timeout: 60000 });
-    const p = await thema("sachunterricht/skelett"); await p.click('[data-modell="koerper"] .mod-start'); await da(p, ".mod"); await p.waitForTimeout(700); await bild(p, "koerper-mediathek");
+    const p = await thema("sachunterricht/skelett-bewegung"); await p.click('[data-modell="koerper"] .mod-start'); await da(p, ".mod"); await p.waitForTimeout(700); await bild(p, "koerper-mediathek");
     pruefe("Skelett-Thema: beginnt mit dem Skelett", await p.getAttribute('.zl [data-a="skelett"]', "aria-pressed") === "true");
     await p.click('.zl [data-a="organe"]'); await p.click(".zl .zl-lauf"); await p.waitForTimeout(2500); await p.click(".mod-kn [data-blatt]"); await p.waitForSelector(".mod-kn [data-blatt].an");
     pruefe("Körper aufs Arbeitsblatt: Quelle steht dabei", /BodyParts3D.*Human Reference Atlas.*CC BY 4\.0/.test(await p.evaluate(() => JSON.stringify(ABSpeicher.aktuell().bs.at(-1).bq || ""))));

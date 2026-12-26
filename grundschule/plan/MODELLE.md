@@ -42,4 +42,6 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 
 - **Größe** (Moritz, 26.12.2026: „dass es nicht riesig wird“): höchstens etwa 3 MB und 250.000 Dreiecke je Modell. Der Körper hat 1,4 MB und 215.000 Dreiecke.
 - **Namen** stehen nur an Teilen, die von der gezeigten Seite zu sehen sind. Verdecktes bekäme sonst eine Linie zum falschen Teil.
-- Test: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]`.
+- **Farben:** je Teil eine Farbe im Plan, bei Bedarf dazu Farben je Punkt in der Datei (Blüte). Mehrzahl mit `pl`, sonst sagt das Suchspiel „Das ist die Kelchblätter“.
+- **Vorlagen** liegen nicht im Repository. Die Skripte `tools/modell_koerper.py`, `modell_zahn.py` und `modell_bluete.py` machen daraus die kleinen Dateien, die Herkunft steht im jeweiligen `QUELLEN.md`.
+- Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete]`.

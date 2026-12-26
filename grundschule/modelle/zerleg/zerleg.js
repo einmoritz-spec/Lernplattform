@@ -4,24 +4,25 @@
    Dazu Namen, „Finde …“ und Einsetzen von Hand. Gezeichnet wird nur, wenn sich etwas bewegt.
 
    plan = { titel, dateien: [url], info: html, start, teile: { id: {…} }, ansichten: [{ k, t, teile: [id], geist: [id], az, ho, setzen }] }
-     teile: t Name, der/die/das Artikel für „Finde …“, f Farbe, sch Farbe im Schatten, stoff Eintrag aus STOFF, w [x, hoch, vor] Weg beim Herausnehmen in mm,
-            mit [id] hängt fest daran, wb der Weg in einer Ansicht mit eigenem Weg
+     teile: t Name, a Artikel für „Finde …“, pl Mehrzahl, f Farbe, sch Farbe im Schatten, stoff Eintrag aus STOFF, w [x, hoch, vor] Weg beim Herausnehmen in mm,
+            mit [id] hängt fest daran (Farbe mitF), wege { Ansicht: Weg } für eine Ansicht mit eigenem Weg
    Dateien: tools/modell_packen.py. Achsen dort in mm, x nach links aus Sicht der Person, y nach hinten, z nach oben. */
 import * as T from "../three-klein.js";
 
 const RAD = Math.PI / 180, misch = (a, b, t) => a + (b - a) * t, eins = x => Math.min(1, Math.max(0, x)), weich = t => t * t * (3 - 2 * t);
 const STOFF = {
-  feucht: { r: .42, k: .75, kr: .22, fein: 5.5, fleck: .16, tief: .5 }, matt: { r: .6, k: .28, kr: .4, fein: 7, fleck: .14, tief: .5 },
+  feucht: { r: .42, k: .75, kr: .22, fein: 5.5, fleck: .16, tief: .5 }, blatt: { r: .5, k: .22, kr: .4, fein: 9, fleck: .05, tief: .3 }, schwamm: { r: .8, k: 0, kr: 1, fein: 24, fleck: .24, tief: 1.6 }, matt: { r: .6, k: .28, kr: .4, fein: 7, fleck: .14, tief: .5 },
   knochen: { r: .58, k: .1, kr: .5, fein: 4, fleck: .1, tief: .35 }, zahn: { r: .3, k: .8, kr: .15, fein: 3, fleck: .03, tief: .1 } };
 
 /* ---------- Format aus tools/modell_packen.py lesen ---------- */
+const flaeche = g => { const p = g.attributes.position.array, i = g.index.array; let s = 0; for (let k = 0; k < i.length; k += 3) { const a = 3 * i[k], b = 3 * i[k + 1], c = 3 * i[k + 2], x = p[b] - p[a], y = p[b + 1] - p[a + 1], z = p[b + 2] - p[a + 2], u = p[c] - p[a], v = p[c + 1] - p[a + 1], w = p[c + 2] - p[a + 2]; s += Math.hypot(y * w - z * v, z * u - x * w, x * v - y * u) / 2; } return s; };
 async function lese(url) {
   const a = await fetch(url); if (!a.ok) throw new Error(url + " " + a.status);
   let roh = new Uint8Array(await a.arrayBuffer());
   if (roh[0] === 0x1f && roh[1] === 0x8b) roh = new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
   const n = new DataView(roh.buffer).getUint32(0, true), kopf = JSON.parse(new TextDecoder().decode(roh.subarray(4, 4 + n))); let o = 4 + n; const teile = {};
   const zz = x => (x >>> 1) ^ -(x & 1);
-  for (const { n: name, v, f, lo, s } of kopf) {
+  for (const { n: name, v, f, lo, s, c } of kopf) {
     const m = 3 * v + 3 * f, a16 = i => roh[o + i] | roh[o + m + i] << 8, a8 = o + 2 * m, p = new Float32Array(3 * v), nr = new Int8Array(4 * v), sch = new Uint8Array(v), ix = new Uint16Array(3 * f), q = s / 4095 / 100;
     /* mm (x, y nach hinten, z hoch) → Dezimeter (x, hoch, nach vorn) */
     for (let k = 0, x = 0, y = 0, z = 0, nx = 0, ny = 0, nz = 0, h = 0; k < v; k++) {
@@ -29,7 +30,9 @@ async function lese(url) {
       nx += zz(roh[a8 + k]); ny += zz(roh[a8 + v + k]); nz += zz(roh[a8 + 2 * v + k]); nr[4 * k] = nx * 2; nr[4 * k + 1] = nz * 2; nr[4 * k + 2] = -ny * 2; h += zz(roh[a8 + 3 * v + k]); sch[k] = h * 4; }
     for (let k = 0, hoch = 0; k < 3 * f; k++) { const i = hoch - a16(3 * v + k); ix[k] = i; if (i === hoch) hoch++; }
     const g = new T.BufferGeometry(); g.setAttribute("position", new T.BufferAttribute(p, 3)); g.setAttribute("normal", new T.BufferAttribute(nr, 4, true)); g.setAttribute("offen", new T.BufferAttribute(sch, 1, true)); g.setIndex(new T.BufferAttribute(ix, 1));
-    g.computeBoundingBox(); g.computeBoundingSphere(); teile[name] = g; o = a8 + 4 * v;
+    g.computeBoundingBox(); g.computeBoundingSphere(); o = a8 + 4 * v;
+    if (c) { const fa = new Uint8Array(4 * v); for (let j = 0; j < 3; j++) for (let k = 0, w = 0; k < v; k++) { w += zz(roh[o + j * v + k]); fa[4 * k + j] = w * 2; } g.setAttribute("farbe", new T.BufferAttribute(fa, 4, true)); o += 3 * v; }
+    teile[name] = g;
   }
   return teile;
 }
@@ -41,22 +44,23 @@ float zf(vec3 p){ p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y
 float rausch(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3. - 2. * f);
   return mix(mix(mix(zf(i), zf(i + vec3(1,0,0)), f.x), mix(zf(i + vec3(0,1,0)), zf(i + vec3(1,1,0)), f.x), f.y), mix(mix(zf(i + vec3(0,0,1)), zf(i + vec3(1,0,1)), f.x), mix(zf(i + vec3(0,1,1)), zf(i + vec3(1,1,1)), f.x), f.y), f.z); }
 `;
-function haut(farbe, tief, art) {
+function haut(farbe, tief, art, bunt = false) {
   const s = STOFF[art] || STOFF.matt, m = new T.MeshPhysicalMaterial({ color: farbe, roughness: s.r, clearcoat: s.k, clearcoatRoughness: s.kr }), dunkel = new T.Color(tief ?? new T.Color(farbe).multiplyScalar(.3)), art4 = new T.Vector4(s.fein, s.fleck, s.tief, 0);
   m.onBeforeCompile = p => {
     p.uniforms.uTief = { value: dunkel }; p.uniforms.uArt = { value: art4 };
-    p.vertexShader = p.vertexShader.replace("#include <common>", "#include <common>\nattribute float offen; varying float vOffen; varying vec3 vO;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvOffen = offen; vO = position;");
-    p.fragmentShader = p.fragmentShader.replace("#include <common>", "#include <common>" + RAUSCHEN)
+    p.vertexShader = p.vertexShader.replace("#include <common>", "#include <common>\nattribute float offen; varying float vOffen; varying vec3 vO;" + (bunt ? "attribute vec4 farbe; varying vec3 vF;" : "")).replace("#include <begin_vertex>", "#include <begin_vertex>\nvOffen = offen; vO = position;" + (bunt ? "vF = farbe.rgb;" : ""));
+    p.fragmentShader = p.fragmentShader.replace("#include <common>", "#include <common>" + (bunt ? "\nvarying vec3 vF;" : "") + RAUSCHEN)
       .replace("#include <color_fragment>", `#include <color_fragment>
+        ${bunt ? "diffuseColor.rgb = pow(min(vF * 1.12, 1.), vec3(2.1)); vec3 uTiefe = diffuseColor.rgb * diffuseColor.rgb * .5;" : "vec3 uTiefe = uTief;"}
         float gross = rausch(vO * uArt.x), klein = rausch(vO * uArt.x * 4.7 + 9.);
         diffuseColor.rgb *= 1. + (gross - .5) * 2. * uArt.y + (klein - .5) * uArt.y;
-        diffuseColor.rgb = mix(uTief, diffuseColor.rgb, smoothstep(.0, .62, vOffen));`)
+        diffuseColor.rgb = mix(uTiefe, diffuseColor.rgb, smoothstep(.0, .62, vOffen));`)
       .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
         { float hh = (gross * .6 + klein * .25) * .012 * uArt.z; vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition); vec3 r1 = cross(sy, normal), r2 = cross(normal, sx); float dt = dot(sx, r1); vec3 gr = sign(dt) * (dFdx(hh) * r1 + dFdy(hh) * r2); normal = normalize(max(abs(dt), 1e-9) * normal - gr); }`)
       .replace("#include <aomap_fragment>", `#include <aomap_fragment>
         float zu = .25 + .75 * vOffen; reflectedLight.indirectDiffuse *= zu; reflectedLight.indirectSpecular *= vOffen; clearcoatSpecularIndirect *= vOffen; clearcoatSpecularDirect *= vOffen;`);
   };
-  m.customProgramCacheKey = () => "zerleg"; return m;
+  m.customProgramCacheKey = () => bunt ? "zerleg-bunt" : "zerleg"; if (bunt) m.side = T.DoubleSide; return m;
 }
 /* Umgebung zum Spiegeln: ein dunkler Raum mit weichen Leuchtflächen */
 function umgebung(R) {
@@ -95,10 +99,10 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
 
   function baue(geo) {
     for (const [id, p] of Object.entries(plan.teile)) {
-      const g = new T.Group(), stoff = merke(haut(p.f, p.sch, p.stoff)), netze = [], box = new T.Vector3(), min = new T.Vector3(1e9, 1e9, 1e9), max = new T.Vector3(-1e9, -1e9, -1e9);
-      for (const n of [id, ...(p.mit || [])]) { const ge = geo[n]; if (!ge) continue; merke(ge); const s = n === id ? stoff : merke(haut(0xf4efe2, 0xb99b70, "zahn")), m = new T.Mesh(ge, s); m.userData = { id, stoff: s }; g.add(m); netze.push(m); min.min(ge.boundingBox.min); max.max(ge.boundingBox.max); }
-      if (!netze.length) continue; box.addVectors(min, max).multiplyScalar(.5);
-      szene.add(g); teile.set(id, { id, p, g, netze, min, max, mitte: box, t: 0, an: 0, frei: new T.Vector3(), los: false, ziel: new T.Vector3(), leucht: 0 });
+      const g = new T.Group(), stoff = merke(haut(p.f ?? 0xffffff, p.sch, p.stoff, !!geo[id]?.attributes.farbe)), netze = [], box = new T.Vector3(), min = new T.Vector3(1e9, 1e9, 1e9), max = new T.Vector3(-1e9, -1e9, -1e9);
+      for (const n of [id, ...(p.mit || [])]) { const ge = geo[n]; if (!ge) continue; merke(ge); const s = n === id ? stoff : merke(p.mitF?.[n] ? haut(p.mitF[n], null, p.stoff) : haut(0xf4efe2, 0xb99b70, "zahn")), m = new T.Mesh(ge, s); m.userData = { id, stoff: s }; g.add(m); netze.push(m); min.min(ge.boundingBox.min); max.max(ge.boundingBox.max); }
+      if (!netze.length) continue; const schemen = new T.Group(); for (const m of netze) { const o = new T.Mesh(m.geometry, geist); o.renderOrder = 2; schemen.add(o); } schemen.visible = false; szene.add(schemen); box.addVectors(min, max).multiplyScalar(.5);
+      szene.add(g); teile.set(id, { id, p, g, schemen, gross: netze.reduce((s, m) => s + flaeche(m.geometry), 0) / 4, netze, min, max, mitte: box, t: 0, an: 0, frei: new T.Vector3(), los: false, ziel: new T.Vector3(), leucht: 0 });
     }
   }
 
@@ -120,8 +124,10 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
   function blick(dt) {
     if (!sicht) return true; let ruht = true;
     const k = ruhig ? 1 : 1 - Math.exp(-dt / 170); for (const s of ["m", "g"]) if (sicht[s].distanceToSquared(soll[s]) > 1e-5) { sicht[s].lerp(soll[s], k); ruht = false; } else sicht[s].copy(soll[s]);
-    const a = B.az * RAD, h = B.ho * RAD, f = Math.tan(kam.fov * RAD / 2), g = sicht.g, frei = Math.max(H - rand.o - rand.u, H * .4), seite = Math.max(W - 2 * rand.r, W * .55);
+    const a = B.az * RAD, h = B.ho * RAD, f = Math.tan(kam.fov * RAD / 2), g = sicht.g, frei = Math.max(H - rand.o - rand.u, H * .4);
     const hoch = g.y * Math.cos(h) + Math.hypot(g.x * Math.sin(a), g.z * Math.cos(a)) * Math.abs(Math.sin(h)), breit = Math.abs(g.x * Math.cos(a)) + Math.abs(g.z * Math.sin(a)), tief = Math.min(Math.abs(g.z * Math.cos(a)) + Math.abs(g.x * Math.sin(a)), 3);
+    /* Platz für die Namen neben hohen Modellen. Breite Modelle würden am Handy sonst winzig, dort liegen die Namen auf dem Bild */
+    const seite = Math.max(W - 2 * (W < 700 && breit > hoch * .7 ? 14 : rand.r), W * .55);
     const d = (Math.max(hoch * H / frei, breit * H / seite) * 1.05 / f + tief * .6) * B.ab; abstand = d;
     if (B.ab >= 1) versatz.multiplyScalar(.8); v3.copy(sicht.m).add(versatz);
     kam.position.set(Math.cos(h) * Math.sin(a), Math.sin(h), Math.cos(h) * Math.cos(a)).multiplyScalar(d).add(v3); kam.lookAt(v3);
@@ -137,6 +143,7 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
     let ruht = true; const a = ansicht();
     for (const x of teile.values()) {
       const da = a.teile.includes(x.id), g = !da && !!a.geist?.includes(x.id); x.g.visible = da || g; for (const m of x.netze) { m.material = g ? geist : m.userData.stoff; m.renderOrder = g ? 2 : 0; }
+      x.schemen.visible = da && x.los && !a.geist;   // Einsetzen ohne durchscheinendes Gerüst: Der Umriss zeigt den Platz
       if (!da) { x.g.position.set(0, 0, 0); continue; }
       if (x.los) { if (x.griff !== true && x.g.position.distanceToSquared(x.frei) > 1e-6) { x.g.position.lerp(x.frei, ruhig ? 1 : 1 - Math.exp(-dt / 110)); ruht = false; } else x.g.position.copy(x.frei); }
       else {
@@ -163,22 +170,29 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
   function rate(x) {
     if (!F || F.wart || F.nr >= F.liste.length) return; const soll = F.liste[F.nr], f = F;
     if (x.p.t === soll) { for (const y of aktiv()) if (y.p.t === soll) { blinke(y, 0x18c06a, 900); if (y.g.visible && ansicht().ausbau !== false) raus(y, 1); } F.nr++; F.wart = true; wert.classList.remove("nein"); wert.classList.add("gut"); satz("Richtig"); neuerRahmen(); setTimeout(() => { if (F === f && !tot) { F.wart = false; frage(); } }, 1100); }
-    else { F.fehl++; blinke(x, 0xff3b1f, 700); wert.classList.add("nein"); satz(`Das ist ${mitArtikel(x.p.t)}`); F.wart = true; setTimeout(() => { if (F === f && !tot) { F.wart = false; frage(); } }, 1500); }
+    else { F.fehl++; blinke(x, 0xff3b1f, 700); wert.classList.add("nein"); satz(`Das ${x.p.pl ? "sind" : "ist"} ${mitArtikel(x.p.t)}`); F.wart = true; setTimeout(() => { if (F === f && !tot) { F.wart = false; frage(); } }, 1500); }
   }
   function blinke(x, farbe, ms) { x.farbe = farbe; x.leuchtSoll = .55; neu(); setTimeout(() => { if (!tot) { x.leuchtSoll = 0; neu(); } }, ms); }
   const leuchteAus = () => { for (const x of teile.values()) x.leuchtSoll = 0; };
   /* Einsetzen: Die Teile liegen links und rechts bereit und werden mit dem Finger an ihren Platz gezogen */
   function setzen() {
-    leuchteAus(); letzte = null; Zu.spiel = "setzen"; F = null; const l = misch2([...aktiv()]), a = ansicht(); let ho = [0, 0]; const hoehe = x => x.max.y - x.min.y, r = { min: 1e9, max: -1e9, x: 0 };
-    for (const id of [...(a.rand || a.geist || []), ...a.teile]) { const x = teile.get(id); if (x) { r.min = Math.min(r.min, x.min.y); r.max = Math.max(r.max, x.max.y); r.x = Math.max(r.x, x.max.x, -x.min.x); } }
-    const spalte = [[], []]; for (const x of l.sort((p, q) => hoehe(q) - hoehe(p))) { const s = ho[0] <= ho[1] ? 0 : 1; spalte[s].push(x); ho[s] += hoehe(x) + .15; }
-    const voll = Math.max(...ho, r.max - r.min), schmal = W < H, stauch = Math.min(schmal ? 1.75 : 1.35, (r.max - r.min) * (schmal ? 1.5 : 1.12) / voll);
-    spalte.forEach((sp, s) => { misch2(sp); let y = (r.min + r.max) / 2 + ho[s] * stauch / 2; sp.forEach((x, i) => { const h = (hoehe(x) + .15) * stauch, b = (x.max.x - x.min.x) / 2; x.los = true; x.griff = false; x.frei.set((s ? 1 : -1) * (r.x + (schmal ? .35 : .75) + (i % 2) * (schmal ? .3 : .75)) - x.mitte.x, y - h / 2 - x.mitte.y, .6 - x.mitte.z); y -= h; }); });
+    leuchteAus(); letzte = null; Zu.spiel = "setzen"; F = null; const a = ansicht(), hoehe = x => x.max.y - x.min.y, breite = x => x.max.x - x.min.x, r = { min: 1e9, max: -1e9, l: 0, r: 0 };
+    for (const id of [...(a.rand || a.geist || []), ...a.teile]) { const x = teile.get(id); if (x) { r.min = Math.min(r.min, x.min.y); r.max = Math.max(r.max, x.max.y); r.l = Math.min(r.l, x.min.x); r.r = Math.max(r.r, x.max.x); } }
+    /* Spalten abwechselnd links und rechts, die großen Teile zuerst. Wie hoch eine Spalte wird, entscheidet das Feld: Alles soll möglichst groß zu sehen sein */
+    const luft = .16, l = misch2([...aktiv()]).sort((p, q) => hoehe(q) - hoehe(p)), feld = Math.max(W - 2 * rand.r, 1) / Math.max(H - rand.o - rand.u, 1); let gut = null;
+    for (let mal = 1; mal <= 4; mal += .25) {
+      const platz = (r.max - r.min) * mal, sp = [{ l: [], h: 0 }, { l: [], h: 0 }];
+      for (const x of l) { const h = hoehe(x) + luft; let s = [...sp].sort((p, q) => p.h - q.h)[0]; if (s.h && s.h + h > platz) { s = { l: [], h: 0 }; sp.push(s); if (sp.length % 2) sp.push({ l: [], h: 0 }); } s.l.push(x); s.h += h; }
+      const bis = [r.l - .3, r.r + .3]; sp.forEach((s, i) => { s.b = Math.max(0, ...s.l.map(breite)); if (!s.b) return; s.m = bis[i % 2] + (i % 2 ? s.b : -s.b) / 2; bis[i % 2] += i % 2 ? s.b + .2 : -s.b - .2; });
+      const hoch = Math.max(r.max - r.min, ...sp.map(s => s.h)), gr = Math.max(hoch, 2 * Math.max(bis[1], -bis[0]) / feld); if (!gut || gr < gut.gr - .01) gut = { gr, sp, hoch };
+    }
+    for (const s of gut.sp) { if (!s.l.length) continue; const dehn = Math.min(gut.hoch / s.h, 1.5); let y = (r.min + r.max) / 2 + s.h * dehn / 2; for (const x of misch2(s.l)) { const h = (hoehe(x) + luft) * dehn; x.los = true; x.griff = false; x.frei.set(s.m - x.mitte.x, y - h / 2 - x.mitte.y, .4 - x.mitte.z); y -= h; } }
     fliege(ziel()); neuerRahmen(); leiste(); satz("");
   }
   const spielEnde = () => { if (!Zu.spiel) return; Zu.spiel = null; F = null; leuchteAus(); wert.classList.remove("gut", "nein"); satz(""); for (const x of aktiv()) { if (x.los) { x.los = false; x.t = 0; x.an = 0; } } };
   function pruefe(x) {
-    v1.copy(x.mitte).add(x.frei).project(kam); v2.copy(x.mitte).project(kam); const d = Math.hypot((v1.x - v2.x) * W / 2, (v1.y - v2.y) * H / 2), px = H / (2 * Math.tan(kam.fov * RAD / 2) * abstand);
+    /* gleiche Teile dürfen auf jeden freien Platz ihrer Art, jedes rastet dann an seinem eigenen ein */
+    v1.copy(x.mitte).add(x.frei).project(kam); const d = Math.min(...aktiv().filter(y => y.los && y.p.t === x.p.t).map(y => { v2.copy(y.mitte).project(kam); return Math.hypot((v1.x - v2.x) * W / 2, (v1.y - v2.y) * H / 2); })), px = H / (2 * Math.tan(kam.fov * RAD / 2) * abstand);
     if (d > Math.max(26, .55 * px)) return; x.los = false; x.t = 0; x.an = 0; x.g.position.set(0, 0, 0); blinke(x, 0x18c06a, 500);
     const offen = aktiv().filter(y => y.los).length; wert.classList.toggle("gut", !offen); satz(offen ? x.p.t : "Alles sitzt"); leiste();
   }
@@ -190,7 +204,7 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
     $('[data-s="setzen"]').hidden = !a.setzen; $('[data-s="namen"]').hidden = !!spiel; $(".zl-regler").hidden = !!spiel;
     if (!zieht) regler.value = m; lauf.innerHTML = m > .02 ? IC.zu : IC.auf; lauf.title = m > .02 ? "Zusammensetzen" : "Auseinanderziehen"; lauf.setAttribute("aria-label", lauf.title);
     if (!spiel) { wert.classList.remove("gut", "nein"); satz(letzte && !Zu.namen ? letzte.p.t : ""); }
-    messeRand(); neu();
+    $(".zl-ansicht").hidden = plan.ansichten.length < 2; messeRand(); neu();
   }
   function zeige(k) { spielEnde(); for (const x of teile.values()) { x.an = x.t = 0; x.los = false; x.leuchtSoll = x.leucht = 0; } letzte = null; Zu.ansicht = k; versatz.set(0, 0, 0); fliege(ziel(), 600); fertigGestellt(); }
   regler.oninput = () => { if (!bereit) return; zieht = true; letzte = null; for (const x of aktiv()) { x.los = false; x.an = +regler.value; } neuerRahmen(); leiste(); };
@@ -237,8 +251,8 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
   /* Welche Teile sind von hier aus zu sehen, und wo? Dafür wird das Bild klein mit einer Farbe je Teil gezeichnet. Verdecktes bekommt keinen Namen, sonst zeigte die Linie auf das falsche Teil */
   let zielBild = null; const kennFarben = [];
   function sichtbar() {
-    const b = Math.max(2, Math.round(W / Math.max(W, H) * 420)), h = Math.max(2, Math.round(H / Math.max(W, H) * 420)), l = aktiv(); if (!zielBild) { zielBild = new T.WebGLRenderTarget(b, h); weg.add(zielBild); } zielBild.setSize(b, h);
-    const vorher = [], g = [...teile.values()].filter(x => !l.includes(x)); g.forEach(x => { x.g.visible = false; });
+    const b = Math.max(2, Math.round(W / Math.max(W, H) * 640)), h = Math.max(2, Math.round(H / Math.max(W, H) * 640)), l = aktiv(); if (!zielBild) { zielBild = new T.WebGLRenderTarget(b, h); weg.add(zielBild); } zielBild.setSize(b, h);
+    const vorher = [], g = [...teile.values()].filter(x => !l.includes(x)); g.forEach(x => { x.g.visible = false; });   // Namen gibt es im Spiel nicht, die Umrisse sind hier also schon aus
     l.forEach((x, i) => { const f = kennFarben[i] ||= merke(new T.MeshBasicMaterial({ toneMapped: false })); f.color.setRGB((i + 1) * 5 / 255, 0, 0, T.LinearSRGBColorSpace); for (const m of x.netze) { vorher.push([m, m.material]); m.material = f; } });
     R.setRenderTarget(zielBild); R.setClearColor(0, 1); R.clear(); R.render(szene, kam); const px = new Uint8Array(b * h * 4); R.readRenderTargetPixels(zielBild, 0, 0, b, h, px); R.setRenderTarget(null); R.setClearColor(0x0a1626, 1); vorher.forEach(([m, s]) => { m.material = s; });
     g.forEach(x => { x.g.visible = !!ansicht().geist?.includes(x.id); });
@@ -247,14 +261,14 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
     n.forEach(p => { p.x /= p.n; p.y /= p.n; });
     /* die Stelle nahe der Mitte, die nicht am Rand des Teils liegt */
     for (let y = 2; y < h - 2; y++) for (let x = 2; x < b - 2; x++) { const i = wer(x, y), p = n[i]; if (!p) continue; let innen = 0; for (const [u, v] of [[2, 0], [-2, 0], [0, 2], [0, -2]]) if (wer(x + u, y + v) === i) innen++; const d = Math.hypot(x - p.x, y - p.y) + (4 - innen) * 7; if (d < p.d) { p.d = d; p.px = x; p.py = y; } }
-    return l.map((x, i) => ({ x, n: n[i].n, px: (n[i].px + .5) / b * W, py: (1 - (n[i].py + .5) / h) * H })).filter(p => p.n > 14 && p.px >= 0);
+    return l.map((x, i) => ({ x, n: n[i].n, px: (n[i].px + .5) / b * W, py: (1 - (n[i].py + .5) / h) * H })).filter(p => p.n > 8 && p.n > .07 * p.x.gross * (h / (2 * Math.tan(kam.fov * RAD / 2) * abstand)) ** 2 && p.px >= 0);   // ein schmaler Rest eines verdeckten Teils zählt nicht
   }
   function beschrifte(ruht) {
     const an = Zu.namen && !Zu.spiel; el.classList.toggle("namen", an && ruht); if (!an || !ruht) return;
     const klein = W < 700, gross = W >= 1500 && H >= 800, hoch = klein ? 19 : gross ? 34 : 25, da = new Map(); v3.copy(sicht.m).add(versatz).project(kam); const mx = (v3.x + 1) / 2 * W;
     /* paarige Teile: einmal beschriften, wo mehr zu sehen ist */
     for (const s of sichtbar()) { const t = s.x.p.t, alt = da.get(t); if (!alt || s.n > alt.n * 1.15) da.set(t, { x: s.px, y: s.py, n: s.n, t, teil: s.x }); }
-    const l = [...da.values()], links = [], rechts = [], breite = Math.max(0, ...l.map(p => p.t.length)) * (klein ? 6.3 : gross ? 11 : 7.6) + 8; for (const p of l.sort((a, b) => a.x - b.x)) (p.x < mx - 2 ? links : p.x > mx + 2 ? rechts : links.length <= rechts.length ? links : rechts).push(p);
+    const l = [...da.values()], links = [], rechts = [], breite = Math.max(0, ...l.map(p => p.t.length)) * (klein ? 6.8 : gross ? 11 : 7.6) + (klein ? 14 : 8); for (const p of l.sort((a, b) => a.x - b.x)) (p.x < mx - 2 ? links : p.x > mx + 2 ? rechts : links.length <= rechts.length ? links : rechts).push(p);
     while (links.length > rechts.length + 2) rechts.push(links.pop()); while (rechts.length > links.length + 2) links.push(rechts.shift());
     /* Die Namen stehen nah am Modell, aber nie außerhalb des Bildes */
     let mi = 1e9, ma = -1e9; for (const x of aktiv()) for (const kx of [x.min.x, x.max.x]) for (const kz of [x.min.z, x.max.z]) { v1.set(kx, x.mitte.y, kz).add(x.g.position).project(kam); const X = (v1.x + 1) / 2 * W; mi = Math.min(mi, X); ma = Math.max(ma, X); }

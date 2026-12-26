@@ -21,10 +21,10 @@ const ORGANE = {
   blase: organ("Blase", "die", 0xe3b77e, 0x7c4a22, "feucht", [185, -110, 0]),
 };
 const knochen = (t, a, w, mehr = {}) => ({ t, a, f: K, sch: KT, stoff: "knochen", w, ...mehr });
-const paar = (id, t, a, [x, y, z]) => ({ [id + "_r"]: knochen(t, a, [-x, y, z]), [id + "_l"]: knochen(t, a, [x, y, z]) });
+const paar = (id, t, a, [x, y, z], pl = a === "die" && /knochen$/.test(t)) => ({ [id + "_r"]: knochen(t, a, [-x, y, z], { pl }), [id + "_l"]: knochen(t, a, [x, y, z], { pl }) });
 const KNOCHEN = {
   schaedel: knochen("Schädel", "der", [0, 130, 0], { mit: ["zaehne_o"] }), unterkiefer: knochen("Unterkiefer", "der", [0, 45, 60], { mit: ["zaehne_u"] }),
-  wirbel: knochen("Wirbelsäule", "die", [0, 0, -120]), rippen: knochen("Rippen", "die", [-540, 60, 60], { bogen: 2.5 }), becken: knochen("Becken", "das", [0, -40, 40]),
+  wirbel: knochen("Wirbelsäule", "die", [0, 0, -120]), rippen: knochen("Rippen", "die", [-540, 60, 60], { bogen: 2.5, pl: true }), becken: knochen("Becken", "das", [0, -40, 40]),
   ...paar("schluessel", "Schlüsselbein", "das", [50, 45, 70]), ...paar("schulter", "Schulterblatt", "das", [70, 20, -60]), ...paar("oberarm", "Oberarmknochen", "der", [110, 0, 0]),
   ...paar("elle", "Elle", "die", [130, -50, 0]), ...paar("speiche", "Speiche", "die", [190, -50, 0]), ...paar("hand", "Handknochen", "die", [160, -120, 0]),
   ...paar("oberschenkel", "Oberschenkelknochen", "der", [60, -90, 0]), ...paar("knie", "Kniescheibe", "die", [55, -130, 80]), ...paar("schien", "Schienbein", "das", [55, -170, 0]),

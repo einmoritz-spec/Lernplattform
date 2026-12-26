@@ -48,7 +48,7 @@
 .zl-lade i{width:34px;height:34px;border-radius:50%;border:3px solid #ffffff30;border-top-color:#fff;animation:zl-rund 1s linear infinite}
 @keyframes zl-rund{to{transform:rotate(1turn)}}
 @media (prefers-reduced-motion:reduce){.zl-lade i{animation-duration:4s}}
-@container (max-width:680px){.zl-schilder span{font-size:12px}}
+@container (max-width:680px){.zl-schilder span{font-size:12px;padding:0 4px;border-radius:6px;background:#0a162699}}
 @container (min-width:1500px) and (min-height:800px){.zl-schilder span{font-size:20px}.zl-schalter button{width:54px;height:54px}.zl .z{width:32px;height:32px}.zl-info>div{font-size:18px;max-width:600px}.zl-info p:last-child{font-size:15px}}
 .zl-schilder,.zl-linien{opacity:0}
 .zl.namen .zl-schilder,.zl.namen .zl-linien{opacity:1;transition:opacity .18s}
