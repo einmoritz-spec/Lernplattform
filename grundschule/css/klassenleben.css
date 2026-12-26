@@ -97,9 +97,12 @@ body.kl-pop-offen{overflow:hidden}
 /* Für die Kinder: in Kinderschrift, so wie es an der Tafel erscheint */
 .kl-kinder{margin-bottom:22px;padding:16px 18px 16px;border-radius:14px;background:var(--karte);box-shadow:0 1px 2px rgba(30,38,51,.05),0 4px 16px rgba(30,38,51,.06)}
 .kl-kinder ul{margin:0 0 14px;padding:0;list-style:none;font-family:Andika,Nunito,sans-serif}
+.kl-kinder ol{margin:0 0 14px;padding:0;list-style:none;counter-reset:k;font-family:Andika,Nunito,sans-serif}
 .kl-kinder li{position:relative;padding:6px 0 6px 26px;font-size:16.5px;line-height:1.4;border-bottom:1px dashed var(--linie)}
 .kl-kinder li:last-child{border-bottom:0}
 .kl-kinder li::before{content:"";position:absolute;left:3px;top:.95em;width:11px;height:11px;border-radius:4px;background:var(--w);opacity:.8}
+.kl-kinder ol li{counter-increment:k;padding-left:32px}
+.kl-kinder ol li::before{content:counter(k);left:0;top:7px;width:22px;height:22px;border-radius:50%;opacity:1;color:#fff;font:800 13px/22px Nunito,sans-serif;text-align:center}
 .kl-tafelknopf{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:38px;border:1.5px solid color-mix(in srgb,var(--kl) 35%,var(--linie));border-radius:10px;background:none;font:800 14px Nunito,sans-serif;color:var(--kl);cursor:pointer}
 .kl-tafelknopf:hover{background:color-mix(in srgb,var(--kl) 8%,transparent)}
 .kl-tafelknopf svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -181,3 +184,15 @@ html.gs-dunkel .kl-k{box-shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.
 .kl-wissen{min-height:0;padding-bottom:17px}
 .kl-web{border:0;display:inline-block;vertical-align:-2px}
 :is(.kl-s,.kl-rund,.kl-k [data-tip])[data-tip]:not(:hover):not(:focus-visible)::after{content:none}.kl-k [data-tip]::after{left:auto;right:0;transform:none}.kl-filter .kl-rund[data-tip]::after{left:auto;right:0;transform:none}   /* unsichtbare Hinweise am Rand verbreitern die Seite sonst */
+
+/* Inhalt der Tafelansicht zum Nachlesen, Text zum Vorlesen */
+.kl-ab-brett summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none}
+.kl-ab-brett summary::-webkit-details-marker{display:none}
+.kl-ab-brett summary h3{margin:0}
+.kl-ab-brett summary span{color:var(--hell);font-weight:700;font-size:13px}
+.kl-ab-brett summary::after{content:"";width:8px;height:8px;margin:0 6px 4px auto;border:solid var(--grau);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.kl-ab-brett[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+.kl-ab-brett h4{margin:12px 0 4px;font:800 14px Nunito,sans-serif}
+.kl-ab-brett em{font-style:normal;color:var(--grau)}
+.kl-ab-brett em::before{content:"· "}
+.kl-ab-vorlesen p{font-family:Andika,Nunito,sans-serif;line-height:1.65}

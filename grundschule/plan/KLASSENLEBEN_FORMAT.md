@@ -30,6 +30,9 @@ link: https://… | Linktext         optional
 
 ### So geht's        nummerierte Schritte (Pflicht)
 ### Für die Kinder   kurze Sätze in Kindersprache → Reiter „Regeln“ der Tafelansicht
+                     „1. Satz“ statt „- Satz“, wenn die Reihenfolge zählt; Zeichen davor: „- {pst} Satz“ (Namen: js/kl-figuren.js), bei allen Sätzen oder bei keinem
+### Vorlesen         fertiger Text für die Lehrkraft (Fantasiereise, Reportage, Geschichte), steht nur in der Detailkarte
+### Tafel            Inhalt für das Tafel-Werkzeug (siehe unten), in der Detailkarte unter „Inhalt der Tafelansicht“ zu lesen
 ### Varianten
 ### Tipps
 ### Wozu
@@ -75,16 +78,23 @@ Die Karte zeigt Titel, Satz und kleine Bilder (`bilder/_v/<fach>/exkursion/<id>.
 | `der-reihe-nach` | Zufallsrufer: Wonach stellt sich die Klasse auf? mit Anfang und Ende der Reihe |
 | `platsch` | Vers Kind für Kind, Zahl der Beine verdeckt (antippen löst auf) |
 | `dobble` | Countdown 3–2–1 |
+| `karten` | Kartenstapel ohne Wiederholung aus „### Tafel“, eigene Karten der Lehrkraft, Lösung zum Aufdecken, Uhr |
+| `phasen` | Ablauf in Schritten mit Zeit: `- {zeichen} Titel | kurzer Satz | Minuten` |
+| übrige | `art("schluessel", …)` in `js/kl-tafel-zahlen.js` (Einstiege, Vertretung), `-spiele.js`, `-bewegung.js` (Bewegung, Ruhe, Jahreskreis), `-klasse.js` (Abschluss, Rituale, kooperatives Lernen, Klassenführung), je mit eigener CSS-Datei |
 | `sonnengruss`, `kopf-schultern` | Folgen zum Blättern (Sonnengruß mit Automatik) |
 
 Piktogramme: `js/kl-figuren.js` (eine Figur im Stil von Sport-Piktogrammen, Hände als Umrisszeichnung, Akzent in der Wirkungsfarbe). Neue Bewegungen dort ergänzen und vor dem Push groß und klein per Screenshot prüfen. „Für die Kinder“: kurze Sätze in der Du-Form (Ihr-Form nur, wenn mehrere etwas zusammen tun), Signalwörter fett.
 
-Alle Rufer: automatisch im Takt (4–12 s) mit Restzeit-Ring, Vorlesen mit der Gerätestimme (Lautsprecher oben rechts). Neue Werkzeuge in `modi()` in `js/kl-tafel.js` ergänzen.
+Alle Rufer: automatisch im Takt (4–12 s) mit Restzeit-Ring, Vorlesen mit der Gerätestimme (Lautsprecher oben rechts). Neue Werkzeuge mit `KLTafel.art("schluessel", "Reiter", (e, brett) => modus)` in einer der vier Dateien anlegen. Ein `tafel:` ohne Werkzeug meldet der Build als Fehler.
+
+### Abschnitt „### Tafel“ (seit 26. Dez. 2026)
+Zuerst Einstellungen `name: wert`, dann Karten `- {zeichen} Text | zweite Spalte | dritte`, Gruppen mit `#### Klasse 1–2`. Einstellungen für `karten`: `reiter`, `knopf`, `kopf` (Satz über jeder Karte), `loesung` (Beschriftung zum Aufdecken der zweiten Spalte), `unter: ja` (zweite Spalte gleich zeigen), `geheim: ja` (nur sichtbar, solange „Halten und ansehen“ gedrückt ist), `folge: ja` (nicht mischen), `zeit: 60` (Uhr), `eigene: nein`, `muster` (Beispiel im Feld für eigene Karten).
+Grundsatz: Die Tafel liefert, was die Lehrkraft in dem Moment braucht (Fragen, Wörter, Zeit, Punktestand), nicht nur die Regeln. Haben die Kinder die Augen zu, reicht „Für die Kinder“. Lösungen nachrechnen; keine Fragen, die Kinder bloßstellen.
 
 ## Immer auch im Tafeltool
 
 Jeder Eintrag mit Tafelansicht (eigenes Werkzeug über `tafel:` oder mindestens „Für die Kinder“-Regeln) erscheint automatisch im
-Tafeltool unter „Aktivierung“ (`js/klasse/aktiv.js`) – allein oder als Feld in der Anordnung neben Timer, Ampel usw. In der
+Tafeltool unter „Spiele & mehr“ (`js/klasse/aktiv.js`) – allein oder als Feld in der Anordnung neben Timer, Ampel usw. In der
 Detailkarte legt der Knopf „Ins Tafeltool legen“ den Eintrag direkt dorthin. Die Auswahl wird je Klasse gespeichert.
 Für neue Einträge heißt das: Kinderregeln und, wo es etwas zu zeigen gibt, ein eigenes Tafel-Werkzeug gehören von Anfang an dazu;
 Bilder und Symbole werden so lange nachgebessert, bis Kinder sie ohne Erklärung verstehen. Die Tafelansicht muss auch verkleinert

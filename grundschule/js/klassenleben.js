@@ -137,8 +137,14 @@
     return `<span>Quelle: ${esc(q.text)}</span>`;
   }
   function abschnitt(a) {
-    const art = { "So geht's": "ablauf", "Wozu": "wozu", "Grenzen": "grenzen", "Varianten": "varianten", "Tipps": "tipps" }[a.titel] || "sonst";
+    const art = { "So geht's": "ablauf", "Wozu": "wozu", "Grenzen": "grenzen", "Varianten": "varianten", "Tipps": "tipps", "Vorlesen": "vorlesen" }[a.titel] || "sonst";
     return `<section class="kl-ab kl-ab-${art}"><h3>${esc(a.titel)}</h3>${a.html}</section>`;
+  }
+  /* Karten des Tafel-Werkzeugs zum Nachlesen (### Tafel im Eintrag) – nichts steht nur an der Tafel */
+  function brettHtml(e) {
+    const g = (e.brett?.g || []).filter(x => x.k.length); if (!g.length || e.tafel === "phasen") return "";
+    const n = g.reduce((s, x) => s + x.k.length, 0);
+    return `<details class="kl-ab kl-ab-brett"><summary><h3>Inhalt der Tafelansicht</h3><span>${n}</span></summary>${g.map(x => `${x.n ? `<h4>${esc(x.n)}</h4>` : ""}<ul>${x.k.map(k => `<li>${esc(k.t[0])}${k.t.slice(1).filter(Boolean).map(t => ` <em>${esc(t)}</em>`).join("")}</li>`).join("")}</ul>`).join("")}</details>`;
   }
   function detail(e, neuerEintrag) {
     if (!e) return;
@@ -147,13 +153,13 @@
     const ziel = `#/gestalten/klassenleben/${katId}/${e.id}`;
     if (neuerEintrag && location.hash !== ziel) history.pushState({ kl: 1 }, "", ziel);
     const ab = Object.fromEntries(e.abschnitte.map(a => [a.titel, a]));
-    const links = ["So geht's", "Varianten", "Tipps", "Druckvorlagen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("");
-    const rechts = (e.kinder?.length ? `<section class="kl-kinder"><h3>Für die Kinder</h3><ul>${e.kinder.map(k => `<li>${k}</li>`).join("")}</ul>
+    const links = ["So geht's", "Vorlesen", "Varianten", "Tipps", "Druckvorlagen"].filter(t => ab[t]).map(t => abschnitt(ab[t])).join("") + brettHtml(e);
+    const rechts = (e.kinder?.length ? `<section class="kl-kinder"><h3>Für die Kinder</h3><${e.folge ? "ol" : "ul"}>${e.kinder.map(k => `<li>${k}</li>`).join("")}</${e.folge ? "ol" : "ul"}>
         <button class="kl-tafelknopf" data-tafel>${IC.tafel}An der Tafel zeigen</button>
         ${e.kategorie === "spiele" || (e.auch || []).some(a => a[0] === "spiele") ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: "klspiel", d: { spiele: [e.id] } })}'>${IC.blatt}Anleitung aufs Arbeitsblatt</button>` : ""}
         ${e.blatt ? `<button class="kl-tafelknopf kl-blatt" data-baustein='${JSON.stringify({ typ: e.blatt, d: {} })}'>${IC.blatt}Karten aufs Arbeitsblatt</button>` : ""}</section>` : "")
       + ["Wozu", "Grenzen"].filter(t => e.art !== "wissen" && ab[t]).map(t => abschnitt(ab[t])).join("")
-      + e.abschnitte.filter(a => e.art !== "wissen" && !["So geht's", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
+      + e.abschnitte.filter(a => e.art !== "wissen" && !["So geht's", "Vorlesen", "Varianten", "Tipps", "Druckvorlagen", "Wozu", "Grenzen"].includes(a.titel)).map(abschnitt).join("");
     const wissenL = ["Was die Forschung zeigt", "Darauf kommt es an", "Beispiel"], wl = e.abschnitte.filter(a => wissenL.includes(a.titel)).map(abschnitt).join(""), wr = e.abschnitte.filter(a => !wissenL.includes(a.titel)).map(abschnitt).join("");
     const abc = e.abc ? `<section class="kl-ab kl-abc-liste"><h3>Das ABC</h3><div>${e.abc.map(([b, t], i) => `<span class="c${i % 5}"><b>${b}</b>${esc(t)}</span>`).join("")}</div></section>` : "";
     const el = document.createElement("div");

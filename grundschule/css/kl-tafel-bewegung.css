@@ -1,0 +1,192 @@
+/* Tafel-Werkzeuge „Bewegung und Ruhe“ (js/kl-tafel-bewegung.js) */
+.klb-wort{font:700 13px Nunito,sans-serif;color:var(--hell)}
+.klt .klb-marke{fill:var(--w);stroke:var(--tinte);stroke-width:1.6}
+
+/* ---------- Atmen ---------- */
+.klb-atem{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4vh;width:100%;height:100%;--s:1s}
+.klb-atem-bild{display:flex;align-items:center;justify-content:center;height:min(52vh,70vw)}
+.klt .klb-atem-svg{height:100%;width:auto;aspect-ratio:200/250;overflow:visible;transform:scale(.62);transform-origin:50% 45%;transition:transform var(--s) ease-in-out;stroke:none}
+.klb-atem-svg .klb-ballon,.klb-atem-svg .klb-knoten{fill:var(--w)}
+.klt .klb-atem-svg .klb-schnur{stroke:var(--grau);stroke-width:2.5}
+.klt .klb-atem-svg .klb-glanz{stroke:#fff;stroke-width:10;opacity:.45}
+.klb-atem[data-phase=ein] .klb-atem-svg,.klb-atem[data-phase=halten] .klb-atem-svg{transform:scale(1)}
+.klb-atem[data-phase=aus] .klb-atem-svg{transform:scale(.35) rotate(-14deg)}
+.klb-atem.haende .klb-atem-bild{height:auto;width:min(84vw,96vh);position:relative}
+.klb-atem.haende .klb-atem-bild::before{content:"";position:absolute;left:50%;top:50%;width:62%;aspect-ratio:1;border-radius:50%;background:color-mix(in srgb,var(--w) 17%,transparent);transform:translate(-50%,-50%) scale(.4);transition:transform var(--s) ease-in-out}
+.klb-atem.haende[data-phase=ein] .klb-atem-bild::before{transform:translate(-50%,-50%) scale(1)}
+.klt .klb-haende-svg{position:relative;width:100%;height:auto;aspect-ratio:360/170;animation:klbWenden .45s ease-out}
+@keyframes klbWenden{from{transform:scaleY(.2)}to{transform:none}}
+.klt .klb-haende-svg .klb-innen{stroke:color-mix(in srgb,#e8a87c 55%,var(--karte))}
+.klt .klb-haende-svg .klb-ruecken{stroke:color-mix(in srgb,#e8a87c 85%,var(--karte))}
+.klt .klb-haende-svg .klb-voll{stroke-linejoin:round}
+.klt .klb-haende-svg .klb-linie{stroke:currentColor;stroke-width:2.4;opacity:.6}
+.klt .klb-haende-svg .klb-nagel{fill:#fff;stroke:currentColor;stroke-width:1.8}
+.klb-haende-svg{color:var(--tinte)}
+.klb-atem-wort{font:800 clamp(34px,min(8vw,9vh),110px)/1.1 Nunito,sans-serif;text-align:center}
+.klb-punkte{display:flex;gap:12px}
+.klb-punkte i{width:18px;height:18px;border-radius:50%;background:color-mix(in srgb,var(--w) 18%,transparent)}
+.klb-punkte i.an{background:var(--w)}
+.klb-punkte i.jetzt{box-shadow:inset 0 0 0 4px var(--w)}
+
+/* ---------- Signalwörter ---------- */
+.klb-signale{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:2vw;width:100%;max-width:1500px;padding:2.5vh 3%;box-sizing:border-box}
+.klb-signale button{display:flex;flex-direction:column;align-items:center;gap:1.2vh;padding:3vh 1vw;border:0;border-radius:24px;background:var(--karte);box-shadow:0 4px 20px rgba(30,38,51,.08);color:var(--tinte);cursor:pointer;transition:transform .2s,opacity .2s}
+.klb-signale i{width:min(30vh,17vw);height:min(30vh,17vw)}
+.klb-signale svg{width:100%;height:100%}
+.klb-signale b{font:800 clamp(24px,min(4.4vw,8vh),84px)/1.1 Nunito,sans-serif;color:var(--w)}
+.klb-signale span{font:400 clamp(16px,min(2vw,3.6vh),36px)/1.25 Andika,Nunito,sans-serif;text-align:center}
+.klb-signale.eins button{opacity:.3}
+.klb-signale.eins button.an{opacity:1;transform:scale(1.07);box-shadow:0 0 0 5px var(--w)}
+
+/* ---------- Achterbahn ---------- */
+.klb-achter{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;width:100%;height:100%}
+.klb-station{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:4vw;width:100%}
+.klb-station>svg{width:min(48vh,40vw);height:min(48vh,40vw)}
+.klb-station h2{margin:0;font:800 clamp(34px,min(7.4vw,11vh),120px)/1.05 Nunito,sans-serif;color:var(--w)}
+.klb-station p{margin:.4em 0 0;font:400 clamp(22px,min(3.6vw,5.4vh),60px)/1.25 Andika,Nunito,sans-serif;max-width:14em}
+.klb-station.alle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2vh 2vw;align-content:center;max-width:1200px}
+.klb-station figure{margin:0;display:flex;flex-direction:column;align-items:center}
+.klb-station figure svg{width:min(18vh,18vw);height:min(18vh,18vw)}
+.klb-station figcaption{font:800 clamp(15px,min(2vw,3vh),30px) Nunito,sans-serif;text-align:center}
+.klt .klf .klb-wagen{fill:color-mix(in srgb,var(--w) 32%,var(--karte));stroke:var(--w);stroke-width:3}
+.klt .klf .klb-tunnel{stroke:var(--grau);stroke-width:7}
+.klt .klb-strecke{flex:none;width:100%;max-height:22vh;stroke:none}
+.klt .klb-strecke .klb-gleis{stroke:var(--linie);stroke-width:7}
+.klb-strecke .klb-treffer{fill:transparent;cursor:pointer}
+.klt .klb-strecke .klb-gleis.fertig{stroke:color-mix(in srgb,var(--w) 45%,var(--linie))}
+.klt .klb-strecke .klb-gleis.an{stroke:var(--w)}
+.klb-strecke .klb-berg{fill:var(--grau);opacity:.55;pointer-events:none}
+.klb-strecke .klb-lore{fill:var(--tinte)}
+.klb-strecke .klb-lore[hidden]{display:none}
+
+/* ---------- Körperteil-Schreiben ---------- */
+.klb-schreib{display:flex;align-items:center;justify-content:center;gap:5vw}
+.klb-schreib>svg{width:min(52vh,36vw);height:min(52vh,36vw);color:color-mix(in srgb,var(--hell) 62%,var(--papier));overflow:visible}
+.klb-schreib>div{display:flex;flex-direction:column;gap:2vh;text-align:left;max-width:48vw}
+.klb-schreib span{font:800 clamp(28px,min(4.8vw,8vh),90px)/1.1 Nunito,sans-serif;text-wrap:balance}
+.klb-schreib b{font:800 clamp(34px,min(5.8vw,10vh),110px)/1.1 Nunito,sans-serif;color:var(--w)}
+
+/* ---------- Takt ---------- */
+.klb-takt{display:flex;flex-direction:column;align-items:center;gap:3.4vh;width:100%;padding:2.4vh 1.6vw}
+.klb-beats{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1.8vw;width:100%;max-width:1300px}
+.klb-beat{display:flex;flex-direction:column;align-items:center;gap:1vh;padding:2.6vh 1vw;border-radius:24px;background:var(--karte);box-shadow:0 4px 20px rgba(30,38,51,.08);transition:transform .1s,box-shadow .1s;min-width:0}
+.klb-beat i{width:min(24vh,15vw);height:min(24vh,15vw)}.klb-beat svg{width:100%;height:100%}
+.klb-beat b{font:800 clamp(17px,min(3vw,5vh),52px)/1.1 Nunito,sans-serif}
+.klb-beat span{font:400 clamp(14px,min(2.2vw,3.8vh),40px)/1.2 Andika,Nunito,sans-serif;color:var(--w);text-align:center;min-height:1.2em}
+.klb-beat.an{transform:translateY(-1.6vh) scale(1.05);box-shadow:0 0 0 6px var(--w),0 16px 36px rgba(30,38,51,.18)}
+.klb-takt p{margin:0;font:400 clamp(20px,min(3vw,5vh),50px)/1.3 Andika,Nunito,sans-serif;text-align:center}
+.klb-takt ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0;padding:0;list-style:none;max-width:1200px}
+.klb-takt li{padding:6px 14px;border-radius:99px;background:var(--flaeche);font:400 clamp(14px,min(1.5vw,2.6vh),26px) Andika,Nunito,sans-serif}
+.klb-takt.laeuft ul{visibility:hidden}
+
+/* ---------- Kopf, Schultern, Arme ---------- */
+.klb-ksa{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4vh;width:100%;height:100%}
+.klb-ksa h2{margin:0;font:800 clamp(22px,min(3.2vw,5vh),52px)/1.2 Nunito,sans-serif;text-align:center}
+.klb-ksa-gross{display:flex;align-items:center;justify-content:center;gap:3vw;width:100%}
+.klb-ksa-gross>svg{width:min(46vh,46vw);height:min(46vh,46vw)}
+.klb-ksa-gross p{margin:0;flex:1;display:flex;flex-direction:column;align-items:flex-start;min-width:0;max-width:8em;font-size:clamp(18px,min(4vw,6.6vh),72px)}
+.klb-ksa-gross p.l{align-items:flex-end;color:var(--w)}
+.klb-ksa-gross small{font:700 .55em Nunito,sans-serif;color:var(--grau)}
+.klb-ksa-gross b{font:800 1em/1.1 Nunito,sans-serif}
+.klb-ksa ol{display:flex;gap:1.6vw;margin:0;padding:0;list-style:none}
+.klb-ksa ol button{display:flex;flex-direction:column;align-items:center;padding:8px 14px 4px;border:0;border-radius:16px;background:var(--flaeche);cursor:pointer;color:var(--grau);font:800 14px Nunito,sans-serif}
+.klb-ksa ol button.an{background:var(--karte);box-shadow:0 0 0 4px var(--w);color:var(--tinte)}
+.klb-ksa ol svg{width:min(12vh,18vw);height:min(12vh,18vw)}
+
+/* ---------- Genau so viele ---------- */
+.klb-zahl{display:flex;flex-direction:column;align-items:center;text-align:center}
+.klb-zahl small,.klb-zahl span{font:800 clamp(28px,min(4.6vw,7vh),80px)/1.1 Nunito,sans-serif}
+.klb-zahl b{font:800 clamp(150px,42vh,440px)/1 Nunito,sans-serif;color:var(--w)}
+.klb-zahl p{display:flex;align-items:center;gap:.4em;margin:3vh 0 0;font:400 clamp(20px,min(2.8vw,4.6vh),48px) Andika,Nunito,sans-serif;color:var(--grau)}
+.klb-zahl p svg{width:1.6em;height:1.6em}
+
+/* ---------- Würfel ---------- */
+.klb-wurf{display:flex;flex-direction:column;align-items:center;gap:3.6vh;text-align:center}
+.klb-wurf h2{margin:0;font:800 clamp(26px,min(4vw,6vh),68px)/1.2 Nunito,sans-serif}
+.klb-wurf .reihe{display:flex;gap:4vw}
+.klt .klb-wuerfel{width:min(34vh,36vw);height:min(34vh,36vw);stroke:none;color:var(--tinte)}
+.klb-wuerfel .klb-w-flaeche{fill:var(--karte);stroke:var(--linie);stroke-width:2}
+.klt .klb-wuerfel .klb-w-frage{font:800 62px Nunito,sans-serif;fill:var(--w);stroke:none}
+.klb-wurf .summe{font:800 clamp(34px,min(5vw,8vh),90px) Nunito,sans-serif;color:var(--w)}
+.klb-knoepfe{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px}
+.klb-halten{display:flex;align-items:center;gap:12px;min-height:64px;padding:8px 28px;border:0;border-radius:18px;background:var(--w);color:#fff;font:800 22px Nunito,sans-serif;cursor:pointer;touch-action:none}
+.klt .klb-halten svg{width:38px;height:38px;color:#fff}
+.klb-halten .klf{color:#fff}
+.klb-wurf .klt-aufloesen{height:52px;font-size:17px}
+
+/* ---------- Händewelle ---------- */
+.klb-wellen{display:flex;flex-direction:column;align-items:center;gap:3vh;width:100%;height:100%;justify-content:center}
+.klb-wellen h2{margin:0;font:800 clamp(20px,min(3vw,5vh),48px)/1.25 Nunito,sans-serif;text-align:center;text-wrap:balance}
+.klt .klb-welle{width:min(100%,128vh);height:auto;aspect-ratio:600/290;stroke:none}
+.klt .klb-welle path{fill:none}
+.klt .klb-welle .klb-hand circle{stroke:var(--papier);stroke-width:3;transition:r .15s}
+.klt .klb-welle .klb-hand text{font:800 28px Nunito,sans-serif;fill:#fff;stroke:none}
+.klt .klb-welle .klb-hand.an circle{r:36px;stroke:var(--tinte);stroke-width:7}
+
+/* ---------- Rücken ---------- */
+.klb-rue{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4vh;width:100%;height:100%}
+.klb-rue-mitte{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:4vw;width:100%}
+.klt .klb-ruecken-svg{width:auto;height:min(100%,62vh);max-width:44vw;aspect-ratio:200/214;stroke:none;color:var(--tinte)}
+.klb-ruecken-svg .klb-haut{fill:color-mix(in srgb,var(--hell) 24%,var(--karte))}
+.klb-abdruck ellipse{fill:var(--tinte)}.klt .klb-abdruck path{stroke:var(--tinte);fill:none}
+.klt .klb-ruecken-svg .klb-frage-z{font:800 50px Nunito,sans-serif;fill:var(--w)}
+.klb-rue h2{margin:0;font:800 clamp(30px,min(5.6vw,9vh),96px)/1.1 Nunito,sans-serif;color:var(--w)}
+.klb-rue p{margin:.4em 0 0;max-width:13em;font:400 clamp(20px,min(3.2vw,5vh),54px)/1.3 Andika,Nunito,sans-serif}
+.klb-rue ol{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 1vh;padding:0;list-style:none}
+.klb-rue ol button{display:flex;align-items:center;gap:9px;min-height:44px;padding:6px 16px 6px 8px;border:0;border-radius:99px;background:var(--flaeche);font:700 clamp(14px,1.3vw,22px) Nunito,sans-serif;color:var(--grau);cursor:pointer}
+.klb-rue ol b{width:1.6em;height:1.6em;border-radius:50%;display:grid;place-items:center;background:var(--karte)}
+.klb-rue ol button.an{background:var(--w);color:#fff}.klb-rue ol button.an b{color:var(--w)}
+.klb-rue ol button.fertig{opacity:.55}
+.klb-runter{animation:klbRunter 2.4s ease-in-out infinite}
+@keyframes klbRunter{0%{transform:translateY(0);opacity:1}75%{transform:translateY(62px);opacity:1}100%{transform:translateY(68px);opacity:0}}
+.klb-dreht{animation:klbDreht 2.2s linear infinite}
+@keyframes klbDreht{to{transform:rotate(360deg)}}
+.klb-wackel{animation:klbWackel .5s ease-in-out infinite alternate}
+@keyframes klbWackel{from{transform:translate(-3px,-3px)}to{transform:translate(3px,3px)}}
+.klb-quer{animation:klbQuer 1.6s ease-in-out infinite alternate}
+@keyframes klbQuer{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+.klb-puls{animation:klbPuls 1.8s ease-in-out infinite alternate}
+@keyframes klbPuls{from{opacity:1}to{opacity:.45}}
+.klb-tropf{fill:var(--w);animation:klbTropf 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes klbTropf{0%,100%{opacity:.15;transform:scale(.6)}35%{opacity:1;transform:scale(1.15)}}
+
+/* ---------- Karneval der Tiere ---------- */
+.klb-karn{display:flex;flex-direction:column;align-items:center;gap:3vh;width:100%;max-width:1300px}
+.klb-karn h2{margin:0;font:800 clamp(24px,min(3.4vw,6vh),58px) Nunito,sans-serif;color:var(--w)}
+.klb-karn>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.8vh 1.4vw;width:100%}
+.klb-karn button{min-height:max(64px,15vh);padding:6px;border:0;border-radius:20px;background:var(--karte);box-shadow:0 3px 16px rgba(30,38,51,.08);color:var(--tinte);font:700 clamp(17px,min(2.5vw,4.6vh),44px)/1.15 Andika,Nunito,sans-serif;cursor:pointer;hyphens:auto}
+.klb-karn button.war{background:color-mix(in srgb,var(--w) 14%,var(--karte));color:var(--grau)}
+.klb-karn-loes{display:flex;flex-direction:column;align-items:center;gap:3vh;border:0;background:none;color:var(--tinte);cursor:pointer;text-align:center;animation:kltRuf .3s ease-out}
+.klb-karn-loes small{font:800 clamp(18px,2.2vw,34px) Nunito,sans-serif;color:var(--grau)}
+.klb-karn-loes b{font:800 clamp(44px,min(9vw,16vh),170px)/1.05 Nunito,sans-serif;color:var(--w)}
+.klb-karn-loes span{display:block;max-width:22em;text-wrap:balance;font:400 clamp(22px,min(3.4vw,5.6vh),56px)/1.3 Andika,Nunito,sans-serif}
+.klb-karn-loes span svg{display:inline-block;vertical-align:-.3em;margin-right:.4em;width:1.3em;height:1.3em}
+.klb-karn-loes em{font:400 clamp(18px,min(2.6vw,4.4vh),44px)/1.3 Andika,Nunito,sans-serif;font-style:normal;color:var(--grau)}
+
+/* ---------- Lärmprotokoll ---------- */
+.klb-laerm{display:flex;flex-direction:column;align-items:center;gap:2.4vh;width:100%;max-width:1300px}
+.klb-laerm h2{margin:0;font:800 clamp(24px,min(3.4vw,6vh),56px) Nunito,sans-serif}
+.klb-laerm .klb-raster{display:grid;grid-template-columns:auto repeat(var(--n),minmax(0,1fr));gap:6px 10px;width:100%;align-items:center}
+.klb-laerm .stufe{font:700 clamp(12px,min(1.8vw,3vh),30px) Nunito,sans-serif;color:var(--grau);text-align:right;white-space:nowrap}
+.klb-laerm button{height:max(44px,9vh);border:0;border-radius:10px;background:color-mix(in srgb,var(--f) 11%,var(--karte));cursor:pointer}
+.klb-laerm button.voll{background:var(--f)}
+.klb-laerm .phase{align-self:start;font:700 clamp(12px,min(1.6vw,2.8vh),28px)/1.2 Andika,Nunito,sans-serif;text-align:center;overflow-wrap:anywhere;hyphens:auto}
+
+/* ---------- schmale Fenster ---------- */
+@media (max-width:900px) and (orientation:portrait){
+  .klb-station,.klb-rue-mitte,.klb-schreib{flex-direction:column;text-align:center;gap:2vh}
+  .klb-schreib>div{text-align:center;max-width:92vw}
+  .klb-schreib>svg{width:min(34vh,70vw);height:min(34vh,70vw)}
+  .klb-station>svg{width:min(36vh,70vw);height:min(36vh,70vw)}
+  .klb-station.alle{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:center}
+  .klt .klb-ruecken-svg{height:min(36vh,80vw);max-width:90vw}
+  .klb-signale{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .klb-signale i{width:min(16vh,32vw);height:min(16vh,32vw)}
+  .klb-beats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .klb-beat i{width:min(14vh,28vw);height:min(14vh,28vw)}
+  .klb-karn>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .klb-karn button{min-height:max(52px,8vh)}
+  .klb-ksa-gross>svg{width:min(34vh,44vw);height:min(34vh,44vw)}
+  .klb-ksa-gross{gap:1vw}
+  .klb-rue ol span{display:none}.klb-rue ol button{padding:6px}.klb-rue ol button.an span{display:inline;padding-right:8px}
+}

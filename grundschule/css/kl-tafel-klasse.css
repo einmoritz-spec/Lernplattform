@@ -1,0 +1,225 @@
+/* Tafel-Werkzeuge aus js/kl-tafel-klasse.js (Rituale, Rückmeldung, Abläufe) */
+.klt{--kk-haut:#ffe1c4}
+html.gs-dunkel .klt{--kk-haut:#8a6a52}
+.klt svg.kk-bunt{fill:none;stroke:none;stroke-width:0}
+.klt svg.kk-bunt text{stroke:none}
+.kk-gr,.kk-sub,.kk-satz-leiste{display:contents}
+.klt-buehne h2{text-wrap:balance}
+
+/* Satzkarten */
+.kk-saetze{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;gap:2vh;padding:1vh 0;box-sizing:border-box}
+.kk-saetze>h2{margin:0;flex:none;font:800 clamp(24px,3vw,48px)/1.15 Nunito,sans-serif;text-align:center;color:var(--w)}
+.kk-saetze-box{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kk-saetze-box .klt-fit{width:100%;max-height:none;animation:none}
+.kk-raster{display:grid;grid-template-columns:repeat(var(--s),minmax(0,1fr));gap:.5em;width:100%}
+.kk-satz{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.2em .5em;min-height:2.6em;padding:.45em .7em;border:0;border-radius:.5em;background:var(--karte);box-shadow:0 3px 16px rgba(30,38,51,.08);font:400 1em/1.3 Andika,Nunito,sans-serif;color:var(--tinte);cursor:pointer;text-align:center}
+.kk-satz i{width:1.5em;height:1.5em;flex:none}.kk-satz i svg{width:100%;height:100%}
+.kk-satz span{text-wrap:balance}
+.kk-satz small{width:100%;font-size:.6em;color:var(--grau);text-wrap:balance}
+.eine .kk-satz{min-height:3.6em;width:min(100%,14em);margin:0 auto}
+
+/* Gegenstände */
+.kk-dinge{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6vw;width:100%;max-width:1500px}
+.kk-ding{display:flex;flex-direction:column;align-items:center;gap:1.4vh;padding:3vh 1vw;border:0;border-radius:24px;background:var(--karte);box-shadow:0 4px 20px rgba(30,38,51,.08);color:var(--tinte);cursor:pointer}
+.kk-ding svg{width:min(26vh,17vw);height:min(26vh,17vw)}
+.kk-ding b{font:800 clamp(16px,1.8vw,30px) Nunito,sans-serif;color:var(--grau)}
+.kk-ding span{font:400 clamp(18px,2.2vw,38px)/1.3 Andika,Nunito,sans-serif;text-wrap:balance}
+.kk-dinge.eine{grid-template-columns:1fr;max-width:900px}
+.eine .kk-ding svg{width:min(42vh,60vw);height:min(42vh,60vw)}.eine .kk-ding span{font-size:clamp(30px,4.6vw,80px)}
+
+/* Hand */
+.kk-hand{position:relative;width:min(92vw,120vh);aspect-ratio:1000/620;container-type:inline-size}
+.kk-hand>svg{position:absolute;left:31%;top:2%;width:38%;height:96%}
+.kk-finger{cursor:pointer}
+.kk-fl{position:absolute;width:30%;padding:1cqw 1.4cqw;border:0;border-radius:1.6cqw;background:var(--karte);box-shadow:0 3px 14px rgba(30,38,51,.09);font:400 2.4cqw/1.3 Andika,Nunito,sans-serif;color:var(--tinte);cursor:pointer;text-wrap:balance}
+.kk-fl small{display:block;font:800 1.6cqw Nunito,sans-serif;color:var(--w)}
+.kk-fl.f0{left:1%;top:54%}.kk-fl.f1{left:4%;top:13%}.kk-fl.f2{left:65%;top:0}.kk-fl.f3{left:69%;top:25%}.kk-fl.f4{left:69%;top:51%}
+.kk-hand-eine{display:flex;align-items:center;gap:5vw;width:100%;justify-content:center}
+.kk-hand-eine button{border:0;background:none;padding:0;cursor:pointer}
+.kk-hand-eine svg{width:min(36vw,62vh);height:min(37.8vw,65vh)}
+.kk-hand-eine div{max-width:44vw}
+.kk-hand-eine small{display:block;font:800 clamp(18px,2.4vw,40px) Nunito,sans-serif;color:var(--w)}
+.kk-hand-eine b{font:700 clamp(30px,5vw,88px)/1.2 Andika,Nunito,sans-serif}
+
+/* Zielscheibe */
+.kk-ziel{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;container-type:size}
+.klt svg.kk-scheibe{width:min(62cqw,96cqh);height:min(62cqw,96cqh);cursor:crosshair;touch-action:manipulation}
+.klt .kk-scheibe circle{stroke:var(--tinte);stroke-width:2;fill:var(--karte)}
+.klt .kk-scheibe circle.r1{fill:color-mix(in srgb,var(--w) 16%,var(--karte))}
+.klt .kk-scheibe line{stroke:var(--tinte);stroke-width:2}
+.klt .kk-scheibe text{font:800 24px Nunito,sans-serif;fill:var(--grau);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.klt .kk-scheibe circle.p{fill:var(--w);stroke:var(--karte);stroke-width:3}
+.kk-aussage{position:absolute;max-width:calc((100cqw - min(62cqw,96cqh)*.78)/2);font:400 clamp(15px,2.1cqw,34px)/1.3 Andika,Nunito,sans-serif;text-wrap:balance}
+.kk-aussage.l{left:0;text-align:left}.kk-aussage.r{right:0;text-align:right}
+.kk-aussage.o{top:6%}.kk-aussage.u{bottom:6%}.kk-aussage.mm{top:45%}
+.kk-aussage.m{left:0;right:auto;text-align:left}
+.kk-aussage.m.u{left:auto;right:0;text-align:right}
+
+/* Seil */
+.kk-seil{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vh}
+.kk-seil h2{margin:0;text-align:center;font:700 clamp(28px,4.4vw,72px)/1.2 Andika,Nunito,sans-serif}
+.kk-seil-feld{position:relative;width:100%;height:34vh;cursor:crosshair;touch-action:manipulation}
+.kk-seil-feld svg{position:absolute;inset:0;width:100%;height:100%}
+.klt .kk-seil-feld path{vector-effect:non-scaling-stroke;fill:none;stroke-linecap:round}
+.klt .kk-seil-feld .tau{stroke:#c19a5b;stroke-width:18px}
+.klt .kk-seil-feld .drall{stroke:#8d6c37;stroke-width:16px;stroke-dasharray:2 16;stroke-linecap:butt}
+.kk-seil-feld i{position:absolute;width:min(4.2vh,5vw);aspect-ratio:1;margin:min(-2.1vh,-2.5vw) 0 0 min(-2.1vh,-2.5vw);border-radius:46% 54% 50% 50%;background:var(--w);box-shadow:0 0 0 3px var(--karte),0 4px 10px rgba(30,38,51,.3);pointer-events:none}
+.kk-enden{display:flex;justify-content:space-between;gap:4vw;width:100%}
+.kk-enden p{margin:0;max-width:40%;font:400 clamp(17px,2.2vw,36px)/1.3 Andika,Nunito,sans-serif}
+.kk-enden p+p{text-align:right}
+
+/* Wetter */
+.kk-wetter{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3vh}
+.kk-wetter h2,.kk-sonne h2,.kk-mehr h2,.kk-aemter h2{margin:0;text-align:center;font:800 clamp(26px,3.4vw,56px)/1.15 Nunito,sans-serif}
+.kk-wetter-reihe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2vw;width:100%}
+.kk-wetter-reihe button{display:flex;flex-direction:column;align-items:center;gap:.8vh;padding:2vh .4vw;min-height:36vh;border:0;border-radius:22px;background:var(--karte);box-shadow:0 4px 18px rgba(30,38,51,.08);color:var(--tinte);cursor:pointer}
+.kk-wetter-reihe svg{width:min(18vh,15vw);height:min(18vh,15vw)}
+.kk-wetter-reihe b{font:800 clamp(13px,1.6vw,28px) Nunito,sans-serif}
+.kk-wetter-reihe em{font:800 clamp(24px,3.4vw,56px)/1.1 Nunito,sans-serif;font-style:normal;color:var(--w);min-height:1.1em}
+.kk-wetter-reihe span{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.kk-wetter-reihe i{font:400 clamp(11px,1.1vw,19px) Andika,Nunito,sans-serif;font-style:normal;padding:0 .45em;border-radius:99px;background:var(--flaeche)}
+.kk-namen{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-height:22vh;overflow:auto}
+.kk-namen button{min-height:44px;padding:0 14px;border:0;border-radius:99px;background:var(--flaeche);font:400 clamp(15px,1.3vw,22px) Andika,Nunito,sans-serif;color:var(--tinte);cursor:pointer}
+.kk-namen button.an{background:var(--w);color:#fff}
+
+/* Stimmungssonne */
+.kk-sonne{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;gap:1.4vh;padding:1vh 0;box-sizing:border-box}
+.klt svg.kk-kreis{flex:1;min-height:0;width:100%}
+.klt .kk-kreis .s{stroke:var(--tinte);stroke-width:2;cursor:pointer}
+.klt .kk-kreis g path{stroke:#f0a500}
+.kk-farben{display:flex;flex-wrap:wrap;justify-content:center;gap:1vw}
+.kk-farben button{width:clamp(46px,min(5.4vw,8vh),84px);aspect-ratio:1;border:0;border-radius:50%;background:var(--f);box-shadow:0 0 0 2px var(--linie),0 4px 10px rgba(30,38,51,.14);cursor:pointer}
+
+/* Daumen */
+.kk-daumen{display:flex;flex-direction:column;align-items:center;gap:6vh;text-align:center}
+.kk-daumen h2{margin:0;font:700 clamp(30px,5vw,84px)/1.22 Andika,Nunito,sans-serif;max-width:17em}
+.kk-daumen>div{display:flex;justify-content:center;gap:6vw}
+.kk-daumen p{margin:0;display:flex;flex-direction:column;align-items:center;gap:1vh}
+.klt .kk-daumen svg{width:min(20vh,22vw);height:min(20vh,22vw);color:var(--f)}
+.kk-daumen b{font:800 clamp(16px,2.2vw,36px) Nunito,sans-serif}
+
+/* Drei, zwei, eins */
+.kk-drei{display:flex;flex-direction:column;align-items:flex-start;gap:4vh}
+.kk-drei p{margin:0;display:flex;align-items:center;gap:3vw}
+.kk-drei p>b{flex:none;width:1.25em;text-align:center;font:800 clamp(64px,min(17vh,13vw),200px)/1 Nunito,sans-serif;color:var(--w)}
+.kk-drei span{font:400 clamp(24px,3.8vw,64px)/1.25 Andika,Nunito,sans-serif}
+.kk-drei .klt-uhr{align-self:center}
+
+/* Wörter */
+.kk-woerter{width:100%;display:flex;flex-direction:column;align-items:center;gap:5vh}
+.kk-woerter h2{margin:0;text-align:center;font:800 clamp(24px,3.2vw,52px)/1.2 Nunito,sans-serif;color:var(--w)}
+.kk-woerter>div:not(.klt-uhr){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3vh 2vw;width:100%;container-type:inline-size}
+.kk-woerter.n1>div:not(.klt-uhr){grid-template-columns:1fr}
+.kk-woerter input{min-width:0;height:2.2em;box-sizing:border-box;border:0;border-radius:.35em;outline:0;background:var(--karte);box-shadow:0 4px 18px rgba(30,38,51,.08);text-align:center;font:700 min(9vh,calc(72cqw / var(--l,9))) Andika,Nunito,sans-serif;color:var(--tinte);padding:0 .3em;user-select:text}
+.kk-woerter.n1 input{font-size:min(11vh,calc(150cqw / var(--l,14)))}
+.kk-woerter input:focus{box-shadow:inset 0 0 0 3px var(--w)}
+.kk-woerter input::placeholder{color:var(--hell);opacity:.55}
+.kk-woerter .klt-uhr{height:clamp(56px,14vh,150px);border-radius:24px}
+.kk-woerter .klt-uhr b{font-size:clamp(30px,9vh,100px)}
+
+/* Checkliste */
+.kk-check{width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kk-check .klt-fit{display:flex;flex-direction:column;align-items:stretch;gap:.35em;max-height:none;max-width:min(100%,24em);animation:none}
+.kk-check h2{margin:0 0 .2em;font:800 1.2em Nunito,sans-serif;text-align:center}
+.kk-check button{display:flex;align-items:center;gap:.6em;min-height:44px;padding:.25em .7em;border:0;border-radius:.45em;background:var(--karte);box-shadow:0 2px 12px rgba(30,38,51,.07);font:400 1em/1.3 Andika,Nunito,sans-serif;color:var(--tinte);text-align:left;cursor:pointer}
+.kk-check em{flex:none;width:1.3em;height:1.3em;border-radius:.3em;box-shadow:inset 0 0 0 .1em var(--grau);display:grid;place-items:center}
+.klt .kk-check em svg{width:1em;height:1em;stroke-width:3.4;opacity:0;color:#fff}
+.kk-check button.an em{background:var(--w);box-shadow:none}.klt .kk-check button.an em svg{opacity:1}
+.kk-check button.an span{color:var(--grau);text-decoration:line-through;text-decoration-thickness:.07em}
+.kk-check i{flex:none;width:1.4em;height:1.4em}.kk-check i svg{width:100%;height:100%}
+
+/* Ämter */
+.kk-aemter{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;gap:2.4vh;padding:1vh 0;box-sizing:border-box}
+.kk-aemter-box{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kk-aemter-box .klt-fit{width:100%;max-height:none;animation:none}
+.kk-aemter-raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4em,1fr));gap:.5em}
+.kk-aemter-raster button{display:flex;flex-direction:column;align-items:center;gap:.15em;padding:.55em .3em;border:0;border-radius:.5em;background:var(--karte);box-shadow:0 3px 14px rgba(30,38,51,.08);color:var(--tinte);font:400 1em/1.25 Andika,Nunito,sans-serif;cursor:pointer}
+.kk-aemter-raster i{width:2em;height:2em}.kk-aemter-raster i svg{width:100%;height:100%}
+.kk-aemter-raster b{font:800 .9em Nunito,sans-serif;color:var(--w);hyphens:auto}
+
+/* Regel der Woche */
+.kk-regel{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4vh;text-align:center}
+.kk-regel small{font:800 clamp(20px,2.6vw,42px) Nunito,sans-serif;color:var(--w)}
+.kk-regel-box{width:100%;height:36vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kk-regel-box .klt-fit{max-width:13em;max-height:none;font-family:Andika,Nunito,sans-serif;font-weight:700;line-height:1.25;text-wrap:balance}
+.kk-regel h3{margin:0;font:800 clamp(20px,2.4vw,38px) Nunito,sans-serif;color:var(--grau)}
+.kk-regel .kk-daumen svg{width:min(13vh,18vw);height:min(13vh,18vw)}
+
+/* Leiter */
+.kk-leiter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:1vw;width:100%;height:100%;padding:2vh 0;box-sizing:border-box}
+.kk-leiter button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:1.6vh;height:calc(52% + var(--n) * 16%);padding:2.4vh .8vw;border:0;border-radius:22px 22px 8px 8px;background:color-mix(in srgb,var(--w) calc(9% + var(--n) * 7%),var(--karte));color:var(--tinte);cursor:pointer;transition:opacity .2s}
+.kk-leiter button.aus{opacity:.35}.kk-leiter button.an{box-shadow:inset 0 0 0 4px var(--w)}
+.kk-leiter b{display:grid;place-items:center;width:1.6em;height:1.6em;flex:none;border-radius:50%;background:var(--w);color:#fff;font:800 clamp(20px,2.6vw,44px)/1 Nunito,sans-serif}
+.kk-leiter i{flex:none;width:min(10vh,9vw);height:min(10vh,9vw)}.kk-leiter i svg{width:100%;height:100%}
+.kk-leiter i.karte{width:min(7.4vh,7vw);border-radius:10px;box-shadow:0 4px 10px rgba(30,38,51,.25);transform:rotate(6deg)}
+.kk-leiter i.gelb{background:#f5c400}.kk-leiter i.rot{background:#d9363e}
+.kk-leiter strong{font:800 clamp(16px,2vw,34px)/1.2 Nunito,sans-serif;text-align:center;hyphens:auto}
+.kk-leiter span{font:400 clamp(14px,1.6vw,27px)/1.35 Andika,Nunito,sans-serif;text-align:center}
+
+/* Bereit für den Tag */
+.kk-bereit{display:flex;align-items:center;justify-content:center;gap:5vw;width:100%}
+.kk-bereit svg{width:min(46vw,88vh);height:min(39.7vw,76vh);flex:none}
+.kk-bereit>div{min-width:0;max-width:40vw}
+.kk-bereit p{margin:0 0 .5em;font:400 clamp(24px,3vw,52px)/1.3 Andika,Nunito,sans-serif}
+.kk-bereit b{display:block;font:800 clamp(26px,3.6vw,64px)/1.2 Nunito,sans-serif;color:var(--w)}
+
+/* Merkmal */
+.kk-mehr{display:flex;flex-direction:column;align-items:center;gap:5vh;width:100%;text-align:center}
+.kk-mehr>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6vw;width:100%}
+.kk-mehr button{display:flex;flex-direction:column;align-items:center;gap:1.4vh;padding:3vh 1vw;border:0;border-radius:24px;background:var(--karte);box-shadow:0 4px 20px rgba(30,38,51,.08);color:var(--tinte);cursor:pointer}
+.kk-mehr svg{width:min(20vh,16vw);height:min(20vh,16vw)}
+.kk-mehr button b{font:800 clamp(18px,2.4vw,40px) Nunito,sans-serif}
+.kk-mehr button span{font:400 clamp(14px,1.5vw,26px) Andika,Nunito,sans-serif;color:var(--grau)}
+.kk-mehr.eins{gap:3vh}.kk-mehr.eins svg{width:min(34vh,50vw);height:min(34vh,50vw)}
+.kk-mehr.eins h2{font-size:clamp(34px,5.6vw,96px)}.kk-mehr em{font-style:normal;color:var(--w)}
+.kk-mehr p{margin:0;font:400 clamp(24px,3.4vw,56px) Andika,Nunito,sans-serif}
+
+/* Kugellager */
+.kk-kugel{display:flex;align-items:center;justify-content:center;gap:4vw;width:100%;height:100%}
+.kk-kugel>svg{flex:none;width:min(44vw,76vh);height:min(44vw,76vh)}
+.klt .kk-kugel .aussen{transition:transform 1.2s ease-in-out}
+.klt .kk-kugel circle,.klt .kk-kugel svg path{fill:color-mix(in srgb,var(--hell) 35%,var(--karte))}
+.klt .kk-kugel text{font:800 20px Nunito,sans-serif;fill:var(--tinte);text-anchor:middle;dominant-baseline:central}
+.klt .kk-kugel.innen .i,.klt .kk-kugel.aussen .a,.klt .kk-kugel.weiter .a{fill:var(--w)}
+.klt .kk-kugel.innen .i+text,.klt .kk-kugel.aussen .a+text,.klt .kk-kugel.weiter .a+text{fill:#fff}
+.klt .kk-kugel svg path.pf{fill:none;stroke:var(--tinte);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.klt .kk-kugel>svg g.aussen{fill:none}
+.kk-kugel-text{display:flex;flex-direction:column;gap:2.4vh;max-width:42vw}
+.kk-kugel-text small{font:800 clamp(20px,2.6vw,42px)/1.25 Nunito,sans-serif;color:var(--w)}
+.kk-kugel-text h2{margin:0;font:700 clamp(28px,4vw,68px)/1.22 Andika,Nunito,sans-serif}
+.kk-kugel-text p{margin:0;font:400 clamp(17px,2vw,32px)/1.35 Andika,Nunito,sans-serif;color:var(--grau)}
+.kk-kugel-text .klt-uhr{width:100%}
+
+/* Placemat-Plakat */
+.kk-plakat{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.kk-plakat svg{width:100%;height:100%;max-height:74vh}
+.klt .kk-plakat rect,.klt .kk-plakat path{fill:var(--karte);stroke:var(--tinte);stroke-width:3;stroke-linejoin:round}
+.klt .kk-plakat path:not(.mitte){fill:none}
+.klt .kk-plakat .mitte{fill:color-mix(in srgb,var(--w) 18%,var(--karte))}
+.klt .kk-plakat .t{font:800 26px Nunito,sans-serif;fill:var(--tinte);text-anchor:middle}
+.klt .kk-plakat .kind circle{fill:var(--w)}
+.klt .kk-plakat .kind text{font:800 24px Nunito,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central}
+
+@media (orientation:portrait){
+  .kk-dinge{grid-template-columns:repeat(2,minmax(0,1fr))}.kk-dinge.eine{grid-template-columns:1fr}
+  .kk-ding svg{width:min(18vh,32vw);height:min(18vh,32vw)}.kk-ding span{font-size:clamp(16px,3.6vw,34px)}
+  .kk-hand{width:96vw;aspect-ratio:auto;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .kk-hand>svg{position:static;width:min(56vw,30vh);height:min(59vw,31.5vh)}
+  .kk-fl{position:static;width:100%;font-size:clamp(16px,4cqw,30px);min-height:44px}.kk-fl small{font-size:.65em}
+  .kk-hand-eine{flex-direction:column;text-align:center}.kk-hand-eine div{max-width:90vw}.kk-hand-eine svg{width:min(70vw,42vh);height:min(73.5vw,44vh)}
+  .klt svg.kk-scheibe{width:min(96cqw,56cqh);height:min(96cqw,56cqh)}
+  .kk-aussage{max-width:46cqw}.kk-aussage.o,.kk-aussage.m{top:2%}.kk-aussage.u{bottom:2%}
+  .kk-enden p{max-width:46%}
+  .kk-wetter-reihe{grid-template-columns:repeat(2,minmax(0,1fr))}.kk-wetter-reihe button{min-height:0;padding:1vh}.kk-wetter-reihe svg{width:min(9vh,24vw);height:min(9vh,24vw)}
+  .kk-raster{grid-template-columns:1fr}
+  .kk-drei p{gap:5vw}.kk-drei span{font-size:clamp(20px,5.4vw,44px)}
+  .kk-woerter>div:not(.klt-uhr){grid-template-columns:1fr}
+  .kk-mehr>div{grid-template-columns:repeat(2,minmax(0,1fr))}.kk-mehr svg{width:min(14vh,30vw);height:min(14vh,30vw)}
+  .kk-leiter{grid-template-columns:1fr;align-content:center;height:100%;gap:1.4vh}
+  .kk-leiter button{order:calc(3 - var(--n));height:auto;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;width:calc(70% + var(--n) * 10%);border-radius:16px;gap:6px 12px;text-align:left;padding:1.4vh 3vw}
+  .kk-leiter strong,.kk-leiter span{text-align:left}.kk-leiter span{width:100%}.kk-leiter i{width:6vh;height:6vh}.kk-leiter i.karte{width:4.4vh}
+  .kk-bereit{flex-direction:column;text-align:center}.kk-bereit>div{max-width:92vw}.kk-bereit svg{width:min(90vw,50vh);height:min(78vw,43vh)}
+  .kk-kugel{flex-direction:column;justify-content:center;gap:2vh;text-align:center}.kk-kugel>svg{width:min(90vw,42vh);height:min(90vw,42vh)}.kk-kugel-text{max-width:92vw;gap:1.2vh}
+  .kk-daumen>div{gap:4vw}
+}
+@media (orientation:portrait) and (max-width:760px){.kk-aussage{font-size:15px}}

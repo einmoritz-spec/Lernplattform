@@ -13,7 +13,8 @@
     links: ic('<path d="M15 6l-6 6 6 6"/>'), rechts: ic('<path d="M9 6l6 6-6 6"/>'),
     play: ic('<path d="M8 5.5v13l10.5-6.5z"/>'), pause: ic('<path d="M8 5v14M16 5v14"/>'),
     ton: ic('<path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
-    weiter: ic('<path d="M5 12h12M13 7l5 5-5 5"/>'),
+    weiter: ic('<path d="M5 12h12M13 7l5 5-5 5"/>'), minus: ic('<path d="M6 12h12"/>'), plus: ic('<path d="M12 6v12M6 12h12"/>'),
+    stift: ic('<path d="M5 19l1-4L16.5 4.5a2 2 0 0 1 3 3L9 18z"/>'), uhr: ic('<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 1.5M9.5 2.5h5"/>'), neu: ic('<path d="M19 8a8 8 0 1 0 1 5M19.5 3.5V8H15"/>'),
     ohr: ic('<path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a2.5 2.5 0 0 1-5 0"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1.2 1.6-1.6 2.6"/>'),
   };
 
@@ -65,14 +66,14 @@
     };
   }
   /* Zufallsrufer: erzeugt Rufe, auf Wunsch automatisch im Takt, mit Sprachausgabe */
-  function rufer(gen, { takte = [4, 6, 8, 12], takt = 6, extra = "", nachZeigen } = {}) {
+  function rufer(gen, { takte = [4, 6, 8, 12], takt = 6, extra = "", nachZeigen, knopf = "Nächster Ruf" } = {}) {
     let lauf = false, t = 0, rest = 0, letzter = null;
     takt = lsGet("takt." + S.e.id, takt);
     const R = {
       steuer: () => `${extra}<button class="klt-k" data-lauf data-tip="Automatisch rufen">${I.play}</button>
         <span class="klt-takte">${takte.map(s => `<button class="klt-chip${s === takt ? " an" : ""}" data-takt="${s}">${s} s</button>`).join("")}</span>
-        <button class="knopf primaer klt-naechst" data-naechst>${I.weiter}Nächster Ruf</button>`,
-      zeige(b) { if (!letzter) b.innerHTML = `<div class="klt-start"><button class="klt-gross" data-naechst>${I.play}Los geht's</button><small>Leertaste: nächster Ruf</small></div>`; else malen(b); },
+        <button class="knopf primaer klt-naechst" data-naechst>${I.weiter}${knopf}</button>`,
+      zeige(b) { if (!letzter) start(b, S.e); else malen(b); },
       weiter(b) { letzter = gen(letzter); rest = takt; malen(b); sprich(letzter.sprich); },
       lauf(b) {
         lauf = !lauf; clearInterval(t); const k = $("[data-lauf]", S.el); if (k) { k.classList.toggle("an", lauf); k.innerHTML = lauf ? I.pause : I.play; }
@@ -345,7 +346,7 @@
     let t = 0;
     const M = {
       steuer: () => `<button class="knopf primaer klt-naechst" data-naechst>${I.play}3 – 2 – 1</button>`,
-      zeige(b) { b.innerHTML = `<div class="klt-start"><button class="klt-gross" data-naechst>${I.play}3 – 2 – 1</button><small>Leertaste: Countdown</small></div>`; },
+      zeige(b) { start(b, S.e, "3 – 2 – 1"); },
       weiter(b) {
         clearTimeout(t); let n = 3;
         const schritt = () => { b.innerHTML = `<div class="klt-count${n ? "" : " los"}">${n || esc(wort)}</div>`; sprich(n ? String(n) : wort); if (n-- > 0) t = setTimeout(schritt, 900); };
@@ -364,14 +365,129 @@
   const KSA = [["Stufe 1", "Beide Hände gleichzeitig."], ["Stufe 2", "Die linke Hand ist einen Schritt voraus."], ["Stufe 3", "Wie Stufe 2 – und dazu im Takt gehen."]];
   const KSA_BILD = [["kopfHaende", "Kopf"], ["schultern", "Schultern"], ["armeSeite", "Arme zur Seite"]];
 
-  /* Regel-Folien: zu typischen Anweisungen ein kleines Zeichen statt des Punkts (erste passende Regel gewinnt) */
-  const REGEL_BILDER = [[/Augen zu|schließe die Augen/i, "augeZu"], [/niemand spricht|nicht gesprochen|ohne worte|nicht verraten|verrate nicht|nichts verraten|ganz still|ganz leise|suche ganz leise/i, "pst"],
-    [/Stopp/, "stopp"], [/Hand hoch/i, "melden"], [/zu zweit|gegenüber|anderes Kind|andere Kind/i, "zwei"], [/\bhör|\bhörst/i, "ohr"], [/setz dich|hinsetzen/i, "sitzen"],
-    [/klatsch/i, "klatschen"], [/spring|hüpf/i, "D"], [/dreh dich/i, "drehen"], [/tanz/i, "C"], [/schau|such|finde|spüre, wo/i, "auge"]];
-  function regelBild(html) {
-    const text = html.replace(/<[^>]+>/g, ""), F = KLFig.F;
-    for (const [re, k] of REGEL_BILDER) if (re.test(text)) return F.regel[k] || F.abc[k] || F[k];
-    return "";
+  /* Piktogramm nach Namen („{pst}“ in den Einträgen): F.regel.x, F.abc.X oder F.x */
+  const bild = n => { const F = KLFig.F; return n && (F.regel[n] || F.abc[n] || (typeof F[n] === "string" ? F[n] : "")) || ""; };
+  /* Regeln: Reihenfolge = Zahlen, sonst Punkte; dazu ein Zeichen, wo eines im Eintrag steht */
+  const regelListe = e => `<ul class="klt-regeln${e.folge ? " folge" : ""}">${e.kinder.map((k, i) => { const b = bild(e.kinderBild?.[i]);
+    return `<li class="${b ? "bild" : ""}">${e.folge ? `<em>${i + 1}</em>` : ""}${b ? `<i>${b}</i>` : ""}<span>${k}</span></li>`; }).join("")}</ul>`;
+
+  /* ---------- Karten: Stapel mit Fragen, Wörtern oder Aufträgen (### Tafel im Eintrag) ----------
+     Einstellungen: reiter, knopf, kopf (Satz über der Karte), loesung (Knopf für die zweite Spalte), unter: ja (zweite Spalte gleich zeigen),
+     geheim: ja (Karte nur sichtbar, solange „Ansehen“ gehalten wird), folge: ja (der Reihe nach), zeit (Sekunden je Karte), eigene: nein, muster (Beispiel fürs eigene Schreiben).
+     Gruppen (#### …) sind Stufen zum Umschalten. Eigene Karten liegen je Eintrag auf dem Gerät. */
+  function kartenModus(e) {
+    const o = e.brett.o, ja = k => o[k] === "ja", EIGEN = "Eigene";
+    const eigene = () => lsGet("eigen." + e.id, []).filter(z => typeof z === "string" && z.trim()).map(z => ({ t: z.split("|").map(x => x.trim()) }));
+    const gruppen = () => [...e.brett.g, ...(eigene().length ? [{ n: EIGEN, k: eigene() }] : [])];
+    const name = g => g.n || "Alle";
+    let wahl = lsGet("gruppe." + e.id, ""), stapel = [], i = -1, auf = false, uhr = null;
+    const gruppe = () => gruppen().find(g => name(g) === wahl) || gruppen()[0];
+    const mischen = l => { l = [...l]; if (ja("folge")) return l; for (let n = l.length - 1; n > 0; n--) { const r = Math.floor(Math.random() * (n + 1)); [l[n], l[r]] = [l[r], l[n]]; } return l; };
+    const neu = () => { const alt = stapel[i]?.t[0]; stapel = mischen(gruppe()?.k || []); if (stapel.length > 1 && stapel[0].t[0] === alt && !ja("folge")) stapel.push(stapel.shift()); i = -1; };
+    const chips = () => { const g = gruppen(); return `${g.length > 1 ? `<span class="klt-takte">${g.map(x => `<button class="klt-chip${x === gruppe() || name(x) === name(gruppe()) ? " an" : ""}" data-gruppe="${esc(name(x))}">${esc(name(x))}</button>`).join("")}</span>` : ""}`; };
+    neu();
+    const M = {
+      pfeile: true,
+      steuer: () => `<span class="klt-gruppen">${chips()}</span>${o.eigene === "nein" ? "" : `<button class="klt-k" data-eigene data-tip="Eigene Karten schreiben">${I.stift}</button>`}
+        ${o.zeit ? `<button class="klt-chip" data-uhr>${I.uhr}${zeitText(+o.zeit)}</button>` : ""}<span class="klt-zahl"></span>
+        <button class="knopf primaer klt-naechst" data-naechst>${I.weiter}${esc(o.knopf || "Nächste Karte")}</button>`,
+      zeige(b) {
+        if (i < 0) { start(b, e, o.knopf || "Los geht's"); const z = $(".klt-zahl", S.el); if (z) z.textContent = ""; return; }
+        const k = stapel[i], zwei = k.t[1], p = bild(k.b);
+        const verdeckt = ja("geheim") && !auf;
+        b.innerHTML = `<div class="klt-karte${verdeckt ? " geheim" : ""}">${o.kopf ? `<small>${esc(o.kopf)}</small>` : ""}
+          <div class="klt-karte-mitte"><div class="klt-fit">${verdeckt ? `<button class="klt-ansehen" data-ansehen>${KLFig.F.regel.auge}<span>Halten und ansehen</span></button>`
+            : `${p ? `<i class="klt-karte-bild">${p}</i>` : ""}<b>${esc(k.t[0])}</b>${zwei && ja("unter") ? `<span class="klt-karte-unter">${esc(zwei)}</span>` : ""}
+              ${zwei && !ja("unter") && !ja("geheim") ? `<span class="klt-karte-loes${auf ? " auf" : ""}">${esc(zwei)}</span>` : ""}`}</div></div>
+          ${zwei && !ja("unter") && !ja("geheim") ? `<button class="klt-aufloesen${auf ? " weg" : ""}" data-karteauf>${esc(o.loesung || "Auflösen")}</button>` : ""}<div class="klt-uhr" hidden></div></div>`;
+        einpassen($(".klt-karte-mitte", b), 20, p ? 64 : 104);
+        uhr?.malen($(".klt-uhr", b));
+        const z = $(".klt-zahl", S.el); if (z) z.textContent = `${i + 1} / ${stapel.length}`;
+        if (!verdeckt) sprich(k.t[0]);
+      },
+      weiter(b, d = 1) {
+        uhr?.stopp(); uhr = null; auf = false;
+        if (d < 0) { if (i > 0) { i--; M.zeige(b); } return; }
+        if (i + 1 >= stapel.length) { neu(); if (!stapel.length) return; }
+        i++; M.zeige(b);
+      },
+      stopp() { uhr?.stopp(); },
+      taste(k, b) { const x = stapel[i]; if (i >= 0 && x?.t[1] && !auf && !ja("unter") && !ja("geheim")) { auf = true; M.zeige(b); } else M.weiter(b); return true; },
+      klick(ev, b) {
+        const g = ev.target.closest("[data-gruppe]");
+        if (g) { wahl = g.dataset.gruppe; lsSet("gruppe." + e.id, wahl); $$("[data-gruppe]", S.el).forEach(x => x.classList.toggle("an", x === g)); const lief = i >= 0; neu(); auf = false; uhr?.stopp(); uhr = null; if (lief) i = 0; M.zeige(b); return true; }
+        if (ev.target.closest("[data-karteauf]")) { auf = true; M.zeige(b); return true; }
+        if (ev.target.closest("[data-uhr]")) { if (i < 0) M.weiter(b); uhr?.stopp(); uhr = countdown(+o.zeit); uhr.start($(".klt-uhr", b)); return true; }
+        if (ev.target.closest("[data-eigene]")) { schreiben(e, o.muster, () => { wahl = eigene().length ? EIGEN : ""; lsSet("gruppe." + e.id, wahl); $(".klt-gruppen", S.el).innerHTML = chips(); neu(); M.zeige(b); }); return true; }
+      },
+      binden(b) {   // „Halten und ansehen“: nur solange der Finger oder die Maus drückt
+        b.onpointerdown = ev => { if (!ev.target.closest("[data-ansehen]")) return; ev.preventDefault(); auf = true; M.zeige(b);
+          const los = () => { removeEventListener("pointerup", los); removeEventListener("pointercancel", los); auf = false; if (S.aktiv === M) M.zeige(b); }; addEventListener("pointerup", los); addEventListener("pointercancel", los); };
+      },
+    };
+    return M;
+  }
+  /* eigene Karten: eine Zeile je Karte, „Frage | Lösung“ */
+  function schreiben(e, muster, fertig) {
+    $(".klt-frage", S.el)?.remove();
+    const f = document.createElement("div"), zwei = e.brett?.g.some(g => g.k.some(k => k.t.length > 1)); f.className = "klt-frage";
+    f.innerHTML = `<div class="klt-frage-box breit" role="dialog" aria-label="Eigene Karten"><h3>Eigene Karten</h3><p>Eine Zeile je Karte${zwei ? ", die Lösung nach einem senkrechten Strich" : ""}.</p>
+      <textarea rows="8" spellcheck="false" placeholder="${esc(muster || e.brett?.g[0]?.k.slice(0, 3).map(k => k.t.slice(0, 2).join(" | ")).join("\n") || "")}">${esc(lsGet("eigen." + e.id, []).join("\n"))}</textarea>
+      <div><button class="klt-chip" data-nein>Abbrechen</button><button class="knopf primaer" data-ja>Speichern</button></div></div>`;
+    const t = $("textarea", f); t.onkeydown = ev => { ev.stopPropagation(); if (ev.key === "Escape") f.remove(); };
+    f.ja = () => { lsSet("eigen." + e.id, t.value.split("\n").map(z => z.trim()).filter(Boolean).slice(0, 300)); f.remove(); fertig(); };
+    f.onclick = ev => { ev.stopPropagation(); if (ev.target.closest("[data-ja]")) f.ja(); else if (ev.target.closest("[data-nein]")) f.remove(); };
+    S.el.append(f); t.focus();
+  }
+  const zeitText = s => s >= 60 && s % 60 === 0 ? s / 60 + " Min." : s > 60 ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` : s + " s";
+  /* Uhr zum Mitsehen: Balken und Restzeit, am Ende der Gong des Tafeltools */
+  function countdown(sek, amEnde) {
+    let ende = 0, rest = sek, t = 0, box = null;
+    const U = {
+      get laeuft() { return !!t; }, get rest() { return rest; },
+      malen(x) { box = x || box; if (!box) return; box.hidden = false; const s = Math.ceil(rest);
+        box.innerHTML = `<i style="--p:${rest / sek}"></i><b>${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}</b>`; box.classList.toggle("fertig", rest <= 0); },
+      start(x) { if (t) return; if (rest <= 0) rest = sek; ende = performance.now() + rest * 1000; t = setInterval(() => { rest = Math.max(0, (ende - performance.now()) / 1000); if (rest <= 0) { U.pause(); window.KL?.gong?.(); amEnde?.(); } U.malen(); }, 200); U.malen(x); },
+      pause() { clearInterval(t); t = 0; }, stopp() { clearInterval(t); t = 0; },
+    };
+    return U;
+  }
+  /* Startbild eines Werkzeugs: worum es geht, dazu der große Knopf */
+  function start(b, e, knopf) {
+    b.innerHTML = `<div class="klt-start"><div class="klt-start-regeln"><div class="klt-fit"><h1>${esc(e.titel)}</h1>${e.kinder?.length ? regelListe(e) : ""}</div></div><button class="klt-gross" data-naechst>${I.play}${esc(knopf || "Los geht's")}</button></div>`;
+    einpassen($(".klt-start-regeln", b), 16, 54);
+  }
+
+  /* ---------- Phasen: ein Ablauf in Schritten, auf Wunsch mit Zeit (- {bild} Titel | Satz | Minuten) ---------- */
+  function phasenModus(e) {
+    const P = e.brett.g.flatMap(g => g.k); let i = 0, uhr = null, min = P.map(p => +(p.t[2] || "").replace(",", ".") || 0);
+    const gem = lsGet("minuten." + e.id, null); if (Array.isArray(gem) && gem.length === min.length) min = min.map((m, k) => m && +gem[k] > 0 ? Math.min(90, +gem[k]) : m);
+    const M = {
+      pfeile: true,
+      steuer: () => `<span class="klt-ph-zeit"></span>`,
+      zeige(b) {
+        const p = P[i], bi = bild(p.b);
+        b.innerHTML = `<div class="klt-ph"><div class="klt-ph-gross"><div class="klt-fit"><div class="klt-ph-karte">${bi ? `<i>${bi}</i>` : ""}<div><h2>${esc(p.t[0])}</h2>${p.t[1] ? `<p>${esc(p.t[1])}</p>` : ""}</div></div></div></div>
+          <div class="klt-uhr"${uhr ? "" : " hidden"}></div>
+          <ol>${P.map((x, k) => `<li><button data-phase="${k}" class="${k === i ? "an" : k < i ? "fertig" : ""}"><b>${k + 1}</b><span>${esc(x.t[0])}</span></button></li>`).join("")}</ol></div>`;
+        einpassen($(".klt-ph-gross", b), 18, 88); uhr?.malen($(".klt-uhr", b)); leiste(); sprich([p.t[0], p.t[1]].filter(Boolean).join(". "));
+      },
+      weiter(b, d = 1) { const n = i + d; if (n < 0 || n >= P.length) return; i = n; uhr?.stopp(); uhr = null; M.zeige(b); },
+      stopp() { uhr?.stopp(); },
+      taste(k, b) { M.weiter(b); return true; },
+      klick(ev, b) {
+        const p = ev.target.closest("[data-phase]"); if (p) { M.weiter(b, +p.dataset.phase - i); return true; }
+        const m = ev.target.closest("[data-min]");
+        if (m) { min[i] = Math.max(1, Math.min(90, min[i] + +m.dataset.min)); lsSet("minuten." + e.id, min); uhr?.stopp(); uhr = null; $(".klt-uhr", b).hidden = true; leiste(); return true; }
+        if (ev.target.closest("[data-uhr]")) { if (uhr?.laeuft) uhr.pause(); else { uhr ||= countdown(min[i] * 60, leiste); uhr.start($(".klt-uhr", b)); } leiste(); return true; }
+      },
+    };
+    function leiste() {
+      const l = $(".klt-ph-zeit", S.el); if (!l) return;
+      l.innerHTML = min[i] ? `<button class="klt-k" data-min="-1" aria-label="Eine Minute weniger">${I.minus}</button><span class="klt-zahl">${min[i]} Min.</span><button class="klt-k" data-min="1" aria-label="Eine Minute mehr">${I.plus}</button>
+        <button class="knopf primaer klt-naechst" data-uhr>${uhr?.laeuft ? I.pause + "Pause" : I.play + "Zeit starten"}</button>` : `<span class="klt-zahl">${i + 1} / ${P.length}</span>`;
+    }
+    return M;
   }
 
   /* Liederbuch: Liste aller Lieder (nach Gruppen), ein Klick holt das Notenblatt groß an die Tafel; Pfeile blättern Seite für Seite weiter */
@@ -445,10 +561,15 @@
     return M;
   }
 
+  /* Weitere Werkzeuge stehen in js/kl-tafel-*.js und melden sich hier an: KLTafel.art("name", "Reiter", (e, brett) => modus).
+     Ein Modus hat zeige(b) und wahlweise steuer() (HTML der Leiste unten), weiter(b, ±1), lauf(b), stopp(), taste(k, b), klick(ev, b), binden(b), pfeile. */
+  const ARTEN = {};
+  const art = (name, reiter, bau) => { ARTEN[name] = { reiter, bau }; };
+
   /* ---------- Reiter je Eintrag ---------- */
   function modi(e) {
     const m = [];
-    if (e.kinder?.length) m.push(["Regeln", () => folien([`<h1>${esc(e.titel)}</h1><ul class="klt-regeln">${e.kinder.map(k => { const b = regelBild(k); return b ? `<li class="bild"><i>${b}</i>${k}</li>` : `<li>${k}</li>`; }).join("")}</ul>`], { nummer: false })]);
+    if (e.kinder?.length) m.push(["Regeln", () => folien([`<h1>${esc(e.titel)}</h1>${regelListe(e)}`], { nummer: false })]);
     const sonder = {
       "pinker-zeh": ["Rufer", () => rufer(pinkerZeh)],
       "herr-sagt": ["Rufer", () => rufer(herrSagt, { extra: `<label class="klt-wort"><span>Name</span><input id="kltName" value="${esc(lsGet("name", ""))}" placeholder="Frau Müller" maxlength="24" autocomplete="off"></label>
@@ -460,14 +581,16 @@
       "pferderennen": ["Rennen", pferdModus],
       "klatsch-yoga": ["Stufen", klatschModus],
       "regenschauer": ["Regen", () => folien(regenFolgen(), { auto: 8 })],
-      "der-reihe-nach": ["Rufer", () => rufer(reihe, { takte: [60, 90, 120], takt: 90 })],
+      "der-reihe-nach": ["Rufer", () => rufer(reihe, { takte: [60, 90, 120], takt: 90, knopf: "Nächste Ordnung" })],
       "platsch": ["Vers", platschModus],
       "zehner": ["Zähler", zehnerModus],
       "liederbuch": ["Lieder", liederModus],
       "dobble": ["Countdown", () => countdownModus("Aufdecken!")],
       "sonnengruss": ["Folge", () => folien(SONNENGRUSS.map(([f, s], i) => `<div class="klt-sg">${KLFig.F[f]}<div><b>${i + 1}</b><span>${esc(s)}</span></div></div>`), { auto: 8 })],
       "kopf-schultern": ["Stufen", () => folien(KSA.map(([t, h]) => `<div class="klt-ksa"><h2>${t}</h2><div>${KSA_BILD.map(([f, x], i) => `<span>${KLFig.F[f]}<em>${x}</em></span>${i < 2 ? "<i>→</i>" : ""}`).join("")}</div><p>${esc(h)}</p></div>`))],
-    }[e.tafel];
+      "karten": e.brett && [e.brett.o.reiter || "Karten", () => kartenModus(e)],
+      "phasen": e.brett && [e.brett.o.reiter || "Ablauf", () => phasenModus(e)],
+    }[e.tafel] || (ARTEN[e.tafel] && [ARTEN[e.tafel].reiter, () => ARTEN[e.tafel].bau(e, e.brett || { o: {}, g: [] })]);
     if (sonder) m.unshift(sonder);   // das eigene Werkzeug zuerst, die Regeln daneben
     return m;
   }
@@ -535,7 +658,7 @@
     if (ev.target.closest("[data-vor]")) { S.aktiv.weiter?.(b, 1); return; }
     if (ev.target.closest("[data-zurueck]")) { S.aktiv.weiter?.(b, -1); return; }
   }
-  function wach() { S.el?.classList.remove("ruhe"); clearTimeout(S.ruheT); S.ruheT = setTimeout(() => { if (!S.el?.querySelector("input:focus")) S.el?.classList.add("ruhe"); }, 2500); }
+  function wach() { S.el?.classList.remove("ruhe"); clearTimeout(S.ruheT); S.ruheT = setTimeout(() => { if (!S.el?.querySelector("input:focus,textarea:focus")) S.el?.classList.add("ruhe"); }, 2500); }
   function schliesse() {
     if (!S.el) return;
     S.aktiv?.stopp?.(); speechSynthesis?.cancel?.(); clearTimeout(S.ruheT);
@@ -544,7 +667,7 @@
   }
   addEventListener("keydown", ev => {
     if (!S.el) return;
-    if (ev.target.matches?.("input")) return;
+    if (ev.target.matches?.("input,textarea,select")) return;
     const b = $(".klt-buehne", S.el);
     /* nur wenn dieses Feld die Tasten hat; Esc gehört dem Tafeltool (zurück zur Seite, von der man kam) */
     const fr = $(".klt-frage", S.el);
@@ -557,8 +680,12 @@
     if (ev.key === "ArrowLeft" && S.aktiv.pfeile) return tun(() => S.aktiv.weiter?.(b, -1));
     if (ev.key === " " || ev.key === "Enter") return tun(() => { if (!S.aktiv.taste?.(" ", b)) S.aktiv.weiter?.(b, 1); });
   }, true);
-  addEventListener("resize", () => { if (!S.el) return; S.passen?.(); const f = $(".klt-folie", S.el); if (f) einpassen(f); const a = $(".klt-abc-text", S.el); if (a) einpassen(a, 24, 110); });
+  const neuPassen = () => { if (!S.el) return; S.passen?.(); if (S.aktiv?.groesse) S.aktiv.groesse($(".klt-buehne", S.el)); const f = $(".klt-folie", S.el); if (f) einpassen(f); for (const x of $$(".klt-karte-mitte,.klt-ph-gross,.klt-start-regeln", S.el)) einpassen(x, 16, x.matches(".klt-start-regeln") ? 54 : 88); const a = $(".klt-abc-text", S.el); if (a) einpassen(a, 24, 110); };
+  addEventListener("resize", neuPassen);
+  document.fonts?.addEventListener?.("loadingdone", neuPassen);   // Schrift kam später: Größe neu bestimmen
 
   /* Bildkarten (Pferderennen) und Symbole auch außerhalb der Tafel nutzbar */
-  window.KLTafel = { oeffne, schliesse };
+  window.KLTafel = { oeffne, schliesse, art,
+    H: { $, $$, esc, lsGet, lsSet, zufall, ohneWdh, gross, ic, I, S, sprich, einpassen, folien, rufer, frage, schreiben, countdown, zeitText, start, regelListe, bild, kartenModus, phasenModus } };
+  window.KLTafel.bereit = Promise.all(["zahlen", "spiele", "bewegung", "klasse"].map(n => new Promise((ok, fehl) => { const x = document.createElement("script"); x.src = `js/kl-tafel-${n}.js`; x.onload = ok; x.onerror = fehl; document.head.append(x); })));
 })();
