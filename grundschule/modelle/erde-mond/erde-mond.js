@@ -285,8 +285,8 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
   const SPIEL = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>', HALT = '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
   /* Regler je Ansicht: [Wert lesen, setzen, von, bis, Tempo je Sekunde, Name] */
   const art = () => Z.ansicht === "alle" ? Z.modus : szeneName();   // „jahr“: Ansicht „Sonne“, die Erde läuft um sie; „sonne“: Größenvergleich
-  /* [lesen, setzen, von, bis, Schritt je Sekunde, Name, dasselbe Tempo in Worten] */
-  const REGLER = { erde: [() => Z.zeit, v => { Z.zeit = v; }, 0, 24, 1, "Uhrzeit", "1 Stunde"], jahr: [() => Z.jahrtag, v => { if (Z.laeuft && v < Z.jahrtag - 300) Z.jahre++; Z.jahrtag = v; }, 0, 365, 10, "Tag im Jahr", "10 Tage"],
+  /* [lesen, setzen, von, bis, Schritt je Sekunde, Name, dasselbe Tempo in Worten (leer = nicht zeigen, bei der Erde genügt die Uhrzeit)] */
+  const REGLER = { erde: [() => Z.zeit, v => { Z.zeit = v; }, 0, 24, 1, "Uhrzeit", ""], jahr: [() => Z.jahrtag, v => { if (Z.laeuft && v < Z.jahrtag - 300) Z.jahre++; Z.jahrtag = v; }, 0, 365, 10, "Tag im Jahr", "10 Tage"],
     phasen: [() => Z.tag, v => mitMond(() => { Z.tag = v; }), 0, MONAT, 2, "Tag im Mondmonat", "2 Tage"], sofi: [() => Z.std.sofi, v => { Z.std.sofi = v; }, -2.8, 2.8, .5, "Verlauf der Sonnenfinsternis", "30 Minuten"], mofi: [() => Z.std.mofi, v => { Z.std.mofi = v; }, -3, 3, .5, "Verlauf der Mondfinsternis", "30 Minuten"] };
   REGLER.mond = REGLER.phasen; REGLER.sonne = REGLER.jahr;
   const quelle = (t, h) => `<a href="${h}" target="_blank" rel="noopener">${t}</a>`, Q = { erde: "Erde: " + quelle("NASA Earth Observatory", "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/"), mond: "Mond: " + quelle("NASA’s Scientific Visualization Studio", "https://svs.gsfc.nasa.gov/4720"), sonne: "Sonne: " + quelle("NASA, SDO und STEREO", "https://svs.gsfc.nasa.gov/3851"), foto: "Foto der Finsternis: " + quelle("NASA/Aubrey Gemignani", "https://images.nasa.gov/details/NHQ201708210100") };
@@ -303,7 +303,7 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
     if (k === "phasen" || k === "mofi" || k === "jahr") $(".em-klein").innerHTML = $(".em-klein").innerHTML.replace("undefined", "") + [Q.sonne, Q.erde, Q.mond].join(", ") + ".";
     fenster.hidden = a !== "alle" || k === "jahr"; lichtPfeil.hidden = szeneName() !== "echt"; scheibe.hidden = k !== "sofi";
     $(".em-fenster span").textContent = k === "sofi" ? (Z.blickHier ? "von Deutschland aus" : "von Ägypten aus") : "von uns aus";
-    $(".em-regler").hidden = $(".em-wert").hidden = $(".em-zeit").hidden = k === "sonne"; werte(); messeRand();
+    $(".em-regler").hidden = $(".em-wert").hidden = k === "sonne"; $(".em-zeit").hidden = k === "sonne" || k === "erde"; werte(); messeRand();
   }
   const SATZ = () => ({ erde: "", mond: Z.aus ? "Ohne Sonne ist auch der Mond dunkel. Er leuchtet nicht selbst." : "Der Mond leuchtet nicht selbst. Wir sehen nur den Teil, den die Sonne anstrahlt.", sonne: "Die kleinen Punkte rechts sind Erde und Mond. Schau nie direkt in die echte Sonne!",
     phasen: Z.aus ? "Ohne Sonne ist auch der Mond dunkel. Er leuchtet nicht selbst." : Z.licht ? "Die Sonne strahlt den Mond an. Er wirft einen Teil ihres Lichts zu uns zurück." : "Die Sonne beleuchtet immer eine Hälfte des Mondes. Wir sehen davon jeden Tag ein anderes Stück.",
@@ -317,7 +317,7 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
     else if (FINSTER[k]) { const f = FINSTER[k], t = Z.std[k]; gross = lage(k).replace(/^(Total|Teilweise)e? .*/, "$1"); zeit = `${f.datum}, ${uhr(Math.round((f.uhr + f.sommer + t) * 12) / 12)}`; klein = zeit + " in Deutschland"; }
     else { gross = ph[0].toUpperCase() + ph.slice(1); klein = tag === 0 ? "Beginn bei Neumond" : tag === 1 ? "1 Tag nach Neumond" : tag + " Tage nach Neumond"; zeit = `Tag ${tag} von 29½`; }
     if ($(".em-wert").textContent !== gross) $(".em-wert").textContent = gross;
-    [zeit, REGLER[k] ? "1 Sekunde = " + REGLER[k][6] : ""].forEach((t, i) => { const f = $(".em-zeit").children[i]; if (f.textContent !== t) f.textContent = t; });
+    [zeit, REGLER[k]?.[6] ? "1 Sekunde = " + REGLER[k][6] : ""].forEach((t, i) => { const f = $(".em-zeit").children[i]; if (f.textContent !== t) f.textContent = t; });
     const mehr = klein[0].toUpperCase() + klein.slice(1) + "."; if ($(".em-mehr").textContent !== mehr) $(".em-mehr").textContent = k === "erde" ? "" : mehr; const s = SATZ(); if ($(".em-satz").textContent !== s) $(".em-satz").textContent = s; $(".em-satz").hidden = !s;
     if (document.activeElement !== regler || Z.laeuft) regler.value = REGLER[k][0]();
     regler.setAttribute("aria-valuetext", gross + ", " + klein);

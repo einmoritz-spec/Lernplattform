@@ -38,10 +38,10 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
   await p.waitForTimeout(3000); await p.mouse.dblclick(640, 300); await p.waitForTimeout(3500); pruef("Doppeltippen stellt zurück", vor === await lage());
   /* Zeitzeile: Zeitpunkt und Tempo. Das genannte Tempo muss beim Abspielen stimmen */
   for (const [z, zeit, tempo, feld, je] of [[{ ansicht: "alle", modus: "phasen", tag: 8 }, "Tag 8 von 29½", "2 Tage", "tag", 2], [{ ansicht: "alle", modus: "sofi", std: { sofi: 0, mofi: 0 } }, "2. August 2027, 12:05 Uhr", "30 Minuten", "sofi", .5],
-    [{ ansicht: "alle", modus: "mofi" }, "31. Dezember 2028, 17:50 Uhr", "30 Minuten", "mofi", .5], [{ ansicht: "sonne", jahrtag: 100, vergleich: false }, "", "10 Tage", "jahrtag", 10], [{ ansicht: "erde", zeit: 9.5, jahr: "sommer" }, "", "1 Stunde", "zeit", 1]]) {
+    [{ ansicht: "alle", modus: "mofi" }, "31. Dezember 2028, 17:50 Uhr", "30 Minuten", "mofi", .5], [{ ansicht: "sonne", jahrtag: 100, vergleich: false }, "", "10 Tage", "jahrtag", 10], [{ ansicht: "erde", zeit: 9.5, jahr: "sommer" }, "", "", "zeit", 1]]) {
     const l = await p.evaluate(z => { modell.setze({ ...z, laeuft: false }); return [...document.querySelectorAll(".em-zeit span")].map(x => x.textContent); }, z);
     const v = await p.evaluate(async f => { const warte = ms => new Promise(r => setTimeout(r, ms)), lies = () => new Promise(r => requestAnimationFrame(t => r([t, modell.lage()[f]]))); document.querySelector(".em-lauf").click(); await warte(400); const a = await lies(); await warte(1500); const b = await lies(); document.querySelector(".em-lauf").click(); return (b[1] - a[1]) / (b[0] - a[0]) * 1000; }, feld);
-    pruef(`Zeitzeile ${feld}: „${l.join(" | ")}“`, l[0] === zeit && l[1] === "1 Sekunde = " + tempo && Math.abs(v / je - 1) < .15, v.toFixed(2)); }
+    pruef(`Zeitzeile ${feld}: „${l.join(" | ")}“`, l[0] === zeit && l[1] === (tempo && "1 Sekunde = " + tempo) && Math.abs(v / je - 1) < .15, v.toFixed(2)); }
   await p.evaluate(() => modell.setze({ ansicht: "erde", zeit: 9.5 }));
   await p.click(".em-lauf"); await p.waitForTimeout(1200); await p.click(".em-lauf"); pruef("Abspielen lässt die Zeit laufen", !(await p.textContent(".em-wert")).startsWith("9:30"));
   await p.focus("canvas"); const v3 = await lage(); await p.keyboard.press("ArrowLeft"); await p.waitForTimeout(500); pruef("Pfeiltasten drehen", v3 !== await lage());
