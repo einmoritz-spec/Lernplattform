@@ -55,6 +55,6 @@ export function antworten(n, raum) {
   if (d.includes("0")) dazu(+d.join("").replace("0", ""));
   const tausch = []; for (let i = 0; i + 1 < d.length; i++) if (d[i] !== d[i + 1] && (i || d[1] !== "0")) { const c = [...d]; [c[i], c[i + 1]] = [c[i + 1], c[i]]; tausch.push(+c.join("")); }
   tausch.sort(() => Math.random() - .5).slice(0, 2).forEach(dazu);
-  for (let t = 0; falsch.size < 3 && t < 200; t++) { const e = zufall(0, d.length - 1); dazu(z + (Math.random() < .5 ? 1 : -1) * 10 ** e); }
+  for (let t = 0; falsch.size < 3 && t < 200; t++) { const e = zufall(0, d.length - 1); const x = z + (Math.random() < .5 ? 1 : -1) * 10 ** e; if (x <= raum) dazu(x); }
   return [z, ...[...falsch].slice(0, 3)].sort(() => Math.random() - .5);
 }

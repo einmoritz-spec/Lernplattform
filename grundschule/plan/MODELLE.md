@@ -58,7 +58,7 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete|dampfmaschine]`.
 - **Maschinen, die laufen** (Vorbild `modelle/dampfmaschine/`): Der Plan bekommt `gang` (Bewegungen über eine Umdrehung) und `ms` (Dauer). Im Schalter „Namen“ und in den Spielen steht die Maschine still. Während sie läuft, meldet der Betrachter kein `beiRege`, damit Striche an der Tafel liegen bleiben.
 
-## Stellenwerte (Zahlenraum bis 1000 und bis 1 000 000)
+## Stellenwerte (Zahlenraum bis 100, bis 1000 und bis 1 000 000)
 
 - `modelle/stellenwerte/`: `stellen.js` rechnet (Zerlegen, Bündeln, Zahlwort, Rätsel), `stellenwerte.js` zeichnet. Drei Ansichten: Zahl legen, Echte Größe, Rätsel.
 - Die Liste in `js/modelle.js` gibt je Thema den Zahlenraum mit (`themen: { "mathe/zahlenraum-1000": { raum: 1000 } }`).

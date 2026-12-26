@@ -55,7 +55,8 @@ function kerben(stoff, [x, y, z]) {
 export { quader, kerben, masse, FARBE };   // für die Bilder aus tools/bilder_stellenwerte.js
 
 /* Teile, die sich einzeln teilen lassen: nur → [Ansicht, Zahlenraum, Rätsel] (js/modelle.js, aufgaben) */
-const NUR = { frei1000: ["legen", 1000], lesen1000: ["raetsel", 1000, "lesen"], buendeln1000: ["raetsel", 1000, "buendeln"], legen1000: ["raetsel", 1000, "legen"],
+const NUR = { frei100: ["legen", 100], lesen100: ["raetsel", 100, "lesen"], buendeln100: ["raetsel", 100, "buendeln"], legen100: ["raetsel", 100, "legen"],
+  frei1000: ["legen", 1000], lesen1000: ["raetsel", 1000, "lesen"], buendeln1000: ["raetsel", 1000, "buendeln"], legen1000: ["raetsel", 1000, "legen"],
   frei1000000: ["legen", 1000000], lesen1000000: ["raetsel", 1000000, "lesen"], buendeln1000000: ["raetsel", 1000000, "buendeln"], legen1000000: ["raetsel", 1000000, "legen"], groesse: ["groesse", 1000000] };
 export function stellenwerte(feld, { stand = null, beiRege = null, beiRuhe = null, nur = "", klar = false } = {}) {
   const allein = Object.hasOwn(NUR, nur) ? NUR[nur] : null, el = document.createElement("div"); el.className = "sw";

@@ -8,7 +8,7 @@ async function rechnen() {
   const m = await import(pathToFileURL(path.join(__dirname, "../../modelle/stellenwerte/stellen.js")).href);
   for (const [z, w] of [[0, "null"], [1, "eins"], [16, "sechzehn"], [21, "einundzwanzig"], [101, "einhunderteins"], [347, "dreihundertsiebenundvierzig"], [1000, "eintausend"], [101001, "einhunderteintausendeins"], [1000000, "eine Million"]]) pruef(`Zahlwort ${z}`, m.zahlwort(z) === w, m.zahlwort(z));
   let gut = true, vier = true; for (const raum of m.RAEUME) for (let i = 0; i < 400; i++) {
-    const z = m.zufallszahl(raum), n = m.ungebuendelt(z), a = m.antworten(n, raum); if (m.wert(n) !== z || m.wert(m.zerlege(z)) !== z || n.some(k => k > m.HOECHST)) gut = false; if (a.length !== 4 || new Set(a).size !== 4 || !a.includes(z)) vier = false; }
+    const z = m.zufallszahl(raum), n = i % 2 ? m.ungebuendelt(z) : m.zerlege(z), a = m.antworten(n, raum); if (m.gebuendelt(n) && a.some(x => x > raum)) vier = false; if (m.wert(n) !== z || m.wert(m.zerlege(z)) !== z || n.some(k => k > m.HOECHST)) gut = false; if (a.length !== 4 || new Set(a).size !== 4 || !a.includes(z)) vier = false; }
   pruef("Zerlegen und Entbündeln ändern die Zahl nicht", gut); pruef("Rätsel: vier verschiedene Antworten mit der richtigen", vier);
 }
 (async () => {
@@ -36,11 +36,11 @@ async function rechnen() {
     await p.click("[data-w=neu]"); pruef(art + ": nächste Aufgabe", await p.evaluate(() => !modell.raetselStand().fertig)); await p.context().close();
   };
   /* Themen: richtiger Zahlenraum, an die Tafel, Stand bleibt */
-  const themen = async (thema, raum) => {
+  const themen = async (thema, raum, zahl = "506") => {
     const p = await auf("#/thema/mathe/" + thema, 1366, 768); await p.waitForSelector('#medPlatz [data-med="modelle"]', { timeout: 60000 }); await p.click('#medPlatz [data-med="modelle"]'); await p.click(".mod-start"); await p.waitForSelector(".mod .sw-wahl *", { timeout: 60000 }); await p.waitForTimeout(800);
     pruef(thema + ": startet im passenden Zahlenraum", await p.locator(`.mod [data-z="${raum}"]`).evaluate(e => e.matches('.an,[aria-pressed="true"]'))); await bild(p, "mediathek-" + raum);
-    await p.fill(".mod .sw-wahl input", "506"); await p.keyboard.press("Enter"); await p.waitForTimeout(900);
-    await p.click(".mod-kn [data-tafel]"); await p.waitForSelector(".kw-mo .sw-wahl input", { timeout: 60000 }); await p.waitForTimeout(900); pruef(thema + ": an der Tafel liegt dieselbe Zahl", await p.inputValue(".kw-mo .sw-wahl input") === "506"); await bild(p, "tafel-" + raum); await p.context().close();
+    await p.fill(".mod .sw-wahl input", zahl); await p.keyboard.press("Enter"); await p.waitForTimeout(900);
+    await p.click(".mod-kn [data-tafel]"); await p.waitForSelector(".kw-mo .sw-wahl input", { timeout: 60000 }); await p.waitForTimeout(900); pruef(thema + ": an der Tafel liegt dieselbe Zahl", await p.inputValue(".kw-mo .sw-wahl input") === zahl); await bild(p, "tafel-" + raum); await p.context().close();
   };
   const baustein = async () => {
     const p = await auf("#/arbeitsblatt", 1440, 900); await p.waitForSelector("#abBib .ab-bib-el", { state: "attached", timeout: 60000 }); await p.waitForTimeout(1000);
@@ -57,7 +57,7 @@ async function rechnen() {
     });
     const f = r.aus.filter(Boolean); pruef(`Baustein: ${r.aus.length} Fassungen passen aufs Blatt`, !f.length, f.slice(0, 12).join("\n   ")); pruef("Baustein: eigene Zahlen, zu große wird gemeldet", r.eigen === "352,407" && r.fehl === "9999", r.eigen + " / " + r.fehl); await p.context().close();
   };
-  const los = [() => legen("tafel", 1366, 768), () => legen("handy", 390, 844, true), ...["lesen1000", "buendeln1000", "legen1000", "buendeln1000000"].map(a => () => raetsel(a)), () => themen("zahlenraum-1000", 1000), () => themen("zahlenraum-million", 1000000), baustein];
+  const los = [() => legen("tafel", 1366, 768), () => legen("handy", 390, 844, true), ...["lesen100", "buendeln100", "legen100", "lesen1000", "buendeln1000", "legen1000", "buendeln1000000"].map(a => () => raetsel(a)), () => themen("zahlenraum-100", 100, "64"), () => themen("zahlenraum-1000", 1000), () => themen("zahlenraum-million", 1000000), baustein];
   for (let i = 0; i < los.length; i += 3) for (const e of await Promise.allSettled(los.slice(i, i + 3).map(f => f()))) if (e.status === "rejected") pruef("Ablauf", false, e.reason);
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "Alles in Ordnung"); process.exit(schlecht ? 1 : 0);
 })();
