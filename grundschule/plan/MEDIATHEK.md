@@ -92,3 +92,4 @@ Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json
 ## Tests
 
 `tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `bildsammlungen_test.js` (Wolken, Verkehrszeichen), `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`, `frueher_test.js`.
+- 3D-Modelle hängen genauso darin, siehe `MODELLE.md` (`js/modelle.js`).

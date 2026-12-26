@@ -126,13 +126,14 @@ void main(){
   #include <colorspace_fragment>
 }`;
 
-export function erdeMond(feld, { tempo = false } = {}) {
+/* stand: Ansicht, mit der es losgeht (Rückgabe von lage()); beiRege, beiRuhe: das Modell bewegt sich, steht wieder still (für Striche an der Tafel und zum Merken) */
+export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, beiRuhe = null } = {}) {
   const el = document.createElement("div"); el.className = "em";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell von Sonne, Erde und Mond"></canvas><div class="em-schilder" aria-hidden="true"></div>
     <div class="em-licht" hidden><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M2 12h50M43 4l9 8-9 8"/></svg><span>150 Mio. km</span></div><div class="em-fenster" hidden><canvas width="460" height="460"></canvas><span></span></div>
     <div class="em-oben"><div class="em-ansicht" role="group" aria-label="Ansicht">
       <button data-a="sonne">Sonne</button><button data-a="erde">Erde</button><button data-a="mond">Mond</button><button data-a="alle">Zusammen</button></div>
-      <div class="em-ansicht em-modus" role="group" aria-label="Was willst du sehen?"><button data-m="phasen">Phasen</button><button data-m="sofi">Sonnenfinsternis</button><button data-m="mofi">Mondfinsternis</button><button data-m="jahr">Jahr</button></div></div>
+      <div class="em-ansicht em-modus" role="group" aria-label="Was willst du sehen?"><button data-m="phasen">Phasen</button><button data-m="sofi">Sonnenfinsternis</button><button data-m="mofi">Mondfinsternis</button></div></div>
     <div class="em-unten"><div class="em-wert" aria-live="off"></div>
       <div class="em-regler"><button class="em-lauf"></button><input type="range"></div><div class="em-schalter"></div></div>
     <button class="em-i" aria-label="Erklärung und Quellen" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg></button>
@@ -146,7 +147,7 @@ export function erdeMond(feld, { tempo = false } = {}) {
   R.autoClear = false; R.setClearColor(0x03050a, 1);
 
   /* ---------- Szene ---------- */
-  const Z = { ansicht: "erde", zeit: 9.5, tag: 5, jahr: "sommer", wolken: true, namen: false, echt: false, laeuft: false, modus: "phasen", std: { sofi: 0, mofi: 0 }, jahrtag: 80, dreh: 3, licht: false, kegel: true, aus: false, blickHier: false };
+  const Z = { ansicht: "erde", zeit: 9.5, tag: 5, jahr: "sommer", wolken: true, namen: false, echt: false, laeuft: false, modus: "phasen", std: { sofi: 0, mofi: 0 }, jahrtag: 100, jahre: 0, zeiten: false, vergleich: false, licht: false, kegel: true, aus: false, blickHier: false };
   const szene = new T.Scene(), kam = new T.PerspectiveCamera(32, 1, .01, 400), kamM = new T.PerspectiveCamera(9.5, 1, .01, 400);
   const sonne = new T.Vector3(1, 0, 0), leer = new T.DataTexture(new Uint8Array([128, 128, 128, 255]), 1, 1), schwarz = new T.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1);
   leer.needsUpdate = schwarz.needsUpdate = true;
@@ -241,16 +242,16 @@ export function erdeMond(feld, { tempo = false } = {}) {
 
   /* ---------- Blick: drehen, zoomen, ausrollen ---------- */
   /* halbe Höhe und Breite dessen, was zu Beginn zu sehen sein soll (in Radien des Körpers bzw. Erdradien) */
-  const szeneName = () => Z.ansicht !== "alle" ? Z.ansicht : Z.modus === "jahr" ? "jahr" : Z.modus === "phasen" && Z.echt ? "echt" : "nah";
-  const RAHMEN = { sonne: [1.22, 1.95], erde: [1.2, 1.1], mond: [1.2, 1.1], nah: [5.3, 10.2], echt: [31, 66], jahr: [11.2, 15.5] };
-  const NAH = { sonne: 1.5, erde: 1.6, mond: 1.6, nah: 4, echt: 4, jahr: 7 };
-  const START = { sonne: { az: 90, ho: 0 }, erde: { az: -62, ho: 16 }, mond: {}, nah: { az: 78, ho: 20 }, sofi: { az: 58, ho: 14 }, echt: { az: 62, ho: 24 }, jahr: { az: 78, ho: 34 } };
-  const grund = () => { const [h, b] = RAHMEN[szeneName()], t = Math.tan(kam.fov * RAD / 2), frei = Math.max(H - rand.o - rand.u, H * .4), e = Z.ansicht === "alle" ? 0 : 1; return Math.max(Math.hypot(h / (t * frei / H), e), Math.hypot(b / (t * W / H), e)); };
+  const szeneName = () => Z.ansicht === "sonne" && !Z.vergleich ? "jahr" : Z.ansicht !== "alle" ? Z.ansicht : Z.modus === "phasen" && Z.echt ? "echt" : "nah";
+  const RAHMEN = { sonne: [1.22, 1.95], erde: [1.2, 1.1], mond: [1.2, 1.1], nah: [5.3, 10.2], echt: [31, 66], jahr: [8.6, 14.6] };
+  const NAH = { sonne: 1.5, erde: 1.6, mond: 1.6, nah: 4, echt: 4, jahr: 5 };
+  const START = { sonne: { az: 90, ho: 0 }, erde: { az: -62, ho: 16 }, mond: {}, nah: { az: 78, ho: 20 }, sofi: { az: 58, ho: 14 }, echt: { az: 62, ho: 24 }, jahr: { az: 78, ho: 27 } };
+  const grund = () => { const [h, b] = RAHMEN[szeneName()], t = Math.tan(kam.fov * RAD / 2), frei = Math.max(H - rand.o - rand.u, H * .4), e = Z.ansicht === "alle" || szeneName() === "jahr" ? 0 : 1; return Math.max(Math.hypot(h / (t * frei / H), e), Math.hypot(b / (t * W / H), e)); };
   let B = { az: 0, ho: 0, ab: 1 }, schwung = { x: 0, y: 0 }, flug = null, abstand = MOND_NAH, W = 1, H = 1;
   const hand = new Map(); let spreiz = 0, tippZeit = 0, bewegt = 0;
   const mondWinkel = () => Z.tag / MONAT * 360;
   const ziel = () => { const n = szeneName(), s = { ab: 1, ...START[art() === "sofi" ? "sofi" : n] }; if (n === "mond") { s.az = mondWinkel() + 180; s.ho = -Math.asin(mondOrt.y / mondOrt.length()) / RAD; } return s; };
-  const abZiel = () => Z.ansicht === "sonne" || szeneName() === "echt" ? MOND_ECHT : MOND_NAH;
+  const abZiel = () => szeneName() === "jahr" ? 2.5 : Z.ansicht === "sonne" || szeneName() === "echt" ? MOND_ECHT : MOND_NAH;
   const fluege = (z, ms = 900) => { flug = { von: { ...B }, zu: z, ab0: abstand, ab1: abZiel(), t: 0, ms }; flug.zu.az = flug.von.az + ((z.az - flug.von.az + 540) % 360 + 360) % 360 - 180; if (matchMedia("(prefers-reduced-motion: reduce)").matches) flug.ms = 1; schwung.x = schwung.y = 0; neu(); };
   const grenzen = () => { const g = grund(), n = szeneName(); B.ab = Math.min(Math.max(B.ab, NAH[n] / g), n === "erde" || n === "mond" ? 2.8 : 1.8); B.ho = Math.min(Math.max(B.ho, -88), 88); };
   /* Aus der Nähe langsamer drehen, damit der Punkt unter dem Finger bleibt */
@@ -283,34 +284,34 @@ export function erdeMond(feld, { tempo = false } = {}) {
   const knopf = (k, text, an) => `<button data-s="${k}" aria-pressed="${!!an}">${text}</button>`;
   const SPIEL = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>', HALT = '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
   /* Regler je Ansicht: [Wert lesen, setzen, von, bis, Tempo je Sekunde, Name] */
-  const art = () => Z.ansicht === "alle" ? Z.modus : Z.ansicht;
-  const REGLER = { erde: [() => Z.zeit, v => { Z.zeit = v; }, 0, 24, 1.2, "Uhrzeit"], sonne: [() => Z.dreh, v => { Z.dreh = v; }, 0, 27, 2, "Drehung der Sonne in Tagen"], jahr: [() => Z.jahrtag, v => { Z.jahrtag = v; }, 0, 365, 14, "Tag im Jahr"],
+  const art = () => Z.ansicht === "alle" ? Z.modus : szeneName();   // „jahr“: Ansicht „Sonne“, die Erde läuft um sie; „sonne“: Größenvergleich
+  const REGLER = { erde: [() => Z.zeit, v => { Z.zeit = v; }, 0, 24, 1.2, "Uhrzeit"], jahr: [() => Z.jahrtag, v => { if (Z.laeuft && v < Z.jahrtag - 300) Z.jahre++; Z.jahrtag = v; }, 0, 365, 9, "Tag im Jahr"],
     phasen: [() => Z.tag, v => mitMond(() => { Z.tag = v; }), 0, MONAT, 1.7, "Tag im Mondmonat"], sofi: [() => Z.std.sofi, v => { Z.std.sofi = v; }, -2.8, 2.8, .45, "Verlauf der Sonnenfinsternis"], mofi: [() => Z.std.mofi, v => { Z.std.mofi = v; }, -3, 3, .5, "Verlauf der Mondfinsternis"] };
-  REGLER.mond = REGLER.phasen;
+  REGLER.mond = REGLER.phasen; REGLER.sonne = REGLER.jahr;
   const quelle = (t, h) => `<a href="${h}" target="_blank" rel="noopener">${t}</a>`, Q = { erde: "Erde: " + quelle("NASA Earth Observatory", "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/"), mond: "Mond: " + quelle("NASA’s Scientific Visualization Studio", "https://svs.gsfc.nasa.gov/4720"), sonne: "Sonne: " + quelle("NASA, SDO und STEREO", "https://svs.gsfc.nasa.gov/3851"), foto: "Foto der Finsternis: " + quelle("NASA/Aubrey Gemignani", "https://images.nasa.gov/details/NHQ201708210100") };
   function leiste() {
     const a = Z.ansicht, k = art(), [, , von, bis, , name] = REGLER[k];
     el.querySelectorAll("[data-a]").forEach(b => b.setAttribute("aria-pressed", b.dataset.a === a)); el.querySelectorAll("[data-m]").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === Z.modus));
     $(".em-modus").hidden = a !== "alle"; regler.min = von; regler.max = bis; regler.step = "any"; regler.setAttribute("aria-label", name);
-    $(".em-schalter").innerHTML = { erde: JAHR.map(([j, t]) => knopf("j-" + j, t, Z.jahr === j)).join("") + knopf("wolken", "Wolken", Z.wolken) + knopf("namen", "Namen", Z.namen), mond: knopf("aus", "Sonne ausschalten", Z.aus), sonne: "", jahr: "",
+    $(".em-schalter").innerHTML = { erde: JAHR.map(([j, t]) => knopf("j-" + j, t, Z.jahr === j)).join("") + knopf("wolken", "Wolken", Z.wolken) + knopf("namen", "Namen", Z.namen), mond: knopf("aus", "Sonne ausschalten", Z.aus), sonne: knopf("vergleich", "Größenvergleich", true), jahr: knopf("zeiten", "Jahreszeiten", Z.zeiten) + knopf("vergleich", "Größenvergleich", false),
       phasen: knopf("licht", "Weg des Lichts", Z.licht) + knopf("aus", "Sonne ausschalten", Z.aus) + knopf("echt", "Echter Abstand", Z.echt),
       sofi: knopf("kegel", "Schatten", Z.kegel) + knopf("blickHier", "Blick aus Deutschland", Z.blickHier), mofi: knopf("kegel", "Schatten", Z.kegel) + knopf("licht", "Weg des Lichts", Z.licht) }[k];
-    $(".em-klein").innerHTML = ({ erde: "Uhrzeit in Deutschland, ohne Sommerzeit. Jahreszeiten zu ihrem Beginn in Deutschland. ", sonne: "Alle Größen und der Abstand vom Mond zur Erde stimmen, nur die Sonne ist viel zu nah. Ultraviolettes Licht, Farben gewählt. ", mond: "", jahr: "Sonne stark verkleinert und viel zu nah. ",
+    $(".em-klein").innerHTML = ({ erde: "Uhrzeit in Deutschland, ohne Sommerzeit. Jahreszeiten zu ihrem Beginn in Deutschland. ", sonne: "Alle Größen und der Abstand vom Mond zur Erde stimmen, nur die Sonne ist viel zu nah. Ultraviolettes Licht, Farben gewählt. ", mond: "", jahr: "Sonne stark verkleinert, alle Abstände auch. Die Mondbahn ist zu schräg gezeichnet. ",
       phasen: Z.echt ? "Größe und Abstand von Erde und Mond stimmen. " : "Sonne stark verkleinert, Abstände auch. Die Mondbahn ist zu schräg gezeichnet. " }[k] ?? "Verlauf und Schatten nach den Bahndaten. Sonne und Abstände stark verkleinert. ")
       + { erde: Q.erde, mond: Q.mond, sonne: Q.sonne, sofi: Q.foto + ", " + Q.sonne }[k] + (Q[k] || k === "sofi" ? ". " : "") ;
     if (k === "phasen" || k === "mofi" || k === "jahr") $(".em-klein").innerHTML = $(".em-klein").innerHTML.replace("undefined", "") + [Q.sonne, Q.erde, Q.mond].join(", ") + ".";
     fenster.hidden = a !== "alle" || k === "jahr"; lichtPfeil.hidden = szeneName() !== "echt"; scheibe.hidden = k !== "sofi";
     $(".em-fenster span").textContent = k === "sofi" ? (Z.blickHier ? "von Deutschland aus" : "von Ägypten aus") : "von uns aus";
-    werte(); messeRand();
+    $(".em-regler").hidden = $(".em-wert").hidden = k === "sonne"; werte(); messeRand();
   }
   const SATZ = () => ({ erde: "", mond: Z.aus ? "Ohne Sonne ist auch der Mond dunkel. Er leuchtet nicht selbst." : "Der Mond leuchtet nicht selbst. Wir sehen nur den Teil, den die Sonne anstrahlt.", sonne: "Die kleinen Punkte rechts sind Erde und Mond. Schau nie direkt in die echte Sonne!",
     phasen: Z.aus ? "Ohne Sonne ist auch der Mond dunkel. Er leuchtet nicht selbst." : Z.licht ? "Die Sonne strahlt den Mond an. Er wirft einen Teil ihres Lichts zu uns zurück." : "Die Sonne beleuchtet immer eine Hälfte des Mondes. Wir sehen davon jeden Tag ein anderes Stück.",
-    sofi: "Der Mond steht zwischen Sonne und Erde. Sein Schatten wandert über die Erde.", mofi: "Die Erde steht zwischen Sonne und Mond. Der Mond wandert durch ihren Schatten.", jahr: "Die Erde läuft in einem Jahr um die Sonne. Weil ihre Achse schräg steht, gibt es Jahreszeiten." })[art()];
+    sofi: "Der Mond steht zwischen Sonne und Erde. Sein Schatten wandert über die Erde.", mofi: "Die Erde steht zwischen Sonne und Mond. Der Mond wandert durch ihren Schatten.", jahr: "Die Erde läuft in einem Jahr um die Sonne, der Mond in rund einem Monat um die Erde. Weil ihre Achse schräg steht, gibt es Jahreszeiten." })[art()];
   const uhr = h => { const m = Math.round(((h % 24 + 24) % 24) * 60) % 1440; return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")} Uhr`; };
   function werte() {
     const k = art(), tag = Math.floor(Z.tag + 1e-6), ph = phase(Z.tag); let gross, klein;
     if (k === "erde") { gross = uhr(Math.round(Z.zeit * 12) / 12); klein = "Uhrzeit in Deutschland"; }
-    else if (k === "sonne") { gross = `Tag ${Math.floor(Z.dreh)}`; klein = "In rund 27 Tagen sehen wir die Sonne einmal ringsum."; }
+    else if (k === "sonne") { gross = ""; klein = "In die Sonne passen nebeneinander rund 109 Erden"; }
     else if (k === "jahr") { const d = new Date(Date.UTC(2027, 0, 1 + Math.min(Math.floor(Z.jahrtag), 364))), l = ((sonnenLaenge(Z.jahrtag + 1) % 360) + 360) % 360; gross = `${d.getUTCDate()}. ${MONATE[d.getUTCMonth()]}`; klein = ["Frühling", "Sommer", "Herbst", "Winter"][Math.floor(l / 90)] + " in Deutschland"; }
     else if (FINSTER[k]) { const f = FINSTER[k], t = Z.std[k]; gross = lage(k).replace(/^(Total|Teilweise)e? .*/, "$1"); klein = `${f.datum}, ${uhr(f.uhr + f.sommer + t)} in Deutschland`; }
     else { gross = ph[0].toUpperCase() + ph.slice(1); klein = tag === 0 ? "Beginn bei Neumond" : tag === 1 ? "1 Tag nach Neumond" : tag + " Tage nach Neumond"; }
@@ -332,8 +333,8 @@ export function erdeMond(feld, { tempo = false } = {}) {
   /* Beim Mond bleibt der Blick von der Erde aus stehen, während er weiterwandert */
   const mitMond = f => { const v = mondWinkel(); f(); if (Z.ansicht === "mond") { B.az += mondWinkel() - v; if (flug) { flug.von.az += mondWinkel() - v; flug.zu.az += mondWinkel() - v; } } };
   $(".em-oben").onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.a) zeige(b.dataset.a); else { Z.modus = b.dataset.m; Z.aus = false; if (Z.modus !== "phasen") Z.echt = false; zeige("alle"); } };
-  function zeige(a, sofort) { Z.ansicht = a; Z.laeuft = false; if (a !== "alle" && a !== "mond") Z.aus = false; abstand = abZiel(); leiste(); stelle(); const z = ziel(); if (sofort) { B = z; flug = null; } else { B = { ...z, ab: z.ab * 1.3 }; fluege(z, 700); } neu(); }
-  $(".em-schalter").onclick = e => { const k = e.target.closest("[data-s]")?.dataset.s; if (!k) return; if (k.startsWith("j-")) Z.jahr = k.slice(2); else Z[k] = !Z[k]; const alt = grundAlt; leiste(); $(`[data-s="${k}"]`)?.focus({ preventScroll: true }); if (k === "echt") { B.ab *= alt / grund(); fluege(ziel(), 2600); } neu(); };
+  function zeige(a, sofort) { Z.ansicht = a; Z.laeuft = false; if (a !== "alle" && a !== "mond") Z.aus = false; abstand = abZiel(); leiste(); stelle(); const z = ziel(); if (sofort) { B = z; flug = null; } else { B = { ...z, ab: z.ab * 1.3 }; fluege(z, 700); if (a === "sonne" && !Z.vergleich && !matchMedia("(prefers-reduced-motion:reduce)").matches) lauf(); } neu(); }   // „Sonne“ läuft gleich los, sonst sieht man das Kreisen nicht
+  $(".em-schalter").onclick = e => { const k = e.target.closest("[data-s]")?.dataset.s; if (!k) return; if (k.startsWith("j-")) Z.jahr = k.slice(2); else Z[k] = !Z[k]; const alt = grundAlt; leiste(); $(`[data-s="${k}"]`)?.focus({ preventScroll: true }); if (k === "echt") { B.ab *= alt / grund(); fluege(ziel(), 2600); } if (k === "vergleich") zeige("sonne"); neu(); };
 
   /* ---------- Schilder ---------- */
   const tafel = NAMEN.map(([t, lat, lon, meer]) => { const s = document.createElement("div"); s.className = "em-schild" + (meer ? " meer" : ""); s.innerHTML = `<i>${t}</i>`; schilder.append(s); return { s, p: ort(lat, lon, 1.005), namen: true }; });
@@ -349,7 +350,7 @@ export function erdeMond(feld, { tempo = false } = {}) {
     }
     const jetzt = art();
     for (const { s, p, namen, wo, jahr, t } of tafel) {
-      if (!!wo === an || Z.ansicht === "mond" || (jahr && jetzt !== "jahr") || (wo && !jahr && jetzt !== "sonne" && !(Z.echt && jetzt === "phasen")) || t === "Sonne") { s.style.opacity = 0; continue; }
+      if (!!wo === an || Z.ansicht === "mond" || (jahr && !(jetzt === "jahr" && Z.zeiten)) || (wo && !jahr && jetzt !== "sonne" && !(Z.echt && jetzt === "phasen")) || t === "Sonne") { s.style.opacity = 0; continue; }
       if (wo) { wo().project(kam); const h = (1 - v1.y) / 2 * H - (jahr ? -26 : 12); if (v1.z > 1) { s.style.opacity = 0; continue; } s.style.opacity = 1; const halb = s.firstElementChild.offsetWidth / 2 + 6; s.style.transform = `translate(${Math.max(halb, Math.min(W - halb, (v1.x + 1) / 2 * W)).toFixed(1)}px,${h.toFixed(1)}px)`; continue; }
       v1.copy(p).applyMatrix4(dreht.matrixWorld); v2.copy(kam.position).sub(v1).normalize(); const vorn = v2.dot(v1.clone().normalize());
       const o = namen && !Z.namen ? 0 : Math.max(0, Math.min(1, (vorn - .16) * 6)); s.style.opacity = o; if (!o) continue;
@@ -374,8 +375,8 @@ export function erdeMond(feld, { tempo = false } = {}) {
       const w = versatz(k); mondOrt.set(fin.seite * Math.sqrt(abstand * abstand - w.lengthSq()), w.y, w.z); a = Math.atan2(-mondOrt.z, mondOrt.x);
       e1.copy(mondOrt).normalize(); e3.crossVectors(e1, e2.set(0, fin.y[1], fin.z[1])).normalize(); if (e3.y < 0) e3.negate(); bahnEbene.setFromUnitVectors(y, e3);
     } else {     // Bahn am höchsten bei Neumond: Schatten von Erde und Mond gehen aneinander vorbei
-      a = k === "sonne" ? Math.PI : k === "jahr" ? psi + (Z.jahrtag - 6.85) / MONAT * 2 * Math.PI : mondWinkel() * RAD; const eng = Math.max(0, Math.min(1, Math.log(MOND_ECHT / abstand) / Math.log(MOND_ECHT / MOND_NAH)));
-      bahnEbene.setFromAxisAngle(e1.set(0, 0, 1), Z.ansicht === "alle" ? misch(BAHN, BAHN_NAH, eng) : BAHN); mondOrt.set(Math.cos(a), 0, -Math.sin(a)).applyQuaternion(bahnEbene).multiplyScalar(abstand);
+      a = k === "sonne" ? Math.PI : k === "jahr" ? psi + (Z.jahre * 365 + Z.jahrtag - 6.85) / MONAT * 2 * Math.PI : mondWinkel() * RAD; const eng = Math.max(0, Math.min(1, Math.log(MOND_ECHT / abstand) / Math.log(MOND_ECHT / MOND_NAH)));
+      bahnEbene.setFromAxisAngle(e1.set(0, 0, 1), Z.ansicht === "alle" || k === "jahr" ? misch(BAHN, BAHN_NAH, eng) : BAHN); mondOrt.set(Math.cos(a), 0, -Math.sin(a)).applyQuaternion(bahnEbene).multiplyScalar(abstand);
     }
     mond.position.copy(mondOrt); achseM.value.copy(y);          // die Mondachse steht in echt fast senkrecht (1,5°) auf der Erdbahn
     /* gebundene Drehung: Länge 0 des Mondes zeigt immer zur Erde */
@@ -384,8 +385,8 @@ export function erdeMond(feld, { tempo = false } = {}) {
     schatten.value.set(0, 0, 0, 0); if (k === "sofi" && fin) { const w = versatz(k); schatten.value.set(w.x, w.y, w.z, 1); } mondU.finster.value = k === "mofi" && fin ? 1 : 0;
     wAn.value = Z.ansicht !== "erde" ? 1 : Z.wolken ? misch(.3, 1, weich(Math.max(0, Math.min(1, (B.ab * grund() - 1.75) / 1.2)))) : 0;   // aus der Nähe geben die Wolken den Blick frei
     /* Sonne: je Ansicht Größe und Platz */
-    const n = szeneName(), [r, d] = n === "sonne" ? [SONNE_R, SONNE_R * 1.24] : n === "nah" || n === "jahr" ? [SONNE_KLEIN, SONNE_NAH] : [SONNE_WEIT * SONNE_R / 23481, SONNE_WEIT];
-    ball.position.copy(sonne).multiplyScalar(d); ball.scale.setScalar(r); ball.rotation.y = -Z.dreh / 27 * 2 * Math.PI * -1; schein.position.copy(ball.position); schein.scale.setScalar(r * 2 / .4); sonneU.gluehen.value = n === "sonne" ? 0 : n === "nah" || n === "jahr" ? .22 : 1;
+    const n = szeneName(), [r, d] = n === "sonne" ? [SONNE_R, SONNE_R * 1.24] : n === "nah" || n === "jahr" ? [n === "jahr" ? 3.4 : SONNE_KLEIN, SONNE_NAH] : [SONNE_WEIT * SONNE_R / 23481, SONNE_WEIT];
+    ball.position.copy(sonne).multiplyScalar(d); ball.scale.setScalar(r); ball.rotation.y = (n === "sonne" ? 3 : Z.jahre * 365 + Z.jahrtag) / 27 * 2 * Math.PI; schein.position.copy(ball.position); schein.scale.setScalar(r * 2 / .4); sonneU.gluehen.value = n === "sonne" ? 0 : n === "nah" || n === "jahr" ? .22 : 1;
     jahresbahn.position.copy(ball.position); jahresbahn.scale.setScalar(SONNE_NAH);
     sonnenbild.position.copy(sonne).multiplyScalar(180); sonnenbild.scale.setScalar(52);
     /* Schatten und Lichtweg */
@@ -407,12 +408,30 @@ export function erdeMond(feld, { tempo = false } = {}) {
     /* in die freie Fläche zwischen den Leisten rücken */
     kam.aspect = W / H; kam.setViewOffset(W, H, 0, (rand.u - rand.o) / 2, W, H); kam.near = Math.max(.002, d * .02); kam.far = Math.max(3000, d * 6); kam.updateProjectionMatrix(); kam.updateMatrixWorld();
     sterne.position.copy(kam.position); sterne.scale.setScalar(Math.max(1, d / 80));
-    const ganz = n === "erde" || n === "mond"; bahn.visible = Z.ansicht === "alle" && n !== "jahr"; jahresbahn.visible = n === "jahr"; ball.visible = schein.visible = !ganz; schein.visible = !ganz && kraft.value > .02; schein.material.opacity = kraft.value; sonnenbild.visible = ganz && !Z.aus;
+    const ganz = n === "erde" || n === "mond"; bahn.visible = Z.ansicht === "alle" || n === "jahr"; jahresbahn.visible = n === "jahr"; ball.visible = schein.visible = !ganz; schein.visible = !ganz && kraft.value > .02; schein.material.opacity = kraft.value; sonnenbild.visible = ganz && !Z.aus;
     erde.visible = luft.visible = n !== "mond"; wolken.visible = n !== "mond" && wAn.value > 0; mond.visible = n !== "erde";
   }
 
   /* ---------- Zeichnen nur bei Bedarf ---------- */
-  const rand = { o: 0, u: 0 };
+  const rand = { o: 0, u: 0 }; let bewegtSich = null, ruheBei = "";   /* ruheBei: Regler und Schalter ändern das Bild ohne Bewegung */
+  /* Was gerade zu sehen ist, als einfache Werte. wieder() nimmt nur bekannte Felder an, weil der Stand aus einer Sicherung oder einem Teilen-Link kommen kann */
+  const rund = x => Math.round(x * 1000) / 1000, stand0 = () => { const { laeuft, std, ...z } = Z; for (const k in z) if (typeof z[k] === "number") z[k] = rund(z[k]); return { ...z, sofi: rund(std.sofi), mofi: rund(std.mofi), az: rund(B.az), ho: rund(B.ho), ab: rund(B.ab) }; };
+  function wieder(l) {
+    if (!l || typeof l !== "object") return; const zahl = (v, a, b) => Number.isFinite(v) && v >= a && v <= b;
+    for (const [k, a] of [["ansicht", ["sonne", "erde", "mond", "alle"]], ["modus", ["phasen", "sofi", "mofi"]], ["jahr", JAHR.map(j => j[0])]]) if (a.includes(l[k])) Z[k] = l[k];
+    for (const [k, b] of [["zeit", 24], ["tag", MONAT], ["jahrtag", 365], ["jahre", 1e6]]) if (zahl(l[k], 0, b)) Z[k] = l[k];
+    for (const k of ["zeiten", "vergleich", "wolken", "namen", "echt", "licht", "kegel", "aus", "blickHier"]) if (typeof l[k] === "boolean") Z[k] = l[k];
+    for (const k of ["sofi", "mofi"]) if (zahl(l[k], -3, 3)) Z.std[k] = l[k];
+    abstand = abZiel(); kraft.value = Z.aus ? 0 : 1; leiste(); stelle(); B = ziel(); if (zahl(l.az, -1e6, 1e6)) B.az = l.az; if (zahl(l.ho, -88, 88)) B.ho = l.ho; if (zahl(l.ab, .01, 3)) B.ab = l.ab; flug = null; neu();
+  }
+  /* Das Bild ohne Leisten, so wie es gerade zu sehen ist */
+  function aufnahme() {
+    setze(voll); male(); const d = R.getPixelRatio(), o = Math.round(rand.o * d), h = Math.round((H - rand.o - rand.u) * d), c = document.createElement("canvas"); c.width = lw.width; c.height = h; const x = c.getContext("2d"); x.drawImage(lw, 0, -o);
+    if (!fenster.hidden && art() === "sofi") { const [l, t, g] = ["left", "top", "width"].map(k => parseFloat(fenster.style[k]) * d); x.save(); x.beginPath(); x.arc(l + g / 2, t - o + g / 2, g / 2, 0, 7); x.clip(); x.drawImage(scheibe, l, t - o, g, g); x.restore(); }
+    /* eine einzelne Kugel braucht links und rechts keinen leeren Himmel */
+    let bild = c; if (Z.ansicht !== "alle" && Z.ansicht !== "sonne" && c.width > h) { bild = document.createElement("canvas"); bild.width = bild.height = h; bild.getContext("2d").drawImage(c, Math.round((h - c.width) / 2), 0); }
+    return new Promise((ok, nein) => bild.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92));
+  }
   let id = 0, zuletzt = 0, dichte = 1, voll = 1, glatt = 0, stillAb = 0, bilder = 0, gesetzt = 0, langsam = 0, schnell = 0;
   const neu = () => { if (!id && !tot && !el.hidden) { id = requestAnimationFrame(schritt); } };
   const setze = d => { if (Math.abs(d - gesetzt) > .01) { gesetzt = d; R.setPixelRatio(d); R.setSize(W, H, false); } };
@@ -429,7 +448,7 @@ export function erdeMond(feld, { tempo = false } = {}) {
     setze(rege ? Math.min(dichte, voll) : voll);
     male(); bilder++;
     if (tempo) messung(dt, rege);
-    if (rege) neu(); else { zuletzt = 0; }
+    if (rege) { if (!bewegtSich) { bewegtSich = true; beiRege?.(); } neu(); } else { zuletzt = 0; if (beiRuhe) { const l = stand0(), k = JSON.stringify(l); if (bewegtSich !== false || k !== ruheBei) { bewegtSich = false; ruheBei = k; beiRuhe(l); } } else bewegtSich = false; }
   }
   function male() {
     stelle(); blick(); szene.updateMatrixWorld(); kachelnWaehlen(); R.setScissorTest(false); R.setViewport(0, 0, W, H); R.clear(); R.render(szene, kam); schilderSetzen();
@@ -457,9 +476,9 @@ export function erdeMond(feld, { tempo = false } = {}) {
   function messung(dt, rege) { if (!mess) { mess = document.createElement("div"); mess.className = "em-tempo"; el.append(mess); } mess.textContent = `${rege ? Math.round(1000 / (glatt || dt)) + " Bilder/s" : "steht still"}\nAuflösung ${Math.round(gesetzt * W)}×${Math.round(gesetzt * H)} (${Math.round(gesetzt / voll * 100)} %)\nBilder ${tagFein}/${fein}`; }
   const ro = new ResizeObserver(() => { W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); voll = Math.min(devicePixelRatio || 1, 3, Math.sqrt(6e6 / (W * H))); dichte = Math.min(dichte === 1 ? voll : dichte, voll); gesetzt = 0; messeRand(); neu(); });
   ro.observe(el);
-  zeige("erde", true);
+  zeige("erde", true); if (stand) wieder(stand);
 
-  return { el, Z, fertig, kacheln: () => [...kacheln.values()].filter(q => q.netz?.visible).map(q => q.k), ruhig: () => !klaeuft && !id, zeige: a => zeige(a, true), setze: o => { Object.assign(Z, o); abstand = abZiel(); kraft.value = Z.aus ? 0 : 1; leiste(); stelle(); B = ziel(); flug = null; neu(); },
+  return { el, Z, fertig, lage: stand0, wieder, foto: aufnahme, halt: () => { if (Z.laeuft) lauf(); }, kacheln: () => [...kacheln.values()].filter(q => q.netz?.visible).map(q => q.k), ruhig: () => !klaeuft && !id, zeige: a => zeige(a, true), setze: o => { Object.assign(Z, o); abstand = abZiel(); kraft.value = Z.aus ? 0 : 1; leiste(); stelle(); B = ziel(); flug = null; neu(); },
     blick: b => { Object.assign(B, b); grenzen(); neu(); }, bilder: () => bilder, male, geometrie: () => { stelle(); szene.updateMatrixWorld(); return { achse: achseE.value.toArray(), mond: mondOrt.toArray(), sonne: sonne.toArray(), versatz: ['sofi', 'mofi'].map(k => versatz(k).toArray()), ort: (la, lo) => ort(la, lo).applyMatrix4(dreht.matrixWorld).toArray(), mondVorn: new T.Vector3(1, 0, 0).applyQuaternion(mond.quaternion).toArray() }; },
     weg() { tot = true; cancelAnimationFrame(id); ro.disconnect(); texturen.forEach(t => t.dispose()); kacheln.forEach(q => q.netz?.material.uniforms.tag.value.dispose()); kugel.dispose(); R.dispose(); R.forceContextLoss(); el.remove(); } };
 }

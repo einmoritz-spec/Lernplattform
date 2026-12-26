@@ -1962,7 +1962,7 @@ addEventListener("hashchange", e => {
 /* Arbeitsblatt schließen (X): zur Seite, von der aus der Editor geöffnet wurde – andere Blätter dazwischen zählen nicht */
 const istBlatt = h => /^#\/arbeitsblatt/.test(h);
 window.abSchliessen = () => { const z = window.LP_ZURUECK?.herkunft(h => !istBlatt(h)) || "#/"; if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "film", "brett", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "film", "modell", "brett", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
   const da = document.querySelector(`link[href="${href}"]`);

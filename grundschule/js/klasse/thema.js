@@ -26,6 +26,7 @@
   const artikelVon = key => window.Klexikon?.artikelZu(key) || [];
   const spieleVon = key => spieleJe?.get(key) || [];
   const filmeVon = key => window.Filme?.THEMEN[key] || [];
+  const modelleVon = key => window.Modelle?.vonThema(key) || [];
   function vorbereiten() {
     return laden ||= Promise.all([
       fetch("daten/index.json").then(r => r.json()).then(d => { index = d; }),
@@ -48,7 +49,7 @@
   }
 
   function Instanz(el, nr) {
-    const E = () => einst(nr ? "thema" + (nr + 1) : "thema", { fach: "", id: "", reiter: "", i: -1, blatt: "", spiel: "", artikel: "", film: "", fachF: "alle", klF: "" });
+    const E = () => einst(nr ? "thema" + (nr + 1) : "thema", { fach: "", id: "", reiter: "", i: -1, blatt: "", spiel: "", artikel: "", film: "", modell: "", fachF: "alle", klF: "" });
     let q = "", ro = null, roT = 0, nat = null, z = { s: 1, x: 0, y: 0 };
     const I = { el };
     const thema = () => { const e = E(); return index.find(t => t.fach === e.fach && t.id === e.id); };
@@ -60,7 +61,8 @@
       if (e.blatt && ABSpeicher.holen(e.blatt)) return blattZeigen(t);
       if (e.spiel && spieleVon(t.fach + "/" + t.id).some(s => s.id === e.spiel)) return spielZeigen(t);
       if (e.film && filmeVon(t.fach + "/" + t.id).includes(e.film)) return filmZeigen(t);
-      e.blatt = e.spiel = e.film = "";
+      if (e.modell && modelleVon(t.fach + "/" + t.id).some(m => m.id === e.modell)) return modellZeigen(t);
+      e.blatt = e.spiel = e.film = e.modell = "";
       if (e.i >= 0 && bilderVon(t)[e.i]) return bildZeigen(t);
       e.i = -1; themaZeigen(t);
     }
@@ -89,7 +91,7 @@
       };
       liste();
     }
-    const inhalt = t => { const k = t.fach + "/" + t.id; return bilderVon(t).length + filmeVon(k).length + spieleVon(k).length + blaetterVon(k).length; };
+    const inhalt = t => { const k = t.fach + "/" + t.id; return bilderVon(t).length + filmeVon(k).length + modelleVon(k).length + spieleVon(k).length + blaetterVon(k).length; };
     function liste() {
       const e = E(), box = $(".kw-th-liste", el); if (!box) return;
       const w = norm(q.trim()).split(/\s+/).filter(Boolean);
@@ -109,14 +111,14 @@
           <div>${ohne.sort((a, b) => a.titel.localeCompare(b.titel, "de")).map(t => `<button data-k="${esc(t.fach)}/${esc(t.id)}" style="--f:var(--${esc(t.fach)})"><i></i>${esc(kurzTitel(t.titel))}</button>`).join("")}</div></details>` : "");
       box.onclick = ev => {
         const k = ev.target.closest("[data-k]")?.dataset.k; if (!k) return;
-        const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "", artikel: "", film: "" }); speichern(); zeichne();
+        const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "", artikel: "", film: "", modell: "" }); speichern(); zeichne();
       };
     }
 
     /* ---------- Thema: Reiter Bilder / Filme / Spiele / Arbeitsblätter ---------- */
     function themaZeigen(t) {
       const e = E(), key = t.fach + "/" + t.id, bi = bilderVon(t), sp = spieleVon(key), bl = blaetterVon(key);
-      const reiter = [["bilder", "Bilder", bi.length], ["filme", "Filme", filmeVon(key).length], ["klexikon", "Klexikon", artikelVon(key).length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
+      const reiter = [["bilder", "Bilder", bi.length], ["filme", "Filme", filmeVon(key).length], ["modelle", "3D", modelleVon(key).length], ["klexikon", "Klexikon", artikelVon(key).length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
       if (!reiter.some(([r, , n]) => r === e.reiter && (n || r === "blaetter"))) e.reiter = (reiter.find(([, , n]) => n) || ["blaetter"])[0];
       el.innerHTML = `<div class="kw-th kw-th-thema" style="--f:var(--${esc(t.fach)})">
         <div class="kw-th-kopf">
@@ -147,6 +149,9 @@
         Filme.daten().then(() => { if (box.isConnected && e.reiter === "filme") box.innerHTML = `<div class="kw-th-bilder kw-th-filme">${Filme.vonThema(key).map(f => `<button data-f="${esc(f.id)}"><span><img alt="" loading="lazy" src="${Filme.poster(f)}"><i>${Filme.IC.play}${Filme.dauer(f.s)}</i></span><small>${esc(f.t)}</small></button>`).join("")}</div>`; })
           .catch(() => { if (box.isConnected) box.innerHTML = `<div class="kw-leer"><b>Die Filme konnten nicht geladen werden.</b></div>`; });
         box.onclick = ev => { const b = ev.target.closest("[data-f]"); if (!b) return; e.film = b.dataset.f; speichern(); zeichne(); };
+      } else if (e.reiter === "modelle") {
+        box.innerHTML = `<div class="kw-th-bilder kw-th-filme">${modelleVon(key).map(m => `<button data-m="${esc(m.id)}"><span><img alt="" loading="lazy" src="${Modelle.bild(m)}"></span><small>${esc(m.t)}</small></button>`).join("")}</div>`;
+        box.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; e.modell = b.dataset.m; speichern(); zeichne(); };
       } else if (e.reiter === "spiele") {
         box.innerHTML = `<div class="kw-th-spiele">${spieleVon(key).map(s => `<button data-s="${esc(s.id)}"><b>${esc(s.titel)}</b><small>${esc(s.kurz || s.unter || "")}</small></button>`).join("")}</div>`;
         box.onclick = ev => { const b = ev.target.closest("[data-s]"); if (!b) return; e.spiel = b.dataset.s; speichern(); zeichne(); };
@@ -209,7 +214,7 @@
       zoomBinden();
     }
     function blaettern(d) { const e = E(), t = thema(), n = bilderVon(t).length, i = e.i + d; if (i < 0 || i >= n) return; e.i = i; z = { s: 1, x: 0, y: 0 }; speichern(); bildZeigen(t); }
-    function zurRaster() { E().i = -1; E().blatt = E().spiel = E().artikel = E().film = ""; speichern(); zeichne(); }
+    function zurRaster() { E().i = -1; E().blatt = E().spiel = E().artikel = E().film = E().modell = ""; speichern(); zeichne(); }
     /* Rahmen so groß wie das Bild im Feld (damit die Stift-Ebene zum Bild passt) */
     function passen() {
       const bu = $(".kw-th-bild .kw-buehne", el), r = $(".kw-bi-rahmen", el); if (!bu || !r || !nat) return;
@@ -266,6 +271,11 @@
       if (f.film !== e.film) Object.assign(f, { film: e.film, sek: 0, quelle: "" });
       box.addEventListener("click", ev => { if (ev.target.closest('[data-t="wahl"]')) { ev.stopPropagation(); zurRaster(); } }, true);
       W.film.zeige(box, { nr: EINBETT + nr });
+    }
+    function modellZeigen(t) {
+      const e = E(), key = t.fach + "/" + t.id, box = einbett(t, "modell"), m = einst("modell" + (EINBETT + nr + 1), { modell: "", stand: null, quelle: "" });
+      if (m.modell !== e.modell || m.thema !== key) Object.assign(m, { modell: e.modell, thema: key, stand: Modelle.modell(e.modell).themen[key], quelle: "" });
+      W.modell.zeige(box, { nr: EINBETT + nr, eingebettet: true });
     }
     async function spielZeigen(t) {
       const e = E(), s = spieleVon(t.fach + "/" + t.id).find(x => x.id === e.spiel), box = einbett(t, "spiel");
