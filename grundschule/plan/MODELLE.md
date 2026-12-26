@@ -61,6 +61,15 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - **Schnittflächen** zeigen nach vorn (−y in der Datei). Das Einsetzen legt die Teile nebeneinander, von der Seite gesehen lägen sie hintereinander.
 - **Maschinen, die laufen** (Vorbild `modelle/dampfmaschine/`): Der Plan bekommt `gang` (Bewegungen über eine Umdrehung) und `ms` (Dauer). Im Schalter „Namen“ und in den Spielen steht die Maschine still. Während sie läuft, meldet der Betrachter kein `beiRege`, damit Striche an der Tafel liegen bleiben.
 
+## Eine Bohne wächst
+
+- `modelle/bohne/`: `pflanze.js` rechnet zu jedem Tag die ganze Pflanze (ohne Grafik), `glsl.js` Erde und Wurzeln, `bilder.js` zeichnet Blattadern, Sprenkel und Lineal, `bohne.js` Szene und Bedienung. Keine geladenen Bilder.
+- Zeitplan ändern: Regler zu Tag in `RP`/`RT`, Sätze in `PHASEN`, Stängelstücke in `KNOTEN`, Kamera in `BLICK` (`bohne.js`). Belege für die Tage: `modelle/bohne/QUELLEN.md`.
+- Der Boden ist immer zur Kamera hin aufgeschnitten. Die Schnittfläche schreibt keine Tiefe, deshalb bleiben Wurzeln dahinter sichtbar.
+- Fachlich wichtig: Bei der Garten- und Buschbohne kommen die Keimblätter über die Erde, bei der Feuerbohne bleiben sie darin. Das Modell zeigt eine Buschbohne, sie windet sich nicht.
+- Startansicht je Thema mit `{ tag: 58 }`.
+- Test: `node grundschule/tools/test/modell_bohne_test.js [Ordner für Bilder]`.
+
 ## Würfelgebäude
 
 - `modelle/wuerfelgebaeude/`: `bau.js` rechnet (Bauplan, Ansichten, Rätsel), `wuerfelgebaeude.js` zeichnet. Drei Ansichten: Bauen, Ansichten, Rätsel (fünf Arten).
