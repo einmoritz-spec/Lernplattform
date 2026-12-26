@@ -47,3 +47,6 @@ html,body{margin:0;height:100%;background:#0a1626;overflow:hidden}
 @container (max-width:400px){.kn-ansicht button{padding:0 9px}}
 @container (max-height:480px) and (min-width:700px){.kn-unten{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.kn-wert{grid-column:1/-1}.kn-wahl:only-child,.kn-regler[hidden]+.kn-wahl{grid-column:1/-1}}
 @container (min-width:1500px) and (min-height:800px){.kn{font-size:18px}.kn-wert{font-size:21px}.kn button{min-height:54px;min-width:54px}.kn-regler{width:520px}.kn .bild,.kn .kn-lauf{width:54px;height:54px}.kn .bild svg{width:40px;height:40px}.kn .z,.kn .bild .z{width:32px;height:32px}}
+/* Beim Drehen treten die Leisten zurück, wie bei ../erde-mond */
+.kn-oben,.kn-unten,.kn-schalter{transition:opacity .25s}
+.kn.dreht .kn-oben,.kn.dreht .kn-unten,.kn.dreht .kn-schalter{opacity:.2}

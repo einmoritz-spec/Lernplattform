@@ -294,11 +294,11 @@ export function koerpernetze(feld, { tempo = false } = {}) {
   lw.addEventListener("pointermove", e => {
     const h = hand.get(e.pointerId); if (!h) { if (e.pointerType === "mouse" && !laufend.length) lw.classList.toggle("tippbar", !!treffer(e.clientX, e.clientY)); return; }
     const x = e.clientX - h.x, y = e.clientY - h.y, dt = Math.max(e.timeStamp - h.t, 1); bewegt += Math.abs(x) + Math.abs(y); Object.assign(h, { x: e.clientX, y: e.clientY, t: e.timeStamp });
-    if (hand.size === 1 && bewegt < 8) return; flug = null;
+    if (hand.size === 1 && bewegt < 8) return; flug = null; el.classList.add("dreht");
     if (hand.size === 2) { const w = weite(); if (w > 10) { zoome(spreiz / w); spreiz = w; } drehe2(x / 2, y / 2); return; }
     if (hand.size === 1) { drehe2(x, y); schwung.x = misch(schwung.x, x / dt, .5); schwung.y = misch(schwung.y, y / dt, .5); }
   });
-  const los = e => { const h = hand.get(e.pointerId); if (!h) return; hand.delete(e.pointerId); if (e.timeStamp - h.t > 70 || hand.size || bewegt < 8) schwung.x = schwung.y = 0;
+  const los = e => { const h = hand.get(e.pointerId); if (!h) return; hand.delete(e.pointerId); if (!hand.size) el.classList.remove("dreht"); if (e.timeStamp - h.t > 70 || hand.size || bewegt < 8) schwung.x = schwung.y = 0;
     if (e.type === "pointerup" && bewegt < 8 && !hand.size && ersterFinger && !tippe(e.clientX, e.clientY)) { if (e.timeStamp - tippZeit < 330) { fliege(ziel()); tippZeit = 0; } else tippZeit = e.timeStamp; } neu(); };
   lw.addEventListener("pointerup", los); lw.addEventListener("pointercancel", los);
   lw.addEventListener("wheel", e => { e.preventDefault(); zoome(Math.exp(Math.max(-60, Math.min(60, e.deltaY * (e.deltaMode ? 20 : 1))) * .0025)); }, { passive: false });
