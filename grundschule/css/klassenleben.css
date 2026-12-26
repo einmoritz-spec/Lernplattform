@@ -136,7 +136,7 @@ body.kl-pop-offen{overflow:hidden}
   .kl-filter{gap:8px}.kl-anzahl{margin-left:0}
   .kl-karten{grid-template-columns:1fr;gap:10px}
   .kl-k{min-height:0}
-  .kl-pop{padding:0;align-items:stretch}
+  .kl-pop{padding:0}   /* nicht align-items:stretch: das staucht .kl-box auf Bildschirmhöhe, und overflow:hidden schneidet den Rest ab */
   .kl-box{border-radius:0;min-height:100%}
   .kl-box-kopf{flex-direction:column-reverse;gap:8px;padding:14px 18px 0}
   .kl-box-knoepfe{align-self:flex-end}
