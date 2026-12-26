@@ -65,3 +65,11 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - Bis 1 000 000 sind alle Teile ab dem Tausender zehnmal kleiner gezeichnet, sonst wäre die Tafel für die Einer zu groß. Die wahren Größen zeigt „Echte Größe“.
 - Fürs Arbeitsblatt gibt es zusätzlich den einstellbaren Baustein „Zahlen mit Würfelmaterial“ (`js/blatt/bausteine-wuerfelmaterial.js`) mit denselben Farben.
 - Test für beides: `node grundschule/tools/test/modell_stellenwerte_test.js`.
+
+## Berge und Karte
+
+- `modelle/berge/`: `land.js` rechnet ohne Grafik (Höhen lesen, Übungsberge, Höhenlinien, Stellen für Höhenzahlen, Rätsel), `berge.js` zeichnet. Ansichten: Berg, Linien (steigendes Wasser), Schichten, Karte (Landschaft wird flach), Rätsel.
+- Berg und Karte sind dieselbe Fläche aus zwei Blickwinkeln in einem WebGL-Bild. Schrift, Fähnchen und Rätselkarten liegen auf einer zweiten Zeichenfläche. `foto()` setzt beide auf weißem Grund zusammen.
+- Neue Landschaft: in `tools/modell_berge.py` (Ort, Ausschnitt, Datum des Satellitenbilds) und in `LAND` (`land.js`) eintragen, etwa 220 KB. Namen und Lage am Satellitenbild prüfen. Geladen wird immer nur die gezeigte Landschaft.
+- Die Rechte verlangen den Copernicus-Hinweis im Wortlaut, er steht hinter dem „i“ und als Quelle am Bild fürs Arbeitsblatt (`QUELLEN.md`).
+- Test: `node grundschule/tools/test/modell_berge_test.js [Ordner für Bilder]`.
