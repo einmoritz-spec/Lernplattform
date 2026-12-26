@@ -43,6 +43,9 @@ const LISTE = [
     w: ["Pflanze", "Blume", "Blütenblatt", "Kelchblatt", "Staubblatt", "Stempel", "Narbe", "Griffel", "Fruchtknoten", "Samenanlagen", "Bestäubung", "Pollen"],
     bq: { a: "netz", w: "3D-Modell nach „Anatomy of a flower“ von arloopa (Sketchfab), in Teile zerlegt und bearbeitet", l: "CC BY 4.0", u: "https://sketchfab.com/3d-models/anatomy-of-a-flower-4ce0afd091d742e286a0de156e183d95" },
     themen: { "sachunterricht/pflanzen-wachstum": null, "sachunterricht/fruehblueher": null, "sachunterricht/insekten-bienen": null, "schulgarten/blumen-zierpflanzen": null } },
+  { id: "bohne", t: "Eine Bohne wächst", ordner: "modelle/bohne/", datei: "bohne.js", fn: "bohne", css: "bohne.css", bild: "vorschau.webp",
+    w: ["Pflanze", "Samen", "Keimung", "keimen", "Keimling", "Keimwurzel", "Keimblatt", "Samenschale", "Wurzel", "Stängel", "Laubblatt", "Blüte", "Hülse", "Buschbohne", "Gartenbohne", "Wachstum", "Erde", "Boden", "Lebenskreislauf"], bq: { a: "eigen" },
+    themen: { "sachunterricht/pflanzen-wachstum": null, "schulgarten/aussaat-keimung": null, "schulgarten/gemueseanbau": { tag: 58 }, "schulgarten/saatgut-vermehrung": { tag: 100 } } },
 ];
 const modell = id => LISTE.find(m => m.id === id);
 const vonThema = thema => LISTE.filter(m => thema in m.themen);

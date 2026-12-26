@@ -58,6 +58,15 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete|dampfmaschine]`.
 - **Maschinen, die laufen** (Vorbild `modelle/dampfmaschine/`): Der Plan bekommt `gang` (Bewegungen über eine Umdrehung) und `ms` (Dauer). Im Schalter „Namen“ und in den Spielen steht die Maschine still. Während sie läuft, meldet der Betrachter kein `beiRege`, damit Striche an der Tafel liegen bleiben.
 
+## Eine Bohne wächst
+
+- `modelle/bohne/`: `pflanze.js` rechnet zu jedem Tag die ganze Pflanze (ohne Grafik), `glsl.js` Erde und Wurzeln, `bilder.js` zeichnet Blattadern, Sprenkel und Lineal, `bohne.js` Szene und Bedienung. Keine geladenen Bilder.
+- Zeitplan ändern: Regler zu Tag in `RP`/`RT`, Sätze in `PHASEN`, Stängelstücke in `KNOTEN`, Kamera in `BLICK` (`bohne.js`). Belege für die Tage: `modelle/bohne/QUELLEN.md`.
+- Der Boden ist immer zur Kamera hin aufgeschnitten. Die Schnittfläche schreibt keine Tiefe, deshalb bleiben Wurzeln dahinter sichtbar.
+- Fachlich wichtig: Bei der Garten- und Buschbohne kommen die Keimblätter über die Erde, bei der Feuerbohne bleiben sie darin. Das Modell zeigt eine Buschbohne, sie windet sich nicht.
+- Startansicht je Thema mit `{ tag: 58 }`.
+- Test: `node grundschule/tools/test/modell_bohne_test.js [Ordner für Bilder]`.
+
 ## Stellenwerte (Zahlenraum bis 1000 und bis 1 000 000)
 
 - `modelle/stellenwerte/`: `stellen.js` rechnet (Zerlegen, Bündeln, Zahlwort, Rätsel), `stellenwerte.js` zeichnet. Drei Ansichten: Zahl legen, Echte Größe, Rätsel.
