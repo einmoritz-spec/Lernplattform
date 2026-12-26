@@ -28,3 +28,5 @@ Mit dem Stift hält das Abspielen an. Striche gehören zur gezeigten Ansicht und
 `beiRege()` meldet, dass es sich bewegt, `beiRuhe(lage)` jede neue Ansicht im Stillstand, auch nach Reglern und Schaltern.
 
 Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im Repo-Ordner).
+
+„Warum rot?“ in „Sonne, Erde und Mond“ (Zusammen, Mondfinsternis) öffnet `modelle/mondfinsternis` im selben Feld. Moritz wollte dafür kein eigenes Modell in der Liste (26.12.2026). `erde-mond.js` reicht `lage`, `foto`, `halt`, `beiRege` und `beiRuhe` weiter, die Werte stehen mit `rot…` im selben Stand.

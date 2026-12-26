@@ -16,7 +16,7 @@ Gerechnet mit `python3 grundschule/tools/modell_erde_mond.py <Ordner>` (braucht 
 
 NASA-Bilder sind für Bildungszwecke mit Quellenangabe frei nutzbar (nasa.gov/nasa-brand-center/images-and-media).
 
-Gerendert wird mit three.js (`three-klein.js`, MIT). Sterne im Hintergrund sind zufällig verteilt, keine echten Sternbilder.
+Gerendert wird mit three.js (`../three-klein.js`, MIT). Sterne im Hintergrund sind zufällig verteilt, keine echten Sternbilder.
 
 Das Gelände der Erde ist in der Beleuchtung neunfach überhöht, das des Mondes 1,5-fach, damit man es sieht.
 
