@@ -98,3 +98,8 @@ Aus dem Planen der Beispielstunden. Voreinstellungen entsprechen dem alten Verha
 ## Zahlen mit Würfelmaterial (26.12.2026)
 
 Eigener Baustein `wuerfelmaterial` statt einer Einstellung bei `stellenwert`: Dort stehen Ziffern in einer Tabelle, hier ist das gezeichnete Material (Würfel, Stange, Platte) der Inhalt. Alle Aufgaben (ablesen, zeichnen, bündeln, vergleichen, Übersicht) sind Einstellungen dieses einen Eintrags. Bis zum Tausender stimmen alle Größen zueinander, mit ZT und HT passen die Tausender nicht mehr in wahrer Größe aufs Blatt. Dann sind Stange und Platte aus kleinen Tausenderwürfeln mit eigenem Gitter gebaut, und eine abschaltbare Zeile (`legende`) erklärt den kleinen Tausender (Hinweis von Moritz, 26.12.2026: sonst sieht ein T aus wie ein E).
+
+## Zahlenkärtchen (26.12.2026)
+
+Kein eigener Baustein, sondern eine Einstellung der Stellenwerttafel: `form: "karten"` zeichnet je Zahl ein Kärtchen zum Ausschneiden mit kleiner Tafel und Schreiblinie. Bis T passen drei nebeneinander, ab ZT zwei.
+`leer: true` lässt die Kärtchen leer, eigene Zahlen gehen vor. Neu bei den Stellen ist „bis M“ (`MHTZTTHZE`), auch für die normale Tafel. Ohne `form` bleibt alles wie vorher.
