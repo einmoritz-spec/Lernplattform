@@ -136,6 +136,7 @@ baustein("versickern", {
       });
       y += 2 * R + (eng ? 3 : 6); br.push(y - 1.5);
     }
+    s += `<rect data-bsp="1" x="${r2(0)}" y="${r2(0)}" width="${r2(cw)}" height="${r2(y)}" fill="none" stroke="none"/>`; // Beispiel = erster Boden, Becher und Platz
     const t3 = schritt(c, 3, V3, y); s += t3.svg; y += t3.h + 6;
     const w = satzT(c, WEIL, 0, y, c.w), einzeile = !halb && w.h < fsz(c) * 2;
     s += w.svg; y += einzeile ? fsz(c) * 1.1 : w.h + 8;

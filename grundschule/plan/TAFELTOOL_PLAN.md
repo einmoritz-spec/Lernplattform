@@ -165,7 +165,14 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Gruppen: Wer später kommt, steht unter „Noch ohne Gruppe“ (antippen oder ziehen); wer fehlt, behält seine Gruppe.
 - Tests: `tafel_funktionen.py` nimmt Namen einzelner Teile, `tafelkarten.py` nimmt `--nur 1366|1920|tablet|handy` – so laufen sie nebeneinander.
 
-## Spiele und Rituale: Durchsicht (26. Dez. 2026)
+## 11. Obere Leiste am Handy (26. Dez. 2026)
+
+- Am Handy (bis 600 px Breite, quer bis 500 px Höhe mit Touch) steht statt der Leiste oben links ein Knopf mit Werkzeugname und Pfeil, rechts nur „Schließen“.
+  Der Pfeil klappt alle Werkzeuge mit Namen auf, darunter Anordnung, Klasse, Timer, Stift, zweiter Bildschirm, Teilen und Vollbild (`obenHandy`, `menueHandy` in `kern.js`).
+- Hochkant hat der Knopf eine eigene Zeile und blendet sich wie die Steuerleiste nur in Ruhe aus. Quer erscheint er wie bisher beim Antippen einer freien Stelle.
+- Ab Tablet bleibt die Leiste. Test: `tafel_handy_test.js`.
+
+## 12. Spiele und Rituale: Durchsicht (26. Dez. 2026)
 - Alle 159 Einträge mit Tafelansicht durchgesehen. Vorher zeigten rund 140 nur Regeln, jetzt haben 123 ein Werkzeug mit Inhalt, die übrigen (Augen zu, Material in der Hand) bleiben bei den Regeln.
 - Auswahl (`js/klasse/aktiv.js`): Suche, Filter (bis 5 Min., Wach, Konzentriert, Ruhig, ohne Material), Zufall, zuletzt benutzt.
 - Aufbau der Inhalte und Werkzeuge: `KLASSENLEBEN_FORMAT.md`, Abschnitt „Tafel“.

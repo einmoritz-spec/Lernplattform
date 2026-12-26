@@ -78,6 +78,7 @@ baustein("bruchteile", {
     let svg = ""; const br = [];
     its.forEach((it, i) => {
       const s = i % sp, r = Math.floor(i / sp), x0 = s * (cw + gap), y0 = r * (zh + 4);
+      if (!i) svg += `<rect data-bsp="1" x="${r2(x0)}" y="${r2(y0)}" width="${r2(cw)}" height="${r2(zh)}" fill="none" stroke="none"/>`; // Beispiel = ganzer erster Bruch
       const f0 = form(it, 0, 0, g, c.loes, c.loes);
       svg += `<g transform="translate(${r2(x0 + (cw - f0.w) / 2)} ${r2(y0 + (g - f0.h) / 2)})">${f0.svg}</g>`;
       const yb = y0 + g + 3 + fs * .9, mx = x0 + cw / 2;

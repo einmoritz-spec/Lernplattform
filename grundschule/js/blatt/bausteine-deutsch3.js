@@ -345,6 +345,8 @@ baustein("zeitformen", {
       const form = formen[r];
       const zellen = spalten.map((s0, i) => { const t = form[s0.k], cw = cws[i], sz = spGr[i]; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: xs[i] + 2, y0: 0, farbe: s0.i < 0 || it.sicht[s0.i] ? undefined : L }); });
       const rh = Math.max(zh, ...zellen.map(t => t.h + 2.4));
+      const leer = r ? -1 : spalten.findIndex(s0 => s0.i >= 0 && !it.sicht[s0.i]);   // Beispiel = ganze erste Form („er findet“)
+      if (leer >= 0) svg += `<rect data-bsp="1" x="${r2(xs[leer])}" y="${r2(y)}" width="${r2(cws[leer])}" height="${r2(rh)}" fill="none" stroke="none"/>`;
       spalten.forEach((s0, i) => { const vis = s0.i < 0 || it.sicht[s0.i]; svg += S.rect(xs[i], y, cws[i], rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
       if (it.grp != null && it.erst && r > 0) svg += S.linie(0, y, c.w, y, { d: .7, farbe: FARBE.tinte });
       y += rh; br.push(y);
@@ -403,7 +405,9 @@ baustein("rede", {
       const sp = { t: " " };
       const runs = it.vorn ? [{ t: `${i + 1}. `, b: true }, { t: `${gross(w)} ${v}` }, sp, box(":„"), sp, { t: r }, sp, box(zz + "“")]
         : [{ t: `${i + 1}. `, b: true }, box("„"), sp, { t: r }, sp, box(zz === "." ? "“," : zz + "“,"), sp, { t: `${v} ${w}` }, sp, box(".")];
-      const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y, lh: +d.sh > 0 ? Math.max(1.8, (+d.sh + 3) / (c.size * PT)) : 1.8, loes: c.loes, boxH: +d.sh || 0 }); svg += s.svg; y += s.h + 1; br.push(y);
+      const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y, lh: +d.sh > 0 ? Math.max(1.8, (+d.sh + 3) / (c.size * PT)) : 1.8, loes: c.loes, boxH: +d.sh || 0 });
+      if (!i) svg += `<rect data-bsp="1" x="${r2(0)}" y="${r2(y)}" width="${r2(c.w)}" height="${r2(s.h)}" fill="none" stroke="none"/>`; // Beispiel = ganzer erster Satz
+      svg += s.svg; y += s.h + 1; br.push(y);
     });
     return { h: y, svg, br };
   },
