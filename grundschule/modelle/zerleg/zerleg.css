@@ -33,8 +33,6 @@
 /* Beim Drehen treten die Leisten zurück, wie bei ../erde-mond */
 .zl-oben,.zl-unten,.zl-schalter{transition:opacity .25s}
 .zl.dreht .zl-oben,.zl.dreht .zl-unten,.zl.dreht .zl-schalter{opacity:.2}
-/* Tafel am Handy: oben links liegt dort schon der Knopf der Karte */
-@container (max-width:520px) and (min-height:481px){.kw-mo .zl-oben{padding-top:46px}}
 .zl{background:radial-gradient(#12233a,#0a1626)}
 .zl-schilder span{position:absolute;left:0;top:0;white-space:nowrap;font-size:14px;font-weight:600;color:#fff;text-shadow:0 0 5px #0a1626,0 0 2px #0a1626}
 .zl-linien{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}

@@ -49,5 +49,3 @@
 /* Beim Drehen treten die Leisten zurück, wie bei ../erde-mond */
 .kn-oben,.kn-unten,.kn-schalter{transition:opacity .25s}
 .kn.dreht .kn-oben,.kn.dreht .kn-unten,.kn.dreht .kn-schalter{opacity:.2}
-/* Tafel am Handy: oben links liegt dort schon der Knopf der Karte */
-@container (max-width:520px) and (min-height:481px){.kw-mo .kn-oben{padding-top:46px}}
