@@ -286,7 +286,8 @@ export function zerleg(feld, plan, { tempo = false, stand = null, beiRege = null
     for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) { const i = wer(x, y); if (n[i]) { n[i].n++; n[i].x += x; n[i].y += y; } }
     n.forEach(p => { p.x /= p.n; p.y /= p.n; });
     /* die Stelle nahe der Mitte, die nicht am Rand des Teils liegt */
-    for (let y = 2; y < h - 2; y++) for (let x = 2; x < b - 2; x++) { const i = wer(x, y), p = n[i]; if (!p) continue; let innen = 0; for (const [u, v] of [[2, 0], [-2, 0], [0, 2], [0, -2]]) if (wer(x + u, y + v) === i) innen++; const d = Math.hypot(x - p.x, y - p.y) + (4 - innen) * 7; if (d < p.d) { p.d = d; p.px = x; p.py = y; } }
+    for (let y = 2; y < h - 2; y++) for (let x = 2; x < b - 2; x++) { const i = wer(x, y), p = n[i]; if (!p) continue; let innen = 0; for (const [u, v] of [[2, 0], [-2, 0], [0, 2], [0, -2]]) if (wer(x + u, y + v) === i) innen++; let d = Math.hypot(x - p.x, y - p.y) + (4 - innen) * 7; if (l[i].p.schmal) { for (const [u, v] of [[5, 0], [-5, 0], [0, 5], [0, -5]]) if (wer(x + u, y + v) !== i) d += 90; }   // Schichten: dort, wo sie am breitesten sind
+      if (d < p.d) { p.d = d; p.px = x; p.py = y; } }
     return l.map((x, i) => ({ x, n: n[i].n, px: (n[i].px + .5) / b * W, py: (1 - (n[i].py + .5) / h) * H })).filter(p => p.n > 8 && p.n > (p.x.p.schmal ? .004 : .07) * p.x.gross * (h / (2 * Math.tan(kam.fov * RAD / 2) * abstand)) ** 2 && p.px >= 0);   // ein schmaler Rest eines verdeckten Teils zählt nicht
   }
   function beschrifte(ruht) {
