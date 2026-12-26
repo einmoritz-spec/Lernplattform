@@ -1197,10 +1197,6 @@
    "Dietmar Rabich, CC BY-SA 4.0, commons.wikimedia.org",
    "Dietmar Rabich, CC BY-SA 4.0"
   ],
-  "wm-81a331e4": [
-   "MOs810, CC BY-SA 3.0, commons.wikimedia.org",
-   "MOs810, CC BY-SA 3.0"
-  ],
   "wm-86a61b14": [
    "Peer Grimm, CC BY-SA 3.0 de, commons.wikimedia.org",
    "Peer Grimm, CC BY-SA 3.0 de"
@@ -1208,6 +1204,10 @@
   "wm-1c914b52": [
    "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., CC BY-SA 3.0, commons.wikimedia.org",
    "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., CC BY-SA 3.0"
+  ],
+  "nasa-heritage": [
+   "NASA, Hubble Heritage Team (STScI/AURA), images.nasa.gov",
+   "NASA, Hubble Heritage Team (STScI/AURA)"
   ]
  },
  "ordner": {
@@ -2482,7 +2482,6 @@
   "blaetter/symbole/mul-torch.webp": "mulberry",
   "blaetter/symbole/om-gluehbirne.webp": "openmoji",
   "blaetter/sachunterricht/s8-pfosten-schnee.webp": "wm-93beeb0e",
-  "blaetter/sachunterricht/s8-rad-schatten.webp": "wm-81a331e4",
   "blaetter/sachunterricht/s7-einheit-1990.webp": "wm-86a61b14",
   "blaetter/symbole/s5-l-sonne.webp": "mulberry",
   "blaetter/symbole/s5-l-mond.webp": "mulberry",
@@ -2493,7 +2492,9 @@
   "blaetter/symbole/s5-brain.webp": "mulberry",
   "blaetter/symbole/s5-stomach.webp": "mulberry",
   "blaetter/symbole/s5-intestine.webp": "mulberry",
-  "blaetter/symbole/s5-bladder_kidneys.webp": "mulberry"
+  "blaetter/symbole/s5-bladder_kidneys.webp": "mulberry",
+  "blaetter/sachunterricht/saturn-frei.webp": "nasa-heritage",
+  "blaetter/symbole/mul-key.webp": "mulberry"
  },
  "offen": {}
 }
