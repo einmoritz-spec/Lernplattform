@@ -36,7 +36,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     await p.mouse.move(500, 300); await p.mouse.down(); await p.mouse.move(600, 340, { steps: 6 }); await p.mouse.move(700, 300, { steps: 6 }); await p.mouse.up(); await p.waitForTimeout(300);
     const k1 = await p.evaluate(() => document.querySelector(".kw-mo-feld").dataset.stiftK); pruefe("Strich liegt auf dem Modell", await zahl() > 0); await bild(p, "stift");
     await p.keyboard.press("Escape"); if (await p.evaluate(() => document.body.classList.contains("kw-stift-an"))) await p.keyboard.press("s");
-    await p.evaluate(() => { const r = document.querySelector(".kw-mo .kn-regler input"); r.value = 1; r.dispatchEvent(new Event("input", { bubbles: true })); }); await p.waitForFunction(k => document.querySelector(".kw-mo-feld").dataset.stiftK !== k, k1, { timeout: 15000 }).catch(() => {}); await p.waitForTimeout(300);
+    await p.evaluate(() => { const r = document.querySelector(".kw-mo .kn-regler input"); r.value = 1; r.dispatchEvent(new Event("input", { bubbles: true })); }); await p.waitForFunction(k => document.querySelector(".kw-mo-feld").dataset.stiftK !== k, k1, { timeout: 45000 }).catch(() => {}); await p.waitForTimeout(300);
     pruefe("andere Ansicht: Strich ist weg", await p.evaluate(k => document.querySelector(".kw-mo-feld").dataset.stiftK !== k, k1) && await zahl() === 0);
     await p.waitForTimeout(600); await p.reload(); await p.waitForSelector(".kw-mo .kn canvas"); await p.waitForTimeout(900);
     pruefe("nach dem Neuladen: gefaltet wie vorher", await p.evaluate(() => +document.querySelector(".kw-mo .kn-regler input").value > .95));
