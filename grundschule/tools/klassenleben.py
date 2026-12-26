@@ -19,7 +19,8 @@ Format eines Eintrags (Beschreibung: plan/KLASSENLEBEN_FORMAT.md):
   tafel: <Modus der Tafelansicht> (optional; sonst Tafel aus „Für die Kinder“)
   link: https://… | Linktext   (optional)
 
-  ### So geht's / Für die Kinder / ABC / Varianten / Tipps / Wozu / Grenzen / Geändert
+  ### Tafel  (Inhalt für das Tafel-Werkzeug, siehe brett())
+  ### So geht's / Vorlesen / Für die Kinder / ABC / Varianten / Tipps / Wozu / Grenzen / Geändert
 
 Aufruf: python3 tools/klassenleben.py  (läuft auch am Ende von tools/build.py)
 """
@@ -32,7 +33,6 @@ ZIEL = ROOT / "daten" / "klassenleben.json"
 FELDER = {"art", "sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link", "blatt"}
 WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "viel"},
          "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
-SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
 LIT = {b["id"]: b for b in json.loads((ROOT / "daten" / "literatur.json").read_text(encoding="utf-8"))}
 
 
@@ -99,6 +99,47 @@ def block(zeilen):
     return "".join(out)
 
 
+def _bilder():
+    """Namen der Piktogramme in js/kl-figuren.js (F.name, F.abc.X, F.regel.name) für „{name}“ in den Einträgen"""
+    js = (ROOT / "js" / "kl-figuren.js").read_text(encoding="utf-8")
+    js = js[js.index("const F = {"):] if "const F = {" in js else js
+    return set(re.findall(r"(?m)^\s{4,8}([A-Za-z]\w*):", js)) | set("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+
+
+BILDER = _bilder()
+
+
+def _werkzeuge():
+    """Schlüssel der Tafel-Werkzeuge: art("schluessel", …) in js/kl-tafel-*.js und die Tabelle in js/kl-tafel.js"""
+    js = "\n".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "js").glob("kl-tafel*.js")))
+    return set(re.findall(r"""\bart\("([\w-]+)",""", js)) | set(re.findall(r"""(?m)^\s+"([\w-]+)": (?:e\.brett && )?\[""", js))
+
+
+WERKZEUGE = _werkzeuge()
+
+
+def brett(zeilen, fehler, eid):
+    """Abschnitt „### Tafel“: Inhalt für das Tafel-Werkzeug. „name: wert“ = Einstellung, „#### Gruppe“, „- {bild} Text | zweite Spalte | …“."""
+    b, g = {"o": {}, "g": []}, None
+    for z in zeilen:
+        z = z.strip()
+        if not z: continue
+        m = re.match(r"####\s+(.+)", z)
+        if m: g = {"n": m.group(1), "k": []}; b["g"].append(g); continue
+        m = re.match(r"[-•]\s+(.+)", z)
+        if m:
+            if g is None: g = {"n": "", "k": []}; b["g"].append(g)
+            t = m.group(1); x = re.match(r"\{([\w.]+)\}\s*", t)
+            if x and x.group(1) not in BILDER: fehler.append(f"{eid}: Zeichen „{x.group(1)}“ gibt es nicht (js/kl-figuren.js)")
+            k = {"t": [html.unescape(re.sub(r"<[^>]+>", "", inline(y.strip()))) for y in (t[x.end():] if x else t).split("|")]}
+            if x: k["b"] = x.group(1)
+            g["k"].append(k); continue
+        m = re.match(r"([a-zäöü]+):\s*(.*)", z)
+        if m and g is None: b["o"][m.group(1)] = m.group(2).strip(); continue
+        fehler.append(f"{eid}: Zeile unter „Tafel“ nicht erkannt: {z}")
+    return b
+
+
 def dauer_zahlen(d):
     z = [int(x) for x in re.findall(r"\d+", d)]
     return (min(z), max(z)) if z else (0, 0)
@@ -153,8 +194,17 @@ def lies(datei, kat, kategorien, fehler):
                     if not m: continue
                     for k in re.findall(r"\[\[mat ([a-z0-9]+:[0-9]+)\]\]", m.group(2)):
                         w = MAT[k]; e["lieder"].append({"g": m.group(1).strip(), "t": w["titel"], "b": [x.replace("bilder/material/", "bilder/klassenleben/lieder/") for x in (w.get("bilder") or [w["bild"]])]})  # Tafel: auf den Notensatz zugeschnitten
-            if name == "Für die Kinder":
-                e["kinder"] = [inline(re.sub(r"^[-•]\s+", "", z)) for z in zeilen if z.strip()]
+            if name == "Für die Kinder":     # „- {pst} Satz“: Zeichen an der Tafel; „1. Satz“: die Reihenfolge zählt
+                k = [z.strip() for z in zeilen if z.strip()]
+                if all(re.match(r"\d+\.\s", z) for z in k): e["folge"] = True
+                k = [re.sub(r"^([-•]|\d+\.)\s+", "", z) for z in k]
+                b = [(re.match(r"\{([\w.]+)\}\s*", z) or [None, ""])[1] for z in k]
+                for x in b:
+                    if x and x not in BILDER: fehler.append(f"{e['id']}: Zeichen „{x}“ gibt es nicht (js/kl-figuren.js)")
+                if any(b): e["kinderBild"] = b
+                e["kinder"] = [inline(re.sub(r"^\{[\w.]+\}\s*", "", z)) for z in k]
+            elif name == "Tafel":
+                e["brett"] = brett(zeilen, fehler, e["id"])
             elif name == "ABC":
                 e["abc"] = []
                 for z in zeilen:
@@ -171,6 +221,8 @@ def lies(datei, kat, kategorien, fehler):
             if e.get("unter") not in unter_ok[kat]: fehler.append(f"{e['id']}: Unterbereich „{e.get('unter')}“ fehlt in {kat}")
             e.update({"dmin": 0, "dmax": 0, "ohneMaterial": True, "wirkung": "konzentrierend", "auch": e.get("auch", [])})
             eintraege.append(e); return
+        if e.get("tafel") and WERKZEUGE and e["tafel"] not in WERKZEUGE: fehler.append(f"{e['id']}: Tafel-Werkzeug „{e['tafel']}“ gibt es nicht (js/kl-tafel*.js)")
+        if e.get("tafel") in ("karten", "phasen") and not any(g["k"] for g in e.get("brett", {}).get("g", [])): fehler.append(f"{e['id']}: „tafel: {e['tafel']}“ braucht Karten unter „### Tafel“")
         for f in ("unter", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle"):
             if not e.get(f): fehler.append(f"{e['id']}: Feld „{f}“ fehlt")
         for f, ok in WERTE.items():

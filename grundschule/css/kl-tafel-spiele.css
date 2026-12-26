@@ -1,0 +1,198 @@
+/* Tafel-Werkzeuge „Spiele“ (js/kl-tafel-spiele.js). Größen in cqw/cqh: bezogen auf die Bühne, so stimmt es auch im kleinen Feld. */
+.kls{container-type:size;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4cqh;text-align:center;box-sizing:border-box}
+.kls-platz,.kls-kk-brett svg,.kls-wuerfel svg,.kls-kinder svg,.kls-kreide{stroke:none}
+.kls button{font-family:Nunito,sans-serif;color:var(--tinte);cursor:pointer;touch-action:manipulation}
+.kls h2{margin:0;font:800 min(6cqw,9cqh)/1.15 Nunito,sans-serif;text-wrap:balance}
+.kls h2 em{font-style:normal;color:var(--w)}
+.kls p{margin:0;font:400 min(3.2cqw,5cqh)/1.35 Andika,Nunito,sans-serif;text-wrap:balance}
+.kls>small,.kls-pq>small{font:800 min(3cqw,4.5cqh)/1.2 Nunito,sans-serif;color:var(--w)}
+.kls .kls-haupt{flex:none;display:flex;align-items:center;gap:.5em;min-height:52px;padding:0 1.6em;border:0;border-radius:99px;background:var(--w);color:#fff;font:800 clamp(18px,4.2cqh,32px) Nunito,sans-serif}
+.kls-haupt svg{width:1em;height:1em;fill:currentColor;stroke:none}
+.kls .kls-knopf{flex:none;height:auto;min-height:48px;padding:0 1.2em;border-radius:99px;background:var(--flaeche);font-size:clamp(16px,3.4cqh,26px);color:var(--tinte)}
+.kls-gross{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kls-gross .klt-fit{display:flex;flex-direction:column;align-items:center;gap:.35em;max-width:17em;max-height:none;animation:none}
+.kls-gross b,.kls-gross p{font:700 1em/1.25 Andika,Nunito,sans-serif;text-wrap:balance}
+.kls .a{visibility:hidden;font:800 .72em/1.2 Nunito,sans-serif;color:var(--w)}
+.kls .a.auf{visibility:visible}
+.kls-zwei{display:flex;gap:2cqw;align-items:center}
+.kls-sieg{margin:0;font:800 min(4.5cqw,7cqh) Nunito,sans-serif!important;color:var(--w)}
+.kls-name{display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:10px 14px;border:0;outline:0;border-left:8px solid var(--t);border-radius:10px;background:var(--karte);color:var(--tinte);font:700 18px Andika,Nunito,sans-serif;user-select:text}
+
+/* Fußballquiz */
+.kls-fb{gap:1.6cqh}
+.kls-stand{display:flex;align-items:stretch;justify-content:center;gap:2cqw;width:100%}
+.kls-stand i{align-self:center;font:800 min(6cqw,9cqh) Nunito,sans-serif;font-style:normal;color:var(--grau)}
+.kls .kls-team{flex:1;max-width:36cqw;min-width:0;min-height:52px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center;column-gap:1.5cqw;padding:1cqh 2cqw;border:0;border-radius:18px;background:var(--t);color:#fff;text-align:left}
+.kls-team .n{min-width:0;font:800 min(3cqw,4.6cqh)/1.1 Nunito,sans-serif;overflow-wrap:anywhere}
+.kls-team b{grid-row:1/3;grid-column:2;font:800 min(8cqw,11cqh)/1 Nunito,sans-serif;font-variant-numeric:tabular-nums}
+.kls-team small{font:700 min(1.9cqw,2.8cqh) Nunito,sans-serif;opacity:.85}
+.kls-team:active{transform:scale(.97)}
+.kls-feld{position:relative;flex:1;min-height:0;width:100%}
+.kls-platz{position:absolute;inset:0;width:100%;height:100%}
+.kls-ball{transition:transform .6s cubic-bezier(.3,.7,.3,1)}
+.kls-tor{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:color-mix(in srgb,var(--t) 90%,transparent);border-radius:20px;color:#fff;cursor:pointer;animation:klsTor .5s cubic-bezier(.2,1.6,.4,1)}
+.kls-tor b{font:800 min(18cqw,28cqh)/1 Nunito,sans-serif}
+.kls-tor span{font:800 min(5cqw,7cqh) Nunito,sans-serif}
+@keyframes klsTor{from{transform:scale(.4);opacity:0}}
+.kls-frage{flex:none;min-height:13cqh;width:100%;display:flex;align-items:center;justify-content:center;gap:2cqw}
+.kls-frage .t{display:flex;flex-direction:column;gap:.2em;min-width:0;max-width:70cqw;font:700 min(3.6cqw,5.2cqh)/1.2 Andika,Nunito,sans-serif}
+.kls-frage .a{font-size:.9em}
+
+/* Punktequiz */
+.kls-raster{flex:1;min-height:0;width:100%;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));grid-template-rows:auto repeat(3,minmax(44px,1fr));gap:1.2cqh 1cqw}
+.kls-raster h3{grid-row:1;align-self:end;margin:0;font:800 min(2.6cqw,4.4cqh)/1.15 Nunito,sans-serif;overflow-wrap:anywhere;hyphens:auto}
+.kls .kls-raster button{border:0;border-radius:14px;background:var(--w);color:#fff;font:800 min(5cqw,9cqh) Nunito,sans-serif}
+.kls .kls-raster button.weg{background:var(--flaeche);color:var(--grau);opacity:.45;cursor:default}
+.kls .kls-raster button.weg.team{background:var(--t);color:#fff}
+.kls-teams{flex:none;display:flex;flex-wrap:wrap;justify-content:center;gap:1.2cqh 1.4cqw;width:100%}
+.kls .kls-pt{min-width:min(17cqw,200px);min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:1.5cqw;padding:.6cqh 1.6cqw;border:0;border-radius:14px;background:var(--karte);box-shadow:inset 0 -6px 0 var(--t),0 2px 10px rgba(30,38,51,.1)}
+.kls-pt span{font:800 min(2.4cqw,3.8cqh) Nunito,sans-serif}
+.kls-pt b{font:800 min(4cqw,6.4cqh) Nunito,sans-serif;font-variant-numeric:tabular-nums}
+.kls .kls-pt.dran{background:var(--t);color:#fff}
+.kls .kls-pt.kein{--t:var(--grau)}
+.kls-pq .kls-sieg{flex:none}
+
+/* Käsekästchen */
+.kls-kk{flex-direction:row;gap:1.5cqw}
+.kls-kk-brett{position:relative;flex:1;min-width:0;height:100%}
+.kls-kk-brett svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.kls-kk-brett .kls-sieg{position:absolute;left:50%;top:50%;translate:-50% -50%;padding:.3em 1em;border-radius:20px;background:var(--karte);box-shadow:0 10px 40px rgba(20,25,35,.3);white-space:nowrap}
+.kls-kk line.frei{stroke:var(--linie);stroke-width:3;stroke-dasharray:6 10}
+.kls-kk line.voll{stroke:var(--t);stroke-width:13;stroke-linecap:round}
+.kls-kk line.neu{stroke-width:18;animation:klsAuf .35s}
+@keyframes klsAuf{from{opacity:0}}
+.kls-kk .treffer polygon{fill:transparent;stroke:none;cursor:pointer}
+.kls-kk .treffer polygon:hover{fill:color-mix(in srgb,var(--w) 16%,transparent)}
+.kls-kk .punkte circle{fill:var(--tinte);pointer-events:none}
+.kls-kk .felder text{font:800 48px Nunito,sans-serif;fill:#fff;text-anchor:middle}
+.kls-kk-team{flex:none;width:15cqw;display:flex;flex-direction:column;align-items:center;gap:1cqh;padding:2cqh .5cqw;border-radius:20px;box-shadow:inset 0 0 0 4px var(--t);color:var(--t)}
+.kls-kk-team span{font:800 min(2.6cqw,4.4cqh)/1.15 Nunito,sans-serif;overflow-wrap:anywhere}
+.kls-kk-team b{font:800 min(7cqw,13cqh)/1 Nunito,sans-serif}
+.kls-kk-team small{font:700 min(1.9cqw,3cqh) Nunito,sans-serif}
+.kls-kk-team.dran{background:var(--t);color:#fff}
+@media (orientation:portrait){
+  .kls-kk{flex-direction:column}
+  .kls-kk-brett{order:2;width:100%;height:auto;flex:1;min-height:0}
+  .kls-kk-team{order:1;width:70cqw;flex-direction:row;justify-content:space-between;padding:.6cqh 4cqw;box-sizing:border-box}
+  .kls-kk-team:last-child{order:3}
+  .kls-kk-team span,.kls-kk-team small{font-size:max(15px,3.4cqw)}
+  .kls-kk-team b{font-size:max(30px,7cqw)}
+}
+
+/* Bingo */
+.kls-zahlen{flex:1;min-height:0;width:100%;max-width:150cqh;display:grid;grid-template-columns:repeat(var(--s),minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:1.2cqh 1cqw}
+.kls-zahlen span{display:grid;place-items:center;border-radius:12px;background:var(--karte);box-shadow:inset 0 0 0 2px var(--linie);font:800 min(6cqw,9cqh) Nunito,sans-serif;font-variant-numeric:tabular-nums}
+.kls-zahlen.woerter{max-width:100%}
+.kls-zahlen.woerter span{font:700 min(2.2cqw,4.4cqh) Andika,Nunito,sans-serif;hyphens:auto;overflow-wrap:break-word;padding:0 4px;min-width:0}
+.kls-zahlen span.an{background:var(--w);box-shadow:none;color:#fff}
+
+/* Würfel */
+.kls-w.mit{flex-direction:row;gap:6cqw}
+.kls .kls-wuerfel{flex:none;width:min(40cqw,68cqh);height:min(40cqw,68cqh);padding:0;border:0;background:none}
+.kls-wuerfel svg{width:100%;height:100%;filter:drop-shadow(0 8px 20px rgba(30,38,51,.18))}
+.kls-wuerfel .w{fill:#fff;stroke:#1e2633;stroke-width:3}
+.kls-wuerfel circle{fill:#1e2633}
+.kls-wuerfel.rollt svg{animation:klsRoll .3s linear infinite}
+@keyframes klsRoll{50%{transform:rotate(14deg) scale(.9)}}
+.kls-wtext{display:flex;flex-direction:column;align-items:center;gap:1.5cqh;max-width:46cqw}
+.kls-wtext b{font:800 min(6cqw,10cqh)/1.1 Nunito,sans-serif;text-wrap:balance}
+.kls-wtext span{font:700 min(4cqw,6cqh) Andika,Nunito,sans-serif}
+.kls-wtext i svg{display:block;width:min(24cqw,42cqh);height:min(24cqw,42cqh)}
+.kls-kinder{display:flex;gap:1cqw;justify-content:center;margin-top:2cqh}
+.kls-kinder svg{width:min(6cqw,11cqh);height:min(10.5cqw,19cqh);fill:var(--w)}
+@media (orientation:portrait){.kls-w.mit{flex-direction:column}.kls-wtext{max-width:90cqw}.kls-wtext b{font-size:8cqw}.kls .kls-wuerfel{width:min(56cqw,36cqh);height:min(56cqw,36cqh)}.kls-wtext i svg{width:36cqw;height:36cqw}.kls-kinder svg{width:10cqw;height:17cqw}}
+
+/* Formen und Körper */
+.kls .kls-form{border:0;background:none;gap:3cqh}
+.kls-form>svg{width:min(70cqw,70cqh);height:min(70cqw,70cqh);fill:color-mix(in srgb,var(--w) 22%,transparent);stroke:var(--w);stroke-width:4;stroke-linejoin:round}
+.kls-form>b{font:800 min(10cqw,14cqh)/1.1 Nunito,sans-serif}
+.kls-form.musik>svg{stroke:none;fill:none;color:var(--w);width:min(45cqw,45cqh);height:min(45cqw,45cqh)}
+.kls-form.musik>b{font-size:min(6cqw,9cqh)}
+.kls-koe .reihe{display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:2cqh 2.5cqw;width:100%}
+.kls-koe figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:1cqh}
+.kls-koe figcaption{font:700 min(3cqw,5cqh) Andika,Nunito,sans-serif}
+.kls-k{width:min(16cqw,30cqh);height:min(16cqw,30cqh);overflow:visible}
+.kls-koe .eins .kls-k{width:min(60cqw,62cqh);height:min(60cqw,62cqh)}
+.kls-k *{fill:none;stroke:var(--tinte);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.kls-k .fl{fill:color-mix(in srgb,var(--w) 24%,var(--papier))}
+.kls-k .verdeckt{stroke-dasharray:3 4;stroke-width:1.1}
+.kls-k .licht{fill:#fff;stroke:none;opacity:.7}
+@media (orientation:portrait){.kls-k{width:26cqw;height:26cqw}.kls-koe .eins .kls-k{width:70cqw;height:70cqw}.kls-koe figcaption{font-size:4.4cqw}}
+
+/* Formen-Diktat */
+.kls-dik>svg{flex:1;min-height:0;width:100%}
+.kls-kreide *{fill-opacity:.18;stroke-width:4;stroke-linejoin:round}
+
+/* Zähler */
+.kls-zaehl{gap:1.6cqh}
+.kls-zaehl>small{color:var(--grau);font-weight:700}
+.kls .kls-zaehl .zahl,.kls-zaehl button.zahl{width:min(60cqw,54cqh);height:min(60cqw,54cqh);border:0;border-radius:50%;background:color-mix(in srgb,var(--w) 13%,var(--karte));box-shadow:inset 0 0 0 6px var(--w);font:800 min(28cqw,28cqh)/1 Nunito,sans-serif;font-variant-numeric:tabular-nums}
+.kls-zaehl button.zahl:active{transform:scale(.96)}
+.kls-zaehl.fertig button.zahl{background:var(--w);color:#fff}
+.kls .kls-vorn{min-height:52px;padding:0 1.6em;border:0;border-radius:99px;background:var(--flaeche);font:800 clamp(17px,3.6cqh,28px) Nunito,sans-serif}
+
+/* Blind geführt */
+.kls-blind{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:center;gap:3cqh 2cqw}
+.kls-blind figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:3cqh}
+.kls-blind figure>svg{width:100%;height:46cqh}
+.kls-blind .haar{fill:color-mix(in srgb,var(--tinte) 65%,var(--papier))}
+.kls-blind .pulli{fill:color-mix(in srgb,var(--tinte) 14%,var(--papier));stroke:var(--tinte);stroke-width:1.5;stroke-linejoin:round}
+.kls-blind .tipp{fill:var(--w)}
+.kls-blind .ring{fill:none;stroke:var(--w);stroke-width:2;stroke-dasharray:4 4}
+.kls-blind .stopp .tipp{fill:#d9363e}.kls-blind .stopp .ring{stroke:#d9363e}
+.kls-blind figcaption{display:flex;flex-direction:column;align-items:center;gap:1cqh}
+.kls-blind figcaption span{font:400 min(2.5cqw,4.4cqh) Andika,Nunito,sans-serif}
+.kls-blind figcaption b{display:flex;align-items:center;gap:.3em;font:800 min(2.9cqw,5.4cqh) Nunito,sans-serif;white-space:nowrap}
+.kls-blind figcaption svg{width:1.1em;height:1.1em;fill:none;stroke:var(--w);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.kls-blind .stopp figcaption svg{stroke:#d9363e}
+@media (orientation:portrait){.kls-blind{grid-template-columns:repeat(2,minmax(0,1fr))}.kls-blind figure>svg{height:30cqh}.kls-blind figure{gap:1cqh}.kls-blind figcaption span{font-size:4.2cqw}.kls-blind figcaption b{font-size:5cqw}}
+
+/* Lesetext, Sätze, Nachricht */
+.kls-lesen{display:block;container-type:normal;overflow:hidden;text-align:left}
+.kls-lesen .klt-fit{max-width:30em;max-height:none;margin:0 auto;animation:none}
+.kls-lesen p{display:flex;gap:.6em;margin:0;padding:.12em .4em;border-radius:.3em;font:400 1em/1.4 Andika,Nunito,sans-serif;text-wrap:pretty;cursor:pointer}
+.kls-lesen em{flex:none;width:1.4em;font:800 .8em/1.75 Nunito,sans-serif;font-style:normal;color:var(--w);text-align:right}
+.kls-lesen p.gut{background:color-mix(in srgb,var(--w) 18%,transparent)}
+.kls .kls-satz .luecke,.kls-satz button.luecke{display:inline-block;min-width:5em;padding:0 .2em;border:0;border-bottom:.09em solid var(--w);background:color-mix(in srgb,var(--w) 10%,transparent);border-radius:.15em .15em 0 0;font:inherit;color:transparent;vertical-align:baseline}
+.kls-satz button.luecke.auf{color:var(--w);font-weight:700}
+.kls-satz .w{cursor:pointer;border-radius:.2em}
+.kls-satz .w.nein{animation:klsNein .5s}
+@keyframes klsNein{30%{background:color-mix(in srgb,var(--grau) 30%,transparent)}}
+.kls-satz s{color:#d9363e}
+.kls-satz ins{text-decoration:none;font-weight:700;color:var(--w);border-bottom:.08em solid var(--w)}
+.kls-satz ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6cqh 3cqw;margin:0;padding:0;list-style:none;font:400 min(3cqw,5cqh)/1.3 Andika,Nunito,sans-serif}
+.kls-satz li{padding:.3em .7em;border-radius:12px;background:var(--flaeche)}
+.kls-satz li.da{background:color-mix(in srgb,var(--w) 16%,var(--karte))}
+@media (orientation:portrait){.kls-satz ul{grid-template-columns:1fr;font-size:4cqw}.kls-satz li{padding:.1em .7em}.kls h2{font-size:8cqw}.kls>p{font-size:4.6cqw}.kls>small{font-size:4cqw}}
+.kls-nach .runden{flex:none;display:flex;gap:1cqw}
+.kls .runden button{min-width:min(13cqw,130px);min-height:52px;display:flex;flex-direction:column;align-items:center;padding:.5cqh 1cqw;border:0;border-radius:14px;background:var(--flaeche)}
+.kls .runden button.an{background:var(--w);color:#fff}
+.runden small{font:700 min(1.9cqw,2.8cqh) Nunito,sans-serif}
+.runden b{font:800 min(3.6cqw,5.6cqh) Nunito,sans-serif}
+.kls-nach .liste{flex:1;min-height:0;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(44px,1fr);gap:1cqh 1.2cqw;overflow:auto}
+.kls .liste button{display:flex;align-items:center;gap:1cqw;padding:0 1.2cqw;border:0;border-radius:14px;background:var(--karte);box-shadow:inset 0 0 0 2px var(--linie);text-align:left}
+.liste em{flex:none;width:3.4em;font:800 min(2cqw,3.4cqh) Nunito,sans-serif;font-style:normal;color:var(--w)}
+.liste span{flex:1;min-width:0;font:400 min(2.5cqw,4.2cqh)/1.2 Andika,Nunito,sans-serif}
+.liste i{flex:none;width:1.4em;height:1.4em;border-radius:50%;box-shadow:inset 0 0 0 2px var(--linie);font-style:normal;font:800 min(2.4cqw,4cqh)/1.4em Nunito,sans-serif;text-align:center}
+.kls .liste button.da{box-shadow:inset 0 0 0 3px var(--w);background:color-mix(in srgb,var(--w) 12%,var(--karte))}
+.liste button.da i{background:var(--w);box-shadow:none;color:#fff}.liste button.da i::after{content:"✓"}
+@media (orientation:portrait){.kls-nach .liste{grid-template-columns:1fr}.kls .runden button{min-width:15cqw}.liste em{font-size:3.6cqw}.liste span{font-size:3.8cqw}.runden small{font-size:2.8cqw}}
+
+/* schmal: Auswahlleisten umbrechen, Raster enger */
+.klt:has(.kls) .klt-unten .klt-takte{flex-wrap:wrap;justify-content:center;max-width:100%}
+.kls-lesen .klt-fit{width:100%;min-width:0}
+.kls-lesen p span{min-width:0}
+@media (orientation:portrait){
+  .kls-zahlen{--s:4!important;max-width:100%}
+  .kls-zahlen.woerter span{font-size:min(4cqw,3cqh)}
+  .kls-blind figcaption span{min-height:1.4em}
+  .kls-w.mit .kls-kinder{flex-wrap:wrap}
+}
+@media (orientation:portrait){
+  .kls .kls-team{max-width:45cqw;padding:1cqh 3cqw}
+  .kls-team .n{font-size:4cqw}.kls-team b{font-size:9cqw}.kls-team small{font-size:3cqw}
+  .kls-frage{flex-direction:column;gap:1cqh}
+  .kls-frage .t{max-width:96cqw;font-size:5.4cqw}
+  .kls-pt span{font-size:3.6cqw}.kls-pt b{font-size:5cqw}.kls .kls-pt{min-width:28cqw}
+  .kls-raster h3{font-size:3.3cqw}
+}

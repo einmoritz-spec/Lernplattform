@@ -164,3 +164,8 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Stift: Jedes Fenster speichert nur die Karten, die es selbst geändert hat, und übernimmt den Rest vom anderen. Rückgängig wirkt nur auf Sichtbares.
 - Gruppen: Wer später kommt, steht unter „Noch ohne Gruppe“ (antippen oder ziehen); wer fehlt, behält seine Gruppe.
 - Tests: `tafel_funktionen.py` nimmt Namen einzelner Teile, `tafelkarten.py` nimmt `--nur 1366|1920|tablet|handy` – so laufen sie nebeneinander.
+
+## Spiele und Rituale: Durchsicht (26. Dez. 2026)
+- Alle 159 Einträge mit Tafelansicht durchgesehen. Vorher zeigten rund 140 nur Regeln, jetzt haben 123 ein Werkzeug mit Inhalt, die übrigen (Augen zu, Material in der Hand) bleiben bei den Regeln.
+- Auswahl (`js/klasse/aktiv.js`): Suche, Filter (bis 5 Min., Wach, Konzentriert, Ruhig, ohne Material), Zufall, zuletzt benutzt.
+- Aufbau der Inhalte und Werkzeuge: `KLASSENLEBEN_FORMAT.md`, Abschnitt „Tafel“.

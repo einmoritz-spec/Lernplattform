@@ -45,7 +45,7 @@
     const teil = (tag, attr) => new Promise((ok, fehl) => { const x = document.createElement(tag); Object.assign(x, attr); x.onload = ok; x.onerror = fehl; document.head.append(x); });
     const css = h => document.querySelector(`link[href="${h}"]`) ? null : teil("link", { rel: "stylesheet", href: h });
     return lebenLaden ||= Promise.all([css("css/klassenleben.css"), css("css/kl-tafel.css"),
-      window.KLFig ? null : teil("script", { src: "js/kl-figuren.js" }), window.KLTafel ? null : teil("script", { src: "js/kl-tafel.js" })]);
+      window.KLFig ? null : teil("script", { src: "js/kl-figuren.js" }), window.KLTafel ? null : teil("script", { src: "js/kl-tafel.js" })]).then(() => KLTafel.bereit);
   }
 
   function Instanz(el, nr) {
