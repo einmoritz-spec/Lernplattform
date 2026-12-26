@@ -190,11 +190,8 @@ Beide Arten mit Steckbriefen (Arten-Browser) nebeneinanderlegen: Wie lebt jede, 
 - **Fischmarkt-Besuch:** Dorsch, Hering, Makrele, Scholle, Seezunge erkennen.
 
 ## Spiele und Methoden
-- **Fisch-Memory:** Fotos und Namen.
-- **Wer bin ich?** Merkmale vorlesen: „Ich habe 4 Bartfäden an der Oberlippe“ (Barbe).
-- **Leitfisch-Sortieren:** Karten den fünf Regionen zuordnen.
-- **Lachs-Spiel:** Staffellauf gegen den „Strom“, mit Wehr als Hindernis.
-- **Räuber und Beute:** Bewegungsspiel mit Hecht und Rotaugen.
+- **Angler, Mücke, Barsch:** Zwei Teams stehen sich an einer Linie gegenüber und einigen sich leise auf eine Figur. Auf das Kommando zeigen beide ihre Geste: Der Angler fängt den Barsch, der Barsch frisst die Mücke, die Mücke sticht den Angler; das stärkere Team bekommt einen Punkt. [[sclfuew 6]]
+- **Winterstarre:** Jedes Kind wählt einen Fisch, Frosch oder ein anderes wechselwarmes Tier und bewegt sich wie dieses. Die Spielleitung erzählt eine Wettergeschichte: Bei einem Kälteeinbruch werden alle schlagartig langsam, an sonnigen Tagen wieder munter. [[scwildt 85]]
 
 ## Differenzierung
 - **Hilfen:** Foto-Karten mit Namen; nur fünf Arten (Bachforelle, Karpfen, Hecht, Aal, Stichling).

@@ -68,8 +68,7 @@ Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dic
 - **Spiel:** Das Spiel funktioniert wie das bekannte Mühlespiel. Hier erhält aber jeder Mitspieler nur drei Steine.
 
 ## Spiele und Methoden
-- **Schätzen und Messen:** erst schätzen, dann messen, Abweichung notieren.
-- **Partnerkontrolle:** Kind A misst, Kind B prüft nach.
+- **Wie groß ist wohl …?:** Jemand hält nacheinander zehn Gegenstände hoch, etwa Bleistift, Buch oder Schuh. Alle schätzen die Länge und schreiben sie auf; dann wird mit Maßband nachgemessen und verglichen, wer jeweils am nächsten lag und wie groß die Abweichung war. [[sfpikas 17]]
 
 ## Differenzierung
 - **Hilfen:** Stahlmaßstab mit farbig markierter 0, Maße nur in ganzen cm, vorgezeichnete Bezugskante.

@@ -391,9 +391,8 @@ Mit einem kleinen Spaten ein Loch graben und die Wand betrachten: Oben liegt die
 - **Meeres-Steckbriefe:** Steckbriefe aus der Gewässerfibel vergleichen (Lebensalter, Länge, Gefährdung).
 
 ## Spiele und Methoden
-- **Ebbe-und-Flut-Spiel:** Die Klasse stellt mit Seilen eine Wattlandschaft dar; bei „Ebbe“ gehen die Kinder ins Watt, bei „Flut“ zurück auf die Düne. Wer zu spät zurück ist, muss einen Gezeitenplan erklären.
-- **Fundstück-Raten:** Ein Kind beschreibt ein Strandfundstück (ohne den Namen), die anderen raten.
-- **Dünen-Wandertafel:** In Gruppen je eine Dünenstufe mit Pflanzen und Tieren gestalten und dann gegenseitig vorstellen.
+- **Süß und salzig:** Jedes Kind zieht eine Karte mit einem Süßwasser- oder Meerestier und klammert sie sich an. Im Umhergehen finden sich alle zu zwei Mannschaften zusammen, den Süßwassertieren und den Salzwassertieren. [[sclfuew 4]]
+- **Die Meeresschildkröte und der Müll im Meer:** Die Kinder fahren Müll mit einem Spielzeuglaster zu einer Kiste, dem Schiff, spielen den Wind, der Stücke über Bord bläst, und kippen den Rest ins Meer. Mit Tüchern auf dem Kopf als Taucherbrillen sammeln sie alles wieder ein und überlegen, was man mehrfach verwenden kann. [[sclbvwas 25]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten mit Namen, Steckbriefe, Wortspeicher, Fundstück-Tabelle mit Bildern.

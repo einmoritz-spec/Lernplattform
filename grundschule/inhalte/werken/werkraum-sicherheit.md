@@ -119,11 +119,6 @@ Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen i
 - **Werkzeugführerschein** (Kl. 1–2) Im Sitzkreis Werkzeuge zeigen und Sicherheitsregeln erarbeiten. Danach durchlaufen die Kinder drei bis fünf Stationen mit einem Übungsholz: anzeichnen, sägen, schleifen, Nägel einschlagen und wieder herausziehen. Zum Schluss gibt es ein Zertifikat. [[opwerk 1]]
 - **Werkzeug-Quiz** (Kl. 1–2) Die Kinder kreuzen an, wie man Dosenlocher und Seitenschneider richtig hält und benutzt. Wer alles richtig hat, bekommt eine Urkunde mit Datum und Unterschrift. [[nawiwerk 1]]
 
-## Spiele und Methoden
-- **Richtig oder falsch?** Fotos oder Bilder von sicheren und unsicheren Situationen sortieren.
-- **Werkzeug-Pantomime:** Ein Kind zeigt, wie man ein Werkzeug sicher benutzt, die anderen raten.
-- **Fühlsack:** Werkzeuge ertasten und benennen.
-
 ## Differenzierung
 - **Hilfen:** Piktogramm-Karten am Arbeitsplatz, feste Partner, Werkzeug nur nach Einweisung.
 - **Fördern:** wenige Werkzeuge, klare Abläufe, Aufräumen mit Bildkarte.

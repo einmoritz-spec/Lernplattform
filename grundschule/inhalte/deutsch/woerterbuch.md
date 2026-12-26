@@ -87,11 +87,6 @@ Im Wörterbuch sind die Wörter nach dem Alphabet geordnet. Wenn ich das Abc gut
 ## Spiele und Methoden
 - **Ein Abc zum Thema:** Ich ergänze das Alphabet. Danach wähle ich ein Thema für ein Abc aus und suche zu jedem Buchstaben ein Wort, das zum Thema passt. [[ssf 46]]
 - **Schwierige Wörter:** Schwierige Wörter schlage ich immer wieder nach und prüfe, ob ich sie richtig geschrieben habe. [[ssf 58]]
-- **Wörterbuch-Duell:** Zwei Kinder suchen dasselbe Wort, wer zuerst gefunden hat, gewinnt.
-- **Buchstabenfolge:** Wörter nach Alphabet sortieren (Karten).
-- **Wortsuche-Rätsel:** Wörter im Raster finden.
-- **Alphabet-Memory:** Buchstaben und Wörter.
-- **Wörterbuch-Bingo:** Gesuchtes Wort auf der richtigen Seite.
 
 ## Differenzierung
 - **Hilfen:** Alphabet-Leiste, Leitwörter markieren, kleinere Wörterbücher, Bildwörterbuch.

@@ -95,11 +95,10 @@ Das Land selbst ist jung, sein Gebiet hat aber eine lange Geschichte. Im 8. Jahr
 - **Himmelsscheibe von Nebra:** Sonne, Mond und Sterne auf dem Bild suchen, dann eine eigene Scheibe aus dunklem Karton und Goldpapier gestalten. Das Original liegt im Landesmuseum in Halle. [[lmhim 1]]
 
 ## Spiele und Methoden
-- **Memory: Sehenswürdigkeiten.**
-- **Landkreis-Bingo.**
-- **Flüsse-Puzzle.**
-- **Stadt-Land-Fluss.**
-- **Himmelsscheiben-Puzzle.**
+- **Weg durchs Labyrinth:** Jedes Kind sucht im Labyrinth den Weg zum Wappen und notiert der Reihe nach die Zahlen, an denen es vorbeikommt. Die Zahlen ergeben die Fläche des großen Goitzschesees in Hektar. [[lsamal 13]]
+- **Sehenswürdigkeiten im Buchstabengitter:** Die Kinder suchen 12 Sehenswürdigkeiten aus Halle, die im Buchstabengitter versteckt sind, auch rückwärts geschrieben. Das Rätsel ist gelöst, wenn alle gefunden sind. [[lsamal 21]]
+- **Nachbarkreise von Magdeburg finden:** Die Landkreise rund um Magdeburg sind im Rätsel durcheinandergeraten. Die Kinder finden heraus, welcher Nachbarkreis an welche Stelle gehört. [[lsamal 27]]
+- **Fehlersuche im Wappen:** Die Kinder vergleichen die beiden Bilder des Wappens vom Salzlandkreis und kreisen im unteren die 5 Fehler ein. [[lsamal 33]]
 
 ## Differenzierung
 - **Hilfen:** Karte mit Beschriftung, Bildkarten.

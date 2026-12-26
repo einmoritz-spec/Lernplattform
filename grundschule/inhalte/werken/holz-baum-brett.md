@@ -135,10 +135,6 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - **Holz erkunden** (1. Schulstufe): Holz mit allen Sinnen erkunden, der Weg des Baumes vom Wald über das Sägewerk bis hin zur Verarbeitung. Literaturhinweis: Pro Holz – Forscherheft 2.0, Holz Experimente Forscherheft (www.holzmachtschule.at). In der 4. Schulstufe: Hölzer und verschiedene Holzarten verarbeiten. [[oot 16]]
 - **Lernaufgabe „Roboter aus Holzresten“** (Anwendungsbereich: Spiele, Robotik; Fächerbindung: Sachunterricht, Digitale Grundbildung). Materialien: Holzreste, Holzhalbzeuge (Klötze, Rundstäbe, ...), Holzleim, Nägel, Schrauben, Schleifpapier. Werkzeuge: Standbohrmaschine, Säge, Hammer, Schraubendreher, Feinsäge, Raspel, Feile, Zange. Verfahren: Fügen (bauen, leimen, nageln, schrauben), Oberflächen verändern (schleifen, bemalen), Trennen (bohren, sägen, raspeln, feilen). Ablauf: Holz erforschen – Skizze eines Roboters anfertigen – aus bereitgestellten Holzresten und Holzhalbzeugen Einzelteile auswählen – Einzelteile aussägen, mit Löchern versehen, raspeln, feilen, schleifen – Holzfigur mittels Techniken wie nageln, schrauben und leimen zusammensetzen – Ausgestaltung mit Farben. Reflektieren: eigene Arbeiten präsentieren; sind Konstruktionen stabil? [[oot 26]]
 
-## Spiele und Methoden
-- **Holz-Memory:** Baum und Holzprobe.
-- **Handelsformen-Zuordnung:** Querschnittskarten und echte Hölzer.
-
 ## Differenzierung
 - **Hilfen:** Bildkarten zur Holzgewinnung, nur zwei Holzarten vergleichen.
 - **Fördern:** Holzproben fühlen, riechen, wiegen.

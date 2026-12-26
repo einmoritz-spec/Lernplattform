@@ -93,11 +93,8 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - **Bewegungsparcours:** Gelenke einsetzen und benennen.
 
 ## Spiele und Methoden
-- **Skelett-Puzzle.**
-- **Simon sagt (Körperteile).**
-- **Gelenkspiele:** Mit Bewegungen Gelenke raten.
-- **Memory Knochen und Namen.**
-- **Roboter-Spiel:** Bewegung mit eingeschränkten Gelenken.
+- **Schaufensterpuppen:** Zu zweit: Ein Kind bringt das andere, die „Schaufensterpuppe“, behutsam in eine Haltung und schmückt sie mit Tüchern oder Reifen. Die Puppe kann dabei die Augen schließen und errät, womit sie geschmückt wurde; dann wird gewechselt. [[sddguvw 11]]
+- **Menschen-Memory:** Ein oder zwei Kinder warten vor der Tür, die anderen verabreden sich paarweise auf je eine gleiche Bewegung und stellen sich gemischt in den Kreis. Die Ratenden „decken“ nacheinander zwei Kinder auf, die ihre Bewegung zeigen, bis alle Paare gefunden sind. [[f4f 22]]
 
 ## Differenzierung
 - **Hilfen:** Beschriftete Skelettbilder, Wortkarten.

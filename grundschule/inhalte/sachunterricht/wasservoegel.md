@@ -180,12 +180,7 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 - **Vogelstimmen:** Rufe lautmalerisch nachsprechen („kloo-kloo“, „zii“, „küpp, küpp“).
 
 ## Spiele und Methoden
-- **Schnabel-Quiz:** Wer hat welchen Schnabel und welches Futter? Karten zuordnen.
-- **Wer bin ich?** Merkmale aus den Porträts vorlesen, Art erraten (z. B. „Ich gründle mit senkrechtem Bürzel“).
-- **Gründeln oder tauchen?** Bewegungsspiel: Kinder zeigen mit dem Körper.
-- **Zugvogel-Pantomime:** Keilformation nachlaufen.
-- **Vogel-Memory:** Foto aus „Bilder“ und Name.
-- **Stationenlauf Schnabelformen:** Werkzeuge ausprobieren.
+- **Vogelwerkzeuge:** Die Kinder probieren aus, mit welchem Werkzeug sie welches „Vogelfutter“ greifen, etwa mit einem Teesieb Schnipsel als Entengrütze aus Wasser. Dann vergleichen sie die Werkzeuge mit Fotos von Vogelschnäbeln und überlegen, was die Vögel wirklich fressen. [[sclbvgar 6]]
 
 ## Differenzierung
 - **Hilfen:** Foto-Karten mit Namen, nur fünf Arten (Stockente, Reiherente, Haubentaucher, Graureiher, Eisvogel); gemeinsames Beobachten.

@@ -316,12 +316,10 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - **Mein Baumname:** Warum heißt ein Baum so? Ortsnamen und Familiennamen (Eichhorn, Buchholz).
 
 ## Spiele und Methoden
-- **Baum-Memory:** Blatt, Frucht, Rinde.
-- **Blätter-Bingo:** Gefundene Blätter markieren.
-- **Wer bin ich?** Beschreibungen raten.
-- **Baumquiz:** Lehrkraft nennt Merkmale.
-- **Rindenfühlen:** Rinden im Sack unterscheiden.
-- **Waldmemory:** Naturmaterialien paarweise suchen.
+- **Baum-Memo:** Die Spielleitung legt 5 bis 10 Fundstücke aus der Natur unter ein Tuch und deckt sie etwa 15 Sekunden lang auf. Alle prägen sich die Sachen ein, suchen dann einige Minuten lang die gleichen in der Umgebung und vergleichen am Ende mit der Sammlung. [[scwildt 26]]
+- **Baumrätsel:** Alle sitzen mit geschlossenen Augen im Kreis, und die Spielleitung beschreibt einen Baum. Wer ihn erkennt, legt einen Finger an die Nase; dann rufen alle gemeinsam den Namen. [[scwildt 32]]
+- **Rettungsbaum:** Die Spielleitung fängt. Sobald sie eine Baumart ruft, laufen alle zu einem solchen Baum, an dem höchstens zwei Kinder stehen dürfen; wer vorher gefangen wird, fängt in der nächsten Runde mit. [[scwildt 23]]
+- **Knospensuche:** Jedes Kind bekommt mit geschlossenen Augen einen Zweig in die Hand und ertastet die Knospen. Dann sucht es das Kind mit dem passenden Zweig und zu zweit den Baum, von dem er stammt. [[scwildt 30]]
 
 ## Differenzierung
 - **Hilfen:** Bestimmungskarten mit Bildern, Zeichnungen, Partner-Suche; Baum-Steckbriefe in einfacher Sprache: Ahorn [[wfe 8]], Birke [[wfe 10]], Buche [[wfe 14]], Eberesche [[wfe 18]], Eiche [[wfe 19]], Erle [[wfe 22]], Fichte [[wfe 23]], Kiefer [[wfe 33]], Lärche [[wfe 35]], Tanne [[wfe 44]].

@@ -97,10 +97,6 @@ Mit dem Stromkreis werden Werkstücke lebendig: Beleuchtung in einer Puppenstube
 - **Wasserkraftanlage:** Das gefertigte Wasserrad wird zu einer Wasserkraftanlage erweitert; die Lernenden wenden ihr Wissen über einfache Stromkreise auf das Entwickeln und Bauen einer Wasserkraftanlage an. Planen der Lösungsidee: Bauteile festlegen, Schaltplan anfertigen. Bauteile: Wasserrad, Welle, Reduzierhülse, Generator (Motor, als Generator verwendet), Litze rot und schwarz, Messgerät oder LED. Mehr bei [Energie](#/thema/werken/energie-kraftwerk). [[swk 23]]
 - **Differenzierung:** Die Lernenden wählen selbst geeignete Bauteile für den Stromkreis aus und entwickeln einen passenden Schaltplan zur Realisierung. Für wenig Kreative oder Lernende mit Unsicherheiten wird die Verwendung von Baukastenteilen ermöglicht (Elektrobaukasten). [[swk 24]]
 
-## Spiele und Methoden
-- **Schaltzeichen-Memory.**
-- **Fehlersuche-Stationen:** In jedem Kreis ist ein anderer Fehler versteckt.
-
 ## Differenzierung
 - **Hilfen:** Elektrobaukasten mit Steckbausteinen, Schaltzeichen-Karte am Platz.
 - **Fördern:** einfacher Kreis mit Lampe und Schalter.

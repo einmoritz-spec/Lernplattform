@@ -18080,7 +18080,7 @@
     "jahr": "",
     "isbn": "",
     "fach": "sachunterricht",
-    "seiten": 1,
+    "seiten": 98,
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.dlr.de/de/schoollab/medien/publikationen/materialien-fuer-den-unterricht/UnserSonnensystem_08_V2_Web.pdf/@@download/file",
@@ -53060,5 +53060,315 @@
     },
     "web": true,
     "lizenz": "CC BY-SA 4.0"
+  },
+  {
+    "id": "sbpikspi",
+    "kurz": "PIKAS: Spiele und Kurzaktivitäten",
+    "titel": "Spiele und Kurzaktivitäten",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 38,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/spiele-und-kurzaktivitaeten.pdf",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/spiele-und-kurzaktivitaeten.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "scwildt",
+    "kurz": "Spielesammlung Wald und Wiese",
+    "titel": "Spielesammlung und Lehrmaterialien für Wald- und Wiesentage",
+    "autoren": "",
+    "verlag": "Deutsche Wildtier Stiftung",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 108,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutschewildtierstiftung.de/media/pages/naturbildung/stadtnatur/2140dd0f7e-1707641315/forscherbuch_forscherbuch_wald-und-wiesentage_spielesammlung_2021.pdf",
+    "apa": {
+      "org": "Deutsche Wildtier Stiftung",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.deutschewildtierstiftung.de/media/pages/naturbildung/stadtnatur/2140dd0f7e-1707641315/forscherbuch_forscherbuch_wald-und-wiesentage_spielesammlung_2021.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "sclfuew",
+    "kurz": "Erlebnis Wasser",
+    "titel": "Erlebnis Wasser. Handreichung für Jugendgruppen",
+    "autoren": "",
+    "verlag": "Bayerisches Landesamt für Umwelt",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 57,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.lfu.bayern.de/wasser/agws/doc/erlebniswasser.pdf",
+    "apa": {
+      "org": "Bayerisches Landesamt für Umwelt",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.lfu.bayern.de/wasser/agws/doc/erlebniswasser.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "sclbvwas",
+    "kurz": "LBV Wasserbroschüre",
+    "titel": "Faszination Wasserwelt in der Kindertageseinrichtung",
+    "autoren": "",
+    "verlag": "LBV – Landesbund für Vogel- und Naturschutz in Bayern",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 56,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lbv.de/files/user_upload/Bilder/Umweltbildung/Bildungsmaterial/Wasserbrosch%C3%BCre%20Webformat%2023.01.2023.pdf",
+    "apa": {
+      "org": "LBV – Landesbund für Vogel- und Naturschutz in Bayern",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.lbv.de/files/user_upload/Bilder/Umweltbildung/Bildungsmaterial/Wasserbrosch%C3%BCre%20Webformat%2023.01.2023.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "scmuench",
+    "kurz": "Gewässer: Material (München)",
+    "titel": "Lernort Lebensraum „Fließgewässer“. Didaktisch-pädagogisches Begleitmaterial",
+    "autoren": "",
+    "verlag": "Landeshauptstadt München, Referat für Klima- und Umweltschutz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 19,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "https://lhm.muenchen.swm.de/dam/jcr:c315762a-8ad3-44b1-bebb-9ce5ba187899/05_Gewaesser%20begleitendes%20paedagogisches%20Material.pdf",
+    "apa": {
+      "org": "Landeshauptstadt München, Referat für Klima- und Umweltschutz",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://lhm.muenchen.swm.de/dam/jcr:c315762a-8ad3-44b1-bebb-9ce5ba187899/05_Gewaesser%20begleitendes%20paedagogisches%20Material.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "sclbvgar",
+    "kurz": "LBV: Stunde der Gartenvögel",
+    "titel": "Stunde der Gartenvögel. Materialien für pädagogische Angebote für 3- bis 6-Jährige",
+    "autoren": "",
+    "verlag": "LBV – Landesbund für Vogel- und Naturschutz in Bayern",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 10,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lbv.de/files/user_upload/Dokumente/Umweltbildung/Unterrichtsmaterialien/Gartenvoegel/Spielideen_Kitas_2016.pdf",
+    "apa": {
+      "org": "LBV – Landesbund für Vogel- und Naturschutz in Bayern",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.lbv.de/files/user_upload/Dokumente/Umweltbildung/Unterrichtsmaterialien/Gartenvoegel/Spielideen_Kitas_2016.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "sclfuws",
+    "kurz": "LfU: Wasserschule Oberbayern",
+    "titel": "Wasserschule Oberbayern. Unterrichtsmaterialien für die 3. und 4. Jahrgangsstufe",
+    "autoren": "",
+    "verlag": "Regierung von Oberbayern",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 36,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.lfu.bayern.de/wasser/agws/doc/lehrerheft_oberbayern.pdf",
+    "apa": {
+      "org": "Regierung von Oberbayern",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.lfu.bayern.de/wasser/agws/doc/lehrerheft_oberbayern.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "scdlrhm",
+    "kurz": "DLR: Sonnensystem für zu Hause",
+    "titel": "Das Sonnensystem für zu Hause",
+    "autoren": "",
+    "verlag": "Deutsches Zentrum für Luft- und Raumfahrt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dlr.de/de/next/schule-und-ausbildung/scienceathome/das-sonnensystem-fur-zu-hause",
+    "apa": {
+      "org": "Deutsches Zentrum für Luft- und Raumfahrt",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.dlr.de/de/next/schule-und-ausbildung/scienceathome/das-sonnensystem-fur-zu-hause",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "sclwmemo",
+    "kurz": "BZL: Wer macht was?",
+    "titel": "Aktionsideen für drinnen und draußen: Memo-Spiel „Wer macht was?“",
+    "autoren": "",
+    "verlag": "Bundesanstalt für Landwirtschaft und Ernährung",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.landwirtschaft.de/fileadmin/SITE_MASTER/content/Downloads/A9_Memo-Spiel.pdf",
+    "apa": {
+      "org": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.landwirtschaft.de/fileadmin/SITE_MASTER/content/Downloads/A9_Memo-Spiel.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "sclwfarm",
+    "kurz": "BZL: Farm-Alarm",
+    "titel": "Aktionsideen für drinnen und draußen: Farm-Alarm-Kartenspiel",
+    "autoren": "",
+    "verlag": "Bundesanstalt für Landwirtschaft und Ernährung",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.landwirtschaft.de/fileadmin/SITE_MASTER/content/Downloads/_42_Kartenspiel.pdf",
+    "apa": {
+      "org": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.landwirtschaft.de/fileadmin/SITE_MASTER/content/Downloads/_42_Kartenspiel.pdf"
+    },
+    "leser": true
+  },
+  {
+    "id": "sddguvw",
+    "kurz": "DGUV 202-050",
+    "titel": "Wahrnehmen und Bewegen. Übungen und Spiele zur Sinnesförderung (DGUV Information 202-050)",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 52,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.dguv.de/widgets/pdf/download/article/1412",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1412"
+    },
+    "leser": true
+  },
+  {
+    "id": "sddguvk",
+    "kurz": "DGUV 202-062",
+    "titel": "Wahrnehmungs- und Bewegungsförderung in Kindertageseinrichtungen (DGUV Information 202-062)",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 48,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.dguv.de/widgets/pdf/download/article/1425",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1425"
+    },
+    "leser": true
+  },
+  {
+    "id": "sedgrad",
+    "kurz": "DGUV Miteinanderfahren",
+    "titel": "Vom Durcheinanderlaufen zum Miteinanderfahren. Ein Beitrag des Sports zur Verkehrserziehung (DGUV Information 202-049)",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung (DGUV)",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 56,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.dguv.de/widgets/pdf/download/article/1411",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung",
+      "zusatz": "DGUV Information 202-049, abgerufen am 26.12.2026",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1411"
+    },
+    "leser": true
+  },
+  {
+    "id": "sfpikas",
+    "kurz": "PIKAS Spiele",
+    "titel": "Spiele und Kurzaktivitäten",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 38,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/spiele-und-kurzaktivitaeten.pdf",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/spiele-und-kurzaktivitaeten.pdf",
+      "ohneJahr": true
+    },
+    "leser": true
+  },
+  {
+    "id": "sfbpb",
+    "kurz": "bpb Methoden-Kiste",
+    "titel": "Methoden-Kiste. Methoden für Schule und Bildungsarbeit",
+    "autoren": "Scholz, L.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 64,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.bpb.de/system/files/dokument_pdf/methoden-kiste_aufl9_online.pdf",
+    "apa": {
+      "autoren": [
+        "Scholz, L."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "abgerufen am 26.12.2026",
+      "url": "https://www.bpb.de/system/files/dokument_pdf/methoden-kiste_aufl9_online.pdf"
+    },
+    "leser": true
   }
 ]
