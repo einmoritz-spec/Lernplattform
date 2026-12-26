@@ -52,7 +52,7 @@
     `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor">${AUGEN}</g><path d="M33 66 H67" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>`,
     `<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor">${AUGEN}</g><path d="M31 72 Q50 56 69 72" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>`,
   ];
-  const STATUS = [["Leise", "So ist es gut."], ["Etwas leiser", "Es wird zu laut."], ["Zu laut!", "Bitte leise sein."]];
+  const STATUS = [["Leise", ""], ["Etwas leiser", "Es wird zu laut."], ["Zu laut!", "Bitte leise sein."]];
   function ampel() {
     if (!el) return;
     const s = mic ? stufe : [0, 1, 2].includes(+E().hand) ? +E().hand : 0;

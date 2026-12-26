@@ -170,7 +170,9 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Am Handy (bis 600 px Breite, quer bis 500 px Höhe mit Touch) steht statt der Leiste oben links ein Knopf mit Werkzeugname und Pfeil, rechts nur „Schließen“.
   Der Pfeil klappt alle Werkzeuge mit Namen auf, darunter Anordnung, Klasse, Timer, Stift, zweiter Bildschirm, Teilen und Vollbild (`obenHandy`, `menueHandy` in `kern.js`).
 - Hochkant hat der Knopf eine eigene Zeile und blendet sich wie die Steuerleiste nur in Ruhe aus. Quer erscheint er wie bisher beim Antippen einer freien Stelle.
-- Ab Tablet bleibt die Leiste. Test: `tafel_handy_test.js`.
+- Ab 601 px wählt `eng()` die erste Stufe, in der jedes Werkzeug zu sehen ist: mittig mit Namen, mittig nur Symbole, links beginnend nur Symbole (nur mit Maus), sonst derselbe Knopf mit Pfeil.
+  Neben dem Knopf bleiben Anordnung und Klasse, rechts die runden Knöpfe. Das Menü zeigt dort nur die Werkzeuge. Vorher waren Werkzeuge rechts abgeschnitten, hochkant lag die Leiste unter den Knöpfen.
+- Test: `tafel_handy_test.js`.
 
 ## 12. Spiele und Rituale: Durchsicht (26. Dez. 2026)
 - Alle 159 Einträge mit Tafelansicht durchgesehen. Vorher zeigten rund 140 nur Regeln, jetzt haben 123 ein Werkzeug mit Inhalt, die übrigen (Augen zu, Material in der Hand) bleiben bei den Regeln.
