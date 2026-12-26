@@ -192,13 +192,12 @@
     if (!aktivW) { l.hidden = x.hidden = true; return; }
     l.hidden = x.hidden = false;
     const k = klasse(), handy = istHandy(); warHandy = handy;
-    l.innerHTML = `<b class="kw-vl-name">${esc(W[aktivW].name)}</b><nav>${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" id="kwVL-${w}" data-w="${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+    document.body.classList.toggle("kw-handy", handy); l.classList.toggle("knapp", handy && $("#kwMini")?.hidden === false);
+    if (handy) { obenHandy(l, x); return; }
+    l.innerHTML = `<nav>${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" id="kwVL-${w}" data-w="${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
       ${aktivW === "raster" && KL.rasterWahl ? `<button class="kw-ra-knopf" id="kwRaWahl" data-tip="Anordnung wählen">${KL.rasterBild()}${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
-    const uhrDa = !sichtbar("timer") && $("#kwMini")?.hidden !== false;
-    if (handy) x.innerHTML = `<button class="kw-x-mehr" id="kwMehr" aria-label="Mehr">${ic('<circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/>')}</button>
-      ${nurTafel() ? "" : `<button class="kw-x-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
-    else x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}${tvGeht() ? `<button class="kw-x-tv" data-tip="Auf zweitem Bildschirm zeigen">${ic(Bildschirm.IC)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+    x.innerHTML = `${!sichtbar("timer") && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}${KL.stift ? `<button class="kw-x-stift ${KL.stift.an ? "an" : ""}" data-tip="Stift (s)">${ic(KL.stift.ic)}</button>` : ""}${tvGeht() ? `<button class="kw-x-tv" data-tip="Auf zweitem Bildschirm zeigen">${ic(Bildschirm.IC)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     $("nav", l).oncontextmenu = e => { const a = e.target.closest("a[data-w]"); if (a) { e.preventDefault(); werkzeugMenue(a); } };
@@ -209,29 +208,52 @@
     $(".kw-x-teilen", x)?.addEventListener("click", teilen);
     $(".kw-x-tv", x)?.addEventListener("click", aufTv);
     $(".kw-x-stift", x)?.addEventListener("click", () => KL.stift.schalten());
-    /* Handy: Timer, Teilen und Vollbild stecken hinter den drei Punkten */
-    $("#kwMehr", x)?.addEventListener("click", e => pop(e.currentTarget, `<div class="kw-fw-liste">
-        ${uhrDa ? `<button data-m="uhr">${ic(UHR)}<span>Timer einblenden</span></button>` : ""}
-        ${KL.stift ? `<button data-m="stift">${ic(KL.stift.ic)}<span>${KL.stift.an ? "Stift aus" : "Stift"}</span></button>` : ""}
-        ${tvGeht() ? `<button data-m="tv">${ic(Bildschirm.IC)}<span>Auf zweitem Bildschirm</span></button>` : ""}
-        <button data-m="teilen">${ic(TEILEN)}<span>Teilen</span></button>
-        ${fsGeht() ? `<button data-m="voll">${fsEl() ? IC.vollAus : IC.voll}<span>${fsEl() ? "Vollbild verlassen" : "Vollbild"}</span></button>` : ""}</div>`, p => {
-      p.classList.add("kw-fw-pop");
-      p.onclick = ev => { const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); ({ uhr: miniAuf, tv: aufTv, teilen, voll: () => echt(!fsEl()), stift: () => KL.stift.schalten() })[b.dataset.m](); };
-    }));
     $(".kw-x-uhr", x)?.addEventListener("click", () => miniAuf());
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
+  }
+  /* Handy: statt der Leiste oben links ein Knopf mit dem Werkzeugnamen und Pfeil, rechts nur Schließen.
+     Der Pfeil klappt alles andere auf: Werkzeuge, Anordnung, Klasse, Timer, Stift, zweiter Bildschirm, Teilen, Vollbild. */
+  const PFEIL = "M7 10l5 5 5-5";
+  function obenHandy(l, x) {
+    l.innerHTML = `<button class="kw-menue-knopf" id="kwMenue" aria-haspopup="true" aria-label="${esc(W[aktivW].name)}, Menü öffnen">${ic(W[aktivW].ic || "M4 4h16v16H4z")}<b>${esc(W[aktivW].name)}</b>${ic(PFEIL, ' class="pf"')}</button>`;
+    x.innerHTML = nurTafel() ? "" : `<button class="kw-x-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`;
+    $("#kwMenue", l).onclick = e => menueHandy(e.currentTarget);
+    $(".kw-x-zu", x)?.addEventListener("click", verlassen);
+  }
+  function menueHandy(knopf) {
+    const k = klasse(), tun = { uhr: miniAuf, stift: () => KL.stift.schalten(), tv: aufTv, teilen, voll: () => echt(!fsEl()), klasse: () => klassenWahl(knopf), raster: () => KL.rasterWahl(knopf) };
+    const unten = [
+      !sichtbar("timer") && $("#kwMini")?.hidden !== false && ["uhr", ic(UHR), "Timer"],
+      KL.stift && ["stift", ic(KL.stift.ic), KL.stift.an ? "Stift aus" : "Stift"],
+      tvGeht() && ["tv", ic(Bildschirm.IC), "Bildschirm"],
+      ["teilen", ic(TEILEN), "Teilen"],
+      fsGeht() && ["voll", fsEl() ? IC.vollAus : IC.voll, fsEl() ? "Verkleinern" : "Vollbild"],
+    ].filter(Boolean);
+    pop(knopf, `<nav class="kw-me-werkz">${REIHE.filter(inLeisteZeigen).map(w => `<a href="#/klasse/${w}" data-w="${w}"${w === aktivW ? ' class="aktiv" aria-current="page"' : ""}>${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span></a>`).join("")}</nav>
+      ${aktivW === "raster" || k ? `<div class="kw-me-zeilen">${aktivW === "raster" ? `<button data-m="raster">${KL.rasterBild()}<span>Anordnung wählen</span>${ic(PFEIL, ' class="pf"')}</button>` : ""}
+        ${k ? `<button data-m="klasse">${ic(KIDS)}<span>${esc(k.name)}</span>${ic(PFEIL, ' class="pf"')}</button>` : ""}</div>` : ""}
+      <div class="kw-me-tun">${unten.map(([m, bild, t]) => `<button data-m="${m}"${m === "stift" && KL.stift.an ? ' class="an"' : ""}>${bild}<span>${t}</span></button>`).join("")}</div>`, p => {
+      p.classList.add("kw-me-pop");
+      p.style.left = p.style.top = ""; p.classList.remove("oben"); // Platz steht im CSS: immer unter dem Pfeil
+      p.onclick = ev => {
+        if (ev.target.closest("a")) { p.remove(); return; }
+        const b = ev.target.closest("[data-m]"); if (!b) return; p.remove(); tun[b.dataset.m]();
+      };
+      p.oncontextmenu = ev => { const a = ev.target.closest("a[data-w]"); if (a) { ev.preventDefault(); werkzeugMenue(a); } }; // lange drücken: ausblenden
+    });
   }
   /* Rechtsklick auf ein Werkzeug oben: ausblenden. Im geteilten Tafeltool gibt es keine Portal-Einstellungen –
      dort stehen die ausgeblendeten Werkzeuge zum Wiedereinblenden mit im Menü. */
   function werkzeugMenue(a) {
     const w = a.dataset.w, letztes = REIHE.filter(x => x !== w && zeigbar(x)).length === 0;
     const weg = nurTafel() ? ausListe().filter(x => W[x]) : [];
+    const r = a.getBoundingClientRect(); // vorher messen: am Handy verschwindet das Menü, in dem a steht
     pop(a, `<div class="kw-fw-liste">
         <button data-aus ${letztes ? "disabled" : ""}>${ic(AUGE_ZU)}<span>Ausblenden</span></button>
         ${weg.map(x => `<button data-ein="${x}">${ic(W[x].ic || "M4 4h16v16H4z")}<span>${esc(W[x].name)} einblenden</span></button>`).join("")}</div>`, p => {
       p.classList.add("kw-fw-pop", "kw-wz-pop");
-      const r = a.getBoundingClientRect(); p.style.left = Math.max(8, Math.min(innerWidth - p.offsetWidth - 8, r.left + r.width / 2 - p.offsetWidth / 2)) + "px"; // schmaler als üblich: neu mittig unter das Symbol
+      p.style.top = Math.max(8, Math.min(innerHeight - p.offsetHeight - 8, r.bottom + 8)) + "px";
+      p.style.left = Math.max(8, Math.min(innerWidth - p.offsetWidth - 8, r.left + r.width / 2 - p.offsetWidth / 2)) + "px"; // schmaler als üblich: neu mittig unter das Symbol
       p.onclick = ev => {
         const b = ev.target.closest("button"); if (!b || b.disabled) return; p.remove();
         if (b.hasAttribute("data-aus")) ausblenden(w); else ausblenden(b.dataset.ein, false);
@@ -591,9 +613,9 @@
     l.classList.remove("eng");
     if (nav.scrollWidth > nav.clientWidth + 1) l.classList.add("eng");
   }
-  const istHandy = () => matchMedia("(max-width:600px)").matches;
+  const istHandy = () => matchMedia("(max-width:600px), (max-height:500px) and (pointer:coarse)").matches; // hochkant und quer
   let warHandy = false;
-  addEventListener("resize", () => { if (!aktivW) return; if (istHandy() !== warHandy) oben(); else eng(); });
+  addEventListener("resize", () => { if (!aktivW) return; if (istHandy() !== warHandy) { $(".kw-me-pop")?.remove(); oben(); } else if (!warHandy) eng(); });
 
   /* oberen Rand beobachten */
   let obenT = 0, obenWeg = false;
@@ -643,7 +665,7 @@
     else if (e.key === "?" || (e.key === "ß" && e.shiftKey)) { e.preventDefault(); e.stopPropagation(); hilfe(); }
     else if (e.key === "k" && D.klassen.length) {
       e.preventDefault(); e.stopPropagation(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
-      setTimeout(() => { const b = $("#kwKlasse"); if (b) klassenWahl(b); else geh("#/klasse/liste"); }, da ? 0 : 260);
+      setTimeout(() => { const b = $("#kwKlasse, #kwMenue"); if (b) klassenWahl(b); else geh("#/klasse/liste"); }, da ? 0 : 260);
     }
   }, true);
   /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Tafelansicht und Vollbild beenden */
@@ -651,7 +673,7 @@
     if (!/^#\/klasse/.test(location.hash)) {
       if (aktivW) W[aktivW].weg?.(); aktivW = null; bildschirmAus();
       try { localStorage.removeItem("gsp.kwOffen"); } catch { }
-      document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben");
+      document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben", "kw-handy");
       if (fsEl()) echt(false);
       $(".kw-pop")?.remove(); $(".kw-ov")?.remove(); oben();
     }
