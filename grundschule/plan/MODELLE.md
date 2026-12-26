@@ -40,6 +40,8 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 
 - `sturm.js` rechnet Ablauf, Oval und Wege des Sonnenwinds (ohne Grafik, gut zu prüfen), `glsl.js` enthält die Schattierer, `magnetfeld.js` Szene und Bedienung. Kamerafahrt: Tabelle `FAHRT`.
 - Wenige Linien sind Absicht (Moritz: „sieht ganz schön wüst aus“). Welche Ebene hell ist, entscheidet `ebene()` in `glsl.js`.
+- Aufbau wie ein Schaubild für Grundschulkinder: Sonne und Erde groß in einem Bild, wenige breite Ströme, kurze Sätze. Außen gilt der Maßstab `O` aus `sturm.js`, dieselbe Zahl steht in `glsl.js` (`NAH`, `STROM_E`).
+- Rechenaufwand klein halten (Moritz: „jetzt ruckelt es krass“): höchstens 1,6 Millionen Bildpunkte, Rauschen kommt aus einem Zufallsbild (`rau`) statt aus Formeln, Schattierer werden beim Laden einmal gezeichnet.
 - `feldlinien.bin` schreibt `tools/modell_magnetfeld.py`, den Sternenhimmel `tools/modell_sterne.py`. Quellen, Annahmen und bewusste Abweichungen: `modelle/magnetfeld/QUELLEN.md`.
 - Fachlich wichtig: Die Teilchen fallen nicht von der Sonne direkt in die Pole. Sie kommen großteils aus dem Schweif, und das Polarlicht leuchtet in Ringen um beide Magnetpole.
 - Die Oberflächen von Erde, Wolken, Luft und Sonne teilen sich beide Modelle: `modelle/erde-mond/flaechen.js`.
