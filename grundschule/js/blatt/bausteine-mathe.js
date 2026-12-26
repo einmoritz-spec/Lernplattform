@@ -1951,7 +1951,7 @@ AB.stufeKlasse = (typ, st, klasse) => {
   if (typ === "hundertertafel") deckel("start", lim > 100 ? lim - 99 : 1);
   if (typ === "schriftlich" && klasse == 3) deckel("stellen", 3);
   if (typ === "zwanzigerfeld" && lim < 100) deckel("feld", 20);
-  if (typ === "stellenwert") { const reihe = ["ZE", "HZE", "THZE", "ZTTHZE", "HTZTTHZE"], hoch = AB.KLASSEN.stellenwert[klasse].stellen; if (reihe.indexOf(w.stellen) > reihe.indexOf(hoch)) w.stellen = hoch; }
+  if (typ === "stellenwert" || typ === "wuerfelmaterial") { const reihe = ["ZE", "HZE", "THZE", "ZTTHZE", "HTZTTHZE"], hoch = AB.KLASSEN.stellenwert[klasse].stellen; if (reihe.indexOf(w.stellen) > reihe.indexOf(hoch)) w.stellen = hoch; }
   if (typ === "zahlenstrahl" && lim < 1000) { const k = AB.KLASSEN.zahlenstrahl[klasse]; w.schritt = k.schritt; w.beschr = k.beschr; }
   if (typ === "paeckchen" && w.art) w.art = w.art.replace(/\d+$/, z => Math.min(+z, lim));
   return w;

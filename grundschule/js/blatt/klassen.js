@@ -33,6 +33,7 @@ AB.KLASSEN = {
   zahlenstrahl: K({ von: 0, bis: 20, schritt: 1, beschr: 5 }, { von: 0, bis: 100, schritt: 1, beschr: 10 }, { von: 0, bis: 1000, schritt: 10, beschr: 10 }, { von: 0, bis: 1000000, schritt: 10000, beschr: 10 }),
   hundertertafel: K({ start: 1, luecken: 20 }, { start: 1, luecken: 45 }, { start: 401, luecken: 50 }, { start: 901, luecken: 60 }),
   stellenwert: K({ stellen: "ZE" }, { stellen: "ZE" }, { stellen: "HZE" }, { stellen: "HTZTTHZE" }),
+  wuerfelmaterial: K({ stellen: "ZE" }, { stellen: "ZE" }, { stellen: "HZE" }, { stellen: "HTZTTHZE" }),
   // Uhrzeiten mit Minuten schon in der Schuleingangsphase: LSA S. 20 („Minuten innerhalb einer Stunde“, 09:30 Uhr),
   // TH10 S. 15 („fünfzehn Uhr dreißig“), TH26 S. 18. Kl. 1 halbe Stunden: Praxis.
   uhr: K({ genau: "halb" }, { genau: "minute" }, { genau: "minute" }, { genau: "minute" }),
