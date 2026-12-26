@@ -2494,7 +2494,20 @@
   "blaetter/symbole/s5-intestine.webp": "mulberry",
   "blaetter/symbole/s5-bladder_kidneys.webp": "mulberry",
   "blaetter/sachunterricht/saturn-frei.webp": "nasa-heritage",
-  "blaetter/symbole/mul-key.webp": "mulberry"
+  "blaetter/symbole/mul-key.webp": "mulberry",
+  "blaetter/symbole/mul-scarf.webp": "mulberry",
+  "blaetter/symbole/mul-towel.webp": "mulberry",
+  "blaetter/symbole/mul-jumper.webp": "mulberry",
+  "blaetter/symbole/om-socken.webp": "openmoji",
+  "blaetter/symbole/om-eiswuerfel.webp": "openmoji",
+  "blaetter/symbole/om-schneemann.webp": "openmoji",
+  "blaetter/symbole/om-regen.webp": "openmoji",
+  "blaetter/symbole/om-glas.webp": "openmoji",
+  "blaetter/symbole/om-schneemann2.webp": "openmoji",
+  "blaetter/symbole/om-eisscholle.webp": "openmoji",
+  "blaetter/symbole/mul-teich.webp": "mulberry",
+  "blaetter/symbole/mul-sonne.webp": "mulberry",
+  "blaetter/symbole/mul-gefrierschrank.webp": "mulberry"
  },
  "offen": {}
 }
