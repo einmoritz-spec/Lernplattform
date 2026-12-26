@@ -78,12 +78,14 @@ window.Druckmaterial = (() => {
   const kartenbild = (m, i, breite, hoehe) => rendern(m, m.karten[i][0], breite, hoehe, m.karten[i].slice(1));
 
   /* ---------- Drucken ---------- */
-  const DPI = 300, RAND = 5, STEG = 4;   // Rand und Abstand in mm: Drucker lassen am Blattrand ein paar Millimeter frei
+  const DPI = 300, STEG = 4;   // Abstand in mm
+  /* Rand in mm: Drucker lassen am Blattrand ein paar Millimeter frei. „massstab“ druckt einzelne Seiten in Originalgröße, etwa ein Lineal */
+  const rand = (m, pro) => m.massstab && pro === 1 ? 0 : 5;
   /* Blatt für 1, 2 oder 4 Seiten: quer oder hoch, Spalten und Zeilen */
   function aufteilung(m, seiten, pro) {
     const q = seiten.filter(s => quer(m, s)).length * 2 > seiten.length, blattQuer = pro === 2 ? !q : q;
-    const [sp, ze] = pro === 4 ? [2, 2] : pro === 2 ? (blattQuer ? [2, 1] : [1, 2]) : [1, 1], [B, H] = blattQuer ? [297, 210] : [210, 297];
-    return { blattQuer, sp, ze, B, H, b: (B - 2 * RAND - (sp - 1) * STEG) / sp, h: (H - 2 * RAND - (ze - 1) * STEG) / ze };
+    const [sp, ze] = pro === 4 ? [2, 2] : pro === 2 ? (blattQuer ? [2, 1] : [1, 2]) : [1, 1], [B, H] = blattQuer ? [297, 210] : [210, 297], RAND = rand(m, pro);
+    return { blattQuer, sp, ze, B, H, RAND, b: (B - 2 * RAND - (sp - 1) * STEG) / sp, h: (H - 2 * RAND - (ze - 1) * STEG) / ze };
   }
   /* druckfertige Blätter als HTML, jede Seite als Bild mit 300 dpi in ihrer Größe auf dem Papier */
   async function bogen(m, seiten, { pro = 1, grau = false } = {}, melde = () => { }, laeuft = () => true) {
@@ -100,7 +102,7 @@ window.Druckmaterial = (() => {
     } catch (e) { urls.forEach(u => URL.revokeObjectURL(u)); throw e; }
     const blaetter = []; for (let i = 0; i < urls.length; i += pro) blaetter.push(urls.slice(i, i + pro));
     return { urls, html: `<!DOCTYPE html><meta charset="utf-8"><title>${esc(m.titel)}</title><style>@page{size:A4 ${a.blattQuer ? "landscape" : "portrait"};margin:0}html,body{margin:0}
-      div{box-sizing:border-box;width:${a.B}mm;height:${a.H - .3}mm;padding:${RAND}mm;display:grid;grid-template:repeat(${a.ze},${a.h - .3}mm)/repeat(${a.sp},${a.b}mm);gap:${STEG}mm;place-items:center;overflow:hidden;break-after:page}div:last-child{break-after:auto}
+      div{box-sizing:border-box;width:${a.B}mm;height:${a.H - .3}mm;padding:${a.RAND}mm;display:grid;grid-template:repeat(${a.ze},${a.h - .3}mm)/repeat(${a.sp},${a.b}mm);gap:${STEG}mm;place-items:center;overflow:hidden;break-after:page}div:last-child{break-after:auto}
       img{display:block;max-width:100%;max-height:100%}</style>` + blaetter.map(b => `<div>${b.map(u => `<img src="${u}" alt="">`).join("")}</div>`).join("") };
   }
   /* Auszug aus dem Original ohne Umrechnung, geht nur bei PDFs ohne Sperre */
@@ -143,7 +145,7 @@ window.Druckmaterial = (() => {
     const seg = (k, l) => `<div class="dm-seg" role="group">${l.map(([w, t]) => `<button type="button" data-o="${k}" data-w="${w}">${t}</button>`).join("")}</div>`;
     el.innerHTML = `<section class="dm-box" role="dialog" aria-modal="true" aria-label="${esc(m.titel)}">
       <header><div><h2>${esc(m.titel)}</h2><p>${esc(m.kurz)}</p></div><button type="button" class="dm-rund" data-a="zu" aria-label="Schließen">${I.zu}</button></header>
-      <div class="dm-seiten" tabindex="-1">${m.teile.map((t, i) => `<section><label class="dm-teil"><input type="checkbox" data-teil="${i}"><b>${esc(t[0])}</b><small>${zahl(t[1].length, "Seite", "Seiten")}</small></label>
+      <div class="dm-seiten${m.teile.length > 6 ? " viele" : ""}" tabindex="-1">${m.teile.map((t, i) => `<section style="--n:${t[1].length}"><label class="dm-teil"><input type="checkbox" data-teil="${i}"><b>${esc(t[0])}</b><small>${zahl(t[1].length, "Seite", "Seiten")}</small></label>
         <div class="dm-blaetter">${t[1].map(s => `<div class="dm-s${quer(m, s) ? " quer" : ""}" data-s="${s}"><button type="button" class="dm-w" aria-label="Seite ${s}"><img src="${bild(m, s)}" alt="" loading="lazy" width="${m.mass[s][0]}" height="${m.mass[s][1]}"><i>${I.haken}</i></button><button type="button" class="dm-gross" data-gross="${s}" aria-label="Seite ${s} groß ansehen">${I.lupe}</button></div>`).join("")}</div></section>`).join("")}</div>
       <aside>
         <div class="dm-o"><span>Seiten pro Blatt</span>${seg("pro", [[1, "1"], [2, "2"], [4, "4"]])}</div>
@@ -158,6 +160,7 @@ window.Druckmaterial = (() => {
     const gewaehlt = () => alleSeiten(m).filter(s => wahl.has(s));
     const malen = () => {
       $$(".dm-s").forEach(x => { const an = wahl.has(+x.dataset.s); x.classList.toggle("an", an); x.firstElementChild.setAttribute("aria-pressed", an); });
+      $(".dm-seiten").classList.toggle("ungewaehlt", !wahl.size);
       $$("[data-teil]").forEach(x => { const s = m.teile[+x.dataset.teil][1], n = s.filter(y => wahl.has(y)).length; x.checked = n === s.length; x.indeterminate = n > 0 && n < s.length; });
       $$("[data-o]").forEach(x => { const an = +x.dataset.w === +o[x.dataset.o]; x.classList.toggle("an", an); x.setAttribute("aria-pressed", an); });
       if (a.arbeitet) return;

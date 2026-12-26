@@ -34,10 +34,17 @@ html.dm-auf{overflow:hidden}
 .dm-rund svg{width:22px;height:22px}
 .dm-seiten{overflow:auto;padding:18px 26px 30px;outline:0;scrollbar-width:thin}
 .dm-seiten section+section{margin-top:26px}
+/* viele kurze Teile (Buchmodelle): nebeneinander, so breit wie ihre Seiten */
+.dm-seiten.viele{--b:183px;display:flex;flex-wrap:wrap;gap:24px 16px;align-content:flex-start}
+.dm-seiten.viele section{margin:0;width:calc(var(--n)*(var(--b) + 16px) - 16px);max-width:100%}
+.dm-seiten.viele .dm-teil{align-items:flex-start;padding-top:7px;line-height:1.3}
+.dm-seiten.viele .dm-teil small{display:none}
+.dm-seiten.ungewaehlt .dm-s img{opacity:1}
 .dm-teil{display:inline-flex;align-items:center;gap:9px;min-height:36px;margin-bottom:8px;cursor:pointer;font-size:15.5px}
-.dm-teil input{width:19px;height:19px;margin:0;accent-color:var(--akzent);cursor:pointer}
+.dm-teil input{flex:none;width:19px;height:19px;margin:0;accent-color:var(--akzent);cursor:pointer}
 .dm-teil small{font-size:13px;color:var(--grau)}
 .dm-blaetter{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:16px;align-items:start}
+.dm-seiten.viele .dm-blaetter{grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--b) - 1px),1fr))}
 .dm-s{position:relative}
 .dm-w{display:block;width:100%;border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--linie)}
 .dm-w img{display:block;width:100%;height:auto;opacity:.45;transition:opacity .12s}
@@ -69,7 +76,7 @@ html.gs-dunkel .dm-fehler{color:#f2a093}
   .dm-pop{padding:0}
   .dm-box{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);width:100%;height:100%;border-radius:0}
   .dm-box header{padding:14px 8px 12px 18px}.dm-box h2{font-size:21px}
-  .dm-seiten{padding:12px 18px 20px}
+  .dm-seiten{padding:12px 18px 20px}.dm-seiten.viele{--b:calc(50vw - 27px)}
   .dm-blaetter{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
   .dm-box aside{display:grid;grid-template-columns:1fr 1.7fr;gap:12px;align-items:end;max-height:52vh;padding:12px 18px max(14px,env(safe-area-inset-bottom));border-left:0;border-top:1px solid var(--linie)}
   .dm-tipp,.dm-von,.dm-los{grid-column:1/-1}.dm-tipp,.dm-von{font-size:13px;line-height:1.4}
