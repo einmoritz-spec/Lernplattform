@@ -110,6 +110,7 @@ Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo
 - `node tools/beispielstunden/werkzeug.js pruefen ab:alle` prüft die Arbeitsblätter der Themenseiten (`daten/arbeitsblaetter/`, Regeln in `plan/ARBEITSBLAETTER_THEMA_PLAN.md`)
 - `node tools/beispielstunden/werkzeug.js index` schreibt das Verzeichnis neu (Beispielstunden und Arbeitsblätter)
 - Ansicht eines Beispiels und eigene Planung zeichnet derselbe Code: `editor(el, p, lesen)` in `js/planung.js`. Änderungen am Layout nur dort und in den Planungs-Stilen vornehmen, sie gelten dann für beides.
+- `node tools/test/thema_eintraege_test.js` prüft auf allen Themenseiten, dass bei Spielen und Unterrichtsideen die Seitenangabe am Eintrag steht und ein Klick auf ein Spiel seine Quelle öffnet. Belege bei mehreren Quellen an der Überschrift deshalb immer direkt an den einzelnen Listenpunkt schreiben
 - `node tools/test/planung_ansicht_test.js` prüft gemeinsame Ansicht, Lehrplanwahl, didaktische Reserve und Didaktische Überlegungen
 - `node tools/test/beispielstunden_test.js` übernimmt jede Stunde in die Planung und erstellt den Word-Entwurf
 

@@ -52,10 +52,12 @@ function kerben(stoff, [x, y, z]) {
   return stoff;
 }
 
+export { quader, kerben, masse, FARBE };   // für die Bilder aus tools/bilder_stellenwerte.js
+
 /* Teile, die sich einzeln teilen lassen: nur → [Ansicht, Zahlenraum, Rätsel] (js/modelle.js, aufgaben) */
 const NUR = { frei1000: ["legen", 1000], lesen1000: ["raetsel", 1000, "lesen"], buendeln1000: ["raetsel", 1000, "buendeln"], legen1000: ["raetsel", 1000, "legen"],
   frei1000000: ["legen", 1000000], lesen1000000: ["raetsel", 1000000, "lesen"], buendeln1000000: ["raetsel", 1000000, "buendeln"], legen1000000: ["raetsel", 1000000, "legen"], groesse: ["groesse", 1000000] };
-export function stellenwerte(feld, { stand = null, beiRege = null, beiRuhe = null, nur = "" } = {}) {
+export function stellenwerte(feld, { stand = null, beiRege = null, beiRuhe = null, nur = "", klar = false } = {}) {
   const allein = Object.hasOwn(NUR, nur) ? NUR[nur] : null, el = document.createElement("div"); el.className = "sw";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Stellenwerttafel mit Würfelmaterial. Pfeiltasten drehen."></canvas><div class="sw-schilder"></div>
     <div class="sw-oben"><div class="sw-ansicht" role="group" aria-label="Ansicht">${ANSICHT.map(([k, t]) => `<button data-a="${k}">${t}</button>`).join("")}</div></div>
@@ -67,9 +69,10 @@ export function stellenwerte(feld, { stand = null, beiRege = null, beiRuhe = nul
   const $ = s => el.querySelector(s), lw = $("canvas"), schilder = $(".sw-schilder"), lade = $(".sw-lade"), wahl = $(".sw-wahl"), zeile = $(".sw-wert");
   const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let R;
-  try { R = new T.WebGLRenderer({ canvas: lw, antialias: true, powerPreference: "high-performance" }); }
+  try { R = new T.WebGLRenderer({ canvas: lw, antialias: true, alpha: klar, powerPreference: "high-performance" }); }
   catch (e) { console.error(e); lade.hidden = false; lade.textContent = "Dieses Gerät kann keine 3D-Modelle zeigen."; $(".sw-unten").hidden = $(".sw-oben").hidden = true; return { weg: () => el.remove(), fehler: e }; }
-  R.setClearColor(HINTERGRUND, 1); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap;
+  R.setClearColor(HINTERGRUND, klar ? 0 : 1);   // klar: durchsichtiger Grund für tools/bilder_stellenwerte.js
+  R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap;
 
   /* ---------- Szene ---------- */
   const Z = { ansicht: "legen", raum: 1000, ziffern: true, summe: false, wort: false, oben: false, raetsel: "lesen", gross: 0, offen: false };
@@ -350,7 +353,7 @@ export function stellenwerte(feld, { stand = null, beiRege = null, beiRuhe = nul
     if (RAETSEL.some(r => r[0] === l.raetsel)) Z.raetsel = l.raetsel; if (Number.isInteger(l.gross) && l.gross >= 0 && l.gross < 7) Z.gross = l.gross;
     zeige(ANSICHT.some(a => a[0] === l.ansicht) ? l.ansicht : "legen"); if (zahl(l.az, -1e6, 1e6)) B.az = l.az; if (zahl(l.ho, 0, 90)) B.ho = l.ho; if (zahl(l.ab, .01, 10)) B.ab = l.ab; grenzen(); Z.oben = Z.ansicht === "legen" && B.ho > 88; leiste();
   }
-  const foto = () => { eile(); auf = aufZiel; if (stufen.length) faechern(); reise = null; sicht = null; male(false, 0); return new Promise((ok, nein) => lw.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92)); };
+  const foto = () => { eile(); auf = aufZiel; if (stufen.length) faechern(); reise = null; sicht = null; male(false, 0); return new Promise((ok, nein) => lw.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), klar ? "image/png" : "image/jpeg", .92)); };
   /* Freier Platz für die Tafel zwischen den Leisten; unter der Tafel brauchen − und + ihren Platz */
   function messeRand() {
     const s = $(".sw-schalter"), quer = getComputedStyle(s).flexDirection === "row", pm = kn.find(k => k.art === "pm")?.d.offsetHeight || 0; rand.o = ($(".sw-oben").hidden ? 10 : $(".sw-oben").offsetHeight) + (quer ? s.offsetHeight : 0); rand.u = $(".sw-unten").offsetHeight + (Z.ansicht === "groesse" ? 6 : pm + 4);

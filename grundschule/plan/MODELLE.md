@@ -36,6 +36,15 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 
 „Warum rot?“ in „Sonne, Erde und Mond“ (Zusammen, Mondfinsternis) öffnet `modelle/mondfinsternis` im selben Feld. Moritz wollte dafür kein eigenes Modell in der Liste (26.12.2026). `erde-mond.js` reicht `lage`, `foto`, `halt`, `beiRege` und `beiRuhe` weiter, die Werte stehen mit `rot…` im selben Stand.
 
+„Magnetfeld“ in „Sonne, Erde und Mond“ öffnet auf demselben Weg `modelle/magnetfeld` (Werte mit `magnet…` im Stand, Verteiler `NEBEN` in `erde-mond.js`). Drei Ansichten: Sonnenwind, Sonnensturm (Film von der Sonne bis zum Polarlicht), Polarlicht aus der Nähe.
+
+- `sturm.js` rechnet Ablauf, Oval und Wege des Sonnenwinds (ohne Grafik, gut zu prüfen), `glsl.js` enthält die Schattierer, `magnetfeld.js` Szene und Bedienung. Kamerafahrt: Tabelle `FAHRT`.
+- Wenige Linien sind Absicht (Moritz: „sieht ganz schön wüst aus“). Welche Ebene hell ist, entscheidet `ebene()` in `glsl.js`.
+- `feldlinien.bin` schreibt `tools/modell_magnetfeld.py`, den Sternenhimmel `tools/modell_sterne.py`. Quellen, Annahmen und bewusste Abweichungen: `modelle/magnetfeld/QUELLEN.md`.
+- Fachlich wichtig: Die Teilchen fallen nicht von der Sonne direkt in die Pole. Sie kommen großteils aus dem Schweif, und das Polarlicht leuchtet in Ringen um beide Magnetpole.
+- Die Oberflächen von Erde, Wolken, Luft und Sonne teilen sich beide Modelle: `modelle/erde-mond/flaechen.js`.
+- Test: `node grundschule/tools/test/modell_magnetfeld_test.js [Ordner für Bilder]`.
+
 ## Modelle zum Zerlegen
 
 `modelle/zerleg/zerleg.js` ist der gemeinsame Betrachter für alles, was man auseinandernehmen kann. Ein neues Modell braucht nur einen Plan (Teile mit Name, Artikel, Farbe und Weg, Ansichten, Text hinter dem „i“) und Dateien im Format von `tools/modell_packen.py`. Vorbild: `modelle/koerper/`. Namen, Suchspiel, Einsetzen, Regler, Stand und Bild fürs Arbeitsblatt bringt der Betrachter mit.

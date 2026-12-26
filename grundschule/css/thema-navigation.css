@@ -5,9 +5,11 @@ html.thema{--unter:0px;scroll-padding-top:calc(var(--kopf) + 22px)}
 html.thema #kopf{border-bottom:1px solid var(--linie)}
 html.thema .kopf-zeile{height:var(--kopf);gap:0}
 html.thema #reiter,html.thema .m-fach,html.thema .fw-knopf,html.thema .logo span{display:none!important}
-.tn-zurueck{display:flex;align-items:center;gap:2px;flex:none;height:40px;margin:0 10px 0 8px;padding:0 10px 0 4px;border-radius:10px;font-size:15px;font-weight:700;color:var(--grau);text-decoration:none;white-space:nowrap}
-.tn-zurueck:hover{background:var(--flaeche);color:var(--tinte)}
-.tn-zurueck svg{width:22px;height:22px;flex:none;stroke-width:2.2}
+/* Zurück: ein ruhiger Knopf mit Trennstrich, damit er nicht wie ein Reiter aussieht */
+.tn-zurueck{position:relative;display:flex;align-items:center;gap:3px;flex:none;height:34px;margin:0 27px 0 10px;padding:0 14px 0 7px;border-radius:99px;background:var(--flaeche);font-size:13.5px;font-weight:600;color:var(--tinte);text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}
+.tn-zurueck::after{content:"";position:absolute;left:calc(100% + 13px);top:5px;bottom:5px;width:1px;background:var(--linie)}
+.tn-zurueck:hover{background:var(--akzent-hell);color:var(--akzent-text)}
+.tn-zurueck svg{width:18px;height:18px;flex:none;stroke-width:2.4}
 .tn-zurueck span{overflow:hidden;text-overflow:ellipsis}
 .th-reiter{display:flex;align-self:stretch;flex:none}
 .th-reiter a{position:relative;display:flex;align-items:center;gap:6px;padding:0 14px;font-size:15.5px;font-weight:800;color:var(--grau);text-decoration:none;white-space:nowrap;transition:color .15s}
@@ -83,13 +85,13 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
 @media (min-width:701px) and (max-width:1020px){
   .kopf-zeile:has(.th-reiter){padding:0 8px}
   html.thema .logo-wahl{display:none}
-  .tn-zurueck{margin:0 2px 0 0;max-width:150px}
+  .tn-zurueck{margin:0 13px 0 0;padding:0 11px 0 5px;max-width:146px;font-size:13px}.tn-zurueck::after{left:calc(100% + 7px)}
   .th-reiter a{padding:0 9px;font-size:14.5px}.th-reiter a.aktiv::after{left:8px;right:8px}
   .th-reiter .r-lang,.th-reiter small{display:none}.th-reiter .r-kurz{display:inline!important}
   .tn-titel{font-size:13px;padding:0 6px 0 10px}
   .thema-kopf .aktionen .plan-knopf span{display:none}.thema-kopf .aktionen button.plan-knopf{width:38px;padding:0;justify-content:center}
 }
-@media (min-width:701px) and (max-width:800px){.tn-zurueck{max-width:112px}.th-reiter a{padding:0 7px;font-size:14px}.th-reiter a.aktiv::after{left:6px;right:6px}}
+@media (min-width:701px) and (max-width:800px){.tn-zurueck{max-width:108px}.th-reiter a{padding:0 7px;font-size:14px}.th-reiter a.aktiv::after{left:6px;right:6px}}
 
 /* ---------- Handy ---------- */
 @media (max-width:700px){
@@ -97,9 +99,9 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
   html.thema{scroll-padding-top:calc(var(--kopf-h,52px) + 14px)}
   html.thema .logo-wahl{display:none}
   .tn-inhalt{display:grid!important}.tn-inhalt[hidden]{display:none!important}
-  .tn-zurueck{margin:0;padding:0 6px 0 0;max-width:60%;font-size:16px;flex:0 1 auto;min-width:0}
+  .tn-zurueck{height:38px;margin:0 8px 0 0;padding:0 15px 0 8px;max-width:60%;font-size:14.5px;flex:0 1 auto;min-width:0}.tn-zurueck::after{content:none}
   .tn-titel{justify-content:flex-start;text-align:left;padding:0 6px 0 0;font-size:14px}
-  html.titel-weg .tn-zurueck{padding:0;flex:none}html.titel-weg .tn-zurueck span{display:none}
+  html.titel-weg .tn-zurueck{width:38px;padding:0;justify-content:center;flex:none}html.titel-weg .tn-zurueck span{display:none}
   .th-reiter{position:fixed;left:0;right:0;bottom:0;z-index:45;height:var(--tn-unten);padding:0 4px env(safe-area-inset-bottom);background:var(--karte);border-top:1px solid var(--linie)}
   .th-reiter a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:1px;padding:0;font-size:11.5px;font-weight:700}
   .th-reiter svg{display:block!important;width:52px;height:28px;padding:3px 0;border-radius:14px;transition:background .15s}

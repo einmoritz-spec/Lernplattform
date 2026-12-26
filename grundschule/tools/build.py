@@ -291,6 +291,7 @@ LI_RE = re.compile(r"<li>(.*?)</li>", re.S)
 
 ABSCHNITT_KEY = [None]
 KARTEN_ABSCHNITTE = ("fehler", "differenzierung")   # Listenpunkte werden in der App zu Karten (js/app.js themaListen)
+EINTRAG_ABSCHNITTE = ("spiele", "ideen", "versuche")   # Aufzählungen aus einzelnen Spielen/Ideen: Angabe direkt am Eintrag (js/app.js eintraegeAnklickbar)
 OBEN_MAX = 4   # mehr verschiedene Angaben in einem Abschnitt → Angaben bleiben klein am jeweiligen Absatz
 
 
@@ -299,7 +300,8 @@ def belege_oben(out):
     und einmal klein hinter die Überschrift setzen; vor der ersten Überschrift oben rechts. „ohne Beleg“ bleibt im Text.
     Jede gesammelte Angabe merkt sich (data-ziele), aus welchem Absatz bzw. Listenpunkt sie stammt – beim Überfahren
     wird diese Stelle markiert.
-    Ausnahmen: In Karten-Abschnitten (typische Fehler, Differenzierung) steht die Angabe klein auf der Karte selbst;
+    Ausnahmen: In Karten-Abschnitten (typische Fehler, Differenzierung) steht die Angabe klein auf der Karte selbst,
+    bei Spielen, Unterrichtsideen und Versuchen am jeweiligen Listenpunkt (bei Versuchen nur mit fettem Titel, sonst ist es ein Arbeitsschritt);
     hat ein Abschnitt mehr als OBEN_MAX verschiedene Angaben, bleibt jede klein am Ende ihres Absatzes bzw. Listenpunkts."""
     segs, akt = [], [None, []]
     for i, h in enumerate(out):
@@ -354,6 +356,13 @@ def belege_oben(out):
         return text.rstrip() + ' <span class="quellen-am">' + " ".join(refs) + "</span>"
 
     karten = ABSCHNITT_KEY[0] in KARTEN_ABSCHNITTE
+
+    def ist_eintrag(liste, inhalt):
+        """Listenpunkt ist ein eigenes Spiel bzw. eine eigene Idee (kein Arbeitsschritt)."""
+        if ABSCHNITT_KEY[0] not in EINTRAG_ABSCHNITTE or not liste.startswith("<ul>"):
+            return False
+        return ABSCHNITT_KEY[0] != "versuche" or inhalt.lstrip().startswith("<strong>")
+
     for kopf, idx in segs:
         gesammelt = {}   # Anker-HTML -> [ids]
         anzahl = {re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0)) for i in idx if out[i].startswith(TEXT_TEILE) for m in QUELLE_RE.finditer(out[i])}
@@ -372,12 +381,12 @@ def belege_oben(out):
             if not out[i].startswith(TEXT_TEILE) or not QUELLE_RE.search(out[i]):
                 continue
             if out[i].startswith(("<ul>", "<ol>")):
-                def li_ersatz(mm):
+                def li_ersatz(mm, liste=out[i]):
                     inhalt = mm.group(1)
                     if not QUELLE_RE.search(inhalt):
                         return mm.group(0)
                     bid = neue_id()
-                    if karten or einzeln:
+                    if karten or einzeln or ist_eintrag(liste, inhalt):
                         return f'<li data-b="{bid}">' + am_ende(inhalt, bid) + "</li>"
                     return f'<li data-b="{bid}">' + merke(inhalt, bid) + "</li>"
                 out[i] = LI_RE.sub(li_ersatz, out[i])

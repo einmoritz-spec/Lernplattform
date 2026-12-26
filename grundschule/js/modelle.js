@@ -16,9 +16,9 @@ const IC = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L1
 /* themen: Thema → Stand, mit dem das Modell dort beginnt */
 const LISTE = [
   { id: "erde-mond", t: "Sonne, Erde und Mond", ordner: "modelle/erde-mond/", datei: "erde-mond.js", fn: "erdeMond", css: "erde-mond.css", bild: "vorschau.webp",
-    w: ["Weltraum", "Planet", "Mondphasen", "Vollmond", "Neumond", "Sonnenfinsternis", "Mondfinsternis", "Blutmond", "Kernschatten", "Schatten", "Lufthülle", "Atmosphäre", "Lichtbrechung", "Jahreszeiten", "Tag und Nacht", "Kontinente", "Globus"],
+    w: ["Weltraum", "Planet", "Mondphasen", "Vollmond", "Neumond", "Sonnenfinsternis", "Mondfinsternis", "Blutmond", "Kernschatten", "Schatten", "Lufthülle", "Atmosphäre", "Lichtbrechung", "Jahreszeiten", "Tag und Nacht", "Kontinente", "Globus", "Magnetfeld", "Feldlinien", "Magnetpol", "Sonnenwind", "Sonnensturm", "Polarlicht", "Nordlicht", "Südlicht", "Aurora"],
     bq: { a: "netz", w: "3D-Modell mit Bildern der NASA (Earth Observatory, Scientific Visualization Studio, SDO, STEREO)", l: "", u: "https://svs.gsfc.nasa.gov/4720" },
-    themen: { "sachunterricht/sonnensystem": null, "sachunterricht/licht-schatten": { ansicht: "alle", modus: "sofi" } } },
+    themen: { "sachunterricht/sonnensystem": null, "sachunterricht/licht-schatten": { ansicht: "alle", modus: "sofi" }, "sachunterricht/magnetismus": { magnet: true } } },
   { id: "koerpernetze", t: "Körpernetze", ordner: "modelle/koerpernetze/", datei: "koerpernetze.js", fn: "koerpernetze", css: "koerpernetze.css", bild: "vorschau.webp",
     w: ["Würfel", "Würfelnetz", "Quader", "Prisma", "Pyramide", "Zylinder", "Kegel", "Falten", "Geometrie", "Kanten", "Flächen"], bq: { a: "eigen" },
     aufgaben: [{ id: "koerper", t: "Körper falten" }, { id: "netze", t: "Die elf Würfelnetze" }, { id: "finden", t: "Alle elf Netze finden" }, { id: "wuerfel", t: "Würfel oder nicht?" }, { id: "gegen", t: "Was liegt gegenüber?" }, { id: "raten", t: "Welcher Körper?" }],
