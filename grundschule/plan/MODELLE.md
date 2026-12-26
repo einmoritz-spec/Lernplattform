@@ -67,7 +67,15 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - Startansicht je Thema mit `{ tag: 58 }`.
 - Test: `node grundschule/tools/test/modell_bohne_test.js [Ordner für Bilder]`.
 
-## Stellenwerte (Zahlenraum bis 1000 und bis 1 000 000)
+## Würfelgebäude
+
+- `modelle/wuerfelgebaeude/`: `bau.js` rechnet (Bauplan, Ansichten, Rätsel), `wuerfelgebaeude.js` zeichnet. Drei Ansichten: Bauen, Ansichten, Rätsel (fünf Arten).
+- Gebäude = Höhenplan wie beim Baustein „Würfelgebäude“: Zeile 0 hinten, Spalte 0 links, bis 4 × 4 und 4 hoch.
+- In „Ansichten“ steht jede Wand der Seite gegenüber, deren Bild sie zeigt. Von genau einer Seite gesehen geht der Blickwinkel fast auf null, dann bleiben nur Quadrate übrig.
+- „Baue nach zwei Ansichten“ hat oft mehrere Lösungen, jede passende zählt.
+- Test: `node grundschule/tools/test/modell_wuerfelgebaeude_test.js`.
+
+## Stellenwerte (Zahlenraum bis 100, bis 1000 und bis 1 000 000)
 
 - `modelle/stellenwerte/`: `stellen.js` rechnet (Zerlegen, Bündeln, Zahlwort, Rätsel), `stellenwerte.js` zeichnet. Drei Ansichten: Zahl legen, Echte Größe, Rätsel.
 - Die Liste in `js/modelle.js` gibt je Thema den Zahlenraum mit (`themen: { "mathe/zahlenraum-1000": { raum: 1000 } }`).

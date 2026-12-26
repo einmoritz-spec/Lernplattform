@@ -1,0 +1,54 @@
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(../../fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+/* Alles unter .wue rechnet mit der Größe des Feldes, nicht des Fensters. Leisten wie bei ../stellenwerte. */
+.wue{position:relative;width:100%;height:100%;container-type:size;overflow:hidden;background:#0a1626;color:#fff;font:600 15px/1.35 Nunito,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.wue *{box-sizing:border-box}
+.wue canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:pointer;outline-offset:-4px}
+.wue[data-ansicht=seiten] canvas{cursor:grab}
+.wue.dreht canvas{cursor:grabbing}
+.wue [hidden]{display:none!important}
+.wue button{font:inherit;color:#c3cfdf;border:0;background:none;cursor:pointer;min-height:44px;min-width:44px;border-radius:999px;padding:0 13px;white-space:nowrap;touch-action:manipulation;flex:none}
+.wue button:focus-visible,.wue canvas:focus-visible{outline:3px solid #ffd84d;outline-offset:2px}
+.wue-oben{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;padding:10px 8px 4px;pointer-events:none}
+.wue-ansicht{display:flex;pointer-events:auto}
+.wue-ansicht button[aria-pressed=true],.wue-n button[aria-pressed=true]{color:#fff;font-weight:800;box-shadow:inset 0 -10px 0 -8px #fff;border-radius:0}
+.wue .bild{padding:0;width:44px;height:44px;display:grid;place-items:center;border-radius:12px}
+.wue .bild[aria-pressed=true]{background:#fff;color:#0b1018}
+.wue .z{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wue .z .v{fill:currentColor;stroke:none}
+.wue-schalter{position:absolute;right:max(6px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px}
+.wue-plan{--lage:links;--k:46px;position:absolute;left:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:18px}
+.wue-plan figure{margin:0;display:grid;justify-items:center;gap:5px}
+.wue-plan figcaption{font-weight:800;color:#dbe5f2}
+.wue-gitter{display:grid;grid-template-columns:repeat(var(--n),var(--k));gap:2px;padding:2px;background:#7d8da3;border-radius:4px}
+.wue-gitter i,.wue .wue-gitter button{width:var(--k);height:var(--k);min-width:0;min-height:0;padding:0;border-radius:1px;display:grid;place-items:center;background:#fff;color:#14233a;font:800 calc(var(--k)*.56)/1 Nunito,system-ui,sans-serif}
+.wue-gitter.bild2{--k:34px;background:#33465e}
+.wue-gitter.bild2 i{background:#15273d}
+.wue-gitter.bild2 i.an{background:var(--f)}
+.wue-unten{position:absolute;left:0;right:0;bottom:0;padding:0 10px 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;justify-items:center;pointer-events:none}
+.wue-unten>*{pointer-events:auto}
+.wue-wert{font-size:19px;font-weight:800;text-align:center;text-wrap:balance;pointer-events:none;text-shadow:0 0 4px #0a1626,0 1px 8px #0a1626}
+.wue-wert.gut{color:#7df0b5}.wue-wert.nein{color:#ffb3a8}
+.wue-wahl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;max-width:100%}
+.wue-n,.wue-pm,.wue-plaene{display:flex;align-items:center;gap:4px}
+.wue-pm{background:#ffffff1a;border-radius:14px;padding:2px;margin-right:8px}
+.wue .haupt{background:#fff;color:#0b1018;font-weight:800;padding:0 20px;font-size:17px}
+.wue .haupt.ja{background:#7df0b5}.wue .haupt.falsch{background:#ffb3a8}.wue .haupt.blass,.wue .wue-karte.blass{opacity:.35}
+.wue .wue-s{font-weight:800;color:#fff;border-radius:12px;background:#ffffff1a;box-shadow:inset 0 -5px 0 -1px var(--f)}
+.wue .wue-s[aria-pressed=true]{background:#fff;color:#0b1018}
+.wue-plaene{gap:14px}
+.wue .wue-karte{--k:27px;padding:5px;border-radius:9px;height:auto;background:none}
+.wue .wue-karte:hover{background:#ffffff40}
+.wue .wue-karte.ja{background:#37d98a;opacity:1}.wue .wue-karte.falsch{background:#ff7a6b}
+.wue-info{position:absolute;right:60px;top:50%;transform:translateY(-50%);width:min(330px,calc(100% - 76px));max-height:calc(100% - 24px);overflow:auto;background:#fff;color:#1c2633;border-radius:14px;padding:14px 44px 6px 16px;font-size:14px;box-shadow:0 8px 30px #0007;z-index:2}
+.wue-info p{margin:0 0 9px}
+.wue .wue-info button{position:absolute;right:2px;top:2px;color:#1c2633;font-size:22px;padding:0}
+.wue-lade{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;pointer-events:none}
+/* schmal und hoch: Schalter als Zeile unter den Ansichten, Bauplan darunter */
+@container (max-width:700px) and (min-height:481px){.wue-schalter{left:0;right:0;top:56px;transform:none;flex-direction:row;justify-content:center;gap:2px}.wue-plan{--lage:oben;--k:40px;left:0;right:0;top:106px;transform:none;flex-direction:row;justify-content:center}.wue-gitter.bild2{--k:26px}.wue-info{left:12px;right:12px;width:auto;top:106px;transform:none}.wue-unten{padding-bottom:calc(14px + env(safe-area-inset-bottom))}.wue-oben[hidden]~.wue-plan{top:60px}.wue-oben[hidden]~.wue-schalter{top:8px}}
+@container (max-width:400px){.wue-ansicht button{padding:0 9px}.wue .haupt{padding:0 14px}.wue-n button{padding:0 8px}.wue .wue-s{padding:0 9px}.wue-wahl{gap:6px}}
+@container (max-height:480px){.wue-oben{padding:2px 8px 0}.wue-unten{padding-bottom:4px;gap:0}.wue-schalter{gap:0}.wue-wert{font-size:16px}.wue-plan{--k:32px;gap:6px}.wue-gitter.bild2{--k:20px}.wue .wue-karte{--k:18px}}
+@container (min-width:1500px) and (min-height:800px){.wue-oben,.wue-unten,.wue-plan{font-size:19px}.wue-wert{font-size:27px}.wue button{min-height:54px;min-width:54px}.wue .bild{width:54px;height:54px}.wue .z{width:33px;height:33px}.wue .haupt{font-size:22px;padding:0 26px}.wue-plan{--k:62px;left:26px}.wue-gitter.bild2{--k:46px}.wue .wue-karte{--k:38px}.wue-info{right:74px;font-size:17px;width:400px}}
+/* Beim Drehen treten die Leisten zurück */
+.wue-oben,.wue-unten,.wue-schalter,.wue-plan{transition:opacity .25s}
+.wue.dreht .wue-oben,.wue.dreht .wue-unten,.wue.dreht .wue-schalter,.wue.dreht .wue-plan{opacity:.2}
