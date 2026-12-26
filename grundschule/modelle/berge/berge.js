@@ -135,7 +135,7 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
   const U = { mass: { value: 1 }, basis: { value: 0 }, schritt: { value: 100 }, wasser: { value: -1e6 }, grenze: { value: 1e6 }, null0: { value: 0 }, foto: { value: null }, bunt: { value: 0 }, stufig: { value: 0 }, luft: { value: 1 }, linie: { value: -1e6 }, dicke: { value: 1 }, schatten: { value: 1 }, papier: { value: 0 }, seeda: { value: 0 }, spanne: { value: new T.Vector2() }, farben: { value: FARBEN.map(f => new T.Vector3(...rgb(f))) }, linienfarbe: { value: new T.Vector3() } };
   const stoff = [0, 1, 2, 3].map(a => new T.ShaderMaterial({ uniforms: U, vertexShader: VS(a), fragmentShader: FS(a), side: T.DoubleSide, transparent: a === 3, depthWrite: a !== 3, polygonOffset: a === 2, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }));
   const flaeche = stoff.map((s, i) => { const m = new T.Mesh(new T.BufferGeometry(), s); m.frustumCulled = false; m.visible = false; m.renderOrder = i; szene.add(m); return m; });
-  const lager = new Map(); let auftrag = 0;   // schon geladene Landschaften
+  const lager = new Map(); let auftrag = 0, laedt = false;   // schon geladene Landschaften
   async function hole(id) {
     if (lager.has(id)) return lager.get(id); const d = LAND[id]; const [g, b] = await Promise.all([lade(id, import.meta.url), d.form ? null : bildLaden(new URL(id + ".webp", import.meta.url).href)]);
     const l = fertig(d, g, b); lager.set(id, l); return l;
@@ -150,10 +150,10 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
   const mitSchichten = () => { if (!L.formen[1]) L.formen[1] = schichten(L.h, L.schritt, L.null0); flaeche[1].geometry = L.formen[1]; };
   const melde = (t, nochmal) => { lade3.hidden = !t; lade3.innerHTML = t ? `<span>${t}${nochmal ? "<br><button>Noch einmal versuchen</button>" : ""}</span>` : ""; lade3.querySelector("button")?.addEventListener("click", nochmal); };
   async function zeigeOrt(id, danach) {
-    const nr = ++auftrag; Z.ort = id; const spaet = setTimeout(() => { if (nr === auftrag && !tot) melde("Die Landschaft lädt …"); }, 250);
+    const nr = ++auftrag; Z.ort = id; laedt = true; const spaet = setTimeout(() => { if (nr === auftrag && !tot) melde("Die Landschaft lädt …"); }, 250);
     try { const l = await hole(id); if (nr !== auftrag || tot) return; setze(l); melde(""); danach?.(); leiste(); neu(); }
     catch (e) { console.error(e); if (nr === auftrag && !tot) { L = null; melde(navigator.onLine === false ? "Ohne Internet lässt sich die Landschaft nicht laden." : "Die Landschaft lässt sich gerade nicht laden.", () => zeigeOrt(id, danach)); neu(); } }
-    finally { clearTimeout(spaet); }
+    finally { clearTimeout(spaet); if (nr === auftrag) laedt = false; }
   }
 
   /* ---------- Was zu sehen ist ---------- */
@@ -266,7 +266,7 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
   /* ---------- Rätsel ---------- */
   function frage() {
     spruch = null; punkt = null; halte(); const art = Z.raetsel;
-    if (art === "passt") { auftrag++; melde(""); const d = LAND.uebung; A = { ...dreiKarten(A?.form), fertig: false }; const alt = lager.get("raetsel"), l = fertig(d, huegel(A.form), null); if (alt) wegDamit(alt); lager.set("raetsel", l); setze(l); return nachFrage(); }
+    if (art === "passt") { auftrag++; laedt = false; melde(""); const d = LAND.uebung; A = { ...dreiKarten(A?.form), fertig: false }; const alt = lager.get("raetsel"), l = fertig(d, huegel(A.form), null); if (alt) wegDamit(alt); lager.set("raetsel", l); setze(l); return nachFrage(); }
     A = null; zeigeOrt(Z.ort, () => {
       if (Z.ansicht !== "raetsel" || Z.raetsel !== art) return;
       if (art === "finden") { teileAuf(); blick(F.berg); let o; for (let i = 0; i < 400; i++) { o = [misch(.12, .88, Math.random()), misch(.14, .88, Math.random())]; if (frei(...o) && !(i < 200 && Math.abs(o[0] - .5) + Math.abs(o[1] - .5) < .1)) break; } A = { ort: o, fertig: false }; }
@@ -329,7 +329,7 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
   }
 
   /* Drehen und zoomen; ist die Karte flach, gibt es nichts zu drehen */
-  const hand = new Map(); let spreiz = 0, bewegt = 0, einer = true, tippZeit = 0;
+  const hand = new Map(); let spreiz = 0, bewegt = 0, einer = true, tippZeit = 0, tippOrt = [0, 0];
   const grenzen = () => { B.ab = klemme(B.ab, .3, 1.8); B.ho = klemme(B.ho, 8, 89); }, starr = () => t() > .95;
   const drehe = (x, y) => { if (starr()) return; const m = Math.min(.45, 260 / H); B.az -= x * m; B.ho += y * m; grenzen(); neu(); }, zoome = f => { if (starr()) return; flug = null; B.ab *= f; grenzen(); neu(); };
   const weite = () => { const [a, b] = [...hand.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
@@ -340,7 +340,7 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
     if (hand.size === 2) { const w = weite(); if (w > 10) { zoome(spreiz / w); spreiz = w; } drehe(x / 2, y / 2); return; } if (hand.size === 1) { drehe(x, y); schwung.x = misch(schwung.x, x / dt, .5); schwung.y = misch(schwung.y, y / dt, .5); }
   });
   const los = e => { const h = hand.get(e.pointerId); if (!h) return; hand.delete(e.pointerId); if (!hand.size) el.classList.remove("dreht"); if (e.timeStamp - h.t > 70 || hand.size || bewegt < 8) schwung.x = schwung.y = 0;
-    if (e.type === "pointerup" && bewegt < 8 && !hand.size && einer) { if (e.timeStamp - tippZeit < 330 && !starr() && Z.ansicht !== "raetsel") { flug = { von: { ...B, az: ((B.az + 540) % 360 + 360) % 360 - 180 }, t: 0 }; tippZeit = 0; } else { tippZeit = e.timeStamp; tippe(e.clientX, e.clientY); } } neu(); };
+    if (e.type === "pointerup" && bewegt < 8 && !hand.size && einer) { if (e.timeStamp - tippZeit < 330 && Math.hypot(e.clientX - tippOrt[0], e.clientY - tippOrt[1]) < 30 && !starr() && Z.ansicht !== "raetsel") { flug = { von: { ...B, az: ((B.az + 540) % 360 + 360) % 360 - 180 }, t: 0 }; tippZeit = 0; } else { tippZeit = e.timeStamp; tippOrt = [e.clientX, e.clientY]; tippe(e.clientX, e.clientY); } } neu(); };
   lw.addEventListener("pointerup", los); lw.addEventListener("pointercancel", los);
   lw.addEventListener("wheel", e => { e.preventDefault(); zoome(Math.exp(klemme(e.deltaY * (e.deltaMode ? 20 : 1), -60, 60) * .0025)); }, { passive: false });
   lw.addEventListener("keydown", e => { const q = { ArrowLeft: [30, 0], ArrowRight: [-30, 0], ArrowUp: [0, 30], ArrowDown: [0, -30] }[e.key]; if (q) { flug = null; drehe(...q); } else if (e.key === "+") zoome(.85); else if (e.key === "-") zoome(1.18); else return; e.preventDefault(); e.stopPropagation(); });
@@ -378,7 +378,7 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
   }
   /* Bild ohne Knöpfe auf weißem Grund, zugeschnitten auf Berg und Karte */
   async function foto() {
-    for (let i = 0; i < 200 && !L && !tot; i++) await new Promise(ok => setTimeout(ok, 50)); if (!L) throw new Error("kein Bild"); halte(); hoch = Z.echt ? 0 : 1; if (A?.hebt) { A.hebt = false; A.flach = 0; }
+    for (let i = 0; i < 200 && (!L || laedt) && !tot; i++) await new Promise(ok => setTimeout(ok, 50)); if (!L) throw new Error("kein Bild"); halte(); hoch = Z.echt ? 0 : 1; if (A?.hebt) { A.hebt = false; A.flach = 0; }
     druck = true; let c; try { male(false); const d = gesetzt, x = 0, y = Math.max(0, F.berg.y - 2), b = Math.min(W, F.berg.x + Math.max(F.berg.b, ...[F.karte, ...(F.wahl || [])].filter(Boolean).map(P => P.x + P.b - F.berg.x)) + 8), u = Math.min(H, Math.max(...[F.berg, F.karte, ...(F.wahl || [])].filter(Boolean).map(P => P.y + P.h)) + 6);
       c = document.createElement("canvas"); c.width = Math.round((b - x) * d); c.height = Math.round((u - y) * d); const g = c.getContext("2d"); for (const q of [lw, schrift]) g.drawImage(q, x * d, y * d, c.width, c.height, 0, 0, c.width, c.height); } finally { druck = false; male(false); }
     return new Promise((ok, nein) => c.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92));
@@ -389,6 +389,6 @@ export function berge(feld, { stand = null, beiRege = null, beiRuhe = null, nur 
   if (allein) { Z.ansicht = "raetsel"; frage(); } else wieder(stand); leiste(); ro.observe(el); rw.observe($(".bh-unten"));
   document.fonts?.load("800 14px Nunito", "1").then(() => { if (!tot) neu(); }).catch(() => {});
 
-  return { el, Z, lage, wieder, foto, zeige, halt: () => { halte(); schwung.x = schwung.y = 0; if (A?.hebt) { A.hebt = false; A.flach = 0; } hoch = Z.echt ? 0 : 1; neu(); }, aufgabe: () => Z.ansicht === "raetsel" ? Z.raetsel : "", stelle: w => { halte(); Z.wie[Z.ansicht] = w; leiste(); neu(); }, bilder: () => bilder, ruht: () => !id && !!L, raetselStand: () => A, land: () => L, punkt: () => punkt, felder: () => F, inBerg, inKarte,
+  return { el, Z, lage, wieder, foto, zeige, halt: () => { halte(); schwung.x = schwung.y = 0; if (A?.hebt) { A.hebt = false; A.flach = 0; } hoch = Z.echt ? 0 : 1; neu(); }, aufgabe: () => Z.ansicht === "raetsel" ? Z.raetsel : "", stelle: w => { halte(); Z.wie[Z.ansicht] = w; leiste(); neu(); }, bilder: () => bilder, ruht: () => !id && !laedt && !!L, raetselStand: () => A, land: () => L, punkt: () => punkt, felder: () => F, inBerg, inKarte,
     weg() { tot = true; auftrag++; cancelAnimationFrame(id); ro.disconnect(); rw.disconnect(); lager.forEach(wegDamit); stoff.forEach(s => s.dispose()); R.dispose(); R.forceContextLoss(); el.remove(); } };
 }
