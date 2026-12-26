@@ -28,7 +28,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     await p.context().close();
   })();
   const teil2 = (async () => {
-    const p = await seite("#/klasse/modell"); await p.waitForSelector(".kw-mo-wahl button"); pruefe("Tafelkarte: alle Modelle zur Wahl", await p.locator(".kw-mo-wahl button").count() === 3);
+    const p = await seite("#/klasse/modell"); await p.waitForSelector(".kw-mo-wahl button"); pruefe("Tafelkarte: alle Modelle zur Wahl", await p.locator(".kw-mo-wahl button").count() === 2);
     await p.click('[data-m="koerpernetze"]'); await p.waitForSelector(".kw-mo .kn canvas"); await p.waitForTimeout(900);
     await p.keyboard.press("s"); if (!await p.evaluate(() => document.body.classList.contains("kw-stift-an"))) await p.locator('[data-t="stift"],[data-a="stift"],[aria-label*="Stift"],[aria-label*="tift"]').first().click();
     pruefe("Stift lässt sich einschalten", await p.evaluate(() => document.body.classList.contains("kw-stift-an")));
@@ -40,7 +40,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     pruefe("andere Ansicht: Strich ist weg", await p.evaluate(k => document.querySelector(".kw-mo-feld").dataset.stiftK !== k, k1) && await zahl() === 0);
     await p.waitForTimeout(600); await p.reload(); await p.waitForSelector(".kw-mo .kn canvas"); await p.waitForTimeout(900);
     pruefe("nach dem Neuladen: gefaltet wie vorher", await p.evaluate(() => +document.querySelector(".kw-mo .kn-regler input").value > .95));
-    await p.click('.kw-mo-kn [data-t="wahl"]'); pruefe("anderes Modell wählen", await p.locator(".kw-mo-wahl button").count() === 3 && !await p.locator(".kn").count());
+    await p.click('.kw-mo-kn [data-t="wahl"]'); pruefe("anderes Modell wählen", await p.locator(".kw-mo-wahl button").count() === 2 && !await p.locator(".kn").count());
     await p.context().close();
   })();
   const teil3 = (async () => {
@@ -67,19 +67,23 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     pruefe("Anordnung: zwei Modelle nebeneinander, beide füllen ihr Feld", await p.evaluate(() => [...document.querySelectorAll(".kw-feld")].every(f => f.querySelector("canvas").offsetHeight > f.offsetHeight * .8)));
     await p.context().close();
   })();
-  const teil8 = (async () => {   // Lichtpunkte fließen immer: Striche müssen trotzdem liegen bleiben, bis sich die Ansicht ändert
-    const p = await seite("#/klasse/modell"), da = v => p.waitForFunction(v => document.querySelector(v + " .mf")?.dataset.stand === "fein", v || "", { timeout: 60000 }); await p.click('[data-m="mondfinsternis"]'); await da(".kw-mo"); await p.click('.mf [data-a="luft"]'); await p.waitForTimeout(3500);
-    const k = () => p.evaluate(() => document.querySelector(".kw-mo-feld").dataset.stiftK), k1 = await k(); pruefe("Mondfinsternis: Ansicht gemerkt", /mondfinsternis:luft/.test(k1) && (await merke(p)).einst?.modell?.stand?.ansicht === "luft" || JSON.stringify(await merke(p)).includes('"ansicht":"luft"'));
-    await p.keyboard.press("s"); await p.mouse.move(500, 300); await p.mouse.down(); await p.mouse.move(640, 340, { steps: 6 }); await p.mouse.up(); await p.waitForTimeout(1200); await bild(p, "mondfinsternis-tafel");
-    pruefe("Mondfinsternis: Strich bleibt liegen", await k() === k1 && await p.evaluate(() => document.querySelectorAll(".kw-mo .kw-stift-ebene :is(path,polyline,circle)").length) > 0);
-    await p.reload(); await da(".kw-mo"); pruefe("Mondfinsternis: nach dem Neuladen dieselbe Ansicht", await p.getAttribute('.mf [data-a="luft"]', "aria-pressed") === "true"); await p.context().close();
-    const q = await thema("sachunterricht/licht-schatten"); await q.click('[data-modell="mondfinsternis"] .mod-start'); await q.waitForFunction(() => document.querySelector(".mod .mf")?.dataset.stand === "fein", null, { timeout: 60000 }); await q.locator(".mod .mf").scrollIntoViewIfNeeded(); await q.waitForTimeout(600); await bild(q, "mondfinsternis-mediathek");
-    await q.click('[data-modell="mondfinsternis"] [data-blatt]'); await q.waitForSelector('[data-modell="mondfinsternis"] [data-blatt].an'); await q.waitForTimeout(1500); pruefe("Mondfinsternis: aufs Blatt, Haken bleibt", await q.locator('[data-modell="mondfinsternis"] [data-blatt].an').count() === 1 && await q.evaluate(() => /NASA/.test(JSON.stringify(ABSpeicher.aktuell().bs.at(-1).bq)))); await q.context().close();
-  })();
+  const teil8 = async () => {   // „Warum rot?“ in der Mondfinsternis. Die Lichtpunkte fließen immer: Striche müssen trotzdem liegen bleiben, bis sich die Ansicht ändert
+    const da = (p, v) => p.waitForFunction(v => document.querySelector(v + " .mf")?.dataset.stand === "fein", v, { timeout: 60000 }), rot = async (p, v) => { await p.click(v + ' .em [data-a="alle"]'); await p.click(v + ' .em [data-m="mofi"]'); await p.click(v + ' .em [data-s="rot"]'); await da(p, v); };
+    const p = await thema("sachunterricht/sonnensystem"); await p.click(".mod-start"); await fein(p, ".mod"); await rot(p, ".mod"); await p.click('.mf [data-a="luft"]'); await p.waitForTimeout(1800); await bild(p, "rot-mediathek");
+    await p.click(".mod-kn [data-blatt]"); await p.waitForSelector(".mod-kn [data-blatt].an"); await p.waitForTimeout(1200); pruefe("Warum rot: aufs Blatt, Haken bleibt", await p.locator(".mod-kn [data-blatt].an").count() === 1);
+    await p.click(".mod-kn [data-tafel]"); await da(p, ".kw-mo"); await p.waitForTimeout(1200); const k = () => p.evaluate(() => document.querySelector(".kw-mo-feld").dataset.stiftK), k1 = await k();
+    pruefe("Warum rot: an der Tafel dieselbe Ansicht", await p.getAttribute('.mf [data-a="luft"]', "aria-pressed") === "true" && /true|1/.test(k1));
+    await p.keyboard.press("s"); await p.mouse.move(500, 300); await p.mouse.down(); await p.mouse.move(640, 340, { steps: 6 }); await p.mouse.up(); await p.waitForTimeout(1200); await bild(p, "rot-tafel");
+    const striche = () => p.evaluate(() => document.querySelectorAll(".kw-mo .kw-stift-ebene :is(path,polyline,circle)").length); pruefe("Warum rot: Strich bleibt liegen", await k() === k1 && await striche() > 0);
+    await p.keyboard.press("Escape"); if (await p.evaluate(() => document.body.classList.contains("kw-stift-an"))) await p.keyboard.press("s");
+    await p.reload(); await da(p, ".kw-mo"); pruefe("Warum rot: nach dem Neuladen dieselbe Ansicht", await p.getAttribute('.mf [data-a="luft"]', "aria-pressed") === "true");
+    await p.click(".mf-zurueck"); await p.waitForTimeout(900); pruefe("Warum rot: wieder zurück zur Mondfinsternis, Strich weg", await p.locator(".mf").count() === 0 && await p.isVisible('.em [data-s="rot"]') && await k() !== k1 && await striche() === 0);
+    await p.waitForTimeout(600); await p.reload(); await fein(p, ".kw-mo"); pruefe("nach dem Neuladen nicht mehr offen", await p.locator(".mf").count() === 0); await p.context().close();
+  };   // erst nach den anderen, sonst rechnen zu viele Modelle zugleich
   const teil7 = (async () => {
     const p = await seite("#/klasse/modell", { ohne3d: true }); await p.click('[data-m="koerpernetze"]'); await p.waitForSelector(".kw-leer"); pruefe("Gerät ohne 3D: klarer Hinweis", /lässt sich hier nicht öffnen/.test(await p.textContent(".kw-leer")));
     await p.context().close();
   })();
-  (await Promise.allSettled([teil1, teil2, teil3, teil4, teil5, teil6, teil7, teil8])).forEach((e, i) => e.status === "rejected" && pruefe(`Teil ${i + 1}: ${e.reason}`, false));
+  const erst = await Promise.allSettled([teil1, teil2, teil3, teil4, teil5, teil6, teil7]); [...erst, ...await Promise.allSettled([teil8()])].forEach((e, i) => e.status === "rejected" && pruefe(`Teil ${i + 1}: ${e.reason}`, false));
   await b.close(); console.log(fehler ? fehler + " Fehler" : "Alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })();

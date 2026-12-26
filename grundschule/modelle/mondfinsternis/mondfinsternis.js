@@ -96,13 +96,14 @@ const INFO = `<p><strong>Warum rot?</strong> Sonnenlicht enthält alle Farben. A
 <p><strong>Anders als in echt:</strong> Sonne und Abstände sind verkleinert, die Lufthülle ist dicker und der Knick im Licht größer gezeichnet. Der rote Mond, der Lichtsaum und die Nachtseite der Erde sind stark aufgehellt. Auch vom roten Licht kommt nur ein kleiner Teil durch, gezeichnet ist mehr. Die Mondfarbe ist für klare Luft mit einigen Wolken gerechnet.</p>
 <p><strong>Quellen:</strong> <a href="https://science.nasa.gov/moon/eclipses/" target="_blank" rel="noopener">NASA, Eclipses and the Moon</a>; <a href="https://www.dlr.de/de/aktuelles/nachrichten/2018/3/20180720_laengste-totale-mondfinsternis-des-21-jahrhunderts-mit-grosser-marsopposition_28978" target="_blank" rel="noopener">DLR 2018</a>; <a href="https://arxiv.org/abs/2112.08966" target="_blank" rel="noopener">Mallama 2022</a>; <a href="https://cgvr.cs.uni-bremen.de/papers/cgf25/paper1037_CRC-1.pdf" target="_blank" rel="noopener">Schneegans u. a. 2025</a>. Bilder: NASA Earth Observatory (Erde), NASA’s Scientific Visualization Studio (Mond), NASA, SDO und STEREO (Sonne).</p>`;
 
-/* stand, beiRege, beiRuhe, lage, foto, halt: für Tafel und Mediathek, siehe js/modelle.js. Die Lichtpunkte fließen auch im Stillstand, die Ansicht bleibt dabei gleich;
+/* Geöffnet wird es über „Warum rot?“ in erde-mond.js; zurueck schaltet dorthin zurück.
+   stand, beiRege, beiRuhe, lage, foto, halt: für Tafel und Mediathek, siehe js/modelle.js. Die Lichtpunkte fließen auch im Stillstand, die Ansicht bleibt dabei gleich;
    halt() hält auch sie an (Stift an der Tafel), bis wieder jemand das Modell bedient. */
-export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = null } = {}) {
+export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = null, zurueck = null } = {}) {
   const el = document.createElement("div"); el.className = "mf";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell einer Mondfinsternis"></canvas><div class="mf-schilder" aria-hidden="true"></div><div class="mf-blick"><span>So sehen wir ihn</span></div>
     <div class="mf-oben" role="group" aria-label="Ansicht"><button data-a="aussen">Von außen</button><button data-a="luft">In der Luft</button><button data-a="mond">Vom Mond aus</button></div>
-    <div class="mf-unten"><div class="mf-satz" aria-live="polite"></div><div class="mf-leiste"><button class="mf-lauf"></button><input type="range" min="${-ZEIT}" max="${ZEIT}" step="0.01" aria-label="Lauf des Mondes"><button class="mf-luft">Lufthülle</button></div></div>
+    <div class="mf-unten"><div class="mf-satz" aria-live="polite"></div><div class="mf-leiste"><button class="mf-lauf"></button><input type="range" min="${-ZEIT}" max="${ZEIT}" step="0.01" aria-label="Lauf des Mondes">${zurueck ? `</div><div class="mf-schalter"><button class="mf-luft">Lufthülle</button><button class="mf-zurueck" aria-pressed="true">Warum rot?</button></div>` : `<button class="mf-luft">Lufthülle</button></div>`}</div>
     <button class="mf-i" aria-label="Erklärung und Quellen" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.4v.1"/></svg></button><div class="mf-info" hidden>${INFO}</div><div class="mf-lade">Das Modell wird geladen …</div>`;
   feld.append(el);
   const $ = s => el.querySelector(s), lw = $("canvas"), lade = $(".mf-lade"), regler = $("input"), blick = $(".mf-blick"), info = $(".mf-info");
@@ -281,6 +282,7 @@ export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = n
   const setze = (o, sofort) => { fest = false; const alt = Z.ansicht; Object.assign(Z, o); if (Z.ansicht !== alt) { const vonMond = alt === "mond"; messe(); fliege(); if (vonMond || sofort) flug.t = 1; streuen(); } else if ("luft" in o) streuen(); stelle(); messe(); wach(); };
   el.querySelectorAll("[data-a]").forEach(b => b.addEventListener("click", () => setze({ ansicht: b.dataset.a })));
   $(".mf-luft").addEventListener("click", () => setze({ luft: !Z.luft }));
+  $(".mf-zurueck")?.addEventListener("click", () => zurueck());
   $(".mf-lauf").addEventListener("click", () => setze({ laeuft: !Z.laeuft, std: !Z.laeuft && Z.std >= ZEIT - .02 ? -ZEIT : Z.std }));
   regler.addEventListener("input", () => setze({ std: +regler.value, laeuft: false }));
   const infoZeigen = an => { info.hidden = !an; $(".mf-i").setAttribute("aria-expanded", an); };

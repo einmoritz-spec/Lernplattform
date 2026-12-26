@@ -44,3 +44,4 @@
 .mf button[aria-pressed=true]::after{content:"";position:absolute;left:13px;right:13px;bottom:9px;height:1.5px;border-radius:1px;background:currentColor}
 @container (max-width:480px){.mf-oben{justify-content:flex-start;padding:0 48px 0 4px}.mf-oben button{padding:0 9px}.mf-oben button[aria-pressed=true]::after{left:9px;right:9px}}
 @container (max-width:350px){.mf-oben button{padding:0 6px;font-size:13px}}
+.mf-schalter{display:flex;justify-content:center;margin-top:-8px}
