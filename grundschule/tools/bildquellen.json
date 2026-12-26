@@ -1212,6 +1212,58 @@
   "wm-8093df08": [
    "National Archives, gemeinfrei, commons.wikimedia.org",
    "National Archives, gemeinfrei"
+  ],
+  "wm-99cae6e9": [
+   "Aarp65, CC BY-SA 3.0, commons.wikimedia.org",
+   "Aarp65, CC BY-SA 3.0"
+  ],
+  "wm-194d11d3": [
+   "Richard Mayer, CC BY 3.0, commons.wikimedia.org",
+   "Richard Mayer, CC BY 3.0"
+  ],
+  "wm-d0de71a5": [
+   "Bran, gemeinfrei, commons.wikimedia.org",
+   "Bran, gemeinfrei"
+  ],
+  "wm-80117eb8": [
+   "Paolo neo, gemeinfrei, commons.wikimedia.org",
+   "Paolo neo, gemeinfrei"
+  ],
+  "wm-15d18cf1": [
+   "Traumrune, CC BY-SA 3.0, commons.wikimedia.org",
+   "Traumrune, CC BY-SA 3.0"
+  ],
+  "wm-4d17b181": [
+   "Ubahnverleih, CC BY 3.0, commons.wikimedia.org",
+   "Ubahnverleih, CC BY 3.0"
+  ],
+  "wm-d8af7b7c": [
+   "Bessey Tool GmbH & Co. KG, CC BY-SA 3.0 de, commons.wikimedia.org",
+   "Bessey Tool GmbH & Co. KG, CC BY-SA 3.0 de"
+  ],
+  "wm-96a41b03": [
+   "sleepytomcat (Jens Kraglund), gemeinfrei, commons.wikimedia.org",
+   "sleepytomcat (Jens Kraglund), gemeinfrei"
+  ],
+  "wm-890f51a1": [
+   "Stefan-Xp, CC BY-SA 3.0, commons.wikimedia.org",
+   "Stefan-Xp, CC BY-SA 3.0"
+  ],
+  "wm-9bc401af": [
+   "Frank C. Müller, Baden-Baden, CC BY-SA 4.0, commons.wikimedia.org",
+   "Frank C. Müller, Baden-Baden, CC BY-SA 4.0"
+  ],
+  "wm-2d946739": [
+   "Just plain Bill, CC BY-SA 3.0, commons.wikimedia.org",
+   "Just plain Bill, CC BY-SA 3.0"
+  ],
+  "wm-d379db72": [
+   "Chrizz, CC BY-SA 3.0, commons.wikimedia.org",
+   "Chrizz, CC BY-SA 3.0"
+  ],
+  "wm-89252d44": [
+   "Nizil Shah, CC BY-SA 4.0, commons.wikimedia.org",
+   "Nizil Shah, CC BY-SA 4.0"
   ]
  },
  "ordner": {
@@ -2503,7 +2555,20 @@
   "blaetter/symbole/mul-teich.webp": "mulberry",
   "blaetter/symbole/mul-sonne.webp": "mulberry",
   "blaetter/symbole/mul-gefrierschrank.webp": "mulberry",
-  "blaetter/sachunterricht/mauerbau-1961.webp": "wm-8093df08"
+  "blaetter/sachunterricht/mauerbau-1961.webp": "wm-8093df08",
+  "blaetter/technik/kohlekraftwerk.webp": "wm-99cae6e9",
+  "blaetter/technik/dachstaender.webp": "wm-194d11d3",
+  "blaetter/technik/steckdose.webp": "wm-d0de71a5",
+  "blaetter/sachunterricht/kirsche-halb.webp": "wm-80117eb8",
+  "blaetter/werken/nadelfilzen.webp": "wm-15d18cf1",
+  "blaetter/werken/filznadeln.webp": "wm-4d17b181",
+  "blaetter/werken/schraubzwinge.webp": "wm-d8af7b7c",
+  "blaetter/werken/vorstecher.webp": "wm-96a41b03",
+  "blaetter/werken/bleistift.webp": "wm-890f51a1",
+  "blaetter/werken/drillbohrer.webp": "wm-9bc401af",
+  "blaetter/werken/schleifklotz.webp": "wm-2d946739",
+  "blaetter/sachunterricht/seerose-bau.webp": "wm-d379db72",
+  "blaetter/sachunterricht/milchzahn-roentgen.webp": "wm-89252d44"
  },
  "offen": {}
 }
