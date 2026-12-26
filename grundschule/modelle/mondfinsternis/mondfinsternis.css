@@ -1,0 +1,48 @@
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(../../fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+html,body{margin:0;height:100%;background:#03050a;overflow:hidden}
+#modell{position:fixed;inset:0}
+/* Alles unter .mf rechnet mit der Größe des Feldes, damit das Modell auch in ein Feld der Tafel passt. Wenig, kleiner Text: Er soll nicht vom Modell ablenken. */
+.mf{position:relative;width:100%;height:100%;container-type:size;overflow:hidden;background:#03050a;color:#dfe6f1;font:600 14px/1.35 Nunito,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.mf *{box-sizing:border-box}
+.mf [hidden]{display:none!important}
+.mf>canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.mf>canvas:active{cursor:grabbing}
+.mf button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px;padding:0 13px;border-radius:999px;white-space:nowrap;touch-action:manipulation;opacity:.72}
+.mf button:hover{opacity:1}
+.mf button[aria-pressed=true]{opacity:1;color:#fff;font-weight:800}
+.mf button:focus-visible,.mf input:focus-visible,.mf canvas:focus-visible{outline:2px solid #ffd84d;outline-offset:-3px}
+.mf-oben{position:absolute;top:6px;left:0;right:0;display:flex;justify-content:center;pointer-events:none}
+.mf-oben>*{pointer-events:auto}
+.mf-oben button[aria-pressed=true]{box-shadow:none}
+.mf-unten{position:absolute;left:0;right:0;bottom:0;padding:0 10px 6px;display:grid;justify-items:center;pointer-events:none}
+.mf-unten>*{pointer-events:auto}
+.mf-satz{pointer-events:none;text-align:center;text-wrap:balance;text-shadow:0 1px 4px #000;color:#fff;padding:0 12px}
+.mf-leiste{display:flex;align-items:center;justify-content:center;width:min(480px,100%)}
+.mf-leiste input{flex:1;min-width:60px;height:44px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
+.mf-leiste input::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:#ffffff4d}
+.mf-leiste input::-moz-range-track{height:3px;border-radius:2px;background:#ffffff4d}
+.mf-leiste input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7.5px;border-radius:50%;background:#fff;border:0}
+.mf-leiste input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:0}
+.mf .mf-lauf,.mf .mf-i{width:44px;padding:0;display:grid;place-items:center;flex:none}
+.mf-lauf svg{width:18px;height:18px;fill:currentColor}
+.mf-i svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mf-schild{position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;font-size:13px;text-shadow:0 0 3px #000,0 1px 5px #000;will-change:transform}
+.mf-schild b{display:block;font-weight:600;transform:translate(-50%,-50%)}
+.mf-blick{position:absolute;pointer-events:none;border-radius:50%;box-shadow:0 0 0 1px #ffffff40}
+.mf-blick span{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap;color:#b9c4d4}
+.mf .mf-i{position:absolute;right:4px;top:4px}
+.mf-oben,.mf-unten,.mf-i,.mf-schilder{transition:opacity .25s}
+.mf.dreht .mf-oben,.mf.dreht .mf-unten,.mf.dreht .mf-i{opacity:.2}
+.mf-info{position:absolute;right:10px;top:52px;width:min(360px,calc(100% - 20px));max-height:calc(100% - 64px);overflow:auto;background:#0e141ff5;border-radius:12px;padding:14px 16px;font-size:13.5px;line-height:1.45;user-select:text;-webkit-user-select:text}
+.mf-info p{margin:0 0 9px}
+.mf-info p:last-child{margin:0}
+.mf-info strong{color:#fff}
+.mf-info a{color:#a9cdff}
+.mf-lade{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+@container (max-height:430px){.mf-satz{font-size:13px}.mf-unten{padding-bottom:0}.mf-oben{top:0}}
+@container (min-width:1500px) and (min-height:800px){.mf{font-size:17px}.mf-schild{font-size:16px}.mf-blick span{font-size:15px}.mf-info{font-size:16px;width:480px}}
+.mf button[aria-pressed]{position:relative}
+.mf button[aria-pressed=true]::after{content:"";position:absolute;left:13px;right:13px;bottom:9px;height:1.5px;border-radius:1px;background:currentColor}
+@container (max-width:480px){.mf-oben{justify-content:flex-start;padding:0 48px 0 4px}.mf-oben button{padding:0 9px}.mf-oben button[aria-pressed=true]::after{left:9px;right:9px}}
+@container (max-width:350px){.mf-oben button{padding:0 6px;font-size:13px}}
