@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Vom Korn zum Brot, von der Knolle auf den Teller – Anbau, Herkunft und Verarbeitung.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/getreide.svg
-buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 39, 47–48, 50–53, 73, 156, 183 | gaf 76 | mgt 2, 4, 6 | mfj 8, 35 | spstae 1 | lsawill 16 | boeschl18 99 | spnutz 1 | spfrucht 1 | dwobst 1 | dwdsgem 1 | vzessen 19, 29, 36
+buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 39, 47–48, 50–53, 73, 156, 183 | gaf 76 | mgt 2, 4, 6 | mfj 8, 35 | spstae 1 | lsawill 16 | boeschl18 99 | spnutz 1 | spfrucht 1 | dwobst 1 | dwdsgem 1 | vzessen 19, 29, 36 | mog 4, 14 | mot 4, 16
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal, Hülsenfrüchte, Linsen, Bohnen, Erbsen, Kichererbsen, Sojabohnen, Erdnüsse
 ---
 ## Sachinfo
