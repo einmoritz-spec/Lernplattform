@@ -80,11 +80,13 @@ export function bohne(feld, { stand = null, beiRege = null, beiRuhe = null } = {
     gitter.samen.m.visible = d > 88; U.tag.value = d; U.riss.value = stufe(2.2, 3, d) * .1 + stufe(3, 5.4, d) * .3; U.welk.value = stufe(6, 16, d); U.huegel.value = .42 * stufe(4.9, 6.2, d) * (1 - .75 * stufe(8, 14, d));
     const i = phase(d), t = Math.floor(d + .05), cm = Math.round(orte.hoehe); zeile.innerHTML = `<b>${t === 0 ? "Aussaat" : "Tag " + t}${Z.lineal && cm > 0 ? ` · ${cm} cm` : ""}</b>${auf > .5 ? "So sieht es in der Bohne aus." : PHASEN[i][1]}`; regler.setAttribute("aria-valuetext", `Tag ${t}: ${PHASEN[i][1]}`);
   }
-  function setze(p) { Z.p = klemme(p); if (Z.offen && Z.p > .1) { Z.offen = false; schalter(); } if (document.activeElement !== regler || laeuft || +regler.value !== Z.p) regler.value = Z.p; neu(); }
-  function spiele(an) { if (an && Z.p >= 1) Z.p = 0; if (an) { Z.offen = false; auf = 0; } laeuft = an; reglerZiel = null; const b = $(".bo-lauf"); b.innerHTML = an ? BILD.stopp : BILD.start; b.setAttribute("aria-label", an ? "Anhalten" : "Wachsen lassen"); schalter(); neu(); }
+  /* Bohne wieder zu: Der Blick geht zurück, sonst wäre die große Pflanze später abgeschnitten */
+  const zu = () => { if (!Z.offen) return; Z.offen = false; if (B.ab < 1) fliege({ ...B, ab: 1 }); };
+  function setze(p) { Z.p = klemme(p); if (Z.offen && Z.p > .1) { zu(); schalter(); } if (document.activeElement !== regler || laeuft || +regler.value !== Z.p) regler.value = Z.p; neu(); }
+  function spiele(an) { if (an && Z.p >= 1) Z.p = 0; if (an) { zu(); auf = 0; } laeuft = an; reglerZiel = null; const b = $(".bo-lauf"); b.innerHTML = an ? BILD.stopp : BILD.start; b.setAttribute("aria-label", an ? "Anhalten" : "Wachsen lassen"); schalter(); neu(); }
   function schalter() { el.querySelectorAll("[data-s]").forEach(b => { if (b.dataset.s !== "info") b.setAttribute("aria-pressed", !!Z[b.dataset.s]); }); namen.hidden = !Z.namen; holz.visible = Z.lineal; if (Z.lineal && !holz.material.map) linealBild(); gebaut = ""; }
   $(".bo-schalter").onclick = e => { const s = e.target.closest("button")?.dataset.s; if (!s) return; const i = $(".bo-info"); if (s === "info") { i.hidden = !i.hidden; return; } i.hidden = true;
-    Z[s] = !Z[s]; if (s === "offen" && Z.offen) { if (laeuft) spiele(false); Z.offen = true; if (Z.p > .08) reglerZiel = 0; fliege({ az: 0, ho: 8, ab: .62 }); } schalter(); neu(); };
+    if (s === "offen" && Z.offen) zu(); else Z[s] = !Z[s]; if (s === "offen" && Z.offen) { if (laeuft) spiele(false); Z.offen = true; if (Z.p > .08) reglerZiel = 0; fliege({ az: 0, ho: 8, ab: .62 }); } schalter(); neu(); };
   $("[data-zu]").onclick = () => { $(".bo-info").hidden = true; };
   $(".bo-lauf").onclick = () => spiele(!laeuft);
   regler.addEventListener("input", () => { if (laeuft) spiele(false); reglerZiel = null; setze(+regler.value); });

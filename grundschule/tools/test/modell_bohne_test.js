@@ -28,6 +28,7 @@ async function rechnen() {
     const p = await auf("modelle/bohne/", w, h, handy), ruh = () => p.waitForFunction(() => modell.ruht(), null, { timeout: 60000 }), text = () => p.textContent(".bo-wert"); await p.waitForFunction(() => window.modell?.ruht?.(), null, { timeout: 60000 });
     pruef(name + ": beginnt mit der Aussaat", /Aussaat/.test(await text())); await bild(p, "samen-" + name);
     await p.click('[data-s="namen"]'); await p.click('[data-s="offen"]'); await ruh(); pruef(name + ": in die Bohne schauen zeigt den Keimling", /Keimling/.test(await p.textContent(".bo-namen")) && /in der Bohne/.test(await text())); await bild(p, "offen-" + name);
+    await p.evaluate(() => modell.setze(.5)); await ruh(); pruef(name + ": weiter am Regler schließt die Bohne und zeigt wieder alles", await p.evaluate(() => !modell.Z.offen && modell.B().ab === 1));
     for (const [t, wort] of [[7.4, "Keimblatt"], [13, "Laubblatt"], [47, "Blüte"], [62, "Hülse"], [100, "neue Bohne"]]) {
       await p.evaluate(t => modell.wieder({ tag: t }), t); await ruh();
       const s = await p.evaluate(() => { const n = [...document.querySelectorAll(".bo-namen span:not([hidden])")], r = n.map(e => e.getBoundingClientRect()); return { t: n.map(e => e.textContent), frei: r.every((a, i) => a.left >= 0 && a.right <= innerWidth && a.top >= 0 && r.every((c, j) => j <= i || a.right <= c.left || c.right <= a.left || a.bottom <= c.top + 1 || c.bottom <= a.top + 1)) }; });
