@@ -736,6 +736,8 @@ baustein("kreuzwort", {
       if (c.loes || vor.has(key)) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: AB.bs(), size: k * .55 / PT, anchor: "mitte", farbe: vor.has(key) ? FARBE.tinte : L });
     }
     for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + k * .08, y * k + k * .34, String(nr), { fam: AB.bs(), size: kwKlein(k), farbe: FARBE.tinte }); }
+    const q1 = [...woerter].sort((a, b) => a.nr - b.nr || !!b.q - !!a.q)[0];   // Beispiel = ganzes erstes Wort
+    if (q1) svg += `<rect data-bsp="1" x="${r2(ox + q1.x * k)}" y="${r2(q1.y * k)}" width="${r2((q1.q ? q1.w.length : 1) * k)}" height="${r2((q1.q ? 1 : q1.w.length) * k)}" fill="none" stroke="none"/>`;
     let y = h * k + Math.max(6, fz * 1.2);
     const o = { fam: c.fam, size: c.size * .9 };
     if (lz.length) {

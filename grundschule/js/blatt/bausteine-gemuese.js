@@ -167,7 +167,7 @@ const R = {
       const x = (i % sp) * (cw + 4), y = y0 + Math.floor(i / sp) * (rh + 4), cx = x + cw / 2, cy = y + rh / 2, tw = txtBreite(name, o);
       svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(rh)}" fill="#fff" fill-opacity="0"/>`;
       svg += S.rect(x, y, cw, rh, { farbe: FARBE.hell, d: .3, rx: 2.5 }) + txt(cx, cy + fsz(c) * .35, name, { ...o, anchor: "mitte" });
-      if (c.loes) svg += v === "g" ? `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(Math.min(cw / 2 - .5, tw / 2 + 4))}" ry="${r2(rh / 2 - .6)}" fill="none" stroke="#1d9a4a" stroke-width=".7"/>` : S.linie(cx - tw / 2 - 2, cy + 0.5, cx + tw / 2 + 2, cy + 0.5, { farbe: L, d: .8 });
+      if (c.loes) svg += v === "g" ? `<ellipse data-loes="kreis" cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(Math.min(cw / 2 - .5, tw / 2 + 4))}" ry="${r2(rh / 2 - .6)}" fill="none" stroke="#1d9a4a" stroke-width=".7"/>` : S.linie(cx - tw / 2 - 2, cy + 0.5, cx + tw / 2 + 2, cy + 0.5, { farbe: L, d: .8 });
     });
     const z = Math.ceil(l.length / sp); for (let r = 0; r < z; r++) br.push(y0 + r * (rh + 4) + rh);
     return { h: y0 + z * (rh + 4) - 4, svg, br };

@@ -1185,11 +1185,12 @@ function restVersatz(n, sp, i, schritt) {
 /* unsichtbare Trefferflächen je Element (Pyramide, Haus, Quadrat …) für Rechtsklick → entfernen */
 function elementFlaechen(r) {
   const R = TX?.rst; if (!R || !r || !(r.h > 0) || R.n < 2) return r?.teilLw ? teilBeschriften(r) : r;
-  const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
-  const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
+  // oben: Merkkasten über der Aufgabe, die Elemente beginnen erst darunter
+  const oben = r.oben || 0, h = r.h - oben, hz = r.br && r.br[0] - oben > 0 ? r.br[0] - oben : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (h + R.abstand) / R.zeilen) : null;
+  const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, h) : h);
   let sv = "";
   for (let i = 0; i < R.n; i++) { const st = R.zw + (R.ax ?? R.abstand), x0 = (i % R.sp) * st + restVersatz(R.n, R.sp, i, st), z = Math.floor(i / R.sp);
-    sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
+    sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(oben + z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
   return teilBeschriften({ ...r, svg: sv + r.svg, teilLw: R.lw || r.teilLw });
 }
 /* a), b), c) setzen: je Teil (data-item-Fläche) links in den freien Streifen, auf Höhe der ersten Textzeile des Teils

@@ -722,12 +722,13 @@ function teileMoeglich(b) {
   if (!teileCache.has(key)) { let ja = false; try { const r = AB.rendere({ ...rest, id: "teiltest", teile: true }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1); ja = /data-teil="1"|data-item="1"/.test(r.svg) && !r.svg.includes("data-teile-nein"); } catch { } teileCache.set(key, ja); if (teileCache.size > 200) teileCache.clear(); }
   return teileCache.get(key);
 }
-/* Gibt es eine Lösung, die als Beispiel dienen kann? (Lösungsfassung zeichnet etwas in Lösungsfarbe) */
+/* Gibt es eine Lösung, die als Beispiel dienen kann? Mit eingeschaltetem Beispiel setzen und nachsehen, ob etwas dazukommt:
+   Rote Artikel oder Silben allein sind keine Lösung, da hätte der Schalter keine Wirkung. */
 const bspCache = new Map();
 function hatBeispiel(b) {
   const def = B[b.typ]; if (!def || def.umbruch || def.ohneBeispiel) return false; if (def.beispiel) return true;
   const { bsp, id, ...rest } = b, key = JSON.stringify(rest);
-  if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp" }], frei: [] }, { loes: true }); ja = Lx.seiten.some(p => p.stuecke.some(st => ((st.r.svg || "").toLowerCase().includes(AB.FARBE.loes.toLowerCase()) || (st.r.svg || "").includes("data-loes")))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
+  if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp", bsp: true }], frei: [] }, { loes: false }); ja = Lx.seiten.some(p => p.stuecke.some(st => (st.r.svg || "").includes("data-beispiel"))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
   return bspCache.get(key);
 }
 /* Zahlenfeld: begrenzte Zahlen als schmaler Schieber in einer Zeile (Name · Schieber · Wert), sonst Plus/Minus */

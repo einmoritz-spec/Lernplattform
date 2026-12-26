@@ -221,23 +221,38 @@ function beispielOverlay(bodySvg, loesSvg) {
   // Lösungs-Elemente: oberste rote Elemente (ein roter Text mit roten tspans zählt einmal)
   const rot = () => [...messSvg.querySelectorAll("*")].filter(el => istRot(el) && !(el.parentElement && el.parentElement.closest("*") && [...ahnen(el)].some(istRot))).map(kasten).filter(k => k.r - k.l > .05 || k.u - k.o > .05);
   function* ahnen(el) { let a = el.parentElement; while (a && a !== messSvg) { yield a; a = a.parentElement; } }
-  let region = null, schon = [];
+  /* Verbindungslinie: gehört zu dem Element, an dem sie beginnt, ihre Mitte liegt zwischen den Spalten */
+  const strich = k => k.el.localName === "line" && Math.max(k.r - k.l, k.u - k.o) > 12;
+  const enden = k => { const o = messSvg.getBoundingClientRect(), m = k.el.getScreenCTM(), z = n => +k.el.getAttribute(n) || 0; return [["x1", "y1"], ["x2", "y2"]].map(([x, y]) => new DOMPoint(z(x), z(y)).matrixTransform(m)).map(q => ({ x: (q.x - o.left) / 10, y: (q.y - o.top) / 10 })).sort((a, b) => a.x - b.x); };
+  const drin = (x, y, u) => x >= region.l && x <= region.r && y >= region.o && y <= u;
+  let region = null, unten = 0, schon = [];
   try {
     messSvg.innerHTML = sauber(bodySvg);
-    const eig = messSvg.querySelector("[data-bsp]"), it = messSvg.querySelector('[data-item="0"]');
+    const eig = messSvg.querySelector("[data-bsp]"), it = messSvg.querySelector('[data-item="0"]'), it2 = messSvg.querySelectorAll('[data-item]:not([data-item="0"])');
     schon = rot().map(({ el, ...k }) => k);
-    if (eig) region = kasten(eig); else if (it && messSvg.querySelector('[data-item="1"]')) region = kasten(it);
+    if (eig) region = kasten(eig); else if (it && it2.length) {
+      region = kasten(it);
+      // Lösung steht unter der Fläche (Zeile unter dem Lineal, Schreibzeile unter dem Satz): bis zum nächsten Element darunter
+      unten = Math.min(...[...it2].map(kasten).filter(k => k.o >= region.u - .5).map(k => k.o), Infinity);
+    }
     messSvg.innerHTML = sauber(loesSvg);
     const gleich = (a, b) => Math.abs(a.l - b.l) < .2 && Math.abs(a.o - b.o) < .2 && Math.abs(a.r - b.r) < .2;
     const K = rot().filter(k => !schon.some(z => gleich(z, k))).sort((a, b) => (a.o - b.o) || (a.l - b.l));
     let g = [];
-    if (region) g = K.filter(k => { const mx = (k.l + k.r) / 2, my = (k.o + k.u) / 2; return mx >= region.l && mx <= region.r && my >= region.o && my <= region.u; });
-    else if (K.length) {
+    if (region) {
+      const mitte = u => K.filter(k => drin((k.l + k.r) / 2, (k.o + k.u) / 2, u));
+      g = mitte(region.u);
+      if (!g.length) g = K.filter(k => strich(k) && enden(k).some(q => drin(q.x, q.y, region.u)));
+      if (!g.length && unten) g = mitte(unten);
+    }
+    if (!g.length && K.length) {
       // erste Lösung: oberste Zeile, darin die linke, plus direkt anschließende Teile derselben Zeile
-      const z0 = K[0];
-      if (z0.u - z0.o > 4) g = [z0]; // Verbindungslinie, Kringel um ein senkrechtes Wort: nur das erste
+      let z0 = K[0];
+      // mehrere Verbindungslinien reichen bis zur obersten Zeile: die nehmen, die links oben beginnt
+      if (strich(z0)) z0 = K.filter(k => strich(k) && k.o - z0.o < .5).map(k => ({ k, y: enden(k)[0].y })).sort((a, b) => a.y - b.y)[0].k;
+      if (z0.u - z0.o > 4) g = strich(z0) ? [z0] : [z0, ...K.filter(k => k !== z0 && gleich(k, z0) && Math.abs(k.u - z0.u) < .2)]; // Verbindungslinie, Kringel um ein senkrechtes Wort: nur das erste, beim Kreuz beide Striche
       else {
-      const zeile = K.filter(k => k.u - k.o <= Math.max(4, 2 * (z0.u - z0.o))).filter(k => Math.min(k.u, z0.u) - Math.max(k.o, z0.o) > Math.min(k.u - k.o, z0.u - z0.o) * .4).sort((a, b) => a.l - b.l);
+      const zeile = K.filter(k => k.u - k.o <= Math.max(4, 2 * (z0.u - z0.o))).filter(k => Math.min(k.u, z0.u) - Math.max(k.o, z0.o) >= Math.min(k.u - k.o, z0.u - z0.o) * .4).sort((a, b) => a.l - b.l);
       g = [zeile[0]]; let ende = zeile[0].r;
       for (const k of zeile.slice(1)) { if (k.l - ende <= 3) { g.push(k); ende = Math.max(ende, k.r); } else break; }
       const l = Math.min(...g.map(k => k.l)), r = Math.max(...g.map(k => k.r)), o = Math.min(...g.map(k => k.o)), u = Math.max(...g.map(k => k.u));
