@@ -57,7 +57,7 @@ baustein("saisonkalender", {
     const tb = Math.max(...l.map(w => txtBreite(w, o))), nw = Math.min(c.w * .4, tb + 4), sk = Math.min(1, (nw - 3.5) / tb), on = { ...o, size: c.size * sk };
     const cw = Math.min(11, (c.w - nw) / 12), ms = Math.min(c.size * .8, c.size * .8 * cw / 6), zh = Math.max(cw * .8, K * 1.25 + 3);
     const kh = K * .9 + 3.5, grenze = d.stufe === "alle" ? 1 : 3;
-    let svg = "", y = kh;
+    let svg = `<rect data-bsp="1" x="${r2(nw)}" y="${r2(kh)}" width="${r2(12 * cw)}" height="${r2(zh)}" fill="none" stroke="none"/>`, y = kh;   // Beispiel = ganze erste Zeile
     MON.forEach((m, i) => { svg += S.rect(nw + i * cw, 0, cw, kh, { fill: "#eef1f4", d: .3 }) + txt(nw + i * cw + cw / 2, kh / 2 + K * .3, m, { ...o, size: ms, b: true, anchor: "mitte" }); });
     l.forEach(w => {
       svg += S.rect(0, y, nw, zh, { d: .3 }) + txt(2, y + zh / 2 + K * sk * .33, w, on);

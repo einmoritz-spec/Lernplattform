@@ -339,6 +339,7 @@ baustein("ziffernkarten", {
         y += Math.max(s.h, Math.ceil(lsg.length / sp) * 9) + 3;
       } else {
         const bw = n * 6.5; svg += S.rect(x0, y, bw, 8, { d: .35 });
+        if (!i) svg += `<rect data-bsp="1" x="${r2(x0)}" y="${r2(y)}" width="${r2(bw)}" height="${r2(8)}" fill="none" stroke="none"/>`; // Beispiel = ganze erste Zahl
         for (let j = 1; j < n; j++) svg += S.linie(x0 + j * 6.5, y, x0 + j * 6.5, y + 8, { d: .2, farbe: FARBE.hell });
         if (c.loes) String(lsg[0]).split("").forEach((ch, j) => { svg += txt(x0 + j * 6.5 + 3.25, y + 6, ch, { fam: c.fam, size: o.size, anchor: "mitte", farbe: L }); });
         y += Math.max(s.h, 8) + 3;
