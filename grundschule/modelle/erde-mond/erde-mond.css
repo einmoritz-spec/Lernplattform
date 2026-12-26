@@ -42,6 +42,7 @@
 .em-regler input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:0}
 .em .em-lauf{width:44px;height:44px;padding:0;color:#fff;flex:none;display:grid;place-items:center}
 .em-lauf svg{width:20px;height:20px;fill:currentColor}
+.mg-gerade{visibility:hidden}@container (min-width:561px){.em-schalter .mg-gerade{width:130px;margin-right:-130px}}.verstellt .mg-gerade{visibility:visible}
 .em-schalter{display:flex;flex-wrap:wrap;justify-content:center;font-size:13px;margin:-8px -44px 0}
 .em-klein{font-size:12px;color:#aab6c8}
 .em-klein a{color:inherit}

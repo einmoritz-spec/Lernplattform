@@ -23,14 +23,18 @@ vec4 linie(float l, float h, float k, float mlt, float spiegel, out float neu){
 export const linienTeil = n => LINIE.replace("ZEILEN", n);
 const BAND = `uniform vec2 feld; uniform float dicke;
 vec4 band(vec3 a, vec3 b, float seite, float breit){ vec4 p=projectionMatrix*viewMatrix*vec4(a,1.), q=projectionMatrix*viewMatrix*vec4(b,1.); vec2 d=(q.xy/max(q.w,1e-3)-p.xy/max(p.w,1e-3))*feld; d=normalize(d+vec2(1e-5,0.)); p.xy+=vec2(-d.y,d.x)*seite*breit*dicke/feld*p.w; return p; }`;
-export const FELD_E = n => linienTeil(n) + BAND + `attribute vec4 wo; attribute float punkt; attribute float seite; varying vec4 vF; varying float vS; uniform float kraft, front;
+export const FELD_E = n => linienTeil(n) + BAND + `attribute vec4 wo; attribute float punkt; attribute float seite; varying vec4 vF; varying float vS; uniform float kraft, front, alle; uniform vec2 blickG, grenze;
+/* Ruhiges Bild: Hell ist nur die Schnittebene, die am ehesten quer zum Blick steht; von den anderen bleiben wenige zarte Linien */
+float quer(float w){ return abs(dot(vec2(-sin(w),cos(w)),blickG))*(abs(sin(w))<.01?1.15:1.); }
+float ebene(){ float w=(wo.z-12.)*.261799*1., m=0.; w*=wo.w; for(int i=0;i<4;i++) m=max(m,quer(float(i)*.785398)); float l=floor(wo.x/MLTS+.01), zart=l==2.||l==5.||l==7.?.1:0.; return mix(max(zart,smoothstep(.84,.99,quer(w)/max(m,1e-3))),.45,alle); }
 void main(){ float neu, x; vec4 p=linie(wo.x,wo.y,punkt,wo.z,wo.w,neu); float r=length(p.xyz); vec4 q=linie(wo.x,wo.y,punkt<LETZT-.5?punkt+1.:punkt-1.,wo.z,wo.w,x);
   gl_Position=band(p.xyz,q.xyz,punkt<LETZT-.5?seite:-seite,1.); float bl=blende; vS=seite;
   vec3 zu=mix(vec3(.12,.42,1.),vec3(.35,.85,1.),exp(-(r-1.)*.22)), auf=mix(vec3(.42,.3,1.),vec3(.55,.62,1.),exp(-(r-1.)*.2));
-  float haupt=(wo.z<.1||wo.z>11.9)?.8:.45; vec3 c=mix(auf,zu,1.-min(abs(p.w-1.),1.));
+  float haupt=ebene(); vec3 c=mix(auf,zu,1.-min(abs(p.w-1.),1.));
   float a=bl*haupt*(.4+.6*exp(-(r-1.)*.07))*mix(.22,1.,smoothstep(1.,5.5,r))*smoothstep(-56.,-18.,p.x)*smoothstep(1.,1.06,r)*(1.-smoothstep(24.,31.,length(p.yz)));
   a*=p.w>.5&&p.w<1.5?1.:.8; c+=neu*vec3(1.,.75,.5)*1.6*smoothstep(3.,8.,r); a*=1.+neu*1.2;
   a*=smoothstep(.12,.55,gl_Position.w/length(cameraPosition));   // was dicht vor der Kamera liegt, würde das Bild zustellen
+  /* außerhalb des Magnetfelds, im Sonnenwind, enden die Linien */ float zurGrenze=r/(grenze.x*pow(2./(1.+max(p.x/r,-.96)),grenze.y)), hinaus=smoothstep(2.,3.,p.w); a*=1.-smoothstep(mix(1.,.45,hinaus),mix(1.06,.8,hinaus),zurGrenze);
   float welle=exp(-abs(p.x-front)*.5)*step(front,40.)*smoothstep(-60.,-40.,front); c+=welle*vec3(1.,.6,.3); vF=vec4(c,a*(1.+welle)*kraft); }`;
 export const FELD_F = `varying vec4 vF; varying float vS; void main(){ float k=1.-abs(vS); float g=smoothstep(.55,1.,k)*.9+k*k*.28; gl_FragColor=vec4(vF.rgb*g*vF.a*1.1,1.); }`;
 
@@ -40,16 +44,18 @@ vec3 ort(float q){ float k=(LETZT-1.)*max(1.-q,0.), n; vec4 a=linie(wo.x,wo.y,k,
 void main(){ float q=fract(uhr*(.30+.12*zufall.z)+zufall.w), l=mix(.035,.012,q); vec3 a=ort(max(q-l*ende,0.)), b=ort(min(max(q-l*ende,0.)+.01,1.)); float r=length(a);
   gl_Position=band(a,b,seite,mix(1.5,1.1,q)*nah); vS=seite; vE=ende;
   vec3 c=mix(vec3(1.,.55,.25),mix(vec3(1.,.85,.6),vec3(.5,1.,.65),smoothstep(5.,1.4,r)),smoothstep(0.,.5,q));
-  float da=step(zufall.z*.999,clamp(schub,0.,1.)); vF=vec4(c,da*kraft*smoothstep(0.,.08,q)*smoothstep(1.,1.05,r)*step(r,40.)*(1.-ende)); }`;
-export const WIND_E = BAND + `uniform highp sampler2D bahn; uniform float uhr, mass, still, voll, front, dauer, sturm, kraft, nah; attribute vec4 wo; attribute vec2 rand; attribute float seite; attribute float ende; varying vec4 vF; varying float vS; varying float vE;
+  float da=step(zufall.z*.999,clamp(schub,0.,1.)); vF=vec4(c,da*kraft*smoothstep(.45,.9,gl_Position.w/length(cameraPosition))*smoothstep(0.,.08,q)*smoothstep(1.,1.05,r)*step(r,40.)*(1.-ende)); }`;
+export const WIND_E = BAND + `uniform highp sampler2D bahn; uniform float uhr, mass, still, voll, front, dauer, sturm, kraft, nah; uniform vec3 auge; attribute vec4 wo; attribute vec2 rand; attribute float seite; attribute float ende; varying vec4 vF; varying float vS; varying float vE;
 /* wo: Zeile, Winkel um die Achse, Zeitversatz, Rang */
 vec4 ort(float t){ float k=t/dauer*(SCHRITTE-1.), i=min(floor(k),SCHRITTE-2.); vec4 a=texelFetch(bahn,ivec2(int(i),int(wo.x)),0), b=texelFetch(bahn,ivec2(int(i)+1,int(wo.x)),0); vec4 p=mix(a,b,clamp(k-i,0.,1.)); p.w=min(a.w,b.w); return p; }
 void main(){ float t=fract(uhr/dauer+wo.z)*dauer; vec4 a=ort(max(t-ende*1.9,0.)), b=ort(max(t-ende*1.9,0.)+.6); float w=wo.y+a.z*sin(t*.35+rand.x*40.)*.03*(1.+sturm);
   vec3 q=vec3(a.x,a.y*cos(w),a.y*sin(w))*mass, q2=vec3(b.x,b.y*cos(w),b.y*sin(w))*mass; gl_Position=band(q,q2,seite,(.75+rand.x*.8+a.z*.35)*nah); vS=seite; vE=ende;
   float da=mix(still,voll,smoothstep(-1.5,1.5,q.x-front)), sicht=step(wo.w,da), an=smoothstep(-1.5,1.5,q.x-front);
   vec3 c=mix(vec3(1.,.72,.34),vec3(1.,.5,.16),an*sturm); c=mix(c,vec3(1.,.9,.72),a.z*.55);
+  /* Teilchen, die zwischen Kamera und Magnetfeld (oder dahinter) vorbeiziehen, treten zurück */
+  float c1=dot(normalize(q.yz+1e-4),auge.yz), frei=mix(1.,mix(1.,.1,smoothstep(.25,.6,abs(c1))),smoothstep(12.,4.,q.x)*auge.x);
   float vorn=an*sturm*exp(-max(q.x-front,0.)*.22);
-  vF=vec4(c*(1.+vorn*1.2),sicht*a.w*kraft*(.32+.55*a.z+.3*an*sturm)*smoothstep(X_HINTEN,X_HINTEN+34.,q.x)*smoothstep(60.,26.,q.x)*(1.-ende*.95)); }`;
+  vF=vec4(c*(1.+vorn*1.2),sicht*a.w*kraft*smoothstep(.45,.9,gl_Position.w/length(cameraPosition))*frei*(.32+.55*a.z+.3*an*sturm)*smoothstep(X_HINTEN,X_HINTEN+34.,q.x)*smoothstep(60.,26.,q.x)*(1.-ende*.95)); }`;
 export const TEIL_F = `varying vec4 vF; varying float vS; varying float vE; void main(){ float k=1.-abs(vS); gl_FragColor=vec4(vF.rgb*vF.a*(k*k*.7+smoothstep(.5,1.,k)*.8),1.); }`;
 
 /* Grenzflächen: Magnetopause (art 0) und Bugstoßwelle (art 1), nur am Rand als feiner Schimmer */

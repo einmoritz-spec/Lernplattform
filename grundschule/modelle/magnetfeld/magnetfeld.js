@@ -33,7 +33,7 @@ const INFO = {
   licht: `<p><strong>Polarlicht:</strong> Schnelle Elektronen aus dem Magnetfeld treffen auf die Luft. Die Luft leuchtet dann auf, ähnlich wie in einer Leuchtröhre.</p>
 <p><strong>Farben:</strong> Grün kommt von Sauerstoff, vor allem in 100 bis 200 Kilometern Höhe. Rot kommt auch von Sauerstoff, aber weiter oben. Violett und Rosa kommen von Stickstoff.</p>
 <p><strong>Ring:</strong> Polarlicht leuchtet in einem Ring um jeden Magnetpol, im Norden und im Süden zugleich. Bei einem Sturm wird der Ring breiter und rückt zu uns. Am 17. März 2015 war es auch in Deutschland zu sehen.</p>` };
-const INFO_ECHT = `<p><strong>Anders als in echt:</strong> Feldlinien sind gedachte Linien, und die Teilchen sieht man nicht. Im Film ist die Sonne viel zu nah und zu klein, und die Zeit läuft im Schnelldurchlauf; Teilchen und Polarlicht bewegen sich in eigenem Tempo. Das Polarlicht ist heller als in echt und aus der Ferne höher gezeichnet. Größe und Form des Magnetfelds stimmen; für die stärksten Stunden gilt das Rechenmodell nur noch ungefähr.</p>
+const INFO_ECHT = `<p><strong>Anders als in echt:</strong> Feldlinien sind gedachte Linien. Gezeigt sind nur wenige, am hellsten die im Schnitt quer zum Blick. Auch die Teilchen sieht man in echt nicht. Im Film ist die Sonne viel zu nah und zu klein, und die Zeit läuft im Schnelldurchlauf; Teilchen und Polarlicht bewegen sich in eigenem Tempo. Das Polarlicht ist heller als in echt und aus der Ferne höher gezeichnet. Größe und Form des Magnetfelds stimmen; für die stärksten Stunden gilt das Rechenmodell nur noch ungefähr.</p>
 <p class="em-klein"><strong>Quellen:</strong> <a href="https://www.swpc.noaa.gov/content/aurora-tutorial" target="_blank" rel="noopener">NOAA, Aurora Tutorial</a>; <a href="https://science.nasa.gov/heliophysics/focus-areas/magnetic-reconnection/" target="_blank" rel="noopener">NASA, Magnetic Reconnection</a>; <a href="https://www.dlr.de/de/forschung-und-transfer/themen/weltraumwetter/polarlichter-die-besonderheit-der-polregionen" target="_blank" rel="noopener">DLR, Polarlichter</a>; Sturm: <a href="https://doi.org/10.1186/s40623-016-0525-y" target="_blank" rel="noopener">Wu u. a. 2016</a>, <a href="https://www.spektrum.de/news/polarlichter-ueber-deutschland/1338108" target="_blank" rel="noopener">Spektrum 2015</a>; Ring: <a href="https://doi.org/10.1051/swsc/2011003" target="_blank" rel="noopener">Sigernes u. a. 2011</a>; Magnetpol: <a href="https://doi.org/10.1186/s40623-025-02360-0" target="_blank" rel="noopener">IGRF-14</a>. Feldlinien gerechnet nach Tsyganenko (1996). Bilder: NASA Earth Observatory (Erde), NASA, SDO und STEREO (Sonne), NASA’s Scientific Visualization Studio (Sterne).</p>`;
 
 /* stand, beiRege, beiRuhe, lage, foto, halt: siehe js/modelle.js. Teilchen und Polarlicht bewegen sich auch, wenn der Ablauf steht; halt() hält alles an, bis wieder jemand das Modell bedient. */
@@ -83,21 +83,21 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   }
   let same = 11; const zufall = () => (same = same * 16807 % 2147483647) / 2147483647;
 
-  /* Feldlinien: 9 Breiten, 16 Ortszeiten, je Nord- und Südhälfte */
+  /* Feldlinien: 9 Breiten, 8 Ortszeiten, je Nord- und Südhälfte */
   const netz = u(schwarz), bandU = { feld: u(new T.Vector2(1, 1)) }, zeit = u(0), gsm = u(new Matrix3()), linienU = { netz, s: u(0), tilt: u(0), dehnung: u(1), riss: u(0), sturm: u(0), zeit, gsm };
-  const feldU = { ...linienU, ...bandU, dicke: u(2), kraft: u(1), front: u(99) }, linienListe = []; for (let b = 0; b < BREITEN; b++) for (let m = 0; m < MLTS; m++) for (const spiegel of m % (MLTS - 1) ? [1, -1] : [1]) for (const h of [0, 1]) linienListe.push([b * MLTS + m, h, m * 1.5, -spiegel]);
+  const feldU = { ...linienU, ...bandU, dicke: u(2), kraft: u(1), front: u(99), alle: u(0), blickG: u(new T.Vector2(0, 1)), grenze: u(new T.Vector2(10, .57)) }, linienListe = []; for (let b = 0; b < BREITEN; b++) for (let m = 0; m < MLTS; m += 2) for (const spiegel of m % (MLTS - 1) ? [1, -1] : [1]) for (const h of [0, 1]) linienListe.push([b * MLTS + m, h, m * 1.5, -spiegel]);
   { const g = new T.BufferGeometry(), n = linienListe.length * PUNKTE * 2, wo = new Float32Array(n * 4), pk = new Float32Array(n), se = new Float32Array(n), ix = []; let v = 0;
     for (const l of linienListe) for (let k = 0; k < PUNKTE; k++) { if (k) ix.push(v - 2, v - 1, v, v, v - 1, v + 1); for (const s of [-1, 1]) { wo.set(l, v * 4); pk[v] = k; se[v++] = s; } }
     g.setAttribute("position", new T.BufferAttribute(new Float32Array(n * 3), 3)); g.setAttribute("wo", new T.BufferAttribute(wo, 4)); g.setAttribute("punkt", new T.BufferAttribute(pk, 1)); g.setAttribute("seite", new T.BufferAttribute(se, 1)); g.setIndex(ix);
-    mesh(g, mat(G.FELD_E(NL), G.FELD_F, feldU, { ...plus, side: T.DoubleSide }), szene, 5); }
+    mesh(g, mat(`#define MLTS ${MLTS}.\n` + G.FELD_E(NL), G.FELD_F, feldU, { ...plus, side: T.DoubleSide }), szene, 5); }
   const linien = szene.children.at(-1);
 
   /* Teilchen aus dem Schweif und Sonnenwind */
   const wenig = mobil || schwach, regenU = { ...linienU, ...bandU, dicke: u(2), kraft: u(0), schub: u(0), uhr: u(0), nah: u(1) };
-  const regen = mesh(streifen(wenig ? 1500 : 2600, [["wo", 4], ["zufall", 4]], () => { const m = Math.floor(zufall() ** 1.4 * 4); return [[(1 + Math.floor(zufall() * 3)) * MLTS + m, zufall() < .5 ? 0 : 1, m * 1.5, zufall() < .5 ? 1 : -1], [zufall(), zufall(), zufall(), zufall()]]; }), mat(`#define MLTS ${MLTS}.\n` + G.REGEN_E(NL), G.TEIL_F, regenU, { ...plus, side: T.DoubleSide }), szene, 6);
+  const regen = mesh(streifen(wenig ? 900 : 1300, [["wo", 4], ["zufall", 4]], () => { const m = Math.floor(zufall() ** 1.4 * 4); return [[(1 + Math.floor(zufall() * 3)) * MLTS + m, zufall() < .5 ? 0 : 1, m * 1.5, zufall() < .5 ? 1 : -1], [zufall(), zufall(), zufall(), zufall()]]; }), mat(`#define MLTS ${MLTS}.\n` + G.REGEN_E(NL), G.TEIL_F, regenU, { ...plus, side: T.DoubleSide }), szene, 6);
   const bahn = new T.DataTexture(S.windBahnen(), S.SCHRITTE, S.BAHNEN, T.RGBAFormat, T.FloatType); bahn.needsUpdate = true; dinge.push(bahn);
-  const windU = { ...bandU, bahn: u(bahn), dicke: u(2), uhr: u(0), mass: u(1), still: u(.3), voll: u(.3), front: u(99), dauer: u(S.DAUER), sturm: u(0), kraft: u(1), nah: u(1) };
-  const wind = mesh(streifen(wenig ? 5200 : 9000, [["wo", 4], ["rand", 2]], () => [[Math.floor(zufall() * S.BAHNEN), zufall() * 6.28319, zufall(), zufall()], [zufall(), zufall()]]), mat(`#define SCHRITTE ${S.SCHRITTE}.\n#define X_HINTEN ${S.X_HINTEN}.\n` + G.WIND_E, G.TEIL_F, windU, { ...plus, side: T.DoubleSide }), szene, 4);
+  const windU = { ...bandU, bahn: u(bahn), dicke: u(2), uhr: u(0), mass: u(1), still: u(.3), voll: u(.3), front: u(99), dauer: u(S.DAUER), sturm: u(0), kraft: u(1), nah: u(1), auge: u(new T.Vector3()) };
+  const wind = mesh(streifen(wenig ? 4200 : 6000, [["wo", 4], ["rand", 2]], () => [[Math.floor(zufall() * S.BAHNEN), zufall() * 6.28319, zufall(), zufall()], [zufall(), zufall()]]), mat(`#define SCHRITTE ${S.SCHRITTE}.\n#define X_HINTEN ${S.X_HINTEN}.\n` + G.WIND_E, G.TEIL_F, windU, { ...plus, side: T.DoubleSide }), szene, 4);
   const haut = [0, 1].map(art => { const m = mesh(new T.PlaneGeometry(1, 1, 96, 64), mat(G.HAUT_E, G.HAUT_F, { art: u(art), r0: u(11), al: u(.56), zeit, kraft: u(1), sturm: u(0), front: u(99) }, { ...plus, side: T.DoubleSide }), szene, 3); return m; });
 
   /* ---------- Bildkette ---------- */
@@ -126,7 +126,7 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
     const a = Z.ansicht, t = T_(), film = a === "sturm", s = film ? S.zustand(t) : a === "licht" ? 2.9 : Z.wind * 3, kp = film ? S.kpBei(t) : a === "licht" ? 8 : S.zustandKp(s), x = film ? S.front(t) : a === "wind" ? 200 : -99, stark = film ? weich(S.STOSS - .02, S.STOSS + .1, t) : s / 3; sNun = s;
     erdeDrehen(t); takt3 = S.teilsturm(zeit.value); const { r0, a: al } = S.grenzeBei(s), dicht = film ? S.dichteBei(t) : misch(.4, 1, Z.wind);
     linienU.s.value = Math.min(s, 2.999); linienU.dehnung.value = misch(1, takt3.dehnung, weich(.8, 2.2, s)); linienU.sturm.value = stark; linienU.riss.value = takt3.riss * weich(.8, 2.2, s);
-    feldU.front.value = film ? x : 99;
+    feldU.front.value = film ? x : 99; feldU.grenze.value.set(r0, al);
     Object.assign(windU.mass, { value: r0 / 10 }); windU.still.value = film ? .4 : dicht; windU.voll.value = film && t < S.STOSS + .4 ? 1 : dicht; windU.front.value = film ? Math.max(x, -120) : -120; windU.sturm.value = film ? 1 : s / 3 * .9;
     haut.forEach((h, i) => { const w = h.material.uniforms; w.r0.value = r0 * (i ? S.GRENZE.stoss : 1); w.al.value = i ? S.GRENZE.stossA : al; w.sturm.value = stark; w.front.value = film ? x : -99; });
     /* Sonnenwolke */
@@ -155,6 +155,7 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   }
   /* weiche Kurve durch die Stützstellen der Kamerafahrt, ohne Überschwingen */
   function sanft(p, x) { let i = 0; while (i < p.length - 2 && x > p[i + 1][0]) i++; const st = j => j <= 0 || j >= p.length - 1 ? 0 : (() => { const a = (p[j][1] - p[j - 1][1]) / (p[j][0] - p[j - 1][0]), b = (p[j + 1][1] - p[j][1]) / (p[j + 1][0] - p[j][0]); return a * b <= 0 ? 0 : 2 * a * b / (a + b); })(), h = p[i + 1][0] - p[i][0], t = klemm((x - p[i][0]) / h, 0, 1), t2 = t * t, t3 = t2 * t; return (2 * t3 - 3 * t2 + 1) * p[i][1] + (t3 - 2 * t2 + t) * h * st(i) + (3 * t2 - 2 * t3) * p[i + 1][1] + (t3 - t2) * h * st(i + 1); }
+  const jetztHo = () => Z.ansicht === "sturm" ? sanft(FAHRT.map(x => [x[0], x[3]]), Z.film) : 15;
   let jetztL = null;
   function blick(dt) {
     let l = lageNun(); if (flug) { flug.t = Math.min(flug.t + dt / 1.6, 1); const e = weich(0, 1, flug.t), a = flug.von; l = { m: a.m.clone().lerp(l.m, e), r: a.r.clone().lerp(l.r, e).normalize(), d: Math.exp(misch(Math.log(a.d), Math.log(l.d), e)), o: a.o.clone().lerp(l.o, e).normalize() }; if (flug.t === 1) flug = null; }
@@ -163,15 +164,17 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
     strahlU.inv.value.multiplyMatrices(kam.matrixWorld, kam.projectionMatrixInverse);
     /* aus der Nähe zählt das Licht, von weitem das Feld */
     const fernheit = weich(1.6, 9, p.length()), an = Z.ansicht === "licht" ? (Z.linien ? .5 : 0) : misch(.0, 1, weich(3, 9, p.length())); feldU.kraft.value = an; linien.visible = an > .01;
+    { const e = gsm.value.elements, h = l.r, y = h.y * e[4] + h.z * e[5], n = Math.hypot(h.x, y) || 1, q = Math.hypot(h.y, h.z); feldU.blickG.value.set(h.x / n, y / n); feldU.alle.value = Z.ansicht === "licht" ? 1 : 0; windU.auge.value.set(weich(.25, .6, q), h.y / (q || 1), h.z / (q || 1)); }
+    el.classList.toggle("verstellt", Math.abs(B.az) > 1 || Math.abs(B.ho) > 1 || Math.abs(B.ab - 1) > .03);
     windU.kraft.value = Z.ansicht === "licht" ? 0 : weich(6, 20, p.length()); wind.visible = windU.kraft.value > .01; haut.forEach(h => { h.material.uniforms.kraft.value = Z.ansicht === "licht" ? 0 : weich(4, 14, p.length()) * (Z.ansicht === "sturm" ? weich(150, 90, p.length()) : 1); h.visible = h.material.uniforms.kraft.value > .01; });
-    regenU.kraft.value = Z.ansicht === "licht" ? (Z.linien ? .5 : 0) : misch(.28, .72, fernheit) * weich(3.3, 6, p.length()); regen.visible = regenU.kraft.value > .01 && regenU.schub.value > .02 && p.length() < 120;
+    regenU.kraft.value = Z.ansicht === "licht" ? (Z.linien ? .5 : 0) : misch(.13, .6, fernheit) * weich(3.3, 6, p.length()); regen.visible = regenU.kraft.value > .01 && regenU.schub.value > .02 && p.length() < 120;
     lichtU.ueber.value = kurve([[1.2, 1.15], [2.5, 1.35], [6, 1.9], [30, 3]], p.length()); lichtU.kraft.value = kurve([[1.2, .62], [2.2, .8], [3.2, 1.5], [8, 1.8], [40, 2]], p.length());
-    himmelU.kraft.value = sternU.kraft.value = Z.ansicht === "sturm" ? misch(.75, 1, weich(.3, .8, Z.film)) : 1; fern.position.copy(p).addScaledVector(sonne, 900); fern.scale.setScalar(210);
+    himmelU.kraft.value = Z.ansicht === "licht" ? 1 : misch(.4, 1, weich(9, 3, p.length())); sternU.kraft.value = .9; fern.position.copy(p).addScaledVector(sonne, 900); fern.scale.setScalar(210);
     v1.copy(herd).multiplyScalar(S.SONNE_R).add(ball.position); const q = v2.copy(p).sub(ball.position).normalize(), x = new T.Vector3(0, 1, 0).cross(q).normalize(), y = new T.Vector3().crossVectors(q, x), h = v1.sub(ball.position).divideScalar(S.SONNE_R); koronaU.herd.value.set(h.dot(x), h.dot(y)); if (h.dot(q) < -.1) koronaU.blitz.value *= .25;
   }
   const hand = new Map(), schwung = { x: 0, y: 0 }; let spreiz = 0, tipp = 0, bewegt = 0;
-  const weite = () => { const [a, b] = [...hand.values()]; return Math.hypot(a.x - b.x, a.y - b.y); }, zoome = f => { B.ab = klemm(B.ab * f, Z.ansicht === "licht" ? .35 : .08, Z.ansicht === "licht" ? 6 : 2.2); wach(); };
-  const drehe = (x, y) => { const m = Z.ansicht === "licht" ? .16 : .27; B.az -= x * m; B.ho = klemm(B.ho + y * m, -170, 170); const g = Z.ansicht === "licht" ? [26, 3, 88] : [15, -88, 88]; if (Z.ansicht !== "sturm") B.ho = klemm(B.ho, g[1] - g[0], g[2] - g[0]); wach(); };
+  const weite = () => { const [a, b] = [...hand.values()]; return Math.hypot(a.x - b.x, a.y - b.y); }, zoome = f => { B.ab = klemm(B.ab * f, Z.ansicht === "licht" ? .35 : .15, Z.ansicht === "licht" ? 4 : 1.6); wach(); };
+  const drehe = (x, y) => { const m = Z.ansicht === "licht" ? .16 : .27; B.az -= x * m; B.ho = klemm(B.ho + y * m, -170, 170); const g = Z.ansicht === "licht" ? [26, 3, 88] : [jetztHo(), -25, 65]; B.ho = klemm(B.ho, g[1] - g[0], g[2] - g[0]); wach(); };
   const gerade = () => { flug = { t: ruhig ? 1 : 0, von: jetztL || lageNun() }; Object.assign(B, { az: 0, ho: 0, ab: 1 }); schwung.x = schwung.y = 0; wach(); };
   lw.addEventListener("pointerdown", e => { fest = false; schwung.x = schwung.y = 0; infoZeigen(false); lw.setPointerCapture(e.pointerId); el.classList.add("dreht"); hand.set(e.pointerId, { x: e.clientX, y: e.clientY, t: e.timeStamp }); if (hand.size === 1) bewegt = 0; if (hand.size === 2) spreiz = weite(); wach(); });
   lw.addEventListener("pointermove", e => { const h = hand.get(e.pointerId); if (!h) return; const x = e.clientX - h.x, y = e.clientY - h.y, dt = Math.max(e.timeStamp - h.t, 1); Object.assign(h, { x: e.clientX, y: e.clientY, t: e.timeStamp }); bewegt += Math.abs(x) + Math.abs(y);
@@ -208,7 +211,7 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   }
   function leiste() {
     const a = Z.ansicht, kn = (k, t, an) => `<button data-s="${k}" aria-pressed="${!!an}">${t}</button>`; el.querySelectorAll("[data-a]").forEach(b => b.setAttribute("aria-pressed", b.dataset.a === a));
-    $(".em-schalter").innerHTML = (a === "licht" ? kn("sued", "Südpol", Z.sued) + kn("linien", "Feldlinien", Z.linien) : "") + kn("namen", "Namen", Z.namen);
+    $(".em-schalter").innerHTML = (a === "licht" ? kn("sued", "Südpol", Z.sued) + kn("linien", "Feldlinien", Z.linien) : "") + kn("namen", "Namen", Z.namen) + `<button class="mg-gerade" data-s="gerade">Zurücksetzen</button>`;
     info.innerHTML = INFO[a] + INFO_ECHT; werte(); messeRand();
   }
   const lauf = () => { fest = false; Z.laeuft = !Z.laeuft; if (Z.laeuft && Z.ansicht === "sturm" && Z.film >= .999) Z.film = 0; werte(); wach(); };
@@ -216,7 +219,7 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   regler.oninput = () => { fest = false; const v = +regler.value; if (Z.ansicht === "wind") Z.wind = v; else { Z.laeuft = false; if (Z.ansicht === "sturm") Z.film = v; else Z.nacht = misch(...NACHT, v); } werte(); wach(); };
   $(".em-oben").onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.z) zurueck(b.dataset.z); else if (b.dataset.a) zeige(b.dataset.a); };
   function zeige(a) { fest = false; const alt = Z.ansicht; Z.ansicht = a; if (a === "sturm") Z.film = 0; Z.laeuft = !ruhig; leiste(); gerade(); if (alt === "sturm" || a === "sturm") flug = null; }
-  $(".em-schalter").onclick = e => { const k = e.target.closest("[data-s]")?.dataset.s; if (!k) return; fest = false; Z[k] = !Z[k]; leiste(); $(`[data-s="${k}"]`)?.focus({ preventScroll: true }); if (k === "sued") gerade(); wach(); };
+  $(".em-schalter").onclick = e => { const k = e.target.closest("[data-s]")?.dataset.s; if (!k) return; fest = false; if (k === "gerade") return gerade(); Z[k] = !Z[k]; leiste(); $(`[data-s="${k}"]`)?.focus({ preventScroll: true }); if (k === "sued") gerade(); wach(); };
   const infoZeigen = an => { info.hidden = !an; $(".em-i").setAttribute("aria-expanded", an); };
   $(".em-i").onclick = () => infoZeigen(info.hidden); el.addEventListener("keydown", e => { if (e.key === "Escape") infoZeigen(false); });
 

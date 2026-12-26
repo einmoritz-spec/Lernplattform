@@ -17,6 +17,7 @@ Abgerufen am 26.12.2026.
 ## Annahmen und bewusste Abweichungen
 
 - Der echte Sturm lag außerhalb des Bereichs, für den das Feldmodell von 1996 bestimmt wurde. Gezeichnet ist dessen Grenze. Der Vergleich mit Shue (1998) zeigt: In echt war das Feld auf der Sonnenseite zeitweise noch stärker zusammengedrückt.
+- Gezeichnet sind wenige der gerechneten Feldlinien. Hell ist nur die Schnittebene, die am ehesten quer zum Blick steht. Linien, die in den Sonnenwind hinausführen, enden vor dem Rand des Magnetfelds, damit das Bild ruhig bleibt.
 - Zwischen den vier Zuständen wird überblendet. Der Verlauf dazwischen ist nach den Dst-Werten geschätzt, ebenso der Kp-Wert für den Ring.
 - Dehnen und Zurückschnappen des Schweifs (Teilstürme) laufen in festem Takt von 11 Sekunden, in echt dauern sie Stunden und kommen unregelmäßig.
 - Der Sonnenwind strömt auf vereinfachten, rundum gleichen Bahnen um das Feld (Fluss zwischen Stoßwelle und Magnetopause bleibt erhalten). Größe der Stoßwelle: 1,3-mal der Abstand der Magnetopause.
