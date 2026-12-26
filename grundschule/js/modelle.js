@@ -23,6 +23,18 @@ const LISTE = [
     w: ["Würfel", "Würfelnetz", "Quader", "Prisma", "Pyramide", "Zylinder", "Kegel", "Falten", "Geometrie", "Kanten", "Flächen"], bq: { a: "eigen" },
     aufgaben: [{ id: "koerper", t: "Körper falten" }, { id: "netze", t: "Die elf Würfelnetze" }, { id: "finden", t: "Alle elf Netze finden" }, { id: "wuerfel", t: "Würfel oder nicht?" }, { id: "gegen", t: "Was liegt gegenüber?" }, { id: "raten", t: "Welcher Körper?" }],
     themen: { "mathe/koerpernetze": null, "mathe/koerper": null } },
+  { id: "koerper", t: "Mein Körper", ordner: "modelle/koerper/", datei: "koerper.js", fn: "koerper", css: "../zerleg/zerleg.css", bild: "vorschau.webp",
+    w: ["Organe", "Skelett", "Knochen", "Gehirn", "Herz", "Lunge", "Leber", "Magen", "Darm", "Niere", "Blase", "Speiseröhre", "Luftröhre", "Schädel", "Rippen", "Wirbelsäule", "Becken", "Atmung", "Verdauung", "Anatomie"],
+    bq: { a: "netz", w: "3D-Modell nach BodyParts3D (© The Database Center for Life Science) und Human Reference Atlas (HuBMAP), vereinfacht und eingefärbt", l: "CC BY 4.0", u: "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" },
+    themen: { "sachunterricht/koerper-sinne": { ansicht: "organe" }, "sachunterricht/skelett-bewegung": { ansicht: "skelett" }, "sachunterricht/ernaehrung": { ansicht: "organe" } } },
+  { id: "zahn", t: "Zahn von innen", ordner: "modelle/zahn/", datei: "zahn.js", fn: "zahn", css: "../zerleg/zerleg.css", bild: "vorschau.webp",
+    w: ["Zähne", "Backenzahn", "Zahnschmelz", "Zahnbein", "Zahnmark", "Zahnfleisch", "Kieferknochen", "Zahnwurzel", "Karies", "Nerv", "Gebiss"],
+    bq: { a: "netz", w: "3D-Modell nach „Inside my Tooth“ von R-LAB (Sketchfab), stark bearbeitet", l: "CC BY 4.0", u: "https://sketchfab.com/3d-models/inside-my-tooth-5ebeadf0b40940ca93a4ced5cfe0abb2" },
+    themen: { "sachunterricht/zaehne": null } },
+  { id: "bluete", t: "Blüte", ordner: "modelle/bluete/", datei: "bluete.js", fn: "bluete", css: "../zerleg/zerleg.css", bild: "vorschau.webp",
+    w: ["Pflanze", "Blume", "Blütenblatt", "Kelchblatt", "Staubblatt", "Stempel", "Narbe", "Griffel", "Fruchtknoten", "Samenanlagen", "Bestäubung", "Pollen"],
+    bq: { a: "netz", w: "3D-Modell nach „Anatomy of a flower“ von arloopa (Sketchfab), in Teile zerlegt und bearbeitet", l: "CC BY 4.0", u: "https://sketchfab.com/3d-models/anatomy-of-a-flower-4ce0afd091d742e286a0de156e183d95" },
+    themen: { "sachunterricht/pflanzen-wachstum": null, "sachunterricht/fruehblueher": null, "sachunterricht/insekten-bienen": null, "schulgarten/blumen-zierpflanzen": null } },
 ];
 const modell = id => LISTE.find(m => m.id === id);
 const vonThema = thema => LISTE.filter(m => thema in m.themen);

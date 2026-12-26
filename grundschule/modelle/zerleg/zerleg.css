@@ -1,0 +1,56 @@
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(../../fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+/* Alles unter .zl rechnet mit der Größe des Feldes, nicht des Fensters: So passt das Modell auch in ein Feld der Tafel. Leisten wie bei ../erde-mond. */
+.zl{position:relative;width:100%;height:100%;container-type:size;overflow:hidden;background:#0a1626;color:#fff;font:600 15px/1.35 Nunito,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.zl *{box-sizing:border-box}
+.zl canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-4px}
+.zl canvas:active{cursor:grabbing}
+.zl canvas.tippbar{cursor:pointer}
+.zl [hidden]{display:none!important}
+.zl-schilder{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.zl-oben{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;padding:10px 8px;pointer-events:none}
+.zl-ansicht{display:flex;pointer-events:auto}
+.zl button{font:inherit;color:#c3cfdf;border:0;background:none;cursor:pointer;min-height:44px;min-width:44px;border-radius:999px;padding:0 13px;white-space:nowrap;touch-action:manipulation;flex:none}
+.zl button:focus-visible,.zl input:focus-visible,.zl canvas:focus-visible{outline:3px solid #ffd84d;outline-offset:2px}
+.zl-ansicht button[aria-pressed=true]{color:#fff;font-weight:800;box-shadow:inset 0 -10px 0 -8px #fff;border-radius:0}
+.zl .z .v{fill:currentColor;stroke:none}
+.zl-schalter{position:absolute;right:max(6px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:grid;gap:4px}
+.zl-unten{position:absolute;left:0;right:0;bottom:0;padding:0 10px 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;justify-items:center;pointer-events:none}
+.zl-unten>*{pointer-events:auto}
+.zl-wert{font-size:16px;font-weight:800;text-align:center;pointer-events:none;text-shadow:0 0 4px #0a1626,0 1px 8px #0a1626}
+.zl-wert.gut{color:#7df0b5}.zl-wert.nein{color:#ffb3a8}
+.zl-regler{display:flex;align-items:center;gap:10px;width:min(380px,100%)}
+.zl-regler input{flex:1;min-width:0;height:44px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
+.zl-regler input::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:#ffffff4d}
+.zl-regler input::-moz-range-track{height:5px;border-radius:3px;background:#ffffff4d}
+.zl-regler input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10.5px;border-radius:50%;background:#fff;border:0}
+.zl-regler input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:0}
+.zl .zl-lauf{width:44px;height:44px;padding:0;background:#fff;color:#0b1018;display:grid;place-items:center}
+.zl-lade{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;pointer-events:none}
+.zl-tempo{position:absolute;left:12px;top:72px;font:13px/1.4 ui-monospace,monospace;background:#000a;padding:6px 8px;border-radius:6px;white-space:pre;pointer-events:none}
+@container (max-width:680px) and (min-height:481px){.zl-unten{padding-bottom:calc(36px + env(safe-area-inset-bottom))}}
+@container (max-width:400px){.zl-ansicht button{padding:0 9px}}
+/* Beim Drehen treten die Leisten zurück, wie bei ../erde-mond */
+.zl-oben,.zl-unten,.zl-schalter{transition:opacity .25s}
+.zl.dreht .zl-oben,.zl.dreht .zl-unten,.zl.dreht .zl-schalter{opacity:.2}
+.zl{background:radial-gradient(#12233a,#0a1626)}
+.zl-schilder span{position:absolute;left:0;top:0;white-space:nowrap;font-size:14px;font-weight:600;color:#fff;text-shadow:0 0 5px #0a1626,0 0 2px #0a1626}
+.zl-linien{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.zl-linien path{stroke:#ffffff80;stroke-width:1;fill:none}
+.zl-linien circle{fill:#fff}
+.zl-schalter button{padding:0;width:44px;height:44px;display:grid;place-items:center;border-radius:12px}
+.zl-schalter button[aria-pressed=true]{background:#fff;color:#0b1018}
+.zl .z{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.zl-info{position:absolute;inset:0;display:grid;place-items:center;padding:56px 60px 90px 16px;overflow:auto}
+.zl-info>div{max-width:440px;background:#0f2036f5;border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.5}
+.zl-info p{margin:0 0 8px}.zl-info p:last-child{margin:0;color:#c3cfdf;font-size:12.5px}
+.zl-info a{color:#9fc6ff}
+.zl-lade i{width:34px;height:34px;border-radius:50%;border:3px solid #ffffff30;border-top-color:#fff;animation:zl-rund 1s linear infinite}
+@keyframes zl-rund{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.zl-lade i{animation-duration:4s}}
+@container (max-width:680px){.zl-schilder span{font-size:12px;padding:0 4px;border-radius:6px;background:#0a162699}}
+@container (min-width:1500px) and (min-height:800px){.zl-schilder span{font-size:20px}.zl-schalter button{width:54px;height:54px}.zl .z{width:32px;height:32px}.zl-info>div{font-size:18px;max-width:600px}.zl-info p:last-child{font-size:15px}}
+.zl-schilder,.zl-linien{opacity:0}
+.zl.namen .zl-schilder,.zl.namen .zl-linien{opacity:1;transition:opacity .18s}
+/* schmal und hoch (Handy): die Schalter liegen als Reihe über dem Regler, dort stören sie nicht */
+@container (max-width:680px) and (min-height:481px){.zl-schalter{right:auto;left:50%;top:auto;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:14px}.zl-wert{position:absolute;left:0;right:0;bottom:calc(46px + env(safe-area-inset-bottom))}.zl-regler:not([hidden])~*,.zl-unten:has(.zl-regler:not([hidden])) .zl-wert{bottom:calc(140px + env(safe-area-inset-bottom))}.zl-info{padding:56px 12px 150px}}
