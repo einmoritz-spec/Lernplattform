@@ -32,7 +32,7 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
       for (const x of [null, 3, {}, { ansicht: "x", auf: "a", raus: 7, az: NaN, ho: 1e9, ab: -1, vx: "1" }, { raus: "toString __proto__" }]) await p.evaluate(x => modell.wieder(x), x); await ruhe(p); pruef("kaputter Stand stört nicht", await p.evaluate(() => Object.values(modell.lage()).every(v => typeof v !== "number" || Number.isFinite(v))));
       pruef("Bild fürs Arbeitsblatt", await p.evaluate(async () => { const f = await modell.foto(); return f.type === "image/jpeg" && f.size > 9000; }));
       await p.click('[data-s="info"]'); pruef("Quellen hinter dem i", /BodyParts3D[\s\S]*CC BY 4\.0[\s\S]*Human Reference Atlas/.test(await p.innerText(".zl-info"))); await p.mouse.click(5, 300); pruef("Tippen schließt sie", !await p.isVisible(".zl-info"));
-      const z = await p.evaluate(() => modell.bilder()); await p.waitForTimeout(500); pruef("im Stillstand wird nicht gezeichnet", await p.evaluate(() => modell.bilder()) === z);
+      await ruhe(p); const z = await p.evaluate(() => modell.bilder()); await p.waitForTimeout(500); pruef("im Stillstand wird nicht gezeichnet", await p.evaluate(() => modell.bilder()) === z);
       await p.evaluate(() => modell.weg()); pruef("weg() räumt auf", await p.locator(".zl").count() === 0); await p.context().close();
     },
     async spiele() {
