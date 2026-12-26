@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Bilder für das 3D-Modell „Erde und Mond“ (modelle/erde-mond/bilder) aus den Originalen der NASA rechnen.
-   python3 tools/modell_erde_mond.py <Ordner mit den Originalen>
+   python3 tools/modell_erde_mond.py <Ordner mit den Originalen> [--nur-sonne | --nur-kacheln]
 Quellen und Dateinamen: modelle/erde-mond/QUELLEN.md. Alle Bilder sind Weltkarten im Verhältnis 2:1, Länge 0 in der Mitte.
 Höhen werden zu zwei grauen Neigungsbildern (Ost, Nord; 128 = eben), damit das Gerät sie nicht ausrechnen muss."""
 import sys, os
@@ -61,4 +61,40 @@ def main(o):
     sichern(Image.fromarray((m @ np.array([.3, .59, .11], np.float32)).clip(0, 255).astype(np.uint8)), "mond-tag", ("1k", "2k", "4k", "8k"), 82)
     neigung(tif(da("ldem_16.tif")) * 1000, "mond", 1737400, 1.5)   # Kilometer über 1737,4 km
 
-if __name__ == "__main__": main(sys.argv[1])
+def sonne(o):
+    print("Sonne"); os.makedirs(ZIEL, exist_ok=True)
+    # Die Farbe der Aufnahme ist ohnehin gewählt (ultraviolettes Licht): nur Helligkeit sichern, das Modell färbt selbst
+    a = np.asarray(Image.open(os.path.join(o, "sonne.jpg")).convert("RGB")).astype(np.float32)
+    l = a[..., 0] * .2 + a[..., 1] * .5 + a[..., 2] * .3; u, v = np.percentile(l, (.5, 99.8))
+    sichern(Image.fromarray(((l - u) / (v - u) * 255).clip(0, 255).astype(np.uint8)), "sonne", ("1k", "2k", "4k"), 82)
+    # Foto der verdeckten Sonne: auf die schwarze Mondscheibe zentrieren, sie hat danach 1/4 der Bildbreite als Radius
+    f = Image.open(os.path.join(o, "finsternis.jpg")).convert("L"); d = np.asarray(f).astype(np.float32); h, b = d.shape
+    kante = []
+    for w in np.linspace(0, 2 * np.pi, 180, endpoint=False):
+        x0, y0 = b * .496, h * .508
+        for r in range(150, 600):
+            if d[int(y0 + r * np.sin(w)), int(x0 + r * np.cos(w))] > 90: kante.append((x0 + r * np.cos(w), y0 + r * np.sin(w))); break
+    k = np.array(kante); A = np.c_[2 * k, np.ones(len(k))]; x, y, c = np.linalg.lstsq(A, (k ** 2).sum(1), rcond=None)[0]; r = (c + x * x + y * y) ** .5
+    print(f"  Mondscheibe im Foto: Mitte {x:.0f}/{y:.0f}, Radius {r:.0f}")
+    Image.open(os.path.join(o, "finsternis.jpg")).convert("RGB").crop((int(x - 2 * r), int(y - 2 * r), int(x + 2 * r), int(y + 2 * r))).resize((640, 640), Image.LANCZOS).save(os.path.join(ZIEL, "finsternis.webp"), quality=84)
+
+def kachel(a):
+    """Eine der acht 500-Meter-Karten (90 x 90 Grad) in scharfe Kacheln zu 2048 Punkten schneiden: Stufe 16 (8 x 4 Kacheln), Stufe 32 (16 x 8)"""
+    o, sp, ze = a; q = Image.open(os.path.join(o, f"f{'ABCD'[sp]}{ze + 1}.jpg")).convert("RGB"); summe = 0
+    for stufe, n in ((32, 4), (16, 2)):
+        q = q.resize((2048 * n, 2048 * n), Image.LANCZOS)
+        for y in range(n):
+            for x in range(n):
+                p = os.path.join(ZIEL, "scharf", f"{stufe}-{sp * n + x}-{ze * n + y}.webp"); q.crop((x * 2048, y * 2048, (x + 1) * 2048, (y + 1) * 2048)).save(p, quality=76, method=4); summe += os.path.getsize(p)
+    return summe
+
+def kacheln(o):
+    from multiprocessing import Pool
+    os.makedirs(os.path.join(ZIEL, "scharf"), exist_ok=True)
+    with Pool(2) as p: print("Kacheln:", sum(p.map(kachel, [(o, s, z) for s in range(4) for z in range(2)], 1)) // 2 ** 20, "MB")
+
+if __name__ == "__main__":
+    teil = [a for a in sys.argv if a.startswith("--nur-")]
+    if not teil: main(sys.argv[1])
+    if not teil or "--nur-sonne" in teil: sonne(sys.argv[1])
+    if not teil or "--nur-kacheln" in teil: kacheln(sys.argv[1])
