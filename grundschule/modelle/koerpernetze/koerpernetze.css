@@ -27,6 +27,7 @@
 .kn-unten{position:absolute;left:0;right:0;bottom:0;padding:0 10px 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;justify-items:center;pointer-events:none}
 .kn-unten>*{pointer-events:auto}
 .kn-wert{font-size:16px;font-weight:800;text-align:center;pointer-events:none;text-shadow:0 0 4px #0a1626,0 1px 8px #0a1626}
+.kn-klein{font-size:14px;color:#c3cfdf;pointer-events:none!important;text-shadow:0 0 4px #0a1626,0 1px 8px #0a1626}
 .kn-wert.gut{color:#7df0b5}.kn-wert.nein{color:#ffb3a8}
 .kn-regler{display:flex;align-items:center;gap:10px;width:min(380px,100%)}
 .kn-regler input{flex:1;min-width:0;height:44px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
@@ -44,10 +45,8 @@
 @container (max-width:680px){.kn-wahl{width:100%}.kn-wahl::before,.kn-wahl::after{content:"";margin:auto}}
 @container (max-width:680px) and (min-height:481px){.kn-unten{padding-bottom:calc(36px + env(safe-area-inset-bottom))}}
 @container (max-width:400px){.kn-ansicht button{padding:0 9px}}
-@container (max-height:480px) and (min-width:700px){.kn-unten{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.kn-wert{grid-column:1/-1}.kn-wahl:only-child,.kn-regler[hidden]+.kn-wahl{grid-column:1/-1}}
+@container (max-height:480px) and (min-width:700px){.kn-unten{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.kn-wert,.kn-klein{grid-column:1/-1}.kn-wahl:only-child,.kn-regler[hidden]+.kn-wahl{grid-column:1/-1}}
 @container (min-width:1500px) and (min-height:800px){.kn{font-size:18px}.kn-wert{font-size:21px}.kn button{min-height:54px;min-width:54px}.kn-regler{width:520px}.kn .bild,.kn .kn-lauf{width:54px;height:54px}.kn .bild svg{width:40px;height:40px}.kn .z,.kn .bild .z{width:32px;height:32px}}
 /* Beim Drehen treten die Leisten zurück, wie bei ../erde-mond */
 .kn-oben,.kn-unten,.kn-schalter{transition:opacity .25s}
 .kn.dreht .kn-oben,.kn.dreht .kn-unten,.kn.dreht .kn-schalter{opacity:.2}
-/* Tafel am Handy: oben links liegt dort schon der Knopf der Karte */
-@container (max-width:520px) and (min-height:481px){.kw-mo .kn-oben{padding-top:46px}}

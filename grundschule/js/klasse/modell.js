@@ -20,9 +20,10 @@
       const mein = nrLauf, zumThema = LPPruefen.adresse(e.quelle) && /^#\/thema\//.test(e.quelle);
       el.innerHTML = `<div class="kw-mo"><div class="kw-mo-feld kw-stift-ziel"></div><div class="kw-mo-kn">
           ${l.length > 1 && !ctx?.eingebettet ? `<button data-t="wahl" data-tip="Anderes Modell" aria-label="Anderes Modell">${ic("M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z")}</button>` : ""}
+          <button data-t="teilen" data-tip="Teilen" aria-label="Teilen">${ic("M18 7.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM18 21.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4")}</button>
           ${zumThema ? `<a href="${esc(e.quelle)}" data-tip="Zum Thema" aria-label="Zum Thema">${ic("M14 4h6v6M20 4l-9 9M18 14v5H5V6h5")}</a>` : ""}</div></div>`;
       const feld = $(".kw-mo-feld", el), w = $(".kw-mo", el);
-      w.addEventListener("click", ev => { if (ev.target.closest('[data-t="wahl"]')) { E().modell = ""; speichern(); wahl(); } });
+      w.addEventListener("click", ev => { if (ev.target.closest('[data-t="wahl"]')) { E().modell = ""; speichern(); wahl(); } if (ev.target.closest('[data-t="teilen"]')) M().teilen(m, lauf); });
       try {
         const x = await M().starte(feld, m, { stand: e.stand,
           beiRege: () => w.classList.add("laeuft"),

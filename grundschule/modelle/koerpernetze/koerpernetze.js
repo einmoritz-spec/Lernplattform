@@ -77,15 +77,18 @@ function mantel(m) {
   g.biege(0); return g;
 }
 
+/* Teile, die sich einzeln teilen lassen: nur → [Ansicht, Rätsel]. Dann fehlt alles, womit man woandershin käme (js/modelle.js, aufgaben) */
+const NUR = { koerper: ["koerper"], netze: ["netze"], finden: ["bauen"], wuerfel: ["raetsel", "wuerfel"], gegen: ["raetsel", "gegen"], raten: ["raetsel", "koerper"] };
 /* stand, beiRege, beiRuhe, lage, foto, halt: für Tafel und Mediathek, siehe js/modelle.js */
-export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null, beiRuhe = null } = {}) {
-  const el = document.createElement("div"); el.className = "kn";
+export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null, beiRuhe = null, nur = "" } = {}) {
+  const allein = Object.hasOwn(NUR, nur) ? NUR[nur] : null, el = document.createElement("div"); el.className = "kn";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Körpernetz zum Falten. Pfeiltasten drehen, Leertaste faltet."></canvas><div class="kn-schilder" aria-hidden="true"></div>
     <div class="kn-oben"><div class="kn-ansicht" role="group" aria-label="Ansicht">${ANSICHT.map(([k, t]) => `<button data-a="${k}">${t}</button>`).join("")}</div></div>
     <div class="kn-schalter"></div>
-    <div class="kn-unten"><div class="kn-wert" aria-live="polite"></div>
+    <div class="kn-unten"><div class="kn-wert" aria-live="polite"></div><div class="kn-klein" hidden>Der Rahmen bleibt am Boden</div>
       <div class="kn-regler"><button class="kn-lauf"></button><input type="range" min="0" max="1" step="any" value="0" aria-label="Falten"></div>
       <div class="kn-wahl"></div></div><div class="kn-lade" hidden></div>`;
+  if (allein) el.querySelector(".kn-oben").hidden = true;
   feld.append(el);
   const $ = s => el.querySelector(s), lw = $("canvas"), schilder = $(".kn-schilder"), lade = $(".kn-lade"), regler = $("input"), wahl = $(".kn-wahl"), wert = $(".kn-wert");
   const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -112,7 +115,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   /* feine Papierkörnung */
   let z0 = 11; const wuerfeln = () => (z0 = (z0 * 16807) % 2147483647) / 2147483647, korn = new Uint8Array(128 * 128 * 4); for (let i = 0; i < korn.length; i += 4) { korn[i] = korn[i + 1] = korn[i + 2] = 110 + wuerfeln() * 90; korn[i + 3] = 255; }
   const papier = merke(new T.DataTexture(korn, 128, 128)); papier.wrapS = papier.wrapT = T.RepeatWrapping; papier.magFilter = T.LinearFilter; papier.minFilter = T.LinearMipmapLinearFilter; papier.generateMipmaps = true; papier.needsUpdate = true;
-  const strich = merke(new T.LineBasicMaterial({ color: 0x0a1626, transparent: true, opacity: .3 })), schwarz = merke(new T.MeshStandardMaterial({ color: 0x1a2233, roughness: .6 }));
+  const strich = merke(new T.LineBasicMaterial({ color: 0x0a1626, transparent: true, opacity: .3 })), schwarz = merke(new T.MeshStandardMaterial({ color: 0x1a2233, roughness: .6 })), rahmen = merke(new T.MeshStandardMaterial({ color: 0x0d1830, roughness: .6 }));
   const lueckenstrich = merke(new T.LineBasicMaterial({ color: 0xffd84d }));
   const platz = merke(new T.MeshBasicMaterial({ transparent: true, depthWrite: false, map: leinwand(128, 128, x => { x.strokeStyle = "#fff"; x.lineWidth = 5; x.setLineDash([14, 10]); x.beginPath(); x.roundRect(8, 8, 112, 112, 14); x.stroke(); x.setLineDash([]); x.lineWidth = 9; x.lineCap = "round"; x.beginPath(); x.moveTo(64, 44); x.lineTo(64, 84); x.moveTo(44, 64); x.lineTo(84, 64); x.stroke(); }), opacity: .62 })), platzForm = merke(new T.PlaneGeometry(.94, .94));
   const sternBild = leinwand(256, 256, x => { x.fillStyle = "#1a2233"; x.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 48 : 112, a = i * Math.PI / 5 - Math.PI / 2; x.lineTo(128 + Math.cos(a) * r, 132 + Math.sin(a) * r); } x.fill(); });
@@ -149,6 +152,8 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
       if (x.F?.doppelt && x.rot) c = ROT;
       x.m.material.color.setHex(c); x.m.material.emissive.setHex(x.F?.doppelt && x.rot ? 0x5a0000 : 0);
       const auf = (form, stoff, eigen) => { const o = new T.Mesh(form, stoff); o.receiveShadow = true; o.userData = { auf: true, form: eigen, stoff: eigen && stoff !== schwarz }; x.m.add(o); return o; };
+      /* Rahmen um die Fläche, die beim Falten liegen bleibt (Wunsch von Moritz, 26.12.2026). Zylinder und Kegel rollen, dort liegt keine */
+      if (x === boden() && (g || Z.ansicht === "bauen")) { const n = x.F.p.length, ring = v => { const s = einruecken(v, v.map(() => .1)); return v.map((_, e) => [v[e], v[(e + 1) % n], s[(e + 1) % n], s[e]]); }, u = ring(x.F.p), o = ring(einruecken(x.F.p, x.w)); auf(auflage(u.map((p, i) => ({ p, q: o[i] }))), rahmen, true).userData.stoff = false; }
       if (farbe === "augen" && x.F.auge) auf(auflage(AUGEN[x.F.auge].map(([a, b]) => ({ p: rund(x.mitte[0] + a * .25, x.mitte[1] + b * .25, .095) }))), schwarz, true);
       if (farbe === "kanten") N.paare.forEach((paar, k) => { for (const [i, e] of paar) if (i === x.i) {
         const n = x.F.p.length, q = einruecken(x.F.p, x.w), b = x.F.p.map((_, j) => j === e ? .15 : 0), streif = v => { const s = einruecken(v, b); return [v[e], v[(e + 1) % n], s[(e + 1) % n], s[e]]; };
@@ -157,6 +162,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
     }
     neu();
   }
+  const boden = () => N?.rund ? null : teile.find(x => !x.achse);
   const farben = () => N?.art === "wuerfel" ? (Z.ansicht === "bauen" && !(N.faltung.gut) ? [["bunt", "Bunt"]] : [["bunt", "Bunt"], ["gegen", "Gegenüberliegende Flächen"], ["kanten", "Welche Kanten treffen sich?"], ["augen", "Spielwürfel"]]) : Z.koerper === "quader" ? [["bunt", "Bunt"], ["gegen", "Gegenüberliegende Flächen"], ["kanten", "Welche Kanten treffen sich?"]] : N?.rund ? [["bunt", "Bunt"]] : [["bunt", "Bunt"], ["kanten", "Welche Kanten treffen sich?"]];
   const anteil = () => teile.length ? teile.filter(x => x.rund || x.achse).reduce((s, x, _, l) => s + x.t / l.length, 0) : 0;
   function stelle() {
@@ -184,8 +190,8 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
 
   /* ---------- Ansichten ---------- */
   let zellen = [[0, 0]]; const gefunden = new Map(); let frisch = null, A = null, spruch = null;
-  const melden = () => { const [t, art = ""] = spruch || [standard()]; wert.className = "kn-wert " + art; wert.hidden = !t; if (wert.textContent !== t) wert.textContent = t; messeRand(); };
-  const standard = () => Z.ansicht === "koerper" ? KOERPER[Z.koerper].name + (Z.namen ? `: ${KOERPER[Z.koerper].zahlen}` : "") : Z.ansicht === "raetsel" ? { wuerfel: "Wird das ein Würfel?", gegen: "Was liegt gegenüber vom Stern?", koerper: "Welcher Körper wird das?" }[Z.raetsel] : "";
+  const melden = () => { const [t, art = ""] = spruch || [standard()]; wert.className = "kn-wert " + art; wert.hidden = !t; if (wert.textContent !== t) wert.textContent = t; $(".kn-klein").hidden = !boden() || !(Z.ansicht === "raetsel" ? !A?.fertig : Z.ansicht === "bauen" && !spruch); messeRand(); };
+  const standard = () => Z.ansicht === "koerper" ? KOERPER[Z.koerper].name + (Z.namen ? `: ${KOERPER[Z.koerper].zahlen}` : "") : Z.ansicht === "raetsel" ? { wuerfel: "Wird das ein Würfel?", gegen: "Was liegt gegenüber vom Stern?", koerper: "Welcher Körper wird das?" }[Z.raetsel] : allein ? gefunden.size === 11 ? "Alle 11 Würfelnetze gefunden!" : gefunden.size ? `${gefunden.size} von 11 Würfelnetzen gefunden` : "Finde alle 11 Würfelnetze" : "";
   /* Was nach dem Falten eines selbst gebauten Netzes oder im Rätsel dasteht */
   const warum = () => N.faltung.block ? "Vier Quadrate im Block" : N.faltung.doppelt.length === 1 ? "Zwei Flächen übereinander" : "Flächen übereinander";
   function ergebnis() {
@@ -236,7 +242,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   }
   function schalte() {
     const a = Z.ansicht, f = farben().slice(1);
-    $(".kn-schalter").innerHTML = a === "raetsel" ? RAETSEL.map(([k, t]) => bild(`data-r="${k}"`, "r-" + k, t, Z.raetsel === k)).join("")
+    $(".kn-schalter").innerHTML = a === "raetsel" ? allein ? "" : RAETSEL.map(([k, t]) => bild(`data-r="${k}"`, "r-" + k, t, Z.raetsel === k)).join("")
       : f.map(([k, t]) => bild(`data-f="${k}"`, k, t, Z.farbe === k)).join("") + (a === "koerper" ? bild('data-s="namen"', "namen", "Namen der Flächen", Z.namen) : "") + bild('data-s="oben"', "oben", "Von oben", Z.oben) + (a === "bauen" && zellen.length > 1 ? bild('data-s="leer"', "leer", "Neu anfangen") : "");
   }
   function leiste() { el.querySelectorAll("[data-a]").forEach(b => b.setAttribute("aria-pressed", b.dataset.a === Z.ansicht)); waehle(); schalte(); zeigeRegler(); melden(); messeRand(); }
@@ -356,13 +362,14 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
     flug = null; B = ziel(); if (zahl(l.az, -1e6, 1e6)) B.az = l.az; if (zahl(l.ho, -90, 90)) B.ho = l.ho; if (zahl(l.ab, .01, 10)) B.ab = l.ab; neu();
   }
   const aufnahme = () => { setzeDichte(voll); stelle(); blick(); szene.updateMatrixWorld(); R.render(szene, kam); return new Promise((ok, nein) => lw.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92)); };
-  const messeRand = () => { rand.o = $(".kn-oben").offsetHeight * .85; rand.u = $(".kn-unten").offsetHeight - 10; rand.r = W < 700 ? 34 : 60; neu(); };
+  const messeRand = () => { rand.o = $(".kn-oben").offsetHeight * .85 || 14; rand.u = $(".kn-unten").offsetHeight - 10; rand.r = W < 700 ? 34 : 60; neu(); };
   let mess = null; function messung(dt, rege) { if (!mess) { mess = document.createElement("div"); mess.className = "kn-tempo"; el.append(mess); } mess.textContent = `${rege ? Math.round(1000 / (glatt || dt)) + " Bilder/s" : "steht still"}\nAuflösung ${Math.round(gesetzt * W)}×${Math.round(gesetzt * H)} (${Math.round(gesetzt / voll * 100)} %)`; }
   const ro = new ResizeObserver(() => { W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); voll = Math.min(devicePixelRatio || 1, 2, Math.sqrt(5.5e6 / (W * H))); dichte = Math.min(dichte === 1 ? voll : dichte, voll); gesetzt = 0; messeRand(); });
   ro.observe(el);
-  zeige("koerper"); if (stand) wieder(stand);
+  if (allein) { if (allein[1]) Z.raetsel = allein[1]; zeige(allein[0]); B = ziel(); flug = null; } else { zeige("koerper"); if (stand) wieder(stand); }
 
-  return { el, Z, lage, wieder, foto: aufnahme, halt: halte, zeige, ganz, bilder: () => bilder, ruht: () => !id, teile: () => teile, gefunden, raetsel: () => A,
+  const aufgabe = () => Object.keys(NUR).find(k => (NUR[k][0] === "bauen" || NUR[k][0] === "raetsel") && NUR[k][0] === Z.ansicht && (!NUR[k][1] || NUR[k][1] === Z.raetsel)) || "";
+  return { el, Z, lage, aufgabe, wieder, foto: aufnahme, halt: halte, zeige, ganz, bilder: () => bilder, ruht: () => !id, teile: () => teile, gefunden, raetsel: () => A,
     setze: o => { Object.assign(Z, o); zeige(Z.ansicht); if ("oben" in o) Z.oben = o.oben; B = ziel(); flug = null; sicht = null; schalte(); neu(); },
     lege: z => { zellen = z.map(c => [...c]); baue(); }, blick: b => { flug = null; Object.assign(B, b); neu(); }, falte: t => { halte(); teile.forEach(x => { x.t = t; }); zeigeRegler(); neu(); },
     ort: i => { stelle(); szene.updateMatrixWorld(); const x = teile[i]; v1.set(x.mitte[0], DICK, x.mitte[1]).applyMatrix4(x.m.matrixWorld).project(kam); return [(v1.x + 1) / 2 * W, (1 - v1.y) / 2 * H]; },
