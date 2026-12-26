@@ -225,6 +225,9 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 /* Werkzeuge */
 #werkzeuge{display:grid;grid-template-columns:repeat(auto-fit,minmax(540px,1fr));gap:16px;align-items:start}
 #werkzeuge .werkzeug{margin:0}
+/* Rechentrainer über die ganze Breite; steht daneben nur ein anderes Werkzeug, nimmt es die Breite auch */
+#werkzeuge{grid-auto-flow:dense}
+#werkzeuge .wz-breit,#werkzeuge:has(.wz-breit)>:not(.wz-breit):nth-child(1 of :not(.wz-breit)):nth-last-child(1 of :not(.wz-breit)){grid-column:1/-1}
 .werkzeug{background:var(--karte);border-radius:16px;box-shadow:var(--schatten);padding:18px 20px;margin-bottom:16px}
 .werkzeug h3{margin:0 0 12px;font-size:16px;font-weight:800;display:flex;align-items:center;gap:10px}
 .werkzeug h3 .rechts{margin-left:auto;display:flex;gap:6px}
@@ -243,10 +246,14 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 .zf i{width:38px;height:38px;border-radius:50%;border:2px dashed #cfcac0;cursor:pointer}
 .zf i.r{background:#e2513b;border:0}.zf i.b{background:#2d6cdf;border:0}
 .zf i:nth-child(5n){margin-right:8px}
-.swt{border-collapse:collapse;font:800 22px Nunito}
-.swt th{font-size:14px;color:var(--grau);padding:6px 14px;border-bottom:2px solid var(--tinte)}
-.swt td{text-align:center;padding:8px 14px;border-left:1px solid var(--linie)}
-.swt td:first-child{border-left:0}
+/* Farben je Stelle wie im 3D-Modell „Stellenwerte“ und im Baustein Würfelmaterial */
+.swt{border-collapse:separate;border-spacing:3px 0;margin:0 -3px;table-layout:fixed;width:100%;max-width:640px;font:800 26px Nunito}
+:is(.swt,.swt-summe) .sE{--s:#1f7f42}:is(.swt,.swt-summe) .sZ{--s:#1f57b8}:is(.swt,.swt-summe) .sH{--s:#b32c25}:is(.swt,.swt-summe) .sT{--s:#14612f}:is(.swt,.swt-summe) .sZT{--s:#173d8f}:is(.swt,.swt-summe) .sHT{--s:#8a1d19}:is(.swt,.swt-summe) .sM{--s:#0f4a27}
+.swt th,.swt td,.swt-summe b{--s-t:var(--s)}
+.swt th{font-size:15px;color:#fff;background:var(--s);padding:6px 0;border-radius:9px 9px 0 0;text-align:center}
+.swt td{text-align:center;height:52px;padding:0;color:var(--s-t);background:color-mix(in srgb,var(--s) 13%,var(--karte));border-radius:0 0 9px 9px}
+.swt-summe{margin:12px 0 0;color:var(--grau);font-size:17px}
+.swt-summe b{font-weight:800;color:var(--s-t);white-space:nowrap}
 .uhr-wrap{display:flex;gap:28px;align-items:center}
 .uhr-wrap svg{width:220px;height:220px}
 .digital{font:800 40px Nunito;letter-spacing:.04em;background:#1e2633;color:#7ef0a8;padding:6px 18px;border-radius:12px;min-width:150px;text-align:center}

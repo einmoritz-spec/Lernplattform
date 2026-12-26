@@ -51,26 +51,32 @@ const GEN_NAME = { plus10: "Plus bis 10", plus20: "Plus bis 20", minus20: "Minus
 
 function rechnen(box, typ) {
   const [d, inh] = rahmen(box, "Rechentrainer: " + (GEN_NAME[typ] || typ), neuKnopf);
+  d.classList.add("wz-breit");
+  let bedarf = 0, breit = 80;   // bedarf: Breite einer Aufgabe samt Feld
+  /* so viele Spalten wie passen, aber nur volle Reihen (12 Aufgaben: 6, 4, 3, 2 oder 1) */
+  const spalten = () => {
+    const rl = inh.querySelector(".rechen-liste"), n = rl.children.length;
+    if (!rl.clientWidth) return;   // Reiter noch zu: gemessen wird, sobald er aufgeht
+    if (!bedarf) {
+      rl.style.setProperty("--l", "auto");
+      const max = Math.max(...[...rl.querySelectorAll("span")].map(x => x.scrollWidth));
+      rl.style.setProperty("--l", max + "px"); bedarf = max + breit + 8;
+    }
+    let k = Math.max(1, Math.min(n, Math.floor((rl.clientWidth + 24) / (bedarf + 24))));
+    while (n % k) k--;
+    rl.style.gridTemplateColumns = `repeat(${k},minmax(0,1fr))`;
+  };
   const fuelle = () => {
     const zahl = typ.startsWith("schriftlich") || typ === "runden" ? 6 : 12;
     const liste = Array.from({ length: zahl }, () => GENERATOREN[typ]());
-    const breit = Math.max(...liste.map(([, l]) => String(l).length)) > 4 ? 120 : 80;
+    breit = Math.max(...liste.map(([, l]) => String(l).length)) > 4 ? 120 : 80;
     inh.innerHTML = `<div class="rechen-liste">${liste.map(([a, l]) =>
       `<div><span>${a} =</span><input class="wz-eingabe" style="width:${breit}px" data-l="${l}"></div>`).join("")}</div>`;
-    const zeichen = Math.max(...liste.map(([a]) => String(a).length)) + 2;
-    const rl = inh.querySelector(".rechen-liste");
-    rl.style.setProperty("--l", Math.round((zeichen - 1) * 0.9) + "ch");
-    rl.style.gridTemplateColumns = `repeat(auto-fill,minmax(calc(${Math.round((zeichen - 1) * 0.9)}ch + ${breit + 24}px),1fr))`;
-    const messen = () => {
-      const max = Math.max(...[...rl.querySelectorAll("span")].map(x => x.scrollWidth));
-      if (!max) return;
-      rl.style.setProperty("--l", max + "px");
-      rl.style.gridTemplateColumns = `repeat(auto-fill,minmax(${max + breit + 30}px,1fr))`;
-    };
-    (document.fonts ? document.fonts.ready : Promise.resolve()).then(messen);
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { bedarf = 0; spalten(); });
     inh.querySelectorAll("input").forEach(i => pruefFeld(i, v => v.replace(/\s/g, "").toLowerCase() === i.dataset.l.replace(/\s/g, "").toLowerCase()));
   };
   d.querySelector("[data-neu]").onclick = fuelle; fuelle();
+  if (window.ResizeObserver) new ResizeObserver(spalten).observe(d);
 }
 
 /* ---------- Zwanzigerfeld ---------- */
@@ -103,12 +109,12 @@ function stellenwerttafel(box) {
   const zeig = n => {
     const s = String(n).padStart(7, " ");
     inh.innerHTML = `<div class="wz-zeile" style="margin-bottom:12px"><input class="wz-eingabe" style="width:160px" value="${n}" data-zahl></div>
-      <table class="swt"><tr>${st.map(x => `<th>${x}</th>`).join("")}</tr><tr>${[...s].map(c => `<td>${c.trim()}</td>`).join("")}</tr></table>
-      <p style="margin:10px 0 0;color:var(--grau)">${zerlegung(n)}</p>`;
+      <table class="swt"><tr>${st.map(x => `<th class="s${x}">${x}</th>`).join("")}</tr><tr>${[...s].map((c, i) => `<td class="s${st[i]}">${c.trim()}</td>`).join("")}</tr></table>
+      <p class="swt-summe">${zerlegung(n)}</p>`;
     const i = inh.querySelector("[data-zahl]");
     i.oninput = () => { const v = parseInt(i.value.replace(/\D/g, "") || "0", 10); if (v <= 9999999) { zeig(v); const j = inh.querySelector("[data-zahl]"); j.focus(); j.setSelectionRange(99, 99); } };
   };
-  const zerlegung = n => { const t = [], s = String(n); [...s].forEach((c, i) => { if (c !== "0") t.push(c + "0".repeat(s.length - 1 - i)); }); return t.length > 1 ? tausender(n) + " = " + t.map(x => tausender(+x)).join(" + ") : ""; };
+  const zerlegung = n => { const t = [], s = String(n); [...s].forEach((c, i) => { if (c !== "0") t.push([c + "0".repeat(s.length - 1 - i), st[st.length - s.length + i]]); }); return t.length > 1 ? tausender(n) + " = " + t.map(([x, k]) => `<b class="s${k}">${tausender(+x)}</b>`).join(" + ") : ""; };
   d.querySelector("[data-neu]").onclick = () => zeig(zufall(100, 999999));
   zeig(zufall(1000, 99999));
 }
@@ -154,13 +160,13 @@ function zahlenmauer(box, groesse = 4) {
 
 /* ---------- Zahlenstrahl ---------- */
 function zahlenstrahl(box, bis = 100) {
-  const [d, inh] = rahmen(box, "Zahlenstrahl", `<select class="knopf" data-b><option value="20">bis 20</option><option value="100" ${bis === 100 ? "selected" : ""}>bis 100</option><option value="1000">bis 1000</option></select>` + neuKnopf);
+  const [d, inh] = rahmen(box, "Zahlenstrahl", `<select class="knopf" data-b>${[20, 100, 1000].map(n => `<option value="${n}"${n === bis ? " selected" : ""}>bis ${n}</option>`).join("")}</select>` + neuKnopf);
   const baue = () => {
-    const b = +d.querySelector("[data-b]").value, schritt = b / 20, x = zufall(1, 19) * schritt + (b === 20 ? 0 : zufall(0, 1) * schritt / 2);
+    const b = +d.querySelector("[data-b]").value, teil = b === 20 ? 1 : b / 100, x = zufall(1, b / teil - 1) * teil;   // der Pfeil steht immer auf einem Strich
     const w = 760, px = v => 20 + v / b * (w - 40);
     let s = "";
-    for (let v = 0; v <= b; v += b / 100 * (b === 20 ? 5 : 1)) { const gross = v % (b / 10) === 0, mittel = v % (b / 20) === 0; s += `<line x1="${px(v)}" x2="${px(v)}" y1="${gross ? 30 : mittel ? 36 : 40}" y2="54" stroke="#1e2633" stroke-width="${gross ? 2 : 1}"/>${gross ? `<text x="${px(v)}" y="76" text-anchor="middle" font-size="14" font-weight="800" fill="#1e2633" stroke="none">${v}</text>` : ""}`; }
-    inh.innerHTML = `<svg viewBox="0 0 ${w} 110" style="width:100%;max-width:${w}px"><line x1="20" x2="${w - 14}" y1="54" y2="54" stroke="#1e2633" stroke-width="2"/>${s}
+    for (let v = 0; v <= b; v += b / 100 * (b === 20 ? 5 : 1)) { const gross = v % (b / 10) === 0, mittel = v % (b / 20) === 0; s += `<line x1="${px(v)}" x2="${px(v)}" y1="${gross ? 30 : mittel ? 36 : 40}" y2="54" stroke="var(--tinte)" stroke-width="${gross ? 2 : 1}"/>${gross ? `<text x="${px(v)}" y="76" text-anchor="middle" font-size="14" font-weight="800" fill="var(--tinte)" stroke="none">${v}</text>` : ""}`; }
+    inh.innerHTML = `<svg viewBox="0 0 ${w} 110" style="width:100%;max-width:${w}px"><line x1="20" x2="${w - 14}" y1="54" y2="54" stroke="var(--tinte)" stroke-width="2"/>${s}
       <path d="M${px(x)} 26 l-8 -14 h16z" fill="#e2513b" stroke="none"/></svg>
       <div class="wz-zeile">Welche Zahl zeigt der Pfeil? <input class="wz-eingabe" data-l="${x}"></div>`;
     pruefFeld(inh.querySelector("input"), String(x));
@@ -241,8 +247,9 @@ function abc(box) {
 }
 
 /* ================= Werken ================= */
-const INK = "#1e2633";
-const svgEl = (w, h, inhalt, stil = "") => `<svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:${w * 1.6}px;display:block;fill:#1e2633;stroke:none;stroke-width:0;${stil}" stroke-linecap="round" stroke-linejoin="round">${inhalt}</svg>`;
+/* INK: Linien auf hellen Teilen, bleibt immer dunkel. LINIE und GRUND: direkt auf der Karte, wechseln im dunklen Modus mit. */
+const INK = "#1e2633", LINIE = "var(--tinte)", GRUND = "var(--karte)";
+const svgEl = (w, h, inhalt, stil = "") => `<svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:${w * 1.6}px;display:block;fill:var(--tinte);stroke:none;stroke-width:0;${stil}" stroke-linecap="round" stroke-linejoin="round">${inhalt}</svg>`;
 
 /* ---------- Methodische Reihe ordnen ---------- */
 const REIHEN = {
@@ -284,7 +291,7 @@ function massstab(box) {
     for (let i = 0; i <= 120; i++) {
       const h = i % 10 === 0 ? 22 : i % 5 === 0 ? 15 : 9, x = x0 + i * px;
       striche += `<line x1="${x}" y1="30" x2="${x}" y2="${30 + h}" stroke="${INK}" stroke-width="${i % 10 ? .8 : 1.4}"/>`;
-      if (i % 10 === 0) striche += `<text x="${x + (i ? 0 : 4)}" y="72" font-size="11" font-weight="800" text-anchor="middle" font-family="Nunito" fill="${INK}">${i / 10}</text>`;
+      if (i % 10 === 0) striche += `<text x="${x + (i === 0 ? 6 : i === 120 ? -9 : 0)}" y="72" font-size="11" font-weight="800" text-anchor="middle" font-family="Nunito" fill="${INK}">${i / 10}</text>`;
     }
     const xm = x0 + wert * px;
     inh.innerHTML = svgEl(420, 120, `<rect x="0" y="86" width="420" height="30" fill="#d9a66b" stroke="${INK}" stroke-width="2" rx="3"/>
@@ -303,27 +310,27 @@ function stromkreis(box) {
   const [d, inh] = rahmen(box, "Stromkreis-Baukasten", '<button class="knopf" data-art>Reihe / parallel</button>');
   let parallel = false, schalter = [true, true], lueckeA = "kabel", lueckeB = "kabel";
   const lampe = (x, y, an, hell = 1) => `${an ? `<circle cx="${x}" cy="${y}" r="${16 + 8 * hell}" fill="#ffe27a" opacity="${.35 + .4 * hell}"/>` : ""}<circle cx="${x}" cy="${y}" r="13" fill="${an ? "#fff3b0" : "#fff"}" stroke="${INK}" stroke-width="2.4"/><path d="M${x - 9} ${y - 9} L${x + 9} ${y + 9} M${x - 9} ${y + 9} L${x + 9} ${y - 9}" stroke="${INK}" stroke-width="2.2"/>`;
-  const batt = (x, y) => `<path d="M${x} ${y - 30} V${y - 10} M${x - 16} ${y - 10} H${x + 16} M${x - 9} ${y + 2} H${x + 9} M${x} ${y + 2} V${y + 30}" stroke="${INK}" stroke-width="2.4" fill="none"/><path d="M${x - 9} ${y + 2} H${x + 9}" stroke="${INK}" stroke-width="6"/><text x="${x + 20}" y="${y - 12}" font-size="14" font-weight="800" font-family="Nunito">+</text>`;
-  const schalt = (x, y, zu, i) => `<g data-s="${i}" style="cursor:pointer"><rect x="${x - 24}" y="${y - 22}" width="48" height="36" fill="transparent"/><circle cx="${x - 16}" cy="${y}" r="3.4" fill="${INK}"/><circle cx="${x + 16}" cy="${y}" r="3.4" fill="${INK}"/><line x1="${x - 16}" y1="${y}" x2="${zu ? x + 16 : x + 12}" y2="${zu ? y : y - 16}" stroke="${INK}" stroke-width="2.6"/></g>`;
-  const luecke = (x, y, t) => TEILE[t][1] && t !== "luecke" && t !== "kabel" ? `<rect x="${x - 22}" y="${y - 8}" width="44" height="16" rx="4" fill="${t === "muenze" ? "#e8b84a" : t === "alu" ? "#dfe5ea" : "#c4ccd4"}" stroke="${INK}" stroke-width="1.6"/>`
-    : t === "kabel" ? `<line x1="${x - 22}" y1="${y}" x2="${x + 22}" y2="${y}" stroke="${INK}" stroke-width="2.4"/>`
-    : t === "luecke" ? "" : `<rect x="${x - 22}" y="${y - 8}" width="44" height="16" rx="4" fill="${t === "holz" ? "#d9a66b" : t === "gummi" ? "#2b3d66" : "#ffffff"}" stroke="${INK}" stroke-width="1.6"/>`;
+  const batt = (x, y) => `<path d="M${x} ${y - 30} V${y - 10} M${x - 16} ${y - 10} H${x + 16} M${x - 9} ${y + 2} H${x + 9} M${x} ${y + 2} V${y + 30}" stroke="${LINIE}" stroke-width="2.4" fill="none"/><path d="M${x - 9} ${y + 2} H${x + 9}" stroke="${LINIE}" stroke-width="6"/><text x="${x + 20}" y="${y - 12}" font-size="14" font-weight="800" font-family="Nunito">+</text>`;
+  const schalt = (x, y, zu, i) => `<g data-s="${i}" style="cursor:pointer"><rect x="${x - 24}" y="${y - 22}" width="48" height="36" fill="transparent"/><circle cx="${x - 16}" cy="${y}" r="3.4" fill="${LINIE}"/><circle cx="${x + 16}" cy="${y}" r="3.4" fill="${LINIE}"/><line x1="${x - 16}" y1="${y}" x2="${zu ? x + 16 : x + 12}" y2="${zu ? y : y - 16}" stroke="${LINIE}" stroke-width="2.6"/></g>`;
+  const luecke = (x, y, t) => TEILE[t][1] && t !== "luecke" && t !== "kabel" ? `<rect x="${x - 22}" y="${y - 8}" width="44" height="16" rx="4" fill="${t === "muenze" ? "#e8b84a" : t === "alu" ? "#dfe5ea" : "#c4ccd4"}" stroke="${LINIE}" stroke-width="1.6"/>`
+    : t === "kabel" ? `<line x1="${x - 22}" y1="${y}" x2="${x + 22}" y2="${y}" stroke="${LINIE}" stroke-width="2.4"/>`
+    : t === "luecke" ? "" : `<rect x="${x - 22}" y="${y - 8}" width="44" height="16" rx="4" fill="${t === "holz" ? "#d9a66b" : t === "gummi" ? "#2b3d66" : "#ffffff"}" stroke="${LINIE}" stroke-width="1.6"/>`;
   const wahl = (k, v) => `<label style="font-weight:700">${k}: <select class="knopf" data-l="${k}">${Object.entries(TEILE).map(([n, [t]]) => `<option value="${n}" ${n === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>`;
   const zeich = () => {
     const leitA = TEILE[lueckeA][1], leitB = TEILE[lueckeB][1];
     let svg = "", text = "";
     if (!parallel) {
       const zu = schalter[0] && leitA, hell = .45;
-      svg = `<path d="M60 40 H360 V180 H60 Z" fill="none" stroke="${INK}" stroke-width="2.4"/>
-        <rect x="52" y="81" width="16" height="58" fill="#fff"/><rect x="195" y="172" width="30" height="16" fill="#fff"/><rect x="352" y="89" width="16" height="42" fill="#fff"/>
+      svg = `<path d="M60 40 H360 V180 H60 Z" fill="none" stroke="${LINIE}" stroke-width="2.4"/>
+        <rect x="52" y="81" width="16" height="58" fill="${GRUND}"/><rect x="195" y="172" width="30" height="16" fill="${GRUND}"/><rect x="352" y="89" width="16" height="42" fill="${GRUND}"/>
         ${batt(60, 110)}${lampe(170, 40, zu, hell)}${lampe(310, 40, zu, hell)}${schalt(210, 180, schalter[0], 0)}<rect x="344" y="84" width="32" height="52" rx="6" fill="none" stroke="#9aa3ad" stroke-width="1.4" stroke-dasharray="4 3"/><g transform="rotate(90 360 110)">${luecke(360, 110, lueckeA)}</g>
         <text x="380" y="114" font-size="13" font-weight="800" font-family="Nunito">A</text>`;
       text = zu ? "Der Kreis ist geschlossen: Beide Lampen leuchten – in Reihe etwas schwächer." : !schalter[0] ? "Der Schalter ist offen – der Kreis ist unterbrochen." : `${TEILE[lueckeA][0]} leitet nicht – der Kreis ist unterbrochen.`;
     } else {
       const a = schalter[0] && leitA, b = schalter[1] && leitB;
-      svg = `<path d="M60 40 H360 V180 H60 Z M220 40 V180" fill="none" stroke="${INK}" stroke-width="2.4"/>
-        <rect x="52" y="81" width="16" height="58" fill="#fff"/><rect x="114" y="32" width="32" height="16" fill="#fff"/><rect x="274" y="172" width="32" height="16" fill="#fff"/>
-        <path d="M220 118 V162 M360 118 V162" stroke="#fff" stroke-width="8"/>
+      svg = `<path d="M60 40 H360 V180 H60 Z M220 40 V180" fill="none" stroke="${LINIE}" stroke-width="2.4"/>
+        <rect x="52" y="81" width="16" height="58" fill="${GRUND}"/><rect x="114" y="32" width="32" height="16" fill="${GRUND}"/><rect x="274" y="172" width="32" height="16" fill="${GRUND}"/>
+        <path d="M220 118 V162 M360 118 V162" stroke="${GRUND}" stroke-width="8"/>
         ${batt(60, 110)}${lampe(220, 70, a, 1)}${lampe(360, 70, b, 1)}
         <rect x="204" y="114" width="32" height="52" rx="6" fill="none" stroke="#9aa3ad" stroke-width="1.4" stroke-dasharray="4 3"/><rect x="344" y="114" width="32" height="52" rx="6" fill="none" stroke="#9aa3ad" stroke-width="1.4" stroke-dasharray="4 3"/><g transform="rotate(90 220 140)">${luecke(220, 140, lueckeA)}</g><g transform="rotate(90 360 140)">${luecke(360, 140, lueckeB)}</g>
 
@@ -357,8 +364,8 @@ function riemen(box) {
   };
   const zeich = () => {
     const x1 = 90, x2 = 250, y = 70, a2 = (kreuz ? -1 : 1) * w * r1 / r2;
-    const riemen = kreuz ? `<line x1="${x1}" y1="${y - r1}" x2="${x2}" y2="${y + r2}" stroke="${INK}" stroke-width="3"/><line x1="${x1}" y1="${y + r1}" x2="${x2}" y2="${y - r2}" stroke="${INK}" stroke-width="3"/>`
-      : `<line x1="${x1}" y1="${y - r1}" x2="${x2}" y2="${y - r2}" stroke="${INK}" stroke-width="3"/><line x1="${x1}" y1="${y + r1}" x2="${x2}" y2="${y + r2}" stroke="${INK}" stroke-width="3"/>`;
+    const riemen = kreuz ? `<line x1="${x1}" y1="${y - r1}" x2="${x2}" y2="${y + r2}" stroke="${LINIE}" stroke-width="3"/><line x1="${x1}" y1="${y + r1}" x2="${x2}" y2="${y - r2}" stroke="${LINIE}" stroke-width="3"/>`
+      : `<line x1="${x1}" y1="${y - r1}" x2="${x2}" y2="${y - r2}" stroke="${LINIE}" stroke-width="3"/><line x1="${x1}" y1="${y + r1}" x2="${x2}" y2="${y + r2}" stroke="${LINIE}" stroke-width="3"/>`;
     bild.innerHTML = svgEl(340, 140, riemen + scheibe(x1, y, r1, w, "#f6c445") + scheibe(x2, y, r2, a2, "#7fb6f0") +
       `<text x="${x1}" y="136" text-anchor="middle" font-size="12" font-weight="800" font-family="Nunito">Antrieb</text><text x="${x2}" y="136" text-anchor="middle" font-size="12" font-weight="800" font-family="Nunito">Abtrieb</text>`);
   };
