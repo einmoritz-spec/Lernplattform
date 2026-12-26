@@ -489,9 +489,10 @@ async function zeigeThema(fach, id) {
     b.innerHTML = ICON.blatt + "Original öffnen"; b.dataset.tip = "Originalseite als Pop-up, PDF speichern";
     k.appendChild(b);
   });
+  eintragBelege();
   ideenKacheln();
-
   themaListen();
+  eintraegeAnklickbar();
   sachinfoRaster();
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), sp = q.get("spiel"), ab0 = q.get("abschnitt"), inMed = medien.some(s => s.id === ab0), ab = inMed ? "mediathek" : ab0;
     const k = sp && $(`.spiel-raster > .spiel[data-spiel="${CSS.escape(sp)}"]`), ziel = k || (ab && $(`#a-${CSS.escape(ab)}`));
@@ -529,6 +530,33 @@ function themaListen() {
   $$('.abschnitt[data-key="fehler"] .text > ul').forEach(u => u.classList.add("fehler-karten"));
   $$('.abschnitt[data-key="differenzierung"] .text > ul').forEach(u => u.classList.add(istKarte(u) ? "diff-karten" : "zeilen"));
   $$('.abschnitt:is([data-key="ideen"], [data-key="spiele"], [data-key="medien"]) .text > ul').forEach(u => u.classList.add("zeilen"));
+}
+
+/* Spiele und Ideen: Gilt eine einzige Angabe an der Zwischenüberschrift für die ganze Liste, steht sie an jedem Eintrag ohne eigene Angabe.
+   Bei mehreren Angaben an der Überschrift ist unklar, welche zum Eintrag gehört – dann bleiben sie oben. */
+function eintragBelege() {
+  $$('.abschnitt:is([data-key="ideen"], [data-key="spiele"]) h4').forEach(h => {
+    const q = $$(".quelle", h);
+    if (q.length !== 1 || q[0].dataset.ziele) return;
+    const inhalt = [];
+    for (let n = h.nextElementSibling; n && n.tagName !== "H4"; n = n.nextElementSibling) inhalt.push(n);
+    const li = inhalt.filter(n => n.tagName === "UL").flatMap(u => [...u.children]);
+    if (!li.length) return;
+    li.filter(l => !$(".quelle, .ohnebeleg", l)).forEach(l => {
+      const s = document.createElement("span"); s.className = "quellen-am"; s.append(q[0].cloneNode(true)); l.append(" ", s);
+    });
+    q[0].hidden = inhalt.every(n => n.tagName === "UL") && li.every(l => $(".quelle", l));
+  });
+}
+/* Spiele und Ideen als Zeilen: Klick irgendwo auf den Eintrag öffnet seine (erste) Quelle auf der angegebenen Seite.
+   Mit der Tastatur geht es über die Seitenangabe selbst. */
+function eintraegeAnklickbar() {
+  $$('.abschnitt:is([data-key="ideen"], [data-key="spiele"]) ul.zeilen > li').forEach(li => {
+    const q = $$(".quelle[data-buch]", li).find(x => { const b = buchFinde(x.dataset.buch.split("|")[0]); return !b || !nurMitCode(b) || window.Hefte?.frei(); });
+    if (!q) return;   // ohne Code ist die Angabe zu eigener Literatur kein Link
+    li.classList.add("mit-quelle");
+    li.onclick = e => { if (!e.target.closest("a, button, .ohnebeleg") && !getSelection().toString()) q.click(); };
+  });
 }
 
 /* Sachinfo: ein Block je Unterthema (h4), angeordnet als Raster – kurze Blöcke nebeneinander, lange über zwei Spalten.
@@ -2322,8 +2350,11 @@ function ideenKacheln(root = document) {
             if (t) { b.innerHTML = t.innerHTML.replace(/\s*:\s*$/, ""); t.remove(); } else z.classList.add("ohne-t");
             if (li.firstChild?.nodeType === 3) li.firstChild.textContent = li.firstChild.textContent.replace(/^\s*:?\s*/, "");
             const ob = [...li.querySelectorAll(".ohnebeleg")]; ob.forEach(x => x.remove());
+            /* Seitenangaben am Ende des Eintrags stehen immer sichtbar in der Zeile, auch wenn der Text gekürzt ist */
+            const q = document.createElement("span"); q.className = "iz-q";
+            for (let n = li.lastChild; n && (n.nodeType === 3 ? !n.textContent.trim() : n.matches?.(".quellen-am, .quelle")); n = li.lastChild) q.prepend(n);
             const text = document.createElement("span"); text.className = "iz-text"; text.append(...li.childNodes);
-            z.append(b, text, ...ob); liste.appendChild(zeileFertig(z));
+            z.append(b, text, ...(q.children.length ? [q] : []), ...ob); liste.appendChild(zeileFertig(z));
           });
           g.appendChild(liste);
         });
@@ -2341,7 +2372,7 @@ function ideenKacheln(root = document) {
         const ob = [...voll.querySelectorAll(":scope > .ohnebeleg")];
         const anriss = document.createElement("span"); anriss.className = "iz-text";
         anriss.textContent = voll.textContent.replace(/Original öffnen/g, "").replace(/\s+/g, " ").trim().slice(0, 240);
-        h.appendChild(q); z.append(h, anriss, voll); ob.forEach(x => z.insertBefore(x.cloneNode(true), voll));
+        z.append(h, anriss, ...(q.children.length ? [q] : []), voll); ob.forEach(x => z.insertBefore(x.cloneNode(true), voll));
         lose.appendChild(zeileFertig(z)); return;
       }
       lose = null;
