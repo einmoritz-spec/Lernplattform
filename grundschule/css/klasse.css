@@ -32,7 +32,7 @@ body.kw-voll.kw-ruhig{cursor:none}
   opacity:0;transform:translateY(-12px);pointer-events:none;transition:opacity .25s,transform .25s}
 .kw-vl[hidden],.kw-x[hidden]{display:none}
 body.kw-oben .kw-vl{opacity:1;transform:none;pointer-events:auto}
-.kw-vl nav{display:flex;gap:2px;overflow:hidden}
+.kw-vl nav{display:flex;gap:2px}
 .kw-vl a{display:flex;align-items:center;gap:7px;height:38px;padding:0 12px;border-radius:13px;color:var(--grau);font:700 14px Nunito,sans-serif;text-decoration:none;white-space:nowrap}
 .kw-vl a:hover{color:var(--tinte);background:var(--flaeche)}
 .kw-vl a.aktiv{background:var(--akzent-hell);color:var(--akzent)}
@@ -275,7 +275,7 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),
 @keyframes kwWackel{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
 .kw-l-rechts{display:flex;flex-direction:column;gap:clamp(20px,3cqh,36px);width:fit-content;max-width:42cqw;min-width:min(420px,36cqw)}
 .kw-l-status b{display:block;font:800 clamp(46px,6.6cqw,130px)/1 Nunito,sans-serif;letter-spacing:-.02em;transition:color .35s}
-.kw-l-status span{display:block;margin-top:.4em;font:700 clamp(18px,1.9cqw,32px)/1.2 Nunito,sans-serif;color:var(--grau)}
+.kw-l-status span{display:block;min-height:1.2em;margin-top:.4em;font:700 clamp(18px,1.9cqw,32px)/1.2 Nunito,sans-serif;color:var(--grau)} /* Höhe bleibt auch leer (Leise), sonst springt die Ampel beim Wechsel */
 [data-stufe=gruen] .kw-l-status b{color:#1f8f52}
 .kw-l-status b{font-size:clamp(46px,6.6cqw,140px)}
 [data-stufe=gelb] .kw-l-status b{color:#c48a00}
@@ -583,10 +583,6 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
   .kw-tp-zeile{grid-template-columns:auto minmax(0,1fr) auto}
   .kw-tp-zeile .kw-seg,.kw-tp-zeile .kw-tp-zeit{grid-column:2/-1}
   .kw-tp-zeile .kw-tp-bed{grid-row:1;grid-column:3}
-  .kw-vl a span{display:none}
-  /* Tablet: Leiste mittig, auf beiden Seiten Platz für Vollbild- und Schließen-Knopf, damit sie nie darunter rutscht */
-  .kw-vl{max-width:calc(100cqw - 2 * 130px)}
-  .kw-vl a{padding:0 10px}
 }
 @media (max-width:600px){
   .kw-seite{padding:12px}
@@ -709,12 +705,17 @@ html.gs-dunkel .kw-ov{background:rgba(0,0,0,.5)}
 .kw-mini-timer.fertig .torte{background:#e8a33a}
 .kw-mini-timer .um{font-size:.62em;font-weight:800;white-space:nowrap}
 /* obere Leiste: nie unter die Knöpfe rechts oder den kleinen Timer links rutschen */
-@media (min-width:901px){.kw-vl{max-width:calc(100cqw - 2 * (var(--kw-xn,2) * 56px + 24px))}.kw-vl nav{flex:0 1 auto;min-width:0}}
+.kw-vl{max-width:calc(100cqw - 2 * (var(--kw-xn,2) * 56px + 24px))}
+.kw-vl nav{flex:0 1 auto;min-width:0}
+/* zu viele Werkzeuge für die Mitte: links beginnen und den ganzen Platz bis zu den Knöpfen nutzen; reicht auch das nicht, Knopf mit Pfeil (eng() in kern.js) */
+.kw-vl.links{left:max(14px,env(safe-area-inset-left));right:auto;margin:0;max-width:calc(100cqw - max(14px,env(safe-area-inset-left)) - max(14px,env(safe-area-inset-right)) - var(--kw-xn,2) * 56px - 6px);box-sizing:border-box}
+.kw-vl>:not(nav){flex:none}
 .kw-vl.eng nav a span{display:none}
 .kw-vl.eng nav a{padding:0 11px}
 .kw-vl:not(.eng) nav a[data-tip]::after{display:none}
 .kw-vl nav a{position:relative}
 @media (max-width:1100px){.kw-mini-timer{transition:transform .25s}body.kw-oben .kw-mini-timer{transform:translateY(58px)}}
+body.kw-oben.kw-oben-links .kw-mini-timer{transform:translateY(58px)}
 
 /* ---------- Anordnung: mehrere Werkzeuge auf einer Tafel ---------- */
 body.kw-modus .kw-seite.kw-raster{padding:0;height:var(--kw-h);min-height:0}
@@ -915,6 +916,9 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-menue-knopf svg{flex:none;width:20px;height:20px;color:var(--akzent)}
 .kw-menue-knopf svg.pf{color:var(--grau);stroke-width:2.6}
 .kw-vl.knapp .kw-menue-knopf b{display:none}
+body:not(.kw-handy) .kw-vl:not(.menue) .kw-menue-knopf,.kw-vl.menue nav{display:none}
+.kw-vl.menue>.kw-menue-knopf{flex:0 1 auto;height:38px;border-radius:13px}
+.kw-vl.menue .kw-klassenwahl{flex:0 2 auto;min-width:0}
 .kw-handy .kw-x{top:max(8px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right))}
 .kw-handy .kw-x button{width:44px;height:44px}
 /* die kleine Uhr steht zwischen Pfeil und Schließen */
@@ -937,6 +941,9 @@ body.kw-handy .kw-mini-timer,body.kw-handy.kw-oben .kw-mini-timer{left:auto;righ
 :is(.kw-me-werkz a,.kw-me-zeilen button,.kw-me-tun button):active{background:var(--flaeche)}
 @media (min-width:601px){.kw-pop.kw-me-pop{width:min(620px,calc(100vw - 20px))}.kw-me-werkz{grid-template-columns:repeat(4,minmax(0,1fr))}.kw-me-werkz a{height:36px;font-size:14px;gap:8px;padding:0 8px}
   .kw-me-zeilen{display:flex}.kw-me-zeilen button{height:36px}.kw-me-tun button{flex-direction:row;height:40px;gap:8px;font-size:13.5px}}
+body:not(.kw-handy) .kw-pop.kw-me-pop{left:max(14px,env(safe-area-inset-left));top:calc(max(14px,env(safe-area-inset-top)) + 56px);max-height:calc(100dvh - max(14px,env(safe-area-inset-top)) - 66px - env(safe-area-inset-bottom))}
+@media (min-width:601px){body:not(.kw-handy) .kw-pop.kw-me-pop{width:min(620px,calc(100vw - 28px))}body:not(.kw-handy) .kw-me-werkz a{height:46px;font-size:15px}}
+@media (min-width:601px) and (max-width:680px){body:not(.kw-handy) .kw-me-werkz{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* hochkant hat der Knopf seine eigene Zeile und verdeckt nichts: Er ist da, sobald man die Tafel berührt, und geht in Ruhe mit der Steuerleiste weg */
 @media (max-width:600px){
   body.kw-voll.kw-handy{--kw-zeile:calc(max(8px,env(safe-area-inset-top)) + 46px);--kw-h:calc(100dvh - var(--kw-zeile))}
