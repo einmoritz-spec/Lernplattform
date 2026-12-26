@@ -406,7 +406,7 @@ function mitGruppe(inhalt, o, fn) {
 const txMeta = m => { if (TX) TX.meta = m; };
 const txN = () => TX ? TX.n : 0;
 // Zahlen, die zusammenhängen oder aus einem Muster kommen, dürfen nicht einzeln geändert werden
-const ZUSAMMEN = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "zauberdreieck", "zauberquadrat", "rechenquadrat", "malplushaus", "malbus", "zahlenkette", "rechenschlange", "zahlengitter", "rechentabelle", "hundertertafel", "stellenwert", "schriftlich", "ziffernkarten", "werbinich", "zahlenstrahl", "rechenstrich", "zwanzigerfeld", "geld", "uhr", "groessen", "sachaufgabe", "daten"]);
+const ZUSAMMEN = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "zauberdreieck", "zauberquadrat", "rechenquadrat", "malplushaus", "malbus", "zahlenkette", "rechenschlange", "zahlengitter", "rechentabelle", "hundertertafel", "stellenwert", "wuerfelmaterial", "schriftlich", "ziffernkarten", "werbinich", "zahlenstrahl", "rechenstrich", "zwanzigerfeld", "geld", "uhr", "groessen", "sachaufgabe", "daten"]);
 const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau"]);
 function sperrGrund(T, t) {
   const b = T.b, def = T.def; if (!def?.gen || T.meta?.frei) return "";
@@ -1110,7 +1110,7 @@ const zeilenVon = t => String(t || "").split("\n").map(s => s.trim()).filter(Boo
 /* Schalter für eigene Einträge: überall „Eigene …“ (was man einträgt), direkt unter der Aufgabe */
 const EIGEN_TITEL = { zeitformen: "Eigene Verben und Sätze", rede: "Eigene Sätze", wortfeld: "Eigenes Wortfeld", reime: "Eigene Reime", lesemal: "Eigene Sätze", sachtext: "Eigener Text",
   strategien: "Eigene Wörter", woerterbuch: "Eigene Wörter", nomen: "Eigene Nomen", steigern: "Eigene Adjektive", konjugieren: "Eigene Verben", satzzeichen: "Eigene Sätze",
-  zahlenstrahl: "Eigene Zahlen", hundertertafel: "Eigene Zahlen", stellenwert: "Eigene Zahlen", uhr: "Eigene Uhrzeiten", geld: "Eigene Beträge", rechenschlange: "Eigene Rechenschlangen",
+  zahlenstrahl: "Eigene Zahlen", hundertertafel: "Eigene Zahlen", stellenwert: "Eigene Zahlen", wuerfelmaterial: "Eigene Zahlen", uhr: "Eigene Uhrzeiten", geld: "Eigene Beträge", rechenschlange: "Eigene Rechenschlangen",
   einmaleins: "Eigene Aufgaben", zerlegen: "Eigene Zerlegungen", vergleichen: "Eigene Zahlen", ueberschlag: "Eigene Aufgaben", roemisch: "Eigene Zahlen" };
 function mitEigenen(def, typ) {
   const E = { ...def.eigen, titel: def.eigen.titel || EIGEN_TITEL[typ] || "Eigene Einträge", modi: def.eigen.modi || (def.eigen.felder.every(fd => fd.modi) ? def.eigen.felder.flatMap(fd => fd.modi) : undefined) }, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);

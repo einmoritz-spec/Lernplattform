@@ -46,3 +46,11 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - **Vorlagen** liegen nicht im Repository. Die Skripte `tools/modell_koerper.py`, `modell_zahn.py`, `modell_bluete.py` und `modell_dampfmaschine.py` machen daraus die kleinen Dateien, die Herkunft steht im jeweiligen `QUELLEN.md`.
 - Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete|dampfmaschine]`.
 - **Maschinen, die laufen** (Vorbild `modelle/dampfmaschine/`): Der Plan bekommt `gang` (Bewegungen über eine Umdrehung) und `ms` (Dauer). Im Schalter „Namen“ und in den Spielen steht die Maschine still. Während sie läuft, meldet der Betrachter kein `beiRege`, damit Striche an der Tafel liegen bleiben.
+
+## Stellenwerte (Zahlenraum bis 1000 und bis 1 000 000)
+
+- `modelle/stellenwerte/`: `stellen.js` rechnet (Zerlegen, Bündeln, Zahlwort, Rätsel), `stellenwerte.js` zeichnet. Drei Ansichten: Zahl legen, Echte Größe, Rätsel.
+- Die Liste in `js/modelle.js` gibt je Thema den Zahlenraum mit (`themen: { "mathe/zahlenraum-1000": { raum: 1000 } }`).
+- Bis 1 000 000 sind alle Teile ab dem Tausender zehnmal kleiner gezeichnet, sonst wäre die Tafel für die Einer zu groß. Die wahren Größen zeigt „Echte Größe“.
+- Fürs Arbeitsblatt gibt es zusätzlich den einstellbaren Baustein „Zahlen mit Würfelmaterial“ (`js/blatt/bausteine-wuerfelmaterial.js`) mit denselben Farben.
+- Test für beides: `node grundschule/tools/test/modell_stellenwerte_test.js`.

@@ -1881,7 +1881,7 @@ const UNTER = {
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
-    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "roemisch"]],
+    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "wuerfelmaterial", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "roemisch"]],
     ["Rechnen", ["paeckchen", "einmaleins", "rechenstrich", "rechentabelle", "schriftlich", "rechenwege", "ueberschlag"]],
     ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "malbus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],

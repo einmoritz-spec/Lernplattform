@@ -94,3 +94,7 @@ Aus dem Planen der Beispielstunden. Voreinstellungen entsprechen dem alten Verha
 - **Bewertung:** `gr: "normal"` druckt in der Schriftgröße des Blatts statt klein. **Uhr:** `lang: true` zeichnet beim Zeigereinzeichnen den langen Zeiger schon ein.
 - **Eigene SVG-Bilder mit Wörtern** erscheinen in der Schrift des Blatts, wenn im Bild Arial, Andika, sans-serif oder keine Schrift steht. Wer eine andere nennt (Georgia, Helvetica), behält sie. Filter, Muster, Skripte oder CSS im Bild: es bleibt ein gewöhnliches Bild (`svgbLesen` in `kern.js`).
 - Eigene Bildplätze in weiteren Bausteinen: `bilderFeld(label, d => Anzahl)` in `bausteine-basis.js`, dazu wahlweise `nachBild(d, i)` am Baustein.
+
+## Zahlen mit Würfelmaterial (26.12.2026)
+
+Eigener Baustein `wuerfelmaterial` statt einer Einstellung bei `stellenwert`: Dort stehen Ziffern in einer Tabelle, hier ist das gezeichnete Material (Würfel, Stange, Platte) der Inhalt. Alle Aufgaben (ablesen, zeichnen, bündeln, vergleichen, Übersicht) sind Einstellungen dieses einen Eintrags. Bis zum Tausender stimmen alle Größen zueinander, mit ZT und HT passen die Tausender nicht mehr in wahrer Größe aufs Blatt. Dann sind Stange und Platte aus kleinen Tausenderwürfeln mit eigenem Gitter gebaut, und eine abschaltbare Zeile (`legende`) erklärt den kleinen Tausender (Hinweis von Moritz, 26.12.2026: sonst sieht ein T aus wie ein E).
