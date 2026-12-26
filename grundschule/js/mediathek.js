@@ -25,9 +25,10 @@ const IC = {
   spiel: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', pause: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>',
 };
 
-const REIHE = ["bilder", "filme", "wolken", "verkehrszeichen", "frueher", "weltraum", "tiere", "voegel", "pflanzen", "spuren", "pilze", "klexikon", "wortschatz"];
+const REIHE = ["bilder", "filme", "modelle", "wolken", "verkehrszeichen", "frueher", "weltraum", "tiere", "voegel", "pflanzen", "spuren", "pilze", "klexikon", "wortschatz"];
 /* Themen, bei denen etwas anderes vorn steht, danach folgt REIHE */
 const VORN = {
+  "sachunterricht/sonnensystem": ["modelle"],
   "sachunterricht/tiere-winter": ["spuren", "tiere", "voegel"], "sachunterricht/voegel": ["voegel"], "sachunterricht/wasservoegel": ["voegel"],
   "sachunterricht/baeume": ["pflanzen"], "sachunterricht/wald": ["pflanzen"], "sachunterricht/obst-gemuese": ["pflanzen"], "sachunterricht/nutzpflanzen": ["pflanzen"], "sachunterricht/saison-region": ["pflanzen"],
   "schulgarten/obst-beeren": ["pflanzen"], "schulgarten/gemueseanbau": ["pflanzen"],
@@ -36,7 +37,7 @@ const VORN = {
   "sachunterricht/frueher-heute": ["frueher"], "sachunterricht/ortsgeschichte": ["frueher"], "sachunterricht/lebensgeschichte": ["frueher"], "sachunterricht/erfindungen": ["frueher"],
 };
 /* Wessen Foto und Name die gemeinsame Karte bekommt, wenn mehrere Sammlungen dieselbe Sache haben */
-const RANG = ["tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "klexikon", "wortschatz"];
+const RANG = ["tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "modelle", "klexikon", "wortschatz"];
 const platzIn = (reihe, id) => { const i = reihe.indexOf(id); return i < 0 ? reihe.length : i; };
 
 const alle = new Map();
@@ -69,7 +70,7 @@ async function aufsBlatt(f) {
   const ratio = i.naturalHeight / i.naturalWidth, doc = ABSpeicher.aktuell();
   doc.bs.push(AB.vorschlagBaustein({ typ: "bild", d: { src: f.eigen, ratio, breite: ratio > 1 ? 45 : 70 } })); ABSpeicher.speichere(doc); window.Portal.zaehler();
 }
-async function anDieTafel(f) { return f.video ? window.Filme.anDieTafel(f.video.id) : f.eigen ? window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle: location.hash }) : Fremdbild.anDieTafel(f); }
+async function anDieTafel(f) { return f.modell ? window.Modelle.anDieTafel(f.modell.id, f.modell.stand) : f.video ? window.Filme.anDieTafel(f.video.id) : f.eigen ? window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle: location.hash }) : Fremdbild.anDieTafel(f); }
 
 /* ---------- Karten zusammenführen ---------- */
 /* paare = [[Sammlung, Karten]] → [{ …Karte, id, teile: [{ id, art, o }] }], abwechselnd aus allen Sammlungen, nächste Reihenfolge wie die Knöpfe */

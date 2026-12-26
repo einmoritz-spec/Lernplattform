@@ -77,7 +77,8 @@ function mantel(m) {
   g.biege(0); return g;
 }
 
-export function koerpernetze(feld, { tempo = false } = {}) {
+/* stand, beiRege, beiRuhe, lage, foto, halt: für Tafel und Mediathek, siehe js/modelle.js */
+export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null, beiRuhe = null } = {}) {
   const el = document.createElement("div"); el.className = "kn";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Körpernetz zum Falten. Pfeiltasten drehen, Leertaste faltet."></canvas><div class="kn-schilder" aria-hidden="true"></div>
     <div class="kn-oben"><div class="kn-ansicht" role="group" aria-label="Ansicht">${ANSICHT.map(([k, t]) => `<button data-a="${k}">${t}</button>`).join("")}</div></div>
@@ -309,7 +310,7 @@ export function koerpernetze(feld, { tempo = false } = {}) {
     /* Mitte und Abstand wandern beim Falten vom Netz zum Körper mit; beim Bauen bleibt der Ausschnitt gleich groß */
     const t = weich(eins(anteil())), bau = Z.ansicht === "bauen", m = v1.copy(mitte[0]).lerp(mitte[1], t), r = (bau ? misch(Math.max(3, radius[0] + 1), 1.9, t) : misch(radius[0], Math.max(radius[1] * 1.3, radius[0] * .52), t)) + (N.rund ? .5 : .25) * Math.sin(Math.PI * t);
     if (!sicht) sicht = { m: m.clone(), r }; const w = ruhig ? 1 : .16; sicht.m.lerp(m, w); sicht.r = misch(sicht.r, r, w); const ruht = sicht.m.distanceTo(m) < .003 && Math.abs(sicht.r - r) < .003; if (ruht) { sicht.m.copy(m); sicht.r = r; }
-    const frei = Math.max(H - rand.o - rand.u, H * .35), f = Math.tan(kam.fov * RAD / 2), eng = Math.max(H / frei, H / Math.max(W - 2 * rand.r, W * .5)), d = sicht.r * misch(.86, 1.12, eins((B.ho - 46) / 40)) * eng / f * B.ab, a = B.az * RAD, h = B.ho * RAD;
+    const frei = Math.max(H - rand.o - rand.u, H * .35), f = Math.tan(kam.fov * RAD / 2), schraeg = misch(.86, 1.12, eins((B.ho - 46) / 40)), eng = Math.max(schraeg * H / frei, Math.max(schraeg, 1.02) * H / Math.max(W - 2 * rand.r, W * .5)), d = sicht.r * eng / f * B.ab, a = B.az * RAD, h = B.ho * RAD;
     kam.position.set(Math.cos(h) * Math.sin(a), Math.sin(h), Math.cos(h) * Math.cos(a)).multiplyScalar(d).add(sicht.m); kam.lookAt(sicht.m);
     kam.aspect = W / H; kam.setViewOffset(W, H, W < 700 ? 14 : 0, (rand.u - rand.o) / 2, W, H); kam.near = Math.max(.1, d - 14); kam.far = d + 22; kam.updateProjectionMatrix(); kam.updateMatrixWorld(); return !ruht;
   }
@@ -342,16 +343,27 @@ export function koerpernetze(feld, { tempo = false } = {}) {
     if (rege && lief) { glatt = glatt ? misch(glatt, dt, .12) : dt; if (glatt > 22) { schnell = 0; if (++langsam > 8) { dichte = Math.max(.5, dichte * .82); langsam = 0; glatt = 17; } } else { langsam = 0; if (glatt < 17.6 && ++schnell > 240 && dichte < voll) { dichte = Math.min(voll, dichte * 1.1); schnell = 0; } } }
     if (male()) rege = true;
     if (tempo) messung(dt, rege);
-    if (rege) neu(); else { zuletzt = 0; if (gesetzt < voll) { setzeDichte(voll); male(); } }
+    if (rege) { if (!bewegtSich) { bewegtSich = true; beiRege?.(); } neu(); } else { zuletzt = 0; if (gesetzt < voll) { setzeDichte(voll); male(); } if (beiRuhe) { const l = lage(), k = JSON.stringify(l); if (bewegtSich !== false || k !== ruheBei) { bewegtSich = false; ruheBei = k; beiRuhe(l); } } else bewegtSich = false; }
     function male() { setzeDichte(rege ? Math.min(dichte, voll) : voll); stelle(); const w = blick(); szene.updateMatrixWorld(); R.render(szene, kam); schilderSetzen(); bilder++; return w; }
   }
+  /* Was gerade zu sehen ist. wieder() nimmt nur bekannte Werte, weil der Stand aus einer Sicherung kommen kann. Selbst Gebautes und Rätsel beginnen neu */
+  let bewegtSich = null, ruheBei = ""; const r3 = x => Math.round(x * 1000) / 1000;
+  const lage = () => ({ ansicht: Z.ansicht, koerper: Z.koerper, netz: Z.netz, farbe: Z.farbe, namen: Z.namen, falt: r3(anteil()), az: r3(B.az), ho: r3(B.ho), ab: r3(B.ab), ...(Z.ansicht === "bauen" || Z.ansicht === "raetsel" ? { bau: teile.map(x => r3(x.t)).join("/") + JSON.stringify(zellen ?? "").length } : {}) });
+  function wieder(l) {
+    if (!l || typeof l !== "object") return; const zahl = (v, a, b) => Number.isFinite(v) && v >= a && v <= b;
+    if (Object.hasOwn(KOERPER, l.koerper)) Z.koerper = l.koerper; if (/^[a-z]+$/.test(l.farbe)) Z.farbe = l.farbe; if (Number.isInteger(l.netz) && NETZE[l.netz]) Z.netz = l.netz;
+    if (typeof l.namen === "boolean") Z.namen = l.namen; zeige(ANSICHT.some(a => a[0] === l.ansicht) ? l.ansicht : Z.ansicht);
+    if ((l.ansicht === "koerper" || l.ansicht === "netze") && zahl(l.falt, 0, 1)) { halte(); teile.forEach(x => { x.t = l.falt; }); zeigeRegler(); }
+    flug = null; B = ziel(); if (zahl(l.az, -1e6, 1e6)) B.az = l.az; if (zahl(l.ho, -90, 90)) B.ho = l.ho; if (zahl(l.ab, .01, 10)) B.ab = l.ab; neu();
+  }
+  const aufnahme = () => { setzeDichte(voll); stelle(); blick(); szene.updateMatrixWorld(); R.render(szene, kam); return new Promise((ok, nein) => lw.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92)); };
   const messeRand = () => { rand.o = $(".kn-oben").offsetHeight * .85; rand.u = $(".kn-unten").offsetHeight - 10; rand.r = W < 700 ? 34 : 60; neu(); };
   let mess = null; function messung(dt, rege) { if (!mess) { mess = document.createElement("div"); mess.className = "kn-tempo"; el.append(mess); } mess.textContent = `${rege ? Math.round(1000 / (glatt || dt)) + " Bilder/s" : "steht still"}\nAuflösung ${Math.round(gesetzt * W)}×${Math.round(gesetzt * H)} (${Math.round(gesetzt / voll * 100)} %)`; }
   const ro = new ResizeObserver(() => { W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); voll = Math.min(devicePixelRatio || 1, 2, Math.sqrt(5.5e6 / (W * H))); dichte = Math.min(dichte === 1 ? voll : dichte, voll); gesetzt = 0; messeRand(); });
   ro.observe(el);
-  zeige("koerper");
+  zeige("koerper"); if (stand) wieder(stand);
 
-  return { el, Z, zeige, ganz, bilder: () => bilder, ruht: () => !id, teile: () => teile, gefunden, raetsel: () => A,
+  return { el, Z, lage, wieder, foto: aufnahme, halt: halte, zeige, ganz, bilder: () => bilder, ruht: () => !id, teile: () => teile, gefunden, raetsel: () => A,
     setze: o => { Object.assign(Z, o); zeige(Z.ansicht); if ("oben" in o) Z.oben = o.oben; B = ziel(); flug = null; sicht = null; schalte(); neu(); },
     lege: z => { zellen = z.map(c => [...c]); baue(); }, blick: b => { flug = null; Object.assign(B, b); neu(); }, falte: t => { halte(); teile.forEach(x => { x.t = t; }); zeigeRegler(); neu(); },
     ort: i => { stelle(); szene.updateMatrixWorld(); const x = teile[i]; v1.set(x.mitte[0], DICK, x.mitte[1]).applyMatrix4(x.m.matrixWorld).project(kam); return [(v1.x + 1) / 2 * W, (1 - v1.y) / 2 * H]; },

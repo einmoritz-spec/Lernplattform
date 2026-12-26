@@ -38,14 +38,20 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
   await p.waitForTimeout(3000); await p.mouse.dblclick(640, 300); await p.waitForTimeout(3500); pruef("Doppeltippen stellt zurück", vor === await lage());
   await p.click(".em-lauf"); await p.waitForTimeout(1200); await p.click(".em-lauf"); pruef("Abspielen lässt die Zeit laufen", !(await p.textContent(".em-wert")).startsWith("9:30"));
   await p.focus("canvas"); const v3 = await lage(); await p.keyboard.press("ArrowLeft"); await p.waitForTimeout(500); pruef("Pfeiltasten drehen", v3 !== await lage());
+  /* Ansicht „Sonne“: läuft beim Antippen los, die Erde kommt in einem Jahr einmal um die Sonne, der Mond dabei gut zwölfmal um die Erde */
+  await p.click("[data-a=sonne]"); await p.waitForTimeout(1500); pruef("Sonne: läuft von allein", await p.evaluate(() => modell.Z.laeuft && modell.Z.jahrtag > 101)); await p.click(".em-lauf");
+  const um = await p.evaluate(() => { let e = 0, m = 0, ve, vm; for (let t = 0; t <= 365; t += .5) { modell.setze({ jahrtag: t }); const g = modell.geometrie(), we = Math.atan2(-g.sonne[2], g.sonne[0]), wm = Math.atan2(-g.mond[2], g.mond[0]), d = (a, b) => Math.atan2(Math.sin(a - b), Math.cos(a - b)); if (t) { e += d(we, ve); m += d(wm, vm); } ve = we; vm = wm; } return [e, m].map(x => x / 2 / Math.PI); });
+  pruef("Erde einmal um die Sonne, Mond rund 13-mal um die Erde, beide linksherum", Math.abs(um[0] - 1) < .01 && Math.abs(um[1] - 13.36) < .05, um.map(x => x.toFixed(2)).join());
+  const l0 = await p.evaluate(() => { modell.setze({ ansicht: "alle", modus: "mofi", licht: true, std: { sofi: 0, mofi: 1 } }); modell.blick({ az: 50, ab: 1.2 }); const l = modell.lage(); modell.setze({ ansicht: "erde", modus: "phasen", licht: false }); modell.wieder({ ...l, zeit: "<b>", tag: 1e9 }); return [l, modell.lage()]; });
+  pruef("Stand merken und wiederherstellen, Unsinn wird ignoriert", JSON.stringify(l0[0]) === JSON.stringify(l0[1])); await p.evaluate(() => modell.zeige("erde")); await p.waitForTimeout(500);
   await p.click(".em-i"); pruef("Erklärung öffnet mit Quelle", await p.isVisible(".em-info a")); await p.mouse.click(640, 300); pruef("Tipp aufs Modell schließt sie", !await p.isVisible(".em-info")); await p.waitForTimeout(400);
   for (const [t, a] of [["Sonne", "sonne"], ["Mond", "mond"], ["Zusammen", "alle"], ["Erde", "erde"]]) { await p.click(`[data-a=${a}]`); await p.waitForTimeout(300); pruef("Ansicht " + t, await p.evaluate(a => modell.Z.ansicht === a, a)); }
   pruef("keine Fehler", !p.fehler.length, p.fehler.join(" | ")); await p.context().close();
   const GR = [["tafel", 1920, 1080, 1], ["tablet-hoch", 820, 1180, 2], ["handy", 390, 844, 2], ["feld", 480, 360, 1], ["quer", 844, 390, 2]];
   for (const [n, width, height, deviceScaleFactor] of GR) {
     const q = await auf({ viewport: { width, height }, deviceScaleFactor, hasTouch: true });
-    for (const a of ["sonne", "erde", "mond", "phasen", "sofi", "mofi", "jahr"]) {
-      await q.evaluate(a => modell.setze({ ...(/sonne|erde|mond/.test(a) ? { ansicht: a } : { ansicht: "alle", modus: a, licht: a === "phasen" }), tag: 9 }), a); await q.waitForTimeout(900);
+    for (const a of ["sonne", "erde", "mond", "phasen", "sofi", "mofi", "vergleich"]) {
+      await q.evaluate(a => modell.setze({ ...(a === "vergleich" ? { ansicht: "sonne", vergleich: true } : /sonne|erde|mond/.test(a) ? { ansicht: a, vergleich: false } : { ansicht: "alle", modus: a, licht: a === "phasen" }), tag: 9 }), a); await q.waitForTimeout(900);
       const raus = await q.$$eval(".em button, .em input, .em-wert", l => l.filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.left < 0 || r.top < 0 || r.right > innerWidth + .5 || r.bottom > innerHeight + .5); }).map(e => e.textContent));
       const klein = await q.$$eval(".em button", l => l.filter(e => e.offsetParent && e.offsetHeight < 44).length);
       pruef(`${n} ${a}: alles im Bild und groß genug`, !raus.length && !klein, raus.join());
