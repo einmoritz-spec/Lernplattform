@@ -618,12 +618,12 @@
      "nebeneinander": true,
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMTQgNDAgNTAgMTAgODYgNDAnIC8+PHBhdGggZD0nTTIyIDM2Vjc0SDc4VjM2Jy8+PHBhdGggZD0nTTQyIDc0VjUySDU4Vjc0JyBmaWxsPScjZDlkOWQ5Jy8+PHJlY3QgeD0nMjgnIHk9JzQ2JyB3aWR0aD0nMTAnIGhlaWdodD0nMTAnLz48cmVjdCB4PSc2MicgeT0nNDYnIHdpZHRoPScxMCcgaGVpZ2h0PScxMCcvPjwvc3ZnPg==",
-       "ratio": 0.8
+       "src": "bilder/blaetter/symbole/mul-house.webp",
+       "ratio": 1.2978
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFonIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMjcgMTdINzNNNTAgMTdWMzInLz48L3N2Zz4=",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-trousers.webp",
+       "ratio": 1.9615
       }
      ],
      "bh": 10,
@@ -636,12 +636,12 @@
      "nebeneinander": true,
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48Y2lyY2xlIGN4PSc1MCcgY3k9JzI2JyByPScyMCcgZmlsbD0nI2Q5ZDlkOScvPjxwYXRoIGQ9J00zOCAyNkMzOCAxNCA2MiAxNCA2MiAyN0M2MiAzNyA0NSAzNyA0NSAyOEM0NSAyMiA1NiAyMSA1NSAyOCcvPjxwYXRoIGQ9J001MCA0NlY3NicvPjxwYXRoIGQ9J001MCA2MkMzOCA2MiAzMCA1NiAyOCA1MEM0MCA0OCA0OCA1NCA1MCA2MlonLz48cGF0aCBkPSdNNTAgNjhDNjAgNzAgNzAgNjQgNzIgNTZDNjAgNTYgNTIgNjAgNTAgNjhaJy8+PC9zdmc+",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-rose.webp",
+       "ratio": 1.546
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMzAgMjRRNTAgMTAgNzAgMjRRODAgNDAgNzAgNjJRNTAgNzYgMzAgNjJRMjAgNDAgMzAgMjRaJy8+PHBhdGggZD0nTTMwIDI0UTEwIDE4IDE0IDQ0UTE4IDU4IDI4IDQ4JyBmaWxsPScjZDlkOWQ5Jy8+PHBhdGggZD0nTTcwIDI0UTkwIDE4IDg2IDQ0UTgyIDU4IDcyIDQ4JyBmaWxsPScjZDlkOWQ5Jy8+PGNpcmNsZSBjeD0nNDEnIGN5PSczOCcgcj0nMycgZmlsbD0nIzIyMicvPjxjaXJjbGUgY3g9JzU5JyBjeT0nMzgnIHI9JzMnIGZpbGw9JyMyMjInLz48ZWxsaXBzZSBjeD0nNTAnIGN5PSc1Micgcng9JzYnIHJ5PSc0JyBmaWxsPScjMjIyJy8+PHBhdGggZD0nTTUwIDU2djZxLTYgNi0xMiAxTTUwIDYycTYgNiAxMiAxJy8+PC9zdmc+",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-dog.webp",
+       "ratio": 0.7675
       }
      ],
      "bh": 10,
@@ -654,28 +654,28 @@
      "nebeneinander": true,
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFonIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMjcgMTdINzNNNTAgMTdWMzInLz48L3N2Zz4=",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-trousers.webp",
+       "ratio": 1.9615
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZWxsaXBzZSBjeD0nMzgnIGN5PScyMicgcng9JzcnIHJ5PScxOScgZmlsbD0nI2Q5ZDlkOScvPjxlbGxpcHNlIGN4PSc2MicgY3k9JzIyJyByeD0nNycgcnk9JzE5JyBmaWxsPScjZDlkOWQ5Jy8+PGNpcmNsZSBjeD0nNTAnIGN5PSc1Micgcj0nMjInLz48Y2lyY2xlIGN4PSc0MicgY3k9JzQ3JyByPScyLjUnIGZpbGw9JyMyMjInLz48Y2lyY2xlIGN4PSc1OCcgY3k9JzQ3JyByPScyLjUnIGZpbGw9JyMyMjInLz48cGF0aCBkPSdNNDYgNTdsNCA0IDQtNE01MCA2MXY1TTUwIDY2cS02IDQtMTAgME01MCA2NnE2IDQgMTAgME0yOCA1NmwtMTQtM00yOCA2MmwtMTMgNE03MiA1NmwxNC0zTTcyIDYybDEzIDQnLz48L3N2Zz4=",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-rabbit.webp",
+       "ratio": 0.844
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMTQgNDAgNTAgMTAgODYgNDAnIC8+PHBhdGggZD0nTTIyIDM2Vjc0SDc4VjM2Jy8+PHBhdGggZD0nTTQyIDc0VjUySDU4Vjc0JyBmaWxsPScjZDlkOWQ5Jy8+PHJlY3QgeD0nMjgnIHk9JzQ2JyB3aWR0aD0nMTAnIGhlaWdodD0nMTAnLz48cmVjdCB4PSc2MicgeT0nNDYnIHdpZHRoPScxMCcgaGVpZ2h0PScxMCcvPjwvc3ZnPg==",
-       "ratio": 0.8
+       "src": "bilder/blaetter/symbole/mul-house.webp",
+       "ratio": 1.2978
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMzAgMjRRNTAgMTAgNzAgMjRRODAgNDAgNzAgNjJRNTAgNzYgMzAgNjJRMjAgNDAgMzAgMjRaJy8+PHBhdGggZD0nTTMwIDI0UTEwIDE4IDE0IDQ0UTE4IDU4IDI4IDQ4JyBmaWxsPScjZDlkOWQ5Jy8+PHBhdGggZD0nTTcwIDI0UTkwIDE4IDg2IDQ0UTgyIDU4IDcyIDQ4JyBmaWxsPScjZDlkOWQ5Jy8+PGNpcmNsZSBjeD0nNDEnIGN5PSczOCcgcj0nMycgZmlsbD0nIzIyMicvPjxjaXJjbGUgY3g9JzU5JyBjeT0nMzgnIHI9JzMnIGZpbGw9JyMyMjInLz48ZWxsaXBzZSBjeD0nNTAnIGN5PSc1Micgcng9JzYnIHJ5PSc0JyBmaWxsPScjMjIyJy8+PHBhdGggZD0nTTUwIDU2djZxLTYgNi0xMiAxTTUwIDYycTYgNiAxMiAxJy8+PC9zdmc+",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-dog.webp",
+       "ratio": 0.7675
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNMzQgNzZWNTRMMTggMzhxLTQtNiAyLTh0MTIgMTBWMTZxMC03IDYtN3Q2IDd2MjBWMTBxMC03IDYtN3Q2IDd2MjZWMTRxMC03IDYtN3Q2IDd2MzBWMjZxMC02IDUtNnQ1IDd2MjlRNzMgNzAgNjQgNzZaJyBmaWxsPScjZDlkOWQ5Jy8+PC9zdmc+",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-right-hand.webp",
+       "ratio": 1.7559
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgODAnIHdpZHRoPSc0MDAnIGhlaWdodD0nMzIwJyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48ZWxsaXBzZSBjeD0nNTUnIGN5PSc1MCcgcng9JzI3JyByeT0nMTcnIGZpbGw9JyNkOWQ5ZDknLz48Y2lyY2xlIGN4PSczMCcgY3k9JzMwJyByPScxMCcvPjxwYXRoIGQ9J00yOCA0MlExMCA0NiAxMiA1NlEyMiA2MiAzNiA2MCcvPjxjaXJjbGUgY3g9JzI0JyBjeT0nNDgnIHI9JzInIGZpbGw9JyMyMjInLz48cGF0aCBkPSdNODIgNTJROTggNTIgOTQgNjhROTAgNzYgODAgNzAnLz48cGF0aCBkPSdNNDYgNjZ2Nk02NiA2NnY2Jy8+PC9zdmc+",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-mouse.webp",
+       "ratio": 0.8409
       }
      ],
      "bh": 10,

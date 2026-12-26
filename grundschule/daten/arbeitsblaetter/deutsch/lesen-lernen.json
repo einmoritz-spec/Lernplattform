@@ -19,12 +19,12 @@
      "nebeneinander": true,
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgNDAgNTAgMTAgODYgNDAiIC8+PHBhdGggZD0iTTIyIDM2Vjc0SDc4VjM2Ii8+PHBhdGggZD0iTTQyIDc0VjUySDU4Vjc0IiBmaWxsPSIjZDlkOWQ5Ii8+PHJlY3QgeD0iMjgiIHk9IjQ2IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiLz48cmVjdCB4PSI2MiIgeT0iNDYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIvPjwvc3ZnPg==",
-       "ratio": 0.8
+       "src": "bilder/blaetter/symbole/mul-house.webp",
+       "ratio": 1.2978
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFoiIGZpbGw9IiNkOWQ5ZDkiLz48cGF0aCBkPSJNMjcgMTdINzNNNTAgMTdWMzIiLz48L3N2Zz4=",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-trousers.webp",
+       "ratio": 1.9615
       }
      ],
      "bh": 15,
@@ -37,16 +37,16 @@
      "nebeneinander": true,
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjI2IiByPSIyMCIgZmlsbD0iI2Q5ZDlkOSIvPjxwYXRoIGQ9Ik0zOCAyNkMzOCAxNCA2MiAxNCA2MiAyN0M2MiAzNyA0NSAzNyA0NSAyOEM0NSAyMiA1NiAyMSA1NSAyOCIvPjxwYXRoIGQ9Ik01MCA0NlY3NiIvPjxwYXRoIGQ9Ik01MCA2MkMzOCA2MiAzMCA1NiAyOCA1MEM0MCA0OCA0OCA1NCA1MCA2MloiLz48cGF0aCBkPSJNNTAgNjhDNjAgNzAgNzAgNjQgNzIgNTZDNjAgNTYgNTIgNjAgNTAgNjhaIi8+PC9zdmc+",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-rose.webp",
+       "ratio": 1.546
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjggOEg3Mkw4MCA3NEg1OEw1MCAzMkw0MiA3NEgyMFoiIGZpbGw9IiNkOWQ5ZDkiLz48cGF0aCBkPSJNMjcgMTdINzNNNTAgMTdWMzIiLz48L3N2Zz4=",
-       "ratio": 0.8
+       "src": "bilder/blaetter/deutsch/d2-trousers.webp",
+       "ratio": 1.9615
       },
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjYgMThWNjZDMjYgNzcgNzQgNzcgNzQgNjZWMTgiLz48ZWxsaXBzZSBjeD0iNTAiIGN5PSIxOCIgcng9IjI0IiByeT0iOCIgZmlsbD0iI2Q5ZDlkOSIvPjxwYXRoIGQ9Ik0yNiAzMkMzMiA0MCA2OCA0MCA3NCAzMk0yNiA1NkMzMiA2NCA2OCA2NCA3NCA1NiIvPjwvc3ZnPg==",
-       "ratio": 0.8
+       "src": "bilder/blaetter/symbole/mul-tin-can.webp",
+       "ratio": 1.3842
       }
      ],
      "bh": 15,
