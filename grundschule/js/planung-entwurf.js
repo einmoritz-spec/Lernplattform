@@ -398,7 +398,7 @@
         shading: o.kopf ? GRAU : o.hell ? { fill: "F6F6F6", type: D.ShadingType.CLEAR, color: "auto" } : undefined, width: { size: o.w, type: D.WidthType.DXA }, margins: { top: 60, bottom: 60, left: 90, right: 90 } });
       const tab = (kopf, zeilen, br, o = {}) => new D.Table({ columnWidths: br, width: { size: br.reduce((a, b) => a + b, 0), type: D.WidthType.DXA }, layout: D.TableLayoutType.FIXED, rows: [
         new D.TableRow({ tableHeader: true, children: kopf.map((x, i) => zz(x, { kopf: true, w: br[i] })) }),
-        ...zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((x, i) => zz(typeof x === "object" && x ? x.s : x, { w: br[i], bold: x?.bold, hell: x?.hell })) }))] });
+        ...zeilen.map(r => new D.TableRow({ cantSplit: true, children: r.map((x, i) => { const o = typeof x === "object" && x ? x : { s: x }; return zz(o.s, { w: br[i], bold: o.bold, hell: o.hell }); }) }))] }); // nicht x?.bold: bei Text ist das die Methode String.prototype.bold, also immer wahr
       const luft = () => abs("", { after: 60 });
       const BREIT = 9070; // A4 hoch, Ränder 2,5 cm
 
