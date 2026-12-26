@@ -42,6 +42,12 @@ function auflage(vielecke) {
   const o = []; for (const { p, q } of vielecke) for (const [v, y, um] of [[q || p, DICK + .004, 0], [p, -.004, 1]]) { const r = uhr(v) ? v : [...v].reverse(); for (let i = 1; i < r.length - 1; i++) for (const c of um ? [0, i + 1, i] : [0, i, i + 1]) o.push(r[c][0], y, r[c][1]); }
   return geo(o);
 }
+/* Schmale Leiste genau auf den Außenkanten von p, von der Matte bis knapp über die Pappe */
+function umriss(p, b = .021) {
+  const rand = d => einruecken(p, p.map(() => d)), a = rand(-b), i = rand(b), h = DICK + .005, o = [], vier = (...q) => [0, 1, 2, 0, 2, 3].forEach(k => o.push(...q[k]));
+  p.forEach((_, e) => { const f = (e + 1) % p.length, P = (v, k, y) => [v[k][0], y, v[k][1]]; for (const y of [-.004, h]) vier(P(a, e, y), P(a, f, y), P(i, f, y), P(i, e, y)); for (const v of [a, i]) vier(P(v, e, -.004), P(v, f, -.004), P(v, f, h), P(v, e, h)); });
+  return geo(o);
+}
 const rund = (x, z, r, n = 24) => Array.from({ length: n }, (_, i) => [x + Math.cos(i / n * 2 * Math.PI) * r, z + Math.sin(i / n * 2 * Math.PI) * r]);
 /* Mantel: u läuft quer (Bogen), v längs. Liefert den Punkt außen und die Richtung nach innen */
 function mantelPunkt(m, t, u, v, w, w0 = 0) {
@@ -85,7 +91,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Körpernetz zum Falten. Pfeiltasten drehen, Leertaste faltet."></canvas><div class="kn-schilder" aria-hidden="true"></div>
     <div class="kn-oben"><div class="kn-ansicht" role="group" aria-label="Ansicht">${ANSICHT.map(([k, t]) => `<button data-a="${k}">${t}</button>`).join("")}</div></div>
     <div class="kn-schalter"></div>
-    <div class="kn-unten"><div class="kn-wert" aria-live="polite"></div><div class="kn-klein" hidden>Der Rahmen bleibt am Boden</div>
+    <div class="kn-unten"><div class="kn-wert" aria-live="polite"></div>
       <div class="kn-regler"><button class="kn-lauf"></button><input type="range" min="0" max="1" step="any" value="0" aria-label="Falten"></div>
       <div class="kn-wahl"></div></div><div class="kn-lade" hidden></div>`;
   if (allein) el.querySelector(".kn-oben").hidden = true;
@@ -115,7 +121,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
   /* feine Papierkörnung */
   let z0 = 11; const wuerfeln = () => (z0 = (z0 * 16807) % 2147483647) / 2147483647, korn = new Uint8Array(128 * 128 * 4); for (let i = 0; i < korn.length; i += 4) { korn[i] = korn[i + 1] = korn[i + 2] = 110 + wuerfeln() * 90; korn[i + 3] = 255; }
   const papier = merke(new T.DataTexture(korn, 128, 128)); papier.wrapS = papier.wrapT = T.RepeatWrapping; papier.magFilter = T.LinearFilter; papier.minFilter = T.LinearMipmapLinearFilter; papier.generateMipmaps = true; papier.needsUpdate = true;
-  const strich = merke(new T.LineBasicMaterial({ color: 0x0a1626, transparent: true, opacity: .3 })), schwarz = merke(new T.MeshStandardMaterial({ color: 0x1a2233, roughness: .6 })), rahmen = merke(new T.MeshStandardMaterial({ color: 0x0d1830, roughness: .6 }));
+  const strich = merke(new T.LineBasicMaterial({ color: 0x0a1626, transparent: true, opacity: .3 })), schwarz = merke(new T.MeshStandardMaterial({ color: 0x1a2233, roughness: .6 })), rahmen = merke(new T.MeshBasicMaterial({ color: 0x000000, side: T.DoubleSide }));
   const lueckenstrich = merke(new T.LineBasicMaterial({ color: 0xffd84d }));
   const platz = merke(new T.MeshBasicMaterial({ transparent: true, depthWrite: false, map: leinwand(128, 128, x => { x.strokeStyle = "#fff"; x.lineWidth = 5; x.setLineDash([14, 10]); x.beginPath(); x.roundRect(8, 8, 112, 112, 14); x.stroke(); x.setLineDash([]); x.lineWidth = 9; x.lineCap = "round"; x.beginPath(); x.moveTo(64, 44); x.lineTo(64, 84); x.moveTo(44, 64); x.lineTo(84, 64); x.stroke(); }), opacity: .62 })), platzForm = merke(new T.PlaneGeometry(.94, .94));
   const sternBild = leinwand(256, 256, x => { x.fillStyle = "#1a2233"; x.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 48 : 112, a = i * Math.PI / 5 - Math.PI / 2; x.lineTo(128 + Math.cos(a) * r, 132 + Math.sin(a) * r); } x.fill(); });
@@ -152,8 +158,8 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
       if (x.F?.doppelt && x.rot) c = ROT;
       x.m.material.color.setHex(c); x.m.material.emissive.setHex(x.F?.doppelt && x.rot ? 0x5a0000 : 0);
       const auf = (form, stoff, eigen) => { const o = new T.Mesh(form, stoff); o.receiveShadow = true; o.userData = { auf: true, form: eigen, stoff: eigen && stoff !== schwarz }; x.m.add(o); return o; };
-      /* Rahmen um die Fläche, die beim Falten liegen bleibt (Wunsch von Moritz, 26.12.2026). Zylinder und Kegel rollen, dort liegt keine */
-      if (x === boden() && (g || Z.ansicht === "bauen")) { const n = x.F.p.length, ring = v => { const s = einruecken(v, v.map(() => .1)); return v.map((_, e) => [v[e], v[(e + 1) % n], s[(e + 1) % n], s[e]]); }, u = ring(x.F.p), o = ring(einruecken(x.F.p, x.w)); auf(auflage(u.map((p, i) => ({ p, q: o[i] }))), rahmen, true).userData.stoff = false; }
+      /* Dünner schwarzer Rahmen auf den Außenkanten der Fläche, die beim Falten liegen bleibt (Wunsch von Moritz, 26.12.2026). Zylinder und Kegel rollen, dort liegt keine */
+      if (x === boden() && (g || Z.ansicht === "bauen")) auf(umriss(x.F.p), rahmen, true).userData.stoff = false;
       if (farbe === "augen" && x.F.auge) auf(auflage(AUGEN[x.F.auge].map(([a, b]) => ({ p: rund(x.mitte[0] + a * .25, x.mitte[1] + b * .25, .095) }))), schwarz, true);
       if (farbe === "kanten") N.paare.forEach((paar, k) => { for (const [i, e] of paar) if (i === x.i) {
         const n = x.F.p.length, q = einruecken(x.F.p, x.w), b = x.F.p.map((_, j) => j === e ? .15 : 0), streif = v => { const s = einruecken(v, b); return [v[e], v[(e + 1) % n], s[(e + 1) % n], s[e]]; };
@@ -190,7 +196,7 @@ export function koerpernetze(feld, { tempo = false, stand = null, beiRege = null
 
   /* ---------- Ansichten ---------- */
   let zellen = [[0, 0]]; const gefunden = new Map(); let frisch = null, A = null, spruch = null;
-  const melden = () => { const [t, art = ""] = spruch || [standard()]; wert.className = "kn-wert " + art; wert.hidden = !t; if (wert.textContent !== t) wert.textContent = t; $(".kn-klein").hidden = !boden() || !(Z.ansicht === "raetsel" ? !A?.fertig : Z.ansicht === "bauen" && !spruch); messeRand(); };
+  const melden = () => { const [t, art = ""] = spruch || [standard()]; wert.className = "kn-wert " + art; wert.hidden = !t; if (wert.textContent !== t) wert.textContent = t; messeRand(); };
   const standard = () => Z.ansicht === "koerper" ? KOERPER[Z.koerper].name + (Z.namen ? `: ${KOERPER[Z.koerper].zahlen}` : "") : Z.ansicht === "raetsel" ? { wuerfel: "Wird das ein Würfel?", gegen: "Was liegt gegenüber vom Stern?", koerper: "Welcher Körper wird das?" }[Z.raetsel] : allein ? gefunden.size === 11 ? "Alle 11 Würfelnetze gefunden!" : gefunden.size ? `${gefunden.size} von 11 Würfelnetzen gefunden` : "Finde alle 11 Würfelnetze" : "";
   /* Was nach dem Falten eines selbst gebauten Netzes oder im Rätsel dasteht */
   const warum = () => N.faltung.block ? "Vier Quadrate im Block" : N.faltung.doppelt.length === 1 ? "Zwei Flächen übereinander" : "Flächen übereinander";
