@@ -4,7 +4,7 @@
    Echt: Verlauf der Finsternis vom 31. Dezember 2028, Größe von Erde und Mond, Farbe und Helligkeitsverlauf im Schatten (licht.js, gerechnet mit
    tools/modell_mondrot.py), wo ein Strahl aus welcher Höhe auf der Mondebene ankommt, Verhältnis der Farben, die durch die Luft kommen.
    Verändert, steht auch hinter dem „i“: Abstand und Sonne verkleinert, Lufthülle dicker, Knick der Strahlen dadurch größer, dunkler Mond aufgehellt. */
-import * as T from "../erde-mond/three-klein.js";
+import * as T from "../three-klein.js";
 import { SCHATTEN, ZIEL, DURCH, WELLEN, KOMMT } from "./licht.js";
 
 const RAD = Math.PI / 180, MOND_R = 1737.4 / 6371, WEIT = 7, ECHT = 59.2, SONNE = .2774, SCHIEFE = 23.44 * RAD;
@@ -96,7 +96,9 @@ const INFO = `<p><strong>Warum rot?</strong> Sonnenlicht enthält alle Farben. A
 <p><strong>Anders als in echt:</strong> Sonne und Abstände sind verkleinert, die Lufthülle ist dicker und der Knick im Licht größer gezeichnet. Der rote Mond, der Lichtsaum und die Nachtseite der Erde sind stark aufgehellt. Auch vom roten Licht kommt nur ein kleiner Teil durch, gezeichnet ist mehr. Die Mondfarbe ist für klare Luft mit einigen Wolken gerechnet.</p>
 <p><strong>Quellen:</strong> <a href="https://science.nasa.gov/moon/eclipses/" target="_blank" rel="noopener">NASA, Eclipses and the Moon</a>; <a href="https://www.dlr.de/de/aktuelles/nachrichten/2018/3/20180720_laengste-totale-mondfinsternis-des-21-jahrhunderts-mit-grosser-marsopposition_28978" target="_blank" rel="noopener">DLR 2018</a>; <a href="https://arxiv.org/abs/2112.08966" target="_blank" rel="noopener">Mallama 2022</a>; <a href="https://cgvr.cs.uni-bremen.de/papers/cgf25/paper1037_CRC-1.pdf" target="_blank" rel="noopener">Schneegans u. a. 2025</a>. Bilder: NASA Earth Observatory (Erde), NASA’s Scientific Visualization Studio (Mond), NASA, SDO und STEREO (Sonne).</p>`;
 
-export function mondfinsternis(feld) {
+/* stand, beiRege, beiRuhe, lage, foto, halt: für Tafel und Mediathek, siehe js/modelle.js. Die Lichtpunkte fließen auch im Stillstand, die Ansicht bleibt dabei gleich;
+   halt() hält auch sie an (Stift an der Tafel), bis wieder jemand das Modell bedient. */
+export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = null } = {}) {
   const el = document.createElement("div"); el.className = "mf";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell einer Mondfinsternis"></canvas><div class="mf-schilder" aria-hidden="true"></div><div class="mf-blick"><span>So sehen wir ihn</span></div>
     <div class="mf-oben" role="group" aria-label="Ansicht"><button data-a="aussen">Von außen</button><button data-a="luft">In der Luft</button><button data-a="mond">Vom Mond aus</button></div>
@@ -145,7 +147,7 @@ export function mondfinsternis(feld) {
   const bahnen = []; for (let i = 0; i < 16; i++) for (const h of [3, 5.5, 8.5]) bahnen.push({ w: i / 16 * 2 * Math.PI, h, haupt: i % 8 === 0 });
   const NQ = 72, bandG = new T.BufferGeometry(), eck = (bahnen.length + 1) * (NQ - 1) * 6, puf = { position: new Float32Array(eck * 3), vor: new Float32Array(eck * 3), seite: new Float32Array(eck * 2), farbe: new Float32Array(eck * 4) };
   for (const [n, a] of Object.entries(puf)) { const b = new T.Float32BufferAttribute(a, n === "farbe" ? 4 : n === "seite" ? 2 : 3); bandG.setAttribute(n, b); puf[n] = b; }
-  const bandU = { feld: u(new T.Vector2(1, 1)), dicke: u(4) }, baender = mesh(bandG, mat(BAND_E, BAND_F, bandU, { ...licht, side: 2 })); baender.frustumCulled = false; baender.renderOrder = 4;
+  const bandU = { feld: u(new T.Vector2(1, 1)), dicke: u(4) }, baender = mesh(bandG, mat(BAND_E, BAND_F, bandU, { ...licht, side: T.DoubleSide })); baender.frustumCulled = false; baender.renderOrder = 4;
   const farbeNach = h => { const f = [0, 1, 2].map(k => 10 ** inKm(DURCH, h, 3, k)), m = Math.max(...f); return f.map(x => x / m); };
   const ZU_UNS = new T.Vector3(-.88, .42, .1).normalize();   // Punkt auf der Nachtseite, zu dem der Mond das Licht zurückwirft
   const mondFarbe = () => { const [y, z] = mondOrt(Z.std), f = (Z.luft ? mitLuft : ohneLuft)(Math.hypot(y, z)), m = Math.max(...f); return m < 1e-8 ? [0, 0, 0] : f.map(x => x / m); };
@@ -223,7 +225,7 @@ export function mondfinsternis(feld) {
   const hand = new Map(); let spreiz = 0, tipp = 0, bewegt = 0;
   const weite = () => { const [a, b] = [...hand.values()]; return Math.hypot(a.x - b.x, a.y - b.y); }, zoome = f => { flug = null; B.ab = klemm(B.ab * f, .12, 1.7); wach(); };
   const drehe = (x, y) => { if (Z.ansicht === "mond") return; flug = null; const m = Z.ansicht === "luft" ? .12 : .28; B.az += x * m; B.ho = klemm(B.ho + y * m, Z.ansicht === "luft" ? -12 : -85, 85); wach(); };
-  lw.addEventListener("pointerdown", e => { lw.setPointerCapture(e.pointerId); el.classList.add("dreht"); hand.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (hand.size === 1) bewegt = 0; if (hand.size === 2) spreiz = weite(); });
+  lw.addEventListener("pointerdown", e => { fest = false; wach(); lw.setPointerCapture(e.pointerId); el.classList.add("dreht"); hand.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (hand.size === 1) bewegt = 0; if (hand.size === 2) spreiz = weite(); });
   lw.addEventListener("pointermove", e => { const h = hand.get(e.pointerId); if (!h) return; const x = e.clientX - h.x, y = e.clientY - h.y; h.x = e.clientX; h.y = e.clientY; bewegt += Math.abs(x) + Math.abs(y); if (hand.size === 2) { const w = weite(); if (w > 10) { zoome(spreiz / w); spreiz = w; } } else drehe(x, y); });
   const los = e => { if (!hand.delete(e.pointerId)) return; if (!hand.size) el.classList.remove("dreht"); if (e.type === "pointerup" && bewegt < 8 && !hand.size) { if (e.timeStamp - tipp < 330) { fliege(); tipp = 0; } else tipp = e.timeStamp; } };
   lw.addEventListener("pointerup", los); lw.addEventListener("pointercancel", los);
@@ -231,10 +233,10 @@ export function mondfinsternis(feld) {
   lw.addEventListener("keydown", e => { const d = { ArrowLeft: [-24, 0], ArrowRight: [24, 0], ArrowUp: [0, -24], ArrowDown: [0, 24] }[e.key]; if (d) drehe(...d); else if (e.key === "+") zoome(.85); else if (e.key === "-") zoome(1.18); else if (e.key === "0") fliege(); else return; e.preventDefault(); });
 
   /* ---------- Zeichnen ---------- */
-  let id = 0, vorher = 0, tot = false, dichte = 1, voll = 1, glatt = 16, still = false, bereit = false, bilder = 0;
+  let id = 0, vorher = 0, tot = false, dichte = 1, voll = 1, glatt = 16, still = false, fest = false, bereit = false, bilder = 0, rege = null, schluessel = "", seit = 0;
   const wach = () => { if (!id && !tot && !still && !document.hidden) { vorher = 0; id = requestAnimationFrame(takt); } };
   function male(dt = 0) {
-    flugSchritt(dt); koernerZiehen(Math.min(dt, .1)); kameraSetzen(); const vomMond = Z.ansicht === "mond";
+    flugSchritt(dt); koernerZiehen(fest ? 0 : Math.min(dt, .1)); kameraSetzen(); const vomMond = Z.ansicht === "mond";
     R.setPixelRatio(dichte); R.setSize(W, H, false); R.setViewport(0, 0, W, H); R.clear();
     saum.visible = vomMond; baender.visible = koerner.visible = !vomMond; schattenrohr.visible = Z.ansicht === "aussen"; huelle.visible = !vomMond && Z.luft; sonne.visible = schein.visible = Z.ansicht === "aussen" || !!flug; mond.visible = !vomMond; erdeU.nur.value = vomMond ? 1 : 0;
     const nah = 1 / Math.max(B.h / 2.6, .2) ** .35; bandU.dicke.value = klemm(Math.min(W * .7, H) / 210, 1.8, 6) * nah * dichte; bandU.feld.value.set(W * dichte / 2, H * dichte / 2); kornU.groesse.value = klemm(Math.min(H, W) / 95, 4.5, 11) * nah * dichte;
@@ -245,11 +247,24 @@ export function mondfinsternis(feld) {
     const p = new T.Vector3(); for (const { s, o } of schilder) { p.copy(o).project(kam); const x = (p.x + 1) / 2 * W, b = s.firstChild.offsetWidth / 2 + 8; s.style.opacity = flug || p.z > 1 || Math.abs(p.x) > 1.3 || Math.abs(p.y) > .96 ? 0 : 1; s.style.transform = `translate(${klemm(x, b, W - b)}px,${(1 - p.y) / 2 * H}px)`; }
     bilder++;
   }
+  /* meldet Bewegung und Stillstand der Ansicht; true, solange noch etwas aussteht */
+  const r3 = x => Math.round(x * 1000) / 1000, lage = () => { const b = flug ? flug.zu : B; return { ansicht: Z.ansicht, std: r3(Z.std), luft: Z.luft, az: r3(b.az), ho: r3(b.ho), ab: r3(b.ab) }; };
+  function melden(t) {
+    const l = lage(), k = JSON.stringify(l); if (k !== schluessel || flug || Z.laeuft) { schluessel = k; seit = t; if (!rege) { if (rege === false) beiRege?.(); rege = true; } return true; }
+    if (rege && t - seit < 160) return true; if (rege) { rege = false; beiRuhe?.(l); } return false;
+  }
+  /* Der Stand kann aus einer Sicherung kommen: nur bekannte Werte nehmen */
+  function wieder(l) {
+    if (!l || typeof l !== "object") return; const zahl = (v, a, b) => Number.isFinite(v) && v >= a && v <= b, o = {};
+    if (Object.hasOwn(SICHT, l.ansicht)) o.ansicht = l.ansicht; if (zahl(l.std, -ZEIT, ZEIT)) o.std = l.std; if (typeof l.luft === "boolean") o.luft = l.luft;
+    setze(o, true); fliege(); flug.t = 1; flugSchritt(0); if (zahl(l.az, -1e6, 1e6)) B.az = l.az; if (zahl(l.ho, -85, 85)) B.ho = l.ho; if (zahl(l.ab, .12, 1.7)) B.ab = l.ab;
+  }
+  const foto = () => { dichte = voll; male(0); return new Promise((ok, nein) => lw.toBlob(b => b ? ok(b) : nein(new Error("kein Bild")), "image/jpeg", .92)); };
   function takt(t) {
     id = 0; if (tot) return; const dt = vorher ? (t - vorher) / 1000 : 0; vorher = t;
     if (dt > 0 && dt < .5) { glatt = misch(glatt, dt * 1000, .06); if (glatt > 27 && dichte > .8) { dichte = Math.max(dichte * .85, .8); glatt = 18; } }
     if (Z.laeuft) { Z.std = Math.min(Z.std + Math.min(dt, .1) * .32, ZEIT); if (Z.std >= ZEIT) Z.laeuft = false; stelle(); }
-    if (bereit) male(dt); if (!ruhig || Z.laeuft || flug) { if (!document.hidden && !still) id = requestAnimationFrame(takt); }
+    if (bereit) male(dt); if ((melden(t) || (!ruhig && !fest)) && !document.hidden && !still) id = requestAnimationFrame(takt);
   }
   let rahmen = null, warHoch = false;
   function messe() {
@@ -263,7 +278,7 @@ export function mondfinsternis(feld) {
   const sicht = () => wach(); document.addEventListener("visibilitychange", sicht);
 
   /* ---------- Bedienung ---------- */
-  const setze = (o, sofort) => { const alt = Z.ansicht; Object.assign(Z, o); if (Z.ansicht !== alt) { const vonMond = alt === "mond"; messe(); fliege(); if (vonMond || sofort) flug.t = 1; streuen(); } else if ("luft" in o) streuen(); stelle(); messe(); wach(); };
+  const setze = (o, sofort) => { fest = false; const alt = Z.ansicht; Object.assign(Z, o); if (Z.ansicht !== alt) { const vonMond = alt === "mond"; messe(); fliege(); if (vonMond || sofort) flug.t = 1; streuen(); } else if ("luft" in o) streuen(); stelle(); messe(); wach(); };
   el.querySelectorAll("[data-a]").forEach(b => b.addEventListener("click", () => setze({ ansicht: b.dataset.a })));
   $(".mf-luft").addEventListener("click", () => setze({ luft: !Z.luft }));
   $(".mf-lauf").addEventListener("click", () => setze({ laeuft: !Z.laeuft, std: !Z.laeuft && Z.std >= ZEIT - .02 ? -ZEIT : Z.std }));
@@ -286,8 +301,8 @@ export function mondfinsternis(feld) {
     for (const [n, z, f] of LISTE.slice(0, 6)) { try { await bild(n, fein, z, f); } catch (e) { gut = false; console.warn("Feines Bild fehlt:", e); } if (tot) return false; }
     el.dataset.stand = "fein"; wach(); return gut;
   })();
-  streuen(); messe(); stelle(); fliege(); flug.t = 1;
+  streuen(); messe(); stelle(); fliege(); flug.t = 1; if (stand) wieder(stand);
 
-  return { el, Z, szene, fertig, male, setze: o => setze(o, true), bilder: () => bilder, halt: an => { still = an; if (an) { cancelAnimationFrame(id); id = 0; } else wach(); }, korn, mondFarbe, mitLuft, erdort: (la, lo) => { szene.updateMatrixWorld(); return new T.Vector3(Math.cos(la * RAD) * Math.cos(lo * RAD), Math.sin(la * RAD), -Math.cos(la * RAD) * Math.sin(lo * RAD)).applyMatrix4(erde.matrixWorld).toArray(); },
+  return { el, Z, szene, fertig, male, lage, wieder, foto, halt: () => { if (Z.laeuft) { Z.laeuft = false; stelle(); } fest = true; }, setze: o => setze(o, true), bilder: () => bilder, steh: an => { still = an; if (an) { cancelAnimationFrame(id); id = 0; } else wach(); }, korn, mondFarbe, mitLuft, erdort: (la, lo) => { szene.updateMatrixWorld(); return new T.Vector3(Math.cos(la * RAD) * Math.cos(lo * RAD), Math.sin(la * RAD), -Math.cos(la * RAD) * Math.sin(lo * RAD)).applyMatrix4(erde.matrixWorld).toArray(); },
     weg() { tot = true; cancelAnimationFrame(id); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", sicht); texturen.forEach(t => t.dispose()); kugel.dispose(); bandG.dispose(); kornG.dispose(); R.dispose(); R.forceContextLoss(); el.remove(); } };
 }
