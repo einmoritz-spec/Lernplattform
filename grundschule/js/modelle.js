@@ -20,6 +20,10 @@ const LISTE = [
   { id: "koerpernetze", t: "Körpernetze", ordner: "modelle/koerpernetze/", datei: "koerpernetze.js", fn: "koerpernetze", css: "koerpernetze.css", bild: "vorschau.webp",
     w: ["Würfel", "Würfelnetz", "Quader", "Prisma", "Pyramide", "Zylinder", "Kegel", "Falten", "Geometrie", "Kanten", "Flächen"], bq: { a: "eigen" },
     themen: { "mathe/koerpernetze": null, "mathe/koerper": null } },
+  { id: "koerper", t: "Mein Körper", ordner: "modelle/koerper/", datei: "koerper.js", fn: "koerper", css: "../zerleg/zerleg.css", bild: "vorschau.webp",
+    w: ["Organe", "Skelett", "Knochen", "Gehirn", "Herz", "Lunge", "Leber", "Magen", "Darm", "Niere", "Blase", "Speiseröhre", "Luftröhre", "Schädel", "Rippen", "Wirbelsäule", "Becken", "Atmung", "Verdauung", "Anatomie"],
+    bq: { a: "netz", w: "3D-Modell nach BodyParts3D (© The Database Center for Life Science) und Human Reference Atlas (HuBMAP), vereinfacht und eingefärbt", l: "CC BY 4.0", u: "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" },
+    themen: { "sachunterricht/skelett": { ansicht: "skelett" }, "sachunterricht/ernaehrung": { ansicht: "organe" } } },
 ];
 const modell = id => LISTE.find(m => m.id === id);
 const vonThema = thema => LISTE.filter(m => thema in m.themen);

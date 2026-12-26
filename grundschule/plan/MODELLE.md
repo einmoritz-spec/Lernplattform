@@ -30,3 +30,11 @@ Mit dem Stift hält das Abspielen an. Striche gehören zur gezeigten Ansicht und
 Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im Repo-Ordner).
 
 „Warum rot?“ in „Sonne, Erde und Mond“ (Zusammen, Mondfinsternis) öffnet `modelle/mondfinsternis` im selben Feld. Moritz wollte dafür kein eigenes Modell in der Liste (26.12.2026). `erde-mond.js` reicht `lage`, `foto`, `halt`, `beiRege` und `beiRuhe` weiter, die Werte stehen mit `rot…` im selben Stand.
+
+## Modelle zum Zerlegen
+
+`modelle/zerleg/zerleg.js` ist der gemeinsame Betrachter für alles, was man auseinandernehmen kann. Ein neues Modell braucht nur einen Plan (Teile mit Name, Artikel, Farbe und Weg, Ansichten, Text hinter dem „i“) und Dateien im Format von `tools/modell_packen.py`. Vorbild: `modelle/koerper/`. Namen, Suchspiel, Einsetzen, Regler, Stand und Bild fürs Arbeitsblatt bringt der Betrachter mit.
+
+- **Größe** (Moritz, 26.12.2026: „dass es nicht riesig wird“): höchstens etwa 3 MB und 250.000 Dreiecke je Modell. Der Körper hat 1,4 MB und 215.000 Dreiecke.
+- **Namen** stehen nur an Teilen, die von der gezeigten Seite zu sehen sind. Verdecktes bekäme sonst eine Linie zum falschen Teil.
+- Test: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]`.
