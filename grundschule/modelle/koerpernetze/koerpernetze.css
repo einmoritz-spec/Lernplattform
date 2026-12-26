@@ -1,0 +1,49 @@
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(../../fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+html,body{margin:0;height:100%;background:#0a1626;overflow:hidden}
+#modell{position:fixed;inset:0}
+/* Alles unter .kn rechnet mit der Größe des Feldes, nicht des Fensters: So passt das Modell auch in ein Feld der Tafel. Leisten wie bei ../erde-mond. */
+.kn{position:relative;width:100%;height:100%;container-type:size;overflow:hidden;background:#0a1626;color:#fff;font:600 15px/1.35 Nunito,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.kn *{box-sizing:border-box}
+.kn canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-4px}
+.kn canvas:active{cursor:grabbing}
+.kn canvas.tippbar{cursor:pointer}
+.kn [hidden]{display:none!important}
+.kn-schilder{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.kn-schild{position:absolute;left:0;top:0;white-space:nowrap;font-weight:800;color:#0a1626;background:#ffffffeb;padding:1px 8px;border-radius:999px;font-size:13px;transition:opacity .15s;will-change:transform}
+.kn-oben{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;padding:10px 8px;pointer-events:none}
+.kn-ansicht{display:flex;pointer-events:auto}
+.kn button{font:inherit;color:#c3cfdf;border:0;background:none;cursor:pointer;min-height:44px;min-width:44px;border-radius:999px;padding:0 13px;white-space:nowrap;touch-action:manipulation;flex:none}
+.kn button:focus-visible,.kn input:focus-visible,.kn canvas:focus-visible{outline:3px solid #ffd84d;outline-offset:2px}
+.kn-ansicht button[aria-pressed=true]{color:#fff;font-weight:800;box-shadow:inset 0 -10px 0 -8px #fff;border-radius:0}
+.kn .bild{padding:0;width:44px;height:44px;display:grid;place-items:center;border-radius:12px}
+.kn .bild[aria-pressed=true]{background:#fff;color:#0b1018}
+.kn .bild svg{width:32px;height:32px;fill:currentColor}
+.kn .z,.kn .bild .z{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.kn .z .v{fill:currentColor;stroke:none}
+.kn .bild.leer{cursor:default}
+.kn .bild.leer::before{content:"";width:10px;height:10px;border-radius:3px;background:#ffffff40}
+.kn .bild.neu{animation:kn-neu .7s}
+.kn .haupt{background:#fff;color:#0b1018;font-weight:800;padding:0 24px}
+.kn-schalter{position:absolute;right:max(6px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:grid;gap:4px}
+.kn-unten{position:absolute;left:0;right:0;bottom:0;padding:0 10px 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;justify-items:center;pointer-events:none}
+.kn-unten>*{pointer-events:auto}
+.kn-wert{font-size:16px;font-weight:800;text-align:center;pointer-events:none;text-shadow:0 0 4px #0a1626,0 1px 8px #0a1626}
+.kn-wert.gut{color:#7df0b5}.kn-wert.nein{color:#ffb3a8}
+.kn-regler{display:flex;align-items:center;gap:10px;width:min(380px,100%)}
+.kn-regler input{flex:1;min-width:0;height:44px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
+.kn-regler input::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:#ffffff4d}
+.kn-regler input::-moz-range-track{height:5px;border-radius:3px;background:#ffffff4d}
+.kn-regler input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10.5px;border-radius:50%;background:#fff;border:0}
+.kn-regler input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:0}
+.kn .kn-lauf{width:44px;height:44px;padding:0;background:#fff;color:#0b1018;display:grid;place-items:center}
+.kn-wahl{display:flex;gap:4px;max-width:100%;overflow-x:auto;padding:3px;scrollbar-width:none}
+.kn-wahl::-webkit-scrollbar{display:none}
+.kn-lade{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;pointer-events:none}
+.kn-tempo{position:absolute;left:12px;top:72px;font:13px/1.4 ui-monospace,monospace;background:#000a;padding:6px 8px;border-radius:6px;white-space:pre;pointer-events:none}
+@keyframes kn-neu{0%{transform:scale(.4)}55%{transform:scale(1.18)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.kn .bild.neu{animation:none}}
+@container (max-width:680px){.kn-wahl{width:100%}.kn-wahl::before,.kn-wahl::after{content:"";margin:auto}}
+@container (max-width:400px){.kn-ansicht button{padding:0 9px}}
+@container (max-height:480px) and (min-width:700px){.kn-unten{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.kn-wert{grid-column:1/-1}.kn-wahl:only-child,.kn-regler[hidden]+.kn-wahl{grid-column:1/-1}}
+@container (min-width:1500px) and (min-height:800px){.kn{font-size:18px}.kn-wert{font-size:21px}.kn button{min-height:54px;min-width:54px}.kn-regler{width:520px}.kn .bild,.kn .kn-lauf{width:54px;height:54px}.kn .bild svg{width:40px;height:40px}.kn .z,.kn .bild .z{width:32px;height:32px}}
