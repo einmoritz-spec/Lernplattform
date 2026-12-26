@@ -103,7 +103,7 @@ export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = n
   const el = document.createElement("div"); el.className = "mf";
   el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell einer Mondfinsternis"></canvas><div class="mf-schilder" aria-hidden="true"></div><div class="mf-blick"><span>So sehen wir ihn</span></div>
     <div class="mf-oben" role="group" aria-label="Ansicht"><button data-a="aussen">Von außen</button><button data-a="luft">In der Luft</button><button data-a="mond">Vom Mond aus</button></div>
-    <div class="mf-unten"><div class="mf-satz" aria-live="polite"></div><div class="mf-leiste"><button class="mf-lauf"></button><input type="range" min="${-ZEIT}" max="${ZEIT}" step="0.01" aria-label="Lauf des Mondes">${zurueck ? `</div><div class="mf-schalter"><button class="mf-luft">Lufthülle</button><button class="mf-zurueck" aria-pressed="true">Warum rot?</button></div>` : `<button class="mf-luft">Lufthülle</button></div>`}</div>
+    <div class="mf-unten"><div class="mf-satz" aria-live="polite"></div><div class="mf-zeit"><span></span><span>1 Sekunde = 30 Minuten</span></div><div class="mf-leiste"><button class="mf-lauf"></button><input type="range" min="${-ZEIT}" max="${ZEIT}" step="0.01" aria-label="Lauf des Mondes">${zurueck ? `</div><div class="mf-schalter"><button class="mf-luft">Lufthülle</button><button class="mf-zurueck" aria-pressed="true">Warum rot?</button></div>` : `<button class="mf-luft">Lufthülle</button></div>`}</div>
     <button class="mf-i" aria-label="Erklärung und Quellen" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.4v.1"/></svg></button><div class="mf-info" hidden>${INFO}</div><div class="mf-lade">Das Modell wird geladen …</div>`;
   feld.append(el);
   const $ = s => el.querySelector(s), lw = $("canvas"), lade = $(".mf-lade"), regler = $("input"), blick = $(".mf-blick"), info = $(".mf-info");
@@ -197,7 +197,7 @@ export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = n
     const d = Math.hypot(y, z), noch = Z.std < 0 ? "noch nicht" : "nicht mehr";
     $(".mf-satz").textContent = d - MOND_R > MOFI.kern && Z.ansicht !== "mond" ? `Der Mond ist ${noch} im Kernschatten.` : d + MOND_R <= MOFI.kern + .01 ? SATZ[Z.ansicht][Z.luft ? 0 : 1] :
       Z.ansicht === "mond" ? d + SONNE > 1 ? `Die Sonne ist ${noch} ganz verdeckt.` : SATZ.mond[Z.luft ? 0 : 1] : Z.luft ? "Der helle Rand blendet. Das Rot fällt kaum auf." : SATZ[Z.ansicht][1];
-    const min = Math.round((MOFI.uhr + Z.std) * 60); regler.value = Z.std; regler.setAttribute("aria-valuetext", `31. Dezember 2028, ${Math.floor(min / 60)}:${String(min % 60).padStart(2, "0")} Uhr`);
+    const min = Math.round((MOFI.uhr + Z.std) * 60); regler.value = Z.std; const uhr = m => `31. Dezember 2028, ${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")} Uhr`, zeit = uhr(Math.round(min / 5) * 5), feld = $(".mf-zeit span"); regler.setAttribute("aria-valuetext", uhr(min)); if (feld.textContent !== zeit) feld.textContent = zeit;
     $(".mf-luft").setAttribute("aria-pressed", Z.luft); $(".mf-lauf").setAttribute("aria-label", Z.laeuft ? "Anhalten" : "Mond laufen lassen"); $(".mf-lauf").innerHTML = `<svg viewBox="0 0 24 24"><path d="${Z.laeuft ? "M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" : "M8 5v14l11-7z"}"/></svg>`;
     el.querySelectorAll("[data-a]").forEach(b => b.setAttribute("aria-pressed", b.dataset.a === Z.ansicht)); schilderBauen();
   }
@@ -264,7 +264,7 @@ export function mondfinsternis(feld, { stand = null, beiRege = null, beiRuhe = n
   function takt(t) {
     id = 0; if (tot) return; const dt = vorher ? (t - vorher) / 1000 : 0; vorher = t;
     if (dt > 0 && dt < .5) { glatt = misch(glatt, dt * 1000, .06); if (glatt > 27 && dichte > .8) { dichte = Math.max(dichte * .85, .8); glatt = 18; } }
-    if (Z.laeuft) { Z.std = Math.min(Z.std + Math.min(dt, .1) * .32, ZEIT); if (Z.std >= ZEIT) Z.laeuft = false; stelle(); }
+    if (Z.laeuft) { Z.std = Math.min(Z.std + Math.min(dt, .1) * .5, ZEIT); if (Z.std >= ZEIT) Z.laeuft = false; stelle(); }
     if (bereit) male(dt); if ((melden(t) || (!ruhig && !fest)) && !document.hidden && !still) id = requestAnimationFrame(takt);
   }
   let rahmen = null, warHoch = false;
