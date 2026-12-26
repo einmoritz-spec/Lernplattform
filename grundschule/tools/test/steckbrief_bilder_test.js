@@ -52,6 +52,32 @@ const kontrast = p => p.evaluate(() => {
     const k = await kontrast(p); pruefe(`${weg}, ${dunkel ? "dunkel" : "hell"}: kleinster Kontrast ${k[0].toFixed(1)} (${k[1]}: ${k[2]})`, k[0] >= 4.5);
     if (ZIEL) await p.screenshot({ path: `${ZIEL}/${weg.split("/")[1]}-${dunkel ? "dunkel" : "hell"}.png` });
   };
-  await Promise.all([voegel(), andere("sachunterricht/voegel", false), andere("sachunterricht/gewaesser", true), andere("sachunterricht/baeume", true)]);
+  /* Lebensmittel: jede Karte mit Bild, jeder neue Steckbrief mit Text- und Fotoquelle, Quellen lassen sich überall ausblenden */
+  const lebensmittel = async () => {
+    const p = await seite("sachunterricht/ernaehrung", false, { width: 1280, height: 900 });
+    const karten = await p.locator(".arb-k").count(), ohneQuelle = [], ohneBild = [], namen = [];
+    const alle = await p.evaluate(async () => {   // jede Karte öffnen und Bild und Quellen lesen
+      const aus = [];
+      for (const k of [...document.querySelectorAll(".arb-k")]) {
+        k.click(); const d = document.querySelector(".arb-dkopf").parentElement, i = d.querySelector(".arb-fotos img:last-child, .arb-zeich img");
+        const foto = !!d.querySelector(".arb-fotos"), q = [...d.querySelectorAll(".arb-quellen li")].map(x => x.textContent);
+        await i?.decode().catch(() => {}); aus.push({ name: d.querySelector("h3").textContent, bild: i?.naturalWidth > 0, foto, q });
+        d.querySelector(".arb-zu").click();
+      }
+      return aus;
+    });
+    for (const a of alle) { namen.push(a.name); if (!a.bild) ohneBild.push(a.name); if (a.q.length < (a.foto ? 2 : 1) || a.foto && !/^Foto: .+(CC|gemeinfrei)/.test(a.q.at(-1))) ohneQuelle.push(a.name); }
+    pruefe(`Lebensmittel: ${karten} Steckbriefe, alle Bilder laden ` + ohneBild.join(", "), karten >= 78 && !ohneBild.length);
+    pruefe("Lebensmittel: alle mit Quelle für den Text und das Foto " + ohneQuelle.join(", "), !ohneQuelle.length);
+    pruefe("Lebensmittel: kein Name doppelt", new Set(namen).size === karten);
+    const karte = n => p.locator(".arb-k").filter({ has: p.getByText(n, { exact: true }) });
+    await karte("Kichererbse").click();
+    const t = await p.textContent(".arb-quellen li:last-child"); pruefe("Kichererbse: Foto mit Urheber und Lizenz: " + t, /^Foto: .+(CC|gemeinfrei)/i.test(t) && await p.locator(".arb-quellen li").count() > 1);
+    if (ZIEL) await p.screenshot({ path: ZIEL + "/lebensmittel.png" });
+    await p.click("[data-quellen]"); pruefe("Quellen ausgeblendet", !await p.locator(".arb-quellen li").count());
+    await p.click(".arb-zu"); await karte("Tofu").click(); pruefe("bleiben beim nächsten Steckbrief ausgeblendet", !await p.locator(".arb-quellen li").count());
+    await p.click("[data-quellen]"); pruefe("und kommen zurück", await p.locator(".arb-quellen li").count() > 1);
+  };
+  await Promise.all([lebensmittel(), voegel(), andere("sachunterricht/voegel", false), andere("sachunterricht/gewaesser", true), andere("sachunterricht/baeume", true)]);
   await b.close(); console.log(fehler ? fehler + " Fehler" : "alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

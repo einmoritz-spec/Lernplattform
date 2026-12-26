@@ -184,7 +184,7 @@ function init(el) {
       const t = document.createElement("template"); t.innerHTML = a.beleg;
       const l = [...t.content.querySelectorAll("a.quelle")].map(q => {
         const name = (q.dataset.tip || "").split("\n")[0], seite = q.classList.contains("web") ? "" : q.textContent.trim();
-        return `<a href="#" data-buch="${esc(q.dataset.buch)}" data-tip="${esc(q.dataset.tip || "")}">${esc([name, seite].filter(Boolean).join(", "))}</a>`; });
+        return `<a href="#" data-buch="${esc(q.dataset.buch)}" data-tip="${esc(q.dataset.tip || "")}">${esc(name.includes(seite) ? name : name + ", " + seite)}</a>`; });
       if (nachweis) l.push(nachweis);
       if (!l.length) return "";
       const aus = quellenAus();
