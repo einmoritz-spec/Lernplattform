@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Nord- und Ostsee, Watt und Gezeiten, Strand und Düne, Salzwiese, Strandfunde, Tiere und Pflanzen der Küste, Fischerei und Meeresschutz.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/meer/kegelrobbe.webp
-buch: tpw 34–45, 48, 52–53, 176 | gwf 6–45 | nlpgez 1 | dsagez 326 | dwdmond 1 | dwdtide 1 | dwdsflut 1 | ubaostz 1 | ubameer 1 | ubatw 8 | dwdseeg 1 | dwdduen 1 | dwdwell 1 | dwdbran 1
+buch: tpw 34–45, 48, 52–53, 176 | gwf 6–45 | nlpgez 1 | dsagez 326 | dwdmond 1 | dwdtide 1 | dwdsflut 1 | ubaostz 1 | ubameer 1 | ubatw 8 | dwdseeg 1 | dwdduen 1 | dwdwell 1 | dwdbran 1 | sclfuew 4 | sclbvwas 25
 schlagworte: Meer, Nordsee, Ostsee, Küste, Watt, Wattenmeer, Ebbe, Flut, Gezeiten, Tidenhub, Bodden, Förde, Haff, Schäre, Sandbank, Strand, Spülsaum, Strandfunde, Düne, Salzwiese, Priel, Steilküste, Kreideküste, Helgoland, Deich, Küstenschutz, Hering, Kabeljau, Scholle, Robbe, Schweinswal, Qualle, Muschel, Schnecke, Wattwurm, Seepocke, Möwe, Fischerei, Plastikmüll
 feld: wasser
 ---
@@ -391,9 +391,8 @@ Mit einem kleinen Spaten ein Loch graben und die Wand betrachten: Oben liegt die
 - **Meeres-Steckbriefe:** Steckbriefe aus der Gewässerfibel vergleichen (Lebensalter, Länge, Gefährdung).
 
 ## Spiele und Methoden
-- **Ebbe-und-Flut-Spiel:** Die Klasse stellt mit Seilen eine Wattlandschaft dar; bei „Ebbe“ gehen die Kinder ins Watt, bei „Flut“ zurück auf die Düne. Wer zu spät zurück ist, muss einen Gezeitenplan erklären.
-- **Fundstück-Raten:** Ein Kind beschreibt ein Strandfundstück (ohne den Namen), die anderen raten.
-- **Dünen-Wandertafel:** In Gruppen je eine Dünenstufe mit Pflanzen und Tieren gestalten und dann gegenseitig vorstellen.
+- **Süß und salzig:** Jedes Kind zieht eine Karte mit einem Süßwasser- oder Meerestier und klammert sie sich an. Im Umhergehen finden sich alle zu zwei Mannschaften zusammen, den Süßwassertieren und den Salzwassertieren. [[sclfuew 4]]
+- **Die Meeresschildkröte und der Müll im Meer:** Die Kinder fahren Müll mit einem Spielzeuglaster zu einer Kiste, dem Schiff, spielen den Wind, der Stücke über Bord bläst, und kippen den Rest ins Meer. Mit Tüchern auf dem Kopf als Taucherbrillen sammeln sie alles wieder ein und überlegen, was man mehrfach verwenden kann. [[sclbvwas 25]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten mit Namen, Steckbriefe, Wortspeicher, Fundstück-Tabelle mit Bildern.

@@ -83,13 +83,6 @@ Wappen: ein silbern-rot gestreifter **Löwe** mit goldenen Krallen auf blauem Gr
 - **Mitmach-Museum:** Im Mathematikum in Gießen und im Wortreich in Bad Hersfeld probieren Kinder selbst aus. [[khp26 1]] Zurück in der Klasse stellt jede Gruppe eine Station vor.
 - **Vom Apfel zum Saft:** Äpfel pressen und kosten, dazu die Wetterau mit ihren Obstwiesen auf der Karte zeigen. [[khp26 40]]
 
-## Spiele und Methoden
-- **Hessen-Memory:** Stadt und Sehenswürdigkeit.
-- **Flüsse-Puzzle.**
-- **Bundesland-Bingo.**
-- **Stadt-Land-Fluss Hessen-Version.**
-- **Wer bin ich? (Orte/Persönlichkeiten).**
-
 ## Differenzierung
 - **Hilfen:** Karte mit Beschriftung, Bildkarten.
 - **Fördern:** Hauptstadt und eigene Region.

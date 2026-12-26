@@ -93,13 +93,6 @@ Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager i
 - **Wappen lesen:** Die acht Sterne zählen, vermuten, wofür sie stehen, und dann den achten Stern klären. [[thwap 1]] Danach entwirft jedes Kind ein Wappen für die Klasse.
 - **Sagenwanderung:** Eine Sage aus der Region oder die von Kaiser Barbarossa im Kyffhäuser [[kydenk 1]] erzählen und den Ort auf der Karte suchen.
 
-## Spiele und Methoden
-- **Thüringen-Memory.**
-- **Flüsse-Puzzle.**
-- **Landkreis-Bingo.**
-- **Stadt-Land-Fluss.**
-- **Wer bin ich?**
-
 ## Differenzierung
 - **Hilfen:** Karte mit Beschriftung, Bildkarten.
 - **Fördern:** Hauptstadt, Wappen, Heimatort.

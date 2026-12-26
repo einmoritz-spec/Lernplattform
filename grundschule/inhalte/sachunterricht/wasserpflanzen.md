@@ -228,12 +228,6 @@ Blüten und Blätter einer Wasser- oder Uferpflanze mit der Handlupe (7–10-fac
 - **Fremdlinge:** Springkraut, Wasserpest, Kalmus: Woher? Wie kam sie zu uns?
 - **Querverweise:** [Pflanzen wachsen](#/thema/sachunterricht/pflanzen-wachstum), [Fotosynthese](#/thema/sachunterricht/fotosynthese), [Nahrungskette](#/thema/sachunterricht/nahrungskette), [Kleintiere im Wasser](#/thema/sachunterricht/kleintiere-im-wasser), [Wasservögel](#/thema/sachunterricht/wasservoegel).
 
-## Spiele und Methoden
-- **Zonen-Staffel:** Karten mit Pflanzen in die richtige Uferzone legen.
-- **Pflanzen-Memory:** Foto ↔ Name.
-- **Wer bin ich?** Merkmale („Meine Stiele sind bis 3 m lang …“) raten.
-- **Pflanzen-Spaziergang:** Im Gelände Pflanzen nach Karten finden, aber nicht pflücken (Foto machen).
-
 ## Differenzierung
 - **Hilfen:** Fotos der Pflanzen, Zonenbild zum Beschriften, Lösungswörter vorgeben.
 - **Fördern:** Drei Zonen benennen und je eine Pflanze zuordnen; Wasserschierling erkennen und meiden.

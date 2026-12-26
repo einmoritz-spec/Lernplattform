@@ -229,13 +229,14 @@ Einladung zur Mission [[mat mlr:1]].
 - **Abschluss:** Quiz, gerettetes Obst verschenken oder zu Marmelade kochen, Fotos der Exkursion, Rettertagebuch zeigen, kleine Aufführung aus Sicht einer krummen Möhre oder weggeworfenen Banane mit Tipps, Informationsmaterial auslegen. [[mlr 8]]
 
 ## Spiele und Methoden
+- **Ich packe meine Einkaufstasche aus:** Reihum sagt jedes Kind, was es wohin räumt („Ich packe meine Einkaufstasche aus und lege ins Gemüsefach einen Salat“). Das nächste Kind wiederholt alles und ergänzt ein Lebensmittel für Kühlschrank oder Vorratsschrank. [[zgt 12]]
+- **Kugellager zur Lagerung:** Alle ziehen ein Los mit einem Lebensmittel und bilden einen Innen- und einen Außenkreis. Der äußere Kreis geht herum und bleibt beim Klatschen stehen: Jedes Kind sagt, wo das Lebensmittel seines Gegenübers gelagert wird, später dreht sich der innere Kreis. [[zgt 12]]
+- **Ampel-Abstimmung zu Wegwerfgründen:** Die Gruppen prüfen gesammelte Gründe wie „verdorben“ oder „schmeckt nicht“ und markieren sie: Rot heißt kein guter Grund, Orange unsicher oder uneinig, Grün guter Grund. Danach wird das Ergebnis in der Klasse besprochen. [[zgt 3]]
+- **Pausenbrot-Pantomime:** Eingeweihte Kinder spielen stumm vor, aus welchen Gründen jemand sein Pausenbrot wegwirft. Die Klasse beschreibt ohne zu werten, was passiert ist und ob sie das kennt. [[zgt 2]]
 - **Werde aktiv!** Aktionskarten ziehen: Freunde befragen, Oma oder Opa interviewen, eine Woche nichts Essbares wegwerfen, Tischaufsteller für die Mensa entwerfen. [[mat mlr:6]]
 - **Rollenspiel:** In die Rolle einer krummen Möhre oder einer weggeworfenen Banane schlüpfen und Tipps geben. [[mlr 8]]
 - **Blindverkostung:** Braune und helle Apfelstücke, reife und unreife Früchte. [[mlr 5–6]]
-- **„Ich packe meine Einkaufstasche aus“:** Lebensmittel reihum an den richtigen Ort im Kühlschrank räumen.
-- **Kugellager:** Lose mit Lebensmitteln ziehen; beim Klatschen sagen, wo das Lebensmittel des Gegenübers hingehört.
 - **Lager-Quiz** mit dem Bastelbogen Kühlschrank [[mat zgtbb:1]].
-- **Ampel-Abstimmung** zu Wegwerfgründen.
 
 ## Differenzierung
 - **Hilfen:** Infografik „Ist das noch gut?“ mit Bildern [[mat mlr:3]], Bewertungswörter auf dem Probierbogen vorgeben [[mat mlr:4]], Bildkarten des Ausschneidebogens, Satzanfänge für Merksätze.

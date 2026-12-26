@@ -112,13 +112,6 @@ Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, könne
 - **Keimungskarussell** bauen. [[mat 1.10]]
 - **Saatband** herstellen, das die Abstände der Samen festlegt. [[mat 1.11]]
 
-## Spiele und Methoden
-- **Pflanzenteile-Memory:** Bild und Name.
-- **Wachsen-Spiel:** Kinder spielen Samen, Keimen, Wachsen als Bewegungsspiel.
-- **Pflanzen-Quiz:** „Wer bin ich? Ich nehme Wasser auf und halte die Pflanze fest.“
-- **Samenspiel:** Samen erkennen, ordnen, wiegen.
-- **Gartenrätsel:** Rätsel zu Pflanzenteilen.
-
 ## Differenzierung
 - **Hilfen:** Bildkarten, Schritt-für-Schritt-Anleitung, Wortspeicher, Beobachtungsbogen mit Ankreuzen.
 - **Fördern:** Handelnd säen und beobachten, mündlich beschreiben.

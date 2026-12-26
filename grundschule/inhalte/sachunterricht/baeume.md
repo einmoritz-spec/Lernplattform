@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1 | spbaum 1 | spstr 1 | spkam 1 | spwtr 1 | nabuhf 1 | spnack 1 | lkb 87
+buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1 | spbaum 1 | spstr 1 | spkam 1 | spwtr 1 | nabuhf 1 | spnack 1 | lkb 87 | gizrossk 1 | sdwekast 1 | sdwulme 1 | lwfaspe 1 | nabuwint 1 | lwfsalw 41 | lwfweid 2 | fwsalix 1 | sdwrobin 1 | gizrobin 1 | sdwwaln 1 | sdwfeld 1 | sdweibe 1 | gizeibe 1 | sdwwach 1 | fwsambu 1 | wwholu 1 | spweissd 1 | nabvogel 1 | fwprunus 1 | fwprunusa 1 | nabbluet 1 | fwrosa 1 | bfp 23, 24, 26 | fwcornus 1 | sdwilex 1 | gizilex 1 | scwildt 26, 32, 23, 30 | sdwweide 1 | spplatan 1 | wwplatan 1
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
@@ -284,6 +284,254 @@ Typische Standorte: mittlere bis höhere Gebirgslagen
 Text: Tannenzapfen wachsen aufrecht am Zweig.
 :::
 
+:::steckbrief Rosskastanie [[sdwkast 1]] [[gizrossk 1]]
+Art: Die
+Latein: Aesculus hippocastanum
+bild: sachunterricht/baeume/steck-rosskastanie.webp
+foto: Alexis Tinker-Tsavalas, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/359006322
+gruppe: Laubbäume
+Höhe: 25 bis 30 m
+Lebensalter: 200 bis 300 Jahre
+Blätter: wie Finger angeordnet, aus 5 bis 7 Blättchen
+Früchte: glänzende, rotbraune Samen in grünen Stachelkapseln
+Typische Standorte: Parks und Alleen
+Giftig: ja, gering giftig, besonders grüne Schalen und unreife Früchte
+Text: Ihre Blätter sehen aus wie eine Hand mit Fingern. Im Mai trägt sie Blütenkerzen, die bis zu 30 cm lang werden. Eine Kerze kann aus mehr als 100 Blüten bestehen.
+:::
+
+:::steckbrief Esskastanie [[sdwekast 1]]
+Art: Die
+Latein: Castanea sativa
+bild: sachunterricht/baeume/steck-esskastanie.webp
+foto: Mattis, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/362489673
+gruppe: Laubbäume
+Höhe: bis 35 m
+Lebensalter: meist 150 bis 180 Jahre, manchmal bis 500
+Blätter: länglich und spitz zulaufend, 10 bis 30 cm lang
+Früchte: glatt, 2 bis 3 cm, in einer großen Fruchthülle
+Typische Standorte: milde Gegenden, nicht sehr trockene oder nasse Böden
+Text: Ihre langen, schmalen Blätter sehen ganz anders aus als die der Rosskastanie. Die Früchte fallen von Mitte September bis Mitte Oktober vom Baum. Die Esskastanie mag ein mildes Klima.
+:::
+
+:::steckbrief Bergulme [[sdwulme 1]]
+Art: Die
+Latein: Ulmus glabra
+bild: sachunterricht/baeume/steck-bergulme.webp
+foto: Jason Grant, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/349335100
+gruppe: Laubbäume
+Höhe: etwa 35 m
+Lebensalter: bis etwa 400 Jahre
+Blätter: gesägt, oft mit drei Spitzen, oben rau
+Früchte: Nüsschen mit breitem, dünnem Flügel ringsum
+Typische Standorte: Schluchtwälder, lockere und frische bis feuchte Böden
+Text: Ihre Blätter haben oft oben drei Spitzen und fühlen sich rau an. Die kleinen Nüsse sitzen mitten in einem dünnen Flügel. Die Bergulme wächst gern in Schluchtwäldern.
+:::
+
+:::steckbrief Zitterpappel [[lwfaspe 1]]
+Art: Die
+Latein: Populus tremula
+bild: sachunterricht/baeume/steck-zitterpappel.webp
+foto: Lídia Carrera, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/324570201
+gruppe: Laubbäume
+Höhe: bis etwa 30 m
+Lebensalter: meist 70 bis 100 Jahre
+Blätter: rundlich, Rand grob gewellt
+Früchte: kleine Kapseln mit vielen winzigen, behaarten Samen
+Typische Standorte: Waldränder, Kahlschläge, Hecken und Moore
+Text: Die Zitterpappel heißt auch Espe oder Aspe. Ihre Blattstiele sind seitlich platt, deshalb zittern die Blätter schon bei wenig Wind. Die winzigen Samen haben ein Haarbüschel und fliegen oft viele hundert Meter weit.
+:::
+
+:::steckbrief Salweide [[nabuwint 1]] [[lwfsalw 41]] [[lwfweid 2]] [[fwsalix 1]]
+Art: Die
+Latein: Salix caprea
+bild: sachunterricht/baeume/steck-salweide.webp
+foto: Ondřej Křivan, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/342623548
+gruppe: Laubbäume
+Höhe: Strauch oder Baum, bis 10 m
+Blätter: bis 10 cm, unten weich behaart
+Früchte: Kapseln, die aufspringen; die Samen fliegen davon
+Typische Standorte: Waldränder, Lichtungen, Kahlschläge, Steinbrüche und Kiesgruben
+Text: Die Salweide blüht schon Anfang März mit Kätzchen. Jeder Baum hat entweder nur männliche oder nur weibliche Blüten. Für Bienen und andere Insekten ist sie eine sehr wichtige Nahrung.
+:::
+
+:::steckbrief Robinie [[sdwrobin 1]] [[gizrobin 1]]
+Art: Die
+Latein: Robinia pseudoacacia
+bild: sachunterricht/baeume/steck-robinie.webp
+foto: Buckelkopfcichlide, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/364406101
+gruppe: Laubbäume
+Höhe: bis 30 m
+Lebensalter: bis 150 Jahre
+Blätter: gefiedert, 15 bis 30 cm lang
+Früchte: braune Hülsen mit bis zu 14 Samen
+Typische Standorte: warme Orte mit lockerem Boden
+Giftig: ja, vor allem die Rinde, auch Samen und Blätter
+Text: Die Robinie stammt aus Nordamerika. An den Zweigen sitzen spitze Dornen. Ihre Blüten liefern den Bienen viel Nektar.
+:::
+
+:::steckbrief Walnuss [[sdwwaln 1]]
+Art: Die
+Latein: Juglans regia
+bild: sachunterricht/baeume/steck-walnuss.webp
+foto: Buckelkopfcichlide, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/376168757
+gruppe: Laubbäume
+Höhe: bis 25 m
+Lebensalter: etwa 160 Jahre
+Blätter: gefiedert, aus 5 bis 9 Blättchen
+Früchte: Nuss in grüner, glatter Hülle
+Typische Standorte: Waldränder, ländliche Gegenden, Weinbaugebiete
+Text: Die Walnuss steckt in einer grünen, glatten Hülle. Im September platzt die Hülle auf. Vermutlich stammt der Baum ursprünglich aus Zentralasien.
+:::
+
+:::steckbrief Feldahorn [[sdwfeld 1]] [[lkb 87]]
+Art: Der
+Latein: Acer campestre
+bild: sachunterricht/baeume/steck-feldahorn.webp
+foto: Gianni Del Bufalo bygdb, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/367728478
+gruppe: Laubbäume
+Höhe: meist 10 bis 15 m
+Lebensalter: bis 200 Jahre
+Blätter: 5 bis 8 cm, mit 3 bis 5 runden Lappen
+Früchte: Flügelfrüchte mit waagrecht abstehenden Flügeln
+Typische Standorte: Waldränder, warme und kalkreiche Böden
+Text: Die Blätter des Feldahorns haben runde Lappen und sind ziemlich klein. Seine Früchte tragen zwei Flügel, die fast eine gerade Linie bilden. Im Sommer sind sie oft rot.
+:::
+
+:::steckbrief Eibe [[sdweibe 1]] [[lkb 87]] [[gizeibe 1]]
+Art: Die
+Latein: Taxus baccata
+bild: sachunterricht/baeume/steck-eibe.webp
+foto: Alexis Tinker-Tsavalas, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/334733520
+gruppe: Nadelbäume
+Höhe: bis etwa 20 m, auch als Strauch
+Lebensalter: über 1.000 Jahre möglich
+Blätter: Nadeln, etwa 3 cm lang
+Früchte: Samen in einem roten Samenmantel
+Typische Standorte: schattige Orte, kalkhaltige und lockere Böden
+Giftig: ja, sehr giftig, vor allem Nadeln und Samen
+Text: Die Eibe wächst sehr langsam und kann uralt werden. Ihr Samen sitzt in einem roten, fleischigen Becher, der wie eine Beere aussieht. Die Eibe ist sehr giftig, deshalb nichts von ihr in den Mund nehmen.
+:::
+
+:::steckbrief Wacholder [[sdwwach 1]]
+Art: Der
+Latein: Juniperus communis
+bild: sachunterricht/baeume/steck-wacholder.webp
+foto: ahabo, CC BY 4.0, iNaturalist | https://www.inaturalist.org/observations/346608101
+gruppe: Nadelbäume
+Höhe: bis 12 m, als Busch etwa 4 m
+Lebensalter: mehrere hundert Jahre
+Blätter: Nadeln, immer zu dritt um den Zweig
+Früchte: blauschwarze Beerenzapfen
+Typische Standorte: offene, helle Flächen wie Heiden und alte Schafweiden
+Text: Beim Wacholder stehen immer drei Nadeln zusammen rund um den Zweig. Seine Früchte sehen aus wie Beeren, sind aber kleine Zapfen. Sie brauchen zwei bis drei Jahre, bis sie reif sind.
+:::
+
+:::steckbrief Schwarzer Holunder [[fwsambu 1]] [[wwholu 1]] [[lkb 87]]
+Art: Der
+Latein: Sambucus nigra
+bild: sachunterricht/baeume/steck-schwarzer-holunder.webp
+foto: Elias Freyhof, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/352973937
+gruppe: Sträucher
+Höhe: 2 bis 7 m
+Blätter: gefiedert
+Früchte: kleine, purpurschwarze Steinfrüchte
+Typische Standorte: Waldränder, Hecken, Gebüsche, nährstoffreiche Böden
+Giftig: ja, schwach giftig, vor allem rohe Früchte
+Text: Der Holunder hat weiße Blüten, die wie ein Schirm zusammenstehen. Im Herbst hängen dunkle Früchte daran. Roh sind sie giftig.
+:::
+
+:::steckbrief Weißdorn [[spweissd 1]] [[lkb 87]] [[nabvogel 1]]
+Art: Der
+Latein: Crataegus
+bild: sachunterricht/baeume/steck-weissdorn.webp
+foto: Alexander Pohle, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/353014090
+gruppe: Sträucher
+Höhe: bis 7 m
+Blätter: einfach, unterschiedlich stark gelappt
+Früchte: kleine, meist rote Früchte wie winzige Äpfel
+Typische Standorte: Hecken, Gebüsche und Waldränder
+Text: Der Weißdorn hat Dornen und viele weiße Blüten. Die Blüten riechen unangenehm. Vom Eingriffeligen Weißdorn ernähren sich bis zu 32 Vogelarten.
+:::
+
+:::steckbrief Schlehe [[fwprunus 1]] [[fwprunusa 1]] [[nabbluet 1]]
+Art: Die
+Latein: Prunus spinosa
+bild: sachunterricht/baeume/steck-schlehe.webp
+foto: Lars, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/390353946
+gruppe: Sträucher
+Höhe: bis 4 m
+Früchte: blauschwarz bereifte Steinfrüchte, 6 bis 18 mm
+Typische Standorte: Hecken, Gebüsche, Waldränder und lichte Wälder
+Text: Die Schlehe heißt auch Schwarzdorn und hat viele lange Dornen. Ihre weißen Blüten erscheinen vor den Blättern. Sie treibt viele Sprosse aus den Wurzeln und bildet so dichtes Gestrüpp.
+:::
+
+:::steckbrief Hundsrose [[fwrosa 1]] [[nabvogel 1]] [[bfp 23]]
+Art: Die
+Latein: Rosa canina
+bild: sachunterricht/baeume/steck-hundsrose.webp
+foto: ☆.:°*angel*°:.☆, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/286614690
+gruppe: Sträucher
+Höhe: 1 bis 3 m
+Blätter: aus 5 bis 7 Blättchen
+Früchte: Hagebutten
+Typische Standorte: Gebüsche, Wald- und Wegränder, Magerrasen
+Text: Die Hundsrose ist eine wilde Rose mit gebogenen Stacheln. Ihre Blüten sind meist hellrosa. Aus ihnen werden Hagebutten, die Vögel gern fressen.
+:::
+
+:::steckbrief Kornelkirsche [[nabuwint 1]] [[lkb 87]] [[bfp 24]] [[fwcornus 1]]
+Art: Die
+Latein: Cornus mas
+bild: sachunterricht/baeume/steck-kornelkirsche.webp
+foto: Subir B. Shakya, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/344633661
+gruppe: Sträucher
+Höhe: 3 bis 6 m
+Blätter: eiförmig, vorn etwas zugespitzt
+Früchte: rote, längliche Steinfrüchte
+Typische Standorte: Hecken, Mittelgebirge, lehmige und kalkhaltige Böden
+Text: Die Kornelkirsche blüht schon Ende Februar oder Anfang März. Ihre gelben Blüten erscheinen lange vor den Blättern. Ihr Holz ist sehr hart.
+:::
+
+:::steckbrief Stechpalme [[sdwilex 1]] [[bfp 26]] [[gizilex 1]]
+Art: Die
+Latein: Ilex aquifolium
+bild: sachunterricht/baeume/steck-stechpalme.webp
+foto: sierratweedy, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/336950458
+gruppe: Sträucher
+Höhe: meist 6 bis 8 m, höchstens 15 m
+Lebensalter: meist bis 100 Jahre, selten viel älter
+Blätter: glänzend dunkelgrün, an unteren Zweigen stachelig
+Früchte: rote Steinfrüchte, so groß wie Erbsen
+Typische Standorte: oft im Schutz älterer Bäume
+Giftig: ja, alle Teile sind leicht giftig
+Text: Die Stechpalme ist auch im Winter grün. Weiter oben am Baum haben die Blätter oft keine Stacheln mehr. In der freien Natur ist sie geschützt.
+:::
+
+:::steckbrief Trauerweide [[lwfweid 1]] [[sdwweide 1]]
+Art: Die
+Latein: Salix alba 'Tristis'
+bild: sachunterricht/baeume/steck-trauerweide.webp
+foto: Liné1, CC BY-SA 3.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Salix_alba_%27Tristis%27_01_by_Line1.jpg
+gruppe: Laubbäume
+Blätter: lang und zugespitzt
+Blüte: Kätzchen, männliche und weibliche am selben Baum
+Typische Standorte: oft in Parks und Grünanlagen der Städte
+Text: Man erkennt die Trauerweide an ihren langen Zweigen, die nach unten hängen. Bei uns ist sie nicht heimisch. Sie kam im 17. Jahrhundert als Zierbaum hierher.
+:::
+
+:::steckbrief Platane [[spplatan 1]] [[wwplatan 1]]
+Art: Die
+Latein: Platanus × acerifolia
+bild: sachunterricht/baeume/steck-platane.webp
+foto: Nick Butcher, CC BY 4.0 (Ausschnitt), iNaturalist | https://www.inaturalist.org/observations/360147748
+gruppe: Laubbäume
+Höhe: bis 50 m
+Lebensalter: kann über 300 Jahre alt werden
+Blätter: handförmig gelappt
+Früchte: kleine Nüsse mit langen Haaren, in kugeligen Ständen
+Typische Standorte: Parks und Alleen; frische, tiefe Böden
+Text: Bei der Platane blättert die Rinde in Schuppen ab. Sie wächst schnell und ist unempfindlich. Deshalb steht sie oft an Straßen und in Parks.
+:::
+
 ## Typische Fehler
 - Alle Nadelbäume werden „Tannenbaum“ genannt.
 - Kastanien (Rosskastanie) werden für essbar gehalten.
@@ -316,12 +564,10 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - **Mein Baumname:** Warum heißt ein Baum so? Ortsnamen und Familiennamen (Eichhorn, Buchholz).
 
 ## Spiele und Methoden
-- **Baum-Memory:** Blatt, Frucht, Rinde.
-- **Blätter-Bingo:** Gefundene Blätter markieren.
-- **Wer bin ich?** Beschreibungen raten.
-- **Baumquiz:** Lehrkraft nennt Merkmale.
-- **Rindenfühlen:** Rinden im Sack unterscheiden.
-- **Waldmemory:** Naturmaterialien paarweise suchen.
+- **Baum-Memo:** Die Spielleitung legt 5 bis 10 Fundstücke aus der Natur unter ein Tuch und deckt sie etwa 15 Sekunden lang auf. Alle prägen sich die Sachen ein, suchen dann einige Minuten lang die gleichen in der Umgebung und vergleichen am Ende mit der Sammlung. [[scwildt 26]]
+- **Baumrätsel:** Alle sitzen mit geschlossenen Augen im Kreis, und die Spielleitung beschreibt einen Baum. Wer ihn erkennt, legt einen Finger an die Nase; dann rufen alle gemeinsam den Namen. [[scwildt 32]]
+- **Rettungsbaum:** Die Spielleitung fängt. Sobald sie eine Baumart ruft, laufen alle zu einem solchen Baum, an dem höchstens zwei Kinder stehen dürfen; wer vorher gefangen wird, fängt in der nächsten Runde mit. [[scwildt 23]]
+- **Knospensuche:** Jedes Kind bekommt mit geschlossenen Augen einen Zweig in die Hand und ertastet die Knospen. Dann sucht es das Kind mit dem passenden Zweig und zu zweit den Baum, von dem er stammt. [[scwildt 30]]
 
 ## Differenzierung
 - **Hilfen:** Bestimmungskarten mit Bildern, Zeichnungen, Partner-Suche; Baum-Steckbriefe in einfacher Sprache: Ahorn [[wfe 8]], Birke [[wfe 10]], Buche [[wfe 14]], Eberesche [[wfe 18]], Eiche [[wfe 19]], Erle [[wfe 22]], Fichte [[wfe 23]], Kiefer [[wfe 33]], Lärche [[wfe 35]], Tanne [[wfe 44]].

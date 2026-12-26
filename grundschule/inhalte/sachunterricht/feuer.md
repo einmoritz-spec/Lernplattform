@@ -207,10 +207,8 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 ## Spiele und Methoden
 ### Aus dem Ordner [[lfr 44, 81, 197–199]]
 - **1, 2 oder 3** mit Fragen zu Feuer, Notruf und Feuerwehr (z. B. „Was ist bei einem Brand besonders gefährlich?“), gut zur Zusammenfassung vor der Probe: Ziffern groß an die Tafel, die Kinder stellen sich vor die gewählte Ziffer; „Ihr seht gleich, ob ihr richtig steht! Wenn ich nun die Hand hochheb’.“ Variante: zwei Klassen treten in Vierergruppen gegeneinander an. [[lfr 197–199]]
-- **Verbrennungsdreieck** zum Auseinandernehmen: Wird ein Schenkel weggenommen, bricht das Dreieck zusammen – das Feuer ist gelöscht.
 - **Lückentext „Feuer und Rauch sind zwei dicke Freunde“.** [[mat lfr:8]]
 - **Lückentext „So verhalte ich mich richtig, wenn’s brennt!“.** [[mat lfr:10]]
-- **Laut um Hilfe rufen und winken** üben – unter Stress fällt das sonst schwer.
 
 ## Differenzierung
 ### Aus dem Ordner [[lfr 58–59, 83–84, 143]]

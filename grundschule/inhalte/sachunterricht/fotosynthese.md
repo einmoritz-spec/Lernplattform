@@ -92,11 +92,6 @@ Auf eine frische Kartoffelscheibe einen Tropfen **Iod-Kaliumiodid-Lösung** (Apo
 - **Blätter untersuchen:** Mit der Lupe Blattober- und Blattunterseite vergleichen; Herbstblätter sammeln und über das Verschwinden des Blattgrüns sprechen.
 - **Verbindung zur Nahrungskette:** Jede Kette am Tafelbild mit der Sonne beginnen lassen.
 
-## Spiele und Methoden
-- **Was braucht die Pflanze?** Bildkarten (Sonne, Gießkanne, Wolke mit Luft, Pizza, Erde) sortieren: Was braucht die Pflanze für die Fotosynthese, was nicht?
-- **Satzpuzzle** zur Wortgleichung.
-- **Bläschen-Wettbewerb:** Wie verändert sich die Bläschenzahl, wenn die Lampe näher kommt?
-
 ## Differenzierung
 - **Hilfen:** Schaubild mit farbigen Pfeilen, Wortspeicher, Lückentext.
 - **Fördern:** Nur „Licht + Wasser + Luft → Zucker + Sauerstoff“ in Bildern.

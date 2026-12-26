@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Mit Schablone, Stahlmaßstab, Geodreieck und Anschlagwinkel genau anzeichnen und prüfen.
 lehrplan: th26-we-2, th26-we-5, th26-we-8, th10-we-2, th10-we-6, th10-we-10, pr-te-dah1, pr-te-tb2
 bild: werken/messen.svg
-buch: swk 12–14, 22, 31, 33, 39, 43 | lpwe26 11 | lihhwz 5 | lpwe10 10 | dwmessen 1 | dmmass 1 | dwreissn 1 | dwmessf 1 | dwtoler 1 | dwdlf6 21, 185 | dwpara 1
+buch: swk 12–14, 22, 31, 33, 39, 43 | lpwe26 11 | lihhwz 5 | lpwe10 10 | dwmessen 1 | dmmass 1 | dwreissn 1 | dwmessf 1 | dwtoler 1 | dwdlf6 21, 185 | dwpara 1 | sfpikas 17
 werkzeug: massstab
 laender: th
 schlagworte: Messen, Anreißen, Anzeichnen, Schablone, Stahlmaßstab, Lineal, Geodreieck, Anschlagwinkel, Flachwinkel, Bezugskante, Bezugslinie, Zentimeter, Millimeter, Lichtspaltmethode, Prüfen
@@ -68,8 +68,7 @@ Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dic
 - **Spiel:** Das Spiel funktioniert wie das bekannte Mühlespiel. Hier erhält aber jeder Mitspieler nur drei Steine.
 
 ## Spiele und Methoden
-- **Schätzen und Messen:** erst schätzen, dann messen, Abweichung notieren.
-- **Partnerkontrolle:** Kind A misst, Kind B prüft nach.
+- **Wie groß ist wohl …?:** Jemand hält nacheinander zehn Gegenstände hoch, etwa Bleistift, Buch oder Schuh. Alle schätzen die Länge und schreiben sie auf; dann wird mit Maßband nachgemessen und verglichen, wer jeweils am nächsten lag und wie groß die Abweichung war. [[sfpikas 17]]
 
 ## Differenzierung
 - **Hilfen:** Stahlmaßstab mit farbig markierter 0, Maße nur in ganzen cm, vorgezeichnete Bezugskante.

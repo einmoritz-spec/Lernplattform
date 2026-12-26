@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Knochen, Gelenke und Muskeln – wie wir uns bewegen und warum Bewegung gesund ist.
 lehrplan: lsa-s34-mensch, he-s-natur, th26-s-1, th26-s-5, th15-s-2, pr-nawi-tb4, pr-ges
 bild: sachunterricht/skelett.svg
-buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1 | bzgahalt 3, 3–4, 4, 5, 7, 9, 17 | gvmus 1 | gvske 1 | gvgel 1 | bietenhard18 74 | idwranz 1 | ruepf16 25–26 | dwdsschar 1
+buch: iqsk 1 | iqws 1 | iqkn 1 | iqha 1 | iqfu 1 | iqsch 1 | iqkni 1 | iqseh 1 | lef 43, 45 | iqge 1 | iqhue 1 | gbbew 1 | iqmu 1 | bzgahalt 3, 3–4, 4, 5, 7, 9, 17 | gvmus 1 | gvske 1 | gvgel 1 | bietenhard18 74 | idwranz 1 | ruepf16 25–26 | dwdsschar 1 | sddguvw 11 | f4f 22
 schlagworte: Skelett, Knochen, Gelenke, Muskeln, Wirbelsäule, Schädel, Rippen, Beuger, Strecker, Bewegung, Haltung, Kugelgelenk, Scharniergelenk, Sitzhaltung
 ---
 ## Sachinfo
@@ -93,11 +93,8 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - **Bewegungsparcours:** Gelenke einsetzen und benennen.
 
 ## Spiele und Methoden
-- **Skelett-Puzzle.**
-- **Simon sagt (Körperteile).**
-- **Gelenkspiele:** Mit Bewegungen Gelenke raten.
-- **Memory Knochen und Namen.**
-- **Roboter-Spiel:** Bewegung mit eingeschränkten Gelenken.
+- **Schaufensterpuppen:** Zu zweit: Ein Kind bringt das andere, die „Schaufensterpuppe“, behutsam in eine Haltung und schmückt sie mit Tüchern oder Reifen. Die Puppe kann dabei die Augen schließen und errät, womit sie geschmückt wurde; dann wird gewechselt. [[sddguvw 11]]
+- **Menschen-Memory:** Ein oder zwei Kinder warten vor der Tür, die anderen verabreden sich paarweise auf je eine gleiche Bewegung und stellen sich gemischt in den Kreis. Die Ratenden „decken“ nacheinander zwei Kinder auf, die ihre Bewegung zeigen, bis alle Paare gefunden sind. [[f4f 22]]
 
 ## Differenzierung
 - **Hilfen:** Beschriftete Skelettbilder, Wortkarten.
