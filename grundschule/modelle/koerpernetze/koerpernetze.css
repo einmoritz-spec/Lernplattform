@@ -16,7 +16,7 @@
 .kn-ansicht button[aria-pressed=true]{color:#fff;font-weight:800;box-shadow:inset 0 -10px 0 -8px #fff;border-radius:0}
 .kn .bild{padding:0;width:44px;height:44px;display:grid;place-items:center;border-radius:12px}
 .kn .bild[aria-pressed=true]{background:#fff;color:#0b1018}
-.kn .bild svg{width:32px;height:32px;fill:currentColor}
+.kn .bild svg{width:36px;height:36px;fill:currentColor}
 .kn .z,.kn .bild .z{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .kn .z .v{fill:currentColor;stroke:none}
 .kn .bild.leer{cursor:default}
@@ -42,9 +42,12 @@
 @keyframes kn-neu{0%{transform:scale(.4)}55%{transform:scale(1.18)}100%{transform:none}}
 @media (prefers-reduced-motion:reduce){.kn .bild.neu{animation:none}}
 @container (max-width:680px){.kn-wahl{width:100%}.kn-wahl::before,.kn-wahl::after{content:"";margin:auto}}
+@container (max-width:680px) and (min-height:481px){.kn-unten{padding-bottom:calc(36px + env(safe-area-inset-bottom))}}
 @container (max-width:400px){.kn-ansicht button{padding:0 9px}}
 @container (max-height:480px) and (min-width:700px){.kn-unten{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.kn-wert{grid-column:1/-1}.kn-wahl:only-child,.kn-regler[hidden]+.kn-wahl{grid-column:1/-1}}
 @container (min-width:1500px) and (min-height:800px){.kn{font-size:18px}.kn-wert{font-size:21px}.kn button{min-height:54px;min-width:54px}.kn-regler{width:520px}.kn .bild,.kn .kn-lauf{width:54px;height:54px}.kn .bild svg{width:40px;height:40px}.kn .z,.kn .bild .z{width:32px;height:32px}}
 /* Beim Drehen treten die Leisten zurück, wie bei ../erde-mond */
 .kn-oben,.kn-unten,.kn-schalter{transition:opacity .25s}
 .kn.dreht .kn-oben,.kn.dreht .kn-unten,.kn.dreht .kn-schalter{opacity:.2}
+/* Tafel am Handy: oben links liegt dort schon der Knopf der Karte */
+@container (max-width:520px) and (min-height:481px){.kw-mo .kn-oben{padding-top:46px}}
