@@ -663,7 +663,13 @@ def md(text):
                   + (f'<i class="steck-latein">{html.escape(latein)}</i>' if latein else ""))
         h = (f'<details class="steckbrief"><summary>{kl}<span class="steck-kopf">{kopf_h}</span>{inline(beleg)}</summary>'
              f'<div class="steck-inhalt"><div class="steck-schild">Steckbrief</div>{dl}<div class="steck-unten">{img}{p_}</div></div></details>')
-        mq = re.search(r"\[\[(\w+) ([^\]]+)\]\]", beleg)
+        belege = re.findall(r"\[\[(\w+) ([^\]]+)\]\]", beleg)
+        def beleg_kurz(wid, ref):   # Webquelle ohne Seite und nur mit der Stelle: „BZfE: Tempeh in der Küche“ → „BZfE“
+            w_ = _werke().get(wid, {})
+            k_ = w_.get("kurz", wid)
+            return k_.split(": ")[0] if w_.get("web") else f"{k_} S. {ref}"
+        # mit Webquellen alle Belege nennen, sonst wie bisher nur den ersten
+        quelle_k = " · ".join(dict.fromkeys(beleg_kurz(*x) for x in (belege if any(_werke().get(w_, {}).get("web") for w_, _ in belege) else belege[:1])))
         # id schon hier (wie unten beim Thema), damit der Mini-Browser auf der Themenseite dieselben ids nutzt wie das Arbeitsblatt
         _sl = lambda t_: re.sub(r"[^a-z0-9]+", "-", t_.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
         tid_ = AKTUELL.get("id", "")
@@ -674,7 +680,7 @@ def md(text):
         STECK_AKT.append({"id": sid, "masse": masse, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
                           "bilder": [x.strip() for x in bild.split(",") if x.strip()],
                           "felder": [[k, re.sub(r"\s*\[\[[^\]]*\]\]", "", v)] for k, v in daten], "text": re.sub(r"\s*\[\[[^\]]*\]\]", "", absatz), **({"fotos": [foto]} if foto else {}),
-                          "quelle": (_werke().get(mq.group(1), {}).get("kurz", mq.group(1)) + " S. " + mq.group(2)) if mq else ""})
+                          "quelle": quelle_k})
         steck_puffer.append((gruppe, h, {"id": sid, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
             "bilder": [{"src": "bilder/" + x.strip(), "titel": (bildtitel if i == 0 and bildtitel else ""), "b": m_[0], "h": m_[1], **({"foto": foto, "url": foto_url} if foto and i == 0 else {})}
                        for i, (x, m_) in enumerate(zip([x for x in bild.split(",") if x.strip()], masse))],

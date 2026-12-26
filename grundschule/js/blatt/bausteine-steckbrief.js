@@ -545,10 +545,12 @@ function kQuellenZeile(chunk, W, P) {
   const GRETLER = "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023";
   const werke = new Map();
   for (const cd of chunk) {
-    const m = /^(.*?) S\. (.*)$/.exec(cd.quelle || ""), name = cd.zeichnung ? (m ? m[1] : cd.quelle) : GRETLER;
-    if (!name) continue;
-    if (!werke.has(name)) werke.set(name, new Set());
-    if (m) werke.get(name).add(m[2]);
+    for (const q of (cd.quelle || "").split(" · ")) {   // Steckbriefe mit Webquellen nennen mehrere Werke
+      const m = /^(.*?) S\. (.*)$/.exec(q), name = cd.zeichnung ? (m ? m[1] : q) : GRETLER;
+      if (!name) continue;
+      if (!werke.has(name)) werke.set(name, new Set());
+      if (m) werke.get(name).add(m[2]);
+    }
   }
   const fibel = [...werke.keys()].some(n => /fibel/i.test(n));
   const teile = [...werke].map(([n, s]) => n + (s.size ? ", S. " + [...s].join(", ") : ""));
@@ -823,7 +825,11 @@ if (AB.bildsatz) {
   const slug = t => t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const artikel = a => /^(der|die|das)$/i.test(a || "") ? a.toLowerCase() : "";
   const item = (s, b) => ({ f: b.replace(/\.webp$/, ""), w: s.name, a: artikel(s.art) });
-  const quelle = l => "Zeichnungen: " + [...new Set(l.map(s => (s.quelle || "").replace(/ S\. .*/, "")).filter(Boolean))].join(", ") + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)";
+  const quelle = l => {   // Fotos nennen Urheber und Lizenz, die Zeichnungen stammen aus den Fibeln
+    const z = l.filter(s => !s.fotos?.length), f = [...new Set(l.flatMap(s => s.fotos || []))];
+    const werke = [...new Set(z.map(s => (s.quelle || "").replace(/ S\. .*/, "")).filter(Boolean))];
+    return [werke.length && "Zeichnungen: " + werke.join(", ") + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)", f.length && "Fotos: " + f.join("; ")].filter(Boolean).join(" · ");
+  };
   const satz = (id, name, kat, l, bild = s => s.bilder[0]) => AB.bildsatz(id, { name, kat, thema: l[0].fach + "/" + l[0].thema, ordner: "bilder/", endung: ".webp", quelle: quelle(l), get qs() { return [...new Set(l.map(s => AB.quelleVonSteckbrief?.(s)).filter(Boolean))]; }, items: l.map(s => item(s, bild(s))) });
   const themen = {};
   for (const s of ROH()) if (s.bilder?.length && !s.werk) (themen[s.thema] ||= { titel: s.themaTitel, l: [] }).l.push(s);

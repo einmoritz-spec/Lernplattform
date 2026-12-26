@@ -58,6 +58,8 @@ function laden(werk) {
 
 /* Freie Steckbriefe einer Themenseite (Fibeln, Broschüren): Daten stehen als JSON im Platzhalter (tools/build.py, flush_steck).
    Felder und Text sind schon fertiges HTML (Links, Hervorhebungen). */
+const QUELLEN_KEY = "gsp.steckbriefQuellen";
+const quellenAus = () => { try { return localStorage.getItem(QUELLEN_KEY) === "aus"; } catch { return false; } };
 function freiDaten(el) {
   let roh = [];
   try { roh = JSON.parse(el.querySelector('script[type="application/json"]')?.textContent || "[]"); } catch { }
@@ -177,18 +179,32 @@ function init(el) {
         <button class="arb-los">${IC.blatt}Aufs Arbeitsblatt</button><button class="arb-weg" data-tip="Auswahl aufheben">${IC.zu}</button>`;
     }
     function feld(k, v, roh) { return `<div class="arb-f"><dt>${esc(k)}</dt><dd>${roh ? v : esc(v)}</dd></div>`; }
+    /* Quellen eines freien Steckbriefs als kleine Zeile unter dem Text, ausblendbar (die Wahl gilt für alle Steckbriefe) */
+    function quellenHtml(a, nachweis) {
+      const t = document.createElement("template"); t.innerHTML = a.beleg;
+      const l = [...t.content.querySelectorAll("a.quelle")].map(q => {
+        const name = (q.dataset.tip || "").split("\n")[0], seite = q.classList.contains("web") ? "" : q.textContent.trim();
+        return `<a href="#" data-buch="${esc(q.dataset.buch)}" data-tip="${esc(q.dataset.tip || "")}">${esc(name.includes(seite) ? name : name + ", " + seite)}</a>`; });
+      if (nachweis) l.push(nachweis);
+      if (!l.length) return "";
+      const aus = quellenAus();
+      return `<div class="arb-quellen"><button type="button" data-quellen aria-expanded="${!aus}">${aus ? "Quellen anzeigen" : "Quellen ausblenden"}</button>${aus ? "" : `<ul>${l.map(x => `<li>${x}</li>`).join("")}</ul>`}</div>`;
+    }
     /* freier Steckbrief: Zeichnung(en) ganz auf Weiß, Text und Felder als fertiges HTML */
     function freiDetail(a) {
       const bl = a.bilder || [];
       const nachweis = b => `Foto: ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto)}`;
-      const fotos = bl[0]?.foto ? `<div class="arb-fotos"><figure data-lupe="0"><img src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}"><figcaption>${nachweis(bl[0])}</figcaption></figure></div>`
+      const fotos = bl[0]?.foto ? `<div class="arb-fotos"><figure data-lupe="0">${bl[0].b / bl[0].h < 1.25   // hohe Fotos ganz zeigen, ohne die Felder weit nach unten zu schieben
+        ? `<span class="arb-hoch"><img class="hg" src="${esc(kleinBild(bl[0].src))}" alt=""><img class="vg" src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}"></span>`
+        : `<img src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}">`}</figure></div>`
         : bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
       return `<div class="arb-dkopf">
           <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
-          <div class="arb-dknopf">${fotoKnopf(a)}${a.beleg}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
+          <div class="arb-dknopf">${fotoKnopf(a)}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
           ${a.felder.length ? `<dl class="arb-felder">${a.felder.map(([k, v]) => feld(k, v, true)).join("")}</dl>` : ""}
           ${a.text ? `<p class="arb-text">${a.text}</p>` : ""}
+          ${quellenHtml(a, bl[0]?.foto ? nachweis(bl[0]) : "")}
         </div>`;
     }
     function zeichneDetail() {
@@ -275,6 +291,11 @@ function init(el) {
           k.classList.toggle("gew", Zs.wahl.has(a.id)); zeichneWahl(); if (Zs.akt === a) zeichneDetail(); return;
         }
         zeige(Zs.akt === a ? null : a, false); return;
+      }
+      if (t.closest("[data-quellen]")) {
+        try { localStorage.setItem(QUELLEN_KEY, quellenAus() ? "" : "aus"); } catch { }
+        const oben = detail.querySelector(".arb-dinhalt").scrollTop; zeichneDetail(); detail.querySelector(".arb-dinhalt").scrollTop = oben;
+        detail.querySelector("[data-quellen]")?.focus({ preventScroll: true }); return;
       }
       const fo = t.closest("[data-fotos]"); if (fo) { Pflanzenfotos.auf({ thema: (/^#\/thema\/([^/?]+\/[^/?]+)/.exec(location.hash) || [])[1], q: fo.dataset.fotos, name: Zs.akt?.name }); return; }
       const st = t.closest("[data-stimmen]"); if (st) { Artenstimmen.auf({ sammlung: st.dataset.sammlung, latein: st.dataset.stimmen, name: Zs.akt?.name }); return; }

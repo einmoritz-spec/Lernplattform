@@ -1035,6 +1035,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .schlank .arb-k{background:#fff;border-radius:9px}
 .schlank .arb-bild.foto,.schlank .arb-bild.leer{aspect-ratio:4/3}
 .schlank .arb-fotos{margin:0 -16px 8px}
+.schlank .arb-hoch{height:240px}
 .arb-fotos figcaption a{color:inherit}
 .schlank .arb-bild.zeichnung{aspect-ratio:4/3;background:#fff}
 .schlank .arb-bild.zeichnung img{padding:9px 9px 2px}
@@ -1050,6 +1051,13 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-zeich.paar img{max-height:180px}
 .arb-text{margin:10px 0 0;font-size:13.5px;line-height:1.45;color:var(--grau)}
 .schlank .arb-f{grid-template-columns:96px 1fr}
+.arb-quellen{margin:12px 0 0;padding-top:7px;border-top:1px solid var(--linie);font-size:11px;line-height:1.4;color:var(--hell)}
+.arb-quellen button{border:0;background:none;padding:2px 0;font:inherit;font-weight:700;color:var(--hell);cursor:pointer}
+.arb-quellen button:hover{color:var(--tinte)}
+.arb-quellen ul{list-style:none;margin:3px 0 0;padding:0}
+.arb-quellen li{margin:2px 0;overflow-wrap:anywhere}
+.arb-quellen a{color:inherit;text-decoration:underline;text-decoration-color:var(--linie);text-underline-offset:2px}
+.arb-quellen a:hover{color:var(--tinte)}
 .arb-lr i.lr-T,.arb-chip.lr-T svg,.arb-marken .lr-T.an svg{color:#2f8a4e}
 .arb-lr i.lr-S,.arb-chip.lr-S svg,.arb-marken .lr-S.an svg{color:#16808a}
 .arb-lr i.lr-B,.arb-chip.lr-B svg,.arb-marken .lr-B.an svg{color:#3c9fd6}
