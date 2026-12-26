@@ -58,6 +58,14 @@ Test: `node grundschule/tools/test/modelle_test.js` (Webserver auf Port 8765 im 
 - Tests: `node grundschule/tools/test/modell_koerper_test.js [ansichten|spiele|groessen]` und `modell_zerleg_test.js [zahn|bluete|dampfmaschine]`.
 - **Maschinen, die laufen** (Vorbild `modelle/dampfmaschine/`): Der Plan bekommt `gang` (Bewegungen über eine Umdrehung) und `ms` (Dauer). Im Schalter „Namen“ und in den Spielen steht die Maschine still. Während sie läuft, meldet der Betrachter kein `beiRege`, damit Striche an der Tafel liegen bleiben.
 
+## Würfelgebäude
+
+- `modelle/wuerfelgebaeude/`: `bau.js` rechnet (Bauplan, Ansichten, Rätsel), `wuerfelgebaeude.js` zeichnet. Drei Ansichten: Bauen, Ansichten, Rätsel (fünf Arten).
+- Gebäude = Höhenplan wie beim Baustein „Würfelgebäude“: Zeile 0 hinten, Spalte 0 links, bis 4 × 4 und 4 hoch.
+- In „Ansichten“ steht jede Wand der Seite gegenüber, deren Bild sie zeigt. Von genau einer Seite gesehen geht der Blickwinkel fast auf null, dann bleiben nur Quadrate übrig.
+- „Baue nach zwei Ansichten“ hat oft mehrere Lösungen, jede passende zählt.
+- Test: `node grundschule/tools/test/modell_wuerfelgebaeude_test.js`.
+
 ## Stellenwerte (Zahlenraum bis 100, bis 1000 und bis 1 000 000)
 
 - `modelle/stellenwerte/`: `stellen.js` rechnet (Zerlegen, Bündeln, Zahlwort, Rätsel), `stellenwerte.js` zeichnet. Drei Ansichten: Zahl legen, Echte Größe, Rätsel.
