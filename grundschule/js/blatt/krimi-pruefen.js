@@ -152,6 +152,8 @@ function suche(f, { H, grenze = 2, regel = true, knoten = 60000 } = {}) {
 /* ---------- Lösungsweg: immer das leichteste Vorgehen, wie ein Mensch mit Stift ----------
    1 Nur noch ein Feld passt · 2 Alle Felder einer Figur liegen in einer Reihe oder Spalte, oder dort kommt nur noch jemand infrage · 3 zwei Hinweise verbinden, Zahlen in Räumen · 4 zwei oder drei Figuren teilen sich Reihen · 5 die Regel „allein“ oder ausprobieren */
 const STUFEN = ["", "Sehr leicht", "Leicht", "Mittel", "Schwer", "Knifflig"], FEIN = ["", "zum Einstieg", "zum Üben", "für Schnelle"];
+/* Welche feinen Stufen es bei n × n Feldern gibt */
+const feinFuer = (stufe, n) => stufe === 1 ? n < 5 ? [1, 2] : n < 6 ? [1, 2, 3] : n < 7 ? [2, 3] : [3] : stufe === 2 ? n < 8 ? [1, 2, 3] : [3] : [];
 /* Hinweise, für die man nur in den Plan schauen muss, ohne an andere Figuren zu denken */
 const EINFACH = new Set(["in", "auf", "neben", "reihe", "spalte", "ganzlinks"]);
 /* Feine Stufe 1 bis 3 innerhalb von „Sehr leicht“ und „Leicht“.
@@ -336,6 +338,6 @@ function aufstellen(f, wunsch = null) {
   for (let t = 0; t < 6000; t++) { const s = wuerfeln([...Array(n).keys()]), felder = s.map((x, y) => x + "," + y); if (!felder.every(k => p.frei.includes(k))) continue; const w = wuerfeln(P), l = Object.fromEntries(w.map((id, i) => [id, xy(felder[i])])), g = { ...f, loesung: l }, T = taeter(g); if (T.length !== 1 || (wunsch && T[0] !== wunsch)) continue; ersatz ||= l; if (Object.values(zahlen(g)).filter(v => v === 1).length > 1) return l; }
   return ersatz;
 }
-const Pruefen = { M, art, breite, hoehe, zellen, xy, key, raeumeDa, zahlen, satz, text, wahr, gueltig, moegliche, wahre, wahreSpuren, spurenMoeglich, verstehe, suche, weg, taeter, befund, hilft, ergaenze, aufstellen, buchstabe, kind, plan: f => K.plan(fuerKern(f)), GRUPPE, GRUPPEN, STUFEN, FEIN, alleHinweise, DING: K.DING, dem, klein, gross, und: und_ };
+const Pruefen = { M, art, breite, hoehe, zellen, xy, key, raeumeDa, zahlen, satz, text, wahr, gueltig, moegliche, wahre, wahreSpuren, spurenMoeglich, verstehe, suche, weg, taeter, befund, hilft, ergaenze, aufstellen, buchstabe, kind, plan: f => K.plan(fuerKern(f)), GRUPPE, GRUPPEN, STUFEN, FEIN, feinFuer, alleHinweise, DING: K.DING, dem, klein, gross, und: und_ };
 if (typeof window !== "undefined") window.KrimiPruefen = Pruefen; if (typeof module !== "undefined") module.exports = Pruefen;
 })();

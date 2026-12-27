@@ -121,8 +121,12 @@ Ein Eintrag `krimi`, neben Sudoku unter Mathe, „Zahlen“, und über `ZUSATZ` 
 - Zeichnungen, Figuren und Grundregeln kommen unverändert aus `krimi/js/` (`zeichnen.js`, `leute.js`, `faelle.js`, `kern.js`). Hier dazu: `krimi-pruefen.js` (prüfen, Lösungen suchen, Lösungsweg, Sätze verstehen, Hinweise ergänzen), `krimi-vorlagen.js` (Orte, Räume, Gegenstände, Gesuchtes, Eingangsprüfung `sauber`), `bausteine-krimi.js` (Blatt), `krimi-ed.js` (Bauen in fünf Schritten).
 - **Erst aufstellen, dann schreiben.** Weil die Aufstellung feststeht, sagt der Editor schon beim Tippen, ob ein Satz stimmt. Versteht er einen eigenen Satz nicht, wählt man die Bedeutung aus, der Wortlaut bleibt. Er rät nie.
 - Fertig heißt: Jede Reihe und Spalte ist genau einmal besetzt, genau eine Figur ist allein mit dem Gesuchten, alle Hinweise stimmen, und es gibt genau eine Lösung. Die Schwierigkeit misst der Lösungsweg, nicht die Größe.
+- **Auswahl geordnet:** Gegenstände stehen in der Reihenfolge Raum, Ort, alles andere, dazu eine Suche. Nur die erste Gruppe ist offen. Was passt, ergibt sich aus den Raumlisten der Orte und dem Feld `ort`, neue Vorräte brauchen im Editor nichts Eigenes. Umbenannte Räume erkennt der Editor an Boden und Farbe. Räume, Gesuchtes und Figuren sind genauso geordnet.
 - Auf dem Blatt steht nie, wo das Gesuchte ist oder wer es war. Das zeigt nur die Lösung.
 - Alles bleibt möglichst auf einer Seite: Plan und Schrift werden in kleinen Schritten kleiner.
+- **Stufen:** fünf, in „Sehr leicht“ und „Leicht“ dazu drei feine (zum Einstieg, zum Üben, für Schnelle), gemessen am Lösungsweg. Was sie bedeuten, steht in `krimi/README.md`. Welche es bei welcher Größe gibt, sagt `KrimiPruefen.feinFuer`.
+- **Fertiges Rätsel** auf der Startseite: Ort, Größe und Stufe wählen, `KrimiVorlagen.raetsel` würfelt Plan, Figuren, Hinweise und das Gesuchte. Trifft es die Stufe nicht genau, sagt der Editor das.
+- **Tippkarten** (Schalter „Tippkarten auf eigener Seite“, von sich aus aus): je Schritt eine Karte zum Ausschneiden mit dem Gedankengang, die Lösung steht auf dem Kopf. Gerechnet in `krimi/js/tipps.js`, gezeichnet in `krimi-tipps.js`. Nur wenn das Rätsel genau eine Lösung hat, und nie auf dem Lösungsblatt. Gibt `render` ein `neueSeite` zurück (Höhe in mm, auch in `br`), beginnt der Rest immer auf einer neuen Seite.
 - Test: `tools/test/krimi_test.js`, ohne Browser mit `--rechnen`.
 
 ## Lesbarkeit (27.12.2026)

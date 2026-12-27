@@ -206,7 +206,8 @@ function wuerfeln(ort, n) {
           if (um.includes(d)) gut -= 1.2; if (!top || gut > top.gut) top = { gut, x, y }; }
         if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; imPlan[d] = (imPlan[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
     const tueren = tuerenSetzen(karte), fenster = []; for (const k of gr) if (!raeume[k].aussen) { const q = misch(feld(k)).find(([x, y]) => y === 0); if (q) fenster.push(q); }
-    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(OPFER.filter(q => !q.ort || q.ort === ort))[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
+    const hier = OPFER.filter(q => q.ort === ort);   // was nur an diesen Ort gehört, kommt öfter dran
+    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(hier.length && Math.random() < .7 ? hier : OPFER.filter(q => !q.ort))[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
   }
 }
 /* Raumnamen, die sich im Plan nicht überdecken (Maße wie in krimi/js/zeichnen.js) */

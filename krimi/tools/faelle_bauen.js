@@ -18,7 +18,7 @@ function wurf([id, ort, n, stufe, fein, ding, taeter, raum = '', ...text]) {
     if (b != taeter) { f.personen[f.personen.indexOf(b)] = taeter; f.loesung[taeter] = f.loesung[b]; f.wer[taeter] = V.figur(taeter); delete f.loesung[b]; delete f.wer[b]; f.hinweise = {}; for (const q of f.personen) f.hinweise[q] = []; }
     return true;
   } });
-  if (!r?.genau || r.fall.personen.some((q) => r.fall.hinweise[q].some((e) => /^(reihen|spalten)$/.test(e.h[0]) && Math.abs(e.h[2]) > 2))) return null;
+  if (!r?.genau || P.weg(r.fall).zuletzt != '?' || r.fall.personen.some((q) => r.fall.hinweise[q].some((e) => /^(reihen|spalten)$/.test(e.h[0]) && Math.abs(e.h[2]) > 2))) return null;
   const f = r.fall, h = f.personen.flatMap((q) => f.hinweise[q].map((e) => e.h)), arten = new Set(h.map((e) => e[0])), sorten = new Set(f.dinge.map((d) => d[0]));
   const je = Object.values(f.hinweise).map((l) => l.length), klein = Object.keys(f.raeume).map((k) => f.karte.join('').split(k).length - 1);
   const note = arten.size * 1.2 + sorten.size * .35 - h.filter((e) => /^(reihe|spalte)$/.test(e[0])).length * .9 - Math.max(...je) * .8 - (Math.min(...klein) < 3 ? 1.5 : 0) - (h.length - new Set(h.map(String)).size);
