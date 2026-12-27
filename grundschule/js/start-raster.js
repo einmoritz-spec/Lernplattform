@@ -11,7 +11,7 @@
     if (!l.length) return;
     const breite = s => +(/span (\d+)/.exec(getComputedStyle(s).gridColumnEnd) || getComputedStyle(s).gridColumn.match(/span (\d+)/) || [0, 12])[1];
     const alle = l.map(s => ({ s, b: breite(s), h: Math.ceil(s.offsetHeight) }));
-    const schritt = Math.min(...alle.map(x => x.b)); if (schritt >= 12) return;
+    const ggt = (a, b) => b ? ggt(b, a % b) : a, schritt = alle.reduce((a, x) => ggt(a, x.b), 12); /* nur Breite 8: Schritt 4 */ if (schritt >= 12) return;
     const gap = parseFloat(getComputedStyle(r).columnGap) || 18, n = 12 / schritt, oben = Array(n).fill(0), unten = Array(n).fill(null), rest = [...alle];
     const platz = b => { const k = Math.max(1, Math.round(b / schritt)); let best = null; for (let c = 0; c + k <= n; c++) { const y = Math.max(...oben.slice(c, c + k)); if (!best || y < best.y) best = { c, k, y }; } return best; };
     const setze = (x, p) => { x.c = p.c; x.k = p.k; x.y = p.y;

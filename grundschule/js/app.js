@@ -328,7 +328,7 @@ function zeigeStart() {
   document.body.classList.add("startseite");
   kopf(""); unterleiste("");
   const zahl = f => Z.index.filter(t => t.fach === f && passtLand(t)).length;
-  const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "arbeitsblatt/alle", trenn: true }];
+  const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "blaetter", trenn: true }];
   Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden, klassenleben, ladeSkript, sucheAuf });
 }
 
@@ -360,6 +360,7 @@ async function zeigeThema(fach, id) {
   kopf(fach); unterleiste("");
   const key = fach + "/" + id;
   Z.zuletzt = [key, ...Z.zuletzt.filter(k => k !== key)].slice(0, 12); ls.set("zuletzt", Z.zuletzt);
+  { const zeit = ls.get("zuletztZeit", {}); ls.set("zuletztZeit", Object.fromEntries(Z.zuletzt.map(k => [k, k === key ? Date.now() : zeit[k]]).filter(x => x[1]))); } // „Weiterarbeiten“ auf der Startseite
 
   const landOk = a => !a.land || (Z.land === "alle" ? landAn(a.land) : a.land === Z.land);
   const abschnitte = t.abschnitte.filter(landOk);
@@ -443,7 +444,7 @@ async function zeigeThema(fach, id) {
   }
   { const box = $("#themaBeispiel"); if (box) Promise.all([cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]).then(() => Beispielstunden.themenKarte(box, key)).catch(() => box.closest(".abschnitt")?.remove()); }
   { const box = $("#themaBlaetter"); if (box) ersteSicht(box).then(() => Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]))
-    .then(() => box.isConnected && ThemaBlaetter.zeige(box, { key, titel: t.titel, klassen: Z.klassen, kern: blattKern })).catch(e => { console.error(e); box.closest(".abschnitt")?.remove(); }); }
+    .then(() => box.isConnected && ThemaBlaetter.zeige(box, { key, klassen: Z.klassen, kern: blattKern })).catch(e => { console.error(e); box.closest(".abschnitt")?.remove(); }); }
   { const box = $("#themaDruck"); if (box) Druckmaterial.einbau(box, druckOrt); }
   vorschlaegeZeigen(t, key);
   if ($("#themaHefte")) {
@@ -1334,20 +1335,16 @@ function literaturBinden() {
 }
 
 /* ---------- Merkliste, Arbeitsblatt, Galerie ---------- */
-async function zeigeMerkliste() {
+function zeigeMerkliste() {
   kopf(""); unterleiste("");
-  const ts = Z.merk.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean);
-  const klKeys = Z.merk.filter(k => k.startsWith("kl:"));
-  let klHtml = "", kl = null;
-  if (klKeys.length) {
-    const da = nochDa();
-    try { await klassenlebenVorbereiten(); kl = await klassenleben(); } catch { }
-    if (!da()) return;
-    const es = kl ? klKeys.map(k => kl.eintraege.find(e => "kl:" + e.id === k)).filter(Boolean) : [];
-    if (es.length) klHtml = `<section class="kl-merk"><h3 class="gs-gruppe">Klassenleben</h3><div class="kl-karten">${es.map(e => {
-      const kat = kl.kategorien.find(k => k.id === e.kategorie); return KLeben.karte(e, e.kategorie).replace('class="kl-k', `style="--kl:${kat?.farbe}" class="kl-k`); }).join("")}</div></section>`;
-  }
-  haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : ""}${klHtml}${!ts.length && !klHtml ? `<div class="leer">Noch nichts gemerkt.</div>` : ""}</div>`;
+  return Merk.seite(haupt(), { Z, klassenleben, klBereit: klassenlebenVorbereiten, karte, kern: blattKern, da: nochDa() });
+}
+/* Übersicht aller fertigen Arbeitsblätter (js/blaetter-uebersicht.js) */
+async function zeigeBlaetter(teile) {
+  kopf(""); unterleiste(""); const da = nochDa();
+  await Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), cssLaden("css/blaetter-uebersicht.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/blaetter-uebersicht.js")]);
+  if (da()) await BlaetterUebersicht.zeige(haupt(), { teile, da, themen: Z.index.filter(passtLand), faecher: faecherSichtbar().map(f => [f, fachName(f)]), bereiche: f => FAECHER[f].bereiche,
+    klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (location.hash === "#/blaetter") route(); else location.hash = "#/blaetter"; } });
 }
 /* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
@@ -2058,6 +2055,7 @@ function ebeneHoeher(h) {
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "referendariat" && p[1]) return "#/referendariat";
+  if (p[0] === "blaetter" && p[1]) return p[2] ? `#/blaetter/${p[1].replace(/^ab:/, "")}` : "#/blaetter";
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[2]) return `#/gestalten/${p[1]}`;
@@ -2135,6 +2133,7 @@ async function routeZeigen(p) {
   else if (p[0] === "merkliste") zeigeMerkliste();
   else if (p[0] === "zettel") { kopf(""); unterleiste(""); window.Zettel?.seite(haupt()); }
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
+  else if (p[0] === "blaetter") await zeigeBlaetter(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "referendariat") { kopf("referendariat"); const da = nochDa(); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); if (da()) await window.Referendariat.zeige(haupt(), unterleiste, p[1], p[2]); }
@@ -2276,9 +2275,10 @@ function zsKlassenleben(katId) {
   }
   return out;
 }
-window.Portal = { ladeSkript, themaBilder, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
-  /* Klassenleben-Einträge auf der Merkliste („kl:<id>“) */
+window.Portal = { ladeSkript, cssLaden, themaBilder, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
+  /* Merkliste: Schlüssel und Lesezeichen in js/merkliste.js */
   merkListe: () => Z.merk,
+  themaTitel: key => Z.index.find(t => themaKey(t) === key)?.titel || "",
   merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },
   /* für die Fachwahl am Handy (js/mobil.js) */
   faecher: () => { const akt = document.body.dataset.fach || "";
