@@ -17,7 +17,7 @@ const MEHR = {
 };
 for (const k in MEHR) K.DING[k] ||= MEHR[k];
 const SAECHLICH = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer|Klo|Waschbecken|Klavier|Blumenbeet|Absperrseil)$/;
-const LINKS = new Set(["bank", "sofa", "wanne", "stamm", "boot", "matte", "teppich", "decke"]);   // breit genug für „ganz links“
+const LINKS = new Set(["bank", "sofa", "wanne", "stamm", "boot", "matte", "teppich", "decke", ...Object.keys(M).filter(k => M[k].wo && M[k].s && M[k].w > 1)]);   // breit genug für „ganz links“
 const art = n => K.art(n), breite = d => d[3]?.w || M[d[0]].w || 1, hoehe = d => d[3]?.h || M[d[0]].h || 1;
 const zellen = d => { const l = []; for (let j = 0; j < hoehe(d); j++) for (let i = 0; i < breite(d); i++) l.push((d[1] + i) + "," + (d[2] + j)); return l; };
 const xy = k => k.split(",").map(Number), key = p => p[0] + "," + p[1];
@@ -34,7 +34,7 @@ function satz(f, id, h, maske = t => t) {
   const wer = id ? maske(f.wer[id].n) : "", nm = q => maske(f.wer[q]?.n || "?"), r = {}; for (const k in f.raeume) r[k] = { ...f.raeume[k], in: maske(f.raeume[k].in) };
   const d = K.DING[h[1]];
   if (h[0] === "ganzlinks") return `${wer} ${d[0]} <b>ganz links</b> ${d[1].replace("einem", "dem").replace("einer", "der")} <b>${d[2]}</b>.`;
-  if (h[0] === "reihemit") { const e = d[3].endsWith("einer"), n = SAECHLICH.test(d[2]); return `In der <b>Reihe</b> von ${wer} gab es ${e || d[3].endsWith("der") ? "eine" : n ? "ein" : "einen"} <b>${d[2]}</b>.`; }
+  if (h[0] === "reihemit") { const e = d[3].endsWith("einer"), n = d[4] === "n" || SAECHLICH.test(d[2]); return `In der <b>Reihe</b> von ${wer} gab es ${e || d[3].endsWith("der") ? "eine" : n ? "ein" : "einen"} <b>${d[2]}</b>.`; }
   return K.satz({ ...f, raeume: r }, wer, h, nm);
 }
 /* Was auf dem Blatt steht */

@@ -19,8 +19,10 @@ const DING = {
   feuer: ['', '', 'Lagerfeuer', 'neben dem'], schilf: ['', '', 'Schilf', 'neben dem'], ranzen: ['', '', 'Schulranzen', 'neben einem'], spielkiste: ['', '', 'Spielkiste', 'neben einer'],
   globus: ['', '', 'Globus', 'neben dem'], tafel: ['', '', 'Tafel', 'neben der']
 };
+// Neue Gegenstände bringen ihre Satzteile selbst mit (vorrat-*.js): wo: [Verb, „auf einem …“, Wort, „neben einem …“, 'n' = das]
+for (const k in M) if (M[k].wo && !M[k].kl) DING[k] ||= M[k].wo;
 const NEUTRAL = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer)$/;
-const wen = ([, , n, neben]) => neben.endsWith('einer') ? 'eine' : neben.endsWith('einem') ? (NEUTRAL.test(n) ? 'ein' : 'einen') : neben.endsWith('der') ? 'die' : NEUTRAL.test(n) ? 'das' : 'den';
+const wen = ([, , n, neben, g]) => neben.endsWith('einer') ? 'eine' : neben.endsWith('einem') ? ((g == 'n' || NEUTRAL.test(n)) ? 'ein' : 'einen') : neben.endsWith('der') ? 'die' : (g == 'n' || NEUTRAL.test(n)) ? 'das' : 'den';
 const ZAHL = ['', 'eine', 'zwei', 'drei', 'vier'], ORD = ['ersten', 'zweiten', 'dritten', 'vierten', 'fünften', 'sechsten', 'siebten', 'achten', 'neunten'];
 const art = (n) => M[n].kl || n, gross = (t) => t[0].toUpperCase() + t.slice(1), b = (t) => `<b>${t}</b>`;
 

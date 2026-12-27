@@ -40,7 +40,7 @@ const M={
  regal:{n:'Bücherregal',z:()=>K(8,0,84,10,82,HOLZ,HOLZT,5)+[[16,0],[44,1],[72,2]].map(([y,k])=>R(14,y,72,k==2?17:22,2,'#6b3f22')+[0,1,2,3,4,5].map(i=>{const h=[17,20,15,19,16,20][(i+k*2)%6]-(k==2?5:0);return i==4&&k==1?E(17+i*11+5,y+15,6,6,'#5b8def'):R(17+i*11,y+(k==2?16:21)-h,9,h,1.5,['#f0614e','#ffd23f','#3aa6a0','#5b8def','#f7a7c0','#6cc24a'][(i*2+k)%6])}).join('')).join('')},
  fernseher:{n:'Fernseher',z:()=>K(6,58,88,12,18,HOLZ,HOLZD,5)+R(44,50,12,10,2,'#5c5470')+R(12,4,76,48,7,'#33263f')+R(18,10,64,36,4,'#7fd3f0')+P('M18 46v-12l14-10 12 9 14-15 24 18v10z','#6cc24a')+E(70,18,5,5,'#ffd23f')},
  pflanze:{n:'Pflanze',z:()=>SH(50,90,24,6)+[[-62,38],[62,38],[-34,50],[34,50],[0,54]].map(([a,l],i)=>blatt(50,62,13,l,a,i%2?'#4aa84a':'#6cc24a')).join('')+P('M30 58h40l-5 32q-1 4-5 4h-20q-4 0-5-4z','#f2872f')+R(27,54,46,11,4,'#ffa75c')},
- stehlampe:{n:'Stehlampe',z:()=>SH(50,90,24,6)+E(50,86,20,7,'#5c5470')+L('M50 84v-46','#5c5470',6)+P('M32 6h36l14 36h-64z','#ffd23f')+L('M42 10l-6 28M58 10l6 28','#fff0a8',3)},
+ stehlampe:{n:'Stehlampe',licht:1,z:()=>SH(50,90,24,6)+E(50,86,20,7,'#5c5470')+L('M50 84v-46','#5c5470',6)+P('M32 6h36l14 36h-64z','#ffd23f')+L('M42 10l-6 28M58 10l6 28','#fff0a8',3)},
  kommode:{n:'Kommode',z:()=>K(8,26,84,20,44,'#8fd6cf','#5fbcb4',6)+L('M9 67h82M50 47v42')+[[30,57],[70,57],[30,78],[70,78]].map(([x,y])=>E(x,y,3.4,3.4,'#ffd23f')).join('')+P('M60 32q-6-10 0-18h12q6 8 0 18z','#f7a7c0')+[-26,0,26].map((a,i)=>blatt(66,14,6,17,a,['#f0614e','#ffd23f','#f0614e'][i])).join('')},
  schreibtisch:{n:'Schreibtisch',z:()=>SH(50,90,42,6)+R(8,46,30,42,4,HOLZD)+L('M9 66h28')+E(23,57,3,3,'#ffd23f')+E(23,77,3,3,'#ffd23f')+R(82,46,9,42,3,HOLZT)+R(4,20,92,34,7,HOLZ)+`<g transform="rotate(-8 46 36)">${R(32,26,30,22,2,'#ffffff')}</g>`+L('M38 40l8-7 6 5 5-6','#5b8def',3)+E(80,42,11,4.5,'#f0614e')+L('M80 41l-4-22','#f0614e',5)+P('M62 20l16-14 9 13z','#f0614e')},
  spielkiste:{n:'Spielkiste',z:()=>E(34,34,15,15,'#f0614e')+L('M21 30q13 8 26 0','#ffffff',4)+G(50,8,.62,E(6,8,8,8,HOLZD)+E(38,8,8,8,HOLZD)+E(22,22,22,20,HOLZ)+E(22,29,9,7,'#f7dcb8')+E(22,26,3,2.4,'#33263f',0)+E(14,18,2.4,2.8,'#33263f',0)+E(30,18,2.4,2.8,'#33263f',0))+K(8,42,84,8,38,'#ffd23f','#ffd23f',6)+[[24,'#f0614e'],[50,'#5b8def'],[76,'#6cc24a']].map(([x,c])=>E(x,69,9,9,c)).join('')},
@@ -57,7 +57,7 @@ const M={
  globus:{n:'Globus',z:()=>K(14,54,72,16,20,HOLZ,HOLZD,5)+E(50,58,18,6,HOLZT)+L('M50 54v-6',HOLZT,7)+E(50,28,25,25,'#5b8def')+P('M36 12q12-6 16 2-2 8-9 8-2 9-10 8-6-10 3-18zM56 28q10-6 16 2-1 12-10 17-7-8-6-19z','#6cc24a')+L('M71 8q14 20-2 42',HOLZT,5)},
  ranzen:{n:'Schulranzen',z:()=>SH(50,88,30,6)+L('M40 22q10-14 20 0','',6)+R(22,20,56,68,14,'#5b8def')+R(30,56,40,28,7,'#a9c8ff')+P('M22 34q0-14 14-14h28q14 0 14 14v14h-56z','#ff9080')+R(33,42,8,14,2,'#ffd23f')+R(59,42,8,14,2,'#ffd23f')+E(50,33,6,6,'#ffd23f')},
  matte:{n:'Turnmatte',s:1,flach:1,z:(o)=>{const w=(o.w||1)*100;return R(6,18,w-12,68,8,'#3f6fc9')+R(6,14,w-12,62,8,'#5b8def')+L(`M${w/3} 16v58M${w*2/3} 16v58`,'#a9c8ff',4)}},
- feuer:{n:'Lagerfeuer',z:()=>SH(50,84,40,9)+[[14,74],[30,84],[50,88],[70,84],[86,74]].map(([x,y])=>E(x,y,11,8,'#b9b4c7')).join('')+L('M26 78l46-14M74 78l-46-14','',14)+L('M26 78l46-14M74 78l-46-14',HOLZD,8)+P('M50 6q4 16 16 26 14 16 6 32-8 12-22 12t-22-12q-8-16 6-28 2 8 8 8-2-22 8-38z','#f2872f')+P('M52 36q2 10 10 16 6 12-2 18-8 6-18 0-8-8 0-18 2 4 5 4 0-12 5-20z','#ffd23f')},
+ feuer:{n:'Lagerfeuer',licht:1,z:()=>SH(50,84,40,9)+[[14,74],[30,84],[50,88],[70,84],[86,74]].map(([x,y])=>E(x,y,11,8,'#b9b4c7')).join('')+L('M26 78l46-14M74 78l-46-14','',14)+L('M26 78l46-14M74 78l-46-14',HOLZD,8)+P('M50 6q4 16 16 26 14 16 6 32-8 12-22 12t-22-12q-8-16 6-28 2 8 8 8-2-22 8-38z','#f2872f')+P('M52 36q2 10 10 16 6 12-2 18-8 6-18 0-8-8 0-18 2 4 5 4 0-12 5-20z','#ffd23f')},
  stamm:{n:'Baumstamm',s:1,w:2,z:()=>SH(100,80,88,8)+R(12,38,170,40,20,HOLZD)+L('M36 50h52M62 64h70M112 48h40',HOLZT,3)+E(178,58,14,20,'#f5cf94')+E(178,58,7,11,HOLZ)},
  schlafsack:{n:'Schlafsack',s:1,flach:1,z:(o)=>{const c=o.c||['#7a5bd0','#b7a0f2'];return R(18,8,60,82,26,c[0])+R(25,12,46,28,13,'#fffbe8')+P('M18 46q30-12 60 0v18q0 26-26 26h-8q-26 0-26-26z',c[1])+L('M64 46v34','',2.5)}},
  boot:{n:'Boot',s:1,w:2,z:()=>`<ellipse cx="100" cy="74" rx="94" ry="16" fill="${F('#ffffff')}" opacity=".45"/>`+P('M8 34q92 16 184 0-4 46-40 48h-104q-36-2-40-48z','#f0614e')+P('M8 34q92-18 184 0-92 18-184 0z',HOLZD)+R(56,28,14,13,2,'#f5cf94')+R(130,28,14,13,2,'#f5cf94')+L('M96 24l54 44','',10)+L('M96 24l54 44','#f5cf94',5)+E(154,71,13,7,'#f5cf94')},
@@ -115,6 +115,7 @@ const n1=v=>Math.round(v*10)/10;
 function boden(art,X,Y,z){// ein Feld Boden mit unregelmäßigen Tönen
  const[g,,d]=BODEN[art],t=(a)=>F(mix(g,d,a)),rc=(x,y,w,h,a,r=0)=>`<rect x="${n1(X+x)}" y="${n1(Y+y)}" width="${n1(w)}" height="${n1(h)}" rx="${r}" fill="${t(a)}"/>`,st=(p,a=1,w=2)=>`<path d="${p}" stroke="${F(mix(d,'#3a2230',.25))}" stroke-opacity="${a}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
  let s=rc(0,0,100.5,100.5,.3);
+ if(BODEN[art][3])s=BODEN[art][3]({X,Y,z,rc,st,t,F,d,n1,mix});else
  if(['holz','dielen','halle'].includes(art)){const auf=art!='holz',q=art=='halle'?25:33.34;for(let i=0;i*q<99;i++){const f=15+z()*70,a=z()*.75,b=z()*.75,p=i*q;s+=auf?rc(p,0,q,f,a)+rc(p,f,q,100-f,b):rc(0,p,f,q,a)+rc(f,p,100-f,q,b);
    s+=auf?st(`M${X+p} ${Y}v100M${X+p} ${n1(Y+f)}h${q}`,.55):st(`M${X} ${Y+p}h100M${n1(X+f)} ${Y+p}v${q}`,.55);const m=p+q*(.3+z()*.4),l=z()*50;s+=auf?st(`M${n1(X+m)} ${n1(Y+l)}q3 14 0 ${n1(14+z()*24)}`,.35,1.6):st(`M${n1(X+l)} ${n1(Y+m)}q14 3 ${n1(14+z()*24)} 0`,.35,1.6)}}
  else if(art=='kacheln'||art=='bad'||art=='zelt'||art=='zelt2'){const q=art=='bad'?25:50;if(art[0]=='z'){for(let i=0;i<4;i++)s+=rc(i*25,0,25.3,100.5,i%2?.05:.9);s+=st(`M${X} ${Y}v100M${X+25} ${Y}v100M${X+50} ${Y}v100M${X+75} ${Y}v100`,.3,1.6)}
@@ -151,7 +152,7 @@ function plan(d,o={}){
  if(S.hell)b+='<g>';else b+=`<g clip-path="url(#${id}c)"><path d="${wd}" transform="translate(9 10)" stroke="#1a0d22" stroke-opacity=".3" stroke-width="20" fill="none"/><path d="${wd}" stroke="#1a0d22" stroke-opacity=".5" stroke-width="42" fill="none" filter="url(#${id}b)"/>`;
  const mitte={};if(!S.hell)for(let y=0;y<nr;y++)for(let x=0;x<nc;x++){const k=at(x,y);if(k){const m=mitte[k]??=[0,0,0];m[0]+=x+.5;m[1]+=y+.5;m[2]++}}
  for(const k in mitte){const[mx,my,n]=mitte[k];b+=`<circle cx="${n1(mx/n*100)}" cy="${n1(my/n*100)}" r="${n1(Math.sqrt(n)*62)}" fill="url(#${id}l)"/>`}
- for(const[n,x,y]of d.dinge||[])if(!S.hell&&(n=='stehlampe'||n=='feuer'))b+=`<circle cx="${x*100+50}" cy="${y*100+45}" r="190" fill="url(#${id}w)"/>`;
+ for(const[n,x,y]of d.dinge||[])if(!S.hell&&M[n].licht)b+=`<circle cx="${x*100+50}" cy="${y*100+45}" r="190" fill="url(#${id}w)"/>`;
  b+=`</g><path d="${g}" stroke="${ink}" stroke-width="2.200" stroke-opacity=".62" fill="none"/>`;
  const dinge=[...(d.dinge||[])].sort((a,b)=>(M[b[0]].flach||0)-(M[a[0]].flach||0)||(a[2]+(a[3]?.h||M[a[0]].h||1))-(b[2]+(b[3]?.h||M[b[0]].h||1)));
  let nach='';for(const[n,x,y,q={}]of dinge){ton=S.hell?null:r[at(x,y)]?.ton||null;frei=M[n].s?1:0;const flach=M[n].flach&&n!='katze',i=`<g transform="translate(${x*100} ${y*100+(flach?2:1)})" filter="url(#${id}${flach?'t':'f'})">${M[n].z(q)}</g>`;b+=i;frei=0}
@@ -195,5 +196,14 @@ const SACHE={kuchen:()=>kuchen(),knochen:()=>`<g transform="translate(-1 -1) sca
  papagei:()=>L('M50 14V6','',5)+P('M14 82V46Q14 14 50 14T86 46V82Z','#5a4a50')+L('M22 58h40','#c98a4e',6)+[26,38,50].map((x,i)=>L(`M${x} ${[25,18,15][i]}V82`,'',7)+L(`M${x} ${[25,18,15][i]}V82`,'#f2c14e',3.500)).join('')+L('M14 82V46Q14 14 50 14T86 46V82','',10)+L('M14 82V46Q14 14 50 14T86 46V82','#f2c14e',5)+P('M62 40h24v42H62z','#fffaf0',0)+R(60,38,26,44,2,'#3a2d36')+P('M86 38l12 8v44l-12-8z','#f2c14e')+L('M92 46v36','',2.500)+R(6,80,82,13,4,'#d99f33')+P('M24 78Q34 62 46 74 36 82 24 78Z','#4f9f5a')+L('M28 76l12-4','#2f6e3c',2),
  kaninchen:()=>P('M36 44Q24 4 34 2 46 2 46 42ZM64 44Q76 4 66 2 54 2 54 42Z','#f7f1e6')+P('M38 38Q31 10 36 9 42 10 43 38ZM62 38Q69 10 64 9 58 10 57 38Z','#f0b0b4',0)+E(50,46,23,20,'#f7f1e6')+E(42,43,3.500,4,'#2b2030',0)+E(58,43,3.500,4,'#2b2030',0)+P('M46 50h8l-4 5z','#e0707c')+P('M26 62h48l-5 28q-19 7-38 0z','#3a3348')+P('M60 62h14l-5 28q-6 3-13 4z','#2a2436',0)+P('M27.500 68h45l-1.500 9h-42z','#c4424c',0)+E(50,62,36,7,'#3a3348')+E(34,60,7,5,'#f7f1e6')+E(66,60,7,5,'#f7f1e6')};
 const sache=n=>{S=STILE.krimi;ton=null;frei=0;return SACHE[n]()};
-return{plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
+// ---------- Weitere Vorräte (vorrat-*.js): Orte mit Räumen, Gegenstände, Böden, Gesuchtes, Muster. Aufbau: krimi/README.md ----------
+const ORTE={},OPFER=[],WELTEN={},MUSTER={};
+const stift={R,E,P,L,G,K,F,O,HOLZ,HOLZD,HOLZT,blatt,mix};
+const raumzeile=z=>{const[name,inn,boden,ton,tapete,dinge='']=z.split('|').map(q=>q.trim());return{name,in:inn,boden,ton,...(tapete?{tapete}:{aussen:1}),dinge:dinge.split(' ').filter(Boolean)}};
+function dazu({dinge={},boeden={},orte={},sachen={},welten={},muster={}}){
+ const neu=(ziel,q)=>{for(const k in q){if(Object.prototype.hasOwnProperty.call(ziel,k))throw Error('Krimi-Vorrat: „'+k+'“ gibt es schon');ziel[k]=q[k]}};
+ neu(M,dinge);neu(BODEN,boeden);neu(MUSTER,muster);neu(WELTEN,welten);
+ for(const k in orte)neu(ORTE,{[k]:{...orte[k],dinge:Object.keys(dinge).filter(d=>dinge[d].ort==k),raeume:orte[k].raeume.trim().split('\n').map(raumzeile)}});
+ for(const k in sachen){neu(SACHE,{[k]:sachen[k].z});const[n,der,dem,titel,ein,tat,spruch]=sachen[k].t;OPFER.push({ding:k,n,der,dem,titel,ein,tat,spruch,ort:sachen[k].ort})}}
+return{dazu,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
 if(typeof module!='undefined')module.exports=Krimi;
