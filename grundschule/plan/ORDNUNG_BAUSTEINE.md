@@ -114,6 +114,17 @@ Ein Eintrag `sudoku` (`js/blatt/bausteine-sudoku.js`), alle Fassungen sind Einst
 - 9×9 gibt es nur mit Zahlen: Neun Bilder wären zu klein. Voreinstellung nach Klasse: 1 und 2 mit 4×4 und Regel als Bild, 3 und 4 mit 6×6.
 - Test: `tools/test/sudoku_test.js`.
 
+## Krimi-Rätsel (27.12.2026)
+
+Ein Eintrag `krimi`, neben Sudoku unter Mathe, „Zahlen“, und über `ZUSATZ` unter „Rätsel“. Damit baut man eigene Fälle nach Art der Seite `krimi/`: Plan, Räume, Gegenstände, Figuren, Hinweise, am Ende das Gesuchte und das Aussehen des Blatts.
+
+- Zeichnungen, Figuren und Grundregeln kommen unverändert aus `krimi/js/` (`zeichnen.js`, `leute.js`, `faelle.js`, `kern.js`). Hier dazu: `krimi-pruefen.js` (prüfen, Lösungen suchen, Lösungsweg, Sätze verstehen, Hinweise ergänzen), `krimi-vorlagen.js` (Orte, Räume, Gegenstände, Gesuchtes, Eingangsprüfung `sauber`), `bausteine-krimi.js` (Blatt), `krimi-ed.js` (Bauen in fünf Schritten).
+- **Erst aufstellen, dann schreiben.** Weil die Aufstellung feststeht, sagt der Editor schon beim Tippen, ob ein Satz stimmt. Versteht er einen eigenen Satz nicht, wählt man die Bedeutung aus, der Wortlaut bleibt. Er rät nie.
+- Fertig heißt: Jede Reihe und Spalte ist genau einmal besetzt, genau eine Figur ist allein mit dem Gesuchten, alle Hinweise stimmen, und es gibt genau eine Lösung. Die Schwierigkeit misst der Lösungsweg, nicht die Größe.
+- Auf dem Blatt steht nie, wo das Gesuchte ist oder wer es war. Das zeigt nur die Lösung.
+- Alles bleibt möglichst auf einer Seite: Plan und Schrift werden in kleinen Schritten kleiner.
+- Test: `tools/test/krimi_test.js`, ohne Browser mit `--rechnen`.
+
 ## Lesbarkeit (27.12.2026)
 
 - **Buchstabensalat:** Alle Kärtchen eines Bausteins sind gleich groß und stehen links über ihrer Schreiblinie. „Auto“ nimmt die Spaltenzahl mit den wenigsten Reihen, lange Wörter belegen mehrere ganze Spalten.

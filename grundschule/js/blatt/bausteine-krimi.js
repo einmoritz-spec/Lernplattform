@@ -96,10 +96,10 @@ const STUFE = ["", "sehr leicht", "leicht", "mittel", "schwer", "knifflig"];
 AB.baustein("krimi", {
   name: "Krimi-Rätsel", kat: "mathe", such: "krimi rätsel logik logikrätsel detektiv wer war es murdoku murder kuchen täter indizien hinweise plan raster knobeln selber bauen eigene",
   ic: "M4 4h10v5M4 4v10h5M4 9.5h4M9 4v2.5M10 14.500a4.500 4.500 0 1 0 9 0a4.500 4.500 0 1 0-9 0M17.800 17.800L21 21M13.200 13.600q.2-1.300 1.400-1.300t1.300 1.100q0 .8-1.300 1.400v.4",
+  ohneBeispiel: true,
   neu: () => ({ fall: beispiel(), farbig: "farbe", feld: "neben", plan: "m", spalten: "auto", titelAn: true, einAn: true, regelAn: true, bilderAn: true, schildAn: true, legendeAn: true, warAn: true, wegAn: true }),
   anw: "Lies die Hinweise. Wer war wo? Trage alle ein und finde heraus, wer es war.",
-  f: [{ t: "anw" },
-    { t: "eigen", k: "krimiEd", l: "Dein Rätsel", html: d => { const f = fallVon(d), b = befund(f), n = b.liste.filter(q => q.art !== "tipp").length; return `<button class="kr-karte" data-a="krimiBauen"><span class="kr-karte-bild">${Krimi.plan(zumZeichnen(f), { schilder: false, schatten: false })}</span><span class="kr-karte-txt"><b>${AB.x(f.titel)}</b><small>${f.karte.length} × ${f.karte.length} Felder${b.weg?.fertig && b.eindeutig ? ", " + STUFE[b.weg.stufe] : ""}</small><i class="${b.fertig ? "gut" : "nicht"}">${b.fertig ? "Geht auf, genau eine Lösung" : n === 1 ? "Eine Sache stimmt noch nicht" : n + " Sachen stimmen noch nicht"}</i></span></button><button class="kr-bauen" data-a="krimiBauen">Rätsel bauen und bearbeiten</button>`; } },
+  f: [{ t: "eigen", k: "krimiEd", l: "Dein Rätsel", html: d => { const f = fallVon(d), b = befund(f), n = b.liste.filter(q => q.art !== "tipp").length; return `<button class="kr-karte" data-a="krimiBauen"><span class="kr-karte-bild">${Krimi.plan(zumZeichnen(f), { schilder: false, schatten: false })}</span><span class="kr-karte-txt"><b>${AB.x(f.titel)}</b><small>${f.karte.length} × ${f.karte.length} Felder${b.weg?.fertig && b.eindeutig ? ", " + STUFE[b.weg.stufe] : ""}</small><i class="${b.fertig ? "gut" : "nicht"}">${b.fertig ? "Geht auf, genau eine Lösung" : n === 1 ? "Eine Sache stimmt noch nicht" : n + " Sachen stimmen noch nicht"}</i></span></button><button class="kr-bauen" data-a="krimiBauen">Rätsel bauen und bearbeiten</button>`; } },
     { t: "wahl", k: "farbig", l: "Farben", o: [["farbe", "Farbig"], ["sw", "Schwarz-Weiß"]], std: "farbe", gruppe: "aussehen" },
     { t: "wahl", k: "feld", l: "Eintragen", o: [["neben", "Im kleinen Plan"], ["plan", "Im großen Plan"]], std: "neben", gruppe: "aufgabe" },
     { t: "wahl", k: "plan", l: "Größe des Plans", o: [["k", "Klein"], ["m", "Mittel"], ["g", "Groß"]], std: "m", gruppe: "aussehen" },
@@ -109,7 +109,9 @@ AB.baustein("krimi", {
   aktion: { krimiBauen(d) { AB.krimiEd?.oeffnen(d, { start: false }); } },
   /* Das Rätsel soll auf eine Seite passen: notfalls Plan und Schrift in kleinen Schritten verkleinern */
   render(d, c0) {
-    const max = c0.w < 140 ? 1e9 : c0.w >= 215 ? 172 : 246; let r; for (const [plan, schrift] of [[1, 1], [.95, 1], [.95, .95], [.9, .92], [.86, .88], [.82, .84], [.78, .8], [.75, .76], [.72, .72], [.68, .68], [.6, .66]]) { r = this._male(d, c0, plan, schrift); if (r.h <= max) break; } return r;
+    if (c0.w < 140) return this._male(d, c0, 1, 1); const quer = c0.w >= 215, eng = quer ? 158 : 226, ganz = quer ? 172 : 246; let halb = null, r;
+    /* lieber neben Kopf und Titel des Blatts (eng); wird die Schrift dafür zu klein, reicht eine eigene Seite (ganz) */
+    for (const [plan, schrift] of [[1, 1], [.95, 1], [.95, .95], [.9, .92], [.86, .88], [.82, .84], [.78, .8], [.75, .76], [.72, .72], [.68, .68], [.6, .66]]) { r = this._male(d, c0, plan, schrift); if (r.h <= eng && (schrift >= .8 || !halb)) return r; if (r.h <= ganz) { halb ||= r; if (schrift <= .8) return halb; } } return halb || r;
   },
   _male(d, c0, planF, schriftF) {
     const f = fallVon(d), sw = d.farbig === "sw", W = c0.w, loes = !!c0.loes, F = farben(f), viel = f.personen.length > 6, quer = W >= 215, breit = W >= 140, c = { ...c0, size: Math.max(9.5, Math.min(c0.size, breit ? 16 : 13) * (viel ? .94 : 1) * schriftF) };

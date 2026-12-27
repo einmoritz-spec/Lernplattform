@@ -277,14 +277,17 @@ function ergaenze(f, stufe = 2, { behalten = true, zeit = 1500 } = {}) {
     for (const alles of [false, true]) { for (const id of wackel) { const n = hat(id); if (n >= max && !alles) continue; const l = alles ? wahre(f, id).filter(h => !(h[0] === "allein" && id === taet)) : alle[id]; for (let i = 0; i < (alles ? l.length : 14) && l.length; i++) { const h = alles ? l[i] : zieh(id); if (neu.some(x => x[0] === id && gleichH(x[1], h))) continue; let z = 0; for (const g of w) if (wahr(g, id, h, p) === false) z++; const note = z / w.length - n * .22 + Math.random() * .25; if (z && (!top || note > top.note)) top = { note, id, h }; } } if (top) return top; }
     return null;
   };
-  for (let t = 0; t < 400 && (Date.now() - t0 < zeit || !best && Date.now() - t0 < zeit * 3); t++) {
+  for (let t = 0; t < 400 && (Date.now() - t0 < zeit || (!best || Math.abs(best.stufe - stufe) > 1) && Date.now() - t0 < zeit * 3); t++) {
     let neu = []; for (const id of wuerfeln(f.personen)) if (!alt[id].some(e => e.h)) { const h = zieh(id); if (h) neu.push([id, h]); }
     let ok = false;
     for (let i = 0; i < f.personen.length * 3; i++) { const e = suche(f, { H: [...fest, ...neu], grenze: 24, knoten: 4000 }), falsche = e.l.filter(s => f.personen.some(id => s[id] !== ort[id]) || s["?"] !== ort["?"]); if (!falsche.length) { ok = e.voll; if (ok) break; }
       const h = falsche.length ? bester(falsche, neu) : null; if (h) neu.push([h.id, h.h]); else { const id = wuerfeln(f.personen).find(id => alle[id].length), g = id && zieh(id); if (!g) break; if (!neu.some(x => x[0] === id && gleichH(x[1], g))) neu.push([id, g]); } }
     if (!ok) continue;
     for (const x of wuerfeln(neu)) { if (!alt[x[0]].length && neu.filter(y => y[0] === x[0]).length < 2) continue; const o = neu.filter(y => y !== x); if (eindeutig([...fest, ...o])) neu = o; }
-    const W = weg(f, [...fest, ...neu]), arten = new Set(neu.map(x => x[1][0])).size, viele = f.personen.reduce((a, id) => a + Math.max(0, neu.filter(x => x[0] === id).length + alt[id].length - 2), 0), note = (W.fertig ? 0 : 6) + Math.abs(W.stufe - stufe) * 4 + (W.zuletzt === "?" ? 0 : 1.5) + neu.length * .5 + viele * 2 - arten;
+    let W = weg(f, [...fest, ...neu]);
+    /* zu schwer geraten: einzelne Hinweise dazugeben, bis die Stufe passt */
+    if (W.stufe > stufe || !W.fertig) { let dazu = neu, V = W; for (let i = 0; i < 5 && (V.stufe > stufe || !V.fertig) && Date.now() - t0 < zeit * 3; i++) { const id = wuerfeln(f.personen).sort((a, b) => dazu.filter(x => x[0] === a).length + alt[a].length - dazu.filter(x => x[0] === b).length - alt[b].length)[0], g = zieh(id); if (!g || dazu.some(x => x[0] === id && gleichH(x[1], g))) continue; dazu = [...dazu, [id, g]]; V = weg(f, [...fest, ...dazu]); } if (V.fertig && V.stufe >= stufe && (!W.fertig || V.stufe < W.stufe)) { neu = dazu; W = V; } }
+    const arten = new Set(neu.map(x => x[1][0])).size, viele = f.personen.reduce((a, id) => a + Math.max(0, neu.filter(x => x[0] === id).length + alt[id].length - 2), 0), note = (W.fertig ? 0 : 6) + Math.abs(W.stufe - stufe) * 4 + (W.zuletzt === "?" ? 0 : 1.5) + neu.length * .5 + viele * 2 - arten;
     if (!best || note < best.note) best = { note, neu, stufe: W.stufe }; if (best.stufe === stufe && t > 25) break;
   }
   if (!best) return null; const e = {}; for (const id of f.personen) e[id] = [...alt[id], ...best.neu.filter(x => x[0] === id).map(x => ({ h: x[1] }))]; return { hinweise: e, stufe: best.stufe };
