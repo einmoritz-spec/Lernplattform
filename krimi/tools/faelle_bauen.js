@@ -1,0 +1,40 @@
+// Baut leichte Fälle (Stufe 1 und 2) aus den Geschichten in tools/geschichten.txt und schreibt sie nach js/faelle.js.
+// Aufruf: node krimi/tools/faelle_bauen.js           ergänzt alle Geschichten, die noch keinen Fall haben
+//         node krimi/tools/faelle_bauen.js eis brille  würfelt diese Fälle neu
+// Jeder Fall ist mit dem Prüfprogramm des Bausteins gewürfelt und gemessen. Danach: node krimi/tools/faelle_test.js, und ansehen.
+const fs = require('fs'), path = require('path'), wo = (d) => path.join(__dirname, d);
+const P = require('../../grundschule/js/blatt/krimi-pruefen.js'), V = require('../../grundschule/js/blatt/krimi-vorlagen.js');
+const DATEI = wo('../js/faelle.js'), FAELLE = require(DATEI), neu = process.argv.slice(2);
+const zeilen = fs.readFileSync(wo('geschichten.txt'), 'utf8').split('\n').filter((z) => z.trim() && z[0] != '#').map((z) => z.split('|').map((t) => t.trim()));
+
+function wurf([id, ort, n, stufe, fein, ding, taeter, raum, titel, ein, der, dem, tat, spruch]) {
+  const O = V.ORTE[ort], r = V.raetsel(ort, +n, +stufe, +fein, { zeit: 1500, wunsch: (f) => {
+    // Die gesuchte Figur kommt in den Raum mit dem Gesuchten: mit der tauschen, die dort steht
+    const im = (q) => f.karte[f.loesung[q][1]][f.loesung[q][0]], da = f.personen.find((q) => im(q) == im('?'));
+    if (raum && f.raeume[im('?')].name != raum) return false;
+    const b = f.personen.find((q) => V.figur(q).n[0] == V.figur(taeter).n[0]); if (!b) throw Error(id + ': zu wenige Figuren für ' + taeter);
+    [f.loesung[da], f.loesung[b]] = [f.loesung[b], f.loesung[da]];
+    if (b != taeter) { f.personen[f.personen.indexOf(b)] = taeter; f.loesung[taeter] = f.loesung[b]; f.wer[taeter] = V.figur(taeter); delete f.loesung[b]; delete f.wer[b]; f.hinweise = {}; for (const q of f.personen) f.hinweise[q] = []; }
+    return true;
+  } });
+  if (!r?.genau) return null;
+  const f = r.fall, h = f.personen.flatMap((q) => f.hinweise[q].map((e) => e.h)), arten = new Set(h.map((e) => e[0])), sorten = new Set(f.dinge.map((d) => d[0]));
+  const je = Object.values(f.hinweise).map((l) => l.length), klein = Object.keys(f.raeume).map((k) => f.karte.join('').split(k).length - 1);
+  const note = arten.size * 1.2 + sorten.size * .35 - h.filter((e) => /^(reihe|spalte)$/.test(e[0])).length * .9 - Math.max(...je) * .8 - (Math.min(...klein) < 3 ? 1.5 : 0) - (h.length - new Set(h.map(String)).size);
+  return { note, fall: { id, titel, stufe: r.stufe, fein: r.fein, art: O.n, welt: O.welt, ein, ding, der, dem, tat, taeter, spruch, karte: f.karte, raeume: f.raeume, tueren: f.tueren, fenster: f.fenster, dinge: f.dinge, personen: f.personen, hinweise: Object.fromEntries(f.personen.map((q) => [q, f.hinweise[q].map((e) => e.h)])), spuren: [], loesung: f.loesung } };
+}
+
+const JS = (v) => JSON.stringify(v).replace(/"((?:[^"\\]|\\.)*)"/g, (g, t) => `'${t.replace(/\\"/g, '"').replace(/'/g, "\\'")}'`).replace(/'([A-Za-z]\w*)':/g, '$1:');
+const schreibe = (f) => ` { ${['id', 'titel', 'stufe', 'fein', 'art', 'welt'].map((k) => `${k}: ${JS(f[k])}`).join(', ')},\n  ein: ${JS(f.ein)},\n  ${['ding', 'der', 'dem', 'tat', 'taeter', 'spruch'].map((k) => `${k}: ${JS(f[k])}`).join(', ')},\n${['karte', 'raeume', 'tueren', 'fenster', 'dinge', 'personen', 'hinweise', 'spuren', 'loesung'].map((k) => `  ${k}: ${JS(f[k])}`).join(',\n')} }`;
+
+let text = fs.readFileSync(DATEI, 'utf8');
+for (const z of zeilen) {
+  const alt = FAELLE.find((f) => f.id == z[0]); if (alt && !neu.includes(z[0])) continue;
+  let best = null; for (let i = 0, t = Date.now(); i < 14 && Date.now() - t < 20000 || !best && i < 40; i++) { const w = wurf(z); if (w && (!best || w.note > best.note)) best = w; }
+  if (!best) { console.log('✗', z[0], 'nichts gefunden'); continue; }
+  const a = text.indexOf(`\n { id: '${z[0]}',`), s = schreibe(best.fall);
+  if (a < 0) { const e = text.lastIndexOf('\n];'); text = text.slice(0, e).replace(/,?\s*$/, ',\n') + s + text.slice(e); }
+  else { const e = text.indexOf(' }', text.indexOf('\n  loesung:', a)) + 2; text = text.slice(0, a + 1) + s + text.slice(e); }
+  fs.writeFileSync(DATEI, text);
+  console.log('✓', z[0], `${best.fall.karte.length} × ${best.fall.karte.length}, Stufe ${best.fall.stufe}.${best.fall.fein}`);
+}

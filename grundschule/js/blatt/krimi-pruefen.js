@@ -9,13 +9,6 @@
 "use strict";
 const K = typeof Kern !== "undefined" ? Kern : require("../../../krimi/js/kern.js"), M = (typeof Krimi !== "undefined" ? Krimi : require("../../../krimi/js/zeichnen.js")).M, KL = (typeof Leute !== "undefined" ? Leute : require("../../../krimi/js/leute.js")).L;
 
-/* ---------- Dinge, die in den fertigen Fällen noch nicht vorkommen ---------- */
-const MEHR = {
-  klo: ["saß", "auf dem", "Klo", "neben dem"], waschbecken: ["", "", "Waschbecken", "neben einem"], kuehlschrank: ["", "", "Kühlschrank", "neben dem"], spuele: ["", "", "Spüle", "neben der"],
-  fernseher: ["", "", "Fernseher", "neben dem"], stehlampe: ["", "", "Stehlampe", "neben einer"], kommode: ["", "", "Kommode", "neben einer"], schreibtisch: ["", "", "Schreibtisch", "neben einem"],
-  klavier: ["", "", "Klavier", "neben dem"], beet: ["", "", "Blumenbeet", "neben einem"], amphore: ["", "", "Vase", "neben einer"], absperrung: ["", "", "Absperrseil", "neben einem"], katze: ["saß", "bei der", "Katze", "neben der"],
-};
-for (const k in MEHR) K.DING[k] ||= MEHR[k];
 const SAECHLICH = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer|Klo|Waschbecken|Klavier|Blumenbeet|Absperrseil)$/;
 const LINKS = new Set(["bank", "sofa", "wanne", "stamm", "boot", "matte", "teppich", "decke"]);   // breit genug für „ganz links“
 const art = n => K.art(n), breite = d => d[3]?.w || M[d[0]].w || 1, hoehe = d => d[3]?.h || M[d[0]].h || 1;
@@ -33,7 +26,6 @@ const raeumeDa = f => [...new Set(f.karte.join("").replace(/\./g, ""))].sort();
 function satz(f, id, h, maske = t => t) {
   const wer = id ? maske(f.wer[id].n) : "", nm = q => maske(f.wer[q]?.n || "?"), r = {}; for (const k in f.raeume) r[k] = { ...f.raeume[k], in: maske(f.raeume[k].in) };
   const d = K.DING[h[1]];
-  if (h[0] === "ganzlinks") return `${wer} ${d[0]} <b>ganz links</b> ${d[1].replace("einem", "dem").replace("einer", "der")} <b>${d[2]}</b>.`;
   if (h[0] === "reihemit") { const e = d[3].endsWith("einer"), n = SAECHLICH.test(d[2]); return `In der <b>Reihe</b> von ${wer} gab es ${e || d[3].endsWith("der") ? "eine" : n ? "ein" : "einen"} <b>${d[2]}</b>.`; }
   return K.satz({ ...f, raeume: r }, wer, h, nm);
 }
@@ -164,12 +156,12 @@ const STUFEN = ["", "Sehr leicht", "Leicht", "Mittel", "Schwer", "Knifflig"], FE
 const EINFACH = new Set(["in", "auf", "neben", "reihe", "spalte", "ganzlinks"]);
 /* Feine Stufe 1 bis 3 innerhalb von „Sehr leicht“ und „Leicht“.
    Sehr leicht: nur einfache Hinweise, und immer hat jemand nur noch ein Feld. Je mehr Figuren von Anfang an feststehen, desto leichter (die anderen brauchen schon eingetragene).
-   Leicht: Dazu kommen „oder“ und Sätze über andere Figuren (1), dann ein Schluss über eine ganze Reihe oder Spalte (2), höchstens drei davon (3). Was darüber hinausgeht, ist „Mittel“. */
+   Leicht: Dazu kommen ein oder zwei Hinweise mit „oder“ oder über andere Figuren (1), dann bis zu vier davon oder ein Schluss über eine ganze Reihe oder Spalte (2), dann höchstens drei solche Schlüsse oder ein ganz großer Plan (3). Was darüber hinausgeht, ist „Mittel“. */
 function einstufen(f, H, stufe, S, anfang) {
   if (stufe > 2) return { stufe, fein: 0 };
   const n = f.karte.length, linien = S.filter(s => s.st === 2).length, spaeter = anfang.filter(z => z > 1);
   if (!linien && H.every(([id, h]) => id && EINFACH.has(h[0]))) return { stufe: 1, fein: n < 6 && spaeter.length < 2 && spaeter.every(z => z < 5) ? 1 : n < 7 && (n < 5 || spaeter.length * 2 <= anfang.length) ? 2 : 3 };
-  return linien > 3 ? { stufe: 3, fein: 0 } : { stufe: 2, fein: !linien ? 1 : linien < 2 ? 2 : 3 };
+  const schwer = H.filter(([, h]) => !EINFACH.has(h[0])).length; return linien > 3 ? { stufe: 3, fein: 0 } : { stufe: 2, fein: n > 7 || linien > 1 || schwer > 4 ? 3 : linien || schwer > 2 ? 2 : 1 };
 }
 function weg(f, H = alleHinweise(f)) {
   const m = modell(f, H), anfang = m.kand.slice(0, -1).map(zaehl), PA = paare(m), { E, q, L, n } = m, C = m.kand.map(c => [...c]), da = E.map(() => false), S = []; let stufe = 1;
@@ -279,13 +271,13 @@ const ARTEN = {
 /* „Sehr leicht“ und „Leicht“: Die Figuren kommen in einer gedachten Reihenfolge dran, und jede bekommt Hinweise, nach denen für sie nur noch ein Feld bleibt.
    So entsteht immer ein Rätsel, das sich Schritt für Schritt ohne Raten löst. Nur für „Leicht“ bleibt bei ein oder zwei Figuren zuerst mehr als ein Feld offen. */
 const LEICHT = { 1: { in: 4, auf: 5, neben: 5, reihe: 1.2, spalte: 1.2, ganzlinks: 1 }, 2: { in: 3, auf: 4, neben: 4, reihe: .7, spalte: .7, ganzlinks: 1, in2: 4, mit: 3, ohne: .7, links: 1, rechts: 1, oben: 1, unten: 1, reihen: 1.2, spalten: 1.2 } };
-const LINIE = /^(reihen?|spalten?)$/, erstOrt = l => l.sort((a, b) => LINIE.test(a.h[0]) - LINIE.test(b.h[0]));   // Reihe und Spalte zusammen wäre nur Abzählen
+const ABSTAND = /^(reihen|spalten)$/, LINIE = /^(reihen?|spalten?)$/, erstOrt = l => l.sort((a, b) => LINIE.test(a.h[0]) - LINIE.test(b.h[0]));   // Reihe und Spalte zusammen wäre nur Abzählen
 const sitztNicht = (f, id, h) => (h[0] === "auf" || h[0] === "ganzlinks") && (f.wer[id].wie || KL[f.wer[id].b] || {}).kl === "rolli2" && K.DING[h[1]][0] !== "war";   // im Rollstuhl sitzt man nicht auf Stühlen
 function leicht(f, stufe, fein, { behalten = true, zeit = 1500 } = {}) {
   const t0 = Date.now(), n = f.karte.length, p = K.plan(fuerKern(f)), gew = LEICHT[stufe], ort = Object.fromEntries([...f.personen, "?"].map(id => [id, key(f.loesung[id])])), gleichH = (a, b) => JSON.stringify(a) === JSON.stringify(b), alt = {}, eins = {}, zwei = {};
   const passt = (h, k) => K.EINS[h[0]](p, k, ...h.slice(1));
   for (const id of f.personen) {
-    alt[id] = behalten ? (f.hinweise[id] || []).filter(e => e.h ? wahr(f, id, e.h) === true : e.nur || e.t) : []; const alte = alt[id].filter(e => e.h).map(e => e.h), l = wahre(f, id).filter(h => gew[h[0]] && !sitztNicht(f, id, h) && !alte.some(a => gleichH(a, h)));
+    alt[id] = behalten ? (f.hinweise[id] || []).filter(e => e.h ? wahr(f, id, e.h) === true : e.nur || e.t) : []; const alte = alt[id].filter(e => e.h).map(e => e.h), l = wahre(f, id).filter(h => gew[h[0]] && !(ABSTAND.test(h[0]) && Math.abs(h[2]) > 2) && !sitztNicht(f, id, h) && !alte.some(a => gleichH(a, h)));
     const start = p.frei.filter(k => alte.every(h => !K.EINS[h[0]] || passt(h, k)));
     eins[id] = l.filter(h => K.EINS[h[0]]).map(h => ({ h, k: start.filter(k => passt(h, k)) })); eins[id].start = start; zwei[id] = l.filter(h => K.ZWEI[h[0]]);
   }
@@ -293,7 +285,7 @@ function leicht(f, stufe, fein, { behalten = true, zeit = 1500 } = {}) {
   const anteil = fein === 1 ? .15 : fein === 2 ? .45 : .8, m = f.personen.length; let best = null, treffer = 0;
   for (let t = 0; t < 4000 && Date.now() - t0 < (best && !best.fern ? zeit : zeit * 2.5); t++) {
     const folge = wuerfeln(f.personen), art = {}, was = {}, neu = [], offen = new Set(stufe === 2 && fein > 1 ? folge.slice(0, fein - 1 + Math.floor(Math.random() * 2)) : []), rx = new Set(), ry = new Set(), da = []; let ok = true;
-    const nimm = (id, l) => { let s = 0; const g = l.map(q => { let w = 1; for (const h of q) w *= gew[h[0]] / (1 + 1.6 * (art[h[0]] || 0)) / (1 + 2 * (was[h[1]] || 0)); s += w; return w; }); let z = Math.random() * s, i = 0; while (i < l.length - 1 && (z -= g[i]) > 0) i++; for (const h of l[i]) { art[h[0]] = (art[h[0]] || 0) + 1; if (typeof h[1] === "string") was[h[1]] = (was[h[1]] || 0) + 1; neu.push([id, h]); } };
+    const nimm = (id, l) => { let s = 0; const g = l.map(q => { let w = 1; for (const h of q) w *= gew[h[0]] * (EINFACH.has(h[0]) || neu.filter(x => !EINFACH.has(x[1][0])).length < fein * 2 ? 1 : .05) / (1 + 1.6 * (art[h[0]] || 0)) / (1 + 2 * (was[h[1]] || 0)); s += w; return w; }); let z = Math.random() * s, i = 0; while (i < l.length - 1 && (z -= g[i]) > 0) i++; for (const h of l[i]) { art[h[0]] = (art[h[0]] || 0) + 1; if (typeof h[1] === "string") was[h[1]] = (was[h[1]] || 0) + 1; neu.push([id, h]); } };
     for (const id of folge) {
       const frei = k => { const [x, y] = xy(k); return !rx.has(x) && !ry.has(y); }, warten = Math.random() < anteil, start = eins[id].start.filter(frei), L = [...eins[id].map(e => ({ h: e.h, k: e.k.filter(frei), alle: e.k.length })), ...zwei[id].filter(h => da.includes(h[1])).map(h => ({ h, k: start.filter(k => K.ZWEI[h[0]](p, k, ort[h[1]], h[2])), alle: 9 }))];
       const ziel = offen.has(id) ? k => k > 1 && k < 4 : k => k === 1, gut = L.filter(e => ziel(e.k.length)), sofort = gut.filter(e => e.alle === 1), spaeter = gut.filter(e => e.alle > 1 && (e.alle < 7 || n > 6)), erst = warten ? spaeter : sofort, sonst = warten ? sofort : spaeter;
@@ -334,9 +326,9 @@ function ergaenze(f, stufe = 2, { behalten = true, zeit = 1500, fein = 2 } = {})
     /* zu schwer geraten: einzelne Hinweise dazugeben, bis die Stufe passt */
     if (W.stufe > stufe || !W.fertig) { let dazu = neu, V = W; for (let i = 0; i < 5 && (V.stufe > stufe || !V.fertig) && Date.now() - t0 < zeit * 3; i++) { const id = wuerfeln(f.personen).sort((a, b) => dazu.filter(x => x[0] === a).length + alt[a].length - dazu.filter(x => x[0] === b).length - alt[b].length)[0], g = zieh(id); if (!g || dazu.some(x => x[0] === id && gleichH(x[1], g))) continue; dazu = [...dazu, [id, g]]; V = weg(f, [...fest, ...dazu]); } if (V.fertig && V.stufe >= stufe && (!W.fertig || V.stufe < W.stufe)) { neu = dazu; W = V; } }
     const arten = new Set(neu.map(x => x[1][0])).size, viele = f.personen.reduce((a, id) => a + Math.max(0, neu.filter(x => x[0] === id).length + alt[id].length - 2), 0), note = (W.fertig ? 0 : 6) + Math.abs(W.stufe - stufe) * 4 + (W.zuletzt === "?" ? 0 : 1.5) + neu.length * .5 + viele * 2 - arten;
-    if (!best || note < best.note) best = { note, neu, stufe: W.stufe }; if (best.stufe === stufe && t > 25) break;
+    if (!best || note < best.note) best = { note, neu, stufe: W.stufe, fein: W.fein }; if (best.stufe === stufe && t > 25) break;
   }
-  if (!best) return null; const e = {}; for (const id of f.personen) e[id] = [...alt[id], ...best.neu.filter(x => x[0] === id).map(x => ({ h: x[1] }))]; return { hinweise: e, stufe: best.stufe, genau: best.stufe === stufe };
+  if (!best) return null; const e = {}; for (const id of f.personen) e[id] = [...alt[id], ...best.neu.filter(x => x[0] === id).map(x => ({ h: x[1] }))]; return { hinweise: e, stufe: best.stufe, fein: best.fein, genau: best.stufe === stufe && (stufe > 2 || best.fein === fein) };
 }
 /* Figuren zufällig aufstellen: jede Reihe und Spalte einmal, eine Figur allein mit dem Gesuchten, nach Möglichkeit noch jemand anders allein. fest: Figuren, die stehen bleiben */
 function aufstellen(f, wunsch = null) {

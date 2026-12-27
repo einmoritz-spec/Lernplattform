@@ -2,7 +2,7 @@
    Kein Zugriff auf die Seite, läuft auch in Node (tools/test/krimi_test.js). */
 (() => {
 "use strict";
-const node = typeof window === "undefined", Kr = node ? require("../../../krimi/js/zeichnen.js") : Krimi, Le = node ? require("../../../krimi/js/leute.js") : Leute, P = node ? require("./krimi-pruefen.js") : KrimiPruefen, FERTIG = () => node ? require("../../../krimi/js/faelle.js") : FAELLE;
+const node = typeof window === "undefined", Kr = node ? require("../../../krimi/js/zeichnen.js") : Krimi, Le = node ? require("../../../krimi/js/leute.js") : Leute, P = node ? require("./krimi-pruefen.js") : KrimiPruefen, Ke = node ? require("../../../krimi/js/kern.js") : Kern, FERTIG = () => node ? require("../../../krimi/js/faelle.js") : FAELLE;
 const { M } = Kr;
 
 /* ---------- Räume: Name | Wortlaut im Satz | Boden | Bodenton | Tapete (leer = draußen) | passende Gegenstände ---------- */
@@ -19,7 +19,7 @@ const ORTE = {
     Keller|im Keller|hof|#7f8a78|#b9b2c9|kiste fass regal kiste
     Dachboden|auf dem Dachboden|dielen|#8c5a3c|#d9a878|kiste matratze stehlampe schrank
     Terrasse|auf der Terrasse|hof|#b98a4a||liege schirm tisch stuhl pflanze
-    Garage|in der Garage|hof|#6f7a86|#c3ccd6|kiste regal reifen`) },
+    Garage|in der Garage|hof|#6f7a86|#c3ccd6|kiste regal fass matratze`) },
   schule: { n: "Schule", welt: "schule", raeume: r(`
     Klassenraum|im Klassenraum|holz|#c98a3c|#ffd98a|tafel schultisch stuhl stuhl globus ranzen
     Turnhalle|in der Turnhalle|halle|#c96f3c|#ffb59e|matte bank kiste matte hocker
@@ -41,7 +41,7 @@ const ORTE = {
     Gelbes Zelt|im gelben Zelt|zelt|#d08a3a|#f2872f|schlafsack kiste kissen
     Blaues Zelt|im blauen Zelt|zelt2|#4468a8|#5b8def|schlafsack ranzen matratze
     Ufer|am Ufer|sand|#c79a4a||schilf stein bank fass
-    Spielplatz|auf dem Spielplatz|sand|#c98a4e||baum bank spielkiste reifen`) },
+    Spielplatz|auf dem Spielplatz|sand|#c98a4e||baum bank spielkiste hocker`) },
   museum: { n: "Museum", welt: "museum", raeume: r(`
     Dinosaal|im Dinosaal|hof|#4b7f86|#5fa8a0|gerippe absperrung bank vitrine
     Ritterkammer|in der Ritterkammer|dielen|#8c3f45|#b8434e|ruestung vitrine hocker ruestung
@@ -52,7 +52,7 @@ const ORTE = {
     Skulpturengarten|im Skulpturengarten|gras|#3f7a4a||busch bank podest baum
     Archiv|im Archiv|holz|#7d5a3c|#c98a4e|regal regal schreibtisch stuhl`) },
   zirkus: { n: "Zirkus", welt: "zirkus", raeume: r(`
-    Manege|in der Manege|sand|#c79a4a||podest reifen podest strohballen
+    Manege|in der Manege|sand|#c79a4a||podest strohballen podest hocker
     Zuschauerreihen|in den Zuschauerreihen|dielen|#a8434e|#d9606a|bank bank stuhl
     Wohnwagen|im Wohnwagen|teppichboden|#6f5a9c|#b7a0f2|bett kommode teppich
     Stallzelt|im Stallzelt|zelt|#d08a3a|#f2872f|strohballen fass kaefig
@@ -208,14 +208,15 @@ function wuerfeln(ort, n) {
     const at = (x, y) => karte[y]?.[x], dinge = [], voll = {}, feld = k => { const q = []; karte.forEach((zl, y) => [...zl].forEach((c, x) => c === k && q.push([x, y]))); return q; };
     if (versuch < 60 && (gr.some(k => karte.join("").split(k).length - 1 < (n < 6 ? 3 : 4)) || !schilderPassen(karte, raeume))) continue;
     /* Einrichten: Hohes steht an der oberen Wand, Stühle am Tisch, Teppiche liegen frei. Jeder Raum bekommt etwas, worauf jemand sein kann, und nichts öfter als zweimal */
-    const wo = {}; for (const k of gr) { const f = feld(k), soll = Math.max(2, Math.round(f.length * .45)), hat = {}, flach = d => !!M[d].flach; let zu = 0, i = 0;
+    const wo = {}, imPlan = {}, einmal = d => !/eine[mr]$/.test(Ke.DING[d]?.[3] || "einem");   // „neben dem Herd“ geht nur, wenn es einen einzigen gibt
+    for (const k of gr) { const f = feld(k), soll = Math.max(2, Math.round(f.length * .45)), hat = {}, flach = d => !!M[d].flach; let zu = 0, i = 0;
       const vorrat = misch([...new Set(raeume[k].dinge)]).sort((a, b) => !M[a].s - !M[b].s), reihe = []; for (const d of vorrat) if (!M[d].s) reihe.push(d); vorrat.filter(d => M[d].s).forEach((d, j) => reihe.splice(j * 2, 0, d)); reihe.push(...misch(raeume[k].dinge));
-      for (const d of reihe) { if (i >= soll) break; const w = M[d].w || 1, h = M[d].h || 1, frei = !!M[d].s; if (!frei && (zu + w * h) / f.length > .34) continue; if (w * h * 2 > f.length || (hat[d] || 0) > 1 || hat[d] && i < 3 && reihe.some(q => !hat[q])) continue;
+      for (const d of reihe) { if (i >= soll) break; if ((imPlan[d] || 0) >= (einmal(d) ? 1 : 3)) continue; const w = M[d].w || 1, h = M[d].h || 1, frei = !!M[d].s; if (!frei && (zu + w * h) / f.length > .34) continue; if (w * h * 2 > f.length || (hat[d] || 0) > 1 || hat[d] && i < 3 && reihe.some(q => !hat[q])) continue;
         let top = null; for (const [x, y] of f) { let gut = Math.random() * 1.6, passt = true; for (let b = 0; b < h && passt; b++) for (let a = 0; a < w; a++) if (at(x + a, y + b) !== k || voll[(x + a) + "," + (y + b)]) { passt = false; break; } if (!passt) continue;
           const oben = at(x, y - 1) !== k, seite = at(x - 1, y) !== k || at(x + w, y) !== k, um = [[x - 1, y], [x + w, y], [x, y - 1], [x, y + h]].map(q => wo[q + ""]).filter(Boolean);
           if (raeume[k].aussen) gut += (seite || oben ? .6 : 0); else if (flach(d)) gut += (oben ? 0 : .7) + (seite ? 0 : .8); else if (/^(stuhl|hocker)$/.test(d)) gut += um.some(q => /tisch|klavier/.test(q)) ? 3 : 0; else if (/^tisch$/.test(d)) gut += (oben ? 0 : .8) + (um.some(q => /stuhl|hocker/.test(q)) ? 3 : 0); else gut += (oben ? 2.2 : 0) + (seite ? .8 : 0);
           if (um.includes(d)) gut -= 1.2; if (!top || gut > top.gut) top = { gut, x, y }; }
-        if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
+        if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; imPlan[d] = (imPlan[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
     const tueren = tuerenSetzen(karte), fenster = []; for (const k of gr) if (!raeume[k].aussen) { const q = misch(feld(k)).find(([x, y]) => y === 0); if (q) fenster.push(q); }
     const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(OPFER)[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
   }
@@ -226,9 +227,9 @@ function schilderPassen(karte, raeume) {
   return l.every(([x, u, b], i) => l.slice(i + 1).every(([x2, u2, b2]) => u !== u2 || Math.abs(x - x2) > (b + b2) / 2 + 2));
 }
 /* Ein ganzes Rätsel auf einmal: würfelt Plan, Aufstellung und Hinweise, bis die gewünschte Stufe genau getroffen ist. Findet sich keins, kommt das nächstliegende */
-function raetsel(ort, n, stufe = 1, fein = 1, { zeit = 6000 } = {}) {
+function raetsel(ort, n, stufe = 1, fein = 1, { zeit = 6000, wunsch = null } = {}) {
   const t0 = Date.now(); let ersatz = null;
-  do { const f = wuerfeln(ort, n), l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
+  do { const f = wuerfeln(ort, n), l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; if (wunsch && !wunsch(f)) continue; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
   return ersatz;
 }
 const teile = (karte, k) => { const n = karte.length, s = new Set(); karte.forEach((z, y) => [...z].forEach((c, x) => c === k && s.add(x + "," + y))); let t = 0; while (s.size) { t++; const st = [[...s][0]]; s.delete(st[0]); while (st.length) { const [x, y] = st.pop().split(",").map(Number); for (const q of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]].map(String)) if (s.delete(q)) st.push(q); } } return n && t; };

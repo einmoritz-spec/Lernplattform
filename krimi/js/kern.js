@@ -17,9 +17,14 @@ const DING = {
   spind: ['', '', 'Spind', 'neben einem'], schirm: ['', '', 'Sonnenschirm', 'neben einem'], garderobe: ['', '', 'Garderobe', 'neben einer'], popcorn: ['', '', 'Popcornmaschine', 'neben einer'],
   kaefig: ['', '', 'Käfig', 'neben einem'], tanne: ['', '', 'Tanne', 'neben einer'], busch: ['', '', 'Busch', 'neben einem'], stein: ['', '', 'Fels', 'neben einem'],
   feuer: ['', '', 'Lagerfeuer', 'neben dem'], schilf: ['', '', 'Schilf', 'neben dem'], ranzen: ['', '', 'Schulranzen', 'neben einem'], spielkiste: ['', '', 'Spielkiste', 'neben einer'],
-  globus: ['', '', 'Globus', 'neben dem'], tafel: ['', '', 'Tafel', 'neben der']
+  globus: ['', '', 'Globus', 'neben dem'], tafel: ['', '', 'Tafel', 'neben der'],
+  klo: ['saß', 'auf dem', 'Klo', 'neben dem'], waschbecken: ['', '', 'Waschbecken', 'neben einem'], kuehlschrank: ['', '', 'Kühlschrank', 'neben dem'],
+  spuele: ['', '', 'Spüle', 'neben der'], fernseher: ['', '', 'Fernseher', 'neben dem'], stehlampe: ['', '', 'Stehlampe', 'neben einer'],
+  kommode: ['', '', 'Kommode', 'neben einer'], schreibtisch: ['', '', 'Schreibtisch', 'neben einem'], klavier: ['', '', 'Klavier', 'neben dem'],
+  beet: ['', '', 'Blumenbeet', 'neben einem'], amphore: ['', '', 'Vase', 'neben einer'], absperrung: ['', '', 'Absperrseil', 'neben einem'],
+  katze: ['saß', 'bei der', 'Katze', 'neben der']
 };
-const NEUTRAL = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer)$/;
+const NEUTRAL = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer|Klo|Waschbecken|Klavier|Blumenbeet|Absperrseil)$/;
 const wen = ([, , n, neben]) => neben.endsWith('einer') ? 'eine' : neben.endsWith('einem') ? (NEUTRAL.test(n) ? 'ein' : 'einen') : neben.endsWith('der') ? 'die' : NEUTRAL.test(n) ? 'das' : 'den';
 const ZAHL = ['', 'eine', 'zwei', 'drei', 'vier'], ORD = ['ersten', 'zweiten', 'dritten', 'vierten', 'fünften', 'sechsten', 'siebten', 'achten', 'neunten'];
 const art = (n) => M[n].kl || n, gross = (t) => t[0].toUpperCase() + t.slice(1), b = (t) => `<b>${t}</b>`;
@@ -64,7 +69,7 @@ function satz(f, wer, h, namen) {
     case 'nichtin': return `${wer} war ${b('nicht ' + r[a].in)}.`;
     case 'in2': return `${wer} war ${b(r[a].in)} oder ${b(r[c].in)}.`;
     case 'auf': return `${wer} ${d[0]} ${d[1]} ${b(d[2])}.`;
-    case 'ganzlinks': return `${wer} ${d[0]} ${b('ganz links')} auf der ${b(d[2])}.`;
+    case 'ganzlinks': return `${wer} ${d[0]} ${b('ganz links')} ${f.dinge.filter((q) => art(q[0]) == a).length > 1 ? d[1] : d[1].replace('einem', 'dem').replace('einer', 'der')} ${b(d[2])}.`;
     case 'nur': return `${b('Nur')} ${wer} ${d[0]} ${d[1]} ${b(d[2])}.`;
     case 'neben': return `${wer} war ${b('neben')} ${d[3].slice(6)} ${b(d[2])}.`;
     case 'nichtneben': return `${wer} war ${b('nicht neben')} ${d[3].slice(6)} ${b(d[2])}.`;
