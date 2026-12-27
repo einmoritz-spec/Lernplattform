@@ -126,29 +126,40 @@ function zaehler() {
 }
 
 /* ---------- Laden ---------- */
-async function laden() {
+/* Zwei Teile: ladenKern (Themenliste, Material) braucht jede Seite. Lehrplan, Literatur und Zeitschriften (gepackt über 0,5 MB) braucht alles außer dem
+   Arbeitsblatt-Editor: Wer den Editor direkt öffnet, bekommt sie erst danach. routeZeigen wartet auf sie, bevor eine andere Seite erscheint. */
+const holeJson = (u, leer) => fetch(u).then(r => r.ok ? r.json() : Promise.reject(new Error(u))).catch(e => { if (leer === undefined) throw e; return leer; });
+async function ladenKern() {
+  await window.Hefte?.bereit;
+  const [idx, mat] = await Promise.all([holeJson("daten/index.json"), holeJson("daten/material.json", {})]);
+  Z.index = idx; Z.mat = mat;
+}
+let restP = null, restDa = false;
+const ladenRest = () => restP ||= holeRest().then(() => { restDa = true; }).catch(e => { restP = null; throw e; });
+async function holeRest() {
   await window.Hefte?.bereit;   // freigeschaltete Zeitschrifteninhalte: erst laden, wenn der Service Worker sie liefern kann
-  const [idx, lp] = await Promise.all([fetch("daten/index.json").then(r => r.json()), fetch("daten/lehrplaene.json").then(r => r.json())]);
-  Z.index = idx; Z.lp = lp;
+  /* alles gleichzeitig holen statt nacheinander: spart je Datei einen Weg zum Server */
+  const frei = window.Hefte?.frei();
+  const [lp, lit, eigene, hefte] = await Promise.all([holeJson("daten/lehrplaene.json"), holeJson("daten/literatur.json", []), frei ? holeJson("buecher/liste.json", []) : [], holeJson("daten/zeitschriften.json", [])]);
+  Z.lp = lp;
   for (const land in lp) for (const key in lp[land]) {
     const plan = lp[land][key], fach = key.split("~")[0];
     for (const g of plan.gruppen) for (const b of g.bereiche) for (const k of b.knoten)
       Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel.split(" | ").pop(), kurz: b.titel.split(" | ")[0], k, plan,
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ").replace(/\*/g, "") };
   }
-  for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
-  try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
-  try { Z.lit = await fetch("daten/literatur.json").then(r => r.json()); } catch { Z.lit = []; }
+  for (const t of Z.index) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
+  Z.lit = lit;
   /* Eigene Literatur liegt nur im geschützten Repo: Liste und PDFs gibt es erst mit Code */
-  if (window.Hefte?.frei()) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
+  if (frei) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
     const da = new Set(Z.lit.flatMap(b => b.teile ? b.teile.map(x => x.pdf) : [b.pdf]));
-    Z.lit.push(...(await fetch("buecher/liste.json").then(r => r.ok ? r.json() : [])).filter(b => !da.has(b.pdf)));
+    Z.lit.push(...eigene.filter(b => !da.has(b.pdf)));
   } catch { }
   else {   // ohne Code bleibt „S.“ eine reine Angabe
     const zu = Z.lit.filter(nurMitCode).map(b => `[data-buch^="${b.id}|"]`).join(",");
     if (zu) document.head.insertAdjacentHTML("beforeend", `<style>:is(.quelle,.im-buch,.kl-s):is(${zu}){cursor:default;text-decoration:none!important}</style>`);
   }
-  try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
+  Z.hefte = hefte;
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
   /* Fach-Extrabereich „Fachdidaktik“: Beiträge eines Fachs ohne einzelnes Thema (Ziel fd:<fach> oder Fachzeitschrift ohne Fachthema) */
   Z.zsFach = {};
@@ -1382,31 +1393,61 @@ function zeigeLader(art = "portal", ort = haupt(), opt = {}) {
     },
   };
 }
+/* Viele Skripte auf einmal: einzeln holen (immer die neueste Fassung), aber in wenigen Bündeln ausführen. 160 einzelne Skripte zu starten kostet am Handy
+   mehr als eine Sekunde. Nach jeder Datei meldet eine Marke, dass sie durchgelaufen ist. Bricht ein Bündel ab, kommt der Rest einzeln über ladeSkript,
+   ein Fehler in einer Datei hält die folgenden also nicht auf. */
+const BUENDEL = 25;
 async function skripteLaden(liste, lader, bis = 1) {
-  const offen = liste.filter(f => !geladen[`js/blatt/${f}.js`]); let n = 0;
+  const offen = liste.map(f => `js/blatt/${f}.js`).filter(src => !geladen[src]); let n = 0;
   lader?.setze(.04);
-  const alle = Promise.all(liste.map(f => ladeSkript(`js/blatt/${f}.js`).then(() => { if (offen.includes(f)) lader?.setze(++n / offen.length * bis); })));
+  if (offen.length > 3) {
+    const geholt = offen.map(src => holeSkript(src).then(bl => { lader?.setze(++n / offen.length * bis); return bl; }));
+    for (let i = 0; i < offen.length; i += BUENDEL) buendelLaden(offen.slice(i, i + BUENDEL), geholt.slice(i, i + BUENDEL));
+  }
+  const alle = Promise.all(liste.map(f => ladeSkript(`js/blatt/${f}.js`)));
   if (offen.length) window.LernplattformOffline?.vorrangFuer?.(alle); // der Offline-Vorrat wartet so lange
   await alle;
+}
+function buendelLaden(srcs, geholt) {
+  const lauf = skriptKette.then(() => Promise.all(geholt)).then(async teile => {
+    let gelaufen = 0;
+    if (teile.every(Boolean)) {
+      window.__buendelMarke = i => { gelaufen = i; };
+      const u = URL.createObjectURL(new Blob(teile.flatMap((t, i) => [t, `\n;__buendelMarke(${i + 1});\n`]), { type: "text/javascript" }));
+      await new Promise(ok => { const el = document.createElement("script"); el.src = u; el.onload = el.onerror = ok; document.head.appendChild(el); });
+      URL.revokeObjectURL(u);
+    }
+    return gelaufen;
+  });
+  /* was im Bündel nicht durchlief, einzeln und in Reihenfolge nachholen, bevor das nächste Bündel beginnt */
+  const fertig = lauf.then(async g => { for (let i = g; i < srcs.length; i++) await skriptEinhaengen(srcs[i], await geholt[i]); });
+  skriptKette = fertig;
+  srcs.forEach((src, i) => { const p = geladen[src] = fertig; p.catch(() => { delete geladen[src]; if (skriptKette === fertig) skriptKette = Promise.resolve(); }); });
 }
 
 window.skripteLaden = skripteLaden; // für Pakete, die sich selbst nachladen (z. B. Übersetzungsdaten)
 /* Arbeitsblatt-Editor (wird bei Bedarf nachgeladen) */
 const geladen = {};
 let skriptKette = Promise.resolve();
+/* immer beim Server nachfragen, damit nie alte und neue Dateien gemischt werden (Browser-Zwischenspeicher); fehlt die Datei → null
+   erst wenn die Freischaltung steht (gemeinsam/hefte.js), sonst kommen die leeren öffentlichen Fassungen, z. B. ohne Stationen */
+const holeSkript = src => Promise.resolve(window.Hefte?.bereit).catch(() => { }).then(() => fetch(src, { cache: "no-cache" })).then(r => { if (!r.ok) throw new Error(src); return r.blob(); }).catch(() => null);
+const skriptEinhaengen = (src, bl) => new Promise((ok, fehl) => {
+  const u = bl ? URL.createObjectURL(new Blob([bl], { type: "text/javascript" })) : src, el = document.createElement("script");
+  el.src = u; el.async = false;
+  el.onload = () => { if (bl) URL.revokeObjectURL(u); ok(); };
+  el.onerror = () => { if (bl) URL.revokeObjectURL(u); el.remove(); fehl(new Error(src)); };
+  document.head.appendChild(el);
+});
 function ladeSkript(src) {
   if (geladen[src]) return geladen[src];
-  /* immer beim Server nachfragen, damit nie alte und neue Dateien gemischt werden (Browser-Zwischenspeicher); Ausführung bleibt in Reihenfolge */
-  /* erst wenn die Freischaltung steht (gemeinsam/hefte.js), sonst kommen die leeren öffentlichen Fassungen, z. B. ohne Stationen */
-  const hol = Promise.resolve(window.Hefte?.bereit).catch(() => { }).then(() => fetch(src, { cache: "no-cache" })).then(r => { if (!r.ok) throw new Error(src); return r.blob(); }).catch(() => null);
-  const p = skriptKette = skriptKette.then(() => hol).then(bl => new Promise((ok, fehl) => {
-    const u = bl ? URL.createObjectURL(new Blob([bl], { type: "text/javascript" })) : src, el = document.createElement("script");
-    el.src = u; el.async = false;
-    el.onload = () => { if (bl) URL.revokeObjectURL(u); ok(); };
-    el.onerror = () => { if (bl) URL.revokeObjectURL(u); el.remove(); delete geladen[src]; fehl(new Error(src)); };
-    document.head.appendChild(el);
-  }));
-  p.catch(() => { skriptKette = Promise.resolve(); });
+  const hol = holeSkript(src);
+  /* async = false: Der Browser führt in der Reihenfolge des Einhängens aus. Die Kette wartet darum nur, bis eine Datei da ist und eingehängt wurde,
+     nicht bis sie gelaufen ist. Fehlt eine Datei, bricht die Kette ab und alles Weitere lässt sich neu laden. */
+  let fertig;
+  const kette = skriptKette = skriptKette.then(() => hol).then(bl => { fertig = skriptEinhaengen(src, bl); return bl ? undefined : fertig; });
+  const p = kette.then(() => fertig);
+  p.catch(() => { delete geladen[src]; if (skriptKette === kette) skriptKette = Promise.resolve(); });
   return geladen[src] = p;
 }
 const blattApi = {
@@ -2124,7 +2165,13 @@ function scrollWieder(y, gilt) {
     if (!halt && gilt() && Date.now() < ende) setTimeout(los, 60); else arten.forEach(a => removeEventListener(a, stopp, { capture: true }));
   })();
 }
+const DATEN_FEHLEN = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`;
 async function routeZeigen(p) {
+  if (!restDa && p[0] !== "arbeitsblatt") {
+    const nr = routeNr;
+    try { await ladenRest(); } catch (e) { console.error(e); if (nr === routeNr) haupt().innerHTML = DATEN_FEHLEN; return; }
+    if (nr !== routeNr) return;   // inzwischen weitergeklickt
+  }
   if (!p[0]) zeigeStart();
   else if (FAECHER[p[0]]) zeigeFach(p[0], p[1]);
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
@@ -2298,13 +2345,18 @@ window.Portal = { ladeSkript, cssLaden, themaBilder, zuReiter, hefte: () => Z.he
   let datenDa = () => { };
   if (zielArt === "tafel" || zielArt === "blatt") skriptKette = new Promise(ok => datenDa = ok);   // Dateien kommen schon, ausgeführt werden sie erst nach den Portaldaten
   if (zielArt === "tafel") klasseVorbereiten(zeigeLader("tafel")).catch(() => { });
-  else if (zielArt === "blatt") skripteLaden(EDITOR_SKRIPTE, zeigeLader("blatt", haupt(), { dunkel: blattDunkel() }), .85).catch(() => { });
+  else if (zielArt === "blatt") {
+    /* was kern.js sonst erst nach allen Skripten holt: Artdaten und Grundschriften */
+    window.ABVorab = fetch("daten/arten/tpw.json"); window.ABVorab.catch(() => { });
+    ["400 10px GS", "400 10px GSL", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Serif4", "italic 400 10px Serif4"].forEach(f => document.fonts.load(f).catch(() => { }));
+    skripteLaden(EDITOR_SKRIPTE, zeigeLader("blatt", haupt(), { dunkel: blattDunkel() }), .85).catch(() => { });
+  }
   try { await ABSpeicher.init(); } catch {}
-  try { await laden(); } catch (e) { datenDa(); haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
+  try { await Promise.all([ladenKern(), zielArt === "blatt" ? null : ladenRest()]); } catch (e) { datenDa(); haupt().innerHTML = DATEN_FEHLEN; return; }
   datenDa();
   /* war beim Schließen der App die Tafelansicht (Klassenwerkzeuge) offen, geht es dort weiter */
   try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(history.state, "", offen); } catch { }
-  route();
+  route().finally(() => ladenRest().catch(() => {}));   // Editor zuerst, der Rest danach im Hintergrund
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
 })();
 })();

@@ -15,7 +15,7 @@
 
     function saetze() {
       m = null; const l = DM.liste().filter(x => x.karten?.length);
-      el.innerHTML = `<div class="kla-wahl"><h2>Karten wählen</h2><div class="kw-ka-satz">${l.map(x => DM.karte(x).replace("data-dm=", "data-satz=").replace(/<small>.*<\/small>/, `<small>${x.karten.length} Karten</small>`)).join("")}</div></div>`;
+      el.innerHTML = `<div class="kla-wahl"><h2>Karten wählen</h2><div class="kw-ka-satz">${l.map(x => DM.karte(x).replace("data-druckmaterial=", "data-satz=").replace(/<small>.*<\/small>/, `<small>${x.karten.length} Karten</small>`)).join("")}</div></div>`;
       $(".kla-wahl", el).onclick = ev => { const k = ev.target.closest("[data-satz]"); if (k) nimm(k.dataset.satz); };
     }
     function nimm(id) { fertig.clear(); Object.assign(E(), { satz: id, i: 0, folge: [] }); speichern(); zeichne(); }
