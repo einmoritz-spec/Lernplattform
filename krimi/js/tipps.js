@@ -27,12 +27,14 @@ function modell(f) {
   const m = { f, p, n, E, H, name, kind, linien, raeume, ort: Object.fromEntries(p.frei.map((k) => [k, xy(k)])) };
   /* Einmal ausrechnen, was oft gebraucht wird: passende Felder je Hinweis, passende Paare */
   const paare = {}; m.eins = H.map(({ h }) => K.EINS[h[0]] && new Set(p.frei.filter((k) => K.EINS[h[0]](p, k, ...h.slice(1)))));
-  m.zwei = (nr, k, l) => (paare[nr + '|' + k + '|' + l] ??= !!K.ZWEI[H[nr].h[0]](p, k, l, ...H[nr].h.slice(2)));
+  m.zwei = (nr) => (paare[nr] ??= Object.fromEntries(p.frei.map((k) => [k, new Set(p.frei.filter((l) => K.ZWEI[H[nr].h[0]](p, k, l, ...H[nr].h.slice(2))))])));
+  m.frei = Object.fromEntries(p.frei.map((k) => [k, new Set(p.frei.filter((l) => m.ort[k][0] != m.ort[l][0] && m.ort[k][1] != m.ort[l][1]))]));
+  m.in = Object.fromEntries(linien.map((l) => [l, new Set(p.frei.filter((k) => m.ort[k][l[0] == 'r' ? 1 : 0] == l.slice(1)))]));
   merk.set(f, m); return m;
 }
-const inLinie = (m, k, l) => m.ort[k][l[0] == 'r' ? 1 : 0] == l.slice(1), linieVon = (m, k) => ['r' + m.ort[k][1], 's' + m.ort[k][0]];
+const inLinie = (m, k, l) => m.in[l].has(k), linieVon = (m, k) => ['r' + m.ort[k][1], 's' + m.ort[k][0]];
 const LN = (l) => `${l[0] == 'r' ? 'Reihe' : 'Spalte'} ${+l.slice(1) + 1}`;
-const frei = (m, a, c) => m.ort[a][0] != m.ort[c][0] && m.ort[a][1] != m.ort[c][1];
+const frei = (m, a, c) => m.frei[a].has(c);
 
 /* ---------- Stand: mögliche Felder je Figur, wer schon steht, bei Flunker-Fällen wer noch flunkern kann ---------- */
 function anfang(m, an = {}) {
@@ -53,12 +55,12 @@ const WENDE = {
   // „Nur Ada saß auf einem Stuhl“: alle anderen nicht
   nur(m, s, o) { const { h } = m.H[o.h]; return ehrlich(m, s, m.H[o.h]) ? s.C[o.e].filter((k) => m.p.ding[k]?.art != h[1]) : null; },
   // o.q belegt die Linie o.l auf jeden Fall
-  belegt(m, s, o) { return alleIn(s.C[o.q], (k) => inLinie(m, k, o.l)) ? s.C[o.e].filter((k) => !inLinie(m, k, o.l)) : null; },
+  belegt(m, s, o) { const L = m.in[o.l], Q = s.C[o.q]; return Q.length && Q.every((k) => L.has(k)) && s.C[o.e].some((k) => L.has(k)) ? s.C[o.e].filter((k) => !L.has(k)) : null; },
   // In der Linie kann sonst niemand sein
   linie(m, s, o) { return m.E.every((q) => q == o.e || !s.C[q].some((k) => inLinie(m, k, o.l))) ? s.C[o.e].filter((k) => inLinie(m, k, o.l)) : null; },
   // Hinweis über zwei Figuren. eng: auch darauf achten, dass beide nicht in derselben Linie sind
   paar(m, s, o) { const { wer, h } = m.H[o.h], q = o.e == wer ? h[1] : wer; if (!ehrlich(m, s, m.H[o.h])) return null;
-    const g = o.e == wer ? (k, l) => m.zwei(o.h, k, l) : (k, l) => m.zwei(o.h, l, k); return s.C[o.e].filter((k) => s.C[q].some((l) => (!o.eng || frei(m, k, l)) && g(k, l))); },
+    const Z = m.zwei(o.h), vor = o.e == wer; return s.C[o.e].filter((k) => s.C[q].some((l) => (vor ? Z[k].has(l) : Z[l].has(k)) && (!o.eng || frei(m, k, l)))); },
   allein(m, s, o) { const { wer } = m.H[o.h]; if (!ehrlich(m, s, m.H[o.h])) return null; const r = raumVon(m, s.C[o.e == wer ? o.q : wer]); return r ? s.C[o.e].filter((k) => m.p.raum[k] != r) : null; },
   voll(m, s, o) { const { h } = m.H[o.h], S = zaehlt(m, h), d = sicher(m, s, S, h[1]); return d.length == h[2] && !d.includes(o.e) ? s.C[o.e].filter((k) => m.p.raum[k] != h[1]) : null; },
   noetig(m, s, o) { const { h } = m.H[o.h], v = kann(m, s, zaehlt(m, h), h[1]); return v.length == h[2] && v.includes(o.e) ? s.C[o.e].filter((k) => m.p.raum[k] == h[1]) : null; },
@@ -184,16 +186,19 @@ function ordne(m, s0, ops, ziele) {
   return aus;
 }
 /* Aus Schlüssen werden Gedanken: { text, leute, felder, weg, linien, raeume }. Was zusammengehört, steht in einem Gedanken */
-function gedanken(m, s0, ops0, ziele) {
-  const T = erzaehler(m), { N, NN, satz, inR, lin, wo } = T, ops = ordne(m, s0, ops0, ziele), s = kopie(s0), G = []; s.tat = s0.tat;
+function gedanken(m, s0, ops0, ziele, sag = false) {
+  const T = erzaehler(m), { N, NN, satz, inR, lin, wo } = T, orte = (l) => und(l.map((k) => T.stelle(k).replace(/<.?b>/g, '')), 'oder'), ops = ordne(m, s0, ops0, ziele), s = kopie(s0), G = []; s.tat = s0.tat;
   /* Wer nur deshalb vorkommt, weil der eigene Hinweis nicht in eine Linie passt, wird dort mit einem Satz genannt */
   const still = new Set(m.E.filter((e) => !ziele.includes(e) && ops.some((o) => o.e == e) && ops.every((o) => (o.e != e || o.t == 'hinweis') && (o.e == e || o.t == 'linie' || !voraus(m, s0, o).includes(e)))));
-  const dazu = (g) => G.push({ wer: null, leute: [], felder: [], weg: [], linien: [], raeume: [], ...g });
+  /* Kommt eine andere Figur neu dazu, sagt der Gedanke zuerst, dass man sie braucht */
+  const kennt = new Set(ziele); let dran = null;
+  const dazu = ({ papier, ...g0 }) => { let g = g0; if (sag && dran && !kennt.has(dran)) { const vorweg = `Dafür brauchst du ${kennt.size > ziele.length ? 'auch ' : ''}${N(dran)}. `; kennt.add(dran); if ((vorweg + g.text).replace(/<.?b>/g, '').length <= 200) g = { ...g, text: vorweg + g.text, ...(g.druck ? { druck: vorweg + g.druck } : {}) }; } G.push({ ...(papier ? { druck: g.text.replace(/Das geht nicht\. .*$/, 'Das geht nicht. ' + papier) } : {}), wer: null, leute: [], felder: [], weg: [], linien: [], raeume: [], ...g }); };
   const bild = (e, vor) => { const nach = s.C[e]; return { wer: e, felder: nach.length > 1 ? nach : [], weg: vor.length <= 14 || vor.length - nach.length <= 10 ? vor.filter((k) => !nach.includes(k)) : [] }; };
   for (let i = 0; i < ops.length; i++) {
     const o = ops[i], gleich = (g) => { const l = [o]; while (ops[i + 1] && g(ops[i + 1])) l.push(ops[++i]); return l; }, vor = o.e ? s.C[o.e] : null, tu = (l) => l.forEach((q) => wende(m, s, q));
     const rest = (neu) => s.C[o.e].length > 1 && s.C[o.e].length <= 12 ? ` ${neu ? 'Das passt auf' : 'Es bleiben'} ${T.felder(s.C[o.e].length)}.` : '';
     if (still.has(o.e)) { tu([o]); continue; } if (o.e && !WENDE[o.t](m, s, o) || o.e && WENDE[o.t](m, s, o).length == vor.length) continue;
+    dran = o.e && o.t != 'linie' ? o.e : null;
     switch (o.t) {
       case 'hinweis': { const l = gleich((q) => q.t == 'hinweis' && q.e == o.e); tu(l); const n = s.C[o.e].length, neu = vor.length == m.p.frei.length;
         const fertig = n == 1 ? ` ${neu ? 'Das passt nur auf ein einziges Feld.' : 'Jetzt bleibt nur ein Feld.'}` : rest(neu); dazu({ text: l.map((q) => satz(m.H[q.h])).join(' ') + fertig, leute: [o.e], ...bild(o.e, vor), weg: [] }); break; }
@@ -201,17 +206,20 @@ function gedanken(m, s0, ops0, ziele) {
       case 'nur': tu([o]); dazu({ text: `${satz(m.H[o.h])} ${NN(o.e)} also nicht.`, leute: [m.H[o.h].wer, o.e], ...bild(o.e, vor) }); break;
       case 'belegt': { const l = gleich((q) => q.t == 'belegt' && q.e == o.e && s.da.has(q.q) == s.da.has(o.q)); const wer = [...new Set(l.map((q) => q.q))]; if (wer.length > 2 && s.da.has(o.q)) { const alle = wer.flatMap((q) => linieVon(m, s.C[q][0]).map((r) => ({ t: 'belegt', e: o.e, q, l: r }))); tu(alle); dazu({ text: `${und(wer.map((q, j) => j ? N(q) : NN(q)))} stehen schon. In ihren Reihen und Spalten kann ${N(o.e)} nicht sein.`, leute: wer.filter((q) => q != '?'), linien: alle.map((q) => q.l), ...bild(o.e, vor) }); break; }
         tu(l);
+        if (wer.length == 1 && !s.da.has(o.q) && s.C[o.q].length <= 6) { const c = s.C[o.q].length;
+          dazu({ text: `Für ${N(o.q)} ${c == 1 ? 'bleibt nur ein Feld. Es liegt' : `bleiben nur ${T.felder(c)}, ${c == 2 ? 'beide' : 'alle'}`} in ${und(l.map((r) => b(LN(r.l))))}. Dort kann ${N(o.e)} also nicht sein.`, leute: wer.filter((q) => q != '?'), linien: l.map((q) => q.l), ...bild(o.e, vor) }); break; }
         const teile = wer.map((q, j) => `${j ? N(q) : NN(q)} ${j ? '' : wo(s, q) + ' '}in ${und(l.filter((r) => r.q == q).map((r) => b(LN(r.l))))}`);
         dazu({ text: `${und(teile)}. Dort kann ${N(o.e)} nicht sein.`, leute: [...wer.filter((q) => q != '?')], linien: l.map((q) => q.l), ...bild(o.e, vor) }); break; }
       case 'linie': { tu([o]); const A = m.E.filter((q) => q != o.e), da = A.filter((q) => s.da.has(q)), st = A.filter((q) => still.has(q)), l = b(LN(o.l)), rei = o.l[0] == 'r';
-        const t = [st.length ? `${und(st.map((q, j) => j ? N(q) : NN(q)))} ${st.length > 1 ? 'passen mit ihren Hinweisen' : 'passt mit dem Hinweis'} nicht in ${l}.` : '', da.length ? `${und(da.map((q, j) => j ? N(q) : NN(q)))} ${da.length > 1 ? 'stehen' : 'steht'} schon woanders.` : '', `${st.length ? 'Dort' : 'In ' + l} kann also nur ${N(o.e)} sein.`].filter(Boolean).join(' ');
+        const sonst = A.filter((q) => !da.includes(q) && !st.includes(q)).map((q) => [q, linieVon(m, s.C[q][0]).find((r) => r[0] == o.l[0] && s.C[q].every((k) => linieVon(m, k).includes(r)))]).filter(([, r]) => r); // steht noch nicht, aber seine Reihe ist klar
+        const t = [st.length ? `${und(st.map((q, j) => j ? N(q) : NN(q)))} ${st.length > 1 ? 'können laut ihren Hinweisen' : 'kann laut Hinweis'} nicht in ${l} sein.` : '', sonst.length && sonst.length < 3 ? `${und(sonst.map(([q, r], j) => `${j ? N(q) + ' ' : NN(q) + ' ist '}in ${b(LN(r))}`))}.` : '', da.length ? `${und(da.map((q, j) => j ? N(q) : NN(q)))} ${da.length > 1 ? 'stehen' : 'steht'} schon woanders.` : '', `${st.length ? 'Dort' : 'In ' + l} kann also nur ${N(o.e)} sein.`].filter(Boolean).join(' ');
         dazu({ text: t, leute: [...st, o.e], linien: [o.l], ...bild(o.e, vor), weg: [] }); break; }
       case 'paar': { const H = m.H[o.h], q = o.e == H.wer ? H.h[1] : H.wer, a = H.h[0], c = s.C[q], fest = s.da.has(q); tu([o]); let t;
         if (!s.C[o.e].length) t = `${satz(H)} Dafür gibt es kein Feld mehr, das zu ${N(q)} passt.`; else if (o.eng) t = `${satz(H)} ${NN(o.e)} braucht also ein Feld, bei dem für ${N(q)} noch ein passendes übrig ist.`;
         else if (a == 'mit') { const r = [...new Set(c.map((k) => m.p.raum[k]))]; t = r.length < 4 ? `${satz(H)} ${NN(q)} ${r.length == 1 ? wo(s, q) : 'kann nur'} ${und(r.map((z) => b(inR(z))), 'oder')}${r.length == 1 ? '' : ' sein'}, ${N(o.e)} also auch.` : `${satz(H)} Einige Räume fallen für ${N(o.e)} weg.`; }
         else if (a == 'ohne') t = `${satz(H)} ${NN(q)} ${wo(s, q)} ${b(inR(m.p.raum[c[0]]))}, ${N(o.e)} also nicht.`;
         else { const rei = a == 'oben' || a == 'unten' || a == 'reihen' || !!K.REIHE?.[a], z = rei ? 'r' : 's', L1 = [...new Set(c.map((k) => linieVon(m, k)[rei ? 0 : 1]))].sort(), L2 = [...new Set(s.C[o.e].map((k) => linieVon(m, k)[rei ? 0 : 1]))].sort(), raus = [...new Set(vor.map((k) => linieVon(m, k)[rei ? 0 : 1]))].filter((l) => !L2.includes(l)).sort();
-          const auch = `also ${raus.length < 3 ? `nicht in ${b(lin(raus).replace('oder', 'und'))}` : `in ${b(lin(L2))}`}`;
+          const auch = `also ${raus.length < 3 && L2.length > 1 ? `nicht in ${b(lin(raus).replace('oder', 'und'))}` : `in ${b(lin(L2))}`}`;
           t = !['oben', 'unten', 'links', 'rechts', 'reihen', 'spalten'].includes(a) ? `${satz(H)} Damit fallen für ${N(o.e)} Felder weg.` : L1.length < 4 && (fest || L1.length < m.n - 1) ? `${satz(H)} ${NN(q)} ${L1.length == 1 ? wo(s, q) : 'kann nur'} in ${b(lin(L1))}${L1.length == 1 ? '' : ' sein'}, ${N(o.e)} ${auch}.` : `${satz(H)} ${NN(o.e)} ist ${auch}.`; }
         dazu({ text: t, leute: [H.wer, q == H.wer ? o.e : q], ...bild(o.e, vor) }); break; }
       case 'allein': { const H = m.H[o.h], q = o.q || H.wer, r = m.p.raum[s.C[q][0]]; tu([o]); dazu({ text: `${satz(H)} ${NN(q)} ${wo(s, q)} ${b(inR(r))}, ${N(o.e)} also nicht.`, leute: [H.wer, o.e], raeume: [r], ...bild(o.e, vor) }); break; }
@@ -222,19 +230,19 @@ function gedanken(m, s0, ops0, ziele) {
       case 'regelVoll': { const l = gleich((q) => q.t == 'regelVoll'), r = raumVon(m, s.C['?']), [d] = sicher(m, s, leute(m), r); tu(l); dazu({ text: `Das <b>?</b> ist ${b(inR(r))}, und ${N(d)} auch. Dort war nur eine Figur, also ${l.length > 1 ? 'sind' : 'ist'} ${und(l.map((q) => N(q.e)))} woanders.`, leute: [d], raeume: [r], ...(l.length == 1 ? bild(o.e, vor) : {}) }); break; }
       case 'regelMuss': { const r = raumVon(m, s.C['?']); tu([o]); dazu({ text: `Das <b>?</b> ist ${b(inR(r))}. Genau eine Figur war auch dort, und das kann nur ${N(o.e)} sein.`, leute: [o.e], raeume: [r], ...bild(o.e, vor), weg: [] }); break; }
       case 'gruppe': { tu([o]); const l = und(o.L.map((q) => +q.slice(1) + 1)); dazu({ text: `${und(o.T.map((q, j) => j ? N(q) : NN(q)))} können nur in ${b((o.L[0][0] == 'r' ? 'Reihe ' : 'Spalte ') + l)} sein. Damit sind diese ${ZAHL[o.L.length]} ${o.L[0][0] == 'r' ? 'Reihen' : 'Spalten'} voll. Für ${N(o.e)} fallen sie weg.`, leute: o.T.filter((q) => q != '?'), linien: o.L, ...bild(o.e, vor) }); break; }
-      case 'sperrt': { const l = gleich((q) => q.t == 'sperrt' && q.e == o.e && q.q == o.q); tu(l); dazu({ text: `Wäre ${N(o.e)} auf ${l.length > 1 ? 'einem der durchgestrichenen Felder' : 'dem durchgestrichenen Feld'}, hätte ${N(o.q)} keinen Platz mehr. Also ${l.length > 1 ? 'fallen sie' : 'fällt es'} weg.`, leute: [o.q, o.e].filter((q) => q != '?'), ...bild(o.e, vor), felder: s.C[o.q].length > 1 ? s.C[o.q] : [] }); break; }
+      case 'sperrt': { const l = gleich((q) => q.t == 'sperrt' && q.e == o.e && q.q == o.q); tu(l); dazu({ druck: `Wäre ${N(o.e)} in ${orte(l.map((q) => q.k))}, hätte ${N(o.q)} keinen Platz mehr. ${NN(o.e)} ist also nicht dort.`, text: `Wäre ${N(o.e)} auf ${l.length > 1 ? 'einem der durchgestrichenen Felder' : 'dem durchgestrichenen Feld'}, hätte ${N(o.q)} keinen Platz mehr. Also ${l.length > 1 ? 'fallen sie' : 'fällt es'} weg.`, leute: [o.q, o.e].filter((q) => q != '?'), ...bild(o.e, vor), felder: s.C[o.q].length > 1 ? s.C[o.q] : [] }); break; }
       case 'dabei': { const [v] = s.V, q = o.e == '?' ? v : '?'; tu([o]); dazu({ text: `${NN(v)} hat geflunkert und war mit dem <b>?</b> in einem Raum. Prüfe jedes Feld: Bleibt dann für ${N(q)} noch eins im selben Raum?`, leute: [v], ...bild(o.e, vor) }); break; }
       case 'streit': { const V0 = [...s.V], u = streit(m, s, o.tief); if (!u || !V0.some((q) => !u.wer.includes(q))) break; dazu({ text: 'Können alle Aussagen stimmen? Tu einmal so und schau, was passiert.' }); const a = alleWahr(s), z = bruch(m)(spiel(m, a, u.ops)); G.push(...gedanken(m, a, u.ops, z.e ? [z.e] : []).map((g) => ({ ...g, probe: true }))); tu([o]);
         const gut = V0.filter((q) => !s.V.has(q)); dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : `Dann kann in ${b(LN(z.l))} niemand sein.`} Geflunkert ${u.wer.length > 1 ? `hat also ${und(u.wer.map(N), 'oder')}` : `hat also ${N(u.wer[0])}`}. ${gross(und(gut.map(N)))} ${gut.length > 1 ? 'sagen' : 'sagt'} die Wahrheit.`, leute: u.wer }); break; }
       case 'ertappt': tu([o]); dazu({ text: `${satz(m.H.find((H) => H.wer == o.v))} Das stimmt nicht mit dem Plan überein. ${NN(o.v)} hat also geflunkert, alle anderen sagen die Wahrheit.`, leute: [o.v], felder: [...s.C[o.v]] }); break;
       case 'ehrlich': tu([o]); dazu({ text: `${satz(m.H.find((H) => H.wer == o.v))} Das stimmt, ${N(o.v)} hat also nicht geflunkert.`, leute: [o.v], felder: [...s.C[o.v]] }); break;
-      case 'probe': { const a = annahme(s, o); dazu({ text: `Probiere etwas aus: Was wäre, wenn ${N(o.e)} auf dem markierten Feld ist? (${T.stelle(o.k).replace(/<.?b>/g, '')})`, leute: [o.e].filter((q) => q != '?'), felder: [o.k] }); falle(a, o.tief, `${NN(o.e)} ist also nicht auf diesem Feld.`, { weg: [o.k] }); tu([o]); break; }
+      case 'probe': { const viele = gleich((q) => q.t == 'probe' && q.e == o.e); if (viele.length > 1) { tu(viele); dazu({ druck: `Probiere für ${N(o.e)} nacheinander aus: ${orte(viele.map((q) => q.k)).replace(' oder ', ' und ')}. Jedes Mal bleibt am Ende für jemanden kein Feld. Dort ist ${N(o.e)} also nicht.`, text: `Probiere die durchgestrichenen Felder für ${N(o.e)} nacheinander aus. Jedes Mal bleibt am Ende für jemanden kein Feld. Dort ist ${N(o.e)} also nicht.`, leute: [o.e].filter((q) => q != '?'), ...bild(o.e, vor), probe: true }); break; } const a = annahme(s, o); dazu({ druck: `Probiere etwas aus: Was wäre, wenn ${N(o.e)} in ${orte([o.k])} ist?`, text: `Probiere etwas aus: Was wäre, wenn ${N(o.e)} auf dem markierten Feld ist? (${T.stelle(o.k).replace(/<.?b>/g, '')})`, leute: [o.e].filter((q) => q != '?'), felder: [o.k] }); falle(a, o.tief, `${NN(o.e)} ist also nicht auf diesem Feld.`, { weg: [o.k] }, `${NN(o.e)} ist dort also nicht.`); tu([o]); break; }
       case 'unverdaechtig': dazu({ text: `Probiere etwas aus: Was wäre, wenn ${N(o.v)} flunkert? Dann sagen alle anderen die Wahrheit.`, leute: [o.v] }); falle(verdacht(m, s, o.v), o.tief, `${NN(o.v)} sagt also die Wahrheit.`, {}); tu([o]); break;
     }
   }
-  function falle(a, tief, schluss, wie) {
-    const w = widerspruch(m, a, tief), l = kuerze(m, { ...a, probe: true }, w.ops, bruch(m)), z = bruch(m)(spiel(m, a, l)); G.push(...gedanken(m, a, l, z.e ? [z.e] : []).map((g) => ({ ...g, probe: true })));
-    dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : z.l ? `Dann kann in ${b(LN(z.l))} niemand sein.` : `Dann ist ${N(a.tat)} nicht beim <b>?</b>. Wer flunkert, muss aber dort sein.`} Das geht nicht. ${schluss}`, leute: z.e && z.e != '?' ? [z.e] : [], linien: z.l ? [z.l] : [], ...wie });
+  function falle(a, tief, schluss, wie, papier) {
+    const w = widerspruch(m, a, tief), l = kuerze(m, { ...a, probe: true }, w.ops, bruch(m)), z = bruch(m)(spiel(m, a, l)), g = gedanken(m, a, l, z.e ? [z.e] : []); if (g.length < 6) G.push(...g.map((q) => ({ ...q, probe: true }))); else dazu({ text: 'Denke von dort aus weiter: Wer passt jetzt noch wohin?', druck: 'Trage es mit Bleistift ein und denke von dort aus weiter: Wer passt jetzt noch wohin?', leute: [], felder: wie.weg || [], probe: true });
+    dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : z.l ? `Dann kann in ${b(LN(z.l))} niemand sein.` : `Dann ist ${N(a.tat)} nicht beim <b>?</b>. Wer flunkert, muss aber dort sein.`} Das geht nicht. ${schluss}`, papier, leute: z.e && z.e != '?' ? [z.e] : [], linien: z.l ? [z.l] : [], ...wie });
   }
   return G;
 }
@@ -245,12 +253,17 @@ function tipp(m, r, x = []) {
   if (rest.length == 1) {
     const L = linieVon(m, k), wer = e == '?' ? 'das <b>?</b>' : N(e); S.push({ ...leer, text: e == '?' ? 'Alle Figuren stehen schon. Jetzt fehlt nur noch das <b>?</b>.' : `Es fehlt nur noch ${wer}.`, leute: e == '?' ? [] : [e] }, { ...leer, text: 'Eine Reihe und eine Spalte sind noch leer. Findest du sie?' }, { ...leer, text: `${b(LN(L[0]))} und ${b(LN(L[1]))} sind leer. Wo sie sich treffen, ist ${wer}: ${T.ort(k)}.`, linien: L, felder: [k] });
   } else {
-    const g = gedanken(m, r.s0, r.ops, [e]), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e).length;
-    S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : `Schau dir ${N(e)} an.${H && eigen && !m.f.luege ? ' Suche alle Felder, die zum Hinweis passen.' : H && !m.f.luege ? ' Lies den Hinweis genau.' : ' Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
+    const g = gedanken(m, r.s0, r.ops, [e], !m.f.luege), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e), wie = `Schau dir ${N(e)} an.`;
+    S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, ...(H.length && !m.f.luege && e != '?' ? { druck: `${wie} ${eigen ? 'Suche alle Felder, die zum Hinweis passen.' : 'Lies den Hinweis genau.'}` } : {}),
+        text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege && H.map(T.satz).join(' ').replace(/<.?b>/g, '').length < 130 ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} ${H.length && !m.f.luege ? 'Lies die Hinweise genau.' : 'Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
+    /* Der Hinweis stand gerade schon da: nicht wiederholen, sondern sagen, was daraus folgt. Auf der Karte bleibt der ganze Satz */
+    const ganz = H.map(T.satz).join(' '), n = g[0]?.felder.length; if (eigen && !li && S[0].text.includes(ganz) && g[0]?.text.startsWith(ganz)) { const zum = `${H.length > 1 ? 'Zu den Hinweisen' : 'Zum Hinweis'} von ${N(e)}`;
+      g[0] = { ...g[0], druck: g[0].druck || g[0].text, text: n > 1 ? `${zum} passen ${T.felder(n)}. Sie sind im Plan markiert.` : `${zum} passt nur ein einziges Feld. Findest du es?` }; }
     S.push(...g, { ...leer, text: `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
   }
   if (x.includes(k)) S.at(-1).text += ' Dein Kreuz dort kannst du wegnehmen.';
-  return { stufen: S.map((q) => ({ ...q, leute: [...new Set(q.leute)] })), setzt: { figur: e, feld: k }, falsch: null, nimm: null, aufwand: r.aufwand };
+  const fest = (t) => t && t.replace(/(Reihe|Spalte) (?=\d)/g, '$1\u00a0'); // „Spalte 3“ bleibt beim Umbruch zusammen
+  return { stufen: S.map((q) => ({ ...q, text: fest(q.text), ...(q.druck ? { druck: fest(q.druck) } : {}), leute: [...new Set(q.leute)] })), setzt: { figur: e, feld: k }, falsch: null, nimm: null, aufwand: r.aufwand };
 }
 /* Etwas Falsches steht schon da: erst nur sagen, dass etwas nicht stimmt, dann den Hinweis dazu, zuletzt die Figur */
 function fehler(m, an, falsch) {
@@ -272,6 +285,14 @@ function naechster(f, stand = {}) {
   return { stufen: [{ text: `Hier hilft nur Ausprobieren. ${T.NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: [], felder: [k], weg: [], linien: [], raeume: [] }], setzt: { figur: e, feld: k }, falsch: null, nimm: null, geraten: true };
 }
 function weg(f) { const an = {}, l = []; for (let t; (t = naechster(f, { an }));) { l.push(t); an[t.setzt.figur] = t.setzt.feld; } return l; }
-return { naechster, weg };
+/* Tippkarten zum Ausschneiden, der Reihe nach: { nr, figur, kopf, gedanken, loesung }. Auf Papier ist nichts markiert, deshalb nennt druck die Felder */
+function karten(f) { return weg(f).map((t, i) => { const T = t.stufen.map((s) => s.druck || s.text); return { nr: i + 1, figur: t.setzt.figur, kopf: T.length > 1 ? T[0] : '', gedanken: T.slice(1, -1), loesung: T.at(-1), geraten: !!t.geraten }; }); }
+/* Zahlen an den Rand eines gezeichneten Plans setzen, damit „Reihe 3, Spalte 2“ auf Papier leicht zu finden ist */
+function mitZahlen(svg, reihen, spalten) {
+  const z = (x, y, n) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="700" font-size="40" fill="#2b2030">${n}</text>`;
+  return svg.replace(/viewBox="(\S+) (\S+) (\S+) ([^"]+)"/, (_, x, y, w, h) => `viewBox="${x - 44} ${y - 44} ${+w + 44} ${+h + 44}"`).replace(/<\/svg>\s*$/, () => { const [, x, y] = svg.match(/viewBox="(\S+) (\S+)/), nr = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+    return nr(spalten, (i) => z(i * 100 + 50, y - 10, i + 1)) + nr(reihen, (i) => z(x - 22, i * 100 + 64, i + 1)) + '</svg>'; });
+}
+return { naechster, weg, karten, mitZahlen };
 })();
 if (typeof module != 'undefined') module.exports = Tipps;

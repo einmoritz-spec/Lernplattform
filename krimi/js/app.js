@@ -92,7 +92,7 @@ APP.addEventListener('change', () => nachMale?.());
 
 function spiele(f) {
   const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
-  const folgt = REIHE[REIHE.indexOf(f) + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?', AN = 'Vielleicht ist an: Du notierst kleine Buchstaben.';
+  const folgt = REIHE[REIHE.indexOf(f) + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
   const kannTipps = typeof Tipps != 'undefined';
   let offen = null, vielleicht = false, text = START, falsch = [], tipp = null, grund = null;
   const vorher = [];   // für „Rückgängig“
@@ -148,7 +148,7 @@ function spiele(f) {
   const ort = (k) => `<span class="wo">${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}:</span> `;
   const frage = (k) => { const s = wer(k); return ort(k) + (vielleicht ? 'Wer könnte hier sein?' : s ? `Tippe auf ${buch(s)}, um das Feld zu leeren.` : 'Wer war hier?'); };
   function oeffne(k) {
-    offen = k; tipp = null; falsch = []; male();
+    offen = k; tipp = null; falsch = []; if (!app()) vielleicht = !!z.v[k]; male();
     if (app()) { const l = q('.links'), a = q('.auf').offsetTop; if (l.scrollTop < a) l.scrollTo({ top: a, behavior: ruhig() }); return sage(frage(k)); }   // die Geschichte ist gelesen, ab jetzt zählen die Hinweise
     const r = q(`[data-f="${k}"]`).getBoundingClientRect(), box = q('.feldbox').getBoundingClientRect(), b = wahl.offsetWidth, h = wahl.offsetHeight, unten = r.bottom + 10 + h <= innerHeight || r.top - 10 - h < 0;
     wahl.style.left = Math.max(0, Math.min(box.width - b, r.left + r.width / 2 - box.left - b / 2)) + 'px'; wahl.style.top = (unten ? r.bottom - box.top + 10 : r.top - box.top - 10 - h) + 'px';
@@ -175,7 +175,7 @@ function spiele(f) {
     const s = wer(k);
     if (vielleicht && o != 'leer' && o != 'x') {
       const b = bu(o), t = z.v[k] || ''; merke(); weg(k); const neu = t.includes(b) ? t.replace(b, '') : [...t + b].sort((a, c) => (a == '?') - (c == '?') || (a < c ? -1 : 1)).join(''); if (neu) z.v[k] = neu;
-      sichere(); text = app() ? frage(k) : AN; male(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
+      sichere(); text = app() ? frage(k) : START; male(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
     }
     const u = o != 'leer' && o != 'x' && o != s && P.find((q) => q != o && q != s && z.an[q] && trifft(z.an[q], k));
     if (u) { fuelle(`In dieser ${z.an[u].split(',')[1] == k.split(',')[1] ? 'Reihe' : 'Spalte'} ist schon ${buch(u)}.`); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return; }
@@ -197,7 +197,7 @@ function spiele(f) {
   }
 
   const TUN = {
-    vielleicht() { vielleicht = !vielleicht; if (offen) text = frage(offen); else text = vielleicht ? AN : START; },
+    vielleicht() { vielleicht = !vielleicht; if (offen) text = frage(offen); else text = vielleicht ? 'Vielleicht ist an: Du notierst kleine Buchstaben.' : START; },
     zurueck() { if (vorher.length) [z.an, z.x, z.v] = JSON.parse(vorher.pop()); text = START; },
     tipp() { const t = Tipps.naechster(f, z); if (t?.stufen?.length) tipp = { t, i: 0 }; else text = 'Hier gibt es gerade keinen Tipp.'; },
     pruefen() { const l = P.filter((o) => z.an[o]); falsch = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : falsch.length ? `Noch nicht richtig: ${falsch.map(buch).join(' ')}` : 'Bis hier stimmt alles.'; },
@@ -218,7 +218,7 @@ function spiele(f) {
     if (feld) { const gleich = offen == feld; schliesse(); if (zu(feld)) { if (tipp || falsch.length) { tipp = null; falsch = []; male(); } sage(`Hier ist kein Platz: ${zu(feld)}.`); } else if (!gleich) oeffne(feld); return; }
     if (t) tu(t.dataset.t); else if (!e.target.closest('.links,.tipp')) schliesse(); else if (!app()) schliesse();
   });
-  wurzel.addEventListener('change', (e) => { if ('v' in e.target.dataset) { vielleicht = e.target.checked; q('[data-t="vielleicht"]').setAttribute('aria-pressed', vielleicht); text = vielleicht ? AN : START; sage(); fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); } });
+  wurzel.addEventListener('change', (e) => { if ('v' in e.target.dataset) { vielleicht = e.target.checked; fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); } });
   wurzel.addEventListener('keydown', (e) => {
     if (e.key == 'Escape' && wurzel.classList.contains('liest')) return lies(false); if (e.key == 'Escape' && tipp) return tippe('zu'); if (e.key == 'Escape' && offen) { schliesse(true); return; }
     const k = e.target.dataset?.f; if (!k) return;
@@ -246,16 +246,22 @@ function mehr(f, { tu, streicht: stelle }) {
 }
 
 /* ---------- Arbeitsblatt, A4 quer ---------- */
-function blatt(f, { sw, loesung } = {}) {
-  const n = f.karte.length, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
+function blatt(f, { sw, loesung, zahlen } = {}) {
+  const n = f.karte.length, z = (svg) => zahlen ? Tipps.mitZahlen(svg, n, f.karte[0].length) : svg, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
   return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
-  <div class="re"><div class="pl">${Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false })}</div><div class="un"><div class="no">${Krimi.notiz(f, { sw, t })}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
+  <div class="re"><div class="pl">${z(Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false }))}</div><div class="un"><div class="no">${z(Krimi.notiz(f, { sw, t }))}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
+}
+/* Tippkarten zum Ausschneiden, eigene Seite: je Schritt eine Karte, die Lösung steht auf dem Kopf */
+function tippblatt(f, sw) {
+  const K = Tipps.karten(f), G = (k) => k.figur != '?' && k.kopf.includes(name(k.figur)) ? portrait(k.figur, f, { sw }) : '';
+  return `<div class="tipps${sw ? ' sw' : ''}${K.reduce((a, k) => a + k.gedanken.length, 0) > 34 ? ' eng' : ''}"><h3>Tippkarten: ${f.titel}</h3><p>Die Karten gehören der Reihe nach zusammen. Nimm die nächste erst, wenn du nicht weiterkommst. Lies immer nur einen Gedanken und schau dann in den Plan. Die Zahlen am Plan zeigen dir Reihe und Spalte.</p>
+    <div class="tks">${K.map((k) => `<section class="tik"><h4>Tipp ${k.nr}${G(k)}</h4><p>${k.kopf}</p><ol>${k.gedanken.map((t) => `<li>${t}</li>`).join('')}</ol><p class="um">${k.loesung}</p></section>`).join('')}</div></div>`;
 }
 function drucke(f) {
-  const d = $('#druck'); let sw = false, loesung = false;
-  const zeig = () => { d.innerHTML = `<div class="dk"><h2>Arbeitsblatt drucken</h2><button data-d="zu" aria-label="Schließen">${KREUZ}</button></div><div class="dw"><label><input type="checkbox" data-d="sw"${sw ? ' checked' : ''}> Schwarz-Weiß</label><label><input type="checkbox" data-d="loesung"${loesung ? ' checked' : ''}> Mit Lösung</label><button class="los" data-d="los">Drucken</button></div>${blatt(f, { sw, loesung })}`; };
+  const d = $('#druck'); let sw = false, loesung = false, tipps = false;
+  const zeig = () => { d.innerHTML = `<div class="dk"><h2>Arbeitsblatt drucken</h2><button data-d="zu" aria-label="Schließen">${KREUZ}</button></div><div class="dw"><label><input type="checkbox" data-d="sw"${sw ? ' checked' : ''}> Schwarz-Weiß</label><label><input type="checkbox" data-d="loesung"${loesung ? ' checked' : ''}> Mit Lösung</label><label><input type="checkbox" data-d="tipps"${tipps ? ' checked' : ''}> Mit Tippkarten</label><button class="los" data-d="los">Drucken</button></div>${blatt(f, { sw, loesung, zahlen: tipps })}${tipps ? tippblatt(f, sw) : ''}`; };
   d.onclick = (e) => { const t = e.target.closest('[data-d]')?.dataset.d; if (t == 'zu' || e.target == d) d.close(); if (t == 'los') print(); };
-  d.onchange = (e) => { const t = e.target.dataset.d; sw = $('[data-d="sw"]', d).checked; loesung = $('[data-d="loesung"]', d).checked; zeig(); $(`[data-d="${t}"]`, d).focus(); };
+  d.onchange = (e) => { const t = e.target.dataset.d; sw = $('[data-d="sw"]', d).checked; loesung = $('[data-d="loesung"]', d).checked; tipps = $('[data-d="tipps"]', d).checked; zeig(); $(`[data-d="${t}"]`, d).focus(); };
   zeig(); d.showModal();
 }
 

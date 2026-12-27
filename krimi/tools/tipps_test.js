@@ -11,7 +11,7 @@ function pruefe(f, t, an) {
   if (an[t.setzt.figur]) fehler(f, 'steht schon: ' + t.setzt.figur);
   if (t.stufen.length < 3) fehler(f, 'zu wenige Stufen');
   t.stufen.forEach((s, i) => {
-    const b = bloss(s.text); if (/undefined|null|NaN|  |\.\.|<(?!\/?b>)/.test(b) || !/[.?!“)]$/.test(b)) fehler(f, 'Satz: ' + b); if (b.length > 230) fehler(f, `zu lang (${b.length}): ${b}`);
+    const b = bloss(s.text); if (/undefined|null|NaN|  |\.\.|<(?!\/?b>)/.test(b) || !/[.?!“)]$/.test(b)) fehler(f, 'Satz: ' + b); if (b.length > 200) fehler(f, `zu lang (${b.length}): ${b}`);
     if (i < t.stufen.length - 1 && s.felder.length == 1 && s.felder[0] == t.setzt.feld && !s.probe) fehler(f, 'verrät das Feld zu früh: ' + b);
     if (!s.probe && s.wer && s.weg.includes(f.loesung[s.wer] + '')) fehler(f, 'streicht das richtige Feld: ' + b);
   });

@@ -638,20 +638,22 @@ function layoutEinfach(doc, o = {}) {
     if (z.neueSeite && !amAnfang(untenV())) neu = weiter(untenV());
     for (let n = 0; ; n++) {
       const unten = untenV(), ende = n > 400 ? unten : bandEnde(y, unten);
-      if (y + z.h <= ende + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); if (neu) seite.stuecke.slice(-z.teile.length).forEach(st => st.neuSeite = true); y += z.h + ABSTAND; break; }
+      const zwang = z.teile.length === 1 && z.teile[0].r.neueSeite, zh = zwang || z.h;   // r.neueSeite: ab dieser Höhe beginnt immer eine neue Seite (steht auch in r.br)
+      if (!zwang && y + z.h <= ende + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); if (neu) seite.stuecke.slice(-z.teile.length).forEach(st => st.neuSeite = true); y += z.h + ABSTAND; break; }
       // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
       // Nur Text-artige Bausteine mit unabhängigen Abschnitten dürfen umbrechen – oder wenn der Baustein größer als eine ganze Seite ist.
-      const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
-      if (n < 400 && ganzePassen && !amAnfang(unten) && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ) && !z.teile[0].b.ganz)) { neu = weiter(unten) || neu; continue; }
+      const ganzePassen = zh <= unten - oben(seite.nr + 1) + .01, passt = zwang && y + zh <= ende + .01;
+      if (n < 400 && !passt && ganzePassen && !amAnfang(unten) && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ) && !z.teile[0].b.ganz)) { neu = weiter(unten) || neu; continue; }
       if (teilbar) {
         const t = z.teile[0], kz = kopfZeile(t); let off = 0;
         for (let q = 0; ; q++) {
           const unten = untenV(), ende = q > 400 ? unten : bandEnde(y, unten), rest = t.r.h - off;
           const k = kz && off > kz.y + kz.h - .5 ? kz : null, kh = k ? k.h : 0;   // Folgeseite: Platz für die Kopfzeile
-          if (y + kh + rest <= ende + .01) { y += kh; setze(t, off, rest, k); y += rest + ABSTAND; break; }
+          const zw = zwang && off < zwang - .01;
+          if (!zw && y + kh + rest <= ende + .01) { y += kh; setze(t, off, rest, k); y += rest + ABSTAND; break; }
           const platz = ende - y - kh;
           /* die Kopfzeile bleibt nie allein unten auf der Seite stehen */
-          const bruch = [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1 && !(kz && p <= kz.y + kz.h + .5));
+          const bruch = zw && zwang - off <= platz + .01 ? zwang : [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1 && !(kz && p <= kz.y + kz.h + .5));
           if (bruch == null) {
             if (q < 400 && !amAnfang(unten)) { weiter(unten); continue; }
             y += kh; const h = Math.min(rest, ende - y); setze(t, off, h, k); off += h; weiter(unten); if (off >= t.r.h - .01) break; continue;

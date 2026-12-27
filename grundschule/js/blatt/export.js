@@ -355,11 +355,11 @@ AB.exportWord = async (doc, art) => {
           const { svg: grafik, texte } = textAuszug(r.svg, w, r.h);
           // sehr hohe Bausteine an den Umbruchstellen in Teile schneiden
           const max = Hp - 2 * m - 30;
-          if (r.h <= max || !(r.br || []).length) out.push(await W.bildMitText(grafik, w, Math.min(r.h, Hp - 2 * m - 10), texte));
+          if (r.h <= max && !r.neueSeite || !(r.br || []).length) out.push(await W.bildMitText(grafik, w, Math.min(r.h, Hp - 2 * m - 10), texte));
           else {
             let off = 0;
             while (off < r.h - .5) {
-              const bis = [...r.br].reverse().find(p => p > off + 10 && p - off <= max) ?? Math.min(r.h, off + max);
+              const bis = r.neueSeite > off + .5 && r.neueSeite - off <= max ? r.neueSeite : r.neueSeite && r.h - off <= max ? r.h : [...r.br].reverse().find(p => p > off + 10 && p - off <= max) ?? Math.min(r.h, off + max);
               const ob = off > 0 && r.kante ? .4 : 0; /* Ausschneide-Karten: obere Schnittlinie mitnehmen */
               out.push(await W.bildMitText(`<defs><clipPath id="k"><rect x="-2" y="0" width="${w + 4}" height="${bis - off + .4 + ob}"/></clipPath></defs><g clip-path="url(#k)"><g transform="translate(0 ${ob - off})">${grafik}</g></g>`, w, bis - off + .4 + ob, texte, off - ob));
               off = bis;
