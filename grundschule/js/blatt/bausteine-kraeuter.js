@@ -28,6 +28,8 @@ const BILD = n => BILDER.find(b => b[0] === n);
 const SLOTS = {"Gartenkerbel": [441, 82, 108], "Schnittlauch": [580, 87, 106], "Majoran": [596, 116, 69], "Zimbelkraut": [810, 139, 104], "Petersilie": [328, 162, 76], "Basilikum": [620, 186, 83], "Ysop": [730, 213, 39], "Rosmarin": [518, 233, 78], "Sommerbohnenkraut": [298, 243, 179], "Winterbohnenkraut": [703, 265, 110], "Knoblauch": [251, 312, 62], "Salbei": [540, 302, 51], "Lavendel": [433, 342, 74], "Zitronenmelisse": [262, 376, 137], "Schwarzkümmel": [686, 380, 137], "Weißer Mauerpfeffer": [837, 412, 118], "Thymian": [492, 423, 71], "Koriander": [644, 441, 83], "Zitronenthymian": [576, 467, 141], "Brunnenkresse": [308, 439, 124], "Wasserminze": [312, 556, 111]};
 const SPLAN = BD + "kraeuterspirale-leer.webp", SW = 1100, SH = 785;
 const SPNAMEN = Object.keys(SLOTS);
+/* Als Nummernkreise würden sich diese beiden überdecken (als Namen stehen sie untereinander) */
+const KREISE = { "Schnittlauch": [570, 79], "Majoran": [606, 122] };
 /* Aussagen: [Text, Antwort 0/1, Berichtigung] */
 const RF = [
   ["Kräuter sind botanisch nicht oder nur wenig verholzte Pflanzen.", 1],
@@ -211,8 +213,8 @@ const R = {
     if (d.speicher !== false) { const kk = woerter(c, l, os); svg += kk.svg; y += kk.h; }
     svg += S.bild(SPLAN, x0, y, w, ih);
     SPNAMEN.forEach(n => {
-      const [cx, cy, sw] = SLOTS[n], i = l.indexOf(n), X = x0 + cx * k, Y = y + cy * k;
-      if (i < 0) { const sz = Math.min(17 * k / PT, (sw * k + 4) / Math.max(1, txtBreite(n, { ...o, size: 1 }))); svg += txt(X, Y + sz * PT * .35, n, { ...o, size: sz, anchor: "mitte", farbe: FARBE.tinte }); }
+      const [cx, cy, sw] = SLOTS[n], i = l.indexOf(n), [px, py] = i >= 0 && KREISE[n] || [cx, cy], X = x0 + px * k, Y = y + py * k;
+      if (i < 0) { const sz = Math.min(19 * k / PT, (sw * 1.12 * k + 4) / Math.max(1, txtBreite(n, { ...o, size: 1 }))); svg += txt(X, Y + sz * PT * .35, n, { ...o, size: sz, anchor: "mitte", farbe: FARBE.tinte }); }
       else svg += S.rect(X - 3.2, Y - 3.2, 6.4, 6.4, { farbe: FARBE.tinte, d: .4, rx: 3.2 }) + txt(X, Y + 1.2, String(i + 1), { ...o, size: Math.min(c.size, 9), anchor: "mitte", b: true });
     });
     y += ih + 3; br.push(y);

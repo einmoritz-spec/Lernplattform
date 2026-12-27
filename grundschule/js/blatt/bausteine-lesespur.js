@@ -167,8 +167,8 @@ baustein("lesespur", {
         if (c.loes && x.r) s += S.kreis(ix + o.size * PT * .33, f.zeilen[0].grund - o.size * PT * .3, o.size * PT * .38, { farbe: L, d: .5 });
         yy += f.h + .6;
       });
-      if (a === d.ls.abschnitte[0]) s += txt(x0 + pad + kr, y0 + pad + 2 * kr + 3.4, "Start", { fam: AB.bs(), size: 6.5, anchor: "mitte", b: true, farbe: "#2d6cdf" });
-      const h = Math.max(yy - y0 + pad, 2 * kr + 2 * pad + (a === d.ls.abschnitte[0] ? 4 : 0));
+      if (a === d.ls.abschnitte[0]) s += txt(x0 + pad + kr, y0 + pad + 2 * kr + 4.2, "Start", { fam: AB.bs(), size: 9, anchor: "mitte", b: true, farbe: "#2d6cdf" });
+      const h = Math.max(yy - y0 + pad, 2 * kr + 2 * pad + (a === d.ls.abschnitte[0] ? 5 : 0));
       // Sackgassen sehen aus wie alle anderen Abschnitte – erst beim Lesen merkt man, dass man falsch ist
       s = S.rect(x0, y0, bw, h, { d: .35, rx: 2, fill: "#fff" })
         + S.kreis(x0 + pad + kr, y0 + pad + kr, kr, { fill: "#2d6cdf", farbe: "none" })

@@ -113,3 +113,10 @@ Ein Eintrag `sudoku` (`js/blatt/bausteine-sudoku.js`), alle Fassungen sind Einst
 - Ein Klick auf ein Feld gibt es vor oder leert es, aber nur, solange das Rätsel eindeutig bleibt. Eigene Rätsel meldet der Editor, wenn sie keine oder mehrere Lösungen haben.
 - 9×9 gibt es nur mit Zahlen: Neun Bilder wären zu klein. Voreinstellung nach Klasse: 1 und 2 mit 4×4 und Regel als Bild, 3 und 4 mit 6×6.
 - Test: `tools/test/sudoku_test.js`.
+
+## Lesbarkeit (27.12.2026)
+
+- **Buchstabensalat:** Alle Kärtchen eines Bausteins sind gleich groß und stehen links über ihrer Schreiblinie. „Auto“ nimmt die Spaltenzahl mit den wenigsten Reihen, lange Wörter belegen mehrere ganze Spalten.
+- **Beschriftungen für Kinder** (Farbnamen der Naturschatzkiste, Felder bei „Schein und Wirklichkeit“, „Start“ der Lesespur, Namen in der Kräuterspirale) sind größer. Quellenangaben bleiben klein.
+- **Wortfeld:** Die Aufgabenstellung nennt das Wort in der Mitte und wechselt mit „Wörter zur Auswahl zeigen“. Selbst geschriebene Aufgaben bleiben.
+- Test: `tools/test/lesbar_test.js`.

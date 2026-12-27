@@ -261,27 +261,31 @@ baustein("buchstabensalat", {
       return (d.salat[i] || t.map((_, k) => k)).filter(k => k < t.length).map(k => { const x = klein(t[k]); return [x, kart ? Math.max(txtBreite(x, o) + 3.6 * sz / c.size, kh * .8 * sz / c.size) : txtBreite(x, o), k === 0 && mark, sz]; }); };
     const rb = r => r.reduce((a, x) => a + x[1], 0) + abst(r[0]?.[3] || c.size) * (r.length - 1);
     const gs = AB.lineaturGroesse(art, c.fam, c.size), lmin = ws.map(w => txtBreite(salatWort(w), { fam: c.fam, size: gs }) + 8);
-    const voll = ws.map((w, i) => Math.max(rb(reihe(w, i, c.size * .8)), lmin[i]));   // typische Breite: darf schon etwas enger stehen
-    /* größte Kärtchengröße (in Schritten von 6 %), mit der das Wort in die Breite passt; unter „bis“ → null */
-    const passend = (i, b, bis) => { if (lmin[i] > b) return null; for (let sz = c.size; sz >= c.size * bis - .01; sz *= .94) if (rb(reihe(ws[i], i, sz)) <= b) return sz; return null; };
-    /* Raster: Spaltenzahl nach der typischen Wortlänge (Median, Kärtchen bei 80 %). Längere Wörter bekommen erst kleinere Kärtchen (bis 70 %);
-       erst wenn auch das nicht reicht, belegt ein Wort zwei (oder mehr) Spalten – z. B. ein langes und ein kurzes Wort in einer Reihe.
-       Freie Plätze in einer Reihe füllt das nächste Wort, das hineinpasst. */
-    const gap = 6, typ = [...voll].sort((a, b) => a - b)[Math.floor((voll.length - 1) / 2)];
-    const k = +d.sp ? Math.min(+d.sp, ws.length) : Math.max(1, Math.min(4, ws.length, Math.floor((c.w + gap) / (Math.max(typ, 28) + gap))));
-    const cw = (c.w - gap * (k - 1)) / k, breite = s => s * cw + (s - 1) * gap;
-    const span = ws.map((_, i) => { let s = 1; while (s < k && !passend(i, breite(s), MIN)) s++; return s; });
-    const reihen = [], offen = ws.map((_, i) => i);
-    while (offen.length) { const r = [], frei = () => k - r.reduce((a, i) => a + span[i], 0);
-      r.push(offen.shift()); for (let j = 0; j < offen.length && frei() > 0;) { if (span[offen[j]] <= frei()) r.push(...offen.splice(j, 1)); else j++; } reihen.push(r); }
+    /* Raster: gleich breite Spalten, und alle Wörter haben gleich große Kärtchen. Ein langes Wort belegt zwei (oder mehr) Spalten,
+       freie Plätze in einer Reihe füllt das nächste Wort, das hineinpasst. */
+    const gap = 6, voll1 = ws.map((w, i) => rb(reihe(w, i, c.size)) / c.size);   // Breite wächst mit der Schriftgröße
+    const plan = (k, sz) => {
+      const cw = (c.w - gap * (k - 1)) / k, breite = s => s * cw + (s - 1) * gap, reihen = [], offen = ws.map((_, i) => i);
+      const span = ws.map((_, i) => { let s = 1; while (s < k && Math.max(voll1[i] * sz, lmin[i]) > breite(s) + .01) s++; return s; });
+      while (offen.length) { const r = [], frei = () => k - r.reduce((a, i) => a + span[i], 0);
+        r.push(offen.shift()); for (let j = 0; j < offen.length && frei() > 0;) { if (span[offen[j]] <= frei()) r.push(...offen.splice(j, 1)); else j++; } reihen.push(r); }
+      return { cw, breite, span, reihen, sz, passt: ws.every((_, i) => voll1[i] * sz <= breite(span[i]) + .01) };
+    };
+    /* Auto: die Spaltenzahl mit den wenigsten Reihen; verkleinerte Kärtchen und Wörter über mehrere Spalten zählen dagegen */
+    const wahl = +d.sp ? [Math.min(+d.sp, ws.length)] : [1, 2, 3, 4].filter(k => k <= ws.length), stufen = [1, .94, .88, .82, .76, MIN];
+    const kosten = P => P.reihen.length + 3 * (1 - P.sz / c.size) + .6 * P.span.filter(s => s > 1).length / ws.length;
+    const suche = st => wahl.flatMap(k => st.map(f => plan(k, c.size * f))).filter(P => P.passt);
+    let plaene = suche(stufen.slice(0, 3)); if (!plaene.length) plaene = suche(stufen);   // deutlich kleiner nur, wenn es anders nicht passt
+    /* ein sehr langes Wort in einem schmalen Baustein: so klein wie nötig, für alle Wörter gleich */
+    const { cw, breite, span, reihen, sz } = plaene.sort((a, b) => kosten(a) - kosten(b))[0] || plan(wahl[0], Math.max(c.size * .4, c.w / Math.max(...voll1)));
     const Lt = AB.lineatur(art, cw, 1), zh = kh + 2.5 + Lt.h, za = 7;
     let svg = ""; const br = [], zonen = [];
     reihen.forEach((r, z) => {
       let x = 0; const y = z * (zh + za);
       for (const i of r) {
         const w = ws[i], bw0 = breite(span[i]);
-        const sz = passend(i, bw0, .4) || c.size * .4, rr = reihe(w, i, sz);   // erst kleiner, dann (über die Spalten) breiter
-        let xx = x + Math.max(0, (bw0 - rb(rr)) / 2); const khs = kh * sz / c.size, ky = y + (kh - khs) / 2;
+        const rr = reihe(w, i, sz);
+        let xx = x; const khs = kh * sz / c.size, ky = y + (kh - khs) / 2;
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(bw0)}" height="${r2(zh)}" fill="#fff" fill-opacity="0"/>`;
         for (const [t, bw, erst] of rr) {
           if (kart) svg += S.rect(xx, ky, bw, khs, { d: erst ? .55 : .3, rx: 1.2, fill: erst ? "#fdf1c7" : "none" });
