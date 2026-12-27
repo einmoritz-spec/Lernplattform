@@ -206,7 +206,8 @@ function gedanken(m, s0, ops0, ziele) {
         const teile = wer.map((q, j) => `${j ? N(q) : NN(q)} ${j ? '' : wo(s, q) + ' '}in ${und(l.filter((r) => r.q == q).map((r) => b(LN(r.l))))}`);
         dazu({ text: `${und(teile)}. Dort kann ${N(o.e)} nicht sein.`, leute: [...wer.filter((q) => q != '?')], linien: l.map((q) => q.l), ...bild(o.e, vor) }); break; }
       case 'linie': { tu([o]); const A = m.E.filter((q) => q != o.e), da = A.filter((q) => s.da.has(q)), st = A.filter((q) => still.has(q)), l = b(LN(o.l)), rei = o.l[0] == 'r';
-        const t = [st.length ? `Nach ${st.length > 1 ? 'ihren Hinweisen können' : 'dem Hinweis kann'} ${und(st.map(N))} nicht in ${l} sein.` : '', da.length ? `${und(da.map((q, j) => j ? N(q) : NN(q)))} ${da.length > 1 ? 'stehen' : 'steht'} schon woanders.` : '', `${st.length ? 'Dort' : 'In ' + l} kann also nur ${N(o.e)} sein.`].filter(Boolean).join(' ');
+        const sonst = A.filter((q) => !da.includes(q) && !st.includes(q)).map((q) => [q, linieVon(m, s.C[q][0]).find((r) => r[0] == o.l[0] && s.C[q].every((k) => linieVon(m, k).includes(r)))]).filter(([, r]) => r); // steht noch nicht, aber seine Reihe ist klar
+        const t = [st.length ? `${und(st.map((q, j) => j ? N(q) : NN(q)))} ${st.length > 1 ? 'können laut ihren Hinweisen' : 'kann laut Hinweis'} nicht in ${l} sein.` : '', sonst.length && sonst.length < 3 ? `${und(sonst.map(([q, r], j) => `${j ? N(q) + ' ' : NN(q) + ' ist '}in ${b(LN(r))}`))}.` : '', da.length ? `${und(da.map((q, j) => j ? N(q) : NN(q)))} ${da.length > 1 ? 'stehen' : 'steht'} schon woanders.` : '', `${st.length ? 'Dort' : 'In ' + l} kann also nur ${N(o.e)} sein.`].filter(Boolean).join(' ');
         dazu({ text: t, leute: [...st, o.e], linien: [o.l], ...bild(o.e, vor), weg: [] }); break; }
       case 'paar': { const H = m.H[o.h], q = o.e == H.wer ? H.h[1] : H.wer, a = H.h[0], c = s.C[q], fest = s.da.has(q); tu([o]); let t;
         if (!s.C[o.e].length) t = `${satz(H)} Dafür gibt es kein Feld mehr, das zu ${N(q)} passt.`; else if (o.eng) t = `${satz(H)} ${NN(o.e)} braucht also ein Feld, bei dem für ${N(q)} noch ein passendes übrig ist.`;
@@ -250,10 +251,14 @@ function tipp(m, r, x = []) {
     const g = gedanken(m, r.s0, r.ops, [e]), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e), wie = `Schau dir ${N(e)} an.`;
     S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, ...(H.length && !m.f.luege && e != '?' ? { druck: `${wie} ${eigen ? 'Suche alle Felder, die zum Hinweis passen.' : 'Lies den Hinweis genau.'}` } : {}),
         text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege && H.map(T.satz).join(' ').replace(/<.?b>/g, '').length < 130 ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} ${H.length && !m.f.luege ? 'Lies die Hinweise genau.' : 'Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
+    /* Der Hinweis stand gerade schon da: nicht wiederholen, sondern sagen, was daraus folgt. Auf der Karte bleibt der ganze Satz */
+    const ganz = H.map(T.satz).join(' '), n = g[0]?.felder.length; if (eigen && !li && S[0].text.includes(ganz) && g[0]?.text.startsWith(ganz)) { const zum = `${H.length > 1 ? 'Zu den Hinweisen' : 'Zum Hinweis'} von ${N(e)}`;
+      g[0] = { ...g[0], druck: g[0].druck || g[0].text, text: n > 1 ? `${zum} passen ${T.felder(n)}. Sie sind im Plan markiert.` : `${zum} passt nur ein einziges Feld. Findest du es?` }; }
     S.push(...g, { ...leer, text: `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
   }
   if (x.includes(k)) S.at(-1).text += ' Dein Kreuz dort kannst du wegnehmen.';
-  return { stufen: S.map((q) => ({ ...q, leute: [...new Set(q.leute)] })), setzt: { figur: e, feld: k }, falsch: null, nimm: null, aufwand: r.aufwand };
+  const fest = (t) => t && t.replace(/(Reihe|Spalte) (?=\d)/g, '$1\u00a0'); // „Spalte 3“ bleibt beim Umbruch zusammen
+  return { stufen: S.map((q) => ({ ...q, text: fest(q.text), ...(q.druck ? { druck: fest(q.druck) } : {}), leute: [...new Set(q.leute)] })), setzt: { figur: e, feld: k }, falsch: null, nimm: null, aufwand: r.aufwand };
 }
 /* Etwas Falsches steht schon da: erst nur sagen, dass etwas nicht stimmt, dann den Hinweis dazu, zuletzt die Figur */
 function fehler(m, an, falsch) {
