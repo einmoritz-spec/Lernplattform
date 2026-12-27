@@ -30,7 +30,7 @@ const TUCH = `<g transform="translate(75 60)"><path d="M-50 52C-44 20-38 4-34-8-
 /* Porträt mit Muster, unten bündig. ecke: gerundete Ecken links (Anteil der Breite) */
 function portrait(f, id, o = {}) {
   const w = f.wer[id], [, k1, k2, m] = V.WELT[f.welt] || V.WELT.kuchen, h = Math.round(o.h || 150), e = o.ecke || 0, g = Math.max(.9, Math.min(1.45, h / 128)), a = w && V.aussehen(w), sw = o.sw;
-  return `<svg viewBox="0 0 150 ${h}" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="m" width="20" height="20" patternUnits="userSpaceOnUse">${MUSTER[m](sw ? "#e6e6e6" : k2)}</pattern><clipPath id="r"><path d="M${e} 0H150V${h}H${e}Q0 ${h} 0 ${h - e}V${e}Q0 0 ${e} 0Z"/></clipPath>${sw ? '<filter id="g"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".8" intercept=".22"/><feFuncG type="linear" slope=".8" intercept=".22"/><feFuncB type="linear" slope=".8" intercept=".22"/></feComponentTransfer></filter>' : ""}</defs><g clip-path="url(#r)"><rect width="150" height="${h}" fill="${sw ? "#fff" : k1}"/><rect width="150" height="${h}" fill="url(#m)"/><g${sw ? ' filter="url(#g)"' : ""}>${id === "?" ? o.offen ? `<g transform="translate(${75 - 48 * g} ${h - 104 * g}) scale(${.96 * g})">${Krimi.sache(f.ding)}</g>` : `<g transform="translate(${79 - 75 * g} ${h - 112 * g}) scale(${g})">${TUCH}</g>` : `<g transform="translate(80 ${h - (a.k || a.tier ? 56 : 53) * 1.06 * g}) scale(${1.06 * g})">${V.kopf(w, o.miene)}</g>`}</g></g></svg>`;
+  return `<svg viewBox="0 0 150 ${h}" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="m" width="20" height="20" patternUnits="userSpaceOnUse">${(MUSTER[m] || Krimi.MUSTER?.[m] || Object.values(MUSTER)[0])(sw ? "#e6e6e6" : k2)}</pattern><clipPath id="r"><path d="M${e} 0H150V${h}H${e}Q0 ${h} 0 ${h - e}V${e}Q0 0 ${e} 0Z"/></clipPath>${sw ? '<filter id="g"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".8" intercept=".22"/><feFuncG type="linear" slope=".8" intercept=".22"/><feFuncB type="linear" slope=".8" intercept=".22"/></feComponentTransfer></filter>' : ""}</defs><g clip-path="url(#r)"><rect width="150" height="${h}" fill="${sw ? "#fff" : k1}"/><rect width="150" height="${h}" fill="url(#m)"/><g${sw ? ' filter="url(#g)"' : ""}>${id === "?" ? o.offen ? `<g transform="translate(${75 - 48 * g} ${h - 104 * g}) scale(${.96 * g})">${Krimi.sache(f.ding)}</g>` : `<g transform="translate(${79 - 75 * g} ${h - 112 * g}) scale(${g})">${TUCH}</g>` : `<g transform="translate(80 ${h - (a.k || a.tier ? 56 : 53) * 1.06 * g}) scale(${1.06 * g})">${V.kopf(w, o.miene)}</g>`}</g></g></svg>`;
 }
 /* Figur als runder Stein im Plan */
 const stein = (f, id, F, miene) => { const [x, y] = f.loesung[id], w = V.WELT[f.welt] || V.WELT.kuchen; return id === "?" ? ["ziel", x, y, { c: INK, g: w[1], inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` }] : [id, x, y, { c: F[id], a: schild(P.buchstabe(f, id)), g: w[1], inhalt: `<g transform="translate(0 6) scale(.68)">${V.kopf(f.wer[id], miene)}</g>` }]; };
@@ -70,14 +70,16 @@ function karten(f, c, w, sp, o) {
   for (let i = 0; i < l.length; i += sp) { const z = l.slice(i, i + sp), h = Math.max(...z.map(q => q.h)); z.forEach((q, j) => { svg += q.male(j * (kw + ab), y, h); }); y += h + ab; br.push(y - ab / 2); }
   return { svg, h: y - ab, br: br.slice(0, -1) };
 }
+/* Mit Tippkarten stehen Zahlen am Rand, weil die Karten Reihe und Spalte nennen */
+const zahlen = (f, o, svg) => o.zahlen ? Tipps.mitZahlen(svg, f.karte.length, f.karte[0].length) : svg;
 function planBild(f, w, o) {
   const s = JSON.stringify([f.karte, f.raeume, f.tueren, f.fenster, f.dinge, f.schilder ? P.zahlen(f) : 0]), k = o.loes ? JSON.stringify([f.loesung, f.wer, f.ding, f.welt]) : "";
-  const u = bildUri(["plan", o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F)) : [] }), true);
+  const u = bildUri(["plan", o.zahlen ? 1 : 0, o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => zahlen(f, o, Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F)) : [] })), true);
   return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
 }
 function notizfeld(f, w, o) {
   const t = o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => [schild(P.buchstabe(f, id)), ...f.loesung[id], o.sw ? FARBE.loes : o.F[id]]) : [];
-  const u = bildUri(["notiz", o.sw ? 1 : 0, JSON.stringify([f.karte, f.raeume, f.dinge]), JSON.stringify(t)].join("|"), () => Krimi.notiz(zumZeichnen(f), { sw: o.sw, t }), true); return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
+  const u = bildUri(["notiz", o.zahlen ? 1 : 0, o.sw ? 1 : 0, JSON.stringify([f.karte, f.raeume, f.dinge]), JSON.stringify(t)].join("|"), () => zahlen(f, o, Krimi.notiz(zumZeichnen(f), { sw: o.sw, t })), true); return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
 }
 /* So trägst du ein: Kästchen mit Erklärung, untereinander oder nebeneinander */
 function legende(f, c, w, o) {
@@ -105,17 +107,22 @@ AB.baustein("krimi", {
     { t: "wahl", k: "plan", l: "Größe des Plans", o: [["k", "Klein"], ["m", "Mittel"], ["g", "Groß"]], std: "m", gruppe: "aussehen" },
     { t: "wahl", k: "spalten", l: "Karten nebeneinander", o: [["auto", "Automatisch"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "auto", gruppe: "aussehen" },
     { t: "an", k: "titelAn", l: "Titel", standard: true, gruppe: "aussehen" }, { t: "an", k: "einAn", l: "Geschichte", standard: true, gruppe: "aussehen" }, { t: "an", k: "bilderAn", l: "Bilder der Figuren", standard: true, gruppe: "aussehen" }, { t: "an", k: "schildAn", l: "Raumnamen im Plan", standard: true, gruppe: "aussehen", wenn: d => !fallVon(d).schilder },
-    { t: "an", k: "regelAn", l: "Regeln", standard: true, gruppe: "hilfen" }, { t: "an", k: "legendeAn", l: "So trägst du ein", standard: true, gruppe: "hilfen" }, { t: "an", k: "warAn", l: "Zeile „Es war“", standard: true, gruppe: "aufgabe" }, { t: "an", k: "wegAn", l: "Reihenfolge auf der Lösung", standard: true, gruppe: "hilfen" }],
+    { t: "an", k: "regelAn", l: "Regeln", standard: true, gruppe: "hilfen" }, { t: "an", k: "legendeAn", l: "So trägst du ein", standard: true, gruppe: "hilfen" }, { t: "an", k: "warAn", l: "Zeile „Es war“", standard: true, gruppe: "aufgabe" }, { t: "an", k: "tippsAn", l: "Tippkarten auf eigener Seite", standard: false, gruppe: "hilfen" }, { t: "an", k: "wegAn", l: "Reihenfolge auf der Lösung", standard: true, gruppe: "hilfen" }],
   aktion: { krimiBauen(d) { AB.krimiEd?.oeffnen(d, { start: false }); } },
   /* Das Rätsel soll auf eine Seite passen: notfalls Plan und Schrift in kleinen Schritten verkleinern */
   render(d, c0) {
+    const r = this._raetsel(d, c0); if (!d.tippsAn || c0.loes) return r; const f = fallVon(d), b = befund(f), k = b.eindeutig && KrimiTipps.blatt(f, c0, c0.w, { sw: d.farbig === "sw", F: farben(f), f, bild: d.bilderAn === false ? null : id => bildUri(["tk", d.farbig, JSON.stringify(f.wer[id]), f.welt].join("|"), () => portrait(f, id, { h: 120, sw: d.farbig === "sw" })) }); if (!k) return r;
+    /* Tippkarten beginnen immer auf einer neuen Seite. Auf der Lösung fehlen sie, dort steht ja alles */
+    const y = r.h + 6; return { ...r, h: y + k.h, svg: r.svg + S.g(0, y, k.svg), br: [...(r.br || []), y, ...k.br.map(q => q + y)], neueSeite: y };
+  },
+  _raetsel(d, c0) {
     if (c0.w < 140) return this._male(d, c0, 1, 1); const quer = c0.w >= 215, eng = quer ? 158 : 226, ganz = quer ? 172 : 246; let halb = null, r;
     /* lieber neben Kopf und Titel des Blatts (eng); wird die Schrift dafür zu klein, reicht eine eigene Seite (ganz) */
     for (const [plan, schrift] of [[1, 1], [.95, 1], [.95, .95], [.9, .92], [.86, .88], [.82, .84], [.78, .8], [.75, .76], [.72, .72], [.68, .68], [.6, .66]]) { r = this._male(d, c0, plan, schrift); if (r.h <= eng && (schrift >= .8 || !halb)) return r; if (r.h <= ganz) { halb ||= r; if (schrift <= .8) return halb; } } return halb || r;
   },
   _male(d, c0, planF, schriftF) {
     const f = fallVon(d), sw = d.farbig === "sw", W = c0.w, loes = !!c0.loes, F = farben(f), viel = f.personen.length > 6, quer = W >= 215, breit = W >= 140, c = { ...c0, size: Math.max(9.5, Math.min(c0.size, breit ? 16 : 13) * (viel ? .94 : 1) * schriftF) };
-    const T = loes ? P.taeter(f)[0] : null, o = { sw, F, loes, bilder: d.bilderAn !== false, offen: loes, miene: id => T && id === T ? f.ding === "kuchen" ? "ertappt" : "ertappt0" : "" }, br = []; let svg = "", y = 0;
+    const T = loes ? P.taeter(f)[0] : null, o = { sw, F, loes, zahlen: !!d.tippsAn, bilder: d.bilderAn !== false, offen: loes, miene: id => T && id === T ? f.ding === "kuchen" ? "ertappt" : "ertappt0" : "" }, br = []; let svg = "", y = 0;
     const schilder = d.schildAn !== false || f.schilder, im = d.feld === "plan";
     /* Kopf: Titel, Geschichte und Regel */
     const kopf = w => { let s = "", yy = 0; if (d.titelAn !== false && f.titel.trim()) { let gr = c.size * 1.75; const z0 = titelSatz(f.titel, w, gr); if (z0.length > 1) gr = Math.max(c.size * 1.35, Math.min(gr, gr * w * 1.96 / txtBreite(f.titel, { fam: FAM, size: gr }))); for (const z of titelSatz(f.titel, w, gr)) { yy += gr * PT * 1.05; s += txt(0, yy - gr * PT * .2, z, { fam: FAM, size: gr, farbe: INK }); } yy += 1.2; }

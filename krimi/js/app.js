@@ -70,110 +70,198 @@ function regeln() {
   return `<div class="regeln">${[[g([['A', 0, 0]]), 'Tippe auf ein Feld und wähle, welche <b>Figur</b> dort war.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">„Neben“ heißt: direkt links, rechts, darüber oder darunter, und im selben Raum. Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
 }
 
-/* ---------- Spiel: Feld antippen, dann in der Auswahl am Feld entscheiden, wer dort war ---------- */
+/* ---------- Spiel: Feld antippen, dann entscheiden, wer dort war ----------
+   Zwei Ansichten, umgeschaltet über body.app: Am Handy und Tablet steht alles auf einem Bildschirm (Plan, Hinweise, Figurenleiste, Knöpfe ganz unten),
+   die Figurenleiste ist dort immer zu sehen. Am Computer geht dieselbe Auswahl am Feld auf. */
 const HILFE = 'krimi.hilfe';   // 1 = Reihen und Spalten gesetzter Figuren von selbst ausstreichen. Von sich aus aus
 let streicht = false; try { streicht = localStorage.getItem(HILFE) == '1'; } catch { }
-const kreuz = (k, op) => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
+const APP = matchMedia('(max-width:900px),(max-height:560px),(pointer:coarse)');
+const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2));
+const kreuz = (k, op, art = '') => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz ${art}" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
+const strich = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ZEICHEN = {
+  vielleicht: '<svg viewBox="0 0 24 24" aria-hidden="true"><g font-family="Grandstander" font-weight="800" text-anchor="middle" fill="currentColor"><text x="7" y="13" font-size="16">a</text><text x="17" y="21" font-size="16">b</text></g></svg>',
+  zurueck: strich('M8 4L4 8.500l4 4.500M4.500 8.500H14a5.500 5.500 0 0 1 0 11H8'), tipp: strich('M9 18h6M10 21.500h4M8.500 14.500a6.500 6.500 0 1 1 7 0c-.7.6-1 1.500-1 3.500h-5c0-2-.3-2.900-1-3.500z'),
+  pruefen: strich('M4 12.500l5.500 5.500L20 6.500'), mehr: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="12" r="2.400"/><circle cx="12" cy="12" r="2.400"/><circle cx="19" cy="12" r="2.400"/></g></svg>',
+  blatt: strich('M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z'), neu: strich('M20 12a8 8 0 1 1-2.500-5.800M20 3v5h-5'), zeig: strich('M2 12s3.500-6.500 10-6.500S22 12 22 12s-3.500 6.500-10 6.500S2 12 2 12zM12 9.200a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600z'),
+  regeln: strich('M9 9a3 3 0 1 1 4.500 2.600c-1 .6-1.500 1.200-1.500 2.400M12 17.800v.2M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19z')
+};
+const ruhig = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
+let nachMale = null;   // zeichnet das offene Spiel neu, wenn das Gerät gedreht oder das Fenster umgebaut wird
+APP.addEventListener('change', () => nachMale?.());
+
 function spiele(f) {
   const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
-  const i = FAELLE.indexOf(f), folgt = FAELLE[i + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
-  let offen = null, vielleicht = false, text = START;
+  const folgt = REIHE[REIHE.indexOf(f) + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
+  const kannTipps = typeof Tipps != 'undefined';
+  let offen = null, vielleicht = false, text = START, falsch = [], tipp = null, grund = null;
+  const vorher = [];   // für „Rückgängig“
   document.title = f.titel + ' – Krimi-Rätsel'; document.body.style.setProperty('--grund', w.grund);
-  $('#haupt').innerHTML = `<div class="fall${n < 5 ? ' vier' : ''}"><header><h1>${f.titel}</h1><p>${f.ein} ${gilt(f)}</p></header>
-    <div class="links">${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}<div class="auf"></div></div>
-    <div class="sp"><div class="melde" aria-live="polite"></div><div class="feldbox"><div class="plan"></div><div class="wahl" role="dialog" hidden></div></div>
-      <div class="knoepfe"><button data-t="pruefen">Prüfen</button><button data-t="neu">Von vorn</button><button data-t="zeig">Lösung zeigen</button><button data-t="blatt">Drucken</button></div>
-      <label class="hilfe"><input type="checkbox" data-hilfe${streicht ? ' checked' : ''}><span>Hilfe: Reihen und Spalten ausstreichen</span></label></div></div>`;
-  const wurzel = $('.fall'), wer = (k) => P.find((q) => z.an[q] == k), q = (s) => $(s, wurzel), wahl = q('.wahl');
+  const knopf = (t, wort, k = '') => `<button data-t="${t}" class="${k}">${ZEICHEN[t]}<span>${wort}</span></button>`;
+  $('#haupt').innerHTML = `<div class="fall${n < 5 ? ' vier' : n > 6 ? ' gross' : ''}" style="--v:${((n * 100 + 24) / (n * 100 + 44)).toFixed(4)}"><header><h1>${f.titel}</h1><p>${f.ein} ${gilt(f)}</p></header>
+    <div class="links"><p class="akte">${f.ein} ${gilt(f)}</p>${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}<div class="auf"></div></div>
+    <div class="sp"><div class="melde" aria-live="polite"></div><button class="lesen" data-lesen aria-expanded="false" aria-label="Alle Hinweise groß zeigen">${strich('M5 15l7-7 7 7')}</button><section class="tipp" aria-label="Tipp" aria-live="polite" hidden></section><div class="feldbox"><div class="plan"><div class="boden"></div><div class="oben"></div></div><div class="wahl" role="group"></div></div>
+      <div class="knoepfe" role="toolbar" aria-label="Werkzeuge">${knopf('vielleicht', 'Vielleicht')}${knopf('zurueck', 'Rückgängig')}${kannTipps ? knopf('tipp', 'Tipp') : ''}${knopf('pruefen', 'Prüfen', 'haupt')}${knopf('mehr', 'Mehr')}</div></div></div>`;
+  const wurzel = $('.fall'), wer = (k) => P.find((q) => z.an[q] == k), q = (s) => $(s, wurzel), wahl = q('.wahl'), app = () => document.body.classList.contains('app');
   const kopf = (o, m) => `<g transform="translate(0 6) scale(.68)">${Leute.kopf(o, m)}</g>`, buch = (o) => `<b style="color:${fa(o)}">${bu(o)}</b>`;
+  const LEER = { ...f, karte: f.karte.map((r) => '.'.repeat(r.length)), dinge: [], tueren: [], fenster: [] }, rahmen = (s) => s.replace(/viewBox="[^"]*"/, `viewBox="-12 -24 ${n * 100 + 24} ${n * 100 + 44}"`);
+  const merke = () => { vorher.push(JSON.stringify([z.an, z.x, z.v])); if (vorher.length > 200) vorher.shift(); };
+
+  /* Der Plan liegt in zwei Schichten: unten Räume und Möbel (nur einmal gezeichnet), oben alles, was sich beim Spielen ändert */
   function male(fokus) {
-    let felder = '', dunkel = ''; const fig = [], miene = (o) => z.fertig ? (o == f.taeter ? (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') : 'froh') : '';
+    document.body.classList.toggle('app', APP.matches);
+    let felder = '', dunkel = ''; const fig = [], miene = (o) => z.fertig ? (o == f.taeter ? (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') : 'froh') : '', T = tipp && tipp.t.stufen[tipp.i] || {};
     for (const k in p.raum) {
       const [x, y] = k.split(',').map(Number), s = wer(k), block = zu(k);
       if (z.fertig) { if (p.raum[k] != p.raum[L['?']]) dunkel += `<rect x="${x * 100}" y="${y * 100}" width="100.500" height="100.500" fill="#1a0f22" opacity=".58"/>`; continue; }
-      if (!block && !s) { if (z.x.includes(k)) felder += kreuz(k, .62); else if (z.v[k]) felder += [...z.v[k]].map((b, j, a) => { const sp = a.length > 4 ? 3 : 2, g = a.length > 4 ? 30 : 38; return `<text class="vl" x="${x * 100 + (j % sp + .5) * 100 / sp}" y="${y * 100 + 40 + Math.floor(j / sp) * (g + 2)}" font-size="${g}" fill="${FARBE[b]}">${b == '?' ? '?' : b.toLowerCase()}</text>`; }).join('');
+      if (T.raeume?.includes(p.raum[k]) || T.linien?.some((l) => l == 'r' + y || l == 's' + x)) felder += `<rect class="spot" x="${x * 100}" y="${y * 100}" width="100" height="100"/>`;
+      if (T.felder?.includes(k)) felder += `<rect class="spotfeld"${T.wer ? ` style="stroke:${fa(T.wer)}"` : ''} x="${x * 100 + 7}" y="${y * 100 + 7}" width="86" height="86" rx="10"/>`;
+      if (!block && !s) { if (T.weg?.includes(k)) felder += kreuz(k, 1, 'gross'); else if (z.x.includes(k)) felder += kreuz(k, .62); else if (z.v[k]) felder += [...z.v[k]].map((b, j, a) => { const sp = a.length > 4 ? 3 : 2, g = a.length > 4 ? 30 : 38; return `<text class="vl" x="${x * 100 + (j % sp + .5) * 100 / sp}" y="${y * 100 + 40 + Math.floor(j / sp) * (g + 2)}" font-size="${g}" fill="${FARBE[b]}">${b == '?' ? '?' : b.toLowerCase()}</text>`; }).join('');
         else if (streicht && Object.values(z.an).some((a) => trifft(a, k))) felder += kreuz(k, .3); }
-      felder += `<rect class="feld${block ? ' zu' : ''}${offen == k ? ' offen' : ''}" ${block ? '' : 'tabindex="0" role="button" aria-haspopup="dialog"'} data-f="${k}" aria-label="Reihe ${y + 1}, Spalte ${x + 1}, ${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}${s ? ', ' + bu(s) : z.x.includes(k) ? ', niemand' : z.v[k] ? ', vielleicht ' + [...z.v[k]].join(' ') : ''}" x="${x * 100 + 5}" y="${y * 100 + 5}" width="90" height="90" rx="8"/>`;
+      if (s && falsch.includes(s)) felder += `<circle class="irrt" cx="${x * 100 + 50}" cy="${y * 100 + 48}" r="45"/>`;
+      felder += `<rect class="feld${block ? ' zu' : ''}${offen == k ? ' offen' : ''}" ${block ? '' : 'tabindex="0" role="button"'} data-f="${k}" aria-label="Reihe ${y + 1}, Spalte ${x + 1}, ${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}${s ? ', ' + bu(s) : z.x.includes(k) ? ', niemand' : z.v[k] ? ', vielleicht ' + [...z.v[k]].join(' ') : ''}" x="${x * 100 + 5}" y="${y * 100 + 5}" width="90" height="90" rx="8"/>`;
     }
     for (const o of P) if (z.an[o]) { const [x, y] = z.an[o].split(',').map(Number);
       fig.push(o == '?' ? ['ziel', x, y, z.fertig ? { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` } : { c: FARBE['?'] }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: kopf(o, miene(o)) }]); }
-    q('.plan').innerHTML = Krimi.plan(f, { figuren: fig, unter: dunkel, extra: felder });
-    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: z.an[o] && !z.fertig ? 'da' : '', miene: miene(o), offen: z.fertig })).join('');
-    const m = q('.melde'); m.classList.toggle('fertig', !!z.fertig); wurzel.classList.toggle('ende', !!z.fertig);
-    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: miene(f.taeter) })}</div><div><strong>${name(f.taeter)} war’s!</strong><p>„${f.spruch}“</p>${folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}</div>` : `<p>${text}</p>`;
-    for (const s of ['[data-t="pruefen"]', '[data-t="zeig"]', '.hilfe']) q(s).hidden = !!z.fertig;
+    const art = z.fertig + '|' + app(); if (grund != art) { grund = art; q('.boden').innerHTML = rahmen(Krimi.plan(f, { unter: dunkel, schatten: !app() })); }
+    q('.oben').innerHTML = rahmen(Krimi.plan(LEER, { figuren: fig, extra: felder, schatten: false, schilder: false }));
+    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: `${z.an[o] && !z.fertig ? 'da' : ''}${T.leute?.includes(o) ? ' tippt' : ''}${o != '?' && !f.luege && !rolle(f, o) ? ' kurz' : ''}`, at: `data-p="${o}"`, miene: miene(o), offen: z.fertig })).join('');
+    wurzel.classList.toggle('ende', !!z.fertig); wurzel.classList.toggle('tippt', !!tipp);
+    q('[data-t="zurueck"]').disabled = !vorher.length; q('[data-t="vielleicht"]').setAttribute('aria-pressed', vielleicht);
+    sage(); fuelle(); zeigeTipp();
     if (fokus) q(fokus)?.focus({ preventScroll: true });
   }
-  /* Auswahl am Feld */
+  function sage(t) {
+    if (t != null) text = t; const m = q('.melde'); m.classList.toggle('fertig', !!z.fertig);
+    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.ding == 'kuchen' ? 'ertappt' : 'ertappt0' })}</div><div><strong>${name(f.taeter)} war’s!</strong><p>„${f.spruch}“</p><div class="danach">${folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button><button data-t="blatt">Drucken</button></div></div>` : `<p>${text}</p>`;
+  }
+
+  /* Auswahl: wer war hier? Am Handy immer sichtbar, am Computer erst am angetippten Feld */
   const gesicht = (o) => `<svg viewBox="-36 -36 72 72" aria-hidden="true"><clipPath id="g${++nr}"><circle r="34"/></clipPath><circle r="34" fill="${o == '?' ? FARBE['?'] : w.kachel}"/>${o == '?' ? '<text y="18" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="48" fill="#fffaf0">?</text>' : `<g clip-path="url(#g${nr})">${kopf(o)}</g>`}</svg>`;
   function fuelle(hinweis = '') {
-    const k = offen, s = wer(k), leer = !s && !z.x.includes(k) && !z.v[k], an = (o) => vielleicht ? (z.v[k] || '').includes(bu(o)) : s == o;
-    wahl.setAttribute('aria-label', 'Wer war hier?');
-    wahl.innerHTML = `<p class="ort">${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}</p><div class="leute" style="--n:${[0, 0, 0, 0, 4, 5, 6, 4, 4][P.length + 1] || 5}">${P.map((o) => `<button data-o="${o}" class="${an(o) ? 'an' : ''}${z.an[o] && z.an[o] != k ? ' weg' : ''}" style="--f:${fa(o)}" aria-pressed="${an(o)}" aria-label="${o == '?' ? f.der : name(o)}${z.an[o] && z.an[o] != k ? ', schon im Plan' : ''}">${gesicht(o)}${o == '?' ? '' : `<b>${vielleicht ? bu(o).toLowerCase() : bu(o)}</b>`}</button>`).join('')}<button data-o="x" class="nix${z.x.includes(k) ? ' an' : ''}" style="--f:#6d6270" aria-pressed="${z.x.includes(k)}" aria-label="Niemand">${KREUZ}</button></div>
+    const k = offen, s = k && wer(k), leer = !k || !s && !z.x.includes(k) && !z.v[k], an = (o) => !!k && (vielleicht ? (z.v[k] || '').includes(bu(o)) : s == o), nix = !!k && z.x.includes(k), T = tipp && tipp.t.stufen[tipp.i] || {};
+    wahl.hidden = !k && !app(); wahl.classList.toggle('bereit', !!k); wahl.setAttribute('aria-label', k ? 'Wer war hier?' : 'Figuren');
+    wahl.innerHTML = `<p class="ort">${k ? f.raeume[p.raum[k]].name + (ding(k) ? ', ' + ding(k) : '') : ''}</p><div class="leute" style="--n:${[0, 0, 0, 0, 4, 5, 6, 4, 4][P.length + 1] || 5};--alle:${P.length + 1}">${P.map((o) => `<button data-o="${o}" class="${an(o) ? 'an' : ''}${z.an[o] && z.an[o] != k ? ' weg' : ''}${T.leute?.includes(o) ? ' tippt' : ''}" style="--f:${fa(o)}" aria-pressed="${an(o)}" aria-label="${o == '?' ? f.der : name(o)}${z.an[o] && z.an[o] != k ? ', schon im Plan' : ''}">${gesicht(o)}${o == '?' ? '' : `<b>${vielleicht ? bu(o).toLowerCase() : bu(o)}</b>`}</button>`).join('')}<button data-o="x" class="nix${nix ? ' an' : ''}" style="--f:#6d6270" aria-pressed="${nix}" aria-label="Niemand">${KREUZ}</button></div>
       ${hinweis ? `<p class="nein" role="alert">${hinweis}</p>` : ''}<div class="unten"><label><input type="checkbox" data-v${vielleicht ? ' checked' : ''}> Vielleicht</label>${leer ? '' : '<button data-o="leer">Leeren</button>'}</div>`;
+    if (hinweis && app()) sage(hinweis);
   }
+  const ort = (k) => `<span class="wo">${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}:</span> `;
+  const frage = (k) => { const s = wer(k); return ort(k) + (vielleicht ? 'Wer könnte hier sein?' : s ? `Tippe auf ${buch(s)}, um das Feld zu leeren.` : 'Wer war hier?'); };
   function oeffne(k) {
-    offen = k; vielleicht = !!z.v[k]; for (const e of wurzel.querySelectorAll('.feld.offen')) e.classList.remove('offen');
-    const feld = q(`[data-f="${k}"]`); feld.classList.add('offen'); fuelle(); wahl.hidden = false;
-    const r = feld.getBoundingClientRect(), box = q('.feldbox').getBoundingClientRect(), b = wahl.offsetWidth, h = wahl.offsetHeight, unten = r.bottom + 10 + h <= innerHeight || r.top - 10 - h < 0;
+    offen = k; tipp = null; falsch = []; if (!app()) vielleicht = !!z.v[k]; male();
+    if (app()) { const l = q('.links'), a = q('.auf').offsetTop; if (l.scrollTop < a) l.scrollTo({ top: a, behavior: ruhig() }); return sage(frage(k)); }   // die Geschichte ist gelesen, ab jetzt zählen die Hinweise
+    const r = q(`[data-f="${k}"]`).getBoundingClientRect(), box = q('.feldbox').getBoundingClientRect(), b = wahl.offsetWidth, h = wahl.offsetHeight, unten = r.bottom + 10 + h <= innerHeight || r.top - 10 - h < 0;
     wahl.style.left = Math.max(0, Math.min(box.width - b, r.left + r.width / 2 - box.left - b / 2)) + 'px'; wahl.style.top = (unten ? r.bottom - box.top + 10 : r.top - box.top - 10 - h) + 'px';
     if (wahl.getBoundingClientRect().bottom > innerHeight) wahl.scrollIntoView({ block: 'nearest' });
     (wahl.querySelector('.an') || wahl.querySelector('button')).focus({ preventScroll: true });
   }
-  function schliesse(zurueck) { const k = offen; if (!k) return; offen = null; wahl.hidden = true; q('.feld.offen')?.classList.remove('offen'); if (zurueck) q(`[data-f="${k}"]`)?.focus({ preventScroll: true }); }
+  // Am Handy: die Hinweise über den ganzen Platz ziehen und wieder zurück
+  function lies(an) { if (wurzel.classList.contains('liest') == an) return; const l = q('.links'), oben = l.scrollTop; offen = null; tipp = null; wurzel.classList.toggle('liest', an); q('.lesen').setAttribute('aria-expanded', an); male(); sage(an ? 'Alle Hinweise' : START); l.scrollTop = an ? 0 : oben; }
+  function schliesse(zurueck) { const k = offen; if (!k) return; offen = null; q('.feld.offen')?.classList.remove('offen'); fuelle(); if (app()) sage(START); if (zurueck) q(`[data-f="${k}"]`)?.focus({ preventScroll: true }); }
   const weg = (k) => { const s = wer(k); if (s) delete z.an[s]; delete z.v[k]; z.x = z.x.filter((o) => o != k); };
-  function waehle(o) {
-    const k = offen, s = wer(k); text = START;
-    if (o == 'leer' || o == s && !vielleicht) weg(k);
-    else if (o == 'x') { const war = z.x.includes(k); weg(k); if (!war) z.x.push(k); }
-    else if (vielleicht) {
-      const b = bu(o), t = z.v[k] || ''; weg(k); const neu = t.includes(b) ? t.replace(b, '') : [...t + b].sort((a, c) => (a == '?') - (c == '?') || (a < c ? -1 : 1)).join(''); if (neu) z.v[k] = neu;
-      sichere(); male(); fuelle(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
-    } else {
-      const u = P.find((q) => q != o && q != s && z.an[q] && trifft(z.an[q], k));
-      if (u) { fuelle(`In dieser ${z.an[u].split(',')[1] == k.split(',')[1] ? 'Reihe' : 'Spalte'} ist schon ${buch(u)}.`); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return; }
-      weg(k); z.an[o] = k;
-      if (P.every((q) => z.an[q])) { if (P.every((q) => z.an[q] == L[q])) z.fertig = 1; else text = 'Alles ist eingetragen, aber etwas stimmt noch nicht. „Prüfen“ zeigt dir, was.'; }
-    }
-    schliesse(); sichere(); male(`[data-f="${k}"]`); if (z.fertig) q('.melde').scrollIntoView({ block: 'nearest' });
+  // Ohne angetipptes Feld zeigt die Figurenleiste den Hinweis der Figur
+  function zeigeHinweis(o) {
+    if (tipp) { tipp = null; male(); }
+    const l = q('.links'), c = q(`.links [data-p="${o}"]`); if (!c) return sage(START);
+    l.scrollTo({ top: c.offsetTop - (l.clientHeight - c.offsetHeight) / 2, behavior: ruhig() });
+    c.classList.remove('blitz'); void c.offsetWidth; c.classList.add('blitz');
   }
+  function setze(o, k) {   // trägt ein und sieht nach, ob der Fall gelöst ist
+    weg(k); z.an[o] = k; text = START; falsch = [];
+    if (P.every((q) => z.an[q])) { if (P.every((q) => z.an[q] == L[q])) { z.fertig = 1; vorher.length = 0; vielleicht = false; } else text = 'Alles ist eingetragen, aber etwas stimmt noch nicht. „Prüfen“ zeigt dir, was.'; }
+  }
+  function waehle(o) {
+    const k = offen; if (!k) return zeigeHinweis(o);
+    const s = wer(k);
+    if (vielleicht && o != 'leer' && o != 'x') {
+      const b = bu(o), t = z.v[k] || ''; merke(); weg(k); const neu = t.includes(b) ? t.replace(b, '') : [...t + b].sort((a, c) => (a == '?') - (c == '?') || (a < c ? -1 : 1)).join(''); if (neu) z.v[k] = neu;
+      sichere(); text = app() ? frage(k) : START; male(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
+    }
+    const u = o != 'leer' && o != 'x' && o != s && P.find((q) => q != o && q != s && z.an[q] && trifft(z.an[q], k));
+    if (u) { fuelle(`In dieser ${z.an[u].split(',')[1] == k.split(',')[1] ? 'Reihe' : 'Spalte'} ist schon ${buch(u)}.`); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return; }
+    merke(); text = START; offen = null;
+    if (o == 'leer' || o == s) weg(k); else if (o == 'x') { const war = z.x.includes(k); weg(k); if (!war) z.x.push(k); } else setze(o, k);
+    sichere(); male(`[data-f="${k}"]`); if (z.fertig && !app()) q('.melde').scrollIntoView({ block: 'nearest' });
+  }
+
+  /* Tipp: Gedanke für Gedanke, erst am Ende steht das Feld da. Die Rechnung kommt aus tipps.js */
+  function zeigeTipp() {
+    const e = q('.tipp'); e.hidden = !tipp; e.classList.toggle('probe', !!tipp?.t.stufen[tipp.i].probe); if (!tipp) return;
+    const S = tipp.t.stufen, i = tipp.i, letzte = i == S.length - 1, tun = tipp.t.setzt ? 'Eintragen' : tipp.t.nimm ? 'Herausnehmen' : 'Alles klar';
+    e.innerHTML = `<div class="tk"><strong>${S[i].probe ? 'Was wäre, wenn …' : 'Tipp'}</strong>${(S[i].leute || []).slice(0, S[i].probe ? 2 : 4).map((o) => `<span class="tg" style="--f:${fa(o)}">${gesicht(o)}</span>`).join('')}<span class="punkte">${i + 1} von ${S.length}</span><button data-tipp="zu" aria-label="Tipp schließen">${KREUZ}</button></div><p>${S[i].text}</p><div class="tu">${i ? '<button data-tipp="her">Zurück</button>' : ''}<button class="haupt" data-tipp="${letzte ? 'tu' : 'hin'}">${letzte ? tun : 'Weiter helfen'}</button></div>`;
+  }
+  function tippe(t) {
+    if (t == 'hin') tipp.i++; if (t == 'her') tipp.i--;
+    if (t == 'tu') { const { setzt, nimm } = tipp.t; tipp = null; if (setzt || nimm) { merke(); if (setzt) { delete z.an[setzt.figur]; setze(setzt.figur, setzt.feld); } else { delete z.an[nimm]; falsch = []; } sichere(); } }
+    if (t == 'zu') tipp = null; male(tipp ? '.tipp .haupt' : z.fertig ? '.weiter' : '[data-t="tipp"]');
+  }
+
   const TUN = {
-    pruefen() { const l = P.filter((o) => z.an[o]), s = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : s.length ? `Noch nicht richtig: ${s.map(buch).join(' ')}` : 'Bis hier stimmt alles.'; },
-    neu() { Object.assign(z, { an: {}, x: [], v: {}, fertig: 0 }); text = START; },
-    zeig() { z.an = { ...L }; z.fertig = 2; },
-    blatt() { drucke(f); }
+    vielleicht() { vielleicht = !vielleicht; if (offen) text = frage(offen); else text = vielleicht ? 'Vielleicht ist an: Du notierst kleine Buchstaben.' : START; },
+    zurueck() { if (vorher.length) [z.an, z.x, z.v] = JSON.parse(vorher.pop()); text = START; },
+    tipp() { const t = Tipps.naechster(f, z); if (t?.stufen?.length) tipp = { t, i: 0 }; else text = 'Hier gibt es gerade keinen Tipp.'; },
+    pruefen() { const l = P.filter((o) => z.an[o]); falsch = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : falsch.length ? `Noch nicht richtig: ${falsch.map(buch).join(' ')}` : 'Bis hier stimmt alles.'; },
+    neu() { if (z.fertig) vorher.length = 0; else merke(); Object.assign(z, { an: {}, x: [], v: {}, fertig: 0 }); text = vorher.length ? 'Alles leer. „Rückgängig“ holt es wieder.' : START; },
+    zeig() { z.an = { ...L }; z.fertig = 2; vorher.length = 0; },
+    blatt() { drucke(f); },
+    mehr() { mehr(f, { tu, streicht: (an) => { streicht = an; try { localStorage.setItem(HILFE, an ? '1' : '0'); } catch { } male(); } }); }
   };
+  function tu(t) {
+    if (t == 'blatt' || t == 'mehr') return TUN[t]();
+    if (t == 'tipp' && tipp) return tipp.i < tipp.t.stufen.length - 1 ? tippe('hin') : undefined;   // noch einmal „Tipp“ hilft einen Schritt weiter
+    lies(false); if (t != 'vielleicht') offen = null; falsch = []; tipp = null; TUN[t](); sichere(); male(t == 'tipp' && tipp ? '.tipp .haupt' : `[data-t="${t}"]`);
+  }
   wurzel.addEventListener('click', (e) => {
-    const feld = e.target.dataset?.f, t = e.target.closest('[data-t]'), o = e.target.closest('[data-o]');
-    if (o) return waehle(o.dataset.o); if (wahl.contains(e.target)) return;
-    if (feld) { const gleich = offen == feld; schliesse(); if (zu(feld)) { text = `Hier ist kein Platz: ${zu(feld)}.`; $('.melde', wurzel).innerHTML = `<p>${text}</p>`; } else if (!gleich) oeffne(feld); return; }
-    schliesse(); if (t) { TUN[t.dataset.t](); if (t.dataset.t != 'blatt') { sichere(); male(`[data-t="${t.dataset.t}"]`); } }
+    const feld = e.target.dataset?.f, t = e.target.closest('[data-t]'), o = e.target.closest('[data-o]'), h = e.target.closest('[data-tipp]');
+    if (e.target.closest('[data-lesen]')) return lies(!wurzel.classList.contains('liest'));
+    if (h) return tippe(h.dataset.tipp); if (o) return waehle(o.dataset.o); if (wahl.contains(e.target)) return;
+    if (feld) { const gleich = offen == feld; schliesse(); if (zu(feld)) { if (tipp || falsch.length) { tipp = null; falsch = []; male(); } sage(`Hier ist kein Platz: ${zu(feld)}.`); } else if (!gleich) oeffne(feld); return; }
+    if (t) tu(t.dataset.t); else if (!e.target.closest('.links,.tipp')) schliesse(); else if (!app()) schliesse();
   });
-  wurzel.addEventListener('change', (e) => {
-    if ('v' in e.target.dataset) { vielleicht = e.target.checked; fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); }
-    if ('hilfe' in e.target.dataset) { streicht = e.target.checked; try { localStorage.setItem(HILFE, streicht ? '1' : '0'); } catch { } male(); }
-  });
+  wurzel.addEventListener('change', (e) => { if ('v' in e.target.dataset) { vielleicht = e.target.checked; fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); } });
   wurzel.addEventListener('keydown', (e) => {
-    if (e.key == 'Escape' && offen) { schliesse(true); return; }
+    if (e.key == 'Escape' && wurzel.classList.contains('liest')) return lies(false); if (e.key == 'Escape' && tipp) return tippe('zu'); if (e.key == 'Escape' && offen) { schliesse(true); return; }
     const k = e.target.dataset?.f; if (!k) return;
-    if (e.key == 'Enter' || e.key == ' ') { e.preventDefault(); oeffne(k); return; }
+    if (e.key == 'Enter' || e.key == ' ') { e.preventDefault(); oeffne(k); if (app()) wahl.querySelector('button').focus(); return; }
     const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!d) return;
     e.preventDefault(); let [x, y] = k.split(',').map(Number); for (let i = 0; i < n; i++) { x += d[0]; y += d[1]; const r = q(`[data-f="${x},${y}"]:not(.zu)`); if (r) { r.focus(); break; } }
   });
-  male();
+  nachMale = () => { offen = null; male(); }; male();
+  if (app() && !z.fertig && (Object.keys(z.an).length || z.x.length || Object.keys(z.v).length)) q('.links').scrollTop = q('.auf').offsetTop;   // beim Weiterspielen gleich zu den Hinweisen
+}
+
+/* ---------- „Mehr“: was man selten braucht, am Handy als Blatt von unten ---------- */
+function mehr(f, { tu, streicht: stelle }) {
+  let d = $('#mehr'); if (!d) { d = document.createElement('dialog'); d.id = 'mehr'; d.setAttribute('aria-label', 'Mehr'); document.body.append(d); }
+  const zeile = (t, wort) => `<button data-m="${t}">${ZEICHEN[t] || TEILEN}<span>${wort}</span></button>`, kopf = (t) => `<div class="dk"><h2>${t}</h2><button data-m="zu" aria-label="Schließen">${KREUZ}</button></div>`;
+  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label>${zeile('regeln', 'So geht es')}${zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
+  d.onclick = (e) => {
+    const t = e.target.closest('[data-m]')?.dataset.m; if (e.target == d || t == 'zu') return d.close(); if (!t) return;
+    if (t == 'regeln') { d.innerHTML = kopf('So geht es') + `<p class="neben">${gilt(f)} ${regel(f)}</p>` + regeln(); d.scrollTop = 0; return; }
+    if (t == 'zeig' && !sicher) { sicher = true; liste(); $('[data-m="zeig"]', d).focus(); return; }
+    d.close(); if (t == 'teilen') teile(); else tu(t);
+  };
+  d.onchange = (e) => stelle(e.target.checked);
+  liste(); d.showModal();
 }
 
 /* ---------- Arbeitsblatt, A4 quer ---------- */
-function blatt(f, { sw, loesung } = {}) {
-  const n = f.karte.length, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
+function blatt(f, { sw, loesung, zahlen } = {}) {
+  const n = f.karte.length, z = (svg) => zahlen ? Tipps.mitZahlen(svg, n, f.karte[0].length) : svg, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
   return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
-  <div class="re"><div class="pl">${Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false })}</div><div class="un"><div class="no">${Krimi.notiz(f, { sw, t })}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
+  <div class="re"><div class="pl">${z(Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false }))}</div><div class="un"><div class="no">${z(Krimi.notiz(f, { sw, t }))}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
+}
+/* Tippkarten zum Ausschneiden, eigene Seite: je Schritt eine Karte, die Lösung steht auf dem Kopf */
+function tippblatt(f, sw) {
+  const K = Tipps.karten(f), G = (k) => k.figur != '?' && k.kopf.includes(name(k.figur)) ? portrait(k.figur, f, { sw }) : '';
+  return `<div class="tipps${sw ? ' sw' : ''}${K.reduce((a, k) => a + k.gedanken.length, 0) > 34 ? ' eng' : ''}"><h3>Tippkarten: ${f.titel}</h3><p>Die Karten gehören der Reihe nach zusammen. Nimm die nächste erst, wenn du nicht weiterkommst. Lies immer nur einen Gedanken und schau dann in den Plan. Die Zahlen am Plan zeigen dir Reihe und Spalte.</p>
+    <div class="tks">${K.map((k) => `<section class="tik"><h4>Tipp ${k.nr}${G(k)}</h4><p>${k.kopf}</p><ol>${k.gedanken.map((t) => `<li>${t}</li>`).join('')}</ol><p class="um">${k.loesung}</p></section>`).join('')}</div></div>`;
 }
 function drucke(f) {
-  const d = $('#druck'); let sw = false, loesung = false;
-  const zeig = () => { d.innerHTML = `<div class="dk"><h2>Arbeitsblatt drucken</h2><button data-d="zu" aria-label="Schließen">${KREUZ}</button></div><div class="dw"><label><input type="checkbox" data-d="sw"${sw ? ' checked' : ''}> Schwarz-Weiß</label><label><input type="checkbox" data-d="loesung"${loesung ? ' checked' : ''}> Mit Lösung</label><button class="los" data-d="los">Drucken</button></div>${blatt(f, { sw, loesung })}`; };
+  const d = $('#druck'); let sw = false, loesung = false, tipps = false;
+  const zeig = () => { d.innerHTML = `<div class="dk"><h2>Arbeitsblatt drucken</h2><button data-d="zu" aria-label="Schließen">${KREUZ}</button></div><div class="dw"><label><input type="checkbox" data-d="sw"${sw ? ' checked' : ''}> Schwarz-Weiß</label><label><input type="checkbox" data-d="loesung"${loesung ? ' checked' : ''}> Mit Lösung</label><label><input type="checkbox" data-d="tipps"${tipps ? ' checked' : ''}> Mit Tippkarten</label><button class="los" data-d="los">Drucken</button></div>${blatt(f, { sw, loesung, zahlen: tipps })}${tipps ? tippblatt(f, sw) : ''}`; };
   d.onclick = (e) => { const t = e.target.closest('[data-d]')?.dataset.d; if (t == 'zu' || e.target == d) d.close(); if (t == 'los') print(); };
-  d.onchange = (e) => { const t = e.target.dataset.d; sw = $('[data-d="sw"]', d).checked; loesung = $('[data-d="loesung"]', d).checked; zeig(); $(`[data-d="${t}"]`, d).focus(); };
+  d.onchange = (e) => { const t = e.target.dataset.d; sw = $('[data-d="sw"]', d).checked; loesung = $('[data-d="loesung"]', d).checked; tipps = $('[data-d="tipps"]', d).checked; zeig(); $(`[data-d="${t}"]`, d).focus(); };
   zeig(); d.showModal();
 }
 
@@ -193,8 +281,9 @@ function teile() {
 $('#leiste').addEventListener('click', (e) => { if (e.target.closest('[data-teilen]')) teile(); });
 function zeige() {
   const f = jetzt(); window.LernplattformTeilen?.schliessen();
-  $('#leiste').innerHTML = (f ? `<a href="#">${PFEIL}Alle Fälle</a>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
-  if ($('#druck').open) $('#druck').close();
+  $('#leiste').innerHTML = (f ? `<a href="#">${PFEIL}<span>Alle Fälle</span></a><strong class="titel" aria-hidden="true">${f.titel}</strong>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
+  if ($('#druck').open) $('#druck').close(); if ($('#mehr')?.open) $('#mehr').close();
+  nachMale = null; document.body.classList.remove('app');
   f ? spiele(f) : uebersicht(); scrollTo(0, 0);
 }
 addEventListener('hashchange', zeige); addEventListener('storage', (e) => { if (e.key == SCHLUESSEL) { stand = lade(); zeige(); } });
