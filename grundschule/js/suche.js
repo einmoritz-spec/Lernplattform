@@ -17,6 +17,7 @@ window.Suche = (() => {
     sitz: '<rect x="4.5" y="9" width="15" height="6" rx="1.6"/><circle cx="8.6" cy="5.4" r="1.45"/><circle cx="15.4" cy="5.4" r="1.45"/><circle cx="8.6" cy="18.6" r="1.45"/><circle cx="15.4" cy="18.6" r="1.45"/>',
     verlauf: "M3 17l5-5 4 3 8-9M15 6h5v5",
     regler: '<path d="M4 7h10M4 17h6M18 7h2M14 17h6"/><circle cx="16" cy="7" r="2"/><circle cx="12" cy="17" r="2"/>', disk: "M5 3h11l3 3v15H5zM8 3v5h7V3M8 21v-7h8v7", wolke: "M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5M12 11v8M9 16l3 3 3-3", mond: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z", buch: "M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5", bild: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>', lesez: "M6 3h12v18l-6-4-6 4z",
+    korb: "M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3", teilen: '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>', hilfe: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
   };
   /* Bereiche in fester Reihenfolge; n = Treffer in „Alles“ */
   const BEREICHE = [["themen", "Themen", 6], ["auf", "Öffnen", 3], ["blaetter", "Meine Arbeitsblätter", 4], ["planung", "Meine Planungen", 4], ["zettel", "Zettel und Notizen", 4],
@@ -30,7 +31,8 @@ window.Suche = (() => {
     ["Merkliste", "#/merkliste", "lesez", "gemerkt"], ["Zettel", "#/zettel", "notiz", "notizen post-it"], ["Galerie", "#/galerie", "bild", "bilder fotos"], ["Referendariat", "#/referendariat", "buch", "seminar unterlagen prüfung formulare"],
     ["Einstellungen", "@#kFaecher", "regler", "bundesland länder lehrpläne fächer ausblenden ändern"], ["Lehrplan", "@#kLehrplan", "buch", "lehrpläne kompetenzen bildungsstandards perspektivrahmen mathe deutsch sachunterricht"],
     ["Wortschatz", "@#kFach", "buch", "fachwörter wörter wortkarten"], ["Zeitschriften", "#/zeitschriften", "buch", "hefte grundschulmagazin artikel"], ["Sichern & Laden", "@#kSichern", "disk", "backup datensicherung speichern sync synchronisieren übertragen"],
-    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Sudoku", "@#kSudoku", "sudoku", "rätsel knobeln logik spiel zahlenrätsel denksport"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
+    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Papierkorb", "@#kKorb", "korb", "gelöschtes zurückholen wiederherstellen"], ["Teilen", "@#kTeilen", "teilen", "link qr code weitergeben"],
+    ["Farbe", "@#kFarbe", "regler", "farben akzentfarbe darstellung"], ["Hintergrund", "@#kHintergrund", "bild", "verlauf foto startseite darstellung"], ["Hilfe", "@#kInfo", "hilfe", "info rundgang anleitung tastenkürzel tastatur quellen lizenz"], ["Sudoku", "@#kSudoku", "sudoku", "rätsel knobeln logik spiel zahlenrätsel denksport"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
 
   /* Füllwörter sind keine Pflicht („Einmaleins Arbeitsblatt“, „die Uhr“), „Klasse 2“ sortiert nur */
   const FUELL = new Set("ab arbeitsblatt arbeitsblaetter klasse kl und oder der die das den dem des ein eine zum zur zu fuer im in am an mit von auf".split(" "));

@@ -201,13 +201,13 @@
     else if (d < -10 && weg) { document.body.classList.remove("kopf-weg"); kopfHoehe(); }
   }, { passive: true });
 
-  /* ---------- Desktop-Schalter im Burger-Menü ---------- */
+  /* ---------- Desktop-Schalter in den Einstellungen ---------- */
   function desktopEintrag() {
-    const m = $("#gsMenue"); if (!m || $("#kDesktop") || !mobilGeraet()) return;
+    const m = $("#ewDarstellung"); if (!m || $("#kDesktop") || !mobilGeraet()) return;
     const b = document.createElement("button");
-    b.className = "gs-menue-eintrag"; b.id = "kDesktop";
-    b.innerHTML = `<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>Desktop-Ansicht<span class="m-schalter"><i></i></span>`;
-    (($("#kMDunkel") || $("#kHintergrund") || $("#kFarbe"))).after(b); /* Darstellungs-Gruppe: Farbe, Hintergrund, Dunkel, Desktop, Einstellungen */
+    b.className = "ew-knopf"; b.id = "kDesktop";
+    b.innerHTML = `<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg><span class="ew-kt"><b>Desktop-Ansicht</b><small>Große Ansicht auf diesem Gerät</small></span><span class="m-schalter"><i></i></span>`;
+    m.append(b);
     const malen = () => b.classList.toggle("an", desktop());
     malen();
     b.addEventListener("click", () => {

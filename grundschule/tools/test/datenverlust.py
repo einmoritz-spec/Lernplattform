@@ -92,7 +92,7 @@ with sync_playwright() as pw:
         oeffne(Y, "#/gestalten/planung/alle"); Y.wait_for_selector("[data-weg='a']")
         for _ in range(2): Y.evaluate("document.querySelector(\"[data-weg='a']\").click()"); Y.wait_for_timeout(500)
         pruefe("Stunde gelöscht und im Papierkorb", ls(Y, "gsp.planungen") == [] and korb(Y)[0]["name"] == "Stunde im Wald")
-        Y.click("#kMenue"); Y.click("#kKorb"); Y.click(".pk-holen"); Y.wait_for_timeout(300); Y.keyboard.press("Escape"); Y.wait_for_timeout(700)
+        Y.click("#kMenue"); Y.click("#kFaecher"); Y.click("#kKorb"); Y.click(".pk-holen"); Y.wait_for_timeout(300); Y.keyboard.press("Escape"); Y.wait_for_timeout(700)
         pruefe("Zurückgeholt samt Einheit", titel(Y) == ["Stunde im Wald"] and ls(Y, "gsp.einheiten")[0]["stunden"] == ["a"] and Y.locator("[data-weg='a']").count() == 1 and korb(Y) == [])
         for _ in range(2): Y.evaluate("document.querySelector(\"[data-weg='e']\").click()"); Y.wait_for_timeout(500)
         e0 = ls(Y, "gsp.planungen")[0]["einheit"]; Y.evaluate("Papierkorb.liste().then(l => Papierkorb.zurueck(l[0].id))"); Y.wait_for_timeout(500)
