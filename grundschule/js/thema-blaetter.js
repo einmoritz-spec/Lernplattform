@@ -36,10 +36,13 @@
     try { await kern(); } catch (e) { console.error(e); return; }
     await vorschau(raster, l);
   }
-  function zeichne(raster, l) {
-    raster.innerHTML = l.map((x, i) => `
+  /* Eine Karte; i: Nummer in der Liste der Seite, unten: Zeile unter dem Namen. Auch in der Übersicht (js/blaetter-uebersicht.js) */
+  const herkunft = x => x.von.startsWith("ab:") ? `<p>${esc(x.kurz)}</p>` : `<a href="#/gestalten/planung/beispiele/${esc(x.von)}" data-tip="Beispielstunde ansehen">${esc(x.kurz)}</a>`;
+  const karte = (x, i, unten = herkunft(x)) => `
       <article class="tb-blatt" data-i="${i}" data-mzkarte="${esc(x.key)}"><button class="tb-bild" aria-label="${esc(x.name)} groß zeigen"></button>
-        ${x.wo ? `<small>${esc(x.wo)}</small>` : ""}<b>${esc(x.name)}</b>${niveau(x.st)}${x.von.startsWith("ab:") ? `<p>${esc(x.kurz)}</p>` : `<a href="#/gestalten/planung/beispiele/${esc(x.von)}" data-tip="Beispielstunde ansehen">${esc(x.kurz)}</a>`}${Merk.knopf(x.key)}</article>`).join("");
+        ${x.wo ? `<small>${esc(x.wo)}</small>` : ""}<b>${esc(x.name)}</b>${niveau(x.st)}${unten}${Merk.knopf(x.key)}</article>`;
+  function zeichne(raster, l) {
+    raster.innerHTML = l.map((x, i) => karte(x, i)).join("");
     raster.onclick = e => {
       const el = e.target.closest(".tb-blatt"); if (!el || e.target.closest("a")) return;
       oeffne(l[+el.dataset.i]).catch(console.error);
@@ -49,19 +52,21 @@
   async function vorschau(raster, l) {
     for (const [i, x] of l.entries()) {
       if (!raster.isConnected) return;
-      try {
-        const { d } = await doc(x); await AB.sprachenBereit?.(d);
-        const s = Beispielstunden.seiten(d, "tb" + x.key.replace(/\W/g, "_")), bild = raster.querySelector(`[data-i="${i}"] .tb-bild`); if (!bild || !s.length) continue;
-        bild.innerHTML = s[0] + (s.length > 1 ? `<span class="tb-n">${s.length} Seiten</span>` : "");
-      } catch (e) { console.error(e); }
+      try { const el = raster.querySelector(`[data-i="${i}"] .tb-bild`); if (el) await bild(el, x); } catch (e) { console.error(e); }
       await new Promise(f => setTimeout(f));
     }
   }
   const doc = async x => { const b = await Beispielstunden.holen(x.von), y = b.blaetter.find(z => z.id === x.id); return { b, y, d: Beispielstunden.blattDoc(y) }; };
+  /* erste Seite als Bild in den Knopf (der Arbeitsblatt-Kern muss geladen sein) */
+  async function bild(el, x) {
+    const { d } = await doc(x); await AB.sprachenBereit?.(d);
+    const s = Beispielstunden.seiten(d, "tb" + x.key.replace(/\W/g, "_")); if (!s.length) return;
+    el.innerHTML = s[0] + (s.length > 1 ? `<span class="tb-n">${s.length} Seiten</span>` : "");
+  }
   /* Blatt groß zeigen; die Kopie zum Bearbeiten kommt in einen Ordner mit dem Namen des Themas */
   async function oeffne(x) {
     const { b, y, d } = await doc(x), thema = b.thema || x.von.replace(/^ab:/, "");
     await Beispielstunden.zeigeBlatt(d, x.name, async () => { const m = await Beispielstunden.blaetterAnlegen({ ...b, blaetter: [y] }, window.Portal.themaTitel(thema)); location.hash = "#/arbeitsblatt/" + m.get(y.id).id; }, "Bearbeiten und drucken", x.key);
   }
-  window.ThemaBlaetter = { zeige, karten, oeffne, eintrag, verzeichnis };
+  window.ThemaBlaetter = { zeige, karten, karte, bild, oeffne, eintrag, verzeichnis };
 })();

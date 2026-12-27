@@ -6000,14 +6000,14 @@ function dateiZeigen(seite) {
   if (handy && seite !== "menue") {
     box.innerHTML = `<div class="ab-datei-leiste"><button data-dseite="menue" aria-label="Zurück">${IC.links}</button><b>${TITEL[seite] || ""}</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div><div class="ab-datei-inhalt" id="abDateiInhalt"></div>`;
   } else box.innerHTML = `<nav class="ab-datei-nav">${handy ? `<div class="ab-datei-leiste"><span></span><b>Datei</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div>` : `<button class="ab-datei-zurueck" data-daktion="zu">${IC.links}Zurück</button>`}
-    ${p("blaetter", IC.ordner, "Meine Blätter")}${p("bausteine", IC.kategorie, "Bausteine")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
+    ${p("blaetter", IC.ordner, "Meine Blätter")}${geteilt || document.body.matches(".nur-ab, .nur-planung") ? "" : ak("fertige", IC.vorlage, "Fertige Blätter")}${p("bausteine", IC.kategorie, "Bausteine")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
     ${ak("laden", IC.laden, "Datei laden")}${ak("sichern", IC.sichern, "Als Datei sichern")}${ak("teilen", IC.teilen, "Link teilen")}${ak("vorlage", IC.vorlage, "Als Vorlage speichern")}<span class="ab-datei-trenn"></span>
     ${p("export", IC.pdf, "Exportieren")}${p("drucken", IC.druck, "Drucken")}</nav>${handy ? "" : `<div class="ab-datei-inhalt" id="abDateiInhalt"></div>`}`;
   box.onclick = e => {
     const b = e.target.closest("[data-dseite], [data-daktion]"); if (!b) return;
     if (b.dataset.dseite) return dateiZeigen(b.dataset.dseite);
     const a = b.dataset.daktion;
-    if (a === "zu") dateiZu(); else if (a === "laden") laden(); else if (a === "sichern") sichern(); else if (a === "teilen") teilen(); else if (a === "vorlage") blattAlsVorlage().then(() => { if (dateiSeite === "neu") dateiZeigen("neu"); });
+    if (a === "zu") dateiZu(); else if (a === "fertige") location.hash = "#/blaetter"; else if (a === "laden") laden(); else if (a === "sichern") sichern(); else if (a === "teilen") teilen(); else if (a === "vorlage") blattAlsVorlage().then(() => { if (dateiSeite === "neu") dateiZeigen("neu"); });
   };
   const inh = $("#abDateiInhalt"); if (!inh) return;
   if (seite === "blaetter") browserIn(inh);
