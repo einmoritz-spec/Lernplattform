@@ -122,9 +122,6 @@ body.kl-pop-offen{overflow:hidden}
 .kl-box-fuss details[open] summary::after{transform:rotate(90deg)}
 .kl-box-fuss details ul{margin:8px 0 0;padding-left:18px;color:var(--grau);font-size:13px;line-height:1.5;max-width:70ch}
 
-/* Merkliste */
-.kl-merk{margin-top:30px}
-.kl-merk .kl-karten{margin-top:8px}
 
 /* ---------- Tablet / Handy ---------- */
 @media (max-width:980px){

@@ -444,7 +444,7 @@ async function zeigeThema(fach, id) {
   }
   { const box = $("#themaBeispiel"); if (box) Promise.all([cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]).then(() => Beispielstunden.themenKarte(box, key)).catch(() => box.closest(".abschnitt")?.remove()); }
   { const box = $("#themaBlaetter"); if (box) ersteSicht(box).then(() => Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]))
-    .then(() => box.isConnected && ThemaBlaetter.zeige(box, { key, titel: t.titel, klassen: Z.klassen, kern: blattKern })).catch(e => { console.error(e); box.closest(".abschnitt")?.remove(); }); }
+    .then(() => box.isConnected && ThemaBlaetter.zeige(box, { key, klassen: Z.klassen, kern: blattKern })).catch(e => { console.error(e); box.closest(".abschnitt")?.remove(); }); }
   { const box = $("#themaDruck"); if (box) Druckmaterial.einbau(box, druckOrt); }
   vorschlaegeZeigen(t, key);
   if ($("#themaHefte")) {
@@ -1335,20 +1335,9 @@ function literaturBinden() {
 }
 
 /* ---------- Merkliste, Arbeitsblatt, Galerie ---------- */
-async function zeigeMerkliste() {
+function zeigeMerkliste() {
   kopf(""); unterleiste("");
-  const ts = Z.merk.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean);
-  const klKeys = Z.merk.filter(k => k.startsWith("kl:"));
-  let klHtml = "", kl = null;
-  if (klKeys.length) {
-    const da = nochDa();
-    try { await klassenlebenVorbereiten(); kl = await klassenleben(); } catch { }
-    if (!da()) return;
-    const es = kl ? klKeys.map(k => kl.eintraege.find(e => "kl:" + e.id === k)).filter(Boolean) : [];
-    if (es.length) klHtml = `<section class="kl-merk"><h3 class="gs-gruppe">Klassenleben</h3><div class="kl-karten">${es.map(e => {
-      const kat = kl.kategorien.find(k => k.id === e.kategorie); return KLeben.karte(e, e.kategorie).replace('class="kl-k', `style="--kl:${kat?.farbe}" class="kl-k`); }).join("")}</div></section>`;
-  }
-  haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : ""}${klHtml}${!ts.length && !klHtml ? `<div class="leer">Noch nichts gemerkt.</div>` : ""}</div>`;
+  return Merk.seite(haupt(), { Z, klassenleben, klBereit: klassenlebenVorbereiten, karte, kern: blattKern, da: nochDa() });
 }
 /* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
@@ -2277,9 +2266,10 @@ function zsKlassenleben(katId) {
   }
   return out;
 }
-window.Portal = { ladeSkript, themaBilder, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
-  /* Klassenleben-Einträge auf der Merkliste („kl:<id>“) */
+window.Portal = { ladeSkript, cssLaden, themaBilder, zuReiter, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
+  /* Merkliste: Schlüssel und Lesezeichen in js/merkliste.js */
   merkListe: () => Z.merk,
+  themaTitel: key => Z.index.find(t => themaKey(t) === key)?.titel || "",
   merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },
   /* für die Fachwahl am Handy (js/mobil.js) */
   faecher: () => { const akt = document.body.dataset.fach || "";

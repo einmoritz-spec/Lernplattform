@@ -12,37 +12,56 @@
   const niveau = s => STUFE[s] ? `<span class="tb-stufe">${STUFE[s]}</span>`
     : s ? `<span class="tb-sterne" title="Aufgaben auf ${s.length === 1 ? "einem Niveau" : s.length + " Niveaus"}" aria-label="Niveau ${[...s].join(", ")}">${[...s].map(n => "★".repeat(+n)).join(" ")}</span>` : "";
 
-  /* box: Platz auf der Seite; t: Thema { titel }, key „fach/id“, klassen: gewählte Klassen (Set, leer = alle), kern: lädt den Arbeitsblatt-Kern */
-  async function zeige(box, { key, titel, klassen, kern }) {
+  /* Zeile aus dem Verzeichnis; key: Schlüssel für die Merkliste */
+  const eintrag = ([klasse, name, von, id, st, kurz]) => ({ key: `bl:${von}|${id}`, klasse, name, von, id, st, kurz });
+
+  /* box: Platz auf der Seite; key „fach/id“, klassen: gewählte Klassen (Set, leer = alle), kern: lädt den Arbeitsblatt-Kern */
+  async function zeige(box, { key, klassen, kern }) {
     const alle = (await verzeichnis())[key] || [];
     if (!box.isConnected) return;
     if (!alle.length) { box.closest(".abschnitt")?.remove(); return; }
-    const l = alle.map(([klasse, name, von, id, st, kurz], i) => ({ i, klasse, name, von, id, st, kurz })).filter(x => !klassen.size || klassen.has(+x.klasse));
+    const l = alle.map(eintrag).filter(x => !klassen.size || klassen.has(+x.klasse));
     if (!l.length) { box.innerHTML = `<p class="tb-leer">Für die gewählte Klasse gibt es hier kein Blatt.</p>`; return; }
     const gruppen = Object.groupBy ? Object.groupBy(l, x => x.klasse) : l.reduce((a, x) => ((a[x.klasse] ||= []).push(x), a), {});
-    box.innerHTML = Object.keys(gruppen).sort().map(k => `<section class="tb-g"><h3>Klasse ${esc(k)}</h3><div class="tb-raster">${gruppen[k].map(x => `
-      <article class="tb-blatt" data-i="${x.i}"><button class="tb-bild" aria-label="${esc(x.name)} groß zeigen"></button>
-        <b>${esc(x.name)}</b>${niveau(x.st)}${x.von.startsWith("ab:") ? `<p>${esc(x.kurz)}</p>` : `<a href="#/gestalten/planung/beispiele/${esc(x.von)}" data-tip="Beispielstunde ansehen">${esc(x.kurz)}</a>`}</article>`).join("")}</div></section>`).join("");
-    const doc = async x => { const b = await Beispielstunden.holen(x.von), y = b.blaetter.find(z => z.id === x.id); return { b, y, d: Beispielstunden.blattDoc(y) }; };
-    box.onclick = async e => {
-      const el = e.target.closest(".tb-blatt"); if (!el || e.target.closest("a")) return;
-      const x = l.find(q => q.i === +el.dataset.i);
-      try {
-        const { b, y, d } = await doc(x);
-        await Beispielstunden.zeigeBlatt(d, x.name, async () => { const m = await Beispielstunden.blaetterAnlegen({ ...b, blaetter: [y] }, titel); location.hash = "#/arbeitsblatt/" + m.get(y.id).id; }, "Bearbeiten und drucken");
-      } catch (err) { console.error(err); }
-    };
-    /* Vorschaubilder nacheinander, damit die Seite bedienbar bleibt */
+    box.innerHTML = Object.keys(gruppen).sort().map(k => `<section class="tb-g"><h3>Klasse ${esc(k)}</h3><div class="tb-raster" data-k="${esc(k)}"></div></section>`).join("");
+    const raster = Object.keys(gruppen).sort().map(k => [box.querySelector(`[data-k="${k}"]`), gruppen[k]]);
+    raster.forEach(([r, xs]) => zeichne(r, xs));
     try { await kern(); } catch (e) { console.error(e); return; }
-    for (const x of l) {
-      if (!box.isConnected) return;
+    for (const [r, xs] of raster) await vorschau(r, xs);
+  }
+
+  /* Karten für beliebige Blätter (auch Merkliste); x.wo: Zeile über dem Namen, wenn die Klasse nicht schon darüber steht */
+  async function karten(raster, l, kern) {
+    zeichne(raster, l);
+    try { await kern(); } catch (e) { console.error(e); return; }
+    await vorschau(raster, l);
+  }
+  function zeichne(raster, l) {
+    raster.innerHTML = l.map((x, i) => `
+      <article class="tb-blatt" data-i="${i}" data-mzkarte="${esc(x.key)}"><button class="tb-bild" aria-label="${esc(x.name)} groß zeigen"></button>
+        ${x.wo ? `<small>${esc(x.wo)}</small>` : ""}<b>${esc(x.name)}</b>${niveau(x.st)}${x.von.startsWith("ab:") ? `<p>${esc(x.kurz)}</p>` : `<a href="#/gestalten/planung/beispiele/${esc(x.von)}" data-tip="Beispielstunde ansehen">${esc(x.kurz)}</a>`}${Merk.knopf(x.key)}</article>`).join("");
+    raster.onclick = e => {
+      const el = e.target.closest(".tb-blatt"); if (!el || e.target.closest("a")) return;
+      oeffne(l[+el.dataset.i]).catch(console.error);
+    };
+  }
+  /* Vorschaubilder nacheinander, damit die Seite bedienbar bleibt */
+  async function vorschau(raster, l) {
+    for (const [i, x] of l.entries()) {
+      if (!raster.isConnected) return;
       try {
         const { d } = await doc(x); await AB.sprachenBereit?.(d);
-        const s = Beispielstunden.seiten(d, "tb" + x.i), bild = box.querySelector(`[data-i="${x.i}"] .tb-bild`); if (!bild || !s.length) continue;
+        const s = Beispielstunden.seiten(d, "tb" + x.key.replace(/\W/g, "_")), bild = raster.querySelector(`[data-i="${i}"] .tb-bild`); if (!bild || !s.length) continue;
         bild.innerHTML = s[0] + (s.length > 1 ? `<span class="tb-n">${s.length} Seiten</span>` : "");
       } catch (e) { console.error(e); }
       await new Promise(f => setTimeout(f));
     }
   }
-  window.ThemaBlaetter = { zeige, verzeichnis };
+  const doc = async x => { const b = await Beispielstunden.holen(x.von), y = b.blaetter.find(z => z.id === x.id); return { b, y, d: Beispielstunden.blattDoc(y) }; };
+  /* Blatt groß zeigen; die Kopie zum Bearbeiten kommt in einen Ordner mit dem Namen des Themas */
+  async function oeffne(x) {
+    const { b, y, d } = await doc(x), thema = b.thema || x.von.replace(/^ab:/, "");
+    await Beispielstunden.zeigeBlatt(d, x.name, async () => { const m = await Beispielstunden.blaetterAnlegen({ ...b, blaetter: [y] }, window.Portal.themaTitel(thema)); location.hash = "#/arbeitsblatt/" + m.get(y.id).id; }, "Bearbeiten und drucken", x.key);
+  }
+  window.ThemaBlaetter = { zeige, karten, oeffne, eintrag, verzeichnis };
 })();
