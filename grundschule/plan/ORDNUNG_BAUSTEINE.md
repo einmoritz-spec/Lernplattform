@@ -103,3 +103,13 @@ Eigener Baustein `wuerfelmaterial` statt einer Einstellung bei `stellenwert`: Do
 
 Kein eigener Baustein, sondern eine Einstellung der Stellenwerttafel: `form: "karten"` zeichnet je Zahl ein Kärtchen zum Ausschneiden mit kleiner Tafel und Schreiblinie. Bis T passen drei nebeneinander, ab ZT zwei.
 `leer: true` lässt die Kärtchen leer, eigene Zahlen gehen vor. Neu bei den Stellen ist „bis M“ (`MHTZTTHZE`), auch für die normale Tafel. Ohne `form` bleibt alles wie vorher.
+
+## Sudoku (27.12.2026)
+
+Ein Eintrag `sudoku` (`js/blatt/bausteine-sudoku.js`), alle Fassungen sind Einstellungen: lösen, Fehler finden, selbst erfinden; Zahlen, Formen, Farben, Bilder oder ein Lösungswort. Er steht unter Mathe, „Zahlen“, und über `ZUSATZ` auch unter „Rätsel“.
+
+- **Schwierigkeit = nötiges Vorgehen**, nicht nur die Zahl der Vorgaben. Leicht: In einer Zeile, einer Spalte oder einem Block fehlt nur noch ein Feld. Mittel: In einem Block gibt es für eine Zahl nur einen Platz. Knifflig: Zeile, Spalte und Block zusammen betrachten. Ein 4×4 braucht das letzte Vorgehen nie, dort heißt knifflig: sehr wenige Vorgaben, und kein Feld steht sofort fest.
+- Jedes erzeugte Rätsel geht genau so auf, ohne Raten, und hat deshalb genau eine Lösung. Vorgaben im Mittel (leicht, mittel, knifflig): 4×4 9, 6, 4; 6×6 24, 14, 10; 9×9 42, 34, 27.
+- Ein Klick auf ein Feld gibt es vor oder leert es, aber nur, solange das Rätsel eindeutig bleibt. Eigene Rätsel meldet der Editor, wenn sie keine oder mehrere Lösungen haben.
+- 9×9 gibt es nur mit Zahlen: Neun Bilder wären zu klein. Voreinstellung nach Klasse: 1 und 2 mit 4×4 und Regel als Bild, 3 und 4 mit 6×6.
+- Test: `tools/test/sudoku_test.js`.

@@ -57,7 +57,7 @@ const SPEZIAL = {
   "mathe/sachaufgaben": [["sachaufgabe", { modus: "loesen" }], ["sachaufgabe", { modus: "frage" }, "Frage finden"], ["sachaufgabe", { modus: "zuviel" }, "Überflüssiges streichen"]],
   "mathe/daten-diagramme": [["daten", { modus: "strichliste" }], ["daten", { modus: "diagramm" }, "Diagramm zeichnen"], ["daten", { modus: "lesen" }, "Diagramm lesen"]],
   "mathe/zufall": [["zufall", { modus: "saeckchen" }], ["zufall", { modus: "rad" }, "Glücksrad"], ["zufall", { modus: "wuerfeln" }, "Würfelexperiment"]],
-  "mathe/kombinatorik": [["sachaufgabe", { modus: "loesen" }], ["futoshiki", {}, "Knobeln mit größer und kleiner"]],
+  "mathe/kombinatorik": [["sachaufgabe", { modus: "loesen" }], ["futoshiki", {}, "Knobeln mit größer und kleiner"], ["sudoku", {}, "Sudoku"]],
   "mathe/wuerfelgebaeude": [["wuerfelbau", { modus: "bauplan" }], ["wuerfelbau", { modus: "zaehlen" }, "Würfel zählen"]],
   "mathe/muster-folgen": [["muster", { modus: "formen" }], ["muster", { modus: "zahlen" }, "Zahlenfolgen"], ["muster", { modus: "wachsend" }, "Wachsende Muster"]],
   "mathe/symmetrie": [["punktfeld", { achse: "senkrecht", modus: "spiegeln" }], ["punktfeld", { achse: "senkrecht", modus: "finden" }, "Achse finden"], ...(AB.SYMMETRIE ? [["symgeo", {}], ["symburg", {}], ["symband", {}]] : [])],

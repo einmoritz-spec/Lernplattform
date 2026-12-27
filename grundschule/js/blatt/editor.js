@@ -1882,7 +1882,7 @@ const UNTER = {
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
-    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "wuerfelmaterial", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "roemisch"]],
+    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "wuerfelmaterial", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "sudoku", "roemisch"]],
     ["Rechnen", ["paeckchen", "einmaleins", "rechenstrich", "rechentabelle", "schriftlich", "rechenwege", "ueberschlag"]],
     ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "malbus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
@@ -1938,7 +1938,7 @@ const LERNBEREICHE = {
 };
 /* Bausteine, die zusätzlich in einem anderen Fach stehen (z. B. Nachspuren aus „Gestalten“ unter Deutsch, Schreibmotorik) */
 const ZUSATZ = {
-  deutsch: [["Lesen und Schreiben lernen", { typ: "linien", vor: JSON.stringify({ modus: "nachspuren", z: 6, text: "Ich lerne schreiben." }), name: "Nachspuren", such: "nachspuren schreibmotorik schreiben lernen schrift" }]],
+  deutsch: [["Lesen und Schreiben lernen", { typ: "linien", vor: JSON.stringify({ modus: "nachspuren", z: 6, text: "Ich lerne schreiben." }), name: "Nachspuren", such: "nachspuren schreibmotorik schreiben lernen schrift" }]],  quiz: [["", { typ: "sudoku", vor: "{}", name: "Sudoku", such: "sudoku zahlenrätsel bilder logik knobeln" }]],
 };
 const lbVon = (fach, name) => !["th", "alle"].includes(lsGet("land", "alle")) ? "" : (LERNBEREICHE[fach] || []).find(l => l[1].includes(name))?.[0] || "";
 const itName = it => it.r ? it.r.name : it.d?.name || "";
@@ -4036,7 +4036,7 @@ function zoneOeffnen(id, zi, pt) {
   else if (f.z.t === "feld") feldFokus(f.z.k, true);   // nur zeigen, nicht hineinschreiben – Entf löscht dann den Baustein
   else if (f.z.t === "nr") nrPop(pt);
   else if (f.z.t === "wahl" || f.z.t === "zahl") zonenPop(id, zi, f.z);
-  else if (f.z.t === "klick" || f.z.t === "weg") { merken(); f.z.klick(b); geaendert(true); }
+  else if (f.z.t === "klick" || f.z.t === "weg") { merken(); const t = f.z.klick(b); geaendert(true); if (typeof t === "string") meldung(t); }
   else if (f.z.t === "umschalt") { merken(); const l = new Set(b[f.z.k] || []); l.has(f.z.v) ? l.delete(f.z.v) : l.add(f.z.v); b[f.z.k] = [...l]; geaendert(true); }
 }
 /* Klick auf eine Angabe direkt auf dem Blatt (z. B. Reiter einer Stationskarte): kleines Menü bzw. Zahl zum Ändern.
@@ -5669,6 +5669,7 @@ function binden() {
         if (erst) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
         // Handy (neue Bedienung): der erste Tipp wählt nur aus und zoomt – bearbeitet wird beim zweiten, dann trifft man auch
         if (erst && tn() && istHandy()) return;
+        if (erst && z?.zweit) return;   // Felder, die ein Klick ändert (Sudoku): der erste Klick wählt nur den Baustein aus
         // Textzonen (Anweisung, Texte) zuerst, sonst das angeklickte Wort bzw. die Zahl direkt bearbeiten
         if (z && z.t !== "feld") { textZiel = { id, zone: zi }; zoneOeffnen(id, zi, pt); return; }
         if (tr && selbstWahl && selbstWahl.id === id && tr.info.meta?.z) {

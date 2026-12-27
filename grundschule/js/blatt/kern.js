@@ -407,7 +407,7 @@ const txMeta = m => { if (TX) TX.meta = m; };
 const txN = () => TX ? TX.n : 0;
 // Zahlen, die zusammenhängen oder aus einem Muster kommen, dürfen nicht einzeln geändert werden
 const ZUSAMMEN = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "zauberdreieck", "zauberquadrat", "rechenquadrat", "malplushaus", "malbus", "zahlenkette", "rechenschlange", "zahlengitter", "rechentabelle", "hundertertafel", "stellenwert", "wuerfelmaterial", "schriftlich", "ziffernkarten", "werbinich", "zahlenstrahl", "rechenstrich", "zwanzigerfeld", "geld", "uhr", "groessen", "sachaufgabe", "daten"]);
-const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau"]);
+const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau", "sudoku"]);
 function sperrGrund(T, t) {
   const b = T.b, def = T.def; if (!def?.gen || T.meta?.frei) return "";
   const s = String(t).trim(); if (!s) return "";
