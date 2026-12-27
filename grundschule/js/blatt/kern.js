@@ -78,7 +78,8 @@ function spaetFuer(doc) {
    Ein Fehlschlag wird nicht gemerkt, beim nächsten Öffnen wird wieder geladen. */
 const artDaten = new Map();
 let artP = null;
-const artenLaden = () => artP ||= fetch("daten/arten/tpw.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+const artenHolen = () => { const v = window.ABVorab; window.ABVorab = null; return v || fetch("daten/arten/tpw.json"); };   // app.js holt sie beim direkten Öffnen schon vorab
+const artenLaden = () => artP ||= artenHolen().then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(j => { for (const a of j.arten) artDaten.set(a.id, a); window.AB?.cacheLeeren?.(); })
   .catch(e => { artP = null; console.warn("Artdaten", e); });
 let basisDa = null;

@@ -32,15 +32,15 @@ const server = mitCode => new Promise(r => { const s = http.createServer((q, a) 
       await p.fill(".dm-such input", D[0].titel); ok("Suche grenzt ein", await p.locator(".dm-seite .dm-karte").count() === 1); await p.fill(".dm-such input", "");
       await p.click('[data-f="klasse"][data-w="1"]'); ok("Klasse filtert", await p.locator(".dm-seite .dm-karte").count() === D.filter(m => +m.klassen.split("–")[0] <= 1).length);
       await p.click('[data-f="klasse"][data-w="1"]');
-      const m = D.find(x => x.karten?.length && !x.gesperrt); await p.click(`[data-dm="${m.id}"]`); await p.waitForSelector(".dm-box"); await bild(p, "druckfenster");
+      const m = D.find(x => x.karten?.length && !x.gesperrt); await p.click(`[data-druckmaterial="${m.id}"]`); await p.waitForSelector(".dm-box"); await bild(p, "druckfenster");
       const n = new Set(m.teile.filter(t => t[2] !== 0).flatMap(t => t[1])).size, kn = p.locator('[data-a="druck"]');
       ok("Vorauswahl", (await kn.innerText()).trim() === `${n} ${n === 1 ? "Blatt" : "Blätter"} drucken`, await kn.innerText());
       await p.click('[data-o="pro"][data-w="4"]'); ok("4 auf ein Blatt", (await kn.innerText()).trim().startsWith(String(Math.ceil(n / 4)) + " "), await kn.innerText());
       await p.locator(".dm-gross").first().click(); await p.waitForSelector("#pdfLeser canvas"); await p.keyboard.press("Escape"); await p.waitForSelector("#pdfLeser", { state: "detached" });
       ok("Esc im Leser lässt das Druckfenster offen", await p.locator(".dm-box").count() === 1);
       await p.keyboard.press("Escape"); await p.waitForSelector(".dm-box", { state: "detached" }); await p.waitForTimeout(300); ok("Esc schließt, Seite bleibt", /ausdrucken/.test(p.url()));
-      await p.click(`[data-dm="${m.id}"]`); await p.waitForSelector(".dm-box"); await p.goBack(); await p.waitForSelector(".dm-box", { state: "detached" }); ok("Zurück schließt, Seite bleibt", /ausdrucken/.test(p.url()));
-      await p.click(`[data-dm="${m.id}"]`); await p.click('[data-a="tafel"]'); await p.waitForSelector(".kw-ka canvas"); await bild(p, "tafel");
+      await p.click(`[data-druckmaterial="${m.id}"]`); await p.waitForSelector(".dm-box"); await p.goBack(); await p.waitForSelector(".dm-box", { state: "detached" }); ok("Zurück schließt, Seite bleibt", /ausdrucken/.test(p.url()));
+      await p.click(`[data-druckmaterial="${m.id}"]`); await p.click('[data-a="tafel"]'); await p.waitForSelector(".kw-ka canvas"); await bild(p, "tafel");
       const z = () => p.locator(".kw-ka-zahl").innerText(); ok("Tafel beginnt vorn", await z() === `1 von ${m.karten.length}`, await z());
       await p.keyboard.press("ArrowRight"); ok("nächste Karte", await z() === `2 von ${m.karten.length}`, await z());
       await p.click('[data-t="alle"]'); ok("alle Karten", await p.locator(".kw-ka-alle button").count() === m.karten.length); await bild(p, "tafel-alle");
