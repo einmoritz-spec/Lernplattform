@@ -25,7 +25,7 @@ window.Druckmaterial = (() => {
   /* ---------- Karten ---------- */
   function karte(m) {
     const s = m.teile[0][1][0], n = alleSeiten(m).length;
-    return `<button type="button" class="dm-karte" data-dm="${esc(m.id)}"><span class="dm-bild"><img src="${bild(m, s)}" alt="" loading="lazy" width="${m.mass[s][0]}" height="${m.mass[s][1]}"></span>
+    return `<button type="button" class="dm-karte" data-druckmaterial="${esc(m.id)}"><span class="dm-bild"><img src="${bild(m, s)}" alt="" loading="lazy" width="${m.mass[s][0]}" height="${m.mass[s][1]}"></span>
       <b>${esc(m.titel)}</b><small>${esc(m.art)} · Klasse ${esc(m.klassen)} · ${zahl(n, "Seite", "Seiten")}</small></button>`;
   }
   async function einbau(box, ort) {
@@ -35,7 +35,7 @@ window.Druckmaterial = (() => {
     const n = box.querySelector("[data-dm-n]"); if (n) n.textContent = l.length;
     return l.length;
   }
-  document.addEventListener("click", e => { const k = e.target.closest?.("[data-dm]"); if (!k) return; e.preventDefault(); e.stopPropagation(); oeffnen(k.dataset.dm); }, true);
+  document.addEventListener("click", e => { const k = e.target.closest?.("[data-druckmaterial]"); if (!k) return; e.preventDefault(); e.stopPropagation(); oeffnen(k.dataset.druckmaterial); }, true);
 
   /* ---------- Übersicht ---------- */
   const F = { q: "", fach: "", klasse: 0, art: "" };

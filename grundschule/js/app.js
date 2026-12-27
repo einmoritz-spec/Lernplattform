@@ -128,7 +128,9 @@ function zaehler() {
 /* ---------- Laden ---------- */
 async function laden() {
   await window.Hefte?.bereit;   // freigeschaltete Zeitschrifteninhalte: erst laden, wenn der Service Worker sie liefern kann
-  const [idx, lp] = await Promise.all([fetch("daten/index.json").then(r => r.json()), fetch("daten/lehrplaene.json").then(r => r.json())]);
+  /* alles gleichzeitig holen statt nacheinander: spart je Datei einen Weg zum Server */
+  const hol = (u, leer) => fetch(u).then(r => r.ok ? r.json() : Promise.reject(new Error(u))).catch(e => { if (leer === undefined) throw e; return leer; }), frei = window.Hefte?.frei();
+  const [idx, lp, mat, lit, eigene, hefte] = await Promise.all([hol("daten/index.json"), hol("daten/lehrplaene.json"), hol("daten/material.json", {}), hol("daten/literatur.json", []), frei ? hol("buecher/liste.json", []) : [], hol("daten/zeitschriften.json", [])]);
   Z.index = idx; Z.lp = lp;
   for (const land in lp) for (const key in lp[land]) {
     const plan = lp[land][key], fach = key.split("~")[0];
@@ -137,18 +139,17 @@ async function laden() {
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ").replace(/\*/g, "") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
-  try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
-  try { Z.lit = await fetch("daten/literatur.json").then(r => r.json()); } catch { Z.lit = []; }
+  Z.mat = mat; Z.lit = lit;
   /* Eigene Literatur liegt nur im geschützten Repo: Liste und PDFs gibt es erst mit Code */
-  if (window.Hefte?.frei()) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
+  if (frei) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
     const da = new Set(Z.lit.flatMap(b => b.teile ? b.teile.map(x => x.pdf) : [b.pdf]));
-    Z.lit.push(...(await fetch("buecher/liste.json").then(r => r.ok ? r.json() : [])).filter(b => !da.has(b.pdf)));
+    Z.lit.push(...eigene.filter(b => !da.has(b.pdf)));
   } catch { }
   else {   // ohne Code bleibt „S.“ eine reine Angabe
     const zu = Z.lit.filter(nurMitCode).map(b => `[data-buch^="${b.id}|"]`).join(",");
     if (zu) document.head.insertAdjacentHTML("beforeend", `<style>:is(.quelle,.im-buch,.kl-s):is(${zu}){cursor:default;text-decoration:none!important}</style>`);
   }
-  try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
+  Z.hefte = hefte;
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
   /* Fach-Extrabereich „Fachdidaktik“: Beiträge eines Fachs ohne einzelnes Thema (Ziel fd:<fach> oder Fachzeitschrift ohne Fachthema) */
   Z.zsFach = {};
@@ -1399,14 +1400,21 @@ function ladeSkript(src) {
   /* immer beim Server nachfragen, damit nie alte und neue Dateien gemischt werden (Browser-Zwischenspeicher); Ausführung bleibt in Reihenfolge */
   /* erst wenn die Freischaltung steht (gemeinsam/hefte.js), sonst kommen die leeren öffentlichen Fassungen, z. B. ohne Stationen */
   const hol = Promise.resolve(window.Hefte?.bereit).catch(() => { }).then(() => fetch(src, { cache: "no-cache" })).then(r => { if (!r.ok) throw new Error(src); return r.blob(); }).catch(() => null);
-  const p = skriptKette = skriptKette.then(() => hol).then(bl => new Promise((ok, fehl) => {
-    const u = bl ? URL.createObjectURL(new Blob([bl], { type: "text/javascript" })) : src, el = document.createElement("script");
-    el.src = u; el.async = false;
-    el.onload = () => { if (bl) URL.revokeObjectURL(u); ok(); };
-    el.onerror = () => { if (bl) URL.revokeObjectURL(u); el.remove(); delete geladen[src]; fehl(new Error(src)); };
-    document.head.appendChild(el);
-  }));
-  p.catch(() => { skriptKette = Promise.resolve(); });
+  /* async = false: Der Browser führt in der Reihenfolge des Einhängens aus. Die Kette wartet darum nur, bis eine Datei da ist und eingehängt wurde,
+     nicht bis sie gelaufen ist (bei 160 Dateien am Handy sonst spürbar). Fehlt eine Datei, bricht die Kette ab und alles Weitere lässt sich neu laden. */
+  let fertig;
+  const kette = skriptKette = skriptKette.then(() => hol).then(bl => {
+    fertig = new Promise((ok, fehl) => {
+      const u = bl ? URL.createObjectURL(new Blob([bl], { type: "text/javascript" })) : src, el = document.createElement("script");
+      el.src = u; el.async = false;
+      el.onload = () => { if (bl) URL.revokeObjectURL(u); ok(); };
+      el.onerror = () => { if (bl) URL.revokeObjectURL(u); el.remove(); fehl(new Error(src)); };
+      document.head.appendChild(el);
+    });
+    return bl ? undefined : fertig;
+  });
+  const p = kette.then(() => fertig);
+  p.catch(() => { delete geladen[src]; if (skriptKette === kette) skriptKette = Promise.resolve(); });
   return geladen[src] = p;
 }
 const blattApi = {
