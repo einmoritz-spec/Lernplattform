@@ -50,6 +50,14 @@ let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok
     await t.tap('[data-lesen]'); pruefe('Handy: Hinweise groß', !await t.isVisible('.plan')); await t.tap('[data-lesen]'); pruefe('Handy: Plan wieder da', await t.isVisible('.plan'));
     await t.setViewportSize({ width: 664, height: 390 }); await t.waitForTimeout(200); pruefe('Handy: gedreht, nichts rollt', await t.evaluate(() => document.documentElement.scrollHeight <= innerHeight)); await c.close();
   }
+  { // Tipps: jeden Fall nur mit Tipps lösen, auf dem kleinsten Handy muss dabei alles zu lesen sein
+    const c = await b.newContext({ viewport: { width: 375, height: 553 }, hasTouch: true, isMobile: true, serviceWorkers: 'block' }), t = await c.newPage(), schlecht = []; t.on('pageerror', (e) => pruefe('Skriptfehler ' + e.stack, false));
+    for (const f of SPIELE) {
+      await t.goto(WURZEL + '#' + f.id); await t.waitForFunction((x) => document.title.startsWith(x), f.titel);
+      const m = await t.evaluate((id) => { let eng = 0, n = 0; const s = () => KrimiApp.stand()[id]; while (!s()?.fertig && n++ < 40) { document.querySelector('[data-t="tipp"]').click(); if (!document.querySelector('.tipp .haupt')) return 'kein Tipp'; for (let i = 0; i < 40; i++) { const e = document.querySelector('.tipp'), k = e.querySelector('.haupt'); for (const x of [e, e.querySelector('p')]) eng = Math.max(eng, x.scrollHeight - x.clientHeight); if (e.querySelector('.tk button').getBoundingClientRect().right > innerWidth) eng = Math.max(eng, 99); const letzte = k.dataset.tipp == 'tu'; k.click(); if (letzte) break; } } return (s().fertig == 1 ? '' : 'nicht gelöst ') + (eng > 1 ? 'Tipp ' + eng + ' px zu hoch' : ''); }, f.id); if (m) schlecht.push(f.id + ' ' + m);
+    }
+    pruefe('Handy: alle Fälle nur mit Tipps gelöst, jeder Text passt ' + schlecht.join('; '), !schlecht.length); await c.close();
+  }
   for (const [art, breite, hoehe] of [['computer', 1280, 900], ['handy', 390, 664]]) {
     const c = await b.newContext({ viewport: { width: breite, height: hoehe }, deviceScaleFactor: ORDNER ? 2 : 1 }), t = await c.newPage(); t.on('pageerror', (e) => pruefe('Skriptfehler ' + e.stack, false));
     const adr = () => t.$eval('.lpt-url', (e) => e.title), bild = (n) => ORDNER && t.screenshot({ path: `${ORDNER}/${art}-${n}.png` });

@@ -7,7 +7,7 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 - **Zwei Ansichten** (`body.app` in `krimi.css`, Schalter `APP` in `app.js`): Am Handy und Tablet steht alles auf einem Bildschirm, die Seite selbst rollt nie. Von oben: Plan, Meldezeile, Hinweise (nur sie rollen, der Pfeil zieht sie groß), Figurenleiste, Werkzeuge ganz unten. Quer stehen Plan und Hinweise nebeneinander. Die Figurenleiste ist immer da: Mit angetipptem Feld trägt sie ein, ohne zeigt sie den Hinweis der Figur. Am Computer geht dieselbe Auswahl am Feld auf.
 - **Plan in zwei Schichten:** `.boden` (Räume und Möbel, nur einmal gezeichnet) und `.oben` (Figuren, Kreuze, Markierungen, nach jedem Tippen neu). So bleibt es am Handy flüssig.
 - **Werkzeuge:** Vielleicht, Rückgängig, Tipp, Prüfen. Seltenes steht unter „Mehr“: Ausstreichen, Regeln, Drucken, Teilen, Von vorn, Lösung zeigen (erst nach Nachfrage).
-- **Tipp:** Der Knopf erscheint, sobald `js/tipps.js` geladen ist. `Tipps.naechster(fall, { an, x, v })` liefert `{ stufen: [{ text, leute, felder, raeume, weg, linien }], setzt, nimm }`, jede Stufe ein Gedanke. `setzt` und `nimm` gelten erst nach der letzten.
+- **Tipp:** Der Knopf erscheint, sobald `js/tipps.js` geladen ist. `Tipps.naechster(fall, { an, x, v })` liefert `{ stufen: [{ text, leute, felder, raeume, weg, linien, wer, probe }], setzt, nimm }`, jede Stufe ein Gedanke. `setzt` und `nimm` gelten erst nach der letzten.
 - **Teilen:** Knopf oben rechts, am Handy unter „Mehr“, mit Link und QR-Code (`gemeinsam/teilen.js`), für alle Fälle oder nur den offenen. Der Spielstand geht nicht mit, geteilte Links haben keinen Pfeil zur Lernplattform.
 - **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung.
 - **Einstiege:** Menü von Grundschule und Mathe, Suche der Grundschule.
@@ -16,6 +16,7 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 |---|---|
 | `js/faelle.js` | alle Fälle, in der Reihenfolge der Übersicht |
 | `js/kern.js` | Regeln, Hinweisarten und ihre Sätze. Läuft auch in Node |
+| `js/tipps.js` | rechnet den nächsten Tipp samt Gedankengang |
 | `js/zeichnen.js` | Pläne, Möbel, Böden und das Gesuchte (`SACHE`) |
 | `js/leute.js` | die Figuren |
 | `js/app.js` | Übersicht, Spiel, Arbeitsblatt, Speicher (`krimi.v1`) |

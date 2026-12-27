@@ -115,7 +115,7 @@ function spiele(f) {
       const [x, y] = k.split(',').map(Number), s = wer(k), block = zu(k);
       if (z.fertig) { if (p.raum[k] != p.raum[L['?']]) dunkel += `<rect x="${x * 100}" y="${y * 100}" width="100.500" height="100.500" fill="#1a0f22" opacity=".58"/>`; continue; }
       if (T.raeume?.includes(p.raum[k]) || T.linien?.some((l) => l == 'r' + y || l == 's' + x)) felder += `<rect class="spot" x="${x * 100}" y="${y * 100}" width="100" height="100"/>`;
-      if (T.felder?.includes(k)) felder += `<rect class="spotfeld" x="${x * 100 + 7}" y="${y * 100 + 7}" width="86" height="86" rx="10"/>`;
+      if (T.felder?.includes(k)) felder += `<rect class="spotfeld"${T.wer ? ` style="stroke:${fa(T.wer)}"` : ''} x="${x * 100 + 7}" y="${y * 100 + 7}" width="86" height="86" rx="10"/>`;
       if (!block && !s) { if (T.weg?.includes(k)) felder += kreuz(k, 1, 'gross'); else if (z.x.includes(k)) felder += kreuz(k, .62); else if (z.v[k]) felder += [...z.v[k]].map((b, j, a) => { const sp = a.length > 4 ? 3 : 2, g = a.length > 4 ? 30 : 38; return `<text class="vl" x="${x * 100 + (j % sp + .5) * 100 / sp}" y="${y * 100 + 40 + Math.floor(j / sp) * (g + 2)}" font-size="${g}" fill="${FARBE[b]}">${b == '?' ? '?' : b.toLowerCase()}</text>`; }).join('');
         else if (streicht && Object.values(z.an).some((a) => trifft(a, k))) felder += kreuz(k, .3); }
       if (s && falsch.includes(s)) felder += `<circle class="irrt" cx="${x * 100 + 50}" cy="${y * 100 + 48}" r="45"/>`;
@@ -186,9 +186,9 @@ function spiele(f) {
 
   /* Tipp: Gedanke für Gedanke, erst am Ende steht das Feld da. Die Rechnung kommt aus tipps.js */
   function zeigeTipp() {
-    const e = q('.tipp'); e.hidden = !tipp; if (!tipp) return;
+    const e = q('.tipp'); e.hidden = !tipp; e.classList.toggle('probe', !!tipp?.t.stufen[tipp.i].probe); if (!tipp) return;
     const S = tipp.t.stufen, i = tipp.i, letzte = i == S.length - 1, tun = tipp.t.setzt ? 'Eintragen' : tipp.t.nimm ? 'Herausnehmen' : 'Alles klar';
-    e.innerHTML = `<div class="tk"><strong>Tipp</strong>${(S[i].leute || []).slice(0, 4).map((o) => `<span class="tg" style="--f:${fa(o)}">${gesicht(o)}</span>`).join('')}<span class="punkte" role="img" aria-label="Schritt ${i + 1} von ${S.length}">${S.map((_, j) => `<i${j <= i ? ' class="an"' : ''}></i>`).join('')}</span><button data-tipp="zu" aria-label="Tipp schließen">${KREUZ}</button></div><p>${S[i].text}</p><div class="tu">${i ? '<button data-tipp="her">Zurück</button>' : ''}<button class="haupt" data-tipp="${letzte ? 'tu' : 'hin'}">${letzte ? tun : 'Weiter helfen'}</button></div>`;
+    e.innerHTML = `<div class="tk"><strong>${S[i].probe ? 'Was wäre, wenn …' : 'Tipp'}</strong>${(S[i].leute || []).slice(0, S[i].probe ? 2 : 4).map((o) => `<span class="tg" style="--f:${fa(o)}">${gesicht(o)}</span>`).join('')}<span class="punkte">${i + 1} von ${S.length}</span><button data-tipp="zu" aria-label="Tipp schließen">${KREUZ}</button></div><p>${S[i].text}</p><div class="tu">${i ? '<button data-tipp="her">Zurück</button>' : ''}<button class="haupt" data-tipp="${letzte ? 'tu' : 'hin'}">${letzte ? tun : 'Weiter helfen'}</button></div>`;
   }
   function tippe(t) {
     if (t == 'hin') tipp.i++; if (t == 'her') tipp.i--;
@@ -199,7 +199,7 @@ function spiele(f) {
   const TUN = {
     vielleicht() { vielleicht = !vielleicht; if (offen) text = frage(offen); else text = vielleicht ? 'Vielleicht ist an: Du notierst kleine Buchstaben.' : START; },
     zurueck() { if (vorher.length) [z.an, z.x, z.v] = JSON.parse(vorher.pop()); text = START; },
-    tipp() { const t = Tipps.naechster(f, { an: z.an, x: z.x, v: z.v }); if (t?.stufen?.length) tipp = { t, i: 0 }; else text = 'Hier gibt es gerade keinen Tipp.'; },
+    tipp() { const t = Tipps.naechster(f, z); if (t?.stufen?.length) tipp = { t, i: 0 }; else text = 'Hier gibt es gerade keinen Tipp.'; },
     pruefen() { const l = P.filter((o) => z.an[o]); falsch = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : falsch.length ? `Noch nicht richtig: ${falsch.map(buch).join(' ')}` : 'Bis hier stimmt alles.'; },
     neu() { if (z.fertig) vorher.length = 0; else merke(); Object.assign(z, { an: {}, x: [], v: {}, fertig: 0 }); text = vorher.length ? 'Alles leer. „Rückgängig“ holt es wieder.' : START; },
     zeig() { z.an = { ...L }; z.fertig = 2; vorher.length = 0; },
