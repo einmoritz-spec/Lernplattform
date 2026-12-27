@@ -120,7 +120,7 @@ function spiele(f) {
         if (n) text = satz(n); else if (fertig()) z.fertig = 1; else text = 'Alles ist eingetragen, aber etwas stimmt noch nicht. „Prüfen“ zeigt dir, was.';
       }
     }
-    sichere(); male(hier);
+    sichere(); male(hier); if (z.fertig) q('.melde').scrollIntoView({ block: 'nearest' });
   }
   const TUN = {
     stift() { bleistift = !bleistift; if (wahl == 'x') wahl = P.find((o) => !z.an[o]) || null; text = bleistift ? 'Kleine Buchstaben heißen <b>vielleicht</b>. Du kannst mehrere in ein Feld setzen.' : wahl ? satz(wahl) : text; },
