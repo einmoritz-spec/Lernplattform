@@ -54,15 +54,29 @@ function dialogAuf(html, { klasse = "", titel = "", klick, zu, fest = false } = 
 function dialogZu() { if (!dialog) return; const { el, zu, vorher } = dialog; dialog = null; el.remove(); if (vorher?.isConnected) vorher.focus({ preventScroll: true }); zu?.(); }
 const kopfzeile = t => `<div class="d-kopf"><h2>${t}</h2><button class="kn" data-zu aria-label="Schließen">${IC.zu}</button></div>`;
 
-const SCHALTER = [
-  ["Hilfen", [["fehler", "Falsche Zahlen sofort zeigen"], ["tipps", "Tipps"], ["bereich", "Zeile, Spalte und Block hervorheben"], ["gleiche", "Gleiche Zahlen hervorheben"], ["rest", "Zeigen, wie oft eine Zahl noch fehlt"], ["aufraeumen", "Notizen von selbst aufräumen"]]],
-  ["Spiel", [["uhr", "Uhr"], ["grenze", "Nach drei Fehlern ist Schluss"]]],
-];
+/* Einstellungen: je Schalter ein kleines Beispiel, wie es im Spiel aussieht. Farben: .bsp in sudoku.css */
+const bsp = d => `<svg class="bsp" viewBox="0 0 44 44" aria-hidden="true">${d}</svg>`, bspIcon = i => `<span class="bsp">${i}</span>`;
+const BSP = (() => {
+  const r = (k, x, y, w = 14, h = 14) => `<rect class="${k}" x="${x}" y="${y}" width="${w}" height="${h}"/>`, t = (k, x, y, v, g) => `<text class="${k}" x="${x}" y="${y}" font-size="${g}">${v}</text>`, rand = '<rect class="rand" x="1" y="1" width="42" height="42" rx="7"/>', kreuz = x => `M${x} 18.5l7 7M${x + 7} 18.5l-7 7`;
+  return {
+    bereich: bsp(r("nah", 1, 15, 42) + r("nah", 15, 1, 14, 42) + r("wahl", 15, 15) + '<path d="M15 1v42M29 1v42M1 15h42M1 29h42"/>' + rand),
+    gleiche: bsp(r("nah", 1, 1, 21, 21) + r("nah", 22, 22, 21, 21) + '<path d="M22 1v42M1 22h42"/>' + rand + t("", 11.5, 17, 5, 15) + t("", 32.5, 17, 8, 15) + t("", 11.5, 38, 3, 15) + t("", 32.5, 38, 5, 15)),
+    sofort: bsp(rand.replace("rand", "rand rotgrund") + t("rot", 22, 31, 5, 26) + '<path class="rot" d="M15 36h14"/>'),
+    tipps: bspIcon(IC.tipp), rest: bsp(rand + t("akz", 22, 25, 5, 23) + t("grau", 22, 38, "3", 12)),
+    aufraeumen: bsp(rand + t("grau", 11, 17, 1, 13) + t("rot", 22, 17, 2, 13) + t("grau", 33, 17, 3, 13) + t("grau", 11, 36, 7, 13) + t("grau", 33, 36, 9, 13) + '<path class="rot" d="M16.5 12.8h11"/>'),
+    uhr: bspIcon(ic('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>')), grenze: bsp(`<path class="rot dick" d="${kreuz(5)}${kreuz(18.5)}${kreuz(32)}"/>`),
+  };
+})();
+const SCHALTER = {
+  "Hilfen im Gitter": [["bereich", "Zeile, Spalte und Block", "Farbig hervorheben"], ["gleiche", "Gleiche Zahlen", "Farbig hervorheben"], ["sofort", "Falsche Zahlen", "Sofort rot zeigen"]],
+  "Hilfen beim Lösen": [["tipps", "Tipps", "Nächster Schritt erklärt"], ["rest", "Fehlende Anzahl", "Klein unter jeder Zahl"], ["aufraeumen", "Notizen aufräumen", "Erledigtes streichen"]],
+  "Spiel": [["uhr", "Uhr"], ["grenze", "Schluss nach 3 Fehlern"]],
+};
 function einstellungen() {
-  const seg = (k, l) => `<div class="seg">${l.map(([w, n]) => `<button data-e="${k}" data-w="${w}" aria-pressed="${E()[k] === w}">${n}</button>`).join("")}</div>`;
-  const html = kopfzeile("Einstellungen") + SCHALTER.map(([t, l]) => `<h3>${t}</h3>${l.map(([k, n]) => `<label class="zeile"><span>${n}</span><input type="checkbox" data-e="${k}"${E()[k] ? " checked" : ""}><i></i></label>`).join("")}`).join("")
-    + `<h3>Eingabe</h3>${seg("zuerst", [["feld", "Erst das Feld"], ["zahl", "Erst die Zahl"]])}<h3>Aussehen</h3>${seg("aussehen", [["auto", "Wie das Gerät"], ["hell", "Hell"], ["dunkel", "Dunkel"]])}`;
-  const d = dialogAuf(html, { titel: "Einstellungen", zu: () => { S.sichern(); if (spiel) { zeichneSpiel(); uhrAn(); } else zeichneStart(); }, klick: e => {
+  const seg = (k, l) => `<div class="seg" role="group">${l.map(([w, n]) => `<button data-e="${k}" data-w="${w}" aria-pressed="${E()[k] === w}">${n}</button>`).join("")}</div>`;
+  const gruppe = (t, mehr = "") => `<h3>${t}</h3><div class="block">${(SCHALTER[t] || []).map(([k, n, klein]) => `<label class="zeile">${BSP[k]}<span>${n}${klein ? `<small>${klein}</small>` : ""}</span><input type="checkbox" role="switch" data-e="${k}"${E()[k] ? " checked" : ""}><i></i></label>`).join("")}${mehr}</div>`;
+  const html = kopfzeile("Einstellungen") + `<div class="einst"><section>${gruppe("Hilfen im Gitter")}${gruppe("Hilfen beim Lösen")}</section><section>${gruppe("Spiel", `<div class="auswahl"><span>Zuerst antippen</span>${seg("zuerst", [["feld", "Feld"], ["zahl", "Zahl"]])}</div>`)}${gruppe("Aussehen", `<div class="auswahl">${seg("aussehen", [["auto", "Automatisch"], ["hell", "Hell"], ["dunkel", "Dunkel"]])}</div>`)}</section></div>`;
+  const d = dialogAuf(html, { klasse: "weit", titel: "Einstellungen", zu: () => { S.sichern(); if (spiel) { zeichneSpiel(); uhrAn(); } else zeichneStart(); }, klick: e => {
     const b = e.target.closest("button[data-e]"); if (!b) return; E()[b.dataset.e] = b.dataset.w; $$(`button[data-e="${b.dataset.e}"]`, d).forEach(x => x.setAttribute("aria-pressed", x === b)); if (b.dataset.e === "zuerst") festeZahl = 0; aussehen(); S.sichern();
   } });
   d.addEventListener("change", e => { const k = e.target.dataset.e; if (k) { E()[k] = e.target.checked; S.sichern(); } }); uhrAus();
@@ -159,7 +173,7 @@ function zeichneSpiel() {
   if (!spiel) return; const g = spiel, G = K.gitter(g.n), e = E(), vor = K.lang(g.vor), t = tipp && (tippAuf ? tipp.danach : tipp.vorher), v = wahl >= 0 ? g.f[wahl] : 0, zahl = t ? t.zahl || 0 : festeZahl || v;
   const u = new Set(t?.flaeche || []), ziel = new Set(t?.ziel || []), sperrt = new Set(t?.sperrt || []);
   zellen.forEach((el, i) => {
-    const w = g.f[i], falsch = w && w !== g.loes[i] && (e.fehler || zeigFehler || tippAuf && tipp?.falsch?.includes(i)), kl = el.classList;
+    const w = g.f[i], falsch = w && w !== g.loes[i] && (e.sofort || zeigFehler || tippAuf && tipp?.falsch?.includes(i)), kl = el.classList;
     kl.toggle("fest", vor[i] > 0); kl.toggle("falsch", !!falsch); kl.toggle("wahl", i === wahl && !t);
     kl.toggle("nah", !t && e.bereich && wahl >= 0 && i !== wahl && !!G.sieht[wahl][i]); kl.toggle("gleich", !!zahl && w === zahl && (!!t || e.gleiche) && (i !== wahl || !!t));
     kl.toggle("t-flaeche", u.has(i)); kl.toggle("t-ziel", ziel.has(i)); kl.toggle("t-sperrt", sperrt.has(i)); kl.toggle("t-mitte", t?.mitte === i);
@@ -181,7 +195,7 @@ function zeichneSpiel() {
 }
 function lage() {
   if (!spiel) return; const e = E(), f = spiel.fehler;
-  $(".lage", feldEl).innerHTML = [e.uhr && uhr(spiel.zeit), (e.fehler || e.grenze) && f && (e.grenze && !spiel.frei ? `${Math.min(3, f)} von 3 Fehlern` : f === 1 ? "1 Fehler" : f + " Fehler")].filter(Boolean).map(x => `<span>${x}</span>`).join("");
+  $(".lage", feldEl).innerHTML = [e.uhr && uhr(spiel.zeit), (e.sofort || e.grenze) && f && (e.grenze && !spiel.frei ? `${Math.min(3, f)} von 3 Fehlern` : f === 1 ? "1 Fehler" : f + " Fehler")].filter(Boolean).map(x => `<span>${x}</span>`).join("");
 }
 /* Kette eines Tipps: Pfeile von Möglichkeit zu Möglichkeit, durchgezogen = „dann ja“, gestrichelt = „dann nicht“ */
 function pfeile(p) {
@@ -203,17 +217,17 @@ function waehleFeld(i) {
 }
 function eintragen(z, alsNotiz = notizen) {
   if (!spielt()) return; if (wahl < 0) return; const g = spiel, i = wahl; tipp = null; zeigFehler = false;
-  if (S.fest(g, i) || E().fehler && g.f[i] && g.f[i] === g.loes[i]) { zeichneSpiel(); return; }
+  if (S.fest(g, i) || E().sofort && g.f[i] && g.f[i] === g.loes[i]) { zeichneSpiel(); return; }
   if (alsNotiz) { if (g.f[i]) S.loesche(g, i); S.notiere(g, i, z); zeichneSpiel(); S.sichern(); return; }
   const war = einheitenVoll(g), erg = S.setze(g, i, z); zeichneSpiel(); S.sichern();
-  if (erg === "falsch") { if (E().fehler) { zellen[i].classList.add("zuckt"); setTimeout(() => zellen[i]?.classList.remove("zuckt"), 350); sage(`${z} ist hier falsch`); } if (E().grenze && !g.frei && g.fehler >= 3) return schluss(); }
+  if (erg === "falsch") { if (E().sofort) { zellen[i].classList.add("zuckt"); setTimeout(() => zellen[i]?.classList.remove("zuckt"), 350); sage(`${z} ist hier falsch`); } if (E().grenze && !g.frei && g.fehler >= 3) return schluss(); }
   else if (erg === "gut") welle(g, i, war);
   if (g.f.every(Boolean)) S.falsche(g).length ? nochNicht() : gewonnen();
 }
 const einheitenVoll = g => new Set(K.gitter(g.n).einheiten.flatMap((u, q) => u.f.every(i => g.f[i] && g.f[i] === g.loes[i]) ? [q] : []));
 /* fertige Zeile, Spalte oder Block leuchtet kurz auf (nur wenn Fehler gezeigt werden, sonst verriete es etwas) */
 function welle(g, i, war) {
-  if (!E().fehler) return; const G = K.gitter(g.n);
+  if (!E().sofort) return; const G = K.gitter(g.n);
   for (const q of einheitenVoll(g)) if (!war.has(q)) for (const j of G.einheiten[q].f) { const el = zellen[j]; el.style.setProperty("--d", Math.abs(G.zeile(j) - G.zeile(i)) + Math.abs(G.spalte(j) - G.spalte(i))); el.classList.remove("fertig"); void el.offsetWidth; el.classList.add("fertig"); setTimeout(() => el.classList.remove("fertig"), 1100); }
 }
 function zahlTippen(z, lang) {
@@ -226,7 +240,7 @@ function werkzeug(t) {
   if (t === "start") return zumStart(); if (t === "voll") return vollUm(); if (t === "teilen") return teilen(spiel); if (t === "mehr") return mehr();
   if (t === "pause") return pausiere(!pause); if (!spielt()) return; const g = spiel;
   if (t === "undo" || t === "redo") { const i = t === "undo" ? S.zurueck(g) : S.vorwaerts(g); if (i !== null) { tipp = null; if (!festeZahl) wahl = i; } }
-  else if (t === "weg") { tipp = null; if (wahl >= 0 && !S.fest(g, wahl) && !(E().fehler && g.f[wahl] && g.f[wahl] === g.loes[wahl])) S.loesche(g, wahl); }
+  else if (t === "weg") { tipp = null; if (wahl >= 0 && !S.fest(g, wahl) && !(E().sofort && g.f[wahl] && g.f[wahl] === g.loes[wahl])) S.loesche(g, wahl); }
   else if (t === "notiz") notizen = !notizen;
   else if (t === "tipp") return tippHolen();
   zeichneSpiel(); S.sichern();
@@ -255,7 +269,7 @@ addEventListener("keydown", e => {
 
 /* ---------- Mehr ---------- */
 function mehr() {
-  const g = spiel, war = [["alle", "Alle Notizen eintragen"], ["pruefen", "Bisherige Zahlen prüfen"], ["vorn", "Von vorn anfangen"], ["einst", "Einstellungen"]].filter(([k]) => k !== "pruefen" || !E().fehler);
+  const g = spiel, war = [["alle", "Alle Notizen eintragen"], ["pruefen", "Bisherige Zahlen prüfen"], ["vorn", "Von vorn anfangen"], ["einst", "Einstellungen"]].filter(([k]) => k !== "pruefen" || !E().sofort);
   dialogAuf(kopfzeile(titelVon(g)) + `<div class="menue">${war.map(([k, n]) => `<button data-w="${k}">${n}</button>`).join("")}</div>`, { klasse: "schmal", titel: "Mehr", zu: uhrAn, klick: e => {
     const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return; dialogZu(); if (ende) return;
     if (w === "alle") { pause = false; tipp = null; S.alleNotizen(g); zeichneSpiel(); S.sichern(); }
