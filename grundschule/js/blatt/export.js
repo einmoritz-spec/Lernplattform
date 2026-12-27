@@ -10,6 +10,7 @@ const lade = src => geladen[src] ||= new Promise((ok, fehl) => { const s = docum
 const SCHRIFTEN = [
   ["GS", "normal", "fonts/grundschrift.ttf"], ["GSL", "normal", "fonts/grundschrift-grundlinie.ttf"], ["GSB", "normal", "fonts/grundschrift-bilder.ttf"],
   ["Andika", "normal", "fonts/andika-400-normal.ttf"], ["Andika", "bold", "fonts/andika-700-normal.ttf"], ["Andika", "italic", "fonts/andika-400-italic.ttf"], ["Andika", "bolditalic", "fonts/andika-700-italic.ttf"],
+  ["Krimi", "normal", "fonts/krimi-800.ttf"],
   ["Noto", "normal", "fonts/noto-sans-400-normal.ttf"], ["NotoAr", "normal", "fonts/noto-sans-arabic-400-normal.ttf"],
   ["Serif4", "normal", "fonts/source-serif-4-400-normal.ttf"], ["Serif4", "italic", "fonts/source-serif-4-400-italic.ttf"],
   ["Times", "normal", "fonts/times-400-normal.ttf"], ["Times", "bold", "fonts/times-700-normal.ttf"], ["Times", "italic", "fonts/times-400-italic.ttf"], ["Times", "bolditalic", "fonts/times-700-italic.ttf"],
@@ -87,7 +88,7 @@ AB.exportPdf = async (doc, { svgs, dims, felder, W, H }) => {
 let fontStil = null;
 async function svgFontStil(svg) {
   let css = "";
-  const fams = { GS: "fonts/grundschrift.ttf", GSL: "fonts/grundschrift-grundlinie.ttf", GSB: "fonts/grundschrift-bilder.ttf" };
+  const fams = { GS: "fonts/grundschrift.ttf", GSL: "fonts/grundschrift-grundlinie.ttf", GSB: "fonts/grundschrift-bilder.ttf", Krimi: "fonts/krimi-800.ttf" };
   for (const [f, d] of Object.entries(fams)) if (svg.includes(`font-family="${f}"`)) css += `@font-face{font-family:${f};src:url(data:font/ttf;base64,${await b64(pfad(d))})}`;
   if (svg.includes('font-family="Andika"')) {
     css += `@font-face{font-family:Andika;font-weight:400;src:url(data:font/ttf;base64,${await b64(pfad("fonts/andika-400-normal.ttf"))})}`;

@@ -4,7 +4,7 @@ window.AB = (() => {
 const PT = 0.3528;                       // 1 pt in mm
 const FAM = { grundschrift: "GS", grundlinie: "GSL", andika: "Andika", times: "Times" };
 const FAM_NAME = { grundschrift: "Grundschrift", grundlinie: "Grundschrift mit Grundlinie", andika: "Andika", times: "Times" };
-const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", Times: "Times New Roman", GSB: "Grundschrift Illustrationen", Serif4: "Source Serif 4" };
+const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", Times: "Times New Roman", GSB: "Grundschrift Illustrationen", Serif4: "Source Serif 4", Krimi: "Andika" };
 // Maße relativ zur Schriftgröße
 const METRIK = { GS: { xh: .451, cap: .768, desc: .28 }, GSL: { xh: .451, cap: .768, desc: .28 }, Andika: { xh: .5, cap: .71, desc: .23 }, Times: { xh: .459, cap: .655, desc: .216 } };
 // Schriften mit echtem Fett/Kursiv (Grundschrift: Kontur bzw. Schrägstellung)
@@ -52,6 +52,7 @@ const SPAET = {
   NotoAr: { f: ["400 10px NotoAr"], da: false, p: null },
   Noto: { f: ["400 10px Noto"], da: false, p: null },
   GSB: { f: ["400 10px GSB"], da: false, p: null },
+  Krimi: { f: ["400 10px Krimi"], da: false, p: null },
 };
 const RTL_SPRACHEN = new Set(["ar", "fa", "ps", "ckb", "ur"]);
 function schriftSpaet(fam, neuZeichnen) {
@@ -70,6 +71,7 @@ function spaetFuer(doc) {
   if (RTL_SPRACHEN.has(doc.s?.sprache)) out.push("NotoAr");
   if (doc.s?.sprache || MIT_NOTO.test(JSON.stringify(doc.bs || []))) out.push("Noto");
   if (MIT_GSB.test(JSON.stringify(doc.bs || []))) out.push("GSB");
+  if ((doc.bs || []).some(b => b.typ === "krimi")) out.push("Krimi");
   return out;
 }
 /* Artdaten (Lebensraum, Fotos) vorab per fetch laden: synchrones XHR geht am Service Worker vorbei, offline blieben die Bausteine leer.
@@ -407,7 +409,7 @@ const txMeta = m => { if (TX) TX.meta = m; };
 const txN = () => TX ? TX.n : 0;
 // Zahlen, die zusammenhängen oder aus einem Muster kommen, dürfen nicht einzeln geändert werden
 const ZUSAMMEN = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "zauberdreieck", "zauberquadrat", "rechenquadrat", "malplushaus", "malbus", "zahlenkette", "rechenschlange", "zahlengitter", "rechentabelle", "hundertertafel", "stellenwert", "wuerfelmaterial", "schriftlich", "ziffernkarten", "werbinich", "zahlenstrahl", "rechenstrich", "zwanzigerfeld", "geld", "uhr", "groessen", "sachaufgabe", "daten"]);
-const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau", "sudoku"]);
+const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau", "sudoku", "krimi"]);
 function sperrGrund(T, t) {
   const b = T.b, def = T.def; if (!def?.gen || T.meta?.frei) return "";
   const s = String(t).trim(); if (!s) return "";
