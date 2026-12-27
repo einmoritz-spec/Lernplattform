@@ -70,14 +70,16 @@ function karten(f, c, w, sp, o) {
   for (let i = 0; i < l.length; i += sp) { const z = l.slice(i, i + sp), h = Math.max(...z.map(q => q.h)); z.forEach((q, j) => { svg += q.male(j * (kw + ab), y, h); }); y += h + ab; br.push(y - ab / 2); }
   return { svg, h: y - ab, br: br.slice(0, -1) };
 }
+/* Mit Tippkarten stehen Zahlen am Rand, weil die Karten Reihe und Spalte nennen */
+const zahlen = (f, o, svg) => o.zahlen ? Tipps.mitZahlen(svg, f.karte.length, f.karte[0].length) : svg;
 function planBild(f, w, o) {
   const s = JSON.stringify([f.karte, f.raeume, f.tueren, f.fenster, f.dinge, f.schilder ? P.zahlen(f) : 0]), k = o.loes ? JSON.stringify([f.loesung, f.wer, f.ding, f.welt]) : "";
-  const u = bildUri(["plan", o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F)) : [] }), true);
+  const u = bildUri(["plan", o.zahlen ? 1 : 0, o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => zahlen(f, o, Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F)) : [] })), true);
   return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
 }
 function notizfeld(f, w, o) {
   const t = o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => [schild(P.buchstabe(f, id)), ...f.loesung[id], o.sw ? FARBE.loes : o.F[id]]) : [];
-  const u = bildUri(["notiz", o.sw ? 1 : 0, JSON.stringify([f.karte, f.raeume, f.dinge]), JSON.stringify(t)].join("|"), () => Krimi.notiz(zumZeichnen(f), { sw: o.sw, t }), true); return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
+  const u = bildUri(["notiz", o.zahlen ? 1 : 0, o.sw ? 1 : 0, JSON.stringify([f.karte, f.raeume, f.dinge]), JSON.stringify(t)].join("|"), () => zahlen(f, o, Krimi.notiz(zumZeichnen(f), { sw: o.sw, t })), true); return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
 }
 /* So trägst du ein: Kästchen mit Erklärung, untereinander oder nebeneinander */
 function legende(f, c, w, o) {
@@ -120,7 +122,7 @@ AB.baustein("krimi", {
   },
   _male(d, c0, planF, schriftF) {
     const f = fallVon(d), sw = d.farbig === "sw", W = c0.w, loes = !!c0.loes, F = farben(f), viel = f.personen.length > 6, quer = W >= 215, breit = W >= 140, c = { ...c0, size: Math.max(9.5, Math.min(c0.size, breit ? 16 : 13) * (viel ? .94 : 1) * schriftF) };
-    const T = loes ? P.taeter(f)[0] : null, o = { sw, F, loes, bilder: d.bilderAn !== false, offen: loes, miene: id => T && id === T ? f.ding === "kuchen" ? "ertappt" : "ertappt0" : "" }, br = []; let svg = "", y = 0;
+    const T = loes ? P.taeter(f)[0] : null, o = { sw, F, loes, zahlen: !!d.tippsAn, bilder: d.bilderAn !== false, offen: loes, miene: id => T && id === T ? f.ding === "kuchen" ? "ertappt" : "ertappt0" : "" }, br = []; let svg = "", y = 0;
     const schilder = d.schildAn !== false || f.schilder, im = d.feld === "plan";
     /* Kopf: Titel, Geschichte und Regel */
     const kopf = w => { let s = "", yy = 0; if (d.titelAn !== false && f.titel.trim()) { let gr = c.size * 1.75; const z0 = titelSatz(f.titel, w, gr); if (z0.length > 1) gr = Math.max(c.size * 1.35, Math.min(gr, gr * w * 1.96 / txtBreite(f.titel, { fam: FAM, size: gr }))); for (const z of titelSatz(f.titel, w, gr)) { yy += gr * PT * 1.05; s += txt(0, yy - gr * PT * .2, z, { fam: FAM, size: gr, farbe: INK }); } yy += 1.2; }

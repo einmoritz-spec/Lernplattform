@@ -10,7 +10,7 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 - **Tipp:** Der Knopf erscheint, sobald `js/tipps.js` geladen ist. `Tipps.naechster(fall, { an, x, v })` liefert `{ stufen: [{ text, leute, felder, raeume, weg, linien, wer, probe }], setzt, nimm }`, jede Stufe ein Gedanke. `setzt` und `nimm` gelten erst nach der letzten.
 - **Teilen:** Knopf oben rechts, am Handy unter „Mehr“, mit Link und QR-Code (`gemeinsam/teilen.js`), für alle Fälle oder nur den offenen. Der Spielstand geht nicht mit, geteilte Links haben keinen Pfeil zur Lernplattform.
 - **Tipps:** Jeder Tipp erklärt den leichtesten nächsten Schritt vom eigenen Stand aus, bei jedem Tippen einen Gedanken weiter, das Feld steht erst am Ende da. Steht etwas Falsches im Plan, geht es zuerst darum.
-- **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung, auf Wunsch mit Tippkarten zum Ausschneiden (die Lösung steht dort auf dem Kopf).
+- **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung, auf Wunsch mit Tippkarten zum Ausschneiden (die Lösung steht dort auf dem Kopf, am Plan stehen dann Zahlen für Reihe und Spalte).
 - **Einstiege:** Menü von Grundschule und Mathe, Suche der Grundschule.
 
 | Datei | Inhalt |

@@ -246,20 +246,20 @@ function mehr(f, { tu, streicht: stelle }) {
 }
 
 /* ---------- Arbeitsblatt, A4 quer ---------- */
-function blatt(f, { sw, loesung } = {}) {
-  const n = f.karte.length, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
+function blatt(f, { sw, loesung, zahlen } = {}) {
+  const n = f.karte.length, z = (svg) => zahlen ? Tipps.mitZahlen(svg, n, f.karte[0].length) : svg, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
   return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
-  <div class="re"><div class="pl">${Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false })}</div><div class="un"><div class="no">${Krimi.notiz(f, { sw, t })}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
+  <div class="re"><div class="pl">${z(Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false }))}</div><div class="un"><div class="no">${z(Krimi.notiz(f, { sw, t }))}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
 }
 /* Tippkarten zum Ausschneiden, eigene Seite: je Schritt eine Karte, die Lösung steht auf dem Kopf */
 function tippblatt(f, sw) {
   const K = Tipps.karten(f), G = (k) => k.figur != '?' && k.kopf.includes(name(k.figur)) ? portrait(k.figur, f, { sw }) : '';
-  return `<div class="tipps${sw ? ' sw' : ''}${K.reduce((a, k) => a + k.gedanken.length, 0) > 34 ? ' eng' : ''}"><h3>Tippkarten: ${f.titel}</h3><p>Die Karten gehören der Reihe nach zusammen. Nimm die nächste erst, wenn du nicht weiterkommst. Lies immer nur einen Gedanken und schau dann in den Plan. <b>Reihe 1</b> ist oben, <b>Spalte 1</b> ist links.</p>
+  return `<div class="tipps${sw ? ' sw' : ''}${K.reduce((a, k) => a + k.gedanken.length, 0) > 34 ? ' eng' : ''}"><h3>Tippkarten: ${f.titel}</h3><p>Die Karten gehören der Reihe nach zusammen. Nimm die nächste erst, wenn du nicht weiterkommst. Lies immer nur einen Gedanken und schau dann in den Plan. Die Zahlen am Plan zeigen dir Reihe und Spalte.</p>
     <div class="tks">${K.map((k) => `<section class="tik"><h4>Tipp ${k.nr}${G(k)}</h4><p>${k.kopf}</p><ol>${k.gedanken.map((t) => `<li>${t}</li>`).join('')}</ol><p class="um">${k.loesung}</p></section>`).join('')}</div></div>`;
 }
 function drucke(f) {
   const d = $('#druck'); let sw = false, loesung = false, tipps = false;
-  const zeig = () => { d.innerHTML = `<div class="dk"><h2>Arbeitsblatt drucken</h2><button data-d="zu" aria-label="Schließen">${KREUZ}</button></div><div class="dw"><label><input type="checkbox" data-d="sw"${sw ? ' checked' : ''}> Schwarz-Weiß</label><label><input type="checkbox" data-d="loesung"${loesung ? ' checked' : ''}> Mit Lösung</label><label><input type="checkbox" data-d="tipps"${tipps ? ' checked' : ''}> Mit Tippkarten</label><button class="los" data-d="los">Drucken</button></div>${blatt(f, { sw, loesung })}${tipps ? tippblatt(f, sw) : ''}`; };
+  const zeig = () => { d.innerHTML = `<div class="dk"><h2>Arbeitsblatt drucken</h2><button data-d="zu" aria-label="Schließen">${KREUZ}</button></div><div class="dw"><label><input type="checkbox" data-d="sw"${sw ? ' checked' : ''}> Schwarz-Weiß</label><label><input type="checkbox" data-d="loesung"${loesung ? ' checked' : ''}> Mit Lösung</label><label><input type="checkbox" data-d="tipps"${tipps ? ' checked' : ''}> Mit Tippkarten</label><button class="los" data-d="los">Drucken</button></div>${blatt(f, { sw, loesung, zahlen: tipps })}${tipps ? tippblatt(f, sw) : ''}`; };
   d.onclick = (e) => { const t = e.target.closest('[data-d]')?.dataset.d; if (t == 'zu' || e.target == d) d.close(); if (t == 'los') print(); };
   d.onchange = (e) => { const t = e.target.dataset.d; sw = $('[data-d="sw"]', d).checked; loesung = $('[data-d="loesung"]', d).checked; tipps = $('[data-d="tipps"]', d).checked; zeig(); $(`[data-d="${t}"]`, d).focus(); };
   zeig(); d.showModal();

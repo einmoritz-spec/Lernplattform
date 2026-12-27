@@ -38,7 +38,7 @@ aus.blatt = (f, c0, W, o) => { let r = null; for (const g of [12.5, 11.5, 10.5])
 const blatt = (f, c0, W, o, gr) => {
   const l = karten(f, schuetze); if (!l.length) return null; const sp = W >= 215 ? 3 : W >= 130 ? 2 : 1, c = { ...c0, size: Math.max(10, Math.min(c0.size, gr)) }, ab = 5, w = (W - (sp - 1) * ab) / sp; let svg = "", y = 0; const br = [];
   const titel = c.size * 1.7; y += titel * PT * 1.05; svg += txt(0, y - titel * PT * .2, "Tippkarten" + (f.titel.trim() ? ": " + f.titel : ""), { fam: FAM, size: Math.min(titel, titel * W / Math.max(1, txtBreite("Tippkarten: " + f.titel, { fam: FAM, size: titel }))), farbe: INK });
-  const e = AB.satz("Die Karten gehören der Reihe nach zusammen. Nimm die nächste erst, wenn du nicht weiterkommst. Lies immer nur einen Gedanken und schau dann in den Plan. **Reihe 1** ist oben, **Spalte 1** ist links.", { x0: 0, y0: y + .5, w: W, fam: c.fam, size: c.size, lh: 1.3, einfach: true }); svg += e.svg; y += e.h + 5;
+  const e = AB.satz("Die Karten gehören der Reihe nach zusammen. Nimm die nächste erst, wenn du nicht weiterkommst. Lies immer nur einen Gedanken und schau dann in den Plan. Die Zahlen am Plan zeigen dir Reihe und Spalte.", { x0: 0, y0: y + .5, w: W, fam: c.fam, size: c.size, lh: 1.3, einfach: true }); svg += e.svg; y += e.h + 5;
   const K = l.map(k => karte(k, w, c, o));
   for (let i = 0; i < K.length; i += sp) { const z = K.slice(i, i + sp), h = Math.max(...z.map(q => q.h)); z.forEach((q, j) => { svg += q.male(j * (w + ab), y, h); }); y += h + ab; if (i + sp < K.length) br.push(y - ab / 2 - .1); }
   return { svg, h: y - ab + 1, br };
