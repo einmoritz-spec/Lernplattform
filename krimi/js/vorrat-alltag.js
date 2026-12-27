@@ -96,7 +96,7 @@ Kr.dazu({
     Laufbahn|auf der Laufbahn|tartan|#c96f3c||podest matte trinkbrunnen schirm bank1
     Pausenhof|auf dem Pausenhof|hof|#b5803f||hopse springseil tischtennis ballkiste papierkorb
     Trampolinhalle|in der Trampolinhalle|halle|#c98a3c|#8fb8d8|trampolin matte spind tunnel basketballkorb` },
-    familie: { n: 'Zuhause und Bauernhof', welt: 'familie', raeume: `
+    familie: { n: 'Familienhof', welt: 'familie', raeume: `
     Hobbyzimmer|im Hobbyzimmer|holz|#b5652f|#ffd98a|naehmaschine sitzsack regal teppich pflanze
     Waschküche|in der Waschküche|bad|#5b95a5|#a9dcd8|waschmaschine waeschekorb waeschestaender schrank hocker
     Atelier|im Atelier|dielen|#a86f7c|#f7a7c0|staffelei hocker sitzsack pflanze schrank
