@@ -115,7 +115,7 @@ Größte Lücke (bisher nur Forscherbogen, Steckbrief). Allgemein gehaltene Form
 ### Etappe 4 – Rätsel und Quiz  (Datei `bausteine-raetsel.js`)
 - [ ] **Silbenrätsel** (`silbenraetsel`) – Silbenkasten, daraus Wörter zu Bildern/Umschreibungen bilden; Schreibsilben (Trennregeln) korrekt über `AB.silben`; Themen-Wortlisten aus `woerter/`; optional Lösungswort aus markierten Buchstaben.
 - [ ] **Rechenlabyrinth** (`labyrinth`) – Weg durch Felder, an jeder Kreuzung Rechenaufgabe, nur richtige Ergebnisse führen zum Ziel; Zahlenraum nach Klasse; Lösung = eingezeichneter Weg. Generator muss eindeutigen Weg garantieren.
-- [ ] **Kinder-Sudoku** (`sudoku`) – 4×4 (Kl. 1/2) und 6×6 (Kl. 3/4), Zahlen oder Symbole, Generator mit **eindeutiger** Lösung (Löser zur Prüfung), Anzahl vorgegebener Felder = Schwierigkeit.
+- [x] **Kinder-Sudoku** (`sudoku`, 27.12.2026, `bausteine-sudoku.js`) – 4×4 (Kl. 1/2) und 6×6 (Kl. 3/4), Zahlen oder Symbole, Generator mit **eindeutiger** Lösung (Löser zur Prüfung), Anzahl vorgegebener Felder = Schwierigkeit.
 - [ ] **Domino und Memory zum Ausschneiden** (`karten`) – Kartenraster mit Schnittlinien und Scheren-Symbol; Paare: Aufgabe–Ergebnis (aus Rechenpäckchen-Arten), Wort–Bild, Einzahl–Mehrzahl, eigene Paare; Domino als geschlossene Kette.
 - Geheimschrift/Lösungswort/Zahlenschloss: **nicht hier**, sondern mit dem Escape-Room-Plan (Etappe 1 dort: Code-Mechanik, Schloss, Lösungswort) – vorher mit Moritz abstimmen.
 

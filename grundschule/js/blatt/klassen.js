@@ -34,6 +34,8 @@ AB.KLASSEN = {
   hundertertafel: K({ start: 1, luecken: 20 }, { start: 1, luecken: 45 }, { start: 401, luecken: 50 }, { start: 901, luecken: 60 }),
   stellenwert: K({ stellen: "ZE" }, { stellen: "ZE" }, { stellen: "HZE" }, { stellen: "HTZTTHZE" }),
   wuerfelmaterial: K({ stellen: "ZE" }, { stellen: "ZE" }, { stellen: "HZE" }, { stellen: "HTZTTHZE" }),
+  // Kein Lehrplaninhalt. 4 × 4 zum Einstieg mit der Regel als Bild, 6 × 6 ab Kl. 3: Praxis. 9 × 9 wählt man selbst.
+  sudoku: K({ feld: "4", regel: true }, { feld: "4", regel: true }, { feld: "6" }, { feld: "6" }),
   // Uhrzeiten mit Minuten schon in der Schuleingangsphase: LSA S. 20 („Minuten innerhalb einer Stunde“, 09:30 Uhr),
   // TH10 S. 15 („fünfzehn Uhr dreißig“), TH26 S. 18. Kl. 1 halbe Stunden: Praxis.
   uhr: K({ genau: "halb" }, { genau: "minute" }, { genau: "minute" }, { genau: "minute" }),
