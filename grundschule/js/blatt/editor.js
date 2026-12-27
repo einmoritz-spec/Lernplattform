@@ -1364,9 +1364,9 @@ function bandAktion(a, el) {
       if (e.target.closest("[data-lhweg]")) { merken(); s.lh = {}; delete s.lhAb; delete s.lhSeiten; s.lhVokale = "aus"; delete s.sprache; delete s.spracheNur; delete s.spracheArt; geaendert(true); bandPop?.neu?.(); return; }
       if (e.target.closest("[data-sprauf]")) { sprOffen = !pop.querySelector(".ab-spr").classList.toggle("offen") ? false : true; return; }
       const k = e.target.closest("[data-spr]"); if (!k) return; merken(); /* zweiter Klick auf die gewählte Sprache schaltet sie wieder aus */ if (k.dataset.spr && k.dataset.spr !== s.sprache) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; Promise.resolve(AB.sprachenBereit(doc)).catch(() => {}).then(() => { geaendert(true); bandPop?.neu?.(); }); }); }, "ab-lhpop");
-  if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
+  if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>${doppeltWahl()}
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
-      <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten</small></span></button>
+      <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten${s.doppelt && AB.doppeltGeht(s) ? ", ohne Verdoppeln" : ""}</small></span></button>
       <button data-ex="druck">${IC.druck}<span>Drucken<small>Strg+P</small></span></button><hr>
       ${document.body.classList.contains("nur-ab") ? "" : `<button data-ex="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel<small>${selBaustein() && !B[selBaustein().typ]?.umbruch ? "die gewählte Aufgabe" : "das ganze Blatt"} im Tafeltool</small></span></button>`}
       <button data-ex="teilen">${IC.teilen}<span>Link teilen</span></button>
@@ -1374,6 +1374,7 @@ function bandAktion(a, el) {
       <button data-ex="vorlage">${IC.vorlage}<span>Als Vorlage speichern</span></button>`,
     pop => pop.onclick = e => {
       const ar = e.target.closest("[data-art]"); if (ar) { expArt = ar.dataset.art; lsSet("abExpArt", expArt); bandPop?.neu(); return; }
+      if (doppeltKlick(e)) { bandPop?.neu(); return; }
       const x = e.target.closest("[data-ex]")?.dataset.ex; if (!x) return; bandPop?.zu();
       if (x === "pdf" || x === "word") exportieren(x, expArt); else if (x === "druck") drucken(expArt);
       else if (x === "tafel") zurTafel();
@@ -5455,6 +5456,17 @@ function arbeitet(t) {
 }
 function meldung(t) { const m = document.createElement("div"); m.className = "ab-meldung"; m.textContent = t; document.body.appendChild(m); setTimeout(() => m.classList.add("weg"), 1800); setTimeout(() => m.remove(), 2300); }
 
+/* Umschalter „A4 | 2 × A5 auf A4“ bei Drucken und Exportieren; gilt für dieses Blatt (doc.s.doppelt) */
+function doppeltWahl() {
+  const s = doc.s; if (!AB.doppeltGeht(s)) return "";
+  return `<div class="ab-exp-art ab-exp-groesse">${[["", (s.papier || "a4").toUpperCase()], ["1", "2 × A5 auf A4"]].map(([v, n]) => `<button data-doppelt="${v}" class="${!!s.doppelt === !!v ? "an" : ""}">${n}</button>`).join("")}</div>`;
+}
+function doppeltKlick(e) {
+  const k = e.target.closest("[data-doppelt]"); if (!k) return false;
+  if (!!doc.s.doppelt !== !!k.dataset.doppelt) { merken(); if (k.dataset.doppelt) doc.s.doppelt = true; else delete doc.s.doppelt; geaendert(true); }
+  return true;
+}
+
 /* ---------- Ausgabe-Auswahl (Blatt / mit Lösungen / nur Lösungen) ---------- */
 function ausgabeMenue(knopf, fn) {
   if (geradeZu(knopf)) return;
@@ -5475,7 +5487,8 @@ function seitenFuer(art) {
   const dims = [];
   if (art !== "loes") L1.seiten.forEach(p => { out.push(seiteSvg(L1, p, doc, { id: "a" })); dims.push([p.W, p.H]); });
   if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: AB.FAM[doc.s.schrift] || "GS", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
-  return { svgs: out, dims: dims.map(d => AB.ausgabeMass(doc.s, d)), W: L1.W, H: L1.H };
+  const bogen = dims.map(d => AB.ausgabeBogen(doc.s, d));
+  return { svgs: out, dims: bogen.map(g => g.mass), felder: bogen.map(g => g.felder), W: L1.W, H: L1.H };
 }
 /* „An die Tafel“: Blatt (oder gewählte Aufgabe) im Tafeltool zeigen – Werkzeug Arbeitsblatt der aktiven Klasse (js/klasse/blatt.js liest einst „blatt“) */
 function zurTafel(bausteinId) {
@@ -5493,16 +5506,20 @@ function zurTafel(bausteinId) {
   } catch (e) { console.error(e); }
   location.hash = "#/klasse/blatt";
 }
+function schnittSvg([W, H]) {
+  const [x1, y1, x2, y2] = AB.schnittLinie([W, H]), { farbe, breite, strich } = AB.SCHNEIDEN;
+  return `<svg class="ab-schnitt" viewBox="0 0 ${W} ${H}"><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${farbe}" stroke-width="${breite}" stroke-dasharray="${strich.join(" ")}"/></svg>`;
+}
 async function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
   if (!seiten && !await quellenPruefen("Trotzdem drucken")) return;
   /* „Als PDF speichern“ im Druckdialog schlägt den Seitentitel als Dateinamen vor */
   const titel0 = document.title; document.title = seiten?.name || dateiname(doc, art);
-  const { svgs, dims } = seiten || seitenFuer(art);
+  const { svgs, dims, felder } = seiten || seitenFuer(art);
   $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
-  const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}">${s}</div>`).join("");
+  const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}${felder?.[i] ? " doppelt" : ""}">${felder?.[i] ? s + s + schnittSvg(dims[i]) : s}</div>`).join("");
   document.body.appendChild(box);
   const st = document.createElement("style"); st.id = "abDruckStil"; const [kurz, lang] = [...dims[0] || [210, 297]].sort((x, y) => x - y);
-  st.textContent = `@page{size:${kurz}mm ${lang}mm;margin:0} @page quer{size:${lang}mm ${kurz}mm;margin:0} @page hoch{size:${kurz}mm ${lang}mm;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:${kurz}mm;height:${lang}mm} .ab-druckseite.quer svg{width:${lang}mm;height:${kurz}mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
+  st.textContent = `@page{size:${kurz}mm ${lang}mm;margin:0} @page quer{size:${lang}mm ${kurz}mm;margin:0} @page hoch{size:${kurz}mm ${lang}mm;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:${kurz}mm;height:${lang}mm} .ab-druckseite.quer svg{width:${lang}mm;height:${kurz}mm} .ab-druckseite.doppelt{display:flex} .ab-druckseite.doppelt.hoch{flex-direction:column} .ab-druckseite.doppelt.quer svg{width:${lang / 2}mm} .ab-druckseite.doppelt.hoch svg{height:${lang / 2}mm} .ab-druckseite.doppelt{position:relative} .ab-druckseite.doppelt svg.ab-schnitt{position:absolute;left:0;top:0} .ab-druckseite.doppelt.quer svg.ab-schnitt{width:${lang}mm;height:${kurz}mm} .ab-druckseite.doppelt.hoch svg.ab-schnitt{width:${kurz}mm;height:${lang}mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
   document.head.appendChild(st);
   document.body.classList.add("ab-druckt");
   const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); document.title = titel0; window.removeEventListener("afterprint", fertig); };
@@ -6162,9 +6179,9 @@ function infoIn(h) {
 function ausgabeIn(h, seite) {
   const arten = [["blatt", "Arbeitsblatt", "Nur die Aufgaben"], ["beide", "Mit Lösungsblatt", "Aufgaben und dahinter die Lösungen"], ["loes", "Nur Lösungen", "Zum Kontrollieren"]];
   const reihe = (wie, titel, ic) => `<h3 class="ab-alle-ordner">${titel}</h3><div class="ab-ausgabe-reihe">${arten.map(([v, n, k]) => `<button class="ab-ausgabe" data-wie="${wie}" data-art="${v}">${ic}<b>${n}</b><span>${k}</span></button>`).join("")}</div>`;
-  h.innerHTML = seite === "drucken" ? `<h2>Drucken</h2>${reihe("druck", "Was soll gedruckt werden?", IC.druck)}`
-    : `<h2>Exportieren</h2>${reihe("pdf", "PDF", IC.pdf)}${reihe("word", "Word (bearbeitbar)", IC.word)}`;
-  h.onclick = e => { const b = e.target.closest(".ab-ausgabe"); if (!b) return; const { wie, art } = b.dataset; if (wie === "druck") drucken(art); else exportieren(wie, art); };
+  h.innerHTML = seite === "drucken" ? `<h2>Drucken</h2>${doppeltWahl()}${reihe("druck", "Was soll gedruckt werden?", IC.druck)}`
+    : `<h2>Exportieren</h2>${doppeltWahl()}${reihe("pdf", "PDF", IC.pdf)}${reihe("word", "Word (bearbeitbar)", IC.word)}`;
+  h.onclick = e => { if (doppeltKlick(e)) { ausgabeIn(h, seite); return; } const b = e.target.closest(".ab-ausgabe"); if (!b) return; const { wie, art } = b.dataset; if (wie === "druck") drucken(art); else exportieren(wie, art); };
 }
 return { zeige, weg, neuZeichnen: () => { try { zeichne(); } catch (err) { console.error(err); } },
   dateiZeigen, galerie, formatOeffnen, bausteinListe, bibNeu: () => { bsVorschauCache?.clear?.(); baueBib(); },

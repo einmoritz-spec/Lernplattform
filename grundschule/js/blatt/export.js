@@ -49,7 +49,7 @@ async function bilderVorbereiten(el) {
 }
 
 /* ---------- PDF ---------- */
-AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
+AB.exportPdf = async (doc, { svgs, dims, felder, W, H }) => {
   const d = i => dims?.[i] || [W, H];
   await lade(lib("gemeinsam/lib/jspdf.umd.min.js")); await lade(lib("gemeinsam/lib/svg2pdf.umd.min.js"));
   const { jsPDF } = window.jspdf;
@@ -70,12 +70,14 @@ AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
       await bilderVorbereiten(el);
       // Richtungszeichen nur für die Anzeige im Browser; die PDF-Ausgabe ordnet Arabisch/Persisch selbst
       for (const t of el.querySelectorAll("text")) if (t.textContent.includes("\u061c")) t.textContent = t.textContent.replace(/\u061c/g, "").replace(/^(.*?)([.!:]+)$/, "$2$1");
-      // Umrisse von Text (fette Grundschrift) verkleinert svg2pdf nicht mit: Strichbreite selbst auf den Maßstab der Gruppe bringen
+      const [w, h] = d(i), plaetze = felder?.[i] || [[0, 0, w, h]];
+      // Umrisse von Text (fette Grundschrift) verkleinert svg2pdf nicht mit: Strichbreite selbst auf den Maßstab der Gruppe und der Seite (A5 aus A4) bringen
+      const ganz = plaetze[0][2] / (el.viewBox?.baseVal?.width || plaetze[0][2]);
       const mass = q => { const m = q.getScreenCTM(); return m ? Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) : 0; }, seite = mass(el);
-      if (seite) for (const t of el.querySelectorAll("text[stroke-width]")) { const f = mass(t) / seite; if (f && Math.abs(f - 1) > .01) t.setAttribute("stroke-width", +(t.getAttribute("stroke-width") * f).toFixed(3)); }
-      const [w, h] = d(i);
+      if (seite) for (const t of el.querySelectorAll("text[stroke-width]")) { const f = mass(t) / seite * ganz; if (f && Math.abs(f - 1) > .01) t.setAttribute("stroke-width", +(t.getAttribute("stroke-width") * f).toFixed(3)); }
       if (i) pdf.addPage([w, h], w > h ? "landscape" : "portrait");
-      await pdf.svg(el, { x: 0, y: 0, width: w, height: h });
+      for (const [x, y, b, t] of plaetze) await pdf.svg(el, { x, y, width: b, height: t });
+      if (felder?.[i]) { const { farbe, breite, strich } = AB.SCHNEIDEN; pdf.setDrawColor(farbe); pdf.setLineWidth(breite); pdf.setLineCap("butt"); pdf.setLineDashPattern(strich, 0); pdf.line(...AB.schnittLinie([w, h])); pdf.setLineDashPattern([], 0); }
     }
   } finally { box.remove(); }
   return pdf.output("blob");

@@ -14,6 +14,17 @@ const PAPIER = { a2: [420, 594], a3: [297, 420], a4: [210, 297], a5: [148, 210] 
 function masse(s) { const [k, l] = (!s.mitskal && PAPIER[s.papier]) || PAPIER.a4; return s.format === "quer" ? { W: l, H: k } : { W: k, H: l }; }
 /* Größe einer Seite auf dem Papier (mm) zu ihrer Größe im Aufbau */
 function ausgabeMass(s, [w, h]) { if (!s.mitskal || !PAPIER[s.papier]) return [w, h]; const [k, l] = PAPIER[s.papier]; return w > h ? [l, k] : [k, l]; }
+/* „2 × A5 auf A4“ (s.doppelt): dieselbe Seite zweimal auf einem A4-Blatt, zum Durchschneiden. Hochformat nebeneinander (A4 quer), Querformat untereinander (A4 hoch).
+   Nur für Blätter in A4 oder A5. mass: Papier in mm, felder: je Abzug [x, y, Breite, Höhe], fehlt bei gewöhnlicher Ausgabe */
+const doppeltGeht = s => !s.papier || s.papier === "a4" || s.papier === "a5";
+function ausgabeBogen(s, [w, h]) {
+  if (!s.doppelt || !doppeltGeht(s)) return { mass: ausgabeMass(s, [w, h]) };
+  const [k, l] = PAPIER.a4;
+  return w > h ? { mass: [k, l], felder: [[0, 0, k, l / 2], [0, l / 2, k, l / 2]] } : { mass: [l, k], felder: [[0, 0, l / 2, k], [l / 2, 0, l / 2, k]] };
+}
+/* Schneidelinie genau in der Mitte des Papiers: [x1, y1, x2, y2] in mm */
+const SCHNEIDEN = { farbe: "#8A94A0", breite: .2, strich: [2.5, 2] };
+const schnittLinie = ([W, H]) => W > H ? [W / 2, 0, W / 2, H] : [0, H / 2, W, H / 2];
 function ctxBasis(doc, loes) {
   const s = doc.s;
   const linK = AB.setzeLinEigen(s);
@@ -835,5 +846,5 @@ function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
   }
   return { h: y, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, freierPlatz, seiteSvg, rendere, masse, ausgabeMass, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, freierPlatz, seiteSvg, rendere, masse, ausgabeMass, ausgabeBogen, doppeltGeht, SCHNEIDEN, schnittLinie, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();
