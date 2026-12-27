@@ -207,6 +207,7 @@ function dazu({dinge={},boeden={},orte={},sachen={},welten={},muster={}}){
  neu(M,dinge);neu(BODEN,boeden);neu(MUSTER,muster);neu(WELTEN,welten);
  for(const k in orte)neu(ORTE,{[k]:{...orte[k],dinge:Object.keys(dinge).filter(d=>dinge[d].ort==k),raeume:orte[k].raeume.trim().split('\n').map(raumzeile)}});
  for(const k in sachen){neu(SACHE,{[k]:sachen[k].z});const[n,der,dem,titel,ein,tat,spruch]=sachen[k].t;OPFER.push({ding:k,n,der,dem,titel,ein,tat,spruch,ort:sachen[k].ort})}}
+M.katze.ort=M.kuchentisch.ort='haus';M.dino.ort='museum';// stehen in keiner Raumliste, gehören aber zu diesen Orten
 return{dazu,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
 // In Node gleich mit allen Vorräten, im Browser stehen sie als eigene Skripte hinter dieser Datei
 if(typeof module!='undefined'){module.exports=Krimi;for(const d of require('fs').readdirSync(__dirname))if(/^vorrat-.*\.js$/.test(d))require('./'+d)}
