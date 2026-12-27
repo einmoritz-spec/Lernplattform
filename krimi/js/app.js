@@ -40,7 +40,6 @@ const rolle = (f, p) => f.rollen && p != '?' ? `<em>${f.rollen[p] || LE[p].r}</e
 const karte = (p, f, o = {}) => { const t = o.t || 'div'; return `<${t} class="ka ${o.k || ''}" style="--f:${o.sw ? '#2b2030' : fa(p)}" ${o.at || ''}>${portrait(p, f, o)}<b class="bu">${bu(p)}</b><strong>${p == '?' ? f.der : name(p)}${rolle(f, p)}</strong><span>${p == '?' ? regel(f) : hinweisText(f, p)}</span></${t}>`; };
 const gilt = (f) => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${klein(f.der)}.`;
 const KREUZ = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12m0-12L4 16" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>';
-const STIFT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linejoin="round"/></svg>';
 
 /* ---------- Speicher: { fall: { an: {figur: 'x,y'}, x: ['x,y'], v: {'x,y': 'AB'}, fertig: 1|2 } }, 2 = Lösung angesehen ---------- */
 function lade() {
@@ -68,76 +67,96 @@ function uebersicht() {
 }
 function regeln() {
   const g = (t, o = '') => `<svg viewBox="-6 -6 312 312" aria-hidden="true"><path d="M0 0h200v200H0z" fill="#f3dcc0"/><path d="M200 0h100v300H0V200h200z" fill="#cfe0e6"/><path d="M100 0v300M200 200v100M0 100h300M200 200h100" stroke="#2b2030" stroke-opacity=".5" stroke-width="3"/>${o}<path d="M0 0h300v300H0zM200 0v200H0" fill="none" stroke="#2b2030" stroke-width="10"/>${t.map(([s, x, y]) => s == 'x' ? `<path d="M${x * 100 + 33} ${y * 100 + 33}l34 34m0-34l-34 34" stroke="#2b2030" stroke-width="8" stroke-linecap="round"/>` : `<text x="${x * 100 + 50}" y="${y * 100 + 76}" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="72" fill="${FARBE[s]}">${s}</text>`).join('')}</svg>`;
-  return `<div class="regeln">${[[g([['A', 0, 0]]), 'Setze den <b>Buchstaben</b> der Figur in ihr Feld.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">„Neben“ heißt: direkt links, rechts, darüber oder darunter, und im selben Raum. Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
+  return `<div class="regeln">${[[g([['A', 0, 0]]), 'Tippe auf ein Feld und wähle, welche <b>Figur</b> dort war.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">„Neben“ heißt: direkt links, rechts, darüber oder darunter, und im selben Raum. Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
 }
 
-/* ---------- Spiel ---------- */
+/* ---------- Spiel: Feld antippen, dann in der Auswahl am Feld entscheiden, wer dort war ---------- */
+const HILFE = 'krimi.hilfe';   // 1 = Reihen und Spalten gesetzter Figuren von selbst ausstreichen. Von sich aus aus
+let streicht = false; try { streicht = localStorage.getItem(HILFE) == '1'; } catch { }
+const kreuz = (k, op) => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
 function spiele(f) {
-  const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), zu = (k) => p.ding[k] && !p.ding[k].frei ? Krimi.M[p.ding[k].name].n : '';
-  const i = FAELLE.indexOf(f), folgt = FAELLE[i + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f);
-  let wahl = z.fertig ? null : P.find((q) => !z.an[q]) || null, bleistift = false, text = '';
+  const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
+  const i = FAELLE.indexOf(f), folgt = FAELLE[i + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
+  let offen = null, vielleicht = false, text = START;
   document.title = f.titel + ' – Krimi-Rätsel'; document.body.style.setProperty('--grund', w.grund);
   $('#haupt').innerHTML = `<div class="fall${n < 5 ? ' vier' : ''}"><header><h1>${f.titel}</h1><p>${f.ein} ${gilt(f)}</p></header>
     <div class="links">${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}<div class="auf"></div></div>
-    <div class="sp"><div class="tasten"></div><div class="melde" aria-live="polite"></div><div class="plan"></div>
-      <div class="knoepfe"><button data-t="pruefen">Prüfen</button><button data-t="neu">Von vorn</button><button data-t="zeig">Lösung zeigen</button><button data-t="blatt">Drucken</button></div></div></div>`;
-  const wurzel = $('.fall'), wer = (k) => P.find((q) => z.an[q] == k), q = (s) => $(s, wurzel);
-  const satz = (o) => o == 'x' ? '<b>✗</b> Tippe auf Felder, in denen niemand war.' : o == '?' ? `<b>?</b> Wo war ${klein(f.der)}?` : `<b style="color:${fa(o)}">${bu(o)}</b> ${f.luege ? name(o) + ': ' : ''}${hinweisText(f, o)}`;
-  text = wahl ? satz(wahl) : 'Alles ist eingetragen. Tippe auf „Prüfen“.';
+    <div class="sp"><div class="melde" aria-live="polite"></div><div class="feldbox"><div class="plan"></div><div class="wahl" role="dialog" hidden></div></div>
+      <div class="knoepfe"><button data-t="pruefen">Prüfen</button><button data-t="neu">Von vorn</button><button data-t="zeig">Lösung zeigen</button><button data-t="blatt">Drucken</button></div>
+      <label class="hilfe"><input type="checkbox" data-hilfe${streicht ? ' checked' : ''}><span>Hilfe: Reihen und Spalten ausstreichen</span></label></div></div>`;
+  const wurzel = $('.fall'), wer = (k) => P.find((q) => z.an[q] == k), q = (s) => $(s, wurzel), wahl = q('.wahl');
+  const kopf = (o, m) => `<g transform="translate(0 6) scale(.68)">${Leute.kopf(o, m)}</g>`, buch = (o) => `<b style="color:${fa(o)}">${bu(o)}</b>`;
   function male(fokus) {
     let felder = '', dunkel = ''; const fig = [], miene = (o) => z.fertig ? (o == f.taeter ? (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') : 'froh') : '';
     for (const k in p.raum) {
       const [x, y] = k.split(',').map(Number), s = wer(k), block = zu(k);
       if (z.fertig) { if (p.raum[k] != p.raum[L['?']]) dunkel += `<rect x="${x * 100}" y="${y * 100}" width="100.500" height="100.500" fill="#1a0f22" opacity=".58"/>`; continue; }
-      if (!block && !s) { if (z.x.includes(k)) fig.push(['x', x, y, { c: '#c4424c' }]); else if (Object.values(z.an).some((a) => trifft(a, k))) fig.push(['x', x, y, { op: .42 }]);
-        else if (z.v[k]) felder += [...z.v[k]].map((b, j, a) => { const sp = a.length > 4 ? 3 : 2, g = a.length > 4 ? 30 : 38; return `<text class="vl" x="${x * 100 + (j % sp + .5) * 100 / sp}" y="${y * 100 + 40 + Math.floor(j / sp) * (g + 2)}" font-size="${g}" fill="${FARBE[b]}">${b == '?' ? '?' : b.toLowerCase()}</text>`; }).join(''); }
-      felder += `<rect class="feld${block ? ' zu' : ''}" ${block ? '' : 'tabindex="0" role="button"'} data-f="${k}" aria-label="Reihe ${y + 1}, Spalte ${x + 1}, ${f.raeume[p.raum[k]].name}${p.ding[k] ? ', ' + Krimi.M[p.ding[k].name].n : ''}${s ? ', ' + bu(s) : ''}" x="${x * 100 + 5}" y="${y * 100 + 5}" width="90" height="90" rx="8"/>`;
+      if (!block && !s) { if (z.x.includes(k)) felder += kreuz(k, .62); else if (z.v[k]) felder += [...z.v[k]].map((b, j, a) => { const sp = a.length > 4 ? 3 : 2, g = a.length > 4 ? 30 : 38; return `<text class="vl" x="${x * 100 + (j % sp + .5) * 100 / sp}" y="${y * 100 + 40 + Math.floor(j / sp) * (g + 2)}" font-size="${g}" fill="${FARBE[b]}">${b == '?' ? '?' : b.toLowerCase()}</text>`; }).join('');
+        else if (streicht && Object.values(z.an).some((a) => trifft(a, k))) felder += kreuz(k, .3); }
+      felder += `<rect class="feld${block ? ' zu' : ''}${offen == k ? ' offen' : ''}" ${block ? '' : 'tabindex="0" role="button" aria-haspopup="dialog"'} data-f="${k}" aria-label="Reihe ${y + 1}, Spalte ${x + 1}, ${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}${s ? ', ' + bu(s) : z.x.includes(k) ? ', niemand' : z.v[k] ? ', vielleicht ' + [...z.v[k]].join(' ') : ''}" x="${x * 100 + 5}" y="${y * 100 + 5}" width="90" height="90" rx="8"/>`;
     }
     for (const o of P) if (z.an[o]) { const [x, y] = z.an[o].split(',').map(Number);
-      fig.push(o == '?' ? ['ziel', x, y, z.fertig ? { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` } : { c: FARBE['?'] }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: `<g transform="translate(0 6) scale(.68)">${Leute.kopf(o, miene(o))}</g>` }]); }
+      fig.push(o == '?' ? ['ziel', x, y, z.fertig ? { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` } : { c: FARBE['?'] }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: kopf(o, miene(o)) }]); }
     q('.plan').innerHTML = Krimi.plan(f, { figuren: fig, unter: dunkel, extra: felder });
-    q('.auf').innerHTML = P.map((o) => karte(o, f, { t: 'button', k: (wahl == o ? 'an ' : '') + (z.an[o] && !z.fertig ? 'da' : ''), at: `data-p="${o}" aria-pressed="${wahl == o}"`, miene: miene(o), offen: z.fertig })).join('');
-    q('.tasten').innerHTML = [...P, 'x'].map((o) => `<button class="ta ${wahl == o ? 'an' : ''} ${z.an[o] ? 'da' : ''}" style="--f:${o == 'x' ? '#6d6270' : fa(o)}" data-p="${o}" aria-pressed="${wahl == o}" aria-label="${o == 'x' ? 'Kreuz: Hier war niemand' : o == '?' ? f.der : name(o)}">${o == 'x' ? KREUZ : bleistift && o != '?' ? bu(o).toLowerCase() : bu(o)}</button>`).join('')
-      + `<button class="ta stift ${bleistift ? 'an' : ''}" style="--f:#6d6270" data-t="stift" aria-pressed="${bleistift}">${STIFT}<span>Vielleicht</span></button>`;
+    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: z.an[o] && !z.fertig ? 'da' : '', miene: miene(o), offen: z.fertig })).join('');
     const m = q('.melde'); m.classList.toggle('fertig', !!z.fertig); wurzel.classList.toggle('ende', !!z.fertig);
     m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: miene(f.taeter) })}</div><div><strong>${name(f.taeter)} war’s!</strong><p>„${f.spruch}“</p>${folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}</div>` : `<p>${text}</p>`;
-    for (const t of ['pruefen', 'zeig']) q(`[data-t="${t}"]`).hidden = !!z.fertig;
+    for (const s of ['[data-t="pruefen"]', '[data-t="zeig"]', '.hilfe']) q(s).hidden = !!z.fertig;
     if (fokus) q(fokus)?.focus({ preventScroll: true });
   }
-  const fertig = () => P.every((o) => z.an[o] == L[o]);
-  function tippe(k) {
-    const s = wer(k), hier = `[data-f="${k}"]`, block = zu(k);
-    if (block) text = `Hier ist kein Platz: ${block}.`;
-    else if (s) { delete z.an[s]; wahl = s; text = satz(s); }
-    else if (wahl == 'x') { z.x = z.x.includes(k) ? z.x.filter((q) => q != k) : [...z.x, k]; delete z.v[k]; text = satz('x'); }
-    else if (!wahl) text = 'Wähle zuerst einen Buchstaben.';
-    else {
-      const u = P.find((o) => o != wahl && z.an[o] && trifft(z.an[o], k));
-      if (u) text = `Das geht nicht: In dieser ${z.an[u].split(',')[1] == k.split(',')[1] ? 'Reihe' : 'Spalte'} ist schon <b>${bu(u)}</b>.`;
-      else if (bleistift) { const b = bu(wahl), t = z.v[k] || ''; z.x = z.x.filter((q) => q != k); z.v[k] = t.includes(b) ? t.replace(b, '') : [...t + b].sort((a, c) => (a == '?') - (c == '?') || (a < c ? -1 : 1)).join(''); if (!z.v[k]) delete z.v[k]; }
-      else {
-        z.an[wahl] = k; delete z.v[k]; z.x = z.x.filter((q) => q != k); const j = P.indexOf(wahl), n = [...P.slice(j), ...P.slice(0, j)].find((o) => !z.an[o]); wahl = n || null;
-        if (n) text = satz(n); else if (fertig()) z.fertig = 1; else text = 'Alles ist eingetragen, aber etwas stimmt noch nicht. „Prüfen“ zeigt dir, was.';
-      }
+  /* Auswahl am Feld */
+  const gesicht = (o) => `<svg viewBox="-36 -36 72 72" aria-hidden="true"><clipPath id="g${++nr}"><circle r="34"/></clipPath><circle r="34" fill="${o == '?' ? FARBE['?'] : w.kachel}"/>${o == '?' ? '<text y="18" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="48" fill="#fffaf0">?</text>' : `<g clip-path="url(#g${nr})">${kopf(o)}</g>`}</svg>`;
+  function fuelle(hinweis = '') {
+    const k = offen, s = wer(k), leer = !s && !z.x.includes(k) && !z.v[k], an = (o) => vielleicht ? (z.v[k] || '').includes(bu(o)) : s == o;
+    wahl.setAttribute('aria-label', 'Wer war hier?');
+    wahl.innerHTML = `<p class="ort">${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}</p><div class="leute" style="--n:${[0, 0, 0, 0, 4, 5, 6, 4, 4][P.length + 1] || 5}">${P.map((o) => `<button data-o="${o}" class="${an(o) ? 'an' : ''}${z.an[o] && z.an[o] != k ? ' weg' : ''}" style="--f:${fa(o)}" aria-pressed="${an(o)}" aria-label="${o == '?' ? f.der : name(o)}${z.an[o] && z.an[o] != k ? ', schon im Plan' : ''}">${gesicht(o)}${o == '?' ? '' : `<b>${vielleicht ? bu(o).toLowerCase() : bu(o)}</b>`}</button>`).join('')}<button data-o="x" class="nix${z.x.includes(k) ? ' an' : ''}" style="--f:#6d6270" aria-pressed="${z.x.includes(k)}" aria-label="Niemand">${KREUZ}</button></div>
+      ${hinweis ? `<p class="nein" role="alert">${hinweis}</p>` : ''}<div class="unten"><label><input type="checkbox" data-v${vielleicht ? ' checked' : ''}> Vielleicht</label>${leer ? '' : '<button data-o="leer">Leeren</button>'}</div>`;
+  }
+  function oeffne(k) {
+    offen = k; vielleicht = !!z.v[k]; for (const e of wurzel.querySelectorAll('.feld.offen')) e.classList.remove('offen');
+    const feld = q(`[data-f="${k}"]`); feld.classList.add('offen'); fuelle(); wahl.hidden = false;
+    const r = feld.getBoundingClientRect(), box = q('.feldbox').getBoundingClientRect(), b = wahl.offsetWidth, h = wahl.offsetHeight, unten = r.bottom + 10 + h <= innerHeight || r.top - 10 - h < 0;
+    wahl.style.left = Math.max(0, Math.min(box.width - b, r.left + r.width / 2 - box.left - b / 2)) + 'px'; wahl.style.top = (unten ? r.bottom - box.top + 10 : r.top - box.top - 10 - h) + 'px';
+    if (wahl.getBoundingClientRect().bottom > innerHeight) wahl.scrollIntoView({ block: 'nearest' });
+    (wahl.querySelector('.an') || wahl.querySelector('button')).focus({ preventScroll: true });
+  }
+  function schliesse(zurueck) { const k = offen; if (!k) return; offen = null; wahl.hidden = true; q('.feld.offen')?.classList.remove('offen'); if (zurueck) q(`[data-f="${k}"]`)?.focus({ preventScroll: true }); }
+  const weg = (k) => { const s = wer(k); if (s) delete z.an[s]; delete z.v[k]; z.x = z.x.filter((o) => o != k); };
+  function waehle(o) {
+    const k = offen, s = wer(k); text = START;
+    if (o == 'leer' || o == s && !vielleicht) weg(k);
+    else if (o == 'x') { const war = z.x.includes(k); weg(k); if (!war) z.x.push(k); }
+    else if (vielleicht) {
+      const b = bu(o), t = z.v[k] || ''; weg(k); const neu = t.includes(b) ? t.replace(b, '') : [...t + b].sort((a, c) => (a == '?') - (c == '?') || (a < c ? -1 : 1)).join(''); if (neu) z.v[k] = neu;
+      sichere(); male(); fuelle(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
+    } else {
+      const u = P.find((q) => q != o && q != s && z.an[q] && trifft(z.an[q], k));
+      if (u) { fuelle(`In dieser ${z.an[u].split(',')[1] == k.split(',')[1] ? 'Reihe' : 'Spalte'} ist schon ${buch(u)}.`); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return; }
+      weg(k); z.an[o] = k;
+      if (P.every((q) => z.an[q])) { if (P.every((q) => z.an[q] == L[q])) z.fertig = 1; else text = 'Alles ist eingetragen, aber etwas stimmt noch nicht. „Prüfen“ zeigt dir, was.'; }
     }
-    sichere(); male(hier); if (z.fertig) q('.melde').scrollIntoView({ block: 'nearest' });
+    schliesse(); sichere(); male(`[data-f="${k}"]`); if (z.fertig) q('.melde').scrollIntoView({ block: 'nearest' });
   }
   const TUN = {
-    stift() { bleistift = !bleistift; if (wahl == 'x') wahl = P.find((o) => !z.an[o]) || null; text = bleistift ? 'Kleine Buchstaben heißen <b>vielleicht</b>. Du kannst mehrere in ein Feld setzen.' : wahl ? satz(wahl) : text; },
-    pruefen() { const l = P.filter((o) => z.an[o]), s = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : s.length ? `Noch nicht richtig: ${s.map((o) => `<b style="color:${fa(o)}">${bu(o)}</b>`).join(' ')}` : 'Bis hier stimmt alles.'; },
-    neu() { Object.assign(z, { an: {}, x: [], v: {}, fertig: 0 }); wahl = P[0]; bleistift = false; text = satz(wahl); },
-    zeig() { z.an = { ...L }; z.fertig = 2; wahl = null; },
+    pruefen() { const l = P.filter((o) => z.an[o]), s = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : s.length ? `Noch nicht richtig: ${s.map(buch).join(' ')}` : 'Bis hier stimmt alles.'; },
+    neu() { Object.assign(z, { an: {}, x: [], v: {}, fertig: 0 }); text = START; },
+    zeig() { z.an = { ...L }; z.fertig = 2; },
     blatt() { drucke(f); }
   };
   wurzel.addEventListener('click', (e) => {
-    const feld = e.target.dataset?.f, t = e.target.closest('[data-t]'), b = e.target.closest('[data-p]');
-    if (feld) return tippe(feld);
-    if (t) { TUN[t.dataset.t](); if (t.dataset.t != 'blatt') { sichere(); male(`[data-t="${t.dataset.t}"]`); } return; }
-    if (b && !z.fertig) { wahl = b.dataset.p; text = satz(wahl); if (wahl == 'x') bleistift = false; male(`.${b.classList[0]}[data-p="${wahl}"]`); }
+    const feld = e.target.dataset?.f, t = e.target.closest('[data-t]'), o = e.target.closest('[data-o]');
+    if (o) return waehle(o.dataset.o); if (wahl.contains(e.target)) return;
+    if (feld) { const gleich = offen == feld; schliesse(); if (zu(feld)) { text = `Hier ist kein Platz: ${zu(feld)}.`; $('.melde', wurzel).innerHTML = `<p>${text}</p>`; } else if (!gleich) oeffne(feld); return; }
+    schliesse(); if (t) { TUN[t.dataset.t](); if (t.dataset.t != 'blatt') { sichere(); male(`[data-t="${t.dataset.t}"]`); } }
+  });
+  wurzel.addEventListener('change', (e) => {
+    if ('v' in e.target.dataset) { vielleicht = e.target.checked; fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); }
+    if ('hilfe' in e.target.dataset) { streicht = e.target.checked; try { localStorage.setItem(HILFE, streicht ? '1' : '0'); } catch { } male(); }
   });
   wurzel.addEventListener('keydown', (e) => {
+    if (e.key == 'Escape' && offen) { schliesse(true); return; }
     const k = e.target.dataset?.f; if (!k) return;
-    if (e.key == 'Enter' || e.key == ' ') { e.preventDefault(); tippe(k); return; }
+    if (e.key == 'Enter' || e.key == ' ') { e.preventDefault(); oeffne(k); return; }
     const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!d) return;
     e.preventDefault(); let [x, y] = k.split(',').map(Number); for (let i = 0; i < n; i++) { x += d[0]; y += d[1]; const r = q(`[data-f="${x},${y}"]:not(.zu)`); if (r) { r.focus(); break; } }
   });
