@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Krimi-Rätsel",
+  "short_name": "Krimi-Rätsel",
+  "description": "Logikrätsel von 4 × 4 bis 9 × 9: Wer war wo, und wer war es?",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ecdcb6",
+  "theme_color": "#ecdcb6",
+  "icons": [
+    { "src": "icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!-- Krimi-Rätsel, eine eigenständige Seite: Wer den Link bekommt, sieht nur das Spiel. Aufbau und Regeln: krimi/README.md -->
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' app:; object-src 'none'; base-uri 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krimi-Rätsel</title>
+<meta name="description" content="Logikrätsel von 4 × 4 bis 9 × 9: Wer war wo, und wer war es? Zum Spielen und als Arbeitsblatt.">
+<meta name="theme-color" content="#ecdcb6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/app-180.png">
+<meta name="apple-mobile-web-app-title" content="Krimi-Rätsel">
+<link rel="stylesheet" href="krimi.css">
+</head>
+<body>
+<nav id="leiste" aria-label="Zurück"></nav>
+<main id="haupt"></main>
+<dialog id="druck" aria-label="Arbeitsblatt drucken"></dialog>
+<noscript>Für das Spiel muss JavaScript eingeschaltet sein.</noscript>
+<script src="js/leute.js"></script>
+<script src="js/zeichnen.js"></script>
+<script src="js/faelle.js"></script>
+<script src="js/kern.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

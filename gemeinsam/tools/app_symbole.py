@@ -25,12 +25,15 @@ LP_VIER = ('<rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#38bdf
 SUDOKU = ('<rect x="6" y="6" width="20" height="20" rx="3" fill="#fff"/><rect x="12.7" y="12.7" width="6.6" height="6.6" fill="#ffd45e"/>'
           '<path d="M12.7 6v20M19.3 6v20M6 12.7h20M6 19.3h20" stroke="#2f55d4" stroke-width="1.3"/>')
 
+KRIMI = ('<circle cx="13.5" cy="13.5" r="8" fill="#fffaf0" stroke="#2b2030" stroke-width="2.2"/><path d="M19.6 19.6L27 27" stroke="#2b2030" stroke-width="4.4" stroke-linecap="round"/><path d="M10.9 11.6a2.7 2.7 0 1 1 3.8 2.5q-1.2.5-1.2 1.7" fill="none" stroke="#c4424c" stroke-width="2" stroke-linecap="round"/><circle cx="13.5" cy="18.3" r="1.2" fill="#c4424c"/>')
+
 # Fach: (Zielordner, Hintergrund, Logo, Größe des Logos auf der runden Fläche, in der sicheren Mitte)
 FAECHER = {
     "englisch": ("englisch/assets", "#0f1b33", EN_BLASE, .78, .62),
     "mathe": ("mathe/icons", "#0f172a", MATHE_KURVE, 1, .8),
     "grundschule": ("grundschule/icons", "#2d6cdf", GS_STIFT, 1, .8),
     "sudoku": ("sudoku/icons", "#2f55d4", SUDOKU, 1, .8),
+    "krimi": ("krimi/icons", "#f2c14e", KRIMI, 1, .8),
     "lernplattform": ("icons", "#0f172a", LP_VIER, 1, .84),
 }
 

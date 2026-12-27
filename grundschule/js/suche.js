@@ -9,6 +9,7 @@ window.Suche = (() => {
   let Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben;
   const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
   const IC = {
+    krimi: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8.7 9a2 2 0 1 1 2.7 1.9q-.8.3-.8 1.1M10.6 13.6v.1"/>',
     sudoku: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/>',
     blatt: "M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6", kal: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     einheit: "M12 3l9 4.5-9 4.5-9-4.5zM3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5", notiz: "M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4", rechts: "M9 6l6 6-6 6",
@@ -32,7 +33,7 @@ window.Suche = (() => {
     ["Einstellungen", "@#kFaecher", "regler", "bundesland länder lehrpläne fächer ausblenden ändern"], ["Lehrplan", "@#kLehrplan", "buch", "lehrpläne kompetenzen bildungsstandards perspektivrahmen mathe deutsch sachunterricht"],
     ["Wortschatz", "@#kFach", "buch", "fachwörter wörter wortkarten"], ["Zeitschriften", "#/zeitschriften", "buch", "hefte grundschulmagazin artikel"], ["Sichern & Laden", "@#kSichern", "disk", "backup datensicherung speichern sync synchronisieren übertragen"],
     ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Papierkorb", "@#kKorb", "korb", "gelöschtes zurückholen wiederherstellen"], ["Teilen", "@#kTeilen", "teilen", "link qr code weitergeben"],
-    ["Farbe", "@#kFarbe", "regler", "farben akzentfarbe darstellung"], ["Hintergrund", "@#kHintergrund", "bild", "verlauf foto startseite darstellung"], ["Hilfe", "@#kInfo", "hilfe", "info rundgang anleitung tastenkürzel tastatur quellen lizenz"], ["Sudoku", "@#kSudoku", "sudoku", "rätsel knobeln logik spiel zahlenrätsel denksport"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
+    ["Farbe", "@#kFarbe", "regler", "farben akzentfarbe darstellung"], ["Hintergrund", "@#kHintergrund", "bild", "verlauf foto startseite darstellung"], ["Hilfe", "@#kInfo", "hilfe", "info rundgang anleitung tastenkürzel tastatur quellen lizenz"], ["Sudoku", "@#kSudoku", "sudoku", "rätsel knobeln logik spiel zahlenrätsel denksport"], ["Krimi-Rätsel", "@#kKrimi", "krimi", "rätsel knobeln logik spiel detektiv fall täter murdoku denksport"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
 
   /* Füllwörter sind keine Pflicht („Einmaleins Arbeitsblatt“, „die Uhr“), „Klasse 2“ sortiert nur */
   const FUELL = new Set("ab arbeitsblatt arbeitsblaetter klasse kl und oder der die das den dem des ein eine zum zur zu fuer im in am an mit von auf".split(" "));
