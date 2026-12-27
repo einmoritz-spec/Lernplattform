@@ -28,7 +28,7 @@ Kr.dazu({
 
 Ein Feld ist 100 × 100, w Felder sind w × 100 breit. Helfer: `R(x,y,b,h,rundung,farbe,kontur=1)`, `E(cx,cy,rx,ry,farbe,kontur=1)`, `P(pfad,farbe,kontur=1)`, `L(pfad,farbe,breite)`, `G(x,y,maß,inhalt)` (bei `L` ist die Farbe '' = Tinte), `K(x,y,b,deckfläche,front,farbeOben,farbeVorn,rundung)` für Kästen schräg von oben, `blatt(x,y,breite,länge,winkel,farbe)`. Farben immer als `#rrggbb` durch die Helfer, damit Dämpfung, Raumton und Schwarz-Weiß stimmen.
 
-1. **Umriss zuerst.** Man erkennt es bei 45 Pixeln und in Grau. Groß ins Feld: x 6 bis 94, y 6 bis 91. In der obersten Reihe verdeckt die Wand alles darüber.
+1. **Umriss zuerst.** Man erkennt es bei 45 Pixeln und in Grau. Groß ins Feld: x 6 bis 94, y 6 bis 91. An einer Wand rückt der Plan das Ding von selbst weg oder macht es etwas kleiner.
 2. **Blick** von vorn und leicht von oben: Man sieht Vorderseite und etwas Deckfläche. Flaches (`flach`) ganz von oben.
 3. **Licht von links oben.** Schatten und Lichtkanten kommen vom Filter, einzelne helle Striche dürfen dazu.
 4. **Kontur** 3 breit kommt von den Helfern. Farbige Linien, die frei stehen (Stiele, Seile, Rohre), erst dicker in Tinte (`L(d,'',9)`), dann farbig (`L(d,farbe,4.5)`).
@@ -37,3 +37,5 @@ Ein Feld ist 100 × 100, w Felder sind w × 100 breit. Helfer: `R(x,y,b,h,rundun
 7. Keine Wörter im Bild, keine Marken, nichts Gruseliges, keine echten Waffen.
 
 Ansehen: `node krimi/tools/schau.js dinge|raeume|sachen <ort> bild.png`.
+
+Danach `node krimi/tools/masse.js`: misst alle Gegenstände neu (`js/vorrat-masse.js`), damit keine Wand etwas abschneidet. `faelle_test.js` meldet, wenn einer fehlt.

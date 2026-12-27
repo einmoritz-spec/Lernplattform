@@ -144,6 +144,13 @@ function tafelPlatz(d,gr=d.karte.length>7?1.36:d.karte.length>5?1.16:1){
  // reihum verbessern, vom üblichen Platz in der Mitte aus
  for(let i=0;i<4;i++)for(const k in alle){let gut=null,wert=1e9;for(const c of alle[k]){let v=c.v;for(const j in wahl)if(j!==k){const q=wahl[j].r,w=ueber(c.r[0]-5,c.r[1]+5,q[0],q[1]),h=ueber(c.r[2]-3,c.r[3]+3,q[2],q[3]);if(w&&h)v+=900+w}if(v<wert-.01){wert=v;gut=c}}wahl[k]=gut}
  return Object.fromEntries(Object.entries(wahl).map(([k,c])=>[k,[c.x,c.y]]))}
+// Dinge an der Wand: erst wegrücken, und nur wenn gegenüber auch eine Wand ist, etwas kleiner (Abstände aus vorrat-masse.js)
+const MASSE={},LUFT=8;
+function einpassen(n,x,y,q,at){const m=MASSE[n];if(!m)return'';const w=q.w||M[n].w||1,h=q.h||M[n].h||1,k=at(x,y),reihe=(l,f)=>Array.from({length:l},(_,i)=>f(i)).some(z=>z!==k),
+  wand=[reihe(h,i=>at(x-1,y+i)),reihe(w,i=>at(x+i,y-1)),reihe(h,i=>at(x+w,y+i)),reihe(w,i=>at(x+i,y+h))],zu=wand.map((a,i)=>a?Math.max(0,LUFT-m[i]):0);if(!zu.some(Boolean))return'';
+  const B=w*100-m[0]-m[2],H=h*100-m[1]-m[3],frei=i=>wand[i]?LUFT:Math.min(m[i],0),platz=(a,b,g)=>g-frei(a)-frei(b);
+  const s=Math.min(1,platz(0,2,w*100)/B,platz(1,3,h*100)/H),lage=(a,b,g,gr)=>{let p=m[a]+(gr-gr*s)/2;if(wand[a])p=Math.max(p,LUFT);if(wand[b])p=Math.min(p,g-LUFT-gr*s);return p-m[a]*s};
+  return` translate(${n1(lage(0,2,w*100,B))} ${n1(lage(1,3,h*100,H))}) scale(${+s.toFixed(3)})`}
 function plan(d,o={}){
  S=STILE[o.stil||'krimi'];const id='k'+(++uid),z=d.karte.map(r=>[...r].map(k=>k=='.'?undefined:k)),nr=z.length,nc=z[0].length,W=nc*100,H=nr*100,r=d.raeume,at=(x,y)=>z[y]?.[x],aus=k=>k===undefined||r[k].aussen;
  const ink=S.ink,sig=[...(d.name||'')].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7);let b='',form='';
@@ -168,7 +175,7 @@ function plan(d,o={}){
  for(const[n,x,y]of d.dinge||[])if(!S.hell&&M[n].licht)b+=`<circle cx="${x*100+50}" cy="${y*100+45}" r="190" fill="url(#${id}w)"/>`;
  b+=`</g><path d="${g}" stroke="${ink}" stroke-width="2.200" stroke-opacity=".62" fill="none"/>`;
  const dinge=[...(d.dinge||[])].sort((a,b)=>(M[b[0]].flach||0)-(M[a[0]].flach||0)||(a[2]+(a[3]?.h||M[a[0]].h||1))-(b[2]+(b[3]?.h||M[b[0]].h||1)));
- let nach='';for(const[n,x,y,q={}]of dinge){ton=S.hell?null:r[at(x,y)]?.ton||null;frei=M[n].s?1:0;const flach=M[n].flach&&n!='katze',i=`<g transform="translate(${x*100} ${y*100+(flach?2:1)})" filter="url(#${id}${flach?'t':'f'})">${M[n].z(q)}</g>`;b+=i;frei=0}
+ let nach='';for(const[n,x,y,q={}]of dinge){ton=S.hell?null:r[at(x,y)]?.ton||null;frei=M[n].s?1:0;const flach=M[n].flach&&n!='katze',i=`<g transform="translate(${x*100} ${y*100+(flach?2:1)})${einpassen(n,x,y,q,at)}" filter="url(#${id}${flach?'t':'f'})">${M[n].z(q)}</g>`;b+=i;frei=0}
  const lin=(p,c,w)=>p?`<path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="square"/>`:'';ton=null;
  b+=lin(weich,ink,8)+lin(wd,ink,11);
  for(const[x,y,a]of d.tueren||[])b+=a=='u'?R(x*100+24,y*100+93,52,14,3,'#c98a4e'):R(x*100+93,y*100+24,14,52,3,'#c98a4e');
@@ -221,6 +228,6 @@ function dazu({dinge={},boeden={},orte={},sachen={},welten={},muster={}}){
  for(const k in orte)neu(ORTE,{[k]:{...orte[k],dinge:Object.keys(dinge).filter(d=>dinge[d].ort==k),raeume:orte[k].raeume.trim().split('\n').map(raumzeile)}});
  for(const k in sachen){neu(SACHE,{[k]:sachen[k].z});const[n,der,dem,titel,ein,tat,spruch]=sachen[k].t;OPFER.push({ding:k,n,der,dem,titel,ein,tat,spruch,ort:sachen[k].ort})}}
 M.katze.ort=M.kuchentisch.ort='haus';M.dino.ort='museum';// stehen in keiner Raumliste, gehören aber zu diesen Orten
-return{dazu,tafelPlatz,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
+return{MASSE,dazu,tafelPlatz,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
 // In Node gleich mit allen Vorräten, im Browser stehen sie als eigene Skripte hinter dieser Datei
 if(typeof module!='undefined'){module.exports=Krimi;for(const d of require('fs').readdirSync(__dirname))if(/^vorrat-.*\.js$/.test(d))require('./'+d)}

@@ -4,6 +4,7 @@ const F = require('../js/faelle.js'), Kern = require('../js/kern.js'), Leute = r
 // Stufe 1 und 2 sind gemessen, nicht geschätzt: Das Prüfprogramm des Bausteins muss auf dieselbe Stufe und feine Stufe kommen, und das Gesuchte steht als Letztes fest.
 const P = require('../../grundschule/js/blatt/krimi-pruefen.js'), V = require('../../grundschule/js/blatt/krimi-vorlagen.js');
 let schlecht = 0;
+for (const n of Object.keys(Krimi.M)) if (!Krimi.MASSE[n]) { schlecht++; console.log(`FEHLER ${n}: nicht gemessen, bitte krimi/tools/masse.js laufen lassen`); }
 for (const f of F) {
   const m = [], p = Kern.plan(f), n = f.karte.length, L = loesungen(f), l = L[0] || {};
   if (f.karte.some((z) => z.length != n)) m.push('Plan nicht quadratisch');
