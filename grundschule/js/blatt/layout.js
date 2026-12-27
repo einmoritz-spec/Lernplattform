@@ -22,6 +22,9 @@ function ausgabeBogen(s, [w, h]) {
   const [k, l] = PAPIER.a4;
   return w > h ? { mass: [k, l], felder: [[0, 0, k, l / 2], [0, l / 2, k, l / 2]] } : { mass: [l, k], felder: [[0, 0, l / 2, k], [l / 2, 0, l / 2, k]] };
 }
+/* Schneidelinie genau in der Mitte des Papiers: [x1, y1, x2, y2] in mm */
+const SCHNEIDEN = { farbe: "#8A94A0", breite: .2, strich: [2.5, 2] };
+const schnittLinie = ([W, H]) => W > H ? [W / 2, 0, W / 2, H] : [0, H / 2, W, H / 2];
 function ctxBasis(doc, loes) {
   const s = doc.s;
   const linK = AB.setzeLinEigen(s);
@@ -843,5 +846,5 @@ function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
   }
   return { h: y, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, freierPlatz, seiteSvg, rendere, masse, ausgabeMass, ausgabeBogen, doppeltGeht, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, freierPlatz, seiteSvg, rendere, masse, ausgabeMass, ausgabeBogen, doppeltGeht, SCHNEIDEN, schnittLinie, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

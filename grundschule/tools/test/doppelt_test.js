@@ -32,11 +32,12 @@ const pdfSeiten = buf => [...buf.toString("latin1").matchAll(/\/MediaBox\s*\[\s*
       const n = await p.evaluate(() => window.GEDRUCKT || 0); await auf(); await p.locator('.ab-exppop [data-ex="druck"]').click();
       await p.waitForFunction(n => (window.GEDRUCKT || 0) > n, n);
       await p.emulateMedia({ media: "print" });
-      const lage = await p.evaluate(() => [...document.querySelectorAll(".ab-druckseite")].map(d => { const o = d.getBoundingClientRect(), mm = x => Math.round(x / 96 * 25.4); return [...d.children].map(x => { const r = x.getBoundingClientRect(); return [mm(r.left - o.left), mm(r.top - o.top), mm(r.width), mm(r.height)].join(" "); }).join(" | "); }));
+      const lage = await p.evaluate(() => [...document.querySelectorAll(".ab-druckseite")].map(d => { const o = d.getBoundingClientRect(), mm = x => Math.round(x / 96 * 25.4); return [...d.children].filter(x => !x.matches(".ab-schnitt")).map(x => { const r = x.getBoundingClientRect(); return [mm(r.left - o.left), mm(r.top - o.top), mm(r.width), mm(r.height)].join(" "); }).join(" | "); }));
+      const schnitt = await p.evaluate(() => [...document.querySelectorAll(".ab-druckseite")].map(d => { const l = d.querySelector(".ab-schnitt line"); if (!l) return ""; const o = d.getBoundingClientRect(), r = l.getBoundingClientRect(), mm = x => Math.round(x / 96 * 254) / 10; return [mm(r.left - o.left), mm(r.top - o.top), mm(r.right - o.left), mm(r.bottom - o.top)].join(" "); }));
       const buf = await p.pdf({ preferCSSPageSize: true, printBackground: true }); await p.emulateMedia({ media: null });
       if (AUS) fs.writeFileSync(`${AUS}/druck-${name}.pdf`, buf);
       await p.evaluate(() => window.dispatchEvent(new Event("afterprint")));
-      return { lage, papier: pdfSeiten(buf) };
+      return { lage, schnitt, papier: pdfSeiten(buf) };
     };
     const pdf = async name => { await auf(); const [d] = await Promise.all([p.waitForEvent("download"), p.locator('.ab-exppop [data-ex="pdf"]').click()]); const buf = fs.readFileSync(await d.path()); if (AUS) fs.writeFileSync(`${AUS}/pdf-${name}.pdf`, buf); return pdfSeiten(buf); };
     const NEBEN = "0 0 148 210 | 148 0 148 210", UNTER = "0 0 210 148 | 0 148 210 148", EINZEL = "0 0 210 297";
@@ -44,17 +45,17 @@ const pdfSeiten = buf => [...buf.toString("latin1").matchAll(/\/MediaBox\s*\[\s*
 
     await stelle(AUFG, {});
     await auf(); ok("Zuerst einfach", !await ist()); await setze("blatt");
-    let d = await druck("einfach"); gleich("Einfach: Lage", d.lage, [EINZEL]); gleich("Einfach: Papier", d.papier, ["210x297"]);
+    let d = await druck("einfach"); gleich("Einfach: Lage", d.lage, [EINZEL]); gleich("Einfach: keine Schneidelinie", d.schnitt, [""]); gleich("Einfach: Papier", d.papier, ["210x297"]);
     await setze("blatt", "1"); ok("Umschalter an", await ist());
     ok("Umschalter zeigt den Stand", await p.locator('.ab-exppop [data-doppelt="1"].an').count() === 1);
     if (AUS) await p.screenshot({ path: AUS + "/menue.png" });
-    d = await druck("hoch"); gleich("Hochformat: Lage", d.lage, [NEBEN]); gleich("Hochformat: Papier", d.papier, ["297x210"]);
+    d = await druck("hoch"); gleich("Hochformat: Lage", d.lage, [NEBEN]); gleich("Hochformat: Schneidelinie mittig", d.schnitt, ["148.5 0 148.5 210"]); gleich("Hochformat: Papier", d.papier, ["297x210"]);
     gleich("PDF Hochformat", await pdf("hoch"), ["297x210"]);
     await setze("beide"); d = await druck("beide"); gleich("Mit Lösungen: jede Seite doppelt", d.lage, [NEBEN, NEBEN]); gleich("Mit Lösungen: Papier", d.papier, ["297x210", "297x210"]);
     await p.evaluate(() => document.activeElement?.blur()); await p.keyboard.press("Control+z"); await p.waitForTimeout(300); ok("Rückgängig schaltet aus", !await ist());
 
     await stelle(AUFG, { format: "quer" }); ok("Neues Blatt beginnt einfach", !await ist());
-    await setze("blatt", "1"); d = await druck("quer"); gleich("Querformat: Lage", d.lage, [UNTER]); gleich("Querformat: Papier", d.papier, ["210x297"]); gleich("PDF Querformat", await pdf("quer"), ["210x297"]);
+    await setze("blatt", "1"); d = await druck("quer"); gleich("Querformat: Lage", d.lage, [UNTER]); gleich("Querformat: Schneidelinie mittig", d.schnitt, ["0 148.5 210 148.5"]); gleich("Querformat: Papier", d.papier, ["210x297"]); gleich("PDF Querformat", await pdf("quer"), ["210x297"]);
 
     await stelle([{ typ: "text", text: "Seite 1" }, { typ: "umbruch", fmt: "quer" }, { typ: "text", text: "Seite 2" }], { doppelt: true });
     const fmt = await p.evaluate(() => AB.layout(ABSpeicher.aktuell(), { loes: false }).seiten.map(x => x.W > x.H));

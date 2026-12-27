@@ -5506,16 +5506,20 @@ function zurTafel(bausteinId) {
   } catch (e) { console.error(e); }
   location.hash = "#/klasse/blatt";
 }
+function schnittSvg([W, H]) {
+  const [x1, y1, x2, y2] = AB.schnittLinie([W, H]), { farbe, breite, strich } = AB.SCHNEIDEN;
+  return `<svg class="ab-schnitt" viewBox="0 0 ${W} ${H}"><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${farbe}" stroke-width="${breite}" stroke-dasharray="${strich.join(" ")}"/></svg>`;
+}
 async function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
   if (!seiten && !await quellenPruefen("Trotzdem drucken")) return;
   /* „Als PDF speichern“ im Druckdialog schlägt den Seitentitel als Dateinamen vor */
   const titel0 = document.title; document.title = seiten?.name || dateiname(doc, art);
   const { svgs, dims, felder } = seiten || seitenFuer(art);
   $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
-  const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}${felder?.[i] ? " doppelt" : ""}">${felder?.[i] ? s + s : s}</div>`).join("");
+  const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}${felder?.[i] ? " doppelt" : ""}">${felder?.[i] ? s + s + schnittSvg(dims[i]) : s}</div>`).join("");
   document.body.appendChild(box);
   const st = document.createElement("style"); st.id = "abDruckStil"; const [kurz, lang] = [...dims[0] || [210, 297]].sort((x, y) => x - y);
-  st.textContent = `@page{size:${kurz}mm ${lang}mm;margin:0} @page quer{size:${lang}mm ${kurz}mm;margin:0} @page hoch{size:${kurz}mm ${lang}mm;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:${kurz}mm;height:${lang}mm} .ab-druckseite.quer svg{width:${lang}mm;height:${kurz}mm} .ab-druckseite.doppelt{display:flex} .ab-druckseite.doppelt.hoch{flex-direction:column} .ab-druckseite.doppelt.quer svg{width:${lang / 2}mm} .ab-druckseite.doppelt.hoch svg{height:${lang / 2}mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
+  st.textContent = `@page{size:${kurz}mm ${lang}mm;margin:0} @page quer{size:${lang}mm ${kurz}mm;margin:0} @page hoch{size:${kurz}mm ${lang}mm;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:${kurz}mm;height:${lang}mm} .ab-druckseite.quer svg{width:${lang}mm;height:${kurz}mm} .ab-druckseite.doppelt{display:flex} .ab-druckseite.doppelt.hoch{flex-direction:column} .ab-druckseite.doppelt.quer svg{width:${lang / 2}mm} .ab-druckseite.doppelt.hoch svg{height:${lang / 2}mm} .ab-druckseite.doppelt{position:relative} .ab-druckseite.doppelt svg.ab-schnitt{position:absolute;left:0;top:0} .ab-druckseite.doppelt.quer svg.ab-schnitt{width:${lang}mm;height:${kurz}mm} .ab-druckseite.doppelt.hoch svg.ab-schnitt{width:${kurz}mm;height:${lang}mm} #abDruckbox,#abDruckbox svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}`;
   document.head.appendChild(st);
   document.body.classList.add("ab-druckt");
   const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); document.title = titel0; window.removeEventListener("afterprint", fertig); };
