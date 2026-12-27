@@ -5,7 +5,8 @@ let schlecht = 0; const pruef = (n, ok, z = "") => { if (!ok) schlecht++; consol
 (async () => {
   const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }), log = [];
   const auf = async (weg, w = 900, h = 560) => { const p = await b.newPage({ viewport: { width: w, height: h } }); p.on("pageerror", e => log.push(e.message)); p.on("console", m => m.type() === "error" && log.push(m.text())); await p.goto(BASIS + weg); await p.waitForFunction(() => window.modell); return p; };
-  const p = await auf("magnetfeld/"); await p.evaluate(() => modell.steh(true)); pruef("alle Dateien geladen", await p.evaluate(() => modell.fertig));
+  const p = await auf("magnetfeld/"); const nach = []; pruef("alle Dateien geladen", await p.evaluate(() => modell.fertig)); p.on("request", q => nach.push(q.url())); const br = () => p.evaluate(() => modell.el.querySelector("canvas").width), b1 = await br(); await p.waitForTimeout(2500); const b2 = await br();
+  pruef("langsames Gerät: Auflösung wird kleiner, nie größer", b2 <= b1 && b2 < 900, b1 + " → " + b2); pruef("beim Abspielen wird nichts nachgeladen", !nach.length, nach.join(" ")); await p.evaluate(() => { modell.steh(true); modell.fein(); modell.male(0); });
   const r = await p.evaluate(async () => {
     const S = await import("./sturm.js"), lese = z => { modell.setze(z); modell.steh(true); return modell.pruefe(); }, w = S.ovalWerte(8), q = S.ovalWerte(2), aus = {};
     aus.uhr = [S.uhr(S.STOSS), S.uhr(0)]; aus.front = S.front(S.STOSS); aus.wachs = Array.from({ length: 700 }, (_, i) => S.front(i / 10)).every((x, i, a) => !i || x < a[i - 1]);
