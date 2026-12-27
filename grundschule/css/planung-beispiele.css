@@ -72,3 +72,5 @@
 .pb-auf dt{color:var(--grau);font-size:.88em}
 .pb-auf dd{margin:0}
 @media(max-width:700px){.pb .pb-seg{flex-wrap:wrap;overflow:visible;height:auto}}
+/* Handy: Name und Schließen in der ersten Zeile, der Rest darunter */
+@media (max-width:600px){.pb-gross-k{flex-wrap:wrap;gap:8px;padding:8px 0}.pb-gross-k>*{order:1}.pb-gross-k b{order:0;flex:1 1 calc(100% - 60px);font-size:16px;line-height:1.3}.pb-gross-k [data-zu]{order:0;flex:none}.pb-gross-k .pl-knopf{padding:0 12px;white-space:nowrap}}
