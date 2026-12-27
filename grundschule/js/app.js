@@ -1533,9 +1533,9 @@ const sucheAuf = () => Suche.auf();
 /* ---------- Info ---------- */
 function infoAuf() {
   const quellen = landListe().map(l => Object.entries(Z.lp[l] || {}).filter(([k]) => planAn(l, k)).map(([, p]) => `<li>${esc(p.titel)}${p.fassung ? " (" + esc(p.fassung) + ")" : ""}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>`).join("")).join("");
-  $("#infoInhalt").innerHTML = `<h2>Grundschulportal</h2>
+  $("#infoInhalt").innerHTML = `<h2>Hilfe</h2>
     <p style="margin:4px 0 14px"><button class="knopf" id="infoRg">Rundgang durch die App</button></p>
-    ${window.LernplattformSync?.an() ? "" : `<p style="margin:0 0 14px">Deine eigenen Daten liegen nur in diesem Browser. Unter „Sichern &amp; Laden“ kannst du sie sichern oder synchronisieren.</p>`}
+    ${window.LernplattformSync?.an() ? "" : `<p style="margin:0 0 14px">Deine eigenen Daten liegen nur in diesem Browser. Unter Einstellungen › Sichern &amp; Laden kannst du sie sichern oder synchronisieren.</p>`}
     <h3>Tastatur</h3><table>
     <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Bereich in der Unterleiste wechseln</td></tr>
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Abschnitt in der Seitenleiste wechseln</td></tr>
@@ -1557,7 +1557,7 @@ function infoAuf() {
 }
 
 
-/* ---------- Rundgang (Burger-Menü): interaktive Übersicht aus rundgang/index.html im Vollbild-Rahmen.
+/* ---------- Rundgang (Menü › Hilfe): interaktive Übersicht aus rundgang/index.html im Vollbild-Rahmen.
    „In der App zeigen“ schließt den Rahmen, springt an die Stelle und lässt unten einen Knopf zurück zur Station. ---------- */
 const RG_KEY = "gsp.rundgang";
 function rundgangAuf(station) {
@@ -1654,8 +1654,7 @@ function lpKarte(l) {
 function faecherZeichnen() {
   const aus = faecherAus(), an = Object.keys(FAECHER).filter(f => !aus.includes(f));
   const rahmen = Object.keys(RAHMEN).filter(l => Z.lp[l]);
-  $("#faecherInhalt").innerHTML = `<h2>Einstellungen</h2>
-    <h3>Länder und Lehrpläne</h3><div class="ew-raster">${landListe().map(lpKarte).join("")}</div>
+  $("#faecherListe").innerHTML = `<h3>Länder und Lehrpläne</h3><div class="ew-raster">${landListe().map(lpKarte).join("")}</div>
     ${rahmen.length ? `<h3>Länderübergreifend</h3><div class="ew-raster">${rahmen.map(lpKarte).join("")}</div>` : ""}
     <h3>Meine Fächer</h3>${Object.keys(FAECHER).map(f => `<div class="off-zeile${aus.includes(f) ? "" : " an"}">
       <div class="off-text"><b>${esc(fachName(f))}</b>${FAECHER[f].nur ? `<small>nur ${esc(FAECHER[f].nur.map(l => lpName(l)[0]).join(", "))}</small>` : ""}</div>
@@ -1678,7 +1677,7 @@ document.addEventListener("click", e => {
   KL.ausblenden(c.dataset.kwan, KL.zeigbar(c.dataset.kwan)); $("#ewTafel").innerHTML = tafelZeilen();
 });
 document.addEventListener("click", e => { if (e.target.closest?.("[data-heftesperren]")) Hefte.sperren().then(() => location.reload()); });
-function einstellungenAuf() { $("#faecher").hidden = false; faecherZeichnen(); }
+function einstellungenAuf() { $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = 0; }
 function wahlSetzen(fn) {
   const sy = $("#faecherInhalt").scrollTop;
   fn(WAHL); ls.set("lpWahl", WAHL); landPruefen(); ls.set("land", Z.land);
@@ -2195,15 +2194,17 @@ function binden() {
   menue.addEventListener("click", e => { if (e.target.closest("button")) menueZu(); });
   document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue, .zt")) menueZu(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
-  /* Farbe: auf der Startseite im Menü statt als Knopf in der Kopfzeile; die Farbwahl öffnet unter dem Menü-Knopf */
+  /* Seltenes liegt in den Einstellungen statt im Menü: Farbe, Hintergrund, Sichern & Laden, Teilen, Offline, Papierkorb.
+     Was ein eigenes Fenster öffnet, schließt die Einstellungen vorher; die Farbwahl klappt darüber unter ihrem Knopf auf
+     (aus der Suche heraus ohne Einstellungen, deshalb öffnet der Klick sie notfalls). */
+  $("#faecherInhalt").addEventListener("click", e => { if (e.target.closest(".ew-knopf:not(#kFarbe):not(#kDesktop)")) $("#faecher").hidden = true; }, true);
   const farbPunkt = () => { $("#kFarbe .gsd-menue-punkt").innerHTML = GSD.punkt(GSD.akzent()); };
   farbPunkt(); document.addEventListener("gs-darstellung", farbPunkt);
-  $("#kFarbe").onclick = e => { e.stopPropagation(); menueZu(); GSD.farbwahl(menueKnopf); };
+  $("#kFarbe").onclick = e => { e.stopPropagation(); if ($("#faecher").hidden) einstellungenAuf(); GSD.farbwahl($("#kFarbe")); };
   $("#kHintergrund").onclick = () => window.GSHg?.auf();
   $("#kSuche").onclick = sucheAuf;
   $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "timer"); };
   $("#kInfo").onclick = infoAuf;
-  $("#kRundgang").onclick = () => rundgangAuf();
   $("#rgZurueck").onclick = e => {
     if (e.target.closest("#rgWeg")) { try { sessionStorage.removeItem(RG_KEY); } catch { } rgKnopf(); return; }
     let st = null; try { st = JSON.parse(sessionStorage.getItem(RG_KEY) || "null"); } catch { }

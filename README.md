@@ -64,7 +64,7 @@ Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Port
 
 ## Navigation der Themenseiten
 
-`grundschule/js/thema-navigation.js` (`ThemaNav`) und `css/thema-navigation.css`: Auf einer Themenseite stehen im Kopf nur der Pfeil zur Übersicht, die Reiter des Themas, Suche und Menü. Links eine schmale Leiste mit kurzen Wörtern (`KURZ`); ein Tipp auf den aktiven Eintrag öffnet die Unterkapitel. Am Handy liegen die Reiter unten, die Unterkapitel hinter dem Listenknopf im Kopf. Neue Abschnitte bekommen in `KURZ` ein kurzes Wort. Bundesland, Klassenwerkzeuge und dunkler Modus stehen im Menü. Prüfen: `node grundschule/tools/test/thema_navigation_test.js` (Server auf 8765).
+`grundschule/js/thema-navigation.js` (`ThemaNav`) und `css/thema-navigation.css`: Auf einer Themenseite stehen im Kopf nur der Pfeil zur Übersicht, die Reiter des Themas, Suche und Menü. Links eine schmale Leiste mit kurzen Wörtern (`KURZ`); ein Tipp auf den aktiven Eintrag öffnet die Unterkapitel. Am Handy liegen die Reiter unten, die Unterkapitel hinter dem Listenknopf im Kopf. Neue Abschnitte bekommen in `KURZ` ein kurzes Wort. Bundesland, Tafel und dunkler Modus stehen im Menü. Prüfen: `node grundschule/tools/test/thema_navigation_test.js` (Server auf 8765).
 
 ## Als App installieren
 
@@ -77,4 +77,4 @@ Samsung Internet zeigt zum Installieren ein Symbol in der Adresszeile, sonst Men
 - `sw.js` beantwortet Anfragen erst aus dem Netz (nach 7 s oder ohne Netz aus dem Vorrat); Englisch wie bisher aus dem eigenen Vorrat.
 - `gemeinsam/offline.js` (in allen drei Fächern eingebunden) legt den Vorrat an. Die Dateiliste kommt aus der GitHub-API (`git/trees/main`), geladen wird nur, was sich geändert hat (Git-Prüfsumme). Keine Liste von Hand pflegen.
 - Zeitschrifteninhalte: `gemeinsam/hefte.js` schaltet ein Gerät mit dem Code frei, `sw.js` holt die Dateien der geschützten Liste dann vom Cloudflare-Worker „lernplattform-privat“ (privates Repo gleichen Namens). Paket **Zeitschriften** nur auf freigeschalteten Geräten.
-- Pakete: **Grundlagen** automatisch (Mathe, Grundschule mit Arbeitsblatt-Editor, Daten, Schriften, kleine Bildordner), **Bilder** (`grundschule/bilder/` material, zeitschriften, sachunterricht, schulgarten, praxis) und **Bücher** (`grundschule/literatur/*.pdf`) nur per Schalter unter Grundschule → Menü → Offline. Neue große Bildordner in `GROSSE_BILDER` eintragen.
+- Pakete: **Grundlagen** automatisch (Mathe, Grundschule mit Arbeitsblatt-Editor, Daten, Schriften, kleine Bildordner), **Bilder** (`grundschule/bilder/` material, zeitschriften, sachunterricht, schulgarten, praxis) und **Bücher** (`grundschule/literatur/*.pdf`) nur per Schalter unter Grundschule → Menü → Einstellungen → Offline. Neue große Bildordner in `GROSSE_BILDER` eintragen.

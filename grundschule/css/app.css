@@ -59,7 +59,7 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 /* offenes Menü: Zettel der Seite verdecken keine Einträge (app.js markiert sie) */
 body:has(#gsMenue:not([hidden])) .zt.unterm-menue{visibility:hidden}
 .gs-menue-trenner{border:0;border-top:1px solid var(--linie);margin:5px 10px}
-.gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
+.gs-menue-eintrag{text-decoration:none;display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
 .gs-menue-eintrag:hover{background:var(--flaeche);text-decoration:none}
 .gs-menue-eintrag svg{width:19px;height:19px;color:var(--grau)}
 /* Eintrag mit kleinem Knopf rechts daneben (Notizen │ Notiz anheften) */
@@ -489,7 +489,12 @@ html.gs-dunkel .lp-zi p,html.gs-dunkel .lp-zi ul{color:#c9ced5}
 /* Einstellungen: Länder und Lehrpläne */
 .ew-box{width:720px}
 .ew-box h3{margin:22px 0 10px}
-.ew-box h3:first-of-type{margin-top:6px}
+.ew-box>h3:first-of-type{margin-top:6px}
+.ew-knoepfe{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.ew-knopf{display:flex;align-items:center;gap:13px;min-height:58px;padding:8px 14px;border:1px solid var(--linie);border-radius:14px;color:var(--tinte);text-align:left;transition:border-color .15s}
+@media (hover:hover){.ew-knopf:hover{border-color:var(--akzent)}}
+.ew-knopf>svg{width:20px;height:20px;flex:none;color:var(--grau)}
+.ew-kt b{display:block;font-size:15px}.ew-kt small{display:block;color:var(--grau);font-size:13px}
 .ew-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;align-items:start}
 .ew-land{border:1px solid var(--linie);border-radius:14px;padding:10px 14px 8px;transition:opacity .15s}
 .ew-kopf{display:flex;align-items:center;gap:8px;min-height:30px}
