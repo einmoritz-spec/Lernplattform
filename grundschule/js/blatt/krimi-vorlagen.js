@@ -206,13 +206,30 @@ function wuerfeln(ort, n) {
     for (let i = 0; i < n; i++) { const x = z(n), y = z(n), [a, b] = [[1, 0], [-1, 0], [0, 1], [0, -1]][z(4)], v = g[y + b]?.[x + a], alt = g[y][x]; if (v === undefined || v === alt) continue; g[y][x] = v; const k = g.map(q => q.map(c => String.fromCharCode(65 + c)).join("")), zahl = c => k.join("").split(c).length - 1, A = String.fromCharCode(65 + alt), V = String.fromCharCode(65 + v); if (zahl(A) < 3 || teile(k, A) > 1 || teile(k, V) > 1) g[y][x] = alt; }
     const karte = g.map(q => q.map(c => String.fromCharCode(65 + c)).join("")), ks = [...new Set(karte.join(""))], wahl = misch(O.raeume).slice(0, ks.length).sort((a, b) => b.dinge.length - a.dinge.length), gr = ks.sort((a, b) => karte.join("").split(b).length - karte.join("").split(a).length), raeume = {}; gr.forEach((k, i) => { raeume[k] = wahl[i]; });
     const at = (x, y) => karte[y]?.[x], dinge = [], voll = {}, feld = k => { const q = []; karte.forEach((zl, y) => [...zl].forEach((c, x) => c === k && q.push([x, y]))); return q; };
-    for (const k of gr) { const f = feld(k), soll = Math.max(1, Math.round(f.length * .42)); let zu = 0; const vorrat = [...misch(raeume[k].dinge), ...misch(raeume[k].dinge)]; let i = 0;
-      for (const d of vorrat) { if (i >= soll) break; const w = M[d].w || 1, h = M[d].h || 1, frei = !!M[d].s; if (!frei && (zu + w * h) / f.length > .3) continue; if (w * h * 2 > f.length) continue;
-        const pl = misch(f).find(([x, y]) => { for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) if (at(x + a, y + b) !== k || voll[(x + a) + "," + (y + b)]) return false; return true; }); if (!pl) continue;
-        const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; if (!frei) zu += w * h; i++; } }
+    if (versuch < 60 && (gr.some(k => karte.join("").split(k).length - 1 < (n < 6 ? 3 : 4)) || !schilderPassen(karte, raeume))) continue;
+    /* Einrichten: Hohes steht an der oberen Wand, Stühle am Tisch, Teppiche liegen frei. Jeder Raum bekommt etwas, worauf jemand sein kann, und nichts öfter als zweimal */
+    const wo = {}; for (const k of gr) { const f = feld(k), soll = Math.max(2, Math.round(f.length * .45)), hat = {}, flach = d => !!M[d].flach; let zu = 0, i = 0;
+      const vorrat = misch([...new Set(raeume[k].dinge)]).sort((a, b) => !M[a].s - !M[b].s), reihe = []; for (const d of vorrat) if (!M[d].s) reihe.push(d); vorrat.filter(d => M[d].s).forEach((d, j) => reihe.splice(j * 2, 0, d)); reihe.push(...misch(raeume[k].dinge));
+      for (const d of reihe) { if (i >= soll) break; const w = M[d].w || 1, h = M[d].h || 1, frei = !!M[d].s; if (!frei && (zu + w * h) / f.length > .34) continue; if (w * h * 2 > f.length || (hat[d] || 0) > 1 || hat[d] && i < 3 && reihe.some(q => !hat[q])) continue;
+        let top = null; for (const [x, y] of f) { let gut = Math.random() * 1.6, passt = true; for (let b = 0; b < h && passt; b++) for (let a = 0; a < w; a++) if (at(x + a, y + b) !== k || voll[(x + a) + "," + (y + b)]) { passt = false; break; } if (!passt) continue;
+          const oben = at(x, y - 1) !== k, seite = at(x - 1, y) !== k || at(x + w, y) !== k, um = [[x - 1, y], [x + w, y], [x, y - 1], [x, y + h]].map(q => wo[q + ""]).filter(Boolean);
+          if (raeume[k].aussen) gut += (seite || oben ? .6 : 0); else if (flach(d)) gut += (oben ? 0 : .7) + (seite ? 0 : .8); else if (/^(stuhl|hocker)$/.test(d)) gut += um.some(q => /tisch|klavier/.test(q)) ? 3 : 0; else if (/^tisch$/.test(d)) gut += (oben ? 0 : .8) + (um.some(q => /stuhl|hocker/.test(q)) ? 3 : 0); else gut += (oben ? 2.2 : 0) + (seite ? .8 : 0);
+          if (um.includes(d)) gut -= 1.2; if (!top || gut > top.gut) top = { gut, x, y }; }
+        if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
     const tueren = tuerenSetzen(karte), fenster = []; for (const k of gr) if (!raeume[k].aussen) { const q = misch(feld(k)).find(([x, y]) => y === 0); if (q) fenster.push(q); }
     const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(OPFER)[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
   }
+}
+/* Raumnamen, die sich im Plan nicht überdecken (Maße wie in krimi/js/zeichnen.js) */
+function schilderPassen(karte, raeume) {
+  const n = karte.length, gr = n > 7 ? 1.36 : n > 5 ? 1.16 : 1, l = []; for (const k in raeume) { let u = 0; karte.forEach((q, y) => q.includes(k) && (u = y)); const xs = [...karte[u]].flatMap((c, x) => c === k ? [x] : []), b = (raeume[k].name.length * 12.6 + 28) * gr, m = (xs[0] + xs[xs.length - 1] + 1) * 50; if (b > n * 100) return false; l.push([Math.max(6 + b / 2, Math.min(n * 100 - 6 - b / 2, m)), u, b]); }
+  return l.every(([x, u, b], i) => l.slice(i + 1).every(([x2, u2, b2]) => u !== u2 || Math.abs(x - x2) > (b + b2) / 2 + 2));
+}
+/* Ein ganzes Rätsel auf einmal: würfelt Plan, Aufstellung und Hinweise, bis die gewünschte Stufe genau getroffen ist. Findet sich keins, kommt das nächstliegende */
+function raetsel(ort, n, stufe = 1, fein = 1, { zeit = 6000 } = {}) {
+  const t0 = Date.now(); let ersatz = null;
+  do { const f = wuerfeln(ort, n), l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
+  return ersatz;
 }
 const teile = (karte, k) => { const n = karte.length, s = new Set(); karte.forEach((z, y) => [...z].forEach((c, x) => c === k && s.add(x + "," + y))); let t = 0; while (s.size) { t++; const st = [[...s][0]]; s.delete(st[0]); while (st.length) { const [x, y] = st.pop().split(",").map(Number); for (const q of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]].map(String)) if (s.delete(q)) st.push(q); } } return n && t; };
 /* so viele Türen, dass man durch alle Räume gehen kann, jede möglichst in der Mitte einer Wand */
@@ -221,6 +238,6 @@ function tuerenSetzen(karte) {
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) for (const [a, b, r] of [[1, 0, "r"], [0, 1, "u"]]) { const p = karte[y][x], q = karte[y + b]?.[x + a]; if (q && p !== "." && q !== "." && p !== q) (w[[p, q].sort().join("")] ||= []).push([x, y, r]); }
   const t = []; for (const [k, l] of Object.entries(w).sort((a, b) => b[1].length - a[1].length)) { const a = find(k[0]), b = find(k[1]); if (a === b) continue; grp[a] = b; t.push(l[Math.floor(l.length / 2)]); } return t;
 }
-const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, figur, NAMEN, BUCHSTABEN, sauber, fertige, ausFertig, leer, leute, wuerfeln, teile, tuerenSetzen };
+const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, figur, NAMEN, BUCHSTABEN, sauber, fertige, ausFertig, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
 if (typeof window !== "undefined") window.KrimiVorlagen = V; if (typeof module !== "undefined") module.exports = V;
 })();
