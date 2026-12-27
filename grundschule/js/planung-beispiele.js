@@ -124,9 +124,9 @@
   const escH = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const adresse = id => `#/gestalten/planung/beispiele/${id}`;
   const FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
-  const karte = (x, thematitel) => `<a class="pb-karte" href="${adresse(x.id)}" style="--f:var(--${x.thema.split("/")[0]})">
+  const karte = (x, thematitel) => window.Merk.huelle("st:" + x.id, `<a class="pb-karte" href="${adresse(x.id)}" style="--f:var(--${x.thema.split("/")[0]})">
       <small>${escH(thematitel || "")}</small><b>${escH(x.titel)}</b><span class="pb-kurz">${escH(x.kurz)}</span>${zeitband(x.phasen)}
-      <span class="pb-fuss"><i>Klasse ${escH(x.klasse)}</i><i>${x.dauer} Min.</i>${x.blaetter ? `<i>${x.blaetter} ${x.blaetter === 1 ? "Arbeitsblatt" : "Arbeitsblätter"}</i>` : ""}</span></a>`;
+      <span class="pb-fuss"><i>Klasse ${escH(x.klasse)}</i><i>${x.dauer} Min.</i>${x.blaetter ? `<i>${x.blaetter} ${x.blaetter === 1 ? "Arbeitsblatt" : "Arbeitsblätter"}</i>` : ""}</span></a>`);
 
   /* Themenseite: Karte im Reiter „Unterricht“ (ohne die Planung zu laden) */
   async function themenKarte(box, thema) {
@@ -164,8 +164,8 @@
   }
 
   /* Gespeichertes oder mitgegebenes Blatt groß zeigen */
-  async function zeigeBlatt(d, name, bearbeiten, knopf) {
-    try { await window.Portal.blattKern(); try { await AB.sprachenBereit?.(d); } catch { } gross(d, name, bearbeiten, knopf); } catch (e) { console.error(e); window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); }
+  async function zeigeBlatt(d, name, bearbeiten, knopf, merk) { // merk: Schlüssel für das Lesezeichen
+    try { await window.Portal.blattKern(); try { await AB.sprachenBereit?.(d); } catch { } gross(d, name, bearbeiten, knopf, merk); } catch (e) { console.error(e); window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); }
   }
 
   /* Eine Beispielstunde ansehen: dieselbe Seite wie eine eigene Planung (PL.editor), nur gesperrt. Hier steht deshalb kein eigenes Layout –
@@ -179,9 +179,9 @@
     const bearbeiten = async x => { const m = await blaetterAnlegen({ ...b, blaetter: [x] }, b.titel); location.hash = "#/arbeitsblatt/" + m.get(x.id).id; };
     await L().editor(el, p, {
       kopf: `<div class="pb-oben"><a class="pl-knopf" href="#/gestalten/planung/beispiele">${IC.links}Beispielstunden</a>${alle.length > 1 ? `<nav aria-label="Stunden zu diesem Thema">${alle.map(x => `<a class="${x.id === id ? "an" : ""}" href="${adresse(x.id)}"><small>Kl. ${esc(x.klasse)}</small>${esc(x.titel)}</a>`).join("")}</nav>` : ""}</div>`,
-      knopf: `<button class="pl-knopf haupt" data-nimm data-ansehen>${IC.plus}In meine Planung</button>`,
+      knopf: `${window.Merk.knopf("st:" + id, "pl-rund")}<button class="pl-knopf haupt" data-nimm data-ansehen>${IC.plus}In meine Planung</button>`,
       blatt: ref => docs.get(ref),
-      oeffneBlatt: async (ref, nurZeigen) => { const x = b.blaetter.find(y => y.id === ref); if (x) await zeigeBlatt(docs.get(ref), x.name, nurZeigen ? null : () => bearbeiten(x)); },
+      oeffneBlatt: async (ref, nurZeigen) => { const x = b.blaetter.find(y => y.id === ref); if (x) await zeigeBlatt(docs.get(ref), x.name, nurZeigen ? null : () => bearbeiten(x), undefined, nurZeigen ? "" : `bl:${id}|${x.id}`); },
     });
     const k = el.querySelector("[data-nimm]"); if (!k) return;
     const nimm = async ziel => {
@@ -208,9 +208,9 @@
   }
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
   function seiten(d, id, loes = false) { try { const Lx = AB.layout(d, { loes }); return Lx.seiten.map((s, i) => AB.seiteSvg(Lx, s, d, { id: id + "s" + i })); } catch (e) { console.error(e); return []; } }
-  function gross(d, name, bearbeiten, knopf = "Bearbeiten") { // ohne bearbeiten: nur zeigen (Tafelansicht)
+  function gross(d, name, bearbeiten, knopf = "Bearbeiten", merk) { // ohne bearbeiten: nur zeigen (Tafelansicht)
     const h = document.createElement("div"); h.className = "pb-gross"; // auch von der Themenseite aus, dort ist die Planung nicht geladen
-    h.innerHTML = `<div class="pb-gross-k"><b>${escH(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div>${bearbeiten ? `<button class="pl-knopf haupt" data-bearbeiten>${knopf}</button>` : ""}<button class="pl-rund" data-zu aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="pb-gross-s"></div>`;
+    h.innerHTML = `<div class="pb-gross-k"><b>${escH(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div>${bearbeiten ? `<button class="pl-knopf haupt" data-bearbeiten>${knopf}</button>` : ""}${merk ? window.Merk.knopf(merk, "pl-rund") : ""}<button class="pl-rund" data-zu aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="pb-gross-s"></div>`;
     const zeig = l => { h.querySelector(".pb-gross-s").innerHTML = seiten(d, "pg" + l, !!l).map(s => `<div class="pb-seite">${s}</div>`).join(""); };
     const zu = () => { h.remove(); removeEventListener("keydown", taste, true); }, taste = e => { if (e.key === "Escape") { e.stopPropagation(); e.preventDefault(); zu(); } };
     h.onclick = e => { const bb = e.target.closest("[data-bearbeiten]"); if (bb) { bb.disabled = true; bearbeiten().then(zu, err => { console.error(err); bb.disabled = false; window.PlanKlassen?.hinweis("Das Blatt ließ sich nicht öffnen"); }); return; }
@@ -220,6 +220,6 @@
 
   /* Platz für die nächste Übernahme merken; aus einer Klasse heraus auch gleich ihre Stufe filtern */
   const ziel = z => { ZIEL = z; if (z?.k) { const s = window.PlanKlassen.stufenVon(z.k.stufe); F.klasse = s.length === 1 ? String(s[0]) : ""; } };
-  window.Beispielstunden = { blattDoc, seiten, merken, original, zeigeBlatt, unveraendert, blaetterAnlegen, verzeichnis, holen, eintraege, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
+  window.Beispielstunden = { blattDoc, seiten, merken, original, zeigeBlatt, unveraendert, blaetterAnlegen, verzeichnis, holen, eintraege, karte, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
     ziel, zeige: (el, id) => id ? ansicht(el, id) : galerie(el) };
 })();

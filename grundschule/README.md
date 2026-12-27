@@ -120,6 +120,10 @@ Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo
 
 **Sitzplan** (`js/klasse/sitzplan.js`, `css/sitzplan.css`): je Klasse mehrere Pläne in `k.sitz` (Tische mit Art, Ort, Drehung; `wer` = Platz → Kind; `fest` = festgehaltene Kinder). Der Raum ist schematisch, Namen stehen immer aufrecht. Vorlagen richten sich nach der Kinderzahl, „Setzen“ beachtet die Regeln der Klassenliste und meidet alte Nachbarn. Druck A4 quer, voreingestellt mit Anfangsbuchstaben. Beim Teilen ohne Namen reisen nur die Tische mit.
 
+## Merkliste
+
+`js/merkliste.js`, `css/merkliste.css`: Lesezeichen für Themen, Beispielstunden (`st:<Kennung>`), fertige Arbeitsblätter (`bl:<Kennung>|<Blatt>`) und Klassenleben (`kl:<id>`), gespeichert in `gsp.merk`. Überall, wo eine Stunde oder ein Blatt gezeigt wird, genügt `Merk.knopf(schlüssel)` in einem Element mit `position:relative`; den Klick behandelt die Datei selbst. Prüfen: `node tools/test/merkliste_test.js`.
+
 ## Suche
 
 `js/suche.js`, `css/suche.css` (Taste f): Themen, eigene Arbeitsblätter (samt Text der Bausteine), Planungen, Zettel und Notizen, Bausteine, Klassenleben, Arten, Lehrplan, Zeitschriften, Werkzeuge und Seiten. Umlaute werden als ae/oe/ue verglichen. Das Baustein-Verzeichnis `daten/bausteine-suche.json` erzeugt `python3 tools/bausteine_index.py` – **nach neuen oder umbenannten Bausteinen laufen lassen**. Treffer öffnen `#/arbeitsblatt?baustein=…` (Baustein-Browser an der Stelle, eingefügt wird erst beim Antippen). Neue Werkzeuge und Seiten in die Liste `SEITEN` eintragen. Prüfen: `python3 tools/bausteine_index.py --pruefen` und `python3 tools/test/suche_pruefen.py`.

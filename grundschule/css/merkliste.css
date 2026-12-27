@@ -1,0 +1,20 @@
+/* Merkliste und Lesezeichen (js/merkliste.js) */
+[data-mz] svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+[data-mz].an svg{fill:currentColor}
+.mz-ecke{position:absolute;top:7px;right:7px;z-index:2;width:36px;height:36px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:none;color:var(--hell);cursor:pointer}
+.mz-ecke:hover{background:var(--flaeche);color:var(--tinte)}
+.mz-ecke.an{color:var(--akzent)}
+.mz-ecke[data-tip]:not(:hover):not(:focus-visible)::after{content:none}
+.mz-ecke[data-tip]::after{left:auto;right:0;transform:none}
+.mz-h{position:relative;display:grid;min-width:0}
+.mz-h .karte .stern{display:none}
+.mz-weg>:not(.mz-ecke){opacity:.38}
+/* auf Bildern: heller Grund, damit das Zeichen lesbar bleibt */
+.raster>.mz-h>.mz-ecke,.tb-blatt>.mz-ecke{background:var(--karte);box-shadow:0 1px 4px rgba(30,38,51,.22)}
+.pl-rund[data-mz].an{color:var(--akzent)}
+.mz-h .kl-k-kopf{padding-right:28px}
+
+.mz-teil{margin-top:30px}
+.bereich-titel+.mz-teil{margin-top:0}
+.mz-teil h3{margin:0 0 12px;font-size:18px;font-weight:800}
+.mz-teil h3 small{margin-left:8px;font-size:14px;font-weight:700;color:var(--grau)}

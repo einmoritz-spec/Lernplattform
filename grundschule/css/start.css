@@ -21,6 +21,18 @@ html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba
 .st-seite.st-ohne .st-such{width:min(720px,100%);height:64px;border-radius:20px;padding:0 20px 0 22px;gap:14px;font-size:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 12px 40px rgba(30,38,51,.07)}
 .st-seite.st-ohne .st-such svg{width:22px;height:22px}
 .st-seite.st-ohne .st-such:hover{box-shadow:0 0 0 1px rgba(30,38,51,.12),0 12px 40px rgba(30,38,51,.09)}
+/* Weiterarbeiten: Reihe unter der Suche */
+.st-weiter{max-width:100%;margin-top:34px}
+.st-weiter[hidden]{display:none}
+.st-weiter h2{margin:0 0 10px 4px;font-size:13.5px;font-weight:700;color:var(--grau)}
+.st-wk{display:flex;gap:12px}
+.st-wk a{width:252px;display:flex;align-items:center;gap:12px;min-width:0;padding:10px 14px 10px 10px;border-radius:16px;background:var(--karte);box-shadow:0 0 0 1px rgba(30,38,51,.06);text-decoration:none;color:var(--tinte)}
+.st-wk a:hover{box-shadow:0 0 0 1px rgba(30,38,51,.16)}
+.st-wk a>span:last-child{min-width:0;flex:1}
+.st-wk b,.st-wk small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+.st-wk b{font-size:14px;font-weight:800}
+.st-wk small{font-size:12px;font-weight:600;color:var(--grau)}
+.st-weiter:not([hidden])+.st-apps{margin-top:36px}
 .st-apps{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 26px;margin-top:46px}
 .st-app{display:flex;flex-direction:column;align-items:center;gap:11px;width:124px;text-decoration:none;color:var(--tinte)}
 .st-app img{width:116px;height:116px;border-radius:28px;display:block;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 8px 22px rgba(30,38,51,.08);transition:transform .16s,box-shadow .16s}
@@ -377,10 +389,11 @@ html.gs-dunkel .stw-sp-papier:not(.leer){filter:invert(.86) hue-rotate(180deg);b
 /* Merkliste */
 .stw-mk{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));gap:14px 12px}
 .stw-mk a{display:flex;flex-direction:column;gap:7px;text-decoration:none;color:var(--tinte);min-width:0}
-.stw-mk .stw-ic{width:100%;height:auto;flex:1 0 auto;aspect-ratio:16/9;border-radius:14px;position:relative}
+.stw-mk .stw-ic{width:100%;height:auto;flex:none;aspect-ratio:16/9;border-radius:14px;position:relative}
 .stw-mk .stw-ic img{position:absolute;inset:0;padding:8px}
 .stw-mk .stw-ic img.foto{padding:0}
 .stw-mk b{font-size:13px;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stw-mk small{margin-top:-5px;font-size:12.5px;font-weight:700;color:var(--grau)}
 .stw-mk a:hover b{color:var(--akzent)}
 
 /* Anpassen */
@@ -424,6 +437,9 @@ body.st-bearb .st-seite{padding-right:340px}
 @media (max-width:900px){
   .st-seite{padding:10px 16px 120px}
   .st-seite.st-ohne h1{font-size:38px}
+  .st-weiter{width:min(720px,100%);margin-top:28px}
+  .st-wk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .st-wk a{width:auto}
   .st-apps{gap:20px 14px;margin-top:36px}
   .st-app{width:104px}
   .st-app img{width:92px;height:92px;border-radius:23px}
@@ -458,6 +474,14 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-seite.st-ohne .st-such{height:50px;border-radius:16px;padding:0 16px;gap:11px;font-size:16px;box-shadow:0 0 0 1px rgba(30,38,51,.05),0 8px 24px rgba(30,38,51,.06)}
   .st-seite.st-ohne .st-such svg{width:20px;height:20px}
   .st-such kbd{display:none}
+  .st-weiter{margin-top:22px}
+  .st-weiter h2{margin-bottom:8px}
+  /* Handy: eine Karte mit Zeilen, höchstens drei, damit die Fächer im Blick bleiben */
+  .st-wk{display:block;background:var(--karte);border-radius:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05);overflow:hidden}
+  .st-wk a,.st-wk a:hover{background:none;box-shadow:none;border-radius:0;padding:8px 14px 8px 10px}
+  .st-wk a+a{border-top:1px solid var(--linie)}
+  .st-wk a:nth-child(n+4){display:none}
+  .st-weiter:not([hidden])+.st-apps{margin-top:26px}
   .st-apps{gap:20px 4px;margin-top:28px}
   .st-app{width:calc((100vw - 48px)/4);max-width:92px;gap:7px}
   .st-app img{width:72px;height:72px;border-radius:19px;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
