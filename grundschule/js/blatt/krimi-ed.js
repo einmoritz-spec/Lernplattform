@@ -26,16 +26,23 @@ function ortVon(f) {
   const w = {}; for (const k of P.raeumeDa(f)) { const n = glatt(f.raeume[k].name).replace(/ \d+$/, ""); for (const [o, O] of Object.entries(V.ORTE)) if (O.raeume.some(q => glatt(q.name) === n || q.ton === f.raeume[k].ton && q.boden === f.raeume[k].boden)) w[o] = (w[o] || 0) + 1; }
   for (const o in V.ORTE) { const l = dinge(o); w[o] = (w[o] || 0) + f.dinge.filter(q => l.includes(q[0])).length * .2 + (V.ORTE[o].welt === f.welt ? .5 : 0); } return Object.keys(w).sort((a, b) => w[b] - w[a])[0];
 }
+/* Was in Räume dieser Art auch sonst passt. Geräte aus unserer Zeit nur, wo es sie am Ort schon gibt */
+const ART = [[/küche|kombüse|mensa|café|bäckerei|backstube/, "herd spuele kuehlschrank tisch stuhl hocker regal kiste fass"], [/bad$|bade|dusche|toilette|wasch|umkleide/, "wanne klo waschbecken pfuetze hocker spind bank1 matte"], [/schlaf|kinder|turmzimmer|kajüte|zelt|traum/, "bett schrank kommode teppich kissen stehlampe spielkiste matratze schlafsack hocker"], [/wohn|saal|stube|salon|lounge|lehrer|theaterraum/, "sofa sessel tisch stuhl teppich regal kommode stehlampe pflanze klavier fernseher"], [/klasse|schul|büro|bücherei|bibliothek|labor|werk/, "tisch stuhl regal schreibtisch schrank pflanze globus hocker"],  [/turn|sport/, "matte bank kiste bank1 hocker spind"], [/flur|eingang|^halle|foyer|gang$|diele/, "bank1 garderobe kommode teppich pflanze bank spind"], [/keller|dachboden|garage|lager|laderaum|kammer|stall|scheune|speicher|schuppen/, "kiste fass regal strohballen schrank hocker matratze"], [/see$|ufer|strand|teich|fluss|bach/, "boot schilf stein stamm pfuetze baum decke"]].map(([r, l]) => [r, l.split(" ")]);
+const DRAUSSEN = "baum busch beet bank stein tanne stamm pfuetze bank1 decke".split(" "), DRINNEN = "stuhl tisch hocker regal schrank teppich pflanze kiste".split(" "), NEUZEIT = new Set(["kuehlschrank", "fernseher", "klo", "herd", "spuele", "waschbecken", "spind"]);
+function raumDinge(r, v, ort) {
+  const da = new Set(dinge(ort)), n = String(r.name).toLowerCase(), art = ART.filter(([re]) => re.test(n) || v && re.test(v.q.name.toLowerCase())).flatMap(q => q[1]), eigen = v ? v.q.dinge : [];
+  return einmal([...eigen, ...[...art, ...(r.aussen ? DRAUSSEN : art.length ? [] : v ? DRINNEN : [])].filter(k => !NEUZEIT.has(k) || da.has(k))]).slice(0, 14);
+}
 /* [Kennung, Überschrift, Gegenstände, von sich aus offen]: erst der Raum, dann der Ort, dann alles andere. Nichts steht doppelt */
 function dingGruppen(r, ort) {
   const da = new Set(), neu = l => einmal(l).filter(k => !da.has(k) && da.add(k)), v = vorbild(r, ort), l = [];
-  const raum = neu(v ? v.q.dinge : []); if (raum.length) l.push(["raum", `Passt zu: ${r.name}`, raum, true]); l.push(["ort", `${raum.length ? "Mehr für" : "Passt zu"}: ${V.ORTE[ort].n}`, neu(dinge(ort)), !raum.length]);
+  const raum = neu(r ? raumDinge(r, v, ort) : []); if (raum.length) l.push(["raum", `Passt zu: ${r.name}`, raum, true]); l.push(["ort", `${raum.length ? "Mehr für" : "Passt zu"}: ${V.ORTE[ort].n}`, neu(dinge(ort)), !raum.length]);
   for (const [t, q] of V.DINGE) l.push(["g" + t, t, neu(q), false]); for (const [o, O] of Object.entries(V.ORTE)) l.push(["o" + o, O.n, neu(dinge(o)), false]); return l.filter(q => q[2].length);
 }
 
 function oeffnen(d, { fertig } = {}) {
   let f = V.sauber(kopie(Z.fallVon(d))), schritt = 0, start = !d.begonnen, zurueck = [], vor = [], letzte = null, vorrat = {}, B = null, andere = null, zeigeWeg = false, listeAuf = false, uhr = 0;
-  let pinsel = f.karte[0][0] === "." ? P.raeumeDa(f)[0] : f.karte[0][0], modusR = "malen", dingP = null, dingW = -1, figW = f.personen[0], look = null, bearbeite = null, entwurf = "", stufe = 2, ortW = "haus", grW = 6, loesung = false, markiert = [], raumD = null, klapp = {}, such = {};
+  let pinsel = f.karte[0][0] === "." ? P.raeumeDa(f)[0] : f.karte[0][0], modusR = "malen", dingP = null, dingW = -1, figW = f.personen[0], look = null, bearbeite = null, entwurf = "", stufe = 2, ortW = "haus", grW = 6, loesung = false, markiert = [], raumD = null, feldW = null, klapp = {}, such = {};
   const ort = () => Object.prototype.hasOwnProperty.call(V.ORTE, d.ort || "") ? d.ort : ortVon(f);
   const alt = document.activeElement, bg = document.createElement("div"); bg.className = "kr-bg";
   bg.innerHTML = `<div class="kr-ed" role="dialog" aria-modal="true" aria-label="Krimi-Rätsel bauen" tabindex="-1"><header><b>Krimi-Rätsel bauen</b><nav></nav><span class="kr-hist"><button class="wg-ik" data-x="rueck" title="Rückgängig (Strg+Z)" aria-label="Rückgängig">${IC.zurueck}</button><button class="wg-ik" data-x="vor" title="Wiederholen" aria-label="Wiederholen">${IC.vor}</button></span><button class="wg-k haupt" data-x="fertig">Fertig</button></header>
@@ -51,7 +58,7 @@ function oeffnen(d, { fertig } = {}) {
     merke(vorher, o.feld); andere = null; speichern(); male(o);
   }
   function merke(vorher, feld) { const jetzt = Date.now(); if (!(feld && letzte?.feld === feld && jetzt - letzte.t < 2500)) { zurueck.push(vorher); if (zurueck.length > 120) zurueck.shift(); } letzte = feld ? { feld, t: jetzt } : null; vor = []; }
-  function springe(von, nach) { if (!von.length) return; nach.push(JSON.stringify(f)); f = V.sauber(JSON.parse(von.pop())); vorrat = {}; letzte = null; andere = null; dingW = -1; bearbeite = null; if (!f.personen.includes(figW) && figW !== "") figW = f.personen[0]; if (!f.raeume[pinsel] && pinsel !== ".") pinsel = P.raeumeDa(f)[0]; popZu(); speichern(); male(); }
+  function springe(von, nach) { if (!von.length) return; feldW = null; nach.push(JSON.stringify(f)); f = V.sauber(JSON.parse(von.pop())); vorrat = {}; letzte = null; andere = null; dingW = -1; bearbeite = null; if (!f.personen.includes(figW) && figW !== "") figW = f.personen[0]; if (!f.raeume[pinsel] && pinsel !== ".") pinsel = P.raeumeDa(f)[0]; popZu(); speichern(); male(); }
   function pruefen() { B = P.befund(f); maleSchritte(); malePruef(); maleGriff(); if (schritt === 3) maleHinweise(); if (schritt === 4) maleBlatt(); }
   const aufsBlatt = () => AB.blattGeaendert?.();
 
@@ -73,7 +80,7 @@ function oeffnen(d, { fertig } = {}) {
     if (schritt === 0 && modusR === "tueren") for (const [x, y, r] of waende()) { const da = f.tueren.some(t => t[0] === x && t[1] === y && t[2] === r); s += r === "u" ? `<rect x="${x * 100 + 20}" y="${y * 100 + 84}" width="60" height="32" rx="9" class="tuer${da ? " da" : ""}"/>` : `<rect x="${x * 100 + 84}" y="${y * 100 + 20}" width="32" height="60" rx="9" class="tuer${da ? " da" : ""}"/>`; }
     if (schritt === 1 && f.dinge[dingW]) { const g = f.dinge[dingW]; s += R(g[1], g[2], P.breite(g), P.hoehe(g), "wahl"); }
     if (schritt >= 2 && !andere) { const p = f.loesung[figW]; if (p) s += `<circle cx="${p[0] * 100 + 50}" cy="${p[1] * 100 + 46}" r="48" class="wahl"/>`; }
-    if (popFeld) s += R(popFeld[0], popFeld[1], 1, 1, "wahl"); if (zieh?.geist) s += zieh.geist; griff.innerHTML = s;
+    const an = popFeld || (schritt === 1 ? feldW : null); if (an) s += R(an[0], an[1], 1, 1, "wahl"); if (zieh?.geist) s += zieh.geist; griff.innerHTML = s;
   }
   function waende() { const n = f.karte.length, l = []; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const k = f.karte[y][x]; if (y + 1 < n && f.karte[y + 1][x] !== k) l.push([x, y, "u"]); if (x + 1 < n && f.karte[y][x + 1] !== k) l.push([x, y, "r"]); } return l; }
   function maleBlatt() {
@@ -102,7 +109,7 @@ function oeffnen(d, { fertig } = {}) {
       ${d.begonnen ? `<button class="wg-k" data-x="startZu">Zurück zu meinem Rätsel</button>` : ""}</div>`; panel.scrollTop = 0;
   }
   const groessen = (n, k) => `<div class="wg-seg" role="group" aria-label="Größe">${[4, 5, 6, 7, 8, 9].map(i => `<button data-${k}="${i}" class="${i === n ? "an" : ""}" aria-pressed="${i === n}">${i} × ${i}</button>`).join("")}</div>`;
-  function neuerFall(g, s = 0) { vorrat = {}; start = false; schritt = s; pinsel = P.raeumeDa(g)[0]; figW = g.personen[0]; dingW = -1; dingP = null; look = null; bearbeite = null; tue(q => { Object.assign(q, g); }, { immer: true }); }
+  function neuerFall(g, s = 0) { feldW = null; vorrat = {}; start = false; schritt = s; pinsel = P.raeumeDa(g)[0]; figW = g.personen[0]; dingW = -1; dingP = null; look = null; bearbeite = null; tue(q => { Object.assign(q, g); }, { immer: true }); }
 
   /* ---------- Bedienfelder ---------- */
   function malePanel() { const s = panel.scrollTop, gleich = panel.dataset.s === String(schritt); panel.dataset.s = schritt; panel.innerHTML = [feldRaeume, feldDinge, feldFiguren, feldHinweise, feldFall][schritt]() + `<div class="kr-weiter">${schritt ? `<button class="wg-k" data-schritt="${schritt - 1}">Zurück</button>` : `<button class="wg-k" data-x="neu">Neu anfangen</button>`}${schritt < 4 ? `<button class="wg-k haupt" data-schritt="${schritt + 1}">Weiter: ${SCHRITTE[schritt + 1]}</button>` : `<button class="wg-k haupt" data-x="fertig">Fertig</button>`}</div>`; panel.scrollTop = gleich ? s : 0; }
@@ -147,6 +154,7 @@ function oeffnen(d, { fertig } = {}) {
   const ortFeld = () => `<label class="kr-ein kr-ortw"><span>Ort</span><select data-ortw aria-label="Ort">${Object.entries(V.ORTE).map(([k, o]) => `<option value="${k}"${k === ort() ? " selected" : ""}>${esc(o.n)}</option>`).join("")}</select></label>`;
   function feldDinge() {
     const g = f.dinge[dingW], k = g?.[0]; if (!f.raeume[raumD]) raumD = P.raeumeDa(f)[0];
+    if (feldW) return `<div class="kr-kopfz"><h2>Was steht hier?</h2><button class="wg-ik" data-x="feldZu" title="Auswahl schließen (Esc)" aria-label="Auswahl schließen">${IC.zu}</button></div><p class="kr-tipp">${wo(feldW)}</p>${auswahl("dingp")}`;
     return `<h2>Gegenstände</h2><p class="kr-tipp">Tippe im Plan auf ein Feld und such aus, was dort steht. Ziehen verschiebt. Oder wähle hier etwas und setze es mehrmals.</p>
       ${g ? `<div class="kr-kasten"><div class="kr-kopfz"><h3>${M[k].n}</h3><button class="wg-ik" data-x="dingWeg" title="Löschen (Entf)" aria-label="Löschen">${IC.weg}</button></div><p class="kr-tipp">${M[k].s ? "Hier kann eine Figur sein." : "Hier ist kein Platz für eine Figur."}</p>${V.DEHNBAR.has(k) ? `<div class="kr-reihe"><label>Breite</label><div class="wg-seg">${[1, 2, 3, 4].map(i => `<button data-dw="${i}" class="${P.breite(g) === i ? "an" : ""}">${i}</button>`).join("")}</div><label>Höhe</label><div class="wg-seg">${[1, 2, 3, 4].map(i => `<button data-dh="${i}" class="${P.hoehe(g) === i ? "an" : ""}">${i}</button>`).join("")}</div></div>${k === "teppich" ? `<div class="kr-dinge farben">${V.TEPPICH.map((c, i) => `<button data-teppich="${i}" aria-label="Farbe ${i + 1}">${dingBild("teppich", { c })}</button>`).join("")}</div>` : ""}` : ""}</div>` : ""}
       ${dingP ? `<div class="kr-pinsel">${dingBild(dingP)}<span><b>${M[dingP].n}</b> setzen: Tippe auf freie Felder.</span><button class="kr-klein" data-dingp="">Fertig</button></div>` : ""}${ortFeld()}<div class="kr-fuer" role="group" aria-label="Raum">${P.raeumeDa(f).map(q => `<button data-raumd="${q}" class="${q === raumD ? "an" : ""}" aria-pressed="${q === raumD}"><i style="background:${Krimi.mix(Krimi.BODEN[f.raeume[q].boden][0], f.raeume[q].ton, .35)}"></i>${esc(f.raeume[q].name || "Ohne Namen")}</button>`).join("")}</div>${auswahl("dingp")}${f.dinge.length ? `<button class="wg-k" data-x="dingeWeg">Alle Gegenstände entfernen</button>` : ""}`;
@@ -213,7 +221,8 @@ function oeffnen(d, { fertig } = {}) {
     const rechts = x + a + 10 + b <= w.width, links = x - 10 - b >= 0; pop.style.left = Math.max(6, Math.min(w.width - b - 6, rechts ? x + a + 10 : links ? x - b - 10 : x + a / 2 - b / 2)) + "px"; pop.style.top = Math.max(6, Math.min(w.height - h - 6, rechts || links ? y + a / 2 - h / 2 : y + a + 10 + h <= w.height ? y + a + 10 : y - h - 10)) + "px";
   }
   const wo = ([x, y]) => `${esc(f.raeume[f.karte[y][x]]?.name || "")}, Reihe ${y + 1}, Spalte ${x + 1}`;
-  function dingPop(z) { such.dingpop = ""; popAuf(z, `<div class="kr-popi">${auswahl("dingpop")}</div>`, wo(z), true); }
+  /* Am Computer wählt man in der Spalte, damit der Plan frei bleibt. Auf schmalen Bildschirmen kommt die Auswahl von unten */
+  function dingPop(z) { if (innerWidth > 860) { feldW = z; such.dingp = ""; delete klapp.dingpraum; malePanel(); panel.scrollTop = 0; maleGriff(); return; } such.dingpop = ""; popAuf(z, `<div class="kr-popi">${auswahl("dingpop")}</div>`, wo(z), true); }
   /* wächst die Auswahl beim Aufklappen, bleibt sie im Bild */
   const popRuecken = () => { if (pop.hidden || pop.classList.contains("gross") && innerWidth <= 860) return; const h = $(".kr-plan").clientHeight; pop.style.top = Math.max(6, Math.min(h - pop.offsetHeight - 6, parseFloat(pop.style.top) || 6)) + "px"; };
   const vv = window.visualViewport, tastatur = () => pop.style.setProperty("--unten", Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) + "px"); vv?.addEventListener("resize", tastatur);
@@ -245,8 +254,8 @@ function oeffnen(d, { fertig } = {}) {
     if (ab) { maleGriff(); return; }
     if (q.art === "ding") {
       if (q.weit && q.i >= 0) { const dx = q.z[0] - q.von[0], dy = q.z[1] - q.von[1]; dingW = q.i; tue(h => { const g = h.dinge[q.i], n = h.karte.length; g[1] = Math.max(0, Math.min(n - P.breite(g), g[1] + dx)); g[2] = Math.max(0, Math.min(n - P.hoehe(g), g[2] + dy)); }); }
-      else if (q.i >= 0) { dingW = dingW === q.i ? -1 : q.i; popZu(); maleGriff(); malePanel(); if (dingW >= 0) panel.scrollTop = 0; }
-      else if (dingP) setzeDing(dingP, q.z); else if (f.karte[q.z[1]][q.z[0]] !== ".") { dingW = -1; raumD = f.karte[q.z[1]][q.z[0]]; malePanel(); dingPop(q.z); }
+      else if (q.i >= 0) { feldW = null; dingW = dingW === q.i ? -1 : q.i; popZu(); maleGriff(); malePanel(); if (dingW >= 0) panel.scrollTop = 0; }
+      else if (dingP) setzeDing(dingP, q.z); else if (feldW && key(feldW) === key(q.z)) X.feldZu(); else if (f.karte[q.z[1]][q.z[0]] !== ".") { dingW = -1; raumD = f.karte[q.z[1]][q.z[0]]; malePanel(); dingPop(q.z); }
       return;
     }
     if (q.weit && q.id) { figW = q.id; tue(h => { const da = figAuf(q.z); if (da && da !== q.id) h.loesung[da] = h.loesung[q.id]; h.loesung[q.id] = q.z; }); }
@@ -257,7 +266,7 @@ function oeffnen(d, { fertig } = {}) {
   function setzeDing(k, z) {
     const w = M[k].w || 1, h = M[k].h || 1, voll = new Set(f.dinge.flatMap(P.zellen)), r = f.karte[z[1]][z[0]]; let pl = null;
     for (let b = 0; b < h && !pl; b++) for (let a = 0; a < w && !pl; a++) { const x = z[0] - a, y = z[1] - b, l = P.zellen([k, x, y]); if (l.every(q => { const [i, j] = P.xy(q); return f.karte[j]?.[i] === r && !voll.has(q); })) pl = [x, y]; }
-    if (!pl) { melde(`Für ${M[k].n} sind hier ${w * h} freie Felder in einem Raum nötig.`); return; } popZu(); tue(g => { g.dinge.push(k === "teppich" ? [k, ...pl, { c: V.TEPPICH[g.dinge.length % V.TEPPICH.length] }] : [k, ...pl]); }); dingW = dingP ? -1 : f.dinge.length - 1; maleGriff(); malePanel();
+    if (!pl) { melde(`Für ${M[k].n} sind hier ${w * h} freie Felder in einem Raum nötig.`); return; } popZu(); feldW = null; tue(g => { g.dinge.push(k === "teppich" ? [k, ...pl, { c: V.TEPPICH[g.dinge.length % V.TEPPICH.length] }] : [k, ...pl]); }); dingW = dingP ? -1 : f.dinge.length - 1; maleGriff(); malePanel();
   }
   let meldeUhr = 0; function melde(t) { let el = $(".kr-melde"); if (!el) { el = document.createElement("div"); el.className = "kr-melde"; el.setAttribute("role", "status"); $(".kr-ed").appendChild(el); } el.textContent = t; clearTimeout(meldeUhr); meldeUhr = setTimeout(() => el.remove(), 3600); }
 
@@ -268,7 +277,7 @@ function oeffnen(d, { fertig } = {}) {
 
   /* ---------- Aktionen ---------- */
   const X = {
-    fertig: () => zu(), popZu, rueck: () => springe(zurueck, vor), vor: () => springe(vor, zurueck), liste() { listeAuf = !listeAuf; malePruef(); },
+    fertig: () => zu(), popZu, feldZu() { feldW = null; malePanel(); maleGriff(); }, rueck: () => springe(zurueck, vor), vor: () => springe(vor, zurueck), liste() { listeAuf = !listeAuf; malePruef(); },
     neu() { start = true; male(); }, startZu() { start = false; male(); }, leer() { const g = V.leer(grW), O = V.ORTE[ortW]; g.raeume = { A: O.raeume[0], B: O.raeume[1] }; g.welt = O.welt; g.tueren = V.tuerenSetzen(g.karte); d.ort = ortW; neuerFall(V.sauber(g)); }, wuerfelOrt() { d.ort = ortW; const g = V.wuerfeln(ortW, grW), hier = V.OPFER.filter(o => opferOrt(o) === ortW), l = hier.length ? hier : V.OPFER.filter(o => !opferOrt(o)), { n, ...o } = l[Math.floor(Math.random() * l.length)] || V.OPFER[0]; void n; neuerFall(V.sauber({ ...g, ...o })); },
     tuerAuto() { tue(g => { g.tueren = V.tuerenSetzen(g.karte); }); }, tuerWeg() { tue(g => { g.tueren = []; }); },
     raumNeu() { raumPop("neu", "Welcher Raum kommt dazu?"); }, raumArt() { raumPop(pinsel, "Was für ein Raum ist das?"); },
@@ -293,7 +302,7 @@ function oeffnen(d, { fertig } = {}) {
     if (!B?.steht) { gehe(2); melde("Stell zuerst alle Figuren richtig auf."); return; } const el = $(".kr-ed"); el.classList.add("rechnet"); bearbeite = null; schritt = 3;
     setTimeout(() => { let r = null; try { r = P.ergaenze(f, stufe, { behalten, zeit: 1300 }); } catch (e) { console.error(e); } el.classList.remove("rechnet"); if (!r) { melde("Dafür habe ich keine passenden Hinweise gefunden. Probiere eine andere Stufe oder stell die Figuren um."); malePanel(); return; } frei(); tue(g => { g.hinweise = r.hinweise; if (!behalten) g.spuren = []; }); if (r.stufe && r.stufe !== stufe) melde(`Hier geht es nur mit der Stufe „${STUFE[r.stufe]}“ auf.`); }, 40);
   }
-  function gehe(s) { schritt = Math.max(0, Math.min(4, s)); start = false; andere = null; markiert = []; bearbeite = null; dingP = null; popZu(); if (schritt === 3 && figW === "?") figW = f.personen[0]; male(); if (schritt === 3) maleHinweise(); }
+  function gehe(s) { schritt = Math.max(0, Math.min(4, s)); start = false; andere = null; markiert = []; bearbeite = null; dingP = null; feldW = null; popZu(); if (schritt === 3 && figW === "?") figW = f.personen[0]; male(); if (schritt === 3) maleHinweise(); }
 
   /* Eingaben: Text sofort übernehmen, das Bedienfeld dabei nicht neu bauen */
   function feld(k, v, ende) {
@@ -314,7 +323,7 @@ function oeffnen(d, { fertig } = {}) {
     if (s.ort) { ortW = s.ort; return maleStart(); } if (s.grw) { grW = +s.grw; return maleStart(); } if (s.raumd) { raumD = s.raumd; delete klapp.dingpraum; malePanel(); return; } if (s.fertig) { delete d.ort; return neuerFall(V.ausFertig(V.fertige().find(q => q.id === s.fertig))); }
     if (s.gr) return groesse(+s.gr); if (s.modusr) { modusR = s.modusr; malePanel(); return maleGriff(); } if (s.pinsel) { pinsel = s.pinsel; return malePanel(); } if (s.raumart !== undefined) return raumArt(s.raumart);
     if (s.boden || s.ton || s.tapete) { const k = s.boden ? "boden" : s.ton ? "ton" : "tapete"; if (f.raeume[pinsel]) tue(g => { g.raeume[pinsel][k] = s[k]; }); else { vorrat[pinsel][k] = s[k]; malePanel(); } return; }
-    if (s.dingp !== undefined) { dingP = s.dingp && s.dingp !== dingP ? s.dingp : null; dingW = -1; popZu(); malePanel(); return maleGriff(); } if (s.dingpop) return setzeDing(s.dingpop, popFeld);
+    if (s.dingp && feldW) return setzeDing(s.dingp, feldW); if (s.dingp !== undefined) { dingP = s.dingp && s.dingp !== dingP ? s.dingp : null; dingW = -1; popZu(); malePanel(); return maleGriff(); } if (s.dingpop) return setzeDing(s.dingpop, popFeld);
     if (s.dw || s.dh) return tue(g => { const q = g.dinge[dingW]; q[3] = { ...(q[3] || {}), w: +(s.dw || P.breite(q)), h: +(s.dh || P.hoehe(q)) }; }); if (s.teppich) return tue(g => { const q = g.dinge[dingW]; q[3] = { ...(q[3] || {}), c: V.TEPPICH[+s.teppich] }; });
     if (s.fig) { figW = s.fig; malePanel(); return maleGriff(); } if (s.look) { look = look === s.look ? null : s.look; figW = s.look; malePanel(); return maleGriff(); }
     if (s.besetz) return tue(g => { const w = g.wer[look], b = s.besetz, vorherN = Leute.L[w.b]?.n; const n = w.n, r = w.r; delete w.wie; if (r === Leute.L[w.b]?.r) { w.r = Leute.L[b].r; if (Leute.L[b].k) w.k = 1; else delete w.k; } if (n === vorherN && Leute.L[b].n[0] === n[0]) umbenennen(g, look, Leute.L[b].n); w.b = b; });
@@ -339,7 +348,7 @@ function oeffnen(d, { fertig } = {}) {
     if (!bg.isConnected) return; const ein = /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && e.target.type !== "checkbox", s = e.key.toLowerCase(); e.stopPropagation();
     if ((e.ctrlKey || e.metaKey) && (s === "z" || s === "y")) { e.preventDefault(); if (ein) e.target.blur(); return s === "y" || e.shiftKey ? X.vor() : X.rueck(); }
     if (e.key === "Enter" && e.target.classList.contains("kr-satz")) { e.preventDefault(); return X.satzNeu(); } if (e.key === "Enter" && e.target.dataset.satz !== undefined) { e.preventDefault(); return X.satzOk(); }
-    if (e.key === "Escape") { e.preventDefault(); if (!pop.hidden) return popZu(); if (bearbeite !== null) { bearbeite = null; frei(); return maleHinweise(); } if (dingP) { dingP = null; return malePanel(); } if (start && d.begonnen) return X.startZu(); return zu(); }
+    if (e.key === "Escape") { e.preventDefault(); if (!pop.hidden) return popZu(); if (feldW) return X.feldZu(); if (bearbeite !== null) { bearbeite = null; frei(); return maleHinweise(); } if (dingP) { dingP = null; return malePanel(); } if (start && d.begonnen) return X.startZu(); return zu(); }
     if ((e.key === "Delete" || e.key === "Backspace") && !ein) { if (schritt === 1 && dingW >= 0) X.dingWeg(); else if (schritt === 2 && f.loesung[figW]) tue(g => { delete g.loesung[figW]; }); }
     if (e.key === "Tab") { const l = [...bg.querySelectorAll("button:not(:disabled),input,select,textarea,summary")].filter(q => q.offsetParent); if (e.shiftKey && document.activeElement === l[0]) { e.preventDefault(); l[l.length - 1].focus(); } else if (!e.shiftKey && document.activeElement === l[l.length - 1]) { e.preventDefault(); l[0].focus(); } }
   };
