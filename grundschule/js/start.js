@@ -59,7 +59,7 @@
     blaetter: { name: "Arbeitsblätter", klein: "zuletzt bearbeitet, als Stapel", icon: IC.ordner, std: "S", zeichne: blaetter },
     zettel: { name: "Zettel", klein: "deine Zettel mit Herkunft", icon: IC.zettel, std: "S", zeichne: zettel },
     schnell: { name: "Schnellstart", klein: "Blatt, Tafel, Stunde, Baustein", icon: IC.blitz, std: "S", zeichne: schnell },
-    merk: { name: "Merkliste", klein: "Themen und Ideen", icon: IC.merk, std: "S", zeichne: merk },
+    merk: { name: "Merkliste", klein: "Themen, Stunden, Blätter, Ideen", icon: IC.merk, std: "S", zeichne: merk },
   };
   const kopfW = (titel, rechts = "") => `<div class="stw-k"><h3>${titel}</h3>${rechts ? `<div class="stw-r">${rechts}</div>` : ""}</div>`;
   const ohneKlasse = () => `<a class="stw-leer" href="#/gestalten/planung">${IC.kal}<span>Klasse und Stundenplan in der Stundenplanung anlegen</span></a>`;
@@ -377,16 +377,13 @@
     box.onkeydown = e => { if (e.key === "Enter" && e.target.closest?.("[data-tafel]")) document.querySelector("#kKlasse")?.click(); };
   }
 
-  /* Merkliste: Themen und gemerkte Klassenleben-Ideen („kl:<id>“), in der Reihenfolge des Merkens */
+  /* Merkliste (js/merkliste.js), in der Reihenfolge des Merkens; ein Blatt öffnet sich gleich hier groß */
   async function merk(box, w) {
-    const kl = C.Z.merk.some(k => k.startsWith("kl:")) ? await C.klassenleben().catch(() => null) : null;
-    const l = C.Z.merk.map(key => {
-      const t = C.Z.index.find(t => t.fach + "/" + t.id === key);
-      if (t) return { href: `#/thema/${t.fach}/${t.id}`, f: `var(--${t.fach})`, bild: t.bild, titel: t.titel };
-      const e = kl?.eintraege.find(e => "kl:" + e.id === key);
-      return e && { href: `#/gestalten/klassenleben/${e.kategorie}/${e.id}`, f: kl.kategorien.find(k => k.id === e.kategorie)?.farbe, bild: `bilder/gestalten/${e.kategorie}.svg`, titel: e.titel };
-    }).filter(Boolean);
-    box.innerHTML = kopfW("Merkliste", l.length ? `<a class="stw-mehr" href="#/merkliste">Alle${IC.rechts}</a>` : "") + (l.length ? `<div class="stw-mk" style="--n:${w.g === "S" ? 2 : l.length < 5 || l.length > 6 && (w.g === "M" || l.length < 9) ? 4 : l.length < 7 ? 3 : 6}">${l.slice(0, w.g === "S" ? 4 : w.g === "M" ? 8 : 12).map(x => `<a href="${x.href}" style="--f:${x.f}">${themaBild(x)}<b>${esc(x.titel)}</b></a>`).join("")}</div>` : `<div class="stw-hin">Im Thema mit dem Lesezeichen merken</div>`);
+    const l = (await window.Merk.eintraege(C)).map(({ key, art, t, s, b, e, kat }) =>
+      art === "kl" ? { href: `#/gestalten/klassenleben/${e.kategorie}/${e.id}`, f: kat?.farbe, bild: `bilder/gestalten/${e.kategorie}.svg`, titel: e.titel }
+        : { f: `var(--${t.fach})`, bild: t.bild, ...(art === "thema" ? { href: `#/thema/${t.fach}/${t.id}`, titel: t.titel }
+          : art === "stunde" ? { href: `#/gestalten/planung/beispiele/${s.id}`, titel: s.titel, art: "Beispielstunde" } : { href: "#/merkliste", blatt: key, titel: b.name, art: "Arbeitsblatt" }) });
+    box.innerHTML = kopfW("Merkliste", l.length ? `<a class="stw-mehr" href="#/merkliste">Alle${IC.rechts}</a>` : "") + (l.length ? `<div class="stw-mk" style="--n:${w.g === "S" ? 2 : l.length < 5 || l.length > 6 && (w.g === "M" || l.length < 9) ? 4 : l.length < 7 ? 3 : 6}">${l.slice(0, w.g === "S" ? 4 : w.g === "M" ? 8 : 12).map(x => `<a href="${x.href}"${x.blatt ? ` data-mzblatt="${esc(x.blatt)}"` : ""} style="--f:${x.f}">${themaBild(x)}<b>${esc(x.titel)}</b>${x.art ? `<small>${x.art}</small>` : ""}</a>`).join("")}</div>` : `<div class="stw-hin">Mit dem Lesezeichen merken</div>`);
   }
 
   /* ---------- Seite ---------- */

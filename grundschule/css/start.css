@@ -377,10 +377,11 @@ html.gs-dunkel .stw-sp-papier:not(.leer){filter:invert(.86) hue-rotate(180deg);b
 /* Merkliste */
 .stw-mk{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));gap:14px 12px}
 .stw-mk a{display:flex;flex-direction:column;gap:7px;text-decoration:none;color:var(--tinte);min-width:0}
-.stw-mk .stw-ic{width:100%;height:auto;flex:1 0 auto;aspect-ratio:16/9;border-radius:14px;position:relative}
+.stw-mk .stw-ic{width:100%;height:auto;flex:none;aspect-ratio:16/9;border-radius:14px;position:relative}
 .stw-mk .stw-ic img{position:absolute;inset:0;padding:8px}
 .stw-mk .stw-ic img.foto{padding:0}
 .stw-mk b{font-size:13px;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stw-mk small{margin-top:-5px;font-size:12.5px;font-weight:700;color:var(--grau)}
 .stw-mk a:hover b{color:var(--akzent)}
 
 /* Anpassen */
