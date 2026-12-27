@@ -1,0 +1,33 @@
+/* Übersicht aller fertigen Arbeitsblätter (js/blaetter-uebersicht.js); die Karten stehen in css/thema-blaetter.css */
+.bu-kopf{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.bu-kopf h2{flex:1 1 auto;margin:0;font-size:26px;font-weight:800;line-height:1.25}
+.bu-kopf h2 a{text-decoration:none}
+.bu-kopf h2 a:hover{text-decoration:underline}
+.bu-kopf .knopf{height:40px;padding:0 15px;font-size:15px}
+.bu-alle{margin-top:14px;height:36px}
+.bu-filter{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+.bu-such{display:flex;align-items:center;gap:10px;height:48px;max-width:620px;padding:0 16px;border-radius:13px;background:var(--karte);border:1.5px solid var(--linie);color:var(--grau)}
+.bu-such:focus-within{border-color:var(--akzent)}
+.bu-such svg{width:20px;height:20px;flex:none}
+.bu-such input{flex:1;min-width:0;border:0;outline:0;background:none;font:600 16px Nunito,sans-serif;color:var(--tinte)}
+.bu-bereiche{display:flex;flex-wrap:wrap;gap:6px}
+.bu-bereiche a{display:flex;align-items:center;min-height:36px;padding:0 13px;border-radius:99px;background:var(--flaeche);color:var(--grau);font-size:14.5px;font-weight:700;text-decoration:none}
+.bu-bereiche a:hover{color:var(--tinte)}
+.bu-bereiche a.an{background:var(--akzent-hell);color:var(--akzent-text,var(--akzent))}
+.bu-zahl{margin:16px 0 0;min-height:1.6em;color:var(--grau);font-size:14.5px}
+.bu-g{margin-top:22px;padding-top:20px;border-top:1px solid var(--linie);content-visibility:auto;contain-intrinsic-size:auto 330px}
+.bu-g:first-child{margin-top:6px}
+.bu-g h3{margin:0 0 14px;font-size:19px;font-weight:800}
+.bu-g h3 a{text-decoration:none}
+.bu-g h3 a:hover{color:var(--f);text-decoration:underline}
+.bu .tb-blatt{width:168px}
+.bu-kl{color:var(--grau)}
+.bu .tb-sterne,.bu .tb-stufe{order:1}
+.bu-leer{padding:30px 0;color:var(--grau)}
+.bu-leer .knopf{height:40px;font-size:15px}
+@media (max-width:700px){
+  .bu-kopf h2{flex-basis:100%;font-size:22px}
+  .bu .tb-blatt{width:auto}
+  .bu-bereiche{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px;scrollbar-width:none}
+  .bu-bereiche a{flex:none;min-height:40px}
+}

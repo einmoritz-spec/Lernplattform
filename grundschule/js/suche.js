@@ -1,4 +1,4 @@
-/* Portal-Suche (Taste f): Themen, Eigenes (Arbeitsblätter, Planungen, Zettel, Notizen), Beispielstunden, Bausteine, Klassenleben,
+/* Portal-Suche (Taste f): Themen, Eigenes (Arbeitsblätter, Planungen, Zettel, Notizen), fertige Arbeitsblätter, Beispielstunden, Bausteine, Klassenleben,
    Referendariat, Arten, Lehrplan, Zeitschriften und Werkzeuge. „Alles“ zeigt je Bereich die besten Treffer, ein Chip (oder die Bereichszeile) alle eines Bereichs.
    Zustand und Helfer kommen aus app.js (Suche.binden). Bausteine: daten/bausteine-suche.json (tools/bausteine_index.py).
    Eigenes wird nur hier im Browser durchsucht; Beobachtungen zu Kindern (js/beobachtung/) tauchen hier absichtlich nie auf. */
@@ -19,14 +19,14 @@ window.Suche = (() => {
     regler: '<path d="M4 7h10M4 17h6M18 7h2M14 17h6"/><circle cx="16" cy="7" r="2"/><circle cx="12" cy="17" r="2"/>', disk: "M5 3h11l3 3v15H5zM8 3v5h7V3M8 21v-7h8v7", wolke: "M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5M12 11v8M9 16l3 3 3-3", mond: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z", buch: "M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5", bild: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>', lesez: "M6 3h12v18l-6-4-6 4z",
   };
   /* Bereiche in fester Reihenfolge; n = Treffer in „Alles“ */
-  const BEREICHE = [["themen", "Themen", 6], ["auf", "Öffnen", 3], ["blaetter", "Meine Arbeitsblätter", 4], ["planung", "Meine Planungen", 4], ["zettel", "Zettel und Notizen", 4],
+  const BEREICHE = [["themen", "Themen", 6], ["auf", "Öffnen", 3], ["fertig", "Fertige Arbeitsblätter", 4], ["blaetter", "Meine Arbeitsblätter", 4], ["planung", "Meine Planungen", 4], ["zettel", "Zettel und Notizen", 4],
     ["stunden", "Beispielstunden", 3], ["bausteine", "Bausteine", 5], ["klassenleben", "Klassenleben", 4], ["druck", "Zum Ausdrucken", 4], ["referendariat", "Referendariat", 4], ["arten", "Arten", 4], ["lehrplan", "Lehrplan", 4], ["zeitschriften", "Zeitschriften", 4]];
-  const KURZ = { blaetter: "Arbeitsblätter", planung: "Planungen", zettel: "Zettel" };
+  const KURZ = { fertig: "Fertige Blätter", blaetter: "Meine Blätter", planung: "Planungen", zettel: "Zettel" };
   /* Werkzeuge und Seiten: [Name, Adresse bzw. „@Knopf“, Zeichen, Stichwörter] */
   const SEITEN = [["Beispielstunden", "#/gestalten/planung/beispiele", "tafel", "beispielstunde fertige stunde unterrichtsentwurf stundenentwurf musterstunde vorlage"], ["Timer", "#/klasse/timer", "timer", "uhr stoppuhr zeit tafel"], ["Lautstärke-Ampel", "#/klasse/laut", "tafel", "laut leise mikrofon"], ["Arbeitsform", "#/klasse/arbeit", "tafel", "einzelarbeit partnerarbeit auftrag"],
     ["Tagesplan", "#/klasse/ablauf", "tafel", "tagesablauf stunden"], ["Namen ziehen", "#/klasse/ziehen", "kinder", "zufall kind auswählen"], ["Gruppen bilden", "#/klasse/gruppen", "kinder", "paare partner einteilen teams"],
     ["Sitzplan", "#/klasse/sitzplan", "sitz", "sitzordnung tische plätze"], ["Klassenliste", "#/klasse/liste", "kinder", "namen schüler regeln niveau"], ["Beobachtungen", "#/gestalten/beobachtungen", "verlauf", "lernstand elterngespräch zeugnis lernentwicklung kind"],
-    ["Stundenplanung", "#/gestalten/planung", "kal", "stunde planen woche stundenplan entwurf"], ["Jahresplan", "#/gestalten/jahr", "kal", "stoffverteilung ferien"], ["Meine Arbeitsblätter", "#/arbeitsblatt/alle", "blatt", "blätter übersicht"], ["Neues Arbeitsblatt", "#/arbeitsblatt/neu/leer", "blatt", "erstellen editor"],
+    ["Stundenplanung", "#/gestalten/planung", "kal", "stunde planen woche stundenplan entwurf"], ["Jahresplan", "#/gestalten/jahr", "kal", "stoffverteilung ferien"], ["Fertige Arbeitsblätter", "#/blaetter", "blatt", "blätter vorlagen kopiervorlage übersicht material drucken"], ["Meine Arbeitsblätter", "#/arbeitsblatt/alle", "blatt", "blätter übersicht"], ["Neues Arbeitsblatt", "#/arbeitsblatt/neu/leer", "blatt", "erstellen editor"],
     ["Merkliste", "#/merkliste", "lesez", "gemerkt"], ["Zettel", "#/zettel", "notiz", "notizen post-it"], ["Galerie", "#/galerie", "bild", "bilder fotos"], ["Referendariat", "#/referendariat", "buch", "seminar unterlagen prüfung formulare"],
     ["Einstellungen", "@#kFaecher", "regler", "bundesland länder lehrpläne fächer ausblenden ändern"], ["Lehrplan", "@#kLehrplan", "buch", "lehrpläne kompetenzen bildungsstandards perspektivrahmen mathe deutsch sachunterricht"],
     ["Wortschatz", "@#kFach", "buch", "fachwörter wörter wortkarten"], ["Zeitschriften", "#/zeitschriften", "buch", "hefte grundschulmagazin artikel"], ["Sichern & Laden", "@#kSichern", "disk", "backup datensicherung speichern sync synchronisieren übertragen"],
@@ -84,7 +84,7 @@ window.Suche = (() => {
   }
 
   /* ---------- Quellen (einmal vorbereitet, Eigenes bei jedem Öffnen frisch) ---------- */
-  let Q = {}, bs = null, volltextLaeuft = false, stundenRoh = null, refRoh = null, wegeRoh = null;
+  let Q = {}, bs = null, volltextLaeuft = false, stundenRoh = null, blaetterRoh = null, refRoh = null, wegeRoh = null;
   const lies = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   const feld = (o, titel, text) => Object.defineProperties(o, { titel0: { value: titel }, ti: { value: glatt(titel) }, tx: { value: glatt(text) } });
   const fachFarbe = f => FAECHER[f] ? `var(--${f})` : "var(--akzent)";
@@ -141,6 +141,11 @@ window.Suche = (() => {
     const t = Z.index.find(t => themaKey(t) === s.thema);
     return feld({ s, t, kl: s.klasse, roh: s.kurz }, s.titel, s.kurz + " " + (t?.titel || ""));
   });
+  /* fertige Blätter der Themen und Beispielstunden (js/thema-blaetter.js) */
+  const fertige = () => Q.fertig ||= !blaetterRoh ? null : Z.index.filter(passtLand).flatMap(t => (blaetterRoh[themaKey(t)] || []).map(e => {
+    const x = ThemaBlaetter.eintrag(e);
+    return feld({ href: `#/blaetter/${x.von}/${x.id}`, kl: x.klasse, b: x.name, roh: x.kurz, k: `${t.titel} · Kl. ${x.klasse}`, ic: IC.blatt, f: fachFarbe(t.fach) }, x.name, x.kurz + " " + t.titel + " blatt blätter");
+  }));
   /* Stationen des Referendariats (Schritte, „Gut zu wissen“, Teile des Entwurfs) und die Unterlagen */
   const refWege = () => {
     const f = (h, b, k, text) => feld({ href: "#/referendariat/" + h, b, k: "Referendariat · " + k, ic: IC.buch, f: "var(--zs-gsz)" }, b, text + " " + k + " referendariat");
@@ -197,6 +202,7 @@ window.Suche = (() => {
     E.auf = top(auf(), F).filter(x => x.s >= 2);
     for (const k of ["blaetter", "planung", "zettel", "bausteine"]) E[k] = top(Q[k], F);
     E.stunden = top(stunden(), F);
+    E.fertig = top(fertige(), F);
     E.klassenleben = top(klassenl(), F);
     /* Name der Kategorie („Vertretungsstunden“) zählt wie ein Titel */
     for (const t of E.klassenleben) if (t.w.every(x => t.x.kat.includes(" " + x))) { t.s += 6; t.rang = 2; }
@@ -232,7 +238,7 @@ window.Suche = (() => {
     return v[b.length];
   }
   const vokabeln = () => woerter([...Z.index.map(t => t.titel + " " + t.kurz), ...lehrplan().map(x => x.titel0),
-      ...[Q.bausteine, klassenl(), stunden(), referendariat(), arten(), auf(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
+      ...[Q.bausteine, klassenl(), stunden(), fertige(), referendariat(), arten(), auf(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
   function aehnlich(w, vok) {
     if (w.length < 5 || vok.has(w)) return null;   // bekannte Wörter nicht „verbessern“
     const max = w.length > 9 ? 2 : 1;
@@ -290,7 +296,7 @@ window.Suche = (() => {
     else {
       /* Reihenfolge: ganzes Wort im Titel (Themen: irgendein Titeltreffer), dann Themen mit dem Wort im Text, dann Wortanfang im Titel; sonst fest */
       const stufe = k => k === "themen" ? (E[k].some(t => t.titel) ? 3 : E[k][0].ganz ? 2 : 0) : Math.max(...E[k].map(t => [0, 1, 3][t.rang]));
-      const st = Object.fromEntries(da.map(([k]) => [k, stufe(k)])), reihe = [...da].sort((a, b) => st[b[0]] - st[a[0]]);
+      const st = Object.fromEntries(da.map(([k]) => [k, k === "fertig" && /(^| )(ab|arbeitsblatt|arbeitsblaetter)( |$)/.test(glatt(q)) ? 4 : stufe(k)])), reihe = [...da].sort((a, b) => st[b[0]] - st[a[0]]);
       box.innerHTML = reihe.map(([k, n, m]) => { const l = E[k], titelZ = l.filter(t => t.titel).length, zeig = l.slice(0, titelZ ? Math.min(m, Math.max(titelZ, 2)) : Math.min(m, 3));
         return `<button class="su-gr" data-b="${k}" ${l.length > zeig.length ? "" : "disabled"}>${n}${l.length > zeig.length ? `<span>${l.length > 99 ? "99+" : l.length}${svg(IC.rechts)}</span>` : ""}</button>` + z(k, zeig); }).join("");
     }
@@ -314,6 +320,8 @@ window.Suche = (() => {
     /* Beispielstunden und Referendariat erst jetzt laden */
     if (!stundenRoh) fetch("daten/beispielstunden.json").then(r => r.json()).then(d => { stundenRoh = d; Q.stunden = null; nachladen(); }).catch(() => { });
     else Q.stunden = null;   // ausgeblendete Fächer können sich geändert haben
+    if (!blaetterRoh) window.ThemaBlaetter?.verzeichnis().then(d => { if (!Object.keys(d).length) return; blaetterRoh = d; Q.fertig = null; nachladen(); });
+    else Q.fertig = null;
     if (!refRoh) fetch("daten/referendariat.json").then(r => r.json()).then(d => { refRoh = d; Q.ref = null; nachladen(); }).catch(() => { });
     if (!wegeRoh) fetch("daten/referendariat-wege.json").then(r => r.json()).then(d => { wegeRoh = d; Q.ref = null; nachladen(); }).catch(() => { });
     if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; nachladen(); }).catch(() => { }); }
@@ -339,5 +347,7 @@ window.Suche = (() => {
       if (!a.dataset.zs) zu(); // Zeitschriften schließt die Suche selbst (app.js)
     };
   }
-  return { auf: auf_, binden };
+  /* für andere Listen (js/blaetter-uebersicht.js): Einträge mit ti (Titel) und tx (Text), beide durch glatt, mit derselben Sprache vergleichen */
+  const vergleich = q => { const F = frage(q); return { klasse: F.klasse, punkte: x => passt(F, x.ti, x.tx) }; };
+  return { auf: auf_, binden, glatt, vergleich };
 })();

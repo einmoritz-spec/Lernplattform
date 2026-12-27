@@ -8,6 +8,12 @@ Im Reiter „Aufgaben & Material“ stehen zuerst alle fertigen Arbeitsblätter 
 - Verzeichnis `daten/arbeitsblaetter.json`, erzeugt mit `node tools/beispielstunden/werkzeug.js index`.
 - Code: `js/thema-blaetter.js`, `css/thema-blaetter.css`. In der Planung heißen die eigenen Blätter `ab:<fach>/<id>`.
 
+## Übersicht aller Blätter
+- `#/blaetter` (Kachel „Arbeitsblätter“ auf der Startseite, „Fertige Blätter“ im Editor unter Datei): alle Blätter nach Thema, mit Fach, Bereich, Klasse und Suche. Code: `js/blaetter-uebersicht.js`, `css/blaetter-uebersicht.css`; Karte, Vorschau und Großansicht teilt sie mit der Themenseite (`js/thema-blaetter.js`).
+- Jedes Blatt hat eine Adresse: `#/blaetter/<von>/<id>`, z. B. `#/blaetter/ab:mathe/geld/k2`. Die Portal-Suche führt dorthin (Gruppe „Fertige Arbeitsblätter“).
+- Neue Blätter erscheinen nach `werkzeug.js index` von selbst.
+- Test: `node grundschule/tools/test/blaetter_uebersicht_test.js`.
+
 ## Prüfen
 Server im Repo-Ordner: `python3 -m http.server 8765`. Dann `node tools/beispielstunden/werkzeug.js pruefen ab:<fach>/<id> --bilder <Ordner>` (alle: `ab:alle`), als letzter Schritt `fest ab:<fach>/<id>` und noch einmal `pruefen`.
 

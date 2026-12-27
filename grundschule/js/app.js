@@ -328,7 +328,7 @@ function zeigeStart() {
   document.body.classList.add("startseite");
   kopf(""); unterleiste("");
   const zahl = f => Z.index.filter(t => t.fach === f && passtLand(t)).length;
-  const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "arbeitsblatt/alle", trenn: true }];
+  const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "blaetter", trenn: true }];
   Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden, klassenleben, ladeSkript, sucheAuf });
 }
 
@@ -1339,6 +1339,13 @@ function zeigeMerkliste() {
   kopf(""); unterleiste("");
   return Merk.seite(haupt(), { Z, klassenleben, klBereit: klassenlebenVorbereiten, karte, kern: blattKern, da: nochDa() });
 }
+/* Übersicht aller fertigen Arbeitsblätter (js/blaetter-uebersicht.js) */
+async function zeigeBlaetter(teile) {
+  kopf(""); unterleiste(""); const da = nochDa();
+  await Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), cssLaden("css/blaetter-uebersicht.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/blaetter-uebersicht.js")]);
+  if (da()) await BlaetterUebersicht.zeige(haupt(), { teile, da, themen: Z.index.filter(passtLand), faecher: faecherSichtbar().map(f => [f, fachName(f)]), bereiche: f => FAECHER[f].bereiche,
+    klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (location.hash === "#/blaetter") route(); else location.hash = "#/blaetter"; } });
+}
 /* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
 function laderZoom() {
@@ -2048,6 +2055,7 @@ function ebeneHoeher(h) {
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "referendariat" && p[1]) return "#/referendariat";
+  if (p[0] === "blaetter" && p[1]) return p[2] ? `#/blaetter/${p[1].replace(/^ab:/, "")}` : "#/blaetter";
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[2]) return `#/gestalten/${p[1]}`;
@@ -2125,6 +2133,7 @@ async function routeZeigen(p) {
   else if (p[0] === "merkliste") zeigeMerkliste();
   else if (p[0] === "zettel") { kopf(""); unterleiste(""); window.Zettel?.seite(haupt()); }
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
+  else if (p[0] === "blaetter") await zeigeBlaetter(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "referendariat") { kopf("referendariat"); const da = nochDa(); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); if (da()) await window.Referendariat.zeige(haupt(), unterleiste, p[1], p[2]); }
