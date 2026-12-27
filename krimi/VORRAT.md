@@ -20,14 +20,15 @@ Kr.dazu({
 ```
 
 - `s: 1` = hier kann eine Figur sein, dann braucht `wo` Verb und Ort („saß auf dem Thron“). `flach` = liegt am Boden. `w`, `h` = Felder. `licht: 1` = leuchtet im Plan.
-- `wo` steht immer im Dativ. „einem“, wenn es mehrere geben kann, „dem“ bei etwas Einmaligem. Fünfte Angabe `'n'` bei sächlichen Wörtern (das Schild).
+- `wo` steht immer im Dativ. „einem“, wenn es mehrere geben kann, „dem“ bei etwas Einmaligem. Fünfte Angabe `'n'` bei sächlichen Wörtern (das Schild), auch bei „dem“. Das Wort steht auch im Akkusativ, also keine Adjektive und keine Mehrzahl.
+- Bei Böden rechnet `rc(x,y,b,h,ton,rundung)` ab der Feldecke, `st(pfad,deckkraft,breite)` mit absoluten Punkten (`X`, `Y`). `t(0…1)` mischt Grundton und dunklen Ton, `z()` ist Zufall.
 - Kennungen sind in allen Dateien einmalig, `dazu` meldet Doppelte.
 
 ## So wird gezeichnet
 
 Ein Feld ist 100 × 100, w Felder sind w × 100 breit. Helfer: `R(x,y,b,h,rundung,farbe,kontur=1)`, `E(cx,cy,rx,ry,farbe,kontur=1)`, `P(pfad,farbe,kontur=1)`, `L(pfad,farbe,breite)`, `G(x,y,maß,inhalt)` (bei `L` ist die Farbe '' = Tinte), `K(x,y,b,deckfläche,front,farbeOben,farbeVorn,rundung)` für Kästen schräg von oben, `blatt(x,y,breite,länge,winkel,farbe)`. Farben immer als `#rrggbb` durch die Helfer, damit Dämpfung, Raumton und Schwarz-Weiß stimmen.
 
-1. **Umriss zuerst.** Man erkennt es bei 45 Pixeln und in Grau. Groß ins Feld: etwa x 6 bis 94, y 2 bis 90, Unterkante bei 86 bis 92, nichts über −12.
+1. **Umriss zuerst.** Man erkennt es bei 45 Pixeln und in Grau. Groß ins Feld: x 6 bis 94, y 6 bis 91. In der obersten Reihe verdeckt die Wand alles darüber.
 2. **Blick** von vorn und leicht von oben: Man sieht Vorderseite und etwas Deckfläche. Flaches (`flach`) ganz von oben.
 3. **Licht von links oben.** Schatten und Lichtkanten kommen vom Filter, einzelne helle Striche dürfen dazu.
 4. **Kontur** 3 breit kommt von den Helfern. Farbige Linien, die frei stehen (Stiele, Seile, Rohre), erst dicker in Tinte (`L(d,'',9)`), dann farbig (`L(d,farbe,4.5)`).

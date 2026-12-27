@@ -9,13 +9,6 @@
 "use strict";
 const K = typeof Kern !== "undefined" ? Kern : require("../../../krimi/js/kern.js"), M = (typeof Krimi !== "undefined" ? Krimi : require("../../../krimi/js/zeichnen.js")).M;
 
-/* ---------- Dinge, die in den fertigen Fällen noch nicht vorkommen ---------- */
-const MEHR = {
-  klo: ["saß", "auf dem", "Klo", "neben dem"], waschbecken: ["", "", "Waschbecken", "neben einem"], kuehlschrank: ["", "", "Kühlschrank", "neben dem"], spuele: ["", "", "Spüle", "neben der"],
-  fernseher: ["", "", "Fernseher", "neben dem"], stehlampe: ["", "", "Stehlampe", "neben einer"], kommode: ["", "", "Kommode", "neben einer"], schreibtisch: ["", "", "Schreibtisch", "neben einem"],
-  klavier: ["", "", "Klavier", "neben dem"], beet: ["", "", "Blumenbeet", "neben einem"], amphore: ["", "", "Vase", "neben einer"], absperrung: ["", "", "Absperrseil", "neben einem"], katze: ["saß", "bei der", "Katze", "neben der"],
-};
-for (const k in MEHR) K.DING[k] ||= MEHR[k];
 const SAECHLICH = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer|Klo|Waschbecken|Klavier|Blumenbeet|Absperrseil)$/;
 const LINKS = new Set(["bank", "sofa", "wanne", "stamm", "boot", "matte", "teppich", "decke", ...Object.keys(M).filter(k => M[k].wo && M[k].s && M[k].w > 1)]);   // breit genug für „ganz links“
 const art = n => K.art(n), breite = d => d[3]?.w || M[d[0]].w || 1, hoehe = d => d[3]?.h || M[d[0]].h || 1;

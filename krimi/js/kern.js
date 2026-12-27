@@ -17,11 +17,14 @@ const DING = {
   spind: ['', '', 'Spind', 'neben einem'], schirm: ['', '', 'Sonnenschirm', 'neben einem'], garderobe: ['', '', 'Garderobe', 'neben einer'], popcorn: ['', '', 'Popcornmaschine', 'neben einer'],
   kaefig: ['', '', 'Käfig', 'neben einem'], tanne: ['', '', 'Tanne', 'neben einer'], busch: ['', '', 'Busch', 'neben einem'], stein: ['', '', 'Fels', 'neben einem'],
   feuer: ['', '', 'Lagerfeuer', 'neben dem'], schilf: ['', '', 'Schilf', 'neben dem'], ranzen: ['', '', 'Schulranzen', 'neben einem'], spielkiste: ['', '', 'Spielkiste', 'neben einer'],
-  globus: ['', '', 'Globus', 'neben dem'], tafel: ['', '', 'Tafel', 'neben der']
+  globus: ['', '', 'Globus', 'neben dem'], tafel: ['', '', 'Tafel', 'neben der'],
+  klo: ['saß', 'auf dem', 'Klo', 'neben dem'], waschbecken: ['', '', 'Waschbecken', 'neben einem'], kuehlschrank: ['', '', 'Kühlschrank', 'neben dem'], spuele: ['', '', 'Spüle', 'neben der'],
+  fernseher: ['', '', 'Fernseher', 'neben dem'], stehlampe: ['', '', 'Stehlampe', 'neben einer'], kommode: ['', '', 'Kommode', 'neben einer'], schreibtisch: ['', '', 'Schreibtisch', 'neben einem'],
+  klavier: ['', '', 'Klavier', 'neben dem'], beet: ['', '', 'Blumenbeet', 'neben einem'], amphore: ['', '', 'Vase', 'neben einer'], absperrung: ['', '', 'Absperrseil', 'neben einem'], katze: ['saß', 'bei der', 'Katze', 'neben der']
 };
 // Neue Gegenstände bringen ihre Satzteile selbst mit (vorrat-*.js): wo: [Verb, „auf einem …“, Wort, „neben einem …“, 'n' = das]
 for (const k in M) if (M[k].wo && !M[k].kl) DING[k] ||= M[k].wo;
-const NEUTRAL = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer)$/;
+const NEUTRAL = /^(Sofa|Bett|Kissen|Fass|Podest|Boot|Regal|Gerippe|Schilf|Lagerfeuer|Klo|Waschbecken|Klavier|Blumenbeet|Absperrseil)$/;
 const wen = ([, , n, neben, g]) => neben.endsWith('einer') ? 'eine' : neben.endsWith('einem') ? ((g == 'n' || NEUTRAL.test(n)) ? 'ein' : 'einen') : neben.endsWith('der') ? 'die' : (g == 'n' || NEUTRAL.test(n)) ? 'das' : 'den';
 const ZAHL = ['', 'eine', 'zwei', 'drei', 'vier'], ORD = ['ersten', 'zweiten', 'dritten', 'vierten', 'fünften', 'sechsten', 'siebten', 'achten', 'neunten'];
 const art = (n) => M[n].kl || n, gross = (t) => t[0].toUpperCase() + t.slice(1), b = (t) => `<b>${t}</b>`;

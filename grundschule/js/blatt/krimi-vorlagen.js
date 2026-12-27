@@ -107,21 +107,7 @@ const DINGE = [
 const DEHNBAR = new Set(["teppich", "matte", "decke"]);   // Größe frei wählbar
 const TEPPICH = [["#e0574f", "#fff2d8", "#f2c14e"], ["#5b8def", "#ffffff", "#a9c8ff"], ["#3aa6a0", "#fff2d8", "#bfe6dc"], ["#8f6fae", "#fff2d8", "#d9c3ee"], ["#6d9a4c", "#fff8e0", "#cfe3a8"], ["#d9772f", "#fff2d8", "#ffd23f"]];
 
-/* ---------- Das Gesuchte. Acht weitere Zeichnungen in derselben Art wie in krimi/js/zeichnen.js (Feld 0 bis 100) ---------- */
-{
-  const F = c => c === "none" ? c : Kr.STILE.krimi.f(c), O = 'stroke="#1c1520" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"', p = (d, c, o = 1) => `<path d="${d}" fill="${F(c)}" ${o ? O : ""}/>`, l = (d, c, w) => `<path d="${d}" fill="none" stroke="${c ? F(c) : "#1c1520"}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`, e = (x, y, a, b, c, o = 1) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${F(c)}" ${o ? O : ""}/>`;
-  const NEU = {
-    schluessel: () => l("M40 40L84 84M70 70l10-10M78 78l9-9", "", 15) + l("M40 40L84 84M70 70l10-10M78 78l9-9", "#f2c14e", 9) + e(31, 31, 22, 22, "#f2c14e") + e(31, 31, 10, 10, "#fffaf0") + l("M17 25q4-9 13-10", "#fff2b8", 4),
-    krone: () => p("M14 80L8 30 30 50 50 16 70 50 92 30 86 80Z", "#f2c14e") + p("M70 50L92 30 86 80H64Z", "#d99f33", 0) + p("M14 80L8 30 30 50 50 16 70 50 92 30 86 80Z", "none") + p("M13 72h74l-1 14H14z", "#d99f33") + e(50, 16, 6, 6, "#c4424c") + e(8, 30, 5, 5, "#4f8fb5") + e(92, 30, 5, 5, "#4f8fb5") + e(50, 62, 7, 7, "#c4424c") + e(29, 65, 5, 5, "#4f9f5a") + e(71, 65, 5, 5, "#4f9f5a"),
-    buch: () => p("M16 18q0-8 8-8h58v68H24q-8 0-8 8z", "#4f8fb5") + p("M16 86q0-8 8-8h58v14H24q-8 0-8-6z", "#fffaf0") + l("M26 85h54", "#cbbbb9", 2.5) + p("M16 18q0-8 8-8h6v68h-6q-8 0-8 8z", "#3f78a0") + p("M40 24h32v20H40z", "#fffaf0") + l("M46 31h20M46 37h13", "#8a7f88", 3) + p("M62 78h9v18l-4.500-4-4.500 4z", "#c4424c"),
-    eis: () => p("M28 48L50 96 72 48Z", "#e3a862") + l("M36 50l22 28M46 50l16 18M64 50L42 78M54 50L38 68", "#b97a41", 2.5) + p("M28 48L50 96 72 48Z", "none") + e(36, 36, 17, 16, "#ff9fb8") + e(64, 36, 17, 16, "#8a5a3c") + e(50, 21, 17, 16, "#fff2d0") + p("M22 44q6 8 13 3 6 9 15 2 8 8 15 0 8 5 13-4 2 10-6 10H28q-8 0-6-11z", "#ff9fb8") + e(50, 5.5, 5, 5, "#c4424c") + l("M42 15q3-5 8-5", "#ffffff", 3.5),
-    ball: () => e(50, 50, 40, 40, "#fffaf0") + p("M50 32l17 12-6.500 20h-21L33 44z", "#3a3348") + p("M50 32V11M67 44l20-7M60.500 64L73 82M39.500 64L27 82M33 44l-20-7", "none") + p("M36 12.500q14-5 28 0l-14 9zM89 40q3 13-3 26l-9-12zM62 88q-12 4-24 0l12-8zM11 40q-3 13 3 26l9-12z", "#3a3348"),
-    brille: () => l("M12 48L4 34M88 48l8-14", "", 9) + l("M12 48L4 34M88 48l8-14", "#c4424c", 4) + e(28, 54, 19, 18, "#dff0f4") + e(72, 54, 19, 18, "#dff0f4") + `<path d="M28 36a19 18 0 1 0 .1 0M72 36a19 18 0 1 0 .1 0M46 50q4-6 8 0" fill="none" stroke="#1c1520" stroke-width="10"/><path d="M28 36a19 18 0 1 0 .1 0M72 36a19 18 0 1 0 .1 0M46 50q4-6 8 0" fill="none" stroke="${F("#c4424c")}" stroke-width="5"/>` + l("M20 50l8-8M64 50l8-8", "#ffffff", 4),
-    schatz: () => p("M12 48Q12 20 32 20H68Q88 20 88 48Z", "#a86a3a") + p("M12 48h76v36q0 5-5 5H17q-5 0-5-5z", "#8c5630") + p("M18 48q4-12 14-8 5-10 15-4 8-8 16 1 12-5 18 11z", "#f2c14e") + e(34, 43, 6, 5, "#fbe08a") + e(58, 41, 6, 5, "#fbe08a") + p("M10 48h80v8H10z", "#d99f33") + l("M26 22v26M74 22v26M26 57v31M74 57v31", "#d99f33", 6) + p("M42 50h16v18q-8 7-16 0z", "#f2c14e") + e(50, 58, 3, 3.5, "#2b2030", 0),
-    pizza: () => p("M8 24Q50 0 92 24L50 96Z", "#f2c14e") + p("M8 24Q50 0 92 24L87 33Q50 12 13 33Z", "#c98a4e") + e(38, 40, 9, 8, "#c4424c") + e(63, 42, 9, 8, "#c4424c") + e(50, 64, 8, 7, "#c4424c") + l("M50 32l5 5M44 54l-5 3M61 57l4-3", "#4f9f5a", 4) + p("M30 61q0 14 4 13t4-1z", "#f2c14e"),
-  };
-  for (const k in NEU) Kr.SACHE[k] ||= NEU[k];
-}
+/* ---------- Das Gesuchte: Zeichnungen in krimi/js/zeichnen.js und den vorrat-Dateien ---------- */
 /* [Bild, Name, Der, dem, Titel, Geschichte, „Wer allein mit … war, …“, Ausrede am Ende] */
 const OPFER = [
   ["kuchen", "Kuchen", "Der Kuchen", "dem Kuchen", "Wer hat vom Kuchen genascht?", "Auf dem Teller fehlt ein Stück. Und dann noch eins.", "hat genascht", "Ich musste doch prüfen, ob er schmeckt."],

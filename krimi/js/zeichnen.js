@@ -201,7 +201,9 @@ const ORTE={},OPFER=[],WELTEN={},MUSTER={};
 const stift={R,E,P,L,G,K,F,O,HOLZ,HOLZD,HOLZT,blatt,mix};
 const raumzeile=z=>{const[name,inn,boden,ton,tapete,dinge='']=z.split('|').map(q=>q.trim());return{name,in:inn,boden,ton,...(tapete?{tapete}:{aussen:1}),dinge:dinge.split(' ').filter(Boolean)}};
 function dazu({dinge={},boeden={},orte={},sachen={},welten={},muster={}}){
- const neu=(ziel,q)=>{for(const k in q){if(Object.prototype.hasOwnProperty.call(ziel,k))throw Error('Krimi-Vorrat: „'+k+'“ gibt es schon');ziel[k]=q[k]}};
+ const doppelt=[[M,dinge],[BODEN,boeden],[MUSTER,muster],[WELTEN,welten],[ORTE,orte],[SACHE,sachen]].flatMap(([z,q])=>Object.keys(q).filter(k=>Object.prototype.hasOwnProperty.call(z,k)));
+ if(doppelt.length)throw Error('Krimi-Vorrat, schon vergeben: '+doppelt.join(', '));
+ const neu=Object.assign;
  neu(M,dinge);neu(BODEN,boeden);neu(MUSTER,muster);neu(WELTEN,welten);
  for(const k in orte)neu(ORTE,{[k]:{...orte[k],dinge:Object.keys(dinge).filter(d=>dinge[d].ort==k),raeume:orte[k].raeume.trim().split('\n').map(raumzeile)}});
  for(const k in sachen){neu(SACHE,{[k]:sachen[k].z});const[n,der,dem,titel,ein,tat,spruch]=sachen[k].t;OPFER.push({ding:k,n,der,dem,titel,ein,tat,spruch,ort:sachen[k].ort})}}
