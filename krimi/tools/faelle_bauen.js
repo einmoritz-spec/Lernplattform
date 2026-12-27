@@ -7,8 +7,9 @@ const P = require('../../grundschule/js/blatt/krimi-pruefen.js'), V = require('.
 const DATEI = wo('../js/faelle.js'), FAELLE = require(DATEI), neu = process.argv.slice(2);
 const zeilen = fs.readFileSync(wo('geschichten.txt'), 'utf8').split('\n').filter((z) => z.trim() && z[0] != '#').map((z) => z.split('|').map((t) => t.trim()));
 
-function wurf([id, ort, n, stufe, fein, ding, taeter, raum, titel, ein, der, dem, tat, spruch]) {
-  const O = V.ORTE[ort], r = V.raetsel(ort, +n, +stufe, +fein, { zeit: 1500, wunsch: (f) => {
+function wurf([id, ort, n, stufe, fein, ding, taeter, raum = '', ...text]) {
+  // Fehlt die Geschichte, gilt die, die der Gegenstand im Vorrat mitbringt
+  const o = V.OPFER.find((q) => q.ding == ding), [titel, ein, der, dem, tat, spruch] = text.length ? text : [o.titel, o.ein, o.der, o.dem, o.tat, o.spruch], O = V.ORTE[ort], r = V.raetsel(ort, +n, +stufe, +fein, { zeit: 1500, wunsch: (f) => {
     // Die gesuchte Figur kommt in den Raum mit dem Gesuchten: mit der tauschen, die dort steht
     const im = (q) => f.karte[f.loesung[q][1]][f.loesung[q][0]], da = f.personen.find((q) => im(q) == im('?'));
     if (raum && f.raeume[im('?')].name != raum) return false;

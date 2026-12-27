@@ -17,6 +17,7 @@ const WELT = {
   schule: ['#e9cf8e', '#f3e2b4', '#e6cd8c', 'linien'], nacht: ['#a9afd2', '#cdd1e8', '#b2b8d9', 'stern'], zelt: ['#a8c4a0', '#cfdfc8', '#b1cba9', 'blatt'], fest: ['#e3b7c6', '#f0d3dd', '#e2b9c8', 'punkte'],
   zirkus: ['#e2a79c', '#f3d0c6', '#e6b0a4', 'streifen'], bad: ['#9ccbd8', '#c8e3ea', '#a3d0dc', 'welle'], schiff: ['#9dbccd', '#c9dce6', '#a7c5d5', 'welle']
 };
+Object.assign(MUSTER, Krimi.MUSTER); for (const k in Krimi.WELTEN) WELT[k] = Krimi.WELTEN[k].slice(1);
 const welt = (f) => { const [grund, kachel, kachel2, muster] = WELT[f.welt]; return { grund, kachel, kachel2, muster }; };
 
 /* ---------- Figuren und Karten ---------- */

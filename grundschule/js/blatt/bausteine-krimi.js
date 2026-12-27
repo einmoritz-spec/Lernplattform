@@ -26,6 +26,7 @@ const MUSTER = {
   welle: c => `<path d="M0 6q5-6 10 0t10 0M0 16q5-6 10 0t10 0" stroke="${c}" stroke-width="3" fill="none"/>`, streifen: c => `<path d="M0 0h10v20H0z" fill="${c}" fill-opacity=".75"/>`, stern: c => `<path d="M10 3l2 5 5 .4-4 3.3 1.3 5-4.3-2.8-4.3 2.8 1.3-5-4-3.3 5-.4z" fill="${c}"/>`,
   linien: c => `<path d="M0 6h20M0 16h20" stroke="${c}" stroke-width="2.5"/>`, blatt: c => `<path d="M4 16Q2 6 14 4 16 14 4 16z" fill="${c}"/>`,
 };
+Object.assign(MUSTER, Krimi.MUSTER);
 const TUCH = `<g transform="translate(75 60)"><path d="M-50 52C-44 20-38 4-34-8-30-38 30-38 34-8 38 4 44 20 50 52 38 58 30 48 18 54 6 59-4 48-16 54-30 59-38 47-50 52Z" fill="#fffaf0"/><path d="M8-30C24-28 32-18 34-8 38 4 44 20 50 52 38 58 30 48 18 54 28 20 24-10 8-30Z" fill="#ddd0cc"/><path d="M-30 4Q-34 26-36 40M-8 26Q-10 40-8 46" stroke="#cbbbb9" stroke-width="2.5" fill="none" stroke-linecap="round"/><text y="25" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="54" fill="#2b2030">?</text></g>`;
 /* Porträt mit Muster, unten bündig. ecke: gerundete Ecken links (Anteil der Breite) */
 function portrait(f, id, o = {}) {
