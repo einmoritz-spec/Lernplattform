@@ -6,9 +6,9 @@ const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),
  mix=(a,b,t)=>{a=hex(a);b=hex(b);return zu(a.map((v,i)=>v+(b[i]-v)*t))},
  hell=h=>{const[r,g,b]=hex(h);return(.3*r+.59*g+.11*b)/255};
 let ton=null,frei=0;
-const matt=(h,t=.17)=>{const g=hell(h)*255,a=hex(h).map(v=>v+(g-v)*.2);return zu(a)};
+const matt=(h,t=.17)=>{const g=hell(h)*255,a=hex(h).map(v=>v+(g-v)*.1);return zu(a)};
 const STILE={
- krimi:{ink:'#1c1520',f:h=>{const m=mix(matt(h),'#2a1c2c',.05);const n=ton?mix(m,ton,frei?.2:.26):m;return frei?mix(n,'#fff8ea',.3):n},wand:'#1c1520',sw:3},
+ krimi:{ink:'#1c1520',f:h=>{const m=mix(matt(h),'#2a1c2c',.05);const n=ton?mix(m,ton,.13):m;return frei?mix(n,'#fff8ea',.17):n},wand:'#1c1520',sw:3},
  sw:{ink:'#222222',f:h=>{const g=Math.round(255*Math.min(1,.42+.68*hell(h)));return zu([g,g,g])},wand:'#222222',sw:3,hell:1}
 };
 const F=c=>c==='none'?c:S.f(c), O=()=>`stroke="${S.ink}" stroke-width="${S.sw}" stroke-linejoin="round" stroke-linecap="round"`;
@@ -131,6 +131,19 @@ function stein(n,x,y,q,id){const X=x*100+50,Y=y*100+46,i=id+n;
  if(n=='x')return `<path d="M${X-15} ${Y-15}l30 30m0-30l-30 30" stroke="#fffaf0" stroke-width="15" stroke-linecap="round" opacity=".8"/><path d="M${X-15} ${Y-15}l30 30m0-30l-30 30" stroke="${q.c||'#2b2030'}" stroke-width="8" stroke-linecap="round" opacity="${q.op||1}"/>`;
  const inh=q.inhalt||`<text x="0" y="24" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="62" fill="#fffaf0">?</text>`;
  return `<g transform="translate(${X} ${Y})"><circle cx="5" cy="7" r="43" fill="#1a0d22" opacity=".35"/><circle r="42" fill="${q.c}" stroke="${S.ink}" stroke-width="3"/><clipPath id="${i}"><circle r="35"/></clipPath><circle r="35" fill="${q.g||q.c}"/><g clip-path="url(#${i})">${inh}</g>${q.a?`<g transform="translate(27 28)"><circle r="19" fill="${q.c}" stroke="${S.ink}" stroke-width="3"/><text y="9.500" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="27" fill="#fff">${q.a}</text></g>`:''}</g>`}
+// Wo die Namensschilder der Räume stehen: an einer Unterkante des Raums, notfalls oben, möglichst ohne Dinge, Türen oder andere Schilder zu verdecken
+const schildBreite=(d,k)=>d.raeume[k].name.length*12.6+28+(d.schilder?.[k]==null?0:34);
+function tafelPlatz(d,gr=d.karte.length>7?1.36:d.karte.length>5?1.16:1){
+ const z=d.karte,n=z.length,W=z[0].length*100,at=(x,y)=>z[y]?.[x],ueber=(a,b,c,e)=>Math.max(0,Math.min(b,e)-Math.max(a,c)),alle={},wahl={};
+ const kasten=(d.dinge||[]).map(([k,x,y,q={}])=>{const w=q.w||M[k].w||1,h=q.h||M[k].h||1;return[x*100+12,(x+w)*100-12,y*100+8,(y+h)*100-6]});
+ for(const k in d.raeume){const b=schildBreite(d,k)*gr,grenze=x=>Math.max(6+b/2,Math.min(W-6-b/2,x)),l=[];let u=-1;z.forEach((q,y)=>{if(q.includes(k))u=y});if(u<0)continue;
+  const xs=[...z[u]].flatMap((c,x)=>c===k?[x]:[]),fest=d.raeume[k].tafel,x0=grenze(fest?fest[0]*100:(xs[0]+xs.at(-1)+1)*50),y0=(fest?fest[1]:u+1)*100-7;l.push([x0,y0,0]);
+  if(!fest)for(let y=0;y<n;y++)for(const oben of[0,1])for(let a=0;a<z[y].length;a++){const ok=x=>at(x,y)===k&&at(x,y+(oben?-1:1))!==k;if(!ok(a)||ok(a-1))continue;let e=a;while(ok(e+1))e++;
+   for(let x=a*100;x<=(e+1)*100;x+=12.5){const m=grenze(x),yy=oben?y*100+16*gr+8:(y+1)*100-7,raus=Math.max(0,b-ueber(m-b/2,m+b/2,a*100-4,(e+1)*100+4));l.push([m,yy,raus*.9+(oben?34:0)+(u-y)*(oben?1:5)+Math.abs(m-(a+e+1)*50)*.06])}}
+  alle[k]=l.map(([x,y,p])=>{const r=[x-b/2,x+b/2,y-15*gr,y+14*gr];let v=p;for(const q of kasten)v+=ueber(r[0],r[1],q[0],q[1])*ueber(r[2],r[3],q[2],q[3])/24;for(const[tx,ty,ta]of d.tueren||[])v+=ta==='u'?ueber(r[0],r[1],tx*100+22,tx*100+78)*(ueber(r[2],r[3],ty*100+93,ty*100+107)?.8:0):(ueber(r[0],r[1],tx*100+90,tx*100+110)&&ueber(r[2],r[3],ty*100+22,ty*100+78)?16:0);return{x,y,r,v}});wahl[k]=alle[k][0]}
+ // reihum verbessern, vom üblichen Platz in der Mitte aus
+ for(let i=0;i<4;i++)for(const k in alle){let gut=null,wert=1e9;for(const c of alle[k]){let v=c.v;for(const j in wahl)if(j!==k){const q=wahl[j].r,w=ueber(c.r[0]-5,c.r[1]+5,q[0],q[1]),h=ueber(c.r[2]-3,c.r[3]+3,q[2],q[3]);if(w&&h)v+=900+w}if(v<wert-.01){wert=v;gut=c}}wahl[k]=gut}
+ return Object.fromEntries(Object.entries(wahl).map(([k,c])=>[k,[c.x,c.y]]))}
 function plan(d,o={}){
  S=STILE[o.stil||'krimi'];const id='k'+(++uid),z=d.karte.map(r=>[...r].map(k=>k=='.'?undefined:k)),nr=z.length,nc=z[0].length,W=nc*100,H=nr*100,r=d.raeume,at=(x,y)=>z[y]?.[x],aus=k=>k===undefined||r[k].aussen;
  const ink=S.ink,sig=[...(d.name||'')].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7);let b='',form='';
@@ -161,8 +174,8 @@ function plan(d,o={}){
  for(const[x,y,a]of d.tueren||[])b+=a=='u'?R(x*100+24,y*100+93,52,14,3,'#c98a4e'):R(x*100+93,y*100+24,14,52,3,'#c98a4e');
  const zu=new Set();for(const[n,x,y,q={}]of d.dinge||[])if(!M[n].s)for(let i=0;i<(q.w||M[n].w||1);i++)for(let j=0;j<(q.h||M[n].h||1);j++)zu.add((x+i)+','+(y+j));
  if(o.kreise)for(let y=0;y<nr;y++)for(let x=0;x<nc;x++)if(at(x,y)&&!zu.has(x+','+y))b+=`<circle cx="${x*100+73}" cy="${y*100+68}" r="${o.kreis||17}" fill="#fff" fill-opacity=".92" stroke="${ink}" stroke-width="2.800"/>`;
- b+=o.unter||'';let sch='';const gr=nr>7?1.36:nr>5?1.16:1;if(o.schilder!==false)for(const k in r){let p=r[k].tafel;if(!p){let u=0;for(let y=0;y<nr;y++)for(let x=0;x<nc;x++)if(at(x,y)===k)u=y;const xs=[];for(let x=0;x<nc;x++)if(at(x,u)===k)xs.push(x);p=[(xs[0]+xs.at(-1)+1)/2,u+1]}
-  const t=r[k].name.toUpperCase(),za=d.schilder?.[k],w=t.length*12.6+28+(za==null?0:34);sch+=`<g transform="translate(${n1(Math.max(6+w*gr/2,Math.min(W-6-w*gr/2,p[0]*100)))} ${p[1]*100-7}) scale(${gr})"><rect x="${-w/2+4}" y="-11" width="${w}" height="29" rx="4" fill="#120a16" opacity=".4"/><path d="M${-w/2+6} -15H${w/2-6}q0 6 6 6V8q-6 0-6 6H${-w/2+6}q0-6-6-6V-9q6 0 6-6z" fill="#fffaf0" stroke="${ink}" stroke-width="3.400"/><circle cx="${-w/2+9}" r="1.900" fill="${ink}"/><circle cx="${w/2-9}" r="1.900" fill="${ink}"/><text x="${za==null?0:-17}" y="7" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="19" letter-spacing=".4" fill="${ink}">${t}</text>${za==null?'':`<circle cx="${w/2-19}" r="19" fill="#f2c14e" stroke="${ink}" stroke-width="3.4"/><text x="${w/2-19}" y="9" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="26" fill="${ink}">${za}</text>`}</g>`}
+ b+=o.unter||'';let sch='';const gr=nr>7?1.36:nr>5?1.16:1,tafeln=o.schilder===false?{}:tafelPlatz(d,gr);if(o.schilder!==false)for(const k in r){const p=tafeln[k];
+  const t=r[k].name.toUpperCase(),za=d.schilder?.[k],w=t.length*12.6+28+(za==null?0:34);sch+=`<g transform="translate(${n1(p[0])} ${n1(p[1])}) scale(${gr})"><rect x="${-w/2+4}" y="-11" width="${w}" height="29" rx="4" fill="#120a16" opacity=".4"/><path d="M${-w/2+6} -15H${w/2-6}q0 6 6 6V8q-6 0-6 6H${-w/2+6}q0-6-6-6V-9q6 0 6-6z" fill="#fffaf0" stroke="${ink}" stroke-width="3.400"/><circle cx="${-w/2+9}" r="1.900" fill="${ink}"/><circle cx="${w/2-9}" r="1.900" fill="${ink}"/><text x="${za==null?0:-17}" y="7" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="19" letter-spacing=".4" fill="${ink}">${t}</text>${za==null?'':`<circle cx="${w/2-19}" r="19" fill="#f2c14e" stroke="${ink}" stroke-width="3.4"/><text x="${w/2-19}" y="9" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="26" fill="${ink}">${za}</text>`}</g>`}
  let fi='';for(const[n,x,y,q={}]of o.figuren||[])fi+=stein(n,x,y,q,id);
  const defs=`<clipPath id="${id}c"><path d="${form}"/></clipPath><filter id="${id}b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="15"/></filter>
  <radialGradient id="${id}l"><stop offset="0" stop-color="#fff6d8" stop-opacity=".34"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient><radialGradient id="${id}w"><stop offset="0" stop-color="#ffdf80" stop-opacity=".75"/><stop offset="1" stop-color="#ffc060" stop-opacity="0"/></radialGradient>
@@ -208,6 +221,6 @@ function dazu({dinge={},boeden={},orte={},sachen={},welten={},muster={}}){
  for(const k in orte)neu(ORTE,{[k]:{...orte[k],dinge:Object.keys(dinge).filter(d=>dinge[d].ort==k),raeume:orte[k].raeume.trim().split('\n').map(raumzeile)}});
  for(const k in sachen){neu(SACHE,{[k]:sachen[k].z});const[n,der,dem,titel,ein,tat,spruch]=sachen[k].t;OPFER.push({ding:k,n,der,dem,titel,ein,tat,spruch,ort:sachen[k].ort})}}
 M.katze.ort=M.kuchentisch.ort='haus';M.dino.ort='museum';// stehen in keiner Raumliste, gehören aber zu diesen Orten
-return{dazu,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
+return{dazu,tafelPlatz,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
 // In Node gleich mit allen Vorräten, im Browser stehen sie als eigene Skripte hinter dieser Datei
 if(typeof module!='undefined'){module.exports=Krimi;for(const d of require('fs').readdirSync(__dirname))if(/^vorrat-.*\.js$/.test(d))require('./'+d)}
