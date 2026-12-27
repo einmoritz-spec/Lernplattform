@@ -142,8 +142,8 @@ window.Suche = (() => {
     return feld({ s, t, kl: s.klasse, roh: s.kurz }, s.titel, s.kurz + " " + (t?.titel || ""));
   });
   /* fertige Blätter der Themen und Beispielstunden (js/thema-blaetter.js) */
-  const fertige = () => Q.fertig ||= !blaetterRoh ? null : Z.index.filter(passtLand).flatMap(t => (blaetterRoh[themaKey(t)] || []).map((e, i) => {
-    const x = ThemaBlaetter.eintrag(e, i, themaKey(t));
+  const fertige = () => Q.fertig ||= !blaetterRoh ? null : Z.index.filter(passtLand).flatMap(t => (blaetterRoh[themaKey(t)] || []).map(e => {
+    const x = ThemaBlaetter.eintrag(e);
     return feld({ href: `#/blaetter/${x.von}/${x.id}`, kl: x.klasse, b: x.name, roh: x.kurz, k: `${t.titel} · Kl. ${x.klasse}`, ic: IC.blatt, f: fachFarbe(t.fach) }, x.name, x.kurz + " " + t.titel + " blatt blätter");
   }));
   /* Stationen des Referendariats (Schritte, „Gut zu wissen“, Teile des Entwurfs) und die Unterlagen */
