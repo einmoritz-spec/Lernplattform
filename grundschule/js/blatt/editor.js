@@ -1882,7 +1882,7 @@ const UNTER = {
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
-    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "wuerfelmaterial", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "sudoku", "roemisch"]],
+    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "wuerfelmaterial", "ziffernkarten", "werbinich", "zerlegen", "vergleichen", "futoshiki", "sudoku", "krimi", "roemisch"]],
     ["Rechnen", ["paeckchen", "einmaleins", "rechenstrich", "rechentabelle", "schriftlich", "rechenwege", "ueberschlag"]],
     ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "malbus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
@@ -1938,7 +1938,7 @@ const LERNBEREICHE = {
 };
 /* Bausteine, die zusätzlich in einem anderen Fach stehen (z. B. Nachspuren aus „Gestalten“ unter Deutsch, Schreibmotorik) */
 const ZUSATZ = {
-  deutsch: [["Lesen und Schreiben lernen", { typ: "linien", vor: JSON.stringify({ modus: "nachspuren", z: 6, text: "Ich lerne schreiben." }), name: "Nachspuren", such: "nachspuren schreibmotorik schreiben lernen schrift" }]],  quiz: [["", { typ: "sudoku", vor: "{}", name: "Sudoku", such: "sudoku zahlenrätsel bilder logik knobeln" }]],
+  deutsch: [["Lesen und Schreiben lernen", { typ: "linien", vor: JSON.stringify({ modus: "nachspuren", z: 6, text: "Ich lerne schreiben." }), name: "Nachspuren", such: "nachspuren schreibmotorik schreiben lernen schrift" }]],  quiz: [["", { typ: "sudoku", vor: "{}", name: "Sudoku", such: "sudoku zahlenrätsel bilder logik knobeln" }], ["", { typ: "krimi", vor: "{}", name: "Krimi-Rätsel", such: "krimi rätsel detektiv logik wer war es murdoku" }]],
 };
 const lbVon = (fach, name) => !["th", "alle"].includes(lsGet("land", "alle")) ? "" : (LERNBEREICHE[fach] || []).find(l => l[1].includes(name))?.[0] || "";
 const itName = it => it.r ? it.r.name : it.d?.name || "";
