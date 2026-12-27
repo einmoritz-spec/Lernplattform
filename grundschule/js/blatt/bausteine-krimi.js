@@ -105,10 +105,15 @@ AB.baustein("krimi", {
     { t: "wahl", k: "plan", l: "Größe des Plans", o: [["k", "Klein"], ["m", "Mittel"], ["g", "Groß"]], std: "m", gruppe: "aussehen" },
     { t: "wahl", k: "spalten", l: "Karten nebeneinander", o: [["auto", "Automatisch"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "auto", gruppe: "aussehen" },
     { t: "an", k: "titelAn", l: "Titel", standard: true, gruppe: "aussehen" }, { t: "an", k: "einAn", l: "Geschichte", standard: true, gruppe: "aussehen" }, { t: "an", k: "bilderAn", l: "Bilder der Figuren", standard: true, gruppe: "aussehen" }, { t: "an", k: "schildAn", l: "Raumnamen im Plan", standard: true, gruppe: "aussehen", wenn: d => !fallVon(d).schilder },
-    { t: "an", k: "regelAn", l: "Regeln", standard: true, gruppe: "hilfen" }, { t: "an", k: "legendeAn", l: "So trägst du ein", standard: true, gruppe: "hilfen" }, { t: "an", k: "warAn", l: "Zeile „Es war“", standard: true, gruppe: "aufgabe" }, { t: "an", k: "wegAn", l: "Reihenfolge auf der Lösung", standard: true, gruppe: "hilfen" }],
+    { t: "an", k: "regelAn", l: "Regeln", standard: true, gruppe: "hilfen" }, { t: "an", k: "legendeAn", l: "So trägst du ein", standard: true, gruppe: "hilfen" }, { t: "an", k: "warAn", l: "Zeile „Es war“", standard: true, gruppe: "aufgabe" }, { t: "an", k: "tippsAn", l: "Tippkarten auf eigener Seite", standard: false, gruppe: "hilfen" }, { t: "an", k: "wegAn", l: "Reihenfolge auf der Lösung", standard: true, gruppe: "hilfen" }],
   aktion: { krimiBauen(d) { AB.krimiEd?.oeffnen(d, { start: false }); } },
   /* Das Rätsel soll auf eine Seite passen: notfalls Plan und Schrift in kleinen Schritten verkleinern */
   render(d, c0) {
+    const r = this._raetsel(d, c0); if (!d.tippsAn || c0.loes) return r; const f = fallVon(d), b = befund(f), k = b.eindeutig && KrimiTipps.blatt(f, c0, c0.w, { sw: d.farbig === "sw", F: farben(f), f, bild: d.bilderAn === false ? null : id => bildUri(["tk", d.farbig, JSON.stringify(f.wer[id]), f.welt].join("|"), () => portrait(f, id, { h: 120, sw: d.farbig === "sw" })) }); if (!k) return r;
+    /* Tippkarten beginnen immer auf einer neuen Seite. Auf der Lösung fehlen sie, dort steht ja alles */
+    const y = r.h + 6; return { ...r, h: y + k.h, svg: r.svg + S.g(0, y, k.svg), br: [...(r.br || []), y, ...k.br.map(q => q + y)], neueSeite: y };
+  },
+  _raetsel(d, c0) {
     if (c0.w < 140) return this._male(d, c0, 1, 1); const quer = c0.w >= 215, eng = quer ? 158 : 226, ganz = quer ? 172 : 246; let halb = null, r;
     /* lieber neben Kopf und Titel des Blatts (eng); wird die Schrift dafür zu klein, reicht eine eigene Seite (ganz) */
     for (const [plan, schrift] of [[1, 1], [.95, 1], [.95, .95], [.9, .92], [.86, .88], [.82, .84], [.78, .8], [.75, .76], [.72, .72], [.68, .68], [.6, .66]]) { r = this._male(d, c0, plan, schrift); if (r.h <= eng && (schrift >= .8 || !halb)) return r; if (r.h <= ganz) { halb ||= r; if (schrift <= .8) return halb; } } return halb || r;
