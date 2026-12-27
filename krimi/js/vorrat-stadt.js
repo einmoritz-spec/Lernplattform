@@ -45,9 +45,8 @@ Kr.dazu({
       + R(136, -5, 20, 14, 6, BLAU) + R(6, 18, 122, 56, 6, ROT) + P('M124 6h38q9 0 12 8l11 26q8 2 8 11v23h-69z', ROT) + P('M134 14h25q5 0 7 5l8 21h-40z', '#cdeaf2') + L('M141 34l10-14', '#ffffff', 4)
       + R(6, 54, 187, 8, 0, CREME) + R(16, 26, 46, 22, 3, '#cfd8e6') + L('M20 33h38M20 41h38', '#8f97a8', 3) + E(94, 41, 19, 19, '#e8e2ea') + E(94, 41, 12, 12, GELB) + E(94, 41, 4.5, 4.5, TINTE) + rohr('M113 41v24', GELB, 4)
       + E(187, 50, 4.5, 5, GELB) + R(176, 67, 21, 9, 3, '#cfd8e6') + rad(40, 76, 15) + rad(152, 76, 15), 2) },
-    rutschstange: { n: 'Rutschstange', ort: 'stadt', s: 1, wo: ['hing', 'an der', 'Rutschstange', 'neben der'], z: () => klein(0.9, E(50, 86, 40, 9, '#a83c42') + E(50, 81, 40, 9, ROT) + E(50, 80, 25, 5, '#ef8a80', 0) + L('M50 80V6', '', 15) + L('M50 80V6', '#d3dbe4', 9.5) + L('M47.5 76V8', '#ffffff', 3)
-      + P('M6 2h88v13q-44 12-88 0z', HOLZ) + E(50, 3, 44, 8, HOLZ) + E(50, 3, 19, 4.500, '#4a2d3a') + L('M50 4V-8', '', 15) + L('M50 4V-8', '#d3dbe4', 9.5)
-     ) },
+    leiter: { n: 'Leiter', ort: 'stadt', s: 1, wo: ['stand', 'auf der', 'Leiter', 'neben der'], z: () => L('M60 12L84 88M50 12L70 84', '', 10) + L('M60 12L84 88M50 12L70 84', '#a9782a', 5) + [30, 45, 60, 75].map((y, i) => R(33 - i * 5, y, 34 + i * 4, 9, 3, '#f0c14e')).join('') + L('M40 12L14 90M58 12L74 90', '', 12) + L('M40 12L14 90M58 12L74 90', '#e0574f', 6.500)
+      + R(31, 5, 38, 11, 4, '#a83c42') },
     hydrant: { n: 'Hydrant', ort: 'stadt', wo: ['', '', 'Hydranten', 'neben einem'], z: () => klein(0.88, R(43, -8, 14, 12, 3, '#f0c14e') + P('M26 26Q26 1 50 1T74 26z', '#e8635a') + R(31, 26, 38, 56, 3, ROT) + R(12, 42, 18, 20, 4, GELB) + R(70, 42, 18, 20, 4, GELB) + R(28, 40, 8, 24, 2, '#c4473f') + R(64, 40, 8, 24, 2, '#c4473f') + R(22, 23, 56, 10, 4, '#e8635a')
       + E(50, 53, 14, 14, GELB) + P('M50 46l6 3.500v7l-6 3.500-6-3.500v-7z', '#c98a2c') + R(20, 78, 60, 13, 4, '#b8433e') + L('M38 34v36', '#f6a79e', 4)
       + L('M88 90V76', '', 7) + L('M88 90V76', '#4aa84a', 3) + [0, 72, 144, 216, 288].map((a) => `<g transform="translate(88 72) rotate(${a})">${E(0, -6, 4.5, 5, '#fffaf0')}</g>`).join('') + E(88, 72, 4, 4, '#ffd23f')) },
@@ -114,7 +113,7 @@ Kr.dazu({
     Bäckerei|in der Bäckerei|kacheln|#c98a4e|#ffd9a0|backofen brotregal mehlsack cafestuhl tisch
     Marktplatz|auf dem Marktplatz|kopfstein|#b08a62||marktstand stadtbrunnen stadtrad bank1 strassenlaterne
     Eisdiele|in der Eisdiele|bad|#5fa8a4|#f7bccb|eistheke cafestuhl tisch hocker pflanze
-    Feuerwache|in der Feuerwache|hof|#a0564c|#e8a093|feuerwehrauto rutschstange spind matratze kiste
+    Feuerwache|in der Feuerwache|hof|#a0564c|#e8a093|feuerwehrauto leiter spind matratze kiste
     Baustelle|auf der Baustelle|baugrund|#a5713f||bagger betonmischer verkehrskegel pfuetze kiste
     Straße|auf der Straße|asphalt|#6d6f86||zebrastreifen hydrant tretroller strassenlaterne verkehrskegel
     Park|im Park|gras|#4f8c4a||parkschaukel baum bank1 busch stadtrad

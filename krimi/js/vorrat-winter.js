@@ -46,21 +46,12 @@ Kr.dazu({
       return s + E(48, 52, 42, 38, 'none') + E(48, 52, 20, 18, '#4a3a8c') + P('M48 40l3.600 7.600 8.400 1-6.200 5.700 1.700 8.200-7.500-4.200-7.500 4.200 1.700-8.200-6.200-5.700 8.400-1z', '#f7efe0', 0)
         + R(6, 42, 10, 22, 5, '#d9483f') + R(80, 42, 10, 22, 5, '#d9483f') + L('M22 32Q32 20 46 18', '#d8ccff', 4); } },
     eisscholle: { n: 'Eisscholle', ort: 'winter', s: 1, flach: 1, wo: ['stand', 'auf einer', 'Eisscholle', 'neben einer'], z: () =>
-      P('M3 52Q2 24 22 14 48 2 74 8 96 16 98 44 100 72 82 86 54 98 26 90 4 80 3 52Z', '#4f9fc4') + L('M14 72q3 8 11 10M80 82q8-5 9-13M12 32q3-8 9-10', '#d3eefa', 3.5)
-      + P('M14 40V52L30 74 58 82 82 68 89 48V38z', '#8cc3dd') + P('M14 40L30 20 54 22 72 15 89 38 82 57 58 71 30 63z', '#f4fafd')
-      + L('M54 22l-7 14 9 11-6 9M56 47l14-5', '#7db8d6', 4) + L('M30 68v4M58 74v5M74 66v5', '#e4f5fc', 4)
-      + P('M66 56q-6-6 0-10 8-3 13 2-1 7-13 8z', '#d6e8f4', 0) + L('M26 40l8-9M30 47l4-4', '#c3dbee', 4) },
-    felldecke: { n: 'Felldecke', ort: 'winter', s: 1, flach: 1, wo: ['lag', 'auf einer', 'Felldecke', 'neben einer'], z: () => {
-      // Umriss eines Schaffells, rundum mit Löckchen, eine Ecke umgeschlagen
-      const p = [[38, 11], [50, 4], [62, 11], [74, 14], [87, 10], [95, 20], [89, 32], [80, 41], [79, 53], [84, 63], [62, 89], [50, 92], [38, 88], [27, 85], [13, 87], [6, 75], [15, 65], [20, 54], [20, 41], [11, 32], [5, 20], [13, 10], [26, 14]];
-      return P(p.map(([x, y], i) => !i ? `M${x} ${y}` : i == 10 ? `L${x} ${y}` : `A7.500 7.500 0 0 1 ${x} ${y}`).join('') + 'A7.500 7.500 0 0 1 38 11Z', '#fdf4e0')
-        + P('M84 63Q68 56 55 62 52 76 62 89Z', '#c98a4e') + L('M78 66Q68 62 61 66', '#f0c184', 4)
-        + [[31, 28, 1], [68, 28, -1], [43, 49, 1], [31, 71, -1]].map(([x, y, q]) => `<g transform="translate(${x} ${y}) scale(${q} 1)">${L('M-8 4q-2-12 8-12 10 1 8 9-3 7-9 4', '#cfa671', 4)}</g>`).join(''); } },
-    schneeengel: { n: 'Schneeengel', ort: 'winter', s: 1, flach: 1, wo: ['lag', 'in einem', 'Schneeengel', 'neben einem'], z: () =>
-      P('M50 2Q70 2 72 18 90 14 96 34 100 54 86 60 92 78 78 88 50 96 22 88 8 78 14 60 0 54 4 34 10 14 28 18 30 2 50 2Z', SCHNEE)
-      + P('M42 30Q14 16 11 38 10 54 36 52L22 80Q50 90 78 80L64 52Q90 54 89 38 86 16 58 30Z', '#9fc4e0') + E(50, 20, 13, 12, '#9fc4e0')
-      + L('M20 34q10 2 16 10M80 34q-10 2-16 10M34 78l6-18M66 78l-6-18M50 80V62', '#d9eaf6', 3.5)
-      + P('M78 70q-3-12 5-13 7 0 7 7 5-2 6 2-1 6-7 7l-1 6-10-1z', '#d9483f') },
+      E(50, 58, 46, 33, '#3f8fb8') + L('M10 66Q16 80 30 84M91 50Q92 66 84 74', '#bfe6f5', 3.500) + P('M12 42V58L32 76 60 80 86 64V46z', '#79bde0') + L('M32 62V74M60 66V78', '#4f9fc4', 3)
+      + P('M12 42L28 20 52 24 72 14 88 34 86 48 60 66 32 62z', '#f4fafd') + L('M26 40l10-11M33 45l5-6M62 34l10-7', '#bcdcee', 4) },
+    schneeburg: { n: 'Schneeburg', ort: 'winter', s: 1, wo: ['stand', 'in der', 'Schneeburg', 'neben der'], z: () => L('M74 40V8', '', 8) + L('M74 40V8', '#b5763f', 4) + P('M74 8L52 15 74 23z', '#d9483f')
+      + P('M5 90V38Q5 33 10 33H19Q23 33 23 38V44H37V38Q37 33 42 33H58Q63 33 63 38V44H77V38Q77 33 81 33H90Q95 33 95 38V90z', SCHNEE) + P('M36 90V72Q36 58 50 58T64 72V90z', '#6c8fb8') + L('M10 54H28M34 54H46M72 54H90M7 68H18M22 68H32M68 68H80M10 80H28M72 80H92', '#b4cfe4', 3.500) + E(14, 88, 9, 5, '#ffffff') + E(86, 88, 9, 5, '#ffffff') },
+    wolldecke: { n: 'Wolldecke', ort: 'winter', s: 1, flach: 1, wo: ['lag', 'auf einer', 'Wolldecke', 'neben einer'], z: () => L([18, 30, 42, 54, 66, 78].map((x) => `M${x + 2} 6V94`).join(''), '', 7) + L([18, 30, 42, 54, 66, 78].map((x) => `M${x + 2} 7V93`).join(''), '#f3e3c4', 3)
+      + R(9, 13, 82, 74, 5, '#c8473f') + [26, 60].map((x) => R(x, 14.500, 13, 71, 0, '#8f2f38', 0)).join('') + [27, 58].map((y) => R(10.500, y, 79, 13, 0, '#8f2f38', 0)).join('') + [26, 60].map((x) => [27, 58].map((y) => R(x, y, 13, 13, 0, '#5d2030', 0)).join('')).join('') + L('M49.500 15V85M11 49.500H89M18 15V85M81 15V85', '#f3d9a0', 2.500) },
     schneemann: { n: 'Schneemann', ort: 'winter', wo: ['', '', 'Schneemann', 'neben einem'], z: () => T(.9, 1,
       Z('M28 48L8 34M12 37l-3-9M72 48L92 32M88 35l6 3', HOLZD, 4, 8) + E(50, 72, 31, 21, SCHNEE) + E(50, 48, 23, 18, SCHNEE) + E(50, 23, 18, 17, SCHNEE)
       + E(50, 58, 3, 3, '#33263f', 0) + E(50, 70, 3, 3, '#33263f', 0) + E(43, 20, 2.8, 3.2, '#33263f', 0) + E(57, 20, 2.8, 3.2, '#33263f', 0)
@@ -165,11 +156,11 @@ Kr.dazu({
   },
   orte: {
     winter: { n: 'Winterdorf', welt: 'winter', raeume: `
-      Skihütte|in der Skihütte|dielen|#b5652f|#e8b48a|kachelofen schaukelstuhl felldecke tisch hocker
-      Schlafkammer|in der Schlafkammer|holz|#a8713f|#9fc0d8|bett felldecke schrank hocker stehlampe
+      Skihütte|in der Skihütte|dielen|#b5652f|#e8b48a|kachelofen schaukelstuhl wolldecke tisch hocker
+      Schlafkammer|in der Schlafkammer|holz|#a8713f|#9fc0d8|bett wolldecke schrank hocker stehlampe
       Skikeller|im Skikeller|hof|#7a86a0|#c9b79c|skistaender schlitten rodelreifen spind kiste
       Eisbahn|auf der Eisbahn|eisflaeche|#6fa3c4||bank kakaostand winterlaterne schlitten
-      Schneewiese|auf der Schneewiese|schnee|#8fb0d0||schneemann schneeengel schneehaufen schlitten schneetanne
+      Schneewiese|auf der Schneewiese|schnee|#8fb0d0||schneemann schneeburg schneehaufen schlitten schneetanne
       Rodelhang|am Rodelhang|schnee|#7f9fcf||rodelreifen schlitten vogelhaus schneetanne stamm
       Seilbahn|an der Seilbahn|schnee|#8aa4b8||sessellift skistaender winterlaterne bank1 kakaostand
       Eissee|auf dem Eissee|eisflaeche|#5f9cc0||iglu eisscholle schneehaufen schlitten schneemann` },
