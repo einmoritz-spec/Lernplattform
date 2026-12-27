@@ -27,10 +27,10 @@ const NAH = `const float O=.33; vec3 bild(vec3 p){ float r=length(p); return p*(
 export const linienTeil = n => NAH + LINIE.replace("ZEILEN", n);
 const BAND = `uniform vec2 feld; uniform float dicke;
 vec4 band(vec3 a, vec3 b, float seite, float breit){ vec4 p=projectionMatrix*viewMatrix*vec4(a,1.), q=projectionMatrix*viewMatrix*vec4(b,1.); vec2 d=(q.xy/max(q.w,1e-3)-p.xy/max(p.w,1e-3))*feld; d=normalize(d+vec2(1e-5,0.)); p.xy+=vec2(-d.y,d.x)*seite*breit*dicke/feld*p.w; return p; }`;
-export const FELD_E = n => linienTeil(n) + BAND + `attribute vec4 wo; attribute float punkt; attribute float seite; varying vec4 vF; varying float vS; uniform float kraft, front, alle; uniform vec2 blickG, grenze;
+export const FELD_E = n => linienTeil(n) + BAND + `attribute vec4 wo; attribute float punkt; attribute float seite; varying vec4 vF; varying float vS; uniform float kraft, front, alle, flach; uniform vec2 blickG, grenze;
 /* Ruhiges Bild: Hell ist nur die Schnittebene, die am ehesten quer zum Blick steht; von den anderen bleiben wenige zarte Linien */
 float quer(float w){ return abs(dot(vec2(-sin(w),cos(w)),blickG))*(abs(sin(w))<.01?1.15:1.); }
-float ebene(){ float w=(wo.z-12.)*.261799*1., m=0.; w*=wo.w; for(int i=0;i<4;i++) m=max(m,quer(float(i)*.785398)); float l=floor(wo.x/MLTS+.01), zart=l==2.||l==5.||l==7.?.1:0.; return mix(max(zart,smoothstep(.84,.99,quer(w)/max(m,1e-3))),.45,alle); }
+float ebene(){ float w=(wo.z-12.)*.261799*1., m=0.; w*=wo.w; for(int i=0;i<4;i++) m=max(m,quer(float(i)*.785398)); float l=floor(wo.x/MLTS+.01), zart=l==2.||l==5.||l==7.?.1:0.; return mix(max(zart,smoothstep(.84,.99,quer(w)/max(m,1e-3))*flach),.45,alle); }
 void main(){ vec4 p=linie(wo.x,wo.y,punkt,wo.z,wo.w); float r=length(p.xyz); vec4 q=linie(wo.x,wo.y,punkt<LETZT-.5?punkt+1.:punkt-1.,wo.z,wo.w);
   gl_Position=band(bild(p.xyz),bild(q.xyz),punkt<LETZT-.5?seite:-seite,1.); float bl=blende; vS=seite;
   vec3 zu=mix(vec3(.12,.42,1.),vec3(.35,.85,1.),exp(-(r-1.)*.22)), auf=mix(vec3(.42,.3,1.),vec3(.55,.62,1.),exp(-(r-1.)*.2));
@@ -65,15 +65,15 @@ export const HAUT_E = `uniform float r0, al; varying vec3 vP, vN; varying float 
 void main(){ float t=(uv.y*.985+.0002)*2.62, w=uv.x*6.28318; vec3 p=f(t,w), a=f(t+.01,w)-p, b=vec3(0.,-sin(w),cos(w)); vN=normalize(cross(b,a)); vP=p; vT=t; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.); }`;
 export const HAUT_F = RAUSCH + `uniform float art, zeit, kraft, sturm, front; varying vec3 vP, vN; varying float vT;
 void main(){ vec3 V=normalize(cameraPosition-vP); float m=abs(dot(normalize(vN),V)), rand=pow(1.-m,art>.5?3.5:2.6); float w=atan(vP.z,vP.y); vec3 q=vec3(cos(w)*2.,sin(w)*2.,vT*4.-zeit*.5);
-  float n=n3(q*2.2)*.65+n3(q*5.)*.35, vorn=exp(-vT*vT*(art>.5?1.4:.8)); vec3 c=art>.5?mix(vec3(1.,.55,.2),vec3(1.,.8,.55),vorn):mix(vec3(.2,.45,1.),vec3(.45,.75,1.),vorn);
-  float a=(rand*.75+.05*vorn)*(.35+1.1*n*n*2.)*(vorn*.85+.1)*(1.+sturm*.9); a*=mix(1.,smoothstep(-2.,2.,vP.x-front),art);
+  float n=n3(q*2.6), vorn=exp(-vT*vT*(art>.5?1.4:.8)); vec3 c=art>.5?mix(vec3(1.,.55,.2),vec3(1.,.8,.55),vorn):mix(vec3(.2,.45,1.),vec3(.45,.75,1.),vorn);
+  float a=(rand*.75+.05*vorn)*(.35+1.1*n*n*2.)*(vorn*.85+.1)*(1.+sturm*.9); a*=mix(1.,smoothstep(-2.,2.,vP.x-front),art); a*=smoothstep(0.,.09,m);
   float stoss=exp(-abs(vP.x-front)*.8)*step(front,14.)*step(-45.,front); a+=stoss*.35*(.3+rand); gl_FragColor=vec4(c*a*kraft*.95,1.); }`;
 
 /* Himmel: Milchstraße als Kugel, helle Sterne als Punkte */
 export const STERN_E = `attribute vec4 farbe; uniform float dichte, kraft; varying vec4 vF; void main(){ vec4 p=projectionMatrix*viewMatrix*vec4(cameraPosition+position*500.,1.); gl_Position=p.xyww; float h=farbe.w; gl_PointSize=dichte*(1.1+3.6*h*h); vF=vec4(farbe.rgb,(.1+1.5*h*h*h)*kraft); }`;
 export const STERN_F = `varying vec4 vF; void main(){ float r=length(gl_PointCoord-.5)*2.; gl_FragColor=vec4(vF.rgb*vF.a*exp(-r*r*3.2)*1.6,1.); }`;
-export const HIMMEL_E = `varying vec3 vR; void main(){ vR=position; vec4 p=projectionMatrix*viewMatrix*vec4(cameraPosition+position*400.,1.); gl_Position=p.xyww; }`;
-export const HIMMEL_F = `varying vec3 vR; uniform sampler2D bild; uniform float kraft; void main(){ vec3 r=normalize(vR); vec2 q=vec2(atan(-r.z,r.x)/6.28319+.5,asin(r.y)/3.14159+.5); vec3 c=textureLod(bild,q,0.).rgb; gl_FragColor=vec4(max(c-.006,0.)*.17*kraft,1.); }`;
+export const HIMMEL_E = `varying vec2 vUv; void main(){ vUv=uv; vec4 p=projectionMatrix*viewMatrix*vec4(cameraPosition+position*400.,1.); gl_Position=p.xyww; }`;
+export const HIMMEL_F = `varying vec2 vUv; uniform sampler2D bild; uniform float kraft; void main(){ gl_FragColor=vec4(max(texture2D(bild,vUv).rgb-.006,0.)*.17*kraft,1.); }`;
 
 /* ---------- Sonne: Korona und Strahlungsausbruch auf einer Fläche, die zur Kamera zeigt ---------- */
 export const KORONA_E = `uniform vec3 mitte; uniform float gross; varying vec2 vQ; varying vec3 vR, vO; void main(){ vQ=position.xy*2.; vec3 z=normalize(cameraPosition-mitte), x=normalize(cross(vec3(0.,1.,0.),z)), y=cross(z,x); vR=x; vO=y; gl_Position=projectionMatrix*viewMatrix*vec4(mitte+(x*position.x+y*position.y)*2.*gross,1.); }`;
@@ -144,8 +144,9 @@ void main(){ vec3 d=blick(); float oben=1.+420.*KM*ueber, unten=1.+92.*KM*ueber;
   gl_FragColor=vec4(f,1.); }`;
 
 /* ---------- Nachbearbeitung: Überstrahlen und Ausgabe ---------- */
-export const KLEINER_F = `varying vec2 vUv; uniform sampler2D bild; uniform vec2 px; uniform float ab; void main(){ vec3 c=(texture2D(bild,vUv+px*vec2(-.5,-.5)).rgb+texture2D(bild,vUv+px*vec2(.5,-.5)).rgb+texture2D(bild,vUv+px*vec2(-.5,.5)).rgb+texture2D(bild,vUv+px*vec2(.5,.5)).rgb)*.25; float m=max(c.r,max(c.g,c.b)); c*=mix(1.,smoothstep(.12,.9,m),ab); gl_FragColor=vec4(min(c,vec3(12.)),1.); }`;
-export const GROSSER_F = `varying vec2 vUv; uniform sampler2D bild; uniform vec2 px; uniform float an; void main(){ vec3 c=vec3(0.); for(int y=-1;y<=1;y++) for(int x=-1;x<=1;x++) c+=texture2D(bild,vUv+px*vec2(x,y)).rgb*(2.-abs(float(x)))*(2.-abs(float(y)))/16.; gl_FragColor=vec4(c*an,1.); }`;
+/* Jeder Zugriff liegt zwischen vier Bildpunkten und mittelt sie: vier Zugriffe genügen für ein Viertel der Kantenlänge */
+export const KLEINER_F = `varying vec2 vUv; uniform sampler2D bild; uniform vec2 px; uniform float ab; void main(){ vec3 c=(texture2D(bild,vUv+px*vec2(-1.,-1.)).rgb+texture2D(bild,vUv+px*vec2(1.,-1.)).rgb+texture2D(bild,vUv+px*vec2(-1.,1.)).rgb+texture2D(bild,vUv+px*vec2(1.,1.)).rgb)*.25; float m=max(c.r,max(c.g,c.b)); c*=mix(1.,smoothstep(.12,.9,m),ab); gl_FragColor=vec4(min(c,vec3(12.)),1.); }`;
+export const GROSSER_F = `varying vec2 vUv; uniform sampler2D bild, bild2; uniform vec2 px; uniform vec2 an; void main(){ vec3 c=(texture2D(bild2,vUv+px*vec2(-.75,-.75)).rgb+texture2D(bild2,vUv+px*vec2(.75,-.75)).rgb+texture2D(bild2,vUv+px*vec2(-.75,.75)).rgb+texture2D(bild2,vUv+px*vec2(.75,.75)).rgb)*.25; gl_FragColor=vec4(texture2D(bild,vUv).rgb*an.x+c*an.y,1.); }`;
 export const AUSGABE_F = `varying vec2 vUv; uniform sampler2D bild, licht, schein; uniform float zeit, glanz;
 float h(vec2 p){ return fract(52.9829*fract(dot(p,vec2(.06711056,.00583715)))); }
 /* vier Nachbarn mitteln: glättet das Korn der Volumen */
