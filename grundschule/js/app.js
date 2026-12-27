@@ -360,6 +360,7 @@ async function zeigeThema(fach, id) {
   kopf(fach); unterleiste("");
   const key = fach + "/" + id;
   Z.zuletzt = [key, ...Z.zuletzt.filter(k => k !== key)].slice(0, 12); ls.set("zuletzt", Z.zuletzt);
+  { const zeit = ls.get("zuletztZeit", {}); ls.set("zuletztZeit", Object.fromEntries(Z.zuletzt.map(k => [k, k === key ? Date.now() : zeit[k]]).filter(x => x[1]))); } // „Weiterarbeiten“ auf der Startseite
 
   const landOk = a => !a.land || (Z.land === "alle" ? landAn(a.land) : a.land === Z.land);
   const abschnitte = t.abschnitte.filter(landOk);
