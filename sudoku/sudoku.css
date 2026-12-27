@@ -74,6 +74,7 @@ h1,h2,h3,p,dl,dd{margin:0}
 .mitte{flex:1;min-width:0;padding-left:4px;line-height:1.2}
 .mitte b{display:block;font-size:19px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lage{display:flex;gap:10px;min-height:18px;font-size:14px;color:var(--grau);font-variant-numeric:tabular-nums;white-space:nowrap}
+.lage:empty{display:none}
 .brett{grid-area:brett;position:relative;width:var(--b);height:var(--b)}
 .gitter{width:100%;height:100%;display:grid;grid-template-rows:repeat(var(--n),minmax(0,1fr));border:2.5px solid var(--dick);border-radius:8px;overflow:hidden;background:var(--karte)}
 .gitter>div{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
@@ -121,6 +122,7 @@ h1,h2,h3,p,dl,dd{margin:0}
 .zahlen button{display:grid;align-content:center;justify-items:center;height:clamp(60px,10.5dvh,96px);border-radius:12px;background:var(--karte);box-shadow:var(--schatten);color:var(--akzent);line-height:1.05}
 .zahlen b{font-size:clamp(26px,7.4vw,36px);font-weight:700}
 .zahlen small{font-size:13px;color:var(--grau);min-height:14px}
+.zahlen small:empty{display:none}
 .zahlen .voll{opacity:.28}
 .zahlen .halt{background:var(--akzent);color:var(--auf-akzent)}
 .zahlen .halt small{color:inherit}

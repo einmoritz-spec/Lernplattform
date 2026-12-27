@@ -11,8 +11,8 @@ const KANN = {
   4: ["Nur ein Feld fehlt", "Ein Platz im Block", "Nur vier Zahlen stehen da"], 6: ["Ein Platz im Block", "Reihen und Blöcke zusammen", "Mit Notizen und Paaren"],
   9: ["Ein Platz im Block", "Reihen und Blöcke zusammen", "Mit Notizen und Paaren", "Drillinge und X-Wing", "XY-Wing und kurze Ketten", "Lange Ketten"],
 };
-/* sofort: falsche Zahlen gleich rot zeigen. Von sich aus aus. Hieß früher „fehler“ und war an, der alte Wert zählt bewusst nicht mehr */
-const EINST = { sofort: false, bereich: true, gleiche: true, aufraeumen: true, rest: true, tipps: true, grenze: false, uhr: true, zuerst: "feld", aussehen: "auto", groesse: 9 };
+/* sofort (falsche Zahlen gleich rot), anzahl (wie oft eine Zahl noch fehlt), zeit und ergebnis sind von sich aus aus. Hießen früher „fehler“, „rest“ und „uhr“ und waren an, die alten Werte zählen bewusst nicht mehr */
+const EINST = { sofort: false, bereich: true, gleiche: true, aufraeumen: true, anzahl: false, tipps: true, grenze: false, zeit: false, ergebnis: false, zuerst: "feld", aussehen: "auto", groesse: 9 };
 
 const ganz = (v, a, b) => Number.isInteger(v) && v >= a && v <= b, obj = v => v && typeof v === "object" && !Array.isArray(v) ? v : {};
 /* Gespeichertes kann aus einer Sicherung kommen: nur übernehmen, was als Spiel stimmt */
