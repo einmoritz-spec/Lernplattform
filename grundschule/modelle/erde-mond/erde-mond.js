@@ -93,13 +93,13 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
 
   /* ---------- Bilder: erst klein, dann fein ---------- */
   const max = R.capabilities.maxTextureSize, schwach = (navigator.deviceMemory || 8) < 4 || max < 8192, mobil = matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) < 700;
-  const fein = schwach ? "2k" : "4k", tagFein = schwach ? "2k" : mobil && (navigator.deviceMemory || 4) < 6 ? "4k" : "8k";
-  const texturen = new Set(); let tot = false, offen = 0;
+  const fein = schwach ? "2k" : "4k", tagFein = schwach ? "2k" : mobil ? "4k" : "8k";   // 8k belegt 180 MB Grafikspeicher; beim Heranzoomen kommen ohnehin die Kacheln
+  const texturen = new Set(); let tot = false, offen = 0, runde = 0;
   async function bild(name, stufe, ziele, farbe, kante) {
-    const r = await fetch(`${ORDNER}${name}${stufe && "-" + stufe}.webp`); if (!r.ok) throw Error(name + " " + r.status);
+    const meine = runde, r = await fetch(`${ORDNER}${name}${stufe && "-" + stufe}.webp`); if (!r.ok) throw Error(name + " " + r.status);
     const b = await createImageBitmap(await r.blob(), { imageOrientation: "flipY", colorSpaceConversion: "none", premultiplyAlpha: "none" });
     while (hand.size && !tot && !kante) await new Promise(f => setTimeout(f, 120));   // nicht mitten im Drehen hochladen
-    if (tot) return b.close();
+    if (tot || meine !== runde) return b.close();
     const t = new T.Texture(b); t.flipY = false; t.format = farbe ? T.RGBAFormat : T.RedFormat; t.colorSpace = farbe ? T.SRGBColorSpace : T.NoColorSpace;
     t.wrapS = kante ? T.ClampToEdgeWrapping : T.RepeatWrapping; t.minFilter = T.LinearMipmapLinearFilter; t.magFilter = T.LinearFilter; t.anisotropy = Math.min(8, R.capabilities.getMaxAnisotropy()); t.unpackAlignment = 1; t.needsUpdate = true;
     R.initTexture(t); b.close();
@@ -107,13 +107,17 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
   }
   const BILDER = [["sonne", sonneU.tag, 0, fein], ["erde-tag", erdeU.tag, 1, tagFein], ["erde-wolken", wolkenBild, 0, fein], ["erde-wasser", erdeU.wasser, 0, fein], ["erde-nacht", erdeU.nacht, 0, fein], ["erde-ost", erdeU.no, 0, fein], ["erde-nord", erdeU.nn, 0, fein],
     ["mond-tag", mondU.tag, 0, tagFein], ["mond-ost", mondU.no, 0, fein], ["mond-nord", mondU.nn, 0, fein]];
-  const fertig = (async () => {
+  async function laden() {
+    const meine = ++runde, vorbei = () => tot || meine !== runde;
     try { await Promise.all(BILDER.map(([n, z, f]) => bild(n, "1k", z, f))); }
     catch (e) { console.error(e); lade.textContent = "Die Bilder für das Modell konnten nicht geladen werden."; return false; }
-    if (tot) return false; lade.hidden = true; el.dataset.stand = "klein"; neu();
-    for (const [n, z, f, s] of BILDER) { try { await bild(n, s, z, f); } catch (e) { offen++; console.warn("Feines Bild fehlt:", e); } if (tot) return false; }
+    if (vorbei()) return false; lade.hidden = true; el.dataset.stand = "klein"; neu();
+    for (const [n, z, f, s] of BILDER) { try { await bild(n, s, z, f); } catch (e) { offen++; console.warn("Feines Bild fehlt:", e); } if (vorbei()) return false; }
     el.dataset.stand = "fein"; neu(); return !offen;
-  })();
+  }
+  /* Solange ein anderes Modell im Feld liegt, gibt dieses seinen Grafikspeicher frei und lädt nichts nach: Sonst frieren Handys ein */
+  function raeumen() { runde++; for (const [n, z] of BILDER) { if (texturen.delete(z.value)) z.value.dispose(); z.value = /-(ost|nord)$/.test(n) ? leer : schwarz; } }
+  const fertig = laden();
 
   /* ---------- Scharfe Ausschnitte der Erde: beim Heranzoomen liegen Kacheln mit bis zu 1,2 km je Bildpunkt über der Kugel ---------- */
   const KMAX = (navigator.deviceMemory || 4) >= 8 ? 14 : 9, kacheln = new Map(), kp = new T.Vector3(), kn = new T.Vector3(); let ktakt = 0, klaeuft = 0;
@@ -356,12 +360,12 @@ export function erdeMond(feld, { tempo = false, stand = null, beiRege = null, be
       try {
         const href = css && new URL(`../${ordner}/${css}`, import.meta.url).href, da = !css || [...document.querySelectorAll("link[rel=stylesheet]")].some(x => x.href === href);
         const [mod] = await Promise.all([import(`../${ordner}/${ordner}.js`), da || new Promise((ok, nein) => { const x = document.createElement("link"); x.rel = "stylesheet"; x.href = href; x.onload = ok; x.onerror = () => { x.remove(); nein(new Error("Gestaltung fehlt")); }; document.head.append(x); })]);
-        if (tot || nebenLaedt !== versuch) return; el.hidden = true; const r = mod[ordner](feld, { stand: l, zurueck, beiRege, beiRuhe: beiRuhe && (() => beiRuhe(jetzt())), tempo }); neben = r; if (r.fehler) throw r.fehler;
+        if (tot || nebenLaedt !== versuch) return; el.hidden = true; raeumen(); const r = mod[ordner](feld, { stand: l, zurueck, beiRege, beiRuhe: beiRuhe && (() => beiRuhe(jetzt())), tempo }); neben = r; if (r.fehler) throw r.fehler;
       } catch (e) { console.error(e); if (!tot && nebenLaedt === versuch) { nebenZu(); const k = $(art === "rot" ? '[data-s="rot"]' : '[data-a="magnet"]'); if (k) k.textContent = "Lässt sich nicht laden"; } }
     })();
     return versuch;
   }
-  function nebenZu() { const l = neben?.fehler ? null : neben?.lage?.(); neben?.weg(); neben = nebenStand = nebenLaedt = null; el.hidden = false; bewegtSich = null; return l; }
+  function nebenZu() { const l = neben?.fehler ? null : neben?.lage?.(); neben?.weg(); neben = nebenStand = nebenLaedt = null; el.hidden = false; bewegtSich = null; laden(); return l; }
   const warumRot = (l = { std: Math.min(Math.max(Z.std.mofi, -2.7), 2.7) }) => nebenAuf("rot", l, () => { const n = nebenZu(); if (n) Z.std.mofi = n.std; leiste(); neu(); $('[data-s="rot"]')?.focus({ preventScroll: true }); });
   const magnetAuf = l => nebenAuf("magnet", l, a => { nebenZu(); messeRand(); zeige(a); $(`[data-a="${a}"]`)?.focus({ preventScroll: true }); });
 
