@@ -22,11 +22,15 @@ GS_STIFT = ('<g transform="rotate(45 16 16)"><rect x="13" y="5" width="6" height
 LP_VIER = ('<rect x="6.5" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#38bdf8"/><rect x="17" y="6.5" width="8.5" height="8.5" rx="2.4" fill="#e8493a"/>'
            '<rect x="6.5" y="17" width="8.5" height="8.5" rx="2.4" fill="#f6c445"/><rect x="17" y="17" width="8.5" height="8.5" rx="2.4" fill="#2d6cdf"/>')
 
+SUDOKU = ('<rect x="6" y="6" width="20" height="20" rx="3" fill="#fff"/><rect x="12.7" y="12.7" width="6.6" height="6.6" fill="#ffd45e"/>'
+          '<path d="M12.7 6v20M19.3 6v20M6 12.7h20M6 19.3h20" stroke="#2f55d4" stroke-width="1.3"/>')
+
 # Fach: (Zielordner, Hintergrund, Logo, Größe des Logos auf der runden Fläche, in der sicheren Mitte)
 FAECHER = {
     "englisch": ("englisch/assets", "#0f1b33", EN_BLASE, .78, .62),
     "mathe": ("mathe/icons", "#0f172a", MATHE_KURVE, 1, .8),
     "grundschule": ("grundschule/icons", "#2d6cdf", GS_STIFT, 1, .8),
+    "sudoku": ("sudoku/icons", "#2f55d4", SUDOKU, 1, .8),
     "lernplattform": ("icons", "#0f172a", LP_VIER, 1, .84),
 }
 

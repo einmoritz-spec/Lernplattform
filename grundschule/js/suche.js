@@ -9,6 +9,7 @@ window.Suche = (() => {
   let Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben;
   const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
   const IC = {
+    sudoku: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/>',
     blatt: "M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6", kal: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     einheit: "M12 3l9 4.5-9 4.5-9-4.5zM3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5", notiz: "M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4", rechts: "M9 6l6 6-6 6",
     timer: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>', tafel: '<rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5"/>',
@@ -29,7 +30,7 @@ window.Suche = (() => {
     ["Merkliste", "#/merkliste", "lesez", "gemerkt"], ["Zettel", "#/zettel", "notiz", "notizen post-it"], ["Galerie", "#/galerie", "bild", "bilder fotos"], ["Referendariat", "#/referendariat", "buch", "seminar unterlagen prüfung formulare"],
     ["Einstellungen", "@#kFaecher", "regler", "bundesland länder lehrpläne fächer ausblenden ändern"], ["Lehrplan", "@#kLehrplan", "buch", "lehrpläne kompetenzen bildungsstandards perspektivrahmen mathe deutsch sachunterricht"],
     ["Wortschatz", "@#kFach", "buch", "fachwörter wörter wortkarten"], ["Zeitschriften", "#/zeitschriften", "buch", "hefte grundschulmagazin artikel"], ["Sichern & Laden", "@#kSichern", "disk", "backup datensicherung speichern sync synchronisieren übertragen"],
-    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
+    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Sudoku", "@#kSudoku", "sudoku", "rätsel knobeln logik spiel zahlenrätsel denksport"], ["Dunkler Modus", "@#kMDunkel", "mond", "heller nachtmodus darstellung"]];
 
   /* Füllwörter sind keine Pflicht („Einmaleins Arbeitsblatt“, „die Uhr“), „Klasse 2“ sortiert nur */
   const FUELL = new Set("ab arbeitsblatt arbeitsblaetter klasse kl und oder der die das den dem des ein eine zum zur zu fuer im in am an mit von auf".split(" "));
