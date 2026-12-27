@@ -55,7 +55,7 @@ function dialogZu() { if (!dialog) return; const { el, zu, vorher } = dialog; di
 const kopfzeile = t => `<div class="d-kopf"><h2>${t}</h2><button class="kn" data-zu aria-label="Schließen">${IC.zu}</button></div>`;
 
 const SCHALTER = [
-  ["Hilfen", [["fehler", "Falsche Zahlen sofort zeigen"], ["tipps", "Tipps"], ["bereich", "Zeile, Spalte und Block hervorheben"], ["gleiche", "Gleiche Zahlen hervorheben"], ["rest", "Zeigen, wie oft eine Zahl noch fehlt"], ["aufraeumen", "Notizen von selbst aufräumen"]]],
+  ["Hilfen", [["sofort", "Falsche Zahlen sofort rot zeigen"], ["tipps", "Tipps"], ["bereich", "Zeile, Spalte und Block hervorheben"], ["gleiche", "Gleiche Zahlen hervorheben"], ["rest", "Zeigen, wie oft eine Zahl noch fehlt"], ["aufraeumen", "Notizen von selbst aufräumen"]]],
   ["Spiel", [["uhr", "Uhr"], ["grenze", "Nach drei Fehlern ist Schluss"]]],
 ];
 function einstellungen() {
@@ -159,7 +159,7 @@ function zeichneSpiel() {
   if (!spiel) return; const g = spiel, G = K.gitter(g.n), e = E(), vor = K.lang(g.vor), t = tipp && (tippAuf ? tipp.danach : tipp.vorher), v = wahl >= 0 ? g.f[wahl] : 0, zahl = t ? t.zahl || 0 : festeZahl || v;
   const u = new Set(t?.flaeche || []), ziel = new Set(t?.ziel || []), sperrt = new Set(t?.sperrt || []);
   zellen.forEach((el, i) => {
-    const w = g.f[i], falsch = w && w !== g.loes[i] && (e.fehler || zeigFehler || tippAuf && tipp?.falsch?.includes(i)), kl = el.classList;
+    const w = g.f[i], falsch = w && w !== g.loes[i] && (e.sofort || zeigFehler || tippAuf && tipp?.falsch?.includes(i)), kl = el.classList;
     kl.toggle("fest", vor[i] > 0); kl.toggle("falsch", !!falsch); kl.toggle("wahl", i === wahl && !t);
     kl.toggle("nah", !t && e.bereich && wahl >= 0 && i !== wahl && !!G.sieht[wahl][i]); kl.toggle("gleich", !!zahl && w === zahl && (!!t || e.gleiche) && (i !== wahl || !!t));
     kl.toggle("t-flaeche", u.has(i)); kl.toggle("t-ziel", ziel.has(i)); kl.toggle("t-sperrt", sperrt.has(i)); kl.toggle("t-mitte", t?.mitte === i);
@@ -181,7 +181,7 @@ function zeichneSpiel() {
 }
 function lage() {
   if (!spiel) return; const e = E(), f = spiel.fehler;
-  $(".lage", feldEl).innerHTML = [e.uhr && uhr(spiel.zeit), (e.fehler || e.grenze) && f && (e.grenze && !spiel.frei ? `${Math.min(3, f)} von 3 Fehlern` : f === 1 ? "1 Fehler" : f + " Fehler")].filter(Boolean).map(x => `<span>${x}</span>`).join("");
+  $(".lage", feldEl).innerHTML = [e.uhr && uhr(spiel.zeit), (e.sofort || e.grenze) && f && (e.grenze && !spiel.frei ? `${Math.min(3, f)} von 3 Fehlern` : f === 1 ? "1 Fehler" : f + " Fehler")].filter(Boolean).map(x => `<span>${x}</span>`).join("");
 }
 /* Kette eines Tipps: Pfeile von Möglichkeit zu Möglichkeit, durchgezogen = „dann ja“, gestrichelt = „dann nicht“ */
 function pfeile(p) {
@@ -203,17 +203,17 @@ function waehleFeld(i) {
 }
 function eintragen(z, alsNotiz = notizen) {
   if (!spielt()) return; if (wahl < 0) return; const g = spiel, i = wahl; tipp = null; zeigFehler = false;
-  if (S.fest(g, i) || E().fehler && g.f[i] && g.f[i] === g.loes[i]) { zeichneSpiel(); return; }
+  if (S.fest(g, i) || E().sofort && g.f[i] && g.f[i] === g.loes[i]) { zeichneSpiel(); return; }
   if (alsNotiz) { if (g.f[i]) S.loesche(g, i); S.notiere(g, i, z); zeichneSpiel(); S.sichern(); return; }
   const war = einheitenVoll(g), erg = S.setze(g, i, z); zeichneSpiel(); S.sichern();
-  if (erg === "falsch") { if (E().fehler) { zellen[i].classList.add("zuckt"); setTimeout(() => zellen[i]?.classList.remove("zuckt"), 350); sage(`${z} ist hier falsch`); } if (E().grenze && !g.frei && g.fehler >= 3) return schluss(); }
+  if (erg === "falsch") { if (E().sofort) { zellen[i].classList.add("zuckt"); setTimeout(() => zellen[i]?.classList.remove("zuckt"), 350); sage(`${z} ist hier falsch`); } if (E().grenze && !g.frei && g.fehler >= 3) return schluss(); }
   else if (erg === "gut") welle(g, i, war);
   if (g.f.every(Boolean)) S.falsche(g).length ? nochNicht() : gewonnen();
 }
 const einheitenVoll = g => new Set(K.gitter(g.n).einheiten.flatMap((u, q) => u.f.every(i => g.f[i] && g.f[i] === g.loes[i]) ? [q] : []));
 /* fertige Zeile, Spalte oder Block leuchtet kurz auf (nur wenn Fehler gezeigt werden, sonst verriete es etwas) */
 function welle(g, i, war) {
-  if (!E().fehler) return; const G = K.gitter(g.n);
+  if (!E().sofort) return; const G = K.gitter(g.n);
   for (const q of einheitenVoll(g)) if (!war.has(q)) for (const j of G.einheiten[q].f) { const el = zellen[j]; el.style.setProperty("--d", Math.abs(G.zeile(j) - G.zeile(i)) + Math.abs(G.spalte(j) - G.spalte(i))); el.classList.remove("fertig"); void el.offsetWidth; el.classList.add("fertig"); setTimeout(() => el.classList.remove("fertig"), 1100); }
 }
 function zahlTippen(z, lang) {
@@ -226,7 +226,7 @@ function werkzeug(t) {
   if (t === "start") return zumStart(); if (t === "voll") return vollUm(); if (t === "teilen") return teilen(spiel); if (t === "mehr") return mehr();
   if (t === "pause") return pausiere(!pause); if (!spielt()) return; const g = spiel;
   if (t === "undo" || t === "redo") { const i = t === "undo" ? S.zurueck(g) : S.vorwaerts(g); if (i !== null) { tipp = null; if (!festeZahl) wahl = i; } }
-  else if (t === "weg") { tipp = null; if (wahl >= 0 && !S.fest(g, wahl) && !(E().fehler && g.f[wahl] && g.f[wahl] === g.loes[wahl])) S.loesche(g, wahl); }
+  else if (t === "weg") { tipp = null; if (wahl >= 0 && !S.fest(g, wahl) && !(E().sofort && g.f[wahl] && g.f[wahl] === g.loes[wahl])) S.loesche(g, wahl); }
   else if (t === "notiz") notizen = !notizen;
   else if (t === "tipp") return tippHolen();
   zeichneSpiel(); S.sichern();
@@ -255,7 +255,7 @@ addEventListener("keydown", e => {
 
 /* ---------- Mehr ---------- */
 function mehr() {
-  const g = spiel, war = [["alle", "Alle Notizen eintragen"], ["pruefen", "Bisherige Zahlen prüfen"], ["vorn", "Von vorn anfangen"], ["einst", "Einstellungen"]].filter(([k]) => k !== "pruefen" || !E().fehler);
+  const g = spiel, war = [["alle", "Alle Notizen eintragen"], ["pruefen", "Bisherige Zahlen prüfen"], ["vorn", "Von vorn anfangen"], ["einst", "Einstellungen"]].filter(([k]) => k !== "pruefen" || !E().sofort);
   dialogAuf(kopfzeile(titelVon(g)) + `<div class="menue">${war.map(([k, n]) => `<button data-w="${k}">${n}</button>`).join("")}</div>`, { klasse: "schmal", titel: "Mehr", zu: uhrAn, klick: e => {
     const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return; dialogZu(); if (ende) return;
     if (w === "alle") { pause = false; tipp = null; S.alleNotizen(g); zeichneSpiel(); S.sichern(); }
