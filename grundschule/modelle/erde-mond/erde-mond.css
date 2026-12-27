@@ -42,6 +42,10 @@
 .em-regler input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:0}
 .em .em-lauf{width:44px;height:44px;padding:0;color:#fff;flex:none;display:grid;place-items:center}
 .em-lauf svg{width:20px;height:20px;fill:currentColor}
+/* Film vom Sonnensturm (modelle/magnetfeld): liegt über der Zeichenfläche, Finger und Maus gehen hindurch; ist das Feld breiter oder höher, läuft der Rand ins Schwarze */
+.mg-film{position:absolute;opacity:0;transition:opacity .25s;pointer-events:none;object-fit:fill;max-width:none}.film .mg-film{opacity:1}
+.mg-film.seiten{mask-image:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000)}.mg-film.oben{mask-image:linear-gradient(#0000,#000 7%,#000 93%,#0000)}
+.em .mg-start{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;padding:0;border-radius:50%;background:#0d121cb3;box-shadow:0 0 0 2px #ffffffd9;color:#fff;display:grid;place-items:center}.mg-start svg{width:44px;height:44px;margin-left:5px;fill:currentColor}
 .mg-gerade{visibility:hidden}@container (min-width:561px){.em-schalter .mg-gerade{width:130px;margin-right:-130px}}.verstellt .mg-gerade{visibility:visible}
 .em-schalter{display:flex;flex-wrap:wrap;justify-content:center;font-size:13px;margin:-8px -44px 0}
 .em-klein{font-size:12px;color:#aab6c8}
