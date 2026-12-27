@@ -60,7 +60,7 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 body:has(#gsMenue:not([hidden])) .zt.unterm-menue{visibility:hidden}
 .gs-menue-trenner{border:0;border-top:1px solid var(--linie);margin:5px 10px}
 .gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
-.gs-menue-eintrag:hover{background:var(--flaeche)}
+.gs-menue-eintrag:hover{background:var(--flaeche);text-decoration:none}
 .gs-menue-eintrag svg{width:19px;height:19px;color:var(--grau)}
 /* Eintrag mit kleinem Knopf rechts daneben (Notizen │ Notiz anheften) */
 .gs-menue-zeile{display:flex;align-items:center;gap:2px}.gs-menue-zeile .gs-menue-eintrag{flex:1;min-width:0}

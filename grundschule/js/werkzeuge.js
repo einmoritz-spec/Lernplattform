@@ -585,7 +585,15 @@ function okulieren(box) {
   neu(); zeig();
 }
 
-const REGISTER = { okulieren, nachbarn, zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
+/* ---------- Sudoku: Einstieg in das eigenständige Spiel (Ordner sudoku/) ---------- */
+function sudoku(box) {
+  const [, inh] = rahmen(box, "Sudoku"), z = "1..4.41.2.4..3.1", k = 40;
+  const linie = (d, w) => `<path d="${d}" fill="none" stroke="${LINIE}" stroke-width="${w}"/>`;
+  inh.innerHTML = `<div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap"><div style="width:150px">${svgEl(166, 166, `<g transform="translate(3 3)">${linie("M40 0V160M120 0V160M0 40H160M0 120H160", 1)}${linie("M0 0H160V160H0ZM80 0V160M0 80H160", 2.6)}${[...z].map((v, i) => v === "." ? "" : `<text x="${i % 4 * k + 20}" y="${Math.floor(i / 4) * k + 29}" text-anchor="middle" font-size="25" font-weight="800" font-family="Nunito" fill="${LINIE}">${v}</text>`).join("")}</g>`)}</div>
+    <div style="flex:1;min-width:190px"><p style="margin:0 0 12px;font-weight:700">Vom Kindersudoku mit 4 × 4 Feldern bis 9 × 9</p><a class="knopf primaer" href="../sudoku/?von=grundschule">Spielen</a></div></div>`;
+}
+
+const REGISTER = { sudoku, okulieren, nachbarn, zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
 return {
   zeige(name, box) {
     const [n, arg] = name.split(":");
