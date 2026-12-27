@@ -54,15 +54,29 @@ function dialogAuf(html, { klasse = "", titel = "", klick, zu, fest = false } = 
 function dialogZu() { if (!dialog) return; const { el, zu, vorher } = dialog; dialog = null; el.remove(); if (vorher?.isConnected) vorher.focus({ preventScroll: true }); zu?.(); }
 const kopfzeile = t => `<div class="d-kopf"><h2>${t}</h2><button class="kn" data-zu aria-label="Schließen">${IC.zu}</button></div>`;
 
-const SCHALTER = [
-  ["Hilfen", [["sofort", "Falsche Zahlen sofort rot zeigen"], ["tipps", "Tipps"], ["bereich", "Zeile, Spalte und Block hervorheben"], ["gleiche", "Gleiche Zahlen hervorheben"], ["rest", "Zeigen, wie oft eine Zahl noch fehlt"], ["aufraeumen", "Notizen von selbst aufräumen"]]],
-  ["Spiel", [["uhr", "Uhr"], ["grenze", "Nach drei Fehlern ist Schluss"]]],
-];
+/* Einstellungen: je Schalter ein kleines Beispiel, wie es im Spiel aussieht. Farben: .bsp in sudoku.css */
+const bsp = d => `<svg class="bsp" viewBox="0 0 44 44" aria-hidden="true">${d}</svg>`, bspIcon = i => `<span class="bsp">${i}</span>`;
+const BSP = (() => {
+  const r = (k, x, y, w = 14, h = 14) => `<rect class="${k}" x="${x}" y="${y}" width="${w}" height="${h}"/>`, t = (k, x, y, v, g) => `<text class="${k}" x="${x}" y="${y}" font-size="${g}">${v}</text>`, rand = '<rect class="rand" x="1" y="1" width="42" height="42" rx="7"/>', kreuz = x => `M${x} 18.5l7 7M${x + 7} 18.5l-7 7`;
+  return {
+    bereich: bsp(r("nah", 1, 15, 42) + r("nah", 15, 1, 14, 42) + r("wahl", 15, 15) + '<path d="M15 1v42M29 1v42M1 15h42M1 29h42"/>' + rand),
+    gleiche: bsp(r("nah", 1, 1, 21, 21) + r("nah", 22, 22, 21, 21) + '<path d="M22 1v42M1 22h42"/>' + rand + t("", 11.5, 17, 5, 15) + t("", 32.5, 17, 8, 15) + t("", 11.5, 38, 3, 15) + t("", 32.5, 38, 5, 15)),
+    sofort: bsp(rand.replace("rand", "rand rotgrund") + t("rot", 22, 31, 5, 26) + '<path class="rot" d="M15 36h14"/>'),
+    tipps: bspIcon(IC.tipp), rest: bsp(rand + t("akz", 22, 25, 5, 23) + t("grau", 22, 38, "3", 12)),
+    aufraeumen: bsp(rand + t("grau", 11, 17, 1, 13) + t("rot", 22, 17, 2, 13) + t("grau", 33, 17, 3, 13) + t("grau", 11, 36, 7, 13) + t("grau", 33, 36, 9, 13) + '<path class="rot" d="M16.5 12.8h11"/>'),
+    uhr: bspIcon(ic('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>')), grenze: bsp(`<path class="rot dick" d="${kreuz(5)}${kreuz(18.5)}${kreuz(32)}"/>`),
+  };
+})();
+const SCHALTER = {
+  "Hilfen im Gitter": [["bereich", "Zeile, Spalte und Block", "Farbig hervorheben"], ["gleiche", "Gleiche Zahlen", "Farbig hervorheben"], ["sofort", "Falsche Zahlen", "Sofort rot zeigen"]],
+  "Hilfen beim Lösen": [["tipps", "Tipps", "Nächster Schritt erklärt"], ["rest", "Fehlende Anzahl", "Klein unter jeder Zahl"], ["aufraeumen", "Notizen aufräumen", "Erledigtes streichen"]],
+  "Spiel": [["uhr", "Uhr"], ["grenze", "Schluss nach 3 Fehlern"]],
+};
 function einstellungen() {
-  const seg = (k, l) => `<div class="seg">${l.map(([w, n]) => `<button data-e="${k}" data-w="${w}" aria-pressed="${E()[k] === w}">${n}</button>`).join("")}</div>`;
-  const html = kopfzeile("Einstellungen") + SCHALTER.map(([t, l]) => `<h3>${t}</h3>${l.map(([k, n]) => `<label class="zeile"><span>${n}</span><input type="checkbox" data-e="${k}"${E()[k] ? " checked" : ""}><i></i></label>`).join("")}`).join("")
-    + `<h3>Eingabe</h3>${seg("zuerst", [["feld", "Erst das Feld"], ["zahl", "Erst die Zahl"]])}<h3>Aussehen</h3>${seg("aussehen", [["auto", "Wie das Gerät"], ["hell", "Hell"], ["dunkel", "Dunkel"]])}`;
-  const d = dialogAuf(html, { titel: "Einstellungen", zu: () => { S.sichern(); if (spiel) { zeichneSpiel(); uhrAn(); } else zeichneStart(); }, klick: e => {
+  const seg = (k, l) => `<div class="seg" role="group">${l.map(([w, n]) => `<button data-e="${k}" data-w="${w}" aria-pressed="${E()[k] === w}">${n}</button>`).join("")}</div>`;
+  const gruppe = (t, mehr = "") => `<h3>${t}</h3><div class="block">${(SCHALTER[t] || []).map(([k, n, klein]) => `<label class="zeile">${BSP[k]}<span>${n}${klein ? `<small>${klein}</small>` : ""}</span><input type="checkbox" role="switch" data-e="${k}"${E()[k] ? " checked" : ""}><i></i></label>`).join("")}${mehr}</div>`;
+  const html = kopfzeile("Einstellungen") + `<div class="einst"><section>${gruppe("Hilfen im Gitter")}${gruppe("Hilfen beim Lösen")}</section><section>${gruppe("Spiel", `<div class="auswahl"><span>Zuerst antippen</span>${seg("zuerst", [["feld", "Feld"], ["zahl", "Zahl"]])}</div>`)}${gruppe("Aussehen", `<div class="auswahl">${seg("aussehen", [["auto", "Automatisch"], ["hell", "Hell"], ["dunkel", "Dunkel"]])}</div>`)}</section></div>`;
+  const d = dialogAuf(html, { klasse: "weit", titel: "Einstellungen", zu: () => { S.sichern(); if (spiel) { zeichneSpiel(); uhrAn(); } else zeichneStart(); }, klick: e => {
     const b = e.target.closest("button[data-e]"); if (!b) return; E()[b.dataset.e] = b.dataset.w; $$(`button[data-e="${b.dataset.e}"]`, d).forEach(x => x.setAttribute("aria-pressed", x === b)); if (b.dataset.e === "zuerst") festeZahl = 0; aussehen(); S.sichern();
   } });
   d.addEventListener("change", e => { const k = e.target.dataset.e; if (k) { E()[k] = e.target.checked; S.sichern(); } }); uhrAus();

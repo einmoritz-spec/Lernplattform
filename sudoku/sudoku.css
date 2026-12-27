@@ -187,6 +187,37 @@ h1,h2,h3,p,dl,dd{margin:0}
 .zeile input:checked+i{background:var(--akzent)}
 .zeile input:checked+i::after{translate:20px 0}
 .zeile input:focus-visible+i{outline:3px solid var(--akzent);outline-offset:2px}
+/* Einstellungen: Blöcke mit Beispielbild je Schalter, auf breiten Bildschirmen zwei Spalten */
+.dialog.weit{padding-top:0;background:var(--grund)}
+.weit .d-kopf{position:sticky;top:0;z-index:1;margin:0 -20px;padding:10px 20px 4px;background:var(--grund)}
+.einst h3{margin:14px 4px 6px;font-size:15px}
+.einst section:first-child h3:first-child{margin-top:2px}
+.block{border-radius:16px;background:var(--karte);box-shadow:var(--schatten)}
+.block>*{padding:9px 14px}
+.block>*+*{border-top:1px solid var(--linie)}
+.block .zeile{min-height:60px}
+.zeile span{font-weight:700}
+.zeile small{display:block;font-size:14px;font-weight:600;color:var(--grau)}
+.bsp{flex:none!important;width:40px;height:40px;border-radius:7px;stroke:var(--linie);stroke-width:1.2}
+span.bsp{display:grid;place-items:center;border-radius:8px;background:var(--flaeche);color:var(--akzent);stroke:currentColor}
+span.bsp svg{stroke-width:2}
+.bsp rect{stroke:none}
+.bsp .nah{fill:var(--gleich)}
+.bsp .wahl{fill:var(--akzent)}
+.bsp .rand{fill:none;stroke:var(--grau);stroke-width:1.6}
+.bsp .rotgrund{fill:var(--rotgrund);stroke:var(--rot)}
+.bsp text{stroke:none;fill:var(--tinte);font-weight:800;text-anchor:middle}
+.bsp text.rot{fill:var(--rot)}
+.bsp text.akz{fill:var(--akzent)}
+.bsp text.grau{fill:var(--grau)}
+.bsp path.rot{stroke:var(--rot);stroke-width:2}
+.bsp path.dick{stroke-width:3}
+.auswahl{display:flex;align-items:center;gap:14px;min-height:60px}
+.auswahl span{flex:1;font-weight:700}
+.auswahl .seg{flex:1.2}
+.auswahl .seg:only-child{flex:1}
+@media (max-width:360px){.block>*{padding:9px 10px}.block .zeile,.auswahl{gap:10px}.auswahl .seg{gap:0}.auswahl .seg button{padding:0 6px;font-size:15px}}
+@media (min-width:760px){.dialog.weit{width:min(800px,100%)}.einst{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.einst section h3:first-child{margin-top:2px}}
 .menue button{display:block;width:calc(100% + 20px);min-height:52px;margin:0 -10px;padding:0 10px;border-radius:12px;font-size:17px;font-weight:700;text-align:left}
 .d-lauf{display:grid;place-items:center;padding:4px 0 18px}
 .d-lauf .mini{width:190px;height:190px}
