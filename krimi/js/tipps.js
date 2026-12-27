@@ -235,7 +235,7 @@ function gedanken(m, s0, ops0, ziele) {
     }
   }
   function falle(a, tief, schluss, wie, papier) {
-    const w = widerspruch(m, a, tief), l = kuerze(m, { ...a, probe: true }, w.ops, bruch(m)), z = bruch(m)(spiel(m, a, l)), g = gedanken(m, a, l, z.e ? [z.e] : []); if (g.length < 6) G.push(...g.map((q) => ({ ...q, probe: true }))); else dazu({ text: 'Trage es mit Bleistift ein und denke von dort aus weiter: Wer passt jetzt noch wohin?', leute: [], felder: wie.weg || [], probe: true });
+    const w = widerspruch(m, a, tief), l = kuerze(m, { ...a, probe: true }, w.ops, bruch(m)), z = bruch(m)(spiel(m, a, l)), g = gedanken(m, a, l, z.e ? [z.e] : []); if (g.length < 6) G.push(...g.map((q) => ({ ...q, probe: true }))); else dazu({ text: 'Denke von dort aus weiter: Wer passt jetzt noch wohin?', druck: 'Trage es mit Bleistift ein und denke von dort aus weiter: Wer passt jetzt noch wohin?', leute: [], felder: wie.weg || [], probe: true });
     dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : z.l ? `Dann kann in ${b(LN(z.l))} niemand sein.` : `Dann ist ${N(a.tat)} nicht beim <b>?</b>. Wer flunkert, muss aber dort sein.`} Das geht nicht. ${schluss}`, papier, leute: z.e && z.e != '?' ? [z.e] : [], linien: z.l ? [z.l] : [], ...wie });
   }
   return G;
@@ -249,7 +249,7 @@ function tipp(m, r, x = []) {
   } else {
     const g = gedanken(m, r.s0, r.ops, [e]), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e), wie = `Schau dir ${N(e)} an.`;
     S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, ...(H.length && !m.f.luege && e != '?' ? { druck: `${wie} ${eigen ? 'Suche alle Felder, die zum Hinweis passen.' : 'Lies den Hinweis genau.'}` } : {}),
-        text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} Was weißt du schon?`, leute: e == '?' ? [] : [e] });
+        text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege && H.map(T.satz).join(' ').replace(/<.?b>/g, '').length < 130 ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} ${H.length && !m.f.luege ? 'Lies die Hinweise genau.' : 'Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
     S.push(...g, { ...leer, text: `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
   }
   if (x.includes(k)) S.at(-1).text += ' Dein Kreuz dort kannst du wegnehmen.';
