@@ -337,7 +337,7 @@ async def t_teilen(b):
         await p.click("[data-datei]")
     d = await dl.value
     pfad = "/tmp/tafel-probe.tafel"; await d.save_as(pfad)
-    pruefe("Datei heißt nach der Klasse", d.suggested_filename == "Tafeltool 3a.tafel", d.suggested_filename)
+    pruefe("Datei heißt nach der Klasse", d.suggested_filename == "Tafel 3a.tafel", d.suggested_filename)
     c2, p2 = await empfangen(b, U + "?tafel#/klasse/timer")
     await p2.eval_on_selector(".kw-x-teilen", "b => b.click()")
     async with p2.expect_file_chooser() as fc:
@@ -532,7 +532,7 @@ async def t_folgt(b):
     await setze_plan(p, stundenplan())
     await p.goto(U + "#/gestalten/planung"); await p.wait_for_function("window.PlanKlassen", timeout=15000); await p.wait_for_timeout(500)
     await p.evaluate("PlanKlassen.editor(PlanKlassen.fuer('k1'), () => {})"); await p.wait_for_selector(".pw-sp-raster")
-    pruefe("Planung: „Aus dem Tafeltool aktualisieren“ ist weg, solange der Tagesplan folgt", await p.locator("[data-tafelneu]").count() == 0)
+    pruefe("Planung: „Von der Tafel aktualisieren“ ist weg, solange der Tagesplan folgt", await p.locator("[data-tafelneu]").count() == 0)
     pruefe("Tagesplan ohne Fehlermeldungen", not p.fehler, str(p.fehler))
     await c.close()
 

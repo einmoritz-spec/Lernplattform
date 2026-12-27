@@ -150,7 +150,7 @@ window.Bildschirm = (() => {
 
   /* zweites Fenster öffnen – auf dem anderen Bildschirm, wenn der Browser die Bildschirme kennt (Chrome, Edge) */
   async function starten(werkzeug) {
-    const w = werkzeug || window.KL?.aktiv || (() => { try { return JSON.parse(localStorage.getItem("gsp.klasseZuletzt")); } catch { return ""; } })() || "timer";
+    const w = werkzeug || window.KL?.aktiv || (() => { try { return JSON.parse(localStorage.getItem("gsp.klasseZuletzt")); } catch { return ""; } })() || "uebersicht";
     window.KL?.speichern?.(true);
     window.KL?.timerSichern?.();
     const url = location.pathname + "?tafel&bildschirm#/klasse/" + w;

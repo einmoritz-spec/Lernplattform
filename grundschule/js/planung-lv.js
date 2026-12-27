@@ -555,17 +555,17 @@
       const G = gruppen(), g = gruppeVon(p), TK = tafelKlassen().filter(k => k.kinder?.length);
       const ausTafel = TK.filter(k => !G.some(x => x.kl === k.id));
       if (!G.length) return karte("", `<div class="lvx-leer">${I.kinder}<b>Lerngruppe anlegen</b><p>Sie gilt für alle Stunden mit dieser Klasse – du beschreibst sie nur einmal.</p>
-        <div class="lvx-leer-k">${ausTafel.map(k => `<button class="pl-knopf" data-lgtafel="${k.id}">${I.tafel}${esc(k.name)} aus dem Tafeltool<small>${k.kinder.length} Kinder</small></button>`).join("")}<button class="pl-knopf haupt" data-lgneu>${IC.plus}Neue Lerngruppe</button></div></div>`);
+        <div class="lvx-leer-k">${ausTafel.map(k => `<button class="pl-knopf" data-lgtafel="${k.id}">${I.tafel}${esc(k.name)} von der Tafel<small>${k.kinder.length} Kinder</small></button>`).join("")}<button class="pl-knopf haupt" data-lgneu>${IC.plus}Neue Lerngruppe</button></div></div>`);
       const n = g ? L().P.filter(x => x.lv?.lg === g.id).length : 0, ks = kinder(g);
       return `<div class="lvx-gwahl">${G.map(x => `<button class="lvx-chip ${x.id === v.lg ? "an" : ""}" data-lg="${x.id}">${esc(x.name || "Ohne Namen")}</button>`).join("")}<button class="lvx-chip plus" data-lgneu data-tip="Neue Lerngruppe">${IC.plus}</button>
-          ${ausTafel.length ? `<span class="lvx-gwahl-t">${ausTafel.map(k => `<button class="lvx-chip tafel" data-lgtafel="${k.id}" data-tip="Neue Lerngruppe aus der Tafeltool-Klasse">${I.tafel}${esc(k.name)}</button>`).join("")}</span>` : ""}</div>
+          ${ausTafel.length ? `<span class="lvx-gwahl-t">${ausTafel.map(k => `<button class="lvx-chip tafel" data-lgtafel="${k.id}" data-tip="Neue Lerngruppe aus der Klasse der Tafel">${I.tafel}${esc(k.name)}</button>`).join("")}</span>` : ""}</div>
         ${!g ? `<div class="pl-hinweis">Wähle die Lerngruppe für diese Stunde.</div>` : `
         ${karte("", `<div class="lvx-gkopf">
           <label><span>Name</span><input data-gk="name" value="${esc(g.name || "")}" placeholder="z. B. 3b"></label>
           <label><span>Klasse</span><div class="pl-seg">${[1, 2, 3, 4].map(k => `<button data-gstufe="${k}" class="${+g.stufe === k ? "an" : ""}">${k}</button>`).join("")}</div></label>
           <label><span>Kinder</span><input type="number" min="1" max="40" data-gk="anzahl" value="${esc(g.anzahl || "")}" placeholder="${ks.length || ""}"></label>
           <label><span>davon Mädchen</span><input type="number" min="0" max="40" data-gk="mae" value="${esc(g.mae || "")}"></label>
-          <label class="breit"><span>Kinder aus dem Tafeltool</span><select data-gkl><option value="">keine Klasse verknüpft</option>${tafelKlassen().map(k => `<option value="${k.id}" ${g.kl === k.id ? "selected" : ""}>${esc(k.name)} (${(k.kinder || []).length})</option>`).join("")}</select></label>
+          <label class="breit"><span>Kinder von der Tafel</span><select data-gkl><option value="">keine Klasse verknüpft</option>${tafelKlassen().map(k => `<option value="${k.id}" ${g.kl === k.id ? "selected" : ""}>${esc(k.name)} (${(k.kinder || []).length})</option>`).join("")}</select></label>
           <span class="lvx-gfuss">${n > 1 ? `Gilt für ${n} Stunden` : "Gilt für alle Stunden mit dieser Lerngruppe"}<button class="lvx-x" data-lgweg data-tip="Lerngruppe löschen">${IC.muell}</button></span></div>`, "", "lvx-kopfkarte")}
         <h3 class="lvx-h">Allgemeine Lernvoraussetzungen</h3>
         <div class="lvx-raster2">${LV.lerngruppe.map(f => karte(esc(f.name), feld("gf", f.id, g.f?.[f.id], f.ph) + folgen("feld:" + f.id), sLink("tlgus", f.seite, f.tip))).join("")}</div>
@@ -594,12 +594,12 @@
             <div class="lvx-kind-f"><label><span>Stärken</span>${feld("kst", c.id, i.st, "Was kann das Kind gut, was interessiert es?")}</label>
               <label><span>Was hilft</span>${feld("khi", c.id, i.hi, "Unterstützung, nächster Lernschritt …")}</label></div>
             ${bl ? `<label class="lvx-kind-hl"><span>In dieser Stunde</span>${feld("heute", c.id, v.blick[c.id], "Was plane ich heute für dieses Kind?")}</label>` : `<button class="pl-klein" data-blick="${c.id}">${I.stern}In dieser Stunde im Blick</button>`}
-            <div class="lvx-kind-fuss">${c.tafel ? `<small>${I.tafel}aus dem Tafeltool</small>` : `<button class="lvx-x" data-kidweg="${c.id}" data-tip="Kind entfernen">${IC.muell}</button>`}</div></div>` : ""}</div>`;
+            <div class="lvx-kind-fuss">${c.tafel ? `<small>${I.tafel}von der Tafel</small>` : `<button class="lvx-x" data-kidweg="${c.id}" data-tip="Kind entfernen">${IC.muell}</button>`}</div></div>` : ""}</div>`;
       };
       return `<div class="lvx-kleiste">
           <div class="lvx-filter">${[["alle", `Alle ${ks.length}`], ["blick", `Im Blick ${blick}`], ["merk", `Mit Merkmal ${mitM}`]].map(([k, n]) => `<button class="${filter === k ? "an" : ""}" data-filter="${k}">${n}</button>`).join("")}</div>
           <span class="lvx-namen" data-tip="Namen bleiben auf diesem Gerät">${I.schloss}<span>In PDF und Entwurf nur der Anfangsbuchstabe, z. B. „M.“</span></span></div>
-        ${!ks.length ? karte("", `<div class="lvx-leer">${I.kinder}<b>Noch keine Kinder</b><p>Verknüpfe die Tafeltool-Klasse – dann sind alle Kinder da. Die Namen bleiben auf diesem Gerät.</p>
+        ${!ks.length ? karte("", `<div class="lvx-leer">${I.kinder}<b>Noch keine Kinder</b><p>Verknüpfe die Klasse der Tafel – dann sind alle Kinder da. Die Namen bleiben auf diesem Gerät.</p>
             <div class="lvx-leer-k">${TK.map(k => `<button class="pl-knopf" data-gkl2="${k.id}">${I.tafel}${esc(k.name)}<small>${k.kinder.length} Kinder</small></button>`).join("")}</div></div>`) : ""}
         ${sicht.length ? `<div class="lvx-kinder">${(nachJahrgang(sicht) || [{ liste: sicht }]).map(gr => (gr.name ? `<div class="lvx-jg"><b>${esc(gr.name)}</b><small>${gr.liste.length}</small></div>` : "") + gr.liste.map(zeile).join("")).join("")}</div>` : ks.length ? `<div class="pl-hinweis">${filter === "blick" ? "Tippe auf den Stern, um ein Kind für diese Stunde in den Blick zu nehmen." : "Noch keine Merkmale vergeben."}</div>` : ""}
         <div class="lvx-kneu"><input id="lvxKindNeu" placeholder="Kind hinzufügen (Vorname) …"><button class="pl-knopf" data-kidneu>${IC.plus}Kind</button></div>`;
@@ -807,7 +807,7 @@
       if ("lgweg" in d) {
         const g = gruppeVon(p); if (!g) return;
         const n = L().P.filter(x => x.lv?.lg === g.id).length;
-        if (!confirm(`Lerngruppe „${g.name || "ohne Namen"}“ löschen?${n > 1 ? ` Sie ist ${n} Stunden zugeordnet.` : ""} Die Kinder im Tafeltool bleiben erhalten.`)) return;
+        if (!confirm(`Lerngruppe „${g.name || "ohne Namen"}“ löschen?${n > 1 ? ` Sie ist ${n} Stunden zugeordnet.` : ""} Die Kinder in der Tafel bleiben erhalten.`)) return;
         Papierkorb.hinein("lerngruppe", g.name, { e: g, stunden: L().P.filter(x => x.lv?.lg === g.id).map(x => x.id) }).then(da => { if (!da) return;
           gruppenSichern(gruppen().filter(x => x.id !== g.id)); L().P.forEach(x => { if (x.lv?.lg === g.id) x.lv.lg = ""; }); sichern(); neu(); });
         return;

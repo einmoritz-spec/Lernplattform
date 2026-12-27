@@ -1,4 +1,5 @@
-/* Tafeltool am Handy: oben links ein Knopf mit Pfeil statt der Leiste, darin alle Werkzeuge und Funktionen; ab Tablet die Leiste, wenn alle Werkzeuge hineinpassen, sonst derselbe Knopf neben Klasse und runden Knöpfen.
+/* Tafeltool am Handy: oben links ein Knopf mit Pfeil statt der Leiste, darin alle Werkzeuge und Funktionen; ab Tablet derselbe Knopf neben den zuletzt benutzten Werkzeugen, Klasse und runden Knöpfen; nie Symbole ohne Wort.
+   Dazu die Übersicht beim ersten Öffnen und die kurze Leiste, wenn viele Werkzeuge ausgeblendet sind.
    Aufruf: Server im Wurzelordner auf Port 8765, dann  node grundschule/tools/test/tafel_handy_test.js [Bilderordner] */
 const { chromium } = require("playwright");
 const BASIS = "http://localhost:8765/grundschule/index.html", ORDNER = process.argv[2];
@@ -68,23 +69,38 @@ const pruefe = (n, ok, mehr = "") => { if (!ok) fehler++; console.log(ok ? "ok  
     }
     await p.evaluate(() => document.querySelector(".kw-x-uhr").click()); await p.waitForTimeout(300); await p.keyboard.press("Escape"); await p.waitForTimeout(400);
     const u = await lage(p); pruefe(`${n} ${w}: mit kleiner Uhr`, heil(u), u);
-    if (!menue) {
-      if (!touch) { await p.hover("#kwVL nav a:nth-child(9)"); await p.waitForTimeout(500); }
-      await p.bild("leiste"); return;
-    }
-    await p.auf(); const m = await menueMass(p); pruefe(`${n} ${w}: Menü passt`, gut(m) && !await p.locator(".kw-me-pop [data-m]").count(), m); await p.bild("menue");
-    await p.tap(".kw-me-pop [data-w=raster]"); await p.waitForFunction(() => KL.aktiv === "raster"); pruefe(`${n} ${w}: Werkzeug gewechselt`, !await p.locator(".kw-pop").count());
-    await p.tap("#kwKlasse"); await p.tap(".kw-kw-pop [data-k=b]"); pruefe(`${n} ${w}: Klasse neben dem Knopf`, await p.evaluate(() => KL.klasse().name) === "4b");
+    const z = await p.evaluate(() => { const v = [...document.querySelectorAll(".kw-vl-zuletzt a")].filter(a => a.offsetWidth); return { n: v.length, kurz: v.filter(a => { const s = a.querySelector("span"); return !s.offsetWidth || s.scrollWidth > s.clientWidth; }).length }; });
+    pruefe(`${n} ${w}: zuletzt benutzte mit Namen`, !z.kurz && (w < 1024 || z.n >= 2), z); await p.bild("leiste");
+    if (!touch) { await p.click("#kwMenue"); await p.waitForTimeout(200); } else await p.auf(); const m = await menueMass(p); pruefe(`${n} ${w}: Menü passt`, gut(m) && !await p.locator(".kw-me-pop [data-m]").count(), m); await p.bild("menue");
+    await p.click(".kw-me-pop [data-w=raster]"); await p.waitForFunction(() => KL.aktiv === "raster"); pruefe(`${n} ${w}: Werkzeug gewechselt`, !await p.locator(".kw-pop").count());
+    await p.click("#kwKlasse"); await p.click(".kw-kw-pop [data-k=b]"); pruefe(`${n} ${w}: Klasse neben dem Knopf`, await p.evaluate(() => KL.klasse().name) === "4b");
   };
   const drehen = async () => {
     const p = await seite("drehen", 1366, 1024, { touch: false }); await zeigen(p); const a = await lage(p);
     await p.setViewportSize({ width: 820, height: 1180 }); await p.waitForTimeout(400); const b1 = await lage(p); await p.click("#kwMenue"); const auf = await p.locator(".kw-me-pop").count();
     await p.setViewportSize({ width: 1366, height: 1024 }); await p.waitForTimeout(400); const c = await lage(p);
-    pruefe("Größe ändern: Leiste, Menü, Leiste", heil(a) && !a.menue && heil(b1) && b1.menue && auf === 1 && heil(c) && !c.menue && !await p.locator(".kw-me-pop").count(), [a, b1, auf, c]);
+    pruefe("Größe ändern: überall heil", heil(a) && a.menue && heil(b1) && b1.menue && auf === 1 && heil(c) && c.menue, [a, b1, auf, c]);
     await p.setViewportSize({ width: 390, height: 844 }); await p.waitForTimeout(400); pruefe("Größe ändern: Handy ohne Reste", await p.evaluate(() => document.querySelector("#kwVL").className.trim() === "kw-vl" && !document.body.classList.contains("kw-oben-links")));
   };
-  const gross = [["schmal", 601, 962, true, true], ["mini", 744, 1133, true, true], ["tablet", 820, 1180, true, true], ["tablet-quer", 1180, 820, true, true], ["pro", 1024, 1366, true, true], ["rechner", 1366, 768, false, false], ["tafel", 1920, 1080, true, false]].map(a => groesse(...a));
-  const laeufe = [hoch, klein, quer, drehen, ...gross], einer = async () => { for (let f; (f = laeufe.shift());) await f().catch(e => pruefe(f.name + ": " + e.message.slice(0, 300), false)); };
+  const gross = [["schmal", 601, 962, true, true], ["mini", 744, 1133, true, true], ["tablet", 820, 1180, true, true], ["tablet-quer", 1180, 820, true, true], ["pro", 1024, 1366, true, true], ["rechner", 1366, 768, false, true], ["tafel", 1920, 1080, true, true]].map(a => groesse(...a));
+  /* viele Werkzeuge ausgeblendet: alle übrigen stehen mit Namen in der Leiste, kein Menü nötig */
+  const wenige = async () => {
+    const p = await seite("wenige", 1366, 768, { touch: false }); await p.evaluate(() => KL.REIHE.filter(w => !["timer", "laut", "gruppen", "bild"].includes(w)).forEach(w => KL.ausblenden(w))); await zeigen(p);
+    const o = await lage(p), namen = await p.evaluate(() => [...document.querySelectorAll("#kwVL nav a span")].filter(s => s.offsetWidth).map(s => s.textContent).join());
+    pruefe("wenige Werkzeuge: Leiste mit Namen", heil(o) && !o.menue && namen === "Timer,Lautstärke,Gruppen,Bild", [o, namen]);
+  };
+  /* erstes Öffnen: Übersicht statt Timer; danach das zuletzt benutzte Werkzeug */
+  const erstes = (n, w, h, touch) => async () => {
+    const p = await seite("erstes-" + n, w, h, { touch }); await p.evaluate(() => { localStorage.removeItem("gsp.klasseZuletzt"); localStorage.removeItem("gsp.kwOffen"); location.hash = "#/mathe"; });
+    await p.waitForFunction(() => !KL.aktiv); await p.evaluate(() => document.querySelector("#kKlasse").click()); await p.waitForSelector(".kw-ue a"); await p.waitForTimeout(500);
+    const o = await p.evaluate(() => ({ n: document.querySelectorAll(".kw-ue a").length, alle: KL.liste().length, kurz: [...document.querySelectorAll(".kw-ue a span")].filter(s => s.scrollWidth > s.clientWidth).length, zu: getComputedStyle(document.querySelector("#kwX")).opacity, rollt: document.documentElement.scrollHeight - innerHeight }));
+    pruefe(`${n}: Übersicht zeigt alle Werkzeuge mit Namen`, o.n === o.alle && !o.kurz && o.zu === "1" && o.rollt <= 0, o); await p.bild("uebersicht");
+    if (!touch) { await p.click("#kwKlasse"); await p.click(".kw-kw-pop [data-k=b]"); pruefe(`${n}: Klasse in der Übersicht gewechselt`, await p.evaluate(() => KL.klasse().name === "4b" && KL.aktiv === "uebersicht")); }
+    await p.keyboard.press("s"); pruefe(`${n}: kein Stift in der Übersicht`, !await p.evaluate(() => KL.stift.an));
+    await p.click('.kw-ue [data-w="gruppen"]'); await p.waitForFunction(() => KL.aktiv === "gruppen"); await p.keyboard.press("Escape"); await p.waitForFunction(() => location.hash === "#/mathe");
+    await p.evaluate(() => document.querySelector("#kKlasse").click()); await p.waitForFunction(() => KL.aktiv); pruefe(`${n}: danach das zuletzt benutzte Werkzeug`, await p.evaluate(() => KL.aktiv === "gruppen" && !document.body.classList.contains("kw-uebersicht")));
+  };
+  const laeufe = [hoch, klein, quer, drehen, wenige, erstes("rechner", 1366, 768, false), erstes("handy", 390, 844, true), erstes("tablet", 820, 1180, true), ...gross], einer = async () => { for (let f; (f = laeufe.shift());) await f().catch(e => pruefe(f.name + ": " + e.message.slice(0, 300), false)); };
   await Promise.all([1, 2, 3, 4].map(einer)); // vier zugleich
   await b.close(); console.log(fehler ? fehler + " Fehler" : "alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })();

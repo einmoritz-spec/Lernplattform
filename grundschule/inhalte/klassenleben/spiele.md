@@ -826,7 +826,7 @@ reiter: Runden
 
 ### Tipps
 - Bei Gruppentischen oder U-Form die Weitergabe-Richtung vorher festlegen.
-- Den Timer im Tafeltool nutzen.
+- Den Timer der Tafel nutzen.
 
 ### Wozu
 - Sich schnell auf neue Aufgaben einstellen, flexibel rechnen

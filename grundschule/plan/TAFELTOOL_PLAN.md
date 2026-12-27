@@ -178,3 +178,10 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Alle 159 Einträge mit Tafelansicht durchgesehen. Vorher zeigten rund 140 nur Regeln, jetzt haben 123 ein Werkzeug mit Inhalt, die übrigen (Augen zu, Material in der Hand) bleiben bei den Regeln.
 - Auswahl (`js/klasse/aktiv.js`): Suche, Filter (bis 5 Min., Wach, Konzentriert, Ruhig, ohne Material), Zufall, zuletzt benutzt.
 - Aufbau der Inhalte und Werkzeuge: `KLASSENLEBEN_FORMAT.md`, Abschnitt „Tafel“.
+
+## 13. Ein Name, eine Übersicht, keine Symbole ohne Wort (27. Dez. 2026)
+- Der Bereich heißt überall **„Tafel“** (vorher auch „Klassenwerkzeuge“ und „Tafeltool“). Das Werkzeug zum Anschreiben heißt darum **„Leere Tafel“**. In Texten des Klassenlebens „Tafel der App“, damit sie nicht mit der Wandtafel verwechselt wird. Im Code bleiben die alten Namen (`gsp.klassenwerkzeuge`, `insTafeltool`).
+- Beim ersten Öffnen erscheint die Übersicht „Was soll an die Tafel?“ (`js/klasse/uebersicht.js`, `#/klasse/uebersicht`), danach wie bisher das zuletzt benutzte Werkzeug.
+- Vier Gruppen (`GRUPPEN` in `kern.js`): Zeit und Ablauf · Kinder · Zeigen und spielen · Mehreres zugleich. Sie gelten für Übersicht, Menü oben links und die Auswahl je Feld. Neue Werkzeuge dort eintragen.
+- Am Computer steht oben links derselbe Knopf mit Pfeil wie am Tablet, daneben bis zu vier zuletzt benutzte Werkzeuge mit Namen (`gsp.kwZuletzt`). Passen alle Werkzeuge mit Namen hinein, weil viele ausgeblendet sind, stehen sie dort ohne Menü. Das ersetzt die Stufen aus Abschnitt 11.
+- Beim Öffnen ist die Leiste kurz zu sehen, danach wie bisher am oberen Rand.
