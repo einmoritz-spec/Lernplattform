@@ -95,7 +95,7 @@ window.BSP = (() => {
           for (const p of L.seiten) for (const q of p.stuecke) W(!(q.off > 0), `${n}: Baustein ${q.b.typ} wird über den Seitenrand geteilt`); } L.seiten.forEach((s, i) => { const o = AB.seiteSvg(L, s, d, { id: "p" + x.id + loes + i }); W(!/NaN|undefined/.test(o.replace(/data:[^"')\s]+/g, "")), `${n}: NaN oder undefined im Bild`); svg.push({ name: x.id + (loes ? "-loesung" : "") + (L.seiten.length > 1 ? "-" + (i + 1) : ""), svg: o }); }); } fest[x.id] = JSON.parse(JSON.stringify(d.bs)).map(({ id, ...r }) => r); } catch (e) { f.push(`${n}: lässt sich nicht zeichnen (${e.message})`); }
     }
     for (const x of b.blaetter || []) F(!/data:image\/svg\+xml(?!;base64)[^"\\]*#/.test(JSON.stringify(x)), `Blatt ${x.id}: „#“ in einer SVG-Adresse macht das Bild kaputt, „%23“ schreiben`);
-    for (const x of b.blaetter || []) for (const y of x.bs || []) for (const q of ["anw", "text"]) W(!/(^|[^_])__(?!_)/.test(String(y[q] || "")), `Blatt ${x.id}: „__“ in ${q} wird als Formatierung gelesen, Baustein lueckentext nehmen`);
+    for (const x of b.blaetter || []) for (const y of x.bs || []) for (const q of ["anw", "text"]) W((String(y[q] || "").replace(/_{3,}/g, "").match(/__/g) || []).length < 2, `Blatt ${x.id}: „__“ in ${q} wird als Formatierung gelesen, Baustein lueckentext nehmen`);
   }
   /* Blätter einer Themenseite: { thema, blaetter: [{ id, klasse, name, kurz, stufe?, s, bs }] } */
   async function pruefeBlaetter(id, T0) {

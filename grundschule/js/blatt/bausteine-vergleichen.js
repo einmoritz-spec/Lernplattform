@@ -59,25 +59,25 @@ function zelle(x, y, w, zeilen, text, c, lh) {
   if (c.loes) lz.forEach((z, i) => { svg += txt(x + .5, y + (i + 1) * lh - 2.4, z, { fam: c.fam, size: fs, farbe: L, ohneHilfe: true }); });
   return { svg, h: n * lh };
 }
-const KLAR = "#aab2bb";
-const kopf = (x, y, w, t, c) => txt(x, y, t, { fam: c.fam, size: c.size * .68, farbe: GRAU, ohneHilfe: true });
-const klein = (x, y, w, t, c) => satz(t, { w, fam: c.fam, size: c.size * .46, farbe: KLAR, x0: x, y0: y, ohneHilfe: true });
+const KLAR = "#8b949e", DUNKEL = "#4a5460";   // Quellen leise, Beschriftungen gut lesbar
+const kopf = (x, y, w, t, c) => txt(x, y, t, { fam: c.fam, size: c.size * .8, farbe: DUNKEL, ohneHilfe: true });
+const klein = (x, y, w, t, c) => satz(t, { w, fam: c.fam, size: Math.max(7, c.size * .46), farbe: KLAR, x0: x, y0: y, ohneHilfe: true });
 
 /* Felder als ruhige Kästen: Beschriftung klein oben im Kasten, Platz zum Schreiben (Linien nur auf Wunsch).
    rows: Zeilen mit je 1–2 Feldern [{l, t, n, wt}] (l Beschriftung, t Lösungstext, n Schreibzeilen, wt Breitenanteil) */
 function kaesten(rows, y0, c, linien) {
-  const lh = 6.8, g = 3, pad = 2.2, fs = Math.min(c.size, 5.2 / PT) * .9, ls = fs * .66;
+  const lh = 6.8, g = 3, pad = 2.2, fs = Math.min(c.size, 5.2 / PT) * .9, ls = fs * .8, lk = 6.4;
   let svg = "", y = y0;
   for (const row of rows) {
     const sum = row.reduce((a, f) => a + (f.wt || 1), 0), bw2 = c.w - g * (row.length - 1);
     let x = 0;
     const zz = row.map(f => { const w = bw2 * (f.wt || 1) / sum, lz = f.t ? umbrechen(f.t, w - 2 * pad, { fam: c.fam, size: fs }) : []; const r = { f, x, w, lz, n: Math.max(f.n || 1, c.loes ? lz.length : 0) }; x += w + g; return r; });
-    const hh = 5.6 + Math.max(...zz.map(z => z.n)) * lh + 0.8;
+    const hh = lk + Math.max(...zz.map(z => z.n)) * lh + 0.8;
     for (const z of zz) {
       svg += S.rect(z.x, y, z.w, hh, { fill: "none", farbe: FARBE.hell, d: .25, rx: 1.6 });
-      svg += txt(z.x + pad, y + 4.1, z.f.l, { fam: c.fam, size: ls, farbe: GRAU, ohneHilfe: true });
-      if (linien) for (let k = 0; k < z.n; k++) svg += S.linie(z.x + pad, y + 5.6 + (k + 1) * lh - 1.6, z.x + z.w - pad, y + 5.6 + (k + 1) * lh - 1.6, { d: .2, farbe: FARBE.hell });
-      if (c.loes) z.lz.forEach((l, k) => { svg += txt(z.x + pad, y + 5.6 + (k + 1) * lh - 2.4, l, { fam: c.fam, size: fs, farbe: L, ohneHilfe: true }); });
+      svg += txt(z.x + pad, y + 4.7, z.f.l, { fam: c.fam, size: ls, farbe: DUNKEL, ohneHilfe: true });
+      if (linien) for (let k = 0; k < z.n; k++) svg += S.linie(z.x + pad, y + lk + (k + 1) * lh - 1.6, z.x + z.w - pad, y + lk + (k + 1) * lh - 1.6, { d: .2, farbe: FARBE.hell });
+      if (c.loes) z.lz.forEach((l, k) => { svg += txt(z.x + pad, y + lk + (k + 1) * lh - 2.4, l, { fam: c.fam, size: fs, farbe: L, ohneHilfe: true }); });
     }
     y += hh + g;
   }

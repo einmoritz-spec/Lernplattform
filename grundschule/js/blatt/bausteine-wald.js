@@ -310,21 +310,31 @@ const aufhellen = (f, k = .55) => { const n = parseInt(f.slice(1), 16), m = v =>
 function kisteSvg(d, c, w, hMax, farbig) {
   const n = +d.felder || 10, sp = n / 2, farben = (d.farben || SCHATZ_STD).map(k => SCHATZ_FARBEN.find(f => f[0] === k)).filter(Boolean).slice(0, n);
   const namen = d.namen !== false, PULP = farbig ? "#efe6d2" : "#fff", PULP2 = farbig ? "#e2d6ba" : "#fff", LIN = FARBE.linie;
-  let z = (w - 8) / sp; const nh = () => namen ? Math.max(2.6, z * .13) : 0;
-  if (hMax) z = Math.min(z, (hMax - 8 - 5) / (2 + 2 * (namen ? .13 : 0)));
-  const pad = 4, kw = z * sp + 2 * pad, zh = z + nh(), th = 2 * zh + 2 * pad, x0 = (w - kw) / 2;
+  /* Farbnamen: für alle Fächer gleich groß und lesbar. Wird es eng, stehen „Dunkel-“ und „grün“ untereinander (wenn die Höhe reicht), und die Kiste nutzt die ganze Breite. */
+  const pad = 4, LESBAR = 9, zMax = (w - 2 * pad) / sp, namenL = farben.map(f => f[1]), sprache = AB.blattSprache?.(c);
+  const teilen = t => { const m = /^(Dunkel|Hell)(.+)$/.exec(t); return m ? [m[1] + "-", m[2]] : [t]; };
+  const laengster = l => Math.max(1, ...l.map(t => txtBreite(t, { fam: c.fam, size: 1 }))), passt = l => Math.min(Math.max(LESBAR, c.size * .7), (zMax - 1.2) / laengster(l));
+  const hoehe = nh => hMax ? Math.min(zMax, (hMax - 2 * pad - 3) / 2 - nh) : zMax;   // Höhe eines Fachs ohne Namen
+  const geteilt = namenL.flatMap(teilen), zwei = namen && !sprache && passt(namenL) < LESBAR && geteilt.length > namenL.length && hoehe(passt(geteilt) * PT * 2.24 + .8) >= (passt(namenL) < 6.5 ? 5.5 : 9), stuecke = zwei ? geteilt : namenL;
+  const fs = passt(stuecke), zeile = fs * PT * 1.12, nh = namen ? zeile * (zwei ? 2 : 1) + .8 : 0;
+  const z = Math.max(4, hoehe(nh));
+  const zx = namen ? Math.min(zMax, Math.max(z, fs * laengster(stuecke) + 1.6)) : z;   // Fach darf breiter sein als hoch
+  const kw = zx * sp + 2 * pad, zh = z + nh, th = 2 * zh + 2 * pad, x0 = (w - kw) / 2;
   const inhalt = d.inhalt || "eins", erstes = farben.findIndex(f => SCHATZ_FUND[f[0]]);
   let s = "";
   for (const lx of [kw * .3, kw * .7]) s += S.rect(x0 + lx - 7, th - 2, 14, 5, { fill: PULP2, farbe: LIN, d: .4, rx: 2 });
   s += S.rect(x0, 0, kw, th, { fill: PULP2, farbe: LIN, d: .45, rx: 5 }) + S.rect(x0 + 1.4, 1.4, kw - 2.8, th - 2.8, { fill: PULP, farbe: "none", rx: 4 });
-  for (let i = 1; i < sp; i++) s += S.kreis(x0 + pad + i * z, th / 2, Math.max(.8, z * .04), { fill: PULP2, farbe: LIN, d: .25 });
+  for (let i = 1; i < sp; i++) s += S.kreis(x0 + pad + i * zx, th / 2, Math.max(.8, z * .04), { fill: PULP2, farbe: LIN, d: .25 });
   for (let i = 0; i < n; i++) {
-    const cx = x0 + pad + (i % sp + .5) * z, cy = pad + Math.floor(i / sp) * zh + z / 2, f = farben[i], r = z * .4;
+    const cx = x0 + pad + (i % sp + .5) * zx, cy = pad + Math.floor(i / sp) * zh + z / 2, f = farben[i], r = z * .4;
     s += S.kreis(cx, cy, r, { fill: f && farbig ? f[2] : "#fff", farbe: LIN, d: .45 });
     if (f && farbig) s += S.kreis(cx, cy + r * .08, r * .74, { fill: aufhellen(f[2]), farbe: "none" });
     const fund = f && SCHATZ_FUND[f[0]];
     if (fund && (inhalt === "alle" || inhalt === "eins" && i === erstes)) { const g = r * 1.5; s += W().sym(fund, cx - g / 2, cy - g / 2, g, { farbig }); }
-    if (f && namen) { const fs = Math.min(c.size * .7, nh() * .85 / PT, (z - 1.5) / Math.max(1, txtBreite(f[1], { fam: c.fam, size: 1 }))); s += T(f[1], { fam: c.fam, size: fs, w: z - 1, x0: cx - z / 2 + .5, y0: cy + r + .2, align: "mitte" }, c).svg; }
+    if (f && namen) {
+      if (sprache) s += T(f[1], { fam: c.fam, size: fs, w: zx - 1, x0: cx - zx / 2 + .5, y0: cy + r + .2, align: "mitte" }, c).svg;
+      else (zwei ? teilen(f[1]) : [f[1]]).forEach((t, q) => { s += txt(cx, cy + r + .4 + zeile * (q + .8), t, { fam: c.fam, size: fs, anchor: "mitte", farbe: FARBE.tinte }); });
+    }
   }
   return { svg: s, h: th + 3 };
 }
@@ -413,7 +423,7 @@ function anleitung(d, c, w, h, aussen) {
     } else {
       const t = spielText(d, c, sp, iw, fs, farbig), rest = ih - t.h - pad * .8;
       if (!mitBild && rest >= 0) { best = { fs, svg: `<g transform="translate(${r2(ap)} ${r2(ap + rest * .35)})">${t.svg}</g>` }; break; }
-      if (mitBild && rest >= Math.min(ih * (h > 200 ? .4 : .3), iw * BILD_VERH * (w < 120 ? .42 : .62))) {
+      if (mitBild && rest >= Math.min(ih * (h > 200 ? .4 : sp.bild === "kiste" && d.namen !== false ? .36 : .3), iw * BILD_VERH * (w < 120 ? (sp.bild === "kiste" && d.namen !== false ? .7 : .42) : .62))) {
         const b = spielBild(d, c, sp, iw, Math.min(rest, iw * BILD_VERH * 1.05), farbig), frei = rest - b.h;
         best = { fs, svg: `<g transform="translate(${r2(ap)} ${r2(ap + frei * .3)})">${b.svg}</g><g transform="translate(${r2(ap)} ${r2(ap + frei * .3 + b.h + pad * .8)})">${t.svg}</g>` }; break;
       }

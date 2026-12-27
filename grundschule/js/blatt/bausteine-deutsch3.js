@@ -432,12 +432,16 @@ const wfGruppen = () => { const l = WF_GWB(); if (!l.length) return [["Wortfelde
 AB.wfWoerter = wfWoerter; AB.wfGruppen = wfGruppen;   // auch als Wortspeicher in „Schreibplan“ und „Sätze umschreiben“
 /* eigene Auswahl der Wörter je Wortfeld (Knöpfe am Baustein); gilt nur für das Wortfeld, zu dem sie gehört */
 const wfAuswahl = d => { const alle = wfWoerter(d.wort, true); if (d.wfFeld !== d.wort || d.wfAlleV !== !!d.wfAlle || !(d.wfWahl || []).some(w => alle.includes(w))) { d.wfWahl = wfWoerter(d.wort, d.wfAlle); d.wfFeld = d.wort; d.wfAlleV = !!d.wfAlle; } return d.wfWahl.filter(w => alle.includes(w)); };
-function wortfeldGen(d) { const ws = wfAuswahl(d); d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
+/* Die Aufgabenstellung muss ohne Erklärung verständlich sein: Gesucht sind Wörter zum Wort in der Mitte (früher nur „Finde Wörter, die besser passen.“) */
+const WF_ANW = { finden: "Finde Wörter, die etwas Ähnliches bedeuten wie das Wort in der Mitte.", wahl: "Welche Wörter bedeuten etwas Ähnliches wie das Wort in der Mitte? Schreibe die Wörter auf." };
+const WF_ALT = "Finde Wörter, die besser passen.";
+AB.festeTexte = [...(AB.festeTexte || []), ...Object.values(WF_ANW)];
+function wortfeldGen(d) { if (!d.anw || d.anw === WF_ALT || Object.values(WF_ANW).includes(d.anw)) d.anw = WF_ANW[d.vorgeben ? "wahl" : "finden"]; const ws = wfAuswahl(d); d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
 baustein("wortfeld", {
   name: "Wortfeld", kat: "deutsch", such: "wortfeld wortigel treffende verben sagen gehen sehen wortschatz schreiben",
   ic: "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8",
-  neu: () => ({ anw: "Finde Wörter, die besser passen.", wort: "sagen", strahlen: 8, vorgeben: false }),
-  anw: "Finde Wörter, die besser passen.",
+  neu: () => ({ anw: WF_ANW.finden, wort: "sagen", strahlen: 8, vorgeben: false }),
+  anw: WF_ANW.finden,
   f: [{ t: "katwahl", k: "wort", l: "Wortfeld", get o() { return wfGruppen(); }, gen: true },
     { t: "zahl", k: "strahlen", l: "Strahlen", min: 4, max: 12, gen: true },
     { t: "an", k: "wfAlle", l: "Auch seltene Wörter", gen: true, wenn: () => WF_GWB().length > 0 },
