@@ -13,7 +13,8 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 | `js/faelle.js` | alle Fälle, in der Reihenfolge der Übersicht |
 | `js/kern.js` | Regeln, Hinweisarten und ihre Sätze. Läuft auch in Node |
 | `js/zeichnen.js` | Pläne, Möbel, Böden und das Gesuchte (`SACHE`) |
-| `js/leute.js` | die Figuren |
+| `js/leute.js` | die 43 Figuren, fünf oder sechs je Buchstabe |
+| `js/vorrat-*.js` | 14 weitere Orte mit Räumen, Gegenständen, Gesuchtem, Böden und Mustern, siehe `VORRAT.md` |
 | `js/app.js` | Übersicht, Spiel, Arbeitsblatt, Speicher (`krimi.v1`) |
 
 ## Einen Fall anlegen
@@ -25,5 +26,7 @@ Hinweise sind `[Art, Angabe …]`, der Satz entsteht daraus in `kern.js`, Text u
 Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buchstabe hat überall dieselbe Farbe. Greta fährt Rollstuhl, sie „steht“ nicht und sitzt nicht auf Stühlen.
 
 **Prüfen:** `node krimi/tools/faelle_test.js` rechnet jeden Fall nach (genau eine Lösung), `node krimi/tools/spiel_test.js` spielt alle im Browser (Server im Repo-Ordner, Port 8765).
+
+**Ansehen:** `node krimi/tools/schau.js` zeigt Gegenstände, Räume und Gesuchtes eines Orts als Bild.
 
 Schriften: Grandstander (OFL, `fonts/`), Andika aus `grundschule/fonts/`.
