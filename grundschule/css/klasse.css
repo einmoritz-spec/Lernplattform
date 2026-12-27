@@ -710,10 +710,31 @@ html.gs-dunkel .kw-ov{background:rgba(0,0,0,.5)}
 /* zu viele Werkzeuge für die Mitte: links beginnen und den ganzen Platz bis zu den Knöpfen nutzen; reicht auch das nicht, Knopf mit Pfeil (eng() in kern.js) */
 .kw-vl.links{left:max(14px,env(safe-area-inset-left));right:auto;margin:0;max-width:calc(100cqw - max(14px,env(safe-area-inset-left)) - max(14px,env(safe-area-inset-right)) - var(--kw-xn,2) * 56px - 6px);box-sizing:border-box}
 .kw-vl>:not(nav){flex:none}
-.kw-vl.eng nav a span{display:none}
-.kw-vl.eng nav a{padding:0 11px}
-.kw-vl:not(.eng) nav a[data-tip]::after{display:none}
-.kw-vl nav a{position:relative}
+.kw-vl-zuletzt{display:none;gap:2px;position:relative}
+.kw-vl.menue .kw-vl-zuletzt{display:flex}
+.kw-vl-zuletzt a[hidden],.kw-vl-zuletzt:not(:has(a:not([hidden]))){display:none!important}
+.kw-vl.misst>*{flex:none!important}
+/* Übersicht (js/klasse/uebersicht.js): Klasse und runde Knöpfe stehen fest, die Seite beginnt darunter */
+body.kw-uebersicht :is(.kw-vl,.kw-x){opacity:1!important;transform:none!important;pointer-events:auto!important}
+body.kw-uebersicht.kw-ruhig{cursor:auto}
+body.kw-uebersicht main{min-height:0}
+body.kw-uebersicht .kw-vl{left:max(14px,env(safe-area-inset-left));right:auto;margin:0}
+body.kw-uebersicht .kw-vl>:not(.kw-klassenwahl){display:none}
+body.kw-uebersicht .kw-klassenwahl{margin:0}body.kw-uebersicht .kw-klassenwahl::before{display:none}
+body.kw-uebersicht .kw-mini-timer{left:50%;transform:translateX(-50%)}
+.kw-ue{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,3.4cqh,40px);width:min(100%,1180px);margin:0 auto;padding-top:56px;box-sizing:border-box}
+.kw-ue h1{margin:0;text-align:center;color:var(--tinte);font:800 clamp(26px,3.2cqw,46px)/1.2 Nunito,sans-serif}
+.kw-ue-gruppen{display:grid;gap:clamp(14px,2.6cqh,28px)}
+.kw-ue h2{margin:0 0 8px;color:var(--grau);font:800 clamp(14px,1.2cqw,18px) Nunito,sans-serif}
+.kw-ue nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1cqw,14px)}
+.kw-ue a{display:flex;align-items:center;gap:12px;min-width:0;min-height:clamp(52px,7.6cqh,76px);padding:0 clamp(12px,1.4cqw,20px);box-sizing:border-box;border-radius:16px;background:var(--karte);box-shadow:0 0 0 1px var(--linie);
+  color:var(--tinte);font:700 clamp(16px,1.5cqw,21px) Nunito,sans-serif;text-decoration:none;-webkit-touch-callout:none;transition:box-shadow .15s,background .15s}
+.kw-ue a:hover,.kw-ue a:focus-visible{background:var(--akzent-hell);box-shadow:0 0 0 2px var(--akzent)}
+.kw-ue a svg{flex:none;width:1.35em;height:1.35em;fill:none;stroke:var(--akzent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-ue a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:700px){.kw-ue{justify-content:flex-start;gap:12px;padding-top:0}.kw-ue h1{font-size:22px}.kw-ue-gruppen{gap:12px}.kw-ue h2{margin-bottom:5px;font-size:13px}
+  .kw-ue nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.kw-ue a{min-height:46px;gap:9px;padding:0 11px;border-radius:13px;font-size:15px}}
+@media (max-height:500px){.kw-ue{justify-content:flex-start;gap:8px;padding-top:0}.kw-ue h1{font-size:20px}.kw-ue-gruppen{gap:8px}.kw-ue h2{margin-bottom:3px;font-size:12.5px}.kw-ue nav{gap:6px}.kw-ue a{min-height:38px;font-size:14.5px}}
 @media (max-width:1100px){.kw-mini-timer{transition:transform .25s}body.kw-oben .kw-mini-timer{transform:translateY(58px)}}
 body.kw-oben.kw-oben-links .kw-mini-timer{transform:translateY(58px)}
 
@@ -926,6 +947,9 @@ body.kw-handy .kw-mini-timer,body.kw-handy.kw-oben .kw-mini-timer{left:auto;righ
 .kw-pop.kw-me-pop{left:max(10px,env(safe-area-inset-left));top:calc(max(8px,env(safe-area-inset-top)) + 50px);box-sizing:border-box;width:min(380px,calc(100vw - 20px));max-width:none;
   max-height:calc(100dvh - max(8px,env(safe-area-inset-top)) - 60px - env(safe-area-inset-bottom));padding:8px;gap:8px;border-radius:18px;overscroll-behavior:contain}
 .kw-me-pop>*{flex:none}
+.kw-me-gruppe h4{margin:0 0 3px;padding:0 10px;color:var(--grau);font:800 12.5px Nunito,sans-serif}
+/* niedriger Bildschirm: Strich statt Überschrift, damit alles ohne Rollen passt */
+@media (max-height:760px) and (max-width:600px),(max-height:500px){.kw-me-gruppe h4{display:none}.kw-pop.kw-me-pop{gap:3px;padding:6px 8px}.kw-me-gruppe+.kw-me-gruppe{border-top:1px solid var(--linie);padding-top:3px}.kw-me-zeilen,.kw-me-tun{padding-top:3px}}
 .kw-me-werkz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
 .kw-me-werkz a,.kw-me-zeilen button{display:flex;align-items:center;gap:10px;min-width:0;height:44px;padding:0 10px;box-sizing:border-box;border:0;border-radius:12px;background:none;color:var(--tinte);font:700 15px Nunito,sans-serif;text-align:left;text-decoration:none;cursor:pointer;-webkit-touch-callout:none}
 .kw-me-werkz a.aktiv{background:var(--akzent-hell);color:var(--akzent)}

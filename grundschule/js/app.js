@@ -1664,7 +1664,7 @@ function faecherZeichnen() {
       <div class="off-text"><b>Halbjahr unterscheiden</b></div>
       <label class="off-schalter"><input type="checkbox" data-halbjahr${ls.get("halbjahr", false) === true ? " checked" : ""}><i></i></label></div>
     ${window.Hefte?.frei() ? `<h3>Zeitschriften</h3><div class="off-zeile an"><div class="off-text"><b>Freigeschaltet</b></div><button class="ew-sperren" data-heftesperren>Sperren</button></div>` : ""}
-    <h3>Tafeltool</h3><div id="ewTafel">${tafelZeilen()}</div>`;
+    <h3>Tafel</h3><div id="ewTafel">${tafelZeilen()}</div>`;
 }
 /* Werkzeuge der oberen Tafeltool-Leiste: per Rechtsklick dort ausgeblendet, hier wieder eingeblendet */
 function tafelZeilen() {
@@ -1991,7 +1991,7 @@ addEventListener("hashchange", e => {
 /* Arbeitsblatt schließen (X): zur Seite, von der aus der Editor geöffnet wurde – andere Blätter dazwischen zählen nicht */
 const istBlatt = h => /^#\/arbeitsblatt/.test(h);
 window.abSchliessen = () => { const z = window.LP_ZURUECK?.herkunft(h => !istBlatt(h)) || "#/"; if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "film", "modell", "karten", "brett", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "klexikon", "thema", "bild", "film", "modell", "karten", "brett", "raster", "liste", "uebersicht", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
   const da = document.querySelector(`link[href="${href}"]`);
@@ -2012,10 +2012,10 @@ async function zeigeKlasse(werkzeug) {
   /* Tafel: sofort Vollbild ohne Kopfzeile – so wie gleich das Werkzeug selbst */
   const lader = window.KL ? null : zeigeLader("tafel");
   try { await klasseVorbereiten(lader); }
-  catch { if (lader) lader.fehler("Die Tafel konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeKlasse(werkzeug)); else haupt().innerHTML = `<div class="seite leer">Die Klassenwerkzeuge konnten nicht geladen werden.</div>`; return; }
+  catch { if (lader) lader.fehler("Die Tafel konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeKlasse(werkzeug)); else haupt().innerHTML = `<div class="seite leer">Die Tafel konnte nicht geladen werden.</div>`; return; }
   if (!/^#\/klasse/.test(location.hash)) return;   // inzwischen weggegangen
   KL.zeige(werkzeug, { kopf, unterleiste, haupt });
-  ls.set("klasseZuletzt", KL.aktiv);
+  if (KL.aktiv !== "uebersicht") ls.set("klasseZuletzt", KL.aktiv);
 }
 
 /* ---------- Vorlesen (Ziel der QR-Codes auf Arbeitsblättern): Text groß, Sprachausgabe des Geräts, Wort für Wort markiert ---------- */
@@ -2077,8 +2077,8 @@ async function route() {
   const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
   /* geteiltes Tafeltool (…/grundschule/?tafel): nur die Klassenwerkzeuge, kein Portal */
   if (NUR_TAFEL) {
-    document.body.classList.add("nur-tafel"); document.title = "Tafeltool";
-    if (p[0] !== "klasse") { location.replace("#/klasse/" + ls.get("klasseZuletzt", "timer")); return; }
+    document.body.classList.add("nur-tafel"); document.title = "Tafel";
+    if (p[0] !== "klasse") { location.replace("#/klasse/" + ls.get("klasseZuletzt", "uebersicht")); return; }
   }
   if (NUR_PLANUNG) {
     document.body.classList.add("nur-planung"); document.title = "Stundenplanung";
@@ -2201,7 +2201,7 @@ function binden() {
   $("#kFarbe").onclick = e => { e.stopPropagation(); menueZu(); GSD.farbwahl(menueKnopf); };
   $("#kHintergrund").onclick = () => window.GSHg?.auf();
   $("#kSuche").onclick = sucheAuf;
-  $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "timer"); };
+  $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "uebersicht"); };
   $("#kInfo").onclick = infoAuf;
   $("#kRundgang").onclick = () => rundgangAuf();
   $("#rgZurueck").onclick = e => {
@@ -2259,7 +2259,7 @@ function binden() {
     else if (e.key === "m") location.hash = "#/merkliste";
     else if (e.key === "a") location.hash = "#/arbeitsblatt";
     else if (e.key === "t" && $("#tafelKnopf")) $("#tafelKnopf").click();
-    else if (e.key === "k" && !/^#\/klasse/.test(location.hash)) location.hash = "#/klasse/" + (ls.get("klasseZuletzt", "timer"));
+    else if (e.key === "k" && !/^#\/klasse/.test(location.hash)) location.hash = "#/klasse/" + (ls.get("klasseZuletzt", "uebersicht"));
   });
 }
 

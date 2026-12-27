@@ -64,7 +64,7 @@ section{padding:56px 0}
   <div><b style="color:var(--deutsch)">166</b><span>Arbeitsblatt-Bausteine</span></div>
   <div><b style="color:var(--su)">109</b><span>Zeitschriftenhefte</span></div>
   <div><b style="color:var(--gest)">86</b><span>Ideen im Klassenleben</span></div>
-  <div><b style="color:var(--werken)">13</b><span>Klassenwerkzeuge</span></div>
+  <div><b style="color:var(--werken)">17</b><span>Werkzeuge an der Tafel</span></div>
   <div><b style="color:var(--sg)">5</b><span>Lehrplanquellen</span></div>
 </div></div>
 
@@ -213,7 +213,7 @@ const ST=[
  [1296,296,"Stunde planen","Gestrichelt = laut Stundenplan noch nicht geplant. Antippen schlägt das laufende Thema aus dem Jahresplan vor."],
  [720,540,"Zu erledigen","Offene Reflexionen und ungeplante Stunden der nächsten Schultage."],
  [1355,28,"Suche","Die große Suche als Fenster über jeder Seite (f)."],
- [1397,28,"Menü","In Gruppen geordnet: Klassenwerkzeuge, Arbeitsblatt, Merkliste und Notizen · Lehrplan mit Bundesland, Wortschatz, Zeitschriften, Galerie und Referendariat · Sichern & Laden, Teilen und Offline · Farbe, Hintergrund, dunkler Modus und Einstellungen · Rundgang und Info. Die Farbe der Bedienelemente wählt man nur hier im Menü."]],
+ [1397,28,"Menü","In Gruppen geordnet: Tafel, Arbeitsblatt, Merkliste und Notizen · Lehrplan mit Bundesland, Wortschatz, Zeitschriften, Galerie und Referendariat · Sichern & Laden, Teilen und Offline · Farbe, Hintergrund, dunkler Modus und Einstellungen · Rundgang und Info. Die Farbe der Bedienelemente wählt man nur hier im Menü."]],
  geht:["Fach wählen und loslegen","Widgets nach Wunsch zusammenstellen: Kalender, Als Nächstes, Weiterarbeiten, Gerade dran, Zu erledigen, Idee für zwischendurch, Bis zu den Ferien, Arbeitsblätter, Zettel, Schnellstart, Merkliste","Arbeitsblätter als Stapel mit echter Vorschau: mit den Pfeilen oder per Wischen blättern, Weiter öffnet das Blatt, Drucken direkt den Druck; in M und L daneben alle zuletzt bearbeiteten zum Auswählen","Als Nächstes: Während der Stunde stehen dort die Restzeit und die aktuelle Phase","Zu erledigen: Fach antippen und die Stunde direkt planen","Idee für zwischendurch: mit einem Klick an die Tafel","Zettel: Kästchen direkt abhaken, Antippen springt zur Stelle, an der der Zettel klebt; + klebt einen neuen auf","Im Kalender auf einen Tag tippen und direkt eine Stunde planen","Am Handy: Fächer als Leiste unten (langer Druck zeigt den Namen), im Kalender die Wochentage zum Antippen"],k:"Strg + ← / → wechselt die Fächer"},
 {g:"Orientierung",id:"hintergrund",ziel:"#/|hintergrund",f:"var(--zs-fm)",t:"Hintergrund",weg:"Menü › Hintergrund",img:"hintergrund",p:[
  [1302,93,"Hell und Dunkel","Beide Modi haben ihre eigenen Einstellungen. Der Umschalter wechselt den Modus der ganzen App – eingestellt wird immer der, der gerade zu sehen ist."],
@@ -237,7 +237,7 @@ const ST=[
  [496,28,"Reiter","Das Thema nach Planungsschritten: Sachinfos (mit typischen Fehlern und Mediathek), Unterricht (Ausprobieren, Ideen, Versuche, Spiele, Differenzierung), Aufgaben & Material (fertige Arbeitsblätter nach Klasse mit Lösung, Aufgaben zum Zusammenstellen, Bücher und Medien) und Einordnung (Lehrplan nach Ländern, Perspektivrahmen, Bildungsstandards, Quellen). ← / → wechselt."],
  [76,220,"Leiste","Die Abschnitte des gewählten Reiters als kurze Wörter; darunter steht klein, welches Unterkapitel gerade zu sehen ist. Ein Tipp auf den aktiven Eintrag öffnet die Liste aller Unterkapitel."],
  [420,202,"Seitenangaben","Kleine „S.“-Verweise hinter Überschriften öffnen die Fachliteratur im PDF-Leser – direkt an der richtigen Seite, die passende Stelle ist markiert. Beim Überfahren steht, wozu sie gehören – bei Zeitschriften Heft und Beitrag, ein Klick öffnet das Heft an der Seite."],
- [1339,98,"An die Tafel","Öffnet das Thema im Tafeltool – dort Bilder aus den Quellen, Spiele und eigene Arbeitsblätter an die Tafel holen (t)."],
+ [1339,98,"An die Tafel","Öffnet das Thema an der Tafel – dort Bilder aus den Quellen, Spiele und eigene Arbeitsblätter an die Tafel holen (t)."],
  [1244,98,"Stunde planen","Legt zu diesem Thema eine neue Stunde in der Planung an."],
  [1381,98,"Merken","Thema auf die Merkliste setzen (m öffnet sie)."],
  [780,620,"Sachinfos","Fachlich belegte Hintergründe, ein Block je Unterthema nebeneinander – gelesen wird Block für Block. Auf breiten Bildschirmen drei oder vier Spalten."]],
@@ -260,11 +260,11 @@ const ST=[
  [539,364,"Aufs Blatt","Das Plus legt die Aufgabe auf das gerade bearbeitete Arbeitsblatt – oben in der Kopfzeile erscheint es mit der Zahl der Aufgaben."],
  [505,364,"Auswählen","Mehrere Aufgaben markieren und gemeinsam übernehmen."]],
  geht:["Passende Aufgaben in einem Rutsch auf ein Blatt","Danach im Editor anpassen, Lösung kommt automatisch mit"],k:"a öffnet das Arbeitsblatt"},
-{g:"Inhalte",id:"tafel",ziel:"#/klasse/thema",f:"var(--mathe)",t:"Thema an der Tafel",weg:"Tafeltool › Thema",img:"tafel",p:[
+{g:"Inhalte",id:"tafel",ziel:"#/klasse/thema",f:"var(--mathe)",t:"Thema an der Tafel",weg:"Tafel › Thema",img:"tafel",p:[
  [62,46,"Alle Themen","Zurück zur Übersicht: alle Themen mit Bildern aus Büchern und Fibeln, Spielen oder eigenen Blättern – mit Suche, Fach- und Klassenfilter (Esc)."],
  [1294,46,"Bilder · Spiele · Arbeitsblätter","Wählen, was an die Tafel kommt. Unter „Arbeitsblätter“ lassen sich eigene gespeicherte Blätter dem Thema zuordnen und mit Lösungen zeigen."],
  [805,180,"Bilder aus den Quellen","Nur Bilder aus Büchern, Fibeln und Duden. Ein Tipp zeigt das Bild groß mit Namen, Tippen ins Bild zoomt heran."]],
- geht:["Bilder besprechen, mit ← / → blättern","Liegt im Tafeltool und lässt sich dort mit Timer o. Ä. anordnen"],k:"t öffnet das Thema im Tafeltool, Esc geht zurück"},
+ geht:["Bilder besprechen, mit ← / → blättern","Lässt sich an der Tafel mit Timer o. Ä. anordnen"],k:"t öffnet das Thema an der Tafel, Esc geht zurück"},
 {g:"Inhalte",id:"suche",ziel:"|suche",f:"var(--mathe)",t:"Suche",weg:"Taste f oder Lupe",img:"suche",p:[
  [720,138,"Suchfeld","Sofort lostippen – ein Thema, ein Baustein, ein eigenes Blatt oder ein Wort aus einem Zettel."],
  [700,196,"Bereiche","„Alles“ zeigt je Bereich die besten Treffer. Ein Chip (oder Tab) zeigt nur diesen Bereich, dann alle Treffer."],
@@ -274,7 +274,7 @@ const ST=[
  [1048,587,"Alle zeigen","Steht eine Zahl daneben, gibt es mehr Treffer in diesem Bereich."]],
  geht:["Mit ↑ / ↓ und Enter ganz ohne Maus, Tab wechselt den Bereich","Findet auch Werkzeuge und Seiten, z. B. „Sitzplan“ oder „Merkliste“","Tier- und Pflanzenarten, Lehrplanstellen und der Volltext der Zeitschriften","Beobachtungen zu Kindern erscheinen hier nie"],k:"f öffnet, Esc schließt"},
 {g:"Inhalte",id:"menue",ziel:"#/mathe|menue",f:"var(--mathe)",t:"Menü",weg:"☰ oben rechts",img:"menue",p:[
- [1400,122,"Klassenwerkzeuge, Arbeitsblatt, Merkliste, Notizen","Oben die Tafel für den Unterricht (k). Der Editor mit allen Blättern und die gemerkten Themen, Stunden, Blätter und Ideen. „Notizen“ zeigt alle Zettel gesammelt mit Herkunft, das Symbol rechts daneben heftet eine neue Notiz an (n)."],
+ [1400,122,"Tafel, Arbeitsblatt, Merkliste, Notizen","Oben die Tafel für den Unterricht (k). Der Editor mit allen Blättern und die gemerkten Themen, Stunden, Blätter und Ideen. „Notizen“ zeigt alle Zettel gesammelt mit Herkunft, das Symbol rechts daneben heftet eine neue Notiz an (n)."],
  [1400,386,"Nachschlagen","Lehrpläne von Hessen, Thüringen, Sachsen-Anhalt mit Perspektivrahmen und KMK-Bildungsstandards, der Wortschatz aller Themen mit den Grammatik-Fachbegriffen, alle Friedrich-Hefte, alle Bilder der App und das Referendariat mit Fahrplan, Prüfungshilfen und Unterlagen."],
  [1400,302,"Bundesland","Hessen, Thüringen, Sachsen-Anhalt oder alle. Das Land bestimmt, welche Themen, Lehrplanbezüge und Fächer (Schulgarten, Werken nur Thüringen) erscheinen."],
  [1400,565,"Sichern & Laden, Teilen, Offline, Papierkorb","Geräte synchronisieren, alles als Datei sichern oder als Link mit Passwort weitergeben; einen Link nur für die Grundschule oder die ganze Plattform teilen – auch als QR-Code; Inhalte fürs Arbeiten ohne Netz speichern. Der Papierkorb hält Gelöschtes 30 Tage bereit."],
@@ -309,8 +309,8 @@ const ST=[
  [480,240,"Steckbrief","Dauer, Klasse, Sozialform, Bewegung, Platz, Material auf einen Blick."],
  [260,310,"So geht's","Ablauf in Schritten, darunter Varianten, Tipps und Wozu."],
  [1000,370,"Für die Kinder","Was die Kinder wissen müssen – in Kindersprache."],
- [1006,546,"An der Tafel zeigen","Öffnet die gut lesbare Tafelansicht für die Klasse."],
- [1020,92,"Tafel, Merken, Link","Direkt ins Tafeltool legen, merken oder den Link kopieren."]],
+ [1006,546,"An der Tafel zeigen","Zeigt es groß und gut lesbar für die Klasse."],
+ [1020,92,"Tafel, Merken, Link","Direkt an die Tafel holen, merken oder den Link kopieren."]],
  geht:["Mit ← / → zur nächsten Idee blättern","Druckbare Spiele: Anleitung ganz-, halb- oder viertelseitig über das Arbeitsblatt"]},
 {g:"Unterricht gestalten",id:"didaktik",ziel:"#/gestalten/didaktik",f:"var(--gest)",t:"Didaktik",weg:"Unterricht gestalten › Didaktik",img:"didaktik",p:[
  [120,162,"Gruppen","Lernen gestalten, Vielfalt und Förderung, Medien, Lernorte und Bewegung."],
@@ -338,7 +338,7 @@ const ST=[
  [1380,148,"Sperren","Schließt sofort. Nach 10 Minuten ohne Bedienung und beim Öffnen der Tafel sperrt es sich von selbst."]],
  geht:["Übersicht der Klasse: je Kind und Bereich die letzten Stände; „Zuletzt“ sortiert nach den Kindern, zu denen lange nichts notiert ist","„Ganze Klasse“: ein Thema, für jedes Kind ein Tipp","Mit eigenem Passwort verschlüsselt, nur auf diesem Gerät: nicht im Sync, nicht in geteilten Links, nicht in der Suche","⋯ › Auf ein anderes Gerät mitnehmen: verschlüsselte Datei","⋯ › Schuljahr löschen, wenn die Einträge nicht mehr gebraucht werden"]},
 {g:"Unterricht gestalten",id:"woche",ziel:"#/gestalten/planung",f:"var(--gest)",t:"Meine Woche",weg:"Unterricht gestalten › Stundenplanung",img:"planung_woche",p:[
- [75,148,"Klasse","Klassen samt Stundenplan kommen aus dem Tafeltool; weitere im Menü."],
+ [75,148,"Klasse","Klassen samt Stundenplan kommen von der Tafel; weitere im Menü."],
  [193,148,"Woche","‹ › oder ←/→ blättern."],
  [510,290,"Geplante Stunde","Öffnet den Verlaufsplan. ⋯ oder Rechtsklick: fällt aus, verschieben, als Vorlage kopieren."],
  [868,349,"Reflexion offen","Gehaltene Stunden ohne Reflexion; der Haken heißt reflektiert."],
@@ -374,11 +374,11 @@ const ST=[
  [1340,142,"Spalten","Methode, Medien, Kommentar ein- oder ausblenden, Beschriftung wie im Seminar, Sozialformen im Export abkürzen."],
  [382,300,"Verschieben","Am Griff ziehen oder Alt+↑/↓; Strg+Enter legt darunter eine neue Phase an."],
  [392,142,"Summe","Grün, wenn die Minuten genau zur Stunde passen."],
- [1090,290,"Material","Arbeitsblätter (eigener Browser mit Vorschau, Suche und Ordnern), Zeitschriften, Klassenwerkzeuge und Ideen aus dem Klassenleben direkt in der Phase."]],
+ [1090,290,"Material","Arbeitsblätter (eigener Browser mit Vorschau, Suche und Ordnern), Zeitschriften, Tafel-Werkzeuge und Ideen aus dem Klassenleben direkt in der Phase."]],
  geht:["Vorlagen je Fach nach den Fachseminaren: Mathe (Studienseminar, Rasch), Deutsch (didaktische Stufenfolgen, die Lernbereiche der Stunde zuerst), Sachunterricht und Schulgarten (Einstieg – Auseinandersetzung – Anwendung/Reflexion)","Phasennamen: Klick zeigt Vorschläge, in Sachunterricht und Schulgarten nach Einstieg, Auseinandersetzung, Anwendung/Reflexion geordnet","Fachdidaktischer Kommentar; in Deutsch zusätzlich allgemeinpädagogischer Kommentar","„7“ bei der Lehrkraft: vollständiger Arbeitsauftrag mit 7 Aspekten abhaken","Unten Prüfpunkte: Teilziele zugeordnet, Abschluss, Reflexion ca. 8 Min., in Deutsch beide Lernbereiche","Word, PDF und Entwurf übernehmen genau die gewählten Spalten","Oben: Klasse, Termin (Tag und Stunde aus dem Stundenplan) und Dauer als Chips","Am Handy: Phasen als Karten – antippen zum Bearbeiten, Export und Teilen hinter „⋯“","Gemischte Klasse: Chips „Kl. 1 · Kl. 2“ je Phase für getrennte Arbeit, gedruckt als „nur Kl. 1“"]},
 {g:"Unterricht gestalten",id:"lernvoraussetzungen",ziel:"#/gestalten/planung",f:"var(--gest)",t:"Lernvoraussetzungen",weg:"Stundenplanung › Stunde › Lernvoraussetzungen › Zauberstab",img:"planung_lv",p:[
  [132,150,"Schritte","Lerngruppe und Kinder gelten für alle Stunden, Lernstand bis Folgen nur für diese Stunde; ✓ zeigt, was schon ausgefüllt ist."],
- [132,216,"Kinder","Aus der Tafeltool-Klasse – Namen bleiben auf diesem Gerät. Stern: in dieser Stunde im Blick, mit Maßnahme."],
+ [132,216,"Kinder","Aus der Klasse der Tafel – Namen bleiben auf diesem Gerät. Stern: in dieser Stunde im Blick, mit Maßnahme."],
  [437,330,"Kompetenzraster","Antippen: ✓ sicher · ~ teilweise · – noch nicht; Spaltenkopf füllt leere Felder. Ergibt „19 von 22 Kindern …“ und den Anhang."],
  [1289,48,"Text","Kapitel 1 entsteht live, so wie es im Entwurf steht."]],
  geht:["In PDF, Word und Entwurf steht nie ein Vorname – auch nicht aus Beispielen im Thema oder eigenen Texten: „die Fünftklässlerin Lisa“ wird zu „die Fünftklässlerin L.“","Je Voraussetzung Kompetenzbereich (Sach, Methode, Selbst/Sozial) und „Mehrheit“: Entwicklungsstand der Mehrheit, Abweichungen nach oben und unten aus dem Raster, Maßnahmen – so verlangt es das Studienseminar","Entwurf in der Gliederung des Studienseminars oder allgemein; Kinder als Anfangsbuchstabe oder verschlüsselt (S1, S2 …)","Zu jedem Punkt eine Folge für die Planung – gesammelt als „Konsequenzen für die Planung“","Erhebungsbogen mit den Kindern als nummerierte Zeilen drucken","Gemischte Klasse: Kinder nach Jahrgang gruppiert (Namen weiter nur als Anfangsbuchstabe)"]},
@@ -394,7 +394,7 @@ const ST=[
 {g:"Unterricht gestalten",id:"halten",ziel:"#/gestalten/planung",f:"var(--gest)",t:"An der Tafel halten",weg:"Stundenplanung › Stunde › An der Tafel halten",img:"planung_halten",p:[
  [720,108,"Ziel für die Kinder","Steht oben, wenn es in der Planung eingetragen ist."],
  [720,338,"Phase","Groß, mit Nummer."],
- [720,495,"Arbeitsform","Bild aus dem Tafeltool, bei mehreren nacheinander."],
+ [720,495,"Arbeitsform","Bild von der Tafel, bei mehreren nacheinander."],
  [720,765,"Zeit","Der Balken füllt sich flüssig; Leertaste hält an."],
  [720,859,"Alle Phasen","Antippen springt zur Phase, ebenso ←/→."],
  [1347,35,"Notizen","Taste l: Lehrkraft- und Kindertätigkeit nur für dich."]],
@@ -436,17 +436,17 @@ const ST=[
  [110,345,"Datei und Link","Blatt als Datei sichern oder laden, als Link teilen, als Vorlage speichern."],
  [92,494,"Exportieren und Drucken","Auch von hier aus."]],
  geht:["Mehrere markieren: Strg+Klick einzeln, Umschalt+Klick einen Bereich, Strg+A alle; Entf löscht, Esc hebt auf","Baustein-Verzeichnis: ausgeblendete Bausteine wieder einblenden, ganze Bücher an- und ausschalten"]},
-{g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Klassenwerkzeuge",weg:"Taste k oder Menü › Klassenwerkzeuge",img:"kl_timer",p:[
- [724,36,"Werkzeugleiste","Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen, Sitzplan, Aktivierung, Arbeitsblatt, Thema, Bild, Tafel, Anordnung, Klassenliste."],
- [1317,36,"Stift, Teilen, Anordnen, Schließen","Auf der Tafel zeichnen, nur das Tafeltool teilen, mehrere Werkzeuge nebeneinander."],
+{g:"Werkzeuge",id:"klasse",ziel:"#/klasse/timer",f:"var(--su)",t:"Tafel",weg:"Taste k oder Menü › Tafel",img:"kl_timer",p:[
+ [70,38,"Werkzeuge","Der Knopf mit Pfeil zeigt alle Werkzeuge mit Namen, nach Gruppen geordnet. Daneben stehen die zuletzt benutzten."],
+ [1317,36,"Stift, zweiter Bildschirm, Teilen, Schließen","Auf der Tafel zeichnen, sie auf einem zweiten Bildschirm zeigen oder nur die Tafel teilen."],
  [600,290,"Uhr füllt sich","Die helle Fläche ist die eingestellte Zeit, die Farbe füllt sie auf. Vor dem Start am Zeigerende ziehen; Rechtsklick ändert das Aussehen."],
  [1316,514,"Zeit","Zählt hoch, darunter die Dauer und das Ende als Uhrzeit. Vor dem Start antippen und eine Zeit eintippen."],
  [1110,8,"Rand","Die Zeit läuft auf Wunsch auch am Rand der Tafel mit – oder nur dort."],
  [615,844,"Schnellwahl","Timer oder Stoppuhr, feste Zeiten von 1 bis 60 Minuten."],
  [1054,844,"Start und Pause","Bei anderen Werkzeugen bleibt die Zeit als kleine Uhr oben links sichtbar."],
  [1274,844,"Einstellungen","Anzeige (Uhr, Uhr + Zeit, Zeit, Rand), Hochzählen oder Ablaufen, Form, Farbe, Bilder für währenddessen und danach, Gong."]],
- geht:["Klassen anlegen – alles Klassenspezifische wird je Klasse gespeichert","Stoppuhr zählt volle Minuten als Zahl in der Mitte des Zifferblatts","Tafel: leer, mit Lineatur 1–4 oder Karo, mehrere Seiten; der Stift ist gleich an, eine leer verlassene Seite verschwindet wieder","Tagesplan „Folgt dem Stundenplan“: Fächer und Klingelzeiten aus der Planung, Pausen und Rituale bleiben; das Thema der geplanten Stunde steht auf der „Jetzt“-Karte","Klassendaten bleiben nur auf dem Gerät, geteilte Links mit Klasse nur mit Passwort","Strg+Z holt beim Stift und bei den Gruppen den letzten Schritt zurück, auch „Alles löschen“","Das Display bleibt an; ein laufender Timer übersteht das Neuladen und wandert mit auf den zweiten Bildschirm","Gruppen mit kurzer Animation einteilen","Tafeltool teilen per Link oder QR-Code – nur das Werkzeug, mit Einrichtung oder mit Klasse (dann mit Passwort); gezeigte Arbeitsblätter und eigene Bilder gehen mit, bei viel Inhalt als Datei","Die Hand in der Stiftleiste: bei eingeschaltetem Stift aufdecken, blättern und ziehen, die Striche bleiben stehen","Werkzeuge oben per Rechtsklick ausblenden, in den Einstellungen wieder einblenden","Zweiter Bildschirm (Laptop per HDMI, Tablet mit DeX): Tafel dort im Vollbild, hier die normale App mit kleinem Steuerfenster – Live-Bild antippen und ziehen bedient die Tafel, mit dem Stift-Knopf schreibt man von dort aus auf die Tafel, „An die Tafel“ landet dort","Gruppen bei gemischter Klasse: Jahrgang je Kind in der Klassenliste, dann „Jahrgänge“ egal · gemischt · gleich und „Paten-Paare“; die Jahrgänge bleiben auf der Tafel unsichtbar","Mehrere Arbeitsform-Felder nebeneinander (z. B. je Jahrgang) mit eigener Überschrift"],k:"v Vollbild, Esc bzw. Zurück schließt; Leisten verschwinden nach 3,5 s Ruhe"},
-{g:"Werkzeuge",id:"sitzplan",ziel:"#/klasse/sitzplan",f:"var(--su)",t:"Sitzplan",weg:"Klassenwerkzeuge › Sitzplan",img:"sitzplan",p:[
+ geht:["Klassen anlegen – alles Klassenspezifische wird je Klasse gespeichert","Stoppuhr zählt volle Minuten als Zahl in der Mitte des Zifferblatts","Leere Tafel: ohne Linien, mit Lineatur 1–4 oder Karo, mehrere Seiten; der Stift ist gleich an, eine leer verlassene Seite verschwindet wieder","Tagesplan „Folgt dem Stundenplan“: Fächer und Klingelzeiten aus der Planung, Pausen und Rituale bleiben; das Thema der geplanten Stunde steht auf der „Jetzt“-Karte","Klassendaten bleiben nur auf dem Gerät, geteilte Links mit Klasse nur mit Passwort","Strg+Z holt beim Stift und bei den Gruppen den letzten Schritt zurück, auch „Alles löschen“","Das Display bleibt an; ein laufender Timer übersteht das Neuladen und wandert mit auf den zweiten Bildschirm","Gruppen mit kurzer Animation einteilen","Tafel teilen per Link oder QR-Code – nur das Werkzeug, mit Einrichtung oder mit Klasse (dann mit Passwort); gezeigte Arbeitsblätter und eigene Bilder gehen mit, bei viel Inhalt als Datei","Die Hand in der Stiftleiste: bei eingeschaltetem Stift aufdecken, blättern und ziehen, die Striche bleiben stehen","Werkzeuge oben per Rechtsklick ausblenden, in den Einstellungen wieder einblenden","Zweiter Bildschirm (Laptop per HDMI, Tablet mit DeX): Tafel dort im Vollbild, hier die normale App mit kleinem Steuerfenster – Live-Bild antippen und ziehen bedient die Tafel, mit dem Stift-Knopf schreibt man von dort aus auf die Tafel, „An die Tafel“ landet dort","Gruppen bei gemischter Klasse: Jahrgang je Kind in der Klassenliste, dann „Jahrgänge“ egal · gemischt · gleich und „Paten-Paare“; die Jahrgänge bleiben auf der Tafel unsichtbar","Mehrere Arbeitsform-Felder nebeneinander (z. B. je Jahrgang) mit eigener Überschrift"],k:"v Vollbild, Esc bzw. Zurück schließt; Leisten verschwinden nach 3,5 s Ruhe"},
+{g:"Werkzeuge",id:"sitzplan",ziel:"#/klasse/sitzplan",f:"var(--su)",t:"Sitzplan",weg:"Tafel › Sitzplan",img:"sitzplan",p:[
  [720,100,"Tafel","Zeigt, wo vorn ist."],
  [482,357,"Kind","Ziehen setzt es um, auf einem anderen Kind tauschen beide. Oder antippen und dann den Platz antippen."],
  [482,430,"Festhalten","Die Nadel hält den Platz beim Neusetzen fest, das Kreuz nimmt das Kind vom Platz."],
@@ -456,7 +456,7 @@ const ST=[
  [869,844,"Blick vom Pult","Dreht den Plan um – so, wie man die Klasse von vorn sieht."],
  [921,844,"Drucken","A4 quer, mit Anfangsbuchstaben oder Vornamen."]],
  geht:["Beim ersten Mal eine Vorlage wählen: Reihen, Einzeltische, Vierer- und Sechsergruppen, U-Form, Sitzkreis – passend zur Kinderzahl","Strg+Z macht jeden Schritt rückgängig","Wer heute fehlt, ist blass","Auch als Feld in der Anordnung","Beim Teilen „Mit Einrichtung“ reisen vom Sitzplan nur die Tische mit, keine Namen"]},
-{g:"Werkzeuge",id:"anordnung",ziel:"#/klasse/raster",f:"var(--su)",t:"Anordnung",weg:"Klassenwerkzeuge › Anordnung",img:"kl_raster",p:[
+{g:"Werkzeuge",id:"anordnung",ziel:"#/klasse/raster",f:"var(--su)",t:"Anordnung",weg:"Tafel › Anordnung",img:"kl_raster",p:[
  [340,30,"Werkzeug je Feld","Jedes Feld zeigt ein eigenes Werkzeug, hier Arbeitsform und Timer."],
  [432,30,"Feld vergrößern","Ein Feld kurz auf ganze Größe holen."],
  [365,858,"Arbeitsform-Symbole","Einzelarbeit, Partner, Gruppe, Lautstärke – mit einem Tipp umgestellt."],
@@ -558,10 +558,10 @@ const T=[
  ["m","Merkliste","Öffnet alles Gemerkte: Themen, Beispielstunden, Arbeitsblätter und Ideen.","Überall",["m"]],
  ["n","Zettel","Klebt einen Zettel genau dorthin, wo man gerade ist – auch an eine Stelle in einer PDF.","Überall",["n"]],
  ["a","Arbeitsblatt","Öffnet den Arbeitsblatt-Editor mit dem zuletzt bearbeiteten Blatt.","Überall",["a"]],
- ["k","Klassenwerkzeuge","Öffnet das Tafeltool mit dem zuletzt genutzten Werkzeug.","Überall",["k"]],
- ["t","Tafelansicht","Zeigt das geöffnete Thema groß für die Klasse.","Auf einer Themenseite",["t"]],
+ ["k","Tafel","Öffnet die Tafel mit dem zuletzt genutzten Werkzeug.","Überall",["k"]],
+ ["t","An die Tafel","Zeigt das geöffnete Thema groß für die Klasse.","Auf einer Themenseite",["t"]],
  ["d","Dunkler Modus","Schaltet zwischen hell und dunkel.","Überall",["d"]],
- ["v","Vollbild","Klassenwerkzeuge im Vollbild, Leisten blenden sich nach kurzer Ruhe aus.","Klassenwerkzeuge",["v"]]];
+ ["v","Vollbild","Tafel im Vollbild, Leisten blenden sich nach kurzer Ruhe aus.","Tafel",["v"]]];
 $("#tastenListe").innerHTML=T.map((x,i)=>`<button class="taste" data-t="${i}"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></button>`).join("");
 function taste(i){const x=T[i];document.querySelectorAll(".taste").forEach(b=>b.classList.toggle("an",+b.dataset.t===i));
  $("#erkl").innerHTML=`<div class="gross">${esc(x[0])}</div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p><div class="wo">${esc(x[3])}</div>`}
@@ -596,7 +596,7 @@ const W=[
  ["Aufgaben vorlesen lassen (QR-Code)","Editor › Aufgabe wählen › QR-Code zum Vorlesen","vorlesen"],
  ["Vorlesen in anderen Sprachen","Editor › QR-Code zum Vorlesen › Mit Übersetzung","vorlesen"],
  ["QR-Code mit eigenem Text oder Link","Editor › Baustein QR-Code","vorlesen"],
- ["Per QR-Code aufs Tablet teilen","Menü › Teilen oder Tafeltool › Teilen","menue"],
+ ["Per QR-Code aufs Tablet teilen","Menü › Teilen oder Tafel › Teilen","menue"],
  ["Differenzierte Fassungen","Editor › Fassungen","editor"],
  ["Ein Blatt je Jahrgang (gemischte Klasse)","Editor › Klasse › Bereich wählen › Je Jahrgang","editor"],
  ["Halbjahr unterscheiden","Menü › Einstellungen › Halbjahr unterscheiden","menue"],

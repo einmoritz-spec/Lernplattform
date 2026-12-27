@@ -209,7 +209,7 @@
   new MutationObserver(() => $$(".kw-feld, #kwSeite, .kw-stift-ziel").forEach(b => { if (!b._stiftRo) { b._stiftRo = 1; ro.observe(b); } })).observe(document.body, { childList: true, subtree: true });
 
   document.addEventListener("keydown", ev => {
-    if (!KL.aktiv || ev.target.matches?.("input, textarea, select, [contenteditable]") || ev.altKey) return;
+    if (!KL.aktiv || KL.aktiv === "uebersicht" || ev.target.matches?.("input, textarea, select, [contenteditable]") || ev.altKey) return;
     const strg = ev.ctrlKey || ev.metaKey;
     if (ev.key === "s" && !strg) { ev.preventDefault(); ev.stopPropagation(); schalten(); }
     else if (S.an && ev.key === "z") { ev.preventDefault(); ev.stopPropagation(); rueck(); }

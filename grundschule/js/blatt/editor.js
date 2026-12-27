@@ -1368,7 +1368,7 @@ function bandAktion(a, el) {
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
       <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten${s.doppelt && AB.doppeltGeht(s) ? ", ohne Verdoppeln" : ""}</small></span></button>
       <button data-ex="druck">${IC.druck}<span>Drucken<small>Strg+P</small></span></button><hr>
-      ${document.body.classList.contains("nur-ab") ? "" : `<button data-ex="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel<small>${selBaustein() && !B[selBaustein().typ]?.umbruch ? "die gewählte Aufgabe" : "das ganze Blatt"} im Tafeltool</small></span></button>`}
+      ${document.body.classList.contains("nur-ab") ? "" : `<button data-ex="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel<small>${selBaustein() && !B[selBaustein().typ]?.umbruch ? "die gewählte Aufgabe" : "das ganze Blatt"} an der Tafel zeigen</small></span></button>`}
       <button data-ex="teilen">${IC.teilen}<span>Link teilen</span></button>
       <button data-ex="sichern">${IC.sichern}<span>Als Datei sichern</span></button>
       <button data-ex="vorlage">${IC.vorlage}<span>Als Vorlage speichern</span></button>`,

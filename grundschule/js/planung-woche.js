@@ -261,7 +261,7 @@
     pop(knopf, `${D.liste.map(x => `<button class="pl-pop-eintrag pw-kl ${x === k ? "an" : ""}" data-k="${x.id}">${esc(x.name)}<small>${x.stufe ? "Kl. " + x.stufe : ""}</small></button>`).join("")}
       ${D.liste.length ? `<div class="pw-trenn"></div>` : ""}
       ${k ? `<button class="pl-pop-eintrag leise" data-plan>${IC.tabelle}Stundenplan von ${esc(k.name)}</button>` : ""}
-      ${tk.length ? `<button class="pl-pop-eintrag leise" data-tafel>${IC.werkz}Aus dem Tafeltool: ${tk.map(t => esc(t.name)).join(", ")}</button>` : ""}
+      ${tk.length ? `<button class="pl-pop-eintrag leise" data-tafel>${IC.werkz}Von der Tafel: ${tk.map(t => esc(t.name)).join(", ")}</button>` : ""}
       <div class="pl-pop-neu"><input id="pwKName" placeholder="Neue Klasse oder Gruppe, z. B. 3a" maxlength="30"><button class="pl-knopf haupt" data-neu aria-label="Anlegen">${IC.plus}</button></div>`, pp => {
       pp.classList.add("pw-menue");
       const neu = () => { const n = pp.querySelector("#pwKName").value.trim(); if (!n) return pp.querySelector("#pwKName").focus(); pp.remove(); const k2 = anlegen(n); editor(k2, nachher); };
@@ -269,7 +269,7 @@
       pp.onclick = e => {
         const b = e.target.closest("[data-k]"); if (b) { setze(b.dataset.k); pp.remove(); nachher(); return; }
         if (e.target.closest("[data-plan]")) { pp.remove(); editor(k, nachher); }
-        if (e.target.closest("[data-tafel]")) { pp.remove(); importieren(); nachher(); hinweis("Klassen aus dem Tafeltool übernommen"); }
+        if (e.target.closest("[data-tafel]")) { pp.remove(); importieren(); nachher(); hinweis("Klassen von der Tafel übernommen"); }
         if (e.target.closest("[data-neu]")) neu();
       };
     });
@@ -313,7 +313,7 @@
             ${[1, 2, 3, 4, 5].map(d => { const f = v.plan?.[d]?.[i] || ""; return `<button class="pw-sp-f ${f ? "da" : ""} ${istPortal(f) ? "portal" : ""}" data-zelle="${d}|${i}" ${f ? `aria-label="${esc(fachName(f))}"` : ""} style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${f ? `<span class="pw-sp-l">${esc(KURZ[f] || fachName(f))}</span><span class="pw-sp-k">${esc(KUERZEL[f] || fachName(f).slice(0, 3))}</span>` : IC.plus}</button>`; }).join("")}`).join("")}
         </div>
         <div class="pw-sp-unten"><button class="pl-klein" data-zeile>${IC.plus}Stunde</button>${n > 4 ? `<button class="pl-klein" data-zeileweg>${IC.weg}Letzte Stunde entfernen</button>` : ""}
-          ${tk && !tk.ablauf?.folgt ? `<button class="pl-klein" data-tafelneu data-tip="Tagesplan und Klingelzeiten aus dem Tafeltool">${IC.werkz}Aus dem Tafeltool aktualisieren</button>` : ""}</div>`;
+          ${tk && !tk.ablauf?.folgt ? `<button class="pl-klein" data-tafelneu data-tip="Tagesplan und Klingelzeiten von der Tafel">${IC.werkz}Von der Tafel aktualisieren</button>` : ""}</div>`;
     };
     zeichne();
     const zu = () => { el.classList.remove("auf"); setTimeout(() => el.remove(), 200); removeEventListener("keydown", escT, true); nachher(); };
@@ -331,7 +331,7 @@
       if (e.target.closest("[data-vneu]")) return neuerPlan(e.target.closest("[data-vneu]"));
       if (e.target.closest("[data-zeile]")) { const n = zeilen(v); v.zeiten = structuredClone(zv(v)); while (v.zeiten.length <= n) { const l = v.zeiten[v.zeiten.length - 1]; const b = minuten(l?.[1]) ?? 480; const f = x => `${String(Math.floor(x / 60)).padStart(2, "0")}:${String(x % 60).padStart(2, "0")}`; v.zeiten.push([f(b + 5), f(b + 50)]); } for (let d = 1; d <= 5; d++) { (v.plan[d] ||= []); while (v.plan[d].length < n + 1) v.plan[d].push(""); } sichern(); zeichne(); return; }
       if (e.target.closest("[data-zeileweg]")) { const n = zeilen(v); v.plan ||= {}; for (let d = 1; d <= 5; d++) v.plan[d] = (v.plan[d] || []).slice(0, n - 1); sichern(); zeichne(); return; }
-      if (e.target.closest("[data-tafelneu]")) { const tk = tafelKlassen().find(t => t.id === k.tafel); if (tk) { Object.assign(v, ausTafel(tk)); sichern(); zeichne(); hinweis("Aus dem Tafeltool übernommen"); } return; }
+      if (e.target.closest("[data-tafelneu]")) { const tk = tafelKlassen().find(t => t.id === k.tafel); if (tk) { Object.assign(v, ausTafel(tk)); sichern(); zeichne(); hinweis("Von der Tafel übernommen"); } return; }
       const z = e.target.closest("[data-zelle]"); if (!z) return;
       const [d, i] = z.dataset.zelle.split("|").map(Number);
       fachWahl(z, v, d, i, zeichne);
@@ -377,7 +377,7 @@
     const { esc, IC } = L(), tk = tafelKlassen(), n = L().P.length + L().E.length;
     el.innerHTML = `<div class="seite pw-start"><div class="pw-start-k">
       <h2>Für welche Klasse planst du?</h2>
-      ${tk.length ? `<button class="pl-knopf haupt" data-tafel>${IC.werkz}Aus dem Tafeltool übernehmen: ${tk.map(t => esc(t.name)).join(", ")}</button><div class="pw-oder">oder</div>` : ""}
+      ${tk.length ? `<button class="pl-knopf haupt" data-tafel>${IC.werkz}Von der Tafel übernehmen: ${tk.map(t => esc(t.name)).join(", ")}</button><div class="pw-oder">oder</div>` : ""}
       <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a oder Igelgruppe" maxlength="30">${stufeHtml("pwSStufe", "")}<button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
       <div class="pw-start-mehr">${n ? `<a class="pl-knopf" href="#/gestalten/planung/alle">${IC.tabelle}Meine Planungen (${n})</a>` : ""}<a class="pl-knopf" href="#/gestalten/planung/beispiele">${IC.vorlage}Fertige Beispielstunden ansehen</a></div></div></div>`;
     let stufe = "", misch = false;

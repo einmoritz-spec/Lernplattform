@@ -92,7 +92,7 @@
   }, true);
 
   KL.werkzeug("brett", {
-    name: "Tafel", ic: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21l2-4M16 21l-2-4M7 13h6"/>', mehrfach: true,
+    name: "Leere Tafel", ic: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21l2-4M16 21l-2-4M7 13h6"/>', mehrfach: true,
     tasten: [["→ / ←", "Nächste / vorige Seite"]],
     zeige(seite, ctx) {
       for (const f of [...alle.keys()]) if (!f.isConnected || f === seite) alle.delete(f);

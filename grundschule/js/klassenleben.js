@@ -47,7 +47,7 @@
     return `<a class="kl-k w-${e.wirkung}" href="#/gestalten/klassenleben/${katId}/${e.id}" data-eintrag="${e.id}">
       <div class="kl-k-kopf"><h4>${esc(e.titel)}</h4>${pegel(e)}</div>
       <p>${esc(e.kurz)}</p>
-      <div class="kl-k-fuss"><span>${IC.uhr}${minuten(e)}</span><span class="soz">${IC.leute}<em>${esc(e.sozialform)}</em></span><span class="rechts">${e.ohneMaterial ? "" : `<span class="mat" data-tip="Material: ${esc(e.material.length > 60 ? e.material.slice(0, 58) + "…" : e.material)}">${IC.kiste}</span>`}${hatTafel(e) ? `<span class="taf" data-tip="mit Tafelansicht">${IC.tafel}</span>` : ""}</span></div>
+      <div class="kl-k-fuss"><span>${IC.uhr}${minuten(e)}</span><span class="soz">${IC.leute}<em>${esc(e.sozialform)}</em></span><span class="rechts">${e.ohneMaterial ? "" : `<span class="mat" data-tip="Material: ${esc(e.material.length > 60 ? e.material.slice(0, 58) + "…" : e.material)}">${IC.kiste}</span>`}${hatTafel(e) ? `<span class="taf" data-tip="für die Tafel">${IC.tafel}</span>` : ""}</span></div>
     </a>`;
   }
 
@@ -146,7 +146,7 @@
   function brettHtml(e) {
     const g = (e.brett?.g || []).filter(x => x.k.length); if (!g.length || e.tafel === "phasen") return "";
     const n = g.reduce((s, x) => s + x.k.length, 0);
-    return `<details class="kl-ab kl-ab-brett"><summary><h3>Inhalt der Tafelansicht</h3><span>${n}</span></summary>${g.map(x => `${x.n ? `<h4>${esc(x.n)}</h4>` : ""}<ul>${x.k.map(k => `<li>${esc(k.t[0])}${k.t.slice(1).filter(Boolean).map(t => ` <em>${esc(t)}</em>`).join("")}</li>`).join("")}</ul>`).join("")}</details>`;
+    return `<details class="kl-ab kl-ab-brett"><summary><h3>Inhalt an der Tafel</h3><span>${n}</span></summary>${g.map(x => `${x.n ? `<h4>${esc(x.n)}</h4>` : ""}<ul>${x.k.map(k => `<li>${esc(k.t[0])}${k.t.slice(1).filter(Boolean).map(t => ` <em>${esc(t)}</em>`).join("")}</li>`).join("")}</ul>`).join("")}</details>`;
   }
   function detail(e, neuerEintrag) {
     if (!e) return;
@@ -170,7 +170,7 @@
       <header class="kl-box-kopf">
         <div class="kl-box-titel"><small>${esc(e.unter)}</small><h2>${esc(e.titel)}</h2><p>${esc(e.kurz)}</p></div>
         <div class="kl-box-knoepfe">
-          ${hatTafel(e) ? `<button class="knopf primaer" data-tafel data-tip="Im Tafeltool zeigen (t)">${IC.tafel}Tafel</button>` : ""}
+          ${hatTafel(e) ? `<button class="knopf primaer" data-tafel data-tip="An der Tafel zeigen (t)">${IC.tafel}Tafel</button>` : ""}
           <button class="kl-rund${istGemerkt(e) ? " an" : ""}" data-merken data-tip="${istGemerkt(e) ? "Gemerkt" : "Merken"}">${IC.merk}</button>
           <button class="kl-rund" data-link data-tip="Link kopieren">${IC.link}</button>
           <button class="kl-rund" data-zu data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>
