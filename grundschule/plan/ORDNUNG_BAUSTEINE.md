@@ -123,6 +123,7 @@ Ein Eintrag `krimi`, neben Sudoku unter Mathe, „Zahlen“, und über `ZUSATZ` 
 - Fertig heißt: Jede Reihe und Spalte ist genau einmal besetzt, genau eine Figur ist allein mit dem Gesuchten, alle Hinweise stimmen, und es gibt genau eine Lösung. Die Schwierigkeit misst der Lösungsweg, nicht die Größe.
 - Auf dem Blatt steht nie, wo das Gesuchte ist oder wer es war. Das zeigt nur die Lösung.
 - Alles bleibt möglichst auf einer Seite: Plan und Schrift werden in kleinen Schritten kleiner.
+- **Tippkarten** (Schalter „Tippkarten auf eigener Seite“, von sich aus aus): je Schritt eine Karte zum Ausschneiden mit dem Gedankengang, die Lösung steht auf dem Kopf. Gerechnet in `krimi/js/tipps.js`, gezeichnet in `krimi-tipps.js`. Nur wenn das Rätsel genau eine Lösung hat, und nie auf dem Lösungsblatt. Gibt `render` ein `neueSeite` zurück (Höhe in mm, auch in `br`), beginnt der Rest immer auf einer neuen Seite.
 - Test: `tools/test/krimi_test.js`, ohne Browser mit `--rechnen`.
 
 ## Lesbarkeit (27.12.2026)

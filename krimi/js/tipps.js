@@ -247,8 +247,9 @@ function tipp(m, r, x = []) {
   if (rest.length == 1) {
     const L = linieVon(m, k), wer = e == '?' ? 'das <b>?</b>' : N(e); S.push({ ...leer, text: e == '?' ? 'Alle Figuren stehen schon. Jetzt fehlt nur noch das <b>?</b>.' : `Es fehlt nur noch ${wer}.`, leute: e == '?' ? [] : [e] }, { ...leer, text: 'Eine Reihe und eine Spalte sind noch leer. Findest du sie?' }, { ...leer, text: `${b(LN(L[0]))} und ${b(LN(L[1]))} sind leer. Wo sie sich treffen, ist ${wer}: ${T.ort(k)}.`, linien: L, felder: [k] });
   } else {
-    const g = gedanken(m, r.s0, r.ops, [e]), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e).length;
-    S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : `Schau dir ${N(e)} an.${H && eigen && !m.f.luege ? ' Suche alle Felder, die zum Hinweis passen.' : H && !m.f.luege ? ' Lies den Hinweis genau.' : ' Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
+    const g = gedanken(m, r.s0, r.ops, [e]), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e), wie = `Schau dir ${N(e)} an.`;
+    S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, ...(H.length && !m.f.luege && e != '?' ? { druck: `${wie} ${eigen ? 'Suche alle Felder, die zum Hinweis passen.' : 'Lies den Hinweis genau.'}` } : {}),
+        text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} Was weißt du schon?`, leute: e == '?' ? [] : [e] });
     S.push(...g, { ...leer, text: `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
   }
   if (x.includes(k)) S.at(-1).text += ' Dein Kreuz dort kannst du wegnehmen.';

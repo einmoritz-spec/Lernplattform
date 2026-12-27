@@ -9,13 +9,15 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 - **Werkzeuge:** Vielleicht, Rückgängig, Tipp, Prüfen. Seltenes steht unter „Mehr“: Ausstreichen, Regeln, Drucken, Teilen, Von vorn, Lösung zeigen (erst nach Nachfrage).
 - **Tipp:** Der Knopf erscheint, sobald `js/tipps.js` geladen ist. `Tipps.naechster(fall, { an, x, v })` liefert `{ stufen: [{ text, leute, felder, raeume, weg, linien }], setzt, nimm }`, jede Stufe ein Gedanke. `setzt` und `nimm` gelten erst nach der letzten.
 - **Teilen:** Knopf oben rechts, am Handy unter „Mehr“, mit Link und QR-Code (`gemeinsam/teilen.js`), für alle Fälle oder nur den offenen. Der Spielstand geht nicht mit, geteilte Links haben keinen Pfeil zur Lernplattform.
-- **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung.
+- **Tipps:** Jeder Tipp erklärt den leichtesten nächsten Schritt vom eigenen Stand aus, bei jedem Tippen einen Gedanken weiter, das Feld steht erst am Ende da. Steht etwas Falsches im Plan, geht es zuerst darum.
+- **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung, auf Wunsch mit Tippkarten zum Ausschneiden (die Lösung steht dort auf dem Kopf).
 - **Einstiege:** Menü von Grundschule und Mathe, Suche der Grundschule.
 
 | Datei | Inhalt |
 |---|---|
 | `js/faelle.js` | alle Fälle, in der Reihenfolge der Übersicht |
 | `js/kern.js` | Regeln, Hinweisarten und ihre Sätze. Läuft auch in Node |
+| `js/tipps.js` | rechnet und erzählt die Tipps. Läuft auch in Node und im Arbeitsblatt-Editor |
 | `js/zeichnen.js` | Pläne, Möbel, Böden und das Gesuchte (`SACHE`) |
 | `js/leute.js` | die Figuren |
 | `js/app.js` | Übersicht, Spiel, Arbeitsblatt, Speicher (`krimi.v1`) |
@@ -29,5 +31,7 @@ Hinweise sind `[Art, Angabe …]`, der Satz entsteht daraus in `kern.js`, Text u
 Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buchstabe hat überall dieselbe Farbe. Greta fährt Rollstuhl, sie „steht“ nicht und sitzt nicht auf Stühlen.
 
 **Prüfen:** `node krimi/tools/faelle_test.js` rechnet jeden Fall nach (genau eine Lösung), `node krimi/tools/spiel_test.js` spielt alle im Browser auf fünf Bildschirmgrößen (Server im Repo-Ordner, Port 8765, einzelne Fälle mit `NUR=kuchen4,teddy`).
+
+**Tipps prüfen:** `node krimi/tools/tipps_test.js` erklärt jeden Fall vom leeren Plan und aus Zwischenständen und meldet jeden Schritt, der nur mit Raten ginge. Mit einer Kennung dahinter (`tipps_test.js teddy`) erscheint der ganze Lösungsweg mit dem Aufwand je Schritt. Tipps werden nie von Hand geschrieben. Eine neue Hinweisart in `kern.js` rechnet von selbst mit, wenn sie in `EINS` oder `ZWEI` steht. Arten in `ALLE` brauchen einen eigenen Schluss in `WENDE`, neue Arten in `ZWEI` am besten auch einen eigenen Satz (Fall `paar` in `gedanken`).
 
 Schriften: Grandstander (OFL, `fonts/`), Andika aus `grundschule/fonts/`.
