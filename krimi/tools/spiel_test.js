@@ -35,5 +35,14 @@ let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok
   for (const id of ['kuchen4', 'papagei', 'knochen9']) { await p.goto(WURZEL + '#' + id); await p.waitForFunction((t) => document.title.startsWith(t), FAELLE.find((f) => f.id == id).titel); await p.click('[data-t="blatt"]'); const pdf = await p.pdf({ preferCSSPageSize: true, printBackground: true, ...(ORDNER ? { path: `${ORDNER}/${id}.pdf` } : {}) }); pruefe(id + ': Druck ist genau eine Seite', (pdf.toString('latin1').match(/\/Type\s*\/Page\b/g) || []).length == 1); }
   await p.evaluate(() => localStorage.setItem('krimi.v1', '{"kuchen4":{"an":{"ada":"9,9","bruno":5},"x":"q","v":{"0,0":"<b>"}},"limo":null}')); await p.reload(); await p.goto(WURZEL + '#kuchen4'); pruefe('kaputter Speicher schadet nicht', await p.locator('.fall').count() == 1);
   await p.goto(WURZEL + '?von=grundschule'); pruefe('Pfeil zurück nur aus der Lernplattform', await p.getAttribute('#leiste a', 'href') == '../grundschule/');
+  for (const [art, breite, hoehe] of [['computer', 1280, 900], ['handy', 390, 844]]) {
+    const c = await b.newContext({ viewport: { width: breite, height: hoehe }, deviceScaleFactor: ORDNER ? 2 : 1 }), t = await c.newPage(); t.on('pageerror', (e) => pruefe('Skriptfehler ' + e.stack, false));
+    const adr = () => t.$eval('.lpt-url', (e) => e.title), bild = (n) => ORDNER && t.screenshot({ path: `${ORDNER}/${art}-${n}.png` });
+    await t.goto(WURZEL); await t.click('[data-teilen]'); await t.waitForSelector('.lpt-qr svg'); pruefe(art + ': Teilen der ganzen Seite mit QR-Code', await adr() == WURZEL); await bild('teilen-seite');
+    await t.goto(WURZEL + '#teddy'); await t.waitForSelector('.fall'); pruefe(art + ': Fallwechsel schließt den Dialog', !await t.locator('.lpt-ov').count());
+    await t.click('[data-teilen]'); await t.waitForSelector('.lpt-qr svg'); const u = await adr(); pruefe(art + ': im Fall ist dieser Fall gewählt', u == WURZEL + '#teddy'); await bild('teilen-fall');
+    await t.click('.lpt-wahl [data-w=""]'); await t.waitForFunction((w) => document.querySelector('.lpt-url').title == w, WURZEL); pruefe(art + ': umschalten auf alle Fälle', true);
+    const e = await (await b.newContext()).newPage(); await e.goto(u); await e.waitForSelector('.fall'); pruefe(art + ': geteilter Link öffnet den Fall, ohne Weg in die Lernplattform', await e.textContent('h1') == FAELLE.find((f) => f.id == 'teddy').titel && !await e.locator('a[href*="grundschule"],a[href*="mathe"]').count());
+  }
   await b.close(); console.log(fehler ? fehler + ' Fehler' : 'Alles in Ordnung'); process.exit(fehler ? 1 : 0);
 })();
