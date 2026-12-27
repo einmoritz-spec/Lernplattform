@@ -49,7 +49,7 @@ async function bilderVorbereiten(el) {
 }
 
 /* ---------- PDF ---------- */
-AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
+AB.exportPdf = async (doc, { svgs, dims, felder, W, H }) => {
   const d = i => dims?.[i] || [W, H];
   await lade(lib("gemeinsam/lib/jspdf.umd.min.js")); await lade(lib("gemeinsam/lib/svg2pdf.umd.min.js"));
   const { jsPDF } = window.jspdf;
@@ -75,7 +75,7 @@ AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
       if (seite) for (const t of el.querySelectorAll("text[stroke-width]")) { const f = mass(t) / seite; if (f && Math.abs(f - 1) > .01) t.setAttribute("stroke-width", +(t.getAttribute("stroke-width") * f).toFixed(3)); }
       const [w, h] = d(i);
       if (i) pdf.addPage([w, h], w > h ? "landscape" : "portrait");
-      await pdf.svg(el, { x: 0, y: 0, width: w, height: h });
+      for (const [x, y, b, t] of felder?.[i] || [[0, 0, w, h]]) await pdf.svg(el, { x, y, width: b, height: t });
     }
   } finally { box.remove(); }
   return pdf.output("blob");

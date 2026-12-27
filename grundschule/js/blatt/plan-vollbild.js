@@ -541,7 +541,7 @@ function sammelName(auftraege) {
 }
 /* je Auftrag (Blatt + Woche): das Blatt mit der Liste dieser Woche, alle hintereinander */
 function wochenSeiten(auftraege) {
-  const out = { svgs: [], dims: [] };
+  const out = { svgs: [], dims: [], felder: [] };
   auftraege.forEach(({ d, k }, n) => {
     const c = JSON.parse(JSON.stringify(d));
     for (const x of c.bs.filter(y => y.typ === "wochenplan")) {
@@ -551,7 +551,7 @@ function wochenSeiten(auftraege) {
       const [j, m, t] = k.split("-").map(Number); x.mo = k; x.woche = AB.planWoche.text(new Date(j, m - 1, t));
     }
     const L = AB.layout(c, { loes: false });
-    L.seiten.forEach(p => { out.svgs.push(AB.seiteSvg(L, p, c, { id: "w" + n + "s" + p.nr })); out.dims.push(AB.ausgabeMass(c.s, [p.W || L.W, p.H || L.H])); });
+    L.seiten.forEach(p => { out.svgs.push(AB.seiteSvg(L, p, c, { id: "w" + n + "s" + p.nr })); const g = AB.ausgabeBogen(c.s, [p.W || L.W, p.H || L.H]); out.dims.push(g.mass); out.felder.push(g.felder); });
     out.W ||= L.W; out.H ||= L.H;
   });
   return out;
