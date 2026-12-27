@@ -182,9 +182,18 @@ const HER = { grundschule: '../grundschule/', mathe: '../mathe/' }, frage = new 
 if (HER[frage]) try { sessionStorage.setItem('krimi.von', frage); history.replaceState(null, '', location.pathname + location.hash); } catch { }
 const von = (() => { try { return HER[sessionStorage.getItem('krimi.von')] || ''; } catch { return HER[frage] || ''; } })();
 const PFEIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const TEILEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="18" cy="5" r="2.500"/><circle cx="6" cy="12" r="2.500"/><circle cx="18" cy="19" r="2.500"/><path d="M8.200 10.800l7.600-4.400M8.200 13.200l7.600 4.400"/></g></svg>';
+const jetzt = () => FAELLE.find((x) => '#' + x.id == location.hash);
+// Außerhalb der eigenen Adresse (Windows-App, Datei) gilt die öffentliche
+const adresse = () => /^https?:$/.test(location.protocol) && /\/krimi\/(index\.html)?$/.test(location.pathname) ? location.origin + location.pathname.replace(/index\.html$/, '') : 'https://einmoritz-spec.github.io/Lernplattform/krimi/';
+function teile() {
+  const f = jetzt(), wahl = [{ id: '', titel: 'Alle Fälle', klein: 'Die ganze Seite' }]; if (f) wahl.unshift({ id: f.id, titel: 'Nur dieser Fall', klein: f.titel });
+  window.LernplattformTeilen?.werkzeug({ titel: 'Teilen', titelSenden: f ? 'Krimi-Rätsel: ' + f.titel : 'Krimi-Rätsel', akzent: 'var(--ink)', akzentText: 'var(--papier)', flaeche: '#efe6d3', wahl, start: f?.id, link: async (id) => adresse() + (id ? '#' + id : '') });
+}
+$('#leiste').addEventListener('click', (e) => { if (e.target.closest('[data-teilen]')) teile(); });
 function zeige() {
-  const f = FAELLE.find((x) => '#' + x.id == location.hash);
-  $('#leiste').innerHTML = f ? `<a href="#">${PFEIL}Alle Fälle</a>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '';
+  const f = jetzt(); window.LernplattformTeilen?.schliessen();
+  $('#leiste').innerHTML = (f ? `<a href="#">${PFEIL}Alle Fälle</a>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
   if ($('#druck').open) $('#druck').close();
   f ? spiele(f) : uebersicht(); scrollTo(0, 0);
 }
