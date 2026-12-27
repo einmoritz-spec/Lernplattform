@@ -3,7 +3,7 @@
 Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Reihe und jeder Spalte ist genau eine Figur oder das Gesuchte („?“). Wer am Ende allein mit dem Gesuchten in einem Raum ist, war es. Wo das Gesuchte lag, zeigt der Plan erst nach dem Lösen.
 
 - **Adressen:** `krimi/` Übersicht · `krimi/#kuchen4` ein bestimmter Fall · `krimi/?von=grundschule|mathe` aus der Lernplattform geöffnet, nur dann gibt es einen Pfeil zurück.
-- **Eintragen:** Feld antippen, dann wählen, wer dort war. Kleiner Buchstabe = vielleicht, ✗ = hier war niemand, ? = das Gesuchte. Die Hilfe, die Reihe und Spalte von selbst ausstreicht, ist von sich aus aus (`krimi.hilfe`).
+- **Eintragen:** Feld antippen, dann wählen, wer dort war. Kleiner Buchstabe = vielleicht („Vielleicht“ bleibt an, bis man es ausschaltet), ✗ = hier war niemand, ? = das Gesuchte. Die Hilfe, die Reihe und Spalte von selbst ausstreicht, ist von sich aus aus (`krimi.hilfe`).
 - **Zwei Ansichten** (`body.app` in `krimi.css`, Schalter `APP` in `app.js`): Am Handy und Tablet steht alles auf einem Bildschirm, die Seite selbst rollt nie. Von oben: Plan, Meldezeile, Hinweise (nur sie rollen, der Pfeil zieht sie groß), Figurenleiste, Werkzeuge ganz unten. Quer stehen Plan und Hinweise nebeneinander. Die Figurenleiste ist immer da: Mit angetipptem Feld trägt sie ein, ohne zeigt sie den Hinweis der Figur. Am Computer geht dieselbe Auswahl am Feld auf.
 - **Plan in zwei Schichten:** `.boden` (Räume und Möbel, nur einmal gezeichnet) und `.oben` (Figuren, Kreuze, Markierungen, nach jedem Tippen neu). So bleibt es am Handy flüssig.
 - **Werkzeuge:** Vielleicht, Rückgängig, Tipp, Prüfen. Seltenes steht unter „Mehr“: Ausstreichen, Regeln, Drucken, Teilen, Von vorn, Lösung zeigen (erst nach Nachfrage).

@@ -92,7 +92,7 @@ APP.addEventListener('change', () => nachMale?.());
 
 function spiele(f) {
   const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
-  const folgt = REIHE[REIHE.indexOf(f) + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
+  const folgt = REIHE[REIHE.indexOf(f) + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?', AN = 'Vielleicht ist an: Du notierst kleine Buchstaben.';
   const kannTipps = typeof Tipps != 'undefined';
   let offen = null, vielleicht = false, text = START, falsch = [], tipp = null, grund = null;
   const vorher = [];   // für „Rückgängig“
@@ -148,7 +148,7 @@ function spiele(f) {
   const ort = (k) => `<span class="wo">${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}:</span> `;
   const frage = (k) => { const s = wer(k); return ort(k) + (vielleicht ? 'Wer könnte hier sein?' : s ? `Tippe auf ${buch(s)}, um das Feld zu leeren.` : 'Wer war hier?'); };
   function oeffne(k) {
-    offen = k; tipp = null; falsch = []; if (!app()) vielleicht = !!z.v[k]; male();
+    offen = k; tipp = null; falsch = []; male();
     if (app()) { const l = q('.links'), a = q('.auf').offsetTop; if (l.scrollTop < a) l.scrollTo({ top: a, behavior: ruhig() }); return sage(frage(k)); }   // die Geschichte ist gelesen, ab jetzt zählen die Hinweise
     const r = q(`[data-f="${k}"]`).getBoundingClientRect(), box = q('.feldbox').getBoundingClientRect(), b = wahl.offsetWidth, h = wahl.offsetHeight, unten = r.bottom + 10 + h <= innerHeight || r.top - 10 - h < 0;
     wahl.style.left = Math.max(0, Math.min(box.width - b, r.left + r.width / 2 - box.left - b / 2)) + 'px'; wahl.style.top = (unten ? r.bottom - box.top + 10 : r.top - box.top - 10 - h) + 'px';
@@ -175,7 +175,7 @@ function spiele(f) {
     const s = wer(k);
     if (vielleicht && o != 'leer' && o != 'x') {
       const b = bu(o), t = z.v[k] || ''; merke(); weg(k); const neu = t.includes(b) ? t.replace(b, '') : [...t + b].sort((a, c) => (a == '?') - (c == '?') || (a < c ? -1 : 1)).join(''); if (neu) z.v[k] = neu;
-      sichere(); text = app() ? frage(k) : START; male(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
+      sichere(); text = app() ? frage(k) : AN; male(); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return;
     }
     const u = o != 'leer' && o != 'x' && o != s && P.find((q) => q != o && q != s && z.an[q] && trifft(z.an[q], k));
     if (u) { fuelle(`In dieser ${z.an[u].split(',')[1] == k.split(',')[1] ? 'Reihe' : 'Spalte'} ist schon ${buch(u)}.`); wahl.querySelector(`[data-o="${o}"]`).focus({ preventScroll: true }); return; }
@@ -197,7 +197,7 @@ function spiele(f) {
   }
 
   const TUN = {
-    vielleicht() { vielleicht = !vielleicht; if (offen) text = frage(offen); else text = vielleicht ? 'Vielleicht ist an: Du notierst kleine Buchstaben.' : START; },
+    vielleicht() { vielleicht = !vielleicht; if (offen) text = frage(offen); else text = vielleicht ? AN : START; },
     zurueck() { if (vorher.length) [z.an, z.x, z.v] = JSON.parse(vorher.pop()); text = START; },
     tipp() { const t = Tipps.naechster(f, z); if (t?.stufen?.length) tipp = { t, i: 0 }; else text = 'Hier gibt es gerade keinen Tipp.'; },
     pruefen() { const l = P.filter((o) => z.an[o]); falsch = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : falsch.length ? `Noch nicht richtig: ${falsch.map(buch).join(' ')}` : 'Bis hier stimmt alles.'; },
@@ -218,7 +218,7 @@ function spiele(f) {
     if (feld) { const gleich = offen == feld; schliesse(); if (zu(feld)) { if (tipp || falsch.length) { tipp = null; falsch = []; male(); } sage(`Hier ist kein Platz: ${zu(feld)}.`); } else if (!gleich) oeffne(feld); return; }
     if (t) tu(t.dataset.t); else if (!e.target.closest('.links,.tipp')) schliesse(); else if (!app()) schliesse();
   });
-  wurzel.addEventListener('change', (e) => { if ('v' in e.target.dataset) { vielleicht = e.target.checked; fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); } });
+  wurzel.addEventListener('change', (e) => { if ('v' in e.target.dataset) { vielleicht = e.target.checked; q('[data-t="vielleicht"]').setAttribute('aria-pressed', vielleicht); text = vielleicht ? AN : START; sage(); fuelle(); $('[data-v]', wahl).focus({ preventScroll: true }); } });
   wurzel.addEventListener('keydown', (e) => {
     if (e.key == 'Escape' && wurzel.classList.contains('liest')) return lies(false); if (e.key == 'Escape' && tipp) return tippe('zu'); if (e.key == 'Escape' && offen) { schliesse(true); return; }
     const k = e.target.dataset?.f; if (!k) return;
