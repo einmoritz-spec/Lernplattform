@@ -37,16 +37,20 @@ const INFO_ECHT = `<p><strong>Anders als in echt:</strong> Sonne, Erde und Abst�
 <p class="em-klein"><strong>Für Lehrkräfte:</strong> Vorbild ist der Sturm vom 15. bis 17. März 2015. Die Form des Magnetfelds ist gerechnet. Die Teilchen des Polarlichts kommen großteils aus dem Schweif, nicht direkt von der Sonne.</p>
 <p class="em-klein"><strong>Quellen:</strong> <a href="https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/sonne/der-sonnenwind" target="_blank" rel="noopener">DLR_next, Der Sonnenwind</a>; <a href="https://www.swpc.noaa.gov/content/aurora-tutorial" target="_blank" rel="noopener">NOAA, Aurora Tutorial</a>; <a href="https://science.nasa.gov/heliophysics/focus-areas/magnetic-reconnection/" target="_blank" rel="noopener">NASA, Magnetic Reconnection</a>; <a href="https://www.dlr.de/de/forschung-und-transfer/themen/weltraumwetter/polarlichter-die-besonderheit-der-polregionen" target="_blank" rel="noopener">DLR, Polarlichter</a>; Sturm: <a href="https://doi.org/10.1186/s40623-016-0525-y" target="_blank" rel="noopener">Wu u. a. 2016</a>, <a href="https://www.spektrum.de/news/polarlichter-ueber-deutschland/1338108" target="_blank" rel="noopener">Spektrum 2015</a>; Ring: <a href="https://doi.org/10.1051/swsc/2011003" target="_blank" rel="noopener">Sigernes u. a. 2011</a>; Magnetpol: <a href="https://doi.org/10.1186/s40623-025-02360-0" target="_blank" rel="noopener">IGRF-14</a>. Feldlinien nach Tsyganenko (1996). Bilder: NASA Earth Observatory (Erde), NASA, SDO und STEREO (Sonne), NASA’s Scientific Visualization Studio (Sterne).</p>`;
 
+/* Der Sonnensturm liegt fertig gerechnet als Film bei (tools/modell_magnetfeld_film.js), quer und hoch: So läuft er auch auf schwachen Geräten flüssig.
+   Maße, für die gerechnet wurde: Breite, Höhe, Platz für die Leisten oben und unten */
+const RAHMEN = { quer: { w: 1280, h: 720, o: 66, u: 96 }, hoch: { w: 480, h: 900, o: 66, u: 96 } };
+
 /* stand, beiRege, beiRuhe, lage, foto, halt: siehe js/modelle.js. Teilchen und Polarlicht bewegen sich auch, wenn der Ablauf steht; halt() hält alles an, bis wieder jemand das Modell bedient. */
 export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null, zurueck = null, tempo = false } = {}) {
   const el = document.createElement("div"); el.className = "em mg";
-  el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell vom Magnetfeld der Erde"></canvas><div class="em-schilder" aria-hidden="true"></div>
+  el.innerHTML = `<canvas tabindex="0" role="img" aria-label="Drehbares Modell vom Magnetfeld der Erde"></canvas><video class="mg-film" muted playsinline preload="auto" aria-hidden="true"></video><div class="em-schilder" aria-hidden="true"></div>
     <div class="em-oben">${zurueck ? `<div class="em-ansicht" role="group" aria-label="Ansicht"><button data-z="sonne">Sonne</button><button data-z="erde">Erde</button><button data-z="mond">Mond</button><button data-z="alle">Zusammen</button><button aria-pressed="true">Magnetfeld</button></div>` : ""}
       <div class="em-ansicht${zurueck ? " em-modus" : ""}" role="group" aria-label="Was willst du sehen?"><button data-a="wind">Sonnenwind</button><button data-a="sturm">Sonnensturm</button><button data-a="licht">Polarlicht</button></div></div>
     <div class="em-unten"><div class="em-wert" aria-live="off"></div><div class="em-zeit" aria-live="off"><span></span></div>
       <div class="em-regler"><button class="em-lauf"></button><input type="range" min="0" max="1" step="0.001"></div><div class="em-schalter"></div></div>
     <button class="em-i" aria-label="Erklärung und Quellen" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg></button>
-    <div class="em-info" hidden></div><div class="em-lade">Das Modell wird geladen …</div>`;
+    <div class="em-info" hidden></div><button class="mg-start" aria-label="Sonnensturm abspielen" hidden></button><div class="em-lade">Das Modell wird geladen …</div>`;
   feld.append(el);
   const $ = s => el.querySelector(s), lw = $("canvas"), lade = $(".em-lade"), regler = $("input"), info = $(".em-info");
   let R; try { R = new T.WebGLRenderer({ canvas: lw, antialias: false, powerPreference: "high-performance" }); }
@@ -178,6 +182,25 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
     himmelU.kraft.value = Z.ansicht === "licht" ? 1 : misch(.4, 1, weich(8, 3, p.length())); sternU.kraft.value = .9; fern.position.copy(p).addScaledVector(sonne, 900); fern.scale.setScalar(210);
     v1.copy(herd).multiplyScalar(S.SONNE_R * O).add(ball.position); const q = v2.copy(p).sub(ball.position).normalize(), x = new T.Vector3(0, 1, 0).cross(q).normalize(), y = new T.Vector3().crossVectors(q, x), h = v1.sub(ball.position).divideScalar(S.SONNE_R * O); koronaU.herd.value.set(h.dot(x), h.dot(y)); if (h.dot(q) < -.1) koronaU.blitz.value *= .25;
   }
+  /* ---------- Film ---------- */
+  const v = $(".mg-film"), start = $(".mg-start"), abb = { x: 0, y: 0, s: 1 }; let filmArt = "", filmDa = false, filmKaputt = false, filmAn = false, filmUrl = "", filmSeit = 0;
+  v.muted = true; v.onerror = () => { if (filmUrl) { filmKaputt = true; filmDa = false; wach(); } }; v.onseeked = v.onended = () => wach();
+  /* rechnet fn so, als wäre das Feld so groß wie der Film */
+  function imRahmen(art, fn) { const alt = [W, H, rand.o, rand.u], r = RAHMEN[art]; [W, H, rand.o, rand.u] = [r.w, r.h, r.o, r.u]; try { return fn(); } finally { [W, H, rand.o, rand.u] = alt; } }
+  async function filmHolen() {
+    const art = hoch() ? "hoch" : "quer"; if (filmArt === art || filmKaputt) return; filmArt = art; filmDa = false; filmSeit = performance.now();   // kommt er acht Sekunden lang nicht an, rechnet solange das Modell selbst
+    try { const r = await fetch(`${HIER}sturm-${art}.webm`); if (!r.ok) throw Error("Film " + r.status); const b = await r.blob(); if (tot || filmArt !== art) return; const neu = URL.createObjectURL(b); v.onloadeddata = () => { filmDa = true; wach(); }; if (filmUrl) URL.revokeObjectURL(filmUrl); filmUrl = neu; v.src = neu; v.load(); }
+    catch (e) { console.warn(e); if (filmArt === art) { filmKaputt = true; wach(); } }
+  }
+  /* Film zeigen, solange niemand gedreht oder gezoomt hat; sonst rechnet das Modell selbst */
+  const filmSoll = () => Z.ansicht === "sturm" && filmDa && !flug && !B.az && !B.ho && B.ab === 1, wartetAufFilm = () => performance.now() - filmSeit < 8000 && Z.ansicht === "sturm" && !filmDa && !filmKaputt && !B.az && !B.ho && B.ab === 1;
+  function filmTakt() {
+    if (Z.laeuft) { if (v.ended && Z.film > .99) { Z.film = 1; Z.laeuft = false; } else if (v.paused) { if (Math.abs(v.currentTime - Z.film * FILM) > .05) v.currentTime = Z.film * FILM; v.play().catch(e => { if (e.name !== "AbortError") { Z.laeuft = false; werte(); } }); } else if (!v.seeking) Z.film = Math.min(v.currentTime / FILM, 1); }
+    else { if (!v.paused) v.pause(); if (!v.seeking && Math.abs(v.currentTime - Z.film * FILM) > .05) v.currentTime = Math.min(Z.film * FILM, v.duration - .02); }
+    const r = RAHMEN[filmArt], s = Math.min(Math.max(W / r.w, H / r.h), Math.min(W / r.w, H / r.h) * 1.3); Object.assign(abb, { s, x: (W - r.w * s) / 2, y: (H - r.h * s) / 2 });
+    Object.assign(v.style, { left: abb.x + "px", top: abb.y + "px", width: r.w * s + "px", height: r.h * s + "px" }); v.classList.toggle("seiten", abb.x > 1); v.classList.toggle("oben", abb.y > 1);
+    imRahmen(filmArt, () => { stelle(); blick(0); schilderSetzen(); });
+  }
   const hand = new Map(), schwung = { x: 0, y: 0 }; let spreiz = 0, tipp = 0, bewegt = 0;
   const weite = () => { const [a, b] = [...hand.values()]; return Math.hypot(a.x - b.x, a.y - b.y); }, zoome = f => { B.ab = klemm(B.ab * f, Z.ansicht === "licht" ? .35 : .15, Z.ansicht === "licht" ? 4 : 1.6); wach(); };
   const drehe = (x, y) => { const m = Z.ansicht === "licht" ? .16 : .27; B.az -= x * m; B.ho = klemm(B.ho + y * m, -170, 170); const g = Z.ansicht === "licht" ? [26, 3, 88] : [jetztHo(), -25, 65]; B.ho = klemm(B.ho, g[1] - g[0], g[2] - g[0]); wach(); };
@@ -200,7 +223,7 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   function schilderSetzen() {
     schilderBauen(); for (const { s, wo, ort: o, breit } of schilder) {
       if (o) v1.copy(o).applyMatrix4(dreht.matrixWorld); else v1.set(...wo()); let a = !o ? 1 : klemm((v2.copy(kam.position).sub(v1).normalize().dot(v1) - .08) * 8, 0, 1); if (!o && (flug || kam.position.length() < 4.5)) a = 0;
-      v1.project(kam); if (v1.z > 1 || Math.abs(v1.x) > 1.05 || Math.abs(v1.y) > .9) a = 0; s.style.opacity = a; if (!a) continue; const b = o ? 6 : breit / 2 + 6; if (o) s.classList.toggle("links", (v1.x + 1) / 2 * W + breit + 20 > W); s.style.transform = `translate(${klemm((v1.x + 1) / 2 * W, b, W - b).toFixed(1)}px,${((1 - v1.y) / 2 * H).toFixed(1)}px)`;
+      v1.project(kam); if (v1.z > 1 || Math.abs(v1.x) > 1.05 || Math.abs(v1.y) > .9) a = 0; s.style.opacity = a; if (!a) continue; const b = o ? 6 : breit / 2 + 6; if (o) s.classList.toggle("links", (v1.x + 1) / 2 * W + breit + 20 > W); const { x: ax, y: ay, s: as } = filmAn ? abb : { x: 0, y: 0, s: 1 }; s.style.transform = `translate(${klemm((v1.x + 1) / 2 * W * as + ax, b, el.clientWidth - b).toFixed(1)}px,${((1 - v1.y) / 2 * H * as + ay).toFixed(1)}px)`;
     }
   }
 
@@ -210,20 +233,20 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   function werte() {
     const a = Z.ansicht, t = T_(), z1 = $(".em-zeit span");
     regler.value = a === "wind" ? Z.wind : a === "sturm" ? Z.film : (Z.nacht - NACHT[0]) / (NACHT[1] - NACHT[0]); regler.setAttribute("aria-label", { wind: "Stärke des Sonnenwinds", sturm: "Ablauf des Sonnensturms", licht: "Uhrzeit in der Nacht" }[a]);
-    const wert = a === "wind" ? (Z.wind < .25 ? "Das Magnetfeld lenkt den Sonnenwind um die Erde" : Z.wind < .6 ? "Starker Sonnenwind drückt das Magnetfeld zusammen" : "Sonnensturm: Das Magnetfeld wird stark verformt") : a === "sturm" ? S.SATZ(t) : (Z.sued ? "Südlicht" : "Nordlicht") + ", vom Weltall aus gesehen"; setzt($(".em-wert"), wert);
+    const wert = a === "wind" ? (Z.wind < .25 ? "Das Magnetfeld lenkt den Sonnenwind um die Erde" : Z.wind < .6 ? "Starker Sonnenwind drückt das Magnetfeld zusammen" : "Sonnensturm: Das Magnetfeld wird stark verformt") : a === "sturm" ? (Z.laeuft && bereit && wartetAufFilm() ? "Der Film wird geladen …" : S.SATZ(t)) : (Z.sued ? "Südlicht" : "Nordlicht") + ", vom Weltall aus gesehen"; setzt($(".em-wert"), wert);
     setzt(z1, a === "licht" ? S.uhr(t) : ""); $(".em-zeit").hidden = a !== "licht"; regler.setAttribute("aria-valuetext", a === "wind" ? wert : wert + ", " + S.uhr(t));
-    const k = $(".em-lauf"), n = a === "wind" ? "Erde drehen" : "Abspielen"; if (k.dataset.l !== String(Z.laeuft)) { k.dataset.l = Z.laeuft; k.innerHTML = Z.laeuft ? HALT : SPIEL; } k.setAttribute("aria-label", Z.laeuft ? "Anhalten" : n);
+    const k = $(".em-lauf"), n = a === "wind" ? "Erde drehen" : "Abspielen"; if (k.dataset.l !== String(Z.laeuft)) { k.dataset.l = Z.laeuft; k.innerHTML = Z.laeuft ? HALT : SPIEL; } k.setAttribute("aria-label", Z.laeuft ? "Anhalten" : n); start.hidden = !(a === "sturm" && !Z.laeuft && bereit && (Z.film < .001 || Z.film > .999));
   }
   function leiste() {
     const a = Z.ansicht, kn = (k, t, an) => `<button data-s="${k}" aria-pressed="${!!an}">${t}</button>`; el.querySelectorAll("[data-a]").forEach(b => b.setAttribute("aria-pressed", b.dataset.a === a));
     $(".em-schalter").innerHTML = (a === "licht" ? kn("sued", "Südpol", Z.sued) + kn("linien", "Feldlinien", Z.linien) : "") + kn("namen", "Namen", Z.namen) + `<button class="mg-gerade" data-s="gerade">Zurücksetzen</button>`;
     info.innerHTML = INFO[a] + INFO_ECHT; werte(); messeRand();
   }
-  const lauf = () => { fest = false; Z.laeuft = !Z.laeuft; if (Z.laeuft && Z.ansicht === "sturm" && Z.film >= .999) Z.film = 0; werte(); wach(); };
-  $(".em-lauf").onclick = lauf;
+  const lauf = () => { fest = false; Z.laeuft = !Z.laeuft; if (Z.laeuft && Z.ansicht === "sturm") { if (Z.film >= .999) Z.film = 0; if (!filmKaputt) { Object.assign(B, { az: 0, ho: 0, ab: 1 }); flug = null; schwung.x = schwung.y = 0; } } werte(); wach(); };
+  start.innerHTML = SPIEL; $(".em-lauf").onclick = start.onclick = lauf;
   regler.oninput = () => { fest = false; const v = +regler.value; if (Z.ansicht === "wind") Z.wind = v; else { Z.laeuft = false; if (Z.ansicht === "sturm") Z.film = v; else Z.nacht = misch(...NACHT, v); } werte(); wach(); };
   $(".em-oben").onclick = e => { const b = e.target.closest("button"); if (!b) return; if (b.dataset.z) zurueck(b.dataset.z); else if (b.dataset.a) zeige(b.dataset.a); };
-  function zeige(a) { fest = false; const alt = Z.ansicht; Z.ansicht = a; if (a === "sturm") Z.film = 0; Z.laeuft = !ruhig; leiste(); gerade(); if (alt === "sturm" || a === "sturm") flug = null; }
+  function zeige(a) { fest = false; const alt = Z.ansicht; Z.ansicht = a; if (a === "sturm") Z.film = 0; Z.laeuft = !ruhig && a !== "sturm"; /* Der Sturm wartet auf den Abspielknopf: Liefe er schon, hielte ein Tipp darauf ihn an */ leiste(); gerade(); if (alt === "sturm" || a === "sturm") flug = null; }
   $(".em-schalter").onclick = e => { const k = e.target.closest("[data-s]")?.dataset.s; if (!k) return; fest = false; if (k === "gerade") return gerade(); Z[k] = !Z[k]; leiste(); $(`[data-s="${k}"]`)?.focus({ preventScroll: true }); if (k === "sued") gerade(); wach(); };
   const infoZeigen = an => { info.hidden = !an; $(".em-i").setAttribute("aria-expanded", an); };
   $(".em-i").onclick = () => infoZeigen(info.hidden); el.addEventListener("keydown", e => { if (e.key === "Escape") infoZeigen(false); });
@@ -280,15 +303,16 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   function takt(t) {
     id = 0; if (tot) return; const dt = vorher ? Math.min((t - vorher) / 1000, .1) : 0, ms = vorher ? t - vorher : 0; vorher = t;
     if (ms && ms < 3000) { glatt = misch(glatt, ms, .15); if (++seitWechsel > 12) regeln(); }
-    if (Z.laeuft) { if (Z.ansicht === "wind") Z.uhr += dt * .5; else if (Z.ansicht === "sturm") { Z.film = Math.min(Z.film + dt / FILM, 1); if (Z.film === 1) Z.laeuft = false; } else { Z.nacht += dt * .08; if (Z.nacht >= NACHT[1]) { Z.nacht = NACHT[1]; Z.laeuft = false; } } werte(); }
+    if (Z.laeuft) { if (Z.ansicht === "wind") Z.uhr += dt * .5; else if (Z.ansicht === "sturm") { if (!wartetAufFilm() && !filmSoll()) Z.film = Math.min(Z.film + dt / FILM, 1); if (Z.film === 1) Z.laeuft = false; } else { Z.nacht += dt * .08; if (Z.nacht >= NACHT[1]) { Z.nacht = NACHT[1]; Z.laeuft = false; } } werte(); }
     if (!hand.size && Math.hypot(schwung.x, schwung.y) > .012) { drehe(schwung.x * ms, schwung.y * ms); const b = Math.exp(-ms / 420); schwung.x *= b; schwung.y *= b; }
-    if (bereit) male(dt); if (tempo) messen(); if ((melden(t) || (!ruhig && !fest) || hand.size) && !document.hidden && !still) id = requestAnimationFrame(takt);
+    if (bereit) filmHolen(); const soll = bereit && filmSoll(); if (filmAn && !soll && Z.laeuft) { Z.laeuft = false; werte(); } if (!soll && !v.paused) v.pause();
+    if (soll) { filmAn = true; filmTakt(); werte(); } else { filmAn = false; if (bereit) male(dt); } el.classList.toggle("film", soll); if (tempo) messen(); if ((melden(t) || (!ruhig && !fest && !filmAn) || hand.size) && !document.hidden && !still) id = requestAnimationFrame(takt);
   }
   function messen() { if (!mess) { mess = document.createElement("div"); mess.className = "em-tempo"; el.append(mess); } mess.textContent = `${Math.round(1000 / glatt)} Bilder/s\nAuflösung ${lw.width}×${lw.height} (${Math.round(dichte / voll * 100)} %)`; }
   const messeRand = () => { rand.o = $(".em-oben").offsetHeight - 16; rand.u = $(".em-unten").offsetHeight - 20; };
   const ro = new ResizeObserver(() => { W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); const alt = voll; voll = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt((mobil ? .8e6 : 1.3e6) / (W * H))); dichte = dichte === alt ? voll : Math.min(dichte, voll); fertigGeregelt = false; vorherMs = 0; messeRand(); wach(); }); ro.observe(el);
-  const io = new IntersectionObserver(e => { still = !e[0].isIntersecting; wach(); }); io.observe(el);
-  const sicht = () => wach(); document.addEventListener("visibilitychange", sicht);
+  const io = new IntersectionObserver(e => { still = !e[0].isIntersecting; if (still) v.pause(); wach(); }); io.observe(el);
+  const sicht = () => { if (document.hidden) v.pause(); wach(); }; document.addEventListener("visibilitychange", sicht);
 
   /* ---------- Dateien: alle vor dem ersten Bild, denn jedes Nachladen hält den Film an ---------- */
   const texturen = new Set(), fein = "2k", tagFein = schwach || mobil ? "2k" : "4k";
@@ -312,13 +336,13 @@ export function magnetfeld(feld, { stand = null, beiRege = null, beiRuhe = null,
   function aufwaermen() { stelle(); blick(0); const an = szene.children.map(x => x.visible); szene.children.forEach(x => { x.visible = true; }); const k = lichtU.kraft.value; male2(musterM, zMuster); R.setRenderTarget(zSchein[3]); R.render(szene, kam); male2(wolkeM, zSchein[3]); male2(lichtM, zSchein[3]); szene.children.forEach((x, i) => { x.visible = an[i]; }); lichtU.kraft.value = k; }
   const fertig = (async () => {
     try { await Promise.all([linienHolen(), sterneHolen(), bild(HIER + "milchstrasse.webp", himmelU.bild, 1), ...LISTE.map(([n, z, f, s]) => bild(`${BILDER}${n}-${s}.webp`, z, f))]); } catch (e) { if (tot) return false; console.error(e); lade.textContent = "Die Daten für das Modell konnten nicht geladen werden."; return false; }
-    if (tot) return false; aufwaermen(); eichen(); lade.hidden = true; bereit = true; el.dataset.stand = "fein"; wach(); return true;
+    if (tot) return false; aufwaermen(); eichen(); lade.hidden = true; bereit = true; el.dataset.stand = "fein"; filmHolen(); werte(); wach(); return true;
   })();
   W = Math.max(1, el.clientWidth); H = Math.max(1, el.clientHeight); leiste(); if (stand) wieder(stand); else Z.laeuft = !ruhig; werte();
 
-  return { el, Z, fertig, male, lage, wieder, foto, zeige, halt: () => { Z.laeuft = false; fest = true; schwung.x = schwung.y = 0; werte(); }, setze: (o, b) => { Object.assign(Z, o); if (b) Object.assign(B, b); flug = null; leiste(); wach(); }, bilder: () => bilder, fein: () => { dichte = voll; fertigGeregelt = true; }, steh: an => { still = an; if (an) { cancelAnimationFrame(id); id = 0; } else wach(); },
+  return { el, Z, fertig, male, lage, wieder, foto, zeige, film: () => ({ an: filmAn, da: filmDa, kaputt: filmKaputt, art: filmArt }), filmbild: (art, f, t, d) => { Object.assign(Z, { ansicht: "sturm", film: f, laeuft: false }); Object.assign(B, { az: 0, ho: 0, ab: 1 }); flug = null; dichte = d; imRahmen(art, () => { zeit.value = regenU.uhr.value = t; windU.uhr.value = t * 5; male(0); }); return lw; }, halt: () => { Z.laeuft = false; v.pause(); fest = true; schwung.x = schwung.y = 0; werte(); }, setze: (o, b) => { Object.assign(Z, o); if (b) Object.assign(B, b); flug = null; leiste(); wach(); }, bilder: () => bilder, fein: () => { dichte = voll; fertigGeregelt = true; }, steh: an => { still = an; if (an) { cancelAnimationFrame(id); id = 0; } else wach(); },
     uhr: t => { zeit.value = t; regenU.uhr.value = t; windU.uhr.value = t * 5; }, pruefe: () => { stelle(); return { pol: pol.toArray(), tilt: linienU.tilt.value, s: linienU.s.value, ort: (a, b) => ort(a, b).applyMatrix4(dreht.matrixWorld).toArray(), mittag: mittag.toArray(), abend: abend.toArray(), kam: kam.position.toArray(), hdr }; },
-    weg() { tot = true; cancelAnimationFrame(id); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", sicht); texturen.forEach(t => t.dispose()); dinge.forEach(d => d.dispose()); [zSzene, zLicht, zMuster, ...zSchein, ...zHoch].forEach(z => z.dispose()); kugel.dispose(); leer.dispose(); schwarz.dispose(); R.dispose(); R.forceContextLoss(); el.remove(); } };
+    weg() { tot = true; cancelAnimationFrame(id); ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", sicht); v.onerror = v.onseeked = v.onended = v.onloadeddata = null; v.pause(); v.removeAttribute("src"); v.load(); if (filmUrl) URL.revokeObjectURL(filmUrl); texturen.forEach(t => t.dispose()); dinge.forEach(d => d.dispose()); [zSzene, zLicht, zMuster, ...zSchein, ...zHoch].forEach(z => z.dispose()); kugel.dispose(); leer.dispose(); schwarz.dispose(); R.dispose(); R.forceContextLoss(); el.remove(); } };
 }
 /* three-klein kennt nur Matrix4; für 3×3 genügt, was three beim Hochladen liest */
 function Matrix3() { this.isMatrix3 = true; this.elements = [1, 0, 0, 0, 1, 0, 0, 0, 1]; this.set = (a, b, c, d, e, f, g, h, i) => { this.elements = [a, d, g, b, e, h, c, f, i]; return this; }; }
