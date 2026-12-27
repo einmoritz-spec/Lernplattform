@@ -762,7 +762,7 @@ const FAELLE = [
   loesung: {alma:[4,0],bo:[5,3],cleo:[0,2],dilan:[3,1],elif:[1,4],'?':[2,5]} },
  { id: 'traktor', titel: 'Wer hat den Traktorschlüssel?', stufe: 2, fein: 3, art: 'Bauernhof', welt: 'baumhaus',
   ein: 'Der Traktor steht still, und der Bauer sucht in allen Taschen.',
-  ding: 'schluessel', der: 'Der Traktorschlüssel', dem: 'dem Traktorschlüssel', tat: 'hat ihn', taeter: 'alma', spruch: 'Ich wollte nur einmal um den Hof fahren.',
+  ding: 'schluessel', der: 'Der Schlüssel', dem: 'dem Schlüssel', tat: 'hat ihn', taeter: 'alma', spruch: 'Ich wollte nur einmal um den Hof fahren.',
   karte: ['DDBBCC','DDBBCC','EEBCCC','EEBBCC','EEAAAA','EEAAAA'],
   raeume: {D:{name:'Gemüsegarten',in:'im Gemüsegarten',boden:'gras',ton:'#6b7f3a',aussen:1},B:{name:'Weide',in:'auf der Weide',boden:'gras',ton:'#4f8c4a',aussen:1},C:{name:'Hof',in:'auf dem Hof',boden:'hof',ton:'#7f8a78',aussen:1},E:{name:'Bauernküche',in:'in der Bauernküche',boden:'kacheln',ton:'#e8a24e',tapete:'#ffb59e'},A:{name:'Stall',in:'im Stall',boden:'dielen',ton:'#b5652f',tapete:'#d9a878'}},
   tueren: [[2,2,'r'],[1,1,'r'],[1,1,'u'],[3,3,'u']],

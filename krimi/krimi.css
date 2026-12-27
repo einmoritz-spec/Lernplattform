@@ -91,6 +91,8 @@ body:not(.app) .knoepfe [aria-pressed=true]{background:#ffd866;color:var(--ink)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @page{size:A4 landscape;margin:0}
 @media print{body,.app{display:block;height:auto;overflow:visible;background:#fff;min-height:0}#leiste,#haupt,.dk,.dw{display:none!important}#druck{position:static;width:297mm;max-height:none;padding:0;margin:0;background:none;border-radius:0;overflow:visible}#druck::backdrop{display:none}.blatt{width:297mm;height:209.5mm;aspect-ratio:auto}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* Arbeitsblatt bei 5 × 5 und 6 × 6 mit langen Hinweisen: breite Karten, größere Schrift */
+.luft .ka{grid-template-columns:8cqw 1fr}.luft .ka strong{font-size:2.05cqw}.luft .ka>span{font-size:1.64cqw;line-height:1.25}
 /* Übersicht nach Stufen */
 .stufen{position:sticky;top:0;z-index:3;display:flex;gap:10px;margin:22px calc(50% - 50vw) 0;padding:10px max(18px,calc((100vw - 1220px)/2),env(safe-area-inset-left));background:var(--grund,#ecdcb6)}
 .stufen button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:62px;padding:8px 4px;border:3px solid var(--ink);border-radius:12px;background:var(--papier);font:800 19px/1.05 Grandstander,Andika,sans-serif}.stufen [aria-pressed=true]{background:var(--ink);color:var(--papier)}

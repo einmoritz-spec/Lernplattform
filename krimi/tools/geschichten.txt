@@ -46,7 +46,7 @@ apfelkuchen | hof | 4 | 1 | 1 | kuchen | caruso | | Wer hat den Hofkuchen probie
 klappern | hof | 5 | 1 | 3 | geschenk | ada | | Wer hat das Geschenk geschüttelt? | Das Geschenk für den Bauern klappert plötzlich. | Das Geschenk | dem Geschenk | hat es geschüttelt | Ich wollte nur raten. Es klang nach Tasse.
 kuhglocke | hof | 5 | 2 | 2 | glocke | bruno | | Wer hat die Kuhglocke geläutet? | Alle Kühe stehen schon am Tor. Dabei ist es erst Mittag. | Die Kuhglocke | der Kuhglocke | hat sie geläutet | Ich wollte nur höflich grüßen.
 rezeptbuch | hof | 6 | 2 | 1 | buch | elif | | Wer hat das Rezeptbuch? | Die Suppe schmeckt nach Vanille. Da fehlt wohl das Rezeptbuch. | Das Rezeptbuch | dem Rezeptbuch | hat es | Ich brauchte nur die Seite mit den Keksen.
-traktor | hof | 6 | 2 | 3 | schluessel | alma | | Wer hat den Traktorschlüssel? | Der Traktor steht still, und der Bauer sucht in allen Taschen. | Der Traktorschlüssel | dem Traktorschlüssel | hat ihn | Ich wollte nur einmal um den Hof fahren.
+traktor | hof | 6 | 2 | 3 | schluessel | alma | | Wer hat den Traktorschlüssel? | Der Traktor steht still, und der Bauer sucht in allen Taschen. | Der Schlüssel | dem Schlüssel | hat ihn | Ich wollte nur einmal um den Hof fahren.
 kuerbis | hof | 7 | 2 | 2 | pokal | birte | | Wer hat den Kürbispokal? | Der größte Kürbis hat gewonnen. Nur der Pokal ist nicht zu finden. | Der Pokal | dem Pokal | hat ihn | Die Katze brauchte einen Wassernapf.
 # Orte aus den Vorratsdateien: Titel und Geschichte stehen beim Gegenstand in js/vorrat-*.js
 sandeimer | spielplatz | 4 | 1 | 1 | sandeimer | bela

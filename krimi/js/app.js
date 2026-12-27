@@ -267,7 +267,9 @@ function mehr(f, { tu, streicht: stelle }) {
 /* ---------- Arbeitsblatt, A4 quer ---------- */
 function blatt(f, { sw, loesung } = {}) {
   const n = f.karte.length, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
-  return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
+  // Lange Hinweise oder lange Wörter: Bild links, Text rechts, in zwei Spalten wie bei großen Plänen
+  const lang = [...f.personen.map((p) => hinweisText(f, p)), regel(f), f.der].some((h) => h.replace(/<.?b>/g, '').length > 72 || /[^\s<>]{14}/.test(h.replace(/<.?b>/g, '')));
+  return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n > 4 && lang ? ' viel luft' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
   <div class="re"><div class="pl">${Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false })}</div><div class="un"><div class="no">${Krimi.notiz(f, { sw, t })}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
 }
 function drucke(f) {
