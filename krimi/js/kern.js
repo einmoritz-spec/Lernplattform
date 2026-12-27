@@ -69,7 +69,7 @@ function satz(f, wer, h, namen) {
     case 'nichtin': return `${wer} war ${b('nicht ' + r[a].in)}.`;
     case 'in2': return `${wer} war ${b(r[a].in)} oder ${b(r[c].in)}.`;
     case 'auf': return `${wer} ${d[0]} ${d[1]} ${b(d[2])}.`;
-    case 'ganzlinks': return `${wer} ${d[0]} ${b('ganz links')} ${f.dinge.filter((q) => art(q[0]) == a).length > 1 ? d[1] : d[1].replace('einem', 'dem').replace('einer', 'der')} ${b(d[2])}.`;
+    case 'ganzlinks': return `${wer} ${d[0]} ${b('ganz links')} ${f.dinge.filter((q) => art(q[0]) == a).length > 1 ? d[1] : d[1].replace('einem', 'dem').replace('einer', 'der').replace('in dem', 'im')} ${b(d[2])}.`;
     case 'nur': return `${b('Nur')} ${wer} ${d[0]} ${d[1]} ${b(d[2])}.`;
     case 'neben': return `${wer} war ${b('neben')} ${d[3].slice(6)} ${b(d[2])}.`;
     case 'nichtneben': return `${wer} war ${b('nicht neben')} ${d[3].slice(6)} ${b(d[2])}.`;
