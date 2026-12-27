@@ -3,7 +3,7 @@
 Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Reihe und jeder Spalte ist genau eine Figur oder das Gesuchte („?“). Wer am Ende allein mit dem Gesuchten in einem Raum ist, war es. Wo das Gesuchte lag, zeigt der Plan erst nach dem Lösen.
 
 - **Adressen:** `krimi/` Übersicht · `krimi/#kuchen4` ein bestimmter Fall · `krimi/?von=grundschule|mathe` aus der Lernplattform geöffnet, nur dann gibt es einen Pfeil zurück.
-- **Eintragen:** großer Buchstabe = Figur, kleiner = vielleicht, ✗ = hier war niemand, ? = das Gesuchte, grau = kein Platz.
+- **Eintragen:** Feld antippen, dann am Feld wählen, wer dort war. Kleiner Buchstabe = vielleicht, ✗ = hier war niemand, ? = das Gesuchte. Die Hilfe, die Reihe und Spalte von selbst ausstreicht, ist von sich aus aus (`krimi.hilfe`).
 - **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung.
 - **Einstiege:** Menü von Grundschule und Mathe, Suche der Grundschule.
 
