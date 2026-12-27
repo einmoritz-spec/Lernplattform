@@ -1,4 +1,4 @@
-/* Startseite: ohne Widgets Datum, Suche und Fächer als Symbole mittig; mit Widgets das Raster und die Fächer als schwebende Leiste unten.
+/* Startseite: ohne Widgets Datum, Suche, „Weiterarbeiten“ und Fächer als Symbole mittig; mit Widgets das Raster und die Fächer als schwebende Leiste unten.
    Widgets: Kalender (Woche, Monat, Agenda), Als Nächstes, Weiterarbeiten, Gerade dran, Zu erledigen, Idee für zwischendurch,
    Bis zu den Ferien, Arbeitsblätter (Stapel), Zettel, Schnellstart, Merkliste. Größe S/M/L (4/8/12 Spalten), Reihenfolge per Ziehen, Einstellungen je Widget
    (z. B. Kalender-Ansicht) werden gemerkt: localStorage „gsp.start“. Daten aus Stunden- und Jahresplanung (js/planung*.js, jahr.js). */
@@ -33,7 +33,9 @@
   const heute = () => iso(new Date());
 
   let S = { w: [] };
-  const laden = () => { try { S = { w: [], ...JSON.parse(localStorage.getItem(LS)) }; } catch { S = { w: [] }; } };
+  const laden = () => { try { S = { w: [], ...JSON.parse(localStorage.getItem(LS)) }; } catch { S = { w: [] }; }
+    /* „Weiterarbeiten“ gehört von Anfang an dazu: vorhandene Zusammenstellungen bekommen es einmal vorn dazu (danach frei zu verschieben oder zu entfernen) */
+    if (!S.weiter && S.w.some(w => W[w.id])) { if (!S.w.some(w => w.id === "weiter")) S.w.unshift({ id: "weiter", g: W.weiter.std }); S.weiter = 1; speichern(); } };
   const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { } };
   let C, el, bearbeiten = false, plan = null;
   const sitzung = {}; // Blättern im Kalender (nicht gespeichert)
@@ -206,18 +208,32 @@
     box.onclick = async e => { if (!e.target.closest("[data-halten]")) return; if (!window.PlanungHalten) await C.ladeSkript("js/planung-halten.js"); window.PlanungHalten.start(p, t); };
   }
 
-  /* Weiterarbeiten: zuletzt bearbeitete Stunden und Blätter, zuletzt angesehene Themen */
-  async function weiter(box, w) {
-    const n = w.g === "S" ? 5 : w.g === "M" ? 8 : 9, stapel = S.w.some(x => x.id === "blaetter"); /* Blätter nicht doppelt, wenn der Stapel schon da ist */
+  /* Weiterarbeiten: zuletzt bearbeitete Stunden und Blätter, zuletzt angesehene Themen, das Neueste zuerst.
+     Von jeder Art bleibt das Neueste immer dabei, damit angesehene Themen die eigene Arbeit nicht verdrängen.
+     Liest die Stunden notfalls direkt aus dem Speicher: ohne Widgets wird die Planung nicht geladen. */
+  const lies = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+  async function zuletzt(n, ohneBlaetter) {
     try { await ABSpeicher.init(); } catch { }
-    const zeile = (href, f, bild, titel, klein, t) => `<a href="${href}" style="--f:var(--${f})">${bild}<span><b>${esc(titel)}</b><small>${esc(klein)}</small></span>${t ? `<time>${esc(vorStd(t).replace("vor ", ""))}</time>` : ""}</a>`;
-    const st = [...PL().P].sort((a, b) => (b.geaendert || 0) - (a.geaendert || 0)).slice(0, stapel ? 3 : 2).map(p => { const t = PL().themaVon(p), f = fachVon(p); return { t: p.geaendert || 0, html: zeile(`#/gestalten/planung/${p.id}`, f || "akzent", `<span class="stw-ic">${IC.kal}</span>`, p.titel || t?.titel || "Stunde", ["Stunde", p.datum ? WT[datum(p.datum).getDay()] + " " + kurz(p.datum) : ""].filter(Boolean).join(" · "), p.geaendert) }; });
-    const docs = stapel ? [] : (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).sort((a, b) => blattZeit(b) - blattZeit(a)).slice(0, w.g === "S" ? 2 : 3);
-    const bl = docs.map(d => ({ t: blattZeit(d), html: zeile(`#/arbeitsblatt/${d.id}`, "akzent", `<span class="stw-ic blatt"><span class="stw-sp-papier" data-vs="${esc(d.id)}"></span></span>`, d.name || "Arbeitsblatt", ["Arbeitsblatt", d.s?.klasse ? "Kl. " + d.s.klasse : ""].filter(Boolean).join(" · "), blattZeit(d)) }));
-    const th = C.Z.zuletzt.map(key => C.Z.index.find(t => t.fach + "/" + t.id === key)).filter(Boolean).slice(0, n).map(t => ({ t: 0, html: zeile(`#/thema/${t.fach}/${t.id}`, t.fach, themaBild(t), t.titel, "Thema · " + (FN[t.fach] || "")) }));
-    const l = [...[...st, ...bl].sort((a, b) => b.t - a.t), ...th].slice(0, n);
-    box.innerHTML = kopfW("Weiterarbeiten") + (l.length ? `<div class="stw-li">${l.map(x => x.html).join("")}</div>` : `<div class="stw-hin">Noch nichts geöffnet</div>`);
-    if (docs.length) vorschauenFuellen(box, docs);
+    const themaZu = key => C.Z.index.find(t => t.fach + "/" + t.id === key), zeiten = lies("gsp.zuletztZeit", {});
+    const stunden = [...(window.PL?.P || lies("gsp.planungen", []))].map(p => { const t = p.thema ? themaZu(p.thema) : null; return { zeit: p.geaendert || 0, href: `#/gestalten/planung/${p.id}`, f: t?.fach || (FN[p.fach] ? p.fach : "akzent"), bild: `<span class="stw-ic">${IC.kal}</span>`, titel: p.titel || t?.titel || "Stunde", art: "Stunde", zusatz: p.datum ? WT[datum(p.datum).getDay()] + " " + kurz(p.datum) : "" }; });
+    const blaetter = ohneBlaetter ? [] : (window.ABSpeicher?.liste() || []).filter(d => d.bs?.length).map(d => ({ d, zeit: blattZeit(d), href: `#/arbeitsblatt/${d.id}`, f: "akzent", bild: `<span class="stw-ic blatt"><span class="stw-sp-papier" data-vs="${esc(d.id)}"></span></span>`, titel: d.name || "Arbeitsblatt", art: "Arbeitsblatt", zusatz: d.s?.klasse ? "Kl. " + d.s.klasse : "" }));
+    const themen = C.Z.zuletzt.map(key => [key, themaZu(key)]).filter(x => x[1]).map(([key, t]) => ({ zeit: +zeiten[key] || 0, href: `#/thema/${t.fach}/${t.id}`, f: t.fach, bild: themaBild(t), titel: t.titel, art: "Thema", zusatz: FN[t.fach] || "" }));
+    const neu = (a, b) => b.zeit - a.zeit, arten = [stunden, blaetter, themen].map(l => l.sort(neu));
+    const erste = arten.flatMap(l => l.slice(0, 1)), rest = arten.flatMap(l => l.slice(1)).sort(neu);
+    return [...erste, ...rest].slice(0, n).sort(neu);
+  }
+  async function weiter(box, w) {
+    const l = await zuletzt(w.g === "S" ? 5 : w.g === "M" ? 8 : 9, S.w.some(x => x.id === "blaetter")); /* Blätter nicht doppelt, wenn der Stapel schon da ist */
+    box.innerHTML = kopfW("Weiterarbeiten") + (l.length ? `<div class="stw-li">${l.map(x => `<a href="${esc(x.href)}" style="--f:var(--${x.f})">${x.bild}<span><b>${esc(x.titel)}</b><small>${esc([x.art, x.zusatz].filter(Boolean).join(" · "))}</small></span>${x.zeit ? `<time>${esc(vorStd(x.zeit).replace("vor ", ""))}</time>` : ""}</a>`).join("")}</div>` : `<div class="stw-hin">Noch nichts geöffnet</div>`);
+    vorschauenFuellen(box, l.filter(x => x.d).map(x => x.d));
+  }
+  /* Ohne Widgets: dieselbe Liste als schmale Reihe unter der Suche; solange nichts geöffnet war, bleibt sie weg */
+  async function weiterReihe() {
+    const box = $("#stWeiter", el); if (!box) return;
+    const l = await zuletzt(matchMedia("(max-width:560px)").matches ? 3 : 4); if (!l.length || !box.isConnected) return;
+    box.innerHTML = `<h2>Weiterarbeiten</h2><div class="st-wk">${l.map(x => `<a href="${esc(x.href)}" style="--f:var(--${x.f})">${x.bild}<span><b>${esc(x.titel)}</b><small>${esc([x.art, x.zeit ? vorStd(x.zeit) : x.zusatz].filter(Boolean).join(" · "))}</small></span></a>`).join("")}</div>`;
+    box.hidden = false;
+    vorschauenFuellen(box, l.filter(x => x.d).map(x => x.d));
   }
   const themaBild = t => `<span class="stw-ic bild"><img src="${esc(window.kleinBild?.(t.bild) || t.bild)}" alt="" class="${/\.svg$/.test(t.bild) ? "" : "foto"}"></span>`;
 
@@ -399,6 +415,7 @@
     const tag = `${WT_L[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, leer = !bearbeiten && !S.w.some(w => W[w.id]);
     const such = `<button class="st-such" id="suchStart">${IC.such}<span>${leer ? "Thema, Baustein oder Idee suchen" : "Suchen"}</span><kbd>f</kbd></button>`;
     if (leer) el.innerHTML = `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">KW ${kwN}</span><h1>${tag}</h1>${such}
+        <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten" hidden></section>
         <nav class="st-apps">${C.faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f)}<b>${esc(f.name)}</b></a>`).join("")}</nav>
         <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}<span>Neues Arbeitsblatt</span>${IC.rechts}</a><button data-tafel-auf>${IC.tafel}<span>Tafel öffnen</span>${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}<span>Stunde planen</span>${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}<span>Widgets hinzufügen</span></button></div>
       </div></div>`;
@@ -410,7 +427,7 @@
     $("#suchStart", el).onclick = C.sucheAuf;
     $("#stAnpassen", el).onclick = () => modus(!bearbeiten);
     const ta = $("[data-tafel-auf]", el); if (ta) ta.onclick = () => document.querySelector("#kKlasse")?.click();
-    dockBinden(); raster();
+    dockBinden(); raster(); weiterReihe();
   }
   /* Leiste am Handy: langer Druck zeigt den Namen, ohne das Fach zu öffnen */
   function dockBinden() {
@@ -435,7 +452,8 @@
     if (bearbeiten) bearbBinden(r, aktiv);
     window.StartRaster?.an(r);
   }
-  const hinzu = id => { if (!S.w.some(w => w.id === id)) S.w.push({ id, g: W[id].std }); speichern(); };
+  /* Erstes Widget: „Weiterarbeiten“ zieht aus der Reihe unter der Suche mit ins Raster um */
+  const hinzu = id => { if (!S.w.length && id !== "weiter") S.w.push({ id: "weiter", g: W.weiter.std }); S.weiter = 1; if (!S.w.some(w => w.id === id)) S.w.push({ id, g: W[id].std }); speichern(); };
   function bearbBinden(r, aktiv) {
     r.onclick = e => {
       const s = e.target.closest(".stw"); if (!s) return; const w = aktiv[+s.dataset.i];

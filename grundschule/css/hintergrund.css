@@ -25,7 +25,7 @@ body.hg .st-kopf h1{color:var(--hg-kt)}
 body.hg .st-kopf p{color:var(--hg-kt2)}
 body.hg:not(.hg-oben-hell) :is(.st-kopf h1,.st-kopf p){text-shadow:0 2px 14px rgba(0,0,0,.25)}
 body.hg .st-kw,body.hg .st-seite.st-ohne h1{color:var(--hg-t)}
-body.hg .st-kw{color:var(--hg-t2)}
+body.hg .st-kw,body.hg .st-weiter h2{color:var(--hg-t2)}
 body.hg.hg-ton-dunkel :is(.st-kw,.st-seite.st-ohne h1){text-shadow:0 2px 14px rgba(0,0,0,.25)}
 body.hg .st-app b{color:var(--hg-t);text-shadow:var(--hg-schatten)}
 body.hg .st-apps .st-trenn{background:var(--hg-linie)}
@@ -45,14 +45,15 @@ body.hg.hg-rauch{--g-grund:rgba(16,16,24,.5);--g-rand:rgba(255,255,255,.1);--g-s
 body.hg.hg-glas-hell{--g-t:#1e2633;--g-t2:#4f5664;--g-hover:rgba(30,38,51,.07)}
 body.hg.hg-glas-dunkel{--g-t:#f4f2f8;--g-t2:rgba(244,242,248,.74);--g-hover:rgba(255,255,255,.14)}
 
-body.hg :is(.stw,.st-such,.st-anpassen:not(.an),.st-dock,.st-akt){background:var(--g-grund);-webkit-backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
-body.hg :is(.st-such,.st-anpassen:not(.an),.st-dock,.st-akt):hover{box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
+body.hg :is(.stw,.st-such,.st-anpassen:not(.an),.st-dock,.st-akt,.st-wk a){background:var(--g-grund);-webkit-backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));backdrop-filter:blur(calc(var(--g-blur) * var(--hg-blur,1))) saturate(var(--g-sat));box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
+body.hg :is(.st-such,.st-anpassen:not(.an),.st-dock,.st-akt,.st-wk a):hover{box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten),var(--g-innen)}
 /* Farben innerhalb des Glases: dieselben Variablen wie sonst, nur durchscheinend */
-body.hg.hg-glas-hell :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt){--karte:rgba(255,255,255,.55);--flaeche:rgba(255,255,255,.5);--tinte:#1e2633;--grau:#4f5664;--hell:#6f7581;--linie:rgba(30,38,51,.11);--akzent-hell:color-mix(in srgb,var(--akzent) 16%,rgba(255,255,255,.55));color:var(--tinte)}
-body.hg.hg-glas-dunkel :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt){--karte:rgba(255,255,255,.07);--flaeche:rgba(255,255,255,.1);--tinte:#f4f2f8;--grau:rgba(244,242,248,.74);--hell:rgba(244,242,248,.54);--linie:rgba(255,255,255,.13);--akzent-hell:color-mix(in srgb,var(--akzent) 32%,transparent);color:var(--tinte)}
-body.hg.hg-klar.hg-glas-dunkel :is(.stw,.st-such,.st-anpassen,.st-akt){text-shadow:0 1px 8px rgba(0,0,0,.28)}
+body.hg.hg-glas-hell :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a){--karte:rgba(255,255,255,.55);--flaeche:rgba(255,255,255,.5);--tinte:#1e2633;--grau:#4f5664;--hell:#6f7581;--linie:rgba(30,38,51,.11);--akzent-hell:color-mix(in srgb,var(--akzent) 16%,rgba(255,255,255,.55));color:var(--tinte)}
+body.hg.hg-glas-dunkel :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a){--karte:rgba(255,255,255,.07);--flaeche:rgba(255,255,255,.1);--tinte:#f4f2f8;--grau:rgba(244,242,248,.74);--hell:rgba(244,242,248,.54);--linie:rgba(255,255,255,.13);--akzent-hell:color-mix(in srgb,var(--akzent) 32%,transparent);color:var(--tinte)}
+body.hg.hg-klar.hg-glas-dunkel :is(.stw,.st-such,.st-anpassen,.st-akt,.st-wk a){text-shadow:0 1px 8px rgba(0,0,0,.28)}
 body.hg.hg-glas-dunkel .stw-fer .n{color:color-mix(in srgb,var(--akzent) 50%,#fff)}
 body.hg .st-akt{padding:4px;border-radius:16px}
+@media (max-width:560px){body.hg .st-wk{background:none;box-shadow:0 0 0 1px var(--g-rand),var(--g-schatten)}body.hg .st-wk a,body.hg .st-wk a:hover{box-shadow:none}}
 body.hg .st-akt>*:hover{background:var(--flaeche)}
 body.hg kbd{background:transparent}
 
