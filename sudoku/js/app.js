@@ -62,15 +62,15 @@ const BSP = (() => {
     bereich: bsp(r("nah", 1, 15, 42) + r("nah", 15, 1, 14, 42) + r("wahl", 15, 15) + '<path d="M15 1v42M29 1v42M1 15h42M1 29h42"/>' + rand),
     gleiche: bsp(r("nah", 1, 1, 21, 21) + r("nah", 22, 22, 21, 21) + '<path d="M22 1v42M1 22h42"/>' + rand + t("", 11.5, 17, 5, 15) + t("", 32.5, 17, 8, 15) + t("", 11.5, 38, 3, 15) + t("", 32.5, 38, 5, 15)),
     sofort: bsp(rand.replace("rand", "rand rotgrund") + t("rot", 22, 31, 5, 26) + '<path class="rot" d="M15 36h14"/>'),
-    tipps: bspIcon(IC.tipp), rest: bsp(rand + t("akz", 22, 25, 5, 23) + t("grau", 22, 38, "3", 12)),
+    tipps: bspIcon(IC.tipp), anzahl: bsp(rand + t("akz", 22, 25, 5, 23) + t("grau", 22, 38, "3", 12)),
     aufraeumen: bsp(rand + t("grau", 11, 17, 1, 13) + t("rot", 22, 17, 2, 13) + t("grau", 33, 17, 3, 13) + t("grau", 11, 36, 7, 13) + t("grau", 33, 36, 9, 13) + '<path class="rot" d="M16.5 12.8h11"/>'),
-    uhr: bspIcon(ic('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>')), grenze: bsp(`<path class="rot dick" d="${kreuz(5)}${kreuz(18.5)}${kreuz(32)}"/>`),
+    zeit: bspIcon(ic('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>')), ergebnis: bspIcon(IC.haken), grenze: bsp(`<path class="rot dick" d="${kreuz(5)}${kreuz(18.5)}${kreuz(32)}"/>`),
   };
 })();
 const SCHALTER = {
   "Hilfen im Gitter": [["bereich", "Zeile, Spalte und Block", "Farbig hervorheben"], ["gleiche", "Gleiche Zahlen", "Farbig hervorheben"], ["sofort", "Falsche Zahlen", "Sofort rot zeigen"]],
-  "Hilfen beim Lösen": [["tipps", "Tipps", "Nächster Schritt erklärt"], ["rest", "Fehlende Anzahl", "Klein unter jeder Zahl"], ["aufraeumen", "Notizen aufräumen", "Erledigtes streichen"]],
-  "Spiel": [["uhr", "Uhr"], ["grenze", "Schluss nach 3 Fehlern"]],
+  "Hilfen beim Lösen": [["tipps", "Tipps", "Nächster Schritt erklärt"], ["anzahl", "Fehlende Anzahl", "Klein unter jeder Zahl"], ["aufraeumen", "Notizen aufräumen", "Erledigtes streichen"]],
+  "Spiel": [["zeit", "Uhr", "Während des Spiels"], ["ergebnis", "Ergebnis am Ende", "Zeit, Fehler und Tipps"], ["grenze", "Schluss nach 3 Fehlern"]],
 };
 function einstellungen() {
   const seg = (k, l) => `<div class="seg" role="group">${l.map(([w, n]) => `<button data-e="${k}" data-w="${w}" aria-pressed="${E()[k] === w}">${n}</button>`).join("")}</div>`;
@@ -115,12 +115,12 @@ function zeichneStart() {
   start.innerHTML = `<header class="leiste">${von ? `<a class="kn" href="${von}" aria-label="Zurück zur Lernplattform">${IC.zurueckPfeil}</a>` : ""}<span class="luft"></span>${vollKnopf()}<button class="kn" data-t="teilen" aria-label="Teilen" title="Teilen">${IC.teilen}</button><button class="kn" data-t="stat" aria-label="Statistik" title="Statistik">${IC.stat}</button><button class="kn" data-t="einst" aria-label="Einstellungen" title="Einstellungen">${IC.regler}</button></header>
     <main><h1>${"Sudoku".split("").map(x => `<span>${x}</span>`).join("")}</h1>
     <div class="spalten"><div class="oben">
-      ${l ? `<button class="karte lauf" data-id="${l.id}">${vorschau(l)}<span><small>Weiterspielen</small><b>${titelVon(l)}</b><em>${l.n} × ${l.n}${E().uhr ? ` · ${uhr(l.zeit)}` : ""}</em><span class="fort"><i style="width:${anteil(l)}%"></i></span></span></button>` : ""}
-      <div class="karte tag"><button data-tag="${heute}"><span class="datum"><small>${MONAT[d.getMonth()].slice(0, 3)}</small><b>${d.getDate()}</b></span><span><b>Rätsel des Tages</b><em>${fertig ? `Gelöst in ${uhr(fertig)}` : S.STUFEN[9][S.tagStufe(heute) - 1]}</em></span>${fertig ? `<span class="ok">${IC.haken}</span>` : ""}</button><button class="kn" data-t="kal" aria-label="Alle Tage" title="Alle Tage">${IC.kal}</button></div>
+      ${l ? `<button class="karte lauf" data-id="${l.id}">${vorschau(l)}<span><small>Weiterspielen</small><b>${titelVon(l)}</b><em>${l.n} × ${l.n}${E().zeit ? ` · ${uhr(l.zeit)}` : ""}</em><span class="fort"><i style="width:${anteil(l)}%"></i></span></span></button>` : ""}
+      <div class="karte tag"><button data-tag="${heute}"><span class="datum"><small>${MONAT[d.getMonth()].slice(0, 3)}</small><b>${d.getDate()}</b></span><span><b>Rätsel des Tages</b><em>${fertig ? E().zeit ? `Gelöst in ${uhr(fertig)}` : "Gelöst" : S.STUFEN[9][S.tagStufe(heute) - 1]}</em></span>${fertig ? `<span class="ok">${IC.haken}</span>` : ""}</button><button class="kn" data-t="kal" aria-label="Alle Tage" title="Alle Tage">${IC.kal}</button></div>
     </div>
     <section class="neu" aria-label="Neues Spiel"><div class="seg gross">${[4, 6, 9].map(x => `<button data-n="${x}" aria-pressed="${x === n}">${x} × ${x}</button>`).join("")}</div>
       <div class="stufen">${S.STUFEN[n].map((name, i) => { const k = `${n}-${i + 1}`, s = S.stat[k], g = S.spiele[k];
-        return `<button data-stufe="${i + 1}">${balken(i + 1, S.STUFEN[n].length)}<span><b>${name}</b><em>${S.KANN[n][i]}</em></span>${g?.zug.length ? '<small class="offen">angefangen</small>' : s?.best && E().uhr ? `<small>${uhr(s.best)}</small>` : ""}</button>`; }).join("")}</div>
+        return `<button data-stufe="${i + 1}">${balken(i + 1, S.STUFEN[n].length)}<span><b>${name}</b><em>${S.KANN[n][i]}</em></span>${g?.zug.length ? '<small class="offen">angefangen</small>' : s?.best && E().zeit ? `<small>${uhr(s.best)}</small>` : ""}</button>`; }).join("")}</div>
     </section></div></main>`;
 }
 start.addEventListener("click", e => {
@@ -189,13 +189,13 @@ function zeichneSpiel() {
   $(".werk", feldEl).innerHTML = [["undo", IC.undo, "Zurück", !g.zug.length], ["redo", IC.redo, "Vor", !g.vorwaerts.length], ["weg", IC.weg, "Löschen"], ["notiz", IC.stift, "Notizen"], ...(e.tipps ? [["tipp", IC.tipp, "Tipp"]] : [])]
     .map(([k, i, n, aus]) => `<button data-t="${k}"${aus ? " disabled" : ""}${k === "notiz" ? ` aria-pressed="${notizen}"` : ""}>${i}<span>${n}</span></button>`).join("");
   const da = Array(g.n + 1).fill(0); for (const w of g.f) da[w]++;
-  $$(".zahlen button", feldEl).forEach(b => { const z = +b.dataset.z, r = g.n - da[z]; b.classList.toggle("voll", r <= 0); b.classList.toggle("halt", festeZahl === z); $("small", b).textContent = e.rest && r > 0 ? r : ""; b.setAttribute("aria-label", `${z}${e.rest ? `, fehlt noch ${Math.max(0, r)} Mal` : ""}`); });
+  $$(".zahlen button", feldEl).forEach(b => { const z = +b.dataset.z, r = g.n - da[z]; b.classList.toggle("voll", e.anzahl && r <= 0); b.classList.toggle("halt", festeZahl === z); $("small", b).textContent = e.anzahl ? r > 0 ? r : "\u00a0" : ""; b.setAttribute("aria-label", `${z}${e.anzahl ? `, fehlt noch ${Math.max(0, r)} Mal` : ""}`); });
   feldEl.classList.toggle("notizen", notizen); feldEl.classList.toggle("pause", pause); $(".ruhe", feldEl).hidden = !pause; $('header [data-t="pause"]', feldEl).innerHTML = pause ? IC.los : IC.pause;
   zeichneTipp(); lage();
 }
 function lage() {
   if (!spiel) return; const e = E(), f = spiel.fehler;
-  $(".lage", feldEl).innerHTML = [e.uhr && uhr(spiel.zeit), (e.sofort || e.grenze) && f && (e.grenze && !spiel.frei ? `${Math.min(3, f)} von 3 Fehlern` : f === 1 ? "1 Fehler" : f + " Fehler")].filter(Boolean).map(x => `<span>${x}</span>`).join("");
+  $(".lage", feldEl).innerHTML = [e.zeit && uhr(spiel.zeit), (e.sofort || e.grenze) && f && (e.grenze && !spiel.frei ? `${Math.min(3, f)} von 3 Fehlern` : f === 1 ? "1 Fehler" : f + " Fehler")].filter(Boolean).map(x => `<span>${x}</span>`).join("");
 }
 /* Kette eines Tipps: Pfeile von Möglichkeit zu Möglichkeit, durchgezogen = „dann ja“, gestrichelt = „dann nicht“ */
 function pfeile(p) {
@@ -330,8 +330,8 @@ function schluss() {
 function gewonnen() {
   const g = spiel; uhrAus(); ende = true; wahl = -1; festeZahl = 0; tipp = null; const erg = S.geloest(g), tag = g.id.startsWith("tag:"); wachAus(); zeichneSpiel(); feldEl.classList.add("gewonnen"); sage("Gelöst");
   setTimeout(() => { feldEl.classList.remove("gewonnen"); if (spiel !== g || !ende) return;
-    const z = [["Zeit", uhr(erg.zeit)], erg.best && erg.alt ? ["Neue Bestzeit", `vorher ${uhr(erg.alt)}`] : erg.alt ? ["Bestzeit", uhr(erg.alt)] : null, ["Fehler", g.fehler], ["Tipps", g.tipps], tag && S.serie() > 1 ? ["Tage in Folge", S.serie()] : null].filter(Boolean);
-    dialogAuf(`<div class="sieg">${IC.haken}</div><h2>Gelöst</h2><p>${titelVon(g)}, ${g.n} × ${g.n}</p><dl>${z.map(([a, b]) => `<div${a === "Neue Bestzeit" ? ' class="neu-best"' : ""}><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>
+    const z = !E().ergebnis ? [] : [["Zeit", uhr(erg.zeit)], erg.best && erg.alt ? ["Neue Bestzeit", `vorher ${uhr(erg.alt)}`] : erg.alt ? ["Bestzeit", uhr(erg.alt)] : null, ["Fehler", g.fehler], ["Tipps", g.tipps], tag && S.serie() > 1 ? ["Tage in Folge", S.serie()] : null].filter(Boolean);
+    dialogAuf(`<div class="sieg">${IC.haken}</div><h2>Gelöst</h2><p>${titelVon(g)}, ${g.n} × ${g.n}</p>${z.length ? `<dl>${z.map(([a, b]) => `<div${a === "Neue Bestzeit" ? ' class="neu-best"' : ""}><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>` : ""}
       ${g.id === "link" || tag ? "" : '<button class="haupt" data-w="neu">Nächstes Rätsel</button>'}<button class="${g.id === "link" || tag ? "haupt" : "neben"}" data-w="start">Zur Auswahl</button>`,
     { klasse: "schmal ende", titel: "Gelöst", fest: true, klick: e => { const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return; dialogZu(); w === "neu" ? beginne(S.neu(g.n, g.stufe)) : zumStart(); } });
   }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 300 : 1500);
