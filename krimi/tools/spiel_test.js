@@ -1,0 +1,36 @@
+/* Spielt jeden Fall im Browser. Vorher im Repo-Ordner: python3 -m http.server 8765 – dann: node krimi/tools/spiel_test.js [Ordner für Bilder] */
+const { chromium } = require('playwright'), FAELLE = require('../js/faelle.js'), WURZEL = process.env.WURZEL || 'http://localhost:8765/krimi/', ORDNER = process.argv[2];
+let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok ? 'ok     ' : 'FEHLER ') + was); };
+(async () => {
+  const b = await chromium.launch();
+  await Promise.all([['computer', 1280, 900], ['handy', 390, 844, 1], ['tablet', 820, 1180, 1]].map(async ([art, breite, hoehe, handy]) => {
+    const c = await b.newContext({ viewport: { width: breite, height: hoehe }, hasTouch: !!handy, isMobile: !!handy, serviceWorkers: 'block', deviceScaleFactor: ORDNER ? 2 : 1 }), p = await c.newPage();
+    p.on('pageerror', (e) => pruefe('Skriptfehler ' + e.stack, false)); p.on('console', (m) => m.type() == 'error' && pruefe('Konsole ' + m.text(), false));
+    const breit = () => p.evaluate(() => document.documentElement.scrollWidth > innerWidth || [...document.querySelectorAll('.ka,.melde,.spuren,.faelle a')].some((e) => e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1));
+    const bild = (n, o) => ORDNER && p.screenshot({ path: `${ORDNER}/${art}-${n}.png`, ...o }), schlecht = [];
+    await p.goto(WURZEL); await p.waitForSelector('.faelle'); await p.evaluate(() => document.fonts.ready); pruefe(art + ': 14 Fälle in der Übersicht, nichts läuft über', await p.locator('.faelle li').count() == FAELLE.length && !await breit()); await bild('start', { fullPage: true });
+    for (const f of FAELLE) {
+      await p.goto(WURZEL + '#' + f.id); await p.waitForSelector('.fall'); if (await breit()) schlecht.push(f.id + ' läuft über'); await bild(f.id, { fullPage: true });
+      for (const w of [...f.personen, '?']) { await p.click(`.tasten [data-p="${w}"]`); await p.click(`[data-f="${f.loesung[w]}"]`, { force: true }); }
+      if (!await p.locator('.melde.fertig').count()) schlecht.push(f.id + ' nicht gelöst'); if (await breit()) schlecht.push(f.id + ' Ende läuft über'); await bild(f.id + '-ende');
+      const m = await p.evaluate((id) => { const f = KrimiApp.FAELLE.find((x) => x.id == id), d = document.createElement('div'), aus = []; d.style.width = '1123px'; document.body.append(d);
+        for (const o of [{}, { sw: 1, loesung: 1 }]) { d.innerHTML = KrimiApp.blatt(f, o); const B = d.firstChild, r = B.getBoundingClientRect(); for (const e of B.querySelectorAll('.li,.re,.auf,.ka,h3,.ka>span,.un,.pl svg,.lo,.sps')) { const q = e.getBoundingClientRect(); if (e.tagName != 'svg' && (e.scrollHeight > e.clientHeight + 2 && getComputedStyle(e).display != 'inline' || e.scrollWidth > e.clientWidth + 2) || q.bottom > r.bottom || q.right > r.right + 1) aus.push(e.className.baseVal ?? (e.className || e.tagName)); }
+          const a = B.querySelector('.pl svg').getBoundingClientRect(), u = B.querySelector('.un').getBoundingClientRect(); if (a.bottom > u.top + 4) aus.push('Plan verdeckt Notizplan'); if ([...B.querySelectorAll('.po')].some((e) => e.getBoundingClientRect().height < 60)) aus.push('Bild zu flach'); } d.remove(); return [...new Set(aus)].join(); }, f.id);
+      if (m) schlecht.push(f.id + ' Blatt: ' + m);
+    }
+    pruefe(art + ': alle Fälle gespielt und gelöst ' + schlecht.join('; '), !schlecht.length);
+    await p.goto(WURZEL + '#'); await p.waitForSelector('.faelle'); pruefe(art + ': alle als gelöst gemerkt', await p.locator('.gel').count() == FAELLE.length); await c.close();
+  }));
+  const p = await b.newPage({ viewport: { width: 1280, height: 900 } }); p.on('pageerror', (e) => pruefe('Skriptfehler ' + e.stack, false)); await p.goto(WURZEL + '#kuchen4');
+  const melde = () => p.textContent('.melde');
+  await p.click('[data-f="0,0"]'); await p.click('[data-f="0,3"]'); pruefe('gleiche Spalte geht nicht', /Das geht nicht/.test(await melde())); await p.click('[data-f="1,1"]', { force: true }); pruefe('Tisch ist kein Platz', /kein Platz: Tisch/.test(await melde()));
+  await p.click('[data-t="pruefen"]'); pruefe('Prüfen nennt A', /Noch nicht richtig: A/.test(await melde())); await p.click('[data-f="0,0"]'); pruefe('noch einmal tippen nimmt A weg', await p.evaluate(() => !KrimiApp.stand().kuchen4.an.ada));
+  await p.click('[data-t="stift"]'); await p.click('[data-f="1,0"]'); await p.click('.tasten [data-p="bruno"]'); await p.click('[data-f="1,0"]'); pruefe('Vielleicht: a und b in einem Feld', await p.evaluate(() => KrimiApp.stand().kuchen4.v['1,0'] == 'AB') && await p.locator('.vl').count() == 2); if (ORDNER) await p.screenshot({ path: ORDNER + '/vielleicht.png' });
+  await p.click('.tasten [data-p="x"]'); await p.click('[data-f="3,2"]'); await p.reload(); await p.waitForSelector('.vl'); pruefe('nach dem Neuladen alles noch da', await p.evaluate(() => { const s = KrimiApp.stand().kuchen4; return s.v['1,0'] == 'AB' && s.x[0] == '3,2'; }));
+  await p.focus('[data-f="0,0"]'); await p.keyboard.press('ArrowRight'); await p.keyboard.press('Enter'); pruefe('mit der Tastatur gesetzt', await p.evaluate(() => KrimiApp.stand().kuchen4.an.ada == '1,0'));
+  await p.click('[data-t="blatt"]'); await p.click('text=Schwarz-Weiß'); pruefe('Blatt in Schwarz-Weiß', await p.locator('#druck .blatt.sw').count() == 1); await p.click('[data-d="zu"]');
+  for (const id of ['kuchen4', 'papagei', 'knochen9']) { await p.goto(WURZEL + '#' + id); await p.waitForFunction((t) => document.title.startsWith(t), FAELLE.find((f) => f.id == id).titel); await p.click('[data-t="blatt"]'); const pdf = await p.pdf({ preferCSSPageSize: true, printBackground: true, ...(ORDNER ? { path: `${ORDNER}/${id}.pdf` } : {}) }); pruefe(id + ': Druck ist genau eine Seite', (pdf.toString('latin1').match(/\/Type\s*\/Page\b/g) || []).length == 1); }
+  await p.evaluate(() => localStorage.setItem('krimi.v1', '{"kuchen4":{"an":{"ada":"9,9","bruno":5},"x":"q","v":{"0,0":"<b>"}},"limo":null}')); await p.reload(); await p.goto(WURZEL + '#kuchen4'); pruefe('kaputter Speicher schadet nicht', await p.locator('.fall').count() == 1);
+  await p.goto(WURZEL + '?von=grundschule'); pruefe('Pfeil zurück nur aus der Lernplattform', await p.getAttribute('#leiste a', 'href') == '../grundschule/');
+  await b.close(); console.log(fehler ? fehler + ' Fehler' : 'Alles in Ordnung'); process.exit(fehler ? 1 : 0);
+})();

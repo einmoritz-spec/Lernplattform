@@ -33,6 +33,7 @@
       if (['index.html', 'manifest.webmanifest', 'icon.svg'].includes(p) || p.startsWith('icons/')) return true;
       if (p.startsWith('gemeinsam/')) return !p.endsWith('.md') && !p.startsWith('gemeinsam/tools/');
       if (p.startsWith('sudoku/')) return !p.startsWith('sudoku/tools/') && !p.endsWith('.md');
+      if (p.startsWith('krimi/')) return !p.startsWith('krimi/tools/') && !p.endsWith('.md');
       if (p.startsWith('mathe/')) return !/\/(tests|docs)\//.test(p) && !/\.md$|package\.json$/.test(p);
       if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(ORIGINAL(p));
       if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || p === 'grundschule/manifest.webmanifest' || /^grundschule\/(css|js|fonts|daten|rundgang|icons)\//.test(p);

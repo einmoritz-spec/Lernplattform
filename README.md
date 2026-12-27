@@ -8,6 +8,7 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 | `englisch/` | Englisch-Lernapp Klasse 5–12 (früher LernappEnglisch), Dateiliste/Suchindex neu bauen: `cd englisch && node tools/index.mjs` |
 | `grundschule/` | Themenportal Grundschule (früher Grundschulportal) |
 | `sudoku/` | Sudoku zum Spielen, eigenständige Seite ohne Fach-Auswahl, einzeln teilbar; Doku in `sudoku/README.md` |
+| `krimi/` | Krimi-Rätsel (Logikrätsel) zum Spielen und als Arbeitsblatt, eigenständige Seite, einzeln teilbar; Doku in `krimi/README.md` |
 | `gemeinsam/` | Fach-Auswahl (`fachwahl.js`, `fachwahl.css`), Sichern, Teilen, Zettel, Offline, Bildschirmtastatur – für alle Fächer |
 
 - Die Startseite `index.html` öffnet das zuletzt benutzte Fach (Standard: Mathe).
