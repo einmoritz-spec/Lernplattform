@@ -188,7 +188,7 @@ function spiele(f) {
   function zeigeTipp() {
     const e = q('.tipp'); e.hidden = !tipp; if (!tipp) return;
     const S = tipp.t.stufen, i = tipp.i, letzte = i == S.length - 1, tun = tipp.t.setzt ? 'Eintragen' : tipp.t.nimm ? 'Herausnehmen' : 'Alles klar';
-    e.innerHTML = `<div class="tk"><strong>Tipp</strong><span class="punkte" role="img" aria-label="Schritt ${i + 1} von ${S.length}">${S.map((_, j) => `<i${j <= i ? ' class="an"' : ''}></i>`).join('')}</span><button data-tipp="zu" aria-label="Tipp schließen">${KREUZ}</button></div><p>${S[i].text}</p><div class="tu">${i ? '<button data-tipp="her">Zurück</button>' : ''}<button class="haupt" data-tipp="${letzte ? 'tu' : 'hin'}">${letzte ? tun : 'Weiter helfen'}</button></div>`;
+    e.innerHTML = `<div class="tk"><strong>Tipp</strong>${(S[i].leute || []).slice(0, 4).map((o) => `<span class="tg" style="--f:${fa(o)}">${gesicht(o)}</span>`).join('')}<span class="punkte" role="img" aria-label="Schritt ${i + 1} von ${S.length}">${S.map((_, j) => `<i${j <= i ? ' class="an"' : ''}></i>`).join('')}</span><button data-tipp="zu" aria-label="Tipp schließen">${KREUZ}</button></div><p>${S[i].text}</p><div class="tu">${i ? '<button data-tipp="her">Zurück</button>' : ''}<button class="haupt" data-tipp="${letzte ? 'tu' : 'hin'}">${letzte ? tun : 'Weiter helfen'}</button></div>`;
   }
   function tippe(t) {
     if (t == 'hin') tipp.i++; if (t == 'her') tipp.i--;
@@ -208,6 +208,7 @@ function spiele(f) {
   };
   function tu(t) {
     if (t == 'blatt' || t == 'mehr') return TUN[t]();
+    if (t == 'tipp' && tipp) return tipp.i < tipp.t.stufen.length - 1 ? tippe('hin') : undefined;   // noch einmal „Tipp“ hilft einen Schritt weiter
     lies(false); if (t != 'vielleicht') offen = null; falsch = []; tipp = null; TUN[t](); sichere(); male(t == 'tipp' && tipp ? '.tipp .haupt' : `[data-t="${t}"]`);
   }
   wurzel.addEventListener('click', (e) => {
