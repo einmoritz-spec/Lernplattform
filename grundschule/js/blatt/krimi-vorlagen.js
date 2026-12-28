@@ -186,6 +186,9 @@ function ausFertig(f) {
   for (const s of q.spuren || []) if (s[0] === "zahl" || s[0] === "kinder") spuren.push({ h: s }); else h[s[s.length - 1]].push({ h: s.slice(0, -1) });
   return sauber({ ...q, wer: Object.fromEntries(q.personen.map(id => [id, { ...figur(id), ...(q.rollen?.[id] ? { r: q.rollen[id] } : {}) }])), hinweise: h, spuren, schilder: !!q.schilder });
 }
+/* Der Flunkerfall der Seite krimi/ lässt sich hier nicht bauen, nur drucken. Erkannt wird er am unveränderten Inhalt, nie an einer Angabe im Blatt */
+let flunker = null; const KENN = ["karte", "dinge", "personen", "loesung", "hinweise", "der", "tat"], gleich = (a, b) => KENN.every(k => JSON.stringify(a[k]) === JSON.stringify(b[k]));
+const geflunkert = f => (flunker ||= FERTIG().filter(q => q.luege).map(ausFertig)).some(q => gleich(q, f));
 const leute = (n, zufall = Math.random) => { const p = [], wer = {}; for (const b of BUCHSTABEN.slice(0, n)) { const l = nachBuchstabe(b), id = l[Math.floor(zufall() * l.length)]; p.push(id); wer[id] = figur(id); } return { personen: p, wer }; };
 function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1), ...OPFER[0], welt: "kuchen" }); }
 
@@ -234,6 +237,6 @@ function tuerenSetzen(karte) {
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) for (const [a, b, r] of [[1, 0, "r"], [0, 1, "u"]]) { const p = karte[y][x], q = karte[y + b]?.[x + a]; if (q && p !== "." && q !== "." && p !== q) (w[[p, q].sort().join("")] ||= []).push([x, y, r]); }
   const t = []; for (const [k, l] of Object.entries(w).sort((a, b) => b[1].length - a[1].length)) { const a = find(k[0]), b = find(k[1]); if (a === b) continue; grp[a] = b; t.push(l[Math.floor(l.length / 2)]); } return t;
 }
-const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, figur, NAMEN, BUCHSTABEN, sauber, woerterSauber, fertige, ausFertig, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
+const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, figur, NAMEN, BUCHSTABEN, sauber, woerterSauber, fertige, ausFertig, geflunkert, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
 if (typeof window !== "undefined") window.KrimiVorlagen = V; if (typeof module !== "undefined") module.exports = V;
 })();

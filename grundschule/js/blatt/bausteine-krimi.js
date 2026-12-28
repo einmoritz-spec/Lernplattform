@@ -34,20 +34,20 @@ function portrait(f, id, o = {}) {
   return `<svg viewBox="0 0 150 ${h}" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="m" width="20" height="20" patternUnits="userSpaceOnUse">${(MUSTER[m] || Krimi.MUSTER?.[m] || Object.values(MUSTER)[0])(sw ? "#e6e6e6" : k2)}</pattern><clipPath id="r"><path d="M${e} 0H150V${h}H${e}Q0 ${h} 0 ${h - e}V${e}Q0 0 ${e} 0Z"/></clipPath>${sw ? '<filter id="g"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".8" intercept=".22"/><feFuncG type="linear" slope=".8" intercept=".22"/><feFuncB type="linear" slope=".8" intercept=".22"/></feComponentTransfer></filter>' : ""}</defs><g clip-path="url(#r)"><rect width="150" height="${h}" fill="${sw ? "#fff" : k1}"/><rect width="150" height="${h}" fill="url(#m)"/><g${sw ? ' filter="url(#g)"' : ""}>${id === "?" ? o.offen ? `<g transform="translate(${75 - 48 * g} ${h - 104 * g}) scale(${.96 * g})">${Krimi.sache(f.ding)}</g>` : `<g transform="translate(${79 - 75 * g} ${h - 112 * g}) scale(${g})">${TUCH}</g>` : `<g transform="translate(80 ${h - (a.k || a.tier ? 56 : 53) * 1.06 * g}) scale(${1.06 * g})">${V.kopf(w, o.miene)}</g>`}</g></g></svg>`;
 }
 /* Figur als runder Stein im Plan */
-const stein = (f, id, F, miene) => { const [x, y] = f.loesung[id], w = V.WELT[f.welt] || V.WELT.kuchen; return id === "?" ? ["ziel", x, y, { c: INK, g: w[1], inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` }] : [id, x, y, { c: F[id], a: schild(P.buchstabe(f, id)), g: w[1], inhalt: `<g transform="translate(0 6) scale(.68)">${V.kopf(f.wer[id], miene)}</g>` }]; };
+const stein = (f, id, F, miene, sw) => { const [x, y] = f.loesung[id], w = sw ? [0, "#ffffff"] : V.WELT[f.welt] || V.WELT.kuchen, grau = t => sw ? `<g style="filter:grayscale(1)">${t}</g>` : t; return id === "?" ? ["ziel", x, y, { c: INK, g: w[1], inhalt: grau(`<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>`) }] : [id, x, y, { c: sw ? INK : F[id], a: schild(P.buchstabe(f, id)), g: w[1], inhalt: grau(`<g transform="translate(0 6) scale(.68)">${V.kopf(f.wer[id], miene)}</g>`) }]; };
 
 /* ---------- Fall des Bausteins: geprüft und nur einmal je Stand ---------- */
 const FALL = new WeakMap();
-function fallVon(d) { if (!d.fall || typeof d.fall !== "object") d.fall = d.lage ? lageFall(d.lage) : beispiel(); let f = FALL.get(d.fall); if (!f) FALL.set(d.fall, f = V.sauber(d.fall)); return f; }
+function fallVon(d) { if (!d.fall || typeof d.fall !== "object") d.fall = d.lage ? lageFall(d.lage) : beispiel(); let f = FALL.get(d.fall); if (!f) { FALL.set(d.fall, f = V.sauber(d.fall)); if (V.geflunkert(f)) f.luege = true; } return f; }
 const beispiel = () => V.ausFertig(V.fertige().find(f => f.id === "hausschuh") || V.fertige()[0]);
 /* Fertige Rätsel zu Lagebeziehungen: d.lage = Größe des Plans (4 bis 6), der Fall wird beim ersten Zeigen ausgesucht. nach: das nächste nach diesem Titel */
 function lageFall(n, nach) { const alle = V.fertige().filter(f => f.lage), l = alle.filter(f => f.karte.length === +n), q = l.length ? l : alle, i = nach ? q.findIndex(f => f.titel === nach) + 1 : Math.floor(Math.random() * q.length); return V.ausFertig(q[i % q.length]); }
-const BEFUND = new WeakMap(), befund = f => { let b = BEFUND.get(f); if (!b) BEFUND.set(f, b = P.befund(f)); return b; };
+const BEFUND = new WeakMap(), befund = f => { let b = BEFUND.get(f); if (!b) BEFUND.set(f, b = f.luege ? { fertig: true, eindeutig: true, taeter: P.taeter(f)[0], liste: [] } : P.befund(f)); return b; };
 
 /* ---------- Texte ---------- */
-const auszeichnen = s => s.replace(/<b>|<\/b>/g, "**"), hinweise = (f, id) => (f.hinweise[id] || []).map(e => auszeichnen(P.text(f, id, e, schuetze))).filter(t => t.trim());
+const auszeichnen = s => s.replace(/<b>|<\/b>/g, "**"), hinweise = (f, id) => f.luege ? [auszeichnen(`„${f.hinweise[id].map(e => P.KERN.satz(f, "Ich", e.h, q => f.wer[q].n)).join(" ")}“`)] : (f.hinweise[id] || []).map(e => auszeichnen(P.text(f, id, e, schuetze))).filter(t => t.trim());
 const regelText = f => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${schuetze(P.klein(f.der))}.`;
-const spuren = f => [...(f.schilder ? [`Die **Zahl am Raumschild** sagt, wie viele Figuren in dem Raum waren. ${schuetze(f.der)} zählt nicht mit.`] : []), ...f.spuren.map(e => auszeichnen(P.text(f, null, e, schuetze))).filter(t => t.trim())];
+const spuren = f => [...(f.luege ? ["**Genau eine Aussage ist geflunkert.** Sie kommt von der Figur, die du suchst. Alle anderen sagen die Wahrheit."] : []), ...(f.schilder ? [`Die **Zahl am Raumschild** sagt, wie viele Figuren in dem Raum waren. ${schuetze(f.der)} zählt nicht mit.`] : []), ...f.spuren.map(e => auszeichnen(P.text(f, null, e, schuetze))).filter(t => t.trim())];
 /* Was die Wörter heißen: ein Satz bei den Regeln oder der Wörterkasten mit kleinen Bildern */
 const benutzt = f => Object.values(f.hinweise).flat().filter(e => e.h).map(e => e.h), wortSatz = f => auszeichnen(schuetze(P.KERN.erklaere(f, benutzt(f).map(h => h[0])).replace(/<b>/g, "\u0001").replace(/<\/b>/g, "\u0002")).replace(/\u0001/g, "<b>").replace(/\u0002/g, "</b>"));
 const KASTEN = ["auf", "neben", "linksneben", "rechtsneben", "ueber", "unter", "zwischen", "nichtneben", "ganz", "aussen", "innen", "links", "rechts", "oben", "unten"];
@@ -87,7 +87,7 @@ function karten(f, c, w, sp, o) {
 const zahlen = (f, o, svg) => o.zahlen ? Tipps.mitZahlen(svg, f.karte.length, f.karte[0].length) : svg;
 function planBild(f, w, o) {
   const s = JSON.stringify([f.karte, f.raeume, f.tueren, f.fenster, f.dinge, f.schilder ? P.zahlen(f) : 0]), k = o.loes ? JSON.stringify([f.loesung, f.wer, f.ding, f.welt]) : "";
-  const u = bildUri(["plan", o.zahlen ? 1 : 0, o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => zahlen(f, o, Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F)) : [] })), true);
+  const u = bildUri(["plan", o.zahlen ? 1 : 0, o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => zahlen(f, o, Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F, "", o.sw)) : [] })), true);
   return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
 }
 function notizfeld(f, w, o) {
@@ -129,8 +129,9 @@ AB.baustein("krimi", {
     /* Tippkarten beginnen immer auf einer neuen Seite. Auf der Lösung fehlen sie, dort steht ja alles */
     const y = r.h + 6; return { ...r, h: y + k.h, svg: r.svg + S.g(0, y, k.svg), br: [...(r.br || []), y, ...k.br.map(q => q + y)], neueSeite: y };
   },
+  /* platz: Höhe in mm, die auf dem Druckblatt der Seite krimi/ frei ist (krimi/js/blatt.js) */
   _raetsel(d, c0) {
-    if (c0.w < 140) return this._male(d, c0, 1, 1); const quer = c0.w >= 215, eng = quer ? 158 : 226, ganz = quer ? 172 : 246; let halb = null, r;
+    if (c0.w < 140) return this._male(d, c0, 1, 1); const quer = c0.w >= 215, eng = d.platz || (quer ? 158 : 226), ganz = d.platz || (quer ? 172 : 246); let halb = null, r;
     /* lieber neben Kopf und Titel des Blatts (eng); wird die Schrift dafür zu klein, reicht eine eigene Seite (ganz) */
     for (const [plan, schrift] of [[1, 1], [.95, 1], [.95, .95], [.9, .92], [.86, .88], [.82, .84], [.78, .8], [.75, .76], [.72, .72], [.68, .68], [.6, .66]]) { r = this._male(d, c0, plan, schrift); if (r.h <= eng && (schrift >= .8 || !halb)) return r; if (r.h <= ganz) { halb ||= r; if (schrift <= .8) return halb; } } return halb || r;
   },
