@@ -34,7 +34,7 @@ function portrait(p, f, o = {}) {
 }
 const hinweis = (f, p) => f.hinweise[p].map((h) => zeit(f, f.luege || f.ich ? Kern.satz(f, 'Ich', h, name).replace(/^Ich und (\S+)/, '$1 und ich') : Kern.satz(f, name(p), h, name)));
 const hinweisText = (f, p) => f.luege || f.ich ? `„${hinweis(f, p).join(' ')}“` : hinweis(f, p).join(' ');
-const regel = (f) => `Wer <b>allein</b> mit ${f.dem} in einem Raum ${f.jetzt ? 'ist' : 'war'}, ${f.tat}.`;
+const regel = (f) => f.rest || `Wer <b>allein</b> mit ${f.dem} in einem Raum ${f.jetzt ? 'ist' : 'war'}, ${f.tat}.`;
 const spuren = (f) => [
   ...(f.luege ? ['<b>Genau eine Aussage ist geflunkert.</b> Sie kommt von der Figur, die du suchst. Alle anderen sagen die Wahrheit.'] : []),
   ...(f.schilder ? [`Die <b>Zahl am Raumschild</b> sagt, wie viele Figuren in dem Raum waren. ${f.der} zählt nicht mit.`] : []),

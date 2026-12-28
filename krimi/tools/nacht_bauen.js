@@ -31,7 +31,7 @@ const PLAENE = {
     raeume: { L: raum('Lesesaal|im Lesesaal|holz|#9a6a4a|#c9a070'), K: raum('Kartenraum|im Kartenraum|teppichboden|#5f7fa0|#a9c4dc'), M: raum('Magazin|im Magazin|steinplatten|#6f7488|#a8a8c0'), S: raum('Stadtgeschichte|bei der Stadtgeschichte|mosaik|#8a6a90|#d0a8c8') },
     dinge: [['regal', 0, 0], ['lesetisch', 2, 0], ['sessel', 3, 1], ['kakaowagen', 0, 2], ['stuhl', 2, 2], ['teppich', 1, 1], ['globus', 4, 0], ['kartenstaender', 6, 0], ['hocker', 5, 1], ['sessel', 6, 3], ['karteischrank', 0, 3], ['karteischrank', 2, 3], ['leiter', 1, 4], ['kiste', 0, 6], ['buecherstapel', 2, 5], ['ruestung', 6, 4], ['vitrine', 3, 5], ['standuhr', 5, 4], ['bank', 5, 6]] },
   nacht10: { karte: ['GGGGUUUU', 'GGGGUUUU', 'GGGGUUUU', 'TTTTTSSS', 'TTTTTSSS', 'PPPPPSSS', 'PPPPPPPP', 'PPPPPPPP'], n: 8, stufe: 3, fein: 0, personen: ['alma', 'bartolo', 'conrad', 'dario', 'edda', 'fred', 'goldi'], taeter: 'alma', wo: 'U', ding: 'zahnrad', welt: 'laternaumorgen', jetzt: 1,
-    raeume: { ...ORT, P: raum('Turmplatz|auf dem Turmplatz|kopfstein|#c08a70') },
+    raeume: { ...ORT, P: raum('Marktplatz|auf dem Marktplatz|kopfstein|#c08a70') },
     loesung: { bartolo: [2, 1], edda: [5, 3], dario: [3, 4], conrad: [7, 5], '?': [4, 0], alma: [6, 2], goldi: [0, 6], fred: [1, 7] }, fest: { dario: [['auf', 'kurbel']] },
     dinge: [['uhrwerk', 5, 0], ['zifferblatt', 7, 0], ['werkbank', 4, 2], ['hocker', 6, 2], ['turmglocke', 0, 0], ['glockenseil', 2, 1], ['pendel', 3, 0], ['hocker', 0, 2], ['farbeimer', 2, 3], ['turmbank', 0, 3], ['kurbel', 3, 4], ['teppich', 1, 4], ['wendeltreppe', 5, 3], ['kiste', 7, 3], ['hebel', 7, 5], ['kakaowagen', 0, 5], ['bank1', 1, 7], ['stadtbrunnen', 2, 6], ['strassenlaterne', 5, 6], ['stadtrad', 7, 7], ['baum', 4, 7]] }
 };
