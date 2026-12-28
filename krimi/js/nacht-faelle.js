@@ -144,7 +144,7 @@ const NACHT_FAELLE = [
    taeter: 'alma',
    jetzt: 1,
    karte: ['GGGGUUUU','GGGGUUUU','GGGGUUUU','TTTTTSSS','TTTTTSSS','PPPPPSSS','PPPPPPPP','PPPPPPPP'],
-   raeume: {U:{name:'Uhrwerk',in:'beim Uhrwerk',boden:'dielen',ton:'#8a6a3f',tapete:'#d9b070'},G:{name:'Glockenstube',in:'in der Glockenstube',boden:'holz',ton:'#7a6a9a',tapete:'#a9a0d0'},T:{name:'Turmstube',in:'in der Turmstube',boden:'teppichboden',ton:'#8f5f78',tapete:'#e0b0b8'},S:{name:'Treppenhaus',in:'im Treppenhaus',boden:'hof',ton:'#5f7a94',tapete:'#a8bcd0'},P:{name:'Turmplatz',in:'auf dem Turmplatz',boden:'kopfstein',ton:'#c08a70',aussen:1}},
+   raeume: {U:{name:'Uhrwerk',in:'beim Uhrwerk',boden:'dielen',ton:'#8a6a3f',tapete:'#d9b070'},G:{name:'Glockenstube',in:'in der Glockenstube',boden:'holz',ton:'#7a6a9a',tapete:'#a9a0d0'},T:{name:'Turmstube',in:'in der Turmstube',boden:'teppichboden',ton:'#8f5f78',tapete:'#e0b0b8'},S:{name:'Treppenhaus',in:'im Treppenhaus',boden:'hof',ton:'#5f7a94',tapete:'#a8bcd0'},P:{name:'Marktplatz',in:'auf dem Marktplatz',boden:'kopfstein',ton:'#c08a70',aussen:1}},
    tueren: [[2,4,'u'],[2,2,'u'],[6,5,'u'],[3,1,'r']],
    fenster: [],
    dinge: [['uhrwerk',5,0],['zifferblatt',7,0],['werkbank',4,2],['hocker',6,2],['turmglocke',0,0],['glockenseil',2,1],['pendel',3,0],['hocker',0,2],['farbeimer',2,3],['turmbank',0,3],['kurbel',3,4],['teppich',1,4],['wendeltreppe',5,3],['kiste',7,3],['hebel',7,5],['kakaowagen',0,5],['bank1',1,7],['stadtbrunnen',2,6],['strassenlaterne',5,6],['stadtrad',7,7],['baum',4,7]],

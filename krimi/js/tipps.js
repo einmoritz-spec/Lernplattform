@@ -114,8 +114,8 @@ function* schluesse(m, s, klasse) {
   if (klasse == 3) {
     if (s.V.size == 1) for (const e of [...s.V, '?']) if (!s.da.has(e)) yield { t: 'dabei', e };
     for (const l of m.linien) { const w = m.E.filter((e) => s.C[e].some((k) => inLinie(m, k, l))); if (w.length == 1 && !s.da.has(w[0])) yield { t: 'linie', e: w[0], l }; }
-    if (!s.da.has('?')) for (const r of m.raeume) yield { t: 'regelRaum', e: '?', r };
-    for (const e of L) if (!s.da.has(e)) { yield { t: 'regelVoll', e }; yield { t: 'regelMuss', e }; }
+    if (!m.f.rest && !s.da.has('?')) for (const r of m.raeume) yield { t: 'regelRaum', e: '?', r };   // rest: gefragt ist nur, welches Feld übrig bleibt
+    if (!m.f.rest) for (const e of L) if (!s.da.has(e)) { yield { t: 'regelVoll', e }; yield { t: 'regelMuss', e }; }
   }
   if (klasse == 4) {
     for (const H of m.H) if (K.ZWEI[H.h[0]]) for (const e of [H.wer, H.h[1]]) if (!s.da.has(e)) yield { t: 'paar', e, h: H.nr, eng: true };
