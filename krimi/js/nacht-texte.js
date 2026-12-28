@@ -15,8 +15,8 @@ const NACHT = {
       vor: [
         { b: 'fest', t: 'Seit siebzig Jahren schlägt in Laternau die große Turmuhr. Noch nie ist sie stehen geblieben. Morgen früh um acht feiert die ganze Stadt den Geburtstag der Uhr.' },
         { b: 'fest', t: 'Heute Abend wird das Fest geprobt. Du schaust zu, mit deinem Hund Caruso. Seit ihr zwei den gestohlenen Maibaum gefunden habt, kennt euch hier jeder.' },
-        { b: 'fest', w: 'alma', t: 'Hier, ein Kakao für dich. Und Berta, hör doch mal, die Uhr! Sie klingt ganz heiser. Da stimmt etwas nicht.' },
-        { b: 'fest', w: 'berta', t: 'Ach, Alma! Die Uhr ist alt, da darf sie heiser klingen. Bring lieber den Kakao in den Turm. Alle warten schon, die Probe fängt gleich an!' },
+        { b: 'fest', w: 'alma', t: 'Hier, ein Kakao für dich. Und Berta, hör doch mal, die Uhr! Bei jedem Ticken knackt es. Da ist etwas kaputt!' },
+        { b: 'fest', w: 'berta', t: 'Ach, Alma! Die Uhr ist siebzig Jahre alt, da knackt es eben mal. Bring lieber den Kakao in den Turm. Alle warten schon, die Probe fängt gleich an!' },
         { b: 'probe', t: 'Du darfst kurz mit hinauf. Almas Wagen fährt im Lastenaufzug, du nimmst die Treppe.' },
         { b: 'probe', t: 'Hier oben soll das Fest beginnen: Conrad läutet die Glocke, sein Enkel Dario hilft ihm, und Bartolo zaubert am Turmfenster. Alma bringt allen Kakao.' },
         { b: 'probe', w: 'bartolo', t: 'Morgen lasse ich etwas verschwinden, etwas ganz Großes! Davon wird Laternau noch in hundert Jahren reden!' },
