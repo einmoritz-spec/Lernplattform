@@ -110,7 +110,7 @@ const APP = matchMedia('(max-width:900px),(max-height:560px),(pointer:coarse)');
 const bunt = (f) => FAELLE.indexOf(f) * 37 % 101;   // mischt die Orte, sonst kämen alle Fälle eines Orts hintereinander
 const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2) || a.karte.length - b.karte.length || bunt(a) - bunt(b));
 // Nach einem Fall für Lagebeziehungen kommt wieder einer, von klein nach groß wie in der Übersicht. Sonst nie, denn „neben“ heißt nur dort links oder rechts
-const danach = (f) => { const l = REIHE.filter((q) => !q.lage == !f.lage); if (f.lage) l.sort((a, b) => a.karte.length - b.karte.length); return l[l.indexOf(f) + 1]; };
+const danach = (f) => { const art = (q) => Math.max(reiter(q), LAGE - 1), l = REIHE.filter((q) => art(q) == art(f)); if (f.lage) l.sort((a, b) => a.karte.length - b.karte.length); if (ziel(f)) l.sort((a, b) => ZIELE.indexOf(ziel(a)) - ZIELE.indexOf(ziel(b))); return l[l.indexOf(f) + 1]; };
 const kreuz = (k, op, art = '') => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz ${art}" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
 const strich = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const ZEICHEN = {
