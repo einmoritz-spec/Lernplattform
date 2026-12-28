@@ -13,7 +13,7 @@ const FEST = {
   geschenk: { frage: 'Du schreibst ihm eine Karte. Was soll er bekommen?', wahl: [['socken', 'Dicke Socken'], ['buch', 'Ein Buch zum Vorlesen'], ['frei', 'Einen freien Tag']] },
   faelle: {
     fest1: {
-      uhr: ['6:00', '6:00'], ort: 'Nordstation', titel: 'Fünf zu wenig', art: 'Wo ist das Buch?', der: 'Das Fahrtenbuch', dem: 'dem Fahrtenbuch', tat: 'hat es hingelegt', taeter: 'fest_dilara',
+      uhr: ['6:00', '6:00'], ort: 'Nordstation', titel: 'Fünf zu wenig', bild: 'halle', art: 'Wo ist das Buch?', der: 'Das Fahrtenbuch', dem: 'dem Fahrtenbuch', tat: 'hat es hingelegt', taeter: 'fest_dilara',
       rest: 'Setze alle vier Figuren. Dann bleibt ein Feld übrig. Dort liegt das Fahrtenbuch.', ein: 'Im Fahrtenbuch steht, wo der Schlitten gelandet ist. Aber wo ist das Buch? Alle erzählen, wo sie heute früh waren.',
       fertig: 'Das Buch liegt in der Teeküche!', spruch: 'Oh. Das war dann wohl ich.', miene: 'ertappt0',
       vor: [
@@ -60,7 +60,7 @@ const FEST = {
       nach: [
         { b: 'f2fund', t: 'Du machst die Tür zum Dienstraum auf. Bosse kniet vor einem Schrank und erschrickt. Neben ihm liegt das Paket.' },
         { b: 'f2fund', t: 'Kein Name steht darauf, nur ein Anhänger hängt daran. Du greifst danach, aber Bosse ist schneller.' },
-        { b: 'f2fund', w: 'fest_bosse', m: 'still', t: '„Weil du fährst, auch wenn Feiertag ist.“ Das steht drauf. So, und jetzt ab in den Sack damit!', roh: 1 },
+        { b: 'f2fund', w: 'fest_bosse', m: 'still', t: '„Weil du fährst, auch wenn Feiertag ist.“ Das steht drauf. So, und jetzt ab in den Sack damit!' },
         { b: 'f2fund', w: 'fest_dilara', t: 'Halt, erst wiegen! Achthundert Gramm. Ich schreibe es auf.' },
         { b: 'f2fund', w: 'fest_corvin', t: 'Und schief geklebt. Eine Schande.' },
         { b: 'f2fund', w: 'fest_santa', t: 'Am Feiertag fahren? Das bin ja ich! Ist das Paket etwa für mich?', funk: 1 },
@@ -194,7 +194,7 @@ const FEST = {
       uhr: ['11:10', '0:10'], ort: 'Kiritimati', titel: 'Zurück an seinen Platz', art: 'Wer steht wo?', der: 'Das Paket', dem: 'dem Paket', tat: 'passt darauf auf', taeter: 'fest_bosse', jetzt: 1,
       rest: 'Hier kommt das Paket hin, genau an seinen alten Platz.', ein: 'Das Paket muss dorthin zurück, wo es in deinem alten Plan lag. Setze es zuerst. Wer steht wo Wache?', fertig: 'Geschafft, das Paket liegt wieder da!', spruch: 'Die Luft ist rein. Schnell, schieb es ins Fach!', miene: 'froh',
       vor: [
-        { b: 'briefe', w: 'fest_ernst', t: '„Unsere Rettungsschwimmerin schaut den ganzen Tag aufs Meer und darf nie rein. Kann sie etwas bekommen?“ Das steht in meinem.', roh: 1 },
+        { b: 'briefe', w: 'fest_ernst', t: '„Unsere Rettungsschwimmerin schaut den ganzen Tag aufs Meer und darf nie rein. Kann sie etwas bekommen?“ Das steht in meinem.' },
         { b: 'briefe', t: 'In allen fünf Briefen wünscht sich ein Kind etwas. Aber nicht für sich selbst, sondern für jemand anderen.' },
         { b: 'briefe', w: 'fest_asta', t: 'An die anderen denkt man oft erst zum Schluss. Darum sind sie zu spät gekommen.' },
         { reihe: [
@@ -266,7 +266,7 @@ const FEST = {
         { b: 'heimkehr', w: 'fest_santa', t: 'Ach. Keiner da.' },
         { b: 'heimkehr', t: 'Er hängt die Mütze auf und geht am Sessel vorbei. Er sieht das Paket nicht!' },
         { b: 'entdeckt', t: 'Caruso hält es nicht aus. Er läuft zum Sessel und legt die Schnauze auf das Paket. Der Weihnachtsmann dreht sich um.' },
-        { b: 'entdeckt', w: 'fest_santa', t: '„Weil du an alle denkst.“ Für wen ist denn das?', roh: 1 },
+        { b: 'entdeckt', w: 'fest_santa', t: '„Weil du an alle denkst.“ Für wen ist denn das?' },
         { b: 'entdeckt', t: 'Er sucht auf seiner langen Liste und findet niemanden, der passt. Da kommt Dilara aus ihrem Versteck, nimmt den Stift und schreibt ihn dazu.' },
         { b: 'entdeckt', w: 'fest_santa', m: 'still', t: 'Für mich? Und wie macht man so etwas auf? Ich mache sie sonst immer nur zu.' },
         { b: 'geschenk', wenn: 'socken', t: 'Du zeigst es ihm. Dicke Socken! Er zieht sie sofort an und wackelt mit den Zehen. Dann putzt er lange seine Brille.' },
@@ -280,6 +280,6 @@ const FEST = {
   },
   unten: [['b', 'fest_bosse', 'Ein Knoten wie an den Zügeln. Der ist von Bosse!'], ['c', 'fest_corvin', 'Eine vollkommene Schleife. So bindet nur Corvin!'], ['d', 'fest_dilara', 'Kariertes Papier, mit dem Lineal gefaltet. Das war Dilara!'], ['e', 'fest_ernst', 'Küchengarn und eine Zimtstange. Das war Ernst!'], ['f', 'fest_fenja', 'Im Knoten steckt ein Heuhalm. Das war Fenja!']],
   ende: ['Frohe Weihnachten', 'Sechs Pakete, zehn Fälle und einmal um die ganze Welt. Alle Pakete sind da, wo sie hingehören.', 'Lies in deinem Notizbuch die ersten Buchstaben der fünf Räume.'],
-  raeume: [['New York', 'Dienstraum'], ['Reykjavík', 'Aufsichtsraum'], ['Kolkata', 'Nusskammer'], ['Sydney', 'Klubraum'], ['Kiritimati', 'Empfang']]
+  raeume: { fest2: 'Dienstraum', fest3: 'Aufsichtsraum', fest5: 'Nusskammer', fest6: 'Klubraum', fest7: 'Empfang' }
 };
 if (typeof module != 'undefined') module.exports = FEST;
