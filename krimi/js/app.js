@@ -61,8 +61,18 @@ let stand = lade();
 const sichere = () => { try { localStorage.setItem(SCHLUESSEL, JSON.stringify(stand)); } catch { } };
 
 /* ---------- Übersicht: eine Stufe auf einmal, darin die feinen Stufen als Gruppen. Pläne entstehen erst, wenn sie ins Bild kommen ---------- */
-const STUFE = ['', 'Sehr leicht', 'Leicht', 'Mittel', 'Schwer', 'Knifflig'], FEIN = ['', 'Zum Einstieg', 'Zum Üben', 'Für Schnelle'], WAHL = 'krimi.stufe', LAGE = 6, reiter = (f) => f.lage ? LAGE : f.stufe;   // Lagebeziehungen haben einen eigenen Reiter neben den fünf Stufen
-let stufe = 1; try { stufe = Math.min(LAGE, Math.max(1, +localStorage.getItem(WAHL) || 1)); } catch { }
+const STUFE = ['', 'Sehr leicht', 'Leicht', 'Mittel', 'Schwer', 'Knifflig'], FEIN = ['', 'Zum Einstieg', 'Zum Üben', 'Für Schnelle'], WAHL = 'krimi.stufe', LAGE = 6, REISE = 7, reiter = (f) => f.lage ? LAGE : ziel(f) ? REISE : f.stufe;   // Lagebeziehungen und Weltreise haben eigene Reiter neben den fünf Stufen
+// Weltreise: Orte mit reise: 1, 2, 3 … in vorrat-*.js. Ein Ort ist geschafft, wenn alle seine Fälle gelöst sind, dann ist sein Stempel im Pass
+const ZIELE = Object.entries(Krimi.ORTE).filter(([, o]) => o.reise).sort((a, b) => a[1].reise - b[1].reise).map(([k, o]) => ({ k, n: o.n })), ziel = (f) => ZIELE.find((z) => z.k == f.welt);
+const STEMPEL = {   // Bild im Stempel, einfarbig, im Feld -30 bis 30
+  paris: '<path d="M-3-26h6Q5 4 21 24H9Q7 13 0 13T-9 24H-21Q-5 4-3-26Z"/><path d="M-10-3H10M-14 8H14"/>',
+  kairo: '<path d="M-24 12Q0 20 26 10 22 24 10 24H-12Q-22 22-24 12Z"/><path d="M-20 6Q4-6 14-26 24-8 22 4Z"/>',
+  nairobi: '<path d="M-27 14V-8Q-27-14-21-14H10Q18-14 21-6L26 4V14H20A7 7 0 0 0 6 14H-6A7 7 0 0 0-20 14Z"/><path class="luecke" d="M-20-7h8v7h-8zM-8-7h8v7h-8zM4-7h7l4 7H4z"/><circle cx="-13" cy="15" r="4.500"/><circle cx="13" cy="15" r="4.500"/>',
+  tokio: '<path d="M1 10Q-8 2-26 2-26-14-14-20-8-24-3-18L0-8 4-18Q8-24 14-20 26-14 26 2 10 2 1 10Z"/><path d="M0 8Q2 18-4 27"/>',
+  antarktis: '<path d="M-27 16L-17-8-9-3 0-25 11-10 16-14 27 16Z"/><path d="M-26 24q6-5 13 0t13 0 13 0 13 0" fill="none"/>',
+};
+const stempel = (z) => { const l = FAELLE.filter((f) => ziel(f) == z), g = geloest(l), da = g == l.length; return `<button data-ziel="${z.k}" class="stempel${da ? ' da' : ''}" aria-label="${z.n}: ${da ? 'Stempel geschafft' : `${g} von ${l.length} Fällen gelöst`}"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="45"/><circle r="38" class="innen"/><g>${STEMPEL[z.k]}</g></svg><b>${z.n}</b><span>${da ? 'Geschafft' : `${g} von ${l.length}`}</span></button>`; };
+let stufe = 1; try { stufe = Math.min(REISE, Math.max(1, +localStorage.getItem(WAHL) || 1)); } catch { }
 const merkeStufe = (n) => { stufe = n; try { localStorage.setItem(WAHL, n); } catch { } };
 const geloest = (l) => l.filter((f) => stand[f.id]?.fertig == 1).length;
 const punkte = (n) => `<i class="pu" aria-hidden="true">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="an"' : ''}></i>`).join('')}</i>`;
@@ -74,15 +84,15 @@ function kachel(f) {
 function uebersicht() {
   document.title = 'Krimi-Rätsel'; faerbe('#ecdcb6');
   $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header>
-    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}<button data-stufe="${LAGE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen('neben', { seite: true })}</svg><span>Lagebeziehungen</span></button></div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
+    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}<button data-stufe="${LAGE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen('neben', { seite: true })}</svg><span>Lagebeziehungen</span></button><button data-stufe="${REISE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="30" cy="30" r="25"/><path d="M5 30h50M30 5q-22 25 0 50M30 5q22 25 0 50"/></g></svg><span>Weltreise</span></button></div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
   $('.stufen').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; merkeStufe(+b.dataset.stufe); liste(); if ($('#liste').getBoundingClientRect().top < 0) $('#liste').scrollIntoView(); };
-  $('#liste').onclick = (e) => { if (e.target.closest('a')) oben = scrollY; };
+  $('#liste').onclick = (e) => { if (e.target.closest('a')) oben = scrollY; const s = e.target.closest('[data-ziel]'); if (s) $('#ziel-' + s.dataset.ziel).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
   liste();
 }
 function liste() {
-  const l = REIHE.filter((f) => reiter(f) == stufe), gruppen = (stufe == LAGE ? [4, 5, 6].map((n) => [`${n} × ${n} Felder`, l.filter((f) => f.karte.length == n)]) : [1, 2, 3].map((n) => [FEIN[n], l.filter((f) => f.fein == n)])).filter(([, g]) => g.length), rest = stufe == LAGE ? [] : l.filter((f) => !f.fein); if (rest.length) gruppen.push(['', rest]);
+  const l = REIHE.filter((f) => reiter(f) == stufe), gruppen = (stufe == REISE ? ZIELE.map((z) => [z.n, l.filter((f) => ziel(f) == z), z.k]) : stufe == LAGE ? [4, 5, 6].map((n) => [`${n} × ${n} Felder`, l.filter((f) => f.karte.length == n)]) : [1, 2, 3].map((n) => [FEIN[n], l.filter((f) => f.fein == n)])).filter(([, g]) => g.length), rest = stufe >= LAGE ? [] : l.filter((f) => !f.fein); if (rest.length) gruppen.push(['', rest]);
   document.querySelectorAll('.stufen button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.stufe == stufe));
-  $('#liste').innerHTML = (stufe == LAGE ? '<p class="lagetext">Links neben, rechts neben, über, unter, vor, hinter, zwischen: Hier zählt, wo genau jemand war. „Neben“ heißt in diesen Fällen nur links oder rechts.</p>' : '') + gruppen.map(([t, g]) => `<section><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
+  $('#liste').innerHTML = (stufe == LAGE ? '<p class="lagetext">Links neben, rechts neben, über, unter, vor, hinter, zwischen: Hier zählt, wo genau jemand war. „Neben“ heißt in diesen Fällen nur links oder rechts.</p>' : stufe == REISE ? `<p class="lagetext">Eine Reisegruppe, fünf Ziele, und überall fehlt etwas. Löse alle Fälle an einem Ort, dann bekommst du seinen Stempel.</p><div class="pass">${ZIELE.map(stempel).join('')}</div>` : '') + gruppen.map(([t, g, k]) => `<section${k ? ` id="ziel-${k}"` : ''}><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
   schau?.disconnect(); schau = new IntersectionObserver((e) => { for (const q of e) if (q.isIntersecting) { schau.unobserve(q.target); q.target.innerHTML = Krimi.plan(FAELLE.find((f) => f.id == q.target.dataset.plan), { schilder: false }); } }, { rootMargin: '500px 0px' });
   document.querySelectorAll('[data-plan]').forEach((q) => schau.observe(q));
 }
@@ -100,7 +110,7 @@ const APP = matchMedia('(max-width:900px),(max-height:560px),(pointer:coarse)');
 const bunt = (f) => FAELLE.indexOf(f) * 37 % 101;   // mischt die Orte, sonst kämen alle Fälle eines Orts hintereinander
 const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2) || a.karte.length - b.karte.length || bunt(a) - bunt(b));
 // Nach einem Fall für Lagebeziehungen kommt wieder einer, von klein nach groß wie in der Übersicht. Sonst nie, denn „neben“ heißt nur dort links oder rechts
-const danach = (f) => { const l = REIHE.filter((q) => !q.lage == !f.lage); if (f.lage) l.sort((a, b) => a.karte.length - b.karte.length); return l[l.indexOf(f) + 1]; };
+const danach = (f) => { const art = (q) => Math.max(reiter(q), LAGE - 1), l = REIHE.filter((q) => art(q) == art(f)); if (f.lage) l.sort((a, b) => a.karte.length - b.karte.length); if (ziel(f)) l.sort((a, b) => ZIELE.indexOf(ziel(a)) - ZIELE.indexOf(ziel(b))); return l[l.indexOf(f) + 1]; };
 const kreuz = (k, op, art = '') => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz ${art}" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
 const strich = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const ZEICHEN = {

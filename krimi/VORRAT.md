@@ -22,6 +22,7 @@ Kr.dazu({
 - `s: 1` = hier kann eine Figur sein, dann braucht `wo` Verb und Ort („saß auf dem Thron“). `flach` = liegt am Boden. `w`, `h` = Felder. `licht: 1` = leuchtet im Plan.
 - `wo` steht immer im Dativ. „einem“, wenn es mehrere geben kann, „dem“ bei etwas Einmaligem. Fünfte Angabe `'n'` bei sächlichen Wörtern (das Schild), auch bei „dem“. Das Wort steht auch im Akkusativ, also keine Adjektive und keine Mehrzahl.
 - Bei Böden rechnet `rc(x,y,b,h,ton,rundung)` ab der Feldecke, `st(pfad,deckkraft,breite)` mit absoluten Punkten (`X`, `Y`). `t(0…1)` mischt Grundton und dunklen Ton, `z()` ist Zufall.
+- `reise: 1` an einem Ort nimmt ihn in die Weltreise auf, die Zahl ist die Reihenfolge. Für echte Orte gelten die Regeln in `README.md`, Abschnitt Weltreise.
 - Kennungen sind in allen Dateien einmalig, `dazu` meldet Doppelte.
 
 ## So wird gezeichnet
