@@ -57,6 +57,7 @@ const SPEZIAL = {
   "mathe/sachaufgaben": [["sachaufgabe", { modus: "loesen" }], ["sachaufgabe", { modus: "frage" }, "Frage finden"], ["sachaufgabe", { modus: "zuviel" }, "Überflüssiges streichen"]],
   "mathe/daten-diagramme": [["daten", { modus: "strichliste" }], ["daten", { modus: "diagramm" }, "Diagramm zeichnen"], ["daten", { modus: "lesen" }, "Diagramm lesen"]],
   "mathe/zufall": [["zufall", { modus: "saeckchen" }], ["zufall", { modus: "rad" }, "Glücksrad"], ["zufall", { modus: "wuerfeln" }, "Würfelexperiment"]],
+  "mathe/orientierung-raum": [["krimi", { lage: 4, fall: null, wortAn: true }, "Lagebeziehungen, 4 × 4, zum Einstieg"], ["krimi", { lage: 5, fall: null, wortAn: true }, "Lagebeziehungen, 5 × 5, zum Üben"], ["krimi", { lage: 6, fall: null, wortAn: true }, "Lagebeziehungen, 6 × 6, für Schnelle"]],
   "mathe/kombinatorik": [["sachaufgabe", { modus: "loesen" }], ["futoshiki", {}, "Knobeln mit größer und kleiner"], ["sudoku", {}, "Sudoku"], ["krimi", {}, "Krimi-Rätsel"]],
   "mathe/wuerfelgebaeude": [["wuerfelbau", { modus: "bauplan" }], ["wuerfelbau", { modus: "zaehlen" }, "Würfel zählen"]],
   "mathe/muster-folgen": [["muster", { modus: "formen" }], ["muster", { modus: "zahlen" }, "Zahlenfolgen"], ["muster", { modus: "wachsend" }, "Wachsende Muster"]],

@@ -27,9 +27,17 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 
 `karte` hat je Zeichen ein Feld mit dem Buchstaben des Raums, `.` liegt außerhalb. `dinge` sind `[Name, Spalte, Reihe, { w, h }]`, gezählt ab 0, ebenso `loesung`. Auf Dinge mit `s: 1` in `zeichnen.js` kann jemand sein, auf andere nicht.
 
-Hinweise sind `[Art, Angabe …]`, der Satz entsteht daraus in `kern.js`, Text und Rechnung können also nicht auseinanderlaufen. „Neben“ heißt direkt links, rechts, darüber oder darunter und im selben Raum. `spuren` sind Hinweise außerhalb der Karten, bei Hinweisen zu einer Figur steht sie am Ende. `schilder` zeigt am Raum die Zahl der Figuren. Bei `luege` ist genau eine Aussage falsch, die der gesuchten Figur.
+Hinweise sind `[Art, Angabe …]`, der Satz entsteht daraus in `kern.js`, Text und Rechnung können also nicht auseinanderlaufen. „Neben“ heißt direkt links, rechts, darüber oder darunter und im selben Raum, außer der Fall legt es mit `woerter` anders fest. `spuren` sind Hinweise außerhalb der Karten, bei Hinweisen zu einer Figur steht sie am Ende. `schilder` zeigt am Raum die Zahl der Figuren. Bei `luege` ist genau eine Aussage falsch, die der gesuchten Figur.
 
 Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buchstabe hat überall dieselbe Farbe. Greta fährt Rollstuhl, sie „steht“ nicht und sitzt nicht auf Stühlen.
+
+## Wörter und Lagebeziehungen
+
+`woerter` an einem Fall legt fest, welche Wörter gelten: `neben: 'seite'` heißt nur links oder rechts, `an` sind die Hinweisarten, die gewürfelt und vorgeschlagen werden, `text` ist der eigene Wortlaut (`{ ueber: 'hinter', unter: 'vor' }`). Satz, Rechnung und Tipps richten sich danach. Fehlt `woerter`, bleibt alles wie oben. Alle Wörter mit Beispiel stehen in `WOERTER` in `kern.js`, die Auswahl für Lagebeziehungen in `LAGEWOERTER`.
+
+„Über“, „unter“, „links neben“, „rechts neben“ und „zwischen“ meinen immer das Feld direkt am Gegenstand, im selben Raum. Zu Figuren geht nur „weiter oben als“ und so weiter, denn zwei Figuren stehen nie in derselben Reihe oder Spalte.
+
+Zwölf Fälle mit `lage: 1` stehen in der Übersicht unter „Lagebeziehungen“ und im Arbeitsblatt-Editor auf der Themenseite. Ihre Geschichten stehen in `tools/geschichten_lage.txt`, gebaut werden sie wie die leichten Fälle. „Unter“ kommt nicht bei Dingen vor, unter denen man wirklich sein kann (Tisch, Baum, Sonnenschirm), siehe `DARUNTER` in `krimi-pruefen.js`.
 
 ## Stufen
 

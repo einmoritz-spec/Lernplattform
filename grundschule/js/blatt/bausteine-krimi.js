@@ -38,15 +38,27 @@ const stein = (f, id, F, miene) => { const [x, y] = f.loesung[id], w = V.WELT[f.
 
 /* ---------- Fall des Bausteins: geprüft und nur einmal je Stand ---------- */
 const FALL = new WeakMap();
-function fallVon(d) { if (!d.fall || typeof d.fall !== "object") d.fall = beispiel(); let f = FALL.get(d.fall); if (!f) FALL.set(d.fall, f = V.sauber(d.fall)); return f; }
+function fallVon(d) { if (!d.fall || typeof d.fall !== "object") d.fall = d.lage ? lageFall(d.lage) : beispiel(); let f = FALL.get(d.fall); if (!f) FALL.set(d.fall, f = V.sauber(d.fall)); return f; }
 const beispiel = () => V.ausFertig(V.fertige().find(f => f.id === "hausschuh") || V.fertige()[0]);
+/* Fertige Rätsel zu Lagebeziehungen: d.lage = Größe des Plans (4 bis 6), der Fall wird beim ersten Zeigen ausgesucht. nach: das nächste nach diesem Titel */
+function lageFall(n, nach) { const alle = V.fertige().filter(f => f.lage), l = alle.filter(f => f.karte.length === +n), q = l.length ? l : alle, i = nach ? q.findIndex(f => f.titel === nach) + 1 : Math.floor(Math.random() * q.length); return V.ausFertig(q[i % q.length]); }
 const BEFUND = new WeakMap(), befund = f => { let b = BEFUND.get(f); if (!b) BEFUND.set(f, b = P.befund(f)); return b; };
 
 /* ---------- Texte ---------- */
 const auszeichnen = s => s.replace(/<b>|<\/b>/g, "**"), hinweise = (f, id) => (f.hinweise[id] || []).map(e => auszeichnen(P.text(f, id, e, schuetze))).filter(t => t.trim());
 const regelText = f => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${schuetze(P.klein(f.der))}.`;
 const spuren = f => [...(f.schilder ? [`Die **Zahl am Raumschild** sagt, wie viele Figuren in dem Raum waren. ${schuetze(f.der)} zählt nicht mit.`] : []), ...f.spuren.map(e => auszeichnen(P.text(f, null, e, schuetze))).filter(t => t.trim())];
-const mitNeben = f => Object.values(f.hinweise).flat().some(e => e.h && /neben$/.test(e.h[0])), NEBEN = "**Neben** heißt: direkt links, rechts, darüber oder darunter und im selben Raum.";
+/* Was die Wörter heißen: ein Satz bei den Regeln oder der Wörterkasten mit kleinen Bildern */
+const benutzt = f => Object.values(f.hinweise).flat().filter(e => e.h).map(e => e.h), wortSatz = f => auszeichnen(schuetze(P.KERN.erklaere(f, benutzt(f).map(h => h[0])).replace(/<b>/g, "\u0001").replace(/<\/b>/g, "\u0002")).replace(/\u0001/g, "<b>").replace(/\u0002/g, "</b>"));
+const KASTEN = ["auf", "neben", "linksneben", "rechtsneben", "ueber", "unter", "zwischen", "nichtneben", "ganz", "aussen", "innen", "links", "rechts", "oben", "unten"];
+function woerterkasten(f, c, w, sw) {
+  const l = [], H = benutzt(f); for (const k of KASTEN) { if (k === "ganz") for (const wo of ["oben", "unten", "links", "rechts"]) { if (H.some(h => h[0] === k && h[1] === wo)) l.push([k, "ganz " + wo, wo]); } else if (H.some(h => h[0] === k)) l.push([k, k === "auf" ? "auf" : P.KERN.wort(f, k)]); }
+  if (!l.length) return null; const k = Math.max(8.5, c.size * PT * 1.75), p = 2.2, br = l.map(q => k + 1.8 + txtBreite(q[1], { fam: c.fam, size: c.size, fett: true })), iw = w - 2 * p; let sp = Math.min(l.length, Math.floor((iw + 4) / (Math.max(...br) + 4))) || 1; if (l.length > sp && l.length % sp === 1 && sp > 2) sp--;
+  const sw1 = iw / sp; let s = "", y = p; l.forEach((q, i) => { const x = p + (i % sp) * sw1, yy = y + Math.floor(i / sp) * (k + 1.8); s += `<g transform="translate(${r2(x)} ${r2(yy)}) scale(${r2(k / 60 * 1000) / 1000})">${P.KERN.zeichen(q[0], { seite: f.woerter?.neben === "seite", wo: q[2], sw })}</g>` + txt(x + k + 1.8, yy + k / 2 + c.size * PT * .33, q[1], { fam: c.fam, size: c.size, fett: true, farbe: INK }); });
+  y += Math.ceil(l.length / sp) * (k + 1.8); if (l.some(q => K_NAH.has(q[0]))) { const z = AB.satz("Gemeint ist immer das Feld direkt am Gegenstand, im selben Raum.", { x0: p, y0: y - .4, w: iw, fam: c.fam, size: c.size * .9, lh: 1.25, einfach: true }); s += z.svg; y += z.h + .4; }
+  return { svg: S.rect(0, 0, w, y + p - 1.2, { fill: sw ? "#ffffff" : CREME, farbe: INK, d: .45, rx: 2.2 }) + s, h: y + p - 1.2 };
+}
+const K_NAH = new Set(["neben", "linksneben", "rechtsneben", "ueber", "unter", "zwischen", "nichtneben"]);
 
 /* ---------- Teile des Blatts ---------- */
 const titelSatz = (t, w, size) => { const z = [], W = t.split(/\s+/); let a = ""; for (const q of W) { const n = a ? a + " " + q : q; if (a && txtBreite(n, { fam: FAM, size }) > w) { z.push(a); a = q; } else a = n; } z.push(a); return z; };
@@ -103,13 +115,14 @@ AB.baustein("krimi", {
   neu: () => ({ fall: beispiel(), farbig: "farbe", feld: "neben", plan: "m", spalten: "auto", titelAn: true, einAn: true, regelAn: true, bilderAn: true, schildAn: true, legendeAn: true, warAn: true, wegAn: true }),
   anw: "Lies die Hinweise. Wer war wo? Trage alle ein und finde heraus, wer es war.",
   f: [{ t: "eigen", k: "krimiEd", l: "Dein Rätsel", html: d => { const f = fallVon(d), b = befund(f), n = b.liste.filter(q => q.art !== "tipp").length; return `<button class="kr-karte" data-a="krimiBauen"><span class="kr-karte-bild">${Krimi.plan(zumZeichnen(f), { schilder: false, schatten: false })}</span><span class="kr-karte-txt"><b>${AB.x(f.titel)}</b><small>${f.karte.length} × ${f.karte.length} Felder${b.weg?.fertig && b.eindeutig ? ", " + STUFE[b.weg.stufe] + (b.weg.fein ? " " + P.FEIN[b.weg.fein] : "") : ""}</small><i class="${b.fertig ? "gut" : "nicht"}">${b.fertig ? "Geht auf, genau eine Lösung" : n === 1 ? "Eine Sache stimmt noch nicht" : n + " Sachen stimmen noch nicht"}</i></span></button><button class="kr-bauen" data-a="krimiBauen">Rätsel bauen und bearbeiten</button>`; } },
+    { t: "eigen", k: "krimiLage", l: "Rätsel zu Lagebeziehungen", wenn: d => d.lage && !d.begonnen, html: d => `<div class="kr-lage"><div class="wg-seg">${[4, 5, 6].map(n => `<button data-a="krimiLage" data-n="${n}" class="${+d.lage === n ? "an" : ""}" aria-pressed="${+d.lage === n}">${n} × ${n}</button>`).join("")}</div><button class="kr-bauen" data-a="krimiLage">Anderes Rätsel</button></div>` },
     { t: "wahl", k: "farbig", l: "Farben", o: [["farbe", "Farbig"], ["sw", "Schwarz-Weiß"]], std: "farbe", gruppe: "aussehen" },
     { t: "wahl", k: "feld", l: "Eintragen", o: [["neben", "Im kleinen Plan"], ["plan", "Im großen Plan"]], std: "neben", gruppe: "aufgabe" },
     { t: "wahl", k: "plan", l: "Größe des Plans", o: [["k", "Klein"], ["m", "Mittel"], ["g", "Groß"]], std: "m", gruppe: "aussehen" },
     { t: "wahl", k: "spalten", l: "Karten nebeneinander", o: [["auto", "Automatisch"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "auto", gruppe: "aussehen" },
     { t: "an", k: "titelAn", l: "Titel", standard: true, gruppe: "aussehen" }, { t: "an", k: "einAn", l: "Geschichte", standard: true, gruppe: "aussehen" }, { t: "an", k: "bilderAn", l: "Bilder der Figuren", standard: true, gruppe: "aussehen" }, { t: "an", k: "schildAn", l: "Raumnamen im Plan", standard: true, gruppe: "aussehen", wenn: d => !fallVon(d).schilder },
-    { t: "an", k: "regelAn", l: "Regeln", standard: true, gruppe: "hilfen" }, { t: "an", k: "legendeAn", l: "So trägst du ein", standard: true, gruppe: "hilfen" }, { t: "an", k: "warAn", l: "Zeile „Es war“", standard: true, gruppe: "aufgabe" }, { t: "an", k: "tippsAn", l: "Tippkarten auf eigener Seite", standard: false, gruppe: "hilfen" }, { t: "an", k: "wegAn", l: "Reihenfolge auf der Lösung", standard: true, gruppe: "hilfen" }],
-  aktion: { krimiBauen(d) { AB.krimiEd?.oeffnen(d, { start: false }); } },
+    { t: "an", k: "regelAn", l: "Regeln", standard: true, gruppe: "hilfen" }, { t: "an", k: "wortAn", l: "Wörterkasten mit Bildern", standard: false, gruppe: "hilfen" }, { t: "an", k: "legendeAn", l: "So trägst du ein", standard: true, gruppe: "hilfen" }, { t: "an", k: "warAn", l: "Zeile „Es war“", standard: true, gruppe: "aufgabe" }, { t: "an", k: "tippsAn", l: "Tippkarten auf eigener Seite", standard: false, gruppe: "hilfen" }, { t: "an", k: "wegAn", l: "Reihenfolge auf der Lösung", standard: true, gruppe: "hilfen" }],
+  aktion: { krimiLage(d, s) { const n = +(s.n || d.lage); d.fall = lageFall(n, n === +d.lage ? fallVon(d).titel : ""); d.lage = n; }, krimiBauen(d) { AB.krimiEd?.oeffnen(d, { start: false }); } },
   /* Das Rätsel soll auf eine Seite passen: notfalls Plan und Schrift in kleinen Schritten verkleinern */
   render(d, c0) {
     const r = this._raetsel(d, c0); if (!d.tippsAn || c0.loes) return r; const f = fallVon(d), b = befund(f), k = b.eindeutig && KrimiTipps.blatt(f, c0, c0.w, { sw: d.farbig === "sw", F: farben(f), f, bild: d.bilderAn === false ? null : id => bildUri(["tk", d.farbig, JSON.stringify(f.wer[id]), f.welt].join("|"), () => portrait(f, id, { h: 120, sw: d.farbig === "sw" })) }); if (!k) return r;
@@ -127,7 +140,8 @@ AB.baustein("krimi", {
     const schilder = d.schildAn !== false || f.schilder, im = d.feld === "plan";
     /* Kopf: Titel, Geschichte und Regel */
     const kopf = w => { let s = "", yy = 0; if (d.titelAn !== false && f.titel.trim()) { let gr = c.size * 1.75; const z0 = titelSatz(f.titel, w, gr); if (z0.length > 1) gr = Math.max(c.size * 1.35, Math.min(gr, gr * w * 1.96 / txtBreite(f.titel, { fam: FAM, size: gr }))); for (const z of titelSatz(f.titel, w, gr)) { yy += gr * PT * 1.05; s += txt(0, yy - gr * PT * .2, z, { fam: FAM, size: gr, farbe: INK }); } yy += 1.2; }
-      const text = [...(d.einAn !== false && f.ein.trim() ? [schuetze(f.ein)] : []), ...(d.regelAn !== false ? [regelText(f) + (mitNeben(f) ? " " + NEBEN : "")] : [])]; for (const t of text) { const z = AB.satz(t, { x0: 0, y0: yy, w, fam: c.fam, size: c.size, lh: 1.3, einfach: true }); s += z.svg; yy += z.h + 1; }
+      const text = [...(d.einAn !== false && f.ein.trim() ? [schuetze(f.ein)] : []), ...(d.regelAn !== false ? [[regelText(f), d.wortAn ? "" : wortSatz(f)].filter(Boolean).join(" ")] : [])]; for (const t of text) { const z = AB.satz(t, { x0: 0, y0: yy, w, fam: c.fam, size: c.size, lh: 1.3, einfach: true }); s += z.svg; yy += z.h + 1; }
+      const wk = d.wortAn ? woerterkasten(f, c, w, sw) : null; if (wk) { yy += 1; s += S.g(0, yy, wk.svg); yy += wk.h + 1; }
       const sp = spuren(f); if (sp.length) { let i = "", h = 2; for (const t of sp) { const z = AB.satz(t, { x0: 6.5, y0: h, w: w - 10, fam: c.fam, size: c.size, lh: 1.3, einfach: true }); i += z.svg + S.kreis(4, h + c.size * PT * .75, .8, { fill: sw ? INK : "#c4424c", farbe: "none" }); h += z.h + .6; } h += 1.6; yy += 1; s += S.rect(0, yy, w, h, { fill: sw ? "#ffffff" : "#f7ecd2", farbe: INK, d: .5, rx: 2.2 }) + S.g(0, yy, i); yy += h + 1; }
       return { svg: s, h: yy }; };
     const spAuto = (w, max) => { const s = +d.spalten; if (s >= 1 && s <= 4 && (w - (s - 1) * 3) / s >= 30) return s; const mind = c.size * PT * (o.bilder ? 12.6 : 10); let n = Math.max(1, Math.min(max, Math.floor((w + 3) / (mind + 3)))); const l = f.personen.length + 1; if (n === 3 && l === 4) n = 2; return n; };

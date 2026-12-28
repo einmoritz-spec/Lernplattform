@@ -18,6 +18,9 @@ for (const f of F) {
   const saetze = [...f.personen.flatMap((w) => f.hinweise[w].map((h) => Kern.satz(f, Leute.L[w].n, h, (i) => Leute.L[i].n))), ...f.spuren.map((h) => Kern.satz(f, f.personen.includes(h.at(-1)) && h.length > 3 ? Leute.L[h.at(-1)].n : '', h, (i) => Leute.L[i].n))];
   if (f.stufe < 3) { const w = P.weg(V.ausFertig(f)); if (w.stufe != f.stufe || w.fein != f.fein) m.push(`gemessen Stufe ${w.stufe}.${w.fein}, angegeben ${f.stufe}.${f.fein}`); if (w.zuletzt != '?') m.push('Das Gesuchte steht nicht als Letztes fest'); if (f.personen.some((q) => f.hinweise[q].length > 2)) m.push('zu viele Hinweise für eine Figur'); }
   if (saetze.some((s) => !s || /undefined/.test(s))) m.push('Satz fehlt');
+  // Fälle für Lagebeziehungen: nur die eingeschalteten Wörter, mindestens drei verschiedene Lagewörter
+  if (f.lage) { const h = f.personen.flatMap((w) => f.hinweise[w].map((q) => q[0])); if (h.some((k) => !Kern.an(f).includes(k))) m.push('ausgeschaltetes Wort'); if (new Set(h.filter((k) => k != 'in' && k != 'auf')).size < 3) m.push('zu wenige Lagewörter'); }
+  else if (f.woerter) m.push('eigene Wörter ohne lage');
   schlecht += m.length; const ohneRegel = f.luege ? '' : `, ohne die Regel „allein“ ${suche(f, { grenze: 99 }).length}`;
   console.log(m.length ? 'FEHLER' : 'ok    ', f.id, `${n} × ${n}, ${L.length} Lösung${ohneRegel}`, m.join('; ')); if (process.argv[2]) saetze.forEach((s) => console.log('        ' + s.replace(/<.?b>/g, '')));
 }

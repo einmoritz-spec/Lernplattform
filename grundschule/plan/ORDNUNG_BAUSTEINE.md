@@ -126,6 +126,9 @@ Ein Eintrag `krimi`, neben Sudoku unter Mathe, „Zahlen“, und über `ZUSATZ` 
 - Alles bleibt möglichst auf einer Seite: Plan und Schrift werden in kleinen Schritten kleiner.
 - **Stufen:** fünf, in „Sehr leicht“ und „Leicht“ dazu drei feine (zum Einstieg, zum Üben, für Schnelle), gemessen am Lösungsweg. Was sie bedeuten, steht in `krimi/README.md`. Welche es bei welcher Größe gibt, sagt `KrimiPruefen.feinFuer`.
 - **Fertiges Rätsel** auf der Startseite: Ort, Größe und Stufe wählen, `KrimiVorlagen.raetsel` würfelt Plan, Figuren, Hinweise und das Gesuchte. Trifft es die Stufe nicht genau, sagt der Editor das.
+- **Wörter für die Hinweise** (Startseite und Schritt Hinweise): „Alle üblichen“, „Lagebeziehungen“ oder „Selbst wählen“. Einstellbar sind die Wörter, die Bedeutung von „neben“ und der Wortlaut im Satz („über“ oder „hinter“). Gespeichert als `woerter` am Fall, geprüft in `woerterSauber`. Prüfung, Vorschläge, Tippkarten und „Fertiges Rätsel“ rechnen damit. Kommt ein ausgeschaltetes Wort noch vor, bietet der Editor „Austauschen“ an.
+- **Wörterkasten mit Bildern** (`wortAn`): zeigt die Lagewörter, die im Rätsel vorkommen, mit kleinem Bild.
+- **Lagebeziehungen:** Bausteine mit `lage: 4, 5` oder `6` ziehen einen der zwölf Fälle dieser Größe aus `krimi/js/faelle.js`. Sie stehen auf der Themenseite `mathe/orientierung-raum` und unter „Raum und Form“.
 - **Tippkarten** (Schalter „Tippkarten auf eigener Seite“, von sich aus aus): je Schritt eine Karte zum Ausschneiden mit dem Gedankengang, die Lösung steht auf dem Kopf. Gerechnet in `krimi/js/tipps.js`, gezeichnet in `krimi-tipps.js`. Nur wenn das Rätsel genau eine Lösung hat, und nie auf dem Lösungsblatt. Gibt `render` ein `neueSeite` zurück (Höhe in mm, auch in `br`), beginnt der Rest immer auf einer neuen Seite.
 - Test: `tools/test/krimi_test.js`, ohne Browser mit `--rechnen`.
 
