@@ -34,7 +34,7 @@ Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buc
 
 ## Wörter und Lagebeziehungen
 
-`woerter` an einem Fall legt fest, welche Wörter gelten: `neben: 'seite'` heißt nur links oder rechts, `an` sind die Hinweisarten, die gewürfelt und vorgeschlagen werden, `text` ist der eigene Wortlaut (`{ ueber: 'hinter', unter: 'vor' }`). Satz, Rechnung und Tipps richten sich danach. Fehlt `woerter`, bleibt alles wie oben. Alle Wörter mit Beispiel stehen in `WOERTER` in `kern.js`, die Auswahl für Lagebeziehungen in `LAGEWOERTER`.
+`woerter` an einem Fall legt fest, welche Wörter gelten: `neben: 'seite'` heißt nur links oder rechts, `an` sind die Hinweisarten, die gewürfelt und vorgeschlagen werden, `text` ist der eigene Wortlaut (`{ ueber: 'hinter', unter: 'vor' }`). Satz, Rechnung und Tipps richten sich danach. „Nächster Fall“ bleibt bei den Lagebeziehungen unter sich, damit „neben“ nicht mitten im Üben seine Bedeutung wechselt. Fehlt `woerter`, bleibt alles wie oben. Alle Wörter mit Beispiel stehen in `WOERTER` in `kern.js`, die Auswahl für Lagebeziehungen in `LAGEWOERTER`.
 
 „Über“, „unter“, „links neben“, „rechts neben“ und „zwischen“ meinen immer das Feld direkt am Gegenstand, im selben Raum. Zu Figuren geht nur „weiter oben als“ und so weiter, denn zwei Figuren stehen nie in derselben Reihe oder Spalte.
 
