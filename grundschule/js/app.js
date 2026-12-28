@@ -298,11 +298,14 @@ function buchChips(t) {
   return `<span class="chip-gruppe quellen-gruppe"><a class="im-buch" href="#" data-chipgruppe>${BUCH_SVG}Quellen (${rs.length})<svg class="pfeil" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a><span class="gruppe-liste quellen-liste">${inhalt}</span></span>`;
 }
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
+/* Illustration des Themas (js/themenbilder.js), am Handy der quadratische Ausschnitt; ohne Illustration das alte Bild */
+const illuBild = (il, faul) => `<picture><source media="(max-width:700px)" srcset="${esc(il.q)}"><img src="${esc(il.src)}" alt=""${faul ? ' loading="lazy"' : ""}></picture>`;
+const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : ""}</div>`; };
 function karte(t) {
   const gemerkt = Z.merk.includes(themaKey(t));
   return `<a class="karte" href="#/thema/${t.fach}/${t.id}" style="--akzent:var(--${t.fach});--akzent-hell:var(--${t.fach}-hell)">
     ${gemerkt ? `<span class="stern">${ICON.merk}</span>` : ""}
-    <div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : ""}</div>
+    ${kartenBild(t)}
     <div class="kinhalt"><h3>${esc(t.titel)}</h3><p>${esc(t.kurz)}</p>
     <div class="fuss">${klChips(t.klassen)}</div></div></a>`;
 }
@@ -318,7 +321,7 @@ function feldKarte(f, ts) {
   const F = FELDER[f], st = ts.find(t => t.id === F.start) || ts[0];
   const kl = [...new Set(ts.flatMap(t => t.klassen))].sort();
   return `<a class="karte feld-karte" href="#/thema/${st.fach}/${st.id}" style="--akzent:var(--${st.fach});--akzent-hell:var(--${st.fach}-hell)">
-    <div class="kbild">${st.bild ? `<img src="${esc(st.bild)}" alt="" loading="lazy">` : ""}</div>
+    ${kartenBild(st)}
     <div class="kinhalt"><h3>${esc(F.titel)}</h3><p>${esc(F.kurz)}</p>
     <div class="fuss">${klChips(kl)}<span class="n">${ts.length} Themen</span></div></div></a>`;
 }
@@ -422,10 +425,10 @@ async function zeigeThema(fach, id) {
   const qListe = themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
   if (qListe.length) teile.push({ key: "quellen", html: `<div class="apa-liste apa-inline">${qListe.map(q => `<p>${q.html}</p>`).join("")}</div>` });
   const reiter = THEMA_REITER.filter(r => teile.some(s => r[2].includes(s.key)));
-  const gemerkt = Z.merk.includes(key);
+  const gemerkt = Z.merk.includes(key), il = window.Themenbild?.von({ fach, id });
   haupt().innerHTML = `
     <div class="thema-kopf" id="themaKopf">
-      <div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>
+      ${il ? `<div class="tbild il">${illuBild(il)}</div>` : `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>`}
       <div class="tn-text"><h1>${esc(t.titel)}</h1>
         <div class="meta">${klChips(t.klassen)}<span class="kurz">${esc(t.kurz)}</span>${buchChips(t)}</div></div>
       <div class="aktionen">

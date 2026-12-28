@@ -96,6 +96,8 @@ Werken: `reihe` (Arbeitsschritte ordnen), `massstab`, `stromkreis`, `riemen`, `r
 
 Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `fonttools` und `brotli`).
 
+**Themenbilder:** Themenkarten, Themenkopf, Startseite und Suche zeigen randlose Illustrationen aus `bilder/themen/<fach>/`, sobald es eine gibt (`js/themenbilder.js`), sonst weiter `bild` aus dem Themenkopf. Gezeichnet mit `tools/themenbilder/`, Stilregeln und Ablauf in `plan/THEMENBILDER.md`.
+
 ## Unterricht gestalten
 
 Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale, Spiele, Stundeneinstiege usw. in `daten/klassenleben.json` (noch ohne Einträge), Kartenbilder mit `python3 tools/bilder_gestalten.py` → `bilder/gestalten/`. Didaktik: Zeitschriftenbeiträge nach den Schlüsseln `didaktik:…` in vier Gruppen (`ZS_DIDAKTIK_GRUPPEN` in `js/app.js`). Plan für alle weiteren Etappen: `plan/UNTERRICHT_GESTALTEN_PLAN.md`.
