@@ -3,6 +3,7 @@
 Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Reihe und jeder Spalte ist genau eine Figur oder das Gesuchte („?“). Wer am Ende allein mit dem Gesuchten in einem Raum ist, war es. Wo das Gesuchte lag, zeigt der Plan erst nach dem Lösen.
 
 - **Adressen:** `krimi/` Übersicht · `krimi/#kuchen4` ein bestimmter Fall · `krimi/?von=grundschule|mathe` aus der Lernplattform geöffnet, nur dann gibt es einen Pfeil zurück.
+- **Übersicht:** nach Stufen, eine Stufe auf einmal, darin nach feiner Stufe und Größe. Die gewählte Stufe bleibt gemerkt (`krimi.stufe`). Pläne werden erst gezeichnet, wenn sie ins Bild kommen.
 - **Eintragen:** Feld antippen, dann wählen, wer dort war. Kleiner Buchstabe = vielleicht, ✗ = hier war niemand, ? = das Gesuchte. Die Hilfe, die Reihe und Spalte von selbst ausstreicht, ist von sich aus aus (`krimi.hilfe`).
 - **Zwei Ansichten** (`body.app` in `krimi.css`, Schalter `APP` in `app.js`): Am Handy und Tablet steht alles auf einem Bildschirm, die Seite selbst rollt nie. Von oben: Plan, schmale Meldezeile, Hinweise (nur sie rollen, bei großen Plänen zieht der Knopf oben rechts sie groß), Werkzeuge ganz unten. Quer stehen Plan und Hinweise nebeneinander. Die Gesichter kommen erst, wenn ein Feld angetippt ist, und legen sich unten über die Hinweise, nie über den Plan (Wunsch von Moritz, 27.12.2026). Am Computer geht dieselbe Auswahl am Feld auf.
 - **Plan in zwei Schichten:** `.boden` (Räume und Möbel, nur einmal gezeichnet) und `.oben` (Figuren, Kreuze, Markierungen, nach jedem Tippen neu). So bleibt es am Handy flüssig.
@@ -15,7 +16,7 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 
 | Datei | Inhalt |
 |---|---|
-| `js/faelle.js` | alle Fälle, in der Reihenfolge der Übersicht |
+| `js/faelle.js` | alle Fälle, die Übersicht ordnet sie selbst |
 | `js/kern.js` | Regeln, Hinweisarten und ihre Sätze. Läuft auch in Node |
 | `js/tipps.js` | rechnet und erzählt die Tipps. Läuft auch in Node und im Arbeitsblatt-Editor |
 | `js/zeichnen.js` | Pläne, Möbel, Böden und das Gesuchte (`SACHE`) |
@@ -30,7 +31,19 @@ Hinweise sind `[Art, Angabe …]`, der Satz entsteht daraus in `kern.js`, Text u
 
 Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buchstabe hat überall dieselbe Farbe. Greta fährt Rollstuhl, sie „steht“ nicht und sitzt nicht auf Stühlen.
 
-**Prüfen:** `node krimi/tools/faelle_test.js` rechnet jeden Fall nach (genau eine Lösung), `node krimi/tools/spiel_test.js` spielt alle im Browser auf fünf Bildschirmgrößen (Server im Repo-Ordner, Port 8765, einzelne Fälle mit `NUR=kuchen4,teddy`).
+## Stufen
+
+`stufe` 1 bis 5 (Sehr leicht bis Knifflig), in Stufe 1 und 2 dazu `fein` 1 bis 3 (zum Einstieg, zum Üben, für Schnelle). Beides wird gemessen, nicht geschätzt (`einstufen` in `grundschule/js/blatt/krimi-pruefen.js`):
+
+| Stufe | Was vorkommt |
+|---|---|
+| 1 | nur „war im …“, „saß auf …“, „stand neben …“, Reihe, Spalte und ganz links oder rechts. Immer steht für eine Figur nur noch ein Feld offen. `fein` steigt mit der Größe und damit, wie viele Figuren nicht sofort feststehen |
+| 2 | dazu „oder“ und Vergleiche mit einer anderen Figur. `fein` 1: höchstens zwei davon, `fein` 2: höchstens vier oder ein Schluss über eine ganze Reihe oder Spalte, `fein` 3: mehr |
+| 3 bis 5 | mehrere Schlüsse hintereinander, Türschilder, Flunkern |
+
+**Leichte Fälle bauen:** Geschichten stehen in `tools/geschichten.txt`. `node krimi/tools/faelle_bauen.js` würfelt Plan und Hinweise für alle, die noch fehlen, mit Kennungen dahinter würfelt es diese Fälle neu. Danach die drei Tests unten laufen lassen und den Plan ansehen.
+
+**Prüfen:** `node krimi/tools/faelle_test.js` rechnet jeden Fall nach (genau eine Lösung, in Stufe 1 und 2 auch die angegebene Stufe), `node krimi/tools/spiel_test.js` spielt alle im Browser auf fünf Bildschirmgrößen (Server im Repo-Ordner, Port 8765, einzelne Fälle mit `NUR=kuchen4,teddy`).
 
 **Tipps prüfen:** `node krimi/tools/tipps_test.js` erklärt jeden Fall vom leeren Plan und aus Zwischenständen und meldet jeden Schritt, der nur mit Raten ginge. Mit einer Kennung dahinter (`tipps_test.js teddy`) erscheint der ganze Lösungsweg mit dem Aufwand je Schritt. Tipps werden nie von Hand geschrieben. Eine neue Hinweisart in `kern.js` rechnet von selbst mit, wenn sie in `EINS` oder `ZWEI` steht. Arten in `ALLE` brauchen einen eigenen Schluss in `WENDE`, neue Arten in `ZWEI` am besten auch einen eigenen Satz (Fall `paar` in `gedanken`).
 

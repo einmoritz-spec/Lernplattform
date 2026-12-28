@@ -124,6 +124,8 @@ Ein Eintrag `krimi`, neben Sudoku unter Mathe, „Zahlen“, und über `ZUSATZ` 
 - **Auswahl geordnet:** Gegenstände stehen in der Reihenfolge Raum, Ort, alles andere, dazu eine Suche. Nur die erste Gruppe ist offen. Was passt, ergibt sich aus den Raumlisten der Orte und dem Feld `ort`, neue Vorräte brauchen im Editor nichts Eigenes. Umbenannte Räume erkennt der Editor an Boden und Farbe. Räume, Gesuchtes und Figuren sind genauso geordnet.
 - Auf dem Blatt steht nie, wo das Gesuchte ist oder wer es war. Das zeigt nur die Lösung.
 - Alles bleibt möglichst auf einer Seite: Plan und Schrift werden in kleinen Schritten kleiner.
+- **Stufen:** fünf, in „Sehr leicht“ und „Leicht“ dazu drei feine (zum Einstieg, zum Üben, für Schnelle), gemessen am Lösungsweg. Was sie bedeuten, steht in `krimi/README.md`. Welche es bei welcher Größe gibt, sagt `KrimiPruefen.feinFuer`.
+- **Fertiges Rätsel** auf der Startseite: Ort, Größe und Stufe wählen, `KrimiVorlagen.raetsel` würfelt Plan, Figuren, Hinweise und das Gesuchte. Trifft es die Stufe nicht genau, sagt der Editor das.
 - **Tippkarten** (Schalter „Tippkarten auf eigener Seite“, von sich aus aus): je Schritt eine Karte zum Ausschneiden mit dem Gedankengang, die Lösung steht auf dem Kopf. Gerechnet in `krimi/js/tipps.js`, gezeichnet in `krimi-tipps.js`. Nur wenn das Rätsel genau eine Lösung hat, und nie auf dem Lösungsblatt. Gibt `render` ein `neueSeite` zurück (Höhe in mm, auch in `br`), beginnt der Rest immer auf einer neuen Seite.
 - Test: `tools/test/krimi_test.js`, ohne Browser mit `--rechnen`.
 

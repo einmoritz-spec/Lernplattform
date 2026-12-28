@@ -6,9 +6,9 @@ const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),
  mix=(a,b,t)=>{a=hex(a);b=hex(b);return zu(a.map((v,i)=>v+(b[i]-v)*t))},
  hell=h=>{const[r,g,b]=hex(h);return(.3*r+.59*g+.11*b)/255};
 let ton=null,frei=0;
-const matt=(h,t=.17)=>{const g=hell(h)*255,a=hex(h).map(v=>v+(g-v)*.2);return zu(a)};
+const matt=(h,t=.17)=>{const g=hell(h)*255,a=hex(h).map(v=>v+(g-v)*.1);return zu(a)};
 const STILE={
- krimi:{ink:'#1c1520',f:h=>{const m=mix(matt(h),'#2a1c2c',.05);const n=ton?mix(m,ton,frei?.2:.26):m;return frei?mix(n,'#fff8ea',.3):n},wand:'#1c1520',sw:3},
+ krimi:{ink:'#1c1520',f:h=>{const m=mix(matt(h),'#2a1c2c',.05);const n=ton?mix(m,ton,.13):m;return frei?mix(n,'#fff8ea',.17):n},wand:'#1c1520',sw:3},
  sw:{ink:'#222222',f:h=>{const g=Math.round(255*Math.min(1,.42+.68*hell(h)));return zu([g,g,g])},wand:'#222222',sw:3,hell:1}
 };
 const F=c=>c==='none'?c:S.f(c), O=()=>`stroke="${S.ink}" stroke-width="${S.sw}" stroke-linejoin="round" stroke-linecap="round"`;
@@ -40,7 +40,7 @@ const M={
  regal:{n:'Bücherregal',z:()=>K(8,0,84,10,82,HOLZ,HOLZT,5)+[[16,0],[44,1],[72,2]].map(([y,k])=>R(14,y,72,k==2?17:22,2,'#6b3f22')+[0,1,2,3,4,5].map(i=>{const h=[17,20,15,19,16,20][(i+k*2)%6]-(k==2?5:0);return i==4&&k==1?E(17+i*11+5,y+15,6,6,'#5b8def'):R(17+i*11,y+(k==2?16:21)-h,9,h,1.5,['#f0614e','#ffd23f','#3aa6a0','#5b8def','#f7a7c0','#6cc24a'][(i*2+k)%6])}).join('')).join('')},
  fernseher:{n:'Fernseher',z:()=>K(6,58,88,12,18,HOLZ,HOLZD,5)+R(44,50,12,10,2,'#5c5470')+R(12,4,76,48,7,'#33263f')+R(18,10,64,36,4,'#7fd3f0')+P('M18 46v-12l14-10 12 9 14-15 24 18v10z','#6cc24a')+E(70,18,5,5,'#ffd23f')},
  pflanze:{n:'Pflanze',z:()=>SH(50,90,24,6)+[[-62,38],[62,38],[-34,50],[34,50],[0,54]].map(([a,l],i)=>blatt(50,62,13,l,a,i%2?'#4aa84a':'#6cc24a')).join('')+P('M30 58h40l-5 32q-1 4-5 4h-20q-4 0-5-4z','#f2872f')+R(27,54,46,11,4,'#ffa75c')},
- stehlampe:{n:'Stehlampe',z:()=>SH(50,90,24,6)+E(50,86,20,7,'#5c5470')+L('M50 84v-46','#5c5470',6)+P('M32 6h36l14 36h-64z','#ffd23f')+L('M42 10l-6 28M58 10l6 28','#fff0a8',3)},
+ stehlampe:{n:'Stehlampe',licht:1,z:()=>SH(50,90,24,6)+E(50,86,20,7,'#5c5470')+L('M50 84v-46','#5c5470',6)+P('M32 6h36l14 36h-64z','#ffd23f')+L('M42 10l-6 28M58 10l6 28','#fff0a8',3)},
  kommode:{n:'Kommode',z:()=>K(8,26,84,20,44,'#8fd6cf','#5fbcb4',6)+L('M9 67h82M50 47v42')+[[30,57],[70,57],[30,78],[70,78]].map(([x,y])=>E(x,y,3.4,3.4,'#ffd23f')).join('')+P('M60 32q-6-10 0-18h12q6 8 0 18z','#f7a7c0')+[-26,0,26].map((a,i)=>blatt(66,14,6,17,a,['#f0614e','#ffd23f','#f0614e'][i])).join('')},
  schreibtisch:{n:'Schreibtisch',z:()=>SH(50,90,42,6)+R(8,46,30,42,4,HOLZD)+L('M9 66h28')+E(23,57,3,3,'#ffd23f')+E(23,77,3,3,'#ffd23f')+R(82,46,9,42,3,HOLZT)+R(4,20,92,34,7,HOLZ)+`<g transform="rotate(-8 46 36)">${R(32,26,30,22,2,'#ffffff')}</g>`+L('M38 40l8-7 6 5 5-6','#5b8def',3)+E(80,42,11,4.5,'#f0614e')+L('M80 41l-4-22','#f0614e',5)+P('M62 20l16-14 9 13z','#f0614e')},
  spielkiste:{n:'Spielkiste',z:()=>E(34,34,15,15,'#f0614e')+L('M21 30q13 8 26 0','#ffffff',4)+G(50,8,.62,E(6,8,8,8,HOLZD)+E(38,8,8,8,HOLZD)+E(22,22,22,20,HOLZ)+E(22,29,9,7,'#f7dcb8')+E(22,26,3,2.4,'#33263f',0)+E(14,18,2.4,2.8,'#33263f',0)+E(30,18,2.4,2.8,'#33263f',0))+K(8,42,84,8,38,'#ffd23f','#ffd23f',6)+[[24,'#f0614e'],[50,'#5b8def'],[76,'#6cc24a']].map(([x,c])=>E(x,69,9,9,c)).join('')},
@@ -57,7 +57,7 @@ const M={
  globus:{n:'Globus',z:()=>K(14,54,72,16,20,HOLZ,HOLZD,5)+E(50,58,18,6,HOLZT)+L('M50 54v-6',HOLZT,7)+E(50,28,25,25,'#5b8def')+P('M36 12q12-6 16 2-2 8-9 8-2 9-10 8-6-10 3-18zM56 28q10-6 16 2-1 12-10 17-7-8-6-19z','#6cc24a')+L('M71 8q14 20-2 42',HOLZT,5)},
  ranzen:{n:'Schulranzen',z:()=>SH(50,88,30,6)+L('M40 22q10-14 20 0','',6)+R(22,20,56,68,14,'#5b8def')+R(30,56,40,28,7,'#a9c8ff')+P('M22 34q0-14 14-14h28q14 0 14 14v14h-56z','#ff9080')+R(33,42,8,14,2,'#ffd23f')+R(59,42,8,14,2,'#ffd23f')+E(50,33,6,6,'#ffd23f')},
  matte:{n:'Turnmatte',s:1,flach:1,z:(o)=>{const w=(o.w||1)*100;return R(6,18,w-12,68,8,'#3f6fc9')+R(6,14,w-12,62,8,'#5b8def')+L(`M${w/3} 16v58M${w*2/3} 16v58`,'#a9c8ff',4)}},
- feuer:{n:'Lagerfeuer',z:()=>SH(50,84,40,9)+[[14,74],[30,84],[50,88],[70,84],[86,74]].map(([x,y])=>E(x,y,11,8,'#b9b4c7')).join('')+L('M26 78l46-14M74 78l-46-14','',14)+L('M26 78l46-14M74 78l-46-14',HOLZD,8)+P('M50 6q4 16 16 26 14 16 6 32-8 12-22 12t-22-12q-8-16 6-28 2 8 8 8-2-22 8-38z','#f2872f')+P('M52 36q2 10 10 16 6 12-2 18-8 6-18 0-8-8 0-18 2 4 5 4 0-12 5-20z','#ffd23f')},
+ feuer:{n:'Lagerfeuer',licht:1,z:()=>SH(50,84,40,9)+[[14,74],[30,84],[50,88],[70,84],[86,74]].map(([x,y])=>E(x,y,11,8,'#b9b4c7')).join('')+L('M26 78l46-14M74 78l-46-14','',14)+L('M26 78l46-14M74 78l-46-14',HOLZD,8)+P('M50 6q4 16 16 26 14 16 6 32-8 12-22 12t-22-12q-8-16 6-28 2 8 8 8-2-22 8-38z','#f2872f')+P('M52 36q2 10 10 16 6 12-2 18-8 6-18 0-8-8 0-18 2 4 5 4 0-12 5-20z','#ffd23f')},
  stamm:{n:'Baumstamm',s:1,w:2,z:()=>SH(100,80,88,8)+R(12,38,170,40,20,HOLZD)+L('M36 50h52M62 64h70M112 48h40',HOLZT,3)+E(178,58,14,20,'#f5cf94')+E(178,58,7,11,HOLZ)},
  schlafsack:{n:'Schlafsack',s:1,flach:1,z:(o)=>{const c=o.c||['#7a5bd0','#b7a0f2'];return R(18,8,60,82,26,c[0])+R(25,12,46,28,13,'#fffbe8')+P('M18 46q30-12 60 0v18q0 26-26 26h-8q-26 0-26-26z',c[1])+L('M64 46v34','',2.5)}},
  boot:{n:'Boot',s:1,w:2,z:()=>`<ellipse cx="100" cy="74" rx="94" ry="16" fill="${F('#ffffff')}" opacity=".45"/>`+P('M8 34q92 16 184 0-4 46-40 48h-104q-36-2-40-48z','#f0614e')+P('M8 34q92-18 184 0-92 18-184 0z',HOLZD)+R(56,28,14,13,2,'#f5cf94')+R(130,28,14,13,2,'#f5cf94')+L('M96 24l54 44','',10)+L('M96 24l54 44','#f5cf94',5)+E(154,71,13,7,'#f5cf94')},
@@ -115,6 +115,7 @@ const n1=v=>Math.round(v*10)/10;
 function boden(art,X,Y,z){// ein Feld Boden mit unregelmäßigen Tönen
  const[g,,d]=BODEN[art],t=(a)=>F(mix(g,d,a)),rc=(x,y,w,h,a,r=0)=>`<rect x="${n1(X+x)}" y="${n1(Y+y)}" width="${n1(w)}" height="${n1(h)}" rx="${r}" fill="${t(a)}"/>`,st=(p,a=1,w=2)=>`<path d="${p}" stroke="${F(mix(d,'#3a2230',.25))}" stroke-opacity="${a}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
  let s=rc(0,0,100.5,100.5,.3);
+ if(BODEN[art][3])s=BODEN[art][3]({X,Y,z,rc,st,t,F,d,n1,mix});else
  if(['holz','dielen','halle'].includes(art)){const auf=art!='holz',q=art=='halle'?25:33.34;for(let i=0;i*q<99;i++){const f=15+z()*70,a=z()*.75,b=z()*.75,p=i*q;s+=auf?rc(p,0,q,f,a)+rc(p,f,q,100-f,b):rc(0,p,f,q,a)+rc(f,p,100-f,q,b);
    s+=auf?st(`M${X+p} ${Y}v100M${X+p} ${n1(Y+f)}h${q}`,.55):st(`M${X} ${Y+p}h100M${n1(X+f)} ${Y+p}v${q}`,.55);const m=p+q*(.3+z()*.4),l=z()*50;s+=auf?st(`M${n1(X+m)} ${n1(Y+l)}q3 14 0 ${n1(14+z()*24)}`,.35,1.6):st(`M${n1(X+l)} ${n1(Y+m)}q14 3 ${n1(14+z()*24)} 0`,.35,1.6)}}
  else if(art=='kacheln'||art=='bad'||art=='zelt'||art=='zelt2'){const q=art=='bad'?25:50;if(art[0]=='z'){for(let i=0;i<4;i++)s+=rc(i*25,0,25.3,100.5,i%2?.05:.9);s+=st(`M${X} ${Y}v100M${X+25} ${Y}v100M${X+50} ${Y}v100M${X+75} ${Y}v100`,.3,1.6)}
@@ -130,6 +131,26 @@ function stein(n,x,y,q,id){const X=x*100+50,Y=y*100+46,i=id+n;
  if(n=='x')return `<path d="M${X-15} ${Y-15}l30 30m0-30l-30 30" stroke="#fffaf0" stroke-width="15" stroke-linecap="round" opacity=".8"/><path d="M${X-15} ${Y-15}l30 30m0-30l-30 30" stroke="${q.c||'#2b2030'}" stroke-width="8" stroke-linecap="round" opacity="${q.op||1}"/>`;
  const inh=q.inhalt||`<text x="0" y="24" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="62" fill="#fffaf0">?</text>`;
  return `<g transform="translate(${X} ${Y})"><circle cx="5" cy="7" r="43" fill="#1a0d22" opacity=".35"/><circle r="42" fill="${q.c}" stroke="${S.ink}" stroke-width="3"/><clipPath id="${i}"><circle r="35"/></clipPath><circle r="35" fill="${q.g||q.c}"/><g clip-path="url(#${i})">${inh}</g>${q.a?`<g transform="translate(27 28)"><circle r="19" fill="${q.c}" stroke="${S.ink}" stroke-width="3"/><text y="9.500" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="27" fill="#fff">${q.a}</text></g>`:''}</g>`}
+// Wo die Namensschilder der Räume stehen: an einer Unterkante des Raums, notfalls oben, möglichst ohne Dinge, Türen oder andere Schilder zu verdecken
+const schildBreite=(d,k)=>d.raeume[k].name.length*12.6+28+(d.schilder?.[k]==null?0:34);
+function tafelPlatz(d,gr=d.karte.length>7?1.36:d.karte.length>5?1.16:1){
+ const z=d.karte,n=z.length,W=z[0].length*100,at=(x,y)=>z[y]?.[x],ueber=(a,b,c,e)=>Math.max(0,Math.min(b,e)-Math.max(a,c)),alle={},wahl={};
+ const kasten=(d.dinge||[]).map(([k,x,y,q={}])=>{const w=q.w||M[k].w||1,h=q.h||M[k].h||1;return[x*100+12,(x+w)*100-12,y*100+8,(y+h)*100-6]});
+ for(const k in d.raeume){const b=schildBreite(d,k)*gr,grenze=x=>Math.max(6+b/2,Math.min(W-6-b/2,x)),l=[];let u=-1;z.forEach((q,y)=>{if(q.includes(k))u=y});if(u<0)continue;
+  const xs=[...z[u]].flatMap((c,x)=>c===k?[x]:[]),fest=d.raeume[k].tafel,x0=grenze(fest?fest[0]*100:(xs[0]+xs.at(-1)+1)*50),y0=(fest?fest[1]:u+1)*100-7;l.push([x0,y0,0]);
+  if(!fest)for(let y=0;y<n;y++)for(const oben of[0,1])for(let a=0;a<z[y].length;a++){const ok=x=>at(x,y)===k&&at(x,y+(oben?-1:1))!==k;if(!ok(a)||ok(a-1))continue;let e=a;while(ok(e+1))e++;
+   for(let x=a*100;x<=(e+1)*100;x+=12.5){const m=grenze(x),yy=oben?y*100+16*gr+8:(y+1)*100-7,raus=Math.max(0,b-ueber(m-b/2,m+b/2,a*100-4,(e+1)*100+4));l.push([m,yy,raus*.9+(oben?34:0)+(u-y)*(oben?1:5)+Math.abs(m-(a+e+1)*50)*.06])}}
+  alle[k]=l.map(([x,y,p])=>{const r=[x-b/2,x+b/2,y-15*gr,y+14*gr];let v=p;for(const q of kasten)v+=ueber(r[0],r[1],q[0],q[1])*ueber(r[2],r[3],q[2],q[3])/24;for(const[tx,ty,ta]of d.tueren||[])v+=ta==='u'?ueber(r[0],r[1],tx*100+22,tx*100+78)*(ueber(r[2],r[3],ty*100+93,ty*100+107)?.8:0):(ueber(r[0],r[1],tx*100+90,tx*100+110)&&ueber(r[2],r[3],ty*100+22,ty*100+78)?16:0);return{x,y,r,v}});wahl[k]=alle[k][0]}
+ // reihum verbessern, vom üblichen Platz in der Mitte aus
+ for(let i=0;i<4;i++)for(const k in alle){let gut=null,wert=1e9;for(const c of alle[k]){let v=c.v;for(const j in wahl)if(j!==k){const q=wahl[j].r,w=ueber(c.r[0]-5,c.r[1]+5,q[0],q[1]),h=ueber(c.r[2]-3,c.r[3]+3,q[2],q[3]);if(w&&h)v+=900+w}if(v<wert-.01){wert=v;gut=c}}wahl[k]=gut}
+ return Object.fromEntries(Object.entries(wahl).map(([k,c])=>[k,[c.x,c.y]]))}
+// Dinge an der Wand: erst wegrücken, und nur wenn gegenüber auch eine Wand ist, etwas kleiner (Abstände aus vorrat-masse.js)
+const MASSE={},LUFT=8;
+function einpassen(n,x,y,q,at){const m=MASSE[n];if(!m)return'';const w=q.w||M[n].w||1,h=q.h||M[n].h||1,k=at(x,y),reihe=(l,f)=>Array.from({length:l},(_,i)=>f(i)).some(z=>z!==k),
+  wand=[reihe(h,i=>at(x-1,y+i)),reihe(w,i=>at(x+i,y-1)),reihe(h,i=>at(x+w,y+i)),reihe(w,i=>at(x+i,y+h))],zu=wand.map((a,i)=>a?Math.max(0,LUFT-m[i]):0);if(!zu.some(Boolean))return'';
+  const B=w*100-m[0]-m[2],H=h*100-m[1]-m[3],frei=i=>wand[i]?LUFT:Math.min(m[i],0),platz=(a,b,g)=>g-frei(a)-frei(b);
+  const s=Math.min(1,platz(0,2,w*100)/B,platz(1,3,h*100)/H),lage=(a,b,g,gr)=>{let p=m[a]+(gr-gr*s)/2;if(wand[a])p=Math.max(p,LUFT);if(wand[b])p=Math.min(p,g-LUFT-gr*s);return p-m[a]*s};
+  return` translate(${n1(lage(0,2,w*100,B))} ${n1(lage(1,3,h*100,H))}) scale(${+s.toFixed(3)})`}
 function plan(d,o={}){
  S=STILE[o.stil||'krimi'];const id='k'+(++uid),z=d.karte.map(r=>[...r].map(k=>k=='.'?undefined:k)),nr=z.length,nc=z[0].length,W=nc*100,H=nr*100,r=d.raeume,at=(x,y)=>z[y]?.[x],aus=k=>k===undefined||r[k].aussen;
  const ink=S.ink,sig=[...(d.name||'')].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7);let b='',form='';
@@ -151,17 +172,17 @@ function plan(d,o={}){
  if(S.hell)b+='<g>';else b+=`<g clip-path="url(#${id}c)"><path d="${wd}" transform="translate(9 10)" stroke="#1a0d22" stroke-opacity=".3" stroke-width="20" fill="none"/><path d="${wd}" stroke="#1a0d22" stroke-opacity=".5" stroke-width="42" fill="none" filter="url(#${id}b)"/>`;
  const mitte={};if(!S.hell)for(let y=0;y<nr;y++)for(let x=0;x<nc;x++){const k=at(x,y);if(k){const m=mitte[k]??=[0,0,0];m[0]+=x+.5;m[1]+=y+.5;m[2]++}}
  for(const k in mitte){const[mx,my,n]=mitte[k];b+=`<circle cx="${n1(mx/n*100)}" cy="${n1(my/n*100)}" r="${n1(Math.sqrt(n)*62)}" fill="url(#${id}l)"/>`}
- for(const[n,x,y]of d.dinge||[])if(!S.hell&&(n=='stehlampe'||n=='feuer'))b+=`<circle cx="${x*100+50}" cy="${y*100+45}" r="190" fill="url(#${id}w)"/>`;
+ for(const[n,x,y]of d.dinge||[])if(!S.hell&&M[n].licht)b+=`<circle cx="${x*100+50}" cy="${y*100+45}" r="190" fill="url(#${id}w)"/>`;
  b+=`</g><path d="${g}" stroke="${ink}" stroke-width="2.200" stroke-opacity=".62" fill="none"/>`;
  const dinge=[...(d.dinge||[])].sort((a,b)=>(M[b[0]].flach||0)-(M[a[0]].flach||0)||(a[2]+(a[3]?.h||M[a[0]].h||1))-(b[2]+(b[3]?.h||M[b[0]].h||1)));
- let nach='';for(const[n,x,y,q={}]of dinge){ton=S.hell?null:r[at(x,y)]?.ton||null;frei=M[n].s?1:0;const flach=M[n].flach&&n!='katze',i=`<g transform="translate(${x*100} ${y*100+(flach?2:1)})" filter="url(#${id}${flach?'t':'f'})">${M[n].z(q)}</g>`;b+=i;frei=0}
+ let nach='';for(const[n,x,y,q={}]of dinge){ton=S.hell?null:r[at(x,y)]?.ton||null;frei=M[n].s?1:0;const flach=M[n].flach&&n!='katze',i=`<g transform="translate(${x*100} ${y*100+(flach?2:1)})${einpassen(n,x,y,q,at)}" filter="url(#${id}${flach?'t':'f'})">${M[n].z(q)}</g>`;b+=i;frei=0}
  const lin=(p,c,w)=>p?`<path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="square"/>`:'';ton=null;
  b+=lin(weich,ink,8)+lin(wd,ink,11);
  for(const[x,y,a]of d.tueren||[])b+=a=='u'?R(x*100+24,y*100+93,52,14,3,'#c98a4e'):R(x*100+93,y*100+24,14,52,3,'#c98a4e');
  const zu=new Set();for(const[n,x,y,q={}]of d.dinge||[])if(!M[n].s)for(let i=0;i<(q.w||M[n].w||1);i++)for(let j=0;j<(q.h||M[n].h||1);j++)zu.add((x+i)+','+(y+j));
  if(o.kreise)for(let y=0;y<nr;y++)for(let x=0;x<nc;x++)if(at(x,y)&&!zu.has(x+','+y))b+=`<circle cx="${x*100+73}" cy="${y*100+68}" r="${o.kreis||17}" fill="#fff" fill-opacity=".92" stroke="${ink}" stroke-width="2.800"/>`;
- b+=o.unter||'';let sch='';const gr=nr>7?1.36:nr>5?1.16:1;if(o.schilder!==false)for(const k in r){let p=r[k].tafel;if(!p){let u=0;for(let y=0;y<nr;y++)for(let x=0;x<nc;x++)if(at(x,y)===k)u=y;const xs=[];for(let x=0;x<nc;x++)if(at(x,u)===k)xs.push(x);p=[(xs[0]+xs.at(-1)+1)/2,u+1]}
-  const t=r[k].name.toUpperCase(),za=d.schilder?.[k],w=t.length*12.6+28+(za==null?0:34);sch+=`<g transform="translate(${n1(Math.max(6+w*gr/2,Math.min(W-6-w*gr/2,p[0]*100)))} ${p[1]*100-7}) scale(${gr})"><rect x="${-w/2+4}" y="-11" width="${w}" height="29" rx="4" fill="#120a16" opacity=".4"/><path d="M${-w/2+6} -15H${w/2-6}q0 6 6 6V8q-6 0-6 6H${-w/2+6}q0-6-6-6V-9q6 0 6-6z" fill="#fffaf0" stroke="${ink}" stroke-width="3.400"/><circle cx="${-w/2+9}" r="1.900" fill="${ink}"/><circle cx="${w/2-9}" r="1.900" fill="${ink}"/><text x="${za==null?0:-17}" y="7" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="19" letter-spacing=".4" fill="${ink}">${t}</text>${za==null?'':`<circle cx="${w/2-19}" r="19" fill="#f2c14e" stroke="${ink}" stroke-width="3.4"/><text x="${w/2-19}" y="9" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="26" fill="${ink}">${za}</text>`}</g>`}
+ b+=o.unter||'';let sch='';const gr=nr>7?1.36:nr>5?1.16:1,tafeln=o.schilder===false?{}:tafelPlatz(d,gr);if(o.schilder!==false)for(const k in r){const p=tafeln[k];
+  const t=r[k].name.toUpperCase(),za=d.schilder?.[k],w=t.length*12.6+28+(za==null?0:34);sch+=`<g transform="translate(${n1(p[0])} ${n1(p[1])}) scale(${gr})"><rect x="${-w/2+4}" y="-11" width="${w}" height="29" rx="4" fill="#120a16" opacity=".4"/><path d="M${-w/2+6} -15H${w/2-6}q0 6 6 6V8q-6 0-6 6H${-w/2+6}q0-6-6-6V-9q6 0 6-6z" fill="#fffaf0" stroke="${ink}" stroke-width="3.400"/><circle cx="${-w/2+9}" r="1.900" fill="${ink}"/><circle cx="${w/2-9}" r="1.900" fill="${ink}"/><text x="${za==null?0:-17}" y="7" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="19" letter-spacing=".4" fill="${ink}">${t}</text>${za==null?'':`<circle cx="${w/2-19}" r="19" fill="#f2c14e" stroke="${ink}" stroke-width="3.4"/><text x="${w/2-19}" y="9" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="26" fill="${ink}">${za}</text>`}</g>`}
  let fi='';for(const[n,x,y,q={}]of o.figuren||[])fi+=stein(n,x,y,q,id);
  const defs=`<clipPath id="${id}c"><path d="${form}"/></clipPath><filter id="${id}b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="15"/></filter>
  <radialGradient id="${id}l"><stop offset="0" stop-color="#fff6d8" stop-opacity=".34"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient><radialGradient id="${id}w"><stop offset="0" stop-color="#ffdf80" stop-opacity=".75"/><stop offset="1" stop-color="#ffc060" stop-opacity="0"/></radialGradient>
@@ -195,5 +216,18 @@ const SACHE={kuchen:()=>kuchen(),knochen:()=>`<g transform="translate(-1 -1) sca
  papagei:()=>L('M50 14V6','',5)+P('M14 82V46Q14 14 50 14T86 46V82Z','#5a4a50')+L('M22 58h40','#c98a4e',6)+[26,38,50].map((x,i)=>L(`M${x} ${[25,18,15][i]}V82`,'',7)+L(`M${x} ${[25,18,15][i]}V82`,'#f2c14e',3.500)).join('')+L('M14 82V46Q14 14 50 14T86 46V82','',10)+L('M14 82V46Q14 14 50 14T86 46V82','#f2c14e',5)+P('M62 40h24v42H62z','#fffaf0',0)+R(60,38,26,44,2,'#3a2d36')+P('M86 38l12 8v44l-12-8z','#f2c14e')+L('M92 46v36','',2.500)+R(6,80,82,13,4,'#d99f33')+P('M24 78Q34 62 46 74 36 82 24 78Z','#4f9f5a')+L('M28 76l12-4','#2f6e3c',2),
  kaninchen:()=>P('M36 44Q24 4 34 2 46 2 46 42ZM64 44Q76 4 66 2 54 2 54 42Z','#f7f1e6')+P('M38 38Q31 10 36 9 42 10 43 38ZM62 38Q69 10 64 9 58 10 57 38Z','#f0b0b4',0)+E(50,46,23,20,'#f7f1e6')+E(42,43,3.500,4,'#2b2030',0)+E(58,43,3.500,4,'#2b2030',0)+P('M46 50h8l-4 5z','#e0707c')+P('M26 62h48l-5 28q-19 7-38 0z','#3a3348')+P('M60 62h14l-5 28q-6 3-13 4z','#2a2436',0)+P('M27.500 68h45l-1.500 9h-42z','#c4424c',0)+E(50,62,36,7,'#3a3348')+E(34,60,7,5,'#f7f1e6')+E(66,60,7,5,'#f7f1e6')};
 const sache=n=>{S=STILE.krimi;ton=null;frei=0;return SACHE[n]()};
-return{plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
-if(typeof module!='undefined')module.exports=Krimi;
+// ---------- Weitere Vorräte (vorrat-*.js): Orte mit Räumen, Gegenstände, Böden, Gesuchtes, Muster. Aufbau: krimi/README.md ----------
+const ORTE={},OPFER=[],WELTEN={},MUSTER={};
+const stift={R,E,P,L,G,K,F,O,HOLZ,HOLZD,HOLZT,blatt,mix};
+const raumzeile=z=>{const[name,inn,boden,ton,tapete,dinge='']=z.split('|').map(q=>q.trim());return{name,in:inn,boden,ton,...(tapete?{tapete}:{aussen:1}),dinge:dinge.split(' ').filter(Boolean)}};
+function dazu({dinge={},boeden={},orte={},sachen={},welten={},muster={}}){
+ const doppelt=[[M,dinge],[BODEN,boeden],[MUSTER,muster],[WELTEN,welten],[ORTE,orte],[SACHE,sachen]].flatMap(([z,q])=>Object.keys(q).filter(k=>Object.prototype.hasOwnProperty.call(z,k)));
+ if(doppelt.length)throw Error('Krimi-Vorrat, schon vergeben: '+doppelt.join(', '));
+ const neu=Object.assign;
+ neu(M,dinge);neu(BODEN,boeden);neu(MUSTER,muster);neu(WELTEN,welten);
+ for(const k in orte)neu(ORTE,{[k]:{...orte[k],dinge:Object.keys(dinge).filter(d=>dinge[d].ort==k),raeume:orte[k].raeume.trim().split('\n').map(raumzeile)}});
+ for(const k in sachen){neu(SACHE,{[k]:sachen[k].z});const[n,der,dem,titel,ein,tat,spruch]=sachen[k].t;OPFER.push({ding:k,n,der,dem,titel,ein,tat,spruch,ort:sachen[k].ort})}}
+M.katze.ort=M.kuchentisch.ort='haus';M.dino.ort='museum';// stehen in keiner Raumliste, gehören aber zu diesen Orten
+return{MASSE,dazu,tafelPlatz,stift,ORTE,OPFER,WELTEN,MUSTER,plan,notiz,ding,torte,M,STILE,BODEN,mix,SACHE,sache,mit:(st,f)=>{S=STILE[st];ton=null;frei=0;return f()}}})();
+// In Node gleich mit allen Vorräten, im Browser stehen sie als eigene Skripte hinter dieser Datei
+if(typeof module!='undefined'){module.exports=Krimi;for(const d of require('fs').readdirSync(__dirname))if(/^vorrat-.*\.js$/.test(d))require('./'+d)}

@@ -17,6 +17,7 @@ const WELT = {
   schule: ['#e9cf8e', '#f3e2b4', '#e6cd8c', 'linien'], nacht: ['#a9afd2', '#cdd1e8', '#b2b8d9', 'stern'], zelt: ['#a8c4a0', '#cfdfc8', '#b1cba9', 'blatt'], fest: ['#e3b7c6', '#f0d3dd', '#e2b9c8', 'punkte'],
   zirkus: ['#e2a79c', '#f3d0c6', '#e6b0a4', 'streifen'], bad: ['#9ccbd8', '#c8e3ea', '#a3d0dc', 'welle'], schiff: ['#9dbccd', '#c9dce6', '#a7c5d5', 'welle']
 };
+Object.assign(MUSTER, Krimi.MUSTER); for (const k in Krimi.WELTEN) WELT[k] = Krimi.WELTEN[k].slice(1);
 const welt = (f) => { const [grund, kachel, kachel2, muster] = WELT[f.welt]; return { grund, kachel, kachel2, muster }; };
 
 /* ---------- Figuren und Karten ---------- */
@@ -56,14 +57,31 @@ function trifft(a, b) { const [x, y] = a.split(','), [u, v] = b.split(','); retu
 let stand = lade();
 const sichere = () => { try { localStorage.setItem(SCHLUESSEL, JSON.stringify(stand)); } catch { } };
 
-/* ---------- Übersicht ---------- */
-const sterne = (n) => `<span class="stufe" role="img" aria-label="Stufe ${n} von 5">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="an"' : ''}></i>`).join('')}</span>`;
+/* ---------- Übersicht: eine Stufe auf einmal, darin die feinen Stufen als Gruppen. Pläne entstehen erst, wenn sie ins Bild kommen ---------- */
+const STUFE = ['', 'Sehr leicht', 'Leicht', 'Mittel', 'Schwer', 'Knifflig'], FEIN = ['', 'Zum Einstieg', 'Zum Üben', 'Für Schnelle'], WAHL = 'krimi.stufe';
+let stufe = 1; try { stufe = Math.min(5, Math.max(1, +localStorage.getItem(WAHL) || 1)); } catch { }
+const merkeStufe = (n) => { stufe = n; try { localStorage.setItem(WAHL, n); } catch { } };
+const geloest = (l) => l.filter((f) => stand[f.id]?.fertig == 1).length;
+const punkte = (n) => `<i class="pu" aria-hidden="true">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="an"' : ''}></i>`).join('')}</i>`;
+let schau = null, oben = 0;   // oben: Stelle in der Übersicht, zu der es nach einem Fall zurückgeht
+function kachel(f) {
+  const s = stand[f.id], n = f.karte.length, los = s && (Object.keys(s.an).length || s.x.length || Object.keys(s.v).length);
+  return `<li><a href="#${f.id}" style="--g:${welt(f).grund}"><span class="vor" data-plan="${f.id}"></span><span class="txt"><strong>${f.titel}</strong><span class="fuss"><span>${n} × ${n}, ${f.art}</span>${s?.fertig == 1 ? '<b class="gel">Gelöst</b>' : s?.fertig ? '<b>Angesehen</b>' : los ? '<b>Angefangen</b>' : ''}</span></span></a></li>`;
+}
 function uebersicht() {
   document.title = 'Krimi-Rätsel'; faerbe('#ecdcb6');
-  $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header><ol class="faelle">${FAELLE.map((f) => {
-    const s = stand[f.id], n = f.karte.length, w = welt(f), los = s && (Object.keys(s.an).length || s.x.length || Object.keys(s.v).length);
-    return `<li><a href="#${f.id}" style="--g:${w.grund}"><span class="vor">${Krimi.plan(f, { schilder: false })}</span><span class="txt"><strong>${f.titel}</strong><span>${n} × ${n} Felder, ${f.art}</span><span class="fuss">${sterne(f.stufe)}${s?.fertig == 1 ? '<b class="gel">Gelöst</b>' : s?.fertig ? '<b>Lösung angesehen</b>' : los ? '<b>Angefangen</b>' : ''}</span></span></a></li>`;
-  }).join('')}</ol><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
+  $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header>
+    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}</div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
+  $('.stufen').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; merkeStufe(+b.dataset.stufe); liste(); if ($('#liste').getBoundingClientRect().top < 0) $('#liste').scrollIntoView(); };
+  $('#liste').onclick = (e) => { if (e.target.closest('a')) oben = scrollY; };
+  liste();
+}
+function liste() {
+  const l = REIHE.filter((f) => f.stufe == stufe), gruppen = [1, 2, 3].map((n) => [FEIN[n], l.filter((f) => f.fein == n)]).filter(([, g]) => g.length), rest = l.filter((f) => !f.fein); if (rest.length) gruppen.push(['', rest]);
+  document.querySelectorAll('.stufen button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.stufe == stufe));
+  $('#liste').innerHTML = gruppen.map(([t, g]) => `<section><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
+  schau?.disconnect(); schau = new IntersectionObserver((e) => { for (const q of e) if (q.isIntersecting) { schau.unobserve(q.target); q.target.innerHTML = Krimi.plan(FAELLE.find((f) => f.id == q.target.dataset.plan), { schilder: false }); } }, { rootMargin: '500px 0px' });
+  document.querySelectorAll('[data-plan]').forEach((q) => schau.observe(q));
 }
 function regeln() {
   const g = (t, o = '') => `<svg viewBox="-6 -6 312 312" aria-hidden="true"><path d="M0 0h200v200H0z" fill="#f3dcc0"/><path d="M200 0h100v300H0V200h200z" fill="#cfe0e6"/><path d="M100 0v300M200 200v100M0 100h300M200 200h100" stroke="#2b2030" stroke-opacity=".5" stroke-width="3"/>${o}<path d="M0 0h300v300H0zM200 0v200H0" fill="none" stroke="#2b2030" stroke-width="10"/>${t.map(([s, x, y]) => s == 'x' ? `<path d="M${x * 100 + 33} ${y * 100 + 33}l34 34m0-34l-34 34" stroke="#2b2030" stroke-width="8" stroke-linecap="round"/>` : `<text x="${x * 100 + 50}" y="${y * 100 + 76}" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="72" fill="${FARBE[s]}">${s}</text>`).join('')}</svg>`;
@@ -76,7 +94,8 @@ function regeln() {
 const HILFE = 'krimi.hilfe';   // 1 = Reihen und Spalten gesetzter Figuren von selbst ausstreichen. Von sich aus aus
 let streicht = false; try { streicht = localStorage.getItem(HILFE) == '1'; } catch { }
 const APP = matchMedia('(max-width:900px),(max-height:560px),(pointer:coarse)');
-const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2));
+const bunt = (f) => FAELLE.indexOf(f) * 37 % 101;   // mischt die Orte, sonst kämen alle Fälle eines Orts hintereinander
+const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2) || a.karte.length - b.karte.length || bunt(a) - bunt(b));
 const kreuz = (k, op, art = '') => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz ${art}" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
 const strich = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const ZEICHEN = {
@@ -241,7 +260,9 @@ function mehr(f, { tu, streicht: stelle }) {
 /* ---------- Arbeitsblatt, A4 quer ---------- */
 function blatt(f, { sw, loesung, zahlen } = {}) {
   const n = f.karte.length, z = (svg) => zahlen ? Tipps.mitZahlen(svg, n, f.karte[0].length) : svg, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
-  return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
+  // Lange Hinweise oder lange Wörter: Bild links, Text rechts, in zwei Spalten wie bei großen Plänen
+  const lang = [...f.personen.map((p) => hinweisText(f, p)), regel(f), f.der].some((h) => h.replace(/<.?b>/g, '').length > 72 || /[^\s<>]{14}/.test(h.replace(/<.?b>/g, '')));
+  return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n > 4 && lang ? ' viel luft' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
   <div class="re"><div class="pl">${z(Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false }))}</div><div class="un"><div class="no">${z(Krimi.notiz(f, { sw, t }))}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
 }
 /* Tippkarten zum Ausschneiden, eigene Seite: je Schritt eine Karte, die Lösung steht auf dem Kopf */
@@ -277,7 +298,8 @@ function zeige() {
   $('#leiste').innerHTML = (f ? `<a href="#">${PFEIL}<span>Alle Fälle</span></a><strong class="titel" aria-hidden="true">${f.titel}</strong><button class="lesen${f.karte.length > 5 ? '' : ' leer'}" data-lesen aria-expanded="false" aria-label="Alle Hinweise groß zeigen">${ZEICHEN.lesen}</button>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
   if ($('#druck').open) $('#druck').close(); if ($('#mehr')?.open) $('#mehr').close();
   nachMale = null; document.body.classList.remove('app');
-  f ? spiele(f) : uebersicht(); scrollTo(0, 0);
+  if (f && f.stufe != stufe) { merkeStufe(f.stufe); oben = 0; }
+  f ? spiele(f) : uebersicht(); scrollTo(0, f ? 0 : oben);
 }
 addEventListener('hashchange', zeige); addEventListener('storage', (e) => { if (e.key == SCHLUESSEL) { stand = lade(); zeige(); } });
 window.KrimiApp = { blatt, FAELLE, stand: () => stand };
