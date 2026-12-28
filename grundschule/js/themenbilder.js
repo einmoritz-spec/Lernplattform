@@ -5,7 +5,7 @@
 const DA = {
   // ---------- Mathematik ----------
   // eigene Zeile je Fach mit Abstand, damit sich gleichzeitige Änderungen nicht in die Quere kommen
-  mathe: "einmaleins zeit-uhr",
+  mathe: "brueche-komma daten-diagramme division ebene-figuren einmaleins einspluseins geld geodreieck-zirkel gewichte halbschriftlich hohlmasse koerper koerpernetze kombinatorik laengen muster-folgen orientierung-raum programmieren rechengesetze rechnen-bis-100 roemische-zahlen sachaufgaben schriftliche-addition schriftliche-division schriftliche-multiplikation schriftliche-subtraktion symmetrie teilbarkeit umfang-flaeche vergroessern-parkette wuerfelgebaeude zahlen-bis-20 zahlenmauern zahlenraum-100 zahlenraum-1000 zahlenraum-million zahlzerlegung zeit-uhr zufall zuordnungen",
   //
   // ---------- Deutsch ----------
   //
