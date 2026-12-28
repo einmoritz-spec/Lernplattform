@@ -90,6 +90,8 @@ Schriften: Grandstander (OFL, `fonts/`), Andika aus `grundschule/fonts/`.
 
 „Die Nacht, in der die Uhr stehen blieb“ (`#nacht`) ist eine Geschichte in zehn Fällen, die aufeinander aufbauen. Sie hat eigene Dateien (`js/nacht*.js`, `nacht.css`) und einen eigenen Stand (`krimi.nacht`, die Lösungen liegen wie sonst in `krimi.v1`). `app.js` spielt ihre Rätsel wie jeden anderen Fall, die Fälle stehen aber nicht in `FAELLE`, also auch nicht in der Übersicht und nicht im Baustein. Aufbau, Regeln und Auflösung: `NACHT.md` (verrät alles). Nach Änderungen `tools/nacht_test.js` und `tools/nacht_spiel_test.js` laufen lassen.
 
+Die Weihnachtskampagne („Fünf Pakete fehlen“, `#fest`) ist in `FEST.md` beschrieben, mit Auflösung.
+
 ### Neue Rätselarten
 
 Gebaut für die Weihnachtskampagne (`js/fest-faelle.js`), aber für jeden Fall nutzbar. Ohne diese Felder ändert sich nichts.

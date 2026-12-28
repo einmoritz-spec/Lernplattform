@@ -2,7 +2,7 @@
    Ein Schritt einer Szene: { b: Bild, t: Text } erzählt · { b, w: Figur, t, m: Miene } spricht · { karte: 1 } Titelkarte mit den zwei Uhren
    { frage, wahl: [[Antwort, was dann kommt, 1 = richtig]] } · { reihe: [{ fall | satz, frage, wer, nein }], schluss } eins nach dem anderen, Antwort ist ein Gesicht
    { umdrehen: 1 } die Unterseiten der fünf Pakete · { spur: 1 } legt etwas ins Notizbuch · { geschenk: 1 } was der Weihnachtsmann bekommen soll, wenn: 'socken' zeigt einen Schritt nur dann
-   { ort } ein Bild ohne Worte, nur mit Ortsnamen · { ende: 1 } der Schluss · z: Stand des Zählwerks ab diesem Schritt */
+   { ort, b, t } Ortsname groß über dem Text · { ende: 1 } der Schluss · z: Stand des Zählwerks ab diesem Schritt */
 const FEST = {
   titel: 'Fünf Pakete fehlen', klein: 'Eine Weihnachtsgeschichte in zehn Fällen',
   worum: 'Es ist Heiligabend, sechs Uhr früh. Dem Weihnachtsmann fehlen fünf Pakete, und ohne sie startet sein Schlitten nicht. Bis elf Uhr müsst ihr sie finden. Die Spur führt einmal um die Welt.',
@@ -61,7 +61,7 @@ const FEST = {
         { b: 'f2fund', t: 'Du machst die Tür zum Dienstraum auf. Bosse kniet vor einem Schrank und erschrickt. Neben ihm liegt das Paket.' },
         { b: 'f2fund', t: 'Kein Name steht darauf, nur ein Anhänger hängt daran. Du greifst danach, aber Bosse ist schneller.' },
         { b: 'f2fund', w: 'fest_bosse', m: 'still', t: '„Weil du fährst, auch wenn Feiertag ist.“ Das steht drauf. So, und jetzt ab in den Sack damit!' },
-        { b: 'f2fund', w: 'fest_dilara', t: 'Halt, erst wiegen! Achthundert Gramm. Ich schreibe es auf.' },
+        { b: 'f2fund', w: 'fest_dilara', t: 'Halt, erst wiegen! Achthundert Gramm. Ich gebe es dem Zählwerk über Funk durch.' },
         { b: 'f2fund', w: 'fest_corvin', t: 'Und schief geklebt. Eine Schande.' },
         { b: 'f2fund', w: 'fest_santa', t: 'Am Feiertag fahren? Das bin ja ich! Ist das Paket etwa für mich?', funk: 1 },
         { spur: 1, z: 4 },
@@ -77,7 +77,7 @@ const FEST = {
         { b: 'reykjavik', t: 'Bademeister Jón schaufelt Schnee vom Beckenrand. Er hat die Schultern hochgezogen und friert.' },
         { b: 'reykjavik', w: 'fest_jon', t: 'Gestern war einem Kind so kalt, da habe ich ihm meinen Umhang gegeben. Es bringt ihn bestimmt wieder.' },
         { b: 'reykjavik', w: 'fest_jon', t: 'Um acht kommen die ersten Gäste. Bis dahin könnt ihr suchen. Wartet, ich schließe euch alles auf.' },
-        { b: 'reykjavik', t: 'Fenja füttert draußen die Rentiere, die anderen schwärmen aus. Im Dampf wird dein Notizheft ganz weich. Ein Wort kannst du nicht mehr lesen.' }
+        { b: 'reykjavik', t: 'Fenja füttert draußen die Rentiere, die anderen schwärmen aus. Im Dampf wird dein Notizbuch ganz weich. Ein Wort kannst du nicht mehr lesen.' }
       ],
       nach: [
         { b: 'f3fund', t: 'Im Aufsichtsraum will Corvin gerade zur Hintertür hinaus, mit dem Paket im Arm. Er bleibt stehen.' },
@@ -86,29 +86,29 @@ const FEST = {
         { b: 'f3fund', t: 'Schon ist das Paket im Sack. Auf dem Anhänger hast du gerade noch gelesen: „Weil du auch im Schnee draußen stehst.“' },
         { b: 'f3fund', w: 'fest_santa', t: 'Im Schnee? Schon wieder ich!', funk: 1 },
         { spur: 1, z: 3 },
-        { b: 'f3fund', w: 'fest_jon', t: 'Merkwürdig. Gestern nach dem Tee habe ich hier abgeschlossen. Seitdem war niemand mehr drin.' },
-        { b: 'f3fund', frage: 'Wie ist das Paket in den Aufsichtsraum gekommen?', wahl: [['Es ist vom Schlitten gefallen', 'Dann wäre ja ein Loch im Dach.'], ['Jón hat es gefunden und hingelegt', 'Dann hätte er es euch gleich gegeben.'], ['Jemand von euch hat es beim Tee versteckt', 'Ja. Nur wer gestern beim Tee dabei war, kam hier hinein.', 1]] },
+        { b: 'f3fund', w: 'fest_jon', t: 'Merkwürdig. Gleich nach eurem Tee habe ich hier abgeschlossen. Seitdem war niemand mehr drin.' },
+        { b: 'f3fund', frage: 'Wie ist das Paket in den Aufsichtsraum gekommen?', wahl: [['Es ist vom Schlitten gefallen', 'Dann wäre ja ein Loch im Dach.'], ['Jón hat es gefunden und hingelegt', 'Dann hätte er es euch gleich gegeben.'], ['Jemand von euch hat es beim Tee versteckt', 'Ja. Nur wer beim Tee dabei war, kam hier hinein.', 1]] },
         { b: 'f3weg', t: 'Niemand sagt etwas. Alle steigen wieder in den Schlitten. Und einer von ihnen war es.' }
       ],
-      spur: ['anhaenger', 'Weil du auch im Schnee draußen stehst.', 'So steht es auf dem Paket aus Reykjavík. Jemand hat es dort versteckt, als es Tee gab.']
+      spur: ['anhaenger', 'Weil du auch im Schnee draußen stehst.', 'So steht es auf dem Paket aus Reykjavík. Das Papier war trocken, trotz Dampf und Schnee.']
     },
     fest4: {
       uhr: ['8:00', ''], ort: 'Über den Wolken', titel: 'Luftloch', art: 'Wer hat ihn?', der: 'Der Umschlag', dem: 'dem Umschlag', tat: 'hat ihn', ich: 1,
       ein: 'Beim Luftloch ist ein Umschlag durch den Schlitten geflogen. Jetzt ist er weg. Alle erzählen, wo sie dabei waren. Wer hat ihn?', fertig: 'Ernst hat den Umschlag!', spruch: 'Den brauche ich noch.', miene: 'still',
       vor: [
-        { b: 'schlitten', t: 'Ernst verteilt Butterbrote. Niemand redet. Alle schauen sich heimlich von der Seite an.' },
+        { b: 'schlitten', t: 'Ernst verteilt Butterbrote. Niemand redet. Alle schauen still vor sich hin.' },
         { b: 'schlitten', w: 'fest_fenja', t: 'Darf ich wirklich lenken? Wofür ist der Hebel? Und der da? Und was passiert, wenn ich beide …' },
         { b: 'luftloch', t: 'Der Schlitten sackt ab! Decken, Brote und Briefe fliegen durcheinander. Caruso schwebt an dir vorbei.' },
         { b: 'luftloch', t: 'Dazwischen segelt ein Umschlag, den du noch nie gesehen hast. Als der Schlitten wieder ruhig fliegt, ist er weg.' },
-        { b: 'schlitten', t: 'Du fragst alle, wo sie gerade waren. Aber Bosse oder Corvin hing kopfüber fest. Wer kopfüber hängt, sagt oben und meint unten.' }
+        { b: 'schlitten', t: 'Du fragst alle, wo sie gerade waren. Aber einer hing kopfüber fest: Bosse oder Corvin. Wer kopfüber hängt, sagt oben und meint unten.' }
       ],
       nach: [
         { b: 'f4fund', t: 'Ernst zieht den Umschlag aus der Schürze. Er ist leer. Darauf ist ein Stempel: ZU SPÄT.' },
-        { spur: 1 },
         { b: 'f4fund', w: 'fest_asta', t: 'Das ist mein Stempel. Den bekommen Briefe, die erst im Dezember bei uns ankommen.' },
         { b: 'f4fund', w: 'fest_asta', t: 'Die liest der Weihnachtsmann im nächsten Jahr. Das ist seine Regel, sonst wird er nie fertig.' },
         { b: 'f4fund', w: 'fest_asta', t: 'Sie lagen in der Kiste neben dem Teekessel. Und die war heute früh leer.' },
-        { b: 'schlitten', t: 'Bosse zieht die Mütze tiefer. Corvin schaut aus dem Fenster. Fenja stellt ausnahmsweise keine Frage.' },
+        { spur: 1 },
+        { b: 'schlitten', t: 'Bosse zieht die Mütze tiefer. Corvin schaut in die Wolken. Fenja stellt ausnahmsweise keine Frage.' },
         { b: 'schlitten', w: 'fest_dilara', t: 'Also hat Ernst etwas zu verbergen! Ab jetzt behalten wir ihn im Auge.' }
       ],
       spur: ['umschlag', 'Ein leerer Umschlag', 'Auf ihm steht ZU SPÄT. Ernst wollte ihn nicht hergeben. Und die Kiste mit den späten Briefen ist leer.']
@@ -118,10 +118,10 @@ const FEST = {
       ein: 'In zehn Minuten holt der Wagen die Kuchen ab. Bis dahin müsst ihr das Paket finden. Wer hat es entdeckt?', fertig: 'Dilara hat das Paket!', spruch: 'Hier ist es. Ich habe es.', miene: 'still',
       vor: [
         { b: 'kolkata', t: 'Bei dir ist es halb neun, aber in Kolkata ist schon Mittag. In der Bäckerei duftet es nach Nüssen und Zimt.' },
-        { b: 'kolkata', w: 'fest_karim', t: 'Hundert Kuchen backe ich heute, für die ganze Straße! Mein eigener kommt danach dran. Also im Januar.' },
+        { b: 'kolkata', w: 'fest_karim', t: 'Hundert Kuchen backe ich heute, für die ganze Straße! Nur für mich selbst backe ich nie einen. Keine Zeit.' },
         { b: 'kolkata', t: 'Lauter gleiche Kartons stehen bereit. Gleich kommt der Wagen und holt sie ab. Hoffentlich ist euer Paket nicht dazwischen!' },
         { b: 'posttasche', t: 'Caruso sitzt vor Astas Posttasche und bellt. Sie macht die Tasche einen Spalt auf. Da ist ein Paket drin!' },
-        { b: 'posttasche', w: 'fest_asta', t: 'Das hier fehlt nicht. Es ist nur noch nicht zugestellt. Und für wen es ist, das ist Briefgeheimnis.' },
+        { b: 'posttasche', w: 'fest_asta', t: 'Das hier fehlt nicht. Es ist nur noch nicht zugestellt. Und für wen es ist, darf ich nicht sagen. Das ist Briefgeheimnis.' },
         { b: 'posttasche', t: 'Mehr sagt Asta nicht. Aber jetzt ist keine Zeit zum Wundern. Ihr sucht die ganze Bäckerei ab, nur Fenja bleibt bei den Rentieren.' }
       ],
       nach: [
@@ -130,7 +130,7 @@ const FEST = {
         { b: 'f5fund', t: 'Auf dem Anhänger steht: „Weil du backst, bis auch der letzte Kuchen fertig ist.“' },
         { b: 'f5fund', w: 'fest_santa', t: 'Backen? Ich kann gar nicht backen. Dann ist es wohl doch nicht für mich.', funk: 1 },
         { spur: 1, z: 2 },
-        { b: 'ofen', w: 'fest_karim', t: 'Ihr habt Ernst im Verdacht? Der stand gestern beim Tee die ganze Zeit neben mir am Ofen. Er wollte mein Rezept.' },
+        { b: 'ofen', w: 'fest_karim', t: 'Ihr habt Ernst im Verdacht? Der stand bei eurem Tee die ganze Zeit neben mir am Ofen. Er wollte mein Rezept.' },
         { b: 'ofen', frage: 'Kann Ernst dieses Paket versteckt haben?', wahl: [['Ja, er hat etwas zu verbergen', 'Aber Karim hat ihn beim Tee die ganze Zeit gesehen. Überleg noch einmal.'], ['Nein, das war jemand anderes', 'Stimmt. Ernst stand am Ofen. Aber wer war es dann?', 1]] }
       ],
       spur: ['anhaenger', 'Weil du backst, bis auch der letzte Kuchen fertig ist.', 'So steht es auf dem Paket aus Kolkata. Zum Weihnachtsmann passt das nicht.']
@@ -176,25 +176,24 @@ const FEST = {
         { reihe: [
           { fall: 'fest2', frage: 'Du nimmst deine alten Pläne. Wer war in New York allein beim Paket?', wer: 'fest_bosse' },
           { fall: 'fest3', frage: 'Und wer war es in Reykjavík?', wer: 'fest_corvin' },
-          { fall: 'fest5', frage: 'Wer war es in Kolkata?', wer: 'fest_dilara' },
-          { fall: 'fest6', frage: 'Wer war es in Sydney?', wer: 'fest_ernst' },
-          { fall: 'fest7', frage: 'Und wer hier in Kiritimati?', wer: 'fest_fenja' }
-        ], nein: 'Schau auf den Plan: Wer ist im selben Raum wie das Fragezeichen?', schluss: 'Es ist jedes Mal jemand anderes! Fünf Pakete, fünf Leute.' },
+          { fall: 'fest5', frage: 'Wer war es in Kolkata?', wer: 'fest_dilara' }
+        ], rest: ['fest_ernst', 'fest_fenja'], nein: 'Schau auf den Plan: Wer ist im selben Raum wie das Fragezeichen?', schluss: 'In Sydney war es Ernst und hier Fenja. Jedes Mal jemand anderes! Fünf Pakete, fünf Leute.' },
         { frage: 'Bosse hat dir vorgelesen, was auf dem Anhänger steht. Was ist daran seltsam?', b: 'f2fund', wahl: [['Er war zu laut', 'Das ist er oft. Denk daran, was er seit heute früh sucht.'], ['Er hatte keine Brille', 'Genau. Ohne Brille kann Bosse nichts lesen. Er wusste schon vorher, was dort steht!', 1], ['Er war zu schnell', 'Er wollte es schnell in den Sack stecken, das stimmt. Aber denk daran, was er seit heute früh sucht.']] },
         { b: 'f5fund', t: 'Und Dilara? Sie wusste genau, wie schwer ihr Paket ist. Dabei lag ihre Waage noch im Schlitten.' },
         { umdrehen: 1 },
         { frage: 'Und wer ist nun der Dieb?', b: 'jubel', wahl: [['Ernst', 'Ernst hat nur ein Paket versteckt. Die anderen waren nicht von ihm.'], ['Asta', 'Astas Paket hat nie gefehlt. Und sie war auf keinem Plan allein beim Paket.'], ['Es gibt gar keinen Dieb', 'Richtig! Nichts wurde gestohlen. Jeder hat ein Paket versteckt, das er selbst gepackt hat.', 1]] },
         { b: 'gestaendnis', t: 'Ernst holt einen Brief aus der Schürze. „Den habe ich gelesen, als ich auf den Kessel gewartet habe“, sagt er leise.' },
         { b: 'gestaendnis', w: 'fest_bosse', t: 'Du auch? Ich habe auch einen. Hier, in der Mütze.' },
-        { b: 'gestaendnis', t: 'Corvin hat einen Brief. Dilara hat einen. Fenja hat einen. Jeder hat heimlich ein Paket gepackt. Und jeder dachte, er wäre der Einzige.' }
+        { b: 'gestaendnis', t: 'Corvin hat einen Brief. Dilara hat einen. Fenja hat einen. Jeder hat heimlich ein Paket gepackt. Und jeder dachte, er wäre der Einzige.' },
+        { b: 'gestaendnis', w: 'fest_dilara', t: 'Das Zählwerk merkt sich alles, was bei uns eingepackt wird. Darum hat es fünf Pakete vermisst, die auf keiner Liste stehen!' }
       ],
       spur: ['anhaenger', 'Weil du jeden neuen Tag als Erste begrüßt.', 'So steht es auf dem Paket aus Kiritimati. Fenja wusste, dass Glas darin ist.']
     },
     fest8: {
       uhr: ['11:10', '0:10'], ort: 'Kiritimati', titel: 'Zurück an seinen Platz', art: 'Wer steht wo?', der: 'Das Paket', dem: 'dem Paket', tat: 'passt darauf auf', taeter: 'fest_bosse', jetzt: 1,
-      rest: 'Hier kommt das Paket hin, genau an seinen alten Platz.', ein: 'Das Paket muss dorthin zurück, wo es in deinem alten Plan lag. Setze es zuerst. Wer steht wo Wache?', fertig: 'Geschafft, das Paket liegt wieder da!', spruch: 'Die Luft ist rein. Schnell, schieb es ins Fach!', miene: 'froh',
+      rest: 'Hier kommt das Paket hin, genau an seinen alten Platz.', ein: 'Das Paket muss dorthin zurück, wo es in deinem alten Plan lag. Setze es zuerst. Wer steht wo Wache?', fertig: 'Geschafft, das Paket liegt wieder da!', spruch: 'Die Luft ist rein. Schnell, leg es hin!', miene: 'froh',
       vor: [
-        { b: 'briefe', w: 'fest_ernst', t: '„Unsere Rettungsschwimmerin schaut den ganzen Tag aufs Meer und darf nie rein. Kann sie etwas bekommen?“ Das steht in meinem.' },
+        { b: 'briefe', w: 'fest_ernst', t: '„Unsere Rettungsschwimmerin schaut den ganzen Tag aufs Meer und darf nie rein. Kann sie etwas bekommen?“ Das steht in meinem Brief.' },
         { b: 'briefe', t: 'In allen fünf Briefen wünscht sich ein Kind etwas. Aber nicht für sich selbst, sondern für jemand anderen.' },
         { b: 'briefe', w: 'fest_asta', t: 'An die anderen denkt man oft erst zum Schluss. Darum sind sie zu spät gekommen.' },
         { reihe: [
@@ -208,7 +207,7 @@ const FEST = {
         { b: 'datum', t: 'Nebenan schreibt Teretia das neue Datum an die Tafel: 25. Dezember.' },
         { b: 'datum', w: 'fest_fenja', t: 'Dann ist es jetzt zu spät.' },
         { b: 'datum', uhren: 1, frage: 'Schau auf deine zwei Uhren. Ist es überall zu spät?', wahl: [['Ja, Mitternacht ist vorbei', 'Hier schon. Aber sieh auf die andere Uhr. Wie spät ist es bei dir zu Hause?'], ['Nein, nur hier ist schon Mitternacht', 'Genau! Überall sonst kommt die Mitternacht erst noch. Ihr könnt alles zurückbringen!', 1]] },
-        { b: 'wache', w: 'fest_bosse', t: 'Glorias Paket war in einem Fach, das sie erst an Weihnachten aufmacht. So ein Fach habt ihr euch bestimmt auch gesucht.' },
+        { b: 'wache', w: 'fest_bosse', t: 'Glorias Paket habe ich so versteckt, dass sie es erst an Weihnachten findet. Ihr doch bestimmt auch?' },
         { b: 'wache', t: 'Alle nicken. Ihr fangt gleich hier an: Teretias Paket muss genau dorthin zurück, wo es war. Weißt du noch, wo es lag?' },
         { b: 'wache', t: 'Teretia soll nichts merken. Fenja geht zu ihr in den Funkraum und fragt sie nach den Wolken. Die anderen stehen Wache.' }
       ],
@@ -226,25 +225,25 @@ const FEST = {
     },
     fest9: {
       uhr: ['11:40', '0:40'], ort: 'Einmal um die Welt', titel: 'Mit der Mitternacht', art: 'Wer fährt wann wohin?', der: 'Die freie Fahrt', dem: 'der freien Fahrt', tat: 'fährt', taeter: 'fest_asta', jetzt: 1,
-      rest: 'Eine Fahrt bleibt übrig.', ein: 'Vier Pakete müssen zurück, und der Postschlitten schafft sieben Fahrten. Mach den Fahrplan!', fertig: 'Der Fahrplan geht auf!', spruch: 'Steig ein, ich bringe dich nach Hause.', miene: 'froh',
+      rest: 'Eine Fahrt bleibt übrig.', ein: 'Sechs Leute fahren, jeder einmal. Es gibt sieben Uhrzeiten, eine bleibt also übrig. Alle Uhren gehen wie bei dir zu Hause. Mach den Fahrplan!', fertig: 'Der Plan passt!', spruch: 'Steig ein, wir fliegen los!', miene: 'froh',
       vor: [
         { b: 'zweischlitten', t: 'Vier Pakete müssen noch zurück, immer dann, wenn dort gerade Nacht ist. Zuerst wird es in Sydney Mitternacht, zuletzt in New York.' },
-        { b: 'zweischlitten', w: 'fest_santa', t: 'Ich muss mit dem großen Schlitten um die ganze Welt. Nehmt ihr den kleinen! Und fahrt immer nur zu einem Ort.' },
+        { b: 'zweischlitten', w: 'fest_santa', t: 'Ich muss mit dem großen Schlitten um die ganze Welt. Nehmt ihr den kleinen! Jeder von euch fährt einmal.' },
         { b: 'schluessel', w: 'fest_santa', t: 'Hier, mein Schlüssel. Der passt an jeder Tür. Wie käme ich sonst überall hinein?' },
-        { b: 'zweischlitten', w: 'fest_dilara', t: 'Vier Fahrten für die Pakete, eine mit Nachschub zum großen Schlitten. Und eine bringt dich nach Hause, du hast es ja versprochen.' },
-        { b: 'zweischlitten', w: 'fest_bosse', t: 'Niemand bringt sein eigenes Paket zurück, ja? Ich wäre viel zu aufgeregt.' }
+        { b: 'zweischlitten', w: 'fest_dilara', t: 'Vier Fahrten für die Pakete, eine mit neuen Paketen zum großen Schlitten. Und eine bringt dich nach Hause, du hast es ja versprochen.' },
+        { b: 'zweischlitten', w: 'fest_bosse', t: 'Aber niemand bringt sein eigenes Paket zurück, ja? Ich wäre viel zu aufgeregt.' }
       ],
       nach: [
         { b: 'zweischlitten', t: 'Der Fahrplan geht auf. Nur eine Fahrt bleibt übrig: morgen um neun, zur Nordstation.' },
         { b: 'zweischlitten', w: 'fest_dilara', t: 'Das ist richtig so. Dahin bringt nie jemand etwas. Da wohnt ja nur der Weihnachtsmann.' },
         { b: 'zweischlitten', t: 'Asta sagt nichts. Sie schaut auf ihre Posttasche.' },
-        { b: 'heim', t: 'Punkt zwölf bist du zu Hause, wie versprochen. Abends schaust du immer wieder auf die Uhr. Jetzt ist in Kolkata Mitternacht.' },
+        { b: 'heim', t: 'Punkt zwölf bist du zu Hause, wie versprochen. Am Abend um halb acht weißt du: Jetzt ist in Kolkata Mitternacht.' },
         { b: 'heim', t: 'Und als du schon schläfst, wird es in Reykjavík Mitternacht. Und ganz zuletzt in New York.' },
-        { b: 'ende_teretia', ort: 'Kiritimati', t: 'Teretia sitzt vor einem Glas voller Zettel. Auf jedem steht eine Frage an sie.', still: 1 },
-        { b: 'ende_lucy', ort: 'Sydney', t: 'Lucy schwimmt mit Schnorchel, und die Rentiere passen auf.', still: 1 },
-        { b: 'ende_karim', ort: 'Kolkata', t: 'Karim sitzt in seiner Bäckerei und isst einen Kuchen, den er nicht selbst gebacken hat.', still: 1 },
-        { b: 'ende_jon', ort: 'Reykjavík', t: 'Jón trägt einen neuen, dicken Umhang.', still: 1 },
-        { b: 'ende_gloria', ort: 'New York', t: 'Vor der Station wartet der Postschlitten auf Gloria.', still: 1 },
+        { b: 'ende_teretia', ort: 'Kiritimati', t: 'Teretia sitzt vor einem Glas voller Zettel. Auf jedem steht eine Frage an sie.' },
+        { b: 'ende_lucy', ort: 'Sydney', t: 'Lucy schwimmt mit Schnorchel, und die Rentiere passen auf.' },
+        { b: 'ende_karim', ort: 'Kolkata', t: 'Karim sitzt in seiner Bäckerei und isst einen Kuchen, den er nicht selbst gebacken hat.' },
+        { b: 'ende_jon', ort: 'Reykjavík', t: 'Jón trägt einen neuen, dicken Umhang.' },
+        { b: 'ende_gloria', ort: 'New York', t: 'Vor der Station wartet der Postschlitten auf Gloria.' },
         { spur: 1 }
       ],
       spur: ['schluessel', 'Eine Fahrt ist übrig', 'Um neun Uhr zur Nordstation. Dahin bringt nie jemand etwas.']
@@ -253,26 +252,27 @@ const FEST = {
       uhr: ['11:55', ''], tag: '25. Dezember', ort: 'Nordstation', titel: 'Der letzte freie Platz', art: 'Welcher Platz bleibt frei?', der: 'Der freie Platz', dem: 'dem freien Platz', tat: 'versteckt sich daneben', taeter: 'fest_asta', jetzt: 1,
       rest: 'Alle verstecken sich. Ein Platz bleibt übrig, und der ist für den Weihnachtsmann.', ein: 'Schnell, er kommt! Alle suchen sich ein Versteck. Welcher Platz bleibt für den Weihnachtsmann frei?', fertig: 'Sein Sessel bleibt frei!', spruch: 'Da kommt es hin. Und jetzt Ruhe!', miene: 'froh',
       vor: [
-        { b: 'klopfen', t: 'Am nächsten Morgen um neun klopft es an dein Fenster. Asta holt das Paket aus ihrer Tasche.' },
+        { b: 'klopfen', t: 'Am nächsten Morgen um neun klopft es an dein Fenster. Draußen steht Asta mit dem Paket aus ihrer Tasche.' },
+        { b: 'klopfen', t: 'Auf dem Paket klebt deine Karte! Die hattest du ganz vergessen. Darauf ist ein Stempel: ZU SPÄT.' },
         { b: 'klopfen', w: 'fest_asta', t: 'Das muss heute noch zugestellt werden. Dafür brauche ich dich. Es ist nicht für dich. Es ist von dir.' },
-        { b: 'klopfen', t: 'Auf dem Paket klebt deine Karte. Die hattest du ganz vergessen! Darauf ist ein Stempel: ZU SPÄT.' },
         { b: 'klopfen', geschenk: 1, offen: 1, frage: 'Du hattest dem Weihnachtsmann geschrieben. Was sollte er bekommen?' },
         { b: 'klopfen', w: 'fest_asta', t: 'Ich habe sie gelesen und konnte sie nicht vergessen. Darum wusste ich gestern, wen ich holen muss.' },
+        { b: 'kaminstube', karte: 1 },
         { b: 'kaminstube', t: 'An der Nordstation sind alle schon da. Um zwölf ist die Mitternacht einmal um die Welt gezogen. Dann kommt der Weihnachtsmann heim.' },
-        { b: 'kaminstube', t: 'Da läutet draußen das Zählwerk. Er landet schon, und ihr steht noch mitten im Zimmer! Schnell, alle verstecken!' }
+        { b: 'kaminstube', t: 'Da läutet nebenan das Zählwerk. Er landet schon, und ihr steht noch mitten im Zimmer! Schnell, alle verstecken!' }
       ],
       nach: [
         { b: 'kaminstube', t: 'Asta legt das Paket auf den Sessel und huscht zurück in ihr Versteck. Gerade noch rechtzeitig.' },
         { b: 'heimkehr', w: 'fest_santa', t: 'Ach. Keiner da.' },
-        { b: 'heimkehr', t: 'Er hängt die Mütze auf und geht am Sessel vorbei. Er sieht das Paket nicht!' },
+        { b: 'heimkehr', t: 'Er klopft sich den Schnee ab und geht am Sessel vorbei. Er sieht das Paket nicht!' },
         { b: 'entdeckt', t: 'Caruso hält es nicht aus. Er läuft zum Sessel und legt die Schnauze auf das Paket. Der Weihnachtsmann dreht sich um.' },
         { b: 'entdeckt', w: 'fest_santa', t: '„Weil du an alle denkst.“ Für wen ist denn das?' },
         { b: 'entdeckt', t: 'Er sucht auf seiner langen Liste und findet niemanden, der passt. Da kommt Dilara aus ihrem Versteck, nimmt den Stift und schreibt ihn dazu.' },
-        { b: 'entdeckt', w: 'fest_santa', m: 'still', t: 'Für mich? Und wie macht man so etwas auf? Ich mache sie sonst immer nur zu.' },
+        { b: 'entdeckt', w: 'fest_santa', m: 'still', t: 'Für mich? Und wie macht man so ein Paket auf? Ich mache sie sonst immer nur zu.' },
         { b: 'geschenk', wenn: 'socken', t: 'Du zeigst es ihm. Dicke Socken! Er zieht sie sofort an und wackelt mit den Zehen. Dann putzt er lange seine Brille.' },
-        { b: 'geschenk', wenn: 'buch', t: 'Du zeigst es ihm. Ein Buch! Er setzt sich in den Sessel und liest euch vor. Beim ersten Satz muss er zweimal anfangen.' },
+        { b: 'geschenk', wenn: 'buch', t: 'Du zeigst es ihm. Ein Buch! Er schlägt es auf und liest euch vor. Beim ersten Satz muss er zweimal anfangen.' },
         { b: 'geschenk', wenn: 'frei', t: 'Du zeigst es ihm. Ein freier Tag! „Was macht man da?“, fragt er. „Nichts“, sagst du. „Zeigst du mir, wie das geht?“' },
-        { b: 'becher', t: 'In der Teeküche pfeift der Kessel. Ernst verteilt die Becher. Diesmal sind es acht.' },
+        { b: 'becher', t: 'Ernst verteilt die Becher. Diesmal sind es acht. Und Caruso bringt Bosse etwas, das unter dem Sessel lag: seine Lesebrille!' },
         { b: 'fueranderekiste', t: 'Die Kiste steht wieder neben dem Kessel. ZU SPÄT ist durchgestrichen. Darunter steht jetzt: FÜR ANDERE. Ein Brief liegt schon darin.' },
         { ende: 1 }
       ]

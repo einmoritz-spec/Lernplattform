@@ -52,13 +52,13 @@ return [
   // 9 Mit der Mitternacht
   fall(9, { stufe: 3, taeter: 'asta',
     jetzt: 1, rest: 'Ein Feld bleibt leer, und das stimmt so.',
-    kniff: 'Keiner fährt dorthin, wo er auf dem Bild sein Paket hatte.', hilf: 'Schau auf die Bilder: War dort schon jemand mit seinem Paket?',
+    kniff: 'Niemand bringt sein eigenes Paket zurück. Felder mit Sonne, Fenster oder Wolke sind gesperrt.', hilf: 'Lies die Hinweise noch einmal. Bringt jemand sein eigenes Paket zurück?',
     regeln: [['bosse', 'Y', 'New York'], ['corvin', 'R', 'Reykjavík'], ['dilara', 'K', 'Kolkata'], ['ernst', 'S', 'Sydney']].map(([w, r, ort]) => [w, ['nichtin', r], ((n) => `Auf dem Bild hatte ${n} das Paket in <b>${ort}</b>. Dorthin fährt ${n} also nicht.`)(w[0].toUpperCase() + w.slice(1))]),
     daneben: { bilder: [['bosse', 'Y'], ['corvin', 'R'], ['dilara', 'K'], ['ernst', 'S']] },
     // Reihen sind Ziele, Spalten sind Abfahrten. Zeichen auf gesperrten Feldern: s Sonne, f Fenster, w Wolke
     fahrplan: { nach: { Z: 'zu dir nach Hause', S: 'nach Sydney', K: 'nach Kolkata', G: 'zum großen Schlitten', R: 'nach Reykjavík', Y: 'nach New York', N: 'zur Nordstation' },
       zeiten: ['heute 12 Uhr', 'heute 14 Uhr', 'heute 17 Uhr', 'heute 20 Uhr', 'morgen 1 Uhr', 'morgen 6 Uhr', 'morgen 9 Uhr'],
-      zeichen: ['..ffffs', 'f..ssss', 'sff..ss', 'w.....w', 'fsff..f', 'fsssf..', '.......'], ende: 'Alle fahren. Ein Feld bleibt leer, und das stimmt so.' },
+      zeichen: ['..ffffs', 'f..ssss', 'sff..ss', 'w.....w', 'fsff..f', 'fsssf..', '.......'], ende: 'Ein Feld bleibt leer, das stimmt so.' },
     hinweise: { asta: [['in', 'Z']], bosse: [['in', 'G'], ['links', 'dilara']], corvin: [['in', 'Y'], ['spalte', 5]], dilara: [['in2', 'K', 'S']], ernst: [['in2', 'K', 'R']], fenja: [['in2', 'K', 'S'], ['links', 'ernst']] },
     loesung: { asta: [0, 0], dilara: [2, 1], fenja: [3, 2], bosse: [1, 3], ernst: [4, 4], corvin: [5, 5], '?': [6, 6] } }),
   // 10 Der letzte freie Platz

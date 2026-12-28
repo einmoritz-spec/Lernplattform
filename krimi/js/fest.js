@@ -64,7 +64,7 @@ function szene(id, teil) {
   const roh = t[teil].filter((s, i, a) => !s.wenn || !a[i - 1]?.wenn).map((s) => s.wenn ? { ...s, jeNach: Object.fromEntries(t[teil].filter((q) => q.wenn).map((q) => [q.wenn, q.t])) } : s);
   const l = teil == 'vor' && !roh.some((s) => s.karte) ? [{ karte: 1, b: t.vor[0].b }, ...roh] : roh;
   let i = 0, jetzt = '', frei = {}, z = null;   // frei: beantwortete Fragen, bei „reihe“ die Zahl der richtigen Antworten
-  app.haupt.innerHTML = `<div class="nszene"><div class="nbuehne"></div><div class="ntext" aria-live="polite"></div><div class="nfuss"><button data-n="her">Zurück</button><span class="npunkte" aria-hidden="true">${l.map(() => '<i></i>').join('')}</span><button data-n="hin" class="nknopf">Weiter</button></div></div>`;
+  app.haupt.innerHTML = `<div class="nszene"><div class="nbuehne" aria-hidden="true"></div><div class="ntext" aria-live="polite"></div><div class="nfuss"><button data-n="her">Zurück</button><span class="npunkte" aria-hidden="true">${l.map(() => '<i></i>').join('')}</span><button data-n="hin" class="nknopf">Weiter</button></div></div>`;
   const q = (s) => app.haupt.querySelector(s), W = q('.nszene'), B = q('.nbuehne'), X = q('.ntext'), hin = q('[data-n="hin"]');
   const zitat = (s) => s.w == 'caruso' ? s.t : `„${s.t.replace(/„/g, '‚').replace(/“/g, '‘')}“`;
   const fund = ([b, titel, text]) => `<div class="nzettel">${klein(b)}<div><small>In dein Notizbuch</small><strong>${titel}</strong><p>${text}</p></div></div>`;
@@ -77,23 +77,22 @@ function szene(id, teil) {
     return `<div class="nq"><p class="nerz">${s.frage || G.frage}</p><div class="nwahl fgeschenk">${G.wahl.map(([k, w]) => `<button data-g="${k}" class="${k == da ? 'ok' : ''}" aria-pressed="${k == da}">${klein(k)}${w}</button>`).join('')}</div></div>`;
   }
   function reihe(s) {
-    const n = frei[i] || 0, r = s.reihe[Math.min(n, s.reihe.length - 1)], zu = n >= s.reihe.length, wahl = s.wahl || fall(r.fall).personen;
+    const n = frei[i] || 0, alle = [...s.reihe.map((o) => o.wer), ...(s.rest || [])], r = s.reihe[Math.min(n, s.reihe.length - 1)], zu = n >= s.reihe.length, wahl = s.wahl || fall(r.fall).personen;
     const links = r.fall ? `<div class="nplan">${plan(fall(r.fall))}</div>` : `<div class="fanh">${klein('anhaenger')}<p>${r.satz}</p></div>`;
-    return `<div class="nq freihe">${links}<div>${zu ? `<p class="nerz">${s.schluss}</p>` : `<p class="nerz">${r.frage}</p><div class="nwahl fkoepfe">${wahl.map((p) => `<button data-p="${p}" style="--f:${farbe(p)}">${gesicht(p)}<span>${Leute.L[p].n}</span></button>`).join('')}</div><p class="nant" role="status"></p>`}<ol class="fpaare">${s.reihe.map((o, j) => `<li class="${j < n ? 'da' : ''}">${j < n ? gesicht(o.wer) : ''}<small>${j < n ? Leute.L[o.wer].n : j + 1}</small></li>`).join('')}</ol></div></div>`;
+    return `<div class="nq freihe">${links}<div>${zu ? `<p class="nerz">${s.schluss}</p>` : `<p class="nerz">${r.frage}</p><div class="nwahl fkoepfe">${wahl.map((p) => `<button data-p="${p}" style="--f:${farbe(p)}">${gesicht(p)}<span>${Leute.L[p].n}</span></button>`).join('')}</div><p class="nant" role="status"></p>`}<ol class="fpaare">${alle.map((o, j) => { const da = zu || j < n; return `<li class="${da ? 'da' : ''}">${da ? gesicht(o) : ''}<small>${da ? Leute.L[o].n : j + 1}</small></li>`; }).join('')}</ol></div></div>`;
   }
   function umdrehen() {
     const auf = frei['k' + i] ||= [], j = auf.at(-1), u = T.unten[j];
-    return `<div class="nkram"><p class="nerz">Dreh die fünf Pakete um. Wer hat sie zugebunden?</p><div class="nkarten funten">${T.unten.map(([b, p], n) => `<button data-k="${n}" class="${auf.includes(n) ? 'um' : ''}${n == j ? ' da' : ''}" aria-label="Paket ${n + 1}${auf.includes(n) ? ', von ' + Leute.L[p].n : ''}">${klein(auf.includes(n) ? 'unten_' + b : 'oben')}</button>`).join('')}</div>${u ? `<div class="nrede" style="--f:${farbe(u[1])}">${gesicht(u[1], 'ertappt0')}<div><strong>${Leute.L[u[1]].n}</strong><p>${u[2]}</p></div></div>` : ''}</div>`;
+    return `<div class="nkram"><p class="nerz">Dreh die fünf Pakete um. Wer hat sie zugebunden? Tippe sie an.</p><div class="nkarten funten">${T.unten.map(([b, p], n) => `<button data-k="${n}" class="${auf.includes(n) ? 'um' : ''}${n == j ? ' da' : ''}" aria-label="Paket ${n + 1}${auf.includes(n) ? ', von ' + Leute.L[p].n : ''}">${klein(auf.includes(n) ? 'unten_' + b : 'oben')}</button>`).join('')}</div>${u ? `<div class="fwer">${gesicht(u[1], 'ertappt0')}<p class="nerz">${u[2]}</p></div>` : ''}</div>`;
   }
   const ende = () => `<div class="nurkunde fende"><h1>${T.ende[0]}!</h1><p>${T.ende[1]}</p><p>${T.ende[2]}</p><ul class="${frei[i] ? 'zeigt' : ''}">${Object.entries(T.raeume).map(([k, r]) => `<li><b><i>${r[0]}</i>${r.slice(1)}</b> <small>${T.faelle[k].ort}</small></li>`).join('')}</ul>${frei[i] ? '' : '<button data-e>Buchstaben zeigen</button>'}</div>`;
   function male() {
     const s = l[i], b = s.b || [...l.slice(0, i)].reverse().find((o) => o.b)?.b || t.vor[0].b, schl = b + g.geschenk;
     if (schl != jetzt) { jetzt = schl; const neu = document.createElement('div'); neu.className = 'nbild'; neu.innerHTML = bild(b, { g: g.geschenk || 'socken' }); B.append(neu); const alt = [...B.children].slice(0, -1); setTimeout(() => alt.forEach((e) => e.remove()), 600); }
-    B.setAttribute('role', 'img'); B.setAttribute('aria-label', s.still ? s.t : ''); B.toggleAttribute('aria-hidden', !s.still); if (!s.still) B.setAttribute('aria-hidden', 'true');
     z = s.z ?? null; q('.fzaehl')?.remove(); if (z != null) B.insertAdjacentHTML('afterend', zaehlwerk(z));
     const warten = (s.wahl && s.frage || s.umdrehen) && !frei[i] || s.reihe && (frei[i] || 0) < s.reihe.length || s.geschenk && !g.geschenk;
-    W.className = 'nszene' + (s.karte ? ' ntitel' : s.spur ? ' nfund' : s.reihe || s.umdrehen || s.uhren ? ' nfrage nbreit' : s.geschenk ? ' nfrage fgabe' : s.frage ? ' nfrage' : s.ende ? ' nende nbreit' : s.still ? ' fstill' : '');
-    X.innerHTML = s.karte ? `<p class="nnr">Fall ${nr(id)}${t.tag ? ', ' + t.tag : ''}</p><h1>${t.titel}</h1><p>${t.ort}</p>${uhren(t, 1)}` : s.spur ? fund(t.spur) : s.reihe ? reihe(s) : s.geschenk ? geschenk(s) : s.frage ? frage(s) : s.umdrehen ? umdrehen() : s.ende ? ende() : s.still ? `<p class="fort">${s.ort}</p>` : s.w ? rede(s) : `<p class="nerz">${s.jeNach ? s.jeNach[g.geschenk || 'socken'] : s.t}</p>`;
+    W.className = 'nszene' + (s.karte ? ' ntitel' : s.spur ? ' nfund' : s.reihe || s.umdrehen || s.uhren ? ' nfrage nbreit' : s.geschenk ? ' nfrage fgabe' : s.frage ? ' nfrage' : s.ende ? ' nende nbreit' : '');
+    X.innerHTML = s.karte ? `<p class="nnr">Fall ${nr(id)}${t.tag ? ', ' + t.tag : ''}</p><h1>${t.titel}</h1><p>${t.ort}</p>${uhren(t, 1)}` : s.spur ? fund(t.spur) : s.reihe ? reihe(s) : s.geschenk ? geschenk(s) : s.frage ? frage(s) : s.umdrehen ? umdrehen() : s.ende ? ende() : s.w ? rede(s) : `${s.ort ? `<p class="fort">${s.ort}</p>` : ''}<p class="nerz">${s.jeNach ? s.jeNach[g.geschenk || 'socken'] : s.t}</p>`;
     X.scrollTop = 0; [...q('.npunkte').children].forEach((e, j) => e.className = j == i ? 'jetzt' : j < i ? 'war' : ''); q('[data-n="her"]').disabled = !i; hin.disabled = !!warten; hin.textContent = i < l.length - 1 ? 'Weiter' : teil == 'vor' ? 'Zum Rätsel' : nr(id) < 10 ? 'Nächster Fall' : 'Fertig';
     if (!warten) hin.focus({ preventScroll: true }); else X.querySelector('button')?.focus({ preventScroll: true });
   }

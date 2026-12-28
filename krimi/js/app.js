@@ -43,7 +43,7 @@ const hinweis = (f, p, les) => (lesart(f, les)?.hinweise || f.hinweise)[p].map((
 const hinweisText = (f, p, les) => f.luege || f.ich ? `„${hinweis(f, p, les).join(' ')}“` : hinweis(f, p, les).join(' ');
 // Knopf an der Karte: verwischtes Wort austauschen, Figur auf den Kopf stellen
 const wender = (f, p, o) => { const w = f.wisch?.wer == p, u = f.kopfueber?.leute.includes(p); if (!w && !u || o.fest) return ''; const t = w ? 'Wort tauschen' : lesart(f, o.les)?.kopf == p ? 'Zurück' : 'Umdrehen'; return `<button class="wende" data-les="${p}" aria-label="${name(p)}: ${t}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${w ? 'M4 8h15l-4-4M20 16H5l4 4' : 'M8 20V4L4 8M16 4v16l4-4'}" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${t}</span></button>`; };
-const aufBild = (f, p) => { const b = f.daneben?.bilder?.find(([q]) => q == p); return b ? ` <i class="foto">Bild: ${f.raeume[b[1]].name}</i>` : ''; };
+const aufBild = (f, p) => { const b = f.daneben?.bilder?.find(([q]) => q == p); return b ? ` <i class="foto">Eigenes Paket: ${f.raeume[b[1]].name}</i>` : ''; };
 const regel = (f) => f.rest || `Wer <b>allein</b> mit ${f.dem} in einem Raum ${f.jetzt ? 'ist' : 'war'}, ${f.tat}.`;
 const spuren = (f) => [
   ...(f.luege ? ['<b>Genau eine Aussage ist geflunkert.</b> Sie kommt von der Figur, die du suchst. Alle anderen sagen die Wahrheit.'] : []),
@@ -302,7 +302,7 @@ function beispiel(f, gesehen) {
   let i = 0, falsch = false;
   const fach = (o) => { const hund = o.hund ?? 0, fl = o.fl; return `<svg viewBox="0 0 160 306" class="${o.um ? 'um' : ''}" aria-hidden="true">${[0, 1, 2].map((y) => `<rect ${o.wahl && y != hund ? `data-fach="${y}" role="button" tabindex="0" aria-label="${y ? 'Unteres' : 'Oberes'} Fach" class="fach"` : ''} x="3" y="${y * 100 + 3}" width="154" height="100" fill="${['#f7dfb4', '#cfe0e6', '#dcd0ea'][y]}" stroke="#2b2030" stroke-width="5"/>${o.wahl && y != hund ? `<text x="80" y="${y * 100 + 70}">?</text>` : ''}`).join('')}<g transform="translate(80 ${hund * 100 + 47}) scale(.72)">${Leute.kopf('caruso')}</g>${fl == null ? '' : `<g transform="translate(80 ${fl * 100 + 42}) scale(1 -1)">${FLEDER}</g>`}</svg>`; };
   const S = [
-    ['Flora hängt kopfüber. Sie sagt: „Ich war <b>weiter oben</b> als Caruso.“ Komisch, oder?', { fl: 2 }, 'Bild umdrehen'],
+    ['Die Fledermaus Flora hängt kopfüber. Sie sagt: „Ich war <b>weiter oben</b> als Caruso.“ Komisch, oder?', { fl: 2 }, 'Bild umdrehen'],
     ['So sieht Flora es. Für sie ist sie oben und Caruso unten.', { fl: 2, um: 1 }, 'Zurückdrehen'],
     ['Für dich war Flora <b>weiter unten</b>. Wer kopfüber hängt, sagt „oben“ und meint unten.', { fl: 2 }, 'Weiter'],
     ['Jetzt sagt Flora: „Ich war <b>weiter unten</b> als Caruso.“ Wo war sie wirklich? Tippe auf ihr Fach.', { hund: 1, wahl: 1 }, ''],
