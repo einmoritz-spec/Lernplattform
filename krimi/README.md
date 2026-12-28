@@ -89,3 +89,17 @@ Schriften: Grandstander (OFL, `fonts/`), Andika aus `grundschule/fonts/`.
 ## Kampagne
 
 „Die Nacht, in der die Uhr stehen blieb“ (`#nacht`) ist eine Geschichte in zehn Fällen, die aufeinander aufbauen. Sie hat eigene Dateien (`js/nacht*.js`, `nacht.css`) und einen eigenen Stand (`krimi.nacht`, die Lösungen liegen wie sonst in `krimi.v1`). `app.js` spielt ihre Rätsel wie jeden anderen Fall, die Fälle stehen aber nicht in `FAELLE`, also auch nicht in der Übersicht und nicht im Baustein. Aufbau, Regeln und Auflösung: `NACHT.md` (verrät alles). Nach Änderungen `tools/nacht_test.js` und `tools/nacht_spiel_test.js` laufen lassen.
+
+### Neue Rätselarten
+
+Gebaut für die Weihnachtskampagne (`js/fest-faelle.js`), aber für jeden Fall nutzbar. Ohne diese Felder ändert sich nichts.
+
+- `wisch: { wer, nr, wort: [zwei], hinweis: [zwei], ende, gilt }`: Im Hinweis `nr` ist ein Wort verwischt. Ein Knopf an der Karte tauscht die beiden Wörter.
+- `kopfueber: { leute: [zwei], gilt }`: Eine der beiden Figuren hing kopfüber, bei ihr sind oben und unten vertauscht. In `hinweise` steht, was sie sagt. Ein Knopf dreht Figur und Satz um. `beispiel: 'kopfueber'` zeigt vorher ein kleines Beispiel.
+- Beide haben zwei Lesarten (`Kern.lesarten`). Der Löser rechnet beide, der Tipp widerlegt die falsche. Gespeichert wird `les` (gewählt) und `fest` (durch einen Tipp geklärt).
+- `regeln: [[Figur oder '?', Hinweis, Satz]]`: feste Angaben, die auf keiner Karte stehen, etwa aus einem alten Plan. Der Satz steht in den Tipps.
+- `daneben: { fall }` legt einen gelösten Plan neben das Rätsel, `daneben: { bilder: [[Figur, Raum]] }` kleine Bilder.
+- `fahrplan: { nach, zeiten, zeichen, ende }`: Reihen sind Ziele, Spalten sind Abfahrten. Das „?“ setzt niemand, der Fall ist gelöst, wenn alle fahren.
+- `tafel: 1` (mit `schilder`): Die Zahl am Raum wird grün, sobald sie stimmt. `kniff` erklärt die Regel in einem Satz, `hilf` ergänzt „Prüfen“, wenn etwas falsch ist.
+
+Prüfen: `tools/fest_test.js` (genau eine Lösung) und `tools/fest_raetsel_test.js` (Bedienung).

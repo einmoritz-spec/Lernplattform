@@ -18,14 +18,14 @@ return [
   // 3 Dampf
   fall(3, { stufe: 2, fein: 3, taeter: 'corvin',
     ich: 1,
-    kniff: 'Ein Wort ist nass geworden: Warmbecken oder Schwimmbecken? Nur ein Wort passt.', hilf: 'Lies Dilaras Zettel einmal mit dem anderen Wort.',
+    kniff: 'Ein Wort ist nass geworden: Warmbecken oder Schwimmbecken? Nur ein Wort passt.', hilf: 'Probiere auf Dilaras Zettel beide Wörter aus.',
     wisch: { wer: 'dilara', nr: 0, wort: ['Warmbecken', 'Schwimmbecken'], hinweis: [['in', 'W'], ['in', 'S']], ende: 'becken', gilt: 1 },
     hinweise: { asta: [['neben', 'beckentreppe'], ['reihen', 'ernst', 2]], bosse: [['auf', 'badehochsitz']], corvin: [['neben', 'schreibtisch']], dilara: [['in', 'S'], ['rechts', 'asta']], ernst: [['reihen', 'corvin', 1]] },
     loesung: { '?': [4, 0], corvin: [3, 1], ernst: [0, 2], bosse: [2, 3], asta: [1, 4], dilara: [5, 5] } }),
   // 4 Luftloch
   fall(4, { stufe: 3, taeter: 'ernst', ding: 'fest_umschlag',
     ich: 1,
-    kniff: 'Einer von beiden hing kopfüber: Bosse oder Corvin. Bei ihm heißt „oben“ unten und „unten“ oben. Links und rechts bleiben gleich.', hilf: 'Stell einmal den anderen auf den Kopf.',
+    kniff: 'Einer von beiden hing kopfüber: Bosse oder Corvin. Bei ihm heißt „oben“ unten und „unten“ oben. Links und rechts bleiben gleich.', hilf: 'Probiere aus, wer von beiden kopfüber hing.',
     kopfueber: { leute: ['bosse', 'corvin'], gilt: 1 }, beispiel: 'kopfueber',
     hinweise: { asta: [['auf', 'drehstuhl']], bosse: [['oben', 'corvin'], ['auf', 'postsack']], corvin: [['unten', 'dilara']], dilara: [['in', 'H']], ernst: [['links', 'corvin']] },
     loesung: { '?': [2, 0], ernst: [0, 1], bosse: [5, 2], asta: [3, 3], corvin: [1, 4], dilara: [4, 5] } }),
@@ -45,7 +45,7 @@ return [
   // 8 Zurück an seinen Platz
   fall(8, { stufe: 3, taeter: 'fenja',
     jetzt: 1, rest: 'Setze das Paket zuerst: genau dorthin, wo es auf deinem alten Plan lag.',
-    kniff: 'Das Paket muss genau dorthin, wo es auf deinem alten Plan lag. Setze es zuerst.', hilf: 'Wo lag das Paket, als ihr es gefunden habt? Schau in deinen alten Plan.',
+    hilf: 'Wo lag das Paket, als ihr es gefunden habt? Schau in deinen alten Plan.',
     regeln: [['?', ['feld', '0,2'], 'Auf deinem alten Plan lag das Paket in <b>Reihe 3, Spalte 1</b>. Genau dorthin muss es wieder.']], daneben: { fall: 'fest7' },
     hinweise: { asta: [['rechts', 'bosse']], bosse: [['in', 'E']], corvin: [['ohne', 'fenja'], ['auf', 'stamm']], dilara: [['neben', 'stadtrad']], ernst: [['neben', 'fregattvogel']], fenja: [['links', 'asta']] },
     loesung: { bosse: [2, 0], fenja: [5, 1], '?': [0, 2], dilara: [3, 3], asta: [6, 4], ernst: [1, 5], corvin: [4, 6] } }),
