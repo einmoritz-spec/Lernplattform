@@ -172,7 +172,7 @@ function spiele(f) {
   // Am Handy eine schmale Zeile zwischen Plan und Hinweisen. Was mehr ist als die übliche Frage, wird dunkel hinterlegt
   function sage(t) {
     if (t != null) text = t; const m = q('.melde'); m.classList.toggle('fertig', !!z.fertig); m.classList.toggle('neu', !z.fertig && text != START && !(offen && text == frage(offen)));
-    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.miene || (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') })}</div><div><strong>${f.schluss || name(f.taeter) + ' war’s!'}</strong><p>„${f.spruch}“</p><div class="danach">${f.nacht ? `<a class="weiter" href="#${f.id}-nach">So geht es weiter</a>` : folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button><button data-t="blatt">Drucken</button></div></div>` : `<p>${text}</p>`;
+    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.miene || (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') })}</div><div><strong>${f.schluss || name(f.taeter) + ' war’s!'}</strong><p>„${f.spruch}“</p><div class="danach">${f.nacht ? `<a class="weiter" href="#${f.id}-nach">So geht es weiter</a>` : folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button>${f.ohneBlatt ? '' : '<button data-t="blatt">Drucken</button>'}</div></div>` : `<p>${text}</p>`;
   }
 
   /* Auswahl: wer war hier? Am Handy immer sichtbar, am Computer erst am angetippten Feld */
@@ -264,7 +264,7 @@ function spiele(f) {
 function mehr(f, { tu, streicht: stelle }) {
   let d = $('#mehr'); if (!d) { d = document.createElement('dialog'); d.id = 'mehr'; d.setAttribute('aria-label', 'Mehr'); document.body.append(d); }
   const zeile = (t, wort) => `<button data-m="${t}">${ZEICHEN[t] || TEILEN}<span>${wort}</span></button>`, kopf = (t) => `<div class="dk"><h2>${t}</h2><button data-m="zu" aria-label="Schließen">${KREUZ}</button></div>`;
-  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label>${zeile('regeln', 'So geht es')}${zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
+  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label>${zeile('regeln', 'So geht es')}${f.ohneBlatt ? '' : zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
   d.onclick = (e) => {
     const t = e.target.closest('[data-m]')?.dataset.m; if (e.target == d || t == 'zu') return d.close(); if (!t) return;
     if (t == 'regeln') { d.innerHTML = kopf('So geht es') + `<p class="neben">${gilt(f)} ${regel(f)}</p>${woerter(f)}` + regeln(f); d.scrollTop = 0; return; }

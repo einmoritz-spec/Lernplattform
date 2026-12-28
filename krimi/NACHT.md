@@ -15,8 +15,9 @@ Thema: die, die alle übersehen. Auch wer spielt, bekommt nur „die mit dem Kak
 | A ist in jedem Fall dabei | jeder Plan (Namen beginnen immer bei A) | normal | Nur Alma war überall |
 | Der Kakaowagen | jeder Plan, jedes Bild | Dekoration | Dort liegt das Zahnrad |
 | Kleinkram (acht Dinge, die fehlen) | nach jedem Fall | nebensächlich | Almas Werkzeug. In der gelösten Aufstellung steht Alma jedes Mal direkt daneben |
-| Frisch gestrichene Bank | Fall 1, Eimer im Plan | Kleinkram | Alma kann dort nicht gesessen haben |
-| Caruso sucht das Zahnrad und landet bei Alma | Fall 2 | will Kekse | hatte recht |
+| Frisch gestrichene Bank, Darios grüne Hose | Fall 1 und 2 | Kleinkram | Dario saß dort, nicht Alma |
+| Caruso sucht das Zahnrad und bellt am Kakaowagen | Fall 2 | will Kekse | hatte recht |
+| Conrad hat mit Bartolo geflüstert | Fall 3 | Conrad ist verdächtig | die Turmbande |
 | Etwas Rundes, Goldenes | Fall 3 | das Zahnrad | Keksdose mit Almas Zimtsternen |
 | Ein Zauberer, der Karten verliert | Fall 1 bis 5 | ungeschickt | hingelegt |
 | „B.“ und „C.“ auf dem Zettel | Fall 7 | Bartolo, Conrad | und wer ist A.? |
@@ -44,6 +45,14 @@ Fall 1 und 9 hängen fest zusammen: gleicher Plan, das Zahnrad auf demselben Fel
 4. Der letzte Fall suchte noch einmal etwas. Jetzt dreht er die Regel um: Alle, die verdächtig waren, helfen zusammen.
 5. Das Zahnrad war „versteckt“. Jetzt stand es in jedem Plan vor aller Augen.
 
+Danach hat jemand Unbeteiligtes (ein Agent) nur Fall 1 bis 7 gelesen und Alma schon ab Fall 2 verdächtigt. Deshalb sind ihre Sätze jetzt beiläufiger, Conrad bekommt in Fall 3 einen eigenen Verdacht, und nach Fall 6 sagt die Geschichte offen, dass sich Bartolo und die Lösung von Fall 1 widersprechen. Mit Kindern ist das nicht erprobt.
+
+## Regeln beim Ändern
+
+- Alma sagt in den Fällen 2 bis 8 nie etwas Falsches. Ihre einzige Flunkerei ist die Bank in Fall 1.
+- Die Zitate auf den umgedrehten Karten (`kram`, fünfte Angabe) müssen so in der Szene davor vorkommen, und Alma muss in der Lösung neben dem Ding stehen. `tools/nacht_test.js` prüft beides.
+- In jedem Plan und auf fast jedem Bild steht der Kakaowagen. Kein anderes Ding steht in allen Plänen.
+
 ## Dateien
 
 | Datei | Inhalt |
@@ -53,3 +62,7 @@ Fall 1 und 9 hängen fest zusammen: gleicher Plan, das Zahnrad auf demselben Fel
 | `js/nacht-texte.js` | die Geschichte: Texte, Spuren, Kleinkram, Fragen |
 | `js/nacht-bilder.js` | die Bilder |
 | `js/nacht.js`, `nacht.css` | Ablauf, Übersicht, Notizbuch, Speicher (`krimi.nacht`) |
+| `tools/nacht_bauen.js` | baut die Fälle, einzeln mit `NUR=nacht4 ZIEL=/tmp/4.js` |
+| `tools/nacht_test.js` | prüft Lösungen, Tipps und ob Texte und Pläne zusammenpassen |
+| `tools/nacht_spiel_test.js` | spielt alles im Browser, in fünf Größen |
+| `tools/nacht_bilder.js` | zeigt alle Bilder auf einem Blatt |
