@@ -5,6 +5,11 @@ const F = require('../js/faelle.js'), Kern = require('../js/kern.js'), Leute = r
 const P = require('../../grundschule/js/blatt/krimi-pruefen.js'), V = require('../../grundschule/js/blatt/krimi-vorlagen.js');
 let schlecht = 0;
 for (const n of Object.keys(Krimi.M)) if (!Krimi.MASSE[n]) { schlecht++; console.log(`FEHLER ${n}: nicht gemessen, bitte krimi/tools/masse.js laufen lassen`); }
+// Jeden Gegenstand gibt es schlicht und detailreich, in Farbe und in Grau, und die Schalter wirken
+for (const n of Object.keys(Krimi.M)) { const m = [];
+  if (!Krimi.NEU[n]) m.push('kein detailreiches Bild in neu-*.js'); else { if (!Krimi.MASSE_NEU[n]) m.push('detailreiches Bild nicht gemessen'); if (Krimi.ding(n) == Krimi.ding(n, { bilder: 'alt' })) m.push('Umschalten wirkt nicht');
+    for (const o of [{}, { stil: 'sw' }]) { const b = Krimi.ding(n, o); if (/undefined|NaN|Infinity| d="[^"]*--/.test(b)) m.push('kaputte Zeichnung'); if (/ data-/.test(b)) m.push('data-Attribut im Bild, das stört die Klicks auf der Seite'); if (o.stil && [...b.matchAll(/#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})\b/g)].some(([, r, g, q]) => r != g || g != q)) m.push('Farbe im Schwarz-Weiß-Bild'); } }
+  if (m.length) { schlecht += m.length; console.log('FEHLER', n + ':', m.join('; ')); } }
 for (const f of F) {
   const m = [], p = Kern.plan(f), n = f.karte.length, L = loesungen(f), l = L[0] || {};
   if (f.karte.some((z) => z.length != n)) m.push('Plan nicht quadratisch');

@@ -75,4 +75,4 @@ So wird es gut:
 7. Farben satt und warm, aber nicht grell. Das schlichte Bild gibt die Farben ungefähr vor, damit Hinweise und Geschichten weiter passen.
 8. Es gelten dieselben Verbote: keine Wörter, keine Marken, keine Mäuse, nichts Gruseliges, keine Klischees.
 
-Ansehen: `node krimi/tools/schau.js ding <name,name> bild.png` (groß, schlicht, klein, grau) und `… boden <name,name> bild.png` (im Plan, auch in Handygröße). Danach `masse.js`.
+Ansehen: `node krimi/tools/schau.js ding <name,name> bild.png` (groß, schlicht, klein, grau) und `… boden <name,name> bild.png` (im Plan, auch in Handygröße). Danach `masse.js`. Eine neue `neu-*.js` muss in `index.html` und in beiden Listen in `grundschule/js/app.js` stehen, hinter `neu-stift.js`. `faelle_test.js` meldet fehlende und kaputte Bilder.

@@ -23,7 +23,7 @@ const blatt=(x,y,w,len,a,c)=>{const d=`M0 0C${-w} ${-len*.3} ${-w*.75} ${-len*.8
  return`<g transform="translate(${x} ${y}) rotate(${a})">${p(d,lg(hell(c,.28),dkl(c,.12),0,1))}${p(h,dkl(c,.5),.32)}${l(r,hell(c,.6),.8,.55)}${l(`M0 0V${-len*.92}`,hell(c,.65),1.5,.9)}${l(d,lin(c),1.9)}</g>`};
 // Schatten am Boden (weich) + Umriss um die ganze Figur
 const fert=(schatten,bild,flach)=>{const a='nq'+(++u),b='nq'+(++u),D=defs;defs='';const sw=stift.sw();
- return`<g data-neu="1"><defs>${D}<filter id="${a}" filterUnits="userSpaceOnUse" x="-30" y="-30" width="360" height="260" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="${flach?1.6:3.2}"/></filter>
+ return`<g><defs>${D}<filter id="${a}" filterUnits="userSpaceOnUse" x="-30" y="-30" width="360" height="260" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="${flach?1.6:3.2}"/></filter>
  <filter id="${b}" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.15"/><feComponentTransfer result="o"><feFuncA type="linear" slope="9" intercept="-1.1"/></feComponentTransfer><feFlood flood-color="${sw?'#222':'#2a1526'}"/><feComposite in2="o" operator="in" result="r"/><feMerge><feMergeNode in="r"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#${a})" fill="${sw?'#222':'#1a0a1e'}" opacity="${sw?.28:.5}">${schatten.map(d=>`<path d="${d}"/>`).join('')}</g><g filter="url(#${b})">${bild}</g></g>`};
 const HO='#c98545',HD='#8f5429',MS='#e2ae48';
 const ST='#b9c5d6',EI='#5a5570';

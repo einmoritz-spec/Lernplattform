@@ -158,7 +158,7 @@ beckentreppe(){const stufe=(y,c,i)=>f(`M${26-i*1.500} ${y}H${74+i*1.500}L${76+i*
   // Handläufe
   +[1,-1].map(m=>`<g transform="translate(50 0) scale(${m} 1)">${ro('M-35 80V24Q-35 6-23 6T-15 14V24',ST,6.500)}${f(el(-35,81,6.500,3.500),ST,{v:metall(),s:.3,lw:1.500})}${f(rr(-32,33,10,5,2),ST,{v:metall(),s:.2,lw:1.200})}${f(rr(-32,59,10,5,2),ST,{v:metall(),s:.2,lw:1.200})}</g>`).join(''))},
 dampf(){const d='M22 80C6 81 1 62 16 55 9 39 30 29 41 39 46 20 76 22 76 43 93 39 101 63 86 71 85 86 64 87 57 79 49 90 29 89 22 80Z',wir=(a,b,w=3.400)=>l(a,b,w);
- return `<g data-neu="1">`+verlauf(p(el(50,80,44,9),'#2a4a70',.14)
+ return `<g>`+verlauf(p(el(50,80,44,9),'#2a4a70',.14)
   +l(d,'#ffffff',8,.45)+`<path d="${d}" fill="${rg([[0,'#ffffff'],[.55,'#f4fafd'],[1,'#c4dce8']],.42,.34,.75)}" opacity=".94"/>`+l(d,'#6c94b0',2.600)
   +clip(d,p('M0 70Q30 82 52 72T100 64V95H0z','#a9c8da',.45))
   +f(el(33,54,14,12),'#ffffff',{k:0,s:.5,v:rg([[0,'#ffffff'],[1,'#ffffff',0]],.5,.4,.6),sa:0,li:0})+f(el(62,44,14,12),'#ffffff',{k:0,v:rg([[0,'#ffffff'],[1,'#ffffff',0]],.5,.4,.6),sa:0,li:0})
