@@ -1,5 +1,5 @@
 // Prüft die Texte der Weihnachtskampagne ohne Browser: node krimi/tools/fest_texte_test.js
-const Leute = require('../js/leute.js'); require('../js/fest-leute.js');
+const Leute = require('../js/leute.js'); require('../js/fest-leute.js'); require('../js/zeichnen.js'); require('../js/fest-orte.js');
 const T = require('../js/fest-texte.js'), F = require('../js/fest-faelle.js'), B = require('../js/fest-bilder.js'), Kern = require('../js/kern.js');
 let schlecht = 0; const pruefe = (was, l) => { if (l.length) schlecht++; console.log((l.length ? 'FEHLER ' : 'ok     ') + was + (l.length ? ' ' + l.join('; ') : '')); }, alle = Object.entries(T.faelle).flatMap(([id, t]) => ['vor', 'nach'].flatMap((k) => t[k].map((s, i) => [`${id}-${k} ${i}`, s])));
 pruefe('kein Schritt ist länger als 175 Zeichen', alle.filter(([, s]) => s.t?.length > 175).map(([w]) => w));
