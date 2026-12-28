@@ -32,8 +32,8 @@ function portrait(p, f, o = {}) {
     : `<g transform="translate(80 ${h - (LE[p].k || LE[p].tier ? 56 : 53)}) scale(1.06)">${Leute.kopf(p, o.miene)}</g>`;
   return `<svg class="po" preserveAspectRatio="xMidYMax slice" viewBox="0 0 150 ${h}" aria-hidden="true"><defs><pattern id="${id}" width="20" height="20" patternUnits="userSpaceOnUse">${MUSTER[w.muster](o.sw ? '#e6e6e6' : w.kachel2)}</pattern></defs><rect width="150" height="150" fill="${o.sw ? '#fff' : w.kachel}"/><rect width="150" height="150" fill="url(#${id})"/>${bild}</svg>`;
 }
-const hinweis = (f, p) => f.hinweise[p].map((h) => zeit(f, f.luege ? Kern.satz(f, 'Ich', h, name) : Kern.satz(f, name(p), h, name)));
-const hinweisText = (f, p) => f.luege ? `„${hinweis(f, p).join(' ')}“` : hinweis(f, p).join(' ');
+const hinweis = (f, p) => f.hinweise[p].map((h) => zeit(f, f.luege || f.ich ? Kern.satz(f, 'Ich', h, name).replace(/^Ich und (\S+)/, '$1 und ich') : Kern.satz(f, name(p), h, name)));
+const hinweisText = (f, p) => f.luege || f.ich ? `„${hinweis(f, p).join(' ')}“` : hinweis(f, p).join(' ');
 const regel = (f) => `Wer <b>allein</b> mit ${f.dem} in einem Raum ${f.jetzt ? 'ist' : 'war'}, ${f.tat}.`;
 const spuren = (f) => [
   ...(f.luege ? ['<b>Genau eine Aussage ist geflunkert.</b> Sie kommt von der Figur, die du suchst. Alle anderen sagen die Wahrheit.'] : []),

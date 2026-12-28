@@ -43,7 +43,7 @@ const st5 = (x, y, r) => { let d = ''; for (let i = 0; i < 10; i++) { const w = 
 Object.assign(Le.L, {
   _bartolo: { n: 'Bartolo', r: 'Zauberer', h: '#f6cfae', s: '#e9e4ec', o: '#33386e', haar: 'glatze', bart: 'zwirbel', kl: 'fliege' },
   _conrad: { n: 'Conrad', r: 'Türmer', h: '#e5ad82', s: '#cfc7cf', o: '#4d7a5c', haar: 'glatze', bart: 'voll', kl: 'rolli' },
-  bartolo: { n: 'Bartolo', r: 'Zauberer', tier: 'bartolo' }, conrad: { n: 'Conrad', r: 'Türmer', tier: 'conrad' },
+  bartolo: { n: 'Bartolo', r: 'Zauberer', tier: 'bartolo' }, conrad: { n: 'Conrad', r: 'Turmwächter', tier: 'conrad' },
   _alma5: { n: 'Alma', r: 'Kind', k: 1, h: '#f6cfae', s: '#7a4a2c', o: '#8f6fae', haar: 'dutt', kette: 1, kl: 'kragen' }, _bartolo5: { n: 'Bartolo', r: 'Kind', k: 1, h: '#f6cfae', s: '#8a5a3a', o: '#33386e', haar: 'strubbel', kl: 'fliege' }, _conrad5: { n: 'Conrad', r: 'Kind', k: 1, h: '#e5ad82', s: '#4a2c26', o: '#4d7a5c', haar: 'kurz', kl: 'rolli' },
   _uhrmacher: { n: 'Uhrmacher', r: 'Uhrmacher', h: '#f6cfae', s: '#4a2c26', o: '#6b4a3a', haar: 'tolle', bart: 'schnauz', brille: '#2b2030', kl: 'kragen' }
 });
