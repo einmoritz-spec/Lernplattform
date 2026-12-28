@@ -8,6 +8,21 @@ Laternau, der Abend vor dem Fest. Das goldene Zahnrad der Turmuhr hat einen Riss
 
 Thema: die, die alle übersehen. Auch wer spielt, bekommt nur „die mit dem Kakao“ vorgestellt.
 
+## Wie eins zum anderen führt
+
+- **Wer man ist:** Du hast mit deinem Hund Caruso den gestohlenen Maibaum gefunden. Deshalb bittet Berta gerade dich.
+- **Warum alle da sind:** Das Fest wird geprobt. Conrad läutet, sein Enkel Dario hilft, Bartolo zaubert am Turmfenster, Alma bringt Kakao hinauf. Du wartest mit Berta unten.
+- **Berta** will das Fest retten. Sie hat Almas Warnung überhört und entschuldigt sich am Schluss dafür.
+- 1 → 2: Weil Bartolo durchs Fenster flieht, läuft Caruso los. Alma, Berta und Dario kommen mit.
+- 2 → 3: Weil auf der Karte „Garderobe 13“ steht, geht es ins Theater.
+- 3 → 4: Weil Bartolo über die Dächer zum Riesenrad läuft, geht es zum Rummel.
+- 4 → 5: Weil er durchs Bahnhofstor flitzt und eine Karte mit Lokomotive verliert, geht es zum Bahnhof.
+- 5 → 6: Weil er in den Nachtzug steigt, steigst du auch ein.
+- 6 → 7: Weil er kein Zahnrad hat und der Zug noch fährt, setzen sich alle zusammen.
+- 7 → 8: Weil Conrad von einem Versprechen vor sechzig Jahren spricht, sucht ihr im Archiv.
+- 8 → 9: Weil Alma A. ist und verschwindet, folgst du den Radspuren zum Turm.
+- 9 → 10: Weil die Uhr um sieben stehen geblieben ist, muss sie um sieben wieder loslaufen.
+
 ## Warum es fair ist
 
 | Hinweis | steht wo | heißt am Anfang | heißt am Ende |
@@ -17,6 +32,7 @@ Thema: die, die alle übersehen. Auch wer spielt, bekommt nur „die mit dem Kak
 | Kleinkram (acht Dinge, die fehlen) | nach jedem Fall | nebensächlich | Almas Werkzeug. In der gelösten Aufstellung steht Alma jedes Mal direkt daneben |
 | Frisch gestrichene Bank, Darios grüne Hose | Fall 1 und 2 | Kleinkram | Dario saß dort, nicht Alma |
 | Caruso sucht das Zahnrad und bellt am Kakaowagen | Fall 2 | will Kekse | hatte recht |
+| Alma sagt Berta, dass mit der Uhr etwas nicht stimmt | Fall 1 | „Ach, Alma!“ | die Warnung vor dem Riss |
 | Conrad hat mit Bartolo geflüstert | Fall 3 | Conrad ist verdächtig | die Turmbande |
 | Etwas Rundes, Goldenes | Fall 3 | das Zahnrad | Keksdose mit Almas Zimtsternen |
 | Ein Zauberer, der Karten verliert | Fall 1 bis 5 | ungeschickt | hingelegt |
@@ -47,12 +63,16 @@ Fall 1 und 9 hängen fest zusammen: gleicher Plan, das Zahnrad auf demselben Fel
 
 Danach hat jemand Unbeteiligtes (ein Agent) nur Fall 1 bis 7 gelesen und Alma schon ab Fall 2 verdächtigt. Deshalb sind ihre Sätze jetzt beiläufiger, Conrad bekommt in Fall 3 einen eigenen Verdacht, und nach Fall 6 sagt die Geschichte offen, dass sich Bartolo und die Lösung von Fall 1 widersprechen. Mit Kindern ist das nicht erprobt.
 
+Am 28.12.2026 haben sechs Agents (je zwei Haiku, Sonnet, Opus) alles der Reihe nach gespielt, ohne die Auflösung zu kennen. Daraus entstanden: In Fall 1 stehen die Hinweise als Aussagen in Ich-Form (`ich: 1`), damit klar ist, dass jemand geflunkert haben kann. Auf dem Foto steht „Meine Tochter A.“. Jede Nebenfigur hat vorher einen Satz, warum sie da ist. Am Ende von Fall 6 fragt jemand, warum Bartolo weggerannt ist. Vier der sechs haben Alma ab Fall 1 oder 2 verdächtigt, zwei erst in Fall 8 oder 9.
+
 ## Regeln beim Ändern
 
+- Wer in einem Plan steht, kommt vorher in einer Szene vor oder hat einen Grund, da zu sein.
 - Alma sagt in den Fällen 2 bis 8 nie etwas Falsches. Ihre einzige Flunkerei ist die Bank in Fall 1.
 - Die Zitate auf den umgedrehten Karten (`kram`, fünfte Angabe) müssen so in der Szene davor vorkommen, und Alma muss in der Lösung neben dem Ding stehen. `tools/nacht_test.js` prüft beides.
 - Diese Zitate haben immer zwei Bedeutungen: Beim ersten Lesen redet Alma über Kakao, Kekse und Gedränge, am Ende über ihre Arbeit am Zahnrad („Umrühren müsst ihr leider mit der Gabel“: Den Löffel hat sie). Keine Sprichwörter ohne Anlass, die fallen auf.
-- Jede Figur hat ihren Ton: Berta hat es eilig („Ach du liebe Zeit!“), Conrad brummt knapp, Bartolo steht immer auf der Bühne, Dario plappert, Alma versorgt alle und wird überhört.
+- Niemand stellt sich mit „Ich bin …“ vor. Wer spricht, steht klein neben dem Namen (`wer` in `nacht-texte.js`).
+- Jede Figur hat ihren Ton: Berta sorgt sich um das Fest, Conrad brummt knapp, Bartolo steht immer auf der Bühne, Dario plappert, Alma versorgt alle und wird überhört.
 - Ein Text hat höchstens 175 Zeichen, gesprochene besser unter 130, sonst passt er am kleinsten Handy nicht. `nacht_spiel_test.js` prüft das.
 - In jedem Plan und auf fast jedem Bild steht der Kakaowagen. Kein anderes Ding steht in allen Plänen.
 
