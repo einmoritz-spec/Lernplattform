@@ -10,6 +10,7 @@ function regeln(f, ohne) {
   };
   for (const p of f.personen) if (p != ohne) for (const h of f.hinweise[p]) dazu(p, h);
   for (const h of f.spuren || []) h[0] == 'zahl' || h[0] == 'kinder' ? dazu(null, h) : dazu(h.at(-1), h.slice(0, -1));
+  for (const [wer, h] of f.regeln || []) dazu(wer, h);
   for (const r in f.schilder || {}) dazu(null, ['zahl', r, f.schilder[r]]);
   return { eins, zwei, alle };
 }
@@ -33,6 +34,7 @@ const taeter = (f, s) => { const p = Kern.plan(f), l = f.personen.filter((w) => 
 function loesungen(f, grenze) {
   if (f.luege) { // genau eine Aussage ist falsch: die der gesuchten Figur
     const p = Kern.plan(f); return f.personen.flatMap((l) => suche(f, { ohne: l }).filter((s) => taeter(f, s) == l && !Kern.EINS[f.hinweise[l][0][0]](p, s[l], ...f.hinweise[l][0].slice(1)))); }
-  return suche(f, { grenze }).filter((s) => taeter(f, s));
+  // zwei Lesarten: beide durchrechnen. rest: die Regel „allein im Raum“ gilt nicht
+  const l = Kern.lesarten(f); return (l ? l.L.map((q) => ({ ...f, hinweise: q.hinweise })) : [f]).flatMap((g) => suche(g, { grenze })).filter((s) => f.rest || taeter(f, s));
 }
 module.exports = { suche, loesungen, taeter, kind };
