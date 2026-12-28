@@ -17,7 +17,7 @@ const DA = {
   //
   // ---------- Schulgarten ----------
   //
-  schulgarten: "aussaat-keimung gemueseanbau",
+  schulgarten: "aussaat-keimung bienenfreundlich blumen-zierpflanzen boden-kompost ernte-verwertung faerbe-faser-oelpflanzen forschen-im-garten gaertnern-ohne-garten garten-sinne gartenarten gartengeraete gartenjahr-klima gemueseanbau kletterpflanzen kraeuter-wildpflanzen lebensraeume-biotope nuetzlinge obst-beeren saatgut-vermehrung schulgarten-gestalten",
   //
   // ---------- Werken ----------
   //
