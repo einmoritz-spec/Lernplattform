@@ -116,8 +116,13 @@ kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;b
 .raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .karte{position:relative;display:flex;flex-direction:column;background:var(--karte);border-radius:var(--rad);overflow:hidden;text-decoration:none;box-shadow:var(--schatten);transition:transform .15s,box-shadow .15s}
 .karte:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(30,38,51,.06),0 10px 28px rgba(30,38,51,.1)}
-.karte .kbild{height:128px;background:var(--akzent-hell);display:grid;place-items:center;overflow:hidden}
+.karte .kbild{aspect-ratio:16/9;background:var(--akzent-hell);display:grid;place-items:center;overflow:hidden}
 .karte .kbild img{max-height:112px;max-width:88%;object-fit:contain}
+/* Illustration (js/themenbilder.js): randlos, beim Überfahren kommt sie einen Hauch näher */
+.il picture{display:contents}
+.karte .kbild.il img,.thema-kopf .tbild.il img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.karte .kbild.il img{transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.karte:hover .kbild.il img{transform:scale(1.045)}}
 .karte .kinhalt{padding:12px 16px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
 .karte h3{margin:0;font-size:16.5px;line-height:1.3;font-weight:800}
 .karte p{margin:0;font-size:13.5px;color:var(--grau);line-height:1.45}

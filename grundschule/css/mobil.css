@@ -153,7 +153,9 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   /* Themenkarten als Liste: Bild links, Text rechts */
   .raster{grid-template-columns:minmax(0,1fr);gap:10px}
   .karte{flex-direction:row;min-height:96px}
-  .karte .kbild{width:92px;height:auto;flex:none}
+  .karte .kbild{width:92px;height:auto;aspect-ratio:auto;flex:none}
+  .karte .kbild.il{width:112px;position:relative}
+  .karte .kbild.il img{position:absolute;inset:0;max-width:none;max-height:none}
   .karte .kbild img{max-height:72px;max-width:80%}
   .karte .kinhalt{padding:10px 12px 10px 14px;gap:3px}
   .karte h3{font-size:15.5px;padding-right:18px}

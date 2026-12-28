@@ -26,6 +26,7 @@ html.titel-weg .tn-titel{opacity:1;visibility:visible;transform:none}
 .thema-kopf{padding:22px 40px 2px;display:flex;align-items:center;gap:18px}
 .thema-kopf .tbild{width:68px;height:68px;flex:none;border-radius:16px;background:var(--akzent-hell);display:grid;place-items:center;overflow:hidden}
 .thema-kopf .tbild img{max-width:84%;max-height:84%}
+.thema-kopf .tbild.il{width:149px;height:84px}
 .thema-kopf .tn-text{flex:1;min-width:0}
 .thema-kopf h1{margin:0;font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
 .thema-kopf .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:7px}
@@ -110,7 +111,8 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
   html.thema body{padding-bottom:var(--tn-unten)}
   html.thema :is(.zt-toast,.ab-meldung,.lpm-toast,.rg-zurueck,.arb-wahl){bottom:calc(var(--tn-unten) + 12px)}
   .thema-kopf{padding:14px 16px 2px;gap:12px;flex-wrap:wrap;align-items:center}
-  .thema-kopf .tbild{width:52px;height:52px;border-radius:12px}
+  .thema-kopf .tbild,.thema-kopf .tbild.il{width:52px;height:52px;border-radius:12px}
+  .thema-kopf .tbild.il{width:60px;height:60px}
   .thema-kopf h1{font-size:20px;line-height:1.2}
   .thema-kopf .tn-text{display:contents}
   .thema-kopf h1{flex:1 1 0;min-width:0}

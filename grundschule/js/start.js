@@ -235,7 +235,8 @@
     box.hidden = false;
     vorschauenFuellen(box, l.filter(x => x.d).map(x => x.d));
   }
-  const themaBild = t => `<span class="stw-ic bild"><img src="${esc(window.kleinBild?.(t.bild) || t.bild)}" alt="" class="${/\.svg$/.test(t.bild) ? "" : "foto"}"></span>`;
+  const themaBild = t => { const il = window.Themenbild?.von(t); return il ? `<span class="stw-ic bild"><img src="${esc(il.src)}" alt="" class="foto"></span>` : altesBild(t); };
+  const altesBild = t => `<span class="stw-ic bild"><img src="${esc(window.kleinBild?.(t.bild) || t.bild)}" alt="" class="${/\.svg$/.test(t.bild) ? "" : "foto"}"></span>`;
 
   /* Gerade dran: Themen des Jahresplans in dieser Woche */
   async function dran(box) {
