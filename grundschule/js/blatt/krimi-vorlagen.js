@@ -11,78 +11,78 @@ const ORTE = {
   haus: { n: "Zuhause", welt: "hausschuh", raeume: r(`
     Küche|in der Küche|kacheln|#e8a24e|#ffb59e|herd kuehlschrank spuele tisch stuhl stuhl
     Wohnzimmer|im Wohnzimmer|holz|#b5652f|#ffd98a|sofa sessel fernseher regal teppich stehlampe pflanze klavier
-    Kinderzimmer|im Kinderzimmer|teppichboden|#7a62b0|#b7a0f2|bett spielkiste teppich regal schreibtisch kissen
-    Bad|im Bad|bad|#4f9fb3|#8fd6e6|wanne klo waschbecken pfuetze
+    Kinderzimmer|im Kinderzimmer|teppichboden|#7a62b0|#b7a0f2|bett spielkiste sitzsack schaukelpferd schreibtisch kissen teppich
+    Bad|im Bad|bad|#4f9fb3|#8fd6e6|wanne klo waschbecken pfuetze waeschekorb
     Flur|im Flur|flur|#a86f7c|#f7a7c0|garderobe kommode bank1 pflanze teppich
     Garten|im Garten|gras|#4f8c4a||baum busch beet bank pfuetze liege
     Schlafzimmer|im Schlafzimmer|teppichboden|#4b7f86|#8fd6e6|bett schrank kommode stehlampe teppich
-    Keller|im Keller|hof|#7f8a78|#b9b2c9|kiste fass regal kiste
-    Dachboden|auf dem Dachboden|dielen|#8c5a3c|#d9a878|kiste matratze stehlampe schrank
-    Terrasse|auf der Terrasse|hof|#b98a4a||liege schirm tisch stuhl pflanze
-    Garage|in der Garage|hof|#6f7a86|#c3ccd6|kiste regal fass matratze`) },
+    Keller|im Keller|hof|#7f8a78|#b9b2c9|waschmaschine waeschekorb waeschestaender regal kiste
+    Dachboden|auf dem Dachboden|dielen|#8c5a3c|#d9a878|kiste matratze stehlampe schrank naehmaschine haengesessel
+    Terrasse|auf der Terrasse|hof|#b98a4a||liege schirm tisch stuhl pflanze planschbecken
+    Garage|in der Garage|hof|#6f7a86|#c3ccd6|kiste regal stadtrad matratze schubkarre`) },
   schule: { n: "Schule", welt: "schule", raeume: r(`
-    Klassenraum|im Klassenraum|holz|#c98a3c|#ffd98a|tafel schultisch stuhl stuhl globus ranzen
-    Turnhalle|in der Turnhalle|halle|#c96f3c|#ffb59e|matte bank kiste matte hocker
+    Klassenraum|im Klassenraum|holz|#c98a3c|#ffd98a|tafel schultisch stuhl stuhl globus ranzen skelett
+    Turnhalle|in der Turnhalle|halle|#c96f3c|#ffb59e|matte bank ballkiste kletterwand springseil basketballkorb
     Bücherei|in der Bücherei|teppichboden|#6f5a9c|#b7a0f2|regal regal sessel kissen teppich
     Schulküche|in der Schulküche|kacheln|#e8a24e|#ffb59e|herd spuele tisch hocker kuehlschrank
     Flur|im Flur|bad|#5b95a5|#f7a7c0|garderobe spind ranzen bank1 pflanze
-    Schulhof|auf dem Schulhof|hof|#7f8a78||baum bank pfuetze busch
-    Musikraum|im Musikraum|dielen|#8c3f45|#e8b64c|klavier hocker podest stuhl
+    Schulhof|auf dem Schulhof|hof|#7f8a78||baum bank pfuetze hopse tischtennis papierkorb
+    Musikraum|im Musikraum|dielen|#8c3f45|#e8b64c|klavier hocker podest trommel notenstaender
     Lehrerzimmer|im Lehrerzimmer|holz|#4b7f86|#8fd6e6|tisch stuhl sofa schrank pflanze
     Büro|im Büro|teppichboden|#4468a8|#8fb0ef|schreibtisch stuhl regal schrank
-    Werkraum|im Werkraum|dielen|#6a5a8c|#c9b3e0|tisch hocker kiste regal
+    Werkraum|im Werkraum|dielen|#6a5a8c|#c9b3e0|tisch hocker staffelei werkzeugwand regal
     Umkleide|in der Umkleide|kacheln|#c97f86|#f7a7c0|spind bank ranzen spind
     Leseecke|in der Leseecke|teppichboden|#7a62b0|#b7a0f2|kissen teppich regal sessel`) },
   zelt: { n: "Zeltplatz", welt: "zelt", raeume: r(`
-    Wald|im Wald|gras|#2f6b52||tanne tanne baum stamm stein
-    See|auf dem See|wasser|#2f6f98||boot schilf reifen
+    Wald|im Wald|gras|#2f6b52||tanne wegweiser baum stamm stein hochsitz
+    See|auf dem See|wasser|#2f6f98||boot schilf reifen steg
     Wiese|auf der Wiese|gras|#4f8c4a||busch decke stein pfuetze
-    Lagerplatz|auf dem Lagerplatz|sand|#b98a4a||feuer stamm kiste hocker
-    Gelbes Zelt|im gelben Zelt|zelt|#d08a3a|#f2872f|schlafsack kiste kissen
-    Blaues Zelt|im blauen Zelt|zelt2|#4468a8|#5b8def|schlafsack ranzen matratze
-    Ufer|am Ufer|sand|#c79a4a||schilf stein bank fass
-    Spielplatz|auf dem Spielplatz|sand|#c98a4e||baum bank spielkiste hocker`) },
+    Lagerplatz|auf dem Lagerplatz|sand|#b98a4a||feuer stamm kuehlbox klappstuhl laterne
+    Gelbes Zelt|im gelben Zelt|zelt|#d08a3a|#f2872f|schlafsack laterne kissen ranzen
+    Blaues Zelt|im blauen Zelt|zelt2|#4468a8|#5b8def|schlafsack laterne ranzen matratze
+    Ufer|am Ufer|sand|#c79a4a||schilf stein klappstuhl kiste bank
+    Spielplatz|auf dem Spielplatz|sand|#c98a4e||schaukel rutsche bank sandkasten baum`) },
   museum: { n: "Museum", welt: "museum", raeume: r(`
-    Dinosaal|im Dinosaal|hof|#4b7f86|#5fa8a0|gerippe absperrung bank vitrine
+    Dinosaal|im Dinosaal|hof|#4b7f86|#5fa8a0|gerippe dinonest ausgrabung bank mammut absperrung
     Ritterkammer|in der Ritterkammer|dielen|#8c3f45|#b8434e|ruestung vitrine hocker ruestung
-    Eingangshalle|in der Eingangshalle|flur|#c99a5c|#e8b64c|garderobe bank pflanze podest
-    Werkstatt|in der Werkstatt|holz|#6a5a8c|#8f7bb8|tisch kiste hocker schrank
+    Eingangshalle|in der Eingangshalle|flur|#c99a5c|#e8b64c|museumskasse garderobe bank pflanze podest
+    Werkstatt|in der Werkstatt|holz|#6a5a8c|#8f7bb8|tisch kiste hocker lupenlampe restauriertisch
     Café|im Café|kacheln|#c97f86|#f7a7c0|tisch stuhl stuhl spuele
     Schatzkammer|in der Schatzkammer|teppichboden|#7a62b0|#b7a0f2|vitrine amphore podest teppich
     Skulpturengarten|im Skulpturengarten|gras|#3f7a4a||busch bank podest baum
     Archiv|im Archiv|holz|#7d5a3c|#c98a4e|regal regal schreibtisch stuhl`) },
   zirkus: { n: "Zirkus", welt: "zirkus", raeume: r(`
-    Manege|in der Manege|sand|#c79a4a||podest strohballen podest hocker
+    Manege|in der Manege|sand|#c79a4a||podest trapez keulenkorb einrad trommel strohballen
     Zuschauerreihen|in den Zuschauerreihen|dielen|#a8434e|#d9606a|bank bank stuhl
     Wohnwagen|im Wohnwagen|teppichboden|#6f5a9c|#b7a0f2|bett kommode teppich
     Stallzelt|im Stallzelt|zelt|#d08a3a|#f2872f|strohballen fass kaefig
     Popcornbude|in der Popcornbude|kacheln|#e8a24e|#ffb59e|popcorn hocker kiste
-    Kostümzelt|im Kostümzelt|zelt2|#4468a8|#5b8def|garderobe schrank hocker
-    Festwiese|auf der Festwiese|gras|#4f8c4a||busch bank pfuetze`) },
+    Kostümzelt|im Kostümzelt|zelt2|#4468a8|#5b8def|garderobe zauberkiste kostuempuppe hocker
+    Festwiese|auf der Festwiese|gras|#4f8c4a||busch bank pfuetze ballonstand`) },
   bad: { n: "Schwimmbad", welt: "bad", raeume: r(`
-    Becken|im Becken|wasser|#2f86b0||reifen reifen
+    Becken|im Becken|wasser|#2f86b0||reifen luftmatratze startblock rettungsring
     Liegewiese|auf der Liegewiese|gras|#4f8c4a||liege schirm decke baum
     Umkleide|in der Umkleide|kacheln|#e8a24e|#ffb59e|spind bank spind
     Dusche|in der Dusche|bad|#4f9fb3|#8fd6e6|pfuetze waschbecken hocker
-    Kiosk|am Kiosk|dielen|#c96f3c|#ffd98a|tisch stuhl kuehlschrank
-    Strand|am Strand|sand|#c79a4a||liege schirm fass
-    Sprungturm|am Sprungturm|hof|#7f8a78||bank pflanze podest`) },
+    Kiosk|am Kiosk|dielen|#c96f3c|#ffd98a|tisch stuhl eistruhe
+    Strand|am Strand|sand|#c79a4a||liege schirm sandkasten
+    Sprungturm|am Sprungturm|hof|#7f8a78||sprungbrett wasserrutsche bank rettungsring`) },
   schiff: { n: "Schiff", welt: "schiff", raeume: r(`
-    Deck|auf dem Deck|dielen|#b5652f||mast fass kanone kiste
-    Ausguck|im Ausguck|dielen|#c98a3c||mast fass
+    Deck|auf dem Deck|dielen|#b5652f||mast fass kanone steuerrad fischernetz moewe
+    Ausguck|im Ausguck|dielen|#c98a3c||turmfernrohr fass moewe
     Kombüse|in der Kombüse|kacheln|#e8a24e|#ffb59e|herd tisch stuhl fass
-    Kajüte|in der Kajüte|teppichboden|#6f5a9c|#b7a0f2|bett schrank teppich
-    Laderaum|im Laderaum|holz|#7d5a3c|#c98a4e|kiste fass kiste
+    Kajüte|in der Kajüte|teppichboden|#6f5a9c|#b7a0f2|haengematte bett schrank teppich
+    Laderaum|im Laderaum|holz|#7d5a3c|#c98a4e|kiste fass haengematte
     Schatzkammer|in der Schatzkammer|teppichboden|#7a62b0|#b7a0f2|kiste amphore teppich
-    Hafen|im Hafen|hof|#7f8a78||fass bank kiste`) },
+    Hafen|im Hafen|hof|#7f8a78||fass bank fischernetz moewe`) },
   hof: { n: "Bauernhof", welt: "baumhaus", raeume: r(`
-    Stall|im Stall|dielen|#b5652f|#d9a878|strohballen kiste fass
-    Scheune|in der Scheune|holz|#8c3f45|#d9606a|strohballen strohballen kiste
-    Hof|auf dem Hof|hof|#7f8a78||pfuetze bank baum fass
+    Stall|im Stall|dielen|#b5652f|#d9a878|strohballen melkschemel milchkanne schaf
+    Scheune|in der Scheune|holz|#8c3f45|#d9606a|strohballen traktor kiste schubkarre
+    Hof|auf dem Hof|hof|#7f8a78||pfuetze bank huehnerstall huhn baum
     Bauernküche|in der Bauernküche|kacheln|#e8a24e|#ffb59e|herd tisch stuhl schrank
-    Weide|auf der Weide|gras|#4f8c4a||baum stein busch
-    Gemüsegarten|im Gemüsegarten|gras|#6b7f3a||beet beet busch
-    Hofladen|im Hofladen|dielen|#c98a3c|#ffd98a|regal kiste tisch
+    Weide|auf der Weide|gras|#4f8c4a||kuh melkschemel baum stein bienenstock
+    Gemüsegarten|im Gemüsegarten|gras|#6b7f3a||beet vogelscheuche apfelkorb schubkarre
+    Hofladen|im Hofladen|dielen|#c98a3c|#ffd98a|regal apfelkorb tisch hocker milchkanne
     Teich|am Teich|wasser|#2f6f98||schilf boot
     Baumhaus|im Baumhaus|dielen|#7d5a3c|#d9a878|kissen kiste teppich`) },
 };
@@ -102,8 +102,8 @@ function wortlaut(name) {
 /* ---------- Gegenstände in Gruppen ---------- */
 const DINGE = [
   ["Zum Sitzen und Liegen", "stuhl hocker sessel sofa bank1 bank bett liege matratze schlafsack kissen teppich matte decke"], ["Möbel", "tisch schreibtisch regal schrank kommode fernseher klavier stehlampe pflanze garderobe spielkiste kiste"],
-  ["Küche und Bad", "herd spuele kuehlschrank waschbecken klo wanne"], ["Schule", "tafel schultisch globus ranzen spind"], ["Draußen", "baum tanne busch beet stein stamm feuer pfuetze schilf boot reifen schirm"],
-  ["Museum, Zirkus, Schiff", "gerippe dino ruestung vitrine amphore absperrung podest popcorn kaefig strohballen fass mast kanone"],
+  ["Küche und Bad", "herd spuele kuehlschrank waschbecken klo wanne"], ["Schule", "tafel schultisch globus ranzen spind kletterwand skelett"], ["Draußen", "baum tanne busch beet stein stamm feuer pfuetze schilf boot reifen schirm"],
+  ["Museum", "gerippe dino mammut dinonest ausgrabung museumskasse ruestung vitrine amphore absperrung"], ["Zirkus", "podest trapez einrad keulenkorb trommel zauberkiste popcorn kaefig strohballen"], ["Schiff", "mast kanone fass fischernetz moewe"], ["Schwimmbad", "sprungbrett wasserrutsche startblock rettungsring eistruhe"], ["Zeltplatz", "klappstuhl kuehlbox laterne steg wegweiser"], ["Bauernhof", "melkschemel milchkanne apfelkorb bienenstock"],
 ].map(([n, l]) => [n, l.split(" ").filter(k => M[k])]).concat(Object.values(Kr.ORTE).map(o => [o.n, o.dinge]));
 const DEHNBAR = new Set(["teppich", "matte", "decke"]);   // Größe frei wählbar
 const TEPPICH = [["#e0574f", "#fff2d8", "#f2c14e"], ["#5b8def", "#ffffff", "#a9c8ff"], ["#3aa6a0", "#fff2d8", "#bfe6dc"], ["#8f6fae", "#fff2d8", "#d9c3ee"], ["#6d9a4c", "#fff8e0", "#cfe3a8"], ["#d9772f", "#fff2d8", "#ffd23f"]];
@@ -133,6 +133,10 @@ const OPFER = [
   ["kaninchen", "Kaninchen", "Das Kaninchen", "dem Kaninchen", "Wer hat die Zylinder vertauscht?", "Aus dem Zylinder kommt ein Blumenstrauß. Geplant war etwas mit Ohren.", "hat die Zylinder vertauscht", "Im anderen Zylinder war es gemütlicher."],
 ].map(([ding, n, der, dem, titel, ein, tat, spruch]) => ({ ding, n, der, dem, titel, ein, tat, spruch })).concat(Kr.OPFER);
 
+/* Was passt an welchen Ort? Was hier nicht steht (Kuchen, Limo, Ball …), kann überall verschwinden */
+const NUR_IN = { stockbrot: "zelt", badehose: "bad", knochen: "museum", papagei: "schiff zoo dschungel", kaninchen: "zirkus zauber", glocke: "schule hof schiff", geschenk: "haus familie", hausschuh: "haus schule zelt schiff familie tokio", krone: "museum zirkus burg theater", schatz: "schiff museum burg zelt unterwasser", pokal: "schule spielplatz bad hof tokio museum" };
+const sachenFuer = ort => { const hier = OPFER.filter(q => q.ort === ort || NUR_IN[q.ding]?.split(" ").includes(ort)); return { hier, sonst: OPFER.filter(q => !q.ort && !NUR_IN[q.ding]) }; };
+
 /* ---------- Muster hinter den Figuren: Grundfarbe, zwei Kacheltöne, Muster ---------- */
 const WELT = {
   kuchen: ["Apricot", "#f3d3bf", "#e9bda6", "karo"], zirkus: ["Zirkus", "#f3d0c6", "#e6b0a4", "streifen"], fest: ["Konfetti", "#f0d3dd", "#e2b9c8", "punkte"], nacht: ["Nacht", "#cdd1e8", "#b2b8d9", "stern"], schiff: ["Wellen", "#c9dce6", "#a7c5d5", "welle"], bad: ["Wasser", "#c8e3ea", "#a3d0dc", "welle"],
@@ -142,13 +146,15 @@ for (const k in Kr.WELTEN) { const [n, , ...q] = Kr.WELTEN[k]; WELT[k] ||= [n, .
 
 /* ---------- Aussehen der Figuren ---------- */
 const HAUT = ["#f6cfae", "#e5ad82", "#bd7f55", "#855339"], HAARE = ["#2b2030", "#4a2c26", "#7a4a2c", "#b5602f", "#ddb04f", "#cfc7cf"], KLEIDUNG = ["#c9474f", "#d9772f", "#dfa63c", "#6d9a4c", "#3e8e88", "#4d79b8", "#6f58a8", "#d98292", "#4a5578", "#f4f2ee"];
-const FRISUR = { kurz: "Kurz", tolle: "Tolle", strubbel: "Strubbelig", scheitel: "Scheitel", locken: "Locken", afro: "Afro", bob: "Bob", lang: "Lang", zopf: "Zopf", zoepfe: "Zwei Zöpfe", dutt: "Dutt", hoch: "Hochgesteckt", tuch: "Kopftuch", glatze: "Glatze", hut: "Hut", post: "Postmütze", koch: "Kochmütze", zylinder: "Zylinder", welle: "Welle", kappe: "Kappe", muetze: "Bommelmütze", kranz: "Blumenkranz", perlen: "Zöpfe mit Perlen", stroh: "Strohhut", radhelm: "Fahrradhelm", taucher: "Taucherbrille", helm: "Bauhelm", feuer: "Feuerwehrhelm", kapitaen: "Kapitänsmütze", schiffchen: "Schiffchen", pirat: "Piratenhut", krone: "Krone", ritter: "Ritterhelm", hexe: "Hexenhut", astro: "Raumhelm" };
-const OBERTEIL = { shirt: "T-Shirt", kragen: "Hemd", hoodie: "Kapuzenpulli", rolli: "Rollkragen", latz: "Latzhose", trikot: "Trikot", jacke: "Strickjacke", umhang: "Umhang", fliege: "Fliege", arzt: "Kittel", post: "Uniform", koch: "Kochjacke", rolli2: "Rollkragen und Rollstuhl", ringel: "Ringelshirt", karo: "Karohemd", kleid: "Kleid mit Punkten", schal: "Schal", regen: "Regenjacke", schuerze: "Schürze", warn: "Warnweste", feuer: "Feuerwehrjacke", kapitaen: "Kapitänsjacke", pirat: "Piratenweste", koenig: "Königsmantel", ritter: "Kettenhemd", stern: "Sternenumhang", astro: "Raumanzug" };
+const FRISUR = { kurz: "Kurz", tolle: "Tolle", strubbel: "Strubbelig", scheitel: "Scheitel", locken: "Locken", afro: "Afro", bob: "Bob", lang: "Lang", zopf: "Zopf", zoepfe: "Zwei Zöpfe", dutt: "Dutt", hoch: "Hochgesteckt", tuch: "Kopftuch", glatze: "Glatze", hut: "Hut", post: "Postmütze", koch: "Kochmütze", zylinder: "Zylinder", welle: "Welle", kappe: "Kappe", muetze: "Bommelmütze", kranz: "Blumenkranz", perlen: "Zöpfe mit Perlen", stroh: "Strohhut", radhelm: "Fahrradhelm", taucher: "Taucherbrille", helm: "Bauhelm", feuer: "Feuerwehrhelm", kapitaen: "Kapitänsmütze", schiffchen: "Schiffchen", pirat: "Piratenhut", krone: "Krone", ritter: "Ritterhelm", hexe: "Hexenhut", astro: "Raumhelm", lockenlang: "Lange Locken", wuschel: "Wuschelkopf", schwanz: "Pferdeschwanz", dreads: "Dreadlocks", seite: "Seitenscheitel", flaum: "Babyflaum", busch: "Hut mit Krempe", dienst: "Dienstmütze", baske: "Baskenmütze", flieger: "Fliegermütze", narr: "Narrenkappe", clown: "Clownshaar", baecker: "Bäckermütze", bandana: "Kopftuch, hinten gebunden", matrose: "Matrosenmütze", badekappe: "Badekappe", hoererhaar: "Kopfhörer", waermer: "Ohrenwärmer", diadem: "Diadem", spitz: "Zauberhut", wache: "Helm der Burgwache", kapuze: "Pelzkapuze", labor: "Schutzbrille" };
+const OBERTEIL = { shirt: "T-Shirt", kragen: "Hemd", hoodie: "Kapuzenpulli", rolli: "Rollkragen", latz: "Latzhose", trikot: "Trikot", jacke: "Strickjacke", umhang: "Umhang", fliege: "Fliege", arzt: "Kittel", post: "Uniform", koch: "Kochjacke", rolli2: "Rollkragen und Rollstuhl", ringel: "Ringelshirt", karo: "Karohemd", kleid: "Kleid mit Punkten", schal: "Schal", regen: "Regenjacke", schuerze: "Schürze", warn: "Warnweste", feuer: "Feuerwehrjacke", kapitaen: "Kapitänsjacke", pirat: "Piratenweste", koenig: "Königsmantel", ritter: "Kettenhemd", stern: "Sternenumhang", astro: "Raumanzug", forscher: "Forscherweste", kamera: "Weste mit Kamera", schwimm: "Schwimmweste", parka: "Parka", frack: "Frack", uniform: "Dienstjacke", ranger: "Hemd mit Abzeichen", schurz: "Hemd mit Schürze", clown: "Clownskostüm", narr: "Narrenkostüm", glitzer: "Glitzertrikot", massband: "Kleid mit Maßband", halstuch: "Hemd mit Halstuch", trainer: "Trainingsjacke", bad: "Badeanzug", muster: "Gemusterter Pulli", kittel: "Laborkittel", koller: "Festliche Jacke", spucktuch: "Lätzchen", ballkleid: "Ballkleid", schiene: "Weste der Bahn" };
 const BART = { "": "Kein Bart", voll: "Vollbart", schnauz: "Schnauzbart", zwirbel: "Zwirbelbart" };
 const LOOK = ["k", "h", "s", "o", "haar", "kl", "brille", "bart", "kette", "spross", "hoer", "klappe", "tier"];
 const aussehen = w => w?.wie || Le.L[w?.b] || Le.L.ada;
 function kopf(w, miene) { if (!w.wie) return Le.kopf(Le.L[w.b] ? w.b : "ada", miene); Le.L._eigen = { n: "", ...w.wie }; try { return Le.kopf("_eigen", miene); } finally { delete Le.L._eigen; } }
-const BESETZUNG = Object.keys(Le.L), nachBuchstabe = b => BESETZUNG.filter(id => Le.L[id].n[0] === b);
+const BESETZUNG = Object.keys(Le.L), alleMit = b => BESETZUNG.filter(id => Le.L[id].n[0] === b);
+/* Wer passt an welchen Ort? Die Listen stehen in krimi/js/leute-orte.js. Mit Ort kommen dessen Figuren zuerst */
+const passend = ort => Object.prototype.hasOwnProperty.call(Le.ORT, ort || "") ? Le.ORT[ort] : [], nachBuchstabe = (b, ort) => { const l = passend(ort).filter(id => Le.L[id].n[0] === b); return [...l, ...alleMit(b).filter(id => !l.includes(id))]; };
 const figur = b => ({ n: Le.L[b].n, r: Le.L[b].r, b, ...(Le.L[b].k ? { k: 1 } : {}) });
 /* Namen zum Umbenennen, falls jemand eine freie Figur einem Buchstaben zuordnet */
 const NAMEN = { A: "Arne", B: "Ben", C: "Clara", D: "Dana", E: "Erik", F: "Florian", G: "Gesa", H: "Hilde" };
@@ -189,8 +195,8 @@ function ausFertig(f) {
 /* Der Flunkerfall der Seite krimi/ lässt sich hier nicht bauen, nur drucken. Erkannt wird er am unveränderten Inhalt, nie an einer Angabe im Blatt */
 let flunker = null; const KENN = ["karte", "dinge", "personen", "loesung", "hinweise", "der", "tat"], gleich = (a, b) => KENN.every(k => JSON.stringify(a[k]) === JSON.stringify(b[k]));
 const geflunkert = f => (flunker ||= FERTIG().filter(q => q.luege).map(ausFertig)).some(q => gleich(q, f));
-const leute = (n, zufall = Math.random) => { const p = [], wer = {}; for (const b of BUCHSTABEN.slice(0, n)) { const l = nachBuchstabe(b), id = l[Math.floor(zufall() * l.length)]; p.push(id); wer[id] = figur(id); } return { personen: p, wer }; };
-function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1), ...OPFER[0], welt: "kuchen" }); }
+const leute = (n, ort, zufall = Math.random) => { const p = [], wer = {}; for (const b of BUCHSTABEN.slice(0, n)) { const hier = passend(ort).filter(q => Le.L[q].n[0] === b), dort = hier.filter(q => !Le.REISENDE.includes(q)), l = ORTE[ort]?.reise && dort.length && zufall() < .6 ? dort : hier.length ? hier : alleMit(b), id = l[Math.floor(zufall() * l.length)]; p.push(id); wer[id] = figur(id); } return { personen: p, wer }; };
+function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1, "haus"), ...OPFER[0], welt: "kuchen" }); }
 
 /* ---------- Ort würfeln: zusammenhängende Räume mit passenden Gegenständen ---------- */
 function wuerfeln(ort, n) {
@@ -215,8 +221,8 @@ function wuerfeln(ort, n) {
           if (um.includes(d)) gut -= 1.2; if (!top || gut > top.gut) top = { gut, x, y }; }
         if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; imPlan[d] = (imPlan[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
     const tueren = tuerenSetzen(karte), fenster = []; for (const k of gr) if (!raeume[k].aussen) { const q = misch(feld(k)).find(([x, y]) => y === 0); if (q) fenster.push(q); }
-    const hier = OPFER.filter(q => q.ort === ort);   // was nur an diesen Ort gehört, kommt öfter dran
-    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(hier.length && Math.random() < .7 ? hier : OPFER.filter(q => !q.ort))[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
+    const { hier, sonst } = sachenFuer(ort);   // was nur an diesen Ort gehört, kommt öfter dran
+    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1, ort), ...misch(hier.length && Math.random() < .7 ? hier : sonst)[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
   }
 }
 /* Raumnamen, die sich im Plan nicht überdecken (Maße wie in krimi/js/zeichnen.js) */
@@ -224,10 +230,15 @@ function schilderPassen(karte, raeume) {
   const n = karte.length, gr = n > 7 ? 1.36 : n > 5 ? 1.16 : 1, l = []; for (const k in raeume) { let u = 0; karte.forEach((q, y) => q.includes(k) && (u = y)); const xs = [...karte[u]].flatMap((c, x) => c === k ? [x] : []), b = (raeume[k].name.length * 12.6 + 28) * gr, m = (xs[0] + xs[xs.length - 1] + 1) * 50; if (b > n * 100) return false; l.push([Math.max(6 + b / 2, Math.min(n * 100 - 6 - b / 2, m)), u, b]); }
   return l.every(([x, u, b], i) => l.slice(i + 1).every(([x2, u2, b2]) => u !== u2 || Math.abs(x - x2) > (b + b2) / 2 + 2));
 }
+/* Auf der Weltreise ist die gesuchte Figur immer jemand aus der Reisegruppe, nie jemand, der dort lebt */
+function reisende(f, O) {
+  if (!O?.reise || O.reise === 5) return; const im = id => f.karte[f.loesung[id][1]][f.loesung[id][0]], alt = f.personen.find(id => im(id) === im("?")); if (!alt || Le.REISENDE.includes(alt)) return;
+  const l = Le.REISENDE.filter(id => Le.L[id].n[0] === Le.L[alt].n[0]), neu = l[Math.floor(Math.random() * l.length)]; f.personen[f.personen.indexOf(alt)] = neu; f.loesung[neu] = f.loesung[alt]; f.wer[neu] = figur(neu); f.hinweise[neu] = []; delete f.loesung[alt]; delete f.wer[alt]; delete f.hinweise[alt];
+}
 /* Ein ganzes Rätsel auf einmal: würfelt Plan, Aufstellung und Hinweise, bis die gewünschte Stufe genau getroffen ist. Findet sich keins, kommt das nächstliegende */
 function raetsel(ort, n, stufe = 1, fein = 1, { zeit = 6000, wunsch = null, woerter = null } = {}) {
   const t0 = Date.now(); let ersatz = null;
-  do { const f = wuerfeln(ort, n); if (woerter) f.woerter = woerter; const l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; if (wunsch && !wunsch(f)) continue; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
+  do { const f = wuerfeln(ort, n); if (woerter) f.woerter = woerter; const l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; reisende(f, ORTE[ort]); if (wunsch && !wunsch(f)) continue; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
   return ersatz;
 }
 const teile = (karte, k) => { const n = karte.length, s = new Set(); karte.forEach((z, y) => [...z].forEach((c, x) => c === k && s.add(x + "," + y))); let t = 0; while (s.size) { t++; const st = [[...s][0]]; s.delete(st[0]); while (st.length) { const [x, y] = st.pop().split(",").map(Number); for (const q of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]].map(String)) if (s.delete(q)) st.push(q); } } return n && t; };
@@ -237,6 +248,6 @@ function tuerenSetzen(karte) {
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) for (const [a, b, r] of [[1, 0, "r"], [0, 1, "u"]]) { const p = karte[y][x], q = karte[y + b]?.[x + a]; if (q && p !== "." && q !== "." && p !== q) (w[[p, q].sort().join("")] ||= []).push([x, y, r]); }
   const t = []; for (const [k, l] of Object.entries(w).sort((a, b) => b[1].length - a[1].length)) { const a = find(k[0]), b = find(k[1]); if (a === b) continue; grp[a] = b; t.push(l[Math.floor(l.length / 2)]); } return t;
 }
-const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, figur, NAMEN, BUCHSTABEN, sauber, woerterSauber, fertige, ausFertig, geflunkert, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
+const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, sachenFuer, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, passend, figur, NAMEN, BUCHSTABEN, sauber, woerterSauber, fertige, ausFertig, geflunkert, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
 if (typeof window !== "undefined") window.KrimiVorlagen = V; if (typeof module !== "undefined") module.exports = V;
 })();

@@ -1,6 +1,6 @@
 // Vollständige Suche: alle Belegungen eines Falls, die zu den Hinweisen passen (höchstens `grenze`).
 const Kern = require('../js/kern.js'), Leute = require('../js/leute.js');
-const kind = (p) => Leute.L[p].r == 'Kind';
+const kind = (p) => !!Leute.L[p].k;
 function regeln(f, ohne) {
   const eins = [], zwei = [], alle = [];
   const dazu = (wer, [k, ...a]) => {
