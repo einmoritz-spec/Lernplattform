@@ -14,7 +14,7 @@ let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok
     p.on('pageerror', (e) => schlecht.push('Skriptfehler ' + e.stack)); p.on('console', (m) => m.type() == 'error' && schlecht.push('Konsole ' + m.text()));
     let nr = 0; const bild = (n, o) => ORDNER && p.screenshot({ path: `${ORDNER}/${art}-${String(nr++).padStart(3, '0')}-${n}.png`, ...o }), wo = () => p.evaluate(() => location.hash);
     await p.goto(WURZEL + '#nacht3-nach'); await p.waitForSelector('.nhub'); pruefe(art + ': ohne Lösung kommt man nicht in spätere Fälle', await p.locator('.nfall.zu').count() == 9 && await wo() == '#nacht' && !/Alma war|Noch einmal sieben/.test(await p.textContent('.nhub')));
-    await p.goto(WURZEL + '#'); await p.waitForSelector('.nbanner'); await p.evaluate(() => document.fonts.ready); await bild('start'); await p.click('.nbanner'); await p.waitForSelector('.nhub'); await bild('nacht', { fullPage: true }); await p.click('.nlos .nknopf');
+    await p.goto(WURZEL + '#'); await p.waitForSelector('.nbanner'); await p.evaluate(() => document.fonts.ready); await bild('start'); await p.click('.nbanner[href="#nacht"]'); await p.waitForSelector('.nhub'); await bild('nacht', { fullPage: true }); await p.click('.nlos .nknopf');
     const szene = async (n) => {
       await p.waitForSelector('.nszene'); const h = await wo();
       for (let i = 0; i < 40 && await wo() == h; i++) {

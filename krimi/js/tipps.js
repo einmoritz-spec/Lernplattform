@@ -21,6 +21,7 @@ function modell(f) {
   const dazu = (wer, h, t) => H.push({ nr: H.length, wer, h, t });
   for (const id of f.personen) f.hinweise[id].forEach((h, i) => dazu(id, h, f.saetze?.[id]?.[i]));
   (f.spuren || []).forEach((h, i) => GLOBAL.has(h[0]) ? dazu(null, h, f.spurSaetze?.[i]) : dazu(h.at(-1), h.slice(0, -1), f.spurSaetze?.[i]));
+  for (const [wer, h, t] of f.regeln || []) dazu(wer, h, t);   // feste Angaben, die auf keiner Karte stehen
   for (const r in f.schilder || {}) H.push({ nr: H.length, wer: null, h: ['zahl', r, f.schilder[r]], schild: true });
   const linien = []; for (let i = 0; i < n; i++) linien.push('r' + i); for (let i = 0; i < n; i++) linien.push('s' + i);
   const raeume = [...new Set(p.frei.map((k) => p.raum[k]))];
@@ -154,20 +155,20 @@ const bruch = (m) => (s) => { for (const e of m.E) if (!s.C[e].length) return { 
 function widerspruch(m, s0, tief) { const s = kopie(s0); s.tat = s0.tat; s.probe = true; return denke(m, s, bruch(m), tief); }
 
 /* ---------- Der nächste Schritt: Figur mit der leichtesten Kette ---------- */
-function schritt(m, an) {
-  const s0 = anfang(m, an), da = new Set(Object.keys(an)), s = kopie(s0), offen = m.E.filter((e) => !da.has(e)), steht = (t) => offen.filter((e) => t.C[e].length == 1);
-  const r = denke(m, s, (t) => steht(t).length ? steht(t) : null, 6); if (!r) return null;
+function schritt(m, an, max = 6) {
+  const s0 = anfang(m, an), da = new Set(Object.keys(an)), s = kopie(s0), offen = m.E.filter((e) => !da.has(e)), steht = (t) => offen.filter((e) => t.C[e].length == 1 && !(m.f.fahrplan && e == '?'));   // im Fahrplan setzt niemand das leere Feld
+  const r = denke(m, s, (t) => steht(t).length ? steht(t) : null, max); if (!r) return null;
   /* auf derselben Klasse weiterrechnen, damit auch die anderen leichten Wege zur Wahl stehen */
   const klasse = Math.max(...r.ops.map((o) => o.t == 'probe' || o.t == 'unverdaechtig' || o.t == 'streit' ? 5 : KL[o.t] || 1), 1), ops = [...r.ops]; if (klasse < 4) for (let i = 0, neu = true; neu && i < 12; i++) { neu = false; for (let k = 1; k <= klasse; k++) for (const o of schluesse(m, s, k)) if (wende(m, s, o)) { ops.push(o); neu = true; } }
   let best = null;
-  for (const e of steht(s)) { const l = kuerze(m, s0, ops, (t) => t.C[e].length == 1), k = l.reduce((a, o) => a + kosten(m, s0, o), 0) + (e == '?' ? 2 : 0); if (!best || k < best.k) best = { k, e, ops: l }; }
+  for (const e of steht(s)) { const l = kuerze(m, s0, ops, (t) => t.C[e].length == 1), k = l.reduce((a, o) => a + kosten(m, s0, o), 0) + (e == '?' ? l.every((o) => o.t == 'hinweis') ? -1 : 2 : 0); if (!best || k < best.k) best = { k, e, ops: l }; }
   return { figur: best.e, feld: spiel(m, s0, best.ops).C[best.e][0], ops: best.ops, aufwand: Math.round(best.k * 10) / 10, s0 };
 }
 const KL = { dabei: 3, streit: 5, belegt: 2, paar: 2, allein: 2, voll: 2, noetig: 2, linie: 3, regelRaum: 3, regelVoll: 3, regelMuss: 3, gruppe: 4, sperrt: 4 };
 
 /* ---------- Erzählen ---------- */
 function erzaehler(m) {
-  const { f, name } = m, N = (e) => e == '?' ? 'das <b>?</b>' : b(name(e)), NN = (e) => gross(N(e)).replace(/^<b>(.)/, (t) => t), satz = (H) => H.schild ? `Auf dem Schild „${f.raeume[H.h[1]].name}“ steht ${b(H.h[2])}.` : H.t || K.satz(f, H.wer ? name(H.wer) : '', H.h, name);
+  const { f, name } = m, N = (e) => e == '?' ? f.fahrplan ? 'die <b>freie Fahrt</b>' : 'das <b>?</b>' : b(name(e)), NN = (e) => gross(N(e)).replace(/^<b>(.)/, (t) => t), satz = (H) => H.schild ? `Auf dem Schild „${f.raeume[H.h[1]].name}“ steht ${b(H.h[2])}.` : H.t || K.satz(f, H.wer ? name(H.wer) : '', H.h, name);
   const inR = (r) => f.raeume[r].in, felder = (n) => n == 1 ? 'ein Feld' : (ZAHL[n] || n) + ' Felder';
   const ort = (k) => { const d = m.p.ding[k], D = d && K.DING[d.art], r = f.raeume[m.p.raum[k]].in; return (D && D[1] ? `${D[1].replace('einem', 'dem').replace('einer', 'der')} ${D[2]} ` : '') + r; };
   const stelle = (k) => { const [x, y] = xy(k); return b(`Reihe ${y + 1}, Spalte ${x + 1}`); };
@@ -240,13 +241,22 @@ function gedanken(m, s0, ops0, ziele, sag = false) {
       case 'unverdaechtig': dazu({ text: `Probiere etwas aus: Was wäre, wenn ${N(o.v)} flunkert? Dann sagen alle anderen die Wahrheit.`, leute: [o.v] }); falle(verdacht(m, s, o.v), o.tief, `${NN(o.v)} sagt also die Wahrheit.`, {}); tu([o]); break;
     }
   }
-  function falle(a, tief, schluss, wie, papier) {
-    const w = widerspruch(m, a, tief), l = kuerze(m, { ...a, probe: true }, w.ops, bruch(m)), z = bruch(m)(spiel(m, a, l)), g = gedanken(m, a, l, z.e ? [z.e] : []); if (g.length < 6) G.push(...g.map((q) => ({ ...q, probe: true }))); else dazu({ text: 'Denke von dort aus weiter: Wer passt jetzt noch wohin?', druck: 'Trage es mit Bleistift ein und denke von dort aus weiter: Wer passt jetzt noch wohin?', leute: [], felder: wie.weg || [], probe: true });
-    dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : z.l ? `Dann kann in ${b(LN(z.l))} niemand sein.` : `Dann ist ${N(a.tat)} nicht beim <b>?</b>. Wer flunkert, muss aber dort sein.`} Das geht nicht. ${schluss}`, papier, leute: z.e && z.e != '?' ? [z.e] : [], linien: z.l ? [z.l] : [], ...wie });
-  }
+  function falle(a, tief, schluss, wie, papier) { for (const g of sackgasse(m, a, tief, schluss, wie, papier)) G.push(g); }
   return G;
 }
 
+/* Von einer Annahme bis zum Widerspruch, als Gedanken */
+function sackgasse(m, a, tief, schluss, wie, papier) {
+  const { N } = erzaehler(m), G = [], dazu = ({ papier, ...g }) => G.push({ ...(papier ? { druck: g.text.replace(/Das geht nicht\. .*$/, 'Das geht nicht. ' + papier) } : {}), wer: null, leute: [], felder: [], weg: [], linien: [], raeume: [], ...g });
+  const w = widerspruch(m, a, tief), l = kuerze(m, { ...a, probe: true }, w.ops, bruch(m)), z = bruch(m)(spiel(m, a, l)), g = gedanken(m, a, l, z.e ? [z.e] : []); if (g.length < 6) G.push(...g.map((q) => ({ ...q, probe: true }))); else dazu({ text: 'Denke von dort aus weiter: Wer passt jetzt noch wohin?', druck: 'Trage es mit Bleistift ein und denke von dort aus weiter: Wer passt jetzt noch wohin?', leute: [], felder: wie.weg || [], probe: true });
+  dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : z.l ? `Dann kann in ${b(LN(z.l))} niemand sein.` : `Dann ist ${N(a.tat)} nicht beim <b>?</b>. Wer flunkert, muss aber dort sein.`} Das geht nicht. ${schluss}`, papier, leute: z.e && z.e != '?' ? [z.e] : [], linien: z.l ? [z.l] : [], ...wie });
+  return G;
+}
+/* Im Fahrplan heißen die Reihen nach ihrem Ziel und die Spalten nach der Uhrzeit: aus „Reihe 2“ wird „Reihe Sydney“, aus „Spalte 3“ wird „Fahrt um 17 Uhr“ */
+function fahrwort(f, t) {
+  if (!f.fahrplan) return t; const ziel = f.karte.map((z) => f.raeume[[...z].find((k) => k != '.')].name), liste = (w, g) => t = t.replace(new RegExp(w + ' (\\d(?:(?:, | und | oder | bis )\\d)*)', 'g'), (_, l) => g(l));
+  liste('Reihe', (l) => (/\D/.test(l) ? 'den Reihen ' : 'Reihe ') + l.replace(/\d/g, (n) => ziel[n - 1])); liste('Spalte', (l) => 'Fahrt um ' + l.replace(/\d/g, (n) => f.fahrplan.zeiten[n - 1].replace(/^\S+ /, ''))); return t.replace(/in <b>(?=Fahrt)/g, 'in der <b>');
+}
 /* ---------- Ein Schritt als Tipp mit Stufen ---------- */
 function tipp(m, r, x = []) {
   const { f } = m, T = erzaehler(m), { N, NN } = T, e = r.figur, k = r.feld, S = [], leer = { wer: null, leute: [], felder: [], weg: [], linien: [], raeume: [] }, li = r.ops.find((o) => o.t == 'linie' && o.e == e), rest = m.E.filter((q) => !r.s0.da.has(q));
@@ -255,14 +265,14 @@ function tipp(m, r, x = []) {
   } else {
     const g = gedanken(m, r.s0, r.ops, [e], !m.f.luege), eigen = r.ops.some((o) => o.t == 'hinweis' && o.e == e), H = m.H.filter((h) => h.wer == e), wie = `Schau dir ${N(e)} an.`;
     S.push(li ? { ...leer, text: `Schau dir ${b(LN(li.l))} an. Wer kann dort überhaupt sein?`, linien: [li.l] } : { ...leer, ...(H.length && !m.f.luege && e != '?' ? { druck: `${wie} ${eigen ? 'Suche alle Felder, die zum Hinweis passen.' : 'Lies den Hinweis genau.'}` } : {}),
-        text: e == '?' ? 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege && H.map(T.satz).join(' ').replace(/<.?b>/g, '').length < 130 ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} ${H.length && !m.f.luege ? 'Lies die Hinweise genau.' : 'Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
+        text: e == '?' ? eigen ? 'Schau dir zuerst das <b>?</b> an. Was weißt du darüber?' : 'Jetzt lässt sich schon finden, wo das <b>?</b> ist.' : H.length && !m.f.luege && H.map(T.satz).join(' ').replace(/<.?b>/g, '').length < 130 ? `${wie} ${H.map(T.satz).join(' ')} ${eigen ? 'Welche Felder passen dazu?' : 'Was weißt du noch?'}` : `${wie} ${H.length && !m.f.luege ? 'Lies die Hinweise genau.' : 'Was weißt du schon?'}`, leute: e == '?' ? [] : [e] });
     /* Der Hinweis stand gerade schon da: nicht wiederholen, sondern sagen, was daraus folgt. Auf der Karte bleibt der ganze Satz */
     const ganz = H.map(T.satz).join(' '), n = g[0]?.felder.length; if (eigen && !li && S[0].text.includes(ganz) && g[0]?.text.startsWith(ganz)) { const zum = `${H.length > 1 ? 'Zu den Hinweisen' : 'Zum Hinweis'} von ${N(e)}`;
       g[0] = { ...g[0], druck: g[0].druck || g[0].text, text: n > 1 ? `${zum} passen ${T.felder(n)}. Sie sind im Plan markiert.` : `${zum} passt nur ein einziges Feld. Findest du es?` }; }
-    S.push(...g, { ...leer, text: `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
+    S.push(...g, { ...leer, text: f.fahrplan ? `${NN(e)} fährt ${b(f.fahrplan.nach[m.p.raum[k]])}: ${b(f.fahrplan.zeiten[xy(k)[0]])}.` : `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
   }
   if (x.includes(k)) S.at(-1).text += ' Dein Kreuz dort kannst du wegnehmen.';
-  const fest = (t) => t && t.replace(/(Reihe|Spalte) (?=\d)/g, '$1\u00a0'); // „Spalte 3“ bleibt beim Umbruch zusammen
+  const fest = (t) => t && fahrwort(f, t).replace(/(Reihe|Spalte) (?=\d)/g, '$1\u00a0'); // „Spalte 3“ bleibt beim Umbruch zusammen
   return { stufen: S.map((q) => ({ ...q, text: fest(q.text), ...(q.druck ? { druck: fest(q.druck) } : {}), leute: [...new Set(q.leute)] })), setzt: { figur: e, feld: k }, falsch: null, nimm: null, aufwand: r.aufwand };
 }
 /* Etwas Falsches steht schon da: erst nur sagen, dass etwas nicht stimmt, dann den Hinweis dazu, zuletzt die Figur */
@@ -276,17 +286,32 @@ function fehler(m, an, falsch) {
   return { stufen: S, setzt: null, falsch, nimm: e };
 }
 const loesung = (f, e) => f.loesung[e] + '';
+/* Fälle mit zwei Lesarten (kern.js, lesarten): der Fall, wie man ihn gerade lesen darf. Ohne Klärung zählen nur die sicheren Hinweise */
+const lesung = new WeakMap(), MACH = (f, q) => ({ ...f, wisch: null, kopfueber: null, hinweise: q.hinweise, saetze: Object.fromEntries(Object.entries(q.saetze || {}).map(([p, l]) => [p, l.map((t) => t?.((id) => LE()[id].n))])) });
+function gelesen(f, stand) {
+  const l = K.lesarten(f); if (!l) return f; if (!lesung.has(f)) lesung.set(f, { sicher: MACH(f, { hinweise: l.sicher }), alle: l.L.map((q) => MACH(f, q)) });
+  const g = lesung.get(f); return stand.fest ? g.alle[l.gilt] : g.sicher;
+}
+/* Die falsche Lesart annehmen und zeigen, dass es nicht geht */
+function lies(f, l, an) {
+  const falsch = 1 - l.gilt, m = modell(lesung.get(f).alle[falsch]), s = anfang(m, an), nm = m.name, leute = f.wisch ? [f.wisch.wer] : f.kopfueber.leute, leer = { wer: null, leute: [], felder: [], weg: [], linien: [], raeume: [] };
+  let tief = 1; while (tief < 6 && !widerspruch(m, s, tief)) tief++;
+  const G = sackgasse(m, s, tief, l.L[l.gilt].also(nm), {});
+  return { stufen: [{ ...leer, text: `${f.wisch ? `Der Zettel von ${b(nm(leute[0]))} lässt sich auf zwei Arten lesen.` : `${und(leute.map((q) => b(nm(q))), 'oder')} hing kopfüber.`} Prüfe beides nacheinander.`, leute }, { ...leer, text: `Was wäre, ${l.L[falsch].frage(nm)}?`, leute: f.wisch ? leute : [leute[falsch]], probe: true }, ...G].map((q) => ({ ...q, leute: [...new Set(q.leute)] })), setzt: null, lesart: l.gilt, falsch: null, nimm: null };
+}
 function naechster(f, stand = {}) {
-  const m = modell(f), an = {}; for (const e of m.E) if (stand.an?.[e]) an[e] = stand.an[e];
+  const m = modell(gelesen(f, stand)), an = {}; for (const e of m.E) if (stand.an?.[e]) an[e] = stand.an[e];
   const falsch = m.E.filter((e) => an[e] && an[e] != loesung(f, e)); if (falsch.length) return fehler(m, an, falsch);
-  if (Object.keys(an).length == m.E.length) return null;
+  if (m.E.every((e) => an[e] || f.fahrplan && e == '?')) return null;
+  const l = K.lesarten(f); if (l && !stand.fest) {   // zwei Lesarten: erst alles, was in jedem Fall gilt, dann die falsche widerlegen
+    const leicht = schritt(m, an, 3); return leicht ? tipp(m, leicht, stand.x) : lies(f, l, an); }
   const r = schritt(m, an); if (r) return tipp(m, r, stand.x);
   const e = m.E.find((q) => !an[q]), T = erzaehler(m), k = loesung(f, e); // sollte nie vorkommen, tools/tipps_test.js prüft das
   return { stufen: [{ text: `Hier hilft nur Ausprobieren. ${T.NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: [], felder: [k], weg: [], linien: [], raeume: [] }], setzt: { figur: e, feld: k }, falsch: null, nimm: null, geraten: true };
 }
-function weg(f) { const an = {}, l = []; for (let t; (t = naechster(f, { an }));) { l.push(t); an[t.setzt.figur] = t.setzt.feld; } return l; }
+function weg(f) { const an = {}, l = []; for (let t, fest = 0; (t = naechster(f, { an, fest }));) { l.push(t); if (t.setzt) an[t.setzt.figur] = t.setzt.feld; else fest = 1; } return l; }
 /* Tippkarten zum Ausschneiden, der Reihe nach: { nr, figur, kopf, gedanken, loesung }. Auf Papier ist nichts markiert, deshalb nennt druck die Felder */
-function karten(f) { return weg(f).map((t, i) => { const T = t.stufen.map((s) => s.druck || s.text); return { nr: i + 1, figur: t.setzt.figur, kopf: T.length > 1 ? T[0] : '', gedanken: T.slice(1, -1), loesung: T.at(-1), geraten: !!t.geraten }; }); }
+function karten(f) { return weg(f).map((t, i) => { const T = t.stufen.map((s) => s.druck || s.text); return { nr: i + 1, figur: t.setzt?.figur, kopf: T.length > 1 ? T[0] : '', gedanken: T.slice(1, -1), loesung: T.at(-1), geraten: !!t.geraten }; }); }
 /* Zahlen an den Rand eines gezeichneten Plans setzen, damit „Reihe 3, Spalte 2“ auf Papier leicht zu finden ist */
 function mitZahlen(svg, reihen, spalten) {
   const z = (x, y, n) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Grandstander,sans-serif" font-weight="700" font-size="40" fill="#2b2030">${n}</text>`;
