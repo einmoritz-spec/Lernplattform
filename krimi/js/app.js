@@ -40,6 +40,9 @@ const spuren = (f) => [
 const rolle = (f, p) => f.rollen && p != '?' ? `<em>${f.rollen[p] || LE[p].r}</em>` : '';
 const karte = (p, f, o = {}) => { const t = o.t || 'div'; return `<${t} class="ka ${o.k || ''}" style="--f:${o.sw ? '#2b2030' : fa(p)}" ${o.at || ''}>${portrait(p, f, o)}<b class="bu">${bu(p)}</b><strong>${p == '?' ? f.der : name(p)}${rolle(f, p)}</strong><span>${p == '?' ? regel(f) : hinweisText(f, p)}</span></${t}>`; };
 const gilt = (f) => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${klein(f.der)}.`;
+// Eigene Wörter (Lagebeziehungen): was sie in diesem Fall heißen, als Satz und mit kleinen Bildern
+const wortsatz = (f) => f.woerter ? ' ' + Kern.erklaere(f, f.personen.flatMap((p) => f.hinweise[p].map((h) => h[0]))) : '';
+const woerter = (f) => { if (!f.woerter) return ''; const da = new Set(f.personen.flatMap((p) => f.hinweise[p].map((h) => h[0]))); return `<div class="woerter">${['neben', 'linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen'].filter((k) => da.has(k)).map((k) => `<span><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen(k, { seite: f.woerter.neben == 'seite' })}</svg>${Kern.wort(f, k) || k}</span>`).join('')}</div>`; };
 const KREUZ = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12m0-12L4 16" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>';
 
 /* ---------- Speicher: { fall: { an: {figur: 'x,y'}, x: ['x,y'], v: {'x,y': 'AB'}, fertig: 1|2 } }, 2 = Lösung angesehen ---------- */
@@ -58,8 +61,8 @@ let stand = lade();
 const sichere = () => { try { localStorage.setItem(SCHLUESSEL, JSON.stringify(stand)); } catch { } };
 
 /* ---------- Übersicht: eine Stufe auf einmal, darin die feinen Stufen als Gruppen. Pläne entstehen erst, wenn sie ins Bild kommen ---------- */
-const STUFE = ['', 'Sehr leicht', 'Leicht', 'Mittel', 'Schwer', 'Knifflig'], FEIN = ['', 'Zum Einstieg', 'Zum Üben', 'Für Schnelle'], WAHL = 'krimi.stufe';
-let stufe = 1; try { stufe = Math.min(5, Math.max(1, +localStorage.getItem(WAHL) || 1)); } catch { }
+const STUFE = ['', 'Sehr leicht', 'Leicht', 'Mittel', 'Schwer', 'Knifflig'], FEIN = ['', 'Zum Einstieg', 'Zum Üben', 'Für Schnelle'], WAHL = 'krimi.stufe', LAGE = 6, reiter = (f) => f.lage ? LAGE : f.stufe;   // Lagebeziehungen haben einen eigenen Reiter neben den fünf Stufen
+let stufe = 1; try { stufe = Math.min(LAGE, Math.max(1, +localStorage.getItem(WAHL) || 1)); } catch { }
 const merkeStufe = (n) => { stufe = n; try { localStorage.setItem(WAHL, n); } catch { } };
 const geloest = (l) => l.filter((f) => stand[f.id]?.fertig == 1).length;
 const punkte = (n) => `<i class="pu" aria-hidden="true">${[1, 2, 3, 4, 5].map((i) => `<i${i <= n ? ' class="an"' : ''}></i>`).join('')}</i>`;
@@ -71,21 +74,21 @@ function kachel(f) {
 function uebersicht() {
   document.title = 'Krimi-Rätsel'; faerbe('#ecdcb6');
   $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header>
-    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}</div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
+    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}<button data-stufe="${LAGE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen('neben', { seite: true })}</svg><span>Lagebeziehungen</span></button></div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
   $('.stufen').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; merkeStufe(+b.dataset.stufe); liste(); if ($('#liste').getBoundingClientRect().top < 0) $('#liste').scrollIntoView(); };
   $('#liste').onclick = (e) => { if (e.target.closest('a')) oben = scrollY; };
   liste();
 }
 function liste() {
-  const l = REIHE.filter((f) => f.stufe == stufe), gruppen = [1, 2, 3].map((n) => [FEIN[n], l.filter((f) => f.fein == n)]).filter(([, g]) => g.length), rest = l.filter((f) => !f.fein); if (rest.length) gruppen.push(['', rest]);
+  const l = REIHE.filter((f) => reiter(f) == stufe), gruppen = (stufe == LAGE ? [4, 5, 6].map((n) => [`${n} × ${n} Felder`, l.filter((f) => f.karte.length == n)]) : [1, 2, 3].map((n) => [FEIN[n], l.filter((f) => f.fein == n)])).filter(([, g]) => g.length), rest = stufe == LAGE ? [] : l.filter((f) => !f.fein); if (rest.length) gruppen.push(['', rest]);
   document.querySelectorAll('.stufen button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.stufe == stufe));
-  $('#liste').innerHTML = gruppen.map(([t, g]) => `<section><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
+  $('#liste').innerHTML = (stufe == LAGE ? '<p class="lagetext">Links neben, rechts neben, über, unter, vor, hinter, zwischen: Hier zählt, wo genau jemand war. „Neben“ heißt in diesen Fällen nur links oder rechts.</p>' : '') + gruppen.map(([t, g]) => `<section><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
   schau?.disconnect(); schau = new IntersectionObserver((e) => { for (const q of e) if (q.isIntersecting) { schau.unobserve(q.target); q.target.innerHTML = Krimi.plan(FAELLE.find((f) => f.id == q.target.dataset.plan), { schilder: false }); } }, { rootMargin: '500px 0px' });
   document.querySelectorAll('[data-plan]').forEach((q) => schau.observe(q));
 }
-function regeln() {
+function regeln(f) {
   const g = (t, o = '') => `<svg viewBox="-6 -6 312 312" aria-hidden="true"><path d="M0 0h200v200H0z" fill="#f3dcc0"/><path d="M200 0h100v300H0V200h200z" fill="#cfe0e6"/><path d="M100 0v300M200 200v100M0 100h300M200 200h100" stroke="#2b2030" stroke-opacity=".5" stroke-width="3"/>${o}<path d="M0 0h300v300H0zM200 0v200H0" fill="none" stroke="#2b2030" stroke-width="10"/>${t.map(([s, x, y]) => s == 'x' ? `<path d="M${x * 100 + 33} ${y * 100 + 33}l34 34m0-34l-34 34" stroke="#2b2030" stroke-width="8" stroke-linecap="round"/>` : `<text x="${x * 100 + 50}" y="${y * 100 + 76}" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="72" fill="${FARBE[s]}">${s}</text>`).join('')}</svg>`;
-  return `<div class="regeln">${[[g([['A', 0, 0]]), 'Tippe auf ein Feld und wähle, welche <b>Figur</b> dort war.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">„Neben“ heißt: direkt links, rechts, darüber oder darunter, und im selben Raum. Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
+  return `<div class="regeln">${[[g([['A', 0, 0]]), 'Tippe auf ein Feld und wähle, welche <b>Figur</b> dort war.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">${f?.woerter ? wortsatz(f) : '„Neben“ heißt: direkt links, rechts, darüber oder darunter, und im selben Raum.'} Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
 }
 
 /* ---------- Spiel: Feld antippen, dann entscheiden, wer dort war ----------
@@ -118,8 +121,8 @@ function spiele(f) {
   const vorher = [];   // für „Rückgängig“
   document.title = f.titel + ' – Krimi-Rätsel'; faerbe(w.grund);
   const knopf = (t, wort, k = '') => `<button data-t="${t}" class="${k}">${ZEICHEN[t]}<span>${wort}</span></button>`;
-  $('#haupt').innerHTML = `<div class="fall${n < 5 ? ' vier' : n > 6 ? ' gross' : ''}" style="--v:${((n * 100 + 24) / (n * 100 + 44)).toFixed(4)}"><header><h1>${f.titel}</h1><p>${f.ein} ${gilt(f)}</p></header>
-    <div class="links"><p class="akte">${f.ein} ${gilt(f)}</p>${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}<div class="auf"></div></div>
+  $('#haupt').innerHTML = `<div class="fall${n < 5 ? ' vier' : n > 6 ? ' gross' : ''}" style="--v:${((n * 100 + 24) / (n * 100 + 44)).toFixed(4)}"><header><h1>${f.titel}</h1><p>${f.ein} ${gilt(f)}</p>${woerter(f)}</header>
+    <div class="links"><p class="akte">${f.ein} ${gilt(f)}</p>${woerter(f)}${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}<div class="auf"></div></div>
     <div class="sp"><div class="melde" aria-live="polite"></div><section class="tipp" aria-label="Tipp" aria-live="polite" hidden></section><div class="feldbox"><div class="plan"><div class="boden"></div><div class="oben"></div></div><div class="wahl" role="group"></div></div>
       <div class="knoepfe" role="toolbar" aria-label="Werkzeuge">${knopf('vielleicht', 'Vielleicht')}${knopf('zurueck', 'Rückgängig')}${kannTipps ? knopf('tipp', 'Tipp') : ''}${knopf('pruefen', 'Prüfen', 'haupt')}${knopf('mehr', 'Mehr')}</div></div></div>`;
   const wurzel = $('.fall'), wer = (k) => P.find((q) => z.an[q] == k), q = (s) => $(s, wurzel), wahl = q('.wahl'), app = () => document.body.classList.contains('app');
@@ -249,7 +252,7 @@ function mehr(f, { tu, streicht: stelle }) {
   let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label>${zeile('regeln', 'So geht es')}${zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
   d.onclick = (e) => {
     const t = e.target.closest('[data-m]')?.dataset.m; if (e.target == d || t == 'zu') return d.close(); if (!t) return;
-    if (t == 'regeln') { d.innerHTML = kopf('So geht es') + `<p class="neben">${gilt(f)} ${regel(f)}</p>` + regeln(); d.scrollTop = 0; return; }
+    if (t == 'regeln') { d.innerHTML = kopf('So geht es') + `<p class="neben">${gilt(f)} ${regel(f)}</p>${woerter(f)}` + regeln(f); d.scrollTop = 0; return; }
     if (t == 'zeig' && !sicher) { sicher = true; liste(); $('[data-m="zeig"]', d).focus(); return; }
     d.close(); if (t == 'teilen') teile(); else tu(t);
   };
@@ -262,7 +265,7 @@ function blatt(f, { sw, loesung, zahlen } = {}) {
   const n = f.karte.length, z = (svg) => zahlen ? Tipps.mitZahlen(svg, n, f.karte[0].length) : svg, e = spuren(f), t = loesung ? [...f.personen, '?'].map((p) => [bu(p), ...f.loesung[p], sw ? '#2b2030' : fa(p)]) : [];
   // Lange Hinweise oder lange Wörter: Bild links, Text rechts, in zwei Spalten wie bei großen Plänen
   const lang = [...f.personen.map((p) => hinweisText(f, p)), regel(f), f.der].some((h) => h.replace(/<.?b>/g, '').length > 72 || /[^\s<>]{14}/.test(h.replace(/<.?b>/g, '')));
-  return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n > 4 && lang ? ' viel luft' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
+  return `<div class="blatt${sw ? ' sw' : ''}${n > 6 ? ' viel' : n > 4 && lang ? ' viel luft' : n < 5 ? ' vier' : ''}${e.length ? ' mitspur' : ''}"><div class="li"><div class="z"><span>Name:<i></i></span><span>Datum:<i></i></span></div><h3>${f.titel}</h3><p class="ein">${gilt(f)}</p>${woerter(f)}${e.length ? `<ul class="sps">${e.map((s) => `<li>${s}</li>`).join('')}</ul>` : ''}<div class="auf">${[...f.personen, '?'].map((p) => karte(p, f, { sw })).join('')}</div></div>
   <div class="re"><div class="pl">${z(Krimi.plan(f, { stil: sw ? 'sw' : 'krimi', schatten: false }))}</div><div class="un"><div class="no">${z(Krimi.notiz(f, { sw, t }))}</div><div class="ein2"><h4>Hier trägst du ein</h4><ul><li><b class="q">A</b>Hier war ${name(f.personen[0])}.</li><li><b class="q">${KREUZ}</b>Hier war niemand.</li><li><b class="q">?</b>Hier war ${klein(f.der)}.</li><li><b class="q grau"></b>Hier ist kein Platz.</li></ul><div class="lo">Es war:<i>${loesung ? name(f.taeter) : ''}</i></div></div></div></div></div>`;
 }
 /* Tippkarten zum Ausschneiden, eigene Seite: je Schritt eine Karte, die Lösung steht auf dem Kopf */
@@ -298,7 +301,7 @@ function zeige() {
   $('#leiste').innerHTML = (f ? `<a href="#">${PFEIL}<span>Alle Fälle</span></a><strong class="titel" aria-hidden="true">${f.titel}</strong><button class="lesen${f.karte.length > 5 ? '' : ' leer'}" data-lesen aria-expanded="false" aria-label="Alle Hinweise groß zeigen">${ZEICHEN.lesen}</button>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
   if ($('#druck').open) $('#druck').close(); if ($('#mehr')?.open) $('#mehr').close();
   nachMale = null; document.body.classList.remove('app');
-  if (f && f.stufe != stufe) { merkeStufe(f.stufe); oben = 0; }
+  if (f && reiter(f) != stufe) { merkeStufe(reiter(f)); oben = 0; }
   f ? spiele(f) : uebersicht(); scrollTo(0, f ? 0 : oben);
 }
 addEventListener('hashchange', zeige); addEventListener('storage', (e) => { if (e.key == SCHLUESSEL) { stand = lade(); zeige(); } });

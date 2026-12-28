@@ -1,15 +1,19 @@
 // Baut leichte Fälle (Stufe 1 und 2) aus den Geschichten in tools/geschichten.txt und schreibt sie nach js/faelle.js.
 // Aufruf: node krimi/tools/faelle_bauen.js           ergänzt alle Geschichten, die noch keinen Fall haben
 //         node krimi/tools/faelle_bauen.js eis brille  würfelt diese Fälle neu
+// Die Fälle für Lagebeziehungen stehen in geschichten_lage.txt. Ihre Hinweise bestehen vor allem aus Lagewörtern (LAGEWOERTER in js/kern.js).
 // Jeder Fall ist mit dem Prüfprogramm des Bausteins gewürfelt und gemessen. Danach: node krimi/tools/faelle_test.js, und ansehen.
 const fs = require('fs'), path = require('path'), wo = (d) => path.join(__dirname, d);
 const P = require('../../grundschule/js/blatt/krimi-pruefen.js'), V = require('../../grundschule/js/blatt/krimi-vorlagen.js');
 const DATEI = wo('../js/faelle.js'), FAELLE = require(DATEI), neu = process.argv.slice(2);
-const zeilen = fs.readFileSync(wo('geschichten.txt'), 'utf8').split('\n').filter((z) => z.trim() && z[0] != '#').map((z) => z.split('|').map((t) => t.trim()));
+const Kern = require('../js/kern.js'), PAAR = { über: {}, hinter: { text: { ueber: 'hinter', unter: 'vor' } } };
+const lies = (d) => fs.readFileSync(wo(d), 'utf8').split('\n').filter((z) => z.trim() && z[0] != '#').map((z) => z.split('|').map((t) => t.trim()));
+const zeilen = [...lies('geschichten.txt'), ...lies('geschichten_lage.txt').map(([paar, ...z]) => Object.assign(z, { woerter: { ...Kern.LAGEWOERTER, ...PAAR[paar] } }))];
 
-function wurf([id, ort, n, stufe, fein, ding, taeter, raum = '', ...text]) {
+function wurf(z) {
+  const [id, ort, n, stufe, fein, ding, taeter, raum = '', ...text] = z, { woerter } = z;
   // Fehlt die Geschichte, gilt die, die der Gegenstand im Vorrat mitbringt
-  const o = V.OPFER.find((q) => q.ding == ding), [titel, ein, der, dem, tat, spruch] = text.length ? text : [o.titel, o.ein, o.der, o.dem, o.tat, o.spruch], O = V.ORTE[ort], r = V.raetsel(ort, +n, +stufe, +fein, { zeit: 1500, wunsch: (f) => {
+  const o = V.OPFER.find((q) => q.ding == ding), [titel, ein, der, dem, tat, spruch] = text.length ? text : [o.titel, o.ein, o.der, o.dem, o.tat, o.spruch], O = V.ORTE[ort], r = V.raetsel(ort, +n, +stufe, +fein, { zeit: 1500, woerter, wunsch: (f) => {
     // Die gesuchte Figur kommt in den Raum mit dem Gesuchten: mit der tauschen, die dort steht
     const im = (q) => f.karte[f.loesung[q][1]][f.loesung[q][0]], da = f.personen.find((q) => im(q) == im('?'));
     if (raum && f.raeume[im('?')].name != raum) return false;
@@ -22,11 +26,15 @@ function wurf([id, ort, n, stufe, fein, ding, taeter, raum = '', ...text]) {
   const f = r.fall, h = f.personen.flatMap((q) => f.hinweise[q].map((e) => e.h)), arten = new Set(h.map((e) => e[0])), sorten = new Set(f.dinge.map((d) => d[0]));
   const je = Object.values(f.hinweise).map((l) => l.length), klein = Object.keys(f.raeume).map((k) => f.karte.join('').split(k).length - 1);
   const note = arten.size * 1.2 + sorten.size * .35 - h.filter((e) => /^(reihe|spalte)$/.test(e[0])).length * .9 - Math.max(...je) * .8 - (Math.min(...klein) < 3 ? 1.5 : 0) - (h.length - new Set(h.map(String)).size);
-  return { note, fall: { id, titel, stufe: r.stufe, fein: r.fein, art: O.n, welt: O.welt, ein, ding, der, dem, tat, taeter, spruch, karte: f.karte, raeume: f.raeume, tueren: f.tueren, fenster: f.fenster, dinge: f.dinge, personen: f.personen, hinweise: Object.fromEntries(f.personen.map((q) => [q, f.hinweise[q].map((e) => e.h)])), spuren: [], loesung: f.loesung } };
+  // Lagebeziehungen: mindestens vier verschiedene Lagewörter (4 × 4: drei), jede Figur höchstens zwei Hinweise, viel Abwechslung
+  const nah = h.filter((e) => /^(linksneben|rechtsneben|ueber|unter|zwischen)$/.test(e[0])), lage = new Set(h.map((e) => e[0]).filter((k) => k != 'in' && k != 'auf'));
+  if (woerter && (lage.size < Math.min(4, n - 1) || nah.length < Math.max(2, n - 3) || h.filter((e) => e[0] == 'ganz').length > 1 || h.filter((e) => e[0] == 'in').length > 1)) return null;
+  const extra = woerter ? lage.size * 1.5 + nah.length + (h.some((e) => e[0] == 'zwischen') ? 2.5 : 0) + (h.some((e) => e[0] == 'ueber') && h.some((e) => e[0] == 'unter') ? 1.5 : 0) : 0;
+  return { note: note + extra, fall: { id, titel, stufe: r.stufe, fein: r.fein, ...(woerter ? { lage: 1, woerter: f.woerter } : {}), art: O.n, welt: O.welt, ein, ding, der, dem, tat, taeter, spruch, karte: f.karte, raeume: f.raeume, tueren: f.tueren, fenster: f.fenster, dinge: f.dinge, personen: f.personen, hinweise: Object.fromEntries(f.personen.map((q) => [q, f.hinweise[q].map((e) => e.h)])), spuren: [], loesung: f.loesung } };
 }
 
 const JS = (v) => JSON.stringify(v).replace(/"((?:[^"\\]|\\.)*)"/g, (g, t) => `'${t.replace(/\\"/g, '"').replace(/'/g, "\\'")}'`).replace(/'([A-Za-z]\w*)':/g, '$1:');
-const schreibe = (f) => ` { ${['id', 'titel', 'stufe', 'fein', 'art', 'welt'].map((k) => `${k}: ${JS(f[k])}`).join(', ')},\n  ein: ${JS(f.ein)},\n  ${['ding', 'der', 'dem', 'tat', 'taeter', 'spruch'].map((k) => `${k}: ${JS(f[k])}`).join(', ')},\n${['karte', 'raeume', 'tueren', 'fenster', 'dinge', 'personen', 'hinweise', 'spuren', 'loesung'].map((k) => `  ${k}: ${JS(f[k])}`).join(',\n')} }`;
+const schreibe = (f) => ` { ${['id', 'titel', 'stufe', 'fein', 'lage', 'art', 'welt'].filter((k) => k in f).map((k) => `${k}: ${JS(f[k])}`).join(', ')},\n  ein: ${JS(f.ein)},\n  ${['ding', 'der', 'dem', 'tat', 'taeter', 'spruch'].map((k) => `${k}: ${JS(f[k])}`).join(', ')},\n${f.woerter ? `  woerter: ${JS(f.woerter)},\n` : ''}${['karte', 'raeume', 'tueren', 'fenster', 'dinge', 'personen', 'hinweise', 'spuren', 'loesung'].map((k) => `  ${k}: ${JS(f[k])}`).join(',\n')} }`;
 
 let text = fs.readFileSync(DATEI, 'utf8');
 for (const z of zeilen) {

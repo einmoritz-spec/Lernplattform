@@ -1938,6 +1938,7 @@ const LERNBEREICHE = {
 };
 /* Bausteine, die zusätzlich in einem anderen Fach stehen (z. B. Nachspuren aus „Gestalten“ unter Deutsch, Schreibmotorik) */
 const ZUSATZ = {
+  mathe: [["Raum und Form", { typ: "krimi", vor: JSON.stringify({ lage: 4, fall: null, wortAn: true }), name: "Krimi zu Lagebeziehungen", such: "krimi rätsel lagebeziehungen raumlage neben über unter vor hinter zwischen links rechts orientierung im raum murdoku", kl: "1/2" }]],
   deutsch: [["Lesen und Schreiben lernen", { typ: "linien", vor: JSON.stringify({ modus: "nachspuren", z: 6, text: "Ich lerne schreiben." }), name: "Nachspuren", such: "nachspuren schreibmotorik schreiben lernen schrift" }]],  quiz: [["", { typ: "sudoku", vor: "{}", name: "Sudoku", such: "sudoku zahlenrätsel bilder logik knobeln" }], ["", { typ: "krimi", vor: "{}", name: "Krimi-Rätsel", such: "krimi rätsel detektiv logik wer war es murdoku" }]],
 };
 const lbVon = (fach, name) => !["th", "alle"].includes(lsGet("land", "alle")) ? "" : (LERNBEREICHE[fach] || []).find(l => l[1].includes(name))?.[0] || "";

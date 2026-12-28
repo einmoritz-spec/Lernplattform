@@ -1,5 +1,7 @@
 // Regeln der Krimi-Rätsel: Felder, Dinge und Hinweissätze. Läuft auch in Node (tools/).
 // Ein Hinweis ist [Art, Angabe …]. „neben“ heißt: direkt links, rechts, darüber oder darunter, im selben Raum.
+// Ein Fall kann eigene Wörter haben: woerter: { neben: 'seite', an: [Art …], text: { ueber: 'hinter' } }
+//   neben 'seite': nur links oder rechts. an: Arten, aus denen Hinweise gewürfelt und vorgeschlagen werden. text: anderer Wortlaut. Ohne woerter gilt alles wie immer.
 const Kern = (() => {
 const M = (typeof Krimi != 'undefined' ? Krimi : require('./zeichnen.js')).M;
 // Satzteile je Ding: Verb, „auf einem …“, „neben einem …“, Mehrzahl gibt es nicht
@@ -38,7 +40,10 @@ function plan(f) {
   f.dinge.forEach(([name, x, y, q = {}], nr) => { for (let i = 0; i < (q.w || M[name].w || 1); i++) for (let j = 0; j < (q.h || M[name].h || 1); j++) ding[(x + i) + ',' + (y + j)] = { name, art: art(name), nr, frei: !!M[name].s, links: i == 0 }; });
   for (const k in raum) if (!ding[k] || ding[k].frei) frei.push(k);
   const um = (k) => { const [x, y] = k.split(',').map(Number); return [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]].map((a) => a + ''); };
-  const p = { n, raum, ding, frei, um, neben: (k, a) => um(k).some((q) => raum[q] == raum[k] && ding[q]?.art == a && ding[q].nr != ding[k]?.nr) };
+  // Liegt dx Felder weiter rechts und dy Felder weiter unten so ein Ding, im selben Raum und nicht das, auf dem man selbst ist?
+  const bei = (k, dx, dy, a) => { const [x, y] = xy(k), q = (x + dx) + ',' + (y + dy); return raum[q] == raum[k] && ding[q]?.art == a && ding[q].nr != ding[k]?.nr; };
+  const rund = f.woerter?.neben == 'seite' ? [[1, 0], [-1, 0]] : [[1, 0], [-1, 0], [0, 1], [0, -1]];
+  const p = { n, raum, ding, frei, um, bei, neben: (k, a) => rund.some(([dx, dy]) => bei(k, dx, dy, a)) };
   merk.set(f, p); return p;
 }
 const xy = (k) => k.split(',').map(Number);
@@ -48,8 +53,14 @@ const EINS = {
   auf: (p, k, a) => p.ding[k]?.art == a, ganzlinks: (p, k, a) => p.ding[k]?.art == a && p.ding[k].links, neben: (p, k, a) => p.neben(k, a), nichtneben: (p, k, a) => !p.neben(k, a),
   reihe: (p, k, a) => xy(k)[1] == a, spalte: (p, k, a) => xy(k)[0] == a, nur: (p, k, a) => p.ding[k]?.art == a,
   reihemit: (p, k, a) => Object.keys(p.ding).some((q) => xy(q)[1] == xy(k)[1] && p.ding[q].art == a),
-  ohnewand: (p, k) => p.um(k).every((q) => p.raum[q] == p.raum[k])
+  ohnewand: (p, k) => p.um(k).every((q) => p.raum[q] == p.raum[k]),
+  // Lagewörter: immer das Feld direkt am Ding
+  linksneben: (p, k, a) => p.bei(k, 1, 0, a), rechtsneben: (p, k, a) => p.bei(k, -1, 0, a), ueber: (p, k, a) => p.bei(k, 0, 1, a), unter: (p, k, a) => p.bei(k, 0, -1, a),
+  zwischen: (p, k, a, c) => [[1, 0], [0, 1]].some(([x, y]) => p.bei(k, x, y, a) && p.bei(k, -x, -y, c) || p.bei(k, x, y, c) && p.bei(k, -x, -y, a)),
+  ganz: (p, k, a) => { const [x, y] = xy(k); return { oben: y == 0, unten: y == p.n - 1, links: x == 0, rechts: x == p.n - 1 }[a]; },
+  aussen: (p, k) => amRand(p, k), innen: (p, k) => !amRand(p, k)
 };
+const amRand = (p, k) => xy(k).some((v) => v == 0 || v == p.n - 1);
 const ZWEI = {
   mit: (p, k, q) => p.raum[k] == p.raum[q], ohne: (p, k, q) => p.raum[k] != p.raum[q],
   oben: (p, k, q) => xy(k)[1] < xy(q)[1], unten: (p, k, q) => xy(k)[1] > xy(q)[1], links: (p, k, q) => xy(k)[0] < xy(q)[0], rechts: (p, k, q) => xy(k)[0] > xy(q)[0],
@@ -61,6 +72,37 @@ const ALLE = {
   zahl: (p, s, _, a, d) => Object.keys(s).filter((o) => o != '?' && p.raum[s[o]] == a).length == d,
   kinder: (p, s, _, a, d, kind) => Object.keys(s).filter((o) => o != '?' && kind(o) && p.raum[s[o]] == a).length == d
 };
+/* ---------- Wörter der Hinweise: [Art, Gruppe, Name, mögliche Wortlaute]. Der erste gilt, wenn der Fall nichts anderes sagt ---------- */
+const WOERTER = [
+  ['auf', 'Am Gegenstand', 'auf'], ['neben', 'Am Gegenstand', 'neben', ['neben', 'direkt neben']], ['linksneben', 'Am Gegenstand', 'links neben', ['links neben', 'links von', 'direkt links neben']], ['rechtsneben', 'Am Gegenstand', 'rechts neben', ['rechts neben', 'rechts von', 'direkt rechts neben']],
+  ['ueber', 'Am Gegenstand', 'über', ['über', 'direkt über', 'oberhalb von', 'hinter']], ['unter', 'Am Gegenstand', 'unter', ['unter', 'direkt unter', 'unterhalb von', 'vor']], ['zwischen', 'Am Gegenstand', 'zwischen'], ['nichtneben', 'Am Gegenstand', 'nicht neben'], ['ganzlinks', 'Am Gegenstand', 'ganz links auf'], ['nur', 'Am Gegenstand', 'nur … auf'],
+  ['ganz', 'Auf dem Plan', 'ganz oben, unten, links, rechts'], ['aussen', 'Auf dem Plan', 'außen', ['außen', 'am Rand']], ['innen', 'Auf dem Plan', 'innen', ['innen', 'nicht am Rand']], ['reihe', 'Auf dem Plan', 'in der ersten Reihe'], ['spalte', 'Auf dem Plan', 'in der ersten Spalte'], ['reihemit', 'Auf dem Plan', 'Gegenstand in der Reihe'],
+  ['links', 'Zu anderen Figuren', 'weiter links als', ['weiter links als', 'links von']], ['rechts', 'Zu anderen Figuren', 'weiter rechts als', ['weiter rechts als', 'rechts von']], ['oben', 'Zu anderen Figuren', 'weiter oben als', ['weiter oben als', 'oberhalb von', 'höher als']], ['unten', 'Zu anderen Figuren', 'weiter unten als', ['weiter unten als', 'unterhalb von', 'tiefer als']], ['reihen', 'Zu anderen Figuren', 'zwei Reihen weiter oben'], ['spalten', 'Zu anderen Figuren', 'zwei Spalten weiter links'],
+  ['in', 'Im Raum', 'im Raum'], ['in2', 'Im Raum', 'im einen oder anderen Raum'], ['nichtin', 'Im Raum', 'nicht im Raum'], ['mit', 'Im Raum', 'im selben Raum wie'], ['ohne', 'Im Raum', 'nicht im selben Raum'], ['allein', 'Im Raum', 'sonst niemand im Raum'], ['ohnewand', 'Im Raum', 'nicht neben einer Wand']
+].map(([k, g, n, t]) => ({ k, g, n, t }));
+const LAGE = new Set(['linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen', 'ganz', 'aussen', 'innen']), NORMAL = WOERTER.map((w) => w.k).filter((k) => !LAGE.has(k)), WORT = Object.fromEntries(WOERTER.filter((w) => w.t).map((w) => [w.k, w.t[0]]));
+// Für Lagebeziehungen in Klasse 1 und 2: „neben“ nur links und rechts, dazu alle Lagewörter, nichts zum Zählen
+const LAGEWOERTER = { neben: 'seite', an: ['in', 'auf', 'neben', 'linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen', 'ganz', 'links', 'rechts', 'oben', 'unten'] };
+const an = (f) => f.woerter?.an || NORMAL, wort = (f, k) => k == 'nichtneben' ? 'nicht ' + wort(f, 'neben') : f.woerter?.text?.[k] || WORT[k] || WOERTER.find((w) => w.k == k)?.n;
+/* Was die benutzten Wörter genau heißen. arten = Arten der Hinweise auf dem Blatt */
+function erklaere(f, arten) {
+  const da = new Set(arten), l = [], reihe = (w) => w.map((k, i) => b(i ? wort(f, k) : gross(wort(f, k)))).join(', ').replace(/, ([^,]*)$/, ' und $1');
+  if (da.has('neben') || da.has('nichtneben')) l.push(`${b(gross(wort(f, 'neben')))} heißt: ${f.woerter?.neben == 'seite' ? 'direkt links oder rechts' : 'direkt links, rechts, darüber oder darunter'} und im selben Raum.`);
+  const tief = ['ueber', 'unter'].filter((k) => da.has(k) && /^(hinter|vor)$/.test(wort(f, k))), nah = ['linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen'].filter((k) => da.has(k) && !tief.includes(k));
+  for (const k of tief) l.push(`${b(gross(wort(f, k)))} heißt: auf dem Feld direkt ${k == 'ueber' ? 'darüber' : 'darunter'}.`);
+  if (nah.length) l.push(`${reihe(nah)} ${nah.length > 1 ? 'heißen' : 'heißt'}: auf dem Feld direkt daran.`);
+  return l.join(' ');
+}
+/* Kleines Bild zu einem Wort, 60 × 60: gelb = hier war die Figur, Kasten = Gegenstand, Ring = andere Figur */
+function zeichen(k, { seite, wo, sw } = {}) {
+  const M3 = [1, 1], T = { auf: [[M3], [M3]], ganzlinks: [[[0, 1]], [[0, 1, 3]]], neben: [seite ? [[0, 1], [2, 1]] : [[0, 1], [2, 1], [1, 0], [1, 2]], [M3]], linksneben: [[[0, 1]], [M3]], rechtsneben: [[[2, 1]], [M3]], ueber: [[[1, 0]], [M3]], unter: [[[1, 2]], [M3]], zwischen: [[M3], [[0, 1], [2, 1]]],
+    nichtneben: [seite ? [[0, 0], [1, 0], [2, 0], [0, 2], [1, 2], [2, 2]] : [[0, 0], [2, 0], [0, 2], [2, 2]], [M3]], aussen: [[[0, 0], [1, 0], [2, 0], [0, 1], [2, 1], [0, 2], [1, 2], [2, 2]]], innen: [[M3]], reihe: [[[0, 0], [1, 0], [2, 0]]], spalte: [[[0, 0], [0, 1], [0, 2]]],
+    ganz: [{ oben: [[0, 0], [1, 0], [2, 0]], unten: [[0, 2], [1, 2], [2, 2]], links: [[0, 0], [0, 1], [0, 2]], rechts: [[2, 0], [2, 1], [2, 2]] }[wo || 'oben']], links: [[[0, 0], [0, 1], [0, 2]], [], M3], rechts: [[[2, 0], [2, 1], [2, 2]], [], M3], oben: [[[0, 0], [1, 0], [2, 0]], [], M3], unten: [[[0, 2], [1, 2], [2, 2]], [], M3] }[k];
+  if (!T) return ''; const [hier, dinge = [], figur] = T, c = '#2b2030';
+  return `<rect x="1.5" y="1.5" width="57" height="57" rx="5" fill="#fff"/>${hier.map(([x, y]) => `<rect x="${1.5 + x * 19}" y="${1.5 + y * 19}" width="19" height="19" fill="${sw ? '#cfcfcf' : '#f7cf57'}"/>`).join('')}<path d="M20.5 1.500v57M39.5 1.500v57M1.5 20.500h57M1.5 39.500h57" stroke="${c}" stroke-opacity=".35" stroke-width="1.2"/>`
+    + dinge.map(([x, y, w = 1]) => `<rect x="${5 + x * 19}" y="${5 + y * 19}" width="${w * 19 - 7}" height="12" rx="2.5" fill="${sw ? '#fff' : '#b5703f'}" stroke="${c}" stroke-width="1.8"/>`).join('') + (figur ? `<circle cx="30" cy="30" r="6" fill="#fff" stroke="${c}" stroke-width="2.4"/>` : '')
+    + (hier.length < 3 || k == 'neben' ? hier.map(([x, y]) => `<circle cx="${11 + x * 19}" cy="${11 + y * 19}" r="${k == 'auf' || k == 'ganzlinks' ? 3.6 : 4.6}" fill="${c}"/>`).join('') : '') + `<rect x="1.5" y="1.5" width="57" height="57" rx="5" fill="none" stroke="${c}" stroke-width="2.6"/>`;
+}
 // Satz zu einem Hinweis. wer = Name der Figur
 function satz(f, wer, h, namen) {
   const [k, a, c] = h, r = f.raeume, d = DING[a], nm = (id) => namen(id), n = f.karte.length;
@@ -71,8 +113,10 @@ function satz(f, wer, h, namen) {
     case 'auf': return `${wer} ${d[0]} ${d[1]} ${b(d[2])}.`;
     case 'ganzlinks': return `${wer} ${d[0]} ${b('ganz links')} ${f.dinge.filter((q) => art(q[0]) == a).length > 1 ? d[1] : d[1].replace('einem', 'dem').replace('einer', 'der').replace('in dem', 'im')} ${b(d[2])}.`;
     case 'nur': return `${b('Nur')} ${wer} ${d[0]} ${d[1]} ${b(d[2])}.`;
-    case 'neben': return `${wer} war ${b('neben')} ${d[3].slice(6)} ${b(d[2])}.`;
-    case 'nichtneben': return `${wer} war ${b('nicht neben')} ${d[3].slice(6)} ${b(d[2])}.`;
+    case 'neben': case 'nichtneben': case 'linksneben': case 'rechtsneben': case 'ueber': case 'unter': return `${wer} war ${b(wort(f, k))} ${d[3].slice(6)} ${b(d[2])}.`;
+    case 'zwischen': return `${wer} war ${b('zwischen')} ${d[3].slice(6)} ${b(d[2])} und ${DING[c][3].slice(6)} ${b(DING[c][2])}.`;
+    case 'ganz': return `${wer} war ${b('ganz ' + a)}.`;
+    case 'aussen': case 'innen': return `${wer} war ${b(wort(f, k))}.`;
     case 'reihe': return `${wer} war in der ${b((a == n - 1 ? 'letzten' : ORD[a]) + ' Reihe')}.`;
     case 'spalte': return `${wer} war in der ${b((a == n - 1 ? 'letzten' : ORD[a]) + ' Spalte')}.`;
     case 'reihemit': return `In der ${b('Reihe')} von ${wer} gab es ${wen(d)} ${b(d[2])}.`;
@@ -80,7 +124,7 @@ function satz(f, wer, h, namen) {
     case 'allein': return `Bei ${wer} war ${b('sonst niemand')} im Raum.`;
     case 'mit': return `${wer} und ${nm(a)} waren im ${b('selben Raum')}.`;
     case 'ohne': return `${wer} und ${nm(a)} waren ${b('nicht im selben Raum')}.`;
-    case 'oben': case 'unten': case 'links': case 'rechts': return `${wer} war ${b('weiter ' + k)} als ${nm(a)}.`;
+    case 'oben': case 'unten': case 'links': case 'rechts': { const w = wort(f, k), i = w.lastIndexOf(' '), t = /^(als|von)$/.test(w.slice(i + 1)); return `${wer} war ${b(t ? w.slice(0, i) : w)}${t ? w.slice(i) : ''} ${nm(a)}.`; }
     case 'reihen': return `${wer} war genau ${b(`${ZAHL[Math.abs(c)]} Reihe${Math.abs(c) > 1 ? 'n' : ''} weiter ${c < 0 ? 'oben' : 'unten'}`)} als ${nm(a)}.`;
     case 'spalten': return `${wer} war genau ${b(`${ZAHL[Math.abs(c)]} Spalte${Math.abs(c) > 1 ? 'n' : ''} weiter ${c < 0 ? 'links' : 'rechts'}`)} als ${nm(a)}.`;
     case 'zahl': return `${gross(r[a].in)} ${c == 0 ? 'war niemand' : c == 1 ? 'war genau eine Figur' : `waren genau ${ZAHL[c]} Figuren`}.`;
@@ -89,6 +133,6 @@ function satz(f, wer, h, namen) {
 }
 // In einem Flunker-Fall sprechen die Figuren selbst
 const ich = (f, h, namen) => `„${satz(f, 'Ich', h, namen)}“`;
-return { plan, satz, ich, DING, EINS, ZWEI, ALLE, art };
+return { plan, satz, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, NORMAL, an, wort, erklaere, zeichen };
 })();
 if (typeof module != 'undefined') module.exports = Kern;

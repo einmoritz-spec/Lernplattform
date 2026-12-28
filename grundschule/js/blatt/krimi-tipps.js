@@ -6,7 +6,7 @@ const T = typeof Tipps !== "undefined" ? Tipps : require("../../../krimi/js/tipp
 /* Fall des Bausteins → Fall für tipps.js. Eigene Sätze werden so genannt, wie sie auf der Karte stehen */
 function uebersetzt(f, maske = t => t) {
   const gut = e => e.h && P.gueltig(f, e.h), H = id => (f.hinweise[id] || []).filter(gut), S = (f.spuren || []).filter(gut), nenne = (id, e) => e.t ? P.text(f, id, e, maske).replace(/<\/?b>|\*\*/g, "").trim().replace(/([^.!?])$/, "$1.") : undefined;
-  return { karte: f.karte, raeume: Object.fromEntries(Object.entries(f.raeume).map(([k, r]) => [k, { ...r, name: maske(r.name), in: maske(r.in) }])), dinge: f.dinge, personen: f.personen, loesung: f.loesung, der: f.der,
+  return { karte: f.karte, raeume: Object.fromEntries(Object.entries(f.raeume).map(([k, r]) => [k, { ...r, name: maske(r.name), in: maske(r.in) }])), dinge: f.dinge, ...(f.woerter ? { woerter: { ...f.woerter, text: Object.fromEntries(Object.entries(f.woerter.text || {}).map(([k, t]) => [k, maske(t)])) } } : {}), personen: f.personen, loesung: f.loesung, der: f.der,
     hinweise: Object.fromEntries(f.personen.map(id => [id, H(id).map(e => e.h)])), saetze: Object.fromEntries(f.personen.map(id => [id, H(id).map(e => nenne(id, e))])), spuren: S.map(e => e.h), spurSaetze: S.map(e => nenne(null, e)),
     ...(f.schilder ? { schilder: P.zahlen(f) } : {}), name: id => maske(f.wer[id].n), kind: id => P.kind(f, id) };
 }
