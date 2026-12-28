@@ -376,9 +376,10 @@
   function einrichten(el, nachher) {
     const { esc, IC } = L(), tk = tafelKlassen(), n = L().P.length + L().E.length;
     el.innerHTML = `<div class="seite pw-start"><div class="pw-start-k">
+      <div class="gest-start il">${window.Gestalten?.bild(/^#\/gestalten\/jahr/.test(location.hash) ? "jahr" : "planung") || ""}</div>
       <h2>Für welche Klasse planst du?</h2>
       ${tk.length ? `<button class="pl-knopf haupt" data-tafel>${IC.werkz}Aus dem Tafeltool übernehmen: ${tk.map(t => esc(t.name)).join(", ")}</button><div class="pw-oder">oder</div>` : ""}
-      <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a oder Igelgruppe" maxlength="30">${stufeHtml("pwSStufe", "")}<button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
+      <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a" maxlength="30">${stufeHtml("pwSStufe", "")}<button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
       <div class="pw-start-mehr">${n ? `<a class="pl-knopf" href="#/gestalten/planung/alle">${IC.tabelle}Meine Planungen (${n})</a>` : ""}<a class="pl-knopf" href="#/gestalten/planung/beispiele">${IC.vorlage}Fertige Beispielstunden ansehen</a></div></div></div>`;
     let stufe = "", misch = false;
     const seg = () => { el.querySelector("#pwSStufe").outerHTML = stufeHtml("pwSStufe", stufe, misch); };

@@ -272,8 +272,8 @@ html.gs-dunkel .stw-tz.o>:first-child b{color:#e9a23b}
 
 /* Idee */
 .stw-idee{display:flex;gap:16px;align-items:stretch}
-.stw-idee .b{flex:none;width:36%;max-width:260px;aspect-ratio:3/2;align-self:center;border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--k) 15%,var(--karte))}
-.stw-idee .b img{width:100%;height:100%;object-fit:contain;display:block}
+.stw-idee .b{flex:none;width:36%;max-width:260px;aspect-ratio:16/10;align-self:center;border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--k) 15%,var(--karte))}
+.stw-idee .b img{width:100%;height:100%;object-fit:cover;display:block}
 .stw-idee>div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .stw-idee .t{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--tinte)}
 .stw-idee .t small{font-size:11.5px;font-weight:800;color:color-mix(in srgb,var(--k) 85%,var(--tinte))}

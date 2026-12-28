@@ -3,6 +3,7 @@
    hoch.png         dieselben als Handy-Ausschnitt
    karten.png       ganze Fachseite am Computer, dunkel.png im dunklen Design, handy.png am Handy (nur fertige Themen)
    kopf.png         Themenseite des ersten gewählten Bildes
+   --nur-tafel      nur gross und hoch, ohne App
    Meldet Bilder, die nicht laden. Eigener kleiner Server, läuft unter einer Minute. */
 const { chromium } = require("playwright"), http = require("http"), fs = require("fs"), path = require("path");
 const args = process.argv.slice(2), aus = (args.find(a => a.startsWith("--aus=")) || "--aus=/tmp/schau").slice(6), [fach, ...ids] = args.filter(a => !a.startsWith("--"));
@@ -22,7 +23,7 @@ server.listen(0, async () => {
     await p.addInitScript(d => { if (d) localStorage.setItem("gsp.dunkel", "1"); }, dunkel); await p.goto(w + "index.html" + hash); await p.waitForSelector(".il img", { timeout: 15000 });
     if (n !== "kopf") await p.evaluate(() => { document.querySelectorAll(".karte").forEach(k => { if (!k.querySelector(".il")) k.remove(); }); document.querySelectorAll(".raster").forEach(r => { if (!r.children.length) { r.previousElementSibling?.remove(); r.remove(); } }); });
     const k = await fertig(p); if (k.length) console.log("lädt nicht:", k); await p.screenshot({ path: `${aus}/${n}.png`, fullPage: n !== "kopf" }); await c.close(); };
-  jobs.push(() => seite("karten", 1440, 0, `#/${fach}`), () => seite("dunkel", 1440, 1, `#/${fach}`), () => seite("handy", 390, 0, `#/${fach}`), () => seite("kopf", 1440, 0, `#/thema/${fach}/${da[0]}`));
+  if (!args.includes("--nur-tafel")) jobs.push(() => seite("karten", 1440, 0, `#/${fach}`), () => seite("dunkel", 1440, 1, `#/${fach}`), () => seite("handy", 390, 0, `#/${fach}`), () => seite("kopf", 1440, 0, fach === "gestalten" ? `#/gestalten/klassenleben/${da[0]}` : `#/thema/${fach}/${da[0]}`));
   const l = jobs.slice(); await Promise.all([1, 2, 3].map(async () => { while (l.length) await l.shift()().catch(e => console.log("Fehler:", e.message.split("\n")[0])); }));
   await b.close(); server.close(); console.log("Bilder in " + aus);
 });

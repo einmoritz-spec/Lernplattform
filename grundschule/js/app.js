@@ -1908,6 +1908,30 @@ const ZS_DIDAKTIK_GRUPPEN = [
   ["Medien", ["digital", "ki", "bilderbuch"]],
   ["Lernorte und Bewegung", ["ausserschulisch", "bewegung", "spiele", "bne"]],
   ["Schule und Beruf", ["schulrecht", "elternarbeit", "begabung"]]];
+/* auf Karten und im Kopf ausgeschrieben, in Leisten und Chips kurz (ZS_DIDAKTIK) */
+const ZS_DIDAKTIK_LANG = { daz: "Deutsch als Zweitsprache", ki: "Künstliche Intelligenz", bne: "Nachhaltige Entwicklung", ausserschulisch: "Außerschulische Lernorte" };
+const didName = k => ZS_DIDAKTIK_LANG[k] || ZS_DIDAKTIK[k];
+/* Klassenleben nach dem Verlauf des Schultags; Kategorien, die hier fehlen, kommen in die letzte Gruppe */
+const KL_GRUPPEN = [
+  ["Der Tag beginnt", ["begruessung", "tagesrituale", "einstieg"]],
+  ["Zwischendurch", ["ruhe", "bewegung", "spiele"]],
+  ["Miteinander lernen", ["klassenfuehrung", "gruppen", "kooperativ"]],
+  ["Zum Schluss und übers Jahr", ["abschluss", "jahreskreis", "vertretung"]]];
+function klGruppen(kats) {
+  const bekannt = KL_GRUPPEN.flatMap(g => g[1]), rest = kats.filter(k => !bekannt.includes(k.id));
+  return KL_GRUPPEN.map(([n, ids], i) => [n, [...ids.map(id => kats.find(k => k.id === id)).filter(Boolean), ...(i === KL_GRUPPEN.length - 1 ? rest : [])]]).filter(g => g[1].length);
+}
+/* Illustration, Karte und Seitenkopf in „Unterricht gestalten“ (Bilder: tools/themenbilder/gestalten*.py) */
+/* schmal: am Handy der quadratische Ausschnitt, sonst immer das breite Bild */
+const gestBild = (id, faul, schmal) => { const il = window.Themenbild?.von({ fach: "gestalten", id }); return !il ? "" : schmal ? illuBild(il, faul) : `<img src="${esc(il.src)}" alt=""${faul ? ' loading="lazy"' : ""}>`; };
+/* breit: am Handy (zwei Spalten) füllt die erste Karte einer ungeraden Gruppe die ganze Zeile */
+const gestKarte = (ziel, bild, titel, text, zahl, breit, farbe) => `<a class="karte gest-karte${breit ? " breit" : ""}" href="#/gestalten/${ziel}"${farbe ? ` style="--kl:${farbe}"` : ""}>
+  <div class="kbild il">${gestBild(bild, true, !breit)}</div><div class="kinhalt"><h3>${esc(titel)}</h3>${text ? `<p>${esc(text)}</p>` : ""}${zahl ? `<div class="fuss"><span class="gest-zahl">${esc(zahl)}</span></div>` : ""}</div></a>`;
+/* sprung = [[Kennung des Abschnitts, Name, Anzahl]]: Knöpfe zu den Abschnitten der Seite */
+const gestKopf = (bild, titel, unter, sprung) => `<header class="gk"><div class="gk-text"><h1>${esc(titel)}</h1>${unter ? `<p>${esc(unter)}</p>` : ""}
+  ${sprung.length > 1 ? `<nav class="gk-sprung" aria-label="Abschnitte">${sprung.map(([id, n, z]) => `<button data-gk="${esc(id)}">${esc(n)}<small>${z}</small></button>`).join("")}</nav>` : ""}</div><div class="gk-bild il">${gestBild(bild)}</div></header>`;
+document.addEventListener("click", e => { const b = e.target.closest?.("[data-gk]"); if (b) document.getElementById(b.dataset.gk)?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth", block: "start" }); });
+window.Gestalten = { bild: gestBild, kopf: gestKopf };
 let klLaden = null;
 function klassenlebenVorbereiten() {
   return klLaden ||= Promise.all([cssLaden("css/klassenleben.css"), ladeSkript("js/klassenleben.js")]).catch(e => { klLaden = null; throw e; });
@@ -1944,9 +1968,9 @@ async function zeigeGestalten(teil, schluessel, eintrag, unter) {
   const kat = kl.kategorien.find(k => k.id === schluessel);
   const anzahl = k => kl.eintraege.filter(e => e.kategorie === k.id || e.auch?.some(a => a[0] === k.id)).length;
   if (!kat) {
-    haupt().innerHTML = `<div class="seite"><div class="kl-raster">${kl.kategorien.map(k => `
-      <a class="kl-karte" href="#/gestalten/klassenleben/${k.id}" style="--kl:${k.farbe}"><div class="bild"><img src="bilder/gestalten/${k.id}.svg" alt=""></div>
-        <div class="unten"><h2>${esc(k.name)}</h2><span>${anzahl(k) ? anzahl(k) + (anzahl(k) === 1 ? " Idee" : " Ideen") + " · " + k.unter.filter(u => kl.eintraege.some(e => (e.kategorie === k.id && e.unter === u) || e.auch?.some(a => a[0] === k.id && a[1] === u))).join(" · ") : k.unter.join(" · ")}</span></div></a>`).join("")}</div></div>`;
+    const mitIdeen = k => k.unter.filter(u => kl.eintraege.some(e => (e.kategorie === k.id && e.unter === u) || e.auch?.some(a => a[0] === k.id && a[1] === u)));
+    haupt().innerHTML = `<div class="seite">${klGruppen(kl.kategorien).map(([n, ks]) => `<div class="bereich-titel"><h2>${n}</h2></div>
+      <div class="gest-raster drei">${ks.map((k, i) => { const z = anzahl(k), u = mitIdeen(k); return gestKarte("klassenleben/" + k.id, k.id, k.name, (u.length ? u : k.unter).join(" · "), z ? z + (z === 1 ? " Idee" : " Ideen") : "", !i && ks.length % 2, k.farbe); }).join("")}</div>`).join("")}</div>`;
     return;
   }
   try { await klassenlebenVorbereiten(); } catch { haupt().innerHTML = `<div class="seite leer">Klassenleben konnte nicht geladen werden.</div>`; return; }
@@ -1957,7 +1981,7 @@ async function zeigeGestalten(teil, schluessel, eintrag, unter) {
       <div class="inhalt kl-seite" id="klInhalt" style="--kl:${kat.farbe}"></div></div>`;
   KLeben.seite($("#klInhalt"), kl, kat, eintrag);
   const leiste = $("#leiste");
-  leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + kl.kategorien.map((k, i) => {
+  leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + klGruppen(kl.kategorien).flatMap(g => g[1]).map((k, i) => {
     const a = `<a href="#/gestalten/klassenleben/${k.id}" class="eintrag ${k === kat ? "aktiv" : ""}">${esc(k.name)}</a>`;
     return i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a;
   }).join("");
@@ -1991,6 +2015,7 @@ function didaktikBinden(box) {
     };
   }
 }
+const didZahl = l => { const n = l.filter(a => a.art === "Unterrichtsidee" || a.art === "Leistung & Beurteilung").length; return `${l.length} ${l.length === 1 ? "Beitrag" : "Beiträge"}` + (n ? ` · ${n} ${n === 1 ? "Idee" : "Ideen"}` : ""); };
 function zeigeDidaktik(schluessel) {
   const liste = k => Z.zsThema["didaktik:" + k] || [];
   const grund = k => Z.did?.[k]?.karten.length ? Z.did[k] : null;
@@ -1999,21 +2024,21 @@ function zeigeDidaktik(schluessel) {
   if (!aktiv) {
     haupt().innerHTML = `<div class="seite">${ZS_DIDAKTIK_GRUPPEN.map(([g, ks]) => {
       const hier = ks.filter(da); if (!hier.length) return "";
-      return `<h3 class="gs-gruppe">${esc(g)}</h3><div class="gs-raster did-raster">${hier.map(k => {
-        if (!liste(k).length) return `<a class="gs-karte" href="#/gestalten/didaktik/${k}"><b>${esc(ZS_DIDAKTIK[k])}</b><span>${esc(grund(k).kurz)}</span><small>${esc(grund(k).von)}</small></a>`;
-        const l = liste(k), ideen = l.filter(a => a.art === "Unterrichtsidee" || a.art === "Leistung & Beurteilung").length;
-        return `<a class="gs-karte" href="#/gestalten/didaktik/${k}"><b>${esc(ZS_DIDAKTIK[k])}</b><span>${l.length} Beiträge · ${ideen} Ideen</span><small>${[...new Set(l.map(a => ZS_KURZ[a.heft.reihe]))].join(" · ")}</small></a>`;
+      return `<div class="bereich-titel"><h2>${esc(g)}</h2></div><div class="gest-raster">${hier.map((k, i) => {
+        const l = liste(k), g = grund(k);
+        return gestKarte("didaktik/" + k, "did-" + k, didName(k), l.length ? "" : g.kurz || g.karten.slice(0, 2).map(x => x.titel).join(" · "), l.length ? didZahl(l) : g.von, !i && hier.length % 2);
       }).join("")}</div>`; }).join("")}</div>`;
     return;
   }
   const l = liste(aktiv);
-  const gruppen = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Magazin"].map(art => [art, l.filter(a => a.art === art)]).filter(g => g[1].length);
+  const gruppen = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Magazin"].map(art => [art, l.filter(a => a.art === art)]).filter(g => g[1].length)
+    .map(([art, as], i) => ["did-g" + i, art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art, as]);
   haupt().innerHTML = `
     <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
       <nav class="seitenleiste" id="leiste" style="--lt:28px"></nav>
-      <div class="inhalt"><div class="bereich-titel"><h2>${esc(ZS_DIDAKTIK[aktiv])}</h2>${l.length ? `<span class="n">${l.length} Beiträge</span>` : ""}</div>
-        ${grund(aktiv) ? didaktikKarten(grund(aktiv)) : ""}
-        ${gruppen.map(([art, as]) => `<h3 class="gs-gruppe">${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>${zsKarten(as)}`).join("")}</div></div>`;
+      <div class="inhalt">${gestKopf("did-" + aktiv, didName(aktiv), l.length ? didZahl(l) : "", [...(grund(aktiv) && gruppen.length ? [["did-grund", "Grundlagen", grund(aktiv).karten.length]] : []), ...gruppen.map(([id, n, as]) => [id, n, as.length])])}
+        ${grund(aktiv) ? `<div id="did-grund">${didaktikKarten(grund(aktiv))}</div>` : ""}
+        ${gruppen.map(([id, n, as]) => `<h3 class="gs-gruppe" id="${id}">${esc(n)}</h3>${zsKarten(as)}`).join("")}</div></div>`;
   didaktikBinden(haupt());
   const ks = ZS_DIDAKTIK_GRUPPEN.flatMap(g => g[1]).filter(da);
   const leiste = $("#leiste");

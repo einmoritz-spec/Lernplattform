@@ -75,7 +75,7 @@ window.Beobachtungen = (() => {
     $(".pl-pop")?.remove();
     if (!T.kann()) { el.innerHTML = `<div class="seite leer">Dieser Browser kann nicht verschlüsseln – Beobachtungen sind hier nicht möglich.</div>`; return; }
     if (T.stand() !== "offen") return schloss();
-    if (!klasse()) { el.innerHTML = `<div class="seite bo"><div class="bo-tor"><span class="bo-tor-ic">${ic(IC.klasse)}</span><h2>Noch keine Klasse</h2><a class="pl-knopf haupt" href="#/klasse/liste">Klassenliste anlegen</a></div></div>`; return; }
+    if (!klasse()) { el.innerHTML = `<div class="seite bo"><div class="bo-tor"><div class="gest-start il">${window.Gestalten?.bild("beobachtungen") || ""}</div><h2>Noch keine Klasse</h2><a class="pl-knopf haupt" href="#/klasse/liste">Klassenliste anlegen</a></div></div>`; return; }
     if (teil === "erfassen") return erfassen();
     if (teil) { const k = klassen().find(x => x.kinder.some(c => c.id === teil) && (!klId || x.id === klId)) || klassen().find(x => x.kinder.some(c => c.id === teil)), c = k?.kinder.find(x => x.id === teil) || waisen().find(x => x.id === teil);
       if (c) { if (k) klId = k.id; return unter === "blatt" ? blatt(k, c) : kindSeite(k, c); } }
@@ -85,7 +85,7 @@ window.Beobachtungen = (() => {
   /* ---------- Schloss ---------- */
   function schloss() {
     const neu = T.stand() === "neu";
-    el.innerHTML = `<div class="seite bo"><form class="bo-tor" autocomplete="off"><span class="bo-tor-ic">${ic(IC.schloss)}</span><h2>Beobachtungen</h2>
+    el.innerHTML = `<div class="seite bo"><form class="bo-tor" autocomplete="off"><div class="gest-start il">${window.Gestalten?.bild("beobachtungen") || ""}</div><h2>Beobachtungen</h2>
       <input type="password" id="boPw" autocomplete="${neu ? "new-password" : "current-password"}" autocapitalize="off" spellcheck="false" placeholder="${neu ? "Passwort festlegen (mind. 8 Zeichen)" : "Passwort"}" aria-label="Passwort">
       ${neu ? `<input type="password" id="boPw2" autocomplete="new-password" autocapitalize="off" spellcheck="false" placeholder="Passwort wiederholen" aria-label="Passwort wiederholen">` : ""}
       <button class="pl-knopf haupt">${neu ? "Einrichten" : "Öffnen"}</button><p class="bo-tor-f" role="alert" hidden></p>
