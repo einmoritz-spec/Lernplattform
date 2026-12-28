@@ -5,6 +5,10 @@ const ANSICHT = { computer: [1280, 800], handy: [390, 664, 1], klein: [375, 553,
 let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok ? 'ok     ' : 'FEHLER ') + was); };
 (async () => {
   const b = await chromium.launch();
+  { // Dauernd bewegte Bildteile brauchen am Handy zu viel Speicher, dann flackert das Bild. Dort muss nach dem Einblenden alles still sein.
+    const c = await b.newContext({ viewport: { width: 412, height: 839 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2.6, serviceWorkers: 'block' }), p = await c.newPage(), still = async () => { await p.waitForSelector('svg.szene'); await p.waitForTimeout(900); return p.evaluate(() => !document.getAnimations().some((a) => a.playState == 'running') && ![...document.querySelectorAll('.nbild')].some((e) => getComputedStyle(e).filter != 'none')); };
+    let ok = 1; for (const [adresse, schritte] of [['#nacht', 0], ['#nacht1-vor', 7]]) { await p.goto(WURZEL + adresse); ok &= await still(); for (let i = 0; i < schritte; i++) { await p.click('[data-n="hin"]'); ok &= await still(); } } pruefe('Handy: Bilder stehen nach dem Einblenden still', ok); await c.close();
+  }
   await Promise.all(Object.entries(ANSICHT).filter(([a]) => !process.env.ART || a == process.env.ART).map(async ([art, [breite, hoehe, handy]]) => {
     const c = await b.newContext({ viewport: { width: breite, height: hoehe }, hasTouch: !!handy, isMobile: !!handy, serviceWorkers: 'block', reducedMotion: 'reduce', deviceScaleFactor: ORDNER ? 2 : 1 }), p = await c.newPage(), schlecht = [];
     p.on('pageerror', (e) => schlecht.push('Skriptfehler ' + e.stack)); p.on('console', (m) => m.type() == 'error' && schlecht.push('Konsole ' + m.text()));
