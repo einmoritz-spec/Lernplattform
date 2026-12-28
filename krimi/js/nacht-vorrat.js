@@ -45,7 +45,7 @@ Object.assign(Le.L, {
   _conrad: { n: 'Conrad', r: 'Türmer', h: '#e5ad82', s: '#cfc7cf', o: '#4d7a5c', haar: 'glatze', bart: 'voll', kl: 'rolli' },
   bartolo: { n: 'Bartolo', r: 'Zauberer', tier: 'bartolo' }, conrad: { n: 'Conrad', r: 'Türmer', tier: 'conrad' },
   _alma5: { n: 'Alma', r: 'Kind', k: 1, h: '#f6cfae', s: '#7a4a2c', o: '#8f6fae', haar: 'dutt', kette: 1, kl: 'kragen' }, _bartolo5: { n: 'Bartolo', r: 'Kind', k: 1, h: '#f6cfae', s: '#8a5a3a', o: '#33386e', haar: 'strubbel', kl: 'fliege' }, _conrad5: { n: 'Conrad', r: 'Kind', k: 1, h: '#e5ad82', s: '#4a2c26', o: '#4d7a5c', haar: 'kurz', kl: 'rolli' },
-  _uhrmacher: { n: 'Uhrmacher', r: 'Uhrmacher', h: '#f6cfae', s: '#4a2c26', o: '#6b4a3a', haar: 'scheitel', bart: 'schnauz', brille: '#2b2030', kl: 'kragen' }
+  _uhrmacher: { n: 'Uhrmacher', r: 'Uhrmacher', h: '#f6cfae', s: '#4a2c26', o: '#6b4a3a', haar: 'tolle', bart: 'schnauz', brille: '#2b2030', kl: 'kragen' }
 });
 for (const k in Le.L) if (k[0] == '_') Object.defineProperty(Le.L, k, { enumerable: false });   // Hilfsfiguren tauchen in keiner Liste auf
 Le.TIER.bartolo = (m) => roh('M-46 80C-48 46-30 36-16 31L-20 52C-28 58-32 68-32 80ZM46 80C48 46 30 36 16 31L20 52C28 58 32 68 32 80Z', '#232852') + Le.kopf('_bartolo', m) + roh('M-44 80C-46 52-34 42-24 38L-30 80ZM44 80C46 52 34 42 24 38L30 80Z', '#a83a5a')

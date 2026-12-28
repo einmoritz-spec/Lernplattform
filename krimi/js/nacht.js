@@ -48,11 +48,11 @@ function notizbuch() {
 /* ---------- Szenen: ein Schritt nach dem anderen ---------- */
 function szene(id, teil) {
   const t = T.faelle[id], f = fall(id), l = [...(teil == 'vor' ? [{ karte: 1, b: t.vor[0].b }] : []), ...t[teil]], raus = teil == 'vor' ? '#' + id : nr(id) < 10 ? `#${IDS[nr(id)]}-vor` : '#nacht';
-  let i = 0, bild = '', frei = {};   // frei: beantwortete Fragen
+  const erst = t.vor.at(-1).b; let i = 0, bild = '', frei = {};   // frei: beantwortete Fragen
   app.haupt.innerHTML = `<div class="nszene"><div class="nbuehne" aria-hidden="true"></div><div class="ntext" aria-live="polite"></div><div class="nfuss"><button data-n="her">Zurück</button><span class="npunkte" aria-hidden="true">${l.map(() => '<i></i>').join('')}</span><button data-n="hin" class="nknopf">Weiter</button></div></div>`;
   const q = (s) => app.haupt.querySelector(s), W = q('.nszene'), B = q('.nbuehne'), X = q('.ntext'), hin = q('[data-n="hin"]');
   function male() {
-    const s = l[i], b = s.b || bild; if (b != bild || !B.innerHTML) { bild = b; const neu = document.createElement('div'); neu.className = 'nbild'; neu.innerHTML = NachtBilder.bild(b); B.append(neu); const alt = [...B.children].slice(0, -1); setTimeout(() => alt.forEach((e) => e.remove()), 600); }
+    const s = l[i], b = s.b || bild || erst; if (b != bild || !B.innerHTML) { bild = b; const neu = document.createElement('div'); neu.className = 'nbild'; neu.innerHTML = NachtBilder.bild(b); B.append(neu); const alt = [...B.children].slice(0, -1); setTimeout(() => alt.forEach((e) => e.remove()), 600); }
     const warten = (s.frage || s.umdrehen) && !frei[i]; W.className = 'nszene' + (s.karte ? ' ntitel' : s.spur || s.kram ? ' nfund' : s.frage ? ' nfrage' + (s.plan || s.aussagen || s.plaene ? ' nbreit' : '') : s.umdrehen ? ' nbreit' : s.ende ? ' nende nbreit' : '');
     X.innerHTML = s.karte ? `<p class="nnr">Fall ${nr(id)}</p><p class="nuhr">${t.uhr}</p><h1>${t.titel}</h1><p>${t.ort}</p>` : s.spur ? fund('Neue Spur', t.spur) : s.kram ? fund('Am Rand notiert', t.kram, 1) : s.frage ? frage(s) : s.umdrehen ? umdrehen() : s.ende ? ende() : s.w ? `<div class="nrede" style="--f:${{ A: '#c4424c', B: '#2f6ea6', C: '#3c8653', D: '#b9740f', E: '#7a56a6' }[Leute.L[s.w].n[0]] || '#2b2030'}"><svg viewBox="-46 -62 92 106" aria-hidden="true">${Leute.kopf(s.w, s.m || '')}</svg><div><strong>${Leute.L[s.w].n}</strong><p>${s.w == 'caruso' ? s.t : `„${s.t}“`}</p></div></div>` : `<p class="nerz">${s.t}</p>`;
     X.scrollTop = 0; [...q('.npunkte').children].forEach((e, j) => e.className = j == i ? 'jetzt' : j < i ? 'war' : ''); q('[data-n="her"]').disabled = !i; hin.disabled = !!warten; hin.textContent = i < l.length - 1 ? 'Weiter' : teil == 'vor' ? 'Zum Rätsel' : nr(id) < 10 ? 'Nächster Fall' : 'Fertig';
@@ -63,14 +63,14 @@ function szene(id, teil) {
     const da = frei[i], knopf = ([a, , ok], j) => `<button data-a="${j}" class="${da && ok ? 'ok' : ''}"${da ? ' disabled' : ''}>`;
     const antworten = s.aussagen ? `<div class="naussagen">${s.wahl.map((w, j) => { const p = fall('nacht1').personen.find((o) => Leute.L[o].n == w[0]); return `${knopf(w, j)}<svg viewBox="-46 -62 92 106" aria-hidden="true">${Leute.kopf(p)}</svg><span><strong>${w[0]}</strong>${app.hinweis(fall('nacht1'), p).join(' ')}</span></button>`; }).join('')}</div>` : `<div class="nwahl">${s.wahl.map((w, j) => `${knopf(w, j)}${w[0]}</button>`).join('')}</div>`;
     const zeig = s.plan ? `<div class="nplan">${plan(f, { schilder: 1 })}</div>` : s.aussagen ? `<div class="nplan">${plan(fall('nacht1'), { schilder: 1 })}</div>` : s.plaene ? `<div class="nplaene">${IDS.slice(0, 9).map((q) => plan(fall(q), { wer: da ? ['alma'] : [], wagen: da })).join('')}</div>` : '';
-    return `<div class="nq">${zeig}<div><p class="nerz">${s.frage}</p>${antworten}<p class="nant" role="status">${da ? s.wahl.find((w) => w[2])[1] : ''}</p></div></div>`;
+    return `<div class="nq${s.plaene ? ' viele' : ''}">${zeig}<div><p class="nerz">${s.frage}</p>${antworten}<p class="nant" role="status">${da ? s.wahl.find((w) => w[2])[1] : ''}</p></div></div>`;
   }
   function umdrehen() {
     const k = IDS.slice(0, 8), auf = frei['k' + i] ||= []; let j = auf.at(-1);
     const tafel = j == null ? '<p class="nerz">Tippe auf eine Karte.</p>' : (() => { const c = T.faelle[k[j]].kram, p = j ? fall(k[j]) : fall('nacht9'); return `<div class="nrueck"><div class="nplan">${ausschnitt(p, j ? 'alma' : 'dario')}</div><div><strong>${c[1]}</strong><p>${c[3]}</p>${c[4] ? `<p class="nzitat">Alma sagte: „${c[4]}“</p>` : ''}</div></div>`; })();
     return `<div class="nkram"><div class="nkarten">${k.map((q, n) => `<button data-k="${n}" class="${auf.includes(n) ? 'um' : ''}${n == j ? ' da' : ''}" aria-label="${T.faelle[q].kram[1]}">${NachtBilder.klein(T.faelle[q].kram[0])}</button>`).join('')}</div>${tafel}${auf.length > 7 ? '<p class="nerz nklar">Alma stand jedes Mal direkt daneben.</p>' : ''}</div>`;
   }
-  const ende = () => `<div class="nurkunde"><svg viewBox="0 0 100 100" aria-hidden="true">${Krimi.sache('zahnrad')}</svg><h1>${T.ende[0]}!</h1><p>${T.ende[1]}</p><p class="nbande">${T.ende[2]}</p><button data-schlag>Die Turmuhr schlagen lassen</button></div>`;
+  const ende = () => `<div class="nurkunde">${NachtBilder.bild('neufoto')}<h1>${T.ende[0]}!</h1><p>${T.ende[1]}</p><p class="nbande">${T.ende[2]}</p><button data-schlag>Die Turmuhr schlagen lassen</button></div>`;
   function geh(d) { if (d > 0 && hin.disabled) return; if (i + d < 0) return; if (i + d >= l.length) { g[id][teil] = 1; merke(); location.hash = raus; return; } i += d; male(); }
   W.onclick = (e) => {
     const b = e.target.closest('button'), s = l[i];

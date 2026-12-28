@@ -40,6 +40,23 @@ Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buc
 
 Zwölf Fälle mit `lage: 1` stehen in der Übersicht unter „Lagebeziehungen“ und im Arbeitsblatt-Editor auf der Themenseite. Ihre Geschichten stehen in `tools/geschichten_lage.txt`, gebaut werden sie wie die leichten Fälle. „Unter“ kommt nicht bei Dingen vor, unter denen man wirklich sein kann (Tisch, Baum, Sonnenschirm), siehe `DARUNTER` in `krimi-pruefen.js`.
 
+## Weltreise
+
+Der Reiter „Weltreise“ zeigt alle Fälle, deren Ort in seiner Vorratsdatei `reise: 1, 2, …` trägt (die Zahl ist die Reihenfolge). Je Ort gibt es einen Stempel im Reisepass, farbig wird er, wenn alle Fälle dort gelöst sind. Die Geschichten stehen in `tools/geschichten_reise.txt`, gebaut werden sie wie die leichten Fälle. „Neben“ heißt hier wie sonst jede Richtung. „Nächster Fall“ bleibt in der Weltreise.
+
+**Neuer Ort:** `js/vorrat-<ort>.js` mit `reise`, in `index.html` und in beiden Listen in `grundschule/js/app.js` eintragen, Motiv für den Stempel in `STEMPEL` (`app.js`), vier Geschichten, `masse.js`, `faelle_bauen.js`, Tests.
+
+**Regeln gegen Klischees** (Wunsch von Moritz, 28.12.2026: nicht rassistisch, nicht zu stereotyp):
+
+1. Ein bestimmter Ort von heute, nie ein ganzer Kontinent. Alltag vor Sehenswürdigkeit: Schule, Bahn, Imbiss, Park, höchstens ein Wahrzeichen.
+2. Überall reist dieselbe gemischte Gruppe (`REISENDE` in `faelle_bauen.js`). Niemand wird nach Aussehen einem Ort zugeteilt, niemand trägt Tracht.
+3. Es war immer jemand aus der Reisegruppe, nie „die Leute von dort“. Kein Fall erzählt von Armut, Gefahr oder Rückständigkeit.
+4. Gesucht wird Alltägliches, nie etwas Religiöses, Heiliges oder Geraubtes.
+5. Wörter aus der Sprache des Orts nur, wenn man sie dort wirklich benutzt (Matatu, Koshari, Onigiri). Keine erfundenen Schriftzeichen, kein nachgemachter Akzent.
+6. Aussagen über einen Ort nachschlagen. Was sich nicht belegen lässt, kommt nicht in den Text.
+
+**Nachgeschlagen am 28.12.2026:** [Bouquinistes](https://parisjetaime.com/eng/shopping/les-bouquinistes-de-paris-p3737), [Koshari](https://en.wikipedia.org/wiki/Koshary), [Metro in Kairo](https://en.wikipedia.org/wiki/Cairo_Metro), [Nationalpark Nairobi](https://kws.go.ke/park/nairobi-national-park/), [Matatus](https://theculturetrip.com/africa/kenya/articles/an-introduction-to-nairobis-matatu-culture), [Schirme im Fundbüro in Tokio](https://www.dawn.com/news/1874476), [Hausschuhe in der Schule](https://en.wikipedia.org/wiki/Uwabaki), [Neumayer-Station III](https://en.wikipedia.org/wiki/Neumayer_Station_III) und ihre [Fahrzeuge](https://onexpedition.awi.de/page/uber-neumayer-station-iii/). Nur in Suchtreffern gesehen, Seite nicht geöffnet: Holzboote im Jardin du Luxembourg, Taubenschläge auf Dächern in Kairo, Robotikgruppen an Schulen in Kenia.
+
 ## Stufen
 
 `stufe` 1 bis 5 (Sehr leicht bis Knifflig), in Stufe 1 und 2 dazu `fein` 1 bis 3 (zum Einstieg, zum Üben, für Schnelle). Beides wird gemessen, nicht geschätzt (`einstufen` in `grundschule/js/blatt/krimi-pruefen.js`):
