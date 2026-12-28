@@ -11,7 +11,7 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 - **Tipp:** Der Knopf erscheint, sobald `js/tipps.js` geladen ist. `Tipps.naechster(fall, { an, x, v })` liefert `{ stufen: [{ text, leute, felder, raeume, weg, linien, wer, probe }], setzt, nimm }`, jede Stufe ein Gedanke. `setzt` und `nimm` gelten erst nach der letzten.
 - **Teilen:** Knopf oben rechts, am Handy unter „Mehr“, mit Link und QR-Code (`gemeinsam/teilen.js`), für alle Fälle oder nur den offenen. Der Spielstand geht nicht mit, geteilte Links haben keinen Pfeil zur Lernplattform.
 - **Tipps:** Jeder Tipp erklärt den leichtesten nächsten Schritt vom eigenen Stand aus, bei jedem Tippen einen Gedanken weiter, das Feld steht erst am Ende da. Steht etwas Falsches im Plan, geht es zuerst darum.
-- **Drucken:** jeder Fall als A4 quer, in Farbe oder Schwarz-Weiß, mit oder ohne Lösung, auf Wunsch mit Tippkarten zum Ausschneiden (die Lösung steht dort auf dem Kopf, am Plan stehen dann Zahlen für Reihe und Spalte).
+- **Drucken:** dasselbe Blatt wie der Baustein im Arbeitsblatt-Editor, A4 hoch, das Rätsel immer auf einer Seite. Auf Wunsch in Schwarz-Weiß, mit Tippkarten (eigene Seiten, die Lösung steht dort auf dem Kopf) und mit Lösungsblatt. `js/blatt.js` lädt dafür erst beim Öffnen die nötigen Dateien aus `grundschule/js/blatt/`. Änderungen am Baustein gelten hier also mit.
 - **Einstiege:** Menü von Grundschule und Mathe, Suche der Grundschule.
 
 | Datei | Inhalt |
@@ -21,7 +21,8 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 | `js/tipps.js` | rechnet und erzählt die Tipps. Läuft auch in Node und im Arbeitsblatt-Editor |
 | `js/zeichnen.js` | Pläne, Möbel, Böden und das Gesuchte (`SACHE`) |
 | `js/leute.js` | die Figuren |
-| `js/app.js` | Übersicht, Spiel, Arbeitsblatt, Speicher (`krimi.v1`) |
+| `js/blatt.js` | Arbeitsblatt drucken, gezeichnet vom Baustein |
+| `js/app.js` | Übersicht, Spiel, Speicher (`krimi.v1`) |
 
 ## Einen Fall anlegen
 
