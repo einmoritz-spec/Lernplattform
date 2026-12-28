@@ -51,6 +51,9 @@ Danach hat jemand Unbeteiligtes (ein Agent) nur Fall 1 bis 7 gelesen und Alma sc
 
 - Alma sagt in den Fällen 2 bis 8 nie etwas Falsches. Ihre einzige Flunkerei ist die Bank in Fall 1.
 - Die Zitate auf den umgedrehten Karten (`kram`, fünfte Angabe) müssen so in der Szene davor vorkommen, und Alma muss in der Lösung neben dem Ding stehen. `tools/nacht_test.js` prüft beides.
+- Diese Zitate haben immer zwei Bedeutungen: Beim ersten Lesen redet Alma über Kakao, Kekse und Gedränge, am Ende über ihre Arbeit am Zahnrad („Umrühren müsst ihr leider mit der Gabel“: Den Löffel hat sie). Keine Sprichwörter ohne Anlass, die fallen auf.
+- Jede Figur hat ihren Ton: Berta hat es eilig („Ach du liebe Zeit!“), Conrad brummt knapp, Bartolo steht immer auf der Bühne, Dario plappert, Alma versorgt alle und wird überhört.
+- Ein Text hat höchstens 175 Zeichen, gesprochene besser unter 130, sonst passt er am kleinsten Handy nicht. `nacht_spiel_test.js` prüft das.
 - In jedem Plan und auf fast jedem Bild steht der Kakaowagen. Kein anderes Ding steht in allen Plänen.
 
 ## Dateien
