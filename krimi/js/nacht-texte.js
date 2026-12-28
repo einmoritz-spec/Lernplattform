@@ -9,8 +9,8 @@ const NACHT = {
   akte: [['Die Spur', ['nacht1', 'nacht2', 'nacht3']], ['Die Verfolgung', ['nacht4', 'nacht5', 'nacht6']], ['Die Wahrheit', ['nacht7', 'nacht8', 'nacht9', 'nacht10']]],
   faelle: {
     nacht1: {
-      uhr: '19:00', ort: 'Uhrturm', titel: 'Als das Licht ausging', art: 'Wer war es?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
-      ich: 1, ein: 'Punkt sieben ging im Uhrturm das Licht aus. Das <b>?</b> ist das Feld, auf dem das Zahnrad lag. Lies, was die vier dir erzählt haben. Wer war dort?',
+      uhr: '19:00', ort: 'Uhrturm', titel: 'Als das Licht ausging', art: 'Wer war beim Zahnrad?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
+      ich: 1, ein: 'Im Dunkeln hat jemand das Zahnrad gestohlen. Lies, was die vier dir erzählt haben. Wer war mit dem gestohlenen Zahnrad allein in einem Raum? Das <b>?</b> ist das Zahnrad.',
       rollen: { alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Bartolo war allein beim Zahnrad!', spruch: 'Moment mal! Ich saß doch bloß auf einem Hocker!',
       vor: [
         { b: 'fest', t: 'Seit siebzig Jahren schlägt in Laternau die große Turmuhr. Noch nie ist sie stehen geblieben. Morgen früh um acht feiert die ganze Stadt den Geburtstag der Uhr.' },
@@ -40,7 +40,7 @@ const NACHT = {
     },
     nacht2: {
       uhr: '20:00', ort: 'Marktplatz', titel: 'Caruso nimmt die Spur auf', art: 'Wer hat sie gefunden?', der: 'Die Sternkarte', dem: 'der Sternkarte', tat: 'hat sie gefunden',
-      ein: 'Bartolo hat auf der Flucht noch eine Karte verloren. Ihr schwärmt aus und sucht sie. Wer hat sie gefunden?',
+      ein: 'Bartolo hat auf der Flucht noch eine Karte verloren. Ihr schwärmt aus und sucht sie. Wer war mit der Karte allein an einem Ort und hat sie gefunden?',
       rollen: { berta: 'Bürgermeisterin', alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Dario hat die Karte!', spruch: 'Hier! Und guck mal hinten drauf, da steht was!',
       vor: [
         { b: 'markt', t: 'Caruso schnuppert dort, wo das Zahnrad war. Dann saust er los, die Treppe hinunter und hinaus auf den Marktplatz. Er hat eine Spur!' },
@@ -61,7 +61,7 @@ const NACHT = {
     },
     nacht3: {
       uhr: '21:00', ort: 'Theater', titel: 'Garderobe 13', art: 'Wo ist der Kasten?', der: 'Der Samtkasten', dem: 'dem Samtkasten', tat: 'hat ihn gefunden', rest: 'Finde heraus, wo alle waren. Dann bleibt ein Feld übrig. Dort steht der Kasten.',
-      ein: 'In Garderobe 13 liegt alles kreuz und quer, und vom Samtkasten ist nichts zu sehen. Alle suchen im ganzen Theater. Wo steht er?',
+      ein: 'Vom Samtkasten ist nichts zu sehen, also suchen alle im ganzen Theater. Finde heraus, wo sie waren. Auf dem Feld, das übrig bleibt, steht der Kasten.',
       rollen: { alma: 'Kakaowagen', bruno: 'Pförtner', elif: 'Zauberlehrling' }, fertig: 'Der Kasten steht doch in Garderobe 13!', spruch: 'Hier, hinter den Kostümen! Aber er ist leer. Nur eine runde Delle ist im Samt.',
       vor: [
         { b: 'theater', t: 'Im Theater wird heute noch für das Fest geprobt. Postbotin Carla und Tierärztin Doris üben den Drachentanz. Nur der Drache fehlt. Wo steckt denn Elif?' },
@@ -84,8 +84,8 @@ const NACHT = {
       kram: ['goldpuder', 'Goldpuder', 'Auf dem Schminktisch fehlt eine Dose. Nur ein Ring aus Goldpuder ist noch da.', 'Ein wenig Goldpuder, und eine geflickte Stelle glänzt wieder wie neu.', 'Wie hier alles glänzt!']
     },
     nacht4: {
-      uhr: '22:00', ort: 'Rummel', titel: 'Über den Rummel', art: 'Wo ist er hin?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gesehen',
-      ein: 'Riesenrad, Karussell oder Naschgasse? Finde heraus, wo Bartolo war. Von dort will er zum nächsten Ausgang.',
+      uhr: '22:00', ort: 'Rummel', titel: 'Über den Rummel', art: 'Wer hat ihn gesehen?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gesehen',
+      ein: 'Bartolo steckt irgendwo im Gedränge. Nur einer war am selben Ort und hat ihn gesehen. Wer war das, und wo?',
       rollen: { alma: 'Kakaowagen', bruno: 'Pförtner', dario: 'Conrads Enkel' }, fertig: 'Caruso hat ihn gesehen!', spruch: 'Wuff! Wuff! Wuuuff!',
       vor: [
         { b: 'rummel', t: 'Der Rummel ist schon aufgebaut, und heute dürfen alle probefahren. Bruno ist auch schon da und sucht mit. Mitten im Gedränge hüpft ein Hut mit Sternen. Das ist er!' },
@@ -104,8 +104,8 @@ const NACHT = {
       kram: ['hammer', 'Ein Hammer', 'Am Hau-den-Lukas ist der kleine Hammer weg. Der große ist noch da.', 'Damit klopft man heißes Metall wieder glatt.', 'Da klopft einem ja das Herz.']
     },
     nacht5: {
-      uhr: '23:00', ort: 'Bahnhof', titel: 'Der letzte Zug', art: 'Wo war er?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gesehen',
-      ein: 'Zwei Züge stehen bereit, gleich pfeift es. Wo war Bartolo? Und wer hat ihn gesehen?',
+      uhr: '23:00', ort: 'Bahnhof', titel: 'Der letzte Zug', art: 'Wer hat ihn gesehen?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gesehen',
+      ein: 'Zwei Züge stehen bereit, gleich pfeift es. Nur eine Person war am selben Ort wie Bartolo und hat ihn gesehen. Wer war das, und wo?',
       rollen: { berta: 'Bürgermeisterin', alma: 'Kakaowagen' }, fertig: 'Carla hat ihn gesehen!', spruch: 'Na klar, auf dem Bahnsteig! Er hat mir sogar gewinkt.',
       vor: [
         { b: 'bahnhof', t: 'Berta hat euch eingeholt. Will Bartolo etwa verreisen? Zwei Züge dampfen schon: der Nachtzug am Bahnsteig und ein Güterzug auf dem Abstellgleis.' },
@@ -125,7 +125,7 @@ const NACHT = {
       kram: ['oelkanne', 'Eine Ölkanne', 'Neben der Dampflok fehlt die Ölkanne. Nur ein Ölfleck ist noch da.', 'Ein Tropfen Öl, und ein Zahnrad läuft wieder ganz leise.', 'Dann läuft alles wie geschmiert.']
     },
     nacht6: {
-      uhr: '0:00', ort: 'Nachtzug', titel: 'Um Mitternacht', art: 'Wo steckt er?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gefunden',
+      uhr: '0:00', ort: 'Nachtzug', titel: 'Um Mitternacht', art: 'Wer hat ihn gefunden?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gefunden',
       ein: 'Der Zug hält nicht an, also muss Bartolo noch hier sein. Wer hat ihn gefunden, und in welchem Wagen?',
       rollen: { alma: 'Kakaowagen', bruno: 'Pförtner', dario: 'Conrads Enkel', edda: 'Stadtarchiv' }, fertig: 'Edda hat ihn gefunden!', spruch: 'Psst! Hier schnarcht ein Zauberhut.',
       vor: [
@@ -175,7 +175,7 @@ const NACHT = {
     },
     nacht8: {
       uhr: '3:00', ort: 'Stadtarchiv', titel: 'Das alte Foto', art: 'Wo ist das Foto?', der: 'Das Foto', dem: 'dem Foto', tat: 'hat es gefunden', rest: 'Finde heraus, wo alle waren. Dann bleibt ein Feld übrig. Dort steckt das Foto.',
-      ein: 'Im Archiv steht alles über die Turmuhr. Irgendwo steckt auch ein altes Foto. Wo ist es?',
+      ein: 'Irgendwo im Archiv steckt das alte Foto, und alle suchen mit. Finde heraus, wo sie waren. Auf dem Feld, das übrig bleibt, liegt das Foto.',
       rollen: { berta: 'Bürgermeisterin', alma: 'Kakaowagen', edda: 'Stadtarchiv', fred: 'Bäcker' }, fertig: 'Das Foto steckt im Magazin!', spruch: 'Hier! Sechzig Jahre alt! Und unten hat jemand etwas draufgeschrieben.',
       vor: [
         { b: 'archiv', t: 'Drei Uhr nachts. Ganz Laternau schläft. Bartolo und Conrad bringen Dario nach Hause, dem fallen schon die Augen zu. Edda schließt das Stadtarchiv auf.' },
@@ -198,7 +198,7 @@ const NACHT = {
     },
     nacht9: {
       uhr: '5:00', ort: 'Uhrturm', titel: 'Noch einmal sieben Uhr', art: 'Wer war es wirklich?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
-      ein: 'Noch einmal der Moment, als das Licht ausging. Alma saß nicht auf der Bank. Conrad weiß, wo sie wirklich war.',
+      ein: 'Noch einmal der Moment, als das Licht ausging. Alma saß nicht auf der Bank. Wer war nun wirklich mit dem Zahnrad allein in einem Raum?',
       rollen: { alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Alma war beim Zahnrad!', spruch: 'Endlich! Ich dachte schon, mich fragt nie jemand.',
       vor: [
         { b: 'turmnacht', t: 'Fünf Uhr früh. Vor dem Uhrturm steht der Kakaowagen! Aber wo ist Alma? Edda bleibt unten, falls sie kommt. Du steigst mit Caruso die Treppe hinauf.' },
