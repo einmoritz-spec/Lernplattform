@@ -74,3 +74,7 @@ Der Reiter „Weltreise“ zeigt alle Fälle, deren Ort in seiner Vorratsdatei `
 **Tipps prüfen:** `node krimi/tools/tipps_test.js` erklärt jeden Fall vom leeren Plan und aus Zwischenständen und meldet jeden Schritt, der nur mit Raten ginge. Mit einer Kennung dahinter (`tipps_test.js teddy`) erscheint der ganze Lösungsweg mit dem Aufwand je Schritt. Tipps werden nie von Hand geschrieben. Eine neue Hinweisart in `kern.js` rechnet von selbst mit, wenn sie in `EINS` oder `ZWEI` steht. Arten in `ALLE` brauchen einen eigenen Schluss in `WENDE`, neue Arten in `ZWEI` am besten auch einen eigenen Satz (Fall `paar` in `gedanken`).
 
 Schriften: Grandstander (OFL, `fonts/`), Andika aus `grundschule/fonts/`.
+
+## Kampagne
+
+„Die Nacht, in der die Uhr stehen blieb“ (`#nacht`) ist eine Geschichte in zehn Fällen, die aufeinander aufbauen. Sie hat eigene Dateien (`js/nacht*.js`, `nacht.css`) und einen eigenen Stand (`krimi.nacht`, die Lösungen liegen wie sonst in `krimi.v1`). `app.js` spielt ihre Rätsel wie jeden anderen Fall, die Fälle stehen aber nicht in `FAELLE`, also auch nicht in der Übersicht und nicht im Baustein. Aufbau, Regeln und Auflösung: `NACHT.md` (verrät alles). Nach Änderungen `tools/nacht_test.js` und `tools/nacht_spiel_test.js` laufen lassen.
