@@ -20,7 +20,10 @@ for (const f of F) {
   if (saetze.some((s) => !s || /undefined/.test(s))) m.push('Satz fehlt');
   // Fälle für Lagebeziehungen: nur die eingeschalteten Wörter, mindestens drei verschiedene Lagewörter
   if (f.lage) { const h = f.personen.flatMap((w) => f.hinweise[w].map((q) => q[0])); if (h.some((k) => !Kern.an(f).includes(k))) m.push('ausgeschaltetes Wort'); if (new Set(h.filter((k) => k != 'in' && k != 'auf')).size < 3) m.push('zu wenige Lagewörter'); }
-  else if (f.woerter) m.push('eigene Wörter ohne lage');
+  // „Neben“ heißt in jedem Fall nur links oder rechts. Wer darüber oder darunter war, bekommt „hinter“ oder „vor“
+  if (f.woerter?.neben != 'seite') m.push('„neben“ nicht nur links und rechts');
+  if (!f.lage && (f.woerter.text?.ueber != 'hinter' || f.woerter.text?.unter != 'vor')) m.push('andere Wörter als üblich');
+  for (const w of f.personen) for (const [k, a] of f.hinweise[w]) if (k == 'neben' && !(f.luege && w == f.taeter)) { const [x, y] = f.loesung[w]; if (![x - 1, x + 1].some((q) => p.ding[q + ',' + y]?.art == a)) m.push(`${w} nicht links oder rechts neben ${a}`); }
   schlecht += m.length; const ohneRegel = f.luege ? '' : `, ohne die Regel „allein“ ${suche(f, { grenze: 99 }).length}`;
   console.log(m.length ? 'FEHLER' : 'ok    ', f.id, `${n} × ${n}, ${L.length} Lösung${ohneRegel}`, m.join('; ')); if (process.argv[2]) saetze.forEach((s) => console.log('        ' + s.replace(/<.?b>/g, '')));
 }
