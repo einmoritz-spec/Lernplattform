@@ -58,7 +58,8 @@ const EINS = {
   linksneben: (p, k, a) => p.bei(k, 1, 0, a), rechtsneben: (p, k, a) => p.bei(k, -1, 0, a), ueber: (p, k, a) => p.bei(k, 0, 1, a), unter: (p, k, a) => p.bei(k, 0, -1, a),
   zwischen: (p, k, a, c) => [[1, 0], [0, 1]].some(([x, y]) => p.bei(k, x, y, a) && p.bei(k, -x, -y, c) || p.bei(k, x, y, c) && p.bei(k, -x, -y, a)),
   ganz: (p, k, a) => { const [x, y] = xy(k); return { oben: y == 0, unten: y == p.n - 1, links: x == 0, rechts: x == p.n - 1 }[a]; },
-  aussen: (p, k) => amRand(p, k), innen: (p, k) => !amRand(p, k)
+  aussen: (p, k) => amRand(p, k), innen: (p, k) => !amRand(p, k),
+  feld: (p, k, a) => k == a   // nur als feste Angabe (f.regeln), nicht als Hinweis
 };
 const amRand = (p, k) => xy(k).some((v) => v == 0 || v == p.n - 1);
 const ZWEI = {
@@ -103,8 +104,26 @@ function zeichen(k, { seite, wo, sw } = {}) {
     + dinge.map(([x, y, w = 1]) => `<rect x="${5 + x * 19}" y="${5 + y * 19}" width="${w * 19 - 7}" height="12" rx="2.5" fill="${sw ? '#fff' : '#b5703f'}" stroke="${c}" stroke-width="1.8"/>`).join('') + (figur ? `<circle cx="30" cy="30" r="6" fill="#fff" stroke="${c}" stroke-width="2.4"/>` : '')
     + (hier.length < 3 || k == 'neben' ? hier.map(([x, y]) => `<circle cx="${11 + x * 19}" cy="${11 + y * 19}" r="${k == 'auf' || k == 'ganzlinks' ? 3.6 : 4.6}" fill="${c}"/>`).join('') : '') + `<rect x="1.5" y="1.5" width="57" height="57" rx="5" fill="none" stroke="${c}" stroke-width="2.6"/>`;
 }
+/* ---------- Fälle, in denen ein Hinweis zwei Lesarten hat ----------
+   f.wisch: ein Wort ist verwischt. { wer, nr: welcher Hinweis, wort: [zwei Wörter], hinweis: [zwei Hinweise], ende: was man noch lesen kann, gilt }
+   f.kopfueber: eine der beiden Figuren hing kopfüber, bei ihr sind oben und unten vertauscht. { leute: [zwei Figuren], gilt }
+   Eine Lesart: { hinweise, saetze (für die Tipps), frage, also (was folgt, wenn sie stimmt) }. sicher: die Hinweise, die in jedem Fall gelten */
+const OU = { oben: 'unten', unten: 'oben', ueber: 'unter', unter: 'ueber' };
+const kopfueber = ([k, a, c], n) => OU[k] ? [OU[k], a] : k == 'ganz' && OU[a] ? [k, OU[a]] : k == 'reihe' ? [k, n - 1 - a] : k == 'reihen' ? [k, a, -c] : [k, a, c].filter((v) => v !== undefined);
+const lesbar = new WeakMap();
+function lesarten(f) {
+  if (!f.wisch && !f.kopfueber) return null; if (lesbar.has(f)) return lesbar.get(f);
+  const L = [], n = f.karte.length, H = f.hinweise, w = f.wisch, u = f.kopfueber, gleich = (a, c) => a + '' == c + ''; let sicher;
+  if (w) { sicher = { ...H, [w.wer]: H[w.wer].filter((_, i) => i != w.nr) };
+    w.hinweis.forEach((h, i) => L.push({ hinweise: { ...H, [w.wer]: H[w.wer].map((o, j) => j == w.nr ? h : o) }, saetze: {}, frage: (nm) => `wenn bei ${b(nm(w.wer))} „${w.wort[i]}“ steht`, also: (nm) => `Bei ${b(nm(w.wer))} heißt es also „${w.wort[i]}“.` })); }
+  else { sicher = { ...H }; for (const q of u.leute) sicher[q] = H[q].filter((h) => gleich(kopfueber(h, n), h));
+    for (const q of u.leute) L.push({ hinweise: { ...H, [q]: H[q].map((h) => kopfueber(h, n)) }, kopf: q, frage: (nm) => `wenn ${b(nm(q))} kopfüber hing`, also: (nm) => `${b(nm(q))} hing also kopfüber.`,
+      saetze: { [q]: H[q].map((h) => gleich(kopfueber(h, n), h) ? null : (nm) => satz(f, nm(q), kopfueber(h, n), nm).replace(/ war /, ' hing kopfüber und war also ')) } }); }
+  const aus = { L, sicher, gilt: (w || u).gilt }; lesbar.set(f, aus); return aus;
+}
 // Satz zu einem Hinweis. wer = Name der Figur
 function satz(f, wer, h, namen) {
+  if (f.fahrplan) { const [k, a, c] = h, { nach, zeiten } = f.fahrplan, t = { in: () => b(nach[a]), nichtin: () => b('nicht ' + nach[a]), in2: () => `${b(nach[a])} oder ${b(nach[c])}`, spalte: () => `um ${b(zeiten[a].replace(/^\S+ /, ''))}`, links: () => `${b('vor')} ${namen(a)} los`, rechts: () => `${b('nach')} ${namen(a)} los` }[k]; return `${wer} fährt ${t()}.`; }
   const [k, a, c] = h, r = f.raeume, d = DING[a], nm = (id) => namen(id), n = f.karte.length;
   switch (k) {
     case 'in': return `${wer} war ${b(r[a].in)}.`;
@@ -133,6 +152,6 @@ function satz(f, wer, h, namen) {
 }
 // In einem Flunker-Fall sprechen die Figuren selbst
 const ich = (f, h, namen) => `„${satz(f, 'Ich', h, namen)}“`;
-return { plan, satz, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, NORMAL, an, wort, erklaere, zeichen };
+return { plan, satz, lesarten, kopfueber, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, NORMAL, an, wort, erklaere, zeichen };
 })();
 if (typeof module != 'undefined') module.exports = Kern;
