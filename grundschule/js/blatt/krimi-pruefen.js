@@ -285,8 +285,7 @@ const ARTEN = {
 const LEICHT = { 1: { in: 4, auf: 5, neben: 5, reihe: 1.2, spalte: 1.2, ganzlinks: 1 }, 2: { in: 3, auf: 4, neben: 4, reihe: .7, spalte: .7, ganzlinks: 1, in2: 4, mit: 3, ohne: .7, links: 1, rechts: 1, oben: 1, unten: 1, reihen: 1.2, spalten: 1.2 } };
 /* Lagewörter kommen nur vor, wenn sie eingeschaltet sind. Dann sollen sie überwiegen und sich abwechseln */
 const NAH = { linksneben: 5, rechtsneben: 5, ueber: 5, unter: 5, zwischen: 9, ganz: 1.6, aussen: .8, innen: .8 };
-/* Bei den üblichen Wörtern sind „hinter“ und „vor“ zusammen etwa so häufig wie „neben“ */
-function gewichte(f, basis) { const an = new Set(K.an(f)), ueblich = an.size === K.UEBLICH.an.length && K.UEBLICH.an.every(k => an.has(k)), nah = ueblich ? { ueber: (basis.neben || 0) / 2, unter: (basis.neben || 0) / 2 } : NAH, lage = [...an].filter(k => K.LAGE.has(k)).length, g = {}; for (const [k, v] of Object.entries({ ...basis, ...nah })) if (an.has(k) && v) g[k] = lage > 2 && /^(in|auf|neben)$/.test(k) ? v * .5 : v; return g; }
+function gewichte(f, basis) { const an = new Set(K.an(f)), lage = [...an].filter(k => K.LAGE.has(k)).length, g = {}; for (const [k, v] of Object.entries({ ...basis, ...NAH })) if (an.has(k)) g[k] = lage > 2 && /^(in|auf|neben)$/.test(k) ? v * .5 : v; return g; }
 const flachDing = f => new Set(f.dinge.filter(d => M[d[0]].flach).map(d => art(d[0])));   // „unter einer Pfütze“ klingt falsch, „vor einer Pfütze“ nicht
 /* Unter diesen Dingen kann man wirklich sein („unter einem Sonnenschirm“, „unter einem Tisch“). Im Plan ist das Feld darunter gemeint, das wäre für Kinder zweideutig */
 const DARUNTER = /tisch|stuhl|hocker|bank|bett|liege|koje|matte$|baum|tanne|palme|staude|farn|pilz|schirm|lampe|laterne|scheinwerfer|dusche|schaukel|geruest|trampolin|rutsche|bruecke|tunnel|leiter|wolke|mond|stern|korb$|tor$|stand$|waeschestaender|vogelhaus|zooturm|decke$|deckenhoehle|haengesessel|sessellift/;

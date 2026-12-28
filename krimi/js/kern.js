@@ -1,7 +1,7 @@
 // Regeln der Krimi-Rätsel: Felder, Dinge und Hinweissätze. Läuft auch in Node (tools/).
-// Ein Hinweis ist [Art, Angabe …]. „neben“ heißt: direkt links oder rechts, im selben Raum. Darüber heißt „hinter“, darunter „vor“.
+// Ein Hinweis ist [Art, Angabe …]. „neben“ heißt: direkt links, rechts, darüber oder darunter, im selben Raum.
 // Ein Fall kann eigene Wörter haben: woerter: { neben: 'seite', an: [Art …], text: { ueber: 'hinter' } }
-//   neben 'seite': nur links oder rechts. Fehlt es, gelten alle vier Seiten (so rechnen ältere, selbst gebaute Rätsel weiter). an: Arten, aus denen Hinweise gewürfelt und vorgeschlagen werden. text: anderer Wortlaut. Vorgabe für alles Neue: UEBLICH.
+//   neben 'seite': nur links oder rechts. an: Arten, aus denen Hinweise gewürfelt und vorgeschlagen werden. text: anderer Wortlaut. Ohne woerter gilt alles wie immer.
 const Kern = (() => {
 const M = (typeof Krimi != 'undefined' ? Krimi : require('./zeichnen.js')).M;
 // Satzteile je Ding: Verb, „auf einem …“, „neben einem …“, Mehrzahl gibt es nicht
@@ -83,9 +83,7 @@ const WOERTER = [
 const LAGE = new Set(['linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen', 'ganz', 'aussen', 'innen']), NORMAL = WOERTER.map((w) => w.k).filter((k) => !LAGE.has(k)), WORT = Object.fromEntries(WOERTER.filter((w) => w.t).map((w) => [w.k, w.t[0]]));
 // Für Lagebeziehungen in Klasse 1 und 2: „neben“ nur links und rechts, dazu alle Lagewörter, nichts zum Zählen
 const LAGEWOERTER = { neben: 'seite', an: ['in', 'auf', 'neben', 'linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen', 'ganz', 'links', 'rechts', 'oben', 'unten'] };
-// Die Vorgabe für alle anderen Rätsel: „neben“ nur links und rechts, darüber „hinter“, darunter „vor“
-const UEBLICH = { neben: 'seite', an: WOERTER.map((w) => w.k).filter((k) => !LAGE.has(k) || k == 'ueber' || k == 'unter'), text: { ueber: 'hinter', unter: 'vor' } };
-const an = (f) => f.woerter?.an || (f.woerter?.neben == 'seite' ? UEBLICH.an : NORMAL), wort = (f, k) => k == 'nichtneben' ? 'nicht ' + wort(f, 'neben') : f.woerter?.text?.[k] || WORT[k] || WOERTER.find((w) => w.k == k)?.n;
+const an = (f) => f.woerter?.an || NORMAL, wort = (f, k) => k == 'nichtneben' ? 'nicht ' + wort(f, 'neben') : f.woerter?.text?.[k] || WORT[k] || WOERTER.find((w) => w.k == k)?.n;
 /* Was die benutzten Wörter genau heißen. arten = Arten der Hinweise auf dem Blatt */
 function erklaere(f, arten) {
   const da = new Set(arten), l = [], reihe = (w) => w.map((k, i) => b(i ? wort(f, k) : gross(wort(f, k)))).join(', ').replace(/, ([^,]*)$/, ' und $1');
@@ -135,6 +133,6 @@ function satz(f, wer, h, namen) {
 }
 // In einem Flunker-Fall sprechen die Figuren selbst
 const ich = (f, h, namen) => `„${satz(f, 'Ich', h, namen)}“`;
-return { plan, satz, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, UEBLICH, NORMAL, an, wort, erklaere, zeichen };
+return { plan, satz, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, NORMAL, an, wort, erklaere, zeichen };
 })();
 if (typeof module != 'undefined') module.exports = Kern;

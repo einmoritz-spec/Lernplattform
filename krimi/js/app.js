@@ -82,13 +82,13 @@ function uebersicht() {
 function liste() {
   const l = REIHE.filter((f) => reiter(f) == stufe), gruppen = (stufe == LAGE ? [4, 5, 6].map((n) => [`${n} × ${n} Felder`, l.filter((f) => f.karte.length == n)]) : [1, 2, 3].map((n) => [FEIN[n], l.filter((f) => f.fein == n)])).filter(([, g]) => g.length), rest = stufe == LAGE ? [] : l.filter((f) => !f.fein); if (rest.length) gruppen.push(['', rest]);
   document.querySelectorAll('.stufen button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.stufe == stufe));
-  $('#liste').innerHTML = (stufe == LAGE ? '<p class="lagetext">Links neben, rechts neben, über, unter, vor, hinter, zwischen: Hier zählt, wo genau jemand war. „Neben“ heißt immer nur links oder rechts.</p>' : '') + gruppen.map(([t, g]) => `<section><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
+  $('#liste').innerHTML = (stufe == LAGE ? '<p class="lagetext">Links neben, rechts neben, über, unter, vor, hinter, zwischen: Hier zählt, wo genau jemand war. „Neben“ heißt in diesen Fällen nur links oder rechts.</p>' : '') + gruppen.map(([t, g]) => `<section><h2>${t || STUFE[stufe]}<small>${geloest(g) ? `${geloest(g)} von ${g.length} gelöst` : `${g.length} Fälle`}</small></h2><ol class="faelle">${g.map(kachel).join('')}</ol></section>`).join('');
   schau?.disconnect(); schau = new IntersectionObserver((e) => { for (const q of e) if (q.isIntersecting) { schau.unobserve(q.target); q.target.innerHTML = Krimi.plan(FAELLE.find((f) => f.id == q.target.dataset.plan), { schilder: false }); } }, { rootMargin: '500px 0px' });
   document.querySelectorAll('[data-plan]').forEach((q) => schau.observe(q));
 }
 function regeln(f) {
   const g = (t, o = '') => `<svg viewBox="-6 -6 312 312" aria-hidden="true"><path d="M0 0h200v200H0z" fill="#f3dcc0"/><path d="M200 0h100v300H0V200h200z" fill="#cfe0e6"/><path d="M100 0v300M200 200v100M0 100h300M200 200h100" stroke="#2b2030" stroke-opacity=".5" stroke-width="3"/>${o}<path d="M0 0h300v300H0zM200 0v200H0" fill="none" stroke="#2b2030" stroke-width="10"/>${t.map(([s, x, y]) => s == 'x' ? `<path d="M${x * 100 + 33} ${y * 100 + 33}l34 34m0-34l-34 34" stroke="#2b2030" stroke-width="8" stroke-linecap="round"/>` : `<text x="${x * 100 + 50}" y="${y * 100 + 76}" text-anchor="middle" font-family="Grandstander" font-weight="800" font-size="72" fill="${FARBE[s]}">${s}</text>`).join('')}</svg>`;
-  return `<div class="regeln">${[[g([['A', 0, 0]]), 'Tippe auf ein Feld und wähle, welche <b>Figur</b> dort war.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">${f?.woerter ? wortsatz(f) : '„Neben“ heißt: direkt links oder rechts und im selben Raum. „Hinter“ heißt: direkt darüber, „vor“: direkt darunter.'} Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
+  return `<div class="regeln">${[[g([['A', 0, 0]]), 'Tippe auf ein Feld und wähle, welche <b>Figur</b> dort war.'], [g([['A', 0, 0], ['x', 1, 0], ['x', 2, 0], ['x', 0, 1], ['x', 0, 2]]), 'In ihrer <b>Reihe</b> und ihrer <b>Spalte</b> ist sonst niemand.'], [g([['A', 0, 0], ['B', 2, 1], ['?', 1, 2]], '<path d="M200 0h100v300H0V200h200z" fill="#f2c14e" opacity=".55"/>'), 'Ein Feld bleibt für das <b>?</b>. Wer im selben Raum ist, war es: hier <b>B</b>.']].map(([s, t]) => `<div>${s}<p>${t}</p></div>`).join('')}</div><p class="neben">${f?.woerter ? wortsatz(f) : '„Neben“ heißt: direkt links, rechts, darüber oder darunter, und im selben Raum.'} Auf Stühle, Teppiche, Pfützen und Ähnliches kann jemand sein, auf Tische und Schränke nicht.</p>`;
 }
 
 /* ---------- Spiel: Feld antippen, dann entscheiden, wer dort war ----------
@@ -99,6 +99,8 @@ let streicht = false; try { streicht = localStorage.getItem(HILFE) == '1'; } cat
 const APP = matchMedia('(max-width:900px),(max-height:560px),(pointer:coarse)');
 const bunt = (f) => FAELLE.indexOf(f) * 37 % 101;   // mischt die Orte, sonst kämen alle Fälle eines Orts hintereinander
 const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2) || a.karte.length - b.karte.length || bunt(a) - bunt(b));
+// Nach einem Fall für Lagebeziehungen kommt wieder einer, von klein nach groß wie in der Übersicht. Sonst nie, denn „neben“ heißt nur dort links oder rechts
+const danach = (f) => { const l = REIHE.filter((q) => !q.lage == !f.lage); if (f.lage) l.sort((a, b) => a.karte.length - b.karte.length); return l[l.indexOf(f) + 1]; };
 const kreuz = (k, op, art = '') => { const [x, y] = k.split(',').map((v) => v * 100 + 50); return `<path class="kreuz ${art}" d="M${x - 11} ${y - 11}l22 22m0-22l-22 22" opacity="${op}"/>`; };
 const strich = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const ZEICHEN = {
@@ -115,7 +117,7 @@ APP.addEventListener('change', () => nachMale?.());
 
 function spiele(f) {
   const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
-  const folgt = REIHE[REIHE.indexOf(f) + 1], z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
+  const folgt = danach(f), z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = 'Tippe auf ein Feld: Wer war dort?';
   const kannTipps = typeof Tipps != 'undefined';
   let offen = null, vielleicht = false, text = START, falsch = [], tipp = null, grund = null;
   const vorher = [];   // für „Rückgängig“
@@ -283,6 +285,6 @@ function zeige() {
   f ? spiele(f) : uebersicht(); scrollTo(0, f ? 0 : oben);
 }
 addEventListener('hashchange', zeige); addEventListener('storage', (e) => { if (e.key == SCHLUESSEL) { stand = lade(); zeige(); } });
-window.KrimiApp = { FAELLE, stand: () => stand };
+window.KrimiApp = { FAELLE, danach, stand: () => stand };
 zeige();
 })();

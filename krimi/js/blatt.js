@@ -16,7 +16,7 @@ const lade = () => bereit ||= (async () => {
 function seiten(f, { sw, loesung, tipps } = {}) {
   const baue = (platz, loes, mit) => {
     const doc = { s: { schrift: 'grundschrift', groesse: 15, titel: '', kopf: { name: true, datum: true }, kopfLinie: false, nummern: false },
-      bs: [{ id: 'k', typ: 'krimi', ...AB.B.krimi.neu(), anw: AB.B.krimi.anw, fall: KrimiVorlagen.ausFertig(f), farbig: sw ? 'sw' : 'farbe', wortAn: !!f.lage, tippsAn: mit, platz }], frei: [] }, L = AB.layout(doc, { loes });
+      bs: [{ id: 'k', typ: 'krimi', ...AB.B.krimi.neu(), anw: AB.B.krimi.anw, fall: KrimiVorlagen.ausFertig(f), farbig: sw ? 'sw' : 'farbe', wortAn: !!f.woerter, tippsAn: mit, platz }], frei: [] }, L = AB.layout(doc, { loes });
     return L.seiten.map((p) => AB.seiteSvg(L, p, doc, { id: loes ? 'l' : 'a' }));
   };
   /* Das Rätsel steht immer auf einer Seite: so groß wie möglich, notfalls etwas enger */

@@ -156,9 +156,9 @@ const BUCHSTABEN = "ABCDEFGH";
 
 /* ---------- Eingangsprüfung: macht aus beliebigen Daten einen Fall, der sich zeichnen und rechnen lässt ---------- */
 const farbe = (v, sonst) => /^#[0-9a-f]{6}$/i.test(v) ? v : sonst, wort = (v, max, sonst = "") => typeof v === "string" ? v.replace(/[\u0000-\u001f<>]/g, " ").slice(0, max) : sonst, zahl = (v, a, b) => Number.isInteger(v) && v >= a && v <= b, eigen = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
-/* Wörter für die Hinweise, siehe WOERTER in krimi/js/kern.js. null: älteres Rätsel ohne Angabe, dort meint „neben“ alle vier Seiten */
+/* Eigene Wörter für die Hinweise, siehe WOERTER in krimi/js/kern.js. null: alles wie immer */
 function woerterSauber(w) {
-  if (!w || typeof w !== "object") return null; const an = Array.isArray(w.an) ? Ke.WOERTER.map(q => q.k).filter(k => w.an.includes(k)) : [...Ke.an({ woerter: w })], text = {};
+  if (!w || typeof w !== "object") return null; const an = Array.isArray(w.an) ? Ke.WOERTER.map(q => q.k).filter(k => w.an.includes(k)) : [...Ke.NORMAL], text = {};
   for (const q of Ke.WOERTER) if (q.t && w.text && eigen(w.text, q.k)) { const t = wort(w.text[q.k], 24).replace(/\s+/g, " ").trim(); if (t && t !== q.t[0]) text[q.k] = t; }
   const normal = w.neben !== "seite" && !Object.keys(text).length && an.join() === Ke.NORMAL.join(); return normal ? null : { ...(w.neben === "seite" ? { neben: "seite" } : {}), an, ...(Object.keys(text).length ? { text } : {}) };
 }
@@ -190,7 +190,7 @@ function ausFertig(f) {
 let flunker = null; const KENN = ["karte", "dinge", "personen", "loesung", "hinweise", "der", "tat"], gleich = (a, b) => KENN.every(k => JSON.stringify(a[k]) === JSON.stringify(b[k]));
 const geflunkert = f => (flunker ||= FERTIG().filter(q => q.luege).map(ausFertig)).some(q => gleich(q, f));
 const leute = (n, zufall = Math.random) => { const p = [], wer = {}; for (const b of BUCHSTABEN.slice(0, n)) { const l = nachBuchstabe(b), id = l[Math.floor(zufall() * l.length)]; p.push(id); wer[id] = figur(id); } return { personen: p, wer }; };
-function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1), ...OPFER[0], welt: "kuchen", woerter: Ke.UEBLICH }); }
+function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1), ...OPFER[0], welt: "kuchen" }); }
 
 /* ---------- Ort würfeln: zusammenhängende Räume mit passenden Gegenständen ---------- */
 function wuerfeln(ort, n) {
@@ -216,7 +216,7 @@ function wuerfeln(ort, n) {
         if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; imPlan[d] = (imPlan[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
     const tueren = tuerenSetzen(karte), fenster = []; for (const k of gr) if (!raeume[k].aussen) { const q = misch(feld(k)).find(([x, y]) => y === 0); if (q) fenster.push(q); }
     const hier = OPFER.filter(q => q.ort === ort);   // was nur an diesen Ort gehört, kommt öfter dran
-    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(hier.length && Math.random() < .7 ? hier : OPFER.filter(q => !q.ort))[0], welt: O.welt, woerter: Ke.UEBLICH }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
+    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1), ...misch(hier.length && Math.random() < .7 ? hier : OPFER.filter(q => !q.ort))[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
   }
 }
 /* Raumnamen, die sich im Plan nicht überdecken (Maße wie in krimi/js/zeichnen.js) */
@@ -225,9 +225,9 @@ function schilderPassen(karte, raeume) {
   return l.every(([x, u, b], i) => l.slice(i + 1).every(([x2, u2, b2]) => u !== u2 || Math.abs(x - x2) > (b + b2) / 2 + 2));
 }
 /* Ein ganzes Rätsel auf einmal: würfelt Plan, Aufstellung und Hinweise, bis die gewünschte Stufe genau getroffen ist. Findet sich keins, kommt das nächstliegende */
-function raetsel(ort, n, stufe = 1, fein = 1, { zeit = 6000, wunsch = null, woerter = Ke.UEBLICH } = {}) {
+function raetsel(ort, n, stufe = 1, fein = 1, { zeit = 6000, wunsch = null, woerter = null } = {}) {
   const t0 = Date.now(); let ersatz = null;
-  do { const f = wuerfeln(ort, n); if (woerter) f.woerter = woerter; else delete f.woerter; const l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; if (wunsch && !wunsch(f)) continue; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
+  do { const f = wuerfeln(ort, n); if (woerter) f.woerter = woerter; const l = P.aufstellen(f); if (!l) continue; f.loesung = l; f.schilder = false; if (wunsch && !wunsch(f)) continue; const e = P.ergaenze(f, stufe, { fein, behalten: false, zeit: stufe < 3 ? 250 : 900 }); if (!e) continue; f.hinweise = e.hinweise; const g = sauber(f); if (e.genau && P.befund(g).fertig) return { fall: g, stufe: e.stufe, fein: e.fein, genau: true }; const fern = Math.abs(e.stufe - stufe) + Math.abs((e.fein || fein) - fein) / 3; if ((!ersatz || fern < ersatz.fern) && P.befund(g).fertig) ersatz = { fall: g, stufe: e.stufe, fein: e.fein, genau: false, fern }; } while (Date.now() - t0 < zeit);
   return ersatz;
 }
 const teile = (karte, k) => { const n = karte.length, s = new Set(); karte.forEach((z, y) => [...z].forEach((c, x) => c === k && s.add(x + "," + y))); let t = 0; while (s.size) { t++; const st = [[...s][0]]; s.delete(st[0]); while (st.length) { const [x, y] = st.pop().split(",").map(Number); for (const q of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]].map(String)) if (s.delete(q)) st.push(q); } } return n && t; };
