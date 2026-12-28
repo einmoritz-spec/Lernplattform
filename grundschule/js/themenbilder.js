@@ -9,7 +9,7 @@ const DA = {
   //
   // ---------- Deutsch ----------
   //
-  deutsch: "anlaute maerchen",
+  deutsch: "anlaute erzaehlen fabeln-sagen handschrift maerchen szenisches-spiel verben woerterbuch",
   //
   // ---------- Sachunterricht ----------
   //
