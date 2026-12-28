@@ -101,8 +101,10 @@ function kachel(f) {
 function uebersicht() {
   document.title = 'Krimi-Rätsel'; faerbe('#ecdcb6');
   $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header>${GESCHICHTEN.map((g) => g.banner(stand)).join('')}
-    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}<button data-stufe="${LAGE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen('neben', { seite: true })}</svg><span>Lagebeziehungen</span></button><button data-stufe="${REISE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="30" cy="30" r="25"/><path d="M5 30h50M30 5q-22 25 0 50M30 5q22 25 0 50"/></g></svg><span>Weltreise</span></button></div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
+    <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}<button data-stufe="${LAGE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen('neben', { seite: true })}</svg><span>Lagebeziehungen</span></button><button data-stufe="${REISE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="30" cy="30" r="25"/><path d="M5 30h50M30 5q-22 25 0 50M30 5q22 25 0 50"/></g></svg><span>Weltreise</span></button></div><div class="bilderwahl" role="group" aria-label="Bilder der Gegenstände"><span>Bilder</span><button data-bilder="neu">Detailreich</button><button data-bilder="alt">Schlicht</button></div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
   $('.stufen').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; merkeStufe(+b.dataset.stufe); liste(); if ($('#liste').getBoundingClientRect().top < 0) $('#liste').scrollIntoView(); };
+  const wahl = () => document.querySelectorAll('.bilderwahl button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.bilder == Krimi.bilder.stil)); wahl();
+  $('.bilderwahl').onclick = (e) => { const b = e.target.closest('button'); if (!b || b.dataset.bilder == Krimi.bilder.stil) return; merkeBilder(b.dataset.bilder); wahl(); liste(); };
   $('#liste').onclick = (e) => { if (e.target.closest('a')) oben = scrollY; const s = e.target.closest('[data-ziel]'); if (s) $('#ziel-' + s.dataset.ziel).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
   liste();
 }
@@ -123,6 +125,9 @@ function regeln(f) {
    die Figurenleiste kommt erst, wenn ein Feld angetippt ist. Am Computer geht dieselbe Auswahl am Feld auf. */
 const HILFE = 'krimi.hilfe';   // 1 = Reihen und Spalten gesetzter Figuren von selbst ausstreichen. Von sich aus aus
 let streicht = false; try { streicht = localStorage.getItem(HILFE) == '1'; } catch { }
+const BILDER = 'krimi.bilder';   // alt = schlichte Gegenstände. Von sich aus detailreich
+try { if (localStorage.getItem(BILDER) == 'alt') Krimi.bilder.stil = 'alt'; } catch { }
+const merkeBilder = (stil) => { Krimi.bilder.stil = stil; try { localStorage.setItem(BILDER, stil); } catch { } };
 const APP = matchMedia('(max-width:900px),(max-height:560px),(pointer:coarse)');
 const bunt = (f) => FAELLE.indexOf(f) * 37 % 101;   // mischt die Orte, sonst kämen alle Fälle eines Orts hintereinander
 const REIHE = [...FAELLE].sort((a, b) => a.stufe - b.stufe || (a.fein || 2) - (b.fein || 2) || a.karte.length - b.karte.length || bunt(a) - bunt(b));
@@ -180,7 +185,7 @@ function spiele(f) {
     if (PLATZ && !z.fertig) for (const r in PLATZ) if (f.personen.filter((o) => z.an[o] && p.raum[z.an[o]] == r).length == f.schilder[r]) { const g = n > 7 ? 1.36 : n > 5 ? 1.16 : 1, x = PLATZ[r][0] + ((f.raeume[r].name.length * 12.6 + 62) / 2 - 19) * g, y = PLATZ[r][1]; felder += `<g class="stimmt" transform="translate(${x} ${y}) scale(${g})"><circle r="19"/><text y="9">${f.schilder[r]}</text></g>`; }
     for (const o of P) if (z.an[o]) { const [x, y] = z.an[o].split(',').map(Number);
       fig.push(o == '?' ? ['ziel', x, y, z.fertig ? { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` } : { c: FARBE['?'] }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: kopf(o, miene(o)) }]); }
-    const art = z.fertig + '|' + app(); if (grund != art) { grund = art; q('.boden').innerHTML = rahmen(Krimi.plan(f, { unter: dunkel, schatten: !app(), ...(um ? { um } : {}) })); }
+    const art = z.fertig + '|' + app() + '|' + Krimi.bilder.stil; if (grund != art) { grund = art; q('.boden').innerHTML = rahmen(Krimi.plan(f, { unter: dunkel, schatten: !app(), ...(um ? { um } : {}) })); }
     q('.oben').innerHTML = rahmen(Krimi.plan(LEER, { figuren: fig, extra: felder, schatten: false, schilder: false }));
     q('.auf').innerHTML = P.map((o) => karte(o, f, { k: `${z.an[o] && !z.fertig ? 'da' : ''}${T.leute?.includes(o) ? ' tippt' : ''}${o != '?' && !f.luege && !f.rollen ? ' kurz' : ''}${wender(f, o, z) ? ' les' : ''}`, at: `data-p="${o}"`, les: z.les, fest: z.fest || z.fertig, kopf: lesart(f, z.les)?.kopf == o, miene: miene(o), offen: z.fertig })).join('');
     wurzel.classList.toggle('ende', !!z.fertig); wurzel.classList.toggle('tippt', !!tipp);
@@ -255,7 +260,7 @@ function spiele(f) {
     zeig() { z.an = { ...L }; z.fertig = 2; if (LES) z.les = LES.gilt; vorher.length = 0; },
     beispiel() { beispiel(f, () => { z.bsp = 1; sichere(); }); },
     blatt() { KrimiBlatt.oeffne(f, KREUZ); },
-    mehr() { mehr(f, { tu, streicht: (an) => { streicht = an; try { localStorage.setItem(HILFE, an ? '1' : '0'); } catch { } male(); } }); }
+    mehr() { mehr(f, { tu, streicht: (an) => { streicht = an; try { localStorage.setItem(HILFE, an ? '1' : '0'); } catch { } male(); }, bilder: (an) => { merkeBilder(an ? 'neu' : 'alt'); male(); } }); }
   };
   function tu(t) {
     if (t == 'blatt' || t == 'mehr' || t == 'beispiel') return TUN[t]();
@@ -315,17 +320,17 @@ function beispiel(f, gesehen) {
 }
 
 /* ---------- „Mehr“: was man selten braucht, am Handy als Blatt von unten ---------- */
-function mehr(f, { tu, streicht: stelle }) {
+function mehr(f, { tu, streicht: stelle, bilder }) {
   let d = $('#mehr'); if (!d) { d = document.createElement('dialog'); d.id = 'mehr'; d.setAttribute('aria-label', 'Mehr'); document.body.append(d); }
   const zeile = (t, wort) => `<button data-m="${t}">${ZEICHEN[t] || TEILEN}<span>${wort}</span></button>`, kopf = (t) => `<div class="dk"><h2>${t}</h2><button data-m="zu" aria-label="Schließen">${KREUZ}</button></div>`;
-  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label>${zeile('regeln', 'So geht es')}${f.beispiel ? zeile('beispiel', 'Beispiel ansehen') : ''}${f.ohneBlatt ? '' : zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
+  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label><label class="hilfe"><span>Detailreiche Bilder<small>Aus: schlichte Gegenstände im Plan und auf dem Arbeitsblatt.</small></span><input type="checkbox" role="switch" data-bilder${Krimi.bilder.stil == 'alt' ? '' : ' checked'}></label>${zeile('regeln', 'So geht es')}${f.beispiel ? zeile('beispiel', 'Beispiel ansehen') : ''}${f.ohneBlatt ? '' : zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
   d.onclick = (e) => {
     const t = e.target.closest('[data-m]')?.dataset.m; if (e.target == d || t == 'zu') return d.close(); if (!t) return;
     if (t == 'regeln') { d.innerHTML = kopf('So geht es') + `<p class="neben">${gilt(f)} ${regel(f)}</p>${woerter(f)}` + regeln(f); d.scrollTop = 0; return; }
     if (t == 'zeig' && !sicher) { sicher = true; liste(); $('[data-m="zeig"]', d).focus(); return; }
     d.close(); if (t == 'teilen') teile(); else tu(t);
   };
-  d.onchange = (e) => stelle(e.target.checked);
+  d.onchange = (e) => ('bilder' in e.target.dataset ? bilder : stelle)(e.target.checked);
   liste(); d.showModal();
 }
 

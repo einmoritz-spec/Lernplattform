@@ -42,3 +42,37 @@ Ansehen: `node krimi/tools/schau.js dinge|raeume|sachen <ort> bild.png`.
 Danach `node krimi/tools/masse.js`: misst alle Gegenstände neu (`js/vorrat-masse.js`), damit keine Wand etwas abschneidet. `faelle_test.js` meldet, wenn einer fehlt.
 
 `js/vorrat-zusatz.js` ergänzt vorhandene Orte (Zirkus, Schwimmbad, Schiff, Zeltplatz, Museum, Dschungel, Schule, Bauernhof). In welchen Räumen die Gegenstände stehen, steht bei den Räumen: die acht ersten Orte in `grundschule/js/blatt/krimi-vorlagen.js`, der Dschungel in `vorrat-zoo.js`.
+
+## Detailreiche Bilder (neu-*.js)
+
+Jeden Gegenstand gibt es zweimal: schlicht (`z` in den Dateien oben, unverändert) und detailreich in `js/neu-*.js`, umschaltbar über `Krimi.bilder.stil` (`'neu'` oder `'alt'`) oder je Aufruf mit `plan(f, { bilder: 'alt' })`. Kennung, Größe, `s`, `flach` und `wo` kommen immer aus dem schlichten Eintrag. Fehlt ein detailreiches Bild, erscheint das schlichte. Neue Gegenstände bekommen deshalb beide.
+
+```js
+Kr.neu({
+  stuhl() { return fert([el(50, 89, 30, 7)],                       // Schatten am Boden: Pfade; dritte Angabe 1 bei flachen Dingen
+    holz(rr(24, 10, 52, 14, 6), HO, 24, 10, 52, 14)                // Holz mit Maserung: Pfad, Farbe, Kasten x y b h, { quer: 1 } = senkrecht
+    + f(rr(20, 50, 60, 16, 7), '#d9606a', { i: l('M24 56h50', '#fff3cf', 1, .5) })) },   // Form; i = Innenzeichnung, auf die Form beschnitten
+});
+```
+
+Helfer aus `neu-stift.js` (`Kr.fein`), alle Farben als `#rrggbb`:
+
+- Pfade: `rr(x,y,b,h,r)` Rechteck, `el(cx,cy,rx,ry)` Ellipse, `stern(x,y,r)`.
+- `f(pfad, farbe, { v, i, k, s, lw, li, sa })`: Form mit Verlauf, Lichtkante links oben, Kernschatten rechts unten und farbiger Innenlinie. `v` = eigener Verlauf (`rg`, `lg`, `metall`, `gold`), `s` = Stärke von Licht und Schatten (kleine Formen .3 bis .6, große 1 bis 1.5), `lw` = Linienbreite (klein 1.3 bis 1.8, groß 2.2), `k: 0` ohne Linie.
+- `lg(oben, unten, x2, y2, mitte)`, `rg([[0, farbe, deckkraft], [1, farbe]], cx, cy, r)`, `metall([vier Töne])`, `gold()`: Verläufe.
+- `l(pfad, farbe, breite, deckkraft)` Linie, `p(pfad, farbe, deckkraft)` Fläche, `ro(pfad, farbe, breite)` rundes Rohr oder Seil, `kugel(x,y,r,farbe)`, `glas(pfad)`, `rad(x,y,r,zähne,farbe)` Zahnrad, `blatt(x,y,breite,länge,winkel,farbe)`, `dampf([pfade])`, `auge(x,y,r)`, `clip(pfad, inhalt)`.
+- `hell(farbe, .3)`, `dkl(farbe, .3)`, `lin(farbe)`: heller, dunkler, Linienfarbe.
+- `fert([schatten], bild, flach)` umschließt immer das ganze Bild und ergänzt weichen Schatten und dunklen Umriss. `verlauf(inhalt)` nur für Zeichnungen außerhalb von `fert`.
+
+So wird es gut:
+
+1. **Umriss zuerst**, wie oben. Dasselbe Ding, derselbe Blick von vorn und leicht oben, aber sorgfältiger gebaut: richtige Proportionen, Dicke, sichtbare Deckflächen, Beine und Beschläge.
+2. **Licht von links oben.** Große runde Flächen mit `rg`, Metall mit `metall`, Holz mit `holz`.
+3. **Material zeigen**: Maserung, Karo, Nähte, Knöpfe, Nieten, Glanzlichter, Falten. Lieber drei gute Einzelheiten als zehn winzige.
+4. **Keine schwarzen Innenlinien.** Innen immer `lin(farbe)`, der dunkle Umriss kommt von `fert`.
+5. **Größe**: nutzt das Feld aus, x 3 bis 97, unten bis etwa y 92, oben darf es bis y -10 überstehen. Schatten breit und flach an den Füßen.
+6. **Ein liebevolles Detail** wie bisher, gern ein anderes. Tiere und Gesichter freundlich: große Augen mit `auge`, keine schrägen Brauen.
+7. Farben satt und warm, aber nicht grell. Das schlichte Bild gibt die Farben ungefähr vor, damit Hinweise und Geschichten weiter passen.
+8. Es gelten dieselben Verbote: keine Wörter, keine Marken, keine Mäuse, nichts Gruseliges, keine Klischees.
+
+Ansehen: `node krimi/tools/schau.js ding <name,name> bild.png` (groß, schlicht, klein, grau) und `… boden <name,name> bild.png` (im Plan, auch in Handygröße). Danach `masse.js`. Eine neue `neu-*.js` muss in `index.html` und in beiden Listen in `grundschule/js/app.js` stehen, hinter `neu-stift.js`. `faelle_test.js` meldet fehlende und kaputte Bilder.
