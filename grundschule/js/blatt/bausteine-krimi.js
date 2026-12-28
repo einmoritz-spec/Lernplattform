@@ -85,9 +85,10 @@ function karten(f, c, w, sp, o) {
 }
 /* Mit Tippkarten stehen Zahlen am Rand, weil die Karten Reihe und Spalte nennen */
 const zahlen = (f, o, svg) => o.zahlen ? Tipps.mitZahlen(svg, f.karte.length, f.karte[0].length) : svg;
+const bilderstil = d => d.dinge === "alt" ? "alt" : "neu";   // Gegenstände detailreich oder schlicht
 function planBild(f, w, o) {
   const s = JSON.stringify([f.karte, f.raeume, f.tueren, f.fenster, f.dinge, f.schilder ? P.zahlen(f) : 0]), k = o.loes ? JSON.stringify([f.loesung, f.wer, f.ding, f.welt]) : "";
-  const u = bildUri(["plan", o.zahlen ? 1 : 0, o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => zahlen(f, o, Krimi.plan(zumZeichnen(f), { stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F, "", o.sw)) : [] })), true);
+  const u = bildUri(["plan", o.dinge, o.zahlen ? 1 : 0, o.sw ? 1 : 0, o.kreise ? 1 : 0, o.schilder ? 1 : 0, s, k].join("|"), () => zahlen(f, o, Krimi.plan(zumZeichnen(f), { bilder: o.dinge, stil: o.sw ? "sw" : "krimi", schatten: false, kreise: o.kreise && !o.loes, schilder: o.schilder, figuren: o.loes ? [...f.personen, "?"].filter(id => f.loesung[id]).map(id => stein(f, id, o.F, "", o.sw)) : [] })), true);
   return { svg: bild(u, 0, 0, w, w * u.h / u.w), h: w * u.h / u.w };
 }
 function notizfeld(f, w, o) {
@@ -114,9 +115,10 @@ AB.baustein("krimi", {
   ohneBeispiel: true,
   neu: () => ({ fall: beispiel(), farbig: "farbe", feld: "neben", plan: "m", spalten: "auto", titelAn: true, einAn: true, regelAn: true, bilderAn: true, schildAn: true, legendeAn: true, warAn: true, wegAn: true }),
   anw: "Lies die Hinweise. Wer war wo? Trage alle ein und finde heraus, wer es war.",
-  f: [{ t: "eigen", k: "krimiEd", l: "Dein Rätsel", html: d => { const f = fallVon(d), b = befund(f), n = b.liste.filter(q => q.art !== "tipp").length; return `<button class="kr-karte" data-a="krimiBauen"><span class="kr-karte-bild">${Krimi.plan(zumZeichnen(f), { schilder: false, schatten: false })}</span><span class="kr-karte-txt"><b>${AB.x(f.titel)}</b><small>${f.karte.length} × ${f.karte.length} Felder${b.weg?.fertig && b.eindeutig ? ", " + STUFE[b.weg.stufe] + (b.weg.fein ? " " + P.FEIN[b.weg.fein] : "") : ""}</small><i class="${b.fertig ? "gut" : "nicht"}">${b.fertig ? "Geht auf, genau eine Lösung" : n === 1 ? "Eine Sache stimmt noch nicht" : n + " Sachen stimmen noch nicht"}</i></span></button><button class="kr-bauen" data-a="krimiBauen">Rätsel bauen und bearbeiten</button>`; } },
+  f: [{ t: "eigen", k: "krimiEd", l: "Dein Rätsel", html: d => { const f = fallVon(d), b = befund(f), n = b.liste.filter(q => q.art !== "tipp").length; return `<button class="kr-karte" data-a="krimiBauen"><span class="kr-karte-bild">${Krimi.plan(zumZeichnen(f), { bilder: bilderstil(d), schilder: false, schatten: false })}</span><span class="kr-karte-txt"><b>${AB.x(f.titel)}</b><small>${f.karte.length} × ${f.karte.length} Felder${b.weg?.fertig && b.eindeutig ? ", " + STUFE[b.weg.stufe] + (b.weg.fein ? " " + P.FEIN[b.weg.fein] : "") : ""}</small><i class="${b.fertig ? "gut" : "nicht"}">${b.fertig ? "Geht auf, genau eine Lösung" : n === 1 ? "Eine Sache stimmt noch nicht" : n + " Sachen stimmen noch nicht"}</i></span></button><button class="kr-bauen" data-a="krimiBauen">Rätsel bauen und bearbeiten</button>`; } },
     { t: "eigen", k: "krimiLage", l: "Rätsel zu Lagebeziehungen", wenn: d => d.lage && !d.begonnen, html: d => `<div class="kr-lage"><div class="wg-seg">${[4, 5, 6].map(n => `<button data-a="krimiLage" data-n="${n}" class="${+d.lage === n ? "an" : ""}" aria-pressed="${+d.lage === n}">${n} × ${n}</button>`).join("")}</div><button class="kr-bauen" data-a="krimiLage">Anderes Rätsel</button></div>` },
     { t: "wahl", k: "farbig", l: "Farben", o: [["farbe", "Farbig"], ["sw", "Schwarz-Weiß"]], std: "farbe", gruppe: "aussehen" },
+    { t: "wahl", k: "dinge", l: "Gegenstände", o: [["neu", "Detailreich"], ["alt", "Schlicht"]], std: "neu", gruppe: "aussehen" },
     { t: "wahl", k: "feld", l: "Eintragen", o: [["neben", "Im kleinen Plan"], ["plan", "Im großen Plan"]], std: "neben", gruppe: "aufgabe" },
     { t: "wahl", k: "plan", l: "Größe des Plans", o: [["k", "Klein"], ["m", "Mittel"], ["g", "Groß"]], std: "m", gruppe: "aussehen" },
     { t: "wahl", k: "spalten", l: "Karten nebeneinander", o: [["auto", "Automatisch"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "auto", gruppe: "aussehen" },
@@ -137,7 +139,7 @@ AB.baustein("krimi", {
   },
   _male(d, c0, planF, schriftF) {
     const f = fallVon(d), sw = d.farbig === "sw", W = c0.w, loes = !!c0.loes, F = farben(f), viel = f.personen.length > 6, quer = W >= 215, breit = W >= 140, c = { ...c0, size: Math.max(9.5, Math.min(c0.size, breit ? 16 : 13) * (viel ? .94 : 1) * schriftF) };
-    const T = loes ? P.taeter(f)[0] : null, o = { sw, F, loes, zahlen: !!d.tippsAn, bilder: d.bilderAn !== false, offen: loes, miene: id => T && id === T ? f.ding === "kuchen" ? "ertappt" : "ertappt0" : "" }, br = []; let svg = "", y = 0;
+    const T = loes ? P.taeter(f)[0] : null, o = { sw, F, loes, dinge: bilderstil(d), zahlen: !!d.tippsAn, bilder: d.bilderAn !== false, offen: loes, miene: id => T && id === T ? f.ding === "kuchen" ? "ertappt" : "ertappt0" : "" }, br = []; let svg = "", y = 0;
     const schilder = d.schildAn !== false || f.schilder, im = d.feld === "plan";
     /* Kopf: Titel, Geschichte und Regel */
     const kopf = w => { let s = "", yy = 0; if (d.titelAn !== false && f.titel.trim()) { let gr = c.size * 1.75; const z0 = titelSatz(f.titel, w, gr); if (z0.length > 1) gr = Math.max(c.size * 1.35, Math.min(gr, gr * w * 1.96 / txtBreite(f.titel, { fam: FAM, size: gr }))); for (const z of titelSatz(f.titel, w, gr)) { yy += gr * PT * 1.05; s += txt(0, yy - gr * PT * .2, z, { fam: FAM, size: gr, farbe: INK }); } yy += 1.2; }
@@ -166,5 +168,5 @@ AB.baustein("krimi", {
     return { h: y, svg, br };
   },
 });
-AB.krimi = { bildUri, farben, portrait, zumZeichnen, stein, fallVon, befund, planBild, STUFE, BU, INK, schild, hinweise };
+AB.krimi = { bildUri, farben, portrait, zumZeichnen, stein, fallVon, befund, planBild, bilderstil, STUFE, BU, INK, schild, hinweise };
 })();

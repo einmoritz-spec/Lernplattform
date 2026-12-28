@@ -12,6 +12,6 @@ for (const d of ['nacht-vorrat', 'fest-orte']) { global.Krimi = K; const da = Ob
     const d = c.getImageData(0, 0, W, H).data; let l = W, o = H, r = 0, u = 0; for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (d[(y * W + x) * 4 + 3] > 200) { l = Math.min(l, x); r = Math.max(r, x + 1); o = Math.min(o, y); u = Math.max(u, y + 1); }
     aus[n] = [l - RAND, o - RAND, W - RAND - r, H - RAND - u]; } return aus; }, [bilder, RAND]);   // Abstand zum Feldrand: links, oben, rechts, unten
   fs.writeFileSync(path.join(__dirname, `../js/${datei}.js`), `/* Von krimi/tools/masse.js gemessen, nicht von Hand ändern: Abstand jedes Gegenstands zum Rand seiner Felder (links, oben, rechts, unten) */\n{\n  const Kr = typeof Krimi != 'undefined' ? Krimi : require('./zeichnen.js');\n  Object.assign(Kr.${ziel}, ${JSON.stringify(m).replace(/"([A-Za-z_]\w*)":/g, '$1:').replace(/\],/g, '], ')});\n}\n`);
-  const eng = Object.entries(m).filter(([, a]) => Math.min(...a) < 8); console.log(Object.keys(m).length, 'gemessen,', eng.length, 'reichen bis an die Wand', eng.map(([n, a]) => n + ' ' + a).join(' | ')); }
+  const eng = Object.entries(m).filter(([, a]) => Math.min(...a) < 8); console.log(datei, Object.keys(m).length, 'gemessen,', eng.length, 'reichen bis an die Wand'); }
   await b.close();
 })();
