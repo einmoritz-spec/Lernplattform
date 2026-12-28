@@ -145,7 +145,7 @@ APP.addEventListener('change', () => nachMale?.());
 
 function spiele(f) {
   const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = f.fahrplan ? [...f.personen] : [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
-  const um = window.FestBilder?.um?.(f.id), R = { links: 0, oben: 0, rechts: 0, unten: 0, ...um }, LES = Kern.lesarten(f), PLATZ = f.tafel && Krimi.tafelPlatz(f, n > 7 ? 1.36 : n > 5 ? 1.16 : 1);   // Rand um den Plan, Lesarten, Stellen der Raumschilder
+  const um = typeof FestBilder != 'undefined' && FestBilder?.um?.(f.id), R = { links: 0, oben: 0, rechts: 0, unten: 0, ...um }, LES = Kern.lesarten(f), PLATZ = f.tafel && Krimi.tafelPlatz(f, n > 7 ? 1.36 : n > 5 ? 1.16 : 1);   // Rand um den Plan, Lesarten, Stellen der Raumschilder
   const folgt = danach(f), z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = f.fahrplan ? 'Tippe auf ein Feld: Wer fährt dann dorthin?' : zeit(f, 'Tippe auf ein Feld: Wer war dort?'), WER = f.fahrplan ? 'Wer fährt?' : zeit(f, 'Wer war hier?');
   const kannTipps = typeof Tipps != 'undefined';
   let offen = null, vielleicht = false, text = START, falsch = [], tipp = null, grund = null;

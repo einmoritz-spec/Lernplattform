@@ -252,10 +252,10 @@ function sackgasse(m, a, tief, schluss, wie, papier) {
   dazu({ text: `${z.e ? `Dann bleibt für ${N(z.e)} kein Feld.` : z.l ? `Dann kann in ${b(LN(z.l))} niemand sein.` : `Dann ist ${N(a.tat)} nicht beim <b>?</b>. Wer flunkert, muss aber dort sein.`} Das geht nicht. ${schluss}`, papier, leute: z.e && z.e != '?' ? [z.e] : [], linien: z.l ? [z.l] : [], ...wie });
   return G;
 }
-/* Im Fahrplan heißen die Reihen nach ihrem Ziel und die Spalten nach der Fahrt: aus „Reihe 2, Spalte 3“ wird „Reihe Sydney, 3. Fahrt“ */
+/* Im Fahrplan heißen die Reihen nach ihrem Ziel und die Spalten nach der Uhrzeit: aus „Reihe 2“ wird „Reihe Sydney“, aus „Spalte 3“ wird „Fahrt um 17 Uhr“ */
 function fahrwort(f, t) {
   if (!f.fahrplan) return t; const ziel = f.karte.map((z) => f.raeume[[...z].find((k) => k != '.')].name), liste = (w, g) => t = t.replace(new RegExp(w + ' (\\d(?:(?:, | und | oder | bis )\\d)*)', 'g'), (_, l) => g(l));
-  liste('Reihe', (l) => (/\D/.test(l) ? 'den Reihen ' : 'Reihe ') + l.replace(/\d/g, (n) => ziel[n - 1])); liste('Spalte', (l) => l.replace(/\d/g, (n) => n + '.') + ' Fahrt'); return t.replace(/in <b>(?=\d\.)/g, 'in der <b>');
+  liste('Reihe', (l) => (/\D/.test(l) ? 'den Reihen ' : 'Reihe ') + l.replace(/\d/g, (n) => ziel[n - 1])); liste('Spalte', (l) => 'Fahrt um ' + l.replace(/\d/g, (n) => f.fahrplan.zeiten[n - 1].replace(/^\S+ /, ''))); return t.replace(/in <b>(?=Fahrt)/g, 'in der <b>');
 }
 /* ---------- Ein Schritt als Tipp mit Stufen ---------- */
 function tipp(m, r, x = []) {
@@ -269,7 +269,7 @@ function tipp(m, r, x = []) {
     /* Der Hinweis stand gerade schon da: nicht wiederholen, sondern sagen, was daraus folgt. Auf der Karte bleibt der ganze Satz */
     const ganz = H.map(T.satz).join(' '), n = g[0]?.felder.length; if (eigen && !li && S[0].text.includes(ganz) && g[0]?.text.startsWith(ganz)) { const zum = `${H.length > 1 ? 'Zu den Hinweisen' : 'Zum Hinweis'} von ${N(e)}`;
       g[0] = { ...g[0], druck: g[0].druck || g[0].text, text: n > 1 ? `${zum} passen ${T.felder(n)}. Sie sind im Plan markiert.` : `${zum} passt nur ein einziges Feld. Findest du es?` }; }
-    S.push(...g, { ...leer, text: f.fahrplan ? `${NN(e)} fährt ${b(f.fahrplan.nach[m.p.raum[k]])}: ${b(`${xy(k)[0] + 1}. Fahrt, ${f.fahrplan.zeiten[xy(k)[0]]}`)}.` : `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
+    S.push(...g, { ...leer, text: f.fahrplan ? `${NN(e)} fährt ${b(f.fahrplan.nach[m.p.raum[k]])}: ${b(f.fahrplan.zeiten[xy(k)[0]])}.` : `${NN(e)} ist ${T.ort(k)}: ${T.stelle(k)}.`, leute: e == '?' ? [] : [e], felder: [k] });
   }
   if (x.includes(k)) S.at(-1).text += ' Dein Kreuz dort kannst du wegnehmen.';
   const fest = (t) => t && fahrwort(f, t).replace(/(Reihe|Spalte) (?=\d)/g, '$1\u00a0'); // „Spalte 3“ bleibt beim Umbruch zusammen
