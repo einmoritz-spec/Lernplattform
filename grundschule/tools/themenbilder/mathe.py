@@ -87,26 +87,34 @@ def eier():
     o += g(pfad("M0 0C10 -30 50 -44 92 -34C80 -4 40 14 0 0Z", "#FFFDF6") + linie("M-14 6C20 -4 50 -16 78 -28", "#D9CBB0", 4), 800, 470, 1, 12)
     return o + licht(300, -120, a=.26)
 
-def kaefer(x, y, s=1, w=0, li=((-70, -62, 21), (-96, 20, 22), (-48, 84, 21)), re=((62, -72, 19), (106, -14, 20), (48, 20, 20), (72, 88, 19))):
-    """Marienkäfer von oben, Kopf nach oben, Punkte links und rechts der Flügelnaht"""
-    o = "".join(linie(f"M{q*110} {a}L{q*178} {b}L{q*196} {c}", "#1B1A26", 15) for q in (-1, 1) for a, b, c in ((-62, -112, -148), (14, 16, 42), (84, 132, 172)))
-    o += "".join(linie(f"M{q*24} -190Q{q*34} -226 {q*62} -236", "#1B1A26", 8) + kreis(q*64, -237, 9, "#1B1A26") for q in (-1, 1)) + ell(0, -160, 58, 44, "#1B1A26") + "".join(ell(q*36, -174, 11, 9, "#FFF8E8") for q in (-1, 1))
-    hs = pfad("M-104 -98C-98 -152 -50 -168 0 -168C50 -168 98 -152 104 -98Z", "#2A2838"); o += hs + "".join(ell(q*74, -122, 20, 15, "#FFF8E8", q*35) for q in (-1, 1))
-    f = pfad("M0 -122C96 -122 152 -50 152 22C152 108 84 164 0 164C-84 164 -152 108 -152 22C-152 -50 -96 -122 0 -122Z", ROT); o += f + in_form(f, pfad("M0 -130H170V170H0Z", "#D8452F") + pfad("M170 -90C130 60 80 130 -20 170H170Z", ROT_D) + linie("M0 -130V170", "#1B1A26", 9))
-    o += "".join(kreis(a, b, c, "#1B1A26") for a, b, c in li + re) + pfad("M-116 -34C-104 -72 -74 -94 -40 -102C-60 -82 -84 -66 -116 -34Z", "#FFF", 'opacity=".55"')
-    return g(o, x, y, s, w)
-
-@bild("zahlzerlegung", (190, -20, 580, 580))
-def zerlegen():
-    o = grund("#BFE3A6") + schein(180, 40, 520, "#FFFBD6", .8) + "".join(kreis(x, y, r, f, f'opacity="{a}"') for x, y, r, f, a in ((90, 420, 90, "#8FCB8A", .6), (880, 110, 120, "#8FCB8A", .5), (820, 60, 50, "#FFF6C8", .7), (60, 120, 44, "#FFF6C8", .8), (930, 470, 80, "#7DBE86", .5)))
-    # großes Blatt mit Adern, der Käfer krabbelt an der Mittelrippe hinauf
-    b = pfad("M-60 640C-40 330 180 30 700 -40C860 -60 980 -40 1080 -80C1040 160 1010 420 720 590C480 730 120 720 -60 640Z", "#4DB27A"); o += pfad("M-60 670C-40 360 180 60 700 -10C860 -30 980 -10 1090 -50C1050 190 1020 450 730 620C480 760 120 750 -60 670Z", "#2F6B45", 'opacity=".25"')
-    rippe = "M-60 660C200 520 560 330 1080 -80"
-    o += b + in_form(b, pfad(rippe + "V700H-60Z", GRUEN_D) + pfad(rippe + "V700H-60Z", GRUEN, 'opacity=".55"') + "".join(linie(d, "#7CCF9C", 6) for d in ("M150 542C140 400 180 260 250 160", "M330 440C310 300 340 160 420 60", "M560 304C540 190 560 90 610 -20", "M770 160C760 90 770 20 800 -50", "M230 500C380 540 520 610 600 690", "M430 384C580 420 740 480 830 560", "M650 244C780 270 880 310 980 380", "M840 108C920 120 980 150 1040 190")) + linie(rippe, "#A5E0B6", 13))
-    o += g(ell(12, 30, 176, 176, "#123B2C", 0, 'opacity=".32"'), 480, 290, 1, 0) + kaefer(480, 296, 1.12, 8)
-    tropfen = lambda x, y, r: ell(x+r*.3, y+r*.35, r, r*.9, "#123B2C", 0, 'opacity=".25"') + kreis(x, y, r, "#C9F0DA", 'opacity=".75"') + ell(x-r*.3, y-r*.35, r*.3, r*.18, "#FFF", -35) + linie(f"M{x+r*.1} {y+r*.65}Q{x+r*.6} {y+r*.5} {x+r*.65} {y+r*.05}", "#FFF", max(2, r*.12), 'opacity=".8"')
-    o += tropfen(240, 330, 24) + tropfen(206, 384, 12) + tropfen(770, 420, 30) + tropfen(822, 376, 13) + tropfen(300, 128, 14)
-    return o + ell(826, 188, 32, 30, "#123B2C", 0, 'opacity=".25"') + kaefer(820, 180, .17, 62, ((-74, 20, 34),), ((74, 20, 34),))
+@bild("zahlzerlegung", (178, -66, 604, 614))
+def zerlegungshaus():
+    o = himmel("#7CCFC4", "#B5E6D2", "#EFF6D2") + schein(150, 90, 280, "#FFF8D0", 1) + kreis(140, 96, 44, "#FFD66B") + wolke(300, 60, .6) + wolke(800, 70, .9)
+    o += huegel(420, "#A9D99A", 34, .6) + "".join(tanne(x, 440, s, "#7CC09A", "#66AD88") for x, s in ((22, .8), (300, .5), (668, .55), (942, .9)))
+    def haus(x, y, b, st, dach, paare, wand, dachf, glas, ziffer, gr):
+        """Zerlegungshaus: x = Mitte, y = Boden, b = Breite, st = Stockwerkhöhe, dach = (Höhe, Zahl)"""
+        h = st*len(paare); l = x-b/2; w = rect(l, y-h, b, h, wand[0]) + rect(l+b*.86, y-h, b*.14, h, wand[1]) + rect(l, y-h, b, st*.1, wand[1])
+        for i, (p, q) in enumerate(paare):
+            Y = y-h+i*st
+            if i: w += rect(l-b*.015, Y-st*.03, b*1.03, st*.07, wand[2])
+            for k, n in enumerate((p, q)):
+                fb = b*.375; X = l+b*(.075+k*.44); w += rect(X-st*.05, Y+st*.14, fb+st*.1, st*.76, "#FFFDF6", st*.08) + rect(X, Y+st*.19, fb, st*.66, glas[k][0], st*.05) + in_form(rect(X, Y+st*.19, fb, st*.66, "#000", st*.05), pfad(f"M{X+fb*.55:.0f} {Y:.0f}H{X+fb+60:.0f}V{Y+st:.0f}H{X+fb*.2:.0f}Z", glas[k][1])) + rect(X-st*.1, Y+st*.88, fb+st*.2, st*.07, wand[2], 3) + wort(str(n), X+fb/2, Y+st*.52+gr*.355, gr, ziffer)
+        d, t = dach; T = y-h; u = b*.09
+        w += pol([(l-u, T+4), (x, T-d), (l+b+u, T+4)], dachf[0]) + pol([(x, T-d), (l+b+u, T+4), (x+b*.24, T+4)], dachf[1]) + rect(l-u, T-4, b+2*u, 13, dachf[1], 6)
+        return w
+    # Nachbarhäuser für 5 und 6
+    G = (("#FFE9B0", "#FFDF92"), ("#CFE4FF", "#B3D2FB"))
+    for x, p, wd, df, t, d in ((158, ((4, 1), (3, 2)), ("#F9D68A", "#E9BE68", "#D9A548"), ("#3E9A8F", "#2C7F78"), "5", 96), (804, ((5, 1), (4, 2), (3, 3)), ("#F6B7A6", "#E59A88", "#CF7F6E"), ("#6A5BB0", "#544793"), "6", 92)):
+        o += ell(x+10, 478, 122, 12, "#2F6B45", 0, 'opacity=".3"') + haus(x, 476, 190, 78, (d, t), p, wd, df, G, NACHT, 54) + kreis(x, 476-78*len(p)-d*.36, 27, "#FFFDF6") + wort(t, x, 476-78*len(p)-d*.36+15, 42, NACHT)
+    o += rect(-200, 470, 1360, 500, "#6DB56E") + pfad("M-200 470H1160V482Q700 496 300 480T-200 488Z", "#8CCB82")
+    # das große Haus: 7 = 6 + 1 = 5 + 2 = 4 + 3
+    sch = rect(566, 44, 42, 90, "#C98A5A") + rect(592, 44, 16, 90, "#A96F43") + rect(560, 36, 54, 14, "#8A5030", 4) + "".join(kreis(x, y, r, "#FFFFFF", f'opacity="{a}"') for x, y, r, a in ((596, 14, 13, .8), (614, -8, 17, .65), (640, -32, 22, .45)))
+    o += ell(496, 510, 206, 17, "#2F6B45", 0, 'opacity=".45"') + sch + haus(480, 508, 330, 113, (152, "7"), ((6, 1), (5, 2), (4, 3)), ("#FFF3DC", "#EBD8B4", "#D9BF92"), (ROT, ROT_D), (("#FFD66B", "#FFCB4D"), ("#8FC0FF", "#78AEF8")), NACHT, 86)
+    o += kreis(484, 112, 49, "#8E2A1E", 'opacity=".4"') + kreis(480, 107, 49, "#FFFDF6") + wort("7", 480, 137, 84, ROT_D)
+    # Katze auf dem Fenstersims, Büsche und Blumen
+    ka = pfad("M-20 0C-24 -26 -12 -40 0 -40C14 -40 22 -22 20 0Z", "#E08A3C") + linie("M17 -3C32 0 34 16 28 28", "#E08A3C", 7) + pfad("M-19 -40L-21 -64L-9 -56H7L19 -64L17 -40C12 -30 -13 -30 -19 -40Z", "#F09A48") + kreis(-7, -46, 2.6, "#231A17") + kreis(7, -46, 2.6, "#231A17") + pol([(-3, -41), (3, -41), (0, -38)], ROT_H)
+    o += busch(286, 520, .62) + busch(684, 520, .66) + g(ka, 336, 171, .8)
+    return o + blume(60, 545, 60, .8, ROT, GELB, 7, 8) + blume(106, 550, 46, .7, "#FFFDF6", GELB, 9, -6) + blume(880, 546, 64, .8, GELB, ROT, 7, -8) + blume(752, 550, 44, .7, "#FFFDF6", GELB, 9, 6) + gras(30, 548, .8, "#3F8F52") + gras(920, 548, .9, "#3F8F52")
 
 @bild("division", (92, -165, 776, 790))
 def teilen():
