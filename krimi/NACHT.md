@@ -28,7 +28,7 @@ Thema: die, die alle übersehen. Auch wer spielt, bekommt nur „die mit dem Kak
 | Hinweis | steht wo | heißt am Anfang | heißt am Ende |
 |---|---|---|---|
 | A ist in jedem Fall dabei | jeder Plan (Namen beginnen immer bei A) | normal | Nur Alma war überall |
-| Der Kakaowagen | jeder Plan, jedes Bild | Dekoration | Dort liegt das Zahnrad |
+| Der Kakaowagen | jeder Plan, viele Bilder | Dekoration | Dort liegt das Zahnrad |
 | Kleinkram (acht Dinge, die fehlen) | nach jedem Fall | nebensächlich | Almas Werkzeug. In der gelösten Aufstellung steht Alma jedes Mal direkt daneben |
 | Frisch gestrichene Bank, Darios grüne Hose | Fall 1 und 2 | Kleinkram | Dario saß dort, nicht Alma |
 | Caruso sucht das Zahnrad und bellt am Kakaowagen | Fall 2 | will Kekse | hatte recht |
@@ -65,6 +65,25 @@ Danach hat jemand Unbeteiligtes (ein Agent) nur Fall 1 bis 7 gelesen und Alma sc
 
 Am 28.12.2026 haben sechs Agents (je zwei Haiku, Sonnet, Opus) alles der Reihe nach gespielt, ohne die Auflösung zu kennen. Daraus entstanden: In Fall 1 stehen die Hinweise als Aussagen in Ich-Form (`ich: 1`), damit klar ist, dass jemand geflunkert haben kann. Auf dem Foto steht „Meine Tochter A.“. Jede Nebenfigur hat vorher einen Satz, warum sie da ist. Am Ende von Fall 6 fragt jemand, warum Bartolo weggerannt ist. Vier der sechs haben Alma ab Fall 1 oder 2 verdächtigt, zwei erst in Fall 8 oder 9.
 
+## Wer ist wo
+
+Du und Caruso sind immer dabei. Alma kommt überall mit, angeblich wegen des Kakaos. Steht jemand nicht in dieser Tabelle, war die Person nicht da.
+
+| Fall | Dabei und warum | Wo die anderen sind | Danach weiß man |
+|---|---|---|---|
+| 1 Uhrturm | Alma, Bartolo, Conrad, Dario proben oben; Berta wartet mit dir unten | | Bartolo war angeblich beim Zahnrad und rennt weg |
+| 2 Markt | Berta braucht das Zahnrad, Dario will helfen, Alma schiebt den Wagen | Conrad bleibt beim Turm | Garderobe 13 |
+| 3 Theater | Bruno ist Pförtner, Carla und Doris proben, Elif gehört dorthin | Berta und Dario bewachen die Hintertür, deshalb flieht Bartolo übers Dach | er trägt etwas Rundes, Goldenes |
+| 4 Rummel | Dario; Bruno sucht mit, Elif hat ihm Bescheid gesagt; Esra passt auf | Berta steht am Eingang, Elif bleibt im Theater | er läuft zum Bahnhof |
+| 5 Bahnhof | Berta hat euch eingeholt; Carla, Doris und Emil holen Kisten ab | Dario hält Caruso fest | er ist im Nachtzug |
+| 6 Nachtzug | Dario springt mit auf; Bruno und Edda fahren nur mit | Berta bereitet das Fest vor, Conrad ist hinten aufgesprungen | nur Kekse, er war nie beim Uhrwerk |
+| 7 Speisewagen | Bartolo, Conrad (will Dario holen), Dario; Edda hört mit | Bruno bleibt im Zug | alles war geplant, für jemand Dritten |
+| 8 Archiv | Edda; Berta holt euch am Bahnhof ab; Doris und Fred sind noch wach | Bartolo und Conrad bringen Dario ins Bett | wer die Turmbande ist |
+| 9 Uhrturm | Edda wartet unten beim Wagen; Conrad kommt zurück, Alma ist oben, Bartolo wartet unten | Berta bereitet das Fest vor, Dario schläft | alles |
+| 10 Uhrturm | alle; Fred passt auf Goldi auf | Berta kommt nach sieben dazu | |
+
+Niemand sieht etwas, das hinter einer Wand passiert. Wer an einen anderen Ort kommt, braucht einen Grund, und wer fehlt, auch. Bilder zeigen vor dem Rätsel nie die Lösung.
+
 ## Regeln beim Ändern
 
 - Wer in einem Plan steht, kommt vorher in einer Szene vor oder hat einen Grund, da zu sein.
@@ -74,7 +93,7 @@ Am 28.12.2026 haben sechs Agents (je zwei Haiku, Sonnet, Opus) alles der Reihe n
 - Niemand stellt sich mit „Ich bin …“ vor. Wer spricht, steht klein neben dem Namen (`wer` in `nacht-texte.js`).
 - Jede Figur hat ihren Ton: Berta sorgt sich um das Fest, Conrad brummt knapp, Bartolo steht immer auf der Bühne, Dario plappert, Alma versorgt alle und wird überhört.
 - Ein Text hat höchstens 175 Zeichen, gesprochene besser unter 130, sonst passt er am kleinsten Handy nicht. `nacht_spiel_test.js` prüft das.
-- In jedem Plan und auf fast jedem Bild steht der Kakaowagen. Kein anderes Ding steht in allen Plänen.
+- In jedem Plan und auf vielen Bildern steht der Kakaowagen. Kein anderes Ding steht in allen Plänen.
 
 ## Dateien
 
@@ -89,3 +108,7 @@ Am 28.12.2026 haben sechs Agents (je zwei Haiku, Sonnet, Opus) alles der Reihe n
 | `tools/nacht_test.js` | prüft Lösungen, Tipps und ob Texte und Pläne zusammenpassen |
 | `tools/nacht_spiel_test.js` | spielt alles im Browser, in fünf Größen |
 | `tools/nacht_bilder.js` | zeigt alle Bilder auf einem Blatt |
+
+## Fälle mit „Wo ist …?“
+
+In Fall 3 und 8 wird ein Ding gesucht, keine Figur. Das Feld `rest` in `js/nacht-texte.js` ersetzt dort die übliche Regel: Wer alle Figuren gesetzt hat, behält ein Feld übrig, und dort ist das Gesuchte. Die Regel „allein im Raum“ gilt in diesen Fällen nicht, auch nicht in den Tipps. Ein Arbeitsblatt gibt es für Fälle mit `rest` nicht.
