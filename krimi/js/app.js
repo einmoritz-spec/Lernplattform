@@ -3,7 +3,8 @@
 'use strict';
 const $ = (s, w = document) => w.querySelector(s), LE = Leute.L, SCHLUESSEL = 'krimi.v1';
 const FARBE = { A: '#c4424c', B: '#2f6ea6', C: '#3c8653', D: '#b9740f', E: '#7a56a6', F: '#26808a', G: '#a84f86', H: '#7d5a3c', '?': '#2b2030' };
-const NACHT = window.KrimiNacht, NF = NACHT?.FAELLE || [], ALLE = [...FAELLE, ...NF];   // die Kampagne (nacht.js): eigene Fälle, eigene Seiten
+// Die Kampagnen (nacht.js, fest.js): eigene Fälle (f.nacht, f.heim = Adresse der Geschichte), eigene Seiten
+const GESCHICHTEN = [window.KrimiFest, window.KrimiNacht].filter(Boolean), ALLE = [...FAELLE, ...GESCHICHTEN.flatMap((g) => g.FAELLE)], heim = (f) => f.heim || 'nacht';
 // Fälle in der Gegenwart (f.jetzt): „war“ wird „ist“
 const HEUTE = { war: 'ist', waren: 'sind', saß: 'sitzt', stand: 'steht', lag: 'liegt', gab: 'gibt' }, zeit = (f, t) => f.jetzt ? t.replace(/(?<![\wäöüß])(war|waren|saß|stand|lag|gab)(?![\wäöüß])/g, (w) => HEUTE[w]) : t;
 const name = (p) => LE[p].n, bu = (p) => p == '?' ? '?' : name(p)[0], fa = (p) => FARBE[bu(p)], klein = (t) => /^D(er|ie|as) /.test(t) ? t[0].toLowerCase() + t.slice(1) : t;
@@ -88,7 +89,7 @@ function kachel(f) {
 }
 function uebersicht() {
   document.title = 'Krimi-Rätsel'; faerbe('#ecdcb6');
-  $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header>${NACHT ? NACHT.banner(stand) : ''}
+  $('#haupt').innerHTML = `<div class="start"><header><h1>Krimi-Rätsel</h1><p>Lies die Hinweise, finde für jede Figur ihr Feld und überführe, wer es war.</p></header>${GESCHICHTEN.map((g) => g.banner(stand)).join('')}
     <div class="stufen" role="group" aria-label="Wie schwer?">${STUFE.slice(1).map((t, i) => `<button data-stufe="${i + 1}">${punkte(i + 1)}<span>${t}</span></button>`).join('')}<button data-stufe="${LAGE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen('neben', { seite: true })}</svg><span>Lagebeziehungen</span></button><button data-stufe="${REISE}" class="lage"><svg viewBox="0 0 60 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><circle cx="30" cy="30" r="25"/><path d="M5 30h50M30 5q-22 25 0 50M30 5q22 25 0 50"/></g></svg><span>Weltreise</span></button></div><div id="liste"></div><section class="wie"><h2>So geht es</h2>${regeln()}</section></div>`;
   $('.stufen').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; merkeStufe(+b.dataset.stufe); liste(); if ($('#liste').getBoundingClientRect().top < 0) $('#liste').scrollIntoView(); };
   $('#liste').onclick = (e) => { if (e.target.closest('a')) oben = scrollY; const s = e.target.closest('[data-ziel]'); if (s) $('#ziel-' + s.dataset.ziel).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
@@ -287,15 +288,15 @@ const jetzt = () => ALLE.find((x) => '#' + x.id == location.hash);
 // Außerhalb der eigenen Adresse (Windows-App, Datei) gilt die öffentliche
 const adresse = () => /^https?:$/.test(location.protocol) && /\/krimi\/(index\.html)?$/.test(location.pathname) ? location.origin + location.pathname.replace(/index\.html$/, '') : 'https://einmoritz-spec.github.io/Lernplattform/krimi/';
 function teile() {
-  const g = /^#nacht/.test(location.hash) && NACHT, f = !g && jetzt(), wahl = [{ id: '', titel: 'Alle Fälle', klein: 'Die ganze Seite' }]; if (g) wahl.unshift({ id: 'nacht', titel: 'Diese Geschichte', klein: NACHT.titel }); if (f) wahl.unshift({ id: f.id, titel: 'Nur dieser Fall', klein: f.titel });
-  window.LernplattformTeilen?.werkzeug({ titel: 'Teilen', titelSenden: f ? 'Krimi-Rätsel: ' + f.titel : g ? 'Krimi-Rätsel: ' + NACHT.titel : 'Krimi-Rätsel', akzent: 'var(--ink)', akzentText: 'var(--papier)', flaeche: '#efe6d3', wahl, start: g ? 'nacht' : f?.id, link: async (id) => adresse() + (id ? '#' + id : '') });
+  const g = GESCHICHTEN.find((q) => location.hash.startsWith('#' + q.id)), f = !g && jetzt(), wahl = [{ id: '', titel: 'Alle Fälle', klein: 'Die ganze Seite' }]; if (g) wahl.unshift({ id: g.id, titel: 'Diese Geschichte', klein: g.titel }); if (f) wahl.unshift({ id: f.id, titel: 'Nur dieser Fall', klein: f.titel });
+  window.LernplattformTeilen?.werkzeug({ titel: 'Teilen', titelSenden: f ? 'Krimi-Rätsel: ' + f.titel : g ? 'Krimi-Rätsel: ' + g.titel : 'Krimi-Rätsel', akzent: 'var(--ink)', akzentText: 'var(--papier)', flaeche: '#efe6d3', wahl, start: g ? g.id : f?.id, link: async (id) => adresse() + (id ? '#' + id : '') });
 }
 $('#leiste').addEventListener('click', (e) => { if (e.target.closest('[data-teilen]')) teile(); if (e.target.closest('[data-lesen]')) nachLesen?.(); });
 function zeige() {
-  window.LernplattformTeilen?.schliessen(); document.body.classList.remove('nachtseite', 'nachtspiel', 'tag');
-  if (NACHT?.zeige({ stand, haupt: $('#haupt'), leiste: $('#leiste'), faerbe, PFEIL, TEILEN, hinweis, loesche() { for (const q of NF) delete stand[q.id]; sichere(); } })) { nachMale = null; document.body.classList.remove('app'); schau?.disconnect(); if ($('#druck').open) $('#druck').close(); if ($('#mehr')?.open) $('#mehr').close(); return; }
-  const f = jetzt(); if (f?.nacht) document.body.classList.add('nachtspiel', ...(f.jetzt ? ['tag'] : []));
-  $('#leiste').innerHTML = (f ? `<a href="#${f.nacht ? 'nacht' : ''}">${PFEIL}<span>${f.nacht ? 'Zur Geschichte' : 'Alle Fälle'}</span></a><strong class="titel" aria-hidden="true">${f.titel}</strong><button class="lesen${f.karte.length > 5 ? '' : ' leer'}" data-lesen aria-expanded="false" aria-label="Alle Hinweise groß zeigen">${ZEICHEN.lesen}</button>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
+  window.LernplattformTeilen?.schliessen(); document.body.classList.remove('nachtseite', 'nachtspiel', 'tag', 'festseite', 'festspiel');
+  if (GESCHICHTEN.some((g) => g.zeige({ stand, haupt: $('#haupt'), leiste: $('#leiste'), faerbe, PFEIL, TEILEN, hinweis, loesche() { for (const q of g.FAELLE) delete stand[q.id]; sichere(); } }))) { nachMale = null; document.body.classList.remove('app'); schau?.disconnect(); if ($('#druck').open) $('#druck').close(); if ($('#mehr')?.open) $('#mehr').close(); return; }
+  const f = jetzt(); if (f?.nacht) document.body.classList.add(heim(f) + 'spiel', ...(f.jetzt ? ['tag'] : []));
+  $('#leiste').innerHTML = (f ? `<a href="#${f.nacht ? heim(f) : ''}">${PFEIL}<span>${f.nacht ? 'Zur Geschichte' : 'Alle Fälle'}</span></a><strong class="titel" aria-hidden="true">${f.titel}</strong><button class="lesen${f.karte.length > 5 ? '' : ' leer'}" data-lesen aria-expanded="false" aria-label="Alle Hinweise groß zeigen">${ZEICHEN.lesen}</button>` : von ? `<a href="${von}">${PFEIL}Zurück</a>` : '') + `<button data-teilen>${TEILEN}Teilen</button>`;
   if ($('#druck').open) $('#druck').close(); if ($('#mehr')?.open) $('#mehr').close();
   nachMale = null; document.body.classList.remove('app');
   if (f && !f.nacht && reiter(f) != stufe) { merkeStufe(reiter(f)); oben = 0; }

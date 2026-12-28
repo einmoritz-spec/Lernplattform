@@ -100,5 +100,5 @@ function zeige(a) {
   app.leiste.innerHTML = sz ? `<a href="#nacht">${app.PFEIL}<span>Zur Geschichte</span></a>${teil == 'vor' ? `<a class="nskip" href="#${id}">Direkt zum Rätsel</a>` : ''}` : `<a href="#">${app.PFEIL}<span>Alle Fälle</span></a><button data-teilen>${app.TEILEN}Teilen</button>`;
   sz ? szene(id, teil) : uebersicht(); scrollTo(0, 0); return true;
 }
-return { FAELLE, titel: T.titel, banner, zeige };
+return { id: 'nacht', FAELLE, titel: T.titel, banner, zeige };
 })();
