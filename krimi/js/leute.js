@@ -130,14 +130,16 @@ const KLEID={
  rolli:(o)=>P('M-13 26Q0 33 13 26L15 42Q0 50-15 42Z',lt(o,.16))+L('M-13 34Q0 41 13 34',dk(o),1.8),
  arzt:(o)=>P('M-12 34L0 70 12 34Z','#5d86ad')+P('M-14 33L0 70-10 74-25 40ZM14 33L0 70 10 74 25 40Z','#ded7d3')+L('M-13 40Q-18 62-4 66M13 40Q18 54 15 62',I,2.6)+C(15,65,4.5,'#c9474f'),
  hoodie:(o)=>P('M-22 38Q-20 24-10 28H10Q20 24 22 38 12 54 0 54-12 54-22 38Z',dk(o,.18))+P('M-12 33Q0 48 12 33L10 28H-10Z',dk(o,.45))+L('M-7 52V66M7 52V64','#f7f1e6',2.4)};
+// Mienen: ohne Angabe freundlich, 'froh', 'ertappt' (mit Krümeln), 'ertappt0' (ohne), 'still' (Blick nach unten)
 function gesicht(p,m){const k=p.k,y=k?5:1,a=k?10.5:9.5,b=p.bart||p.haar=='tuch'?dk(p.haar=='tuch'?'#4a2c26':p.s,.1):p.s,hd=dk(p.h,.3);let v='';
  const br=['hut','dutt'].includes(p.haar)?dk(p.s,.3):b;
  if(p.spross)v+=[[-15,11],[-11,13],[-13,8],[15,11],[11,13],[13,8]].map(([x,z])=>C(x,z+1,1.1,'#c9834f')).join('');
  v+=E(-a-4,y+9,4.6,3.2,mx(p.h,'#d9484f',.3))+E(a+4,y+9,4.6,3.2,mx(p.h,'#c23a48',.38));
  if(m=='froh')v+=sp(s=>L(`M${s*a-4} ${y+1}q4-5 8 0`,I,2.6));
+ else if(m=='still')v+=sp(s=>L(`M${s*a-4.500} ${y+.5}q4.500 4.500 9 0`,I,2.6)+L(`M${s*(a+4.5)} ${y+.8}l${s*2} 1.600`,I,2));
  else if(m?.startsWith('ertappt'))v+=sp(s=>E(s*a,y,5.6,6.2,'#fffaf0')+C(s*a+2.8,y+1,2.9,I));
  else v+=sp(s=>E(s*a,y,2.9,3.6,I)+C(s*a-1,y-1.3,.95,'#fff'));
- v+=m?.startsWith('ertappt')?L(`M${-a-5} ${y-12}l8-3M${a+5} ${y-12}l-8-3`,br,2.8):sp(s=>L(`M${s*a-4.500} ${y-9}q4.500-3.500 9 0`,br,k?2.3:2.8));
+ v+=m?.startsWith('ertappt')?L(`M${-a-5} ${y-12}l8-3M${a+5} ${y-12}l-8-3`,br,2.8):m=='still'?sp(s=>L(`M${s*(a+4.5)} ${y-8}Q${s*(a+1)} ${y-11.5} ${s*(a-4)} ${y-11.5}`,br,k?2.3:2.8)):sp(s=>L(`M${s*a-4.500} ${y-9}q4.500-3.500 9 0`,br,k?2.3:2.8));
  v+=L(`M-1 ${y+3}q4 4 0 6`,hd,2);
  if(p.brille)v+=sp(s=>`<circle cx="${s*a}" cy="${y}" r="8.2" fill="#fff" fill-opacity=".22" stroke="${p.brille}" stroke-width="2.6"/>`)+L(`M-1.500 ${y-1}h3`,p.brille,2.6);
  const my=y+(k?14:15);
@@ -148,7 +150,7 @@ function gesicht(p,m){const k=p.k,y=k?5:1,a=k?10.5:9.5,b=p.bart||p.haar=='tuch'?
  if(p.hoer)v+=L(`M${-(k?28:25)}-3q-6 1-5 8`,'#4d79b8',3.600)+C(k?-28:-25,7,2.800,'#a9c8ff');
  const z=p.bart?my+(p.bart=='voll'?2:6):my;
  if(m?.startsWith('ertappt'))v+=L(`M-6 ${z}q3-3 6 0t6 0`,I,2.4)+(m=='ertappt0'?'':[[-11,-1],[-14,3],[9,2],[12,-1],[4,6],[-6,6]].map(([x,q])=>C(x,z+q,1.8,'#8c5630')).join('')+E(-10,z+4,3.4,2.6,'#f3a5b5'));
- else v+=m=='froh'?P(`M-7.500 ${z-2}h15q-1 9-7.500 9t-7.500-9z`,'#7c2f45')+P(`M-6 ${z-2}h12v2.600h-12z`,'#fff'):L(`M-6 ${z}q6 5 12 0`,p.bart=='voll'?I:mx(I,'#8c2f45',.4),2.4);
+ else v+=m=='froh'?P(`M-7.500 ${z-2}h15q-1 9-7.500 9t-7.500-9z`,'#7c2f45')+P(`M-6 ${z-2}h12v2.600h-12z`,'#fff'):m=='still'?L(`M-4 ${z+.5}q4 1.800 8 0`,p.bart=='voll'?I:mx(I,'#8c2f45',.4),2.4):L(`M-6 ${z}q6 5 12 0`,p.bart=='voll'?I:mx(I,'#8c2f45',.4),2.4);
  return v}
 const augen=(x,y,r,m)=>m=='froh'?sp(s=>L(`M${s*x-r-1} ${y+1}q${r+1}-${r+3} ${2*r+2} 0`,I,2.600)):sp(s=>m?.startsWith('ertappt')?C(s*x,y,r+2.600,'#fffaf0')+C(s*x+2.400,y+.5,r-.4,I):E(s*x,y,r,r+.7,I)+C(s*x-1,y-1.500,1.100,'#fff'));
 const TIER={
