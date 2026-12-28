@@ -40,3 +40,5 @@ Ein Feld ist 100 × 100, w Felder sind w × 100 breit. Helfer: `R(x,y,b,h,rundun
 Ansehen: `node krimi/tools/schau.js dinge|raeume|sachen <ort> bild.png`.
 
 Danach `node krimi/tools/masse.js`: misst alle Gegenstände neu (`js/vorrat-masse.js`), damit keine Wand etwas abschneidet. `faelle_test.js` meldet, wenn einer fehlt.
+
+`js/vorrat-zusatz.js` ergänzt vorhandene Orte (Zirkus, Schwimmbad, Schiff, Zeltplatz, Museum, Dschungel, Schule, Bauernhof). In welchen Räumen die Gegenstände stehen, steht bei den Räumen: die acht ersten Orte in `grundschule/js/blatt/krimi-vorlagen.js`, der Dschungel in `vorrat-zoo.js`.

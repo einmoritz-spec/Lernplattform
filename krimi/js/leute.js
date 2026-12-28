@@ -175,5 +175,8 @@ function kopf(id,m){const p=L_[id];if(p.tier)return TIER[p.tier](m);
  +`<clipPath id="${i}"><path d="${form}"/></clipPath>`+P(form,p.h)+`<path d="M2-40Q9 0 2 40H40V-40Z" fill="${dk(p.h,.14)}" clip-path="url(#${i})"/>`
  +gesicht(p,m)+(VOR[p.haar]?.(p.s,p)||'')+(p.kette?sp(s=>C(s*23,12,2.800,'#f7f1e6')):'')}
 const box=(id,m,x='')=>`<svg viewBox="-50 -60 100 130" xmlns="http://www.w3.org/2000/svg" ${x}>${kopf(id,m)}</svg>`;
-return{L:L_,kopf,box,TIER}})();
-if(typeof module!='undefined')module.exports=Leute;
+// Weitere Figuren mit eigenen Hüten, Kleidern und Tieren (leute-orte.js)
+function dazu({hint={},vor={},kleid={},tier={},eng='',leute={}}){for(const[z,q]of[[HINT,hint],[VOR,vor],[KLEID,kleid],[TIER,tier],[L_,leute]])for(const k in q){if(Object.prototype.hasOwnProperty.call(z,k))throw Error('Krimi-Figuren, schon vergeben: '+k);z[k]=q[k]}eng.split(' ').filter(Boolean).forEach(k=>ENG.add(k))}
+return{L:L_,kopf,box,TIER,dazu,stift:{P,L,C,E,sp,dk,lt,mx,I,H,augen,VOR,HINT}}})();
+// In Node gleich mit den Figuren der Orte, im Browser steht leute-orte.js als eigenes Skript hinter dieser Datei
+if(typeof module!='undefined'){module.exports=Leute;require('./leute-orte.js')}

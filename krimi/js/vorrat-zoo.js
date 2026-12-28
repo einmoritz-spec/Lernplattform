@@ -192,12 +192,12 @@ Kr.dazu({
       Flamingoteich|am Flamingoteich|sand|#f0c9b0||flamingo tuempel boot bank1 schilf
       Aquarienhaus|im Aquarienhaus|bad|#8fc4d8|#6fa9c4|zooaquarium schildkroete hocker kissen pflanze` },
     dschungel: { n: 'Dschungel', welt: 'dschungel', raeume: `
-      Forscherlager|im Forscherlager|laubboden|#a9925c||haengematte feuer sitztrommel ranzen
+      Forscherlager|im Forscherlager|laubboden|#a9925c||haengematte feuer sitztrommel fotostativ
       Kartenzelt|im Kartenzelt|zelt|#e0b878|#d9c08a|kartentisch hocker schlafsack kiste stehlampe
-      Tempeltreppe|an der Tempeltreppe|moosplatten|#a9b58a||steinstufen stamm ara riesenfarn
+      Tempeltreppe|an der Tempeltreppe|moosplatten|#a9b58a||steinstufen ara hochsitz riesenfarn
       Tempelhalle|in der Tempelhalle|moosplatten|#c9b98a|#a8a88c|steinfrosch bodenmosaik kissen amphore
       Wasserfall|am Wasserfall|gras|#7fb58c||wasserfall kanu pfuetze schilf stein
-      Schlucht|an der Schlucht|laubboden|#b08a5c||haengebruecke sitzstumpf urwaldpalme busch
+      Schlucht|an der Schlucht|laubboden|#b08a5c||haengebruecke sitzstumpf urwaldpalme tukan
       Blütengarten|im Blütengarten|gras|#a3c472||riesenblume bananenstaude lianenschaukel decke
       Wagenplatz|auf dem Wagenplatz|sand|#dcb87a||gelaendewagen fass urwaldpalme kiste` },
   },
@@ -216,7 +216,7 @@ Kr.dazu({
       + P('M10 36Q8 20 22 18 24 4 36 6 46 8 46 18H54Q54 8 64 6 76 4 78 18 92 20 90 36 88 58 50 58T10 36Z', g) + E(34, 17, 8, 8, '#5fbf8a') + E(66, 17, 8, 8, '#5fbf8a') + E(34, 18, 3.5, 4, T, 0) + E(66, 18, 3.5, 4, T, 0) + L('M20 38Q50 56 80 38') + L('M46 29v1M54 29v1', '', 4) + L('M17 30q2-6 8-7', '#fff2b8', 4) + P('M92 2q1 8 7 10-6 2-7 9-2-7-8-9 6-2 8-10z', '#fff2b8') } },
     forscherkompass: { ort: 'dschungel', t: ['Kompass', 'Der Kompass', 'dem Kompass', 'Wer hat den Kompass eingesteckt?', 'Das ganze Forscherlager läuft im Kreis.', 'hat ihn eingesteckt', 'Ich wollte nur wissen, in welcher Richtung das Abendessen liegt.'], z: () => seil('M50 12Q30-4 14 6 0 20 8 36', '#c4424c', 5) + E(50, 9, 8, 7, '#d99f33') + E(52, 56, 41, 40, '#f2c14e') + E(52, 56, 31, 30, '#fff8e4')
       + [0, 90, 180, 270].map((a) => `<path d="M0-26v6" transform="translate(52 56) rotate(${a})" fill="none" stroke="${F('#5c5470')}" stroke-width="4" stroke-linecap="round"/>`).join('') + `<g transform="translate(52 56) rotate(38)">${P('M-7 0L0-24 7 0Z', '#e0574f')}${P('M-7 0L0 24 7 0Z', '#5fa3c4')}</g>` + E(52, 56, 4, 4, '#ffd23f') + L('M19 46q5-16 18-23', '#fff2b8', 4) },
-    forscherfernglas: { ort: 'dschungel', t: ['Fernglas', 'Das Fernglas', 'dem Fernglas', 'Wer hat das Fernglas geborgt?', 'Alle wollen den Ara sehen, aber das Fernglas ist weg.', 'hat es geborgt', 'Damit sieht mein Butterbrot riesig aus.'], z: () => seil('M22 24Q30-2 50 2 70-2 78 24', '#c98a4e', 5) + R(38, 34, 24, 26, 5, '#4a4658') + E(50, 40, 6, 5, '#f2c14e')
+    forscherfernglas: { ort: 'dschungel', t: ['Fernglas', 'Das Fernglas', 'dem Fernglas', 'Wer hat das Fernglas geborgt?', 'Alle wollen den Ara sehen, aber das Fernglas ist weg.', 'hat es geborgt', 'Ich wollte den Ara vor allen anderen sehen.'], z: () => seil('M22 24Q30-2 50 2 70-2 78 24', '#c98a4e', 5) + R(38, 34, 24, 26, 5, '#4a4658') + E(50, 40, 6, 5, '#f2c14e')
       + [0, 1].map((i) => { const x = i ? 74 : 26; return P(`M${x - 13} 22h26l6 44h-38z`, '#7a8f4e') + R(x - 14, 14, 28, 12, 4, '#4a4658') + E(x, 72, 22, 20, '#4a4658') + E(x, 72, 15, 13.5, '#8fd0e8') + L(`M${x - 8} 70q2-6 8-7`, '#ffffff', 4) }).join('') },
   },
   welten: { zoo: ['Zoo', '#a9bf8a', '#dfe6c2', '#cbd8a6', 'zoopfote'], dschungel: ['Dschungel', '#7fa58a', '#c9dcc0', '#aecba6', 'urwaldblatt'] },

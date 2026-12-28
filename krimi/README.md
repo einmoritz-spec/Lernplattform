@@ -20,7 +20,8 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 | `js/kern.js` | Regeln, Hinweisarten und ihre Sätze. Läuft auch in Node |
 | `js/tipps.js` | rechnet und erzählt die Tipps. Läuft auch in Node und im Arbeitsblatt-Editor |
 | `js/zeichnen.js` | Pläne, Möbel, Böden und das Gesuchte (`SACHE`) |
-| `js/leute.js` | die Figuren |
+| `js/leute.js` | die feste Besetzung, 43 Figuren |
+| `js/leute-orte.js` | Figuren, die zu den Orten gehören, mit ihren Hüten, Kleidern und Tieren. Am Ende steht, wer an welchen Ort passt (`Leute.ORT`) und wer zur Reisegruppe gehört (`Leute.REISENDE`) |
 | `js/blatt.js` | Arbeitsblatt drucken, gezeichnet vom Baustein |
 | `js/app.js` | Übersicht, Spiel, Speicher (`krimi.v1`) |
 
@@ -40,6 +41,16 @@ Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buc
 
 Zwölf Fälle mit `lage: 1` stehen in der Übersicht unter „Lagebeziehungen“ und im Arbeitsblatt-Editor auf der Themenseite. Ihre Geschichten stehen in `tools/geschichten_lage.txt`, gebaut werden sie wie die leichten Fälle. „Unter“ kommt nicht bei Dingen vor, unter denen man wirklich sein kann (Tisch, Baum, Sonnenschirm), siehe `DARUNTER` in `krimi-pruefen.js`.
 
+## Figuren und Enden
+
+Wer mitspielt, gehört an den Ort: im Dschungel eine Vogelforscherin und ein Tierfotograf, im Zirkus Clown und Seiltänzerin. Bekannte Figuren dürfen überall zu Besuch sein, wo es einen Grund gibt. Die Ausrede am Ende ergibt sich aus Ort, Figur und Sache („Ich wollte den Ara als Erste sehen.“) und passt nur zu dieser einen Figur. Was die Einleitung nennt, steht auch im Plan.
+
+- Figuren, Räume und Texte stehen in `tools/geschichten*.txt`, Aufbau im Kopf von `geschichten.txt`. Die 14 von Hand gebauten Fälle stehen in `geschichten_hand.txt`.
+- Nur Texte oder Figuren geändert: `node krimi/tools/faelle_bauen.js --texte`. Die Pläne bleiben.
+- `node krimi/tools/faelle_bauen.js --raeume` nennt Fälle, in deren Plan ein Raum oder Gegenstand der Geschichte fehlt.
+- Die Ausreden der Gegenstände im Vorrat (`t`) gelten im Baustein für jede Figur. Sie dürfen deshalb weder Beruf noch Geschlecht verraten.
+- Neue Figur: Eintrag in `js/leute-orte.js` und in die Liste ihres Orts am Ende der Datei. Bestehende Figuren nicht umzeichnen oder umbenennen, die Kampagne und gespeicherte Rätsel nutzen sie.
+
 ## Weltreise
 
 Der Reiter „Weltreise“ zeigt alle Fälle, deren Ort in seiner Vorratsdatei `reise: 1, 2, …` trägt (die Zahl ist die Reihenfolge). Je Ort gibt es einen Stempel im Reisepass, farbig wird er, wenn alle Fälle dort gelöst sind. Die Geschichten stehen in `tools/geschichten_reise.txt`, gebaut werden sie wie die leichten Fälle. „Neben“ heißt hier wie sonst jede Richtung. „Nächster Fall“ bleibt in der Weltreise.
@@ -49,8 +60,8 @@ Der Reiter „Weltreise“ zeigt alle Fälle, deren Ort in seiner Vorratsdatei `
 **Regeln gegen Klischees** (Wunsch von Moritz, 28.12.2026: nicht rassistisch, nicht zu stereotyp):
 
 1. Ein bestimmter Ort von heute, nie ein ganzer Kontinent. Alltag vor Sehenswürdigkeit: Schule, Bahn, Imbiss, Park, höchstens ein Wahrzeichen.
-2. Überall reist dieselbe gemischte Gruppe (`REISENDE` in `faelle_bauen.js`). Niemand wird nach Aussehen einem Ort zugeteilt, niemand trägt Tracht.
-3. Es war immer jemand aus der Reisegruppe, nie „die Leute von dort“. Kein Fall erzählt von Armut, Gefahr oder Rückständigkeit.
+2. Überall reist dieselbe gemischte Gruppe (`Leute.REISENDE`). Dazu kommen Leute, die dort arbeiten, mit Berufen von heute: Restaurator, Métrofahrer, Roboterlehrerin. Niemand trägt Tracht, und Berufe verteilen sich nicht nach Aussehen.
+3. Es war immer jemand aus der Reisegruppe, nie „die Leute von dort“. Nur in der Antarktis, wo niemand zu Hause ist, darf es auch die Mannschaft der Station gewesen sein. Kein Fall erzählt von Armut, Gefahr oder Rückständigkeit.
 4. Gesucht wird Alltägliches, nie etwas Religiöses, Heiliges oder Geraubtes.
 5. Wörter aus der Sprache des Orts nur, wenn man sie dort wirklich benutzt (Matatu, Koshari, Onigiri). Keine erfundenen Schriftzeichen, kein nachgemachter Akzent.
 6. Aussagen über einen Ort nachschlagen. Was sich nicht belegen lässt, kommt nicht in den Text.

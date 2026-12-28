@@ -40,7 +40,9 @@ const spuren = (f) => [
   ...(f.schilder ? [`Die <b>Zahl am Raumschild</b> sagt, wie viele Figuren in dem Raum waren. ${f.der} zählt nicht mit.`] : []),
   ...f.spuren.map((h) => zeit(f, h[0] == 'zahl' || h[0] == 'kinder' ? Kern.satz(f, '', h, name) : Kern.satz(f, name(h.at(-1)), h.slice(0, -1), name)))
 ];
-const rolle = (f, p) => f.rollen && p != '?' ? `<em>${f.rollen[p] || LE[p].r}</em>` : '';
+// Beruf unter dem Namen. Mit f.rollen gehört er zum Rätsel („ein Kind“), sonst steht er nur dabei, wo Platz ist (am Handy nicht)
+const beruf = (f, p) => p != '?' && !f.nacht && LE[p].r != 'Kind' ? `<em class="beruf">${LE[p].r}</em>` : '';
+const rolle = (f, p) => f.rollen && p != '?' ? `<em>${f.rollen[p] || LE[p].r}</em>` : beruf(f, p);
 const karte = (p, f, o = {}) => { const t = o.t || 'div'; return `<${t} class="ka ${o.k || ''}" style="--f:${o.sw ? '#2b2030' : fa(p)}" ${o.at || ''}>${portrait(p, f, o)}<b class="bu">${bu(p)}</b><strong>${p == '?' ? f.der : name(p)}${rolle(f, p)}</strong><span>${p == '?' ? regel(f) : hinweisText(f, p)}</span></${t}>`; };
 const gilt = (f) => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${klein(f.der)}.`;
 // Eigene Wörter (Lagebeziehungen): was sie in diesem Fall heißen, als Satz und mit kleinen Bildern
@@ -163,7 +165,7 @@ function spiele(f) {
       fig.push(o == '?' ? ['ziel', x, y, z.fertig ? { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` } : { c: FARBE['?'] }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: kopf(o, miene(o)) }]); }
     const art = z.fertig + '|' + app(); if (grund != art) { grund = art; q('.boden').innerHTML = rahmen(Krimi.plan(f, { unter: dunkel, schatten: !app() })); }
     q('.oben').innerHTML = rahmen(Krimi.plan(LEER, { figuren: fig, extra: felder, schatten: false, schilder: false }));
-    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: `${z.an[o] && !z.fertig ? 'da' : ''}${T.leute?.includes(o) ? ' tippt' : ''}${o != '?' && !f.luege && !rolle(f, o) ? ' kurz' : ''}`, at: `data-p="${o}"`, miene: miene(o), offen: z.fertig })).join('');
+    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: `${z.an[o] && !z.fertig ? 'da' : ''}${T.leute?.includes(o) ? ' tippt' : ''}${o != '?' && !f.luege && !f.rollen ? ' kurz' : ''}`, at: `data-p="${o}"`, miene: miene(o), offen: z.fertig })).join('');
     wurzel.classList.toggle('ende', !!z.fertig); wurzel.classList.toggle('tippt', !!tipp);
     q('[data-t="zurueck"]').disabled = !vorher.length; q('[data-t="vielleicht"]').setAttribute('aria-pressed', vielleicht);
     fuelle(); sage(); zeigeTipp();
@@ -172,7 +174,7 @@ function spiele(f) {
   // Am Handy eine schmale Zeile zwischen Plan und Hinweisen. Was mehr ist als die übliche Frage, wird dunkel hinterlegt
   function sage(t) {
     if (t != null) text = t; const m = q('.melde'); m.classList.toggle('fertig', !!z.fertig); m.classList.toggle('neu', !z.fertig && text != START && !(offen && text == frage(offen)));
-    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.miene || (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') })}</div><div><strong>${f.schluss || name(f.taeter) + ' war’s!'}</strong><p>„${f.spruch}“</p><div class="danach">${f.nacht ? `<a class="weiter" href="#${f.id}-nach">So geht es weiter</a>` : folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button>${f.ohneBlatt ? '' : '<button data-t="blatt">Drucken</button>'}</div></div>` : `<p>${text}</p>`;
+    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.miene || (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') })}</div><div><strong>${f.schluss || name(f.taeter) + ' war’s!'}${f.schluss ? '' : beruf(f, f.taeter)}</strong><p>„${f.spruch}“</p><div class="danach">${f.nacht ? `<a class="weiter" href="#${f.id}-nach">So geht es weiter</a>` : folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button>${f.ohneBlatt ? '' : '<button data-t="blatt">Drucken</button>'}</div></div>` : `<p>${text}</p>`;
   }
 
   /* Auswahl: wer war hier? Am Handy immer sichtbar, am Computer erst am angetippten Feld */

@@ -17,7 +17,7 @@ const merk = new WeakMap();
 function modell(f) {
   if (merk.has(f)) return merk.get(f);
   const p = K.plan(f), n = p.n, E = [...f.personen, '?'], H = [];
-  const name = f.name || ((id) => LE()[id].n), kind = f.kind || ((id) => LE()[id].r == 'Kind');
+  const name = f.name || ((id) => LE()[id].n), kind = f.kind || ((id) => !!LE()[id].k);
   const dazu = (wer, h, t) => H.push({ nr: H.length, wer, h, t });
   for (const id of f.personen) f.hinweise[id].forEach((h, i) => dazu(id, h, f.saetze?.[id]?.[i]));
   (f.spuren || []).forEach((h, i) => GLOBAL.has(h[0]) ? dazu(null, h, f.spurSaetze?.[i]) : dazu(h.at(-1), h.slice(0, -1), f.spurSaetze?.[i]));
