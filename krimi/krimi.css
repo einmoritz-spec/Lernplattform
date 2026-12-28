@@ -96,12 +96,13 @@ body:not(.app) :is(.knoepfe [data-t=vielleicht],.akte,.titel){display:none}.ende
 .stufen .lage{flex:1.35}.stufen .lage svg{width:24px;height:24px;margin:-3px 0}.lagetext{max-width:70ch;margin:22px 0 -8px}
 .woerter{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-weight:700}.woerter span{display:flex;align-items:center;gap:8px;white-space:nowrap}.woerter svg{width:34px;height:34px;flex:none}
 .app .links .woerter{gap:4px 14px;margin:0;padding:0 14px 9px;font-size:16px}.app .links .woerter svg{width:28px;height:28px}body:not(.app) .links .woerter{display:none}#mehr .woerter{margin:4px 0 14px}
-@media(max-width:760px){.stufen{flex-wrap:wrap}.stufen .lage{flex:1 0 40%;flex-direction:row;min-height:42px;padding:3px}}
+@media(max-width:900px){.stufen{flex-wrap:wrap}.stufen button{flex:1 0 17%}.stufen .lage{flex:1 0 40%;flex-direction:row;min-height:42px;padding:3px}}
 /* Weltreise: Reisepass mit einem Stempel je Ort */
 .pass{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:760px;margin-top:28px;padding:16px 14px 12px;background:var(--papier);border:3px solid var(--ink);border-radius:14px;box-shadow:var(--sch)}
 .stempel{display:grid;justify-items:center;gap:2px;padding:4px 0;border:0;background:none;color:#5f5560;font:400 16px/1.25 Andika,sans-serif;cursor:pointer}.stempel b{font:800 19px/1.1 Grandstander,Andika,sans-serif;color:var(--ink)}
 .stempel svg{width:min(92px,100%);height:auto;fill:none;stroke:#a3949a;stroke-width:2.500;stroke-linejoin:round;stroke-linecap:round}.stempel circle:first-child{stroke-dasharray:6 6}.stempel .innen{stroke:none}
 .stempel.da svg{stroke:#a8323e;transform:rotate(-9deg)}.stempel.da:nth-child(even) svg{stroke:#2f5f96;transform:rotate(7deg)}.stempel.da circle:first-child{stroke-width:5;stroke-dasharray:none}.stempel.da .innen{stroke:inherit;stroke-width:1.500}.stempel.da g{fill:#a8323e}.stempel.da:nth-child(even) g{fill:#2f5f96}.stempel.da .luecke{fill:var(--papier)}.stempel.da [fill=none]{fill:none}
 #liste [id^=ziel-]{scroll-margin-top:96px}
+@media(max-width:350px){.stufen .lage{font-size:13px;gap:2px}.stufen .lage svg{width:18px;height:18px}}
 @media(max-width:560px){.pass{gap:2px;padding:12px 4px 8px;margin-top:22px}.stempel{font-size:14px}.stempel b{font-size:14.500px}#liste [id^=ziel-]{scroll-margin-top:130px}}
 @media print{.stufen{display:none}}
