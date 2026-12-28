@@ -9,7 +9,7 @@ const DA = {
   //
   // ---------- Deutsch ----------
   //
-  deutsch: "anlaute erzaehlen fabeln-sagen handschrift maerchen szenisches-spiel verben woerterbuch",
+  deutsch: "adjektive anlaute beschreiben bilderbuch brief comics digital-schreiben doppelkonsonant-dehnung erstleseliteratur erzaehlen erzaehlung-schreiben fabeln-sagen gedichte gespraechsregeln grossschreibung handlungs-produktionsorientiert handschrift kinderbuch kleine-wortarten kreatives-schreiben lesen-lernen lesestrategien literarisches-gespraech literarisches-lernen maerchen medien nomen pronomen realistische-kinderliteratur rechtschreibstrategien s-laute sachtexte satzarten satzgefuege satzglieder satzzeichen schreibprozess sprachvielfalt szenisches-spiel verben vorlesen vortragen woerterbuch wortfamilien zuhoeren",
   //
   // ---------- Sachunterricht ----------
   //
