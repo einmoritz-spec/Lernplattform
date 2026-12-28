@@ -87,7 +87,7 @@ const FEST = {
         { b: 'f3fund', w: 'fest_santa', t: 'Im Schnee? Schon wieder ich!', funk: 1 },
         { spur: 1, z: 3 },
         { b: 'f3fund', w: 'fest_jon', t: 'Merkwürdig. Gestern nach dem Tee habe ich hier abgeschlossen. Seitdem war niemand mehr drin.' },
-        { b: 'f3fund', frage: 'Wie ist das Paket in den Aufsichtsraum gekommen?', wahl: [['Es ist vom Schlitten gefallen', 'Durch das Dach? Da ist kein Loch. Überleg noch einmal.'], ['Jón hat es gefunden und hingelegt', 'Dann hätte er es euch doch gleich gegeben. Überleg noch einmal.'], ['Jemand von euch hat es beim Tee versteckt', 'Ja. Nur wer gestern beim Tee dabei war, kam hier hinein.', 1]] },
+        { b: 'f3fund', frage: 'Wie ist das Paket in den Aufsichtsraum gekommen?', wahl: [['Es ist vom Schlitten gefallen', 'Dann wäre ja ein Loch im Dach.'], ['Jón hat es gefunden und hingelegt', 'Dann hätte er es euch gleich gegeben.'], ['Jemand von euch hat es beim Tee versteckt', 'Ja. Nur wer gestern beim Tee dabei war, kam hier hinein.', 1]] },
         { b: 'f3weg', t: 'Niemand sagt etwas. Alle steigen wieder in den Schlitten. Und einer von ihnen war es.' }
       ],
       spur: ['anhaenger', 'Weil du auch im Schnee draußen stehst.', 'So steht es auf dem Paket aus Reykjavík. Jemand hat es dort versteckt, als es Tee gab.']

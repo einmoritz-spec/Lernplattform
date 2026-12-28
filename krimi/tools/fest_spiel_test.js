@@ -36,9 +36,9 @@ let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok
     };
     for (const f of FAELLE) {
       await szene(f.id + '-vor'); await p.waitForSelector('.fall'); if (await wo() != '#' + f.id) schlecht.push(f.id + ' falsche Adresse'); if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth)) schlecht.push(f.id + ' läuft über'); await bild(f.id);
-      const zu = p.locator('[data-beispiel-zu]'); if (await zu.count()) await zu.click();
+      const zu = p.locator('#beispiel[open] [data-b=zu]'); if (await zu.count()) await zu.click();
       if (f.jetzt && /\b(war|stand|waren)\b/.test(await p.evaluate(() => [...document.querySelectorAll('.auf,.spuren,.melde')].map((e) => e.textContent).join(' ')))) schlecht.push(f.id + ' steht nicht in der Gegenwart');
-      for (const w of [...f.personen, '?']) { await p.click(`[data-f="${f.loesung[w]}"]`); await p.click(`.wahl [data-o="${w}"]`); }
+      for (const w of [...f.personen, '?']) { if (await p.locator('.melde.fertig').count()) break; await p.click(`[data-f="${f.loesung[w]}"]`); await p.click(`.wahl [data-o="${w}"]`); }
       const e = await p.textContent('.melde.fertig'); if (/war’s|undefined/.test(e)) schlecht.push(f.id + ' Schluss: ' + e); if (await p.evaluate(() => { const m = document.querySelector('.melde').getBoundingClientRect(), w = document.querySelector('.weiter').getBoundingClientRect(); return document.body.classList.contains('app') && (m.top < 0 || w.bottom > innerHeight); })) schlecht.push(f.id + ' Schluss nicht im Bild'); await bild(f.id + '-ende');
       if (f.id == 'fest5') { await p.goto(WURZEL + '?neu#fest'); await p.waitForSelector('.nhub'); if (!/Fall 5 ist gelöst/.test(await p.textContent('.nlos'))) schlecht.push('Stand nach dem Neuladen'); await bild('fest-mitte', { fullPage: true }); await p.click('.nlos .nknopf'); } else await p.click('.melde .weiter');
       const g = await szene(f.id + '-nach'); if (f.id == 'fest10' && !{ socken: /Dicke Socken/, buch: /liest euch vor/, frei: /freier Tag/ }[GABE[art]].test(g)) schlecht.push('Schluss passt nicht zum gewählten Geschenk');
