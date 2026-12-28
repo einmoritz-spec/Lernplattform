@@ -48,7 +48,7 @@ function uebersicht() {
   app.haupt.innerHTML = `<div class="nhub fhub"><header class="nkopf">${titelbild(app.stand)}<div><em>${T.klein}</em><h1>${T.titel}</h1></div></header>
     <div class="nlos">${neu ? '' : zaehler()}<p>${text}</p>${zu ? '<a class="nknopf" href="#fest10-nach">Den Schluss ansehen</a>' : `<a class="nknopf" href="#${w}">${neu ? 'Geschichte starten' : 'Weiter'}</a>`}</div>
     ${neu ? '' : weltkarte()}
-    ${T.akte.map(([titel, l]) => `<section><h2>${offen(l[0]) ? titel : 'Noch unterwegs'}</h2><ol class="nfaelle">${l.map(briefmarke).join('')}</ol></section>`).join('')}
+    ${T.akte.map(([titel, l], i) => `<section><h2>${offen(l[0]) ? titel : `Teil ${i + 1}`}</h2><ol class="nfaelle">${l.map(briefmarke).join('')}</ol></section>`).join('')}
     ${notizbuch()}<p class="nneu">${neu ? '' : '<button data-neu>Geschichte von vorn beginnen</button>'}</p></div>`;
   const b = app.haupt.querySelector('[data-neu]'); if (b) b.onclick = () => { if (!b.dataset.sicher) { b.dataset.sicher = 1; b.textContent = 'Wirklich alles vergessen? Noch einmal tippen.'; return; } g = { geschenk: '' }; for (const q of IDS) g[q] = { vor: 0, nach: 0 }; merke(); app.loesche(); scrollTo(0, 0); uebersicht(); };
 }

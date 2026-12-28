@@ -3,7 +3,7 @@ const Leute = require('../js/leute.js'); require('../js/fest-leute.js'); require
 const T = require('../js/fest-texte.js'), F = require('../js/fest-faelle.js'), B = require('../js/fest-bilder.js'), Kern = require('../js/kern.js');
 let schlecht = 0; const pruefe = (was, l) => { if (l.length) schlecht++; console.log((l.length ? 'FEHLER ' : 'ok     ') + was + (l.length ? ' ' + l.join('; ') : '')); }, alle = Object.entries(T.faelle).flatMap(([id, t]) => ['vor', 'nach'].flatMap((k) => t[k].map((s, i) => [`${id}-${k} ${i}`, s])));
 pruefe('kein Schritt ist länger als 175 Zeichen', alle.filter(([, s]) => s.t?.length > 175).map(([w]) => w));
-pruefe('jede Figur gibt es', alle.filter(([, s]) => s.w && !(Leute.L[s.w] && T.wer[s.w])).map(([w, s]) => w + s.w));
+pruefe('jede Figur gibt es', alle.filter(([, s]) => s.w && !(Leute.L[s.w] && s.w in T.wer)).map(([w, s]) => w + s.w));
 pruefe('jede Frage hat genau eine richtige Antwort', alle.filter(([, s]) => s.frage && s.wahl && s.wahl.filter((w) => w[2]).length != 1).map(([w]) => w));
 pruefe('Notizbuch, Titel und Regel sind da', Object.entries(T.faelle).filter(([, t]) => !t.titel || !t.ein || !t.uhr || !t.fertig || !t.spruch).map(([id]) => id));
 if (F.length) {
