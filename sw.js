@@ -72,6 +72,19 @@ async function netzZuerst(e) {
   return netz;
 }
 
+/* Bilder der App (Themenbilder, Symbole, Vorschauen): sofort aus dem Speicher, sonst erscheinen sie bei jedem Seitenwechsel
+   erst nach der Rückfrage beim Server, eins nach dem anderen. Aufgefrischt wird im Hintergrund, je Bild höchstens einmal in der Stunde. */
+const BILD_ORDNER = /^grundschule\/bilder\/.+\.(svg|webp|png|jpe?g)$/i, geprueft = new Map();
+async function bildZuerst(e) {
+  const da = await ausVorrat(e.request), url = e.request.url;
+  if (!da) { geprueft.set(url, Date.now()); return netzZuerst(e); }
+  if (Date.now() - (geprueft.get(url) || 0) > 36e5) {
+    geprueft.set(url, Date.now());
+    e.waitUntil(fetch(e.request, { cache: 'no-cache' }).then((r) => (r.ok ? ablegen(e.request, r) : null)).catch(() => geprueft.delete(url)));
+  }
+  return da;
+}
+
 /* Geschützte Zeitschrifteninhalte (gemeinsam/hefte.js): Ist das Gerät freigeschaltet, kommen alle Dateien der geschützten
    Liste vom Cloudflare-Worker „lernplattform-privat“ statt aus dem öffentlichen Repo. Was schon einmal geladen wurde und laut
    Liste noch stimmt (Kopfzeile x-sha), kommt sofort aus dem Speicher. */
@@ -131,7 +144,7 @@ self.addEventListener('fetch', (e) => {
   let pfad = ''; try { pfad = decodeURIComponent(url.pathname.slice(BASIS_PFAD.length)); } catch { /* seltsame Adresse */ }
   if (/^grundschule\/(material|extern)\//.test(pfad)) { e.respondWith(hefte().then((h) => ausMaterial(req, pfad, h))); return; }
   if (pfad.startsWith('grundschule/')) {
-    e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : netzZuerst(e)));
+    e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : BILD_ORDNER.test(pfad) ? bildZuerst(e) : netzZuerst(e)));
     return;
   }
   e.respondWith(netzZuerst(e));

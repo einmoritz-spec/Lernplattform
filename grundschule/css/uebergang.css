@@ -1,0 +1,15 @@
+/* Seitenwechsel (js/uebergang.js) */
+::view-transition{pointer-events:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.17s;animation-timing-function:ease-out}
+/* das Bild der Themenkarte wächst in den Kopf der Themenseite */
+::view-transition-group(ueb-bild){animation-duration:.32s;animation-timing-function:cubic-bezier(.3,.7,.2,1);overflow:clip;border-radius:14px}
+::view-transition-old(ueb-bild),::view-transition-new(ueb-bild){height:100%;width:100%;object-fit:cover;animation-duration:.24s}
+/* Bilder, die später eintreffen, blenden ein */
+img.ueb-wartet{opacity:0!important}
+img.ueb-da{animation:ueb-da .25s ease-out}
+@keyframes ueb-da{from{opacity:0}}
+/* Linie oben, solange die alte Seite noch steht */
+body.wartet #ladeLinie{opacity:1}
+/* Antippen ist sofort zu spüren */
+@media (hover:none) and (prefers-reduced-motion:no-preference){.karte{transition:transform .14s}.karte:hover{transform:none}.karte:active{transform:scale(.98)}}
+@media print{img.ueb-wartet{opacity:1!important}}
