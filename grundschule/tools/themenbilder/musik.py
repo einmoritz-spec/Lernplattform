@@ -626,7 +626,7 @@ def vortragszeichen():
     ge = pfad("M-88 -20C-88 -92 88 -92 88 -20C88 40 70 104 0 108C-70 104 -88 40 -88 -20Z", "#000")
     z += kreis(-74, -74, 27, GELB) + kreis(74, -74, 27, GELB_D) + kreis(-74, -74, 14, "#C4561A") + kreis(74, -74, 14, "#A84512") + ge.replace("#000", GELB) + in_form(ge, pfad("M36 -100C76 -40 60 60 10 120H110V-100Z", GELB_D))
     z += pfad("M-52 26C-56 86 -30 100 0 100S56 86 52 26C30 14 -30 14 -52 26Z", "#6E1F2C") + pfad("M-32 86C-20 62 20 62 32 86C16 102 -16 102 -32 86Z", ROT_H) + pfad("M-44 24L-34 54L-22 20ZM44 24L34 54L22 20Z", "#FFFDF6") + ell(-22, 8, 32, 23, CREME) + ell(22, 8, 32, 23, SAND) + pfad("M-20 -20H20L0 6Z", "#5F3522") + linie("M-52 -34Q-38 -54 -22 -36M22 -36Q38 -54 52 -34", NACHT_D, 8) + linie("M-60 -58L-24 -52M60 -58L24 -52", "#A84512", 9) + "".join(kreis(s*(20+q*10), 8+(q % 2)*8, 2.6, "#5F3522") for s in (-1, 1) for q in range(3))
-    o += "".join(linie(f"M{X-cos(a)*208:.0f} {Y+sin(a)*208:.0f}L{X-cos(a)*(262 if i % 2 else 240):.0f} {Y+sin(a)*(262 if i % 2 else 240):.0f}", ORANGE_D, 10) for i, a in enumerate((-.16, .16, pi-.36, pi-.12, pi+.12, pi+.36))) + g(z, X, Y, .88)
+    o += "".join(linie(f"M{X-cos(a)*208:.0f} {Y+sin(a)*208:.0f}L{X-cos(a)*(262 if i % 2 else 240):.0f} {Y+sin(a)*(262 if i % 2 else 240):.0f}", ORANGE_D, 10) for i, a in enumerate((pi-.5, pi+.5, pi-.62, pi+.62))) + g(z, X, Y, .88)
     return o
 
 @bild("bach", (205, 0, 550, 540))
