@@ -4,6 +4,7 @@ import { mitSamen } from '../../core/samen.js';
 import { TRAINER } from '../../daten.js';
 import { GENERISCH } from './generisch-liste.js';
 import { auswahl } from '../gemeinsam.js';
+import { REAL_UEBUNGEN, REAL_TITEL, stufenFuer, artenFuer } from '../../schulform.js';
 
 const EXTRA = {
   prozentrechnung: () => import('./extra/prozentrechnung.js'),
@@ -92,10 +93,11 @@ export const hatGenerisch = (id) => !!GENERISCH[id];
 const einTex = (t) => (t ? `\\(${[].concat(t).join(',\\quad ')}\\)` : '');
 
 // Kurzaufgabe aus einer leichten Trainer-Aufgabe mit genau einem Schritt (ohne Bild)
-function mini(mod, tid) {
+function mini(mod, tid, real = false) {
+  const stufe = real ? stufenFuer(tid, null, true)[0] : mod.stufen[0], arten = real && mod.arten ? artenFuer(tid, mod.arten, stufe, true) : null;
   return Object.assign(() => {
     for (let i = 0; i < 12; i++) {
-      const a = mod.neueAufgabe(mod.stufen[0]);
+      const a = arten ? mod.neueAufgabe(stufe, arten[Math.floor(Math.random() * arten.length)].id) : mod.neueAufgabe(stufe);
       if (a.grafik || a.raum || a.balken) continue;
       const ctx = { antworten: {}, nr: 0, tipps: 0 };
       const s = a.naechster(ctx);
@@ -113,7 +115,41 @@ function mini(mod, tid) {
 // aufnehmen: Sonst sucht jede Klassenarbeit tausendfach vergeblich danach. Feste Samen, also überall gleich.
 const taugt = (f) => [11, 222, 3333].some((sd) => { try { return mitSamen(sd, f); } catch { return false; } });
 
+// Welche zusätzlichen Aufgaben zum Realschulgang passen: Realschulthema → [Thema, Aufgabentypen]
+const ALLE4 = ['wahrfalsch', 'fehler', 'begruenden', 'zuordnen'];
+const EXTRA_REAL = {
+  'r-natuerliche-zahlen': ['natuerliche-zahlen', ALLE4], 'r-gleichungen56': ['einfache-gleichungen', ALLE4], 'r-brueche': ['brueche', ALLE4],
+  'r-dezimalbrueche': ['dezimalbrueche', ALLE4], 'r-groessen': ['groessen', ALLE4], 'r-prozentrechnung': ['prozentrechnung', ALLE4],
+  'r-gleichungen': ['gleichungen-und-ungleichungen', ['fehler', 'zuordnen']], 'r-potenzen': ['arbeiten-mit-variablen', ALLE4],
+  'r-umfang-flaeche-volumen': ['umfang-flaeche-volumen', ALLE4], 'r-winkel': ['winkelbeziehungen', ALLE4], 'r-vierecke': ['dreiecke-und-vierecke', ALLE4],
+  'r-kreise': ['kreise', ALLE4], 'r-koerper': ['koerper', ALLE4], 'r-pythagoras': ['satzgruppe-des-pythagoras', ALLE4], 'r-trigonometrie': ['trigonometrie', ['fehler', 'begruenden', 'zuordnen']],
+  'r-zuordnungen': ['proportionalitaet', ALLE4], 'r-lineare-funktionen': ['lineare-funktionen', ALLE4], 'r-quadratisch': ['quadratische-gleichungen-und-funktionen', ALLE4],
+  'r-haeufigkeitsverteilungen': ['daten-darstellen', ALLE4], 'r-zweistufig': ['mehrstufige-zufallsversuche', ALLE4],
+};
+async function realThema(id) {
+  const bausteine = [], kurz = [], trainer = REAL_UEBUNGEN[id];
+  for (const tid of trainer) {
+    const mod = await TRAINER[tid](), text = tid.startsWith('text-');
+    for (const stufe of stufenFuer(tid, null, true)) {
+      const i = mod.stufen.indexOf(stufe);
+      bausteine.push({ id: `${id}:${tid}:${stufe}`, typ: text ? 'text' : 'rechnen', afb: text ? Math.min(3, 2 + Math.round(i / 2)) : 1 + i, generisch: true, quelle: { trainer: tid, stufe, real: true }, trainer: tid, titel: REAL_TITEL[tid] || mod.titel });
+    }
+    if (!text) { const f = mini(mod, tid, true); if (taugt(f)) kurz.push(f); }
+  }
+  if (EXTRA_REAL[id]) {
+    const [basis, typen] = EXTRA_REAL[id], x = await EXTRA[basis]();
+    const da = x.bausteine.filter((b) => typen.includes(b.typ)).map((b) => {
+      const teil = teilVon(basis, b.id);
+      return { ...b, id: `${id}:${b.id.split(':').pop()}`, teil: trainer.includes(teil) ? teil : undefined };
+    });
+    bausteine.push(...da);
+    kurz.push(...kurzAusReihen(da));
+  }
+  return { bausteine, kurz, trainer };
+}
+
 export async function generischesThema(id) {
+  if (REAL_UEBUNGEN[id]) return realThema(id);
   const bausteine = [], kurz = [], trainer = [];
   for (const tid of GENERISCH[id]) {
     let mod;

@@ -1,4 +1,5 @@
-// Lehrplan-Daten laden und durchsuchen
+// Lehrplan-Daten laden und durchsuchen (je nach Schulform, siehe schulform.js)
+import { istReal, setzeForm, REAL_THEMEN, REAL_TITEL } from './schulform.js';
 
 export const BEREICHE = [
   { id: 'zahlen', kurz: 'Zahlen', farbe: '#d97706' },
@@ -7,7 +8,7 @@ export const BEREICHE = [
   { id: 'daten', kurz: 'Daten und Zufall', mini: 'Daten', farbe: '#7c3aed' },
 ];
 
-export const JAHRGAENGE = [
+const ALLE_JAHRGAENGE = [
   { id: '5-6', titel: '5/6', klassen: [5, 6] },
   { id: '7-8', titel: '7/8', klassen: [7, 8] },
   { id: '9', titel: '9', klassen: [9] },
@@ -15,10 +16,28 @@ export const JAHRGAENGE = [
   { id: '11-12', titel: '11/12', klassen: [11, 12] },
 ];
 
+// Jahrgänge der gewählten Schulform (die Liste selbst bleibt dieselbe, ihr Inhalt wechselt)
+export const JAHRGAENGE = [...ALLE_JAHRGAENGE];
 export const jahrgangVon = (klasse) => JAHRGAENGE.find((j) => j.klassen.includes(klasse))?.id || '10';
+// Titel eines Jahrgangs, auch wenn es ihn in der gewählten Schulform nicht gibt
+export const jgTitel = (id) => ALLE_JAHRGAENGE.find((j) => j.id === id)?.titel || id;
+export const klassen = () => JAHRGAENGE.flatMap((j) => j.klassen);
+export function schulformSetzen(form) {
+  setzeForm(form);
+  JAHRGAENGE.splice(0, JAHRGAENGE.length, ...ALLE_JAHRGAENGE.filter((j) => !istReal() || j.id !== '11-12'));
+}
 
 // Welche Trainer schon fertig sind
 export const TRAINER = {
+  // eigene Übungen des Realschulgangs
+  koerper78: () => import('./trainer/koerper78/index.js'),
+  einsetzungsverfahren: () => import('./trainer/einsetzungsverfahren/index.js'),
+  'einfache-potenzfunktionen': () => import('./trainer/einfache-potenzfunktionen/index.js'),
+  normalparabeln: () => import('./trainer/normalparabeln/index.js'),
+  'einfache-sinusfunktion': () => import('./trainer/einfache-sinusfunktion/index.js'),
+  'aehnliche-dreiecke': () => import('./trainer/aehnliche-dreiecke/index.js'),
+  abweichung: () => import('./trainer/abweichung/index.js'),
+  tabellenkalkulation: () => import('./trainer/tabellenkalkulation/index.js'),
   'diagramme': () => import('./trainer/diagramme/index.js'),
   'haeufigkeiten': () => import('./trainer/haeufigkeiten/index.js'),
   'kombinatorik': () => import('./trainer/kombinatorik/index.js'),
@@ -201,17 +220,40 @@ export const TRAINER = {
   'trig-gleichungen': () => import('./trainer/trig-gleichungen/index.js'),
 };
 
-const daten = {};
+const daten = {}, real = {};
 export async function laden() {
   await Promise.all(BEREICHE.map(async (b) => {
     const r = await fetch(`data/themen/${b.id}.json`);
     daten[b.id] = await r.json();
     Object.assign(b, { titel: daten[b.id].titel });
   }));
+  realBauen();
   return daten;
 }
+// Realschulthemen: Titel der Übungen aus den Gymnasialthemen übernehmen, wenn es keinen eigenen gibt
+function realBauen() {
+  const titel = {};
+  for (const b of BEREICHE) for (const t of daten[b.id].themen) for (const m of t.module) if (m.id) titel[m.id] ??= m.titel;
+  for (const b of BEREICHE) {
+    real[b.id] = { titel: daten[b.id].titel, themen: REAL_THEMEN[b.id].map((t) => ({
+      ...t, module: t.module.map((m) => (m.startsWith('w:') ? { titel: m.slice(2), art: 'werkzeug' } : { titel: REAL_TITEL[m] || titel[m] || m, art: 'trainer', id: m })),
+    })) };
+  }
+}
 
-export const bereich = (id) => daten[id];
-export const alleThemen = () => BEREICHE.flatMap((b) => daten[b.id].themen.map((t) => ({ ...t, bereich: b.id })));
-export const thema = (id) => alleThemen().find((t) => t.id === id);
+const liste = (d) => BEREICHE.flatMap((b) => d[b.id].themen.map((t) => ({ ...t, bereich: b.id })));
+export const bereich = (id) => (istReal() ? real : daten)[id];
+export const alleThemen = () => liste(istReal() ? real : daten);
+export const andereThemen = () => liste(istReal() ? daten : real);
+const suchThema = (p) => alleThemen().find(p) || andereThemen().find(p);
+// Thema mit dieser id, auch wenn es zur anderen Schulform gehört (alte Einträge im Verlauf, geteilte Links)
+export const thema = (id) => suchThema((t) => t.id === id);
+// Thema, in dem eine Übung steht
+export const themaMit = (uebung) => suchThema((t) => t.module.some((m) => m.id === uebung));
+// Entsprechendes Thema in der gewählten Schulform (oder null)
+export function themaHier(id) {
+  const t = thema(id);
+  if (!t || istReal() === id.startsWith('r-')) return t || null;
+  return alleThemen().find((x) => (istReal() ? x.basis === id : x.id === t.basis)) || null;
+}
 export const istFertig = (m) => !!(m.id && TRAINER[m.id]);

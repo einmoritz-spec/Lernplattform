@@ -179,6 +179,14 @@ h1, h2 { letter-spacing: -.02em; }
 .klasse-wahl button { height: 40px; border-radius: 9px; font-weight: 700; }
 .klasse-wahl button:hover { background: var(--hell); }
 .klasse-wahl button.aktiv { background: var(--text); color: #fff; }
+/* Schulform: Gymnasium oder Realschule (Menü und Klassenwahl) */
+.schulform { display: flex; padding: 3px; gap: 2px; background: var(--hell); border-radius: 11px; }
+.schulform button, .klasse-wahl .schulform button, .wz-menue .schulform button { flex: 1; width: auto; height: 36px; padding: 0 10px; border-radius: 8px; font: 650 13.5px Inter, sans-serif; color: #475569; justify-content: center; text-align: center; white-space: nowrap; }
+.schulform button[aria-pressed="true"], .klasse-wahl .schulform button[aria-pressed="true"], .wz-menue .schulform button[aria-pressed="true"] { background: #fff; color: var(--text); box-shadow: 0 1px 3px rgba(15, 23, 42, .16); }
+.klasse-wahl .schulform button { padding: 0 4px; font-size: 13px; }
+.klasse-wahl .schulform { grid-column: 1 / -1; margin-top: 4px; }
+.wz-form { padding: 8px 6px 6px; border-top: 1px solid var(--linie); margin-top: 4px; }
+.wz-form > span { display: block; padding: 0 6px 6px; font-size: 12.5px; font-weight: 600; color: var(--grau); }
 
 /* Formel-Eingabe */
 .feld { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }

@@ -38,7 +38,9 @@ function katex(tex, block = false) {
   } catch { return ''; }
 }
 
-export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
+export function taschenrechner({ speicher, sichern, werkzeuge: holeWerkzeuge = () => [] }) {
+  // je nach Schulform eine andere Liste, deshalb jedes Mal frisch
+  const alleWerkzeuge = () => (typeof holeWerkzeuge === 'function' ? holeWerkzeuge() : holeWerkzeuge);
   const z = (speicher.taschenrechner ||= { verlauf: [], vars: {}, winkel: 'deg' });
   z.verlauf ||= []; z.vars ||= {}; z.winkel ||= 'deg';
 
@@ -465,20 +467,20 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     if (!aktivWz && !handy()) ein.focus({ preventScroll: true });
   };
   const wzMenueZeichnen = () => {
-    const alle = [{ id: 'rechner', text: 'Taschenrechner', ik: 'Σ' }, ...werkzeuge];
+    const alle = [{ id: 'rechner', text: 'Taschenrechner', ik: 'Σ' }, ...alleWerkzeuge()];
     wzMenue.innerHTML = alle.map((w) => `<button class="tr-wz-punkt${(aktivWz ? aktivWz.id : 'rechner') === w.id ? ' aktiv' : ''}" data-w="${w.id}"><i>${w.ik || '▦'}</i><span>${w.text}</span></button>`).join('');
   };
   titelKnopf.addEventListener('click', () => {
-    if (!werkzeuge.length) return;
+    if (!alleWerkzeuge().length) return;
     if (!wzMenue.hidden) { wzZu(); return; }
     wzMenueZeichnen(); wzMenue.hidden = false; titelKnopf.setAttribute('aria-expanded', 'true');
   });
   wzMenue.addEventListener('click', (e) => {
     const b = e.target.closest('[data-w]'); if (!b) return;
-    zeigeWz(b.dataset.w === 'rechner' ? { id: 'rechner' } : werkzeuge.find((w) => w.id === b.dataset.w));
+    zeigeWz(b.dataset.w === 'rechner' ? { id: 'rechner' } : alleWerkzeuge().find((w) => w.id === b.dataset.w));
   });
   huelle.addEventListener('pointerdown', (e) => { if (!wzMenue.hidden && !e.target.closest('#trWzMenue, #trTitel')) wzZu(); });
-  const mitWerkzeug = (id) => { const w = werkzeuge.find((x) => x.id === id); if (w) zeigeWz(w); };
+  const mitWerkzeug = (id) => { const w = alleWerkzeuge().find((x) => x.id === id); if (w) zeigeWz(w); };
 
   const oeffnen = () => {
     huelle.hidden = false;

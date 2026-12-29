@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="css/grafik.css" />
   <link rel="stylesheet" href="css/rechner.css" />
   <link rel="stylesheet" href="css/arbeit.css" />
+  <link rel="stylesheet" href="css/pruefung.css" />
   <link rel="stylesheet" href="css/nachhilfe.css" />
   <link rel="stylesheet" href="css/lernstand.css" />
   <link rel="stylesheet" href="css/loeser-neu.css" />
@@ -69,12 +70,14 @@
     <a href="#/werkzeug/grafik" data-r="grafik"><span data-icon="grafik"></span>Grafik</a>
     <a href="#/werkzeug/3d" data-r="3d"><span data-icon="raum3d"></span>3D</a>
     <a href="#/arbeit" data-r="arbeit"><span data-icon="liste"></span>Klassenarbeit</a>
+    <a href="#/pruefung" data-r="pruefung" data-nur="real" hidden><span data-icon="flagge"></span>Abschlussprüfung</a>
     <a href="#/lernstand" data-r="lernstand"><span data-icon="flagge"></span>Lernstand</a>
-    <a href="#/werkzeug/ableiten" data-r="ableiten"><span data-icon="tangent"></span>Grafisches Ableiten</a>
+    <a href="#/werkzeug/ableiten" data-r="ableiten" data-nur="gym"><span data-icon="tangent"></span>Grafisches Ableiten</a>
     <a href="#/werkzeug/wegweiser" data-r="wegweiser"><span data-icon="pfeil"></span>Wegweiser Gleichungen</a>
     <a href="../sudoku/?von=mathe"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></svg>Sudoku</a>
     <a href="../krimi/?von=mathe"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8.7 9a2 2 0 1 1 2.7 1.9q-.8.3-.8 1.1M10.6 13.6v.1"/></svg>Krimi-Rätsel</a>
     <button id="knopfRechner"><span data-icon="rechner"></span>Taschenrechner<kbd>C</kbd></button>
+    <div class="wz-form"><span>Schulform</span><div class="schulform" id="formWahl" role="group" aria-label="Schulform"></div></div>
     <button data-dunkel role="switch" aria-checked="false"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>Dunkles Design<i class="dk-schalter"></i></button>
     <div class="wz-zeile"><button data-zettel-liste><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>Notizen<b class="zt-zahl" data-zettel-zahl></b></button><button class="wz-neben" data-zettel-neu data-tip="Notiz anheften" aria-label="Notiz anheften"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg></button></div>
     <button id="knopfSichern"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>Sichern &amp; Laden</button>

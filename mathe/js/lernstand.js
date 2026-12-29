@@ -1,5 +1,5 @@
 // Lernstand: Wiederholung falscher Aufgaben und teilbare Übersicht
-import { alleThemen, BEREICHE } from './daten.js';
+import { alleThemen, andereThemen, thema, BEREICHE } from './daten.js';
 import { icon } from './ui/icons.js';
 
 const TAG = 864e5;
@@ -30,22 +30,21 @@ export function merkeAufgabe(speicher, id, stufe, ohneHilfe) {
 // Ergebnis einer Klassenarbeit: schwache Aufgaben kommen sofort in die Wiederholung
 export function merkeArbeit(speicher, erg) {
   const w = (speicher.wdh ||= {}), heute = tagNr();
-  for (const a of erg.aufgaben) {
+  // Abschlussprüfung: jede Teilaufgabe nennt ihre eigene Übung
+  const teile = erg.aufgaben.flatMap((a) => a.teile || []).filter((t) => t.ueb).map((t) => ({ trainer: t.ueb, p: t.p, max: t.max }));
+  for (const a of [...erg.aufgaben, ...teile]) {
     if (!a.trainer || !a.max || a.p / a.max >= 0.75) continue;
     const e = w[a.trainer];
     w[a.trainer] = { s: 0, f: heute, st: e?.st || a.quelle?.stufe || 'mittel', n: (e?.n || 0) + 1, d: heute, ka: 1 };
   }
 }
 
-const modulKarte = (() => {
-  let m = null;
-  return () => {
-    if (m) return m;
-    m = {};
-    for (const t of alleThemen()) for (const x of t.module) if (x.id) m[x.id] = { titel: x.titel, thema: t };
-    return m;
-  };
-})();
+// Übung → Titel und Thema, je nach Schulform. Mit alles: auch Übungen, die es nur in der anderen Schulform gibt
+const modulKarte = (alles = false) => {
+  const m = {};
+  for (const t of alles ? [...alleThemen(), ...andereThemen()] : alleThemen()) for (const x of t.module) if (x.id) m[x.id] ??= { titel: x.titel, thema: t };
+  return m;
+};
 
 export const VERFALL_TAGE = 21; // überfällige Wiederholungen verfallen nach drei Wochen
 export function faellige(speicher) {
@@ -123,7 +122,7 @@ function auswerten(d) {
     const [n, p] = d.q[id] || [0, 0];
     th(m.thema).module.push({ id, titel: m.titel, geloest: d.f[id]?.[0] || 0, quote: n ? p / n : null, n, wdh: d.w[id] || null });
   }
-  const tm = Object.fromEntries(alleThemen().map((t) => [t.id, t]));
+  const tm = Object.fromEntries([...andereThemen(), ...alleThemen()].map((t) => [t.id, t]));
   for (const a of d.a) for (const [tid, pm] of Object.entries(a[3] || {})) if (tm[tid]) th(tm[tid]).arbeiten.push(pm ? pm[0] / pm[1] : a[1] / a[2]);
   const liste = [...themen.values()].map((x) => {
     const ms = x.module.filter((m) => m.quote != null);
@@ -180,7 +179,7 @@ export function lernstandHTML(d, { geteilt = false } = {}) {
         <div class="ls-akt-achse"><span>${DATUM(d.h - 27)}</span><span>heute</span></div>
         <h2 class="ls-h2b">Klassenarbeiten</h2>
         ${arb.length ? `<div class="ls-arb">${arb.map((a) => {
-          const ts = Object.keys(a[3] || {}).map((t) => alleThemen().find((x) => x.id === t)?.titel).filter(Boolean);
+          const ts = Object.keys(a[3] || {}).map((t) => thema(t)?.titel).filter(Boolean);
           const q = a[1] / a[2];
           return `<div><span class="ls-arb-d">${DATUM(a[0])}</span><span class="ls-arb-t">${ts.join(', ') || 'Klassenarbeit'}${a[5] ? ' <small>Übung</small>' : ''}</span><span class="ls-arb-p ${ampel(q)}"><b>${pz(q)}</b><small>${String(a[1]).replace('.', ',')}/${a[2]}</small></span></div>`;
         }).join('')}</div>` : '<p class="ls-leer">Noch keine Klassenarbeit geschrieben.</p>'}

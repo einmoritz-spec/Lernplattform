@@ -1,0 +1,69 @@
+/* Abschlussprüfung (Realschule, Klasse 10) */
+.pruef { max-width: 1080px; margin: 0 auto; padding: 20px 24px 60px; }
+.pruef-kopf { margin-bottom: 18px; }
+.pruef-kopf h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
+.pruef-kopf p { margin: 4px 0 0; color: var(--grau); }
+.pruef-raster { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.pruef-spalte { display: grid; gap: 16px; min-width: 0; }
+.pruef-karte { background: #fff; border: 1px solid var(--linie); border-radius: 18px; padding: 20px; box-shadow: var(--schatten); min-width: 0; }
+.pruef-karte h2 { margin: 0 0 14px; font-size: 19px; font-weight: 750; }
+.pruef-karte h3 { margin: 18px 0 8px; font-size: 14px; font-weight: 700; color: #475569; }
+.pruef-karte.gross { display: flex; flex-direction: column; }
+.pruef-ablauf { list-style: none; margin: 0 0 18px; padding: 0; }
+.pruef-ablauf li { display: grid; grid-template-columns: 116px 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid var(--linie); font-size: 14.5px; }
+.pruef-ablauf li:first-child { border-top: 0; padding-top: 0; }
+.pruef-ablauf span { color: #475569; }
+.pruef-karte.gross > .knopf { justify-content: center; }
+.pruef-frueher { margin-top: 14px; display: grid; gap: 4px; }
+.pruef-frueher a { display: grid; grid-template-columns: 110px 1fr auto; gap: 12px; align-items: center; min-height: 36px; font-size: 13.5px; color: var(--text); text-decoration: none; }
+.pruef-frueher i { height: 7px; border-radius: 4px; background: linear-gradient(var(--blau), var(--blau)) 0 / var(--w) 100% no-repeat var(--hell); }
+.pruef-zeile { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center; width: 100%; text-align: left; padding: 12px 14px; border-radius: 12px; background: var(--hell); }
+.pruef-zeile b { font-size: 15px; }
+.pruef-zeile small { grid-column: 1; color: #475569; font-size: 13px; }
+.pruef-zeile .ic { grid-column: 2; grid-row: 1 / 3; width: 18px; height: 18px; }
+.pruef-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.pruef-chips > * { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--linie); background: #fff; color: var(--text); font: 600 14px Inter, sans-serif; text-decoration: none; }
+.pruef-chips > :hover, .pruef-zeile:hover { border-color: #94a3b8; background: #e8eef6; }
+.pruef-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 30px 0 12px; font-size: 19px; font-weight: 750; }
+.pruef-h span { font-size: 14px; font-weight: 600; color: var(--grau); }
+.pruef-koennen { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.pruef-koennen h3 { margin: 0 0 6px; display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--text); }
+.pruef-koennen h3 i { width: 10px; height: 10px; border-radius: 3px; background: var(--farbe); }
+.pruef-koennen a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 42px; padding: 6px 8px; margin: 0 -8px; border-radius: 9px; color: var(--text); text-decoration: none; font-size: 14.5px; }
+.pruef-koennen a:hover { background: var(--hell); }
+.pruef-koennen em { flex: none; display: flex; gap: 4px; }
+.pruef-koennen em i { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid #94a3b8; }
+.pruef-koennen em i.an { background: var(--blau); border-color: var(--blau); }
+.pruef-koennen em.da .ic { width: 20px; height: 20px; color: var(--gruen); }
+.pruef-quelle { margin: 10px 0 0; font-size: 13px; color: var(--grau); max-width: 70ch; }
+.pruef-start { max-width: 720px; }
+.pruef-teil { display: grid; grid-template-columns: 1fr auto auto; gap: 2px 18px; padding: 12px 0; border-bottom: 1px solid var(--linie); }
+.pruef-teil b { font-size: 16px; }
+.pruef-teil span { grid-column: 1; grid-row: 2; color: #475569; font-size: 14px; }
+.pruef-teil em { font-style: normal; font-weight: 650; font-variant-numeric: tabular-nums; }
+/* Wahlaufgabe in der Prüfung */
+.arb-wahl { background: #fff; border: 1px solid var(--linie); border-radius: 18px; padding: 18px 20px; box-shadow: var(--schatten); }
+.arb-wahl h2 { margin: 0; font-size: 18px; }
+.arb-wahl p { margin: 4px 0 12px; color: #475569; }
+.arb-wahl > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.arb-wahl button { min-height: 44px; padding: 0 16px; border-radius: 11px; border: 1.5px solid var(--linie); background: #fff; font: 650 14.5px Inter, sans-serif; color: var(--text); }
+.arb-wahl button[aria-checked="true"] { border-color: var(--blau); background: #eff6ff; color: #1d4ed8; }
+.arb-profil small { white-space: nowrap; }
+.arb-aufgabe[hidden] { display: none; }
+.arb-sz a.nicht { opacity: .5; }
+/* Tabellen in Aufgaben (Tabellenkalkulation, Wertetabellen) */
+.arb-frage > span { min-width: 0; }
+.tk-huelle { max-width: 100%;  display: block; overflow-x: auto; margin: 10px 0; }
+table.tk { border-collapse: collapse; font-size: 14.5px; font-variant-numeric: tabular-nums; background: #fff; color: #0f172a; }
+table.tk th, table.tk td { border: 1px solid #cbd5e1; padding: 6px 10px; min-width: 46px; text-align: center; }
+table.tk th { background: #f1f5f9; font-weight: 650; color: #475569; }
+table.tk .tk-ziel { background: #dbeafe; box-shadow: inset 0 0 0 2px #2563eb; }
+.dr-abschnitt { margin: 26px 0 0; font-size: 16px; }
+@media print { .dr-abschnitt.neu { break-before: page; } }
+@media (max-width: 760px) {
+  .pruef { padding: 14px 14px 48px; }
+  .pruef-kopf h1 { font-size: 26px; }
+  .pruef-raster, .pruef-koennen, .pruef-spalte { grid-template-columns: minmax(0, 1fr); }
+  .pruef-karte { padding: 16px; }
+  .pruef-ablauf li { grid-template-columns: 100px 1fr; }
+}
