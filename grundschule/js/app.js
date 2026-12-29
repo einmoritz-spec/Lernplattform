@@ -68,7 +68,11 @@ const Z = {
   merk: [...new Set(ls.get("merk", []).map(neuKey))],
   zuletzt: [...new Set(ls.get("zuletzt", []).map(neuKey))],
   leisteZu: ls.get("leisteZu", false),
-  index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
+  /* Themen: ohne die abgeschalteten späteren Fächer (Musik, Kunst …), so fehlen sie in jeder Liste */
+  alleThemen: [], _i: null, _a: "",
+  get index() { const a = Faecher.aus().filter(f => FAECHER[f].spaeter).join(); if (!this._i || a !== this._a) { this._a = a; const weg = a.split(","); this._i = a ? this.alleThemen.filter(t => !weg.includes(t.fach)) : this.alleThemen; } return this._i; },
+  set index(v) { this.alleThemen = v; this._i = null; },
+  lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); zaehler(); };
 /* ---------- Bundesländer & Lehrpläne (Einstellungen): Abgeschaltetes verschwindet überall ----------
@@ -94,7 +98,8 @@ const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k)
 
 let blattVorher = -1;
 function zaehler() {
-  $("#merkZahl").textContent = Z.merk.length || "";
+  const merkDa = Z.merk.filter(k => { const f = k.replace(/^(st|bl):(ab:)?/, "").split("/")[0]; return !FAECHER[f]?.spaeter || fachAn(f); }).length;   // Gemerktes aus abgeschalteten Fächern bleibt gespeichert, zählt aber nicht
+  $("#merkZahl").textContent = merkDa || "";
   const nb = window.ABSpeicher ? ABSpeicher.anzahl() : 0;
   $("#blattZahl").textContent = nb || "";
   // aktuelles Blatt mit Aufgaben: sichtbar in der Kopfzeile
@@ -105,7 +110,7 @@ function zaehler() {
     if (blattVorher >= 0 && nb > blattVorher) { chip.classList.remove("neu"); void chip.offsetWidth; chip.classList.add("neu"); }
     blattVorher = nb;
   }
-  $("#menuePunkt").hidden = !(Z.merk.length || nb);
+  $("#menuePunkt").hidden = !(merkDa || nb);
 }
 
 /* ---------- Laden ---------- */
@@ -131,7 +136,7 @@ async function holeRest() {
       Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel.split(" | ").pop(), kurz: b.titel.split(" | ")[0], k, plan,
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ").replace(/\*/g, "") };
   }
-  for (const t of Z.index) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
+  for (const t of Z.alleThemen) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
   Z.lit = lit;
   /* Eigene Literatur liegt nur im geschützten Repo: Liste und PDFs gibt es erst mit Code */
   if (frei) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
@@ -284,7 +289,7 @@ function buchChips(t) {
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
 /* Illustration des Themas (js/themenbilder.js), am Handy der quadratische Ausschnitt; ohne Illustration das alte Bild */
 const illuBild = (il, faul) => `<picture><source media="(max-width:700px)" srcset="${esc(il.q)}"><img src="${esc(il.src)}" alt=""${faul ? ' loading="lazy"' : ""}></picture>`;
-const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : ""}</div>`; };
+const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : FAECHER[t.fach]?.spaeter ? `<img class="ksymbol" src="bilder/symbol-${t.fach}.svg" alt="" loading="lazy">` : ""}</div>`; };
 function karte(t) {
   const gemerkt = Z.merk.includes(themaKey(t));
   return `<a class="karte" href="#/thema/${t.fach}/${t.id}" style="--akzent:var(--${t.fach});--akzent-hell:var(--${t.fach}-hell)">
@@ -432,7 +437,7 @@ async function zeigeThema(fach, id) {
   const gemerkt = Z.merk.includes(key), il = window.Themenbild?.von({ fach, id });
   haupt().innerHTML = `
     <div class="thema-kopf${il ? " mit-bild" : ""}" id="themaKopf">
-      ${il ? `<div class="tbild il"><img src="${esc(il.src)}" alt=""></div>` : `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>`}
+      ${il ? `<div class="tbild il"><img src="${esc(il.src)}" alt=""></div>` : t.bild || !FAECHER[t.fach]?.spaeter ? `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>` : ""}
       <div class="tn-text"><h1>${esc(t.titel)}</h1>
         <div class="meta">${klChips(t.klassen)}<span class="kurz">${esc(t.kurz)}</span>${buchChips(t)}</div>
       <div class="aktionen">
@@ -1727,7 +1732,7 @@ const lpJahr = p => p.fassung || (String(p.stand || p.titel || "").match(/\b(?:1
 function lpKarte(l) {
   const plaene = Z.lp[l] || {}, nachFach = {};
   for (const k of Object.keys(plaene)) (nachFach[k.split("~")[0]] ||= []).push(k);
-  const reihe = [...Object.keys(FAECHER).filter(f => nachFach[f]), ...Object.keys(nachFach).filter(f => !FAECHER[f])];
+  const reihe = [...Object.keys(FAECHER).filter(f => nachFach[f] && (!FAECHER[f].spaeter || fachAn(f))), ...Object.keys(nachFach).filter(f => !FAECHER[f])];
   const an = landAn(l), rahmen = !!RAHMEN[l], letztes = !rahmen && an && laenderAn().length === 1;
   const fName = f => FAECHER[f] ? (l === "th" && FAECHER[f].nameTh) || (l === "lsa" && FAECHER[f].nameLsa) || FAECHER[f].name : f;
   const zeilen = reihe.map(f => {
@@ -1784,10 +1789,9 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("change", e => {
   const c = e.target.closest?.("[data-fachan]"); if (!c) return;
-  const f = c.dataset.fachan, aus = faecherAus().filter(x => x !== f && FAECHER[x]);
-  if (!c.checked) aus.push(f);
+  const f = c.dataset.fachan;
   const sy = $("#faecherInhalt").scrollTop;
-  ls.set("faecherAus", aus); route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
+  Faecher.setze(f, c.checked); zaehler(); route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
 });
 document.addEventListener("change", e => {
   const c = e.target.closest?.("[data-halbjahr]"); if (c) ls.set("halbjahr", c.checked);

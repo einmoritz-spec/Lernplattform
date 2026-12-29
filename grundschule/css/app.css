@@ -122,6 +122,7 @@ kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;b
 .karte .kbild img{max-height:112px;max-width:88%;object-fit:contain}
 /* Illustration (js/themenbilder.js): randlos, beim Überfahren kommt sie einen Hauch näher */
 .il picture{display:contents}
+.karte .kbild img.ksymbol{width:72px;opacity:.55}
 .karte .kbild.il img,.thema-kopf .tbild.il img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 .karte .kbild.il img{transition:transform .5s cubic-bezier(.2,.7,.3,1)}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){.karte:hover .kbild.il img{transform:scale(1.045)}}

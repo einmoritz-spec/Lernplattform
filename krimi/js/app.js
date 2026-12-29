@@ -31,19 +31,18 @@ function portrait(p, f, o = {}) {
   const w = welt(f), id = 'm' + (++nr), h = o.hoch || 124;
   const bild = p == '?' ? (o.offen ? `<g transform="translate(29 ${h / 2 - 46}) scale(.92)">${Krimi.sache(f.ding)}</g>` : `<g transform="translate(4 ${h - 116})">${TUCH}</g>`)
     : `<g transform="translate(80 ${h - (LE[p].k || LE[p].tier ? 56 : 53)}) scale(1.06)">${Leute.kopf(p, o.miene)}</g>`;
-  return `<svg class="po" preserveAspectRatio="xMidYM${o.kopf ? 'in' : 'ax'} slice" viewBox="0 0 150 ${h}" aria-hidden="true"><defs><pattern id="${id}" width="20" height="20" patternUnits="userSpaceOnUse">${MUSTER[w.muster](o.sw ? '#e6e6e6' : w.kachel2)}</pattern></defs><rect width="150" height="150" fill="${o.sw ? '#fff' : w.kachel}"/><rect width="150" height="150" fill="url(#${id})"/>${o.kopf ? `<g transform="translate(0 ${h}) scale(1 -1)">${bild}</g>` : bild}</svg>`;
+  return `<svg class="po" preserveAspectRatio="xMidYMax slice" viewBox="0 0 150 ${h}" aria-hidden="true"><defs><pattern id="${id}" width="20" height="20" patternUnits="userSpaceOnUse">${MUSTER[w.muster](o.sw ? '#e6e6e6' : w.kachel2)}</pattern></defs><rect width="150" height="150" fill="${o.sw ? '#fff' : w.kachel}"/><rect width="150" height="150" fill="url(#${id})"/>${bild}</svg>`;
 }
 // les: welche der beiden Lesarten gerade gilt (kern.js, lesarten), ohne Angabe ist es noch offen
 const lesart = (f, les) => les == null ? null : Kern.lesarten(f)?.L[les], NASS = '<i class="nass" role="img" aria-label="nicht zu lesen"></i>';
 const hinweis = (f, p, les) => (lesart(f, les)?.hinweise || f.hinweise)[p].map((h, i) => {
   const w = f.wisch?.wer == p && f.wisch.nr == i && f.wisch, t = zeit(f, f.luege || f.ich ? Kern.satz(f, 'Ich', w && les == null ? w.hinweis[0] : h, name).replace(/^Ich und (\S+)/, '$1 und ich') : Kern.satz(f, name(p), h, name));
   if (w) return t.replace(w.wort[les ?? 0], les == null ? `<span class="ganz">${NASS}${w.ende}</span>` : `<mark>${w.wort[les]}</mark>`);
-  return lesart(f, les)?.kopf == p && h + '' != f.hinweise[p][i] + '' ? t.replace(/<b>(.*?)<\/b>/, '<b><mark>$1</mark></b>') : t;
+  return t;
 });
 const hinweisText = (f, p, les) => f.luege || f.ich ? `„${hinweis(f, p, les).join(' ')}“` : hinweis(f, p, les).join(' ');
-// Knopf an der Karte: verwischtes Wort austauschen, Figur auf den Kopf stellen
-const wender = (f, p, o) => { const w = f.wisch?.wer == p, u = f.kopfueber?.leute.includes(p); if (!w && !u || o.fest) return ''; const t = w ? 'Wort tauschen' : lesart(f, o.les)?.kopf == p ? 'Zurück' : 'Umdrehen'; return `<button class="wende" data-les="${p}" aria-label="${name(p)}: ${t}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${w ? 'M4 8h15l-4-4M20 16H5l4 4' : 'M8 20V4L4 8M16 4v16l4-4'}" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${t}</span></button>`; };
-const aufBild = (f, p) => { const b = f.daneben?.bilder?.find(([q]) => q == p); return b ? ` <i class="foto">Eigenes Paket: ${f.raeume[b[1]].name}</i>` : ''; };
+// Knopf an der Karte: verwischtes Wort austauschen
+const wender = (f, p, o) => { if (f.wisch?.wer != p || o.fest) return ''; const t = 'Wort tauschen'; return `<button class="wende" data-les="${p}" aria-label="${name(p)}: ${t}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${t}</span></button>`; };
 const regel = (f) => f.rest || `Wer <b>allein</b> mit ${f.dem} in einem Raum ${f.jetzt ? 'ist' : 'war'}, ${f.tat}.`;
 const spuren = (f) => [
   ...(f.luege ? ['<b>Genau eine Aussage ist geflunkert.</b> Sie kommt von der Figur, die du suchst. Alle anderen sagen die Wahrheit.'] : []),
@@ -54,8 +53,8 @@ const spuren = (f) => [
 // Beruf unter dem Namen. Mit f.rollen gehört er zum Rätsel („ein Kind“), sonst steht er nur dabei, wo Platz ist (am Handy nicht)
 const beruf = (f, p) => p != '?' && !f.nacht && LE[p].r != 'Kind' ? `<em class="beruf">${LE[p].r}</em>` : '';
 const rolle = (f, p) => f.rollen && p != '?' ? `<em>${f.rollen[p] || LE[p].r}</em>` : beruf(f, p);
-const karte = (p, f, o = {}) => { const t = o.t || 'div'; return `<${t} class="ka ${o.k || ''}" style="--f:${o.sw ? '#2b2030' : fa(p)}" ${o.at || ''}>${portrait(p, f, o)}<b class="bu">${bu(p)}</b><strong>${p == '?' ? f.der : name(p)}${rolle(f, p)}</strong><span>${p == '?' ? regel(f) : hinweisText(f, p, o.les) + aufBild(f, p)}</span>${p == '?' ? '' : wender(f, p, o)}</${t}>`; };
-const gilt = (f) => f.fahrplan ? 'Jeder fährt woandershin und zu einer anderen Zeit.' : `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${klein(f.der)}.`;
+const karte = (p, f, o = {}) => { const t = o.t || 'div'; return `<${t} class="ka ${o.k || ''}" style="--f:${o.sw ? '#2b2030' : fa(p)}" ${o.at || ''}>${portrait(p, f, o)}<b class="bu">${bu(p)}</b><strong>${p == '?' ? f.der : name(p)}${rolle(f, p)}</strong><span>${p == '?' ? regel(f) : hinweisText(f, p, o.les)}</span>${p == '?' ? '' : wender(f, p, o)}</${t}>`; };
+const gilt = (f) => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${klein(f.der)}.`;
 // Eigene Wörter (Lagebeziehungen): was sie in diesem Fall heißen, als Satz und mit kleinen Bildern
 const wortsatz = (f) => f.woerter ? ' ' + Kern.erklaere(f, f.personen.flatMap((p) => f.hinweise[p].map((h) => h[0]))) : '';
 const woerter = (f) => { if (!f.woerter) return ''; const da = new Set(f.personen.flatMap((p) => f.hinweise[p].map((h) => h[0]))); return `<div class="woerter">${['neben', 'linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen'].filter((k) => da.has(k)).map((k) => `<span><svg viewBox="0 0 60 60" aria-hidden="true">${Kern.zeichen(k, { seite: f.woerter.neben == 'seite' })}</svg>${Kern.wort(f, k) || k}</span>`).join('')}</div>`; };
@@ -140,7 +139,6 @@ const ZEICHEN = {
   zurueck: strich('M8 4L4 8.500l4 4.500M4.500 8.500H14a5.500 5.500 0 0 1 0 11H8'), tipp: strich('M9 18h6M10 21.500h4M8.500 14.500a6.500 6.500 0 1 1 7 0c-.7.6-1 1.500-1 3.500h-5c0-2-.3-2.900-1-3.500z'),
   pruefen: strich('M4 12.500l5.500 5.500L20 6.500'), mehr: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="12" r="2.400"/><circle cx="12" cy="12" r="2.400"/><circle cx="19" cy="12" r="2.400"/></g></svg>',
   blatt: strich('M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z'), neu: strich('M20 12a8 8 0 1 1-2.500-5.800M20 3v5h-5'), zeig: strich('M2 12s3.500-6.500 10-6.500S22 12 22 12s-3.500 6.500-10 6.500S2 12 2 12zM12 9.200a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600z'),
-  beispiel: strich('M12 3a4 4 0 0 1 4 4v10a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4zM8 9h8M8 15h8'),
   lesen: strich('M8 6h12M8 12h12M8 18h12M3.500 6v.01M3.500 12v.01M3.500 18v.01'), regeln: strich('M9 9a3 3 0 1 1 4.500 2.600c-1 .6-1.500 1.200-1.500 2.400M12 17.800v.2M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19z')
 };
 let grundton = '#ecdcb6';
@@ -152,20 +150,20 @@ let nachLesen = null, nachMale = null;   // zeichnet das offene Spiel neu, wenn 
 APP.addEventListener('change', () => nachMale?.());
 
 function spiele(f) {
-  const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = f.fahrplan ? [...f.personen] : [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
+  const n = f.karte.length, w = welt(f), p = Kern.plan(f), P = [...f.personen, '?'], L = Object.fromEntries(P.map((q) => [q, f.loesung[q] + ''])), ding = (k) => p.ding[k] ? Krimi.M[p.ding[k].name].n : '', zu = (k) => p.ding[k] && !p.ding[k].frei ? ding(k) : '';
   const um = typeof FestBilder != 'undefined' && FestBilder?.um?.(f.id), R = { links: 0, oben: 0, rechts: 0, unten: 0, ...um }, LES = Kern.lesarten(f), PLATZ = f.tafel && Krimi.tafelPlatz(f, n > 7 ? 1.36 : n > 5 ? 1.16 : 1);   // Rand um den Plan, Lesarten, Stellen der Raumschilder
-  const folgt = danach(f), z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = f.fahrplan ? 'Tippe auf ein Feld: Wer fährt dann dorthin?' : zeit(f, 'Tippe auf ein Feld: Wer war dort?'), WER = f.fahrplan ? 'Wer fährt?' : zeit(f, 'Wer war hier?');
+  const folgt = danach(f), z = stand[f.id] ||= { an: {}, x: [], v: {}, fertig: 0 }, extra = spuren(f), START = zeit(f, 'Tippe auf ein Feld: Wer war dort?'), WER = zeit(f, 'Wer war hier?');
   const kannTipps = typeof Tipps != 'undefined';
   let offen = null, vielleicht = false, text = START, falsch = [], tipp = null, grund = null;
   const vorher = [];   // für „Rückgängig“
   document.title = f.titel + ' – Krimi-Rätsel'; faerbe(w.grund);
   const knopf = (t, wort, k = '') => `<button data-t="${t}" class="${k}">${ZEICHEN[t]}<span>${wort}</span></button>`;
   $('#haupt').innerHTML = `<div class="fall${n < 5 ? ' vier' : n > 6 ? ' gross' : ''}" style="--v:${((n * 100 + 24 + R.links + R.rechts) / (n * 100 + 44 + R.oben + R.unten)).toFixed(4)}"><header><h1>${f.titel}</h1><p>${f.ein} ${gilt(f)}</p>${woerter(f)}</header>
-    <div class="links"><p class="akte">${f.ein} ${gilt(f)}</p>${woerter(f)}${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder || f.kniff ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}${daneben(f)}<div class="auf"></div></div>
+    <div class="links"><p class="akte">${f.ein} ${gilt(f)}</p>${woerter(f)}${extra.length ? `<div class="spuren"><strong>${f.luege || f.schilder || f.kniff ? 'Hier gilt außerdem' : 'Außerdem weißt du'}</strong><ul>${extra.map((t) => `<li>${t}</li>`).join('')}</ul></div>` : ''}<div class="auf"></div></div>
     <div class="sp"><div class="melde" aria-live="polite"></div><section class="tipp" aria-label="Tipp" aria-live="polite" hidden></section><div class="feldbox"><div class="plan"><div class="boden"></div><div class="oben"></div></div><div class="wahl" role="group"></div></div>
       <div class="knoepfe" role="toolbar" aria-label="Werkzeuge">${knopf('vielleicht', 'Vielleicht')}${knopf('zurueck', 'Rückgängig')}${kannTipps ? knopf('tipp', 'Tipp') : ''}${knopf('pruefen', 'Prüfen', 'haupt')}${knopf('mehr', 'Mehr')}</div></div></div>`;
   const wurzel = $('.fall'), wer = (k) => P.find((q) => z.an[q] == k), q = (s) => $(s, wurzel), wahl = q('.wahl'), app = () => document.body.classList.contains('app');
-  const kopf = (o, m) => { const g = `<g transform="translate(0 6) scale(.68)">${Leute.kopf(o, m)}</g>`; return lesart(f, z.les)?.kopf == o ? `<g transform="scale(1 -1)">${g}</g>` : g; }, buch = (o) => `<b style="color:${fa(o)}">${bu(o)}</b>`;
+  const kopf = (o, m) => { const g = `<g transform="translate(0 6) scale(.68)">${Leute.kopf(o, m)}</g>`; return g; }, buch = (o) => `<b style="color:${fa(o)}">${bu(o)}</b>`;
   const LEER = { ...f, karte: f.karte.map((r) => '.'.repeat(r.length)), dinge: [], tueren: [], fenster: [] }, rahmen = (s) => s.replace(/viewBox="[^"]*"/, `viewBox="${-12 - R.links} ${-24 - R.oben} ${n * 100 + 24 + R.links + R.rechts} ${n * 100 + 44 + R.oben + R.unten}"`);
   const merke = () => { vorher.push(JSON.stringify([z.an, z.x, z.v])); if (vorher.length > 200) vorher.shift(); };
 
@@ -175,7 +173,7 @@ function spiele(f) {
     let felder = '', dunkel = ''; const fig = [], miene = (o) => z.fertig ? (o == f.taeter && f.miene ? f.miene : o == f.taeter ? (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') : 'froh') : '', T = tipp && tipp.t.stufen[tipp.i] || {};
     for (const k in p.raum) {
       const [x, y] = k.split(',').map(Number), s = wer(k), block = zu(k);
-      if (z.fertig) { if (!f.fahrplan && p.raum[k] != p.raum[L['?']]) dunkel += `<rect x="${x * 100}" y="${y * 100}" width="100.500" height="100.500" fill="#1a0f22" opacity=".58"/>`; continue; }
+      if (z.fertig) { if (p.raum[k] != p.raum[L['?']]) dunkel += `<rect x="${x * 100}" y="${y * 100}" width="100.500" height="100.500" fill="#1a0f22" opacity=".58"/>`; continue; }
       if (T.raeume?.includes(p.raum[k]) || T.linien?.some((l) => l == 'r' + y || l == 's' + x)) felder += `<rect class="spot" x="${x * 100}" y="${y * 100}" width="100" height="100"/>`;
       if (T.felder?.includes(k)) felder += `<rect class="spotfeld"${T.wer ? ` style="stroke:${fa(T.wer)}"` : ''} x="${x * 100 + 7}" y="${y * 100 + 7}" width="86" height="86" rx="10"/>`;
       if (!block && !s) { if (T.weg?.includes(k)) felder += kreuz(k, 1, 'gross'); else if (z.x.includes(k)) felder += kreuz(k, .62); else if (z.v[k]) felder += [...z.v[k]].map((b, j, a) => { const sp = a.length > 4 ? 3 : 2, g = a.length > 4 ? 30 : 38; return `<text class="vl" x="${x * 100 + (j % sp + .5) * 100 / sp}" y="${y * 100 + 40 + Math.floor(j / sp) * (g + 2)}" font-size="${g}" fill="${FARBE[b]}">${b == '?' ? '?' : b.toLowerCase()}</text>`; }).join('');
@@ -183,14 +181,12 @@ function spiele(f) {
       if (s && falsch.includes(s)) felder += `<circle class="irrt" cx="${x * 100 + 50}" cy="${y * 100 + 48}" r="45"/>`;
       felder += `<rect class="feld${block ? ' zu' : ''}${offen == k ? ' offen' : ''}" ${block ? '' : 'tabindex="0" role="button"'} data-f="${k}" aria-label="Reihe ${y + 1}, Spalte ${x + 1}, ${f.raeume[p.raum[k]].name}${ding(k) ? ', ' + ding(k) : ''}${s ? ', ' + bu(s) : z.x.includes(k) ? ', niemand' : z.v[k] ? ', vielleicht ' + [...z.v[k]].join(' ') : ''}" x="${x * 100 + 5}" y="${y * 100 + 5}" width="90" height="90" rx="8"/>`;
     }
-    if (f.fahrplan) f.fahrplan.zeichen.forEach((r, y) => [...r].forEach((c, x) => { if (c != '.' && !z.fertig) felder += `<rect class="feld zu" data-z="${c}" x="${x * 100 + 5}" y="${y * 100 + 5}" width="90" height="90" rx="8"/>`; }));
-    if (f.fahrplan && z.fertig) felder += `<rect class="leer" x="${f.loesung['?'][0] * 100 + 9}" y="${f.loesung['?'][1] * 100 + 9}" width="82" height="82" rx="12"/>`;
     if (PLATZ && !z.fertig) for (const r in PLATZ) if (f.personen.filter((o) => z.an[o] && p.raum[z.an[o]] == r).length == f.schilder[r]) { const g = n > 7 ? 1.36 : n > 5 ? 1.16 : 1, x = PLATZ[r][0] + ((f.raeume[r].name.length * 12.6 + 62) / 2 - 19) * g, y = PLATZ[r][1]; felder += `<g class="stimmt" transform="translate(${x} ${y}) scale(${g})"><circle r="19"/><text y="9">${f.schilder[r]}</text></g>`; }
     for (const o of P) if (z.an[o]) { const [x, y] = z.an[o].split(',').map(Number);
       fig.push(o == '?' ? ['ziel', x, y, z.fertig ? { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(f.ding)}</g>` } : { c: FARBE['?'] }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: kopf(o, miene(o)) }]); }
     const art = z.fertig + '|' + app() + '|' + Krimi.bilder.stil; if (grund != art) { grund = art; q('.boden').innerHTML = rahmen(Krimi.plan(f, { unter: dunkel, schatten: !app(), ...(um ? { um } : {}) })); }
     q('.oben').innerHTML = rahmen(Krimi.plan(LEER, { figuren: fig, extra: felder, schatten: false, schilder: false }));
-    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: `${z.an[o] && !z.fertig ? 'da' : ''}${T.leute?.includes(o) ? ' tippt' : ''}${o != '?' && !f.luege && !f.rollen ? ' kurz' : ''}${wender(f, o, z) ? ' les' : ''}`, at: `data-p="${o}"`, les: z.les, fest: z.fest || z.fertig, kopf: lesart(f, z.les)?.kopf == o, miene: miene(o), offen: z.fertig })).join('');
+    q('.auf').innerHTML = P.map((o) => karte(o, f, { k: `${z.an[o] && !z.fertig ? 'da' : ''}${T.leute?.includes(o) ? ' tippt' : ''}${o != '?' && !f.luege && !f.rollen ? ' kurz' : ''}${wender(f, o, z) ? ' les' : ''}`, at: `data-p="${o}"`, les: z.les, fest: z.fest || z.fertig, miene: miene(o), offen: z.fertig })).join('');
     wurzel.classList.toggle('ende', !!z.fertig); wurzel.classList.toggle('tippt', !!tipp);
     q('[data-t="zurueck"]').disabled = !vorher.length; q('[data-t="vielleicht"]').setAttribute('aria-pressed', vielleicht);
     fuelle(); sage(); zeigeTipp();
@@ -199,7 +195,7 @@ function spiele(f) {
   // Am Handy eine schmale Zeile zwischen Plan und Hinweisen. Was mehr ist als die übliche Frage, wird dunkel hinterlegt
   function sage(t) {
     if (t != null) text = t; const m = q('.melde'); m.classList.toggle('fertig', !!z.fertig); m.classList.toggle('neu', !z.fertig && text != START && !(offen && text == frage(offen)));
-    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.miene || (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') })}</div><div><strong>${f.schluss || name(f.taeter) + ' war’s!'}${f.schluss ? '' : beruf(f, f.taeter)}</strong>${f.fahrplan ? `<p class="ende1">${f.fahrplan.ende}</p>` : ''}<p>„${f.spruch}“</p><div class="danach">${f.nacht ? `<a class="weiter" href="#${f.id}-nach">So geht es weiter</a>` : folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button>${f.ohneBlatt ? '' : '<button data-t="blatt">Drucken</button>'}</div></div>` : `<p>${text}</p>`;
+    m.innerHTML = z.fertig ? `<div class="wer">${portrait(f.taeter, f, { miene: f.miene || (f.ding == 'kuchen' ? 'ertappt' : 'ertappt0') })}</div><div><strong>${f.schluss || name(f.taeter) + ' war’s!'}${f.schluss ? '' : beruf(f, f.taeter)}</strong><p>„${f.spruch}“</p><div class="danach">${f.nacht ? `<a class="weiter" href="#${f.id}-nach">So geht es weiter</a>` : folgt ? `<a class="weiter" href="#${folgt.id}">Nächster Fall</a>` : ''}<button data-t="neu">Noch einmal</button>${f.ohneBlatt ? '' : '<button data-t="blatt">Drucken</button>'}</div></div>` : `<p>${text}</p>`;
   }
 
   /* Auswahl: wer war hier? Am Handy immer sichtbar, am Computer erst am angetippten Feld */
@@ -211,7 +207,7 @@ function spiele(f) {
       ${hinweis ? `<p class="nein" role="alert">${hinweis}</p>` : ''}<div class="unten"><label><input type="checkbox" data-v${vielleicht ? ' checked' : ''}> Vielleicht</label>${leer ? '' : '<button data-o="leer">Leeren</button>'}</div>`;
     if (hinweis && app()) sage(hinweis);
   }
-  const stelle = (k) => f.raeume[p.raum[k]].name + (f.fahrplan ? ', ' + f.fahrplan.zeiten[k.split(',')[0]] : ding(k) ? ', ' + ding(k) : ''), ort = (k) => `<span class="wo">${stelle(k)}:</span> `;
+  const stelle = (k) => f.raeume[p.raum[k]].name + (ding(k) ? ', ' + ding(k) : ''), ort = (k) => `<span class="wo">${stelle(k)}:</span> `;
   const frage = (k) => { const s = wer(k); return ort(k) + (vielleicht ? 'Wer könnte hier sein?' : s ? `Tippe auf ${buch(s)}, um das Feld zu leeren.` : WER); };
   function oeffne(k) {
     offen = k; tipp = null; falsch = []; if (!app()) vielleicht = !!z.v[k]; male();
@@ -250,7 +246,7 @@ function spiele(f) {
   }
   function tippe(t) {
     if (t == 'hin') tipp.i++; if (t == 'her') tipp.i--;
-    if (t == 'tu') { const { setzt, nimm, lesart: les } = tipp.t; tipp = null; if (les != null) { z.les = les; z.fest = 1; text = f.wisch ? 'Das Wort ist geklärt.' : 'Jetzt ist klar, wer kopfüber hing.'; sichere(); } if (setzt || nimm) { merke(); if (setzt) { delete z.an[setzt.figur]; setze(setzt.figur, setzt.feld); } else { delete z.an[nimm]; falsch = []; } sichere(); } }
+    if (t == 'tu') { const { setzt, nimm, lesart: les } = tipp.t; tipp = null; if (les != null) { z.les = les; z.fest = 1; text = 'Das Wort ist geklärt.'; sichere(); } if (setzt || nimm) { merke(); if (setzt) { delete z.an[setzt.figur]; setze(setzt.figur, setzt.feld); } else { delete z.an[nimm]; falsch = []; } sichere(); } }
     if (t == 'zu') tipp = null; male(tipp ? '.tipp .haupt' : z.fertig ? '.weiter' : '[data-t="tipp"]');
   }
 
@@ -261,18 +257,17 @@ function spiele(f) {
     pruefen() { const l = P.filter((o) => z.an[o]); falsch = l.filter((o) => z.an[o] != L[o]); text = !l.length ? 'Trage zuerst etwas ein.' : falsch.length ? `Noch nicht richtig: ${falsch.map(buch).join(' ')}${f.hilf && !(LES && z.les === LES.gilt) ? '. ' + f.hilf : ''}` : LES && z.les != null && z.les != LES.gilt ? 'Die Figuren stimmen bis hier. ' + f.hilf : 'Bis hier stimmt alles.'; },
     neu() { if (z.fertig) vorher.length = 0; else merke(); Object.assign(z, { an: {}, x: [], v: {}, fertig: 0 }); delete z.les; delete z.fest; text = vorher.length ? 'Alles leer. „Rückgängig“ holt es wieder.' : START; },
     zeig() { z.an = { ...L }; z.fertig = 2; if (LES) z.les = LES.gilt; vorher.length = 0; },
-    beispiel() { beispiel(f, () => { z.bsp = 1; sichere(); }); },
     blatt() { KrimiBlatt.oeffne(f, KREUZ); },
     mehr() { mehr(f, { tu, streicht: (an) => { streicht = an; try { localStorage.setItem(HILFE, an ? '1' : '0'); } catch { } male(); }, bilder: (an) => { merkeBilder(an ? 'neu' : 'alt'); male(); } }); }
   };
   function tu(t) {
-    if (t == 'blatt' || t == 'mehr' || t == 'beispiel') return TUN[t]();
+    if (t == 'blatt' || t == 'mehr') return TUN[t]();
     if (t == 'tipp' && tipp) return tipp.i < tipp.t.stufen.length - 1 ? tippe('hin') : undefined;   // noch einmal „Tipp“ hilft einen Schritt weiter
     lies(false); if (t != 'vielleicht') offen = null; falsch = []; tipp = null; TUN[t](); sichere(); male(t == 'tipp' && tipp ? '.tipp .haupt' : `[data-t="${t}"]`);
   }
-  function wende(o) {   // verwischtes Wort oder kopfüber: die andere Lesart ansehen
-    const i = f.wisch ? (z.les == null ? 0 : 1 - z.les) : f.kopfueber.leute.indexOf(o); if (f.kopfueber && z.les === i) delete z.les; else z.les = i;
-    offen = null; tipp = null; falsch = []; sichere(); male(`[data-les="${o}"]`); sage(z.les == null ? 'Beide stehen wieder richtig herum.' : f.wisch ? `Probiere es mit „${f.wisch.wort[i]}“.` : `Angenommen, ${buch(o)} hing kopfüber: Der Satz ist jetzt umgedreht.`);
+  function wende(o) {   // verwischtes Wort: die andere Lesart ansehen
+    z.les = z.les == null ? 0 : 1 - z.les;
+    offen = null; tipp = null; falsch = []; sichere(); male(`[data-les="${o}"]`); sage(`Probiere es mit „${f.wisch.wort[z.les]}“.`);
   }
   wurzel.addEventListener('click', (e) => {
     const les = e.target.closest('[data-les]'); if (les) return wende(les.dataset.les);
@@ -290,36 +285,8 @@ function spiele(f) {
     const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!d) return;
     e.preventDefault(); let [x, y] = k.split(',').map(Number); for (let i = 0; i < n; i++) { x += d[0]; y += d[1]; const r = q(`[data-f="${x},${y}"]:not(.zu)`); if (r) { r.focus(); break; } }
   });
-  if (f.beispiel && !z.bsp && !z.fertig) TUN.beispiel();
   nachMale = () => { offen = null; male(); }; nachLesen = () => lies(!wurzel.classList.contains('liest')); male();
   if (app() && !z.fertig && (Object.keys(z.an).length || z.x.length || Object.keys(z.v).length)) q('.links').scrollTop = q('.auf').offsetTop;   // beim Weiterspielen gleich zu den Hinweisen
-}
-
-/* ---------- Alte Pläne neben dem Rätsel: ein gelöster Fall (daneben.fall) oder kleine Bilder daraus (daneben.bilder: [[Figur, Raum]]) ---------- */
-function daneben(f) {
-  const d = f.daneben; if (!d) return '';
-  if (d.bilder) return `<div class="daneben bilder">${d.bilder.map(([o, r]) => `<figure><svg viewBox="0 0 150 92" aria-hidden="true"><rect width="150" height="92" fill="${welt(f).kachel}"/><g transform="translate(48 58) scale(.92)">${Leute.kopf(o)}</g><g transform="translate(88 38) scale(.5)">${Krimi.sache('fest_paket')}</g></svg><figcaption><b>${name(o)}</b> ${f.raeume[r].in}</figcaption></figure>`).join('')}</div>`;
-  const g = ALLE.find((q) => q.id == d.fall); if (!g) return ''; const [u, v] = g.loesung['?'], w = welt(g);
-  const fig = Object.entries(g.loesung).map(([o, [x, y]]) => o == '?' ? ['ziel', x, y, { c: FARBE['?'], g: w.kachel, inhalt: `<g transform="translate(-31 -33) scale(.62)">${Krimi.sache(g.ding)}</g>` }] : [o, x, y, { c: fa(o), a: bu(o), g: w.kachel, inhalt: `<g transform="translate(0 6) scale(.68)">${Leute.kopf(o)}</g>` }]);
-  return `<figure class="daneben alt">${Krimi.plan(g, { figuren: fig, schilder: false, schatten: false, extra: `<circle class="hier" cx="${u * 100 + 50}" cy="${v * 100 + 50}" r="62"/>` })}<figcaption><b>Dein alter Plan.</b> Hier lag das Paket: im Kreis.</figcaption></figure>`;
-}
-/* ---------- Beispiel vor dem Rätsel (f.beispiel): Was heißt „kopfüber“? Eine Fledermaus zeigt es an drei Fächern, das Bild lässt sich umdrehen ---------- */
-const FLEDER = '<g stroke="#2b2030" stroke-width="3" stroke-linejoin="round"><path d="M-14 0Q-46-26-58 6-46 0-40 12-30 4-24 14-16 8-12 14ZM14 0Q46-26 58 6 46 0 40 12 30 4 24 14 16 8 12 14Z" fill="#7a5a8c"/><path d="M-14-16L-17-36-4-25ZM14-16L17-36 4-25Z" fill="#a07ab0"/><ellipse cy="-2" rx="19" ry="25" fill="#a07ab0"/><path d="M-7 22v10M7 22v10" fill="none"/></g><circle cx="-7" cy="-8" r="3.500" fill="#2b2030"/><circle cx="7" cy="-8" r="3.500" fill="#2b2030"/><path d="M-6 3q6 6 12 0" fill="none" stroke="#2b2030" stroke-width="3" stroke-linecap="round"/>';
-function beispiel(f, gesehen) {
-  let d = $('#beispiel'); if (!d) { d = document.createElement('dialog'); d.id = 'beispiel'; d.setAttribute('aria-label', 'Ein Beispiel'); document.body.append(d); addEventListener('hashchange', () => d.close()); }
-  let i = 0, falsch = false;
-  const fach = (o) => { const hund = o.hund ?? 0, fl = o.fl; return `<svg viewBox="0 0 160 306" class="${o.um ? 'um' : ''}" aria-hidden="true">${[0, 1, 2].map((y) => `<rect ${o.wahl && y != hund ? `data-fach="${y}" role="button" tabindex="0" aria-label="${y ? 'Unteres' : 'Oberes'} Fach" class="fach"` : ''} x="3" y="${y * 100 + 3}" width="154" height="100" fill="${['#f7dfb4', '#cfe0e6', '#dcd0ea'][y]}" stroke="#2b2030" stroke-width="5"/>${o.wahl && y != hund ? `<text x="80" y="${y * 100 + 70}">?</text>` : ''}`).join('')}<g transform="translate(80 ${hund * 100 + 47}) scale(.72)">${Leute.kopf('caruso')}</g>${fl == null ? '' : `<g transform="translate(80 ${fl * 100 + 42}) scale(1 -1)">${FLEDER}</g>`}</svg>`; };
-  const S = [
-    ['Die Fledermaus Flora hängt kopfüber. Sie sagt: „Ich war <b>weiter oben</b> als Caruso.“ Komisch, oder?', { fl: 2 }, 'Bild umdrehen'],
-    ['So sieht Flora es. Für sie ist sie oben und Caruso unten.', { fl: 2, um: 1 }, 'Zurückdrehen'],
-    ['Für dich war Flora <b>weiter unten</b>. Wer kopfüber hängt, sagt „oben“ und meint unten.', { fl: 2 }, 'Weiter'],
-    ['Jetzt sagt Flora: „Ich war <b>weiter unten</b> als Caruso.“ Wo war sie wirklich? Tippe auf ihr Fach.', { hund: 1, wahl: 1 }, ''],
-    ['Genau! Sie sagt „unten“, also war sie <b>weiter oben</b>. Links und rechts bleiben gleich.', { hund: 1, fl: 0 }, 'Zum Rätsel']];
-  const male = () => { const [t, bild, k] = S[i]; d.innerHTML = `<div class="dk"><h2>Ein Beispiel</h2><button data-b="zu" aria-label="Schließen">${KREUZ}</button></div><div class="bsp">${fach(bild)}<div aria-live="polite"><p>${t}</p>${falsch ? '<p class="nein">Noch nicht. Flora hängt kopfüber, bei ihr heißt „unten“ oben.</p>' : ''}</div></div>${k ? `<button class="los" data-b="hin">${k}</button>` : ''}`; $('.los', d)?.focus(); };
-  const waehle = (e) => { const y = e.target.dataset?.fach; if (y == null) return false; falsch = y != 0; if (!falsch) i++; male(); return true; };
-  d.onclick = (e) => { if (waehle(e)) return; const t = e.target.closest('[data-b]')?.dataset.b; if (t == 'zu' || e.target == d) return d.close(); if (t == 'hin') { falsch = false; if (++i == S.length) return d.close(); male(); } };
-  d.onkeydown = (e) => { if (e.key == 'Enter' || e.key == ' ') if (waehle(e)) e.preventDefault(); };
-  d.onclose = gesehen; male(); if (!d.open) d.showModal();
 }
 
 /* ---------- „Mehr“: was man selten braucht, am Handy als Blatt von unten ---------- */
