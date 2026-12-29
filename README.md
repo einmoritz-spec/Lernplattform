@@ -87,16 +87,18 @@ Die Bilder in `bilder/voegel/` sind aus eigenen räumlichen Modellen mit einzeln
 
 ### Heranzoomen und Raten
 Antippen zeigt nicht mehr gleich den Namen. Die Kamera fährt in gut zwei Sekunden hin, dann kommt die Frage mit einem Strich je Buchstabe, „Tipp“ (erst der Anfangsbuchstabe, höchstens die Hälfte) und „Auflösen“. In die Sammlung kommt die Art erst beim Auflösen. Schließen, Esc und Zurück fahren wieder hinaus.
-- `js/nah.js`: Ablauf, Oberfläche, Farben des Bodens, Halme, gezeichnete Sitzplätze (Ast, Stamm, Pfosten). `css/nah.css`.
+- `js/nah.js`: Ablauf, Oberfläche, Farben des Bodens, Halme, Sitzplätze. `css/nah.css`.
 - Menü, Suche und Symbole gehen einzeln weg, nur mit Deckkraft, `translate` und `scale` (`menueWeg`, `menueDa` in `js/nah.js`). Nie einen Behälter ausblenden, sonst verlieren Glasflächen ihre Unschärfe. Das nahe Bild (`.nah-bild`) liegt hinter dem Menü. Schweres beim Antippen gehört in Stücken in `aufbau()`, die Grafikkarte wird kurz nach dem Laden vorgewärmt.
 - Solange herangezoomt ist, steht die Uhr der Szene (`Szene.ruht`, `Szene.versatz`) und läuft danach dort weiter. So ist jeder Vogel nach dem Zurückfahren noch an seinem Platz. Eigene Bewegungen deshalb immer aus der Zeit `t` rechnen, die `bild()` übergibt.
+- Jeder Vogel sitzt aus der Nähe auf dem, worauf er auf der Startseite sitzt. Nichts dazuerfinden. `z.halt.el()` nennt die Kachel, die Suche oder die Karte (`platz`, `platte` in `js/nah.js`). Der Shader „Platte“ in `js/nah-bild.js` rechnet sie in den Maßen der Seite neu, mit Kante, Glas, Schatten und dem Schnee aus `Szene.decke(el)`. Ast und Pfosten kommen aus denselben Maßen wie in der Szene (`SzVoegel.ast()`, `SzVoegel.pfaehle()`, `st.sitze`), im Wald aus groß gebackenem Totholz und Kiefernborke (`tools/baeume/nah.js`, `borke.py`). Neue Sitzplätze brauchen dort ihre Maße.
+- Das erste Bild muss genau wie die Startseite aussehen. Die Landschaft wächst um den Punkt hinter dem Vogel (`lageBei`), Pfosten bleiben im Wasser oder auf der Wiese stehen.
 - Gedreht wird nur mit der Hand. Auf Ästen greifen die Zehen zu und der Bauch liegt tiefer (Auftrag `sitz` in `js/nah-werkstatt.js`).
 - `js/nah-bild.js`: alles in WebGL 2. Die Raumrechnung steht oben in der Datei, sie gilt vom ersten bis zum letzten Bild.
 - `js/nah-werkstatt.js`: Web Worker, der das räumliche Modell aus `tools/voegel/` live rechnet. Deshalb braucht es keine großen Bilder, und die Artdateien dort gehören zur ausgelieferten App (`gemeinsam/offline.js`). Modelle dürfen kein DOM benutzen.
 - Pflanzen zeichnet `SzPflanzen.gross()` in beliebiger Größe aus derselben Zeichnung.
 - Eine Quelle der Sammlung wird herangezoomt, wenn ihr Treffer `m`, `z`, `bf`, `k`, `bild` (wie in `szene-voegel.js`) oder `p` (wie in `szene-pflanzen.js`) mitliefert. Sonst und auf Geräten ohne WebGL 2 erscheint das alte Namensschild.
 - Stockt es, sinkt die Auflösung von selbst. Bei „wenig Bewegung“ gibt es keine Fahrt.
-- Test: `grundschule/tools/test/heranzoomen_test.js` (Port 8765).
+- Test: `grundschule/tools/test/heranzoomen_test.js` (Port 8765), `TEIL=1` nur der Ablauf, `TEIL=2` nur die Sitzplätze.
 
 ## Bildschirmtastatur
 

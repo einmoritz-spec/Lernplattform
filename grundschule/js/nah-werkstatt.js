@@ -15,7 +15,7 @@ async function datei(n) {
 }
 async function hole(id) {
   if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } for (const f of ["allgemein", "grundformen", "_kleid"]) await datei(f);
-  const [a, ...r] = id.split("-"); await datei(a); for (let i = 0; i < r.length && !ARTEN[id]; i++) await datei([a, ...r.slice(0, i + 1)].join("_")); if (!ARTEN[id] && r.length > 1) await datei(a + "_" + r.at(-1)); return ARTEN[id];
+  const [a, ...r] = id.split("-"); await datei(a); if (r.length && !ARTEN[id]) await datei(id); for (let i = 0; i < r.length && !ARTEN[id]; i++) await datei([a, ...r.slice(0, i + 1)].join("_")); if (!ARTEN[id] && r.length > 1) await datei(a + "_" + r.at(-1)); return ARTEN[id];
 }
 const flach = P => { const F = new Float32Array(P.length * 6); P.forEach((v, i) => { F.set(v.p, i * 6); F.set(v.n, i * 6 + 3); }); return F; };
 const modelle = new Map(), SCHLAEGE = 12;
@@ -44,7 +44,7 @@ self.onmessage = async ({ data: { nr, id, art } }) => {
     const KN = Q.length - 1, i0 = Math.round(v.hals * KN), i1 = Math.max(i0 + 2, Math.round(v.kopfAb * KN)), achse = new Float32Array((KN + 1) * 3); Q.forEach((q, i) => achse.set(q.c, i * 3));
     let g = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]; for (let i = 0; i < D.length; i += 24) for (let k = 0; k < 3; k++) { g[k] = Math.min(g[k], D[i + k]); g[k + 3] = Math.max(g[k + 3], D[i + k]); }
     const bein = a.bein, K = a.kette, fuss = art === "wasser" ? [(K[0][0] + K[Math.floor(a.halsAb ?? 3)][0]) / 2, a.linie ?? 0] : [(bein?.fuss?.[0] ?? bein?.ort?.[0] ?? 0) + (bein?.zehe || 0) * .25, tief];
-    const aus = { nr, D, B, I: rumpf, FI, fa, S, achse, i0, i1, gier, mitte, grenzen: g, fuss, laenge: a.laenge, hoch: h0.ruhe && v.kopf.y, singt: !!a.singt, stamm: !!a.stamm, sw: a.offen ? 2 * (a.offen.ort[2] + a.offen.arm + a.offen.hand + a.offen.hs[1]) : 0, schlag: a.schlag || {}, kreist: !!a.kreist, FS };
+    const aus = { nr, D, B, I: rumpf, FI, fa, S, achse, i0, i1, gier, mitte, grenzen: g, fuss, laenge: a.laenge, hoch: h0.ruhe && v.kopf.y, singt: !!a.singt, stamm: a.stamm || 0, sw: a.offen ? 2 * (a.offen.ort[2] + a.offen.arm + a.offen.hand + a.offen.hs[1]) : 0, schlag: a.schlag || {}, kreist: !!a.kreist, FS };
     self.postMessage(aus, [D.buffer, B.buffer, rumpf.buffer, ...(FI ? [FI.buffer] : []), ...S.map(s => s.buffer), achse.buffer]);
   } catch (e) { self.postMessage({ nr, fehler: String(e?.message || e) }); }
 };
