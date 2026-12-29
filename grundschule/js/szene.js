@@ -332,8 +332,18 @@ const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Mat
 
 /* ---------- Kappen: Schnee und Laub auf Symbolen, Suchfeld und Widgets ---------- */
 let kappen = [];
-const Y0 = 30;
+const Y0 = 30, VOLL = 480000; // so lange (ms) schneit eine leere Decke wieder zu
+/* Schneestand je Symbol, auch über den Seitenwechsel hinweg: Was heruntergefallen ist, liegt beim Zurückkommen nicht plötzlich wieder da */
+const MERK = "gsp.szene.schnee"; let merk = {}; try { merk = JSON.parse(sessionStorage.getItem(MERK)) || {}; } catch { }
+const name = (ort, nr) => ort.getAttribute("href") || ort.className.split(" ")[0] + nr;
+function sichern() { if (!kappen.length) return; for (const k of kappen) merk[k.name] = { t: Date.now(), jahr: k.jahr, h: k.h.map(x => Math.round(x * 10) / 10), liegt: k.liegt }; try { sessionStorage.setItem(MERK, JSON.stringify(merk)); } catch { } }
+addEventListener("pagehide", sichern);
+function kappeHolen(k) {
+  const m = merk[k.name]; if (!m || m.jahr !== k.jahr || !Array.isArray(m.h) || !m.h.length) return k; if (k.jahr !== "winter") { k.liegt = Array.isArray(m.liegt) ? m.liegt.filter(l => l.x < k.b) : []; return k; }
+  const f = klemm((Date.now() - m.t) / VOLL); k.h = k.soll.map((z, i) => { const a = +m.h[Math.round(i * (m.h.length - 1) / (k.n - 1))] || 0; return a < z ? Math.min(z, a + z * f) : Math.min(16, a); }); k.wach = performance.now(); return k;
+}
 function kappenBauen() {
+  sichern();
   const da = $$(".st-such,.st-app img,.stw,.st-dock").filter(e => e.offsetWidth), an = st.jahr && st.jahr !== "sommer" && E.spiel;
   if (!an) { kappen.forEach(k => k.c.remove()); kappen = []; return; }
   if (kappen.length === da.length && kappen.every((k, i) => k.el === da[i] && k.b === da[i].offsetWidth && k.jahr === st.jahr && k.c.isConnected)) { kappen.forEach(k => k.alt = true); return; }
@@ -344,7 +354,7 @@ function kappenBauen() {
     const vor = alt.get(ort); if (vor && vor.b === b && vor.jahr === st.jahr) return Object.assign(vor, { el: e, c, x: c.getContext("2d"), q, alt: true });
     const z = wuerfel(100 + nr * 37), sa = z() * 90, maxi = app ? (st.handy ? 8 : 11) : 10, rand = Array.from({ length: n }, (_, i) => { const x = Math.min(i * 2, b - i * 2); return x < r ? r - Math.sqrt(Math.max(0, r * r - (r - x) ** 2)) : 0; });
     const grenze = rand.map((y, i) => y > r * .42 ? 0 : maxi * (1 - y / (r * .42)) ** .7 * (.62 + .62 * fbm(i / 15 + sa, 2, 2))), voll = .55 + z() * .25;
-    return { el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app };
+    return kappeHolen({ name: name(ort, nr), el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app });
   });
 }
 const leg = (x, z = Math.random) => ({ x, dreh: (st.jahr === "herbst" ? 1.35 : 1) * (z() > .5 ? 1 : -1) + (z() - .5) * .4, art: st.jahr === "herbst" ? "laub" : "bluete", f: FARBEN[st.jahr]?.[Math.floor(z() * 3)] || "#fff", s: st.jahr === "herbst" ? 1 : .85 });
@@ -414,8 +424,8 @@ document.addEventListener("click", e => {
   const a = e.target.closest?.(".st-app"); if (!a || !st || !e.isTrusted || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; if (a.dataset.faellt) { e.preventDefault(); e.stopPropagation(); return; } if (!fallen(a)) return;
   e.preventDefault(); e.stopPropagation(); a.dataset.faellt = 1; setTimeout(() => { delete a.dataset.faellt; if (a.isConnected) a.click(); }, 320);
 }, true);
-/* In Ruhe schneit es langsam wieder zu, Haufen setzen sich */
-function zuschneien(k, t) { if (k.jahr !== "winter" || t - (k.wach || -1e9) < 7000 || k.wach === undefined) return; let d = 0; for (let i = 0; i < k.n; i++) { const a = (k.soll[i] - k.h[i]) * .035; k.h[i] += a; d = Math.max(d, Math.abs(a)); } if (d > .004) k.alt = true; else k.wach = undefined; }
+/* In Ruhe schneit es ganz langsam wieder zu (rund acht Minuten, vor allem durch die Flocken selbst), Haufen setzen sich */
+function zuschneien(k, t) { if (k.jahr !== "winter" || k.wach === undefined || t - k.wach < 12000) return; const f = Math.min(1500, t - (k.zu || t)) / VOLL; k.zu = t; let d = 0; for (let i = 0; i < k.n; i++) { const z = k.soll[i], a = k.h[i] < z ? Math.min(z - k.h[i], z * f) : Math.max(z - k.h[i], -z * f * 3); k.h[i] += a; d = Math.max(d, Math.abs(z - k.h[i])); } k.alt = true; if (d < .05) k.wach = undefined; }
 
 /* ---------- Bild für Bild ---------- */
 const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let neuschnee = 0, nk = 0, lauf = 0, reih = 0, vorher = 0, frisch = true;
@@ -472,7 +482,7 @@ let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() 
 setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);
 /* Seite hat neue Teile (Widgets, „Weiterarbeiten“): Schnee, Zeichen und Schriftfarbe nachziehen */
 function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
-const leeren = () => { teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
+const leeren = () => { sichern(); teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
 function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true; zeichne(); }
 function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; bereit = false; el?.classList.remove("da"); leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
 return { E, an, aus, fallen, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
