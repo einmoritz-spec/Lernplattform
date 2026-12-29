@@ -16,11 +16,11 @@ export default thema({
   aufgaben: [
     zuf(1, (r) => { const k = r.int(3, 12); return n(1, `Wie viele Wasserstoffatome hat ein Alkan mit ${k} Kohlenstoffatomen?`, 2 * k + 2, '', `2 · ${k} + 2 = ${2 * k + 2}`, 0); }),
     z(1, 'Ordne die Stoffe zu.', [['Methan', 'Erdgas'], ['Butan', 'Feuerzeug'], ['Oktan', 'Benzin'], ['Alkane mit über 20 Kohlenstoffatomen', 'Kerzenwachs']]),
-    w(1, 'Welches Alkan siedet am höchsten?', 'Heptan', ['Ethan', 'Propan', 'Pentan']),
+    w(1, 'Welches Alkan siedet am höchsten?', 'Heptan', ['Ethan', 'Propan', 'Pentan'], 'Längere Moleküle berühren sich auf größerer Fläche. Die Van-der-Waals-Kräfte sind stärker.'),
     f(1, 'Welche Summenformel hat Dekan (10 Kohlenstoffatome)?', 'C10H22'),
     w(2, 'Wie heißt {CH3-CH(CH3)-CH3}?', '2-Methylpropan', ['Butan', '1-Methylpropan', '2-Methylbutan'], 'Längste Kette: drei Kohlenstoffatome, Methylgruppe am zweiten.'),
     n(2, 'Wie viele Isomere hat Butan {C4H10}?', 2, '', 'Butan und 2-Methylpropan.', 0),
-    w(2, 'Welche Kräfte wirken zwischen Hexanmolekülen?', 'Van-der-Waals-Kräfte', ['Wasserstoffbrücken', 'Ionenbindungen', 'Metallbindungen']),
+    w(2, 'Welche Kräfte wirken zwischen Hexanmolekülen?', 'Van-der-Waals-Kräfte', ['Wasserstoffbrücken', 'Ionenbindungen', 'Metallbindungen'], 'Alkanmoleküle sind unpolar. Zwischen ihnen wirken nur diese schwachen Kräfte.'),
     o(2, 'Warum muss man auf einen Benzinbrand Schaum oder Kohlenstoffdioxid geben und kein Wasser?', 'Benzin ist unpolar und hat eine kleinere Dichte als Wasser. Es schwimmt auf dem Wasser und brennt weiter, das Feuer verteilt sich sogar. Schaum und Kohlenstoffdioxid halten den Sauerstoff fern.', ['mischt sich nicht', 'schwimmt oben', 'Sauerstoff fernhalten']),
     o(3, 'Pentan siedet bei 36 °C, 2,2-Dimethylpropan bei 9,5 °C. Beide haben die Formel {C5H12}. Erkläre.', 'Das Pentanmolekül ist langgestreckt und berührt seine Nachbarn auf großer Fläche. 2,2-Dimethylpropan ist fast kugelförmig, die Berührungsfläche ist kleiner. Die Van-der-Waals-Kräfte sind schwächer, also siedet es bei niedrigerer Temperatur.', ['Form', 'Berührungsfläche', 'Van-der-Waals-Kräfte']),
     zuf(3, (r) => { const k = r.int(2, 10); return n(3, `Wie viel Kohlenstoffdioxid entsteht beim vollständigen Verbrennen von ${k * 44} g Propan {C3H8}?`, k * 132, 'g', `${k * 44} g sind ${k} mol Propan. Je Mol entstehen 3 mol {CO2} zu 44 g: ${k} · 3 · 44 g.`); }),

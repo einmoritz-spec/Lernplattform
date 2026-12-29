@@ -17,8 +17,8 @@ export default thema({
   aufgaben: [
     z(1, 'Welche Gruppe gehört zur Stoffklasse?', [['Alkanole', '{-OH}'], ['Alkanale', '{-CHO}'], ['Alkansäuren', '{-COOH}']]),
     r(1, 'Ordne die Oxidationsstufen.', ['Ethanol', 'Ethanal', 'Ethansäure', 'Kohlenstoffdioxid']),
-    w(1, 'Wie heißen die Salze der Ethansäure?', 'Acetate', ['Sulfate', 'Ester', 'Alkoholate']),
-    w(2, 'Zuckerlösung mit Glucose wird mit Fehlingscher Lösung erwärmt. Was siehst du?', 'einen ziegelroten Niederschlag', ['einen Silberspiegel', 'eine Entfärbung von Bromwasser', 'gar nichts']),
+    w(1, 'Wie heißen die Salze der Ethansäure?', 'Acetate', ['Sulfate', 'Ester', 'Alkoholate'], 'Das Acetat-Ion {CH3COO^-} ist das Säurerest-Ion der Ethansäure.'),
+    w(2, 'Zuckerlösung mit Glucose wird mit Fehlingscher Lösung erwärmt. Was siehst du?', 'einen ziegelroten Niederschlag', ['einen Silberspiegel', 'eine Entfärbung von Bromwasser', 'gar nichts'], 'Die Aldehydgruppe wird oxidiert, Kupfer(II)-Ionen werden zu ziegelrotem Kupfer(I)-oxid reduziert.'),
     f(2, 'Welche Formel hat Natriumacetat? Schreibe das Acetat-Ion zuerst.', 'CH3COONa|NaCH3COO'),
     g(2, 'Ethansäure neutralisiert Calciumhydroxid. Gleiche aus.', '2 CH3COOH + Ca(OH)2 -> Ca(CH3COO)2 + 2 H2O'),
     o(2, 'Warum wird Wein in einer vollen, verschlossenen Flasche nicht zu Essig?', 'Essigsäurebakterien brauchen Sauerstoff, um Ethanol zu oxidieren. In der vollen, dichten Flasche ist kaum Sauerstoff.', ['Bakterien', 'Sauerstoff nötig']),

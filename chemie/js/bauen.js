@@ -4,6 +4,7 @@ import { alles } from './schrift.js';
 import { ELEMENTE, element, schalen } from './kern/elemente.js';
 import { leseFormel } from './kern/formel.js';
 import { leseGleichung } from './kern/gleichung.js';
+import { mitErklaerung, erklaereFormel } from './erklaeren.js';
 import { BILDER } from '../bilder.js';
 
 /* ---------- Aufgaben: Stufe 1 bis 3, Frage, Lösung ---------- */
@@ -40,23 +41,37 @@ export const zuf = (st, bau) => ({ st, a: () => bau(Z).a });
 // fakten: [[richtig, falsch], …] → Aussagen beurteilen. Zu jeder falschen Aussage gehört die Berichtigung.
 function faktenUebung(fakten) {
   const warum = (l) => Object.fromEntries(l.map(([a, b]) => [b, `Richtig ist: ${a}`]));
+  const berichtigt = (l) => `Zu den falschen Aussagen: ${l.map((x) => x[0]).join(' ')}`;
   const bau = (k, wahr, erkl) => () => { const p = mische(fakten).slice(0, k), ri = p.slice(0, wahr), fa = p.slice(wahr); return { ri, fa, erkl }; };
   return {
     id: 'aussagen', titel: 'Aussagen prüfen', text: 'Was stimmt, was ist ein Irrtum?',
-    leicht: [() => { const { ri, fa } = bau(3, 1)(); return { frage: 'Welche Aussage stimmt?', richtig: ri[0][0], falsch: fa.map((x) => x[1]), warum: warum(fa) }; }],
+    leicht: [() => { const { ri, fa } = bau(3, 1)(); return { frage: 'Welche Aussage stimmt?', richtig: ri[0][0], falsch: fa.map((x) => x[1]), warum: warum(fa), erkl: berichtigt(fa) }; }],
     mittel: [() => { const { ri, fa } = bau(4, 3)(); return { frage: 'Welche Aussage ist falsch?', richtig: fa[0][1], falsch: ri.map((x) => x[0]), erkl: `Richtig ist: ${fa[0][0]}` }; }],
-    schwer: [() => { const k = Math.min(5, fakten.length), { ri, fa } = bau(k, zz.ganz(2, k - 1))(); return { frage: 'Welche Aussagen stimmen?', richtig: ri.map((x) => x[0]), falsch: fa.map((x) => x[1]), warum: warum(fa), mehrere: true }; }],
+    schwer: [() => { const k = Math.min(5, fakten.length), { ri, fa } = bau(k, zz.ganz(2, k - 1))(); return { frage: 'Welche Aussagen stimmen?', richtig: ri.map((x) => x[0]), falsch: fa.map((x) => x[1]), warum: warum(fa), erkl: berichtigt(fa), mehrere: true }; }],
   };
 }
 const SCHWER = (t) => { const g = leseGleichung(t); return [...g.links, ...g.rechts].reduce((s, x) => s + x.n, 0); };
+// Ganze Gleichungen selbst aufstellen: leicht mit allen Stoffen, mittel mit den Ausgangsstoffen, schwer nur mit dem Vorgang.
+// Nicht dabei sind Ionengleichungen und Vorgänge, deren Produkte aus der Beschreibung nicht hervorgehen.
+const UNKLAR = /Thermit|Chloralkali|Abgas|Stickstoffdioxid|Ammoniumnitrat|Stickstoffmonooxid|Magnetit|Pyrit|chlorat|geröstet|Fotosynthese|Gärung|akku|Zelle|Kupfer-Ionen|weiter oxidiert|Oxid und Wasser/;
+function aufstellen(gleichungen) {
+  const gut = gleichungen.filter(([v, t]) => !/\^|e-/.test(t) && !UNKLAR.test(v)).sort((a, b) => SCHWER(a[1]) - SCHWER(b[1]));
+  if (gut.length < 4) return null;
+  const bau = (hilfe) => gut.map(([v, t]) => {
+    const G = leseGleichung(t), l = (s) => s.map((x) => `{${x.f}}`).join(', '), aus = `Links ${G.links.length > 1 ? 'stehen' : 'steht'} ${l(G.links).replace(/, (?=[^,]*$)/, ' und ')}.`;
+    const h = hilfe === 2 ? ` Beteiligt sind ${l(mische([...G.links, ...G.rechts]))}.` : hilfe === 1 ? ` ${aus}` : '';
+    return { art: 'reaktion', frage: `${v.replace(/\.$/, '')}. Schreibe die ganze Gleichung.${h}`, gleichung: t, tipp: hilfe ? 'Erst alle Formeln notieren, dann die Atome zählen. Verändert werden nur die Zahlen vor den Formeln.' : aus };
+  });
+  return { id: 'aufstellen', titel: 'Gleichungen aufstellen', text: 'Selbst schreiben, vom Stoff bis zu den Zahlen', leicht: bau(2), mittel: bau(1), schwer: bau(0) };
+}
 // stoffe: [[Name, Formel], …], gleichungen: [[Vorgang, Gleichung], …]
 function formelUebung(stoffe = [], gleichungen = []) {
   const u = { id: 'formeln', titel: stoffe.length ? gleichungen.length ? 'Formeln und Gleichungen' : 'Formeln' : 'Gleichungen ausgleichen', text: stoffe.length ? 'Namen, Formeln, Reaktionen' : 'Mit den kleinsten ganzen Zahlen' };
   const gl = [...gleichungen].sort((a, b) => SCHWER(a[1]) - SCHWER(b[1])).map(([v, t]) => ({ art: 'gleichung', frage: `${v.replace(/\.$/, '')}. Gleiche aus.`, gleichung: t }));
   const paare = () => { const l = mische(stoffe).slice(0, 4); return { art: 'zuordnen', frage: 'Welche Formel gehört zu welchem Stoff?', paare: l.map(([a, b]) => [a, `{${b.split('|')[0]}}`]), text: l.map((x) => x[0]).join() }; };
   const schreib = stoffe.map(([a, b]) => ({ art: 'formel', frage: `Schreibe die Formel: **${a}**`, formel: b }));
-  const name = () => { const l = mische(stoffe).slice(0, 4); return { frage: `Wie heißt der Stoff {${l[0][1].split('|')[0]}}?`, richtig: l[0][0], falsch: l.slice(1).map((x) => x[0]) }; };
-  if (stoffe.length) { u.leicht = [paare, name]; u.mittel = schreib; u.schwer = gl.length > 2 ? gl : [...schreib, ...gl]; } else { const k = Math.max(3, Math.ceil(gl.length / 3)); u.leicht = gl.slice(0, k); u.mittel = gl.slice(-2 * k, -k).length > 2 ? gl.slice(-2 * k, -k) : gl.slice(0, k); u.schwer = gl.slice(-k); }
+  const name = () => { const l = mische(stoffe).slice(0, 4); return { frage: `Wie heißt der Stoff {${l[0][1].split('|')[0]}}?`, richtig: l[0][0], falsch: l.slice(1).map((x) => x[0]), erkl: erklaereFormel(l[0][1].split('|')[0]) }; };
+  if (stoffe.length) { u.leicht = [paare, name]; u.mittel = schreib; u.schwer = gl.length > 2 ? gl : [...schreib, ...gl]; } else { const k = Math.min(gl.length, Math.max(6, Math.ceil(gl.length / 3))), h = Math.floor((gl.length - k) / 2); u.leicht = gl.slice(0, k); u.mittel = gl.slice(h, h + k); u.schwer = gl.slice(-k); }
   return u;
 }
 
@@ -85,7 +100,7 @@ export function thema(t) {
     einstieg: t.einstieg, abschnitte,
     versuche: (t.versuche || []).map((v) => ({ titel: v.t, frage: v.art, sicherheit: v.sicher || v.g, material: v.mat, schritte: v.d, bild: v.bild && { ...bild(v.bild), art: undefined }, beobachtung: v.b, auswertung: [v.a] })),
     merken: t.merke.map((x) => (Array.isArray(x) ? { titel: x[0], text: x[1] } : { titel: 'Merke', text: x })),
-    uebungen: [haupt, ...(t.stoffe || t.gleichungen ? [formelUebung(t.stoffe, t.gleichungen)] : []), ...(fakten ? [fakten] : [])],
+    uebungen: mitErklaerung([haupt, ...(t.stoffe || t.gleichungen ? [formelUebung(t.stoffe, t.gleichungen), aufstellen(t.gleichungen || [])].filter(Boolean) : []), ...(fakten ? [fakten] : [])]),
     quellen: t.quellen,
   });
 }

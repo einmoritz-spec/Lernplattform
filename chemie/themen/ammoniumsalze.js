@@ -16,9 +16,9 @@ export default thema({
   aufgaben: [
     z(1, 'Ordne den Vorgang zu.', [['Knöllchenbakterien binden {N2}', 'Stickstofffixierung'], ['Ammonium wird zu Nitrat', 'Nitrifikation'], ['Nitrat wird zu {N2}', 'Denitrifikation']]),
     f(1, 'Schreibe die Formel von Ammoniumsulfat.', '(NH4)2SO4', 'Zwei einfach positive Ionen gleichen ein zweifach negatives aus.'),
-    w(1, 'Welches Gas entweicht, wenn Natronlauge auf Ammoniumchlorid trifft?', 'Ammoniak', ['Chlor', 'Wasserstoff', 'Stickstoff']),
+    w(1, 'Welches Gas entweicht, wenn Natronlauge auf Ammoniumchlorid trifft?', 'Ammoniak', ['Chlor', 'Wasserstoff', 'Stickstoff'], '{NH4^+ + OH^- -> NH3 + H2O}. So weist man Ammonium-Ionen nach.'),
     r(2, 'Ordne den Nachweis von Ammonium-Ionen.', ['Probe auf ein Uhrglas geben', 'Natronlauge zutropfen', 'mit feuchtem Indikatorpapier abdecken', 'Blaufärbung beobachten']),
-    w(2, 'Ein Feld hat genug Stickstoff und Kalium, aber kaum Phosphat. Was hilft?', 'Phosphat düngen', ['mehr Stickstoff düngen', 'mehr Kalium düngen', 'gar nichts, die Pflanze gewöhnt sich daran']),
+    w(2, 'Ein Feld hat genug Stickstoff und Kalium, aber kaum Phosphat. Was hilft?', 'Phosphat düngen', ['mehr Stickstoff düngen', 'mehr Kalium düngen', 'gar nichts, die Pflanze gewöhnt sich daran'], 'Der Nährstoff, der am knappsten ist, begrenzt das Wachstum. Mehr von den anderen hilft nicht.'),
     zuf(2, (r) => { const [x, nN] = r.aus([['NH4NO3', 2], ['(NH4)2SO4', 2], ['NH4Cl', 1], ['KNO3', 1]]); return n(2, `Wie viel Prozent der Masse von {${x}} ist Stickstoff?`, nN * 14 / r.M(x) * 100, '%', `$\\frac{${nN} \\cdot 14}{${r.t(r.M(x), 1)}} \\cdot 100\\,\\%$`, .03); }),
     o(2, 'Warum bauen Landwirte zwischendurch Klee oder Lupinen an?', 'An ihren Wurzeln leben Knöllchenbakterien, die Stickstoff aus der Luft binden. Werden die Pflanzen untergepflügt, bleibt der Stickstoff im Boden. Das spart Dünger.', ['Knöllchenbakterien', 'Stickstoff bleibt im Boden']),
     o(3, 'Erkläre, warum in einem überdüngten See am Ende Fische ersticken.', 'Nitrat und Phosphat lassen Algen stark wachsen. Sterben sie ab, zersetzen Bakterien die Reste und verbrauchen dabei viel Sauerstoff. In der Tiefe sinkt der Sauerstoffgehalt so weit, dass Fische ersticken.', ['Algenwachstum', 'Zersetzung', 'Sauerstoffverbrauch']),

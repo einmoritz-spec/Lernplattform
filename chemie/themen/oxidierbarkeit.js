@@ -14,14 +14,14 @@ export default thema({
   fehler: [['Tertiäre Alkanole brennen nicht.', 'Sie verbrennen wie andere auch. Nur die milde Oxidation am Kohlenstoffatom mit der OH-Gruppe ist nicht möglich.'], ['Primär heißt, dass die Kette nur ein Kohlenstoffatom hat.', 'Es zählt nur, wie viele Kohlenstoffatome am Atom mit der OH-Gruppe hängen.']],
   aufgaben: [
     z(1, 'Primär, sekundär oder tertiär?', [['Ethanol', 'primär'], ['Propan-2-ol', 'sekundär'], ['2-Methylpropan-2-ol', 'tertiär'], ['Butan-1-ol', 'primär'], ['Butan-2-ol', 'sekundär']]),
-    w(1, 'Was entsteht bei der Oxidation von Propan-2-ol?', 'Propanon', ['Propanal', 'Propansäure', 'gar nichts']),
+    w(1, 'Was entsteht bei der Oxidation von Propan-2-ol?', 'Propanon', ['Propanal', 'Propansäure', 'gar nichts'], 'Propan-2-ol ist ein sekundäres Alkanol. Sekundäre Alkanole werden zu Ketonen oxidiert.'),
     z(1, 'Aldehyd oder Keton?', [['Propanal', 'Aldehyd'], ['Propanon', 'Keton'], ['Methanal', 'Aldehyd'], ['Butanon', 'Keton']]),
     r(2, 'Ordne nach steigender Säurestärke.', ['Propansäure', 'Methansäure', 'Chlorethansäure', 'Trichlorethansäure']),
-    w(2, 'Ein Stoff {C3H6O} gibt keine Fehling-Probe und enthält eine Carbonylgruppe. Welcher ist es?', 'Propanon', ['Propanal', 'Propan-1-ol', 'Propansäure']),
+    w(2, 'Ein Stoff {C3H6O} gibt keine Fehling-Probe und enthält eine Carbonylgruppe. Welcher ist es?', 'Propanon', ['Propanal', 'Propan-1-ol', 'Propansäure'], 'Propanal ist ein Aldehyd und würde reagieren. Propanon ist ein Keton und reagiert nicht.'),
     n(2, 'Welche Oxidationszahl hat das Kohlenstoffatom in Methanol {CH3OH}?', -2, '', 'Drei Wasserstoffatome zählen −3, die Bindung zum Sauerstoff +1.', 0),
     o(2, 'Warum siedet Propanon (56 °C) niedriger als Propan-2-ol (82 °C)?', 'Zwischen Propanonmolekülen wirken Dipolkräfte und Van-der-Waals-Kräfte. Propan-2-ol hat eine {OH}-Gruppe und bildet Wasserstoffbrücken, die stärker sind.', ['Dipolkräfte bei Propanon', 'Wasserstoffbrücken beim Alkanol']),
     g(3, 'Ethanol wird mit Dichromat-Ionen in saurer Lösung zu Ethansäure oxidiert. Gleiche aus.', '3 C2H5OH + 2 Cr2O7^2- + 16 H^+ -> 3 CH3COOH + 4 Cr^3+ + 11 H2O', 'Kohlenstoff gibt 4 Elektronen ab, ein Dichromat-Ion nimmt 6 auf.'),
     o(3, 'Methanol wird im Körper zu Methanal und Methansäure abgebaut. Als Gegenmittel kann Ethanol dienen. Erkläre.', 'Dasselbe Enzym baut beide Alkohole ab und bindet Ethanol bevorzugt. Methanol bleibt länger unverändert und kann ausgeschieden werden. So entstehen weniger giftige Abbauprodukte. Behandelt wird immer im Krankenhaus.', ['gleiches Enzym', 'Konkurrenz', 'weniger giftige Produkte']),
-    w(3, 'Welches Isomer von {C4H10O} (Alkanol) ist zugleich verzweigt und primär?', '2-Methylpropan-1-ol', ['2-Methylpropan-2-ol', 'Butan-2-ol', 'Butan-1-ol']),
+    w(3, 'Welches Isomer von {C4H10O} (Alkanol) ist zugleich verzweigt und primär?', '2-Methylpropan-1-ol', ['2-Methylpropan-2-ol', 'Butan-2-ol', 'Butan-1-ol'], 'Die OH-Gruppe sitzt am Ende der Kette, die Verzweigung am zweiten Kohlenstoffatom.'),
   ],
 });

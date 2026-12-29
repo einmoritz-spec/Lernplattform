@@ -15,7 +15,7 @@ export default thema({
   fehler: [['Stark und konzentriert bedeuten dasselbe.', 'Stark beschreibt, wie vollständig eine Säure protolysiert. Konzentriert beschreibt, wie viel davon in der Lösung ist.'], ['Verdünnt man Salzsäure mit pH 6 auf ein Hundertstel, hat sie pH 8.', 'Eine Säure wird durch Verdünnen nie basisch. Der pH-Wert nähert sich 7, weil dann die Autoprotolyse des Wassers bestimmt.']],
   aufgaben: [
     z(1, 'Wie heißt die korrespondierende Base?', [['{HCl}', '{Cl-}'], ['{NH4+}', '{NH3}'], ['{H2O}', '{OH-}'], ['{H2CO3}', '{HCO3-}']]),
-    m(1, 'Welche Teilchen sind Ampholyte?', ['{H2O}', '{HCO3-}', '{HSO4-}'], ['{CH4}', '{Cl-}', '{NH4+}']),
+    m(1, 'Welche Teilchen sind Ampholyte?', ['{H2O}', '{HCO3-}', '{HSO4-}'], ['{CH4}', '{Cl-}', '{NH4+}'], 'Sie können ein Proton abgeben und eines aufnehmen, zum Beispiel {H2O} zu {OH^-} oder {H3O^+}.'),
     zuf(1, (r) => { const p = r.int(1, 5); return n(1, `Welchen pH-Wert hat Salzsäure mit ${r.z(10 ** -p, 5)} mol/l?`, p, '', `$-\\lg 10^{-${p}} = ${p}$`, .01); }),
     zuf(2, (r) => { const c = r.aus([.02, .05, .2, .5, .003, .04]); return n(2, `Welchen pH-Wert hat Salpetersäure (starke Säure) mit ${r.z(c, 3)} mol/l?`, -Math.log10(c), '', `$-\\lg ${r.t(c, 3)} \\approx ${r.t(-Math.log10(c), 2)}$`, .02); }),
     zuf(2, (r) => { const c = r.aus([.1, .01, .02, .05, .001, .2]); return n(2, `Welchen pH-Wert hat Natronlauge mit ${r.z(c, 3)} mol/l bei 25 °C?`, 14 + Math.log10(c), '', `$\\text{pOH} = ${r.t(-Math.log10(c), 2)}$, $\\text{pH} = 14 - \\text{pOH}$`, .01); }),

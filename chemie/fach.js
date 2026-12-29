@@ -1,10 +1,11 @@
 // Chemie Gymnasium, Themen nach dem Fachlehrplan Sachsen-Anhalt (Stand 01.08.2022), siehe docs/LEHRPLAN.md. Gerüst: gemeinsam/nawi/ANLEITUNG.md
 import { arten } from './js/arten.js';
-if (typeof document !== 'undefined') document.head.insertAdjacentHTML('beforeend', `<link rel="stylesheet" href="${new URL('./css/module.css', import.meta.url).href}">`);
+import { anmelden } from './js/tastatur.js';
+if (typeof document !== 'undefined') { anmelden(); document.head.insertAdjacentHTML('beforeend', `<link rel="stylesheet" href="${new URL('./css/module.css', import.meta.url).href}">`); }
 const t = (id, stufe, bereich, titel, inhalte, stichworte = '', ea = false) => ({ id, stufe, bereich, titel, inhalte, stichworte, ea, laden: () => import(`./themen/${id}.js`) });
 // Module der Chemie: export function zeige(el, einstellungen), geben eine Aufräumfunktion zurück
 const modul = (n) => () => import(`./js/module/${n}.js`).then((m) => ({ default: (el, e) => m.zeige(el, e?.opt || {}) }));
-const NAMEN = ['periodensystem', 'schalenmodell', 'teilchen', 'molekuele', 'ausgleichen', 'gitter', 'ionenbildung', 'energie', 'elektrolyse-wasser', 'titration', 'kohlenstoff', 'homolog', 'destillation', 'gleichgewicht', 'ammoniak', 'orbitale', 'galvanisch', 'stoss', 'mechanismus'];
+const NAMEN = ['periodensystem', 'schalenmodell', 'teilchen', 'molekuele', 'ausgleichen', 'gitter', 'ionenbildung', 'energie', 'elektrolyse-wasser', 'titration', 'kohlenstoff', 'homolog', 'destillation', 'gleichgewicht', 'ammoniak', 'orbitale', 'galvanisch', 'stoss', 'mechanismus', 'rechner'];
 
 export default {
   id: 'chemie', name: 'Chemie', farbe: '#c2410c', klasse: 7,
@@ -74,6 +75,7 @@ export default {
   ],
   module: Object.fromEntries(NAMEN.map((n) => [n, modul(n)])),
   werkzeuge: [
+    { id: 'rechner', titel: 'Formelrechner', text: 'Molare Masse, Ausgleichen, Umsatz berechnen', laden: modul('rechner') },
     { id: 'periodensystem', titel: 'Periodensystem', text: 'Alle 118 Elemente mit Daten', laden: modul('periodensystem') },
     { id: 'molekuele', titel: 'Moleküle ansehen', text: 'Kugeln, Struktur und Winkel', laden: modul('molekuele') },
     { id: 'ausgleichen', titel: 'Gleichungen ausgleichen', text: 'Mit Teilchenbild und Zählhilfe', laden: modul('ausgleichen') },

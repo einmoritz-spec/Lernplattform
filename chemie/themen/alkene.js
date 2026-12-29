@@ -16,7 +16,7 @@ export default thema({
   aufgaben: [
     z(1, 'Welche Reaktionsart ist es?', [['Atome werden angelagert', 'Addition'], ['ein Atom wird ausgetauscht', 'Substitution'], ['ein kleines Molekül wird abgespalten', 'Eliminierung']]),
     zuf(1, (r) => { const k = r.int(2, 9); return w(1, `Zu welcher Gruppe gehört ein kettenförmiger Kohlenwasserstoff mit der Formel {C${k}H${2 * k}}?`, 'Alkene', ['Alkane', 'Alkine', 'Alkanole'], `Wasserstoffzahl ${2 * k} = 2 · ${k}, also $\\text{C}_n\\text{H}_{2n}$.`); }),
-    w(1, 'Womit weist man Mehrfachbindungen nach?', 'mit Bromwasser', ['mit Kalkwasser', 'mit Silbernitrat', 'mit Lackmus']),
+    w(1, 'Womit weist man Mehrfachbindungen nach?', 'mit Bromwasser', ['mit Kalkwasser', 'mit Silbernitrat', 'mit Lackmus'], 'Brom lagert sich an die Mehrfachbindung an. Die braune Farbe verschwindet sofort, auch ohne Licht.'),
     f(2, 'Ethen reagiert mit Wasserstoff. Welche Summenformel hat das Produkt?', 'C2H6'),
     f(2, 'Propen addiert Brom {Br2}. Welche Summenformel hat das Produkt?', 'C3H6Br2'),
     z(2, 'Substitution, Addition oder Eliminierung?', [['{C2H6 + Cl2 -> C2H5Cl + HCl}', 'Substitution'], ['{C2H4 + H2O -> C2H5OH}', 'Addition'], ['{C2H5Cl -> C2H4 + HCl}', 'Eliminierung'], ['{C2H2 + H2 -> C2H4}', 'Addition']]),

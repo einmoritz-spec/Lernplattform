@@ -18,7 +18,7 @@ const pruefe = (wo, t, streng) => {
 };
 for (const d of readdirSync(new URL('themen/', HIER))) {
   const s = readFileSync(new URL(`themen/${d}`, HIER), 'utf8');
-  for (const [, t] of s.matchAll(/\{([^{}$]*->[^{}]*)\}/g)) if (!offen(t)) pruefe(d, t.replaceAll('\\n', ' '));
+  for (const [, t] of s.matchAll(/\{([^{}$]*->[^{}]*)\}/g)) if (!offen(t) && !/^ wert:/.test(t)) pruefe(d, t.replaceAll('\\n', ' '));
 }
 const lauf = (x, f) => { if (typeof x === 'function') { for (let i = 0; i < 40; i++) f(x()); } else f(x); };
 for (const t of fach.themen) {

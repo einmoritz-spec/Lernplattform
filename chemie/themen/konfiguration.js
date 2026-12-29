@@ -16,10 +16,10 @@ export default thema({
     w(1, 'Welches Element hat die Konfiguration 1s² 2s² 2p⁶ 3s² 3p⁵?', 'Chlor', ['Phosphor', 'Schwefel', 'Argon'], '2 + 2 + 6 + 2 + 5 = 17.'),
     r(2, 'Ordne nach der Reihenfolge der Besetzung.', ['2s', '2p', '3s', '3p', '4s', '3d']),
     z(2, 'Welche Konfiguration hat das Ion?', [['{Fe^2+}', '[Ar] 3d⁶'], ['{Fe^3+}', '[Ar] 3d⁵'], ['{Cu^+}', '[Ar] 3d¹⁰'], ['{Cu^2+}', '[Ar] 3d⁹']]),
-    w(2, 'Welche Regel verletzt die Belegung ↑↓ ↑ _ für 2p³?', 'die Hundsche Regel', ['das Pauli-Prinzip', 'das Energieprinzip', 'keine Regel']),
+    w(2, 'Welche Regel verletzt die Belegung ↑↓ ↑ _ für 2p³?', 'die Hundsche Regel', ['das Pauli-Prinzip', 'das Energieprinzip', 'keine Regel'], 'Orbitale gleicher Energie werden erst einzeln mit gleichem Spin besetzt: ↑ ↑ ↑.'),
     zuf(2, (r) => { const [e, k] = r.aus([['Titan', 2], ['Vanadium', 3], ['Mangan', 5], ['Eisen', 6], ['Cobalt', 7], ['Nickel', 8], ['Zink', 10]]); return n(2, `Wie viele 3d-Elektronen hat ein ${e}-Atom?`, k, '', 'Ordnungszahl minus 18 (Argon) minus 2 (4s).', 0); }),
     o(3, 'Warum ist {Fe^3+} stabiler gegenüber weiterer Elektronenabgabe als {Fe^2+}?', '{Fe^3+} hat die Konfiguration [Ar] 3d⁵. Jedes d-Orbital ist mit genau einem Elektron besetzt, diese halb besetzte Reihe ist energetisch günstig. {Fe^2+} erreicht sie durch Abgabe eines Elektrons, {Fe^3+} würde sie verlieren.', ['3d⁵ halb besetzt', 'energetisch günstig']),
     o(3, 'Erkläre, warum die Ionisierungsenergie von Sauerstoff kleiner ist als die von Stickstoff, obwohl der Kern stärker geladen ist.', 'Stickstoff hat drei einzeln besetzte 2p-Orbitale. Bei Sauerstoff ist eines doppelt besetzt. Die beiden Elektronen darin stoßen sich ab, deshalb lässt sich eines leichter entfernen.', ['2p³ einzeln besetzt', 'Abstoßung im doppelt besetzten Orbital']),
-    m(3, 'Welche Teilchen haben die Konfiguration des Argons?', ['{Cl-}', '{K+}', '{Ca^2+}', '{S^2-}'], ['{Na+}', '{Zn^2+}', '{F-}']),
+    m(3, 'Welche Teilchen haben die Konfiguration des Argons?', ['{Cl-}', '{K+}', '{Ca^2+}', '{S^2-}'], ['{Na+}', '{Zn^2+}', '{F-}'], 'Alle haben 18 Elektronen wie Argon. Entscheidend ist Ordnungszahl minus Ladung.'),
   ],
 });

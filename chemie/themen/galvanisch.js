@@ -15,8 +15,8 @@ export default thema({
   aufgaben: [
     z(1, 'Anode oder Katode der Zink-Kupfer-Zelle?', [['Zinkblech', 'Anode'], ['Kupferblech', 'Katode'], ['Oxidation', 'Anode'], ['Pluspol', 'Katode']]),
     zuf(1, (r) => { const M1 = [['Magnesium', -2.37], ['Zink', -.76], ['Eisen', -.45], ['Kupfer', .34], ['Silber', .8]], l = r.mische(M1).slice(0, 2).sort((a, b) => a[1] - b[1]); return n(1, `Berechne die Standardzellspannung aus ${l[0][0]} (${r.z(l[0][1], 2)} V) und ${l[1][0]} (${r.z(l[1][1], 2)} V).`, l[1][1] - l[0][1], 'V', `$${r.t(l[1][1], 2)} - (${r.t(l[0][1], 2)}) = ${r.t(l[1][1] - l[0][1], 2)}$`, .005); }),
-    w(1, 'Was transportiert die Ladung in der Salzbrücke?', 'Ionen', ['Elektronen', 'Metallatome', 'Wassermoleküle']),
-    w(2, 'Welches Teilchen kann Iodid-Ionen (E° = +0,54 V) oxidieren?', '{Fe^3+} (+0,77 V)', ['{Zn^2+} (−0,76 V)', '{Cu^2+} zu {Cu} (+0,34 V)', '{H3O+} (0 V)']),
+    w(1, 'Was transportiert die Ladung in der Salzbrücke?', 'Ionen', ['Elektronen', 'Metallatome', 'Wassermoleküle'], 'Elektronen fließen nur im Draht. Die Ionen gleichen in den Lösungen die Ladung aus.'),
+    w(2, 'Welches Teilchen kann Iodid-Ionen (E° = +0,54 V) oxidieren?', '{Fe^3+} (+0,77 V)', ['{Zn^2+} (−0,76 V)', '{Cu^2+} zu {Cu} (+0,34 V)', '{H3O+} (0 V)'], 'Oxidieren kann nur ein Teilchen, dessen Standardpotential höher als +0,54 V liegt.'),
     m(2, 'Welche Metalle lösen sich in Salzsäure unter Bildung von Wasserstoff?', ['Zink', 'Eisen', 'Magnesium'], ['Kupfer', 'Silber'], 'Nur Metalle mit negativem Standardpotential.'),
     o(2, 'Warum steigt die Masse der Kupferelektrode in der Daniell-Zelle?', 'Kupfer-Ionen aus der Lösung nehmen dort Elektronen auf und scheiden sich als Kupfer ab. Die Masse der Zinkelektrode nimmt dagegen ab.', ['Reduktion der Kupfer-Ionen', 'Abscheidung']),
     zuf(3, (r) => { const [m1, e, z1] = r.aus([['Kupfer', .34, 2], ['Silber', .8, 1], ['Zink', -.76, 2]]), p = r.int(1, 4); return n(3, `eA: Berechne das Potential einer ${m1}-Halbzelle mit $c = 10^{-${p}}\\,\\frac{\\text{mol}}{\\text{l}}$ (E° = ${r.z(e, 2)} V, z = ${z1}).`, e - .059 / z1 * p, 'V', `$${r.t(e, 2)} + \\frac{0{,}059}{${z1}} \\cdot (-${p})$`, .012, { st: 3 }); }),
