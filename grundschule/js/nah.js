@@ -14,7 +14,7 @@ const RUHE = matchMedia("(prefers-reduced-motion:reduce)"), GROB = matchMedia("(
 /* ---------- Werkstatt neben der Seite ---------- */
 let arbeiter = null, nr = 0; const wartet = new Map(), fertig = new Map();
 function modell(id, art) {
-  const k = id + "|" + art; if (fertig.has(k)) return fertig.get(k); const p = new Promise((ja, nein) => { if (!arbeiter) { arbeiter = new Worker("js/nah-werkstatt.js"); arbeiter.onmessage = ({ data }) => { const w = wartet.get(data.nr); wartet.delete(data.nr); if (w) data.fehler ? w[1](new Error(data.fehler)) : w[0](data); }; arbeiter.onerror = e => { for (const w of wartet.values()) w[1](e); wartet.clear(); arbeiter = null; }; } wartet.set(++nr, [ja, nein]); arbeiter.postMessage({ nr, id, art }); });
+  const k = id + "|" + art; if (fertig.has(k)) return fertig.get(k); const p = new Promise((ja, nein) => { if (!arbeiter) { arbeiter = new Worker("js/nah-werkstatt.js"); arbeiter.onmessage = ({ data }) => { const w = wartet.get(data.nr); wartet.delete(data.nr); if (w) data.fehler ? w[1](new Error(data.fehler)) : w[0](data); }; arbeiter.onerror = e => { for (const w of wartet.values()) w[1](e); wartet.clear(); arbeiter = null; }; } wartet.set(++nr, [ja, nein]); arbeiter.postMessage({ nr, id, art, grob: GROB }); });
   fertig.set(k, p); p.catch(() => { }); while (fertig.size > 2) fertig.delete(fertig.keys().next().value); return p;
 }
 /* In einer ruhigen Minute alles bereitlegen, was beim ersten Antippen sonst stocken würde: Zeichenprogramme der Grafikkarte und Werkstatt */
@@ -230,7 +230,7 @@ function* pflanze(n, P, st) {
 }
 async function tier(n) {
   try { const m = await modell(n.t.m.b.n, artVon(n.t)); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); R.modell(m); n.mod = m; n.da = performance.now(); }
-  catch (e) { /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q }); } }
+  catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q }); } }
 }
 /* Eigenleben aus der Nähe: blinzeln, sich aufplustern und schütteln, singen, Wind im Gefieder. Alles beginnt und endet bei null, damit das erste und das letzte Bild der Startseite gleichen */
 function regung(n, T) {

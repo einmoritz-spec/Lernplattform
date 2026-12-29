@@ -302,7 +302,7 @@ void main(){
   }else if(A>6.5&&A<7.5)f=c;else{f+=gl*sp*mix(vec3(.30),c*2.2+.05,.65)*.55*mix(.25,1.,sch)*ao;
     /* Saum im Gegenlicht: am Umriss leuchten die Federspitzen */
     float saum=pow(1.-clamp(N.z,0.,1.),2.6);f+=saum*ao*(feder?1.:.35)*(c*1.1+.035)*mix(vec3(.35,.42,.55),vec3(1.9,1.65,1.2),smoothstep(-.3,.8,dot(N,normalize(vec3(-.75,.6,-.35)))))*.85;
-    if(feder&&gl>.95){float ir=clamp(dot(N,H),0.,1.);vec3 sc=.5+.5*cos(6.2832*(vec3(.00,.33,.67)+1.15*ir+.10*saat+.25*vp.y*.0));f+=pow(ir,5.)*(sc*vec3(.10,.17,.20)+vec3(.01))*mix(.3,1.,sch)*ao*.6;}f=f*(1.+f*.10)/(1.+f*.42);f=pow(f*1.12,vec3(1./2.2));}
+    if(feder&&gl>.95){float ir=clamp(dot(N,H),0.,1.);vec3 sc=.5+.5*cos(6.2832*(vec3(.00,.33,.67)+1.15*ir+.10*saat+.25*vp.y*.0));f+=pow(ir,5.)*(sc*vec3(.10,.17,.20)+vec3(.01))*mix(.3,1.,sch)*ao*.6;}f=f*(1.+f*.10)/(1.+f*.42)*1.12;f=mix(f,.62+.38*(1.-exp((.62-f)/.38)),step(.62,f));/* helles Weiß läuft weich aus, damit weiße Federn Zeichnung behalten */f=pow(f,vec3(1./2.2));}
   o=vec4(pow(clamp(f,0.,1.),vec3(1.)),1.);
 }`;
 /* Säugetiere (tools/tiere) behalten ihre eigene, glattere Beleuchtung ohne Tiefenbild: new Buehne(px, FS_TIER) */

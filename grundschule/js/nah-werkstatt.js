@@ -32,11 +32,11 @@ async function saeugetier(nr, id, haltung) {
     B[i] = ko + ha > .02 ? i0 + (i1 - i0) * Math.min(1, ko + ha) : be > .3 ? -1 : 5; for (let q = 0; q < 3; q++) { const x = D[i * 24 + q]; g[q] = Math.min(g[q], x); g[q + 3] = Math.max(g[q + 3], x); } }
   const aus = { nr, saeuger: true, D, B, I, FI: null, fa: 0, S: [], achse, i0, i1, gier: 0, mitte, grenzen: g, fuss: [a.mitteX ?? 0, 0], laenge: a.laenge, sw: 0, schlag: {}, FS: FS_TIER }; self.postMessage(aus, [D.buffer, B.buffer, I.buffer, achse.buffer]);
 }
-self.onmessage = async ({ data: { nr, id, art } }) => {
+self.onmessage = async ({ data: { nr, id, art, grob } }) => {
   try {
     if (art === "vorab") { if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } return self.postMessage({ nr, FS }); }
     if (id.startsWith("tier/")) return await saeugetier(nr, id.slice(5), art.split(":")[1]);
-    const a = await hole(id); if (!a) throw new Error("kein Modell für " + id); let v = modelle.get(id); if (!v) { v = new Vogel(a); modelle.set(id, v); if (modelle.size > 3) modelle.delete(modelle.keys().next().value); }
+    const a = await hole(id); if (!a) throw new Error("kein Modell für " + id); let v = modelle.get(id); if (!v) { v = new Vogel(a, grob ? .55 : .85); modelle.set(id, v); if (modelle.size > 3) modelle.delete(modelle.keys().next().value); }
     const h0 = a.haltungen, fliegt = art === "flug" && a.offen, gleit = a.gleiten || { arm: 9, hand: -5, pfeil: 2, pfeilHand: 14, biegung: .05 }, h = fliegt ? { ...h0.flug, fluegel: gleit } : { ...(art !== "wasser" && h0.sitz || h0.ruhe) }, tief = art === "sitz" && a.bein && !a.bein.schwimm ? a.bein.lauf * (a.laenge < 30 ? .42 : .2) : 0, gier = h.gier || 0; h.gier = 0; delete h.fisch; h.lid = 0; if (tief) { h.greift = true; h.bein = [0, 1].map(i => ({ ...h.bein?.[i], y: (h.bein?.[i]?.y || 0) + tief })); }   // sitzt: Bauch tief über dem Ast, Zehen greifen
     const { D, I, mitte } = v.bauen(h), Q = v.haltung(h), n = D.length / 24, B = new Float32Array(n).fill(-1); let o = 0; for (const t of [v.fest, v.ges]) { for (let i = 0; i < t.n; i++) B[o + i] = t.P[i].b ?? -1; o += t.n; }
     /* Flügel getrennt: Sie bekommen je Flügelschlag eigene Lagen */
