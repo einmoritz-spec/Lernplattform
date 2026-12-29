@@ -1,0 +1,34 @@
+# Vogelwerkstatt
+
+Baut Vögel als räumliche Modelle mit einzelnen Federn und zeichnet daraus die kleinen Bilder der Startseite (`js/szene-voegel.js`).
+`motor.js` Modell und Zeichnen · `helfer.js` Flügelschlag · `bilder.js` welche Einzelbilder entstehen · `arten/<id>.js` je Art eine Beschreibung · `zeigen.js` ansehen · `backen.js` fertige Bilder für die App · `vergleich.py` Vergleichsfotos.
+
+## Ansehen
+```
+export NODE_PATH=/opt/node22/lib/node_modules
+node zeigen.js <id> /tmp/x.png            # Ruhe groß, Kopf nah, Flug, von oben/unten, unten rechts die Größe in der App
+node zeigen.js <id> /tmp/x.png alle       # alle Einzelbilder, die in die App kommen
+node zeigen.js <id> /tmp/x.png flug       # eine Haltung groß
+python3 vergleich.py "Aythya fuligula (male)" 6   # Fotos einer Commons-Kategorie als Tafel in /tmp/ref/, nennt auch Unterkategorien
+```
+
+## Eine Art beschreiben
+Maße in cm. Vogel schaut nach +x (rechts), oben +y, zum Betrachter +z. Stehende Vögel: Fußsohle bei y = 0. Schwimmende: Wasserlinie frei wählbar, `linie: y` angeben (Teil darunter ist unter Wasser, etwa das untere Drittel des Rumpfs).
+- `kette`: Mittellinie von der Schwanzwurzel bis zur Kopfmitte `[x, y, Halbmesser, Breite]`. Breite = z zu y (1 = rund, Enten 1.2 bis 1.3, Kopf .85 bis .98). Sie bestimmt den ganzen Umriss. Letzter Punkt = Kopfmitte, dessen Halbmesser ist das Maß `kr` für Kopfangaben. `halsAb`, `kopfAb`: Nummer des Kettenpunkts (auch Bruch), ab dem der Hals beginnt sich zu drehen und ab dem der Kopf starr ist.
+- `plus`: weich angesetzte Ellipsoide `[x, y, z, rx, ry, rz, k, minus]` (beidseitig): Stirn, Wangen, Brust, Haube. `k` = Weichheit in cm, `minus: true` trägt ab.
+- `farbe(p)`: Farbe des Kleingefieders. `p.x, p.y, p.z` cm im Ruhezustand, `p.s` 0..1 entlang der Kette, `p.v` −1 Bauch .. 1 Rücken, `p.kx, p.ky, p.kz` Kopfkoordinaten (Mitte 0, 1 = Kopfhalbmesser), `p.kopf` 0..1, `p.w` Zufall 0..1, `p.r` weiches Rauschen. Rückgabe `"#rrggbb"` oder `{ c, saum: [farbe, breite .05–.3], muster: [farbe, art, wert], glanz: 0–2, l: Länge ×, b: Breite, heb: abstehend, kahl: true }`. `c` darf `(t, q) => farbe` sein (t 0..1 Wurzel–Spitze, q −1..1 quer).
+  Muster-Arten: 1 Schaftstrich (wert = Breite), 2 Querbinden (Anzahl), 3 Spitze ab t, 4 Tropfenfleck (Größe), 5 Winkel (ab t), 6 eine Fahne, 7 feine Wellenlinien (Anzahl).
+- Hilfen für Zeichnungen in Kopf- oder Körperkoordinaten: `flaeche([[x,y],…], x, y, weichheit)`, `oval(cx, cy, rx, ry, x, y)`, `linie([[x,y],…], x, y, breite)` liefern 0..1; dazu `M(a, b, t)` mischen, `weich(a, b, x)`.
+- `schwinge(g, i, n, seite)`: Farbe der großen Federn (gleiche Rückgabe). g: `HS` Handschwingen (i 0 = außen), `AS` Armschwingen, `TF` Schirmfedern, `HD` Handdecken, `GD`/`MD`/`KD` große, mittlere, kleine Decken, `SF` Schulterfedern, `ST` Steuerfedern (i 0 = Mitte); unten `UG`, `UM`, `UK` Unterflügeldecken. seite `"o"`/`"u"`.
+- `fluegel` (angelegt): `schulter` = Bug, `spitze` = Spitze der Handschwingen, `hoehe`, `bogen` Wölbung nach oben, `schirm` Länge der Schirmfedern (0..1), `schulterfedern` 0..1.6 (wie weit sie den Flügel zudecken), `flanke` 0..0.4 (wie viel vom unteren Rand in den Flankenfedern steckt, bei Enten wichtig), `ende` Höhe an der Spitze.
+- `offen`: `ort` Schulter [x,y,z] im Flug, `arm`, `hand` Knochenlängen, `hs` Längen der Handschwingen von außen, `tiefe` Länge der Armschwingen, `nAS`, `breite`, `winkel` [außen, innen, Verlauf], `finger` Anzahl gefingerter Schwingen, `unterdecke`. Spannweite = 2·(ort.z + arm + hand + ~hs) nachrechnen!
+- `schwanz`: `ort`, `n`, `laengen` von der Mitte nach außen (so entsteht Gabel, Keil, runder Schwanz), `breite`, `ruhe` Fächerwinkel, `winkel` (+ = hängt), `spitz`, `locke(q)`.
+- `schnabel`: `ort` in kr vom Kopfmittelpunkt, `winkel`, `laenge`, `form` Schnitte `[t, oben, unten, halbe Breite, Schnabelspalte]` in cm, `bogen`, `flach`, `farbe(t, h, z, ob)`. `auge`: `ort` in kr, `r` in kr, `farbe`, `ring`, `pupille`, `vor`.
+- `bein`: `ort` Hüfte (muss im Körper stecken), `lauf`, `dicke`, `zehe`, `farbe`, `hose`/`hoseFarbe`/`hoseFeder` befiederter Schenkel, `fuss` [x, 0], `neig`, `schwimm` Schwimmhäute.
+- Schalter: `wasser` schwimmt, `gruendelt`, `taucht`, `sitzt`, `singt`, `kreist` (28 Bilder von unten), `gleiten` Flügelstellung im Segeln, `schlag` {amp, hub, falte}, `groesse` Pixel in der Ansicht.
+- `haltungen`: `ruhe`, `flug`, nach Bedarf `sitz`, `schlaf`, `putzen`, `picken`, `gruendeln`, `tauchen`, `singen`. Angaben: `kette` (gleich viele Punkte `[x, y, r]`, nur die Form wird gebogen, der Kopf bleibt starr und waagerecht wie in Ruhe, `kopf` dreht ihn), `gier` (Kopf drehen, − = zum Betrachter), `nick` (+ = hoch), `roll`, `schnabel` Öffnung, `faecher`, `schwanz`, `beine: false`/`"flug"`, `fluegel`.
+- Weibchen: zweites `art("<id>-w", { ...ARTEN.<id>, name: …, farbe, schwinge })` in derselben Datei.
+- Sonderbilder: `bilder(liste) { return [...liste, { id: "x0", haltung, blick }] }`.
+
+## In die App bringen
+`node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (rund acht Minuten). Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`.

@@ -18,7 +18,7 @@ async function lauf(b, [name, width, height]) {
     await p.goto(B + "#/mathe"); await p.waitForSelector("#haupt h2, #haupt h1"); await w(700);
     await p.click("#kMenue"); await w(300); await bild("menue");
     const m = await p.evaluate(() => { const e = document.querySelector("#gsMenue"), r = e.getBoundingClientRect(); return { n: e.querySelectorAll(".gs-menue-eintrag").length, rollt: e.scrollHeight - e.clientHeight, unten: r.bottom, namen: [...e.querySelectorAll(".gs-menue-eintrag")].map(x => x.innerText.trim()) }; });
-    t("Menü hat 14 Einträge, Sudoku und Krimi in einer Zeile", m.n === 14, m);
+    t("Menü hat 15 Einträge (Sammlung erst mit Vögeln oder Pflanzen sichtbar), je zwei kurze in einer Zeile", m.n === 15, m);
     t("Menü passt ganz auf den Bildschirm, ohne Rollen", m.rollt <= 1 && m.unten <= height, m);
     await p.click("#kMDunkel"); await w(300); t("Dunkler Modus schaltet", await p.evaluate(() => document.documentElement.classList.contains("gs-dunkel")));
     await einst(); await bild("einstellungen-dunkel"); await zu(); await p.evaluate(() => GSD.setzeDunkel(false));

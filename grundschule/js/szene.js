@@ -4,7 +4,7 @@
 window.Szene = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const E = { zeit: true, jahr: true, feste: true, spiel: true, aus: [] };          // Einstellungen
+const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, spiel: true, aus: [] };          // Einstellungen
 let uhr = null;                                                                     // gestellte Zeit (Tests), sonst die echte
 const jetzt = () => uhr ? new Date(uhr) : new Date();
 const ruhig = matchMedia("(prefers-reduced-motion:reduce)"), bewegt = () => E.spiel && !ruhig.matches;
@@ -36,6 +36,9 @@ function sonne(d) {
   return { h, mittag, auf: mittag - halb, unter: mittag + halb, hoehe: hoehe(h), max: hoehe(mittag) };
 }
 const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
+
+/* An zwei Tagen je Woche liegt statt des Sees eine Wiese da: je Datum fest, nie zwei Tage hintereinander */
+const wieseAm = d => { const t = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) + 3, w = Math.floor(t / 7), z = Math.abs(Math.sin(w * 127.1 + 311.7) * 43758.5) % 1, a = Math.floor(z * 3); return t % 7 === 1 + a || t % 7 === 5 + Math.floor(z * 30) % 2; };
 
 /* ---------- Licht: Höhe der Sonne → [oben, Mitte, Horizont, Schein um die Sonne, Licht auf dem Land] ---------- */
 const NACHT = ["#060b1e", "#0d1836", "#22365f", "#2c4170", [.13, .18, .33]], TAG = ["#9cc3e6", "#cfe2f1", "#f1f1ec", "#fffaf0", [1, 1, 1]];
@@ -77,8 +80,8 @@ function zeichne() {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), meer = jahr && feste.includes("ferien");
-  st = { d, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wl: H0 || Math.round(hoch * (meer ? .8 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), meer = jahr && feste.includes("ferien"), wiese = !!jahr && !feste.length && wieseAm(d);
+  st = { d, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wl: H0 || Math.round(hoch * (meer ? .8 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02;
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht); document.body.classList.toggle("sz-ruhe", !bewegt());
@@ -93,7 +96,7 @@ kanal.port1.onmessage = stueck;
 function* malen() {
   if (st.schlicht) { bereit = true; return; }
   yield* feldBauen(); if (st.jahr) yield* landBauen();
-  gestirne(); yield; wolken(); yield; yield* land(); bereit = true; el.classList.add("da");
+  gestirne(); yield; wolken(); yield; yield* land(); bereit = true; el.classList.add("da"); window.SzVoegel?.bauen(st); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen);
 }
 let bereit = false, gemalt = null;
 /* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
@@ -101,6 +104,11 @@ function lage() {
   if (!st.jahr) return; const { handy, wl, s: S } = st, B = breit, D = hoch - wl, H = hoch;
   st.haus = () => handy ? .63 : .69; st.huegel = (nr, x) => wl - HUEGEL[nr](x, S, B);
   st.ufer = u => { const q = Math.abs(u / B - .5) * 2; return H - D * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70, 4) - .3) * weich(.45, .7, q) + S * 5; };
+  /* Oberkante des vorderen Bodens: am See das Ufer, an Wiesentagen der vordere Hang */
+  st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
+  /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
+  st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
+  st.bach = y => { const t = klemm((y - wl) / D); return { x: B * (.60 - .20 * t + .05 * Math.sin(t * 7 + .6) * (.35 + t)), b: B * (.0035 + .05 * t ** 1.4) }; };
 }
 /* Ruhige Fläche unter der Landschaft: hell wie Papier oder tief wie der Nachthimmel, dazwischen nichts (Lesbarkeit) */
 function grundTon() {
@@ -250,7 +258,7 @@ const HUEGEL = [
 let ebenen, landKey = "", ebenenAlt = new Map();
 /* Tageslichtfassung aller Ebenen, einmal je Größe und Jahreszeit */
 function* landBauen() {
-  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; if (ebenenAlt.has(key)) { ebenen = ebenenAlt.get(key); landKey = key; return; } const fertig = [];
+  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.wiese, st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; if (ebenenAlt.has(key)) { ebenen = ebenenAlt.get(key); landKey = key; return; } const fertig = [];
   const K = KLEID[jahr], wi = jahr === "winter", nadel = K.nadel.map(rgb), laub = K.laub?.map(rgb), H = Math.ceil(290 * S), neu = (hh, q = dpr) => { const c = leinwand(breit * q, hh * q), x = c.getContext("2d"); x.setTransform(q, 0, 0, q, 0, 0); return [c, x]; };
   if (!meer) {
     fertig.push({ c: yield* gebirge(Math.round(breit * .8), Math.round(H * .8), x => HUEGEL[0](x, S, breit), .8, K.schnee, K.fels, S), h: H, dunst: st.held ? [.20, .84] : [.40, .90], tiefe: .1 });
@@ -265,13 +273,37 @@ function* landBauen() {
     }
   } else { const hh = 26 * S, [c, x] = neu(hh); for (const [a, b, h] of [[.0, .2, 15], [.12, .34, 8]]) { x.beginPath(); x.moveTo(breit * a - 5, hh); for (let i = 0; i <= 60; i++) { const u = i / 60; x.lineTo(breit * (a + (b - a) * u) - 5, hh - S * h * Math.sin(Math.PI * Math.min(1, u * .9 + .1)) ** .7 * (.6 + .6 * fbm(u * 6, h))); } x.lineTo(breit * b, hh); x.fillStyle = "#7c8f8a"; x.fill(); } fertig.push({ c, h: hh, dunst: [.55, .7], tiefe: .1 }); }
   /* Ufer vorn: rahmt links und rechts, die Mitte bleibt frei */
-  const vh = Math.ceil(hoch - wl + 235 * S), [c, x] = neu(vh), w = wuerfel(91), y0 = hoch - wl, ufer = u => st.ufer(u) - hoch + vh; yield;
-  if (!meer) { const tr = []; for (const [von, bis, n] of handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
+  if (st.wiese) { fertig.push(yield* wiese(K, wi, neu)); }
+  const vh = Math.ceil(hoch - wl + 235 * S), [c, x] = neu(vh), w = wuerfel(91), y0 = hoch - wl, ufer = u => st.boden(u) - hoch + vh; yield;
+  if (!meer) { const tr = []; for (const [von, bis, n] of st.wiese ? (handy ? [[-.04, .12, 4]] : [[-.02, .13, 8]]) : handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
     for (const [a, g, q] of tr.sort((a, b) => b[1] - a[1])) laub && q < (jahr === "herbst" ? .42 : .3) && g < 150 * S ? laubbaum(x, a, ufer(a) + 5, g * .86, laub[Math.floor(q * 91) % laub.length], w) : fichte(x, a, ufer(a) + 6, g, mix(nadel[Math.floor(q * 91) % nadel.length], [24, 40, 40], .18), w, wi); }
   x.beginPath(); x.moveTo(-5, vh); for (let i = -5; i <= breit + 6; i += 5) x.lineTo(i, ufer(i)); x.lineTo(breit + 5, vh); x.closePath(); const G = x.createLinearGradient(0, vh - y0, 0, vh), bo = meer ? rgb("#e6d6b4") : rgb(K.boden); G.addColorStop(0, css(bo)); G.addColorStop(1, css(mix(bo, wi ? [196, 210, 228] : [40, 60, 50], wi ? .5 : .45))); x.fillStyle = G; x.fill();
-  x.lineCap = "round"; for (let i = 0; i < breit / (wi ? 9 : 2.6); i++) { const a = w() * breit, q = Math.abs(a / breit - .5) * 2; if (q < (handy ? .5 : .6) || w() > (q - .45) * 1.5) continue; const y = ufer(a) + 3 + w() * (hoch - st.ufer(a)) * .8, l = S * (7 + w() * 15) * (meer ? 1.7 : 1), k = (w() - .45) * l * .7; x.strokeStyle = css(mix(rgb(meer ? "#9aa56c" : K.halm), w() > .5 ? [250, 240, 205] : [40, 55, 45], w() * .4), .85); x.lineWidth = .7 + w() * .7; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + k * .2, y - l * .6, a + k, y - l); x.stroke(); }
+  if (st.wiese) zaun(x, vh - hoch, wi);
+  x.lineCap = "round"; for (let i = 0; i < breit / (wi ? 9 : st.wiese ? .9 : 2.6); i++) { const a = w() * breit, q = st.wiese ? 1 : Math.abs(a / breit - .5) * 2; if (q < (handy ? .5 : .6) || w() > (q - .45) * 1.5) continue; const y = ufer(a) + 3 + w() * (hoch - st.boden(a)) * .8, l = S * (7 + w() * 15) * (meer ? 1.7 : 1), k = (w() - .45) * l * .7; x.strokeStyle = css(mix(rgb(meer ? "#9aa56c" : K.halm), w() > .5 ? [250, 240, 205] : [40, 55, 45], w() * .4), .85); x.lineWidth = .7 + w() * .7; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + k * .2, y - l * .6, a + k, y - l); x.stroke(); }
   fertig.push({ c, h: vh, dunst: [0, 0], tiefe: 1, vorn: true });
   if (ebenenAlt.size > 2) ebenenAlt.delete(ebenenAlt.keys().next().value); ebenenAlt.set(key, fertig); ebenen = fertig; landKey = key;
+}
+/* Wiese: sanfte Wellen bis zum Horizont, nach vorn größer und satter, ein Bach schlängelt sich hindurch */
+function* wiese(K, wi, neu) {
+  const { wl, s: S } = st, D = hoch - wl, hh = Math.ceil(D + 14 * S), [c, x] = neu(hh), w = wuerfel(133), o = hh - D, bo = rgb(K.boden), fern = mix(bo, wi ? [214, 226, 240] : [206, 210, 160], .45), nah = mix(bo, wi ? [205, 218, 234] : rgb(K.halm), .35), W = 7;
+  for (let i = 0; i < W; i++) { const t = i / (W - 1), y0 = o + D * t ** 1.7 * .92 - (i ? 0 : 5 * S), f = mix(mix(fern, nah, t), i % 2 ? [255, 246, 205] : [58, 84, 60], wi ? .03 : .07), a = S * (2.5 + 9 * t), G = x.createLinearGradient(0, y0 - a, 0, y0 + D * .3); G.addColorStop(0, css(mix(f, [255, 250, 215], .16))); G.addColorStop(1, css(f)); x.fillStyle = G; x.beginPath(); x.moveTo(-5, hh); for (let u = -5; u <= breit + 8; u += 8) x.lineTo(u, y0 - a * (fbm(u / S / (90 + 240 * t) + i * 5.3, i * 3.1, 3) * 2 - .9)); x.lineTo(breit + 8, hh); x.fill(); yield; }
+  x.lineCap = "round"; const n = Math.min(5200, breit * 2.4) * (wi ? .12 : 1); for (let i = 0; i < n; i++) { const t = (i / n), y = o + D * t ** 1.5, a = w() * breit, l = S * (1.2 + 10 * t ** 1.4) * (.6 + w() * .8); if (fbm(a / S / 46, y / S / 9 + 4, 2) < .3 + w() * .25) continue; x.strokeStyle = css(mix(rgb(K.halm), w() > .55 ? [246, 240, 196] : [52, 78, 50], w() * .55), .30 + .4 * t); x.lineWidth = .5 + t * .8; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + l * .05, y - l * .6, a + (w() - .45) * l * .7, y - l); x.stroke(); if (i % 260 === 0) yield; }
+  return { c, h: hh, dunst: [.42, .01], tiefe: .85, grund: true };
+}
+function bach(c) {
+  const { wl, h } = st, D = hoch - wl, L = [], R = []; for (let y = wl + 3 * st.s; y <= hoch + 6; y += 2) { const b = st.bach(y), r = (rausch(y / 7, 3) - .5) * b.b * .5; L.push([b.x - b.b / 2 + r, y]); R.push([b.x + b.b / 2 + r * .6, y]); }
+  const pfad = d => { c.beginPath(); L.forEach(([x, y], i) => i ? c.lineTo(x, y + d) : c.moveTo(x, y + d)); for (let i = R.length - 1; i >= 0; i--) c.lineTo(R[i][0], R[i][1] + d); c.closePath(); }, wi = st.jahr === "winter", l = h.licht;
+  pfad(-1.4 * st.s); c.fillStyle = css((wi ? [150, 168, 190] : [70, 88, 54]).map((v, i) => v * l[i]), .75); c.fill();
+  pfad(0); const G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(mix(h.farben[2], h.farben[1], .2))); G.addColorStop(1, css(mix(mix(h.farben[1], h.farben[0], .5), [30, 52, 74], .22))); c.fillStyle = G; c.fill();
+}
+/* Alter Weidezaun mit zwei Drähten */
+function zaun(x, dy, wi) {
+  const P = st.sitze.filter(p => p.art === "pfosten"), S = st.s, w = wuerfel(61); if (!P.length) return;
+  x.strokeStyle = "rgba(70,72,74,.75)"; x.lineWidth = Math.max(.6, .8 * S); const E = { ...P.at(-1), x: P.at(-1).x + (P[1].x - P[0].x) }; E.y = st.boden(E.x) - E.h;
+  for (const t of [.2, .55]) { x.beginPath(); [...P, E].forEach((p, i, a) => { const X = p.x + p.neig * p.h * (1 - t), Y = p.y + dy + p.h * t; if (!i) return x.moveTo(X, Y); const v = a[i - 1], m = (v.x + p.x) / 2; x.quadraticCurveTo(m, (v.y + v.h * t + p.y + p.h * t) / 2 + dy + 3.4 * S, X, Y); }); x.stroke(); }
+  for (const p of P) { x.save(); x.translate(p.x, p.y + dy + p.h + 4 * S); x.rotate(p.neig); const h = p.h + 4 * S, b = p.b, G = x.createLinearGradient(-b, 0, b, 0); G.addColorStop(0, "#a3988a"); G.addColorStop(.45, "#85796c"); G.addColorStop(1, "#574e47"); x.fillStyle = G; x.beginPath(); x.moveTo(-b, 0); x.lineTo(-b * .92, -h + b * .3); x.quadraticCurveTo(-b * .5, -h - b * .14, b * .2, -h); x.lineTo(b * .9, -h + b * .22); x.lineTo(b, 0); x.fill();
+    x.strokeStyle = "rgba(48,40,34,.35)"; x.lineWidth = Math.max(.4, .55 * S); for (let i = 0; i < 4; i++) { const u = (w() - .5) * b * 1.5, a = -h * (.15 + w() * .2); x.beginPath(); x.moveTo(u, -h + b * .4 + w() * 6); x.quadraticCurveTo(u + w() * 1.500 - .7, -h * .5, u, a); x.stroke(); }
+    x.fillStyle = "rgba(225,214,196,.5)"; x.beginPath(); x.ellipse(0, -h + b * .12, b * .8, b * .2, 0, 0, 7); x.fill(); if (wi) { x.fillStyle = "#f6f9fd"; x.beginPath(); x.moveTo(-b * 1.05, -h + b * .35); x.quadraticCurveTo(-b * .9, -h - b * .75, 0, -h - b * .8); x.quadraticCurveTo(b * .95, -h - b * .7, b * 1.05, -h + b * .3); x.quadraticCurveTo(0, -h + b * .65, -b * 1.05, -h + b * .35); x.fill(); } x.restore(); }
 }
 function haus(c, x, y, s, wi) { c.save(); c.translate(x, y); c.scale(s, s); const p = (f, ...q) => { c.fillStyle = f; c.beginPath(); q.forEach(([a, b], i) => i ? c.lineTo(a, b) : c.moveTo(a, b)); c.fill(); };
   p("#d9d2c5", [-17, 2], [-17, -10], [17, -10], [17, 2]); p("#c3bbae", [6, 2], [6, -10], [17, -10], [17, 2]); p(wi ? "#eef3f9" : "#6f5d57", [-20, -9], [-14, -20], [14, -20], [20, -9]); p("#d9d2c5", [-4, -14], [-4, -27], [4, -27], [4, -14]); p(wi ? "#f4f7fb" : "#5d4d49", [-5.5, -26], [0, -37], [5.5, -26]); c.fillStyle = "#59636d"; for (const f of FENSTER) c.fillRect(...f); c.restore(); }
@@ -285,17 +317,24 @@ function* land() {
     x.globalCompositeOperation = "multiply"; x.fillStyle = css(L.map(v => 255 * v * k)); x.fillRect(0, 0, B, H); x.globalCompositeOperation = "destination-in"; x.drawImage(e.c, 0, 0); x.globalCompositeOperation = "source-atop";
     if (e.dunst[1]) { const G = x.createLinearGradient(0, H * .1, 0, H); G.addColorStop(0, css(hor, e.dunst[0])); G.addColorStop(1, css(hor, e.dunst[1])); x.fillStyle = G; x.fillRect(0, 0, B, H); }
     if (st.zeit && st.g.sonne && h.tief > .03) { const q = B / breit, R = breit * .42 * q, G = x.createRadialGradient(g.x * q, H * .5, 0, g.x * q, H * .5, R), a = .55 * h.tief * (1 - e.tiefe * .72) * (st.dunkel ? .3 : 1); G.addColorStop(0, css(h.schein, a)); G.addColorStop(1, css(h.schein, 0)); x.fillStyle = G; x.fillRect(0, 0, B, H); }
-    x.globalCompositeOperation = "source-over"; c.drawImage(tmp, 0, (e.vorn ? hoch : wl + 1) - e.h, breit, e.h); };
-  for (const e of ebenen) { if (e.vorn) continue; male(e); if (e.nr === 3) fenster(c); yield; }
+    x.globalCompositeOperation = "source-over"; c.drawImage(tmp, 0, (e.vorn || e.grund ? hoch : wl + 1) - e.h, breit, e.h); };
+  for (const e of ebenen) { if (e.vorn || e.grund) continue; male(e); if (e.nr === 3) fenster(c); yield; }
   if (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12)) { const G = c.createLinearGradient(0, wl - 70 * st.s, 0, wl + 4); G.addColorStop(0, css(hor, 0)); G.addColorStop(.75, css(hor, st.feste.includes("halloween") ? .75 : .45)); G.addColorStop(1, css(hor, .3)); c.fillStyle = G; c.fillRect(0, wl - 70 * st.s, breit, 74 * st.s); }
-  window.SzFeste?.land?.(c, st);
+  st.ton = { L, k: 1 - (wi ? .16 : .42) * gegen, hor }; window.SzFeste?.land?.(c, st);
+  if (st.wiese) { male(ebenen.find(e => e.grund)); bach(c); yield; male(ebenen[ebenen.length - 1]); vornMerken(tmp, ebenen[ebenen.length - 1].h); window.SzFeste?.vorn?.(c, st); return fertig(); }
   /* See: spiegelt, was darüber liegt, nach vorn dunkler und welliger */
   const D = hoch - wl, q = 1; spiegel ||= leinwand(1, 1); masse(spiegel, breit * q, wl * q); const x = spiegel.getContext("2d"); x.clearRect(0, 0, breit, wl); x.drawImage(hi, 0, 0, HB, HH * wl / hoch, 0, 0, breit, wl); x.drawImage(ge, 0, 0, ge.width, wl * dpr, 0, 0, breit, wl); x.globalAlpha = .8; x.drawImage(wo, 0, 0, wo.width, wo.height, 0, 0, breit, hoch * .8); x.globalAlpha = 1; x.drawImage(la1, 0, 0, la1.width, wl * dpr, 0, 0, breit, wl); yield;
   for (let y = 0; y < D;) { const t = y / D, sh = 1 + t * 1.6, a = (.4 + t * 5) * st.s, o = Math.sin(y * 1.9 / (1 + t * 2.4)) * a + Math.sin(y * .73 + 2) * a * .6, qy = Math.max(0, wl - 2 - y * (st.meer ? 3.4 : 1.55) - Math.sin(y * 1.3) * t * 5); c.drawImage(spiegel, 0, qy, breit, sh + .6, o - 6, wl + y, breit + 12, sh + .6); y += sh; }
   yield;
   const tief = mix([24, 52, 74], [8, 14, 30], st.dunkelheit).map((v, i) => v * (.35 + .65 * L[i])), G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(tief, .06)); G.addColorStop(1, css(tief, st.jahr === "winter" ? .30 : .38)); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
   const U = c.createLinearGradient(0, wl - 1, 0, wl + 3 * st.s); U.addColorStop(0, css(mix(h.schein, [255, 255, 255], .3), 0)); U.addColorStop(.5, css(mix(hor, [255, 255, 255], .35 * (1 - h.nacht)), .55)); U.addColorStop(1, css(hor, 0)); c.fillStyle = U; c.fillRect(0, wl - 1, breit, 4 * st.s);
-  male(ebenen[ebenen.length - 1]); window.SzFeste?.vorn?.(c, st); fertig();
+  male(ebenen[ebenen.length - 1]); vornMerken(tmp, ebenen[ebenen.length - 1].h); window.SzFeste?.vorn?.(c, st); fertig();
+}
+/* Böschung und Bäume vorn im fertigen Licht, damit Vögel dahinter verschwinden können (js/szene-voegel.js) */
+let vornC; function vornMerken(t, h) {
+  vornC ||= leinwand(1, 1); masse(vornC, t.width, t.height); const x = vornC.getContext("2d"); x.globalCompositeOperation = "copy"; x.drawImage(t, 0, 0); const q = t.height / h, von = st.wl + 14;
+  if (st.held) { const o = hoch - h, G = x.createLinearGradient(0, (von - o) * q, 0, (hoch - 6 - o) * q); for (let i = 0; i < 9; i++) G.addColorStop(i / 8, css(st.grund, weich(0, 1, i / 8))); x.globalCompositeOperation = "source-atop"; x.fillStyle = G; x.fillRect(0, 0, t.width, t.height); }
+  st.vorn = { c: vornC, y: hoch - h };
 }
 function fenster(c) { const an = !st.zeit ? 0 : klemm((2 - st.h.H) / 4); if (an < .03) return; const x = st.haus() * breit, y = st.wl + 1 - HUEGEL[3](x, st.s, breit) + 2, s = st.s * 1.05; c.save(); c.translate(x, y); c.scale(s, s); c.globalAlpha = an; c.fillStyle = "#ffd894"; FENSTER.forEach((f, i) => i !== 3 && c.fillRect(...f)); c.globalCompositeOperation = "lighter"; const G = c.createRadialGradient(0, -5, 0, 0, -5, 46); G.addColorStop(0, "rgba(255,180,90,.30)"); G.addColorStop(1, "rgba(255,180,90,0)"); c.fillStyle = G; c.fillRect(-46, -51, 92, 60); c.restore(); }
 
@@ -436,9 +475,9 @@ function bild(t) {
   const B = bewegt();
   const weit = st.held ? scrollY : 0; c.save(); c.translate(0, -weit);
   /* Sterne funkeln, das Licht glitzert auf dem Wasser */
-  if (bereit && st.jahr && st.zeit && !st.dunkel) glitzer(c, t);
+  if (bereit && st.jahr && st.zeit && !st.dunkel && !st.wiese) glitzer(c, t);
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
-  if (bereit && weit < hoch) window.SzFeste?.bild(c, dt, t, st, B); c.restore();
+  if (bereit && weit < hoch) { window.SzPflanzen?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
   const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = sicht + (st.jahr ? 4 : 20), fl = flocke();
   if (zeiger) { for (const o of orte) schieben(o, zeiger, t); zeiger.ax = zeiger.x; zeiger.ay = zeiger.y; }
   for (const o of orte) if (o.k.jahr === "winter" && t - o.k.wach < 260) rutschen(o, t);
@@ -476,7 +515,7 @@ document.addEventListener("pointerdown", e => {
   if (!st) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
   if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY + (st.held ? scrollY : 0);
   if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); return; }
-  window.SzFeste?.klick(x, y, st);
+  if (window.SzFeste?.klick(x, y, st)) return; window.SzPflanzen?.klick(x, y);
 });
 let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() => { if (!st) return; const [b, h] = masseSeite(); if (b !== breit || h !== sicht) zeichne(); }, 120); });
 setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);
@@ -487,6 +526,8 @@ function an() { const dk = document.documentElement.classList.contains("gs-dunke
   /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
   if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) el.classList.remove("da");
   zeichne(); }
-function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
-return { E, an, aus, fallen, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
+/* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
+const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
+return { E, kante, rege: () => st && start(), an, aus, fallen, wieseAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();

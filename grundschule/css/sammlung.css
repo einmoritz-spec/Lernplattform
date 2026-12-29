@@ -1,0 +1,82 @@
+/* Sammlung (js/sammlung.js): Antippen auf der Startseite, Namensschild, Seite #/sammlung */
+
+/* Antippen auf der Startseite: kein blaues Kästchen des Browsers, und langes Drücken markiert keinen Text in der Nähe */
+body.startseite{-webkit-tap-highlight-color:transparent}
+body.startseite #haupt{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body.startseite #haupt :is(input,textarea,[contenteditable]){-webkit-user-select:text;user-select:text}
+html.sm-hand,html.sm-hand body.startseite,html.sm-hand body.startseite *{cursor:pointer}
+
+/* Namensschild */
+#smSchild{position:fixed;left:0;top:0;z-index:55;display:flex;align-items:center;gap:8px;min-height:44px;max-width:min(300px,calc(100vw - 20px));padding:6px 10px 6px 16px;border-radius:22px;text-decoration:none;color:#101828;
+  background:rgba(255,255,255,.97);box-shadow:0 1px 2px rgba(20,30,60,.08),0 8px 26px rgba(20,30,60,.18);opacity:0;transition:opacity .24s;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#smSchild.an{opacity:1}
+#smSchild span{display:flex;flex-direction:column;min-width:0}
+#smSchild b{font-size:15px;font-weight:800;line-height:1.25}
+#smSchild small{font-size:12.5px;font-weight:700;line-height:1.3;color:#5b6270}
+#smSchild .neu{color:#17754a}
+#smSchild svg{flex:none;width:16px;height:16px;color:#7a8190}
+#smSchild:focus:not(:focus-visible){outline:0}
+body.sz-nacht #smSchild,html.gs-dunkel #smSchild{color:#fff;background:rgba(30,38,60,.97);box-shadow:0 8px 26px rgba(0,0,0,.4)}
+body.sz-nacht #smSchild small,html.gs-dunkel #smSchild small{color:#b9c1d0}
+body.sz-nacht #smSchild .neu,html.gs-dunkel #smSchild .neu{color:#7fdcae}
+
+/* Seite */
+.sm{--sm-grund:linear-gradient(#eaf0f3,#f4f4ef)}
+html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
+.sm-gross{--sm-grund:linear-gradient(#e3ecf1,#f4f4ef)}
+.sm-kopf{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin:0 0 22px}
+.sm-kopf p{margin:0;font-size:15px;font-weight:600;color:var(--grau)}.sm-kopf p b{color:var(--tinte)}
+.sm-wahl{display:inline-flex;padding:3px;border-radius:12px;background:var(--flaeche)}
+.sm-wahl :is(a,button){display:flex;align-items:center;min-height:40px;padding:0 18px;border-radius:9px;font-size:15px;font-weight:700;color:var(--grau);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.sm-wahl .an{background:var(--karte);color:var(--tinte);box-shadow:0 1px 3px rgba(30,38,51,.12)}
+.sm-teil{margin:0 0 36px}
+.sm-teil h3{margin:0 0 12px;font-size:17px;font-weight:800}.sm-teil h3 small{margin-left:8px;font-size:14px;font-weight:700;color:var(--hell)}
+.sm-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px 16px}
+.sm-k{display:block;min-width:0;text-decoration:none;color:var(--tinte);-webkit-tap-highlight-color:transparent}
+.sm-k canvas{display:block;width:100%;aspect-ratio:4/3;box-sizing:border-box;border-radius:16px;background:var(--sm-grund);transition:transform .18s}
+.sm-k b{display:block;margin-top:9px;font-size:15.5px;font-weight:800;line-height:1.3;overflow-wrap:break-word;hyphens:auto}
+.sm-k small{display:block;font-size:13px;font-weight:600;line-height:1.4;color:var(--grau)}
+.sm-k.zu canvas{background:var(--flaeche)}
+.sm-k.zu small{margin-top:8px}
+.sm-neu{font-style:normal;font-weight:800;color:#17754a}html.gs-dunkel .sm-neu{color:#7fdcae}
+@media (hover:hover){a.sm-k:hover canvas{transform:translateY(-3px)}}
+@media (hover:none){a.sm-k:active canvas{transform:scale(.97)}}
+.sm-leer{margin:0 0 34px;font-size:16.5px;font-weight:600;color:var(--grau)}
+
+/* Großansicht */
+.sm-gross{align-items:center;padding:20px}
+.sm-blatt{position:relative;display:grid;grid-template-columns:1.25fr 1fr;width:min(860px,100%);max-height:100%;overflow:auto;border-radius:22px;background:var(--karte);box-shadow:0 24px 80px rgba(20,28,50,.3)}
+.sm-bild{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px 20px 18px;background:var(--sm-grund)}
+.sm-bild canvas{width:100%;aspect-ratio:4/3}
+.sm-bild .sm-wahl{background:rgba(255,255,255,.55)}html.gs-dunkel .sm-bild .sm-wahl{background:rgba(0,0,0,.22)}
+.sm-text{padding:34px 28px 28px;align-self:center}
+.sm-text h2{margin:0;padding-right:30px;font-size:27px;font-weight:800;line-height:1.2;overflow-wrap:break-word;hyphens:auto}
+.sm-text p{margin:0;font-size:15.5px;font-weight:600;line-height:1.5}
+.sm-text .sm-lat{margin-top:4px;color:var(--grau)}
+.sm-text .sm-wann{margin-top:8px;color:var(--grau)}
+.sm-jahr{display:flex;gap:3px;margin:24px 0 22px}
+.sm-jahr i{flex:1;padding-top:9px;font-style:normal;text-align:center;position:relative}
+.sm-jahr i::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-radius:3px;background:var(--linie)}
+.sm-jahr i.an::before{background:#2f9866}
+.sm-jahr span{font-size:12px;font-weight:700;color:var(--grau)}
+.sm-jahr .jetzt span{display:inline-block;min-width:20px;border-radius:10px;line-height:20px;background:var(--tinte);color:var(--karte)}
+.sm-tun:not(:empty){margin-top:18px}
+.sm-tun .knopf{display:inline-flex;align-items:center;gap:8px;min-height:44px}.sm-tun svg{width:19px;height:19px}
+.sm-zu{position:absolute;right:10px;top:10px;z-index:1;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--grau)}
+.sm-zu svg{width:21px;height:21px}
+@media (max-width:640px){
+  .sm-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  .sm-gross{align-items:flex-end;padding:0}
+  .sm-blatt{grid-template-columns:1fr;border-radius:22px 22px 0 0;max-height:94dvh}
+  .sm-bild{padding:26px 20px 14px}
+  .sm-text{padding:20px 22px calc(26px + env(safe-area-inset-bottom));align-self:auto}
+  .sm-jahr{margin:18px 0 16px}
+}
+@media print{#smSchild{display:none}}
+
+/* Punkt am Zeichen im Menü: neue Funde */
+#kSammlung{position:relative}
+.gs-menue-zeile>.gs-menue-eintrag svg{flex:none}
+.gs-menue-zeile>.gs-menue-eintrag+.gs-menue-eintrag{flex:none;width:134px}
+.gs-menue-zeile>.gs-menue-eintrag:has(+.gs-menue-eintrag){padding-right:2px}
+.sm-punkt{position:absolute;left:26px;top:8px;width:9px;height:9px;border-radius:50%;background:#2f9866;box-shadow:0 0 0 2px var(--karte)}
