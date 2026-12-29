@@ -2193,7 +2193,46 @@ const NUR_PLANUNG = new URLSearchParams(location.search).has("planung");
 const NUR_AB_LINK = new URLSearchParams(location.search).has("arbeitsblatt");
 const nurAB = () => { if (NUR_AB_LINK) return true; try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
 let routeNr = 0;
-async function route() {
+/* ---------- Seitenwechsel: erst holen, dann weich überblenden (js/uebergang.js) ---------- */
+const hashTeile = h => h.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
+/* Was die Seite zuerst zeigt: ihre Daten und Skripte, dazu die Bilder der ersten Karten */
+async function vorladen(h) {
+  if (!restDa) return;
+  const p = hashTeile(h), handy = matchMedia("(max-width:700px)").matches;
+  if (!p[0]) await Uebergang.hoechstens(Uebergang.holen([...faecherSichtbar(), "gestalten", "arbeitsblatt"].map(f => `bilder/symbol-${f}${document.documentElement.classList.contains("gs-dunkel") ? "-dunkel" : ""}.svg`)), 260);
+  else if (p[0] === "thema") {
+    const il = window.Themenbild?.von({ fach: p[1], id: p[2] });
+    await Promise.all([thema(p[1], p[2]).catch(() => { }), il && Uebergang.hoechstens(Uebergang.holen([il.src]), 260)]);
+  } else if (FAECHER[p[0]] && !p[2]) {
+    const liste = Z.index.filter(t => t.fach === p[0] && passtLand(t) && passtKlasse(t)), felder = new Set();
+    const erste = FAECHER[p[0]].bereiche.filter(b => !p[1] || b[0] === p[1]).flatMap(b => liste.filter(t => t.bereich === b[0])).filter(t => !t.feld || !felder.has(t.feld) && felder.add(t.feld)).slice(0, 8);
+    await Uebergang.hoechstens(Uebergang.holen(erste.map(t => window.Themenbild?.von(t)).filter(Boolean).map(il => handy ? il.q : il.src)), 260);
+  } else if (p[0] === "gestalten") {
+    if (["planung", "jahr", "beobachtungen"].includes(p[1])) await planungLaden();
+    else if (p[1] === "didaktik") await didaktikLaden();
+    else await Promise.all([klassenleben(), p[2] && klassenlebenVorbereiten()]);
+  } else if (p[0] === "referendariat") await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]);
+}
+/* Überblendet wird zwischen den Seiten des Portals. Tafel und Arbeitsblatt haben ihre eigene Vollbild-Anzeige,
+   Klassenleben-Karten und Zeitschriften wechseln innerhalb ihrer Seite selbst. */
+function blendet(von, nach) {
+  if (!restDa || von == null || NUR_TAFEL || NUR_PLANUNG || nurAB() || GSLader.voll(GSLader.art(von)) || GSLader.voll(GSLader.art(nach))) return false;
+  const [v, n] = [hashTeile(von), hashTeile(nach)];
+  return !(v[0] === n[0] && (v[0] === "zeitschriften" || v[0] === "gestalten" && v[1] === n[1] && v[2] === n[2]));
+}
+let gezeigt = null, wechselNr = 0;
+async function wechsel() {
+  const von = gezeigt, nach = location.hash, nr = ++wechselNr;
+  if (!blendet(von, nach)) return route();
+  fensterZu();   // sofort, damit ein beim Warten geöffnetes Fenster (Suche) danach offen bleibt
+  const linie = setTimeout(() => document.body.classList.add("wartet"), 150);
+  try { await Uebergang.hoechstens(vorladen(nach), 2500); } finally { clearTimeout(linie); if (nr === wechselNr) document.body.classList.remove("wartet"); }
+  if (nr !== wechselNr) return;   // inzwischen weitergeklickt
+  await Uebergang.los(() => nr === wechselNr ? route(true) : null, von, nach);
+}
+const fensterZu = () => $$(".overlay").forEach(o => o.hidden = true);
+async function route(fensterSchonZu) {
+  gezeigt = location.hash;
   if (window.KLeben?.ueberspringen()) return;   // nur die Klassenleben-Karte wurde geschlossen
   const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
   /* geteiltes Tafeltool (…/grundschule/?tafel): nur die Klassenwerkzeuge, kein Portal */
@@ -2214,7 +2253,7 @@ async function route() {
   if (p[0] === "thema" && UMBENANNT[p[1] + "/" + p[2]]) { location.replace("#/thema/" + [UMBENANNT[p[1] + "/" + p[2]], ...p.slice(3)].join("/")); return; }
   const hoehe = window.LP_ZURUECK?.scrollHolen() || 0;
   document.body.classList.remove("start", "startseite", "gescrollt");
-  $$(".overlay").forEach(o => o.hidden = true);
+  if (fensterSchonZu !== true) fensterZu();
   if (p[0] !== "thema") ThemaNav.weg();
   window.scrollTo(0, 0);
   beobachter?.disconnect(); sichtAbbrechen();
@@ -2231,6 +2270,7 @@ async function route() {
     laderT = setTimeout(() => { wache.disconnect(); document.body.classList.remove("laedt"); zeigeLader(art, h); }, 700);
   } else document.body.classList.remove("laedt");
   try { await routeZeigen(p); } finally { fertig(); }
+  if (nr === routeNr) { Uebergang.bilder(haupt()); dispatchEvent(new Event("gs-seite")); }   // Seite steht: Filme und Modelle der alten räumen dann auf
   if (hoehe && nr === routeNr) scrollWieder(hoehe, () => nr === routeNr);
   zaehler();
   window.Mobil?.nachRoute();
@@ -2273,7 +2313,12 @@ async function routeZeigen(p) {
 
 /* ---------- Ereignisse ---------- */
 function binden() {
-  window.addEventListener("hashchange", route);
+  window.addEventListener("hashchange", wechsel);
+  /* schon beim Antippen oder Verweilen mit der Maus holen, was die nächste Seite zuerst zeigt */
+  const vorab = e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && a.getAttribute("href") !== location.hash) vorladen(a.getAttribute("href")).catch(() => { }); };
+  let verweilt = 0;
+  document.addEventListener("pointerdown", e => { if (!e.button) vorab(e); }, { passive: true });
+  document.addEventListener("pointerover", e => { clearTimeout(verweilt); if (e.pointerType === "mouse") verweilt = setTimeout(vorab, 90, e); }, { passive: true });
   /* Tafel: beim Zeigen auf den Knopf schon laden – beim Klick ist sie dann meist sofort da */
   /* PDF-Leser: beim Zeigen auf eine Seitenangabe schon laden */
   document.addEventListener("pointerover", e => { if (e.target.closest?.("[data-buch], [data-pdf], [data-zsheft]")) window.PdfLeser?.vorladen(); }, { passive: true });

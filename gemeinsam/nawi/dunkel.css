@@ -118,6 +118,7 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .gruppe h2{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
 :where(html.gs-dunkel) .thema-karte2{background:var(--flaeche);box-shadow:var(--schatten)}
 :where(html.gs-dunkel) .bild-raster img{background:#181e2b}
+:where(html.gs-dunkel) .tk-bild{outline:1px solid var(--linie)}
 :where(html.gs-dunkel) .tk-text{color:var(--grau)}
 :where(html.gs-dunkel) .tk-stand{color:var(--gruen)}
 :where(html.gs-dunkel) .zurueck{color:var(--grau)}
@@ -215,6 +216,7 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .ue-wahl .richtig{border-color:#5ae28c;background:#1e3839}
 :where(html.gs-dunkel) .ue-wahl .richtig i{border-color:#54e88b}
 :where(html.gs-dunkel) .ue-gegeben dt{color:var(--grau)}
+:where(html.gs-dunkel) .ue-rechnung{color:color-mix(in srgb,var(--fach) 52%,#fff)}
 :where(html.gs-dunkel) .ue-zahl input,:where(html.gs-dunkel) .ue-zahl select,:where(html.gs-dunkel) .ue-luecken select{border:1.5px solid var(--linie-stark);background:var(--flaeche);color:var(--text)}
 :where(html.gs-dunkel) .ue-luecken .an{border-color:color-mix(in srgb,var(--fach) 60%,#fff)}
 :where(html.gs-dunkel) .ueben :is(input, select).falsch,:where(html.gs-dunkel) .t-frage :is(input, select).falsch{border-color:#f43f5e;background:#332331}

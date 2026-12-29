@@ -30,7 +30,7 @@ function kopf(r) {
 /* ---------- Startseite ---------- */
 function themaKarte(t) {
   const n = S.stand(t.id);
-  return `<a class="thema-karte2" href="#/t/${t.id}" style="--farbe:${farbe(t)}"><span class="tk-titel">${txt(t.titel)}${ea(t)}</span><span class="tk-text">${txt(t.inhalte)}</span>${n ? `<span class="tk-stand">${icon('ok')}${n} ${n === 1 ? 'Runde' : 'Runden'} geschafft</span>` : ''}</a>`;
+  return `<a class="thema-karte2${t.bild ? ' mit-bild' : ''}" href="#/t/${t.id}" style="--farbe:${farbe(t)}">${t.bild ? `<img class="tk-bild" src="${esc(t.bild)}" alt="" width="60" height="60" loading="lazy" decoding="async">` : ''}<span class="tk-titel">${txt(t.titel)}${ea(t)}</span><span class="tk-text">${txt(t.inhalte)}</span>${n ? `<span class="tk-stand">${icon('ok')}${n} ${n === 1 ? 'Runde' : 'Runden'} geschafft</span>` : ''}</a>`;
 }
 const gruppen = (s) => themenDer(s).map(({ b, l }) => `<section class="gruppe" style="--farbe:${b.farbe || F.farbe}"><h2>${txt(b.titel)}</h2><div class="themen-raster">${l.map(themaKarte).join('')}</div></section>`).join('');
 

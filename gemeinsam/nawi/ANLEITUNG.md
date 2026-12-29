@@ -23,6 +23,7 @@ export default {
   bereiche: [{ id: 'zelle', titel: 'Zellen', farbe: '#0f766e' }, …],  // Überschriften innerhalb einer Stufe, Reihenfolge zählt
   themen: [{ id: 'zellen-mikroskop', stufe: '7-8', bereich: 'zelle', titel: 'Zellen unter dem Mikroskop',
     inhalte: 'Tierzelle, Pflanzenzelle, Mikroskop', stichworte: 'nur für die Suche', ea: false,
+    bild: 'bilder/karten/zellen-mikroskop.webp',                      // optional: kleines Bild auf der Themenkarte, quadratisch, 144 px oder svg, weißer Grund. Fremdes Bild nur, wenn es mit Quelle auch im Thema steht
     laden: () => import('./themen/zellen-mikroskop.js') }],
   module: { osmose: () => import('./module/osmose.js') },
   werkzeuge: [{ id: 'pse', titel: 'Periodensystem', text: 'kurz', icon: 'werkzeug', laden: () => import('./module/pse.js') }], // eigene Seiten, optional
@@ -83,6 +84,10 @@ Alle: `frage`, dazu `bild?` (wie oben), `tipp?`, `erkl?` (ein, zwei Sätze nach 
 { art: 'offen', frage, muster: 'Musterlösung', punkte: ['Das sollte vorkommen'], zeilen: 4 }
 ```
 `tol` ist relativ (0.02 = 2 %), `st` die Nachkommastellen in der Lösung.
+
+**Rechnen im Antwortfeld:** In `zahl` darf statt der Zahl eine Rechnung stehen, etwa `12,5 : 36,5` oder `-lg(1,8·10^-5)`. Das Ergebnis erscheint daneben (`js/rechnen.js`).
+
+**Bildschirmtastatur:** `zahl` öffnet die Ebene `rechnen`. Mit `tastatur: 'name'` nimmt eine Aufgabe eine andere Ebene. Eigene Ebenen meldet ein Fach einmal beim Laden an: `window.Bildschirmtastatur?.belege({ ebenen, tasten })`. Beschreibung in `gemeinsam/tastatur.js` bei `belege`, Beispiel `chemie/js/tastatur.js`. Mehrzeilige Textfelder bekommen mit `data-tastatur-zeile="₂ ⁺ →"` eine Zusatzreihe.
 
 Statt eines Objekts geht eine Funktion, die jedes Mal eine neue Aufgabe liefert: `() => { const s = z.ganz(2, 9) * 10; return { … }; }` mit `z.ganz(a, b)`, `z.schritt(a, b, s)`, `z.aus(liste)`, `de(zahl, stellen)` für Text und `tz(zahl)` für Formeln aus `../../gemeinsam/nawi/js/kern.js`.
 

@@ -1,0 +1,119 @@
+/* Interaktive Modelle der Chemie (chemie/js/module). Farben über die Variablen des Rahmens, damit das dunkle Design von selbst passt. */
+.cm { --akz: var(--farbe, #7c3aed); display: flex; flex-direction: column; gap: 14px; }
+.cm h3 { margin: 0; font-size: 18px; letter-spacing: -.01em; }
+.cm p { margin: 0; }
+.cm .leise:not(button) { color: var(--grau); }
+.cm-steuer { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.cm-seg { display: flex; flex-wrap: wrap; gap: 3px; padding: 3px; border-radius: 12px; background: var(--hell); }
+.cm-seg button { min-height: 38px; padding: 6px 13px; border-radius: 9px; font-weight: 600; font-size: 14px; color: var(--grau); }
+.cm-seg button[aria-pressed="true"] { background: var(--flaeche); color: var(--text); box-shadow: var(--schatten); }
+.cm-regler { flex: 1 1 220px; display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+.cm-regler span { display: flex; justify-content: space-between; gap: 12px; }
+.cm-regler output { color: var(--grau); font-variant-numeric: tabular-nums; }
+.cm-regler input { width: 100%; height: 30px; margin: 0; accent-color: var(--akz); }
+.cm-knopf { min-height: 42px; padding: 8px 16px; border-radius: 11px; background: var(--akz); color: #fff; font-weight: 650; font-size: 14.5px; }
+.cm-knopf.leise { background: var(--hell); color: var(--text); }
+.cm-auswahl { display: grid; gap: 4px; font-size: 13.5px; font-weight: 600; flex: 1 1 190px; }
+.cm-auswahl select { min-height: 42px; padding: 6px 10px; border-radius: 11px; border: 1px solid var(--linie-stark); background: var(--flaeche); color: var(--text); font: inherit; }
+.cm-zwei { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: center; }
+.cm-text { display: grid; gap: 10px; align-content: center; }
+.cm dl { margin: 0; display: grid; }
+.cm dl div { display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; border-bottom: 1px solid var(--linie); }
+.cm dl div:last-child { border-bottom: 0; }
+.cm dt { color: var(--grau); }
+.cm dd { margin: 0; font-weight: 600; text-align: right; }
+.cm-satz { min-height: 3em; max-width: 68ch; }
+.cm-bild { display: grid; place-items: center; min-width: 0; }
+.cm-bild svg, .cm svg { max-width: 100%; height: auto; }
+.cm canvas { display: block; width: 100%; border-radius: 14px; background: var(--hell); }
+.cm .formel { font-size: 22px; font-weight: 650; } .cm .formel.klein { font-size: 17px; }
+.cm sub, .cm sup { font-size: .72em; line-height: 0; }
+
+/* Diagramme */
+.dia { width: 100%; }
+.dia text { fill: var(--grau); font-size: 12px; font-weight: 550; } .dia text.stark { fill: var(--text); font-weight: 700; }
+.dia .achse { fill: none; stroke: var(--grau); stroke-width: 1.6; } .dia .gitter { stroke: var(--linie); fill: none; }
+.dia .kurve { fill: none; stroke: var(--akz); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; } .dia .kurve.blass { stroke: var(--linie-stark); }
+.dia .punkt { fill: var(--akz); stroke: var(--flaeche); stroke-width: 2; } .dia .punkt.blass { fill: var(--linie-stark); }
+.dia .mass { fill: none; stroke: var(--grau); stroke-width: 1.5; stroke-dasharray: 4 4; } .dia .raum { stroke: var(--grau); stroke-dasharray: 2 4; fill: none; }
+.dia .bereich { fill: var(--akz); opacity: .1; }
+.dia .kasten { fill: var(--flaeche); stroke: var(--grau); } .dia .spin { fill: none; stroke: var(--akz); stroke-width: 1.8; stroke-linecap: round; }
+
+/* Periodensystem */
+.pse-rolle { overflow-x: auto; margin: 0 -4px; padding: 4px; }
+.pse-netz { display: grid; gap: 3px; } .pse-netz.kurz { grid-template-columns: 18px repeat(8, minmax(34px, 74px)); } .pse-netz.voll { grid-template-columns: 18px repeat(18, minmax(40px, 1fr)); }
+.pse-netz.voll { grid-template-rows: auto repeat(7, auto) 12px; }
+.pse-k { display: grid; place-items: center; color: var(--grau); font-size: 12px; font-weight: 650; } .pse-platz { display: grid; place-items: center; font-size: 10px; color: var(--grau); }
+.pse-e { position: relative; min-width: 0; aspect-ratio: 1; max-height: 58px; width: 100%; border-radius: 8px; display: grid; place-items: center; background: color-mix(in srgb, var(--pf) 20%, var(--flaeche)); color: var(--text); padding: 0; }
+.pse-e i, .pse-gross i { position: absolute; top: 3px; left: 5px; font-style: normal; font-size: 9.5px; color: var(--grau); } .pse-e b { font-size: 16px; padding-top: 5px; }
+.pse-e[aria-pressed="true"] { box-shadow: inset 0 0 0 2.5px var(--pf); }
+.a-m { --pf: #3f7fd1; } .a-h { --pf: #1b9e8a; } .a-n { --pf: #e2962b; } .z-f { --pf: #7b8798; } .z-l { --pf: #2f7fe0; } .z-g { --pf: #d65a8a; } .z-u { --pf: #b8c0cc; }
+.pse-legende { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13.5px; color: var(--grau); } .pse-legende span { display: flex; align-items: center; gap: 6px; } .pse-legende i { width: 14px; height: 14px; border-radius: 4px; background: color-mix(in srgb, var(--pf) 55%, var(--flaeche)); }
+.pse-info { display: grid; grid-template-columns: auto 1fr auto; gap: 14px 26px; align-items: center; padding: 16px; border-radius: 14px; background: var(--hell); } .pse-info dl { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); column-gap: 26px; }
+.pse-kopf { display: grid; gap: 10px; } .pse-kopf p { color: var(--grau); font-size: 14px; } .pse-gross { position: relative; width: 84px; height: 84px; display: grid; place-items: center; border-radius: 14px; background: color-mix(in srgb, var(--pf) 24%, var(--flaeche)); } .pse-gross b { font-size: 36px; } .pse-gross i { font-size: 13px; top: 6px; left: 9px; } .pse-schalen svg { width: 150px; }
+
+/* Atome, Moleküle */
+.sch-bahn { fill: none; stroke: var(--linie-stark); stroke-width: 1.4; } .sch-e { fill: var(--grau); } .sch-e.aussen { fill: var(--akz); } .sch-kern { fill: #d9483b; } .sch-sym, .sch-p { fill: #fff; font-weight: 750; dominant-baseline: auto; }
+.mol-b { stroke: var(--text); stroke-width: 2; stroke-linecap: round; } .mol-p { stroke: var(--akz); stroke-width: 2.4; stroke-linecap: round; } .mol-t { fill: var(--text); font-size: 17px; font-weight: 650; } .mol-z { fill: var(--akz); font-size: 14px; font-weight: 750; }
+.mol-bild { min-height: 190px; } .homo-bild { min-height: 120px; } .homo-bild svg { width: auto; }
+.tm-buehne { position: relative; } .tm-zustand { position: absolute; top: 10px; left: 12px; padding: 4px 12px; border-radius: 99px; background: var(--flaeche); font-weight: 700; font-size: 14px; }
+.ion-reihe { display: flex; align-items: center; justify-content: center; gap: 14px; } .ion-reihe > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; } .ion-reihe figure { margin: 0; display: grid; justify-items: center; font-weight: 700; } .ion-pfeil { min-width: 58px; text-align: center; font-weight: 700; color: var(--akz); white-space: nowrap; }
+
+/* Gleichungen */
+.gl-zeile { display: flex; align-items: stretch; justify-content: center; gap: 12px; } .gl-seite { flex: 1; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; } .gl-pfeil { align-self: center; font-size: 26px; color: var(--grau); }
+.gl-stoff { flex: 1 1 130px; max-width: 260px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; padding: 12px; border-radius: 14px; background: var(--hell); } .gl-bilder { min-height: 74px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; } .gl-bilder span { color: var(--grau); font-weight: 650; }
+.gl-wahl { display: flex; align-items: center; justify-content: space-between; gap: 6px; } .gl-wahl button { width: 40px; height: 40px; border-radius: 10px; background: var(--flaeche); font-size: 20px; font-weight: 600; } .gl-wahl b { font-size: 17px; white-space: nowrap; } .gl-wahl i { font-style: normal; color: var(--akz); }
+.gl-tab { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; } .gl-tab span { padding: 6px 12px; border-radius: 99px; font-weight: 600; font-variant-numeric: tabular-nums; background: var(--hell); } .gl-tab i { font-style: normal; } .gl-tab b { margin-right: 8px; } .gl-tab .ok { color: var(--gruen); } .gl-tab .nein { color: var(--rot); }
+.cm-gl.fertig .cm-satz { color: var(--gruen); font-weight: 650; } .cm-gl .cm-satz { min-height: 1.5em; align-self: center; }
+
+/* Versuche */
+.glas { fill: none; stroke: var(--grau); stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; } .titr-glas { display: grid; place-items: center; } .titr-glas text { fill: var(--grau); font-size: 10px; } .titr-glas .strich { stroke: var(--grau); } .titr-lauge { fill: #9cc4e8; opacity: .6; }
+.hof-wasser { fill: #7fb8ea; opacity: .45; } .hof-gas { fill: var(--flaeche); } .hof-glas path { fill: none; stroke: var(--grau); stroke-width: 2.6; stroke-linejoin: round; } .hof-strich { stroke: var(--grau); } .cm-hof svg text { fill: var(--grau); font-size: 11px; } .hof-draht { fill: none; stroke: #b0552f; stroke-width: 2.5; } .hof-platte { fill: #7b8798; } .hof-blase { fill: var(--flaeche); stroke: #5b9bd5; stroke-width: .8; } .cm-hof svg .pol { font-size: 20px; font-weight: 700; fill: var(--text); }
+.dest-turm { display: grid; border: 2px solid var(--linie-stark); border-radius: 70px 70px 14px 14px; overflow: hidden; } .dest-turm button { display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 8px 20px; text-align: left; border-bottom: 1px solid var(--linie); font-weight: 650; } .dest-turm button:first-child { padding: 20px 20px 10px 46px; } .dest-turm button i { width: 26px; height: 26px; border-radius: 8px; background: var(--f); flex: none; } .dest-turm small { display: block; font-weight: 500; color: var(--grau); } .dest-turm button[aria-pressed="true"] { background: color-mix(in srgb, var(--f) 24%, var(--flaeche)); } .dest-ein { padding: 10px 20px; font-size: 13px; color: var(--grau); }
+.galv { width: min(100%, 520px); } .galv text { fill: var(--text); font-size: 12px; font-weight: 600; } .galv .draht { fill: none; stroke: #b0552f; stroke-width: 3; } .galv .bruecke { fill: none; stroke: color-mix(in srgb, #d6b36a 55%, var(--flaeche)); stroke-width: 15; } .galv .loes { opacity: .75; } .galv .inglas { fill: #fff; } .galv .inloes { fill: #0f172a; } .galv .messer { fill: var(--flaeche); stroke: var(--grau); stroke-width: 3; } .galv .volt { font-size: 18px; font-weight: 750; } .galv .elektron { fill: #2f6fd6; stroke: #fff; stroke-width: 1.5; } .galv-text dd { font-size: 16px; }
+.mech { width: min(100%, 620px); } .mech text { fill: var(--grau); font-size: 12px; } .mech .mol-t { fill: var(--text); font-size: 17px; } .mech .mol-z { fill: var(--akz); font-size: 14px; } .rpf { fill: none; stroke: var(--grau); stroke-width: 2; } .epf { fill: none; stroke: var(--akz); stroke-width: 2; stroke-linecap: round; } .mech-nr { color: var(--grau); font-weight: 600; } .cm-mech .cm-steuer:last-child { justify-content: center; }
+
+@media (max-width: 700px) {
+  .cm-zwei { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .pse-info { grid-template-columns: 1fr; } .pse-schalen { justify-self: center; } .pse-kopf { grid-template-columns: auto 1fr; align-items: center; }
+  .gl-zeile { flex-direction: column; } .gl-pfeil { transform: rotate(90deg); } .ion-reihe { flex-direction: column; }
+  .cm-seg button { padding: 6px 10px; font-size: 13.5px; }
+}
+.dia { max-width: 470px; } .dia.niveau .linie { stroke: var(--linie-stark); stroke-width: 2.4; } .cm-schalen .cm-zwei { min-height: 270px; }
+html.gs-dunkel .cm { --akz: color-mix(in srgb, var(--farbe, #7c3aed) 62%, #fff); } html.gs-dunkel .cm-knopf:not(.leise) { color: #0f172a; }
+
+/* Schreibweise im Text und eigene Übungsarten */
+.ch { white-space: nowrap; } .ch-gl { white-space: normal; }
+.ch sub, .ch sup { font-size: .72em; line-height: 0; } .ch .zustand { font-size: .68em; color: var(--grau); }
+.ch-eingabe input { width: min(300px, 100%); font-size: 20px; } .ch-eingabe.breit input { width: 100%; height: 54px; }
+/* Tastatur: Elemente in den Farben des Periodensystems */
+#lpt-tastatur .lpt-el { background: color-mix(in srgb, var(--pf) 17%, var(--lpt-taste)); color: var(--lpt-tinte); font-weight: 600; box-shadow: 0 1px 0 color-mix(in srgb, var(--pf) 40%, var(--lpt-schatten)); }
+#lpt-tastatur .lpt-el.lpt-druck { background: color-mix(in srgb, var(--pf) 42%, var(--lpt-taste)); }
+html.gs-dunkel #lpt-tastatur .lpt-el { background: color-mix(in srgb, var(--pf) 34%, var(--lpt-taste)); }
+.lpt-zeile .lpt-x { font-size: calc(var(--lpt-fs) * 1.15); } .ch-eingabe + .ue-hinweis { margin-top: 12px; }
+.lpt-el-m { --pf: #3f7fd1; } .lpt-el-h { --pf: #1b9e8a; } .lpt-el-n { --pf: #e2962b; }
+.lpt-t.lpt-el small { display: none; } .lpt-e-breit .lpt-t.lpt-el small { display: block; } .lpt-e-breit .lpt-t.lpt-el span { padding-top: 5px; }
+.lpt-lad span { letter-spacing: -.02em; } #lpt-tastatur .lpt-lad span::first-letter { color: var(--lpt-leise); }
+.ch-ausgleich { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; font-size: 19px; font-weight: 600; margin: 6px 0; }
+.ch-ausgleich > b { color: var(--grau); font-weight: 600; }
+.ch-teil { display: inline-flex; align-items: center; gap: 7px; }
+.ch-ausgleich input { width: 46px; height: 46px; padding: 0; text-align: center; border: 1.5px solid var(--linie-stark); border-radius: 11px; background: var(--flaeche); color: var(--text); font: 650 18px Inter, sans-serif; }
+.ch-eingabe input.falsch, .ch-ausgleich input.falsch { border-color: var(--rot); }
+.ch-luecke { display: inline-block; width: 30px; height: 26px; border-bottom: 1.5px solid currentColor; }
+
+
+/* Formel- und Gleichungsrechner */
+.fr { gap: 18px; } .fr h4 { margin: 8px 0 0; font-size: 17px; }
+.fr input { width: 100%; min-width: 0; border: 1.5px solid var(--linie-stark); border-radius: 12px; background: var(--flaeche); color: var(--text); font: 600 17px Inter, sans-serif; }
+.fr .fr-ein { height: 60px; padding: 0 18px; border-radius: 16px; font-size: 22px; }
+.fr-bsp { display: flex; flex-wrap: wrap; gap: 8px; } .werkzeug-feld > .fr { margin-top: 18px; } .fr-bsp button { min-height: 38px; padding: 6px 13px; border-radius: 99px; border: 1px solid var(--linie-stark); background: var(--flaeche); font-size: 14px; font-weight: 600; text-align: left; }
+.fr-aus { display: grid; gap: 14px; } .fr-aus:empty { display: none; } .cm .fr-text { color: var(--grau); font-size: 14.5px; } .cm .fr-fehler { padding: 14px 16px; border-radius: 14px; background: var(--hell); font-weight: 600; }
+.fr-kopf { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; } .fr-kopf > b { font-size: 34px; letter-spacing: -.01em; } .fr-kopf span { color: var(--grau); } .fr-kopf strong { margin-left: 6px; font-size: 22px; color: var(--text); font-variant-numeric: tabular-nums; }
+.fr-balken { display: flex; gap: 2px; height: 40px; border-radius: 11px; overflow: hidden; } .fr-balken i { display: grid; place-items: center; min-width: 3px; font-style: normal; font-weight: 700; font-size: 15px; background: color-mix(in srgb, var(--pf) 32%, var(--flaeche)); }
+.fr-rolle { overflow-x: auto; } .fr table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; } .fr :is(th, td) { padding: 8px 6px; border-bottom: 1px solid var(--linie); text-align: right; white-space: nowrap; } .fr :is(th, td):first-child { text-align: left; padding-left: 0; } .fr th { font-size: 13.5px; font-weight: 600; color: var(--grau); } .fr td b { display: inline-block; min-width: 26px; }
+.fr-felder { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px 20px; }
+.fr-feld { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 8px; } .fr-feld span { grid-column: 1 / -1; font-size: 13.5px; font-weight: 600; color: var(--grau); } .fr-feld input { height: 46px; padding: 0 12px; font-variant-numeric: tabular-nums; } .fr-feld i { min-width: 28px; font-style: normal; font-weight: 600; }
+.fr-gl { font-size: clamp(20px, 3.4vw, 28px); font-weight: 650; line-height: 1.5; } .fr-gl span { white-space: nowrap; } .fr-gl em, .fr-stoff em { font-style: normal; color: var(--akz); }
+.fr-tafel { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 16px; } .fr-tafel > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; align-items: start; } .fr-pfeil { align-self: center; font-size: 28px; color: var(--grau); }
+.fr-stoff { display: grid; gap: 10px; padding: 14px; border-radius: 16px; background: var(--hell); } .fr-stoff p { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 10px; } .fr-stoff p b { font-size: 20px; } .fr-stoff p > span { font-size: 13px; color: var(--grau); }
+@media (max-width: 760px) { .fr-tafel { grid-template-columns: minmax(0, 1fr); } .fr-pfeil { justify-self: center; transform: rotate(90deg); } .fr td span { display: none; } .fr-stoff { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); } .fr-stoff p { grid-column: 1 / -1; } .fr-felder { grid-template-columns: 1fr 1fr; gap: 12px; } }

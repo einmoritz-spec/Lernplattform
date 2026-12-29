@@ -69,6 +69,9 @@ body[data-seite="start"] { background: linear-gradient(160deg, #eef2ff 0%, #fdf2
 .thema-karte2 { display: flex; flex-direction: column; gap: 3px; padding: 16px 18px; border-radius: 16px; background: var(--flaeche); box-shadow: var(--schatten); }
 .bild-raster { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); margin-top: 18px; } .bild-raster .thema-karte2 { padding: 0 0 14px; overflow: hidden; } .bild-raster .thema-karte2 > span { margin: 0 16px; }
 .bild-raster img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; margin-bottom: 9px; background: #fff; }
+.thema-karte2.mit-bild { display: grid; grid-template-columns: 60px 1fr; grid-auto-rows: min-content; column-gap: 14px; align-content: center; padding: 14px 16px 14px 14px; }
+.mit-bild > :not(.tk-bild) { grid-column: 2; }
+.tk-bild { grid-row: 1 / span 4; align-self: center; width: 60px; height: 60px; border-radius: 12px; object-fit: cover; outline: 1px solid var(--linie); outline-offset: -1px; }
 .tk-titel { font-size: 16.5px; font-weight: 700; letter-spacing: -.01em; line-height: 1.3; }
 .tk-text { font-size: 14px; line-height: 1.45; color: var(--grau); }
 .tk-stand { display: flex; align-items: center; gap: 5px; margin-top: 4px; font-size: 13px; font-weight: 650; color: var(--gruen); }
@@ -233,6 +236,10 @@ details[open] > summary > .ic { transform: rotate(180deg); }
 .ue-wahl .falsch { border-color: #f43f5e; background: #ffeef0; } .ue-wahl .falsch i { border-color: #f43f5e; }
 .ue-wahl .richtig { border-color: #22c55e; background: #ecfdf5; } .ue-wahl .richtig i { border-color: #16a34a; }
 .ue-gegeben { display: flex; gap: 10px; margin: 0 0 14px; } .ue-gegeben dt { font-size: 14px; line-height: 1.8; color: var(--grau); } .ue-gegeben dd { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; }
+html.lpt-eng .kopf { transform: translateY(-100%); } /* niedriger Bildschirm: Platz für Feld und Tastatur */
+@media (min-width: 701px) and (max-width: 940px) { .reiter .kl-wort { display: none; } } /* Reiter bleiben in einer Zeile */
+.ue-rechnung { color: var(--fach); font-variant-numeric: tabular-nums; white-space: nowrap; } .ue-rechnung:empty { display: none; }
+#lpt-tastatur .lpt-text { font-size: calc(var(--lpt-fs) * .82); }
 .ue-zahl { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 17px; font-weight: 600; }
 .ue-zahl input, .ue-zahl select, .ue-luecken select { height: 48px; padding: 0 13px; border: 1.5px solid var(--linie-stark); border-radius: 12px; background: var(--flaeche); color: var(--text); font: 600 17px Inter, sans-serif; } .ue-zahl input { width: 170px; }
 .ue-luecken { margin: 0; font-size: 17px; line-height: 2.6; } .ue-luecken select { height: 38px; padding: 0 8px; max-width: 100%; font-size: 16px; } .ue-luecken .an { border-color: var(--fach); }
