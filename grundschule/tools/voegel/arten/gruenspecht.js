@@ -1,0 +1,8 @@
+/* braucht: buntspecht */
+/* Grünspecht. 32 cm, Spannweite 51 cm. Moosgrün mit roter Kappe, schwarzer Maske und gelbem Bürzel; Männchen mit rotem, Weibchen mit schwarzem Bartstreif */
+{
+  const kleid = (bart) => zonen([[p => p.x < -3.6 && p.v > .2, "#a9a636", "#b8b545"], [p => bart && oval(.28, -.50, .50, .13, p.kx, p.ky, .1) > .5, "#a3322c", "#b03c34"], [strich([[.85, -.40], [.3, -.50], [-.35, -.58]], .19), "#1b1b1d", "#29292b"], [p => p.ky > .34 && p.kx > -1.9 && p.kz < .85, "#9d2f2a", "#ad3a32", p => p.w > .8 ? { c: "#7d5f58" } : {}], [feld([[1.4, .34], [.5, .38], [.0, .22], [-.02, -.12], [.4, -.24], [1.4, -.14]]), "#1b1b1d", "#29292b"], [p => p.v > .24, "#626b2c", "#717a38"], [p => p.kx > -1.6 && p.ky > -1.6, "#a5a887", "#b3b696"], [p => p.x < -1, "#b7b794", "#c4c4a4", { muster: ["#7d8158", 2, 2] }], [immer, "#b5b794", "#c3c5a4"]], .55);
+  art("gruenspecht", nach(ARTEN.buntspecht, 1.4, { name: "Grünspecht", latein: "Picus viridis", laenge: 32, groesse: 58, singt: true, auge: { farbe: "#cfd0c4", ring: "#1b1b1d", pupille: .42 }, bein: { hoseFarbe: "#b7b794" }, schnabel: { laenge: 4.3 }, farbe: kleid(true),
+    schwinge: schwingen({ HS: { c: "#3a382c", muster: ["#c9c7ae", 2, 7] }, HD: "#454333", AS: { c: (t, q) => q > .1 ? "#6d7634" : "#46452f" }, TF: ["#626b2c", "#6d7634"], GD: ["#646d2e", "#717a38"], ST: { c: "#4a4a33", muster: ["#7c7d56", 2, 8] }, x: ["#626b2c", "#717a38"] }, { HS: { c: "#7e7b66", muster: ["#cfcdb6", 2, 7] }, AS: { c: "#7e7b66", muster: ["#cfcdb6", 2, 5] }, x: { c: "#c3c3a0", muster: ["#8b8d66", 2, 2] } }) }));
+  art("gruenspecht-w", { ...ARTEN.gruenspecht, name: "Grünspecht, Weibchen", farbe: kleid(false) });
+}

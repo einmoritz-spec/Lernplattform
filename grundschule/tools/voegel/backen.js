@@ -3,11 +3,11 @@
    index.json je Art: { q Bildpunkte je cm, w Breite in cm, f { bild: [x, y, breite, hoehe, ankerX, ankerY, verkleinert?] } }
    v { bild: Ausgangsbild } sagt, zwischen welchen Bildern es Zwischenbilder „bild~1“, „bild~2“ … gibt, s ist der Stempel des Blatts, g seine Größe
    Anker: schwimmend = Rumpfmitte auf der Wasserlinie, stehend = Fuß, fliegend = Rumpfmitte */
-const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), ZIEL = path.join(__dirname, "../../bilder/voegel"), ARTEN = path.join(__dirname, "arten");
+const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), ZIEL = path.join(__dirname, "../../bilder/voegel"), { dateien } = require("./laden.js");
 (async () => {
   fs.mkdirSync(ZIEL, { recursive: true }); const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
-  const seite = async () => { const p = await b.newPage(); p.on("pageerror", e => console.log("FEHLER", e.message)); await p.goto("file://" + path.join(__dirname, "seite.html")); await p.addScriptTag({ path: path.join(ARTEN, "allgemein.js") }); for (const f of fs.readdirSync(ARTEN).sort()) if (f !== "allgemein.js") await p.addScriptTag({ path: path.join(ARTEN, f) }); return p; };
-  const p0 = await seite(), alle = await p0.evaluate(() => Object.keys(ARTEN)), wahl = process.argv.slice(2), offen = alle.filter(i => !wahl.length || wahl.includes(i)), n = Math.min(4, offen.length); await p0.close();
+  const seite = async () => { const p = await b.newPage(); p.on("pageerror", e => console.log("FEHLER", e.message)); await p.goto("file://" + path.join(__dirname, "seite.html")); for (const f of dateien()) await p.addScriptTag({ path: f }); return p; };
+  const p0 = await seite(), alle = await p0.evaluate(() => Object.keys(ARTEN)), wahl = process.argv.slice(2), offen = alle.filter(i => !wahl.length || wahl.includes(i)), n = Math.min(+process.env.SEITEN || 4, offen.length); await p0.close();
   const teil = path.join(ZIEL, "index.json"), schreib = (id, d) => { const I = fs.existsSync(teil) ? JSON.parse(fs.readFileSync(teil)) : {}; I[id] = d; fs.writeFileSync(teil, JSON.stringify(Object.fromEntries(Object.entries(I).sort(([a], [b]) => a < b ? -1 : 1)))); };
   await Promise.all(Array.from({ length: n }, async () => {
     while (offen.length) {

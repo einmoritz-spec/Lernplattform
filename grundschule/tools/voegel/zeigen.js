@@ -6,7 +6,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
 (async () => {
   const [, , id, aus, nur] = process.argv, b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] }), p = await b.newPage();
   p.on("pageerror", e => { console.log("FEHLER", e.message, (e.stack || "").split("\n").slice(1, 4).join("\n")); }); p.on("console", m => console.log(m.text()));
-  await p.goto("file://" + path.join(__dirname, "seite.html")); const stamm = id.split("-")[0]; for (const f of ["allgemein.js", "_kleid.js", stamm + ".js", ...fs.readdirSync(path.join(__dirname, "arten")).filter(f => f.startsWith(stamm + "_"))]) if (fs.existsSync(path.join(__dirname, "arten", f))) await p.addScriptTag({ path: path.join(__dirname, "arten", f) });
+  await p.goto("file://" + path.join(__dirname, "seite.html")); for (const f of require("./laden.js").dateien([id])) await p.addScriptTag({ path: f });
   const url = await p.evaluate(async ([id, nur]) => {
     const a = ARTEN[id], t0 = performance.now(), v = new Vogel(a), B = new Buehne(1600), L = a.laenge, C = document.createElement("canvas"), W = 1500, H = nur ? 1000 : 1330; C.width = W; C.height = H; const x = C.getContext("2d"); x.fillStyle = "#b9c8cc"; x.fillRect(0, 0, W, H); x.fillStyle = "#223"; x.font = "15px sans-serif";
     const h = a.haltungen, zeig = (n, o, X, Y, G, t) => { const c = B.male(v.bauen(n), o); x.imageSmoothingQuality = "high"; x.drawImage(klein(c, G), X, Y); if (t) x.fillText(t, X + 8, Y + 18); };

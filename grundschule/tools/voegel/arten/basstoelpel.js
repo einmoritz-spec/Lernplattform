@@ -1,0 +1,5 @@
+/* braucht: lachmoewe */
+/* Basstölpel. 92 cm, Spannweite 178 cm. Größter Meeresvogel Europas: weiß mit schwarzen Flügelspitzen, gelblicher Kopf, spitzer Dolchschnabel; stürzt mit angelegten Flügeln ins Meer */
+art("basstoelpel", moewe(2.2, { wasser: true, schlank: .92, kopf: 1.0, mantel: ["#e2e1dc", "#ebeae6"], saum: "#d6d5d0", ab: .12, zone: [[p => p.s > .86 && p.kx > .72 && Math.abs(p.ky) < .5, "#26282b", "#33363a"], [p => p.s > .70, "#d6b777", "#e0c78f"]] }, { name: "Basstölpel", latein: "Morus bassanus", laenge: 92, groesse: 88,
+  schnabel: { ort: [1.10, -.10], winkel: -8, laenge: 10.4, form: [[0, 1.8, -1.6, 1.3, -.2], [.35, 1.35, -1.2, .9, -.15], [.7, .8, -.75, .5, -.1], [.92, .3, -.4, .2, -.1], [1, -.1, -.2, .05, -.15]], farbe: () => "#a3b0ba" }, auge: { farbe: "#c3d3da", ring: "#4d7f96", pupille: .34, r: .15 }, bein: { farbe: "#3a3f40" },
+  schwanz: { laengen: [24, 22, 19.4, 17, 15, 13], spitz: true, breite: 3.6, ruhe: 4 }, offen: { arm: 36, hand: 18, hs: [50, 50, 46, 41, 36, 31.5, 28, 25, 23, 21.6], breite: 3.6, tiefe: 20 }, gleiten: { arm: 5, hand: -6, pfeil: -6, pfeilHand: 14, biegung: .02 }, schlag: { amp: 28, hub: 2, falte: 20 } }));

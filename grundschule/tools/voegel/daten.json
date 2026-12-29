@@ -53,7 +53,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/stockente",
    "https://de.wikipedia.org/wiki/Stockente"
-  ]
+  ],
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 2
  },
  "krickente": {
   "name": "Krickente",
@@ -220,7 +229,16 @@
   "satz": "Eine spiegelnde Schicht im Auge lässt sie auch nachts so gut sehen wie eine Katze.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/pfeifente"
-  ]
+  ],
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 1,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 2,
+   "himmel": 1
+  },
+  "stufe": 2
  },
  "schnatterente": {
   "name": "Schnatterente",
@@ -432,6 +450,29 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/brandgans",
    "https://de.wikipedia.org/wiki/Brandgans"
+  ],
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 1,
+  "monate_kueste": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2
   ]
  },
  "reiherente": {
@@ -1018,7 +1059,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/hoeckerschwan",
    "https://de.wikipedia.org/wiki/H%C3%B6ckerschwan"
-  ]
+  ],
+  "kueste": {
+   "meer": 1,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 2
  },
  "graugans": {
   "name": "Graugans",
@@ -1064,7 +1114,16 @@
   "satz": "Bei diesen Vögeln gibt es auch Partnerschaften zwischen zwei Männchen.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/graugans"
-  ]
+  ],
+  "kueste": {
+   "meer": 1,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 1
  },
  "kormoran": {
   "name": "Kormoran",
@@ -1117,7 +1176,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kormoran",
    "https://de.wikipedia.org/wiki/Kormoran_(Art)"
-  ]
+  ],
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 2
+  },
+  "stufe": 1
  },
  "graureiher": {
   "name": "Graureiher",
@@ -1164,7 +1232,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/graureiher",
    "https://de.wikipedia.org/wiki/Graureiher"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 1,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 2
  },
  "silberreiher": {
   "name": "Silberreiher",
@@ -1359,7 +1436,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/lachmoewe",
    "https://de.wikipedia.org/wiki/Lachm%C3%B6we"
-  ]
+  ],
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 3,
+   "strand": 2,
+   "duene": 1,
+   "salzwiese": 2,
+   "himmel": 3
+  },
+  "stufe": 1
  },
  "kiebitz": {
   "name": "Kiebitz",
@@ -1405,7 +1491,16 @@
   "satz": "Das Männchen baut Scheinnester, um Weibchen von seinem Geschick zu überzeugen.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kiebitz"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 2
  },
  "fasan": {
   "name": "Fasan",
@@ -1640,7 +1735,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/turmfalke",
    "https://de.wikipedia.org/wiki/Turmfalke"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 2,
+   "salzwiese": 0,
+   "himmel": 2
+  },
+  "stufe": 2
  },
  "seeadler": {
   "name": "Seeadler",
@@ -1686,7 +1790,16 @@
   "satz": "Sein Horst kann einen Durchmesser von bis zu zwei Metern erreichen.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/seeadler"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 3
  },
  "fischadler": {
   "name": "Fischadler",
@@ -1968,7 +2081,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kuckuck",
    "https://de.wikipedia.org/wiki/Kuckuck"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 1,
+   "salzwiese": 0,
+   "himmel": 0
+  },
+  "stufe": 3
  },
  "eisvogel": {
   "name": "Eisvogel",
@@ -2492,7 +2614,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/star",
    "https://en.wikipedia.org/wiki/Common_starling"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 1,
+   "duene": 2,
+   "salzwiese": 2,
+   "himmel": 2
+  },
+  "stufe": 2
  },
  "zaunkoenig": {
   "name": "Zaunkönig",
@@ -2586,7 +2717,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/feldlerche",
    "https://de.wikipedia.org/wiki/Feldlerche"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 2,
+   "salzwiese": 2,
+   "himmel": 0
+  },
+  "stufe": 1
  },
  "rabenkraehe": {
   "name": "Rabenkrähe",
@@ -2632,7 +2772,16 @@
   "satz": "Walnüsse legt sie an roten Ampeln auf die Straße und lässt Autos sie knacken.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rabenkraehe"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 2,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 1
  },
  "elster": {
   "name": "Elster",
@@ -3061,7 +3210,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/haussperling",
    "https://de.wikipedia.org/wiki/Haussperling"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 2,
+   "salzwiese": 0,
+   "himmel": 0
+  },
+  "stufe": 1
  },
  "goldammer": {
   "name": "Goldammer",
@@ -3202,7 +3360,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rauchschwalbe",
    "https://de.wikipedia.org/wiki/Rauchschwalbe"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 2
+  },
+  "stufe": 2
  },
  "mehlschwalbe": {
   "name": "Mehlschwalbe",
@@ -3249,7 +3416,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mehlschwalbe",
    "https://en.wikipedia.org/wiki/Western_house_martin"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 2
+  },
+  "stufe": 2
  },
  "mauersegler": {
   "name": "Mauersegler",
@@ -3343,7 +3519,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bachstelze"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 2,
+   "salzwiese": 1,
+   "himmel": 0
+  },
+  "stufe": 2
  },
  "gebirgsstelze": {
   "name": "Gebirgsstelze",
@@ -3437,7 +3622,16 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/hausrotschwanz",
    "https://de.wikipedia.org/wiki/Hausrotschwanz"
-  ]
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 1,
+   "salzwiese": 0,
+   "himmel": 0
+  },
+  "stufe": 2
  },
  "gartenrotschwanz": {
   "name": "Gartenrotschwanz",
@@ -3579,5 +3773,4946 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/pirol"
   ],
   "spannweite_ohne_quelle": true
+ },
+ "bartmeise": {
+  "name": "Bartmeise",
+  "latein": "Panurus biarmicus",
+  "laenge": 14.75,
+  "laenge_bereich": [
+   14,
+   15.5
+  ],
+  "spannweite": 17,
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   2,
+   15
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Bartmeisenpaare bleiben ihr Leben lang zusammen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Bartmeise"
+  ]
+ },
+ "baumfalke": {
+  "name": "Baumfalke",
+  "latein": "Falco subbuteo",
+  "laenge": 33,
+  "laenge_bereich": [
+   30,
+   36
+  ],
+  "spannweite": 77.5,
+  "spannweite_bereich": [
+   70,
+   85
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 1,
+  "satz": "Im Winter lebt er im südlichen Afrika und frisst dort vor allem fliegende Termiten.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Baumfalke"
+  ]
+ },
+ "bekassine": {
+  "name": "Bekassine",
+  "latein": "Gallinago gallinago",
+  "laenge": 26,
+  "laenge_bereich": [
+   25,
+   27
+  ],
+  "spannweite": 45,
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   6
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Beim Sturzflug summen ihre Schwanzfedern.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Bekassine"
+  ]
+ },
+ "bienenfresser": {
+  "name": "Bienenfresser",
+  "latein": "Merops apiaster",
+  "laenge": 27,
+  "laenge_bereich": [
+   25,
+   29
+  ],
+  "spannweite": 38,
+  "spannweite_bereich": [
+   36,
+   40
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   2,
+   8
+  ],
+  "selten": 2,
+  "satz": "Er schlägt gefangene Bienen auf einen Ast, bis der Stachel leer ist.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Bienenfresser_(Art)"
+  ]
+ },
+ "blaessgans": {
+  "name": "Blässgans",
+  "latein": "Anser albifrons",
+  "laenge": 70.5,
+  "laenge_bereich": [
+   65,
+   76
+  ],
+  "spannweite": 147.5,
+  "spannweite_bereich": [
+   130,
+   165
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Wintergast",
+  "trupp": [
+   6,
+   40
+  ],
+  "satz": "Die älteste bekannte wilde Blässgans wurde 25 Jahre alt.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Blässgans"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 2,
+   "himmel": 2
+  },
+  "stufe": 2
+ },
+ "blaukehlchen": {
+  "name": "Blaukehlchen",
+  "latein": "Luscinia svecica",
+  "laenge": 13.5,
+  "laenge_bereich": [
+   13,
+   14
+  ],
+  "spannweite": 21,
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Seine blaue Kehle leuchtet auch in ultraviolettem Licht, das nur Vögel sehen, wir Menschen nicht.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Blaukehlchen"
+  ]
+ },
+ "braunkehlchen": {
+  "name": "Braunkehlchen",
+  "latein": "Saxicola rubetra",
+  "laenge": 13.5,
+  "laenge_bereich": [
+   13,
+   14
+  ],
+  "spannweite": 22,
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Den Winter verbringt es in Afrika, südlich der Sahara.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Braunkehlchen"
+  ]
+ },
+ "dohle": {
+  "name": "Dohle",
+  "latein": "Coloeus monedula",
+  "laenge": 36,
+  "laenge_bereich": [
+   33,
+   39
+  ],
+  "spannweite": 70,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   20
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Dohlen bleiben oft ein Leben lang mit demselben Partner zusammen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Dohle"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 1,
+   "duene": 1,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 2
+ },
+ "feldsperling": {
+  "name": "Feldsperling",
+  "latein": "Passer montanus",
+  "laenge": 13.5,
+  "laenge_bereich": [
+   13,
+   14
+  ],
+  "spannweite": 20,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   3,
+   15
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Im Herbst und Winter sind manchmal mehrere Tausend zusammen unterwegs.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Feldsperling"
+  ]
+ },
+ "fichtenkreuzschnabel": {
+  "name": "Fichtenkreuzschnabel",
+  "latein": "Loxia curvirostra",
+  "laenge": 16,
+  "laenge_bereich": [
+   15,
+   17
+  ],
+  "spannweite": 28.5,
+  "spannweite_bereich": [
+   27,
+   30
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "streift umher",
+  "trupp": [
+   3,
+   12
+  ],
+  "selten": 1,
+  "satz": "Küken haben einen geraden Schnabel, erst nach etwa 45 Tagen kreuzen sich die Spitzen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Fichtenkreuzschnabel"
+  ]
+ },
+ "flussregenpfeifer": {
+  "name": "Flussregenpfeifer",
+  "latein": "Charadrius dubius",
+  "laenge": 16.5,
+  "laenge_bereich": [
+   15,
+   18
+  ],
+  "spannweite": 39.5,
+  "spannweite_bereich": [
+   34,
+   45
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "satz": "Bei Gefahr lockt er Feinde von seinen Jungen weg.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Flussregenpfeifer"
+  ]
+ },
+ "flussuferlaeufer": {
+  "name": "Flussuferläufer",
+  "latein": "Actitis hypoleucos",
+  "laenge": 20.5,
+  "laenge_bereich": [
+   19,
+   22
+  ],
+  "spannweite": 39,
+  "spannweite_bereich": [
+   38,
+   40
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   2,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "satz": "Er wippt ständig mit dem Hinterteil und kann sogar tauchen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Flussuferläufer"
+  ]
+ },
+ "gartenbaumlaeufer": {
+  "name": "Gartenbaumläufer",
+  "latein": "Certhia brachydactyla",
+  "laenge": 12,
+  "laenge_bereich": [
+   12,
+   12
+  ],
+  "spannweite": 18.5,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Er klettert in Spiralen den Stamm hinauf, kopfüber hinunter kann er nicht.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Gartenbaumläufer"
+  ]
+ },
+ "gruenspecht": {
+  "name": "Grünspecht",
+  "latein": "Picus viridis",
+  "laenge": 31,
+  "laenge_bereich": [
+   30,
+   32
+  ],
+  "spannweite": 51,
+  "spannweite_bereich": [
+   50,
+   52
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Seine Zunge ist etwa zehn Zentimeter lang, damit holt er Ameisen aus ihren Gängen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Grünspecht"
+  ]
+ },
+ "habicht": {
+  "name": "Habicht",
+  "latein": "Accipiter gentilis",
+  "laenge": 54.5,
+  "laenge_bereich": [
+   46,
+   63
+  ],
+  "spannweite": 105.5,
+  "spannweite_bereich": [
+   89,
+   122
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "satz": "Die Azoren zeigen einen Habicht auf ihrer Flagge, obwohl dort gar keine leben.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Habicht"
+  ]
+ },
+ "haubenmeise": {
+  "name": "Haubenmeise",
+  "latein": "Lophophanes cristatus",
+  "laenge": 11.5,
+  "laenge_bereich": [
+   11,
+   12
+  ],
+  "spannweite": 18.5,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Das Weibchen hackt die Nisthöhle selbst in morsches Holz.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Haubenmeise"
+  ]
+ },
+ "heckenbraunelle": {
+  "name": "Heckenbraunelle",
+  "latein": "Prunella modularis",
+  "laenge": 14.75,
+  "laenge_bereich": [
+   14.5,
+   15
+  ],
+  "spannweite": 19.5,
+  "monate": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   1
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Männchen und Weibchen sehen gleich aus.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Heckenbraunelle"
+  ]
+ },
+ "kanadagans": {
+  "name": "Kanadagans",
+  "latein": "Branta canadensis",
+  "laenge": 95,
+  "laenge_bereich": [
+   90,
+   100
+  ],
+  "spannweite": 167.5,
+  "spannweite_bereich": [
+   160,
+   175
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   20
+  ],
+  "satz": "Kanadagänse erkennen sich gegenseitig an der Stimme.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Kanadagans"
+  ]
+ },
+ "kernbeisser": {
+  "name": "Kernbeißer",
+  "latein": "Coccothraustes coccothraustes",
+  "laenge": 17.25,
+  "laenge_bereich": [
+   16.5,
+   18
+  ],
+  "spannweite": 31,
+  "spannweite_bereich": [
+   29,
+   33
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   5
+  ],
+  "satz": "Sein Schnabel ist so stark, dass er Kirschkerne knackt.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Kernbeißer"
+  ]
+ },
+ "kleinspecht": {
+  "name": "Kleinspecht",
+  "latein": "Dryobates minor",
+  "laenge": 14.5,
+  "laenge_bereich": [
+   14,
+   15
+  ],
+  "spannweite": 26,
+  "spannweite_bereich": [
+   24,
+   28
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "satz": "Er trommelt bis zu dreißigmal in knapp zwei Sekunden.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Kleinspecht"
+  ]
+ },
+ "kolkrabe": {
+  "name": "Kolkrabe",
+  "latein": "Corvus corax",
+  "laenge": 60.5,
+  "laenge_bereich": [
+   54,
+   67
+  ],
+  "spannweite": 122.5,
+  "spannweite_bereich": [
+   115,
+   130
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Er lässt Nüsse und Muscheln aus großer Höhe fallen, damit sie aufbrechen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Kolkrabe"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 3
+ },
+ "mandarinente": {
+  "name": "Mandarinente",
+  "latein": "Aix galericulata",
+  "laenge": 46,
+  "laenge_bereich": [
+   41,
+   51
+  ],
+  "spannweite": 70,
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Ihre Küken springen aus Baumhöhlen, die bis zu neun Meter hoch liegen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Mandarinente"
+  ]
+ },
+ "misteldrossel": {
+  "name": "Misteldrossel",
+  "latein": "Turdus viscivorus",
+  "laenge": 27.5,
+  "laenge_bereich": [
+   26,
+   29
+  ],
+  "spannweite": 45,
+  "monate": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   5
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Der Ort Schnarrtanne in Sachsen ist nach ihr benannt.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Misteldrossel"
+  ]
+ },
+ "moenchsgrasmuecke": {
+  "name": "Mönchsgrasmücke",
+  "latein": "Sylvia atricapilla",
+  "laenge": 14.25,
+  "laenge_bereich": [
+   13.5,
+   15
+  ],
+  "spannweite": 21.5,
+  "spannweite_bereich": [
+   20,
+   23
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Nur das Männchen trägt eine schwarze Kappe, das Weibchen hat eine braune.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Mönchsgrasmücke"
+  ]
+ },
+ "moorente": {
+  "name": "Moorente",
+  "latein": "Aythya nyroca",
+  "laenge": 40,
+  "laenge_bereich": [
+   38,
+   42
+  ],
+  "spannweite": 65,
+  "monate": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   3
+  ],
+  "selten": 2,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Männchen und Weibchen sehen fast gleich aus, das ist bei Enten ungewöhnlich.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Moorente"
+  ]
+ },
+ "nachtigall": {
+  "name": "Nachtigall",
+  "latein": "Luscinia megarhynchos",
+  "laenge": 16.25,
+  "laenge_bereich": [
+   16,
+   16.5
+  ],
+  "spannweite": 24,
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 1,
+   "nacht": 3
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Ein Männchen kennt 120 bis 260 verschiedene Strophen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Nachtigall"
+  ]
+ },
+ "nebelkraehe": {
+  "name": "Nebelkrähe",
+  "latein": "Corvus cornix",
+  "laenge": 51,
+  "laenge_bereich": [
+   48,
+   54
+  ],
+  "spannweite": 100,
+  "spannweite_bereich": [
+   98,
+   102
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "see": 1,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   6
+  ],
+  "satz": "Sie lässt Muscheln aus der Luft fallen, damit die Schalen zerbrechen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Nebelkrähe"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 2,
+   "strand": 2,
+   "duene": 2,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 1
+ },
+ "nilgans": {
+  "name": "Nilgans",
+  "latein": "Alopochen aegyptiaca",
+  "laenge": 68,
+  "laenge_bereich": [
+   63,
+   73
+  ],
+  "spannweite": 144,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   8
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "In Afrika brütet sie manchmal in verlassenen Nestern, zwanzig Meter über dem Boden.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Nilgans"
+  ]
+ },
+ "raubwuerger": {
+  "name": "Raubwürger",
+  "latein": "Lanius excubitor",
+  "laenge": 24.5,
+  "laenge_bereich": [
+   24,
+   25
+  ],
+  "spannweite": 33,
+  "monate": [
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Er spießt seine Beute als Vorrat auf Dornen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Raubwürger"
+  ]
+ },
+ "rebhuhn": {
+  "name": "Rebhuhn",
+  "latein": "Perdix perdix",
+  "laenge": 30,
+  "laenge_bereich": [
+   29,
+   31
+  ],
+  "spannweite": 46,
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   3,
+   12
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Es schluckt kleine Steinchen, die im Magen beim Verdauen helfen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Rebhuhn"
+  ]
+ },
+ "ringeltaube": {
+  "name": "Ringeltaube",
+  "latein": "Columba palumbus",
+  "laenge": 40.5,
+  "laenge_bereich": [
+   38,
+   43
+  ],
+  "spannweite": 72.5,
+  "spannweite_bereich": [
+   68,
+   77
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   12
+  ],
+  "satz": "Ihr Nest ist oft so dünn, dass man die Eier von unten sieht.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Ringeltaube"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 1,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 2
+ },
+ "rohrammer": {
+  "name": "Rohrammer",
+  "latein": "Emberiza schoeniclus",
+  "laenge": 14.5,
+  "laenge_bereich": [
+   13,
+   16
+  ],
+  "spannweite": 23,
+  "monate": [
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   1
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   4
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Von ihr kommt der Spruch „schimpfen wie ein Rohrspatz“.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Rohrammer"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 1,
+   "salzwiese": 1,
+   "himmel": 0
+  },
+  "stufe": 2
+ },
+ "rohrweihe": {
+  "name": "Rohrweihe",
+  "latein": "Circus aeruginosus",
+  "laenge": 55,
+  "laenge_bereich": [
+   48,
+   62
+  ],
+  "spannweite": 122.5,
+  "spannweite_bereich": [
+   115,
+   130
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Im Frühling zeigt das Männchen am Himmel Kunststücke mit Sturzflügen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Rohrweihe"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 2
+  },
+  "stufe": 3
+ },
+ "rostgans": {
+  "name": "Rostgans",
+  "latein": "Tadorna ferruginea",
+  "laenge": 64,
+  "laenge_bereich": [
+   58,
+   70
+  ],
+  "spannweite": 128,
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "In Indien steht sie in Gedichten für Liebe und Treue.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Rostgans"
+  ]
+ },
+ "rotdrossel": {
+  "name": "Rotdrossel",
+  "latein": "Turdus iliacus",
+  "laenge": 21,
+  "laenge_bereich": [
+   20,
+   22
+  ],
+  "spannweite": 33.5,
+  "spannweite_bereich": [
+   33,
+   34
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   2,
+   15
+  ],
+  "satz": "Sie ist die kleinste Drossel bei uns.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Rotdrossel"
+  ]
+ },
+ "rothalstaucher": {
+  "name": "Rothalstaucher",
+  "latein": "Podiceps grisegena",
+  "laenge": 45,
+  "laenge_bereich": [
+   40,
+   50
+  ],
+  "spannweite": 81,
+  "spannweite_bereich": [
+   77,
+   85
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 1,
+  "satz": "Die Küken reiten auf dem Rücken ihrer Eltern.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Rothalstaucher"
+  ]
+ },
+ "saatkraehe": {
+  "name": "Saatkrähe",
+  "latein": "Corvus frugilegus",
+  "laenge": 45,
+  "laenge_bereich": [
+   44,
+   46
+  ],
+  "spannweite": 98,
+  "spannweite_bereich": [
+   98,
+   98
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   3,
+   30
+  ],
+  "satz": "Bei Versuchen holte sie sich mit Stöckchen Leckerbissen aus Röhren.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Saatkrähe"
+  ]
+ },
+ "schafstelze": {
+  "name": "Schafstelze",
+  "latein": "Motacilla flava",
+  "laenge": 15.5,
+  "laenge_bereich": [
+   15,
+   16
+  ],
+  "spannweite": 25,
+  "monate": [
+   0,
+   0,
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   5
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Sie jagt Fliegen, die von Kühen aufgescheucht werden.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Schafstelze"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 1,
+   "salzwiese": 2,
+   "himmel": 0
+  },
+  "stufe": 2
+ },
+ "schwarzhalstaucher": {
+  "name": "Schwarzhalstaucher",
+  "latein": "Podiceps nigricollis",
+  "laenge": 32.5,
+  "laenge_bereich": [
+   30,
+   35
+  ],
+  "spannweite": 58,
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   6
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Die Küken werden in den ersten Tagen auf dem Rücken der Eltern gefüttert.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Schwarzhalstaucher"
+  ]
+ },
+ "schwarzspecht": {
+  "name": "Schwarzspecht",
+  "latein": "Dryocopus martius",
+  "laenge": 51.5,
+  "laenge_bereich": [
+   46,
+   57
+  ],
+  "spannweite": 70,
+  "spannweite_bereich": [
+   68,
+   72
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "In seinen alten Höhlen wohnen 58 andere Tierarten.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Schwarzspecht"
+  ]
+ },
+ "schwarzstorch": {
+  "name": "Schwarzstorch",
+  "latein": "Ciconia nigra",
+  "laenge": 97.5,
+  "laenge_bereich": [
+   95,
+   100
+  ],
+  "spannweite": 191.5,
+  "spannweite_bereich": [
+   185,
+   198
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 2,
+  "satz": "Er badet gern und taucht dabei ganz unter.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Schwarzstorch"
+  ]
+ },
+ "singschwan": {
+  "name": "Singschwan",
+  "latein": "Cygnus cygnus",
+  "laenge": 147.5,
+  "laenge_bereich": [
+   145,
+   150
+  ],
+  "spannweite": 200,
+  "spannweite_bereich": [
+   195,
+   205
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Wintergast",
+  "trupp": [
+   2,
+   12
+  ],
+  "selten": 1,
+  "satz": "Er ist der Nationalvogel Finnlands und dort auf der Ein-Euro-Münze zu sehen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Singschwan"
+  ],
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 3
+ },
+ "steinadler": {
+  "name": "Steinadler",
+  "latein": "Aquila chrysaetos",
+  "laenge": 90,
+  "laenge_bereich": [
+   80,
+   100
+  ],
+  "spannweite": 210,
+  "spannweite_bereich": [
+   190,
+   230
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 2,
+  "satz": "In Deutschland brütet er nur noch in den Bayerischen Alpen.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Steinadler"
+  ]
+ },
+ "steinkauz": {
+  "name": "Steinkauz",
+  "latein": "Athene noctua",
+  "laenge": 23.75,
+  "laenge_bereich": [
+   20,
+   27.5
+  ],
+  "spannweite": 54,
+  "spannweite_bereich": [
+   50,
+   58
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 0,
+   "tag": 0,
+   "abend": 2,
+   "nacht": 3
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 1,
+  "satz": "Er kann so schnell laufen, dass er eine Maus einholt.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Steinkauz"
+  ]
+ },
+ "tannenhaeher": {
+  "name": "Tannenhäher",
+  "latein": "Nucifraga caryocatactes",
+  "laenge": 32.5,
+  "laenge_bereich": [
+   32,
+   33
+  ],
+  "spannweite": 54,
+  "spannweite_bereich": [
+   50,
+   58
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "selten": 1,
+  "satz": "Er versteckt Tausende Samen und findet die meisten sogar unter Schnee wieder.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Tannenhäher"
+  ]
+ },
+ "tannenmeise": {
+  "name": "Tannenmeise",
+  "latein": "Periparus ater",
+  "laenge": 10.75,
+  "laenge_bereich": [
+   10.5,
+   11
+  ],
+  "spannweite": 19,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Sie brütet nicht nur in Bäumen, sondern auch in Löchern in der Erde.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Tannenmeise"
+  ]
+ },
+ "trauerschnaepper": {
+  "name": "Trauerschnäpper",
+  "latein": "Ficedula hypoleuca",
+  "laenge": 12.75,
+  "laenge_bereich": [
+   12.5,
+   13
+  ],
+  "spannweite": 23,
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   2,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Den Winter verbringt er im tropischen Afrika.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Trauerschnäpper"
+  ]
+ },
+ "tuerkentaube": {
+  "name": "Türkentaube",
+  "latein": "Streptopelia decaocto",
+  "laenge": 32,
+  "laenge_bereich": [
+   31,
+   33
+  ],
+  "spannweite": 51,
+  "spannweite_bereich": [
+   47,
+   55
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "In Japan ist sie das Wappentier der Präfektur Saitama.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Türkentaube"
+  ]
+ },
+ "uhu": {
+  "name": "Uhu",
+  "latein": "Bubo bubo",
+  "laenge": 66,
+  "laenge_bereich": [
+   59,
+   73
+  ],
+  "spannweite": 154,
+  "spannweite_bereich": [
+   138,
+   170
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 0,
+   "tag": 0,
+   "abend": 1,
+   "nacht": 3
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 2,
+  "satz": "Er kann Beute tragen, die mehr als halb so schwer ist wie er selbst.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Uhu"
+  ]
+ },
+ "waldohreule": {
+  "name": "Waldohreule",
+  "latein": "Asio otus",
+  "laenge": 34,
+  "laenge_bereich": [
+   31,
+   37
+  ],
+  "spannweite": 92,
+  "spannweite_bereich": [
+   86,
+   98
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 0,
+   "tag": 0,
+   "abend": 2,
+   "nacht": 3
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "selten": 1,
+  "satz": "Ihre Federohren haben mit dem Hören nichts zu tun.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Waldohreule"
+  ]
+ },
+ "wasseramsel": {
+  "name": "Wasseramsel",
+  "latein": "Cinclus cinclus",
+  "laenge": 17.5,
+  "laenge_bereich": [
+   17,
+   18
+  ],
+  "spannweite": 28,
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 1,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Sie ist ein Singvogel, der tauchen kann.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Wasseramsel"
+  ]
+ },
+ "wintergoldhaehnchen": {
+  "name": "Wintergoldhähnchen",
+  "latein": "Regulus regulus",
+  "laenge": 8.75,
+  "laenge_bereich": [
+   8.5,
+   9
+  ],
+  "spannweite": 14.5,
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   6
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Fast den ganzen Tag ist es mit der Futtersuche beschäftigt.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Wintergoldhähnchen"
+  ]
+ },
+ "zilpzalp": {
+  "name": "Zilpzalp",
+  "latein": "Phylloscopus collybita",
+  "laenge": 11,
+  "laenge_bereich": [
+   10,
+   12
+  ],
+  "spannweite": 18,
+  "monate": [
+   0,
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Er ruft seinen eigenen Namen: zilp, zalp, zilp, zalp.",
+  "quelle": [
+   "https://de.wikipedia.org/wiki/Zilpzalp"
+  ]
+ },
+ "austernfischer": {
+  "name": "Austernfischer",
+  "latein": "Haematopus ostralegus",
+  "laenge": 41.5,
+  "laenge_bereich": [
+   39,
+   44
+  ],
+  "spannweite": 77.5,
+  "spannweite_bereich": [
+   72,
+   83
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 1,
+  "kueste": {
+   "meer": 1,
+   "spuelsaum": 3,
+   "strand": 3,
+   "duene": 1,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   40
+  ],
+  "selten": 1,
+  "verhalten": "stochert im Schlick; Trillerzeremonie zu mehreren mit gesenktem Schnabel; ruht auf einem Bein im Trupp",
+  "satz": "Er frisst kaum Austern und fischt nicht, er mag Muscheln, Würmer und Krebse.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/austernfischer",
+   "https://de.wikipedia.org/wiki/Austernfischer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "silbermoewe": {
+  "name": "Silbermöwe",
+  "latein": "Larus argentatus",
+  "laenge": 57.0,
+  "laenge_bereich": [
+   54,
+   60
+  ],
+  "spannweite": 135.5,
+  "spannweite_bereich": [
+   123,
+   148
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 3,
+   "strand": 3,
+   "duene": 2,
+   "salzwiese": 1,
+   "himmel": 3
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   20
+  ],
+  "verhalten": "segelt, steht einbeinig am Strand, zankt um Futter",
+  "satz": "Junge Silbermöwen sind braun und erst im vierten Jahr fertig gefärbt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/silbermoewe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "sanderling": {
+  "name": "Sanderling",
+  "latein": "Calidris alba",
+  "laenge": 19.5,
+  "laenge_bereich": [
+   18,
+   21
+  ],
+  "spannweite": 42.5,
+  "spannweite_bereich": [
+   40,
+   45
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   1,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 3,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler und Wintergast",
+  "trupp": [
+   3,
+   25
+  ],
+  "verhalten": "rennt mit trippelnden Schritten den Wellen nach und vor ihnen weg",
+  "satz": "Auf Plattdeutsch heißt er „Keen Tied“, keine Zeit, weil er so hastig rennt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sanderling",
+   "https://de.wikipedia.org/wiki/Sanderling",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "eiderente": {
+  "name": "Eiderente",
+  "latein": "Somateria mollissima",
+  "laenge": 65.0,
+  "laenge_bereich": [
+   60,
+   70
+  ],
+  "spannweite": 100.0,
+  "spannweite_bereich": [
+   95,
+   105
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel, Kurzstreckenzieher",
+  "trupp": [
+   2,
+   40
+  ],
+  "selten": 2,
+  "verhalten": "schwimmt in Gruppen, taucht nach Muscheln, ruht auf Sandbänken; Balz ab Dezember; Küken in „Kindergärten“",
+  "satz": "Sie schluckt Muscheln ganz und zerdrückt die Schalen in ihrem kräftigen Magen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eiderente",
+   "https://de.wikipedia.org/wiki/Eiderente",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "flussseeschwalbe": {
+  "name": "Flussseeschwalbe",
+  "latein": "Sterna hirundo",
+  "laenge": 35.5,
+  "laenge_bereich": [
+   34,
+   37
+  ],
+  "spannweite": 75.0,
+  "spannweite_bereich": [
+   70,
+   80
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  "see": 3,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 2,
+   "strand": 2,
+   "duene": 1,
+   "salzwiese": 1,
+   "himmel": 3
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   12
+  ],
+  "verhalten": "rüttelt über dem Wasser und stürzt kopfüber hinein",
+  "satz": "Sie bleibt rüttelnd in der Luft stehen und stürzt sich dann auf einen Fisch.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/flussseeschwalbe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "sandregenpfeifer": {
+  "name": "Sandregenpfeifer",
+  "latein": "Charadrius hiaticula",
+  "laenge": 18.5,
+  "laenge_bereich": [
+   17,
+   20
+  ],
+  "spannweite": 47.5,
+  "spannweite_bereich": [
+   40,
+   55
+  ],
+  "monate": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 3,
+   "duene": 0,
+   "salzwiese": 2,
+   "himmel": 1
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   8
+  ],
+  "verhalten": "läuft, stoppt abrupt, pickt; trippelt auf der Stelle; täuscht am Nest einen lahmen Flügel vor",
+  "satz": "Er trippelt auf der Stelle, das lockt Würmer an die Oberfläche.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sandregenpfeifer",
+   "https://de.wikipedia.org/wiki/Sandregenpfeifer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "saebelschnaebler": {
+  "name": "Säbelschnäbler",
+  "latein": "Recurvirostra avosetta",
+  "laenge": 44.0,
+  "laenge_bereich": [
+   42,
+   46
+  ],
+  "spannweite": 78.0,
+  "spannweite_bereich": [
+   76,
+   80
+  ],
+  "monate": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Zugvogel, einzelne überwintern",
+  "trupp": [
+   2,
+   20
+  ],
+  "verhalten": "geht im flachen Wasser und schwenkt den aufgebogenen Schnabel hin und her",
+  "unsicher": "Spannweite: Quelle sagt nur „bis zu 80 cm“",
+  "satz": "Küken schlüpfen mit geradem Schnabel, er biegt sich erst beim Wachsen nach oben.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/saebelschnaebler",
+   "https://de.wikipedia.org/wiki/Säbelschnäbler",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "ringelgans": {
+  "name": "Ringelgans (dunkelbäuchig)",
+  "latein": "Branta bernicla bernicla",
+  "laenge": 58.5,
+  "laenge_bereich": [
+   55,
+   62
+  ],
+  "spannweite": 111.0,
+  "spannweite_bereich": [
+   105,
+   117
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   0,
+   0,
+   0,
+   2,
+   3,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 3
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast und Durchzügler",
+  "trupp": [
+   8,
+   60
+  ],
+  "verhalten": "weidet auf der Salzwiese, fliegt in lockeren Reihen, nicht in klarer Keilform",
+  "unsicher": "NABU beschreibt die Unterarten vertauscht. Bauen: dunkler Bauch, wie Wikipedia und WWF.",
+  "satz": "Ihr Ruf klingt wie „rott rott“.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/ringelgans",
+   "https://de.wikipedia.org/wiki/Ringelgans",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "alpenstrandlaeufer": {
+  "name": "Alpenstrandläufer",
+  "latein": "Calidris alpina",
+  "laenge": 19.0,
+  "laenge_bereich": [
+   17,
+   21
+  ],
+  "spannweite": 34.0,
+  "spannweite_bereich": [
+   32,
+   36
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 1,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 2,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 3
+  },
+  "stufe": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler und Wintergast",
+  "trupp": [
+   12,
+   150
+  ],
+  "selten": 1,
+  "verhalten": "stochert dicht an dicht; riesige Schwärme wenden gleichzeitig und blitzen hell und dunkel",
+  "satz": "Drei Viertel seines Lebens ist er unterwegs oder im Winterquartier.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/alpenstrandlaeufer",
+   "https://de.wikipedia.org/wiki/Alpenstrandläufer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "rotschenkel": {
+  "name": "Rotschenkel",
+  "latein": "Tringa totanus",
+  "laenge": 25.5,
+  "laenge_bereich": [
+   24,
+   27
+  ],
+  "spannweite": 50.0,
+  "spannweite_bereich": [
+   47,
+   53
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1
+  ],
+  "see": 1,
+  "wiese": 1,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Zugvogel, Gäste aus Island im Winter",
+  "trupp": [
+   1,
+   10
+  ],
+  "selten": 1,
+  "verhalten": "wachsam, warnt laut; weißer Flügelhinterrand im Flug",
+  "satz": "Er heißt „Wächter des Wattenmeers“, weil er bei der kleinsten Gefahr laut warnt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rotschenkel",
+   "https://de.wikipedia.org/wiki/Rotschenkel",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "steinwaelzer": {
+  "name": "Steinwälzer",
+  "latein": "Arenaria interpres",
+  "laenge": 23.5,
+  "laenge_bereich": [
+   21,
+   26
+  ],
+  "spannweite": 50.5,
+  "spannweite_bereich": [
+   45,
+   56
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   1,
+   1,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 2,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler und Wintergast",
+  "trupp": [
+   2,
+   12
+  ],
+  "verhalten": "dreht im Spülsaum Tang und Steine um",
+  "satz": "Mit dem Schnabel, manchmal mit dem ganzen Kopf, dreht er Steine und Tang um.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/steinwaelzer",
+   "https://de.wikipedia.org/wiki/Steinwälzer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "brachvogel": {
+  "name": "Großer Brachvogel",
+  "latein": "Numenius arquata",
+  "laenge": 55.0,
+  "laenge_bereich": [
+   50,
+   60
+  ],
+  "spannweite": 97.5,
+  "spannweite_bereich": [
+   89,
+   106
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 2,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 2,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   15
+  ],
+  "selten": 1,
+  "verhalten": "stochert mit langem gebogenem Schnabel, schüttelt Krabben die Beine ab, flötender Ruf",
+  "satz": "Er ist der größte Watvogel Europas.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/brachvogel",
+   "https://de.wikipedia.org/wiki/Großer_Brachvogel",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "pfuhlschnepfe": {
+  "name": "Pfuhlschnepfe",
+  "latein": "Limosa lapponica",
+  "laenge": 39.0,
+  "laenge_bereich": [
+   37,
+   41
+  ],
+  "spannweite": 75.0,
+  "spannweite_bereich": [
+   70,
+   80
+  ],
+  "monate": [
+   1,
+   1,
+   1,
+   3,
+   3,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   3,
+   40
+  ],
+  "verhalten": "stochert bis zum Kopf im Schlick",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Eine Pfuhlschnepfe flog neun Tage lang ohne Pause.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/pfuhlschnepfe",
+   "https://de.wikipedia.org/wiki/Pfuhlschnepfe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "kiebitzregenpfeifer": {
+  "name": "Kiebitzregenpfeifer",
+  "latein": "Pluvialis squatarola",
+  "laenge": 28.5,
+  "laenge_bereich": [
+   27,
+   30
+  ],
+  "spannweite": 59.5,
+  "spannweite_bereich": [
+   56,
+   63
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   1,
+   1,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   1,
+   8
+  ],
+  "verhalten": "steht still, läuft ein Stück, pickt",
+  "satz": "Er wäscht sein Futter oft, bevor er es frisst.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kiebitzregenpfeifer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "knutt": {
+  "name": "Knutt",
+  "latein": "Calidris canutus",
+  "laenge": 24.5,
+  "laenge_bereich": [
+   23,
+   26
+  ],
+  "spannweite": 59.5,
+  "spannweite_bereich": [
+   57,
+   62
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 2
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler und Wintergast",
+  "trupp": [
+   20,
+   200
+  ],
+  "verhalten": "dichte, wolkenartige Schwärme",
+  "unsicher": "NABU: bei uns nur im Schlichtkleid zu sehen. Rostrote Vögel im Mai sind aus eigenem Wissen möglich, Beleg fehlt. Sicher ist grau.",
+  "satz": "Für den langen Flug frisst er sich ein dickes Fettpolster an.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/knutt",
+   "https://de.wikipedia.org/wiki/Knutt",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "heringsmoewe": {
+  "name": "Heringsmöwe",
+  "latein": "Larus fuscus",
+  "laenge": 52.0,
+  "laenge_bereich": [
+   48,
+   56
+  ],
+  "spannweite": 125.5,
+  "spannweite_bereich": [
+   117,
+   134
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   1
+  ],
+  "see": 1,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 3,
+   "strand": 1,
+   "duene": 3,
+   "salzwiese": 0,
+   "himmel": 3
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   12
+  ],
+  "selten": 1,
+  "verhalten": "folgt Fischkuttern, brütet in Dünen",
+  "satz": "Sie fliegt gern Fischkuttern hinterher.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/heringsmoewe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "sturmmoewe": {
+  "name": "Sturmmöwe",
+  "latein": "Larus canus",
+  "laenge": 43.0,
+  "laenge_bereich": [
+   40,
+   46
+  ],
+  "spannweite": 107.5,
+  "spannweite_bereich": [
+   100,
+   115
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 1,
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 2,
+   "strand": 3,
+   "duene": 2,
+   "salzwiese": 2,
+   "himmel": 3
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   2,
+   20
+  ],
+  "verhalten": "weniger frech als die Silbermöwe",
+  "satz": "Anders als die Silbermöwe hat sie keinen roten Punkt am Schnabel.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sturmmoewe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "mantelmoewe": {
+  "name": "Mantelmöwe",
+  "latein": "Larus marinus",
+  "laenge": 67.5,
+  "laenge_bereich": [
+   61,
+   74
+  ],
+  "spannweite": 157.0,
+  "spannweite_bereich": [
+   144,
+   170
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 2,
+   "strand": 2,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 2
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel, mehr im Winterhalbjahr",
+  "trupp": [
+   1,
+   3
+  ],
+  "verhalten": "segelt viel, jagt anderen die Beute ab",
+  "satz": "Mutige Mantelmöwen jagen sogar Seeadlern die Beute ab.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mantelmoewe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "brandseeschwalbe": {
+  "name": "Brandseeschwalbe",
+  "latein": "Thalasseus sandvicensis",
+  "laenge": 40.0,
+  "laenge_bereich": [
+   37,
+   43
+  ],
+  "spannweite": 91.0,
+  "spannweite_bereich": [
+   85,
+   97
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 1,
+   "salzwiese": 1,
+   "himmel": 3
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   10
+  ],
+  "verhalten": "fliegt höher als andere Seeschwalben und stürzt steil",
+  "satz": "Sie stürzt sich aus bis zu zehn Metern Höhe ins Wasser.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/brandseeschwalbe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "kuestenseeschwalbe": {
+  "name": "Küstenseeschwalbe",
+  "latein": "Sterna paradisaea",
+  "laenge": 36.0,
+  "laenge_bereich": [
+   33,
+   39
+  ],
+  "spannweite": 71.5,
+  "spannweite_bereich": [
+   66,
+   77
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 2,
+   "strand": 2,
+   "duene": 1,
+   "salzwiese": 1,
+   "himmel": 3
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   12
+  ],
+  "verhalten": "rüttelt, taucht kurz ganz unter",
+  "satz": "Manche fliegen im Jahr mehr als zweimal um die Erde.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kuestenseeschwalbe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "zwergseeschwalbe": {
+  "name": "Zwergseeschwalbe",
+  "latein": "Sternula albifrons",
+  "laenge": 23.0,
+  "laenge_bereich": [
+   21,
+   25
+  ],
+  "spannweite": 44.0,
+  "spannweite_bereich": [
+   41,
+   47
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 2,
+   "strand": 2,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 3
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel, selten",
+  "trupp": [
+   1,
+   4
+  ],
+  "verhalten": "rüttelt mit sehr schnellen Schlägen",
+  "satz": "Zur Balz schenkt das Männchen dem Weibchen einen kleinen Fisch.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zwergseeschwalbe",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "nonnengans": {
+  "name": "Weißwangengans",
+  "latein": "Branta leucopsis",
+  "laenge": 64.0,
+  "laenge_bereich": [
+   58,
+   70
+  ],
+  "spannweite": 131.0,
+  "spannweite_bereich": [
+   120,
+   142
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 2,
+  "kueste": {
+   "meer": 1,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 3
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast, einige brüten hier",
+  "trupp": [
+   8,
+   60
+  ],
+  "verhalten": "weidet dicht an dicht, bellende Schwärme (Ruf: eigenes Wissen)",
+  "satz": "Ihr großes weißes Gesicht erkennt man schon von Weitem.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/weisswangengans"
+  ]
+ },
+ "mittelsaeger": {
+  "name": "Mittelsäger",
+  "latein": "Mergus serrator",
+  "laenge": 55.0,
+  "laenge_bereich": [
+   52,
+   58
+  ],
+  "spannweite": 77.5,
+  "spannweite_bereich": [
+   70,
+   85
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel (Ostsee), Wintergast",
+  "trupp": [
+   1,
+   8
+  ],
+  "selten": 1,
+  "verhalten": "steckt den Kopf ins Wasser und schaut, taucht dann nach Fischen",
+  "unsicher": "vor allem Ostsee",
+  "satz": "Bevor er taucht, schaut er mit dem Kopf unter Wasser, was dort los ist.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mittelsaeger",
+   "https://de.wikipedia.org/wiki/Mittelsäger"
+  ]
+ },
+ "eisente": {
+  "name": "Eisente",
+  "latein": "Clangula hyemalis",
+  "laenge": 43.0,
+  "laenge_bereich": [
+   39,
+   47
+  ],
+  "spannweite": 75.0,
+  "spannweite_bereich": [
+   70,
+   80
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast (Ostsee)",
+  "trupp": [
+   3,
+   40
+  ],
+  "verhalten": "jagt sich in Gruppen übers Wasser, taucht sehr tief, ruft viel",
+  "unsicher": "Spannweite aus eigenem Wissen. Länge des Männchens mit Schwanzspieß laut Wikipedia etwa 55 cm.",
+  "satz": "Sie kann bis zu fünfzig Meter tief tauchen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eisente",
+   "https://de.wikipedia.org/wiki/Eisente"
+  ]
+ },
+ "loeffler": {
+  "name": "Löffler",
+  "latein": "Platalea leucorodia",
+  "laenge": 86.5,
+  "laenge_bereich": [
+   80,
+   93
+  ],
+  "spannweite": 127.5,
+  "spannweite_bereich": [
+   120,
+   135
+  ],
+  "monate": [
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 1,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 2,
+   "himmel": 2
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "selten": 2,
+  "verhalten": "schwenkt den Löffelschnabel im flachen Wasser von einer Seite zur anderen",
+  "satz": "Mit feinen Sensoren in der Schnabelspitze fühlt er seine Beute.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/loeffler",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "steinschmaetzer": {
+  "name": "Steinschmätzer",
+  "latein": "Oenanthe oenanthe",
+  "laenge": 15.5,
+  "laenge_bereich": [
+   14,
+   17
+  ],
+  "spannweite": 29.0,
+  "spannweite_bereich": [
+   26,
+   32
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   3,
+   3,
+   2,
+   1,
+   2,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 2,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 1,
+   "strand": 2,
+   "duene": 3,
+   "salzwiese": 1,
+   "himmel": 0
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel, selten geworden",
+  "trupp": [
+   1,
+   2
+  ],
+  "verhalten": "hüpft, hält an, knickst und zuckt mit dem Schwanz, sitzt gern auf Pfosten und Steinen",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Manche fliegen im Jahr 30.000 Kilometer.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/steinschmaetzer"
+  ]
+ },
+ "wiesenpieper": {
+  "name": "Wiesenpieper",
+  "latein": "Anthus pratensis",
+  "laenge": 14.75,
+  "laenge_bereich": [
+   14,
+   15.5
+  ],
+  "spannweite": 23.5,
+  "spannweite_bereich": [
+   22,
+   25
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3,
+   2,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 3,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 1,
+   "duene": 3,
+   "salzwiese": 3,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   5
+  ],
+  "verhalten": "steigt zum Singen steil auf und gleitet singend zu Boden, sitzt auf Zaunpfählen",
+  "unsicher": "Spannweite und Winterwerte aus eigenem Wissen",
+  "satz": "Der Kuckuck legt sein Ei gern in das Nest des Wiesenpiepers.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wiesenpieper"
+  ]
+ },
+ "bluthaenfling": {
+  "name": "Bluthänfling",
+  "latein": "Linaria cannabina",
+  "laenge": 13.0,
+  "laenge_bereich": [
+   12,
+   14
+  ],
+  "spannweite": 23.0,
+  "spannweite_bereich": [
+   21,
+   25
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 3,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 1,
+   "duene": 3,
+   "salzwiese": 2,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   20
+  ],
+  "verhalten": "fliegt in Wellen, singt von der Buschspitze, pickt Samen",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Sein Name kommt daher, dass er gern Hanfsamen frisst.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bluthaenfling"
+  ]
+ },
+ "schneeammer": {
+  "name": "Schneeammer",
+  "latein": "Plectrophenax nivalis",
+  "laenge": 16.5,
+  "laenge_bereich": [
+   15,
+   18
+  ],
+  "spannweite": 35.0,
+  "spannweite_bereich": [
+   32,
+   38
+  ],
+  "monate": [
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   3,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 3,
+   "duene": 1,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast, selten",
+  "trupp": [
+   5,
+   25
+  ],
+  "verhalten": "Trupp wirbelt wie Schneeflocken über den Spülsaum, ist ständig in Bewegung",
+  "satz": "Kein anderer Singvogel brütet so weit im Norden.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schneeammer",
+   "https://de.wikipedia.org/wiki/Schneeammer"
+  ]
+ },
+ "basstoelpel": {
+  "name": "Basstölpel",
+  "latein": "Morus bassanus",
+  "laenge": 91.0,
+  "laenge_bereich": [
+   85,
+   97
+  ],
+  "spannweite": 181.0,
+  "spannweite_bereich": [
+   170,
+   192
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 2
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Brutvogel nur auf Helgoland, sonst Hochsee",
+  "trupp": [
+   1,
+   3
+  ],
+  "verhalten": "gleitet weit draußen, stürzt sich senkrecht ins Meer",
+  "unsicher": "nur als seltener Gast weit draußen am Horizont glaubwürdig",
+  "satz": "Er taucht mit bis zu 100 Kilometern in der Stunde ins Wasser ein.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/basstoelpel"
+  ]
+ },
+ "seeregenpfeifer": {
+  "name": "Seeregenpfeifer",
+  "latein": "Anarhynchus alexandrinus",
+  "laenge": 16.0,
+  "laenge_bereich": [
+   15,
+   17
+  ],
+  "spannweite": 43.5,
+  "spannweite_bereich": [
+   42,
+   45
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 3,
+   "duene": 0,
+   "salzwiese": 1,
+   "himmel": 1
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Zugvogel, sehr selten",
+  "trupp": [
+   1,
+   3
+  ],
+  "verhalten": "trippelt sehr schnell",
+  "unsicher": "Spannweite aus eigenem Wissen. Älterer wissenschaftlicher Name: Charadrius alexandrinus.",
+  "satz": "Bei Gefahr spielt er einen verletzten Vogel und lockt den Feind vom Nest weg.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/seeregenpfeifer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "goldregenpfeifer": {
+  "name": "Goldregenpfeifer",
+  "latein": "Pluvialis apricaria",
+  "laenge": 26.5,
+  "laenge_bereich": [
+   25,
+   28
+  ],
+  "spannweite": 56.0,
+  "spannweite_bereich": [
+   53,
+   59
+  ],
+  "monate": [
+   1,
+   2,
+   2,
+   3,
+   1,
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   1
+  ],
+  "see": 0,
+  "wiese": 1,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 0,
+   "salzwiese": 3,
+   "himmel": 2
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   10,
+   80
+  ],
+  "selten": 1,
+  "verhalten": "dichte Schwärme, die in der Sonne golden aufblinken",
+  "satz": "In der Sonne sieht der Schwarm aus wie ein goldener Regenschauer.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/goldregenpfeifer",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "regenbrachvogel": {
+  "name": "Regenbrachvogel",
+  "latein": "Numenius phaeopus",
+  "laenge": 41.0,
+  "laenge_bereich": [
+   37,
+   45
+  ],
+  "spannweite": 82.5,
+  "spannweite_bereich": [
+   76,
+   89
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   2,
+   0,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 1,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 2,
+   "strand": 1,
+   "duene": 1,
+   "salzwiese": 2,
+   "himmel": 1
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   1,
+   6
+  ],
+  "selten": 2,
+  "verhalten": "kichernder Ruf",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Sein Ruf klingt wie ein Kichern.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/regenbrachvogel",
+   "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Junior/WWF-Fahrplan-Poster-Zugvoegel.pdf"
+  ]
+ },
+ "ohrenlerche": {
+  "name": "Ohrenlerche",
+  "latein": "Eremophila alpestris",
+  "laenge": 17.5,
+  "laenge_bereich": [
+   16,
+   19
+  ],
+  "spannweite": 32.5,
+  "spannweite_bereich": [
+   30,
+   35
+  ],
+  "monate": [
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 2,
+   "strand": 2,
+   "duene": 0,
+   "salzwiese": 2,
+   "himmel": 1
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast, selten",
+  "trupp": [
+   3,
+   15
+  ],
+  "verhalten": "läuft in Trupps am Strand und auf der Salzwiese",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Sie trägt zwei kleine Federhörnchen auf dem Kopf.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/ohrenlerche"
+  ]
+ },
+ "strandpieper": {
+  "name": "Strandpieper",
+  "latein": "Anthus petrosus",
+  "laenge": 16.25,
+  "laenge_bereich": [
+   15.5,
+   17
+  ],
+  "spannweite": 25.0,
+  "spannweite_bereich": [
+   22,
+   28
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 3,
+   "strand": 2,
+   "duene": 0,
+   "salzwiese": 2,
+   "himmel": 1
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   1,
+   3
+  ],
+  "verhalten": "sucht zwischen Seetang, badet in Wasserlachen",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Er badet gern in Wassermulden im Watt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/strandpieper"
+  ]
+ },
+ "trauerente": {
+  "name": "Trauerente",
+  "latein": "Melanitta nigra",
+  "laenge": 49.0,
+  "laenge_bereich": [
+   44,
+   54
+  ],
+  "spannweite": 77.0,
+  "spannweite_bereich": [
+   70,
+   84
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 3,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   10,
+   60
+  ],
+  "verhalten": "dunkle Punktreihen weit draußen, taucht",
+  "unsicher": "nur als ferne Punktreihe zeichnen, spart ein volles Modell",
+  "satz": "Von der Küste aus sieht man sie meist nur als schwarze Pünktchen am Horizont.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/trauerente"
+  ]
+ },
+ "sterntaucher": {
+  "name": "Sterntaucher",
+  "latein": "Gavia stellata",
+  "laenge": 61.0,
+  "laenge_bereich": [
+   55,
+   67
+  ],
+  "spannweite": 100.5,
+  "spannweite_bereich": [
+   91,
+   110
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "kueste": {
+   "meer": 2,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 1
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   1,
+   2
+  ],
+  "verhalten": "hält Kopf und Schnabel leicht nach oben, taucht lange",
+  "satz": "Er taucht unter und kommt erst ein ganzes Stück weiter wieder hoch.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sterntaucher"
+  ]
+ },
+ "kornweihe": {
+  "name": "Kornweihe",
+  "latein": "Circus cyaneus",
+  "laenge": 47.5,
+  "laenge_bereich": [
+   43,
+   52
+  ],
+  "spannweite": 107.5,
+  "spannweite_bereich": [
+   97,
+   118
+  ],
+  "monate": [
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 1,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 2,
+   "salzwiese": 2,
+   "himmel": 2
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "vor allem Wintergast, sehr seltener Brutvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "verhalten": "niedriger Suchflug über Düne und Salzwiese",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Bei der Jagd fliegt sie dicht über dem Boden und lauscht dabei nach Beute.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kornweihe"
+  ]
+ },
+ "sumpfohreule": {
+  "name": "Sumpfohreule",
+  "latein": "Asio flammeus",
+  "laenge": 38.0,
+  "laenge_bereich": [
+   34,
+   42
+  ],
+  "spannweite": 97.5,
+  "spannweite_bereich": [
+   90,
+   105
+  ],
+  "monate": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1
+  ],
+  "see": 0,
+  "wiese": 1,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 2,
+   "salzwiese": 2,
+   "himmel": 2
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 1,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "sehr selten",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 2,
+  "verhalten": "jagt teils am Tag flach über Wiesen und Dünen",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Anders als viele Eulen jagt sie auch am Tag.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sumpfohreule"
+  ]
+ },
+ "wanderfalke": {
+  "name": "Wanderfalke",
+  "latein": "Falco peregrinus",
+  "laenge": 41.5,
+  "laenge_bereich": [
+   38,
+   45
+  ],
+  "spannweite": 101.0,
+  "spannweite_bereich": [
+   89,
+   113
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 1,
+  "wiese": 1,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 0,
+   "salzwiese": 0,
+   "himmel": 3
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "selten": 1,
+  "verhalten": "jagt im Sturzflug, scheucht Watvogelschwärme auf",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Etwa jeder achte Jagdversuch gelingt ihm.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wanderfalke"
+  ]
+ },
+ "schwarzkehlchen": {
+  "name": "Schwarzkehlchen",
+  "latein": "Saxicola rubicola",
+  "laenge": 12.25,
+  "laenge_bereich": [
+   11.5,
+   13
+  ],
+  "spannweite": 19.5,
+  "spannweite_bereich": [
+   18,
+   21
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 2,
+  "kueste": {
+   "meer": 0,
+   "spuelsaum": 0,
+   "strand": 0,
+   "duene": 3,
+   "salzwiese": 2,
+   "himmel": 0
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "verhalten": "sitzt auf Buschspitzen, ruft schnalzend",
+  "unsicher": "Spannweite aus eigenem Wissen",
+  "satz": "Sein lateinischer Name bedeutet „Brombeerstrauch-Bewohner“.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schwarzkehlchen"
+  ]
+ },
+ "uferschwalbe": {
+  "name": "Uferschwalbe",
+  "latein": "Riparia riparia",
+  "laenge": 12.5,
+  "laenge_bereich": [
+   12,
+   13
+  ],
+  "spannweite": 27.5,
+  "spannweite_bereich": [
+   26,
+   29
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 3,
+  "wiese": 1,
+  "kueste": {
+   "meer": 1,
+   "spuelsaum": 1,
+   "strand": 1,
+   "duene": 1,
+   "salzwiese": 0,
+   "himmel": 3
+  },
+  "stufe": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   5,
+   30
+  ],
+  "verhalten": "schwirrt vor der Steilküste",
+  "unsicher": "nur sinnvoll, wenn die Landschaft eine Steilküste (Ostsee) zeigt. Spannweite aus eigenem Wissen",
+  "satz": "Sie gräbt lange Brutröhren in sandige Steilwände.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/uferschwalbe"
+  ]
  }
 }
