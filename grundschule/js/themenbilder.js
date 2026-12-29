@@ -1,6 +1,6 @@
 /* Illustrationen der Themen: welche es gibt (Zeilen erzeugt von tools/themenbilder/bauen.py, Stilregeln: plan/THEMENBILDER.md).
    Themenbild.von(t) → { src, q } oder null: src randlos 16:9 für die Karte, q annähernd quadratisch für Handy und kleine Flächen.
-   Fehlt eine Illustration, zeigt die App weiter t.bild. Material und Arbeitsblätter behalten immer t.bild. */
+   Fehlt eine Illustration, zeigt die App weiter t.bild und ohne t.bild das Symbol des Fachs (Themenbild.ersatz). Material und Arbeitsblätter behalten immer t.bild. */
 (() => {
 const DA = {
   // ---------- Mathematik ----------
@@ -44,5 +44,5 @@ const DA = {
   referendariat: "ausbildung besuch bewerbung entwurf lehrprobe muendlich pruefung unterlagen",
 };
 const da = new Set(Object.entries(DA).flatMap(([f, l]) => l.split(" ").filter(Boolean).map(id => f + "/" + id)));
-window.Themenbild = { von: t => { const k = t && t.fach + "/" + t.id; return da.has(k) ? { src: `bilder/themen/${k}.svg`, q: `bilder/themen/${k}-q.svg` } : null; } };
+window.Themenbild = { von: t => { const k = t && t.fach + "/" + t.id; return da.has(k) ? { src: `bilder/themen/${k}.svg`, q: `bilder/themen/${k}-q.svg` } : null; }, ersatz: t => t.bild || `bilder/symbol-${t.fach}.svg` };
 })();
