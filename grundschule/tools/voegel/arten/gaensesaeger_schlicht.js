@@ -1,0 +1,2 @@
+/* Gänsesägererpel im Schlichtkleid: rotbrauner Kopf wie das Weibchen, Rücken dunkler, der ganze Innenflügel weiß */
+erpel("gaensesaeger", (m, w) => ({ farbe(p) { const r = w.farbe.call(this, p); return p.s < .7 && p.v > .5 ? getoent(r, "#3d4146", .5) : r; }, schwinge(g, i, n, seite) { return g === "SF" || g === "TF" || g === "ST" ? getoent(w.schwinge(g, i, n, seite), "#3d4146", g === "ST" ? 0 : .35) : m.schwinge(g, i, n, seite); } }));
