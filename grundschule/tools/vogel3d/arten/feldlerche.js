@@ -26,5 +26,5 @@ module.exports = {
     if (x > .4 && y < 4.75 && Z.kopf < .5) { const rand = y - 3.12 - .1 * (z - .6) + .10 * (o.rauschen(3) - .5), band = o.auf(-.08, .1, rand);
       if (o.unten > .5 || x > 1.6) { o.misch([206, 176, 132], band * .7); o.misch(W, (1 - band) * o.auf(.4, .8, o.unten) * o.auf(.75, 1.15, 2.0 - z)); if (band > .5 && y < 4.45 && x > 1.2) o.m = { ...o.m, art: "strich", farbe: [58, 39, 26], staerke: 1, abstand: .14, gross: 1 }; else if (band < .5) { if (z < 1.05 || o.rauschen(7) < .5) ohne(); else o.m = { ...o.m, art: "strich", farbe: [124, 96, 70], staerke: .5, abstand: .24, gross: .8 }; } } }
   },
-  wesen: { gang: "laufen", schlag: 12, gewichte: { singen: 3 } }
+  wesen: { gang: "laufen", schlag: 11, flugschwanz: -.1, schwanz: .4, hang: .5, gewichte: { knicksen: 0, singen: 3 } }
 };

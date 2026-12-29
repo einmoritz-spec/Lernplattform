@@ -32,5 +32,5 @@ module.exports = {
       else if (unter > .5 && y > 3.2) { ohne(); if (o.rauschen(5) > .52) o.misch([164, 138, 118], .55); } }
     if (o.unten > .5 && y < 3.1) o.misch(W, o.auf(3.1, 2.6, y) * .8);
   },
-  wesen: { gang: "laufen", schlag: 11 }
+  wesen: { gang: "laufen", schlag: 11, flugschwanz: -.1, schwanz: .4, hang: .5, gewichte: { knicksen: 0 } }
 };

@@ -15,6 +15,6 @@ module.exports = {
     if (o.x < 1.4 || o.y < 4.2) return;
     const kehle = o.auf(-.25, -.33, o.dy) * o.auf(-1.2, -1.08, o.dy - .12 * o.dx) * o.auf(-.22, -.04, o.dx), stirn = o.auf(.5, .6, o.dx) * o.auf(.44, .34, o.dy) * o.auf(-.5, -.3, o.dy), r = Math.max(kehle, stirn);
     if (r > 0) { o.misch([R[0] + 16 * (o.zufall - .5), R[1] + 10 * (o.zufall - .5), R[2]], r); o.schiller *= 1 - r; } },
-  wesen: { gang: "laufen", schlag: 8, gewichte: { singen: 2 } },
+  wesen: { gang: "laufen", schlag: 7, flugschwanz: -.1, gleiten: .45, schwanz: .3, hang: .3, gewichte: { knicksen: 0, laufen: 0, huepfen: 0, picken: 0, putzen: 2.5, strecken: 1, singen: 2 } },
   schiller: { ueberall: .14, a: [34, 74, 130], b: [40, 52, 120], kehle: 0, bauch: 0, flanke: 0, steiss: 0, hose: 0 }
 };
