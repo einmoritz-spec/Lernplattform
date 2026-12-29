@@ -50,7 +50,7 @@
     haar: { ...R0.haar, laenge: 1.9 },
     ohr: { ...ohr, ort: [K0[0] + (ohr.ort[0] - J[0]) * m.sk - .2, K0[1] + (ohr.ort[1] - J[1]) * m.sk, ohr.ort[2] * m.sk], laenge: 9.8, breite: 5.4, winkel: 30, aus: 44, haare: 220 },
     auge: { ...R0.auge, ort: kp(48.6, 100), r: 1.35 * m.sk * 1.2, hoch: .86 },
-    nase: { ...R0.nase, ort: kp(61.8, 92.2), r: R0.nase.r.map(r => r * m.sk * 1.04) },
+    nase: { ...R0.nase, ort: kp(62.6, 92.3), r: R0.nase.r.map(r => r * m.sk * 1.2) },
     geweih: null, farbe, haltungen,
     gang: { schritt: { schritt: 27, hub: 6 }, trab: { schritt: 40, hub: 9 }, galopp: { schritt: 58, hub: 15, biegen: 5, wippe: 3.5 } },
   });
