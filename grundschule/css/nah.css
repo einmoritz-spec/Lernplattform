@@ -16,9 +16,9 @@ body.startseite #haupt{transition:transform .5s cubic-bezier(.3,0,.3,1);transfor
 #nah .nah-unten>*{margin:0}#nah .nah-unten :is(button,a){pointer-events:auto}
 #nah .nah-frage{font-size:19px;font-weight:700;line-height:1.3;transition:opacity .3s}
 #nah.offen .nah-frage{display:none}
-#nah .nah-name{--b:min(34px,calc((100vw - 40px)/var(--n)*1.05 - 4px));display:flex;flex-wrap:wrap;justify-content:center;gap:8px calc(var(--b)*.6);font-weight:800;font-size:calc(max(var(--b),17px)*1.02);line-height:1.2}
+#nah .nah-name{--b:min(34px,calc((100vw - 48px)/(var(--n) + 1)/1.22));display:flex;flex-wrap:wrap;justify-content:center;gap:8px calc(var(--b)*.6);font-weight:800;font-size:calc(max(var(--b),14px)*1.05);line-height:1.2}
 #nah .nah-w{display:flex;gap:max(3px,calc(var(--b)*.16))}
-#nah .nah-name i{font-style:normal;display:block;width:max(var(--b),13px);height:1.3em;border-bottom:2px solid rgba(255,255,255,.75);transition:width .5s cubic-bezier(.3,0,.2,1),border-color .4s}
+#nah .nah-name i{font-style:normal;display:block;width:max(var(--b),9px);height:1.3em;border-bottom:2px solid rgba(255,255,255,.75);transition:width .5s cubic-bezier(.3,0,.2,1),border-color .4s}
 #nah .nah-name em{font-style:normal}
 #nah .nah-name b{display:block;opacity:0;transform:translateY(.45em);transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1)}
 #nah .nah-name i.an b{opacity:1;transform:none}

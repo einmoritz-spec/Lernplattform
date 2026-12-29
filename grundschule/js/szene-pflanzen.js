@@ -362,8 +362,8 @@ function treffer(x, y, r = 8) { if (!st || !el?.isConnected) return null; const 
 /* Eine Pflanze der Szene in beliebiger Größe, Fuß im Ursprung, im Licht der Landschaft (Heranzoomen, js/nah.js) */
 function gross(c, p, h) {
   const B = Math.ceil(h * 1.6), H = Math.ceil(h * 1.4), u = Math.ceil(h * .08), t = leinwand(B, H + u), x = t.getContext("2d", { willReadFrequently: true }), L = st.ton; x.translate(B / 2, H); duenn = .85; x.globalAlpha = 1 - .55 * p.z.welk;
-  const z = zustand(p.t, p, heute(st.d)) || p.z;   // fertig gewachsen, auch wenn es auf der Startseite gerade noch nachwächst
-  p.t.a.z(x, probe(p.t.id, h, { ...z, auf: p.auf, d: p.nei * .5, sorte: p.t.sorte, monat: st.d.getMonth() + 1, leer: p.leer }, p.r)); const I = x.getImageData(0, 0, B, H + u), D = I.data, m = [0, 1, 2].map(k => klemm(L.L[k] * L.k)); for (let i = 0; i < D.length; i += 4) if (D[i + 3]) { D[i] *= m[0]; D[i + 1] *= m[1]; D[i + 2] *= m[2]; } x.putImageData(I, 0, 0); c.drawImage(t, -B / 2, -H);
+  const z = zustand(p.t, p, heute(st.d)) || p.z;   // fertig gewachsen, auch wenn es auf der Startseite gerade noch nachwächst; Knospen blühen auf, damit man etwas zum Raten hat
+  p.t.a.z(x, probe(p.t.id, h, { ...z, b: z.s > .1 || z.v > .1 ? z.b : Math.max(z.b, .92), auf: p.auf, d: p.nei * .5, sorte: p.t.sorte, monat: st.d.getMonth() + 1, leer: p.leer }, p.r)); const I = x.getImageData(0, 0, B, H + u), D = I.data, m = [0, 1, 2].map(k => klemm(L.L[k] * L.k)); for (let i = 0; i < D.length; i += 4) if (D[i + 3]) { D[i] *= m[0]; D[i + 1] *= m[1]; D[i + 2] *= m[2]; } x.putImageData(I, 0, 0); c.drawImage(t, -B / 2, -H);
 }
 /* Angetippt: Die Pflanze wippt, eine Pusteblume lässt ihre Schirmchen los (x, y in Szenenkoordinaten) */
 function klick(x, y) { if (!st || !Szene.bewegt()) return; const n = naechste(x, y, matchMedia("(pointer:coarse)").matches ? 24 : 8); if (!n) return; n.p.v += 1.1 * (n.p.r[0] > .5 ? 1 : -1); if (n.p.t.id === "loewenzahn" && n.p.z.s > .12 && n.p.leer < 1) pusten(n.p, 9, 6); }
