@@ -6,7 +6,7 @@ const RB = [146, 96, 64], GR = [150, 157, 168], SW = [30, 29, 32], WS = [228, 22
 const br = [62, 48, 40];
 module.exports = {
   id: "neuntoeter", name: "Neuntöter", laenge_cm: 17.5,
-  gestalt: { rumpf: [1.14, .84, .86], haltung: 28, kopf: .92, hals: [.26, .34], ruecken: .55, kehle: .15, scheitel: .02, stirn: .06, bein: .72, beindicke: 1.0 },
+  gestalt: { nacken: .4, rumpf: [1.14, .84, .86], haltung: 22, kopf: .92, hals: [.24, .28], ruecken: .45, kehle: .15, scheitel: .02, stirn: .06, bein: .72, beindicke: 1.0 },
   schwanz: { l: 1.75, b: 1.12, winkel: -54, stufe: .25 }, fluegel: { l: 1.28, spitz: .25, hoch: .5, fall: -.12, g: 1.25 },
   schnabel: { l: .66, h: 1.85, b: 1.15, kegel: .1, bogen: .3, haken: 1, oben: [48, 48, 54], unten: [98, 98, 108], spitze: [28, 27, 30], spitzeab: .6 },
   auge: { r: 1.05, y: AY, iris: [38, 22, 14], ring: [32, 28, 28] }, beinfarbe: [62, 56, 56], krallen: [36, 32, 32],
