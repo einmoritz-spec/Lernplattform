@@ -25,11 +25,11 @@ function gans(alt, X, { m = 1, hals = 1, dick = 1, kopf = 1, auge = 1.3, mehr = 
     plus: [[o[0] + 2.7, o[1] - .8, 0, 2.6, 2.4, 1.9, 1.6], [o[0] - .3, o[1] - 1.7, 1.0, 2.0, 1.5, 1.3, 1.2], ...mehr.map(p => [o[0] + p[0], o[1] + p[1], ...p.slice(2)]), ...MULDE].map(p => p.map((x, i) => i < 7 ? x * m : x)),
     offen: { ort: hoch(alt.offen.ort) }, bein: { ort: hoch(alt.bein.ort), ...(alt.bein.fuss ? { fuss: hoch(alt.bein.fuss) } : {}) },
     auge: { r: alt.auge.r * auge },
-    schnabel: { form: alt.schnabel.form.map(([t, a, b, c, d]) => [t, a * schnabel, b * schnabel, c * schnabel, d * schnabel]) },
+    schnabel: { ort: [alt.schnabel.ort[0] - .14, alt.schnabel.ort[1]], form: alt.schnabel.form.map(([t, a, b, c, d]) => [t, a * schnabel, b * schnabel, c * schnabel, d * schnabel]) },
     fluegel: { schulter: [13 * m, 26.2 * m], spitze: [-35 * m, 30.2 * m], hoehe: 14.5 * m, bogen: .035, schulterfedern: 1.2, schirm: .80, ende: .13, flanke: .2, armEnde: .70, gd: .05, frei: 1, ...fluegel },
     schwanz: { ort: [-24.5 * m, 26.8 * m], winkel: -4, laengen: [13.5, 13.4, 13, 12.2, 11.2].map(x => x * m), breite: 3.9 * m, ruhe: 13, dach: .45, n: 16, ...schwanz },
     haltungen: { ruhe: { beine: false }, ...posen },
-    farbe(p) { return farbe.call(this, { ...p, X: p.x / m, Y: p.y / m, Z: p.z / m }); },
+    farbe(p) { p = gerade(p, this.kette); return farbe.call(this, { ...p, X: p.x / m, Y: p.y / m, Z: p.z / m }); },
     schwinge,
     d3: { ...d3, wesen: { ...d3.wesen, gewichte: { tauchen: 0, gruendeln: 2, picken: 1.6, schwimmen: 5, ...(d3.wesen || {}).gewichte } } },
   };
@@ -62,9 +62,18 @@ const schwan = (alt, X, { gerade = 0, warm = "#e9e4d8", stolz = 1 } = {}) => {
     schwanz: { ort: [-46, 17.4], winkel: -10, laengen: [19, 18, 16, 13.4, 11], breite: 5.6, ruhe: 12, dach: .5 },
     haltungen: { gruendeln: { beine: false, kette: [[], [], [], [], [14, 9], [26, 10.6], [36.6, 11.4], [47, 11.6, 5], [58, 11.4, 4.2], [68, 11.2, 4], [77, 11], [83, 11]], kopf: -14 },
       picken: { beine: false, kette: [[], [], [], [], [14, 9], [26, 13.4], [35, 20.4], [43, 22.4, 5], [50, 17.4, 4.3], [54, 8, 4], [56, -2], [57.6, -8]], kopf: -80 } },
-    farbe(p) { const f = alt.farbe.call(this, p), h = f.c; if (f.kahl) return f; /* Stirnfedern kurz, sonst stehen sie über Schnabel und Auge */ const st = p.s > .86 ? X.weich(.0, .5, p.kx) : 0; return p.s > .5 ? { ...f, l: 1.2 - st * .8, heb: 0, b: .34 + st * .1, c: M("#eceae4", warm, X.weich(.55, .95, p.s) * .8 + p.w * .1) } : { c: M("#efeee9", "#e6e4dd", p.w), l: 1.1, b: .46, heb: .05 }; },
+    farbe(p) { const f = alt.farbe.call(this, p), h = f.c; if (f.kahl) return f; if (!gerade && p.s > .86 && p.kx > .74 && p.ky > .1) return { c: "#1c1a19", kahl: true, glanz: .2 }; /* Stirnfedern kurz, sonst stehen sie über Schnabel und Auge */ const st = p.s > .86 ? X.weich(.0, .5, p.kx) : 0; return p.s > .5 ? { ...f, l: 1.2 - st * .8, heb: 0, b: .34 + st * .1, c: M("#eceae4", warm, X.weich(.55, .95, p.s) * .8 + p.w * .1) } : { c: M("#efeee9", "#e6e4dd", p.w), l: 1.1, b: .46, heb: .05 }; },
     schwinge(g, i, n, seite) { return seite === "u" ? { c: "#e4e2db" } : weiss(M("#f6f4e2", "#efeddb", i % 3 / 2)); },
     d3: { schlag: 2.2, farbtreue: .92, wesen: { tempo: 1, gewichte: { tauchen: 0, gruendeln: 2.4, picken: 1.6, schwimmen: 6, putzen: 2, fluegelschlagen: .6 } } },
   };
 };
-module.exports = { gans, schwan, heck, schuppe, schuppen, klemm, auf, KETTE };
+/* Mulde im Rumpf für den angelegten Flügel, r größter Halbmesser des Rumpfes, Mitte des Flügels bei x, y (alles cm der Art) */
+const mulde = (r, x, y, tief = 1) => [[x, y, 1.36 * r, 1.65 * r, .60 * r, (.36 + .05 * tief) * r, .12 * r, true], [x - 1.25 * r, y + .12 * r, .90 * r, .9 * r, .45 * r, (.27 + .05 * tief) * r, .12 * r, true]];
+/* Kettenpunkte ab n um Faktor dünner */
+const duenn = (K, f, von = 5, bis = 8) => K.map((p, i) => i >= von && i < bis ? [p[0], p[1], p[2] * f, p[3]] : p);
+/* Taucher: Flügel in Rückenfarbe, helle Armschwingen nur im Flug zu sehen (angelegt schaut nur die dunkle Spitze heraus) */
+const rueckenfluegel = (alt, X, c, c2, saum) => (g, i, n, seite) => { const o = alt.schwinge(g, i, n, seite); if (seite === "u") return o; const f = X.M(c, c2, i % 3 / 2); return g === "HS" ? { c: X.M(c, "#1c1917", .35) } : g === "AS" ? { c: t => t > .42 ? f : "#efece5" } : g === "ST" ? o : { c: f, saum: [saum, .14] }; };
+const TAUCHER = { gruendeln: 0, picken: 0, tauchen: 4.5, schwimmen: 5, putzen: 2, schwanzwackeln: 0, fluegelschlagen: .4, schuetteln: .5 };
+/* Der Zeichner nimmt für p.v (Bauch −1, Rücken 1) die Richtung der Haut. In der Mulde stimmt die nicht, dort entstehen Flecken: v aus der Höhe rechnen */
+const gerade = (p, K) => { if (p.s > .55) return p; let j = 0; while (j < K.length - 2 && K[j + 1][0] < p.x) j++; const a = K[j], b = K[j + 1], t = klemm((p.x - a[0]) / (b[0] - a[0] || 1)), y = a[1] + (b[1] - a[1]) * t, r = a[2] + (b[2] - a[2]) * t; return { ...p, v: klemm((p.y - y) / r, -1, 1) }; };
+module.exports = { gerade, gans, schwan, heck, schuppe, schuppen, klemm, auf, KETTE, mulde, duenn, rueckenfluegel, TAUCHER };

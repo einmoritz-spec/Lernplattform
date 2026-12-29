@@ -7,7 +7,7 @@ module.exports = (alt, kleid, X) => { const { M } = X; return G.gans(alt, X, {
     if (G.heck(p)) return { c: M("#ece9e2", "#dedad1", w), l: .9 };
     if (v > .45 && x < 11) return { c: M("#6b5f54", "#766a5e", w), saum: ["#a89c8e", .16] };
     /* Flanke: helle Querwellen auf Braungrau */
-    if (x < 6) { const b = G.auf(-.1, .7, Math.sin(x * 1.25 + (y - 17) * .35)); return { c: M("#786b5f", "#c9c0b3", b * .7 * G.auf(8, 0, x)), saum: ["#cfc6b9", .14], b: .6, l: 1 }; }
+    if (x < 6) { const b = G.auf(-.1, .7, Math.sin(x * 1.25 + (y - 17) * .35)); return { c: M("#786b5f", "#c9c0b3", b * .45 * G.auf(8, 0, x)), saum: ["#cfc6b9", .14], b: .6, l: 1 }; }
     return { c: M("#aba195", "#9d9287", w), b: .5 }; },
   schwinge: G.schuppen(X, { c: "#5b4f45", c2: "#675a4f", saum: "#cdc3b5", vorn: "#a3a6a7", schwanz: { c: (t, q) => t > .82 || Math.abs(q) > .75 ? "#f0ede6" : "#5a5048" } }),
 }); };
