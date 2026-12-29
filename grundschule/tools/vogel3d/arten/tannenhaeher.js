@@ -4,9 +4,9 @@ const tr = (abstand, gross, staerke = 1) => ({ art: "tropfen", farbe: W, staerke
 const fein = { art: "strich", farbe: W, staerke: .9, abstand: .15, gross: .95 };
 module.exports = {
   id: "tannenhaeher", name: "Tannenhäher", laenge_cm: 33,
-  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.18, .92, .91], haltung: 24, kopf: .9, hals: [.18, .14], nacken: .45, scheitel: -.08, stirn: -.08, bein: 1.05, beindicke: 1.25, borsten: .4 },
+  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.14, .86, .87], haltung: 24, kopf: .82, hals: [.32, .35], nacken: .1, scheitel: -.08, stirn: -.08, bein: 1.05, beindicke: 1.25, borsten: 0 },
   schwanz: { l: 1.25, b: 1.3, winkel: -46, stufe: .16 },
-  fluegel: { l: 1.3, spitz: .08 },
+  fluegel: { l: 1.3, spitz: .08, hoch: .55, fall: -.08, g: 1.28 },
   schnabel: { l: 1.6, h: 1.85, b: 1.2, kegel: .15, bogen: .08, oben: [40, 40, 44], unten: [48, 46, 50] },
   auge: { r: .88, iris: [62, 34, 22], ring: [176, 164, 148] }, beinfarbe: [40, 39, 42],
   farben: { ruecken: B, buerzel: [62, 46, 38], oberschwanz: S, brust: B, bauch: [94, 68, 50], flanke: [92, 64, 46], steiss: W, kehle: [110, 92, 80], halsseite: B, nacken: [62, 44, 35], scheitel: K, stirn: K, zuegel: [186, 176, 162], kopf: [92, 72, 60] },
@@ -20,6 +20,6 @@ module.exports = {
     if (kappe > 0) { o.misch(K, kappe); if (kappe > .4) o.m = { ...o.m, staerke: 0 }; }
     const st = o.auf(-.7, -1.0, o.x) * o.auf(3.25, 2.95, o.y + (o.x + 1.7) * .4);
     if (st > 0) { o.misch(W, st); if (st > .3) o.m = { ...o.m, staerke: 0 }; }
-    const vorn = o.auf(.9, 1.4, o.x) * o.auf(3.1, 3.5, o.y) * o.auf(4.75, 4.4, o.y); /* Vorderbrust: Flecken in die Federfarbe, dort verdecken sich die Tropfen */
-    if (vorn > 0) o.misch(W, vorn * o.auf(.60, .72, o.rauschen(7.5))); }
+    const vorn = o.auf(.9, 1.4, o.x) * o.auf(2.75, 3.15, o.y) * o.auf(4.75, 4.4, o.y); /* Vorderbrust: Flecken in die Federfarbe, dort verdecken sich die Tropfen */
+    if (vorn > 0) o.misch(W, vorn * o.auf(.56, .62, o.rauschen(8.5))); }
 };

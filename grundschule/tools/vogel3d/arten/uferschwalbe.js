@@ -2,8 +2,8 @@
 const B = [122, 104, 86], D = [108, 90, 75], W = [240, 237, 230], F = [80, 68, 58], S = [100, 86, 72];
 module.exports = {
   id: "uferschwalbe", name: "Uferschwalbe", laenge_cm: 12.5, feder: .85,
-  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.22, .76, .81], haltung: 6, kopf: .86, hals: [.12, -.12], scheitel: -.22, stirn: -.2, bein: .48, beindicke: .7, nacken: .6 },
-  schwanz: { l: .98, b: .9, winkel: -45, kerbe: .34 }, fluegel: { l: 1.22, spitz: .55 },
+  gestalt: { ruecken: .8, kehle: .7, rumpf: [1.16, .75, .8], haltung: 16, kopf: .8, hals: [.14, .1], scheitel: -.22, stirn: -.2, bein: .48, beindicke: .7, nacken: .3 },
+  schwanz: { l: .98, b: .9, winkel: -45, kerbe: .34 }, fluegel: { l: 1.2, spitz: .55, hoch: .5, fall: -.09, g: 1.2 },
   schnabel: { l: .5, h: .8, b: 1.75, kegel: .1, haken: .05, oben: [34, 28, 26], unten: [60, 48, 40] },
   auge: { r: .92, iris: [34, 24, 20], ring: [52, 42, 36] }, beinfarbe: [66, 52, 46],
   farben: { ruecken: B, schulter: [116, 98, 82], buerzel: [128, 110, 92], oberschwanz: [112, 94, 78], brust: W, bauch: W, flanke: [200, 188, 172], steiss: W, hose: [170, 156, 140], halsseite: B, nacken: B, kopf: [110, 92, 76], scheitel: [112, 95, 78], stirn: [118, 101, 85], zuegel: [74, 60, 50], ohr: [94, 78, 64], wange: [98, 82, 68] },

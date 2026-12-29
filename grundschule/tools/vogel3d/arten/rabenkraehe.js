@@ -2,10 +2,10 @@
 const K = [40, 40, 47], KOPF = [38, 39, 47], F = { c: [38, 40, 52], saum: [62, 66, 82], saumbreit: .2, schiller: .12 }, H = { c: [34, 35, 44], schiller: .08 };
 module.exports = {
   id: "rabenkraehe", name: "Rabenkrähe", laenge_cm: 47,
-  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.38, .82, .84], haltung: 20, kopf: .8, hals: [.62, .2], scheitel: -.12, stirn: -.04, bein: 1.05, beindicke: 1.6, borsten: .5, nacken: .3 },
-  schwanz: { l: 1.45, b: 1.25, winkel: -50, stufe: .24 }, fluegel: { l: 1.34, spitz: .12, g: 1.12 },
-  schnabel: { l: 2.25, h: 3.4, b: 1.9, kegel: .2, bogen: .27, haken: .14, oben: [14, 14, 16], unten: [22, 22, 25] },
-  auge: { r: .92, iris: [50, 32, 22], ring: [34, 34, 38] }, beinfarbe: [38, 38, 41],
+  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.27, .8, .82], haltung: 20, kopf: .73, hals: [.6, .5], scheitel: -.12, stirn: -.04, bein: 1.05, beindicke: 1.6, borsten: 0, nacken: 0 },
+  schwanz: { l: 1.45, b: 1.25, winkel: -46, stufe: .24 }, fluegel: { l: 1.2, spitz: .12, g: 1.32, hoch: .6, fall: -.1 },
+  schnabel: { l: 2, h: 2.9, b: 1.6, kegel: .2, bogen: .27, haken: .14, oben: [14, 14, 16], unten: [22, 22, 25] },
+  auge: { r: 1, iris: [50, 32, 22], ring: [34, 34, 38] }, beinfarbe: [38, 38, 41],
   farben: { ruecken: [40, 42, 54], schulter: [42, 44, 57], buerzel: K, oberschwanz: K, bauch: [38, 38, 43], brust: [40, 41, 50], flanke: K, steiss: [36, 36, 40], hose: [36, 36, 40], halsseite: [40, 41, 50], nacken: [42, 43, 54], kopf: KOPF, scheitel: [38, 40, 54], stirn: KOPF, kehle: K, wange: KOPF, ohr: KOPF, zuegel: [34, 34, 39], kinn: K },
   muster: { brust: { art: "strich", farbe: [58, 60, 76], staerke: .2, abstand: .2, gross: 1.1 } },
   schwinge: { hand: H, arm: F, schirm: F, handdecken: H, daumen: H, grosse: F, mittlere: F, kleine: F, unter: { c: [36, 36, 42] } },

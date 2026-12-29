@@ -2,11 +2,11 @@
 const K = [38, 38, 45], W = [240, 238, 232];
 module.exports = {
   id: "elster", name: "Elster", laenge_cm: 46,
-  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.2, .88, .88], haltung: 20, kopf: .82, hals: [.22, .1], nacken: .5, bein: 1.25, beindicke: 1.2, borsten: .5 },
+  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.12, .82, .84], haltung: 20, kopf: .74, hals: [.4, .42], nacken: 0, bein: 1.25, beindicke: 1.2, borsten: 0 },
   schwanz: { l: 2.75, b: 1.3, winkel: -30, stufe: 2 },
-  fluegel: { l: 1.12, g: 1.12 },
+  fluegel: { l: 1.12, g: 1.3, hoch: .55, fall: .05 },
   schnabel: { l: 1.35, h: 2.1, b: 1.25, kegel: .2, bogen: .18, haken: .1, oben: [42, 42, 46], unten: [38, 38, 42] },
-  auge: { r: .9, iris: [50, 32, 22], ring: [26, 26, 30] }, beinfarbe: [44, 44, 48],
+  auge: { r: 1.05, iris: [50, 32, 22], ring: [26, 26, 30] }, beinfarbe: [44, 44, 48],
   farben: { ruecken: K, buerzel: [78, 78, 86], oberschwanz: K, bauch: K, hose: K, kopf: K },
   schwinge: {
     hand: { c: W, aussen: [34, 52, 92], spitze: [34, 40, 58], spitzelang: .26, schiller: .25, nach: i => i < 4 ? { c: [34, 40, 58] } : {} },

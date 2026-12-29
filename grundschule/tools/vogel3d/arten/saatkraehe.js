@@ -2,9 +2,9 @@
 const R = require("./rabenkraehe.js"), H = [142, 132, 126], violett = o => ({ ...o, saum: o.saum && [62, 58, 84], schiller: .14 });
 module.exports = {
   ...R, id: "saatkraehe", name: "Saatkrähe", laenge_cm: 45,
-  gestalt: { ruecken: 1, kehle: .7, ...R.gestalt, rumpf: [1.34, .84, .84], kopf: .8, scheitel: .3, stirn: .2, borsten: 0 },
+  gestalt: { ruecken: 1, kehle: .7, ...R.gestalt, rumpf: [1.25, .82, .83], kopf: .73, scheitel: .3, stirn: .2, borsten: 0 },
   schwanz: { ...R.schwanz, stufe: .45 },
-  schnabel: { l: 2.15, h: 2.55, b: 1.45, kegel: .2, bogen: .06, haken: 0, oben: [102, 97, 98], unten: [118, 110, 106], spitze: [46, 44, 50], spitzeab: .62 },
+  schnabel: { l: 2.05, h: 2.2, b: 1.45, kegel: .2, bogen: .06, haken: 0, oben: [102, 97, 98], unten: [118, 110, 106], spitze: [46, 44, 50], spitzeab: .62 },
   kahl: { r: .43, c: [172, 160, 152] },
   farben: { ...R.farben, kopf: [38, 38, 48], scheitel: [40, 39, 55], nacken: [42, 40, 54], halsseite: [40, 39, 50], brust: [40, 39, 50], hose: [42, 40, 46] },
   muster: { brust: R.muster.brust, hose: { art: "strich", farbe: [44, 42, 52], staerke: .9, abstand: .11, gross: 3 }, bauch: { art: "strich", farbe: [48, 46, 58], staerke: .4, abstand: .24, gross: 1.6 } },

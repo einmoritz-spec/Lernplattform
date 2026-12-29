@@ -3,16 +3,16 @@ const W = [238, 232, 218], B = [226, 208, 176], S = [72, 52, 37];
 const strich = (farbe, staerke, abstand, gross) => ({ art: "strich", farbe, staerke, abstand, gross });
 module.exports = {
   id: "feldlerche", name: "Feldlerche", laenge_cm: 17,
-  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.2, .89, .9], haltung: 20, kopf: .86, hals: [.14, .18], nacken: .42, scheitel: .03, stirn: 0, haube: .34, haubeauf: .75, bein: 1.08, beindicke: .9, kralle: 2.3 },
-  schwanz: { l: 1.48, b: 1.08, winkel: -48, kerbe: .15 }, fluegel: { l: 1.26, spitz: .05 },
+  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.16, .84, .86], haltung: 20, kopf: .8, hals: [.28, .38], nacken: .1, scheitel: .03, stirn: 0, haube: .34, haubeauf: .75, bein: 1.08, beindicke: .9, kralle: 2.3 },
+  schwanz: { l: 1.48, b: 1.08, winkel: -48, kerbe: .15 }, fluegel: { l: 1.26, spitz: .05, hoch: .5, fall: -.05, g: 1.28 },
   schnabel: { l: .92, h: 1.3, b: 1.1, kegel: .42, bogen: .12, oben: [98, 80, 66], unten: [196, 166, 130] },
-  auge: { r: .95, iris: [42, 26, 16], ring: [212, 194, 164] }, beinfarbe: [188, 138, 108],
+  auge: { r: .95, iris: [42, 26, 16], ring: [212, 194, 164] }, beinfarbe: [176, 146, 124],
   farben: { ruecken: [158, 128, 94], schulter: [162, 134, 100], buerzel: [160, 134, 104], oberschwanz: [140, 114, 88], brust: [208, 182, 142], bauch: W, flanke: [212, 190, 156], steiss: W, halsseite: [186, 160, 124], nacken: [170, 144, 110], kopf: [174, 144, 108], kehle: [236, 226, 204], kinn: [238, 230, 212], scheitel: [156, 124, 90], stirn: [164, 136, 102], zuegel: [204, 184, 150], ring: [222, 204, 172] },
   muster: {
     ruecken: strich([60, 42, 29], 1, .2, 1.18), schulter: strich([58, 41, 28], 1, .2, 1.18), buerzel: strich([96, 72, 52], .6, .24, 1), nacken: strich([86, 64, 45], .75, .17, .85), scheitel: strich([50, 35, 24], 1, .13, .85),
     brust: strich([60, 41, 27], 1, .14, 1), halsseite: strich([92, 68, 47], .65, .17, .75), flanke: strich([128, 98, 70], .55, .26, .9), bauch: false, steiss: false, kopf: false, kehle: false, kinn: false, wange: false, ohr: false, stirn: strich([92, 68, 46], .6, .13, .6), zuegel: false, ring: false
   },
-  schwinge: { hand: { c: [112, 92, 72], saum: [196, 172, 136], saumbreit: .2 }, arm: { c: [96, 74, 54], saum: [196, 166, 126], saumbreit: .28 }, schirm: { c: S, saum: [206, 178, 136], saumbreit: .34 }, handdecken: { c: [98, 76, 56], saum: [186, 156, 118], saumbreit: .25 }, daumen: { c: [96, 76, 58], saum: [190, 162, 126] }, grosse: { c: S, saum: B, saumbreit: .34, spitze: B, spitzelang: .12 }, mittlere: { c: S, saum: B, saumbreit: .36, spitze: B, spitzelang: .16 }, kleine: { c: [138, 110, 80], saum: [200, 172, 130], saumbreit: .36 }, unter: { c: [204, 186, 158] } },
+  schwinge: { hand: { c: [112, 92, 72], saum: [196, 172, 136], saumbreit: .2 }, arm: { c: [96, 74, 54], saum: [196, 166, 126], saumbreit: .28 }, schirm: { c: S, saum: [206, 178, 136], saumbreit: .34 }, handdecken: { c: [98, 76, 56], saum: [186, 156, 118], saumbreit: .25 }, daumen: { c: [96, 76, 58], saum: [190, 162, 126] }, grosse: { c: S, saum: B, saumbreit: .34, spitze: B, spitzelang: .12 }, mittlere: { c: S, saum: B, saumbreit: .36, spitze: B, spitzelang: .16 }, kleine: { c: [104, 80, 58], saum: [196, 168, 128], saumbreit: .5, spitze: [196, 168, 128], spitzelang: .16 }, unter: { c: [204, 186, 158] } },
   schwanzfedern: { alle: { c: [90, 70, 52], saum: [178, 150, 114], saumbreit: .18 }, 4: { c: [70, 54, 40], aussen: [240, 236, 226], aussenstark: .8 }, aussen: { c: [240, 236, 226] } },
   extra(o) {
     const { dx, dy, x, y, z, Z } = o, ohne = () => { o.m = { ...o.m, staerke: 0 }; };

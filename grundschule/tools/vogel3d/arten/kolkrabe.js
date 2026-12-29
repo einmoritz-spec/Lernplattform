@@ -2,9 +2,9 @@
 const R = require("./rabenkraehe.js");
 module.exports = {
   ...R, id: "kolkrabe", name: "Kolkrabe", laenge_cm: 62,
-  gestalt: { ruecken: 1, kehle: .7, ...R.gestalt, rumpf: [1.42, .86, .88], kopf: .84, hals: [.6, .16], scheitel: -.22, stirn: -.18, nacken: .45, beindicke: 1.9, borsten: .5 },
-  schwanz: { l: 1.7, b: 1.25, winkel: -48, stufe: 1.15 }, fluegel: { l: 1.45, spitz: .2, g: 1.15 },
-  schnabel: { l: 2.5, h: 4.5, b: 2.5, kegel: .22, bogen: .3, haken: .22, oben: [10, 10, 12], unten: [20, 20, 23] },
+  gestalt: { ruecken: 1, kehle: .7, ...R.gestalt, rumpf: [1.3, .84, .86], kopf: .78, hals: [.6, .45], scheitel: -.22, stirn: -.18, nacken: .2, beindicke: 1.9, borsten: 0 },
+  schwanz: { l: 1.7, b: 1.25, winkel: -48, stufe: 1.15 }, fluegel: { l: 1.32, spitz: .2, g: 1.35, hoch: .6, fall: -.1 },
+  schnabel: { l: 2.25, h: 3.6, b: 2, kegel: .22, bogen: .3, haken: .22, oben: [10, 10, 12], unten: [20, 20, 23] },
   auge: { ...R.auge, r: .8 },
   muster: { kehle: { art: "strich", farbe: [50, 52, 68], staerke: .9, abstand: .1, gross: 6 }, kinn: { art: "strich", farbe: [46, 48, 62], staerke: .8, abstand: .1, gross: 5 }, brust: { art: "strich", farbe: [50, 52, 66], staerke: .55, abstand: .24, gross: 1.7 } },
   schiller: { ueberall: .11, a: [56, 70, 130], b: [92, 60, 138] },
