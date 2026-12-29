@@ -11,7 +11,7 @@
   };
 
   /* ---- Farben ---- */
-  const SOMMER = { kopf: "#8f603f", kopf2: "#6f4a33", ruecken: "#80442a", seite: "#9c5a33", bauch: "#b3906c", hals: "#935a37", kehle: "#a67a58", bein: "#76533c", fuss: "#5d4434", hell: "#d3bb9b", spiegel: "#cda270", saum: "#5a3424" };
+  const SOMMER = { kopf: "#8f603f", kopf2: "#6f4a33", ruecken: "#824c32", seite: "#a0643e", bauch: "#b3906c", hals: "#935a37", kehle: "#a67a58", bein: "#76533c", fuss: "#5d4434", hell: "#d3bb9b", spiegel: "#cda270", saum: "#5a3424" };
   const WINTER = { kopf: "#75655a", kopf2: "#54463d", ruecken: "#66574a", seite: "#7d6c5b", bauch: "#4d4038", hals: "#53433a", kehle: "#43352d", bein: "#514035", fuss: "#3d3029", hell: "#bcae9b", spiegel: "#d8bf8e", saum: "#3b2c23", winter: true };
   const KUHSOMMER = { ...SOMMER, hals: "#9c6c4b", kehle: "#b7a18a", bauch: "#c2a789" };
   const KUHWINTER = { ...WINTER, kopf: "#7d6e62", ruecken: "#706255", seite: "#8b7a68", bauch: "#685a4e", hals: "#6f6055", kehle: "#817366", winter: true };
@@ -25,7 +25,7 @@
       c = M(c, "#3f3029", weich(1.9, 2.9, kx) * .6);                                                    // Nasenrücken und Muffel
       c = M(c, K.hell, oval(1.55, -1.65, 1.5, .5, kx, ky, .5) * .55);                                   // helles Kinn
       if (kx > 2.75 && ky < -1.35 && teil === "kiefer") c = M(c, K.hell, .5);
-      c = M(c, "#2a1d18", oval(2.55, -2.02, .75, .2, kx, ky, .5) * .85);                                 // dunkler Fleck am Unterkiefer und Maulspalte
+      c = M(c, "#2a1d18", oval(2.6, -1.95, .4, .16, kx, ky, .6) * .5);                                 // dunkler Fleck am Unterkiefer und Maulspalte
       c = M(c, K.hell, oval(.95, .05, .55, .42, kx, ky, .6) * (kz > .45 ? .4 : 0));                     // Ring um das Auge
       return { c, l: .55 };
     }
@@ -123,8 +123,8 @@
       plus: [["brust", X(30), Y(112), 0, 17 * sr, 8.5 * sr, 9 * sr, 7 * sr], ["kopf", ...kp(87.5, 140.5), 3.2 * m.sk, 5.8 * m.sk, 3.8 * m.sk, 4.6 * m.sk, 3.4 * m.sk], ["vl1", X(39), Y(56), 10.6 * sr, 4 * sr, 12 * sy, 3.8 * sr, 3 * sr], ["hl0", X(-43), Y(79), 11.5 * sr, 11 * sr, 18 * sr, 8 * sr, 7 * sr], ["hl1", X(-45), Y(60), 11.5 * sr, 4.6 * sr, 13 * sy, 3.4 * sr, 3.6 * sr], ["brust", X(47), Y(85), 6 * sr, 13 * sr, 17 * sr, 10 * sr, 8 * sr]],
       haar: { laenge: (m.fell || (K.winter ? 5.8 : 4.3)), teile: { kopf: .5, kiefer: .45, vorn: .7, hinten: .8, hals: 1 }, dichte: 1 },
       ohr: ohr(M2, m, K),
-      auge: { ort: kp(90.5, 135.3), r: 2.25 * m.sk * (m.auge || 1), farbe: "#24150c", ring: "#1d1511", pupille: .55, hoch: .74, schraeg: -16 },
-      nase: { ort: kp(115 + (m.nv || 0), 120), r: [3 * m.sk, 3.5 * m.sk, 3.7 * m.sk], winkel: -30, farbe: "#201a19", glanz: .55 },
+      auge: { ort: kp(90.5, 135.3), r: 2.6 * m.sk * (m.auge || 1), vorn: .2, farbe: "#24150c", ring: "#1d1511", pupille: .55, hoch: .74, schraeg: -16 },
+      nase: { ort: kp(115 + (m.nv || 0), 120), r: [2.3 * m.sk, 3 * m.sk, 3.6 * m.sk], winkel: -30, farbe: "#201a19", glanz: .55 },
       farbe: farbeHirsch(K, M2, m), zusatz: (tier) => { if (m.roehrt) maul(M2, m)(tier); if (m.geweih) geweih(m.geweih)(tier); },
       strich: (p) => (p.teil === "hals" && K.winter && m.maehne ? [0, -.9, 0] : null) || [0, 0, 0],
       haltungen: haltungen(m),

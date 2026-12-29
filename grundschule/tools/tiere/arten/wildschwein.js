@@ -47,7 +47,7 @@
     haar: { laenge: 6.2, dichte: 1.1, teile: { kopf: .55, kiefer: .55, vorn: .7, hinten: .75, hals: 1.05, schwanz: 1 } },
     strich: p => (p.teil === "rumpf" || p.teil === "hals") ? [-.2, -.25, 0] : [0, 0, 0],
     ohr: ohr(WINTER),
-    auge: { ort: [53.5, 66.5], r: 1.35, farbe: "#24150c", ring: "#14100d", pupille: .55, hoch: .7, schraeg: -30, vor: -.15 },
+    auge: { ort: [53.5, 66.5], r: 1.35, farbe: "#24150c", ring: "#14100d", pupille: .55, hoch: .7, schraeg: -20, vorn: .3 },
     nase: { ort: [79.2, 43.6], r: [2, 5.3, 5.1], winkel: -32, farbe: "#59453f", glanz: .35 },
     farbe: farbeSau(WINTER),
     zusatz: t => { borsten(WINTER, { n: 750, von: -18, bis: 41, oben: 115, breit: 5, laenge: 11.5 })(t); hauer(t); },
@@ -113,7 +113,7 @@
     plus: [["brust", 0, 19, 9.5, .001, .001, .001, .001], ["kopf", 14.5, 23.3, 1.6, 3, 2.3, 2.3, 1.5], ["kopf", 15, 18, 2, 3.2, 3, 2.4, 1.5]],
     haar: { laenge: 1.7, dichte: 1.15, teile: { kopf: .6, kiefer: .55, vorn: .7, hinten: .75 } },
     ohr: { ort: [11.5, 25, 3.2], laenge: 5.4, breite: 3.9, winkel: 16, aus: 30, dreh: 48, bauch: .72, rund: .9, haar: .9, haare: 260, farbe: (t, x, inn, w) => inn ? M("#b08f70", "#4c3726", weich(.2, .8, x)) : M(M("#77593b", "#8d6c47", w), "#33241a", weich(.55, 1, t) + weich(.75, 1, x) * .5) },
-    auge: { ort: [17, 22], r: .72, farbe: "#21120a", ring: "#120d0a", pupille: .6, hoch: .85, schraeg: -20, vor: -.1 },
+    auge: { ort: [17, 22], r: .72, farbe: "#21120a", ring: "#120d0a", pupille: .6, hoch: .8, schraeg: -14, vorn: .2 },
     nase: { ort: [24.3, 15.8], r: [.75, 1.65, 1.6], winkel: -30, farbe: "#6e514a", glanz: .4 },
     farbe: streifen,
     haltungen: {
