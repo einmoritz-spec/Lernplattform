@@ -226,7 +226,8 @@ function verdecken(c, h, y, stamm, hang) {
 const an = () => !!(st?.jahr && (st.wald ? st.lichtung : O.GAESTE[st.ort]) && Szene.E.tiere !== false);
 function bauen(s) { st = s; if (!an()) return; index(); const k = [s.breit, s.hoch, s.wl, s.ort, s.jahr].join(); if (k !== schluessel) { schluessel = k; auftritte.clear(); } bauen.licht = s.h.licht.map(v => v.toFixed(2)).join(); }
 function uhr(t, B) { const j = Szene.jetzt().getTime(); if (j !== basis) { basis = j; stand = t; } const z = j + (t - stand); return B ? z : Math.floor(z / 60000) * 60000 + 30000; }
-const lage = (m, u) => { const S = m.S; if (!S.length || u < S[0].a) return null; let a = 0, b = S.length - 1; while (a < b) { const q = a + b + 1 >> 1; S[q].a <= u ? a = q : b = q - 1; } const s = S[a]; if (u > s.a + s.d + .05) return null; const z = s.z(u - s.a); return z?.tide ? { ...z, y: Math.max(z.y + (st.kueste.strand(z.x) - st.kueste.hochwasser(z.x)) * z.tide, st.wl + (st.hoch - st.wl) * .1) } : z; };
+const abschnitt = (m, u) => { const S = m.S; if (!S.length || u < S[0].a) return null; let a = 0, b = S.length - 1; while (a < b) { const q = a + b + 1 >> 1; S[q].a <= u ? a = q : b = q - 1; } const s = S[a]; return u > s.a + s.d + .05 ? null : s.z(u - s.a); };
+const lage = (m, u) => { const z = abschnitt(m, u); return z?.tide ? { ...z, y: Math.max(z.y + (st.kueste.strand(z.x) - st.kueste.hochwasser(z.x)) * z.tide, st.wl + (st.hoch - st.wl) * .1) } : z; };
 const kanaele = () => { einteilen(); return KANAL.filter(k => !(st.handy && k.handy > stufe) && !(k.stufe > stufe) && !(k.ab && !st.handy && st.breit < k.ab && !(stufe >= k.abStufe)) && (st.wald || k.n !== "klein3" && !(st.meer && k.n === "klein2"))); };
 function jetztDa() { const l = []; for (const k of kanaele()) { const n = Math.floor((T / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { if (x < n && !auftritte.has(k.n + ":" + x)) continue; const b = auftritt(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { const z = lage(m, u); if (z) { m.u = u; l.push([m, z]); } } } } return l; }
 function bild(c, dt, t, s, B) {
@@ -255,5 +256,13 @@ function stoert(von, bis) {
   if (!an() || !IDX) return []; const L = []; for (const k of kanaele()) { const n = Math.floor((von / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { const b = auftritt(k, x), m = b.M[0]; if (!m || m.wo !== "feld" || m.A.cm < 45 || m.id === "hase") continue; for (let t = von; t < bis; t += 1500) { const z = lage(m, (t - b.ms) / 1000); if (z?.geht && z.x > 0 && z.x < st.breit) { L.push({ t, x: z.x, y: z.y, r: 190 * tiefe(z.y) }); break; } } } }
   return L;
 }
-return { ART, bauen, bild, stoert, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
+/* Wo Schwimmer und Robben zwischen von und bis (ms) sind, alle TAKT ms: Map von t auf Bereiche { x0, x1, y0, y1 }. y meint den Fuß: Wer davor oder dahinter
+   steht, stört nicht. Danach planen die Vögel ihre Plätze, deshalb rechnet es nur aus der Uhr, auch die Tide (von der Hochwasserlinie bis dahin, wo das Tier dann liegt) */
+const TAKT = 5000, tideWeg = (t, x) => { const P = SzGrund.kueste.P; return st.kueste.linie(x, 0, P.c0 - (1 - SzKueste.flut(new Date(t))) * (st.held ? 3 : 3.9) * P.w) - st.kueste.hochwasser(x); };
+function belegt(von, bis) {
+  const L = new Map(); if (!an() || !IDX || st.wald || st.wiese) return L;
+  for (const k of kanaele()) for (let n = Math.floor((von / 1000 - versatz(k)) / DAUER) - 1; (n * DAUER + versatz(k)) * 1000 < bis; n++) { const b = auftritt(k, n); for (const m of b.M) if (m.wo === "wasser" || m.wo === "strand") for (let t = Math.ceil(Math.max(von, b.ms) / TAKT) * TAKT; t < Math.min(bis, b.ms + 13e5); t += TAKT) { const z = abschnitt(m, (t - b.ms) / 1000); if (!z) continue; const w = m.I.w * proCm(m, z.y) * .5, h = (m.wo === "strand" ? 13 : 8) * st.s, v = z.tide ? tideWeg(t, z.x) * z.tide : 0, q = { x0: z.x - w, x1: z.x + w, y0: z.y + Math.min(0, v) - h, y1: z.y + Math.max(0, v) + h }; if (L.has(t)) L.get(t).push(q); else L.set(t, [q]); } }
+  return L;
+}
+return { ART, bauen, bild, stoert, belegt, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
 })();

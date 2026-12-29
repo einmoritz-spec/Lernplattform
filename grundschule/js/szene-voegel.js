@@ -447,7 +447,13 @@ function luft(r, id, ms, dauer, g, erst) {   // g: Würfel des Blocks, damit der
    nach dem Neuladen dieselben. In der Luft (block: so viele Fenster hintereinander) zieht fast 20 Minuten lang dieselbe Art mit demselben Trupp vorbei.
    d Sekunden, v Versatz (damit nicht alle zugleich wechseln), p Wahrscheinlichkeit je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), handy Faktor am Handy,
    ab nur ab dieser Fensterbreite, rang wer bei vollem Bild Vorrang hat (klein zuerst), zone und nah Streifen auf dem Wasser am Computer und am Handy */
-const BLEIBT = 1200, amSee = (r, ms, k) => !st.trocken && (i => i && wasser(r, i, ms, k.d - 40, k))(waehle(r, ms, "w", 6));
+/* Säugetiere im Wasser und Robben am Strand stehen zuerst fest: Wer ihnen im Weg wäre, bekommt einen anderen Platz oder bleibt weg */
+const ausweichen = (ms, dauer, bau) => {
+  const L = Szene.E.tiere !== false && window.SzTiere?.belegt?.(ms, ms + dauer * 1000); if (!L?.size) return bau();
+  const trifft = m => { const w = laenge(m.id) * .5; for (const [t, q] of L) { const z = lage(m, (t - ms) / 1000); if (!z || z.luft || z.flucht) continue; const s = z.s || tiefe(z.y), b = w * s; if (q.some(q => z.x + b > q.x0 && z.x - b < q.x1 && z.y > q.y0 && z.y < q.y1)) return true; } return false; };
+  for (let i = 0; i < 8; i++) { const M = bau(); if (!M || !M.some(trifft)) return M; } return null;
+};
+const BLEIBT = 1200, amSee = (r, ms, k) => !st.trocken && (i => i && ausweichen(ms, k.d, () => wasser(r, i, ms, k.d - 40, k)))(waehle(r, ms, "w", 6));
 const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.n, "block", b), i = waehle(g, (b * k.block * k.d + k.v) * 1000, "l", 9); return i && luft(r, i, ms, k.d, g, n % k.block === 0); };
 /* Auf dem Ast sitzt nur ein Kanal. Nachts sitzt eine Eule auf dem Ast oder im Mai eine Nachtigall */
 const NACHT = /waldkauz|waldohreule|uhu|raufusskauz/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "raufusskauz", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
@@ -459,8 +465,8 @@ const KANAL = [
   { n: "w2", rang: 7, nah: [.07, .14], d: BLEIBT, v: 420, p: [.5, .72, .62, .6, .15], bau: amSee, zone: [.42, .7], klein: true, handy: .3 },
   { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.trocken && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
   { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.trocken && !st.meer && (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1)) },
-  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer ? (i => i && strandbesuch(r, i, ms, k.d, k))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7)) },
-  { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && strandbesuch(r, i, ms, k.d, k, true))(waehle(r, ms, "v", 4)) },
+  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7)) },
+  { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k, true)))(waehle(r, ms, "v", 4)) },
   { n: "z", rang: 5, handy: .7, d: BLEIBT, v: 500, p: [.6, .8, .7, .8, .5], bau: (r, ms, k) => (st.trocken || st.meer) && (i => i && sitzbesuch(r, i, "z", ms, k.d, k))(waehle(r, ms, "z", 6)) },
   { n: "s1", rang: 3, handy: .85, d: BLEIBT, v: 300, p: [.6, .85, .72, .72, 0], bau: singvogel(.5, 5) },
   { n: "s2", rang: 8, d: BLEIBT, v: 900, teil: 1, p: [.2, .42, .34, .34, 0], handy: .25, bau: (r, ms, k) => r() < (st.wald ? .6 : .18) && !st.meer ? (i => i && i !== (st.wald && window.SzHoehle?.besitzer(st)) && specht(r, i, ms, k.d))(waehle(r, ms, "k", 4)) : singvogel(0, 6)(r, ms, k) },
@@ -472,7 +478,7 @@ const KANAL = [
   { n: "s3", rang: 11, ab: 2100, teil: 2, d: BLEIBT, v: 100, p: [.2, .5, .45, .45, 0], bau: singvogel(0, 6) },
   /* nur ab Stufe 4 oder 5 des Reglers */
   { n: "w4", rang: 14, stufe: 4, handy: .8, nah: [.12, .24], d: BLEIBT, v: 250, p: [.5, .8, .75, .75, .2], bau: amSee, zone: [.26, .56], klein: true },
-  { n: "b2", rang: 15, stufe: 4, handy: .7, d: BLEIBT, v: 730, p: [.5, .8, .75, .7, 0], bau: (r, ms, k) => st.meer ? (i => i && strandbesuch(r, i, ms, k.d, k))(waehle(r, ms, "s", 9)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 10)) },
+  { n: "b2", rang: 15, stufe: 4, handy: .7, d: BLEIBT, v: 730, p: [.5, .8, .75, .7, 0], bau: (r, ms, k) => st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 9)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 10)) },
   { n: "s4", rang: 16, stufe: 4, handy: .7, d: BLEIBT, v: 450, teil: 3, p: [.4, .8, .7, .7, 0], bau: singvogel(0, 9) },
   { n: "l3", rang: 17, stufe: 5, handy: .8, d: 64, v: 30, block: 18, p: [.4, .7, .65, .7, .1], bau: vorbei },
   { n: "s5", rang: 18, stufe: 5, handy: .6, d: BLEIBT, v: 1050, teil: 4, p: [.3, .7, .6, .6, 0], bau: singvogel(0, 10) },
