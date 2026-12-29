@@ -29,7 +29,7 @@
     plus: [["kopf", 35, 17.4, 4.6, 4.6, 3.6, 2.8, 2.6], ["kopf", 45.4, 17.4, 2, 2.9, 2.3, 2.3, 1]],
     haar: { laenge: 4.4, dichte: 2, teile: { kopf: .8, kiefer: .8, hals: .8, vorn: .6, hinten: .75, schwanz: .7 } }, strich: p => p.teil === "rumpf" ? [0, -.35, 0] : [0, 0, 0],
     ohr: { ort: [30, 26.8, 5.9], laenge: 4.8, breite: 5, winkel: 24, aus: 46, dreh: 62, bauch: .7, rund: .5, tief: .4, haar: 1.1, farbe: (t, x, inn, w) => inn ? M("#3b2a21", "#54392a", w) : M("#59392a", "#3a271d", w) },
-    auge: { ort: [37, 23.7], r: 1.0, farbe: "#1a100b", ring: "#22160f", pupille: .5, hoch: .85 }, nase: { ort: [48.8, 20.8], r: [1.7, 1.7, 2.3], winkel: -12, farbe: "#241c1a", glanz: .9 },
+    auge: { ort: [37, 23.7], r: 1.0, farbe: "#1a100b", ring: "#22160f", pupille: .5, hoch: .9 }, nase: { ort: [48.8, 20.8], r: [1.7, 1.7, 2.3], winkel: -12, farbe: "#241c1a", glanz: .9 },
     farbe, zusatz: t => { zaehne(t); barthaar(t); krallen(t); },
     haltungen: {
       ruhe: { vr: { x: -5 }, hr: { x: 7 } },

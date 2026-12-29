@@ -22,7 +22,7 @@
     schwanz: { p: [[-26, 19.5, 2.8], [-32, 16.4, 3.4], [-39, 12.6, 3.6], [-46, 9.4, 3.3], [-52, 7.4, 1.4]] }, plus: [["kopf", 23.6, 22.6, 4, 3.4, 2.8, 2.6, 1.8]],
     haar: { laenge: 3, dichte: 1.6, teile: { kopf: .6, kiefer: .5, vorn: .55, hinten: .75, hals: 1, schwanz: 1 } }, strich: p => p.teil === "rumpf" ? [0, -.3, 0] : [0, 0, 0],
     ohr: { ort: [20.8, 28.8, 4], laenge: 5, breite: 4.8, winkel: 14, aus: 34, dreh: 45, bauch: .66, rund: .7, tief: .5, haar: .9, farbe: (t, x, inn, w) => (x > .78 || t > .84) ? M("#efe9dd", "#cfc6b5", w) : inn ? M("#6b5f53", "#8f8272", w) : M("#4a423b", "#302a25", w) },
-    auge: { ort: [28.2, 25], r: .85, farbe: "#120c09", ring: "#0c0908", pupille: .6, hoch: .92 }, nase: { ort: [35.4, 22], r: [1, 1, 1.15], winkel: -15, farbe: "#161210", glanz: .9 }, farbe, zusatz,
+    auge: { ort: [28.2, 25], r: .95, vorn: .5, farbe: "#120c09", ring: "#0c0908", pupille: .6, hoch: .86 }, nase: { ort: [35.4, 22], r: [1, 1, 1.15], winkel: -15, farbe: "#161210", glanz: .9 }, farbe, zusatz,
     haltungen: { ruhe: { vr: { x: -4 }, hr: { x: 5 }, hl: { x: -1 } }, gucken: { gier: -64, hals: [4, 4] }, tasten: { y: -2, nick: -9, brust: -8, hals: [-10, -4], kopf: 6, vl: { x: 4 }, vr: { x: 1 }, hr: { x: 3 }, hl: { x: -1 } },
       aufrecht: { y: 3, x: -6, nick: 58, lende: 4, brust: 2, hals: [-16, -16], kopf: -28, schwanz: [-46, -10, 2, 6], vl: { frei: [20, 60, 0, -30] }, vr: { frei: [12, 52, -8, -38] }, hl: { x: 2 }, hr: { x: 5 } } },
     wege: { gucken: ["ruhe", 6], tasten: ["ruhe", 6], aufrecht: ["ruhe", 8] }, gang: { schritt: { schritt: 21, hub: 4.5 }, galopp: { schritt: 34, hub: 7, biegen: 12 } }, portraet: { haltung: "gucken", gier: 20 },

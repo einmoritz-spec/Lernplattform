@@ -123,7 +123,7 @@
     plus: [["kopf", 12, 19, 1.9, 2.3, 1.8, 1.6, 1], ["kopf", 14.6, 21.4, 1.2, 1.4, 1, 1, .8], ["hl0", -6, 11.5, 2, 2.4, 3.2, 1.6, 1.4]],
     haar: { laenge: 1.25, dichte: 1.05, teile: { kopf: .65, kiefer: .5, vorn: .6, hinten: .7, hals: 1.1, schwanz: 1.5 } }, streu: .2,
     ohr: ohr([11.6, 23.3, 2.2], 4.6, 3.5, "#35261d", "#80583a"),
-    auge: { ort: [15.5, 20.7], r: .78, vorn: .45, farbe: "#6a5138", ring: "#1a120e", pupille: .78, hoch: .92, schraeg: 10 },
+    auge: { ort: [15.5, 20.7], r: .78, vorn: .45, farbe: "#3c2c1f", ring: "#1a120e", pupille: .7, hoch: .92, schraeg: 10 },
     maul: { p: [[17.6, 17.75, 0], [17.6, 17.65, 40], [17.4, 17.6, 90], [16, 17.55, 90], [14.6, 17.8, 90]], r: .055, farbe: "#2a1e18" },
     nase: { ort: [20, 18.2], r: [.65, .7, .72], winkel: -12 },
     farbe: farbeFuchs(JUNG), haltungen: haltungen(.45), wege: WEGE, gang: gaenge(.5),

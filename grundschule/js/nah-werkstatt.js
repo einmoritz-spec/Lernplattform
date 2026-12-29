@@ -30,7 +30,7 @@ async function saeugetier(nr, id, haltung) {
   let g = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]; for (let i = 0; i < n; i++) {
     let ko = 0, ha = 0, be = 0; for (const [kn, w] of v.P[i].b) { if (/^(kopf|kiefer|ohr)/.test(kn)) ko += w; else if (/^hals/.test(kn)) ha += w * (+kn.slice(4) + 1) / (nh + 1); else if (/^([vh][lr]|schwanz)/.test(kn)) be += w; }
     B[i] = ko + ha > .02 ? i0 + (i1 - i0) * Math.min(1, ko + ha) : be > .3 ? -1 : 5; for (let q = 0; q < 3; q++) { const x = D[i * 24 + q]; g[q] = Math.min(g[q], x); g[q + 3] = Math.max(g[q + 3], x); } }
-  const aus = { nr, saeuger: true, D, B, I, FI: null, fa: 0, S: [], achse, i0, i1, gier: 0, mitte, grenzen: g, fuss: [a.mitteX ?? 0, 0], laenge: a.laenge, sw: 0, schlag: {}, FS }; self.postMessage(aus, [D.buffer, B.buffer, I.buffer, achse.buffer]);
+  const aus = { nr, saeuger: true, D, B, I, FI: null, fa: 0, S: [], achse, i0, i1, gier: 0, mitte, grenzen: g, fuss: [a.mitteX ?? 0, 0], laenge: a.laenge, sw: 0, schlag: {}, FS: FS_FELL }; self.postMessage(aus, [D.buffer, B.buffer, I.buffer, achse.buffer]);
 }
 self.onmessage = async ({ data: { nr, id, art } }) => {
   try {
