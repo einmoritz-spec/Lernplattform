@@ -179,7 +179,7 @@ precision highp float;in vec3 vN,vP,vC,vS,vO;in float vA;out vec4 o;uniform floa
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   if(vP.y<uWasser)discard;vec3 N=normalize(vN),V=normalize(uAuge-vP);if(dot(N,V)<0.&&uArt<1.5)N=-N;float s=schat(vS,.003);vec3 c=vC,H=normalize(uSonne+V);float sp=0.,gl=0.;
-  if(uArt<.5){/* blitzt nur zwischen gespreizten Federn durch und soll dort nicht auffallen */c*=mix(.74,1.02,vA);s=mix(s,1.,.88);}
+  if(uArt<.5){/* blitzt nur zwischen gespreizten Federn durch und soll dort nicht auffallen */c*=uGross>.5?mix(.92,1.02,vA):mix(.74,1.02,vA);s=mix(s,1.,.88);}
   else if(uArt<1.5){/* Horn: Schnabel und Beine, vA kodiert die Länge für Schuppen */
     if(vA>.02&&vA<.98){float y=vA*19.;float r=abs(fract(y)-.5)*2.;c*=mix(.74,1.05,smoothstep(.0,.22,r));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.35);}
     sp=pow(max(0.,dot(N,H)),vA<=.02?38.:20.)*(vA<=.02?mix(.10,.42,smoothstep(.0,.16,dot(c,vec3(.33)))):.13);gl=.10;
