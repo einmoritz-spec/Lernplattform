@@ -1,11 +1,9 @@
 /* Heranzoomen und Raten (js/nah.js) */
-#nah.overlay{display:block;padding:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;z-index:120;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;opacity:0;transition:opacity .34s ease-out;color:#fff}
-#nah.da{opacity:1}
-#nah .nah-bild{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
-#nah .nah-bild:active{cursor:grabbing}
-/* Die Seite gleitet beim Hinfahren an der Kamera vorbei */
-body.startseite #haupt{transition:transform .5s cubic-bezier(.3,0,.3,1);transform-origin:var(--nah-x,50%) var(--nah-y,50%)}
-@media (pointer:fine){body.nah-an #haupt{transform:scale(1.12)}}
+#nah.overlay{display:block;padding:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;z-index:120;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;color:#fff;cursor:grab}
+#nah:active{cursor:grabbing}
+/* Das Bild liegt hinter Menü und Symbolen, direkt über der Landschaft der Startseite */
+.nah-bild{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
+.nah-mit{position:fixed;z-index:-1;pointer-events:none}
 #nah .nah-zu{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));width:48px;height:48px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgba(16,24,36,.42);cursor:pointer;opacity:0;transition:opacity .4s .5s,background .15s}
 #nah.da .nah-zu{opacity:1}#nah.weg .nah-zu{opacity:0;transition-delay:0s}
 #nah .nah-zu:hover{background:rgba(16,24,36,.62)}
@@ -40,5 +38,5 @@ body.startseite #haupt{transition:transform .5s cubic-bezier(.3,0,.3,1);transfor
 #nah :is(button,a):focus{outline:0}#nah :is(button,a):focus-visible{outline:3px solid #fff;outline-offset:3px}
 @keyframes nah-ein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (max-height:480px){#nah .nah-unten{padding-top:40px;padding-bottom:14px;gap:8px}#nah .nah-tun :is(button,a){min-height:44px}}
-@media (prefers-reduced-motion:reduce){#nah,#nah *{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}body.startseite #haupt{transition:none}body.nah-an #haupt{transform:none}}
-@media print{#nah{display:none!important}}
+@media (prefers-reduced-motion:reduce){#nah,#nah *{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+@media print{#nah,.nah-bild,.nah-mit{display:none!important}}
