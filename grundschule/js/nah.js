@@ -32,11 +32,14 @@ function vor(t) { if (t?.m?.b && t.z && kann()) { modell(t.m.b.n, artVon(t)); co
 let R = null, geht; const kann = () => geht ??= !!window.NahBild && !!window.Worker && (() => { try { const g = document.createElement("canvas").getContext("webgl2"); g?.getExtension("WEBGL_lose_context")?.loseContext(); return !!g; } catch { return false; } })();
 
 /* ---------- Landschaft der Startseite in ein Bild ---------- */
-function landschaft(st, H, pflanzen, ohneAst, ohneBaum) {
+function landschaft(st, H, pflanzen, ohneAst, ohneBaum, weiter) {
   const q = Math.min(2, devicePixelRatio || 1, 2560 / st.breit), hoch = st.held ? Math.max(st.hoch, scrollY + H) : H, c = lw(st.breit * q, hoch * q), x = c.getContext("2d"), hi = document.getElementById("szHimmel"), o = hi.getBoundingClientRect(), oben = st.held ? 0 : o.top;
   x.fillStyle = `rgb(${st.grund.map(Math.round)})`; x.fillRect(0, 0, c.width, c.height); x.scale(q, q);
   for (const e of hi.children) { if (e.tagName !== "CANVAS" || /sz-(ti|le)/.test(e.className) || !pflanzen && e.className === "sz-pf" || !e.width) continue; const b = e.getBoundingClientRect(), s = getComputedStyle(e); if (!b.width || s.display === "none") continue; x.globalAlpha = +s.opacity; const X = b.left - o.left, Y = b.top - o.top + oben, S = ohneBaum && e === Szene.land() && st.ohneBaum; try { if (S) { x.save(); x.beginPath(); x.rect(X, Y, S.x, b.height); x.clip(); } x.drawImage(e, X, Y, b.width, b.height); if (S) { x.restore(); x.drawImage(S.c, X + S.x, Y + S.y, S.b, S.h); } } catch { } } x.globalAlpha = 1;
-  ausblenden(x, st, hoch);
+  /* Am Handy endet die Landschaft über den Kacheln. Für die Fahrt geht ihr Boden mit den Farben der letzten Zeilen weiter, sonst klafft unten eine leere Fläche, sobald das Menü weg ist */
+  if (st.held && weiter) { const v = st.hoch - 3, k = lw(96, 1), y = k.getContext("2d"); y.imageSmoothingQuality = "high"; y.drawImage(c, 0, (v - 7) * q, c.width, 6 * q, 0, 0, 96, 1); x.imageSmoothingQuality = "high"; x.drawImage(k, .5, 0, 95, 1, 0, v, st.breit, hoch - v); const s = lw(c.width, 14 * q), u = s.getContext("2d"), g = u.createLinearGradient(0, 0, 0, s.height); u.drawImage(k, .5, 0, 95, 1, 0, 0, s.width, s.height); u.globalCompositeOperation = "destination-in"; g.addColorStop(0, "transparent"); g.addColorStop(1, "#000"); u.fillStyle = g; u.fillRect(0, 0, s.width, s.height); x.drawImage(s, 0, v - 13.5, st.breit, 14);
+    /* nach unten verlaufen die Farben ineinander */ const m = lw(7, 1), M = lw(7, 32), w = M.getContext("2d"), G = w.createLinearGradient(0, 0, 0, 32); m.getContext("2d").drawImage(k, 0, 0, 7, 1); w.drawImage(m, 0, 0, 7, 32); w.globalCompositeOperation = "destination-in"; G.addColorStop(0, "transparent"); G.addColorStop(1, "#000"); w.fillStyle = G; w.fillRect(0, 0, 7, 32); x.drawImage(M, .5, 0, 6, 32, 0, v, st.breit, Math.min(170, hoch - v)); if (hoch - v > 170) x.drawImage(m, .5, 0, 6, 1, 0, v + 169.5, st.breit, hoch - v - 169.5); }
+  else ausblenden(x, st, hoch);
   window.SzVoegel?.deko?.(x, ohneAst); return { c, hoch };
 }
 
@@ -152,7 +155,7 @@ function spechtbaum(n, q, W, H, li) {
 function davor(c, l, seite) { const k = lw(c.width, c.height), x = k.getContext("2d"); x.drawImage(c, 0, 0); seite(x); x.globalCompositeOperation = "destination-out"; SzHoehle.oeffnung(x, l); x.fill(); x.globalCompositeOperation = "source-over"; SzHoehle.dunkel(x, l); return { c: k }; }
 /* Der ganze Baum, wie er auf der Startseite steht, nur feiner gezeichnet: Mit ihm beginnt die Fahrt, die Landschaft dahinter ist ohne Baum */
 function ganzerBaum(n) {
-  const { st, t: { z }, s0 } = n, S = SzHoehle.lage(st), x0 = Math.floor(S.x - S.rahmen[0] * S.k), y0 = Math.floor(Math.max(-20, S.y - S.rahmen[2] * S.k)), b = S.x + S.rahmen[1] * S.k - x0, h = S.y + .06 * S.k - y0, u = Math.min(4, 2800 / Math.max(b, h)), roh = lw(b * u, h * u), x = roh.getContext("2d"); x.setTransform(u, 0, 0, u, -x0 * u, -y0 * u); SzHoehle.male(x, st); st.baumFuss?.(x); const c = st.imLicht(roh, x0, b), k = c.getContext("2d"); k.setTransform(u, 0, 0, u, -x0 * u, -y0 * u); k.globalCompositeOperation = "source-atop"; ausblenden(k, st, S.y + 9);
+  const { st, t: { z }, s0 } = n, S = SzHoehle.lage(st), x0 = Math.floor(S.x - S.rahmen[0] * S.k), y0 = Math.floor(Math.max(-20, S.y - S.rahmen[2] * S.k)), b = S.x + S.rahmen[1] * S.k - x0, h = S.y + .06 * S.k - y0, u = Math.min(4, 2800 / Math.max(b, h)), roh = lw(b * u, h * u), x = roh.getContext("2d"); x.setTransform(u, 0, 0, u, -x0 * u, -y0 * u); SzHoehle.male(x, st); st.baumFuss?.(x); const c = st.imLicht(roh, x0, b), k = c.getContext("2d"); k.setTransform(u, 0, 0, u, -x0 * u, -y0 * u); if (n.y0 + n.rollt >= st.hoch) { k.globalCompositeOperation = "source-atop"; ausblenden(k, st, S.y + 9); }
   const m = { b: c.width, h: c.height, ax: (z.x - x0) * u, ay: (z.y - y0) * u, q: u * s0 }; return { fern: { c, ...m }, fernVor: z.loch && { ...davor(c, z.loch, x => x.setTransform(u, 0, 0, u, -x0 * u, -y0 * u)), ...m } };
 }
 
@@ -180,7 +183,7 @@ function auf(t, o) {
   document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) modell(t.m.b.n, artVon(t)).catch(() => { });
   /* Aufbau in kleinen Stücken: Zuerst entsteht das flache Bild der Landschaft, damit fährt die Kamera sofort los (vorfahrt). Das bewegt der Browser neben der Seite, es bleibt also flüssig, während hier Gras, Sitzplatz und Tier entstehen.
      Liegt alles auf der Grafikkarte, übernimmt sie mitten in der Fahrt, an derselben Stelle und mit demselben Tempo (los). Ein Stück darf ein Versprechen liefern, dann wird darauf gewartet */
-  n.ab = performance.now(); const g = aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }), dran = v => requestAnimationFrame(() => setTimeout(stueck, 0, v)), stueck = v => { if (N !== n) return; if (!n.ziel) return umkehren(n); try { const r = g.next(v); if (r.done) return los(n); r.value?.then ? r.value.then(dran, dran) : dran(); } catch (e) { console.error("Heranzoomen:", e); ende(); } }; dran(); return true;
+  n.ab = performance.now(); const g = aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }), dran = v => requestAnimationFrame(() => setTimeout(stueck, 0, v)), stueck = v => { if (N !== n) return; if (!n.ziel) return umkehren(n); try { const ab = performance.now(); let r; do { r = g.next(v); v = undefined; if (r.done) return los(n); } while (!r.value?.then && performance.now() - ab < 7); r.value?.then ? r.value.then(dran, dran) : dran(); } catch (e) { console.error("Heranzoomen:", e); ende(); } }; dran(); return true;
 }
 const pause = ms => new Promise(r => setTimeout(r, Math.max(0, ms))), seit = n => performance.now() - n.ab;
 /* Nachts hat die Landschaft ihre eigene Farbe (Schnee ist dann blau). Der nahe Boden übernimmt sie, sonst wechselt er beim Heranfahren sichtbar den Ton */
@@ -189,7 +192,7 @@ function bodenfarbe(S, c, st, wie) {
   const F = m.map((v, i) => misch(1, klemm(v / Math.max(.02, (S.F1[i] + S.F2[i]) / 2 * S.li[i]), .45, 1.5), wie)); for (const w of ["F1", "F2", "H1", "H2", "H3"]) S[w] = S[w].map((v, i) => v * F[i]);
 }
 function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }) {
-  const { c, hoch } = landschaft(st, H, !art, sitz === "a", !!n.specht); n.hoch = st.held ? st.hoch * .82 : H; n.K = Math.max(art ? 1.9 : 1.7, art ? n.hyE / st.wl * 1.02 : H / n.hoch * 1.04); n.wl = st.wl; n.rollt = rollt;
+  const { c, hoch } = landschaft(st, H, !art, sitz === "a", !!n.specht, n.y0 + rollt < (st.hoch || 0)); n.ganz = hoch; n.hoch = st.held ? st.hoch * .82 : H; n.wl = st.wl; n.rollt = rollt;
   let G0 = null; if (n.specht) { yield; G0 = ganzerBaum(n); yield; }   // Der Spechtbaum wächst mit dem Vogel, deshalb fährt er als eigenes Teil vor der Landschaft
   if (!n.ruhig) { vorfahrt(n, c, hoch, P ? pflanzenbild(n, st, P, Math.min(L * n.sE * n.pr, L * s0 * 4 * n.pr), L) : t.bild && kleinVogel(t, s0, st), G0); yield; }
   const f = H * 1.9, S = { seite: c, breit: st.breit, hoch, wl: st.wl, weich: GROB ? [2, 4] : [3, 5], f, L, li: li0.map(v => Math.max(v, .16 + .08 * hell)), ton: li.map((v, i) => Math.max(v, [.44, .48, .60][i])), saum: st.h.schein.map(v => v / 255 * misch(.30, .22, hell)), boden: art, wind: n.ruhig ? 0 : .55, sch: st.h.schein.map(v => v / 255), G: [st.g?.x ?? st.breit * .5, 0], glanz: st.zeit === false ? .3 : klemm(.35 + st.h.tief * .8) * (st.g?.sonne === false && hell < .5 ? .3 : 1), scharf: [-.9, 2.6], schatten: z?.wat ? 0 : 1 };
@@ -207,10 +210,10 @@ function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz 
   const probe = () => R.zeichne(szenenbild(n, .97, 0, 0)); probe(); yield R.warte(); if (seit(n) < 1500) { probe(); const ms = yield R.warte(); if (ms > 16) { n.pr = Math.max(Math.min(n.pr, .8), n.pr * Math.max(.5, Math.sqrt(11 / ms))); R.groesse(W, H, n.pr); } }
 }
 /* ---------- Fahrt ---------- */
-const FAHRT = 2.3, weg2e = u => { const a = u ** 1.9; return a / (a + (1 - u) ** 2.5); };   // weich anfahren, weich ankommen
+const FAHRT = 1.8, weg2e = u => { const a = u ** 1.6; return a / (a + (1 - u) ** 2.3); };   // weich anfahren, weich ankommen
 /* Solange die Grafikkarte noch nicht bereit ist, wird die Kamera ab hier sanft langsamer, bleibt aber nie stehen. Liefert Weg und Tempo */
-const U1 = .16, U2 = .38, vorUhr = t => { const x = t / FAHRT; if (x <= U1) return [x, 1]; const q = Math.exp(-(x - U1) / (U2 - U1)); return [U1 + (U2 - U1) * (1 - q), q]; };
-const ANLAUF = .22, danachUhr = (u, r) => t => u + (t + (r - 1) * ANLAUF * (1 - Math.exp(-t / ANLAUF))) / FAHRT;
+const U1 = .24, U2 = .42, vorUhr = t => { const x = t / FAHRT; if (x <= U1) return [x, 1]; const q = Math.exp(-(x - U1) / (U2 - U1)); return [U1 + (U2 - U1) * (1 - q), q]; };
+const ANLAUF = .15, danachUhr = (u, r) => t => u + (t + (r - 1) * ANLAUF * (1 - Math.exp(-t / ANLAUF))) / FAHRT;
 /* Landschaft, Tier und Sitzplatz als Seitenteile bewegen: uhr(t in s) → Weg. Nur transform und Deckkraft, das rechnet der Browser neben der Seite */
 function bewege(n, uhr, dauer, schritte) {
   for (const a of n.vorA || []) a.cancel(); const T = [...Array(schritte + 1)].map((_, i) => dauer * (i / schritte) ** 1.6), LB = T.map(t => { const e = weg2e(klemm(uhr(t))); return [t / dauer, lageBei(n, e, 0), e]; }), o = { duration: dauer * 1000, fill: "forwards" }, von = document.timeline.currentTime;
@@ -346,26 +349,26 @@ function leben(n, T, dt) {
   /* In der Höhle und beim Hämmern nur blinzeln */
   const g0r = regung(n, T), g = n.hackt || n.im ? { ...g0r, plustern: 0, schnabel: 0, kopfZu: null } : g0r, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined, hd = n.im ? .3 : 1, K = g.kopfZu ? n.kopf.map((v, i) => v + g.kopfZu[i]) : n.kopf; return { gier: g0 + n.gier * da * hd, neig: n0 + n.neig * da * hd, kipp: amStamm, ...g, kopf: amStamm ? [0, K[1] * hd - n.hieb, -K[0] * (n.im ? .35 : .8)] : K, atem: n.ruhig ? 0 : m.laenge * (.0035 * Math.sin(T * 2.3) + .016 * (g.plustern || 0)), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
 }
+/* Eine einzige Bewegung: Tier, Sitzplatz und Landschaft wachsen um denselben Punkt und gleich schnell, wie bei einem echten Zoom. Erst in der zweiten Hälfte, wenn das Nahe schon ausgefahren ist,
+   bleibt die Landschaft etwas zurück und der Horizont rückt an seinen Platz. ax, ay Fuß des Tiers, hy Horizont, dehn: so weit reicht der Boden der Startseite unter dem Horizont */
 function lageBei(n, e, T) {
-  let k = n.K ** e; const s = n.s0 * (n.sE / n.s0) ** e, w = 1 - (1 - e) ** 1.7, ax = misch(n.x0, n.xE, w), wippt = n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0, ay = misch(n.y0, n.yE, w) + wippt, hy0 = n.wl - n.rollt; let hy, oy;
-  /* Die Landschaft wächst um denselben Punkt wie der Vogel: so weit, dass die Stelle hinter ihm hinter ihm bleibt */
-  const mit = Math.max((n.W - ax) / Math.max(40, n.W - n.x0), ax / Math.max(40, n.x0), n.boden || n.fuss || n.st.held ? 1 : Math.max((n.H - ay) / Math.max(40, n.H - n.y0), ay / Math.max(40, n.y0))); k = Math.max(k, n.baum ? Math.min(8, mit) : 1 + 2.3 * Math.tanh((mit - 1) / 2.3));
-  if (n.fuss) { hy = ay + (n.wl - n.y0 - n.rollt) * misch(s / n.s0, Math.min(s / n.s0, 9), w); if (!n.st.held) k = Math.max(k, (n.H - hy) / (n.hoch - n.wl)); }   // Pfosten: Das Ufer liegt im richtigen Abstand über seinem Fuß, er steht immer im Wasser
-  if (n.boden && !n.st.held) k = Math.max(k, (n.H - misch(hy0, n.hyE, w)) / (n.hoch - n.wl));   // unten bleibt kein Streifen frei, solange der nahe Boden noch nicht da ist
-  const ox = klemm(ax - n.x0 * k, n.W - n.W * k, 0);
-  if (n.boden) { hy = misch(hy0, n.hyE, w); oy = hy - n.wl * k; if (oy > 0) oy = 0; } else if (n.fuss) oy = Math.min(0, hy - n.wl * k); else { oy = klemm(ay - (n.y0 + n.rollt) * k, Math.min(0, n.H - n.hoch * k), 0); if (n.st.held) oy = misch(-n.rollt, oy, w); hy = n.wl * k + oy; }
-  return { k, s, ax, ay, hy, ox, oy };
+  const lr = Math.log(n.sE / n.s0), g = e <= .5 ? e : (x => .5 + .5 * (x - x * x / 2))((e - .5) * 2), s = n.s0 * Math.exp(lr * e), k = Math.exp(lr * g), w = 1 - (1 - e) ** 1.7, frei = weich(.5, 1, e), y0 = n.y0 + n.rollt;
+  /* Die Kamera schwenkt nur so weit, wie die Landschaft reicht */
+  const halt = (v, a, b) => misch(a > b ? (a + b) / 2 : klemm(v, a, b), v, frei); const ax = halt(misch(n.x0, n.xE, w), n.W - (n.st.breit - n.x0) * k, n.x0 * k); let ay = halt(misch(n.y0, n.yE, w), n.H - (n.ganz - y0) * k, y0 * k);
+  const d0 = Math.max(3, y0 - n.wl); let hy, oy, dehn = 1; if (n.boden) { const d = (d0 * k) ** (1 - frei) * Math.max(8, n.yE - n.hyE) ** frei; hy = ay - d; dehn = d0 * k / d; oy = hy - n.wl * k; } else { oy = ay - y0 * k; hy = n.wl * k + oy; }
+  ay += n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0;
+  return { k, s, ax, ay, hy, ox: ax - n.x0 * k, oy, dehn };
 }
 function szenenbild(n, e, T, dt) {
-  n.start ??= n.klein?.licht; const l = lageBei(n, e, T); { const z = 1 + .055 * (n.nahE || 0) * e; l.s *= z; l.ay += (l.ay - n.H * .45) * (z - 1); } const m = n.mod && leben(n, T, dt), modell = n.mod ? Math.min(klemm((performance.now() - n.da) / 260), n.ruhig ? 1 : weich(.02, .13, e)) : 0; n.modell = modell;
-  return { ...l, sZiel: n.sE * 1.06, tonKlein: n.klein?.licht && n.S.ton.map((v, i) => misch(n.start[i], v, weich(.02, .4, e)) / n.klein.licht[i]), e, T, un: e * (n.boden ? .75 : .95), ein: n.boden ? weich(.04, .34, e) : 0, wuchs: weich(.22, .8, e), luft: n.luft ? weich(.2, .8, e) : 0, modell, dir: n.dir, tier: m, sitz: n.platz ? 0 : n.specht ? weich(.42, .72, e) : n.sitzt ? n.echt ? weich(.28, .5, e) : weich(0, .16, e) : 0, saum: n.steht || n.specht ? 0 : n.echt ? .22 * (1 - weich(.9, .995, e)) : n.sitzt && !n.steht ? .34 * (1 - weich(.82, .995, e)) : 0, steil: n.steil, fern: n.baum ? weich(.22, .40, e) : n.holz ? weich(.05, .26, e) : 1, ...(n.platz ? { F: n.platz.F0.map((v, i) => misch(v, n.platz.F1[i], weich(0, .3, e))), dicke: weich(0, .35, e) * (n.platz.seitlich ? 1 : Math.sin((7 + n.neig) * Math.PI / 180)) } : {}), kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht  };
+  n.start ??= n.klein?.licht; const l = lageBei(n, e, T); { const z = 1 + .055 * (n.nahE || 0) * e; l.s *= z; l.ay += (l.ay - n.H * .45) * (z - 1); } const m = n.mod && leben(n, T, dt), modell = n.mod ? Math.min(klemm((performance.now() - n.da) / 70), n.ruhig ? 1 : weich(.02, .13, e)) : 0; n.modell = modell;
+  return { ...l, sZiel: n.sE * 1.06, tonTier: n.start && !n.ohne ? n.S.ton.map((v, i) => misch(n.start[i] / v, 1, weich(.3, .95, e))) : null, tonKlein: n.klein?.licht && n.S.ton.map((v, i) => misch(n.start[i], v, weich(.3, .95, e)) / n.klein.licht[i]), e, T, un: 1.35 * weich(.25, 1, e), ein: n.boden ? weich(.2, .62, e) : 0, wuchs: weich(.3, .85, e), luft: n.luft ? weich(.2, .8, e) : 0, modell, dir: n.dir, tier: m, sitz: n.platz ? 0 : n.specht ? weich(.42, .72, e) : n.sitzt ? n.echt ? n.baum ? weich(.45, .62, e) : weich(.28, .5, e) : weich(0, .16, e) : 0, saum: n.steht || n.specht ? 0 : n.echt ? .22 * (1 - weich(.9, .995, e)) : n.sitzt && !n.steht ? .34 * (1 - weich(.82, .995, e)) : 0, steil: n.steil, fern: n.baum ? weich(.40, .56, e) : n.holz ? weich(.05, .26, e) : 1, ...(n.platz ? { F: n.platz.F0.map((v, i) => misch(v, n.platz.F1[i], weich(0, .3, e))), dicke: weich(0, .35, e) * (n.platz.seitlich ? 1 : Math.sin((7 + n.neig) * Math.PI / 180)) } : {}), kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht  };
 }
 function bild(jetzt) {
   const n = N; if (!n) return; n.lauf = requestAnimationFrame(bild); const echt = jetzt - n.letzte; n.letzte = jetzt; const T = (jetzt - n.T0) / 1000;
   /* Fällt ein einzelnes Bild aus, springt die Kamera nicht, sondern holt es über die nächsten Bilder auf */
   n.mittel = misch(n.mittel ?? 17, klemm(echt, 4, 260), .12); const dt = Math.max(0, Math.min(echt, n.mittel * 1.5)) / 1000; if (n.lade) lade(n);
   /* Tempo ändert sich nur weich. Fehlt das Modell noch, fährt die Kamera langsamer, bis es da ist */
-  if (n.ruhig) n.u = n.ziel; else { const wartet = n.ziel && !n.t.p && !n.mod && !n.ohne && n.u > .30, soll = n.ziel ? (wartet ? Math.max(.12, 1 - (n.u - .30) * 3) : 1) / FAHRT : -1 / 1.25; n.v += (soll - n.v) * (1 - Math.exp(-dt / (n.ziel ? ANLAUF : .10))); n.u += n.v * dt; if (n.u >= 1) { n.u = 1; n.v = Math.min(0, n.v); } n.u = Math.max(0, n.u); } const u = n.u, e = n.e = weg2e(u);
+  if (n.ruhig) n.u = n.ziel; else { const wartet = n.ziel && !n.t.p && !n.mod && !n.ohne && n.u > .40, soll = n.ziel ? (wartet ? Math.max(.12, 1 - (n.u - .40) * 4) : 1) / FAHRT : -1 / 1.05; n.v += (soll - n.v) * (1 - Math.exp(-dt / (n.ziel ? ANLAUF : .10))); n.u += n.v * dt; if (n.u >= 1) { n.u = 1; n.v = Math.min(0, n.v); } n.u = Math.max(0, n.u); } const u = n.u, e = n.e = weg2e(u);
   n.nahE = (n.nahE || 0) + ((n.offen ? 1 : 0) - (n.nahE || 0)) * (1 - Math.exp(-dt * 2.6));
   if (n.neuPr) { n.pr = n.neuPr; n.neuPr = 0; R.groesse(n.W, n.H, n.pr); }   // vor dem Zeichnen: Die neue Größe leert die Leinwand
   R.zeichne(szenenbild(n, e, T, dt));

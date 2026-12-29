@@ -19,9 +19,9 @@ precision highp float;in vec2 u;out vec4 o;uniform sampler2D t;uniform vec2 q;vo
 /* Welt: Landschaft hinten und Boden */
 const FW = `#version 300 es
 precision highp float;precision highp int;out vec4 o;
-uniform vec2 R,seite,ver,A;uniform float pr,k,wl,f,s,L,T,e,un,ein,art,luft,wind,glanz,schnee,uferab,zug,dir;uniform vec3 li,F1,F2,F3,sch;uniform vec2 G;uniform vec4 T4;uniform float Tal,Tm;
+uniform vec2 R,seite,ver,A;uniform float dehn,pr,k,wl,f,s,L,T,e,un,ein,art,luft,wind,glanz,schnee,uferab,zug,dir;uniform vec3 li,F1,F2,F3,sch;uniform vec2 G;uniform vec4 T4;uniform float Tal,Tm;
 uniform sampler2D bg,bg1,bg2,tier;${RAUSCH}
-vec3 land(vec2 p,float b){vec2 u=clamp((p-ver)/k/seite,vec2(.001),vec2(.999));vec3 c=b<1.?mix(texture(bg,u).rgb,texture(bg1,u).rgb,clamp(b,0.,1.)):mix(texture(bg1,u).rgb,texture(bg2,u).rgb,clamp(b-1.,0.,1.));return c;}
+vec3 land(vec2 p,float b){vec2 u=abs((p-ver)/k/seite);u=clamp(1.-abs(1.-u),vec2(.001),vec2(.999));vec3 c=b<1.?mix(texture(bg,u).rgb,texture(bg1,u).rgb,clamp(b,0.,1.)):mix(texture(bg1,u).rgb,texture(bg2,u).rgb,clamp(b-1.,0.,1.));return c;}
 vec4 dort(vec2 p,float m){vec2 u=(p-T4.xy)/T4.zw+.5;u.x=dir>0.?u.x:1.-u.x;if(u.x<0.||u.x>1.||u.y<0.||u.y>1.)return vec4(0);return textureLod(tier,Tm>.5?vec2(u.x,1.-u.y):u,m)*Tal;}
 /* kleine Wellen: Steigung quer und in die Tiefe, was kleiner als ein Bildpunkt ist, fällt weg */
 vec2 welle(vec2 p,float px,float pz){vec2 g=vec2(0);float a=1.,q=1.;for(int i=0;i<5;i++){vec2 r=vec2(p.x*(.55+.1*float(i)),p.y)*q+vec2(T*(.10+.07*float(i)),-T*(.22+.12*float(i)))*(1.+.4*float(i));float h=.02,w=smoothstep(.9,.12,max(px,pz*.8)*q);if(w>0.){float n=n2(r);g+=vec2(n2(r+vec2(h,0))-n,n2(r+vec2(0,h))-n)/h*a*w;}a*=.62;q*=1.95;}return g;}
@@ -31,7 +31,7 @@ void main(){
   if(art>.5&&p.y>hy){
     float hc=(A.y-hy)/s,t=p.y-hy,sy=t/hc,X=(p.x-A.x)/sy,dz=f/sy-f/s,px=1./sy/L/pr*2.,pz=f/(sy*t)/L/pr*2.;vec2 q=vec2(X,dz)/L;
     /* am Anfang der Boden der Startseite, dann blendet der nahe Boden darüber */
-    /* reicht er nicht bis zum Bildrand, wird er gedehnt */ vec3 alt=land(vec2(p.x,hy+(p.y-hy)*min(1.,(seite.y-wl)*k/max(1.,H-hy))),un),b;
+    /* reicht er nicht bis zum Bildrand, wird er gedehnt */ vec3 alt=land(vec2(p.x,hy+(p.y-hy)*min(dehn,(seite.y-wl)*k/max(1.,H-hy))),un),b;
     float wasser=art<2.5?1.:0.,rand=0.;if(uferab>0.){float g=uferab+.5*(fb(vec2(q.x*.35,2.))-.5);rand=smoothstep(g-.05,g+.12+pz*.5,q.y);wasser=rand;}
     vec3 bw=vec3(0),bl=vec3(0);
     if(wasser>0.){
@@ -52,7 +52,7 @@ void main(){
       bl*=li;if(uferab<=0.||q.y<uferab){float sd=exp(-pow(length(vec2((q.x-.03)*3.2,q.y*3.4)),2.)*1.1)+.55*exp(-pow(length(vec2((q.x-.16)*2.,q.y*2.6)),2.));bl*=1.-(art>4.5?.30:.46)*clamp(sd,0.,1.)*zug;}
       bl=mix(bl,land(vec2(p.x,hy+2.),2.),smoothstep(5.,40.,q.y)*.85);
     }
-    b=mix(bl,bw,wasser);c=mix(alt,b,ein);
+    b=mix(bl,bw,wasser);/* der Horizont liegt weit hinter der Schärfe: kein harter Strich */float eo=smoothstep(0.,1.,ein*2.2-length((p-A)*vec2(1.,1.5))/H*1.1);/* vom Tier aus nach außen */c=mix(alt,b,max(eo,step(.999,ein))*smoothstep(0.,1.+H*.05*e,t));
   }
   c+=(hs(gl_FragCoord.xy)-.5)*.008;vec2 v=(p/vec2(W,H)-.5);c*=1.-e*.20*smoothstep(.30,.95,dot(v,v)*2.1);o=vec4(c,1.);
 }`;
@@ -232,7 +232,7 @@ function neu(c, grob) {
     if (fern) { if (!zH) zH = ziel(p / 2, h / 2); g.bindFramebuffer(g.FRAMEBUFFER, zH.fb); g.viewport(0, 0, zH.b, zH.h); g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); gras(z, 1e9, S.scharf[1], pr / 2); weich(zH.t, zH.b, zH.h, 2, E.w);
       if (!zV) zV = ziel(p / 4, h / 4); g.bindFramebuffer(g.FRAMEBUFFER, zV.fb); g.viewport(0, 0, zV.b, zV.h); g.clear(g.COLOR_BUFFER_BIT); gras(z, S.scharf[0], -1e9, pr / 4); weich(zV.t, zV.b, zV.h, 2, E.v); }
     g.bindFramebuffer(g.FRAMEBUFFER, null); g.viewport(0, 0, p, h); g.disable(g.BLEND); g.disable(g.DEPTH_TEST);
-    nimm(pW); u("R", [p, h]); u("pr", pr); u("seite", [S.breit, S.hoch]); u("ver", [z.ox, z.oy]); u("k", z.k); u("wl", S.wl); u("f", S.f); u("s", z.s); u("A", [z.ax, z.ay]); u("L", S.L); u("T", z.T); u("e", z.e); u("un", z.un); u("ein", z.ein); u("art", B && z.ay > z.hy + 1 ? S.boden : 0); u("luft", z.luft || 0); u("wind", S.wind); u("glanz", S.glanz); u("uferab", S.uferab || 0); u("zug", S.schatten ?? 1); u("dir", dir); u("li", S.li); u("F1", S.F1); u("F2", S.F2); u("F3", S.F2); u("sch", S.sch); u("G", [S.G[0] * z.k + z.ox, S.G[1]]); u("T4", spiegelt || [-9e4, 0, 1, 1]); u("Tal", 1); u("Tm", z.modell > .5 ? 1 : 0); tx("bg", 0, bg.t); tx("bg1", 1, bg1.t); tx("bg2", 2, bg2.t); tx("tier", 3, z.modell > .5 ? zT.t : klein ? klein.t : bg.t); voll();
+    nimm(pW); u("R", [p, h]); u("pr", pr); u("seite", [S.breit, S.hoch]); u("ver", [z.ox, z.oy]); u("k", z.k); u("dehn", z.dehn ?? 1); u("wl", S.wl); u("f", S.f); u("s", z.s); u("A", [z.ax, z.ay]); u("L", S.L); u("T", z.T); u("e", z.e); u("un", z.un); u("ein", z.ein); u("art", B && z.ay > z.hy + 1 ? S.boden : 0); u("luft", z.luft || 0); u("wind", S.wind); u("glanz", S.glanz); u("uferab", S.uferab || 0); u("zug", S.schatten ?? 1); u("dir", dir); u("li", S.li); u("F1", S.F1); u("F2", S.F2); u("F3", S.F2); u("sch", S.sch); u("G", [S.G[0] * z.k + z.ox, S.G[1]]); u("T4", spiegelt || [-9e4, 0, 1, 1]); u("Tal", 1); u("Tm", z.modell > .5 ? 1 : 0); tx("bg", 0, bg.t); tx("bg1", 1, bg1.t); tx("bg2", 2, bg2.t); tx("tier", 3, z.modell > .5 ? zT.t : klein ? klein.t : bg.t); voll();
     const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 });
     if (fern) { eben(E.w[0].t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
@@ -242,7 +242,7 @@ function neu(c, grob) {
     if (fern2) { const f = S.fern2; flach(fern2.t, z.ax + (f.b / 2 - f.ax) * z.s / f.q, z.ay + (f.h / 2 - f.ay) * z.s / f.q, f.b * z.s / f.q, f.h * z.s / f.q, { lod: 0, al: z.fern ?? 1, ton: f.ton }); }
     if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0, ton: S.sitz.ton }); }
     if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T, ton: z.tonKlein });
-    if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: z.steil || (z.kipp || 0) * dir });
+    if (lage) flach(zT.t, ...tm, { dir, al: z.modell, ton: z.tonTier, um: 1, rot: z.steil || (z.kipp || 0) * dir });
     if (platte?.hn) platteMalen(z, 1);
     /* Schaut der Vogel aus dem Loch, liegt der Stamm mit ausgesparter Öffnung noch einmal davor */
     if (baum?.fernVor) { if (z.sitz < 1) legt(baum.fernVor, 1); if (z.sitz > 0) legt(baum.nahVor, z.sitz); }
