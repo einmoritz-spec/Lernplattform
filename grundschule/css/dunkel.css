@@ -67,6 +67,7 @@ html.gs-dunkel .ab-rahmen.handy .ab-datei-nav{background:var(--papier);box-shado
 html.gs-dunkel .ab-rahmen.handy .ab-datei-nav>button{background:var(--karte)}
 /* Bilder-Flächen: Zeichnungen haben dunkle Linien und Schrift – auf gedämpft hellem Grund bleiben sie lesbar */
 html.gs-dunkel .karte .kbild,html.gs-dunkel .thema-kopf .tbild:not(.il){background:color-mix(in srgb,var(--akzent) 13%,#cfd3d9)}
+html.gs-dunkel .karte .kbild:has(.ksymbol){background:var(--akzent-hell)}
 /* Kopfzeile */
 html.gs-dunkel [data-tip]::after{background:rgba(27,29,32,.92)}
 html.gs-dunkel .klassen button{background:rgba(255,255,255,.08)}

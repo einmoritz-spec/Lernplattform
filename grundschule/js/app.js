@@ -289,7 +289,7 @@ function buchChips(t) {
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
 /* Illustration des Themas (js/themenbilder.js), am Handy der quadratische Ausschnitt; ohne Illustration das alte Bild */
 const illuBild = (il, faul) => `<picture><source media="(max-width:700px)" srcset="${esc(il.q)}"><img src="${esc(il.src)}" alt=""${faul ? ' loading="lazy"' : ""}></picture>`;
-const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : FAECHER[t.fach]?.spaeter ? `<img class="ksymbol" src="bilder/symbol-${t.fach}.svg" alt="" loading="lazy">` : ""}</div>`; };
+const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : FAECHER[t.fach]?.spaeter ? `<img class="ksymbol sym-h" src="bilder/symbol-${t.fach}.svg" alt="" loading="lazy"><img class="ksymbol sym-d" src="bilder/symbol-${t.fach}-dunkel.svg" alt="" loading="lazy">` : ""}</div>`; };
 function karte(t) {
   const gemerkt = Z.merk.includes(themaKey(t));
   return `<a class="karte" href="#/thema/${t.fach}/${t.id}" style="--akzent:var(--${t.fach});--akzent-hell:var(--${t.fach}-hell)">

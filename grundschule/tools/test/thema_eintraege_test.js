@@ -10,7 +10,7 @@ const themen = (Array.isArray(index) ? index : index.themen).map(t => `${t.fach}
 (async () => {
   const b = await chromium.launch(), fehler = [], summe = { spiele: 0, spieleQuelle: 0, zeilen: 0, zeilenQuelle: 0 };
   const seite = async breite => {
-    const c = await b.newContext({ viewport: { width: breite, height: 900 }, serviceWorkers: "block" }), p = await c.newPage();
+    const c = await b.newContext({ viewport: { width: breite, height: 900 }, serviceWorkers: "block" }), p = await c.newPage(); await p.addInitScript(() => { if (location.protocol !== "about:") localStorage.setItem("gsp.faecherAn", '["musik","kunst","englisch"]'); });   // auch die anfangs ausgeschalteten Fächer
     p.on("pageerror", e => fehler.push(`${p.url().split("#")[1]}: ${e.message}`));
     await p.goto(BASIS + "/grundschule/index.html"); await p.waitForSelector("#kopf");
     return p;
