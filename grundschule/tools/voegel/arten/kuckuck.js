@@ -1,6 +1,4 @@
 /* Kuckuck, Männchen. 33 cm, Spannweite 58 cm. Taubengrau, Bauch quer gebändert, gelbes Auge, langer Schwanz mit weißen Tupfen; sitzt waagerecht mit hängenden Flügeln, fliegt falkenartig */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("kuckuck", {
   name: "Kuckuck", latein: "Cuculus canorus", laenge: 33, groesse: 54, singt: true, schau: 1.45, steil: true,
   kette: [[-7, 4.6, 1.3, 1], [-5.2, 5.1, 2.4, 1], [-2.2, 5.9, 3.1, 1.02], [1, 7, 3.1, 1.02], [3.6, 8.7, 2.4, 1], [5.2, 10.4, 1.85, .98], [6.2, 11.4, 1.68, .95]],

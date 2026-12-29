@@ -1,6 +1,4 @@
 /* Sperber, Männchen. 32 cm, Spannweite 62 cm. Schiefergrau, Unterseite rostrot gebändert, gelbes Auge, dünne lange gelbe Beine, kurze runde Flügel, langer gebänderter Schwanz */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("sperber", {
   name: "Sperber", latein: "Accipiter nisus", laenge: 32, groesse: 52, steil: true, haken: true,
   kette: [[-4, 5, 1.15, 1], [-3, 6.9, 2.2, 1], [-1.3, 9.6, 2.95, 1.02], [.2, 12.5, 3.05, 1.04], [1.2, 15, 2.5, 1.02], [1.9, 16.8, 1.85, 1], [2.5, 18.1, 1.62, .95]],
