@@ -11,9 +11,9 @@ const { ART, TAU, klemm, weich, misch, zw, aus, wurf, hat } = W, SLOT = 120, fae
 const cm = o => ART[o.id].cm;
 
 /* ---------- Wer ist da ---------- */
-/* Alle Vögel der Kanäle zur Zeit t (s): { m, id, v Beginn seines Besuchs, k Kanal, b Besuch } */
+/* Alle Vögel der Kanäle zur Zeit t (s), außer denen an der Spechthöhle (h), dort bleibt die Folge ungestört: { m, id, v Beginn seines Besuchs, k Kanal, b Besuch } */
 function anwesend(t) {
-  const L = []; L.b = []; for (const k of W.KANAL) { if (k.block || !W.dabei(k)) continue; const nr = Math.floor((t - (k.v || 0)) / k.d), b = W.besuch(k, nr); L.b.push([k, nr, b]); for (const m of b.M) if (!m.schwarm && !m.flucht) L.push({ m, id: m.id, v: b.ms / 1000, k: k.n, b }); } return L;
+  const L = []; L.b = []; for (const k of W.KANAL) { if (k.block || !W.dabei(k)) continue; const nr = Math.floor((t - (k.v || 0)) / k.d), b = W.besuch(k, nr); L.b.push([k, nr, b]); for (const m of b.M) if (!m.schwarm && !m.flucht && k.n !== "h") L.push({ m, id: m.id, v: b.ms / 1000, k: k.n, b }); } return L;
 }
 const lage = (o, t) => W.lage(o.m, t - o.v);
 /* Sitzt, steht oder schwimmt ruhig an Ort und Stelle */

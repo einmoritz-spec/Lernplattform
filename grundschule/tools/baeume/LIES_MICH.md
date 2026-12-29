@@ -19,3 +19,6 @@ node zeigen.js /tmp/x.png winter kiefer      # nur eine
 ## Totholz aus der Nähe
 `node nah.js` backt Baumstumpf und liegenden Stamm groß (`bilder/wald/nah-…webp`, Verzeichnis `NAH` in `js/szene-wald.js`). Darauf sitzen Vögel beim Heranzoomen. Nach Änderungen an diesen beiden Modellen neu backen.
 `python3 borke.py` rechnet die Kiefernborke (`bilder/wald/borke-kiefer.webp`) für Spechte am Stamm.
+
+## Spechtbaum
+`spechtbaum.js` beschreibt die alte Buche und die alte Fichte ganz vorn im Wald. `node backen.js specht [buche|fichte] [jahreszeit|nah|nah-winter|ast-fruehling|ast-sommer]` schreibt `bilder/wald/specht-…webp` und das Verzeichnis `BAUM` in `js/szene-hoehle.js` (Bildmaße, Umriss des Stamms je 10 cm, Oberkante des Asts, auf dem die Jungen sitzen). `BAUM` nie von Hand ändern. Die Bilder `nah` und `ast` sind für das Heranzoomen. Ändert sich der Umriss, auch `spechtstamm()` in `js/szene-grund.js` anpassen, danach `node ../flaechen_farben.js`.

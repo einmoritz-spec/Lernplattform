@@ -214,27 +214,31 @@ const LUECKE = .47, offen = u => Math.min(1.1, Math.abs(u - LUECKE) / .5);
 const WALD = { links: ["buche1", "buche2", "eiche", "buche1", "birke", "fichte2"], rechts: ["fichte1", "fichte2", "kiefer", "fichte1", "buche2", "birke"] };
 function lage(st) {
   const { held, handy, wl, s: S, breit: B, hoch } = st, D = hoch - wl, w = wuerfel(311), da = (von, bis) => von + (bis - von) * w();
-  st.boden = x => { const u = x / B; return hoch - D * (held ? .52 : .19) - D * (held ? .15 : .34) * weich(.60, 1.03, u) - D * (held ? .18 : .36) * weich(.36, -.03, u) - S * 6 * (rausch(x / 90 / S, 26) - .5); };
+  st.boden = x => { const u = x / B; return hoch - D * (held ? .50 : .20) - D * (held ? .17 : .36) * weich(.58, 1.0, u) - D * (held ? .20 : .38) * weich(.38, .0, u) - S * 6 * (rausch(x / 90 / S, 26) - .5); };
   /* Kante der Lichtung am Waldrand und Höhe der Bäume darüber */
-  const kante = x => wl + S * (3 + 5 * rausch(x / 130 / S, 8)) + D * .05 * offen(x / B) ** 2, hoehe = x => S * (held ? 58 + 128 * offen(x / B) ** 1.5 : 80 + 62 * offen(x / B) + 300 * weich(.70, 1, offen(x / B))), art = (u, q) => (q < .5 + .42 * Math.sign(LUECKE - u) * Math.min(1, offen(u) * 2.2) ? WALD.links : WALD.rechts)[Math.floor(w() * 6)];
-  const fern = [], hinten = [], mitte = [], vorn = [];
+  const kante = x => wl + S * (3 + 5 * rausch(x / 130 / S, 8)) + D * .05 * offen(x / B) ** 2, hoehe = x => S * (held ? 66 + 140 * offen(x / B) ** 1.2 : 92 + 120 * offen(x / B) + 270 * weich(.62, 1, offen(x / B))), art = (u, q) => (q < .5 + .42 * Math.sign(LUECKE - u) * Math.min(1, offen(u) * 2.2) ? WALD.links : WALD.rechts)[Math.floor(w() * 6)];
+  const fern = [], hinten = [], mitte = [], nah = [], vorn = [];
   for (let r = 0; r < 3; r++) for (let x = -20; x < B + 20; x += S * da(7, 15)) fern.push({ x, y: wl - ferne(x, S, B) + S * (r * 13 + da(0, 8)), h: S * da(20, 36) * (held ? .8 : 1), id: w() < .52 ? "fichte" + (w() < .5 ? 1 : 2) : "buche" + (w() < .5 ? 1 : 2) });
   for (let r = 0; r < 3; r++) for (let x = -30 * S; x < B + 30 * S;) { const h = hoehe(x) * [1.06, .92, .74][r] * da(.74, 1.12), u = x / B; hinten.push({ x, y: kante(x) - S * (2 - r) * 3.2, h, r, id: art(u, w()), um: w() < .5 }); x += h * (held ? .23 : .20) * da(.7, 1.5) + 5 * S; }
   for (let x = 0; x < B; x += S * da(16, 52)) if (w() < .35 + .5 * offen(x / B)) hinten.push({ x, y: kante(x) + S * da(0, 4), h: S * da(11, 25) * (.7 + .6 * offen(x / B)), r: 3, id: w() < .4 ? "hasel" : w() < .6 ? "busch" : "fichte3", um: w() < .5 });
   /* Baumgruppen links und rechts vor dem Waldrand: dahinter kommen die Tiere hervor. m = Höhe in Metern für alles, was neben Tieren stimmen muss */
   const T = (L, u, t, h, id, um) => L.push({ x: B * u, y: wl + D * t, h: S * h, id, um }), M = (L, u, t, m, id, um) => { const x = B * u, y = L === vorn ? st.boden(x) + D * t : wl + D * t; L.push({ x, y, h: m * meter(st, y), id, um, ding: true }); };
-  if (held) { T(mitte, -.02, .13, 196, "buche1"); T(mitte, .085, .15, 150, "birke", true); T(mitte, 1.01, .14, 206, "fichte1"); T(mitte, .925, .16, 186, "kiefer"); M(mitte, .03, .17, 1.5, "busch"); M(mitte, .13, .165, .9, "farn"); M(mitte, .97, .175, 1.9, "fichte3"); M(mitte, .875, .17, .8, "stein1"); M(mitte, .72, .035, 3, "hochsitz"); }
-  else { T(mitte, -.012, .16, 560, "buche1"); T(mitte, .034, .13, 410, "eiche"); T(mitte, .078, .165, 300, "birke", true); T(mitte, 1.012, .16, 590, "fichte1"); T(mitte, .942, .155, 470, "kiefer"); T(mitte, .915, .15, 372, "fichte2", true); T(mitte, .866, .12, 165, "fichte2");
-    M(mitte, .03, .17, 2.6, "hasel"); M(mitte, .10, .175, 1.5, "busch"); M(mitte, .165, .165, 1.1, "farn"); M(mitte, .185, .15, .8, "farn2"); M(mitte, .148, .18, .75, "stein1"); M(mitte, .985, .17, 3, "fichte3"); M(mitte, .93, .18, 1.6, "busch", true); M(mitte, .885, .17, 2.3, "fichte3", true); M(mitte, .842, .165, 1, "farn"); M(mitte, .775, .03, 5.4, "hochsitz"); }
-  if (held) { M(vorn, .135, .05, .55, "stubben"); M(vorn, .055, .09, .9, "farn"); M(vorn, .90, .10, .82, "liegend"); M(vorn, .985, .16, .9, "farn2"); }
-  else { M(vorn, .118, .10, .62, "stubben"); M(vorn, .038, .13, 1.15, "farn"); M(vorn, .082, .24, .85, "farn2"); M(vorn, .165, .20, .5, "stein2"); M(vorn, .888, .14, .92, "liegend"); M(vorn, .975, .24, 1.15, "farn"); M(vorn, .80, .22, .8, "farn2"); M(vorn, .945, .34, .6, "stein2", true); }
-  for (const L of [hinten, mitte, vorn]) L.sort((a, b) => (a.r ?? 0) - (b.r ?? 0) || a.y - b.y);
-  st.lichtung = { kante, hoehe, fern, hinten, mitte, vorn, luecke: LUECKE, fuss: wl + D * .185, offen };
+  /* mitte: zweite Reihe, sie engt die Lichtung ein. nah: dritte Reihe, ganz außen, ihre Stämme stehen auf halber Höhe der Lichtung */
+  if (held) { T(mitte, .13, .12, 168, "buche2"); T(mitte, .235, .085, 118, "birke", true); T(mitte, .20, .10, 96, "fichte2"); T(mitte, .29, .06, 74, "fichte1"); T(mitte, .86, .12, 172, "fichte1"); T(mitte, .775, .09, 124, "kiefer"); T(mitte, .73, .07, 88, "fichte2", true); T(mitte, .80, .10, 104, "buche1"); M(mitte, .17, .125, 1.5, "busch"); M(mitte, .26, .10, 1.1, "farn"); M(mitte, .82, .13, 1.9, "fichte3"); M(mitte, .745, .10, 1, "farn2"); M(mitte, .655, .035, 2.8, "hochsitz");
+    T(nah, -.01, .30, 262, "buche1"); T(nah, .075, .26, 196, "eiche", true); T(nah, 1.01, .30, 250, "fichte1"); T(nah, .93, .25, 214, "kiefer"); M(nah, .03, .31, 1.7, "hasel"); M(nah, .115, .285, .9, "farn"); M(nah, .885, .27, 1.3, "busch", true); M(nah, .97, .31, 1.0, "farn"); }
+  else { T(mitte, .092, .15, 300, "buche2"); T(mitte, .150, .125, 200, "birke", true); T(mitte, .186, .135, 176, "fichte2"); T(mitte, .222, .115, 168, "buche1", true); T(mitte, .262, .13, 176, "fichte1"); T(mitte, .292, .09, 140, "birke"); T(mitte, .322, .075, 126, "fichte2"); T(mitte, .918, .15, 310, "fichte1"); T(mitte, .866, .125, 196, "buche2"); T(mitte, .832, .14, 180, "fichte2", true); T(mitte, .794, .12, 178, "kiefer"); T(mitte, .752, .13, 170, "fichte1"); T(mitte, .718, .10, 150, "buche1"); T(mitte, .684, .07, 122, "fichte2", true);
+    M(mitte, .125, .165, 2, "hasel"); M(mitte, .205, .15, 1.6, "busch"); M(mitte, .243, .145, 1.1, "farn"); M(mitte, .282, .135, 1.5, "busch", true); M(mitte, .312, .10, 1, "farn2"); M(mitte, .888, .165, 2.6, "fichte3"); M(mitte, .814, .155, 1.6, "busch", true); M(mitte, .773, .145, 1.2, "farn2"); M(mitte, .732, .14, 2.0, "fichte3"); M(mitte, .700, .115, 1.3, "busch"); M(mitte, .625, .03, 4.4, "hochsitz");
+    T(nah, -.008, .36, 640, "buche1"); T(nah, .040, .29, 500, "eiche"); T(nah, .098, .33, 372, "fichte1", true); T(nah, 1.004, .36, 640, "fichte1", true); T(nah, .962, .30, 520, "buche1", true); T(nah, .905, .33, 470, "kiefer");
+    M(nah, .018, .38, 2.7, "hasel"); M(nah, .066, .345, 1.6, "busch"); M(nah, .135, .345, 1.3, "farn"); M(nah, .168, .30, .9, "farn2"); M(nah, .098, .36, .75, "stein1"); M(nah, .985, .38, 2.2, "hasel", true); M(nah, .937, .35, 1.7, "busch", true); M(nah, .872, .345, 1.3, "farn"); M(nah, .842, .30, .9, "farn2"); }
+  if (held) { M(vorn, .135, .05, .55, "stubben"); M(vorn, .055, .09, .9, "farn"); M(vorn, .74, .10, .82, "liegend"); M(vorn, .985, .16, .9, "farn2"); }
+  else { M(vorn, .118, .10, .62, "stubben"); M(vorn, .038, .13, 1.15, "farn"); M(vorn, .082, .24, .85, "farn2"); M(vorn, .165, .20, .5, "stein2"); M(vorn, .815, .16, .92, "liegend"); M(vorn, .975, .24, 1.15, "farn"); M(vorn, .80, .22, .8, "farn2"); M(vorn, .945, .34, .6, "stein2", true); }
+  for (const L of [hinten, mitte, nah, vorn]) L.sort((a, b) => (a.r ?? 0) - (b.r ?? 0) || a.y - b.y);
+  st.lichtung = { kante, hoehe, fern, hinten, mitte, nah, vorn, luecke: LUECKE, fuss: wl + D * (held ? .135 : .17), fussNah: wl + D * (held ? .315 : .385), offen };
   /* Kiefer, an der das Eichhörnchen hinauf- und hinunterläuft: linke Kante des Stamms, Höhe bis in die Krone */
-  { const k = mitte.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70, dick: k.h * .0236 }; }
+  { const k = nah.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70, dick: k.h * .0236 }; }
   /* Kleiner Bach: kommt links aus dem Wald, schlängelt sich über die Lichtung und verschwindet hinter dem Hang vorn. st.weg heißt: Pflanzen und Vögel stehen nicht darin */
-  const lauf = t => B * (.345 - .11 * t + (held ? .085 * Math.sin(t * 9 + .9) : (.05 + .045 * t) * Math.sin(t * 11.2 + 1.2) + .016 * Math.sin(t * 27 + 2))), flach = held ? .34 : .26;   // flach: so stark ist der Boden verkürzt, quer laufende Strecken werden dadurch breit und niedrig
-  st.bach = st.weg = y => { const t = klemm((y - wl) / D), n = (lauf(t + .012) - lauf(t - .012)) / (D * .024); return { x: lauf(t) + S * 5 * (rausch(t * 23, 43) - .5), b: meter(st, y) * (.38 + .34 * weich(.02, .5, t)) * (1 + .5 * (rausch(t * 15, 41) - .5)) * Math.hypot(1, n * flach), t }; }; st.bach.von = wl + D * .035;
+  const lauf = t => B * (.395 - .10 * t + (held ? .03 + .06 * t : .018 + .062 * t) * Math.sin((t + .04) ** .72 * 11.5 + 2.2) + .006 * Math.sin(t * 31 + 2)), flach = held ? .34 : .24;   // flach: so stark ist der Boden verkürzt, quer laufende Strecken werden dadurch breit und niedrig
+  st.bach = st.weg = y => { const t = klemm((y - wl) / D), n = (lauf(t + .012) - lauf(t - .012)) / (D * .024); return { x: lauf(t) + S * 5 * (rausch(t * 23, 43) - .5), b: meter(st, y) * (.42 + .72 * weich(.02, .6, t)) * (1 + .62 * (rausch(t * 11, 41) - .5)) * Math.min(2.6, Math.hypot(1, n * flach)), t }; }; st.bach.von = wl + D * .035;
   { let y = st.bach.von; while (y < hoch && y < st.boden(st.bach(y).x) + 10 * S) y += 2; st.bach.bis = y; }
   /* Sitzplätze: Stubben, liegender Stamm, Stein und Kanzel */
   const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id); st.sitze = [sitz(o("stubben"), 0, st.jahr === "winter" ? .85 : .786), sitz(o("liegend"), -1.9, .604), sitz(o("liegend"), -.6, .556), sitz(o("liegend"), 1.5, .429)];   // Höhen an den gebackenen Bildern gemessen, sonst schwebt der Vogel aus der Nähe
@@ -277,7 +281,7 @@ const FARBE = /*FARBE*/{
     fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#90af67","#627c50"]],
     sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#7c9d59","#577348"]],
     herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#a89659","#706e48"]],
-    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#eef3f9","#d9e3ee"]],
+    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#dce0d8","#d8ddd6"]],
   },
   wiese: {
     fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#7f9c5d","#61784f"],["#b1c289","#95ae6d"]],
@@ -292,10 +296,10 @@ const FARBE = /*FARBE*/{
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
   wald: {
-    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#6f8a55","#4f6545"],["#9fa772","#94b16d"],["#76834d","#5f7a52"]],
-    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#52714a","#38503a"],["#99a26c","#8ba665"],["#687948","#577248"]],
-    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#9a7238","#5d4a32"],["#af9f6a","#b19e63"],["#7f6f45","#747149"]],
-    winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#7d8d95","#6f8096"],["#e2e9ee","#e5ebef"],["#eef3f9","#d9e3ee"]],
+    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#5a7046","#4c5e43"],["#9fa771","#8ea967"],["#778c4f","#617850"]],
+    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#405739","#36493a"],["#98a16b","#89a061"],["#657f47","#597048"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#6e5830","#544a34"],["#af9f69","#a99a5f"],["#847544","#737048"]],
+    winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#868d84","#77817a"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
@@ -309,7 +313,7 @@ const FLAECHEN = {
   wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
-      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }]; },
+      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
@@ -342,6 +346,17 @@ function duenenZug() {
   const K = kueste, kamm = [], fuss = []; for (let l = 1500; l > 14; l *= .96) { const p = K.ort(46, l, K.hoeheB(46, l)), q = K.ort(21, l, 0); if (p.z > 3 && p.x < breit * 3) kamm.push([p.x, p.y]); if (q.z > 3 && q.x < breit * 3) fuss.push([q.x, q.y]); }
   return [...kamm, ...fuss.reverse()];
 }
+/* Ort des Spechtbaums im Wald: k Bildpunkte je Meter, Fuß bei x, y. Er rückt so weit nach rechts, dass die Höhlen neben den Kacheln frei bleiben. Im Hochformat reichen die Kacheln bis an den Rand, dort liegen die Höhlen um tief Meter weiter unten */
+function spechtOrt(st) {
+  const k = st.held ? 120 : Math.max(190 * Math.min(1.35, st.s), st.hoch / 4.7), b = st.breit; if (st.held) return { k, x: b - .40 * k, y: st.hoch + 1.08 * k, tief: 0 };
+  return { k, x: Math.min(b - .06 * k, Math.max(b - .54 * k, b >= 1100 ? b / 2 + 526 + .3 * k : 0)), y: st.hoch - .10 * k, tief: st.hoch > b * 1.1 ? .9 : 0 };
+}
+/* Stamm des Spechtbaums: [Höhe, links, rechts] in Metern */
+const STAMM = { fruehling: ["#7e826c", "#7e826c"], sommer: ["#7e826c", "#7e826c"], herbst: ["#80846d", "#80846d"], winter: ["#70735c", "#7f836b"] };
+function spechtstamm(st) {
+  const { k, x, y } = spechtOrt(st), U = [[-.15, -.98, .95], [0, -.88, .86], [.1, -.69, .67], [.3, -.49, .48], [.6, -.38, .37], [1, -.34, .33], [1.6, -.32, .29], [2.2, -.33, .26], [2.8, -.40, .27], [3.1, -.40, .30], [3.5, -.45, .21], [4, -.37, .18], [5, -.39, .13], [6.5, -.37, .10]];
+  return [...U.map(u => [x + u[1] * k, y - u[0] * k]), ...U.reverse().map(u => [x + u[2] * k, y - u[0] * k])];
+}
 /* Umriss und Lage des Farbverlaufs einer Fläche */
 function verlauf(e) {
   const vorn = e.tiefe === 1, unten = e.unten ?? (vorn ? hoch : st.wl + 1), a = (e.von ?? 0) * breit - (e.von ? 0 : 6), b = (e.bis ?? 1) * breit + (e.bis ? 0 : 6), U = e.umriss || Array.from({ length: Math.ceil((b - a) / 5) + 1 }, (_, i) => { const x = Math.min(b, a + i * 5); return [x, e.oben(x)]; });
@@ -364,6 +379,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

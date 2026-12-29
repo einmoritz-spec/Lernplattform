@@ -9298,5 +9298,55 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/waldbaumlaeufer",
    "https://de.wikipedia.org/wiki/Waldbaumläufer"
   ]
+ },
+ "dreizehenspecht": {
+  "name": "Dreizehenspecht",
+  "latein": "Picoides tridactylus",
+  "laenge": 22,
+  "laenge_bereich": [
+   20,
+   24
+  ],
+  "spannweite": 34,
+  "spannweite_bereich": [
+   32,
+   35
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "wald": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "An jedem Fuß hat er nur drei Zehen, und unter der Rinde alter Fichten sucht er nach Borkenkäfern.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/dreizehenspecht",
+   "https://de.wikipedia.org/wiki/Dreizehenspecht",
+   "https://www.oiseaux.net/birds/eurasian.three-toed.woodpecker.html"
+  ],
+  "selten": 2
  }
 }
