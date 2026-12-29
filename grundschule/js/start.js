@@ -276,7 +276,7 @@
     const e = l.find(x => x.id === sitzung.idee) || l[Math.floor(Math.random() * l.length)]; sitzung.idee = e.id;
     const kat = kl.kategorien.find(x => x.id === e.kategorie);
     const tafel = !!(e.tafel || e.kinder?.length), ziel = `#/gestalten/klassenleben/${e.kategorie}/${e.id}`;
-    box.innerHTML = kopfW("Idee für zwischendurch", `<button class="stw-p" data-neu data-tip="Andere Idee" aria-label="Andere Idee">${IC.wuerfel}</button>`) + `<div class="stw-idee" style="--k:${kat?.farbe || "#e0901a"}"><a class="b" href="${ziel}" tabindex="-1"><img src="bilder/gestalten/${e.kategorie}.svg" alt=""></a><div>
+    box.innerHTML = kopfW("Idee für zwischendurch", `<button class="stw-p" data-neu data-tip="Andere Idee" aria-label="Andere Idee">${IC.wuerfel}</button>`) + `<div class="stw-idee" style="--k:${kat?.farbe || "#e0901a"}"><a class="b" href="${ziel}" tabindex="-1"><img src="${esc(window.Themenbild?.von({ fach: "gestalten", id: e.kategorie })?.src || "")}" alt=""></a><div>
       <a class="t" href="${ziel}"><small>${esc(kat?.name || "")}</small><b>${esc(e.titel)}</b><span>${esc(e.kurz || "")}</span></a>
       <div class="stw-kn">${tafel ? `<button class="stw-b" data-tafel>${IC.tafel}An die Tafel</button>` : `<a class="stw-b" href="${ziel}">Öffnen</a>`}${e.dauer ? `<span class="d">${esc(e.dauer)} Min.</span>` : ""}</div></div></div>`;
     box.onclick = x => {
@@ -397,7 +397,7 @@
   /* Merkliste (js/merkliste.js), in der Reihenfolge des Merkens; ein Blatt öffnet sich gleich hier groß */
   async function merk(box, w) {
     const l = (await window.Merk.eintraege(C)).map(({ key, art, t, s, b, e, kat }) =>
-      art === "kl" ? { href: `#/gestalten/klassenleben/${e.kategorie}/${e.id}`, f: kat?.farbe, bild: `bilder/gestalten/${e.kategorie}.svg`, titel: e.titel }
+      art === "kl" ? { href: `#/gestalten/klassenleben/${e.kategorie}/${e.id}`, f: kat?.farbe, fach: "gestalten", id: e.kategorie, titel: e.titel }
         : { f: `var(--${t.fach})`, bild: t.bild, ...(art === "thema" ? { href: `#/thema/${t.fach}/${t.id}`, titel: t.titel }
           : art === "stunde" ? { href: `#/gestalten/planung/beispiele/${s.id}`, titel: s.titel, art: "Beispielstunde" } : { href: "#/merkliste", blatt: key, titel: b.name, art: "Arbeitsblatt" }) });
     box.innerHTML = kopfW("Merkliste", l.length ? `<a class="stw-mehr" href="#/merkliste">Alle${IC.rechts}</a>` : "") + (l.length ? `<div class="stw-mk" style="--n:${w.g === "S" ? 2 : l.length < 5 || l.length > 6 && (w.g === "M" || l.length < 9) ? 4 : l.length < 7 ? 3 : 6}">${l.slice(0, w.g === "S" ? 4 : w.g === "M" ? 8 : 12).map(x => `<a href="${x.href}"${x.blatt ? ` data-mzblatt="${esc(x.blatt)}"` : ""} style="--f:${x.f}">${themaBild(x)}<b>${esc(x.titel)}</b>${x.art ? `<small>${x.art}</small>` : ""}</a>`).join("")}</div>` : `<div class="stw-hin">Mit dem Lesezeichen merken</div>`);

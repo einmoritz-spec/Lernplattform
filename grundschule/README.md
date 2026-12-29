@@ -100,7 +100,7 @@ Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `font
 
 ## Unterricht gestalten
 
-Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale, Spiele, Stundeneinstiege usw. in `daten/klassenleben.json` (noch ohne Einträge), Kartenbilder mit `python3 tools/bilder_gestalten.py` → `bilder/gestalten/`. Didaktik: Zeitschriftenbeiträge nach den Schlüsseln `didaktik:…` in vier Gruppen (`ZS_DIDAKTIK_GRUPPEN` in `js/app.js`). Plan für alle weiteren Etappen: `plan/UNTERRICHT_GESTALTEN_PLAN.md`.
+Unterleiste **Klassenleben · Didaktik · Stundenplanung · Jahresplan · Beobachtungen**. Klassenleben: Kategorien für Rituale, Spiele, Stundeneinstiege usw. in `daten/klassenleben.json`, auf der Übersicht in vier Gruppen (`KL_GRUPPEN` in `js/app.js`). Didaktik: Zeitschriftenbeiträge nach den Schlüsseln `didaktik:…` in Gruppen (`ZS_DIDAKTIK_GRUPPEN`). Karten und Seitenkopf zeichnen `gestKarte` und `gestKopf` in `js/app.js`, andere Dateien nutzen sie über `window.Gestalten`; Aussehen `.gest-*` und `.gk*` in `css/app.css`. Bilder: `python3 tools/themenbilder/bauen.py gestalten` → `bilder/themen/gestalten/` (Regeln: `plan/THEMENBILDER.md`), die alten in `bilder/gestalten/` bleiben liegen. Plan für alle weiteren Etappen: `plan/UNTERRICHT_GESTALTEN_PLAN.md`.
 
 ## Beispielstunden
 

@@ -85,9 +85,6 @@ html.gs-dunkel .notiz textarea{background:#24272b;color:var(--tinte)}
 html.gs-dunkel .lp-k p,html.gs-dunkel .lp-k ul{color:#c9ced5}
 html.gs-dunkel .lp-k .fak,html.gs-dunkel .lp-k li.fak{color:#7f8792}
 /* Unterricht gestalten, Zeitschriften */
-html.gs-dunkel .gs-karte{background:var(--karte);box-shadow:0 1px 3px rgba(0,0,0,.4)}
-html.gs-dunkel .gs-karte span{color:var(--grau)}
-html.gs-dunkel .gs-gruppe{color:var(--grau)}
 html.gs-dunkel .zs-d-unter,html.gs-dunkel .vt .vt-einl{color:#c3c8cf}
 html.gs-dunkel a.zs-chip:hover{background:#3a3f46}
 html.gs-dunkel .zs-chip.did{background:#3a2f4d;color:#c4a8ec}
@@ -131,9 +128,6 @@ html.gs-dunkel body.ab-dunkel .ab-rail button.an,html.gs-dunkel body.ab-dunkel .
 
 /* feste Blautöne, die zur Akzentfarbe gehören */
 .blatt-chip:hover{background:color-mix(in srgb,var(--akzent) 18%,var(--karte))}
-html.gs-dunkel .kl-karte .bild img,html.gs-dunkel .kl-kopf img{filter:brightness(.82) saturate(.95)}
-html.gs-dunkel .kl-karte,html.gs-dunkel .kl-karte:hover{box-shadow:0 10px 32px rgba(0,0,0,.35)}
-html.gs-dunkel .kl-karte h2,html.gs-dunkel .kl-kopf h1{filter:brightness(1.35)}
 html.gs-dunkel .rb,html.gs-dunkel .rb-chips button,html.gs-dunkel #rbSuche{background:var(--karte);border-color:var(--linie);color:var(--tinte)}
 html.gs-dunkel .rb-chips button.an{background:var(--deutsch);color:#fff}
 html.gs-dunkel .rb-notiz{color:var(--tinte)}

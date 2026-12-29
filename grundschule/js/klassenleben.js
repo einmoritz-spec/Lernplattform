@@ -47,7 +47,7 @@
     return `<a class="kl-k w-${e.wirkung}" href="#/gestalten/klassenleben/${katId}/${e.id}" data-eintrag="${e.id}">
       <div class="kl-k-kopf"><h4>${esc(e.titel)}</h4>${pegel(e)}</div>
       <p>${esc(e.kurz)}</p>
-      <div class="kl-k-fuss"><span>${IC.uhr}${minuten(e)}</span><span class="soz">${IC.leute}<em>${esc(e.sozialform)}</em></span><span class="rechts">${e.ohneMaterial ? "" : `<span class="mat" data-tip="Material: ${esc(e.material.length > 60 ? e.material.slice(0, 58) + "…" : e.material)}">${IC.kiste}</span>`}${hatTafel(e) ? `<span class="taf" data-tip="mit Tafelansicht">${IC.tafel}</span>` : ""}</span></div>
+      <div class="kl-k-fuss"><span>${IC.uhr}${minuten(e)}</span><span class="soz">${IC.leute}<em>${esc(e.sozialform.replace(/\s*\(.*?\)/g, ""))}</em></span><span class="rechts">${e.ohneMaterial ? "" : `<span class="mat" data-tip="Material: ${esc(e.material.length > 60 ? e.material.slice(0, 58) + "…" : e.material)}">${IC.kiste}</span>`}${hatTafel(e) ? `<span class="taf" data-tip="mit Tafelansicht">${IC.tafel}</span>` : ""}</span></div>
     </a>`;
   }
 
@@ -83,8 +83,9 @@
     if (eintragId) { const e = kl.eintraege.find(x => x.id === eintragId); if (e?.sammlung) { location.replace(sammlungLink(e)); return; } if (e) detail(e, false); }
   }
   /* Unterbereiche mit nur einer Karte stehen nebeneinander (sonst je eine fast leere Zeile) */
+  const gruppenId = u => "kl-" + u.replace(/\W+/g, "-");
   function gruppenHtml(gr, kat) {
-    const g = ([u, l]) => `<section class="kl-gruppe${l.length === 1 ? " einzeln" : ""}" id="kl-${u.replace(/\W+/g, "-")}"><h3>${esc(u)}<span>${l.length}</span></h3>
+    const g = ([u, l]) => `<section class="kl-gruppe${l.length === 1 ? " einzeln" : ""}" id="${gruppenId(u)}"><h3>${esc(u)}<span>${l.length}</span></h3>
           <div class="kl-karten">${l.map(e => karte(e, kat.id)).join("")}</div></section>`;
     let out = "", lauf = [];
     const leeren = () => { if (lauf.length) out += lauf.length > 1 ? `<div class="kl-gruppen-reihe">${lauf.map(g).join("")}</div>` : g(lauf[0]); lauf = []; };
@@ -99,7 +100,7 @@
     const leer = kat.unter.filter(u => !alle.some(e => unterVon(e, kat).includes(u)) && !zs.some(([zu]) => zu === u));
     const zsGr = kat.unter.map(u => [u, zs.filter(([zu]) => zu === u).map(x => x[1])]).filter(([, l]) => l.length);
     ziel.innerHTML = `
-      <div class="kl-kopf"><img src="bilder/gestalten/${kat.id}.svg" alt=""><h1>${esc(kat.name)}</h1></div>
+      ${window.Gestalten.kopf(kat.id, kat.name, "", mit.filter(([, l]) => l.length).map(([u, l]) => [gruppenId(u), u, l.length]))}
       ${alle.some(e => e.art !== "wissen") ? filterLeiste(sichtbar.length) : ""}
       ${gruppenHtml(mit.filter(([, l]) => l.length), kat)}
       ${alle.length && !sichtbar.length ? `<div class="kl-nichts">Keine Idee passt zu diesen Filtern. <button class="kl-chip" data-zuruecksetzen>Filter aus</button></div>` : ""}

@@ -581,11 +581,7 @@ a.zs-chip:hover{background:#e9e5dc}
 .bereich-titel .n{font-size:13px;color:var(--hell);font-weight:700}
 
 /* Unterricht gestalten */
-.gs-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-bottom:24px}
-.gs-karte{display:flex;flex-direction:column;gap:6px;padding:18px 18px 16px;background:#fff;border-radius:12px;border-left:4px solid var(--zs-fm);box-shadow:0 1px 3px rgba(0,0,0,.08);color:inherit;text-decoration:none}
-.gs-karte:hover{box-shadow:0 3px 10px rgba(0,0,0,.12)}
-.gs-karte b{font-size:17px}.gs-karte span{font-size:13.5px;color:#555}.gs-karte small{font-size:12px;color:var(--zs-fm);font-weight:600;letter-spacing:.04em}
-.gs-gruppe{margin:26px 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#777}
+.gs-gruppe{margin:30px 0 12px;font-size:19px;font-weight:800;color:var(--tinte)}
 body[data-fach=gestalten] .unterleiste{height:auto;flex-wrap:wrap}
 body[data-fach=gestalten] .unterleiste a{min-height:44px;padding:0 11px}
 
@@ -1110,27 +1106,55 @@ h4 .quelle+.quelle{margin-left:5px}
 h4 .quelle[data-tip]::after{left:0;transform:none}
 .quellen-oben .quelle[data-tip]::after{left:auto;right:0;transform:none}
 .beleg-hl{background:color-mix(in srgb,var(--akzent) 13%,transparent);border-radius:6px;box-shadow:0 0 0 4px color-mix(in srgb,var(--akzent) 13%,transparent);transition:background .15s}
-/* Unterricht gestalten → Klassenleben */
-.kl-raster{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-@media (max-width:1180px){.kl-raster{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:860px){.kl-raster{grid-template-columns:repeat(2,1fr)}}
-.kl-karte{display:block;text-decoration:none;color:inherit;background:var(--karte);border-radius:18px;overflow:hidden;box-shadow:0 8px 28px rgba(30,38,51,.10);transition:transform .2s,box-shadow .2s}
-.kl-karte:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(30,38,51,.16)}
-.kl-karte .bild{aspect-ratio:600/390;overflow:hidden}
-.kl-karte .bild img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.kl-karte:hover .bild img{transform:scale(1.04)}
-.kl-karte .unten{padding:14px 18px 16px}
-.kl-karte h2{margin:0;font-size:18px;font-weight:800;color:var(--kl)}
-.kl-karte .unten span{display:block;margin-top:4px;font-size:12.5px;color:var(--hell);font-weight:600;line-height:1.35}
-.kl-kopf{display:flex;align-items:center;gap:22px;margin-bottom:26px}
-.kl-kopf img{width:200px;aspect-ratio:600/390;object-fit:cover;border-radius:14px;box-shadow:0 6px 20px rgba(30,38,51,.10);flex:none}
-.kl-kopf h1{margin:0;font-size:32px;font-weight:800;color:var(--kl);letter-spacing:-.01em}
-@media (max-width:700px){.kl-kopf{gap:14px}.kl-kopf img{width:120px;border-radius:10px}.kl-kopf h1{font-size:24px}.kl-raster{gap:14px}}
-@media (max-width:520px){.kl-raster{grid-template-columns:repeat(2,1fr);gap:12px}.kl-karte{border-radius:14px}.kl-karte .unten{padding:10px 12px 12px}.kl-karte h2{font-size:14.5px;line-height:1.25}.kl-karte .unten span{display:none}}
-.gs-raster.did-raster{grid-template-columns:repeat(6,1fr)}
-@media (max-width:1280px){.gs-raster.did-raster{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:700px){.gs-raster.did-raster{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:440px){.gs-raster.did-raster{grid-template-columns:1fr}}
+/* Unterricht gestalten: Karten mit Illustration (gestKarte), Seitenkopf mit Bild und Sprungknöpfen (gestKopf), Startseiten der Planung */
+.gest-raster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.gest-raster.drei{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.gest-raster+.bereich-titel{margin-top:38px}
+.gest-karte{border-radius:18px}
+.gest-karte .kinhalt{padding:14px 18px 16px}
+.gest-karte h3{font-size:18px}
+.gest-raster.drei h3{font-size:19.5px}
+.gest-karte p{margin-top:2px;line-height:1.5}
+.gest-karte:focus-visible{outline:3px solid var(--kl,var(--akzent));outline-offset:3px}
+.gest-zahl{font-size:13px;font-weight:800;color:var(--kl-text,var(--akzent))}
+.gest-karte[style]{--kl-text:color-mix(in srgb,var(--kl) 82%,var(--tinte))}
+@media (max-width:1240px){.gest-raster{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:980px){.gest-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.gest-raster.drei{gap:14px}.gest-raster.drei h3{font-size:17px}}
+.gk{--gk:var(--kl,var(--akzent));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);min-height:270px;margin-bottom:30px;border-radius:22px;overflow:hidden;background:color-mix(in srgb,var(--gk) 13%,var(--karte))}
+.gk-text{align-self:center;padding:26px 34px 26px 32px;min-width:0}
+.gk h1{margin:0;font-size:36px;font-weight:800;line-height:1.12;letter-spacing:-.015em;color:var(--tinte);text-wrap:balance;hyphens:manual}
+.gk p{margin:6px 0 0;font-size:15.5px;font-weight:700;color:color-mix(in srgb,var(--gk) 72%,var(--tinte))}
+.gk-sprung{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.gk-sprung button{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:4px 13px;border-radius:16px;background:var(--karte);font-size:13.5px;font-weight:700;line-height:1.25;text-align:left;color:var(--tinte);transition:background .15s,color .15s}
+.gk-sprung button:hover{background:color-mix(in srgb,var(--gk) 22%,var(--karte))}
+.gk-sprung button:focus-visible{outline:2.5px solid var(--gk);outline-offset:2px}
+.gk-sprung small{font-size:12px;font-weight:800;color:color-mix(in srgb,var(--gk) 72%,var(--tinte))}
+.gk-bild{position:relative;overflow:hidden;border-radius:120px 0 0 120px/50% 0 0 50%}
+.gk-bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kl-gruppe,.gs-gruppe,#did-grund{scroll-margin-top:calc(var(--kopf) + var(--unter) + 20px)}
+.gest-start{aspect-ratio:16/9;overflow:hidden}
+.gest-start img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:1100px){.gk h1{font-size:30px}.gk-text{padding:22px 26px 22px 24px}}
+@media (max-width:700px){
+  .gest-raster,.gest-raster.drei{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .gest-raster .gest-karte{flex-direction:column;border-radius:16px;min-height:0}
+  .gest-raster .gest-karte.breit{grid-column:1/-1}
+  .gest-raster .gest-karte .kbild.il{width:100%;aspect-ratio:7/6}
+  .gest-raster .gest-karte.breit .kbild.il{aspect-ratio:16/9}
+  .gest-raster .gest-karte .kinhalt{padding:10px 12px 12px;gap:2px}
+  .gest-raster .gest-karte h3{font-size:15px;padding-right:0;line-height:1.25;overflow-wrap:break-word;hyphens:manual}
+  .gest-raster .gest-karte.breit h3{font-size:17px}
+  .gest-raster .gest-karte p{display:none}
+  .gest-raster .gest-karte .fuss{padding-top:3px}
+  .gest-zahl{font-size:12px}
+  .gk{grid-template-columns:minmax(0,1fr);min-height:0;margin-bottom:22px;border-radius:20px}
+  .gk-bild{order:-1;aspect-ratio:16/9;border-radius:0}
+  .gk-text{padding:16px 18px 18px}
+  .gk h1{font-size:25px}
+  .gk p{font-size:14.5px;margin-top:3px}
+  .gk-sprung{margin-top:12px;gap:6px}
+  .gk-sprung button{min-height:38px;border-radius:19px}
+}
 
 /* Exkursion: Spielkarten im Raster, Anleitung als Pop-up */
 .spiel-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:12px 0 22px}
