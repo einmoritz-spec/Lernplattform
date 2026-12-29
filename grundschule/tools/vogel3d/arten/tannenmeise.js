@@ -23,5 +23,5 @@ module.exports = {
     /* Latz: unter dem Kinn breit, an den Rändern ausgefranst */
     if (o.x > .8 && o.unten > .1) o.misch(S, o.auf(-1.62, -1.38, o.dy + (o.zufall - .5) * .3 + .25 * o.z - .12 * o.rauschen(5)) * o.auf(-1.2, -.8, o.dx) * o.auf(1.1, .85, o.z) * o.auf(4.95, 4.7, o.y));
   },
-  wesen: { schlag: 19, gewichte: { knicksen: .4, singen: 2, picken: 1.8 } }
+  wesen: { schwanz: .3, hang: .3, schlag: 19, gewichte: { knicksen: .4, singen: 2, picken: 1.8 } }
 };
