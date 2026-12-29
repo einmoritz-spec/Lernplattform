@@ -2,8 +2,8 @@
 const KO = [178, 108, 50], GR = [166, 158, 154], UN = [190, 144, 124], RB = [80, 46, 32], SW = [28, 30, 44], W = [238, 234, 226], SZ = [24, 20, 20];
 module.exports = {
   id: "kernbeisser", name: "Kernbeißer", laenge_cm: 17.5,
-  gestalt: { rumpf: [1.14, .95, 1.0], haltung: 24, kopf: .98, hals: [.22, .16], ruecken: .6, kehle: .7, nacken: .7, scheitel: -.02, stirn: .08, bein: .92, beindicke: 1.1 },
-  schwanz: { l: .96, b: 1.02, winkel: -48, kerbe: .18 }, fluegel: { l: 1.11, spitz: .2, g: 1.2, hoch: 0.45, fall: -0.1 },
+  gestalt: { rumpf: [1.14, .95, 1.0], haltung: 17, kopf: .98, hals: [0.16, 0.18], ruecken: 0.5, kehle: 1.1, nacken: 0.45, scheitel: -.02, stirn: .08, bein: .92, beindicke: 1.1 },
+  schwanz: { l: .96, b: 1.02, winkel: -47, kerbe: .18 }, fluegel: { l: 1.11, spitz: .2, g: 1.2, hoch: 0.45, fall: -0.1 },
   schnabel: { l: 1.02, h: 2.05, b: 1.95, kegel: .95, oben: [188, 174, 158], unten: [208, 194, 176], rand: [128, 104, 96], spitze: [110, 100, 104], spitzeab: .72 },
   auge: { r: .95, iris: [146, 80, 66], ring: [60, 40, 34] }, beinfarbe: [188, 134, 120], krallen: [96, 74, 64],
   farben: { ruecken: RB, schulter: [78, 46, 32], buerzel: [164, 112, 68], oberschwanz: [174, 110, 58], bauch: [200, 164, 142], brust: UN, flanke: [176, 130, 104], steiss: W, hose: UN, halsseite: [178, 138, 116], kopf: KO, kehle: [192, 130, 80], wange: [186, 118, 58], ohr: [170, 104, 52], nacken: [106, 66, 44], scheitel: [164, 92, 42], stirn: [196, 134, 70], zuegel: KO, ueberauge: KO, ring: KO },

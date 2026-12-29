@@ -17,8 +17,8 @@ const kopfW = o => {
 };
 module.exports = {
   id: "rohrammer", name: "Rohrammer", laenge_cm: 15,
-  gestalt: { rumpf: [1.16, .83, .86], haltung: 21, kopf: .77, hals: [.34, .36], ruecken: .55, kehle: .5, scheitel: .03, stirn: .07, bein: 1.02, beindicke: .82 },
-  schwanz: { l: 1.62, b: .95, winkel: -52, kerbe: .22 }, fluegel: { l: 1.03, spitz: .08, g: 1.22, hoch: 0.5, fall: -0.12 },
+  gestalt: { rumpf: [1.16, .83, .86], haltung: 14, kopf: 0.82, hals: [0.24, 0.34], ruecken: 0.5, kehle: 1.1, scheitel: .03, stirn: .07, bein: 1.02, beindicke: .82, nacken: 0.25 },
+  schwanz: { l: 1.62, b: .95, winkel: -48, kerbe: .22 }, fluegel: { l: 1.03, spitz: .08, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .68, h: .95, b: .9, kegel: .62, oben: [52, 48, 48], unten: [96, 88, 86], spitze: [36, 32, 32], spitzeab: .72 },
   auge: { r: 1.0, iris: [44, 26, 14], ring: [60, 46, 36] }, beinfarbe: [104, 74, 58],
   farben: { ruecken: [150, 108, 66], schulter: [140, 94, 52], buerzel: [140, 134, 122], oberschwanz: [120, 104, 90], bauch: [232, 228, 218], brust: [222, 218, 208], flanke: [196, 188, 176], steiss: [234, 230, 220], hose: [178, 166, 148], nacken: [146, 116, 84], halsseite: W, kopf: [226, 220, 208], ring: K, zuegel: K, kehle: W, wange: W, ohr: W, kinn: W },
