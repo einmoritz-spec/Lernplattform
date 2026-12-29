@@ -7,6 +7,7 @@ const http = require("http"), fs = require("fs"), path = require("path"), { chro
 const arg = process.argv.slice(2), wert = n => { const i = arg.indexOf(n); return i < 0 ? null : arg.splice(i, 2)[1]; }, ziel = wert("--ziel"), foto = wert("--foto"), viele = wert("--viele"), pose = wert("--pose"), tat = wert("--tat"), dauer = +(wert("--dauer") || 4), winkel = +(wert("--winkel") || 28), nah = arg.includes("--nah"), alt = arg.includes("--ohne-backen"), frei = arg.filter(x => !x.startsWith("--"));
 const arten = viele ? frei : [frei.join(":")], namen = arten.map(x => x.replace(":", "-")), aus = viele || ziel || path.join(require("os").tmpdir(), namen[0] + (nah ? "-nah" : "") + ".png");
 if (!alt) for (const a of arten) backe(...a.split(":"));
+const flugtafel = arg.includes("--flug"); if (flugtafel) { arg.splice(arg.indexOf("--flug"), 1); }
 const S = Math.min(6, namen.length), W = viele ? S * 330 : 1800, H = viele ? Math.ceil(namen.length / S) * 300 : 1290;
 const SEITE = `<!doctype html><meta charset=utf8><body style="margin:0"><canvas id=c style="display:block"></canvas><script src="/vogel3d.js"></script><script src="/vogel3d-leben.js"></script><script src="/vogel3d-gross.js"></script><script>
 window.bereit=(async()=>{const bild=await createImageBitmap(await(await fetch('/federn.webp')).blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=document.getElementById('c');c.width=${W};c.height=${H};const g=c.getContext('2d'),Z=Vogel3D,aus=[],gr=[.46,.50,.44];
@@ -24,6 +25,7 @@ if(${!!viele}){let n=0;for(const id of alle){try{const[B,cv,gl]=await lade(id),p
 const[B,cv,gl]=await lade(alle[0]),a=B.art;const F=(...k)=>feld(B,cv,...k);
 if(${!!tat}){const L=Z.leben(5,{art:a,still:true}),n=12,D=${dauer};L.tu(${JSON.stringify(tat)});let h;for(let i=0;i<n;i++){for(let t=0;t<D/n;t+=1/60)h=L.weiter(1/60);const m={...h,x:0,z:0,dreh:0};const dr=Z.q.a(0,1,0,-h.dreh);m.y=h.flug?0:h.y;m.fuss=h.fuss.map(f=>{const o=Z.q.dreh(dr,[f[0]-h.x,0,f[2]-h.z]);return[o[0],f[1]-(h.flug?h.y:0),o[2],f[3]-h.dreh,f[4],f[5]];});F(i%4*450,Math.floor(i/4)*430,450,430,h.flug>.5?35:20,h.flug>.5?-12:8,{...m,posen:m.posen},'',(i+1)*D/n+' s '+L.tat);}}
 else if(${nah}){[[0,5],[30,5],[60,8],[90,5],[45,35],[150,15],[90,60],[-30,5]].forEach(([w,e],i)=>F(i%4*450,Math.floor(i/4)*645,450,645,w,e,{},'kopf',''));}
+else if(${flugtafel}){F(0,0,900,645,35,-14,FL,'','');F(900,0,900,645,20,70,FL,'','');F(0,645,900,645,0,0,FL,'','');F(900,645,900,645,10,-75,FL,'','');}
 else{F(0,0,700,560,0,4,{},'','');F(700,0,550,560,42,8,{},'','');F(1250,0,300,560,90,6,{},'','');F(1550,0,250,280,15,6,{},'kopf','');F(1550,280,250,280,90,6,{},'kopf','');
 F(0,560,360,340,180,10,{},'','');F(360,560,360,340,215,22,{},'','');F(720,560,360,340,20,80,{},'','oben');F(1080,560,360,340,35,-14,FL,'','flug');F(1440,560,360,340,90,8,{...FL,sl:.5,sr:.5},'','flug, Flügel hoch');
 const ps=Object.keys(a.posen).filter(p=>p!=='flug').slice(0,5);ps.forEach((p,i)=>F(i*300,900,300,390,20,8,{posen:{[p]:1}},'',p));F(1500,900,300,390,20,75,FL,'','flug, oben');}

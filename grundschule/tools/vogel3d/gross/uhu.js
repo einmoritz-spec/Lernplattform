@@ -1,11 +1,16 @@
 "use strict";
-const { eule, ohren, klemm } = require("./_greife-eulen.js");
-/* Uhu: Brust rostgelb mit einzelnen breiten Tropfenstrichen statt schwarzem Band, Kehle klein, lange Federohren schräg nach außen, orange Augen weit offen */
-module.exports = (alt, kleid, H) => ({ ...eule(alt, H, { wesen: { gewichte: { kopfwippen: .2, rufen: 1.6, blinzeln: 4 } }, oben: .54, neig: .30, gross: 1.0, vor: .22, matt: .6, hell: "#b8976c", auge: { farbe: "#ee7f12" }, farbe(p, c, H) {
-  const unten = p.s > .02 && p.v < .3 && !(p.s > .74 && p.kx > .1 && p.ky > -.78);
-  if (p.s > .80 && p.kx > .3 && H.linie([[.08, .26], [.22, .40], [.46, .56], [.66, .60]], Math.abs(p.kz), p.ky, .09, .5) > .5) return { c: "#2e2015", b: .2, l: .9, heb: .05 };
-  if (!unten || p.s > .74 && p.kx <= .1) return c;
-  if (p.s > .70 && p.ky < -.66 && p.ky > -.92 && p.kx > .45) return { c: "#ddd4c2", b: .34 };
-  const oben = klemm((p.y - this.kette[2][1]) / (this.kette[4][1] - this.kette[2][1])), strich = p.w > .62 - oben * .22 ? .12 + .12 * oben : .05;
-  return { c: H.M(H.M("#b08653", "#c49c66", p.w), "#d3b88c", (1 - oben) * .5), muster: ["#3a281a", 1, strich], b: .40, l: 1.05 };
-} }), zusatz: ohren(H, 9.6, 2.3, ["#1f1610", "#8a6a45"], { seit: .85, hoch: .62, weit: .58 }) });
+const { eule, klemm } = require("./_greife-eulen.js");
+/* Uhu: wuchtig, kräftige Federohren, orange Augen unter dunklen Brauen, weißer Kehlfleck, Brust mit breiten schwarzen Tropfen, Bauch fein gestrichelt */
+module.exports = (alt, kleid, H) => { const { M } = H; return eule(alt, H, {
+  ton: .45, gross: .90, lid: .54, neig: -.22, auge: { farbe: "#f08a18", pupille: .46, ring: "#17100c" }, wesen: { gewichte: { kopfwippen: .2, rufen: 1.6, blinzeln: 4, schreiten: 0, picken: 0 } },
+  ohr: { l: .78, r: .21, seit: .52, hinten: .30, weit: .60, hoch: .66, vor: .30, farben: ["#1f1610", "#8c6b45"] },
+  gesicht: { scheibe: ["#a4865f", "#bda179"], ab: .64, ringe: .2, augen: "#4a3626", augenweit: .10, augenstark: .7, rand: "#2b1d13", randBreit: .07, striche: [[[[.10, .16], [.24, .40], [.44, .60], [.70, .72]], "#2a1c12", .085, .6], [[[.05, -.10], [.12, .22], [.20, .42]], "#d9ccb4", .05, .7], [[[.12, -.24], [.26, -.40], [.46, -.42]], "#d6c8ae", .07, .7]] },
+  kopf(p) { return { c: M("#7a5a3a", "#a07b4e", p.w), muster: ["#2e2015", 1, .24], b: .4 }; },
+  unten(p) {
+    if (p.s > .66 && p.ky < -.70 && p.ky > -.98 && p.kx > .35) return { c: "#e6ded0", b: .34, l: .9 };
+    const [u, o] = [this.kette[2][1], this.kette[4][1]], oben = klemm((p.y - u) / (o - u)), breit = p.w > .68 - oben * .14;
+    return { c: M(M("#b98a52", "#cda468", p.w), "#d8bd90", (1 - oben) * .5), muster: breit ? ["#2e1e12", 1, .12 + .20 * oben] : p.w > .3 ? ["#7d5833", 9, 3] : null, b: .42, l: 1.1 };
+  },
+  oben(p) { return { c: M("#7d5d3b", "#a07a4d", p.w), muster: ["#4a3522", 9, 2], b: .4 }; },
+  schwinge(g, i, n, seite, f) { return seite === "u" || !/^(GD|MD|KD|SF)$/.test(g) ? f : { c: i % 5 === 1 ? (t, q) => t > .6 && q > 0 ? "#cdb083" : "#80603d" : M("#7a5a3a", "#a8804f", (i * 7 % 5) / 5), muster: ["#3f2d1d", 9, 2.4] }; },
+}); };

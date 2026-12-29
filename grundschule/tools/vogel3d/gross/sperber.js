@@ -1,4 +1,6 @@
 "use strict";
-const { greif } = require("./_greife-eulen.js");
-/* Stechender Blick; Flug: ein paar schnelle Schläge, dann gleiten */
-module.exports = (alt, kleid, H) => greif(alt, H, { ton: .7, gross: 1.08, braue: false, wesen: { gleiten: .45, vform: .08, gewichte: { kopfwippen: 1.2 } } });
+const { greif, klemm } = require("./_greife-eulen.js");
+/* Sperber: schlank, lange dünne Beine, stechend gelbe Augen; Männchen schiefergrau mit rostroten Wangen und Bändern, Weibchen braungrau mit weißer Braue. Ein paar schnelle Schläge, dann gleiten */
+module.exports = (alt, kleid, H) => { const { M, oval } = H, w = kleid === "w"; return greif(alt, H, { ton: .4, gross: .98, hals: .90, iris: w ? "#f0c832" : "#e2ae58", pupille: .38, wulst: .6, lid: .54, neig: -.24, decken: w ? { farben: ["#6e6054", "#85766a"], saum: "#a89886", breit: .16 } : { farben: ["#62707e", "#76858f"], saum: "#93a2ad", breit: .14 }, wesen: { gleiten: .45, vform: .08, gewichte: { kopfwippen: 1.2, schreiten: .1, picken: 0 } },
+  ...(w ? {} : { kopfkleid(p) { const { kx, ky, w: z } = p; if (oval(-.02, -.44, .80, .42, kx, ky + (z - .5) * .1) > .5) return { c: M("#ba8c6b", "#c79c7c", z), b: .34 }; if (ky < -.45 && kx > 0) return { c: M("#eeddc6", "#e6cdaf", z), b: .34 }; return { c: M("#66727f", "#788590", z), b: .34 }; } }),
+  unten(p) { if (p.s < .2) return { c: "#f0ebe0" }; return { c: M("#f3ebdc", "#e8dac4", p.w), muster: [w ? "#85705c" : p.v < -.5 ? "#b68d6f" : "#af7b5b", 2, 2.2], b: .46, l: .95 }; } }); };
