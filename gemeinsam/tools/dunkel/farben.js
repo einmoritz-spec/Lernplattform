@@ -49,4 +49,10 @@ const englisch = {
   txt: { '#ffffff': '#ffffff', '#1b2b4f': '#ffd878', '#0f1b33': '#ffd878', '#0b5e3c': '#a4f0ca', '#8f2416': '#ffc0b6' },
   variablen: { '--bg': '#0c1427', '--surface': E.karte, '--surface-2': '#1a2643', '--line': E.linie, '--line-strong': E.linie2, '--ink': E.text, '--ink-2': '#ccd4e6', '--muted': E.grau, '--faint': '#9aa6c2', '--ok': '#3ecb8d', '--ok-bg': '#174a3c', '--bad': '#ff7d6b', '--bad-bg': '#542a34', '--mark': '#5a4c1c', '--accent': GELB, '--accent-ink': undefined, '--navy-900': '#070c19', '--navy-800': '#111b34', '--navy-700': '#8fa3d4', '--red': '#e8493a' },
 };
-export const BEREICHE = { mathe, ableiten, schueler, englisch };
+const nawi = {
+  ...matheFarben, ziel: 'gemeinsam/nawi/dunkel.css', dateien: ['mathe/css/basis.css', G + 'nawi/nawi.css', G + 'fachwahl.css', G + 'tastatur.css'],
+  spaet: ['sicherung', 'teilen', 'sync', 'fortschritt'].map((x) => `${G}${x}.css`), bilder: '.fw-marke *,.fw-menue *,.bild *,.bl-seite,.bl-seite *',
+  namen: { ...matheFarben.namen, txt: { ...matheFarben.namen.txt, '--fach': hell('--fach', 52), '--farbe': hell('--farbe', 52) }, bd: { ...matheFarben.namen.bd, '--fach': hell('--fach', 60) } },
+  variablen: mathe.variablen,
+};
+export const BEREICHE = { mathe, ableiten, schueler, englisch, nawi };

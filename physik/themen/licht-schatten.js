@@ -1,0 +1,96 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+export default {
+  einstieg: 'An einem sonnigen Morgen ist dein Schatten viel länger als du selbst, mittags ist er kurz. Warum das so ist, lässt sich mit ein paar geraden Linien erklären.',
+  abschnitte: [
+    { titel: 'Woher das Licht kommt', teile: [
+      'Die Sonne, eine Kerze und eine Lampe erzeugen selbst Licht. Sie heißen **Lichtquellen**. Der Mond, ein Buch oder dein Gesicht erzeugen kein Licht. Sie werden beleuchtet und werfen einen Teil des Lichts zurück.',
+      { art: 'merke', text: 'Du siehst einen Gegenstand nur, wenn Licht von ihm in dein Auge gelangt.' },
+      { art: 'irrtum', falsch: 'Beim Sehen geht etwas vom Auge zum Gegenstand.', richtig: 'Das Licht läuft vom Gegenstand zum Auge. In einem völlig dunklen Raum siehst du deshalb nichts, egal wie lange du wartest.' },
+    ] },
+    { titel: 'Licht läuft geradeaus', teile: [
+      'Von einer Lampe breitet sich Licht nach allen Seiten aus. Solange es im selben Stoff bleibt, zum Beispiel in Luft, läuft es dabei geradlinig. Einen schmalen Ausschnitt nennt man **Lichtbündel**.',
+      'Um Lichtwege zu zeichnen, benutzt man gerade Linien mit Pfeil, die **Lichtstrahlen**. Sie sind ein Modell: Einen einzelnen Lichtstrahl gibt es in Wirklichkeit nicht, aber mit dem Lineal lässt sich damit vorhersagen, wohin das Licht kommt.',
+      'Trifft Licht auf einen Körper, wird es durchgelassen, zurückgeworfen oder verschluckt. Danach unterscheidet man die Stoffe:',
+      { art: 'tabelle', kopf: ['Der Körper ist', 'Das passiert mit dem Licht', 'Beispiele'], zeilen: [['durchsichtig', 'geht fast ungestört hindurch', 'Fensterglas, Luft, klares Wasser'], ['durchscheinend', 'geht hindurch, wird aber in viele Richtungen gestreut', 'Milchglas, Butterbrotpapier'], ['undurchsichtig', 'geht nicht hindurch', 'Holz, Metall, Pappe']] },
+      { art: 'frage', aufgabe: { frage: 'Warum kannst du nicht um eine Hausecke sehen?', richtig: 'Weil sich Licht geradlinig ausbreitet', falsch: ['Weil die Luft das Licht verschluckt', 'Weil das Auge nur nach vorn Strahlen aussendet'], erkl: 'Das Licht von der anderen Seite müsste einen Knick machen, um in dein Auge zu kommen.' } },
+    ] },
+    { titel: 'Wie ein Schatten entsteht', teile: [
+      'Steht ein undurchsichtiger Körper im Licht, kommt hinter ihm kein Licht an. Dieser dunkle Raum heißt **Schattenraum**. Fängst du ihn mit einem Schirm auf, siehst du das **Schattenbild**. Seine Ränder liegen dort, wo die Lichtstrahlen den Körper gerade noch streifen.',
+      { art: 'modul', laden: () => import('../module/schatten.js'), titel: 'Schatten untersuchen', text: 'Ziehe den Gegenstand im Bild näher an die Lampe. Schalte danach die zweite Lampe ein.' },
+      { art: 'merke', text: 'Je näher der Gegenstand an der Lampe steht, desto größer ist sein Schatten auf dem Schirm.' },
+    ] },
+    { titel: 'Kernschatten und Halbschatten', teile: [
+      'Bei zwei Lampen gibt es zwei Schatten, die sich überdecken können. In den **Kernschatten** kommt von keiner Lampe Licht. In den **Halbschatten** kommt Licht von nur einer der beiden Lampen, deshalb ist er heller.',
+      'Auch eine einzelne große Lichtquelle erzeugt beides, denn du kannst sie dir aus vielen kleinen Lampen zusammengesetzt denken. Darum sind Schatten im Freien am Rand unscharf: Die Sonne ist kein Punkt.',
+      { art: 'mehr', titel: 'Wie groß wird der Schatten genau?', teile: [
+        'Bei einer punktförmigen Lampe wächst der Schatten im gleichen Verhältnis wie der Abstand. Ist der Schirm dreimal so weit von der Lampe entfernt wie der Gegenstand, dann ist der Schatten dreimal so hoch.',
+        { art: 'beispiel', aufgabe: 'Eine 10 cm hohe Figur steht 20 cm vor einer kleinen Lampe. Der Schirm ist 80 cm von der Lampe entfernt. Wie hoch ist der Schatten?', schritte: ['Der Schirm ist $80 : 20 = 4$-mal so weit entfernt wie die Figur.', 'Also ist der Schatten 4-mal so hoch: $4 \\cdot 10\\,\\text{cm} = 40\\,\\text{cm}$.'] },
+      ] },
+    ] },
+  ],
+  versuche: [
+    { titel: 'Schattenfiguren vergrößern', frage: 'Wovon hängt es ab, wie groß ein Schatten ist?',
+      material: ['kleine helle Lampe ohne Schirm, zum Beispiel eine Handytaschenlampe', 'Figur aus Pappe an einem Stab', 'helle Wand', 'Maßband'],
+      sicherheit: 'Leuchte niemandem direkt in die Augen.',
+      schritte: ['Stelle die Lampe 1 m vor die Wand und verdunkle den Raum.', 'Miss die Höhe der Figur.', 'Halte die Figur 25 cm, 50 cm und 75 cm von der Lampe entfernt und miss jedes Mal die Höhe des Schattens.', 'Trage die Werte in eine Tabelle ein.'],
+      beobachtung: 'Der Schatten ist bei 25 cm am größten und wird kleiner, je weiter die Figur von der Lampe entfernt ist. Der Rand wird dabei schärfer.',
+      auswertung: ['Bei 25 cm ist die Wand viermal so weit von der Lampe entfernt wie die Figur, also ist der Schatten etwa viermal so hoch wie die Figur. Bei 50 cm ist er doppelt so hoch.'] },
+    { titel: 'Zwei Schatten auf einmal', frage: 'Was ändert sich mit einer zweiten Lampe?',
+      material: ['zwei gleiche Taschenlampen', 'ein Becher', 'ein Blatt weißes Papier als Unterlage'],
+      schritte: ['Stelle den Becher auf das Papier und beleuchte ihn von links mit einer Lampe.', 'Schalte die zweite Lampe dicht neben der ersten ein.', 'Vergrößere den Abstand der Lampen langsam.', 'Schalte die Lampen abwechselnd aus und beobachte, welcher Schatten verschwindet.'],
+      beobachtung: 'Direkt hinter dem Becher liegt ein sehr dunkler Bereich, daneben zwei hellere. Je weiter die Lampen auseinander stehen, desto kürzer wird der dunkle Bereich.',
+      auswertung: ['Der dunkle Bereich ist der Kernschatten, denn dort kommt von keiner Lampe Licht an. In den helleren Halbschatten leuchtet jeweils noch eine Lampe hinein.'] },
+  ],
+  merken: [
+    { titel: 'Lichtquellen', text: 'Sie erzeugen selbst Licht. Alle anderen Körper sehen wir, weil sie Licht zurückwerfen.' },
+    { titel: 'Ausbreitung', text: 'Licht breitet sich geradlinig und nach allen Seiten aus. Lichtstrahlen sind ein Modell dafür.' },
+    { titel: 'Schatten', text: 'Hinter einem undurchsichtigen Körper entsteht ein Raum, in den kein Licht der Quelle gelangt.' },
+    { titel: 'Kern- und Halbschatten', text: 'In den Kernschatten kommt gar kein Licht, in den Halbschatten nur ein Teil des Lichts.' },
+  ],
+  uebungen: [
+    { id: 'licht', titel: 'Lichtquellen und Lichtwege', text: 'Begriffe sicher anwenden',
+      leicht: [
+        { art: 'sortieren', frage: 'Was ist eine Lichtquelle, was wird nur beleuchtet?', gruppen: { Lichtquelle: ['Sonne', 'Kerzenflamme', 'Glühwürmchen'], 'wird beleuchtet': ['Mond', 'Spiegel', 'Rückstrahler am Fahrrad'] }, erkl: 'Ein Rückstrahler wirft das Licht der Scheinwerfer zurück. Ohne fremdes Licht bleibt er dunkel.' },
+        { art: 'zuordnen', frage: 'Ordne jedem Körper zu, wie er sich gegenüber Licht verhält.', paare: [['Fensterglas', 'durchsichtig'], ['Butterbrotpapier', 'durchscheinend'], ['Holzbrett', 'undurchsichtig']] },
+        { frage: 'Wie breitet sich Licht in Luft aus?', richtig: 'geradlinig', falsch: ['im Bogen', 'nur nach unten'] },
+        { frage: 'Was brauchst du, um einen Apfel zu sehen?', richtig: 'Licht vom Apfel, das in dein Auge gelangt', falsch: ['Strahlen, die dein Auge zum Apfel schickt', 'nur ein gesundes Auge'], warum: { 'nur ein gesundes Auge': 'Und im völlig dunklen Keller?' } },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Die Sonne ist eine {Lichtquelle}. Ihr Licht breitet sich {geradlinig} aus. Einen Lichtweg zeichnet man als {Lichtstrahl}.', dazu: ['krummlinig', 'Schatten'] },
+        { frage: 'Welcher Körper wirft den deutlichsten Schatten?', richtig: 'ein Buch', falsch: ['eine Glasscheibe', 'ein Blatt Butterbrotpapier'], erkl: 'Das Buch ist undurchsichtig, durch die anderen beiden kommt noch Licht.' },
+        { frage: 'Warum leuchtet der Mond?', richtig: 'Er wirft Sonnenlicht zurück.', falsch: ['Er glüht im Inneren.', 'Er speichert tagsüber Licht.'] },
+      ],
+      mittel: [
+        { frage: 'Im Weltall ist es zwischen den Planeten schwarz, obwohl dort Sonnenlicht hindurchläuft. Warum?', richtig: 'Dort ist kaum etwas, das Licht in unser Auge zurückwirft.', falsch: ['Das Licht wird im Weltall schwächer als Dunkelheit.', 'Licht kann sich im leeren Raum nicht ausbreiten.'], tipp: 'Wann siehst du überhaupt etwas?', erkl: 'Licht, das an uns vorbeiläuft, sehen wir nicht. Es muss ins Auge gelangen.' },
+        { frage: 'Warum siehst du den Lichtkegel eines Scheinwerfers im Nebel, in klarer Luft aber kaum?', richtig: 'Die Nebeltröpfchen lenken einen Teil des Lichts in dein Auge.', falsch: ['Nebel macht das Licht heller.', 'In klarer Luft läuft das Licht nicht geradeaus.'] },
+        { art: 'reihenfolge', frage: 'Du liest abends im Bett ein Buch. Ordne den Weg des Lichts.', folge: ['Die Lampe sendet Licht aus.', 'Das Licht trifft auf die Buchseite.', 'Die Seite wirft Licht zurück.', 'Das Licht gelangt in dein Auge.'] },
+        { frage: 'Welche Aussagen über Lichtstrahlen stimmen?', richtig: ['Sie sind ein Modell für den Weg des Lichts.', 'Man zeichnet sie mit dem Lineal.'], falsch: ['Man kann einen einzelnen Lichtstrahl mit einer Pinzette festhalten.', 'Sie kommen aus dem Auge.'] },
+        { art: 'offen', frage: 'Drei Pappscheiben mit je einem Loch stehen hintereinander vor einer Kerze. Wann siehst du die Flamme durch alle Löcher? Begründe.', muster: 'Nur wenn alle Löcher auf einer geraden Linie zwischen Flamme und Auge liegen. Licht breitet sich geradlinig aus und kann keinen Bogen zum nächsten Loch machen.', punkte: ['Die Löcher liegen auf einer geraden Linie.', 'Licht breitet sich geradlinig aus.'] },
+        { art: 'sortieren', frage: 'Welche Körper lassen Licht hindurch?', gruppen: { 'lässt Licht durch': ['klares Wasser', 'Milchglas', 'Luft'], 'lässt kein Licht durch': ['Alufolie', 'Ziegelstein', 'Holztür'] } },
+      ],
+      schwer: [
+        { art: 'offen', frage: 'Ein Laserpointer erzeugt auf der Wand einen Punkt, der Weg dahin ist unsichtbar. Beschreibe, wie du den Weg sichtbar machst, und erkläre es.', muster: 'Ich stäube zum Beispiel etwas Kreidestaub in den Lichtweg. Die Körnchen werfen Licht nach allen Seiten zurück, ein Teil davon gelangt in mein Auge. Ohne Staub läuft das Licht an meinem Auge vorbei.', punkte: ['Staub, Nebel oder Rauch in den Lichtweg bringen', 'Die Teilchen streuen das Licht', 'Nur Licht, das ins Auge gelangt, ist sichtbar'] },
+        { frage: 'Tim behauptet: „Wenn ich lange genug im stockdunklen Raum sitze, sehe ich etwas.“ Was stimmt?', richtig: 'Im völlig dunklen Raum sieht er nie etwas, in einem fast dunklen nach einer Weile schon.', falsch: ['Er hat recht, das Auge gewöhnt sich an jede Dunkelheit.', 'Er sieht erst etwas, wenn die Gegenstände warm werden.'], erkl: 'Die Augen können sich an wenig Licht anpassen. Ganz ohne Licht hilft das nicht.' },
+        { frage: 'Licht legt in einer Sekunde etwa 300 000 km zurück. Die Sonne ist etwa 150 000 000 km entfernt. Wie lange braucht ihr Licht zu uns?', richtig: 'etwa 8 Minuten', falsch: ['etwa 8 Sekunden', 'etwa 8 Stunden'], weg: ['$150\\,000\\,000 : 300\\,000 = 500$, also 500 Sekunden.', '$500\\,\\text{s} : 60 \\approx 8{,}3$, also gut 8 Minuten.'] },
+      ] },
+    { id: 'schatten', titel: 'Schatten vorhersagen', text: 'Größe, Kernschatten und Halbschatten',
+      leicht: [
+        { frage: 'Du gehst mit einer Figur näher an die Lampe heran. Was macht ihr Schatten an der Wand?', richtig: 'Er wird größer.', falsch: ['Er wird kleiner.', 'Er bleibt gleich groß.'] },
+        { frage: 'Wann ist dein Schatten im Freien am kürzesten?', richtig: 'mittags', falsch: ['morgens', 'abends'], erkl: 'Mittags steht die Sonne am höchsten, ihr Licht kommt steil von oben.' },
+        { frage: 'Die Sonne steht im Osten. Wohin zeigt dein Schatten?', richtig: 'nach Westen', falsch: ['nach Osten', 'nach Süden'], tipp: 'Der Schatten liegt immer auf der Seite, die der Lichtquelle gegenüberliegt.' },
+        { frage: 'Ein Becher wird von zwei Lampen beleuchtet. Wie heißt der Bereich, in den gar kein Licht kommt?', richtig: 'Kernschatten', falsch: ['Halbschatten', 'Lichtbündel'] },
+        { frage: 'In welchen Bereich kommt Licht von nur einer der beiden Lampen?', richtig: 'in den Halbschatten', falsch: ['in den Kernschatten', 'auf die Lampe'] },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Steht die Sonne hoch, ist der Schatten {kurz}. Steht sie tief, ist er {lang}. Er liegt immer auf der Seite, die von der Sonne {weg} zeigt.', dazu: ['hin', 'hell'] },
+      ],
+      mittel: [
+        () => { const g = z.aus([20, 25, 40, 50]), k = z.ganz(2, 4), h = z.ganz(4, 12); return { art: 'zahl', frage: 'Wie hoch ist der Schatten auf dem Schirm? Die Lampe ist sehr klein.', gegeben: [`Figur: ${h} cm hoch`, `Lampe bis Figur: ${g} cm`, `Lampe bis Schirm: ${g * k} cm`], wert: h * k, einheit: 'cm', tipp: 'Wievielmal so weit wie die Figur ist der Schirm von der Lampe entfernt?', fallen: [{ wert: h * (k - 1), hinweis: 'Miss den Abstand zum Schirm von der Lampe aus, nicht von der Figur.' }], weg: [`Der Schirm ist $${g * k} : ${g} = ${k}$-mal so weit entfernt wie die Figur.`, `Schattenhöhe: $${k} \\cdot ${h}\\,\\text{cm} = ${h * k}\\,\\text{cm}$`] }; },
+        { frage: 'Unter einer langen Leuchtstoffröhre hat ein Stift kaum einen scharfen Schatten. Warum?', richtig: 'Licht kommt von vielen Stellen der Röhre und hellt den Schatten auf.', falsch: ['Das Licht der Röhre läuft in Kurven.', 'Der Stift ist zu dünn, um Licht aufzuhalten.'] },
+        { frage: 'Zwei Lampen stehen nebeneinander. Du schiebst sie weiter auseinander. Was passiert mit dem Kernschatten hinter dem Becher?', richtig: 'Er wird kleiner.', falsch: ['Er wird größer.', 'Er wird heller.'] },
+        { art: 'offen', frage: 'Im Fußballstadion hat jeder Spieler abends vier Schatten. Erkläre das.', muster: 'Das Spielfeld wird von vier Flutlichtmasten beleuchtet. Jeder Mast erzeugt einen eigenen Schatten auf der gegenüberliegenden Seite. In jeden dieser Schatten leuchten die anderen drei Masten, deshalb sind sie recht hell.', punkte: ['vier Lichtquellen', 'jede erzeugt einen eigenen Schatten', 'die anderen Lampen hellen ihn auf'] },
+        { frage: 'Welche Lichtquelle erzeugt den schärfsten Schattenrand?', richtig: 'eine sehr kleine helle LED', falsch: ['eine große Deckenleuchte', 'ein bewölkter Himmel'] },
+      ],
+      schwer: [
+        () => { const l = z.schritt(1, 2, 0.5), k = z.ganz(4, 12), s = z.schritt(1.2, 2, 0.4), h = l * k; return { art: 'zahl', frage: `Ein ${de(l)} m langer Stab steht senkrecht in der Sonne und wirft einen ${de(s)} m langen Schatten. Zur selben Zeit ist der Schatten eines Baumes ${de(s * k)} m lang. Wie hoch ist der Baum?`, wert: h, einheit: 'm', tipp: 'Vergleiche die beiden Schattenlängen.', weg: [`Der Schatten des Baumes ist $${tz(s * k)} : ${tz(s)} = ${k}$-mal so lang.`, `Also ist der Baum ${k}-mal so hoch wie der Stab: $${k} \\cdot ${tz(l)}\\,\\text{m} = ${tz(h)}\\,\\text{m}$`] }; },
+        () => { const h = z.ganz(5, 12), k = z.ganz(3, 5), d = z.aus([60, 120, 180]); return { art: 'zahl', frage: `Der Schatten einer ${h} cm hohen Figur soll ${h * k} cm hoch sein. Der Schirm steht ${d} cm von der kleinen Lampe entfernt. Wie weit von der Lampe entfernt musst du die Figur aufstellen?`, wert: d / k, einheit: 'cm', weg: [`Der Schatten soll $${h * k} : ${h} = ${k}$-mal so hoch sein wie die Figur.`, `Dann muss der Schirm ${k}-mal so weit entfernt sein: $${d}\\,\\text{cm} : ${k} = ${tz(d / k)}\\,\\text{cm}$`], fallen: [{ wert: d - d / k, hinweis: 'Das ist der Abstand zum Schirm. Gefragt ist der Abstand zur Lampe.' }] }; },
+        { art: 'offen', frage: 'Bei einer Operation darf kein Schatten der Hände auf die Wunde fallen. Wie muss die Lampe gebaut sein? Begründe.', muster: 'Die Lampe besteht aus vielen einzelnen Leuchten auf einer großen Fläche. Verdeckt eine Hand einige davon, kommt von den anderen noch Licht an. Es gibt dann nur schwache Halbschatten, aber keinen Kernschatten.', punkte: ['große Fläche oder viele Lichtquellen', 'nicht alle werden gleichzeitig verdeckt', 'kein Kernschatten'] },
+      ] },
+  ],
+};

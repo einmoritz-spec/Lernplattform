@@ -1,0 +1,100 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+// ganzzahlige rechtwinklige Dreiecke
+const TRIPEL = [[3, 4, 5], [6, 8, 10], [5, 12, 13], [8, 15, 17], [9, 12, 15], [12, 16, 20]];
+export default {
+  einstieg: 'Zwei Leute schieben ein liegengebliebenes Auto, ein dritter Mensch zieht vorn am Seil. Für das Auto zählt nur, was alle Kräfte zusammen ergeben.',
+  abschnitte: [
+    { titel: 'Kräfte auf einer Linie', teile: [
+      'Greifen mehrere Kräfte an einem Körper an, kann man sie durch eine einzige Kraft mit derselben Wirkung ersetzen. Sie heißt **resultierende Kraft** $F_R$.',
+      { art: 'tabelle', kopf: ['Die zwei Kräfte zeigen', 'Betrag der Resultierenden', 'Richtung'], zeilen: [['in dieselbe Richtung', '$F_R = F_1 + F_2$', 'wie beide Kräfte'], ['in entgegengesetzte Richtungen', '$F_R = F_1 - F_2$ (größere minus kleinere)', 'wie die größere Kraft']] },
+      'Zeichnerisch setzt du den zweiten Pfeil mit seinem Anfang an die Spitze des ersten. Die Resultierende reicht vom Angriffspunkt bis zur letzten Spitze.',
+      'Sind zwei entgegengesetzte Kräfte an einem Körper gleich groß, ist $F_R = 0$. Der Körper ist im **Kräftegleichgewicht**: Er bleibt in Ruhe oder bewegt sich geradlinig mit gleicher Geschwindigkeit weiter.',
+      { art: 'irrtum', falsch: 'Kraft und Gegenkraft der Wechselwirkung heben sich auf.', richtig: 'Sie greifen an zwei verschiedenen Körpern an und können sich nicht aufheben. Gleichgewicht betrifft Kräfte, die am selben Körper angreifen.' },
+    ] },
+    { titel: 'Kräfte, die einen Winkel bilden', teile: [
+      'Ziehen zwei Kräfte schräg zueinander, darfst du die Beträge nicht einfach addieren. Du zeichnest ein **Kräfteparallelogramm**:',
+      { art: 'liste', nummern: true, punkte: ['Maßstab wählen und beide Kraftpfeile vom Angriffspunkt aus zeichnen.', 'Durch jede Pfeilspitze eine Parallele zum anderen Pfeil zeichnen.', 'Die Diagonale vom Angriffspunkt zum Schnittpunkt ist $F_R$.', 'Länge messen und mit dem Maßstab in Newton umrechnen.'] },
+      { art: 'modul', laden: () => import('../module/kraefte-addieren-pfeile.js'), titel: 'Kraftpfeile ziehen', text: 'Ziehe an den Pfeilspitzen. Verändere den Winkel zwischen zwei gleich langen Pfeilen und beobachte die Resultierende.' },
+      { art: 'merke', text: 'Je größer der Winkel zwischen zwei Kräften ist, desto kleiner ist die Resultierende. Sie liegt zwischen $F_1 - F_2$ und $F_1 + F_2$.' },
+    ] },
+    { titel: 'Kräfte zerlegen', teile: [
+      'Umgekehrt kannst du eine Kraft in zwei **Teilkräfte** (Komponenten) mit vorgegebenen Richtungen zerlegen. Die Kraft ist dann die Diagonale, und die Seiten des Parallelogramms sind die Teilkräfte.',
+      'Eine Lampe hängt an zwei schrägen Seilen. Die beiden Seilkräfte ergeben zusammen eine Kraft, die genauso groß wie die Gewichtskraft ist und nach oben zeigt.',
+      { art: 'modul', laden: () => import('../module/kraefte-addieren-zerlegen.js'), titel: 'Lampe an zwei Seilen', text: 'Mache den Winkel immer kleiner, sodass die Seile fast waagerecht hängen. Was passiert mit den Seilkräften?' },
+      'Bei flachen Seilen wird jede Seilkraft viel größer als die Gewichtskraft. Deshalb lässt sich eine Wäscheleine nie ganz gerade spannen, wenn etwas daran hängt.',
+    ] },
+    { titel: 'Reibung', teile: [
+      'Berührt ein Körper eine Unterlage, wirkt eine **Reibungskraft**. Sie ist parallel zur Berührfläche und wirkt dem Gleiten entgegen. Ursachen sind vor allem die Unebenheiten der Flächen und Anziehungen zwischen ihren Teilchen.',
+      { art: 'tabelle', kopf: ['Art', 'Wann', 'Größe'], zeilen: [['Haftreibung', 'Der Körper ruht, obwohl man zieht.', 'so groß wie die Zugkraft, bis zu einem Höchstwert'], ['Gleitreibung', 'Der Körper rutscht.', 'kleiner als die größte Haftreibung'], ['Rollreibung', 'Der Körper rollt.', 'meist viel kleiner als die Gleitreibung']] },
+      'Die Reibung wächst, wenn der Körper stärker auf die Unterlage gedrückt wird, und sie hängt von den Oberflächen ab. Manchmal ist sie erwünscht (Schuhsohlen, Bremsen), manchmal stört sie (Lager, Kette am Fahrrad). Schmieröl und Räder verringern sie.',
+    ] },
+  ],
+  versuche: [
+    { titel: 'Drei Kraftmesser an einem Ring', frage: 'Wie groß ist die Resultierende zweier schräger Kräfte?',
+      sicherheit: 'Lass gespannte Kraftmesser nicht plötzlich los.',
+      material: ['3 Federkraftmesser', 'kleiner Schlüsselring', 'Blatt Papier', 'Geodreieck', 'zwei Helfer'],
+      schritte: ['Hake alle drei Kraftmesser in den Ring ein und zieht in drei verschiedene Richtungen, sodass der Ring über dem Papier ruht.', 'Markiere die Ringmitte und die drei Zugrichtungen. Notiere die drei Werte.', 'Zeichne $F_1$ und $F_2$ maßstäblich und konstruiere das Parallelogramm.', 'Vergleiche $F_R$ mit dem dritten Pfeil.'],
+      beobachtung: 'Die gezeichnete Resultierende ist ungefähr so lang wie der dritte Pfeil und zeigt in die Gegenrichtung. Abweichungen von einigen Prozent sind beim Zeichnen und Ablesen normal.',
+      auswertung: ['Der Ring ruht, also ist er im Gleichgewicht. Die dritte Kraft ist gleich groß wie die Resultierende der beiden anderen und entgegengesetzt gerichtet.'] },
+    { titel: 'Haften, Gleiten, Rollen', frage: 'Wann braucht man am meisten Kraft?',
+      material: ['Holzklotz oder schweres Buch mit Schnur', 'Federkraftmesser', 'runde Stifte als Rollen'],
+      schritte: ['Ziehe langsam stärker, bis sich der Klotz gerade in Bewegung setzt. Lies den größten Wert ab.', 'Ziehe den Klotz gleichmäßig weiter und lies ab.', 'Lege den Klotz auf die Stifte und ziehe ihn wieder gleichmäßig.'],
+      beobachtung: 'Kurz vor dem Losrutschen zeigt der Kraftmesser meist mehr an als beim gleichmäßigen Ziehen. Auf den Stiften ist die Kraft deutlich am kleinsten. Die Werte schwanken etwas.',
+      auswertung: ['Die größte Haftreibung ist größer als die Gleitreibung, die Rollreibung ist am kleinsten. Beim gleichmäßigen Ziehen ist die Zugkraft so groß wie die Reibungskraft.'] },
+  ],
+  merken: [
+    { titel: 'Resultierende', text: 'Gleiche Richtung: Beträge addieren. Entgegengesetzt: Beträge subtrahieren. Schräg: Kräfteparallelogramm.' },
+    { titel: 'Zerlegung', text: 'Eine Kraft lässt sich mit dem Parallelogramm in zwei Teilkräfte mit vorgegebenen Richtungen zerlegen.' },
+    { titel: 'Gleichgewicht', text: 'Ist die Resultierende aller Kräfte an einem Körper null, bleibt er in Ruhe oder in gleichförmiger geradliniger Bewegung.' },
+    { titel: 'Reibung', text: 'Reibung wirkt dem Gleiten entgegen. Haften braucht meist mehr Kraft als Gleiten, Rollen am wenigsten.' },
+  ],
+  uebungen: [
+    { id: 'addieren', titel: 'Kräfte addieren', text: 'Resultierende bestimmen',
+      leicht: [
+        () => { const a = z.ganz(3, 30) * 10, b = z.ganz(2, 20) * 10; return { art: 'zahl', frage: `Zwei Kinder schieben einen Schrank in dieselbe Richtung, eines mit ${a} N, eines mit ${b} N. Wie groß ist die resultierende Kraft?`, wert: a + b, einheit: 'N', weg: [`$F_R = F_1 + F_2 = ${a}\\,\\text{N} + ${b}\\,\\text{N} = ${a + b}\\,\\text{N}$`] }; },
+        () => { const b = z.ganz(2, 20) * 10, a = b + z.ganz(2, 15) * 10; return { art: 'zahl', frage: `Beim Tauziehen zieht die linke Seite mit ${a} N, die rechte mit ${b} N. Wie groß ist die resultierende Kraft auf das Seil?`, wert: a - b, einheit: 'N', fallen: [{ wert: a + b, hinweis: 'Die Kräfte zeigen in entgegengesetzte Richtungen.' }], weg: [`$F_R = ${a}\\,\\text{N} - ${b}\\,\\text{N} = ${a - b}\\,\\text{N}$, nach links`] }; },
+        { frage: 'An einem Wagen ziehen 50 N nach rechts und 50 N nach links. Was gilt?', richtig: 'Die Resultierende ist 0 N.', falsch: ['Die Resultierende ist 100 N.', 'Der Wagen muss stillstehen, auch wenn er vorher rollte.'], warum: { 'Der Wagen muss stillstehen, auch wenn er vorher rollte.': 'Ohne resultierende Kraft ändert sich die Bewegung nicht. Er kann gleichförmig weiterrollen.' } },
+        { frage: 'Wohin zeigt die Resultierende zweier entgegengesetzter, verschieden großer Kräfte?', richtig: 'in Richtung der größeren Kraft', falsch: ['in Richtung der kleineren Kraft', 'senkrecht zu beiden'] },
+      ],
+      mittel: [
+        () => { const [a, b, c] = z.aus(TRIPEL), k = z.aus([1, 10]); return { art: 'zahl', frage: `An einem Punkt greifen ${a * k} N und ${b * k} N im rechten Winkel an. Bestimme die Resultierende zeichnerisch (oder, wenn du ihn kennst, mit dem Satz des Pythagoras).`, wert: c * k, einheit: 'N', tol: 0.04, fallen: [{ wert: (a + b) * k, hinweis: 'Beträge addieren darfst du nur bei gleicher Richtung.' }, { wert: Math.abs(a - b) * k, hinweis: 'Subtrahieren gilt nur bei entgegengesetzten Kräften.' }], weg: ['Kräfteparallelogramm zeichnen, hier ist es ein Rechteck.', `Die Diagonale hat im Maßstab den Betrag ${c * k} N.`] }; },
+        { frage: 'Zwei Kräfte von je 10 N greifen an einem Punkt an. Der Winkel dazwischen wird von 30° auf 150° vergrößert. Was macht die Resultierende?', richtig: 'Sie wird kleiner.', falsch: ['Sie wird größer.', 'Sie bleibt 20 N.'] },
+        { frage: 'Welche Resultierende kann aus 6 N und 8 N entstehen?', richtig: ['2 N', '10 N', '14 N'], falsch: ['1 N', '15 N'], erkl: 'Möglich ist alles zwischen $8 - 6 = 2$ N und $8 + 6 = 14$ N.' },
+        { frage: 'Zwei gleich große Kräfte bilden einen Winkel von 120°. Wie groß ist die Resultierende?', richtig: 'so groß wie eine der beiden', falsch: ['doppelt so groß', 'null'], tipp: 'Probiere es in der Simulation oder zeichne das Parallelogramm.' },
+        { art: 'reihenfolge', frage: 'Ordne die Schritte beim Kräfteparallelogramm.', folge: ['Maßstab festlegen', 'beide Kraftpfeile vom Angriffspunkt zeichnen', 'Parallelen durch die Pfeilspitzen zeichnen', 'Diagonale vom Angriffspunkt zeichnen', 'Länge messen und in Newton umrechnen'] },
+      ],
+      schwer: [
+        () => { const a = z.ganz(2, 9) * 100, b = z.ganz(2, 9) * 100, r = z.ganz(1, 5) * 50; return { art: 'zahl', frage: `Zwei Personen schieben ein Auto mit ${a} N und ${b} N nach vorn. Die Reibung wirkt mit ${r} N nach hinten. Wie groß ist die resultierende Kraft?`, wert: a + b - r, einheit: 'N', fallen: [{ wert: a + b + r, hinweis: 'Die Reibung wirkt entgegengesetzt und wird abgezogen.' }, { wert: a + b, hinweis: 'Die Reibung fehlt noch.' }], weg: [`$F_R = ${a}\\,\\text{N} + ${b}\\,\\text{N} - ${r}\\,\\text{N} = ${a + b - r}\\,\\text{N}$`] }; },
+        { art: 'offen', frage: 'Ein Bild hängt an einer Schnur über einem Nagel. Erkläre, warum eine kurze, flach gespannte Schnur eher reißt als eine lange.', muster: 'Die beiden Schnurkräfte müssen zusammen die Gewichtskraft des Bildes ausgleichen. Bei flacher Schnur bilden sie einen großen Winkel, dann muss jede einzelne sehr groß sein, damit die Diagonale so lang wie die Gewichtskraft ist.', punkte: ['Summe der Schnurkräfte gleicht die Gewichtskraft aus', 'großer Winkel bei flacher Schnur', 'deshalb große Kraft in der Schnur'] },
+        { frage: 'Eine Lampe hängt ruhig an zwei Seilen, die jeweils 30° zur Waagerechten geneigt sind. Ihre Gewichtskraft ist 20 N. Wie groß ist jede Seilkraft?', richtig: '20 N', falsch: ['10 N', '40 N', '14 N'], warum: { '10 N': 'So wäre es nur bei zwei senkrechten Seilen.' }, tipp: 'Die Seile bilden miteinander 120°.' },
+        { art: 'offen', frage: 'Ein Fallschirmspringer sinkt mit gleichbleibender Geschwindigkeit. Welche Kräfte wirken und wie groß ist die Resultierende? Begründe.', muster: 'Die Gewichtskraft wirkt nach unten, der Luftwiderstand nach oben. Weil sich die Bewegung nicht ändert, sind beide gleich groß und die Resultierende ist null.', punkte: ['Gewichtskraft nach unten', 'Luftwiderstand nach oben', 'Resultierende null wegen gleichförmiger Bewegung'] },
+        { frage: 'Ein Boot fährt quer über einen Fluss, die Motorkraft zeigt zum anderen Ufer, die Kraft der Strömung flussabwärts. Wohin zeigt die Resultierende dieser beiden?', richtig: 'schräg flussabwärts zum anderen Ufer', falsch: ['genau zum anderen Ufer', 'schräg flussaufwärts'] },
+        { frage: 'Drei Kräfte an einem Punkt sind im Gleichgewicht. Zwei davon sind 7 N und 4 N. Welche dritte Kraft ist möglich?', richtig: '5 N', falsch: ['2 N', '12 N', '0 N'], erkl: 'Die dritte muss so groß sein wie die Resultierende der beiden anderen, also zwischen 3 N und 11 N.' },
+      ] },
+    { id: 'reibung', titel: 'Gleichgewicht und Reibung', text: 'Verstehen, was Körper in Ruhe hält',
+      leicht: [
+        { art: 'zuordnen', frage: 'Welche Reibung liegt vor?', paare: [['Ein Schrank bleibt stehen, obwohl du leicht drückst.', 'Haftreibung'], ['Ein Schlitten rutscht über den Schnee.', 'Gleitreibung'], ['Ein Koffer fährt auf Rädchen.', 'Rollreibung']] },
+        { frage: 'In welche Richtung wirkt die Gleitreibung auf eine Kiste, die nach rechts rutscht?', richtig: 'nach links', falsch: ['nach rechts', 'nach unten'] },
+        { art: 'sortieren', frage: 'Ist Reibung hier erwünscht oder störend?', gruppen: { erwünscht: ['Bremsbelag am Fahrrad', 'Profil der Schuhsohle', 'Streichholz an der Reibfläche'], störend: ['Lager eines Windrads', 'Achse eines Skateboards', 'Kolben im Motor'] } },
+        { frage: 'Was verringert die Reibung?', richtig: ['Öl zwischen den Flächen', 'Rollen unter der Last'], falsch: ['Sand auf dem Eis', 'eine Gummimatte'] },
+        { frage: 'Ein Buch liegt ruhig auf dem Tisch. Welche Kraft hält der Gewichtskraft das Gleichgewicht?', richtig: 'die Kraft des Tisches auf das Buch', falsch: ['die Haftreibung', 'die Kraft des Buches auf den Tisch'], warum: { 'die Kraft des Buches auf den Tisch': 'Diese greift am Tisch an, nicht am Buch.' } },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Beim Gleichgewicht ist die resultierende Kraft {null}. Ein ruhender Körper bleibt dann in {Ruhe}.', dazu: ['maximal', 'Bewegung nach unten'] },
+      ],
+      mittel: [
+        { frage: 'Du ziehst mit 15 N an einer Kiste, sie bewegt sich nicht. Wie groß ist die Haftreibung?', richtig: '15 N', falsch: ['0 N', 'mehr als 15 N'], warum: { 'mehr als 15 N': 'Dann wäre die Resultierende nach hinten gerichtet und die Kiste würde sich rückwärts bewegen.' } },
+        { frage: 'Eine Kiste wird mit gleichbleibender Geschwindigkeit mit 40 N über den Boden gezogen. Wie groß ist die Reibungskraft?', richtig: '40 N', falsch: ['weniger als 40 N', '0 N'], warum: { 'weniger als 40 N': 'Dann gäbe es eine resultierende Kraft nach vorn und die Kiste würde schneller.' } },
+        { frage: 'Warum streut man im Winter Sand auf vereiste Wege?', richtig: 'Er vergrößert die Reibung zwischen Schuh und Boden.', falsch: ['Er verkleinert die Gewichtskraft.', 'Er macht aus Haftreibung Rollreibung.'] },
+        { frage: 'Ein Klotz wird einmal leer und einmal mit einem Stein darauf über den Tisch gezogen. Was gilt?', richtig: 'Mit Stein ist die Reibung größer.', falsch: ['Die Reibung ist gleich, weil die Fläche gleich ist.', 'Mit Stein ist die Reibung kleiner.'] },
+        { art: 'offen', frage: 'Warum könntest du ohne Reibung nicht gehen?', muster: 'Beim Gehen drückt der Fuß nach hinten gegen den Boden, und die Haftreibung wirkt vom Boden auf den Fuß nach vorn. Ohne diese Kraft rutscht der Fuß nach hinten weg.', punkte: ['Fuß drückt nach hinten', 'Haftreibung wirkt nach vorn auf den Fuß', 'ohne sie rutscht man'] },
+        { frage: 'Ein Zug fährt geradeaus mit gleichbleibender Geschwindigkeit. Wie groß ist die Resultierende aller Kräfte auf den Zug?', richtig: 'null', falsch: ['so groß wie die Zugkraft der Lok', 'so groß wie die Gewichtskraft'] },
+      ],
+      schwer: [
+        { frage: 'Ein Antiblockiersystem verhindert beim Bremsen, dass die Räder blockieren. Warum verkürzt das auf nasser Straße meist den Bremsweg?', richtig: 'Rollende Räder nutzen die Haftreibung, die größer sein kann als die Gleitreibung.', falsch: ['Rollende Räder nutzen die Rollreibung, die am größten ist.', 'Blockierte Räder haben gar keine Reibung.'] },
+        { art: 'offen', frage: 'Ein Schrank lässt sich schwer in Bewegung setzen, dann aber leichter weiterschieben. Erkläre das mit der Reibung.', muster: 'Zum Losschieben muss die Kraft größer als die größte Haftreibung sein. Danach gleitet der Schrank, und die Gleitreibung ist kleiner.', punkte: ['größte Haftreibung überwinden', 'danach Gleitreibung', 'Gleitreibung ist kleiner'] },
+        () => { const r = z.ganz(3, 12) * 10, u = z.ganz(1, 6) * 10; return { art: 'zahl', frage: `Die Gleitreibung einer Kiste ist ${r} N. Du schiebst mit ${r + u} N. Wie groß ist die resultierende Kraft auf die rutschende Kiste?`, wert: u, einheit: 'N', fallen: [{ wert: 2 * r + u, hinweis: 'Reibung und Schubkraft wirken entgegengesetzt.' }], weg: [`$F_R = ${r + u}\\,\\text{N} - ${r}\\,\\text{N} = ${u}\\,\\text{N}$, die Kiste wird schneller.`] }; },
+        { frage: 'Eine Kiste rutscht nach rechts, niemand schiebt mehr. Was gilt?', richtig: 'Nur die Reibung wirkt waagerecht, die Kiste wird langsamer.', falsch: ['Eine Schubkraft wirkt noch eine Weile in der Kiste weiter.', 'Keine Kraft wirkt, deshalb bleibt sie sofort stehen.'] },
+        { frage: 'Zwei Kräfte an einem Körper sind gleich groß und entgegengesetzt. Er kann dabei …', richtig: ['in Ruhe sein', 'sich geradlinig mit gleicher Geschwindigkeit bewegen'], falsch: ['immer schneller werden', 'eine Kurve fahren'] },
+        { art: 'offen', frage: 'Begründe, warum man eine schwere Last eher auf Rollen oder Räder stellt, als sie zu schleifen. Nenne auch einen Nachteil.', muster: 'Die Rollreibung ist viel kleiner als die Gleitreibung, man braucht weniger Kraft und es wird weniger abgenutzt. Nachteil: Die Last kann von selbst wegrollen und muss gebremst oder gesichert werden.', punkte: ['Rollreibung kleiner als Gleitreibung', 'weniger Kraft nötig', 'Nachteil: rollt leicht weg'] },
+      ] },
+  ],
+};

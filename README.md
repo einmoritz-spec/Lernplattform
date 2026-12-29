@@ -1,11 +1,12 @@
 # Lernplattform
 
-Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kleine Pfeil neben dem Logo das Fach.
+Mathe, Englisch, Physik, Biologie, Chemie und Grundschule unter einer Adresse. Oben links wechselt der kleine Pfeil neben dem Logo das Fach.
 
 | Ordner | Inhalt |
 |---|---|
 | `mathe/` | Mathe-Lernplattform Gymnasium (früher LernappMathe), Doku in `mathe/docs/`, Tests: `cd mathe && node tests/alle.js` |
 | `englisch/` | Englisch-Lernapp Klasse 5–12 (früher LernappEnglisch), Dateiliste/Suchindex neu bauen: `cd englisch && node tools/index.mjs` |
+| `physik/`, `biologie/`, `chemie/` | Physik, Biologie und Chemie am Gymnasium, gemeinsames Gerüst in `gemeinsam/nawi/`, Anleitung `gemeinsam/nawi/ANLEITUNG.md`, Test: `node gemeinsam/tools/nawi_test.js --browser` |
 | `grundschule/` | Themenportal Grundschule (früher Grundschulportal) |
 | `sudoku/` | Sudoku zum Spielen, eigenständige Seite ohne Fach-Auswahl, einzeln teilbar; Doku in `sudoku/README.md` |
 | `krimi/` | Krimi-Rätsel (Logikrätsel) zum Spielen und als Arbeitsblatt, eigenständige Seite, einzeln teilbar; Doku in `krimi/README.md` |
@@ -47,7 +48,7 @@ Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalt
 ## Dunkles Design
 
 Ein Schalter für alles: `gemeinsam/dunkel.js` setzt `gs-dunkel` am `<html>` (Speicher `gsp.dunkel`, wie in der Grundschule) und schaltet offene Seiten in anderen Tabs mit um. Der Schalter steht in Mathe und Englisch im Menü, im Krimi unter „Mehr“, in Meine Schüler in den Einstellungen. Gedruckt wird immer hell. Sudoku hat eine eigene Einstellung.
-- **Nach jeder Änderung an einem Stylesheet** von `mathe/`, `englisch/` oder `schueler/`: `node gemeinsam/tools/dunkel_bauen.js`. Das baut die `css/dunkel.css` aus den hellen Farben neu, nicht von Hand ändern. Farben: `gemeinsam/tools/dunkel/farben.js`, Handgeschriebenes je Fach: `gemeinsam/tools/dunkel/<fach>.css`. Danach für Englisch `node englisch/tools/index.mjs`.
+- **Nach jeder Änderung an einem Stylesheet** von `mathe/`, `englisch/`, `schueler/` oder `gemeinsam/nawi/`: `node gemeinsam/tools/dunkel_bauen.js`. Das baut die `css/dunkel.css` aus den hellen Farben neu, nicht von Hand ändern. Farben: `gemeinsam/tools/dunkel/farben.js`, Handgeschriebenes je Fach: `gemeinsam/tools/dunkel/<fach>.css`. Danach für Englisch `node englisch/tools/index.mjs`.
 - `krimi/dunkel.css` ist von Hand geschrieben: Ränder heißen dort `--rand`, gefüllte Knöpfe `--voll` und `--aufvoll`.
 - Zeichnungen auf Canvas: `Dunkel.stift(ctx, neuZeichnen)` übersetzt die hellen Farben.
 - **Prüfen:** `node gemeinsam/tools/dunkel_test.js` (Server auf Port 8765).
