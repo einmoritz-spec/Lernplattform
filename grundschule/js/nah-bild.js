@@ -230,7 +230,7 @@ function neu(c, grob) {
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: z.steil || (z.kipp || 0) * dir });
     if (platte?.hn) platteMalen(z, 1);
     /* Schaut der Vogel aus dem Loch, liegt der Stamm mit ausgesparter Öffnung noch einmal davor */
-    if (baum?.fernVor) { legt(baum.fernVor, 1); if (z.sitz > 0) legt(baum.nahVor, z.sitz); }
+    if (baum?.fernVor) { if (z.sitz < 1) legt(baum.fernVor, 1); if (z.sitz > 0) legt(baum.nahVor, z.sitz); }
     if (z.nachher) z.nachher({ flach, lage: tm });
     if (fern) { gras(z, 0, S.scharf[0], pr); eben(E.v.t); }
     zahl++;

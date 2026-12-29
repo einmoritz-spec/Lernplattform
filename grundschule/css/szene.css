@@ -102,6 +102,16 @@ body.sz .knoepfe>button{color:var(--hg-kt)!important}body.sz .knoepfe>button svg
 .ew-feste .ew-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .ew-feste .ew-chip{height:36px;padding:0 13px 0 9px;font-size:13.5px}
 .ew-feste[inert]{opacity:.4}
+/* Regler „Wie viele Tiere?“ */
+.ew-regler{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;max-width:560px}
+.ew-regler input{-webkit-appearance:none;appearance:none;flex:1 1 220px;min-width:0;height:36px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
+.ew-regler input::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(to right,var(--akzent) var(--p,50%),var(--linie) var(--p,50%))}
+.ew-regler input::-moz-range-track{height:4px;border-radius:4px;background:var(--linie)}
+.ew-regler input::-moz-range-progress{height:4px;border-radius:4px;background:var(--akzent)}
+.ew-regler input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:var(--akzent);border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.ew-regler input::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--akzent);border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.ew-regler input:focus{outline:0}.ew-regler input:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px color-mix(in srgb,var(--akzent) 28%,transparent)}
+.ew-regler b{font-size:17px;min-width:1ch;font-variant-numeric:tabular-nums}.ew-regler small{flex:1 0 100%;color:var(--grau);font-size:13px}
 .ew-knopf[role=switch].an .m-schalter{background:var(--akzent)}
 .ew-knopf[role=switch].an .m-schalter i{transform:translateX(15px)}
 .ew-hin{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;font-size:14px;color:var(--grau)}
