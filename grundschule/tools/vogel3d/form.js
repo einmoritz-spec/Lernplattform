@@ -71,7 +71,7 @@ function backe(id, kleid) {
     Z.ohr = Math.exp(-Math.pow(Math.hypot((dx + .52) / .56, (dy + .27) / .33), 4)); Z.wange = Math.exp(-Math.pow(Math.hypot((dx - .08) / .55, (dy + .42) / .30), 4));
     Z.augenstrich = Math.exp(-Math.pow((dy + .02 + .06 * auf(0, -1.2, dx)) / .10, 2)) * auf(-1.05, -.55, dx) * auf(.05, -.10, dx); Z.zuegel = Math.exp(-Math.pow((dy + .03 - .02 * dx) / .14, 4)) * auf(.05, .15, dx) * auf(1.1, .95, dx);
     { const t = (dx - .62) / -.75, b = dy - mi(-.24, -.80, t); Z.bart = Math.exp(-Math.pow(b / .085, 4)) * auf(-.15, .05, t) * auf(1.15, .9, t); }
-    Z.kinn = auf(-.20, -.32, dy) * auf(.45, .65, dx) * auf(.42, .3, z); Z.ring = auf(.31, .23, Math.hypot(dx, dy, z - AUGE0[2] - .06));
+    Z.kinn = auf(4.55, 4.85, y) * auf(-.20, -.32, dy) * auf(.45, .65, dx) * auf(.42, .3, z); Z.ring = auf(.31, .23, Math.hypot(dx, dy, z - AUGE0[2] - .06));
     if (bein) Z.hose = 1; return { Z, x, y, z, dx, dy, unten, oben };
   }
   const FOLGE = ["ruecken", "schulter", "buerzel", "oberschwanz", "bauch", "brust", "flanke", "steiss", "hose", "halsseite", "kopf", "kehle", "wange", "ohr", "nacken", "scheitel", "stirn", "zuegel", "augenstrich", "ueberauge", "bart", "kinn", "ring"];
