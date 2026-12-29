@@ -40,31 +40,37 @@ function eule(alt, H, o = {}) {
     ...(o.schwinge ? { schwinge(g, i, n, seite) { return o.schwinge.call(this, g, i, n, seite, alt.schwinge.call(this, g, i, n, seite)); } } : {}),
   };
 }
-/* Greife: Augen klein, tief und vom Kopfgefieder halb verdeckt. Auge größer und vor, Überaugenwulst mit dunkler Kante (strenger Blick), Federn am Auge kurz und anliegend.
-   o: ton (farbtreue, kleiner = dunkle Farben heller), gross, vor, iris, oben, wulst (false: die Art hat schon einen), brauen (Farbe), wesen, deck (Streuung der Deckfedern) */
+/* Greife. Form: Kopf von vorn klar abgesetzt (schmalerer Hals, breite Schultern), im Profil läuft der Nacken gerade in den Rücken, die Kehle ist leicht eingezogen. Zügel eingedrückt, dadurch schauen die Augen etwas nach vorn. Stirnfedern kurz, sonst steht dort ein Büschel.
+   o: ton (farbtreue, kleiner = dunkle Farben heller), gross, vor, iris, lid, neig, wulst (Stärke, 0 bis 1), hals (Breite des Halses), kehle (wie weit eingezogen), schultern, kopf (Größe), brust, haltung (Grad mehr aufrecht um die Hüfte)
+   o.kopfkleid/unten/oben(p, H): Kleid je Teil, sonst das der Werkstatt. o.decken: { farben: [a, b], saum, breit, muster } für GD, MD, KD, SF. o.schwinge wie in der Werkstatt mit altem Wert als letztem */
 function greif(alt, H, o = {}) {
-  const E = alt.auge, K = alt.kette[alt.kette.length - 1], kr = K[2], R = E.r * (o.gross ?? 1.18);
-  const wulst = o.wulst === false ? [] : [[K[0] + E.ort[0] * kr, K[1] + (E.ort[1] + R * 1.15) * kr, kr * .38, kr * R * 1.8, kr * R * .62, kr * .28, kr * .3]];
+  const { M, linie, weich } = H, E = alt.auge, n = alt.kette.length - 1, h = o.hals ?? .84, ke = o.kehle ?? .06, sb = o.schultern ?? 1.08, kg = o.kopf ?? 1;
+  const kette = alt.kette.map((k, i) => { let [x, y, r, z = 1] = k; if (i === n) { z = Math.max(z, .98); r *= kg; } if (i === n - 1) { x -= r * ke; r *= 1 - ke; z = h; } if (i === n - 2) { z *= mitteln(sb, 1, .3); } if (i === n - 3) z *= sb; if (i === n - 4) z *= mitteln(sb, 1, .4); return [x, y, r, z]; });
+  const K = kette[n], kr = K[2], kr0 = alt.kette[n][2], R = E.r * (o.gross ?? 1.1), w = o.wulst ?? .6, ex = E.ort[0] + .05, ey = E.ort[1];
+  const plus = [...(alt.plus || []).slice(0, 1).map(p => [K[0] + (p[0] - alt.kette[n][0]) * kg * .94, K[1] + (p[1] - alt.kette[n][1]) * kg, p[2] * kg, p[3] * kg, p[4] * kg, p[5] * kg * 1.08, p[6] * kg]),
+    ...(w ? [[K[0] + ex * kr, K[1] + (ey + R * 1.12) * kr, kr * .50, kr * .52, kr * R * (.4 + .35 * w), kr * .32, kr * .4]] : []),
+    [K[0] + kr * 1.18, K[1] + ey * kr - kr * .12, kr * 1.0, kr * .52, kr * .34, kr * .40, kr * .45, true], ...(o.plus || [])];
   return {
-    auge: { ...E, r: R, ...(o.iris ? { farbe: o.iris } : {}), lid: { farbe: "#3a2a20", ...E.lid, oben: o.oben ?? .52, neig: -.26 }, ...o.auge },
-    plus: [...(alt.plus || []), ...wulst],
-    d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .16 }, federn: 5900, wesen: { vform: .12, ...o.wesen } },
+    kette, plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
+    d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14 }, federn: 6800, ...o.d3, wesen: { vform: .12, ...o.wesen } },
+    ...(o.schnabel ? { schnabel: { ...alt.schnabel, ...o.schnabel } } : {}), ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), ...(o.offen ? { offen: { ...alt.offen, ...o.offen } } : {}), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
     farbe(p) {
-      let c = alt.farbe.call(this, p); c = c && c.c ? c : { c };
+      const amKopf = p.s > .76 && p.ky > -1.05, unten = p.v < (o.grenze ?? .28) - .50 * weich(.40, .62, p.s), teil = amKopf ? o.kopfkleid : unten ? o.unten : o.oben; let c = teil && teil.call(this, p, H) || alt.farbe.call(this, p); c = c && c.c ? c : { c };
       if (p.s > .76 && p.kx > -.2) {
-        const e = Math.hypot(p.kx - E.ort[0], p.ky - E.ort[1]);
-        c = e < R + .24 ? { ...c, l: (c.l || 1) * .5, heb: 0 } : { ...c, l: (c.l || 1) * .85, heb: .03 };
-        if (o.braue !== false) { const b = H.linie([[E.ort[0] + R * 1.7, E.ort[1] + R * .9], [E.ort[0], E.ort[1] + R * 1.3], [E.ort[0] - R * 2.2, E.ort[1] + R * .85]], p.kx, p.ky, .085, .5); if (b > .5) return { c: o.braue || "#38261a", b: .25, l: .7, heb: .02 }; }
+        const e = Math.hypot(p.kx - ex, p.ky - ey), stirn = klemm((p.kx - .62) / .35);
+        c = { ...c, l: (c.l || 1) * (e < R + .24 ? .5 : .85) * (1 - .5 * stirn), heb: 0 };
+        if (o.braue && linie([[ex + R * 1.7, ey + R * .9], [ex, ey + R * 1.3], [ex - R * 2.2, ey + R * .85]], p.kx, p.ky, .085, .5) > .5) return { c: o.braue, b: .25, l: .6, heb: 0 };
       }
-      return o.farbe ? o.farbe.call(this, p, c, H) : c;
+      return c;
     },
-    /* helle Deckenfelder nicht als glatte Fläche: jede Feder etwas anders, mit Saum */
     schwinge(g, i, n, seite) {
-      const f = alt.schwinge.call(this, g, i, n, seite), r = o.schwinge ? o.schwinge.call(this, g, i, n, seite, f, H) : f;
-      if (seite === "u" || !/^(GD|MD|KD|SF)$/.test(g)) return r;
-      const x = r && r.c ? r : { c: r }; if (typeof x.c !== "string") return x;
-      const d = ((i * 7 + g.charCodeAt(0)) % 5) / 5; return { ...x, c: H.M(x.c, "#2a1d15", d * (o.deck ?? .22)) };
+      const f = alt.schwinge.call(this, g, i, n, seite), D = o.decken;
+      if (o.schwinge) { const r = o.schwinge.call(this, g, i, n, seite, f, H); if (r !== undefined && r !== f) return r; }
+      if (seite === "u" || !D || !/^(GD|MD|KD|SF|TF)$/.test(g)) return f;
+      const z = (i * 7 + g.charCodeAt(0)) % 5 / 5, hell = g === "GD" || g === "TF" ? .12 : 0;
+      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [D.saum, D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
     },
   };
 }
+const mitteln = (a, b, t) => a + (b - a) * t;
 module.exports = { eule, greif, klemm };

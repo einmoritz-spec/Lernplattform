@@ -1,4 +1,8 @@
 "use strict";
-const { greif } = require("./_greife-eulen.js");
-/* Leuchtend rostrot statt dunkelbraun. Segelt fast ohne Schlag, Flügel flach, Schwanz steuert */
-module.exports = (alt, kleid, H) => greif(alt, H, { ton: .12, iris: "#e0c46a", oben: .56, braue: false, wesen: { vform: .06, gewichte: { kopfwippen: 0 } }, farbe(p, c, H) { return p.s <= .72 && p.v <= .3 ? { ...c, c: typeof c.c === "string" ? H.M(c.c, "#c96c30", .55) : c.c } : c; }, schwinge(g, i, n, s, f, H) { const x = f.c ? f : { c: f }; return /^(ST|SF|KD|MD)$/.test(g) && typeof x.c === "string" ? { ...x, c: H.M(x.c, "#bd6230", .5) } : f; } });
+const { greif, klemm } = require("./_greife-eulen.js");
+/* Rotmilan: schlank, hellgrauer Kopf fein gestrichelt, leuchtend rostroter Körper und Gabelschwanz, helles Deckenfeld. Segelt fast ohne Schlag, Schwanz steuert */
+module.exports = (alt, kleid, H) => { const { M } = H; return greif(alt, H, { ton: .25, gross: 1.04, hals: .86, iris: "#e6cf86", ring: "#463c29", pupille: .42, wulst: .5, wesen: { vform: .06, gewichte: { kopfwippen: 0, schreiten: .2, picken: 0 } },
+  kopfkleid(p) { return { c: M("#d8d2c6", "#bdb5a6", p.w), muster: p.w > .35 ? ["#6b6055", 1, .10] : null, b: .32, l: 1.05 }; },
+  unten(p) { return p.s > .64 ? { c: M("#b6916c", "#cfa47a", p.w), muster: ["#684b35", 1, .16], b: .34 } : { c: M("#af7349", "#c2895c", p.w), muster: p.w > .3 ? ["#5a3b29", 1, .12] : null, b: .36 }; },
+  oben(p) { return p.s < .22 ? { c: "#b67c52", muster: ["#744b34", 1, .14] } : { c: M("#684f3e", "#886449", p.w), saum: ["#c59b6d", .22] }; },
+  schwinge(g, i, n, s, f) { if (s === "u") return; const z = (i * 7 % 5) / 5; if (g === "ST") return { c: M("#b67a52", "#a46a46", z), saum: ["#ce976c", .10] }; if (g === "MD" || g === "KD") return { c: M("#b08058", "#c99a6c", z), muster: ["#564130", 1, .20], saum: ["#e0b88c", .2] }; if (g === "SF") return { c: M("#684f3e", "#836248", z), saum: ["#c59b6d", .22] }; if (g === "GD" || g === "TF") return { c: M("#5e4334", "#70503c", z), saum: ["#b98a62", .16] }; } }); };
