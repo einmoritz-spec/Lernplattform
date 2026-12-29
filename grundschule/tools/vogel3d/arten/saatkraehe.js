@@ -7,7 +7,7 @@ module.exports = {
   schnabel: { l: 2.05, h: 2.2, b: 1.45, kegel: .2, bogen: .06, haken: 0, oben: [102, 97, 98], unten: [118, 110, 106], spitze: [46, 44, 50], spitzeab: .62 },
   kahl: { r: .43, c: [172, 160, 152] },
   farben: { ...R.farben, kopf: [38, 38, 48], scheitel: [40, 39, 55], nacken: [42, 40, 54], halsseite: [40, 39, 50], brust: [40, 39, 50], hose: [42, 40, 46] },
-  muster: { brust: R.muster.brust, hose: { art: "strich", farbe: [44, 42, 52], staerke: .9, abstand: .11, gross: 1.7 }, bauch: { art: "strich", farbe: [48, 46, 58], staerke: .4, abstand: .24, gross: 1.6 } },
+  muster: { brust: R.muster.brust, hose: { art: "strich", farbe: [44, 42, 52], staerke: .9, abstand: .11, gross: 1.15 }, bauch: { art: "strich", farbe: [48, 46, 58], staerke: .4, abstand: .24, gross: 1.1 } },
   schwinge: Object.fromEntries(Object.entries(R.schwinge).map(([k, v]) => [k, k === "unter" ? v : violett(v)])),
   schiller: { ueberall: .09, a: [80, 62, 138], b: [110, 60, 132] },
   extra(o) { /* die kahle Stelle reicht über Zügel und Kinn, mit unscharfem Federrand */
