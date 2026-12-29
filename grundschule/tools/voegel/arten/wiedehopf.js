@@ -1,6 +1,4 @@
 /* Wiedehopf. 28 cm, Spannweite 46 cm. Rötlich-sandfarben, langer gebogener Schnabel, schwarzweiß gebänderte breite runde Flügel, Federhaube mit schwarzen Spitzen (haube 0 = angelegt, 1 = aufgestellt; x0) */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("wiedehopf", {
   name: "Wiedehopf", latein: "Upupa epops", laenge: 28, groesse: 50, nah: 8, steil: true, schau: 1.2,
   kette: [[-5.4, 3.6, 1.05, 1], [-4, 4.3, 2.0, 1], [-1.4, 5.4, 2.6, 1.02], [1.4, 6.8, 2.55, 1.02], [3.6, 8.7, 1.85, 1], [4.8, 10.4, 1.4, .98], [5.6, 11.5, 1.32, .95]],
