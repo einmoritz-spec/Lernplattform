@@ -4,7 +4,7 @@ const strich = (farbe, staerke, abstand, gross) => ({ art: "strich", farbe, stae
 module.exports = {
   id: "ohrenlerche", name: "Ohrenlerche", laenge_cm: 17,
   gestalt: { ruecken: .3, kehle: .7, rumpf: [1.16, .86, .88], haltung: 11, kopf: .76, hals: [.42, .5], nacken: 0, scheitel: 0, stirn: .04, haube: .14, haubeauf: .45, bein: .95, beindicke: .9, kralle: 2 },
-  schwanz: { l: 1.5, b: 1.05, winkel: -52, kerbe: .12 }, fluegel: { l: 1.34, spitz: .15, hoch: .42, fall: -.1, g: 1.42 },
+  schwanz: { l: 1.5, b: 1.05, winkel: -52, kerbe: .12 }, fluegel: { l: 1.34, spitz: .15, hoch: .42, fall: -.1, g: 1.42, breit: .84 },
   schnabel: { l: .76, h: 1.15, b: 1, kegel: .34, bogen: .1, oben: [70, 70, 78], unten: [140, 140, 148] },
   auge: { r: .92, iris: [40, 26, 20], ring: [52, 42, 34] }, beinfarbe: [44, 40, 42], krallen: [30, 28, 30],
   farben: { ruecken: [156, 120, 98], schulter: [160, 122, 100], buerzel: [170, 126, 104], oberschwanz: [158, 116, 96], brust: [212, 204, 190], bauch: W, flanke: [188, 152, 128], steiss: W, halsseite: [176, 144, 122], nacken: [170, 130, 112], kopf: [162, 126, 104], scheitel: [142, 116, 92], kehle: GE, kinn: GE },
