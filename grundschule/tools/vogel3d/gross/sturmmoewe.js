@@ -1,2 +1,2 @@
-/* Schlanke Flügelspitzen über dem Schwanz, größeres Auge, Verhalten: siehe _moewen-schreitvoegel.js */
-module.exports = require("./_moewen-schreitvoegel.js").moewe;
+/* Zierlich, runder Kopf, dunkles Auge, mittelgrauer Mantel */
+module.exports = require("./_moewen-schreitvoegel.js").grossmoewe(["#929ca4", "#9ea7ae"], { hals: .95, auge: 1.2 });
