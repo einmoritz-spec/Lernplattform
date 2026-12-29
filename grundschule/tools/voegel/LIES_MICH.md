@@ -43,7 +43,7 @@ Maße in cm. Vogel schaut nach +x (rechts), oben +y, zum Betrachter +z. Stehende
 - In jeder Haltung möglich: `plustern` (0 glatt, 1 aufgeplustert), `wind` und `windzeit`, `lid` (0 offen, 1 zu), `schnabel`, `ast: { achse: [x, y, z], r, vor }` (Zehen greifen um einen Ast, `r` in cm). `auge.federring` zeichnet einen Ring aus Federchen.
 - Aufplustern und Schütteln auf der Startseite: `p1 … p3` aus `s0`, bei Schwimmenden `w11 … w13` aus `w0`. `plustere()` in `js/szene-voegel.js` spielt sie ab, Anfang und Ende sind immer das Ruhebild. Bei Kälte (`KALT`) öfter.
 - Aus der Nähe rechnet `js/nah-bild.js` dieselben Bewegungen im Vertex-Shader, `regung()` in `js/nah.js` sagt wann. Wer `VS` oder `FS` in `motor.js` ändert, muss das Heranzoomen mitprüfen, `nah-bild.js` setzt eigenen Code hinein.
-- `FS_TIER` ist der frühere Shader und gilt für die Säugetiere (`new Buehne(px, FS_TIER)`).
+- Säugetiere haben ihren eigenen Shader `FS_FELL` in `tools/tiere/motor.js` (`new Buehne(px, FS_FELL)`).
 
 ## Zwischenbilder
 Zwischen zwei Haltungen überblendet die App nicht, sie zeigt echte Bilder aus dem Modell: `zwischen.js` biegt eine Haltung in die andere (Hals über Winkel und Längen, Flügel über `halbOffen` in `motor.js`), `bilder.js` legt sie als `ziel~1 … ziel~n` an. `WEGE` nennt für alle Arten Ausgangsbild und Anzahl, `EIGENE` für die Sonderbilder einzelner Arten. Eine Haltung in der Mitte des Wegs gibt `ueber` am Bild an (Kormoran `x0`). Dazu `f0h … f7h` (halbe Flügelschläge ab 42 cm), `a1 … a3` (Flügel anlegen nach der Landung), `s9` (Ansicht von vorn zum Umdrehen).

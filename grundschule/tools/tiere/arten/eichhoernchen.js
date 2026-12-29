@@ -116,7 +116,7 @@
     schwanz: { p: [[-7.8, 6.4, 1.4], [-11.2, 5.4, 1.9], [-15, 5, 2.3], [-18.9, 5.5, 2.4], [-22.4, 6.9, 2.1], [-25, 8.6, .8]] },
     plus: [["kopf", 9.6, 10, 1.25, 1.6, 1.3, 1, .7], ["hl0", -3.8, 5, 1.9, 2.5, 3, 1.4, 1.2], ["vl1", 2.6, 4, 1.7, .9, 1.4, .7, .5]],
     haar: { laenge: .9, dichte: 1.25, teile: { kopf: .6, vorn: .6, hinten: .7, hals: 1, schwanz: 1.5 } }, streu: .18,
-    auge: { ort: [9.85, 11.6], r: .57, vor: -.16, farbe: "#140c08", ring: "#1c100a", pupille: .72, hoch: .9, schraeg: 8 },
+    auge: { ort: [9.85, 11.6], r: .6, farbe: "#140c08", ring: "#1c100a", pupille: .72, hoch: .9, schraeg: 8 },
     nase: { ort: [13.45, 9.98], r: [.32, .36, .45], winkel: -15, farbe: "#4a2c22", glanz: .5 },
     haltungen, wege: WEGE, gang: gaenge, portraet: { haltung: "sitzen", gier: 0 }, bilder: flug,
   };

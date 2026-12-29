@@ -9,60 +9,48 @@
   const farbeFuchs = (K) => (p) => {
     const { z, teil, u, v, kx, ky, kz, w, r, r2 } = p, d = r * .5 + w * .5;
     if (teil === "kopf" || teil === "kiefer") {
-      let c = M(K.kopf, K.kopf2, d);
-      /* Stirn und Nasenrücken rostrot, zum Scheitel hin etwas heller */
-      c = M(c, K.stirn, weich(.2, 1, ky) * .35 * r2);
-      /* weiße Oberlippe, Wangen und Kehle: unterhalb der Linie von der Nasenspitze unter dem Auge zum Halsansatz */
-      const lippe = kx > 2.45 ? -.78 - (kx - 2.45) * .12 : kx > 1.2 ? -.55 - (kx - 1.2) * .18 : -.3 - kx * .2;
-      const weiss = weich(lippe + .22, lippe - .18, ky + (r2 - .5) * .3);
-      c = M(c, K.weiss, weiss * (kx > -.3 ? 1 : .5));
-      /* dunkler Tränenstreif vom Auge zur Schnauze */
-      if (kx > 1.2 && kx < 2.7) c = M(c, "#4a2a18", linie([[1.45, .1], [2.0, -.42], [2.6, -.72]], kx, ky, .2) * .55);
-      c = M(c, "#5c3820", oval(1.35, .22, .42, .3, kx, ky, .6) * .35);
-      if (kx > 3.0 && ky > -.95) c = M(c, "#5a3a28", weich(3.0, 3.4, kx) * .4);
-      return { c, l: kx > 1.6 ? .5 : weiss > .5 ? 1 : .8, wirr: .35 };
+      let c = M(K.kopf, K.kopf2, d * .8);
+      c = M(c, K.stirn, weich(.25, .9, ky) * .55 * (.5 + r2 * .5));                                  // Stirn heller, leicht grau überhaucht
+      c = M(c, K.wange, oval(.9, .2, .8, .5, kx, ky, .8) * .55);                                    // goldene Wange hinter dem Auge
+      /* Weiß: Oberlippe, Wange unter dem Auge, Kinn, Kehle. Die Grenze läuft vom Nasenspiegel unter dem Auge zum Backenbart */
+      const jung = K.h < 30 ? .16 : 0, grenze = kx > 3.3 ? -.36 : kx > 1.9 ? misch(-.30, -.36, (kx - 1.9) / 1.4) : misch(-.14, -.30, klemm(kx / 1.9));
+      const weiss = weich(grenze + .13, grenze - .13, ky + jung + (r2 - .5) * .16);
+      /* dunkler Keil vom inneren Augenwinkel zur Schnauze */
+      c = M(c, K.keil, linie([[2.15, .16], [2.7, -.06], [3.25, -.22]], kx, ky, .13, .8) * .6);
+      c = M(c, K.keil, oval(1.85, .30, .40, .26, kx, ky, .8) * .16);
+      const hinten = K.h < 30 ? 1 : weich(-.55, .1, kx + (r2 - .5) * .3 + weich(-.4, -.9, ky) * .9); c = M(c, K.weiss, weiss * hinten);
+      return { c, l: kx > 1.9 ? .42 : kx > 1.2 ? .6 : weiss > .5 ? 2.3 : misch(1.35, .75, weich(0, 1.2, kx)), wirr: .3, spitze: kx < 1.2 && weiss < .4 ? K.hell : null, anteil: .22, heb: kx < 1 ? .3 : .12 };
     }
     if (teil === "schwanz") {
-      let c = M(K.lunte, K.lunte2, weich(.3, .8, r * .6 + w * .4));
-      c = M(c, K.bauch, weich(.1, -.6, v) * weich(.7, .3, u) * .5);
-      const spitze = weich(.79, .85, u + (w - .5) * .07);
-      if (spitze > .5) return { c: M(K.weiss, "#cfc6b8", w * .5), l: 1, heb: .2 };
-      const dunkel = weich(.55, .72, u) * weich(.82, .74, u) * .45 + weich(.0, -.8, v) * weich(.35, .65, u) * .3;
-      c = M(c, "#35231a", dunkel);
-      return { c, spitze: w > .62 ? "#2e1f17" : w < .2 ? K.hell : null, l: 1, b: .15, heb: .24, wirr: .5 };
+      let c = M(K.lunte, K.lunte2, weich(.25, .85, r * .7 + w * .3) * .7);
+      c = M(c, K.bauch, weich(.0, -.7, v) * weich(.7, .2, u) * .55);
+      const spitze = weich(.72, .78, u + (w - .5) * .08);
+      if (spitze > .5) return { c: M(K.weiss, "#d8d0c4", w * .5), l: 1, heb: .2 };
+      c = M(c, "#4a3426", weich(.55, .78, u) * .55 + weich(.35, .9, v) * weich(.1, .3, u) * .3);
+      return { c, spitze: "#2b1e17", anteil: misch(.25, .6, weich(.1, .6, u)) * weich(.74, .66, u), l: 1, b: .16, heb: .22, wirr: .45 };
     }
     if (teil === "vorn" || teil === "hinten") {
       const vorn = teil === "vorn";
-      let c = M(K.seite, K.ruecken, d * .6);
-      if (vorn) {
-        c = M(c, K.lauf, weich(.3, .52, u));
-        c = M(c, K.schwarz, weich(.44, .62, u + (r2 - .5) * .14));
-      } else {
-        c = M(c, K.lauf, weich(.4, .65, u));
-        c = M(c, K.schwarz, weich(.72, .9, u + (r2 - .5) * .14));
-        if (z < 4 && u < .65) c = M(c, K.bauch, .75);
-      }
-      return { c, l: u > .35 ? .55 : .95, b: u > .35 ? .28 : .2 };
+      let c = M(K.seite, K.ruecken, d * .5); const y = p.y / K.h;                                    // y 1 = Schulterhöhe
+      if (vorn) { c = M(c, K.lauf, weich(.60, .42, y) * .8); c = M(c, K.schwarz, weich(.44, .28, y + (r2 - .5) * .10 + (p.n[0] < -.2 ? .06 : 0)) * .95); if (z < 2.4 * K.h / 40 && y > .3) c = M(c, K.bauch, .5); }
+      else { c = M(c, K.grau, weich(.45, .85, y) * (.18 + .32 * r)); c = M(c, K.lauf, weich(.50, .30, y) * .9); c = M(c, K.schwarz, weich(.20, .07, y + (r2 - .5) * .08) * .9); if (z < 3.4 * K.h / 40 && y > .26) c = M(c, K.bauch, .8); }
+      return { c, l: misch(.42, .95, weich(.38, .62, y)), b: .22, wirr: .3 };
     }
-    let c = M(K.ruecken, K.seite, weich(.85, .05, v) + (d - .5) * .5);
-    /* grau überhauchte Hüfte und Kruppe */
-    if (teil === "rumpf") c = M(c, K.grau, weich(.42, .12, u) * weich(.85, .2, v) * weich(-.6, -.1, v) * (.25 + .5 * r));
-    c = M(c, K.bauch, weich(-.45, -.85, v + (r2 - .5) * .25));
-    if (teil === "hals") {
-      const k = weich(.14, -.26, v + (r - .5) * .35);
-      c = M(c, K.weiss, k);
-      return { c, l: k > .5 ? 1.15 : 1, spitze: k < .5 && w > .7 ? K.hell : null };
-    }
-    if (u > .8) c = M(c, K.weiss, weich(.8, .9, u) * weich(.05, -.5, v + (r - .5) * .3));
-    return { c, spitze: w > .9 ? K.hell : w < .14 ? "#5a2e16" : null, b: .17 };
+    let c = M(K.ruecken, K.seite, weich(.85, -.1, v) * .85 + (d - .5) * .35);
+    /* Hüfte und Kruppe grau überhaucht: helle und dunkle Haarspitzen */
+    const grau = teil === "rumpf" ? weich(.75, .1, u) * weich(-.6, .3, v) : 0; c = M(c, K.grau, grau * (.18 + .32 * r));
+    c = M(c, K.bauch, weich(-.40, -.85, v + (r2 - .5) * .2));
+    if (teil === "hals") { const vor = p.n[0] * .78 - p.n[1] * .62 + (r - .5) * .2, k = weich(.34, .66, vor); c = M(c, K.weiss, k); return { c, l: 1.15, b: .15, heb: .2, wirr: .35, spitze: k < .4 ? K.hell : null, anteil: .25 }; }
+    c = M(c, K.weiss, weich(.62, .82, u) * weich(.34, .66, p.n[0] * .78 - p.n[1] * .62 + (r - .5) * .2));
+    return { c, spitze: grau > .15 ? "#cfc0a9" : K.hell, anteil: .16 + .16 * grau, b: .15, wirr: .35, heb: .16 };
   };
-  const SOMMER = { kopf: "#a35c2c", kopf2: "#924d24", stirn: "#b5804a", ruecken: "#89461f", seite: "#a86631", grau: "#9d8b72", bauch: "#c4b7a2", weiss: "#e6e1d7", hell: "#b98a58", lunte: "#91501f", lunte2: "#6e3d20", lauf: "#7e3f1c", schwarz: "#221915" };
-  const WINTER = { ...SOMMER, kopf: "#a96229", ruecken: "#944a1e", seite: "#b36d30", grau: "#a89880", weiss: "#efebe3", hell: "#c99c66", lunte: "#985220" };
-  const JUNG = { kopf: "#8a6a50", kopf2: "#745744", stirn: "#a06c40", ruecken: "#5f4c40", seite: "#79644f", grau: "#7d7064", bauch: "#a99a86", weiss: "#d8d0c2", hell: "#958069", lunte: "#6a5444", lunte2: "#4f3e33", lauf: "#54402f", schwarz: "#2a211c" };
+  const SOMMER = { h: 40, kopf: "#c0713a", kopf2: "#a95c2b", stirn: "#c08a58", wange: "#cf8a4c", keil: "#5a3320", ruecken: "#9a4b20", seite: "#b9703a", grau: "#a3917c", bauch: "#cdc2b0", weiss: "#f1ede6", hell: "#cf9a62", lunte: "#ad6a38", lunte2: "#85532f", lauf: "#8f4a22", schwarz: "#241a16" };
+  const WINTER = { ...SOMMER, kopf: "#c9783a", ruecken: "#b45b22", seite: "#cd8743", grau: "#b0a08c", weiss: "#f6f3ee", hell: "#dcaa70", lunte: "#b8733b" };
+  const JUNG = { h: 19, kopf: "#9a7a5c", kopf2: "#84664e", stirn: "#ad8052", wange: "#b08a62", keil: "#4c382c", ruecken: "#6c594b", seite: "#8a735b", grau: "#8b7e72", bauch: "#b3a592", weiss: "#e2dbcf", hell: "#ad977a", lunte: "#7a6250", lunte2: "#5b493c", lauf: "#5e4836", schwarz: "#2c2320" };
 
-  const ohr = (ort, l, b, hinten, farbe) => ({ ort, laenge: l, breite: b, winkel: 8, aus: 24, dreh: 42, bauch: .62, rund: 1.05, tief: .5, haare: 260, haar: l * .14,
+  const ohr = (ort, l, b, hinten, farbe) => ({ ort, laenge: l, breite: b, winkel: 8, aus: 24, dreh: 42, bauch: .62, rund: 1.05, tief: .5, haare: 260, haar: l * .10,
     farbe: (t, x, inn, w) => inn
-      ? M(M("#f0ddba", "#b9925f", w * .6), farbe, weich(.8, 1, x) * .8 + weich(.8, 1, t) * .5)
+      ? M(M(M("#f3e6cd", "#cdb08a", w * .6), "#7d6350", weich(.75, .1, x) * weich(.05, .35, t) * weich(.98, .6, t) * .75), farbe, weich(.8, 1, x) * .8 + weich(.8, 1, t) * .5)
       : t > .93 || x > .9 && t > .5 ? "#2a1c14" : M(M(farbe, "#7a3c1a", w), hinten, weich(.22, .5, t)) });
 
   /* Haltungen; s = Größe gegen den erwachsenen Fuchs (verschiebt y und die Füße mit) */
@@ -73,7 +61,7 @@
       ruhe: { vr: F_(-3.5), hr: F_(5), hl: F_(-1.5), schwanz: [0, 4, 4, 4] },
       gucken: { gier: -68, hals: [3, 3], ohr: [-4, 2], schwanz: [0, 4, 4, 4] },
       lauschen: { y: -1.5 * s, nick: -4, hals: [-20, -10], kopf: -8, schief: 14, gier: -8, ohr: [-24, -6], schwanz: [4, 6, 4, 2], vl: F_(1), vr: F_(-3), hr: F_(4), hl: F_(-2) },
-      sitzen: { y: -21.8 * s, nick: 52, lende: 2, brust: -5, hals: [-20, -18], kopf: -12, vl: F_(-10), vr: F_(-12.5), hl: sitzH, hr: { frei: [62, -26, 70, 27] }, schwanz: [-72, -24, -6, -2], schwanzGier: 14 },
+      sitzen: { y: (s < 1 ? -21.6 : -22.1) * s, nick: s < 1 ? 49 : 55, lende: 2, brust: -5, hals: [-20, -20], kopf: -15, vl: F_(-6), vr: F_(-9), hl: sitzH, hr: { frei: [62, -26, 70, 27] }, schwanz: [-72, -24, -6, -2], schwanzGier: 14 },
       schnueffeln: { y: -2 * s, nick: -7, brust: -7, hals: [-50, -20], kopf: 30, ohr: [10, 2], vl: F_(5), vr: F_(-4), hr: F_(5), hl: F_(-2), schwanz: [8, 6, 2, 0] },
       liegen: { y: -21 * s, nick: 1, hals: [8, 4], kopf: -6, gier: -18, vl: { frei: [-26, 82, 68, 31] }, vr: { frei: [-32, 88, 68, 31] }, hl: { frei: [58, -34, 70, 27] }, hr: { frei: [52, -30, 70, 27] }, schwanz: [-40, -2, 8, 12], schwanzGier: 40 },
       /* Mäusesprung */
@@ -90,29 +78,34 @@
     galopp: { schritt: 56 * s, hub: 14 * s, biegen: 13, basis: { schwanz: [-24, -6, -2, 0], ohr: [14, 6], hals: [-8, -4], kopf: 6 } },
   });
 
+  /* Der Kopf sitzt auf einem eigenen Maß, so lässt er sich als Ganzes verschieben */
+  const ko = (x, y, ...r) => [x - 3, y + 2.6, ...r];
   const FUCHS = {
     name: "Rotfuchs", latein: "Vulpes vulpes", laenge: 70, hoehe: 40, weich: 2.8, kopfWeich: 1.3, kopfMass: 4.6,
-    gelenke: { becken: [-13, 32], lende: [-4, 32], brust: [5, 31.5], hals: [[13, 33], [19, 39]], kopf: [24.5, 44], kiefer: [28, 42] },
-    rumpf: [[-18.5, 32.5, 4, .85], [-13, 31.3, 7.8, .76], [-4, 30.8, 7.7, .74], [5, 30.4, 8.6, .72], [12, 30, 9, .68], [17, 30.5, 6.4, .68]],
-    hals: [[12, 31.5, 8, .68], [18.5, 37, 6.2, .76], [22.5, 42, 5, .84], [25.5, 45, 4.2, .9]],
-    kopf: [[25.5, 45, 4.4, .96], [29, 45.8, 4.5, 1], [32.6, 44.2, 3.1, .82], [37, 42.4, 1.95, .76], [42, 41, 1.05, .82]],
-    kiefer: [[28.5, 41.7, 2.5, .9], [34.5, 40.7, 1.35, .8], [40.6, 39.8, .65, .9]],
-    vorn: { p: [[13, 29, 3.4, 4.6, .6], [10.8, 20.5, 4, 2.4, .75], [12.4, 10, 3.6, 1.35, .95], [13.2, 3.2, 3.6, 1.15], [15.8, 1.3, 3.6, 1.3, 1.1]] },
-    hinten: { p: [[-13.5, 30, 3.4, 6, .6], [-8.8, 21, 4.2, 3.6, .65], [-20.3, 11.3, 3.6, 1.6, .75], [-18.6, 3.2, 3.6, 1.15], [-16, 1.3, 3.6, 1.3, 1.1]] },
-    schwanz: { p: [[-18, 33, 2.6], [-25, 29.5, 4.2], [-34, 24, 5.5], [-43.5, 18.5, 5], [-51.5, 14, 1.6]] },
-    plus: [["kopf", 27.3, 42.6, 2.9, 3.6, 2.9, 2.2, 1.6], ["kopf", 31.6, 46, 2, 2, 1.4, 1.5, 1.2], ["vl1", 11.2, 21, 3.6, 1.9, 4, 1.5, 1.2], ["hl0", -13, 25, 3.8, 4.4, 6.2, 2.9, 2.4]],
+    gelenke: { becken: [-13, 32.4], lende: [-4, 32.6], brust: [5, 32.4], hals: [[12.4, 33.8], [16.6, 39]], kopf: ko(23.5, 42.8), kiefer: ko(28, 40.8) },
+    rumpf: [[-18.6, 32.6, 3.8, .9], [-13, 32, 6.7, .84], [-4, 32, 6.2, .86], [5, 31.2, 7.3, .82], [11.5, 30.8, 7.9, .76], [15.6, 32, 6.0, .80]],
+    hals: [[11, 32.6, 7.4, .82], [15.6, 37, 6.2, .90], [18.9, 41.6, 5.3, .98], [21.8, 45.2, 4.4, 1.04]],
+    kopf: [ko(24.6, 43.8, 3.9, 1.14), ko(28, 44.1, 3.8, 1.18), ko(31.2, 43.3, 3.0, 1.06), ko(34.2, 41.9, 2.0, .92), ko(37.6, 41.0, 1.45, .92), ko(40.6, 40.5, 1.05, 1)],
+    kiefer: [ko(27.5, 41, 2.3, 1.1), ko(32.3, 39.8, 1.25, 1), ko(36.3, 39.3, .9, .98), ko(39.5, 39.3, .55, 1.1)],
+    vorn: { p: [[12.4, 29.5, 3.2, 4.6, .62], [10.2, 21, 3.7, 2.35, .75], [12, 10, 3.3, 1.28, .95], [12.7, 3, 3.3, 1.08], [14.6, 1.3, 3.3, 1.15, 1.15]], pfote: { lang: 4.6, breit: 3.7, hoch: 1.9, kralle: .9 } },
+    hinten: { p: [[-13.4, 30, 3.4, 6, .62], [-8.2, 21.4, 4, 3.6, .68], [-20.8, 12, 3.5, 1.3, .8], [-19, 3.2, 3.4, 1.02], [-16.9, 1.3, 3.4, 1.1, 1.1]], pfote: { lang: 4.4, breit: 3.4, hoch: 1.8, kralle: .8 } },
+    schwanz: { p: [[-18, 33.4, 2.5], [-24.5, 28.6, 4.3], [-32, 21.6, 5.9], [-40, 15, 5.8], [-48.6, 10, 2]] },
+    plus: [["kopf", ...ko(26.4, 41.6, 3.9), 3.0, 3.0, 2.5, 1.6], ["kopf", ...ko(31, 44.7, 1.9), 1.7, .8, 1.1, 1], ["kopf", ...ko(38.3, 40.4, .6), 2, 1.0, .9, .6], ["vl1", 10.6, 21.4, 3.5, 1.9, 4.2, 1.5, 1.3], ["hl0", -12.6, 25.4, 3.8, 4.6, 6.2, 2.8, 2.4], ["hl2", -21.8, 11.8, 3.5, .9, 1.4, .7, .5]],
+    maul: { p: [ko(37.8, 39.95, 0), ko(37.8, 39.8, 40), ko(37.6, 39.75, 90), ko(35.4, 39.75, 90), ko(33.4, 40.1, 90)], r: .1, dick: u => 1 - .5 * u, farbe: "#241814" },
     haar: { laenge: 2.1, dichte: 1.1, teile: { kopf: .55, kiefer: .45, vorn: .55, hinten: .65, hals: 1.25, schwanz: 2.3 } },
-    ohr: ohr([27, 48.8, 2.9], 9.2, 6.4, "#2a1c15", "#a9561f"),
-    auge: { ort: [32.3, 45.6], r: .95, vor: -.25, farbe: "#c8861d", ring: "#20130c", pupille: .42, hoch: .72, schraeg: 16, schlitz: true },
-    nase: { ort: [42.7, 41], r: [1.05, 1.1, 1.05], winkel: -14 },
+    ohr: ohr(ko(25.6, 46.6, 3.5), 9.8, 7.4, "#2a1c15", "#a9561f"),
+    auge: { ort: ko(32.5, 44.2), r: .98, vor: .08, vorn: .42, farbe: "#a96c22", ring: "#1c110c", pupille: .8, hoch: .72, schraeg: 13, schlitz: true },
+    nase: { ort: ko(41.1, 40.8), r: [1.0, .95, 1.15], winkel: -10 },
+    /* Backenbart: Die langen Wangenhaare stehen nach hinten außen ab */
+    strich: (p) => { const b = oval(23, 43.6, 3.6, 3.4, p.x, p.y, .8); return [-.2 * b, -.35 * b, .75 * b]; },
     farbe: farbeFuchs(SOMMER), haltungen: haltungen(1), wege: WEGE, gang: gaenge(1),
-    zusatz: (t) => barthaare(t, 38.5, 40.8, 1.5, 4.5, "#3a2c22"),
+    zusatz: (t) => barthaare(t, ...ko(38.1, 40.6), 1.2, 5.5, "#2c211b"),
   };
   /* ein paar Schnurrhaare an der Schnauze */
   function barthaare(tier, x, y, z, l, farbe) {
     for (const s of [1, -1]) for (let i = 0; i < 4; i++) {
       const x0 = x - i * l * .16, y0 = y - (i % 2) * l * .08;
-      tier.rohr([[x0, y0, z, l * .009], [x0 - l * .2, y0 - l * .08 - i * l * .03, z + l * .45, l * .007], [x0 - l * .55, y0 - l * .25 - i * l * .05, z + l * .7, l * .002]], [["kopf", 1]], () => F(farbe), 5, .1, s, 4);
+      tier.rohr([[x0, y0, z, l * .0045], [x0 - l * .2, y0 - l * .08 - i * l * .03, z + l * .45, l * .004], [x0 - l * .55, y0 - l * .25 - i * l * .05, z + l * .7, l * .002]], [["kopf", 1]], () => F(farbe), 5, .1, s, 4);
     }
   }
   tier("fuchs", FUCHS);
@@ -126,15 +119,16 @@
     gelenke: { becken: [-6.5, 14.5], lende: [-2, 14.5], brust: [2.5, 14.3], hals: [[5.8, 15], [8, 17.5]], kopf: [10.2, 20], kiefer: [13, 18.8] },
     rumpf: [[-9.2, 14.6, 2.4, .9], [-6.5, 14.3, 4.5, .84], [-2, 14, 4.4, .84], [2.5, 14, 4.6, .82], [6, 14.2, 4.5, .8], [8, 14.6, 3, .8]],
     hals: [[5.5, 14.5, 4.2, .82], [8, 16.8, 3.6, .9], [10, 19, 3.2, .95], [11.5, 20.5, 2.8, .95]],
-    kopf: [[11, 20.8, 3.2, 1], [13.2, 21.2, 3.35, 1.02], [15.6, 20, 2.25, .92], [17.6, 18.8, 1.35, .85], [19.6, 18.2, .75, .9]],
+    kopf: [[11, 20.8, 3.2, 1], [13.2, 21.2, 3.35, 1.06], [15.6, 20, 2.15, 1], [17.6, 18.8, 1.25, .95], [19.6, 18.2, .75, .9]],
     kiefer: [[13, 18.3, 1.8, .95], [16, 17.8, 1.05, .9], [18.6, 17.6, .5, .9]],
-    vorn: { p: [[6, 13.5, 2, 2.4, .65], [5, 9.3, 2.2, 1.4, .8], [6, 5, 2, .95], [6.9, 1.8, 2, .85], [8.3, .95, 2, .95, 1.1]] },
-    hinten: { p: [[-6.5, 13.8, 2, 3.2, .65], [-4, 9.5, 2.3, 2, .7], [-9.4, 5.4, 2, 1.05, .8], [-8.3, 1.8, 2, .85], [-6.9, .95, 2, .95, 1.1]] },
+    vorn: { p: [[6, 13.5, 2, 2.4, .65], [5, 9.3, 2.2, 1.4, .8], [6, 5, 2, .95], [6.9, 1.8, 2, .85], [7.8, .95, 2, .9, 1.1]], pfote: { lang: 2.9, breit: 2.4, hoch: 1.4, kralle: .4 } },
+    hinten: { p: [[-6.5, 13.8, 2, 3.2, .65], [-4, 9.5, 2.3, 2, .7], [-9.4, 5.4, 2, 1.05, .8], [-8.3, 1.8, 2, .85], [-7.4, .95, 2, .9, 1.1]], pfote: { lang: 2.9, breit: 2.3, hoch: 1.3, kralle: .4 } },
     schwanz: { p: [[-9, 15, 1.5], [-12, 13.6, 1.9], [-15.5, 11.8, 2.2], [-18.8, 10.3, 1.8], [-21.2, 9.5, .6]] },
     plus: [["kopf", 12, 19, 1.9, 2.3, 1.8, 1.6, 1], ["kopf", 14.6, 21.4, 1.2, 1.4, 1, 1, .8], ["hl0", -6, 11.5, 2, 2.4, 3.2, 1.6, 1.4]],
     haar: { laenge: 1.25, dichte: 1.05, teile: { kopf: .65, kiefer: .5, vorn: .6, hinten: .7, hals: 1.1, schwanz: 1.5 } }, streu: .2,
     ohr: ohr([11.6, 23.3, 2.2], 4.6, 3.5, "#35261d", "#80583a"),
-    auge: { ort: [15.4, 20.9], r: .7, vor: -.22, farbe: "#7d6a48", ring: "#1c130d", pupille: .5, hoch: .85, schraeg: 10, schlitz: true },
+    auge: { ort: [15.5, 20.7], r: .78, vorn: .45, farbe: "#2b2018", ring: "#1a120e", pupille: .7, hoch: .92, schraeg: 10 },
+    maul: { p: [[17.6, 17.75, 0], [17.6, 17.65, 40], [17.4, 17.6, 90], [16, 17.55, 90], [14.6, 17.8, 90]], r: .055, farbe: "#2a1e18" },
     nase: { ort: [20, 18.2], r: [.65, .7, .72], winkel: -12 },
     farbe: farbeFuchs(JUNG), haltungen: haltungen(.45), wege: WEGE, gang: gaenge(.5),
     zusatz: (t) => barthaare(t, 18, 18.1, .9, 2.2, "#4a3c30"),
