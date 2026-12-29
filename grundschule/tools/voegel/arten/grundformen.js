@@ -27,22 +27,32 @@ const schwingen = (o, u = {}) => (g, i, n, seite) => { const T = seite === "u" ?
 const saum = (c, s, b = .12) => ({ c, saum: [s, b] }), spitze = (c, s, t = .78, x) => ({ c: v => v > t ? s : c, ...x });
 /* Schwanzwippen als x0 und x1 */
 const wippend = (auf = -12, ab = 9) => function (l) { const h = this.haltungen.ruhe, k = { gier: -20, neig: 6 }; return [...l, { id: "x0", haltung: { ...h, schwanz: auf }, blick: k }, { id: "x1", haltung: { ...h, schwanz: ab }, blick: k }]; };
+/* Gesicht der Eulen: feine Federn strahlen vom Auge weg, die Farbe wird an jeder Stelle der Feder abgefragt. Werte in Kopfhalbmessern, A = Auge [hoch, seitlich].
+   F0: schleier [hell, dunkel], ringe 0..1 feine Kreise, augenring + augenweit, braue + braueBreit + brauen (eigene Linien), zuegel dunkler Keil zum Schnabel, rand + randAb + randBreit, borsten Farbe über der Schnabelwurzel, form(ky, kz) eigener Abstand zum Rand (< 0 innen) */
+const BRAUEN = [[[.05, -.10], [.13, .30], [.30, .74]], [[.08, -.16], [.17, -.36], [.30, -.50]]];
+function eulengesicht(a, p, A, F0) {
+  const { kx, ky, kz, w } = p, K = a.kette[a.kette.length - 1], kr = K[2], l0 = a.feder.kopf, ab = F0.randAb ?? .60, rb = F0.randBreit ?? .10;
+  const mass = (y, z) => F0.form ? F0.form(y, z) + ab : Math.hypot((y - A[0]) * (F0.hoch ?? .90), z - A[1]);
+  if (p.s < .74 || kx < .12 || ky < -1.25) return null; const d0 = mass(ky, kz); if (d0 > ab + rb) return null;
+  const dy = ky - A[0], dz = kz - A[1], L = Math.hypot(dy, dz) || 1, mitte = kz < .13 && ky < A[0] + .02 && ky > -.62, l = mitte ? 1.5 : d0 > ab - .06 ? .8 : 1.35, zug = l * l0 / kr, tupf = (w - .5) * .22;
+  const farbe = (y, z) => {
+    const Z = Math.abs(z), d = mass(y, Z), e = Math.hypot(y - A[0], Z - A[1]); let c = M(F0.schleier[0], F0.schleier[1], .5 + tupf * 1.6 + (F0.ringe ?? .3) * .5 * Math.sin(d * 46));
+    c = M(c, F0.augenring ?? "#4b3a2e", weich((F0.augenweit ?? .36) + .05, (F0.augenweit ?? .36) - .10, e + tupf * .25));
+    if (F0.zuegel) c = M(c, F0.zuegel, linie([[A[1] - .10, A[0] - .06], [.13, -.20]], Z, y, F0.zuegelBreit ?? .08, .6));
+    for (const P of F0.brauen || BRAUEN) c = M(c, F0.braue, linie(P, Z, y, F0.braueBreit ?? .075, .45));
+    c = M(c, F0.rand, weich(ab - .035, ab + .015, d + tupf * .12)); if (F0.saumhell) c = M(c, F0.saumhell, weich(ab + rb * .55, ab + rb * .8, d + tupf * .2)); return c;
+  };
+  return { c: (t, q) => { const u = (t - .25) * zug - .42 * l0 / kr * 0; return V.mul(farbe(ky + dy / L * u, kz + dz / L * u), 1 + (w * 7 % 1 - .5) * .10); }, b: mitte ? .10 : .13, l, heb: mitte ? .30 : .08 };
+}
 /* Schleier-Eulen: Bau wie der Waldkauz, Kleid aus Farben. ohr = [Länge, Breite, Farbe] setzt Federohren auf */
 function eule(m, F0, eigen, ohr) {
-  const A = [.06, .40], vor = ARTEN.waldkauz, augen = v => { if (v.augen) return; v.augen = 1; for (const q of v.ges.P) if (q.e === 7) q.p = [q.p[0] + .35 * m, q.p[1], q.p[2] - Math.sign(q.p[2]) * 1.2 * m]; };
+  const A = [.06, .40], vor = ARTEN.waldkauz;
   return nach(vor, m, {
     strich(p, s) { const K = this.kette[this.kette.length - 1], kx = (p[0] - K[0]) / K[2]; if (s < .86 || kx < .42) return [0, 0, 0]; const y = (p[1] - K[1]) / K[2] - A[0], z = Math.abs(p[2]) / K[2] - A[1], l = Math.hypot(y, z) || 1; return [0, y / l * 5, z / l * 5 * Math.sign(p[2] || 1)]; },
     farbe(p) {
       const { kx, ky, kz, w, s, v } = p;
-      if (s > .74 && kx > .30 && ky > -1.2) {
-        const d = Math.hypot((ky - A[0]) * .92, kz - A[1]);
-        if (linie([[.06, .02], [.13, .45], [.34, .86]], kz, ky, F0.braueBreit ?? .085) > .5 || linie([[.10, -.18], [.22, -.42]], kz, ky, .09) > .5) return { c: F0.braue, b: .3, l: .8, heb: .16 };
-        if (kz < .11) return { c: ky > .1 ? F0.ober[0] : F0.schleier[1], b: .3, l: .7 };
-        if (d < .25) return { c: F0.augenring ?? "#4b3a2e", b: .3, l: .6 };
-        if (d < .55 && kx > .42) return { c: M(F0.schleier[0], F0.schleier[1], .5 + .5 * Math.sin(d * 34) * .6 + (w - .5) * .3), b: .26, l: .85 };
-        if (d < .70) return { c: F0.rand, b: .3, l: .7 };
-        if (F0.kehle && ky < -.62) return { c: F0.kehle, b: .34 };
-      }
+      const g = eulengesicht(this, p, A, F0); if (g) return g; if (F0.kehle && s > .70 && ky < -.62 && kx > .15) return { c: F0.kehle, b: .34 };
+      if (s > .70 && s < .80 && v < .5) return { c: M(...(kx > .1 ? F0.unter : F0.ober), w), muster: [F0.strich, 1, .2], b: .3, l: 1.7, heb: .22 };
       if (s > .74) return { c: M(...F0.ober, w), muster: F0.kopfmuster ?? [F0.strich, 1, .22], b: .4 };
       if (v > .3) return { c: M(...F0.ober, w), muster: F0.ruecken ?? [F0.strich, 1, .24], saum: [F0.saum, .1] };
       return { c: M(...F0.unter, w), muster: p.y > this.kette[3][1] ? F0.brust ?? [F0.strich, 1, .2] : F0.bauch ?? [F0.strich, 1, .13], b: .42, l: 1.05 };
@@ -50,12 +60,12 @@ function eule(m, F0, eigen, ohr) {
     schwinge(g, i, n, seite) {
       if (seite === "u") return g === "HS" || g === "AS" ? { c: F0.unten ?? "#d9cdb8", muster: [F0.band, 2, g === "HS" ? 5 : 4] } : g === "ST" ? { c: F0.unten ?? "#d0c3ad", muster: [F0.band, 2, 6] } : { c: F0.unten ?? "#d9cdb8" };
       if (g === "HS" || g === "AS" || g === "TF" || g === "ST") return { c: F0.schwinge, muster: [F0.band, 2, 5.5] };
-      return { c: i % 4 === 1 && F0.tupfen ? (t, q) => t > .66 && q > 0 ? F0.tupfen : F0.ober[0] : M(...F0.ober, i % 4 / 4), muster: F0.ruecken ?? [F0.strich, 1, .22] };
+      return { c: i % 4 === 1 && F0.tupfen ? (t, q) => t > .66 && q > 0 ? F0.tupfen : F0.ober[0] : M(...F0.ober, i % 4 / 4), muster: F0.decken ? F0.decken(i) : [F0.strich, 9, g === "SF" ? 3.2 : 2.6] };
     },
     zusatz(v) {
-      augen(v); if (!ohr) return; const k = v.kopf, [l, b, c] = ohr;
-      for (const z of [1, -1]) for (let j = 0; j < 5; j++) for (const s of [1, -1]) { const q0 = (j - 2) * .16, L = l * (1 - Math.abs(j - 1.6) * .13), d = V.norm([-.30, 1, z * (.42 + q0 * .55)]), a = [k.x + k.r * (.34 - j * .02), k.y + k.r * .60, z * k.r * (.52 + q0 * .34)], quer = V.norm([.12, -.36, z * .92]);
-        v.feder(L, b, 6, 2, (t, q) => ({ p: V.add(V.add(a, V.mul(d, L * t)), V.add(V.mul(quer, q * b * .5 * (1 - .55 * t)), [s * .03, 0, 0])), n: V.norm([s, .25, z * .3]) }), (t, q) => Math.abs(q) > .55 ? F(c[1]) : F(c[0]), {}, KN - .001, 2); }
+      if (!ohr) return; const k = v.kopf, [l, b, c] = ohr;
+      for (const z of [1, -1]) for (let j = 0; j < 7; j++) for (const s of [1, -1]) { const q0 = (j - 3) * .11, L = l * (1 - Math.abs(j - 3) * .13 - (j % 2) * .05), d = V.norm([-.34, 1, z * (.46 - q0 * .55)]), a = [k.x + k.r * (.42 - Math.abs(j - 3) * .03 + (j % 2) * .02), k.y + k.r * .56, z * k.r * (.50 + q0 * .62)], quer = V.norm([.12, -.36, z * .92]);
+        v.feder(L, b, 6, 2, (t, q) => ({ p: V.add(V.add(a, V.mul(d, L * t)), V.add(V.mul(quer, q * b * .5 * (1 - .55 * t)), [s * .03, 0, 0])), n: V.norm([s, .25, z * .3]) }), (t, q) => V.mul(M(c[0], c[1], j === 3 ? weich(.35, .8, Math.abs(q)) * .5 : weich(-.2, .35, Math.abs(q)) * (1 - t * .3)), .86 + (j * 3 % 5) * .08), { saat: j * .17 }, KN - .001, 1); }
     }, ...eigen });
 }
 /* Weihen: schlank, langer Schwanz, lange Flügel, im Gleiten flaches V */
