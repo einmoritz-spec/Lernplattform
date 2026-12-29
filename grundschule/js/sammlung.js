@@ -77,7 +77,7 @@ window.Sammlung = (() => {
   /* ---------- Zeiten ---------- */
   /* Monate 0 bis 11, in denen es die Art zu sehen gibt */
   function monate(A) {
-    if (Array.isArray(A.m)) return new Set(A.m.map(x => x - 1)); if (!Array.isArray(A.t)) return new Set(MONATE.keys());
+    if (!Array.isArray(A.t)) return new Set(Array.isArray(A.m) ? A.m.map(x => x - 1) : MONATE.keys());   // t zuerst: Bei den Pflanzen ist m die Größe des Trupps
     const s = new Set(), [a, b] = A.t.map(x => Math.floor(+x) - 1); for (let i = a, n = 0; n < 12; n++, i = (i + 1) % 12) { s.add(i); if (i === b) break; } return s;
   }
   /* „November bis März“, Lücken mit „und“ */

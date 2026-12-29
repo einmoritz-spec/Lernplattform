@@ -56,10 +56,6 @@ Ein Schalter für alles: `gemeinsam/dunkel.js` setzt `gs-dunkel` am `<html>` (Sp
 
 `grundschule/js/szene.js` zeichnet hinter der Startseite eine Landschaft am See: Licht nach echtem Sonnenstand, Kleid nach Jahreszeit, Schnee und Laub auf Symbolen und Widgets. `js/szene-feste.js` enthält zehn Feste (Zeitraum, Name neben der Kalenderwoche, Zeichen in der Landschaft), `js/szene-start.js` die Schalter (Einstellungen, Abschnitt „Startseite“) und den Speicher `gsp.szene`. Alles ist Leinwand, ohne Bilddateien. Ein gewählter Verlauf, ein Foto oder „Ohne“ in der Hintergrundwahl geht vor (`js/hintergrund.js` ruft `SzeneStart.zeige()` und `weg()`). Bis 560 px Breite steht die Landschaft als Bild oben auf der Seite und läuft unter dem Suchfeld in eine ruhige Fläche aus (`held()`, Klasse `sz-held`), die Statusleiste nimmt beim Scrollen die Farbe darunter an. Aufwendiges zeichnet `malen()` in Stücken von etwa 7 ms, damit die Seite sofort bedienbar ist: neue teure Schritte dort mit `yield` einhängen. Schnee ist ein Höhenprofil je Symbol (`schieben()`, `rutschen()`, `zuschneien()`): Finger oder Maus schieben ihn beiseite, in Ruhe schneit es wieder zu. „Weiterarbeiten“ ist von Anfang an aus (`gsp.start`, Feld `reihe`, `Start.weiter(true)`). Die Sommerferien kommen je Bundesland aus `daten/kalender.json`. Bestimmten Tag ansehen: in der Konsole `Szene.stelle(new Date("2027-10-31T18:00")); Szene.zeichne()`. Neues Fest: Eintrag in `LISTE` und `name()`. Prüfen: `node grundschule/tools/test/startseite_szene_test.js` (Server auf 8765).
 
-## Sammlung
-
-`grundschule/js/sammlung.js` + `css/sammlung.css`: Vögel und Pflanzen, die man auf der Startseite antippt, kommen in die Sammlung (`#/sammlung`, Menü). Tippen, Namensschild, Speichern (`gsp.funde`, wird abgeglichen) und die Seite liegen nur hier. Die Szene meldet sich mit `Sammlung.quelle("vogel" | "pflanze", { ART, treffer, portraet, getippt })` an, Felder im Kopf der Datei; ohne Quelle bleibt der Menüeintrag verborgen. Kennungen in `ART` nie umbenennen, daran hängt der Fund. Noch nicht Entdecktes steht als Umriss ohne Namen da. Prüfen: `node grundschule/tools/test/sammlung_test.js` (Server auf 8765).
-
 ## Bildschirmtastatur
 
 `gemeinsam/tastatur.js` + `tastatur-belegung.js` + `tastatur.css` (bisher in Englisch eingebunden): eigene Tastatur für Handy und Tablet statt der Gerätetastatur – kleiner, ohne Wortvorschläge und Autokorrektur. Am PC (Maus als Hauptzeiger) standardmäßig aus.
@@ -82,6 +78,10 @@ Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Port
 ## Navigation der Themenseiten
 
 `grundschule/js/thema-navigation.js` (`ThemaNav`) und `css/thema-navigation.css`: Auf einer Themenseite stehen im Kopf nur der Pfeil zur Übersicht, die Reiter des Themas, Suche und Menü. Links eine schmale Leiste mit kurzen Wörtern (`KURZ`); ein Tipp auf den aktiven Eintrag öffnet die Unterkapitel. Am Handy stehen die Reiter unten als freie Pille über dem Inhalt (`--tn-unten` ist der Platz, den sie samt Abstand braucht), die Unterkapitel hinter dem Listenknopf im Kopf. Neue Abschnitte bekommen in `KURZ` ein kurzes Wort. Bundesland, Tafel und dunkler Modus stehen im Menü. Prüfen: `node grundschule/tools/test/thema_navigation_test.js` (Server auf 8765). Seitenangaben an den Überschriften der Sachinfos ordnet `kopfBelege()` in `js/app.js`: je Werk ein Buchzeichen, jede Seite nur einmal, am Computer rechts am Spaltenrand, am Handy erst nach dem Aufklappen unter dem Titel. Prüfen: `node grundschule/tools/test/seitenangaben_test.js`. Darunter steht der Titel auf der Seite, das Themenbild läuft rechts bis an den Rand und zur Schrift hin weich aus, am Handy steht es randlos über dem Titel.
+
+## Sammlung
+
+`grundschule/js/sammlung.js` + `css/sammlung.css`: Vögel und Pflanzen, die man auf der Startseite antippt, kommen in die Sammlung (`#/sammlung`, Menü). Tippen, Namensschild, Speichern (`gsp.funde`, wird abgeglichen) und die Seite liegen nur hier. Die Szene meldet sich mit `Sammlung.quelle("vogel" | "pflanze", { ART, treffer, portraet, getippt })` an, Felder im Kopf der Datei; ohne Quelle bleibt der Menüeintrag verborgen. Kennungen in `ART` nie umbenennen, daran hängt der Fund. Noch nicht Entdecktes steht als Umriss ohne Namen da. Prüfen: `node grundschule/tools/test/sammlung_test.js` (Server auf 8765).
 
 ## Als App installieren
 
