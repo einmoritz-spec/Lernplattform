@@ -1,2 +1,8 @@
-/* schreitet und stochert */
-module.exports = alt => require('./_watvoegel')(alt, 'steher');
+/* Großer Brachvogel: schreitet ruhig, stochert tief. Sehr langer Bogenschnabel (Weibchen länger), überall braun gestrichelt */
+const wat = require("./_watvoegel");
+module.exports = (alt, kleid, X) => { const a = "#7f6748", b = "#91795a", dk = "#33271b", hell = "#cdb890", hell2 = "#dac7a2", ws = "#ece6d8", ws2 = "#f4efe4";
+  return wat(alt, X, "brachvogel", { art: "steher", schnabel: (t, h, z, ob) => !ob && t < .45 ? "#c08a78" : X.M("#5a463a", "#231d1a", t), bein: "#8d959b", auge: "#1c110b", augeR: .15, schnabelDick: .19, beinDick: .05, zehe: .42, feder: .8, pick: -62, laenge: kleid === "w" ? 58 : 55, schnabelLang: kleid === "w" ? 1.2 : 1, schlag: 2.8, wesen: { schrittdauer: .34, picktempo: 1.1 },
+    zonen: ({ feld, strich }) => [
+      [p => p.s > .8 && p.kx > -.05 && p.ky > -1.05 && p.ky < -.68, "#dccfb2", "#e4d9bf"], [p => p.s > .5 && p.Y < 300, hell, hell2, p => ({ c: X.M(hell, ws, Math.max(0, Math.min(1, (p.Y - 230) / 80))), muster: [dk, 1, .24] })],
+      [feld([[470, 200], [480, 290], [440, 380], [250, 480], [40, 550], [40, 420], [300, 230]]), a, b, { muster: [dk, 9, 2.2], saum: [hell, .13] }], [p => p.Y < 465, ws, ws2, p => ({ muster: [dk, p.X > 400 ? 1 : 5, p.X > 400 ? .16 : .66] })], [1, "#f1ede4", "#f8f5ee"]],
+    schwingen: [{ HS: "#362c23", HD: "#362c23", AS: { c: "#5f4d39", muster: ["#c9b592", 2, 7] }, ST: { c: "#d8c9ac", muster: ["#5c4a35", 2, 8] }, TF: { c: a, muster: [dk, 9, 4], saum: [hell, .10] }, x: wat.bunt({ c: a, muster: [dk, 9, 2.2], saum: [hell, .17] }, { c: b, muster: [dk, 9, 3], saum: [hell, .2] }, { c: a, muster: [dk, 1, .34], saum: [hell2, .2] }) }, { HS: { c: "#c9c2b5", muster: ["#8a7d6d", 2, 6] }, x: { c: "#eae5da", muster: ["#a89a86", 2, 3] } }] }); };
