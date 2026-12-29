@@ -6,11 +6,11 @@ const NAME = { cs: 'Cäsium', k: 'Kalium', zn: 'Zink' };
 export default (el) => sim(el, {
   alt: 'Diagramm der größten Bewegungsenergie der Elektronen über der Frequenz des Lichts.', hoehe: 330,
   wahl: [{ id: 'm', name: 'Kathode', werte: NAME, wert: 'cs' }],
-  regler: [{ id: 'f', name: 'Frequenz', min: 3, max: 12, schritt: 0.25, wert: 8, text: (v) => `${de(v, 2)} · $10^{14}$ Hz` }],
+  regler: [{ id: 'f', name: 'Frequenz', min: 3, max: 12, schritt: 0.25, wert: 8, text: (v) => `${de(v, 2)} · 10¹⁴ Hz` }],
   schalter: [{ id: 'v', name: 'Gerade bis zur y-Achse verlängern', wert: false }],
   start: (s) => { s.p = { cs: new Set(), k: new Set(), zn: new Set() }; s.p[s.m].add(s.f); },
   geaendert: (s) => { s.p[s.m].add(s.f); },
-  anzeige: (s) => { const E = H * s.f - WA[s.m]; return [['größte Bewegungsenergie', E > 0 ? `${de(E, 2)} eV` : 'kein Elektron'], ['Gegenspannung dafür', E > 0 ? `${de(E, 2)} V` : '0 V'], ['Grenzfrequenz', `${de(WA[s.m] / H, 2)} · $10^{14}$ Hz`]]; },
+  anzeige: (s) => { const E = H * s.f - WA[s.m]; return [['größte Bewegungsenergie', E > 0 ? `${de(E, 2)} eV` : 'kein Elektron'], ['Gegenspannung dafür', E > 0 ? `${de(E, 2)} V` : '0 V'], ['Grenzfrequenz', `${de(WA[s.m] / H, 2)} · 10¹⁴ Hz`]]; },
   zeichne(c, s) {
     const F = c.F, farben = { cs: F.violett, k: F.tuerkis, zn: F.braun };
     const kurven = [];

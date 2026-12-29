@@ -17,7 +17,7 @@ export default (el) => sim(el, {
   alt: 'Teilchen werden beschleunigt, zwischen zwei Platten abgelenkt und treffen auf einen Schirm.',
   hoehe: (b) => Math.max(270, Math.min(340, b * 0.52)), lauf: 'gleich',
   wahl: [{ id: 'art', name: 'Teilchen', werte: { e: 'Elektron (−e)', p: 'Proton (+e)', a: 'Alphateilchen (+2e)' }, wert: 'e' }],
-  regler: [{ id: 'UB', name: 'Beschleunigungsspannung U_B', min: 500, max: 3000, schritt: 100, wert: 1000, einheit: 'V' }, { id: 'Uy', name: 'Ablenkspannung (+ heißt oben positiv)', min: -200, max: 200, schritt: 10, wert: 100, einheit: 'V' }],
+  regler: [{ id: 'UB', name: '<span>Beschleunigungsspannung U<sub>B</sub></span>', min: 500, max: 3000, schritt: 100, wert: 1000, einheit: 'V' }, { id: 'Uy', name: '<span>Ablenkspannung U<sub>y</sub> (+ heißt oben positiv)</span>', min: -200, max: 200, schritt: 10, wert: 100, einheit: 'V' }],
   anzeige: (s) => { const w = werte(s); return [['Geschwindigkeit nach der Anode', w.v > 1e6 ? `${de(w.v / 1e6, 1)} · 10⁶ m/s` : `${de(w.v / 1000, 0)} km/s`], ['Ablenkung am Plattenende', w.triff ? 'trifft Platte' : `${de(Math.abs(w.y1) * 10, 1)} mm`], ['Ablenkung am Schirm', w.triff ? 'keine' : `${de(Math.abs(w.ys) * 10, 1)} mm`]]; },
   zeichne(c, s) {
     const w = werte(s), k = (c.b - 34) / XS, ky = (c.h - 50) / 9.4, my = c.h / 2, X = (x) => 14 + x * k, Y = (y) => my - y * ky;
@@ -27,7 +27,7 @@ export default (el) => sim(el, {
     c.kasten(X(0) - 6, Y(1), 6, 2 * ky, farbe(links)); c.text(links, X(0), Y(1) - 11, { fett: true, gr: 17, farbe: farbe(links) });
     for (const [a, b] of [[1, 0.18], [-0.18, -1]]) c.kasten(X(XA) - 3, Y(a), 6, (a - b) * ky, farbe(rechts));
     c.text(rechts, X(XA), Y(1) - 11, { fett: true, gr: 17, farbe: farbe(rechts) });
-    c.text('U_B', X(1.5), Y(-1) + 14, { gr: 12, farbe: c.F.violett, fett: true });
+    c.text('U', X(1.5) - 3, Y(-1) + 14, { gr: 13, farbe: c.F.violett, fett: true }); c.text('B', X(1.5) + 6, Y(-1) + 18, { gr: 10, farbe: c.F.violett, fett: true });
     // Ablenkplatten
     const oben = s.Uy > 0 ? '+' : s.Uy < 0 ? '−' : '', unten = s.Uy > 0 ? '−' : s.Uy < 0 ? '+' : '';
     for (const [y, z, r] of [[d / 2, oben, -1], [-d / 2, unten, 1]]) { c.kasten(X(X1), Y(y) - (r < 0 ? 6 : 0), l * k, 6, z ? farbe(z) : c.F.metall); if (z) c.text(z, X(X1 + l / 2), Y(y) + r * 15, { fett: true, gr: 17, farbe: farbe(z) }); }

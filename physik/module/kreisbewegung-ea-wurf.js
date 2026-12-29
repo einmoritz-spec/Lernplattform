@@ -18,7 +18,7 @@ function bahn(s, k) {
 }
 export default (el) => sim(el, {
   alt: 'Bahnen eines schiefen Wurfs ohne und mit Luftwiderstand.', hoehe: (b) => (b < 500 ? 230 : 300),
-  regler: [{ id: 'v', name: 'Abwurfgeschwindigkeit', min: 5, max: 25, schritt: 1, wert: 20, einheit: 'm/s' }, { id: 'a', name: 'Abwurfwinkel', min: 0, max: 85, schritt: 1, wert: 45, einheit: '°' }, { id: 'h', name: 'Abwurfhöhe', min: 0, max: 10, schritt: 0.5, wert: 0, einheit: 'm' }, { id: 'k', name: 'Luftwiderstand', min: 0, max: 0.2, schritt: 0.005, wert: 0.015, text: (k) => (k ? `k = ${de(k)} 1/m` : 'keiner') }],
+  regler: [{ id: 'v', name: 'Abwurfgeschwindigkeit', min: 5, max: 25, schritt: 1, wert: 20, einheit: 'm/s' }, { id: 'a', name: 'Abwurfwinkel', min: 0, max: 85, schritt: 1, wert: 45, text: (v) => `${v}°` }, { id: 'h', name: 'Abwurfhöhe', min: 0, max: 10, schritt: 0.5, wert: 0, einheit: 'm' }, { id: 'k', name: 'Luftwiderstand', min: 0, max: 0.2, schritt: 0.005, wert: 0.015, text: (k) => (k ? `k = ${de(k)} 1/m` : 'keiner') }],
   anzeige: (s) => { const o = bahn(s, 0), l = bahn(s, s.k); return [['Weite ohne Luft', `${de(o.w, 1)} m`], ['Weite mit Luft', `${de(l.w, 1)} m`], ['Höchster Punkt mit Luft', `${de(l.H, 1)} m`]]; },
   zeichne(c, s) {
     const F = c.F, o = bahn(s, 0), l = bahn(s, s.k);

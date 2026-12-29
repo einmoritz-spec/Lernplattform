@@ -13,12 +13,12 @@ export default (el) => sim(el, {
   schritt(s, dt) { s.T += ((ein(s) - SIG * s.T ** 4) / 3) * dt; },
   anzeige: (s) => [['Gleichgewicht', `${de(gl(s), 0)} K = ${de(Math.round(gl(s)) - 273.15, 0)} °C`], ['Temperatur jetzt', `${de(s.T, 0)} K`], ['Bilanz', `${de(ein(s) - SIG * s.T ** 4, 0)} W/m²`]],
   zeichne(c, s) {
-    const p = []; for (let T = 180; T <= 340; T += 4) p.push([T, SIG * T ** 4]);
-    const e = ein(s), D = c.diagramm({ x: 46, y: 46, b: c.b - 62, h: c.h - 82, xMin: 180, xMax: 340, yMax: 600, xName: 'T in K', yName: 'W/m²', kurven: [{ p, farbe: c.F.rot }, { p: [[180, e], [340, e]], farbe: c.F.orange }] });
+    const p = []; for (let T = 140; T <= 340; T += 4) p.push([T, SIG * T ** 4]);
+    const e = ein(s), D = c.diagramm({ x: 46, y: 46, b: c.b - 62, h: c.h - 82, xMin: 140, xMax: 340, yMax: 800, xName: 'T in K', yName: 'W/m²', kurven: [{ p, farbe: c.F.rot }, { p: [[140, e], [340, e]], farbe: c.F.orange }] });
     c.linie(50, 12, 70, 12, c.F.orange, 3); c.text('absorbiert', 76, 12, { aus: 'left', gr: 12 });
     c.linie(160, 12, 180, 12, c.F.rot, 3); c.text('abgestrahlt σT⁴', 186, 12, { aus: 'left', gr: 12 });
     const Tg = gl(s);
-    if (Tg >= 180 && Tg <= 340) { c.linie(D.x(Tg), D.y(e), D.x(Tg), D.y(0), c.F.grau, 1.5, [4, 4]); c.kreis(D.x(Tg), D.y(e), 5, c.F.text); }
+    if (Tg >= 140 && Tg <= 340) { c.linie(D.x(Tg), D.y(e), D.x(Tg), D.y(0), c.F.grau, 1.5, [4, 4]); c.kreis(D.x(Tg), D.y(e), 5, c.F.text); }
     c.kreis(D.x(s.T), D.y(SIG * s.T ** 4), 7, c.F.rot, c.F.text, 1.5);
     c.linie(D.x(s.T), D.y(SIG * s.T ** 4), D.x(s.T), D.y(e), c.F.violett, 3);
   },

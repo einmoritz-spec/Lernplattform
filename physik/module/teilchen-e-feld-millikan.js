@@ -21,8 +21,8 @@ export default (el) => sim(el, {
     c.text('Plattenabstand 6 mm', mx, 9, { gr: 12, farbe: c.F.grau });
     c.linie(x0 + 26, my, x0 + b - 26, my, c.F.linie, 1, [3, 5]);
     const G = w.m * g, Fel = G + w.v * 6 * Math.PI * eta * w.r * 1e-6, L = (F) => Math.min(62, (F / G) * 36);
-    if (s.U > 0) { c.pfeil(mx, y, mx, y - L(Fel), c.F.rot, { dicke: 3.5 }); c.text('F_el', mx + 24, y - L(Fel) * 0.6, { fett: true, farbe: c.F.rot, gr: 12 }); }
-    c.pfeil(mx, y, mx, y + 36, c.F.rot, { dicke: 3.5 }); c.text('F_G', mx + 22, y + 28, { fett: true, farbe: c.F.rot, gr: 12 });
+    if (s.U > 0) { c.pfeil(mx, y, mx, y - L(Fel), c.F.rot, { dicke: 3.5 }); c.text('F', mx + 18, y - L(Fel) * 0.6, { fett: true, farbe: c.F.rot, gr: 13 }); c.text('el', mx + 23, y - L(Fel) * 0.6 + 4, { aus: 'left', fett: true, farbe: c.F.rot, gr: 10 }); }
+    c.pfeil(mx, y, mx, y + 36, c.F.rot, { dicke: 3.5 }); c.text('F', mx + 18, y + 28, { fett: true, farbe: c.F.rot, gr: 13 }); c.text('G', mx + 23, y + 32, { aus: 'left', fett: true, farbe: c.F.rot, gr: 10 });
     c.kreis(mx, y, 8, c.F.gelb, c.F.text, 1.5); c.text('−', mx, y + 0.5, { fett: true, gr: 13 });
     // gemessene Ladungen
     const a = 22, z = c.b - 22, yy = c.h - 46, X = (q) => a + (q / 10e-19) * (z - a);

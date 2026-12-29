@@ -6,7 +6,7 @@ const rel = (U) => Math.sqrt(1 - (E0 / (E0 + U)) ** 2), kl = (U) => Math.sqrt((2
 export default (el) => sim(el, {
   alt: 'Diagramm der Geschwindigkeit eines Elektrons über der Beschleunigungsspannung, klassisch und relativistisch gerechnet.', hoehe: () => 300,
   regler: [{ id: 'U', name: 'Beschleunigungsspannung U', min: 5, max: 2000, schritt: 5, wert: 500, einheit: 'kV' }],
-  anzeige: (s) => [['v/c klassisch', de(kl(s.U), 3)], ['v/c relativistisch', de(rel(s.U), 3)], ['γ = m/m₀', de(1 + s.U / E0, 3)], ['E_kin', `${de(s.U)} keV`]],
+  anzeige: (s) => [['v/c klassisch', de(kl(s.U), 3)], ['v/c relativistisch', de(rel(s.U), 3)], ['γ = m/m₀', de(1 + s.U / E0, 3)], ['E<sub>kin</sub>', `${de(s.U)} keV`]],
   zeichne(c, s) {
     const x = 34, y = 50, b = c.b - 48, h = c.h - 86;
     const kurve = (f) => Array.from({ length: 401 }, (_, i) => [i * 5, f(i * 5)]);

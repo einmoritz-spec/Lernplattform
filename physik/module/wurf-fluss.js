@@ -5,7 +5,7 @@ const BR = 60;
 const comp = (s) => { const w = (s.w * Math.PI) / 180, x = s.vf - s.vb * Math.sin(w), y = s.vb * Math.cos(w); return { x, y, t: BR / y }; };
 export default (el) => sim(el, {
   alt: 'Von oben: Ein Boot überquert einen Fluss. Pfeile zeigen Bootsgeschwindigkeit, Strömung und die Summe.', hoehe: 350, lauf: true, tempo: 4,
-  regler: [{ id: 'vb', name: 'Boot gegenüber Wasser', min: 2, max: 5, schritt: 0.5, wert: 3, einheit: 'm/s' }, { id: 'vf', name: 'Strömung', min: 0, max: 3, schritt: 0.5, wert: 1.5, einheit: 'm/s' }, { id: 'w', name: 'Bug flussaufwärts gedreht', min: 0, max: 50, schritt: 5, wert: 0, einheit: '°' }],
+  regler: [{ id: 'vb', name: 'Boot gegenüber Wasser', min: 2, max: 5, schritt: 0.5, wert: 3, einheit: 'm/s' }, { id: 'vf', name: 'Strömung', min: 0, max: 3, schritt: 0.5, wert: 1.5, einheit: 'm/s' }, { id: 'w', name: 'Bug flussaufwärts gedreht', min: 0, max: 50, schritt: 5, wert: 0, einheit: '°', text: (v) => `${v}°` }],
   geaendert: (s) => { s.halt(); s.t = 0; s.fertig = false; },
   schritt: (s) => { const T = comp(s).t; if (s.t >= T) { s.t = T; s.fertig = true; return 'halt'; } },
   anzeige: (s) => { const k = comp(s), ab = k.x * k.t; return [['gegenüber Ufer', `${de(Math.hypot(k.x, k.y), 2)} m/s`], ['Fahrzeit', `${de(k.t, 1)} s`], [ab < -0.5 ? 'oberhalb vom Ziel' : 'abgetrieben', `${de(Math.abs(ab), 0)} m`]]; },

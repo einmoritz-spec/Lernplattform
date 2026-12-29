@@ -22,11 +22,12 @@ export default (el) => sim(el, {
     const y = Y(s.h - (G / 2) * s.t * s.t), x = X(s.v * s.t);
     c.kreis(xf, y, 7, c.F.gelb, c.F.text); c.kreis(x, y, 7, c.F.violett);
     if (s.pfeile) {
-      const k = 2, vy = G * s.t;
+      const k = c.b > 500 ? 4 : 3, vy = G * s.t;
       if (s.v) c.pfeil(x, y, x + s.v * k, y, c.F.blau, { dicke: 2 });
       if (vy > 1) c.pfeil(x, y, x, y + vy * k, c.F.blau, { dicke: 2 });
       if (vy > 1 && s.v) c.pfeil(x, y, x + s.v * k, y + vy * k, c.F.blau, { dicke: 4 });
     }
     c.text('gelb: fällt', 8, 12, { aus: 'left', gr: 12 }); c.text('violett: geworfen', c.b - 8, 12, { aus: 'right', gr: 12 });
+    c.text('graue Punkte: alle 0,2 s', c.b - 8, 29, { aus: 'right', gr: 12, farbe: c.F.grau, grund: true });
   },
 });

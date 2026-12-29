@@ -32,7 +32,7 @@ export default {
       ] },
     ] },
     { titel: 'Energie im Kondensator', teile: [
-      'Beim Laden muss jede weitere Portion Ladung gegen die Spannung transportiert werden, die schon da ist. Die Spannung wächst gleichmäßig mit der Ladung. Die Arbeit ist die Fläche unter der Geraden im $Q$-$U$-Diagramm, also ein Dreieck:',
+      'Beim Laden muss jede weitere Portion Ladung gegen die Spannung transportiert werden, die schon da ist. Die Spannung wächst gleichmäßig mit der Ladung. Die Arbeit ist die Fläche unter der Geraden, wenn du $U$ über $Q$ aufträgst, also ein Dreieck:',
       { art: 'formel', tex: 'W = \\frac{1}{2} Q U = \\frac{1}{2} C U^2 = \\frac{Q^2}{2C}', groessen: [['W', 'Energie des geladenen Kondensators', 'J']] },
       'Diese Energie steckt im **elektrischen Feld** zwischen den Platten. Deshalb ist der Kondensator ein **Energiespeicher**. Er kann viel weniger Energie speichern als ein Akku gleicher Größe, sie aber sehr schnell abgeben und sehr oft neu geladen werden: im Fotoblitz, im Defibrillator oder im Standlicht eines Fahrrads.',
       { art: 'irrtum', falsch: 'Beim doppelten Spannungswert speichert ein Kondensator doppelt so viel Energie.', richtig: 'Er speichert viermal so viel, denn die Ladung verdoppelt sich und jede Ladung bringt auch die doppelte Energie mit: $W = \\frac12 C U^2$.' },

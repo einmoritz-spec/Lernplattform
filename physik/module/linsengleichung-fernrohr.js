@@ -18,9 +18,11 @@ export default (el) => sim(el, {
       const P = [x1, m + y], F = [xF, m + zF], y2 = m + zF + ((zF - y) * (x2 - xF)) / (xF - x1);
       strahl(c, 4, P[1] - T * (x1 - 4), P[0], P[1], c.F.orange, 2);
       strahl(c, P[0], P[1], F[0], F[1], c.F.orange, 2);
-      strahl(c, F[0], F[1], x2, y2, c.F.orange, 2);
+      // Pfeilspitzen nur am mittleren Strahl, sonst überdecken sie sich
+      const kurz = y ? (...a) => c.linie(...a) : (...a) => strahl(c, ...a);
+      kurz(F[0], F[1], x2, y2, c.F.orange, 2);
       const steig = -zF / (s.o * k), l = Math.min(c.b - 4 - x2, 60, (c.h * 0.3) / Math.abs(steig));
-      strahl(c, x2, y2, x2 + l, y2 + steig * l, c.F.violett, 2);
+      kurz(x2, y2, x2 + l, y2 + steig * l, c.F.violett, 2);
     }
     c.pfeil(xF, m, xF, m + zF, c.F.rot, { dicke: 3 });
     c.text('Objektiv', x1, c.h - 12, { grund: true }); c.text('Okular', Math.min(x2, c.b - 30), 14, { grund: true });

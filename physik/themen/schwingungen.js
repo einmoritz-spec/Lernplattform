@@ -38,7 +38,7 @@ export default {
       { art: 'merke', titel: 'Lineares Kraftgesetz', text: 'Ist die Rückstellkraft proportional zur Auslenkung und ihr entgegen gerichtet, schwingt der Körper harmonisch. Ein solches System heißt **harmonischer Oszillator**.' },
       { art: 'formel', tex: 'T = 2\\pi \\sqrt{\\frac{m}{D}}', groessen: [['T', 'Periodendauer', 's'], ['m', 'Masse', 'kg'], ['D', 'Federkonstante', 'N/m']] },
       'Die Periodendauer hängt nicht von der Amplitude ab. Beim senkrechten Federschwinger verschiebt die Gewichtskraft nur die Ruhelage, die Formel bleibt.',
-      'Beim Schwingen wandelt sich Energie um: In den Umkehrpunkten steckt alles als Spannenergie in der Feder, in der Ruhelage als Bewegungsenergie im Körper. Ohne Reibung bleibt die Summe $E = \\frac{D}{2} y_{max}^2 = \\frac{m}{2} v_{max}^2$ gleich.',
+      'Beim Schwingen wandelt sich Energie um: In den Umkehrpunkten steckt alles als Spannenergie in der Feder, in der Ruhelage als Bewegungsenergie im Körper. Beim senkrechten Schwinger zählt die Höhenenergie mit, gerechnet wird dann ab der Ruhelage. Ohne Reibung bleibt die Summe $E = \\frac{D}{2} y_{max}^2 = \\frac{m}{2} v_{max}^2$ gleich.',
       { art: 'modul', laden: () => import('../module/schwingungen-feder.js'), titel: 'Federschwinger mit Energie', text: 'Vervierfache die Masse und vergleiche die Periodendauer. Ändere dann nur die Amplitude.' },
       'Das Modell hat Grenzen. Eine überdehnte Feder folgt nicht mehr dem hookeschen Gesetz, Reibung nimmt Energie weg, und eine schwere Feder schwingt selbst mit.',
       { art: 'mehr', titel: 'Herleitung der Periodendauer', teile: [

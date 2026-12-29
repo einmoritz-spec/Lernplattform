@@ -34,7 +34,7 @@ export default (el) => sim(el, {
     const mm = steig(s.x), a = Math.atan((mm * m * W) / L);
     c.ctx.save(); c.ctx.translate(X(s.x), Y(y(s.x))); c.ctx.rotate(-a); c.kasten(-11, -15, 22, 11, c.F.violett, { r: 3 }); c.kreis(-6, -4, 4, c.F.text); c.kreis(6, -4, 4, c.F.text); c.ctx.restore();
     const e = energie(s), bx = 118, bl = c.b - bx - 62;
-    [['Lage', e.pot, c.F.tuerkis], ['Bewegung', e.kin, c.F.blau], ['innere', e.innen, c.F.braun]].forEach(([n, w, f], i) => {
+    [['Lage', e.pot, c.F.tuerkis], ['Bewegung', e.kin, c.F.blau], ['Wärme', e.innen, c.F.braun]].forEach(([n, w, f], i) => {
       const yy = 228 + i * 40;
       c.text(n, bx - 8, yy, { aus: 'right' }); c.kasten(bx, yy - 11, bl, 22, c.F.grund, { r: 4 });
       if (w > 1) c.kasten(bx, yy - 11, Math.min(1, w / e.E0) * bl, 22, f, { r: 4 });

@@ -35,6 +35,7 @@ export default (el) => sim(el, {
     const b = Math.abs(e.i);
     if (b > 0.06) {
       c.ctx.globalAlpha = b; c.ctx.beginPath(); c.ctx.ellipse(x2, m, 28, 50, 0, 0, 7); c.ctx.strokeStyle = c.F.orange; c.ctx.lineWidth = 1 + 2 * b; c.ctx.setLineDash([5, 4]); c.ctx.stroke(); c.ctx.setLineDash([]); c.ctx.globalAlpha = 1;
+      c.text('B-Feld', x2, unten + 14, { gr: 12, farbe: c.F.orange, grund: true });
       const xm = (x1 + x2) / 2, len = 8 + 18 * b, d = e.i > 0 ? -1 : 1; // i > 0: oben zum Kondensator hin
       c.pfeil(xm - d * len / 2, oben, xm + d * len / 2, oben, c.F.orange, { dicke: 4 });
     }

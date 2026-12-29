@@ -10,7 +10,7 @@ export default (el) => sim(el, {
   wahl: [{ id: 'probe', name: 'Probeladung', werte: { p: '+2 nC', m: '−2 nC' }, wert: 'p' }],
   regler: [{ id: 'U', name: 'Spannung zwischen den Platten', min: 100, max: 1000, schritt: 100, wert: 600, einheit: 'V' }, { id: 'd', name: 'Plattenabstand', min: 4, max: 10, schritt: 1, wert: 8, einheit: 'cm' }],
   zieh: (s, x, y, art, c) => { const g = geo(c, s); s.u = Math.max(0.03, Math.min(0.97, (x - g.x0) / g.b)); s.v = Math.max(0.08, Math.min(0.92, (y - g.o) / g.h)); if (Math.abs(s.u - s.u0) < 0.025) s.u = s.u0; },
-  anzeige: (s) => { const w = werte(s); return [['Feldstärke E', `${de(w.E, 0)} V/m`], ['Weg längs des Feldes', `${de(w.weg * 100, 1)} cm`], ['Arbeit des Feldes', `${de(w.W * 1e6, 3)} µJ`], ['Änderung von E_pot', `${de(-w.W * 1e6, 3)} µJ`]]; },
+  anzeige: (s) => { const w = werte(s); return [['Feldstärke E', `${de(w.E, 0)} V/m`], ['Weg längs des Feldes', `${de(w.weg * 100, 1)} cm`], ['Arbeit des Feldes', `${de(w.W * 1e6, 3)} µJ`], ['Änderung von E<sub>pot</sub>', `${de(-w.W * 1e6, 3)} µJ`]]; },
   zeichne(c, s) {
     const g = geo(c, s), X = (u) => g.x0 + u * g.b, Y = (v) => g.o + v * g.h, w = werte(s);
     for (let i = 1; i < 6; i++) { const y = Y(i / 6); c.ctx.globalAlpha = 0.4; c.pfeil(g.x0 + 8, y, g.x0 + g.b - 8, y, c.F.tuerkis, { dicke: 1.4 }); c.ctx.globalAlpha = 1; }

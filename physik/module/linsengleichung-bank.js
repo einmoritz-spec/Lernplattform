@@ -13,7 +13,7 @@ export default (el) => sim(el, {
   alt: 'Optische Bank mit Gegenstand, Sammellinse und Schirm. Drei Strahlen von der Spitze des Gegenstands treffen den Schirm.', hoehe: (b) => Math.max(250, Math.min(340, b * 0.55)),
   regler: [{ id: 'f', name: 'Brennweite f', min: 5, max: 20, schritt: 1, wert: 10, einheit: 'cm' }, { id: 'g', name: 'Gegenstandsweite g', min: 6, max: 60, schritt: 1, wert: 30, einheit: 'cm' }, { id: 'x', name: 'Abstand Linse bis Schirm', min: 5, max: 60, schritt: 0.5, wert: 25, einheit: 'cm' }],
   ziehAchse: 'x', zieh: (s, x, y, art, c) => { if (art !== 'ab') { const k = (c.b - 24) / 122; s.x = Math.max(5, Math.min(60, Math.round(((x - 12) / k - 61) * 2) / 2)); } },
-  anzeige: (s) => { const r = rechne(s), scharf = r.fleck < 0.25; return [['Bild auf dem Schirm', r.b < 0 ? 'keins möglich' : scharf ? 'scharf' : 'unscharf'], ['Fleck je Punkt', `${de(r.fleck, 1)} cm`], ...(scharf && r.b > 0 ? [['Bildweite b', `${de(s.x, 1)} cm`], ['Bildhöhe B', `${de((G * s.x) / s.g, 1)} cm`]] : [])]; },
+  anzeige: (s) => { const r = rechne(s), scharf = r.fleck < 0.25; return [['Bild auf dem Schirm', r.b < 0 || r.b === Infinity ? 'keins möglich' : scharf ? 'scharf' : 'unscharf'], ['Fleck je Punkt', `${de(r.fleck, 1)} cm`], ...(scharf && r.b > 0 ? [['Bildweite b', `${de(s.x, 1)} cm`], ['Bildhöhe B', `${de((G * s.x) / s.g, 1)} cm`]] : [])]; },
   zeichne(c, s) {
     const r = rechne(s), k = (c.b - 24) / 122, m = c.h * 0.44, ky = (c.h * 0.38) / 4.5;
     const X = (v) => 12 + (v + 61) * k, Y = (v) => m - v * ky;
