@@ -6,7 +6,7 @@ module.exports = {
   id: "tannenhaeher", name: "Tannenhäher", laenge_cm: 33,
   gestalt: { ruecken: .3, kehle: .7, rumpf: [1.14, .86, .87], haltung: 12, kopf: .78, hals: [.5, .55], nacken: 0, scheitel: -.08, stirn: -.08, bein: 1.05, beindicke: 1.25, borsten: 0 },
   schwanz: { l: 1.25, b: 1.3, winkel: -53, stufe: .16 },
-  fluegel: { l: 1.3, spitz: .08, hoch: .47, fall: -.12, g: 1.42 },
+  fluegel: { l: 1.3, spitz: .2, hoch: .47, fall: -.12, g: 1.42, breit: .76 },
   schnabel: { l: 1.6, h: 1.85, b: 1.2, kegel: .15, bogen: .08, oben: [40, 40, 44], unten: [48, 46, 50] },
   auge: { r: .88, iris: [62, 34, 22], ring: [176, 164, 148] }, beinfarbe: [40, 39, 42],
   farben: { ruecken: B, buerzel: [62, 46, 38], oberschwanz: S, brust: B, bauch: [94, 68, 50], flanke: [92, 64, 46], steiss: W, kehle: [110, 92, 80], halsseite: B, nacken: [62, 44, 35], scheitel: K, stirn: K, zuegel: [186, 176, 162], kopf: [92, 72, 60] },
