@@ -20,8 +20,8 @@
     ohr: { ort: [18.6, 20.6, 4.1], laenge: 2.8, breite: 3.1, winkel: 26, aus: 48, dreh: 62, bauch: .7, rund: .5, tief: .4, haar: .7, farbe: (t, x, inn, w) => inn ? M("#4a3c32", "#6b5848", w) : M("#7a6a5a", "#574a40", w) },
     auge: { ort: [24, 18.9], r: .82, farbe: "#150e0a", ring: "#1e1612", pupille: .6, hoch: .9 }, nase: { ort: [31.4, 16.4], r: [1, 1.1, 1.5], winkel: -15, farbe: "#1f1a18", glanz: .7 }, farbe, zusatz,
     haltungen: { ruhe: { vr: { x: -2.6 }, hr: { x: 3 } }, gucken: { gier: -60, hals: [5, 5] }, kopfhoch: { hals: [16, 12], kopf: -10, brust: 6 }, fressen: { y: -.4, nick: -5, brust: -8, hals: [-16, -10], kopf: 14 },
-      maennchen: { y: 6, x: -6, nick: 66, lende: 6, brust: 4, hals: [-14, -20], kopf: -36, schwanz: [-62, -8, 0], vl: { frei: [6, 40, -26, -60] }, vr: { frei: [-2, 32, -32, -66] }, hl: { x: 2 }, hr: { x: 4 } },
-      pfeifen: { y: 6, x: -6, nick: 66, lende: 6, brust: 4, hals: [-12, -18], kopf: -30, kiefer: -20, schwanz: [-62, -8, 0], vl: { frei: [6, 40, -26, -60] }, vr: { frei: [-2, 32, -32, -66] }, hl: { x: 2 }, hr: { x: 4 } } },
+      maennchen: { y: 6, x: -6, nick: 66, lende: 6, brust: 4, hals: [-14, -20], kopf: -36, schwanz: [-62, -8, 0], vl: { frei: [34, 78, 30, -10] }, vr: { frei: [26, 70, 22, -18] }, hl: { x: 2 }, hr: { x: 4 } },
+      pfeifen: { y: 6, x: -6, nick: 66, lende: 6, brust: 4, hals: [-12, -18], kopf: -30, kiefer: -20, schwanz: [-62, -8, 0], vl: { frei: [34, 78, 30, -10] }, vr: { frei: [26, 70, 22, -18] }, hl: { x: 2 }, hr: { x: 4 } } },
     wege: { gucken: ["ruhe", 5], kopfhoch: ["ruhe", 3], fressen: ["ruhe", 5], maennchen: ["ruhe", 8], pfeifen: ["maennchen", 2] }, gang: { schritt: { schritt: 13, hub: 3 }, galopp: { schritt: 22, hub: 4.5, biegen: 10 } },
   });
 }
