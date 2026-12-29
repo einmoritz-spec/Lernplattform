@@ -143,7 +143,10 @@ const ZEICHEN = {
   beispiel: strich('M12 3a4 4 0 0 1 4 4v10a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4zM8 9h8M8 15h8'),
   lesen: strich('M8 6h12M8 12h12M8 18h12M3.500 6v.01M3.500 12v.01M3.500 18v.01'), regeln: strich('M9 9a3 3 0 1 1 4.500 2.600c-1 .6-1.500 1.200-1.500 2.400M12 17.800v.2M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19z')
 };
-const faerbe = (c) => { document.body.style.setProperty('--grund', c); $('meta[name="theme-color"]').content = c; };   // auch die Leiste des Handys oben
+let grundton = '#ecdcb6';
+const leistenFarbe = (c = grundton) => { grundton = c; $('meta[name="theme-color"]').content = window.Dunkel?.sichtbar() && !document.body.matches('.nachtseite,.nachtspiel,.festseite,.festspiel') ? '#171022' : c; };
+document.addEventListener('gs-darstellung', () => leistenFarbe());
+const faerbe = (c) => { document.body.style.setProperty('--grund', c); leistenFarbe(c); };   // auch die Leiste des Handys oben
 const ruhig = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
 let nachLesen = null, nachMale = null;   // zeichnet das offene Spiel neu, wenn das Gerät gedreht oder das Fenster umgebaut wird
 APP.addEventListener('change', () => nachMale?.());
@@ -323,14 +326,14 @@ function beispiel(f, gesehen) {
 function mehr(f, { tu, streicht: stelle, bilder }) {
   let d = $('#mehr'); if (!d) { d = document.createElement('dialog'); d.id = 'mehr'; d.setAttribute('aria-label', 'Mehr'); document.body.append(d); }
   const zeile = (t, wort) => `<button data-m="${t}">${ZEICHEN[t] || TEILEN}<span>${wort}</span></button>`, kopf = (t) => `<div class="dk"><h2>${t}</h2><button data-m="zu" aria-label="Schließen">${KREUZ}</button></div>`;
-  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label><label class="hilfe"><span>Detailreiche Bilder<small>Aus: schlichte Gegenstände im Plan und auf dem Arbeitsblatt.</small></span><input type="checkbox" role="switch" data-bilder${Krimi.bilder.stil == 'alt' ? '' : ' checked'}></label>${zeile('regeln', 'So geht es')}${f.beispiel ? zeile('beispiel', 'Beispiel ansehen') : ''}${f.ohneBlatt ? '' : zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
+  let sicher = false; const liste = () => { d.innerHTML = `${kopf('Mehr')}<label class="hilfe"><span>Reihen und Spalten ausstreichen<small>Kleine Kreuze zeigen, wo niemand mehr sein kann.</small></span><input type="checkbox" role="switch"${streicht ? ' checked' : ''}></label><label class="hilfe"><span>Detailreiche Bilder<small>Aus: schlichte Gegenstände im Plan und auf dem Arbeitsblatt.</small></span><input type="checkbox" role="switch" data-bilder${Krimi.bilder.stil == 'alt' ? '' : ' checked'}></label><label class="hilfe"><span>Dunkles Design<small>Gilt auch für Grundschule, Mathe und Englisch.</small></span><input type="checkbox" role="switch" data-dunkel${window.Dunkel?.an() ? ' checked' : ''}></label>${zeile('regeln', 'So geht es')}${f.beispiel ? zeile('beispiel', 'Beispiel ansehen') : ''}${f.ohneBlatt ? '' : zeile('blatt', 'Arbeitsblatt drucken')}${zeile('teilen', 'Teilen')}${zeile('neu', 'Von vorn anfangen')}${zeile('zeig', sicher ? '<b>Wirklich zeigen? Noch einmal tippen.</b>' : 'Lösung zeigen')}`; };
   d.onclick = (e) => {
     const t = e.target.closest('[data-m]')?.dataset.m; if (e.target == d || t == 'zu') return d.close(); if (!t) return;
     if (t == 'regeln') { d.innerHTML = kopf('So geht es') + `<p class="neben">${gilt(f)} ${regel(f)}</p>${woerter(f)}` + regeln(f); d.scrollTop = 0; return; }
     if (t == 'zeig' && !sicher) { sicher = true; liste(); $('[data-m="zeig"]', d).focus(); return; }
     d.close(); if (t == 'teilen') teile(); else tu(t);
   };
-  d.onchange = (e) => ('bilder' in e.target.dataset ? bilder : stelle)(e.target.checked);
+  d.onchange = (e) => 'dunkel' in e.target.dataset ? null : ('bilder' in e.target.dataset ? bilder : stelle)(e.target.checked);
   liste(); d.showModal();
 }
 

@@ -13,6 +13,7 @@ export class Raum3D {
     this.canvas.className = 'raum-canvas';
     huelle.append(this.canvas);
     this.ctx = this.canvas.getContext('2d');
+    window.Dunkel?.stift(this.ctx, () => this.zeichne());
     this.objekte = [];
     this.festBereich = null;
     this.bereich = bereich;

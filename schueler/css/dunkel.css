@@ -1,0 +1,61 @@
+/* Erzeugt von gemeinsam/tools/dunkel_bauen.js, nicht von Hand ändern (Einzelheiten: gemeinsam/tools/dunkel/schueler.css) */
+@media screen{
+html.gs-dunkel{color-scheme:dark}
+html.gs-dunkel{--tinte:#e8edf6;--leise:#9aa6ba;--linie:#2b3446;--blau:#86abff;--rot:#ff8fa3;--gruen:#5fdca0}
+:where(html.gs-dunkel) body{background:#0f131c;color:var(--tinte)}
+:where(html.gs-dunkel) .kopf{background:#181e2b;border-bottom:1px solid var(--linie)}
+:where(html.gs-dunkel) .marke{color:inherit;text-decoration:none}
+:where(html.gs-dunkel) .zeichen{background:var(--tinte)}
+:where(html.gs-dunkel) .zeichen svg{fill:none;stroke:#181e2b}
+:where(html.gs-dunkel) #kopfnav button{border:0;background:none;color:var(--leise)}
+:where(html.gs-dunkel) main{outline:0}
+:where(html.gs-dunkel) .leise{color:var(--leise)}
+:where(html.gs-dunkel) .klein{color:var(--leise)}
+:where(html.gs-dunkel) button,:where(html.gs-dunkel) a.knopf{border:1px solid #46536c;background:#181e2b;color:var(--tinte)}
+:where(html.gs-dunkel) button:hover,:where(html.gs-dunkel) a.knopf:hover{background:#232b3b}
+:where(html.gs-dunkel) a.knopf{text-decoration:none}
+:where(html.gs-dunkel) button.haupt{background:#2f66ea;border-color:#2f66ea;color:#ffffff}
+:where(html.gs-dunkel) button.haupt:hover{background:#3f74f2}
+:where(html.gs-dunkel) button.weg{color:var(--rot)}
+:where(html.gs-dunkel) button.link{border:0;background:none;color:var(--blau)}
+:where(html.gs-dunkel) :focus-visible{outline:3px solid #2f497f}
+:where(html.gs-dunkel) .karte{background:#181e2b;border:1px solid var(--linie)}
+:where(html.gs-dunkel) .liste{background:#181e2b;border:1px solid var(--linie)}
+:where(html.gs-dunkel) .liste li+li{border-top:1px solid #2b3446}
+:where(html.gs-dunkel) .zeile{color:inherit;text-decoration:none}
+:where(html.gs-dunkel) .zeile:hover{background:#232b3b}
+:where(html.gs-dunkel) .zeile>i{color:var(--leise)}
+:where(html.gs-dunkel) .balken{fill:var(--blau)}
+:where(html.gs-dunkel) .balken .null{fill:#2b3446}
+:where(html.gs-dunkel) .chip{background:#232b3b}
+:where(html.gs-dunkel) .punkt{background:#5a6880}
+:where(html.gs-dunkel) .rot{background:#f43f5e}
+:where(html.gs-dunkel) .gelb{background:#f59e0b}
+:where(html.gs-dunkel) .gruen{background:#10b981}
+:where(html.gs-dunkel) .zurueck{color:var(--leise);text-decoration:none}
+:where(html.gs-dunkel) .wahl{background:#46536c}
+:where(html.gs-dunkel) .wahl button{border:0;background:none;color:var(--leise)}
+:where(html.gs-dunkel) .wahl [aria-pressed=true]{background:#181e2b;color:var(--tinte);box-shadow:0 1px 3px rgba(0,0,0,0.39)}
+:where(html.gs-dunkel) .zahlen div{background:#181e2b;border:1px solid var(--linie)}
+:where(html.gs-dunkel) .zahlen dt{color:var(--leise)}
+:where(html.gs-dunkel) .eintraege>li+li{border-top:1px solid #2b3446}
+:where(html.gs-dunkel) .falsch{color:var(--rot)}
+:where(html.gs-dunkel) .richtig{color:var(--gruen)}
+:where(html.gs-dunkel) .hinweis{background:#232b3b;color:#f9ca6c}
+:where(html.gs-dunkel) input,:where(html.gs-dunkel) select{border:1.5px solid #46536c;background:#181e2b;color:var(--tinte)}
+:where(html.gs-dunkel) fieldset{border:0}
+:where(html.gs-dunkel) .fehler{color:var(--rot)}
+:where(html.gs-dunkel) .auch{border-top:1px solid #2b3446}
+:where(html.gs-dunkel) dialog{border:0;color:inherit;box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+:where(html.gs-dunkel) dialog::backdrop{background:rgba(15,23,42,.45)}
+:where(html.gs-dunkel) .code{background:#232b3b}
+:where(html.gs-dunkel) #toast{background:var(--tinte);color:#0f172a}
+html.gs-dunkel .zeichen svg{stroke:#0f172a}
+html.gs-dunkel .balken{fill:#6f9bff}
+html.gs-dunkel .balken .null{fill:#313c51}
+html.gs-dunkel .wahl{background:#232b3b}
+html.gs-dunkel .wahl [aria-pressed=true]{background:#3a465d;box-shadow:none}
+html.gs-dunkel dialog{background:#181e2b}
+html.gs-dunkel dialog::backdrop{background:rgba(5,8,14,.6)}
+html.gs-dunkel .qr{background:#fff;border-radius:10px}
+}

@@ -19,6 +19,7 @@ export class Plane {
   constructor(canvas, view) {
     this.canvas = canvas;
     this.ctx = canvas.getContext('2d');
+    window.Dunkel?.stift(this.ctx); // dunkles Design: gemeinsam/dunkel.js
     this.view = view;
     this.w = 1; this.h = 1;
   }

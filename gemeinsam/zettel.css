@@ -120,6 +120,7 @@ body.zt-setzen,body.zt-setzen *{cursor:crosshair!important}
 body.ab-dunkel .zt-tip{background:rgba(40,44,52,.94);color:#c3c7ce}
 /* Sammlung als Overlay (Mathe, Englisch) */
 .zt-ov{--karte:#fff;--linie:#e3e0d8;--grau:#7b818b;--tinte:#1e2633;--flaeche:#f1efe9;--papier:#faf8f4;--hell:#a3a8b0;position:fixed;inset:0;z-index:119;display:grid;place-items:center;padding:28px;background:rgba(20,24,32,.38);font-family:Nunito,system-ui,sans-serif;color:var(--tinte)}
+html.gs-dunkel .zt-ov{--karte:#232b3b;--linie:#38445c;--grau:#a7b2c6;--tinte:#eef1f8;--flaeche:#2c374c;--papier:#181e2b;--hell:#7c879c}
 .zt-ov-box{position:relative;width:min(1100px,100%);max-height:100%;overflow:auto;padding:22px 30px 10px;border-radius:16px;background:var(--papier);box-shadow:0 20px 60px rgba(0,0,0,.3)}
 .zt-ov-zu{position:absolute;top:14px;right:14px;width:34px;height:34px;display:grid;place-items:center;border:0;border-radius:10px;background:none;color:var(--grau);cursor:pointer}
 .zt-ov-zu:hover{background:var(--flaeche);color:var(--tinte)}

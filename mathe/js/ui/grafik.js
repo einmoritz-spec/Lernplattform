@@ -32,6 +32,7 @@ export class Grafik {
     huelle.querySelector('[data-z="raus"]').onclick = () => this.zoomUm(1.25);
     huelle.querySelector('[data-z="null"]').onclick = () => { this.kam = { cx: this.start.x, cy: this.start.y, zoom: 1 }; this.neu(); this.beiAnsicht?.(); };
     this._gesten();
+    this.canvas.dunkelNeu = () => this.zeichne();
     new ResizeObserver(() => this.neu()).observe(huelle);
   }
 

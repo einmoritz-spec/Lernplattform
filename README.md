@@ -44,6 +44,14 @@ Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalt
 
 `schueler/` zeigt der Lehrkraft, was ihre Nachhilfeschüler in Mathe und Englisch geübt haben. `gemeinsam/fortschritt.js` verbindet das Schülergerät und meldet verschlüsselt an den Worker in `schueler-sync/` (Aufbau, Schlüssel, Löschfristen und Betrieb: `schueler-sync/README.md`). Neue Übungsarten melden über `window.LPMelden.eintrag(…)`, ohne Verbindung wird nichts mitgeschrieben.
 
+## Dunkles Design
+
+Ein Schalter für alles: `gemeinsam/dunkel.js` setzt `gs-dunkel` am `<html>` (Speicher `gsp.dunkel`, wie in der Grundschule) und schaltet offene Seiten in anderen Tabs mit um. Der Schalter steht in Mathe und Englisch im Menü, im Krimi unter „Mehr“, in Meine Schüler in den Einstellungen. Gedruckt wird immer hell. Sudoku hat eine eigene Einstellung.
+- **Nach jeder Änderung an einem Stylesheet** von `mathe/`, `englisch/` oder `schueler/`: `node gemeinsam/tools/dunkel_bauen.js`. Das baut die `css/dunkel.css` aus den hellen Farben neu, nicht von Hand ändern. Farben: `gemeinsam/tools/dunkel/farben.js`, Handgeschriebenes je Fach: `gemeinsam/tools/dunkel/<fach>.css`. Danach für Englisch `node englisch/tools/index.mjs`.
+- `krimi/dunkel.css` ist von Hand geschrieben: Ränder heißen dort `--rand`, gefüllte Knöpfe `--voll` und `--aufvoll`.
+- Zeichnungen auf Canvas: `Dunkel.stift(ctx, neuZeichnen)` übersetzt die hellen Farben.
+- **Prüfen:** `node gemeinsam/tools/dunkel_test.js` (Server auf Port 8765).
+
 ## Bildschirmtastatur
 
 `gemeinsam/tastatur.js` + `tastatur-belegung.js` + `tastatur.css` (bisher in Englisch eingebunden): eigene Tastatur für Handy und Tablet statt der Gerätetastatur – kleiner, ohne Wortvorschläge und Autokorrektur. Am PC (Maus als Hauptzeiger) standardmäßig aus.

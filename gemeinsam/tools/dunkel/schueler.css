@@ -1,0 +1,9 @@
+/* Meine Schüler im Dunkeln: Einzelheiten von Hand */
+html.gs-dunkel .zeichen svg{stroke:#0f172a}
+html.gs-dunkel .balken{fill:#6f9bff}
+html.gs-dunkel .balken .null{fill:#313c51}
+html.gs-dunkel .wahl{background:#232b3b}
+html.gs-dunkel .wahl [aria-pressed=true]{background:#3a465d;box-shadow:none}
+html.gs-dunkel dialog{background:#181e2b}
+html.gs-dunkel dialog::backdrop{background:rgba(5,8,14,.6)}
+html.gs-dunkel .qr{background:#fff;border-radius:10px}

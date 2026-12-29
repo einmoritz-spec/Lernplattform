@@ -25,6 +25,7 @@ export class Plane {
   constructor(canvas, view) {
     this.canvas = canvas;
     this.ctx = canvas.getContext('2d');
+    window.Dunkel?.stift(this.ctx);
     this.view = view;
     this.w = 1; this.h = 1;
     this.size = null;
@@ -61,6 +62,7 @@ export class Plane {
     const dpr = this.dpr;
     const alt = this.ctx;
     this.ctx = canvas.getContext('2d');
+    window.Dunkel?.stift(this.ctx);
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     this.ctx.clearRect(0, 0, this.w, this.h);
     try { draw(); } finally { this.ctx = alt; }
