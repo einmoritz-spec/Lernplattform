@@ -5,10 +5,10 @@
     name: "Waldkauz", latein: "Strix aluco", laenge: 39, groesse: 62, nah: 4.6, steil: true, haken: true,
     kette: [[-6.6, 3.4, 2.2, 1], [-5, 6.2, 4.8, 1.02], [-2.2, 10.4, 6.4, 1.05], [.2, 15, 6.9, 1.07], [1.8, 19.4, 6.3, 1.06], [2.6, 22.6, 5.6, 1.06], [K[0], K[1], K[2], 1.06]],
     halsAb: 4.1, kopfAb: 5,
-    plus: [[-.4, 5.6, 2.3, 3.4, 3.4, 2.5, 2.4], [5.6, 25, 2.5, 2.35, 4.4, 3.2, 1.6], [8.7, 25.4, 2.5, .8, 2.6, 2.1, 1.1, true]],
+    plus: [[.1, 6.5, 2.2, 3.0, 2.9, 2.3, 2.2], [5.6, 25, 2.5, 2.35, 4.4, 3.2, 1.6], [8.7, 25.4, 2.5, .8, 2.6, 2.1, 1.1, true]],
     schnabel: { ort: [.92, -.20], winkel: -52, laenge: 2.2, unter: .74, form: [[0, .75, -.5, .6, -.2], [.3, .75, -.5, .55, -.24], [.6, .5, -.45, .38, -.3], [.8, .1, -.42, .24, -.42], [.93, -.3, -.7, .12, -.7], [1, -.7, -.85, .04, -.85]], farbe: () => "#bdb183", nase: false },
     auge: { ort: [A[1], A[0]], r: .235, farbe: "#2a1a12", ring: "#1a110d", pupille: .5, vor: -.42, vorn: {}, lid: { farbe: "#5b4636", oben: .52, neig: .16 } },
-    bein: { ort: [-1, 7.3, 2.8], lauf: 1.6, dicke: .75, zehe: 2.8, farbe: "#a89b86", hose: 2.3, hoseFarbe: "#b3a083", fuss: [.9, 0], neig: 6 },
+    bein: { ort: [-1, 7.3, 2.8], lauf: 1.6, dicke: .75, zehe: 2.8, farbe: "#a89b86", hose: 2.7, hoseFarbe: "#b3a083", fuss: [.9, 0], neig: 6 },
     feder: { kopf: .95, rumpf: 2.4 },
     strich(p, s) { const kx = (p[0] - K[0]) / K[2]; if (s < .86 || kx < .42) return [0, 0, 0]; const y = (p[1] - K[1]) / K[2] - A[0], z = Math.abs(p[2]) / K[2] - A[1], l = Math.hypot(y, z) || 1; return [0, y / l * 5, z / l * 5 * Math.sign(p[2] || 1)]; },
     farbe(p) {

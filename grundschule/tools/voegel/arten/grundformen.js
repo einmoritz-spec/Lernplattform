@@ -50,7 +50,7 @@ function eulengesicht(a, p, A, F0) {
     c = M(c, F0.augenring ?? "#4b3a2e", weich((F0.augenweit ?? .36) + .05, (F0.augenweit ?? .36) - .10, e + tupf * .25));
     if (F0.zuegel) c = M(c, F0.zuegel, linie([[A[1] - .10, A[0] - .06], [.13, -.20]], Z, y, F0.zuegelBreit ?? .08, .6));
     for (const P of F0.brauen || BRAUEN) c = M(c, F0.braue, linie(P, Z, y, F0.braueBreit ?? .075, .45));
-    c = M(c, F0.rand, weich(ab - .035, ab + .015, d + tupf * .12)); if (F0.saumhell) c = M(c, F0.saumhell, weich(ab + rb * .55, ab + rb * .8, d + tupf * .2)); return c;
+    c = M(c, F0.rand, weich(ab - .035, ab + .015, d + tupf * .12)); if (F0.saumhell) c = M(c, F0.saumhell, weich(ab + rb * .55, ab + rb * .8, d + tupf * .2) * weich(.30, .52, kx + tupf * .5)); return c;
   };
   return { c: (t, q) => { const u = (t - .25) * zug - .42 * l0 / kr * 0; return V.mul(farbe(ky + dy / L * u, kz + dz / L * u), 1 + (w * 7 % 1 - .5) * .10); }, b: mitte ? .10 : .13, l, heb: mitte ? .30 : .08 };
 }
