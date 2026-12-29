@@ -1,18 +1,18 @@
 /* Alpenmurmeltier. Plump und breit, flacher Scheitel, kurze runde Ohren, grauer Kopf mit heller Schnauze, dunkle Schwanzspitze. Einheit rund 1,2 cm */
 "use strict";
 const { bau, auf, M, schnurr } = require("../koerper.js"), mi = (a, b, t) => a + (b - a) * t;
-const NX = 21.75, NY = 16.2, AX = 17.7, AY = 18.1;
+const NX = 21.5, NY = 16.2, AX = 17.7, AY = 18.1;
 /* Kopf als Ganzes verschieben: kleiner = Hals kürzer */
 const DX = -2.1, DY = 0.3, k = (x, y, ...r) => [x + DX, y + DY, ...r];
 module.exports = bau({
   name: "Alpenmurmeltier", latein: "Marmota marmota", laenge_cm: 50, massstab: 1.2, bauart: "nager",
-  rumpf: [[-20.4, 9.6, 4.4, 2.8], [-18, 14.2, 2.8, 5.4], [-13, 17.0, 2.0, 7.0], [-7, 18.0, 2.0, 7.2], [-1, 17.7, 2.6, 6.5], [4.5, 17.3, 4.0, 5.6], [8.4, 16.8, 5.6, 4.7], [10.4, 16.0, 6.8, 4.0]],
+  rumpf: [[-20.4, 9.8, 5.6, 2.8], [-18, 14.2, 4.1, 5.4], [-13, 17.0, 2.9, 7.0], [-7, 18.0, 2.0, 7.2], [-1, 17.7, 2.6, 6.5], [4.5, 17.3, 4.0, 5.6], [8.4, 16.8, 5.6, 4.7], [10.4, 16.0, 6.8, 4.0]],
   hals: [[5, 11.0, 4.2, 4.3], [9, 13.4, 4.2, 4.0], k(12.2, 15.4, 3.6, 3.6)], halsgelenk: [4.4, 11.6], kopfgelenk: k(12.6, 15.9), kopfgross: 1.08, kopfmitte: k(17.2, 16.6, 0),
   kopf: [k(13.4, 16.4, 3.1, 3.2), k(16.0, 16.7, 3.05, 3.15), k(18.0, 16.2, 2.75, 2.65), k(19.5, 15.6, 2.35, 2.15), k(20.0, 15.4, 2.05, 1.6)],
-  backen: [k(16.0, 14.9, 1.5), [2.5, 1.9, 1.8], -12], nase: [k(NX, NY), [.48, .48, .74], -16], nasenfarbe: [36, 31, 31],
+  backen: [k(16.0, 14.9, 1.5), [2.5, 1.9, 1.8], -12], nase: [k(NX, NY), [.58, .50, .78], -16], nasenfarbe: [36, 31, 31],
   maul: { x: 19.5 + DX, y: x => 13.9 + DY + .12 * (x - DX - 19.5), kinn: 19.6 + DX, dick: .6, breit: .8, linie: [130, 112, 98] },
   teile: [{ k: "kopf", e: [k(16.6, 13.8, 0), [2.9, 1.35, 1.9], 6], w: 1.4 }, { k: "kopf", e: [k(19.8, 14.9, .92), [1.35, 1.05, .95], -8], w: .65, s: 1 }],
-  ohr: { ort: k(13.6, 18.7, 3.1), hoch: 1.3, breit: 1.25, dick: .38, neig: -24, aus: 26, dreh: 46, spitz: .02, fein: .6 },
+  ohr: { ort: k(13.6, 18.55, 3.05), hoch: 1.0, breit: 1.05, dick: .34, neig: -30, aus: 18, dreh: 46, spitz: .02, fein: .6 },
   auge: { ort: k(AX, AY, 2.35), r: .76, tief: .62, iris: [44, 29, 20], ring: [18, 13, 11], um: [88, 78, 70], rund: .75, pupille: .48, richt: [.42, .20, .88] },
   vorn: { g: [[6.0, 10.0, 2.9], [4.0, 6.0, 3.4], [5.8, 2.4, 3.0], [6.8, .9, 3.1]], r: [3.2, 1.9, 1.05, .82], flach: .76, fuss: "hand", lang: 2.3, breit: 1.25, dick: 1 },
   hinten: { g: [[-12.6, 8.8, 3.4], [-7.0, 5.8, 5.0], [-14.0, 1.7, 4.5], [-8.6, .9, 4.7]], r: [5.6, 3.4, 1.25, .98], flach: .6, fuss: "hand", lang: 2.6, breit: 1.4, dick: 1.05 },
@@ -34,7 +34,7 @@ module.exports = bau({
       x -= DX; y -= DY; const kn = Math.hypot(x - NX, y - NY, s); let c = [96, 87, 78], h = [156, 146, 132]; const st = auf(17.4, 19, y) * auf(1.4, 3.2, kn); c = M(c, [48, 42, 39], st * .85); h = M(h, [86, 78, 71], st * .85);
       const ba = Math.exp(-Math.pow((x - 15.8) / 2.2, 2) - Math.pow((y - 15.2) / 1.5, 2)); c = M(c, [122, 108, 90], ba * .7); h = M(h, [184, 170, 148], ba * .7);
       const e = Math.hypot((x - AX) / 1.7, (y - AY) / 1.2), li = auf(1.05, .7, e); c = M(c, [66, 57, 51], li * .6); h = M(h, [102, 90, 80], li * .6);
-      const sch = auf(3.0, 1.7, kn) * auf(17.4, 16.5, y); c = M(c, [172, 160, 144], sch * .9); h = M(h, [222, 212, 196], sch * .9); const nr = auf(1.0, .5, s) * auf(3.4, 2.2, kn) * auf(16.2, 16.7, y); c = M(c, [62, 53, 48], nr * .8); h = M(h, [96, 84, 75], nr * .8);
+      const sch = auf(3.8, 1.4, kn) * auf(17.6, 16.2, y); c = M(c, [172, 160, 144], sch * .9); h = M(h, [222, 212, 196], sch * .9); const nr = auf(1.0, .5, s) * auf(3.4, 2.2, kn) * auf(16.2, 16.7, y); c = M(c, [62, 53, 48], nr * .8); h = M(h, [96, 84, 75], nr * .8);
       const un = auf(14.6, 13.6, y); c = M(c, [138, 110, 78], un * .7); h = M(h, [204, 176, 134], un * .7);
       a = M(a, c, g.kopf); b = M(b, h, g.kopf); l += (.40 + 1.75 * auf(3, 10, kn) * auf(.9, 2.8, Math.hypot(x - AX, y - AY)) - l) * g.kopf; d += (.30 + .30 * auf(2.5, 10, kn) - d) * g.kopf; mel += (.4 * auf(3, 8, kn) - mel) * g.kopf; dunkel += (.25 * st - dunkel) * g.kopf; steif += (.2 - steif) * g.kopf;
     }
