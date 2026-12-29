@@ -35,10 +35,10 @@
       ruhe: { vr: { x: -5 }, hr: { x: 7 } },
       gucken: { gier: -55, hals: [5, 5] }, schnuppern: { hals: [10, 8], kopf: 8 },
       sitzen: { nick: 34, y: 3, x: -5, brust: 6, hals: [-10, -12], kopf: -14, schwanz: [-38, -8, 4, 4, 2], vl: { frei: [70, 100, 60, 30] }, vr: { frei: [64, 94, 54, 24] }, hl: { x: 4 }, hr: { x: 7 } },
-      schwimmen: { nick: -9, lende: 3, brust: 5, hals: [12, 8], kopf: -17, schwanz: [-14, -6, 0, 2, 2], vl: { frei: [-55, -75, -40, -40] }, vr: { frei: [-50, -70, -40, -40] }, hl: { frei: [-40, -60, -70, -60] }, hr: { frei: [-10, -20, -20, -10] } },
+      schwimmen: { nick: 5, lende: -2, brust: 0, hals: [12, 10], kopf: -24, schwanz: [-34, -10, 0, 2, 2], vl: { frei: [-55, -75, -40, -40] }, vr: { frei: [-50, -70, -40, -40] }, hl: { frei: [-40, -60, -70, -60] }, hr: { frei: [-10, -20, -20, -10] } },
     },
     wege: { gucken: ["ruhe", 5], schnuppern: ["ruhe", 3], sitzen: ["ruhe", 8] },
-    gang: { schritt: { schritt: 22, hub: 5 } }, wasserlinie: 20.5,
+    gang: { schritt: { schritt: 22, hub: 5 } }, wasserlinie: 26,
   };
   tier("biber", BIBER);
   tier("biber-ast", { ...BIBER, zusatz: t => { BIBER.zusatz(t); zweig(t); } });
