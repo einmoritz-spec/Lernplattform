@@ -11,5 +11,5 @@ module.exports = {
   schwinge: { hand: H, arm: F, schirm: F, handdecken: H, daumen: H, grosse: F, mittlere: F, kleine: F, unter: { c: [36, 36, 42] } },
   schwanzfedern: { alle: { c: [35, 37, 48] }, aussen: { c: [32, 34, 43] } },
   feder: .95, schiller: { ueberall: .07, a: [56, 70, 128], b: [76, 66, 130] },
-  wesen: { gang: "laufen", schlag: 5, wippen: 0 }
+  wesen: { gang: "laufen", schlag: 4.5, flugschwanz: -.1, gleiten: .3, wippen: 0, schwanz: .3, ruf: 4, gewichte: { knicksen: 0, picken: 3 } }
 };

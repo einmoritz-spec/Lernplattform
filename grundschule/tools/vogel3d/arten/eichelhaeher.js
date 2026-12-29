@@ -17,7 +17,7 @@ module.exports = {
     handdecken: BL, daumen: BL, grosse: { c: [36, 34, 38], nach: i => i < 4 ? BL : {} },
     mittlere: { c: [148, 106, 94] }, kleine: { c: [158, 112, 97] }, unter: { c: [150, 132, 122] } },
   schwanzfedern: { alle: { c: [34, 33, 37] }, aussen: { c: [46, 43, 46] } },
-  wesen: { gang: "huepfen", schlag: 7, wippen: .3 },
+  wesen: { gang: "huepfen", schlag: 5, flugschwanz: -.1, gleiten: .15, wippen: .3, schwanz: .4, ruf: 3, gewichte: { knicksen: .2 } },
   feder: .95,
   extra(o) { /* breiter Bartstreif vom Schnabelgrund schräg nach hinten unten, rosa Flanke bis an den Bürzel */
     o.misch([176, 132, 112], o.auf(.85, 1.15, o.z) * o.auf(-1.9, -1.3, o.x) * o.auf(-.4, -.9, o.x) * o.auf(3.9, 3.4, o.y));
