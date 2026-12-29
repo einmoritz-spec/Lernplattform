@@ -9,7 +9,7 @@ art("feldlerche", singvogel(gestellt(vergroessert(KLEINVOGEL, 1.42), -9, .25), {
   auge: { ort: [.42, .12], r: .145 },
   farbe(p) { return Vogel.fein(this, p, p => {
     const { x, y, v, kx, ky, w, r } = p, strich = (h, d, f = .5) => flaum(h, { muster: [d, 1, f], b: .3, l: 1.4 });
-    if (kx > -1.25 && ky > .46 - .10 * kx) return ky > .78 && kx < .15 && kx > -1.05 && w > .5 ? { ...strich(M("#8b7250", "#9b8260", w), "#33251a", .42), l: 2.3, b: .20, heb: .24 } : strich(M("#8b7250", "#9b8260", w), "#33251a", .45);
+    if (kx > -1.25 && ky > .46 - .10 * kx) return ky > .78 && kx < .15 && kx > -1.05 && w > .5 ? { ...strich(M("#8b7250", "#9b8260", w), "#33251a", .42), l: 1.7, b: .24, heb: .12 } : strich(M("#8b7250", "#9b8260", w), "#33251a", .45);
     /* heller Überaugenstreif läuft hinten um die braune Wange */
     if (linie([[.95, .22], [.4, .36], [-.3, .36], [-.95, .16]], kx, ky, .10, .4) > .5 || linie([[-.95, .16], [-1.02, -.35], [-.62, -.72]], kx, ky, .07, .4) > .5) return flaum(M("#c2b190", "#cfbf9f", w), { l: 1 });
     const W = [[.42, .04], [0, .13], [-.70, .10], [-.96, -.22], [-.66, -.56], [-.15, -.50], [.25, -.28]], wange = flaeche(W, kx, ky, .05);

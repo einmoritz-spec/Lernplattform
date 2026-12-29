@@ -12,7 +12,7 @@ art("rauchschwalbe", {
     const { x, y, v, w, r } = p, q = (r - .5) * .22, b = .34, kx = p.kx + (w * 7 % 1 - .5) * .13, ky = p.ky + (w * 13 % 1 - .5) * .13;
     /* oben stahlblau glänzend, Stirn und Kehle kastanienrot, dunkles Brustband, Bauch rahmweiß */
     if (kx > .74 && ky > -.05 && ky < .72 || flaeche([[1.8, -.18], [.72, -.22], [.12, -.42], [-.12, -.85], [.15, -1.3], [1.2, -1.75], [2, -1.2]], kx + q * .4, ky + q * .4, .06) > .5) return { c: M("#74301f", "#87402b", w), b };
-    if (kx > -.35 && ky < -.7 && ky > -2.25 + Math.min(.5, Math.abs(p.z) * .4) && x > .9) return { c: M("#171c31", "#212945", w), b, glanz: .9 };
+    if (kx > -1.5 && ky < -.7 && ky > -2.25 + Math.min(.5, Math.abs(p.z) * .4) && x > .9) return { c: M("#171c31", "#212945", w), b, glanz: .9 };
     if (kx > -1.4 && ky > -1.1 || v > .12 + q) return { c: M("#161f38", "#212e50", w), b, glanz: 1.1 };
     return { c: M(M("#cfc0ad", "#ddd1c1", w), M("#c4a68a", "#d0b498", w), weich(1, -2.6, x)), b };
   },
