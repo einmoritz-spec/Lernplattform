@@ -384,7 +384,8 @@
       const weitere = `<details class="zw-weitere-ops" data-auf="weitere" ${opsAuf.weitere ? "open" : ""}><summary>Weitere Operatoren</summary><div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div></details>`;
       if (fach === "schulgarten") return LZ.schulgarten.operatoren.gruppen.map(g => `<div class="zw-op-g"><span data-tip="${esc(LZ.schulgarten.operatoren.tip)} (Thüringer Lehrplan Schulgarten, S. 6–7)">${esc(g.name)}</span>${g.verben.map(([v, f]) => opKnopf(v, `data-fk="${f}"`)).join("")}</div>`).join("") + weitere;
       if (fach === "werken") return `<div class="zw-op-g"><span data-tip="Tätigkeiten der technischen Denk- und Arbeitsweisen (Thüringer Lehrplan Werken, S. ${LZ.werken.taetigkeiten.seite})">Tätigkeiten</span>${LZ.werken.taetigkeiten.liste.map(v => opKnopf(v)).join("")}</div>` + weitere;
-      if (fach === "musik" || fach === "kunst") return `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
+      if (fach === "kunst") return LZ.kunst.operatoren.gruppen.map(g => `<div class="zw-op-g"><span data-tip="${esc(g.tip)} (Thüringer Lehrplan Kunsterziehung, S. ${LZ.kunst.operatoren.seite})">${esc(g.name)}</span>${g.verben.map(v => opKnopf(v)).join("")}</div>`).join("") + weitere;
+      if (fach === "musik") return `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
       return `<div class="zw-op-g"><span data-tip="Verben der Kompetenzfaktoren in den Beispielen bei Blumberg (S. ${LZ.blumbergVerben.seite})">Faktor</span>${LZ.blumbergVerben.liste.map(v => opKnopf(v, `data-fk="${LZ.faktoren.liste.find(f => f.verbenIntern.includes(v))?.id || ""}"`, unb(v))).join("")}</div>`
         + `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
     };

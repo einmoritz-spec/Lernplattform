@@ -40,7 +40,7 @@ AKTUELL = {}          # Thema, das gerade gebaut wird
 REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", "Salate", "Gemüse und Obst", "Warme Gerichte", "Backen", "Süße Speisen"]
 REZEPT_UEBERSICHT = '<div class="rezept-alle"></div>'
 REIHE = {
-    "kunst": "",
+    "kunst": "farben-entdecken farben-mischen farben-wirkung farben-herstellen malen-techniken punkt-linie-muster zeichnen-hinsehen bildaufbau spuren-stempeln drucken schrift-gestalten collage-montage plastisches-gestalten land-art bauen-architektur raeume-verwandeln spielfiguren schattentheater masken-verkleiden lebende-bilder bilder-betrachten portraet tiere-in-der-kunst landschaft-jahreszeiten abstrakte-kunst kunst-aus-thueringen ausstellung-museum fotografie trickfilm",
     "musik": "stimme lieder-lernen lieder-jahr koerperklaenge grundschlag-takt bausteine orff klanggeschichten genau-hoeren orchester musik-malen",
     "werken": "werkraum-sicherheit planen-orientierungshilfen messen-anreissen praesentieren-bewerten papier-sorten falten-falzen schneiden-kleben kleisterpapier-schoepfen buchbinden fasern-faeden knoten-flechten filzen naehen-sticken weben holz-baum-brett saegen-feilen-schleifen bohren-nageln-leimen oberflaechen konstruktionen fahrzeugbau foerdertechnik ton stromkreis-modell energie-kraftwerk motor-getriebe roboterspiel-algorithmen grafisch-programmieren",
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",

@@ -29,7 +29,7 @@ const DA = {
   //
   // ---------- Kunst ----------
   //
-  kunst: "",
+  kunst: "drucken",
   //
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //
