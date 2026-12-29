@@ -1,0 +1,27 @@
+import { thema, w, m, z, r, n, l, f, g, o, zuf } from '../js/bauen.js';
+export default thema({
+  id: 'luft', klasse: 7, bereich: 'reaktionen', titel: 'Luft', kurz: 'Zusammensetzung, Sauerstoff, Stickstoff und Luftschadstoffe',
+  abschnitte: [
+    { t: 'Woraus Luft besteht', x: 'Trockene Luft ist ein homogenes Gasgemisch. Den größten Teil macht Stickstoff aus. Dazu kommt Wasserdampf, je nach Wetter bis zu etwa 4 %.', tab: [['Bestandteil', 'Anteil am Volumen'], ['Stickstoff {N2}', '78,1 %'], ['Sauerstoff {O2}', '20,9 %'], ['Argon {Ar}', '0,9 %'], ['Kohlenstoffdioxid {CO2}', 'gut 0,04 %, steigend']] },
+    { t: 'Drei Gase im Vergleich', x: 'Alle drei sind farb- und geruchlos. Man erkennt sie an ihrem Verhalten.', tab: [['', 'Sauerstoff', 'Stickstoff', 'Kohlenstoffdioxid'], ['brennender Span', 'brennt heller', 'erlischt', 'erlischt'], ['Dichte bei 0 °C', '1,43 g/l', '1,25 g/l', '1,98 g/l'], ['Nachweis', 'Glimmspanprobe', 'keiner mit einfachen Mitteln', 'trübt Kalkwasser'], ['Verwendung', 'Atmen, Schweißen, Stahlherstellung', 'Schutzgas, Kühlmittel, Dünger', 'Feuerlöscher, Sprudel']] },
+    { t: 'Nichtmetalle', x: 'Sauerstoff, Stickstoff und Schwefel gehören zu den **Nichtmetallen**. Sie glänzen nicht metallisch, leiten den elektrischen Strom nicht und haben meist niedrige Schmelz- und Siedetemperaturen.' },
+    { t: 'Luftschadstoffe', x: 'Bei Verbrennungen in Motoren, Heizungen und Kraftwerken entstehen Schadstoffe: **Stickstoffoxide** reizen die Atemwege, **Feinstaub** dringt tief in die Lunge ein, **Schwefeldioxid** führt zu saurem Regen, **Kohlenstoffmonooxid** ist giftig. Kohlenstoffdioxid ist ein natürlicher Bestandteil der Luft. Zu viel davon verstärkt aber den Treibhauseffekt.' },
+  ],
+  merke: ['Luft besteht zu rund 78 % aus Stickstoff und 21 % aus Sauerstoff.', 'Glimmspanprobe: Ein glimmender Span flammt in Sauerstoff auf.'],
+  versuche: [
+    { t: 'Wie viel Sauerstoff ist in der Luft?', art: 'Lehrerversuch', sicher: 'Schutzbrille, Glasrohr wird sehr heiß.', mat: ['zwei Kolbenprober', 'Verbrennungsrohr mit Kupferspänen', 'Gasbrenner'], d: ['100 ml Luft einfüllen.', 'Die Kupferspäne stark erhitzen und die Luft mehrmals darüber hin und her schieben.', 'Abkühlen lassen und das Volumen ablesen.'], b: 'Das Kupfer wird schwarz. Vom Gas bleiben etwa 79 ml übrig.', a: 'Etwa 21 ml Sauerstoff haben mit Kupfer zu schwarzem Kupferoxid reagiert. Der Rest ist fast nur Stickstoff.' },
+    { t: 'Sauerstoff herstellen und nachweisen', art: 'Schülerversuch', sicher: 'Schutzbrille, Handschuhe. Wasserstoffperoxid-Lösung reizt die Haut.', mat: ['Wasserstoffperoxid-Lösung, 3 %', 'Braunstein', 'Reagenzglas', 'Holzspan'], d: ['Gib zur Lösung eine Spatelspitze Braunstein.', 'Halte einen glimmenden Span in das Reagenzglas.'], b: 'Es schäumt. Der Span flammt auf.', a: 'Es ist Sauerstoff entstanden: {2 H2O2 -> 2 H2O + O2}. Braunstein beschleunigt die Reaktion und wird dabei nicht verbraucht.' },
+  ],
+  fehler: [['Luft besteht vor allem aus Sauerstoff.', 'Nur etwa ein Fünftel ist Sauerstoff, vier Fünftel sind fast nur Stickstoff.'], ['Beim Ausatmen kommt nur Kohlenstoffdioxid heraus.', 'Ausgeatmete Luft enthält noch etwa 17 % Sauerstoff und rund 4 % Kohlenstoffdioxid.']],
+  aufgaben: [
+    z(1, 'Ordne die Anteile zu.', [['Stickstoff', '78 %'], ['Sauerstoff', '21 %'], ['Argon', '0,9 %'], ['Kohlenstoffdioxid', '0,04 %']]),
+    w(1, 'Wie weist man Sauerstoff nach?', 'mit der Glimmspanprobe', ['mit Kalkwasser', 'mit der Knallgasprobe', 'mit einem Magneten']),
+    w(1, 'In welchem Gas brennt eine Kerze am hellsten?', 'Sauerstoff', ['Stickstoff', 'Kohlenstoffdioxid', 'Luft']),
+    zuf(2, (r) => { const a = r.int(4, 10), b = r.int(5, 9), h = 3, v = a * b * h; return n(2, `Ein Raum ist ${a} m lang, ${b} m breit und ${h} m hoch. Wie viele Kubikmeter Sauerstoff enthält die Luft darin (21 %)?`, v * .21, 'm³', `Volumen: ${v} m³. $${v} \\cdot 0{,}21 = ${r.t(v * .21, 1)}$`, .03); }),
+    z(2, 'Welche Folge hat der Schadstoff?', [['Schwefeldioxid', 'saurer Regen'], ['Kohlenstoffmonooxid', 'Vergiftung, blockiert den Sauerstofftransport im Blut'], ['Feinstaub', 'dringt tief in die Lunge ein'], ['Stickstoffoxide', 'reizen Atemwege, bilden bodennahes Ozon']]),
+    w(2, 'Chipstüten werden mit Stickstoff gefüllt. Warum?', 'Stickstoff reagiert kaum, das Fett wird nicht ranzig.', ['Stickstoff macht die Chips knusprig.', 'Stickstoff ist schwerer als Luft.', 'Stickstoff tötet alle Keime.']),
+    o(2, 'Eine Kerze steht unter einem Glas und erlischt nach kurzer Zeit. Ist der Sauerstoff dann ganz verbraucht?', 'Nein. Die Flamme erlischt schon, wenn der Sauerstoffanteil auf etwa 16 % gesunken ist. Außerdem sammelt sich Kohlenstoffdioxid.'),
+    o(3, 'In der Stadt gilt Tempo 30 wegen Stickstoffoxiden. Welche Daten brauchst du, um zu beurteilen, ob das hilft?', 'Messwerte an derselben Stelle vor und nach der Einführung über längere Zeit, dazu Wetterdaten, Verkehrsmenge und den Anteil der Fahrzeugarten. Vergleichsstraßen ohne Tempo 30 helfen, andere Einflüsse auszuschließen.'),
+    w(3, 'In einem Weinkeller gärt Most. Warum ist eine brennende Kerze auf Knöchelhöhe dort sinnvoll, obwohl sie als alleinige Sicherung nicht reicht?', 'Kohlenstoffdioxid ist schwerer als Luft und sammelt sich am Boden, die Kerze erlischt dort zuerst.', ['Kohlenstoffdioxid brennt und wird so beseitigt.', 'Die Kerze liefert Sauerstoff.', 'Stickstoff sammelt sich am Boden.'], 'Gefährlich kann es schon werden, bevor die Kerze erlischt. Vorgeschrieben sind Gaswarngeräte und Lüftung.'),
+  ],
+});

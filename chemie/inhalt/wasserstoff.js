@@ -1,0 +1,24 @@
+import { thema, w, m, z, r, n, l, f, g, o, zuf } from '../js/bauen.js';
+export default thema({
+  id: 'wasserstoff', klasse: 8, bereich: 'reaktionen', titel: 'Wasserstoff und Reaktionswärme', kurz: 'Wasser zerlegen und bilden, Wasserstoff als Energieträger',
+  abschnitte: [
+    { t: 'Wasser zerlegen', x: 'Gleichstrom zerlegt Wasser in Wasserstoff und Sauerstoff. Am Minuspol entsteht doppelt so viel Gas wie am Pluspol. Das passt zur Formel {H2O}:\n\n{2 H2O -> 2 H2 + O2}', modul: ['elektrolyse-wasser'] },
+    { t: 'Wasser bilden', x: 'Wasserstoff verbrennt mit kaum sichtbarer Flamme zu Wasser: {2 H2 + O2 -> 2 H2O}. Gemische aus Wasserstoff und Luft oder Sauerstoff können explodieren, sie heißen **Knallgas**. Nachweis ist die **Knallgasprobe**: Ein ruhiges Brennen zeigt reinen Wasserstoff, ein Pfeifen oder Knall eine Mischung mit Luft.' },
+    { t: 'Reaktionswärme', x: 'Das Zerlegen braucht so viel Energie, wie beim Bilden frei wird. Die **Reaktionswärme** $Q_p$ hat ein Vorzeichen aus Sicht des Stoffsystems: Bei exothermen Reaktionen ist $Q_p < 0\\,\\text{kJ}$, bei endothermen $Q_p > 0\\,\\text{kJ}$. Für 1 mol flüssiges Wasser sind es 286 kJ.', modul: ['energie', { kat: false, groesse: 'Qp', art: 'endo' }] },
+    { t: 'Energieträger der Zukunft?', x: 'Wasserstoff verbrennt ohne Kohlenstoffdioxid und lässt sich speichern. In der Natur kommt er kaum frei vor, man muss ihn herstellen. **Grüner** Wasserstoff entsteht durch Elektrolyse mit Strom aus Wind und Sonne. **Grauer** entsteht aus Erdgas, dabei wird Kohlenstoffdioxid frei. Bei jeder Umwandlung geht nutzbare Energie verloren. Sinnvoll ist er vor allem dort, wo Strom nicht direkt reicht, etwa in der Stahlindustrie.' },
+  ],
+  merke: ['Wasser zerlegen ist endotherm, Wasser bilden ist exotherm.', 'Bei der Elektrolyse entstehen Wasserstoff und Sauerstoff im Volumenverhältnis 2 : 1.', '$Q_p < 0$: exotherm. $Q_p > 0$: endotherm.'],
+  versuche: [{ t: 'Wasserstoff herstellen und nachweisen', art: 'Schülerversuch', sicher: 'Schutzbrille. Keine offene Flamme neben dem Ansatz. Nur kleine Mengen, Raum lüften.', mat: ['Reagenzglas mit Ableitungsrohr', 'Zink', 'verdünnte Salzsäure', 'zweites Reagenzglas', 'Gasbrenner in Abstand'], d: ['Gib Salzsäure auf das Zink.', 'Fange das Gas mit der Öffnung nach unten auf.', 'Halte die Öffnung an die Brennerflamme.'], b: 'Es sprudelt. An der Flamme hört man ein Pfeifen oder ein ruhiges Ploppen. Das Glas beschlägt innen.', a: 'Es ist Wasserstoff entstanden, der mit Sauerstoff zu Wasser verbrennt. Er ist leichter als Luft, deshalb zeigt die Öffnung beim Auffangen nach unten.' }],
+  fehler: [['Wasserstoff ist eine Energiequelle wie Erdöl.', 'Er ist ein Energieträger. Man muss erst Energie hineinstecken, um ihn herzustellen.'], ['Wasserstoff aus der Elektrolyse ist immer umweltfreundlich.', 'Nur wenn der Strom dafür aus erneuerbaren Quellen kommt.']],
+  aufgaben: [
+    w(1, 'Welches Gas entsteht am Minuspol?', 'Wasserstoff', ['Sauerstoff', 'Stickstoff', 'Wasserdampf']),
+    g(1, 'Stelle die Gleichung für das Zerlegen von Wasser fertig.', '2 H2O -> 2 H2 + O2'),
+    zuf(1, (r) => { const v = r.int(3, 25) * 2; return n(1, `Bei der Elektrolyse entstehen ${v} ml Wasserstoff. Wie viel Sauerstoff entsteht?`, v / 2, 'ml', 'Verhältnis 2 : 1, also die Hälfte.'); }),
+    z(2, 'Exotherm oder endotherm?', [['$Q_p = -572\\,\\text{kJ}$', 'exotherm'], ['$Q_p = +180\\,\\text{kJ}$', 'endotherm']]),
+    zuf(2, (r) => { const k = r.int(2, 12); return n(2, `Bei der Bildung von 1 mol flüssigem Wasser werden 286 kJ frei. Wie viel Energie wird bei ${k * 18} g Wasser frei?`, k * 286, 'kJ', `${k * 18} g sind ${k} mol: ${k} · 286 kJ.`); }),
+    w(2, 'Warum sammelt man Wasserstoff in einem Glas mit der Öffnung nach unten?', 'Wasserstoff hat eine viel kleinere Dichte als Luft.', ['Wasserstoff ist schwerer als Luft.', 'Wasserstoff klebt am Glas.', 'Damit kein Licht hineinkommt.']),
+    o(2, 'Vergleiche grünen und grauen Wasserstoff.', 'Beide sind derselbe Stoff {H2}. Grüner entsteht durch Elektrolyse von Wasser mit Strom aus erneuerbaren Quellen, dabei wird kein Kohlenstoffdioxid frei. Grauer entsteht aus Erdgas mit Wasserdampf, dabei entsteht viel Kohlenstoffdioxid. Grauer ist bisher meist billiger.'),
+    zuf(3, (r) => { const m1 = r.int(2, 10); return n(3, `Wie viel Wasser wird zerlegt, um ${m1} kg Wasserstoff herzustellen?`, m1 * 9, 'kg', `2 g Wasserstoff stammen aus 18 g Wasser, das Verhältnis ist 1 : 9.`, .03); }),
+    o(3, 'Ein Auto mit Brennstoffzelle nutzt am Ende nur etwa ein Viertel bis ein Drittel des Stroms, mit dem der Wasserstoff hergestellt wurde, ein Akkuauto deutlich mehr als die Hälfte. Wofür kann Wasserstoff trotzdem sinnvoll sein?', 'Dort, wo Akkus zu schwer sind oder Wasserstoff als Stoff gebraucht wird: Stahlherstellung ohne Kohle, chemische Industrie, Schiffe und eventuell Flugzeuge. Auch als Speicher für lange Zeiten mit wenig Wind und Sonne kommt er infrage.'),
+  ],
+});
