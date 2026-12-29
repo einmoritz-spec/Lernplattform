@@ -9,6 +9,7 @@ window.Suche = (() => {
   let Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben;
   const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
   const IC = {
+    note: '<svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>',
     krimi: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8.7 9a2 2 0 1 1 2.7 1.9q-.8.3-.8 1.1M10.6 13.6v.1"/>',
     sudoku: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/>',
     blatt: "M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6", kal: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
@@ -133,6 +134,10 @@ window.Suche = (() => {
   }
   const themen = () => Q.themen ||= Z.index.map(t => feld({ t, kurz: glatt(t.kurz) }, t.titel, t.text));
   const lehrplan = () => Q.lehrplan ||= Object.values(Z.knoten).map(r => feld({ r }, r.k.titel, r.text));
+  /* Lieder zum Anhören und Rhythmusbaukasten, nur wenn das Fach Musik an ist */
+  let liederRoh = null;
+  const lieder = () => !window.Faecher.an("musik") || !FAECHER.musik ? [] : Q.lieder ||= [["Rhythmusbaukasten", "rhythmus", "rhythmus noten klatschen takt instrumente silben"], ["Lieder anhören und mitsingen", "lieder", "lied singen noten liederbuch kanon"], ...(liederRoh || []).map(l => [l.t, "lieder/" + l.id, "lied noten singen " + l.g + " " + l.q])]
+    .map(([b, h, s]) => feld({ href: "#/musik/" + h, b, ic: IC.note, f: "var(--musik)", k: h.startsWith("lieder/") ? "Lied" : "Musik" }, b, s));
   const auf = () => Q.auf ||= SEITEN.map(([b, href, ic, s]) => feld({ href: href[0] === "@" ? "#" : href, knopf: href[0] === "@" ? href.slice(1) : "", b, ic: IC[ic], f: "var(--akzent)", k: /^#\/klasse/.test(href) ? "Tafeltool" : /^#\/gestalten/.test(href) ? "Unterricht gestalten" : "" }, b, s));
   const druck = () => (window.Druckmaterial?.liste() || []).map(m => ({ m, ti: glatt(m.titel), tx: glatt(Druckmaterial.suchtext(m) + " ausdrucken druckmaterial kopiervorlage"), kl: m.klassen, titel0: m.titel }));   // nur mit Code
   const klassenl = () => Q.kl ||= !Z.kl?.eintraege ? null : Z.kl.eintraege.map(e => {
@@ -202,7 +207,7 @@ window.Suche = (() => {
     const E = {};
     E.themen = top(themen().filter(x => passtLand(x.t)), F, (x, w) => { const g = zaehle(x.tx, " " + w[0] + " ", 8); return g * .3 + Math.min(4, zaehle(x.tx, " " + w[0], g + 4) - g) * .1 + (x.kurz.includes(" " + w[0]) ? 1.5 : 0); });
     for (const t of E.themen) t.ganz = t.w.every(x => zaehle(t.x.tx, " " + x + " ", 3) === 3);   // das Wort kommt im Thema oft vor
-    E.auf = top(auf(), F).filter(x => x.s >= 2);
+    E.auf = top([...auf(), ...lieder()], F).filter(x => x.s >= 2);
     for (const k of ["blaetter", "planung", "zettel", "bausteine"]) E[k] = top(Q[k], F);
     E.stunden = top(stunden(), F);
     E.fertig = top(fertige(), F);
@@ -241,7 +246,7 @@ window.Suche = (() => {
     return v[b.length];
   }
   const vokabeln = () => woerter([...Z.index.map(t => t.titel + " " + t.kurz), ...lehrplan().map(x => x.titel0),
-      ...[Q.bausteine, klassenl(), stunden(), fertige(), referendariat(), arten(), auf(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
+      ...[Q.bausteine, klassenl(), stunden(), fertige(), referendariat(), arten(), auf(), lieder(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
   function aehnlich(w, vok) {
     if (w.length < 5 || vok.has(w)) return null;   // bekannte Wörter nicht „verbessern“
     const max = w.length > 9 ? 2 : 1;
@@ -319,6 +324,8 @@ window.Suche = (() => {
     themenTexte();
     if (!bs) fetch("daten/bausteine-suche.json").then(r => r.json()).then(d => { bs = d; bausteine(); eigenes(); nachladen(); }).catch(() => { });
     if (window.Druckmaterial && !Druckmaterial.liste().length) Druckmaterial.daten().then(l => { if (l.length) nachladen(); });
+    Q.themen = null;   // Fächer können ein- oder ausgeschaltet worden sein
+    if (!liederRoh && window.Faecher.an("musik")) fetch("daten/lieder.json").then(r => r.json()).then(d => { liederRoh = d; Q.lieder = null; nachladen(); }).catch(() => { });
     if (!Z.kl) klassenleben().then(nachladen).catch(() => { });
     /* Beispielstunden und Referendariat erst jetzt laden */
     if (!stundenRoh) fetch("daten/beispielstunden.json").then(r => r.json()).then(d => { stundenRoh = d; Q.stunden = null; nachladen(); }).catch(() => { });

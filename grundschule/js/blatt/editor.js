@@ -2087,8 +2087,11 @@ function zuletztMerken(info) {
 }
 /* Fach eines Eintrags (Favoriten/Zuletzt): dort, wo er in der Liste gerade steht – auch nach eigenem Verschieben */
 const recFach = r => bibOrt.get("r:" + recKey(r)) || (r.preset && bibOrt.get("p:" + r.preset)) || bibOrt.get("t:" + r.typ) || B[r.typ]?.kat || "";
+/* Bausteine eines abgeschalteten Fachs (Musik …) fehlen auch in Favoriten und Zuletzt; gespeichert bleiben sie, beim Einschalten sind sie wieder da */
+const recAus = r => { const f = r.preset ? r.preset.split("|")[0] : B[r.typ]?.versteckt && AB.themenBausteine?.find(t => t.eintraege.some(e => e.typ === r.typ))?.fach; return !!(f && Faecher.F[f]?.spaeter && !Faecher.an(f)); };
+const favDa = () => bibFav.filter(r => !recAus(r)), zulDa = () => bibZul.filter(r => !recAus(r));
 const extraInhalt = k => {
-  const l = k === "fav" ? bibFav : bibZul;
+  const l = k === "fav" ? favDa() : zulDa();
   if (l.length) {
     // nach Fach gruppiert (Reihenfolge wie in der Fächerleiste); im Fach: Zuletzt das Neueste zuerst, Favoriten in der Reihenfolge des Hinzufügens
     const gr = new Map(); for (const r of l) { const f = recFach(r); if (!gr.has(f)) gr.set(f, []); gr.get(f).push(r); }
@@ -2664,7 +2667,7 @@ function bausteinBrowser(ziel) {
   const ov = document.createElement("div"); ov.className = "ab-bro-bg";
   const navKn = (k, name, n, ic) => `<button data-bf="${esc(k)}">${svgP(ic)}<span>${esc(name)}</span>${n != null ? `<small>${n}</small>` : ""}</button>`;
   ov.innerHTML = `<div class="ab-bro"><div class="ab-bro-kopf">${IC.suche}<input type="search" placeholder="Baustein suchen"><button class="knopf leise" data-bro="designer">${svgP(RAIL_EXTRA.designer[1])}Eigenes Format gestalten</button><button class="ab-ik" data-bro="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
-    <div class="ab-bro-k"><nav class="ab-bro-nav">${navKn("fav", "Favoriten", bibFav.length, RAIL_EXTRA.fav[1])}${navKn("zul", "Zuletzt", null, RAIL_EXTRA.zul[1])}<i></i>
+    <div class="ab-bro-k"><nav class="ab-bro-nav">${navKn("fav", "Favoriten", favDa().length, RAIL_EXTRA.fav[1])}${navKn("zul", "Zuletzt", null, RAIL_EXTRA.zul[1])}<i></i>
       ${daten.map(f => navKn(f.key, f.name.replace(" (Praxis Grundschule)", ""), f.n, (RAIL[f.key] || [])[2])).join("")}</nav>
     <div class="ab-bro-in"><div class="ab-bro-chips"></div><div class="ab-bro-raster"></div></div></div></div>`;
   document.body.appendChild(ov);
@@ -2679,7 +2682,7 @@ function bausteinBrowser(ziel) {
       gruppen = daten.map(f => [f.name, f.bereiche.flatMap(recsVon).filter(tr)]).filter(g => g[1].length);
       chips.innerHTML = "";
     } else if (fach === "fav" || fach === "zul") {
-      gruppen = [[null, fach === "fav" ? bibFav : bibZul]]; chips.innerHTML = "";
+      gruppen = [[null, fach === "fav" ? favDa() : zulDa()]]; chips.innerHTML = "";
     } else {
       const f = daten.find(x => x.key === fach), bs = f.bereiche.filter(b => b.name);
       if (ber && !bs.some(b => b.name === ber)) ber = null;
@@ -2700,7 +2703,7 @@ function bausteinBrowser(ziel) {
     if (e.target.closest('[data-bro="designer"]')) { zu(); return formatOeffnen(null); }
     const bf = e.target.closest("[data-bf]"); if (bf) { fach = bf.dataset.bf; ber = null; q = ""; inp.value = ""; return zeige(); }
     const bc = e.target.closest("[data-bc]"); if (bc) { ber = bc.dataset.bc || null; return zeige(); }
-    const st = e.target.closest(".ab-bro-stern"); if (st) { const r = JSON.parse(st.closest(".ab-bro-karte").dataset.rec); favUmschalten(r); st.classList.toggle("an", istFav(r)); const n = $('[data-bf="fav"] small', ov); if (n) n.textContent = bibFav.length; return; }
+    const st = e.target.closest(".ab-bro-stern"); if (st) { const r = JSON.parse(st.closest(".ab-bro-karte").dataset.rec); favUmschalten(r); st.classList.toggle("an", istFav(r)); const n = $('[data-bf="fav"] small', ov); if (n) n.textContent = favDa().length; return; }
     const sk = e.target.closest(".ab-bro-karte.stapel"); if (sk) { const r = JSON.parse(sk.dataset.rec), frage = q; zu(); sammlungOeffnen({ dataset: { samml: r.samml, satz: r.satz }, closest: () => null }, frage); }
   };
   ov.onpointerdown = e => {
