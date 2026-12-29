@@ -1,6 +1,7 @@
 /* Ladeanzeigen – je Bereich ein eigenes kleines Bild: Portal (Bleistift), Thema (Buch), Lehrplan (Klemmbrett), Zeitschriften (Hefte),
    Klassenleben (Kinder), Planung (Kalender), Didaktik (Glühbirne), Arbeitsblatt (Blatt) und Tafel (Tafel mit sich füllender Uhr).
    Arbeitsblatt und Tafel laden im Vollbild ohne Kopfzeile (wie danach das Werkzeug), alles andere mit Kopfzeile.
+   Die Startseite hat keine Ladeanzeige, dort steht sofort die Seite selbst in Flächen (js/start-vorab.js).
    Wird hier sofort beim Start gezeigt und von app.js (zeigeLader) weiterbenutzt. */
 window.GSLader=(()=>{
 const S={
@@ -25,5 +26,5 @@ return{art,voll,bild,html};
 (()=>{const d=document.documentElement;let h=location.hash;try{const k=localStorage.getItem("gsp.kwOffen");if(k&&/^#\/klasse\//.test(k)&&(!h||h==="#/"||h==="#"))h=k}catch{}
 const a=GSLader.art(h);let dk=false;try{dk=localStorage.getItem("gsp.dunkel")==="1"}catch{}
 if(a==="blatt"&&(screen.width<1280||matchMedia("(hover: none)").matches))document.querySelector('meta[name="viewport"]').content="width=device-width, initial-scale=1, viewport-fit=cover";
-document.getElementById("haupt").innerHTML=GSLader.html(a,{dunkel:a==="blatt"&&dk});
+if(!StartVorab.seite())document.getElementById("haupt").innerHTML=GSLader.html(a,{dunkel:a==="blatt"&&dk});
 const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width,screen.height):Math.min(screen.width,screen.height);d.style.setProperty("--lz",Math.min(3.5,Math.max(1,d.clientWidth/(w||1))).toFixed(3))})()

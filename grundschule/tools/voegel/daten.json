@@ -1123,7 +1123,8 @@
    "salzwiese": 3,
    "himmel": 2
   },
-  "stufe": 1
+  "stufe": 1,
+  "wald": 1
  },
  "kormoran": {
   "name": "Kormoran",
@@ -1382,7 +1383,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kranich",
    "https://de.wikipedia.org/wiki/Kranich"
-  ]
+  ],
+  "wald": 1
  },
  "lachmoewe": {
   "name": "Lachmöwe",
@@ -1547,7 +1549,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/jagdfasan",
    "https://en.wikipedia.org/wiki/Common_pheasant"
-  ]
+  ],
+  "wald": 1
  },
  "maeusebussard": {
   "name": "Mäusebussard",
@@ -1594,7 +1597,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/maeusebussard",
    "https://de.wikipedia.org/wiki/M%C3%A4usebussard"
-  ]
+  ],
+  "wald": 2
  },
  "rotmilan": {
   "name": "Rotmilan",
@@ -1641,7 +1645,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rotmilan",
    "https://de.wikipedia.org/wiki/Rotmilan"
-  ]
+  ],
+  "wald": 1
  },
  "schwarzmilan": {
   "name": "Schwarzmilan",
@@ -1688,7 +1693,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schwarzmilan",
    "https://de.wikipedia.org/wiki/Schwarzmilan"
-  ]
+  ],
+  "wald": 1
  },
  "turmfalke": {
   "name": "Turmfalke",
@@ -1893,7 +1899,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sperber",
    "https://de.wikipedia.org/wiki/Sperber_(Art)"
-  ]
+  ],
+  "wald": 2
  },
  "waldkauz": {
   "name": "Waldkauz",
@@ -1940,7 +1947,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/waldkauz",
    "https://de.wikipedia.org/wiki/Waldkauz"
-  ]
+  ],
+  "wald": 3
  },
  "schleiereule": {
   "name": "Schleiereule",
@@ -2034,7 +2042,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/buntspecht",
    "https://de.wikipedia.org/wiki/Buntspecht"
-  ]
+  ],
+  "wald": 3
  },
  "kuckuck": {
   "name": "Kuckuck",
@@ -2090,7 +2099,8 @@
    "salzwiese": 0,
    "himmel": 0
   },
-  "stufe": 3
+  "stufe": 3,
+  "wald": 2
  },
  "eisvogel": {
   "name": "Eisvogel",
@@ -2184,7 +2194,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wiedehopf",
    "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/wiedehopf/"
-  ]
+  ],
+  "wald": 1
  },
  "blaumeise": {
   "name": "Blaumeise",
@@ -2231,7 +2242,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/blaumeise",
    "https://en.wikipedia.org/wiki/Eurasian_blue_tit"
-  ]
+  ],
+  "wald": 3
  },
  "kohlmeise": {
   "name": "Kohlmeise",
@@ -2278,7 +2290,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kohlmeise"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 3
  },
  "schwanzmeise": {
   "name": "Schwanzmeise",
@@ -2325,7 +2338,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schwanzmeise"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 2
  },
  "kleiber": {
   "name": "Kleiber",
@@ -2372,7 +2386,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kleiber",
    "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
-  ]
+  ],
+  "wald": 3
  },
  "rotkehlchen": {
   "name": "Rotkehlchen",
@@ -2419,7 +2434,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rotkehlchen",
    "https://de.wikipedia.org/wiki/Rotkehlchen"
-  ]
+  ],
+  "wald": 3
  },
  "amsel": {
   "name": "Amsel",
@@ -2466,7 +2482,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/amsel",
    "https://de.wikipedia.org/wiki/Amsel"
-  ]
+  ],
+  "wald": 3
  },
  "singdrossel": {
   "name": "Singdrossel",
@@ -2513,7 +2530,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/singdrossel"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 3
  },
  "wacholderdrossel": {
   "name": "Wacholderdrossel",
@@ -2560,7 +2578,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wacholderdrossel",
    "https://en.wikipedia.org/wiki/Fieldfare"
-  ]
+  ],
+  "wald": 1
  },
  "star": {
   "name": "Star",
@@ -2623,7 +2642,8 @@
    "salzwiese": 2,
    "himmel": 2
   },
-  "stufe": 2
+  "stufe": 2,
+  "wald": 1
  },
  "zaunkoenig": {
   "name": "Zaunkönig",
@@ -2670,7 +2690,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zaunkoenig",
    "https://de.wikipedia.org/wiki/Zaunk%C3%B6nig"
-  ]
+  ],
+  "wald": 3
  },
  "feldlerche": {
   "name": "Feldlerche",
@@ -2781,7 +2802,8 @@
    "salzwiese": 1,
    "himmel": 1
   },
-  "stufe": 1
+  "stufe": 1,
+  "wald": 1
  },
  "elster": {
   "name": "Elster",
@@ -2828,7 +2850,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/elster",
    "https://de.wikipedia.org/wiki/Elster"
-  ]
+  ],
+  "wald": 1
  },
  "eichelhaeher": {
   "name": "Eichelhäher",
@@ -2874,7 +2897,8 @@
   "satz": "Seine versteckten Eicheln haben erheblich geholfen, unsere Eichenwälder auszubreiten.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eichelhaeher"
-  ]
+  ],
+  "wald": 3
  },
  "buchfink": {
   "name": "Buchfink",
@@ -2921,7 +2945,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/buchfink",
    "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/buchfink/"
-  ]
+  ],
+  "wald": 3
  },
  "bergfink": {
   "name": "Bergfink",
@@ -2975,7 +3000,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bergfink"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 2
  },
  "gruenfink": {
   "name": "Grünfink",
@@ -3022,7 +3048,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gruenfink",
    "https://en.wikipedia.org/wiki/European_greenfinch"
-  ]
+  ],
+  "wald": 1
  },
  "stieglitz": {
   "name": "Stieglitz",
@@ -3116,7 +3143,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/erlenzeisig",
    "https://de.wikipedia.org/wiki/Erlenzeisig"
-  ]
+  ],
+  "wald": 2
  },
  "gimpel": {
   "name": "Gimpel",
@@ -3163,7 +3191,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gimpel"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 2
  },
  "haussperling": {
   "name": "Haussperling",
@@ -3266,7 +3295,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/goldammer",
    "https://en.wikipedia.org/wiki/Yellowhammer"
-  ]
+  ],
+  "wald": 1
  },
  "seidenschwanz": {
   "name": "Seidenschwanz",
@@ -3313,7 +3343,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/seidenschwanz",
    "https://en.wikipedia.org/wiki/Bohemian_waxwing"
-  ]
+  ],
+  "wald": 1
  },
  "rauchschwalbe": {
   "name": "Rauchschwalbe",
@@ -3369,7 +3400,8 @@
    "salzwiese": 0,
    "himmel": 2
   },
-  "stufe": 2
+  "stufe": 2,
+  "wald": 1
  },
  "mehlschwalbe": {
   "name": "Mehlschwalbe",
@@ -3472,7 +3504,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mauersegler",
    "https://de.wikipedia.org/wiki/Mauersegler"
-  ]
+  ],
+  "wald": 1
  },
  "bachstelze": {
   "name": "Bachstelze",
@@ -3678,7 +3711,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gartenrotschwanz"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 1
  },
  "neuntoeter": {
   "name": "Neuntöter",
@@ -3725,7 +3759,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/neuntoeter"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 1
  },
  "pirol": {
   "name": "Pirol",
@@ -3772,7 +3807,8 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/pirol"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "wald": 2
  },
  "bartmeise": {
   "name": "Bartmeise",
@@ -3865,7 +3901,8 @@
   "satz": "Im Winter lebt er im südlichen Afrika und frisst dort vor allem fliegende Termiten.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Baumfalke"
-  ]
+  ],
+  "wald": 1
  },
  "bekassine": {
   "name": "Bekassine",
@@ -4250,7 +4287,8 @@
   "satz": "Küken haben einen geraden Schnabel, erst nach etwa 45 Tagen kreuzen sich die Spitzen.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Fichtenkreuzschnabel"
-  ]
+  ],
+  "wald": 2
  },
  "flussregenpfeifer": {
   "name": "Flussregenpfeifer",
@@ -4387,7 +4425,8 @@
   "satz": "Er klettert in Spiralen den Stamm hinauf, kopfüber hinunter kann er nicht.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Gartenbaumläufer"
-  ]
+  ],
+  "wald": 3
  },
  "gruenspecht": {
   "name": "Grünspecht",
@@ -4433,7 +4472,8 @@
   "satz": "Seine Zunge ist etwa zehn Zentimeter lang, damit holt er Ameisen aus ihren Gängen.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Grünspecht"
-  ]
+  ],
+  "wald": 2
  },
  "habicht": {
   "name": "Habicht",
@@ -4480,7 +4520,8 @@
   "satz": "Die Azoren zeigen einen Habicht auf ihrer Flagge, obwohl dort gar keine leben.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Habicht"
-  ]
+  ],
+  "wald": 2
  },
  "haubenmeise": {
   "name": "Haubenmeise",
@@ -4525,7 +4566,8 @@
   "satz": "Das Weibchen hackt die Nisthöhle selbst in morsches Holz.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Haubenmeise"
-  ]
+  ],
+  "wald": 3
  },
  "heckenbraunelle": {
   "name": "Heckenbraunelle",
@@ -4570,7 +4612,8 @@
   "satz": "Männchen und Weibchen sehen gleich aus.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Heckenbraunelle"
-  ]
+  ],
+  "wald": 2
  },
  "kanadagans": {
   "name": "Kanadagans",
@@ -4662,7 +4705,8 @@
   "satz": "Sein Schnabel ist so stark, dass er Kirschkerne knackt.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Kernbeißer"
-  ]
+  ],
+  "wald": 2
  },
  "kleinspecht": {
   "name": "Kleinspecht",
@@ -4709,7 +4753,8 @@
   "satz": "Er trommelt bis zu dreißigmal in knapp zwei Sekunden.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Kleinspecht"
-  ]
+  ],
+  "wald": 2
  },
  "kolkrabe": {
   "name": "Kolkrabe",
@@ -4764,7 +4809,8 @@
    "salzwiese": 0,
    "himmel": 1
   },
-  "stufe": 3
+  "stufe": 3,
+  "wald": 2
  },
  "mandarinente": {
   "name": "Mandarinente",
@@ -4855,7 +4901,8 @@
   "satz": "Der Ort Schnarrtanne in Sachsen ist nach ihr benannt.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Misteldrossel"
-  ]
+  ],
+  "wald": 2
  },
  "moenchsgrasmuecke": {
   "name": "Mönchsgrasmücke",
@@ -4901,7 +4948,8 @@
   "satz": "Nur das Männchen trägt eine schwarze Kappe, das Weibchen hat eine braune.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Mönchsgrasmücke"
-  ]
+  ],
+  "wald": 2
  },
  "moorente": {
   "name": "Moorente",
@@ -4992,7 +5040,8 @@
   "satz": "Ein Männchen kennt 120 bis 260 verschiedene Strophen.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Nachtigall"
-  ]
+  ],
+  "wald": 2
  },
  "nebelkraehe": {
   "name": "Nebelkrähe",
@@ -5239,7 +5288,8 @@
    "salzwiese": 0,
    "himmel": 1
   },
-  "stufe": 2
+  "stufe": 2,
+  "wald": 3
  },
  "rohrammer": {
   "name": "Rohrammer",
@@ -5440,7 +5490,8 @@
   "satz": "Sie ist die kleinste Drossel bei uns.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Rotdrossel"
-  ]
+  ],
+  "wald": 2
  },
  "rothalstaucher": {
   "name": "Rothalstaucher",
@@ -5678,7 +5729,8 @@
   "satz": "In seinen alten Höhlen wohnen 58 andere Tierarten.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Schwarzspecht"
-  ]
+  ],
+  "wald": 3
  },
  "schwarzstorch": {
   "name": "Schwarzstorch",
@@ -5725,7 +5777,8 @@
   "satz": "Er badet gern und taucht dabei ganz unter.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Schwarzstorch"
-  ]
+  ],
+  "wald": 1
  },
  "singschwan": {
   "name": "Singschwan",
@@ -5828,7 +5881,8 @@
   "satz": "In Deutschland brütet er nur noch in den Bayerischen Alpen.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Steinadler"
-  ]
+  ],
+  "wald": 1
  },
  "steinkauz": {
   "name": "Steinkauz",
@@ -5922,7 +5976,8 @@
   "satz": "Er versteckt Tausende Samen und findet die meisten sogar unter Schnee wieder.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Tannenhäher"
-  ]
+  ],
+  "wald": 2
  },
  "tannenmeise": {
   "name": "Tannenmeise",
@@ -5967,7 +6022,8 @@
   "satz": "Sie brütet nicht nur in Bäumen, sondern auch in Löchern in der Erde.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Tannenmeise"
-  ]
+  ],
+  "wald": 3
  },
  "trauerschnaepper": {
   "name": "Trauerschnäpper",
@@ -6012,7 +6068,8 @@
   "satz": "Den Winter verbringt er im tropischen Afrika.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Trauerschnäpper"
-  ]
+  ],
+  "wald": 2
  },
  "tuerkentaube": {
   "name": "Türkentaube",
@@ -6105,7 +6162,8 @@
   "satz": "Er kann Beute tragen, die mehr als halb so schwer ist wie er selbst.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Uhu"
-  ]
+  ],
+  "wald": 1
  },
  "waldohreule": {
   "name": "Waldohreule",
@@ -6152,7 +6210,8 @@
   "satz": "Ihre Federohren haben mit dem Hören nichts zu tun.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Waldohreule"
-  ]
+  ],
+  "wald": 2
  },
  "wasseramsel": {
   "name": "Wasseramsel",
@@ -6243,7 +6302,8 @@
   "satz": "Fast den ganzen Tag ist es mit der Futtersuche beschäftigt.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Wintergoldhähnchen"
-  ]
+  ],
+  "wald": 3
  },
  "zilpzalp": {
   "name": "Zilpzalp",
@@ -6288,7 +6348,8 @@
   "satz": "Er ruft seinen eigenen Namen: zilp, zalp, zilp, zalp.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Zilpzalp"
-  ]
+  ],
+  "wald": 3
  },
  "austernfischer": {
   "name": "Austernfischer",
@@ -8713,6 +8774,529 @@
   "satz": "Sie gräbt lange Brutröhren in sandige Steilwände.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/uferschwalbe"
+  ]
+ },
+ "mittelspecht": {
+  "name": "Mittelspecht",
+  "latein": "Dendrocoptes medius",
+  "laenge": 21,
+  "laenge_bereich": [
+   19.5,
+   22
+  ],
+  "spannweite": 34,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Er schleckt mit seiner langen Zunge Baumsaft vom Stamm.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mittelspecht",
+   "https://de.wikipedia.org/wiki/Mittelspecht"
+  ],
+  "wald": 3,
+  "selten": 1
+ },
+ "grauspecht": {
+  "name": "Grauspecht",
+  "latein": "Picus canus",
+  "laenge": 30,
+  "laenge_bereich": [
+   27,
+   34
+  ],
+  "spannweite": 39,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Seine lange Zunge benutzt er wie eine Leimrute: Die Ameisen bleiben daran kleben.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/grauspecht",
+   "https://de.wikipedia.org/wiki/Grauspecht"
+  ],
+  "wald": 2,
+  "selten": 1
+ },
+ "sperlingskauz": {
+  "name": "Sperlingskauz",
+  "latein": "Glaucidium passerinum",
+  "laenge": 17.5,
+  "laenge_bereich": [
+   16,
+   19
+  ],
+  "spannweite": 36.5,
+  "spannweite_bereich": [
+   35,
+   38
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 1,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Am Hinterkopf hat er zwei Flecken, die wie ein zweites Paar Augen aussehen können.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sperlingskauz",
+   "https://de.wikipedia.org/wiki/Sperlingskauz"
+  ],
+  "wald": 2,
+  "selten": 2
+ },
+ "raufusskauz": {
+  "name": "Raufußkauz",
+  "latein": "Aegolius funereus",
+  "laenge": 25,
+  "laenge_bereich": [
+   22,
+   27
+  ],
+  "spannweite": 56.5,
+  "spannweite_bereich": [
+   53,
+   60
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 0,
+   "tag": 0,
+   "abend": 1,
+   "nacht": 3
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "„Rau“ ist ein altes Wort für Pelz: Seine Füße sind bis zu den Krallen dicht befiedert.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/raufusskauz",
+   "https://de.wikipedia.org/wiki/Raufußkauz"
+  ],
+  "wald": 2,
+  "selten": 2
+ },
+ "waldschnepfe": {
+  "name": "Waldschnepfe",
+  "latein": "Scolopax rusticola",
+  "laenge": 35.5,
+  "laenge_bereich": [
+   33,
+   38
+  ],
+  "spannweite": 60,
+  "spannweite_bereich": [
+   55,
+   65
+  ],
+  "monate": [
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   3,
+   3,
+   1
+  ],
+  "see": 1,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 1,
+   "tag": 0,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Mit ihren Augen kann sie sogar nach hinten sehen, ohne den Kopf zu drehen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/waldschnepfe",
+   "https://de.wikipedia.org/wiki/Waldschnepfe"
+  ],
+  "wald": 3,
+  "selten": 1
+ },
+ "auerhuhn": {
+  "name": "Auerhuhn",
+  "latein": "Tetrao urogallus",
+  "laenge": 80,
+  "laenge_bereich": [
+   60,
+   100
+  ],
+  "spannweite": 80,
+  "spannweite_bereich": [
+   70,
+   90
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "wald": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "satz": "Im Winter wirken kleine Hornstifte an seinen Zehen wie Schneeschuhe.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/auerhuhn",
+   "https://de.wikipedia.org/wiki/Auerhuhn"
+  ],
+  "selten": 2
+ },
+ "haselhuhn": {
+  "name": "Haselhuhn",
+  "latein": "Tetrastes bonasia",
+  "laenge": 36,
+  "laenge_bereich": [
+   35,
+   37
+  ],
+  "spannweite": 51,
+  "spannweite_bereich": [
+   48,
+   54
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "wald": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "In schneereichen Wintern ruht es fast den ganzen Tag in einer Höhle im Schnee.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/haselhuhn",
+   "https://de.wikipedia.org/wiki/Haselhuhn"
+  ],
+  "selten": 2
+ },
+ "hohltaube": {
+  "name": "Hohltaube",
+  "latein": "Columba oenas",
+  "laenge": 30,
+  "laenge_bereich": [
+   28,
+   32
+  ],
+  "spannweite": 63,
+  "spannweite_bereich": [
+   60,
+   66
+  ],
+  "monate": [
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0
+  ],
+  "see": 0,
+  "wiese": 1,
+  "wald": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "satz": "Sie brütet in Baumhöhlen, oft in alten Höhlen des Schwarzspechts.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/hohltaube",
+   "https://de.wikipedia.org/wiki/Hohltaube"
+  ]
+ },
+ "waldlaubsaenger": {
+  "name": "Waldlaubsänger",
+  "latein": "Phylloscopus sibilatrix",
+  "laenge": 12,
+  "laenge_bereich": [
+   11,
+   13
+  ],
+  "spannweite": 21.5,
+  "spannweite_bereich": [
+   19,
+   24
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "wald": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Sein Gesang klingt wie eine Nähmaschine, die langsam in Fahrt kommt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/waldlaubsaenger",
+   "https://de.wikipedia.org/wiki/Waldlaubsänger"
+  ]
+ },
+ "sommergoldhaehnchen": {
+  "name": "Sommergoldhähnchen",
+  "latein": "Regulus ignicapilla",
+  "laenge": 9,
+  "laenge_bereich": [
+   9,
+   10
+  ],
+  "spannweite": 14.5,
+  "spannweite_bereich": [
+   13,
+   16
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "see": 1,
+  "wiese": 0,
+  "wald": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Es ist einer der kleinsten Vögel Europas und wiegt nur etwa 5 Gramm.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sommergoldhaehnchen",
+   "https://de.wikipedia.org/wiki/Sommergoldhähnchen"
+  ]
+ },
+ "waldbaumlaeufer": {
+  "name": "Waldbaumläufer",
+  "latein": "Certhia familiaris",
+  "laenge": 12.5,
+  "laenge_bereich": [
+   12,
+   13
+  ],
+  "spannweite": 19,
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "wald": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Beim Klettern stützt er sich mit seinen steifen Schwanzfedern am Stamm ab.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/waldbaumlaeufer",
+   "https://de.wikipedia.org/wiki/Waldbaumläufer"
   ]
  }
 }

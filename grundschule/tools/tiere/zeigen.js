@@ -14,7 +14,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
     else if (nur) { const h = voll(a, H[nur] || {}); zeig(h, { cm: cm * 1.1 }, 0, 0, 1000, nur, true); zeig(voll(a, h), { cm: cm * 1.1, gier: 40 }, 1000, 0, 500); zeig(voll(a, h), { cm: cm * 1.1, gier: -50 }, 1000, 500, 500); }
     else {
       zeig(H.ruhe || {}, { cm }, 0, 0, 800, a.name, true); zeig(H.ruhe || {}, { cm: kr * 6.4, drehpunkt: [k[0] + kr * 1.1, k[1], 0] }, 800, 0, 700, "Kopf"); zeig({ gier: -75 }, { cm: kr * 6.8, drehpunkt: [k[0] + kr * .2, k[1], 0] }, 1150, 1010, 300, "Kopf zum Betrachter"); [[90, "von vorn"], [-90, "von hinten"], [40, "schräg"]].forEach(([g, t], i) => zeig(H.ruhe || {}, { cm, gier: -g }, 800 + i * 200, 700, 200, t));
-      let Y = 830; for (const g of Object.keys(a.gang || {}).slice(0, 3)) { for (let i = 0; i < 6; i++) zeig(gang(g, i / 6, a.gang[g], a.gang[g].basis), { cm: cm * 1.2 }, i * 185, Y, 185, i ? "" : g, true); Y += 170; }
+      let Y = 830; for (const g of Object.keys(a.gang || {}).slice(0, 3)) { for (let i = 0; i < 6; i++) zeig(gang(a.gang[g].art || g, i / 6, a.gang[g], a.gang[g].basis), { cm: cm * 1.2 }, i * 185, Y, 185, i ? "" : g, true); Y += 170; }
       Object.entries(H).filter(e => e[0] !== "ruhe").slice(0, 7).forEach(([n, h], i) => zeig(voll(a, h), { cm: cm * 1.15 }, i * 212, 1330, 212, n, true)); const px = 100; zeig(H.ruhe || {}, { cm }, 1380, 720, px); zeig(H.ruhe || {}, { cm }, 1440, 830, px * .6);
     }
     console.log("Aufbau", Math.round(t1 - t0), "ms, gesamt", Math.round(performance.now() - t0), "ms, Punkte", v.P.length); return C.toDataURL();

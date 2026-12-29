@@ -230,7 +230,7 @@
   /* Ohne Widgets: dieselbe Liste als schmale Reihe unter der Suche, wenn sie eingeschaltet ist (S.reihe) und schon etwas geöffnet war */
   async function weiterReihe() {
     const box = $("#stWeiter", el); if (!box || !S.reihe) return;
-    const l = await zuletzt(matchMedia("(max-width:560px)").matches ? 3 : 4); if (!l.length || !box.isConnected) return;
+    const l = await zuletzt(matchMedia("(max-width:560px)").matches ? 3 : 4); if (!box.isConnected) return; if (!l.length) { box.hidden = true; return; }
     box.innerHTML = `<h2>Weiterarbeiten</h2><div class="st-wk">${l.map(x => `<a href="${esc(x.href)}" style="--f:var(--${x.f})">${x.bild}<span><b>${esc(x.titel)}</b><small>${esc([x.art, x.zeit ? vorStd(x.zeit) : x.zusatz].filter(Boolean).join(" · "))}</small></span></a>`).join("")}</div>`;
     box.hidden = false;
     vorschauenFuellen(box, l.filter(x => x.d).map(x => x.d));
@@ -405,23 +405,10 @@
 
   /* ---------- Seite ---------- */
   function zeige(ziel, ctx) { C = ctx; el = ziel; bearbeiten = false; laden(); seite(); }
-  /* helles und dunkles Symbol; css/start.css blendet je nach Modus eines aus */
-  const symbol = f => `<img class="sym-h" src="bilder/symbol-${f.id}.svg" alt=""><img class="sym-d" src="bilder/symbol-${f.id}-dunkel.svg" alt="" loading="lazy">`;
-  /* Ohne Widgets: Datum, Suche und Fächer mittig. Mit Widgets: Raster, die Fächer als schwebende Leiste unten. */
+  const symbol = f => StartVorab.symbol(f.id);
+  /* Ohne Widgets: Datum, Suche und Fächer mittig. Mit Widgets: Raster, die Fächer als schwebende Leiste unten. Der Aufbau steht in js/start-vorab.js, weil er schon beim Laden erscheint */
   function seite() {
-    const d = new Date(), kwN = (() => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); })();
-    const tag = `${WT_L[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, leer = !bearbeiten && !S.w.some(w => W[w.id]);
-    const such = `<button class="st-such" id="suchStart" aria-label="Suchen" title="Suchen (Taste F)">${IC.such}</button>`;
-    if (leer) el.innerHTML = `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">KW ${kwN}<span class="st-fest"></span></span><h1>${tag}</h1>${such}
-        <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten" hidden></section>
-        <nav class="st-apps">${C.faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f)}<b>${esc(f.name)}</b></a>`).join("")}</nav>
-        <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}<span>Neues Arbeitsblatt</span>${IC.rechts}</a><button data-tafel-auf>${IC.tafel}<span>Tafel öffnen</span>${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}<span>Stunde planen</span>${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}<span>Widgets hinzufügen</span></button></div>
-      </div></div>`;
-    else el.innerHTML = `<div class="st-seite">
-        <div class="st-kopf"><div><h1>${tag}</h1><p>KW ${kwN}<span class="st-fest"></span></p></div>${such}
-          <button class="st-anpassen ${bearbeiten ? "an" : ""}" id="stAnpassen" data-tip="Widgets hinzufügen, anordnen, Größe">${bearbeiten ? IC.haken : IC.regler}<span>${bearbeiten ? "Fertig" : "Anpassen"}</span></button></div>
-        <div class="st-raster" id="stRaster"></div>
-        <nav class="st-dock">${C.faecher.map(f => `${f.id === "gestalten" ? "<i></i>" : ""}<a href="#/${f.ziel || f.id}" data-name="${esc(f.name)}" aria-label="${esc(f.name)}">${symbol(f)}</a>`).join("")}</nav></div>`;
+    el.innerHTML = StartVorab.html({ faecher: C.faecher, leer: !bearbeiten && !S.w.some(w => W[w.id]), bearbeiten });
     $("#suchStart", el).onclick = C.sucheAuf;
     $("#stAnpassen", el).onclick = () => modus(!bearbeiten);
     const ta = $("[data-tafel-auf]", el); if (ta) ta.onclick = () => document.querySelector("#kKlasse")?.click();
@@ -441,11 +428,11 @@
     const aktiv = S.w.filter(w => W[w.id]);
     r.onclick = null;
     if (!aktiv.length) { r.innerHTML = `<div class="st-leer"><div class="st-leer-t">Rechts Widgets einschalten</div></div>`; return; }
-    r.innerHTML = aktiv.map((w, i) => `<section class="stw g${w.g || W[w.id].std}" data-i="${i}" data-id="${esc(w.id)}">
+    r.innerHTML = aktiv.map((w, i) => `<section class="stw g${w.g || W[w.id].std}" data-i="${i}" data-id="${esc(w.id)}"${bearbeiten ? "" : ` style="min-height:${StartVorab.hoehe(w.id, w.g || W[w.id].std)}px"`}>
       ${bearbeiten ? `<div class="stw-bearb"><button class="stw-griff" data-griff aria-label="Verschieben">${IC.griff}</button><span class="stw-gr">${["S", "M", "L"].map(g => `<button data-g="${g}" class="${(w.g || W[w.id].std) === g ? "an" : ""}">${g}</button>`).join("")}</span><button class="stw-x" data-weg data-tip="Entfernen">${IC.weg}</button></div>` : ""}
       <div class="stw-in"><div class="stw-lade"></div></div></section>`).join("");
     const braucht = aktiv.some(w => W[w.id].planung);
-    const fuellen = () => $$(".stw", r).forEach(s => { const w = aktiv[+s.dataset.i]; W[w.id].zeichne($(".stw-in", s), w).catch(e => { $(".stw-in", s).innerHTML = kopfW(W[w.id].name) + `<div class="stw-hin">Konnte nicht geladen werden</div>`; console.error(e); }); });
+    const fuellen = () => $$(".stw", r).forEach(s => { const w = aktiv[+s.dataset.i]; W[w.id].zeichne($(".stw-in", s), w).catch(e => { $(".stw-in", s).innerHTML = kopfW(W[w.id].name) + `<div class="stw-hin">Konnte nicht geladen werden</div>`; console.error(e); }).finally(() => { s.style.minHeight = ""; }); });
     (braucht ? planungBereit() : Promise.resolve()).then(fuellen).catch(() => $$(".stw-in", r).forEach(x => { x.innerHTML = `<div class="stw-hin">Die Planung konnte nicht geladen werden</div>`; }));
     if (bearbeiten) bearbBinden(r, aktiv);
     window.StartRaster?.an(r);

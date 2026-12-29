@@ -3,13 +3,13 @@
    gelbe Augen, braune Oberseite mit weißen Flecken, weiße Unterseite verwaschen braun gefleckt, dicht weiß befiederte Füße */
 {
   const m = .63, W = skaliert(ARTEN.waldkauz, m), A = [.06, .40];
-  const kopfMass = (W, f, dy, breit) => { const K = W.kette[6]; return { kette: W.kette.map((k, i) => i === 6 ? [k[0], k[1] + dy, k[2] * f, breit] : i === 5 ? [k[0], k[1] + dy * .45, k[2] * (1 + (f - 1) * .6), k[3]] : k), plus: W.plus.map(([x, y, z, rx, ry, rz, k, minus]) => [K[0] + (x - K[0]) * f, K[1] + dy + (y - K[1]) * f, z * f, rx * f, ry * f, rz * f, k * f, minus]) }; };   // Kopf samt Gesichtswülsten um seine Mitte, sonst rutschen die Augen zusammen
+  const kopfMass = (W, f, dy, breit) => { const K = W.kette[6]; return { kette: W.kette.map((k, i) => i === 6 ? [k[0], k[1] + dy, k[2] * f, breit] : i === 5 ? [k[0], k[1] + dy * .45, k[2] * (1 + (f - 1) * .6), k[3]] : i ? [k[0] + (i < 4 ? .02 : 0), k[1], k[2] * (i < 4 ? 1.15 : .97), k[3] * 1.02] : k), plus: W.plus.map(([x, y, z, rx, ry, rz, k, minus]) => [K[0] + (x - K[0]) * f, K[1] + dy + (y - K[1]) * f, z * f, rx * f, ry * f, rz * f, k * f, minus]) }; };   // Kopf samt Gesichtswülsten um seine Mitte, sonst rutschen die Augen zusammen
   const F0 = { ober: ["#5a3f2e", "#6d503a"], strich: "#4a3424", saum: "#7d6048" };
   /* Schwingen dunkel mit Reihen kleiner heller Flecken, Schwanz mit schmalen Binden, nicht jede Decke getupft */
   const a = eule(m, { ...F0, kopfmuster: ["#e5ded0", 4, .14], ruecken: ["#e5ded0", 4, .17], schwinge: "#5f4734", band: "#d8cebb", unten: "#ddd3c2" }, {
     name: "Raufußkauz", latein: "Aegolius funereus", laenge: 25, groesse: 50, nah: 4.4,
     auge: { farbe: "#efc41f", ring: "#14100c", pupille: .46, r: .185 }, schnabel: { farbe: () => "#d2c57e" }, bein: { hose: 1.8, hoseFeder: 1.7, hoseFarbe: "#e8e2d5", farbe: "#d8cfbd" },
-    ...kopfMass(W, 1.08, .06, 1.10),
+    ...kopfMass(W, 1.10, .35, 1.10), schwanz: { laengen: [6.4, 6.4, 6.3, 6.2, 6.0, 5.8] },
     farbe(p) { return Vogel.fein(this, p, p => {
       const { kx, ky, kz, w, s, v, r } = p;
       if (s > .74 && kx > .25 && ky > -1.2) {
