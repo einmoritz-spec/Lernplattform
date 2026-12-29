@@ -37,13 +37,29 @@ export default (el) => sim(el, {
       strahl(c, X(0), Y(y0), X(rechts), Y(y0 + st * rechts), farbe, 2);
       if (r && r.b < 0) c.linie(X(0), Y(y0), X(r.b), Y(y0 + st * r.b), farbe, 1.5, [5, 5]);
     }
-    for (const [x, n] of [[-2 * s.f, '2F'], [-s.f, 'F'], [s.f, 'F'], [2 * s.f, '2F']]) { if (X(x) < 8 || X(x) > c.b - 8) continue; c.kreis(X(x), m, 3.5, c.F.text); c.text(n, X(x), m + 13, { gr: 12, grund: true }); }
     c.pfeil(X(-s.g), m, X(-s.g), Y(G), c.F.gruen, { dicke: 4 });
     c.text('G', X(-s.g) - 11, Y(G / 2), { fett: true, farbe: c.F.gruen, grund: true });
     if (r && X(r.b) > 6 && X(r.b) < c.b - 6 && Y(-r.B) > 2 && Y(-r.B) < c.h - 2) {
       c.ctx.globalAlpha = r.b < 0 ? 0.6 : 1; c.pfeil(X(r.b), m, X(r.b), Y(-r.B), c.F.rot, { dicke: 4 }); c.ctx.globalAlpha = 1;
       c.text('B', X(r.b) + 11, r.b < 0 ? Y(-r.B / 2) : m - 11, { fett: true, farbe: c.F.rot, grund: true });
     } else if (r) c.text('Bild außerhalb der Zeichnung', c.b - 6, c.h - 10, { aus: 'right', gr: 12, grund: true });
+    // Beschriftung F und 2F dorthin, wo sie von Strahlen und Pfeilen am weitesten entfernt ist
+    const wege = liste.flatMap(([y0, st]) => [[X(P[0]), Y(P[1]), X(0), Y(y0)], [X(0), Y(y0), X(rechts), Y(y0 + st * rechts)], ...(r && r.b < 0 ? [[X(0), Y(y0), X(r.b), Y(y0 + st * r.b)]] : [])]);
+    wege.push([X(-s.g), m, X(-s.g), Y(G)]);
+    if (r) wege.push([X(r.b), m, X(r.b), Y(-r.B)]);
+    // auch die Buchstaben G und B und schon gesetzte Beschriftungen freihalten
+    const sperre = (px, py, halb) => wege.push([px - halb, py, px + halb, py]);
+    sperre(X(-s.g) - 11, Y(G / 2), 6);
+    if (r) sperre(X(r.b) + 11, r.b < 0 ? Y(-r.B / 2) : m - 11, 6);
+    sperre(48, 20, 48);
+    const frei = (px, py, halb) => Math.min(...wege.map(([x1, y1, x2, y2]) => { let d = 1e9; for (let i = 0; i <= 200; i++) { const x = x1 + ((x2 - x1) * i) / 200, y = y1 + ((y2 - y1) * i) / 200; d = Math.min(d, Math.hypot(Math.max(0, Math.abs(x - px) - halb), Math.max(0, Math.abs(y - py) - 7))); } return d; }));
+    for (const [x, n] of [[-2 * s.f, '2F'], [-s.f, 'F'], [s.f, 'F'], [2 * s.f, '2F']]) {
+      if (X(x) < 8 || X(x) > c.b - 8) continue;
+      const halb = n.length * 4, orte = [[0, 14], [0, -14], [-13, 14], [13, 14], [-13, -14], [13, -14], [0, 26], [0, -26], [-18, 26], [18, 26], [-18, -26], [18, -26], [0, 40]].map(([dx, dy]) => [X(x) + dx, m + dy]);
+      const [tx, ty] = orte.find(([a, b]) => frei(a, b, halb) > 4) || orte.reduce((p, q) => (frei(q[0], q[1], halb) > frei(p[0], p[1], halb) ? q : p));
+      c.kreis(X(x), m, 3.5, c.F.text); c.text(n, tx, ty, { gr: 12 }); sperre(tx, ty, halb);
+    }
+    [['Parallelstrahl', c.F.orange], ['Mittelpunktstrahl', c.F.violett], ...(liste.length > 2 ? [['Brennpunktstrahl', c.F.tuerkis]] : [])].forEach(([n, farbe], i) => c.text(n, 6, 12 + i * 16, { aus: 'left', gr: 12, farbe, grund: true }));
   },
 });
 // Maßstab: waagerecht in cm, senkrecht gestreckt

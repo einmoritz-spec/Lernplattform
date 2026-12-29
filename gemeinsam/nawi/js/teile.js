@@ -9,7 +9,7 @@ export const MODELL_NAMEN = Object.keys(MODELLE);
 export function teilHtml(t) {
   if (typeof t === 'string') return /^\s*<(ul|ol|table|p|h3|div)\b/.test(t) ? txt(t) : `<p>${txt(t)}</p>`;
   switch (t.art) {
-    case 'merke': return `<div class="t-merke"><b>${esc(t.titel || 'Merke')}</b><p>${txt(t.text)}</p></div>`;
+    case 'merke': return `<div class="t-merke"><b>${esc(t.titel || 'Merke')}</b><p>${String(t.text).split('\n').map(txt).join('<br>')}</p></div>`;
     case 'formel': return `<div class="t-formel"><div class="t-tex">${formel(t.tex, true)}</div>${t.groessen ? `<dl>${t.groessen.map(([s, n, e]) => `<div><dt>${txt(`$${s}$`)}</dt><dd>${txt(n)}${e ? ` <i>in ${txt(e)}</i>` : ''}</dd></div>`).join('')}</dl>` : ''}${t.text ? `<p>${txt(t.text)}</p>` : ''}</div>`;
     case 'bild': return bildHtml(t);
     case 'punkte': return `<div class="t-punkte" data-punkte>${bildHtml(t, { punkte: t.punkte })}<div class="t-punkt-text" aria-live="polite"><span>Tippe auf einen Punkt.</span></div></div>`;

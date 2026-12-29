@@ -28,6 +28,7 @@ export default (el) => sim(el, {
     c.zug(bogen, c.F.text, 4);
     for (let i = 2; i < 40; i += 4) { const [bx, by] = bogen[i]; c.linie(bx + 3, by, bx + 9, by - 6, c.F.grau, 1.5); }
     if (!eben && (s.f === 'hohl' || s.verl)) { const fx = xs - vz * (R / 2); if (fx < c.b - 10) { c.kreis(fx, m, 5, c.F.rot); c.text('F', fx, m + 16, { farbe: c.F.rot, fett: true, grund: true }); } }
-    c.text('Licht von weit her', 6, 14, { aus: 'left', gr: 12, grund: true });
+    c.text('Licht von weit her', 6, 14, { aus: 'left', gr: 12, farbe: c.F.orange, grund: true });
+    c.text('zurückgeworfen', 6, c.h - 12, { aus: 'left', gr: 12, farbe: c.F.gruen, grund: true });
   },
 });

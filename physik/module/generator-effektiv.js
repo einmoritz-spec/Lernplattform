@@ -12,6 +12,6 @@ export default (el) => sim(el, {
     const g = (s.U * s.U) / R;
     const d = c.diagramm({ x, y, b, h, xMax: 40, yMax: 11, yName: 'Leistung in W', xName: 't in ms', kurven: [{ p, farbe: c.F.violett }, { p: [[0, 5], [40, 5]], farbe: c.F.violett, strich: [6, 5], dicke: 2 }, { p: [[0, g], [40, g]], farbe: c.F.blau, dicke: 3 }] });
     c.text('Wechselspannung', d.x(30), y - 14, { farbe: c.F.violett, fett: true, gr: 12 });
-    c.text('gleich', d.x(20), d.y(g) - 10, { farbe: c.F.blau, fett: true, gr: 12, grund: true });
+    c.text('Gleichspannung', d.x(20), d.y(g) - 10, { farbe: c.F.blau, fett: true, gr: 12, grund: true });
   },
 });

@@ -57,6 +57,9 @@ export default (el) => sim(el, {
     c.text('Sonne', X(XS), Y(M + RS) + 13, { gr: 12, grund: true });
     c.text('Erde', X(f.xe), Y(M + f.re) + 13, { gr: 12, grund: true });
     c.text('Mond', X(f.xm), Y(ym - f.rm) - 11, { gr: 12, grund: true });
+    // Zeichenerklärung: Ränder der beiden Schatten
+    c.linie(6, c.h - 24, 22, c.h - 24, c.F.orange, 1.5); c.text('Kernschatten', 26, c.h - 24, { aus: 'left', gr: 11 });
+    c.linie(6, c.h - 9, 22, c.h - 9, c.F.orange, 1.5, [5, 4]); c.text('Halbschatten', 26, c.h - 9, { aus: 'left', gr: 11 });
     c.text('nicht maßstäblich', c.b - 6, c.h - 9, { aus: 'right', gr: 11, farbe: c.F.grau, grund: true });
   },
 });

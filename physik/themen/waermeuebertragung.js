@@ -12,9 +12,9 @@ export default {
     ] },
     { titel: 'Wärmeleitung', teile: [
       'Erwärmst du ein Ende eines Metallstabs, bewegen sich die Teilchen dort heftiger. Sie stoßen ihre Nachbarn an, diese stoßen die nächsten an. So wandert die Wärme durch den Stab, ohne dass die Teilchen ihren Platz verlassen. Das heißt **Wärmeleitung**.',
-      'Stoffe, die gut leiten, heißen **Wärmeleiter**, zum Beispiel alle Metalle. Schlechte Wärmeleiter heißen auch **Dämmstoffe**: Holz, Kunststoff, Glas, Wolle, Styropor und vor allem ruhende Luft.',
+      'Stoffe, die gut leiten, heißen **Wärmeleiter**, zum Beispiel alle Metalle. Holz, Kunststoff und Glas sind schlechte Wärmeleiter. Besonders schlecht leiten ruhende Luft, Wolle und Styropor. Stoffe, mit denen man Wärme zurückhält, heißen **Dämmstoffe**.',
       { art: 'modul', laden: () => import('../module/waermeuebertragung-leitung.js'), titel: 'Welcher Stab leitet am besten?', text: 'Drei Kugeln kleben mit Wachs am Stab. Starte mit Kupfer und vergleiche mit Stahl und Glas. Die Zeit läuft hier 20-mal so schnell wie in echt.' },
-      'Die Simulation rechnet ohne Wärmeverluste an die Luft. In einem echten Versuch dauert es deshalb etwas länger.',
+      'Die Simulation rechnet ohne Wärmeverluste an die Luft. In einem echten Versuch dauert es deshalb länger, und weit entfernte Kugeln fallen vielleicht gar nicht.',
     ] },
     { titel: 'Wärmeströmung', teile: [
       'Flüssigkeiten und Gase können ihre Wärme mitnehmen, indem sie fließen. Warmes Wasser oder warme Luft dehnt sich aus, wird für seine Größe leichter und steigt auf. Kälteres sinkt nach unten. So entsteht ein Kreislauf. Das heißt **Wärmeströmung**.',
@@ -72,7 +72,7 @@ export default {
         { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Warme Luft ist für ihre Größe {leichter} als kalte und {steigt} deshalb auf.', dazu: ['schwerer', 'sinkt'] },
       ],
       mittel: [
-        { frage: 'Warum sitzt der Heizkörper meist unten an der Wand?', richtig: 'Die warme Luft steigt auf und setzt das ganze Zimmer in Bewegung.', falsch: ['Wärmestrahlung geht nur nach oben.', 'Unten leitet die Luft besser.'] },
+        { frage: 'Warum sitzt der Heizkörper meist unten an der Wand?', richtig: 'Die warme Luft steigt auf und bringt die Luft im ganzen Zimmer zum Kreisen.', falsch: ['Wärmestrahlung geht nur nach oben.', 'Unten leitet die Luft besser.'] },
         { frage: 'Warum wärmt ein Wollpullover?', richtig: 'In der Wolle ist viel Luft eingeschlossen, die Wärme schlecht leitet.', falsch: ['Wolle erzeugt selbst Wärme.', 'Wolle leitet die Wärme gut zur Haut.'], warum: { 'Wolle erzeugt selbst Wärme.': 'Ein Pullover auf dem Stuhl wird nicht warm.' } },
         { frage: 'Warum hat der Kochtopf oft einen Boden aus Metall und Griffe aus Kunststoff?', richtig: 'Der Boden soll gut leiten, die Griffe schlecht.', falsch: ['Kunststoff leitet besser als Metall.', 'Beide sollen gleich gut leiten.'] },
         { frage: 'Ein Silberlöffel und ein Holzlöffel liegen lange im selben Zimmer. Welche Aussage stimmt?', richtig: 'Beide haben dieselbe Temperatur, der Silberlöffel fühlt sich kälter an.', falsch: ['Der Silberlöffel ist kälter.', 'Der Holzlöffel ist wärmer, weil Holz Wärme erzeugt.'] },
@@ -82,7 +82,7 @@ export default {
       schwer: [
         { art: 'offen', frage: 'Erkläre, wie bei einem Topf Wasser auf der heißen Herdplatte alle Wege zusammenwirken.', muster: 'Durch Leitung geht die Wärme von der Platte durch den Topfboden ins Wasser. Das warme Wasser steigt auf, kaltes sinkt nach: Strömung. Heiße Platte und Topf geben außerdem Wärmestrahlung ab, die man an der Hand spürt.', punkte: ['Leitung durch den Boden', 'Strömung im Wasser', 'Strahlung in die Umgebung'] },
         { frage: 'Auf dem Mond gibt es keine Luft. Wie kann ein Raumanzug dort trotzdem heiß werden?', richtig: 'durch Strahlung der Sonne', falsch: ['durch Strömung der Luft', 'Er kann nicht heiß werden.'] },
-        { frage: 'Welches Haus verliert im Winter am wenigsten Wärme?', richtig: 'mit Dämmplatten an den Wänden, dichten Doppelfenstern', falsch: ['mit dünnen Metallwänden', 'mit einfachen Glasfenstern, die spaltbreit offen stehen'] },
+        { frage: 'Welches Haus verliert im Winter am wenigsten Wärme?', richtig: 'mit Dämmplatten an den Wänden und dichten Doppelfenstern', falsch: ['mit dünnen Metallwänden', 'mit einfachen Glasfenstern, die spaltbreit offen stehen'] },
         { art: 'offen', frage: 'Du willst ein Getränk beim Ausflug möglichst lange kalt halten. Beschreibe, wie du die Verpackung baust, und begründe jeden Teil.', muster: 'Flasche in eine dicke Schicht Styropor oder Wolle (gegen Leitung), Deckel darauf (gegen Strömung), außen Alufolie (wirft Strahlung zurück) und in den Schatten stellen.', punkte: ['Dämmschicht gegen Leitung', 'verschlossen gegen Strömung', 'helle oder spiegelnde Oberfläche gegen Strahlung'] },
       ] },
     { id: 'austausch', titel: 'Temperaturen beim Austausch', text: 'Vorhersagen und rechnen',

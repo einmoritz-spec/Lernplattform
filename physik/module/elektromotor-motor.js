@@ -22,16 +22,20 @@ export default (el) => sim(el, {
     const A = P(s.w, R), B = P(s.w + Math.PI, R), rk = Math.max(20, R * 0.34);
     c.linie(...P(s.w, rk), ...A, c.F.braun, 5); c.linie(...P(s.w + Math.PI, rk), ...B, c.F.grau, 5);
     // Kommutator: zwei Halbringe, die sich mitdrehen
-    for (const [w0, f] of [[s.w, c.F.braun], [s.w + Math.PI, c.F.grau]]) { const p = []; for (let j = 0; j <= 24; j++) p.push(P(w0 - Math.PI / 2 + LUECKE + (j / 24) * (Math.PI - 2 * LUECKE), rk)); c.zug(p, f, 9); }
+    for (const [w0, f] of s.komm ? [[s.w, c.F.braun], [s.w + Math.PI, c.F.grau]] : []) { const p = []; for (let j = 0; j <= 24; j++) p.push(P(w0 - Math.PI / 2 + LUECKE + (j / 24) * (Math.PI - 2 * LUECKE), rk)); c.zug(p, f, 9); }
     const plusRechts = !s.tausch;
-    for (const v of [-1, 1]) { const x = cx + v * (rk + 14); c.kasten(x - 9, cy - 11, 18, 22, c.F.karte, { r: 4, rand: c.F.text }); c.text((v > 0) === plusRechts ? '+' : '−', x, cy, { gr: 17, fett: true }); }
+    const anschluss = (x, y, plus) => { c.kasten(x - 9, y - 11, 18, 22, c.F.karte, { r: 4, rand: c.F.text }); c.text(plus ? '+' : '−', x, y, { gr: 17, fett: true }); };
+    // Mit Kommutator stehen die Bürsten fest. Ohne ihn ist jeder Leiter fest mit einem Pol verbunden, der Anschluss dreht sich mit.
+    if (s.komm) for (const v of [-1, 1]) anschluss(cx + v * (rk + 14), cy, (v > 0) === plusRechts);
+    else for (const [w, plus] of [[s.w, plusRechts], [s.w + Math.PI, !plusRechts]]) anschluss(...P(w, rk), plus);
     const r = s.i ? richtung(s) : 0;
     for (const [[x, y], q, name, w] of [[A, r, 'A', s.w], [B, -r, 'B', s.w + Math.PI]]) {
       if (q) { const l = 14 + 13 * Math.min(3, staerke(s)); c.pfeil(x, y - q * 17, x, y - q * (17 + l), c.F.rot, { dicke: 4.5 }); }
       c.kreis(x, y, 15, c.F.karte, c.F.orange, 3.5);
       if (q > 0) c.kreis(x, y, 4.5, c.F.orange);
       if (q < 0) { c.linie(x - 6, y - 6, x + 6, y + 6, c.F.orange, 3); c.linie(x - 6, y + 6, x + 6, y - 6, c.F.orange, 3); }
-      c.text(name, x - (Math.cos(w) < 0 ? -27 : 27), y, { fett: true, grund: true });
+      const n = q * Math.cos(w) < 0 ? -26 : 26; // Name neben dem Leiter, auf der Seite ohne Kraftpfeil
+      c.text(name, x + n * Math.sin(w), y + n * Math.cos(w), { fett: true, grund: true });
     }
     c.text('rote Pfeile: Kraft', cx, c.h - 11, { farbe: c.F.rot, fett: true, grund: true });
   },

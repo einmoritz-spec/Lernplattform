@@ -62,7 +62,7 @@ export default {
   merken: [
     { titel: 'Achsen', text: 'Waagerecht die Zeit $t$, senkrecht der Weg $s$, jeweils mit Einheit.' },
     { titel: 'Steilheit', text: 'Steiler heißt schneller. Waagerecht heißt Stillstand.' },
-    { titel: 'Gleichförmig', text: 'Die Linie ist gerade. Bei doppelter Zeit ist der Weg doppelt so lang.' },
+    { titel: 'Gleichförmig', text: 'Die Linie ist gerade. In doppelter Zeit kommt doppelt so viel Weg dazu.' },
     { titel: 'Geschwindigkeit', text: 'Dazugekommenen Weg durch die dafür gebrauchte Zeit teilen.' },
     { titel: 'Zwei Linien', text: 'Am Schnittpunkt sind beide zur selben Zeit am selben Ort, wenn beide vom selben Startpunkt aus messen und in dieselbe Richtung laufen.' },
   ],
@@ -98,7 +98,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Nimm die Werte t: 0, 1, 2, 3, 4 s und s: 0, 3, 6, 9, 12 m. Zeichne das Diagramm ins Heft. Ist die Bewegung gleichförmig? Wie groß ist v?', muster: 'Die Punkte liegen auf einer Geraden durch den Nullpunkt. In jeder Sekunde kommen 3 m dazu. Die Bewegung ist gleichförmig mit 3 m/s.', punkte: ['Achsen mit t in s und s in m', 'Punkte auf einer Geraden', 'gleichförmig', '3 m/s'] },
-        { frage: 'Kann eine Linie im Diagramm (Weg seit dem Start) wieder nach unten gehen?', richtig: 'Nein, der zurückgelegte Weg wird nie kleiner.', falsch: ['Ja, wenn es bergab geht.', 'Ja, wenn der Körper langsamer wird.'] },
+        { frage: 'Kann eine Linie im Diagramm (Weg seit dem Start) wieder nach unten gehen?', richtig: 'Nein, der zurückgelegte Weg wird nie kleiner.', falsch: ['Ja, sobald es auf der Strecke bergab geht.', 'Ja, sobald der Körper wieder langsamer wird.'] },
         { frage: 'Zwei Linien im selben Diagramm kreuzen sich. Beide messen von derselben Stelle in dieselbe Richtung. Was heißt das?', richtig: 'Zu diesem Zeitpunkt sind beide am selben Ort.', falsch: ['Beide sind dort gleich schnell.', 'Beide stoßen dort immer zusammen.'], warum: { 'Beide sind dort gleich schnell.': 'Gleich schnell wären sie bei gleicher Steilheit.' } },
         { art: 'offen', frage: 'Zwei Linien verlaufen parallel, die eine liegt höher. Was sagt das über die beiden Körper?', muster: 'Beide sind gleich schnell, weil die Linien gleich steil sind. Der eine hat einen Vorsprung, der gleich bleibt.', punkte: ['gleiche Geschwindigkeit', 'gleich bleibender Vorsprung'] },
         { frage: 'A fährt mit 3 m/s, B mit 5 m/s. A hat 20 m Vorsprung. Wann holt B ihn ein?', richtig: 'nach 10 s', falsch: ['nach 4 s', 'nach 20 s'], erkl: 'B holt in jeder Sekunde 2 m auf, für 20 m braucht er 10 s.' },

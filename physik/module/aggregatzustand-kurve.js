@@ -36,7 +36,7 @@ export default (el) => sim(el, {
     c.zug(P.map(([t, T]) => [d.x(t), d.y(T)]), c.F.grau, 1.5, { strich: [4, 4] });
     c.zug(gefahren.map(([t, T]) => [d.x(t), d.y(T)]), c.F.rot, 3.5);
     c.kreis(d.x(jetzt), d.y(l.T), 5, c.F.rot);
-    if (P[2][0] - P[1][0] > 4) c.text('schmilzt', d.x((P[1][0] + P[2][0]) / 2), d.y(0) - 11, { gr: 11, grund: true });
+    c.text('schmilzt', d.x(P[1][0]) + 4, d.y(0) + 11, { gr: 11, aus: 'left', grund: true });
     c.text('siedet', d.x((P[3][0] + P[4][0]) / 2), d.y(100) - 11, { gr: 11, grund: true });
     // Teilchen
     const { x: bx, y: by, b: bb, h: bh } = bild;

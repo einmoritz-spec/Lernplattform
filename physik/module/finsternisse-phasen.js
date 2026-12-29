@@ -17,7 +17,7 @@ export default (el) => sim(el, {
   },
   anzeige: (s) => [['Mondphase', name(s.w)], ['Tage seit Neumond', `etwa ${tage(s.w)}`]],
   zeichne(c, s) {
-    const { p, feld } = lage(c.b), mx = (feld + 30) / 2, my = c.h / 2, R = Math.min((feld - 30) / 2 - 16, c.h / 2 - 34);
+    const { p, feld } = lage(c.b), mx = (feld + 30) / 2, my = c.h / 2, R = Math.min((feld - 30) / 2 - 16, c.h / 2 - 46);
     // Sonnenlicht von links
     for (let i = -2; i <= 2; i++) c.pfeil(3, my + i * 30, 26, my + i * 30, c.F.orange, { dicke: 2.5 });
     c.text('Sonnenlicht', 3, 14, { aus: 'left', gr: 12 });
@@ -29,9 +29,10 @@ export default (el) => sim(el, {
     c.linie(mx, my, x, y, c.F.grau, 1.5, [4, 4]);
     halb(x, y, 12, c.F.nacht);
     // Trennlinie: diese Hälfte des Mondes zeigt zur Erde
-    const qx = Math.sin(a), qy = Math.cos(a);
-    c.linie(x - 15 * qx, y - 15 * qy, x + 15 * qx, y + 15 * qy, c.F.rot, 2);
-    c.text('von oben gesehen', mx, c.h - 10, { gr: 12, farbe: c.F.grau });
+    const zurErde = Math.atan2(my - y, mx - x);
+    c.ctx.beginPath(); c.ctx.arc(x, y, 16, zurErde - Math.PI / 2, zurErde + Math.PI / 2); c.ctx.strokeStyle = c.F.tuerkis; c.ctx.lineWidth = 3; c.ctx.stroke();
+    c.text('Bogen: Seite zur Erde', mx, c.h - 25, { gr: 12, farbe: c.F.tuerkis });
+    c.text('von oben gesehen', mx, c.h - 9, { gr: 12, farbe: c.F.grau });
     // Blick von der Erde
     const bx = feld + 4, bb = p - 6, cx = bx + bb / 2, r = Math.min(bb / 2 - 10, 62);
     c.kasten(bx, 26, bb, c.h - 52, c.F.nacht, { r: 10 });

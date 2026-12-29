@@ -5,7 +5,7 @@ export default {
   abschnitte: [
     { titel: 'Die Erde zieht an allem', teile: [
       'Lässt du einen Stein los, fällt er nach unten. Die Erde und der Stein ziehen sich gegenseitig an. Die Kraft, mit der die Erde einen Körper anzieht, heißt **Gewichtskraft** $F_G$. Sie zeigt immer zum Mittelpunkt der Erde.',
-      'Es ist eine Wechselwirkung: Der Stein zieht die Erde genauso stark an. Die Erde ist aber so schwer, dass du davon nichts bemerkst.',
+      'Es ist eine Wechselwirkung: Der Stein zieht die Erde genauso stark an. Die Erde hat aber so viel Masse, dass du davon nichts bemerkst.',
       'Die Anziehung wirkt ohne Berührung, auch auf ein fliegendes Flugzeug. Der Mond wird ebenfalls von der Erde angezogen und bleibt deshalb auf seiner Bahn.',
       { art: 'irrtum', falsch: 'In der Raumstation gibt es keine Gewichtskraft, deshalb schwebt alles.', richtig: 'In etwa 400 km Höhe ist die Anziehung der Erde nur um rund ein Zehntel kleiner als am Boden. Die Station und alles darin fallen ständig gemeinsam um die Erde, darum drückt nichts auf den Boden.' },
     ] },

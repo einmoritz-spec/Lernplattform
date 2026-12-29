@@ -1,0 +1,136 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+// Auswahlaufgabe: richtige Antwort, dann falsche mit Hinweis
+const f = (frage, richtig, falsch, erkl) => ({ frage, richtig, falsch: falsch.map((x) => x[0]), warum: Object.fromEntries(falsch.filter((x) => x[1])), ...(erkl ? { erkl } : {}) });
+
+export default {
+  einstieg: 'Beim Zahnarzt bekommst du eine Schutzschürze, und das Personal geht vor der Röntgenaufnahme aus dem Raum. Wie viel Strahlung trifft dich im Alltag, und wann wird sie gefährlich?',
+  abschnitte: [
+    { titel: 'Strahlung ist immer da', teile: [
+      'Auch ohne Präparat klickt ein Zählrohr ab und zu. Diese Zählrate heißt **Nullrate** oder Nulleffekt. Sie stammt aus natürlichen Quellen und muss bei jeder Messung abgezogen werden.',
+      { art: 'tabelle', titel: 'Natürliche Quellen, mittlere Jahresdosis in Deutschland', kopf: ['Quelle', 'Was dahintersteckt', 'Dosis pro Jahr'], zeilen: [
+        ['Radon', 'radioaktives Gas aus dem Boden, sammelt sich in Räumen und wird eingeatmet', 'etwa 1,1 mSv'],
+        ['Nahrung', 'zum Beispiel Kalium-40 und Kohlenstoff-14', 'etwa 0,3 mSv'],
+        ['Boden und Baustoffe', 'Uran, Thorium, Kalium in Gestein', 'etwa 0,4 mSv'],
+        ['kosmische Strahlung', 'aus dem Weltall, in großer Höhe stärker', 'etwa 0,3 mSv'],
+        ['zusammen', 'je nach Wohnort und Gewohnheiten etwa 1 bis 10 mSv', 'etwa 2,1 mSv'],
+      ], quelle: 'Bundesamt für Strahlenschutz' },
+      'Dazu kommen künstliche Quellen, vor allem die Medizin mit im Mittel rund 1,5 mSv im Jahr (Stand 2022). Was die Einheit **mSv** (Millisievert) bedeutet, steht im nächsten Abschnitt.',
+      { art: 'modul', laden: () => import('../module/strahlenschutz-jahr.js'), titel: 'Deine Jahresdosis', text: 'Stelle Radon, Flüge und Untersuchungen ein. Welcher Posten verändert die Summe am stärksten?' },
+    ] },
+    { titel: 'Wie man Dosis misst', teile: [
+      'Strahlung überträgt Energie auf den Körper. Die **Energiedosis** $D$ gibt an, wie viel Energie ein Kilogramm Gewebe aufnimmt. Ihre Einheit ist das Gray.',
+      { art: 'formel', tex: 'D = \\frac{E}{m}', groessen: [['D', 'Energiedosis', 'Gy = J/kg'], ['E', 'aufgenommene Energie', 'J'], ['m', 'Masse des Gewebes', 'kg']] },
+      'Bei gleicher Energie richten die Strahlungsarten verschieden viel Schaden an. Alphateilchen ionisieren auf kurzer Strecke sehr dicht. Deshalb multipliziert man mit einem **Wichtungsfaktor** $w_R$ und erhält die **Äquivalentdosis** $H$ in Sievert.',
+      { art: 'formel', tex: 'H = w_R \\cdot D', groessen: [['H', 'Äquivalentdosis', 'Sv'], ['w_R', 'Wichtungsfaktor der Strahlungsart', ''], ['D', 'Energiedosis', 'Gy']] },
+      { art: 'tabelle', kopf: ['Strahlung', 'Wichtungsfaktor'], zeilen: [['Beta, Gamma, Röntgen', '1'], ['Protonen', '2'], ['Neutronen', 'etwa 2,5 bis 20, je nach Energie'], ['Alpha', '20']] },
+      'Organe sind außerdem verschieden empfindlich. Berücksichtigt man das auch, erhält man die **effektive Dosis**, ebenfalls in Sievert. Die Werte in Tabellen über Jahresdosen sind effektive Dosen. $1\\,\\text{Sv} = 1000\\,\\text{mSv} = 1\\,000\\,000\\,\\mu\\text{Sv}$.',
+      { art: 'beispiel', aufgabe: 'Ein Gewebestück von 0,5 kg nimmt aus Alphastrahlung 0,001 J auf. Wie groß sind Energiedosis und Äquivalentdosis?', schritte: ['$D = \\frac{E}{m} = \\frac{0{,}001\\,\\text{J}}{0{,}5\\,\\text{kg}} = 0{,}002\\,\\text{Gy}$', '$H = w_R \\cdot D = 20 \\cdot 0{,}002\\,\\text{Gy} = 0{,}04\\,\\text{Sv} = 40\\,\\text{mSv}$'] },
+    ] },
+    { titel: 'Was Strahlung im Körper bewirkt', teile: [
+      'Die **thermische Wirkung** ist die Erwärmung. Sie ist bei radioaktiver Strahlung winzig: Eine Dosis von 4 Gy am ganzen Körper kann tödlich sein, erwärmt ihn aber nur um etwa ein tausendstel Grad.',
+      'Gefährlich ist die **ionisierende Wirkung**. Die Strahlung schlägt Elektronen aus Atomen und Molekülen. Dabei können Moleküle zerbrechen, vor allem die Erbsubstanz DNA, direkt oder über reaktive Bruchstücke von Wasser. Zellen reparieren vieles. Gelingt das nicht, stirbt die Zelle oder sie teilt sich mit einem Fehler weiter.',
+      { art: 'tabelle', kopf: ['', 'deterministische Wirkung', 'stochastische Wirkung'], zeilen: [
+        ['Was passiert', 'Sehr viele Zellen sterben ab.', 'Einzelne veränderte Zellen überleben.'],
+        ['Beispiele', 'Übelkeit, Hautrötung, Haarausfall, Strahlenkrankheit', 'Krebs, Veränderungen der Erbanlagen'],
+        ['Schwelle', 'ja, erst ab einer Mindestdosis', 'keine sichere Schwelle angenommen'],
+        ['Mit der Dosis wächst', 'die Schwere des Schadens', 'die Wahrscheinlichkeit des Schadens'],
+        ['Zeit bis zur Folge', 'Stunden bis Wochen', 'oft viele Jahre'],
+      ] },
+      'Deterministisch heißt: Die Folge tritt sicher ein, wenn die Schwelle überschritten ist. Stochastisch heißt zufällig: Man kann nur eine Wahrscheinlichkeit angeben. Akute Krankheitszeichen treten ab etwa 1 Sv auf, 3 bis 4 Sv in kurzer Zeit führen ohne Behandlung in etwa der Hälfte der Fälle zum Tod.',
+      { art: 'irrtum', falsch: 'Wer bestrahlt wurde, ist danach selbst radioaktiv.', richtig: 'Bei Röntgen- oder Gammabestrahlung von außen wird man nicht radioaktiv. Radioaktiv ist man nur, solange radioaktive Stoffe im oder am Körper sind.' },
+    ] },
+    { titel: 'Strahlenschutz', teile: [
+      { art: 'merke', titel: 'Die Schutzregeln', text: '**Abstand** halten, **Abschirmung** nutzen, **Aufenthaltsdauer** kurz halten und **Aufnahme** radioaktiver Stoffe in den Körper vermeiden.' },
+      'Von einer kleinen Quelle breitet sich Gammastrahlung nach allen Seiten aus. Im doppelten Abstand verteilt sie sich auf die vierfache Fläche. Deshalb sinkt die Dosisleistung, also die Dosis pro Zeit, auf ein Viertel.',
+      'Als Abschirmung reicht gegen Alphastrahlung ein Blatt Papier, gegen Betastrahlung einige Millimeter Aluminium. Gammastrahlung wird durch Blei oder dicken Beton nur geschwächt. Die **Halbwertsdicke** ist die Schichtdicke, hinter der noch die Hälfte ankommt.',
+      { art: 'modul', laden: () => import('../module/strahlenschutz-abstand.js'), titel: 'Abstand, Abschirmung, Zeit', text: 'Ziehe die Person oder nutze die Regler. Was bringt mehr: doppelter Abstand oder 1 cm Blei?' },
+      'Alphastrahlung dringt nicht durch die Haut. Werden Alphastrahler aber eingeatmet oder verschluckt, treffen sie empfindliches Gewebe aus nächster Nähe. Deshalb isst und trinkt man beim Umgang mit radioaktiven Stoffen nicht. Gegen Radon hilft regelmäßiges Lüften. Ab einem Mittelwert von 300 Bq/m³ in Wohnräumen sollen Maßnahmen geprüft werden.',
+      { art: 'tabelle', titel: 'Grenzwerte in Deutschland', kopf: ['Für wen', 'effektive Dosis'], zeilen: [['Bevölkerung, zusätzlich durch Anlagen und Umgang mit Strahlenquellen', '1 mSv im Jahr'], ['beruflich strahlenexponierte Personen', '20 mSv im Jahr'], ['im ganzen Berufsleben', '400 mSv']], quelle: 'Strahlenschutzgesetz, Stand 2026' },
+      'Natürliche Strahlung und medizinische Anwendungen zählen bei diesen Grenzwerten nicht mit.',
+    ] },
+    { titel: 'Nutzen der Strahlung', teile: [
+      { art: 'tabelle', kopf: ['Bereich', 'Anwendung', 'genutzte Eigenschaft'], zeilen: [
+        ['Diagnose', 'Szintigrafie: Ein kurzlebiger Stoff wie Technetium-99m (Halbwertszeit 6 Stunden) sammelt sich in einem Organ, eine Kamera misst die Gammastrahlung.', 'Gammastrahlung kommt aus dem Körper heraus.'],
+        ['Therapie', 'Krebszellen werden gezielt bestrahlt. Iod-131 sammelt sich in der Schilddrüse.', 'Strahlung tötet Zellen.'],
+        ['Hygiene', 'Einmalspritzen und Verbandmaterial werden in der Verpackung sterilisiert.', 'Gammastrahlung durchdringt die Verpackung und tötet Keime.'],
+        ['Technik', 'Dicke von Folien und Blechen messen, Schweißnähte durchleuchten.', 'Die Schwächung hängt von der Dicke ab.'],
+      ] },
+      'Die Medizin ist **ambivalent**, sie hat zwei Seiten: Jede Untersuchung mit Strahlung erhöht das Risiko ein wenig, eine nicht erkannte Krankheit kann aber weit gefährlicher sein. Deshalb muss eine Ärztin für jede Anwendung prüfen, ob der Nutzen das Risiko überwiegt.',
+      { art: 'mehr', titel: 'Dosis bei Untersuchungen', teile: [
+        { art: 'tabelle', kopf: ['Untersuchung', 'effektive Dosis, typisch'], zeilen: [['Röntgen eines Zahns', 'unter 0,01 mSv'], ['Röntgen des Brustkorbs, eine Aufnahme', '0,02 bis 0,04 mSv'], ['CT des Kopfes', '1 bis 3 mSv'], ['CT des Brustkorbs', '4 bis 7 mSv'], ['CT des Bauchraums', '8 bis 20 mSv']], quelle: 'Bundesamt für Strahlenschutz' },
+        'Ein Flug von Frankfurt nach New York bringt etwa 0,03 bis 0,08 mSv. Ultraschall und Kernspintomografie (MRT) arbeiten ohne ionisierende Strahlung.',
+      ] },
+    ] },
+  ],
+  versuche: [
+    { titel: 'Nullrate messen', frage: 'Wie viel Strahlung misst das Zählrohr ohne Präparat?',
+      material: ['Zählrohr mit Zähler aus der Schulsammlung', 'Stoppuhr', 'Heft für die Messwerte'],
+      sicherheit: 'Das empfindliche Fenster des Zählrohrs nicht berühren. Präparate bleiben im verschlossenen Schrank.',
+      schritte: ['Stelle das Zählrohr auf den Tisch, weit weg von allen Präparaten.', 'Zähle fünfmal hintereinander je 60 Sekunden.', 'Berechne den Mittelwert.', 'Wiederhole die Messung an einem anderen Ort, zum Beispiel im Keller.'],
+      beobachtung: 'Es werden Impulse gezählt, obwohl kein Präparat in der Nähe ist, bei Schulzählrohren meist einige zehn pro Minute. Die fünf Werte sind verschieden, oft um mehr als 5 Impulse. Ein Unterschied zwischen den Orten ist manchmal erkennbar, manchmal geht er in der Schwankung unter.',
+      auswertung: ['Die Nullrate kommt aus Radon, Gestein, Baustoffen und der kosmischen Strahlung. Weil der Zerfall zufällig ist, schwankt sie. Deshalb mittelt man und zieht den Mittelwert von jeder Messung mit Präparat ab.'] },
+    { titel: 'Radon und Staub einfangen', frage: 'Ist in der Raumluft Radioaktivität nachweisbar?',
+      material: ['Staubsauger', 'Stück Küchenpapier oder Kaffeefilter', 'Gummiband', 'Zählrohr mit Zähler'],
+      sicherheit: 'Führe den Versuch mit der Lehrkraft durch. Das Papier danach in den Müll geben und Hände waschen.',
+      schritte: ['Spanne das Papier mit dem Gummiband vor das Saugrohr.', 'Sauge in einem lange nicht gelüfteten Kellerraum etwa 15 Minuten Luft hindurch.', 'Miss sofort die Zählrate dicht über dem Papier, ohne das Fenster zu berühren.', 'Miss nach einer halben Stunde noch einmal.'],
+      beobachtung: 'Direkt nach dem Saugen ist die Zählrate meist deutlich höher als die Nullrate. Nach einer halben Stunde ist der Überschuss viel kleiner. In gut gelüfteten Räumen ist der Effekt oft kaum zu sehen.',
+      auswertung: ['Zerfallsprodukte des Radons hängen an Staubteilchen und bleiben im Filter. Sie haben Halbwertszeiten von Minuten, deshalb klingt die Zählrate schnell ab. Lüften senkt die Radonmenge im Raum.'] },
+  ],
+  merken: [
+    { titel: 'Nullrate', text: 'Natürliche Strahlung aus Radon, Nahrung, Boden und Weltall ist immer vorhanden, im Mittel rund 2,1 mSv im Jahr.' },
+    { titel: 'Dosis', text: 'Energiedosis $D = E/m$ in Gray. Äquivalentdosis $H = w_R \\cdot D$ in Sievert.' },
+    { titel: 'Zwei Wirkungsarten', text: 'Deterministische Schäden treten ab einer Schwelle sicher auf. Stochastische Schäden wie Krebs werden mit der Dosis wahrscheinlicher.' },
+    { titel: 'Schutz', text: 'Abstand, Abschirmung, kurze Aufenthaltsdauer, keine Aufnahme in den Körper.' },
+    { titel: 'Abstandsregel', text: 'Bei einer kleinen Gammaquelle sinkt die Dosisleistung im doppelten Abstand auf ein Viertel.' },
+    { titel: 'Nutzen und Risiko', text: 'Jede Anwendung muss mehr nützen als schaden.' },
+  ],
+  uebungen: [
+    { id: 'wirkung', titel: 'Quellen, Wirkung, Schutz', text: 'Begriffe und Verhalten',
+      leicht: [
+        f('Was ist die Nullrate?', 'die Zählrate ohne Präparat', [['die Zählrate nach dem Zerfall aller Kerne', 'Sie wird gemessen, wenn kein Präparat in der Nähe ist.'], ['die Zählrate bei ausgeschaltetem Gerät', 'Ein ausgeschaltetes Gerät zählt nichts.']]),
+        f('Welche natürliche Quelle trägt in Deutschland im Mittel am meisten zur Dosis bei?', 'Radon in der Atemluft', [['kosmische Strahlung', 'Sie macht nur etwa 0,3 mSv im Jahr aus.'], ['Kalium in der Nahrung', 'Die ganze Nahrung liefert etwa 0,3 mSv.'], ['Kernkraftwerke in der Nähe', 'Das ist keine natürliche Quelle, und ihr Beitrag ist sehr klein.']]),
+        { art: 'sortieren', frage: 'Natürliche oder künstliche Quelle?', gruppen: { natürlich: ['Radon aus dem Boden', 'kosmische Strahlung', 'Kalium-40 im Körper'], künstlich: ['Röntgenaufnahme', 'Computertomografie', 'Bestrahlung in der Klinik'] } },
+        { art: 'zuordnen', frage: 'Welche Einheit gehört zu welcher Größe?', paare: [['Aktivität', 'Becquerel'], ['Energiedosis', 'Gray'], ['Äquivalentdosis', 'Sievert']], dazu: ['Watt'] },
+        { art: 'sortieren', frage: 'Deterministische oder stochastische Wirkung?', gruppen: { deterministisch: ['Hautrötung', 'Haarausfall', 'Strahlenkrankheit'], stochastisch: ['Krebs nach vielen Jahren', 'veränderte Erbanlagen'] } },
+        { art: 'luecken', frage: 'Setze die Schutzregeln ein.', text: 'Halte großen {Abstand}, nutze eine {Abschirmung} und halte die {Aufenthaltsdauer} kurz.', dazu: ['Spannung', 'Halbwertszeit'] },
+        f('Wodurch schadet radioaktive Strahlung dem Körper vor allem?', 'Sie ionisiert Moleküle', [['Sie erhitzt das Gewebe stark', 'Die Erwärmung ist winzig.'], ['Sie macht den Körper radioaktiv', 'Bestrahlung von außen mit Gammastrahlung macht nicht radioaktiv.']]),
+      ],
+      mittel: [
+        f('Du verdoppelst den Abstand zu einer kleinen Gammaquelle. Wie ändert sich die Dosisleistung?', 'auf ein Viertel', [['auf die Hälfte', 'Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands wächst.'], ['auf ein Achtel', 'Es zählt die Fläche, nicht das Volumen.'], ['sie bleibt gleich', 'Die Strahlung verteilt sich auf eine größere Fläche.']]),
+        f('Warum sind Alphastrahler besonders gefährlich, wenn man sie einatmet?', 'Sie ionisieren dicht in empfindlichem Gewebe', [['Sie dringen quer durch den ganzen Körper', 'Alphastrahlung kommt im Gewebe nur Bruchteile eines Millimeters weit.'], ['Sie haben eine besonders kurze Reichweite in Luft', 'Die Reichweite in Luft spielt im Körper keine Rolle.'], ['Sie werden von der Lunge verstärkt', 'Gewebe verstärkt keine Strahlung.']]),
+        f('Was bedeutet „stochastisch“ bei Strahlenschäden?', 'Die Dosis bestimmt die Wahrscheinlichkeit', [['Der Schaden tritt ab einer Schwelle sicher ein', 'Das beschreibt die deterministische Wirkung.'], ['Die Dosis bestimmt die Schwere des Krebses', 'Ein durch wenig Dosis ausgelöster Krebs ist nicht milder.'], ['Der Schaden zeigt sich immer sofort', 'Stochastische Schäden zeigen sich oft erst nach Jahren.']]),
+        f('Ein Mensch wurde einmal am Brustkorb geröntgt. Was gilt danach?', 'Er strahlt nicht, das Risiko stieg sehr wenig', [['Er strahlt noch einige Stunden nach', 'Röntgenstrahlung hinterlässt keine radioaktiven Stoffe.'], ['Er hat die Grenze zur Strahlenkrankheit erreicht', 'Die Dosis liegt viele tausendmal darunter.'], ['Sein Risiko ist genau null geblieben', 'Man nimmt an, dass es keine sichere Schwelle gibt.']]),
+        { art: 'reihenfolge', frage: 'Ordne nach der typischen effektiven Dosis, die kleinste zuerst.', folge: ['Röntgen eines Zahns', 'Röntgen des Brustkorbs', 'CT des Kopfes', 'CT des Bauchraums'] },
+        { art: 'sortieren', frage: 'Was schirmt die Strahlung weitgehend ab, was nur teilweise?', gruppen: { 'weitgehend': ['Papier gegen Alpha', 'Aluminiumblech von 5 mm gegen Beta'], 'nur teilweise': ['Aluminiumblech von 5 mm gegen Gamma', 'Bleiplatte von 1 cm gegen Gamma'] } },
+        f('Welche Eigenschaft nutzt man beim Sterilisieren verpackter Spritzen?', 'Gammastrahlung durchdringt die Packung', [['Alphastrahlung tötet Keime durch die Folie', 'Alphastrahlung bleibt schon in der Verpackung stecken.'], ['Die Spritzen werden durch die Strahlung heiß', 'Die Erwärmung reicht bei Weitem nicht.'], ['Die Spritzen werden selbst zu Strahlern', 'Gammastrahlung macht die Spritzen nicht radioaktiv.']]),
+      ],
+      schwer: [
+        { art: 'offen', frage: 'Für eine Szintigrafie nimmt man einen Gammastrahler mit einer Halbwertszeit von wenigen Stunden. Begründe beide Eigenschaften.', muster: 'Gammastrahlung verlässt den Körper und kann außen gemessen werden, sie ionisiert auf ihrem Weg nur schwach. Die kurze Halbwertszeit sorgt dafür, dass die Aktivität während der Untersuchung ausreicht und danach rasch abklingt, sodass die Dosis klein bleibt.', punkte: ['Gammastrahlung kommt aus dem Körper heraus', 'schwach ionisierend', 'Aktivität klingt rasch ab', 'kleine Dosis'] },
+        { art: 'offen', frage: 'Eine Freundin sagt: „Unter dem Grenzwert ist Strahlung völlig harmlos, darüber wird man krank.“ Nimm Stellung.', muster: 'Beides stimmt nicht. Für stochastische Schäden nimmt man an, dass es keine sichere Schwelle gibt, auch kleine Dosen erhöhen das Risiko ein wenig. Grenzwerte begrenzen dieses Risiko auf ein vertretbares Maß. Akute Schäden treten erst bei Dosen auf, die weit über den Grenzwerten liegen.', punkte: ['keine sichere Schwelle für stochastische Schäden', 'Grenzwert begrenzt das Risiko', 'akute Schäden erst bei viel höherer Dosis'] },
+        f('Eine Person steht 2 m von einer Quelle und will die Dosis bei der Arbeit auf ein Achtel senken. Was leistet das?', '4 m Abstand und halbe Arbeitszeit', [['8 m Abstand bei dreifacher Arbeitszeit', '8 m senken auf 1/16, die dreifache Zeit ergibt 3/16.'], ['4 m Abstand bei gleicher Arbeitszeit', 'Das senkt nur auf ein Viertel.'], ['16 m Abstand allein, ohne weitere Regel', 'Das senkt auf 1/64, nicht auf 1/8.']]),
+        f('Warum schreibt man für Alphastrahlung den Wichtungsfaktor 20?', 'Gleiche Energie schadet hier etwa 20-mal mehr', [['Alphateilchen tragen immer 20-mal mehr Energie', 'Verglichen wird bei gleicher aufgenommener Energie.'], ['Alphastrahlung reicht 20-mal weiter als Gamma', 'Ihre Reichweite ist viel kleiner.'], ['Alphastrahler zerfallen 20-mal schneller', 'Die Halbwertszeit hat damit nichts zu tun.']]),
+        { art: 'offen', frage: 'Ein Arzt will bei einem Kind statt einer CT lieber eine MRT-Untersuchung. Welche Gründe können dafür und dagegen sprechen?', muster: 'Dafür: Die MRT arbeitet ohne ionisierende Strahlung, und Kinder sind strahlenempfindlicher und haben noch viele Lebensjahre, in denen ein Schaden auftreten kann. Dagegen: Die MRT dauert länger, man muss still liegen, und für manche Fragen, etwa bei Knochenbrüchen oder im Notfall, liefert die CT schneller das bessere Bild.', punkte: ['MRT ohne ionisierende Strahlung', 'Kinder empfindlicher', 'Dauer oder Eignung der Verfahren', 'Abwägen von Nutzen und Risiko'] },
+        { art: 'offen', frage: 'Plane einen Versuch, mit dem du prüfst, wie die Zählrate eines Gammapräparats vom Abstand abhängt.', muster: 'Zuerst die Nullrate ohne Präparat messen. Dann das Präparat in verschiedenen Abständen vor das Zählrohr stellen und jeweils gleich lange zählen, am besten mehrfach. Von jedem Mittelwert die Nullrate abziehen und die Werte über dem Abstand auftragen. Bei doppeltem Abstand sollte etwa ein Viertel übrig sein.', punkte: ['Nullrate messen und abziehen', 'Abstand als einzige Größe ändern', 'gleiche Messzeit, mehrfach messen', 'Auswertung im Diagramm'] },
+      ] },
+    { id: 'dosis', titel: 'Mit Dosis rechnen', text: 'Energie, Dosis, Abstand, Abschirmung',
+      leicht: [
+        () => { const m = z.aus([2, 4, 5]), D = z.aus([0.5, 2, 3, 4]), E = +(m * D / 1000).toFixed(4); return { art: 'zahl', frage: `Ein Organ der Masse ${m} kg nimmt ${de(E, 3)} J Strahlungsenergie auf. Wie groß ist die Energiedosis in mGy?`, gegeben: [['E', `${de(E, 3)} J`], ['m', `${m} kg`]], sym: 'D', wert: D, einheit: 'mGy', st: 1, fallen: [{ wert: E * m * 1000, hinweis: 'Teile die Energie durch die Masse.' }, { wert: D / 1000, hinweis: 'Das ist der Wert in Gy. Gefragt ist mGy.' }], weg: [`$D = \\frac{E}{m} = \\frac{${tz(E)}\\,\\text{J}}{${m}\\,\\text{kg}} = ${tz(E / m, 4)}\\,\\text{Gy} = ${tz(D)}\\,\\text{mGy}$`] }; },
+        () => { const D = z.aus([0.5, 1, 2, 3]), [art, w] = z.aus([['Alphastrahlung', 20], ['Protonenstrahlung', 2], ['Betastrahlung', 1]]); return { art: 'zahl', frage: `Gewebe erhält durch ${art} eine Energiedosis von ${de(D)} mGy (Wichtungsfaktor ${w}). Wie groß ist die Äquivalentdosis?`, gegeben: [['D', `${de(D)} mGy`], ['w_R', `${w}`]], sym: 'H', wert: D * w, einheit: 'mSv', st: 1, fallen: w > 1 ? [{ wert: D / w, hinweis: 'Mit dem Wichtungsfaktor wird multipliziert.' }] : [], weg: [`$H = w_R \\cdot D = ${w} \\cdot ${tz(D)}\\,\\text{mGy} = ${tz(D * w)}\\,\\text{mSv}$`] }; },
+      ],
+      mittel: [
+        () => { const H1 = z.aus([80, 120, 200, 360]), r = z.aus([2, 4]); return { art: 'zahl', frage: `In 1 m Abstand von einer kleinen Gammaquelle misst man ${H1} µSv pro Stunde. Wie groß ist die Dosisleistung in ${r} m Abstand?`, sym: 'P_2', wert: H1 / (r * r), einheit: 'µSv/h', st: 2, fallen: [{ wert: H1 / r, hinweis: 'Der Abstand geht im Quadrat ein.' }, { wert: H1 * r * r, hinweis: 'Weiter weg wird es weniger.' }], weg: [`Der Abstand ist ${r}-mal so groß, die Fläche ${r * r}-mal so groß.`, `$P_2 = \\frac{${H1}\\,\\mu\\text{Sv/h}}{${r}^2} = ${tz(H1 / (r * r), 2)}\\,\\mu\\text{Sv/h}$`] }; },
+        () => { const m = z.aus([50, 60, 70]), H = z.aus([2, 3, 4]); return { art: 'zahl', frage: `Ein Mensch (${m} kg) erhält gleichmäßig am ganzen Körper durch Gammastrahlung ${H} mSv. Welche Energie hat er aufgenommen? Gib sie in Joule an.`, sym: 'E', wert: H / 1000 * m, einheit: 'J', st: 2, fallen: [{ wert: H * m, hinweis: 'mSv muss in Sv umgerechnet werden.' }, { wert: H / 1000 / m, hinweis: 'E = D · m.' }], weg: [`Für Gammastrahlung ist $w_R = 1$, also $D = ${H}\\,\\text{mGy} = ${tz(H / 1000)}\\,\\text{J/kg}$.`, `$E = D \\cdot m = ${tz(H / 1000)}\\,\\text{J/kg} \\cdot ${m}\\,\\text{kg} = ${tz(H / 1000 * m)}\\,\\text{J}$`] }; },
+        f('Welche Energiedosis in Gy entspricht 500 mJ, verteilt auf 2 kg Gewebe?', '0,25 Gy', [['1 Gy', 'Teile durch die Masse.'], ['250 Gy', '500 mJ sind 0,5 J.'], ['4 Gy', 'Rechne Energie durch Masse, nicht Masse durch Energie.']]),
+      ],
+      schwer: [
+        () => { const n = z.aus([2, 3, 4]), I0 = z.aus([160, 240, 480, 800]), d = 6 * n; return { art: 'zahl', frage: `Blei hat für eine Gammastrahlung die Halbwertsdicke 6 mm. Ohne Abschirmung misst man ${I0} µSv/h. Wie groß ist die Dosisleistung hinter ${d} mm Blei?`, sym: 'P', wert: I0 / 2 ** n, einheit: 'µSv/h', st: 1, fallen: [{ wert: I0 / n, hinweis: 'Jede Halbwertsdicke halbiert erneut.' }, { wert: I0 / (2 * n), hinweis: 'Es wird wiederholt halbiert, nicht durch das Doppelte geteilt.' }], weg: [`Anzahl der Halbwertsdicken: $${d} : 6 = ${n}$`, `$P = ${I0}\\,\\mu\\text{Sv/h} \\cdot \\left(\\frac{1}{2}\\right)^{${n}} = ${tz(I0 / 2 ** n)}\\,\\mu\\text{Sv/h}$`] }; },
+        () => { const P = z.aus([40, 60, 80, 120]), t = z.aus([15, 30, 45]), r = 2; const H = P / 4 * t / 60; return { art: 'zahl', frage: `In 1 m Abstand von einer Gammaquelle beträgt die Dosisleistung ${P} µSv/h. Jemand arbeitet ${t} Minuten lang in ${r} m Abstand. Welche Dosis erhält er?`, sym: 'H', wert: H, einheit: 'µSv', st: 2, fallen: [{ wert: P / 2 * t / 60, hinweis: 'Der Abstand geht im Quadrat ein.' }, { wert: P / 4 * t, hinweis: 'Die Minuten müssen in Stunden umgerechnet werden.' }], weg: [`In 2 m: $\\frac{${P}}{4} = ${tz(P / 4)}\\,\\mu\\text{Sv/h}$`, `$t = ${t}\\,\\text{min} = ${tz(t / 60)}\\,\\text{h}$`, `$H = ${tz(P / 4)}\\,\\mu\\text{Sv/h} \\cdot ${tz(t / 60)}\\,\\text{h} = ${tz(H)}\\,\\mu\\text{Sv}$`] }; },
+        f('Eine Beschäftigte erhält 25 Jahre lang jedes Jahr 18 mSv. Welche Regel wird verletzt?', 'die Berufslebensdosis von 400 mSv', [['die Jahresgrenze von 20 mSv', '18 mSv liegen darunter.'], ['gar keine der beiden Grenzen', 'Rechne die 25 Jahre zusammen.'], ['die Grenze für die Bevölkerung', 'Sie gilt nicht für beruflich strahlenexponierte Personen.']], '25 · 18 mSv = 450 mSv.'),
+      ] },
+  ],
+  quellen: [
+    { titel: 'Bundesamt für Strahlenschutz: Natürliche Strahlung', url: 'https://www.bfs.de/EN/topics/ion/environment/natural-radiation/natural-radiation.html' },
+    { titel: 'Bundesamt für Strahlenschutz: Grenzwerte', url: 'https://www.bfs.de/EN/topics/ion/radiation-protection/limit-values/limit-values.htm' },
+    { titel: 'Bundesamt für Strahlenschutz: Höhenstrahlung beim Fliegen', url: 'https://www.bfs.de/DE/themen/ion/umwelt/luft/flug/flug_node.html' },
+  ],
+};

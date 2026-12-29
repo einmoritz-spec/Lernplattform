@@ -2,7 +2,7 @@ import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
 const kurve = (amp, farbe, name, x) => `<path d="M${Array.from({ length: 101 }, (_, i) => `${40 + i * 3} ${(90 - amp * Math.sin((i * Math.PI) / 25)).toFixed(1)}`).join('L')}" fill="none" stroke="var(${farbe})" stroke-width="3"/><text x="${x}" y="16" fill="var(${farbe})">${name}</text>`;
 const UI = `<svg viewBox="0 0 360 195" font-size="14" fill="var(--text)"><path d="M40 20V165M40 90H350" stroke="var(--grau)" stroke-width="1.5" fill="none"/>${kurve(62, '--z-violett', 'Spannung u', 60)}${kurve(36, '--z-orange', 'Stromstärke i', 180)}<path d="M190 165V172M340 165V172" stroke="var(--grau)" stroke-width="1.5" fill="none"/><path d="M40 168H340" stroke="var(--grau)" stroke-width="1" fill="none"/><text x="40" y="188" text-anchor="middle">0</text><text x="190" y="188" text-anchor="middle">T/2</text><text x="340" y="188" text-anchor="middle">T</text><text x="265" y="188" text-anchor="middle">Zeit t</text></svg>`;
 export default {
-  einstieg: 'Aus der Steckdose kommt Strom, der 100-mal in jeder Sekunde seine Richtung wechselt. Erzeugt wird er in Kraftwerken durch Drehen.',
+  einstieg: 'Aus der Steckdose kommt Strom, der 100-mal in jeder Sekunde seine Richtung wechselt. Der größte Teil davon entsteht dadurch, dass sich in Kraftwerken und Windrädern etwas dreht.',
   abschnitte: [
     { titel: 'Eine Schleife dreht sich', teile: [
       'Ein **Generator** wandelt Bewegungsenergie in elektrische Energie um. Im einfachsten Fall dreht sich eine Leiterschleife zwischen den Polen eines Magneten. Dabei ändert sich ständig die wirksame Fläche, und es wird eine Spannung induziert.',
@@ -40,7 +40,7 @@ export default {
       beobachtung: 'Das Messgerät zeigt eine Spannung, solange sich die Achse dreht. Schnelleres Drehen gibt mehr Spannung. Beim Drehen in die andere Richtung wechselt das Vorzeichen. Die Anzeige eines Digitalgeräts springt dabei.',
       auswertung: ['Im Motor drehen sich Spulen im Magnetfeld, dabei wird eine Spannung induziert. Weil der Gleichstrommotor einen Stromwender hat, liefert er beim Drehen in eine Richtung keine Wechselspannung, sondern eine pulsierende Gleichspannung.'] },
     { titel: 'Wechselstrom mit zwei Leuchtdioden', frage: 'Wie erkennt man, dass ein Fahrraddynamo Wechselspannung liefert?',
-      material: ['ein Fahrrad mit Dynamo, bei dem du an die Kabel kommst', 'zwei verschiedenfarbige Leuchtdioden', 'ein Widerstand mit etwa 330 Ω', 'Kabel mit Klemmen'],
+      material: ['ein Fahrrad mit Dynamo, bei dem du an die Kabel kommst', 'zwei verschiedenfarbige Leuchtdioden', 'ein Widerstand mit etwa 1 kΩ', 'Kabel mit Klemmen'],
       sicherheit: 'Greife nicht in die Speichen. Nimm für solche Versuche nie die Steckdose.',
       schritte: ['Schalte die beiden Leuchtdioden parallel, aber mit entgegengesetzter Richtung.', 'Schalte den Widerstand in Reihe davor und verbinde alles mit den Anschlüssen des Dynamos.', 'Hebe das Hinterrad an und drehe die Pedale zuerst sehr langsam, dann schneller.'],
       beobachtung: 'Beim langsamen Drehen blinken die beiden Leuchtdioden abwechselnd. Beim schnelleren Drehen leuchten beide scheinbar dauernd und heller.',
@@ -77,7 +77,7 @@ export default {
     { id: 'effektiv', titel: 'Effektivwerte', text: 'Scheitelwert, Effektivwert und Leistung',
       leicht: [
         { frage: 'Was bedeutet die Angabe 230 V an der Steckdose?', richtig: 'den Effektivwert der Spannung', falsch: ['den Scheitelwert der Spannung', 'den Mittelwert aus plus und minus'], warum: { 'den Mittelwert aus plus und minus': 'Der wäre bei einer Sinusspannung null.' } },
-        { frage: 'Welcher Wert ist größer?', richtig: 'der Scheitelwert', falsch: ['der Effektivwert', 'beide sind gleich'] },
+        { frage: 'Welcher Wert ist bei einer sinusförmigen Spannung größer?', richtig: 'der Scheitelwert', falsch: ['der Effektivwert', 'beide sind gleich'] },
         { frage: 'Eine Lampe leuchtet an 6 V Gleichspannung. An welcher Wechselspannung leuchtet sie genauso hell?', richtig: '6 V Effektivwert', falsch: ['6 V Scheitelwert', '12 V Effektivwert'] },
         { art: 'luecken', frage: 'Setze ein.', text: 'Bei Sinusspannung ist der Effektivwert der Scheitelwert {geteilt} durch die Wurzel aus {2}.', dazu: ['mal', '3'] },
         { frage: 'Wie groß ist der Scheitelwert der Netzspannung ungefähr?', richtig: '325 V', falsch: ['230 V', '163 V'] },

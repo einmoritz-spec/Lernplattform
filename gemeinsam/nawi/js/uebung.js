@@ -10,7 +10,8 @@ export const RUNDE = 6;
 export function ziehe(vorrat, n = RUNDE) {
   const l = mische(vorrat), gen = vorrat.filter((a) => typeof a === 'function'), aus = l.slice(0, n);
   while (gen.length && aus.length < n) aus.push(gen[aus.length % gen.length]);
-  return aus;
+  const da = new Set(), neu = (x) => { const k = JSON.stringify(x); return !da.has(k) && da.add(k); };
+  return aus.map((a) => { if (typeof a !== 'function') return a; let x = a(); for (let i = 0; i < 12 && !neu(x); i++) x = a(); return x; }); // dieselbe Aufgabe nicht zweimal
 }
 export const loesungsweg = (a) => `${a.weg?.length ? `<ol class="ue-weg">${a.weg.map((w) => `<li>${txt(w)}</li>`).join('')}</ol>` : ''}${a.erkl ? `<p>${txt(a.erkl)}</p>` : ''}`;
 
