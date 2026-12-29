@@ -15,8 +15,8 @@ art("goldammer", {
 
     /* Kopf zitronengelb mit wenigen dunklen Strichen, Brust rostfarben gewölkt, Flanken gestrichelt, Bürzel rostrot */
     if (kx > -1.18 - .22 * ky + .12 * Math.sin(w * 6) && ky > -1.05) {
-      const strich = Math.max(linie([[.62, .50], [.1, .72], [-.6, .72], [-1.15, .42]], kx, ky, .045, .4), linie([[.12, .04], [-.4, .06], [-.80, -.06], [-.92, -.34], [-.72, -.60]], kx, ky, .045, .4), linie([[.80, -.42], [.45, -.62], [.05, -.76]], kx, ky, .03, .4));
-      if (strich > .5) return { c: M("#6a5f2e", "#7a6d36", w), b };
+      const strich = Math.max(linie([[.62, .50], [.1, .72], [-.6, .72], [-1.15, .42]], kx, ky, .085, .4), linie([[.12, .04], [-.4, .06], [-.80, -.06], [-.92, -.34], [-.72, -.60]], kx, ky, .075, .4), linie([[.80, -.42], [.45, -.62], [.05, -.76]], kx, ky, .045, .4));
+      if (strich > .5) return { c: M("#5b5127", "#6d6130", w), b };
       return { c: M("#cbae2f", "#d8bd42", w), b };
     }
     if (kx < -.9 && ky > -1.7 && v > 0) return { c: M("#857a40", "#93874a", w), muster: w > .45 ? ["#4d4128", 1, .26] : null, b };
