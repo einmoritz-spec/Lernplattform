@@ -150,7 +150,7 @@ function einbau(el, thema) {
   };
   return { zeige: id => { const p = el.querySelector(`[data-modell="${id}"]`); if (p) oeffne(p); } };
 }
-addEventListener("hashchange", () => setTimeout(aufraeumen, 0));
+for (const n of ["hashchange", "gs-seite"]) addEventListener(n, () => setTimeout(aufraeumen, 0));
 
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 window.Mediathek?.anmelden({ id: "modelle", name: "3D-Modelle", titel: "3D-Modelle", ic: IC, da: thema => vonThema(thema).length > 0,

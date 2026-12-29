@@ -98,7 +98,7 @@ function* malen() {
   yield* feldBauen(); if (st.jahr) yield* landBauen();
   gestirne(); yield; wolken(); yield; yield* land(); bereit = true; el.classList.add("da"); window.SzVoegel?.bauen(st); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen);
 }
-let bereit = false;
+let bereit = false, gemalt = null;
 /* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
 function lage() {
   if (!st.jahr) return; const { handy, wl, s: S } = st, B = breit, D = hoch - wl, H = hoch;
@@ -522,8 +522,11 @@ setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);
 /* Seite hat neue Teile (Widgets, „Weiterarbeiten“): Schnee, Zeichen und Schriftfarbe nachziehen */
 function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
 const leeren = () => { sichern(); teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
-function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true; zeichne(); }
-function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; bereit = false; el?.classList.remove("da"); leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
+function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true;
+  /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
+  if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) el.classList.remove("da");
+  zeichne(); }
+function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
 const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
 return { E, kante, rege: () => st && start(), an, aus, fallen, wieseAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };

@@ -289,7 +289,7 @@ document.addEventListener("keydown", e => {
     e.stopImmediatePropagation();   // sonst löscht z. B. die Rücktaste den gewählten Baustein im Blatt dahinter
   } else if (platz?.el.isConnected && platz.laeuft() && !document.querySelector(".overlay:not([hidden])") && platz.taste(e)) { e.preventDefault(); e.stopImmediatePropagation(); }
 }, true);
-addEventListener("hashchange", () => { if (platz && !platz.el.isConnected) { platz.ende(); platz = null; } });
+for (const n of ["hashchange", "gs-seite"]) addEventListener(n, () => { if (platz && !platz.el.isConnected) { platz.ende(); platz = null; } });
 
 /* Suche der Mediathek: Wortanfänge, im Titel auch mitten im Wort, in allen Filmen */
 const treffer = q => { const w = norm(q).split(/\s+/).filter(Boolean); return alle.filter(f => { const t = norm(f.t), x = " " + norm([f.t, f.b, ...f.w].join(" ")).replace(/[^a-z0-9ß]+/g, " "); return w.every(y => x.includes(" " + y) || y.length > 3 && t.includes(y)); }); };
