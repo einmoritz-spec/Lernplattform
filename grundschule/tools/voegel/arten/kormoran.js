@@ -1,6 +1,4 @@
 /* Kormoran im Prachtkleid. 88 cm, Spannweite 138 cm. Liegt tief im Wasser (Linie y = 27.6), stehend Füße bei y = 0 */
-/* Zusatz zum Motor, nur für Arten mit `zusatz`/`haken`: eigene Bauteile (Haube, Schmuckfedern), Unterschnabel endet vor dem Haken */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz; P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = alt.call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 /* Feine Farbgrenzen am Kopf: die Zeichnung wird an jeder Stelle der Feder abgefragt statt einmal je Feder */
 Vogel.fein ??= (a, p, f, ab = .55) => { const g0 = f(p), g = g0.c ? g0 : { c: g0 }; if (p.s < ab) return g; const K = a.kette, n = K.length - 1, i = Math.min(n - 1, Math.floor(p.s * n)), dx = K[i][0] - K[i + 1][0], dy = K[i][1] - K[i + 1][1], L = Math.hypot(dx, dy), l = a.feder.kopf, le = l * (g.l || 1), br = le * (g.b || .46) * p.n[2]; return { ...g, c: (t, q) => { const haut = t === .6 && !q, e = haut ? 0 : le * (t - .25) - l * .42, m = haut ? 0 : q * br, x = p.x + (dx * e - dy * m) / L, y = p.y + (dy * e + dx * m) / L, r = f({ ...p, x, y, kx: (x - K[n][0]) / K[n][2], ky: (y - K[n][1]) / K[n][2] }); let c = r.c ?? r; if (typeof c === "function") c = c(t, q); return haut ? V.mul(F(c), 1.12) : F(c); } }; };
 art("kormoran", {
@@ -52,6 +50,6 @@ art("kormoran", {
     const H = this.haltungen, S = H.sitz, T = H.trocknen, fl = d => ({ ...T, fluegel: { arm: 14 + d, hand: -34 - d * .6, pfeil: -8, pfeilHand: 14 + d * .5, dreh: 62 + d, biegung: .04 } }), k = { gier: -52, neig: 5 };
     const T0 = { beine: false, kette: [[], [], [], [], [9.4, 26.6], [16.4, 30.6], [21.6, 32.4, 3.3], [26.4, 30.4, 2.7], [29, 26], [29.8, 23]], kopf: -95 }, T1 = { beine: false, kette: [[], [], [], [], [], [16.4, 28], [23.4, 29], [30, 29.4], [35.6, 29.6], [39, 29.8]], kopf: -34 };
     return [...l.map(q => q.id === "t0" ? { ...q, haltung: T0, blick: { ...q.blick, kipp: -8 } } : q.id === "t1" ? { ...q, haltung: T1 } : q.id === "s6" ? { ...q, haltung: { ...S, gier: -122, nick: -30 } } : q.id === "w10" ? { ...q, blick: { ...q.blick, kipp: 30 } } : q),
-      { id: "x0", haltung: fl(0), blick: k }, { id: "x1", haltung: fl(7), blick: k }, { id: "x2", haltung: fl(-7), blick: k }];
+      { id: "x0", haltung: fl(0), blick: k, ueber: { ...T, schwanz: -4, fluegel: { arm: 30, hand: -22, pfeil: 14, pfeilHand: 40, dreh: 22, biegung: .04 } } }, { id: "x1", haltung: fl(7), blick: k }, { id: "x2", haltung: fl(-7), blick: k }];
   },
 });

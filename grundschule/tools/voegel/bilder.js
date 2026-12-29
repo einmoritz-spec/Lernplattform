@@ -10,11 +10,32 @@ function bilderliste(a) {
     if (h.fluegelschlagen !== false) b("w10", { ...R, nick: 8, fluegel: { arm: 38, hand: 20, pfeil: -4, pfeilHand: 8, biegung: .06 } }, { ...k, kipp: 38 });
   }
   if (a.sitzt ?? !a.wasser) {
-    const S = h.sitz || R, k = { gier: -20, neig: 6 }; b("s0", S, k); b("s1", { ...S, gier: -52 }, k); b("s2", { ...S, gier: 40 }, k); b("s3", { ...S, nick: 20, gier: -14 }, k); b("s4", h.picken || { ...S, nick: -34, gier: -10 }, k); if (a.singt) b("s5", { ...S, nick: 20, schnabel: 26, ...h.singen }, k); b("s6", h.putzen && !a.wasser ? h.putzen : { ...S, gier: -128, nick: -38 }, k); b("s7", S, { gier: -72, neig: 6 }); b("s8", S, { gier: 48, neig: 6 });
+    const S = h.sitz || R, k = { gier: -20, neig: 6 }; b("s0", S, k); b("s1", { ...S, gier: -52 }, k); b("s2", { ...S, gier: 40 }, k); b("s3", { ...S, nick: 20, gier: -14 }, k); b("s4", h.picken || { ...S, nick: -34, gier: -10 }, k); if (a.singt) b("s5", { ...S, nick: 20, schnabel: 26, ...h.singen }, k); b("s6", h.putzen && !a.wasser ? h.putzen : { ...S, gier: -128, nick: -38 }, k); b("s7", S, { gier: -72, neig: 6 }); b("s8", S, { gier: 48, neig: 6 }); b("s9", S, { gier: -90, neig: 6 });
   }
   if (a.offen) {
     const k = { gier: -14, neig: -5 }; for (let i = 0; i < 8; i++) b("f" + i, { ...h.flug, fluegel: schlag(i / 8, a.schlag) }, k); const g = a.gleiten || { arm: 9, hand: -5, pfeil: 2, pfeilHand: 14, biegung: .05 }; b("f8", { ...h.flug, fluegel: g }, k);
     if (a.kreist) for (let i = 0; i < 28; i++) b("k" + i, { ...h.flug, fluegel: g }, { gier: i / 28 * 360, neig: -38, roll: a.schraeglage ?? 16 });
   }
-  return a.bilder ? a.bilder(L) : L;
+  const F = a.bilder ? a.bilder(L) : L; for (const l of F) l.art = bildart(a, l); mitFisch(a, F); return zwischenbilder(a, F);
+}
+/* Woran ein Bild verankert ist: Rumpfmitte (flug), Wasserlinie (wasser) oder Fuß (stand) */
+const bildart = (a, l) => l.art || (l.haltung.fluegel && !/^[wx]/.test(l.id) || /^[fkr]\d/.test(l.id) || (l.haltung.beine === false && !a.wasser) ? "flug" : a.wasser && /^[wgt]/.test(l.id) ? "wasser" : "stand");
+/* Fischfresser mit Beute (Länge in cm): y0 quer im Schnabel, y1 zur Seite gewandt, y2 auf den Sitz geschlagen, y3 Kopf hoch, y4 fast geschluckt; F0–F7 Flug mit Fisch */
+const FISCHT = { eisvogel: 5.6, kormoran: 15, haubentaucher: 10, zwergtaucher: 4.5, gaensesaeger: 11, zwergsaeger: 7, graureiher: 15, silberreiher: 13 };
+function mitFisch(a, L) {
+  const n = Object.keys(FISCHT).find(id => typeof ARTEN !== "undefined" && ARTEN[id] === a), cm = FISCHT[n]; if (!cm) return; const B = L.find(l => l.id === (a.wasser ? "w0" : "s0")), art = a.wasser ? "wasser" : "stand", quer = { cm, hin: [-.34, .62, -.7], bei: .72 }, lang = { cm, hin: [-1, 0, 0], bei: .95 }, b = (id, h, fisch) => L.push({ id, art, blick: B.blick, haltung: { ...B.haltung, ...h, fisch } });
+  b("y0", {}, quer); b("y3", { nick: 34, schnabel: 14 }, lang); b("y4", { nick: 38, schnabel: 9 }, { ...lang, bei: .45 });
+  const st = L.find(l => /reiher$/.test(n) && l.id === "x2"); if (st) L.push({ ...st, id: "y5", haltung: { ...st.haltung, fisch: quer } });   // kommt mit Fisch aus dem Wasser hoch
+  if (n === "eisvogel") { b("y1", { gier: -42 }, quer); b("y2", { gier: 34, nick: -40 }, quer); for (let i = 0; i < 8; i++) { const f = L.find(l => l.id === "f" + i); L.push({ ...f, id: "F" + i, haltung: { ...f.haltung, fisch: quer } }); } }
+}
+/* Zwischenbilder „ziel~1 … ziel~n“ auf dem Weg vom Ausgangsbild zur Haltung. Große Vögel bekommen mehr, weil man bei ihnen jeden Sprung sieht.
+   Dazu f0h … f7h (halbe Schläge großer Vögel) und a1–a3 (Flügel anlegen nach der Landung, rückwärts beim Abflug) */
+const WEGE = { w1: ["w0", 3], w2: ["w0", 3], w3: ["w0", 2], w4: ["w0", 5], w5: ["w0", 5], w6: ["w0", 1], w7: ["w6", 1], w8: ["w7", 1], w10: ["w0", 4], g0: ["w0", 2], g1: ["g0", 3], t0: ["w0", 2], t1: ["t0", 2], s1: ["s0", 3], s2: ["s0", 3], s3: ["s0", 2], s4: ["s0", 3], s5: ["s3", 1], s6: ["s0", 5], s7: ["s0", 2], s8: ["s0", 3], y1: ["y0", 2], y2: ["y0", 3], y3: ["y0", 3], y4: ["y3", 1], y5: ["y0", 6] };
+const EIGENE = { kormoran: { x0: ["s0", 7], x1: ["x0", 2], x2: ["x0", 2] }, eisvogel: { x0: ["s0", 3] }, reiher: { x0: ["s0", 3], x1: ["s0", 5], x2: ["x1", 5], x3: ["s0", 3], x4: ["s0", 3] }, schreiter: { x0: ["s0", 3], x1: ["s0", 3], x2: ["s0", 6] }, wiedehopf: { x0: ["s0", 3] } };
+function zwischenbilder(a, L) {
+  const n = typeof ARTEN === "undefined" ? "" : Object.keys(ARTEN).find(id => ARTEN[id] === a) || "", g = n.replace(/-.*/, ""), W = { ...WEGE, ...EIGENE[/reiher$/.test(g) ? "reiher" : /storch$|^kranich|^kiebitz|^fasan/.test(g) ? "schreiter" : g] }, M = [], gib = id => L.find(l => l.id === id), klein = a.laenge < 24;
+  for (const z of L) { const [von, k] = W[z.id] || [], l = von && gib(von); if (!l) continue; const N = a.laenge >= 60 ? Math.round(k * 1.8) : klein && k > 2 && !/^[xy]/.test(z.id) ? k - 1 : k; for (let i = 1; i <= N; i++) M.push({ id: z.id + "~" + i, art: z.art, ...wegBild(a, l, z, i / (N + 1)) }); }
+  if (a.offen && a.laenge >= 42) for (let i = 0; i < 8; i++) { const f = gib("f" + i); f && M.push({ ...f, id: f.id + "h", haltung: { ...f.haltung, fluegel: schlag((i + .5) / 8, a.schlag) } }); }
+  const s = gib("s0"), f = gib("f1"); if (s && f) [.13, .28, .43].forEach((t, i) => { const w = wegBild(a, s, f, t); M.push({ id: "a" + (i + 1), art: "stand", ...w }); if (gib("F0")) M.push({ id: "A" + (i + 1), art: "stand", ...w, haltung: { ...w.haltung, fisch: gib("y0").haltung.fisch } }); });
+  return Object.assign([...L, ...M], { wege: Object.fromEntries(L.filter(z => W[z.id] && gib(W[z.id][0])).map(z => [z.id, W[z.id][0]])) });
 }

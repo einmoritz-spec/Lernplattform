@@ -1,6 +1,4 @@
 /* Waldkauz. 39 cm, Spannweite 98 cm. Rundlich, großer runder Kopf, schwarze Augen, dunkel gerandeter Gesichtsschleier mit weißen Brauen, längs gestrichelt, weiße Schulterflecken */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 {
   const K = [3, 25.2, 5.5], A = [.06, .40];                                                    // Kopfmitte und Halbmesser, Auge (hoch, seitlich)
   art("waldkauz", {
@@ -38,7 +36,7 @@ if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, ne
         default: return { c: M("#755840", "#8a6a4d", i % 4 / 4), muster: ["#3a2a1f", 1, .28] };
       }
     },
-    fluegel: { schulter: [2.8, 19.8], spitze: [-12.2, -7], hoehe: 10.4, bogen: .05, schulterfedern: 1.1, schirm: .72, ende: .26 },
+    fluegel: { schulter: [2.8, 19.8], spitze: [-12.2, -7], aussen: 2.8, hoehe: 10.4, bogen: .05, schulterfedern: 1.1, schirm: .72, ende: .26 },
     offen: { ort: [5, 26, 4.4], arm: 19, hand: 8, hs: [17, 21, 23.5, 25, 25.6, 25.2, 24, 22.6, 21.4, 20.6, 20, 19.6], breite: 2.4, tiefe: 19.5, nAS: 11, winkel: [12, 84, .85], innen: .95 },
     schwanz: { ort: [-6.4, 3.8], dach: .5, n: 12, laengen: [12.6, 12.6, 12.5, 12.4, 12.1, 11.6], breite: 4.2, ruhe: 5, winkel: 62 },
     schlag: { amp: 38, hub: 8, falte: 28 },

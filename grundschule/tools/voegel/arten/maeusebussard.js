@@ -1,6 +1,4 @@
 /* Mäusebussard. 54 cm, Spannweite 122 cm. Kompakt, kurzer dicker Hals, runder Kopf; im Segeln breite Flügel, kurzer runder Fächerschwanz, helles Brustband, dunkler Bugfleck */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("maeusebussard", {
   name: "Mäusebussard", latein: "Buteo buteo", laenge: 54, groesse: 70, kreist: true,
   steil: true, haken: true,
@@ -38,7 +36,7 @@ art("maeusebussard", {
       default: return { c: M("#5b412e", "#6e513b", i % 4 / 4), saum: ["#9a7c60", .10] };
     }
   },
-  fluegel: { schulter: [5.4, 27], spitze: [-17, -6], hoehe: 11.8, bogen: .05, schulterfedern: 1.1, schirm: .66, ende: .22 },
+  fluegel: { schulter: [5.4, 27], spitze: [-17, -6], aussen: 3.0, hoehe: 11.8, bogen: .05, schulterfedern: 1.1, schirm: .66, ende: .22 },
   offen: { ort: [6, 27.5, 4.5], arm: 25, hand: 11.5, hs: [21, 26.5, 30, 31, 29.5, 26.5, 24, 22.5, 21.5, 21], breite: 2.6, tiefe: 22.5, nAS: 13, winkel: [14, 84, .85], finger: 5, innen: .95 },
   schwanz: { ort: [-9, 7], dach: .5, n: 12, laengen: [21, 21.2, 21.2, 20.8, 20, 19], breite: 4.6, ruhe: 5, winkel: 56 },
   gleiten: { arm: 11, hand: 5, pfeil: -5, pfeilHand: 5, biegung: .10 },

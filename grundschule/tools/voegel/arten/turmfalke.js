@@ -1,6 +1,4 @@
 /* Turmfalke, Männchen. 34 cm, Spannweite 75 cm. Grauer Kopf, ziegelroter gefleckter Rücken, langer grauer Schwanz mit schwarzer Endbinde, spitze Flügel; rüttelt (r0 bis r5) */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("turmfalke", {
   name: "Turmfalke", latein: "Falco tinnunculus", laenge: 34, groesse: 56, kreist: true,
   steil: true, haken: true,
@@ -38,7 +36,7 @@ art("turmfalke", {
       default: return { c: M("#87583f", "#794a35", i % 4 / 4), muster: g === "KD" ? (i % 3 ? null : ["#241915", 4, .10]) : ["#211713", 4, .15] };
     }
   },
-  fluegel: { schulter: [1.9, 13.8], spitze: [-9.9, -5.8], hoehe: 5.2, bogen: .035, schulterfedern: 1.1, schirm: .56, ende: .14 },
+  fluegel: { schulter: [1.9, 13.8], spitze: [-9.9, -5.8], aussen: 1.6, hoehe: 5.2, bogen: .035, schulterfedern: 1.1, schirm: .56, ende: .14 },
   offen: { ort: [2.6, 13.4, 1.9], arm: 11.4, hand: 7.4, hs: [18.8, 20, 20, 19.5, 18.7, 17.8, 16.9, 16, 15.1, 14.3, 13.5, 12.8, 12.2, 11.6, 11.1, 10.8], breite: 1.7, tiefe: 10.4, nAS: 11, winkel: [5, 84, .78], innen: .95 },
   schwanz: { ort: [-4.1, 3.7], dach: .5, n: 12, laengen: [17.2, 17, 16.6, 16, 15.2, 14.2], breite: 2.4, ruhe: 3, winkel: 60 },
   gleiten: { arm: 5, hand: -3, pfeil: -4, pfeilHand: 12, biegung: .05 },

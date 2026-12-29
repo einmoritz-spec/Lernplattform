@@ -1,6 +1,4 @@
 /* Rotmilan. 63 cm, Spannweite 160 cm. Schlank, langer tief gegabelter rostroter Schwanz, heller gestrichelter Kopf, Flügel im Bug gewinkelt, weißes Handfeld */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 /* Feine Farbgrenzen am Kopf: die Zeichnung wird an jeder Stelle der Feder abgefragt statt einmal je Feder */
 Vogel.fein ??= (a, p, f, ab = .55) => { const g0 = f(p), g = g0.c ? g0 : { c: g0 }; if (p.s < ab) return g; const K = a.kette, n = K.length - 1, i = Math.min(n - 1, Math.floor(p.s * n)), dx = K[i][0] - K[i + 1][0], dy = K[i][1] - K[i + 1][1], L = Math.hypot(dx, dy), l = a.feder.kopf, le = l * (g.l || 1), br = le * (g.b || .46) * p.n[2]; return { ...g, c: (t, q) => { const haut = t === .6 && !q, e = haut ? 0 : le * (t - .25) - l * .42, m = haut ? 0 : q * br, x = p.x + (dx * e - dy * m) / L, y = p.y + (dy * e + dx * m) / L, r = f({ ...p, x, y, kx: (x - K[n][0]) / K[n][2], ky: (y - K[n][1]) / K[n][2] }); let c = r.c ?? r; if (typeof c === "function") c = c(t, q); return haut ? V.mul(F(c), 1.12) : F(c); } }; };
 art("rotmilan", {
@@ -38,7 +36,7 @@ art("rotmilan", {
       default: return { c: M("#a27a5a", "#8a6248", i % 4 / 4), muster: ["#463025", 1, .3], saum: ["#c9a37f", .12] };
     }
   },
-  fluegel: { schulter: [5.2, 27.6], spitze: [-22, -12], hoehe: 11.2, bogen: .045, schulterfedern: 1, schirm: .60, ende: .2 },
+  fluegel: { schulter: [5.2, 27.6], spitze: [-22, -12], aussen: 2.9, hoehe: 11.2, bogen: .045, schulterfedern: 1, schirm: .60, ende: .2 },
   offen: { ort: [6, 27, 4.2], arm: 34, hand: 15.5, hs: [27, 35, 39.5, 40, 37, 31, 26.5, 24, 22.5, 21.5], breite: 2.8, tiefe: 21.5, nAS: 16, winkel: [16, 84, .85], finger: 5, innen: .95 },
   schwanz: { ort: [-9.6, 7], dach: .5, n: 12, laengen: [25.5, 26.4, 28, 30.6, 34.4, 39], breite: 4.4, ruhe: 3.2, winkel: 57 },
   gleiten: { arm: 8, hand: 0, pfeil: -11, pfeilHand: 12, biegung: .09 },

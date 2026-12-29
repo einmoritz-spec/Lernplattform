@@ -14,7 +14,7 @@ art("gaensesaeger", {
   feder: { kopf: .7, rumpf: 2.0 },
   farbe(p) {
     const { x, y, s, v, kx, ky, w } = p;
-    if (s + (w - .5) * .012 > .715) return { c: M(M("#0a1210", "#0f271e", weich(-.6, .7, ky) * .8 + w * .15), "#121318", weich(-.6, -1.6, ky) * .5), glanz: .65, b: .42, l: kx < -.9 ? 1.8 : 1.05 };
+    if (s + (w - .5) * .004 > .715) return { c: M(M("#0a1210", "#0f271e", weich(-.6, .7, ky) * .8 + w * .15), "#121318", weich(-.6, -1.6, ky) * .5), glanz: .65, b: .42, l: kx < -.9 ? 1.8 : 1.05 };
     if (x < -15 + (y - 3) * .3 + w * 1.6) return { c: M("#8d9093", "#a1a3a5", w), muster: ["#74777b", 7, 9], b: .44 };
     if (v > .60 && x < 7.5 + w * 2) return { c: x < -9 ? M("#74777b", "#85888b", w) : M("#111214", "#1b1c1f", w), glanz: .3 };
     return { c: glatt(M(M("#f2efe8", "#ebe7df", w), "#ecd9c4", weich(2.5, -3, y) * .7)), b: .46, l: 1.2, heb: .10 };
@@ -31,7 +31,7 @@ art("gaensesaeger", {
       default: return { c: M("#efede8", "#e6e3dd", i % 4 / 4) };
     }
   },
-  fluegel: { schulter: [8.2, 4.8], spitze: [-23.5, 5.0], hoehe: 5.6, flanke: .30, dicke: .018, bogen: .02, schulterfedern: 1.25, schirm: .74 },
+  fluegel: { schulter: [8.2, 4.8], spitze: [-23.5, 6.0], hoehe: 5.6, flanke: .30, dicke: .018, bogen: .02, schulterfedern: 1.25, schirm: .74 },
   offen: { ort: [7.4, 5.2, 4.4], arm: 15.5, hand: 9.4, hs: [16, 16.6, 16.4, 15.6, 14.4, 13.3, 12.4, 11.7, 11.1, 10.7], breite: 1.3, tiefe: 11, nAS: 12, winkel: [7, 84, .8] },
   schwanz: { ort: [-22.2, 4.1], n: 18, laengen: [8.6, 8.5, 8.0, 7.2, 6.2, 5.0], breite: 1.9, ruhe: 14, winkel: -3, dach: .5 },
   schlag: { amp: 42, hub: 5, falte: 30 },
@@ -53,7 +53,7 @@ art("gaensesaeger-w", {
   schnabel: { ...ARTEN.gaensesaeger.schnabel, farbe: (t, h, z, ob) => t > .92 ? "#2c1718" : M(M("#8f2b22", "#a8382c", t), "#4a2420", ob ? weich(.72, .92, h) * .8 : 0) },
   farbe(p) {
     const { x, y, s, v, kx, ky, w } = p;
-    if (s + (w - .5) * .012 > .705) {
+    if (s + (w - .5) * .004 > .705) {
       const kinn = flaeche([[1.5, -.42], [.75, -.50], [.25, -.78], [-.05, -1.3], [.6, -1.75], [1.6, -1.4]], kx, ky, .1);
       const schopf = kx < -.7 && ky > -1.1; return { c: M(M(M("#6b3d2a", "#7e4a32", w), "#573124", weich(.1, .9, ky) * .45), "#e8e2d8", kinn), glanz: .2, b: schopf ? .2 : .4, l: schopf ? 3 : 1.05, heb: schopf ? .16 : .1 };
     }

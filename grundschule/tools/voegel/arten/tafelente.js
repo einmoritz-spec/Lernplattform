@@ -31,7 +31,7 @@ art("tafelente", {
       default: return { c: M("#8d8e8f", "#9c9d9e", i % 4 / 4), muster: ["#7a7c7f", 7, 9] };
     }
   },
-  fluegel: { schulter: [7.0, 4.2], spitze: [-17.0, 5.0], hoehe: 5.2, flanke: .36, dicke: .018, bogen: .02, schulterfedern: 1.1, schirm: .76 },
+  fluegel: { schulter: [7.0, 4.2], spitze: [-17.0, 6.0], hoehe: 5.2, flanke: .36, dicke: .018, bogen: .02, schulterfedern: 1.1, schirm: .76 },
   offen: { ort: [6, 4.8, 4.4], arm: 11.8, hand: 7.6, hs: [13.4, 14, 13.9, 13.4, 12.6, 11.7, 10.9, 10.2, 9.7, 9.3], breite: 1.12, tiefe: 9.8, nAS: 12, winkel: [8, 84, .8] },
   schwanz: { ort: [-16.0, 3.6], n: 14, laengen: [5.4, 5.4, 5.2, 4.8, 4.2, 3.6], breite: 1.7, ruhe: 14, winkel: -10, dach: .5 },
   schlag: { amp: 46, hub: 6, falte: 30 },

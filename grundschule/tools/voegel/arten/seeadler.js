@@ -1,6 +1,4 @@
 /* Seeadler. 85 cm, Spannweite 220 cm. Brettartig breite Flügel, sieben Finger, kurzer weißer Keilschwanz, heller Kopf, mächtiger gelber Schnabel */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("seeadler", {
   name: "Seeadler", latein: "Haliaeetus albicilla", laenge: 85, groesse: 96, kreist: true,
   steil: true, haken: true,
@@ -37,7 +35,7 @@ art("seeadler", {
       default: return { c: M("#8a7258", "#6e5844", i % 4 / 4), saum: ["#b8a386", .16] };
     }
   },
-  fluegel: { schulter: [7.4, 43.5], spitze: [-33, -5.5], hoehe: 18.5, bogen: .05, schulterfedern: 1.1, schirm: .68, ende: .22 },
+  fluegel: { schulter: [7.4, 43.5], spitze: [-33, -5.5], aussen: 4.8, hoehe: 18.5, bogen: .05, schulterfedern: 1.1, schirm: .68, ende: .22 },
   offen: { ort: [10, 40, 7.6], arm: 46, hand: 20, hs: [40, 48, 53, 54, 52, 48, 42, 39, 37.5, 36.5], breite: 4.4, tiefe: 38, nAS: 18, winkel: [14, 84, .85], finger: 7, innen: .92 },
   schwanz: { ort: [-16.4, 13.6], dach: .4, n: 12, laengen: [27, 26.6, 25.4, 23.6, 21.6, 19.5], breite: 7.2, ruhe: 5, winkel: 48 },
   gleiten: { arm: 4, hand: 1, pfeil: -3, pfeilHand: 4, biegung: .10 },

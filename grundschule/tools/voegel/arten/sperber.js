@@ -1,6 +1,4 @@
 /* Sperber, Männchen. 32 cm, Spannweite 62 cm. Schiefergrau, Unterseite rostrot gebändert, gelbes Auge, dünne lange gelbe Beine, kurze runde Flügel, langer gebänderter Schwanz */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("sperber", {
   name: "Sperber", latein: "Accipiter nisus", laenge: 32, groesse: 52, steil: true, haken: true,
   kette: [[-4, 5, 1.15, 1], [-3, 6.9, 2.2, 1], [-1.3, 9.6, 2.95, 1.02], [.2, 12.5, 3.05, 1.04], [1.2, 15, 2.5, 1.02], [1.9, 16.8, 1.85, 1], [2.5, 18.1, 1.62, .95]],
@@ -36,7 +34,7 @@ art("sperber", {
       default: return { c: M("#5d656e", "#51595f", i % 4 / 4), saum: ["#74828e", .08] };
     }
   },
-  fluegel: { schulter: [1.7, 15.2], spitze: [-7.2, .2], hoehe: 5, bogen: .045, schulterfedern: 1.1, schirm: .7, ende: .2 },
+  fluegel: { schulter: [1.7, 15.2], spitze: [-7.2, .2], aussen: 1.5, hoehe: 5, bogen: .045, schulterfedern: 1.1, schirm: .7, ende: .2 },
   offen: { ort: [2.6, 13.4, 1.8], arm: 11.4, hand: 5.4, hs: [11.5, 14, 15.8, 16.9, 17.4, 17.2, 16.4, 15.2, 14, 13, 12.2, 11.6, 11.1, 10.8], breite: 1.45, tiefe: 10.6, nAS: 10, winkel: [14, 84, .82], innen: .95 },
   schwanz: { ort: [-3.8, 5.3], dach: .5, n: 12, laengen: [15.6, 15.6, 15.5, 15.4, 15.2, 14.9], breite: 2.3, ruhe: 3, winkel: 62 },
   gleiten: { arm: 5, hand: -3, pfeil: -4, pfeilHand: 9, biegung: .05 },
