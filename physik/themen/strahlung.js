@@ -34,6 +34,9 @@ export default {
     ] },
     { titel: 'Nachweis und Nullrate', teile: [
       'Unsere Sinne nehmen diese Strahlung nicht wahr. Nachweisen kann man sie über ihre ionisierende Wirkung.',
+      { art: 'bild', src: 'bilder/strahlung.webp', breit: 560, alt: 'Dunkle Kammer mit vielen kurzen, dicken weißen Nebelspuren.',
+        unterschrift: 'Nebelkammer mit dem radioaktiven Gas Radon-220: Die kurzen, dicken Spuren stammen von Alphateilchen, die entlang ihres Weges viele Moleküle ionisieren.',
+        quelle: { titel: 'Alpha radiation in a cloud chamber', urheber: 'Nuledo', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Alpha_radiation_in_a_cloud_chamber.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', kopf: ['Gerät', 'So funktioniert es'], zeilen: [['Geiger-Müller-Zählrohr', 'Im gasgefüllten Rohr liegt eine hohe Spannung zwischen Draht und Wand. Ionisiert Strahlung das Gas, entsteht eine Elektronenlawine und damit ein kurzer Stromstoß, der gezählt wird.'], ['Nebelkammer', 'An den Ionen bilden sich in übersättigtem Dampf Tröpfchen. Man sieht Spuren: bei Alpha kurz und dick, bei Beta dünn und oft krumm.'], ['Dosimeter, Fotofilm', 'Strahlung schwärzt Film oder verändert einen Kristall oder Halbleiter. Die Wirkung summiert sich über die Zeit.']] },
       'Ohne Präparat zählt das Zählrohr trotzdem: den **Nulleffekt**. Er stammt aus natürlichen Quellen: Strahlung aus dem Weltall, radioaktive Stoffe in Boden und Baumaterial, das Gas **Radon** in der Luft und Kalium-40 in unserem Körper. Die Impulse je Zeit ohne Präparat heißen **Nullrate**. Bei Messungen zieht man sie ab.',
     ] },

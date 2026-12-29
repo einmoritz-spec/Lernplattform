@@ -33,6 +33,9 @@ export default {
         ['Wölbspiegel', 'verkleinert, aufrecht, virtuell', 'Spiegel an unübersichtlichen Ausfahrten'],
       ] },
       'Hohlspiegel stecken auch in Scheinwerfern und Taschenlampen. Ein Wölbspiegel zeigt einen besonders großen Bereich, aber alles kleiner. Dadurch wirken Fahrzeuge weiter weg, als sie sind.',
+      { art: 'bild', src: 'bilder/spiegel.webp', breit: 560, alt: 'Gewölbter Verkehrsspiegel mit rot-weißem Rand, darin eine ganze Straße mit Häusern und Autos.',
+        unterschrift: 'Ein Wölbspiegel an einer Ausfahrt: Er zeigt fast die ganze Straße, aber alles verkleinert, und gerade Linien erscheinen gebogen.',
+        quelle: { titel: 'Safety mirror with extreme wide angle opposite of garage entrance, having hidden security camera (cropped)', urheber: 'Pittigrilli', lizenz: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Safety_mirror_with_extreme_wide_angle_opposite_of_garage_entrance%2C_having_hidden_security_camera_%28cropped%29.jpg', aenderung: 'verkleinert' } },
     ] },
     { titel: 'Streuen, verschlucken, sicher gesehen werden', teile: [
       'Papier ist rau. Jede winzige Stelle spiegelt nach dem Reflexionsgesetz, aber jede ist anders geneigt. Das Licht wird in alle Richtungen zurückgeworfen: **diffuse Reflexion** oder Streuung. Darum siehst du das Blatt von überall, aber kein Spiegelbild darin.',

@@ -29,6 +29,9 @@ export default {
     ] },
     { titel: 'Der waagerechte Wurf', teile: [
       'Rollt eine Kugel vom Tisch, bewegt sie sich waagerecht gleichförmig weiter und fällt gleichzeitig frei nach unten. Ihre Bahn ist eine **Wurfparabel**.',
+      { art: 'bild', src: 'bilder/wurf.webp', breit: 270, alt: 'Viele beleuchtete Wasserstrahlen bilden nebeneinander Bögen.',
+        unterschrift: 'Springbrunnen im Olympiapark von Sydney: Jeder Wassertropfen ist ein geworfener Körper, deshalb bilden die Strahlen Parabeln.',
+        quelle: { titel: '141100 - Olympic Boulevard Olympic Park view - 3b - 2000 Sydney venue photo', urheber: 'Sport the library', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:141100_-_Olympic_Boulevard_Olympic_Park_view_-_3b_-_2000_Sydney_venue_photo.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', kopf: ['', 'waagerecht', 'senkrecht (nach unten)'], zeilen: [['Art', 'gleichförmig', 'freier Fall'], ['Geschwindigkeit', '$v_x = v_0$', '$v_y = g \\cdot t$'], ['Weg', '$x = v_0 \\cdot t$', '$y = \\frac{g}{2} t^2$']] },
       { art: 'modul', laden: () => import('../module/wurf-waagerecht.js'), titel: 'Werfen und fallen lassen', text: 'Starte beide Kugeln und vergleiche ihre Höhen. Ändere danach die Abwurfgeschwindigkeit. Was ändert sich, was nicht?' },
       { art: 'merke', text: 'Die Fallzeit hängt beim waagerechten Wurf nur von der Höhe ab: $t = \\sqrt{\\frac{2h}{g}}$. Die Wurfweite ist $w = v_0 \\cdot t$.' },

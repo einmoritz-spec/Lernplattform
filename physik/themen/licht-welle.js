@@ -46,6 +46,9 @@ export default {
       { art: 'modul', laden: () => import('../module/licht-welle-polarisation.js'), titel: 'Zwei Filter', text: 'Drehe den zweiten Filter. Bei welchem Winkel wird es dunkel, wann wieder hell?' },
       { art: 'merke', text: 'Licht lässt sich polarisieren. Also ist es eine Querwelle. Schall in Luft lässt sich nicht polarisieren, er ist eine Längswelle.' },
       'Auch bei Reflexion an Wasser oder Glas und bei der Streuung am Himmel wird Licht teilweise polarisiert. Polfilterbrillen und Fotografen nutzen das gegen Spiegelungen. LCD-Bildschirme steuern mit Polfiltern und Flüssigkristallen die Helligkeit jedes Bildpunkts.',
+      { art: 'bild', src: 'bilder/licht-welle.webp', breit: 560, alt: 'Durchsichtiges Plastikbesteck leuchtet vor Schwarz in bunten Streifen.',
+        unterschrift: 'Plastikbesteck zwischen Polarisationsfiltern: Die Farbstreifen zeigen, wo im Kunststoff innere Spannungen stecken (Spannungsoptik).',
+        quelle: { titel: 'BiodegradablePlasticUtensils2', urheber: 'Scott Bauer', lizenz: 'gemeinfrei', url: 'https://commons.wikimedia.org/wiki/File:BiodegradablePlasticUtensils2.jpg', aenderung: 'verkleinert' } },
       { art: 'mehr', titel: 'Gesetz von Malus', teile: [
         { art: 'formel', tex: 'I = I_1 \\cdot \\cos^2\\varphi', groessen: [['I_1', 'Intensität des polarisierten Lichts vor dem zweiten Filter', 'W/m²'], ['\\varphi', 'Winkel zwischen Schwingungsrichtung und Durchlassrichtung', '°']], text: 'Gilt für ideale Filter. Der erste Filter lässt von unpolarisiertem Licht die Hälfte durch.' },
         'Vom elektrischen Feld kommt nur die Komponente $E \\cos\\varphi$ durch. Die Intensität wächst mit dem Quadrat der Feldstärke.',

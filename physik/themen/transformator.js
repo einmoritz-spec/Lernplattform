@@ -37,6 +37,9 @@ export default {
     ] },
     { titel: 'Das Stromnetz', teile: [
       'Das Netz ist in Ebenen gestuft. Zwischen ihnen stehen Transformatoren in Umspannwerken und Trafostationen.',
+      { art: 'bild', src: 'bilder/transformator.webp', breit: 550, alt: 'Großer grauer Transformator mit Kühlrippen und Isolatoren in einem Umspannwerk.',
+        unterschrift: 'Ein Transformator im Umspannwerk Altlußheim: oben die Isolatoren, an denen die Leitungen ankommen, vorn die Kühlrippen, die die Verlustwärme abgeben.',
+        quelle: { titel: '20120329Umspannwerk Altlussheim06', urheber: 'AnRo0002', lizenz: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:20120329Umspannwerk_Altlussheim06.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', kopf: ['Ebene', 'Spannung', 'Aufgabe'], zeilen: [['Höchstspannung', '380 kV und 220 kV', 'weite Strecken, Austausch mit Nachbarländern'], ['Hochspannung', '110 kV', 'Regionen, große Industrie'], ['Mittelspannung', 'meist 10 kV bis 30 kV', 'Stadtteile, Dörfer, Betriebe'], ['Niederspannung', '400 V und 230 V', 'Haushalte']] },
       'Weil sich Wechselspannung leicht transformieren lässt, kann man viele Kraftwerke, Windparks und Solaranlagen auf der passenden Ebene anschließen und große Gebiete verbinden. Das macht die Versorgung **widerstandsfähig**: Fällt ein Kraftwerk oder eine Leitung aus, kann Energie auf anderen Wegen und aus anderen Quellen kommen. Für sehr lange Strecken und Seekabel wird auch Hochspannungs-Gleichstrom eingesetzt. Er wird dafür mit Elektronik umgeformt.',
     ] },

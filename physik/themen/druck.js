@@ -11,6 +11,9 @@ export default {
     ] },
     { titel: 'Auflagedruck', teile: [
       'Drückt ein fester Körper auf seine Unterlage, nennt man den Druck **Auflagedruck**. Die Kraft ist dann oft die Gewichtskraft. Auf der Erde gilt ungefähr: 1 kg hat die Gewichtskraft 10 N.',
+      { art: 'bild', src: 'bilder/druck.webp', breit: 320, alt: 'Ein Paar breiter Schneeschuhe liegt im Schnee.',
+        unterschrift: 'Schneeschuhe verteilen die Gewichtskraft auf eine große Fläche. Der Auflagedruck wird kleiner, und du sinkst weniger ein.',
+        quelle: { titel: 'Atlas snowshoes', urheber: 'Willmcw', lizenz: 'gemeinfrei', url: 'https://commons.wikimedia.org/wiki/File:Atlas_snowshoes.jpg', aenderung: 'verkleinert' } },
       { art: 'modul', laden: () => import('../module/druck-auflage.js'), titel: 'Wie tief sinkt der Körper ein?', text: 'Verändere erst nur die Fläche, dann nur die Kraft. Finde zwei verschiedene Einstellungen mit dem gleichen Druck. Die Tiefe im Sand ist nur angedeutet.' },
       { art: 'merke', titel: 'Druck vergrößern und verkleinern', text: 'Der Druck wird größer, wenn die Kraft größer oder die Fläche kleiner wird. Er wird kleiner, wenn die Kraft kleiner oder die Fläche größer wird.' },
       { art: 'tabelle', kopf: ['Man will wenig Druck', 'Man will viel Druck'], zeilen: [['breite Reifen am Traktor', 'scharfe Messerschneide'], ['Ketten am Bagger', 'Spitze eines Nagels'], ['Skier und Schneeschuhe', 'Kufen von Schlittschuhen'], ['breiter Gurt am Rucksack', 'Spitze der Reißzwecke']] },

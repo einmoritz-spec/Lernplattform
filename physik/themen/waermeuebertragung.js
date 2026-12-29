@@ -24,6 +24,9 @@ export default {
     { titel: 'Wärmestrahlung', teile: [
       'Jeder warme Körper sendet **Wärmestrahlung** aus. Sie braucht keinen Stoff dazwischen und gelangt deshalb auch von der Sonne durch den leeren Weltraum zu uns. Trifft sie auf einen Körper, kann er sie aufnehmen und wird wärmer.',
       'Dunkle, raue Flächen nehmen viel Strahlung auf. Helle und glänzende Flächen werfen viel zurück. Darum ist ein schwarzes Auto in der Sonne innen wärmer als ein weißes, und helle Kleidung ist im Sommer angenehm.',
+      { art: 'bild', src: 'bilder/waermeuebertragung.webp', breit: 560, alt: 'Links ein Holzhaus mit Strohdach, rechts dasselbe Haus als Wärmebild mit sehr warmem Dach.',
+        unterschrift: 'Haus in Kambodscha, als Foto und als Wärmebild: Das Dach, das die Sonne aufheizt, ist viel wärmer als die Fensteröffnungen (Skala rechts in °C).',
+        quelle: { titel: 'Cambo 626', urheber: 'Cam42', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Cambo_626.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', kopf: ['Art', 'Wie kommt die Wärme voran?', 'Stoff nötig?', 'Beispiel'], zeilen: [['Leitung', 'Teilchen stoßen ihre Nachbarn an', 'ja', 'Topfboden, Löffel'], ['Strömung', 'warmer Stoff fließt', 'ja, flüssig oder gasförmig', 'Heizungsluft, Wasser im Topf'], ['Strahlung', 'Strahlen breiten sich aus', 'nein', 'Sonne, Lagerfeuer']] },
     ] },
     { titel: 'Wärme festhalten: Dämmung', teile: [

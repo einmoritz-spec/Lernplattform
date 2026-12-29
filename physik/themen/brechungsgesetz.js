@@ -50,6 +50,9 @@ export default {
     ] },
     { titel: 'Lichtleiter', teile: [
       'Eine **Glasfaser** besteht aus einem dünnen **Kern** und einem **Mantel** mit etwas kleinerer Brechzahl. Licht, das flach genug auf die Grenze trifft, wird immer wieder total reflektiert und folgt der Faser auch in Kurven.',
+      { art: 'bild', src: 'bilder/brechungsgesetz.webp', breit: 310, alt: 'Büschel dünner Fasern, deren Enden blau und grün leuchten.',
+        unterschrift: 'Das Licht tritt unten in die Fasern ein, folgt ihren Biegungen durch Totalreflexion und kommt fast nur an den Enden wieder heraus.',
+        quelle: { titel: 'Blaue LED-Fiberglasleuchte', urheber: '4028mdk09', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Blaue_LED-Fiberglasleuchte.JPG', aenderung: 'verkleinert' } },
       { art: 'modul', laden: () => import('../module/brechungsgesetz-faser.js'), titel: 'Licht in der Faser', text: 'Vergrößere den Eintrittswinkel, bis Licht entweicht. Wie ändert sich diese Grenze, wenn der Mantel fast so stark bricht wie der Kern?' },
       'Glasfasern übertragen Daten als kurze Lichtblitze, meist mit Infrarotlicht. Sie schaffen sehr große Datenmengen je Sekunde, das Signal wird erst nach vielen Kilometern merklich schwächer, und elektrische Störungen machen ihnen nichts aus. Fast der gesamte Datenverkehr zwischen den Kontinenten läuft durch Seekabel mit Glasfasern.',
       'Für die Bewertung gehören auch die Nachteile dazu: Das Verlegen ist teuer, und wenige Kabel sind wichtige Schwachstellen, die durch Anker, Erdbeben oder Sabotage beschädigt werden können. In der Medizin leiten Faserbündel Licht und Bilder beim **Endoskop**.',

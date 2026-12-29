@@ -38,6 +38,9 @@ export default {
     ] },
     { titel: 'Gezeiten', teile: [
       'Die Anziehung des Mondes ist auf der mondnahen Seite der Erde etwas stärker und auf der fernen Seite etwas schwächer als im Erdmittelpunkt. Dieser Unterschied zieht die Meere zu **zwei** Flutbergen auseinander, einem zum Mond hin und einem auf der Gegenseite. Die Erde dreht sich darunter weg. So gibt es an vielen Küsten zweimal am Tag Ebbe und Flut. Auch die Sonne wirkt mit: Stehen Sonne, Erde und Mond in einer Linie, ist die Flut besonders hoch.',
+      { art: 'bild', src: 'bilder/gravitation.webp', breit: 560, alt: 'Fischerboote liegen in einem Hafen fast auf dem trockenen Grund.',
+        unterschrift: 'Hafen von Alma an der Bay of Fundy (Kanada) beim Einsetzen der Flut: Die Boote stehen noch auf dem Grund. Hier ist der Tidenhub besonders groß.',
+        quelle: { titel: 'Alma - NB - Harbour', urheber: 'Wladyslaw (Taxiarchos228)', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Alma_-_NB_-_Harbour.jpg', aenderung: 'verkleinert' } },
     ] },
   ],
   versuche: [

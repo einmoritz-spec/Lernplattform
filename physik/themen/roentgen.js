@@ -39,6 +39,9 @@ export default {
     { titel: 'Durchgang durch Materie und Nutzung', teile: [
       'Beim Durchgang durch einen Stoff wird Röntgenstrahlung geschwächt: durch den Photoeffekt, bei dem ein Atom das Photon ganz aufnimmt, und durch Streuung wie beim Compton-Effekt. Stoffe mit hoher Ordnungszahl und großer Dichte schwächen stärker. Knochen enthalten Calcium und erscheinen deshalb auf dem Bild hell, Weichteile dunkler. Zum Abschirmen dient Blei.',
       'Genutzt wird die Strahlung beim Röntgenbild, in der Computertomografie, bei der Gepäckkontrolle, zum Prüfen von Schweißnähten und in der Materialanalyse. Sie ist **ionisierend** und kann Zellen schädigen. Deshalb gilt: nur wenn nötig, so kurz wie möglich, mit Abstand und Abschirmung.',
+      { art: 'bild', src: 'bilder/roentgen.webp', breit: 290, alt: 'Röntgenaufnahme einer Hand mit allen Knochen.',
+        unterschrift: 'Röntgenbild einer gesunden Hand: Knochen schwächen die Strahlung stärker als Muskeln und Haut und erscheinen deshalb hell.',
+        quelle: { titel: 'X-ray of normal hand by dorsoplantar projection', urheber: 'Mikael Häggström, M.D.', lizenz: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg', aenderung: 'verkleinert' } },
     ] },
   ],
   versuche: [

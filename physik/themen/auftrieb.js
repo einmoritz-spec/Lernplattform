@@ -26,6 +26,9 @@ export default {
       'Auch Luft erzeugt Auftrieb. Sie hat eine Dichte von rund $1{,}2\\,\\tfrac{\\text{kg}}{\\text{m}^3}$. Ein **Ballon** steigt, wenn seine Gesamtdichte (Hülle, Korb, Last und Gasfüllung durch Volumen) kleiner ist als die der umgebenden Luft. Beim Heißluftballon ist die heiße Luft in der Hülle weniger dicht. Gasballons enthalten Helium oder Wasserstoff.',
       'Mit der Höhe wird die Luft dünner. Der Ballon steigt, bis seine Gesamtdichte so groß ist wie die der Luft ringsum.',
       'Meereis und Eisberge schwimmen: Eis hat etwa $0{,}92\\,\\tfrac{\\text{g}}{\\text{cm}^3}$, Meerwasser etwa $1{,}03\\,\\tfrac{\\text{g}}{\\text{cm}^3}$. Rund neun Zehntel liegen unter Wasser.',
+      { art: 'bild', src: 'bilder/auftrieb.webp', breit: 560, alt: 'Zwei Spitzen eines Eisbergs ragen aus dem Meer, dazwischen schimmert Eis unter Wasser türkis.',
+        unterschrift: 'Die beiden weißen Stücke gehören zusammen: Zwischen ihnen schimmert das Eis türkis unter der Oberfläche. Der größte Teil eines Eisbergs liegt unter Wasser.',
+        quelle: { titel: '2024 Eisberg - by 2eight - 7DS8738', urheber: 'Stefan Brending ( 2eight )', lizenz: 'CC BY-SA 3.0 de', url: 'https://commons.wikimedia.org/wiki/File:2024_Eisberg_-_by_2eight_-_7DS8738.jpg', aenderung: 'verkleinert' } },
       { art: 'mehr', titel: 'Steigt das Meer, wenn das Eis schmilzt?', teile: [
         'Schwimmendes Eis verdrängt so viel Wasser, wie es selbst wiegt. Schmilzt es, füllt das Schmelzwasser fast genau diesen Platz. Das Meereis am Nordpol hebt den Meeresspiegel deshalb kaum (nur ein wenig, weil Meerwasser dichter ist als Schmelzwasser).',
         'Anders ist es mit Eis, das auf dem Land liegt, auf Grönland und in der Antarktis. Fließt sein Schmelzwasser ins Meer, steigt der Meeresspiegel. Ein Glas Wasser mit Eiswürfeln zeigt nur den ersten Fall.',

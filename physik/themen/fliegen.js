@@ -20,6 +20,9 @@ export default {
       { art: 'liste', punkte: ['die Geschwindigkeit größer ist: doppelte Geschwindigkeit ergibt den vierfachen Auftrieb,', 'die Flügelfläche größer ist,', 'die Luft dichter ist (tief unten und bei Kälte),', 'der Anstellwinkel größer ist, aber nur bis zu einer Grenze.'] },
       'Ist der Anstellwinkel zu groß, meist ab etwa 15°, kann die Luft der Oberseite nicht mehr folgen. Sie löst sich ab und verwirbelt. Bei diesem **Strömungsabriss** bricht der Auftrieb ein, und der Luftwiderstand wächst stark.',
       'Beim Starten und Landen ist das Flugzeug langsam. Dann fahren die Piloten **Klappen** an den Flügeln aus. Sie vergrößern Wölbung und oft auch Fläche und damit den Auftrieb.',
+      { art: 'bild', src: 'bilder/fliegen.webp', breit: 550, alt: 'Kleines Flugzeug, hinter dessen Flügelspitze roter Rauch einen großen Wirbel bildet.',
+        unterschrift: 'Versuch der NASA: Bunter Rauch macht die Luft hinter dem Flügel sichtbar. An der Flügelspitze strömt sie von unten nach oben und bildet einen Wirbel.',
+        quelle: { titel: 'Airplane vortex denoicefied', urheber: 'NASA Langley Research Center (NASA-LaRC), bearbeitet von AzaToth', lizenz: 'gemeinfrei', url: 'https://commons.wikimedia.org/wiki/File:Airplane_vortex_denoicefied.jpg', aenderung: 'verkleinert' } },
     ] },
     { titel: 'Windräder und die Geschichte des Fliegens', teile: [
       'Die Flügel einer **Windkraftanlage** haben ebenfalls ein Profil wie eine Tragfläche. Die Luft strömt schräg auf sie zu, zusammengesetzt aus dem Wind und der eigenen Drehbewegung. Ein Teil des Auftriebs zeigt in Drehrichtung und treibt den Rotor an. Der Generator wandelt die Bewegungsenergie in elektrische Energie um.',

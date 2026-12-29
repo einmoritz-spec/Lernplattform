@@ -22,6 +22,9 @@ export default {
     ] },
     { titel: 'Wo Dinge scheinbar liegen', teile: [
       'Dein Auge verfolgt das Licht geradlinig zurück, als wäre es nie geknickt. Deshalb siehst du einen Stein am Grund eines Baches an einer Stelle, an der er nicht ist: Er scheint höher zu liegen. Wasser wirkt darum flacher, als es ist.',
+      { art: 'bild', src: 'bilder/brechung.webp', breit: 550, alt: 'Ein blauer Stift steht schräg in einem Glas Wasser und wirkt an der Wasseroberfläche versetzt.',
+        unterschrift: 'Achte auf die Wasseroberfläche: Dort scheint der Stift zu brechen, weil das Licht beim Übergang von Wasser und Glas in Luft die Richtung ändert.',
+        quelle: { titel: 'A pencil in water', urheber: 'ShineÆXLVII', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:A_pencil_in_water.jpg', aenderung: 'verkleinert' } },
       { art: 'modul', laden: () => import('../module/brechung-muenze.js'), titel: 'Die Münze in der Tasse', text: 'Fülle langsam Wasser ein, bis die Münze hinter dem Rand auftaucht. Das Auge bleibt dabei an seinem Platz.' },
       { art: 'merke', text: 'Ein Gegenstand unter Wasser erscheint von oben gesehen höher, als er wirklich liegt.' },
     ] },

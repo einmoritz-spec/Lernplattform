@@ -24,6 +24,9 @@ export default {
       'Zum Verdampfen braucht man also viel mehr Energie als zum Schmelzen. Beim **Kondensieren** und **Erstarren** wird sie wieder frei. Deshalb verbrüht Wasserdampf von 100 °C die Haut stärker als gleich viel Wasser von 100 °C.',
       { art: 'irrtum', falsch: 'Wenn man beim Kochen die Herdplatte höher dreht, wird das Wasser heißer.', richtig: 'Siedendes Wasser bleibt im offenen Topf bei etwa 100 °C. Mehr Heizleistung lässt es nur schneller verdampfen.' },
       'Die Siedetemperatur hängt vom Druck ab. Im Schnellkochtopf ist der Druck höher, das Wasser siedet erst bei etwa 120 °C und das Essen wird schneller gar. Auf hohen Bergen ist der Luftdruck kleiner und Wasser siedet unter 100 °C.',
+      { art: 'bild', src: 'bilder/aggregatzustand.webp', breit: 270, alt: 'Hohe Säule aus Wasser und Dampf schießt aus einem Becken.',
+        unterschrift: 'Der Geysir Strokkur auf Island: In der Tiefe steht das Wasser unter hohem Druck und wird über 100 °C heiß. Sinkt der Druck, verdampft es schlagartig und schleudert das Wasser heraus.',
+        quelle: { titel: '+Der aktivste Geysir Islands. 06', urheber: 'Holger Uwe Schmitt', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:%2BDer_aktivste_Geysir_Islands._06.jpg', aenderung: 'verkleinert' } },
     ] },
     { titel: 'Verdunsten und Kühlen', teile: [
       'Eine Pfütze verschwindet, ohne zu sieden. Beim **Verdunsten** verlassen Teilchen die Oberfläche einer Flüssigkeit schon unterhalb der Siedetemperatur. Es entkommen vor allem die schnellen. Zurück bleiben die langsameren, und die Flüssigkeit kühlt ab, wenn keine Wärme nachfließt.',

@@ -24,6 +24,9 @@ export default {
     ] },
     { titel: 'Der Fallschirmsprung', teile: [
       'Ein Springer erreicht in Bauchlage nach gut 10 s etwa 150 km/h bis 200 km/h. Öffnet sich der Schirm, wächst die Fläche und damit der Luftwiderstand sprunghaft. Er ist nun viel größer als die Gewichtskraft, und der Springer wird abgebremst. Er fliegt dabei nicht nach oben. Danach sinkt er mit etwa 5 m/s gleichmäßig.',
+      { art: 'bild', src: 'bilder/freier-fall.webp', breit: 560, alt: 'Drei Fallschirmspringer halten sich in der Luft an den Händen, tief unten Küste und Flugplatz.',
+        unterschrift: 'Springer im Sprung über Key West, noch mit geschlossenem Schirm: In dieser flachen Haltung bieten sie der Luft eine große Fläche.',
+        quelle: { titel: '080303-N-0517H-019 (26557969250)', urheber: 'National Museum of the U.S. Navy', lizenz: 'gemeinfrei', url: 'https://commons.wikimedia.org/wiki/File:080303-N-0517H-019_%2826557969250%29.jpg', aenderung: 'verkleinert' } },
       { art: 'modul', laden: () => import('../module/freier-fall-fallschirm.js'), titel: 'Sprung im Diagramm', text: 'Starte den Sprung und beobachte die beiden Kräfte. Verändere dann den Öffnungszeitpunkt, die Masse und die Schirmfläche.' },
       { art: 'merke', text: 'Bei konstanter Fallgeschwindigkeit sind Luftwiderstand und Gewichtskraft gleich groß. Es ist dann kein freier Fall mehr.' },
     ] },

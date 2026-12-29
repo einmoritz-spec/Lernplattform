@@ -11,6 +11,9 @@ export default {
     { titel: 'Der Kompass', teile: [
       'Ein **Kompass** enthält eine leicht drehbare **Magnetnadel**. Sie ist ein kleiner Dauermagnet. Ihr Nordpol, meist rot markiert, zeigt ungefähr nach Norden.',
       'Unter oder um die Nadel liegt die **Windrose** mit den Himmelsrichtungen: Norden, Osten, Süden und Westen, im Uhrzeigersinn. Dazwischen liegen Nordosten, Südosten, Südwesten und Nordwesten.',
+      { art: 'bild', src: 'bilder/kompass.webp', breit: 560, alt: 'Alter runder Kompass aus Holz mit farbiger Windrose, daneben sein Deckel.',
+        unterschrift: 'Ein alter Taschenkompass: Unter dem Glas siehst du die Windrose mit den Himmelsrichtungen.',
+        quelle: { titel: '5 BUSSOLA GIUSEPPE CIMATO', urheber: 'Domenico mazzù', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:5_BUSSOLA_GIUSEPPE_CIMATO.jpg', aenderung: 'verkleinert' } },
       { art: 'bild', ...rose(), unterschrift: 'Windrose mit acht Richtungen' },
       { art: 'liste', nummern: true, punkte: ['Halte den Kompass waagerecht und fern von Eisen und Magneten.', 'Warte, bis die Nadel ruhig steht.', 'Drehe das Gehäuse, bis das N der Windrose unter der roten Spitze liegt. Das nennt man **einnorden**.', 'Lies ab, in welcher Richtung dein Ziel liegt.'] },
     ] },

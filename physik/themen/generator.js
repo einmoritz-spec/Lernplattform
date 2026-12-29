@@ -10,6 +10,9 @@ export default {
       'Steht die Schleife quer zu den Feldlinien, ist die wirksame Fläche am größten. Sie ändert sich in diesem Moment aber nicht, und die Spannung ist null. Liegt die Schleife längs zu den Feldlinien, ändert sich die wirksame Fläche am schnellsten, und die Spannung ist am größten.',
       { art: 'irrtum', falsch: 'Die Spannung ist am größten, wenn die meisten Feldlinien durch die Schleife gehen.', richtig: 'Es kommt auf die Änderung an. Gehen gerade die meisten Feldlinien hindurch, ist die Spannung null.' },
       'Damit sich die Kabel nicht verdrehen, wird die Spannung über zwei **Schleifringe** und Kohlebürsten abgegriffen. In großen Kraftwerken dreht sich meist der Magnet, und die Spulen stehen fest.',
+      { art: 'bild', src: 'bilder/generator.webp', breit: 550, alt: 'Große runde Grube mit ringförmigen Wicklungen, darüber hängt eine gelbe Welle, am Rand stehen Arbeiter.',
+        unterschrift: 'Montage im Wasserkraftwerk Akköy-2 (Türkei): In der runden Grube liegt der Ring mit den vielen Wicklungen, in der Mitte steht eine dicke Welle. Am Größenvergleich mit den Arbeitern siehst du, wie groß Kraftwerksgeneratoren sind.',
+        quelle: { titel: 'Akkoy-2-hes (5)', urheber: 'Alexandr Duloglo/Meka Beton Santralleri', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Akkoy-2-hes_%285%29.jpg', aenderung: 'verkleinert' } },
     ] },
     { titel: 'Wechselspannung', teile: [
       'Nach jeder halben Umdrehung wechselt die Spannung ihr Vorzeichen, also ihre Richtung. So eine Spannung heißt **Wechselspannung**, der Strom **Wechselstrom**. Bei gleichmäßiger Drehung verläuft die Spannung wie eine Sinuskurve.',

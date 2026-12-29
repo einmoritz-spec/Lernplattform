@@ -19,6 +19,9 @@ export default {
     { titel: 'Was ist eine Welle?', teile: [
       'Stell dir viele gleiche Pendel in einer Reihe vor, die durch Federn verbunden sind. Lenkst du das erste aus, zieht es das zweite mit, dieses das dritte und so weiter. Jedes schwingt kurz nach seinem Vorgänger.',
       'Eine **Welle** ist die Ausbreitung einer Schwingung im Raum. Sie überträgt **Energie**, aber keinen Stoff. Jedes Teilchen schwingt nur um seine eigene Ruhelage.',
+      { art: 'bild', src: 'bilder/wellen.webp', breit: 560, alt: 'Ein Wassertropfen springt aus der Mitte konzentrischer Wellenringe.',
+        unterschrift: 'Ein Tropfen fällt ins Wasser: Die Störung läuft in Ringen nach außen, das Wasser selbst wandert dabei nicht mit.',
+        quelle: { titel: 'Gota4', urheber: 'Luis nunes alberto', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Gota4.JPG', aenderung: 'verkleinert' } },
       { art: 'merke', titel: 'Voraussetzungen für eine mechanische Welle', text: 'Es braucht schwingungsfähige Teilchen (Oszillatoren), eine Kopplung zwischen ihnen und eine Erregung. Ohne **Wellenträger**, also ohne Stoff, gibt es keine mechanische Welle.' },
       'Bei einer **transversalen Welle** (Querwelle) schwingen die Teilchen quer zur Ausbreitungsrichtung: Seilwelle, La-Ola. Bei einer **longitudinalen Welle** (Längswelle) schwingen sie längs dazu, es entstehen Verdichtungen und Verdünnungen: Schall in Luft, Stoß in einer Schraubenfeder.',
       { art: 'modul', laden: () => import('../module/wellen-ausbreitung.js'), titel: 'Teilchen und Welle', text: 'Starte die Welle und verfolge das rote Teilchen. Schalte zwischen quer und längs um und ändere die Frequenz: Was passiert mit der Wellenlänge?' },

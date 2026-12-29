@@ -16,6 +16,9 @@ export default {
     ] },
     { titel: 'Reelle und virtuelle Bilder', teile: [
       'Den Abstand vom Gegenstand zur Linse nennt man **Gegenstandsweite** g, den Abstand vom Bild zur Linse **Bildweite** b. Ein Bild, das du auf einem Schirm auffangen kannst, heißt **reell**. Ein Bild, das man nur beim Hineinschauen sieht, heißt **virtuell**.',
+      { art: 'bild', src: 'bilder/linsen.webp', breit: 540, alt: 'Schwarzweißfoto: Federhalter liegen auf Papier, eine Lupe darüber zeigt ihre Spitzen vergrößert.',
+        unterschrift: 'Werbefoto von 1933: Unter der Lupe erscheinen die Federhalter vergrößert. Das ist ein virtuelles Bild, das du nur beim Hineinschauen siehst.',
+        quelle: { titel: 'Alpha-pennen onder een loep, Bestanddeelnr 189-0365', urheber: 'Willem van de Poll', lizenz: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Alpha-pennen_onder_een_loep%2C_Bestanddeelnr_189-0365.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', kopf: ['Gegenstand steht', 'Das Bild ist', 'Anwendung'], zeilen: [['weiter weg als 2f', 'reell, umgekehrt, verkleinert', 'Fotoapparat, Auge'], ['bei 2f', 'reell, umgekehrt, gleich groß', ''], ['zwischen f und 2f', 'reell, umgekehrt, vergrößert', 'Beamer'], ['bei f', 'kein scharfes Bild', ''], ['näher als f', 'virtuell, aufrecht, vergrößert', 'Lupe']] },
       { art: 'merke', text: 'Je weiter der Gegenstand von der Linse entfernt ist, desto näher rückt das reelle Bild an den Brennpunkt und desto kleiner wird es. Das gilt, solange g größer als f ist.' },
       { art: 'mehr', titel: 'Bilder im Vergleich', teile: [{ art: 'tabelle', kopf: ['Bild durch', 'Eigenschaften', 'Qualität'], zeilen: [['ebenen Spiegel', 'virtuell, aufrecht, gleich groß', 'scharf und hell'], ['Lochkamera', 'auf dem Schirm, umgekehrt, Größe je nach Abständen', 'dunkel, leicht unscharf, scharf bei jeder Entfernung'], ['Sammellinse', 'reell oder virtuell', 'hell und scharf, aber nur bei passender Bildweite']] }] },

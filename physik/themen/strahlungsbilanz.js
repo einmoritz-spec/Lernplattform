@@ -34,6 +34,9 @@ export default {
     ] },
     { titel: 'Solarkonstante und Albedo', teile: [
       'Am Rand der Atmosphäre kommt auf jeden Quadratmeter, der senkrecht zur Sonne steht, die Leistung $S = 1361\\,\\text{W/m}^2$ an. Das ist die **Solarkonstante**. Die Erde fängt Licht mit ihrer Kreisscheibe $\\pi R^2$ auf, verteilt es aber über die viermal so große Oberfläche $4 \\pi R^2$. Im Mittel sind das $S/4 \\approx 340\\,\\text{W/m}^2$.',
+      { art: 'bild', src: 'bilder/strahlungsbilanz.webp', breit: 410, alt: 'Die ganze Erde als blau-weiße Kugel mit Afrika und der Antarktis.',
+        unterschrift: 'Die Erde am 7. Dezember 1972 von Apollo 17 aus: Helle Wolken und Eis werfen viel Sonnenlicht zurück, die dunklen Ozeane nehmen viel auf.',
+        quelle: { titel: 'The Blue Marble, AS17-148-22726', urheber: 'Harrison Schmitt / Apollo 17', lizenz: 'gemeinfrei', url: 'https://commons.wikimedia.org/wiki/File:The_Blue_Marble%2C_AS17-148-22726.jpg', aenderung: 'verkleinert' } },
       'Ein Teil wird sofort zurückgeworfen. Der reflektierte Anteil heißt **Albedo** $\\alpha$.',
       { art: 'tabelle', kopf: ['Oberfläche', 'Albedo ungefähr'], zeilen: [['frischer Schnee', '0,8 bis 0,9'], ['Meereis', '0,5 bis 0,7'], ['Wüstensand', '0,3 bis 0,4'], ['Wald', '0,1 bis 0,2'], ['offenes Meer, Sonne hoch', 'unter 0,1'], ['Erde als Ganzes, mit Wolken', '0,30']] },
     ] },

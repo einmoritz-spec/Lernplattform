@@ -41,6 +41,9 @@ export default {
     ] },
     { titel: 'Die spezifische Ladung des Elektrons', teile: [
       'Im **Fadenstrahlrohr** beschleunigt eine Spannung $U$ Elektronen in ein Gas mit sehr kleinem Druck. Das Gas leuchtet entlang der Bahn. Zwei große Spulen (Helmholtzspulen) erzeugen das homogene Feld. Qualitativ reicht: Die Bahn ist ein Kreis, weil die Lorentzkraft immer zum Mittelpunkt zeigt.',
+      { art: 'bild', src: 'bilder/lorentzkraft.webp', breit: 230, alt: 'Glaskolben, in dem ein bläulich grüner Lichtring leuchtet.',
+        unterschrift: 'Fadenstrahlrohr: Das leuchtende Gas zeigt die Bahn der Elektronen. Die Lorentzkraft zwingt sie auf den Kreis.',
+        quelle: { titel: 'Beam of electrons 2', urheber: 'AhmadElq', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Beam_of_electrons_2.jpg', aenderung: 'verkleinert' } },
       { art: 'mehr', titel: 'Nur eA: e/m bestimmen', teile: [
         'Die **spezifische Ladung** ist der Quotient $e/m_e$. Aus $\\frac12 m v^2 = e U$ und $r = \\frac{m v}{e B}$ eliminierst du $v$:',
         { art: 'formel', tex: '\\frac{e}{m_e} = \\frac{2 U}{B^2 r^2}', groessen: [['U', 'Beschleunigungsspannung', 'V'], ['B', 'Flussdichte', 'T'], ['r', 'Bahnradius', 'm']] },

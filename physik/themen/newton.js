@@ -33,6 +33,9 @@ export default {
     ] },
     { titel: 'Die Gesetze im Straßenverkehr', teile: [
       'Bei einem Aufprall muss die Geschwindigkeit der Insassen auf null sinken. Dauert das länger, ist die Beschleunigung dem Betrag nach kleiner und damit auch die Kraft.',
+      { art: 'bild', src: 'bilder/newton.webp', breit: 310, alt: 'Prüfpuppe auf dem Fahrersitz eines Kleinwagens mit ausgelöstem Airbag.',
+        unterschrift: 'Ein Fiat 500 nach dem Crashtest, ausgestellt in Turin: Gurt und Airbag bremsen die Prüfpuppe über eine längere Zeit ab, damit die Kraft kleiner bleibt.',
+        quelle: { titel: '-02 Fiat 500 Security - crash test - Museo automobile Torino', urheber: 'Pava', lizenz: 'CC BY-SA 3.0 it', url: 'https://commons.wikimedia.org/wiki/File:-02_Fiat_500_Security_-_crash_test_-_Museo_automobile_Torino.jpg', aenderung: 'verkleinert' } },
       { art: 'liste', punkte: ['**Sicherheitsgurt:** bremst dich zusammen mit dem Auto ab, statt dass du erst an Lenkrad oder Scheibe gestoppt wirst.', '**Knautschzone und Airbag:** verlängern den Bremsweg und die Bremszeit, die Kraft wird kleiner.', '**Kopfstütze:** Beim Auffahren von hinten wird der Sitz nach vorn gestoßen. Der Kopf ist träge und braucht eine Kraft, die ihn mitnimmt.', '**Ladung sichern:** Ungesicherte Gegenstände fahren beim Bremsen weiter.'] },
       { art: 'beispiel', aufgabe: 'Ein Mensch mit 60 kg wird aus 15 m/s gleichmäßig auf null gebremst, einmal in 0,1 s und einmal in 0,3 s. Wie groß ist jeweils die Kraft?', schritte: ['In 0,1 s: $a = \\frac{15\\,\\text{m/s}}{0{,}1\\,\\text{s}} = 150\\,\\text{m/s}^2$, also $F = 60\\,\\text{kg} \\cdot 150\\,\\text{m/s}^2 = 9000\\,\\text{N}$', 'In 0,3 s: $a = 50\\,\\text{m/s}^2$, also $F = 3000\\,\\text{N}$', 'Die dreifache Bremszeit ergibt ein Drittel der Kraft.'] },
     ] },

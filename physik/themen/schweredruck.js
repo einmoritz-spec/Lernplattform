@@ -13,6 +13,9 @@ export default {
       'Für Süßwasser mit $\\rho = 1000\\,\\text{kg/m}^3$ ergibt sich eine einfache Regel: **Je 10 m Tiefe nimmt der Druck um etwa 1 bar zu.**',
       { art: 'beispiel', aufgabe: 'Wie groß ist der Schweredruck in 3 m Tiefe in einem Schwimmbecken?', schritte: ['$p = \\rho \\cdot g \\cdot h$', '$p = 1000\\,\\frac{\\text{kg}}{\\text{m}^3} \\cdot 10\\,\\frac{\\text{N}}{\\text{kg}} \\cdot 3\\,\\text{m} = 30\\,000\\,\\text{Pa}$', '$30\\,000\\,\\text{Pa} = 0{,}3\\,\\text{bar}$'] },
       'Wie jeder Druck in einer Flüssigkeit wirkt auch der Schweredruck nach allen Seiten: von oben, von unten und von der Seite.',
+      { art: 'bild', src: 'bilder/schweredruck.webp', breit: 550, alt: 'Hohe, gebogene Staumauer aus Beton zwischen bewaldeten Berghängen.',
+        unterschrift: 'Die Staumauer Contra im Tessin: Hinten staut sie den See. Nach unten nimmt der Schweredruck zu, deshalb ist die Mauer am Fuß viel dicker als oben, und ihr Bogen leitet die Kraft in die Felswände.',
+        quelle: { titel: 'BarrageDeContra', urheber: 'Audrix', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:BarrageDeContra.JPG', aenderung: 'verkleinert' } },
     ] },
     { titel: 'Nur die Tiefe zählt', teile: [
       'Der Schweredruck hängt von der Tiefe und von der Dichte der Flüssigkeit ab. Die Form des Gefäßes und die Wassermenge spielen keine Rolle. In einem dünnen Rohr ist der Druck in 1 m Tiefe genauso groß wie in einem See.',

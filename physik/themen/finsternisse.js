@@ -26,6 +26,9 @@ export default {
       'Die Erde und der Mond werfen Schatten in den Weltraum, jeweils mit **Kernschatten** und **Halbschatten**. Steht der Mond genau zwischen Sonne und Erde, trifft sein Schatten die Erde. Das ist eine **Sonnenfinsternis**. Sie kann nur bei Neumond stattfinden.',
       { art: 'modul', laden: () => import('../module/finsternisse-schatten.js'), titel: 'Finsternisse erzeugen', text: 'Verschiebe den Mond nach oben oder unten. Ab wann trifft kein Schatten mehr? Schalte dann auf Mondfinsternis um.' },
       'Wer im Kernschatten steht, erlebt eine **totale** Sonnenfinsternis: Die Sonne ist ganz verdeckt. Dieser Bereich ist nur ein schmaler Streifen, und die völlige Dunkelheit dauert an einem Ort höchstens wenige Minuten. Im viel größeren Halbschatten ist die Sonne nur teilweise verdeckt, das heißt **partielle** Sonnenfinsternis.',
+      { art: 'bild', src: 'bilder/finsternisse-korona.webp', breit: 560, alt: 'Schwarze runde Mondscheibe, ringsum ein weißer Strahlenkranz vor schwarzem Himmel.',
+        unterschrift: 'Totale Sonnenfinsternis am 8. April 2024: Der Mond verdeckt die Sonne ganz, und erst jetzt wird die Korona sichtbar, die dünne äußere Hülle der Sonne (aus 18 Belichtungen zusammengesetzt).',
+        quelle: { titel: '2024 Total Solar Eclipse Corona', urheber: 'Brucewaters', lizenz: 'CC BY 4.0', url: 'https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_Corona.jpg', aenderung: 'verkleinert' } },
       { art: 'mehr', titel: 'Warum passt der kleine Mond genau vor die Sonne?', teile: [
         'Der Durchmesser der Sonne ist etwa 400-mal so groß wie der des Mondes. Die Sonne ist aber auch etwa 400-mal so weit von uns entfernt. Darum sehen beide am Himmel fast gleich groß aus.',
         'Der Abstand des Mondes schwankt etwas. Ist er gerade weit weg, reicht sein Kernschatten nicht bis zur Erde. Dann bleibt ein heller Ring der Sonne sichtbar: eine **ringförmige** Sonnenfinsternis.',
@@ -35,6 +38,9 @@ export default {
     { titel: 'Mondfinsternis', teile: [
       'Steht die Erde genau zwischen Sonne und Mond, kann der Mond in den Schatten der Erde geraten. Das ist eine **Mondfinsternis**. Sie ist nur bei Vollmond möglich. Jeder, für den der Mond gerade am Himmel steht, kann sie sehen, und du darfst ohne Schutz hinschauen.',
       'Bei einer totalen Mondfinsternis ist der Mond ganz im Kernschatten. Er wird trotzdem nicht schwarz, sondern kupferrot: Die Lufthülle der Erde lenkt etwas rötliches Sonnenlicht in den Schatten hinein.',
+      { art: 'bild', src: 'bilder/finsternisse-mond.webp', breit: 560, alt: 'Kupferrot leuchtender Vollmond vor schwarzem Nachthimmel.',
+        unterschrift: 'Mondfinsternis am 27. Juli 2018: Der Mond steht im Kernschatten der Erde und ist trotzdem zu sehen, kupferrot vom Licht, das durch die Lufthülle der Erde kommt.',
+        quelle: { titel: 'Blood Moon 2018 (29809147928)', urheber: 'SoulRiser', lizenz: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Blood_Moon_2018_%2829809147928%29.jpg', aenderung: 'verkleinert' } },
       'Nicht bei jedem Neumond und Vollmond gibt es eine Finsternis. Die Mondbahn ist gegen die Erdbahn etwas geneigt. Meistens zieht der Mond deshalb ein Stück über oder unter der genauen Linie vorbei.',
       { art: 'tabelle', titel: 'Einige Finsternisse', kopf: ['Datum', 'Art', 'In Deutschland'], zeilen: [
         ['11.08.1999', 'Sonnenfinsternis', 'total in Süddeutschland'],

@@ -43,6 +43,9 @@ export default {
     { titel: 'Resonanz nutzen und vermeiden', teile: [
       'Genutzt wird Resonanz bei Musikinstrumenten, deren Körper oder Luftsäulen mitschwingen, beim Abstimmen eines Radios und in der Quarzuhr.',
       'Gefährlich wird sie, wenn Maschinen, Wind oder Menschen ein Bauwerk in seiner Eigenfrequenz anregen. Die Londoner Millennium Bridge schwankte im Jahr 2000 stark seitlich. Die Fußgänger glichen die Bewegung beim Gehen unbewusst aus und führten der Brücke dabei Energie zu, viele gerieten auch in denselben Takt. Sie bekam nachträglich Dämpfer. Der Einsturz der Tacoma-Brücke 1940 wird oft als Resonanz erzählt. Genauer war es eine vom Wind selbst angefachte Schwingung: Die Bewegung der Fahrbahn bestimmte, wann der Wind sie antrieb.',
+      { art: 'bild', src: 'bilder/resonanz.webp', breit: 560, alt: 'Riesige gelbe Kugel aus Stahlplatten hängt an dicken Seilen im Inneren eines Hochhauses.',
+        unterschrift: 'Der Schwingungstilger im Wolkenkratzer Taipei 101: Die aufgehängte Kugel schwingt bei Sturm und Erdbeben gegen den Turm, und Dämpfer nehmen die Energie auf.',
+        quelle: { titel: '2012-07-01 Taipei 101 Damper Ball', urheber: 'Ray Terrill', lizenz: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:2012-07-01_Taipei_101_Damper_Ball.jpg', aenderung: 'verkleinert' } },
       { art: 'liste', punkte: ['**Verstimmen:** Eigenfrequenz durch mehr oder weniger Masse oder Steifigkeit weg von der Erregerfrequenz legen.', '**Dämpfen:** Energie durch Reibung oder Flüssigkeitsdämpfer abführen.', '**Tilgen:** Ein zusätzlicher Schwinger, etwa ein großes Pendel in einem Hochhaus, nimmt die Schwingung auf.', '**Meiden:** Kritische Drehzahlen beim Hochfahren rasch durchlaufen.'] },
     ] },
     { titel: 'Gekoppelte Schwingungen', teile: [

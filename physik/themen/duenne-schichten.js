@@ -26,6 +26,9 @@ export default {
     ] },
     { titel: 'Farben an Seifenblasen und Ölfilmen', teile: [
       'In weißem Licht erfüllt eine Schicht mit bestimmter Dicke die Bedingung für Verstärkung nur für manche Wellenlängen. Andere werden geschwächt. Der Reflex ist deshalb farbig. Weil die Haut oben dünner ist als unten, siehst du farbige Streifen, die wandern, während die Flüssigkeit abläuft.',
+      { art: 'bild', src: 'bilder/duenne-schichten.webp', breit: 310, alt: 'Seifenhaut in einem Drahtrahmen mit waagerechten bunten Streifen.',
+        unterschrift: 'Eine frisch gezogene Seifenhaut: Unter dem Gewicht wird sie nach unten dicker, deshalb wechseln die Farben in waagerechten Streifen.',
+        quelle: { titel: 'GenerationSoapFilm', urheber: 'Emmanuelle rio slr', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:GenerationSoapFilm.jpg', aenderung: 'verkleinert' } },
       { art: 'modul', laden: () => import('../module/duenne-schichten-film.js'), titel: 'Dicke und Farbe', text: 'Vergrößere die Dicke der Seifenhaut von null an und beobachte Kurve und Farbe. Schalte dann auf die Vergütung und suche die Dicke, bei der Grün kaum reflektiert wird.' },
       'Ist die Seifenhaut viel dünner als die Wellenlänge, bleibt nur der Phasensprung: Alle Farben löschen sich im Reflex aus, die Stelle wirkt schwarz. Kurz darauf platzt die Blase meist.',
       'Ist die Schicht viele Wellenlängen dick, werden so viele Wellenlängen zugleich verstärkt, dass das Auge Weiß sieht. Außerdem ist gewöhnliches Licht nur über wenige Mikrometer kohärent. Darum schillert eine Fensterscheibe nicht.',

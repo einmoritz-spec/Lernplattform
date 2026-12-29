@@ -26,6 +26,9 @@ export default {
     ] },
     { titel: 'Stöße', teile: [
       'Bei einem **zentralen** Stoß bewegen sich beide Körper auf der Geraden durch ihre Mittelpunkte. Man unterscheidet zwei Grenzfälle:',
+      { art: 'bild', src: 'bilder/impuls.webp', breit: 390, alt: 'Fünf Stahlkugeln hängen nebeneinander an Fäden in einem Metallgestell.',
+        unterschrift: 'Kugelstoßpendel: Lässt du links eine Kugel anstoßen, fliegt rechts genau eine weg. So bleiben Impuls und Bewegungsenergie zugleich erhalten.',
+        quelle: { titel: 'Kugelstoßpendel, Dekoration', urheber: 'GeoTrinity', lizenz: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Kugelsto%C3%9Fpendel%2C_Dekoration.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', kopf: ['Stoß', 'Danach', 'Bewegungsenergie'], zeilen: [['vollkommen elastisch', 'Die Körper trennen sich wieder, nichts bleibt verformt.', 'bleibt erhalten'], ['vollkommen unelastisch', 'Beide bewegen sich gemeinsam mit derselben Geschwindigkeit.', 'nimmt ab, ein Teil wird zu Wärme und Verformung']] },
       'Für den vollkommen unelastischen Stoß folgt aus der Impulserhaltung direkt die gemeinsame Geschwindigkeit:',
       { art: 'formel', tex: 'u = \\frac{m_1 v_1 + m_2 v_2}{m_1 + m_2}', groessen: [['u', 'gemeinsame Geschwindigkeit danach', 'm/s'], ['v_1, v_2', 'Geschwindigkeiten vorher, mit Vorzeichen', 'm/s']] },

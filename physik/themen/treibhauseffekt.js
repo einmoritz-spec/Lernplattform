@@ -24,6 +24,9 @@ export default {
     ] },
     { titel: 'Kippelemente', teile: [
       'Manche Teile des Klimasystems können ab einer Schwelle in einen anderen Zustand übergehen und kehren auch dann nicht rasch zurück, wenn es wieder etwas kühler wird. Sie heißen **Kippelemente**. Die Schwellen sind nur ungefähr bekannt.',
+      { art: 'bild', src: 'bilder/treibhauseffekt.webp', breit: 550, alt: 'Grauer Gletscher zwischen Bergen, vorn Eis mit weißen Stoffbahnen abgedeckt.',
+        unterschrift: 'Der Rhonegletscher am Furkapass im Oktober 2010: Vorn ist das Eis mit Stoffbahnen abgedeckt, um das Schmelzen zu bremsen. Gletscher ziehen sich seit Jahrzehnten zurück.',
+        quelle: { titel: '2010-10-10 Furka 035-by bohdan urbanowicz', urheber: 'Bohdan Urbanowicz', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:2010-10-10_Furka_035-by_bohdan_urbanowicz.jpg', aenderung: 'verkleinert' } },
       { art: 'tabelle', titel: 'Beispiele mit geschätzter Schwelle der globalen Erwärmung', kopf: ['Kippelement', 'mögliche Folge', 'ungefähr ab'], zeilen: [['Warmwasser-Korallenriffe', 'großflächiges Absterben', '1,2 °C'], ['Eisschilde Grönlands und der Westantarktis', 'Meeresspiegel steigt über Jahrhunderte um mehrere Meter', '1,5 °C'], ['Permafrost', 'zusätzliche Treibhausgase', '1,5 °C'], ['Atlantische Umwälzströmung', 'kälteres Nordwesteuropa, verschobene Regengebiete', '2 °C'], ['Amazonas-Regenwald', 'Wandel zur Savanne', 'unter 2 °C, zusammen mit Rodung']], quelle: 'Global Tipping Points Report 2025' },
     ] },
     { titel: 'Was man tun kann', teile: [

@@ -29,6 +29,9 @@ export default {
     ] },
     { titel: 'Schwimmen oder sinken', teile: [
       'Ein Körper aus einem einzigen Stoff **schwimmt** in einer Flüssigkeit, wenn seine Dichte kleiner ist als die der Flüssigkeit. Ist sie größer, **sinkt** er. Holz und Eis schwimmen auf Wasser, Eisen und Glas sinken.',
+      { art: 'bild', src: 'bilder/dichte.webp', breit: 160, alt: 'Reagenzglas mit mehreren übereinander liegenden farbigen Schichten.',
+        unterschrift: 'Dichtesäule, von oben nach unten: Babyöl, Alkohol (rot), Pflanzenöl, Wachs, Wasser (blau), Aluminium. Je weiter unten, desto größer die Dichte.',
+        quelle: { titel: 'Density column', urheber: 'PRHaney', lizenz: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Density_column.JPG', aenderung: 'verkleinert' } },
       'Ein Schiff aus Stahl schwimmt trotzdem, weil in seinem Rumpf viel Luft ist. Die mittlere Dichte von Stahl und Luft zusammen ist kleiner als die von Wasser.',
     ] },
   ],

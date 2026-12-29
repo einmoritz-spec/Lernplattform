@@ -26,6 +26,9 @@ export default {
     ] },
     { titel: 'Das Magnetfeld', teile: [
       'Um jeden Magneten gibt es einen Bereich, in dem er auf Eisen und andere Magnete wirkt. Er heißt **Magnetfeld**. Du siehst es nicht, aber du kannst es nachweisen: Eine Kompassnadel dreht sich darin, und Eisenfeilspäne ordnen sich zu Linien.',
+      { art: 'bild', src: 'bilder/magnete.webp', breit: 560, alt: 'Stabmagnet mit S und N, ringsum ordnen sich Eisenfeilspäne zu Linien.',
+        unterschrift: 'Eisenfeilspäne um einen Stabmagneten: Sie reihen sich entlang der Feldlinien und häufen sich an den beiden Polen.',
+        quelle: { titel: 'Bar-magnet-iron-filings max', urheber: 'MikeRun, Vera Wurmsdobler', lizenz: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg', aenderung: 'verkleinert' } },
       'Diese Linien zeichnet man als **Feldlinien**. Auch sie sind ein Modell:',
       { art: 'liste', punkte: ['Sie verlaufen außerhalb des Magneten vom Nordpol zum Südpol.', 'Die Nordspitze einer Kompassnadel zeigt an jeder Stelle in Richtung der Feldlinie.', 'Wo die Linien dicht liegen, ist das Feld stark.', 'Feldlinien kreuzen sich nie.'] },
       { art: 'modul', laden: () => import('../module/magnete-feld.js'), titel: 'Feldlinien erkunden', text: 'Ziehe den Kompass um den Magneten. Schalte dann den zweiten Magneten ein, verschiebe ihn und drehe ihn um.' },

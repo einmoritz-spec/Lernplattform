@@ -9,6 +9,9 @@ export default {
     ] },
     { titel: 'Alles besteht aus Teilchen', teile: [
       'Im **Teilchenmodell** stellt man sich jeden Stoff aus winzigen **Teilchen** vor, bei Wasser zum Beispiel aus Wassermolekülen. Sie sind viel zu klein für das Auge und auch für ein Lichtmikroskop.',
+      { art: 'bild', src: 'bilder/teilchen.webp', breit: 430, alt: 'Orangefarbenes Raster aus winzigen Punkten mit schrägen Streifen.',
+        unterschrift: 'Goldoberfläche unter dem Rastertunnelmikroskop: Jeder kleine Höcker ist ein einzelnes Atom, die Streifen entstehen, weil die oberste Atomschicht sich anders anordnet.',
+        quelle: { titel: 'Atomic resolution Au100', urheber: 'Erwinrossen', lizenz: 'gemeinfrei', url: 'https://commons.wikimedia.org/wiki/File:Atomic_resolution_Au100.JPG', aenderung: 'verkleinert' } },
       { art: 'liste', punkte: ['Zwischen den Teilchen ist nichts, auch keine Luft.', 'Die Teilchen bewegen sich ständig, ohne je zur Ruhe zu kommen.', 'Je höher die Temperatur, desto schneller bewegen sie sich.', 'Zwischen den Teilchen wirken Anziehungskräfte.'] },
       'Das Modell zeigt die Teilchen als kleine Kugeln. Echte Teilchen sehen nicht so aus, aber mit dem Bild lässt sich vieles erklären. Auch das Teebeispiel: Die Farbteilchen wandern zwischen den Wasserteilchen umher und verteilen sich von selbst. Das heißt **Diffusion**. In heißem Wasser geht sie schneller.',
       { art: 'irrtum', falsch: 'Ein Kupferteilchen ist rotbraun und hart wie Kupfer.', richtig: 'Farbe, Härte oder Schmelzen sind Eigenschaften, die erst sehr viele Teilchen zusammen zeigen. Ein einzelnes Teilchen schmilzt nicht und wird auch nicht größer, wenn es warm wird.' },
