@@ -1721,7 +1721,7 @@ document.addEventListener("click", e => {
   KL.ausblenden(c.dataset.kwan, KL.zeigbar(c.dataset.kwan)); $("#ewTafel").innerHTML = tafelZeilen();
 });
 document.addEventListener("click", e => { if (e.target.closest?.("[data-heftesperren]")) Hefte.sperren().then(() => location.reload()); });
-function einstellungenAuf() { $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = 0; }
+function einstellungenAuf() { $("#faecher").hidden = false; window.SzeneStart?.einstellungen(); faecherZeichnen(); $("#faecherInhalt").scrollTop = 0; }
 function wahlSetzen(fn) {
   const sy = $("#faecherInhalt").scrollTop;
   fn(WAHL); ls.set("lpWahl", WAHL); landPruefen(); ls.set("land", Z.land);
@@ -2272,7 +2272,7 @@ function binden() {
   /* Seltenes liegt in den Einstellungen statt im Menü: Farbe, Hintergrund, Sichern & Laden, Teilen, Offline, Papierkorb.
      Was ein eigenes Fenster öffnet, schließt die Einstellungen vorher; die Farbwahl klappt darüber unter ihrem Knopf auf
      (aus der Suche heraus ohne Einstellungen, deshalb öffnet der Klick sie notfalls). */
-  $("#faecherInhalt").addEventListener("click", e => { if (e.target.closest(".ew-knopf:not(#kFarbe):not(#kDesktop)")) $("#faecher").hidden = true; }, true);
+  $("#faecherInhalt").addEventListener("click", e => { if (e.target.closest(".ew-knopf:not(#kFarbe):not(#kDesktop):not([role=switch])")) $("#faecher").hidden = true; }, true);
   const farbPunkt = () => { $("#kFarbe .gsd-menue-punkt").innerHTML = GSD.punkt(GSD.akzent()); };
   farbPunkt(); document.addEventListener("gs-darstellung", farbPunkt);
   $("#kFarbe").onclick = e => { e.stopPropagation(); if ($("#faecher").hidden) einstellungenAuf(); GSD.farbwahl($("#kFarbe")); };

@@ -214,3 +214,5 @@ body.hg.hg-scroll{--hg-kt:var(--g-t);--hg-kt2:var(--g-t2);--hg-khover:var(--g-ho
   body.hg .kopf-zeile{min-height:60px}
   body.hg .fw-marke svg{width:38px;height:38px}
 }
+/* Kachel „Landschaft“ (js/szene-start.js) */
+.hg-land{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60' preserveAspectRatio='xMidYMid slice'%3E%3ClinearGradient id='h' x2='0' y2='1'%3E%3Cstop stop-color='%236f8fc4'/%3E%3Cstop offset='.6' stop-color='%23ffc89a'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23h)' d='M0 0h60v60H0z'/%3E%3Ccircle cx='41' cy='25' r='4' fill='%23fff3d6'/%3E%3Cpath fill='%238e93b8' d='M0 34l12-11 9 7 9-9 13 12 8-6 9 7v8H0z'/%3E%3Cpath fill='%234d5f7c' d='M0 38c14-6 24 1 34-1s18-5 26-1v6H0z'/%3E%3Cpath fill='%23d9a79f' d='M0 41h60v19H0z'/%3E%3Cpath fill='%232f4258' d='M0 60V46c7 1 14 6 20 14zM60 60V48c-6 2-10 6-14 12z'/%3E%3C/svg%3E") center/cover}

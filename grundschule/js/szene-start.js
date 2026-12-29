@@ -1,0 +1,66 @@
+/* Lebendige Startseite ein- und ausschalten: Tageszeit, Jahreszeit, Feste (jedes für sich) und Bewegung.
+   Gespeichert in localStorage „gsp.szene“ (wird mit den anderen Geräten abgeglichen), alles ist von Anfang an eingeschaltet.
+   js/hintergrund.js ruft zeige() auf, wenn weder Verlauf noch Foto noch „Ohne“ gewählt ist, sonst weg().
+   Zeichnen: js/szene.js, Feste: js/szene-feste.js, Stile: css/szene.css */
+window.SzeneStart = (() => {
+  "use strict";
+  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "feste", "spiel"];
+  const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+  function laden() {
+    const x = lies(LS) || {}; for (const k of NAMEN) E[k] = x[k] !== false;
+    E.aus = Array.isArray(x.aus) ? SzFeste.LISTE.map(l => l[0]).filter(f => x.aus.includes(f)) : [];
+  }
+  const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(E)); } catch { } };
+  laden();
+
+  /* Name des Festes neben der Kalenderwoche */
+  function festName() { const n = E.feste ? SzFeste.name(Szene.jetzt()) : ""; $$(".st-fest").forEach(e => { const t = n ? " · " + n : ""; if (e.textContent !== t) e.textContent = t; }); }
+
+  /* Sommerferien des eigenen Bundeslandes */
+  const land = () => { const plan = lies("gsp.jahresplaene")?.einst?.land; return plan || { he: "HE", th: "TH", lsa: "ST" }[lies("gsp.land")] || Schuljahr.land(); };
+  let kal = "";
+  async function ferien() {
+    if (!E.feste) return; const l = land(); if (kal === l) return;
+    const k = await Schuljahr.laden(); if (!k) return; kal = l;
+    const s = {}; for (const [von, bis, name] of k.laender?.[l]?.ferien || []) if (/sommer/i.test(name)) s[von.slice(0, 4)] = [von, bis];
+    SzFeste.kalender(s); if (document.body.classList.contains("startseite")) { festName(); Szene.zeichne(); }
+  }
+
+  /* Neue Teile auf der Seite (Widgets, „Weiterarbeiten“); eigene Ebenen zählen nicht */
+  let warte = 0;
+  const eigen = n => n.nodeType !== 1 || /^sz/.test(n.id) || /^sz-/.test(n.className);
+  const blick = new MutationObserver(l => { if (warte || !l.some(m => m.target.closest?.(".st-seite,#haupt") && [...m.addedNodes, ...m.removedNodes].some(n => !eigen(n)))) return;
+    warte = setTimeout(() => { warte = 0; festName(); Szene.nachziehen(); }, 60); });
+
+  function zeige() {
+    festName(); ferien();
+    if (!E.zeit && !E.jahr && !E.feste) return false;
+    Szene.an(); blick.observe(document.body, { childList: true, subtree: true }); return true;
+  }
+  function weg() { blick.disconnect(); clearTimeout(warte); warte = 0; Szene.aus(); if (document.body.classList.contains("startseite")) { festName(); ferien(); } }
+  const neu = () => { Szene.leeren(); festName(); window.GSHg?.anwenden(); };
+  addEventListener("storage", e => { if (e.key === LS) { laden(); neu(); einstellungen(); } });
+
+  /* ---------- Einstellungen ---------- */
+  const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+  const HAUPT = [["zeit", "Tageszeit", "Sonne, Mond und Farben des Himmels", '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>'],
+    ["jahr", "Jahreszeit", "Landschaft am See, Schnee und Laub", '<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 20c2-5 5-8 9-10"/>'],
+    ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
+    ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
+  function einstellungen() {
+    const b = $("#ewStart"); if (!b) return;
+    b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
+      <div class="ew-knoepfe">${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}" data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
+      <div class="ew-feste"${E.feste ? "" : " inert"}><p>Welche Feste?</p><span class="ew-chips">${SzFeste.LISTE.map(([k, n]) => { const an = !E.aus.includes(k); return `<button class="ew-chip ${an ? "an" : ""}" data-szf="${k}" aria-pressed="${an}">${HAKEN}${n}</button>`; }).join("")}</span></div>`;
+  }
+  document.addEventListener("click", e => {
+    const t = e.target.closest?.("#ewStart button"); if (!t) return; const k = t.dataset.szk, f = t.dataset.szf;
+    if (k) E[k] = !E[k]; else if (f) E.aus = E.aus.includes(f) ? E.aus.filter(x => x !== f) : [...E.aus, f]; else { landschaftAn(); window.GSHg?.setze("ohne"); }
+    speichern(); neu(); einstellungen(); $(k ? `[data-szk="${k}"]` : f ? `[data-szf="${f}"]` : "[data-szk]", $("#ewStart"))?.focus({ preventScroll: true });
+  });
+  /* Kachel „Landschaft“ in der Hintergrundwahl */
+  const landschaft = () => E.zeit || E.jahr;
+  const landschaftAn = () => { if (!landschaft()) { E.zeit = E.jahr = true; speichern(); } };
+  return { zeige, weg, einstellungen, landschaft, landschaftAn };
+})();

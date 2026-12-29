@@ -1,0 +1,70 @@
+/* Lebendige Startseite (js/szene*.js): Tageszeit, Jahreszeit, Feste, Schalter, Zusammenspiel mit der Hintergrundwahl.
+   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node tools/test/startseite_szene_test.js [Ordner für Bilder] */
+const { chromium } = require("playwright");
+const B = "http://localhost:8765/grundschule/index.html", BILDER = process.argv[2];
+let schlecht = 0;
+const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+(async () => {
+  const b = await chromium.launch();
+  const neu = async (zeit, { viewport = { width: 1440, height: 900 }, vorher = {}, ...mehr } = {}) => {
+    const c = await b.newContext({ viewport, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE", deviceScaleFactor: BILDER ? 2 : 1, ...mehr }), p = await c.newPage();
+    p.setDefaultTimeout(9000); p.on("pageerror", e => ok("Skriptfehler", false, e.message));
+    if (zeit) await p.clock.setFixedTime(new Date(zeit));
+    await p.addInitScript(v => { if (sessionStorage.da) return; sessionStorage.da = 1; Object.entries(v).forEach(([k, x]) => localStorage.setItem(k, JSON.stringify(x))); }, vorher);
+    await p.goto(B + "#/"); await p.waitForSelector(".st-seite"); await p.waitForTimeout(1200); return p;
+  };
+  const bild = async (p, n) => { if (BILDER) await p.screenshot({ path: `${BILDER}/${n}.png` }); };
+  const da = p => p.evaluate(() => ({ himmel: !!document.querySelector("#szHimmel"), schlicht: !!document.querySelector("#szHimmel.schlicht"), sz: document.body.classList.contains("sz"), hg: document.body.classList.contains("hg"), kappen: document.querySelectorAll(".sz-kappe").length, feste: document.querySelectorAll(".sz-fest").length, kw: document.querySelector(".st-kw,.st-kopf p")?.textContent, quer: document.documentElement.scrollWidth > innerWidth }));
+  const auf = async p => { await p.evaluate(() => Portal.einstellungen()); await p.waitForSelector("#ewStart [data-szk]"); };
+  const klick = async (p, s) => { await p.click("#ewStart " + s); await p.waitForTimeout(250); };
+  const zu = p => p.keyboard.press("Escape");
+
+  await Promise.all([async () => {
+  /* 1. Winter und Fest */
+  let p = await neu("2026-12-20T16:20:00+01:00"), d = await da(p);
+  ok("Szene ist von Anfang an da", d.himmel && d.sz && d.hg && !d.schlicht, d); ok("Schnee auf den Symbolen", d.kappen > 6, d.kappen); ok("vier Kerzen", await p.locator(".kerze").count() === 4); ok("Name neben der Woche", d.kw === "KW 51 · 4. Advent", d.kw); await bild(p, "advent");
+  await p.locator('[data-sz="kerze1"]').click(); ok("Kerze geht aus", await p.locator(".flamme").count() === 3);
+  await auf(p); await bild(p, "einstellungen");
+  /* 2. Schalter einzeln */
+  await klick(p, '[data-szf="advent"]'); d = await da(p); ok("Fest einzeln aus", !(await p.locator(".kerze").count()) && d.kw !== "KW 51 · 4. Advent", d); ok("Einstellungen bleiben offen", await p.isVisible("#faecher"));
+  await klick(p, '[data-szk="feste"]'); d = await da(p); ok("Feste aus", d.kw === "KW 51" && !d.feste, d);
+  await klick(p, '[data-szk="spiel"]'); d = await da(p); ok("Bewegung aus", d.kappen === 0 && await p.evaluate(() => document.body.classList.contains("sz-ruhe")), d);
+  await klick(p, '[data-szk="zeit"]'); ok("Tageszeit aus: heller Mittag", await p.evaluate(() => !document.body.classList.contains("sz-nacht") && Szene.zustand().jahr === "winter"));
+  await klick(p, '[data-szk="jahr"]'); d = await da(p); ok("alles aus: schlichte Seite", !d.himmel && !d.sz && !d.hg, d);
+  await zu(p); await bild(p, "alles-aus"); await p.reload(); await p.waitForSelector(".st-seite"); await p.waitForTimeout(500); d = await da(p); ok("bleibt nach dem Neuladen aus", !d.himmel && !d.hg, d);
+  await auf(p); await klick(p, '[data-szk="feste"]'); await klick(p, '[data-szf="advent"]'); d = await da(p); ok("nur Feste: ohne Landschaft", d.schlicht && !d.hg && await p.locator(".kerze").count() === 4, d); await zu(p); await bild(p, "nur-feste");
+  /* 3. Hintergrundwahl */
+  await p.evaluate(() => GSHg.auf()); await p.click('[data-bg="ohne"]'); await p.waitForTimeout(300); d = await da(p); ok("Kachel Landschaft schaltet ein", d.sz && !d.schlicht && await p.locator(".hg-land.an").count() === 1, d); await bild(p, "hintergrundwahl");
+  await p.click('[data-bg="lagune"]'); await p.waitForTimeout(300); d = await da(p); ok("eigener Verlauf geht vor", !d.himmel && !d.sz && d.hg && !d.kappen && !d.feste, d);
+  await p.click('[data-bg="nichts"]'); await p.waitForTimeout(300); d = await da(p); ok("Kachel Ohne ist schlicht", !d.himmel && !d.hg, d);
+  await p.click("[data-zu]"); await auf(p); await klick(p, "[data-szland]"); d = await da(p); ok("Landschaft zeigen in den Einstellungen", d.sz, d); await zu(p);
+  /* 4. Weggehen und zurück */
+  await p.evaluate(() => { location.hash = "#/mathe"; }); await p.waitForFunction(() => !document.body.classList.contains("startseite")); await p.waitForTimeout(400); d = await da(p); ok("andere Seiten bleiben frei", !d.himmel && !d.sz && !d.hg && !d.kappen && !d.feste && !(await p.$("#szVorn")), d); await bild(p, "fach");
+  await p.evaluate(() => { location.hash = "#/"; }); await p.waitForSelector(".st-seite"); await p.waitForTimeout(500); ok("zurück ist sie wieder da", (await da(p)).sz); await p.context().close();
+
+  }, async () => {
+  /* 5. Ostern: alle Eier, Ferien nach Bundesland */
+  let p;
+  for (const [n, viewport] of [["computer", { width: 1440, height: 900 }], ["handy", { width: 390, height: 844 }]]) {
+    p = await neu("2027-03-25T10:30:00+01:00", { viewport, hasTouch: n === "handy" }); await bild(p, "ostern-" + n); ok(n + ": nichts ragt hinaus", !(await da(p)).quer);
+    for (let i = 0; i < 6; i++) { /* sichtbare Stelle suchen: die Eier stecken hinter den Symbolen */
+      const k = await p.evaluate(i => { const e = document.querySelector(`[data-sz="ei${i}"]`); if (!e) return null; const b = e.getBoundingClientRect(); for (let y = b.top + 1; y < b.bottom; y += 2) for (let x = b.left + 1; x < b.right; x += 2) if (document.elementFromPoint(x, y)?.closest("[data-sz]") === e) return [x, y]; return null; }, i);
+      if (k) await p.mouse.click(...k); await p.waitForTimeout(80); }
+    ok(n + ": sechs Eier gefunden", !(await p.locator(".sz-fest.ei").count()) && (await p.textContent("#szSag")).startsWith("Alle sechs"), await p.locator(".sz-fest.ei").count()); await p.context().close();
+  }
+  const ferien = async (land, tag) => { const p = await neu(tag, { vorher: { "gsp.land": land } }); await p.waitForTimeout(400); const r = (await da(p)).kw; if (land === "th") await bild(p, "sommerferien"); await p.context().close(); return r; };
+  const kal = require("../../daten/kalender.json").laender, erster = l => kal[l].ferien.find(x => /sommer/i.test(x[2]) && x[0].startsWith("2027"))[0];
+  const [th, he] = await Promise.all([ferien("th", erster("TH") + "T12:00:00+02:00"), ferien("he", erster("TH") + "T12:00:00+02:00")]);
+  ok("Sommerferien nach Bundesland", / · Sommerferien$/.test(th) && (/ · Sommerferien$/.test(he) === (Math.abs(new Date(erster("TH")) - new Date(erster("HE"))) <= 3 * 864e5)), [th, he, erster("TH"), erster("HE")]);
+
+  }, async () => {
+  /* 6. Widgets, dunkler Modus, Handy, wenig Bewegung */
+  let p, d; p = await neu("2027-01-19T21:00:00+01:00", { vorher: { "gsp.start": { w: [{ id: "schnell", g: "S" }, { id: "idee", g: "M" }], weiter: 1 } } }); await p.waitForTimeout(800); d = await da(p); ok("Widgets: Schnee und Nacht", d.kappen === 4 && await p.evaluate(() => document.body.classList.contains("sz-nacht")), d); await bild(p, "widgets-nacht");
+  await p.click("#stAnpassen"); await p.waitForTimeout(300); await p.click('.st-wi:has([data-w="merk"])'); await p.waitForTimeout(500); ok("neues Widget bekommt Schnee", await p.locator('.stw[data-id="merk"] .sz-kappe').count() === 1, await da(p)); await p.context().close();
+  p = await neu("2027-10-13T18:25:00+02:00", { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, vorher: { "gsp.dunkel": 1 } }); ok("Handy: nichts ragt hinaus", !(await da(p)).quer); await bild(p, "handy-herbst");
+  await p.evaluate(() => { window.mal = 0; const a = Szene.zustand(); window.vor = a; dispatchEvent(new Event("resize")); }); await p.waitForTimeout(300); ok("Adressleiste löst kein Neuzeichnen aus", await p.evaluate(() => Szene.zustand() === window.vor)); await p.context().close();
+  p = await neu("2027-01-19T11:00:00+01:00", { reducedMotion: "reduce" }); ok("wenig Bewegung wird geachtet", await p.evaluate(() => !Szene.bewegt() && document.getAnimations().filter(a => /^sz-/.test(a.animationName)).length === 0)); await p.context().close();
+  p = await neu("2027-07-07T21:35:00+02:00"); ok("Tempo je Neuzeichnen", await p.evaluate(() => { const t = performance.now(); Szene.zeichne(); return performance.now() - t; }) < 400); await bild(p, "sommerabend"); await p.context().close();
+  }].map(f => f()));
+  await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles in Ordnung"); process.exit(schlecht ? 1 : 0);
+})();

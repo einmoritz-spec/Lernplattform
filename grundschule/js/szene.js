@@ -1,0 +1,353 @@
+/* Lebendige Startseite: stille Landschaft am See. Licht nach echtem Sonnenstand, Kleid nach Jahreszeit.
+   Ebenen (alle Leinwand, kein Bild): Himmel · Sterne, Sonne, Mond · Wolken · Land mit Spiegelung · Bewegtes. Feste: szene-feste.js, Glas und Lage: szene.css,
+   Ein- und Ausschalten: szene-start.js */
+window.Szene = (() => {
+"use strict";
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const E = { zeit: true, jahr: true, feste: true, spiel: true, aus: [] };          // Einstellungen
+let uhr = null;                                                                     // gestellte Zeit (Tests), sonst die echte
+const jetzt = () => uhr ? new Date(uhr) : new Date();
+const ruhig = matchMedia("(prefers-reduced-motion:reduce)"), bewegt = () => E.spiel && !ruhig.matches;
+
+/* ---------- Zahlen, Rauschen, Farben ---------- */
+const wuerfel = s => () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+const klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, weich = (a, b, x) => { x = klemm((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+const TAB = (() => { const w = wuerfel(77), t = new Float32Array(65536); for (let i = 0; i < 65536; i++) t[i] = w(); return t; })();
+function rausch(x, y) { const X = Math.floor(x), Y = Math.floor(y), a = x - X, b = y - Y, u = a * a * (3 - 2 * a), v = b * b * (3 - 2 * b), h = (i, j) => TAB[(((i & 255) + 1) * 73 + (j & 255) * 256 + (j & 255) * 31) & 65535];
+  const p = h(X, Y), q = h(X + 1, Y), r = h(X, Y + 1), s = h(X + 1, Y + 1); return p + (q - p) * u + (r - p) * v + (p - q - r + s) * u * v; }
+const fbm = (x, y, n = 5) => { let s = 0, a = .5; for (let i = 0; i < n; i++) { s += a * rausch(x, y); x = x * 2.03 + 17.1; y = y * 2.03 + 9.2; a *= .5; } return s; };
+const grat = (x, y, n = 5) => { let s = 0, a = .5; for (let i = 0; i < n; i++) { s += a * (1 - Math.abs(2 * rausch(x, y) - 1)); x = x * 2.07 + 7.7; y = y * 2.07 + 3.1; a *= .5; } return s; };
+const rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, n >> 8 & 255, n & 255]; };
+const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t), css = (c, a) => { const s = c.map(v => Math.round(klemm(v, 0, 255))).join(","); return a === undefined ? `rgb(${s})` : `rgba(${s},${a})`; };
+const lum = c => { const f = x => { x /= 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }; return .2126 * f(c[0]) + .7152 * f(c[1]) + .0722 * f(c[2]); };
+const leinwand = (b, h) => { const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(b)); c.height = Math.max(1, Math.round(h)); return c; };
+
+/* ---------- Sonne (Mitte Deutschlands, 51° Nord, 10° Ost) ---------- */
+const RAD = Math.PI / 180;
+function sonne(d) {
+  const tag = Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5);
+  const neig = -23.44 * Math.cos(RAD * 360 / 365 * (tag + 10)) * RAD, b = RAD * 360 / 365 * (tag - 81), phi = 51 * RAD;
+  const mittag = 12 - d.getTimezoneOffset() / 60 - 10 / 15 - (9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b)) / 60;
+  const halb = Math.acos((Math.sin(-.83 * RAD) - Math.sin(phi) * Math.sin(neig)) / (Math.cos(phi) * Math.cos(neig))) / RAD / 15;
+  const h = d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600;
+  const hoehe = x => Math.asin(Math.sin(phi) * Math.sin(neig) + Math.cos(phi) * Math.cos(neig) * Math.cos((x - mittag) * 15 * RAD)) / RAD;
+  return { h, mittag, auf: mittag - halb, unter: mittag + halb, hoehe: hoehe(h), max: hoehe(mittag) };
+}
+const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
+
+/* ---------- Licht: Höhe der Sonne → [oben, Mitte, Horizont, Schein um die Sonne, Licht auf dem Land] ---------- */
+const NACHT = ["#060b1e", "#0d1836", "#22365f", "#2c4170", [.13, .18, .33]], TAG = ["#9cc3e6", "#cfe2f1", "#f1f1ec", "#fffaf0", [1, 1, 1]];
+const MORGEN = [[-15, ...NACHT], [-9, "#0f1a40", "#2b3a72", "#7f6f98", "#a98699", [.21, .25, .42]], [-4, "#4d6aa6", "#a6a5cb", "#f3b9a8", "#ffc0a0", [.46, .44, .56]], [.5, "#86aad6", "#dccfd8", "#ffd0a2", "#ffd49a", [.82, .70, .64]], [6, "#97bee4", "#d8e2ea", "#fbe9cf", "#fff0cf", [1, .93, .85]], [14, ...TAG]];
+const ABEND = [[-15, ...NACHT], [-9, "#0d1638", "#2a2f66", "#7d5578", "#a86a70", [.19, .20, .37]], [-4, "#2f3f7c", "#8b6b98", "#f0896a", "#ff9a62", [.40, .34, .44]], [.5, "#6f8fc4", "#dcaeb4", "#ffad70", "#ffb866", [.84, .60, .48]], [6, "#92b8df", "#e9dcd6", "#ffdaa2", "#ffe2a4", [1, .88, .74]], [14, ...TAG]];
+const HAUCH = { fruehling: ["#a4cbe8", "#d6e8ee", "#f3f4e8"], sommer: ["#83b8e8", "#c3def3", "#f3f1e6"], herbst: ["#adc4d8", "#dfe2df", "#f5eadb"], winter: ["#adc3da", "#d5e0eb", "#eef0f3"] };
+function licht(d, jahr) {
+  const s = sonne(d), reihe = s.h < s.mittag ? MORGEN : ABEND, f = Math.min(1, s.max * .8 / 14), H = s.hoehe > 0 ? s.hoehe / f : s.hoehe;   // im Winter steigt die Sonne nur 15°
+  let i = 0; while (i < reihe.length - 2 && H > reihe[i + 1][0]) i++;
+  const a = reihe[i], b = reihe[i + 1], t = klemm((H - a[0]) / (b[0] - a[0]));
+  let farben = [1, 2, 3].map(k => mix(rgb(a[k]), rgb(b[k]), t)); const schein = mix(rgb(a[4]), rgb(b[4]), t), l = mix(a[5], b[5], t), tag = klemm((H - 1) / 11);
+  if (jahr) farben = farben.map((c, k) => mix(c, rgb(HAUCH[jahr][k]), tag * .9));
+  return { ...s, farben, schein, licht: l, tag, nacht: klemm((-H - 3) / 8), tief: Math.exp(-((H - 0) ** 2) / 40), H };
+}
+
+/* ---------- Aufbau ---------- */
+let aktiv = false, breit = 0, hoch = 0, dpr = 1, dunkel = false, st = null, el, hi, ge, wo, la, le, cx, teilchen = [];
+const zustand = () => st;
+function baue() {
+  if (el) return;
+  el = document.createElement("div"); el.id = "szHimmel"; el.setAttribute("aria-hidden", "true");
+  el.innerHTML = `<canvas class="sz-hi"></canvas><canvas class="sz-ge"></canvas><canvas class="sz-wo"></canvas><canvas class="sz-la"></canvas><div class="sz-korn"></div><canvas class="sz-le"></canvas>`;
+  [hi, ge, wo, la, le] = $$("canvas", el); cx = le.getContext("2d");
+}
+const masse = (c, b, h) => { b = Math.round(b); h = Math.round(h); if (c.width !== b || c.height !== h) { c.width = b; c.height = h; return true; } };
+
+/* Am Handy zählt die Höhe ohne Adressleiste, sonst würde beim Scrollen ständig neu gezeichnet */
+const fern = matchMedia("(pointer:coarse)");
+const masseSeite = () => { el.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(el.offsetHeight) || innerHeight]; };
+function zeichne() {
+  if (!aktiv) return; baue(); if (!el.isConnected) document.body.prepend(el);
+  const d = jetzt(), jahr = E.jahr ? JAHR[d.getMonth()] : null, feste = window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : [];
+  [breit, hoch] = masseSeite(); dpr = Math.min(2, devicePixelRatio || 1);
+  dunkel = document.documentElement.classList.contains("gs-dunkel");
+  const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
+  const h = licht(m, jahr), handy = breit < 600;
+  if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
+  const s = (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), meer = jahr && feste.includes("ferien");
+  st = { d, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wl: Math.round(hoch * (meer ? .8 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  if (!jahr) st.wl = hoch * 1.02;
+  el.classList.toggle("schlicht", st.schlicht); document.body.classList.toggle("sz-ruhe", !bewegt());
+  bahn(); if (!st.schlicht) { himmel(); gestirne(); wolken(); } land(); ton();
+  window.SzFeste?.zeichne(st); if (masse(le, breit * dpr, hoch * dpr)) 0; cx.setTransform(dpr, 0, 0, dpr, 0, 0); kappenBauen(); start();
+}
+/* Bahn: Die Sonne geht links auf und rechts unter, der Mond folgt ihr nachts */
+function bahn() {
+  const h = st.h, tags = h.h > h.auf - .6 && h.h < h.unter + .6; let u;
+  if (h.h > h.auf - .6 && h.h < h.unter + .6) u = (h.h - h.auf) / (h.unter - h.auf); else { const n = h.h > 12 ? h.h - h.unter : h.h + 24 - h.unter; u = n / (24 - (h.unter - h.auf)); }
+  const q = Math.min(1.25, Math.abs(2 * u - 1)), oben = hoch * (st.handy ? .1 : .12), unten = st.wl - (st.meer ? 6 : 62 * st.s);
+  st.g = { sonne: tags, x: breit * (.03 + .94 * u), y: unten - (unten - oben) * (1 - q ** 3.2), q };
+}
+
+/* ---------- Himmel ---------- */
+let puffer, HB = 0, HH = 0;
+function himmel() {
+  HB = st.handy ? 120 : 288; HH = Math.round(HB * hoch / breit); if (masse(hi, HB, HH) || !puffer) puffer = hi.getContext("2d").createImageData(HB, HH);
+  const { farben: [a, b, c], schein: G, tag, tief, nacht } = st.h, D = puffer.data, w = st.wl / hoch * HH, sx = st.g.x / breit * HB, sy = Math.min(st.g.y / hoch * HH, w * 1.02), on = st.zeit && st.g.sonne, sk = 1 / HH;
+  const nah = on ? .5 + .4 * tief : 0, weit = on ? .10 * tag + .62 * tief : 0, ms = st.zeit ? nacht ** 2 * (st.dunkel ? .5 : 1) * (1 - .55 * hell(st.d)) : 0, mo = st.zeit && !st.g.sonne ? .16 * hell(st.d) * nacht : 0; let p = 0;
+  for (let y = 0; y < HH; y++) {
+    const v = klemm(y / w), t = v < .55 ? v / .55 : (v - .55) / .45, e = t * t * (3 - 2 * t) * .5 + t * .5, A = v < .55 ? a : b, B = v < .55 ? b : c, r0 = A[0] + (B[0] - A[0]) * e, g0 = A[1] + (B[1] - A[1]) * e, b0 = A[2] + (B[2] - A[2]) * e, dy = (y - sy) * sk * (1 + .9 * tief);
+    for (let x = 0; x < HB; x++) {
+      const dx = (x - sx) * sk, r = Math.sqrt(dx * dx * (1 - .45 * tief) + dy * dy), m = Math.min(1, nah * Math.exp(-r * 7.5) + weit * Math.exp(-r * 2.3)), k = mo * Math.exp(-r * 5.5), n = (TAB[(p * 7 + y * 13) & 65535] - .5) * 1.4;
+      D[p] = r0 + (G[0] - r0) * m + 130 * k + n; D[p + 1] = g0 + (G[1] - g0) * m + 155 * k + n; D[p + 2] = b0 + (G[2] - b0) * m + 215 * k + n; D[p + 3] = 255; p += 4;
+    }
+  }
+  if (ms > .02) { p = 0; for (let y = 0; y < HH; y++) for (let x = 0; x < HB; x++, p += 4) { const a = x / HH, b = y / HH, q = (b - .62 + a * .42) / .19, f = Math.exp(-q * q) * (1 - weich(.45, .85, b)); if (f < .03) continue; const m = (f - .03) * ms * (.25 + 1.5 * weich(.34, .72, fbm(a * 5 + 3, b * 7, 4))) * (1 - .6 * Math.exp(-(((q + .1) * 4) ** 2)) * weich(.4, .6, fbm(a * 8, b * 8 + 5, 3))); D[p] += 34 * m; D[p + 1] += 36 * m; D[p + 2] += 52 * m; } }
+  hi.getContext("2d").putImageData(puffer, 0, 0);
+}
+const himmelBei = (x, y) => { const i = (klemm(Math.round(y / hoch * HH), 0, HH - 1) * HB + klemm(Math.round(x / breit * HB), 0, HB - 1)) * 4; return [puffer.data[i], puffer.data[i + 1], puffer.data[i + 2]]; };
+
+/* ---------- Mond: echte Phase, Meere aus Rauschen ---------- */
+const mondAlter = d => (((d - Date.UTC(2000, 0, 6, 18, 14)) / 864e5) % 29.530588 + 29.530588) % 29.530588 / 29.530588, hell = d => (1 - Math.cos(mondAlter(d) * 2 * Math.PI)) / 2;
+function mond(d, voll, warm) {
+  const n = 128, c = leinwand(n, n), x = c.getContext("2d"), I = x.createImageData(n, n), w = (voll ? .5 : mondAlter(d)) * 2 * Math.PI, lx = Math.sin(w), lz = -Math.cos(w); let p = 0;
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++, p += 4) { const u = (i - 63.5) / 61, v = (j - 63.5) / 61, r2 = u * u + v * v; if (r2 > 1.04) continue; const z = Math.sqrt(Math.max(0, 1 - r2)), l = weich(-.04, .22, u * lx + z * lz), m = .84 + .20 * weich(.36, .6, fbm(u * 2.1 + 5, v * 2.1 + 3, 5)) + .06 * (fbm(u * 9, v * 9) - .5), k = l * m + .055;
+    I.data[p] = 255 * k; I.data[p + 1] = (warm ? 214 : 248) * k; I.data[p + 2] = (warm ? 158 : 232) * k; I.data[p + 3] = 255 * klemm((1 - Math.sqrt(r2)) * 40) * klemm(l * 1.6 + .015); }
+  x.putImageData(I, 0, 0); return c;
+}
+/* Großer Wagen, Lage der Sterne nach ihren Himmelskoordinaten */
+const WAGEN = [[-11.7, 6.7], [-8.4, 1.1], [-4.2, 0], [1.2, -1], [4.2, 2.3], [11.5, -.4], [11.2, -5.75]];
+let wagenAn = 0;
+function gestirne() {
+  masse(ge, breit * dpr, hoch * dpr); const c = ge.getContext("2d"), { h, g, d, handy } = st; c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, breit, hoch); st.wagen = null; st.funkel = []; if (!st.zeit) return;
+  const sicht = h.nacht ** 1.4;
+  if (sicht > .01) {
+    const w = wuerfel(41), n = handy ? 170 : 520, wl = st.wl;
+    for (let i = 0; i < n; i++) { const x = w() * breit, y = w() ** 1.15 * wl * .9, m = w() ** 7, r = .35 + m * 1.05, k = (.22 + .78 * w() * (.4 + m)) * sicht * (1 - weich(.5, 1, y / wl) * .8), f = w(); c.globalAlpha = klemm(k); c.fillStyle = f > .8 ? "#ffe9d2" : f < .3 ? "#cfdcff" : "#fff"; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); if (m > .55) { const G = c.createRadialGradient(x, y, 0, x, y, r * 6); G.addColorStop(0, "rgba(200,215,255,.35)"); G.addColorStop(1, "rgba(200,215,255,0)"); c.fillStyle = G; c.fillRect(x - 12, y - 12, 24, 24); if (st.funkel.length < 14) st.funkel.push([x, y, r, w() * 6]); } }
+    const e = handy ? 4.4 : 8.6, wx = handy ? breit * .25 : breit * .14, wy = handy ? 96 : hoch * .25, P = WAGEN.map(([x, y]) => [wx + x * e, wy + y * e]); st.wagen = { x: wx, y: wy, r: 13 * e };
+    if (wagenAn) { c.globalAlpha = .55 * sicht; c.strokeStyle = "#bcd0ff"; c.lineWidth = .8; c.beginPath(); P.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.lineTo(...P[3]); c.stroke(); }
+    c.fillStyle = "#fff"; for (const [x, y] of P) { c.globalAlpha = .95 * sicht; c.beginPath(); c.arc(x, y, handy ? 1 : 1.35, 0, 7); c.fill(); }
+    c.globalAlpha = 1;
+  }
+  if (g.sonne && !st.dunkel) { const t = h.tief, r = (handy ? 11 : 15) + (handy ? 8 : 13) * t, warm = mix([255, 255, 252], [255, 226, 176], t), G = c.createRadialGradient(g.x, g.y, 0, g.x, g.y, r * 7); G.addColorStop(0, css(warm, 1)); G.addColorStop(.12, css(warm, 1)); G.addColorStop(.155, css(warm, .55)); G.addColorStop(.4, css(warm, .16)); G.addColorStop(1, css(warm, 0)); c.fillStyle = G; c.fillRect(g.x - r * 7, g.y - r * 7, r * 14, r * 14); }
+  else if (!g.sonne) { const spuk = st.feste.includes("halloween"), r = spuk ? (handy ? 24 : 58) : handy ? 17 : 24, x = spuk ? breit * (handy ? .915 : .86) : g.x, y = spuk ? hoch * (handy ? .475 : .3) : g.y; c.globalAlpha = klemm(.5 + h.nacht); c.drawImage(mond(d, spuk, spuk), x - r, y - r, r * 2, r * 2); c.globalAlpha = 1;
+    if (spuk) { const G = c.createRadialGradient(x, y, r * .9, x, y, r * 5); G.addColorStop(0, "rgba(255,190,120,.20)"); G.addColorStop(1, "rgba(255,190,120,0)"); c.fillStyle = G; c.fillRect(x - r * 5, y - r * 5, r * 10, r * 10); } st.mondOrt = { x, y, r }; }
+}
+
+/* ---------- Wolken: feine Schleier, vom Licht der Sonne gefärbt ---------- */
+let feld, feldKey = "";
+function wolken() {
+  const B = st.handy ? 200 : 460, H = Math.round(B * .5), key = B + "|" + st.jahr; masse(wo, B, H); const c = wo.getContext("2d"), I = c.createImageData(B, H), menge = { winter: .50, herbst: .47, fruehling: .53, sommer: .57 }[st.jahr] ?? .54;
+  if (key !== feldKey) { feldKey = key; feld = new Float32Array(B * H); for (let y = 0; y < H; y++) for (let x = 0; x < B; x++) { const v = y / H, p = 1 / (1.22 - v), u = (x / B - .5) * 3.1 * p + 9, w = p * 3.4, q = fbm(u * .8 + 4, w * 1.1, 3), k = fbm(u * 1.25 + q * 1.5, w * 2.5 + q * 1.1, 6); feld[y * B + x] = weich(menge, menge + .25, k) * weich(0, .16, v) * (1 - weich(.86, 1, v)); } }
+  const { farben: F, schein: G, tief, nacht, tag } = st.h, sx = st.g.x / breit, dn = st.dunkel ? .28 : 1; let p = 0;
+  for (let y = 0; y < H; y++) { const v = y / H, grund = mix(mix(F[0], F[1], klemm(v * 1.8)), F[2], klemm(v * 1.8 - .8)); for (let x = 0; x < B; x++, p += 4) { const f = feld[p >> 2]; if (!f) continue; const nah = Math.exp(-Math.abs(x / B - sx) * 2.2) * (st.g.sonne ? 1 : .25), w = klemm(.5 + .45 * nah * tief + .4 * tag), k = 1 - .07 * f * nacht;
+    for (let i = 0; i < 3; i++) { const l = (255 * tag + (G[i] + (255 - G[i]) * .34 * (1 - nacht)) * (1 - tag)) * (1 - nacht * .72); I.data[p + i] = (grund[i] + (l - grund[i]) * w * dn) * k; } I.data[p + 3] = 255 * f * (.78 - .38 * nacht) * (st.dunkel ? .55 : 1); } }
+  c.putImageData(I, 0, 0);
+}
+
+/* ---------- Land ---------- */
+const KLEID = {
+  fruehling: { fels: "#93a193", schnee: .42, wald: "#7c9a72", nadel: ["#4c6e54", "#5a7b5c", "#42634d"], laub: ["#a4bf78", "#b8cd8c", "#8fb06c", "#e6d3cf"], boden: "#8fae67", halm: "#7f9c55" },
+  sommer: { fels: "#87988f", schnee: 0, wald: "#5f8765", nadel: ["#38594a", "#456853", "#2f4f43"], laub: ["#5f8d53", "#73a061", "#4d7b4b"], boden: "#7a9c58", halm: "#8d9a55" },
+  herbst: { fels: "#94948d", schnee: .30, wald: "#a68c62", nadel: ["#3f5a4a", "#4b6652"], laub: ["#c98f42", "#b8683a", "#d9b05c", "#a3533a", "#c07a38"], boden: "#a59458", halm: "#b8974f" },
+  winter: { fels: "#8494a8", schnee: .95, wald: "#a9b9ca", nadel: ["#4f6670", "#5b727c", "#465c67"], laub: null, boden: "#eef3f9", halm: "#b9b3a5" },
+};
+/* Eine Fichte: Etagen mit unregelmäßigen Ästen */
+function fichte(c, x, y, h, f, w, schnee) {
+  const n = Math.round(klemm(h / 5, 6, 30)), b = h * (.17 + w() * .05), links = [], rechts = [];
+  for (let i = 0; i <= n; i++) { const t = i / n, q = b * (t ** .82) * (.8 + w() * .4), yy = y - h + h * .97 * t; links.push([x - q * (.86 + w() * .28), yy + h * .022], [x - q * .5, yy - h * .004]); rechts.push([x + q * (.86 + w() * .28), yy + h * .022], [x + q * .5, yy - h * .004]); }
+  const pfad = (L, R) => { c.beginPath(); c.moveTo(x, y - h * 1.03); L.forEach(p => c.lineTo(...p)); c.lineTo(x, y); for (let i = R.length - 1; i >= 0; i--) c.lineTo(...R[i]); c.closePath(); };
+  c.fillStyle = css(mix(f, [30, 24, 20], .5)); c.fillRect(x - h * .012, y - h * .06, h * .024, h * .08);
+  c.fillStyle = css(f); pfad(links, rechts); c.fill();
+  c.beginPath(); c.moveTo(x, y - h * 1.03); rechts.forEach(p => c.lineTo(...p)); c.lineTo(x, y); c.closePath(); c.fillStyle = "rgba(10,22,30,.2)"; c.fill();
+  if (h > 46) { c.strokeStyle = "rgba(10,22,30,.16)"; c.lineWidth = Math.max(.6, h * .006); c.beginPath(); for (let i = 3; i < links.length; i += 2) { const [a, q] = links[i], m = (x + a) / 2; c.moveTo(m, q + h * .006); c.lineTo(a - (x - a) * .1, q + h * .02); const [e, k] = rechts[i]; c.moveTo((x + e) / 2, k + h * .006); c.lineTo(e + (e - x) * .1, k + h * .02); } c.stroke(); }
+  if (schnee) { c.strokeStyle = "rgba(247,250,254,.92)"; c.lineCap = "round"; for (let i = 0; i < n; i++) { const t = i / n; for (const [L, r] of [[links, .8], [rechts, .62]]) { if (w() > r) continue; const [a, q] = L[i * 2], dx = a - x; c.lineWidth = Math.max(.7, h * (.008 + .010 * w())); c.beginPath(); c.moveTo(x + dx * (.15 + w() * .3), q - h * .022); c.quadraticCurveTo(x + dx * .7, q - h * .014, a - dx * .06, q - h * .002); c.stroke(); } } }
+}
+/* Ein Laubbaum: viele kleine Tupfer, oben links heller */
+function laubbaum(c, x, y, h, f, w) {
+  c.strokeStyle = css(mix(f, [58, 46, 40], .78)); c.lineCap = "round"; c.lineWidth = Math.max(.8, h * .03); c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + h * .02, y - h * .3, x - h * .01, y - h * .6); c.stroke();
+  const n = Math.round(klemm(h * 2.2, 22, 420)), rx = h * (.27 + w() * .08), ry = h * .39, my = y - h * .6;
+  for (let i = 0; i < n; i++) { const a = w() * 6.28, q = Math.sqrt(w()), u = Math.cos(a) * q, v = Math.sin(a) * q, k = -u * .35 - v * .6 + (w() - .5) * .5, r = h * (n > 200 ? .022 + w() * .03 : .05 + w() * .05); c.fillStyle = css(k > 0 ? mix(f, [255, 250, 225], k * .3) : mix(f, [28, 36, 40], -k * .42)); c.globalAlpha = .9; c.beginPath(); c.ellipse(x + u * rx * (1 + .12 * Math.sin(a * 5 + x)), my + v * ry, r * 1.25, r, 0, 0, 7); c.fill(); }
+  c.globalAlpha = 1;
+}
+/* Fernes Gebirge: Höhenfeld, seitlich beleuchtet, Schnee nach Höhe und Steilheit */
+function gebirge(B, H, hoeheF, k, schnee, fels, welle) {
+  const c = leinwand(B, H), x = c.getContext("2d"), I = x.createImageData(B, H), F = rgb(fels), kante = new Float32Array(B); for (let i = 0; i < B; i++) kante[i] = H - hoeheF(i / k) * k;
+  const T = (i, j) => { const u = i / k, v = j / k; return grat(u / 78 / welle + v / 150, v / 120 / welle + 3, 5) + .35 * fbm(u / 16, v / 22, 3); }; let vor = new Float32Array(B + 1);
+  for (let j = 0; j < H; j++) { for (let i = 0; i <= B; i++) vor[i] = j >= (kante[Math.min(i, B - 1)] | 0) ? T(i, j) : 0; for (let i = 0; i < B; i++) { const d = j - kante[i]; if (d < -1) continue; const s = klemm((vor[i + 1] - vor[i]) * k * 9 * welle, -1, 1), t = d / k, l = .5 + .5 * s, sn = schnee * weich(.35, .62, l + (schnee > .9 ? .22 : .12) - t / (260 * schnee + 1) * .8), p = (j * B + i) * 4; const f = mix(mix(F, [40, 55, 78], .30 * (1 - l)), [255, 250, 240], .16 * l), g = mix(f, mix([176, 194, 220], [252, 253, 255], l), sn); I.data[p] = g[0]; I.data[p + 1] = g[1]; I.data[p + 2] = g[2]; I.data[p + 3] = 255 * klemm(d + 1); } }
+  x.putImageData(I, 0, 0); return c;
+}
+const HUEGEL = [
+  (x, S, B) => S * (128 + 118 * grat(x / S / 330 + 3.3, 1.7, 5) ** 1.5 - 28 * Math.exp(-(((x / B - .47) / .2) ** 2))),
+  (x, S, B) => S * (52 + 74 * fbm(x / S / 300 + 8.2, 4.4, 4) + 26 * Math.cos((x / B - .5) * 5.4 + 3.14)),
+  (x, S, B) => S * (24 + 44 * fbm(x / S / 220 + 1.4, 9.1, 3) + 22 * Math.abs(x / B - .5)),
+  (x, S) => S * (4 + 7 * rausch(x / S / 160 + 5, 2.2)),
+];
+let ebenen, landKey = "";
+/* Tageslichtfassung aller Ebenen, einmal je Größe und Jahreszeit */
+function landBauen() {
+  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; landKey = key; ebenen = [];
+  const K = KLEID[jahr], wi = jahr === "winter", nadel = K.nadel.map(rgb), laub = K.laub?.map(rgb), H = Math.ceil(290 * S), neu = (hh, q = dpr) => { const c = leinwand(breit * q, hh * q), x = c.getContext("2d"); x.setTransform(q, 0, 0, q, 0, 0); return [c, x]; };
+  if (!meer) {
+    ebenen.push({ c: gebirge(Math.round(breit * .8), Math.round(H * .8), x => HUEGEL[0](x, S, breit), .8, K.schnee, K.fels, S), h: H, dunst: [.40, .90], tiefe: .1 });
+    { const hh = Math.ceil(170 * S), c = gebirge(breit, hh, x => HUEGEL[1](x, S, breit), 1, wi ? .55 : 0, K.wald, S * .5); ebenen.push({ c, h: hh, dunst: [.36, .82], tiefe: .25 }); }
+    for (const [nr, groesse, dichte, dunst, tiefe] of [[2, 15, 4.2, [.2, .62], .5], [3, 27, 9, [.07, .16], .8]]) {
+      const hh = Math.ceil((nr === 2 ? 122 : 74) * S), [c, x] = neu(hh), w = wuerfel(50 + nr), f = u => hh - HUEGEL[nr](u, S, breit);
+      x.beginPath(); x.moveTo(0, hh); for (let i = 0; i <= breit + 6; i += 6) x.lineTo(i, f(i) + 1); x.lineTo(breit, hh); x.closePath(); x.fillStyle = css(nr === 2 ? mix(nadel[0], rgb(K.boden), wi ? .55 : .3) : rgb(K.boden)); x.fill();
+      const baeume = []; for (let i = -20; i < breit + 20; i += dichte * S * (.6 + w() * .9)) { const wald = fbm(i / S / (nr === 2 ? 60 : 130) + nr * 7, 3.3, 3); if (nr === 3 && (wald < .43 || Math.abs(i / breit - st.haus()) * breit < 34 * S)) continue; const reihen = nr === 2 ? 4 : 1; for (let r = 0; r < reihen; r++) baeume.push([i + w() * 9, f(i) + (nr === 2 ? r * 11 * S * (.6 + w()) + 3 : 2 + w() * 2), groesse * S * (.62 + w() * .75) * (nr === 3 ? .7 + wald * .8 : 1), w()]); }
+      baeume.sort((a, b) => a[1] - b[1]); for (const [a, b, g, q] of baeume) laub && q < (jahr === "herbst" ? .58 : .42) ? laubbaum(x, a, b, g * .82, laub[Math.floor(q * 97) % laub.length], w) : fichte(x, a, b, g, nadel[Math.floor(q * 97) % nadel.length], w, wi);
+      if (nr === 3) haus(x, st.haus() * breit, f(st.haus() * breit) + 2, S * 1.05, wi);
+      ebenen.push({ c, h: hh, dunst, tiefe, nr });
+    }
+  } else { const hh = 26 * S, [c, x] = neu(hh); for (const [a, b, h] of [[.0, .2, 15], [.12, .34, 8]]) { x.beginPath(); x.moveTo(breit * a - 5, hh); for (let i = 0; i <= 60; i++) { const u = i / 60; x.lineTo(breit * (a + (b - a) * u) - 5, hh - S * h * Math.sin(Math.PI * Math.min(1, u * .9 + .1)) ** .7 * (.6 + .6 * fbm(u * 6, h))); } x.lineTo(breit * b, hh); x.fillStyle = "#7c8f8a"; x.fill(); } ebenen.push({ c, h: hh, dunst: [.55, .7], tiefe: .1 }); }
+  /* Ufer vorn: rahmt links und rechts, die Mitte bleibt frei */
+  const vh = Math.ceil(hoch - wl + 235 * S), [c, x] = neu(vh), w = wuerfel(91), y0 = hoch - wl, ufer = u => { const q = Math.abs(u / breit - .5) * 2; return vh - y0 * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70, 4) - .3) * weich(.45, .7, q) + S * 5; };
+  st.ufer = u => ufer(u) + hoch - vh; ufer.h = vh;
+  if (!meer) { const tr = []; for (const [von, bis, n] of handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
+    for (const [a, g, q] of tr.sort((a, b) => b[1] - a[1])) laub && q < (jahr === "herbst" ? .42 : .3) && g < 150 * S ? laubbaum(x, a, ufer(a) + 5, g * .86, laub[Math.floor(q * 91) % laub.length], w) : fichte(x, a, ufer(a) + 6, g, mix(nadel[Math.floor(q * 91) % nadel.length], [24, 40, 40], .18), w, wi); }
+  x.beginPath(); x.moveTo(-5, vh); for (let i = -5; i <= breit + 6; i += 5) x.lineTo(i, ufer(i)); x.lineTo(breit + 5, vh); x.closePath(); const G = x.createLinearGradient(0, vh - y0, 0, vh), bo = meer ? rgb("#e6d6b4") : rgb(K.boden); G.addColorStop(0, css(bo)); G.addColorStop(1, css(mix(bo, wi ? [196, 210, 228] : [40, 60, 50], wi ? .5 : .45))); x.fillStyle = G; x.fill();
+  x.lineCap = "round"; for (let i = 0; i < breit / (wi ? 9 : 2.6); i++) { const a = w() * breit, q = Math.abs(a / breit - .5) * 2; if (q < (handy ? .5 : .6) || w() > (q - .45) * 1.5) continue; const y = ufer(a) + 3 + w() * (hoch - st.ufer(a)) * .8, l = S * (7 + w() * 15) * (meer ? 1.7 : 1), k = (w() - .45) * l * .7; x.strokeStyle = css(mix(rgb(meer ? "#9aa56c" : K.halm), w() > .5 ? [250, 240, 205] : [40, 55, 45], w() * .4), .85); x.lineWidth = .7 + w() * .7; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + k * .2, y - l * .6, a + k, y - l); x.stroke(); }
+  ebenen.push({ c, h: vh, dunst: [0, 0], tiefe: 1, vorn: true });
+}
+function haus(c, x, y, s, wi) { c.save(); c.translate(x, y); c.scale(s, s); const p = (f, ...q) => { c.fillStyle = f; c.beginPath(); q.forEach(([a, b], i) => i ? c.lineTo(a, b) : c.moveTo(a, b)); c.fill(); };
+  p("#d9d2c5", [-17, 2], [-17, -10], [17, -10], [17, 2]); p("#c3bbae", [6, 2], [6, -10], [17, -10], [17, 2]); p(wi ? "#eef3f9" : "#6f5d57", [-20, -9], [-14, -20], [14, -20], [20, -9]); p("#d9d2c5", [-4, -14], [-4, -27], [4, -27], [4, -14]); p(wi ? "#f4f7fb" : "#5d4d49", [-5.5, -26], [0, -37], [5.5, -26]); c.fillStyle = "#59636d"; for (const f of FENSTER) c.fillRect(...f); c.restore(); }
+const FENSTER = [[-14, -7, 3.2, 4.6], [-8.600, -7, 3.2, 4.6], [-1.600, -7, 3.2, 9], [5, -7, 3.2, 4.6], [10.800, -7, 3.2, 4.6], [-1.400, -23, 2.8, 3.6]];
+let tmp, spiegel;
+function land() {
+  masse(la, breit * dpr, hoch * dpr); const c = la.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, breit, hoch); if (!st.jahr) return;
+  st.haus = () => st.handy ? .63 : .69; st.huegel = (nr, x) => st.wl - HUEGEL[nr](x, st.s, breit); landBauen(); if (!st.ufer) st.ufer = uferMerk; else uferMerk = st.ufer;
+  const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (st.g.sonne ? 1 : .4), male = e => {
+    tmp ||= leinwand(1, 1); masse(tmp, e.c.width, e.c.height); const x = tmp.getContext("2d"), B = tmp.width, H = tmp.height, k = 1 - (wi ? .16 : .42) * gegen * e.tiefe; x.globalCompositeOperation = "copy"; x.drawImage(e.c, 0, 0);
+    x.globalCompositeOperation = "multiply"; x.fillStyle = css(L.map(v => 255 * v * k)); x.fillRect(0, 0, B, H); x.globalCompositeOperation = "destination-in"; x.drawImage(e.c, 0, 0); x.globalCompositeOperation = "source-atop";
+    if (e.dunst[1]) { const G = x.createLinearGradient(0, H * .1, 0, H); G.addColorStop(0, css(hor, e.dunst[0])); G.addColorStop(1, css(hor, e.dunst[1])); x.fillStyle = G; x.fillRect(0, 0, B, H); }
+    if (st.zeit && st.g.sonne && h.tief > .03) { const q = B / breit, R = breit * .42 * q, G = x.createRadialGradient(g.x * q, H * .5, 0, g.x * q, H * .5, R), a = .55 * h.tief * (1 - e.tiefe * .72) * (st.dunkel ? .3 : 1); G.addColorStop(0, css(h.schein, a)); G.addColorStop(1, css(h.schein, 0)); x.fillStyle = G; x.fillRect(0, 0, B, H); }
+    x.globalCompositeOperation = "source-over"; c.drawImage(tmp, 0, (e.vorn ? hoch : wl + 1) - e.h, breit, e.h); };
+  for (const e of ebenen) { if (e.vorn) continue; male(e); if (e.nr === 3) fenster(c); }
+  if (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12)) { const G = c.createLinearGradient(0, wl - 70 * st.s, 0, wl + 4); G.addColorStop(0, css(hor, 0)); G.addColorStop(.75, css(hor, st.feste.includes("halloween") ? .75 : .45)); G.addColorStop(1, css(hor, .3)); c.fillStyle = G; c.fillRect(0, wl - 70 * st.s, breit, 74 * st.s); }
+  window.SzFeste?.land?.(c, st);
+  /* See: spiegelt, was darüber liegt, nach vorn dunkler und welliger */
+  const D = hoch - wl, q = 1; spiegel ||= leinwand(1, 1); masse(spiegel, breit * q, wl * q); const x = spiegel.getContext("2d"); x.clearRect(0, 0, breit, wl); x.drawImage(hi, 0, 0, HB, HH * wl / hoch, 0, 0, breit, wl); x.drawImage(ge, 0, 0, ge.width, wl * dpr, 0, 0, breit, wl); x.globalAlpha = .8; x.drawImage(wo, 0, 0, wo.width, wo.height, 0, 0, breit, hoch * .8); x.globalAlpha = 1; x.drawImage(la, 0, 0, la.width, wl * dpr, 0, 0, breit, wl);
+  for (let y = 0; y < D;) { const t = y / D, sh = 1 + t * 1.6, a = (.4 + t * 5) * st.s, o = Math.sin(y * 1.9 / (1 + t * 2.4)) * a + Math.sin(y * .73 + 2) * a * .6, qy = Math.max(0, wl - 2 - y * (st.meer ? 3.4 : 1.55) - Math.sin(y * 1.3) * t * 5); c.drawImage(spiegel, 0, qy, breit, sh + .6, o - 6, wl + y, breit + 12, sh + .6); y += sh; }
+  const tief = mix([24, 52, 74], [8, 14, 30], st.dunkelheit).map((v, i) => v * (.35 + .65 * L[i])), G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(tief, .06)); G.addColorStop(1, css(tief, st.jahr === "winter" ? .30 : .38)); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
+  const U = c.createLinearGradient(0, wl - 1, 0, wl + 3 * st.s); U.addColorStop(0, css(mix(h.schein, [255, 255, 255], .3), 0)); U.addColorStop(.5, css(mix(hor, [255, 255, 255], .35 * (1 - h.nacht)), .55)); U.addColorStop(1, css(hor, 0)); c.fillStyle = U; c.fillRect(0, wl - 1, breit, 4 * st.s);
+  male(ebenen[ebenen.length - 1]); window.SzFeste?.vorn?.(c, st);
+}
+let uferMerk;
+function fenster(c) { const an = !st.zeit ? 0 : klemm((2 - st.h.H) / 4); if (an < .03) return; const x = st.haus() * breit, y = st.wl + 1 - HUEGEL[3](x, st.s, breit) + 2, s = st.s * 1.05; c.save(); c.translate(x, y); c.scale(s, s); c.globalAlpha = an; c.fillStyle = "#ffd894"; FENSTER.forEach((f, i) => i !== 3 && c.fillRect(...f)); c.globalCompositeOperation = "lighter"; const G = c.createRadialGradient(0, -5, 0, 0, -5, 46); G.addColorStop(0, "rgba(255,180,90,.30)"); G.addColorStop(1, "rgba(255,180,90,0)"); c.fillStyle = G; c.fillRect(-46, -51, 92, 60); c.restore(); }
+
+/* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
+const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell"];
+function ton() {
+  if (st.schlicht) { document.body.classList.remove(...KLASSEN); const m = $('meta[name="theme-color"]'); if (m) m.content = dunkel ? "#1b1d20" : "#faf8f4"; return; }
+  const b = document.body, H = document.documentElement.classList, feld = (y0, y1, a, e) => { let mi = 1, ma = 0; for (let i = 0; i <= 3; i++) for (let k = 0; k <= 8; k++) { const l = lum(himmelBei((a + (e - a) * k / 8) * breit, y0 + (y1 - y0) * i / 3)); mi = Math.min(mi, l); ma = Math.max(ma, l); } return 1.05 / (ma + .05) > (mi + .05) / .058; }, lage = (q, a, e) => { const k = $(q)?.getBoundingClientRect(); return k && k.height && k.bottom > 0 && k.top < hoch ? [k.top, k.bottom] : [hoch * a, hoch * e]; };
+  const dkl = (r, a = .32, e = .68) => feld(r[0], r[1], a, e), mitte = dkl(lage(".st-ohne h1", .25, .3)), glas = dkl(lage(".st-such", .33, .4)), namen = dkl(lage(".st-app b", .6, .63), .1, .9), oben = dkl([10, 46], .02, st.handy ? .98 : .14);
+  b.classList.add("hg", "hg-frost", "sz"); b.classList.toggle("hg-ton-hell", !mitte); b.classList.toggle("hg-ton-dunkel", mitte); b.classList.toggle("hg-oben-hell", !oben); b.classList.toggle("hg-glas-hell", !glas); b.classList.toggle("hg-glas-dunkel", glas); b.classList.toggle("sz-nacht", glas); b.classList.toggle("sz-namen-hell", namen);
+  const meta = $('meta[name="theme-color"]'); if (meta) meta.content = css(st.h.farben[0]);
+}
+
+/* ---------- Teilchen: Schnee, Laub, Blüten, Glühwürmchen ---------- */
+const FARBEN = { herbst: ["#c8812f", "#b4532c", "#d8a54a", "#8f4a2c", "#bd6a2e"], fruehling: ["#f6dbe1", "#f3c9d4", "#fbeef0"], konfetti: ["#d9a441", "#e9d3a0", "#c65f5a", "#5f86a8", "#f2efe8", "#7ea08a"] };
+const flocke = (() => { let c; return () => { if (c) return c; c = leinwand(64, 64); const x = c.getContext("2d"), g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(.42, "rgba(255,255,255,.9)"); g.addColorStop(.7, "rgba(255,255,255,.3)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return c; }; })();
+/* ein Buchenblatt, ein Blütenblatt, ein Schnipsel um 0,0 */
+function form(c, t) {
+  if (t.art === "laub") { c.fillStyle = t.f; c.beginPath(); c.moveTo(0, -8.5); c.bezierCurveTo(3, -6.500, 5.400, -3, 4.800, .5); c.bezierCurveTo(4.300, 3.500, 2, 6, 0, 7.500); c.bezierCurveTo(-2, 6, -4.300, 3.500, -4.800, .5); c.bezierCurveTo(-5.400, -3, -3, -6.500, 0, -8.500); c.fill(); c.fillStyle = "rgba(40,18,8,.16)"; c.beginPath(); c.moveTo(0, -8.500); c.bezierCurveTo(3, -6.500, 5.400, -3, 4.800, .5); c.bezierCurveTo(4.300, 3.500, 2, 6, 0, 7.500); c.fill(); c.strokeStyle = "rgba(60,28,12,.42)"; c.lineWidth = .55; c.beginPath(); c.moveTo(0, -7.500); c.lineTo(.6, 11.500); for (let i = -4; i < 5; i += 2.400) { c.moveTo(0, i + 1.500); c.lineTo(3.400, i - .8); c.moveTo(0, i + 1.500); c.lineTo(-3.400, i - .8); } c.stroke(); }
+  else if (t.art === "bluete") { const g = c.createLinearGradient(0, -5, 0, 5); g.addColorStop(0, t.f); g.addColorStop(1, "#e7a9b8"); c.fillStyle = g; c.beginPath(); c.moveTo(0, 5); c.bezierCurveTo(-5, 1.500, -4.500, -5, -1.300, -5); c.lineTo(0, -3.800); c.lineTo(1.300, -5); c.bezierCurveTo(4.500, -5, 5, 1.500, 0, 5); c.fill(); }
+  else if (t.art === "konfetti") { c.fillStyle = t.f; c.fillRect(-3.200, -1.900, 6.400, 3.800); }
+}
+const schneeTon = () => { const l = Math.max(...st.h.licht), g = st.dunkelheit; return mix(mix([255, 255, 255], st.h.schein, .25 * st.h.tief), [178, 194, 226], g * .75 + (1 - g) * .15 * (1 - l)); };
+function neu(oben) {
+  const j = st.jahr, m = st.handy ? .78 : 1, r = Math.random;
+  if (st.feste.includes("fasching")) return { art: "konfetti", x: r() * breit, y: oben ? -10 : r() * hoch, vx: 0, vy: 20 + r() * 26, r: r() * 6, dr: (r() - .5) * 3, s: (.7 + r() * .6) * m, f: FARBEN.konfetti[r() * 6 | 0], p: r() * 6 };
+  if (j === "winter") { const t = r() ** 2.2, nah = r() > .955; return nah ? { art: "schnee", nah, x: r() * (breit + 80) - 40, y: oben ? -20 : r() * hoch, vx: 0, vy: 46 + r() * 22, g: (6 + r() * 7) * m, p: r() * 6, o: .20 } : { art: "schnee", x: r() * (breit + 80) - 40, y: oben ? -8 : r() * hoch, vx: 0, vy: 13 + t * 32, g: (.9 + t * 2.300) * m, p: r() * 6, o: .5 + t * .45 }; }
+  if (j === "herbst") return { art: "laub", x: r() * breit, y: oben ? -14 : r() * hoch, vx: 9, vy: 17 + r() * 16, r: r() * 6, dr: (r() - .5) * 1.8, s: (.6 + r() * .6) * m, f: FARBEN.herbst[r() * 5 | 0], p: r() * 6 };
+  if (j === "fruehling") return { art: "bluete", x: r() * breit, y: oben ? -10 : r() * hoch, vx: 12, vy: 11 + r() * 11, r: r() * 6, dr: (r() - .5) * 1.8, s: (.5 + r() * .5) * m, f: FARBEN.fruehling[r() * 3 | 0], p: r() * 6 };
+  return { art: "wurm", x: r() * breit, y: hoch * (.72 + r() * .27), p: r() * 6, q: r() * 6, v: 4 + r() * 6 };
+}
+const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; return { winter: 150, herbst: 9, fruehling: 13, sommer: st.nacht > .5 && !st.meer ? 20 : 0 }[st.jahr] * m || 0; };
+
+/* ---------- Kappen: Schnee und Laub auf Symbolen, Suchfeld und Widgets ---------- */
+let kappen = [];
+const Y0 = 30;
+function kappenBauen() {
+  const da = $$(".st-such,.st-app img,.stw,.st-dock").filter(e => e.offsetWidth), an = st.jahr && st.jahr !== "sommer" && E.spiel;
+  if (!an) { kappen.forEach(k => k.c.remove()); kappen = []; return; }
+  if (kappen.length === da.length && kappen.every((k, i) => k.el === da[i] && k.b === da[i].offsetWidth && k.jahr === st.jahr && k.c.isConnected)) { kappen.forEach(k => k.alt = true); return; }
+  const alt = new Map(kappen.map(k => [k.ort, k])); kappen.forEach(k => k.c.remove());
+  kappen = da.map((e, nr) => {
+    const c = document.createElement("canvas"), b = e.offsetWidth, r = Math.min(parseFloat(getComputedStyle(e).borderRadius) || 0, 40), n = Math.ceil(b / 2) + 1, app = e.closest(".st-app"), ort = app || e, q = Math.min(2, devicePixelRatio || 1);
+    c.className = "sz-kappe"; c.width = b * q; c.height = 52 * q; c.style.cssText = `width:${b}px;height:52px`; if (app) { e.after(c); c.style.left = e.offsetLeft + "px"; c.style.top = e.offsetTop - Y0 + "px"; } else { e.append(c); c.style.left = 0; c.style.top = -Y0 + "px"; }
+    const vor = alt.get(ort); if (vor && vor.b === b && vor.jahr === st.jahr) return Object.assign(vor, { el: e, c, x: c.getContext("2d"), q, alt: true });
+    const z = wuerfel(100 + nr * 37), sa = z() * 90, maxi = (app ? (st.handy ? 6 : 10) : 7), rand = Array.from({ length: n }, (_, i) => { const x = Math.min(i * 2, b - i * 2); return x < r ? r - Math.sqrt(Math.max(0, r * r - (r - x) ** 2)) : 0; });
+    const grenze = rand.map((y, i) => y > r * .42 ? 0 : maxi * (1 - y / (r * .42)) ** .7 * (.62 + .62 * fbm(i / 15 + sa, 2, 2))), voll = .55 + z() * .25;
+    return { el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, app };
+  });
+}
+const leg = (x, z = Math.random) => ({ x, dreh: (st.jahr === "herbst" ? 1.35 : 1) * (z() > .5 ? 1 : -1) + (z() - .5) * .4, art: st.jahr === "herbst" ? "laub" : "bluete", f: FARBEN[st.jahr]?.[Math.floor(z() * 3)] || "#fff", s: st.jahr === "herbst" ? 1 : .85 });
+function maleKappe(k) {
+  const c = k.x; c.setTransform(k.q, 0, 0, k.q, 0, 0); c.clearRect(0, 0, k.b, 52); k.alt = false;
+  if (k.jahr === "winter") {
+    const t = schneeTon(); let a = -1, z = -1; for (let i = 0; i < k.n; i++) if (k.h[i] > .35) { if (a < 0) a = i; z = i; } if (a < 0) return;
+    const top = i => Y0 + k.rand[i] - (k.h[Math.max(0, i - 1)] + 2 * k.h[i] + k.h[Math.min(k.n - 1, i + 1)]) / 4;
+    c.beginPath(); c.moveTo(a * 2, Y0 + k.rand[a] + .5); for (let i = a; i <= z; i++) c.lineTo(i * 2, top(i)); c.lineTo(z * 2, Y0 + k.rand[z] + .5);
+    for (let i = z; i >= a; i--) c.lineTo(i * 2, Y0 + k.rand[i] + Math.min(1, k.h[i] / 5) * 3.400 * weich(.3, .75, fbm(i / 10 + k.sa, 8, 2)) + .4);
+    c.closePath(); const g = c.createLinearGradient(0, Y0 - 8, 0, Y0 + 6); g.addColorStop(0, css(t)); g.addColorStop(.5, css(mix(t, [214, 226, 243], .35))); g.addColorStop(1, css(mix(t, [150, 174, 212], .55)));
+    c.shadowColor = "rgba(30,50,95,.24)"; c.shadowBlur = 4 * k.q; c.shadowOffsetY = 1.5 * k.q; c.fillStyle = g; c.fill(); c.shadowColor = "transparent"; c.strokeStyle = css(mix(t, [255, 255, 255], .7), .9); c.lineWidth = .8; c.beginPath(); for (let i = a; i <= z; i++) i > a ? c.lineTo(i * 2, top(i) + .4) : c.moveTo(i * 2, top(i) + .4); c.stroke();
+  } else for (const l of k.liegt) { const i = klemm(Math.round(l.x / 2), 0, k.n - 1); c.save(); c.translate(l.x, Y0 + k.rand[i] - 2.200); c.shadowColor = "rgba(30,30,50,.28)"; c.shadowBlur = 3 * k.q; c.shadowOffsetY = 1.500 * k.q; c.rotate(l.dreh); c.scale(l.s, l.s); if (st.dunkelheit > .3) c.filter = "brightness(.75)"; form(c, l); c.restore(); }
+}
+function schuettle(k) {                                                             // Überfahren oder Antippen: alles rutscht herunter
+  if (!k || !bewegt()) return; const b = k.c.getBoundingClientRect(), r = Math.random;
+  if (k.jahr === "winter") { let da = 0; for (let i = 0; i < k.n; i += 2) if (k.h[i] > .8) { da++; for (let m = 0; m < 3; m++) teilchen.push({ art: "schnee", frei: true, x: b.left + i * 2, y: b.top + Y0 - k.h[i] * r(), vx: (i * 2 / k.b - .5) * 50 + (r() - .5) * 36, vy: -10 - r() * 40, g: .7 + r() * 1.9, p: r() * 6, o: .9, schwer: 240 }); } if (da) k.h.fill(0); k.sperre = performance.now() + 2500; }
+  else { for (const l of k.liegt) teilchen.push({ ...l, frei: true, x: b.left + l.x, y: b.top + 26, vx: 40 * (r() - .3), vy: -50, r: l.dreh, dr: 4, schwer: 80, p: 0 }); k.liegt = []; }
+  k.alt = true;
+}
+
+/* ---------- Bild für Bild ---------- */
+const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let lauf = 0, vorher = 0, frisch = true;
+function bild(t) {
+  lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
+  c.clearRect(0, 0, breit, hoch); const soll = wieViele(), wi = winde(t), faelle = teilchen.filter(p => !p.frei).length;
+  if (faelle < soll) for (let i = faelle; i < soll; i++) teilchen.push(neu(!frisch)); if (soll) frisch = false;
+  const B = bewegt();
+  /* Sterne funkeln, das Licht glitzert auf dem Wasser */
+  if (st.jahr && st.zeit && !st.dunkel) glitzer(c, t);
+  if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
+  window.SzFeste?.bild(c, dt, t, st, B);
+  const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = st.jahr ? hoch + 4 : hoch + 20, fl = flocke(); 
+  teilchen = teilchen.filter(p => {
+    if (p.art === "wurm") { p.p += dt; p.q += dt * .7; p.x += Math.cos(p.q * 1.3) * p.v * dt; p.y += Math.sin(p.p) * p.v * dt; const a = Math.max(0, Math.sin(p.p * 1.2)) ** 2; if (a > .02) { const g = c.createRadialGradient(p.x, p.y, 0, p.x, p.y, 9); g.addColorStop(0, `rgba(248,246,180,${a * .95})`); g.addColorStop(.16, `rgba(232,240,140,${a * .5})`); g.addColorStop(1, "rgba(220,240,130,0)"); c.fillStyle = g; c.fillRect(p.x - 9, p.y - 9, 18, 18); } return st.jahr === "sommer" && st.nacht > .3; }
+    if (p.schwer) p.vy += p.schwer * dt; const y0 = p.y, sn = p.art === "schnee";
+    p.p = (p.p || 0) + dt * 1.500; p.x += (p.vx + (p.schwer ? 0 : wi * (sn ? .5 + Math.min(4, p.g) * .2 : 1.1) + Math.sin(p.p) * (sn ? 7 : 20))) * dt; p.y += p.vy * dt * (sn || p.schwer ? 1 : .8 + .4 * Math.cos(p.p)); if (p.dr) p.r += p.dr * dt;
+    if (!p.frei && !p.nah) for (const o of orte) if (p.x > o.l && p.x < o.r && p.y >= o.o - 12 && y0 < o.o + 6) { const i = klemm(Math.round((p.x - o.l) / 2), 0, o.k.n - 1), top = o.o + o.k.rand[i] - (o.k.h[i] || 0);
+      if (o.k.rand[i] < o.k.r * .42 && y0 <= top + 1 && p.y >= top - 1) { if (o.k.sperre > t) break;
+        if (sn && o.k.jahr === "winter") { for (let j = -8; j <= 8; j++) { const q = i + j; if (q >= 0 && q < o.k.n) o.k.h[q] = Math.min(o.k.grenze[q], o.k.h[q] + p.g * .36 * Math.exp(-j * j / 18)); } o.k.alt = true; return false; }
+        if ((p.art === "laub" || p.art === "bluete") && o.k.liegt.length < 1 && Math.random() < .5) { o.k.liegt.push({ ...leg(p.x - o.l), f: p.f }); o.k.alt = true; return false; } } }
+    if (p.y > boden || p.x < -60 || p.x > breit + 60) return false;
+    if (faelle > soll * 1.5 && !p.frei && p.y < 0) return false;
+    if (sn) { const g = p.g * 1.5; c.globalAlpha = p.o * (hellerTag ? 1 : .8); if (hellerTag && !p.nah) { c.globalAlpha = p.o * .22; c.fillStyle = "#5f7ea8"; c.beginPath(); c.arc(p.x, p.y + .8, p.g * 1.05, 0, 7); c.fill(); c.globalAlpha = p.o; } c.drawImage(fl, p.x - g, p.y - g, g * 2, g * 2); }
+    else { c.globalAlpha = st.dunkelheit > .5 ? .6 : .94; c.save(); c.translate(p.x, p.y); c.rotate(p.r); c.scale(p.s, p.s * (.3 + .7 * Math.abs(Math.cos(p.p * .9)))); form(c, p); c.restore(); }
+    c.globalAlpha = 1; return true;
+  });
+  for (const k of kappen) if (k.alt) maleKappe(k); if (B) start();
+}
+let gl; function glitzer(c, t) {
+  const { g, h, wl } = st, D = hoch - wl, kraft = g.sonne ? klemm(.25 * h.tag + h.tief) * weich(-5, 1, h.H) : .55 * hell(st.d) * h.nacht; if (kraft < .04) return; gl ||= Array.from({ length: 90 }, () => [Math.random(), Math.random(), Math.random() * 6]); const f = g.sonne ? css(mix(h.schein, [255, 255, 255], .45)) : "#dfe8ff";
+  c.fillStyle = f; for (const [a, b, p] of gl) { const y = b ** 1.4, s = Math.max(0, Math.sin((bewegt() ? t / 700 : 1) * (1 + a) + p)) ** 4; if (s < .05) continue; const w = (st.meer ? 90 : 34) * st.s * (1 + y * 2.4), x = g.x + (a - .5) * 2 * w * (.3 + Math.abs(a - .5)); if (st.ufer(x) < wl + y * D + 4) continue; c.globalAlpha = s * kraft * .75; c.beginPath(); c.ellipse(x, wl + 2 + y * D, (2 + y * 9) * st.s, (.5 + y * .9) * st.s, 0, 0, 7); c.fill(); } c.globalAlpha = 1;
+}
+const start = () => { if (!lauf && !document.hidden) lauf = requestAnimationFrame(bild); };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) zeichne(); });
+
+/* ---------- Überfahren, Antippen ---------- */
+const kappeVon = e => kappen.find(k => k.ort === e);
+document.addEventListener("pointerover", e => { if (e.pointerType !== "mouse") return; const x = e.target.closest?.(".st-app,.st-such,.stw"); if (x && !x.contains(e.relatedTarget)) schuettle(kappeVon(x)); });
+document.addEventListener("pointerdown", e => {
+  if (!st) return; if (e.pointerType !== "mouse") { const x = e.target.closest?.(".st-app,.st-such,.stw"); if (x) schuettle(kappeVon(x)); }
+  if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY;
+  if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); return; }
+  window.SzFeste?.klick(x, y, st);
+});
+let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() => { if (!st) return; const [b, h] = masseSeite(); if (b !== breit || h !== hoch) zeichne(); }, 120); });
+setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);
+/* Seite hat neue Teile (Widgets, „Weiterarbeiten“): Schnee, Zeichen und Schriftfarbe nachziehen */
+function nachziehen() { if (!st) return; ton(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
+const leeren = () => { teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
+function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true; zeichne(); }
+function aus() { if (!aktiv) return; aktiv = false; st = null; leeren(); el?.remove(); window.SzFeste?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
+return { E, an, aus, nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+})();
