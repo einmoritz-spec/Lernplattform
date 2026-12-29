@@ -1,6 +1,6 @@
-/* Prüftafel: node pruefen.js <id> [--ohne-backen] [--nah] [--taten a,b,c] [--ziel bild.png]   Braucht Playwright (NODE_PATH=$(npm root -g)). */
+/* Prüftafel: node pruefen.js <id> [--ohne-backen] [--nah] [--taten a,b,c] [--zoom 1.5] [--ziel bild.png]   Braucht Playwright (NODE_PATH=$(npm root -g)). */
 "use strict";
-const fs = require("fs"), path = require("path"), http = require("http"), { chromium } = require("playwright"), arg = process.argv.slice(2), wert = n => { const i = arg.indexOf(n); return i < 0 ? null : arg.splice(i, 2)[1]; }, ziel = wert("--ziel"), taten = wert("--taten"), nah = arg.includes("--nah"), id = arg.find(x => !x.startsWith("--")) || "waschbaer"; if (!arg.includes("--ohne-backen")) require("./form.js").backe(id);
+const fs = require("fs"), path = require("path"), http = require("http"), { chromium } = require("playwright"), arg = process.argv.slice(2), wert = n => { const i = arg.indexOf(n); return i < 0 ? null : arg.splice(i, 2)[1]; }, ziel = wert("--ziel"), taten = wert("--taten"), zoom = +(wert("--zoom") || 1), nah = arg.includes("--nah"), id = arg.find(x => !x.startsWith("--")) || "waschbaer"; if (!arg.includes("--ohne-backen")) require("./form.js").backe(id);
 const W = 1800, H = nah ? 1200 : 1290, K = (x, y, b, h, w, e, r, z, tat, t) => ({ x, y, b, h, w, e, r, z, tat, t });
 const TAFEL = nah ? [[0, 4], [30, 4], [60, 8], [90, 2], [90, 22], [130, 12], [45, 40], [-40, 4]].map(([w, e], i) => K(i % 4 * 450, i < 4 ? 600 : 0, 450, 600, w, e, 78, "kopf")) :
   taten ? taten.split(",").flatMap((t, j) => [1.2, 2.2, 3.4, 4.6].map((s, i) => K(i * 450, H - 322 * (j + 1), 450, 322, i % 2 ? 55 : 12, 8, 250, "leib", t, s))) :
@@ -9,11 +9,11 @@ const js = n => fs.readFileSync(path.join(__dirname, "../../js", n), "utf8");
 (async () => {
   const srv = http.createServer((q, r) => { if (q.url === "/bin") return r.end(fs.readFileSync(path.join(__dirname, "daten", id + ".bin"))); r.setHeader("content-type", "text/html"); r.end("<!doctype html><canvas id=c></canvas>"); }).listen(0); const b = await chromium.launch(), s = await b.newPage(); s.on("pageerror", e => console.log("FEHLER", e.message)); await s.goto("http://127.0.0.1:" + srv.address().port);
   for (const n of ["saeuger3d-knochen.js", "saeuger3d.js", "saeuger3d-leben.js"]) await s.addScriptTag({ content: js(n) });
-  const url = await s.evaluate(async ({ TAFEL, W, H }) => {
+  const url = await s.evaluate(async ({ TAFEL, W, H, zoom }) => {
     const S = Saeuger3D, { M, v } = S, c = document.getElementById("c"); c.width = W; c.height = H; const gl = c.getContext("webgl2", { antialias: true, alpha: false, preserveDrawingBuffer: true }), B = S.bild(gl, await (await fetch("/bin")).arrayBuffer(), {}); gl.clearColor(.47, .50, .45, 1); gl.clear(gl.COLOR_BUFFER_BIT);
     for (const k of TAFEL) { let h = S.haltung(); if (k.tat) { const L = S.leben(3, { art: B.art, geruest: B.geruest, still: true }); L.weiter(.02); L.tu(k.tat); for (let t = 0; t < k.t; t += 1 / 60) h = L.weiter(1 / 60); } else h.pfoten.forEach((p, i) => { [p.x, , p.z] = B.geruest.stand(i); });
-      const G = B.geruest.rechne(h), Z = k.z === "kopf" ? B.geruest.punkt(G, "kopf", B.art.kopfmitte || v.p(B.art.gelenke.kopf, [5.5, 0, 0])) : v.p(v.mi(G.P[0], G.P[2], .55), [0, -5, 0]); if (!k.tat && k.z !== "kopf") Z[0] -= 4; const w = k.w * Math.PI / 180 + (k.tat ? h.dreh : 0), e = k.e * Math.PI / 180, o = v.p(Z, [Math.sin(w) * Math.cos(e), Math.sin(e), Math.cos(w) * Math.cos(e)], k.r), auf = Math.abs(e) > 1.3 ? [0, 0, -1] : [0, 1, 0];
+      const G = B.geruest.rechne(h), Z = k.z === "kopf" ? B.geruest.punkt(G, "kopf", B.art.kopfmitte || v.p(B.art.gelenke.kopf, [5.5, 0, 0])) : v.p(v.mi(G.P[0], G.P[2], .55), [0, -5, 0]); if (!k.tat && k.z !== "kopf") Z[0] -= 4; const w = k.w * Math.PI / 180 + (k.tat ? h.dreh : 0), e = k.e * Math.PI / 180, o = v.p(Z, [Math.sin(w) * Math.cos(e), Math.sin(e), Math.cos(w) * Math.cos(e)], k.r / zoom), auf = Math.abs(e) > 1.3 ? [0, 0, -1] : [0, 1, 0];
       gl.enable(gl.SCISSOR_TEST); gl.scissor(k.x, k.y, k.b, k.h); B.zeichne(h, { V: M.mal(M.linse(.33, k.b / k.h, 10, 600), M.blick(o, Z, auf)), auge: o }, { x: k.x, y: k.y, w: k.b, h: k.h, vorher() { gl.clear(gl.DEPTH_BUFFER_BIT); } }); gl.disable(gl.SCISSOR_TEST); }
-    return c.toDataURL("image/png"); }, { TAFEL, W, H });
+    return c.toDataURL("image/png"); }, { TAFEL, W, H, zoom });
   const aus = ziel || path.join(require("os").tmpdir(), id + (nah ? "-nah" : "") + ".png"); fs.writeFileSync(aus, Buffer.from(url.split(",")[1], "base64")); console.log(aus); await b.close(); srv.close();
 })().catch(e => { console.error(e); process.exit(1); });

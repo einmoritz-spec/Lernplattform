@@ -180,7 +180,9 @@ const SICHT = { seite: ["Von der Seite", .12, .11, 262], vorn: ["Von vorn", Math
 const sicht = Buehne.sicht = n => { const [, w, e, r] = SICHT[n]; K.ziel = n === "gesicht" ? "kopf" : "tier"; kreis((L.H.dreh || 0) + (n === "gesicht" ? L.H.kd || 0 : 0) + w); K.ze = e; K.zr = r; };
 if (film) { Buehne.fertig = true; return; }
 const knopf = (w, t, f) => { const b = document.createElement("button"); b.textContent = t; b.onclick = () => f(b); $(w).append(b); return b; };
-for (const [n, t] of [["gehen", "Loslaufen"], ["tasten", "Im Wasser tasten"], ["waschen", "Waschen"], ["aufrichten", "Aufrichten"], ["schnuppern", "Schnuppern"], ["sitzen", "Hinsetzen"], ["kratzen", "Kratzen"], ["putzen", "Putzen"], ["schuetteln", "Schütteln"], ["gaehnen", "Gähnen"], ["ruhen", "Ruhen"]]) knopf("taten", t, () => L.tu(n));
+for (const [n, t] of L.taten) knopf("taten", t, () => L.tu(n));
+/* Auswahl der Art, wenn mehrere gepackt sind */
+if ((window.SAEUGER_LISTE || []).length > 1) { const s = document.createElement("select"); s.id = "tierart"; s.setAttribute("aria-label", "Tierart"); for (const a of window.SAEUGER_LISTE) s.add(new Option(a.name, a.id, false, a.id === ART)); s.onchange = () => { location.hash = s.value; }; document.body.append(s); }
 let umlauf = false; for (const n in SICHT) knopf("sicht", SICHT[n][0], () => { sicht(n); umlauf = false; bU.setAttribute("aria-pressed", false); });
 const bU = knopf("sicht", "Rundherum", b => { umlauf = !umlauf; if (umlauf && K.ziel === "tier") K.ze = Math.min(K.ze, .5); b.setAttribute("aria-pressed", umlauf); }), bZ = knopf("sicht", "Zeitlupe", b => { tempo = tempo === 1 ? .2 : 1; b.setAttribute("aria-pressed", tempo !== 1); }); bU.setAttribute("aria-pressed", false); bZ.setAttribute("aria-pressed", false);
 const fi = new Map(), NAH = 60, WEITW = 360; let ab = 0; c.onpointerdown = e => { fi.set(e.pointerId, [e.clientX, e.clientY]); c.setPointerCapture(e.pointerId); }; c.onpointerup = c.onpointercancel = e => { fi.delete(e.pointerId); ab = 0; };
