@@ -95,7 +95,7 @@ void main(){
 /* Große Federn (Schwingen, Decken, Schwanz): liegen in einer Fläche, die sich um den Körper legt */
 const V_FAHNE = `#version 300 es
 precision highp float;layout(location=0)in vec2 a;layout(location=1)in vec4 iA;layout(location=2)in vec4 iB;layout(location=3)in vec4 iC;layout(location=4)in vec4 iM;layout(location=5)in vec4 iS;layout(location=6)in vec4 iO;layout(location=7)in vec4 iT;layout(location=8)in vec4 iU;layout(location=9)in vec4 iW;
-uniform mat4 uG[3],uV,uL,uK;uniform vec4 uR[3],uKoe[12];uniform float uPlust;uniform vec3 uAuge;flat out vec4 vSa,vAu,vSp,vBa;flat out float vBand,vSeite,vQuer,vSch;out vec2 u;out vec3 vN,vD,vP,vC,vS;out vec4 vM;out float vL,vB;${FARBE}
+uniform mat4 uG[3],uV,uL,uK;uniform vec4 uR[3],uKoe[12];uniform float uPlust;uniform vec3 uAuge;flat out vec4 vSa,vAu,vSp,vBa;flat out float vBand,vSeite,vQuer,vSch;out vec2 u;out vec3 vN,vD,vP,vC,vS;out vec4 vM;out float vL,vB,vQx;${FARBE}
 /* uR: Krümmung quer, Mitte quer, Krümmung längs, Seite */
 vec3 huelle(int g,vec3 p){float k=uR[g].x,y=p.y-uR[g].y,h=p.z-uR[g].z*p.x*p.x;if(g<2){float zu=clamp((k-.10)/.372,0.,1.),xe=max(0.,p.x-3.4);y-=zu*xe*(.34+.05*xe);k*=mix(1.,.45,zu*smoothstep(3.4,5.5,p.x));h-=zu*(.40*smoothstep(1.0,-.25,p.x)+.22*smoothstep(.22,-.42,p.y)*smoothstep(2.9,1.3,p.x));}if(k>.01){float r=1./k,w=y*k;return vec3(p.x,sin(w)*(r+h)+uR[g].y,cos(w)*(r+h)-r);}return vec3(p.x,p.y,h);}
 /* Abstand zum Rumpf: fünf weich verschmolzene Ellipsoide wie in form.js. Hält die Flügel in jeder Bewegung außerhalb des Körpers */
@@ -109,7 +109,7 @@ void main(){
   float bi=iB.z*.5;vec2 m=iA.xy+vec2(cos(iA.z),sin(iA.z))*L*f+vec2(-sin(iA.z),cos(iA.z))*L*bi*(f*f-.2*f);
   vec2 pp=m+q*a.x*sei*um;float h=iA.w+a.x*.030*(iB.y/.3)-.020*a.x*a.x-.05*f*f*step(iM.x,3.5);
   vec3 p=huelle(g,vec3(pp,h)),px=huelle(g,vec3(pp+d*.02,h)),py=huelle(g,vec3(pp+q*.02,h+.02*.10));
-  mat3 R=mat3(uG[g]);vec3 P=(uG[g]*vec4(p,1.)).xyz;
+  vQx=pp.x;mat3 R=mat3(uG[g]);vec3 P=(uG[g]*vec4(p,1.)).xyz;
   if(g<2){vec3 b=transpose(mat3(uK))*(P-uK[3].xyz);float zu=clamp((uR[g].x-.10)/.372,0.,1.),e=koe(b),ziel=.085+.62*max(0.,h)+.74*uPlust,dl=ziel-e;dl=dl>0.?dl:zu*max(dl,-.6)*smoothstep(1.,.45,e)*smoothstep(-.2,.6,b.x+1.6);
     if(iM.x>6.5&&h<0.)dl=0.;if(abs(dl)>1e-4){vec2 k=vec2(1,-1);const float E=.02;vec3 n=normalize(k.xyy*koe(b+k.xyy*E)+k.yyx*koe(b+k.yyx*E)+k.yxy*koe(b+k.yxy*E)+k.xxx*koe(b+k.xxx*E));P+=mat3(uK)*n*min(dl,1.4);}
     /* angelegt bleibt jeder Flügel auf seiner Seite, die Spitzen liegen nebeneinander über dem Schwanz */vec3 c=transpose(mat3(uK))*(P-uK[3].xyz);float se=uR[g].w,m=.16+.5*max(0.,h),t=c.z*se-m,w=.5*(t+sqrt(t*t+.05))+m;P+=mat3(uK)*vec3(0.,0.,(w-c.z*se)*se*zu*smoothstep(-.6,-1.8,c.x));}
@@ -117,7 +117,7 @@ void main(){
   vP=P;vN=N;vD=normalize(X);u=a;vC=lin(iW.rgb)*vec3(.99,1.,.94);vM=iM;vL=L;vB=iC.a;vec4 s=uL*vec4(P+N*.03,1.);vS=s.xyz*.5+.5;vS.z-=.0016;gl_Position=uV*vec4(P,1.);if(g<2&&iM.x>6.5&&h<0.&&uR[g].x>.40)gl_Position=vec4(2,2,2,1);/* Unterflügeldecken nur am offenen Flügel */
 }`;
 const F_FAHNE = `#version 300 es
-precision highp float;in vec2 u;in vec3 vN,vD,vP,vC,vS;in vec4 vM;in float vL,vB;flat in vec4 vSa,vAu,vSp,vBa;flat in float vBand,vSeite,vQuer,vSch;uniform vec3 uSchil[4];out vec4 o;uniform sampler2D uF;uniform float uUn;${LICHT}
+precision highp float;in vec2 u;in vec3 vN,vD,vP,vC,vS;in vec4 vM;in float vL,vB,vQx;flat in vec4 vSa,vAu,vSp,vBa;flat in float vBand,vSeite,vQuer,vSch;uniform vec3 uSchil[4];out vec4 o;uniform sampler2D uF;uniform float uUn;${LICHT}
 float hs(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   float m=vM.x,y=u.y,cm=y*vL,wx=fwidth(u.x);vec2 t=vec2(.5+u.x*.49,.756+fract(cm*.62+vM.y)*.24);
@@ -131,7 +131,7 @@ void main(){
   float ux=u.x*vSeite;if(vBand<.5){/* schlicht: Grundfarbe, Feld am Grund, Außenfahne, Saum, Spitze */
     b=.7;c=vC;c=mix(c,vBa.rgb,step(.004,vBa.a)*smoothstep(vBa.a+.03,vBa.a-.03,y+.05*abs(u.x)));float in_=smoothstep(-.05,-.5,ux)*step(m,3.5);c*=mix(1.,.80,in_);
     c=mix(c,vAu.rgb,vAu.a*smoothstep(.02,.14+wx,ux)*smoothstep(1.,.9,y));float br=vSa.a*.5,kr=max(abs(u.x),smoothstep(.80,1.,y)*.9+.12*abs(u.x));c=mix(c,vSa.rgb,step(.004,vSa.a)*smoothstep(1.-br-wx-.06,1.-br*.6,kr)*(m<3.5?smoothstep(-.2,.3,ux)*.9+.1:1.));
-    if(vQuer>.5){float t=fract(y*5.5+.03*u.x*u.x);c=mix(mix(vC,vAu.rgb,smoothstep(.30,.42,t)),vSa.rgb,smoothstep(.68,.78,t)*smoothstep(1.,.94,t));c=mix(c,vC*.5,smoothstep(-.1,-.5,ux));}
+    if(vQuer>.5){float t=fract(vQx*7.);c=mix(mix(vC,vAu.rgb,smoothstep(.30,.42,t)),vSa.rgb,smoothstep(.68,.78,t)*smoothstep(1.,.94,t));c=mix(c,vC*.5,smoothstep(-.1,-.5,ux));}
     c=mix(c,vSp.rgb,step(.004,vSp.a)*smoothstep(1.-vSp.a-.05,1.-vSp.a+.03,y+.05*u.x*u.x));
   }else if(m<1.5){/* Handschwingen: Außenfahne schwarz-weiß gewürfelt, innen dunkel */
     float au=smoothstep(.0,.12,u.x);b=smoothstep(.50-e,.50+e,w);vec3 hell=mix(vC*1.25,vec3(.37,.295,.205),smoothstep(.40,.78,u.x)*smoothstep(.12,.4,y)*step(.5,vB));vec3 innen=mix(dk*1.9,vec3(.085,.055,.038),b*.7);c=mix(innen,mix(dk*1.2,hell,b),au);c=mix(c,dk*1.5,smoothstep(.86,.98,y));
@@ -166,7 +166,7 @@ void main(){
   if(uArt<.5){c*=.92*mix(.45,1.,vA);s=mix(s,1.,.55);}
   else if(uArt<1.5){/* Horn: Schnabel und Beine, vA kodiert die Länge für Schuppen */
     if(vA>.02&&vA<.98){float y=vA*19.;float r=abs(fract(y)-.5)*2.;c*=mix(.74,1.05,smoothstep(.0,.22,r));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.35);}
-    sp=pow(max(0.,dot(N,H)),vA<=.02?38.:20.)*(vA<=.02?.42:.13);gl=.10;
+    sp=pow(max(0.,dot(N,H)),vA<=.02?38.:20.)*(vA<=.02?mix(.10,.42,smoothstep(.0,.16,dot(c,vec3(.33)))):.13);gl=.10;
   }else{/* Auge: fast schwarz, spiegelt Himmel und Boden */
     vec3 oo=vO-uAugeM,l=vec3(dot(oo,uKopfX),dot(oo,uKopfY),dot(oo,uKopfZ));float ir=length(l.xy);c=mix(vec3(.004,.003,.003),uIris,smoothstep(.40,.47,ir)*smoothstep(.66,.55,ir));
     vec3 R=reflect(-V,N);float fr=.045+.75*pow(1.-max(0.,dot(N,V)),5.);vec3 um=mix(uBoden*.35,uHimmel*1.5,smoothstep(-.35,.6,R.y));um+=vec3(1.,.97,.92)*6.*smoothstep(.90,.955,dot(R,normalize(uSonne+vec3(0,.25,0))));
