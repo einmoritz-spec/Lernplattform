@@ -39,6 +39,7 @@
  "schwarzhalstaucher": [{"kleid": "winter", "wer": "", "monate": "221000012222", "sicht": "schwarzweiß, ohne goldene Büschel", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Schwarzhalstaucher"]}],
  "rothalstaucher": [{"kleid": "winter", "wer": "", "monate": "221000012222", "sicht": "grau, Hals hell", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Rothalstaucher"]}],
  "silbermoewe": [{"kleid": "winter", "wer": "", "monate": "210000012222", "sicht": "Kopf grau gestrichelt", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Silbermöwe"]}],
+ "knutt": [{"kleid": "pracht", "wer": "", "monate": "000122210000", "sicht": "Gesicht, Brust und Bauch ziegelrot, Rücken dunkel und rostrot gefleckt", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Knutt"]}],
  "heringsmoewe": [{"kleid": "winter", "wer": "", "monate": "210000012222", "sicht": "Kopf grau gestrichelt", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Heringsmöwe"]}],
  "mantelmoewe": [{"kleid": "winter", "wer": "", "monate": "210000012222", "sicht": "Kopf leicht gestrichelt", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Mantelmöwe"]}],
  "sturmmoewe": [{"kleid": "winter", "wer": "", "monate": "210000012222", "sicht": "Kopf grau gestrichelt", "monate_beleg": "Einschätzung", "quelle": ["https://de.wikipedia.org/wiki/Sturmmöwe"]}]
