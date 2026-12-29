@@ -28,10 +28,11 @@ export function sim(el, plan) {
       ${(plan.wahl || []).map((w) => `<div class="sim-wahl" role="radiogroup" aria-label="${w.name}"><span>${txt(w.name)}</span><div>${Object.entries(w.werte).map(([k, n]) => `<button type="button" role="radio" data-w="${w.id}" data-k="${k}">${txt(n)}</button>`).join('')}</div></div>`).join('')}
       ${(plan.regler || []).map((r) => `<label class="sim-regler"><span>${txt(r.name)}<b data-z="${r.id}"></b></span><input type="range" data-r="${r.id}" min="${r.min}" max="${r.max}" step="${r.schritt || 1}" value="${r.wert}"></label>`).join('')}
       ${(plan.schalter || []).map((k) => `<label class="sim-schalter"><input type="checkbox" data-h="${k.id}"${k.wert ? ' checked' : ''}><span>${txt(k.name)}</span></label>`).join('')}
+      <button type="button" class="sim-gross" data-s="gross" aria-label="Vollbild" title="Vollbild">${icon('gross')}</button>
     </div>`;
   el.append(box);
   const cv = $('canvas', box), ctx = cv.getContext('2d'), F = {};
-  let B = 0, H = 0, laeuft = false, uhr = 0, vorher = 0, weg = false;
+  let B = 0, H = 0, voll = false, mal = 1, laeuft = false, uhr = 0, vorher = 0, weg = false;
   const farben = () => { const st = getComputedStyle(document.documentElement); for (const [k, v] of Object.entries(FARBEN)) F[k] = st.getPropertyValue(v).trim() || '#888'; F.fach = st.getPropertyValue('--fach').trim(); };
 
   // Zeichenhilfen. Farben: c.F.blau … (passen sich dem dunklen Design an)
@@ -80,6 +81,10 @@ export function sim(el, plan) {
   const an = () => { if (laeuft) return; laeuft = true; vorher = performance.now(); knopf(); uhr = requestAnimationFrame(takt); };
   const halt = () => { laeuft = false; cancelAnimationFrame(uhr); knopf(); };
   const neu = () => { s.t = 0; plan.start?.(s); s.fertig = false; knopf(); zeichne(); };
+  // Vollbild: gleiche Zeichnung, nur größer. Esc oder der Knopf beendet es
+  const gross = (x) => { voll = x; box.classList.toggle('sim-voll', x); document.documentElement.classList.toggle('sim-offen', x); const k = $('[data-s="gross"]', box); k.innerHTML = icon(x ? 'zu' : 'gross'); k.title = x ? 'Vollbild beenden' : 'Vollbild'; k.setAttribute('aria-label', k.title); if (!x) { cv.style.width = ''; cv.style.height = ''; box.scrollIntoView({ block: 'nearest' }); } mass(); };
+  const esc = (e) => { if (voll && e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); gross(false); } }, fenster = () => voll && mass();
+  addEventListener('keydown', esc, true); addEventListener('resize', fenster);
   s.halt = halt; s.los = an;
   s.regler = (id, { wert, aus } = {}) => { const e = $(`[data-r="${id}"]`, box); if (wert !== undefined) { s[id] = wert; e.value = wert; } if (aus !== undefined) e.disabled = aus; zahlen(); };
   box.addEventListener('input', (e) => {
@@ -91,20 +96,28 @@ export function sim(el, plan) {
     const k = e.target.closest('[data-s]'), w = e.target.closest('[data-w]');
     if (k?.dataset.s === 'play') { if (laeuft) halt(); else { if (s.fertig) neu(); an(); } }
     if (k?.dataset.s === 'neu') { halt(); neu(); }
+    if (k?.dataset.s === 'gross') gross(!voll);
     if (w) { s[w.dataset.w] = w.dataset.k; plan.geaendert?.(s, w.dataset.w); zahlen(); zeichne(); }
   });
   if (plan.zieh) {
     cv.style.touchAction = plan.ziehAchse === 'x' ? 'pan-y' : 'none'; cv.style.cursor = 'grab'; let zieht = false;
-    const wo = (e, art) => { const r = cv.getBoundingClientRect(); plan.zieh(s, e.clientX - r.left, e.clientY - r.top, art, c); for (const g of plan.regler || []) $(`[data-r="${g.id}"]`, box).value = s[g.id]; zahlen(); zeichne(); };
+    const wo = (e, art) => { const r = cv.getBoundingClientRect(); plan.zieh(s, (e.clientX - r.left) / mal, (e.clientY - r.top) / mal, art, c); for (const g of plan.regler || []) $(`[data-r="${g.id}"]`, box).value = s[g.id]; zahlen(); zeichne(); };
     cv.addEventListener('pointerdown', (e) => { zieht = true; cv.setPointerCapture(e.pointerId); wo(e, 'an'); });
     cv.addEventListener('pointermove', (e) => { if (zieht) wo(e, 'zieh'); });
     for (const n of ['pointerup', 'pointercancel']) cv.addEventListener(n, (e) => { if (zieht) { zieht = false; wo(e, 'ab'); } });
   }
-  const mass = () => { const b = Math.round(cv.clientWidth); if (!b) return; const h = typeof plan.hoehe === 'function' ? Math.round(plan.hoehe(b)) : plan.hoehe || 300, d = Math.min(2.5, devicePixelRatio || 1); if (b === B && h === H && cv.width === Math.round(b * d)) return; B = b; H = h; cv.style.height = `${h}px`; cv.width = Math.round(b * d); cv.height = Math.round(h * d); ctx.setTransform(d, 0, 0, d, 0, 0); if (!s._da) { s._da = true; plan.start?.(s); } zeichne(); };
+  function mass() {
+    const quer = innerWidth > 900 && innerWidth > innerHeight, platz = voll ? innerWidth - (quer ? 340 : 0) : 0;
+    const b = voll ? Math.min(760, platz) : Math.round(cv.clientWidth); if (!b) return;
+    const h = typeof plan.hoehe === 'function' ? Math.round(plan.hoehe(b)) : plan.hoehe || 300;
+    mal = voll ? Math.max(1, Math.min(platz / b, (quer ? innerHeight : innerHeight * 0.62) / h)) : 1;
+    const d = Math.min(2.5, devicePixelRatio || 1) * mal; if (b === B && h === H && cv.width === Math.round(b * d) && !voll) return;
+    B = b; H = h; if (voll) cv.style.width = `${b * mal}px`; cv.style.height = `${h * mal}px`; cv.width = Math.round(b * d); cv.height = Math.round(h * d); ctx.setTransform(d, 0, 0, d, 0, 0); if (!s._da) { s._da = true; plan.start?.(s); } zeichne();
+  }
   let sichtbar = true;
-  const ro = new ResizeObserver(mass), io = new IntersectionObserver((l) => { sichtbar = l.at(-1).isIntersecting; }); ro.observe(cv); io.observe(cv);
+  const ro = new ResizeObserver(() => voll || mass()), io = new IntersectionObserver((l) => { sichtbar = l.at(-1).isIntersecting; }); ro.observe(cv); io.observe(cv);
   const hell = () => { farben(); zeichne(); }; document.addEventListener('gs-darstellung', hell);
   farben(); zahlen(); mass(); document.fonts?.ready.then(zeichne);
   if (plan.lauf === 'gleich' && !matchMedia('(prefers-reduced-motion: reduce)').matches) an();
-  return () => { weg = true; halt(); ro.disconnect(); io.disconnect(); document.removeEventListener('gs-darstellung', hell); box.remove(); };
+  return () => { weg = true; halt(); document.documentElement.classList.remove('sim-offen'); removeEventListener('keydown', esc, true); removeEventListener('resize', fenster); ro.disconnect(); io.disconnect(); document.removeEventListener('gs-darstellung', hell); box.remove(); };
 }

@@ -2,9 +2,10 @@
 import { $, $$, txt, esc, icon, setzeFachText, flash, mische } from './kern.js';
 import { Speicher, GUT, tagNr } from './speicher.js';
 import { ARTEN } from './arten.js';
-import { teilHtml, belebe, versuchHtml } from './teile.js';
+import { teilHtml, belebe, versuchHtml, module } from './teile.js';
 import { STUFEN, ziehe, aufgabeZeigen, runde, auswertung } from './uebung.js';
 import { blattSeite } from './blatt.js';
+import { arbeitSeite } from './arbeit.js';
 
 let F, S, arten, ansicht, aufraeumen = null, lauf = 0;
 const themen = () => F.themen, thema = (id) => F.themen.find((t) => t.id === id);
@@ -15,12 +16,13 @@ const farbe = (t) => bereich(t)?.farbe || F.farbe;
 const vorrat = {};
 const lade = async (t) => (vorrat[t.id] ||= (await t.laden()).default);
 const themenDer = (s) => F.stufen.find((x) => x.id === s) && F.bereiche.map((b) => ({ b, l: F.themen.filter((t) => t.stufe === s && t.bereich === b.id) })).filter((x) => x.l.length);
+const WZ = () => F.werkzeugeTitel || 'Werkzeuge';
 const ea = (t) => (t.ea ? '<em class="ea" title="erhöhtes Anforderungsniveau">eA</em>' : '');
 
 /* ---------- Kopf ---------- */
 function kopf(r) {
   const da = F.stufen.filter((s) => F.themen.some((t) => t.stufe === s.id));
-  $('#reiter').innerHTML = da.map((s) => `<a href="#/k/${s.id}" class="${s.id === r.stufe ? 'aktiv' : ''}"${s.id === r.stufe ? ' aria-current="page"' : ''}><span class="kl-wort">Klasse&nbsp;</span>${esc(s.titel)}</a>`).join('') + (F.werkzeuge?.length ? `<a href="#/werkzeuge" class="${r.seite.startsWith('werkzeug') ? 'aktiv' : ''}"><span class="wz-lang">Werkzeuge</span>${icon('werkzeug', 'wz-kurz')}</a>` : '');
+  $('#reiter').innerHTML = da.map((s) => `<a href="#/k/${s.id}" class="${s.id === r.stufe ? 'aktiv' : ''}"${s.id === r.stufe ? ' aria-current="page"' : ''}><span class="kl-wort">Klasse&nbsp;</span>${esc(s.titel)}</a>`).join('') + (F.werkzeuge?.length ? `<a href="#/werkzeuge" class="${r.seite.startsWith('werkzeug') ? 'aktiv' : ''}"><span class="wz-lang">${WZ()}</span>${icon('werkzeug', 'wz-kurz')}</a>` : '');
   $('#kopf').classList.toggle('durchsichtig', r.seite === 'start');
   $('#klasseNr').textContent = S.klasse;
 }
@@ -42,6 +44,7 @@ function start() {
     <section class="start-raster">${held ? `<a class="held-karte" href="${held.href}"><span class="hk-art">${held.art}</span><h2>${txt(held.t)}</h2><p>${txt(held.i)}</p><span class="hk-knopf">${held.k}${icon('pfeil')}</span></a>` : ''}
       <a class="woche-karte" href="#/lernstand"><span class="hk-art">Diese Woche</span><span class="wk-tage">${wo.map((t) => `<span class="${kl(t.w)}${t.heute ? ' heute' : ''}"><i></i>${t.n}</span>`).join('')}</span><b>${sum ? `${sum} ${sum === 1 ? 'Aufgabe' : 'Aufgaben'}` : 'Noch nichts geübt'}</b><span class="wk-link">Lernstand ansehen →</span></a></section>
     <a class="fit" href="#/fit">${icon('misch')}<span><b>Fit bleiben</b><small>8 gemischte Aufgaben aus Klasse ${esc(st.titel)}</small></span>${icon('pfeil')}</a>
+    <div class="mehr-raster">${[['#/arbeit', 'arbeit', 'Probearbeit', 'Mit Uhr, Punkten und Note'], ...(F.simulationen ? [['#/simulationen', 'regler', 'Simulationen', F.simulationen.text]] : []), ...(F.werkzeuge?.length ? [['#/werkzeuge', 'versuch', WZ(), F.werkzeugeText || F.werkzeuge.slice(0, 3).map((w) => w.titel).join(', ')]] : [])].map(([h, ic, n, x]) => `<a href="${h}">${icon(ic)}<span><b>${txt(n)}</b><small>${txt(x)}</small></span></a>`).join('')}</div>
     <h2 class="start-h">Klasse ${esc(st.titel)}</h2>${gruppen(st.id)}
     ${F.themen.some((t) => t.stufe !== st.id) ? '<h2 class="start-h">Andere Klassen</h2>' : ''}<div class="klassen-raster">${F.stufen.filter((s) => s !== st).map((s) => { const n = F.themen.filter((t) => t.stufe === s.id).length; return n ? `<a href="#/k/${s.id}"><b>Klasse ${esc(s.titel)}</b><span>${n} ${n === 1 ? 'Thema' : 'Themen'}</span></a>` : ''; }).join('')}</div></div>`;
 }
@@ -105,11 +108,35 @@ function lernstand() {
   const k = $('[data-leeren]'); let sicher = false;
   if (k) k.onclick = () => { if (!sicher) { sicher = true; k.textContent = 'Wirklich alles löschen?'; k.classList.add('gefahr'); return; } S.leeren(); flash('Lernstand gelöscht'); lernstand(); };
 }
-const werkzeuge = () => { ansicht.innerHTML = `<div class="seite"><h1 class="gross">Werkzeuge</h1><div class="themen-raster">${F.werkzeuge.map((w) => `<a class="thema-karte2" href="#/werkzeug/${w.id}" style="--farbe:${w.farbe || F.farbe}"><span class="tk-titel">${txt(w.titel)}</span><span class="tk-text">${txt(w.text || '')}</span></a>`).join('')}</div></div>`; };
+const werkzeuge = () => { ansicht.innerHTML = `<div class="seite"><h1 class="gross">${WZ()}</h1><div class="themen-raster${F.werkzeuge.some((w) => w.bild) ? ' bild-raster' : ''}">${F.werkzeuge.map((w) => `<a class="thema-karte2" href="#/werkzeug/${w.id}" style="--farbe:${w.farbe || F.farbe}">${w.bild ? `<img src="${esc(w.bild)}" alt="" loading="lazy" width="640" height="400">` : ''}<span class="tk-titel">${txt(w.titel)}</span><span class="tk-text">${txt(w.text || '')}</span></a>`).join('')}</div></div>`; };
 async function werkzeug(id, nr) {
   const w = F.werkzeuge.find((x) => x.id === id), m = await w.laden(); if (nr !== lauf) return;
-  ansicht.innerHTML = `<div class="seite werkzeug-seite"><a class="zurueck" href="#/werkzeuge">${icon('zurueck')}Werkzeuge</a><h1 class="gross">${txt(w.titel)}</h1><div class="werkzeug-feld"></div></div>`;
+  ansicht.innerHTML = `<div class="seite werkzeug-seite"><a class="zurueck" href="#/werkzeuge">${icon('zurueck')}${WZ()}</a><h1 class="gross">${txt(w.titel)}</h1><div class="werkzeug-feld"></div></div>`;
   const r = await m.default($('.werkzeug-feld'), w); aufraeumen = typeof r === 'function' ? r : r?.weg || null;
+}
+
+/* ---------- Simulationen: fach.simulationen = { text, laden } → Liste [{ t: Thema, n: Nummer im Thema, titel }] aus gemeinsam/tools/sim_liste.js ---------- */
+let simListe, simFilter = null;
+const simBild = (x) => `bilder/sim/${x.t}-${x.n}.webp`;
+async function simulationen(nr) {
+  simListe ||= (await F.simulationen.laden()).default; if (nr !== lauf) return;
+  simFilter ??= meineStufe().id;
+  const dran = F.stufen.map((s) => ({ s, l: simListe.filter((x) => thema(x.t)?.stufe === s.id) })).filter((x) => x.l.length);
+  const zeig = () => { const l = dran.filter((x) => simFilter === 'alle' || x.s.id === simFilter).flatMap((x) => themenDer(x.s.id).flatMap(({ l: th }) => th.flatMap((t) => x.l.filter((y) => y.t === t.id)))); $('.sim-raster').innerHTML = l.map((x) => `<a class="thema-karte2" href="#/sim/${x.t}/${x.n}" style="--farbe:${farbe(thema(x.t))}"><img src="${simBild(x)}" alt="" loading="lazy" width="480" height="300"><span class="tk-titel">${txt(x.titel)}</span><span class="tk-text">${txt(thema(x.t).titel)}</span></a>`).join(''); $$('[data-sf]').forEach((k) => k.classList.toggle('aktiv', k.dataset.sf === simFilter)); };
+  ansicht.innerHTML = `<div class="seite"><h1 class="gross">Simulationen</h1><p class="th-unter">${simListe.length} Versuche zum Verstellen, auch im Vollbild für die Tafel.</p><div class="stufen sim-filter">${dran.map((x) => `<button type="button" data-sf="${x.s.id}">${esc(x.s.titel)}</button>`).join('')}<button type="button" data-sf="alle">Alle</button></div><div class="themen-raster bild-raster sim-raster"></div></div>`;
+  $$('[data-sf]').forEach((k) => { k.onclick = () => { simFilter = k.dataset.sf; zeig(); }; }); zeig();
+}
+async function simSeite(id, n, nr) {
+  const t = thema(id), I = await lade(t); simListe ||= (await F.simulationen.laden()).default; if (nr !== lauf) return;
+  const m = module(I)[n]; if (!m) { location.replace('#/simulationen'); return; }
+  const l = simListe.filter((x) => thema(x.t)?.stufe === t.stufe), i = l.findIndex((x) => x.t === id && x.n === n), vor = l[i - 1], nach = l[i + 1];
+  ansicht.innerHTML = `<div class="seite sim-seite" style="--farbe:${farbe(t)}"><a class="zurueck" href="#/simulationen">${icon('zurueck')}Simulationen</a><div class="karte-weiss">${teilHtml(m)}</div><a class="blatt-link" href="#/t/${id}">${icon('buch')}<span><b>${txt(t.titel)}</b><small>Erklärung, Versuche und Übungen zum Thema</small></span>${icon('pfeil')}</a>
+    <nav class="th-weiter" aria-label="Weitere Simulationen">${vor ? `<a href="#/sim/${vor.t}/${vor.n}">${icon('zurueck')}<span><small>Davor</small>${txt(vor.titel)}</span></a>` : '<i></i>'}${nach ? `<a href="#/sim/${nach.t}/${nach.n}"><span><small>Danach</small>${txt(nach.titel)}</span>${icon('pfeil')}</a>` : ''}</nav></div>`;
+  aufraeumen = belebe(ansicht, [m], F, () => {});
+}
+function arbeit() {
+  const st = meineStufe(), geuebt = [...new Set(Object.keys(S.erg).map((k) => k.split('/')[0]))].filter((id) => thema(id)?.stufe === st.id);
+  aufraeumen = arbeitSeite(ansicht, { F, S, arten, lade, gruppen: themenDer, start: { stufe: st.id, themen: geuebt } });
 }
 
 /* ---------- Wege ---------- */
@@ -120,12 +147,15 @@ function lies() {
   if (a === 'ueben' && thema(b)) return { seite: 'ueben', id: b, uid: c, st: STUFEN[d] ? d : 'mittel', stufe: thema(b).stufe };
   if (a === 'blatt' && thema(b)) return { seite: 'blatt', id: b, stufe: thema(b).stufe };
   if (a === 'fit') return { seite: 'fit' };
+  if (a === 'arbeit') return { seite: 'arbeit' };
+  if (a === 'simulationen' && F.simulationen) return { seite: 'simulationen' };
+  if (a === 'sim' && F.simulationen && thema(b)) return { seite: 'sim', id: b, n: +c || 0, stufe: thema(b).stufe };
   if (a === 'lernstand') return { seite: 'lernstand' };
   if (a === 'werkzeuge' && F.werkzeuge?.length) return { seite: 'werkzeuge' };
   if (a === 'werkzeug' && F.werkzeuge?.some((w) => w.id === b)) return { seite: 'werkzeug', id: b };
   return { seite: 'start' };
 }
-const eltern = (r = lies()) => ({ stufe: '#/', thema: `#/k/${r.stufe}`, ueben: `#/t/${r.id}/ueben`, blatt: `#/t/${r.id}/ueben`, werkzeug: '#/werkzeuge' }[r.seite] || '#/');
+const eltern = (r = lies()) => ({ stufe: '#/', thema: `#/k/${r.stufe}`, ueben: `#/t/${r.id}/ueben`, blatt: `#/t/${r.id}/ueben`, werkzeug: '#/werkzeuge', sim: '#/simulationen' }[r.seite] || '#/');
 let letzte = '';
 async function zeige() {
   const nr = ++lauf, r = lies();
@@ -139,6 +169,9 @@ async function zeige() {
     if (r.seite === 'ueben') await uebenSeite(r.id, r.uid, r.st, nr);
     if (r.seite === 'blatt') { const I = await lade(thema(r.id)); if (nr === lauf) blattSeite(ansicht, thema(r.id), I, arten, F); }
     if (r.seite === 'fit') await fitSeite(nr);
+    if (r.seite === 'arbeit') arbeit();
+    if (r.seite === 'simulationen') await simulationen(nr);
+    if (r.seite === 'sim') await simSeite(r.id, r.n, nr);
     if (r.seite === 'lernstand') lernstand();
     if (r.seite === 'werkzeuge') werkzeuge();
     if (r.seite === 'werkzeug') await werkzeug(r.id, nr);

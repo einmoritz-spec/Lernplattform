@@ -2,6 +2,7 @@
 // Reihenfolge der Themen und Bereiche = Reihenfolge auf den Seiten
 let stufe;
 const t = (id, bereich, titel, inhalte, stichworte = '', ea = false) => ({ id, stufe, bereich, titel, inhalte, stichworte, ea, laden: () => import(`./themen/${id}.js`) });
+const labor = (id, titel, text) => ({ id, titel, text, bild: `bilder/labor/${id}.webp`, laden: () => import(`./labor/${id}.js`) });
 const klasse = (id, themen) => { stufe = id; return themen(); };
 
 export default {
@@ -25,6 +26,16 @@ export default {
     { id: 'quanten', titel: 'Quanten und Atome', farbe: '#15803d' },
     { id: 'relativ', titel: 'Relativität', farbe: '#3730a3' },
   ],
+  werkzeugeTitel: 'Labor', werkzeugeText: 'Frei bauen und messen',
+  werkzeuge: [
+    labor('stromkreis', 'Stromkreis-Baukasten', 'Schaltungen frei bauen, messen, Lampen leuchten lassen'),
+    labor('wellenwanne', 'Wellenwanne', 'Wände malen, Wellen starten, Beugung und Interferenz sehen'),
+    labor('optik', 'Optische Bank', 'Licht durch Linsen, Prismen und Spiegel schicken'),
+    labor('planeten', 'Planeten-Sandkasten', 'Himmelskörper starten und umeinander kreisen lassen'),
+    labor('sensoren', 'Messen mit dem Handy', 'Beschleunigung, Neigung, Ton und Stoppuhr'),
+    labor('formeln', 'Formelsammlung', 'Formel suchen, Werte eingeben, Rechenweg ansehen'),
+  ],
+  simulationen: { text: 'Alle Versuche zum Verstellen', laden: () => import('./simulationen.js') },
   themen: [
     ...klasse('6', () => [
       t('messen', 'arbeiten', 'Wie Physiker arbeiten', 'Beobachten, messen, Größen und Einheiten', 'messwert mittelwert experiment protokoll vorsätze kilo milli'),
