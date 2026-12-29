@@ -73,6 +73,10 @@ Ein Aufgabengenerator liefert ein Objekt mit Schritten; die Oberfläche (`ui/sch
 - Sichern/Laden als Datei (wie bei den Charakterbögen), Teilen einzelner Aufgaben per Link
 - Kein Tracking
 
+## Schulform
+
+`speicher.schulform` ist `'real'` oder fehlt (Gymnasium). `schulformSetzen` in `js/daten.js` schaltet um: `alleThemen`, `bereich`, `JAHRGAENGE` und `klassen` liefern danach nur Inhalte der gewählten Schulform. `thema` und `themaMit` finden auch Einträge der anderen, damit Verlauf und geteilte Links weiter funktionieren; `themaHier` liefert das Gegenstück. Bei „Alle Aufgabenarten“ wird die Art im Realschulgang vorab aus dem Samen bestimmt (`konkreteArt`) und in Verlauf und Link gespeichert. Tests: `tests/schulform.js`, `tests/pruefung.js`.
+
 ## Qualitätssicherung
 
 - Automatische Tests für den Mathe-Kern und jeden Aufgabengenerator: tausende Zufallsaufgaben, jede Lösung wird gegengerechnet (wie beim Ableiten-Tool)

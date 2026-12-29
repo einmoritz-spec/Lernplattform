@@ -24,7 +24,8 @@ export const stufeOk = (s) => (STUFEN.includes(s) ? s : 'mittel');
 export function pruefeSpeicher(sp) {
   if (!sp || typeof sp !== 'object' || Array.isArray(sp)) return {};
   entschaerfe(sp);
-  if (sp.klasse != null) { const k = Math.round(+sp.klasse); sp.klasse = k >= 5 && k <= 12 ? k : 10; }
+  if (sp.schulform !== 'real') delete sp.schulform;
+  if (sp.klasse != null) { const k = Math.round(+sp.klasse); sp.klasse = k >= 5 && k <= (sp.schulform ? 10 : 12) ? k : 10; }
   if (sp.stufen && typeof sp.stufen === 'object') for (const k of Object.keys(sp.stufen)) sp.stufen[k] = stufeOk(sp.stufen[k]);
   if (sp.fortschritt && typeof sp.fortschritt === 'object') for (const f of Object.values(sp.fortschritt)) if (f && typeof f === 'object') { f.geloest = +f.geloest || 0; f.ohneHilfe = +f.ohneHilfe || 0; }
   if (Array.isArray(sp.verlauf)) sp.verlauf = sp.verlauf.filter((e) => e && typeof e === 'object').map((e) => {

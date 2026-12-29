@@ -1,5 +1,14 @@
 // Ein Satz je Übung: was wird trainiert (für Bereichs- und Themenseiten)
 export const KURZ = {
+  // eigene Übungen des Realschulgangs
+  koerper78: 'Volumen, Mantel und Oberfläche von Quader, Prisma und Zylinder',
+  einsetzungsverfahren: 'Einsetzen, grafisch lösen, keine, eine oder unendlich viele Lösungen',
+  'einfache-potenzfunktionen': 'y = x², x³, 1/x, 1/x² und 2ˣ: Werte, Graphen, Eigenschaften',
+  normalparabeln: 'Scheitelpunkt, Nullstellen, verschobene, gestreckte und gestauchte Parabeln',
+  'einfache-sinusfunktion': 'y = a · sin x: Bogenmaß, Periode, Nullstellen, Wertebereich',
+  'aehnliche-dreiecke': 'Ähnlichkeit erkennen, Seiten berechnen, Höhen mit Schatten bestimmen',
+  abweichung: 'Mittelwert, Median, Modalwert, Spannweite, mittlere Abweichung',
+  tabellenkalkulation: 'Zellbezüge, Formeln, SUMME und MITTELWERT, Formeln kopieren',
   kreiswinkel: 'Thales, Umfangswinkel, Mittelpunktswinkel, Sehnenviereck, Sehnen-Tangenten-Winkel',
   kreistangenten: 'Tangente senkrecht zum Radius, Tangentenabschnitte, Winkel zwischen Tangenten',
   kreisteile: 'Kreisbogen, Kreisausschnitt, Rückwärtsrechnen mit π',

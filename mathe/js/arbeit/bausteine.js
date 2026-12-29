@@ -2,17 +2,19 @@
 
 import { aufgabeMitSamen, mitSamen } from '../core/samen.js';
 import { TRAINER } from '../daten.js';
+import { REAL_UEBUNGEN, konkreteArt } from '../schulform.js';
 
 // Themen mit Klassenarbeits-Bausteinen
 import { GENERISCH } from './themen/generisch-liste.js';
 export const THEMEN = {
   'lineare-gleichungssysteme': () => import('./themen/lineare-gleichungssysteme.js'),
   vektoren: () => import('./themen/vektoren.js'),
-  ...Object.fromEntries(Object.keys(GENERISCH).map((id) => [id, () => import('./themen/generisch.js').then((m) => m.generischesThema(id))])),
+  pr: () => import('../pruefung/aufgaben.js'), // Abschlussprüfung Klasse 10
+  ...Object.fromEntries([...Object.keys(GENERISCH), ...Object.keys(REAL_UEBUNGEN)].map((id) => [id, () => import('./themen/generisch.js').then((m) => m.generischesThema(id))])),
 };
 export const hatArbeit = (themaId) => !!THEMEN[themaId];
 // Unterthemen = Übungs-Trainer eines Themas
-const UNTER = { ...GENERISCH, 'lineare-gleichungssysteme': ['lgs', 'text-lgs'], vektoren: ['vektoren', 'matrizen', 'determinante', 'strecketeilen', 'linabh', 'vektorprodukt', 'skalarprodukt', 'text-vektoren'] };
+const UNTER = { ...GENERISCH, ...REAL_UEBUNGEN, 'lineare-gleichungssysteme': ['lgs', 'text-lgs'], vektoren: ['vektoren', 'matrizen', 'determinante', 'strecketeilen', 'linabh', 'vektorprodukt', 'skalarprodukt', 'text-vektoren'] };
 export const unterthemen = (themaId) => UNTER[themaId] || [];
 // passt ein Baustein (oder eine Kurzaufgabe) zur Unterthemen-Auswahl? Ohne Auswahl passt alles;
 // Bausteine ohne Zuordnung (gemischte Aufgaben) gibt es nur ohne Einschränkung
@@ -28,6 +30,7 @@ export async function ladeThema(id) {
 export const TYPEN = {
   kurz: 'Kurzaufgaben', rechnen: 'Rechnen', komplex: 'Komplexaufgabe', text: 'Textaufgabe',
   wahrfalsch: 'Wahr oder falsch', fehler: 'Fehler finden', zuordnen: 'Zuordnen', begruenden: 'Begründen', beispiel: 'Beispiel angeben', bewerten: 'Bewerten',
+  pr1: 'Kurzaufgaben', pr2: 'Pflichtaufgabe', prw: 'Wahlaufgabe', // Abschlussprüfung, siehe js/pruefung/
 };
 
 // „K2“: ohne doppelte Fragen. Alte Links mit „K“ werden weiter genauso erzeugt wie früher.
@@ -124,7 +127,8 @@ export async function materialisiere(id, samen) {
   let aufgabe;
   if (b.quelle) {
     const mod = await TRAINER[b.quelle.trainer]();
-    aufgabe = aufgabeMitSamen(() => mod.neueAufgabe(b.quelle.stufe), samen);
+    const art = b.quelle.real ? konkreteArt(b.quelle.trainer, mod.arten, b.quelle.stufe, null, samen, true) : null;
+    aufgabe = aufgabeMitSamen(() => (art ? mod.neueAufgabe(b.quelle.stufe, art) : mod.neueAufgabe(b.quelle.stufe)), samen);
   } else aufgabe = aufgabeMitSamen(b.erzeuge, samen);
   const teile = sammle(aufgabe, b);
   const pt = teile.reduce((s, t) => s + t.p, 0);

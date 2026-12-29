@@ -84,3 +84,15 @@ Legende: **W** = Werkzeug, **T** = Trainer (Übung mit Schritt-Kontrolle), **eA*
 Der Lehrplan nennt Tabellenkalkulation, dynamische Geometriesoftware, CAS, Wahrscheinlichkeitsrechner und Statistik-Werkzeug – und verlangt, dass alles auch ohne Werkzeug gekonnt wird. Deshalb gilt in jedem Trainer:
 - **Lernmodus:** Werkzeuge erlaubt und eingebettet
 - **Prüfungsmodus:** ohne Werkzeuge, nur Eingabe
+
+---
+
+## Realschule (Sekundarschule, Bildungsgang Realschulabschluss)
+
+Grundlage: Fachlehrplan Mathematik Sekundarschule Sachsen-Anhalt, Stand 01.08.2019. Überarbeitete Lehrpläne sind für das Schuljahr 2027/28 angekündigt, dann `js/schulform.js` abgleichen.
+
+- **Themen:** `REAL_THEMEN` in `js/schulform.js`, 32 Themen für Klasse 5 bis 10. Die ids beginnen mit `r-`, `basis` nennt das passende Gymnasialthema.
+- **Schwierigkeit:** `REAL_ARTEN` legt je Übung fest, welche Aufgabenarten in welchen Stufen zum Plan gehören. Übungen ohne Eintrag bleiben unverändert.
+- **Texte:** abweichende Kurztexte und Anleitungen in `js/trainer/real-texte.js`.
+- **Eigene Übungen:** koerper78, einsetzungsverfahren, einfache-potenzfunktionen, normalparabeln, einfache-sinusfunktion, aehnliche-dreiecke, abweichung, tabellenkalkulation.
+- **Abschlussprüfung Klasse 10:** `js/pruefung/`. Aufbau und Punkte nach den Prüfungen 2023 und 2024 (Bildungsserver Sachsen-Anhalt), die Aufgaben sind selbst geschrieben. Teil 1: 20 min, 8 Punkte, ohne Hilfsmittel. Teil 2: 160 min, drei Pflichtaufgaben mit 24 und eine von drei Wahlaufgaben mit 8 Punkten.

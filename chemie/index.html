@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Chemie</title>
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/app-180.png" />
+  <meta name="apple-mobile-web-app-title" content="Chemie" />
+  <script src="../gemeinsam/dunkel.js" data-leiste="#0f131c"></script>
+  <script src="../gemeinsam/laden.js" data-ziel="#ansicht" data-kopf="#kopf" data-farbe="#c2410c"></script>
+  <link rel="stylesheet" href="../mathe/vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="../mathe/css/basis.css" />
+  <link rel="stylesheet" href="../gemeinsam/nawi/nawi.css" />
+  <link rel="stylesheet" href="../gemeinsam/fachwahl.css" />
+  <link rel="stylesheet" href="../gemeinsam/zettel.css" />
+  <link rel="stylesheet" href="../gemeinsam/tastatur.css" />
+  <link rel="stylesheet" href="../gemeinsam/dunkel.css" />
+  <link rel="stylesheet" href="../gemeinsam/nawi/dunkel.css" />
+  <script src="../mathe/vendor/katex/katex.min.js" defer></script>
+  <script src="../gemeinsam/nawi/vendor/mhchem.min.js" defer></script>
+  <script src="../gemeinsam/zurueck.js"></script>
+  <script src="../gemeinsam/fachwahl.js" data-fach="chemie" defer></script>
+  <script src="../gemeinsam/offline.js" defer></script>
+  <script src="../gemeinsam/sicherung.js" defer></script>
+  <script src="../gemeinsam/teilen.js" defer></script>
+  <script src="../gemeinsam/zettel.js" defer></script>
+  <script src="../gemeinsam/tastatur-belegung.js" defer></script>
+  <script src="../gemeinsam/tastatur.js" defer data-sprache="de" data-standard="text" data-ziffern="zahl" data-akzent="#c2410c" data-akzent-text="#fff" data-haupt="#0f172a" data-kopf="#kopf"></script>
+  <script type="module">
+    import { starte } from '../gemeinsam/nawi/js/app.js';
+    import fach from './fach.js';
+    starte(fach);
+  </script>
+</head>
+<body>
+  <script src="../gemeinsam/nawi/rahmen.js" data-fach="chemie" data-name="Chemie"></script>
+</body>
+</html>

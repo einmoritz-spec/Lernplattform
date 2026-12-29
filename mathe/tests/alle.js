@@ -19,3 +19,5 @@ import './formeln.js';
 import './lesarten.js';
 import './rechner5.js';
 import './stueckweise.js';
+import './schulform.js';
+import './pruefung.js';

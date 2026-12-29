@@ -1,4 +1,6 @@
-import { laden, BEREICHE, JAHRGAENGE, bereich, alleThemen, thema, istFertig, jahrgangVon, TRAINER } from './daten.js';
+import { laden, BEREICHE, JAHRGAENGE, bereich, alleThemen, thema, themaMit, themaHier, istFertig, jahrgangVon, jgTitel, klassen, schulformSetzen, TRAINER } from './daten.js';
+import { istReal, REAL_TITEL, stufenFuer, passendeStufe, artenFuer, konkreteArt, NUR_GYM_WERKZEUGE } from './schulform.js';
+import { kurzVon, erklaerungVon } from './trainer/real-texte.js';
 import { hydrateIcons, icon } from './ui/icons.js';
 import { mitFormeln, formel } from './ui/formel.js';
 import { SchrittAnsicht } from './ui/schritt.js';
@@ -6,11 +8,9 @@ import { Grafik, FARBEN } from './ui/grafik.js';
 import { tex } from './core/ausdruck.js';
 import { einlesenFunktion, funktionTex } from './core/stueckweise.js';
 import { aufgabeMitSamen, neuerSamen } from './core/samen.js';
-import { KURZ } from './trainer/kurz.js';
 import { taschenrechner } from './ui/taschenrechner.js';
 import { hatArbeit } from './arbeit/bausteine.js';
 import { merkeAufgabe, faellige, standDaten, tagNr } from './lernstand.js';
-import { ERKLAERUNGEN as ERKL } from './trainer/erklaerungen.js';
 import { sucheIndex, finde } from './suche.js';
 import { touchHinweise } from './ui/tipp-touch.js';
 import { formelKopieren } from './ui/kopieren.js';
@@ -22,6 +22,7 @@ const SPEICHER = 'mathe:v1';
 
 // ---------- Speicher ----------
 const speicher = (() => { try { return pruefeSpeicher(JSON.parse(localStorage.getItem(SPEICHER)) || {}); } catch { return {}; } })();
+schulformSetzen(speicher.schulform);
 speicher.klasse ??= 10;
 speicher.fortschritt ??= {};
 speicher.zuletzt ??= [];
@@ -103,8 +104,6 @@ function themenKarte(t, { mitBereich = false } = {}) {
   </a>`;
 }
 
-const STUFEN = { leicht: 'Leicht', mittel: 'Mittel', schwer: 'Schwer' };
-
 // alle fertigen Übungen mit ihrem Thema
 const uebungen = () => alleThemen().flatMap((t) => t.module.filter(istFertig).map((m) => ({ m, t })));
 
@@ -112,10 +111,10 @@ function modulKarte({ m, t }) {
   const b = BEREICHE.find((x) => x.id === t.bereich);
   const f = speicher.fortschritt[m.id];
   return `<div class="karte modul" style="--farbe:${b.farbe}">
-    <span class="karte-bereich">Klasse ${JAHRGAENGE.find((j) => j.id === t.jahrgang).titel} · ${b.kurz}</span>
+    <span class="karte-bereich">Klasse ${jgTitel(t.jahrgang)} · ${b.kurz}</span>
     <span class="karte-titel">${m.titel}</span>
     ${f ? `<span class="karte-text">${f.geloest} gelöst${f.ohneHilfe ? ` · ${f.ohneHilfe} ohne Hilfe` : ''}</span>` : ''}
-    <div class="stufen-wahl">${Object.entries(STUFEN).map(([s, n]) => `<a href="#/ueben/${m.id}/${s}" class="stufe">${n}</a>`).join('')}</div>
+    <div class="stufen-wahl">${stufenFuer(m.id).map((s) => `<a href="#/ueben/${m.id}/${s}" class="stufe">${STUFE[s]}</a>`).join('')}</div>
   </div>`;
 }
 
@@ -169,7 +168,8 @@ function start() {
           <span class="woche-link">Lernstand ansehen →</span>
         </a>
       </section>
-      <a class="fit-karte${speicher.fit?.tag === tagNr() ? ' fertig' : ''}" href="#/fit/1"><span class="fit-icon">${icon(speicher.fit?.tag === tagNr() ? 'check' : 'shuffle')}</span><span class="fit-text"><b>Fit bleiben</b><small>${speicher.fit?.tag === tagNr() ? 'Heute geschafft – gern noch einmal' : `${FIT_N} gemischte Aufgaben aus Klasse ${JAHRGAENGE.find((j) => j.id === jg).titel} und davor`}</small></span>${icon('pfeil')}</a>
+      <a class="fit-karte${speicher.fit?.tag === tagNr() ? ' fertig' : ''}" href="#/fit/1"><span class="fit-icon">${icon(speicher.fit?.tag === tagNr() ? 'check' : 'shuffle')}</span><span class="fit-text"><b>Fit bleiben</b><small>${speicher.fit?.tag === tagNr() ? 'Heute geschafft – gern noch einmal' : `${FIT_N} gemischte Aufgaben aus Klasse ${jgTitel(jg)} und davor`}</small></span>${icon('pfeil')}</a>
+      ${istReal() && speicher.klasse >= 9 ? `<a class="fit-karte" href="#/pruefung"><span class="fit-icon">${icon('flagge')}</span><span class="fit-text"><b>Abschlussprüfung</b><small>Probeprüfung und Übungen für das Ende der 10. Klasse</small></span>${icon('pfeil')}</a>` : ''}
       ${weiter.length ? `<section class="start-block">
         <h2>Weitermachen<a href="#/verlauf">${icon('verlauf')}Verlauf</a></h2>
         <div class="weiter-raster">${weiter.map((z) => { const b = bOf(z.t); const f = speicher.fortschritt[z.id]; const [n, ok] = sd.q[z.id] || [0, 0]; const pz = n ? Math.round((ok / n) * 100) : 0; return `<a class="weiter-karte p-${b.id}" href="#/ueben/${z.id}" title="${pz} % ohne Fehler"><span class="weiter-bereich">${b.mini || b.kurz}</span><span class="weiter-titel">${modTitel(z.id)}</span><span class="weiter-balken"><i style="width:${pz}%"></i></span><span class="weiter-info">${f ? `${f.geloest} gelöst` : z.t.titel}</span><button class="weiter-weg" data-weiter-weg="${z.id}" aria-label="Entfernen" data-tip="Entfernen">${icon('close')}</button></a>`; }).join('')}</div>
@@ -191,7 +191,7 @@ function start() {
           <a class="bereich-karte" href="#/b/${b.id}" style="--farbe:${b.farbe}">
             <span class="bereich-kunst">${KUNST[b.id]}</span>
             <span class="bereich-titel">${b.titel}</span>
-            <span class="bereich-zahl">${bereich(b.id).themen.length} Themen<span class="bz-kl"> · Klasse 5–12</span></span>
+            <span class="bereich-zahl">${bereich(b.id).themen.length} Themen<span class="bz-kl"> · Klasse 5–${klassen().at(-1)}</span></span>
           </a>`).join('')}
         </div>
       </section>
@@ -200,7 +200,7 @@ function start() {
 }
 
 // ---------- Verlauf ----------
-const modulInfo = (id) => { const t = alleThemen().find((x) => x.module.some((m) => m.id === id)); return t ? { titel: t.module.find((m) => m.id === id).titel, thema: t, b: BEREICHE.find((b) => b.id === t.bereich) } : null; };
+const modulInfo = (id) => { const t = themaMit(id); return t ? { titel: t.module.find((m) => m.id === id).titel, thema: t, b: BEREICHE.find((b) => b.id === t.bereich) } : null; };
 
 function kennzahlen(e) {
   const sch = Object.values(e.schritte || {});
@@ -273,7 +273,7 @@ function verlaufKarte(e) {
   if (e.art === 'arbeit') {
     const th = (e.themen || []).map((id) => thema(id)?.titel).filter(Boolean).join(', ');
     return `<a class="vl-karte arbeit-karte" href="#/arbeit/ergebnis/${e.eid}" style="--farbe:#7c3aed">
-      <span class="vl-oben"><span class="vl-titel">${icon('liste')}Klassenarbeit</span><span class="vl-zeit">${zeitText(e.zeit)}</span></span>
+      <span class="vl-oben"><span class="vl-titel">${icon('liste')}${{ pr: 'Probeprüfung', pr1: 'Prüfungsteil 1', pra: 'Prüfungsaufgabe' }[e.x] || 'Klassenarbeit'}</span><span class="vl-zeit">${zeitText(e.zeit)}</span></span>
       <span class="vl-text">${th}</span>
       <span class="vl-unten"><span class="vl-status arbeit">${e.p} von ${e.max} P · ${e.prozent} %</span></span>
       <button class="vl-weg" data-weg="${e.eid}" aria-label="Entfernen" data-tip="Entfernen">${icon('close')}</button>
@@ -399,7 +399,8 @@ const uebungenVon = (t) => t.module.filter(istFertig);
 const werkzeugeVon = (t) => t.module.map((m) => WERKZEUGE[m.titel]).filter((w, i, l) => w && l.findIndex((x) => x?.href === w.href) === i);
 const arbeitVon = (t) => (hatArbeit(t.id) ? { href: `#/arbeit/t/${t.id}`, icon: 'liste', text: 'Klassenarbeit' } : null);
 const werkzeugKnoepfe = (w, mitText = false) => (w.length ? `<span class="wz-knoepfe${mitText ? ' mit-text' : ''}">${w.map((x) => `<a href="${x.href}" class="wz-knopf" ${mitText ? '' : `data-tip="${x.text}" `}aria-label="${x.text}">${icon(x.icon)}${mitText ? `<span>${x.text}</span>` : ''}</a>`).join('')}</span>` : '');
-const stufeVon = (id) => speicher.stufen?.[id] || 'mittel';
+const stufeVon = (id) => passendeStufe(id, speicher.stufen?.[id] || 'mittel');
+const werkzeugDa = (id) => !istReal() || !NUR_GYM_WERKZEUGE.includes(id);
 
 function fortschrittRing(t) {
   const u = uebungenVon(t), n = u.filter((m) => speicher.fortschritt[m.id]?.geloest).length;
@@ -410,11 +411,11 @@ function fortschrittRing(t) {
 function uebungZeile(m, { mitStufen = false } = {}) {
   const f = speicher.fortschritt[m.id];
   const stand = f?.geloest ? `<span class="uz-stand">${icon('check')}${f.geloest}</span>` : '';
-  const stufen = mitStufen ? `<span class="uz-stufen">${['leicht', 'mittel', 'schwer'].map((s) => `<a href="#/ueben/${m.id}/${s}" class="s-${s}${stufeVon(m.id) === s && f ? ' zuletzt' : ''}">${STUFE[s]}</a>`).join('')}</span>` : '';
+  const stufen = mitStufen ? `<span class="uz-stufen">${stufenFuer(m.id).map((s) => `<a href="#/ueben/${m.id}/${s}" class="s-${s}${stufeVon(m.id) === s && f ? ' zuletzt' : ''}">${STUFE[s]}</a>`).join('')}</span>` : '';
   return `<div class="uz${mitStufen ? ' gross' : ''}">
     <a class="uz-haupt" href="#/ueben/${m.id}/${stufeVon(m.id)}">
       <span class="uz-icon">${icon(m.id.startsWith('text-') ? 'buch' : 'trainer')}</span>
-      <span class="uz-text"><b>${m.titel}</b><small>${KURZ[m.id] || ''}</small></span>
+      <span class="uz-text"><b>${m.titel}</b><small>${kurzVon(m.id)}</small></span>
       ${stand}
       ${mitStufen ? '' : icon('pfeil')}
     </a>${stufen}</div>`;
@@ -436,9 +437,9 @@ function bereichSeite(bid, jg) {
   const b = bereich(bid), bm = BEREICHE.find((x) => x.id === bid);
   const themen = b.themen.filter((t) => t.jahrgang === jg).map((t) => ({ ...t, bereich: bid }));
   ansicht.innerHTML = `<section class="bereich-seite" style="--farbe:${bm.farbe}">
-    <div class="bs-kopf"><h1>${bm.titel}</h1><span>Klasse ${JAHRGAENGE.find((j) => j.id === jg).titel}</span></div>
+    <div class="bs-kopf"><h1>${bm.titel}</h1><span>Klasse ${jgTitel(jg)}</span></div>
     ${themen.length ? `<div class="bs-themen">${themen.map(themaBlock).join('')}</div>`
-      : `<p class="leer">In Klasse ${JAHRGAENGE.find((j) => j.id === jg).titel} gibt es hier keine eigenen Themen.</p>`}
+      : `<p class="leer">In Klasse ${jgTitel(jg)} gibt es hier keine eigenen Themen.</p>`}
   </section>`;
 }
 
@@ -447,14 +448,14 @@ function themaSeite(id) {
   if (!t) return start();
   const b = BEREICHE.find((x) => x.id === t.bereich);
   const u = uebungenVon(t), ka = arbeitVon(t);
-  const w = [...(u.some((m) => ERKL[m.id]) ? [{ href: `#/spick/${t.id}`, icon: 'buch', text: 'Spickzettel' }] : []), ...werkzeugeVon(t)];
+  const w = [...(u.some((m) => erklaerungVon(m.id)) ? [{ href: `#/spick/${t.id}`, icon: 'buch', text: 'Spickzettel' }] : []), ...werkzeugeVon(t)];
   const anwenden = u.filter((m) => m.id.startsWith('text-')), lernen = u.filter((m) => !m.id.startsWith('text-'));
   const ids = new Set(u.map((m) => m.id));
   const zuletzt = speicher.verlauf.filter((e) => e.art === 'aufgabe' && ids.has(e.id)).slice(0, 6);
   const geloest = u.reduce((a, m) => a + (speicher.fortschritt[m.id]?.geloest || 0), 0);
   ansicht.innerHTML = `<section class="thema-seite" style="--farbe:${b.farbe}">
     <div class="ts-kopf">
-      <a class="ts-zurueck" href="#/b/${t.bereich}/${t.jahrgang}">${icon('zurueck')}${b.kurz} · Klasse ${JAHRGAENGE.find((j) => j.id === t.jahrgang).titel}</a>
+      <a class="ts-zurueck" href="#/b/${t.bereich}/${t.jahrgang}">${icon('zurueck')}${b.kurz} · Klasse ${jgTitel(t.jahrgang)}</a>
       <div class="ts-titel">
         <span><h1>${t.titel}</h1><p>${t.inhalte}</p></span>
         ${u.length ? `<span class="ts-zahlen">${fortschrittRing(t)}<span><b>${geloest}</b> Aufgaben gelöst</span></span>` : ''}
@@ -490,11 +491,18 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
   const arten = tr.arten || null;
   let art = arten ? (fit ? 'mix' : artWahl || rueckblick?.art || speicher.arten?.[id] || 'mix') : null;
   if (arten && art !== 'mix' && !arten.some((a) => a.id === art)) art = 'mix';
-  const t = alleThemen().find((x) => x.module.some((m) => m.id === id));
+  // Realschulgang: nur Aufgabenarten und Stufen aus dem Lehrplan. Verlauf und geteilte Aufgaben bleiben, wie sie waren.
+  const wieGeteilt = !!rueckblick || (festSamen != null && !fit);
+  const wahlArten = artenFuer(id, arten);
+  if (arten && art !== 'mix' && !artWahl && !wieGeteilt && !wahlArten.some((a) => a.id === art)) art = 'mix';
+  if (!wieGeteilt) stufe = passendeStufe(id, stufe, art);
+  const titel = (istReal() && REAL_TITEL[id]) || tr.titel;
+  const t = themaMit(id);
+  if (!t) return start();
   if (!rueckblick && !fit) { speicher.zuletzt = [id, ...speicher.zuletzt.filter((z) => z !== id)].slice(0, 5); speicher.zuletztZeit[id] = Date.now(); (speicher.stufen ||= {})[id] = stufe; sichern(); }
   const rb = rueckblick;
 
-  const f0 = speicher.fortschritt[id];
+  const stufenLinks = () => (wieGeteilt ? tr.stufen : stufenFuer(id, art)).map((s) => `<a href="#/ueben/${id}/${s}" class="${s === stufe ? 'aktiv' : ''}">${STUFE[s]}</a>`).join('');
   const zurueckZiel = rb ? '#/verlauf' : fit ? '#/' : `#/t/${t.id}`;
   ansicht.innerHTML = `<section class="ueben${rb ? ' rueckblick' : ''}" style="--farbe:${BEREICHE.find((x) => x.id === t.bereich).farbe}">
     <div class="ueben-leiste">
@@ -502,10 +510,10 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
         <a class="ul-zurueck" href="${zurueckZiel}" aria-label="Zurück" data-tip="Zurück (Esc)">${icon('zurueck')}</a>
         <div class="ul-titel">
           <span class="ul-ober">${rb ? `Verlauf · ${tagText(rb.zeit)}, ${zeitText(rb.zeit)}` : fit ? `Fit bleiben · ${fit.n} von ${FIT_N}` : t.titel}</span>
-          <h1>${tr.titel}${rb ? `<span class="rb-status ${statusVon(rb).klasse}">${statusVon(rb).text}</span>` : `<span class="zaehler" id="zaehler"></span>`}</h1>
+          <h1>${titel}${rb ? `<span class="rb-status ${statusVon(rb).klasse}">${statusVon(rb).text}</span>` : `<span class="zaehler" id="zaehler"></span>`}</h1>
         </div>
       </div>
-      <div class="ul-mitte">${rb ? `<span class="ul-stufe">${STUFE[stufe]}</span>` : fit ? `<span class="ul-stufe">${t.titel}</span>` : `<div class="segment">${tr.stufen.map((s) => `<a href="#/ueben/${id}/${s}" class="${s === stufe ? 'aktiv' : ''}">${STUFE[s]}</a>`).join('')}</div>`}${rb && art && art !== 'mix' ? `<span class="ul-stufe">${arten.find((a) => a.id === art)?.titel || ''}</span>` : ''}</div>
+      <div class="ul-mitte">${rb ? `<span class="ul-stufe">${STUFE[stufe]}</span>` : fit ? `<span class="ul-stufe">${t.titel}</span>` : `<div class="segment" id="stufenWahl">${stufenLinks()}</div>`}${rb && art && art !== 'mix' ? `<span class="ul-stufe">${arten.find((a) => a.id === art)?.titel || ''}</span>` : ''}</div>
       <div class="ul-rechts">
         <button class="ul-knopf" id="knopfWie" data-tip="Vorgehen mit Beispiel">${icon('buch')}<span>Anleitung</span></button>
         ${rb ? '' : `<button class="ul-knopf" id="knopfMuster" data-tip="Alle Schritte mit Lösung zeigen">${icon('liste')}<span>Musterlösung</span></button>`}
@@ -541,7 +549,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     const f = speicher.fortschritt[id] || {};
     $('#zaehler').innerHTML = f.geloest ? `${icon('check')}<span>${f.geloest}</span>` : '';
   };
-  const { ERKLAERUNGEN } = await import('./trainer/erklaerungen.js');
+  const erklaerung = erklaerungVon(id);
   const { wozuVon, FREI } = await import('./trainer/wozu.js');
   let modus = speicher.modus === 'frei' && FREI[id] ? 'frei' : 'schritte', nurAnsehen = false;
   // „Im Löser“-Knopf je Schritt: Aufgabe (oder Teilaufgabe) in den Löser übernehmen
@@ -573,7 +581,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     };
   };
   const ansichtSchritte = new SchrittAnsicht($('#schritte'), {
-    erklaerung: ERKLAERUNGEN[id] || null, titel: tr.titel, mitLeiste: false, loeserLink,
+    erklaerung, titel, mitLeiste: false, loeserLink,
     wozu: (sid, ids) => wozuVon(id, sid, ids),
     frei: rb ? null : FREI[id] || null,
     onModus: (m, { muster = false, nurAnsehen: ansehen = false } = {}) => {
@@ -585,7 +593,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       if (rb || nurAnsehen) return;
       if (!eintrag) {
         const tx = Array.isArray(aufgabe.tex) ? aufgabe.tex.slice(0, 3) : aufgabe.tex || '';
-        eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: ohneBild(aufgabe.text), tex: tx, ...(art && art !== 'mix' ? { aart: art } : {}) };
+        eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: ohneBild(aufgabe.text), tex: tx, ...(dieArt && dieArt !== 'mix' ? { aart: dieArt } : {}) };
         inVerlauf(eintrag);
       }
       Object.assign(eintrag, { ende: Date.now(), schritte: p.schritte, reihenfolge: p.reihenfolge, muster: p.muster, fertig: p.fertig, tipps: p.tipps, aufgedeckt: p.aufgedeckt });
@@ -602,7 +610,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       grafikPlatz();
     },
     onFertig: ({ ohneHilfe, nurMelden, nochmal, aehnlich }) => {
-      if (nochmal) { const ziel = `#/ueben/${id}/${stufe}/${samen}${art && art !== 'mix' ? `/${art}` : ''}`; if (location.hash === ziel) zeige(); else location.hash = ziel; return; }
+      if (nochmal) { const ziel = `#/ueben/${id}/${stufe}/${samen}${dieArt && dieArt !== 'mix' ? `/${dieArt}` : ''}`; if (location.hash === ziel) zeige(); else location.hash = ziel; return; }
       if (aehnlich) { location.hash = `#/ueben/${id}/${stufe}`; return; }
       if (nurMelden) {
         if (nurAnsehen) return;
@@ -616,25 +624,28 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       neu();
     },
   });
-  let samen, eintrag = null, ersteRunde = true, lauf = null;
+  let samen, dieArt = art, eintrag = null, ersteRunde = true, lauf = null;
   const neu = async () => {
     samen = ersteRunde && festSamen != null ? festSamen : neuerSamen();
+    dieArt = wieGeteilt && samen === festSamen || rb ? art : konkreteArt(id, arten, stufe, art, samen);
     ersteRunde = false; eintrag = null; nurAnsehen = false;
-    lauf = meldeLauf({ u: id, t: tr.titel, th: t.titel, st: stufe });
+    lauf = meldeLauf({ u: id, t: titel, th: t.titel, st: stufe });
     await zeigeAufgabe();
   };
   // Aufgabe (zum aktuellen Samen) anzeigen – auch beim Wechsel zwischen „Schritt für Schritt“ und „Frei lösen“
-  const erzeuge = () => aufgabeMitSamen(() => (arten ? tr.neueAufgabe(stufe, art) : tr.neueAufgabe(stufe)), samen);
+  const erzeuge = () => aufgabeMitSamen(() => (arten ? tr.neueAufgabe(stufe, dieArt) : tr.neueAufgabe(stufe)), samen);
   const zeigeAufgabe = async ({ muster = false } = {}) => {
     aufgabe = erzeuge();
     ansichtSchritte.starte(aufgabe, { rueckblick: rb, modus, kopie: erzeuge });
     // Aufgabenart wählen: kleines Auswahlfeld oben in der Aufgabenkarte
     if (arten && !rb && !fit) {
-      $('#schritte .aufgabe-optionen')?.insertAdjacentHTML('afterbegin', `<label class="aufgabe-art" data-tip="Aufgabenart wählen">${icon('liste')}<select id="artWahl" aria-label="Aufgabenart"><option value="mix">Alle Aufgabenarten</option>${arten.map((a) => `<option value="${a.id}"${a.id === art ? ' selected' : ''}>${a.titel}</option>`).join('')}</select></label>`);
+      $('#schritte .aufgabe-optionen')?.insertAdjacentHTML('afterbegin', `<label class="aufgabe-art" data-tip="Aufgabenart wählen">${icon('liste')}<select id="artWahl" aria-label="Aufgabenart"><option value="mix">Alle Aufgabenarten</option>${(wahlArten.some((a) => a.id === art) || art === 'mix' ? wahlArten : arten).map((a) => `<option value="${a.id}"${a.id === art ? ' selected' : ''}>${a.titel}</option>`).join('')}</select></label>`);
       $('#artWahl').addEventListener('change', (e) => {
         art = e.target.value;
         (speicher.arten ||= {})[id] = art; sichern();
-        if (festSamen != null) { location.hash = `#/ueben/${id}/${stufe}`; return; }
+        const st = passendeStufe(id, stufe, art);
+        if (festSamen != null || st !== stufe) { location.hash = `#/ueben/${id}/${st}`; return; }
+        $('#stufenWahl').innerHTML = stufenLinks();
         neu();
       });
     }
@@ -661,7 +672,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     if (muster) ansichtSchritte.musterloesung();
   };
   const wie = $('#knopfWie');
-  if (ERKLAERUNGEN[id]) wie.onclick = () => ansichtSchritte.zeigeErklaerung(); else wie.remove();
+  if (erklaerung) wie.onclick = () => ansichtSchritte.zeigeErklaerung(); else wie.remove();
   $('#knopfMuster')?.addEventListener('click', () => ansichtSchritte.musterloesung());
   if (!rb && !fit) $('#neueAufgabe').onclick = () => { if (festSamen != null) { location.hash = `#/ueben/${id}/${stufe}`; return; } neu(); };
   zaehler();
@@ -686,7 +697,7 @@ function fitAufgaben(runde) {
     const bevorzugt = x.m.find((m) => wdh.has(m.id));
     const m = bevorzugt || mischen(x.m)[0];
     benutzt.add(x.t.id);
-    aus.push({ id: m.id, stufe: speicher.stufen?.[m.id] || 'mittel' });
+    aus.push({ id: m.id, stufe: stufeVon(m.id) });
   }
   return aus;
 }
@@ -708,7 +719,7 @@ async function fitSeite(n) {
 // ---------- Spickzettel: alle Merkkästen eines Themas auf einer Seite ----------
 function spickSeite(id) {
   const t = thema(id), b = BEREICHE.find((x) => x.id === t.bereich);
-  const karten = t.module.filter((m) => istFertig(m) && ERKL[m.id]).map((m) => `<article class="spick-karte"><h2><a href="#/ueben/${m.id}">${m.titel}</a></h2>${ERKL[m.id].bild ? `<div class="erklaer-bild">${ERKL[m.id].bild}</div>` : ''}<ul>${ERKL[m.id].punkte.map((p) => `<li>${mitFormeln(p)}</li>`).join('')}</ul>${ERKL[m.id].beispiel ? `<div class="erklaer-beispiel"><span>Beispiel</span>${mitFormeln(ERKL[m.id].beispiel)}</div>` : ''}</article>`).join('');
+  const karten = t.module.filter((m) => istFertig(m) && erklaerungVon(m.id)).map((m) => `<article class="spick-karte"><h2><a href="#/ueben/${m.id}">${m.titel}</a></h2>${erklaerungVon(m.id).bild ? `<div class="erklaer-bild">${erklaerungVon(m.id).bild}</div>` : ''}<ul>${erklaerungVon(m.id).punkte.map((p) => `<li>${mitFormeln(p)}</li>`).join('')}</ul>${erklaerungVon(m.id).beispiel ? `<div class="erklaer-beispiel"><span>Beispiel</span>${mitFormeln(erklaerungVon(m.id).beispiel)}</div>` : ''}</article>`).join('');
   ansicht.innerHTML = `<section class="spick" style="--farbe:${b.farbe}">
     <div class="spick-kopf"><a class="ts-zurueck" href="#/t/${t.id}">${icon('zurueck')}${t.titel}</a><div><h1>Spickzettel</h1><button class="ul-knopf" id="spickDruck" data-tip="Drucken">${icon('liste')}<span>Drucken</span></button></div><p>${t.titel}</p></div>
     ${karten ? `<div class="spick-raster">${karten}</div>` : '<p class="leer">Für dieses Thema gibt es noch keinen Spickzettel.</p>'}
@@ -767,24 +778,26 @@ function zuruecksetzen() {
 if (window.LP_ZURUECK) LP_ZURUECK.eltern = () => {
   const r = leseRoute(), t = (id) => thema(id);
   if (r.seite === 'thema') return `#/b/${r.bereich}/${r.jahrgang}`;
-  if (r.seite === 'ueben') { const th = alleThemen().find((x) => x.module.some((m) => m.id === r.id)); return th ? `#/t/${th.id}` : '#/'; }
+  if (r.seite === 'ueben') { const th = themaMit(r.id); return th ? `#/t/${th.id}` : '#/'; }
   if (r.seite === 'spick') return t(r.id) ? `#/t/${r.id}` : '#/';
   if (r.seite === 'rueckblick') return '#/verlauf';
-  if (r.seite === 'arbeit' && r.teile.length) return '#/arbeit';
+  if (r.seite === 'arbeit' && r.teile.length) return ansicht.querySelector('.zurueck[href="#/pruefung"]') || (speicher.arbeiten?.laufend?.pruefung && speicher.arbeiten.laufend.code === r.teile[0]) ? '#/pruefung' : '#/arbeit';
+  if (r.seite === 'pruefung' && r.teile.length) return '#/pruefung';
   if (r.seite === 'nachhilfe' && r.teile.length) return '#/nachhilfe';
   return '#/';
 };
 function leseRoute() {
   const teile = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
   if (teile[0] === 'b' && bereich(teile[1])) return { seite: 'bereich', bereich: teile[1], jahrgang: JAHRGAENGE.some((j) => j.id === teile[2]) ? teile[2] : jahrgangVon(speicher.klasse) };
-  if (teile[0] === 't' && thema(teile[1])) { const t = thema(teile[1]); return { seite: 'thema', id: t.id, bereich: t.bereich, jahrgang: t.jahrgang }; }
+  if (teile[0] === 't' && thema(teile[1])) { const t = themaHier(teile[1]) || thema(teile[1]); return { seite: 'thema', id: t.id, bereich: t.bereich, jahrgang: t.jahrgang }; }
   if (teile[0] === 'ueben') {
-    const t = alleThemen().find((x) => x.module.some((m) => m.id === teile[1]));
+    const t = themaMit(teile[1]);
     const mitSamen = /^\d+$/.test(teile[3] || '');
     return { seite: 'ueben', id: teile[1], stufe: stufeOk(teile[2]), samen: mitSamen ? +teile[3] : null, art: (mitSamen ? teile[4] : teile[3]) || null, bereich: t?.bereich };
   }
   if (teile[0] === 'fit') return { seite: 'fit', n: +teile[1] || 1 };
-  if (teile[0] === 'spick' && thema(teile[1])) return { seite: 'spick', id: teile[1] };
+  if (teile[0] === 'spick' && thema(teile[1])) return { seite: 'spick', id: (themaHier(teile[1]) || thema(teile[1])).id };
+  if (teile[0] === 'pruefung') return { seite: 'pruefung', teile: teile.slice(1) };
   if (teile[0] === 'arbeit') return { seite: 'arbeit', teile: teile.slice(1) };
   if (teile[0] === 'lernstand') return { seite: 'lernstand' };
   if (teile[0] === 'nachhilfe') return { seite: 'nachhilfe', teile: teile.slice(1) };
@@ -818,6 +831,7 @@ async function zeigeSeite() {
   if (r.seite === 'nachhilfe') await (await import('./nachhilfe/index.js')).nachhilfeSeite(ansicht, r.teile, { speicher, sichern, flash });
   if (r.seite === 'lernstand') await (await import('./lernstand.js')).lernstandSeite(ansicht, { speicher, flash });
   if (r.seite === 'stand') await (await import('./lernstand.js')).geteilteSeite(ansicht, r.code);
+  if (r.seite === 'pruefung') { const m = await import('./pruefung/index.js'); aufraeumen = (await m.pruefungSeite(ansicht, r.teile, arbeitKtx)) || null; }
   if (r.seite === 'arbeit') { const m = await import('./arbeit/index.js'); const f = await m.arbeitSeite(ansicht, r.teile, arbeitKtx); aufraeumen = f || null; }
   if (r.seite === 'rueckblick') {
     const e = speicher.verlauf.find((x) => x.eid === r.eid);
@@ -851,13 +865,14 @@ const SUCHE_EXTRA = [
   { titel: 'Wegweiser: Gleichungen lösen', stich: 'wegweiser schaubild flussdiagramm entscheidungsbaum welches verfahren gleichung loesen loesungsweg', href: '#/werkzeug/wegweiser', icon: 'pfeil' },
   { titel: 'Grafisches Ableiten', stich: 'ableiten ableitung steigung tangente', href: '#/werkzeug/ableiten', icon: 'tangent' },
   { titel: 'Klassenarbeit', stich: 'klassenarbeit uebungsarbeit test pruefung klausur', href: '#/arbeit', icon: 'liste' },
+  { titel: 'Abschlussprüfung Klasse 10', stich: 'abschlusspruefung pruefung probepruefung realschulabschluss abschluss pruefungsvorbereitung zehnte', href: '#/pruefung', icon: 'flagge', nurReal: true },
   { titel: 'Lernstand', stich: 'fortschritt wiederholung wiederholen schwaechen', href: '#/lernstand', icon: 'flagge' },
   { titel: 'Verlauf', stich: 'verlauf gerechnet zuletzt', href: '#/verlauf', icon: 'verlauf' },
   { titel: 'Taschenrechner', stich: 'rechner taschenrechner rechnen', href: '#rechner', icon: 'rechner', aktion: 'rechner' },
 ];
 let sucheDocs = null;
 function sucheZeigen(q) {
-  sucheDocs ||= sucheIndex({ themen: alleThemen(), bereiche: BEREICHE, jahrgaenge: JAHRGAENGE, werkzeuge: WERKZEUGE, extra: SUCHE_EXTRA, istFertig, kurz: KURZ });
+  sucheDocs ||= sucheIndex({ themen: alleThemen(), bereiche: BEREICHE, jahrgaenge: JAHRGAENGE, werkzeuge: WERKZEUGE, extra: SUCHE_EXTRA.filter((x) => (x.nurReal ? istReal() : werkzeugDa(x.href.split('/').pop()))), istFertig, kurz: Object.fromEntries(alleThemen().flatMap((t) => t.module).filter((m) => m.id).map((m) => [m.id, kurzVon(m.id)])) });
   const jg = jahrgangVon(speicher.klasse);
   let liste = q.trim() ? finde(sucheDocs, q, jg) : sucheDocs.filter((d) => d.art === 'thema' && d.jg === jg);
   liste = liste.slice(0, 14);
@@ -879,11 +894,30 @@ function sucheOeffne(a) {
   location.hash = a.getAttribute('href');
 }
 
+// ---------- Schulform ----------
+const formKnoepfe = () => [['gym', 'Gymnasium'], ['real', 'Realschule']].map(([f, n]) => `<button type="button" data-form="${f}" aria-pressed="${(f === 'real') === istReal()}">${n}</button>`).join('');
+function formAnzeigen() {
+  document.body.dataset.schulform = istReal() ? 'real' : 'gym';
+  $('#formWahl').innerHTML = formKnoepfe();
+  document.querySelectorAll('[data-nur]').forEach((x) => { x.hidden = (x.dataset.nur === 'real') !== istReal(); });
+}
+function formWechseln(f) {
+  if ((f === 'real') === istReal()) return;
+  speicher.schulform = f;
+  schulformSetzen(f);
+  if (!klassen().includes(speicher.klasse)) speicher.klasse = klassen().at(-1);
+  sichern();
+  sucheDocs = null;
+  formAnzeigen();
+  flash(istReal() ? 'Realschule, Klasse 5 bis 10' : 'Gymnasium, Klasse 5 bis 12');
+  if (location.hash.startsWith('#/pruefung')) location.hash = '#/'; else zeige();
+}
+
 // ---------- Klasse ----------
 function klasseWahl() {
   const w = $('#klasseWahl');
   if (!w.hidden) { w.hidden = true; return; }
-  w.innerHTML = [5, 6, 7, 8, 9, 10, 11, 12].map((k) => `<button data-k="${k}" class="${k === speicher.klasse ? 'aktiv' : ''}">${k}</button>`).join('');
+  w.innerHTML = `${klassen().map((k) => `<button data-k="${k}" class="${k === speicher.klasse ? 'aktiv' : ''}">${k}</button>`).join('')}<div class="schulform" role="group" aria-label="Schulform">${formKnoepfe()}</div>`;
   const r = $('#knopfKlasse').getBoundingClientRect();
   w.style.top = `${r.bottom + 6}px`;
   w.style.right = `${Math.max(8, innerWidth - r.right)}px`;
@@ -900,6 +934,7 @@ async function init() {
   touchHinweise();
   if (document.fonts) document.fonts.ready.then(reiterPruefen);
   await laden();
+  formAnzeigen();
   window.addEventListener('hashchange', zeige);
   const RW_LISTE = [
     ['bruch', 'Bruch', '⅔'], ['prozent', 'Prozent', '%'], ['zahlen', 'Zahlen', '№'], ['lgs', 'Gleichungssystem', '⎨'], ['loeser', 'Gleichungen & Terme', '𝑥'],
@@ -908,10 +943,10 @@ async function init() {
   ].map(([id, text, ik]) => ({ id, text, ik, lade: RECHNER[id] }));
   const rechner = taschenrechner({
     speicher, sichern,
-    werkzeuge: [...RW_LISTE,
+    werkzeuge: () => [...RW_LISTE,
       { id: 'grafik', text: 'Grafik ↗', ik: '📈', href: '#/werkzeug/grafik' },
       { id: '3d', text: '3D ↗', ik: '◈', href: '#/werkzeug/3d' },
-      { id: 'ableiten', text: 'Grafisches Ableiten ↗', ik: '⤴', href: '#/werkzeug/ableiten' }],
+      { id: 'ableiten', text: 'Grafisches Ableiten ↗', ik: '⤴', href: '#/werkzeug/ableiten' }].filter((w) => werkzeugDa(w.id)),
   });
   const menue = $('#werkzeugMenue'), menueKnopf = $('#knopfMenue');
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute('aria-expanded', 'false'); menueKnopf.classList.remove('offen'); };
@@ -928,7 +963,7 @@ async function init() {
     menue.querySelectorAll('[data-r]').forEach((x) => x.classList.toggle('aktiv', !!aktiv && (aktiv === x.dataset.r || (x.dataset.r === 'loeser' && ['terme', 'quadratisch'].includes(aktiv)))));
     menue.hidden = false; menueKnopf.setAttribute('aria-expanded', 'true'); menueKnopf.classList.add('offen');
   };
-  menue.addEventListener('click', (e) => { if (e.target.closest('a, button')) menueZu(); });
+  menue.addEventListener('click', (e) => { const f = e.target.closest('[data-form]'); if (e.target.closest('a, button')) menueZu(); if (f) formWechseln(f.dataset.form); });
   // Bildschirmtastatur (gemeinsam/tastatur.js): an/aus, nur auf Touch-Geräten
   const kbKnopf = $('#knopfTastatur'), kb = window.Bildschirmtastatur;
   if (kbKnopf && kb?.verfuegbar) {
@@ -955,6 +990,8 @@ async function init() {
   $('#knopfSuche').onclick = sucheOeffnen;
   $('#knopfKlasse').onclick = klasseWahl;
   $('#klasseWahl').addEventListener('click', (e) => {
+    const f = e.target.closest('[data-form]');
+    if (f) { $('#klasseWahl').hidden = true; formWechseln(f.dataset.form); return; }
     const b = e.target.closest('[data-k]');
     if (!b) return;
     speicher.klasse = +b.dataset.k; sichern();
