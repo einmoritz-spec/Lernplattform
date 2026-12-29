@@ -18,7 +18,7 @@ const kopf = (o, winter) => {
 };
 module.exports = {
   id: "bachstelze", name: "Bachstelze", laenge_cm: 18, sparen: 1.35,
-  gestalt: { rumpf: [1.20, .74, .77], haltung: 7, kopf: .76, hals: [.36, .40], ruecken: .5, kehle: .15, scheitel: .03, stirn: .04, bein: 1.2, beindicke: .62, zehe: 1.05 },
+  gestalt: { rumpf: [1.20, .74, .77], haltung: 7, kopf: .76, hals: [0.28, 0.3], ruecken: 0.4, nacken: 0.85, kehle: .15, scheitel: .03, stirn: .04, bein: 1.2, beindicke: .62, zehe: 1.05 },
   schwanz: { l: 2.3, b: .62, winkel: -34 }, fluegel: { l: 1.34, spitz: 0, hoch: .5, fall: -.12, g: 1.15 },
   schnabel: { l: 1.0, h: .68, b: .7, oben: [30, 30, 34], unten: [44, 44, 48] }, auge: { r: 1.02, iris: [30, 20, 16], ring: [40, 36, 36] }, beinfarbe: [42, 38, 38], krallen: [30, 28, 28],
   farben: { ruecken: GR, schulter: GR, buerzel: [78, 80, 86], oberschwanz: [36, 36, 40], bauch: [228, 227, 224], brust: [220, 219, 216], flanke: [156, 158, 162], steiss: [232, 231, 228], hose: [180, 180, 180], nacken: GR, halsseite: [200, 200, 200], kopf: GR, ring: WE },
