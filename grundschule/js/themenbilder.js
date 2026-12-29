@@ -26,6 +26,10 @@ const DA = {
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //
   gestalten: "abschluss begruessung beobachtungen bewegung did-aktivierung did-ausserschulisch did-begabung did-bewegung did-bilderbuch did-bne did-darstellungen did-daz did-diagnose did-differenzierung did-digital did-elternarbeit did-gespraech did-inklusion did-ki did-kooperativ did-lernstrategien did-methoden did-schulrecht did-sichern did-spiele did-sprache did-uebergaenge einstieg gruppen jahr jahreskreis klassenfuehrung kooperativ planung ruhe spiele tagesrituale vertretung",
+  //
+  // ---------- Referendariat (Stationen) ----------
+  //
+  referendariat: "ausbildung besuch bewerbung entwurf lehrprobe muendlich pruefung unterlagen",
 };
 const da = new Set(Object.entries(DA).flatMap(([f, l]) => l.split(" ").filter(Boolean).map(id => f + "/" + id)));
 window.Themenbild = { von: t => { const k = t && t.fach + "/" + t.id; return da.has(k) ? { src: `bilder/themen/${k}.svg`, q: `bilder/themen/${k}-q.svg` } : null; } };

@@ -11,7 +11,12 @@ Eigenständige Seite (`sudoku/`): Wer den Link bekommt, sieht nur das Spiel, ohn
 | `js/vorrat.js` | erzeugter Vorrat an Rätseln, nicht von Hand ändern |
 | `js/stand.js` | Speicher (`sudoku.v1`), Züge, neue Rätsel, Rätsel des Tages, Statistik |
 | `js/tipp.js` | Texte und Hervorhebungen der Tipps |
+| `js/tisch.js` | Schreibtisch der Startseite: Zeichnungen je Jahreszeit, Tageszeit nach dem Sonnenstand |
 | `js/app.js` | Anzeige und Eingabe |
+
+## Schreibtisch
+
+Was auf dem Tisch liegt, richtet sich nach der Jahreszeit (Winter ab Dezember, Frühling ab März, Sommer ab Juni, Herbst ab September), das Licht nach der Uhr des Geräts: Morgen, Tag, Abend, Nacht, gerechnet aus Sonnenauf- und -untergang in der Mitte Deutschlands. Die Zeichnungen stehen in `js/tisch.js`, Farben und Licht in `sudoku.css` unter `data-jahr` und `data-zeit`. Das dunkle Design zeigt dieselbe Stimmung gedämpft.
 
 ## Schwierigkeit
 

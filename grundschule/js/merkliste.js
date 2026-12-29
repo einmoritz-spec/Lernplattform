@@ -50,6 +50,14 @@
     for (const xs of Object.values(alle)) for (const z of xs) { const x = ThemaBlaetter.eintrag(z); if (x.key === key) { await beispiele(); return ThemaBlaetter.oeffne(x); } }
   }
 
+  /* Noch nichts gemerkt: Szene über die ganze Seite (js/leer-szene.js) mit Wegen dorthin, wo es Lesezeichen gibt */
+  function leer(ziel) {
+    ziel.innerHTML = `<div class="seite mz-leer-kopf"><div class="bereich-titel"><h2>Merkliste</h2></div></div>
+      <div class="mz-leer"><b>Noch nichts gemerkt</b><p>Tippe auf das Lesezeichen <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg> und du findest es hier wieder.</p>
+      <div class="ls-wege"><a class="haupt" href="#/blaetter">Fertige Blätter</a><a href="#/gestalten/planung/beispiele">Beispielstunden</a><a href="#/gestalten">Klassenleben</a></div></div>`;
+    const el = ziel.querySelector(".mz-leer"); el.style.setProperty("--ls-top", Math.round(el.getBoundingClientRect().top + scrollY) + "px"); LeerSzene.an(el, "merkliste");
+  }
+
   /* ctx: { Z, klassenleben, klBereit, karte, kern, da } */
   async function seite(ziel, ctx) {
     const alle = await eintraege(ctx), nur = art => alle.filter(x => x.art === art);
@@ -57,12 +65,12 @@
     if (kl.length) try { await ctx.klBereit(); } catch { kl = []; }
     if (!ctx.da()) return;
     const teil = (id, name, l, html) => l.length ? `<section class="mz-teil" id="merk-${id}"><h3>${name}<small>${l.length}</small></h3>${html()}</section>` : "";
+    if (!th.length && !st.length && !bl.length && !kl.length) return leer(ziel);
     ziel.innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>
       ${teil("themen", "Themen", th, () => `<div class="raster">${th.map(x => huelle(x.key, ctx.karte(x.t))).join("")}</div>`)}
       ${teil("stunden", "Beispielstunden", st, () => `<div class="pb-raster">${st.map(x => Beispielstunden.karte(x.s, x.t.titel)).join("")}</div>`)}
       ${teil("blaetter", "Arbeitsblätter", bl, () => `<div class="tb-raster"></div>`)}
-      ${teil("ideen", "Klassenleben", kl, () => `<div class="kl-karten">${kl.map(x => huelle(x.key, KLeben.karte(x.e, x.e.kategorie).replace('class="kl-k', `style="--kl:${x.kat?.farbe}" class="kl-k`))).join("")}</div>`)}
-      ${th.length + st.length + bl.length + kl.length ? "" : `<div class="leer">Noch nichts gemerkt.<br>Das Lesezeichen gibt es bei Themen, Beispielstunden, Arbeitsblättern und Ideen.</div>`}</div>`;
+      ${teil("ideen", "Klassenleben", kl, () => `<div class="kl-karten">${kl.map(x => huelle(x.key, KLeben.karte(x.e, x.e.kategorie).replace('class="kl-k', `style="--kl:${x.kat?.farbe}" class="kl-k`))).join("")}</div>`)}</div>`;
     if (bl.length) { await beispiele(); await ThemaBlaetter.karten(ziel.querySelector("#merk-blaetter .tb-raster"), bl.map(x => ({ ...x.b, wo: `Klasse ${x.b.klasse} · ${x.t.titel}` })), ctx.kern); }
   }
 

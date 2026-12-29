@@ -136,14 +136,14 @@ thead th{font:800 9pt Nunito,sans-serif;height:9mm;white-space:normal;overflow-w
   function zeichne() {
     let k = klasse();
     if (!k) {
-      el.innerHTML = `<div class="kw-leer">${ic("M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6")}
+      el.innerHTML = `<div class="kw-leer">
         <b>Noch keine Klasse</b><div class="kw-l-neu"><input id="kwKlName" placeholder="Name der Klasse, z. B. 4b"><button class="kw-knopf haupt" id="kwKlAn">${ic("M12 5v14M5 12h14")}Anlegen</button></div>
         <button class="kw-knopf leise" id="kwKlLaden">${ic("M12 19V7M7 12l5-5 5 5M5 3h14")}Klassenliste laden</button><input type="file" accept=".json,application/json" id="kwKlDatei" hidden></div>`;
       const an = () => { klasseAnlegen($("#kwKlName", el).value.trim() || "Meine Klasse"); KL.neu(); };
       $("#kwKlAn", el).onclick = an; $("#kwKlName", el).onkeydown = e => { if (e.key === "Enter") an(); };
       $("#kwKlLaden", el).onclick = () => $("#kwKlDatei", el).click();
       $("#kwKlDatei", el).onchange = e => e.target.files[0] && laden(e.target.files[0]);
-      $("#kwKlName", el).focus();
+      LeerSzene.an($(".kw-leer", el), "klassenliste"); $("#kwKlName", el).focus();
       return;
     }
     const w = weg(k), sp = k.spalten, jg = auge ? KL.jahrgaenge(k) : [], jgAn = jg.length > 1;

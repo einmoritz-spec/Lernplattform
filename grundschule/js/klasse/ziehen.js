@@ -40,7 +40,7 @@
 
   function zeichne(neueRunde) {
     const k = klasse();
-    if (!k || !k.kinder.length) { ohneKlasse(el, "Für das Ziehen braucht es eine Klassenliste."); return; }
+    if (!k || !k.kinder.length) { ohneKlasse(el, "Für das Ziehen braucht es eine Klassenliste.", "ziehen"); return; }
     const da = anwesend(k), schon = new Set(k.gezogen), e = E();
     const n = Math.min(e.anzahl, da.length || 1), dran = da.filter(c => schon.has(c.id)).length;
     el.innerHTML = `<div class="kw-werk kw-ziehen">

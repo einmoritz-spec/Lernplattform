@@ -289,6 +289,7 @@
         <button class="kw-knopf haupt gross" id="kwTpEdit">${ic("M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4")}Plan bearbeiten</button>
         ${st.zustand === "hand" ? `<button class="kw-knopf" id="kwTpAuto" data-tip="Wieder nach der Uhrzeit">${ic(UHR_IC)}Nach Uhrzeit</button>` : ""}
       </div></div>`;
+    if (!liste.length) window.LeerSzene?.leine($(".kw-tp-kopf", el));
     const auf = (sel, f) => { const x = $(sel, el); if (x) x.onclick = f; };
     auf("#kwTpEdit", () => { bearbeiten = true; ziel = zielStart(); zeichne(); });
     auf("#kwTpAuto", () => { const p2 = plan(); p2.jetzt = -1; planSpeichern(p2); zeichne(); });

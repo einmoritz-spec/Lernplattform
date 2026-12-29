@@ -3,9 +3,11 @@
 @font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(../grundschule/fonts/nunito-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(../grundschule/fonts/nunito-latin-800-normal.woff2) format("woff2")}
 :root{color-scheme:light;--grund:#f3f5fa;--karte:#fff;--flaeche:#e9edf6;--tinte:#1b2440;--grau:#5f6a84;--linie:#cdd5e5;--dick:#3b4766;--akzent:#2f55d4;--auf-akzent:#fff;--eigen:#2449c4;
-  --nah:#eaeffa;--gleich:#c6d6fb;--wahl:#a3bdfb;--rot:#c81e36;--rotgrund:#fbdde1;--gruen:#1d7f4c;--t-flaeche:#fff4cf;--t-ziel:#bfe9cc;--t-sperrt:#ffdf94;--pfeil:#b4540a;--schatten:0 1px 2px #1b244014,0 6px 20px #1b244012}
+  --nah:#eaeffa;--gleich:#c6d6fb;--wahl:#a3bdfb;--rot:#c81e36;--rotgrund:#fbdde1;--gruen:#1d7f4c;--t-flaeche:#fff4cf;--t-ziel:#bfe9cc;--t-sperrt:#ffdf94;--pfeil:#b4540a;--schatten:0 1px 2px #1b244014,0 6px 20px #1b244012;
+  --blatt:#fffefb;--blatt2:#f3efe4;--dimm:1}
 .dunkel{color-scheme:dark;--grund:#11151f;--karte:#1a2030;--flaeche:#252d41;--tinte:#eaeefa;--grau:#a0abc6;--linie:#37415a;--dick:#8b98b8;--akzent:#7f9ffa;--auf-akzent:#0e1428;--eigen:#9db6ff;
-  --nah:#222b40;--gleich:#33487f;--wahl:#4263b8;--rot:#ff8c9a;--rotgrund:#54222d;--gruen:#6fd49b;--t-flaeche:#3b3520;--t-ziel:#1f5a3c;--t-sperrt:#6d5518;--pfeil:#ffb469;--schatten:none}
+  --nah:#222b40;--gleich:#33487f;--wahl:#4263b8;--rot:#ff8c9a;--rotgrund:#54222d;--gruen:#6fd49b;--t-flaeche:#3b3520;--t-ziel:#1f5a3c;--t-sperrt:#6d5518;--pfeil:#ffb469;--schatten:none;
+  --blatt:#1d2538;--blatt2:#2b3550;--dimm:.6}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{height:100%;-webkit-text-size-adjust:100%}
@@ -15,36 +17,77 @@ button:disabled{cursor:default}
 :focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
 svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
 h1,h2,h3,p,dl,dd{margin:0}
-.unsichtbar{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.unsichtbar{position:absolute;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .kn{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--grau);flex:none}
 .kn:disabled{opacity:.3}
 @media (hover:hover){.kn:not(:disabled):hover{background:var(--flaeche);color:var(--tinte)}}
 .leiste{display:flex;align-items:center;gap:2px}
 .luft{flex:1}
 
-/* ---------- Startseite ---------- */
-.start{max-width:940px;margin:0 auto;padding:max(8px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
-.start h1{display:flex;justify-content:center;margin:10px 0 26px;font-size:clamp(30px,9vw,46px);font-weight:800;line-height:1}
-.start h1 span{display:grid;place-items:center;width:1.3em;height:1.3em;border:solid var(--linie);border-width:1px 0 1px 1px;background:var(--karte)}
-.start h1 span:first-child{border-radius:12px 0 0 12px}
-.start h1 span:last-child{border-right-width:1px;border-radius:0 12px 12px 0}
-.start h1 span:nth-child(3n+1):not(:first-child){border-left:2.5px solid var(--dick)}
+/* ---------- Startseite: Schreibtisch mit dem nächsten Rätsel, daneben oder darunter die Auswahl ---------- */
+.start{position:relative;min-height:100dvh;--auf-tisch:#13204b}
+.start.nachts,.dunkel .start{--auf-tisch:#eef1fb}
+.start h1{display:flex;font-size:clamp(17px,4.9vw,22px);font-weight:800;line-height:1;color:var(--tinte)}
+.start h1 span{display:grid;place-items:center;width:1.28em;height:1.28em;border:solid var(--linie);border-width:1px 0 1px 1px;background:var(--karte)}
+.start h1 span:first-child{border-radius:.32em 0 0 .32em}
+.start h1 span:last-child{border-right-width:1px;border-radius:0 .32em .32em 0}
+.start h1 span:nth-child(3n+1):not(:first-child){border-left:2px solid var(--dick)}
 .start h1 span:nth-child(2n){color:var(--eigen)}
-.spalten{display:grid;gap:16px;max-width:480px;margin:0 auto}
-.oben{display:grid;gap:12px;align-content:start}
+.start>header{position:absolute;z-index:1;inset:0 0 auto;padding:max(8px,env(safe-area-inset-top)) max(6px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left))}
+.start>header .kn{width:40px;color:var(--auf-tisch)}
+.start>header a.kn{margin-left:-10px}
+.tisch{position:relative;overflow:hidden;padding:calc(60px + max(8px,env(safe-area-inset-top))) 16px 22px;background:var(--himmel),linear-gradient(135deg,var(--tisch),var(--tisch2))}
+.licht,.funken{position:absolute;inset:0;width:100%;height:100%;stroke:none;pointer-events:none}
+.scheiben{fill:var(--sonne);opacity:var(--hell);transform:var(--fall)}
+.draussen{opacity:var(--draussen)}
+.ding{position:absolute;height:auto;stroke:none;overflow:visible;pointer-events:none;filter:drop-shadow(var(--wurf) var(--wurf) 0 var(--schlag)) var(--farbe) brightness(var(--dimm))}
+.trinken{width:170px;right:-58px;top:22px}
+.pflanze{width:170px;left:-30px;top:-26px}
+.stift,.klein{display:none}
+/* Jahreszeit: Farbe des Tisches bei Tag und bei Nacht */
+.tisch{--wurf:5px;--schlag:#0f1f5533}
+[data-jahr=fruehling]{--lampe:#86a05cd9;--morgen:#fff0c2f5,#ffdcd0d9 42%,#ffd3dc66 75%,#ffd3dc1a;--abend:#ffc08af5,#f893a5e0 48%,#a873b8d0;--leiste-morgen:#ffefc3;--leiste-abend:#ffbf8b;--tag1:#a6dcbd;--tag2:#79c2a0;--nacht1:#23564c;--nacht2:#153531}
+[data-jahr=sommer]{--lampe:#7f9fb0d9;--morgen:#ffeaa6f5,#ffd9b8d9 34%,#ffd0d066 66%,#ffd0d000;--abend:#ffb84af5,#ff7a5ce6 45%,#b84a92d9;--leiste-morgen:#ffe9a9;--leiste-abend:#ffb74d;--tag1:#86cdf0;--tag2:#56abe0;--nacht1:#1f4a75;--nacht2:#13294a}
+[data-jahr=herbst]{--lampe:#b9834dd9;--morgen:#ffe6c4f5,#f7cfbde0 45%,#d9b3b899 80%,#d9b3b880;--abend:#f79a3cf5,#d9583fe6 48%,#6e2f5ce0;--leiste-morgen:#ffe6c4;--leiste-abend:#f79a3f;--tag1:#f0cd98;--tag2:#dda768;--nacht1:#573c36;--nacht2:#2f2126}
+[data-jahr=winter]{--lampe:#8c83a8d9;--morgen:#ffe1dcf5,#f3d3e6d9 38%,#d3d5f880 70%,#d3d5f840;--abend:#ffa79af5,#b877c4e6 42%,#4a4a9ee6;--leiste-morgen:#ffe1dd;--leiste-abend:#ffa79c;--tag1:#97b3f2;--tag2:#7596e6;--nacht1:#26366a;--nacht2:#182342}
+/* Uhrzeit: Licht. --himmel liegt über der Tischfarbe, --fall ist die Schräge des Fensterlichts */
+.tisch{--tisch:var(--tag1);--tisch2:var(--tag2);--leiste:var(--tag1);--sonne:#fff;--hell:.24;--draussen:.13;--farbe:saturate(1);--himmel:linear-gradient(transparent,transparent);--fall:translate(330px,-60px) skewX(-24deg) rotate(8deg) scale(1.25,1.35)}
+[data-zeit=morgen]{--himmel:linear-gradient(135deg,var(--morgen));--leiste:var(--leiste-morgen);--sonne:#fff3cf;--hell:.5;--fall:translate(430px,-150px) skewX(-40deg) rotate(6deg) scale(1.2,1.55);--schlag:#4a2f5530;--wurf:8px}
+[data-zeit=abend]{--himmel:linear-gradient(135deg,var(--abend));--leiste:var(--leiste-abend);--sonne:#ffd27a;--hell:.42;--fall:translate(480px,-190px) skewX(-46deg) rotate(4deg) scale(1.2,1.65);--schlag:#2f1a4a4d;--wurf:9px;--farbe:brightness(.93) saturate(1.05)}
+[data-zeit=nacht]{--tisch:var(--nacht1);--tisch2:var(--nacht2);--leiste:var(--nacht1);--himmel:radial-gradient(circle at 26% 14%,var(--lampe),transparent 68%);--sonne:#c5d4ff;--hell:.06;--draussen:0;--schlag:#050a1e66;--farbe:brightness(.8) saturate(.92)}
+/* dunkles Design: dieselbe Stimmung, nur gedämpft */
+.dunkel .tisch{--leiste:var(--nacht1)}
+.dunkel .tisch:not([data-zeit=nacht]){background:linear-gradient(#0d142bb0,#0d142bb0),var(--himmel),linear-gradient(135deg,var(--tisch),var(--tisch2))}
+.dunkel [data-zeit=nacht]{--dimm:.85}
+.dunkel .scheiben{opacity:calc(var(--hell)*.35)}
+.funken i{position:absolute;width:7px;height:7px;border-radius:50%;background:#f6ff9e;box-shadow:0 0 10px 4px #e4ff6a99,0 0 26px 10px #d8ff5a40}
+.funken i:nth-child(1){left:5%;top:47%}.funken i:nth-child(2){left:9%;top:58%;scale:.7}.funken i:nth-child(3){left:94%;top:30%}.funken i:nth-child(4){left:47%;top:3%;scale:.8}.funken i:nth-child(5){left:58%;top:96%}.funken i:nth-child(6){left:4%;top:68%;scale:.6}.funken i:nth-child(7){left:90%;top:95%;scale:.8}
+.stapel{position:relative;max-width:560px;margin:0 auto}
+.stapel::before,.stapel::after{content:"";position:absolute;inset:0;border-radius:10px;background:var(--blatt2);box-shadow:0 3px 14px #0f1f5526;rotate:3.2deg}
+.stapel::after{rotate:-1.7deg}
+.blatt{position:relative;z-index:1;display:grid;grid-template:"titel feld" 1fr "los feld" auto/minmax(0,1fr) min(164px,44vw);gap:0 14px;padding:14px;border-radius:10px;background:var(--blatt);box-shadow:5px 8px 26px #0f1f5538}
+.titel{grid-area:titel}
+.titel h2{margin-top:2px;font-size:21px;font-weight:800;line-height:1.15}
+.titel p{margin-top:6px;font-size:15px;color:var(--grau);font-variant-numeric:tabular-nums}
+.titel .ok{display:flex;align-items:center;gap:6px;color:var(--gruen);font-weight:700}
+.titel .ok svg{width:20px;height:20px;stroke-width:2.6}
+.titel .kn{display:flex;align-items:center;gap:7px;width:auto;height:44px;margin:-1px 0;font-size:15px;font-weight:700}
+.titel .kn svg{width:20px;height:20px}
+.feld{grid-area:feld;display:block;align-self:start}
+.feld .mini{display:block;width:100%;height:auto;stroke-width:.6}
+.feld .mini .fein{stroke-width:.25}
+.feld .mini text{font-size:7.2px}
+.blatt .los{grid-area:los;min-height:46px;padding:0 8px}
+.auswahlseite{display:grid;gap:10px;max-width:592px;margin:0 auto;padding:12px 16px max(14px,env(safe-area-inset-bottom))}
 .karte{display:flex;align-items:center;border-radius:18px;background:var(--karte);box-shadow:var(--schatten);text-align:left}
 .karte small,.stufen em,.karte em{font-style:normal;font-size:14px;color:var(--grau)}
-.karte b{display:block;font-size:19px;font-weight:800;line-height:1.25}
-.lauf{gap:18px;padding:14px;width:100%}
-.lauf>span{flex:1;min-width:0}
-.fort{display:block;height:6px;margin-top:12px;border-radius:3px;background:var(--flaeche);overflow:hidden}
-.fort i{display:block;height:100%;border-radius:3px;background:var(--akzent)}
+.karte b{display:block;font-size:18px;font-weight:800;line-height:1.25}
 .mini{width:116px;height:116px;stroke:var(--dick);stroke-width:.9;stroke-linecap:butt}
 .mini .fein{stroke:var(--linie);stroke-width:.5}
 .mini text{font-size:7.4px;font-weight:700;text-anchor:middle;fill:var(--tinte);stroke:none}
 .mini .e{fill:var(--eigen)}
 .tag{padding-right:8px}
-.tag>button:first-child{flex:1;display:flex;align-items:center;gap:14px;padding:12px 8px 12px 14px;text-align:left;border-radius:18px}
+.tag>button:first-child{flex:1;display:flex;align-items:center;gap:14px;padding:9px 8px 9px 14px;text-align:left;border-radius:18px}
 .datum{display:grid;place-items:center;align-content:center;width:52px;height:54px;border-radius:13px;background:var(--flaeche);line-height:1.1}
 .datum small{font-size:12px}
 .datum b{font-size:22px;line-height:1.05}
@@ -56,7 +99,7 @@ h1,h2,h3,p,dl,dd{margin:0}
 .seg.gross button{min-height:44px;font-size:17px;font-weight:800}
 .neu{padding:14px;border-radius:18px;background:var(--karte);box-shadow:var(--schatten)}
 .stufen{margin-top:8px}
-.stufen button{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:8px 10px;border-radius:12px;text-align:left}
+.stufen button{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:5px 10px;border-radius:12px;text-align:left}
 .stufen button+button{border-top:1px solid var(--linie);border-radius:0}
 .stufen b{display:block;font-size:18px;font-weight:800;line-height:1.2}
 .stufen small{margin-left:auto;font-size:14px;color:var(--grau);font-variant-numeric:tabular-nums}
@@ -64,8 +107,58 @@ h1,h2,h3,p,dl,dd{margin:0}
 .balken{display:flex;align-items:flex-end;gap:2.5px;height:24px;width:38px;flex:none}
 .balken i{flex:1;border-radius:2px;background:var(--linie)}
 .balken .an{background:var(--akzent)}
-@media (hover:hover){.stufen button:hover,.tag>button:first-child:hover{background:var(--nah)}.lauf:hover{box-shadow:var(--schatten),0 0 0 2px var(--linie)}}
-@media (min-width:820px){.spalten{grid-template-columns:1fr 1.15fr;max-width:none;gap:20px;align-items:start}.start h1{margin:18px 0 34px}.lauf .mini,.lauf{min-height:0}.lauf .mini{width:150px;height:150px}}
+@media (hover:hover){.stufen button:hover,.tag>button:first-child:hover{background:var(--nah)}}
+@media (max-width:359px){.start>header .kn{width:34px}.blatt{grid-template-columns:minmax(0,1fr) 132px;gap:0 10px;padding:12px}.titel h2{font-size:19px}.titel p{font-size:14px}.blatt .los{font-size:15px}}
+/* Tablet hochkant */
+@media (min-width:700px) and (orientation:portrait){
+  .start>header{padding:max(16px,env(safe-area-inset-top)) 24px 0}
+  .start h1{font-size:28px}
+  .tisch{padding:max(100px,calc(76px + env(safe-area-inset-top))) 40px 56px}
+  .stapel{max-width:592px}
+  .blatt{grid-template-columns:minmax(0,1fr) 280px;gap:0 24px;padding:22px}
+  .titel h2{font-size:30px}
+  .titel p{font-size:18px}
+  .trinken{width:250px}
+  .pflanze{width:270px}
+  .auswahlseite{gap:18px;padding-top:28px}
+}
+/* Computer und Tablet quer: links der Tisch in voller Höhe, rechts die Auswahl. --s Breite rechts, --p Breite des Rätsels */
+@media (min-width:900px) and (min-height:600px) and (orientation:landscape){
+  .start{--s:clamp(400px,40vw,780px);--p:min(100dvh - 356px,100vw - var(--s) - 230px,860px);display:grid;grid-template:1fr auto auto 1.25fr/minmax(0,1fr) var(--s)}
+  .tisch{grid-area:1/1/5/2;position:sticky;top:0;height:100dvh;padding:0;display:grid;place-items:center}
+  .start>header,.auswahlseite{width:min(max(480px,24vw),100% - 44px);max-width:none;margin:0 auto;padding:0}
+  .start>header{position:static;grid-area:2/2;margin-bottom:clamp(14px,3.4dvh,30px)}
+  .start>header .kn{width:44px;color:var(--grau)}
+  .start>header .kn:last-child{margin-right:-10px}
+  .start>header a.kn{margin-left:-14px}
+  .start h1{font-size:clamp(25px,2.2vw,31px)}
+  .start h1:not(:first-child){font-size:clamp(21px,2vw,29px)}
+  .auswahlseite{grid-area:3/2;gap:16px}
+  .stapel{width:calc(var(--p) + 64px);max-width:none}
+  .blatt{display:block;padding:22px 32px 30px}
+  .titel{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .titel h2{margin:0;font-size:clamp(24px,2.1vw,32px)}
+  .titel p{margin:0;font-size:17px}
+  .titel .kn{margin:0 -10px 0 0;padding:0 12px;font-size:16px}
+  .titel .kn svg{width:23px;height:23px}
+  .feld{width:100%}
+  .blatt .los{margin-top:20px;min-height:54px;font-size:19px}
+  .stift,.klein{display:block}
+  .stift{width:calc(var(--p)*1.02);left:calc(50% + var(--p)*.5 + 66px);top:calc(50% + var(--p)*.6);transform-origin:0 50%;rotate:-83deg}
+  .trinken{width:calc(var(--p)*.52);right:calc(var(--p)*-.2);top:calc(var(--p)*-.13)}
+  .pflanze{width:calc(var(--p)*.56);left:-14px;top:-22px}
+  .klein{width:calc(var(--p)*.31);left:calc(50% - var(--p)*.74 - 50px);bottom:calc(var(--p)*.05)}
+  .neu{padding:16px}
+  .stufen button{min-height:clamp(56px,7.8dvh,72px);padding-inline:12px}
+}
+@media (min-width:900px) and (min-height:600px) and (max-height:800px) and (orientation:landscape){
+  .start{--p:min(100dvh - 278px,100vw - var(--s) - 190px)}
+  .blatt{padding-block:14px 20px}
+  .titel{margin-bottom:8px}
+  .blatt .los{margin-top:14px;min-height:48px}
+  .auswahlseite{gap:12px}
+  .neu{padding:12px}
+}
 
 /* ---------- Spiel: hoch untereinander, quer Gitter links und Bedienung rechts ---------- */
 .spiel{--rand:max(10px,env(safe-area-inset-left),env(safe-area-inset-right));--b:min(100vw - 2*var(--rand),100dvh - 318px - env(safe-area-inset-top) - env(safe-area-inset-bottom),760px);
