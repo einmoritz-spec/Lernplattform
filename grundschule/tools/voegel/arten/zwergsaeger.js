@@ -39,7 +39,7 @@ art("zwergsaeger", {
       default: return { c: M("#f1f0ec", "#e8e7e3", i % 4 / 4) };
     }
   },
-  fluegel: { schulter: [6.4, 4.1], spitze: [-15.0, 4.6], hoehe: 4.8, flanke: .30, dicke: .018, bogen: .02, schulterfedern: 1.2, schirm: .76 },
+  fluegel: { schulter: [6.4, 4.1], spitze: [-15.0, 5.6], hoehe: 4.8, flanke: .30, dicke: .018, bogen: .02, schulterfedern: 1.2, schirm: .76 },
   offen: { ort: [5.6, 4.6, 3.8], arm: 10.2, hand: 6.4, hs: [11, 11.5, 11.3, 10.7, 9.9, 9.2, 8.6, 8.1, 7.7, 7.5], breite: .95, tiefe: 8.2, nAS: 12, winkel: [7, 84, .8] },
   schwanz: { ort: [-14.0, 3.4], n: 16, laengen: [6.2, 6.1, 5.8, 5.2, 4.5, 3.8], breite: 1.6, ruhe: 14, winkel: -6, dach: .5 },
   schlag: { amp: 48, hub: 6, falte: 30 },

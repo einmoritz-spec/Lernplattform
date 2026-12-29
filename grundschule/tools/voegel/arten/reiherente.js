@@ -32,7 +32,7 @@ art("reiherente", {
       default: return { c: M("#2a2521", "#352e29", i % 4 / 4), saum: ["#40382f", .08] };
     }
   },
-  fluegel: { schulter: [6.8, 4.0], spitze: [-16.2, 5.0], hoehe: 4.9, flanke: .36, dicke: .018, bogen: .02, schulterfedern: 1.0, schirm: .76 },
+  fluegel: { schulter: [6.8, 4.0], spitze: [-16.2, 6.0], hoehe: 4.9, flanke: .36, dicke: .018, bogen: .02, schulterfedern: 1.0, schirm: .76 },
   offen: { ort: [5.6, 4.6, 4.2], arm: 11, hand: 7, hs: [12.4, 13, 12.9, 12.4, 11.6, 10.8, 10.1, 9.5, 9.0, 8.7], breite: 1.05, tiefe: 9, nAS: 12, winkel: [8, 84, .8] },
   schwanz: { ort: [-15.0, 3.0], n: 14, laengen: [5.6, 5.6, 5.4, 5.0, 4.4, 3.8], breite: 1.7, ruhe: 14, winkel: -12, dach: .5 },
   schlag: { amp: 46, hub: 6, falte: 30 },

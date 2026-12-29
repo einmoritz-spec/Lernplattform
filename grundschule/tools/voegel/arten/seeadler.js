@@ -35,7 +35,7 @@ art("seeadler", {
       default: return { c: M("#8a7258", "#6e5844", i % 4 / 4), saum: ["#b8a386", .16] };
     }
   },
-  fluegel: { schulter: [7.4, 43.5], spitze: [-33, -5.5], hoehe: 18.5, bogen: .05, schulterfedern: 1.1, schirm: .68, ende: .22 },
+  fluegel: { schulter: [7.4, 43.5], spitze: [-33, -5.5], aussen: 4.8, hoehe: 18.5, bogen: .05, schulterfedern: 1.1, schirm: .68, ende: .22 },
   offen: { ort: [10, 40, 7.6], arm: 46, hand: 20, hs: [40, 48, 53, 54, 52, 48, 42, 39, 37.5, 36.5], breite: 4.4, tiefe: 38, nAS: 18, winkel: [14, 84, .85], finger: 7, innen: .92 },
   schwanz: { ort: [-16.4, 13.6], dach: .4, n: 12, laengen: [27, 26.6, 25.4, 23.6, 21.6, 19.5], breite: 7.2, ruhe: 5, winkel: 48 },
   gleiten: { arm: 4, hand: 1, pfeil: -3, pfeilHand: 4, biegung: .10 },

@@ -34,7 +34,7 @@ art("schwarzmilan", {
       default: return { c: M("#7d624d", "#67503f", i % 4 / 4), saum: ["#9c8069", .12] };
     }
   },
-  fluegel: { schulter: [5, 26.8], spitze: [-19.4, -10.6], hoehe: 11.2, bogen: .045, schulterfedern: 1, schirm: .62, ende: .2 },
+  fluegel: { schulter: [5, 26.8], spitze: [-19.4, -10.6], aussen: 3.0, hoehe: 11.2, bogen: .045, schulterfedern: 1, schirm: .62, ende: .2 },
   offen: { ort: [6, 27, 4.2], arm: 30, hand: 14, hs: [25, 31.5, 35, 36, 34.5, 31, 26, 23.5, 22, 21], breite: 2.7, tiefe: 21, nAS: 15, winkel: [16, 84, .85], finger: 6, innen: .95 },
   schwanz: { ort: [-9.2, 7], dach: .5, n: 12, laengen: [23.5, 23.8, 24.2, 24.9, 25.8, 26.8], breite: 4.6, ruhe: 3.4, winkel: 56 },
   gleiten: { arm: 5, hand: -3, pfeil: -7, pfeilHand: 10, biegung: .08 },

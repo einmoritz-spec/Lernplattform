@@ -36,7 +36,7 @@
         default: return { c: M("#755840", "#8a6a4d", i % 4 / 4), muster: ["#3a2a1f", 1, .28] };
       }
     },
-    fluegel: { schulter: [2.8, 19.8], spitze: [-12.2, -7], hoehe: 10.4, bogen: .05, schulterfedern: 1.1, schirm: .72, ende: .26 },
+    fluegel: { schulter: [2.8, 19.8], spitze: [-12.2, -7], aussen: 2.8, hoehe: 10.4, bogen: .05, schulterfedern: 1.1, schirm: .72, ende: .26 },
     offen: { ort: [5, 26, 4.4], arm: 19, hand: 8, hs: [17, 21, 23.5, 25, 25.6, 25.2, 24, 22.6, 21.4, 20.6, 20, 19.6], breite: 2.4, tiefe: 19.5, nAS: 11, winkel: [12, 84, .85], innen: .95 },
     schwanz: { ort: [-6.4, 3.8], dach: .5, n: 12, laengen: [12.6, 12.6, 12.5, 12.4, 12.1, 11.6], breite: 4.2, ruhe: 5, winkel: 62 },
     schlag: { amp: 38, hub: 8, falte: 28 },

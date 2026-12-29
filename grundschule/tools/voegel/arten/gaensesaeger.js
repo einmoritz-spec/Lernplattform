@@ -31,7 +31,7 @@ art("gaensesaeger", {
       default: return { c: M("#efede8", "#e6e3dd", i % 4 / 4) };
     }
   },
-  fluegel: { schulter: [8.2, 4.8], spitze: [-23.5, 5.0], hoehe: 5.6, flanke: .30, dicke: .018, bogen: .02, schulterfedern: 1.25, schirm: .74 },
+  fluegel: { schulter: [8.2, 4.8], spitze: [-23.5, 6.0], hoehe: 5.6, flanke: .30, dicke: .018, bogen: .02, schulterfedern: 1.25, schirm: .74 },
   offen: { ort: [7.4, 5.2, 4.4], arm: 15.5, hand: 9.4, hs: [16, 16.6, 16.4, 15.6, 14.4, 13.3, 12.4, 11.7, 11.1, 10.7], breite: 1.3, tiefe: 11, nAS: 12, winkel: [7, 84, .8] },
   schwanz: { ort: [-22.2, 4.1], n: 18, laengen: [8.6, 8.5, 8.0, 7.2, 6.2, 5.0], breite: 1.9, ruhe: 14, winkel: -3, dach: .5 },
   schlag: { amp: 42, hub: 5, falte: 30 },

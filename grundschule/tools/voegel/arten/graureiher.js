@@ -51,6 +51,13 @@ art("graureiher", {
     stoss: { kette: [[-22, 40], [-17.4, 41], [-9, 43], [0, 45], [7.6, 44.4, 6.6], [14.4, 41], [20.6, 35], [26, 27.4], [30, 19.2], [33, 12.4], [35.2, 9]], kopf: -84 },
     flug: { kette: [[-17, 45.4], [-12, 45.8, 4.2], [-1, 46.4, 5.8], [11, 47.4, 7], [21, 47.4, 6], [28.6, 46.2, 4.8], [33.4, 47, 4], [32.6, 51, 3.4], [29.4, 53.4, 3], [32, 55.6, 2.5], [36.4, 56.2]], kopf: -8, beine: "flug", faecher: 16 },
   },
+  /* Schmuckfedern: zwei lange schwarze am Hinterkopf, hängen den Nacken hinab */
+  zusatz(v) {
+    const k = v.kopf; [[13.5, 200, 42, .35], [11, 204, 34, -.35]].forEach(([l, w0, ab, z], i) => {
+      let x = k.x - k.r * 2.0, y = k.y + k.r * (.05 - i * .16); const n = 16, P = []; for (let j = 0; j <= n; j++) { const a = (w0 + ab * Math.pow(j / n, .8)) * G; P.push([x, y, a]); x += Math.cos(a) * l / n; y += Math.sin(a) * l / n; }
+      for (const s of [1, -1]) v.feder(l, .4, n, 2, (t, q) => { const [X, Y, a] = P[Math.round(t * n)], b = .36 * (1 - .75 * t) * q; return { p: [X - Math.sin(a) * b, Y + Math.cos(a) * b, z + s * .06 * (1 - q * q)], n: V.norm([0, .35, s]) }; }, F("#1b2028"), { glanz: .4 }, KN - .001, 2);
+    });
+  },
   bilder(l) {
     const H = this.haltungen, k = { gier: -20, neig: 6 }, R = H.ruhe;
     return [...l.map(q => q.id === "s6" ? { ...q, haltung: { ...R, gier: -128, nick: -30 } } : q),
