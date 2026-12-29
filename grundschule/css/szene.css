@@ -18,6 +18,8 @@
 
 /* Schnee und Laub auf den Symbolen */
 .st-app,.st-such{position:relative}
+/* waagerecht wischen schiebt den Schnee, senkrecht scrollt die Seite */
+body.sz :is(.st-app,.st-such,.stw){touch-action:pan-y}
 .sz-kappe{position:absolute;pointer-events:none;z-index:2;max-width:none}
 .st-app .sz-kappe{transition:transform .16s}
 .st-app:hover .sz-kappe{transform:translateY(-5px)}

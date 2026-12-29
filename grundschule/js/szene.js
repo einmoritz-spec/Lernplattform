@@ -336,32 +336,55 @@ function kappenBauen() {
     const c = document.createElement("canvas"), b = e.offsetWidth, r = Math.min(parseFloat(getComputedStyle(e).borderRadius) || 0, 40), n = Math.ceil(b / 2) + 1, app = e.closest(".st-app"), ort = app || e, q = Math.min(2, devicePixelRatio || 1);
     c.className = "sz-kappe"; c.width = b * q; c.height = 52 * q; c.style.cssText = `width:${b}px;height:52px`; if (app) { e.after(c); c.style.left = e.offsetLeft + "px"; c.style.top = e.offsetTop - Y0 + "px"; } else { e.append(c); c.style.left = 0; c.style.top = -Y0 + "px"; }
     const vor = alt.get(ort); if (vor && vor.b === b && vor.jahr === st.jahr) return Object.assign(vor, { el: e, c, x: c.getContext("2d"), q, alt: true });
-    const z = wuerfel(100 + nr * 37), sa = z() * 90, maxi = (app ? (st.handy ? 6 : 10) : 7), rand = Array.from({ length: n }, (_, i) => { const x = Math.min(i * 2, b - i * 2); return x < r ? r - Math.sqrt(Math.max(0, r * r - (r - x) ** 2)) : 0; });
+    const z = wuerfel(100 + nr * 37), sa = z() * 90, maxi = app ? (st.handy ? 8 : 11) : 10, rand = Array.from({ length: n }, (_, i) => { const x = Math.min(i * 2, b - i * 2); return x < r ? r - Math.sqrt(Math.max(0, r * r - (r - x) ** 2)) : 0; });
     const grenze = rand.map((y, i) => y > r * .42 ? 0 : maxi * (1 - y / (r * .42)) ** .7 * (.62 + .62 * fbm(i / 15 + sa, 2, 2))), voll = .55 + z() * .25;
-    return { el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app };
+    return { el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app };
   });
 }
 const leg = (x, z = Math.random) => ({ x, dreh: (st.jahr === "herbst" ? 1.35 : 1) * (z() > .5 ? 1 : -1) + (z() - .5) * .4, art: st.jahr === "herbst" ? "laub" : "bluete", f: FARBEN[st.jahr]?.[Math.floor(z() * 3)] || "#fff", s: st.jahr === "herbst" ? 1 : .85 });
 function maleKappe(k) {
   const c = k.x; c.setTransform(k.q, 0, 0, k.q, 0, 0); c.clearRect(0, 0, k.b, 52); k.alt = false;
   if (k.jahr === "winter") {
-    const t = schneeTon(); let a = -1, z = -1; for (let i = 0; i < k.n; i++) if (k.h[i] > .35) { if (a < 0) a = i; z = i; } if (a < 0) return;
-    const top = i => Y0 + k.rand[i] - (k.h[Math.max(0, i - 1)] + 2 * k.h[i] + k.h[Math.min(k.n - 1, i + 1)]) / 4;
-    c.beginPath(); c.moveTo(a * 2, Y0 + k.rand[a] + .5); for (let i = a; i <= z; i++) c.lineTo(i * 2, top(i)); c.lineTo(z * 2, Y0 + k.rand[z] + .5);
-    for (let i = z; i >= a; i--) c.lineTo(i * 2, Y0 + k.rand[i] + Math.min(1, k.h[i] / 5) * 3.400 * weich(.3, .75, fbm(i / 10 + k.sa, 8, 2)) + .4);
-    c.closePath(); const g = c.createLinearGradient(0, Y0 - 8, 0, Y0 + 6); g.addColorStop(0, css(t)); g.addColorStop(.5, css(mix(t, [214, 226, 243], .35))); g.addColorStop(1, css(mix(t, [150, 174, 212], .55)));
-    c.shadowColor = "rgba(30,50,95,.24)"; c.shadowBlur = 4 * k.q; c.shadowOffsetY = 1.5 * k.q; c.fillStyle = g; c.fill(); c.shadowColor = "transparent"; c.strokeStyle = css(mix(t, [255, 255, 255], .7), .9); c.lineWidth = .8; c.beginPath(); for (let i = a; i <= z; i++) i > a ? c.lineTo(i * 2, top(i) + .4) : c.moveTo(i * 2, top(i) + .4); c.stroke();
+    /* Zusammenhängende Stücke mit weicher Oberkante: hell oben, kühler Schatten unten, feine Lichtkante */
+    const t = schneeTon(), n = k.n, h = i => k.h[klemm(i, 0, n - 1)], hoehe = i => (h(i - 2) + 3 * h(i - 1) + 4 * h(i) + 3 * h(i + 1) + h(i + 2)) / 12, top = i => Y0 + k.rand[i] - hoehe(i) + .3;
+    const hell = css(mix(t, [255, 255, 255], .55)), mitte = css(t), unten = css(mix(t, [146, 170, 210], .5)), G = c.createLinearGradient(0, Y0 - 9, 0, Y0 + 5); G.addColorStop(0, hell); G.addColorStop(.55, mitte); G.addColorStop(1, unten);
+    for (let a = 0; a < n; a++) {
+      if (hoehe(a) <= .3) continue; let z = a; while (z + 1 < n && hoehe(z + 1) > .3) z++; if (z - a < 2) { a = z; continue; }
+      const linie = () => { c.moveTo(a * 2, top(a)); for (let i = a + 1; i < z; i++) c.quadraticCurveTo(i * 2, top(i), i * 2 + 1, (top(i) + top(i + 1)) / 2); c.lineTo(z * 2, top(z)); };
+      c.beginPath(); linie(); for (let i = z; i >= a; i--) c.lineTo(i * 2, Y0 + k.rand[i] + .3 + Math.min(1, k.h[i] / 5) * 1.700 * weich(.25, .8, fbm(i / 14 + k.sa, 8, 2))); c.closePath();
+      c.shadowColor = "rgba(24,44,92,.22)"; c.shadowBlur = 3 * k.q; c.shadowOffsetY = 1.2 * k.q; c.fillStyle = G; c.fill(); c.shadowColor = "transparent";
+      c.beginPath(); linie(); c.strokeStyle = css([255, 255, 255], .75 - .45 * st.dunkelheit); c.lineWidth = .7; c.stroke(); a = z;
+    }
   } else for (const l of k.liegt) { const i = klemm(Math.round(l.x / 2), 0, k.n - 1); c.save(); c.translate(l.x, Y0 + k.rand[i] - 2.200); c.shadowColor = "rgba(30,30,50,.28)"; c.shadowBlur = 3 * k.q; c.shadowOffsetY = 1.500 * k.q; c.rotate(l.dreh); c.scale(l.s, l.s); if (st.dunkelheit > .3) c.filter = "brightness(.75)"; form(c, l); c.restore(); }
 }
-function schuettle(k) {                                                             // Überfahren oder Antippen: alles rutscht herunter
-  if (!k || !bewegt()) return; const b = k.c.getBoundingClientRect(), r = Math.random;
-  if (k.jahr === "winter") { let da = 0; for (let i = 0; i < k.n; i += 2) if (k.h[i] > .8) { da++; for (let m = 0; m < 3; m++) teilchen.push({ art: "schnee", frei: true, x: b.left + i * 2, y: b.top + Y0 - k.h[i] * r(), vx: (i * 2 / k.b - .5) * 50 + (r() - .5) * 36, vy: -10 - r() * 40, g: .7 + r() * 1.9, p: r() * 6, o: .9, schwer: 240 }); } if (da) k.h.fill(0); k.sperre = performance.now() + 2500; }
-  else { for (const l of k.liegt) teilchen.push({ ...l, frei: true, x: b.left + l.x, y: b.top + 26, vx: 40 * (r() - .3), vy: -50, r: l.dreh, dr: 4, schwer: 80, p: 0 }); k.liegt = []; }
-  k.alt = true;
+/* Schnee wegschieben: Der Finger (oder die Maus) räumt eine Spur, davor türmt es sich auf, Überhang rutscht nach, erst an der Kante rieselt es hinunter.
+   k.h ist die Höhe je 2 px, k.soll der Zustand, zu dem es sich in Ruhe langsam wieder zuschneit. */
+let zeiger = null;
+const pulver = (o, i, menge, vx) => { const k = o.k, r = Math.random; k.los = (k.los || 0) + menge; for (let n = 0; k.los > 2.2 && n < 5; n++) { k.los -= 2.2; if (teilchen.length < 500) teilchen.push({ art: "schnee", frei: true, x: o.l + klemm(i, 0, k.n - 1) * 2 + (r() - .5) * 4, y: o.o + k.rand[klemm(i, 0, k.n - 1)] - 2 - r() * 3, vx: vx * (.4 + r() * .6) + (r() - .5) * 14, vy: -6 - r() * 14, g: .6 + r() ** 2 * 1.5, p: r() * 6, o: .95, schwer: 210, rest: .7 + r() * .5 }); } };
+function schieben(o, z, t) {
+  const k = o.k, R = z.finger ? 13 : 9, dx = z.x - z.ax; if (Math.abs(dx) < .5 || z.y < o.o - 34 || z.y > o.o + (z.finger ? 30 : 12) || Math.max(z.x, z.ax) < o.l - R || Math.min(z.x, z.ax) > o.r + R) return;
+  const w = Math.sign(dx), schritte = Math.min(200, Math.ceil(Math.abs(dx) / 2)), tempo = klemm(dx * 4, -70, 70);
+  if (k.jahr !== "winter") { for (const l of k.liegt) { const x = o.l + l.x; if (x > Math.min(z.x, z.ax) - R && x < Math.max(z.x, z.ax) + R) { l.x = z.x + w * R - o.l; l.dreh += dx * .02; k.alt = k.neu = true; } }
+    k.liegt = k.liegt.filter(l => { if (l.x > k.r * .5 && l.x < k.b - k.r * .5) return true; teilchen.push({ ...l, frei: true, x: o.l + l.x, y: o.o + 2, vx: tempo * .6, vy: -12, r: l.dreh, dr: w * 2, schwer: 60, p: 0 }); return false; }); return; }
+  for (let s = 1; s <= schritte; s++) {
+    const x = z.ax + dx * s / schritte - o.l, m = Math.round(x / 2), b = Math.ceil(R / 2); let last = 0;
+    for (let i = Math.max(0, m - b); i <= Math.min(k.n - 1, m + b); i++) { if (k.h[i] <= .02) continue; const d = i * 2 - x, unten = z.y + Math.sqrt(Math.max(0, R * R - d * d)), frei = Math.max(0, o.o + k.rand[i] - unten), weg = k.h[i] - frei; if (weg > 0) { k.h[i] = frei; last += weg; } }
+    if (last < .01) continue; k.wach = t; pulver(o, m + w * b, last * .01, tempo); last *= .99;
+    const L = klemm(Math.round(last / 4), 5, 26); for (let q = 1; q <= L; q++) { const i = m + w * (b + q), a = last * 2 * (L + 1 - q) / (L * (L + 1)); if (i >= 0 && i < k.n && k.rand[i] < k.r * .5) k.h[i] += a; else pulver(o, i, a, tempo); }
+  }
 }
+function rutschen(o, t) {
+  const k = o.k, h = k.h, y = k.rand; let bewegt = 0;
+  for (let u = 0; u < 10; u++) for (let v = 0; v < k.n - 1; v++) { const i = u % 2 ? k.n - 2 - v : v, d = (h[i] - y[i]) - (h[i + 1] - y[i + 1]), a = d > 0 ? i : i + 1, b = d > 0 ? i + 1 : i, s = Math.abs(d), eben = Math.abs(y[i] - y[i + 1]) < .8;
+    const m = Math.max(s > 1.05 ? Math.min((h[a] - k.grenze[a] * 1.15), (s - 1.05) * .3) : 0, eben && s > 2.4 ? Math.min(h[a], (s - 2.4) * .3) : 0); if (m > .01) { h[a] -= m; h[b] += m; bewegt += m; } }
+  for (let i = 0; i < k.n; i++) { if (h[i] > 19) { pulver(o, i, h[i] - 19, 0); h[i] = 19; } if (y[i] > k.r * .42 && h[i] > .05) { const m = h[i] * .35; h[i] -= m; pulver(o, i, m, i < k.n / 2 ? -16 : 16); bewegt += m; } }
+  if (bewegt > .05) k.wach = t; k.alt = k.neu = true;
+}
+/* In Ruhe schneit es langsam wieder zu, Haufen setzen sich */
+function zuschneien(k, t) { if (k.jahr !== "winter" || t - (k.wach || -1e9) < 7000 || k.wach === undefined) return; let d = 0; for (let i = 0; i < k.n; i++) { const a = (k.soll[i] - k.h[i]) * .035; k.h[i] += a; d = Math.max(d, Math.abs(a)); } if (d > .004) k.alt = true; else k.wach = undefined; }
 
 /* ---------- Bild für Bild ---------- */
-const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let lauf = 0, reih = 0, vorher = 0, frisch = true;
+const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let neuschnee = 0, nk = 0, lauf = 0, reih = 0, vorher = 0, frisch = true;
 function bild(t) {
   lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
   c.clearRect(0, 0, breit, sicht); const soll = wieViele(), wi = winde(t), faelle = teilchen.filter(p => !p.frei).length;
@@ -372,18 +395,22 @@ function bild(t) {
   if (bereit && st.jahr && st.zeit && !st.dunkel) glitzer(c, t);
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
   if (bereit && weit < hoch) window.SzFeste?.bild(c, dt, t, st, B); c.restore();
-  const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = sicht + (st.jahr ? 4 : 20), fl = flocke(); 
+  const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = sicht + (st.jahr ? 4 : 20), fl = flocke();
+  if (zeiger) { for (const o of orte) schieben(o, zeiger, t); zeiger.ax = zeiger.x; }
+  for (const o of orte) if (o.k.jahr === "winter" && t - o.k.wach < 260) rutschen(o, t);
+  if (kappen.length && t - neuschnee > 600 / kappen.length) { neuschnee = t; zuschneien(kappen[++nk % kappen.length], t); }
   teilchen = teilchen.filter(p => {
     if (p.art === "wurm") { p.p += dt; p.q += dt * .7; p.x += Math.cos(p.q * 1.3) * p.v * dt; p.y += Math.sin(p.p) * p.v * dt; const a = Math.max(0, Math.sin(p.p * 1.2)) ** 2; if (a > .02) { const g = c.createRadialGradient(p.x, p.y, 0, p.x, p.y, 9); g.addColorStop(0, `rgba(248,246,180,${a * .95})`); g.addColorStop(.16, `rgba(232,240,140,${a * .5})`); g.addColorStop(1, "rgba(220,240,130,0)"); c.fillStyle = g; c.fillRect(p.x - 9, p.y - 9, 18, 18); } return st.jahr === "sommer" && st.nacht > .3; }
     if (p.schwer) p.vy += p.schwer * dt; const y0 = p.y, sn = p.art === "schnee";
     p.p = (p.p || 0) + dt * 1.500; p.x += (p.vx + (p.schwer ? 0 : wi * (sn ? .5 + Math.min(4, p.g) * .2 : 1.1) + Math.sin(p.p) * (sn ? 7 : 20))) * dt; p.y += p.vy * dt * (sn || p.schwer ? 1 : .8 + .4 * Math.cos(p.p)); if (p.dr) p.r += p.dr * dt;
     if (!p.frei && !p.nah) for (const o of orte) if (p.x > o.l && p.x < o.r && p.y >= o.o - 12 && y0 < o.o + 6) { const i = klemm(Math.round((p.x - o.l) / 2), 0, o.k.n - 1), top = o.o + o.k.rand[i] - (o.k.h[i] || 0);
-      if (o.k.rand[i] < o.k.r * .42 && y0 <= top + 1 && p.y >= top - 1) { if (o.k.sperre > t) break;
-        if (sn && o.k.jahr === "winter") { for (let j = -8; j <= 8; j++) { const q = i + j; if (q >= 0 && q < o.k.n) o.k.h[q] = Math.min(o.k.grenze[q], o.k.h[q] + p.g * .36 * Math.exp(-j * j / 18)); } o.k.alt = true; return false; }
+      if (o.k.rand[i] < o.k.r * .42 && y0 <= top + 1 && p.y >= top - 1) { if (t - o.k.wach < 1500) break;
+        if (sn && o.k.jahr === "winter") { for (let j = -8; j <= 8; j++) { const q = i + j; if (q >= 0 && q < o.k.n) o.k.h[q] = Math.max(o.k.h[q], Math.min(o.k.grenze[q], o.k.h[q] + p.g * .36 * Math.exp(-j * j / 18))); } o.k.alt = true; return false; }
         if ((p.art === "laub" || p.art === "bluete") && o.k.liegt.length < 1 && Math.random() < .5) { o.k.liegt.push({ ...leg(p.x - o.l), f: p.f }); o.k.alt = true; return false; } } }
+    if (p.rest !== undefined && (p.rest -= dt) <= 0) return false;
     if (p.y > boden || p.x < -60 || p.x > breit + 60) return false;
     if (faelle > soll * 1.5 && !p.frei && p.y < 0) return false;
-    if (sn) { const g = p.g * 1.5; c.globalAlpha = p.o * (hellerTag ? 1 : .8); if (hellerTag && !p.nah) { c.globalAlpha = p.o * .22; c.fillStyle = "#5f7ea8"; c.beginPath(); c.arc(p.x, p.y + .8, p.g * 1.05, 0, 7); c.fill(); c.globalAlpha = p.o; } c.drawImage(fl, p.x - g, p.y - g, g * 2, g * 2); }
+    if (sn) { const g = p.g * 1.5; c.globalAlpha = p.o * (hellerTag ? 1 : .8) * (p.rest === undefined ? 1 : klemm(p.rest * 2.5)); if (hellerTag && !p.nah && p.rest === undefined) { c.globalAlpha = p.o * .22; c.fillStyle = "#5f7ea8"; c.beginPath(); c.arc(p.x, p.y + .8, p.g * 1.05, 0, 7); c.fill(); c.globalAlpha = p.o; } c.drawImage(fl, p.x - g, p.y - g, g * 2, g * 2); }
     else { c.globalAlpha = st.dunkelheit > .5 ? .6 : .94; c.save(); c.translate(p.x, p.y); c.rotate(p.r); c.scale(p.s, p.s * (.3 + .7 * Math.abs(Math.cos(p.p * .9)))); form(c, p); c.restore(); }
     c.globalAlpha = 1; return true;
   });
@@ -397,10 +424,12 @@ const start = () => { if (!lauf && !document.hidden) lauf = requestAnimationFram
 document.addEventListener("visibilitychange", () => { if (!document.hidden) zeichne(); });
 
 /* ---------- Überfahren, Antippen ---------- */
-const kappeVon = e => kappen.find(k => k.ort === e);
-document.addEventListener("pointerover", e => { if (e.pointerType !== "mouse") return; const x = e.target.closest?.(".st-app,.st-such,.stw"); if (x && !x.contains(e.relatedTarget)) schuettle(kappeVon(x)); });
+const setze = e => { if (!kappen.length || !bewegt()) return; if (zeiger) { zeiger.x = e.clientX; zeiger.y = e.clientY; } else zeiger = { x: e.clientX, y: e.clientY, ax: e.clientX, finger: e.pointerType !== "mouse" }; };
+document.addEventListener("pointermove", setze, { passive: true });
+for (const n of ["pointerup", "pointercancel"]) document.addEventListener(n, e => { if (e.pointerType !== "mouse") zeiger = null; });
+document.documentElement.addEventListener("pointerleave", () => { zeiger = null; });
 document.addEventListener("pointerdown", e => {
-  if (!st) return; if (e.pointerType !== "mouse") { const x = e.target.closest?.(".st-app,.st-such,.stw"); if (x) schuettle(kappeVon(x)); }
+  if (!st) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
   if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY + (st.held ? scrollY : 0);
   if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); return; }
   window.SzFeste?.klick(x, y, st);
@@ -412,5 +441,5 @@ function nachziehen() { if (!st) return; if (st.held && held() !== st.held) retu
 const leeren = () => { teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
 function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true; zeichne(); }
 function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; bereit = false; el?.classList.remove("da"); leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
-return { E, an, aus, nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+return { E, an, aus, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();
