@@ -60,7 +60,7 @@ const MISCHUNG = ["sachunterricht/wetter", "mathe/geld", STUNDE, "st:mathe/geld"
       gleich("Kopie im Ordner des Themas", await p.evaluate(() => ABSpeicher.aktuell().s.ordner), "Adjektive und Vergleichsstufen");
       await p.context().close();
     });
-    teil("Leer", async () => { const p = await seite({}, []); await p.goto(B + "#/merkliste"); await p.waitForSelector(".seite .leer"); await p.bild("leer"); await p.context().close(); });
+    teil("Leer", async () => { const p = await seite({}, []); await p.goto(B + "#/merkliste"); await p.waitForSelector(".mz-leer .ls-streifen svg"); await p.bild("leer"); await p.context().close(); });
     teil("Widget", async () => {
       const p = await seite({}, MISCHUNG, { "gsp.start": JSON.stringify({ w: [{ id: "merk", g: "M" }] }) }); await p.goto(B + "#/"); const b = p.locator(`[data-mzblatt="${BLATT}"]`); await b.waitFor();
       gleich("Widget zeigt alles", await p.locator(".stw-mk a").count(), MISCHUNG.length); await p.bild("startseite");
