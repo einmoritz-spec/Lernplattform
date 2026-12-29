@@ -23,9 +23,11 @@ const flugfuss = art => {
   const zug = art.bau === "greif" || art.bau === "eule" ? .85 : .45, K = dr([art.KNIE[0] + (b[0] - art.KNIE[0]) * zug, art.KNIE[1] + (b[1] - art.KNIE[1]) * zug]), L = hypot(art.KNIE[0] - art.FERSE[0], art.KNIE[1] - art.FERSE[1]) + art.tarsus, z = art.KNIE[2] * .7, lang = art.tarsus > 1.6;
   const unten = x => { let y = 1e9; for (const [c, r, w] of art.koerper) { const [cx, cy] = dr(c), a = w + n, q = 1 - (z / r[2]) ** 2; if (q <= 0) continue; const A = r[0] * r[0] * q, B = r[1] * r[1] * q, sx = Math.sqrt(A * cos(a) ** 2 + B * sin(a) ** 2), u = (x - cx) / sx; if (abs(u) >= 1) continue; /* tiefster Punkt der gedrehten Ellipse an dieser Stelle */ const s = (A - B) * sin(a) * cos(a) / (sx * sx); y = min(y, cy + s * (x - cx) - Math.sqrt(A * B) / sx * Math.sqrt(1 - u * u)); } return y; };
   if (lang) { const B = art.flugbein, l = hypot(B[0], B[1]) || 1; return { x: K[0] + B[0] / l * L * .97, y: K[1] + B[1] / l * L * .5, z, ein: .22, hebt: 3.05 }; }
-  let x = K[0] - L * .8, y = unten(x); while (y > 1e8 && x < K[0]) { x += L * .05; y = unten(x); } return { x, y: y > 1e8 ? K[1] : y + .02, z, ein: .3, hebt: 3.1 };
+  let x = K[0] - L * .8, y = unten(x); while (y > 1e8 && x < K[0]) { x += L * .05; y = unten(x); } y = y > 1e8 ? K[1] : y + .02; if (art.fluegel) y -= min(0, y - art.fluegel.ort[1]) * Vogel3D.schlank(art); return { x, y, z, ein: .3, hebt: 3.1 };
 };
 Vogel3D.flugfuss = flugfuss;
+/* Anteil, um den der Bauch im Flug flacher wird: Schwimmvögel liegen sonst wie auf dem Wasser in der Luft. Je Art mit wesen.schlank */
+Vogel3D.schlank = art => art.wesen?.schlank ?? (art.bau === "schwimmer" && art.taucht ? .34 : art.bau === "schwimmer" ? .28 : 0);
 function leben(saat = 1, wahl = {}) {
   let s = saat * 7919 + 13; const zz = () => (s = s * 16807 % 2147483647) / 2147483647, zw = (a, b) => a + (b - a) * zz();
   const art = wahl.art, W = art.wesen || {}, P = art.posen || {}, bau = art.bau, nass = bau === "schwimmer" && wahl.wasser !== false, stamm = bau === "specht", boden = nass ? () => 0 : wahl.boden || (() => 0), gr = max(1, (art.box ? art.box[1][1] - art.box[1][0] : 6) / 5), raum = wahl.raum || { x: [-3.2 * gr, 3.2 * gr], z: [-.6, .6] };
