@@ -4,7 +4,7 @@
    Zeichnen: js/szene.js, Feste: js/szene-feste.js, Stile: css/szene.css */
 window.SzeneStart = (() => {
   "use strict";
-  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "voegel", "feste", "spiel"];
+  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"];
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
   function laden() {

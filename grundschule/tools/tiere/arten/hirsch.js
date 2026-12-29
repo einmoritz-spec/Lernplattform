@@ -149,7 +149,7 @@
   };
 
   /* ---- Die Arten ---- */
-  const HIRSCH = { sx: 1, sb: 1, sl: 1, sr: 1, hr: 1, sk: 1, mz: 1, laenge: 200, roehrt: true };
+  const HIRSCH = { sx: 1, sb: 1, sl: 1, sr: 1, hr: 1, sk: 1, mz: 1, laenge: 200, schaerfe: 1.7, roehrt: true };
   const roehrWege = { gucken: ["ruhe", 6], wachsam: ["ruhe", 3], aesen: ["ruhe", 9], aesen2: ["aesen", 3], liegen: ["ruhe", 9], ohren: ["ruhe", 2], roehren: ["ruhe", 7], roehren2: ["roehren", 2] };
   tier("hirsch", bau("Rothirsch", SOMMER, { ...HIRSCH, hr: 1.04, geweih: VOLL }, { wege: roehrWege }));
   tier("hirsch-winter", bau("Rothirsch", WINTER, { ...HIRSCH, hr: 1.14, maehne: true, geweih: VOLL }, { wege: roehrWege }));

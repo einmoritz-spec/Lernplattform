@@ -301,7 +301,7 @@ function strandbesuch(r, id, ms, dauer, k, wiese) {
 }
 /* Seeschwalben und Basstölpel: am Wasser entlang, rütteln, kopfüber hinein, wieder heraus */
 function stossflug(r, id, ms, dauer, g, neu, klein) {
-  const B = st.breit, W = st.meer ? st.wl + (st.hoch - st.wl) * (st.held ? .09 : .13) : st.wl + (st.hoch - st.wl) * .2, taucht = !st.wiese, gross = id === "basstoelpel", n = gross ? 1 : 1 + (g() < .4), M = [];
+  const B = st.breit, W = st.meer ? st.wl + (st.hoch - st.wl) * (st.held ? .09 : .13) : st.wl + (st.hoch - st.wl) * .2, taucht = !st.trocken, gross = id === "basstoelpel", n = gross ? 1 : 1 + (g() < .4), M = [];
   for (let i = 0; i < n; i++) {
     const re = r() < .5, dir = re ? 1 : -1, s = (gross ? .3 : .46) * klein, m = neu("", r() * 6 + i * 5), v = (gross ? 95 : 105) * klein, hoch = () => W - zw(r, .13, .24) * st.wl; m.s = s; let p = { x: re ? -70 : B + 70, y: hoch() }; const halt = [zw(r, .10, .26), zw(r, .34, .5)].map(u => (st.meer ? u : u + .12) * B); if (!re) halt.reverse();
     for (const x of halt) {
@@ -351,7 +351,7 @@ function luft(r, id, ms, dauer, g, erst) {   // g: Würfel des Blocks, damit der
    nach dem Neuladen dieselben. In der Luft (block: so viele Fenster hintereinander) zieht fast 20 Minuten lang dieselbe Art mit demselben Trupp vorbei.
    d Sekunden, v Versatz (damit nicht alle zugleich wechseln), p Wahrscheinlichkeit je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), handy Faktor am Handy,
    ab nur ab dieser Fensterbreite, rang wer bei vollem Bild Vorrang hat (klein zuerst), zone und nah Streifen auf dem Wasser am Computer und am Handy */
-const BLEIBT = 1200, amSee = (r, ms, k) => !st.wiese && (i => i && wasser(r, i, ms, k.d - 40, k))(waehle(r, ms, "w", 6));
+const BLEIBT = 1200, amSee = (r, ms, k) => !st.trocken && (i => i && wasser(r, i, ms, k.d - 40, k))(waehle(r, ms, "w", 6));
 const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.n, "block", b), i = waehle(g, (b * k.block * k.d + k.v) * 1000, "l", 9); return i && luft(r, i, ms, k.d, g, n % k.block === 0); };
 /* Auf dem Ast sitzt nur ein Kanal. Nachts sitzt eine Eule auf dem Ast oder im Mai eine Nachtigall */
 const NACHT = /waldkauz|waldohreule|uhu/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
@@ -359,8 +359,8 @@ const singvogel = (a, n) => (r, ms, k) => { const o = ast && r() < a && phase(ms
 const KANAL = [
   { n: "w1", rang: 1, nah: [.17, .33], d: BLEIBT, p: [1, 1, 1, 1, .9], bau: amSee, zone: [.17, .4] },
   { n: "w2", rang: 7, nah: [.07, .14], d: BLEIBT, v: 420, p: [.5, .72, .62, .6, .15], bau: amSee, zone: [.42, .7], klein: true, handy: .3 },
-  { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.wiese && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
-  { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.wiese && !st.meer && (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1)) },
+  { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.trocken && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
+  { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.trocken && !st.meer && (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1)) },
   { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer ? (i => i && strandbesuch(r, i, ms, k.d, k))(waehle(r, ms, "s", 6)) : st.wiese && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7)) },
   { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && strandbesuch(r, i, ms, k.d, k, true))(waehle(r, ms, "v", 4)) },
   { n: "z", rang: 5, handy: .7, d: BLEIBT, v: 500, p: [.6, .8, .7, .8, .5], bau: (r, ms, k) => (st.wiese || st.meer) && (i => i && sitzbesuch(r, i, "z", ms, k.d, k))(waehle(r, ms, "z", 6)) },
@@ -415,7 +415,7 @@ function astWinkel() { const t = T / 1000; let w = Szene.bewegt() ? Math.sin(t *
 function astPunkt(i) { if (!ast) return null; const s = ast.sitze[i], w = ast.w || 0, dx = s.x - ast.L, dy = s.y - ast.h0, X = ast.L + dx * Math.cos(w) - dy * Math.sin(w), Y = ast.h0 + dx * Math.sin(w) + dy * Math.cos(w); return { x: ast.rechts ? st.breit - ast.L + X : ast.L - X, y: ast.y + Y }; }
 function maleAst(c) { if (!ast) return; ast.w = astWinkel(); c.save(); c.translate(ast.rechts ? st.breit : 0, ast.y + ast.h0); if (!ast.rechts) c.scale(-1, 1); c.rotate(ast.w); c.drawImage(ast.c, -ast.L, -ast.h0, ast.L, ast.H); c.restore(); }
 function pfaehleBauen() {
-  pfaehle = []; if (!st.jahr || st.wiese) return; if (st.meer) { const l = (st.kueste?.buhne || []).filter(p => p.x > 20 && p.x < st.breit - 20 && p.nass), n = st.handy ? 3 : 6; pfaehle = l.sort((a, b) => b.h - a.h).slice(0, n).sort((a, b) => a.x - b.x); return; } const B = st.breit, D = st.hoch - st.wl, r = wurf("pfahl"); for (const [u, h, f] of st.handy ? [[.775, 25, .2], [.83, 33, .24]] : [[.762, 30, .33], [.79, 40, .37], [.822, 24, .31]]) { const fuss = st.wl + D * f, H = h * (st.held ? .86 : st.s); if (st.ufer(u * B) < fuss + 6) continue; pfaehle.push({ x: u * B, fuss, h: H, y: fuss - H, b: (st.held ? 4.4 : 6.4 * st.s), neig: (r() - .5) * .08 }); }
+  pfaehle = []; if (!st.jahr || st.trocken) return; if (st.meer) { const l = (st.kueste?.buhne || []).filter(p => p.x > 20 && p.x < st.breit - 20 && p.nass), n = st.handy ? 3 : 6; pfaehle = l.sort((a, b) => b.h - a.h).slice(0, n).sort((a, b) => a.x - b.x); return; } const B = st.breit, D = st.hoch - st.wl, r = wurf("pfahl"); for (const [u, h, f] of st.handy ? [[.775, 25, .2], [.83, 33, .24]] : [[.762, 30, .33], [.79, 40, .37], [.822, 24, .31]]) { const fuss = st.wl + D * f, H = h * (st.held ? .86 : st.s); if (st.ufer(u * B) < fuss + 6) continue; pfaehle.push({ x: u * B, fuss, h: H, y: fuss - H, b: (st.held ? 4.4 : 6.4 * st.s), neig: (r() - .5) * .08 }); }
 }
 function malePfaehle(c) {
   if (st.meer) return;   // die Buhne malt szene-kueste.js
@@ -470,7 +470,7 @@ function flucht(m, z) { const f = m.flucht ||= { t: T, x: m.lx ?? z.x, y: m.ly ?
 function uhr(t, B) { const j = Szene.jetzt().getTime(); if (j !== basis) { basis = j; stand = t; } let z = j + (t - stand); if (!B) z = Math.floor(z / 60000) * 60000 + 30000; return z; }
 
 function bauen(s) {
-  if (!an || !Szene.E.voegel) return; st = s; index(); const d = s.d, k = [s.breit, s.hoch, s.wl, s.wiese, s.jahr, s.meer, tag(+d)].join(); pfaehleBauen(); if (k !== key) { key = k; besuche.clear(); aktive = []; } if (k + st.h.licht.map(v => v.toFixed(2)) !== bauen.a) { bauen.a = k + st.h.licht.map(v => v.toFixed(2)); astBauen(d); }
+  if (!an || !Szene.E.voegel) return; st = s; index(); const d = s.d, k = [s.breit, s.hoch, s.wl, s.ort, s.jahr, tag(+d)].join(); pfaehleBauen(); if (k !== key) { key = k; besuche.clear(); aktive = []; } if (k + st.h.licht.map(v => v.toFixed(2)) !== bauen.a) { bauen.a = k + st.h.licht.map(v => v.toFixed(2)); astBauen(d); }
 }
 function bild(c, dt, t, s, B) {
   sicht = []; if (!Szene.E.voegel || !st) return; st = s; T = uhr(t, B); zuletzt = performance.now(); bild.ab ||= zuletzt; const ein = klemm((zuletzt - bild.ab) / 700), deko = () => { c.save(); c.globalAlpha = ein; maleAst(c); c.globalAlpha = ein; malePfaehle(c); c.restore(); }; if (!IDX) return deko();
