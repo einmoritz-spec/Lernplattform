@@ -16,7 +16,7 @@ export default {
     ] },
     { titel: 'Wie ein Schatten entsteht', teile: [
       'Steht ein undurchsichtiger Körper im Licht, kommt hinter ihm kein Licht an. Dieser dunkle Raum heißt **Schattenraum**. Fängst du ihn mit einem Schirm auf, siehst du das **Schattenbild**. Seine Ränder liegen dort, wo die Lichtstrahlen den Körper gerade noch streifen.',
-      { art: 'modul', id: 'schatten', titel: 'Schatten untersuchen', text: 'Ziehe den Gegenstand im Bild näher an die Lampe. Schalte danach die zweite Lampe ein.' },
+      { art: 'modul', laden: () => import('../module/schatten.js'), titel: 'Schatten untersuchen', text: 'Ziehe den Gegenstand im Bild näher an die Lampe. Schalte danach die zweite Lampe ein.' },
       { art: 'merke', text: 'Je näher der Gegenstand an der Lampe steht, desto größer ist sein Schatten auf dem Schirm.' },
     ] },
     { titel: 'Kernschatten und Halbschatten', teile: [

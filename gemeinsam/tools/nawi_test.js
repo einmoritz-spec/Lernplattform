@@ -79,7 +79,7 @@ for (const id of faecher) {
       try { teilHtml(x); } catch (e) { nein(wo, `Baustein ${x.art || x}: ${e.message}`); }
       if (x.art === 'formel') try { katex.renderToString(x.tex, { strict: false }); } catch (e) { nein(wo, `Formel ${x.tex}: ${e.message}`); }
       if (x.art === 'bild' || x.art === 'punkte') bild(x, f, wo);
-      if (x.art === 'modul' && !f.module?.[x.id]) nein(wo, `Modul ${x.id} fehlt in fach.js`);
+      if (x.art === 'modul') { if (x.laden) { zahl.module++; try { if (typeof (await x.laden()).default !== 'function') nein(wo, 'Modul ohne default export'); } catch (e) { nein(wo, `Modul: ${e.message}`); } } else if (!f.module?.[x.id]) nein(wo, `Modul ${x.id}: laden fehlt (oder Eintrag in fach.js)`); }
       if (x.art === 'modell' && !MODELL_NAMEN.includes(x.id)) nein(wo, `3D-Modell ${x.id} gibt es nicht`);
       if (x.art === 'frage') aufgabe(x.aufgabe, f, arten, `${wo} Frage`);
     }

@@ -63,7 +63,7 @@ Ein einfacher String ist ein Absatz.
 | `irrtum` | falsch, richtig |
 | `mehr` | titel, teile: [] (aufklappbar) |
 | `frage` | aufgabe: eine Aufgabe wie unten |
-| `modul` | id aus `fach.module`, titel?, text? Weitere Felder bekommt das Modul als zweiten Wert |
+| `modul` | laden: `() => import('../module/schatten.js')` (oder id aus `fach.module`), titel?, text? Weitere Felder bekommt das Modul als zweiten Wert |
 | `modell` | id eines 3D-Modells: auge, ohr, koerper, zahn, bluete, bohne, dampfmaschine, erde-mond, berge |
 
 **Bilder:** Bei `src` ist `quelle: { titel, urheber, lizenz, url, aenderung? }` Pflicht. Sachbilder (Organe, Tiere, Geräte) als echtes Foto oder richtige Zeichnung mit Quelle, nicht selbst zeichnen. Schemata und Diagramme dürfen eigene SVG sein: viewBox, `alt`, Farben nur als `var(--z-blau)`, `--z-rot`, `--z-gruen`, `--z-gelb`, `--z-orange`, `--z-violett`, `--z-tuerkis`, `--z-braun`, `--z-himmel`, `--z-wasser`, `--z-licht`, `--z-nacht`, `--z-metall`, `--text`, `--grau`, `--linie-stark`, `--flaeche`, `--hell`. Dann passen sie sich dem dunklen Design an. Schrift in SVG mindestens 13 Einheiten bei 360 Einheiten Breite. Fotos liegen immer auf heller Fläche (`hell: false` schaltet sie ab), eigene SVG mit festen Farben brauchen `hell: true`.

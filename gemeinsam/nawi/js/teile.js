@@ -19,7 +19,7 @@ export function teilHtml(t) {
     case 'irrtum': return `<div class="t-irrtum"><p><b>Häufiger Irrtum</b>${txt(t.falsch)}</p><p><b>Richtig ist</b>${txt(t.richtig)}</p></div>`;
     case 'mehr': return `<details class="t-mehr"><summary><span>${txt(t.titel)}</span>${icon('runter')}</summary><div>${t.teile.map(teilHtml).join('')}</div></details>`;
     case 'frage': return `<div class="t-frage" data-frage></div>`;
-    case 'modul': return `<div class="t-modul" data-modul="${esc(t.id)}">${t.titel ? `<h3>${txt(t.titel)}</h3>` : ''}${t.text ? `<p>${txt(t.text)}</p>` : ''}<div class="t-modul-feld"></div></div>`;
+    case 'modul': return `<div class="t-modul" data-modul="${esc(t.id || '')}">${t.titel ? `<h3>${txt(t.titel)}</h3>` : ''}${t.text ? `<p>${txt(t.text)}</p>` : ''}<div class="t-modul-feld"></div></div>`;
     case 'modell': return `<div class="t-modul t-modell" data-modell="${esc(t.id)}">${t.titel ? `<h3>${txt(t.titel)}</h3>` : ''}<div class="t-modell-feld"><img src="../grundschule/modelle/${esc(MODELLE[t.id]?.[0])}/vorschau.webp" alt="" loading="lazy"><button type="button" class="knopf haupt">${icon('raum')}In 3D öffnen</button></div></div>`;
     default: throw new Error(`Unbekannter Baustein: ${t.art}`);
   }
@@ -40,7 +40,7 @@ export function belebe(el, teile, fach, frage) {
   const einhaengen = async (i, b) => {
     const t = M[i], feld = $('.t-modul-feld', b);
     try {
-      const m = await fach.module[t.id](); if (zu) return;
+      const m = await (t.laden || fach.module[t.id])(); if (zu) return;
       const r = await m.default(feld, t); const f = typeof r === 'function' ? r : r?.weg;
       if (f) { if (zu) f(); else weg.push(f); }
     } catch (e) { console.error(e); feld.innerHTML = '<p class="leer">Das konnte nicht geladen werden. Lade die Seite neu.</p>'; }
