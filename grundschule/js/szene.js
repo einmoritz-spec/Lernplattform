@@ -4,7 +4,7 @@
 window.Szene = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const E = { zeit: true, jahr: true, feste: true, spiel: true, aus: [] };          // Einstellungen
+const E = { zeit: true, jahr: true, feste: true, blumen: true, spiel: true, aus: [] };          // Einstellungen
 let uhr = null;                                                                     // gestellte Zeit (Tests), sonst die echte
 const jetzt = () => uhr ? new Date(uhr) : new Date();
 const ruhig = matchMedia("(prefers-reduced-motion:reduce)"), bewegt = () => E.spiel && !ruhig.matches;
@@ -96,7 +96,7 @@ kanal.port1.onmessage = stueck;
 function* malen() {
   if (st.schlicht) { bereit = true; return; }
   yield* feldBauen(); if (st.jahr) yield* landBauen();
-  gestirne(); yield; wolken(); yield; yield* land(); bereit = true; el.classList.add("da");
+  gestirne(); yield; wolken(); yield; yield* land(); bereit = true; el.classList.add("da"); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen);
 }
 let bereit = false;
 /* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
@@ -320,7 +320,7 @@ function* land() {
     x.globalCompositeOperation = "source-over"; c.drawImage(tmp, 0, (e.vorn || e.grund ? hoch : wl + 1) - e.h, breit, e.h); };
   for (const e of ebenen) { if (e.vorn || e.grund) continue; male(e); if (e.nr === 3) fenster(c); yield; }
   if (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12)) { const G = c.createLinearGradient(0, wl - 70 * st.s, 0, wl + 4); G.addColorStop(0, css(hor, 0)); G.addColorStop(.75, css(hor, st.feste.includes("halloween") ? .75 : .45)); G.addColorStop(1, css(hor, .3)); c.fillStyle = G; c.fillRect(0, wl - 70 * st.s, breit, 74 * st.s); }
-  window.SzFeste?.land?.(c, st);
+  st.ton = { L, k: 1 - (wi ? .16 : .42) * gegen, hor }; window.SzFeste?.land?.(c, st);
   if (st.wiese) { male(ebenen.find(e => e.grund)); bach(c); yield; male(ebenen[ebenen.length - 1]); window.SzFeste?.vorn?.(c, st); return fertig(); }
   /* See: spiegelt, was darüber liegt, nach vorn dunkler und welliger */
   const D = hoch - wl, q = 1; spiegel ||= leinwand(1, 1); masse(spiegel, breit * q, wl * q); const x = spiegel.getContext("2d"); x.clearRect(0, 0, breit, wl); x.drawImage(hi, 0, 0, HB, HH * wl / hoch, 0, 0, breit, wl); x.drawImage(ge, 0, 0, ge.width, wl * dpr, 0, 0, breit, wl); x.globalAlpha = .8; x.drawImage(wo, 0, 0, wo.width, wo.height, 0, 0, breit, hoch * .8); x.globalAlpha = 1; x.drawImage(la1, 0, 0, la1.width, wl * dpr, 0, 0, breit, wl); yield;
@@ -435,7 +435,7 @@ function bild(t) {
   /* Sterne funkeln, das Licht glitzert auf dem Wasser */
   if (bereit && st.jahr && st.zeit && !st.dunkel && !st.wiese) glitzer(c, t);
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
-  if (bereit && weit < hoch) window.SzFeste?.bild(c, dt, t, st, B); c.restore();
+  if (bereit && weit < hoch) { window.SzPflanzen?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
   const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = sicht + (st.jahr ? 4 : 20), fl = flocke();
   if (zeiger) { for (const o of orte) schieben(o, zeiger, t); zeiger.ax = zeiger.x; }
   for (const o of orte) if (o.k.jahr === "winter" && t - o.k.wach < 260) rutschen(o, t);
@@ -473,7 +473,7 @@ document.addEventListener("pointerdown", e => {
   if (!st) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
   if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY + (st.held ? scrollY : 0);
   if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); return; }
-  window.SzFeste?.klick(x, y, st);
+  if (window.SzFeste?.klick(x, y, st)) return; window.SzPflanzen?.klick(x, y);
 });
 let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() => { if (!st) return; const [b, h] = masseSeite(); if (b !== breit || h !== sicht) zeichne(); }, 120); });
 setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);

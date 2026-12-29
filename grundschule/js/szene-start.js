@@ -4,7 +4,7 @@
    Zeichnen: js/szene.js, Feste: js/szene-feste.js, Stile: css/szene.css */
 window.SzeneStart = (() => {
   "use strict";
-  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "feste", "spiel"];
+  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "feste", "spiel"];
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
   function laden() {
@@ -46,6 +46,7 @@ window.SzeneStart = (() => {
   const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
   const HAUPT = [["zeit", "Tageszeit", "Sonne, Mond und Farben des Himmels", '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>'],
     ["jahr", "Jahreszeit", "Landschaft am See, Schnee und Laub", '<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 20c2-5 5-8 9-10"/>'],
+    ["blumen", "Blumen", "Wachsen, blühen und verblühen mit dem Kalender", '<circle cx="12" cy="8" r="2"/><path d="M12 6c-1.500-4 1.500-4 0 0M14 8c4-1.500 4 1.500 0 0M10 8c-4-1.500-4 1.500 0 0M12 10v11M12 17c-1-3-3.500-4-6-4 .5 3 3 4.500 6 4.500M12 19c1-2.500 3-3.500 5.500-3.500-.5 2.500-2.500 4-5.500 4"/><circle cx="12" cy="8" r="4.500"/>'],
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
   function einstellungen() {
