@@ -1,13 +1,23 @@
-/* Wasseramsel: kugelig, kurzer gestelzter Schwanz, schneeweißer Latz, kastanienbraunes Band, kräftige Beine. Knickst ständig, weißes Lid blinkt */
+/* Wasseramsel: kugelig, kurzer gestelzter Schwanz, schneeweißer Latz bis zur Brust, darunter rotbraun, kräftige Beine. Knickst ständig, weißes Lid blinkt */
+const WEISS = [242, 242, 238], ROT = [112, 56, 34];
+const S = (c, saum) => ({ c, saum, saumbreit: .14 });
 module.exports = {
   id: "wasseramsel", name: "Wasseramsel", laenge_cm: 18,
-  gestalt: { rumpf: [1.02, .95, 1.0], haltung: 14, kopf: .80, hals: [.25, .25], ruecken: .7, kehle: .9, scheitel: -.05, stirn: -.08, bein: 1.0, beindicke: 1.25 },
-  schwanz: { l: .95, b: 1.1, winkel: -35 },
-  fluegel: { l: .95, spitz: .1, g: 1.2, hoch: .45 },
-  schnabel: { l: 1.0, h: 1.0, b: .92, bogen: 0, oben: [38, 35, 36], unten: [52, 48, 48] },
-  auge: { r: .85, iris: [70, 46, 28], ring: [58, 46, 39] }, beinfarbe: [92, 82, 78],
-  farben: { ruecken: [68, 62, 60], schulter: [68, 62, 60], buerzel: [72, 67, 66], oberschwanz: [60, 55, 54], brust: [246, 246, 243], bauch: [108, 62, 42], flanke: [70, 58, 53], steiss: [56, 50, 48], kehle: [247, 247, 244], kinn: [246, 246, 243], halsseite: [92, 70, 57], nacken: [96, 72, 58], scheitel: [98, 73, 58], stirn: [94, 71, 57], zuegel: [82, 62, 50], ueberauge: [94, 71, 57], augenstrich: [84, 64, 52], ohr: [90, 68, 55], wange: [94, 72, 59], bart: [244, 243, 240] },
-  schwinge: { hand: { c: [62, 55, 52], saum: [84, 76, 72] }, arm: { c: [62, 55, 52] }, schirm: { c: [62, 56, 53] }, handdecken: { c: [60, 53, 50] }, daumen: { c: [58, 52, 50] }, grosse: { c: [64, 58, 55] }, mittlere: { c: [65, 59, 57] }, kleine: { c: [66, 60, 58] }, unter: { c: [96, 86, 80] } },
-  schwanzfedern: { innen: { c: [58, 52, 50] }, aussen: { c: [58, 52, 50] } },
+  gestalt: { rumpf: [1.02, .98, 1.04], haltung: 15, kopf: .80, hals: [.34, .30], ruecken: .7, kehle: 1.3, scheitel: -.08, stirn: -.12, bein: 1.12, beindicke: 1.3 },
+  schwanz: { l: 1.08, b: 1.1, winkel: -14, stufe: .05 },
+  fluegel: { l: .9, spitz: .1, g: 1.2, hoch: .52 },
+  schnabel: { l: 1.05, h: 1.05, b: .95, bogen: -.02, oben: [36, 32, 33], unten: [54, 48, 46] },
+  auge: { r: .86, iris: [76, 46, 26], ring: [70, 52, 42] }, beinfarbe: [112, 98, 92],
+  farben: { kopf: [82, 56, 42], ruecken: [68, 61, 60], schulter: [68, 61, 60], buerzel: [70, 63, 62], oberschwanz: [52, 47, 47], brust: [66, 48, 40], bauch: [58, 46, 42], flanke: [56, 48, 46], steiss: [48, 43, 43], kehle: [80, 55, 42], kinn: [80, 55, 42], halsseite: [78, 54, 42], nacken: [84, 56, 41], scheitel: [86, 58, 42], stirn: [80, 55, 41], zuegel: [56, 40, 32], ueberauge: [82, 56, 42], augenstrich: [68, 48, 37], ohr: [76, 52, 40], wange: [82, 56, 42], bart: [80, 55, 42], ring: [76, 52, 40] },
+  muster: { ruecken: { art: "saum", farbe: [38, 34, 36], staerke: .45 }, kopf: null, nacken: null },
+  schwinge: { hand: S([54, 48, 47], [76, 68, 66]), arm: S([56, 50, 49], [78, 70, 68]), schirm: S([56, 51, 50], [80, 74, 72]), handdecken: { c: [52, 47, 46] }, daumen: { c: [52, 47, 46] }, grosse: S([58, 52, 51], [78, 72, 70]), mittlere: { c: [59, 53, 52] }, kleine: { c: [59, 53, 52] }, unter: { c: [92, 82, 78] } },
+  schwanzfedern: { alle: { c: [52, 46, 45] }, innen: { c: [52, 46, 45] }, aussen: { c: [54, 48, 47] } },
+  extra(o) { /* Latz: zwei verschmolzene Ovale (Kehle am Kopf, Brust am Rumpf) mit scharfer Kante, darunter ein breiter rotbrauner Übergang */
+    if (o.x < .2 || o.y < 2) return;
+    const kehle = Math.hypot((o.dx - .45) / 1.15, (o.dy + .78) / .60) - 1, brust = Math.hypot((o.x - 2.35) / 1.30, (o.y - 3.95) / 1.12, o.z / 1.30) - 1;
+    const d = Math.min(kehle, brust), vorn = o.auf(-.22, -.34, o.dy) * o.auf(.5, 1.0, o.x);
+    const r = Math.hypot((o.x - 2.0) / 1.60, (o.y - 3.15) / 1.20, o.z / 1.55) - 1;
+    o.misch(ROT, o.auf(.25, -.2, r) * o.auf(1.7, 2.2, o.y) * o.auf(.6, 1.2, o.x) * o.auf(-.5, -.8, o.dy));
+    const w = o.auf(.035, -.035, d) * vorn; if (w > .02) { o.misch(WEISS, w); o.m = { ...o.m, staerke: 0 }; o.schiller = 0; } },
   wesen: { gang: "laufen", schlag: 13, wippen: 1, lidweiss: 1, gewichte: { knicksen: 7, singen: 1.4, picken: 2 } },
 };

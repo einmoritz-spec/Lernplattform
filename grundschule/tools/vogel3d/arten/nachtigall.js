@@ -1,13 +1,17 @@
-/* Nachtigall: schlichtes Braun, rostroter Schwanz, helle Kehle, großes Auge mit hellem Ring, lange Beine */
+/* Nachtigall: warmes, schlichtes Braun, rostroter Schwanz, weich helle Kehle, großes dunkles Auge mit hellem Ring, lange Beine */
+const S = (c, saum) => ({ c, saum, saumbreit: .14 });
 module.exports = {
   id: "nachtigall", name: "Nachtigall", laenge_cm: 16.5,
-  gestalt: { rumpf: [1.0, .85, .87], haltung: 24, kopf: .84, hals: [.25, .30], ruecken: .55, kehle: .8, scheitel: 0, stirn: 0, bein: 1.2, beindicke: .85 },
-  schwanz: { l: 1.5, b: 1.05, winkel: -44, stufe: .15 },
-  fluegel: { l: 1.0, spitz: .35, g: 1.22, hoch: .5, fall: .03 },
-  schnabel: { l: .95, h: 1.05, b: 1.05, bogen: .05, oben: [84, 66, 54], unten: [198, 162, 128] },
-  auge: { r: 1.05, iris: [38, 24, 16], ring: [226, 214, 192] }, beinfarbe: [182, 140, 116],
-  farben: { ruecken: [140, 98, 66], schulter: [138, 97, 66], buerzel: [152, 98, 62], oberschwanz: [160, 92, 54], brust: [196, 178, 154], bauch: [226, 218, 204], flanke: [198, 178, 152], steiss: [222, 198, 164], kehle: [222, 214, 200], kinn: [224, 217, 204], halsseite: [172, 146, 118], nacken: [140, 100, 69], scheitel: [136, 96, 66], stirn: [140, 101, 71], zuegel: [156, 128, 100], ueberauge: [160, 128, 98], augenstrich: [136, 104, 77], ohr: [148, 114, 84], wange: [174, 148, 121], bart: [180, 158, 132] },
-  schwinge: { hand: { c: [112, 82, 59], saum: [156, 112, 74] }, arm: { c: [124, 88, 62], saum: [152, 107, 70] }, schirm: { c: [130, 92, 63] }, handdecken: { c: [118, 84, 60] }, daumen: { c: [116, 84, 60] }, grosse: { c: [132, 93, 64] }, mittlere: { c: [134, 95, 65] }, kleine: { c: [137, 97, 66] }, unter: { c: [204, 180, 150] } },
-  schwanzfedern: { innen: { c: [158, 84, 48] }, aussen: { c: [170, 92, 52] } },
+  gestalt: { rumpf: [1.04, .84, .86], haltung: 25, kopf: .82, hals: [.42, .36], ruecken: .55, kehle: 1.3, scheitel: -.04, stirn: -.06, bein: 1.3, beindicke: .82 },
+  schwanz: { l: 1.55, b: 1.02, winkel: -40, stufe: .16 },
+  fluegel: { l: 1.02, spitz: .3, g: 1.22, hoch: .72, fall: -.04 },
+  schnabel: { l: 1.02, h: 1.02, b: 1.02, bogen: .04, oben: [92, 72, 58], unten: [190, 152, 118] },
+  auge: { r: 1.08, iris: [34, 20, 14], ring: [222, 208, 188] }, beinfarbe: [176, 134, 112],
+  farben: { kopf: [142, 108, 78], ruecken: [138, 100, 70], schulter: [138, 100, 70], buerzel: [152, 98, 62], oberschwanz: [160, 90, 52], brust: [176, 164, 150], bauch: [212, 206, 196], flanke: [176, 158, 136], steiss: [212, 190, 158], kehle: [214, 206, 192], kinn: [208, 198, 182], halsseite: [164, 140, 114], nacken: [140, 104, 74], scheitel: [134, 96, 66], stirn: [138, 100, 70], zuegel: [150, 122, 96], ueberauge: [146, 114, 86], augenstrich: [138, 108, 82], ohr: [146, 114, 86], wange: [164, 140, 116], bart: [180, 160, 138], ring: [208, 192, 168] },
+  schwinge: { hand: S([114, 84, 60], [142, 104, 72]), arm: S([126, 90, 62], [148, 106, 70]), schirm: S([130, 94, 66], [152, 116, 84]), handdecken: { c: [118, 84, 58] }, daumen: { c: [116, 84, 60] }, grosse: S([130, 92, 62], [154, 112, 76]), mittlere: { c: [134, 96, 66] }, kleine: { c: [138, 100, 70] }, unter: { c: [204, 180, 150] } },
+  schwanzfedern: { alle: { c: [160, 84, 48] }, innen: { c: [148, 80, 48] }, aussen: { c: [168, 90, 52] } },
+  extra(o) { /* helle Kehle mit weichem Rand unter dem Schnabel */
+    const d = Math.hypot((o.dx - .40) / .80, (o.dy + .68) / .42) - 1;
+    o.misch([222, 216, 204], o.auf(.7, -.6, d) * o.auf(-.24, -.40, o.dy) * o.auf(3.9, 4.3, o.y)); },
   wesen: { gang: "huepfen", schlag: 12, wippen: .35, gewichte: { singen: 5, knicksen: 1.6, picken: 2 } },
 };
