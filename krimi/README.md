@@ -83,6 +83,8 @@ Der Reiter „Weltreise“ zeigt alle Fälle, deren Ort in seiner Vorratsdatei `
 
 **Prüfen:** `node krimi/tools/faelle_test.js` rechnet jeden Fall nach (genau eine Lösung, in Stufe 1 und 2 auch die angegebene Stufe), `node krimi/tools/spiel_test.js` spielt alle im Browser auf fünf Bildschirmgrößen (Server im Repo-Ordner, Port 8765, einzelne Fälle mit `NUR=kuchen4,teddy`).
 
+**Laden prüfen:** `node krimi/tools/laden_test.js`. In `index.html` braucht jedes Skript `defer`: Wegen der Content-Security-Policy im Seitenkopf lädt Chrome nichts voraus, ohne `defer` kämen die Dateien einzeln nacheinander (gemessen 11 statt 2,5 Sekunden im mäßigen Netz).
+
 **Tipps prüfen:** `node krimi/tools/tipps_test.js` erklärt jeden Fall vom leeren Plan und aus Zwischenständen und meldet jeden Schritt, der nur mit Raten ginge. Mit einer Kennung dahinter (`tipps_test.js teddy`) erscheint der ganze Lösungsweg mit dem Aufwand je Schritt. Tipps werden nie von Hand geschrieben. Eine neue Hinweisart in `kern.js` rechnet von selbst mit, wenn sie in `EINS` oder `ZWEI` steht. Arten in `ALLE` brauchen einen eigenen Schluss in `WENDE`, neue Arten in `ZWEI` am besten auch einen eigenen Satz (Fall `paar` in `gedanken`).
 
 Schriften: Grandstander (OFL, `fonts/`), Andika aus `grundschule/fonts/`.
@@ -98,11 +100,8 @@ Die Weihnachtskampagne („Fünf Pakete fehlen“, `#fest`) ist in `FEST.md` bes
 Gebaut für die Weihnachtskampagne (`js/fest-faelle.js`), aber für jeden Fall nutzbar. Ohne diese Felder ändert sich nichts.
 
 - `wisch: { wer, nr, wort: [zwei], hinweis: [zwei], ende, gilt }`: Im Hinweis `nr` ist ein Wort verwischt. Ein Knopf an der Karte tauscht die beiden Wörter.
-- `kopfueber: { leute: [zwei], gilt }`: Eine der beiden Figuren hing kopfüber, bei ihr sind oben und unten vertauscht. In `hinweise` steht, was sie sagt. Ein Knopf dreht Figur und Satz um. `beispiel: 'kopfueber'` zeigt vorher ein kleines Beispiel.
-- Beide haben zwei Lesarten (`Kern.lesarten`). Der Löser rechnet beide, der Tipp widerlegt die falsche. Gespeichert wird `les` (gewählt) und `fest` (durch einen Tipp geklärt).
-- `regeln: [[Figur oder '?', Hinweis, Satz]]`: feste Angaben, die auf keiner Karte stehen, etwa aus einem alten Plan. Der Satz steht in den Tipps.
-- `daneben: { fall }` legt einen gelösten Plan neben das Rätsel, `daneben: { bilder: [[Figur, Raum]] }` kleine Bilder.
-- `fahrplan: { nach, zeiten, zeichen, ende }`: Reihen sind Ziele, Spalten sind Abfahrten. Das „?“ setzt niemand, der Fall ist gelöst, wenn alle fahren.
+- Der Fall hat damit zwei Lesarten (`Kern.lesarten`). Der Löser rechnet beide, der Tipp widerlegt die falsche. Gespeichert wird `les` (gewählt) und `fest` (durch einen Tipp geklärt).
+- `regeln: [[Figur oder '?', Hinweis, Satz]]`: feste Angaben, die schon vorher bekannt sind. Der Satz steht in den Tipps.
 - `tafel: 1` (mit `schilder`): Die Zahl am Raum wird grün, sobald sie stimmt. `kniff` erklärt die Regel in einem Satz, `hilf` ergänzt „Prüfen“, wenn etwas falsch ist.
 
 Prüfen: `tools/fest_test.js` (genau eine Lösung) und `tools/fest_raetsel_test.js` (Bedienung).

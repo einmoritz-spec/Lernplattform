@@ -24,9 +24,9 @@ window.Beobachtungen = (() => {
   const legende = `<div class="bo-leg">${STUFEN.map(([s, n]) => `<span>${kreis(s)}${n}</span>`).join("")}</div>`;
 
   /* Bereiche: Fächer des Portals und die Kompetenzbereiche der Seminar-Unterlagen (daten/lernvoraussetzungen.json); weitere Fächer auf Wunsch */
-  const FACH = [["mathe", "Mathematik", "Mathe"], ["deutsch", "Deutsch"], ["sachunterricht", "Sachunterricht", "HSK"], ["schulgarten", "Schulgarten", "Garten"], ["werken", "Werken"]];
+  const FACH = [["mathe", "Mathematik", "Mathe"], ["deutsch", "Deutsch"], ["sachunterricht", "Sachunterricht", "HSK"], ["schulgarten", "Schulgarten", "Garten"], ["werken", "Werken"], ...Faecher.ids.filter(f => Faecher.F[f].spaeter && Faecher.an(f)).map(f => [f, Faecher.F[f].name])];
   const KOMP = [["methode", "Methodenkompetenz", "Methoden"], ["selbst", "Selbst- und Sozialkompetenz", "Selbst/Sozial"]];
-  const ANDERE = [["englisch", "Englisch"], ["sport", "Sport"], ["musik", "Musik"], ["kunst", "Kunst"], ["religion", "Religion / Ethik", "Reli/Ethik"]];
+  const ANDERE = [["englisch", "Englisch"], ["sport", "Sport"], ["musik", "Musik"], ["kunst", "Kunst"], ["religion", "Religion / Ethik", "Reli/Ethik"]].filter(x => !FACH.some(y => y[0] === x[0]));
   const ALLE = [...FACH, ...ANDERE, ...KOMP], FARBE = { methode: "#3f8f9b", selbst: "var(--zs-fm)" };
   const bName = b => ALLE.find(x => x[0] === b)?.[1] || "Weiteres", bKurz = b => { const x = ALLE.find(y => y[0] === b); return x ? x[2] || x[1] : "Weiteres"; }, bFarbe = b => FARBE[b] || (FACH.some(x => x[0] === b) ? `var(--${b})` : "var(--grau)");
 

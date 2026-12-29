@@ -1,6 +1,22 @@
 /* Portal-Suche (js/suche.js): Chips je Bereich, Zeilen mit einheitlicher Kachel links */
-#suche .such-box{display:flex;flex-direction:column;max-height:76vh}
-#suche .such-feld{flex:none}
+/* Feld als Leiste, Treffer als eigene Karte darunter; die Seite bleibt abgedunkelt dahinter stehen (Bewegung: js/suche.js) */
+#suche{background:rgba(20,30,52,.46);-webkit-backdrop-filter:none;backdrop-filter:none;padding:11vh 16px 0}
+html.gs-dunkel #suche{background:rgba(6,9,16,.66)}
+#suche.geht{pointer-events:none}
+#suche .such-box{display:flex;flex-direction:column;gap:10px;width:min(720px,100%);max-height:calc(var(--su-h,100dvh) - 11vh - 24px);background:none;box-shadow:none;border-radius:0;overflow:visible}
+#suche .such-feld{flex:none;height:58px;padding:0 9px 0 20px;border:0;border-radius:29px;background:var(--karte);transform-origin:0 0;will-change:transform}
+#suche input::-webkit-search-cancel-button{display:none}
+#suche .such-feld input{min-width:0}
+.su-zu{flex:none;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:20px;background:none;color:var(--grau);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.su-zu:hover{background:var(--flaeche)}
+#suche .su-zu svg{width:20px;height:20px;color:inherit;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.su-karte{display:flex;flex-direction:column;min-height:0;border-radius:22px;background:var(--karte);overflow:hidden;box-shadow:0 24px 60px rgba(10,20,45,.22)}
+.su-karte:not(:has(.such-treffer>*)){visibility:hidden}
+/* solange die Suche offen ist, steht das Feld für die Glasleiste der Startseite */
+body:has(#suche:not([hidden])) .st-such{visibility:hidden}
+.st-ohne h1,.st-ohne .st-kw{transition:opacity .16s}
+body:has(#suche:not([hidden]):not(.geht)) :is(.st-ohne h1,.st-ohne .st-kw){opacity:0}
+#suche .such-feld input{text-overflow:ellipsis}
 .su-chips{flex:none;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;border-bottom:1px solid var(--linie);scrollbar-width:none}
 .su-chips[hidden]{display:none}
 .su-chips::-webkit-scrollbar{display:none}
@@ -34,7 +50,12 @@
 .su-k.kurz{font-size:11.5px;font-weight:800;line-height:1.15;text-align:center}
 .su-k.zettel{width:30px;height:30px;margin:5px;border-radius:3px 3px 9px 3px;background:var(--f);box-shadow:0 1px 3px rgba(30,38,51,.18)}
 @media (max-width:760px){
-  #suche .such-box{max-height:none}
+  #suche{padding:0 12px;align-items:flex-start}
+  #suche .such-box{height:auto;padding-top:calc(env(safe-area-inset-top) + 10px);max-height:calc(var(--su-h,100dvh) - 12px)}
+  #suche .such-feld{height:52px;padding:0 6px 0 18px;border-radius:26px}
+  #suche .such-feld input{font-size:17px}
+  body.startseite #kopf>*{transition:opacity .16s}
+  body.startseite:has(#suche:not([hidden]):not(.geht)) #kopf>*{opacity:0}
   .su-chips{padding:10px 12px}
   .su-chips button{height:36px;padding:0 13px}
   .such-treffer a{padding:9px 8px}
@@ -42,3 +63,4 @@
 html.gs-dunkel .such-treffer mark{background:#5a4f1c}
 /* Baustein-Browser, aus der Suche geöffnet: die gesuchte Karte hervorheben */
 .ab-bro-karte.ziel{border-color:var(--akzent);box-shadow:0 0 0 3px var(--akzent-hell)}
+.such-treffer a{-webkit-tap-highlight-color:transparent}

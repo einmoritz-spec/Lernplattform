@@ -58515,5 +58515,252 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "lpku26",
+    "kurz": "Thüringer Lehrplan Kunsterziehung 2026 (Erprobungsfassung)",
+    "titel": "Lehrplan für die Grundschule – Kunsterziehung (Erprobungsfassung, Stand 13.08.2026)",
+    "autoren": "",
+    "verlag": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 24,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "lehrplaene/pdf/th-kunst.pdf",
+    "apa": {
+      "org": "Thüringer Ministerium für Bildung, Wissenschaft und Kultur",
+      "zusatz": "Erprobungsfassung, Stand 13.08.2026",
+      "url": "https://www.schulportal-thueringen.de/lehrplaene"
+    },
+    "web": false
+  },
+  {
+    "id": "hbkdruck",
+    "kurz": "Kuhn 2016: Drucken ohne Presse",
+    "titel": "Drucken ohne Presse. Kunstpädagogisches Projekt in der Primarstufe",
+    "autoren": "Kuhn, A.",
+    "verlag": "Hochschule der Bildenden Künste Saar",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 30,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://archiv.hbksaar.de/uploads/tx_obj/Drucken_ohne_Presse.pdf",
+    "apa": {
+      "url": "https://archiv.hbksaar.de/uploads/tx_obj/Drucken_ohne_Presse.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "autoren": [
+        "Kuhn, A."
+      ],
+      "verlag": "Hochschule der Bildenden Künste Saar"
+    },
+    "web": true
+  },
+  {
+    "id": "tudohoch",
+    "kurz": "Flügge: Hochdruckgebiete",
+    "titel": "Hochdruckgebiete. Technische Einführung",
+    "autoren": "Flügge, J.",
+    "verlag": "Technische Universität Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 19,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://kunst.kmst.tu-dortmund.de/storages/kunst-kmst/r/KA_GRAPHIK/HochdruckAnleitung1-19__1_.pdf",
+    "apa": {
+      "url": "https://kunst.kmst.tu-dortmund.de/storages/kunst-kmst/r/KA_GRAPHIK/HochdruckAnleitung1-19__1_.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "autoren": [
+        "Flügge, J."
+      ],
+      "ohneJahr": true,
+      "verlag": "Technische Universität Dortmund"
+    },
+    "web": true
+  },
+  {
+    "id": "kirchdruck",
+    "kurz": "Kirchner 1998: Drucken",
+    "titel": "Drucken",
+    "autoren": "Kirchner, C.",
+    "verlag": "Kunst + Unterricht, Heft 223/224",
+    "jahr": "1998",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://opus.bibliothek.uni-augsburg.de/opus4/files/45330/Scan_23_45330-CK.pdf",
+    "apa": {
+      "url": "https://opus.bibliothek.uni-augsburg.de/opus4/files/45330/Scan_23_45330-CK.pdf",
+      "zusatz": "S. 22; abgerufen am 29.12.2026",
+      "autoren": [
+        "Kirchner, C."
+      ],
+      "verlag": "Kunst + Unterricht, Heft 223/224"
+    },
+    "web": true
+  },
+  {
+    "id": "hjmat",
+    "kurz": "Horst-Janssen-Museum: Stempeldruck",
+    "titel": "DIY Stempeldruck",
+    "autoren": "Keppel, L.",
+    "verlag": "Horst-Janssen-Museum Oldenburg",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Stempeldruck.pdf",
+    "apa": {
+      "url": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Stempeldruck.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "autoren": [
+        "Keppel, L."
+      ],
+      "verlag": "Horst-Janssen-Museum Oldenburg"
+    },
+    "web": true
+  },
+  {
+    "id": "hjmono",
+    "kurz": "Horst-Janssen-Museum: Monotypie",
+    "titel": "DIY Monotypie",
+    "autoren": "Feldmann, H.",
+    "verlag": "Horst-Janssen-Museum Oldenburg",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Monotypie.pdf",
+    "apa": {
+      "url": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Monotypie.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "autoren": [
+        "Feldmann, H."
+      ],
+      "verlag": "Horst-Janssen-Museum Oldenburg"
+    },
+    "web": true
+  },
+  {
+    "id": "lhdruck",
+    "kurz": "Lernhelfer: Drucktechniken",
+    "titel": "Drucktechniken",
+    "autoren": "",
+    "verlag": "Lernhelfer (Duden Learnattack)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lernhelfer.de/index.php/schuelerlexikon/kunst/artikel/drucktechniken",
+    "apa": {
+      "org": "Lernhelfer (Duden Learnattack)",
+      "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/kunst/artikel/drucktechniken",
+      "zusatz": "abgerufen am 29.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ritdruck",
+    "kurz": "Ritter: Drucken mit der Freinet-Druckerei",
+    "titel": "Drucken mit der Freinet-Druckerei. Eine Anleitung",
+    "autoren": "Ritter, M.",
+    "verlag": "Universität Bielefeld, Lernwerkstatt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.uni-bielefeld.de/fakultaeten/erziehungswissenschaft/studium-und-lehre/einrichtungen/lernwerkstatt/schuldruckerei/Anleitung-Drucken.pdf",
+    "apa": {
+      "url": "https://www.uni-bielefeld.de/fakultaeten/erziehungswissenschaft/studium-und-lehre/einrichtungen/lernwerkstatt/schuldruckerei/Anleitung-Drucken.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "autoren": [
+        "Ritter, M."
+      ],
+      "ohneJahr": true,
+      "verlag": "Universität Bielefeld, Lernwerkstatt"
+    },
+    "web": true
+  },
+  {
+    "id": "efdruck",
+    "kurz": "Efing: Drucken im Deutschunterricht",
+    "titel": "Drucken im Deutschunterricht der Grundschule – Eine Einleitung",
+    "autoren": "Efing, C.",
+    "verlag": "Pädagogische Hochschule Heidelberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 11,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://germanistik.uni-wuppertal.de/fileadmin/germanistik/Personal/Efing/Efing_Drucken_GS.pdf",
+    "apa": {
+      "url": "https://germanistik.uni-wuppertal.de/fileadmin/germanistik/Personal/Efing/Efing_Drucken_GS.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "autoren": [
+        "Efing, C."
+      ],
+      "ohneJahr": true,
+      "verlag": "Pädagogische Hochschule Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "byhoch",
+    "kurz": "Kunst Realschule Bayern: Hochdruck",
+    "titel": "Grundwissen Druckgrafik: Hochdruck",
+    "autoren": "",
+    "verlag": "Kunst an der Realschule in Bayern",
+    "jahr": "",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.kunst.realschule.bayern.de/fileadmin/user_upload/kunst_rs/3_Bildnerische_Praxis/Techniken_und_Verfahren/GW_DruckgrafikHochdruck.pdf",
+    "apa": {
+      "org": "Kunst an der Realschule in Bayern",
+      "url": "https://www.kunst.realschule.bayern.de/fileadmin/user_upload/kunst_rs/3_Bildnerische_Praxis/Techniken_und_Verfahren/GW_DruckgrafikHochdruck.pdf",
+      "zusatz": "abgerufen am 29.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "methoku",
+    "kurz": "Metropolitan Museum: Die große Welle",
+    "titel": "Under the Wave off Kanagawa (Kanagawa oki nami ura), Katsushika Hokusai",
+    "autoren": "",
+    "verlag": "The Metropolitan Museum of Art",
+    "jahr": "",
+    "isbn": "",
+    "fach": "kunst",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.metmuseum.org/art/collection/search/45434",
+    "apa": {
+      "org": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/45434",
+      "zusatz": "abgerufen am 29.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

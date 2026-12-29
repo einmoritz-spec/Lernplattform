@@ -34,6 +34,8 @@ html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba
 .st-wk small{font-size:12px;font-weight:600;color:var(--grau)}
 .st-weiter:not([hidden])+.st-apps{margin-top:36px}
 .st-apps{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 26px;margin-top:46px}
+/* ab neun Kacheln (Musik, Kunst …) enger, damit am Laptop alles in einer Zeile bleibt */
+@media (min-width:1180px){.st-apps:has(>:nth-child(10)){gap:22px 10px}.st-apps:has(>:nth-child(10)) .st-app{width:112px}.st-apps:has(>:nth-child(10)) .st-app img{width:104px;height:104px;border-radius:25px}}
 .st-app{display:flex;flex-direction:column;align-items:center;gap:11px;width:124px;text-decoration:none;color:var(--tinte)}
 .st-app img{width:116px;height:116px;border-radius:28px;display:block;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 8px 22px rgba(30,38,51,.08);transition:transform .16s,box-shadow .16s}
 .st-app:hover img{transform:translateY(-5px);box-shadow:0 0 0 1px rgba(30,38,51,.06),0 16px 30px rgba(30,38,51,.13)}
@@ -575,3 +577,15 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-apps .st-trenn{display:none}
 }
 @media (min-width:561px) and (max-width:789px){.st-apps{max-width:470px;margin-left:auto;margin-right:auto}}
+
+/* Antippen: keine blaue Fläche des Browsers (sie umfasst auch den Schnee und ragt in die Landschaft), stattdessen gibt das Angetippte sanft nach */
+.st-seite :is(a,button),.st-schub :is(a,button,label){-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.st-app img,.st-dock img{-webkit-user-drag:none}
+@media (hover:none){
+  .st-app:hover img{transform:none;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
+  .st-app:hover .sz-kappe{transform:none!important}
+  .st-app img,.st-wk a,.st-akt :is(a,button),.stw :is(a,button){transition:transform .14s,opacity .14s}
+  .st-app:active img{transform:scale(.95)}
+  .st-app:active .sz-kappe{transform:translateY(2px) scaleX(.95)!important}
+  :is(.st-wk a,.st-akt a,.st-akt button):active{opacity:.6}
+}

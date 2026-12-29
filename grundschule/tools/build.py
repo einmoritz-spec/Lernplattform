@@ -7,7 +7,7 @@ import functools, html, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"]
+FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "musik", "kunst", "englisch"]
 ABSCHNITTE = {
     "sachinfo": "Sachinfo",
     "steckbriefe": "Steckbriefe",
@@ -40,6 +40,9 @@ AKTUELL = {}          # Thema, das gerade gebaut wird
 REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", "Salate", "Gemüse und Obst", "Warme Gerichte", "Backen", "Süße Speisen"]
 REZEPT_UEBERSICHT = '<div class="rezept-alle"></div>'
 REIHE = {
+    "englisch": "kennenlernen familie-freunde gefuehle koerper kleidung zuhause hobbys-medien zahlen-farben schule uhr-tagesablauf essen-trinken einkaufen stadt-wege wetter-jahreszeiten haustiere-bauernhof wilde-tiere natur-umwelt geburtstag-kalender halloween weihnachten feste-im-jahr englischsprachige-welt storytelling reime-lieder classroom-english hoeren-sprechen lesen-schreiben sprache-entdecken",
+    "kunst": "farben-entdecken farben-mischen farben-wirkung farben-herstellen malen-techniken punkt-linie-muster zeichnen-hinsehen bildaufbau spuren-stempeln drucken schrift-gestalten collage-montage plastisches-gestalten land-art bauen-architektur raeume-verwandeln spielfiguren schattentheater masken-verkleiden lebende-bilder bilder-betrachten portraet tiere-in-der-kunst landschaft-jahreszeiten abstrakte-kunst kunst-aus-thueringen ausstellung-museum fotografie trickfilm",
+    "musik": "stimme lieder-lernen lieder-jahr lieder-welt kanon sprechverse-rap koerperklaenge grundschlag-takt bausteine orff begleiten klanggeschichten instrumente-bauen genau-hoeren orchester musik-erzaehlt band-welt formen musik-bewegung taenze tanz-erfinden musik-malen notenwerte noten-lesen tonleiter-dur-moll vortragszeichen bach komponisten musikland-thueringen konzert-theater musik-medien",
     "werken": "werkraum-sicherheit planen-orientierungshilfen messen-anreissen praesentieren-bewerten papier-sorten falten-falzen schneiden-kleben kleisterpapier-schoepfen buchbinden fasern-faeden knoten-flechten filzen naehen-sticken weben holz-baum-brett saegen-feilen-schleifen bohren-nageln-leimen oberflaechen konstruktionen fahrzeugbau foerdertechnik ton stromkreis-modell energie-kraftwerk motor-getriebe roboterspiel-algorithmen grafisch-programmieren",
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",

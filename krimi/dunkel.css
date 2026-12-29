@@ -16,8 +16,8 @@ html.gs-dunkel{color-scheme:dark;background:#171022;--papier:#2b2239;--linie:#46
 .gs-dunkel .knoepfe .haupt,.gs-dunkel .weiter,.gs-dunkel .los,.gs-dunkel .tu .haupt{border-color:#0d0814}
 .gs-dunkel .stufen [aria-pressed=true],.gs-dunkel .knoepfe [aria-pressed=true]{border-color:#0d0814}
 .gs-dunkel .tipp{background:#43361c}.gs-dunkel .tipp.probe{background:repeating-linear-gradient(135deg,#2a3049 0 14px,#30385a 14px 28px)}
-.gs-dunkel mark{background:#6d5514}.gs-dunkel .wende{background:#43361c}.gs-dunkel .foto{background:#46395a}
-.gs-dunkel .bilder figure{background:#2b2239}
+.gs-dunkel mark{background:#6d5514}.gs-dunkel .wende{background:#43361c}
+
 .gs-dunkel .nass{filter:brightness(1.1)}
 .gs-dunkel .stempel{color:#c5b7cf}.gs-dunkel .stempel svg{stroke:#7d6d92}
 .gs-dunkel .stempel.da svg{stroke:#ff8f97}.gs-dunkel .stempel.da:nth-child(even) svg{stroke:#8db8f0}.gs-dunkel .stempel.da g{fill:#ff8f97}.gs-dunkel .stempel.da:nth-child(even) g{fill:#8db8f0}.gs-dunkel .stempel.da .luecke{fill:var(--papier)}.gs-dunkel .stempel.da [fill=none]{fill:none}
