@@ -87,7 +87,7 @@ export default {
       ],
       schwer: [
         summation(2),
-        { art: 'offen', frage: 'Das Gift der Schwarzen Witwe lässt alle Vesikel auf einmal platzen. Beschreibe und begründe den Verlauf der Vergiftung am Muskel.', muster: 'Zuerst wird sehr viel Acetylcholin frei, die Muskeln verkrampfen. Danach sind die Vesikel geleert und werden nicht schnell genug aufgefüllt. Neue Aktionspotenziale setzen keinen Transmitter mehr frei, es folgt eine schlaffe Lähmung.' },
+        { art: 'offen', frage: 'Das Gift der Schwarzen Witwe lässt massenhaft Vesikel mit der Membran verschmelzen. Beschreibe und begründe, was an einem einzelnen Nerv-Muskel-Präparat nacheinander geschieht.', muster: 'Zuerst wird sehr viel Acetylcholin frei, die Muskeln verkrampfen. Danach sind die Vesikel geleert und werden nicht schnell genug aufgefüllt. Neue Aktionspotenziale setzen keinen Transmitter mehr frei, es folgt eine schlaffe Lähmung.' },
         { art: 'offen', frage: 'Atropin blockiert bestimmte Acetylcholinrezeptoren. Warum wird es bei Vergiftungen mit Alkylphosphaten gegeben, und worin liegt die Gefahr?', muster: 'Das Gift hemmt den Abbau, deshalb ist zu viel Acetylcholin im Spalt. Atropin konkurriert um die Rezeptoren und mindert die Übererregung an Herz und Drüsen. Zu viel Atropin blockiert selbst die Übertragung, mit Herzrasen und Verwirrung. Es wirkt außerdem nicht an der Skelettmuskulatur.' },
         A.berichtige,
       ] },

@@ -28,7 +28,7 @@ export default {
       bild('heuschrecke', 'Wanderheuschrecke'),
       'Der Körper eines **Insekts** besteht aus Kopf, Brust und Hinterleib. An der Brust sitzen **drei Beinpaare** und meist zwei Flügelpaare. Ein **Außenskelett** aus **Chitin** stützt und schützt. Es wächst nicht mit, deshalb müssen sich Insekten häuten.',
       { art: 'tabelle', kopf: ['Merkmal', 'Insekt', 'Wirbeltier'], zeilen: [['Skelett', 'außen, aus Chitin', 'innen, aus Knochen oder Knorpel'], ['Atmung', 'Tracheen', 'Kiemen, Lunge oder Haut'], ['Blutkreislauf', 'offen, Blut umspült die Organe', 'geschlossen, Blut in Gefäßen'], ['Nervensystem', 'Strickleiternervensystem am Bauch', 'Rückenmark am Rücken']] },
-      '**Tracheen** sind feine Röhren. Sie leiten Luft durch Öffnungen im Hinterleib direkt zu allen Organen. Das Blut transportiert deshalb kaum Sauerstoff.',
+      '**Tracheen** sind feine Röhren. Durch Öffnungen an Brust und Hinterleib gelangt Luft hinein und direkt zu allen Organen. Das Blut transportiert deshalb kaum Sauerstoff.',
       { art: 'merke', text: 'Insekten haben Kopf, Brust und Hinterleib, sechs Beine, ein Außenskelett und Tracheen.' },
     ] },
     { titel: 'Angepasst', teile: [

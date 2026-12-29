@@ -1,7 +1,7 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
 import { bakterien } from '../generatoren.js';
 const B = begriffe([
-  ['Plasmid', 'kleiner, ringförmiger DNA-Abschnitt in Bakterien'],
+  ['Plasmid', 'kleines, meist ringförmiges DNA-Molekül neben dem Bakterienchromosom'],
   ['Konjugation', 'Übertragung von DNA über eine Plasmabrücke'],
   ['Transduktion', 'Übertragung von DNA durch Phagen'],
   ['Kapsid', 'Proteinhülle eines Virus'],
@@ -23,7 +23,7 @@ const A = aussagen([
   ['Bei der Konjugation verschmelzen zwei Bakterien zu einem.', 'Eine Zelle überträgt nur DNA, meist ein Plasmid, beide bleiben erhalten.'],
 ]);
 export default {
-  einstieg: 'Auf der Erde gibt es mehr Phagen als alle anderen Lebewesen zusammen. Dabei leben sie streng genommen gar nicht.',
+  einstieg: 'Auf der Erde gibt es mehr Phagen als alle Lebewesen zusammen. Dabei leben sie streng genommen gar nicht.',
   abschnitte: [
     { titel: 'Bakterien', teile: [
       bild('bakterium', 'Bau eines Bakteriums'),

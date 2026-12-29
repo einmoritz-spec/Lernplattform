@@ -17,7 +17,7 @@ const A = aussagen([
   'cAMP ist ein second messenger.',
   'Adrenalin wirkt schneller als Cortisol.',
 ], [
-  ['Jedes Hormon dringt in die Zelle ein.', 'Wasserlösliche Hormone binden außen an einen Rezeptor. Ein second messenger gibt das Signal innen weiter.'],
+  ['Jedes Hormon dringt in die Zelle ein.', 'Wasserlösliche Hormone binden außen an einen Rezeptor. Eine Signalkette gibt das Signal innen weiter.'],
   ['Ein Hormon hat überall dieselbe Wirkung.', 'Die Zelle bestimmt die Antwort. Adrenalin verengt Gefäße der Haut und weitet die in arbeitenden Muskeln.'],
   ['Steroidhormone wirken innerhalb von Sekunden über cAMP.', 'Sie verändern vor allem die Transkription, das dauert Minuten bis Stunden.'],
   ['Bei Stress gibt zuerst die Nebennierenrinde Cortisol ab.', 'Zuerst wirkt Adrenalin aus dem Nebennierenmark, Cortisol folgt.'],
@@ -27,22 +27,22 @@ export default {
   abschnitte: [
     { titel: 'Zwei Wirkungswege', teile: [
       { art: 'bild', ...S.hormonwege, unterschrift: 'Peptidhormone wirken von außen, Steroidhormone im Inneren der Zelle.' },
-      { art: 'tabelle', kopf: ['Merkmal', 'Peptidhormone und Adrenalin', 'Steroidhormone'], zeilen: [['Beispiele', 'Insulin, Glucagon, FSH, Adrenalin', 'Cortisol, Östrogen, Testosteron'], ['Löslichkeit', 'wasserlöslich', 'fettlöslich'], ['Rezeptor', 'in der Zellmembran', 'im Zellplasma oder Zellkern'], ['Weg', '**second messenger** (oft cAMP), Enzymkaskade', 'Hormon-Rezeptor-Komplex wirkt als Transkriptionsfaktor'], ['Wirkung', 'schnell, kurz', 'langsam, länger']] },
-      'Adrenalin ist kein Peptid, sondern ein Abkömmling der Aminosäure Tyrosin. Es wirkt aber ebenfalls über Membranrezeptoren.',
+      { art: 'tabelle', kopf: ['Merkmal', 'Peptidhormone und Adrenalin', 'Steroidhormone'], zeilen: [['Beispiele', 'Insulin, Glucagon, FSH, Adrenalin', 'Cortisol, Östrogen, Testosteron'], ['Löslichkeit', 'wasserlöslich', 'fettlöslich'], ['Rezeptor', 'in der Zellmembran', 'im Zellplasma oder Zellkern'], ['Weg', 'Signalkette, oft mit **second messenger** wie cAMP', 'Hormon-Rezeptor-Komplex wirkt als Transkriptionsfaktor'], ['Wirkung', 'schnell, kurz', 'langsam, länger']] },
+      'Adrenalin ist kein Peptid, sondern ein Abkömmling der Aminosäure Tyrosin. Es wirkt aber ebenfalls über Membranrezeptoren. Insulin nutzt statt cAMP eine andere Signalkette.',
       '**Signalverstärkung:** Ein Hormonmolekül aktiviert viele cAMP-Moleküle, jedes aktiviert Enzyme, die viele Substrate umsetzen. Am Ende setzt eine Leberzelle Millionen Moleküle Glucose frei.',
-      { art: 'merke', text: 'Wasserlösliche Hormone brauchen einen second messenger, fettlösliche beeinflussen direkt die Genaktivität.' },
+      { art: 'merke', text: 'Wasserlösliche Hormone wirken über Rezeptoren der Membran und eine Signalkette, fettlösliche beeinflussen direkt die Genaktivität.' },
     ] },
     { titel: 'Nerven und Hormone arbeiten zusammen', teile: [
       { art: 'liste', nummern: true, punkte: ['Sinnesorgane melden eine Gefahr, das Gehirn bewertet sie.', '**Schnelle Achse:** Hypothalamus, Sympathikus, Nebennierenmark, **Adrenalin**.', '**Langsame Achse:** Hypothalamus gibt **CRH** ab, die Hypophyse **ACTH**, die Nebennierenrinde **Cortisol**.', 'Cortisol hemmt Hypothalamus und Hypophyse (**negative Rückkopplung**).'] },
       { art: 'tabelle', kopf: ['Eustress', 'Disstress'], zeilen: [['kurz, wird als Herausforderung bewertet', 'lang oder als Bedrohung bewertet'], ['steigert Leistung', 'schwächt Immunsystem, fördert Bluthochdruck, stört Schlaf']] },
     ] },
     { titel: 'Häufige Irrtümer', teile: [
-      { art: 'irrtum', falsch: 'Jedes Hormon dringt in die Zelle ein.', richtig: 'Wasserlösliche Hormone binden außen an einen Rezeptor. Ein second messenger gibt das Signal innen weiter.' },
+      { art: 'irrtum', falsch: 'Jedes Hormon dringt in die Zelle ein.', richtig: 'Wasserlösliche Hormone binden außen an einen Rezeptor. Eine Signalkette gibt das Signal innen weiter.' },
       { art: 'irrtum', falsch: 'Ein Hormon hat überall dieselbe Wirkung.', richtig: 'Die Zelle bestimmt die Antwort. Adrenalin verengt Gefäße der Haut und weitet die in arbeitenden Muskeln.' },
     ] },
   ],
   merken: [
-    { titel: 'Das Wichtigste', teile: [{ art: 'liste', punkte: ['Wasserlösliche Hormone brauchen einen second messenger, fettlösliche beeinflussen direkt die Genaktivität.'] }] },
+    { titel: 'Das Wichtigste', teile: [{ art: 'liste', punkte: ['Wasserlösliche Hormone wirken über Rezeptoren der Membran und eine Signalkette, fettlösliche beeinflussen direkt die Genaktivität.'] }] },
     { titel: 'Wichtige Begriffe', teile: [B.tabelle] },
   ],
   uebungen: [

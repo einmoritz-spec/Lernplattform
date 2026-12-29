@@ -82,7 +82,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Manche Nachtfalter hören Fledermäuse, einige senden sogar Klicklaute. Entwirf eine Erklärung als Coevolution.', muster: 'Fledermäuse orten Falter mit Ultraschall und sind ein Selektionsfaktor. Falter mit zufällig empfindlichem Gehör wichen besser aus und hatten mehr Nachkommen. Das erhöhte den Druck auf die Fledermäuse, etwa leiser oder in anderer Frequenz zu rufen. Klicks der Falter stören die Ortung oder warnen vor schlechtem Geschmack. Jede Veränderung der einen Seite verändert die Selektion auf der anderen.' },
-        { art: 'offen', frage: 'Der Kanadische Luchs ist kaum größer als andere Luchse, obwohl es kalt ist. Widerlegt das die Bergmannsche Regel?', muster: 'Eine Regel beschreibt eine häufige Tendenz, kein Naturgesetz. Auch Beutegröße, Fellisolierung, Konkurrenz und Verwandtschaft bestimmen die Körpergröße. Ein Luchs, der vor allem Schneeschuhhasen jagt und auf Schnee läuft, profitiert von geringem Gewicht. Ein einzelnes Gegenbeispiel widerlegt die Regel nicht, zeigt aber ihre Grenze.' },
+        { art: 'offen', frage: 'Der Kanadische Luchs ist viel kleiner als der Eurasische Luchs, obwohl er in ähnlich kaltem Klima lebt. Widerlegt das die Bergmannsche Regel?', muster: 'Eine Regel beschreibt eine häufige Tendenz, kein Naturgesetz. Auch Beutegröße, Fellisolierung, Konkurrenz und Verwandtschaft bestimmen die Körpergröße. Ein Luchs, der vor allem Schneeschuhhasen jagt und auf Schnee läuft, profitiert von geringem Gewicht. Ein einzelnes Gegenbeispiel widerlegt die Regel nicht, zeigt aber ihre Grenze.' },
         A.berichtige,
       ] },
   ],

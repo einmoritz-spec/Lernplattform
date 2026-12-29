@@ -71,7 +71,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Bärlauch riecht nach Knoblauch, das giftige Maiglöckchen sieht im Blatt sehr ähnlich aus. Warum reicht ein Foto in der App nicht, und wie kannst du sie unterscheiden?', muster: 'Eine Verwechslung kann tödlich sein, und die App nennt nur eine Wahrscheinlichkeit. Beim Bärlauch hat jedes Blatt einen eigenen Stiel aus dem Boden, die Unterseite ist matt. Beim Maiglöckchen sitzen meist zwei Blätter an einem gemeinsamen Stängel, die Unterseite glänzt. Der Geruch täuscht, weil er an den Fingern haften bleibt. Im Zweifel stehen lassen.' },
-        { art: 'offen', frage: 'Schreibe einen Schlüssel mit höchstens drei Fragen für Eiche, Kastanie, Fichte und Birke.', muster: 'Zum Beispiel: 1. Nadeln? ja: Fichte, nein: weiter zu 2. 2. Blatt aus mehreren Teilblättern zusammengesetzt? ja: Kastanie, nein: weiter zu 3. 3. Blattrand rund gebuchtet? ja: Eiche, nein (doppelt gesägt, dreieckig bis rautenförmig): Birke. Jede Frage hat genau zwei Antworten.' },
+        { art: 'offen', frage: 'Schreibe einen Schlüssel mit höchstens drei Fragen für Eiche, Rosskastanie, Fichte und Birke.', muster: 'Zum Beispiel: 1. Nadeln? ja: Fichte, nein: weiter zu 2. 2. Blatt aus mehreren Teilblättern zusammengesetzt? ja: Rosskastanie, nein: weiter zu 3. 3. Blattrand rund gebuchtet? ja: Eiche, nein (doppelt gesägt, dreieckig bis rautenförmig): Birke. Jede Frage hat genau zwei Antworten.' },
         A.berichtige,
       ] },
   ],

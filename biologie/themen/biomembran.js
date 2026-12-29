@@ -85,7 +85,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Ein Stoffwechselgift stoppt die ATP-Bildung in Darmzellen. Erkläre, warum auch die Glucoseaufnahme zusammenbricht, obwohl der Symporter selbst kein ATP spaltet.', muster: 'Der Symporter nutzt das Gefälle von Na⁺. Dieses Gefälle hält die Natrium-Kalium-Pumpe unter ATP-Verbrauch aufrecht. Ohne ATP gleicht es sich aus, und die treibende Kraft fehlt. Das ist sekundär aktiver Transport.' },
-        { art: 'offen', frage: 'Plane ein Experiment, mit dem du entscheidest, ob ein Farbstoff aktiv oder passiv in Hefezellen gelangt.', muster: 'Hypothese: Der Farbstoff wird aktiv aufgenommen. Zwei gleiche Ansätze mit Hefe und Farbstoff, einer mit einem Hemmstoff der ATP-Bildung oder mit abgekochter Hefe. Konstant: Temperatur, Zeit, Konzentrationen. Gemessen wird die Farbe in den Zellen. Nimmt nur der ungehemmte Ansatz gegen das Gefälle auf, spricht das für aktiven Transport.', punkte: ['Hypothese', 'Kontrollansatz', 'konstante Größen', 'erwartetes Ergebnis'] },
+        { art: 'offen', frage: 'Plane ein Experiment, mit dem du entscheidest, ob ein Farbstoff aktiv oder passiv in Hefezellen gelangt.', muster: 'Hypothese: Der Farbstoff wird aktiv aufgenommen. Zwei gleiche Ansätze mit Hefe und Farbstoff, einer mit einem Hemmstoff der ATP-Bildung. Konstant: Temperatur, Zeit, Konzentrationen. Gemessen wird die Farbe in den Zellen. Nimmt nur der ungehemmte Ansatz gegen das Gefälle auf, spricht das für aktiven Transport.', punkte: ['Hypothese', 'Kontrollansatz', 'konstante Größen', 'erwartetes Ergebnis'] },
         A.berichtige,
       ] },
   ],

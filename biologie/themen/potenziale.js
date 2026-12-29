@@ -71,7 +71,7 @@ export default {
       mittel: [
         { frage: 'Man erhöht die Kaliumkonzentration außen stark. Was geschieht mit dem Ruhepotenzial?', richtig: 'Es wird weniger negativ.', falsch: ['Es wird negativer.', 'Es bleibt genau gleich.', 'Es wird sofort +30 mV.'] },
         { frage: 'Das Gift des Kugelfisches (Tetrodotoxin) blockiert spannungsgesteuerte Na⁺-Kanäle. Welche Folge?', richtig: 'Es entstehen keine Aktionspotenziale, Muskeln werden gelähmt.', falsch: ['Aktionspotenziale dauern länger.', 'Das Ruhepotenzial verschwindet sofort.', 'Die Pumpe arbeitet rückwärts.'] },
-        { art: 'zahl', frage: 'Die Refraktärzeit einer Nervenzelle beträgt 2 ms. Wie viele Aktionspotenziale sind höchstens in einer Sekunde möglich?', wert: 500, einheit: 'Aktionspotenziale', tol: 0.002, weg: ['1 s = 1000 ms', '1000 : 2 = 500'] },
+        { art: 'zahl', frage: 'Die absolute Refraktärzeit einer Nervenzelle beträgt 2 ms. Wie viele Aktionspotenziale sind höchstens in einer Sekunde möglich?', wert: 500, einheit: 'Aktionspotenziale', tol: 0.002, weg: ['1 s = 1000 ms', '1000 : 2 = 500'] },
         A.mehrere,
       ],
       schwer: [

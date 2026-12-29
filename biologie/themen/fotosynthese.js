@@ -35,7 +35,7 @@ export default {
       'Mehr Licht steigert die Fotosynthese, bis ein anderer Faktor knapp wird. Auch Kohlenstoffdioxid und Temperatur begrenzen sie. Über etwa 40 °C arbeiten die Enzyme schlechter.',
     ] },
     { titel: 'Pflanzen atmen auch', teile: [
-      'Alle Pflanzenzellen betreiben Tag und Nacht **Zellatmung**. Dieser Abbau heißt **Dissimilation**. Bei Licht überwiegt die Fotosynthese, dann gibt die Pflanze Sauerstoff ab. Nachts nimmt sie nur Sauerstoff auf.',
+      'Alle Pflanzenzellen betreiben Tag und Nacht **Zellatmung**. Dieser Abbau heißt **Dissimilation**. Bei Licht überwiegt die Fotosynthese, dann gibt die Pflanze Sauerstoff ab. Nachts läuft nur die Zellatmung, dann nimmt sie Sauerstoff auf und gibt Kohlenstoffdioxid ab.',
       { art: 'tabelle', kopf: ['Merkmal', 'Fotosynthese', 'Zellatmung'], zeilen: [['Ort', 'Chloroplasten', 'vor allem Mitochondrien'], ['Zeit', 'nur bei Licht', 'Tag und Nacht'], ['Energie', 'wird gespeichert', 'wird bereitgestellt'], ['Stoffe', 'Glucose entsteht', 'Glucose wird abgebaut']] },
     ] },
     { titel: 'Wie man es herausfand', teile: [
@@ -50,7 +50,7 @@ export default {
     ] },
   ],
   versuche: [
-    { titel: 'Stärke nur im belichteten Blatt', frage: 'Braucht ein Blatt Licht, um Stärke zu bilden?', material: ['Geranie (Pelargonie)', 'Aluminiumfolie', 'Büroklammern', 'heißes Wasser', 'Brennspiritus', 'Wasserbad', 'Lugolsche Lösung', 'Petrischale', 'Pinzette'], schritte: ['Stelle die Pflanze 24 Stunden ins Dunkle.', 'Bedecke einen Teil eines Blattes mit einem Streifen Alufolie und beleuchte die Pflanze einen Tag.', 'Pflücke das Blatt, entferne die Folie und tauche es kurz in kochendes Wasser.', 'Die Lehrkraft löst das Chlorophyll in heißem Spiritus im Wasserbad heraus.', 'Lege das Blatt in Lugolsche Lösung.'], beobachtung: 'Die belichteten Stellen werden blauschwarz, der abgedeckte Streifen bleibt hell gelblich.', auswertung: ['Nur im Licht wurde Glucose gebildet und als Stärke gespeichert. Die Dunkelheit zuvor sorgte dafür, dass alte Stärke verbraucht war.'], sicherheit: 'Brennspiritus ist leicht entzündlich. Keine offene Flamme, dieser Schritt nur durch die Lehrkraft unter dem Abzug.' },
+    { titel: 'Stärke nur im belichteten Blatt', frage: 'Braucht ein Blatt Licht, um Stärke zu bilden?', material: ['Geranie (Pelargonie)', 'Aluminiumfolie', 'Büroklammern', 'heißes Wasser', 'Brennspiritus', 'Wasserbad', 'Lugolsche Lösung', 'Petrischale', 'Pinzette'], schritte: ['Stelle die Pflanze 24 Stunden ins Dunkle.', 'Bedecke einen Teil eines Blattes mit einem Streifen Alufolie und beleuchte die Pflanze einen Tag.', 'Pflücke das Blatt, entferne die Folie und tauche es kurz in kochendes Wasser.', 'Die Lehrkraft löst das Chlorophyll in heißem Spiritus im Wasserbad heraus.', 'Lege das Blatt in Lugolsche Lösung.'], beobachtung: 'Die belichteten Stellen werden blauschwarz, der abgedeckte Streifen bleibt hell gelblich.', auswertung: ['Nur im Licht wurde Glucose gebildet und als Stärke gespeichert. Die Dunkelheit zuvor sorgte dafür, dass alte Stärke verbraucht war.'], sicherheit: 'Schutzbrille tragen. Brennspiritus ist leicht entzündlich. Keine offene Flamme, dieser Schritt nur durch die Lehrkraft unter dem Abzug.' },
   ],
   merken: [
     { titel: 'Das Wichtigste', teile: [{ art: 'liste', punkte: ['Fotosynthese: Kohlenstoffdioxid + Wasser → Glucose + Sauerstoff, mit Licht und Chlorophyll.'] }] },

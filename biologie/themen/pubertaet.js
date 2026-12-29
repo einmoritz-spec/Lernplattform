@@ -88,7 +88,7 @@ export default {
         A.eine,
       ],
       mittel: [
-        { art: 'reihenfolge', frage: 'Ordne den Ablauf eines Zyklus ohne Befruchtung.', folge: ['Menstruation', 'Eizelle reift, Schleimhaut baut sich auf', 'Eisprung', 'Eizelle wandert durch den Eileiter', 'Schleimhaut löst sich ab'] },
+        { art: 'reihenfolge', frage: 'Ordne den Ablauf eines Zyklus ohne Befruchtung.', folge: ['Menstruation', 'Eizelle reift, Schleimhaut baut sich auf', 'Eisprung', 'Eizelle wandert durch den Eileiter', 'unbefruchtete Eizelle stirbt ab'] },
         { art: 'zahl', frage: 'Lena trägt den ersten Tag ihrer Blutung ein: 3. März und 31. März. Wie lang war dieser Zyklus?', wert: 28, einheit: 'Tage', tol: 0.001, weg: ['Vom 3. bis zum 30. März sind es 28 Tage. Der 31. März ist schon Tag 1 des nächsten Zyklus.'] },
         { frage: 'Welche Aussagen zur Hygiene stimmen?', richtig: ['Warmes Wasser reicht für die äußeren Geschlechtsorgane.', 'Tampons müssen regelmäßig gewechselt werden.'], falsch: ['Die Scheide soll innen mit Seife gewaschen werden.', 'Pickel kommen immer von mangelnder Hygiene.'] },
         { frage: 'Jemand im Chat, den du nicht kennst, möchte ein Foto von dir im Badeanzug. Was ist richtig?', richtig: 'nichts schicken, blockieren und einer Person erzählen, der du vertraust', falsch: ['nur ein Foto schicken', 'selbst zuerst eins verlangen', 'es niemandem erzählen, weil es peinlich ist'] },

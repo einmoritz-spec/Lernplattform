@@ -30,7 +30,7 @@ export default {
       bild('nebenniere', 'Die Nebenniere sitzt auf der Niere.'),
       'Adrenalin lässt Herz und Atmung schneller werden und weitet Bronchien und Muskelgefäße. Verdauung und Fortpflanzung werden gebremst. Danach sorgt der **Parasympathikus** für Erholung.',
       { art: 'tabelle', kopf: ['Sympathikus', 'Parasympathikus'], zeilen: [['Herz schlägt schneller', 'Herz schlägt langsamer'], ['Pupillen weit', 'Pupillen eng'], ['Verdauung gehemmt', 'Verdauung angeregt']] },
-      'Kurzer Stress (**Eustress**) macht leistungsfähig. Dauerstress (**Disstress**) schwächt die Abwehr, stört Schlaf und Lernen und erhöht den Blutdruck. Bewegung, Schlaf, Pausen und Gespräche helfen.',
+      'Stress, den du als Herausforderung erlebst (**Eustress**), macht leistungsfähig. Belastender Stress (**Disstress**) schwächt auf Dauer die Abwehr, stört Schlaf und Lernen und erhöht den Blutdruck. Bewegung, Schlaf, Pausen und Gespräche helfen.',
       { art: 'merke', text: 'Adrenalin wirkt in Sekunden, Cortisol hält die Energie länger bereit.' },
     ] },
     { titel: 'Sucht', teile: [
@@ -74,7 +74,7 @@ export default {
         A.eine,
       ],
       mittel: [
-        { art: 'reihenfolge', frage: 'Ordne die Stressreaktion.', folge: ['Hund springt dich an', 'Gehirn bewertet die Lage als gefährlich', 'Sympathikus wird aktiv', 'Nebennierenmark gibt Adrenalin ab', 'Herz schlägt schneller', 'Cortisol hält Energie bereit'] },
+        { art: 'reihenfolge', frage: 'Ordne die Stressreaktion.', folge: ['Hund springt dich an', 'Gehirn bewertet die Lage als gefährlich', 'Sympathikus wird aktiv', 'Nebennierenmark gibt Adrenalin ab', 'Cortisol hält Energie bereit'] },
         { frage: 'Welchen Nutzen hatte es früher, dass bei Stress die Verdauung gehemmt wird?', richtig: 'Mehr Blut und Energie standen den Muskeln zur Verfügung.', falsch: ['Man wurde schneller satt.', 'Der Magen konnte sich erholen.', 'Es entstand mehr Insulin.'] },
         { frage: 'Was hilft nachweislich gegen Dauerstress?', richtig: ['Bewegung', 'ausreichend Schlaf', 'Gespräche mit Freunden'], falsch: ['Alkohol am Abend', 'Pausen streichen'] },
         A.mehrere,

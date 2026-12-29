@@ -85,7 +85,7 @@ export default {
       ],
       schwer: [
         basen(3),
-        { art: 'offen', frage: 'Eine Zelle teilt sich einmal, nachdem ihre DNA mit markierten Nukleotiden verdoppelt wurde. Wie viele der vier DNA-Stränge eines Chromosoms sind markiert? Begründe.', muster: 'Zwei. Die Doppelhelix besteht vor der Replikation aus zwei alten Strängen. Jeder dient als Vorlage für einen neuen, markierten Strang. Nach der Replikation gibt es zwei Doppelstränge mit je einem alten und einem markierten Strang.' },
+        { art: 'offen', frage: 'Vor einer Zellteilung wird die DNA einmal mit markierten Nukleotiden verdoppelt. Wie viele der vier DNA-Stränge eines Chromosoms aus zwei Chromatiden sind dann markiert? Begründe.', muster: 'Zwei. Die Doppelhelix besteht vor der Replikation aus zwei alten Strängen. Jeder dient als Vorlage für einen neuen, markierten Strang. Nach der Replikation gibt es zwei Doppelstränge mit je einem alten und einem markierten Strang.' },
         { art: 'offen', frage: 'Mensch und Banane haben viele ähnliche Gene. Wie lässt sich das erklären?', muster: 'Alle Lebewesen stammen von gemeinsamen Vorfahren ab. Grundlegende Vorgänge wie Zellatmung oder DNA-Verdopplung laufen in allen Zellen mit Kern ähnlich ab. Die Gene dafür blieben erhalten, haben sich aber in Einzelheiten verändert.' },
         A.berichtige,
       ] },

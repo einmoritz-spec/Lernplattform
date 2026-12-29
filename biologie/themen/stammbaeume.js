@@ -21,7 +21,7 @@ const A = aussagen([
 ], [
   ['Der Mensch stammt vom Schimpansen ab.', 'Beide haben einen gemeinsamen Vorfahren, der vor etwa 6 bis 7 Millionen Jahren lebte.'],
   ['Lebewesen, die sich ähnlich sehen, sind eng verwandt.', 'Hai und Delfin sehen ähnlich aus, das beruht auf Konvergenz.'],
-  ['Die Wirbelsäule zeigt, dass Hund und Katze näher verwandt sind als Hund und Forelle.', 'Sie ist bei allen drei vorhanden, also ursprünglich. Aussagekräftig ist zum Beispiel das Milchgebiss mit Brechschere.'],
+  ['Die Wirbelsäule zeigt, dass Hund und Katze näher verwandt sind als Hund und Forelle.', 'Sie ist bei allen drei vorhanden, also ursprünglich. Aussagekräftig ist zum Beispiel das Raubtiergebiss mit Brechschere.'],
   ['Arten an der rechten Seite eines Stammbaums sind höher entwickelt.', 'Die Äste lassen sich drehen. Alle heutigen Arten haben gleich lange Evolution hinter sich.'],
 ]);
 export default {

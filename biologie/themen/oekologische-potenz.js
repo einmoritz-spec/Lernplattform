@@ -6,7 +6,7 @@ const B = begriffe([
   ['stenök', 'mit engem Toleranzbereich'],
   ['euryök', 'mit weitem Toleranzbereich'],
   ['ökologische Nische', 'Gesamtheit aller Beziehungen einer Art zu ihrer Umwelt'],
-  ['Konkurrenzausschlussprinzip', 'Arten mit gleicher Nische bestehen nicht dauerhaft nebeneinander'],
+  ['Konkurrenzausschluss', 'Arten mit gleicher Nische bestehen nicht dauerhaft nebeneinander'],
   ['poikilotherm', 'mit wechselnder Körpertemperatur'],
   ['homoiotherm', 'mit gleichbleibender Körpertemperatur'],
 ]);
@@ -49,7 +49,7 @@ export default {
     ] },
   ],
   versuche: [
-    { titel: 'Welche Temperatur bevorzugen Kellerasseln?', frage: 'Wo liegt das Präferendum von Kellerasseln bei Feuchtigkeit?', material: ['10 Kellerasseln', 'flache Schale mit Deckel', 'Filterpapier', 'Wasser', 'Pinsel', 'Stoppuhr'], schritte: ['Lege die Schale zur Hälfte mit feuchtem, zur Hälfte mit trockenem Filterpapier aus.', 'Setze die Asseln in die Mitte und decke ab.', 'Zähle nach 5, 10 und 15 Minuten die Tiere je Hälfte.', 'Drehe die Schale und wiederhole.'], beobachtung: 'Die meisten Asseln sitzen nach einigen Minuten auf der feuchten Seite.', auswertung: ['Kellerasseln atmen mit Kiemen an den Hinterbeinen, die feucht bleiben müssen. Das Drehen schließt aus, dass Licht oder Richtung entscheiden.'], sicherheit: 'Tiere mit dem Pinsel umsetzen und danach am Fundort freilassen.' },
+    { titel: 'Welche Temperatur bevorzugen Kellerasseln?', frage: 'Wo liegt das Präferendum von Kellerasseln bei Feuchtigkeit?', material: ['10 Kellerasseln', 'flache Schale mit Deckel', 'Filterpapier', 'Wasser', 'Pinsel', 'Stoppuhr'], schritte: ['Lege die Schale zur Hälfte mit feuchtem, zur Hälfte mit trockenem Filterpapier aus.', 'Setze die Asseln in die Mitte und decke ab.', 'Zähle nach 5, 10 und 15 Minuten die Tiere je Hälfte.', 'Drehe die Schale und wiederhole.'], beobachtung: 'Die meisten Asseln sitzen nach einigen Minuten auf der feuchten Seite.', auswertung: ['Kellerasseln atmen mit kiemenartigen Organen an den Hinterleibsbeinen, die feucht bleiben müssen. Das Drehen schließt aus, dass Licht oder Richtung entscheiden.'], sicherheit: 'Tiere mit dem Pinsel umsetzen und danach am Fundort freilassen.' },
   ],
   merken: [
     { titel: 'Das Wichtigste', teile: [{ art: 'liste', punkte: ['Unter Konkurrenz ist die verwirklichte Nische kleiner als die mögliche.'] }] },

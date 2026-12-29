@@ -78,7 +78,7 @@ export default {
         A.mehrere,
       ],
       schwer: [
-        { art: 'offen', frage: 'Bei Kindern in Regionen mit wenig Sonne kommt helle Haut häufiger vor, in Äquatornähe dunkle. Erkläre das mit Selektion.', muster: 'Starke UV-Strahlung schädigt Haut und baut Folsäure ab, die für die Entwicklung von Kindern wichtig ist. Dunkle Haut schützt davor. Bei wenig Sonne reicht helle Haut eher aus, um Vitamin D zu bilden. In jeder Region hatten Menschen mit passender Hautfarbe im Durchschnitt mehr gesunde Kinder.' },
+        { art: 'offen', frage: 'Bei Menschen aus Regionen mit wenig Sonne kommt helle Haut häufiger vor, in Äquatornähe dunkle. Erkläre das mit Selektion.', muster: 'Starke UV-Strahlung schädigt Haut und baut Folsäure ab, die für die Entwicklung von Kindern wichtig ist. Dunkle Haut schützt davor. Bei wenig Sonne reicht helle Haut eher aus, um Vitamin D zu bilden. In jeder Region hatten Menschen mit passender Hautfarbe im Durchschnitt mehr gesunde Kinder.' },
         { art: 'offen', frage: 'Vergleiche biologische und kulturelle Evolution an einem Beispiel.', muster: 'Biologisch: Die Fähigkeit, Milchzucker auch als Erwachsener zu verdauen, breitete sich über Jahrtausende durch Selektion aus und wird über Gene vererbt. Kulturell: Das Smartphone verbreitete sich in wenigen Jahren durch Lernen und Nachahmen, auch zwischen Nichtverwandten. Kulturelle Evolution ist schneller, kann aber auch verloren gehen.' },
         A.berichtige,
       ] },

@@ -53,7 +53,7 @@ export default {
     ] },
   ],
   versuche: [
-    { titel: 'Selektion auf der Wiese', frage: 'Wie verändert Auslese eine Population?', material: ['je 40 Zahnstocher in Grün', 'Rot und Gelb', 'Wiese (5 m x 5 m)', 'Stoppuhr', 'Tabelle'], schritte: ['Verteile je 20 Zahnstocher jeder Farbe auf der Wiese.', 'Vier „Vögel“ sammeln 30 Sekunden lang einzeln Zahnstocher.', 'Zählt, wie viele jeder Farbe übrig sind.', 'Jeder übrige Zahnstocher bekommt einen Nachkommen gleicher Farbe.', 'Spielt vier Generationen und zeichnet die Anteile.'], beobachtung: 'Grüne bleiben öfter liegen, ihr Anteil steigt von Generation zu Generation.', auswertung: ['Getarnte Tiere werden seltener gefressen und haben mehr Nachkommen. Auf rotem Untergrund würden sich rote durchsetzen. Das Modell enthält keine Mutation und keine Paarung.'], sicherheit: 'Am Ende alle Zahnstocher einsammeln.' },
+    { titel: 'Selektion auf der Wiese', frage: 'Wie verändert Auslese eine Population?', material: ['je 100 Zahnstocher in Grün', 'Rot und Gelb', 'Wiese (5 m x 5 m)', 'Stoppuhr', 'Tabelle'], schritte: ['Verteile je 20 Zahnstocher jeder Farbe auf der Wiese.', 'Vier „Vögel“ sammeln 30 Sekunden lang einzeln Zahnstocher.', 'Zählt, wie viele jeder Farbe übrig sind.', 'Jeder übrige Zahnstocher bekommt einen Nachkommen gleicher Farbe.', 'Spielt vier Generationen und zeichnet die Anteile.'], beobachtung: 'Grüne bleiben öfter liegen, ihr Anteil steigt von Generation zu Generation.', auswertung: ['Getarnte Tiere werden seltener gefressen und haben mehr Nachkommen. Auf rotem Untergrund würden sich rote durchsetzen. Das Modell enthält keine Mutation und keine Paarung.'], sicherheit: 'Am Ende alle Zahnstocher einsammeln.' },
   ],
   merken: [
     { titel: 'Das Wichtigste', teile: [{ art: 'liste', punkte: ['Evolution braucht erbliche Unterschiede und Auslese. Nicht das einzelne Tier ändert sich, sondern die Population.'] }] },
@@ -76,7 +76,7 @@ export default {
       ] },
     { id: 'anwenden', titel: 'Verstehen und anwenden', text: 'Aussagen prüfen, Beispiele deuten, begründen.',
       leicht: [
-        { art: 'reihenfolge', frage: 'Ordne Darwins Gedankengang.', folge: ['mehr Nachkommen, als überleben können', 'erbliche Unterschiede zwischen ihnen', 'Konkurrenz um begrenzte Mittel', 'besser Angepasste haben mehr Nachkommen', 'ihre Merkmale werden häufiger'] },
+        { art: 'reihenfolge', frage: 'Ordne Darwins Gedankengang.', folge: ['mehr Nachkommen, als überleben können', 'Konkurrenz um begrenzte Mittel', 'besser Angepasste haben mehr Nachkommen', 'ihre Merkmale werden häufiger'] },
         { art: 'sortieren', frage: 'Darwin oder Lamarck?', gruppen: { Darwin: ['Auslese aus vorhandenen Varianten', 'mehr Nachkommen durch bessere Tarnung'], Lamarck: ['Gebrauch verlängert den Hals', 'Erworbenes wird vererbt'] } },
         { frage: 'Was bedeutet biologische Fitness?', richtig: 'Fortpflanzungserfolg', falsch: ['Muskelkraft', 'Gesundheit', 'Schnelligkeit'] },
         A.eine,

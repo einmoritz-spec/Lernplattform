@@ -27,7 +27,7 @@ export default {
   abschnitte: [
     { titel: 'Ort und Pigmente', teile: [
       bild('chloroplast', 'Bau des Chloroplasten'),
-      { art: 'formel', tex: '\\ce{6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O}', text: 'Gesamtgleichung, Energiequelle ist Licht' },
+      { art: 'formel', tex: '\\begin{gathered}\\ce{6CO2 + 12H2O}\\\\ \\ce{-> C6H12O6 + 6O2 + 6H2O}\\end{gathered}', text: 'Gesamtgleichung, Energiequelle ist Licht' },
       { art: 'tabelle', kopf: ['Pigment', 'absorbiert vor allem'], zeilen: [['Chlorophyll a und b', 'Blau und Rot'], ['Carotinoide', 'Blau bis Blaugrün']] },
       'Das **Absorptionsspektrum** zeigt, welches Licht die Farbstoffe aufnehmen. Das **Wirkungsspektrum** zeigt, bei welchem Licht wie viel Fotosynthese läuft. Beide ähneln sich, das belegt die Rolle der Pigmente. Grünes Licht wird stärker zurückgeworfen.',
       '**Engelmann** (1882) belichtete eine Fadenalge mit einem Spektrum. Sauerstoffliebende Bakterien sammelten sich im blauen und roten Bereich.',

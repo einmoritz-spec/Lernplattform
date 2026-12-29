@@ -77,7 +77,7 @@ export default {
       ],
       mittel: [
         { frage: 'Eine betrunkene Person schwankt und greift daneben. Welcher Hirnteil ist besonders beeinträchtigt?', richtig: 'Kleinhirn', falsch: ['Hirnstamm', 'Zwischenhirn', 'Balken'] },
-        { art: 'reihenfolge', frage: 'Du findest eine bewusstlose Person. Ordne.', folge: ['auf eigene Sicherheit achten', 'Person ansprechen und berühren', 'Atmung prüfen', '112 rufen', 'bei normaler Atmung stabile Seitenlage', 'bis zum Eintreffen der Hilfe Atmung kontrollieren'] },
+        { art: 'reihenfolge', frage: 'Du findest eine bewusstlose Person. Ordne.', folge: ['auf eigene Sicherheit achten', 'Person ansprechen und berühren', 'Atmung prüfen', 'bei normaler Atmung stabile Seitenlage', 'bis zum Eintreffen der Hilfe Atmung kontrollieren'], erkl: 'Rufe so früh wie möglich die 112 oder lass jemanden anrufen. Atmet die Person nicht normal, beginne sofort mit der Herzdruckmassage.' },
         { art: 'sortieren', frage: 'Wohin gehört das Nervensystem?', gruppen: { Strickleiternervensystem: ['Biene', 'Regenwurm'], 'Zentralnervensystem am Rücken': ['Frosch', 'Mensch'], Nervennetz: ['Süßwasserpolyp'] } },
         A.mehrere,
       ],

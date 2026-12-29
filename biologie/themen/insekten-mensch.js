@@ -21,7 +21,7 @@ const A = aussagen([
   ['Neozoen schaden immer.', 'Viele fügen sich unauffällig ein, nur einige verdrängen andere Arten. Diese heißen invasiv.'],
 ]);
 export default {
-  einstieg: 'Ohne Insekten gäbe es kaum Obst, Schokolade oder Kaffee. Trotzdem gelten viele als lästig.',
+  einstieg: 'Ohne Insekten gäbe es viel weniger Obst und kaum Schokolade. Trotzdem gelten viele als lästig.',
   abschnitte: [
     { titel: 'Das Bienenvolk', teile: [
       bild('f-honigbiene'),

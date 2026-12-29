@@ -31,7 +31,7 @@ export default {
     ] },
     { titel: 'Bestäubung', teile: [
       '**Bestäubung** heißt: Pollen gelangt auf die Narbe einer Blüte derselben Art.',
-      { art: 'tabelle', kopf: ['Merkmal', 'Insektenbestäubung', 'Windbestäubung'], zeilen: [['Blüte', 'auffällig, duftend, mit Nektar', 'klein, unscheinbar, ohne Duft'], ['Pollen', 'klebrig, wenig', 'trocken, leicht, sehr viel'], ['Narbe', 'klein, klebrig', 'groß, oft federartig'], ['Beispiele', 'Kirsche, Raps, Salbei', 'Hasel, Gräser, Kiefer']] },
+      { art: 'tabelle', kopf: ['Merkmal', 'Insektenbestäubung', 'Windbestäubung'], zeilen: [['Blüte', 'auffällig, duftend, mit Nektar', 'klein, unscheinbar, ohne Duft'], ['Pollen', 'klebrig, wenig', 'trocken, leicht, sehr viel'], ['Narbe', 'klein, klebrig', 'groß, oft federartig'], ['Beispiele', 'Kirsche, Raps, Salbei', 'Hasel, Gräser, Erle']] },
       'Insekten bekommen Nektar und Pollen, die Pflanze wird bestäubt. Beide haben einen Vorteil. Ohne Bestäuber gäbe es viel weniger Äpfel, Kirschen und Erdbeeren.',
     ] },
     { titel: 'Befruchtung und Frucht', teile: [
@@ -82,7 +82,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'In einem Apfelgarten regnet es während der ganzen Blüte. Im Herbst gibt es kaum Äpfel. Erkläre.', muster: 'Bei Regen und Kälte fliegen Bienen und andere Insekten kaum. Die Blüten werden nicht bestäubt, also gelangt kein Pollen auf die Narben. Ohne Bestäubung gibt es keine Befruchtung, die Fruchtknoten reifen nicht zu Früchten, die Blüten fallen ab.' },
-        { art: 'offen', frage: 'Hasel und Birke blühen, bevor ihre Blätter austreiben. Welchen Vorteil hat das?', muster: 'Beide werden vom Wind bestäubt. Ohne Laub kann der Wind den Pollen ungehindert von Baum zu Baum tragen, er bleibt nicht an Blättern hängen.' },
+        { art: 'offen', frage: 'Hasel und Erle blühen, bevor ihre Blätter austreiben. Welchen Vorteil hat das?', muster: 'Beide werden vom Wind bestäubt. Ohne Laub kann der Wind den Pollen ungehindert von Baum zu Baum tragen, er bleibt nicht an Blättern hängen.' },
         A.berichtige,
       ] },
   ],

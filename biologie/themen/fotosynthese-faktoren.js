@@ -2,7 +2,7 @@ import { aussagen, begriffe } from '../helfer.js';
 const B = begriffe([
   ['Lichtsättigung', 'Lichtstärke, ab der die Fotosyntheserate nicht weiter steigt'],
   ['Lichtkompensationspunkt', 'Lichtstärke, bei der Aufnahme und Abgabe von Kohlenstoffdioxid gleich sind'],
-  ['apparente Fotosynthese', 'messbare Fotosynthese ohne Berücksichtigung der Atmung'],
+  ['apparente Fotosynthese', 'messbare Fotosynthese, also reelle Fotosynthese minus Atmung'],
   ['begrenzender Faktor', 'Größe, die im Minimum liegt und die Rate bestimmt'],
   ['Fotorespiration', 'Bindung von Sauerstoff durch Rubisco mit Energieverlust'],
   ['PEP-Carboxylase', 'Enzym der C₄-Pflanzen mit hoher Affinität zu Kohlenstoffdioxid'],

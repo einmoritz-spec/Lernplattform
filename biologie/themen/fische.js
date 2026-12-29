@@ -84,7 +84,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Im heißen Sommer schnappen Fische in flachen Teichen oft an der Oberfläche nach Luft. Erkläre.', muster: 'In warmem Wasser löst sich weniger Sauerstoff als in kaltem. Gleichzeitig brauchen die wechselwarmen Fische bei Wärme mehr Sauerstoff, weil ihr Stoffwechsel schneller läuft. An der Oberfläche ist das Wasser am sauerstoffreichsten.' },
-        { art: 'offen', frage: 'Vergleiche die Schwimmblase mit einem U-Boot.', muster: 'Beide regeln ihre Tiefe über den Auftrieb. Beim U-Boot wird Wasser in Tanks gelassen oder mit Luft herausgedrückt. Beim Fisch ändert sich die Gasmenge in der Schwimmblase. Mehr Gas bedeutet mehr Volumen und mehr Auftrieb. Unterschied: Das Gas des Fisches kommt meist aus dem Blut oder wird über den Darm abgegeben.' },
+        { art: 'offen', frage: 'Vergleiche die Schwimmblase mit einem U-Boot.', muster: 'Beide regeln ihre Tiefe über den Auftrieb. Beim U-Boot wird Wasser in Tanks gelassen oder mit Luft herausgedrückt. Beim Fisch ändert sich die Gasmenge in der Schwimmblase. Mehr Gas bedeutet mehr Volumen und mehr Auftrieb. Unterschied: Beim Fisch kommt das Gas meist aus dem Blut und gelangt dorthin zurück. Manche Fische wie der Karpfen können auch Luft schlucken und ablassen.' },
         A.berichtige,
       ] },
   ],

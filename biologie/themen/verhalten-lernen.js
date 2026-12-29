@@ -28,7 +28,7 @@ export default {
       'Ein **Schlüsselreiz** löst eine angeborene Verhaltensweise aus. Nach dem klassischen Konzept filtert ein **angeborener auslösender Mechanismus (AAM)** den Reiz aus vielen heraus. Dazu kommt die innere **Handlungsbereitschaft**, zum Beispiel Hunger oder Hormone. Heute versteht man den AAM als Verschaltung von Nervenzellen, die Erfahrung oft noch verändert.',
       '**Attrappenversuche** zeigen, welches Merkmal wirkt:',
       { art: 'tabelle', kopf: ['Methode', 'Vorgehen', 'Vorteil'], zeilen: [['**Simultanwahl**', 'mehrere Attrappen gleichzeitig', 'zeigt direkt die Vorliebe'], ['**Sukzessivmethode**', 'Attrappen nacheinander', 'misst die Stärke jeder Reaktion einzeln']] },
-      'Junge Silbermöwen picken nach dem roten Fleck am Schnabel der Eltern. Ein roter Stab mit weißen Ringen löst sogar mehr Picken aus als ein echter Schnabel (**übernormaler Auslöser**).',
+      'Junge Silbermöwen picken nach dem roten Fleck am Schnabel der Eltern. Ein roter Stab mit weißen Ringen löst sogar mehr Picken aus als eine naturgetreue Kopfattrappe (**übernormaler Auslöser**).',
     ] },
     { titel: 'Klassische Konditionierung', teile: [
       { art: 'tabelle', kopf: ['Phase', 'Reiz', 'Reaktion'], zeilen: [['vorher', 'Futter (unbedingt)', 'Speichelfluss'], ['vorher', 'Glocke (neutral)', 'keine'], ['Training', 'Glocke kurz vor Futter', 'Speichelfluss'], ['danach', 'Glocke (bedingt)', 'Speichelfluss']] },

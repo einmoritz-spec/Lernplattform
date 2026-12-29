@@ -80,7 +80,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Ein trockengelegtes Moor soll wieder vernässt werden, ein Landwirt ist dagegen. Wäge ab und nenne einen Ausgleich.', muster: 'Im trockenen Moor wird Torf unter Sauerstoff zersetzt, viel Kohlenstoffdioxid entweicht. Vernässung stoppt das, bietet seltenen Arten Raum und hält Wasser zurück. Dem Landwirt geht Acker- oder Weidefläche verloren. Möglich sind Entschädigung oder nasse Landwirtschaft, etwa mit Schilf oder Wasserbüffeln. Anfangs kann mehr Methan entstehen, langfristig überwiegt der Nutzen.', punkte: ['Klima', 'Artenschutz', 'wirtschaftliche Folgen', 'Ausgleich'] },
-        { art: 'offen', frage: 'Unter Mais steigt der Ertrag durch viel Gülle, im Nachbarsee sinkt der Sauerstoff. Stelle den Zusammenhang her und schlage zwei Maßnahmen vor.', muster: 'Nicht genutztes Nitrat und Phosphat werden ausgewaschen und gelangen in den See. Dort folgt Eutrophierung mit Sauerstoffmangel. Maßnahmen: Düngen nur nach Bedarf und zur passenden Zeit, bewachsene Uferstreifen, Zwischenfrüchte, begrenzte Tierzahl je Fläche.' },
+        { art: 'offen', frage: 'Auf einem Maisfeld steigt der Ertrag durch viel Gülle, im Nachbarsee sinkt der Sauerstoff. Stelle den Zusammenhang her und schlage zwei Maßnahmen vor.', muster: 'Nicht genutztes Nitrat und Phosphat werden ausgewaschen und gelangen in den See. Dort folgt Eutrophierung mit Sauerstoffmangel. Maßnahmen: Düngen nur nach Bedarf und zur passenden Zeit, bewachsene Uferstreifen, Zwischenfrüchte, begrenzte Tierzahl je Fläche.' },
         A.berichtige,
       ] },
   ],

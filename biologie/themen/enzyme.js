@@ -32,7 +32,7 @@ export default {
       '**Substratspezifisch:** Nur passende Substrate binden im **aktiven Zentrum**. **Wirkungsspezifisch:** Das Enzym katalysiert nur eine bestimmte Reaktion. Nach dem Modell der **induzierten Passform** schmiegt sich das Enzym dabei an das Substrat an.',
     ] },
     { titel: 'Proteinstruktur', teile: [
-      { art: 'tabelle', kopf: ['Ebene', 'Beschreibung', 'Zusammenhalt'], zeilen: [['Primärstruktur', 'Reihenfolge der Aminosäuren', 'Peptidbindungen'], ['Sekundärstruktur', 'Helix oder Faltblatt', 'Wasserstoffbrücken'], ['Tertiärstruktur', 'räumliche Form der ganzen Kette', 'Ionenbindungen, Disulfidbrücken, hydrophobe Wechselwirkungen'], ['Quartärstruktur', 'mehrere Ketten zusammen', 'wie Tertiärstruktur']] },
+      { art: 'tabelle', kopf: ['Ebene', 'Beschreibung', 'Zusammenhalt'], zeilen: [['Primärstruktur', 'Reihenfolge der Aminosäuren', 'Peptidbindungen'], ['Sekundärstruktur', 'Helix oder Faltblatt', 'Wasserstoffbrücken'], ['Tertiärstruktur', 'räumliche Form der ganzen Kette', 'Wasserstoffbrücken, Ionenbindungen, Disulfidbrücken, hydrophobe Wechselwirkungen'], ['Quartärstruktur', 'mehrere Ketten zusammen', 'wie Tertiärstruktur']] },
       'Viele Enzyme brauchen ein **Coenzym** (zum Beispiel NAD⁺, oft aus Vitaminen) oder Metall-Ionen.',
     ] },
     { titel: 'Was die Aktivität beeinflusst', teile: [

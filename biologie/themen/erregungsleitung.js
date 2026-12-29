@@ -22,7 +22,7 @@ const A = aussagen([
   ['Marklose Fasern besitzen Ranviersche Schnürringe.', 'Schnürringe gibt es nur bei Axonen mit Myelinscheide.'],
 ]);
 export default {
-  einstieg: 'Vom Rückenmark bis zum großen Zeh ist es rund ein Meter. Das Signal schafft das in einer hundertstel Sekunde.',
+  einstieg: 'Vom Rückenmark bis zum großen Zeh ist es rund ein Meter. Das Signal schafft das in etwa zwei hundertstel Sekunden.',
   abschnitte: [
     { titel: 'Das Neuron', teile: [
       bild('neuron', 'Bau einer Nervenzelle'),
@@ -80,7 +80,7 @@ export default {
       schwer: [
         { art: 'zahl', frage: 'Eine 0,9 m lange Strecke wird markhaltig mit 90 m/s, marklos mit 1,5 m/s durchlaufen. Um wie viele Millisekunden kommt die Erregung marklos später an?', wert: 590, einheit: 'ms', tol: 0.0034, weg: ['markhaltig: 0,9 : 90 = 0,01 s = 10 ms', 'marklos: 0,9 : 1,5 = 0,6 s = 600 ms', 'Unterschied: 590 ms'] },
         { art: 'offen', frage: 'Stößt du dir den Zeh, spürst du zuerst einen scharfen, kurz darauf einen dumpfen Schmerz. Erkläre.', muster: 'Schmerz wird über zwei Fasertypen geleitet. Dünn myelinisierte Fasern leiten schneller und melden den ersten, scharfen Schmerz. Marklose Fasern leiten mit etwa 1 m/s, ihr Signal kommt später an und wird als dumpfer Schmerz wahrgenommen.' },
-        { art: 'offen', frage: 'Berechne und bewerte: Wie dick wäre das Rückenmark ohne Myelin ungefähr zu denken? Nutze, dass ein markloses Axon für 100 m/s mehrere Zehntelmillimeter bis Millimeter dick sein müsste, ein markhaltiges etwa 0,02 mm.', muster: 'Bei einem etwa 25- bis 50-mal so großen Durchmesser wäre die Querschnittsfläche jeder Faser rund 600- bis 2500-mal so groß. Ein Rückenmark mit gleich vielen schnellen Fasern wäre so dick wie ein Baumstamm. Myelin ist eine Voraussetzung für ein großes, schnelles Nervensystem auf kleinem Raum.' },
+        { art: 'offen', frage: 'Ein markhaltiges Axon von 0,02 mm Durchmesser leitet mit rund 100 m/s. Ein markloses müsste dafür etwa 1 mm dick sein. Schätze ab, wie dick ein Rückenmark (heute etwa 1 cm) mit gleich vielen marklosen Fasern wäre, und bewerte.', muster: 'Der Durchmesser jeder Faser wäre 50-mal so groß, also auch der des Bündels: etwa 50 cm, so dick wie ein Baumstamm. Das ist grob geschätzt, denn nicht alle Fasern leiten so schnell. Myelin ist eine Voraussetzung für ein großes, schnelles Nervensystem auf kleinem Raum.' },
         A.berichtige,
       ] },
   ],

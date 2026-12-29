@@ -11,7 +11,7 @@ export function stammbaumSvg(leute, paare, h) {
     s += l.m ? `<rect x="${l.x - r}" y="${l.y - r}" width="${2 * r}" height="${2 * r}" ${f}/>` : `<circle cx="${l.x}" cy="${l.y}" r="${r + 1}" ${f}/>`;
     s += `<text x="${l.x + r + 4}" y="${l.y + 22}" font-size="13" font-weight="600" fill="var(--text)">${l.t ?? l.n}</text>`;
   }
-  return `<svg viewBox="0 0 360 ${h}" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">${s}</svg>`;
+  return `<svg style="max-width:460px;display:block;margin:0 auto" viewBox="0 0 360 ${h}" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">${s}</svg>`;
 }
 const legende = (svg, y) => svg.replace('</svg>', `<g font-size="13" fill="var(--grau)"><rect x="14" y="${y}" width="14" height="14" fill="none" stroke="var(--grau)" stroke-width="1.5"/><text x="33" y="${y + 12}">Mann</text><circle cx="96" cy="${y + 7}" r="7.5" fill="none" stroke="var(--grau)" stroke-width="1.5"/><text x="108" y="${y + 12}">Frau</text><rect x="158" y="${y}" width="14" height="14" fill="var(--z-violett)"/><text x="177" y="${y + 12}">betroffen</text></g></svg>`);
 const L = (n, x, y, m, k, t) => ({ n, x, y, m: !!m, k: !!k, t });
@@ -33,7 +33,7 @@ const K = (x, y, b, h, f, o = {}) => `<rect x="${x}" y="${y}" width="${b}" heigh
 const O = (x, y, r, f, o = {}) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${o.ry ?? r}" fill="${Z(o.leer ? 'karte' : f)}" stroke="${Z(o.rand ?? f)}" stroke-width="2"/>`;
 const W = (d, f = 'linie', o = {}) => `<path d="${d}" fill="none" stroke="${Z(f)}" stroke-width="${o.d ?? 2.5}" stroke-linecap="round" stroke-linejoin="round"${o.s ? ' stroke-dasharray="5 5"' : ''}/>`;
 const A = (x1, y1, x2, y2, f = 'grau', o = {}) => { const w = Math.atan2(y2 - y1, x2 - x1), s = 9, p = (a) => `${(x2 - s * Math.cos(w + a)).toFixed(1)} ${(y2 - s * Math.sin(w + a)).toFixed(1)}`; return W(`M${x1} ${y1}L${(x2 - 5 * Math.cos(w)).toFixed(1)} ${(y2 - 5 * Math.sin(w)).toFixed(1)}`, f, o) + `<path d="M${x2} ${y2}L${p(0.45)}L${p(-0.45)}Z" fill="${Z(f)}"/>`; };
-const S = (alt, h, ...t) => ({ alt, svg: `<svg viewBox="0 0 360 ${h}" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">${t.flat(9).join('')}</svg>` });
+const S = (alt, h, ...t) => ({ alt, svg: `<svg style="max-width:460px;display:block;margin:0 auto" viewBox="0 0 360 ${h}" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">${t.flat(9).join('')}</svg>` });
 const reihe = (n, f) => Array.from({ length: n }, (_, i) => f(i));
 
 const lipide = (x0, x1, y) => reihe(Math.floor((x1 - x0) / 11), (i) => { const x = x0 + 6 + i * 11; return W(`M${x - 2} ${y + 5}v15M${x + 2} ${y + 5}v15M${x - 2} ${y + 47}v-15M${x + 2} ${y + 47}v-15`, 'gelb', { d: 1.6 }) + O(x, y, 4.4, 'orange') + O(x, y + 52, 4.4, 'orange'); });
