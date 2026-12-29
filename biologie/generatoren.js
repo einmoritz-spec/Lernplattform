@@ -139,3 +139,53 @@ export const risiko = (s) => () => {
   return z.ganz(0, 1) ? zahl(`${K} (autosomal-rezessiv): In der Bevölkerung ist etwa jede ${d}. Person Überträger. Eine Überträgerin bekommt ein Kind mit einem gesunden Mann, über dessen Familie nichts bekannt ist. Wie hoch ist das Risiko für das Kind in Prozent?`, rund(100 / d / 4, 3), '%', [`Der Mann ist mit 1 : ${d} Überträger.`, 'Sind beide Überträger, erkrankt das Kind mit 1/4.', `1/${d} · 1/4 = 1/${d * 4} = ${de(rund(100 / d / 4, 3))} %`], 0.03)
     : zahl(`${K} (autosomal-rezessiv): Die Schwester eines Mannes ist erkrankt, er und die Eltern sind gesund. Seine Partnerin ist mit einer Wahrscheinlichkeit von 1 : ${d} Überträgerin. Wie hoch ist das Risiko für ein Kind in Prozent?`, rund(p, 3), '%', ['Die Eltern des Mannes sind Aa. Er ist gesund, also mit 2/3 Überträger.', `2/3 · 1/${d} · 1/4 = 1/${d * 6}`, `1/${d * 6} ≈ ${de(rund(p, 3))} %`], 0.04);
 };
+
+/* ---------- Oberstufe ---------- */
+export const rgt = () => () => {
+  const v = z.schritt(2, 12, 1), q = z.aus([2, 3]), n = z.ganz(1, 3), t = z.aus([5, 10]);
+  return zahl(`Ein Enzym setzt bei ${t} °C ${v} µmol Substrat pro Minute um. Bei 10 °C mehr wird es jeweils ${q}-mal so schnell. Wie viel setzt es bei ${t + 10 * n} °C um?`, v * q ** n, 'µmol', [`${t + 10 * n} °C − ${t} °C = ${10 * n} °C, also ${n === 1 ? 'ein Schritt' : `${n} Schritte`} zu 10 °C`, `${v} · ${q}${hoch(n)} = ${v * q ** n}`], 0.001);
+};
+export const michaelis = () => () => {
+  const V = z.schritt(20, 120, 20), km = z.aus([1, 2, 4, 5]), f = z.aus([1, 3, 4, 9]), S = km * f, v = V * f / (f + 1);
+  if (z.ganz(0, 1)) return zahl(`Ein Enzym hat v_max = ${V} µmol/min und K_M = ${km} mmol/l. Wie schnell arbeitet es bei ${S} mmol/l Substrat? Nutze v = v_max · S : (K_M + S).`, v, 'µmol/min', [`${V} · ${S} : (${km} + ${S})`, `${V * S} : ${km + S} = ${de(rund(v, 2))}`]);
+  return zahl(`Mit dem Hemmstoff hat ein Enzym weiter v_max = ${V} µmol/min, aber K_M steigt von ${km} auf ${3 * km} mmol/l (kompetitive Hemmung). Bei welcher Substratkonzentration erreicht es jetzt ${V / 2} µmol/min?`, 3 * km, 'mmol/l', [`${V / 2} ist die Hälfte von v_max.`, `Die halbe Höchstgeschwindigkeit wird bei der Konzentration K_M erreicht: ${3 * km} mmol/l.`], 0.001);
+};
+export const atp = (s) => () => {
+  if (s === 1) { const n = z.ganz(2, 12), f = z.ganz(1, 6), a = n * 2.5 + f * 1.5; return zahl(`Je NADH entstehen in der Atmungskette rund 2,5 ATP, je FADH₂ rund 1,5 ATP. Wie viel ATP liefern ${n} NADH und ${f} FADH₂?`, a, 'ATP', [`${n} · 2,5 = ${de(n * 2.5)}`, `${f} · 1,5 = ${de(f * 1.5)}`, `zusammen ${de(a)}`], 0.001); }
+  const g = z.schritt(10, 50, 5), p = z.schritt(20, 80, 20), glu = g * p / 100, a = glu * 30 + (g - glu) * 2;
+  return zahl(`Eine Hefezelle baut ${g} Moleküle Glucose ab, ${p} % davon durch Zellatmung (30 ATP), den Rest durch Gärung (2 ATP). Wie viel ATP entsteht?`, a, 'ATP', [`Zellatmung: ${de(glu)} · 30 = ${de(glu * 30)}`, `Gärung: ${de(g - glu)} · 2 = ${de((g - glu) * 2)}`, `zusammen ${tz(a)}`], 0.001);
+};
+export const summation = (s) => () => {
+  const e = z.ganz(2, 7), i = s === 1 ? 0 : z.ganz(1, 4), pe = z.aus([3, 4, 5]), pi = z.aus([3, 4]), u = -70 + e * pe - i * pi;
+  if (s === 1) return zahl(`Das Ruhepotenzial am Axonhügel beträgt −70 mV. ${e} erregende Synapsen senden gleichzeitig, jede hebt die Spannung dort um ${pe} mV. Welche Spannung ergibt sich?`, u, 'mV', [`${e} · ${pe} mV = ${e * pe} mV`, `−70 mV + ${e * pe} mV = ${de(u)} mV`, u >= -50 ? 'Die Schwelle von −50 mV ist erreicht.' : 'Die Schwelle von −50 mV ist nicht erreicht.'], 0.001);
+  const ja = u >= -50, satz = (x, y) => `${de(x)} mV, ${y ? 'ein' : 'kein'} Aktionspotenzial`, f = [satz(u, !ja), satz(-70 + e * pe, -70 + e * pe >= -50), satz(-70 - i * pi, false), satz(u + pi, u + pi >= -50), satz(u - pe, false)], ok = satz(u, ja);
+  return { frage: `Ruhepotenzial −70 mV, Schwelle −50 mV. ${e} EPSP von je +${pe} mV und ${i} IPSP von je −${pi} mV treffen gleichzeitig am Axonhügel ein. Was geschieht?`, richtig: ok, falsch: [...new Set(f)].filter((x) => x !== ok).slice(0, 3), erkl: `−70 + ${e * pe} − ${i * pi} = ${de(u)} mV. Die Schwelle ist ${ja ? 'erreicht' : 'nicht erreicht'}.` };
+};
+export const pcr = (s) => () => {
+  const n0 = z.aus([1, 5, 10, 20, 50]), n = z.ganz(4, 10);
+  if (s === 1) return zahl(`Am Anfang ${n0 === 1 ? 'ist 1 DNA-Molekül' : `sind ${n0} DNA-Moleküle`} vorhanden. Wie viele sind es nach ${n} PCR-Zyklen im Idealfall?`, n0 * 2 ** n, 'Moleküle', [`${n0} · 2${hoch(n)}`, `= ${tz(n0 * 2 ** n)}`], 0.001);
+  const d = z.aus([2, 3, 4]);
+  return zahl(`Eine PCR startet mit ${n0} DNA-${n0 === 1 ? 'Molekül' : 'Molekülen'} und liefert ${tz(n0 * 2 ** n)}. Ein Zyklus dauert ${d} Minuten. Wie lange lief sie?`, n * d, 'min', [`${tz(n0 * 2 ** n)} : ${n0} = ${tz(2 ** n)} = 2${hoch(n)}, also ${n} Zyklen`, `${n} · ${d} min = ${n * d} min`], 0.001);
+};
+export const wachstum = (s) => () => {
+  const K = z.aus([500, 1000, 2000, 4000]), r = z.aus([0.2, 0.4, 0.5, 0.8]), q = z.aus([0.1, 0.25, 0.5, 0.75, 0.9]), N = K * q, d = r * N * (1 - q);
+  if (s === 1) { const n0 = z.schritt(100, 800, 100), p = z.aus([10, 20, 50]), a = n0 * (1 + p / 100), b = a * (1 + p / 100); return zahl(`Eine Population mit ${n0} Tieren wächst exponentiell um ${p} % pro Jahr. Wie viele Tiere sind es nach zwei Jahren?`, rund(b), 'Tiere', [`1. Jahr: ${n0} · ${de(1 + p / 100)} = ${de(rund(a, 1))}`, `2. Jahr: ${de(rund(a, 1))} · ${de(1 + p / 100)} = ${de(rund(b, 1))}`], 0.005); }
+  return zahl(`Logistisches Wachstum mit r = ${de(r)} pro Jahr und K = ${tz(K)}. Wie groß ist der Zuwachs pro Jahr bei N = ${tz(N)}? Nutze r · N · (K − N) : K.`, rund(d, 1), 'Tiere', [`(K − N) : K = ${tz(K - N)} : ${tz(K)} = ${de(1 - q)}`, `${de(r)} · ${tz(N)} · ${de(1 - q)} = ${de(rund(d, 1))}`], 0.01);
+};
+export const allele = (s) => () => {
+  if (s === 1) { const n = z.aus([50, 100, 200]), AA = n * z.aus([0.2, 0.3, 0.4, 0.5]), Aa = n * z.aus([0.2, 0.3, 0.4]), p = (2 * AA + Aa) / (2 * n) * 100; return zahl(`Eine Population hat ${n} Tiere: ${rund(AA)} mit AA, ${rund(Aa)} mit Aa, ${rund(n - AA - Aa)} mit aa. Wie häufig ist das Allel A in Prozent?`, rund(p, 1), '%', [`Alle Allele: 2 · ${n} = ${2 * n}`, `Allel A: 2 · ${rund(AA)} + ${rund(Aa)} = ${rund(2 * AA + Aa)}`, `${rund(2 * AA + Aa)} : ${2 * n} = ${de(rund(p, 1))} %`], 0.005); }
+  const q = z.aus([0.1, 0.2, 0.3, 0.4]), p = rund(1 - q, 1), w = z.ganz(0, 1);
+  return zahl(`In einer großen Population ohne Selektion sind ${de(rund(q * q * 100, 1))} % der Individuen rezessiv (aa). Wie viel Prozent sind ${w ? 'mischerbig (Aa)' : 'reinerbig dominant (AA)'}? (Hardy-Weinberg: p² + 2pq + q² = 1)`, rund((w ? 2 * p * q : p * p) * 100, 1), '%', [`q² = ${de(rund(q * q, 2))}, also q = ${de(q)}`, `p = 1 − ${de(q)} = ${de(p)}`, w ? `2pq = 2 · ${de(p)} · ${de(q)} = ${de(rund(2 * p * q, 2))}` : `p² = ${de(rund(p * p, 2))}`], 0.005);
+};
+export const uhr = (s) => () => {
+  const v = z.ganz(1, 4), t = z.ganz(2, 15), d = 2 * v * t;
+  if (s === 1) return zahl(`Zwei Arten unterscheiden sich in einem Gen in ${d} Basen. In jeder Linie ändern sich im Mittel ${v} ${v === 1 ? 'Base' : 'Basen'} pro Million Jahre. Vor wie vielen Millionen Jahren trennten sie sich?`, t, 'Mio. Jahre', ['Beide Linien verändern sich, deshalb zählt die Rate doppelt.', `${d} : (2 · ${v}) = ${t}`], 0.001);
+  const t2 = t + z.ganz(3, 12), d2 = 2 * v * t2;
+  return zahl(`Eichung mit Fossilien: Art A und B trennten sich vor ${t} Mio. Jahren und unterscheiden sich in ${d} Basen. Art A und C unterscheiden sich in ${d2} Basen. Wann trennten sich A und C?`, t2, 'Mio. Jahre', [`${d} Basen : ${t} Mio. Jahre = ${2 * v} Basen Unterschied je Mio. Jahre`, `${d2} : ${2 * v} = ${t2}`], 0.001);
+};
+const VERWANDT = [['einem Vollgeschwister', 0.5], ['einem Halbgeschwister', 0.25], ['einer Nichte (Kind eines Vollgeschwisters)', 0.25], ['einem Cousin', 0.125]];
+export const hamilton = (s) => () => {
+  const [w, r] = z.aus(VERWANDT), B = z.schritt(2, 12, 2), C = z.aus([1, 2]), g = r * B;
+  if (s === 1) { const ja = g > C, gl = g === C; if (gl) return hamilton(1)(); return { frage: `Ein Tier hilft ${w} (r = ${de(r)}). Dieses hat dadurch ${B} Nachkommen mehr, der Helfer selbst ${C} weniger. Kann sich das Helfen nach der Hamilton-Regel durchsetzen?`, richtig: `${ja ? 'Ja' : 'Nein'}, ${de(g)} ist ${ja ? 'größer' : 'kleiner'} als ${C}`, falsch: [`${ja ? 'Nein' : 'Ja'}, ${de(g)} ist ${ja ? 'kleiner' : 'größer'} als ${C}`, `Ja, ${B} ist größer als ${C}`, 'Nein, Helfen lohnt sich nie'], erkl: `r · B = ${de(r)} · ${B} = ${de(g)}, C = ${C}.` }; }
+  return zahl(`Ein Tier verzichtet auf ${C} ${C === 1 ? 'eigenen Nachkommen' : 'eigene Nachkommen'} und hilft ${w} (r = ${de(r)}). Wie viele zusätzliche Nachkommen muss die Hilfe mindestens bringen, damit r · B größer als C ist?`, C / r + 1, 'Nachkommen', [`B > C : r = ${C} : ${de(r)} = ${C / r}`, `Die nächste ganze Zahl ist ${C / r + 1}.`], 0.001);
+};
