@@ -4,7 +4,7 @@ module.exports = {
   id: "schwanzmeise", name: "Schwanzmeise", laenge_cm: 14.5, feder: 1.08,
   gestalt: { rumpf: [.86, 1.02, 1.04], haltung: 16, kopf: 1.06, hals: [-.12, -.10], nacken: .9, scheitel: .16, stirn: .14, bein: .74, beindicke: .95 },
   schwanz: { l: 2.35, b: .8, winkel: -38, stufe: 1.05 }, fluegel: { hoch: .35, fall: -.10, g: 1.08, l: 1.06, spitz: 0 },
-  schnabel: { l: .27, h: .9, b: .22, kegel: .5, bogen: .12, oben: [32, 30, 33], unten: [50, 47, 50], rand: [120, 112, 110] },
+  schnabel: { l: .27, h: .9, b: .7, kegel: .5, bogen: .12, oben: [32, 30, 33], unten: [50, 47, 50], rand: [120, 112, 110] },
   auge: { r: .90, y: -.04, iris: [34, 20, 14], ring: [208, 164, 66] }, beinfarbe: [66, 56, 54], krallen: [40, 34, 34],
   farben: { ruecken: S, schulter: ROSA, buerzel: [96, 68, 68], oberschwanz: S, bauch: [228, 224, 218], brust: W, flanke: [222, 208, 202], steiss: [202, 168, 160], hose: [208, 190, 184], halsseite: W, kopf: W, kehle: W, nacken: W },
   schwinge: { hand: { c: [52, 46, 48], aussen: [92, 82, 82], aussenstark: .5 }, arm: { c: [46, 42, 45], saum: [214, 210, 204], saumbreit: .2 }, schirm: { c: [56, 48, 50], saum: [234, 230, 222], saumbreit: .42 }, handdecken: { c: [30, 28, 32] }, daumen: { c: [30, 28, 32] }, grosse: { c: [30, 28, 32] }, mittlere: { c: [28, 26, 30] }, kleine: { c: [30, 28, 32] }, unter: { c: [224, 220, 216] } },
