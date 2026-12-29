@@ -14,7 +14,8 @@ module.exports = (alt, kleid, X) => {
       if (q > 1.8 && y < 8.8) { const t = (6.6 - q) / 4.8 * 4; return { c: t < 1 || t > 2 && t < 3 ? "#f2f0ea" : "#17161a", l: .5, b: .7 }; }
       if (y > 7.6 - Math.max(0, x) * .05) return { c: g("#3d3a2c", "#4d4838"), glanz: .3 };
       return x > -11 ? { c: g("#c09655", "#cfa86b"), muster: ["#94703a", 7, 10] } : { c: g("#e2e0da", "#ebe9e4") }; },
-    /* Segel: je Flügel eine verbreiterte Schirmfeder, die aufrecht aus dem Flügel steht, oben spitz, Vorderkante weiß gesäumt */
-    zusatz(v) { for (const z of [1, -1]) for (const s of [1, -1]) { const l = 8.2, b = 6.6, a = [-5.6, 7.4, z * 4.9], d = V.norm([-.20, 1, z * .10]), q0 = V.norm([1, .38, -z * .25]);
-      v.feder(l, b, 16, 8, (t, q) => { const br = (1.05 + .25 * Math.sin(t * 2.4)) * (t > .5 ? 1 - .85 * ((t - .5) * 2) ** 1.6 : 1); return { p: V.add(V.add(a, V.mul(d, l * t * (1 - .16 * q))), V.add(V.mul(q0, b * .5 * q * br - 2.6 * t * t), [0, 0, z * (.9 * Math.sin(t * 2.2) - .5 * q * q) + s * .04])), n: V.norm([.05, .2, s]) }; }, (t, q) => F(q > .80 ? "#f2eee4" : q > .66 ? "#1b2440" : t > .95 ? "#3a2a2c" : M("#b9601f", "#d98a45", .3 + .5 * t - .2 * q)), { glanz: .35 }, 2.6, 2); } } });
+    /* Segel: je Flügel eine verbreiterte Schirmfeder. Sie kommt schmal aus dem Flügel, biegt sich nach oben und endet rund */
+    zusatz(v) { const L = 9.4, B = 6.4; for (const z of [1, -1]) { const S = []; let p = [-2.4, 8.0], w = 2.80; for (let i = 0; i <= 20; i++) { S.push([p[0], p[1], w]); p = [p[0] + Math.cos(w) * L / 20, p[1] + Math.sin(w) * L / 20]; w -= .022 + .0052 * i; }
+      for (const s of [1, -1]) v.feder(L, B, 20, 8, (t, q) => { const i = Math.min(19, Math.floor(t * 20)), f = t * 20 - i, a = S[i], b = S[i + 1], x = a[0] + (b[0] - a[0]) * f, y = a[1] + (b[1] - a[1]) * f, k = a[2] + (b[2] - a[2]) * f, br = B * .5 * (.35 + .65 * weich(0, .5, t)) * q; return { p: [x + Math.sin(k) * br, y - Math.cos(k) * br, z * (4.7 + .7 * Math.sin(t * 2.4) - .5 * q * q * t) + s * .04], n: V.norm([.12 * q, .15, s]) }; },
+        (t, q) => { if (q > .80) return F("#f2eee4"); if (q > .66) return F("#1b2440"); if (Math.abs(q + .05) < .035) return F("#8a4418"); const c = M("#b9601f", "#dd9250", .25 + .6 * t - .2 * q); return V.mul(c, .97 + .06 * Math.sin((t * 1.3 - Math.abs(q + .05) * .35) * 75)); }, { glanz: .35 }, 2.6, 2); } } });
 };
