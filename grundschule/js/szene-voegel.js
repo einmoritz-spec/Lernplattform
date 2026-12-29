@@ -45,7 +45,7 @@ const besetzung = (ms, ort, n, nacht) => { const t = tag(ms); return Object.keys
 function waehle(r, ms, ort, n) { const p = phase(ms), l = besetzung(ms, ort, n, p === 4).map(i => [i, (+ART[i].h[p]) ** 1.4]).filter(x => x[1]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if ((s -= g) <= 0) return i; return null; }
 
 /* ---------- Orte ---------- */
-const tiefe = y => { const f = klemm((y - st.wl) / (st.hoch - st.wl)); return (st.held ? .46 : .36) + .6 * f; }, nahM = () => st.handy ? .8 : 1.02;
+const tiefe = y => { const f = klemm((y - st.wl) / (st.hoch - st.wl)); return ((st.held ? .46 : .36) + .6 * f) * (st.handy ? .72 : 1); }, nahM = () => st.handy ? .8 : 1.02;
 /* freies Wasser bei Höhe y: von, bis */
 const freiesWasser = y => { const B = st.breit; let a = .5, b = .5; while (a > 0 && st.ufer(a * B) > y + 8) a -= .01; while (b < 1 && st.ufer(b * B) > y + 8) b += .01; return [a * B, b * B]; };
 let pfaehle = [], ast = null;
@@ -55,7 +55,7 @@ function domPlatz(e, u) { return { art: "t", m: () => nahM(), p: () => { if (!fr
 function plaetze(ort) {
   if (ort === "t") { const l = [], such = document.querySelector(".st-such"), app = $$(".st-app img").filter(frei), o = app[0]?.getBoundingClientRect().top; if (frei(such)) for (const u of [.09, .9, .16, .82]) l.push(domPlatz(such, u)); app.filter(e => Math.abs(e.getBoundingClientRect().top - o) < 8).forEach((e, i) => l.splice(1 + i * 2, 0, domPlatz(e, i % 2 ? .64 : .36))); if (!st.handy) $$(".stw").filter(frei).slice(0, 3).forEach(e => l.push(domPlatz(e, .85))); const deko = $$(".st-seite .sz-fest,.st-such .sz-fest,.st-app .sz-fest").map(e => e.getBoundingClientRect()), w = st.held ? scrollY : 0; return l.filter(p => { const o = p.p(); return o && !deko.some(b => o.x > b.left - 26 && o.x < b.right + 26 && o.y - w > b.top - 30 && o.y - w < b.bottom + 34); }); }
   if (ort === "k") { const app = $$(".st-app img").filter(frei), l = app.filter((e, i) => !i || e.getBoundingClientRect().top - app[i - 1].getBoundingClientRect().top > 20 || !st.handy && i % 2); return l.map(e => ({ art: "k", m: () => nahM() * (st.handy ? .72 : .8), p: () => { if (!frei(e)) return null; const b = e.getBoundingClientRect(); return { x: b.left + 1, y: b.top + b.height * .42 + (st.held ? scrollY : 0), fest: true }; } })); }
-  if (ort === "z") return st.sitze.filter(s => s.art === "pfosten").map(s => ({ art: "z", m: () => .85 * st.s ** .5, p: () => ({ x: s.x + s.h * s.neig, y: s.y + 1 }) }));
+  if (ort === "z") return st.sitze.filter(s => s.art === "pfosten").map(s => ({ art: "z", m: () => (st.handy ? .56 : .85) * st.s ** .5, p: () => ({ x: s.x + s.h * s.neig, y: s.y + 1 }) }));
   if (ort === "p") return pfaehle.map(s => ({ art: "p", m: () => tiefe(s.fuss) * 1.12, p: () => ({ x: s.x + s.neig * s.h, y: s.y + 1 }) }));
   if (ort === "a") return ast ? ast.sitze.map((_, i) => ({ art: "a", m: () => nahM() * (st.handy ? .92 : 1), p: () => astPunkt(i) })) : [];
   return [];

@@ -13,7 +13,7 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
     ok(`ganzes Jahr am See, ${viewport.width} breit: kein Fuß im Wasser (${f.n} geprüft)`, f.n > 60 && !f.raus.length, [f.n, f.raus.slice(0, 5)]);
   }), async () => {
     /* 1. Ein Tag bleibt gleich, auch nach dem Neuladen */
-    const p = await auf("2027-06-16T11:00:00+02:00"), a = await liste(p); ok("Juni: es blüht", a.filter(x => x.b > .5).length > 8, a.length); await p.reload(); await p.waitForSelector("#szHimmel.da"); await p.waitForTimeout(900); ok("nach dem Neuladen gleich", JSON.stringify(await liste(p)) === JSON.stringify(a));
+    const p = await auf("2027-06-16T11:00:00+02:00"), a = await liste(p); ok("Juni: es blüht", a.filter(x => x.b > .5).length > 8, a.length); await p.reload(); await p.waitForSelector("#szHimmel.da"); await p.waitForFunction(n => SzPflanzen.liste().length >= n, a.length, { timeout: 8000 }).catch(() => {}); await p.waitForTimeout(300); ok("nach dem Neuladen gleich", JSON.stringify(await liste(p)) === JSON.stringify(a));
     ok("alle stehen auf dem Boden", await p.evaluate(() => { const s = Szene.zustand(); return SzPflanzen.liste().every(x => x.y >= s.boden(x.x) - 1); }));
     /* Treffer für die Sammlung */
     const t = await p.evaluate(() => { const x = SzPflanzen.liste().find(x => x.b > .5); return [x.id, SzPflanzen.treffer(x.x, x.y - x.h * .5, 24), SzPflanzen.treffer(700, 300, 24)]; }); ok("Antippen findet eine Pflanze, im Himmel keine", t[1] && t[1].d < 24 && t[2] === null, t);
