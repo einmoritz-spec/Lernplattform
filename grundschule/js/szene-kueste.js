@@ -8,11 +8,6 @@ window.SzKueste = (() => {
 const { rgb, mix, css, klemm, weich, wuerfel, leinwand, fbm, rausch } = Szene, TAU = Math.PI * 2;
 
 /* ---------- Kalender und Gezeiten ---------- */
-/* An zwei Tagen je Woche ist Küste, je Datum fest, nie neben einem anderen Küstentag, nie am Wiesentag */
-function am(d) {
-  const n = i => new Date(d.getFullYear(), d.getMonth(), d.getDate() + i), t = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) + 3, w = Math.floor(t / 7), tag = t % 7, z = Math.abs(Math.sin(w * 78.23 + 17.7) * 24634.6) % 1;
-  const frei = [0, 1, 2, 3, 4, 5, 6].filter(i => !Szene.wieseAm(n(i - tag))), a = frei[Math.floor(z * 3) % frei.length], b = frei.filter(i => i - a > 1 && i - a < 6); return tag === a || tag === b[Math.floor(z * 97) % b.length];
-}
 /* Ebbe und Flut im echten Takt (Mond, 12 Stunden 25 Minuten): 1 = Hochwasser, -1 = Niedrigwasser. Uhrzeit frei gewählt, kein Gezeitenkalender */
 const flut = d => Math.cos((d / 36e5 % 12.4206) / 12.4206 * TAU);
 
@@ -263,5 +258,5 @@ function bild(c, t, st, B) {
   if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
 }
 function weg() { el?.remove(); gr?.remove(); werte = null; st0 = null; halme = []; letzt = 0; }
-return { am, flut, buhneMalen, lage, ebenen, meer, fertig, bild, weg, KLEID, bueschel, halme: h => { halme = h; } };
+return { flut, buhneMalen, lage, ebenen, meer, fertig, bild, weg, KLEID, bueschel, halme: h => { halme = h; } };
 })();

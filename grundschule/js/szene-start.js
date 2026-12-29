@@ -9,7 +9,7 @@ window.SzeneStart = (() => {
   const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
   function laden() {
     const x = lies(LS) || {}; for (const k of NAMEN) E[k] = x[k] !== false;
-    E.ort = ["see", "wiese", "kueste"].includes(x.ort) ? x.ort : "";
+    E.ort = Szene.ORTE.some(o => o.id === x.ort) ? x.ort : "";
     E.aus = Array.isArray(x.aus) ? SzFeste.LISTE.map(l => l[0]).filter(f => x.aus.includes(f)) : [];
   }
   const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(E)); } catch { } };
@@ -51,7 +51,7 @@ window.SzeneStart = (() => {
     ["voegel", "Vögel", "Kommen und gehen mit Monat und Uhrzeit", '<path d="M3 14c4 0 6-1 8-4 1.500-2.500 3.500-4 6-4 1.700 0 2.800 1 3 2.500l2 1-2 1c0 5-4 8.500-9 8.500-3.500 0-6-2-8-5z"/><path d="M8 13.500c2 1.500 5 1.500 7-1"/><path d="M11 19v2.500M14 18.500V21"/><circle cx="17" cy="9" r=".6"/>'],
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
-  const ORTE = [["", "Wechselnd"], ["see", "See"], ["wiese", "Wiese"], ["kueste", "Küste"]];
+  const ORTE = [["", "Zufällig"], ...Szene.ORTE.map(o => [o.id, o.n])];
   function einstellungen() {
     const b = $("#ewStart"); if (!b) return;
     b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
