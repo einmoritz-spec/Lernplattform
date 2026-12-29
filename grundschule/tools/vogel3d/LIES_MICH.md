@@ -54,6 +54,7 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `federbild.py` | zeichnet das Federbild `federn.webp` |
 | `buehne.js`, `vorschau.html` | Vorschau mit Stamm, Kamera, Knöpfen und Messung |
 | `pruefen.js` | Prüftafel einer Art |
+| `uebersicht.js` | viele Arten nebeneinander |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
 - Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
