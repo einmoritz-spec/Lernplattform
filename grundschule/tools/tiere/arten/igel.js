@@ -3,10 +3,11 @@
   const farbe = (p) => {
     const { x, y, z, teil, v, kx, ky, kz, w, r, r2 } = p, d = klemm(r * .6 + w * .4);
     if (teil === "kopf" || teil === "kiefer") {
-      let c = M("#b09474", "#927658", d); c = M(c, "#c9b193", oval(.3, -.45, 1.0, .6, kx, ky, .6) * .7); c = M(c, "#4a372a", oval(.7, .12, .75, .34, kx, ky, .6) * .75); c = M(c, "#54402f", weich(1.2, 1.9, kx));
+      let c = M("#bfa588", "#a08569", d); c = M(c, "#dccab0", oval(.3, -.45, 1.0, .6, kx, ky, .6) * .7); c = M(c, "#4a372a", oval(.75, .1, .6, .28, kx, ky, .7) * .6); c = M(c, "#54402f", weich(1.2, 1.9, kx));
       return { c, l: kx > 1.1 ? .35 : .7 - .2 * kx, b: .13, wirr: .5, spitze: w > .7 && kx < 1 ? "#cdb99a" : null };
     }
     if (teil === "vorn" || teil === "hinten") return { c: M("#6a5341", "#4a382c", weich(3.5, 1, y) * .7), l: y < 2.6 ? .3 : .9, b: .12 };
+    if (teil === "hals" && x > 10.6) return { c: M("#a78c6e", "#7d654e", d), l: 1, b: .1, wirr: .6 };
     let c = M("#7a6048", "#5d4735", d); c = M(c, "#94795c", weich(-.2, -.8, v) * .5);
     const oben = weich(4.6, 6.4, y); c = M(c, "#352a22", oben);   // unter den Stacheln dunkel
     return { c, l: oben > .5 ? .6 : y < 4 ? 1.35 : 1.1, b: .1, wirr: .8, spitze: oben < .5 && w > .55 ? "#b39b7c" : null };
@@ -52,7 +53,7 @@
     haar: { laenge: 1.5, dichte: 1.2, teile: { kopf: .5, kiefer: .45, vorn: .5, hinten: .55, rumpf: 1.15, hals: .9 } },
     strich: p => p.teil === "rumpf" || p.teil === "hals" ? [-.2, -.6, 0] : [0, 0, 0],
     ohr: { ort: [10.4, 7.9, 2.5], laenge: 1.9, breite: 2.1, winkel: 20, aus: 48, dreh: 50, bauch: .62, rund: .6, haar: .35, haare: 160, tief: .4, farbe: (t, x, inn, w) => inn ? M("#8a6a55", "#4a352a", weich(.2, .7, x)) : M("#6e5440", "#97805f", w) },
-    auge: { ort: [13, 6], r: .46, farbe: "#140c08", ring: "#0c0807", pupille: .7, vor: -.4 },
+    auge: { ort: [13, 6], r: .5, farbe: "#140c08", ring: "#0c0807", pupille: .7, vorn: .2 },
     nase: { ort: [17.75, 4.05], r: [.56, .62, .68], winkel: -12, farbe: "#17110f", glanz: .8 },
     farbe,
     zusatz: t => {
@@ -76,11 +77,11 @@
     gang: { schritt: { schritt: 5.5, hub: 1.1, nicken: 1.5, wippe: .15, basis: { y: .7 } } },
   };
   /* Eingerollt: Kugel von etwa 15 cm, Beine, Kopf und Bauch innen, nur die Nasenspitze lugt heraus */
-  const innen = { p: [[1, 6, 1.5, 1.2, 1], [1, 5, 1.6, 1, 1], [1, 4.4, 1.6, .8, 1], [1, 4, 1.6, .6, 1], [1.4, 3.8, 1.6, .5, 1]] };
+  const innen = { p: [[1, 6, 1.5, 1.2, 1], [1, 5, 1.6, 1, 1], [1, 4.4, 1.6, .8, 1], [1, 4, 1.6, .6, 1], [1.4, 3.8, 1.6, .5, 1]], pfote: null };
   const BALL = { ...IGEL, haltungen: { ruhe: {} }, wege: {}, gang: {}, plus: [["brust", 0, 7, 11, .001, .001, .001, .001], ["brust", -12, 7, 0, .001, .001, .001, .001], ["brust", 12, 7, 0, .001, .001, .001, .001], ["brust", 0, 18, 0, .001, .001, .001, .001]], ohr: null,
     gelenke: { becken: [-3, 7], lende: [-1, 7], brust: [1, 7], hals: [[2, 6.5], [3, 6]], kopf: [3.6, 5.2], kiefer: [4, 4.6] },
     rumpf: [[-3, 7, 5.4, 1.1], [0, 7.1, 6.7, 1.1], [2.4, 6.7, 5.8, 1.08]], hals: [[1, 6.5, 4, 1], [2.6, 5.8, 3.4, 1], [4, 5, 2.4, 1]], kopf: [[3.6, 4.6, 2.4, 1], [4.8, 3.4, 1.6, .9], [6, 2.3, .8, .95]], kiefer: [[3.6, 3.6, 1.2, 1], [4.6, 2.9, .9, 1], [5.4, 2.3, .5, 1]],
-    vorn: innen, hinten: innen, auge: { ort: [1, 6], r: .2, farbe: "#140c08", vor: -4 }, nase: { ort: [6.6, 1.95], r: [.55, .6, .65], winkel: -40, farbe: "#17110f", glanz: .8 },
+    vorn: innen, hinten: innen, maul: false, auge: { ort: [1, 6], r: .2, farbe: "#140c08", vor: -4 }, nase: { ort: [6.6, 1.95], r: [.55, .6, .65], winkel: -40, farbe: "#17110f", glanz: .8 },
     farbe: p => p.x > 2.6 && p.y < 4.8 && p.z < 2.6 ? { c: M("#6c5441", "#4a382a", p.w), l: .55, b: .13, wirr: .8 } : { c: M("#3a2e25", "#2c221b", p.w), l: .8, wirr: .8 },
     zusatz: stacheln(true),
   };

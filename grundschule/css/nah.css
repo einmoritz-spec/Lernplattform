@@ -1,0 +1,42 @@
+/* Heranzoomen und Raten (js/nah.js) */
+#nah.overlay{display:block;padding:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;z-index:120;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;color:#fff;cursor:grab}
+#nah:active{cursor:grabbing}
+/* Das Bild liegt hinter Menü und Symbolen, direkt über der Landschaft der Startseite */
+.nah-bild{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
+.nah-mit{position:fixed;z-index:-1;pointer-events:none}
+#nah .nah-zu{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));width:48px;height:48px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgba(16,24,36,.42);cursor:pointer;opacity:0;transition:opacity .4s .5s,background .15s}
+#nah.da .nah-zu{opacity:1}#nah.weg .nah-zu{opacity:0;transition-delay:0s}
+#nah .nah-zu:hover{background:rgba(16,24,36,.62)}
+#nah svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#nah .nah-unten{position:absolute;left:0;right:0;bottom:0;padding:170px 20px max(28px,calc(env(safe-area-inset-bottom) + 18px));display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;pointer-events:none;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .45s,transform .6s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;background:linear-gradient(rgba(10,20,32,0),rgba(10,20,32,.03) 14%,rgba(10,20,32,.12) 28%,rgba(10,20,32,.28) 44%,rgba(10,20,32,.46) 62%,rgba(10,20,32,.60) 82%,rgba(10,20,32,.66))}
+#nah:focus{outline:0}
+#nah.frage .nah-unten{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+#nah .nah-unten>*{margin:0}#nah .nah-unten :is(button,a){pointer-events:auto}
+#nah .nah-frage{font-size:19px;font-weight:700;line-height:1.3;transition:opacity .3s}
+#nah.offen .nah-frage{display:none}
+#nah .nah-name{--b:min(34px,calc((100vw - 48px)/(var(--n) + 1)/1.22));display:flex;flex-wrap:wrap;justify-content:center;gap:8px calc(var(--b)*.6);font-weight:800;font-size:calc(max(var(--b),14px)*1.05);line-height:1.2}
+#nah .nah-w{display:flex;gap:max(3px,calc(var(--b)*.16))}
+#nah .nah-name i{font-style:normal;display:block;width:max(var(--b),9px);height:1.3em;border-bottom:2px solid rgba(255,255,255,.75);transition:width .5s cubic-bezier(.3,0,.2,1),border-color .4s}
+#nah .nah-name em{font-style:normal}
+#nah .nah-name b{display:block;opacity:0;transform:translateY(.45em);transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1)}
+#nah .nah-name i.an b{opacity:1;transform:none}
+#nah.offen .nah-name{font-size:clamp(28px,5.4vw,54px)}
+#nah.offen .nah-w{gap:0}
+#nah.offen .nah-name i{width:auto;border-color:transparent}
+#nah.offen .nah-name b{opacity:1;transform:none;transition-delay:calc(var(--i)*32ms)}
+#nah .nah-info p{margin:0;font-size:17px;font-weight:600;line-height:1.4;animation:nah-ein .5s .45s both}
+#nah .nah-info:empty{display:none}
+#nah .nur-lesen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#nah .nah-info:not(:has(p)){position:absolute}
+#nah .nah-tun{display:flex;gap:10px;margin-top:4px}
+#nah .nah-tun :is(button,a){min-height:50px;padding:0 26px;border:0;border-radius:25px;font:inherit;font-size:17px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:8px;text-decoration:none;transition:background .15s,opacity .2s,transform .12s}
+#nah .nah-tun :is(button,a):active{transform:scale(.97)}
+#nah .nah-auf{background:#fff;color:#142033}#nah .nah-auf:hover{background:#eaf0f6}
+#nah .nah-tipp{background:rgba(255,255,255,.2);color:#fff}#nah .nah-tipp:hover{background:rgba(255,255,255,.3)}#nah .nah-tipp:disabled{opacity:.4;cursor:default}
+#nah .nah-link{background:rgba(255,255,255,.2);color:#fff;animation:nah-ein .5s .7s both}#nah .nah-link:hover{background:rgba(255,255,255,.3)}#nah .nah-link.neu{background:#fff;color:#17633f}
+#nah .nah-link svg{width:18px;height:18px;margin-right:-6px}
+#nah :is(button,a):focus{outline:0}#nah :is(button,a):focus-visible{outline:3px solid #fff;outline-offset:3px}
+@keyframes nah-ein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-height:480px){#nah .nah-unten{padding-top:40px;padding-bottom:14px;gap:8px}#nah .nah-tun :is(button,a){min-height:44px}}
+@media (prefers-reduced-motion:reduce){#nah,#nah *{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+@media print{#nah,.nah-bild,.nah-mit{display:none!important}}

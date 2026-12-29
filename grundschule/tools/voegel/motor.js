@@ -123,9 +123,13 @@ class Vogel {
     teil(true); teil(false); this.gelenk = [o[0], o[1], 0]; this.schnabelAchse = W;
     /* Rachen innen, nur bei offenem Schnabel zu sehen */
     /* Auge */
-    const E = this.a.auge, er = E.r * r, ex = k.x + E.ort[0] * r, ey = k.y + E.ort[1] * r; let ez = r * 2; while (ez > 0 && this.probe(ex, ey, ez) > 0) ez -= r * .02; const en = this.normal(ex, ey, ez);
-    for (const z of [1, -1]) { const n0 = V.norm([en[0] * .7, en[1] * .5, en[2] * z]), c = V.add([ex, ey, ez * z], V.mul(n0, er * (E.vor ?? -.25))), qx = V.norm(V.cross([0, 1, 0], n0)), qy = V.cross(n0, qx), i0 = this.n, K = 9, U = 20; for (let i = 0; i <= K; i++) for (let j = 0; j <= U; j++) { const a = i / K * Math.PI * .62, b = j / U * 2 * Math.PI, n = V.add(V.mul(n0, Math.cos(a)), V.mul(V.add(V.mul(qx, Math.cos(b)), V.mul(qy, Math.sin(b))), Math.sin(a))), f = i / K; const pu = E.pupille ?? .42; this.punkt(V.add(c, V.mul(n, er)), n, 0, 0, F(f < pu ? "#07080a" : f < .80 ? E.farbe : E.ring || "#15130f"), { glanz: 2 }, KS, 7); }
-      for (let i = 0; i < K; i++) for (let j = 0; j < U; j++) { const a = i0 + i * (U + 1) + j, b = a + U + 1; z > 0 ? this.I.push(a, b, a + 1, a + 1, b, b + 1) : this.I.push(a, a + 1, b, a + 1, b + 1, b); } }
+    /* Iris, Pupille, Lid und Spiegelung zeichnet der Shader an jeder Stelle: uv = Lage auf der Kugel (x zum Schnabel hin, y nach oben) */
+    const E = this.a.auge, er = E.r * r, vorn = E.vorn, K = 12, U = 28; let S0, en;
+    if (vorn) { const y = k.y + E.ort[1] * r, z = E.ort[0] * r; let x = k.x + r * 2; while (x > k.x && this.probe(x, y, z) > 0) x -= r * .01; S0 = [x, y, z]; en = V.norm([1, vorn.hoch ?? -.03, vorn.aussen ?? .22]); }   // Eulen: beide Augen schauen nach vorn
+    else { const ex = k.x + E.ort[0] * r, ey = k.y + E.ort[1] * r; let ez = r * 2; while (ez > 0 && this.probe(ex, ey, ez) > 0) ez -= r * .02; S0 = [ex, ey, ez]; en = this.normal(ex, ey, ez); en = V.norm([en[0] * .7, en[1] * .5, en[2]]); }
+    for (const z of [1, -1]) { const n0 = [en[0], en[1], en[2] * z], c = V.add([S0[0], S0[1], S0[2] * z], V.mul(n0, er * (E.vor ?? -.25))), qx = V.norm(V.cross([0, 1, 0], n0)), qy = V.cross(n0, qx), i0 = this.n, lid = E.lid;
+      for (let i = 0; i <= K; i++) for (let j = 0; j <= U; j++) { const a = i / K * Math.PI * .54, b = j / U * 2 * Math.PI, ca = Math.cos(a), sa = Math.sin(a), lx = Math.cos(b) * sa, ly = Math.sin(b) * sa, n = V.add(V.mul(n0, ca), V.add(V.mul(qx, lx), V.mul(qy, ly))), w = a / (Math.PI / 2) / (sa || 1); this.punkt(V.add(c, V.mul(n, er)), n, lx * w * (vorn ? z : 1), ly * w, F(E.farbe), { glanz: vorn ? 1 : 0, saum: [E.ring || "#15130f", E.pupille ?? .42], muster: [lid?.farbe || E.ring || "#15130f", lid ? lid.oben ?? .62 : 0, lid?.neig ?? 0] }, KS, 7); }
+      for (let i = 0; i < K; i++) for (let j = 0; j < U; j++) { const a = i0 + i * (U + 1) + j, b = a + U + 1; this.I.push(a, b, a + 1, a + 1, b, b + 1); } }
     this.ges = { P: this.P, I: this.I, n: this.n };
   }
   /* ---- Haltung: Mittellinie biegen, Kopf drehen ---- */
@@ -246,7 +250,7 @@ void main(){
     if(A<1.5&&(1.-t)<.30*zupf*(.4+h(floor(q*5.+9.))))discard;
     if(A<1.5)c*=.965+.07*h(floor(q*7.+20.));
     float barb=sin((t*(A<1.5?26.:80.)+aq*(A<1.5?9.:16.))*3.14159+saat*9.);c*=1.+barb*(A<1.5?.030:.020);
-    if(vw.x>.5){float m=0.;if(vw.x<1.5)m=1.-weich(vw.y*.7,vw.y*1.25,aq+.10*t);else if(vw.x<2.5)m=weich(-.12,.18,sin((t*vw.y-aq*.35)*6.2832));else if(vw.x<3.5)m=weich(vw.y-.035,vw.y+.035,t-aq*aq*.05);else if(vw.x<4.5)m=1.-weich(.75,1.05,length(vec2(q/.62,(t-.74)/max(.05,vw.y))));else if(vw.x<5.5)m=weich(vw.y-.05,vw.y+.03,t-.30*aq)*(1.-weich(vw.y+.16,vw.y+.24,t-.30*aq));else if(vw.x<6.5)m=weich(vw.y-.06,vw.y+.06,-q);else m=weich(-.2,.2,sin((t*vw.y+.6*sin(aq*7.+saat*6.))*6.2832));c=mix(c,vm,m);}
+    if(vw.x>.5){float m=0.;if(vw.x<1.5)m=1.-weich(vw.y*.7,vw.y*1.25,aq+.10*t);else if(vw.x<2.5)m=weich(-.12,.18,sin((t*vw.y-aq*.35)*6.2832));else if(vw.x<3.5)m=weich(vw.y-.035,vw.y+.035,t-aq*aq*.05);else if(vw.x<4.5)m=1.-weich(.75,1.05,length(vec2(q/.62,(t-.74)/max(.05,vw.y))));else if(vw.x<5.5)m=weich(vw.y-.05,vw.y+.03,t-.30*aq)*(1.-weich(vw.y+.16,vw.y+.24,t-.30*aq));else if(vw.x<6.5)m=weich(vw.y-.06,vw.y+.06,-q);else if(vw.x<7.5)m=weich(-.2,.2,sin((t*vw.y+.6*sin(aq*7.+saat*6.))*6.2832));else if(vw.x<8.5)m=1.-weich(.7,1.05,length(vec2((q-.22)/.40,(t-.80)/max(.03,vw.y))));else{float z=t*vw.y+.35*sin(q*5.+saat*9.)+saat;m=max(1.-weich(.12,.24,aq+.10*sin(t*19.+saat*7.)),weich(.55,.85,sin(z*6.2832))*weich(.12,.35,t));}c=mix(c,vm,m);}
     if(vs.w>0.){float e=min(rand,(1.-t)*2.4);c=mix(c,vs.rgb,1.-weich(vs.w*.55,vs.w*1.2,e));}
     if(A>1.5&&A<4.5)c=mix(c,c*.62,(1.-weich(.02,.07,aq))*.35);
     c*=mix(A<1.5?.92:.78,1.,weich(0.,.34,t));c*=mix(A<1.5?1.:.84,1.,weich(0.,.11,rand));
@@ -256,14 +260,27 @@ void main(){
   float d=dot(N,L),w=clamp(d*.72+.28,0.,1.)*mix(.30,1.,sch),hi=N.y*.5+.5;vec3 licht=mix(vec3(.56,.57,.58),vec3(.68,.75,.86),hi)*.76+vec3(1.02,.96,.86)*w*.78;
   if(fract(art)>.3&&N.y<.2)licht+=vec3(.22,.20,.15)*(1.-hi);
   vec3 H=normalize(L+vec3(0,0,1));float sp=pow(max(0.,dot(N,H)),A>6.5&&A<7.5?90.:gl>.9?22.:14.);
-  vec3 f=c*licht;if(A>6.5&&A<7.5)f=c*(.55+.5*hi)+vec3(1.)*smoothstep(.35,.7,pow(max(0.,dot(N,normalize(vec3(-.32,.62,.75)))),38.));else{f+=gl*sp*mix(vec3(.55),c*1.7+.1,.65)*.62*mix(.4,1.,sch);f+=pow(1.-max(0.,N.z),3.)*vec3(.10,.12,.15)*hi*(.35+c);}
+  vec3 f=c*licht;if(A>6.5&&A<7.5&&vs.w>.001){
+    /* Auge: r 0 Mitte .. 1 Rand der Halbkugel. Iris mit Strahlen, dunklem Saum und Schatten unter dem Lid, darüber die feuchte Hornhaut mit einer Spiegelung */
+    float r=length(vu),w=atan(vu.y,vu.x),k=max(fwidth(r),.012),ir=gl>.5?.80:.74,pu=vs.w*(gl>.5?1.:1.24);
+    float st=.5+.5*sin(w*37.+sin(w*11.)*2.);st=mix(st,.5+.5*sin(w*83.+1.7),.45);float q=clamp((r-pu)/(ir-pu),0.,1.);
+    vec3 i=vc*mix(.80,1.16,st*smoothstep(0.,.5,q))*mix(1.12,.72,smoothstep(.45,1.,q));i*=mix(.60,1.,smoothstep(0.,.16,q));
+    i*=1.+.42*smoothstep(-.1,.75,-vu.y*.9+vu.x*.25)*(1.-smoothstep(.8,1.,q));
+    i*=mix(.42,1.,smoothstep(.72,.05,vu.y));
+    vec3 e=mix(vec3(.018,.018,.024),i,smoothstep(pu-k,pu+k,r));e=mix(e,vs.rgb*.7,smoothstep(ir-k,ir+k*1.5,r));
+    e+=vec3(.10,.13,.17)*smoothstep(-.2,1.,vu.y)*(1.-smoothstep(.3,.9,r))*.55;
+    vec3 sp=normalize(vec3(-.30,.50,.81));float g=dot(N,sp),ga=gl>.5?.977:.945;e+=vec3(.96,.98,1.)*smoothstep(ga-.012-k*.1,ga+.010+k*.1,g);e+=vec3(.07,.08,.10)*smoothstep(.80,.99,dot(N,normalize(vec3(.34,-.40,.85))));
+    if(vw.x>.001){float lo=vw.x-vw.y*vu.x-.34*vu.x*vu.x,lu=-(.80-.30*vu.x*vu.x),d=min(lo-vu.y,vu.y-lu);
+      e*=mix(.45,1.,smoothstep(0.,.20,lo-vu.y));vec3 h=vm*(.55+.62*hi)*mix(.45,1.,smoothstep(-.02,-.13,d));e=mix(h,e,smoothstep(-k,k,d));}
+    f=e;
+  }else if(A>6.5&&A<7.5)f=c;else{f+=gl*sp*mix(vec3(.55),c*1.7+.1,.65)*.62*mix(.4,1.,sch);f+=pow(1.-max(0.,N.z),3.)*vec3(.10,.12,.15)*hi*(.35+c);}
   o=vec4(pow(clamp(f,0.,1.),vec3(1.)),1.);
 }`;
 const VT = `#version 300 es
 layout(location=0) in vec3 p;layout(location=2) in vec2 uv;layout(location=7) in vec4 x;uniform mat4 S;out vec2 u;flat out float a;void main(){gl_Position=S*vec4(p,1);u=uv;a=x.z;}`, FT = `#version 300 es
 precision highp float;in vec2 u;flat in float a;void main(){float A=floor(a+.01);if(A>.5&&A<4.5&&abs(u.y)>1.2-pow(u.x,3.))discard;}`;
 class Buehne {
-  constructor(px = 1200) { this.px = px; const c = this.c = document.createElement("canvas"); c.width = c.height = px; const g = this.g = c.getContext("webgl2", { alpha: true, antialias: false, premultipliedAlpha: false, preserveDrawingBuffer: true }); const prog = (v, f) => { const p = g.createProgram(); for (const [t, s] of [[g.VERTEX_SHADER, v], [g.FRAGMENT_SHADER, f]]) { const h = g.createShader(t); g.shaderSource(h, s); g.compileShader(h); if (!g.getShaderParameter(h, g.COMPILE_STATUS)) throw new Error(g.getShaderInfoLog(h)); g.attachShader(p, h); } g.linkProgram(p); return p; }; this.p = prog(VS, FS); this.t = prog(VT, FT);
+  constructor(px = 1200, fs = FS) { this.px = px; const c = this.c = document.createElement("canvas"); c.width = c.height = px; const g = this.g = c.getContext("webgl2", { alpha: true, antialias: false, premultipliedAlpha: false, preserveDrawingBuffer: true }); const prog = (v, f) => { const p = g.createProgram(); for (const [t, s] of [[g.VERTEX_SHADER, v], [g.FRAGMENT_SHADER, f]]) { const h = g.createShader(t); g.shaderSource(h, s); g.compileShader(h); if (!g.getShaderParameter(h, g.COMPILE_STATUS)) throw new Error(g.getShaderInfoLog(h)); g.attachShader(p, h); } g.linkProgram(p); return p; }; this.p = prog(VS, fs); this.t = prog(VT, FT);
     this.va = g.createVertexArray(); g.bindVertexArray(this.va); this.vb = g.createBuffer(); this.ib = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, this.vb); g.bindBuffer(g.ELEMENT_ARRAY_BUFFER, this.ib); let o = 0; [3, 3, 2, 3, 4, 3, 2, 4].forEach((n, i) => { g.enableVertexAttribArray(i); g.vertexAttribPointer(i, n, g.FLOAT, false, 96, o); o += n * 4; });
     const K = this.K = 2048, tx = this.tx = g.createTexture(); g.bindTexture(g.TEXTURE_2D, tx); g.texStorage2D(g.TEXTURE_2D, 1, g.DEPTH_COMPONENT32F, K, K); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_COMPARE_MODE, g.COMPARE_REF_TO_TEXTURE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); this.fb = g.createFramebuffer(); g.bindFramebuffer(g.FRAMEBUFFER, this.fb); g.framebufferTexture2D(g.FRAMEBUFFER, g.DEPTH_ATTACHMENT, g.TEXTURE_2D, tx, 0); g.bindFramebuffer(g.FRAMEBUFFER, null); }
   /* gier: Blick um die Hochachse (0 = Seite), neig: von oben (+) oder unten (−), kipp: Lage des Vogels, cm: Breite des Ausschnitts, mitte: [x,y] in der Bildebene */

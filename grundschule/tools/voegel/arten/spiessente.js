@@ -5,9 +5,9 @@
   const lage = (i, t, q) => { const r = i / 6 | 0, f = (i % 6 + r * .3) / 6, a = .04 + f * .36, h = 1.12 - .05 * r; return [a + (.17 + .11 * f) * 1.35 * t, h + ([1.02, .745, .47][r] - f * .1 - h) * t - q * .13]; };
   art("spiessente", {
     name: "Spießente", latein: "Anas acuta", laenge: 66, wasser: true, gruendelt: true, linie: 1.61, kette: R, halsAb: 4.6, kopfAb: 7,
-    plus: [[18.87, 19.62, 0, 2.39, 2.12, 1.75, 1.47], [15.92, 18.89, .92, 2.76, 2.21, 1.75, 1.38], [15, 20.27, 0, 2.39, 2.3, 2.02, 1.29]],
-    schnabel: { ort: [.72, -.24], winkel: -14, laenge: 6.9, flach: true, bogen: 0.03, form: [[0, 1.38, -1.12, .8, -.69], [.2, 1.25, -1.07, .77, -.71], [.36, .82, -.99, .77, -.67], [.54, .43, -.88, .83, -.6], [.74, .24, -.77, .94, -.52], [.88, .17, -.67, .91, -.43], [.96, .04, -.57, .67, -.39], [1, -.17, -.43, .33, -.34]], farbe: (t, h, z, ob) => t > .93 || h > .62 + .3 * t * (1 - t) - Math.max(0, .25 - t) ? "#1b1d21" : ob ? "#71828f" : "#33373c" },
-    auge: { ort: [.26, .14], r: .155, farbe: "#33200f", ring: "#20140e" },
+    plus: entenkopf(R[8], R[8][2], { scheitel: [-.30, .08, .90], wange: .92, nacken: .7 }),
+    schnabel: { ...entenschnabel(R[8][2], { lang: 1.98, hoch: .94, breit: .86 }), farbe: (t, h, z, ob) => t > .93 || h > .62 + .3 * t * (1 - t) - Math.max(0, .25 - t) ? "#1b1d21" : ob ? "#71828f" : "#33373c" },
+    auge: { lid: { farbe: "#3a2216", oben: .74 }, ort: [.26, .14], r: .155, farbe: "#33200f", ring: "#20140e" },
     bein: { ort: [-2.85, -.95, 3.32], lauf: 4.27, dicke: .43, zehe: 4.75, farbe: "#5b5d5e", schwimm: true, fuss: [-1.9, -5.7] },
     feder: { kopf: .41, rumpf: 1.66 }, streu: .08,
     farbe(p) {

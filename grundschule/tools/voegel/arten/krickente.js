@@ -1,15 +1,15 @@
 /* Krickente, Männchen im Prachtkleid. 36 cm, Spannweite 60 cm */
 {
-  const R = [[-13.6, 5.5, 1.2, 1.2], [-10.4, 4.4, 2.7, 1.28], [-5.4, 3, 4.3, 1.3], [0, 2.6, 4.8, 1.26], [5.2, 3.1, 4.4, 1.16], [8.1, 5.3, 3.2, 1.04], [9.2, 7.3, 2.5, .97], [9.8, 8.7, 2.4, .92], [10.6, 9.8, 2.5, .86]], H = (...k) => [...R.slice(0, 9 - k.length).map(p => p.slice(0, 3)), ...k];
+  const R = schlank([[-13.6, 5.5, 1.2, 1.2], [-10.4, 4.4, 2.7, 1.28], [-5.4, 3, 4.3, 1.3], [0, 2.6, 4.8, 1.26], [5.2, 3.1, 4.4, 1.16], [8.1, 5.3, 3.2, 1.04], [9.2, 7.3, 2.5, .97], [9.8, 8.7, 2.4, .92], [10.6, 9.8, 2.5, .86]], 0.92), H = (...k) => [...R.slice(0, 9 - k.length).map(p => p.slice(0, 3)), ...k];
   /* grünes Kopfband vom Auge zum Nacken, cremefarben gesäumt */
   const BAND = [[.75, .12], [.5, .5], [0, .68], [-.6, .55], [-1.15, .05], [-1.55, -.8], [-1.5, -1.5], [-1.05, -1.3], [-.55, -.5], [.1, -.14]];
   /* Ort auf dem Flügel [längs, hoch] einer Schulterfeder, für den durchgehenden Streif */
   const lage = (i, t, q) => { const r = i / 6 | 0, f = (i % 6 + r * .3) / 6, a = .04 + f * .36, h = 1.12 - .05 * r; return [a + (.17 + .11 * f) * 1.35 * t, h + ([1.02, .745, .47][r] - f * .1 - h) * t - q * .13]; };
   art("krickente", {
     name: "Krickente", latein: "Anas crecca", laenge: 36, wasser: true, gruendelt: true, linie: 1.2, kette: R, halsAb: 4.6, kopfAb: 7,
-    plus: [[12.3, 9.2, 0, 1.9, 1.5, 1.4, 1.2], [10, 8.7, .7, 2.2, 1.8, 1.4, 1.1], [9.4, 9.9, 0, 2, 1.9, 1.6, 1]],
-    schnabel: { ort: [.72, -.22], winkel: -17, laenge: 4.0, flach: true, bogen: .03, form: [[0, 1, -.8, .72, -.5], [.2, .88, -.76, .66, -.5], [.36, .55, -.68, .62, -.46], [.54, .3, -.6, .64, -.42], [.74, .17, -.52, .7, -.36], [.88, .12, -.45, .68, -.3], [.96, .03, -.38, .5, -.27], [1, -.12, -.3, .25, -.24]], farbe: (t, h, z, ob) => ob ? M("#2f3237", "#212327", t) : "#26282b" },
-    auge: { ort: [.24, .2], r: .17, farbe: "#33200f", ring: "#101a15" },
+    plus: entenkopf(R[8], R[8][2], { stirn: .10, scheitel: [-.30, .14, .92] }),
+    schnabel: { ...entenschnabel(R[8][2], { lang: 1.62, hoch: .9, breit: .86 }), farbe: (t, h, z, ob) => ob ? M("#2f3237", "#212327", t) : "#26282b" },
+    auge: { lid: { farbe: "#7a2f1c", oben: .74 }, ort: [.24, .2], r: .17, farbe: "#33200f", ring: "#101a15" },
     bein: { ort: [-2, -.6, 2.2], lauf: 2.9, dicke: .3, zehe: 3.2, farbe: "#6d6f68", schwimm: true, fuss: [-1.4, -4] },
     feder: { kopf: .36, rumpf: 1.1 },
     farbe(p) {
@@ -47,7 +47,7 @@
       ruhe: { beine: false },
       flug: { kette: [[-13.6, 4.7, 1.2], [-10.4, 4.2, 2.5], [-5.4, 3.8, 3.9], [0, 3.9, 4.2], [5, 4.6, 3.6], [8.8, 5.6, 2.6], [11.8, 6.5, 2], [14.4, 7.2, 2.1], [16.4, 7.8, 2.5]], beine: false, faecher: 24, schwanz: 7, kopf: 4 },
       schlaf: { kette: H([7.6, 4.8, 3.5], [7.6, 6.9, 2.8], [6.4, 8.3, 2.5], [5.5, 9.3, 2.5]), gier: 166, nick: -15, beine: false },
-      putzen: { kette: H([8.1, 5.3, 3.2], [9, 7.3, 2.5], [9, 8.8, 2.3], [9.4, 9.9, 2.5]), gier: -128, nick: -40, beine: false },
+      putzen: { kette: H([8.1, 5.3, 3.2], [9, 7.3, 2.5], [9, 8.8, 2.3], [9.4, 9.9, 2.5]), gier: -140, nick: -26, beine: false },
       gruendeln: { kette: H([9.1, 1.4, 2.9], [12, -.8, 2], [14.2, -2.7, 2], [15.4, -4, 2.5]), nick: 0, kopf: -42, beine: false },
     },
   });

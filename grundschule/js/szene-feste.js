@@ -58,7 +58,8 @@ function zeichne(z) {
 
 /* ---------- In der Landschaft (wird mit gespiegelt) ---------- */
 let baumLichter = [];
-function baumOrt() { const h = (st.handy ? 78 : 94) * st.s, x = st.breit * (st.handy ? .3 : .3); return { x, y: st.huegel(3, x) + 3, h }; }
+function baumOrt() { if (st.wald) return { x: st.breit * .66, y: st.wl + 2, h: (st.handy ? 58 : 66) * st.s };   // am Waldrand, unter der Leiste
+  const h = (st.handy ? 78 : 94) * st.s, x = st.breit * (st.handy ? .3 : .3); return { x, y: st.huegel(3, x) + 3, h }; }
 function land(c, z) { st = z; const w = wuerfel(12);
   if ((hat("weihnachten") || hat("advent")) && st.jahr === "winter" && !st.meer) { const { x, y, h } = baumOrt(), n = Szene.leinwand(h * 2, h * 2.4), k = n.getContext("2d"); k.scale(2, 2); Szene.fichte(k, h / 2, h * 1.1, h, [70, 96, 92], wuerfel(5), true); const L = st.h.licht; k.globalCompositeOperation = "source-atop"; k.fillStyle = css(mix(st.h.farben[2].map(v => v * .35), [10, 18, 34], .4), klemm(1 - Math.max(...L)) * .8); k.fillRect(0, 0, h, h * 2); c.drawImage(n, x - h / 2, y - h * 1.1, h, h * 1.2);
     const an = klemm(.35 + st.dunkelheit + st.h.tief * .4, 0, 1); baumLichter = []; c.save(); c.globalCompositeOperation = "lighter"; scheinC(c, x, y - h * .42, h * .95, [255, 176, 88], .30 * an * (st.dunkelheit > .2 ? 1 : .3));

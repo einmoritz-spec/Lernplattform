@@ -1,15 +1,17 @@
 /* Stockente, Männchen im Prachtkleid. 57 cm, Spannweite 90 cm */
+{
+  const K = [18, 18.2, 3.4];
 art("stockente", {
   name: "Stockente", latein: "Anas platyrhynchos", laenge: 57, wasser: true, gruendelt: true, linie: 1.7,
   /* Mittellinie von hinten nach vorn: [x, y, Halbmesser, Breite] */
-  kette: [[-22, 8.2, 1.9, 1.2], [-17, 6.4, 4.2, 1.28], [-9, 4.3, 6.9, 1.3], [0, 3.6, 7.7, 1.26], [8.5, 4.2, 6.8, 1.16], [13.4, 8, 4.6, 1.02], [15.4, 12.6, 3.15, .95], [16.6, 16.2, 3.15, .9], [18, 18.4, 3.4, .84]],
+  kette: [[-22, 8.2, 1.9, 1.2], [-17, 6.4, 4.2, 1.28], [-9, 4.3, 6.9, 1.3], [0, 3.6, 7.7, 1.26], [8.5, 4.2, 6.8, 1.16], [13.4, 8, 4.6, 1.02], [15.4, 12.5, 2.9, .95], [16.5, 15.9, 2.85, .9], [18, 18.2, 3.4, .84]],
   halsAb: 4.6, kopfAb: 7,
   /* Stirn, Wange, Scheitel; dann die Erpellocken am Bürzel */
-  plus: [[20.4, 17.4, 0, 2.6, 2.1, 1.9, 1.6], [17.2, 16.9, 1, 3, 2.4, 1.9, 1.5], [16.2, 18.4, 0, 2.6, 2.5, 2.2, 1.4],
+  plus: [...entenkopf(K, K[2], {}),
     [-22.3, 10.2, .3, 1, .55, .6, .7], [-23.4, 11, .35, .6, .6, .5, .5], [-23.8, 12, .4, .45, .62, .45, .4], [-23.3, 12.9, .45, .55, .45, .42, .4], [-22.4, 13.1, .45, .5, .4, .4, .4], [-21.7, 12.5, .45, .36, .45, .36, .4]],
-  schnabel: { ort: [.72, -.24], winkel: -17, laenge: 7.2, flach: true, bogen: .03, form: [[0, 1.6, -1.3, 1.1, -.8], [.2, 1.45, -1.25, 1.06, -.82], [.36, .95, -1.15, 1.05, -.78], [.54, .5, -1.02, 1.14, -.7], [.74, .28, -.9, 1.28, -.6], [.88, .2, -.78, 1.24, -.5], [.96, .05, -.66, .92, -.45], [1, -.2, -.5, .45, -.4]],
-    farbe: (t, h, z, ob) => { const c = ob ? M("#aa9a38", "#8a872e", weich(.6, 1, h) * .55 + weich(.25, .1, t) * .3) : "#9c8a38"; return t > .92 && Math.abs(z) < .55 ? "#24231d" : ob && oval(.43, .74, .035, .1, t, h) > .5 ? "#3a3715" : c; } },
-  auge: { ort: [.22, .2], r: .15, farbe: "#33200f", ring: "#0c1a14" },
+  schnabel: { ...entenschnabel(K[2], { lang: 1.92, breit: 1.02 }),
+    farbe: (t, h, z, ob) => { const c = ob ? M("#aa9a38", "#8a872e", weich(.6, 1, h) * .55 + weich(.25, .1, t) * .3) : "#9c8a38"; return t > .92 && Math.abs(z) < .55 ? "#24231d" : c; } },
+  auge: { lid: { farbe: "#0e3327", oben: .74 }, ort: [.22, .2], r: .155, farbe: "#33200f", ring: "#0c1a14" },
   bein: { ort: [-3, -1, 3.5], lauf: 4.5, dicke: .45, zehe: 5, farbe: "#d9682a", schwimm: true, fuss: [-2, -6] },
   feder: { kopf: .55, rumpf: 1.75 }, streu: .07,
   farbe(p) {
@@ -48,11 +50,12 @@ art("stockente", {
     gruendeln: { kette: [[-22, 8.2, 1.9], [-17, 6.4, 4.2], [-9, 4.3, 6.9], [0, 3.6, 7.7], [8.5, 4.2, 6.8], [14.6, 2.2, 4.3], [19.6, -1.2, 2.8], [23.4, -4.4, 2.8], [25.4, -6.6, 3.4]], nick: 0, kopf: -42, beine: false },
   },
 });
+}
 /* Weibchen: braun geschuppt, dunkler Augenstreif, Schnabel orange mit dunklem Sattel */
 art("stockente-w", {
-  ...ARTEN.stockente, name: "Stockente Weibchen", laenge: 54, schlag: { amp: 33, hub: 3, falte: 34 }, plus: ARTEN.stockente.plus.slice(0, 3),
+  ...ARTEN.stockente, name: "Stockente Weibchen", laenge: 54, schlag: { amp: 33, hub: 3, falte: 34 }, plus: ARTEN.stockente.plus.slice(0, 4),
   schnabel: { ...ARTEN.stockente.schnabel, farbe: (t, h, z, ob) => { const f = weich(.42, .7, h + .12 * Math.sin(t * 21)) * (ob ? 1 : 0) * (1 - weich(.72, .9, t)); return t > .93 && Math.abs(z) < .5 ? "#3a2f22" : M(M("#b9692c", "#a35f30", t), "#3b372c", f * .9); } },
-  auge: { ort: [.22, .2], r: .15, farbe: "#33200f", ring: "#2a2018" },
+  auge: { lid: { farbe: "#8a7355", oben: .74 }, ort: [.22, .2], r: .155, farbe: "#33200f", ring: "#2a2018" },
   farbe(p) {
     const { x, y, s, v, kx, ky, w } = p;
     if (s > .72) { const k = weich(.5, .68, ky + kx * .16), a = linie([[-1.3, .1], [-.3, .22], [.9, -.02]], kx, ky, .12), h = weich(.0, -.7, ky);
