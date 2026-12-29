@@ -55,13 +55,13 @@ function licht(d, jahr) {
 }
 
 /* ---------- Aufbau ---------- */
-let aktiv = false, breit = 0, hoch = 0, sicht = 0, dpr = 1, dunkel = false, st = null, el, hi, ge, wo, la, le, cx, teilchen = [];
+let aktiv = false, breit = 0, hoch = 0, sicht = 0, dpr = 1, dunkel = false, st = null, el, hi, ge, wo, la, ti, le, cx, tx, teilchen = [];
 const zustand = () => st;
 function baue() {
   if (el) return;
   el = document.createElement("div"); el.id = "szHimmel"; el.setAttribute("aria-hidden", "true");
-  el.innerHTML = `<canvas class="sz-hi"></canvas><canvas class="sz-ge"></canvas><canvas class="sz-wo"></canvas><canvas class="sz-la"></canvas><div class="sz-aus"></div><div class="sz-korn"></div><canvas class="sz-le"></canvas>`;
-  [hi, ge, wo, la, le] = $$("canvas", el); cx = le.getContext("2d");
+  el.innerHTML = `<canvas class="sz-hi"></canvas><canvas class="sz-ge"></canvas><canvas class="sz-wo"></canvas><canvas class="sz-la"></canvas><div class="sz-aus"></div><div class="sz-korn"></div><canvas class="sz-ti"></canvas><canvas class="sz-le"></canvas>`;
+  [hi, ge, wo, la, ti, le] = $$("canvas", el); cx = le.getContext("2d"); tx = ti.getContext("2d");
 }
 const masse = (c, b, h) => { b = Math.round(b); h = Math.round(h); if (c.width !== b || c.height !== h) { c.width = b; c.height = h; return true; } };
 
@@ -72,6 +72,14 @@ const masseSeite = () => { le.style.height = fern.matches ? "100lvh" : "100vh"; 
    Suche, Fächer und Karten liegen auf dieser Fläche. held = Höhe der Wasserlinie */
 const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return !!JSON.parse(localStorage.getItem("gsp.start"))?.reihe && (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
 const held = () => breit <= 560 ? Math.round(klemm(sicht * (!$(".st-ohne") || kurz() ? .305 : .4), 228, 380)) : 0;
+/* Vögel, Pfähle, Ast und bewegte Zeichen der Feste gehören zur Landschaft. Am Handy liegen sie deshalb auf einer eigenen Ebene (ti), die der
+   Browser mit der Seite scrollt. Auf der stehenden Ebene (le) kämen sie beim Wischen immer ein paar Bilder zu spät. le behält Schnee, Laub, Konfetti.
+   Die Ebene reicht bis unter die Fächer (dort sitzen Vögel), aber nie über das Seitenende hinaus. tief = ihre Höhe, 0 = nicht in Gebrauch */
+let tief = 0;
+function ebene() {
+  const s = $(".st-seite"); tief = st.held ? Math.round(Math.max(hoch, Math.min(sicht, s ? s.getBoundingClientRect().bottom + scrollY : 0))) : 0;
+  ti.style.height = tief + "px"; masse(ti, tief ? breit * dpr : 1, tief ? tief * dpr : 1); tx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
 function zeichne() {
   if (!aktiv) return; baue(); if (!el.isConnected) document.body.prepend(el);
   const d = jetzt(), jahr = E.jahr ? JAHR[d.getMonth()] : null, feste = window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : [];
@@ -86,7 +94,7 @@ function zeichne() {
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht); document.body.classList.toggle("sz-ruhe", !bewegt());
   lage(); bahn(); if (!st.schlicht) himmel(); auslauf(); ton(); rand();
-  window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); kappenBauen(); arbeit(malen()); start();
+  window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start();
 }
 /* Alles Aufwendige läuft in kurzen Stücken neben der Seite her: erst stehen Himmel und Inhalt, dann blendet die Landschaft ein */
 let dran = null, wartet = false; const kanal = new MessageChannel();
@@ -468,16 +476,20 @@ function zuschneien(k, t) { if (k.jahr !== "winter" || k.wach === undefined || t
 
 /* ---------- Bild für Bild ---------- */
 const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let neuschnee = 0, nk = 0, lauf = 0, reih = 0, vorher = 0, frisch = true;
+/* Was in der Landschaft lebt, in Seitenkoordinaten */
+function landschaft(c, dt, t, B) {
+  if (tief) c.clearRect(0, 0, breit, tief); c.save();
+  /* Sterne funkeln, das Licht glitzert auf dem Wasser */
+  if (bereit && st.jahr && st.zeit && !st.dunkel && !st.wiese) glitzer(c, t);
+  if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
+  if (bereit) { window.SzPflanzen?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
+}
 function bild(t) {
   lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
   c.clearRect(0, 0, breit, sicht); const soll = wieViele(), wi = winde(t), faelle = teilchen.filter(p => !p.frei).length;
   if (faelle < soll) for (let i = faelle; i < soll; i++) teilchen.push(neu(!frisch)); if (soll) frisch = false;
   const B = bewegt();
-  const weit = st.held ? scrollY : 0; c.save(); c.translate(0, -weit);
-  /* Sterne funkeln, das Licht glitzert auf dem Wasser */
-  if (bereit && st.jahr && st.zeit && !st.dunkel && !st.wiese) glitzer(c, t);
-  if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
-  if (bereit && weit < hoch) { window.SzPflanzen?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
+  if (!tief || scrollY < tief) landschaft(tief ? tx : c, dt, t, B);
   const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = sicht + (st.jahr ? 4 : 20), fl = flocke();
   if (zeiger) { for (const o of orte) schieben(o, zeiger, t); zeiger.ax = zeiger.x; zeiger.ay = zeiger.y; }
   for (const o of orte) if (o.k.jahr === "winter" && t - o.k.wach < 260) rutschen(o, t);
@@ -520,7 +532,7 @@ document.addEventListener("pointerdown", e => {
 let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() => { if (!st) return; const [b, h] = masseSeite(); if (b !== breit || h !== sicht) zeichne(); }, 120); });
 setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);
 /* Seite hat neue Teile (Widgets, „Weiterarbeiten“): Schnee, Zeichen und Schriftfarbe nachziehen */
-function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
+function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); ebene(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
 const leeren = () => { sichern(); teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
 function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true;
   /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
