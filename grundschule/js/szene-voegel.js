@@ -28,7 +28,13 @@ function getoent(b) {
 }
 /* Länge in Bildpunkten bei Maß 1. Bis zur Stockente (55 cm = 70) fast im echten Verhältnis: Zaunkönig 18, Eisvogel 29, Amsel 38. Darüber etwas gestaucht: Reiher 97, Schwan 130 */
 const laenge = id => 70 * (ART[id].cm / 55) ** (ART[id].cm < 55 ? .8 : .62);
-const kleid = (id, f, d) => { const m = d.getMonth() + 1; if (id === "star" && (m > 8 || m < 3)) return "star-winter"; if (id === "lachmoewe" && (m > 7 || m < 3)) return "lachmoewe-winter"; return f === "w" && IDX[id + "-w"] ? id + "-w" : id; };
+/* Welches Kleid ein Vogel heute trägt: Bild <id>[-w][-<kleid>]. Monate stehen in tools/voegel/kleider.json. Im Monat der Umfärbung (1) wechselt jeder Vogel an seinem eigenen Tag, i = der wievielte der Gruppe. Fehlt das Bild, bleibt es beim gewöhnlichen Kleid */
+function anteil(j, d) { const m = d.getMonth(); if (j[m] !== "1") return j[m] / 2; let a = 0, b = 0; while (a < 12 && j[(m - a + 12) % 12] === "1") a++; while (b < 12 && j[(m + b) % 12] === "1") b++; const v = j[(m - a + 24) % 12] / 2, n = j[(m + b) % 12] / 2, q = (a - 1 + (d.getDate() - .5) / new Date(d.getFullYear(), m + 1, 0).getDate()) / (a + b - 1); return v === n ? .5 : misch(v, n, q); }
+function kleid(id, f, d, i = 0) {
+  const w = f === "w" && IDX?.[id + "-w"], n = id + (w ? "-w" : "");
+  for (const [k, wer, j] of ART[id].kl || []) if ((!wer || wer === (w ? "w" : "m")) && IDX?.[n + "-" + k]) { const a = anteil(j, d); if (a > 0 && wurf(id, k, f, i)() < a) return n + "-" + k; }
+  return n;
+}
 
 /* ---------- Tageslauf ---------- */
 const PH = ["daemmerung", "morgen", "tag", "abend", "nacht"];
@@ -125,7 +131,7 @@ function wasser(r, id, ms, dauer, k) {
   const alle = kueken ? [...kl.map(f => ({ f })), ...Array.from({ length: kueken }, () => ({ k: 1 }))] : kl.map(f => ({ f }));
   const versatz = alle.map(() => [r() - .5, r() - .5]);
   alle.forEach((e, i) => {
-    const q = wurf(id, ms, i), b = blatt(e.k ? "kueken" : kleid(id, e.f, d)); if (!b) return; const m = { id: e.k ? "stockente" : id, f: e.k ? "" : e.f, b, S: [], fx: [], t: 0, ph: q(), nass: true, g: e.k ? .3 + q() * .03 : e.f === "w" ? .95 : 1, muede: nachts || q() < .16, tempo: e.k ? 1.12 : 1 }; if (e.k) m.kueken = true;
+    const q = wurf(id, ms, i), b = blatt(e.k ? "kueken" : kleid(id, e.f, d, i)); if (!b) return; const m = { id: e.k ? "stockente" : id, f: e.k ? "" : e.f, b, S: [], fx: [], t: 0, ph: q(), nass: true, g: e.k ? .3 + q() * .03 : e.f === "w" ? .95 : 1, muede: nachts || q() < .16, tempo: e.k ? 1.12 : 1 }; if (e.k) m.kueken = true;
     /* Platz in der Gruppe: Paare nebeneinander, Küken als Kette dahinter */
     const reihe = i >> 1, ox = e.k ? 0 : (i % 2 ? 1 : 0) * (102 + q() * 16) * s * laenge(id) / 81 + reihe * 235 * s * laenge(id) / 81, oy = e.k ? 0 : ((i % 2 ? 1 : -.2) * 7 + reihe * 5 * (i % 2 ? -1 : 1)) * s, spaet = e.k ? .5 + i * .22 : i * zw(q, .5, 1.1);
     const ort = (P, vonRechts) => e.k ? { x: P.x + (vonRechts ? 1 : -1) * (44 + (i - 1) * 15 + versatz[i][0] * 9) * s, y: P.y + ((i % 3) - .8 + versatz[i][1] * .8) * 6.5 * s } : { x: P.x + ox, y: Math.min(P.y + oy, st.wl + D * .8) };
@@ -166,7 +172,7 @@ const GRUPPE = { schwanzmeise: 5, haussperling: 3, erlenzeisig: 3, seidenschwanz
 function sitzbesuch(r, id, ort, ms, dauer, k) {
   let P = plaetze(ort); if (!P.length) return null; P = P.filter((_, i) => P.length < 4 || i % 2 === (k.teil || 0)); const d = new Date(ms), n = Math.min(P.length, GRUPPE[id] || (ALLEIN.test(id) ? 1 : r() < (ART[id].f ? .5 : .25) ? 2 : 1), st.handy ? 2 : 5), kl = paarung(r, id, n), von = r() < .5, M = [], start = Math.floor(r() * P.length), gross = ART[id].cm > 40, ab = zw(r, 0, dauer * .12), lang = ort === "p" || ort === "z" || gross ? dauer * .8 : zw(r, .5, .78) * dauer;
   kl.forEach((f, i) => {
-    const q = wurf(id, ms, i, ort), b = blatt(kleid(id, n === 1 && ART[id].f && q() < .4 ? (f = "w") : f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: ab + i * zw(q, .4, 1.6), ph: q(), g: 1, nur: ort }; let p = P[(start + i) % P.length], platz = 0; const o = p.p(); if (!o) return;
+    const q = wurf(id, ms, i, ort), b = blatt(kleid(id, n === 1 && ART[id].f && q() < .4 ? (f = "w") : f, d, i)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: ab + i * zw(q, .4, 1.6), ph: q(), g: 1, nur: ort }; let p = P[(start + i) % P.length], platz = 0; const o = p.p(); if (!o) return;
     const re = ort === "a" && ast.rechts ? true : von; m.re = re; const s = p.m(); if (!flug(m, rand(q, re, Math.max(40, o.y - 170), o.y - 10), p.p, { s0: s * .85, s1: s, an: true, zuMitte: true, hoch: 20 })) return;
     const ende = ab + lang;
     if (id === "kormoran" && ort === "p") kormoranTrocknet(m, q, ende - m.t, p); else if (id === "eisvogel" && ort === "p") eisvogel(m, q, ende, p, ms);
@@ -204,7 +210,7 @@ function stehe(m, r, d, ms, nass) {
 }
 /* Reiher am See: steht im flachen Wasser vor der Böschung */
 function uferbesuch(r, id, ms, dauer) {
-  const d = new Date(ms), b = blatt(id), links = r() < .5, B = st.breit; if (!b) return null; const u = links ? zw(r, .17, .25) : zw(r, .69, .75), x = B * (st.handy ? links ? .2 : .72 : u), y = Math.min(st.ufer(x) - 7 * st.s, st.wl + (st.hoch - st.wl) * (st.held ? .34 : .72)), m = { id, f: "", b, S: [], fx: [], t: zw(r, 0, 20), ph: r(), g: .95, re: links }; if (y < st.wl + 8) return null; m.x = x; m.y = y; m.s = tiefe(y) * m.g;
+  const d = new Date(ms), b = blatt(kleid(id, "", d)), links = r() < .5, B = st.breit; if (!b) return null; const u = links ? zw(r, .17, .25) : zw(r, .69, .75), x = B * (st.handy ? links ? .2 : .72 : u), y = Math.min(st.ufer(x) - 7 * st.s, st.wl + (st.hoch - st.wl) * (st.held ? .34 : .72)), m = { id, f: "", b, S: [], fx: [], t: zw(r, 0, 20), ph: r(), g: .95, re: links }; if (y < st.wl + 8) return null; m.x = x; m.y = y; m.s = tiefe(y) * m.g;
   flug(m, rand(r, links, st.wl * .3, st.wl * .6), { x, y: y + 9 * m.s }, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); ringe(m, m.t, x, y, .8, 3); const ende = dauer * zw(r, .7, .9); while (m.t < ende) { stehe(m, r, zw(r, 14, 40), ms, true); if (m.t < ende - 30 && r() < .7) { const zx = klemm(m.x + zw(r, 12, 30) * (r() < .5 ? 1 : -1), B * .15, B * .8), zy = Math.min(m.y, st.ufer(zx) - 6 * st.s), n = m.S.length; ringe(m, m.t + .6, m.x, m.y, .5); ringe(m, m.t + 1.9, zx, zy, .5); gehe(m, r, zx, zy, true); const z = m.S[n]?.z; if (z) m.S[n].z = u => ({ ...z(u), boden: false, wat: 9 * m.s }); } }
   flug(m, { x: m.x, y: m.y + 9 * m.s }, rand(r, !m.re, st.wl * .2, st.wl * .45), { s0: m.s, s1: m.s * .75, ab: true, vonMitte: true }); return [m];
 }
@@ -213,7 +219,7 @@ function wiesenbesuch(r, id, ms, dauer) {
   const lage = f => x => misch(st.wl, st.boden(x), f), f0 = zw(r, gross ? .3 : .45, gross ? .62 : .8), x0 = zw(r, .2, .5) * B, xl = B * (st.handy ? .1 : .14), xr = B * (st.handy ? .6 : .63);
   const trocken = (x, y, vor) => { const c = st.bach?.(y); if (!c) return x; const w = c.b / 2 + 16; return Math.abs(x - c.x) < w ? c.x + (x < c.x ? -w : w) : x; };
   kl.forEach((f, i) => {
-    const q = wurf(id, ms, i, "b"), b = blatt(kleid(id, f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: zw(q, 0, 4) + i * .9, ph: q(), g: f === "w" ? .94 : 1, re: von }, ziel = (cx, k) => { const ff = klemm(f0 + ((i * 37 % 10) / 10 - .45) * .3 + zw(q, -.05, .05), .16, .86); let x = klemm(cx + (i - (n - 1) / 2) * zw(q, 34, 52) * (gross ? 1.8 : .85) * tiefe(lage(ff)(cx)) + zw(q, -10, 10), xl, xr), y = lage(ff)(x); x = trocken(x, y); return { x, y }; }; let c = x0; const z = ziel(c); Object.assign(m, z); m.s = tiefe(z.y) * m.g;
+    const q = wurf(id, ms, i, "b"), b = blatt(kleid(id, f, d, i)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: zw(q, 0, 4) + i * .9, ph: q(), g: f === "w" ? .94 : 1, re: von }, ziel = (cx, k) => { const ff = klemm(f0 + ((i * 37 % 10) / 10 - .45) * .3 + zw(q, -.05, .05), .16, .86); let x = klemm(cx + (i - (n - 1) / 2) * zw(q, 34, 52) * (gross ? 1.8 : .85) * tiefe(lage(ff)(cx)) + zw(q, -10, 10), xl, xr), y = lage(ff)(x); x = trocken(x, y); return { x, y }; }; let c = x0; const z = ziel(c); Object.assign(m, z); m.s = tiefe(z.y) * m.g;
     flug(m, rand(q, von, st.wl * .35, st.wl * .75), z, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); const ende = dauer * zw(q, .82, .88); const g = wurf(id, ms, "gruppe");
     while (m.t < ende) { stehe(m, q, zw(q, 4, gross ? 16 : 7), ms); if (m.t < ende - 12) { c = klemm(x0 + zw(g, -.16, .16) * B, xl, xr); const w = ziel(c), s = st.bach?.(m.y), quer = s && (w.x < s.x) !== (m.x < s.x); gehe(m, q, quer ? klemm(m.x + zw(q, -30, 30), xl, xr) : w.x, quer ? m.y : w.y, gross); if (quer) { const x = trocken(m.x, m.y); if (x !== m.x) gehe(m, q, x, m.y, gross); } } }
     flug(m, { x: m.x, y: m.y }, rand(wurf(ms, id, "raus", i), !von, st.wl * .2, st.wl * .5), { s0: m.s, s1: m.s * .7, ab: true, vonMitte: true }); M.push(m);
@@ -393,5 +399,5 @@ async function portraet(ziel, id, f) {
 }
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
-return { ART, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, besuch, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: lage(m, m.u) })), sicht: () => sicht, bilder: blaetter };
+return { ART, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, besuch, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: lage(m, m.u) })), sicht: () => sicht, bilder: blaetter };
 })();
