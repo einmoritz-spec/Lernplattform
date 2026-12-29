@@ -2,7 +2,7 @@
 const d = [58, 48, 42], b = [96, 80, 66];
 module.exports = {
   laenge_cm: 14, sparen: 1.5, feder: 1, farbtreue: 1, unruhe: 1,
-  gestalt: { rumpf: [1, 1, 1], haltung: 0, kopf: 1, hals: [0, 0], nacken: 0, ruecken: .7, kehle: .7, scheitel: 0, stirn: 0, haube: 0, haubeauf: 1, bein: 1, beindicke: 1, kralle: 1, zehe: 1, borsten: 0 },
+  gestalt: { rumpf: [1, 1, 1], haltung: 0, kopf: 1, hals: [0, 0], nacken: 0, ruecken: .7, kehle: .7, scheitel: 0, stirn: 0, haube: 0, haubeauf: 1, haubespitz: 0, bein: 1, beindicke: 1, kralle: 1, zehe: 1, borsten: 0 },
   schwanz: { l: 1, b: 1, winkel: -45, kerbe: 0, stufe: 0, spiess: 0 },
   fluegel: { l: 1, spitz: 0, g: 1 },
   schnabel: { l: 1, h: 1, b: 1, kegel: 0, bogen: 0, haken: 0, kreuz: 0, oben: [52, 42, 38], unten: [120, 96, 78] },
