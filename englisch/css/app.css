@@ -2131,3 +2131,17 @@ button.chip.used{cursor:default}
   .hero-actions .continue{font-size:13px;padding-inline:2px}
 }
 .item>div{min-width:0}
+
+/* Themenwortschatz: kleines Bild links in der Karte */
+.ar-grid:has(.mit-bild){grid-template-columns:repeat(auto-fill,minmax(min(248px,100%),1fr))}
+.ar-card.mit-bild{flex-direction:row;align-items:center;gap:13px;min-height:0;padding:10px 13px 10px 10px}
+.ar-bild{flex:none;width:72px;height:72px;border-radius:11px;display:block}
+.ar-tx{flex:1;min-width:0;align-self:stretch;display:flex;flex-direction:column;gap:2px;padding-top:2px}
+.mit-bild .ar-top b{font-size:15.5px;line-height:1.22;min-width:0;overflow-wrap:break-word;hyphens:auto}
+.mit-bild .ar-seg{padding-top:7px}
+.mit-bild .ar-meta{margin-top:3px}
+@media (max-width:700px){
+  .ar-grid:has(.mit-bild){grid-template-columns:minmax(0,1fr)}
+  .ar-card.mit-bild{padding:8px 12px 8px 8px;gap:12px}
+  .ar-bild{width:58px;height:58px;border-radius:10px}
+}
