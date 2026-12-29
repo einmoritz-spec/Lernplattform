@@ -4,7 +4,7 @@ Ein einzelner Vogel, von Grund auf neu, unabhängig von `tools/voegel/`. Er wird
 
 | Datei | Zweck |
 |---|---|
-| `form.js` | Körper als verschmolzene Ellipsoide, setzt rund 7700 Federn mit Farbe, Wuchsrichtung und Bänderung. `node form.js` schreibt `zaunkoenig.bin` |
+| `form.js` | Körper als verschmolzene Ellipsoide, setzt rund 7600 Federn mit Farbe, Wuchsrichtung und Bänderung. `node form.js` schreibt `zaunkoenig.bin` |
 | `federbild.py` | zeichnet das Federbild mit einzelnen Federästen, schreibt `federn.webp` |
 | `zaunkoenig.js` | Zeichnen: `Zaunkoenig.bild(gl, bin, federbild)`, `.haltung()` |
 | `verhalten.js` | Bewegung: `Zaunkoenig.leben(saat)`, `.weiter(sekunden)`, `.tu("singen")` |

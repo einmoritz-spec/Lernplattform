@@ -1,4 +1,4 @@
-/* Zaunkönig, Schritt 1: Körper formen und rund 9000 Federn setzen.
+/* Zaunkönig, Schritt 1: Körper formen und rund 7600 Federn setzen.
    node form.js  schreibt zaunkoenig.bin. Alles hier ist selbst gerechnet, es steckt kein Foto darin.
    Maße in cm, Ruhehaltung: Blick nach +x, oben +y, rechte Seite des Vogels +z, Boden y = 0. */
 "use strict";
@@ -15,9 +15,10 @@ const TEILE = [
   [[1.02, 3.55, 0], [1.50, 1.46, 1.50], 20, .5],     // Brust
   [[.62, 4.22, 0], [1.50, 1.12, 1.22], 34, .5],      // Nacken und Schultern
   [[1.46, 5.06, 0], [1.16, .96, .98], 6, .42],       // Kopf
+  [[1.50, 5.40, 0], [.82, .54, .84], 0, .25],        // Schädeldach, breit über den Augen
   [[1.72, 4.78, 0], [.80, .72, .84], 0, .3],         // Wangen und Kehle
   [[2.30, 5.48, 0], [.52, .33, .35], -6, .28],       // Stirn zum Schnabel
-  [[2.26, 5.20, 0], [.48, .30, .32], 16, .25],       // Kinn
+  [[2.34, 5.20, 0], [.50, .30, .32], 16, .25],       // Kinn
   [[-1.45, 3.42, 0], [.95, .86, .86], -20, .5],      // Bürzel
   [[-2.12, 3.90, 0], [1.12, .50, .46], -37, .24],     // Schwanzwurzel mit Decken
   [[-1.80, 3.10, 0], [1.0, .62, .60], -38, .4],      // Unterschwanzdecken
@@ -28,7 +29,9 @@ function ellipsoid(p, [m, r, g]) { const w = g * Math.PI / 180, c = Math.cos(w),
 const weich = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 function hose(p, i) { const { knie: a, ferse: b } = BEINE[i], ab = plus(b, a, -1), t = Math.min(1, Math.max(0, pkt(plus(p, a, -1), ab) / pkt(ab, ab))); return laenge(plus(p, plus(a, ab, t), -1)) - mi(.62, .115, Math.pow(t, .8)); }
 function rumpf(p) { let d = 9; for (const t of TEILE) d = weich(d, ellipsoid(p, t), t[3] * 1.6); return d; }
-const AUGE = [1.90, 5.45, .80]; // wird unten an die Haut gerückt
+const AUGE = [1.92, 5.43, .86]; // Punkt auf der Haut, wird unten genau angelegt
+/* Schnabel: Mundspalte y, halbe Breite b, Höhe oben o und unten u bei x (Mundwinkel 2.68, Spitze 3.93). Steht gleich in zaunkoenig.js */
+const horn = x => { const r = Math.max(0, 3.93 - x), y = 5.56 - .29 * Math.pow(r / 1.25, 2.6); return { y, q: 1.6 + 7 * auf(3.12, 2.80, x), b: .15 * Math.pow(r / .84, .9) + .23 * auf(3.05, 2.62, x) + .006, o: 5.565 + .105 * Math.sqrt(r) - y, u: Math.max(.004, y - 5.555 + .225 * Math.pow(r / .84, 1.3)) }; };
 function koerper(p) { let d = rumpf(p); /* leichte Augenmulde */ const e = Math.hypot(p[0] - AUGE[0], p[1] - AUGE[1], Math.abs(p[2]) - AUGE[2]); d += .05 * Math.exp(-e * e * 14); return Math.min(weich(d, hose(p, 0), .35), weich(d, hose(p, 1), .35)); }
 const steil = (p, f = koerper) => { const e = .004; return eins([f([p[0] + e, p[1], p[2]]) - f([p[0] - e, p[1], p[2]]), f([p[0], p[1] + e, p[2]]) - f([p[0], p[1] - e, p[2]]), f([p[0], p[1], p[2] + e]) - f([p[0], p[1], p[2] - e])]); };
 const andrücken = (p, f = koerper) => { for (let i = 0; i < 6; i++) p = plus(p, steil(p, f), -f(p)); return p; };
@@ -73,19 +76,19 @@ function gefieder(p, n) {
     const strich = Math.exp(-Math.pow((dy + .02 - .06 * dx + .05 * auf(0, -1.2, dx)) / .085, 2)) * auf(-1.05, -.35, dx) * auf(.62, .2, dx);
     k = mi3(k, [68, 50, 39], strich * .85); k = mi3(k, [204, 191, 170], Math.min(1, streif * (.50 + .5 * zz()) * mi(.45, 1, auf(.25, -.12, dx)))); kb *= 1 - streif * .9;
     // heller, feiner Federring
-    const e = Math.hypot(dx, dy, z - AUGE[2]); k = mi3(k, [168, 150, 128], auf(.275, .205, e) * .6);
+    const e = Math.hypot(dx, dy, z - AUGE[2]); k = mi3(k, [168, 150, 128], auf(.31, .23, e) * .75);
     f = mi3(f, k, kopf); band = mi(band, kb, kopf);
   }
   const h = 1 + r1 * .16 + r2 * .07; f = f.map((c, i) => Math.max(0, Math.min(255, c * h * (1 + (i - 1) * r2 * .05))));
   return { f, band: Math.min(1, band), frequenz, fleck };
 }
 function groesse(p) { // Länge der Feder in cm
-  const b = Math.hypot(p[0] - 2.75, p[1] - 5.42, p[2]), e = Math.hypot(p[0] - AUGE[0], p[1] - AUGE[1], Math.abs(p[2]) - AUGE[2]);
+  const b = Math.hypot(p[0] - 2.85, p[1] - 5.46, p[2]), e = Math.hypot(p[0] - AUGE[0], p[1] - AUGE[1], Math.abs(p[2]) - AUGE[2]);
   let l = mi(.12, .36, auf(.05, 1.6, b)); l = mi(l, .86, auf(1.5, 3.1, b)); l *= mi(.42, 1, auf(.17, .55, e));
   const h = Math.min(hose(p, 0), hose(p, 1)); if (h < .05) l = Math.min(l, .42); const s = auf(-.2, .9, pkt(plus(p, SCHWANZ0, -1), SCHWANZR)); return l * mi(1, 1.12, s);
 }
 function strich(p, n) { // Wuchsrichtung
-  const schnabel = plus(p, [2.90, 5.40, 0], -1), b = laenge(schnabel);
+  const schnabel = plus(p, [2.95, 5.46, 0], -1), b = laenge(schnabel);
   let d = mi3(eins(schnabel), eins([-1, -.30, 0]), auf(.9, 3.3, b) * .92);
   if (p[1] < 3.2) d = plus(d, [0, -.28, 0]);
   const s = auf(-.3, .6, pkt(plus(p, SCHWANZ0, -1), SCHWANZR)); d = mi3(d, SCHWANZR, s);
@@ -116,7 +119,8 @@ function schatten(p, n) { // wie viel Himmel sieht diese Stelle
 }
 if (require.main === module) {
   // Auge an die Haut rücken
-  const a0 = andrücken([AUGE[0], AUGE[1], 1.2], rumpf); AUGE[2] = a0[2] - .122;
+  { let z = 1.4; while (rumpf([AUGE[0], AUGE[1], z]) > 0) z -= .001; AUGE[2] = z; }
+  const an = steil(AUGE, rumpf), blick = eins([an[0] * .9, an[1] * .92, an[2]]), AR = .27, mitte = plus(AUGE, blick, .080 - AR); // große Kugel, von der nur eine flache Kappe herausschaut
   const haut = netz(p => koerper(p) + .075, .13);
   const { V, D } = netz(koerper, .10);
   // Federn: Kandidaten auf dem Netz, Mindestabstand nach Federlänge
@@ -126,21 +130,21 @@ if (require.main === module) {
     const r = zz() * sum; let lo = 0, hi = fl.length - 1; while (lo < hi) { const m = lo + hi >> 1; fl[m] < r ? lo = m + 1 : hi = m; }
     let s = zz(), t = zz(); if (s + t > 1) { s = 1 - s; t = 1 - t; } const [a, b, c] = [0, 1, 2].map(i => V[D[lo * 3 + i]]); let p = [0, 1, 2].map(i => a[i] + (b[i] - a[i]) * s + (c[i] - a[i]) * t);
     p = plus(p, steil(p), -koerper(p));
-    if (Math.hypot(p[0] - AUGE[0], p[1] - AUGE[1], Math.abs(p[2]) - AUGE[2]) < .180) continue; if (p[0] > 2.60 && Math.hypot(p[1] - 5.40, p[2]) < .14) continue;
+    if (Math.hypot(p[0] - AUGE[0], p[1] - AUGE[1], Math.abs(p[2]) - AUGE[2]) < .170) continue; if (p[0] > 2.64) { const s = horn(p[0]); const k = Math.pow(Math.max(0, 1 - (p[2] / s.b) ** 2), s.q / 2) * .9; if (Math.abs(p[2]) < s.b && p[1] < s.y + s.o * k + .012 && p[1] > s.y - s.u * k * .75) continue; }
     if (p[0] < -2.2 && p[1] > 3.5 && strich(p, steil(p)).stumpf > .42) continue; const L = groesse(p), ab = .028 + L * .066, c0 = p.map(x => Math.floor(x / zell)); let ok = true;
     for (let x = -1; ok && x <= 1; x++) for (let y = -1; ok && y <= 1; y++) for (let z = -1; ok && z <= 1; z++) { const l = G.get(key(c0[0] + x, c0[1] + y, c0[2] + z)); if (l) for (const q of l) if ((q[0] - p[0]) ** 2 + (q[1] - p[1]) ** 2 + (q[2] - p[2]) ** 2 < ab * ab) { ok = false; break; } }
     if (!ok) continue; const k = key(...c0); (G.get(k) || G.set(k, []).get(k)).push(p); F.push([p, L]);
   }
   for (let i = F.length - 1; i > 0; i--) { const j = Math.floor(zz() * (i + 1));[F[i], F[j]] = [F[j], F[i]]; }
-  const B = 32, buf = Buffer.alloc(16 + F.length * B + haut.V.length * 16 + haut.D.length * 2); buf.writeUInt32LE(F.length, 0); buf.writeUInt32LE(haut.V.length, 4); buf.writeUInt32LE(haut.D.length, 8); buf.writeFloatLE(AUGE[2], 12);
+  const B = 32, buf = Buffer.alloc(40 + F.length * B + haut.V.length * 16 + haut.D.length * 2); buf.writeUInt32LE(F.length, 0); buf.writeUInt32LE(haut.V.length, 4); buf.writeUInt32LE(haut.D.length, 8); [...mitte, ...blick].forEach((x, i) => buf.writeFloatLE(x, 12 + i * 4));
   const s8 = x => Math.max(-127, Math.min(127, Math.round(x * 127))), u8 = x => Math.max(0, Math.min(255, Math.round(x))), s16 = x => Math.max(-32767, Math.min(32767, Math.round(x * 4000)));
-  F.forEach(([p, L], i) => { const o = 16 + i * B, n = steil(p); let d = strich(p, n); const q = kreuz(n, d), w = (zz() - .5) * .34; d = eins(plus(d, q, w)); const g = gefieder(p, n), [kn, ge] = knochen(p), ao = schatten(p, n);
+  F.forEach(([p, L], i) => { const o = 40 + i * B, n = steil(p); let d = strich(p, n); const q = kreuz(n, d), w = (zz() - .5) * .34; d = eins(plus(d, q, w)); const g = gefieder(p, n), [kn, ge] = knochen(p), ao = schatten(p, n);
     const ende = plus(p, d, L * .8), faellt = Math.min(.9, Math.max(-.3, koerper(ende) / L)); // so stark krümmt sich der Körper unter der Feder weg
     const wb = laenge(plus(p, [2.75, 5.42, 0], -1)) * 3.9 + rauschen(p, 1.7) * 1.3 + rauschen(p, 4.5) * 1.1 + zz() * .36, phase = wb - Math.floor(wb), kehle = auf(4.95, 4.3, p[1]) * auf(1.3, 2.1, p[0]) * auf(3.3, 4.1, p[1]) , kinn = auf(2.0, 2.5, p[0]) * auf(5.22, 5.02, p[1]);
     buf.writeInt16LE(s16(p[0]), o); buf.writeInt16LE(s16(p[1]), o + 2); buf.writeInt16LE(s16(p[2]), o + 4); buf.writeInt16LE(s16(L), o + 6);
     [...n.map(s8), s8(faellt)].forEach((x, k) => buf.writeInt8(x, o + 8 + k)); [...d.map(s8), s8(zz() * 2 - 1)].forEach((x, k) => buf.writeInt8(x, o + 12 + k));
     [...g.f, g.band * 255, kn, ge * 255, ao * 255, zz() * 255, phase * 255, g.fleck * 255, kehle * 255, kinn * 255].map(u8).forEach((x, k) => buf.writeUInt8(x, o + 16 + k)); });
-  let o = 16 + F.length * B; for (const p of haut.V) { const n = steil(p), g = gefieder(p, n), [kn, ge] = knochen(p);[...p].forEach((x, k) => buf.writeInt16LE(s16(x), o + k * 2)); buf.writeUInt8(kn, o + 6); buf.writeUInt8(u8(ge * 255), o + 7); n.map(s8).forEach((x, k) => buf.writeInt8(x, o + 8 + k)); g.f.map(u8).forEach((x, k) => buf.writeUInt8(x, o + 12 + k)); buf.writeUInt8(u8(schatten(p, n) * 255), o + 15); o += 16; }
+  let o = 40 + F.length * B; for (const p of haut.V) { const n = steil(p), g = gefieder(p, n), [kn, ge] = knochen(p);[...p].forEach((x, k) => buf.writeInt16LE(s16(x), o + k * 2)); buf.writeUInt8(kn, o + 6); buf.writeUInt8(u8(ge * 255), o + 7); n.map(s8).forEach((x, k) => buf.writeInt8(x, o + 8 + k)); g.f.map(u8).forEach((x, k) => buf.writeUInt8(x, o + 12 + k)); buf.writeUInt8(u8(schatten(p, n) * 255), o + 15); o += 16; }
   for (const x of haut.D) { buf.writeUInt16LE(x, o); o += 2; }
   fs.writeFileSync(path.join(__dirname, "zaunkoenig.bin"), buf); console.log("Federn", F.length, "Haut", haut.V.length, haut.D.length / 3, "Bytes", buf.length, "Auge z", AUGE[2].toFixed(3));
 }
