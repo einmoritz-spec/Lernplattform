@@ -22,10 +22,10 @@ function eule(alt, H, o = {}) {
     return { c, b: .30, l: (F.l ?? .62) * (1 - .35 * nah) * (mitte ? .9 : 1), heb: 0 };
   };
   return {
-    ...(o.kette ? { kette: o.kette } : {}), plus: [...(o.plus || alt.plus), ...ohren],
+    kette: breiter(o.kette || alt.kette, o.breit), ...(alt.offen ? { offen: spreite(alt.offen, o.spreite) } : {}), ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), plus: [...(o.plus || alt.plus), ...ohren],
     feder: { ...alt.feder, kopf: alt.feder.kopf * (o.fein ?? .74) },
     auge: { ...E, r: er, pupille: .5, lid: { farbe: "#4a3a2c", ...E.lid, oben: o.lid ?? .62, neig: o.neig ?? -.10 }, ...o.auge }, fluegel: { ...alt.fluegel, aussen: alt.laenge * .068, ...o.fluegel }, ...(o.schnabel ? { schnabel: { ...alt.schnabel, ...o.schnabel } } : {}),
-    d3: { ...alt.d3, farbtreue: o.ton ?? .8, auge: { vor: o.vor ?? .16 }, federn: 7200, ...(o.d3 || {}), wesen: { ...o.wesen } }, zusatz: undefined,
+    d3: { ...alt.d3, farbtreue: o.ton ?? .8, auge: { vor: o.vor ?? .16 }, federn: 7200, ...(W ? { ohr: { ort: [B[0], B[1]], winkel: W.anlegen ?? 78, tief: kr * (W.sinkt ?? .10), gewicht: ([x, y, z]) => { const h = ((x - B[0]) * D[0] + (y - B[1]) * D[1] + (Math.abs(z) - B[2]) * D[2]) / (W.l * kr), a = amOhr(x, y, z); return a ? weich(.12, .40, h) : 0; } } } : {}), ...(o.d3 || {}), wesen: { ...o.wesen } }, zusatz: undefined,
     strich(p, s) {
       const x = (p[0] - K[0]) / kr, y = (p[1] - K[1]) / kr, z = Math.abs(p[2]) / kr, vz = Math.sign(p[2] || 1); if (s < .80) return [0, 0, 0]; if (amOhr(...p)) return [D[0] * 14, D[1] * 14, D[2] * 14 * vz];
       if (x > .3 && z < A[1] * .55 && y < A[0] + .12 && y > -.8) return [0, -14, 0]; if (x < .35) return [0, 0, 0]; const a = y - A[0], b = z - A[1], l = Math.hypot(a, b) || 1; return [0, a / l * 5, b / l * 5 * vz];
@@ -37,7 +37,7 @@ function eule(alt, H, o = {}) {
       if (p.v < (o.grenze ?? .28) - .55 * weich(.46, .70, p.s)) return (o.unten && o.unten.call(this, p)) || alt.farbe.call(this, p);
       return (o.oben && o.oben.call(this, p)) || alt.farbe.call(this, p);
     },
-    ...(o.schwinge ? { schwinge(g, i, n, seite) { return o.schwinge.call(this, g, i, n, seite, alt.schwinge.call(this, g, i, n, seite)); } } : {}),
+    schwinge(g, i, n, seite) { const f = milder(alt.schwinge.call(this, g, i, n, seite), g, M, seite === "u" ? .5 : .42); return o.schwinge ? o.schwinge.call(this, g, i, n, seite, f) : f; },
   };
 }
 /* Greife. Form: Kopf von vorn klar abgesetzt (schmalerer Hals, breite Schultern), im Profil läuft der Nacken gerade in den Rücken, die Kehle ist leicht eingezogen. Zügel eingedrückt, dadurch schauen die Augen etwas nach vorn. Stirnfedern kurz, sonst steht dort ein Büschel.
@@ -51,9 +51,9 @@ function greif(alt, H, o = {}) {
     ...(w ? [[K[0] + ex * kr, K[1] + (ey + R * 1.12) * kr, kr * .50, kr * .52, kr * R * (.4 + .35 * w), kr * .32, kr * .4]] : []),
     [K[0] + kr * 1.18, K[1] + ey * kr - kr * .12, kr * 1.0, kr * .52, kr * .34, kr * .40, kr * .45, true], ...(o.plus || [])];
   return {
-    kette, plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: o.lidfarbe || "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
+    kette: breiter(kette, o.breit), plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: o.lidfarbe || "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
     d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14 }, federn: 6800, ...o.d3, wesen: { vform: .12, ...o.wesen } },
-    ...(o.schnabel ? { schnabel: { ...alt.schnabel, ...o.schnabel } } : {}), ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), ...(o.offen ? { offen: { ...alt.offen, ...o.offen } } : {}), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
+    ...(o.schnabel ? { schnabel: { ...alt.schnabel, ...o.schnabel } } : {}), ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), offen: spreite(alt.offen, o.spreite), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
     farbe(p) {
       const amKopf = p.s > .76 && p.ky > -1.05, unten = p.v < (o.grenze ?? .28) - .50 * weich(.40, .62, p.s), teil = amKopf ? o.kopfkleid : unten ? o.unten : o.oben; let c = teil && teil.call(this, p, H) || alt.farbe.call(this, p); c = c && c.c ? c : { c };
       if (p.s > .76 && p.kx > -.2) {
@@ -64,7 +64,7 @@ function greif(alt, H, o = {}) {
       return c;
     },
     schwinge(g, i, n, seite) {
-      const f = alt.schwinge.call(this, g, i, n, seite), D = o.decken;
+      const f = milder(alt.schwinge.call(this, g, i, n, seite), g, M, seite === "u" ? .35 : 0), D = o.decken;
       if (o.schwinge) { const r = o.schwinge.call(this, g, i, n, seite, f, H); if (r !== undefined && r !== f) return r; }
       if (seite === "u" || !D || !/^(GD|MD|KD|SF|TF)$/.test(g)) return f;
       const z = (i * 7 + g.charCodeAt(0)) % 5 / 5, hell = g === "GD" || g === "TF" ? .12 : 0;
@@ -72,5 +72,11 @@ function greif(alt, H, o = {}) {
     },
   };
 }
+/* Offener Flügel: tief (Breite), arm, hand (Längen), knick [vor, Grad] am Handgelenk. Die inneren Handschwingen laufen ohne Stufe in die Armschwingen */
+function spreite(O, f = {}) { const tiefe = O.tiefe * (f.tief ?? 1), n = O.hs.length - 1; return { ...O, tiefe, arm: O.arm * (f.arm ?? 1), hand: O.hand * (f.hand ?? 1), hs: O.hs.map((l, i) => { const t = klemm((i / n - .45) / .55), g = l * (f.hand ?? 1); return g + (tiefe * .99 - g) * t * t * (3 - 2 * t); }), knick: f.knick ?? [.05, 6], ...f.mehr }; }
+/* Binden auf Schwingen weicher, sonst wirken sie wie ein Schachbrett */
+const milder = (f, g, M, w) => w && /^(HS|AS|TF)$/.test(g) && f && typeof f.c === "string" && f.muster && f.muster[1] === 2 && typeof f.muster[0] === "string" ? { ...f, muster: [M(f.muster[0], f.c, w), ...f.muster.slice(1)] } : f;
+/* Rumpf breiter, ohne die Linie im Profil zu ändern */
+const breiter = (kette, b = 1) => b === 1 ? kette : kette.map((k, i) => { const m = kette.length - 1, w = i === 0 || i === m ? .15 : i === m - 1 ? .7 : 1; return [k[0], k[1], k[2], (k[3] ?? 1) * (1 + (b - 1) * w)]; });
 const mitteln = (a, b, t) => a + (b - a) * t;
 module.exports = { eule, greif, klemm };
