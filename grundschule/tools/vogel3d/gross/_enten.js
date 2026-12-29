@@ -42,6 +42,8 @@ function form(alt, X, o) {
     if (o.weib && !amK && c.saum) { c.saum = [c.saum[0], c.saum[1] * .48]; c.b = Math.max(c.b || .4, .6); }
     if (o.zart && !amK && c.muster) c.muster = [X.F(c.muster[0]).map((x, i) => mi(x, wert(c)[i], o.zart)), ...c.muster.slice(1)];
     /* Weibchen: dunkle Federn mit hellem Saum wie Schuppen */ if (o.weib && !amK && c.muster && c.muster[1] === 4) { c.saum = [c.muster[0], o.saum ?? .09]; c.b = .62; delete c.muster; }
+    /* Flanke: große, breite Federn mit wechselnder Helligkeit (dunkle Säume zerfallen hier in Punkte), die obersten am längsten, sie greifen über den Flügelrand */
+    if (o.flanken && !o.weib && !amK && d < .3) { const u = p.x / lx, rand = fluegel.schulter[1] + (fluegel.spitze[1] - fluegel.schulter[1]) * (fluegel.schulter[0] - p.x) / (fluegel.schulter[0] - fluegel.spitze[0]) - .42 * fluegel.hoehe, w = (rand - p.y) / hy; if (u > -12 && u < 5.5 && w > -1.2 && w < 7) { const g = wert(c), z = Math.sin(p.x * 91.7 + p.y * 57.3) * 43758.5, h = z - Math.floor(z), oben = 1 - st(0, 5, w); c.c = V.mul(g, 1 + o.flanken * (h - .45)); c.l = 2.1 + .9 * oben; c.b = .52; c.heb = .1 + .12 * h * oben; if (c.muster && c.muster[1] > 5) c.muster = [c.muster[0], c.muster[1], c.muster[2] * 2.2]; } }
     /* am Schwanzansatz kurz, sonst steht eine einzelne Feder ab */ if (p.s < .05) { c.l = Math.min(c.l || 1, 1) * .55; c.heb = 0; }
     /* Nackenfalte: lange Federn, sie decken die Haut, wenn der Hals sich nach vorn streckt (Flug, Gründeln) */
     if (p.s > .52 && p.s < .80 && p.v > .4) { const a = st(.4, .75, p.v) * st(.52, .58, p.s) * (1 - st(.68, .74, p.s)); c.l = (c.l || 1) * (1 + 1.2 * a); c.b = Math.max(c.b || .4, .4 + .15 * a); c.heb = 0; }
@@ -73,7 +75,9 @@ function form(alt, X, o) {
 }
 /* Verhalten: Tauchenten und Säger tauchen, statt zu gründeln, und picken nicht an Land */
 const WESEN = require("./_tauchvoegel.js").WESEN;
+/* Punkt auf der Haut in Höhe y, um d cm abgehoben */
+const haut = (v, x, y, s, d = .1) => { let z = 14; while (z > 0 && v.probe(x, y, z) > 0) z -= .04; const n = v.normal(x, y, z); return { p: [x + n[0] * d, y + n[1] * d, s * (z + n[2] * d)], n: [n[0], n[1], s * n[2]] }; };
 /* Schulterfedern i 12 bis 17 hängen am weitesten über den Flügel. streif: dunkle Fahne, heller Rand */
 const schulter = (alt, X, oben, mitte, unten) => (g, i, n, s) => { if (g !== "SF" || s === "u") return alt.schwinge(g, i, n, s); const c = i < 6 ? oben : i < 12 ? mitte : unten; return typeof c === "function" ? { c } : typeof c === "string" ? { c, saum: [X.V.mul(X.F(c), .8), .06] } : c; };
 const streif = (dunkel, hell, br = .55) => (t, q) => Math.abs(q) > br || t > .97 ? hell : dunkel;
-module.exports = { form, RUMPF, WESEN, schulter, streif };
+module.exports = { form, RUMPF, WESEN, schulter, streif, haut };
