@@ -133,7 +133,7 @@ void main(){
     b=.7;c=vC;c=mix(c,vBa.rgb,step(.004,vBa.a)*smoothstep(vBa.a+.03,vBa.a-.03,y+.05*abs(u.x)));float in_=smoothstep(-.05,-.5,ux)*step(m,3.5);c*=mix(1.,.80,in_);
     c=mix(c,vAu.rgb,vAu.a*smoothstep(.02,.14+wx,ux)*smoothstep(1.,.9,y));float br=vSa.a*.5,kr=max(abs(u.x),smoothstep(.80,1.,y)*.9+.12*abs(u.x));c=mix(c,vSa.rgb,step(.004,vSa.a)*smoothstep(1.-br-wx-.06,1.-br*.6,kr)*(m<3.5?smoothstep(-.2,.3,ux)*.9+.1:1.));
     if(vQuer>.5){float t=fract(vQx*7.);c=mix(mix(vC,vAu.rgb,smoothstep(.30,.42,t)),vSa.rgb,smoothstep(.68,.78,t)*smoothstep(1.,.94,t));c=mix(c,vC*.5,smoothstep(-.1,-.5,ux));}
-    c=mix(c,vSp.rgb,step(.004,vSp.a)*smoothstep(1.-vSp.a-.05,1.-vSp.a+.03,y+.05*u.x*u.x));
+    float de=step(3.5,m)*(1.-step(5.5,m)),fa=(hs(vec2(floor(u.x*34.),vM.y*57.))-.5)*.13*de+(fract(vM.y*7.31)-.5)*.05*de;c=mix(c,vSp.rgb,step(.004,vSp.a)*smoothstep(1.-vSp.a-.05-.06*de,1.-vSp.a+.03+.05*de,y+mix(.05*u.x*u.x,.13*abs(u.x),de)+fa));
   }else if(m<1.5){/* Handschwingen: Außenfahne schwarz-weiß gewürfelt, innen dunkel */
     float au=smoothstep(.0,.12,u.x);b=smoothstep(.50-e,.50+e,w);vec3 hell=mix(vC*1.25,vec3(.37,.295,.205),smoothstep(.40,.78,u.x)*smoothstep(.12,.4,y)*step(.5,vB));vec3 innen=mix(dk*1.9,vec3(.085,.055,.038),b*.7);c=mix(innen,mix(dk*1.2,hell,b),au);c=mix(c,dk*1.5,smoothstep(.86,.98,y));
   }else if(m<2.5){/* Armschwingen: rotbraun mit schwarzen Bändern */
@@ -164,7 +164,7 @@ precision highp float;in vec3 vN,vP,vC,vS,vO;in float vA;out vec4 o;uniform floa
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   vec3 N=normalize(vN),V=normalize(uAuge-vP);if(dot(N,V)<0.&&uArt<1.5)N=-N;float s=schat(vS,.003);vec3 c=vC,H=normalize(uSonne+V);float sp=0.,gl=0.;
-  if(uArt<.5){c*=.92*mix(.45,1.,vA);s=mix(s,1.,.55);}
+  if(uArt<.5){/* blitzt nur zwischen gespreizten Federn durch und soll dort nicht auffallen */c*=mix(.74,1.02,vA);s=mix(s,1.,.88);}
   else if(uArt<1.5){/* Horn: Schnabel und Beine, vA kodiert die Länge für Schuppen */
     if(vA>.02&&vA<.98){float y=vA*19.;float r=abs(fract(y)-.5)*2.;c*=mix(.74,1.05,smoothstep(.0,.22,r));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.35);}
     sp=pow(max(0.,dot(N,H)),vA<=.02?38.:20.)*(vA<=.02?mix(.10,.42,smoothstep(.0,.16,dot(c,vec3(.33)))):.13);gl=.10;
@@ -189,13 +189,14 @@ const V_FTIEF = V_FAHNE.replace("gl_Position=uV*vec4(P,1.);", "gl_Position=uL*ve
 /* Flügelebene: x nach hinten, y nach außen. offen/zu: Gelenkwinkel, gemessen von +x nach +y */
 const OBERARM = 1.05, UNTERARM = 1.30, HAND = 1.25;
 function fluegelfedern(W) {
+  const br = W.breit ?? 1; // Breite des Armflügels, bei Schwalben schmal
   const F = []; const rz = (() => { let s = 99; return () => (s = s * 16807 % 2147483647) / 2147483647; })();
   /* Handschwingen 1 (innen) bis 10 (außen, kurz) */
   const lp = [2.95, 3.05, 3.16, 3.28, 3.40, 3.46, 3.44, 3.28, 2.86, 1.75];
-  for (let i = 0; i < 10; i++) { const t = i / 9; F.push({ k: "hand", t: .12 + t * .86, g: 'hand', i, L: lp[i] * W.l * (1 + W.spitz * (t < .75 ? t - .35 : .4 - (t - .75) * .8)), B: mi(.42, .33, t), zu: .02 - t * .115, of: mi(.25, 1.62, pow(t, .92)), h: .02 - t * .012, bo: -.16, bz: -.10, m: 1, c: [116, 82, 58], n: mi(10.5, 12.5, t), sp: .80, dk: i > 2 ? 1 : 0, y: i }); }
+  for (let i = 0; i < 10; i++) { const t = i / 9; F.push({ k: "hand", t: .12 + t * .86, g: 'hand', i, L: lp[i] * mi(br, 1, min(1, t * 1.8)) * W.l * (1 + W.spitz * (t < .75 ? t - .35 : .4 - (t - .75) * .8)), B: mi(.42, .33, t), zu: .02 - t * .115, of: mi(.25, 1.62, pow(t, .92)), h: .02 - t * .012, bo: -.16, bz: -.10, m: 1, c: [116, 82, 58], n: mi(10.5, 12.5, t), sp: .80, dk: i > 2 ? 1 : 0, y: i }); }
   /* Armschwingen 1 (außen) bis 6, dann drei Schirmfedern */
-  for (let i = 0; i < 6; i++) { const t = i / 5; F.push({ k: "arm", t: .96 - t * .66, g: 'arm', i, L: mi(2.92, 2.62, t), B: .46, zu: .05 - t * .06, of: mi(.18, -.06, t), h: .035 + t * .020, bo: -.10, bz: -.08, m: 2, c: [108, 78, 57], n: 14, sp: .78 }); }
-  for (let i = 0; i < 3; i++) F.push({ k: "arm", t: .24 - i * .11, g: 'schirm', i, L: [2.42, 2.05, 1.62][i], B: .46, zu: -.02 - i * .05, of: -.12 - i * .1, h: .075 + i * .020, bo: -.05, bz: -.05, m: 3, c: [106, 78, 58], n: 13 - i * 1.6, sp: .72 });
+  for (let i = 0; i < 6; i++) { const t = i / 5; F.push({ k: "arm", t: .96 - t * .66, g: 'arm', i, L: mi(2.92, 2.62, t) * br, B: .46, zu: .05 - t * .06, of: mi(.18, -.06, t), h: .035 + t * .020, bo: -.10, bz: -.08, m: 2, c: [108, 78, 57], n: 14, sp: .78 }); }
+  for (let i = 0; i < 3; i++) F.push({ k: "arm", t: .24 - i * .11, g: 'schirm', i, L: [2.42, 2.05, 1.62][i] * br, B: .46, zu: -.02 - i * .05, of: -.12 - i * .1, h: .075 + i * .020, bo: -.05, bz: -.05, m: 3, c: [106, 78, 58], n: 13 - i * 1.6, sp: .72 });
   /* Handdecken und Daumenfittich */
   for (let i = 0; i < 8; i++) { const t = i / 7; F.push({ k: "hand", t: .06 + t * .80, g: 'handdecken', i, L: mi(1.10, .84, t), B: .25, zu: .06 - t * .05, of: mi(.35, 1.5, t), h: .058 - t * .006, bo: -.1, bz: -.06, m: 4, c: [96, 74, 57], n: 4.2, sp: .7, dk: .8 }); }
   for (let i = 0; i < 3; i++) F.push({ k: "hand", t: .02 + i * .05, g: 'daumen', i, L: [.72, .92, 1.10][i], B: .20, zu: .13 + i * .03, of: .95 + i * .15, h: .085 - i * .006, bo: 0, bz: -.03, m: 1, c: [150, 118, 84], n: 3.4, sp: .74 });
@@ -222,7 +223,7 @@ function schnabelnetz(oben, H, kp) { // Querschnitt läuft vom Ansatz zur Spitze
   const P = [], D = [], N = 22, K = 16, x0 = 2.62, L = horn(3, H).sp - x0 - (oben ? 0 : .04 + H.haken * .10), co = H.oben, cu = H.unten, cr = H.rand || v.mi(co, cu, .5), cs = H.spitze;
   for (let i = 0; i <= N; i++) { const t = i / N, x = x0 + pow(t, .9) * L, s0 = horn(x, H), y0 = s0.y - (oben ? H.haken * .16 * pow(max(0, t - .72) / .28, 2) : 0), quer = H.kreuz * .10 * (oben ? 1 : -1) * pow(max(0, t - .5) / .5, 2), b = s0.b * (i === N ? .3 : 1), h = (oben ? s0.o : s0.u) * (i === N ? .3 : 1), lippe = .030 * auf(3.2, 2.9, x);
     for (let j = 0; j <= K; j++) { const w = PI * j / K, zz = cos(w) * b, s = pow(sin(w), s0.q) + (sin(w) > .3 ? 1 : sin(w) / .3) * lippe / h * (1 - pow(sin(w), s0.q)); const kante = abs(cos(w)); let c = oben ? v.mi(co, cr, pow(kante, 5)) : v.mi(cu, v.m(cu, 1.08), kante); if (cs) c = v.mi(c, cs, auf(H.spitzeab ?? .5, 1, t)); c = v.m(c, 1); P.push([kp([x, y0 + (oben ? 1 : -1) * s * h, zz + quer]), c, .0]); }
-    /* Innenseite: gelblicher Rachen */ for (let j = 0; j <= 4; j++) { const zz = mi(-b, b, j / 4) * .97; P.push([kp([x, y0 + (oben ? 1 : -1) * .028 * (1 - t) * (1 - pow(j / 2 - 1, 2)), zz + quer]), v.mi([196, 128, 52], [150, 100, 62], auf(.35, .95, t)), 0]); } }
+    /* Innenseite: gelblicher Rachen */ for (let j = 0; j <= 4; j++) { const zz = mi(-b, b, j / 4) * .97; P.push([kp([x, y0 + (oben ? 1 : -1) * .028 * (1 - t) * (1 - pow(j / 2 - 1, 2)), zz + quer]), v.mi(v.mi([196, 128, 52], [150, 100, 62], auf(.35, .95, t)), oben ? co : cu, min(1, H.kreuz * 2) * auf(.35, .55, t)), 0]); } }
   const R = K + 6; for (let i = 0; i < N; i++) for (let j = 0; j < R - 1; j++) { if (j === K) continue; const a = i * R + j; D.push(a, a + 1, a + R, a + 1, a + R + 1, a + R); }
   return { P, D };
 }
