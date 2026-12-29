@@ -1,6 +1,4 @@
 /* Mäusebussard. 54 cm, Spannweite 122 cm. Kompakt, kurzer dicker Hals, runder Kopf; im Segeln breite Flügel, kurzer runder Fächerschwanz, helles Brustband, dunkler Bugfleck */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("maeusebussard", {
   name: "Mäusebussard", latein: "Buteo buteo", laenge: 54, groesse: 70, kreist: true,
   steil: true, haken: true,

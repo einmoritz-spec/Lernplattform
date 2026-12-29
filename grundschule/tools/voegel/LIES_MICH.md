@@ -30,5 +30,7 @@ Maße in cm. Vogel schaut nach +x (rechts), oben +y, zum Betrachter +z. Stehende
 - Weibchen: zweites `art("<id>-w", { ...ARTEN.<id>, name: …, farbe, schwinge })` in derselben Datei.
 - Sonderbilder: `bilder(liste) { return [...liste, { id: "x0", haltung, blick }] }`.
 
+- Freiwillig: `fluegel.frei` 0..1 wie weit der angelegte Flügel über den Rücken hinausragen darf (Vorgabe .28), `schnabel.nase` [t, h, Größe] Nasenloch oder `false`, `bein.kralle` Farbe der Krallen, `haken: true` Unterschnabel endet vor dem Haken des Oberschnabels, `zusatz(v, h)` eigene Bauteile (Haube, Schmuckfedern). Schnabelspalt, weicher Rand des Kleingefieders und Zehenglieder macht der Motor von selbst.
+
 ## In die App bringen
 `node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (rund acht Minuten). Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`.
