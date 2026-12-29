@@ -4,6 +4,7 @@
 import { $, $$, txt, esc, de, mische, icon } from './kern.js';
 import { bildHtml } from './bild.js';
 import { rechne, zahlOderRechnung, istRechnung, ergebnis, schoen } from './rechnen.js';
+import { trenne, umgerechnet, ebeneFuer, vorfaktor } from './einheiten.js';
 
 const reihe = (a) => (a.fest ? a._opt || [...a.richtig, ...a.falsch] : a._opt ||= mische([...a.richtig, ...a.falsch]));
 const liste = (x) => (Array.isArray(x) ? x : [x]);
@@ -37,8 +38,8 @@ const wahl = {
 const nah = (x, w, tol) => (w === 0 ? Math.abs(x) <= tol : Math.abs(x - w) <= Math.abs(w) * tol + 1e-12);
 const zahl = {
   baue(el, a, melde) {
-    const tol = a.tol ?? 0.02;
-    el.innerHTML = `${gegeben(a)}<div class="ue-zahl">${a.sym ? `<label for="ueZahl">${txt(`$${a.sym} =$`)}</label>` : ''}<input id="ueZahl" type="text" inputmode="decimal" autocomplete="off" data-tastatur="${esc(a.tastatur || 'rechnen')}" aria-label="Ergebnis"${a.sym ? '' : ' placeholder="Ergebnis"'}>${a.einheiten ? `<select aria-label="Einheit"><option value="">Einheit</option>${a.einheiten.map((e) => `<option>${esc(e)}</option>`).join('')}</select>` : a.einheit ? `<span>${txt(a.einheit)}</span>` : ''}<output class="ue-rechnung" aria-live="polite"></output></div>`;
+    const tol = a.tol ?? 0.02, text = `${a.frage || ''} ${JSON.stringify(a.gegeben || '')}`;
+    el.innerHTML = `${gegeben(a)}<div class="ue-zahl">${a.sym ? `<label for="ueZahl">${txt(`$${a.sym} =$`)}</label>` : ''}<input id="ueZahl" type="text" inputmode="decimal" autocomplete="off" data-tastatur="${esc(ebeneFuer(a, text))}" aria-label="Ergebnis"${a.sym ? '' : ' placeholder="Ergebnis"'}>${a.einheiten ? `<select aria-label="Einheit"><option value="">Einheit</option>${a.einheiten.map((e) => `<option>${esc(e)}</option>`).join('')}</select>` : a.einheit ? `<span>${txt(a.einheit)}</span>` : ''}<output class="ue-rechnung" aria-live="polite"></output></div>`;
     const f = $('input', el), s = $('select', el), aus = $('.ue-rechnung', el);
     const zwischen = () => { const x = istRechnung(f.value) ? rechne(f.value) : NaN; aus.textContent = Number.isNaN(x) ? '' : `= ${ergebnis(x)}`; };
     f.oninput = (e) => {
@@ -49,7 +50,13 @@ const zahl = {
       feld: f,
       bereit: () => f.value.trim() !== '' && (!s || s.value !== ''),
       pruefe() {
-        const x = zahlOderRechnung(f.value);
+        let x = zahlOderRechnung(f.value), fremd = '';
+        if (Number.isNaN(x)) { // „72 km/h“: Zahl mit Einheit
+          const q = trenne(f.value); x = q.einheit ? zahlOderRechnung(q.zahl) : NaN;
+          if (!Number.isNaN(x)) { const soll = a.einheit || '', u = umgerechnet(x, q.einheit, soll, text); if (u.hinweis) fremd = u.hinweis; else x = u.x; if (s && !s.value && a.einheiten.includes(q.einheit)) s.value = q.einheit; }
+        }
+        if (fremd) { f.classList.add('falsch'); return { ok: false, unlesbar: true, hinweis: fremd }; }
+        const k = vorfaktor(a.einheit || '').f; if (k !== 1 && nah(x / k, a.wert, tol)) x /= k; // Zehnerpotenz mitgeschrieben
         if (Number.isNaN(x)) { f.classList.add('falsch'); return { ok: false, unlesbar: true, hinweis: 'Das lässt sich nicht lesen. Gib eine Zahl wie 12,5 oder eine Rechnung wie 12,5 : 4 ein.' }; }
         const zOk = nah(x, a.wert, tol), eOk = !s || s.value === a.einheit;
         f.classList.toggle('falsch', !zOk); s?.classList.toggle('falsch', !eOk);

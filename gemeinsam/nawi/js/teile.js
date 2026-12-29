@@ -60,6 +60,9 @@ export function belebe(el, teile, fach, frage) {
   return () => { zu = true; weg.forEach((f) => { try { f(); } catch (e) { console.error(e); } }); };
 }
 
+// Alle Simulationen eines Themas (für die Seite „Simulationen“), Reihenfolge wie im Text
+export const module = (I) => flach([...I.abschnitte.flatMap((a) => a.teile), ...(I.versuche || []).flatMap((v) => v.teile || [])]).filter((t) => t.art === 'modul');
+
 export const versuchHtml = (v, i) => `<article class="karte-weiss versuch"><header><span class="versuch-nr">Versuch ${i + 1}</span><h2>${txt(v.titel)}</h2>${v.frage ? `<p>${txt(v.frage)}</p>` : ''}</header>
   ${v.sicherheit ? `<p class="t-warnung">${icon('warnung')}<span>${txt(v.sicherheit)}</span></p>` : ''}
   <div class="versuch-spalten"><section><h3>Material</h3><ul>${v.material.map((m) => `<li>${txt(m)}</li>`).join('')}</ul></section><section><h3>Durchführung</h3><ol>${v.schritte.map((m) => `<li>${txt(m)}</li>`).join('')}</ol></section></div>

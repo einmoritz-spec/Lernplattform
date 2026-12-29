@@ -8,6 +8,8 @@
 html { scroll-padding-top: 76px; }
 .ansicht { display: block; min-height: 70vh; }
 .logo img { width: 32px; height: 32px; }
+.werkzeug-seite > .gross { margin-bottom: 14px; }
+.werkzeug-seite input { accent-color: var(--fach); }
 .gross { margin: 0; font-size: clamp(28px, 4.6vw, 38px); font-weight: 800; letter-spacing: -.03em; line-height: 1.12; }
 .seite { max-width: 1080px; margin: 0 auto; padding: 28px 24px 72px; }
 .seite > .gross:first-child { margin-bottom: 22px; }
@@ -54,6 +56,10 @@ body[data-seite="start"] { background: linear-gradient(160deg, #eef2ff 0%, #fdf2
 .fit:hover { background: #1e293b; }
 .fit > span { display: flex; flex-direction: column; flex: 1; min-width: 0; }
 .fit small { font-size: 13.5px; color: #cbd5e1; }
+.mehr-raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px; margin-top: 12px; }
+.mehr-raster a { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 16px; background: var(--flaeche); box-shadow: var(--schatten); }
+.mehr-raster a:hover { box-shadow: 0 8px 22px rgba(15, 23, 42, .08); } .mehr-raster .ic { flex: none; width: 24px; height: 24px; color: var(--fach); }
+.mehr-raster span { min-width: 0; } .mehr-raster b { display: block; font-size: 16.5px; } .mehr-raster small { display: block; font-size: 13.5px; line-height: 1.35; color: var(--grau); }
 .start-h { margin: 40px 0 0; font-size: 24px; }
 .klassen-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; margin-top: 14px; }
 .klassen-raster a { display: flex; flex-direction: column; padding: 16px 18px; border-radius: 16px; background: rgba(255, 255, 255, .85); }
@@ -63,6 +69,8 @@ body[data-seite="start"] { background: linear-gradient(160deg, #eef2ff 0%, #fdf2
 .gruppe h2 { margin: 0 0 10px; font-size: 17px; color: var(--farbe); }
 .themen-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 12px; }
 .thema-karte2 { display: flex; flex-direction: column; gap: 3px; padding: 16px 18px; border-radius: 16px; background: var(--flaeche); box-shadow: var(--schatten); }
+.bild-raster { grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); margin-top: 18px; } .bild-raster .thema-karte2 { padding: 0 0 14px; overflow: hidden; } .bild-raster .thema-karte2 > span { margin: 0 16px; }
+.bild-raster img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; margin-bottom: 9px; background: #fff; }
 .thema-karte2.mit-bild { display: grid; grid-template-columns: 60px 1fr; grid-auto-rows: min-content; column-gap: 14px; align-content: center; padding: 14px 16px 14px 14px; }
 .mit-bild > :not(.tk-bild) { grid-column: 2; }
 .tk-bild { grid-row: 1 / span 4; align-self: center; width: 60px; height: 60px; border-radius: 12px; object-fit: cover; outline: 1px solid var(--linie); outline-offset: -1px; }
@@ -96,6 +104,10 @@ body[data-seite="start"] { background: linear-gradient(160deg, #eef2ff 0%, #fdf2
 .th-los { margin: 0; line-height: 1.4; }
 .th-quellen { margin-top: 18px; font-size: 13px; color: var(--grau); }
 .th-quellen a, .bild-quelle a { text-decoration: underline; text-underline-offset: 2px; }
+.th-labor { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-top: 18px; }
+.th-labor a { display: flex; align-items: center; gap: 14px; padding: 10px 14px 10px 10px; border-radius: 16px; background: var(--flaeche); box-shadow: var(--schatten); }
+.th-labor img { flex: none; width: 104px; height: 65px; border-radius: 10px; object-fit: cover; background: #fff; }
+.th-labor small { display: block; font-size: 13px; font-weight: 550; color: var(--grau); } .th-labor b { line-height: 1.3; }
 .th-weiter { display: flex; justify-content: space-between; gap: 12px; margin-top: 34px; }
 .th-weiter a { display: flex; align-items: center; gap: 10px; max-width: 48%; padding: 12px 14px; border-radius: 14px; font-weight: 650; line-height: 1.3; }
 .th-weiter a > span { min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
@@ -162,6 +174,11 @@ details[open] > summary > .ic { transform: rotate(180deg); }
 .sim-werte:empty { display: none; }
 .sim-werte span { font-size: 13.5px; color: var(--grau); } .sim-werte b { display: block; font-size: 17px; color: var(--text); }
 .sim-leiste { display: flex; flex-wrap: wrap; align-items: end; gap: 14px 22px; padding: 14px 16px 16px; }
+.sim-gross { display: grid; place-items: center; width: 40px; height: 40px; margin-left: auto; padding: 0; border-radius: 11px; color: var(--grau); } .sim-gross:hover { background: var(--hell); color: var(--text); }
+.sim-voll { position: fixed; inset: 0; z-index: 1500; display: flex; flex-direction: column; overflow: auto; border: 0; border-radius: 0; } .sim-voll canvas { flex: none; margin: 0 auto; }
+.sim-offen { overflow: hidden; }
+@media (min-width: 901px) and (orientation: landscape) { .sim-voll { display: grid; grid-template-columns: minmax(0, 1fr) 340px; grid-template-rows: auto 1fr; } .sim-voll canvas { grid-row: 1 / 3; align-self: center; border: 0; } .sim-voll :is(.sim-werte, .sim-leiste) { padding: 22px; border-left: 1px solid var(--linie); } .sim-voll .sim-leiste { flex-direction: column; flex-wrap: nowrap; align-items: stretch; } .sim-voll .sim-regler { flex: none; } .sim-voll .sim-gross { order: -1; margin: 0 0 0 auto; } .sim-voll .sim-werte { align-content: start; gap: 14px 26px; } .sim-voll .sim-werte b { font-size: 22px; } }
+.sim-filter { margin-top: 4px; } .sim-seite { max-width: 900px; } .sim-seite .t-modul { margin: 0; }
 .sim-lauf { display: flex; gap: 8px; }
 .sim-regler { flex: 1 1 190px; min-width: 0; }
 .sim-regler > span { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; font-weight: 600; } .sim-regler b { font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -184,6 +201,18 @@ details[open] > summary > .ic { transform: rotate(180deg); }
 /* Merken */
 .merk-raster { columns: 2; column-gap: 18px; font-size: 16px; line-height: 1.55; }
 .merk { break-inside: avoid; } .merk h2 { font-size: 18px; color: var(--fach); }
+
+/* ---------- Probearbeit ---------- */
+.pa-spalten { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
+.pa-kopf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; } .pa-kopf h2 { margin: 0; }
+.pa-gruppe { margin-top: 18px; } .pa-gruppe > button { padding: 0; font-size: 14.5px; font-weight: 700; color: var(--farbe); } .pa-gruppe > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.pa-thema { min-height: 40px; padding: 7px 14px; border: 1.5px solid var(--linie-stark); border-radius: 12px; font-size: 15px; font-weight: 600; text-align: left; } .pa-thema.an { border-color: var(--fach); background: color-mix(in srgb, var(--fach) 10%, var(--flaeche)); }
+.pa-start { position: sticky; top: 80px; display: grid; gap: 10px; justify-items: start; } .pa-start h3 { margin: 4px 0 0; } .pa-start .haupt { width: 100%; height: 48px; justify-content: center; margin-top: 6px; } .pa-start p { margin: 0; font-size: 14px; color: var(--grau); } .pa-mix { flex-direction: column; align-items: stretch; }
+.pa-lauf .ue-leiste > div { flex: 1; } .pa .th-unter { margin-bottom: 18px; }
+.pa-uhr { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; } .pa-uhr.knapp { color: #be123c; }
+.pa-nummern { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; } .pa-nummern button { width: 38px; height: 38px; padding: 0; border: 1.5px solid var(--linie-stark); border-radius: 11px; font-weight: 650; } .pa-nummern .da { border-color: transparent; background: color-mix(in srgb, var(--fach) 16%, var(--flaeche)); } .pa-nummern .jetzt { border-color: var(--text); }
+.pa-vorab:empty { display: none; } .pa-ende > h2 { margin: 30px 0 10px; font-size: 20px; }
+.pa-loesungen summary > span { display: flex; align-items: center; gap: 9px; flex: 1; } .pa-loesungen summary em { font-style: normal; font-size: 14px; color: var(--grau); } .pa-ok summary span .ic { color: #16a34a; } .pa-nein summary span .ic { color: #e11d48; }
 
 /* ---------- Üben ---------- */
 .uebungen { display: grid; gap: 10px; max-width: 820px; }
@@ -273,6 +302,8 @@ html.lpt-eng .kopf { transform: translateY(-100%); } /* niedriger Bildschirm: Pl
   .th-reiter { gap: 0; margin: 18px 0; } .th-reiter a { flex: 1 1 auto; justify-content: center; padding: 10px 4px; font-size: 14.5px; } .th-reiter .ic { display: none; }
   .karte-weiss { padding: 18px 16px; border-radius: 18px; } .th-text { font-size: 16px; } .th-einstieg { font-size: 17px; }
   .t-irrtum, .versuch-spalten { grid-template-columns: minmax(0, 1fr); gap: 10px; } .merk-raster { columns: 1; }
+  .pa-spalten { grid-template-columns: minmax(0, 1fr); } .pa-start { position: static; }
+  .bild-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .bild-raster .thema-karte2 > span { margin: 0 12px; } .bild-raster .tk-titel { font-size: 15px; }
   .uebung-karte { flex-direction: column; align-items: stretch; } .uebung-karte .stufen { display: flex; } .uebung-karte .stufen > * { flex: 1; min-height: 42px; }
   .ueben { padding: 12px 12px 60px; } .ue-leiste { flex-wrap: wrap; } .ue-leiste .stufen { display: flex; width: 100%; } .ue-leiste .stufen > * { flex: 1; } .aufgabe-karte { padding: 18px 16px; } .ue-frage { font-size: 17px; }
   .ue-wahl.kurz { grid-template-columns: minmax(0, 1fr); }
