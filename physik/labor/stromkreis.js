@@ -14,8 +14,8 @@ const P = {
 const CSS = `
 .sk { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .sk button { -webkit-tap-highlight-color: transparent; }
-.sk-reihe { flex: none; display: flex; gap: 6px; margin-top: 6px; overflow-x: auto; scrollbar-width: none; min-width: 0; } .sk-reihe::-webkit-scrollbar { display: none; }
-.sk-chip { flex: none; min-height: 40px; padding: 0 14px; border: 1px solid var(--linie-stark); border-radius: 20px; background: var(--flaeche); color: var(--text); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.sk-reihe { flex: none; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; min-width: 0; } .sk-reihe::-webkit-scrollbar { display: none; }
+.sk-chip { flex: none; min-height: 40px; padding: 0 13px; border: 1px solid var(--linie-stark); border-radius: 11px; background: var(--flaeche); color: var(--text); font-size: 14px; font-weight: 600; white-space: nowrap; }
 .sk-chip.an { background: var(--text); border-color: var(--text); color: var(--flaeche); }
 .sk-rahmen { border: 1px solid var(--linie-stark); border-radius: 18px; background: var(--flaeche); overflow: hidden; }
 .sk-flaeche { position: relative; }
@@ -33,7 +33,7 @@ const CSS = `
 .sk-uip .u b { color: var(--z-violett); } .sk-uip .i b { color: var(--z-orange); }
 .sk-wert { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; gap: 8px; margin-top: 10px; text-align: center; }
 .sk-wert > button { height: 44px; border-radius: 12px; background: var(--hell); color: var(--text); font-size: 22px; font-weight: 600; }
-.sk-wert b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; } .sk-wert input { display: block; width: 100%; height: 22px; margin: 0; accent-color: var(--fach); }
+.sk-wert b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; } .sk-wert input { display: block; width: 100%; height: 22px; margin: 0; }
 .sk-tun { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .sk-tun button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 1 0 auto; min-height: 40px; padding: 0 12px; border-radius: 11px; background: var(--hell); color: var(--text); font-weight: 650; }
 .sk-tun button.weg { color: var(--z-rot); }
@@ -58,7 +58,6 @@ const CSS = `
 .sk.voll { position: fixed; inset: 0; z-index: 1500; overflow: auto; padding: 10px; background: var(--flaeche); }
 .sk.voll .sk-rahmen { display: flex; flex-direction: column; flex: 1 0 auto; } .sk.voll .sk-auftrag, .sk.voll .sk-tasten { display: none; }
 .sk-offen { overflow: hidden; }
-@media (min-width: 701px) { .sk-reihe { flex-wrap: wrap; } }
 @media (min-width: 701px) and (max-width: 940px) { .sk-wz { flex: 1 1 0; min-width: 0; font-size: 10px; } }
 @media (max-width: 700px) {
   .werkzeug-seite:has(.sk) { padding: 12px 10px 48px; } .werkzeug-seite:has(.sk) > .gross { margin-bottom: 8px; font-size: 22px; } .werkzeug-seite:has(.sk) > .zurueck { margin-bottom: 4px; }
@@ -155,7 +154,7 @@ export default (el) => {
   function mass() {
     const b = Math.round(flaeche.clientWidth); if (!b) return;
     const schmal = b < 700;
-    const h = voll ? Math.max(320, Math.round(innerHeight - ['.sk-reihe', '.sk-leiste', '.sk-steuer'].reduce((a, q) => a + $(q, box).offsetHeight, 44))) : Math.round(schmal ? Math.max(380, Math.min(innerHeight - 350, b * 1.45)) : Math.max(440, Math.min(innerHeight - 300, 640)));
+    const h = voll ? Math.max(320, Math.round(innerHeight - ['.sk-reihe', '.sk-leiste', '.sk-steuer'].reduce((a, q) => a + $(q, box).offsetHeight, 44))) : Math.round(schmal ? Math.max(380, Math.min(innerHeight - 350, b * 1.45)) : Math.max(380, Math.min(innerHeight - 395, 640)));
     const d = Math.min(2.5, devicePixelRatio || 1);
     if (b === B && h === H && cv.width === Math.round(b * d)) return;
     const erst = !B || Math.abs(b - B) > 40; const dx = (b - B) / 2, dy = (h - H) / 2;

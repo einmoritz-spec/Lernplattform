@@ -3,11 +3,13 @@ import { lies } from './kern.js';
 
 const HOCH = '⁰¹²³⁴⁵⁶⁷⁸⁹';
 const FUNKTION = { lg: Math.log10, log: Math.log10, ln: Math.log, sqrt: Math.sqrt, sin: (x) => Math.sin((x * Math.PI) / 180), cos: (x) => Math.cos((x * Math.PI) / 180), tan: (x) => Math.tan((x * Math.PI) / 180) };
+const GRAD = 180 / Math.PI, UMKEHR = { sin: (x) => Math.asin(x) * GRAD, cos: (x) => Math.acos(x) * GRAD, tan: (x) => Math.atan(x) * GRAD };
+for (const k of ['sin', 'cos', 'tan']) FUNKTION[`arc${k}`] = UMKEHR[k];
 
 /** Wert eines Rechenausdrucks oder NaN. Komma oder Punkt als Dezimalzeichen, · * × : / ÷ ^ √ lg ln sin cos tan (Winkel in Grad) */
 export function rechne(text) {
   let t = String(text).replace(/[⁰¹²³⁴-⁹⁺⁻]+/g, (h) => `^(${[...h].map((c) => (c === '⁻' ? '-' : c === '⁺' ? '+' : HOCH.indexOf(c))).join('')})`)
-    .replace(/[−–]/g, '-').replace(/[·*×]/g, '*').replace(/[:÷]/g, '/').replace(/√/g, 'sqrt').replace(/π/g, `(${Math.PI})`).replace(/[\s\u202f\u00a0]/g, '');
+    .replace(/[−–]/g, '-').replace(/[·*×]/g, '*').replace(/[:÷]/g, '/').replace(/√/g, 'sqrt').replace(/π/g, `(${Math.PI})`).replace(/[\s\u202f\u00a0°]/g, '');
   if (!t || t.length > 200) return NaN;
   let i = 0;
   const nimm = (c) => (t[i] === c ? (i++, true) : false);
@@ -25,7 +27,7 @@ export function rechne(text) {
   const grund = () => {
     if (nimm('(')) { const x = summe(); if (i < t.length && !nimm(')')) throw 0; return x; } // schließende Klammer am Ende darf fehlen
     let q = /^[a-z]+/.exec(t.slice(i));
-    if (q) { const f = FUNKTION[q[0]]; if (!f) throw 0; i += q[0].length; return f(t[i] === '(' ? grund() : potenz()); }
+    if (q) { i += q[0].length; let f = FUNKTION[q[0]]; if (UMKEHR[q[0]] && t.startsWith('^(-1)', i)) { i += 5; f = UMKEHR[q[0]]; } if (!f) throw 0; return f(t[i] === '(' ? grund() : potenz()); }
     q = /^\d[\d.,]*(?:e[-+]?\d+)?/i.exec(t.slice(i)); if (!q) throw 0;
     i += q[0].length; const x = lies(q[0]); if (Number.isNaN(x)) throw 0; return x;
   };

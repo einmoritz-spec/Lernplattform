@@ -37,7 +37,7 @@ export const CSS = `
 .sn-zeile h3 { margin: 0; }
 .sn-reihe { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; margin: 10px 0; }
 .sn-schalter { display: flex; align-items: center; gap: 9px; min-height: 40px; font-size: 14px; font-weight: 600; cursor: pointer; }
-.sn-schalter input { width: 20px; height: 20px; margin: 0; accent-color: var(--fach); }
+.sn-schalter input { width: 20px; height: 20px; margin: 0; }
 .sn-feld > span:first-child { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 600; }
 .sn-feld > span + span, .sn-freq > span { display: flex; align-items: center; gap: 6px; }
 .sn-feld input, .sn-freq input { width: 96px; height: 44px; padding: 0 10px; border: 1.5px solid var(--linie-stark); border-radius: 11px; background: var(--flaeche); color: var(--text); font: 650 17px Inter, sans-serif; font-variant-numeric: tabular-nums; text-align: right; }
@@ -61,7 +61,7 @@ export const CSS = `
 .sn-regler-zeile { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 4px 14px 8px; }
 .sn-regler-zeile label { flex: 1 1 150px; font-size: 13.5px; font-weight: 600; }
 .sn-regler-zeile label > span b { float: right; font-variant-numeric: tabular-nums; }
-.sn input[type="range"] { display: block; width: 100%; height: 40px; margin: 0; accent-color: var(--fach); }
+.sn input[type="range"] { display: block; width: 100%; height: 40px; margin: 0; }
 
 /* Ton */
 .sn-ton-raster { display: grid; grid-template-columns: minmax(0, 1fr) 280px; }

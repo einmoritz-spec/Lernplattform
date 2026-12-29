@@ -60,7 +60,7 @@ const CSS = `
 .opt-teile .ic{width:26px;height:26px}
 .opt-schalter{display:flex;flex-wrap:wrap;gap:0 18px}
 .opt-schalter label{display:flex;align-items:center;gap:8px;min-height:40px;font-size:14px;font-weight:600;cursor:pointer}
-.opt-schalter input{width:19px;height:19px;margin:0;accent-color:var(--fach)}
+.opt-schalter input{width:19px;height:19px;margin:0}
 .opt-auftraege{display:flex;flex-wrap:wrap;gap:6px}
 .opt-auftraege button{min-height:40px;padding:0 12px;border-radius:11px;border:1px solid var(--opt-rand);background:none;color:var(--text);font-size:14px!important;font-weight:600;display:flex;align-items:center;gap:6px}
 .opt-auftraege button[aria-pressed=true]{border-color:var(--fach);background:color-mix(in srgb,var(--fach) 12%,var(--flaeche))}
@@ -71,7 +71,7 @@ const CSS = `
 .opt-r{display:block;margin:0 0 6px}
 .opt-r>span{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;font-weight:600}
 .opt-r b{font-variant-numeric:tabular-nums;white-space:nowrap}
-.opt-r input{display:block;width:100%;height:32px;margin:0;accent-color:var(--fach)}
+.opt-r input{display:block;width:100%;height:32px;margin:0}
 .opt-r input.opt-spektrum{-webkit-appearance:none;appearance:none;background:none}
 .opt-spektrum::-webkit-slider-runnable-track{height:12px;border-radius:6px;background:var(--opt-bunt)}
 .opt-spektrum::-moz-range-track{height:12px;border-radius:6px;background:var(--opt-bunt)}

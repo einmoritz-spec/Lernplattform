@@ -80,6 +80,7 @@ html:where(.gs-dunkel) #lpt-tastatur{--lpt-flaeche:#232b3b;--lpt-rand:#46536c;--
 :where(html.gs-dunkel) .wz-menue .wz-an{color:var(--grau)}
 :where(html.gs-dunkel) .touch-tipp{background:rgba(30, 41, 59, .9);color:#ffffff}
 html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc2626;--z-gruen:#15803d;--z-gelb:#eab308;--z-orange:#ea580c;--z-violett:#7c3aed;--z-tuerkis:#0d9488;--z-braun:#a16207;--z-himmel:#223554;--z-wasser:#254062;--z-licht:#fde047;--z-nacht:#e8edf6;--z-metall:#5a6880}
+:where(html.gs-dunkel) .werkzeug-seite input{accent-color:color-mix(in srgb,var(--fach) 52%,#fff)}
 :where(html.gs-dunkel) .flash{background:var(--text);color:#0f172a}
 :where(html.gs-dunkel) .ea{background:var(--hell);color:var(--grau)}
 :where(html.gs-dunkel) .suche-ergebnis a.gewaehlt{background:var(--hell)}
@@ -134,6 +135,9 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .karte-weiss{background:var(--flaeche);box-shadow:var(--schatten)}
 :where(html.gs-dunkel) .th-quellen{color:var(--grau)}
 :where(html.gs-dunkel) .th-quellen a,:where(html.gs-dunkel) .bild-quelle a{text-decoration:underline}
+:where(html.gs-dunkel) .th-labor a{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .th-labor img{background:#181e2b}
+:where(html.gs-dunkel) .th-labor small{color:var(--grau)}
 :where(html.gs-dunkel) .th-weiter a:hover{background:var(--flaeche)}
 :where(html.gs-dunkel) .th-weiter small{color:var(--grau)}
 :where(html.gs-dunkel) .t-merke{background:color-mix(in srgb,var(--fach) 18%, var(--flaeche))}

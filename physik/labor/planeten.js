@@ -75,7 +75,7 @@ const CSS = `
 .pl-tempo { flex: 1; min-width: 0; }
 .pl-tempo span { display: flex; justify-content: space-between; gap: 6px; font-size: 13px; font-weight: 600; white-space: nowrap; }
 .pl-tempo b { font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; }
-.pl-tempo input { display: block; width: 100%; height: 26px; margin: 0; accent-color: var(--fach); }
+.pl-tempo input { display: block; width: 100%; height: 26px; margin: 0; }
 .pl-leiste .knopf[aria-pressed="true"] { background: var(--text); color: var(--flaeche); }
 .pl-satz { margin: 0; font-size: 15px; color: var(--grau); }
 .pl-unten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px 36px; padding-top: 8px; }

@@ -8,6 +8,8 @@
 html { scroll-padding-top: 76px; }
 .ansicht { display: block; min-height: 70vh; }
 .logo img { width: 32px; height: 32px; }
+.werkzeug-seite > .gross { margin-bottom: 14px; }
+.werkzeug-seite input { accent-color: var(--fach); }
 .gross { margin: 0; font-size: clamp(28px, 4.6vw, 38px); font-weight: 800; letter-spacing: -.03em; line-height: 1.12; }
 .seite { max-width: 1080px; margin: 0 auto; padding: 28px 24px 72px; }
 .seite > .gross:first-child { margin-bottom: 22px; }
@@ -102,6 +104,10 @@ body[data-seite="start"] { background: linear-gradient(160deg, #eef2ff 0%, #fdf2
 .th-los { margin: 0; line-height: 1.4; }
 .th-quellen { margin-top: 18px; font-size: 13px; color: var(--grau); }
 .th-quellen a, .bild-quelle a { text-decoration: underline; text-underline-offset: 2px; }
+.th-labor { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-top: 18px; }
+.th-labor a { display: flex; align-items: center; gap: 14px; padding: 10px 14px 10px 10px; border-radius: 16px; background: var(--flaeche); box-shadow: var(--schatten); }
+.th-labor img { flex: none; width: 104px; height: 65px; border-radius: 10px; object-fit: cover; background: #fff; }
+.th-labor small { display: block; font-size: 13px; font-weight: 550; color: var(--grau); } .th-labor b { line-height: 1.3; }
 .th-weiter { display: flex; justify-content: space-between; gap: 12px; margin-top: 34px; }
 .th-weiter a { display: flex; align-items: center; gap: 10px; max-width: 48%; padding: 12px 14px; border-radius: 14px; font-weight: 650; line-height: 1.3; }
 .th-weiter a > span { min-width: 0; hyphens: auto; overflow-wrap: anywhere; }

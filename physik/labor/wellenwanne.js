@@ -21,7 +21,7 @@ const CSS = `
 .ww { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; color: var(--text); }
 .ww-chips { display: flex; gap: 5px; overflow-x: auto; scrollbar-width: none; margin: 0; padding: 1px; }
 .ww-chips::-webkit-scrollbar { display: none; }
-.ww-chips button { flex: none; min-height: 40px; padding: 0 10px; border-radius: 12px; border: 1px solid var(--linie-stark); background: var(--flaeche); font: 650 13.5px Inter, sans-serif; color: var(--text); }
+.ww-chips button { flex: none; min-height: 40px; padding: 0 10px; border-radius: 11px; border: 1px solid var(--linie-stark); background: var(--flaeche); font: 600 14px Inter, sans-serif; color: var(--text); }
 .ww-chips button.an { background: var(--text); border-color: var(--text); color: var(--flaeche); }
 .ww-haupt { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
 .ww-buehne { position: relative; overflow: hidden; border-radius: 18px; background: var(--hell); height: 520px; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
@@ -58,10 +58,10 @@ const CSS = `
 .ww-mess dt { font-weight: 800; } .ww-mess dd { margin: 0; }
 .ww-theorie { margin: 8px 0 0; color: var(--grau); line-height: 1.45; }
 .ww-haken { display: flex; align-items: center; gap: 8px; min-height: 40px; font-weight: 600; cursor: pointer; }
-.ww-haken input { width: 19px; height: 19px; margin: 0; accent-color: var(--fach); }
+.ww-haken input { width: 19px; height: 19px; margin: 0; }
 @media (min-width: 900px) {
   .ww { grid-template-columns: minmax(0, 1fr) 300px; column-gap: 20px; }
-  .ww-chips { grid-column: 1 / 3; flex-wrap: wrap; }
+  .ww-chips { grid-column: 1 / 3; }
   .ww-seite { grid-column: 2; }
 }
 @media (max-width: 599px) { .ww { margin: 0 -14px; } .ww-chips { padding: 1px 10px; } .ww-haupt { padding: 0 6px; } .ww-seite { padding: 0 14px; } }

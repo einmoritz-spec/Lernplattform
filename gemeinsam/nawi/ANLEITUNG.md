@@ -26,7 +26,10 @@ export default {
     bild: 'bilder/karten/zellen-mikroskop.webp',                      // optional: kleines Bild auf der Themenkarte, quadratisch, 144 px oder svg, weißer Grund. Fremdes Bild nur, wenn es mit Quelle auch im Thema steht
     laden: () => import('./themen/zellen-mikroskop.js') }],
   module: { osmose: () => import('./module/osmose.js') },
-  werkzeuge: [{ id: 'pse', titel: 'Periodensystem', text: 'kurz', icon: 'werkzeug', laden: () => import('./module/pse.js') }], // eigene Seiten, optional
+  werkzeuge: [{ id: 'pse', titel: 'Periodensystem', text: 'kurz', icon: 'werkzeug', laden: () => import('./module/pse.js'),
+    bild: 'bilder/labor/pse.webp', themen: { atombau: 'Ladung' } }], // eigene Seiten, optional. bild: Vorschau 640 × 400. themen: Link unter diesen Themen, dabei wird der Knopf mit dieser Beschriftung gleich gedrückt ('' für keinen)
+  werkzeugeTitel: 'Labor', werkzeugeText: 'kurz',                      // Name des Reiters und Text auf der Startseite, optional
+  simulationen: { text: 'kurz', laden: () => import('./simulationen.js') }, // Seite mit allen Simulationen, optional. Liste und Bilder baut gemeinsam/tools/sim_liste.js
   arten: {},              // eigene Übungsarten, Aufbau siehe js/arten.js, optional
   text: (t) => t,         // Text-Haken vor der Anzeige (außerhalb von $…$), z. B. H2O tief stellen, optional
 };
@@ -87,15 +90,21 @@ Alle: `frage`, dazu `bild?` (wie oben), `tipp?`, `erkl?` (ein, zwei Sätze nach 
 
 **Rechnen im Antwortfeld:** In `zahl` darf statt der Zahl eine Rechnung stehen, etwa `12,5 : 36,5` oder `-lg(1,8·10^-5)`. Das Ergebnis erscheint daneben (`js/rechnen.js`).
 
+**Einheiten:** Hinter der Zahl darf eine Einheit stehen. `72 km/h` gilt auch, wenn nach m/s gefragt ist, außer die Einheit steht schon in der Aufgabe (dann ist das Umrechnen die Aufgabe). Eine Einheit für eine andere Größe gibt einen Hinweis. Die Tastatur zeigt passende Einheiten, bei Winkelaufgaben sin, cos, tan und die Umkehrungen (`js/einheiten.js`).
+
 **Bildschirmtastatur:** `zahl` öffnet die Ebene `rechnen`. Mit `tastatur: 'name'` nimmt eine Aufgabe eine andere Ebene. Eigene Ebenen meldet ein Fach einmal beim Laden an: `window.Bildschirmtastatur?.belege({ ebenen, tasten })`. Beschreibung in `gemeinsam/tastatur.js` bei `belege`, Beispiel `chemie/js/tastatur.js`. Mehrzeilige Textfelder bekommen mit `data-tastatur-zeile="₂ ⁺ →"` eine Zusatzreihe.
 
 Statt eines Objekts geht eine Funktion, die jedes Mal eine neue Aufgabe liefert: `() => { const s = z.ganz(2, 9) * 10; return { … }; }` mit `z.ganz(a, b)`, `z.schritt(a, b, s)`, `z.aus(liste)`, `de(zahl, stellen)` für Text und `tz(zahl)` für Formeln aus `../../gemeinsam/nawi/js/kern.js`.
 
 Eine Runde hat sechs Aufgaben. Je Übung und Stufe mindestens sechs feste Aufgaben oder ein Generator (der Test verlangt mindestens drei). Zwei oder drei Übungen je Thema. Leicht: Begriffe erkennen. Mittel: anwenden. Schwer: begründen, mehrere Schritte, Übertragung.
 
+## Probearbeit
+
+`#/arbeit` setzt aus den Übungen gewählter Themen eine Arbeit mit Zeit, Punkten und Note zusammen (`js/arbeit.js`). Das Fach muss dafür nichts liefern.
+
 ## Simulationen
 
-`export default (feld, eintrag) => sim(feld, { … })`, alle Felder stehen am Anfang von `js/sim.js`. Eigene Module bekommen ein leeres `<div>` und geben eine Aufräumfunktion zurück. Farben nur aus `c.F` oder CSS-Variablen. Bei 330 px Breite muss alles lesbar sein, Beschriftungen kurz.
+`export default (feld, eintrag) => sim(feld, { … })`, alle Felder stehen am Anfang von `js/sim.js`. Der Vollbildknopf ist eingebaut, `s.regler(id, { wert, aus })` stellt einen Regler aus dem Programm. Eigene Module bekommen ein leeres `<div>` und geben eine Aufräumfunktion zurück. Farben nur aus `c.F` oder CSS-Variablen. Bei 330 px Breite muss alles lesbar sein, Beschriftungen kurz.
 
 ## Schreiben
 
