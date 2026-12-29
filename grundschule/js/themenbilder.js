@@ -23,6 +23,14 @@ const DA = {
   //
   werken: "bohren-nageln-leimen buchbinden energie-kraftwerk fahrzeugbau falten-falzen fasern-faeden filzen foerdertechnik grafisch-programmieren holz-baum-brett kleisterpapier-schoepfen knoten-flechten konstruktionen messen-anreissen motor-getriebe naehen-sticken oberflaechen papier-sorten planen-orientierungshilfen praesentieren-bewerten roboterspiel-algorithmen saegen-feilen-schleifen schneiden-kleben stromkreis-modell ton weben werkraum-sicherheit",
   //
+  // ---------- Musik ----------
+  //
+  musik: "bausteine genau-hoeren grundschlag-takt klanggeschichten koerperklaenge lieder-jahr lieder-lernen musik-malen orchester orff stimme",
+  //
+  // ---------- Kunst ----------
+  //
+  kunst: "",
+  //
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //
   gestalten: "abschluss begruessung beobachtungen bewegung did-aktivierung did-ausserschulisch did-begabung did-bewegung did-bilderbuch did-bne did-darstellungen did-daz did-diagnose did-differenzierung did-digital did-elternarbeit did-gespraech did-inklusion did-ki did-kooperativ did-lernstrategien did-methoden did-schulrecht did-sichern did-spiele did-sprache did-uebergaenge einstieg gruppen jahr jahreskreis klassenfuehrung kooperativ planung ruhe spiele tagesrituale vertretung",

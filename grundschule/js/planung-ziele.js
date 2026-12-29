@@ -15,7 +15,7 @@
   const L = () => window.PL;
   let LZ = null;
   const laden = () => LZ ? Promise.resolve(LZ) : fetch("daten/lernziele.json").then(r => r.json()).then(d => (LZ = d));
-  const FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"];
+  const FAECHER = Faecher.ids;
   const FACH = f => FAECHER.includes(f) ? f : "sachunterricht";
   const PRF = f => LZ.faecher[FACH(f)];
   const MITFAKTOR = f => ["sachunterricht", "schulgarten"].includes(FACH(f));
@@ -384,6 +384,7 @@
       const weitere = `<details class="zw-weitere-ops" data-auf="weitere" ${opsAuf.weitere ? "open" : ""}><summary>Weitere Operatoren</summary><div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div></details>`;
       if (fach === "schulgarten") return LZ.schulgarten.operatoren.gruppen.map(g => `<div class="zw-op-g"><span data-tip="${esc(LZ.schulgarten.operatoren.tip)} (Thüringer Lehrplan Schulgarten, S. 6–7)">${esc(g.name)}</span>${g.verben.map(([v, f]) => opKnopf(v, `data-fk="${f}"`)).join("")}</div>`).join("") + weitere;
       if (fach === "werken") return `<div class="zw-op-g"><span data-tip="Tätigkeiten der technischen Denk- und Arbeitsweisen (Thüringer Lehrplan Werken, S. ${LZ.werken.taetigkeiten.seite})">Tätigkeiten</span>${LZ.werken.taetigkeiten.liste.map(v => opKnopf(v)).join("")}</div>` + weitere;
+      if (fach === "musik" || fach === "kunst") return `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
       return `<div class="zw-op-g"><span data-tip="Verben der Kompetenzfaktoren in den Beispielen bei Blumberg (S. ${LZ.blumbergVerben.seite})">Faktor</span>${LZ.blumbergVerben.liste.map(v => opKnopf(v, `data-fk="${LZ.faktoren.liste.find(f => f.verbenIntern.includes(v))?.id || ""}"`, unb(v))).join("")}</div>`
         + `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
     };
@@ -420,6 +421,9 @@
       } else if (fach === "werken") {
         const d = LZ.werken.daw;
         oben = zeile("Denk- und Arbeitsweise", d.gruppen.map(g => `<span class="zw-chip-g">${esc(g.name)}</span>${chips(g.liste.map(([id, n]) => [id, n]), meta.daw, "daw")}`).join(""), lpLink(d.lp, d.seite, "Thüringer Lehrplan Werken: technische Denk- und Arbeitsweisen")) + th + dim;
+        mehr = qa;
+      } else if (fach === "musik" || fach === "kunst") {
+        oben = th + dim;
         mehr = qa;
       } else {
         oben = faktor() + th;
@@ -669,14 +673,14 @@
     if (MITFAKTOR(f)) { gruppe = LZ.faktoren.liste.map(x => [x.name, metas.some(m => m.faktor === x.id)]); tip = `Kompetenzfaktoren nach Lauterbach – ${LZ.abdeckung.faktorTip} (Blumberg, S. ${LZ.abdeckung.faktorSeite})`; }
     else if (f === "mathe") { gruppe = LZ.mathe.pk.liste.map(k => [k.kurz, metas.some(m => (m.pk || (m.kb ? [m.kb] : [])).includes(k.name))]); tip = "Prozessbezogene mathematische Kompetenzen (Thüringer Lehrplan)"; }
     else if (f === "deutsch") { const kurz = { "Sich mit Texten und anderen Medien auseinandersetzen": "Texte und Medien", "Sprache und Sprachgebrauch untersuchen": "Sprache untersuchen" }; gruppe = LZ.deutsch.kb.gruppen.flatMap(g => g.liste).map(x => [kurz[x] || x, metas.some(m => m.kb === x)]); tip = "Lernbereiche (Thüringer Lehrplan Deutsch)"; }
-    else { gruppe = LZ.werken.daw.gruppen[0].liste.map(([id, n]) => [n.split(" ")[0].replace(/,$/, ""), metas.some(m => m.daw === id || m.daw === id + "T")]); tip = "Technische Denk- und Arbeitsweisen (Thüringer Lehrplan Werken)"; }
+    else if (f === "werken") { gruppe = LZ.werken.daw.gruppen[0].liste.map(([id, n]) => [n.split(" ")[0].replace(/,$/, ""), metas.some(m => m.daw === id || m.daw === id + "T")]); tip = "Technische Denk- und Arbeitsweisen (Thüringer Lehrplan Werken)"; }
     const th = LZ.thModell.liste.map(([id, n], i, l) => [i < l.length - 1 ? n.replace("kompetenz", "-") : n, metas.some(m => (m.th || []).includes(id))]);
     const pills = l => l.map(([n, an]) => `<i class="${an ? "an" : ""}">${esc(n)}</i>`).join("");
     /* Studienseminar Erfurt: „eine SaKo muss zwingend enthalten sein“ – nur bei dieser Gliederung als Hinweis */
     let seminar = false; try { seminar = (JSON.parse(localStorage.getItem("gsp.planung.entwurf"))?.vorlage || "th") === "th"; } catch { seminar = true; }
     const ohneSach = seminar && metas.some(m => (m.th || []).length) && !metas.some(m => (m.th || []).includes("sach"));
     const thHtml = th.map(([n, an], i) => `<i class="${an ? "an" : ""}${i === 0 && ohneSach ? " fehlt" : ""}">${esc(n)}</i>`).join("");
-    return `<div class="zw-abd"><span class="zw-abd-g" data-tip="${esc(tip)}">${pills(gruppe)}</span><span class="zw-abd-g" data-tip="${esc(ohneSach ? "Studienseminar: Eine Sachkompetenz muss bei den Teilzielen enthalten sein" : LZ.thModell.tip)}">${thHtml}</span>${ohneSach ? L().sLink("ref-ma-hinweise-unterrichtsplanung", "4", "Hinweise zur Unterrichtsplanung: eine SaKo muss zwingend enthalten sein") : ""}</div>`;
+    return `<div class="zw-abd">${gruppe.length ? `<span class="zw-abd-g" data-tip="${esc(tip)}">${pills(gruppe)}</span>` : ""}<span class="zw-abd-g" data-tip="${esc(ohneSach ? "Studienseminar: Eine Sachkompetenz muss bei den Teilzielen enthalten sein" : LZ.thModell.tip)}">${thHtml}</span>${ohneSach ? L().sLink("ref-ma-hinweise-unterrichtsplanung", "4", "Hinweise zur Unterrichtsplanung: eine SaKo muss zwingend enthalten sein") : ""}</div>`;
   }
 
   window.ZielWerkstatt = { laden, oeffnen, pruefen, ring, kernOk, zerlegen, satz, etikett, abdeckung, thName, sem: SEM, platzhalter, kuerzel, bereich, get LZ() { return LZ; } };

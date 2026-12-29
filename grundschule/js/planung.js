@@ -30,7 +30,7 @@
     entwurf: ic('<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 12h3M9 15.5h7M9 19h7"/><path d="M15.5 10.5l1.5 1.5"/>'),
   };
   const WERKZEUGE = [["timer", "Timer"], ["laut", "Lautstärke-Ampel"], ["arbeit", "Arbeitsform"], ["ablauf", "Tagesablauf"], ["ziehen", "Namen ziehen"], ["gruppen", "Gruppen bilden"]];
-  const FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
+  const FACHNAME = Faecher.namen();
 
   let P; try { P = JSON.parse(localStorage.getItem(LS)) || []; } catch { P = []; }
   /* Einheiten (GUS, nur Sachunterricht/Schulgarten): js/planung-einheit.js */
@@ -285,7 +285,7 @@
     $("#plTermin", el).onclick = e => terminWaehlen(e.currentTarget, p, () => aendern(true));
     $("#plDauer", el).onclick = e => dauerWaehlen(e.currentTarget, p, () => aendern(true));
     $("#plThema", el).onclick = e => themaWaehlen(e.currentTarget, p, () => { const tt = themaVon(p); if (tt) p.fach = tt.fach; aendern(true); });
-    const fachWaehlen = (knopf, fertig) => pop(knopf, `<div class="pl-pop-titel">Fach</div>${Object.entries(FACHNAME).map(([k, n]) => `<button class="pl-pop-eintrag ${p.fach === k ? "an" : ""}" data-fach="${k}" style="--f:var(--${k})">${esc(n)}</button>`).join("")}`, pp => {
+    const fachWaehlen = (knopf, fertig) => pop(knopf, `<div class="pl-pop-titel">Fach</div>${Object.entries(FACHNAME).filter(([k]) => Faecher.an(k)).map(([k, n]) => `<button class="pl-pop-eintrag ${p.fach === k ? "an" : ""}" data-fach="${k}" style="--f:var(--${k})">${esc(n)}</button>`).join("")}`, pp => {
       pp.onclick = e => { const b = e.target.closest("[data-fach]"); if (!b) return; p.fach = b.dataset.fach; pp.remove(); aendern(true); fertig?.(); };
     });
     $("#plFach", el)?.addEventListener("click", e => fachWaehlen(e.currentTarget));
@@ -398,7 +398,7 @@
     bind(p); return p;
   }
   /* Thema: Suche über alle Themen, Fächer als einklappbare Gruppen (zugeklappt, bei Suche offen) */
-  function themaWaehlen(knopf, p, fertig, faecher = Object.keys(FACHNAME)) {
+  function themaWaehlen(knopf, p, fertig, faecher = Faecher.sichtbar()) {
     const alle = C.Z.index;
     pop(knopf, `<div class="pl-pop-such">${IC.such}<input placeholder="Thema suchen …" id="plTSuch"></div><div class="pl-pop-liste" id="plTListe"></div>${p.thema ? `<button class="pl-pop-eintrag leise" data-t="">${IC.weg}Kein Thema</button>` : ""}`, pp => {
       const zeichne = q => {
