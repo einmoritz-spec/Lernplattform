@@ -567,3 +567,25 @@ body.st-bearb .st-seite{padding-right:340px}
 .gk-fehler{margin:2px 6px 4px;font-size:11.5px;font-weight:600;color:#d9534f;line-height:1.35;max-width:260px}
 .gk-trennen{display:block;margin:2px 6px 0 auto;font-size:11.5px;font-weight:700;color:var(--hell);padding:3px 6px;border-radius:6px}
 .gk-trennen:hover{color:var(--tinte);background:var(--flaeche)}
+
+/* Tablet und Handy quer: alle sieben in einer Reihe oder vier und drei, nie einer allein */
+@media (min-width:790px) and (max-width:1139px){
+  .st-apps{gap:20px 10px}
+  .st-app{width:96px}
+  .st-app img{width:88px;height:88px;border-radius:22px}
+  .st-app b{font-size:13px}
+  .st-apps .st-trenn{display:none}
+}
+@media (min-width:561px) and (max-width:789px){.st-apps{max-width:470px;margin-left:auto;margin-right:auto}}
+
+/* Antippen: keine blaue Fläche des Browsers (sie umfasst auch den Schnee und ragt in die Landschaft), stattdessen gibt das Angetippte sanft nach */
+.st-seite :is(a,button),.st-schub :is(a,button,label){-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.st-app img,.st-dock img{-webkit-user-drag:none}
+@media (hover:none){
+  .st-app:hover img{transform:none;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
+  .st-app:hover .sz-kappe{transform:none!important}
+  .st-app img,.st-wk a,.st-akt :is(a,button),.stw :is(a,button){transition:transform .14s,opacity .14s}
+  .st-app:active img{transform:scale(.95)}
+  .st-app:active .sz-kappe{transform:translateY(2px) scaleX(.95)!important}
+  :is(.st-wk a,.st-akt a,.st-akt button):active{opacity:.6}
+}

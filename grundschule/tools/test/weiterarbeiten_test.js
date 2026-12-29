@@ -1,4 +1,4 @@
-/* Startseite: „Weiterarbeiten“ ist von Anfang an da (Reihe unter der Suche, mit Widgets als Widget).
+/* Startseite: „Weiterarbeiten“ ist von Anfang an aus und lässt sich einschalten (Reihe unter der Suche, mit Widgets als Widget).
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node tools/test/weiterarbeiten_test.js [Ordner für Bilder] */
 const { chromium } = require("playwright");
 const B = "http://localhost:8765/grundschule/index.html", BILDER = process.argv[2];
@@ -26,12 +26,16 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   ok("leer: Reihe bleibt weg", !(await p.isVisible("#stWeiter")));
   /* 2. Ein Thema ansehen genügt */
   await p.evaluate(() => { location.hash = "#/thema/sachunterricht/wetter"; }); await p.waitForFunction(() => localStorage.getItem("gsp.zuletztZeit")); await start(p);
+  ok("von Anfang an aus", !(await p.isVisible("#stWeiter")));
+  const schalter = async p => { await p.evaluate(() => Portal.einstellungen()); await p.click("#ewStart [data-szw]"); const an = await p.getAttribute("#ewStart [data-szw]", "aria-checked"); await p.reload(); await start(p); return an; };
+  ok("Einstellungen: eingeschaltet", await schalter(p) === "true");
   let l = await reihe(p); ok("Thema erscheint mit Zeit", l.length === 1 && l[0].startsWith("Wetter") && l[0].endsWith("Thema · gerade eben"), l);
   ok("Planung wird dafür nicht geladen", await p.evaluate(() => typeof window.PL === "undefined"));
+  ok("Einstellungen: wieder aus", await schalter(p) === "false" && !(await p.isVisible("#stWeiter")));
   await p.context().close();
 
   /* 3. Stunde, Blatt und Themen gemischt */
-  const themen = { "gsp.planungen": plan, "gsp.zuletzt": ["sachunterricht/wetter", "sachunterricht/magnetismus", "deutsch/fabel", "sachunterricht/strom", "sachunterricht/luft"], "gsp.zuletztZeit": { "sachunterricht/wetter": jetzt - .1 * std, "sachunterricht/magnetismus": jetzt - .2 * std, "sachunterricht/luft": jetzt - .3 * std, "sachunterricht/strom": jetzt - .4 * std } };
+  const themen = { "gsp.start": { w: [], reihe: true, weiter: 2 }, "gsp.planungen": plan, "gsp.zuletzt": ["sachunterricht/wetter", "sachunterricht/magnetismus", "deutsch/fabel", "sachunterricht/strom", "sachunterricht/luft"], "gsp.zuletztZeit": { "sachunterricht/wetter": jetzt - .1 * std, "sachunterricht/magnetismus": jetzt - .2 * std, "sachunterricht/luft": jetzt - .3 * std, "sachunterricht/strom": jetzt - .4 * std } };
   const probe = async (name, groesse, mehr = {}, extra = {}) => {
     const p = await neu(groesse, { ...themen, ...extra }, mehr);
     await blattAnlegen(p, "Windräder bauen", [{ id: "a", typ: "text", html: "Baue ein Windrad." }]); await blattAnlegen(p, "Leeres Blatt", []); await start(p); await p.reload(); await p.waitForSelector("#stWeiter:not([hidden])"); await p.waitForTimeout(2500);
@@ -49,10 +53,12 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   ok("mit Widgets: Weiterarbeiten dabei, Reihe weg", (await ids()) === "weiter,schnell" && !(await p.$("#stWeiter")), await ids()); await bild(p, "widgets");
   /* 5. Entfernen bleibt möglich und hält */
   await p.click("#stAnpassen"); await p.click('.stw[data-id="weiter"] [data-weg]'); await p.click("#stAnpassen"); await p.reload(); await p.waitForSelector(".stw"); ok("entfernt bleibt entfernt", (await ids()) === "schnell", await ids());
-  await p.click("#stAnpassen"); await p.click('.stw[data-id="schnell"] [data-weg]'); await p.click("#stAnpassen"); await p.waitForSelector("#stWeiter:not([hidden])"); ok("ohne Widgets ist die Reihe wieder da", true);
+  await p.click("#stAnpassen"); await p.click('.stw[data-id="schnell"] [data-weg]'); await p.click("#stAnpassen"); await p.waitForTimeout(600); ok("ohne Widgets bleibt es aus", !(await p.isVisible("#stWeiter")));
   await p.context().close();
-  /* 6. Vorhandene Zusammenstellung bekommt es einmal dazu, vorhandenes Widget bleibt, wo es ist */
-  p = await neu(undefined, { "gsp.start": { w: [{ id: "schnell", g: "S" }, { id: "idee", g: "M" }] } }); await p.waitForSelector(".stw"); ok("vorhandene Widgets: vorn ergänzt", (await ids()) === "weiter,schnell,idee", await ids()); await p.context().close();
+  /* 6. Vorhandene Zusammenstellung bleibt, ungefragt Ergänztes geht einmal weg, vorhandenes Widget bleibt, wo es ist */
+  p = await neu(undefined, { "gsp.start": { w: [{ id: "schnell", g: "S" }, { id: "idee", g: "M" }] } }); await p.waitForSelector(".stw"); ok("vorhandene Widgets: nichts ergänzt", (await ids()) === "schnell,idee", await ids()); await p.context().close();
+  p = await neu(undefined, { "gsp.start": { w: [{ id: "weiter", g: "S" }, { id: "schnell", g: "S" }], weiter: 1 } }); await p.waitForSelector(".stw"); ok("ungefragt Ergänztes geht weg", (await ids()) === "schnell", await ids());
+  await p.evaluate(() => Start.weiter(true)); await p.reload(); await p.waitForSelector(".stw"); ok("eingeschaltet bleibt es als Widget", (await ids()) === "schnell,weiter", await ids()); await p.context().close();
   p = await neu(undefined, { "gsp.start": { w: [{ id: "schnell", g: "S" }, { id: "weiter", g: "M" }] } }); await p.waitForSelector(".stw"); ok("vorhandenes Weiterarbeiten bleibt", (await ids()) === "schnell,weiter", await ids()); await p.context().close();
 
   /* 7. Tablet, Handy, dunkel, mit Hintergrund */
