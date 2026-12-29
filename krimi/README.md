@@ -98,11 +98,8 @@ Die Weihnachtskampagne („Fünf Pakete fehlen“, `#fest`) ist in `FEST.md` bes
 Gebaut für die Weihnachtskampagne (`js/fest-faelle.js`), aber für jeden Fall nutzbar. Ohne diese Felder ändert sich nichts.
 
 - `wisch: { wer, nr, wort: [zwei], hinweis: [zwei], ende, gilt }`: Im Hinweis `nr` ist ein Wort verwischt. Ein Knopf an der Karte tauscht die beiden Wörter.
-- `kopfueber: { leute: [zwei], gilt }`: Eine der beiden Figuren hing kopfüber, bei ihr sind oben und unten vertauscht. In `hinweise` steht, was sie sagt. Ein Knopf dreht Figur und Satz um. `beispiel: 'kopfueber'` zeigt vorher ein kleines Beispiel.
-- Beide haben zwei Lesarten (`Kern.lesarten`). Der Löser rechnet beide, der Tipp widerlegt die falsche. Gespeichert wird `les` (gewählt) und `fest` (durch einen Tipp geklärt).
-- `regeln: [[Figur oder '?', Hinweis, Satz]]`: feste Angaben, die auf keiner Karte stehen, etwa aus einem alten Plan. Der Satz steht in den Tipps.
-- `daneben: { fall }` legt einen gelösten Plan neben das Rätsel, `daneben: { bilder: [[Figur, Raum]] }` kleine Bilder.
-- `fahrplan: { nach, zeiten, zeichen, ende }`: Reihen sind Ziele, Spalten sind Abfahrten. Das „?“ setzt niemand, der Fall ist gelöst, wenn alle fahren.
+- Der Fall hat damit zwei Lesarten (`Kern.lesarten`). Der Löser rechnet beide, der Tipp widerlegt die falsche. Gespeichert wird `les` (gewählt) und `fest` (durch einen Tipp geklärt).
+- `regeln: [[Figur oder '?', Hinweis, Satz]]`: feste Angaben, die schon vorher bekannt sind. Der Satz steht in den Tipps.
 - `tafel: 1` (mit `schilder`): Die Zahl am Raum wird grün, sobald sie stimmt. `kniff` erklärt die Regel in einem Satz, `hilf` ergänzt „Prüfen“, wenn etwas falsch ist.
 
 Prüfen: `tools/fest_test.js` (genau eine Lösung) und `tools/fest_raetsel_test.js` (Bedienung).
