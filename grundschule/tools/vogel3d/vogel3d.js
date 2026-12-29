@@ -88,17 +88,18 @@ void main(){
   float di=mix(clamp((nl+.30)/1.30,0.,1.),clamp(nl*1.2+.2,0.,1.)*haar,.45);
   float rand=pow(1.-abs(dot(normalize(vG),V)),3.);
   vec3 li=uSF*di*s+mix(uBoden,uHimmel,N.y*.5+.5)+fuell(N,V);li+=uSF*rand*.30*max(0.,dot(-V,uSonne)*.6+.5)*s+uHimmel*rand*.35;
-  vec3 H=normalize(uSonne+V);float tv=dot(T,H),sp=pow(sqrt(max(0.,1.-tv*tv)),42.)*max(0.,nl+.1);if(vI>.01){float nv=dot(normalize(vG),V),nh=max(0.,dot(normalize(mix(N,normalize(vG),.6)),H));vec3 sc=mix(uSchil[0],uSchil[1],smoothstep(.25,.95,nv+.18*sin(vM.w*40.)));c+=sc*vI*(.10+.9*pow(nh,7.))*(.35+.65*s)*ast*.55;sp*=1.+3.*vI;}
+  c+=vec3(.0085,.0095,.0115)*ast*ast*(1.-smoothstep(.0,.05,dot(c,vec3(.33))));
+  vec3 H=normalize(uSonne+V);float tv=dot(T,H),sp=pow(sqrt(max(0.,1.-tv*tv)),42.)*max(0.,nl+.1);if(vI>.01){float nv=dot(normalize(vG),V),nh=max(0.,dot(normalize(mix(N,normalize(vG),.3)),H));vec3 sc=mix(uSchil[0],uSchil[1],smoothstep(.25,.95,nv+.18*sin(vM.w*40.)));c+=sc*vI*(.12+.9*pow(nh,20.))*(.35+.65*s)*ast*.55;sp*=1.+3.*vI;}
   o=vec4(ton(c*li+uSF*sp*s*.030*f.r+uHimmel*rand*.012),a);
 }`;
 /* Große Federn (Schwingen, Decken, Schwanz): liegen in einer Fläche, die sich um den Körper legt */
 const V_FAHNE = `#version 300 es
 precision highp float;layout(location=0)in vec2 a;layout(location=1)in vec4 iA;layout(location=2)in vec4 iB;layout(location=3)in vec4 iC;layout(location=4)in vec4 iM;layout(location=5)in vec4 iS;layout(location=6)in vec4 iO;layout(location=7)in vec4 iT;layout(location=8)in vec4 iU;layout(location=9)in vec4 iW;
-uniform mat4 uG[3],uV,uL,uK;uniform vec4 uR[3],uKoe[10];uniform float uPlust;uniform vec3 uAuge;flat out vec4 vSa,vAu,vSp,vBa;flat out float vBand,vSeite,vQuer,vSch;out vec2 u;out vec3 vN,vD,vP,vC,vS;out vec4 vM;out float vL,vB;${FARBE}
+uniform mat4 uG[3],uV,uL,uK;uniform vec4 uR[3],uKoe[12];uniform float uPlust;uniform vec3 uAuge;flat out vec4 vSa,vAu,vSp,vBa;flat out float vBand,vSeite,vQuer,vSch;out vec2 u;out vec3 vN,vD,vP,vC,vS;out vec4 vM;out float vL,vB;${FARBE}
 /* uR: Krümmung quer, Mitte quer, Krümmung längs, Seite */
-vec3 huelle(int g,vec3 p){float k=uR[g].x,y=p.y-uR[g].y,h=p.z-uR[g].z*p.x*p.x;if(g<2){float zu=clamp((k-.10)/.372,0.,1.);h-=zu*(.40*smoothstep(1.0,-.25,p.x)+.22*smoothstep(.22,-.42,p.y)*smoothstep(2.9,1.3,p.x));}if(k>.01){float r=1./k,w=y*k;return vec3(p.x,sin(w)*(r+h)+uR[g].y,cos(w)*(r+h)-r);}return vec3(p.x,p.y,h);}
+vec3 huelle(int g,vec3 p){float k=uR[g].x,y=p.y-uR[g].y,h=p.z-uR[g].z*p.x*p.x;if(g<2){float zu=clamp((k-.10)/.372,0.,1.),xe=max(0.,p.x-3.4);y-=zu*xe*(.34+.05*xe);k*=mix(1.,.45,zu*smoothstep(3.4,5.5,p.x));h-=zu*(.40*smoothstep(1.0,-.25,p.x)+.22*smoothstep(.22,-.42,p.y)*smoothstep(2.9,1.3,p.x));}if(k>.01){float r=1./k,w=y*k;return vec3(p.x,sin(w)*(r+h)+uR[g].y,cos(w)*(r+h)-r);}return vec3(p.x,p.y,h);}
 /* Abstand zum Rumpf: fünf weich verschmolzene Ellipsoide wie in form.js. Hält die Flügel in jeder Bewegung außerhalb des Körpers */
-float koe(vec3 p){float d=9.;for(int i=0;i<5;i++){vec4 A=uKoe[i*2],B=uKoe[i*2+1];vec3 q=p-vec3(A.xy,0.);float c=cos(A.w),s=sin(A.w);q=vec3(q.x*c+q.y*s,-q.x*s+q.y*c,q.z);vec3 a=q/B.xyz,b=a/B.xyz;float k=length(a),e=k*(k-1.)/max(length(b),1e-4),h=max(A.z-abs(d-e),0.)/A.z;d=min(d,e)-h*h*A.z*.25;}return d;}
+float koe(vec3 p){float d=9.;for(int i=0;i<6;i++){vec4 A=uKoe[i*2],B=uKoe[i*2+1];vec3 q=p-vec3(A.xy,0.);float c=cos(A.w),s=sin(A.w);q=vec3(q.x*c+q.y*s,-q.x*s+q.y*c,q.z);vec3 a=q/B.xyz,b=a/B.xyz;float k=length(a),e=k*(k-1.)/max(length(b),1e-4),h=max(A.z-abs(d-e),0.)/A.z;d=min(d,e)-h*h*A.z*.25;}return d;}
 void main(){
   vSa=vec4(lin(iS.rgb),iS.a);vAu=vec4(lin(iO.rgb),iO.a);vSp=vec4(lin(iT.rgb),iT.a);vBa=vec4(lin(iU.rgb),iU.a);vBand=iW.a>.998?1.:0.;vQuer=iW.a>.99&&iW.a<.998?1.:0.;vSch=iW.a<.99?iW.a*1.02:0.;vSeite=iB.w>1.5?sign(iA.y):1.;
   /* iA: Ansatz x,y, Winkel, Höhe · iB: Länge, Breite, Biegung, Gruppe · iM: Muster, Zufall, Bänder, Spitze */
@@ -110,7 +111,8 @@ void main(){
   vec3 p=huelle(g,vec3(pp,h)),px=huelle(g,vec3(pp+d*.02,h)),py=huelle(g,vec3(pp+q*.02,h+.02*.10));
   mat3 R=mat3(uG[g]);vec3 P=(uG[g]*vec4(p,1.)).xyz;
   if(g<2){vec3 b=transpose(mat3(uK))*(P-uK[3].xyz);float zu=clamp((uR[g].x-.10)/.372,0.,1.),e=koe(b),ziel=.085+.62*max(0.,h)+.74*uPlust,dl=ziel-e;dl=dl>0.?dl:zu*max(dl,-.6)*smoothstep(1.,.45,e)*smoothstep(-.2,.6,b.x+1.6);
-    if(iM.x>6.5&&h<0.)dl=0.;if(abs(dl)>1e-4){vec2 k=vec2(1,-1);const float E=.02;vec3 n=normalize(k.xyy*koe(b+k.xyy*E)+k.yyx*koe(b+k.yyx*E)+k.yxy*koe(b+k.yxy*E)+k.xxx*koe(b+k.xxx*E));P+=mat3(uK)*n*min(dl,1.4);}}
+    if(iM.x>6.5&&h<0.)dl=0.;if(abs(dl)>1e-4){vec2 k=vec2(1,-1);const float E=.02;vec3 n=normalize(k.xyy*koe(b+k.xyy*E)+k.yyx*koe(b+k.yyx*E)+k.yxy*koe(b+k.yxy*E)+k.xxx*koe(b+k.xxx*E));P+=mat3(uK)*n*min(dl,1.4);}
+    /* angelegt bleibt jeder Flügel auf seiner Seite, die Spitzen liegen nebeneinander über dem Schwanz */vec3 c=transpose(mat3(uK))*(P-uK[3].xyz);float se=uR[g].w,m=.16+.5*max(0.,h),t=c.z*se-m,w=.5*(t+sqrt(t*t+.05))+m;P+=mat3(uK)*vec3(0.,0.,(w-c.z*se)*se*zu*smoothstep(-.6,-1.8,c.x));}
   vec3 X=R*(px-p),Y=R*(py-p),N=normalize(cross(X,Y))*uR[g].w;
   vP=P;vN=N;vD=normalize(X);u=a;vC=lin(iW.rgb)*vec3(.99,1.,.94);vM=iM;vL=L;vB=iC.a;vec4 s=uL*vec4(P+N*.03,1.);vS=s.xyz*.5+.5;vS.z-=.0016;gl_Position=uV*vec4(P,1.);if(g<2&&iM.x>6.5&&h<0.&&uR[g].x>.40)gl_Position=vec4(2,2,2,1);/* Unterflügeldecken nur am offenen Flügel */
 }`;
@@ -143,12 +145,13 @@ void main(){
     b=smoothstep(.40-e,.40+e,w);c=mix(dk*1.3,vC*1.08,b);c=mix(c,vec3(.52,.42,.31),vB*smoothstep(.45,.75,u.x)*b);
   }
   float ra=smoothstep(.055+wx,.02,abs(u.x))*smoothstep(1.,.7,y);if(m<3.5||(m>5.5&&m<6.5))c=mix(c,vBand<.5?c*.45:dk*2.2,ra*.55);
-  if(un&&vBand<.5){float g=dot(c,vec3(.3,.5,.2));c=mix(mix(vec3(g),c,.75),vec3(.24,.23,.215),.38);}else if(un){float g=dot(c,vec3(.4,.4,.2));c=mix(mix(vec3(g),vC,.5),vec3(.30,.225,.16),.45)*mix(.7,1.15,b);if(m<2.5)c=mix(c,vec3(.27,.225,.19),.35);}
+  if(un&&vBand<.5){float g=dot(c,vec3(.3,.5,.2));c=mix(mix(vec3(g),c,.75),vec3(.24,.23,.215),.38*smoothstep(.015,.14,g));}else if(un){float g=dot(c,vec3(.4,.4,.2));c=mix(mix(vec3(g),vC,.5),vec3(.30,.225,.16),.45)*mix(.7,1.15,b);if(m<2.5)c=mix(c,vec3(.27,.225,.19),.35);}
   c*=mix(.55,1.45,ast)*mix(.62,1.,smoothstep(.0,.30,y));/* innen unter der Nachbarfeder dunkler */if(!un)c*=mix(.62,1.,smoothstep(-1.,-.35,u.x));
+  c+=vec3(.0085,.0095,.0115)*ast*ast*(1.-smoothstep(.0,.05,dot(c,vec3(.33))));
   vec3 T=normalize(vD+cross(N,vD)*u.x*.6);float nl=dot(N,uSonne),s2=schat(vS,.0028),di=clamp((nl+.18)/1.18,0.,1.);
   float durch=max(0.,-nl)*.35;vec3 li=uSF*(di*s2+durch*s2)+mix(uBoden,uHimmel,N.y*.5+.5)+fuell(N,V);float ro=pow(1.-abs(oben),4.);
-  vec3 H=normalize(uSonne+V);float tv=dot(T,H),g=pow(sqrt(max(0.,1.-tv*tv)),60.)*max(0.,nl);if(vSch>.01&&uUn<.5){int si=vM.x>5.5&&vM.x<6.5?2:0;float nv=abs(dot(N,V));vec3 sc=mix(uSchil[si],uSchil[si+1],smoothstep(.25,.95,nv+.12*sin(vM.y*30.)));c+=sc*vSch*(.10+.9*pow(max(0.,dot(N,H)),7.))*(.35+.65*s2)*.5;g*=1.+3.*vSch;}
-  float a=clamp((sp-.5)/max(fwidth(sp),.02)+.5,0.,1.);vec3 aus=ton(c*li+uSF*g*s2*.045+uHimmel*ro*.03);o=uUn>0.?vec4(aus*sp*uUn,sp*uUn):vec4(aus,a);
+  vec3 H=normalize(uSonne+V);float tv=dot(T,H),g=pow(sqrt(max(0.,1.-tv*tv)),60.)*max(0.,nl);if(vSch>.01&&uUn<.5){int si=vM.x>5.5&&vM.x<6.5?2:0;float nv=abs(dot(N,V));vec3 sc=mix(uSchil[si],uSchil[si+1],smoothstep(.25,.95,nv+.12*sin(vM.y*30.)));c+=sc*vSch*(.12+.9*pow(max(0.,dot(normalize(N+T*(.5*vM.y-.25+.12*u.x)),H)),22.)*ast)*(.35+.65*s2)*.5;g*=1.+1.5*vSch;}
+  float a=clamp((sp-.5)/max(fwidth(sp),.02)+.5,0.,1.);vec3 aus=ton(c*li+uSF*g*s2*.030*ast*(.4+1.2*vM.y)+uHimmel*ro*.03);o=uUn>0.?vec4(aus*sp*uUn,sp*uUn):vec4(aus,a);
 }`;
 /* Haut unter den Federn, Schnabel, Beine, Auge */
 const V_HAUT = `#version 300 es
@@ -160,7 +163,7 @@ precision highp float;in vec3 vN,vP,vC,vS,vO;in float vA;out vec4 o;uniform floa
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   vec3 N=normalize(vN),V=normalize(uAuge-vP);if(dot(N,V)<0.&&uArt<1.5)N=-N;float s=schat(vS,.003);vec3 c=vC,H=normalize(uSonne+V);float sp=0.,gl=0.;
-  if(uArt<.5){c*=.78*vA;}
+  if(uArt<.5){c*=.92*mix(.45,1.,vA);s=mix(s,1.,.55);}
   else if(uArt<1.5){/* Horn: Schnabel und Beine, vA kodiert die Länge für Schuppen */
     if(vA>.02&&vA<.98){float y=vA*19.;float r=abs(fract(y)-.5)*2.;c*=mix(.74,1.05,smoothstep(.0,.22,r));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.35);}
     sp=pow(max(0.,dot(N,H)),vA<=.02?38.:20.)*(vA<=.02?.42:.13);gl=.10;
@@ -213,7 +216,7 @@ function stil(A) {
 
 /* ---------- Schnabel und Beine als Netze ---------- */
 /* Schnabel bei x in der Vorlage: Mundspalte y, halbe Breite b, Höhe oben o und unten u. Mundwinkel 2.68, Spitze je nach Länge */
-const horn = (x, H) => { const sp = 3.08 + .85 * H.l, r = max(0, sp - x), q = min(1.06, r / (sp - 2.68)), k = H.kegel, y = 5.56 - .29 * pow(q, 2.6) - H.bogen * .5 * pow(max(0, 1 - q), 2); return { sp, q: 1.6 + 7 * auf(3.12, 2.80, x), y, b: .215 * H.b * mi(1, 1.5, k) * pow(q, mi(.9, .75, k)) + .23 * auf(3.05, 2.62, x) + .006, o: .005 + .117 * H.h * mi(1, 2.7, k) * pow(q, mi(.5, .72, k)), u: max(.004, .004 + H.h * mi(1, 1.7, k) * (.377 * pow(q, 1.3) - .29 * pow(q, 2.6))) }; };
+const horn = (x, H) => { const sp = 3.08 + .85 * H.l, r = max(0, sp - x), q = min(1.06, r / (sp - 2.68)), k = H.kegel, y = 5.56 - .29 * mi(1, .75, k) * pow(q, 2.6) - H.bogen * .5 * pow(max(0, 1 - q), 2); return { sp, q: 1.6 + 7 * auf(3.12, 2.80, x), y, b: .215 * H.b * mi(1, 1.5, k) * pow(q, mi(.9, .75, k)) + .23 * mi(1, .12, k) * auf(3.05, 2.62, x) + .006, o: .005 + .117 * H.h * mi(1, 2.7, k) * pow(q, mi(.5, .72, k)), u: max(.004, .004 + H.h * mi(1, 1.25, k) * (.377 * pow(q, 1.3) - .29 * mi(1, .45, k) * pow(q, 2.6))) }; };
 function schnabelnetz(oben, H, kp) { // Querschnitt läuft vom Ansatz zur Spitze
   const P = [], D = [], N = 22, K = 16, x0 = 2.62, L = horn(3, H).sp - x0 - (oben ? 0 : .04 + H.haken * .10), co = H.oben, cu = H.unten, cr = H.rand || v.mi(co, cu, .5), cs = H.spitze;
   for (let i = 0; i <= N; i++) { const t = i / N, x = x0 + pow(t, .9) * L, s0 = horn(x, H), y0 = s0.y - (oben ? H.haken * .16 * pow(max(0, t - .72) / .28, 2) : 0), quer = H.kreuz * .10 * (oben ? 1 : -1) * pow(max(0, t - .5) / .5, 2), b = s0.b * (i === N ? .3 : 1), h = (oben ? s0.o : s0.u) * (i === N ? .3 : 1), lippe = .030 * auf(3.2, 2.9, x);
@@ -282,9 +285,9 @@ function bild(gl, bin, federbild, wahl = {}) {
     for (const s of [1, -1]) {
       const o = s > 0 ? h.fr : h.fl, w = s > 0 ? h.sr : h.sl, vw = s > 0 ? h.vr : h.vl, t = auf(0, 1, o);
       /* angelegt: am Körper entlang, Fläche zeigt zur Seite. offen: waagerecht, Schlag um die Längsachse */
-      const hg = h.hang * (1 - t); const pl = h.plust; const Xz = v.e([-1, -.308 - .20 * hg, .022 + .10 * hg]), Nz0 = [-.05, .214, 1]; const Nz = v.e(v.p(Nz0, Xz, -v.k(Nz0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz);
+      const hg = h.hang * (1 - t); const pl = h.plust; const Xz = v.e([-1, -.308 - .20 * hg - (art.fluegel.fall || 0), .022 + .10 * hg]), Nz0 = [-.05, .214, 1]; const Nz = v.e(v.p(Nz0, Xz, -v.k(Nz0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz);
       const fw = q.a(1, 0, 0, -w), Xo = q.dreh(fw, v.e([-1, vw, 0])), Yo = q.dreh(fw, [0, 0, 1]), qo = q.achsen(Xo, Yo, v.x(Xo, Yo)); const r = q.misch(qz, qo, t);
-      const X = q.dreh(r, [1, 0, 0]), Y = q.dreh(r, [0, 1, 0]), N = q.dreh(r, [0, 0, 1]), ur = v.mi(rum([1.08, 4.50 - .06 * hg, 1.73 + .14 * hg]), rum([.95, 4.10, .95]), t); const sp = a => [a[0], a[1], a[2] * s]; const Yk = Y;
+      const X = q.dreh(r, [1, 0, 0]), Y = q.dreh(r, [0, 1, 0]), N = q.dreh(r, [0, 0, 1]), ur = v.mi(rum([1.08 + (art.fluegel.vor || 0), 4.50 - .06 * hg + (art.fluegel.hoch || 0), 1.73 + .14 * hg]), rum([.95, 4.10, .95]), t); const sp = a => [a[0], a[1], a[2] * s]; const Yk = Y;
       GM.push(rahmen(G.K, sp(v.m(X, WG)), sp(v.m(Yk, WG)), sp(v.m(N, WG)), sp(ur))); GR.push([mi(.472, .10, t), mi(.394, .8, t), mi(.055, .0, t), s > 0 ? 1 : -1]);
       const gz = [.18, PI - .42, .40], go = [.95, 1.98, 1.50], g = [0, 1, 2].map(i => mi(gz[i], go[i], t)), S = [0, 0], El = [OBERARM * cos(g[0]), OBERARM * sin(g[0])], Ha = [El[0] + UNTERARM * cos(g[1]), El[1] + UNTERARM * sin(g[1])], Sp = [Ha[0] + HAND * cos(g[2]), Ha[1] + HAND * sin(g[2])];
       const va = [-sin(g[1]) * -1, cos(g[1]) * -1]; /* Vorderkante des Unterarms */ const vk = [mi(0, -1, t), mi(1, .1, t)];
