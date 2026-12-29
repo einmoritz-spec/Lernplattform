@@ -60,3 +60,11 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 - Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
 - Sparen: `B.dichte` (1 bis 0,45) zeichnet weniger, dafür breitere Federn.
 - Die Federn brauchen Kantenglättung (`antialias: true`), sonst flimmern sie.
+
+## Bewegung je Art (freiwillige Werte in `wesen`)
+
+- `schlag` unter 10: der Vogel fliegt mit scharfen Flügeln statt mit Schwirren.
+- `gleiten`: Anteil Gleitflug (0 bis 1), zieht auch die Füße an.
+- `flugschwanz`: Schwanzhöhe im Flug, sonst -.52.
+- `schwanz`, `hang`: Faktor auf die Schwanz- und Flügelbewegung im Sitzen, unter 1 bei langen Flügeln.
+- `ruf`: Zahl rauer Rufe statt der Strophe des Zaunkönigs.

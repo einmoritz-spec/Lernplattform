@@ -36,7 +36,8 @@ const haltung = () => ({
   plust: 0, atem: 0,             // Gefieder aufstellen, Atmung
   zittern: 0,                    // Beben beim Singen
   fuss: null,                    // zwei Fußpunkte [x, y, z, Richtung, eingerollt], sonst unter dem Körper
-  schwirr: 0                     // 0 bis 1: Flügel als Bewegungsunschärfe zeichnen
+  schwirr: 0,                    // 0 bis 1: Flügel als Bewegungsunschärfe zeichnen
+  flug: 0                        // 0 bis 1: Körper waagerecht wie im Flug, Flügel bleiben scharf
 });
 
 /* ---------- Schattierer ---------- */
@@ -260,7 +261,7 @@ function bild(gl, bin, federbild, wahl = {}) {
   const { HUEFTE, HALS, SCHW, KNIE, FERSE } = art, KIEFER = kp([2.62, 5.28, 0]), T0 = v.l(v.p(FERSE, KNIE, -1)), TARSUS = 1.62 * art.bein, HEBEN = (art.bein - 1) * 2.35, KOE = new Float32Array(art.koerper.flatMap(([m, r, w, k]) => [m[0], m[1], k, w, r[0], r[1], r[2], 0])), WG = art.fluegel.g * art.RUMPF[0], DK = art.beindicke;
   const boden = wahl.boden || (() => 0), lin = c => c.map(x => pow(x / 255, 2.2)), SCHIL = (() => { const S = art.schillern || {}, a = S.a || [40, 150, 110], b = S.b || [120, 60, 170]; return new Float32Array([a, b, S.schwanzA || a, S.schwanzB || b].flatMap(lin)); })();
   function gelenke(h) {
-    const G = {}, rd = q.a(0, 1, 0, h.dreh), nk = h.nick + art.haltung * (1 - (h.schwirr || 0) * .85), rk = q.mal(q.mal(rd, q.a(0, 0, 1, nk)), q.a(1, 0, 0, h.roll)); G.rd = rd; G.rk = rk;
+    const G = {}, rd = q.a(0, 1, 0, h.dreh), nk = h.nick + art.haltung * (1 - max(h.schwirr || 0, h.flug || 0) * .85), rk = q.mal(q.mal(rd, q.a(0, 0, 1, nk)), q.a(1, 0, 0, h.roll)); G.rd = rd; G.rk = rk;
     const hoch = boden(h.x, h.z), ort = [h.x, hoch + h.y + HUEFTE[1] + HEBEN - h.duck * min(1, art.bein), h.z]; const hv = q.dreh(rd, [HUEFTE[0] - .02, 0, 0]); const m = v.p(v.p(ort, [hv[0], 0, hv[2]]), q.dreh(rk, HUEFTE), -1); G.K = M.aus(rk, m);
     /* Kopf: Ausrichtung zur Standrichtung, nicht zum Körper, so bleibt er beim Knicksen ruhig */
     const lokal = q.mal(q.inv(q.mal(q.a(0, 0, 1, nk), q.a(1, 0, 0, h.roll))), q.mal(q.mal(q.a(0, 1, 0, h.kd), q.a(0, 0, 1, h.kn)), q.a(1, 0, 0, h.kr)));
