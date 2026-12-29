@@ -126,8 +126,9 @@ function neu(c, grob) {
   function flach(t, x, y, b, h, o = {}) { nimm(pF); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); u("r", [x, y, b, h]); u("W", [W, H]); u("dir", o.dir || 1); u("rot", o.rot || 0); u("al", o.al ?? 1); u("um", o.um ? 1 : 0); u("lod", o.lod || 0); u("weht", o.weht || 0); u("zeit", o.zeit || 0); u("saum", o.saum || 0); u("ton", o.ton || [1, 1, 1]); tx("t", 0, t); voll(); }
 
   /* ---------- Tier ---------- */
+  function tierProgramm(FS) { if (!pT) { let f = FS; const a = "void main(){", e = /o=vec4\(pow\(clamp\(f,0\.,1\.\),vec3\(1\.\)\),1\.\);/; f = f.replace(a, "in float hoeh;uniform vec3 ton,saum;\n" + a + "if(hoeh<0.)discard;"); f = e.test(f) ? f.replace(e, "float rl=pow(1.-clamp(N.z,0.,1.),2.6)*smoothstep(-.2,.8,N.y*.8-N.x*.45+.25);o=vec4(clamp(f*ton+saum*rl*(.35+c),0.,1.),1.);") : f; pT = prog(VT, f); } }
   function modell(m) {
-    tierWeg(); if (!pT) { let f = m.FS; const a = "void main(){", e = /o=vec4\(pow\(clamp\(f,0\.,1\.\),vec3\(1\.\)\),1\.\);/; f = f.replace(a, "in float hoeh;uniform vec3 ton,saum;\n" + a + "if(hoeh<0.)discard;"); f = e.test(f) ? f.replace(e, "float rl=pow(1.-clamp(N.z,0.,1.),2.6)*smoothstep(-.2,.8,N.y*.8-N.x*.45+.25);o=vec4(clamp(f*ton+saum*rl*(.35+c),0.,1.),1.);") : f; pT = prog(VT, f); }
+    tierWeg(); tierProgramm(m.FS);
     const va = g.createVertexArray(), v = { m, va, puffer: [], n: m.I.length }, puf = (z, d) => { const b = g.createBuffer(); g.bindBuffer(z, b); g.bufferData(z, d, g.STATIC_DRAW); v.puffer.push(b); return b; };
     g.bindVertexArray(va); const D = puf(g.ARRAY_BUFFER, m.D), an = (ab0) => { g.bindBuffer(g.ARRAY_BUFFER, D); let o = 0; [3, 3, 2, 3, 4, 3, 2, 4].forEach((n, i) => { g.enableVertexAttribArray(i); g.vertexAttribPointer(i, n, g.FLOAT, false, 96, ab0 * 96 + o); o += n * 4; }); }; an(0); puf(g.ARRAY_BUFFER, m.B); g.enableVertexAttribArray(8); g.vertexAttribPointer(8, 1, g.FLOAT, false, 0, 0); puf(g.ELEMENT_ARRAY_BUFFER, m.I);
     if (m.FI) { v.S = m.S.map(s => puf(g.ARRAY_BUFFER, s)); v.vf = g.createVertexArray(); g.bindVertexArray(v.vf); an(m.fa); puf(g.ELEMENT_ARRAY_BUFFER, m.FI); v.nf = m.FI.length; for (const i of [0, 1, 9, 10]) g.enableVertexAttribArray(i); } g.bindVertexArray(null);
@@ -174,7 +175,7 @@ function neu(c, grob) {
   }
   const dazu = { sitz: s => { S.sitz = s; if (sitz) g.deleteTexture(sitz.t); sitz = s && bild(s.c); }, klein: s => { S.klein = s; if (klein) g.deleteTexture(klein.t); klein = s && bild(s.c); }, mit: l => { mit = l.sort((a, b) => b.dz - a.dz).map(m => ({ ...m, t: bild(m.c) })); } };
   function frei() { for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein]) if (t) g.deleteTexture(t.t); wegZiel(bg1); wegZiel(bg2); wegZiel(E.w); wegZiel(E.v); E.w = E.v = null; bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
-  return { groesse, szene, modell, zeichne, dazu, frei, g, c, tier: () => tier, zahl: () => zahl, warm: () => { try { [pW, pAb, pAuf, pF, pH, pP, pS].forEach(fertig); return true; } catch { return false; } } };
+  return { groesse, szene, tierProgramm, modell, zeichne, dazu, frei, g, c, tier: () => tier, zahl: () => zahl, warm: () => { try { [pW, pAb, pAuf, pF, pH, pP, pS].forEach(fertig); return true; } catch { return false; } } };
 }
 return { neu };
 })();

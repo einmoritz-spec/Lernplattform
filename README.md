@@ -84,6 +84,9 @@ Die Bilder in `bilder/voegel/` sind aus eigenen räumlichen Modellen mit einzeln
 ### Heranzoomen und Raten
 Antippen zeigt nicht mehr gleich den Namen. Die Kamera fährt in gut zwei Sekunden hin, dann kommt die Frage mit einem Strich je Buchstabe, „Tipp“ (erst der Anfangsbuchstabe, höchstens die Hälfte) und „Auflösen“. In die Sammlung kommt die Art erst beim Auflösen. Schließen, Esc und Zurück fahren wieder hinaus.
 - `js/nah.js`: Ablauf, Oberfläche, Farben des Bodens, Halme, gezeichnete Sitzplätze (Ast, Stamm, Pfosten). `css/nah.css`.
+- Menü, Suche und Symbole gehen einzeln weg, nur mit Deckkraft, `translate` und `scale` (`menueWeg`, `menueDa` in `js/nah.js`). Nie einen Behälter ausblenden, sonst verlieren Glasflächen ihre Unschärfe. Das nahe Bild (`.nah-bild`) liegt hinter dem Menü. Schweres beim Antippen gehört in Stücken in `aufbau()`, die Grafikkarte wird kurz nach dem Laden vorgewärmt.
+- Solange herangezoomt ist, steht die Uhr der Szene (`Szene.ruht`, `Szene.versatz`) und läuft danach dort weiter. So ist jeder Vogel nach dem Zurückfahren noch an seinem Platz. Eigene Bewegungen deshalb immer aus der Zeit `t` rechnen, die `bild()` übergibt.
+- Gedreht wird nur mit der Hand. Auf Ästen greifen die Zehen zu und der Bauch liegt tiefer (Auftrag `sitz` in `js/nah-werkstatt.js`).
 - `js/nah-bild.js`: alles in WebGL 2. Die Raumrechnung steht oben in der Datei, sie gilt vom ersten bis zum letzten Bild.
 - `js/nah-werkstatt.js`: Web Worker, der das räumliche Modell aus `tools/voegel/` live rechnet. Deshalb braucht es keine großen Bilder, und die Artdateien dort gehören zur ausgelieferten App (`gemeinsam/offline.js`). Modelle dürfen kein DOM benutzen.
 - Pflanzen zeichnet `SzPflanzen.gross()` in beliebiger Größe aus derselben Zeichnung.
