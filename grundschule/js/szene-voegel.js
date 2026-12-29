@@ -18,8 +18,9 @@ const blaetter = new Map();
 function index() { return holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); return d; }).catch(() => { setTimeout(() => holt = null, 30000); }); }
 function blatt(n) {
   let b = blaetter.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]) return null;
-  b = { n, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; b.img.src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : "");
-  b.img.decode().then(() => { b.da = performance.now(); Szene.rege?.(); }).catch(() => { }); return b;
+  b = { n, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; const src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : ""), g = IDX[n].g, lade = mal => { b.img.src = src + (mal ? "." + mal : ""); b.img.decode().then(() => {
+    if (g && (b.img.naturalWidth !== g[0] || b.img.naturalHeight !== g[1])) { if (mal < 3) setTimeout(lade, 4000 * (mal + 1), mal + 1); return; }   // altes Blatt aus dem Speicher des Geräts: nicht zeigen, neu holen
+    b.da = performance.now(); Szene.rege?.(); }).catch(() => { }); }; lade(0); return b;
 }
 /* Licht der Szene auf dem Gefieder: einmal je Lichtstufe eingefärbt */
 function getoent(b) {

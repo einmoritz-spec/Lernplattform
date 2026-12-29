@@ -1,7 +1,7 @@
 /* Backt die Bilder der Startseite: node backen.js [art …]   (ohne Angabe: alle Arten)
    Je Art entstehen ../../bilder/voegel/<id>.webp (alle Einzelbilder auf einem Blatt) und <id>-p.webp (großes Bild für die Sammlung).
    index.json je Art: { q Bildpunkte je cm, w Breite in cm, f { bild: [x, y, breite, hoehe, ankerX, ankerY, verkleinert?] } }
-   v { bild: Ausgangsbild } sagt, zwischen welchen Bildern es Zwischenbilder „bild~1“, „bild~2“ … gibt, s ist der Stempel des Blatts
+   v { bild: Ausgangsbild } sagt, zwischen welchen Bildern es Zwischenbilder „bild~1“, „bild~2“ … gibt, s ist der Stempel des Blatts, g seine Größe
    Anker: schwimmend = Rumpfmitte auf der Wasserlinie, stehend = Fuß, fliegend = Rumpfmitte */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), ZIEL = path.join(__dirname, "../../bilder/voegel"), { dateien } = require("./laden.js");
 (async () => {
@@ -40,7 +40,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
         }
         return { blatt: C.toDataURL("image/webp", .86), gross: P.toDataURL("image/webp", .86), d: { q: +q.toFixed(3), w: +L.toFixed(1), v: bilderliste(a).wege, f: F }, warn, n: T.length, mass: [W, Y + H] };
       }, id);
-      const auf = u => Buffer.from(u.split(",")[1], "base64"), A = auf(r.blatt), P = auf(r.gross); fs.writeFileSync(path.join(ZIEL, id + ".webp"), A); fs.writeFileSync(path.join(ZIEL, id + "-p.webp"), P); r.d.s = require("crypto").createHash("md5").update(A).digest("hex").slice(0, 6); schreib(id, r.d); console.log(id, r.n, "Bilder", r.mass.join("×"), Math.round(A.length / 1024) + " KB", Math.round(P.length / 1024) + " KB", r.warn.length ? "RAND " + r.warn : "", Math.round((Date.now() - t) / 1000) + " s"); await p.close();
+      const auf = u => Buffer.from(u.split(",")[1], "base64"), A = auf(r.blatt), P = auf(r.gross); fs.writeFileSync(path.join(ZIEL, id + ".webp"), A); fs.writeFileSync(path.join(ZIEL, id + "-p.webp"), P); r.d.s = require("crypto").createHash("md5").update(A).digest("hex").slice(0, 6); r.d.g = r.mass; schreib(id, r.d); console.log(id, r.n, "Bilder", r.mass.join("×"), Math.round(A.length / 1024) + " KB", Math.round(P.length / 1024) + " KB", r.warn.length ? "RAND " + r.warn : "", Math.round((Date.now() - t) / 1000) + " s"); await p.close();
     }
   })); await b.close();
 })();
