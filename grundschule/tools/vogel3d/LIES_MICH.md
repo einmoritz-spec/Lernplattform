@@ -30,7 +30,7 @@ Zahlen sind relativ zum Zaunkönig (1 = gleich), Farben sRGB 0 bis 255. Die Farb
 | `beinfedern: [rgb]` | befiederte Beine (Mehlschwalbe) |
 | `kahl: { r, c }` | nackte Haut am Schnabelgrund, Umkreis und Farbe (Saatkrähe) |
 | `schwanz` | `l`, `b`, `winkel` (−45 üblich, −60 hängend), `kerbe` (gegabelt), `stufe` (gerundet), `spiess` (nur die äußersten Federn) |
-| `fluegel` | `l`, `spitz` (lange Handschwingen), `g` (Größe des ganzen Flügels), `hoch`, `vor`, `fall` (Lage am Rumpf, üblich 0. Bei größeren Singvögeln etwa hoch .6, fall .05, g 1.35) |
+| `fluegel` | `l`, `spitz` (lange Handschwingen), `g` (Größe des ganzen Flügels), `hoch`, `vor`, `fall` (Lage am Rumpf, üblich 0. Bei größeren Singvögeln etwa hoch .5, fall −.12, g 1.3. Negatives fall hebt die Flügelspitze an die Schwanzwurzel, unter −.2 steht der Flügel ab) |
 | `schnabel` | `l`, `h`, `b`, `kegel`, `bogen`, `haken`, `kreuz`, `oben`, `unten`, `rand`, `spitze`, `spitzeab` |
 | `auge` | `r`, `x`, `y`, `iris`, `ring` (nackter Rand), `lid` (Farbe beim Blinzeln) |
 | `farben` | Zonen: ruecken, schulter, buerzel, oberschwanz, bauch, brust, flanke, steiss, hose, halsseite, kopf, kehle, wange, ohr, nacken, scheitel, stirn, zuegel, augenstrich, ueberauge, bart, kinn, ring. Spätere liegen über früheren. Fehlt eine, scheint die darunter durch |
