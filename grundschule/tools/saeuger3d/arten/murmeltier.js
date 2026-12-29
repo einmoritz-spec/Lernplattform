@@ -6,7 +6,7 @@ const NX = 21.5, NY = 16.2, AX = 17.7, AY = 18.1;
 const DX = -2.1, DY = 0.3, k = (x, y, ...r) => [x + DX, y + DY, ...r];
 module.exports = bau({
   name: "Alpenmurmeltier", latein: "Marmota marmota", laenge_cm: 50, massstab: 1.2, bauart: "nager",
-  rumpf: [[-20.4, 9.8, 5.6, 2.8], [-18, 14.2, 4.1, 5.4], [-13, 17.0, 2.9, 7.0], [-7, 18.0, 2.0, 7.2], [-1, 17.7, 2.6, 6.5], [4.5, 17.3, 4.0, 5.6], [8.4, 16.8, 5.6, 4.7], [10.4, 16.0, 6.8, 4.0]],
+  rumpf: [[-20.4, 9.8, 5.6, 2.8], [-18, 14.2, 4.1, 5.4], [-13, 17.0, 2.9, 7.0], [-7, 18.0, 2.0, 7.2], [-1, 17.7, 2.6, 6.5], [4.5, 17.3, 4.0, 6.2], [8.4, 16.8, 5.6, 5.4], [10.4, 16.0, 6.8, 4.6]],
   hals: [[5, 11.0, 4.2, 4.3], [9, 13.4, 4.2, 4.0], k(12.2, 15.4, 3.6, 3.6)], halsgelenk: [4.4, 11.6], kopfgelenk: k(12.6, 15.9), kopfgross: 1.08, kopfmitte: k(17.2, 16.6, 0),
   kopf: [k(13.4, 16.4, 3.1, 3.2), k(16.0, 16.7, 3.05, 3.15), k(18.0, 16.2, 2.75, 2.65), k(19.5, 15.6, 2.35, 2.15), k(20.0, 15.4, 2.05, 1.6)],
   backen: [k(16.0, 14.9, 1.5), [2.5, 1.9, 1.8], -12], nase: [k(NX, NY), [.58, .50, .78], -16], nasenfarbe: [36, 31, 31],
@@ -15,10 +15,10 @@ module.exports = bau({
   ohr: { ort: k(13.6, 18.55, 3.05), hoch: 1.0, breit: 1.05, dick: .34, neig: -30, aus: 18, dreh: 46, spitz: .02, fein: .6 },
   auge: { ort: k(AX, AY, 2.35), r: .76, tief: .62, iris: [44, 29, 20], ring: [18, 13, 11], um: [88, 78, 70], rund: .75, pupille: .48, richt: [.42, .20, .88] },
   vorn: { g: [[6.0, 10.0, 2.9], [4.0, 6.0, 3.4], [5.8, 2.4, 3.0], [6.8, .9, 3.1]], r: [3.2, 1.9, 1.05, .82], flach: .76, fuss: "hand", lang: 2.3, breit: 1.25, dick: 1 },
-  hinten: { g: [[-12.6, 8.8, 3.4], [-7.0, 5.8, 5.0], [-14.0, 1.7, 4.5], [-8.6, .9, 4.7]], r: [5.6, 3.4, 1.25, .98], flach: .6, fuss: "hand", lang: 2.6, breit: 1.4, dick: 1.05 },
+  hinten: { g: [[-12.6, 8.8, 3.4], [-7.0, 5.8, 5.0], [-14.0, 1.7, 4.5], [-8.6, .9, 4.7]], r: [5.6, 3.4, 1.25, .98], flach: .6, fuss: "hand", lang: 3.5, breit: 1.4, dick: 1.05 },
   mittelfuss: [.18, .42],
   schwanz: { g: [[-19.6, 7.6, 0], [-22.6, 6.0, 0], [-25.4, 4.6, 0], [-28.0, 3.6, 0], [-30.6, 3.0, 0], [-33.0, 2.8, 0]], r: [1.7, 1.5, 1.4, 1.3, 1.1, .6] },
-  krallen: [38, 32, 28], kralle: .8, sohle: [62, 50, 45], fein: { pfote: 3.2, nah: 16.2 + DX }, schnurr: schnurr(19.9 + DX, 14.9 + DY, 1.5, 18, 3.9),
+  krallen: [38, 32, 28], kralle: .8, sohle: [62, 50, 45], fein: { pfote: 3.2, nah: 16.2 + DX }, schnurr: schnurr(19.9 + DX, 14.9 + DY, 1.5, 12, 3.6),
   beinstrich: [9, 5.5], haarab: .5, mitte: [-3, 11, 0],
   fell(p, n, g, z) {
     let [x, y] = p; const s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.35, .9, n[1]), fl = r(2.3);
@@ -42,5 +42,5 @@ module.exports = bau({
     return { a, b, l, d, dunkel, steif };
   },
   ohrfell: (rand, innen) => innen ? M([112, 92, 80], [142, 124, 104], auf(.4, .9, rand)) : M([72, 63, 56], [132, 116, 98], auf(.5, .95, rand)),
-  wesen: { bauch: 10, gesaess: 10, formen: { liegen: { brust: -.16, hals: -.14 }, keulen: { nick: 1.14, lende: -.28, brust: -.42 }, hoch: { hand: [3.6, .8, 2.0, 0, -2.5, .3, .35] } }, gewichte: { maennchen: 4, huschen: 1.6, gehen: 2.2, knabbern: 2.4 }, futter: { art: "zweig", r: .22, farbe: [112, 138, 66] }, gang: { art: "gehen", wiege: .7, federn: .9 }, schwanzdick: [2.4, 2.6, 2.8, 2.7, 2.2], wedeln: .9, traege: .9 },
+  wesen: { bauch: 10, gesaess: 8.6, formen: { liegen: { brust: -.16, hals: -.14 }, keulen: { nick: 1.14, lende: -.28, brust: -.42 }, hoch: { hand: [3.6, .8, 2.0, 0, -2.5, .3, .35] } }, gewichte: { maennchen: 4, huschen: 1.6, gehen: 2.2, knabbern: 2.4 }, futter: { art: "zweig", r: .22, farbe: [112, 138, 66] }, gang: { art: "gehen", wiege: .7, federn: .9 }, schwanzdick: [2.4, 2.6, 2.8, 2.7, 2.2], wedeln: .9, traege: .9 },
 });
