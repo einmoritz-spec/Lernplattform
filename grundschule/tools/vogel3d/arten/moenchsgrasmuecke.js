@@ -18,5 +18,5 @@ module.exports = {
   wesen: { schlag: 17, gewichte: { singen: 2.5 } },
   kleider: { w: { farben: { ruecken: [112, 96, 70], buerzel: [116, 100, 72], oberschwanz: [104, 90, 66], bauch: [190, 178, 154], brust: [162, 146, 118], flanke: [156, 134, 100], steiss: [204, 192, 166], hose: [144, 126, 98], halsseite: [144, 132, 110], nacken: [126, 112, 88], kopf: [146, 136, 116], scheitel: [140, 128, 104], stirn: [140, 128, 104], kehle: [178, 170, 152], wange: [150, 140, 120], ohr: [138, 126, 104], zuegel: [120, 108, 90], kinn: [182, 174, 156] },
     schwinge: { hand: { c: [78, 66, 50], aussen: [122, 102, 72] }, arm: { c: [80, 68, 50], aussen: [124, 104, 74] }, schirm: { c: [92, 78, 58], saum: [132, 112, 80] }, grosse: { c: [94, 80, 58], saum: [122, 104, 76] }, mittlere: { c: [106, 92, 66] }, kleine: { c: [112, 97, 70] } },
-    extra: kappe([138, 74, 36], [196, 186, 166]) } }
+    extra: kappe([128, 78, 48], [196, 186, 166]) } }
 };

@@ -25,6 +25,6 @@ module.exports = {
   schwinge: { hand: { c: [48, 46, 48], aussen: [130, 130, 132], aussenstark: .35 }, arm: { c: D, saum: [186, 185, 182], saumbreit: .16 }, schirm: { c: [38, 37, 40], saum: WE, saumbreit: .3 }, handdecken: { c: [40, 40, 43] }, daumen: { c: [40, 40, 43] }, grosse: { c: D, spitze: WE, spitzelang: .28, saum: [200, 200, 198], saumbreit: .14 }, mittlere: { c: D, spitze: WE, spitzelang: .34 }, kleine: { c: GR }, unter: { c: [214, 212, 208] } },
   schwanzfedern: { alle: { c: [30, 30, 33] }, 4: { c: WE, aussen: WE }, aussen: { c: WE } },
   extra(o) { kopf(o, false); },
-  wesen: { gang: "laufen", schlag: 15, wippen: 1.7, gewichte: { knicksen: .1, singen: 1.4 } },
+  wesen: { gang: "laufen", schlag: 15, wippen: 1.5, gewichte: { knicksen: .1, singen: 1.4 } },
   kleider: { winter: { extra(o) { kopf(o, true); }, farben: { ruecken: [130, 133, 138], schulter: [130, 133, 138], nacken: [124, 127, 132] } } }
 };
