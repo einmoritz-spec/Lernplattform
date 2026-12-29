@@ -31,7 +31,8 @@ function bauen(g, grob, bin, federn, { L, luft, ast }) {
   const sp = 3.08 + .85 * a.schnabel.l, kopf = M.punkt(K, [a.HALS[0] + (sp - .95) * a.kopf + a.hals[0], a.HALS[1] + 1.0 * a.kopf + a.hals[1], 0]), w = a.schwanz.w, X = v.e([-1, .70, 0]), S = .22 + 3.05 * a.schwanz.l + Math.max(0, a.schwanz.spiess), end = M.punkt(K, v.p(a.SCHW, [X[0] * Math.cos(w) - X[1] * Math.sin(w), X[0] * Math.sin(w) + X[1] * Math.cos(w), 0], S));
   const cm = L / v.l(v.p(kopf, end, -1)), spann = 5.4 * a.fluegel.g * a.fluegel.l * (1 + (a.fluegel.spitz || 0) * .4);
   const M0 = luft ? [.1, 3.3, 0] : [(kopf[0] + end[0]) / 2, Math.max(kopf[1] + .6, 4.6) * .5, 0], radius = luft ? spann * 1.25 + 1 : Math.max(v.l(v.p(kopf, M0, -1)), v.l(v.p(end, M0, -1)), M0[1]) * 1.22 + .5, weite = 2 * radius * cm;
-  const still = { ...W.gewichte, huepfen: 0, laufen: 0 }, leben = Vogel3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, gewichte: still } } }); leben.weiter(.1); let zeit = null, phase = 0, H = ruhe;
+  /* bleibt auf seinem Platz; der gestreckte Flügel würde aus dem Bild ragen */
+  const still = { ...W.gewichte, huepfen: 0, laufen: 0, strecken: 0 }, leben = Vogel3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, gewichte: still } } }); leben.weiter(.1); let zeit = null, phase = 0, H = ruhe;
   /* im Flug: schlagen, bei großen Arten dazwischen gleiten, Füße angezogen */
   const flug = (T, dt) => {
     const hz = W.schlag || 15; phase += dt * hz * 2 * Math.PI; const h = Vogel3D.haltung(), f = Vogel3D.schlag(phase, h); if (W.gleiten) { const u = T * .45 % 1, k = weich(.5 - W.gleiten * .5, .62 - W.gleiten * .5, u) * (1 - weich(.88, 1, u)), m = (x, z) => x + (z - x) * k; f.fl = f.fr = m(f.fl, .96); f.sl = f.sr = m(f.sl, .14); f.vl = f.vr = m(f.vl, 0); }

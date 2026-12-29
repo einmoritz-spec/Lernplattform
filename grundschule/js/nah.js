@@ -17,17 +17,19 @@ function modell(id, art) {
   const k = id + "|" + art; if (fertig.has(k)) return fertig.get(k); const p = new Promise((ja, nein) => { if (!arbeiter) { arbeiter = new Worker("js/nah-werkstatt.js"); arbeiter.onmessage = ({ data }) => { const w = wartet.get(data.nr); wartet.delete(data.nr); if (w) data.fehler ? w[1](new Error(data.fehler)) : w[0](data); }; arbeiter.onerror = e => { for (const w of wartet.values()) w[1](e); wartet.clear(); arbeiter = null; }; } wartet.set(++nr, [ja, nein]); arbeiter.postMessage({ nr, id, art, grob: GROB }); });
   fertig.set(k, p); p.catch(() => { }); while (fertig.size > MODELLE) fertig.delete(fertig.keys().next().value); return p;
 }
+/* Singvögel gibt es als lebendiges 3D-Modell (nah-vogel3d.js), alles andere rechnet die Werkstatt */
+const raum = t => { const w = () => modell(t.m.b.n, artVon(t)); return window.NahVogel3d?.passt(t) ? NahVogel3d.hole(t).catch(w) : w(); };
 /* In einer ruhigen Minute alles bereitlegen, was beim ersten Antippen sonst stocken würde: Zeichenprogramme der Grafikkarte und Werkstatt */
 const nahOffen = () => !!document.querySelector("#nah");
-function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => { fertig.delete("|vorab"); if (!nahOffen()) for (const f of [d.FELL, d.FS]) if (f) R?.tierProgramm(f); setTimeout(vorrat, 600); }).catch(() => { }); }
+function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => { fertig.delete("|vorab"); if (!nahOffen()) for (const f of [d.FELL, d.FS]) if (f) R?.tierProgramm(f); window.NahVogel3d?.vorab(R.g).catch(() => { }); setTimeout(vorrat, 600); }).catch(() => { }); }
 /* Tiere, die gerade zu sehen sind, schon neben der Seite rechnen: Beim Antippen ist das Modell dann da. Alle halbe Minute nachsehen, immer nur eines zugleich */
 async function vorrat() {
   setTimeout(vorrat, 30000); if (N || document.hidden || !document.body.classList.contains("startseite")) return; const w = Szene.zustand?.()?.held ? scrollY : 0, L = [window.SzVoegel, window.SzTiere].flatMap(Q => (Q?.sicht?.() || []).map(s => { const x = (s.x0 + s.x1) / 2, y = (s.y0 + s.y1) / 2 - w; return x > 0 && x < innerWidth && y > 0 && y < innerHeight ? Q.treffer(x, y, 4) : null; })).filter(t => t?.m?.b && t.z);
-  for (const t of L.slice(0, MODELLE)) { if (N) return; await modell(t.m.b.n, artVon(t)).catch(() => { }); }
+  for (const t of L.slice(0, MODELLE)) { if (N) return; await raum(t).catch(() => { }); }
 }
 addEventListener("load", () => setTimeout(() => (window.requestIdleCallback || setTimeout)(() => { try { vorwaermen(); } catch (e) { console.error(e); } }), 3000));
 const artVon = t => t.z?.loch ? "loch:" + (/x\d/.exec(t.z.fr || "")?.[0] || (/jung/.test(t.m.b.n) ? "x7" : "x1")) : t.haltung ? "stand:" + t.haltung : t.z.luft ? "flug" : t.z.nass ? "wasser" : t.m.nur && !/^[skzp]$/.test(t.m.nur) ? "sitz" : "stand";   // sitz: auf dem Ast, Zehen umgreifen ihn
-function vor(t) { if (t?.m?.b && t.z && kann()) { modell(t.m.b.n, artVon(t)); const s = Szene.zustand?.(); if (s?.wald && s.ohneBaum && window.SzHoehle?.nah(s, t.z, 1)) SzHoehle.nahBild(s); } if (!R && kann()) setTimeout(() => R || (R = NahBild.neu(document.createElement("canvas"), GROB)), 0); }
+function vor(t) { if (t?.m?.b && t.z && kann()) { raum(t).catch(() => { }); const s = Szene.zustand?.(); if (s?.wald && s.ohneBaum && window.SzHoehle?.nah(s, t.z, 1)) SzHoehle.nahBild(s); } if (!R && kann()) setTimeout(() => R || (R = NahBild.neu(document.createElement("canvas"), GROB)), 0); }
 
 let R = null, geht; const kann = () => geht ??= !!window.NahBild && !!window.Worker && (() => { try { const g = document.createElement("canvas").getContext("webgl2"); g?.getExtension("WEBGL_lose_context")?.loseContext(); return !!g; } catch { return false; } })();
 
@@ -177,7 +179,7 @@ function auf(t, o) {
   const wasser = !P && (z.nass || z.wat), art = luft || sitz ? 0 : wasser ? (st.meer ? 2 : 1) : st.meer ? t.m.salz ? 3 : 4 : winter ? 5 : 3; n.boden = art;
   n.xE = W * .5; n.yE = P ? H * (schmal ? .76 : .80) : luft ? H * .45 : Math.min(H * (sitz ? .64 : .72), H * (schmal ? .43 : .445) + n.bh * n.sE * .5); n.hyE = art ? n.yE - H * (P ? .20 : wasser ? .30 : .27) : 0;
   if (n.platz) rahmen(n); else if (im) { n.xE -= im.dx * n.sE; n.yE = H * (schmal ? .40 : .42) - im.dy * n.sE; } else if (sitz === "k") n.xE = W * (W < 700 ? .42 : .56); n.fuss = sitz === "p" || sitz === "z" && !st.wald;
-  document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) modell(t.m.b.n, artVon(t)).catch(() => { });
+  document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) raum(t).catch(() => { });
   /* Aufbau in kleinen Stücken: Zuerst entsteht das flache Bild der Landschaft, damit fährt die Kamera sofort los (vorfahrt). Das bewegt der Browser neben der Seite, es bleibt also flüssig, während hier Gras, Sitzplatz und Tier entstehen.
      Liegt alles auf der Grafikkarte, übernimmt sie mitten in der Fahrt, an derselben Stelle und mit demselben Tempo (los). Ein Stück darf ein Versprechen liefern, dann wird darauf gewartet */
   n.ab = performance.now(); const g = aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }), dran = v => requestAnimationFrame(() => setTimeout(stueck, 0, v)), stueck = v => { if (N !== n) return; if (!n.ziel) return umkehren(n); try { const r = g.next(v); if (r.done) return los(n); r.value?.then ? r.value.then(dran, dran) : dran(); } catch (e) { console.error("Heranzoomen:", e); ende(); } }; dran(); return true;
@@ -320,7 +322,7 @@ function* pflanze(n, P, st) {
 }
 function lade(n) { if (n.lade.next().done) { n.lade = null; n.mod = n.laden; n.da = performance.now(); } }
 async function tier(n) {
-  try { const m = await modell(n.t.m.b.n, artVon(n.t)); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
+  try { const m = await raum(n.t); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
   catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
 }
 /* Eigenleben aus der Nähe: blinzeln, sich aufplustern und schütteln, singen, Wind im Gefieder. Alles beginnt und endet bei null, damit das erste und das letzte Bild der Startseite gleichen */
@@ -344,7 +346,7 @@ function leben(n, T, dt) {
   /* An der Höhle, die gerade entsteht, hämmert der Specht: kurze Folgen von Schlägen, dazwischen schaut er sich um */
   if (n.hackt && !n.ruhig) { const u = (T - 2.4) % 4.6, an = u > .4 && u < 2.5 ? weich(.4, .7, u) * (1 - weich(2.2, 2.5, u)) : 0; n.hieb = an * (24 + 22 * Math.max(0, Math.sin((u - .7) * 21)) ** 2); if (an) for (let i = 0; i < 3; i++) n.kopf[i] *= 1 - .3 * an; } else n.hieb = 0;
   /* In der Höhle und beim Hämmern nur blinzeln */
-  const g0r = regung(n, T), g = n.hackt || n.im ? { ...g0r, plustern: 0, schnabel: 0, kopfZu: null } : g0r, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined, hd = n.im ? .3 : 1, K = g.kopfZu ? n.kopf.map((v, i) => v + g.kopfZu[i]) : n.kopf; return { gier: g0 + n.gier * da * hd, neig: n0 + n.neig * da * hd, kipp: amStamm, ...g, kopf: amStamm ? [0, K[1] * hd - n.hieb, -K[0] * (n.im ? .35 : .8)] : K, atem: n.ruhig ? 0 : m.laenge * (.0035 * Math.sin(T * 2.3) + .016 * (g.plustern || 0)), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
+  const g0r = regung(n, T), g = n.hackt || n.im ? { ...g0r, plustern: 0, schnabel: 0, kopfZu: null } : g0r, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined, hd = n.im ? .3 : 1, K = g.kopfZu ? n.kopf.map((v, i) => v + g.kopfZu[i]) : n.kopf; return { T, heim: !n.ziel, ruhig: n.ruhig, gier: g0 + n.gier * da * hd, neig: n0 + n.neig * da * hd, kipp: amStamm, ...g, kopf: amStamm ? [0, K[1] * hd - n.hieb, -K[0] * (n.im ? .35 : .8)] : K, atem: n.ruhig ? 0 : m.laenge * (.0035 * Math.sin(T * 2.3) + .016 * (g.plustern || 0)), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
 }
 function lageBei(n, e, T) {
   let k = n.K ** e; const s = n.s0 * (n.sE / n.s0) ** e, w = 1 - (1 - e) ** 1.7, ax = misch(n.x0, n.xE, w), wippt = n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0, ay = misch(n.y0, n.yE, w) + wippt, hy0 = n.wl - n.rollt; let hy, oy;
