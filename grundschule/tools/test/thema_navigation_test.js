@@ -30,7 +30,14 @@ async function lauf(b, [name, width, height]) {
       t("Reiter stoßen nicht an die Knöpfe rechts", l.a.at(-1)[1] < l.suche.l, l);
       t("Leiste schmal und neben dem Text", l.leiste.r - l.leiste.l <= 130 && l.leiste.r <= l.text.l, [l.leiste, l.text]);
     }
-    t("Inhalt beginnt früh", l.text.o < (handy ? 330 : 300), l.text.o);
+    /* Seit dem großen Themenbild im Kopf (29.12.2026, Entscheidung von Moritz) beginnt der Text tiefer als vorher */
+    t("Inhalt beginnt früh", l.text.o < (handy ? 480 : 400), l.text.o);
+    const k = await p.evaluate(() => { const r = s => document.querySelector(s).getBoundingClientRect(), b = r("#themaKopf .tbild"), g = document.createRange(), h = (g.selectNodeContents(document.querySelector("#themaKopf h1")), g.getBoundingClientRect()), a = r("#merkKnopf"), i = document.querySelector("#themaKopf .tbild img"); return { bl: b.left, br: b.right, bu: b.bottom, ho: h.top, hr: h.right, ar: a.right, da: i.naturalWidth > 0, kopf: r("#themaKopf").height }; });
+    t("Themenbild geht bis an den rechten Rand", k.da && Math.abs(k.br - width) < 2 && (!handy || Math.abs(k.bl) < 2), k);
+    t("Titel und Knöpfe liegen nicht auf dem Bild", handy ? k.ho >= k.bu : k.hr < k.bl + 100 && k.ar < k.bl, k);
+    await p.click("#themaKopf .quellen-gruppe > a"); await w(300);
+    t("Liste der Quellen liegt ganz vorn", await p.evaluate(() => { const l = document.querySelector("#themaKopf .quellen-liste"), x = l.getBoundingClientRect(); return x.height > 20 && x.left >= 0 && x.right <= innerWidth + 1 && [[8, 8], [x.width / 2, x.height - 8]].every(([a, b]) => x.top + b > innerHeight - 70 || l.contains(document.elementFromPoint(x.left + a, x.top + b))); }));
+    await p.evaluate(() => document.querySelectorAll(".chip-gruppe.offen").forEach(e => e.classList.remove("offen")));
 
     /* Titel wandert beim Lesen in den Kopf */
     await p.evaluate(() => scrollTo(0, 1500)); await w(500);
