@@ -42,7 +42,7 @@ function lage(st) {
   st.kueste = { flut: tide, strand, /* Hochwasserlinie: dazwischen liegt bei Ebbe das Watt */ hochwasser: x => linie(x, 0, P.c0), linie, buhne, ort, boden, /* Bildpunkte je Meter bei Höhe y */ meter: y => Math.max(0, y - wl) / h, mass: y => klemm(.16 + 1.02 * (y - wl) / D, .16, 1.1), turm: turmOrt() };
 }
 /* Oberkante der Dünenkette bei x, damit der Turm immer auf dem Boden steht */
-function kamm(x) { let y = P.wl; for (let l = 900; l > 16; l *= .985) for (const d of [38, 42, 46, 50, 54]) { const p = ort(d, l, hoeheB(d, l)), n = ort(d, l * .985, hoeheB(d, l * .985)); if (p.z > 0 && (p.x - x) * (n.x - x) <= 0) y = Math.min(y, p.y, n.y); } return y; }
+function kamm(x) { let y = P.wl; for (let l = 1500; l > 16; l *= .985) for (const d of [38, 42, 46, 50, 54]) { const p = ort(d, l, hoeheB(d, l)), n = ort(d, l * .985, hoeheB(d, l * .985)); if (p.z > 4 && n.z > 4 && (p.x - x) * (n.x - x) <= 0) y = Math.min(y, p.y, n.y); } return y; }
 const turmOrt = () => { const x = P.B * (P.held ? .945 : .93); return { x, y: kamm(x), h: (P.held ? 58 : 92) * P.S }; };
 /* Querschnitt der Kette: Fuß bei 21 m, Kamm bei etwa 46 m */
 const hoeheB = (d, l) => { const u = klemm((d - 21 - 3 * Math.sin(l / 17)) / 25); return duenenH(l) * (u * u * (3 - 2 * u)) * (.92 + .16 * fbm(l / 13, d / 9, 2)); };
@@ -183,7 +183,7 @@ void main(){
   /* Schein und Glitzern unter Sonne oder Mond */
   float br=26.*S+t*(.30+.35*wind), gx=(p.x-G.x)/br, saeule=exp(-gx*gx), gw=exp(-gx*gx*.12);
   float gz=n2(vec2(p.x/(3.+min(t,90.)*.10)+T*.6,log(t+2.)*46.-T*1.1)), gz2=n2(vec2(p.x/(6.+min(t,90.)*.16)-T*.5,log(t+2.)*30.+T*.8)); float fu=smoothstep(.60,.93,gz*.62+gz2*.5+neig*.35);
-  me=mix(me,sch,clamp(saeule*(.34+.25*neig)*schein+gw*.13*schein,0.,.8)); me+=sch*fu*(saeule*1.15+gw*.10)*glanz*(1.-.45*smoothstep(20.,110.,t/S));
+  me=mix(me,sch,clamp(saeule*(.34+.25*neig)*schein+gw*.13*schein,0.,.8)); me+=sch*fu*(saeule*1.15+gw*.10)*glanz*(1.-.92*smoothstep(12.,85.,t/S));
   /* Brandung: Schaum auf dem Kamm, dahinter ein Teppich */
   float bz=smoothstep(26.+18.*wind,5.,s)*smoothstep(.26,.56,am+.26*wind), hinter=fr-.5; vec2 sp=vec2(l*.8,(s+T*.55)*1.15); float tx=mix(.55,netz(sp*1.15)*.75+.25*n2(sp*3.),smoothstep(.55,.12,fw));
   float kr=smoothstep(-.10,-.015,hinter)*smoothstep(.09+.10*wind+.06*n2(vec2(l*.7,nr)),.0,hinter)*bz, te=smoothstep(0.,.05,hinter)*smoothstep(.46,.04,hinter)*bz*smoothstep(.34-.12*wind,.75,tx)*(.5+.4*wind);
@@ -196,7 +196,7 @@ void main(){
   float du=exp(-t/(5.*S))*dunst; c=mix(c,hor,du); c=mix(c,sch,schein*.10*exp(-pow((p.x-G.x)/(R.x/q*.30),2.))*exp(-t/(70.*S)));
   c+=(hs(gl_FragCoord.xy)-.5)*.010; o=vec4(c,1.);
 }`;
-let el = null, gl = null, pr = null, U = null, kaputt = false, werte = null, letzt = 0, fein = 1, last = [], st0 = null;
+let el = null, gl = null, pr = null, U = null, kaputt = false, werte = null, letzt = 0, fein = 1, last = [], ruhig = false, st0 = null;
 function grafik() {
   if (gl || kaputt) return !!gl; el = document.createElement("canvas"); el.className = "sz-me"; gl = el.getContext("webgl2", { alpha: false, antialias: false, powerPreference: "low-power", preserveDrawingBuffer: true }); if (!gl) { kaputt = true; el = document.createElement("canvas"); el.className = "sz-me"; return false; }
   const teil = (a, t) => { const s = gl.createShader(a); gl.shaderSource(s, t); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error("Küste:", gl.getShaderInfoLog(s)); return s; };
@@ -256,11 +256,11 @@ function feuer(c, t, st, B) {
     if (Math.abs(L) < 12) continue; const G = c.createLinearGradient(p.x, 0, p.x + L, 0), br = Math.abs(L) * .045 + 3 * S * Math.max(0, qz), dy = -S * 5 * qz; for (const [o, m] of [[0, 1], [.25, .52], [.6, .18], [1, 0]]) G.addColorStop(o, `rgba(255,238,200,${(kraft * m).toFixed(3)})`); c.fillStyle = G; for (const m of [1, .55]) { c.beginPath(); c.moveTo(p.x, p.y - .8 * S); c.lineTo(p.x + L, p.y + dy - br * m); c.lineTo(p.x + L, p.y + dy + br * m); c.lineTo(p.x, p.y + .8 * S); c.fill(); } }
   const R = 11 * S, G = c.createRadialGradient(p.x, p.y, 0, p.x, p.y, R); G.addColorStop(0, `rgba(255,232,180,${.95 * an})`); G.addColorStop(.25, `rgba(255,214,140,${.4 * an})`); G.addColorStop(1, "rgba(255,200,120,0)"); c.fillStyle = G; c.fillRect(p.x - R, p.y - R, R * 2, R * 2); c.restore();
 }
-/* Je Bild: Wasser etwa 30-mal je Sekunde, Gras jedes zweite Mal. Wird es zäh, rechnet das Meer gröber */
+/* Je Bild: Wasser etwa 30-mal je Sekunde, Gras jedes zweite Mal. Wird es zäh, rechnet das Meer gröber, hilft auch das nicht, steht es still */
 let nr = 0;
 function bild(c, t, st, B) {
-  schiffe(c, st, B); feuer(c, t, st, B); if (!B) return; if (letzt && t - letzt < 30) return; const dt = t - letzt; letzt = t; male(t); if (nr++ % 2 === 0) gras(t);
-  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 52 && fein > .5) { fein *= .78; groesse(); } last = []; } }
+  schiffe(c, st, B); feuer(c, t, st, B); if (!B) return; if (letzt && t - letzt < 30) return; const dt = t - letzt; letzt = t; if (!ruhig) male(t); if (nr++ % 2 === 0) gras(t);
+  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
 }
 function weg() { el?.remove(); gr?.remove(); werte = null; st0 = null; halme = []; letzt = 0; }
 return { am, flut, buhneMalen, lage, ebenen, meer, fertig, bild, weg, KLEID, bueschel, halme: h => { halme = h; } };
