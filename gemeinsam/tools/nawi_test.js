@@ -1,7 +1,7 @@
 /* Prüft alle Themen und Aufgaben von Physik, Biologie und Chemie.
      node gemeinsam/tools/nawi_test.js [physik|biologie|chemie …]             Daten: Aufbau, Formeln, Bilder mit Quelle, Aufgaben, Generatoren
      node gemeinsam/tools/nawi_test.js --browser [fach …]                      zusätzlich jede Seite bei 390 px und 1280 px (Webserver auf Port 8765)
-     NUR=<thema> …                                                             nur diese Themen (genaue ids, mit Komma getrennt) */
+     NUR=<thema> …                                                             nur diese Themen (genaue ids, mit Komma getrennt), NUR=seiten nur Start, Werkzeuge, Simulationen und Probearbeit */
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -61,11 +61,23 @@ function aufgabe(roh, f, arten, wo) {
   }
   if (n > 1 && gesehen.size < 4) nein(wo, `Generator liefert nur ${gesehen.size} verschiedene Aufgaben`);
 }
+// Zahl mit Einheit und Rechnen im Antwortfeld
+{
+  const { trenne, umgerechnet } = await import('../nawi/js/einheiten.js'), { zahlOderRechnung, schoen } = await import('../nawi/js/rechnen.js');
+  const wert = (t, soll, text) => { t = schoen(t); const x = zahlOderRechnung(t); if (!Number.isNaN(x)) return x; const q = trenne(t), u = umgerechnet(zahlOderRechnung(q.zahl), q.einheit, soll, text); return u.hinweis ? 'Hinweis' : u.x; };
+  for (const [t, soll, text, w] of [['72 km/h', 'm/s', '', 20], ['72 km/h', 'm/s', 'Das Auto fährt 72 km/h', 'Hinweis'], ['5 N', 'kg', '', 'Hinweis'], ['3·10^8 m/s', 'km/s', '', 3e5], ['12:4 m', 'cm', '', 300], ['1,67·10^-27 kg', '· 10⁻²⁷ kg', '', 1.67], ['20 cm3', 'l', '', 0.02], ['30°', '°', '', 30], ['sin⁻¹(0,5)', '°', '', 30], ['5 %', '%', '', 5], ['5 xy', 'm', '', 'Hinweis'], ['2 m', 'm', 'Seil 3 m', 2]]) {
+    const x = wert(t, soll, text); if (typeof w === 'number' ? !(Math.abs(x - w) <= 1e-9 * Math.abs(w)) : x !== w) nein('Einheiten', `„${t}“ gesucht in ${soll}: ${x} statt ${w}`);
+  }
+}
 const FACHLISTE = [];
 for (const id of faecher) {
   const f = (await import(join(WURZEL, id, 'fach.js'))).default, arten = { ...ARTEN, ...(f.arten || {}) }; FACHLISTE.push(f);
   const doppelt = f.themen.map((t) => t.id).filter((x, i, l) => l.indexOf(x) !== i); if (doppelt.length) nein(id, `Thema doppelt: ${doppelt}`);
   for (const [n, lade] of Object.entries(f.module || {})) { zahl.module++; try { if (typeof (await lade()).default !== 'function') nein(`${id} Modul ${n}`, 'kein default export'); } catch (e) { nein(`${id} Modul ${n}`, e.message); } }
+  for (const w of f.werkzeuge || []) { if (w.bild && !existsSync(join(WURZEL, id, w.bild))) nein(`${id} ${w.id}`, `Bild fehlt: ${w.bild}`); for (const t of Object.keys(w.themen || {})) if (!f.themen.some((x) => x.id === t)) nein(`${id} ${w.id}`, `Thema ${t} gibt es nicht`); }
+  if (f.simulationen && !nur.length) { // Liste noch aktuell? (gemeinsam/tools/sim_liste.js)
+    const l = (await f.simulationen.laden()).default; for (const x of l) if (!f.themen.some((t) => t.id === x.t) || !existsSync(join(WURZEL, id, `bilder/sim/${x.t}-${x.n}.webp`))) nein(`${id} Simulationen`, `${x.t} ${x.n}: Thema oder Bild fehlt`);
+  }
   for (const t of f.themen) {
     if (!dran(t.id)) continue;
     const wo = `${id}/${t.id}`; zahl.themen++; if (t.bild && !existsSync(join(WURZEL, id, t.bild))) nein(wo, `Kartenbild fehlt: ${t.bild}`);
@@ -93,7 +105,7 @@ console.log(`${zahl.themen} Themen, ${zahl.aufgaben} Aufgaben, ${zahl.module} Mo
 if (browser) {
   const pw = await import('playwright').catch(() => { const w = holen('node:child_process').execSync('npm root -g').toString().trim(); return holen(join(w, 'playwright')); });
   const b = await (pw.chromium || pw.default.chromium).launch(), seiten = [];
-  for (const f of FACHLISTE) { if (!nur.length) seiten.push([f.id, '#/'], [f.id, '#/lernstand'], [f.id, '#/fit'], ...f.stufen.map((s) => [f.id, `#/k/${s.id}`]), ...(f.werkzeuge || []).map((w) => [f.id, `#/werkzeug/${w.id}`])); for (const t of f.themen) { if (!dran(t.id)) continue; const I = (await t.laden()).default; seiten.push(...['', '/versuche', '/ueben', '/merken'].map((x) => [f.id, `#/t/${t.id}${x}`]), [f.id, `#/blatt/${t.id}`], ...I.uebungen.flatMap((u) => ['leicht', 'mittel', 'schwer'].map((s) => [f.id, `#/ueben/${t.id}/${u.id}/${s}`]))); } }
+  for (const f of FACHLISTE) { if (!nur.length || nur.includes('seiten')) seiten.push([f.id, '#/'], [f.id, '#/lernstand'], [f.id, '#/fit'], ...f.stufen.map((s) => [f.id, `#/k/${s.id}`]), [f.id, '#/arbeit'], ...(f.werkzeuge?.length ? [[f.id, '#/werkzeuge']] : []), ...(f.werkzeuge || []).flatMap((w) => [[f.id, `#/werkzeug/${w.id}`], ...[...new Set(Object.values(w.themen || {}).filter(Boolean))].map((x) => [f.id, `#/werkzeug/${w.id}/${encodeURIComponent(x)}`])]), ...(f.simulationen ? [[f.id, '#/simulationen'], ...(await f.simulationen.laden()).default.map((x) => [f.id, `#/sim/${x.t}/${x.n}`])] : [])); for (const t of f.themen) { if (!dran(t.id)) continue; const I = (await t.laden()).default; seiten.push(...['', '/versuche', '/ueben', '/merken'].map((x) => [f.id, `#/t/${t.id}${x}`]), [f.id, `#/blatt/${t.id}`], ...I.uebungen.flatMap((u) => ['leicht', 'mittel', 'schwer'].map((s) => [f.id, `#/ueben/${t.id}/${u.id}/${s}`]))); } }
   let i = 0, alt = fehler;
   // Jede Aufgabe bauen, Lösung eintragen lassen und prüfen: muss als richtig gelten
   for (const f of FACHLISTE) {
@@ -115,6 +127,7 @@ if (browser) {
       const [f, h] = seiten[n]; wo = f + h;
       if (f !== fach) { await p.goto(`http://localhost:8765/${f}/${h}`); fach = f; } else await p.evaluate((x) => { location.hash = x; }, h);
       await p.waitForTimeout(350);
+      if (h.startsWith('#/werkzeug/') && h.split('/')[3] && !await p.locator('.werkzeug-feld button').evaluateAll((l, x) => l.some((k) => k.textContent.trim() === x), decodeURIComponent(h.split('/')[3]))) nein(wo, 'diesen Knopf gibt es im Werkzeug nicht');
       if (await p.locator('h1:text("Das hat nicht geklappt")').count()) nein(wo, 'Seite lädt nicht');
       for (const w of [breit, breit === 390 ? 1280 : 390]) {
         await p.setViewportSize({ width: w, height: 850 }); await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 25)); } });

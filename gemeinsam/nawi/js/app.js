@@ -2,9 +2,10 @@
 import { $, $$, txt, esc, icon, setzeFachText, flash, mische } from './kern.js';
 import { Speicher, GUT, tagNr } from './speicher.js';
 import { ARTEN } from './arten.js';
-import { teilHtml, belebe, versuchHtml } from './teile.js';
+import { teilHtml, belebe, versuchHtml, module } from './teile.js';
 import { STUFEN, ziehe, aufgabeZeigen, runde, auswertung } from './uebung.js';
 import { blattSeite } from './blatt.js';
+import { arbeitSeite } from './arbeit.js';
 
 let F, S, arten, ansicht, aufraeumen = null, lauf = 0;
 const themen = () => F.themen, thema = (id) => F.themen.find((t) => t.id === id);
@@ -15,12 +16,13 @@ const farbe = (t) => bereich(t)?.farbe || F.farbe;
 const vorrat = {};
 const lade = async (t) => (vorrat[t.id] ||= (await t.laden()).default);
 const themenDer = (s) => F.stufen.find((x) => x.id === s) && F.bereiche.map((b) => ({ b, l: F.themen.filter((t) => t.stufe === s && t.bereich === b.id) })).filter((x) => x.l.length);
+const WZ = () => F.werkzeugeTitel || 'Werkzeuge';
 const ea = (t) => (t.ea ? '<em class="ea" title="erhöhtes Anforderungsniveau">eA</em>' : '');
 
 /* ---------- Kopf ---------- */
 function kopf(r) {
   const da = F.stufen.filter((s) => F.themen.some((t) => t.stufe === s.id));
-  $('#reiter').innerHTML = da.map((s) => `<a href="#/k/${s.id}" class="${s.id === r.stufe ? 'aktiv' : ''}"${s.id === r.stufe ? ' aria-current="page"' : ''}><span class="kl-wort">Klasse&nbsp;</span>${esc(s.titel)}</a>`).join('') + (F.werkzeuge?.length ? `<a href="#/werkzeuge" class="${r.seite.startsWith('werkzeug') ? 'aktiv' : ''}"><span class="wz-lang">Werkzeuge</span>${icon('werkzeug', 'wz-kurz')}</a>` : '');
+  $('#reiter').innerHTML = da.map((s) => `<a href="#/k/${s.id}" class="${s.id === r.stufe ? 'aktiv' : ''}"${s.id === r.stufe ? ' aria-current="page"' : ''}><span class="kl-wort">Klasse&nbsp;</span>${esc(s.titel)}</a>`).join('') + (F.werkzeuge?.length ? `<a href="#/werkzeuge" class="${r.seite.startsWith('werkzeug') ? 'aktiv' : ''}"><span class="wz-lang">${WZ()}</span>${icon('werkzeug', 'wz-kurz')}</a>` : '');
   $('#kopf').classList.toggle('durchsichtig', r.seite === 'start');
   $('#klasseNr').textContent = S.klasse;
 }
@@ -42,6 +44,7 @@ function start() {
     <section class="start-raster">${held ? `<a class="held-karte" href="${held.href}"><span class="hk-art">${held.art}</span><h2>${txt(held.t)}</h2><p>${txt(held.i)}</p><span class="hk-knopf">${held.k}${icon('pfeil')}</span></a>` : ''}
       <a class="woche-karte" href="#/lernstand"><span class="hk-art">Diese Woche</span><span class="wk-tage">${wo.map((t) => `<span class="${kl(t.w)}${t.heute ? ' heute' : ''}"><i></i>${t.n}</span>`).join('')}</span><b>${sum ? `${sum} ${sum === 1 ? 'Aufgabe' : 'Aufgaben'}` : 'Noch nichts geübt'}</b><span class="wk-link">Lernstand ansehen →</span></a></section>
     <a class="fit" href="#/fit">${icon('misch')}<span><b>Fit bleiben</b><small>8 gemischte Aufgaben aus Klasse ${esc(st.titel)}</small></span>${icon('pfeil')}</a>
+    <div class="mehr-raster">${[['#/arbeit', 'arbeit', 'Probearbeit', 'Mit Uhr, Punkten und Note'], ...(F.simulationen ? [['#/simulationen', 'regler', 'Simulationen', F.simulationen.text]] : []), ...(F.werkzeuge?.length ? [['#/werkzeuge', 'versuch', WZ(), F.werkzeugeText || F.werkzeuge.slice(0, 3).map((w) => w.titel).join(', ')]] : [])].map(([h, ic, n, x]) => `<a href="${h}">${icon(ic)}<span><b>${txt(n)}</b><small>${txt(x)}</small></span></a>`).join('')}</div>
     <h2 class="start-h">Klasse ${esc(st.titel)}</h2>${gruppen(st.id)}
     ${F.themen.some((t) => t.stufe !== st.id) ? '<h2 class="start-h">Andere Klassen</h2>' : ''}<div class="klassen-raster">${F.stufen.filter((s) => s !== st).map((s) => { const n = F.themen.filter((t) => t.stufe === s.id).length; return n ? `<a href="#/k/${s.id}"><b>Klasse ${esc(s.titel)}</b><span>${n} ${n === 1 ? 'Thema' : 'Themen'}</span></a>` : ''; }).join('')}</div></div>`;
 }
@@ -57,7 +60,7 @@ async function themaSeite(id, teil, nr) {
   let inhalt = '', teile = [];
   if (teil === '') {
     inhalt = `<div class="th-spalten"><div class="th-text">${I.einstieg ? `<p class="th-einstieg">${txt(I.einstieg)}</p>` : ''}${I.abschnitte.map((a, j) => `<section class="karte-weiss" id="a${j}"><h2>${txt(a.titel)}</h2>${a.teile.map(teilHtml).join('')}</section>`).join('')}
-      ${hat.ueben ? `<a class="fit th-los" href="#/t/${id}/ueben">${icon('stift')}<span><b>Jetzt üben</b><small>${I.uebungen.map((u) => txt(u.titel)).join(', ')}</small></span>${icon('pfeil')}</a>` : ''}
+      ${hat.ueben ? `<a class="fit th-los" href="#/t/${id}/ueben">${icon('stift')}<span><b>Jetzt üben</b><small>${I.uebungen.map((u) => txt(u.titel)).join(', ')}</small></span>${icon('pfeil')}</a>` : ''}${laborLinks(id)}
       ${I.quellen?.length ? `<p class="th-quellen">Quellen: ${I.quellen.map((q) => (q.url ? `<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.titel)}</a>` : esc(q.titel))).join('; ')}</p>` : ''}</div>
       <nav class="th-inhalt" aria-label="Abschnitte"><b>Auf dieser Seite</b>${I.abschnitte.map((a, j) => `<button type="button" data-ab="${j}">${txt(a.titel)}</button>`).join('')}</nav></div>`;
     teile = I.abschnitte.flatMap((a) => a.teile);
@@ -105,11 +108,38 @@ function lernstand() {
   const k = $('[data-leeren]'); let sicher = false;
   if (k) k.onclick = () => { if (!sicher) { sicher = true; k.textContent = 'Wirklich alles löschen?'; k.classList.add('gefahr'); return; } S.leeren(); flash('Lernstand gelöscht'); lernstand(); };
 }
-const werkzeuge = () => { ansicht.innerHTML = `<div class="seite"><h1 class="gross">Werkzeuge</h1><div class="themen-raster">${F.werkzeuge.map((w) => `<a class="thema-karte2" href="#/werkzeug/${w.id}" style="--farbe:${w.farbe || F.farbe}"><span class="tk-titel">${txt(w.titel)}</span><span class="tk-text">${txt(w.text || '')}</span></a>`).join('')}</div></div>`; };
-async function werkzeug(id, nr) {
+const werkzeuge = () => { ansicht.innerHTML = `<div class="seite"><h1 class="gross">${WZ()}</h1><div class="themen-raster${F.werkzeuge.some((w) => w.bild) ? ' bild-raster' : ''}">${F.werkzeuge.map((w) => `<a class="thema-karte2" href="#/werkzeug/${w.id}" style="--farbe:${w.farbe || F.farbe}">${w.bild ? `<img src="${esc(w.bild)}" alt="" loading="lazy" width="640" height="400">` : ''}<span class="tk-titel">${txt(w.titel)}</span><span class="tk-text">${txt(w.text || '')}</span></a>`).join('')}</div></div>`; };
+/* Werkzeuge, die zu einem Thema passen: w.themen = { thema: 'Beschriftung des Knopfs, der gleich gedrückt wird' } */
+const laborLinks = (id) => { const l = (F.werkzeuge || []).filter((w) => w.themen && id in w.themen); return l.length ? `<div class="th-labor">${l.map((w) => `<a href="#/werkzeug/${w.id}${w.themen[id] ? `/${encodeURIComponent(w.themen[id])}` : ''}">${w.bild ? `<img src="${esc(w.bild)}" alt="" loading="lazy">` : ''}<span><small>${WZ()}</small><b>${txt(w.titel)}</b></span></a>`).join('')}</div>` : ''; };
+async function werkzeug(id, nr, start) {
   const w = F.werkzeuge.find((x) => x.id === id), m = await w.laden(); if (nr !== lauf) return;
-  ansicht.innerHTML = `<div class="seite werkzeug-seite"><a class="zurueck" href="#/werkzeuge">${icon('zurueck')}Werkzeuge</a><h1 class="gross">${txt(w.titel)}</h1><div class="werkzeug-feld"></div></div>`;
+  ansicht.innerHTML = `<div class="seite werkzeug-seite"><a class="zurueck" href="#/werkzeuge">${icon('zurueck')}${WZ()}</a><h1 class="gross">${txt(w.titel)}</h1><div class="werkzeug-feld"></div></div>`;
   const r = await m.default($('.werkzeug-feld'), w); aufraeumen = typeof r === 'function' ? r : r?.weg || null;
+  if (start) $$('.werkzeug-feld button').find((k) => k.textContent.trim() === start)?.click();
+}
+
+/* ---------- Simulationen: fach.simulationen = { text, laden } → Liste [{ t: Thema, n: Nummer im Thema, titel }] aus gemeinsam/tools/sim_liste.js ---------- */
+let simListe, simFilter = null;
+const simBild = (x) => `bilder/sim/${x.t}-${x.n}.webp`;
+async function simulationen(nr) {
+  simListe ||= (await F.simulationen.laden()).default; if (nr !== lauf) return;
+  simFilter ??= meineStufe().id;
+  const dran = F.stufen.map((s) => ({ s, l: simListe.filter((x) => thema(x.t)?.stufe === s.id) })).filter((x) => x.l.length);
+  const zeig = () => { const l = dran.filter((x) => simFilter === 'alle' || x.s.id === simFilter).flatMap((x) => themenDer(x.s.id).flatMap(({ l: th }) => th.flatMap((t) => x.l.filter((y) => y.t === t.id)))); $('.sim-raster').innerHTML = l.map((x) => `<a class="thema-karte2" href="#/sim/${x.t}/${x.n}" style="--farbe:${farbe(thema(x.t))}"><img src="${simBild(x)}" alt="" loading="lazy" width="480" height="300"><span class="tk-titel">${txt(x.titel)}</span><span class="tk-text">${txt(thema(x.t).titel)}</span></a>`).join(''); $$('[data-sf]').forEach((k) => k.classList.toggle('aktiv', k.dataset.sf === simFilter)); };
+  ansicht.innerHTML = `<div class="seite"><h1 class="gross">Simulationen</h1><p class="th-unter">${simListe.length} Versuche zum Verstellen, auch im Vollbild für die Tafel.</p><div class="stufen sim-filter">${dran.map((x) => `<button type="button" data-sf="${x.s.id}">${esc(x.s.titel)}</button>`).join('')}<button type="button" data-sf="alle">Alle</button></div><div class="themen-raster bild-raster sim-raster"></div></div>`;
+  $$('[data-sf]').forEach((k) => { k.onclick = () => { simFilter = k.dataset.sf; zeig(); }; }); zeig();
+}
+async function simSeite(id, n, nr) {
+  const t = thema(id), I = await lade(t); simListe ||= (await F.simulationen.laden()).default; if (nr !== lauf) return;
+  const m = module(I)[n]; if (!m) { location.replace('#/simulationen'); return; }
+  const l = simListe.filter((x) => thema(x.t)?.stufe === t.stufe), i = l.findIndex((x) => x.t === id && x.n === n), vor = l[i - 1], nach = l[i + 1];
+  ansicht.innerHTML = `<div class="seite sim-seite" style="--farbe:${farbe(t)}"><a class="zurueck" href="#/simulationen">${icon('zurueck')}Simulationen</a><div class="karte-weiss">${teilHtml(m)}</div><a class="blatt-link" href="#/t/${id}">${icon('buch')}<span><b>${txt(t.titel)}</b><small>Erklärung, Versuche und Übungen zum Thema</small></span>${icon('pfeil')}</a>
+    <nav class="th-weiter" aria-label="Weitere Simulationen">${vor ? `<a href="#/sim/${vor.t}/${vor.n}">${icon('zurueck')}<span><small>Davor</small>${txt(vor.titel)}</span></a>` : '<i></i>'}${nach ? `<a href="#/sim/${nach.t}/${nach.n}"><span><small>Danach</small>${txt(nach.titel)}</span>${icon('pfeil')}</a>` : ''}</nav></div>`;
+  aufraeumen = belebe(ansicht, [m], F, () => {});
+}
+function arbeit() {
+  const st = meineStufe(), geuebt = [...new Set(Object.keys(S.erg).map((k) => k.split('/')[0]))].filter((id) => thema(id)?.stufe === st.id);
+  aufraeumen = arbeitSeite(ansicht, { F, S, arten, lade, gruppen: themenDer, start: { stufe: st.id, themen: geuebt } });
 }
 
 /* ---------- Wege ---------- */
@@ -120,12 +150,15 @@ function lies() {
   if (a === 'ueben' && thema(b)) return { seite: 'ueben', id: b, uid: c, st: STUFEN[d] ? d : 'mittel', stufe: thema(b).stufe };
   if (a === 'blatt' && thema(b)) return { seite: 'blatt', id: b, stufe: thema(b).stufe };
   if (a === 'fit') return { seite: 'fit' };
+  if (a === 'arbeit') return { seite: 'arbeit' };
+  if (a === 'simulationen' && F.simulationen) return { seite: 'simulationen' };
+  if (a === 'sim' && F.simulationen && thema(b)) return { seite: 'sim', id: b, n: +c || 0, stufe: thema(b).stufe };
   if (a === 'lernstand') return { seite: 'lernstand' };
   if (a === 'werkzeuge' && F.werkzeuge?.length) return { seite: 'werkzeuge' };
-  if (a === 'werkzeug' && F.werkzeuge?.some((w) => w.id === b)) return { seite: 'werkzeug', id: b };
+  if (a === 'werkzeug' && F.werkzeuge?.some((w) => w.id === b)) return { seite: 'werkzeug', id: b, start: c && decodeURIComponent(c) };
   return { seite: 'start' };
 }
-const eltern = (r = lies()) => ({ stufe: '#/', thema: `#/k/${r.stufe}`, ueben: `#/t/${r.id}/ueben`, blatt: `#/t/${r.id}/ueben`, werkzeug: '#/werkzeuge' }[r.seite] || '#/');
+const eltern = (r = lies()) => ({ stufe: '#/', thema: `#/k/${r.stufe}`, ueben: `#/t/${r.id}/ueben`, blatt: `#/t/${r.id}/ueben`, werkzeug: '#/werkzeuge', sim: '#/simulationen' }[r.seite] || '#/');
 let letzte = '';
 async function zeige() {
   const nr = ++lauf, r = lies();
@@ -139,9 +172,12 @@ async function zeige() {
     if (r.seite === 'ueben') await uebenSeite(r.id, r.uid, r.st, nr);
     if (r.seite === 'blatt') { const I = await lade(thema(r.id)); if (nr === lauf) blattSeite(ansicht, thema(r.id), I, arten, F); }
     if (r.seite === 'fit') await fitSeite(nr);
+    if (r.seite === 'arbeit') arbeit();
+    if (r.seite === 'simulationen') await simulationen(nr);
+    if (r.seite === 'sim') await simSeite(r.id, r.n, nr);
     if (r.seite === 'lernstand') lernstand();
     if (r.seite === 'werkzeuge') werkzeuge();
-    if (r.seite === 'werkzeug') await werkzeug(r.id, nr);
+    if (r.seite === 'werkzeug') await werkzeug(r.id, nr, r.start);
   } catch (e) { console.error(e); if (nr === lauf) ansicht.innerHTML = '<div class="seite"><h1 class="gross">Das hat nicht geklappt</h1><p>Die Seite konnte nicht geladen werden. Prüfe die Verbindung und lade sie neu.</p><button type="button" class="knopf haupt" onclick="location.reload()">Neu laden</button></div>'; }
   finally { window.Laden?.aus(); }
   if (nr !== lauf) return;
@@ -157,11 +193,12 @@ function suche() {
   const glatt = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
   const los = () => {
     const w = glatt(f.value).split(/\s+/).filter(Boolean);
-    const ding = [...F.themen.map((t) => ({ href: `#/t/${t.id}`, t: t.titel, u: `Klasse ${stufe(t.stufe).titel} · ${bereich(t).titel}`, h: glatt(`${t.titel} ${t.inhalte} ${t.stichworte || ''} ${bereich(t).titel}`), k: glatt(t.titel), f: farbe(t) })), ...(F.werkzeuge || []).map((x) => ({ href: `#/werkzeug/${x.id}`, t: x.titel, u: 'Werkzeug', h: glatt(`${x.titel} ${x.text || ''}`), k: glatt(x.titel), f: F.farbe }))];
+    const ding = [...F.themen.map((t) => ({ href: `#/t/${t.id}`, t: t.titel, u: `Klasse ${stufe(t.stufe).titel} · ${bereich(t).titel}`, h: glatt(`${t.titel} ${t.inhalte} ${t.stichworte || ''} ${bereich(t).titel}`), k: glatt(t.titel), f: farbe(t) })), ...(F.werkzeuge || []).map((x) => ({ href: `#/werkzeug/${x.id}`, t: x.titel, u: 'Werkzeug', h: glatt(`${x.titel} ${x.text || ''}`), k: glatt(x.titel), f: F.farbe })), ...(w.length ? sims.map((x) => ({ href: `#/sim/${x.t}/${x.n}`, t: x.titel, u: `Simulation · ${thema(x.t)?.titel || ''}`, h: glatt(`${x.titel} ${thema(x.t)?.titel || ''} simulation`), k: glatt(x.titel), f: F.farbe })) : [])];
     l = (w.length ? ding.filter((d) => w.every((x) => d.h.includes(x))).sort((a, b) => w.every((x) => b.k.includes(x)) - w.every((x) => a.k.includes(x))) : ding.filter((d) => d.u.startsWith(`Klasse ${meineStufe().titel} `))).slice(0, 12); i = 0;
     aus.innerHTML = l.length ? l.map((d, j) => `<a href="${d.href}" class="${j ? '' : 'gewaehlt'}" style="--farbe:${d.f}"><b>${txt(d.t)}</b><span>${txt(d.u)}</span></a>`).join('') : '<p class="leer">Kein Thema gefunden. Versuche ein anderes Wort.</p>';
   };
-  const auf = () => { o.hidden = false; f.value = ''; los(); f.focus(); };
+  let sims = [];
+  const auf = () => { if (F.simulationen && !sims.length) F.simulationen.laden().then((m) => { sims = m.default; if (f.value) los(); }, () => {}); o.hidden = false; f.value = ''; los(); f.focus(); };
   f.oninput = los;
   f.onkeydown = (e) => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); i = Math.max(0, Math.min(l.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1))); $$('a', aus).forEach((a, j) => { a.classList.toggle('gewaehlt', i === j); if (i === j) a.scrollIntoView({ block: 'nearest' }); }); } if (e.key === 'Enter' && l[i]) { o.hidden = true; location.hash = l[i].href; } };
   o.onclick = (e) => { if (e.target === o || e.target.closest('a')) o.hidden = true; };

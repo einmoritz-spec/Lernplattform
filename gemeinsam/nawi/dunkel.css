@@ -80,6 +80,7 @@ html:where(.gs-dunkel) #lpt-tastatur{--lpt-flaeche:#232b3b;--lpt-rand:#46536c;--
 :where(html.gs-dunkel) .wz-menue .wz-an{color:var(--grau)}
 :where(html.gs-dunkel) .touch-tipp{background:rgba(30, 41, 59, .9);color:#ffffff}
 html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc2626;--z-gruen:#15803d;--z-gelb:#eab308;--z-orange:#ea580c;--z-violett:#7c3aed;--z-tuerkis:#0d9488;--z-braun:#a16207;--z-himmel:#223554;--z-wasser:#254062;--z-licht:#fde047;--z-nacht:#e8edf6;--z-metall:#5a6880}
+:where(html.gs-dunkel) .werkzeug-seite input{accent-color:color-mix(in srgb,var(--fach) 52%,#fff)}
 :where(html.gs-dunkel) .flash{background:var(--text);color:#0f172a}
 :where(html.gs-dunkel) .ea{background:var(--hell);color:var(--grau)}
 :where(html.gs-dunkel) .suche-ergebnis a.gewaehlt{background:var(--hell)}
@@ -108,11 +109,16 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .fit{background:#e8edf6;color:#0f172a}
 :where(html.gs-dunkel) .fit:hover{background:#e8edf6}
 :where(html.gs-dunkel) .fit small{color:#cbd5e1}
+:where(html.gs-dunkel) .mehr-raster a{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .mehr-raster a:hover{box-shadow:0 8px 22px rgba(0,0,0,0.21)}
+:where(html.gs-dunkel) .mehr-raster .ic{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .mehr-raster small{color:var(--grau)}
 :where(html.gs-dunkel) .klassen-raster a{background:rgba(24,30,43,0.85)}
 :where(html.gs-dunkel) .klassen-raster a:hover,:where(html.gs-dunkel) .thema-karte2:hover{box-shadow:0 8px 22px rgba(0,0,0,0.21)}
 :where(html.gs-dunkel) .klassen-raster span{color:var(--grau)}
 :where(html.gs-dunkel) .gruppe h2{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
 :where(html.gs-dunkel) .thema-karte2{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .bild-raster img{background:#181e2b}
 :where(html.gs-dunkel) .tk-bild{outline:1px solid var(--linie)}
 :where(html.gs-dunkel) .tk-text{color:var(--grau)}
 :where(html.gs-dunkel) .tk-stand{color:var(--gruen)}
@@ -129,6 +135,9 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .karte-weiss{background:var(--flaeche);box-shadow:var(--schatten)}
 :where(html.gs-dunkel) .th-quellen{color:var(--grau)}
 :where(html.gs-dunkel) .th-quellen a,:where(html.gs-dunkel) .bild-quelle a{text-decoration:underline}
+:where(html.gs-dunkel) .th-labor a{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .th-labor img{background:#181e2b}
+:where(html.gs-dunkel) .th-labor small{color:var(--grau)}
 :where(html.gs-dunkel) .th-weiter a:hover{background:var(--flaeche)}
 :where(html.gs-dunkel) .th-weiter small{color:var(--grau)}
 :where(html.gs-dunkel) .t-merke{background:color-mix(in srgb,var(--fach) 18%, var(--flaeche))}
@@ -159,6 +168,12 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .sim canvas{border-bottom:1px solid var(--linie)}
 :where(html.gs-dunkel) .sim-werte span{color:var(--grau)}
 :where(html.gs-dunkel) .sim-werte b{color:var(--text)}
+:where(html.gs-dunkel) .sim-gross{color:var(--grau)}
+:where(html.gs-dunkel) .sim-gross:hover{background:var(--hell);color:var(--text)}
+:where(html.gs-dunkel) .sim-voll{border:0}
+@media (min-width: 901px) and (orientation: landscape){:where(html.gs-dunkel) .sim-voll canvas{border:0}
+:where(html.gs-dunkel) .sim-voll :is(.sim-werte, .sim-leiste){border-left:1px solid var(--linie)}
+}
 :where(html.gs-dunkel) .sim-regler input{accent-color:color-mix(in srgb,var(--fach) 52%,#fff)}
 :where(html.gs-dunkel) .sim-wahl > div,:where(html.gs-dunkel) .stufen{background:var(--hell)}
 :where(html.gs-dunkel) .sim-wahl button,:where(html.gs-dunkel) .stufen > *{color:#b9c2d0}
@@ -168,6 +183,17 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .sim-schalter input,:where(html.gs-dunkel) .bl-haken input,:where(html.gs-dunkel) .ue-haken input{accent-color:color-mix(in srgb,var(--fach) 52%,#fff)}
 :where(html.gs-dunkel) .versuch-nr{color:color-mix(in srgb,var(--fach) 52%,#fff)}
 :where(html.gs-dunkel) .merk h2{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .pa-gruppe > button{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
+:where(html.gs-dunkel) .pa-thema{border:1.5px solid var(--linie-stark)}
+:where(html.gs-dunkel) .pa-thema.an{border-color:color-mix(in srgb,var(--fach) 60%,#fff);background:color-mix(in srgb,var(--fach) 20%, var(--flaeche))}
+:where(html.gs-dunkel) .pa-start p{color:var(--grau)}
+:where(html.gs-dunkel) .pa-uhr.knapp{color:#f27392}
+:where(html.gs-dunkel) .pa-nummern button{border:1.5px solid var(--linie-stark)}
+:where(html.gs-dunkel) .pa-nummern .da{border-color:transparent;background:color-mix(in srgb,var(--fach) 30%, var(--flaeche))}
+:where(html.gs-dunkel) .pa-nummern .jetzt{border-color:var(--text)}
+:where(html.gs-dunkel) .pa-loesungen summary em{color:var(--grau)}
+:where(html.gs-dunkel) .pa-ok summary span .ic{color:#78eda3}
+:where(html.gs-dunkel) .pa-nein summary span .ic{color:#ee7791}
 :where(html.gs-dunkel) .uebung-karte{background:var(--flaeche);box-shadow:var(--schatten)}
 :where(html.gs-dunkel) .uebung-karte > div > span{color:var(--grau)}
 :where(html.gs-dunkel) .blatt-link{border:1px solid var(--linie-stark)}

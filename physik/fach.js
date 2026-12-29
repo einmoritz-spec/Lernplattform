@@ -1,7 +1,11 @@
 // Physik Gymnasium, Themen nach dem Fachlehrplan Sachsen-Anhalt (Stand 01.08.2022). Format: gemeinsam/nawi/ANLEITUNG.md
 // Reihenfolge der Themen und Bereiche = Reihenfolge auf den Seiten
 let stufe;
-const t = (id, bereich, titel, inhalte, stichworte = '', ea = false) => ({ id, stufe, bereich, titel, inhalte, stichworte, ea, laden: () => import(`./themen/${id}.js`) });
+// Kartenbild: kleines Foto aus dem Thema (Quelle steht dort) oder eigenes Schema als svg
+const SCHEMA = new Set(['arbeit-energie', 'atomkern', 'b-feld', 'beschleunigung', 'bewegungsdiagramme', 'bezugssystem', 'doppelspalt', 'e-feld', 'elektrische-leistung', 'experimentieren', 'gase', 'geneigte-ebene', 'geschwindigkeit', 'gewichtskraft', 'halbwertszeit', 'hebel', 'induktion', 'induktionsgesetz', 'interferenz', 'kepler', 'kinematik', 'kondensator', 'kraefte', 'kraefte-addieren', 'kraftbilanz', 'kreisbewegung-ea', 'licht-schatten', 'linsengleichung', 'messen', 'photoeffekt', 'relativitaet', 'schaltungen', 'schwingungen', 'strahlenschutz', 'stromkreis', 'teilchen-e-feld', 'waermemenge', 'wechselstrom', 'widerstand']);
+const t = (id, bereich, titel, inhalte, stichworte = '', ea = false) => ({ id, stufe, bild: `bilder/karten/${id}.${SCHEMA.has(id) ? 'svg' : 'webp'}`, bereich, titel, inhalte, stichworte, ea, laden: () => import(`./themen/${id}.js`) });
+// themen: { Thema: Knopf im Werkzeug, der beim Öffnen vom Thema aus gleich gedrückt wird }
+const labor = (id, titel, text, themen) => ({ id, titel, text, themen, bild: `bilder/labor/${id}.webp`, laden: () => import(`./labor/${id}.js`) });
 const klasse = (id, themen) => { stufe = id; return themen(); };
 
 export default {
@@ -25,6 +29,16 @@ export default {
     { id: 'quanten', titel: 'Quanten und Atome', farbe: '#15803d' },
     { id: 'relativ', titel: 'Relativität', farbe: '#3730a3' },
   ],
+  werkzeugeTitel: 'Labor', werkzeugeText: 'Frei bauen und messen',
+  werkzeuge: [
+    labor('stromkreis', 'Stromkreis-Baukasten', 'Schaltungen frei bauen, messen, Lampen leuchten lassen', { stromkreis: 'Einfacher Kreis', widerstand: 'Spannungsteiler', schaltungen: 'Reihe', 'elektrische-leistung': 'Parallel', halbleiter: 'LED mit Vorwiderstand' }),
+    labor('wellenwanne', 'Wellenwanne', 'Wände malen, Wellen starten, Beugung und Interferenz sehen', { wellen: 'Spalt breit', interferenz: 'Zwei Erreger', schall: 'Doppler', doppelspalt: 'Doppelspalt' }),
+    labor('optik', 'Optische Bank', 'Licht durch Linsen, Prismen und Spiegel schicken', { spiegel: 'Hohlspiegel', brechung: 'Lichtleiter', linsen: 'Brennpunkt', brechungsgesetz: 'Prisma', linsengleichung: 'Fernrohr', 'licht-welle': 'Regenbogen' }),
+    labor('planeten', 'Planeten-Sandkasten', 'Himmelskörper starten und umeinander kreisen lassen', { gravitation: 'Erde und Mond', kepler: 'Komet' }),
+    labor('sensoren', 'Messen mit dem Handy', 'Beschleunigung, Neigung, Ton und Stoppuhr', { 'geneigte-ebene': 'Neigung', schwingungen: 'Bewegung', 'freier-fall': 'Bewegung', schall: 'Ton', beschleunigung: 'Bewegung' }),
+    labor('formeln', 'Formelsammlung', 'Formel suchen, Werte eingeben, Rechenweg ansehen'),
+  ],
+  simulationen: { text: 'Alle Versuche zum Verstellen', laden: () => import('./simulationen.js') },
   themen: [
     ...klasse('6', () => [
       t('messen', 'arbeiten', 'Wie Physiker arbeiten', 'Beobachten, messen, Größen und Einheiten', 'messwert mittelwert experiment protokoll vorsätze kilo milli'),
