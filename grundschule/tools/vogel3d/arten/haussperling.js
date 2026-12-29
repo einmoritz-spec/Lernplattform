@@ -20,7 +20,7 @@ const kopf = (latz, blass) => o => { const { dx, dy, auf } = o, z = Math.abs(o.z
   if (l > .05) { o.misch(blass && o.zufall > .62 ? [150, 142, 134] : SW, l * (kinn >= brust ? 1 : .95)); if (l > .4) o.m.staerke = 0; } };
 module.exports = {
   id: "haussperling", name: "Haussperling", laenge_cm: 15,
-  gestalt: { rumpf: [1.1, .9, .93], haltung: 18, kopf: .89, hals: [.24, .2], ruecken: .6, kehle: .7, scheitel: .02, stirn: .04, bein: .8, beindicke: 1 },
+  gestalt: { rumpf: [1.1, .9, .93], haltung: 13, kopf: .89, hals: [0.18, 0.18], ruecken: .6, kehle: 1.1, scheitel: .02, stirn: .04, bein: .8, beindicke: 1, nacken: 0.3 },
   schwanz: { l: 1.28, b: 1.0, winkel: -46, kerbe: .14 }, fluegel: { l: 1.05, spitz: .1, g: 1.2, hoch: 0.45, fall: -0.12 },
   schnabel: { l: .86, h: 1.5, b: 1.34, kegel: .88, oben: [40, 38, 42], unten: [72, 68, 68] }, auge: { r: .94, iris: [52, 28, 18], ring: [52, 40, 36] }, beinfarbe: [146, 108, 92],
   farben: { ruecken: [146, 100, 66], schulter: [138, 88, 58], buerzel: [126, 114, 100], oberschwanz: [118, 102, 86], bauch: [188, 180, 170], brust: [170, 162, 154], flanke: [146, 130, 114], steiss: [214, 208, 198], hose: [160, 142, 124], halsseite: WA, kopf: [180, 172, 162], kehle: WA, wange: WA, ohr: WA, nacken: [128, 94, 68], scheitel: GR, stirn: [86, 76, 72], ring: [46, 36, 32] },

@@ -12,8 +12,8 @@ const zeichnung = (o, k = 1) => { const { dx, dy, auf } = o;
 };
 module.exports = {
   id: "bluthaenfling", name: "Bluthänfling", laenge_cm: 13.5,
-  gestalt: { rumpf: [1.14, .83, .85], haltung: 20, kopf: .78, hals: [.32, .36], ruecken: .55, kehle: .5, scheitel: .04, stirn: .08, bein: .86, beindicke: .82 },
-  schwanz: { l: 1.32, b: .95, winkel: -46, kerbe: .40 }, fluegel: { l: 1.19, spitz: .3, g: 1.22, hoch: 0.5, fall: -0.12 },
+  gestalt: { rumpf: [1.14, .83, .85], haltung: 14, kopf: 0.83, hals: [0.22, 0.27], ruecken: 0.5, kehle: 1.1, scheitel: .04, stirn: .08, bein: .86, beindicke: .82, nacken: 0.45 },
+  schwanz: { l: 1.32, b: .95, winkel: -45, kerbe: .40 }, fluegel: { l: 1.19, spitz: .3, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .70, h: 1.14, b: 1.02, kegel: .86, oben: [112, 110, 116], unten: [154, 148, 148], spitze: [66, 60, 62], spitzeab: .68 },
   auge: { r: .98, iris: [44, 26, 16], ring: [96, 78, 64] }, beinfarbe: [124, 88, 74],
   farben: { ruecken: [150, 92, 52], schulter: [146, 86, 48], buerzel: [184, 160, 132], oberschwanz: [78, 64, 56], bauch: [232, 222, 204], brust: [212, 170, 138], flanke: [196, 138, 92], steiss: [236, 230, 218], hose: [190, 164, 136], nacken: [146, 134, 124], halsseite: [160, 146, 132], kopf: G, scheitel: [138, 126, 116], stirn: G, kehle: [216, 204, 188], wange: [156, 142, 128], ohr: [136, 120, 106], zuegel: [158, 144, 130], ueberauge: [180, 168, 154], ring: [186, 172, 156] },

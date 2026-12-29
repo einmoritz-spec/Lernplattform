@@ -3,7 +3,7 @@
 window.KrimiNacht = (() => {
 'use strict';
 const T = NACHT, IDS = T.akte.flatMap(([, l]) => l), S = 'krimi.nacht', FROH = { nacht1: '', nacht7: '', nacht9: 'froh' };
-const FAELLE = NACHT_FAELLE.map((f) => { const t = T.faelle[f.id]; return { ...f, nacht: 1, titel: t.titel, art: t.art, ein: t.ein, ich: t.ich, rest: t.rest, der: t.der, dem: t.dem, tat: t.tat, rollen: { ...Object.fromEntries(f.personen.map((p) => [p, Leute.L[p].r])), ...t.rollen }, schluss: t.fertig, spruch: t.spruch, miene: FROH[f.id] ?? 'froh', ohneBlatt: f.luege || f.jetzt || t.rest };   // Blatt: Flunkern, Gegenwart und „Was bleibt übrig?“ kennt der Baustein nicht
+const FAELLE = NACHT_FAELLE.map((f) => { const t = T.faelle[f.id]; return { ...f, nacht: 1, titel: t.wo ? `${t.wo}: ${t.titel}` : t.titel, art: t.art, ein: t.ein, ich: t.ich, rest: t.rest, der: t.der, dem: t.dem, tat: t.tat, rollen: { ...Object.fromEntries(f.personen.map((p) => [p, Leute.L[p].r])), ...t.rollen }, schluss: t.fertig, spruch: t.spruch, miene: FROH[f.id] ?? 'froh', ohneBlatt: f.luege || f.jetzt || t.rest };   // Blatt: Flunkern, Gegenwart und „Was bleibt übrig?“ kennt der Baustein nicht
 });
 const fall = (id) => FAELLE.find((f) => f.id == id), nr = (id) => IDS.indexOf(id) + 1;
 let app = null, g = lies();   // g: welche Szenen schon zu Ende gesehen sind, { nacht1: { vor: 1, nach: 1 } }

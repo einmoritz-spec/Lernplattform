@@ -14,7 +14,7 @@ const FEST = {
   geschenk: { frage: 'Kurz vor Weihnachten schreibst du dem Weihnachtsmann eine Karte. Diesmal wünschst du nicht dir etwas, sondern ihm. Was?', wahl: [['socken', 'Dicke Socken'], ['buch', 'Ein Buch zum Vorlesen'], ['frei', 'Einen freien Tag']] },
   faelle: {
     fest1: {
-      uhr: ['6:00', '6:00'], ort: 'Nordstation', titel: 'Fünf zu wenig', bild: 'halle', art: 'Wo ist die Liste?', der: 'Die Liste', taeter: 'fest_dilara', jetzt: 1,
+      uhr: ['6:00', '6:00'], ort: 'Nordstation', wo: 'In der Nordstation', titel: 'Fünf zu wenig', bild: 'halle', art: 'Wo ist die Liste?', der: 'Die Liste', taeter: 'fest_dilara', jetzt: 1,
       rest: 'Setze zuerst alle Figuren. Auf dem Feld, das übrig bleibt, liegt die Liste.', ein: 'Vier von der Mannschaft suchen schon, jeder an einer anderen Stelle. Nur dort, wo die Liste liegt, hat noch niemand nachgesehen. Wo ist die Liste?',
       fertig: 'Die Liste liegt in der Teeküche!', spruch: 'Ach ja! Da habe ich auf den Tee gewartet.', miene: 'ertappt0',
       vor: [
@@ -35,7 +35,7 @@ const FEST = {
       spur: ['liste', 'Dilaras Liste', '1000 Namen und 1000 Pakete. Die fünf Pakete, die fehlen, stehen auf keiner Liste.']
     },
     fest2: {
-      uhr: ['6:30', '0:30'], ort: 'New York', titel: 'Die letzte Bahn', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
+      uhr: ['6:30', '0:30'], ort: 'New York', wo: 'In New York', titel: 'Die letzte Bahn', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
       ein: 'Alle erzählen, wo sie gestern in der Pause waren. Ernst und Fenja haben draußen die Rentiere gefüttert. Wo ist das Paket?', fertig: 'Das Paket ist im Dienstraum!', spruch: 'Oh. Das ging aber schnell.', miene: 'ertappt0',
       vor: [
         { b: 'newyork', karte: 1, t: 'Bei dir ist es früh am Morgen. In New York ist noch Nacht.' },
@@ -50,7 +50,7 @@ const FEST = {
       spur: ['oben', 'Das Paket aus New York', 'Bosse hat es versteckt. Warum, will er nicht sagen.']
     },
     fest3: {
-      uhr: ['7:30', '6:30'], ort: 'Reykjavík', titel: 'Dampf', art: 'Wo ist das Paket?', der: 'Das Paket', ich: 1, rest: REST,
+      uhr: ['7:30', '6:30'], ort: 'Reykjavík', wo: 'In Reykjavík', titel: 'Dampf', art: 'Wo ist das Paket?', der: 'Das Paket', ich: 1, rest: REST,
       ein: 'Wo waren alle gestern in der Pause? Du schreibst mit. Fenja war draußen bei den Rentieren. Wo ist das Paket?', fertig: 'Das Paket ist im Aufsichtsraum!', spruch: 'Nun ja. Das war dann wohl ich.', miene: 'ertappt0',
       vor: [
         { b: 'reykjavik', karte: 1, t: 'Ein Freibad mitten im Winter: Das Wasser ist warm, die Luft ist eiskalt.' },
@@ -66,7 +66,7 @@ const FEST = {
       spur: ['oben', 'Das Paket aus Reykjavík', 'Corvin hat es versteckt und auch selbst gepackt.']
     },
     fest4: {
-      uhr: ['8:00', ''], ort: 'Über den Wolken', titel: 'Luftloch', art: 'Wo ist der Umschlag?', der: 'Der Umschlag', ich: 1,
+      uhr: ['8:00', ''], ort: 'Über den Wolken', wo: 'Über den Wolken', titel: 'Luftloch', art: 'Wo ist der Umschlag?', der: 'Der Umschlag', ich: 1,
       rest: 'Setze zuerst alle Figuren. Auf dem Feld, das übrig bleibt, liegt der Umschlag.', ein: 'Alle sagen, wo sie beim Luftloch waren. Nur Fenja fehlt, sie hat Bosse gerade beim Lenken abgelöst. Wo ist der Umschlag gelandet?', fertig: 'Der Umschlag liegt in der Küche!', spruch: 'Der ist mir aus der Schürze gerutscht.', miene: 'ertappt0',
       vor: [
         { b: 'schlitten', karte: 1, t: 'Zwei Pakete, zwei Geheimnisse. Im Schlitten sagt niemand ein Wort.' },
@@ -82,7 +82,7 @@ const FEST = {
       spur: ['umschlag', 'Ein leerer Umschlag', 'Er gehört Ernst. Den Brief hat er aus der Kiste neben dem Teekessel.']
     },
     fest5: {
-      uhr: ['8:30', '13:00'], ort: 'Kolkata', titel: 'Hundert Kuchen', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
+      uhr: ['8:30', '13:00'], ort: 'Kolkata', wo: 'In Kolkata', titel: 'Hundert Kuchen', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
       ein: 'Überall stehen Kartons, und einer davon ist euer Paket. Wo waren alle gestern in der Pause? Fenja war bei den Rentieren. Wo ist das Paket?', fertig: 'Das Paket ist in der Nusskammer!', spruch: 'Mist. Jetzt bin ich dran.', miene: 'ertappt0',
       vor: [
         { b: 'kolkata', karte: 1, t: 'In Kolkata ist schon Mittag. In der Bäckerei duftet es nach Nüssen.' },
@@ -97,7 +97,7 @@ const FEST = {
       spur: ['oben', 'Das Paket aus Kolkata', 'Dilara hat es versteckt. Sie wusste, dass es auf keiner Liste steht.']
     },
     fest6: {
-      uhr: ['9:30', '19:30'], ort: 'Sydney', titel: 'Feierabend am Strand', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
+      uhr: ['9:30', '19:30'], ort: 'Sydney', wo: 'In Sydney', titel: 'Feierabend am Strand', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
       ein: 'Lucys Zahlen zeigen, wie viele von euch gestern wo waren. Wo ist das Paket?', fertig: 'Das Paket ist im Klubraum!', spruch: 'Na schön. Ich erzähle euch alles.', miene: 'still',
       vor: [
         { b: 'sydney', karte: 1, t: 'In Sydney ist Sommer, und es ist schon Abend.' },
@@ -114,7 +114,7 @@ const FEST = {
       spur: ['brief', 'Ernsts Brief', 'Ein Kind wünscht sich etwas für Lucy. Darum hat Ernst sein Paket bei ihr versteckt.']
     },
     fest7: {
-      uhr: ['10:30', '23:30'], ort: 'Kiritimati', titel: 'Kurz vor Mitternacht', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
+      uhr: ['10:30', '23:30'], ort: 'Kiritimati', wo: 'Auf Kiritimati', titel: 'Kurz vor Mitternacht', art: 'Wo ist das Paket?', der: 'Das Paket', rest: REST,
       ein: 'Nur noch ein Paket! Alle erzählen, wo sie gestern in der Pause waren. Wo ist es?', fertig: 'Das Paket ist im Empfang!', spruch: 'Vorsicht, nicht schütteln! Da ist Glas drin.', miene: 'ertappt0',
       vor: [
         { b: 'kiritimati', karte: 1, t: 'Auf dieser Insel beginnt jeder Tag zuerst. In einer halben Stunde ist hier Weihnachten.' },
@@ -130,7 +130,7 @@ const FEST = {
       spur: ['brief', 'Fünf späte Briefe', 'Fünf Kinder haben sich etwas für jemand anderen gewünscht: für Gloria, Jón, Karim, Lucy und Teretia.']
     },
     fest8: {
-      uhr: ['10:45', '23:45'], ort: 'Kiritimati', titel: 'Die Kiste', art: 'Wer war bei der Kiste?', der: 'Die Kiste', taeter: 'fest_asta',
+      uhr: ['10:45', '23:45'], ort: 'Kiritimati', wo: 'Auf Kiritimati', titel: 'Die Kiste', art: 'Wer war bei der Kiste?', der: 'Die Kiste', taeter: 'fest_asta',
       rest: 'Die Kiste stand in der <b>Teeküche</b>. Wer war dort allein mit ihr?', ein: 'Am Putztag hat nur eine Person in der Teeküche geputzt. Sie hat die Kiste dorthin gestellt! Alle erzählen, wo sie waren. Wer war bei der Kiste?', fertig: 'Asta war bei der Kiste!', spruch: 'Ich habe mich schon gefragt, wann du darauf kommst.', miene: 'froh',
       vor: [
         { b: 'briefe', karte: 1, t: 'Eine Frage ist noch offen: Wie sind die späten Briefe in die Teeküche gekommen?' },
@@ -147,7 +147,7 @@ const FEST = {
       spur: ['kiste', 'Astas Kiste', 'Asta hat sie neben den Teekessel gestellt, damit jemand die späten Briefe liest.']
     },
     fest9: {
-      uhr: ['10:55', '23:55'], ort: 'Kiritimati', titel: 'Leise!', art: 'Wo ist Teretia?', der: 'Teretia', taeter: 'fest_fenja', jetzt: 1,
+      uhr: ['10:55', '23:55'], ort: 'Kiritimati', wo: 'Auf Kiritimati', titel: 'Leise!', art: 'Wo ist Teretia?', der: 'Teretia', taeter: 'fest_fenja', jetzt: 1,
       rest: 'Setze zuerst alle Figuren. Auf dem Feld, das übrig bleibt, ist Teretia.', ein: 'Teretia darf nichts merken. Fenja wartet mit dem Paket, die anderen passen auf und geben dir mit der Taschenlampe Zeichen. Wo ist Teretia?', fertig: 'Teretia ist im Funkraum. Im Empfang ist nur Fenja!', spruch: 'Dann los, ich stelle es hin!', miene: 'froh',
       vor: [
         { b: 'wache', karte: 1, t: 'Noch fünf Minuten. Das Paket muss zurück in den Empfang, aber Teretia darf euch nicht dabei sehen.' }
@@ -159,7 +159,7 @@ const FEST = {
       ]
     },
     fest10: {
-      uhr: ['11:55', ''], tag: '25. Dezember', ort: 'Nordstation', titel: 'Das sechste Paket', art: 'Wohin kommt das Paket?', der: 'Das Paket', taeter: 'fest_asta', jetzt: 1,
+      uhr: ['11:55', ''], tag: '25. Dezember', ort: 'Nordstation', wo: 'In der Nordstation', titel: 'Das sechste Paket', art: 'Wohin kommt das Paket?', der: 'Das Paket', taeter: 'fest_asta', jetzt: 1,
       rest: 'Setze zuerst alle Figuren. Auf das Feld, das übrig bleibt, kommt das Paket.', ein: 'Alle verstecken sich. Nur ein Platz bleibt frei, und genau dort soll der Weihnachtsmann das Paket finden. Wohin kommt es?', fertig: 'Das Paket kommt auf den Sessel!', spruch: 'Pst! Ich höre ihn schon.', miene: 'froh',
       vor: [
         { b: 'klopfen', t: 'Am nächsten Vormittag klopft Asta an dein Fenster. Sie hat noch ein Paket dabei, und daran hängt deine Karte!' },

@@ -1,5 +1,6 @@
 # Geschichten der leichten Fälle für faelle_bauen.js
 # id | Ort | Größe | Stufe | feine Stufe | Bild | Figuren, die gesuchte mit * | Räume | Titel | Einleitung | Der … | dem … | „Wer allein mit … war, …“ | Ausrede
+# Titel: ohne Ort. faelle_bauen.js setzt ihn davor („In der Schule: …“, Liste WO in grundschule/js/blatt/krimi-vorlagen.js).
 # Figuren: lückenlos ab A, eine weniger als die Größe. Sie gehören zum Ort, siehe BESETZUNG in js/leute-orte.js.
 # Räume: „Küche“ = dort liegt das Gesuchte, „+Küche“ = kommt im Plan vor (weil die Geschichte davon erzählt), „!huhn“ = dieser Gegenstand steht im Plan, mehrere mit Komma, leer = egal.
 # Ausrede: ergibt sich aus Ort, Figur und Sache. Sie muss zu genau dieser Figur passen, kein Satz für alle.
@@ -26,7 +27,7 @@ schwanz | museum | 5 | 1 | 3 | knochen | albert bianca caruso* dario | +Dinosaal
 schlange | museum | 6 | 2 | 1 | dinoei | albert berta* cyrus dario elif | +Dinosaal, !dinonest | Wer hat das Dinoei? | Im Dinosaal liegt ein Nest. Gestern war noch ein Ei mehr darin. | Das Dinoei | dem Dinoei | hat es mitgenommen | Ich brüte es aus. Als Schulleiterin habe ich viel Geduld.
 altesbuch | museum | 6 | 2 | 2 | buch | albert bela cyrus dilan elif* | Archiv | Wer hat das älteste Buch aufgeschlagen? | Das älteste Buch im Museum ist sonst immer zu. | Das Buch | dem Buch | hat es aufgeschlagen | Darin steht, dass man im Museum leise sein soll. Dreihundert Seiten lang.
 muenze | museum | 7 | 2 | 3 | schatz | albert bo chiara doris edda* fatou | Schatzkammer | Wer hat in die Schatztruhe geschaut? | Das Schloss ist auf, und auf dem Boden liegt eine Goldmünze. | Die Schatztruhe | der Schatztruhe | hat hineingeschaut | Ich wollte die Münzen nach dem Alphabet sortieren. Es sind leider alles Ms.
-pizzarand | museum | 7 | 1 | 3 | pizza | albert bianca cyrus dario edda fred* | +Café | Wer hat im Museum Pizza gegessen? | Zwischen den alten Scherben liegt ein Stück Pizzarand. | Die Pizza | der Pizza | hat sie gegessen | Hier ist doch alles uralt. Ich wollte nicht warten, bis die Pizza es auch ist.
+pizzarand | museum | 7 | 1 | 3 | pizza | albert bianca cyrus dario edda fred* | +Café | Wer hat Pizza gegessen? | Zwischen den alten Scherben liegt ein Stück Pizzarand. | Die Pizza | der Pizza | hat sie gegessen | Hier ist doch alles uralt. Ich wollte nicht warten, bis die Pizza es auch ist.
 dritterball | zirkus | 4 | 1 | 2 | ball | ada bella* carlo | +Manege | Wer hat den dritten Ball? | In der Manege fliegen heute nur zwei Bälle durch die Luft. Geplant waren drei. | Der Ball | dem Ball | hat ihn | Ich übe heimlich mit vier Bällen. Einer hat mir noch gefehlt.
 salat | zirkus | 5 | 1 | 2 | kaninchen | arturo bella carlo doris* | Stallzelt | Wer füttert das Kaninchen? | Das Zauberkaninchen hat heute schon dreimal gefrühstückt. | Das Kaninchen | dem Kaninchen | hat es gefüttert | Als Tierärztin sage ich: Ein Salatblatt geht immer. Zehn gehen auch.
 koenig | zirkus | 5 | 2 | 1 | krone | arturo bella carlo* dunja | +Manege | Wer hat die Zirkuskrone? | Gleich tritt der König der Manege auf, aber die Krone ist weg. | Die Krone | der Krone | hat sie aufgesetzt | Ich bin der König der Bananenschalen. Hoppla!

@@ -3,7 +3,7 @@ const GR = [94, 99, 107], BR = [118, 82, 56], DU = [40, 29, 23], RO = [140, 98, 
 const strich = (staerke, abstand, gross) => ({ art: "strich", farbe: DU, staerke, abstand, gross });
 module.exports = {
   id: "heckenbraunelle", name: "Heckenbraunelle", laenge_cm: 14.5, unruhe: 1.1,
-  gestalt: { rumpf: [1.14, .84, .86], haltung: 8, kopf: .80, hals: [.30, .18], ruecken: .6, kehle: .15, nacken: .9, scheitel: -.03, bein: .98, beindicke: .85 },
+  gestalt: { rumpf: [1.14, .84, .86], haltung: 8, kopf: .80, hals: [.22, .08], ruecken: .4, kehle: .15, nacken: .85, scheitel: -.03, bein: .98, beindicke: .85 },
   schwanz: { l: 1.38, b: 1.15, winkel: -40, kerbe: .1 }, fluegel: { l: 1.16, spitz: .08, hoch: .45, fall: -.12, g: 1.2 },
   schnabel: { l: .80, h: .86, b: .84, oben: [50, 42, 40], unten: [92, 70, 58], spitze: [44, 36, 34], spitzeab: .65 },
   auge: { r: .92, iris: [128, 58, 30], ring: [104, 82, 68] }, beinfarbe: [140, 96, 74], krallen: [80, 60, 48],

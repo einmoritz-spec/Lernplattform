@@ -46,7 +46,7 @@ const BEFUND = new WeakMap(), befund = f => { let b = BEFUND.get(f); if (!b) BEF
 
 /* ---------- Texte ---------- */
 const auszeichnen = s => s.replace(/<b>|<\/b>/g, "**"), hinweise = (f, id) => f.luege ? [auszeichnen(`„${f.hinweise[id].map(e => P.KERN.satz(f, "Ich", e.h, q => f.wer[q].n)).join(" ")}“`)] : (f.hinweise[id] || []).map(e => auszeichnen(P.text(f, id, e, schuetze))).filter(t => t.trim());
-const regelText = f => `In jeder Reihe und in jeder Spalte ist genau eine Figur oder ${schuetze(P.klein(f.der))}.`;
+const regelText = f => `In jeder Zeile und in jeder Spalte ist genau eine Figur oder ${schuetze(P.klein(f.der))}.`;
 const spuren = f => [...(f.luege ? ["**Genau eine Aussage ist geflunkert.** Sie kommt von der Figur, die du suchst. Alle anderen sagen die Wahrheit."] : []), ...(f.schilder ? [`Die **Zahl am Raumschild** sagt, wie viele Figuren in dem Raum waren. ${schuetze(f.der)} zählt nicht mit.`] : []), ...f.spuren.map(e => auszeichnen(P.text(f, null, e, schuetze))).filter(t => t.trim())];
 /* Was die Wörter heißen: ein Satz bei den Regeln oder der Wörterkasten mit kleinen Bildern */
 const benutzt = f => Object.values(f.hinweise).flat().filter(e => e.h).map(e => e.h), wortSatz = f => auszeichnen(schuetze(P.KERN.erklaere(f, benutzt(f).map(h => h[0])).replace(/<b>/g, "\u0001").replace(/<\/b>/g, "\u0002")).replace(/\u0001/g, "<b>").replace(/\u0002/g, "</b>"));
@@ -64,7 +64,7 @@ const K_NAH = new Set(["neben", "linksneben", "rechtsneben", "ueber", "unter", "
 const titelSatz = (t, w, size) => { const z = [], W = t.split(/\s+/); let a = ""; for (const q of W) { const n = a ? a + " " + q : q; if (a && txtBreite(n, { fam: FAM, size }) > w) { z.push(a); a = q; } else a = n; } z.push(a); return z; };
 const buchstabe = (x, y, k, t, farbe, o = {}) => txt(x + k / 2, y + k * .5 + k * .62 * .33, t, { fam: FAM, size: k * .62 / PT, anchor: "mitte", farbe, ...o });
 
-function karte(f, id, w, c, o) {   // eine Figurenkarte, Höhe wird erst mit der Reihe festgelegt
+function karte(f, id, w, c, o) {   // eine Figurenkarte, Höhe wird erst mit der Zeile festgelegt
   const pw = o.bilder ? Math.max(15, Math.min(21, w * .3)) : 0, bk = Math.max(6.6, Math.min(8, c.size * PT * 1.55)), tx = (o.bilder ? pw : bk + 1) + 2.6, tw = w - tx - 2.4, q = id === "?", n = q ? f.der : f.wer[id].n, rolle = q ? "" : f.wer[id].r;
   let ns = c.size * 1.2; while (ns > 7 && txtBreite(n, { fam: FAM, size: ns }) > tw) ns *= .94;
   const nb = 2.2 + ns * PT * .78, nw = txtBreite(n, { fam: FAM, size: ns }), rs = c.size * .82, rw = txtBreite(rolle, { fam: c.fam, size: rs }), daneben = rolle && nw + 1.8 + rw <= tw; let svg = txt(tx, nb, n, { fam: FAM, size: ns, farbe: INK }), y = nb + 1.5;
@@ -77,13 +77,13 @@ function karte(f, id, w, c, o) {   // eine Figurenkarte, Höhe wird erst mit der
     s += S.pfad(`M${r2(x)} ${r2(y0 + bk)}V${r2(y0 + r)}Q${r2(x)} ${r2(y0)} ${r2(x + r)} ${r2(y0)}H${r2(x + bk)}V${r2(y0 + bk - r)}Q${r2(x + bk)} ${r2(y0 + bk)} ${r2(x + bk - r)} ${r2(y0 + bk)}Z`, { fill: F, farbe: INK, d: .45 }) + buchstabe(x, y0, bk, P.buchstabe(f, id), "#fffaf0") + S.rect(x, y0, w, h, { farbe: INK, d: .5, rx: r });
     return s + S.g(x, y0, svg); } };
 }
-/* Karten in Spalten, je Reihe gleich hoch */
+/* Karten in Spalten, je Zeile gleich hoch */
 function karten(f, c, w, sp, o) {
   const ab = 3, kw = (w - (sp - 1) * ab) / sp, alle = [...f.personen, "?"], rest = alle.length % sp, bq = rest ? w - (rest - 1) * (kw + ab) : kw, l = alle.map(id => karte(f, id, id === "?" ? bq : kw, c, o)); let svg = "", y = 0; const br = [];
   for (let i = 0; i < l.length; i += sp) { const z = l.slice(i, i + sp), h = Math.max(...z.map(q => q.h)); z.forEach((q, j) => { svg += q.male(j * (kw + ab), y, h); }); y += h + ab; br.push(y - ab / 2); }
   return { svg, h: y - ab, br: br.slice(0, -1) };
 }
-/* Mit Tippkarten stehen Zahlen am Rand, weil die Karten Reihe und Spalte nennen */
+/* Mit Tippkarten stehen Zahlen am Rand, weil die Karten Zeile und Spalte nennen */
 const zahlen = (f, o, svg) => o.zahlen ? Tipps.mitZahlen(svg, f.karte.length, f.karte[0].length) : svg;
 const bilderstil = d => d.dinge === "alt" ? "alt" : "neu";   // Gegenstände detailreich oder schlicht
 function planBild(f, w, o) {

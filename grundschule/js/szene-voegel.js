@@ -454,7 +454,13 @@ function luft(r, id, ms, dauer, g, erst) {   // g: Würfel des Blocks, damit der
    nach dem Neuladen dieselben. In der Luft (block: so viele Fenster hintereinander) zieht fast 20 Minuten lang dieselbe Art mit demselben Trupp vorbei.
    d Sekunden, v Versatz (damit nicht alle zugleich wechseln), p Wahrscheinlichkeit je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), handy Faktor am Handy,
    ab nur ab dieser Fensterbreite, rang wer bei vollem Bild Vorrang hat (klein zuerst), zone und nah Streifen auf dem Wasser am Computer und am Handy */
-const BLEIBT = 1200, amSee = (r, ms, k) => !st.trocken && (i => i && wasser(r, i, ms, k.d - 40, k))(waehle(r, ms, "w", 6));
+/* Säugetiere im Wasser und Robben am Strand stehen zuerst fest: Wer ihnen im Weg wäre, bekommt einen anderen Platz oder bleibt weg */
+const ausweichen = (ms, dauer, bau) => {
+  const L = Szene.E.tiere !== false && window.SzTiere?.belegt?.(ms, ms + dauer * 1000); if (!L?.size) return bau();
+  const trifft = m => { const w = laenge(m.id) * .5; for (const [t, q] of L) { const z = lage(m, (t - ms) / 1000); if (!z || z.luft || z.flucht) continue; const s = z.s || tiefe(z.y), b = w * s; if (q.some(q => z.x + b > q.x0 && z.x - b < q.x1 && z.y > q.y0 && z.y < q.y1)) return true; } return false; };
+  for (let i = 0; i < 8; i++) { const M = bau(); if (!M || !M.some(trifft)) return M; } return null;
+};
+const BLEIBT = 1200, amSee = (r, ms, k) => !st.trocken && (i => i && ausweichen(ms, k.d, () => wasser(r, i, ms, k.d - 40, k)))(waehle(r, ms, "w", 6));
 const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.n, "block", b), i = waehle(g, (b * k.block * k.d + k.v) * 1000, "l", 9); return i && luft(r, i, ms, k.d, g, n % k.block === 0); };
 /* Auf dem Ast sitzt nur ein Kanal. Nachts sitzt eine Eule auf dem Ast oder im Mai eine Nachtigall */
 const NACHT = /waldkauz|waldohreule|uhu|raufusskauz/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "raufusskauz", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
@@ -466,8 +472,8 @@ const KANAL = [
   { n: "w2", rang: 7, nah: [.07, .14], d: BLEIBT, v: 420, p: [.5, .72, .62, .6, .15], bau: amSee, zone: [.42, .7], klein: true, handy: .3 },
   { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.trocken && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
   { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.trocken && !st.meer && (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1)) },
-  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer ? (i => i && strandbesuch(r, i, ms, k.d, k))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7)) },
-  { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && strandbesuch(r, i, ms, k.d, k, true))(waehle(r, ms, "v", 4)) },
+  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7)) },
+  { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k, true)))(waehle(r, ms, "v", 4)) },
   { n: "z", rang: 5, handy: .7, d: BLEIBT, v: 500, p: [.6, .8, .7, .8, .5], bau: (r, ms, k) => (st.trocken || st.meer) && (i => i && sitzbesuch(r, i, "z", ms, k.d, k))(waehle(r, ms, "z", 6)) },
   { n: "s1", rang: 3, handy: .85, d: BLEIBT, v: 300, p: [.6, .85, .72, .72, 0], bau: singvogel(.5, 5) },
   { n: "s2", rang: 8, d: BLEIBT, v: 900, teil: 1, p: [.2, .42, .34, .34, 0], handy: .25, bau: (r, ms, k) => r() < (st.wald ? .6 : .18) && !st.meer ? (i => i && i !== (st.wald && window.SzHoehle?.besitzer(st)) && specht(r, i, ms, k.d))(waehle(r, ms, "k", 4)) : singvogel(0, 6)(r, ms, k) },
@@ -479,7 +485,7 @@ const KANAL = [
   { n: "s3", rang: 11, ab: 2100, teil: 2, d: BLEIBT, v: 100, p: [.2, .5, .45, .45, 0], bau: singvogel(0, 6) },
   /* nur ab Stufe 4 oder 5 des Reglers */
   { n: "w4", rang: 14, stufe: 4, handy: .8, nah: [.12, .24], d: BLEIBT, v: 250, p: [.5, .8, .75, .75, .2], bau: amSee, zone: [.26, .56], klein: true },
-  { n: "b2", rang: 15, stufe: 4, handy: .7, d: BLEIBT, v: 730, p: [.5, .8, .75, .7, 0], bau: (r, ms, k) => st.meer ? (i => i && strandbesuch(r, i, ms, k.d, k))(waehle(r, ms, "s", 9)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 10)) },
+  { n: "b2", rang: 15, stufe: 4, handy: .7, d: BLEIBT, v: 730, p: [.5, .8, .75, .7, 0], bau: (r, ms, k) => st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 9)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 10)) },
   { n: "s4", rang: 16, stufe: 4, handy: .7, d: BLEIBT, v: 450, teil: 3, p: [.4, .8, .7, .7, 0], bau: singvogel(0, 9) },
   { n: "l3", rang: 17, stufe: 5, handy: .8, d: 64, v: 30, block: 18, p: [.4, .7, .65, .7, .1], bau: vorbei },
   { n: "s5", rang: 18, stufe: 5, handy: .6, d: BLEIBT, v: 1050, teil: 4, p: [.3, .7, .6, .6, 0], bau: singvogel(0, 10) },
@@ -494,7 +500,7 @@ function einteilen() { const v = Szene.viel(); if (v.menge === stufe) return; st
 const last = (b, t) => { let n = 0; for (const m of b.M) { const a = b.ms / 1000 + (m.S[0]?.a ?? 0); if (t >= a - 1 && t <= b.ms / 1000 + m.t + 1) n += m.kueken ? .12 : m.schwarm ? 2 : m.last || 1; } return n; };
 /* Platz schaffen: Wer den niedrigeren Rang hat, kommt nicht oder mit kleinerem Trupp. Es zählt nur, was schon feststeht, deshalb bleibt alles eine Funktion der Uhr */
 function lichten(k, b) {
-  if (!b.M.length) return; const T0 = Math.min(...b.M.map(m => b.ms / 1000 + (m.S[0]?.a ?? 0))), T1 = Math.max(...b.M.map(m => b.ms / 1000 + m.t)), vor = [], max = Math.max(1, HOECHSTENS() - (st.wald && window.SzTiere?.anzahl(b.ms) || 0));
+  if (!b.M.length) return; const T0 = Math.min(...b.M.map(m => b.ms / 1000 + (m.S[0]?.a ?? 0))), T1 = Math.max(...b.M.map(m => b.ms / 1000 + m.t)), vor = [], max = Math.max(1, HOECHSTENS() - (window.SzTiere?.anzahl(b.ms) || 0));
   for (const K of KANAL) if (K.rang < k.rang && dabei(K)) for (let n = Math.floor((T0 - (K.v || 0)) / K.d) - 1; n * K.d + (K.v || 0) < T1; n++) vor.push(besuch(K, n));
   /* Zeitspannen aller anderen, zu voll kann es nur in dem Augenblick werden, in dem jemand dazukommt */
   const spannen = v => v.M.map(m => { const w = m.kueken ? .12 : m.schwarm ? 2 : m.last || 1; return [v.ms / 1000 + (m.S[0]?.a ?? 0) - 1, v.ms / 1000 + m.t + 1, w]; }), fest = vor.flatMap(v => v.I ||= spannen(v)).filter(i => i[1] >= T0 && i[0] <= T1);
@@ -601,7 +607,7 @@ function bauen(s) {
 /* Alle Bilder da, die gerade gebraucht werden? (szene.js blendet erst dann ein) */
 const geladen = () => !an || !Szene.E.voegel || !holt || !!IDX && !!bild.ab && aktive.every(m => !m.b?.img || m.b.da);
 function bild(c, dt, t, s, B) {
-  sicht = []; if (!Szene.E.voegel || !st) return; st = s; einteilen(); T = uhr(t, B); zuletzt = performance.now(); bild.ab ||= zuletzt; const ein = klemm((zuletzt - bild.ab) / 700), deko = () => { c.save(); c.globalAlpha = ein; maleAst(c); c.globalAlpha = ein; malePfaehle(c); c.restore(); }; if (!IDX || st.wald && window.SzTiere && !SzTiere.bereit()) return deko();   // im Wald zählen die Säugetiere mit, sie stehen zuerst fest
+  sicht = []; if (!Szene.E.voegel || !st) return; st = s; einteilen(); T = uhr(t, B); zuletzt = performance.now(); bild.ab ||= zuletzt; const ein = klemm((zuletzt - bild.ab) / 700), deko = () => { c.save(); c.globalAlpha = ein; maleAst(c); c.globalAlpha = ein; malePfaehle(c); c.restore(); }; if (!IDX || window.SzTiere && !SzTiere.bereit()) return deko();   // die Säugetiere zählen mit, sie stehen zuerst fest
   aktive = []; const l = [];
   for (const k of KANAL) {
     const q = T / 1000 - (k.v || 0), n = Math.floor(q / k.d); const spart = x => !B && !besuche.has(k.n + ":" + x) && performance.now() - zuletzt > 8;   // Auftritte über mehrere Bilder verteilt ausdenken, damit nichts stockt
@@ -631,7 +637,7 @@ const gross = new Map();
 async function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
   const [g, kl] = (f || "").split("-"), n = id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode(); const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .9 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
 }
-const stoerer = [(a, b) => st?.wald && Szene.E.tiere && window.SzTiere?.stoert(a, b) || []], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, rundenhoehe, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
+const stoerer = [(a, b) => st && Szene.E.tiere && window.SzTiere?.stoert(a, b) || []], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, rundenhoehe, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
 return { geladen, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
