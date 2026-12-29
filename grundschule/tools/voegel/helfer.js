@@ -1,0 +1,3 @@
+/* Wiederkehrendes für die Arten: Flügelschlag, Haltungen, Schwingenfarben */
+/* Schlag: Winkel des Flügels zu einem Zeitpunkt 0..1 (0 = oben). amp in Grad, hub = mittlere Hebung */
+const schlag = (f, { amp = 42, hub = 8, falte = 34, hand = 26, pfeil = 4, biegung = .10 } = {}) => { const w = f * 2 * Math.PI, ab = Math.sin(w), auf = Math.max(0, -ab), arm = hub + amp * Math.cos(w); return { arm, hand: hand * Math.sin(w - .5) * -1 * -.9 * (ab > 0 ? .55 : -1.15) * (ab > 0 ? 1 : -1) * -1, pfeil: pfeil + auf * falte * .45, pfeilHand: pfeil + 6 + auf * falte, dreh: -ab * 14, biegung: ab * biegung }; };
