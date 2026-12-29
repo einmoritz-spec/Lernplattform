@@ -1,0 +1,59 @@
+# Vögel in 3D: der Baukasten
+
+Jeder Vogel besteht aus rund 3500 bis 4500 einzelnen Federn und wird live gerechnet (WebGL 2, ohne Fremdbibliothek). Er lässt sich aus jeder Richtung zeigen. Vorlage ist der Zaunkönig, jede andere Art ist ein Datenblatt, das ihn verformt und einfärbt. Unabhängig von `tools/voegel/`. In der App noch nicht eingebaut.
+
+## Eine Art anlegen
+
+1. `arten/<id>.js` schreiben, am besten `arten/rotkehlchen.js` oder `arten/buchfink.js` als Muster nehmen. Nur angeben, was von `grund.js` abweicht.
+2. `node pruefen.js <id>` backt die Art (rund 3 Sekunden) und zeichnet eine Tafel von allen Seiten. `--nah` zeigt den Kopf von acht Seiten, `--foto ordner` legt Vergleichsfotos darunter, `--ziel bild.png` bestimmt die Datei. Ein Kleid steht hinter der Art: `node pruefen.js buchfink w`. Fehlt „playwright“: `export NODE_PATH=$(npm root -g)`.
+3. Mit Fotos vergleichen, immer auch von vorn und schräg: Augenlage, Schnabel, Kopfgröße, Haltung, Schwanzlänge, Farbgrenzen.
+4. Bewegt ansehen: lokaler Server im Ordner, dann `vorschau.html?art=<id>`.
+
+`daten/` entsteht beim Backen und liegt nicht im Repo.
+
+## Datenblatt
+
+Zahlen sind relativ zum Zaunkönig (1 = gleich), Farben sRGB 0 bis 255. Die Farbe im Datenblatt ist die Farbe, die man im Bild ungefähr sieht, das Licht ist eingerechnet (`farbtreue`).
+
+| Feld | Bedeutung |
+|---|---|
+| `laenge_cm` | wahre Länge, nur für den Maßstab in der App |
+| `sparen`, `feder`, `unruhe` | Abstand der Federn (größer = weniger), Federgröße, Farbstreuung |
+| `gestalt.rumpf` | Länge, Höhe, Breite |
+| `gestalt.haltung` | Grad, um die der Rumpf aufgerichtet ist, 0 bis etwa 45 |
+| `gestalt.kopf`, `hals`, `nacken` | Kopfgröße, Verschiebung [vor, hoch], Fülle im Nacken |
+| `gestalt.scheitel`, `stirn`, `haube`, `haubeauf` | Kopfform, Länge und Steilheit der Haube |
+| `gestalt.bein`, `beindicke`, `zehe`, `kralle` | Beinlänge, Dicke, Hinterzehe, Hinterkralle |
+| `gestalt.ruecken` | 0 bis 1.2, füllt die Senke zwischen Schultern und Bürzel (üblich .7) |
+| `gestalt.kehle` | 0 bis 1.3, füllt die Kerbe zwischen Kinn und Brust (üblich .7) |
+| `gestalt.borsten` | 0 bis 1, Federn über dem Schnabelgrund (Rabenvögel) |
+| `beinfedern: [rgb]` | befiederte Beine (Mehlschwalbe) |
+| `kahl: { r, c }` | nackte Haut am Schnabelgrund, Umkreis und Farbe (Saatkrähe) |
+| `schwanz` | `l`, `b`, `winkel` (−45 üblich, −60 hängend), `kerbe` (gegabelt), `stufe` (gerundet), `spiess` (nur die äußersten Federn) |
+| `fluegel` | `l`, `spitz` (lange Handschwingen), `g` (Größe des ganzen Flügels) |
+| `schnabel` | `l`, `h`, `b`, `kegel`, `bogen`, `haken`, `kreuz`, `oben`, `unten`, `rand`, `spitze`, `spitzeab` |
+| `auge` | `r`, `x`, `y`, `iris`, `ring` (nackter Rand), `lid` (Farbe beim Blinzeln) |
+| `farben` | Zonen: ruecken, schulter, buerzel, oberschwanz, bauch, brust, flanke, steiss, hose, halsseite, kopf, kehle, wange, ohr, nacken, scheitel, stirn, zuegel, augenstrich, ueberauge, bart, kinn, ring. Spätere liegen über früheren. Fehlt eine, scheint die darunter durch |
+| `muster` | je Zone `{ art, farbe, staerke, abstand, gross, freq }`, `art`: `baender`, `strich`, `tropfen`, `saum` |
+| `schiller` | `{ ueberall: 0..1, <zone>: 0..1, a, b, schwanzA, schwanzB }`, Farben je nach Blickwinkel. Auch `{ staerke, farben: [a, b] }` |
+| `schwinge.<gruppe>` | hand, arm, schirm, handdecken, daumen, grosse, mittlere, kleine, unter. Je `{ c, aussen, aussenstark, saum, saumbreit, spitze, spitzelang, basis, basislang, schiller, quer }`. `basislang` und `spitzelang` sind Anteile der Federlänge. `quer: 1` bändert mit c, aussen, saum (Eichelhäher). `nach: i => ({…})` ändert einzelne Federn, i = 0 innen |
+| `schwanzfedern` | `alle`, `innen`, `aussen` oder Nummer 0 (Mitte) bis 5 (außen), Felder wie oben |
+| `extra(o)` | eigener Code je Feder: `o.dx, o.dy` Lage zum Auge in Kopfmaßen, `o.x, o.y, o.z` Lage in der Vorlage, `o.Z.<zone>`, `o.oben`, `o.unten`, `o.zufall`, `o.rauschen(f)`, `o.auf(a, b, x)`, `o.misch([rgb], anteil)`, dazu `o.m` (Muster) und `o.schiller` |
+| `wesen` | `gang` (`huepfen`, `laufen`), `schlag` (Flügelschläge je Sekunde), `wippen`, `zittern` (Schwanz), `gewichte` je Tätigkeit |
+| `kleider` | Weibchen `w`, `winter`, `schlicht` und so weiter, nur Abweichungen |
+
+## Dateien
+
+| Datei | Zweck |
+|---|---|
+| `form.js`, `grund.js` | Körper aus verschmolzenen Ellipsoiden, setzt die Federn, schreibt `daten/<id>.bin`. `grund.js` hält die Vorgaben |
+| `vogel3d.js` | Zeichnen: `Vogel3D.bild(gl, bin, federbild)`, `.haltung()` |
+| `verhalten.js` | Bewegung: `Vogel3D.leben(saat, { art })`, `.weiter(sekunden)`, `.tu("singen")` |
+| `federbild.py` | zeichnet das Federbild `federn.webp` |
+| `buehne.js`, `vorschau.html` | Vorschau mit Stamm, Kamera, Knöpfen und Messung |
+| `pruefen.js` | Prüftafel einer Art |
+
+- Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
+- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
+- Sparen: `B.dichte` (1 bis 0,45) zeichnet weniger, dafür breitere Federn.
+- Die Federn brauchen Kantenglättung (`antialias: true`), sonst flimmern sie.
