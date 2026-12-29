@@ -282,7 +282,7 @@ function strandbesuch(r, id, ms, dauer, k, wiese) {
   const K = st.kueste, A = ART[id], d = new Date(ms), B = st.breit, S = st.s; if (!K) return null;
   const cm = A.cm, schritt = SCHREITER.test(id), hoch = flutUm(ms + dauer * 500) > .55, watvogel = schritt && cm < 60, saum = !wiese && +A.ku[1] >= +A.ku[2], ruht = watvogel && hoch && !wiese && r() < .75, renner = /sanderling|regenpfeifer/.test(id) && !ruht;
   const n = trupp(r, id, wiese ? cm > 50 ? 2 : 3 : st.handy ? 3 : B > 2000 ? 7 : 5), kl = paarung(r, id, n), von = wiese ? true : r() < .6, M = [], g = wurf(id, ms, "gruppe");
-  const xl = B * (wiese ? .02 : st.handy ? .2 : .27), xr = B * (wiese ? st.handy ? .13 : .15 : st.handy ? .68 : .62), eng = laenge(id) * (ruht ? .85 : schritt ? 1.5 : 1.35);
+  const xl = B * (wiese ? .02 : st.handy ? .2 : .27), xr = B * (wiese ? st.handy ? .13 : .15 : st.handy ? .52 : .62), eng = laenge(id) * (ruht ? .85 : schritt ? 1.5 : 1.35);
   /* v: wie weit oberhalb der Wasserlinie, in Bildpunkten */
   const linie = (x, v) => wiese ? Math.min(st.hoch - 6 * S, st.boden(x) + v) : Math.min(K.hochwasser(x) + v, st.boden(x) - 7 * S), rueck = x => wiese || ruht || !saum ? 0 : st.kueste.strand(x) - st.kueste.hochwasser(x);
   const v0 = wiese ? zw(r, 9, 16) * S : ruht ? zw(r, 14, 24) * S : saum ? zw(r, 5, 10) * S : zw(r, 12, 34) * S; let c = zw(r, misch(xl, xr, .2), misch(xl, xr, .85));
@@ -349,7 +349,7 @@ function luft(r, id, ms, dauer, g, erst) {   // g: Würfel des Blocks, damit der
    nach dem Neuladen dieselben. In der Luft (block: so viele Fenster hintereinander) zieht fast 20 Minuten lang dieselbe Art mit demselben Trupp vorbei.
    d Sekunden, v Versatz (damit nicht alle zugleich wechseln), p Wahrscheinlichkeit je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), handy Faktor am Handy,
    ab nur ab dieser Fensterbreite, rang wer bei vollem Bild Vorrang hat (klein zuerst), zone und nah Streifen auf dem Wasser am Computer und am Handy */
-const BLEIBT = 1200, amSee = (r, ms, k) => !st.wiese && (i => i && wasser(r, i, ms, k.d, k))(waehle(r, ms, "w", 6));
+const BLEIBT = 1200, amSee = (r, ms, k) => !st.wiese && (i => i && wasser(r, i, ms, k.d - 40, k))(waehle(r, ms, "w", 6));
 const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.n, "block", b), i = waehle(g, (b * k.block * k.d + k.v) * 1000, "l", 9); return i && luft(r, i, ms, k.d, g, n % k.block === 0); };
 /* Auf dem Ast sitzt nur ein Kanal. Nachts sitzt eine Eule auf dem Ast oder im Mai eine Nachtigall */
 const NACHT = /waldkauz|waldohreule|uhu/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
