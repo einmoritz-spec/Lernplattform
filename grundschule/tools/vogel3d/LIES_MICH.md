@@ -53,6 +53,8 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `../../js/vogel3d-leben.js` | Bewegung: `Vogel3D.leben(saat, { art })`, `.weiter(sekunden)`, `.tu("singen")` |
 | `federbild.py` | zeichnet das Federbild `federn.webp` |
 | `buehne.js`, `vorschau.html` | Vorschau mit Stamm, Kamera, Knöpfen und Messung |
+| `einbauen.js` | übernimmt gebackene Vögel gepackt in die App (`bilder/voegel/3d/`, mit `index.json`) |
+| `../../js/nah-vogel3d.js` | setzt den Vogel beim Heranzoomen ein (Maß, Fußpunkt, Stamm, Flug) |
 | `pruefen.js` | Prüftafel einer Art |
 | `uebersicht.js` | viele Arten nebeneinander |
 
