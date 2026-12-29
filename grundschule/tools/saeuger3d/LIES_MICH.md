@@ -54,3 +54,27 @@ Vorlage ist der Waschbär. Anders als die Vögel aus Federn: ein geschlossener K
 - Die Mundspalte muss im Kopf liegen, sonst hängt der Unterkiefer ab.
 - Rot und Orange leuchten stark, deshalb rund 20 % dunkler und grauer angeben.
 - Zahlen im Rahmen: höchstens etwa 90 000 Dreiecke und 7000 Büschel, Datei unter 2,5 MB.
+
+## Augen, Schnurrhaare, Haut, Futter, Wasser
+
+Das Auge ist eine flache Linse. Die Lider sind echte Form darüber und laufen in der Farbe des Fells aus. Felder in `auge`:
+
+| Feld | Wirkung | Vorgabe |
+| --- | --- | --- |
+| `tief` | Lage im Kopf, größer heißt tiefer (bis etwa .85) | .62 |
+| `lid` | Oberlid im Ruhezustand, 0 weit offen, .15 ruhiger Blick | 0 |
+| `schraeg` | Neigung der Lidspalte, vorn tiefer | .17 |
+| `breit` | Länge der Lidspalte | 1 |
+| `weite` | Größe der Iris | 1 |
+| `braue` | wie weit das Oberlid vorsteht | .9 |
+| `lidrand` | Dicke der Lider | .10 |
+| `flach` | Wölbung des Augapfels, kleiner heißt flacher | .42 |
+| `rund` | 0 Mandelform, 1 kreisrund ohne Schräge | 0 |
+| `ho`, `hu` | Farbe der Lider oben und unten, sonst aus dem Fell gemessen. Setzen, wenn das Auge in einer schmalen Zeichnung sitzt (Waschbär) | gemessen |
+
+- `schnurrfarbe: [r, g, b]`: Farbe der Schnurrhaare, etwa dunkel beim Eichhörnchen.
+- `glatt: .6`: glättet die Haut nackter Arten (Robben, Schweinswal).
+- `wesen.kann: ["klettern", "schwimmen", "nagen"]` schaltet die Tätigkeiten frei.
+- `wesen.futter = { art: "nuss" | "zweig" | "korn", r, farbe }`: liegt beim Knabbern zwischen den Händen.
+- Klettern: Der Stamm steht in `H.stamm` und wird mitgezeichnet. Eine Bühne mit eigenem Baum übergibt `stamm` und baut mit `ohnestamm: true`.
+- Wasser: `leben(saat, { nass: true, pegel })` lässt Schwimmer schwimmen. `H.nass` (0 bis 1) macht das Fell dunkler und glänzend.
