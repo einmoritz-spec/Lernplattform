@@ -56,13 +56,13 @@ const schwan = (alt, X, { gerade = 0, warm = "#e9e4d8", stolz = 1 } = {}) => {
   const { M } = X, K = [[-50, 18, 1.8, 1.4], [-41, 15, 6, 1.35], [-22, 11, 13.6, 1.25], [-3, 9.4, 16.4, 1.2], [13, 9.4, 15, 1.12], [24.5, 13, 10.4, 1.05], [30, 21, 6.6, 1], ...(gerade ? [[29.6, 31, 4.9, 1], [28.8, 42, 4.1, 1], [29.4, 52.5, 3.9, 1], [32.4, 60, 4.0, .95], [38, 62, 4.3, .84]] : [[30.8, 31, 4.9, 1], [28, 41.4, 4.2, 1], [27.6, 51.4, 3.9, 1], [32, 59.4, 4.0, .95], [38.6, 60.4, 4.4, .84]])];
   const A = alt.kette[11], d = [K[11][0] - A[0], K[11][1] - A[1]], weiss = c => ({ c, saum: ["#ddd8c8", .12] });
   return {
-    kette: K, plus: [...alt.plus.map((p, i) => i ? [p[0] + d[0] + .3, p[1] + d[1] + .3, 0, 2.3, 2.6, 1.5, .8] : [p[0] + d[0], p[1] + d[1], ...p.slice(2)]), [-9, 16, 22, 28, 10, 6.4, 2, true], [-34, 19, 13.6, 15, 7, 5, 2, true]],
-    fluegel: { schulter: [20, 16], spitze: [-57, 19.5], hoehe: 23, bogen: .06, schulterfedern: 1.25, schirm: .84, ende: .13, flanke: .16, armEnde: .72, gd: .05, frei: 1 },
+    kette: K, plus: [...alt.plus.map((p, i) => i ? [p[0] + d[0] - .8, p[1] + d[1] - .6, 0, 1.8, 1.8, 1.4, .6] : [p[0] + d[0], p[1] + d[1], ...p.slice(2)]), [-9, 16, 22, 28, 8.4, 5.2, 2, true], [-34, 20, 13.6, 15, 5.4, 4.8, 2, true]],
+    fluegel: { schulter: [20, 16], spitze: [-57, 19.5], hoehe: 23, bogen: .065, schulterfedern: 1.25, schirm: .84, ende: .13, flanke: .12, armEnde: .72, gd: .05, frei: 1 },
     auge: { r: alt.auge.r * 1.75, vor: .35 },
     schwanz: { ort: [-46, 17.4], winkel: -10, laengen: [19, 18, 16, 13.4, 11], breite: 5.6, ruhe: 12, dach: .5 },
     haltungen: { gruendeln: { beine: false, kette: [[], [], [], [], [14, 9], [26, 10.6], [36.6, 11.4], [47, 11.6, 5], [58, 11.4, 4.2], [68, 11.2, 4], [77, 11], [83, 11]], kopf: -14 },
       picken: { beine: false, kette: [[], [], [], [], [14, 9], [26, 13.4], [35, 20.4], [43, 22.4, 5], [50, 17.4, 4.3], [54, 8, 4], [56, -2], [57.6, -8]], kopf: -80 } },
-    farbe(p) { const f = alt.farbe.call(this, p), h = f.c; if (f.kahl) return f; if (!gerade && p.s > .86 && p.kx > .74 && p.ky > .1) return { c: "#1c1a19", kahl: true, glanz: .2 }; /* Stirnfedern kurz, sonst stehen sie über Schnabel und Auge */ const st = p.s > .86 ? X.weich(.0, .5, p.kx) : 0; return p.s > .5 ? { ...f, l: 1.2 - st * .8, heb: 0, b: .34 + st * .1, c: M("#eceae4", warm, X.weich(.55, .95, p.s) * .8 + p.w * .1) } : { c: M("#efeee9", "#e6e4dd", p.w), l: 1.1, b: .46, heb: .05 }; },
+    farbe(p) { const f = alt.farbe.call(this, p), h = f.c; if (f.kahl) return f;  /* Stirnfedern kurz, sonst stehen sie über Schnabel und Auge */ const st = p.s > .86 ? X.weich(.0, .5, p.kx) : 0; return p.s > .5 ? { ...f, l: 1.2 - st * .8, heb: 0, b: .34 + st * .1, c: M("#eceae4", warm, X.weich(.55, .95, p.s) * .8 + p.w * .1) } : { c: M("#efeee9", "#e6e4dd", p.w), l: 1.1, b: .46, heb: .05 }; },
     schwinge(g, i, n, seite) { return seite === "u" ? { c: "#e4e2db" } : weiss(M("#f6f4e2", "#efeddb", i % 3 / 2)); },
     d3: { schlag: 2.2, farbtreue: .92, wesen: { tempo: 1, gewichte: { tauchen: 0, gruendeln: 2.4, picken: 1.6, schwimmen: 6, putzen: 2, fluegelschlagen: .6 } } },
   };

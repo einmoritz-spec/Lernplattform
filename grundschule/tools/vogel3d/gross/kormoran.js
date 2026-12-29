@@ -11,7 +11,7 @@ const schwimmend = (alt, kleid, X) => ({
   schwanz: { ...alt.schwanz, ort: [-21.5, 27.4], winkel: -2, breite: 3.4, ruhe: 9 },
   haltungen: { ruhe: { beine: false },
     tauchen: { beine: false, kette: [[], [], [], [], [9.4, 26.6], [16.4, 30], [22.4, 30.6, 3.4], [28, 28.4, 2.8], [32, 24.6], [34, 21.6]], kopf: -40 } },
-  d3: { ...alt.d3, bau: "schwimmer", schlag: 3.6, gleiten: .15, wesen: { tempo: 1.3, gewichte: { tauchen: 4.5, schwimmen: 5, gruendeln: 0, picken: 0, trocknen: 0, putzen: 1.4, schlafen: .4, schwanzwackeln: 0, fluegelschlagen: .7 } } },
+  d3: { ...alt.d3, auge: { vor: .25 }, bau: "schwimmer", schlag: 3.6, gleiten: .15, wesen: { tempo: 1.3, gewichte: { tauchen: 4.5, schwimmen: 5, gruendeln: 0, picken: 0, trocknen: 0, putzen: 1.4, schlafen: .4, schwanzwackeln: 0, fluegelschlagen: .7 } } },
 });
 /* bronzebraune Schuppen mit schwarzem Rand */
 const schwinge = (alt, X) => (g, i, n, seite) => seite === "u" || g === "ST" ? alt.schwinge(g, i, n, seite) : g === "HS" || g === "AS" ? { c: "#26241f", saum: ["#14171a", .16] } : G.schuppe(X.M("#51483a", "#443d32", i % 3 / 2), "#12171a", .24, .86);
@@ -32,7 +32,7 @@ module.exports = (alt, kleid, X) => {
     /* Stoßschwanz als Stütze bis fast auf den Boden */
     schwanz: { ...alt.schwanz, ort: [...auf(...alt.schwanz.ort)], winkel: 46, breite: 3.6, ruhe: 14, laengen: [18, 17.6, 16.6, 15, 13, 11] },
     haltungen: { ruhe: {}, putzen: mit(alt.haltungen.putzen), schlaf: mit(alt.haltungen.schlaf) },
-    d3: { ...alt.d3, bau: "steher", schlag: 3.6, gleiten: .15, wesen: { gewichte: { trocknen: 4, schreiten: .8, picken: 0, lauern: 0, schauen: 4, putzen: 2, strecken: .6 } } },
+    d3: { ...alt.d3, auge: { vor: .25 }, bau: "steher", schlag: 3.6, gleiten: .15, wesen: { gewichte: { trocknen: 4, schreiten: .8, picken: 0, lauern: 0, schauen: 4, putzen: 2, strecken: .6 } } },
   };
 };
 module.exports.fassungen = { wasser: "", "schlicht-wasser": "schlicht" };
