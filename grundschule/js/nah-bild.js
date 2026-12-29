@@ -31,7 +31,7 @@ void main(){
   if(art>.5&&p.y>hy){
     float hc=(A.y-hy)/s,t=p.y-hy,sy=t/hc,X=(p.x-A.x)/sy,dz=f/sy-f/s,px=1./sy/L/pr*2.,pz=f/(sy*t)/L/pr*2.;vec2 q=vec2(X,dz)/L;
     /* am Anfang der Boden der Startseite, dann blendet der nahe Boden darüber */
-    vec3 alt=land(p,un),b;
+    /* reicht er nicht bis zum Bildrand, wird er gedehnt */ vec3 alt=land(vec2(p.x,hy+(p.y-hy)*min(1.,(seite.y-wl)*k/max(1.,H-hy))),un),b;
     float wasser=art<2.5?1.:0.,rand=0.;if(uferab>0.){float g=uferab+.5*(fb(vec2(q.x*.35,2.))-.5);rand=smoothstep(g-.05,g+.12+pz*.5,q.y);wasser=rand;}
     vec3 bw=vec3(0),bl=vec3(0);
     if(wasser>0.){

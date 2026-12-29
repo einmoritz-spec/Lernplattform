@@ -139,18 +139,18 @@ function leben(n, T, dt) {
 }
 function lageBei(n, e, T) {
   const k = n.K ** e, s = n.s0 * (n.sE / n.s0) ** e, w = 1 - (1 - e) ** 1.7, ax = misch(n.x0, n.xE, w), wippt = n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0, ay = misch(n.y0, n.yE, w) + wippt, hy0 = n.wl - n.rollt; let hy, oy, ox = klemm(ax - n.x0 * k, n.W - n.W * k, 0);
-  if (n.boden) { hy = misch(hy0, n.hyE, w); oy = hy - n.wl * k; if (oy > 0) oy = 0; } else { oy = klemm(ay - (n.y0 + n.rollt) * k, n.H - n.hoch * k, 0); oy = misch(-n.rollt, oy, w); hy = n.wl * k + oy; }
+  if (n.boden) { hy = misch(hy0, n.hyE, w); oy = hy - n.wl * k; if (oy > 0) oy = 0; } else { oy = klemm(ay - (n.y0 + n.rollt) * k, Math.min(0, n.H - n.hoch * k), 0); oy = misch(-n.rollt, oy, w); hy = n.wl * k + oy; }
   return { k, s, ax, ay, hy, ox, oy };
 }
 function bild(jetzt) {
-  const n = N; if (!n) return; n.lauf = requestAnimationFrame(bild); const dt = Math.min(.05, (jetzt - n.letzte) / 1000), echt = jetzt - n.letzte; n.letzte = jetzt; const T = (jetzt - n.T0) / 1000;
+  const n = N; if (!n) return; n.lauf = requestAnimationFrame(bild); const dt = Math.min(.1, (jetzt - n.letzte) / 1000), echt = jetzt - n.letzte; n.letzte = jetzt; const T = (jetzt - n.T0) / 1000;
   /* Fahrt: weich anfahren, weich ankommen. Fehlt das Modell noch, fährt die Kamera langsamer, bis es da ist */
   n.u ??= 0; const dauer = n.ruhig ? .01 : n.ziel ? 2.3 : 1.15, halt = n.ziel && !n.t.p && !n.mod && !n.ohne && n.u > .30 ? Math.max(.06, 1 - (n.u - .30) * 5) : 1; n.u = klemm(n.u + (n.ziel ? 1 : -1) * dt / dauer * halt); const u = n.u; const an = u ** 1.9; n.e = an / (an + (1 - u) ** 2.5);
   n.nahE = (n.nahE || 0) + ((n.offen ? 1 : 0) - (n.nahE || 0)) * (1 - Math.exp(-dt * 2.6)); const e = n.e, l = lageBei(n, e, T); { const z = 1 + .055 * n.nahE * e; l.s *= z; l.ay += (l.ay - n.H * .45) * (z - 1); }
   n.modell = n.mod ? klemm((jetzt - n.da) / 260) : 0; if (n.modell > 0 && !n.ziel && e < .10) n.modell = e / .10;
   if (n.neuPr) { n.pr = n.neuPr; n.neuPr = 0; R.groesse(n.W, n.H, n.pr); }   // vor dem Zeichnen: Die neue Größe leert die Leinwand
   const m = n.mod && leben(n, T, dt);
-  R.zeichne({ ...l, e, T, un: e * (n.boden ? .75 : .95), ein: n.boden ? weich(.04, .34, e) : 0, wuchs: weich(.22, .8, e), luft: n.luft ? weich(.2, .8, e) : 0, modell: n.modell, dir: n.dir, tier: m, sitz: n.sitzt ? weich(.08, .40, e) : 0, saum: n.sitzt ? .34 * (1 - weich(.82, .995, e)) : 0, kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht });
+  R.zeichne({ ...l, e, T, un: e * (n.boden ? .75 : .95), ein: n.boden ? weich(.04, .34, e) : 0, wuchs: weich(.22, .8, e), luft: n.luft ? weich(.2, .8, e) : 0, modell: n.modell, dir: n.dir, tier: m, sitz: n.sitzt ? weich(0, .16, e) : 0, saum: n.sitzt ? .34 * (1 - weich(.82, .995, e)) : 0, kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht });
   /* Stockt es, wird etwas gröber gezeichnet */
   if (n.ziel && u > .05) { n.zeiten.push(echt); if (n.zeiten.length > 24) { const d = n.zeiten.sort((a, b) => a - b)[12]; n.zeiten = []; if (d > 30 && n.pr > .8) { n.neuPr = Math.max(.75, n.pr * .8); } } }
   if (n.ziel && u >= (n.ruhig ? .5 : .80) && !n.frag) { n.frag = true; n.el.classList.add("frage"); }
