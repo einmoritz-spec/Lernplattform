@@ -528,7 +528,8 @@ let gl; function glitzer(c, t) {
   const { g, h, wl } = st, D = hoch - wl, kraft = g.sonne ? klemm(.25 * h.tag + h.tief) * weich(-5, 1, h.H) : .55 * hell(st.d) * h.nacht; if (kraft < .04) return; gl ||= Array.from({ length: 90 }, () => [Math.random(), Math.random(), Math.random() * 6]); const f = g.sonne ? css(mix(h.schein, [255, 255, 255], .45)) : "#dfe8ff";
   c.fillStyle = f; for (const [a, b, p] of gl) { const y = b ** 1.4, s = Math.max(0, Math.sin((bewegt() ? t / 700 : 1) * (1 + a) + p)) ** 4; if (s < .05) continue; const w = 34 * st.s * (1 + y * 2.4), x = g.x + (a - .5) * 2 * w * (.3 + Math.abs(a - .5)); if (st.ufer(x) < wl + y * D + 4) continue; c.globalAlpha = s * kraft * .75; c.beginPath(); c.ellipse(x, wl + 2 + y * D, (2 + y * 9) * st.s, (.5 + y * .9) * st.s, 0, 0, 7); c.fill(); } c.globalAlpha = 1;
 }
-const start = () => { if (!lauf && !document.hidden) lauf = requestAnimationFrame(bild); };
+let pause = false; const ruht = an => { pause = an; if (!an && st) start(); };   // Heranzoomen (js/nah.js): die Szene dahinter steht still
+const start = () => { if (!lauf && !document.hidden && !pause) lauf = requestAnimationFrame(bild); };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) zeichne(); });
 
 /* ---------- Überfahren, Antippen ---------- */
@@ -554,5 +555,5 @@ function an() { const dk = document.documentElement.classList.contains("gs-dunke
 function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzKueste?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
 const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
-return { E, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+return { E, ruht, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();
