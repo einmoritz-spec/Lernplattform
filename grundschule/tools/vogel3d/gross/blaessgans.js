@@ -1,6 +1,6 @@
 const G = require("./_gaense-taucher.js");
 /* Weiße Blässe, schwarze Querbinden nur am Bauch */
-module.exports = (alt, kleid, X) => { const { M } = X; return G.gans(alt, X, { m: .88, hals: .9, kopf: .97,
+module.exports = (alt, kleid, X) => { const { M } = X; return G.gans(alt, X, { m: .88, hals: .9, kopf: .97, auge: 1.5, d3: { auge: { vor: .2 } },
   farbe(p) { const { X: x, Y: y, s, v, ky, kx, w } = p;
     if (s > .84) return kx > .78 - Math.max(0, ky) * .12 && ky < 1.0 ? { c: "#eceae4", b: .4, l: .8 } : { c: M("#6b5b4d", "#5d4e42", w * .5 + G.auf(0, .9, ky) * .5), b: .36, heb: .02, l: 1.3 };
     if (s > .58) return { c: M("#8d7f71", "#6d5e51", G.auf(.58, .85, s) * .8 + w * .2), b: .32, heb: .02, l: 1.4 };

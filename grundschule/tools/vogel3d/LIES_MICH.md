@@ -113,6 +113,7 @@ Vergleichsfotos liegen außerhalb des Repos und kommen nicht in die App.
 
 Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße in `art.box` (`[[x0, x1], [y0, y1]]`), Schnabelspitze `art.SPITZE`. Schwimmer brauchen `h.wasser` (setzt das Verhalten selbst), der Wasserspiegel ist y = 0. `Vogel3D.leben(saat, { art, wasser: false })` stellt Enten, Gänse und Möwen an Land.
 
+- Weitere Fassungen einer Art: `module.exports.fassungen = { wasser: "" }` in `gross/<id>.js` backt zusätzlich `<id>-wasser` aus dem Kleid `""`. So gibt es den Kormoran stehend (`kormoran`) und schwimmend (`kormoran-wasser`).
 - Klappbare Haube: Nutzt `zusatz(v, h)` im Werkstatt-Blatt `h.haube` (0 angelegt, 1 aufgestellt), backt `gross.js` vier Stellungen mit, `H.haube` klappt sie (Wiedehopf).
 - Bleibt nach `wesen.gewichte` nur `fliegen` übrig, fliegt die Art dauernd und landet nie (Mauersegler).
 - Spechte halten am Stamm immer die Haltung `sitz`, der Schnabel zeigt zum Holz.
