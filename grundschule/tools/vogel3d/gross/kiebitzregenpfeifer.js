@@ -1,0 +1,11 @@
+/* Kiebitzregenpfeifer: Spurt, lange stehen. Kräftig, silbern gescheckte Oberseite, im Sommer Gesicht bis Bauch schwarz */
+const wat = require("./_watvoegel");
+module.exports = (alt, kleid, X) => { const winter = kleid === "winter", sw = "#1b1a1b", sw2 = "#282627", silber = winter ? { muster: ["#dedbd3", 8, .16], saum: ["#c9c5bc", .11] } : { muster: ["#f1efea", 4, .26], saum: ["#c9c7c2", .07] }, a = winter ? "#6d6861" : "#2d2c2d", b = winter ? "#7d7870" : "#3b3a3a";
+  return wat(alt, X, "kiebitzregenpfeifer", { art: "regenpfeifer", schnabel: () => "#1c1b1c", bein: "#3a3a3d", auge: "#120c09", augeR: .20, schnabelDick: .25, feder: .78, schlag: 3.6, wesen: { gewichte: { schreiten: 4, schauen: 5, picken: 1.6, lauern: 0 } },
+    zonen: ({ feld, strich }) => [
+      ...(winter ? [[p => p.s > .74 && p.ky > .42, "#8b857c", "#9a948a", { muster: ["#58534d", 1, .22] }], [strich([[640, 200], [600, 172], [540, 180]], 7), "#e4e1da", "#ece9e3"], [strich([[620, 205], [560, 202], [530, 215]], 9), "#8d877e", "#9b958c"], [p => p.s > .74, "#dedad2", "#e8e5de", p => p.w > .5 ? { muster: ["#8a847a", 1, .16] } : {}],
+        [feld([[530, 230], [660, 230], [660, 370], [560, 420], [500, 380]]), "#d6d1c8", "#e2ded6", { muster: ["#8a847a", 1, .22] }]] : [
+        [feld([[504, 188], [540, 172], [580, 172], [618, 190], [660, 200], [640, 250], [660, 330], [590, 440], [470, 500], [320, 480], [290, 412], [410, 402], [524, 334], [534, 280], [512, 226]]), sw, sw2, { glanz: .3 }],
+        [feld([[430, 215], [500, 120], [660, 110], [660, 215], [500, 200], [540, 270], [530, 330], [470, 335], [480, 260]]), "#f0eeea", "#f8f6f3"]]),
+      [p => p.Y > 395 && p.v < .2, "#ebe9e4", "#f3f1ed"], [1, a, b, silber]],
+    schwingen: [{ HS: "#29282a", HD: "#29282a", AS: { c: a, muster: ["#d6d3cc", 2, 5] }, ST: { c: "#e9e7e3", muster: ["#3c3a3a", 2, 6] }, TF: { c: a, muster: [winter ? "#cfcbc2" : "#efede8", 2, 5], saum: ["#d6d3cc", .06] }, x: winter ? wat.bunt({ c: a, ...silber }, { c: b, saum: ["#d6d3cb", .13] }, { c: a, muster: ["#b4afa5", 1, .2] }) : wat.bunt({ c: a, ...silber }, { c: "#e6e4df", muster: ["#262526", 1, .2] }, { c: b, muster: ["#efede8", 2, 1.7] }, { c: "#29282a", saum: ["#f1efea", .14] }) }, { HS: { c: t => t > .75 ? "#8b8987" : "#d6d4d0" }, x: "#ebe9e6" }] }); };

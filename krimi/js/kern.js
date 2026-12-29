@@ -77,8 +77,8 @@ const ALLE = {
 const WOERTER = [
   ['auf', 'Am Gegenstand', 'auf'], ['neben', 'Am Gegenstand', 'neben', ['neben', 'direkt neben']], ['linksneben', 'Am Gegenstand', 'links neben', ['links neben', 'links von', 'direkt links neben']], ['rechtsneben', 'Am Gegenstand', 'rechts neben', ['rechts neben', 'rechts von', 'direkt rechts neben']],
   ['ueber', 'Am Gegenstand', 'über', ['über', 'direkt über', 'oberhalb von', 'hinter']], ['unter', 'Am Gegenstand', 'unter', ['unter', 'direkt unter', 'unterhalb von', 'vor']], ['zwischen', 'Am Gegenstand', 'zwischen'], ['nichtneben', 'Am Gegenstand', 'nicht neben'], ['ganzlinks', 'Am Gegenstand', 'ganz links auf'], ['nur', 'Am Gegenstand', 'nur … auf'],
-  ['ganz', 'Auf dem Plan', 'ganz oben, unten, links, rechts'], ['aussen', 'Auf dem Plan', 'außen', ['außen', 'am Rand']], ['innen', 'Auf dem Plan', 'innen', ['innen', 'nicht am Rand']], ['reihe', 'Auf dem Plan', 'in der ersten Reihe'], ['spalte', 'Auf dem Plan', 'in der ersten Spalte'], ['reihemit', 'Auf dem Plan', 'Gegenstand in der Reihe'],
-  ['links', 'Zu anderen Figuren', 'weiter links als', ['weiter links als', 'links von']], ['rechts', 'Zu anderen Figuren', 'weiter rechts als', ['weiter rechts als', 'rechts von']], ['oben', 'Zu anderen Figuren', 'weiter oben als', ['weiter oben als', 'oberhalb von', 'höher als']], ['unten', 'Zu anderen Figuren', 'weiter unten als', ['weiter unten als', 'unterhalb von', 'tiefer als']], ['reihen', 'Zu anderen Figuren', 'zwei Reihen weiter oben'], ['spalten', 'Zu anderen Figuren', 'zwei Spalten weiter links'],
+  ['ganz', 'Auf dem Plan', 'ganz oben, unten, links, rechts'], ['aussen', 'Auf dem Plan', 'außen', ['außen', 'am Rand']], ['innen', 'Auf dem Plan', 'innen', ['innen', 'nicht am Rand']], ['reihe', 'Auf dem Plan', 'in der ersten Zeile'], ['spalte', 'Auf dem Plan', 'in der ersten Spalte'], ['reihemit', 'Auf dem Plan', 'Gegenstand in der Zeile'],
+  ['links', 'Zu anderen Figuren', 'weiter links als', ['weiter links als', 'links von']], ['rechts', 'Zu anderen Figuren', 'weiter rechts als', ['weiter rechts als', 'rechts von']], ['oben', 'Zu anderen Figuren', 'weiter oben als', ['weiter oben als', 'oberhalb von', 'höher als']], ['unten', 'Zu anderen Figuren', 'weiter unten als', ['weiter unten als', 'unterhalb von', 'tiefer als']], ['reihen', 'Zu anderen Figuren', 'zwei Zeilen weiter oben'], ['spalten', 'Zu anderen Figuren', 'zwei Spalten weiter links'],
   ['in', 'Im Raum', 'im Raum'], ['in2', 'Im Raum', 'im einen oder anderen Raum'], ['nichtin', 'Im Raum', 'nicht im Raum'], ['mit', 'Im Raum', 'im selben Raum wie'], ['ohne', 'Im Raum', 'nicht im selben Raum'], ['allein', 'Im Raum', 'sonst niemand im Raum'], ['ohnewand', 'Im Raum', 'nicht neben einer Wand']
 ].map(([k, g, n, t]) => ({ k, g, n, t }));
 const LAGE = new Set(['linksneben', 'rechtsneben', 'ueber', 'unter', 'zwischen', 'ganz', 'aussen', 'innen']), NORMAL = WOERTER.map((w) => w.k).filter((k) => !LAGE.has(k)), WORT = Object.fromEntries(WOERTER.filter((w) => w.t).map((w) => [w.k, w.t[0]]));
@@ -128,15 +128,15 @@ function satz(f, wer, h, namen) {
     case 'zwischen': return `${wer} war ${b('zwischen')} ${d[3].slice(6)} ${b(d[2])} und ${DING[c][3].slice(6)} ${b(DING[c][2])}.`;
     case 'ganz': return `${wer} war ${b('ganz ' + a)}.`;
     case 'aussen': case 'innen': return `${wer} war ${b(wort(f, k))}.`;
-    case 'reihe': return `${wer} war in der ${b((a == n - 1 ? 'letzten' : ORD[a]) + ' Reihe')}.`;
+    case 'reihe': return `${wer} war in der ${b((a == n - 1 ? 'letzten' : ORD[a]) + ' Zeile')}.`;
     case 'spalte': return `${wer} war in der ${b((a == n - 1 ? 'letzten' : ORD[a]) + ' Spalte')}.`;
-    case 'reihemit': return `In der ${b('Reihe')} von ${wer} gab es ${wen(d)} ${b(d[2])}.`;
+    case 'reihemit': return `In der ${b('Zeile')} von ${wer} gab es ${wen(d)} ${b(d[2])}.`;
     case 'ohnewand': return `${wer} war ${b('nicht neben einer Wand')}.`;
     case 'allein': return `Bei ${wer == 'Ich' ? 'mir' : wer} war ${b('sonst niemand')} im Raum.`;
     case 'mit': return `${wer} und ${nm(a)} waren im ${b('selben Raum')}.`;
     case 'ohne': return `${wer} und ${nm(a)} waren ${b('nicht im selben Raum')}.`;
     case 'oben': case 'unten': case 'links': case 'rechts': { const w = wort(f, k), i = w.lastIndexOf(' '), t = /^(als|von)$/.test(w.slice(i + 1)); return `${wer} war ${b(t ? w.slice(0, i) : w)}${t ? w.slice(i) : ''} ${nm(a)}.`; }
-    case 'reihen': return `${wer} war genau ${b(`${ZAHL[Math.abs(c)]} Reihe${Math.abs(c) > 1 ? 'n' : ''} weiter ${c < 0 ? 'oben' : 'unten'}`)} als ${nm(a)}.`;
+    case 'reihen': return `${wer} war genau ${b(`${ZAHL[Math.abs(c)]} Zeile${Math.abs(c) > 1 ? 'n' : ''} weiter ${c < 0 ? 'oben' : 'unten'}`)} als ${nm(a)}.`;
     case 'spalten': return `${wer} war genau ${b(`${ZAHL[Math.abs(c)]} Spalte${Math.abs(c) > 1 ? 'n' : ''} weiter ${c < 0 ? 'links' : 'rechts'}`)} als ${nm(a)}.`;
     case 'zahl': return `${gross(r[a].in)} ${c == 0 ? 'war niemand' : c == 1 ? 'war genau eine Figur' : `waren genau ${ZAHL[c]} Figuren`}.`;
     case 'kinder': return `${gross(r[a].in)} ${c == 0 ? 'war kein Kind' : c == 1 ? 'war genau ein Kind' : `waren genau ${ZAHL[c]} Kinder`}.`;

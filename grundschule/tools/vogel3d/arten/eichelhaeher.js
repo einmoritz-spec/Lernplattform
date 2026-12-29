@@ -3,9 +3,9 @@ const W = [238, 236, 230], S = [40, 38, 42], BL = { c: [62, 152, 222], quer: 1, 
 const strich = { art: "strich", farbe: [34, 28, 28], staerke: .95, abstand: .15, gross: 1.15 };
 module.exports = {
   id: "eichelhaeher", name: "Eichelhäher", laenge_cm: 34,
-  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.14, .86, .87], haltung: 22, kopf: .84, hals: [.3, .35], nacken: .1, scheitel: .08, stirn: .04, haube: .06, bein: 1.05, beindicke: 1.15, borsten: 0 },
-  schwanz: { l: 1.65, b: 1.25, winkel: -44, stufe: .16 },
-  fluegel: { l: 1.2, g: 1.3, hoch: .55, fall: -.04 },
+  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.14, .86, .87], haltung: 13, kopf: .8, hals: [.42, .5], nacken: 0, scheitel: .08, stirn: .04, haube: .06, bein: 1.05, beindicke: 1.15, borsten: 0 },
+  schwanz: { l: 1.65, b: 1.25, winkel: -52, stufe: .16 },
+  fluegel: { l: 1.2, g: 1.44, hoch: .47, fall: -.12, breit: .92 },
   schnabel: { l: 1, h: 1.75, b: 1.25, kegel: .2, bogen: .2, haken: .12, oben: [50, 46, 46], unten: [66, 58, 56] },
   auge: { r: 1, iris: [150, 194, 224], ring: [96, 70, 62] }, beinfarbe: [138, 116, 106],
   farben: { ruecken: [144, 106, 100], schulter: [140, 102, 96], buerzel: W, oberschwanz: W, brust: [172, 134, 120], bauch: [188, 150, 130], flanke: [174, 132, 116], steiss: W, kehle: [232, 224, 212], kinn: [232, 224, 212], halsseite: [166, 120, 106], nacken: [162, 114, 100], scheitel: [200, 188, 176], stirn: [210, 200, 190], zuegel: [196, 174, 158], kopf: [166, 122, 108] },

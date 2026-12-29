@@ -1,0 +1,10 @@
+/* Rotschenkel: schreitet hochbeinig, pickt, nickt bei Unruhe. Rote Beine, roter Schnabelgrund, weißer Lidring */
+const wat = require("./_watvoegel");
+module.exports = (alt, kleid, X) => { const winter = kleid === "winter", a = winter ? "#81776b" : "#77654e", b = winter ? "#90867a" : "#877459", rand = winter ? { muster: ["#655c52", 1, .08], saum: ["#aba195", .08] } : { muster: ["#33281d", 2, 2.2], saum: ["#b09b7d", .07] };
+  return wat(alt, X, "rotschenkel", { art: "steher", schnabel: t => t < .5 ? "#dc4a26" : "#231d1b", bein: winter ? "#e0632f" : "#e4501f", auge: "#1c110b", augeR: .19, augenring: "#efede6", pupille: .55, schnabelDick: .19, beinDick: .045, schlag: 4.4, pick: -58, wesen: { schrittdauer: .24, gewichte: { schreiten: 4, picken: 3.4, lauern: 0, kopfwippen: 1.4 } },
+    zonen: ({ feld, strich }) => [
+      [strich([[652, 108], [630, 82]], 4), "#dcd6ca", "#e6e1d6"], [p => p.s > .74 && p.ky > .1, a, b, { muster: ["#3b2f23", 1, winter ? .08 : .26] }], [p => p.s > .8 && p.kx > -.05 && p.ky > -1.2 && p.ky < -.6, "#e2ddd2", "#ece8df", winter ? {} : { muster: ["#6b5a47", 1, .16] }],
+      [feld([[560, 90], [548, 170], [520, 215], [470, 262], [330, 292], [40, 260], [40, 190], [400, 100]]), a, b, rand],
+      [p => p.s > .5 && p.Y < 250, winter ? "#b0a79b" : "#c3b59d", winter ? "#bdb5aa" : "#d3c7b2", { muster: ["#4d3f31", 1, winter ? .08 : .30] }],
+      [1, "#e9e5dc", "#f2efe8", p => winter ? p.w > .7 ? { muster: ["#a0968a", 1, .12] } : {} : { muster: ["#5c4b3a", p.X < 480 ? 5 : 4, p.X < 480 ? .7 : .16] }]],
+    schwingen: [{ HS: "#3a322a", HD: "#3a322a", AS: { c: t => t > .8 ? "#ece9e3" : "#6d5d49" }, ST: { c: "#e4e0d6", muster: ["#5e4f3e", 2, 7] }, TF: { c: a, muster: [winter ? "#6b6257" : "#3b2e21", 2, 6], saum: ["#b3a288", .05] }, x: winter ? { c: a, ...rand } : wat.bunt({ c: a, muster: ["#3b2e21", 2, 2.4], saum: ["#b3a288", .07] }, { c: b, muster: ["#3b2e21", 1, .16], saum: ["#c0b096", .09] }, { c: a, saum: ["#a8957a", .08] }) }, { HS: { c: t => t > .7 ? "#8d8780" : "#dcdad4" }, x: "#eceae6" }] }); };

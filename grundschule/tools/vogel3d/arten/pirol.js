@@ -5,7 +5,7 @@ const feld = (P, x, y) => { let d = 9, innen = false; for (let i = 0, j = P.leng
 const GE = [236, 202, 0], HG = [238, 208, 0], SW = [30, 29, 32], BL = [226, 212, 140];
 module.exports = {
   id: "pirol", name: "Pirol", laenge_cm: 24, farbtreue: .35,
-  gestalt: { rumpf: [1.32, .76, .80], haltung: 24, kopf: .74, hals: [.45, .36], ruecken: .5, kehle: .15, scheitel: 0, stirn: .02, bein: .68, beindicke: 1.1 },
+  gestalt: { nacken: .45, rumpf: [1.32, .72, .78], haltung: 14, kopf: .74, hals: [.42, .28], ruecken: .4, kehle: .15, scheitel: 0, stirn: .02, bein: .68, beindicke: 1.1 },
   schwanz: { l: 1.75, b: 1.15, winkel: -46 }, fluegel: { l: 1.12, spitz: .25, hoch: .6, fall: -.12, g: 1.35 },
   schnabel: { l: 1.12, h: 1.75, b: 1.2, kegel: .08, bogen: .55, haken: .15, oben: [168, 70, 62], unten: [178, 88, 76], rand: [128, 62, 58], spitze: [140, 76, 70], spitzeab: .7 },
   auge: { r: 1.0, y: AY, iris: [132, 34, 24], ring: [96, 44, 30] }, beinfarbe: [88, 88, 96], krallen: [44, 42, 44],

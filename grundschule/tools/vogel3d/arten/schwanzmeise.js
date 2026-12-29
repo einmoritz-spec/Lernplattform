@@ -2,7 +2,7 @@
 const W = [240, 240, 235], S = [28, 27, 31], ROSA = [152, 100, 94], HAUCH = [192, 148, 140];
 module.exports = {
   id: "schwanzmeise", name: "Schwanzmeise", laenge_cm: 14.5, feder: 1.08,
-  gestalt: { rumpf: [.86, 1.02, 1.04], haltung: 16, kopf: 1.06, hals: [-.12, -.10], nacken: .9, scheitel: .16, stirn: .14, bein: .74, beindicke: .95, kehle: 1.3 },
+  gestalt: { rumpf: [.86, 1.02, 1.04], haltung: 16, kopf: 1.06, hals: [-.12, -.10], nacken: .4, scheitel: .16, stirn: .14, bein: .74, beindicke: .95, kehle: 1.3 },
   schwanz: { l: 2.35, b: .8, winkel: -38, stufe: 1.05 }, fluegel: { hoch: .35, fall: -.10, g: 1.08, l: 1.06, spitz: 0 },
   schnabel: { l: .27, h: .9, b: .7, kegel: .5, bogen: .12, oben: [32, 30, 33], unten: [50, 47, 50], rand: [120, 112, 110] },
   auge: { r: .90, y: -.04, iris: [34, 20, 14], ring: [208, 164, 66] }, beinfarbe: [66, 56, 54], krallen: [40, 34, 34],
