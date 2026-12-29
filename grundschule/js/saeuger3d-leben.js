@@ -1,6 +1,6 @@
 /* Säugetiere in 3D, Teil 3: Verhalten. Vorlage ist der Waschbär: watschelnder Sohlengang mit rundem Rücken und hohem Hinterteil,
    Hände, die blind im Wasser tasten, während der Kopf woanders hinschaut, Männchen machen, Waschen auf den Hinterkeulen.
-   Andere Bauarten (hund, huf, marder, nager, hase, igel, robbe) stehen in BAU und artTaten; art.wesen auf dem Datenblatt überschreibt alles.
+   Andere Bauarten (hund, huf, marder, nager, hase, igel, robbe; wal schwimmt und hat ein eigenes walleben) stehen in BAU und artTaten; art.wesen auf dem Datenblatt überschreibt alles.
    const L = Saeuger3D.leben(saat, { art, geruest }); L.weiter(sekunden) liefert die Haltung; L.tu("tasten") löst etwas aus. */
 (() => {
 "use strict";
@@ -41,7 +41,9 @@ const BAU = {
   igel: { gewichte: { schauen: 1.6, gehen: 4, schnuppern: 4, einigeln: .5, kratzen: .2, gaehnen: .2, ruhen: .3 }, gang: { art: "gehen", wiege: .8, federn: .9 }, bauch: 5, gesaess: 6, weg: [18, 46], schwanzdick: [.5, .5, .5, .5, .5], wedeln: .2, abrollen: .7,
     taten: [["gehen", "Lostrippeln"], ["schnuppern", "Schnuppern"], ["einigeln", "Einigeln"], ["gaehnen", "Gähnen"], ["ruhen", "Ruhen"]] },
   robbe: { gewichte: { schauen: 3, robben: 2.4, kopfheben: 2.6, banane: 2.8, flossenkratzen: 1, gaehnen: .8, ruhen: 1.4 }, gang: { art: "robben" }, bauch: 0, gesaess: 0, weg: [14, 34], schwanzdick: [.8, .8, .8, .8, .8], wedeln: .2, abrollen: 0,
-    taten: [["robben", "Losrobben"], ["kopfheben", "Kopf heben"], ["banane", "Bananenhaltung"], ["flossenkratzen", "Kratzen"], ["gaehnen", "Gähnen"], ["ruhen", "Ruhen"]] }
+    taten: [["robben", "Losrobben"], ["kopfheben", "Kopf heben"], ["banane", "Bananenhaltung"], ["flossenkratzen", "Kratzen"], ["gaehnen", "Gähnen"], ["ruhen", "Ruhen"]] },
+  wal: { gewichte: { schwimmen: 6, atmen: 1.2, treiben: .9, springen: .05 }, tempo: 21, tief: 11, gipfel: -.8, bogen: 60, treibtief: 3.2, scheitel: 3.6, schlag: 1, ausschlag: 1, kurve: .85, biegsam: .7, pause: [2, 4], sprung: { hoch: 9, lang: 84, tempo: 2 },
+    taten: [["schwimmen", "Losschwimmen"], ["atmen", "Atem holen"], ["treiben", "Treiben lassen"], ["springen", "Springen"]] }
 };
 /* Aus Gelenken und Bauart: Körperformen, Gangarten und Griffe dieser Art. Höhen werden am Gerüst ausgerechnet, nicht geraten */
 function bauplan(art, G) {
@@ -63,7 +65,7 @@ function bauplan(art, G) {
   const rN = (art.nase && art.nase.r ? art.nase.r[1] : .7) + (W.bodenluft ?? .5); F.tief = nase(vier, rN); F.wach = { ...vier, nick: vier.nick + .02, brust: vier.brust + .06, hals: vier.hals + .22, kn: .06 };
   if (bau === "robbe") {
     const rest = i => { const p = G.BEIN[i].p[3]; return [p[0], p[1], p[2], 0, 0, 0, 0]; }; vier.hand = rest(0); vier.flosse = rest(2); vier.liegt = 1; vier.fuss = [0, 0]; vier.y = 0; vier.kn = -.05; F.gang = { ...vier, hals: .08, kn: 0 };
-    const p = g.hinten[3], b = g.becken; F.banane = { ...vier, nick: -.20, lende: .22, brust: .16, hals: .22, kn: .10, y: .8, flosse: [p[0] + 1.2, p[1] + 4.2, p[2] * .8, 0, -.30, 0, 0] }; F.liegen = { ...vier, hals: -.12, kn: -.16 }; F.wach = { ...vier, brust: .14, nick: -.02, hals: .36, kn: .12 }; F.gestuetzt = F.wach;
+    const p = g.hinten[3], b = g.becken; /* das ganze Becken hebt sich mit, damit an der Flossenwurzel nichts zerrt */ F.banane = { ...vier, nick: -.36, lende: .38, brust: .16, hals: .22, kn: .10, y: 2.8, schw: ruhS.map((a, i) => a + .42 + i * .05), flosse: [p[0] + .3, p[1] + 1.1, p[2], 0, -.16, 0, 0] }; F.liegen = { ...vier, hals: -.12, kn: -.16 }; F.wach = { ...vier, brust: .14, nick: -.02, hals: .36, kn: .12 }; F.gestuetzt = F.wach;
   } else {
     /* flach aufliegender Mittelfuß */ const flachH = { n: 0, k: 0, kipp: PI / 2 - aH - .14, pol: [.3, -.25, .35] }, flachV = { n: 0, k: 0, kipp: PI / 2 - aV - .16, pol: [-.1, .35, 1.1] }, mf = g.mittelfuss || [0, 0], schulter = f => G.punkt(probe(f), "brust", BV.p[0]), huefte = f => G.punkt(probe(f), "becken", BH.p[0]);
     /* Hinterballen so weit vor die Hüfte, dass die Ferse fast darunter liegt */ const hocke = (f, x = .3) => { const h = huefte(f); f.fuss = [h[0] + sl(BH) * .92 + x - BH.p[3][0], .6]; f.lauf = [0, flachH]; if (!mf[1]) f.lauf = 0; return f; };
@@ -85,13 +87,63 @@ function bauplan(art, G) {
   const nah = (p, f, i, l) => { if (!f) return p; const g = probe(f), S = g.P[i], T = G.punkt(g, "kopf", p), d = v.p(T, S, -1), w = v.l(d); if (w <= l) return p; const n = v.p(q.dreh(q.inv(g.R[4]), v.p(v.p(S, d, l / w), g.P[4], -1)), K); return [n[0], n[1], max(1, n[2]), ...p.slice(3)]; }, putz = F.keulen && { ...F.keulen, hals: F.keulen.hals - .26, kn: -.36 };
   const T = w.gang && w.gang.takt || klemm(.127 * sqrt(cm), .42, 1.15), T2 = klemm(.13 * sqrt(cm), .36, .60), h1 = hh * 1.05, grund = { wiege: .35, federn: .8, spur: min(.8, BV.p[3][2] * .25), bogen: 1, hub: [min(3, .11 * hh), min(2.6, .09 * hh)] };
   const GANG = { gehen: { takt: T, schwung: .38, versatz: [.19, .69, 0, .5], tempo: h1 / T }, aesen: { takt: T * 1.5, schwung: .30, versatz: [.19, .69, 0, .5], tempo: h1 * .55 / (T * 1.5), wiege: .15, federn: .3 }, traben: { takt: T * .72, schwung: .54, versatz: [0, .5, .5, 0], tempo: h1 * 1.4 / (T * .72), wiege: .12, federn: 2.4, hub: [.17 * hh, .14 * hh] },
-    hoppeln: { takt: T2, schwung: [.66, .66, .56, .56], versatz: [.34, .43, .92, .92], tempo: max(14, hh * 1.25) / T2, wiege: .03, federn: 0, vorsetz: [1, 2.6], hub: [.18 * hh, .15 * hh], start: .30 }, huschen: { takt: T2 * .72, schwung: [.66, .66, .58, .58], versatz: [.34, .43, .92, .92], tempo: max(15, hh * 1.3) / (T2 * .72), wiege: .03, federn: 0, vorsetz: [1, 2.4], hub: [.14 * hh, .12 * hh], start: .30, bogen: .7, art: "hoppeln" },
+    hoppeln: { takt: T2, schwung: [.72, .72, .62, .62], versatz: [.28, .36, .88, .88], tempo: max(17, hh * 2.15) / T2, wiege: .03, federn: 0, vorsetz: [-2, 11], hub: [.18 * hh, .15 * hh], start: .30 }, huschen: { takt: T2 * .72, schwung: [.72, .72, .62, .62], versatz: [.28, .36, .88, .88], tempo: max(16, hh * 1.6) / (T2 * .72), wiege: .03, federn: 0, vorsetz: [-1.5, 5.5], hub: [.14 * hh, .12 * hh], start: .30, bogen: .7, art: "hoppeln" },
     robben: { takt: 1.05, schwung: .5, versatz: [0, 0, 0, 0], tempo: 8.5, wiege: 0, federn: 0, dreh: .5 } };
   for (const n in GANG) GANG[n] = { ...grund, art: n, ...(n === W.gang.art ? { ...W.gang, art: undefined } : {}), ...GANG[n], ...(n === W.gang.art ? D.gang : {}), ...D[n], ...w[n], ...(n === W.gang.art ? w.gang : {}), art: n === "huschen" ? "hoppeln" : n };
   return { bau, W, NASE, FORM: F, GANG, probe, suche, senke, nase, kopf, hh, bl, griff: g.vorn[3][0] + 7, finger: W.finger || 1.3, stand: max(8, g.vorn[3][0] - g.hinten[3][0]), hinten: -g.schwanz[0][0] + 4, schwanzdick: W.schwanzdick, beinig: bau === "robbe" ? 1 : klemm(hh / 13, .45, 1.2), anMaul: nah(an(NASE, -1.2 * kopf, -2.7 * kopf - .4, S[2] * .42, .15, 1.35 - aV, .9, .4), putz, 13, LV * .8), anBacke: nah(an(NASE, -2.2 * kopf, -1.1 * kopf, max(2.2, 3.6 * kopf), .35, 1.95 - aV, 1.2, .25), putz, 13, LV * .84),
     hinterOhr: nah(an(g.hals, .5, .5, max(3, g.ohr[2] + 1.6), .5, 1.5 - aH, .2, .2), F.stuetz, 21, (BH.a + BH.b + sl(BH)) * .85), vorBrust: an(S, 0, -.7 * LV, S[2] * .4, .15, -1.15, 1, .3), taten: D.taten };
 }
+/* ---------- Schweinswal: schwimmt, statt zu gehen. Der Körper folgt mit jedem Wirbel derselben Bahn unter und über den Wasserspiegel,
+   so rollt er beim Auftauchen wie ein Rad vorüber: erst Blasloch, dann Rücken und Finne. Der Schwanz schlägt auf und ab, die Welle wächst zur Fluke hin.
+   wahl.pegel: Höhe des Wasserspiegels (sonst die Höhe der Körperachse). Zurück kommt zusätzlich H.pegel und H.blas (0 bis 1, Atemstoß).
+   wesen: tempo (Einheiten je Sekunde), tief (Achse unter dem Spiegel beim Gleiten), gipfel (Achse über dem Spiegel im höchsten Punkt), bogen (Länge einer Rolle),
+   schlag (Schwanzschläge je Sekunde), ausschlag (1 = gewöhnlich), pause [kürzeste, längste] Zeit unter Wasser, sprung { hoch, lang, tempo } */
+function walleben(saat, wahl) {
+  let s = saat * 7919 + 13; const zz = () => (s = s * 16807 % 2147483647) / 2147483647, zw = (a, b) => a + (b - a) * zz(), seite = () => zz() < .5 ? -1 : 1;
+  const art = wahl.art, g = art.gelenke, G = wahl.geruest || Saeuger3D.geruest(g), w = art.wesen || {}, D = BAU.wal, W = { ...D, ...w, gewichte: { ...D.gewichte, ...w.gewichte }, sprung: { ...D.sprung, ...w.sprung } }, raum = wahl.raum || { x: [-60, 60], z: [-18, 18] }, bl = g.becken[1], pegel = wahl.pegel ?? bl, H = haltung(); H.pegel = pegel; H.blas = 0;
+  const nase = g.kiefer[0] + (g.kiefer[0] - g.kopf[0]) * 1.2, NASE = w.nase || (art.nase && (art.nase.ort || art.nase)) || [nase, g.kiefer[1], 0], ENDE = g.hinten[3][0] - 4, SW = g.schwanz, bis = g.kopf[0];
+  /* Mitte jedes Abschnitts entlang der Achse: Becken, Lende, Brust, Kopf, fünf Schwanzglieder */
+  const MX = [(g.becken[0] + g.lende[0]) / 2, (g.lende[0] + g.brust[0]) / 2, (g.brust[0] + g.hals[0]) / 2 + 1, (g.kopf[0] + NASE[0]) / 2, ...[0, 1, 2, 3, 4].map(i => (SW[i][0] + (SW[i + 1] || SW[i])[0]) / 2)];
+  let T = 0, tat = null, t0 = 0, weg = 0, boegen = [], ort = [0, 0], dreh = 0, om = 0, ziel = null, lidT = zw(2, 5), lid = 0, ph = 0, aufzu = 0, naechst = 0, schlange = null, blasS = 0, armT = 0;
+  const V = new Feder(W.tempo * .6, .35, 1), TIEF = new Feder(W.tief, .22, 1), KRAFT = new Feder(1, .5, 1), KD = new Feder(0, .5, 1), KN = new Feder(0, .5, 1), ROLL = new Feder(0, .4, .9), ARM = new Feder(0, .6, .9);
+  /* Höhe der Bahn über dem Spiegel an der Stelle x der Vorlage, und ihre Steigung */
+  const hoehe = x => { const p = weg + x; let h = -TIEF.w; for (const b of boegen) { const u = (p - b.s) / b.l; if (u > 0 && u < 1) h += (b.h + b.t) * (.5 - .5 * cos(u * W2)); } return h; }, steig = x => atan2(hoehe(x + 7) - hoehe(x - 7), 14);
+  const unterwegs = () => boegen.some(b => b.s + b.l > weg + ENDE), frei = v => { const l = boegen[boegen.length - 1]; return max(weg + NASE[0] + 3 + v, l ? l.s + l.l + 8 : -1e9); };
+  const rolle = (h, l, vor = 0, art1 = "rolle") => boegen.push({ s: frei(vor), l, h, t: TIEF.z, art: art1 });
+  const TATEN = {
+    /* rollen, 2 bis 4 Sekunden unter Wasser gleiten, wieder rollen */
+    schwimmen: { dauer: () => zw(14, 24), los() { V.z = W.tempo; TIEF.z = W.tief; KRAFT.z = 1; naechst = T + .1; }, tick(t) { if (unterwegs()) naechst = T + (this.p ?? (this.p = zw(...W.pause))); else if (T >= naechst && t < this.d - 4) { rolle(W.gipfel + zw(-.6, .4), W.bogen * zw(.94, 1.08)); this.p = zw(...W.pause); } } },
+    /* nur Kopf und Blasloch kommen kurz heraus */
+    atmen: { dauer: () => 5, los() { V.z = W.tempo * .8; TIEF.z = W.tief; KRAFT.z = .7; rolle(W.gipfel - 2.2, W.bogen * .82); }, tick() {} },
+    springen: { dauer: () => 6, los() { V.z = W.sprung.tempo * W.tempo; TIEF.z = W.tief + 1.5; KRAFT.z = 1.5; rolle(W.sprung.hoch, W.sprung.lang, V.z * .8, "sprung"); }, tick(t) { if (t > 1.2 && !unterwegs()) { V.z = W.tempo; TIEF.z = W.tief; KRAFT.z = 1; } } },
+    treiben: { dauer: () => zw(7, 12), los() { this.n = 1.5; }, tick(t) { if (unterwegs()) return; const e = t > this.d - 1.5; V.z = e ? W.tempo * .6 : W.tempo * .07; TIEF.z = e ? W.tief * .7 : W.treibtief; KRAFT.z = e ? .8 : .10; if (t > this.n) { KD.z = zw(-.16, .16); ARM.z = zw(-.2, .3); this.n = t + zw(1.8, 3.6); } } }
+  };
+  const GEW = Object.entries(W.gewichte).filter(x => x[1] > 0 && TATEN[x[0]]);
+  function starte(n) { if (!TATEN[n]) n = "schwimmen"; tat = Object.create(TATEN[n]); tat.name = n; tat.d = tat.dauer(); t0 = T; KD.z = 0; ARM.z = 0; tat.los(); }
+  function waehle() { if (schlange) { const n = schlange; schlange = null; return starte(n); } if (wahl.still) return starte("treiben"); const l = GEW.filter(x => x[0] !== (tat && tat.name) || x[0] === "schwimmen"); let k = l.reduce((a, x) => a + x[1], 0) * zz(); for (const [n, x] of l) if ((k -= x) <= 0) return starte(n); starte("schwimmen"); }
+  function schritt(dt) {
+    T += dt; if (!tat || T - t0 > tat.d && !unterwegs()) waehle(); tat.tick(T - t0);
+    for (const f of [V, TIEF, KRAFT, KD, KN, ROLL, ARM]) f.los(dt); const v0 = max(0, V.w); weg += v0 * dt; boegen = boegen.filter(b => b.s + b.l > weg + ENDE - 30);
+    /* weite Bögen im Raum. Während einer Rolle bleibt der Kurs fast gerade */
+    const eng = [raum.x[0], raum.x[1], raum.z[0], raum.z[1]]; if (!ziel || hypot(ziel[0] - ort[0], ziel[1] - ort[1]) < 14 || T > ziel[2]) { let best = null, bw = 1e9; for (let i = 0; i < 8; i++) { const x = zw(eng[0], eng[1]), z = zw(eng[2], eng[3]), r = abs(wink(atan2(-(z - ort[1]), x - ort[0]) - dreh)), l = hypot(x - ort[0], z - ort[1]), k = r * 12 - min(l, 60) * .5; if (k < bw) { bw = k; best = [x, z, T + 9]; } } ziel = best; } /* draußen zuerst zurück zur Mitte */
+    const r = wink(atan2(-(ziel[1] - ort[1]), ziel[0] - ort[0]) - dreh), drau = auf(0, 12, max(raum.x[0] - ort[0], ort[0] - raum.x[1], raum.z[0] - ort[1], ort[1] - raum.z[1])), oz = klemm(r * .9, -1, 1) * W.kurve * min(1, v0 / W.tempo) * mi(unterwegs() ? .55 : 1, 1.35, drau); om += (oz - om) * min(1, dt * 1.6); dreh += om * dt; ort = [ort[0] + cos(dreh) * v0 * dt, ort[1] - sin(dreh) * v0 * dt]; ROLL.z = -om * .28;
+    ph += dt * W.schlag * mi(.45, 1, min(1.35, v0 / W.tempo)); if (T > lidT) { lid = 1; if (T > lidT + .13) { lid = 0; lidT = T + zw(3, 8); } } H.lid += (lid - H.lid) * min(1, dt * 40);
+    /* Atemstoß, sobald das Blasloch die Oberfläche durchbricht */ const b = hoehe(g.kopf[0] + 1) + W.scheitel > 0; if (b && !aufzu && T - blasS > 1.5) { H.blas = 1; blasS = T; } aufzu = b; if (T - blasS > .12) H.blas *= 1 - min(1, dt * 3.2);
+  }
+  function setze() {
+    const K = KRAFT.w * W.ausschlag, u = x => klemm((g.brust[0] - x) / (g.brust[0] - ENDE), 0, 1), schlag = x => { const a = u(x); return K * (.018 + .34 * a * a) * sin(ph * W2 - a * 2.3); }, st = klemm(-TIEF.t / max(14, V.w), -.3, .3), N = MX.map((x, i) => klemm(steig(x) * (x > bis ? .92 : 1), -1.1, 1.1) + st + (i === 3 ? -.018 * K * sin(ph * W2) : schlag(x)));
+    /* der Körper liegt auf der Kurve, die er schwimmt, nur nicht ganz so eng */ const kr = klemm(om / max(8, V.w), -.05, .05) * W.biegsam, atem = sin(T * .9);
+    H.x = ort[0]; H.z = ort[1]; H.dreh = dreh; H.zeit = T; H.y = pegel + hoehe(g.becken[0]) - bl + K * .35 * sin(ph * W2 - .9) + (V.w < W.tempo * .3 ? .25 * sin(T * 1.25) : 0); H.nick = N[0]; H.roll = ROLL.w; H.gier = 0;
+    H.lende = [N[1] - N[0], kr * 9, 0]; H.brust = [N[2] - N[1], kr * 10, 0]; H.hals = [0, 0, 0]; H.kd = kr * 27 + KD.w; H.kn = N[3]; H.kr = ROLL.w; H.maul = 0; H.nase = 0; H.straub = 0; H.kv = 0; H.atem = atem * .5; H.blick = [klemm(KD.z - KD.w, -1, 1), 0];
+    for (let i = 0; i < 5; i++) { const o = H.schwanz[i]; o[0] = -(N[4 + i] - (i ? N[3 + i] : N[0])); o[1] = -kr * (i ? MX[3 + i] - MX[4 + i] : MX[0] - MX[4]); }
+    /* Brustflossen steuern leise mit, die Fluke sitzt fest am letzten Schwanzglied */
+    for (let i = 0; i < 4; i++) { const o = H.pfoten[i], p = G.BEIN[i].p[3], S = i % 2 ? -1 : 1; o.x = p[0]; o.y = p[1]; o.z = p[2]; o.gier = o.nick = o.roll = o.krumm = 0; if (i > 1) { o.an = o.von = "schwanz4"; } else { o.an = "brust"; o.roll = S * (.10 * sin(T * 1.1) + ARM.w * .5) - ROLL.w * .5; o.nick = -.10 * steig(6) + .05 * sin(T * .8); } }
+  }
+  waehle(); setze();
+  return { weiter(dt) { dt = min(.1, max(0, dt)); const n = max(1, Math.ceil(dt * 120)); for (let i = 0; i < n; i++) schritt(dt / n); setze(); return H; }, tu(n) { if (n === "gehen") n = "schwimmen"; /* erst die Rolle zu Ende, dann das Neue */ if (!TATEN[n]) return; if (unterwegs()) { schlange = n; tat.d = 0; } else starte(n); }, get tat() { return tat && tat.name; }, get laeuft() { return V.w > W.tempo * .3; }, get stillstand() { return wahl.still; }, set stillstand(x) { wahl.still = x; }, H, taten: D.taten, plan: { bau: "wal", W, NASE, FORM: {}, GANG: {}, bl, pegel } };
+}
 function leben(saat = 1, wahl = {}) {
+  if (wahl.art && wahl.art.bauart === "wal") return walleben(saat, wahl);
   let s = saat * 7919 + 13; const zz = () => (s = s * 16807 % 2147483647) / 2147483647, zw = (a, b) => a + (b - a) * zz(), seite = () => zz() < .5 ? -1 : 1;
   const art = wahl.art || {}, G = wahl.geruest || Saeuger3D.geruest(art.gelenke), boden = wahl.boden || (() => 0), raum = wahl.raum || { x: [-60, 60], z: [-18, 18] }, wasser = wahl.wasser;
   const plan = bauplan(art, G), { FORM, GANG, W, bau, NASE } = plan; let GA = GANG[W.gang.art];
@@ -250,7 +302,7 @@ function leben(saat = 1, wahl = {}) {
       kopfheben: { form: "wach", dauer: () => zw(4, 7), los() { this.n = .9; }, tick(t) { kopfpause(this, t, 1.1, 2.4, 1.05, FORM.wach.kn); schnueffel(t, .3); } },
       /* Bananenhaltung: Kopf und Hinterflossen in der Luft, dabei leise wippen */
       banane: { form: "banane", dauer: () => zw(7, 12), los() { F.y.f = .8; F.nick.f = .8; this.n = 1.2; this.f = 2.5; }, tick(t) { const f = FORM.banane; Z.nick = f.nick + .025 * sin(t * 1.3); Z.lenden = f.lende + .02 * sin(t * 1.3 + .8); if (t > this.n) { umsehen(.7, f.kn); this.n = t + zw(1.6, 3.4); } for (const i of [2, 3]) { const D = PF[i].dz, S = i > 2 ? -1 : 1; D[2] = S * .7 * sin(t * 1.1) * auf(1, 2, t); D[1] = .4 * sin(t * 1.3 + 1) * auf(1, 2, t); } } },
-      flossenkratzen: { form: "vier", dauer: () => zw(3.8, 5), los() { this.i = floor(zz() * 2); this.h = FORM.vier.hand; }, tick(t) { const S = this.i ? -1 : 1, an = auf(.5, 1.1, t) * (1 - auf(this.d - 1.1, this.d - .5, t)), a = t * W2 * 3.4, D = PF[this.i].dz; Z.roll = -S * .42 * an; Z.brustr = -S * .22 * an; Z.y = .5 * an; Z.kd = -S * .35 * an; Z.kr = S * .25 * an; Z.kn = .02; Z.lid = .5 * an; D[0] = an * (2.2 + 1.0 * sin(a)); D[1] = an * (4.6 + .8 * cos(a)); D[2] = -an * S * .2; D[5] = -an * S * .7; D[4] = an * .2 * sin(a); } },
+      flossenkratzen: { form: "vier", dauer: () => zw(3.8, 5), los() { this.i = floor(zz() * 2); this.h = FORM.vier.hand; }, tick(t) { const S = this.i ? -1 : 1, an = auf(.5, 1.1, t) * (1 - auf(this.d - 1.1, this.d - .5, t)), a = t * W2 * 3.4, D = PF[this.i].dz; Z.roll = -S * .42 * an; Z.brustr = -S * .22 * an; Z.y = .5 * an; Z.kd = -S * .35 * an; Z.kr = S * .25 * an; Z.kn = .02; Z.lid = .5 * an; D[0] = an * (-.4 + 1.4 * sin(a)); D[1] = an * (3.4 + .7 * cos(a)); D[2] = -an * S * .3; D[3] = -an * S * .40; D[5] = an * S * 1.05; /* die untere Flosse liegt flach am Boden an */ const U = PF[1 - this.i].dz; U[1] = an * 2.8; U[2] = an * S * .8; U[5] = an * S * .42; D[4] = an * .2 * sin(a); } },
       ruhen: { form: "liegen", dauer: () => zw(9, 14), los() { this.r = zw(-.3, .3); }, ende() { F.lid.f = 13; }, tick(t) { const m = auf(.8, 3, t) * (1 - auf(this.d - 1.4, this.d - .5, t)); F.lid.f = 2.4; Z.lid = m; Z.kd = this.r * m; Z.kr = this.r * .5 * m; } }
     }); }
     return X;
@@ -285,7 +337,7 @@ function leben(saat = 1, wahl = {}) {
     H.brust = [w.brustn.w + atem * .016, w.brustd.w + klemm(kurve * .13, -.2, .2) + w.kd.w * .11 + gw * (.075 * S(0) - .03 * S(2)), w.brustr.w + gw * .095 * C(0) - gw * .015 * C(2) + welle.b - welle.l];
     H.hals = [w.halsn.w - atem * .012, w.halsd.w - gw * .05 * S(0), w.halsr.w]; H.kd = w.kd.w + gw * .035 * S(0); H.kn = w.kn.w + gf * .03 * sin((ph + .2) * 2 * W2) + atem * .008; H.kr = w.kr.w - gw * .025 * C(0) + welle.k; H.kv = w.kv.w;
     /* Hoppeln: Vorderhand landet, Rücken krümmt sich, beide Hinterfüße setzen zugleich auf, dann streckt sich alles in den Flug */
-    if (GA.art === "hoppeln") { const c1 = p => cos((ph - p) * W2), b = g * GA.bogen * plan.beinig; H.y += b * (2.1 * c1(.12) + 1.5 * c1(.95)); H.nick += -b * .15 * c1(.14); H.lende[0] += -b * .24 * c1(.44) - b * .05; H.brust[0] += b * .13 * c1(.44); H.hals[0] += b * .08 * c1(.14); }
+    if (GA.art === "hoppeln") { const c1 = p => cos((ph - p) * W2), b = g * GA.bogen * plan.beinig; H.y += b * (1.9 * c1(.25) + 1.1 * cos((ph - .95) * 2 * W2)); H.nick += b * (.21 * c1(.52) - .16 * c1(.20)); H.lende[0] -= b * (.46 * c1(.50) + .10); H.brust[0] += b * (.16 * c1(.50) + .04); H.hals[0] += b * .10 * c1(.20); }
     /* Robben: das Becken rückt nach und wölbt den Rücken, dann schiebt sich die Brust vor */
     if (GA.art === "robben") { const u = .5 - .5 * cos(ph * W2), b = g * GA.bogen, x = 1.5 * b * sin(ph * W2); H.x += c * x; H.z += d * x; H.y += b * .5 * u; H.nick += b * .30 * u; H.lende[0] -= b * .54 * u; H.brust[0] += b * (.26 * u + .08 * sin(ph * W2)); H.hals[0] += b * .10 * cos(ph * W2); H.kn += b * .06 * cos(ph * W2); }
     if (sprung) { H.y += sprung.y || 0; H.nick += sprung.nick || 0; }
