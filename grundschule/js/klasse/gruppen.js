@@ -211,7 +211,7 @@
   }
   function zeichne(neu) {
     const k = klasse();
-    if (!k || !k.kinder.length) { ohneKlasse(el, "Für Gruppen braucht es eine Klassenliste."); return; }
+    if (!k || !k.kinder.length) { ohneKlasse(el, "Für Gruppen braucht es eine Klassenliste.", "gruppen"); return; }
     const e = E(), name = new Map(k.kinder.map(c => [c.id, c])), da = new Set(anwesend(k).map(c => c.id));
     /* gezeigt werden nur Anwesende; „roh“ merkt sich die Nummer der gespeicherten Gruppe, damit Fehlende beim Verschieben ihre Gruppe behalten */
     const roh = (k.aktuell?.gruppen || []).map((g, nr) => ({ nr, g: g.filter(id => name.has(id) && da.has(id)) })).filter(x => x.g.length), gruppen = roh.map(x => x.g);

@@ -154,7 +154,7 @@
 
   function zeichne() {
     if (!el) return;
-    const k = klasse(); if (!k || !k.kinder.length) { ohneKlasse(el, "Für den Sitzplan braucht es eine Klassenliste."); return; }
+    const k = klasse(); if (!k || !k.kinder.length) { ohneKlasse(el, "Für den Sitzplan braucht es eine Klassenliste.", "sitzplan"); return; }
     const p = plan(k);
     if (!p || !p.tische.length && !stellen) {
       el.innerHTML = `<div class="kw-werk kw-sitz"><div class="kw-buehne kw-s-start"><h2>Wie sitzt die ${esc(/^klasse\b/i.test(k.name) ? k.name : "Klasse " + k.name)}?</h2>${vorlagenHtml(k.kinder.length)}</div></div>`;

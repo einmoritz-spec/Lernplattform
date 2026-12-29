@@ -818,13 +818,14 @@
     bind?.(p);
     return p;
   }
-  /* Hinweis, wenn noch keine Klasse da ist */
-  function ohneKlasse(el, was) {
+  /* Hinweis, wenn noch keine Klasse da ist; szene = Name in js/leer-szene.js */
+  function ohneKlasse(el, was, szene) {
     const k = klasse();
     el.innerHTML = `<div class="kw-leer">${ic(KIDS)}<b>${esc(was)}</b>
       ${k ? `<a class="kw-knopf haupt" href="#/klasse/liste">${ic("M12 5v14M5 12h14")}Namen eintragen</a>`
         : `<div class="kw-l-neu"><input id="kwOkName" placeholder="Name der Klasse, z. B. 4b" autocomplete="off"><button class="kw-knopf haupt" id="kwOkAn">${ic("M12 5v14M5 12h14")}Anlegen</button></div>`}</div>`;
     const an = () => { klasseAnlegen($("#kwOkName", el).value.trim() || "Meine Klasse"); geh("#/klasse/liste"); };
+    if (szene) { $(".kw-leer>svg", el)?.remove(); window.LeerSzene?.an($(".kw-leer", el), szene); }
     $("#kwOkAn", el)?.addEventListener("click", an);
     $("#kwOkName", el)?.addEventListener("keydown", e => { if (e.key === "Enter") an(); });
   }

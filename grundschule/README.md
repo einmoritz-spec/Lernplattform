@@ -126,6 +126,10 @@ Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo
 
 `js/merkliste.js`, `css/merkliste.css`: Lesezeichen für Themen, Beispielstunden (`st:<Kennung>`), fertige Arbeitsblätter (`bl:<Kennung>|<Blatt>`) und Klassenleben (`kl:<id>`), gespeichert in `gsp.merk`. Überall, wo eine Stunde oder ein Blatt gezeigt wird, genügt `Merk.knopf(schlüssel)` in einem Element mit `position:relative`; den Klick behandelt die Datei selbst. Prüfen: `node tools/test/merkliste_test.js`.
 
+## Leere Seiten
+
+`js/leer-szene.js`, `css/leer-szene.css`: Leere Merkliste, Klassenliste, Gruppen, Namen ziehen und Sitzplan zeigen unten einen gezeichneten Streifen über die ganze Breite (`LeerSzene.an(element, art)`), der leere Tagesplan eine Leine unter dem Datum (`LeerSzene.leine(element)`). Die Szene passt sich der Breite an und entfällt, wenn der Platz nicht reicht. Einzelne Gegenstände liegen in `bilder/leer/`, gezeichnet mit `python3 tools/themenbilder/leer.py` (schreibt auch ihre Maße in `js/leer-szene.js`). Farben für Boden, Papier und Haken stehen als Variablen in der CSS-Datei, auch für das dunkle Design. Prüfen: `node tools/test/leer_szene_test.js`.
+
 ## Suche
 
 `js/suche.js`, `css/suche.css` (Taste f): Themen, eigene Arbeitsblätter (samt Text der Bausteine), Planungen, Zettel und Notizen, Bausteine, Klassenleben, Arten, Lehrplan, Zeitschriften, Werkzeuge und Seiten. Umlaute werden als ae/oe/ue verglichen. Das Baustein-Verzeichnis `daten/bausteine-suche.json` erzeugt `python3 tools/bausteine_index.py` – **nach neuen oder umbenannten Bausteinen laufen lassen**. Treffer öffnen `#/arbeitsblatt?baustein=…` (Baustein-Browser an der Stelle, eingefügt wird erst beim Antippen). Neue Werkzeuge und Seiten in die Liste `SEITEN` eintragen. Prüfen: `python3 tools/bausteine_index.py --pruefen` und `python3 tools/test/suche_pruefen.py`.
