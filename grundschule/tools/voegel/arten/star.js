@@ -19,7 +19,7 @@
     auge: { ort: [.46, .10], r: .16 },
     farbe(p) {
       const { x, y, v, w } = p, g = { glanz: 1.25 };
-      if (v > .1 && p.kopf < .3) return flaum(schiller(p, p.r), { ...g, ...perle(p, .30, "#8d7753", .88) });
+      if (v > .1 && p.kopf < .3) return flaum(schiller(p, p.r), { ...g, ...perle(p, .42, "#c2a878", .84) });
       if (x < -3.2 && v < .1) return flaum(schiller(p, p.r), { ...g, ...perle(p, .45, "#b5a68a", .84) });
       return flaum(schiller(p, p.r), g);
     },

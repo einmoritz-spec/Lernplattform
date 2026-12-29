@@ -16,7 +16,10 @@ function bilderliste(a) {
     const k = { gier: -14, neig: -5 }; for (let i = 0; i < 8; i++) b("f" + i, { ...h.flug, fluegel: schlag(i / 8, a.schlag) }, k); const g = a.gleiten || { arm: 9, hand: -5, pfeil: 2, pfeilHand: 14, biegung: .05 }; b("f8", { ...h.flug, fluegel: g }, k);
     if (a.kreist) for (let i = 0; i < 28; i++) b("k" + i, { ...h.flug, fluegel: g }, { gier: i / 28 * 360, neig: -38, roll: a.schraeglage ?? 16 });
   }
-  const F = a.bilder ? a.bilder(L) : L; for (const l of F) l.art = bildart(a, l); mitFisch(a, F); return zwischenbilder(a, F);
+  const F = a.bilder ? a.bilder(L) : L;
+  /* Aufgeplustert und dabei den Kopf schütteln: p1 bis p3 am Boden und im Sitzen, w11 bis w13 auf dem Wasser. Immer aus dem fertigen Ruhebild der Art, denn Spechte hängen am Stamm */
+  for (const [von, z, i] of [["s0", "p", 1], ["w0", "w", 11]]) { const B = F.find(l => l.id === von), H = B?.haltung; if (B) [[0, 0], [24, 16], [-24, -16]].forEach(([roll, gier], j) => F.push({ id: z + (i + j), haltung: { ...H, plustern: 1, roll: (H.roll || 0) + roll, gier: (H.gier || 0) + gier }, blick: B.blick })); }
+  for (const l of F) l.art = bildart(a, l); mitFisch(a, F); return zwischenbilder(a, F);
 }
 /* Woran ein Bild verankert ist: Rumpfmitte (flug), Wasserlinie (wasser) oder Fuß (stand) */
 const bildart = (a, l) => l.art || (l.haltung.fluegel && !/^[wx]/.test(l.id) || /^[fkr]\d/.test(l.id) || (l.haltung.beine === false && !a.wasser) ? "flug" : a.wasser && /^[wgt]/.test(l.id) ? "wasser" : "stand");
@@ -30,7 +33,7 @@ function mitFisch(a, L) {
 }
 /* Zwischenbilder „ziel~1 … ziel~n“ auf dem Weg vom Ausgangsbild zur Haltung. Große Vögel bekommen mehr, weil man bei ihnen jeden Sprung sieht.
    Dazu f0h … f7h (halbe Schläge großer Vögel) und a1–a3 (Flügel anlegen nach der Landung, rückwärts beim Abflug) */
-const WEGE = { w1: ["w0", 3], w2: ["w0", 3], w3: ["w0", 2], w4: ["w0", 5], w5: ["w0", 5], w6: ["w0", 1], w7: ["w6", 1], w8: ["w7", 1], w10: ["w0", 4], g0: ["w0", 2], g1: ["g0", 3], t0: ["w0", 2], t1: ["t0", 2], s1: ["s0", 3], s2: ["s0", 3], s3: ["s0", 2], s4: ["s0", 3], s5: ["s3", 1], s6: ["s0", 5], s7: ["s0", 2], s8: ["s0", 3], y1: ["y0", 2], y2: ["y0", 3], y3: ["y0", 3], y4: ["y3", 1], y5: ["y0", 6] };
+const WEGE = { p1: ["s0", 3], p2: ["p1", 1], p3: ["p1", 1], w11: ["w0", 3], w12: ["w11", 1], w13: ["w11", 1], w1: ["w0", 3], w2: ["w0", 3], w3: ["w0", 2], w4: ["w0", 5], w5: ["w0", 5], w6: ["w0", 1], w7: ["w6", 1], w8: ["w7", 1], w10: ["w0", 4], g0: ["w0", 2], g1: ["g0", 3], t0: ["w0", 2], t1: ["t0", 2], s1: ["s0", 3], s2: ["s0", 3], s3: ["s0", 2], s4: ["s0", 3], s5: ["s3", 1], s6: ["s0", 5], s7: ["s0", 2], s8: ["s0", 3], y1: ["y0", 2], y2: ["y0", 3], y3: ["y0", 3], y4: ["y3", 1], y5: ["y0", 6] };
 const EIGENE = { kormoran: { x0: ["s0", 7], x1: ["x0", 2], x2: ["x0", 2] }, eisvogel: { x0: ["s0", 3] }, reiher: { x0: ["s0", 3], x1: ["s0", 5], x2: ["x1", 5], x3: ["s0", 3], x4: ["s0", 3] }, schreiter: { x0: ["s0", 3], x1: ["s0", 3], x2: ["s0", 6] }, wiedehopf: { x0: ["s0", 3] } };
 function zwischenbilder(a, L) {
   const n = typeof ARTEN === "undefined" ? "" : Object.keys(ARTEN).find(id => ARTEN[id] === a) || "", g = n.replace(/-.*/, ""), W = { ...WEGE, ...EIGENE[/reiher$/.test(g) ? "reiher" : !EIGENE[g] && L.some(l => l.id === "x2") ? "schreiter" : g] }, M = [], gib = id => L.find(l => l.id === id), klein = a.laenge < 24;

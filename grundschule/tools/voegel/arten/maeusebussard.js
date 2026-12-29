@@ -6,18 +6,18 @@ art("maeusebussard", {
   halsAb: 4.2, kopfAb: 5.3,
   plus: [[8.4, 33.6, 0, 2.7, 2.5, 2.3, 1.6], [8.9, 35.6, 1.9, 1.7, .55, .8, .9]],
   schnabel: { ort: [1.06, -.10], winkel: -10, laenge: 2.7, unter: .78, form: [[0, 1.15, -.75, .95, -.3], [.3, 1.1, -.75, .82, -.36], [.6, .72, -.7, .56, -.46], [.8, .1, -.66, .36, -.66], [.93, -.6, -1.15, .17, -1.15], [1, -1.25, -1.45, .05, -1.45]], farbe: (t) => t < .36 ? "#d9b22e" : M("#6d757c", "#1b1d20", weich(.36, .75, t)) },
-  auge: { ort: [.56, .17], r: .2, farbe: "#7a5228", pupille: .3 },
+  auge: { ort: [.56, .17], r: .2, farbe: "#7a5228", pupille: .40, lid: { oben: .46, neig: -.24, farbe: "#4a3322" } },
   bein: { ort: [-1, 10.5, 3.2], lauf: 2.4, dicke: .6, zehe: 3.6, farbe: "#d9b033", hose: 3.9, hoseFarbe: q => ({ c: M("#7d5f45", "#6a4d37", q), muster: ["#4d3626", 2, 2] }), fuss: [1.6, 0], neig: 10 },
   feder: { kopf: 1.05, rumpf: 2.7 },
   farbe(p) {
     const { x, y, v, kx, ky, kopf, w, s, r } = p;
-    if (s > .78) { if (ky < -.35 && kx > .1) return { c: M("#8d7258", "#a28a6e", w), muster: ["#5b412e", 1, .2] }; return { c: M("#644733", "#7c5d45", w), muster: ["#3f2b1d", 1, .2], b: .4 }; }
+    if (s > .78) { if (ky + (w - .5) * .5 < -.45 - .5 * (kx - .6) * (kx - .6) && kx > .1 + (w - .5) * .3 && ky > -1.7) return { c: M("#8d7258", "#a28a6e", w), muster: ["#5b412e", 1, .2] }; if (linie([[.75, .02], [.1, -.05], [-.7, -.35]], kx, ky, .16) > .4) return { c: M("#3d2a1e", "#4b3425", w), b: .4 }; return { c: M("#5f4330", "#8a6b50", w * w), muster: ["#3f2b1d", 1, .2], b: .4 }; }
     if (v > .3) return x < -7.2 && y < 11.6 ? { c: "#8a6e55", saum: ["#c0a88a", .12] } : { c: M("#553b29", "#674a35", w), saum: ["#8b6a4e", .12] };
     const h = y + 6.4 + (r - .5) * 5;
     if (h > 29) return { c: M("#5f4431", "#73543d", w), muster: ["#442e20", 1, .28], saum: ["#8a6c52", .1], b: .4 };
-    if (h > 24) return { c: M("#d3c1a3", "#bca486", w), muster: ["#75543a", 4, .26], b: .42 };
+    if (h > 24) return { c: M("#e3d5ba", "#cbb596", w), muster: ["#75543a", 4, .26], b: .42 };
     if (s < .2 && v < 0) return { c: "#d5c5aa", muster: ["#8a6a4e", 2, 1.4] };
-    return { c: M("#cbb797", "#b39678", w), muster: ["#694a34", 2, 2.4], b: .42 };
+    return { c: M("#dccdb0", "#bfa686", w), muster: ["#694a34", 2, 2.4], b: .42 };
   },
   schwinge(g, i, n, seite) {
     if (seite === "u") switch (g) {
@@ -33,7 +33,7 @@ art("maeusebussard", {
       case "AS": return { c: (t) => t > .87 ? "#33261d" : "#574232", muster: ["#3a2b20", 2, 6] };
       case "ST": return { c: (t) => t > .9 ? "#4b382a" : "#7d624b", muster: ["#4b382a", 2, 10], saum: ["#a88d72", .05] };
       case "SF": return { c: M("#523827", "#61452f", i % 4 / 4), saum: ["#8e7056", .10], muster: ["#3d2a1d", 1, .12] };
-      default: return { c: M("#5b412e", "#6e513b", i % 4 / 4), saum: ["#9a7c60", .10] };
+      default: return { c: M("#4f3828", "#6b4e39", i % 4 / 4), saum: ["#b08f6c", .13] };
     }
   },
   fluegel: { schulter: [5.4, 27], spitze: [-17, -6], aussen: 3.0, hoehe: 11.8, bogen: .05, schulterfedern: 1.1, schirm: .66, ende: .22 },
