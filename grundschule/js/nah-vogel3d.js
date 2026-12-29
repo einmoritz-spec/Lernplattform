@@ -19,7 +19,7 @@ function daten(id, I) {
   const p = hol(ORT + id + ".v3d?" + I.voegel[id]).then(r => new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()); geladen.set(id, p); p.catch(() => geladen.delete(id)); while (geladen.size > 4) geladen.delete(geladen.keys().next().value); return p;
 }
 const kopfVon = bin => JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true))));
-async function hole(t) { const I = await bereit(), bin = await daten(t.m.b.n, I), kopf = kopfVon(bin), gross = !!kopf.gross, luft = !!t.z.luft && !t.z.nass, nass = !!t.z.nass, wat = !!t.z.wat; if ((nass || wat) && !gross) throw new Error("kein Schwimmer: " + t.m.b.n); const ast = t.m.nur === "a", stamm = t.m.nur === "k" && !luft && !(Math.abs(t.z.rot || 0) > 1); return { v3d: true, laenge: t.m.b.L, fuss: [0, 0, 0], mitte: [0, 0, 0], kreist: gross && luft && (kopf.wesen?.gleiten || 0) > .5, bauen: (g, grob) => (gross ? bauenGross : bauen)(g, grob, bin, I.bild, { L: t.m.b.L, luft, ast, stamm, nass, wat }) }; }
+async function hole(t) { const I = await bereit(), bin = await daten(t.m.b.n, I), kopf = kopfVon(bin), gross = !!kopf.gross, luft = !!t.z.luft && !t.z.nass, nass = !!t.z.nass, wat = !!t.z.wat; if ((nass || wat) && !gross || nass && kopf.bau !== "schwimmer") throw new Error("kein Schwimmer: " + t.m.b.n); const ast = t.m.nur === "a", stamm = t.m.nur === "k" && !luft && !(Math.abs(t.z.rot || 0) > 1); return { v3d: true, laenge: t.m.b.L, fuss: [0, 0, 0], mitte: [0, 0, 0], kreist: gross && luft && (kopf.wesen?.gleiten || 0) > .5, bauen: (g, grob) => (gross ? bauenGross : bauen)(g, grob, bin, I.bild, { L: t.m.b.L, luft, ast, stamm, nass, wat }) }; }
 function vorab(g) { return bereit().then(() => { if (!g.isContextLost() && !PROGS.has(g)) PROGS.set(g, Vogel3D.vorab(g)); }); }
 
 /* Alles, was für einen Vogel auf der Grafikkarte entsteht, merken und beim Schließen wieder löschen. Die Programme bleiben */
@@ -62,12 +62,13 @@ function bauen(g, grob, bin, federn, { L, luft, ast, stamm }) {
     weg
   };
 }
-/* Große Vögel: Enten, Reiher, Greife, Spechte ... Sie bleiben auf ihrem Platz. Schwimmer liegen mit y = 0 auf dem Wasserspiegel, watende stehen bis zur Wasserlinie darin */
+/* ab: Schwimmvögel an Land stehen um die Beinlänge höher. grund: Grundhaltung auf dem Ast oder an Land.
+   Große Vögel: Enten, Reiher, Greife, Spechte ... Sie bleiben auf ihrem Platz. Schwimmer liegen mit y = 0 auf dem Wasserspiegel, watende stehen bis zur Wasserlinie darin */
 function bauenGross(g, grob, bin, federn, { L, luft, ast, stamm, nass, wat }) {
-  const { B, weg } = anlegen(g, grob, bin, federn), a = B.art, W = a.wesen || {}, cm = 1 / a.mcm, [[x0, x1], [y0, y1]] = a.box, unten = nass ? 0 : y0, spann = a.fluegel?.spann || 0, sitz = ast && !!a.posen?.sitz, ruhe = Vogel3D.haltung();
-  const M0 = luft ? [a.mitte[0], a.mitte[1], 0] : [(x0 + x1) / 2, (unten + y1) / 2, 0], radius = luft ? Math.max(spann * 1.1, (x1 - x0) / 2) * 1.12 + .5 : Math.hypot(x1 - x0, y1 - unten) / 2 * 1.16 + .6, weite = 2 * radius * cm;
+  const { B, weg } = anlegen(g, grob, bin, federn), a = B.art, W = a.wesen || {}, cm = 1 / a.mcm, [[x0, x1], [y0, y1]] = a.box, unten = nass ? 0 : y0, spann = a.fluegel?.spann || 0, ab = !nass && !luft && a.bau === "schwimmer" ? -a.stand[1] : 0, grund = [ast && "sitz", !nass && !luft && "land"].find(n => n && a.posen?.[n]), ruhe = Vogel3D.haltung();
+  const M0 = luft ? [a.mitte[0], a.mitte[1], 0] : [(x0 + x1) / 2, (unten + y1) / 2 + ab, 0], radius = luft ? Math.max(spann * 1.1, (x1 - x0) / 2) * 1.12 + .5 : Math.hypot(x1 - x0, y1 - unten) / 2 * 1.16 + .6, weite = 2 * radius * cm;
   const still = { ...W.gewichte, schreiten: 0, klettern: 0, schwimmen: 0, strecken: 0, fluegelschlagen: 0, trocknen: 0, fliegen: 0, ruetteln: 0, ...(W.radschlag ? { balz: 0 } : {}), ...(a.taucht && W.gewichte?.tauchen !== 0 ? { tauchen: .5 } : {}) }, leben = Vogel3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, gewichte: still } }, wasser: nass }); leben.tu("schauen"); leben.weiter(.1);
-  if (nass) ruhe.wasser = 1; if (sitz) ruhe.posen = { sitz: 1 }; if (stamm) B.sonne = Vogel3D.v.e([.55, .75, .5]); let zeit = null, phase = 0, H = ruhe;
+  if (nass) ruhe.wasser = 1; if (grund) ruhe.posen = { [grund]: 1 }; ruhe.y = ab; if (stamm) B.sonne = Vogel3D.v.e([.55, .75, .5]); let zeit = null, phase = 0, H = ruhe;
   const flug = (T, dt) => {
     const A = a.schlag, G = W.gleiten || 0, y = T * .22 % 1, gl = G ? weich(.96 - G, 1.08 - G, y) * (1 - weich(.94, 1, y)) : 0, m = (p, q) => p + (q - p) * gl; phase += dt * (W.schlag || 3) * 2 * Math.PI * (1 - gl); const c = Math.cos(phase), f = m(1 - .2 * A.falte * Math.max(0, c), 1), s = m(A.hub + A.amp * Math.sin(phase), W.vform ?? .10), hy = -.035 * spann * (1 - gl) * c * A.amp;
     const F = a.flugbein, l = Math.hypot(a.KNIE[0] - a.FERSE[0], a.KNIE[1] - a.FERSE[1]) + a.tarsus, bl = Math.hypot(...F) || 1, lang = a.tarsus > 1.6, x = a.KNIE[0] + F[0] / bl * l * (lang ? .97 : .62), h = a.KNIE[1] + F[1] / bl * l * .6 + (lang ? .1 : .15);
@@ -80,7 +81,7 @@ function bauenGross(g, grob, bin, federn, { L, luft, ast, stamm, nass, wat }) {
       const T = z.T || 0, dt = zeit === null ? 0 : klemm(T - zeit, 0, .1); zeit = T; const linie = wat ? (z.linie || 0) * a.mcm : 0;
       if (luft) H = flug(z.ruhig ? .3 : T, z.ruhig ? 0 : dt); else if (z.ruhig) H = { ...ruhe }; else {
         leben.stillstand = !!z.heim; H = { ...leben.weiter(dt) }; H.fuss = H.fuss.map(f => [f[0] - H.x, f[1], f[2] - H.z, ...f.slice(3)]); H.x = H.z = 0;
-        if (sitz) H.posen = { ...H.posen, sitz: Math.max(0, 1 - Object.values(H.posen || {}).reduce((s, x) => s + x, 0)) };
+        if (grund) H.posen = { ...H.posen, [grund]: Math.max(0, 1 - Object.values(H.posen || {}).reduce((s, x) => s + x, 0)) };
       }
       if (wat) H.linie = linie;
       const K = kamera(z, M0, radius, stamm); B.zeichne(H, K, { fb, x: 0, y: 0, w: px, h: px, klar: true, vorher: durchsichtig(g) });
