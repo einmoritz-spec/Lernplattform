@@ -3,8 +3,8 @@ const W = [238, 232, 218], B = [226, 208, 176], S = [72, 52, 37];
 const strich = (farbe, staerke, abstand, gross) => ({ art: "strich", farbe, staerke, abstand, gross });
 module.exports = {
   id: "feldlerche", name: "Feldlerche", laenge_cm: 17,
-  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.16, .84, .86], haltung: 20, kopf: .8, hals: [.28, .38], nacken: .1, scheitel: .03, stirn: 0, haube: .34, haubeauf: .75, bein: 1.08, beindicke: .9, kralle: 2.3 },
-  schwanz: { l: 1.48, b: 1.08, winkel: -48, kerbe: .15 }, fluegel: { l: 1.26, spitz: .05, hoch: .5, fall: -.05, g: 1.28 },
+  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.16, .84, .86], haltung: 12, kopf: .76, hals: [.42, .6], nacken: 0, scheitel: .03, stirn: 0, haube: .34, haubeauf: .75, bein: 1.08, beindicke: .9, kralle: 2.3 },
+  schwanz: { l: 1.48, b: 1.08, winkel: -53, kerbe: .15 }, fluegel: { l: 1.26, spitz: .05, hoch: .5, fall: -.08, g: 1.42 },
   schnabel: { l: .92, h: 1.3, b: 1.1, kegel: .42, bogen: .12, oben: [98, 80, 66], unten: [196, 166, 130] },
   auge: { r: .95, iris: [42, 26, 16], ring: [212, 194, 164] }, beinfarbe: [176, 146, 124],
   farben: { ruecken: [158, 128, 94], schulter: [162, 134, 100], buerzel: [160, 134, 104], oberschwanz: [140, 114, 88], brust: [208, 182, 142], bauch: W, flanke: [212, 190, 156], steiss: W, halsseite: [186, 160, 124], nacken: [170, 144, 110], kopf: [174, 144, 108], kehle: [236, 226, 204], kinn: [238, 230, 212], scheitel: [156, 124, 90], stirn: [164, 136, 102], zuegel: [204, 184, 150], ring: [222, 204, 172] },

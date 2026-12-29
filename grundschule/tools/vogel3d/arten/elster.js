@@ -2,9 +2,9 @@
 const K = [38, 38, 45], W = [240, 238, 232];
 module.exports = {
   id: "elster", name: "Elster", laenge_cm: 46,
-  gestalt: { ruecken: .6, kehle: .7, rumpf: [1.12, .82, .84], haltung: 20, kopf: .74, hals: [.4, .42], nacken: 0, bein: 1.25, beindicke: 1.2, borsten: 0 },
-  schwanz: { l: 2.75, b: 1.3, winkel: -30, stufe: 2 },
-  fluegel: { l: 1.12, g: 1.3, hoch: .55, fall: -.08 },
+  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.12, .82, .84], haltung: 12, kopf: .74, hals: [.45, .6], nacken: 0, bein: 1.25, beindicke: 1.2, borsten: 0 },
+  schwanz: { l: 2.75, b: 1.3, winkel: -33, stufe: 2 },
+  fluegel: { l: 1.12, g: 1.42, hoch: .55, fall: -.12 },
   schnabel: { l: 1.35, h: 2.1, b: 1.25, kegel: .2, bogen: .18, haken: .1, oben: [42, 42, 46], unten: [38, 38, 42] },
   auge: { r: 1.05, iris: [50, 32, 22], ring: [26, 26, 30] }, beinfarbe: [44, 44, 48],
   farben: { ruecken: K, buerzel: [78, 78, 86], oberschwanz: K, bauch: K, hose: K, kopf: K },
@@ -18,9 +18,8 @@ module.exports = {
   schiller: { ueberall: .05, a: [36, 110, 130], b: [54, 83, 143], schwanzA: [40, 130, 96], schwanzB: [90, 60, 150] },
   wesen: { gang: "huepfen", schlag: 7, flugschwanz: -.1, gleiten: .2, wippen: .5, schwanz: .7, ruf: 7, gewichte: {} },
   feder: .95,
-  extra(o) { /* weißer Bauch mit scharfer, gerader Grenze; darüber weißer Schulterfleck */
+  extra(o) { /* weißer Bauch mit scharfer, gerader Grenze, der weiße Schulterfleck sitzt auf den Flügeldecken */
     const linie = 3.05 + (1.8 - o.x) * .28;
     const bauch = o.auf(.05, -.05, o.y - linie) * o.auf(-.95, -.65, o.x);
-    const schulter = o.auf(1.15, .9, Math.hypot((o.x + .1) / .85, (o.y - 4.05) / .45)) * o.auf(.55, .8, o.z);
-    const w = Math.max(bauch, schulter); if (w > 0) { o.misch(W, w); if (w > .5) o.schiller = 0; } }
+    const w = bauch; if (w > 0) { o.misch(W, w); if (w > .5) o.schiller = 0; } }
 };
