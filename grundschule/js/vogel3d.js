@@ -230,11 +230,16 @@ function schnabelnetz(oben, H, kp) { // Querschnitt läuft vom Ansatz zur Spitze
 function normalen(P, D) { const n = P.map(() => [0, 0, 0]); for (let i = 0; i < D.length; i += 3) { const [a, b, c] = [D[i], D[i + 1], D[i + 2]], f = v.x(v.p(P[b], P[a], -1), v.p(P[c], P[a], -1)); for (const k of [a, b, c]) n[k] = v.p(n[k], f); } return n.map(v.e); }
 
 /* ---------- Grafikkarte ---------- */
+const PROG = { feder: [V_FEDER, F_FEDER], fahne: [V_FAHNE, F_FAHNE], haut: [V_HAUT, F_HAUT], tief: [V_HAUT, F_TIEF], ftief: [V_FTIEF, F_TIEF] };
+function starte(gl, a, b) { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, a], [gl.FRAGMENT_SHADER, b]]) { const h = gl.createShader(t); gl.shaderSource(h, s); gl.compileShader(h); gl.attachShader(p, h); p["s" + t] = h; } gl.linkProgram(p); return p; }
+/* Programme vorab anstoßen, die Grafikkarte übersetzt sie nebenher. Das Ergebnis bei bild() als wahl.progs mitgeben, dann gelten sie für alle Vögel dieser Leinwand */
+const vorab = gl => Object.fromEntries(Object.entries(PROG).map(([n, x]) => [n, { p: starte(gl, ...x) }]));
+/* wahl: boden(x, z) Höhe, schatten Größe der Schattenkarte, progs siehe vorab */
 function bild(gl, bin, federbild, wahl = {}) {
   const kopf = new DataView(bin), bytes = new Uint8Array(bin), nJ = kopf.getUint32(0, true), art = JSON.parse(new TextDecoder().decode(bytes.subarray(4, 4 + nJ))), { nF, nV, nD } = art, ab0 = 4 + nJ;
   const FF = fluegelfedern(art.fluegel), SF = schwanzfedern(art.schwanz), NF = FF.length * 2 + SF.length, kp = p => [art.HALS[0] + (p[0] - .95) * art.kopf + art.hals[0], art.HALS[1] + (p[1] - 4.42) * art.kopf + art.hals[1], p[2] * art.kopf], rum = p => [p[0] * art.RUMPF[0], 3.3 + (p[1] - 3.3) * art.RUMPF[1], p[2] * art.RUMPF[2]];
-  const progs = {}; const prog = (n, a, b) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, a], [gl.FRAGMENT_SHADER, b]]) { const h = gl.createShader(t); gl.shaderSource(h, s); gl.compileShader(h); gl.attachShader(p, h); p["s" + t] = h; } gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error(n + ": " + gl.getProgramInfoLog(p) + gl.getShaderInfoLog(p["s" + gl.VERTEX_SHADER]) + gl.getShaderInfoLog(p["s" + gl.FRAGMENT_SHADER])); const u = {}; for (let i = 0, k = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i < k; i++) { const x = gl.getActiveUniform(p, i).name; u[x.replace("[0]", "")] = gl.getUniformLocation(p, x); } if (n === "fahne" || n === "ftief") u.uGx = [0, 1, 2].map(i => gl.getUniformLocation(p, `uG[${i}]`)); return progs[n] = { p, u }; };
-  prog("feder", V_FEDER, F_FEDER); prog("fahne", V_FAHNE, F_FAHNE); prog("haut", V_HAUT, F_HAUT); prog("tief", V_HAUT, F_TIEF); prog("ftief", V_FTIEF, F_TIEF);
+  const progs = wahl.progs || {}; const prog = (n, a, b) => { if (progs[n]?.u) return; const p = progs[n]?.p || starte(gl, a, b); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error(n + ": " + gl.getProgramInfoLog(p) + gl.getShaderInfoLog(p["s" + gl.VERTEX_SHADER]) + gl.getShaderInfoLog(p["s" + gl.FRAGMENT_SHADER])); const u = {}; for (let i = 0, k = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS); i < k; i++) { const x = gl.getActiveUniform(p, i).name; u[x.replace("[0]", "")] = gl.getUniformLocation(p, x); } if (n === "fahne" || n === "ftief") u.uGx = [0, 1, 2].map(i => gl.getUniformLocation(p, `uG[${i}]`)); return progs[n] = { p, u }; };
+  for (const n in PROG) prog(n, ...PROG[n]);
   const buf = (d, z = gl.ARRAY_BUFFER, w = gl.STATIC_DRAW) => { const b = gl.createBuffer(); gl.bindBuffer(z, b); gl.bufferData(z, d, w); return b; };
   const at = (i, n, t, norm, st, o, div = 0) => { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, t, norm, st, o); gl.vertexAttribDivisor(i, div); };
   const gitter = (n, m, von = 0) => { const P = [], D = []; for (let j = 0; j <= m; j++) for (let i = 0; i <= n; i++) P.push(i / n * 2 - 1, von + (1 - von) * j / m); for (let j = 0; j < m; j++) for (let i = 0; i < n; i++) { const a = j * (n + 1) + i; D.push(a, a + 1, a + n + 1, a + 1, a + n + 2, a + n + 1); } return { P: new Float32Array(P), D: new Uint16Array(D) }; };
@@ -322,7 +327,7 @@ function bild(gl, bin, federbild, wahl = {}) {
   const B = { art, nF, Dreiecke: 0, sonne: v.e([.35, .80, .62]), sf: [1.75, 1.66, 1.52], himmel: [.43, .46, .50], grund: [.15, .14, .11], hell: .77, dichte: 1, tS, uL: null, gelenke };
   const Qf = new Float32Array(20), Pf = new Float32Array(20), Ef = new Float32Array(20);
   B.zeichne = (h, kam, ziel = {}) => {
-    /* kam: { V: Blick × Linse, auge } · ziel: { fb, x, y, w, h } */
+    /* kam: { V: Blick × Linse, auge } · ziel: { fb, x, y, w, h, klar } */
     const G = gelenke(h), sch = schwingen(h, G); let tri = 0; B.flaechen = sch; B.fahnen = FA; beine(G); gl.bindVertexArray(vS); gl.bindBuffer(gl.ARRAY_BUFFER, bS); gl.bufferSubData(gl.ARRAY_BUFFER, 0, FA);
     const mitte = M.punkt(G.K, [.2, 3.4, 0]), uL = M.mal(M.flach(7.5, 1, 40), M.blick(v.p(mitte, B.sonne, 20), mitte)); B.uL = uL; B.letzte = G;
     const setze = (E, extra) => { gl.useProgram(E.p); const u = E.u; if (u.uK) gl.uniformMatrix4fv(u.uK, false, G.K); const Q = [G.Q[0], (extra || G).kopfQ || G.Q[1], G.Q[2], G.Q[3], G.Q[4]]; Q.forEach((a, i) => { Qf.set(a, i * 4); Pf.set(G.P[i], i * 4); Ef.set(G.E[i], i * 4); }); if (extra && extra.v) Ef.set(v.p(G.E[1], extra.v), 4); if (u.uQ) { gl.uniform4fv(u.uQ, Qf); gl.uniform4fv(u.uP, Pf); gl.uniform4fv(u.uE, Ef); }
@@ -338,7 +343,7 @@ function bild(gl, bin, federbild, wahl = {}) {
     /* 2. Haut, Schnabel, Beine, Augen */
     let u = teile(progs.haut); gl.uniform1f(u.uFest, 1); gl.uniform1f(u.uArt, 2); gl.uniform4f(u.uLid, h.lid, 0, 0, 0); const uA = u.uAugeM; gl.uniform3fv(u.uIris, lin(art.auge.iris)); gl.uniform3fv(u.uRing, lin(art.auge.ring)); gl.uniform3fv(u.uUm, lin(h.lid > .25 && art.auge.lid || art.auge.um)); for (const A of AUGEN) { /* Ort im Auge, auf Radius eins */ gl.uniform3fv(u.uKopfX, v.m(A.x, 1 / A.r)); gl.uniform3fv(u.uKopfY, v.m(A.y, 1 / A.r)); gl.uniform3fv(u.uKopfZ, v.m(A.z, 1 / A.r)); gl.uniform3fv(uA, A.m); netz(A.o.vao, A.o.n); }
     /* 3. Federn: Deckung über die Mehrfachabtastung, keine Sortierung nötig */
-    gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE); gl.enable(gl.BLEND); gl.blendFuncSeparate(gl.ONE, gl.ZERO, gl.ONE, gl.ONE);
+    gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE); gl.enable(gl.BLEND); if (ziel.klar) gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA); else gl.blendFuncSeparate(gl.ONE, gl.ZERO, gl.ONE, gl.ONE); /* klar: durchsichtiger Grund, Ränder sonst zu hell */
     if (!schw || h.schwirr < 1) { u = setze(progs.fahne); gl.uniform1f(u.uUn, 0); gl.bindVertexArray(vS); gl.drawElementsInstanced(gl.TRIANGLES, g2.D.length, gl.UNSIGNED_SHORT, 0, NF); tri += NF * g2.D.length / 3; }
     else { u = setze(progs.fahne); gl.uniform1f(u.uUn, 0); gl.bindVertexArray(vS); zeigerST(FF.length * 2); gl.bindBuffer(gl.ARRAY_BUFFER, bS); for (let i = 0; i < 4; i++) gl.vertexAttribPointer(1 + i, 4, gl.FLOAT, false, 64, i * 16 + FF.length * 2 * 64); gl.drawElementsInstanced(gl.TRIANGLES, g2.D.length, gl.UNSIGNED_SHORT, 0, SF.length); for (let i = 0; i < 4; i++) gl.vertexAttribPointer(1 + i, 4, gl.FLOAT, false, 64, i * 16); zeigerST(0); gl.bindBuffer(gl.ARRAY_BUFFER, bS); }
     u = setze(progs.feder); if (u.uSchil) gl.uniform3fv(u.uSchil, SCHIL.subarray(0, 6)); const zahl = floor(nF * B.dichte); gl.uniform1f(u.uPlust, h.plust); gl.uniform1f(u.uKehle, h.kehle); gl.uniform1f(u.uKinn, h.schnabel); gl.uniform1f(u.uAtem, h.atem); gl.uniform1f(u.uZeit, h.zeit || 0); gl.uniform1f(u.uZitt, h.zittern); gl.uniform1f(u.uBreit, 1 / sqrt(B.dichte)); gl.uniform1f(u.uDeck, .35); gl.uniform3fv(u.uWind, h.wind || [0, 0, 0]); gl.bindVertexArray(vF); gl.drawElementsInstanced(gl.TRIANGLES, g1.D.length, gl.UNSIGNED_SHORT, 0, zahl); tri += zahl * g1.D.length / 3;
@@ -351,5 +356,5 @@ function bild(gl, bin, federbild, wahl = {}) {
 }
 /* Ein Flügelschlag: ab mit offener Schwinge, auf mit halb gefalteter */
 function schlag(p, h) { const a = sin(p), auf_ = max(0, cos(p)); const f = mi(1, .60, auf_ * .9), w = .10 + a * .98 + (h.schlagmitte || 0); return { fl: f, fr: f, sl: w, sr: w, vl: -.30 * cos(p), vr: -.30 * cos(p) }; }
-return { bild, haltung, schlag, horn, stil, M, v, q, auf, mi, klemm };
+return { bild, vorab, haltung, schlag, horn, stil, M, v, q, auf, mi, klemm };
 })();

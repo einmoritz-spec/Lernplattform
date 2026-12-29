@@ -3,7 +3,7 @@
    Vorlage ist der Zaunkönig: Alle Maße hier sind seine, in cm, Blick +x, oben +y, rechte Seite +z, Boden y = 0.
    Ein Datenblatt verformt diese Vorlage. Farben werden immer am Ort in der Vorlage bestimmt, deshalb passen die Zonen bei jeder Art. */
 "use strict";
-const fs = require("fs"), path = require("path"); require("./vogel3d.js"); const { horn, stil } = globalThis.Vogel3D;
+const fs = require("fs"), path = require("path"); require("../../js/vogel3d.js"); const { horn, stil } = globalThis.Vogel3D;
 let saat = 1; const zz = () => { saat = (saat + 0x6D2B79F5) | 0; let t = Math.imul(saat ^ saat >>> 15, 1 | saat); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 const auf = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); }, mi = (a, b, t) => a + (b - a) * t, mi3 = (a, b, t) => [mi(a[0], b[0], t), mi(a[1], b[1], t), mi(a[2], b[2], t)];
 const plus = (a, b, s = 1) => [a[0] + b[0] * s, a[1] + b[1] * s, a[2] + b[2] * s], pkt = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];

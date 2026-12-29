@@ -49,15 +49,15 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | Datei | Zweck |
 |---|---|
 | `form.js`, `grund.js` | Körper aus verschmolzenen Ellipsoiden, setzt die Federn, schreibt `daten/<id>.bin`. `grund.js` hält die Vorgaben |
-| `vogel3d.js` | Zeichnen: `Vogel3D.bild(gl, bin, federbild)`, `.haltung()` |
-| `verhalten.js` | Bewegung: `Vogel3D.leben(saat, { art })`, `.weiter(sekunden)`, `.tu("singen")` |
+| `../../js/vogel3d.js` | Zeichnen: `Vogel3D.bild(gl, bin, federbild)`, `.haltung()` |
+| `../../js/vogel3d-leben.js` | Bewegung: `Vogel3D.leben(saat, { art })`, `.weiter(sekunden)`, `.tu("singen")` |
 | `federbild.py` | zeichnet das Federbild `federn.webp` |
 | `buehne.js`, `vorschau.html` | Vorschau mit Stamm, Kamera, Knöpfen und Messung |
 | `pruefen.js` | Prüftafel einer Art |
 | `uebersicht.js` | viele Arten nebeneinander |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
-- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
+- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `../../js/vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
 - Sparen: `B.dichte` (1 bis 0,45) zeichnet weniger, dafür breitere Federn.
 - Die Federn brauchen Kantenglättung (`antialias: true`), sonst flimmern sie.
 
