@@ -35,6 +35,7 @@ function backe(id, kleid) {
   const g = A.gestalt, S = A.schwanz, wg = -S.winkel, w0 = (wg + 5 * auf(36, 46, wg) * auf(68, 54, wg)) * Math.PI / 180;
   /* Der Zaunkönig stelzt den Schwanz, dafür wölbt sich sein Bürzel nach oben. Hängt der Schwanz, sitzt der Ansatz tiefer und der Rücken läuft in einem Zug von der Schulter bis in den Schwanz: glatt = 1, senk = wie steil */
   const glatt = auf(4, 26, wg), senk = auf(.3, .7, w0);
+  /* Wer aufrecht sitzt, trägt den Kopf höher über den Schultern, sonst wirkt er bucklig */ const hoch = glatt * auf(15, 28, g.haltung); g.hals = [g.hals[0] - .06 * hoch, g.hals[1] + .20 * hoch]; g.nacken = Math.max(g.nacken, .62 * hoch); g.kehle += .75 * hoch;
   /* ---------- Abbildungen: Rumpf gestreckt um seine Mitte, Kopf als Ganzes vergrößert und verschoben ---------- */
   const rum = p => [MITTE[0] + (p[0] - MITTE[0]) * g.rumpf[0], MITTE[1] + (p[1] - MITTE[1]) * g.rumpf[1], p[2] * g.rumpf[2]], rumI = p => [(p[0] - MITTE[0]) / g.rumpf[0] + MITTE[0], (p[1] - MITTE[1]) / g.rumpf[1] + MITTE[1], p[2] / g.rumpf[2]];
   const HALS = rum(HALS0), SCHW = rum(plus(SCHW0, [0, -.45 * senk, 0])), TIEF = .45 * senk * g.rumpf[1], kp = p => [HALS[0] + (p[0] - HALS0[0]) * g.kopf + g.hals[0], HALS[1] + (p[1] - HALS0[1]) * g.kopf + g.hals[1], p[2] * g.kopf], kpI = p => [(p[0] - HALS[0] - g.hals[0]) / g.kopf + HALS0[0], (p[1] - HALS[1] - g.hals[1]) / g.kopf + HALS0[1], p[2] / g.kopf];
@@ -59,7 +60,7 @@ function backe(id, kleid) {
   const steil = (p, f = koerper) => { const e = .004; return eins([f([p[0] + e, p[1], p[2]]) - f([p[0] - e, p[1], p[2]]), f([p[0], p[1] + e, p[2]]) - f([p[0], p[1] - e, p[2]]), f([p[0], p[1], p[2] + e]) - f([p[0], p[1], p[2] - e])]); };
   /* ---------- Knochen: 0 nur Rumpf, 1 Kopf, 2 Schwanz, 3 rechtes Bein, 4 linkes Bein ---------- */
   const SW = Math.atan2(.62, -1) + w0, SCHWANZR = [Math.cos(SW), Math.sin(SW), 0], SCHWANZ0 = plus(SCHW, [-.05, -.03, 0]);
-  const vorlage = p => { const b = rumI(p), k = kpI(p), t = auf(-.30, 1.36, (b[0] - .62) * .55 + (b[1] - 4.12) * .835), q = mi3(b, k, auf(.25, .9, t)); /* Schwanzwurzel zurückdrehen */ const s = auf(-.25, .75, pkt(plus(p, SCHWANZ0, -1), SCHWANZR)); return { q: s > 0 ? mi3(q, dreh2(q, SCHW0, -w0), s) : q, k: t, s }; };
+  const vorlage = p => { const b = rumI(p), k = kpI(p); b[1] += .45 * senk * auf(-.3, -1.6, b[0]); /* der Bürzel sitzt tiefer als in der Vorlage */ const t = auf(-.30, 1.36, (b[0] - .62) * .55 + (b[1] - 4.12) * .835), q = mi3(b, k, auf(.25, .9, t)); /* Schwanzwurzel zurückdrehen */ const s = auf(-.25, .75, pkt(plus(p, SCHWANZ0, -1), SCHWANZR)); return { q: s > 0 ? mi3(q, dreh2(q, SCHW0, -w0), s) : q, k: t, s }; };
   const knochen = (p, V) => { const d = rumpf(p); for (let i = 0; i < 2; i++) { const h = hose(p, i); if (h < .06 && d > .02) { const { knie: a, ferse: b } = BEINE[i], ab = plus(b, a, -1), t = pkt(plus(p, a, -1), ab) / pkt(ab, ab); return [3 + i, auf(.25, .8, t)]; } } return V.s > .002 ? [2, V.s] : V.k > .002 ? [1, V.k] : [0, 0]; };
   /* ---------- Farbzonen, alles am Ort in der Vorlage (q). Gibt Farbe und Muster einer Feder ---------- */
   const F0 = A.farben, fa = (...n) => { for (const x of n) if (F0[x]) return F0[x]; return [120, 100, 80]; };
