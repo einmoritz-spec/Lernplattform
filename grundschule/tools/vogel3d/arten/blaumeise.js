@@ -21,5 +21,5 @@ module.exports = {
     /* Kragen läuft im Nacken zusammen */ o.misch(D, o.auf(.6, .45, o.z) * o.auf(.10, .02, Math.abs(o.dx + 1.24 + .1 * o.dy) - .06) * o.auf(4.3, 4.5, o.y) * o.auf(.3, .1, o.dy));
     /* dunkler Bauchstrich */ o.misch([70, 82, 104], .75 * o.auf(.20, .08, o.z) * o.auf(2.9, 2.5, o.y) * o.auf(-1.2, -.4, o.x) * o.auf(1.9, 1.3, o.x) * o.unten);
   },
-  wesen: { schwanz: .3, hang: .3, schlag: 18, gewichte: { knicksen: .4, singen: 1.6, picken: 1.8 } }
+  wesen: { lied: "meise", schwanz: .3, hang: .3, schlag: 18, gewichte: { singen: 1.6, picken: 1.8 } }
 };

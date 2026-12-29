@@ -26,5 +26,5 @@ module.exports = {
     o.misch(SW, o.auf(1.08, .9, Math.hypot((dx - .62) / .42, (dy + .60) / .30)) * o.auf(-.27, -.34, dy));
     /* Kinn schwarz bis an den Unterschnabel */
     o.misch(SW, o.auf(.66, .8, dx) * o.auf(-.13, -.19, dy) * o.auf(-.75, -.55, dy) * o.auf(.45, .3, o.z)); },
-  wesen: { schlag: 14, gewichte: { knicksen: .1, singen: 1 } }
+  wesen: { lied: "fein", schlag: 14, gewichte: { singen: 1 } }
 };

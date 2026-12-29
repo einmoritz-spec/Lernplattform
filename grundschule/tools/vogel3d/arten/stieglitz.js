@@ -25,5 +25,5 @@ module.exports = {
       /* braune Brustflecken, Mitte weiß */
       const b = auf(1.2, .75, Math.hypot((o.x - 2.0) / 1.1, (o.y - 3.6) / .75, (z - 1.15) / .75) + r * 3); o.misch(BR, b * auf(.35, .7, z));
     } },
-  wesen: { schlag: 17, gewichte: { singen: 2 } }
+  wesen: { lied: "schwatz", schlag: 17, gewichte: { singen: 2 } }
 };

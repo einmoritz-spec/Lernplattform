@@ -22,5 +22,5 @@ module.exports = {
   },
   schwinge: { hand: { c: [96, 88, 74], saum: [186, 176, 154] }, arm: { c: [104, 95, 80], saum: [172, 162, 139] }, schirm: { c: [112, 102, 86], saum: [180, 169, 146] }, handdecken: { c: [98, 90, 76], saum: [186, 176, 154] }, daumen: { c: [94, 86, 72] }, grosse: { c: [112, 103, 87], saum: [186, 175, 152] }, mittlere: { c: [116, 107, 90], saum: [186, 175, 152] }, kleine: { c: [122, 112, 95] }, unter: { c: [238, 235, 226] } },
   schwanzfedern: { alle: { c: [122, 113, 96] }, innen: { c: [122, 113, 96] }, aussen: { c: [126, 117, 100], spitze: [240, 237, 228] } },
-  wesen: { gang: "laufen", schlag: 6, wippen: 0, gewichte: { singen: 2, picken: 3, knicksen: .3 } },
+  wesen: { lied: "floete", gang: "laufen", schlag: 6, wippen: 0, gewichte: { singen: 2, picken: 3 } },
 };

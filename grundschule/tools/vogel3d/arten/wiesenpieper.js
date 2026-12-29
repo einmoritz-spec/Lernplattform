@@ -21,5 +21,5 @@ module.exports = {
     const s = Math.max(bart * .65, mal * (.6 + .4 * (o.zufall > .3))); if (s > .15) { o.misch(DU, s); still(); }
     /* hinterer Rand der Ohrdecken */
     o.misch([96, 80, 52], Math.exp(-Math.pow((Math.hypot((o.dx + .42) / .50, (o.dy + .22) / .30) - 1) / .2, 2)) * o.auf(.0, -.3, o.dx) * .6); },
-  wesen: { schlag: 17, gang: "laufen", wippen: .5, gewichte: { knicksen: .3, singen: 1.4 } }
+  wesen: { schlag: 17, gang: "laufen", wippen: .5, gewichte: { singen: 1.4 } }
 };

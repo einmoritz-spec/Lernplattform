@@ -24,7 +24,7 @@ module.exports = {
       o.misch(S, o.auf(.035, -.045, zug(BART, dx, dy) + .07 * r + .05 * o.rauschen(6) - .025) * o.auf(.25, .45, z));
     }
   },
-  wesen: { schwanz: .3, hang: .3, schlag: 15, gewichte: { knicksen: .4, singen: 1.4, picken: 2 } },
+  wesen: { lied: "fein", schwanz: .3, hang: .3, schlag: 15, gewichte: { singen: 1.4, picken: 2 } },
   kleider: { w: {
     schnabel: { oben: [176, 124, 58], unten: [222, 168, 80], rand: [150, 104, 46], spitze: [90, 66, 44] },
     farben: { kopf: [166, 128, 94], nacken: [172, 124, 80], halsseite: [180, 150, 122], brust: [212, 196, 176], bauch: [220, 204, 184], steiss: [214, 182, 144], kehle: [222, 212, 196] },

@@ -30,5 +30,5 @@ module.exports = {
     /* Unterschwanzdecken: rostbraun mit weißen Flecken */
     const st = o.Z.steiss; if (st > .4 && o.unten > .3) { o.misch(KA, st); o.misch(W, o.auf(.54, .62, o.rauschen(3.6))); }
   },
-  wesen: { schwanz: .3, hang: .3, klettern: -1, schlag: 17, gewichte: { knicksen: .2, singen: 1.4, picken: 2.4 } }
+  wesen: { lied: "meise", schwanz: .3, hang: .3, klettern: -1, schlag: 17, gewichte: { singen: 1.4, picken: 2.4 } }
 };

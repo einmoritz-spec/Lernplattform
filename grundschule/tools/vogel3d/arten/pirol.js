@@ -19,7 +19,7 @@ module.exports = {
     const x = o.dx, y = o.dy - AY;
     if (o.z > .15 || x > .6) o.misch(SW, o.auf(.03, -.03, feld(ZUEGEL, x, y) + (o.zufall - .5) * .04));
   },
-  wesen: { schlag: 11, gang: "huepfen", wippen: 0, gewichte: { singen: 1.8, knicksen: .2 } },
+  wesen: { lied: "floete", schlag: 11, gang: "huepfen", wippen: 0, gewichte: { singen: 1.8 } },
   kleider: {
     /* Weibchen: gelbgrün, Unterseite hell und fein gestrichelt, Flanken und Steiß gelb */
     w: {

@@ -13,5 +13,5 @@ module.exports = {
   schwinge: { hand: bd([116, 82, 58]), arm: bd([108, 78, 57]), schirm: bd([106, 78, 58]), handdecken: bd([96, 74, 57]), daumen: bd([150, 118, 84]), grosse: bd([110, 79, 58]), mittlere: bd([108, 79, 59]), kleine: bd([104, 76, 55]), unter: bd([142, 122, 101]) },
   schwanzfedern: { alle: bd([120, 82, 55]) },
   extra(o) { if (o.Z.kopf > .5 && o.Z.scheitel < .4 && o.Z.kehle < .4 && o.Z.ueberauge < .3 && o.Z.ring < .3) { const s = o.auf(.40, .66, o.rauschen(22) * .45 + o.zufall * .55); o.misch(s > .5 ? [142, 123, 102] : [96, 78, 62], .75 * o.Z.kopf); } },
-  wesen: { schlag: 21, gewichte: { knicksen: 4, singen: 1.6, warnen: .6 } }
+  wesen: { lied: "triller", hang: 1, schwanz: 1, schlag: 21, gewichte: { knicksen: 4, singen: 1.6, warnen: .6 } }
 };

@@ -19,5 +19,5 @@ module.exports = {
     const r = Math.hypot((o.x - 2.0) / 1.60, (o.y - 3.15) / 1.20, o.z / 1.55) - 1;
     o.misch(ROT, o.auf(.25, -.2, r) * o.auf(1.7, 2.2, o.y) * o.auf(.6, 1.2, o.x) * o.auf(-.5, -.8, o.dy));
     const w = o.auf(.035, -.035, d) * vorn; if (w > .02) { o.misch(WEISS, w); o.m = { ...o.m, staerke: 0 }; o.schiller = 0; } },
-  wesen: { gang: "laufen", schlag: 13, wippen: 1, lidweiss: 1, gewichte: { knicksen: 7, singen: 1.4, picken: 2 } },
+  wesen: { lied: "schwatz", schwanz: 0.6, gang: "laufen", schlag: 13, wippen: 1, lidweiss: 1, gewichte: { knicksen: 6, singen: 1.4, picken: 2 } },
 };

@@ -27,7 +27,7 @@ module.exports = {
   schwinge: { hand: { c: [50, 42, 37], saum: [96, 79, 65] }, arm: { c: [52, 43, 38], saum: [112, 90, 71] }, schirm: { c: [48, 40, 36], saum: [128, 102, 78], basis: [242, 240, 234] }, handdecken: { c: [44, 38, 34] }, daumen: { c: [38, 33, 31] }, grosse: { c: [46, 39, 35], saum: [116, 92, 71] }, mittlere: { c: [48, 41, 36] }, kleine: { c: [46, 39, 35] }, unter: { c: [116, 104, 94] } },
   schwanzfedern: { alle: { c: [42, 36, 33] }, innen: { c: [40, 35, 32] }, aussen: { c: [44, 38, 35], saum: [118, 98, 80] } },
   extra: mann,
-  wesen: { gang: "huepfen", schlag: 15, wippen: .9, gewichte: { knicksen: 4, warnen: 1.4, singen: 1.4, picken: 1 } },
+  wesen: { zucken: 2, schwanz: 0.4, gang: "huepfen", schlag: 15, wippen: .9, gewichte: { knicksen: 2.5, warnen: 1.4, singen: 1.4, picken: 1 } },
   kleider: { w: { extra(o) { /* warm braun, Kopf gestrichelt, Unterseite glatt orangebraun */
       const { x, y, dx, dy } = o, vorn = o.auf(-.10, .10, x - linie(y, [[2.6, -.4], [3.6, .35], [4.3, .95], [4.9, 1.5]]));
       if (vorn > 0 && y < 4.95) { o.misch([236, 212, 180], vorn); o.misch([214, 134, 72], vorn * o.auf(1.8, 2.9, y)); o.misch([150, 116, 88], vorn * o.auf(4.35, 4.8, y)); glatt(o); }

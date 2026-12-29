@@ -28,7 +28,7 @@ function bau(T) {
         o.misch(T.weiss, br); weg(br);
       }
     },
-    wesen: { schwanz: .3, hang: .3, klettern: 1, schlag: 19, gewichte: { knicksen: .2, singen: 1.4, picken: 2.6 } }
+    wesen: { lied: "fein", schwanz: .3, hang: .3, klettern: 1, schlag: 19, gewichte: { singen: 1.4, picken: 2.6 } }
   };
 }
 module.exports = {

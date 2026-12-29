@@ -13,5 +13,5 @@ module.exports = {
   extra(o) { /* helle Kehle mit weichem Rand unter dem Schnabel */
     const d = Math.hypot((o.dx - .40) / .80, (o.dy + .68) / .42) - 1;
     o.misch([222, 216, 204], o.auf(.7, -.6, d) * o.auf(-.24, -.40, o.dy) * o.auf(3.9, 4.3, o.y)); },
-  wesen: { gang: "huepfen", schlag: 12, wippen: .35, gewichte: { singen: 5, knicksen: 1.6, picken: 2 } },
+  wesen: { lied: "floete", schwanz: 0.7, gang: "huepfen", schlag: 12, wippen: .35, gewichte: { knicksen: 0.5, singen: 5, picken: 2 } },
 };

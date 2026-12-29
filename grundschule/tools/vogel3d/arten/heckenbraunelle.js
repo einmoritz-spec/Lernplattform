@@ -21,5 +21,5 @@ module.exports = {
     if (k < .3 && o.oben > .5 && o.x > -1.35) { const w = o.auf(-1.35, -.75, o.x); o.misch([128, 90, 60], w * .9); if (w > .4) o.m = { ...o.m, art: "strich", farbe: DU, staerke: 1, abstand: .23, gross: 1.05 }; }
     /* Brust seitlich bräunlich überlaufen */
     if (o.unten > .3) o.misch([132, 104, 80], o.auf(3.5, 2.7, o.y) * o.auf(.5, 1.1, o.z) * .5); },
-  wesen: { schlag: 17, gewichte: { knicksen: .6, singen: 1.6 } }
+  wesen: { zucken: 2, lied: "fein", schlag: 17, gewichte: { singen: 1.6 } }
 };

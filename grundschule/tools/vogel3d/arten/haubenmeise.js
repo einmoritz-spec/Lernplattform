@@ -28,5 +28,5 @@ module.exports = {
       o.misch(S, o.auf(br + .08, br - .06, z + r) * o.auf(-.22, -.32, dy + r - .3 * Math.max(0, dx - .5)) * o.auf(-1.34, -1.18, dy + r) * o.auf(-.35, -.1, dx - .25 * (dy + .3)));
     }
   },
-  wesen: { schwanz: .3, hang: .3, schlag: 18, gewichte: { knicksen: .4, singen: 1.6, picken: 1.8, warnen: .8 } }
+  wesen: { lied: "meise", schwanz: .3, hang: .3, schlag: 18, gewichte: { singen: 1.6, picken: 1.8, warnen: .8 } }
 };

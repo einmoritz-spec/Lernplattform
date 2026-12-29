@@ -16,7 +16,7 @@ module.exports = {
     mittlere: { c: W, nach: i => i < 3 || i > 7 ? { c: K } : {} }, kleine: { c: W }, unter: { c: K } },
   schwanzfedern: { alle: { c: [30, 66, 60], spitze: [58, 44, 92], spitzelang: .22 }, aussen: { c: [34, 56, 82], spitze: [52, 40, 82], spitzelang: .25 } },
   schiller: { ueberall: .05, a: [36, 110, 130], b: [54, 83, 143], schwanzA: [40, 130, 96], schwanzB: [90, 60, 150] },
-  wesen: { gang: "huepfen", schlag: 7, flugschwanz: -.1, gleiten: .2, wippen: .5, schwanz: .7, ruf: 7, gewichte: { knicksen: .2 } },
+  wesen: { gang: "huepfen", schlag: 7, flugschwanz: -.1, gleiten: .2, wippen: .5, schwanz: .7, ruf: 7, gewichte: {} },
   feder: .95,
   extra(o) { /* weißer Bauch mit scharfer, gerader Grenze; darüber weißer Schulterfleck */
     const linie = 3.05 + (1.8 - o.x) * .28;

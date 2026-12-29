@@ -14,7 +14,7 @@ module.exports = {
   schwinge: { hand: S([48, 43, 42], [116, 96, 72]), arm: S([48, 44, 42], [138, 112, 80], .14), schirm: S([40, 40, 38], [140, 114, 82], .14), handdecken: S([42, 40, 40], [120, 98, 74]), daumen: { c: [36, 34, 36] }, grosse: S([32, 42, 40], [132, 108, 78], .14), mittlere: S([28, 44, 40], [112, 96, 70]), kleine: { c: [27, 46, 40], schiller: .3 }, unter: { c: [110, 100, 92], saum: [160, 146, 126] } },
   schwanzfedern: { alle: { c: [42, 38, 38] }, innen: S([42, 38, 38], [116, 96, 72], .1), aussen: S([44, 40, 39], [120, 100, 74], .1) },
   schiller: { staerke: .55, kopf: .18, scheitel: .18, stirn: .15, wange: .2, kehle: .35, halsseite: .4, ruecken: .65, bauch: .5, farben: [[78, 62, 128], [30, 112, 86]] },
-  wesen: { gang: "laufen", schlag: 9, wippen: 0, gewichte: { singen: 4, picken: 3.5, schuetteln: 1.2, knicksen: 0 } },
+  wesen: { lied: "schwatz", gang: "laufen", schlag: 9, wippen: 0, gewichte: { singen: 4, picken: 3.5, schuetteln: 1.2 } },
   kleider: { winter: { schnabel: { oben: [58, 50, 44], unten: [78, 66, 56] },
     muster: { ruecken: T([188, 154, 106], .22, .8), schulter: T([184, 150, 102], .24, .8), buerzel: T([190, 160, 112], .21, .8), brust: T([232, 228, 216], .19, .9), bauch: T([234, 230, 218], .21, .95), flanke: T([232, 228, 216], .20, .92), steiss: { art: "saum", farbe: [228, 222, 206], staerke: 1 }, kehle: T([212, 204, 188], .16, .65), halsseite: T([206, 190, 160], .17, .65), nacken: T([172, 146, 108], .16, .6), kopf: T([180, 164, 136], .15, .5, .9), scheitel: T([160, 134, 98], .14, .5, .9), wange: T([196, 184, 160], .14, .5, .9), ohr: T([170, 154, 126], .15, .5, .8), stirn: T([150, 128, 96], .15, .45, .8), zuegel: null, augenstrich: null, ring: null } } },
 };

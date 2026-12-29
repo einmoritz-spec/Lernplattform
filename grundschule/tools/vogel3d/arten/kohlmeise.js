@@ -23,6 +23,6 @@ module.exports = {
   schwinge: { hand: { c: [56, 64, 76], aussen: [140, 158, 176], aussenstark: .8 }, arm: { c: [54, 64, 78], aussen: [116, 138, 160], aussenstark: .8 }, schirm: { c: [70, 80, 90], saum: [196, 202, 190], saumbreit: .25 }, handdecken: { c: [66, 80, 100] }, daumen: { c: [60, 72, 90] }, grosse: { c: [78, 98, 122], spitze: W, spitzelang: .26 }, mittlere: { c: [92, 112, 134] }, kleine: { c: [96, 116, 136] }, unter: { c: [206, 208, 206] } },
   schwanzfedern: { alle: { c: [68, 86, 112], aussen: [98, 122, 152], aussenstark: .6 }, aussen: { c: [96, 106, 120], aussen: W, aussenstark: 1, spitze: W, spitzelang: .2 } },
   extra: kohl(.30),
-  wesen: { schwanz: .3, hang: .3, schlag: 16, gewichte: { knicksen: .4, singen: 2, picken: 1.6 } },
+  wesen: { lied: "meise", schwanz: .3, hang: .3, schlag: 16, gewichte: { singen: 2, picken: 1.6 } },
   kleider: { w: { farben: { bauch: [212, 190, 78], brust: [212, 188, 74] }, extra: kohl(.15) } }
 };

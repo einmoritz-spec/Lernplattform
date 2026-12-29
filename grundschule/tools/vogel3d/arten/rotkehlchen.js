@@ -12,5 +12,5 @@ module.exports = {
     const e1 = Math.hypot((o.dx - .55) / 1.02, (o.dy + .38) / .82) - 1, e2 = Math.hypot((o.x - 2.25) / 1.30, (o.y - 3.85) / 1.45, o.z / 1.45) - 1;
     const h = Math.max(.45 - Math.abs(e1 - e2), 0) / .45, d = Math.min(e1, e2) - h * h * .45 * .25 + (o.rauschen(5) - .5) * .08; /* weich vereinigt, damit zwischen Kehle und Brust keine Stufe bleibt */
     if (o.unten > .15 || o.Z.kopf > .3) { o.misch(GR, o.auf(.28, .10, d) * o.auf(-.04, .04, d) * .85 * o.auf(2.6, 3.2, o.y)); o.misch([212 + 16 * (o.zufall - .5), 108 + 16 * (o.zufall - .5), 38], o.auf(.04, -.05, d)); } },
-  wesen: { schlag: 16, gewichte: { knicksen: 2.2, singen: 2 } }
+  wesen: { schwanz: 0.3, schlag: 16, gewichte: { knicksen: 2, singen: 2 } }
 };

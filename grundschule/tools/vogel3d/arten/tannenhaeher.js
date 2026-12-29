@@ -13,7 +13,7 @@ module.exports = {
   muster: { ruecken: tr(.34, 1.05, .9), schulter: tr(.32, 1.05, .9), brust: tr(.24, 1.4), bauch: tr(.34, 1.1, .85), flanke: tr(.33, 1.1, .85), halsseite: tr(.19, 1.1), kehle: fein, wange: fein, ohr: fein, kopf: fein, nacken: tr(.3, .8, .8), buerzel: { staerke: 0 }, hose: null, steiss: null, scheitel: null, stirn: null },
   schwinge: { hand: { c: S }, arm: { c: S }, schirm: { c: S }, handdecken: { c: S }, daumen: { c: S }, grosse: { c: S }, mittlere: { c: S, spitze: W, spitzelang: .09 }, kleine: { c: [58, 44, 38], spitze: W, spitzelang: .2 }, unter: { c: [70, 64, 62], spitze: [210, 204, 196] } },
   schwanzfedern: { alle: { c: S, spitze: W, spitzelang: .1 }, innen: { c: S }, aussen: { c: S, spitze: W, spitzelang: .28 } },
-  wesen: { gang: "huepfen", schlag: 5.5, flugschwanz: -.1, gleiten: .15, wippen: .2, schwanz: .4, ruf: 4, gewichte: { knicksen: .2 } },
+  wesen: { gang: "huepfen", schlag: 5.5, flugschwanz: -.1, gleiten: .15, wippen: .2, schwanz: .4, ruf: 4, gewichte: {} },
   feder: .95,
   extra(o) { /* dunkle Kappe ohne Flecken, weißer Steiß bis unter den Schwanz */
     const kappe = o.auf(.16, .26, o.dy + .06 * Math.min(0, o.dx + .3)) * o.auf(-1.5, -1.2, o.dx);

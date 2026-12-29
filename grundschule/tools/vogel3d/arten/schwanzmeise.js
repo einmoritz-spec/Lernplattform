@@ -24,5 +24,5 @@ module.exports = {
     /* rosa angehauchte Flanken und Steiß, fleckig */
     if (o.unten > .4 && y < 3.9) o.misch(HAUCH, o.unten * o.auf(1.1, -.4, x + .9 * n) * o.auf(.45, 1.0, z + .3 * n) * o.auf(3.7, 3.0, y) * (.75 + .5 * r));
   },
-  wesen: { schwanz: .3, hang: .3, schlag: 17, gewichte: { knicksen: .4, singen: 1.2, picken: 2 } }
+  wesen: { lied: "fein", schwanz: .3, hang: .3, schlag: 17, gewichte: { singen: 1.2, picken: 2 } }
 };

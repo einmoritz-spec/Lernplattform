@@ -19,7 +19,7 @@ module.exports = {
     o.misch([24 + t * .5, 92 + t, 196 + t], v * o.auf(2.40, 2.52, h));
     const a = Math.atan2(o.z, o.y - 4.12), r = Math.hypot(o.z, (o.y - 4.12) * 1.15) * (1 - .22 * Math.cos(5 * a));
     o.misch([244, 243, 238], v * o.auf(.42, .28, r)); },
-  wesen: { gang: "huepfen", schlag: 14, wippen: .5, gewichte: { singen: 3, knicksen: 2, picken: 2 } },
+  wesen: { lied: "schwatz", schwanz: 0.7, gang: "huepfen", schlag: 14, wippen: .5, gewichte: { knicksen: 0.7, singen: 3, picken: 2 } },
   kleider: { w: { farben: { kehle: [232, 224, 206], kinn: [236, 229, 212], bart: [150, 132, 112], halsseite: [124, 107, 88], wange: [128, 112, 92] },
     extra(o) { /* helle Kehle, dunkler Bartstreif, darunter ein Band aus dunklen Flecken */
       const v = vorn(o), h = o.y - .12 * o.z * o.z;

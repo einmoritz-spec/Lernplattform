@@ -15,5 +15,5 @@ module.exports = {
     /* schwarzer Zügel: vom Auge zum Schnabelgrund, dazu ein schmaler Rand über dem Schnabel */ const zg = a(-.14, .02, dx) * a(.20, .12, dy - .02 * dx) * a(-.18, -.10, dy + .12 * dx); const rand = a(.58, .68, dx) * a(.34, .24, dy) * a(-.30, -.18, dy);
     /* Kinnfleck: breit unter dem Schnabel, nach unten rund */ const kinn = a(.08, -.05, Math.hypot((dx - .82) / .52, (dy + .40) / .46) - 1) * a(.62, .46, z) * a(.0, -.10, dy);
     o.misch(SZ, Math.max(zg, rand, kinn)); },
-  wesen: { schlag: 15, gewichte: { singen: 1 } }
+  wesen: { lied: "fein", schlag: 15, gewichte: { singen: 1 } }
 };

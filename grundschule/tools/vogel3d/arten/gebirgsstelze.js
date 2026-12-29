@@ -22,6 +22,6 @@ module.exports = {
   schwinge: { hand: { c: [46, 43, 44] }, arm: { c: D, saum: [130, 128, 122], saumbreit: .12, basis: [216, 214, 206], basislang: .22 }, schirm: { c: [36, 35, 38], saum: WE, saumbreit: .28 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: D, spitze: [150, 148, 140], spitzelang: .16 }, mittlere: { c: D, spitze: [140, 138, 134], spitzelang: .2 }, kleine: { c: GR }, unter: { c: [214, 208, 176] } },
   schwanzfedern: { alle: { c: [30, 30, 32] }, innen: { c: [40, 40, 40], aussen: [150, 148, 60], aussenstark: .4 }, 3: { c: WE, aussen: [40, 40, 40], aussenstark: .7 }, 4: { c: WE }, aussen: { c: WE } },
   extra(o) { kopf(o, false); if (o.Z.buerzel > .1 && o.x > -1.45 && o.n[1] > -.1) o.misch(GR, o.auf(-1.5, -1.2, o.x)); },
-  wesen: { gang: "laufen", schlag: 16, wippen: 2.2, gewichte: { knicksen: .1, singen: 1.2 } },
+  wesen: { gang: "laufen", schlag: 16, wippen: 2.2, gewichte: { singen: 1.2 } },
   kleider: { winter: { extra(o) { kopf(o, true); }, farben: { ruecken: [120, 122, 124], schulter: [120, 122, 124], nacken: [120, 120, 120], kopf: [120, 120, 120], bauch: [224, 214, 170], brust: [216, 196, 154], flanke: [214, 206, 180], hose: [190, 180, 150] } } }
 };
