@@ -33,7 +33,7 @@ void main(){vec3 p=iP.xyz*uMass,n=normalize(iN.xyz),d=normalize(iD.xyz);float L=
 const F_FELL = `#version 300 es
 precision highp float;in vec2 u;in vec3 vN,vT,vP,vS,vA,vB;in vec4 vM;flat in float vSt;out vec4 o;uniform sampler2D uF;uniform float uSp;${LICHT}
 void main(){float k=floor(vM.z*3.999)+4.*step(.5,vSt);vec2 t=vec2((k+.5+u.x*.49)/uSp,u.y*.985+.005);vec4 f=texture(uF,t);float w=max(fwidth(u.x)*.5,fwidth(u.y));
-  float a=clamp((f.g-.40)/max(fwidth(f.g),.10)+.5,0.,1.);a=max(a,smoothstep(.10,.30,w)*step(abs(u.x),.75)*step(u.y,.80));if(a<.08)discard;
+  float a=clamp((f.g-.40)/max(fwidth(f.g),.10)+.5,0.,1.);a=max(a,smoothstep(.10,.30,w-.35*vSt)*step(abs(u.x),.75)*step(u.y,.80));if(a<.08)discard;
   /* je Haar gemischt: unten Wolle, darüber helles Band, einzelne Haare mit dunkler Spitze. Übergänge je Haar versetzt, damit keine Schuppen entstehen */
   float h=u.y+(f.b-.5)*.50,hh=f.a;vec3 c=mix(vA*.74,vA,smoothstep(.0,.45,h));c=mix(c,vB,smoothstep(.22,.72,h)*mix(.35,1.,hh));c=mix(c,vec3(.020,.016,.014),vM.y*smoothstep(.50,.78,h)*smoothstep(.62,.48,hh));
   if(vSt>.5){/* Stachel: hell, dunkles Band, helle Spitze */float b=u.y+(f.b-.5)*.22;c=mix(mix(vA,vB,.45)*.7,vA,smoothstep(.16,.34,b));c=mix(c,vB*mix(.75,1.15,hh),smoothstep(.52,.62,b)*step(.14,hh));}
