@@ -36,9 +36,9 @@ function stand(d) {
 /* ---------- Ort ---------- */
 /* k Bildpunkte je Meter am Stamm, c Bildpunkte je cm beim Vogel (etwas größer als echt, damit man ihn erkennt; das Loch wächst mit) */
 function lage(st) {
-  if (st.specht) return st.specht; const z = stand(st.d), B = BAUM[z.baum], k = st.held ? 120 : Math.max(190 * Math.min(1.35, st.s), st.hoch / 4.7), y = st.hoch + (st.held ? 1.08 : -.10) * k, x = st.breit - (st.held ? .40 : .54) * k, cm = id => k * (ART[id].cm > 40 ? 1.2 : 1.5) / 100, c = cm(z.id);
+  if (st.specht) return st.specht; const z = stand(st.d), B = BAUM[z.baum], { k, x, y, tief } = SzGrund.spechtOrt(st), cm = id => k * (ART[id].cm > 40 ? 1.2 : 1.5) / 100, c = cm(z.id);
   const rand = (h, v = 0) => { const U = B.u, i = klemm(h * 10, 0, U.length - 1.001), a = Math.floor(i); return x + misch(U[a][v], U[a + 1][v], i - a) * k; };
-  const L = z.loecher.map(l => { const A = ART[l.art], li = rand(l.h), re = rand(l.h, 1); return { ...l, x: li + (re - li) * l.u, y: y - l.h * k, w: A.loch[0] * cm(l.art) * .9, hh: A.loch[1] * cm(l.art) }; });
+  const L = z.loecher.map(l0 => { const l = { ...l0, h: l0.h - tief }, A = ART[l.art], li = rand(l.h), re = rand(l.h, 1); return { ...l, x: li + (re - li) * l.u, y: y - l.h * k, w: A.loch[0] * cm(l.art) * .9, hh: A.loch[1] * cm(l.art) }; });
   const ast = (B.sitz || []).map(([a, b]) => [x + a * k, y - b * k]);   // Oberkante des Asts, auf dem die Jungen sitzen
   return st.specht = { ...z, x, y, k, c, rand, ast, L, jetzt: z.loch && L.find(l => l.saat === z.loch.saat) };
 }

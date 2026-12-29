@@ -346,10 +346,15 @@ function duenenZug() {
   const K = kueste, kamm = [], fuss = []; for (let l = 1500; l > 14; l *= .96) { const p = K.ort(46, l, K.hoeheB(46, l)), q = K.ort(21, l, 0); if (p.z > 3 && p.x < breit * 3) kamm.push([p.x, p.y]); if (q.z > 3 && q.x < breit * 3) fuss.push([q.x, q.y]); }
   return [...kamm, ...fuss.reverse()];
 }
-/* Stamm des Spechtbaums im Wald, Ort und Maß wie lage() in szene-hoehle.js: [Höhe, links, rechts] in Metern */
+/* Ort des Spechtbaums im Wald: k Bildpunkte je Meter, Fuß bei x, y. Er rückt so weit nach rechts, dass die Höhlen neben den Kacheln frei bleiben. Im Hochformat reichen die Kacheln bis an den Rand, dort liegen die Höhlen um tief Meter weiter unten */
+function spechtOrt(st) {
+  const k = st.held ? 120 : Math.max(190 * Math.min(1.35, st.s), st.hoch / 4.7), b = st.breit; if (st.held) return { k, x: b - .40 * k, y: st.hoch + 1.08 * k, tief: 0 };
+  return { k, x: Math.min(b - .06 * k, Math.max(b - .54 * k, b >= 1100 ? b / 2 + 526 + .3 * k : 0)), y: st.hoch - .10 * k, tief: st.hoch > b * 1.1 ? .9 : 0 };
+}
+/* Stamm des Spechtbaums: [Höhe, links, rechts] in Metern */
 const STAMM = { fruehling: ["#7e826c", "#7e826c"], sommer: ["#7e826c", "#7e826c"], herbst: ["#80846d", "#80846d"], winter: ["#70735c", "#7f836b"] };
 function spechtstamm(st) {
-  const k = st.held ? 120 : Math.max(190 * Math.min(1.35, st.s), st.hoch / 4.7), y = st.hoch + (st.held ? 1.08 : -.10) * k, x = st.breit - (st.held ? .40 : .54) * k, U = [[-.15, -.98, .95], [0, -.88, .86], [.1, -.69, .67], [.3, -.49, .48], [.6, -.38, .37], [1, -.34, .33], [1.6, -.32, .29], [2.2, -.33, .26], [2.8, -.40, .27], [3.1, -.40, .30], [3.5, -.45, .21], [4, -.37, .18], [5, -.39, .13], [6.5, -.37, .10]];
+  const { k, x, y } = spechtOrt(st), U = [[-.15, -.98, .95], [0, -.88, .86], [.1, -.69, .67], [.3, -.49, .48], [.6, -.38, .37], [1, -.34, .33], [1.6, -.32, .29], [2.2, -.33, .26], [2.8, -.40, .27], [3.1, -.40, .30], [3.5, -.45, .21], [4, -.37, .18], [5, -.39, .13], [6.5, -.37, .10]];
   return [...U.map(u => [x + u[1] * k, y - u[0] * k]), ...U.reverse().map(u => [x + u[2] * k, y - u[0] * k])];
 }
 /* Umriss und Lage des Farbverlaufs einer Fläche */
@@ -374,6 +379,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();
