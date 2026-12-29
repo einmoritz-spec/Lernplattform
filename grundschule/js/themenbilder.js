@@ -13,7 +13,7 @@ const DA = {
   //
   // ---------- Sachunterricht ----------
   //
-  sachunterricht: "magnetismus voegel",
+  sachunterricht: "amphibien bach-fluss baeume berufe bionik bundesland-he bundesland-lsa bundesland-th demokratie deutschland energie erfindungen ernaehrung erste-hilfe experimentieren fahrrad feuer fische fotosynthese fruehblueher frueher-heute getreide-brot gewaesser gewaesser-erkunden haustiere hebel hilfe-institutionen insekten-bienen internet kinderrechte klassengemeinschaft kleintiere-im-wasser kochen koerper-sinne kompass konsum-werbung landwirtschaft lebensgeschichte lebensmittel-wertschaetzen licht-schatten luft magnetismus medien-nutzung meer-kueste mein-koerper milch muell nachhaltigkeit nahrungskette nutzpflanzen obst-gemuese ortsgeschichte pflanzen-wachstum plaene-karten pubertaet saeugetiere-am-wasser saison-region schall schulweg schwimmen-sinken skelett-bewegung sonnensystem stoffe strom teich-see tiere-winter trinken vielfalt voegel wald wasser wasserpflanzen wasservoegel wetter wiese zaehne zeit-kalender",
   //
   // ---------- Schulgarten ----------
   //
