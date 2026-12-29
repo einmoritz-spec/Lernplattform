@@ -232,13 +232,24 @@ async function tier(n) {
   try { const m = await modell(n.t.m.b.n, artVon(n.t)); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); R.modell(m); n.mod = m; n.da = performance.now(); }
   catch (e) { /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q }); } }
 }
+/* Eigenleben aus der Nähe: blinzeln, sich aufplustern und schütteln, singen, Wind im Gefieder. Alles beginnt und endet bei null, damit das erste und das letzte Bild der Startseite gleichen */
+function regung(n, T) {
+  const m = n.mod, r = Math.random, nah = n.ziel ? weich(.55, .95, n.e) : weich(.2, .9, n.e), L = n.rg ||= { blinzel: T + 1.2, tut: null, ab: T + 3.5 + r() * 2 }; if (!m.lebt || n.ruhig) return {};
+  if (T > L.blinzel + .24) L.blinzel = T + (r() < .18 ? .12 : 1.8 + r() * 4); const b = (T - L.blinzel) / .24, lid = b > 0 && b < 1 ? weich(0, .35, b) * (1 - weich(.5, 1, b)) : 0;
+  if (!n.luft && n.ziel && n.e > .95 && !L.tut && T > L.ab) { const sing = m.singt && r() < .55; L.tut = { sing, von: T, dauer: sing ? 2.4 + r() * 1.6 : 3.4, w: r() * 9 }; }
+  if (L.tut && T > L.tut.von + L.tut.dauer) { L.tut = null; L.ab = T + 5 + r() * 8; }
+  let plustern = 0, schnabel = 0, roll = 0, nick = 0; if (L.tut) { const { sing, von, dauer, w } = L.tut, t = T - von, an = weich(0, .35, t) * (1 - weich(dauer - .4, dauer, t));
+    if (sing) { schnabel = an * (5 + 17 * Math.max(0, Math.sin(t * 19 + 2 * Math.sin(t * 5 + w))) * (.55 + .45 * Math.sin(t * 3.1 + w))); nick = an * 7; plustern = an * .25; }
+    else { plustern = weich(0, .9, t) * (1 - weich(2.5, dauer, t)); const s = weich(1.35, 1.5, t) * (1 - weich(1.95, 2.25, t)); roll = s * 17 * Math.sin(t * 52); plustern *= 1 + .16 * s * Math.sin(t * 61); } }
+  const wind = n.luft ? .5 : Math.max(0, Math.sin(T * .7) * .5 + Math.sin(T * .31 + 1) * .5) * .55; return { lid: lid * nah, plustern: plustern * nah, schnabel: schnabel * nah, wind: wind * nah, uhr: T, kopfZu: [0, nick * nah, roll * nah] };
+}
 /* Blick und Kopf: ruhig, mit kurzen Wendungen wie bei echten Vögeln */
 function leben(n, T, dt) {
   const t = n.t, luft = n.luft; if (!n.ruhig && T > n.kopfAb && n.e > .8) { const r = Math.random; n.kopfAb = T + .9 + r() * 2.6; n.kopfZ = luft ? [(r() - .5) * 14, (r() - .5) * 6, 0] : [(r() - .45) * 62, (r() - .5) * 14, (r() - .5) * 16]; if (n.offen && r() < .5) n.kopfZ = [44, 0, 8]; if (n.mod.saeuger) n.kopfZ = [n.kopfZ[0] * .55, n.kopfZ[1] * .5, n.kopfZ[2] * .35]; }
   const k = 1 - Math.exp(-dt * 13); for (let i = 0; i < 3; i++) n.kopf[i] += (n.kopfZ[i] - n.kopf[i]) * k; n.gier += (n.gierZ - n.gier) * (1 - Math.exp(-dt * 7)); n.neig += (n.neigZ - n.neig) * (1 - Math.exp(-dt * 7));
   const [g0, n0] = luft ? n.mod.kreist && /^k/.test(t.z.fr || "") ? [-20, -30] : [-14, -5] : n.sitzt === "k" && !n.steil ? [-14, 3] : n.sitzt ? [-20, n.platz ? 7 : 4] : t.z.nass ? [-10, 9] : [-20, 6], da = n.ziel ? 1 : weich(.03, .5, n.e);   // gedreht wird nur mit der Hand; erst beim Zurückfahren findet das Tier in die Haltung der Startseite
   const takt = 1.1 * klemm(9 / Math.sqrt(n.L) , .9, 3.4) , zyk = T % 6.5, gleit = !luft || n.ruhig ? 1 : n.mod.kreist ? weich(0, .5, zyk) * (1 - weich(5.2, 5.8, zyk)) : weich(4.2, 4.7, zyk) * (1 - weich(6, 6.5, zyk));
-  const m = n.mod, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined; return { gier: g0 + n.gier * da, neig: n0 + n.neig * da, kipp: n.sitzt === "k" ? n.mod.stamm || 0 : 0, kopf: n.kopf, atem: n.ruhig ? 0 : m.laenge * .0035 * Math.sin(T * 2.3), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
+  const m = n.mod, g = regung(n, T), kz = g.kopfZu || [0, 0, 0], linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined; return { gier: g0 + n.gier * da, neig: n0 + n.neig * da, kipp: n.sitzt === "k" ? n.mod.stamm || 0 : 0, ...g, kopf: n.kopf.map((v, i) => v + kz[i]), atem: n.ruhig ? 0 : m.laenge * (.0035 * Math.sin(T * 2.3) + .016 * (g.plustern || 0)), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
 }
 function lageBei(n, e, T) {
   let k = n.K ** e; const s = n.s0 * (n.sE / n.s0) ** e, w = 1 - (1 - e) ** 1.7, ax = misch(n.x0, n.xE, w), wippt = n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0, ay = misch(n.y0, n.yE, w) + wippt, hy0 = n.wl - n.rollt; let hy, oy;

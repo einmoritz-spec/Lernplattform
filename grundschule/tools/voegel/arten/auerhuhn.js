@@ -41,7 +41,7 @@ art("auerhuhn", {
   /* weißer Schulterfleck am Flügelbug */
   zusatz(v, h) {
     if (h.fluegel) return; const W = this.fluegel.schulter;
-    for (const z of [1, -1]) for (let j = 0; j < 16; j++) { const x = W[0] + .5 - (j % 4) * 1.0 - (j / 4 | 0) * .5, y = W[1] - 5 + (j / 4 | 0) * 1.4, zz = v.seite(x, y) + 1.25, L = 3, b = 1.7; v.feder(L, b, 4, 2, (t, q) => ({ p: [x - L * t * .95, y - L * t * .28 + q * b * .55, (zz + .25 * t - q * q * .2) * z], n: V.norm([0, q * .2, z]) }), F("#f0eee8"), {}, Math.floor(v.hals * KN) * .7, 2); }
+    for (const z of [1, -1]) for (let j = 0; j < 13; j++) { const w0 = j * 2.399, r0 = Math.sqrt((j + .5) / 13), x = W[0] - 1.2 + Math.cos(w0) * r0 * 1.7, y = W[1] - 3 + Math.sin(w0) * r0 * 2.3, zz = v.seite(x, y) + 1.25, L = 3, b = 1.7; v.feder(L, b, 4, 2, (t, q) => ({ p: [x - L * t * .95, y - L * t * .28 + q * b * .55, (zz + .25 * t - q * q * .2) * z], n: V.norm([0, q * .2, z]) }), F("#f0eee8"), {}, Math.floor(v.hals * KN) * .7, 2); }
   },
   haltungen: {
     ruhe: {},
