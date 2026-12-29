@@ -2,35 +2,37 @@
 "use strict";
 const { bau, auf, M, schnurr } = require("../koerper.js"), mi = (a, b, t) => a + (b - a) * t;
 const NX = 18.95, NY = 15.25, AX = 15.4, AY = 17.1;
+/* Kopf als Ganzes verschieben: kleiner = Hals kürzer */
+const DX = -1.7, DY = 0.3, k = (x, y, ...r) => [x + DX, y + DY, ...r];
 /* Pinselohren: dünne Haarspitzen an jedem Ohr, k = Ohrknochen, damit sie mit dem Ohr zucken */
-const PINSEL = [1, -1].flatMap(s => [-1.6, -1.2, -.8, -.4, 0, .4, .8, 1.2, 1.6].map((u, i) => { const x = 11.25 + u * .30, z = 2.62 + (i % 3 - 1) * .22, l = [2.0, 2.7, 3.2, 3.8, 3.9, 4.1, 3.4, 2.9, 2.1][i]; return { einzeln: 1, k: s > 0 ? "ohrR" : "ohrL", farbe: [92, 40, 20], spitze: [52, 24, 15], p: [0, .35, .7, 1].map(t => [x + l * t * (.10 - .13) - u * .22 * t - t * t * .3, 21.9 + l * t * .92, s * (z + l * t * (.10 + .03 * (i % 3 - 1)))]), r: [.34, .28, .17, .02] }; }));
+const PINSEL = [1, -1].flatMap(s => [-1.6, -1.2, -.8, -.4, 0, .4, .8, 1.2, 1.6].map((u, i) => { const x = 11.25 + u * .30, z = 2.62 + (i % 3 - 1) * .22, l = [1.8, 2.5, 3.0, 3.4, 3.6, 3.7, 3.1, 2.6, 1.9][i]; return { einzeln: 1, k: s > 0 ? "ohrR" : "ohrL", farbe: [92, 40, 20], spitze: [52, 24, 15], p: [0, .35, .7, 1].map(t => [x + DX + l * t * (.10 - .13) - u * .22 * t - t * t * .3, 21.3 + DY + l * t * .92, s * (z + l * t * (.10 + .03 * (i % 3 - 1)))]), r: [.08, .24, .16, .02] }; }));
 module.exports = bau({
   name: "Eichhörnchen", latein: "Sciurus vulgaris", laenge_cm: 22, massstab: .6, bauart: "nager",
-  rumpf: [[-19.4, 10.4, 5.2, 1.8], [-17.2, 13.2, 3.8, 3.4], [-13, 15.3, 3.0, 4.3], [-8, 15.6, 3.7, 4.2], [-2, 14.5, 4.8, 3.6], [3, 13.8, 5.7, 3.2], [7, 13.7, 7.0, 2.8], [9, 13.0, 8.2, 2.3]],
-  hals: [[4.4, 10.4, 3.3, 2.9], [7.6, 12.6, 3.4, 2.8], [10.8, 14.9, 2.9, 2.5]], kopfgelenk: [11.2, 15.2], kopfgross: 1.16, kopfmitte: [15.5, 17.4, 0],
-  kopf: [[11.9, 16.1, 2.7, 2.35], [13.9, 16.6, 3.0, 2.6], [15.7, 16.1, 2.7, 2.25], [17.0, 15.35, 2.1, 1.7], [17.5, 14.9, 1.6, 1.2]],
-  backen: [[14.7, 14.9, 1.05], [2.1, 1.6, 1.35], -14], nase: [[NX, NY], [.42, .38, .52], -20], nasenfarbe: [74, 48, 42],
-  maul: { x: 17.6, y: x => 13.7 + .14 * (x - 17.6), kinn: 17.5, dick: .5, breit: .8, linie: [104, 66, 48] },
-  teile: [{ k: "kopf", e: [[15.0, 13.8, 0], [2.4, 1.1, 1.3], 6], w: 1.2 }, { k: "kopf", e: [[17.6, 14.5, .62], [1.05, .85, .66], -8], w: .55, s: 1 }],
-  ohr: { ort: [12.0, 20.2, 2.45], hoch: 2.7, breit: 1.35, dick: .32, neig: -12, aus: 8, dreh: 42, spitz: .55, fein: 1.1 }, horn: PINSEL,
-  auge: { ort: [AX, AY, 2.0], r: .92, tief: .56, iris: [40, 24, 16], ring: [18, 12, 10], um: [120, 74, 44], pupille: .48, richt: [.36, .12, .92] },
+  rumpf: [[-19.4, 10.4, 5.2, 1.8], [-17.2, 13.2, 3.8, 3.4], [-13, 15.3, 3.0, 4.3], [-8, 15.8, 3.7, 4.2], [-2, 15.3, 4.6, 3.8], [3, 15.0, 5.5, 3.4], [7, 14.6, 6.8, 3.0], [9, 13.6, 8.0, 2.5]],
+  hals: [[4.4, 10.4, 3.3, 2.9], [7.6, 12.6, 3.4, 2.8], k(10.8, 14.9, 2.9, 2.5)], halsgelenk: [4.2, 10.4], kopfgelenk: k(11.2, 15.2), kopfgross: 1.27, kopfmitte: k(15.5, 17.4, 0),
+  kopf: [k(11.9, 16.1, 2.7, 2.35), k(13.9, 16.6, 3.0, 2.6), k(15.7, 16.1, 2.7, 2.25), k(17.0, 15.35, 2.1, 1.7), k(17.5, 14.9, 1.6, 1.2)],
+  backen: [k(14.7, 14.9, 1.05), [2.1, 1.6, 1.35], -14], nase: [k(NX, NY), [.42, .38, .52], -20], nasenfarbe: [74, 48, 42],
+  maul: { x: 17.6 + DX, y: x => 13.7 + DY + .14 * (x - DX - 17.6), kinn: 17.5 + DX, dick: .5, breit: .8, linie: [104, 66, 48] },
+  teile: [{ k: "kopf", e: [k(15.0, 13.8, 0), [2.4, 1.1, 1.3], 6], w: 1.2 }, { k: "kopf", e: [k(17.6, 14.5, .62), [1.05, .85, .66], -8], w: .55, s: 1 }],
+  ohr: { ort: k(12.0, 20.2, 2.45), hoch: 2.7, breit: 1.35, dick: .32, neig: -12, aus: 8, dreh: 42, spitz: .55, fein: .7 }, horn: PINSEL,
+  auge: { ort: k(AX, AY, 2.0), r: .92, tief: .60, iris: [40, 24, 16], ring: [18, 12, 10], um: [148, 96, 60], rund: .75, pupille: .48, richt: [.36, .12, .92] },
   vorn: { g: [[5.6, 9.8, 1.9], [3.6, 6.0, 2.4], [5.3, 2.4, 2.35], [6.3, .85, 2.45]], r: [2.5, 1.35, .72, .58], flach: .7, fuss: "hand", lang: 2.0, breit: .95, dick: .8 },
   hinten: { g: [[-13.0, 8.8, 2.8], [-6.6, 6.2, 4.2], [-14.8, 1.6, 3.6], [-8.4, .85, 3.7]], r: [5.4, 3.0, .95, .78], flach: .55, fuss: "hand", lang: 2.8, breit: 1.25, dick: .9 },
   mittelfuss: [.2, .5],
-  schwanz: { g: [[-18.4, 9.4, 0], [-23.0, 9.8, 0], [-26.6, 13.6, 0], [-27.0, 19.4, 0], [-26.2, 25.2, 0], [-29.0, 30.0, 0]], r: [1.0, 1.9, 2.6, 2.9, 2.6, 1.3] },
-  krallen: [46, 34, 28], kralle: .62, sohle: [120, 78, 62], fein: { pfote: 3.6, nah: 13.6 }, schnurr: schnurr(17.7, 14.5, 1.05, 18, 5.2),
+  schwanz: { g: [[-18.4, 9.4, 0], [-23.0, 9.6, 0], [-27.0, 13.6, 0], [-27.6, 20.4, 0], [-26.4, 27.4, 0], [-29.8, 33.0, 0]], r: [1.0, 2.4, 3.3, 3.6, 3.3, 1.9] },
+  krallen: [46, 34, 28], kralle: .62, sohle: [120, 78, 62], fein: { pfote: 3.6, nah: 13.6 + DX }, schnurr: schnurr(17.7 + DX, 14.5 + DY, 1.05, 18, 5.2),
   beinstrich: [8, 5], haarab: .5, mitte: [-3, 14, 0],
   fell(p, n, g, z) {
-    const [x, y] = p, s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.3, .85, n[1]), fl = r(2.6);
-    let a = M([106, 58, 36], [80, 43, 29], o), b = M([156, 90, 54], [124, 69, 43], o), l = 2.3, d = .50, dunkel = .25 + .3 * o, steif = .35, mel = .7;
+    let [x, y] = p; const s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.3, .85, n[1]), fl = r(2.6);
+    let a = M([102, 60, 40], [78, 45, 32], o), b = M([150, 93, 60], [118, 71, 48], o), l = 2.3, d = .50, dunkel = .25 + .3 * o, steif = .35, mel = .7;
     /* weißer Bauch mit klarer Grenze, zieht über Brust und Kehle bis zum Kinn */
     const u = Math.max(auf(-.42, -.62, n[1] + f * .15), auf(4.6, 6.2, x) * auf(2.2, 1.5, s + f * .5) * auf(.35, .0, n[1])) * (1 - g.schwanz); a = M(a, [198, 190, 178], u); b = M(b, [250, 246, 238], u); mel *= 1 - u; dunkel *= 1 - u;
     if (g.hals > 0) l += (1.9 - l) * g.hals;
     if (g.bein > 0) { const t = auf(7.5, 3, y) * g.bein, inn = auf(.05, -.5, p[2] < 0 ? -n[2] : n[2]) * g.bein * auf(3, 6, y); a = M(a, [112, 58, 34], t); b = M(b, [164, 90, 50], t); a = M(a, [198, 188, 176], inn * .8); b = M(b, [246, 240, 230], inn * .8); l += (mi(1.8, .6, auf(7, 2.5, y)) - l) * g.bein; d += (mi(.54, .38, auf(7, 2.5, y)) - d) * g.bein; mel *= 1 - t; dunkel *= 1 - t; }
     if (g.pfote > 0) { l += (.6 - l) * g.pfote; d += (.36 - d) * g.pfote; }
-    if (g.schwanz > 0) { const t = z.laengs, k = fl > .52 ? 1 : 0; a = M(a, M([92, 45, 27], [68, 34, 23], k), g.schwanz); b = M(b, M([160, 88, 48], [110, 58, 34], k), g.schwanz); l += (mi(2.6, 6.4, auf(.02, .32, t)) * mi(1, .55, auf(.9, 1, t)) - l) * g.schwanz; d += (mi(.5, .52, auf(0, .3, t)) - d) * g.schwanz; mel *= 1 - g.schwanz; dunkel += (.25 - dunkel) * g.schwanz; steif += (1 - steif) * g.schwanz; }
+    if (g.schwanz > 0) { const t = z.laengs, k = fl > .52 ? 1 : 0; a = M(a, M([90, 49, 32], [66, 37, 27], k), g.schwanz); b = M(b, M([152, 90, 55], [106, 61, 39], k), g.schwanz); l += (mi(2.6, 7.0, auf(.02, .32, t)) * mi(1, .55, auf(.9, 1, t)) - l) * g.schwanz; d += (mi(.5, .52, auf(0, .3, t)) - d) * g.schwanz; mel *= 1 - g.schwanz; dunkel += (.25 - dunkel) * g.schwanz; steif += (1 - steif) * g.schwanz; }
     if (g.kopf > 0) {
-      const kn = Math.hypot(x - NX, y - NY, s); let c = [108, 58, 37], h = [154, 90, 56]; const st = auf(17.4, 18.9, y); c = M(c, [84, 44, 29], st * .8); h = M(h, [126, 70, 44], st * .8);
+      x -= DX; y -= DY; const kn = Math.hypot(x - NX, y - NY, s); let c = [104, 60, 41], h = [148, 92, 62]; const st = auf(17.4, 18.9, y); c = M(c, [84, 44, 29], st * .8); h = M(h, [126, 70, 44], st * .8);
       const ba = Math.exp(-Math.pow((x - 14.4) / 2, 2) - Math.pow((y - 15.2) / 1.2, 2)); c = M(c, [146, 88, 52], ba * .6); h = M(h, [196, 132, 84], ba * .6);
       const e = Math.hypot((x - AX) / 1.75, (y - AY) / 1.5), li = auf(1.08, .8, e) * auf(.8, 1.2, s); c = M(c, [180, 128, 84], li * .5); h = M(h, [206, 160, 116], li * .5);
       const sch = auf(2.4, .9, kn) * .6; c = M(c, [150, 104, 74], sch); h = M(h, [190, 144, 108], sch);
@@ -40,6 +42,6 @@ module.exports = bau({
     b = M(b, [92, 44, 24], auf(.38, .24, fl) * mel * .6); b = M(b, [204, 128, 74], auf(.64, .78, fl) * mel * .5);
     return { a, b, l, d, dunkel, steif };
   },
-  ohrfell: (rand, innen, y) => { const sp = auf(.2, .8, y); return M(innen ? M([152, 104, 84], [168, 96, 58], auf(.4, .9, rand)) : M([116, 54, 28], [138, 68, 36], auf(.2, -.7, y)), [70, 31, 18], sp); },
-  wesen: { bauch: 7.8, gesaess: 6.8, kann: ["klettern"], futter: { art: "nuss", r: 1.5, farbe: [150, 98, 52] }, gewichte: { knabbern: 4, huschen: 4, maennchen: 1.4, klettern: 2.4 }, schwanzdick: [2, 3.5, 4.5, 4.5, 4], wedeln: .8, formen: { keulen: { nick: 1.2, lende: -.26, brust: -.50, schw: [.55, 1.25, 1.62, 1.62, .95] }, sitz: { schw: [.55, 1.25, 1.62, 1.62, .95] }, hoch: { schw: [-.1, .7, 1.25, 1.4, .9] } } },
+  ohrfell: (rand, innen, y) => { const sp = auf(.2, .8, y); return M(innen ? M([152, 104, 84], [168, 96, 58], auf(.4, .9, rand)) : [112, 58, 35], [70, 31, 18], sp); },
+  wesen: { bauch: 7.8, gesaess: 6.8, kann: ["klettern"], futter: { art: "nuss", r: 1.5, farbe: [150, 98, 52] }, gewichte: { knabbern: 4, huschen: 4, maennchen: 1.4, klettern: 2.4 }, schwanzdick: [2, 3.5, 4.5, 4.5, 4], wedeln: .8, formen: { keulen: { nick: 1.2, lende: -.26, brust: -.50, schw: [1.0, 1.55, 1.78, 1.66, 1.1] }, sitz: { schw: [1.0, 1.55, 1.78, 1.66, 1.1] }, hoch: { schw: [.3, 1.1, 1.5, 1.6, 1.1] } } },
 });

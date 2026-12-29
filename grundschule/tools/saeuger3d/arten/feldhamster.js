@@ -2,24 +2,26 @@
 "use strict";
 const { bau, auf, M, schnurr } = require("../koerper.js"), mi = (a, b, t) => a + (b - a) * t;
 const NX = 22.0, NY = 11.6, AX = 18.3, AY = 13.5;
+/* Kopf als Ganzes verschieben: kleiner = Hals kürzer */
+const DX = -1.9, DY = 0.4, k = (x, y, ...r) => [x + DX, y + DY, ...r];
 module.exports = bau({
   name: "Feldhamster", latein: "Cricetus cricetus", laenge_cm: 25, massstab: .6, bauart: "nager",
-  rumpf: [[-20.6, 9.4, 4.0, 2.8], [-18, 13.8, 2.6, 5.6], [-13, 16.9, 1.8, 7.3], [-7, 17.5, 1.8, 7.4], [-1, 16.4, 2.3, 6.6], [4.5, 14.8, 3.3, 5.4], [8.6, 14.4, 4.4, 4.7], [10.6, 13.8, 5.6, 4.1]],
-  hals: [[5, 9.6, 4.8, 5.0], [9, 11.0, 4.5, 4.7], [12.2, 12.0, 4.1, 4.2]], kopfgelenk: [12.6, 12.2], kopfgross: 1.06, kopfmitte: [17.4, 13.0, 0],
-  kopf: [[13.2, 12.5, 3.7, 3.7], [16.0, 12.7, 3.6, 3.6], [18.3, 12.0, 3.0, 2.95], [19.8, 11.3, 2.35, 2.2], [20.4, 11.0, 1.9, 1.45]],
-  backen: [[15.8, 10.7, 2.1], [2.9, 2.3, 2.1], -10], nase: [[NX, NY], [.42, .42, .60], -18], nasenfarbe: [196, 134, 122],
-  maul: { x: 20.0, y: x => 9.4 + .14 * (x - 20.0), kinn: 20.0, dick: .58, breit: .9, linie: [140, 96, 80] },
-  teile: [{ k: "kopf", e: [[17.2, 9.6, 0], [2.9, 1.4, 1.9], 6], w: 1.4 }, { k: "kopf", e: [[20.3, 10.4, .84], [1.3, 1.0, .88], -8], w: .6, s: 1 }],
-  ohr: { ort: [13.9, 16.9, 3.35], hoch: 2.05, breit: 1.75, dick: .26, neig: -20, aus: 24, dreh: 44, spitz: .04, fein: .5 },
-  auge: { ort: [AX, AY, 2.4], r: .84, tief: .50, iris: [26, 17, 14], ring: [16, 11, 10], um: [104, 60, 36], pupille: .48, richt: [.44, .16, .88] },
+  rumpf: [[-20.6, 9.4, 4.0, 2.8], [-18, 13.8, 2.6, 5.6], [-13, 16.9, 1.8, 7.3], [-7, 18.6, 1.8, 7.6], [-1, 18.4, 2.2, 7.1], [4.5, 17.2, 3.1, 6.1], [8.6, 15.8, 4.2, 5.2], [10.6, 14.8, 5.4, 4.5]],
+  hals: [[5, 9.6, 4.8, 5.0], [9, 11.0, 4.5, 4.7], k(12.2, 12.0, 4.1, 4.2)], kopfgelenk: k(12.6, 12.2), kopfgross: 1.06, kopfmitte: k(17.4, 13.0, 0),
+  kopf: [k(13.2, 12.5, 3.7, 3.7), k(16.0, 12.7, 3.6, 3.6), k(18.3, 12.0, 3.0, 2.95), k(19.8, 11.3, 2.35, 2.2), k(20.4, 11.0, 1.9, 1.45)],
+  backen: [k(15.8, 10.7, 2.1), [3.0, 2.5, 2.4], -10], nase: [k(NX, NY), [.42, .42, .60], -18], nasenfarbe: [196, 134, 122],
+  maul: { x: 20.0 + DX, y: x => 9.4 + DY + .14 * (x - DX - 20.0), kinn: 20.0 + DX, dick: .58, breit: .9, linie: [140, 96, 80] },
+  teile: [{ k: "kopf", e: [k(17.2, 9.6, 0), [2.9, 1.4, 1.9], 6], w: 1.4 }, { k: "kopf", e: [k(20.3, 10.4, .84), [1.3, 1.0, .88], -8], w: .6, s: 1 }],
+  ohr: { ort: k(13.9, 16.9, 3.35), hoch: 2.05, breit: 1.75, dick: .16, neig: -20, aus: 24, dreh: 44, spitz: .04, fein: .5 },
+  auge: { ort: k(AX, AY, 2.4), r: .86, tief: .60, iris: [26, 17, 14], ring: [16, 11, 10], um: [134, 82, 50], rund: .75, pupille: .48, richt: [.44, .16, .88] },
   vorn: { g: [[6.6, 8.4, 3.0], [4.8, 5.0, 3.6], [6.6, 2.1, 3.0], [7.6, .8, 3.1]], r: [2.9, 1.7, .88, .7], flach: .8, fuss: "hand", lang: 2.0, breit: 1.1, dick: .85 },
   hinten: { g: [[-12.2, 7.8, 3.6], [-7.2, 4.8, 5.2], [-13.2, 1.5, 4.7], [-8.6, .8, 4.9]], r: [5.4, 3.0, 1.05, .82], flach: .62, fuss: "hand", lang: 2.4, breit: 1.25, dick: .9 },
   mittelfuss: [.15, .35],
   schwanz: { g: [[-20.2, 6.4, 0], [-22.0, 5.6, 0], [-23.6, 4.9, 0], [-25.2, 4.3, 0], [-26.8, 3.8, 0], [-28.2, 3.5, 0]], r: [1.1, .85, .68, .55, .42, .26] },
-  krallen: [196, 172, 150], kralle: .5, sohle: [204, 160, 146], fein: { pfote: 3.0, nah: 16.8 }, schnurr: schnurr(20.4, 10.4, 1.4, 20, 5.0),
+  krallen: [196, 172, 150], kralle: .5, sohle: [204, 160, 146], fein: { pfote: 3.0, nah: 16.8 + DX }, schnurr: schnurr(20.4 + DX, 10.4 + DY, 1.4, 20, 5.0),
   beinstrich: [7, 4.5], haarab: .5, mitte: [-2, 10, 0],
   fell(p, n, g, z) {
-    const [x, y] = p, s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.2, .85, n[1]), fl = r(2.4);
+    let [x, y] = p; const s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.2, .85, n[1]), fl = r(2.4);
     /* Rücken gelbbraun mit schwarzen Spitzen, Flanke rostgelb, Bauch schwarz mit fester Grenze */
     let a = M([124, 84, 48], [84, 68, 50], o), b = M([184, 132, 80], [152, 124, 90], o), l = 2.9, d = .56, dunkel = .3 + .45 * o, steif = .4, mel = .45 + .5 * o;
     const u = auf(6.6, 5.4, y + f * .7 + Math.max(0, x - 2) * -.42 + (g.bein > 0 ? .4 : 0)) * (1 - g.kopf) * (1 - g.schwanz); a = M(a, [26, 21, 20], u); b = M(b, [44, 35, 32], u); mel *= 1 - u; dunkel *= 1 - u;
@@ -29,7 +31,7 @@ module.exports = bau({
     if (g.pfote > 0) { const q = g.pfote * auf(2.9, 2.0, y); a = M(a, [206, 178, 160], q); b = M(b, [244, 226, 210], q); l += (.5 - l) * g.pfote; d += (.36 - d) * g.pfote; }
     if (g.schwanz > 0) { a = M(a, [138, 100, 74], g.schwanz); b = M(b, [186, 146, 112], g.schwanz); l += (.6 - l) * g.schwanz; d += (.4 - d) * g.schwanz; mel *= 1 - g.schwanz; dunkel *= 1 - g.schwanz; }
     if (g.kopf > 0) {
-      const kn = Math.hypot(x - NX, y - NY, s); let c = [128, 76, 44], h = [180, 116, 70]; const st = auf(14.6, 16.2, y) * auf(17.6, 15.4, x) * auf(3.2, 1.6, s); c = M(c, [82, 62, 46], st * .8); h = M(h, [138, 106, 78], st * .8);
+      x -= DX; y -= DY; const kn = Math.hypot(x - NX, y - NY, s); let c = [120, 78, 50], h = [168, 114, 74]; const st = auf(14.6, 16.2, y) * auf(18.6, 15.4, x) * auf(3.2, 1.6, s); c = M(c, [82, 62, 46], st * .8); h = M(h, [138, 106, 78], st * .8);
       const e = Math.hypot((x - AX) / 1.6, (y - AY) / 1.35), li = auf(1.05, .75, e); c = M(c, [124, 66, 33], li * .4); h = M(h, [170, 98, 52], li * .4);
       /* Backe cremeweiß, vom Mundwinkel nach hinten oben zum Ohr */
       const ba = auf(1.12, .84, Math.hypot((x - 16.6) / 3.1, (y - 10.7 - (16.6 - x) * .30) / 1.75) + f * .25) * auf(1.6, 2.4, s); c = M(c, [200, 184, 156], ba); h = M(h, [250, 240, 220], ba);
@@ -41,5 +43,5 @@ module.exports = bau({
     return { a, b, l, d, dunkel, steif };
   },
   ohrfell: (rand, innen) => innen ? M([160, 114, 100], [196, 160, 136], auf(.72, .95, rand)) : M([150, 104, 80], [212, 178, 148], auf(.75, .95, rand)),
-  wesen: { bauch: 9.8, gesaess: 8.4, formen: { keulen: { nick: 1.12, lende: -.30, brust: -.44 } }, gewichte: { maennchen: 2.6, huschen: 3, gehen: 1.6, knabbern: 3.4, putzen: 2 }, futter: { art: "korn", r: .7, farbe: [206, 168, 96] }, schwanzdick: [1, .8, .6, .5, .4], wedeln: .2, weg: [12, 28] },
+  wesen: { bauch: 9.8, gesaess: 10, formen: { keulen: { nick: 1.12, lende: -.30, brust: -.44 }, hoch: { hand: [4.0, -.4, 2.2, 0, -2.5, .3, .35] } }, gewichte: { maennchen: 2.6, huschen: 3, gehen: 1.6, knabbern: 3.4, putzen: 2 }, futter: { art: "korn", r: .7, farbe: [206, 168, 96] }, schwanzdick: [1, .8, .6, .5, .4], wedeln: .2, weg: [12, 28] },
 });
