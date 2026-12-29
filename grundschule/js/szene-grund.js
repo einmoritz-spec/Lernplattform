@@ -96,7 +96,8 @@ function lage() {
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
   st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
   if (st.meer) kueste.lage(st);
-  st.bach = y => { const t = klemm((y - wl) / D); return { x: B * (.60 - .20 * t + .05 * Math.sin(t * 7 + .6) * (.35 + t)), b: B * (.0035 + .05 * t ** 1.4) }; };
+  /* Feldweg: von der Kirchentür in einem Bogen bis zum unteren Bildrand, nach vorn breiter */
+  if (st.wiese) { const x0 = st.haus() * B, y0 = wl + 3 - HUEGEL[3](x0, S, B), q = Math.min(B * (handy ? .30 : .27), (H - y0) * 2); st.weg = y => { const t = klemm((y - y0) / (H - y0)), u = t ** .8; return { x: x0 - q * (weich(.04, .95, u) - .08 * Math.sin(u * Math.PI * 2) * u), b: S * (5 + (handy ? 50 : 74) * t ** 1.2), t }; }; st.weg.von = y0; }
 }
 /* Ruhige Fläche unter der Landschaft: hell wie Papier oder tief wie der Nachthimmel, dazwischen nichts (Lesbarkeit) */
 function grundTon() {
@@ -240,10 +241,10 @@ const FARBE = /*FARBE*/{
     winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#eef3f9","#d9e3ee"]],
   },
   wiese: {
-    fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#829d5f","#5a744b"],["#b1c289","#94ae6c"]],
-    sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#799256","#516b45"],["#a9ba82","#8da464"]],
-    herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#9d8c55","#666745"],["#bdb682","#b19e62"]],
-    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#e3e9f1","#d5e0ee"],["#e4ebee","#e3eaef"]],
+    fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#7f9c5d","#61784f"],["#b1c289","#95ae6d"]],
+    sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#769155","#587049"],["#a9ba82","#8fa465"]],
+    herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#9b8b53","#6c6b49"],["#bdb682","#b29e63"]],
+    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#e4eaf1","#d3deec"],["#e4ebee","#e1e8ee"]],
   },
   kueste: {
     fruehling: [["#c7ba98","#c7ba98"],["#889567","#889567"],["#b5b287","#e6d2b6"]],
@@ -259,7 +260,7 @@ const FLAECHEN = {
   see: st => { const F = farben("see", st); return [...huegel(st, F), spiegeln, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: st.hoch - st.wl, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
   wiese: st => { const F = farben("wiese", st), D = st.hoch - st.wl; return [...huegel(st, F),
     { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.42, .01], tiefe: .85 },
-    { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .8, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
+    { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .8, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }, wegFlaeche]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
@@ -275,6 +276,11 @@ function spiegeln(c, { L }) {
   const { wl, held } = st, D = hoch - wl, k = c.canvas.width / breit; c.save(); c.beginPath(); c.rect(0, wl, breit, D + 1); c.clip(); c.translate(0, wl); c.scale(1, -1 / 1.55);
   c.drawImage(hi, 0, 0, hi.width, hi.height * wl / hoch, 0, -wl, breit, wl); c.drawImage(c.canvas, 0, 0, c.canvas.width, wl * k, 0, -wl, breit, wl); c.restore();
   const t = mix([24, 52, 74], [8, 14, 30], st.dunkelheit).map((v, i) => v * (.35 + .65 * L[i])), G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(t, .06)); G.addColorStop(1, css(t, st.jahr === "winter" ? .30 : .38)); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
+}
+/* Feldweg der Wiese als ein ruhiges Band */
+function wegFlaeche(c, { L, gegen }) {
+  const wi = st.jahr === "winter", s = 1 - (wi ? .16 : .42) * gegen, f = wi ? [186, 199, 219] : mix([199, 179, 141], rgb(KLEID[st.jahr].boden), .14), P = []; for (let y = st.weg.von; y <= hoch + 8; y += 4) P.push([st.weg(y), y]);
+  c.beginPath(); P.forEach(([p, y]) => c.lineTo(p.x - p.b / 2, y)); P.reverse().forEach(([p, y]) => c.lineTo(p.x + p.b / 2, y)); c.closePath(); c.fillStyle = css(f.map((v, i) => v * L[i] * s), wi ? .5 : 1); c.fill();
 }
 /* Meer: hinten dunkler, vorn flach und heller, davor der Strand bis zur Wasserlinie von jetzt */
 function meerFlaeche(c) {

@@ -148,24 +148,29 @@ function* landBauen() {
   { const tr = randbaeume(st, w);
     for (const [a, g, q] of tr.sort((a, b) => b[1] - a[1])) laub && q < (jahr === "herbst" ? .42 : .3) && g < 150 * S ? laubbaum(x, a, ufer(a) + 5, g * .86, laub[Math.floor(q * 91) % laub.length], w) : fichte(x, a, ufer(a) + 6, g, mix(nadel[Math.floor(q * 91) % nadel.length], [24, 40, 40], .18), w, wi); }
   x.beginPath(); x.moveTo(-5, vh); for (let i = -5; i <= breit + 6; i += 5) x.lineTo(i, ufer(i)); x.lineTo(breit + 5, vh); x.closePath(); const G = x.createLinearGradient(0, vh - y0, 0, vh), bo = rgb(K.boden); G.addColorStop(0, css(bo)); G.addColorStop(1, css(mix(bo, wi ? [196, 210, 228] : [40, 60, 50], wi ? .5 : .45))); x.fillStyle = G; x.fill();
-  if (st.wiese) zaun(x, vh - hoch, wi);
-  x.lineCap = "round"; for (let i = 0; i < breit / (wi ? 9 : st.wiese ? .9 : 2.6); i++) { const a = w() * breit, q = st.wiese ? 1 : Math.abs(a / breit - .5) * 2; if (q < (handy ? .5 : .6) || w() > (q - .45) * 1.5) continue; const y = ufer(a) + 3 + w() * (hoch - st.boden(a)) * .8, l = S * (7 + w() * 15), k = (w() - .45) * l * .7; x.strokeStyle = css(mix(rgb(K.halm), w() > .5 ? [250, 240, 205] : [40, 55, 45], w() * .4), .85); x.lineWidth = .7 + w() * .7; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + k * .2, y - l * .6, a + k, y - l); x.stroke(); }
+  if (st.wiese) { feldweg(x, wl, vh - hoch, K, wi); zaun(x, vh - hoch, wi); }
+  x.lineCap = "round"; for (let i = 0; i < breit / (wi ? 9 : st.wiese ? .9 : 2.6); i++) { const a = w() * breit, q = st.wiese ? 1 : Math.abs(a / breit - .5) * 2; if (q < (handy ? .5 : .6) || w() > (q - .45) * 1.5) continue; const y = ufer(a) + 3 + w() * (hoch - st.boden(a)) * .8, p = st.wiese && st.weg(y + hoch - vh); if (p && Math.abs(a - p.x) < p.b * .5) continue; const l = S * (7 + w() * 15), k = (w() - .45) * l * .7; x.strokeStyle = css(mix(rgb(K.halm), w() > .5 ? [250, 240, 205] : [40, 55, 45], w() * .4), .85); x.lineWidth = .7 + w() * .7; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + k * .2, y - l * .6, a + k, y - l); x.stroke(); }
   fertig.push({ c, h: vh, dunst: [0, 0], tiefe: 1, vorn: true });
   }
   if (ebenenAlt.size > 2) ebenenAlt.delete(ebenenAlt.keys().next().value); ebenenAlt.set(key, fertig); ebenen = fertig; landKey = key;
 }
-/* Wiese: sanfte Wellen bis zum Horizont, nach vorn größer und satter, ein Bach schlängelt sich hindurch */
+/* Wiese: sanfte Wellen bis zum Horizont, nach vorn größer und satter, der Feldweg zur Kirche führt hindurch */
 function* wiese(K, wi, neu) {
   const { wl, s: S } = st, D = hoch - wl, hh = Math.ceil(D + 14 * S), [c, x] = neu(hh), w = wuerfel(133), o = hh - D, bo = rgb(K.boden), fern = mix(bo, wi ? [214, 226, 240] : [206, 210, 160], .45), nah = mix(bo, wi ? [205, 218, 234] : rgb(K.halm), .35), W = 7;
   for (let i = 0; i < W; i++) { const t = i / (W - 1), y0 = o + D * t ** 1.7 * .92 - (i ? 0 : 5 * S), f = mix(mix(fern, nah, t), i % 2 ? [255, 246, 205] : [58, 84, 60], wi ? .03 : .07), a = S * (2.5 + 9 * t), G = x.createLinearGradient(0, y0 - a, 0, y0 + D * .3); G.addColorStop(0, css(mix(f, [255, 250, 215], .16))); G.addColorStop(1, css(f)); x.fillStyle = G; x.beginPath(); x.moveTo(-5, hh); for (let u = -5; u <= breit + 8; u += 8) x.lineTo(u, y0 - a * (fbm(u / S / (90 + 240 * t) + i * 5.3, i * 3.1, 3) * 2 - .9)); x.lineTo(breit + 8, hh); x.fill(); yield; }
   x.lineCap = "round"; const n = Math.min(5200, breit * 2.4) * (wi ? .12 : 1); for (let i = 0; i < n; i++) { const t = (i / n), y = o + D * t ** 1.5, a = w() * breit, l = S * (1.2 + 10 * t ** 1.4) * (.6 + w() * .8); if (fbm(a / S / 46, y / S / 9 + 4, 2) < .3 + w() * .25) continue; x.strokeStyle = css(mix(rgb(K.halm), w() > .55 ? [246, 240, 196] : [52, 78, 50], w() * .55), .30 + .4 * t); x.lineWidth = .5 + t * .8; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + l * .05, y - l * .6, a + (w() - .45) * l * .7, y - l); x.stroke(); if (i % 260 === 0) yield; }
+  feldweg(x, st.weg.von, hh - hoch, K, wi);
   return { c, h: hh, dunst: [.42, .01], tiefe: .85, grund: true };
 }
-function bach(c) {
-  const { wl, h } = st, D = hoch - wl, L = [], R = []; for (let y = wl + 3 * st.s; y <= hoch + 6; y += 2) { const b = st.bach(y), r = (rausch(y / 7, 3) - .5) * b.b * .5; L.push([b.x - b.b / 2 + r, y]); R.push([b.x + b.b / 2 + r * .6, y]); }
-  const pfad = d => { c.beginPath(); L.forEach(([x, y], i) => i ? c.lineTo(x, y + d) : c.moveTo(x, y + d)); for (let i = R.length - 1; i >= 0; i--) c.lineTo(R[i][0], R[i][1] + d); c.closePath(); }, wi = st.jahr === "winter", l = h.licht;
-  pfad(-1.4 * st.s); c.fillStyle = css((wi ? [150, 168, 190] : [70, 88, 54]).map((v, i) => v * l[i]), .75); c.fill();
-  pfad(0); const G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(mix(h.farben[2], h.farben[1], .2))); G.addColorStop(1, css(mix(mix(h.farben[1], h.farben[0], .5), [30, 52, 74], .22))); c.fillStyle = G; c.fill();
+/* Feldweg mit zwei Fahrspuren und Grasnarbe, im Winter festgetretener Schnee. dy: Seite → Ebene. Gemalt wird nur, wo schon Boden ist */
+function feldweg(x, von, dy, K, wi) {
+  const S = st.s, P = []; for (let y = von; y <= hoch + 8; y += 1.5) { const p = st.weg(y); P.push({ y: y + dy, x: p.x, b: p.b, t: p.t, l: (rausch(y / 6 / S, 3) - .5) * .13, r: (rausch(y / 6 / S, 17) - .5) * .13 }); } if (P.length < 2) return;
+  const band = (a, e, f, ab = 0) => { const Q = P.filter(p => p.t >= ab); if (Q.length < 2) return; x.beginPath(); Q.forEach((p, i) => { const X = p.x + p.b * (a + p.l); i ? x.lineTo(X, p.y) : x.moveTo(X, p.y); }); for (let i = Q.length - 1; i >= 0; i--) { const p = Q[i]; x.lineTo(p.x + p.b * (e + p.r), p.y); } x.closePath(); x.fillStyle = css(...f); x.fill(); };
+  const erde = wi ? [192, 205, 224] : mix([205, 186, 148], rgb(K.boden), .12), spur = wi ? [164, 180, 205] : [184, 162, 124], gras = wi ? [232, 238, 246] : mix(rgb(K.boden), rgb(K.halm), .3), rand = wi ? [168, 183, 206] : mix(rgb(K.boden), [70, 74, 46], .45);
+  x.save(); x.globalCompositeOperation = "source-atop"; band(-.57, .57, [rand, .5]); band(-.5, .5, [erde, 1]); band(-.40, -.17, [spur, .55], .05); band(.17, .40, [spur, .55], .05); band(-.10, .10, [gras, .85], .10);
+  /* Halme auf der Narbe und am Rand, dazwischen ein paar Steinchen */
+  const w = wuerfel(207); x.lineCap = "round"; for (const p of P) { if (p.t < .3) continue; for (const [m, n] of [[0, .16], [-.52, .1], [.52, .1]]) { if (w() > (wi ? .1 : .5)) continue; const X = p.x + p.b * (m + (w() - .5) * n), l = S * (1 + 7 * p.t) * (.5 + w() * .7); x.strokeStyle = css(mix(rgb(K.halm), w() > .5 ? [240, 234, 190] : [58, 82, 50], w() * .5), .75); x.lineWidth = .5 + p.t * .7; x.beginPath(); x.moveTo(X, p.y); x.lineTo(X + (w() - .5) * l * .7, p.y - l); x.stroke(); } if (!wi && w() < .35) { x.fillStyle = css(w() > .5 ? [226, 212, 182] : [146, 128, 100], .7); const g = S * (.3 + 1.3 * p.t) * (.5 + w()); x.beginPath(); x.ellipse(p.x + p.b * (w() < .5 ? -1 : 1) * (.14 + w() * .3), p.y, g, g * .55, 0, 0, 7); x.fill(); } }
+  x.restore();
 }
 /* Alter Weidezaun mit zwei Drähten */
 function zaun(x, dy, wi) {
@@ -193,7 +198,7 @@ function* land() {
   if (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12)) { const G = c.createLinearGradient(0, wl - 70 * st.s, 0, wl + 4); G.addColorStop(0, css(hor, 0)); G.addColorStop(.75, css(hor, st.feste.includes("halloween") ? .75 : .45)); G.addColorStop(1, css(hor, .3)); c.fillStyle = G; c.fillRect(0, wl - 70 * st.s, breit, 74 * st.s); }
   st.ton = { L, k: 1 - (wi ? .16 : st.meer ? .20 : .42) * gegen, hor }; window.SzFeste?.land?.(c, st);
   if (st.meer) { SzKueste.meer(st); for (const e of ebenen) if (e.grund) { if (e.buhne) SzKueste.buhneMalen(e, st); male(e); yield; } const v = ebenen[ebenen.length - 1]; male(v); vornMerken(tmp, v.h); SzKueste.halme(v.halme); SzKueste.fertig(st, st.ton); window.SzFeste?.vorn?.(c, st); return fertig(); }
-  if (st.wiese) { male(ebenen.find(e => e.grund)); bach(c); yield; male(ebenen[ebenen.length - 1]); vornMerken(tmp, ebenen[ebenen.length - 1].h); window.SzFeste?.vorn?.(c, st); return fertig(); }
+  if (st.wiese) { male(ebenen.find(e => e.grund)); yield; male(ebenen[ebenen.length - 1]); vornMerken(tmp, ebenen[ebenen.length - 1].h); window.SzFeste?.vorn?.(c, st); return fertig(); }
   /* See: spiegelt, was darüber liegt, nach vorn dunkler und welliger */
   const D = hoch - wl, q = 1; spiegel ||= leinwand(1, 1); masse(spiegel, breit * q, wl * q); const x = spiegel.getContext("2d"); x.clearRect(0, 0, breit, wl); x.drawImage(hi, 0, 0, hi.width, hi.height * wl / hoch, 0, 0, breit, wl); x.drawImage(ge, 0, 0, ge.width, wl * dpr, 0, 0, breit, wl); x.globalAlpha = .8; x.drawImage(wo, 0, 0, wo.width, wo.height, 0, 0, breit, hoch * .8); x.globalAlpha = 1; x.drawImage(la1, 0, 0, la1.width, wl * dpr, 0, 0, breit, wl); yield;
   for (let y = 0; y < D;) { const t = y / D, sh = 1 + t * 1.6, a = (.4 + t * 5) * st.s, o = Math.sin(y * 1.9 / (1 + t * 2.4)) * a + Math.sin(y * .73 + 2) * a * .6, qy = Math.max(0, wl - 2 - y * 1.55 - Math.sin(y * 1.3) * t * 5); c.drawImage(spiegel, 0, qy, breit, sh + .6, o - 6, wl + y, breit + 12, sh + .6); y += sh; }

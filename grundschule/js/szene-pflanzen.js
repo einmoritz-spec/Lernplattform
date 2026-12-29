@@ -250,8 +250,8 @@ const PLATZ = {
     [.965, .16, "busch"], [.978, .52, "wald wiese"], [.936, .66, "wiese wald"], [.895, .34, "wiese hoch"], [.872, .70, "wiese"], [.822, .30, "nass"], [.795, .24, "schilf"]],
   uferHandy: [[.03, .16, "hoch wald"], [.072, .34, "wiese wald nass"], [.115, .30, "nass schilf"], [.975, .16, "hoch wald busch"], [.93, .34, "wiese wald nass"], [.885, .30, "nass schilf"]],
   wiese: [[.05, .30, "wald hoch"], [.115, .55, "wald wiese"], [.185, .25, "wiese hoch"], [.225, .72, "wiese"], [.30, .5, "wiese klein"], [.47, .62, "wiese klein"], [.55, .4, "wiese klein"], [.635, .62, "wiese klein"], [.665, .22, "wiese hoch"], [.76, .72, "wiese klein"], [.86, .76, "wiese klein"], [.975, .30, "busch"],
-    [.30, -.62, "wiese hoch"], [.17, -.5, "wiese"], [.52, -.66, "wiese"], [.58, -.38, "wiese"], [-1, -.78, "nass"], [1, -.70, "nass"], [-1, -.5, "schilf"], [.40, -.3, "wiese"], [.78, -.45, "wiese"]],
-  wieseHandy: [[.08, .3, "wald wiese hoch"], [.22, .5, "wiese"], [.36, .45, "wiese klein"], [.60, .45, "wiese klein"], [.95, .34, "wiese hoch busch"], [.26, -.6, "wiese"], [.62, -.5, "wiese"], [-1, -.75, "nass"], [1, -.7, "nass schilf"]],
+    [.30, -.62, "wiese hoch"], [.17, -.5, "wiese"], [.52, -.66, "wiese"], [.58, -.38, "wiese"], [-1, -.78, "nass wiese"], [1, -.70, "nass wiese"], [-1, -.5, "wiese"], [.40, -.3, "wiese"], [.78, -.45, "wiese"]],
+  wieseHandy: [[.08, .3, "wald wiese hoch"], [.22, .5, "wiese"], [.36, .45, "wiese klein"], [.60, .45, "wiese klein"], [.95, .34, "wiese hoch busch"], [.26, -.6, "wiese"], [.62, -.5, "wiese"], [-1, -.75, "nass wiese"], [1, -.7, "nass wiese"]],
   duene: [[.022, .30, "salz"], [.055, .62, "salz"], [.095, .38, "salz"], [.135, .62, "salz"], [.175, .5, "watt salz"], [.20, .5, "watt"], [.972, .30, "busch"], [.90, .62, "busch"], [.945, .78, "duene"], [.845, .66, "duene"], [.80, .62, "duene hoch"], [.755, .5, "duene"], [.70, .45, "fuss duene"], [.665, .5, "fuss"]],
   dueneHandy: [[.045, .3, "salz"], [.13, .4, "salz watt"], [.95, .30, "busch"], [.86, .34, "duene hoch"], [.76, .3, "duene fuss"]],
 };
@@ -291,16 +291,17 @@ function setzen(s) {
   const wiese = s.wiese, lage = s.meer ? (s.held ? "dueneHandy" : "duene") : (wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : ""), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
   for (const t of plan(lage, s.d.getFullYear() + (s.d.getMonth() > 9 ? 0 : 0))) {
     if (d < t.von - t.a.vor || d > t.bis + t.a.nach) continue; const [u, tf] = PLATZ[lage][t.platz], w = wuerfel(t.saat), n0 = t.a.m[0] + w() * (t.a.m[1] - t.a.m[0]), n = Math.max(1, Math.round(n0 * (s.handy ? .62 : 1))), weit = tf < 0, D = t.bis - t.von;
-    /* Ort: vorn auf dem Boden (Hang), hinten auf der Wiese mit Fernwirkung, am Bach entlang */
+    /* Ort: vorn auf dem Boden (Hang), hinten auf der Wiese mit Fernwirkung, am Feldweg entlang */
     const vorn = x => { const o = s.boden(x); return s.held ? Math.min(H, s.wl + (wiese ? 76 : 48)) : H; }; let y0, x0, g0;
-    if (weit) { y0 = s.wl + (H - s.wl) * -tf; g0 = .2 + .72 * -tf; const b = s.bach(y0); x0 = Math.abs(u) === 1 ? b.x + u * (b.b * .5 + 14 * S * g0) : u * B; } else { x0 = u * B; const o = s.boden(x0); y0 = o + (vorn(x0) - o) * tf; g0 = .82 + .3 * tf; }
+    if (weit) { y0 = s.wl + (H - s.wl) * -tf; g0 = .2 + .72 * -tf; const b = s.weg(y0); x0 = Math.abs(u) === 1 ? b.x + u * (b.b * .5 + 14 * S * g0) : u * B; } else { x0 = u * B; const o = s.boden(x0); y0 = o + (vorn(x0) - o) * tf; g0 = .82 + .3 * tf; }
     for (let i = 0; i < n; i++) {
       const breit = Math.sqrt(n) * PX(Math.min(t.a.h, 60)) * .33 * S * g0, a = w() * TAU, q = Math.sqrt(w()); let x = x0 + cos(a) * q * breit * 1.5, y = y0 + sin(a) * q * breit * (weit ? .3 : .55); const r = Array.from({ length: 40 }, w), kl = .8 + w() * .36, f = w(), nei = (w() - .5) * .42;
-      if (x < -6 || x > B + 6) continue; if (weit) { const b = s.bach(y); if (Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else {
+      if (x < -6 || x > B + 6) continue; if (weit) { const b = s.weg(y); if (Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else {
         /* Der ganze Fuß steht auf dem Boden, nicht nur die Mitte: am Seeufer landeinwärts rücken, bis links und rechts Land ist */
         const fuss = FUSS(t.a.h) * S, land = x => Math.max(s.boden(x - fuss), s.boden(x), s.boden(x + fuss)) + (s.meer ? 7 : 5) * S, tief = x => vorn(x) + (s.held ? (wiese ? 0 : -14) : 2);
         if (!wiese) for (let k = 0; k < 90 && land(x) > Math.min(y, tief(x)); k++) x += x < B / 2 ? -2 : 2; if (x < 2 || x > B - 2) continue; y = klemm(y, land(x), Math.max(land(x), tief(x)));
       }
+      if (!weit && wiese) { const p = s.weg(y); if (Math.abs(x - p.x) < p.b * .5 + 5 * S) continue; }
       if (!weit && wiese && t.a.h > 45 && s.sitze.some(z => Math.abs(z.x - x) < 12 * S)) continue;
       const g = weit ? .2 + .72 * klemm((y - s.wl) / (H - s.wl)) : .82 + .3 * klemm((y - s.boden(x)) / Math.max(20, H - s.boden(x))), p = { t, x, y, r, nei, h: PX(t.a.h) * S * g * kl, von: t.von + f * D * .42, weit, ph: w() * 6, v: 0, aus: 0, leer: 0 }; p.bis = p.von + D * .58; if (zustand(t, p, d)) aus.push(p);
     }
