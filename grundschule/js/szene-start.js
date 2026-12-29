@@ -9,6 +9,7 @@ window.SzeneStart = (() => {
   const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
   function laden() {
     const x = lies(LS) || {}; for (const k of NAMEN) E[k] = x[k] !== false;
+    E.ort = ["see", "wiese", "kueste"].includes(x.ort) ? x.ort : "";
     E.aus = Array.isArray(x.aus) ? SzFeste.LISTE.map(l => l[0]).filter(f => x.aus.includes(f)) : [];
   }
   const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(E)); } catch { } };
@@ -45,22 +46,25 @@ window.SzeneStart = (() => {
   /* ---------- Einstellungen ---------- */
   const HAKEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
   const HAUPT = [["zeit", "Tageszeit", "Sonne, Mond und Farben des Himmels", '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>'],
-    ["jahr", "Jahreszeit", "Landschaft am See, Schnee und Laub", '<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 20c2-5 5-8 9-10"/>'],
+    ["jahr", "Jahreszeit", "Landschaft, Schnee und Laub", '<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 20c2-5 5-8 9-10"/>'],
     ["blumen", "Blumen", "Wachsen, blühen und verblühen mit dem Kalender", '<circle cx="12" cy="8" r="2"/><path d="M12 6c-1.500-4 1.500-4 0 0M14 8c4-1.500 4 1.500 0 0M10 8c-4-1.500-4 1.500 0 0M12 10v11M12 17c-1-3-3.500-4-6-4 .5 3 3 4.500 6 4.500M12 19c1-2.500 3-3.500 5.500-3.500-.5 2.500-2.500 4-5.500 4"/><circle cx="12" cy="8" r="4.500"/>'],
     ["voegel", "Vögel", "Kommen und gehen mit Monat und Uhrzeit", '<path d="M3 14c4 0 6-1 8-4 1.500-2.500 3.500-4 6-4 1.700 0 2.800 1 3 2.500l2 1-2 1c0 5-4 8.500-9 8.500-3.500 0-6-2-8-5z"/><path d="M8 13.500c2 1.500 5 1.500 7-1"/><path d="M11 19v2.500M14 18.500V21"/><circle cx="17" cy="9" r=".6"/>'],
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
+  const ORTE = [["", "Wechselnd"], ["see", "See"], ["wiese", "Wiese"], ["kueste", "Küste"]];
   function einstellungen() {
     const b = $("#ewStart"); if (!b) return;
     b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
       <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}" data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
+      <div class="ew-feste"${E.jahr ? "" : " inert"}><p>Welche Landschaft?</p><span class="ew-chips">${ORTE.map(([k, n]) => `<button class="ew-chip ${E.ort === k ? "an" : ""}" data-szo="${k}" aria-pressed="${E.ort === k}">${HAKEN}${n}</button>`).join("")}</span></div>
       <div class="ew-feste"${E.feste ? "" : " inert"}><p>Welche Feste?</p><span class="ew-chips">${SzFeste.LISTE.map(([k, n]) => { const an = !E.aus.includes(k); return `<button class="ew-chip ${an ? "an" : ""}" data-szf="${k}" aria-pressed="${an}">${HAKEN}${n}</button>`; }).join("")}</span></div>`;
   }
   document.addEventListener("click", e => {
     const t = e.target.closest?.("#ewStart button"); if (!t) return;
     if ("szw" in t.dataset) { Start.weiter(!Start.weiter()); einstellungen(); $("#ewStart [data-szw]")?.focus({ preventScroll: true }); return; }
     const k = t.dataset.szk, f = t.dataset.szf;
-    if (k) E[k] = !E[k]; else if (f) E.aus = E.aus.includes(f) ? E.aus.filter(x => x !== f) : [...E.aus, f]; else { landschaftAn(); window.GSHg?.setze("ohne"); }
+    if ("szo" in t.dataset); else if (k) E[k] = !E[k]; else if (f) E.aus = E.aus.includes(f) ? E.aus.filter(x => x !== f) : [...E.aus, f]; else { landschaftAn(); window.GSHg?.setze("ohne"); }
+    if ("szo" in t.dataset) { E.ort = t.dataset.szo; speichern(); neu(); einstellungen(); $(`#ewStart [data-szo="${E.ort}"]`)?.focus({ preventScroll: true }); return; }
     speichern(); neu(); einstellungen(); $(k ? `[data-szk="${k}"]` : f ? `[data-szf="${f}"]` : "[data-szk]", $("#ewStart"))?.focus({ preventScroll: true });
   });
   /* Kachel „Landschaft“ in der Hintergrundwahl */
