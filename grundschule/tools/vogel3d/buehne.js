@@ -43,7 +43,7 @@ const oM = vao(pM, new Float32Array([-1, 0, 1, 0, -.7, .55, .7, .55, 0, 1]), new
 /* Kamera */
 const K = { w: .32, e: .10, r: 40, zw: .32, ze: .10, zr: 40, m: [0, 3.0, 0], fov: .26 }; Buehne.K = K;
 let weich = 1, tempo = 1, weit = 1; const zeichne = (dt) => {
-  const h = L.weiter(dt * tempo), W = c.width, H = c.height, a = W / H; const f = 1 - Math.exp(-dt * 6), fm = 1 - Math.exp(-dt * (L.fliegt ? 7 : 3)); K.w += (K.zw - K.w) * f; K.e += (K.ze - K.e) * f; K.r += (K.zr - K.r) * f; /* lange Schwänze und große Flügel brauchen mehr Platz */ const S = B.art.schwanz, F = B.art.fluegel; weit += (1 + Math.max(0, S.l + S.spiess / 3 - 1.4) * .16 + (L.fliegt ? Math.max(0, F.g * F.l - 1.1) * .45 : 0) - weit) * fm;
+  const h = L.weiter(dt * tempo), W = c.width, H = c.height, a = W / H; const f = 1 - Math.exp(-dt * 6), fm = 1 - Math.exp(-dt * (L.fliegt ? 7 : 3)); K.w += (K.zw - K.w) * f; K.e += (K.ze - K.e) * f; K.r += (K.zr - K.r) * f; /* lange Schwänze und große Flügel brauchen mehr Platz */ const S = B.art.schwanz, F = B.art.fluegel; weit += (1 + Math.max(0, S.l + S.spiess / 3 - 1.4) * .16 + (L.fliegt ? Math.max(0, F.g * F.l - 1.1) * .9 : 0) - weit) * fm;
   const zi = [h.x * (L.fliegt ? 1 : .8), 2.95 + Math.max(0, 34 - K.zr) * .125 + h.y * (L.fliegt ? 1 : .15), h.z]; K.m = v.mi(K.m, zi, fm); const fov = K.fov * (a < 1.15 ? Math.min(2.7, 1.15 / a) : 1);
   const o = v.p(K.m, [Math.sin(K.w) * Math.cos(K.e), Math.sin(K.e), Math.cos(K.w) * Math.cos(K.e)], K.r * weit); const V = M.blick(o, K.m, oben), welt = (x, y, z) => oben[1] ? [x, y, z] : [-y * oben[0], x * oben[0], z], Q = M.linse(fov, a, 4, 260), VP = M.mal(Q, V);
   gl.bindFramebuffer(gl.FRAMEBUFFER, null);
