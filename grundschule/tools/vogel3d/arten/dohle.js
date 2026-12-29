@@ -12,5 +12,5 @@ module.exports = {
   extra(o) { o.misch(D, Math.max(o.Z.kehle, o.Z.kinn) * o.auf(-.55, -.85, o.dy)); /* silbernes Band um Nacken und Halsseiten, nach oben scharf von der Kappe getrennt */
     const hinten = o.auf(-.25, -.7, o.dx + .12 * o.dy) * o.auf(-1.95, -1.3, o.dx - .35 * o.dy) * o.auf(.42, .2, o.dy + .12 * o.dx) * o.auf(-1.5, -.95, o.dy);
     if (hinten > 0) { const g = 30 * (o.rauschen(8) - .5) + 16 * (o.zufall - .5); o.misch([122 + g, 127 + g, 140 + g], hinten); o.schiller = 0; } },
-  wesen: { gang: "laufen", schlag: 6.5, wippen: 0 }
+  wesen: { gang: "laufen", schlag: 6.5, flugschwanz: -.1, gleiten: .25, wippen: 0, schwanz: .3, ruf: 5, gewichte: { knicksen: 0, picken: 3 } }
 };

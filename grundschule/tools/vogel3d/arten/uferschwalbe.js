@@ -16,5 +16,5 @@ module.exports = {
     const kehle = o.auf(-.27, -.36, o.dy) * o.auf(4.14, 4.26, o.y) * o.auf(-.45, -.25, o.dx);
     const haken = o.auf(1.15, .85, Math.hypot((o.dx + .62 - .6 * (o.dy + .6)) / .24, (o.dy + .6) / .36)) * o.auf(4.2, 4.34, o.y), w = Math.max(kehle, haken);
     if (w > 0) o.misch(W, w); },
-  wesen: { gang: "laufen", schlag: 10, gewichte: { singen: 2 } }
+  wesen: { gang: "laufen", schlag: 8, flugschwanz: -.1, gleiten: .35, schwanz: .3, hang: .3, gewichte: { knicksen: 0, laufen: 0, huepfen: 0, picken: 0, putzen: 2.5, strecken: 1, singen: 2 } }
 };
