@@ -106,30 +106,3 @@ const ARTEN = {
   stein2: [150, j => stein(j, { saat: 14, b: .55, h: .5 })],
   hochsitz: [64, j => hochsitz(j)],
 };
-/* Spechtbaum: dicker abgebrochener Stamm nah am Betrachter. Eigenes Blatt (bilder/wald/specht-<art>.webp), weil er viel größer im Bild steht als die anderen */
-function spechtbaum(o) {
-  const B = new Baum(o.saat), w = B.w, H = o.hoehe, nv = 180, N = 520, bu = o.art === "buche";
-  const mitte = y => [Math.sin(y * .55 + o.saat) * .045 + o.neig * y, 0, 0], zacke = a => .55 * Math.max(0, Math.sin(a + .9)) ** 1.5 + .26 * rausch(a * 2.2 + 3, 5) + .13 * rausch(a * 9, 7) + .05 * rausch(a * 26, 9);
-  const beule = (a, y) => o.aeste.reduce((s, [b, h, r]) => { const d = Math.atan2(Math.sin(a - b), Math.cos(a - b)); return s + r * .7 * Math.exp(-((d / .34) ** 2) - ((y - h) / .13) ** 2); }, 0);
-  const R = (a, y) => o.r * (1 - .035 * y) * (1 + .62 * Math.exp(-y * 3.4) * (.45 + .55 * Math.max(0, Math.sin(a * 5 + 1.2))) + .045 * Math.sin(a * 2 + y * .5) + .05 * (rausch(a * 2.2 + 9, y * .8) - .5)) + beule(a, y) + (bu ? .004 : .016) * (rausch(a * 14 + 3, y * (bu ? 6 : 5)) - .5);
-  const P = (a, y) => { const m = mitte(y), r = R(a, y); return [m[0] + Math.cos(a) * r, y, Math.sin(a) * r]; };
-  const farbe = (a, y, n) => { let c; const g = rausch(a * 5, y * 1.1) * .6 + rausch(a * 13, y * 3) * .4;
-    if (bu) { c = M("#6d6d65", "#a5a497", g); const quer = rausch(a * 3.2 + 2, y * 46); c = M(c, "#5a5a52", weich(.70, .92, quer) * .42); c = M(c, "#b9bdaa", weich(.60, .78, rausch(a * 7 + 40, y * 6 + 9)) * .6); for (const [b, h, r] of o.narben) { const d = Math.atan2(Math.sin(a - b), Math.cos(a - b)) * o.r, e = Math.abs(d) / r, l = (y - h + e * e * .05) / .012; if (e < 1) c = M(c, "#3c3b36", Math.exp(-l * l) * (1 - e * e) * .85); } }
-    else { const riss = rausch(a * 16, y * 7) * .55 + rausch(a * 34, y * 17) * .45; c = M("#4a3a30", "#8b7160", riss); const kahl = weich(.50, .56, rausch(a * 1.5 + 6, y * .62 + 2) + .10 * rausch(a * 9, y * 5) - .04); c = M(c, M("#b39a7c", "#8d765d", rausch(a * 40, y * 1.6)), kahl); }
-    c = M(c, "#66704a", weich(.35, .9, 1.05 - y / .9 + (rausch(a * 7, y * 5) - .5) * 1.1 - n[0] * .3) * .75); return M(c, bu ? "#7f7a5e" : "#6b5a48", weich(H - .5, H + .2, y) * .5); };
-  let alt = null; for (let i = 0; i <= N; i++) { const ring = []; for (let k = 0; k <= nv; k++) { const a = k / nv * 2 * Math.PI, y = i / N * (H + zacke(a)), p = P(a, y), e = .012, u = add(P(a + .03, y), P(a - .03, y), -1), v = add(P(a, y + e), P(a, y - e), -1), n = norm(kreuz(v, u)); ring.push(B.punkt(p, n, farbe(a, y, n), 0, 1)); } if (alt) for (let k = 0; k < nv; k++) B.I.push(alt[k], ring[k], alt[k + 1], alt[k + 1], ring[k], ring[k + 1]); alt = ring; }
-  /* Bruch: helles, faseriges Holz nach innen */
-  alt = null; for (let i = 0; i <= 14; i++) { const t = i / 14, ring = []; for (let k = 0; k <= nv; k++) { const a = k / nv * 2 * Math.PI, y0 = H + zacke(a), q = 1 - t * .98, y = misch(y0, H + .12 + .3 * rausch(a * 7, t * 6), weich(0, .55, t)) - t * .1, m = mitte(y0), r = R(a, y0) * q; ring.push(B.punkt([m[0] + Math.cos(a) * r, y, Math.sin(a) * r], norm([-Math.cos(a) * .6, .8, -Math.sin(a) * .6 + .3]), M(M("#d1b287", "#94744e", rausch(a * 22, t * 3)), "#54442f", t * .7), 0, 1 - t * .6)); } if (alt) for (let k = 0; k < nv; k++) B.I.push(alt[k], ring[k], alt[k + 1], alt[k + 1], ring[k], ring[k + 1]); alt = ring; }
-  /* Aststummel */
-  for (const [a, h, r, l, st] of o.aeste) { const s = P(a, h), d = norm([Math.cos(a), st, Math.sin(a)]), Q = []; for (let j = 0; j <= 12; j++) { const t = j / 12; Q.push([...add(s, d, (t - .12) * l).map((v, i) => i === 1 ? v + t * t * l * .22 : v), r * (1 - t * .55) * (1 + .1 * rausch(t * 8, a))]); } B.rohr(Q, (u, v, n, p) => farbe(a + v * 2, p[1] + u, [0, 0, 0]), 22, (f, v) => M(HOLZ(f, v), "#7d6547", .4)); }
-  /* Baumpilze: Konsolen, oben graubraun gezont, unten hell */
-  for (const [a, h, b] of o.pilze) { const s = P(a, h), d = [Math.cos(a), 0, Math.sin(a)], q = [-Math.sin(a), 0, Math.cos(a)], n = 22, m = 30; for (const oben of [1, 0]) { let vor = null; for (let i = 0; i <= n; i++) { const t = i / n, ring = []; for (let k = 0; k <= m; k++) { const v = (k / m - .5) * Math.PI, x = Math.cos(v) * b * .78 * t, z = Math.sin(v) * b * t, y = oben ? b * .62 * (1 - t ** 2.4) : -b * .10 * (1 - t), p = [0, 1, 2].map(j => s[j] - d[j] * .02 + d[j] * x + q[j] * z + (j === 1 ? y : 0)); ring.push(B.punkt(p, norm(oben ? [d[0] * t * .8 + q[0] * z, .8, d[2] * t * .8 + q[2] * z] : [d[0] * .5, -.5, d[2] * .5 + .3]), oben ? M(M("#6f665b", "#a89a86", Math.sin(t * 24) * .5 + .5), "#d8c4a0", weich(.86, .97, t)) : F("#cbb894"), 0, oben ? 1 : .6)); } if (vor) for (let k = 0; k < m; k++) B.I.push(vor[k], ring[k], vor[k + 1], vor[k + 1], ring[k], ring[k + 1]); vor = ring; } } }
-  moos(B, 26000, w => { const a = w() * 6.283, y = w() ** 1.9 * 1.5, p = P(a, y); if (rausch(a * 3, y * 4) < .35 + y * .25) return null; return [p, [Math.cos(a), .7, Math.sin(a)], .2]; });
-  /* Umriss alle 10 cm: linker und rechter Rand in Metern, dort sitzen die Spechte */
-  B.umriss = Array.from({ length: Math.round((H - .1) * 10) }, (_, i) => { let l = 9, r = -9; for (let a = 0; a < 6.3; a += .05) { const x = P(a, i / 10)[0]; l = Math.min(l, x); r = Math.max(r, x); } return [+l.toFixed(3), +r.toFixed(3)]; });
-  return B;
-}
-const SPECHTBAUM = {
-  buche: () => spechtbaum({ art: "buche", saat: 12, hoehe: 4.25, r: .22, neig: -.012, aeste: [[2.75, 3.72, .044, .44, .75], [.15, 3.35, .036, .26, .6], [.45, 1.75, .03, .10, .5]], narben: [[1.75, 1.5, .10], [1.1, 2.6, .08], [2.0, .95, .07], [1.35, 3.5, .08]], pilze: [[.35, 1.2, .11], [.55, 1.45, .08], [2.62, .75, .075]] }),
-  fichte: () => spechtbaum({ art: "fichte", saat: 31, hoehe: 4.4, r: .20, neig: .008, aeste: [[2.9, 3.95, .02, .4, .1], [.2, 3.6, .018, .36, .05], [.5, 2.75, .017, .3, -.05], [3.0, 1.45, .014, .2, -.1], [.1, 1.4, .014, .2, -.1]], narben: [], pilze: [[.5, .85, .085]] }),
-};
