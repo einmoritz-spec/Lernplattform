@@ -81,18 +81,25 @@ body.st-bearb .st-dock{display:none}
 @media (min-width:2100px){.st-seite{max-width:2320px}.stw{grid-column:span 3}.stw.gM{grid-column:span 6}}
 @media (max-width:1180px){.stw{grid-column:span 6}.stw.gM,.stw.gL{grid-column:span 12}}
 .stw-lade{height:90px}
-/* Beim Laden (js/start-vorab.js): die Kacheln stehen, die Symbole blenden darüber ein */
-.vb-da{animation:vb-da .4s ease-out}
+/* Beim Laden (js/start-vorab.js): erst steht alles schemenhaft da, dann blendet alles zusammen auf. Glas und Karten bleiben, wie sie sind, nur ihr Inhalt ist blass */
+body.vb-schemen:not(.vb-zu){transition:opacity .35s ease-out}
+body.vb-zu{opacity:0}
+.vb-schemen :is(#kopf .kopf-zeile>*,.st-kw,.st-seite h1,.st-kopf p,.st-such svg,.st-anpassen>*,.st-app b,.st-akt>*>*){opacity:.34}
+.vb-schemen :is(#kopf .fw-knopf,.stw-in,.st-weiter>h2,.st-wk a>*,.st-fest){opacity:0}
+.vb-auf :is(#kopf .kopf-zeile>*,.st-kw,.st-seite h1,.st-kopf p,.st-such svg,.st-anpassen>*,.st-app b,.st-akt>*>*,#kopf .fw-knopf,.stw-in,.st-weiter>h2,.st-wk a>*,.st-fest){transition:opacity .9s ease-out}
+.vb-schemen :is(.st-app,.st-dock) img,img.vb-warten{object-position:-999px 0}
+.sz-sym{position:absolute;background:center/100% 100% no-repeat;pointer-events:none;animation:vb-da .9s ease-out both}
 @keyframes vb-da{from{opacity:0}}
 :is(.st-app,.st-dock) img.ueb-wartet{opacity:1!important}
 :is(.st-app,.st-dock) img.ueb-da{animation:none}
 .stw.vb-leer{min-height:150px}
+.vb-schemen .stw:has(.stw-lade){min-height:150px}
+.vb-schemen .stw-lade{height:0}
 .st-wk.vb-leer a{height:62px;box-sizing:border-box}
 .vb-warte{opacity:.6}
 .vb-hinweis{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));margin:0;display:flex;justify-content:center;text-align:center;pointer-events:none;z-index:41}
 .vb-hinweis .nur-vorlesen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .vb-hinweis .lader-hinweis{max-width:none;padding:7px 14px;border-radius:12px;background:var(--karte);color:var(--grau);font-weight:700}
-@media (prefers-reduced-motion:reduce){.vb-da{animation:none}}
 .stw-k{display:flex;align-items:center;gap:8px;margin-bottom:12px;min-height:26px}
 .stw-k h3{margin:0;font-size:13.5px;font-weight:700;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stw-r{margin-left:auto;display:flex;align-items:center;gap:2px;color:var(--hell)}
