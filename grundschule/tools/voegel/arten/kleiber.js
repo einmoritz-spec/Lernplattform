@@ -6,10 +6,10 @@ art("kleiber", singvogel(gestellt(vergroessert(KLEINVOGEL, 1.2), -13), {
   farbe(p) {
     const { x, y, v, kx, ky, w, r } = p;
     if (linie([[1.2, -.02], [.42, .10], [-.4, .10], [-1.1, -.10], [-1.75, -.50]], kx, ky, .16 - .05 * weich(.4, 1, kx)) > .5) return { c: M("#17191d", "#262a30", w), l: 1, b: .28 };
-    if (kx > -1.3 ? ky > .08 : v > .25 + .1 * r) return flaum(M("#5f7280", "#728491", w), { l: 1.2 });
+    if (kx > -1.75 ? ky > Math.min(.08, .10 + (kx + .4) * .36) : v > .25 + .1 * r) return flaum(M("#5f7280", "#728491", w), { l: 1.2 });
     if (kx > -1.2 && ky > -.95 + .25 * kx) return flaum(M("#d9d8d0", "#e8e6de", w), { l: 1.2 });
     const flanke = weich(.3, -1.6, x + (w - .5)) * weich(4.4, 2.6, y + (w - .5) * .6);
-    if (x < -2.3 && v < .1 && w > .55) return flaum((t) => t > .6 ? "#e2ddd2" : "#8a4526");
+    if (x < -2.9 && v < -.35 && w > .5) return flaum((t) => t > .74 ? "#e2ddd2" : "#8a4526");
     return flaum(M(M("#c39c69", "#d0ad7d", w * .7 + r * .3), M("#8f4d2b", "#a15e39", w), flanke), { l: 1.4 });
   },
   schwinge(g, i, n, seite) {
