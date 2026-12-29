@@ -304,7 +304,7 @@ function bild(gl, bin, federbild, wahl = {}) {
     for (let i = 1; i < NG; i++) { const f = [0, 0, 0, 0, 0, .22, .58][i] || 0, w = mi((p.w[i - 1] + p.w[i]) / 2, kopfN, f); T.push(q.mal(q.a(0, 1, 0, kd * .72 * pow(i / NG, 1.4)), q.a(0, 0, 1, w))); } T.push(lokal);
     const setz = (i, Q, von, nach) => { HQ.set(Q, i * 4); HP.set(von, i * 4); HE.set(v.p(nach, von, -1), i * 4); }; for (let i = 0; i <= NG; i++) { const f = i / NG; setz(i, T[i], [...HG[i], 0], v.p(P2[i], [h.halsv * .6 * f, h.hals * .6 * f, 0])); }
     const K7 = [...HG[NG], 0], N7 = v.p(P2[NG], [h.halsv * .6, h.hals * .6, 0]), sch = h.schnabel + p.schnabel, kief = v.p(N7, q.dreh(lokal, v.p(KIEFER, K7, -1))); setz(NG + 1, q.mal(lokal, q.a(0, 0, 1, sch * .22)), KIEFER, kief); setz(NG + 2, q.mal(lokal, q.a(0, 0, 1, -sch * .78)), KIEFER, kief);
-    const qs = q.mal(q.a(0, 0, 1, -h.schwanz - p.schwanz * (h.flug ? 1 - h.flug : 1)), q.a(0, 1, 0, h.schwanzs)); const Q = [[0, 0, 0, 1], lokal, qs], P = [[0, 0, 0], K7, SCHW], E = [[0, 0, 0], v.p(N7, K7, -1), [0, 0, 0]]; G.kopf = lokal; beinG(h, G, Q, P, E); G.Q = Q; G.P = P; G.E = E; return G;
+    const qs = q.mal(q.a(0, 0, 1, -h.schwanz + p.schwanz * (h.flug ? 1 - h.flug : 1)), q.a(0, 1, 0, h.schwanzs)); const Q = [[0, 0, 0, 1], lokal, qs], P = [[0, 0, 0], K7, SCHW], E = [[0, 0, 0], v.p(N7, K7, -1), [0, 0, 0]]; G.kopf = lokal; beinG(h, G, Q, P, E); G.Q = Q; G.P = P; G.E = E; return G;
   }
   /* Beine großer Vögel: wie bei den kleinen, nur mit den wahren Längen */
   function beinG(h, G, Q, P, E) {
