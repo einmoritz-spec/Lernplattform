@@ -31,7 +31,7 @@ function hang(st, r, id, kanal, mehrere) {
 /* ---------- Im Wasser ---------- */
 /* m.S bekommt Abschnitte mit nass (Wasserlinie schneidet das Bild ab) und sink (so weit steckt es darin, Bildpunkte). null: gerade untergetaucht */
 function imWasser(m, st, ende, W) {
-  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.held ? [.07, .15] : [.11, .30];
+  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.held ? [.15, .30] : [.13, .32];
   const y = st.wl + D * misch(...h, W.tiefe) + m.i * 5 * st.s, k = W.mass(m, y), [w0, w1] = frei(st, y), lang = I.w * k, haltung = wal ? "atmen" : robbe ? "schauen" : "schwimmen", hoch = q => (I.f[q] || I.f.ruhe)[5] / I.q * k, voll = hoch(haltung) + 3, linie = robbe ? voll - 52 * k : { biber: 26, otter: 21 }[id] * k;
   let t = W.ab, x, re = W.links; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, fort = d => stueck(d, () => null), lo = Math.max(w0, 0) + lang * .8, hi = Math.min(w1, st.breit) - lang * .8;
   if (hi - lo < lang * 1.5) return;
