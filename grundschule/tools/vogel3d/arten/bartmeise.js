@@ -14,6 +14,8 @@ module.exports = {
   schwanzfedern: { alle: { c: [180, 112, 54], aussen: [192, 126, 64], aussenstark: .5 }, 3: { c: [176, 112, 58], spitze: C, spitzelang: .1 }, 4: { c: [120, 82, 54], aussen: [220, 208, 184], aussenstark: .8, spitze: W, spitzelang: .2 }, 5: { c: [46, 38, 36], aussen: [228, 220, 204], aussenstark: .9, spitze: W, spitzelang: .3 } },
   extra(o) {
     const { x, y, z, dx, dy } = o, r = o.zufall - .5;
+    /* das Kopfgrau endet im Nacken, der Rücken ist zimtbraun */
+    if (o.unten < .4) o.misch(ZIMT, o.auf(-1.45, -1.8, dx + .25 * dy + .3 * r));
     /* rosiger Hauch auf der grauen Brust */
     if (o.unten > .4) o.misch([222, 188, 176], .5 * o.auf(.2, .7, z) * o.auf(3.9, 3.0, y) * o.auf(-.8, .2, x) * o.unten);
     /* schwarze Unterschwanzdecken */
