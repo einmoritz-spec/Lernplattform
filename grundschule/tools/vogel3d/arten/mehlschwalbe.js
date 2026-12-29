@@ -1,20 +1,20 @@
-/* Maße und Farben am Foto geschätzt, relativ zum Zaunkönig, siehe LIES_MICH.md */
+/* Mehlschwalbe: Maße und Farben am Foto geschätzt */
 module.exports = {
   id: "mehlschwalbe",
   name: "Mehlschwalbe",
   laenge_cm: 14,
-  gestalt: { rumpf: [1.08, .92, .95], haltung: 16, kopf: 1.0, hals: [0, 0], scheitel: -.1, stirn: -.15, haube: 0, bein: .5, beindicke: 1.3 },
-  schwanz: { l: 1.15, b: .9, winkel: -55, kerbe: .55, stufe: 0, spiess: 0 },
+  gestalt: { rumpf: [1.08, .92, .95], haltung: 16, kopf: 1, hals: [0, 0], scheitel: -.1, stirn: -.15, haube: 0, bein: .5, beindicke: 1.3 },
+  schwanz: { l: 1.15, b: .9, winkel: -55, kerbe: .66, stufe: 0, spiess: 0 },
   fluegel: { l: 2.05, spitz: 1 },
   schnabel: { l: .42, h: .85, b: 1.7, kegel: .1, bogen: .15, haken: .1, kreuz: 0, oben: [26, 25, 28], unten: [30, 28, 30] },
   auge: { r: .88, iris: [34, 24, 20], ring: [28, 28, 38] },
   beinfarbe: [222, 196, 186],
-  farben: { ruecken: [28, 38, 74], schulter: [30, 38, 70], buerzel: [242, 241, 236], oberschwanz: [34, 38, 56], brust: [243, 241, 235], bauch: [245, 243, 238], flanke: [236, 233, 226], steiss: [242, 240, 234], kehle: [245, 243, 238], kinn: [243, 241, 236], halsseite: [242, 240, 234], nacken: [30, 38, 70], scheitel: [30, 38, 70], stirn: [28, 34, 60], zuegel: [26, 29, 42], ueberauge: [30, 38, 70], augenstrich: [30, 38, 70], ohr: [29, 36, 64], wange: [238, 236, 230], bart: [30, 38, 70] },
-  muster: {},
-  schwinge: { hand: { c: [50, 46, 48] }, arm: { c: [50, 46, 48] }, schirm: { c: [52, 47, 48] }, handdecken: { c: [34, 36, 48] }, daumen: { c: [34, 36, 48] }, grosse: { c: [48, 45, 50] }, mittlere: { c: [30, 38, 70] }, kleine: { c: [30, 38, 72] }, unter: { c: [176, 170, 162] } },
-  schwanzfedern: { innen: { c: [34, 36, 48], fleck: [238, 236, 230] }, aussen: { c: [34, 36, 48], fleck: [238, 236, 230] } },
+  farben: { ruecken: [28, 38, 74], schulter: [30, 38, 70], buerzel: [242, 241, 236], oberschwanz: [34, 38, 56], brust: [243, 241, 235], bauch: [245, 243, 238], flanke: [236, 233, 226], steiss: [242, 240, 234], kehle: [245, 243, 238], kinn: [243, 241, 236], halsseite: [242, 240, 234], nacken: [30, 38, 70], scheitel: [30, 38, 70], stirn: [28, 34, 60], zuegel: [26, 29, 42], ueberauge: [30, 38, 70], augenstrich: [30, 38, 70], ohr: [29, 36, 64], wange: [238, 236, 230], bart: [30, 38, 70], kopf: [29, 36, 64] },
+  muster: {  },
+  schwinge: { hand: { c: [50, 46, 48], schiller: .6000000000000001 }, arm: { c: [50, 46, 48], schiller: .6000000000000001 }, schirm: { c: [52, 47, 48], schiller: .6000000000000001 }, handdecken: { c: [34, 36, 48], schiller: .6000000000000001 }, daumen: { c: [34, 36, 48] }, grosse: { c: [48, 45, 50], schiller: .6000000000000001 }, mittlere: { c: [30, 38, 70], schiller: .6000000000000001 }, kleine: { c: [30, 38, 72], schiller: .6000000000000001 }, unter: { c: [176, 170, 162] } },
+  schwanzfedern: { alle: { c: [34, 36, 48] }, aussen: { c: [34, 36, 48] } },
   wesen: { gang: "laufen", schlag: 8, wippen: 0, gewichte: { singen: 2 } },
   feder: .85,
-  schiller: { farbe: [46, 86, 196], staerke: .75, schwinge: [40, 44, 60] },
+  schiller: { ueberall: .75, a: [46, 86, 196], b: [69, 65, 216] },
   beinfedern: [244, 242, 236],
 };
