@@ -39,7 +39,7 @@ function wurf(z) {
   if (woerter && (lage.size < Math.min(4, n - 1) || nah.length < Math.max(2, n - 3) || h.filter((e) => e[0] == 'ganz').length > 1 || h.filter((e) => e[0] == 'in').length > 1)) return null;
   if (woerter && !woerter.text && h.some((e) => e[0] == 'unter' && /tisch|stuhl|hocker|bank|bett|baum|schirm|lampe/.test(e[1]))) return null;   // „unter dem Tisch“ wäre zweideutig
   const extra = woerter ? lage.size * 1.5 + nah.length + (h.some((e) => e[0] == 'zwischen') ? 2.5 : 0) + (h.some((e) => e[0] == 'ueber') && h.some((e) => e[0] == 'unter') ? 1.5 : 0) : 0;
-  return { note: note + extra, fall: { id, titel, stufe: r.stufe, fein: r.fein, ...(woerter ? { lage: 1, woerter: f.woerter } : {}), art: O.n, welt: O.welt, ein, ding, der, dem, tat, taeter, spruch, karte: f.karte, raeume: f.raeume, tueren: f.tueren, fenster: f.fenster, dinge: f.dinge, personen: f.personen, hinweise: Object.fromEntries(f.personen.map((q) => [q, f.hinweise[q].map((e) => e.h)])), spuren: [], loesung: f.loesung } };
+  return { note: note + extra, fall: { id, titel: V.mitOrt(ort, titel), stufe: r.stufe, fein: r.fein, ...(woerter ? { lage: 1, woerter: f.woerter } : {}), art: O.n, welt: O.welt, ein, ding, der, dem, tat, taeter, spruch, karte: f.karte, raeume: f.raeume, tueren: f.tueren, fenster: f.fenster, dinge: f.dinge, personen: f.personen, hinweise: Object.fromEntries(f.personen.map((q) => [q, f.hinweise[q].map((e) => e.h)])), spuren: [], loesung: f.loesung } };
 }
 
 const JS = (v) => JSON.stringify(v).replace(/"((?:[^"\\]|\\.)*)"/g, (g, t) => `'${t.replace(/\\"/g, '"').replace(/'/g, "\\'")}'`).replace(/'([A-Za-z]\w*)':/g, '$1:');
@@ -47,9 +47,9 @@ const schreibe = (f) => ` { ${['id', 'titel', 'stufe', 'fein', 'lage', 'art', 'w
 
 // Figuren und Texte nachtragen: Die Hinweise bleiben, nur wer mitspielt und was erzählt wird, kommt neu aus der Geschichte
 function nachtrag(f, z) {
-  const { leute, taeter } = besetzung(z), [, , , , , ding, , , titel, ein, der, dem, tat, spruch] = z, neu = Object.fromEntries(f.personen.map((q, i) => [q, leute[i]])), um = (q) => neu[q] ?? q;
+  const { leute, taeter } = besetzung(z), [, ort, , , , ding, , , titel, ein, der, dem, tat, spruch] = z, neu = Object.fromEntries(f.personen.map((q, i) => [q, leute[i]])), um = (q) => neu[q] ?? q;
   if (leute.length != f.personen.length || leute.indexOf(taeter) != f.personen.indexOf(f.taeter)) return `✗ ${f.id}: andere Figur gesucht, bitte neu würfeln`;
-  return { ...f, titel, ein, ding, der, dem, tat, taeter, spruch, personen: leute, hinweise: Object.fromEntries(f.personen.map((q) => [um(q), f.hinweise[q].map((h) => h.map(um))])), spuren: f.spuren.map((h) => h.map(um)), loesung: Object.fromEntries(Object.entries(f.loesung).map(([q, k]) => [um(q), k])) };
+  return { ...f, titel: V.mitOrt(ort, titel), ein, ding, der, dem, tat, taeter, spruch, personen: leute, hinweise: Object.fromEntries(f.personen.map((q) => [um(q), f.hinweise[q].map((h) => h.map(um))])), spuren: f.spuren.map((h) => h.map(um)), loesung: Object.fromEntries(Object.entries(f.loesung).map(([q, k]) => [um(q), k])) };
 }
 
 let text = fs.readFileSync(DATEI, 'utf8');
