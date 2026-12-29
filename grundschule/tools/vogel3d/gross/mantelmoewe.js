@@ -1,2 +1,3 @@
-/* Größte Möwe: dicker Hals, wuchtiger Kopf, fast schwarzer Mantel */
-module.exports = require("./_moewen-schreitvoegel.js").grossmoewe(["#303338", "#3b3f44"], { flach: 1, hals: 1.14, kopf: 1.06 });
+/* Größte Möwe: dicker Hals, wuchtiger Kopf und Schnabel, fast schwarzer Mantel */
+const G = require("./_moewen-schreitvoegel.js"), b = G.grossmoewe(["#303338", "#3b3f44"], { flach: 1, hals: 1.2, kopf: 1.1 });
+module.exports = (alt, kleid, X) => ({ ...b(alt, kleid, X), schnabel: G.schnabel(alt, 1.04, 1.22) });
