@@ -18,7 +18,8 @@ function modell(id, art) {
   fertig.set(k, p); p.catch(() => { }); while (fertig.size > MODELLE) fertig.delete(fertig.keys().next().value); return p;
 }
 /* In einer ruhigen Minute alles bereitlegen, was beim ersten Antippen sonst stocken würde: Zeichenprogramme der Grafikkarte und Werkstatt */
-function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => { fertig.delete("|vorab"); R?.tierProgramm(d.FS); setTimeout(vorrat, 600); }).catch(() => { }); }
+const nahOffen = () => !!document.querySelector("#nah");
+function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => { fertig.delete("|vorab"); if (!nahOffen()) for (const f of [d.FELL, d.FS]) if (f) R?.tierProgramm(f); setTimeout(vorrat, 600); }).catch(() => { }); }
 /* Tiere, die gerade zu sehen sind, schon neben der Seite rechnen: Beim Antippen ist das Modell dann da. Alle halbe Minute nachsehen, immer nur eines zugleich */
 async function vorrat() {
   setTimeout(vorrat, 30000); if (N || document.hidden || !document.body.classList.contains("startseite")) return; const w = Szene.zustand?.()?.held ? scrollY : 0, L = [window.SzVoegel, window.SzTiere].flatMap(Q => (Q?.sicht?.() || []).map(s => { const x = (s.x0 + s.x1) / 2, y = (s.y0 + s.y1) / 2 - w; return x > 0 && x < innerWidth && y > 0 && y < innerHeight ? Q.treffer(x, y, 4) : null; })).filter(t => t?.m?.b && t.z);

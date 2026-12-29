@@ -41,7 +41,7 @@
     haar: { laenge: 3.7, dichte: 1.15, teile: { kopf: .5, kiefer: .5, vorn: .6, hinten: .7, hals: .9 } },
     strich: p => p.teil === "rumpf" ? [-.3, -.35, 0] : [0, 0, 0],
     ohr: { ort: [23, 26.8, 4.6], laenge: 4.6, breite: 4.6, winkel: 22, aus: 38, dreh: 50, bauch: .65, rund: .65, haar: 1.1, haare: 300, tief: .45, farbe: (t, x, inn, w) => (t > .74 || x > .86) ? M("#e9e4d8", "#c9c2b4", w) : M("#161312", "#2b2523", w) },
-    auge: { ort: [29.8, 23.4], r: .78, farbe: "#1d110b", ring: "#0d0b0a", pupille: .6, hoch: .85, schraeg: -12, vor: -.1 },
+    auge: { ort: [29.8, 23.4], r: .78, farbe: "#1d110b", ring: "#0d0b0a", pupille: .6, hoch: .86, vorn: .25 },
     nase: { ort: [39.7, 18.1], r: [1.3, 1.45, 1.7], winkel: -18, farbe: "#191514", glanz: .7 },
     farbe, zusatz: krallen,
     haltungen: {
