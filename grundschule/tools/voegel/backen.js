@@ -7,7 +7,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
 (async () => {
   fs.mkdirSync(ZIEL, { recursive: true }); const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
   const seite = async () => { const p = await b.newPage(); p.on("pageerror", e => console.log("FEHLER", e.message)); await p.goto("file://" + path.join(__dirname, "seite.html")); for (const f of dateien()) await p.addScriptTag({ path: f }); return p; };
-  const p0 = await seite(), alle = await p0.evaluate(() => Object.keys(ARTEN)), wahl = process.argv.slice(2), offen = alle.filter(i => !wahl.length || wahl.includes(i)), n = Math.min(4, offen.length); await p0.close();
+  const p0 = await seite(), alle = await p0.evaluate(() => Object.keys(ARTEN)), wahl = process.argv.slice(2), offen = alle.filter(i => !wahl.length || wahl.includes(i)), n = Math.min(+process.env.SEITEN || 4, offen.length); await p0.close();
   const teil = path.join(ZIEL, "index.json"), schreib = (id, d) => { const I = fs.existsSync(teil) ? JSON.parse(fs.readFileSync(teil)) : {}; I[id] = d; fs.writeFileSync(teil, JSON.stringify(Object.fromEntries(Object.entries(I).sort(([a], [b]) => a < b ? -1 : 1)))); };
   await Promise.all(Array.from({ length: n }, async () => {
     while (offen.length) {
