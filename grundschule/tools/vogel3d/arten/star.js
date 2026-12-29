@@ -1,9 +1,9 @@
 /* Star: schwarz mit grünem und violettem Schiller, spitzer gelber Schnabel, kurzer Schwanz, rötliche Beine. Winter: dicht hell getupft, dunkler Schnabel. Geht schreitend */
 module.exports = {
   id: "star", name: "Star", laenge_cm: 21,
-  gestalt: { rumpf: [1.10, .92, .92], haltung: 34, kopf: .82, hals: [.15, .30], scheitel: -.12, stirn: -.15, bein: 1.05, beindicke: 1.0 },
-  schwanz: { l: .92, b: .95, winkel: -58, kerbe: .05 },
-  fluegel: { l: 1.35, spitz: .75 },
+  gestalt: { rumpf: [1.08, .82, .84], haltung: 28, kopf: .72, hals: [.45, .45], ruecken: .5, kehle: .8, scheitel: -.12, stirn: -.15, bein: 1.02, beindicke: 1.0 },
+  schwanz: { l: .95, b: .95, winkel: -55, kerbe: .05 },
+  fluegel: { l: 1.05, spitz: .75, g: 1.3, hoch: .6, fall: .05 },
   schnabel: { l: 1.35, h: 1.05, b: 1.0, bogen: -.05, oben: [222, 188, 74], unten: [226, 194, 84] },
   auge: { r: .78, iris: [40, 26, 18], ring: [26, 24, 28] }, beinfarbe: [172, 98, 78],
   farben: { ruecken: [34, 52, 50], schulter: [34, 54, 50], buerzel: [36, 50, 54], oberschwanz: [36, 44, 46], brust: [34, 58, 58], bauch: [40, 42, 48], flanke: [36, 44, 58], steiss: [50, 48, 50], kehle: [44, 40, 66], kinn: [40, 38, 58], halsseite: [48, 40, 72], nacken: [44, 40, 68], scheitel: [36, 42, 52], stirn: [32, 38, 46], zuegel: [22, 22, 25], ueberauge: [34, 38, 48], augenstrich: [24, 24, 28], ohr: [38, 42, 56], wange: [36, 42, 54], bart: [38, 38, 56] },

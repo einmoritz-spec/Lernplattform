@@ -1,9 +1,9 @@
 /* Wacholderdrossel: grauer Kopf und Bürzel, kastanienbrauner Rücken, schwarzer Schwanz, ockergelbe gefleckte Brust */
 module.exports = {
   id: "wacholderdrossel", name: "Wacholderdrossel", laenge_cm: 24.5,
-  gestalt: { rumpf: [1.13, .96, .93], haltung: 34, kopf: .80, hals: [.12, .32], scheitel: 0, stirn: 0, bein: 1.05, beindicke: .85 },
-  schwanz: { l: 1.65, b: 1.05, winkel: -66 },
-  fluegel: { l: 1.42, spitz: .5 },
+  gestalt: { rumpf: [1.1, .85, .85], haltung: 28, kopf: .70, hals: [.40, .50], ruecken: .55, kehle: .8, scheitel: 0, stirn: 0, bein: 1.02, beindicke: .85 },
+  schwanz: { l: 1.55, b: 1.05, winkel: -56 },
+  fluegel: { l: 1.05, spitz: .5, g: 1.36, hoch: .6, fall: .05 },
   schnabel: { l: 1.0, h: 1.12, b: 1.05, bogen: .10, oben: [190, 144, 60], unten: [214, 168, 74] },
   auge: { r: .82, iris: [34, 22, 14], ring: [186, 160, 98] }, beinfarbe: [70, 54, 44],
   farben: { ruecken: [122, 78, 60], schulter: [120, 76, 58], buerzel: [152, 158, 168], oberschwanz: [146, 152, 162], brust: [222, 176, 108], bauch: [242, 238, 230], flanke: [232, 214, 188], steiss: [240, 237, 230], kehle: [230, 196, 134], kinn: [232, 208, 158], halsseite: [150, 152, 158], nacken: [146, 152, 162], scheitel: [142, 148, 158], stirn: [138, 143, 152], zuegel: [52, 48, 48], ueberauge: [168, 172, 178], augenstrich: [72, 70, 72], ohr: [138, 143, 152], wange: [142, 145, 150], bart: [54, 46, 42] },

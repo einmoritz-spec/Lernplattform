@@ -1,9 +1,9 @@
 /* Braunkehlchen: heller Überaugenstreif, dunkle Wange, orangebeige Kehle und Brust, gestrichelter brauner Rücken, kurzer Schwanz */
 module.exports = {
   id: "braunkehlchen", name: "Braunkehlchen", laenge_cm: 13.5,
-  gestalt: { rumpf: [1.0, .97, .97], haltung: 38, kopf: 1.0, hals: [.02, .16], scheitel: -.04, stirn: 0, bein: 1.12, beindicke: .78 },
-  schwanz: { l: 1.05, b: .92, winkel: -62 },
-  fluegel: { l: 1.35, spitz: .55 },
+  gestalt: { rumpf: [.96, .90, .92], haltung: 34, kopf: .92, hals: [.15, .24], ruecken: .5, kehle: .8, scheitel: -.04, bein: 1.1, beindicke: .78 },
+  schwanz: { l: 1.0, b: .92, winkel: -58 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: .05 },
   schnabel: { l: .85, h: .95, b: 1.0, oben: [28, 26, 26], unten: [34, 31, 31] },
   auge: { r: .98, iris: [30, 20, 14], ring: [44, 36, 31] }, beinfarbe: [32, 29, 29],
   farben: { ruecken: [150, 120, 86], schulter: [148, 118, 85], buerzel: [172, 138, 98], oberschwanz: [170, 138, 100], brust: [226, 152, 92], bauch: [242, 226, 200], flanke: [232, 188, 140], steiss: [241, 222, 192], kehle: [230, 162, 104], kinn: [243, 236, 222], halsseite: [214, 156, 104], nacken: [138, 109, 78], scheitel: [98, 76, 56], stirn: [108, 85, 62], zuegel: [60, 47, 38], ueberauge: [245, 240, 228], augenstrich: [54, 42, 34], ohr: [70, 54, 42], wange: [66, 51, 40], bart: [243, 237, 224] },

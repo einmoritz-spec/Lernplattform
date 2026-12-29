@@ -1,9 +1,9 @@
 /* Blaukehlchen (weißsternig): Kehle leuchtend blau mit weißem Stern, darunter schwarzes, weißes und rostrotes Band, rostrote Schwanzwurzel */
 module.exports = {
   id: "blaukehlchen", name: "Blaukehlchen", laenge_cm: 14,
-  gestalt: { rumpf: [1.0, .94, .94], haltung: 32, kopf: .98, hals: [.06, .20], scheitel: 0, stirn: 0, bein: 1.28, beindicke: .82 },
-  schwanz: { l: 1.32, b: 1.0, winkel: -36 },
-  fluegel: { l: 1.18, spitz: .3 },
+  gestalt: { rumpf: [.98, .88, .90], haltung: 30, kopf: .90, hals: [.20, .28], ruecken: .55, kehle: .8, bein: 1.25, beindicke: .82 },
+  schwanz: { l: 1.25, b: 1.0, winkel: -46 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: .05 },
   schnabel: { l: .92, h: .95, b: .95, oben: [36, 32, 32], unten: [52, 46, 44] },
   auge: { r: 1.02, iris: [32, 21, 15], ring: [120, 104, 86] }, beinfarbe: [58, 46, 42],
   farben: { ruecken: [110, 95, 79], schulter: [110, 95, 79], buerzel: [118, 100, 80], oberschwanz: [128, 94, 66], brust: [30, 84, 178], bauch: [230, 224, 213], flanke: [206, 190, 168], steiss: [226, 208, 180], kehle: [28, 88, 190], kinn: [30, 86, 184], halsseite: [112, 98, 84], nacken: [108, 94, 79], scheitel: [102, 88, 74], stirn: [106, 92, 78], zuegel: [74, 66, 60], ueberauge: [218, 206, 184], augenstrich: [78, 67, 58], ohr: [116, 101, 84], wange: [112, 98, 84], bart: [30, 78, 168] },

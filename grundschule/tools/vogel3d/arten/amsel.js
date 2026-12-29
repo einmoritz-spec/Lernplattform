@@ -1,9 +1,9 @@
 /* Amsel: Männchen schwarz mit gelbem Schnabel und Lidring, Weibchen dunkelbraun mit gestrichelter Kehle. Läuft und hüpft, Schwanz hebt sich beim Landen */
 module.exports = {
   id: "amsel", name: "Amsel", laenge_cm: 25,
-  gestalt: { rumpf: [1.12, .92, .90], haltung: 28, kopf: .84, hals: [.15, .25], scheitel: -.03, stirn: -.05, bein: 1.05, beindicke: .85 },
-  schwanz: { l: 1.75, b: 1.05, winkel: -62, stufe: .10 },
-  fluegel: { l: 1.35, spitz: .45 },
+  gestalt: { rumpf: [1.12, .80, .82], haltung: 22, kopf: .74, hals: [.45, .45], ruecken: .55, kehle: .8, scheitel: -.05, stirn: -.1, bein: 1.02, beindicke: .9 },
+  schwanz: { l: 1.6, b: 1.05, winkel: -52, stufe: .10 },
+  fluegel: { l: 1.0, spitz: .4, g: 1.35, hoch: .6, fall: .05 },
   schnabel: { l: 1.12, h: 1.15, b: 1.05, bogen: .10, oben: [222, 140, 30], unten: [230, 156, 42] },
   auge: { r: .82, iris: [34, 22, 14], ring: [226, 152, 40] }, beinfarbe: [66, 50, 40],
   farben: { ruecken: [30, 30, 33], schulter: [30, 30, 33], buerzel: [32, 32, 35], oberschwanz: [28, 28, 31], brust: [27, 27, 30], bauch: [34, 33, 35], flanke: [31, 31, 33], steiss: [38, 37, 39], kehle: [26, 26, 29], kinn: [27, 27, 29], halsseite: [28, 28, 31], nacken: [28, 28, 31], scheitel: [27, 27, 30], stirn: [27, 27, 30], zuegel: [20, 20, 22], ueberauge: [27, 27, 30], augenstrich: [22, 22, 24], ohr: [30, 30, 33], wange: [29, 29, 32], bart: [27, 27, 30] },

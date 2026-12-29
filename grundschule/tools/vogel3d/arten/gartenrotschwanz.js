@@ -1,9 +1,9 @@
 /* Gartenrotschwanz: Männchen mit weißer Stirn, schwarzer Kehle, orangeroter Brust und grauem Rücken, Weibchen warm beigebraun. Schwanz zittert */
 module.exports = {
   id: "gartenrotschwanz", name: "Gartenrotschwanz", laenge_cm: 14,
-  gestalt: { rumpf: [1.0, .90, .90], haltung: 38, kopf: .94, hals: [.05, .20], scheitel: 0, stirn: .05, bein: 1.02, beindicke: .75 },
-  schwanz: { l: 1.50, b: .95, winkel: -62 },
-  fluegel: { l: 1.32, spitz: .5 },
+  gestalt: { rumpf: [.98, .84, .86], haltung: 34, kopf: .86, hals: [.18, .28], ruecken: .5, kehle: .8, stirn: .05, bein: 1.0, beindicke: .75 },
+  schwanz: { l: 1.42, b: .95, winkel: -58 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: .05 },
   schnabel: { l: .88, h: .92, b: .95, oben: [30, 28, 29], unten: [38, 35, 35] },
   auge: { r: 1.0, iris: [30, 20, 14], ring: [34, 32, 34] }, beinfarbe: [40, 36, 37],
   farben: { ruecken: [122, 128, 138], schulter: [120, 126, 136], buerzel: [192, 92, 48], oberschwanz: [194, 92, 46], brust: [214, 112, 54], bauch: [238, 222, 204], flanke: [220, 142, 90], steiss: [230, 176, 132], kehle: [28, 27, 29], kinn: [26, 26, 28], halsseite: [52, 52, 56], nacken: [126, 132, 142], scheitel: [134, 140, 149], stirn: [240, 239, 236], zuegel: [26, 26, 28], ueberauge: [226, 226, 224], augenstrich: [28, 27, 29], ohr: [34, 33, 36], wange: [28, 28, 30], bart: [28, 27, 29] },

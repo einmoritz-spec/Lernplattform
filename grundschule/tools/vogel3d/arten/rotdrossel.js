@@ -1,9 +1,9 @@
 /* Rotdrossel: kleinste Drossel, breiter heller Überaugenstreif, rostrote Flanken und Unterflügel, gestrichelte Brust */
 module.exports = {
   id: "rotdrossel", name: "Rotdrossel", laenge_cm: 21,
-  gestalt: { rumpf: [1.08, .96, .94], haltung: 32, kopf: .86, hals: [.10, .24], scheitel: 0, stirn: 0, bein: 1.05, beindicke: .82 },
-  schwanz: { l: 1.35, b: 1.0, winkel: -64 },
-  fluegel: { l: 1.42, spitz: .55 },
+  gestalt: { rumpf: [1.05, .87, .87], haltung: 26, kopf: .76, hals: [.35, .40], ruecken: .55, kehle: .8, scheitel: 0, stirn: 0, bein: 1.0, beindicke: .82 },
+  schwanz: { l: 1.25, b: 1.0, winkel: -56 },
+  fluegel: { l: 1.05, spitz: .55, g: 1.32, hoch: .6, fall: .05 },
   schnabel: { l: .96, h: 1.08, b: 1.05, bogen: .10, oben: [66, 54, 44], unten: [196, 162, 84] },
   auge: { r: .90, iris: [34, 22, 14], ring: [210, 190, 156] }, beinfarbe: [198, 148, 116],
   farben: { ruecken: [102, 82, 62], schulter: [102, 82, 62], buerzel: [106, 87, 67], oberschwanz: [100, 81, 62], brust: [236, 224, 198], bauch: [243, 240, 232], flanke: [170, 78, 44], steiss: [242, 239, 231], kehle: [241, 234, 216], kinn: [242, 236, 220], halsseite: [212, 190, 152], nacken: [102, 82, 62], scheitel: [92, 73, 55], stirn: [100, 80, 60], zuegel: [92, 74, 57], ueberauge: [240, 226, 190], augenstrich: [76, 58, 44], ohr: [104, 82, 61], wange: [150, 124, 92], bart: [70, 52, 39] },

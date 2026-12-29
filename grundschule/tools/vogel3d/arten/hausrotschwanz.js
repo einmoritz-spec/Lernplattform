@@ -1,9 +1,9 @@
 /* Hausrotschwanz: Männchen schiefergrau mit rußschwarzem Gesicht und hellem Flügelfeld, Weibchen graubraun. Knickst und zittert mit dem rostroten Schwanz */
 module.exports = {
   id: "hausrotschwanz", name: "Hausrotschwanz", laenge_cm: 14.5,
-  gestalt: { rumpf: [1.0, .90, .90], haltung: 38, kopf: .94, hals: [.05, .22], scheitel: 0, stirn: 0, bein: 1.15, beindicke: .78 },
-  schwanz: { l: 1.50, b: .95, winkel: -62 },
-  fluegel: { l: 1.35, spitz: .5 },
+  gestalt: { rumpf: [.98, .84, .86], haltung: 34, kopf: .86, hals: [.18, .30], ruecken: .5, kehle: .8, bein: 1.12, beindicke: .78 },
+  schwanz: { l: 1.42, b: .95, winkel: -58 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: .05 },
   schnabel: { l: .90, h: .92, b: .95, oben: [28, 27, 28], unten: [34, 32, 33] },
   auge: { r: .98, iris: [30, 20, 14], ring: [40, 39, 41] }, beinfarbe: [36, 34, 36],
   farben: { ruecken: [92, 97, 106], schulter: [92, 97, 106], buerzel: [172, 84, 48], oberschwanz: [178, 86, 48], brust: [38, 38, 42], bauch: [128, 126, 128], flanke: [92, 92, 97], steiss: [206, 150, 112], kehle: [28, 28, 31], kinn: [27, 27, 30], halsseite: [48, 49, 54], nacken: [94, 99, 108], scheitel: [98, 103, 112], stirn: [84, 88, 96], zuegel: [26, 26, 28], ueberauge: [76, 79, 86], augenstrich: [28, 28, 31], ohr: [38, 38, 42], wange: [31, 31, 34], bart: [28, 28, 31] },

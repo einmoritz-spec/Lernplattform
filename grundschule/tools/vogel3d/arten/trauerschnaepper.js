@@ -1,9 +1,9 @@
 /* Trauerschnäpper: Männchen schwarzweiß mit weißem Stirnfleck und großem weißen Flügelfeld, Weibchen graubraun. Kurze Beine, aufrechter Sitz, zuckt mit einem Flügel */
 module.exports = {
   id: "trauerschnaepper", name: "Trauerschnäpper", laenge_cm: 13,
-  gestalt: { rumpf: [1.0, .92, .93], haltung: 42, kopf: .98, hals: [.02, .16], scheitel: .02, stirn: .05, bein: .85, beindicke: .75 },
-  schwanz: { l: 1.30, b: .95, winkel: -66 },
-  fluegel: { l: 1.40, spitz: .55 },
+  gestalt: { rumpf: [.98, .86, .88], haltung: 36, kopf: .90, hals: [.15, .25], ruecken: .5, kehle: .8, scheitel: .02, stirn: .05, bein: .82, beindicke: .75 },
+  schwanz: { l: 1.22, b: .95, winkel: -58 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: .05 },
   schnabel: { l: .80, h: .92, b: 1.15, oben: [26, 25, 27], unten: [30, 29, 31] },
   auge: { r: 1.05, iris: [30, 20, 14], ring: [28, 26, 28] }, beinfarbe: [28, 27, 28],
   farben: { ruecken: [34, 32, 35], schulter: [34, 32, 35], buerzel: [74, 72, 76], oberschwanz: [32, 31, 34], brust: [244, 243, 239], bauch: [245, 244, 240], flanke: [236, 234, 229], steiss: [246, 245, 241], kehle: [245, 244, 240], kinn: [245, 244, 240], halsseite: [240, 239, 235], nacken: [34, 32, 35], scheitel: [31, 30, 33], stirn: [244, 243, 239], zuegel: [30, 29, 32], ueberauge: [31, 30, 33], augenstrich: [30, 29, 32], ohr: [32, 31, 34], wange: [36, 34, 37], bart: [240, 239, 235] },
