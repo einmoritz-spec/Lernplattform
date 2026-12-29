@@ -78,6 +78,8 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 
 ## Rückenlinie
 
-- Der steile Bürzel gehört nur zum Zaunkönig. Hängt der Schwanz (`winkel` unter 0), rechnet `form.js` Rücken, Bürzel und Schwanzansatz in einem Zug (`glatt`, `senk`), bei aufrechten Arten kommt der Kopf höher (`hoch`, aus `haltung`). Der Kopf sitzt abgesetzt, dahinter liegt eine flache Kerbe. `nacken` füllt sie auf (0 lässt sie frei).
-- Jede Art auch von der Seite ansehen: kein Knick am Bürzel, kein Buckel an den Schultern, Schwanz als Fortsetzung des Rückens.
-- Ein Buckel entsteht bei großer `haltung` zusammen mit weit vorn sitzendem Kopf (`hals`). Bei der Blaumeise halfen `haltung: 12, ruecken: .6, hals: [.2, .14]`.
+- Hängt der Schwanz (`winkel` unter 0), legt `form.js` den Rücken als feste Linie an: gerade vom Hinterkopf bis zum Schwanzansatz. Bis zu ihr wird aufgefüllt, darüber abgeschnitten. Buckel, Kerbe oder Bürzelstufe können so nicht entstehen. Unten läuft der Bauch ebenso flach in den Schwanz.
+- `gestalt.woelbung` (Vorgabe -.05, in cm der Vorlage) wölbt die Linie nach außen (+) oder innen (-). `ruecken` und `nacken` wirken dadurch kaum noch.
+- `haltung` über 12 wird gestaucht (30 wird zu 20), sonst steht der Rücken fast senkrecht.
+- Zaunkönig (Schwanz gestelzt) bleibt unberührt, die Wasseramsel fast.
+- Mit `umriss.js` und einem Profilfoto prüfen.
