@@ -15,7 +15,9 @@ const spitzig = (alt, f, breit) => ({ breite: alt.offen.breite * breit, hs: alt.
 const zahl = c => typeof c === "string" ? [1, 3, 5].map(i => parseInt(c.length < 7 ? c[(i + 1) / 2].repeat(2) : c.slice(i, i + 2), 16) / 255) : c;
 const kuehl = c => { if (typeof c === "function") return (t, q) => kuehl(c(t, q)); const f = zahl(c), w = auf(.72, .84, Math.min(...f)), g = Math.max(...f) - Math.min(...f) < .1 ? auf(.2, .4, Math.min(...f)) * (1 - w) : 0; return f.map((x, i) => Math.min(1, x * (1 + ([.985, 1.0, 1.045][i] - 1) * w + ([.982, .987, 1.034][i] - 1) * g))); };
 /* glatt: kurze, anliegende Federn am Halsansatz, sonst stehen sie beim gesenkten Hals wie ein Kamm hoch */
-const weiss = (f, glatt) => function (p) { let r = f.call(this, p); if (glatt && p.s > .40 && p.s < .68 && p.v > -.35) r = { ...(r.c ? r : { c: r }), l: Math.min(r.l ?? 1, .6), b: Math.max(r.b ?? .36, .4), heb: 0 }; return r.c ? { ...r, c: kuehl(r.c), ...(r.saum ? { saum: [kuehl(r.saum[0]), r.saum[1] * .6] } : {}) } : { c: kuehl(r) }; };
+const weiss = (f, glatt) => function (p) { let r = f.call(this, p); if (glatt && p.s > .40 && p.s < .68 && p.v > -.35) r = { ...(r.c ? r : { c: r }), l: Math.min(r.l ?? 1, .6), b: Math.max(r.b ?? .36, .4), heb: 0 };
+  /* am Auge kurz und flach, damit Lidring und Iris sauber rund bleiben */ const E = this.auge; if (E && !E.vorn && p.s > .7 && Math.hypot(p.kx - E.ort[0], p.ky - E.ort[1]) < E.r * 2.3) r = { ...(r.c ? r : { c: r }), l: .32, b: .3, heb: 0 };
+  return r.c ? { ...r, c: kuehl(r.c), ...(r.saum ? { saum: [kuehl(r.saum[0]), r.saum[1] * .6] } : {}) } : { c: kuehl(r) }; };
 /* Rücken, Schultern und alles unter dem angelegten Flügel in der Mantelfarbe, Rand aus kurzen Federn. ab, bis: Anfang vorn und Ende hinten in u */
 const mantel = (alt, W, [m1, m2], ab = -.015, bis = .8) => function (p) {
   const [u, v] = imFluegel(W, p.x, p.y), rand = (p.w - .5) * .03;
@@ -27,16 +29,16 @@ function moewe(alt, kleid, X, k = {}) {
   const m = alt.offen.arm / 14, W0 = alt.fluegel, h = W0.hoehe, S = alt.schwanz, hals = k.hals ?? 1, kopf = k.kopf ?? 1, flach = k.flach ?? 0, mal = K => K.map(p => [p[0] * m, p[1] * m, ...(p[2] === undefined ? [] : [p[2] * m]), ...(p[3] === undefined ? [] : [p[3]])]);
   /* Der Nacken läuft schräg und voll in den Rücken, die Brust ist rund */
   const W = { ...W0, schulter: [7.3 * m, 14.9 * m], spitze: [W0.spitze[0] - h * .12, W0.spitze[1] - h * .10], hoehe: h * 1.02, ende: .07, bogen: .035 };
-  const bein = [-.2, 8.8], land = [[-10.6, 9.4], [-7.8, 9.9], [-3.4, 10.8], [1.3, 12.2], [5.4, 14.6], [7.1, 18.1], [7.8, 21.1], [9.4, 23.2]];
+  const land = [[-10.6, 9.4], [-7.8, 9.9], [-3.4, 10.8], [1.3, 12.2], [5.4, 14.6], [7.1, 18.1], [7.8, 21.1], [9.4, 23.2]];
   const M1 = k.mantel || ["#a6aeb4", "#afb7bc"];
   return { kette: mal([[-11, 12.9, 1.2, 1.2], [-8, 12.4, 2.7, 1.15], [-3.5, 11.9, 4.1, 1.1], [1.5, 12.1, 4.8, 1.05], [5.7, 13.8, 4.35, 1.0], [7.5, 17, 3.35 * hals, .98], [8.4, 19.9, 2.65 * hals, .97], [10.0, 21.9, 2.5 * kopf, .92]]),
     plus: mal([[11.5, 21.7 - flach * .2, 0, 1.9 + flach * .3, 1.65 - flach * .2, 1.4, 1]]).map(p => [p[0], p[1], 0, p[3] * 1, 1.65 * m, 1.4 * m, 1 * m]),
-    farbe: weiss(mantel(alt, W, M1)),
+    farbe: weiss(mantel(alt, W, M1), true),
     auge: { r: alt.auge.r * (alt.kapuze && alt.auge.pupille === undefined ? 1.15 : k.auge ?? 1.2) },
     fluegel: { schulter: W.schulter, spitze: W.spitze, hoehe: W.hoehe, ende: W.ende, bogen: W.bogen },
     schwanz: { ort: [S.ort[0], S.ort[1] + h * .09], winkel: 1, breite: S.breite * 1.2 },
     offen: spitzig(alt, [1.13, 1.03, .99, .96, .95], 1.3),
-    haltungen: { land: { kette: mal(land) } },
+    /* Picken: nur der Schnabel taucht ein, nicht der Kopf */ haltungen: { land: { kette: mal(land) }, picken: { kette: mal([[-10.6, 13.1], [-7.8, 12.7], [-3.3, 12.2], [1.6, 12.6, 4.2], [6.2, 13.7, 3.8], [9.6, 14.6, 3.2], [12.2, 14.6, 2.6], [14, 13.7]]), kopf: -46 } },
     bein: { flug: [-1, .75] },
     d3: { gleiten: .35, wesen: { gewichte: { gruendeln: 0, tauchen: 0, schwimmen: 5, picken: 1.4, rufen: .9, schwanzwackeln: .4 }, ruf: 4, schnabelruf: .6, schlag: alt.laenge > 50 ? 2.6 : 3.2, vform: .12 } } };
 }
@@ -51,10 +53,10 @@ function seeschwalbe(alt, kleid, X, k = {}) {
   const m = alt.offen.arm / 13, d = 1.8 * m, W0 = alt.fluegel, h = W0.hoehe, S = alt.schwanz, runter = p => p && p.length ? [p[0], p[1] - d, ...p.slice(2)] : p, H = {}, M1 = k.mantel || ["#a3abb1", "#aeb5ba"];
   for (const [n, x] of Object.entries(alt.haltungen)) H[n] = x.kette ? { ...x, kette: x.kette.map(runter) } : x;
   const W = { ...W0, schulter: [W0.schulter[0] + .3 * m, W0.schulter[1] - d + .2 * m], spitze: [W0.spitze[0] * 1.14, W0.spitze[1] - d - h * .22], hoehe: h * .98, ende: .13, bogen: .01 };
-  const gefieder = { farbe(p) { return alt.farbe.call(this, { ...p, y: p.y + d }); } };
+  const gefieder = { farbe(p) { return alt.farbe.call(this, { ...p, y: p.y + d + .5 * m * auf(.62, .76, p.s) }); } };
   /* kurze Beine, schlanker Rumpf, flacher Kopf; Nacken läuft in den Rücken; Flügel lang über den Gabelschwanz hinaus */
   return { kette: alt.kette.map((p, i) => [p[0] - (i === 5 ? .5 * m : i === 6 ? .3 * m : 0), p[1] - d - (i >= 6 ? .5 * m : 0), p[2] * (i > 0 && i < 5 ? .92 : i === 5 ? 1.12 : i === 6 ? 1.05 : .95), p[3]]), plus: alt.plus && alt.plus.map(p => { const q = runter(p); q[1] -= .5 * m; return q; }), haltungen: H,
-    farbe: weiss(mantel(gefieder, W, M1, -.01, .75)),
+    farbe: weiss(mantel(gefieder, W, M1, -.01, .75), true),
     fluegel: { schulter: W.schulter, spitze: W.spitze, hoehe: W.hoehe, ende: W.ende, bogen: W.bogen },
     schwanz: { ort: [S.ort[0], S.ort[1] - d - h * .01], winkel: 0, breite: S.breite * 1.2 },
     offen: { ...spitzig(alt, [1.14, 1.02, 1, .96, .95], 1.3), ort: [alt.offen.ort[0], alt.offen.ort[1] - d, alt.offen.ort[2]] },
