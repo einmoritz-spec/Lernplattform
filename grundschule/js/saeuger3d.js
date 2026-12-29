@@ -49,11 +49,11 @@ precision highp float;in vec3 l,vN,vP,vS;out vec4 o;uniform vec3 uIris,uUm,uRing
 void main(){vec3 N=normalize(vN),V=normalize(uAuge-vP);float s=schat(vS,.004);vec2 g=l.xy-uLid.yz*.24;float r=length(g);
   vec3 c=mix(vec3(.004,.003,.003),uIris*(.7+.5*smoothstep(.60,.42,r)),smoothstep(uLid.w,uLid.w+.05,r));c=mix(c,vec3(.010,.007,.006),smoothstep(.52,.66,r));
   vec3 R=reflect(-V,N);float fr=.04+.6*pow(1.-max(0.,dot(N,V)),5.);vec3 sp=mix(uBoden*.4,uHimmel*1.5,smoothstep(-.2,.5,R.y));vec3 e=c*(uHimmel*1.1+uSF*.5*s+.25)+sp*fr;
-  vec3 re=normalize(cross(vec3(0,1,0),V)),gl=normalize(V+vec3(0,.62,0)+re*.14*sign(dot(re,uSonne)+.01));float gk=dot(N,gl);e+=vec3(1.,.98,.94)*(1.7*smoothstep(.972,.984,gk)+.07*smoothstep(.80,.97,gk));vec3 g2=normalize(V-vec3(0,.45,0)-re*.35);e+=vec3(.5,.48,.42)*.22*smoothstep(.955,.99,dot(N,g2));
+  vec3 re=normalize(cross(vec3(0,1,0),V)),gl=normalize(V+vec3(0,.62,0)+re*.14*sign(dot(re,uSonne)+.01));float gk=dot(N,gl);e+=vec3(1.,.98,.94)*(1.7*smoothstep(.974,.986,gk)+.07*smoothstep(.80,.97,gk));vec3 g2=normalize(V-vec3(0,.45,0)-re*.35);e+=vec3(.5,.48,.42)*.22*smoothstep(.955,.99,dot(N,g2));
   vec3 li=uSF*(max(0.,dot(N,uSonne))*.8+.1)*s+um(N)+fuell(N,V);
   /* Lidspalte: mandelförmig, vorn tiefer. Oberes Lid senkt sich beim Schließen */
-  vec2 m=vec2(l.x*.985-l.y*.17,l.y*.985+l.x*.17);float ob=mix(.60,-.40,uLid.x)*sqrt(max(0.,1.-m.x*m.x*1.45))+.04,un=mix(-.60,-.42,uLid.x)*sqrt(max(0.,1.-m.x*m.x*1.45));float in_=min(ob-m.y,m.y-un);if(abs(m.x)>.83)in_=-.2;
-  e*=mix(.35,1.,smoothstep(.0,.26,ob-m.y));float w=fwidth(in_)+.012;vec3 ra=mix(uUm,uRing,smoothstep(-.20,-.04,in_));ra=mix(ra,ra*2.2,smoothstep(-.10,-.05,in_)*smoothstep(-.01,-.05,in_)*step(m.y,0.)*.5);vec3 hx=ra*li+uSF*.02*s*pow(max(0.,dot(N,normalize(uSonne+V))),18.);
+  vec2 m=vec2(l.x*.985-l.y*.17,l.y*.985+l.x*.17);float ob=mix(.54,-.40,uLid.x)*sqrt(max(0.,1.-m.x*m.x*1.45))+.04,un=mix(-.60,-.42,uLid.x)*sqrt(max(0.,1.-m.x*m.x*1.45));float in_=min(ob-m.y,m.y-un);if(abs(m.x)>.83)in_=-.2;
+  e*=mix(.35,1.,smoothstep(.0,.26,ob-m.y));float w=fwidth(in_)+.012;vec3 ra=mix(uUm,uRing,smoothstep(-.20,-.04,in_));ra=mix(ra,ra*2.2,smoothstep(-.10,-.05,in_)*smoothstep(-.01,-.05,in_)*step(m.y,0.)*1.3);vec3 hx=ra*li+uSF*.02*s*pow(max(0.,dot(N,normalize(uSonne+V))),18.);
   o=vec4(ton(mix(hx,e,smoothstep(-w,w,in_))),1.);}`;
 const V_HAAR = `#version 300 es
 precision highp float;layout(location=0)in vec4 a;layout(location=1)in vec4 b;uniform vec4 uK[3];uniform mat4 uV;uniform vec3 uAuge,uHx;uniform float uZeit;out float f;out vec3 n;void main(){f=a.w;vec3 d=normalize(b.xyz);vec3 q=a.xyz+d*b.w*0.;q+=uHx*vec3(.0,.10,.0)*f*b.w*.12;vec3 p=vec3(dot(uK[0],vec4(q,1)),dot(uK[1],vec4(q,1)),dot(uK[2],vec4(q,1)));vec3 t=vec3(dot(uK[0].xyz,d),dot(uK[1].xyz,d),dot(uK[2].xyz,d));vec3 s=normalize(cross(t,uAuge-p));float w=distance(uAuge,p);p+=s*sign(b.w)*max(.030*(1.-f*.85),w*.00028);n=normalize(cross(s,t));gl_Position=uV*vec4(p,1);}`;
