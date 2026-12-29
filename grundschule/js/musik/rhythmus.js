@@ -40,7 +40,7 @@ window.MusikRhythmus = (() => {
           ${[["silben", "Rhythmussilben"], ["puls", "Grundschlag hören"], ["mehr", "Mehr Bausteine"]].map(([k, n]) => `<button class="ml-chip" data-an="${k}" aria-pressed="${S[k]}">${n}</button>`).join("")}
           ${S.zeilen.length < 3 ? `<button class="knopf" data-tu="dazu">+ Stimme</button>` : ""}
           <button class="knopf" data-tu="voll">${IC.voll}<span>${el.classList.contains("gross") ? "Schließen" : "Groß zeigen"}</span></button>
-          <button class="knopf kl-blatt" data-baustein="${esc(JSON.stringify({ typ: "rhythmuszeile", takt: S.takt, takte: S.takte, bau: S.zeilen[akt].b, eigen: true, silben: S.silben, sicht: S.sicht }))}">${IC.blatt}<span>Aufs Arbeitsblatt</span></button></div>`;
+          <button class="knopf kl-blatt" data-baustein="${esc(JSON.stringify({ typ: "rhythmuszeile", d: { takt: S.takt, takte: S.takte, bau: S.zeilen[akt].b, eigen: true, silben: S.silben, sicht: S.sicht } }))}">${IC.blatt}<span>Aufs Arbeitsblatt</span></button></div>`;
     }
     const zeile = (z, i) => { let l = 0; const n = alle();
       const teile = z.b.map((id, k) => { const s = `<button class="mr-b ${l % S.takt === 0 ? "eins" : ""}" data-weg="${k}" data-z="${i}" style="grid-column:${l + 1}/span ${B[id].d}" aria-label="${B[id].name} entfernen">${kachel(id)}</button>`; l += B[id].d; return s; });

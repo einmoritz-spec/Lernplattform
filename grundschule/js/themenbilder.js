@@ -25,7 +25,7 @@ const DA = {
   //
   // ---------- Musik ----------
   //
-  musik: "bausteine genau-hoeren grundschlag-takt klanggeschichten koerperklaenge lieder-jahr lieder-lernen musik-malen orchester orff stimme",
+  musik: "bach band-welt bausteine begleiten formen genau-hoeren grundschlag-takt instrumente-bauen kanon klanggeschichten koerperklaenge komponisten konzert-theater lieder-jahr lieder-lernen lieder-welt musik-bewegung musik-erzaehlt musik-malen musik-medien musikland-thueringen noten-lesen notenwerte orchester orff sprechverse-rap stimme taenze tanz-erfinden tonleiter-dur-moll vortragszeichen",
   //
   // ---------- Kunst ----------
   //

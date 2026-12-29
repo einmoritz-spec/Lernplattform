@@ -289,7 +289,7 @@ function buchChips(t) {
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
 /* Illustration des Themas (js/themenbilder.js), am Handy der quadratische Ausschnitt; ohne Illustration das alte Bild */
 const illuBild = (il, faul) => `<picture><source media="(max-width:700px)" srcset="${esc(il.q)}"><img src="${esc(il.src)}" alt=""${faul ? ' loading="lazy"' : ""}></picture>`;
-const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : FAECHER[t.fach]?.spaeter ? `<img class="ksymbol" src="bilder/symbol-${t.fach}.svg" alt="" loading="lazy">` : ""}</div>`; };
+const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : FAECHER[t.fach]?.spaeter ? `<img class="ksymbol sym-h" src="bilder/symbol-${t.fach}.svg" alt="" loading="lazy"><img class="ksymbol sym-d" src="bilder/symbol-${t.fach}-dunkel.svg" alt="" loading="lazy">` : ""}</div>`; };
 function karte(t) {
   const gemerkt = Z.merk.includes(themaKey(t));
   return `<a class="karte" href="#/thema/${t.fach}/${t.id}" style="--akzent:var(--${t.fach});--akzent-hell:var(--${t.fach}-hell)">
@@ -2349,12 +2349,12 @@ function binden() {
   $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
   $("#kFaecher").onclick = einstellungenAuf;
   Suche.binden({ Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben });
-  $$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
+  $$(".overlay").forEach(o => o.addEventListener("click", e => { if (o.id === "suche") { if (e.target === o || e.target.classList.contains("such-box")) Suche.zu(); } else if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
 
   document.addEventListener("keydown", e => {
     if (NUR_TAFEL && !["ArrowLeft", "ArrowRight"].includes(e.key)) return; // geteiltes Tafeltool: keine Portal-Kürzel
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
-    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
+    if (e.key === "Escape") { if (offen) { if (offen.id === "suche") Suche.zu(); else offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen?.id === "spielDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); spielBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;
