@@ -18,7 +18,8 @@ function modell(id, art) {
   fertig.set(k, p); p.catch(() => { }); while (fertig.size > 2) fertig.delete(fertig.keys().next().value); return p;
 }
 /* In einer ruhigen Minute alles bereitlegen, was beim ersten Antippen sonst stocken würde: Zeichenprogramme der Grafikkarte und Werkstatt */
-function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => R?.tierProgramm(d.FS)).catch(() => { }); }
+const nahOffen = () => !!document.querySelector("#nah");
+function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => { if (!nahOffen()) for (const f of [d.FELL, d.FS]) if (f) R?.tierProgramm(f); }).catch(() => { }); }
 addEventListener("load", () => setTimeout(() => (window.requestIdleCallback || setTimeout)(() => { try { vorwaermen(); } catch (e) { console.error(e); } }), 3000));
 const artVon = t => t.haltung ? "stand:" + t.haltung : t.z.luft ? "flug" : t.z.nass ? "wasser" : t.m.nur && !/^[skzp]$/.test(t.m.nur) ? "sitz" : "stand";   // sitz: auf dem Ast, Zehen umgreifen ihn
 function vor(t) { if (t?.m?.b && t.z && kann()) modell(t.m.b.n, artVon(t)); if (!R && kann()) setTimeout(() => R || (R = NahBild.neu(document.createElement("canvas"), GROB)), 0); }
