@@ -6,25 +6,25 @@ const { M, v, auf, mi, klemm } = Saeuger3D, $ = i => document.getElementById(i),
 const gl = c.getContext("webgl2", { antialias: true, alpha: false, powerPreference: "high-performance", preserveDrawingBuffer: film }); if (!gl) { $("fehler").textContent = "Dieses Gerät kann die 3D-Ansicht leider nicht zeigen (WebGL 2 fehlt)."; return; }
 /* Einzige Ladestelle */
 /* Art aus der Adresse (#rotfuchs). Veröffentlicht liegen die Daten als Skript mit Base64 daneben (packen.js), sonst als .bin */
-const ART = (location.hash.slice(1).match(/^[a-z0-9-]+$/) || ["waschbaer"])[0]; addEventListener("hashchange", () => location.reload());
+/* #fischotter~wasser: dieselbe Bühne als See */ const [ART, IM_WASSER] = (([, a, w]) => [a || "waschbaer", !!w])(location.hash.slice(1).match(/^([a-z0-9-]+)(~wasser)?$/) || []); addEventListener("hashchange", () => location.reload());
 const hole = id => window.SAEUGER_LISTE ? new Promise((ja, nein) => { const s = document.createElement("script"); s.src = `daten/${id}.js`; s.onload = () => { const t = atob(window.SAEUGER_DATEN[id]), b = new Uint8Array(t.length); for (let i = 0; i < t.length; i++) b[i] = t.charCodeAt(i); ja(b.buffer); }; s.onerror = () => nein(Error(id + " fehlt")); document.head.append(s); }) : fetch(`daten/${id}.bin`).then(r => { if (!r.ok) throw Error(id + " fehlt"); return r.arrayBuffer(); });
-const bin = await hole(ART);
+const bin = await hole(ART), KOPF = JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true)))), WAL = KOPF.bauart === "wal", SCHWIMMT = WAL || KOPF.bauart === "robbe" || (KOPF.wesen.kann || []).includes("schwimmen"), SEE = WAL || IM_WASSER && SCHWIMMT;
 
 /* ---------- Gelände ---------- */
-const PEGEL = -1.5, BREIT = 78; let saat = 7; const zu = () => (saat = saat * 16807 % 2147483647) / 2147483647;
+const PEGEL = -1.5, BREIT = SEE ? 520 : 78, LINKS = SEE ? -150 : 29; let saat = 7; const zu = () => (saat = saat * 16807 % 2147483647) / 2147483647;
 /* Abstand zum Ufer in cm: negativ an Land, positiv im Bach, ab BREIT das andere Ufer. Steht wortgleich im Schattierer (UFER) */
-const ufer = (x, z) => { const k = z + 8, a = k > 0 ? -.011 : .004, s = 29 + a * k * k + 1.3 * Math.sin(z * .11 + .6) + .7 * Math.sin(z * .27), t = 2 * a * k; return (x - s) / Math.sqrt(1 + t * t); };
-const UFER = `float ufer(vec2 p){float k=p.y+8.,a=k>0.?-.011:.004,s=29.+a*k*k+1.3*sin(p.y*.11+.6)+.7*sin(p.y*.27),t=2.*a*k;return (p.x-s)/sqrt(1.+t*t);}`;
+const ufer = (x, z) => { const k = z + 8, a = k > 0 ? -.011 : .004, s = LINKS + a * k * k + 1.3 * Math.sin(z * .11 + .6) + .7 * Math.sin(z * .27), t = 2 * a * k; return (x - s) / Math.sqrt(1 + t * t); };
+const UFER = `float ufer(vec2 p){float k=p.y+8.,a=k>0.?-.011:.004,s=${LINKS.toFixed(1)}+a*k*k+1.3*sin(p.y*.11+.6)+.7*sin(p.y*.27),t=2.*a*k;return (p.x-s)/sqrt(1.+t*t);}`;
 const boden = (x, z) => { const d = ufer(x, z), r = Math.hypot(x, z), land = 1 - auf(-9, 1, d), druben = auf(BREIT - 16, BREIT + 8, d);
   const wellig = .20 * Math.sin(x * .11 + 1) * Math.cos(z * .13) + .13 * Math.sin(x * .07 + z * .17 + 2);
   const weit = auf(55, 170, r) * (2.2 + 2.6 * Math.sin(x * .031 + 1.3) * Math.sin(z * .027 + .5)) + auf(150, 400, r) * 9;
   const saum = Math.exp(-(d + 1) * (d + 1) * .03) * (.55 * Math.sin(x * .31 + z * .23) * Math.sin(z * .37 - x * .12 + 1) + .3 * Math.sin(z * .62 + x * .45));
-  return saum + wellig * Math.max(land, druben) + weit * Math.max(land, druben) - (5.2 * auf(-7, 9, d) + 2.6 * auf(9, 34, d)) * (1 - druben) + druben * 1.6; };
+  return saum + wellig * Math.max(land, druben) + weit * Math.max(land, druben) - (5.2 * auf(-7, 9, d) + 2.6 * auf(9, 34, d) + (SEE ? 38 * auf(12, 90, d) : 0)) * (1 - druben) + druben * 1.6; };
 /* Stelle im flachen Wasser, an die die Vorderpfoten greifen; das Tier steht gut 20 cm dahinter an Land */ /* y: Höhe der tastenden Ballen, knapp über dem Grund; pegel: Wasserspiegel */ const wasser = { x: 34, z: 0, y: Math.max(boden(33, 0) + .4, PEGEL - 2.4), pegel: PEGEL, richt: 0 };
 
 /* ---------- Tier einsetzen ---------- */
 const B = Saeuger3D.bild(gl, bin, { boden }); B.sonne = v.e([.42, .62, .62]); /* warmes Abendlicht */ if (B.sf) B.sf = [B.sf[0] * 1.12, B.sf[1] * 1.0, B.sf[2] * .84];
-const geruest = B.geruest || Saeuger3D.geruest(B.art.gelenke), L = Saeuger3D.leben(film ? 5 : Date.now() % 9999 + 1, { art: B.art, geruest, boden, raum: { x: [-34, 13], z: [-11, 7] }, wasser });
+const geruest = B.geruest || Saeuger3D.geruest(B.art.gelenke), L = Saeuger3D.leben(film ? 5 : Date.now() % 9999 + 1, { art: B.art, geruest, boden, ...(SEE ? { raum: { x: [-52, 52], z: [-26, 20] }, nass: true, pegel: PEGEL } : { raum: { x: [-34, 13], z: [-11, 7] }, wasser }) });
 window.Buehne = { gl, B, L, boden, wasser }; if (B.art && B.art.name) document.title = B.art.name + " in 3D";
 
 /* ---------- Schattierer ---------- */
@@ -138,11 +138,11 @@ const oB = vao(pB, gel.P, gel.D, [["a", 3], ["b", 3]]), oA = vao(pA, gel.P, gel.
 const kugel = (() => { const P = [], D = [], n = 7; for (const [a, b, d] of [[0, 1, 2], [1, 2, 0], [2, 0, 1]]) for (const s of [1, -1]) { const o = P.length / 3; for (let i = 0; i <= n; i++) for (let j = 0; j <= n; j++) { const p = [0, 0, 0]; p[a] = Math.tan((2 * i / n - 1) * Math.PI / 4); p[b] = Math.tan((2 * j / n - 1) * Math.PI / 4); p[d] = s; P.push(...v.e(p)); } for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const k = o + i * (n + 1) + j; D.push(k, k + 1, k + n + 1, k + 1, k + n + 2, k + n + 1); } } return { P: new Float32Array(P), D: new Uint16Array(D) }; })();
 /* x, z, Größe, Höhe zu Breite */
 const STEINE = [[52, -30, 9, .62], [64, -21, 5, .6], [43, -42, 6, .55], [47, 27, 6.5, .55], [35, 37, 4.2, .6], [58, 22, 3.6, .6], [2, 62, 7.5, .5], [-14, 57, 4.4, .55], [70, 8, 7, .6], [-70, 78, 8, .55], [96, -42, 12, .6], [108, -20, 7, .6], [-88, -34, 11, .6], [-76, -46, 6, .6], [66, -78, 12, .55]];
-const oK = vao(pK, kugel.P, kugel.D, [["a", 3]]), nK = viele(pK, oK, STEINE.flatMap(([x, z, g, f]) => [x, boden(x, z) + g * f * .22, z, g, f, zu() * 6.3, zu(), zu()]));
+const oK = vao(pK, kugel.P, kugel.D, [["a", 3]]), nK = viele(pK, oK, STEINE.filter(([x, z]) => boden(x, z) > -12).flatMap(([x, z, g, f]) => [x, boden(x, z) + g * f * .22, z, g, f, zu() * 6.3, zu(), zu()]));
 /* Gras in Büscheln am Rand, Farne dahinter */
 const FREI = (x, z) => x > -66 && x < 38 && z > -27 && z < 30, GRAS = [], LAUB = [], FARN = [];
 for (let n = 0, g = 0; g < 125 && n < 4000; n++) { const w = zu() * 6.283, r = 32 + 150 * Math.pow(zu(), 1.25), x = Math.cos(w) * r - 6, z = Math.sin(w) * r, d = ufer(x, z); if (FREI(x, z) || d > -2.5 && d < BREIT + 1 || Math.sin(x * .06 + 2) * Math.sin(z * .07 + 1) < -.25 + .5 * (zu() - .5)) continue; g++; const h = mi(6, 17, zu()) * mi(.8, 1.25, auf(50, 130, r)), m = 12 + zu() * 14 | 0, f = zu(); for (let i = 0; i < m; i++) { const a = zu() * 6.283, q = Math.sqrt(zu()) * 2.6, gx = x + Math.cos(a) * q, gz = z + Math.sin(a) * q, l = .15 + 1.0 * zu(); GRAS.push(gx, boden(gx, gz) - .2, gz, h * mi(.45, 1.1, zu()), Math.cos(a + zu() - .5) * l, Math.sin(a + zu() - .5) * l, klemm(f * .7 + zu() * .4, 0, 1), mi(.12, .27, zu())); } }
-for (const [x, z, g] of [[-84, -50, 30], [-60, -92, 32], [46, -90, 27], [-112, 14, 36], [-96, 66, 30], [-6, -108, 42], [128, -58, 34], [-128, -62, 40], [118, 62, 34]]) { const m = 10, o = zu() * 6; for (let i = 0; i < m; i++) FARN.push(x, boden(x, z), z, g * mi(.75, 1.1, zu()), o + i / m * 6.283 + zu() * .4, mi(.85, 1.6, zu()), zu(), mi(.75, 1.15, zu())); }
+for (const [x, z, g] of [[-84, -50, 30], [-60, -92, 32], [46, -90, 27], [-112, 14, 36], [-96, 66, 30], [-6, -108, 42], [128, -58, 34], [-128, -62, 40], [118, 62, 34]]) { if (boden(x, z) < PEGEL) continue; const m = 10, o = zu() * 6; for (let i = 0; i < m; i++) FARN.push(x, boden(x, z), z, g * mi(.75, 1.1, zu()), o + i / m * 6.283 + zu() * .4, mi(.85, 1.6, zu()), zu(), mi(.75, 1.15, zu())); }
 for (let n = 0; LAUB.length < 280 * 8 && n < 5000; n++) { const w = zu() * 6.283, r = 125 * Math.sqrt(zu()), x = Math.cos(w) * r - 6, z = Math.sin(w) * r, d = ufer(x, z); if (d > -4 && d < BREIT + 3) continue; const weg = Math.abs(z) < 15 && x > -60 && x < 40; if (weg && zu() < .5) continue; LAUB.push(x, boden(x, z), z, mi(2.2, 3.5, zu()), zu() * 6.283, weg ? mi(.2, .55, zu()) : mi(.3, 1.3, zu()), zu(), 0); }
 const oG = vao(pG, new Float32Array([-1, 0, 1, 0, -.9, .5, .9, .5, 0, 1]), new Uint16Array([0, 1, 2, 1, 3, 2, 2, 3, 4]), [["a", 2]]), nG = viele(pG, oG, GRAS);
 const streif = (n, m, von) => { const P = [], D = []; for (let i = 0; i <= n; i++) for (let j = 0; j <= m; j++) P.push(2 * j / m - 1, mi(von, 1, i / n)); for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) { const a = i * (m + 1) + j; D.push(a, a + 1, a + m + 1, a + 1, a + m + 2, a + m + 1); } return { P: new Float32Array(P), D: new Uint16Array(D) }; };
@@ -181,6 +181,7 @@ const sicht = Buehne.sicht = n => { const [, w, e, r] = SICHT[n]; K.ziel = n ===
 if (film) { Buehne.fertig = true; return; }
 const knopf = (w, t, f) => { const b = document.createElement("button"); b.textContent = t; b.onclick = () => f(b); $(w).append(b); return b; };
 for (const [n, t] of L.taten) knopf("taten", t, () => L.tu(n));
+if (SCHWIMMT && !WAL) knopf("sicht", SEE ? "An Land" : "Ins Wasser", () => { location.hash = ART + (SEE ? "" : "~wasser"); });
 /* Auswahl der Art, wenn mehrere gepackt sind */
 if ((window.SAEUGER_LISTE || []).length > 1) { const s = document.createElement("select"); s.id = "tierart"; s.setAttribute("aria-label", "Tierart"); for (const a of window.SAEUGER_LISTE) s.add(new Option(a.name, a.id, false, a.id === ART)); s.onchange = () => { location.hash = s.value; }; document.body.append(s); }
 let umlauf = false; for (const n in SICHT) knopf("sicht", SICHT[n][0], () => { sicht(n); umlauf = false; bU.setAttribute("aria-pressed", false); });
