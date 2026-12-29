@@ -4,12 +4,13 @@
    Zeichnen: js/szene.js, Feste: js/szene-feste.js, Stile: css/szene.css */
 window.SzeneStart = (() => {
   "use strict";
-  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "voegel", "feste", "spiel"];
+  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"];
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
   function laden() {
     const x = lies(LS) || {}; for (const k of NAMEN) E[k] = x[k] !== false;
     E.ort = Szene.ORTE.some(o => o.id === x.ort) ? x.ort : "";
+    E.menge = x.menge >= 1 && x.menge <= 5 ? Math.round(x.menge) : 3;
     E.aus = Array.isArray(x.aus) ? SzFeste.LISTE.map(l => l[0]).filter(f => x.aus.includes(f)) : [];
   }
   const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(E)); } catch { } };
@@ -49,13 +50,17 @@ window.SzeneStart = (() => {
     ["jahr", "Jahreszeit", "Landschaft, Schnee und Laub", '<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 20c2-5 5-8 9-10"/>'],
     ["blumen", "Blumen", "Wachsen, blühen und verblühen mit dem Kalender", '<circle cx="12" cy="8" r="2"/><path d="M12 6c-1.500-4 1.500-4 0 0M14 8c4-1.500 4 1.500 0 0M10 8c-4-1.500-4 1.500 0 0M12 10v11M12 17c-1-3-3.500-4-6-4 .5 3 3 4.500 6 4.500M12 19c1-2.500 3-3.500 5.500-3.500-.5 2.500-2.500 4-5.500 4"/><circle cx="12" cy="8" r="4.500"/>'],
     ["voegel", "Vögel", "Kommen und gehen mit Monat und Uhrzeit", '<path d="M3 14c4 0 6-1 8-4 1.500-2.500 3.500-4 6-4 1.700 0 2.800 1 3 2.500l2 1-2 1c0 5-4 8.500-9 8.500-3.500 0-6-2-8-5z"/><path d="M8 13.500c2 1.500 5 1.500 7-1"/><path d="M11 19v2.500M14 18.500V21"/><circle cx="17" cy="9" r=".6"/>'],
+    ["tiere", "Säugetiere", "Rehe, Füchse und andere im Wald", '<path d="M8 21v-6M16.500 21v-6.500M8 15c3 .8 6 .6 8.500-.5 1.200-1 1.500-3 .3-4.500L9 10.500 7 5"/><path d="M7 5 3.500 7.500 4 9l3.500-.3L8 15M7 5l.5-3M7 5 9.500 3.500"/>'],
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
   const ORTE = [["", "Zufällig"], ...Szene.ORTE.map(o => [o.id, o.n])];
+  const MENGE = ["Nur ab und zu ein Tier", "Wenige Tiere", "Ein paar Tiere", "Viele Tiere, sie wechseln öfter", "Sehr viele Tiere, ständig kommen neue"];
+  document.addEventListener("input", e => { const i = e.target; if (!i.matches?.("#ewStart [data-szm]")) return; E.menge = +i.value; speichern(); const t = MENGE[E.menge - 1], r = i.closest(".ew-regler"); i.setAttribute("aria-valuetext", t); r.style.setProperty("--p", (E.menge - 1) * 25 + "%"); $("b", r).textContent = E.menge; $("small", r).textContent = t; });
   function einstellungen() {
     const b = $("#ewStart"); if (!b) return;
     b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
       <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}" data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
+      <div class="ew-feste ew-menge"${E.voegel || E.tiere ? "" : " inert"}><p id="ewMenge">Wie viele Tiere?</p><div class="ew-regler" style="--p:${(E.menge - 1) * 25}%"><input type="range" min="1" max="5" step="1" value="${E.menge}" data-szm aria-labelledby="ewMenge" aria-valuetext="${MENGE[E.menge - 1]}"><b>${E.menge}</b><small>${MENGE[E.menge - 1]}</small></div></div>
       <div class="ew-feste"${E.jahr ? "" : " inert"}><p>Welche Landschaft?</p><span class="ew-chips">${ORTE.map(([k, n]) => `<button class="ew-chip ${E.ort === k ? "an" : ""}" data-szo="${k}" aria-pressed="${E.ort === k}">${HAKEN}${n}</button>`).join("")}</span></div>
       <div class="ew-feste"${E.feste ? "" : " inert"}><p>Welche Feste?</p><span class="ew-chips">${SzFeste.LISTE.map(([k, n]) => { const an = !E.aus.includes(k); return `<button class="ew-chip ${an ? "an" : ""}" data-szf="${k}" aria-pressed="${an}">${HAKEN}${n}</button>`; }).join("")}</span></div>`;
   }
