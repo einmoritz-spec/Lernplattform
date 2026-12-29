@@ -33,7 +33,7 @@ art("schellente", {
       default: return n === 32 ? { c: i % 8 < 5 ? "#efeeea" : "#17181a" } : { c: "#1a1a1c" };
     }
   },
-  fluegel: { schulter: [6.8, 4.3], spitze: [-16.4, 4.9], hoehe: 5.2, flanke: .34, dicke: .018, bogen: .02, schulterfedern: 1.3, schirm: .76 },
+  fluegel: { schulter: [6.8, 4.3], spitze: [-16.4, 5.9], hoehe: 5.2, flanke: .34, dicke: .018, bogen: .02, schulterfedern: 1.3, schirm: .76 },
   offen: { ort: [6, 4.8, 4.4], arm: 11.3, hand: 7.3, hs: [12.8, 13.4, 13.2, 12.6, 11.8, 11, 10.3, 9.7, 9.3, 9], breite: 1.1, tiefe: 9.6, nAS: 12, winkel: [8, 84, .8] },
   schwanz: { ort: [-15.4, 3.0], n: 16, laengen: [7.6, 7.5, 7.2, 6.6, 5.8, 4.8], breite: 1.7, ruhe: 14, winkel: -10, dach: .5 },
   schlag: { amp: 48, hub: 6, falte: 28 },

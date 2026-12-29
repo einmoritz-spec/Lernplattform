@@ -33,7 +33,7 @@ art("kolbenente", {
       default: return g === "KD" && n !== 32 ? { c: "#efece6" } : { c: M("#6a5442", "#79634f", i % 4 / 4), saum: ["#836c58", .08] };
     }
   },
-  fluegel: { schulter: [8.0, 5.3], spitze: [-20.6, 6.1], hoehe: 6.0, flanke: .36, dicke: .018, bogen: .02, schulterfedern: 1.1, schirm: .76 },
+  fluegel: { schulter: [8.0, 5.3], spitze: [-20.6, 7.1], hoehe: 6.0, flanke: .36, dicke: .018, bogen: .02, schulterfedern: 1.1, schirm: .76 },
   offen: { ort: [7.2, 6, 5], arm: 14.2, hand: 8.8, hs: [15.6, 16.3, 16.1, 15.4, 14.4, 13.4, 12.6, 11.9, 11.4, 11], breite: 1.3, tiefe: 11.6, nAS: 12, winkel: [8, 84, .8] },
   schwanz: { ort: [-19.4, 4.4], n: 16, laengen: [7, 7, 6.8, 6.2, 5.4, 4.6], breite: 2, ruhe: 14, winkel: -8, dach: .5 },
   schlag: { amp: 44, hub: 6, falte: 32 },

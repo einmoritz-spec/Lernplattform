@@ -36,7 +36,7 @@ art("maeusebussard", {
       default: return { c: M("#5b412e", "#6e513b", i % 4 / 4), saum: ["#9a7c60", .10] };
     }
   },
-  fluegel: { schulter: [5.4, 27], spitze: [-17, -6], hoehe: 11.8, bogen: .05, schulterfedern: 1.1, schirm: .66, ende: .22 },
+  fluegel: { schulter: [5.4, 27], spitze: [-17, -6], aussen: 3.0, hoehe: 11.8, bogen: .05, schulterfedern: 1.1, schirm: .66, ende: .22 },
   offen: { ort: [6, 27.5, 4.5], arm: 25, hand: 11.5, hs: [21, 26.5, 30, 31, 29.5, 26.5, 24, 22.5, 21.5, 21], breite: 2.6, tiefe: 22.5, nAS: 13, winkel: [14, 84, .85], finger: 5, innen: .95 },
   schwanz: { ort: [-9, 7], dach: .5, n: 12, laengen: [21, 21.2, 21.2, 20.8, 20, 19], breite: 4.6, ruhe: 5, winkel: 56 },
   gleiten: { arm: 11, hand: 5, pfeil: -5, pfeilHand: 5, biegung: .10 },
