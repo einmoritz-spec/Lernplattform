@@ -1,3 +1,3 @@
-const E = require("./_enten-gaense.js");
-/* Flügel flach an den Körper, sonst stehen weiße Zacken über dem Rücken; gründeln ja, tauchen nein */
-module.exports = alt => ({ fluegel: E.fluegel(alt, { hoch: .84, spitze: .30, schulter: .08, sf: .8 }), schwinge: E.ruecken(alt), schwanz: E.schwanz(alt, .85, 1.1), d3: { wesen: { gewichte: { tauchen: 0 } } } });
+const G = require("./_gaense-taucher.js");
+/* gerader, aufrechter Hals, keilförmiger Kopf, flacherer Rücken; trompetet häufig */
+module.exports = (alt, kleid, X) => { const S = G.schwan(alt, X, { gerade: 1, warm: "#ebe5d8" }); S.fluegel.bogen = .045; S.d3.wesen.gewichte = { ...S.d3.wesen.gewichte, rufen: 1.4 }; return S; };
