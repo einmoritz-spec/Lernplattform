@@ -555,7 +555,7 @@ function jetztLage(m, u) { const E = m.E?.find(e => u >= e.a && u < e.b); if (!E
 /* Sitzplatz weg (Fach umsortiert, Suche zu): auffliegen statt verschwinden */
 function flucht(m, z) { const f = m.flucht ||= { t: T, x: m.lx ?? z.x, y: m.ly ?? z.y, re: z.re }, u = (T - f.t) / 1000; if (u > 5) return null; return { x: f.x + (f.re ? 1 : -1) * (60 * u + 60 * u * u), y: f.y - 10 - 46 * u - 26 * u * u, fr: "f" + Math.floor(u * takt(m.id) * 1.2 % 1 * 8), re: f.re, rot: -.35, s: z.s, luft: true }; }
 /* Uhr: echte Zeit oder die gestellte (Tests), die dann von dort weiterläuft */
-function uhr(t, B) { const j = Szene.jetzt().getTime(); if (j !== basis) { basis = j; stand = t; } let z = j + (t - stand); if (!B) z = Math.floor(z / 60000) * 60000 + 30000; return z; }
+function uhr(t, B) { const j = Szene.jetzt().getTime(); if (j !== basis) { basis = j; stand = t + Szene.versatz(); } let z = j + (t - stand); if (!B) z = Math.floor(z / 60000) * 60000 + 30000; return z; }
 
 function bauen(s) {
   if (!an || !Szene.E.voegel) return; st = s; index(); einteilen(); const d = s.d, k = [s.breit, s.hoch, s.wl, s.ort, s.jahr, tag(+d)].join(); pfaehleBauen(); if (k !== key) { key = k; besuche.clear(); begegnung?.leeren(); aktive = []; } if (k + st.h.licht.map(v => v.toFixed(2)) !== bauen.a) { bauen.a = k + st.h.licht.map(v => v.toFixed(2)); astBauen(d); }

@@ -183,7 +183,7 @@ const bereit = () => !an() || !!IDX || fehlt;
 /* ---------- Sammlung ---------- */
 function treffer(x, y, r = 8) {
   if (!an() || performance.now() - zuletzt > 1500 && Szene.bewegt()) return null; const w = st.held ? scrollY : 0; let best = null;
-  for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(5, (s.x1 - s.x0) * .1), d = Math.hypot(Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), Math.max(s.y0 + ein - (y + w), 0, y + w - s.y1)); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f || undefined, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: false, bf: s.bild, k: s.k, bild: s.z.b, z: { x: s.z.x, y: s.z.y, re: s.z.re, rot: s.z.rot || 0 }, tiefe: klemm((s.z.y - st.wl) / (st.hoch - st.wl)), untergrund: s.z.rot ? "stamm" : "wiese", m: { b: { n: "tier/" + s.m.name, q: s.m.I.q, L: s.m.I.w }, nur: s.z.rot ? "k" : "" } }; }
+  for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(5, (s.x1 - s.x0) * .1), d = Math.hypot(Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), Math.max(s.y0 + ein - (y + w), 0, y + w - s.y1)); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f || undefined, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: false, bf: s.bild, k: s.k, bild: s.m.blatt.img, haltung: /^(sitzen|liegen|gucken|lauschen)$/.test(s.z.b) ? s.z.b : "ruhe", ganz: s.m.I.f[/^(sitzen|liegen)$/.test(s.z.b) ? s.z.b : "ruhe"], z: { x: s.z.x, y: s.z.y, re: s.z.re, rot: s.z.rot || 0 }, tiefe: klemm((s.z.y - st.wl) / (st.hoch - st.wl)), untergrund: s.z.rot ? "stamm" : "wiese", m: { b: { n: "tier/" + s.m.name, q: s.m.I.q, L: s.m.I.w }, nur: s.z.rot ? "k" : "" } }; }
   return letzter = best;
 }
 const gross = new Map();
