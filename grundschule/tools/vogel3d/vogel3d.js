@@ -163,7 +163,7 @@ precision highp float;in vec3 vN,vP,vC,vS,vO;in float vA;out vec4 o;uniform floa
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){
   vec3 N=normalize(vN),V=normalize(uAuge-vP);if(dot(N,V)<0.&&uArt<1.5)N=-N;float s=schat(vS,.003);vec3 c=vC,H=normalize(uSonne+V);float sp=0.,gl=0.;
-  if(uArt<.5){c*=.78*vA;}
+  if(uArt<.5){c*=.92*mix(.45,1.,vA);s=mix(s,1.,.55);}
   else if(uArt<1.5){/* Horn: Schnabel und Beine, vA kodiert die Länge für Schuppen */
     if(vA>.02&&vA<.98){float y=vA*19.;float r=abs(fract(y)-.5)*2.;c*=mix(.74,1.05,smoothstep(.0,.22,r));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.35);}
     sp=pow(max(0.,dot(N,H)),vA<=.02?38.:20.)*(vA<=.02?.42:.13);gl=.10;
@@ -216,7 +216,7 @@ function stil(A) {
 
 /* ---------- Schnabel und Beine als Netze ---------- */
 /* Schnabel bei x in der Vorlage: Mundspalte y, halbe Breite b, Höhe oben o und unten u. Mundwinkel 2.68, Spitze je nach Länge */
-const horn = (x, H) => { const sp = 3.08 + .85 * H.l, r = max(0, sp - x), q = min(1.06, r / (sp - 2.68)), k = H.kegel, y = 5.56 - .29 * pow(q, 2.6) - H.bogen * .5 * pow(max(0, 1 - q), 2); return { sp, q: 1.6 + 7 * auf(3.12, 2.80, x), y, b: .215 * H.b * mi(1, 1.5, k) * pow(q, mi(.9, .75, k)) + .23 * auf(3.05, 2.62, x) + .006, o: .005 + .117 * H.h * mi(1, 2.7, k) * pow(q, mi(.5, .72, k)), u: max(.004, .004 + H.h * mi(1, 1.7, k) * (.377 * pow(q, 1.3) - .29 * pow(q, 2.6))) }; };
+const horn = (x, H) => { const sp = 3.08 + .85 * H.l, r = max(0, sp - x), q = min(1.06, r / (sp - 2.68)), k = H.kegel, y = 5.56 - .29 * mi(1, .75, k) * pow(q, 2.6) - H.bogen * .5 * pow(max(0, 1 - q), 2); return { sp, q: 1.6 + 7 * auf(3.12, 2.80, x), y, b: .215 * H.b * mi(1, 1.5, k) * pow(q, mi(.9, .75, k)) + .23 * mi(1, .12, k) * auf(3.05, 2.62, x) + .006, o: .005 + .117 * H.h * mi(1, 2.7, k) * pow(q, mi(.5, .72, k)), u: max(.004, .004 + H.h * mi(1, 1.25, k) * (.377 * pow(q, 1.3) - .29 * mi(1, .45, k) * pow(q, 2.6))) }; };
 function schnabelnetz(oben, H, kp) { // Querschnitt läuft vom Ansatz zur Spitze
   const P = [], D = [], N = 22, K = 16, x0 = 2.62, L = horn(3, H).sp - x0 - (oben ? 0 : .04 + H.haken * .10), co = H.oben, cu = H.unten, cr = H.rand || v.mi(co, cu, .5), cs = H.spitze;
   for (let i = 0; i <= N; i++) { const t = i / N, x = x0 + pow(t, .9) * L, s0 = horn(x, H), y0 = s0.y - (oben ? H.haken * .16 * pow(max(0, t - .72) / .28, 2) : 0), quer = H.kreuz * .10 * (oben ? 1 : -1) * pow(max(0, t - .5) / .5, 2), b = s0.b * (i === N ? .3 : 1), h = (oben ? s0.o : s0.u) * (i === N ? .3 : 1), lippe = .030 * auf(3.2, 2.9, x);
