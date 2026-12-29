@@ -1,6 +1,6 @@
-/* Sammlung: Vögel und Pflanzen, die man auf der Startseite antippt, Seite #/sammlung.
-   Die Szene meldet je Gruppe eine Quelle an (js/szene-voegel.js, js/szene-pflanzen.js), hier liegen Tippen, Namensschild, Speichern und die Seite:
-     Sammlung.quelle("vogel" | "pflanze", { ART, treffer, portraet, getippt })
+/* Sammlung: Vögel, Säugetiere und Pflanzen, die man auf der Startseite antippt, Seite #/sammlung.
+   Die Szene meldet je Gruppe eine Quelle an (js/szene-voegel.js, js/szene-tiere.js, js/szene-pflanzen.js), hier liegen Tippen, Namensschild, Speichern und die Seite:
+     Sammlung.quelle("vogel" | "tier" | "pflanze", { ART, treffer, portraet, getippt })
        ART       { kennung: { n Name, l lateinisch, m [Monate] oder t [von, bis] als Monat.Tag, zeit "tag" | "nacht" | "daemmerung", wo, cm oder h Größe in cm,
                    f [["m", "Männchen"], ["w", "Weibchen"]], satz ein Satz zur Art für die Großansicht } }. Kennungen nie umbenennen, daran hängt der Fund.
        treffer(x, y, r)  nächste sichtbare Art im Umkreis r (Fenster) → { id, f, x, y, u, d, vorn } oder null; x, y = Oberkante Mitte, u = Unterkante, d = Abstand (0 = direkt),
@@ -10,7 +10,7 @@
    Gespeichert in gsp.funde (wird abgeglichen): { "vogel:stockente": { e erster Tag, z letzter Tag, n Tage, f ["m"], g 1 = in der Sammlung angesehen } } */
 window.Sammlung = (() => {
   "use strict";
-  const LS = "gsp.funde", ARTEN = { vogel: ["Vögel", "Vogel"], pflanze: ["Pflanzen", "Pflanze"] }, Q = {};
+  const LS = "gsp.funde", ARTEN = { vogel: ["Vögel", "Vogel"], tier: ["Säugetiere", "Säugetier"], pflanze: ["Pflanzen", "Pflanze"] }, Q = {};
   const $ = (s, el = document) => el.querySelector(s), esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`, RECHTS = svg('<path d="m9 6 6 6-6 6"/>');
   const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
@@ -119,8 +119,8 @@ window.Sammlung = (() => {
     const teil = (t, l, k) => l.length ? `<section class="sm-teil">${t ? `<h3>${t}<small>${l.length}</small></h3>` : ""}<div class="sm-raster">${l.map(k).join("")}</div></section>` : "";
     ziel.innerHTML = `<div class="seite sm"><div class="bereich-titel"><h2>Sammlung</h2></div>
       <div class="sm-kopf">${da.length > 1 ? `<div class="sm-wahl">${da.map(a => `<a href="#/sammlung/${a}"${a === art ? ' class="an" aria-current="page"' : ""}>${ARTEN[a][0]}</a>`).join("")}</div>` : ""}<p><b>${hab.length}</b> von ${alle.length} entdeckt</p></div>
-      ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${art === "vogel" ? "einen Vogel" : "eine Pflanze"} an und löse den Namen auf. Dann steht ${art === "vogel" ? "er" : "sie"} hier.</p>`}
-      ${teil(art === "vogel" ? "Gerade unterwegs" : "Gerade zu finden", nun, umriss)}${teil("Zu einer anderen Jahreszeit", spaeter, umriss)}</div>`;
+      ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an und löse den Namen auf. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
+      ${teil(art !== "pflanze" ? "Gerade unterwegs" : "Gerade zu finden", nun, umriss)}${teil("Zu einer anderen Jahreszeit", spaeter, umriss)}</div>`;
     maleAlle(ziel);
     ziel.querySelector(".sm").addEventListener("click", e => { const k = e.target.closest("a.sm-k"); if (!k || e.ctrlKey || e.metaKey) return; e.preventDefault(); const i = decodeURIComponent(k.hash.split("/")[3]); gross(art, i, fund(i), k); });
     /* gesehen: der Punkt im Menü geht weg, „Neu“ bleibt bis zum nächsten Besuch stehen */
@@ -145,7 +145,7 @@ window.Sammlung = (() => {
     el.innerHTML = `<div class="sm-blatt"><button type="button" class="sm-zu" aria-label="Schließen">${svg('<path d="M6 6l12 12M18 6 6 18"/>')}</button>
       <div class="sm-bild">${leinwand(art, id, f0)}${W.length > 1 ? `<div class="sm-wahl klein">${W.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
       <div class="sm-text"><h2>${esc(A.n)}</h2><p class="sm-lat">${esc(A.l || "")}${A.l && groesse ? " · " : ""}${groesse}</p>
-        <div class="sm-jahr" role="img" aria-label="${art === "vogel" ? "Zu sehen" : "Blüht"}: ${spanne(A)}">${MONATE.map((m, i) => `<i class="${s.has(i) ? "an" : ""}${i === h ? " jetzt" : ""}"><span>${m[0]}</span></i>`).join("")}</div>
+        <div class="sm-jahr" role="img" aria-label="${art !== "pflanze" ? "Zu sehen" : "Blüht"}: ${spanne(A)}">${MONATE.map((m, i) => `<i class="${s.has(i) ? "an" : ""}${i === h ? " jetzt" : ""}"><span>${m[0]}</span></i>`).join("")}</div>
         ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun"></div></div></div>`;
     herkunft = woher; document.body.append(el); male($("canvas", el)); $(".sm-zu", el).focus({ preventScroll: true });
     el.addEventListener("click", e => {
