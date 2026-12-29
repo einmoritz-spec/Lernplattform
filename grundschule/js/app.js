@@ -427,15 +427,15 @@ async function zeigeThema(fach, id) {
   const reiter = THEMA_REITER.filter(r => teile.some(s => r[2].includes(s.key)));
   const gemerkt = Z.merk.includes(key), il = window.Themenbild?.von({ fach, id });
   haupt().innerHTML = `
-    <div class="thema-kopf" id="themaKopf">
-      ${il ? `<div class="tbild il">${illuBild(il)}</div>` : `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>`}
+    <div class="thema-kopf${il ? " mit-bild" : ""}" id="themaKopf">
+      ${il ? `<div class="tbild il"><img src="${esc(il.src)}" alt=""></div>` : `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>`}
       <div class="tn-text"><h1>${esc(t.titel)}</h1>
-        <div class="meta">${klChips(t.klassen)}<span class="kurz">${esc(t.kurz)}</span>${buchChips(t)}</div></div>
+        <div class="meta">${klChips(t.klassen)}<span class="kurz">${esc(t.kurz)}</span>${buchChips(t)}</div>
       <div class="aktionen">
         <button data-tip="Stunde planen" aria-label="Stunde planen" class="plan-knopf" id="planKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.500 15.500h5"/></svg><span>Stunde planen</span></button>
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
-      </div>
+      </div></div>
     </div>
     ${t.feld && FELDER[t.feld] ? feldLeiste({ ...t, id }) : ""}
     <div class="mit-leiste thema-seite" id="mitLeiste">
@@ -1358,7 +1358,7 @@ async function zeigeBlaetter(teile) {
   kopf(""); unterleiste(""); const da = nochDa();
   await Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), cssLaden("css/blaetter-uebersicht.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/blaetter-uebersicht.js")]);
   if (da()) await BlaetterUebersicht.zeige(haupt(), { teile, da, themen: Z.index.filter(passtLand), faecher: faecherSichtbar().map(f => [f, fachName(f)]), bereiche: f => FAECHER[f].bereiche,
-    klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (location.hash === "#/blaetter") route(); else location.hash = "#/blaetter"; } });
+    klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (/^#\/blaetter(\/[^/]+\/thema\/.+)?$/.test(location.hash)) route(); else location.hash = "#/blaetter"; } });
 }
 /* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */

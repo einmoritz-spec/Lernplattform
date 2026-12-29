@@ -26,19 +26,33 @@ html.titel-weg .tn-titel{opacity:1;visibility:visible;transform:none}
 .thema-kopf{padding:22px 40px 2px;display:flex;align-items:center;gap:18px}
 .thema-kopf .tbild{width:68px;height:68px;flex:none;border-radius:16px;background:var(--akzent-hell);display:grid;place-items:center;overflow:hidden}
 .thema-kopf .tbild img{max-width:84%;max-height:84%}
-.thema-kopf .tbild.il{width:149px;height:84px}
 .thema-kopf .tn-text{flex:1;min-width:0}
 .thema-kopf h1{margin:0;font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
 .thema-kopf .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:7px}
 .thema-kopf .kurz{color:var(--grau);font-size:14px;line-height:1.35}
-.thema-kopf .aktionen{display:flex;gap:4px;align-self:flex-start;flex:none}
-.thema-kopf .aktionen button{position:relative;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--grau)}
-.thema-kopf .aktionen button:hover{background:var(--flaeche);color:var(--tinte)}
+.thema-kopf .aktionen{display:flex;gap:8px}
+.thema-kopf .aktionen button{position:relative;width:42px;height:40px;border-radius:12px;display:grid;place-items:center;color:var(--tinte)}
 .thema-kopf .aktionen button.an{color:var(--akzent)}
 .thema-kopf .aktionen button.an svg{fill:currentColor}
 .thema-kopf .aktionen svg{width:20px;height:20px}
-.thema-kopf .aktionen button.plan-knopf{width:auto;display:flex;align-items:center;gap:6px;padding:0 12px;font:800 13.5px Nunito,sans-serif;white-space:nowrap}
 .thema-kopf .aktionen .plan-knopf[data-tip]::after{content:none}
+/* Illustration rechts bis an den Rand, zur Schrift hin läuft sie aus. Kein z-index am Kopf: Die Liste der Quellen muss über die Leiste links reichen */
+@media (min-width:701px){
+  .thema-kopf{--bild-b:500px;position:relative;box-sizing:border-box}
+  .thema-kopf.mit-bild{min-height:242px;padding-top:24px;padding-bottom:24px}
+  .thema-kopf .tn-text{position:relative}
+  .thema-kopf.mit-bild .tn-text{flex:0 1 auto;max-width:min(820px,100% - var(--bild-b) + 90px)}
+  .thema-kopf .tbild.il{position:absolute;top:0;right:0;bottom:0;width:var(--bild-b);height:auto;border-radius:0;background:none;-webkit-mask:linear-gradient(to right,transparent,rgba(0,0,0,.25) 14%,#000 42%);mask:linear-gradient(to right,transparent,rgba(0,0,0,.25) 14%,#000 42%)}
+  .thema-kopf.mit-bild h1{font-size:36px}
+  .thema-kopf .meta{gap:11px 12px;margin-top:9px}
+  .thema-kopf .kurz{order:-1;flex-basis:100%;font-size:15.5px;line-height:1.45}
+  .thema-kopf .aktionen{margin-top:17px}
+  .thema-kopf .aktionen button{background:var(--flaeche)}
+  .thema-kopf .aktionen button:hover{background:var(--akzent-hell);color:var(--akzent-text)}
+  .thema-kopf .aktionen button.plan-knopf{width:auto;display:flex;align-items:center;gap:7px;padding:0 16px 0 12px;font:800 14.5px Nunito,sans-serif;white-space:nowrap;background:var(--akzent);color:#fff}
+  .thema-kopf .aktionen button.plan-knopf:hover{filter:brightness(1.07)}
+  html.gs-dunkel .thema-kopf .aktionen button.plan-knopf{color:#12161d}
+}
 /* Themenfeld (z. B. Am und im Wasser): die Themen darin, rollt mit der Seite weg */
 .unterleiste.th-feld{height:auto;flex-wrap:wrap;gap:6px;padding:14px 40px 0;background:none}
 .unterleiste.th-feld .ul-l{min-height:34px;padding:0 13px;border-radius:99px;background:var(--flaeche);font-size:14px}
@@ -78,7 +92,8 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
 }
 @media (min-width:701px) and (max-width:1100px){
   .kopf-zeile:has(.th-reiter) .blatt-chip span{display:none}
-  .thema-kopf{padding:20px 24px 2px}
+  .thema-kopf{--bild-b:min(420px,48vw);padding:20px 24px 2px}
+  .thema-kopf.mit-bild{min-height:220px}.thema-kopf.mit-bild h1{font-size:30px}.thema-kopf.mit-bild .tn-text{max-width:calc(100% - var(--bild-b) + 40px)}
   .unterleiste.th-feld{padding:12px 24px 0}
   .mit-leiste.thema-seite{grid-template-columns:104px minmax(0,1fr);gap:18px;padding:20px 24px 90px 12px}
   .mit-leiste.thema-seite.ohne-leiste{padding-left:24px}
@@ -90,7 +105,6 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
   .th-reiter a{padding:0 9px;font-size:14.5px}.th-reiter a.aktiv::after{left:8px;right:8px}
   .th-reiter .r-lang,.th-reiter small{display:none}.th-reiter .r-kurz{display:inline!important}
   .tn-titel{font-size:13px;padding:0 6px 0 10px}
-  .thema-kopf .aktionen .plan-knopf span{display:none}.thema-kopf .aktionen button.plan-knopf{width:38px;padding:0;justify-content:center}
 }
 @media (min-width:701px) and (max-width:800px){.tn-zurueck{max-width:108px}.th-reiter a{padding:0 7px;font-size:14px}.th-reiter a.aktiv::after{left:6px;right:6px}}
 
@@ -110,19 +124,21 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
   .th-reiter a.aktiv::after,.th-reiter .r-lang,.th-reiter small{display:none}.th-reiter .r-kurz{display:block!important}
   html.thema body{padding-bottom:var(--tn-unten)}
   html.thema :is(.zt-toast,.ab-meldung,.lpm-toast,.rg-zurueck,.arb-wahl){bottom:calc(var(--tn-unten) + 12px)}
-  .thema-kopf{padding:14px 16px 2px;gap:12px;flex-wrap:wrap;align-items:center}
-  .thema-kopf .tbild,.thema-kopf .tbild.il{width:52px;height:52px;border-radius:12px}
-  .thema-kopf .tbild.il{width:60px;height:60px}
-  .thema-kopf h1{font-size:20px;line-height:1.2}
+  .thema-kopf{padding:14px 16px 2px;gap:9px 12px;flex-wrap:wrap}
+  .thema-kopf.mit-bild{padding-top:0}
+  .thema-kopf .tbild{width:52px;height:52px;border-radius:12px}
+  .thema-kopf .tbild.il{flex:none;width:calc(100% + 32px);height:auto;aspect-ratio:9/4;margin:0 -16px 2px;border-radius:0}
   .thema-kopf .tn-text{display:contents}
-  .thema-kopf h1{flex:1 1 0;min-width:0}
-  .thema-kopf .meta{order:3;flex-basis:100%;margin:0;position:relative}
+  .thema-kopf h1{flex:1 1 0;min-width:0;font-size:20px;line-height:1.2}
+  .thema-kopf.mit-bild h1{flex:1 0 100%;font-size:24px}
+  .thema-kopf .meta{flex:1 1 0;min-width:0;margin:0}
   .thema-kopf .kurz{display:none}
-  .thema-kopf .aktionen{gap:0;margin-right:-8px;align-self:center}
-  .thema-kopf .aktionen button,.thema-kopf .aktionen button.plan-knopf{width:38px;height:40px;padding:0;justify-content:center}
+  .thema-kopf .aktionen{gap:0;margin-right:-8px}
+  .thema-kopf .aktionen button,.thema-kopf .aktionen button.plan-knopf{width:38px;height:40px;color:var(--grau)}
+  .thema-kopf .aktionen button.an{color:var(--akzent)}
   .thema-kopf .aktionen .plan-knopf span{display:none}
-  .thema-kopf .chip-gruppe{position:static}
-  .thema-kopf .gruppe-liste{left:0;right:0;width:auto;max-width:none;max-height:55vh}
+  .thema-kopf{position:relative}.thema-kopf .chip-gruppe{position:static}
+  .thema-kopf .gruppe-liste{left:16px;right:16px;width:auto;max-width:none;max-height:45vh}
   .unterleiste.th-feld{height:var(--ul-h,44px);margin:6px 16px 0;padding:0;border-radius:11px;background:var(--akzent-hell)}
   .unterleiste.th-feld .ul-wahl{flex:1;justify-content:space-between}.unterleiste.th-feld .ul-wahl::after{content:none}
   .mit-leiste.thema-seite,.mit-leiste.thema-seite.ohne-leiste{display:block;padding:16px 16px 60px}
