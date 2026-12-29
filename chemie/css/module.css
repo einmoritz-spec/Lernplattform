@@ -92,3 +92,6 @@ html.gs-dunkel .cm { --akz: color-mix(in srgb, var(--farbe, #7c3aed) 62%, #fff);
 .ch-ausgleich input { width: 46px; height: 46px; padding: 0; text-align: center; border: 1.5px solid var(--linie-stark); border-radius: 11px; background: var(--flaeche); color: var(--text); font: 650 18px Inter, sans-serif; }
 .ch-eingabe input.falsch, .ch-ausgleich input.falsch { border-color: var(--rot); }
 .ch-luecke { display: inline-block; width: 30px; height: 26px; border-bottom: 1.5px solid currentColor; }
+
+/* Lange Fachwörter in „Davor/Danach“ am Handy trennen */
+.th-weiter a > span { min-width: 0; hyphens: auto; overflow-wrap: anywhere; }
