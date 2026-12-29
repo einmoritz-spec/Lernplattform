@@ -1,3 +1,2 @@
-/* Tauchente: Schwanz flach, gründelt nicht */
-const T = require("./_tauchvoegel.js");
-module.exports = alt => ({ ...T.heck(alt), ...T.d3(alt, { schlag: 7, wesen: T.WESEN.tauchente }) });
+const E = require("./_enten.js");
+module.exports = (alt, kleid, X) => (E.form(alt, X, { typ: "tauch", m: .69, kopf: [11, 13, 3.35], schnabel: .92, d3: { schlag: 7, wesen: E.WESEN.tauchente } }));

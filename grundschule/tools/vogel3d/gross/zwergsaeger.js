@@ -1,3 +1,2 @@
-/* Säger: jagt tauchend, zügig schwimmend */
-const T = require("./_tauchvoegel.js");
-module.exports = alt => ({ ...T.heck(alt, 6, 1.2), ...T.d3(alt, { wesen: T.WESEN.saeger }) });
+const E = require("./_enten.js");
+module.exports = (alt, kleid, X) => (E.form(alt, X, { typ: "saeger", m: .68, hoch: 1.18, kopf: [11.4, 12.6, 3.3], schnabel: .92, d3: { wesen: E.WESEN.saeger } }));

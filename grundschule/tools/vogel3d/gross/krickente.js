@@ -1,2 +1,2 @@
-const E = require("./_enten-gaense.js");
-module.exports = alt => ({ ...E.kopf(alt), fluegel: E.fluegel(alt), schwinge: E.ruecken(alt), schwanz: E.schwanz(alt), d3: { wesen: E.WESEN } });
+const E = require("./_enten.js");
+module.exports = (alt, kleid, X) => (E.form(alt, X, { m: .64, kopf: [10.5, 12.7, 2.95], schnabel: .95 }));
