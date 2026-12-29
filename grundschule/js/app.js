@@ -90,7 +90,7 @@ function landPruefen() { const an = laenderAn(); if (an.length === 1) Z.land = a
 landPruefen();
 // Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter; abschalten lässt sich jedes Fach unter „Meine Fächer“ (gsp.faecherAus)
 const faecherAus = Faecher.aus, fachAn = Faecher.an, faecherSichtbar = Faecher.sichtbar;
-const fachName = f => (Z.land === "th" && FAECHER[f].nameTh) || (Z.land === "lsa" && FAECHER[f].nameLsa) || FAECHER[f].name;   // Heimat- und Sachkunde (Thüringen), Gestalten (Sachsen-Anhalt)
+const fachName = f => Faecher.name(f, Z.land);   // Heimat- und Sachkunde (Thüringen), Gestalten (Sachsen-Anhalt)
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
 const passtLand = t => fachAn(t.fach) && (!t.laender.length || !!FAECHER[t.fach]?.nur || (Z.land === "alle" ? t.laender.some(landAn) : t.laender.includes(Z.land)));
@@ -333,6 +333,7 @@ function zeigeStart() {
   const zahl = f => Z.index.filter(t => t.fach === f && passtLand(t)).length;
   const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "blaetter", trenn: true }];
   Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden, klassenleben, ladeSkript, sucheAuf });
+  StartVorab.fertig();   // die Vorschau vom Laden stand schon an derselben Stelle
 }
 
 function zeigeFach(fach, bereich, mehr) {
@@ -2252,6 +2253,7 @@ async function route(fensterSchonZu) {
   if (nurAB() && p[0] === "arbeitsblatt") { try { sessionStorage.setItem(NUR_AB + ".ziel", location.hash); } catch { } }
   if (p[0] === "thema" && UMBENANNT[p[1] + "/" + p[2]]) { location.replace("#/thema/" + [UMBENANNT[p[1] + "/" + p[2]], ...p.slice(3)].join("/")); return; }
   const hoehe = window.LP_ZURUECK?.scrollHolen() || 0;
+  if (p[0]) StartVorab.weg();
   document.body.classList.remove("start", "startseite", "gescrollt");
   if (fensterSchonZu !== true) fensterZu();
   if (p[0] !== "thema") ThemaNav.weg();
@@ -2290,7 +2292,7 @@ const DATEN_FEHLEN = `<div class="seite leer">Daten konnten nicht geladen werden
 async function routeZeigen(p) {
   if (!restDa && p[0] !== "arbeitsblatt") {
     const nr = routeNr;
-    try { await ladenRest(); } catch (e) { console.error(e); if (nr === routeNr) haupt().innerHTML = DATEN_FEHLEN; return; }
+    try { await ladenRest(); } catch (e) { console.error(e); if (nr === routeNr) { StartVorab.weg(); haupt().innerHTML = DATEN_FEHLEN; } return; }
     if (nr !== routeNr) return;   // inzwischen weitergeklickt
   }
   if (!p[0]) zeigeStart();
@@ -2481,7 +2483,7 @@ window.Portal = { ladeSkript, cssLaden, themaBilder, zuReiter, hefte: () => Z.he
     skripteLaden(EDITOR_SKRIPTE, zeigeLader("blatt", haupt(), { dunkel: blattDunkel() }), .85).catch(() => { });
   }
   try { await ABSpeicher.init(); } catch {}
-  try { await Promise.all([ladenKern(), zielArt === "blatt" ? null : ladenRest()]); } catch (e) { datenDa(); haupt().innerHTML = DATEN_FEHLEN; return; }
+  try { await Promise.all([ladenKern(), zielArt === "blatt" ? null : ladenRest()]); } catch (e) { datenDa(); StartVorab.weg(); haupt().innerHTML = DATEN_FEHLEN; return; }
   datenDa();
   /* war beim Schließen der App die Tafelansicht (Klassenwerkzeuge) offen, geht es dort weiter */
   try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(history.state, "", offen); } catch { }

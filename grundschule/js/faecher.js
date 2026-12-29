@@ -41,6 +41,8 @@
   window.Faecher = {
     F, ids, aus, an, setze,
     sichtbar: () => { const a = aus(); return ids.filter(f => !a.includes(f)); },
+    /* Name im gewählten Bundesland: Heimat- und Sachkunde (Thüringen), Gestalten (Sachsen-Anhalt) */
+    name: (f, land) => (land === "th" && F[f].nameTh) || (land === "lsa" && F[f].nameLsa) || F[f].name,
     /* { mathe: "Mathematik", … } – alle, auch abgeschaltete: Schon Geplantes behält seinen Namen */
     namen: () => Object.fromEntries(ids.map(f => [f, F[f].name])),
     kurznamen: () => Object.fromEntries(ids.map(f => [f, F[f].kurz || F[f].name])),
