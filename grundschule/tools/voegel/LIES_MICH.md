@@ -10,6 +10,7 @@ node zeigen.js <id> /tmp/x.png            # Ruhe groß, Kopf nah, Flug, von oben
 node zeigen.js <id> /tmp/x.png alle       # alle Einzelbilder, die in die App kommen
 node zeigen.js <id> /tmp/x.png flug       # eine Haltung groß
 node tafel.js /tmp/x.jpg <id> <id> …      # mehrere Arten nebeneinander
+node probe.js /tmp/liste.js                # einzelne Ansichten nach eigener Liste, Aufbau steht in der Datei
 python3 vergleich.py "Aythya fuligula (male)" 6   # Fotos einer Commons-Kategorie als Tafel in /tmp/ref/, nennt auch Unterkategorien
 ```
 
@@ -37,9 +38,16 @@ Maße in cm. Vogel schaut nach +x (rechts), oben +y, zum Betrachter +z. Stehende
 - Abgeleitete Arten: `arten/grundformen.js` hat Vorlagen (`watvogel`, `gans`, `moewe`, `seeschwalbe`, `weihe`, `eule`) und Helfer (`nach` und `skaliert` passen eine vorhandene Art auf eine andere Größe an, `zonen` und `schwingen` färben). Baut eine Datei auf eine andere Art auf, steht oben `/* braucht: <id> <id> */`, dann lädt `laden.js` diese zuerst.
 - Freiwillig: `fluegel.frei` 0..1 wie weit der angelegte Flügel über den Rücken hinausragen darf (Vorgabe .28), `fluegel.aussen` cm: Schwingenspitzen liegen seitlich auf dem Schwanz statt dahinter (Greife), `schnabel.nase` [t, h, Größe] Nasenloch oder `false`, `bein.kralle` Farbe der Krallen, `haken: true` Unterschnabel endet vor dem Haken des Oberschnabels, `zusatz(v, h)` eigene Bauteile (Haube, Schmuckfedern). Schnabelspalt, weicher Rand des Kleingefieders und Zehenglieder macht der Motor von selbst.
 
+## Gefieder, Licht und Eigenleben
+- Der Motor zeichnet das Kleingefieder als feine Fasern, die an der Haut anliegen, verschattet Falten über ein Tiefenbild (`gross` am Netz gibt den Maßstab) und beleuchtet mit Sonne und Himmel. Schwarz glänzt nur bei hohem `glanz` bunt. Farbflecken mit harter Kante wirken durch die Fasern eckig: in `farbe` lieber `weich()` als eine Schwelle nehmen.
+- In jeder Haltung möglich: `plustern` (0 glatt, 1 aufgeplustert), `wind` und `windzeit`, `lid` (0 offen, 1 zu), `schnabel`, `ast: { achse: [x, y, z], r, vor }` (Zehen greifen um einen Ast, `r` in cm). `auge.federring` zeichnet einen Ring aus Federchen.
+- Aufplustern und Schütteln auf der Startseite: `p1 … p3` aus `s0`, bei Schwimmenden `w11 … w13` aus `w0`. `plustere()` in `js/szene-voegel.js` spielt sie ab, Anfang und Ende sind immer das Ruhebild. Bei Kälte (`KALT`) öfter.
+- Aus der Nähe rechnet `js/nah-bild.js` dieselben Bewegungen im Vertex-Shader, `regung()` in `js/nah.js` sagt wann. Wer `VS` oder `FS` in `motor.js` ändert, muss das Heranzoomen mitprüfen, `nah-bild.js` setzt eigenen Code hinein.
+- `FS_TIER` ist der frühere Shader und gilt für die Säugetiere (`new Buehne(px, FS_TIER)`).
+
 ## Zwischenbilder
 Zwischen zwei Haltungen überblendet die App nicht, sie zeigt echte Bilder aus dem Modell: `zwischen.js` biegt eine Haltung in die andere (Hals über Winkel und Längen, Flügel über `halbOffen` in `motor.js`), `bilder.js` legt sie als `ziel~1 … ziel~n` an. `WEGE` nennt für alle Arten Ausgangsbild und Anzahl, `EIGENE` für die Sonderbilder einzelner Arten. Eine Haltung in der Mitte des Wegs gibt `ueber` am Bild an (Kormoran `x0`). Dazu `f0h … f7h` (halbe Flügelschläge ab 42 cm), `a1 … a3` (Flügel anlegen nach der Landung), `s9` (Ansicht von vorn zum Umdrehen).
 Beute: `FISCHT` in `bilder.js` nennt Art und Länge des Fischs, daraus entstehen `y0` bis `y5` und `F0 … F7` (Bedeutung steht dort). In einer Haltung heißt das `fisch: { cm, hin, bei }`.
 
 ## In die App bringen
-`node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (über eine Stunde, eine Art braucht 30 bis 70 Sekunden). Mit `SEITEN=2` lassen sich mehrere Aufrufe mit verschiedenen Arten nebeneinander starten. Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`. Dort steht auch, was für die Auftritte zählt: `see` und `wiese` 0 bis 3, `selten` (1 ab und zu, 2 Glücksfall), `trupp`, für die Küste `kueste` (0 bis 3 für Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel) und `stufe` (1 oft bis 3 selten). `unsicher` nennt Angaben, die nicht in der Quelle stehen, sondern übliche Maße sind.
+`node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (über eine Stunde, eine Art braucht 30 bis 70 Sekunden). Am schnellsten sind vier Aufrufe nebeneinander mit `SEITEN=1` und je einem Viertel der Arten, denn Seiten im selben Browser teilen sich ohne Grafikkarte einen Kern. Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`. Dort steht auch, was für die Auftritte zählt: `see` und `wiese` 0 bis 3, `selten` (1 ab und zu, 2 Glücksfall), `trupp`, für die Küste `kueste` (0 bis 3 für Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel) und `stufe` (1 oft bis 3 selten). `unsicher` nennt Angaben, die nicht in der Quelle stehen, sondern übliche Maße sind.

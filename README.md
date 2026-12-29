@@ -95,6 +95,7 @@ Antippen zeigt nicht mehr gleich den Namen. Die Kamera fährt in gut zwei Sekund
 - Gedreht wird nur mit der Hand. Auf Ästen greifen die Zehen zu und der Bauch liegt tiefer (Auftrag `sitz` in `js/nah-werkstatt.js`).
 - `js/nah-bild.js`: alles in WebGL 2. Die Raumrechnung steht oben in der Datei, sie gilt vom ersten bis zum letzten Bild.
 - `js/nah-werkstatt.js`: Web Worker, der das räumliche Modell aus `tools/voegel/` live rechnet. Deshalb braucht es keine großen Bilder, und die Artdateien dort gehören zur ausgelieferten App (`gemeinsam/offline.js`). Modelle dürfen kein DOM benutzen.
+- Eigenleben aus der Nähe: `regung()` in `js/nah.js` lässt Vögel atmen, blinzeln, sich aufplustern und schütteln und (bei `singt`) singen, der Shader in `js/nah-bild.js` bewegt dafür Lid, Schnabel und Gefieder. Tief verdeckte Federn werden nicht ausgerechnet (`VERDECKT`), der Schatten nur bei jedem dritten Bild.
 - Pflanzen zeichnet `SzPflanzen.gross()` in beliebiger Größe aus derselben Zeichnung.
 - Eine Quelle der Sammlung wird herangezoomt, wenn ihr Treffer `m`, `z`, `bf`, `k`, `bild` (wie in `szene-voegel.js`) oder `p` (wie in `szene-pflanzen.js`) mitliefert. Sonst und auf Geräten ohne WebGL 2 erscheint das alte Namensschild.
 - Stockt es, sinkt die Auflösung von selbst. Bei „wenig Bewegung“ gibt es keine Fahrt.
