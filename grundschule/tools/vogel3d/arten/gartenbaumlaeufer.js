@@ -8,8 +8,8 @@ function bau(T) {
   const { BR, DU, HE, BI, FL, U } = T, fl = { c: DU, basis: T.matt, basislang: .5, spitze: BI, spitzelang: .05 };
   const fleck = (abstand, gross, staerke = .95) => ({ art: "tropfen", farbe: HE, staerke, abstand, gross }), strich = (abstand, staerke) => ({ art: "strich", farbe: HE, staerke, abstand });
   return {
-    gestalt: { rumpf: [1.0, .60, .74], haltung: -4, kopf: .86, hals: [1.9, -1.5], ruecken: .5, kehle: .3, nacken: .2, scheitel: -.04, stirn: -.06, bein: .5, beindicke: .80, zehe: 1.15, kralle: 1.9 },
-    schwanz: { l: 1.55, b: .92, winkel: -62, stufe: .80 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.02, spitz: 0 },
+    gestalt: { rumpf: [1.0, .70, .74], haltung: -4, kopf: .86, hals: [1.9, -1.1], ruecken: .5, kehle: .3, nacken: .2, scheitel: -.04, stirn: -.06, bein: .5, beindicke: .80, zehe: 1.15, kralle: 1.9 },
+    schwanz: { l: 1.55, b: .92, winkel: -62, stufe: .80 }, fluegel: { hoch: -.3, fall: -.2, g: 1.15, l: 1.02, spitz: 0 },
     auge: { r: .90, iris: [40, 24, 16], ring: [86, 66, 50] }, beinfarbe: [156, 124, 102], krallen: [92, 72, 58],
     farben: { ruecken: BR, schulter: BR, buerzel: T.buerzel, oberschwanz: T.buerzel, bauch: U, brust: U, flanke: FL, steiss: T.steiss, hose: FL, halsseite: U, nacken: BR, kopf: BR, scheitel: DU, stirn: DU, kehle: T.kehle || [238, 236, 230], wange: U },
     muster: { ruecken: fleck(.25, 1.05, .8), schulter: fleck(.26, 1.05, .8), nacken: strich(.17, .7), kopf: strich(.19, .45), scheitel: strich(.15, .8), stirn: strich(.2, .3), buerzel: fleck(.27, .95, .55), oberschwanz: false, bauch: false, brust: false, flanke: false, kehle: false, wange: false, halsseite: false, hose: false, steiss: false },
