@@ -12,7 +12,7 @@ export default {
       { art: 'tabelle', kopf: ['Stoff', 'n', 'Geschwindigkeit'], zeilen: [['Vakuum', '1 (genau)', '$2{,}998 \\cdot 10^8$ m/s'], ['Luft', '1,0003', 'fast wie im Vakuum'], ['Wasser', '1,33', '$2{,}25 \\cdot 10^8$ m/s'], ['Kronglas', '1,52', '$1{,}97 \\cdot 10^8$ m/s'], ['Diamant', '2,42', '$1{,}24 \\cdot 10^8$ m/s']] },
       { art: 'mehr', titel: 'Wie man sie gemessen hat', teile: [
         'Ole Rømer bemerkte 1676, dass die Verfinsterungen des Jupitermondes Io verspätet erscheinen, wenn die Erde weiter vom Jupiter entfernt ist. Er schloss: Licht braucht Zeit.',
-        'Hippolyte Fizeau schickte 1849 Licht durch die Lücken eines schnell drehenden Zahnrads zu einem Spiegel in gut 8 km Entfernung. Kam es zurück, wenn gerade ein Zahn in der Lücke stand, blieb es dunkel. Aus Drehzahl und Weg folgte $c$.',
+        'Hippolyte Fizeau schickte 1849 Licht durch die Lücken eines schnell drehenden Zahnrads zu einem Spiegel in gut 8 km Entfernung. Hatte sich bis zur Rückkehr ein Zahn an die Stelle der Lücke gedreht, blieb es dunkel. Aus Drehzahl und Weg folgte $c$.',
         'Seit 1983 ist der Wert von $c$ festgelegt, und das Meter wird daraus abgeleitet.',
       ] },
     ] },
@@ -51,7 +51,7 @@ export default {
         'Vom elektrischen Feld kommt nur die Komponente $E \\cos\\varphi$ durch. Die Intensität wächst mit dem Quadrat der Feldstärke.',
       ] },
       { art: 'mehr', titel: 'Was ist Licht? Eine lange Geschichte', teile: [
-        { art: 'liste', punkte: ['um 1670/1700: Newton beschreibt Licht vor allem als Strom von Teilchen, Huygens als Welle.', '1801: Youngs Doppelspaltversuch zeigt Interferenz und spricht für die Welle.', '1860er Jahre: Maxwell sagt elektromagnetische Wellen voraus, die mit Lichtgeschwindigkeit laufen. Hertz weist sie 1886 bis 1888 nach.', '1905: Einstein erklärt den Photoeffekt mit Lichtquanten. Heute beschreibt die Quantenphysik beides.'] },
+        { art: 'liste', punkte: ['Ende des 17. Jahrhunderts: Newton beschreibt Licht vor allem als Strom von Teilchen, Huygens als Welle.', '1801 bis 1807: Young erklärt Interferenzversuche, auch am Doppelspalt, und stützt damit die Wellentheorie.', '1860er Jahre: Maxwell sagt elektromagnetische Wellen voraus, die mit Lichtgeschwindigkeit laufen. Hertz weist sie 1886 bis 1888 nach.', '1905: Einstein erklärt den Photoeffekt mit Lichtquanten. Heute beschreibt die Quantenphysik beides.'] },
       ] },
     ] },
   ],

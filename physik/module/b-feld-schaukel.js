@@ -21,6 +21,7 @@ export default (el) => sim(el, {
       c.ctx.globalAlpha = 0.55; c.linie(x, y1, x, y2, c.F.tuerkis, 1.5);
       const ym = y1 + (y2 - y1) * 0.82; c.zug([[x, ym + 6 * r], [x - 4.5, ym - 4 * r], [x + 4.5, ym - 4 * r]], c.F.tuerkis, 0, { zu: true, fuell: c.F.tuerkis }); c.ctx.globalAlpha = 1;
     }
+    c.text('Stange: 20 g', mx + halb - 6, unten - 20, { aus: 'right', gr: 12, farbe: c.F.grau, grund: true });
     c.text('B', mx - halb + 8, oben + 20, { fett: true, gr: 15, farbe: c.F.tuerkis, grund: true });
     const x = mx + Math.sin(w.phi) * L, y = ay + Math.cos(w.phi) * L;
     c.linie(mx, ay, mx, ay + L, c.F.grau, 1.5, [4, 4]); c.kreis(mx, ay, 4, c.F.text); c.linie(mx, ay, x, y, c.F.text, 2.5);

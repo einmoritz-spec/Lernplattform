@@ -11,7 +11,7 @@ const lage = (s) => {
 const fz = (c, z, i, x, y, farbe) => { c.text(z, x, y, { farbe, fett: true, aus: 'right' }); c.text(i, x, y + 4, { farbe, fett: true, gr: 10, aus: 'left' }); };
 export default (el) => sim(el, {
   alt: 'Ein Klotz auf einer geneigten Ebene mit Pfeilen für Gewichtskraft, Normalkraft, Hangabtriebskraft und Reibungskraft.', hoehe: 320,
-  regler: [{ id: 'w', name: 'Neigungswinkel', min: 0, max: 45, schritt: 1, wert: 20, einheit: '°' }, { id: 'mh', name: 'Haftreibungszahl', min: 0.1, max: 0.9, schritt: 0.05, wert: 0.5 }, { id: 'mg', name: 'Gleitreibungszahl', min: 0.05, max: 0.9, schritt: 0.05, wert: 0.35 }],
+  regler: [{ id: 'w', name: 'Neigungswinkel', min: 0, max: 45, schritt: 1, wert: 20, text: (v) => `${v}°` }, { id: 'mh', name: 'Haftreibungszahl', min: 0.1, max: 0.9, schritt: 0.05, wert: 0.5 }, { id: 'mg', name: 'Gleitreibungszahl', min: 0.05, max: 0.9, schritt: 0.05, wert: 0.35 }],
   geaendert: (s, id) => { if (id === 'mh' && s.mg > s.mh) s.regler('mg', { wert: s.mh }); if (id === 'mg' && s.mg > s.mh) s.regler('mh', { wert: s.mg }); },
   anzeige: (s) => { const l = lage(s); return [['Hangabtrieb', `${de(l.FH, 1)} N`], [l.rutscht ? 'Gleitreibung' : 'Haftreibung', `${de(l.FR, 1)} N`], ['Beschleunigung', `${de(Math.max(0, l.b), 2)} m/s²`]]; },
   zeichne(c, s) {

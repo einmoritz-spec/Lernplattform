@@ -27,7 +27,7 @@ export default (el) => sim(el, {
       c.linie(x0, y, x0 + br, y, F.grau, 1); c.linie(x0, y - 28, x0, y + 28, F.grau, 1.5);
       c.zug(Array.from({ length: 401 }, (_, j) => (j / 400) * Math.min(TM, s.t)).map((u) => [x0 + (u / TM) * br, y - 26 * lage(s, u + ab)[i]]), farbe, 2);
     });
-    for (let u = 0; u <= TM; u += 2) c.text(de(u + Math.round(ab)), x0 + (u / TM) * br, c.h - 26, { gr: 11, farbe: F.grau });
+    for (let u = Math.ceil(ab / 2) * 2; u <= ab + TM; u += 2) c.text(de(u), x0 + ((u - ab) / TM) * br, c.h - 26, { gr: 11, farbe: F.grau });
     c.text('t in s', c.b - 8, c.h - 9, { gr: 12, farbe: F.grau, aus: 'right' });
   },
 });

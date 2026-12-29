@@ -4,7 +4,7 @@ import { de } from '../../gemeinsam/nawi/js/kern.js';
 const TM = 4;
 export default (el) => sim(el, {
   alt: 'Ein Punkt läuft auf einem Kreis, seine Höhe wird als Sinuskurve über der Zeit aufgetragen.', hoehe: 230, lauf: 'gleich', tempo: 0.5,
-  regler: [{ id: 'A', name: 'Amplitude', min: 1, max: 5, schritt: 0.5, wert: 4, einheit: 'cm' }, { id: 'T', name: 'Periodendauer', min: 1, max: 4, schritt: 0.5, wert: 2, einheit: 's' }, { id: 'p', name: 'Startphase φ₀', min: 0, max: 360, schritt: 15, wert: 0, einheit: '°' }],
+  regler: [{ id: 'A', name: 'Amplitude', min: 1, max: 5, schritt: 0.5, wert: 4, einheit: 'cm' }, { id: 'T', name: 'Periodendauer', min: 1, max: 4, schritt: 0.5, wert: 2, einheit: 's' }, { id: 'p', name: 'Startphase φ₀', min: 0, max: 360, schritt: 15, wert: 0, text: (v) => `${v}°` }],
   anzeige: (s) => { const t = s.t % TM, ph = (360 * t) / s.T + s.p; return [['Zeit (halbes Tempo)', `${de(t, 1)} s`], ['Phase', `${de(ph % 360, 0)}°`], ['Elongation', `${de(s.A * Math.sin((ph * Math.PI) / 180), 1)} cm`]]; },
   zeichne(c, s) {
     const F = c.F, t = s.t % TM, R = Math.min(c.b * 0.14, 66), mx = R + 10, my = 110, k = R / 5, r = s.A * k;

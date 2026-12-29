@@ -76,7 +76,7 @@ export default {
       ],
       mittel: [
         { frage: 'Warum leitet reines Silicium bei Zimmertemperatur viel schlechter als Kupfer?', richtig: 'Es hat viel weniger bewegliche Ladungsträger.', falsch: ['Seine Atome haben gar keine Elektronen.', 'Seine Elektronen sind positiv geladen.'] },
-        { frage: 'Ein Phosphoratom wird in den Siliciumkristall eingebaut. Warum entsteht ein freies Elektron?', richtig: 'Nur vier seiner fünf Außenelektronen werden für Bindungen gebraucht.', falsch: ['Das Phosphoratom gibt eines seiner Protonen ab.', 'Das Phosphoratom bricht die Bindung zweier Nachbarn auf.'] },
+        { frage: 'Ein Phosphoratom wird in den Siliciumkristall eingebaut. Warum entsteht ein freies Elektron?', richtig: 'Nur vier seiner fünf Außenelektronen werden für Bindungen gebraucht.', falsch: ['Das Phosphoratom gibt eines seiner Protonen ab, ein Elektron bleibt übrig.', 'Das Phosphoratom bricht durch seine Größe die Bindung zweier Nachbaratome auf.'] },
         { frage: 'In welche Richtung wandern die Löcher, wenn man eine Spannung anlegt?', richtig: 'zum Minuspol', falsch: ['zum Pluspol', 'Sie bleiben an ihrem Platz.'], erkl: 'Elektronen springen nach und nach Richtung Pluspol, die Lücke wandert dabei entgegengesetzt.' },
         { frage: 'Welche Bauteile nutzen aus, dass sich die Zahl der Ladungsträger im Halbleiter ändern lässt?', richtig: ['Heißleiter', 'Fotowiderstand'], falsch: ['Kupferdraht', 'Porzellanisolator'] },
         { frage: 'Ein p-Halbleiter enthält Löcher als Mehrheit. Wie ist der Kristall insgesamt geladen?', richtig: 'gar nicht, er ist neutral', falsch: ['positiv', 'negativ'], warum: { positiv: 'Die Boratome haben auch ein Proton weniger als Silicium.' } },

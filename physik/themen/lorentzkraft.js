@@ -76,7 +76,7 @@ export default {
     { titel: 'Drehende Flüssigkeit', frage: 'Was macht ein Magnet mit bewegten Ionen?',
       material: ['flache Glasschale', 'starker Scheibenmagnet', 'Ring aus blankem Kupferdraht', 'Kupfernagel oder Kupferdrahtstück für die Mitte', 'Lösung aus Bittersalz in Wasser', '4,5-V-Batterie, Kabel', 'etwas Pfeffer'],
       sicherheit: 'Batterie nicht kurzschließen, die Elektroden dürfen sich nicht berühren. Lösung nicht trinken, Magnete von Kleinkindern fernhalten.',
-      schritte: ['Stelle die Schale auf den Magneten.', 'Lege den Ring an den Rand, stelle den Stift in die Mitte und fülle die Lösung ein.', 'Streue Pfeffer darauf und schließe die Batterie an.', 'Polt die Batterie um, dann drehe den Magneten um.'],
+      schritte: ['Stelle die Schale auf den Magneten.', 'Lege den Ring an den Rand, stelle das Kupferstück in die Mitte und fülle die Lösung ein.', 'Streue Pfeffer darauf und schließe die Batterie an.', 'Polt die Batterie um, dann drehe den Magneten um.'],
       beobachtung: 'Nach kurzer Zeit dreht sich die Flüssigkeit langsam um die Mitte. An den Elektroden entstehen wenige Gasbläschen, und die Lösung kann sich leicht bläulich färben. Umpolen oder Drehen des Magneten kehrt den Drehsinn um.',
       auswertung: ['Die Ionen wandern zwischen Mitte und Rand, quer zum senkrechten Feld des Magneten. Die Lorentzkraft lenkt positive und negative Ionen zur selben Seite, weil sie entgegengesetzt laufen. Sie nehmen das Wasser mit.'] },
   ],
@@ -116,7 +116,7 @@ export default {
     { id: 'rechnen', titel: 'Kraft und Radius', text: 'Rechnen mit Lorentzkraft und Kreisbahn',
       leicht: [
         () => { const v = z.aus([2, 3, 4, 5, 8]), B = z.aus([10, 20, 50, 100, 200]); const f = e * v * 1e6 * B * 1e-3 * 1e15; return { art: 'zahl', frage: `Ein Elektron fliegt mit ${v} · 10⁶ m/s senkrecht durch ein Feld von ${B} mT. Wie groß ist der Betrag der Lorentzkraft (in 10⁻¹⁵ N)?`, sym: 'F_L', wert: f, einheit: '· 10⁻¹⁵ N', st: 2, fallen: [{ wert: f * 1000, hinweis: 'mT in Tesla umrechnen.' }], weg: ['$F_L = e v B$', `$F_L = 1{,}602 \\cdot 10^{-19} \\cdot ${v} \\cdot 10^6 \\cdot ${tz(B / 1000)}\\,\\text{N} = ${tz(f, 2)} \\cdot 10^{-15}\\,\\text{N}$`] }; },
-        { frage: 'Wovon hängt der Radius r = mv/(|q|B) so ab, dass er größer wird?', richtig: ['größere Masse', 'größere Geschwindigkeit'], falsch: ['größere Ladung', 'größere Flussdichte'] },
+        { frage: 'Was macht den Kreisradius r = mv/(|q|B) größer?', richtig: ['größere Masse', 'größere Geschwindigkeit'], falsch: ['größere Ladung', 'größere Flussdichte'] },
         { frage: 'Welche Gleichung beschreibt die Kreisbahn im Magnetfeld?', richtig: '|q|vB = mv²/r', falsch: ['|q|E = mv²/r', '|q|vB = mg', '|q|U = mv²/r'] },
       ],
       mittel: [

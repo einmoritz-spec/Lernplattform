@@ -22,7 +22,7 @@ export default (el) => sim(el, {
     const p = [], t0 = s.b > 0 ? (Math.floor(lauf / spanne) * spanne) / (s.b * C) : s.t;
     for (let i = 0; i <= 200; i++) { const t = t0 + ((s.t - t0) * i) / 200; p.push([start + s.b * C * (t - t0), y0 + HOCH - 7 - zickzack((w * t * C) / HOCH) * (HOCH - 14)]); }
     c.zug(p, c.F.orange, 2, { strich: [5, 4] });
-    uhr(x, y0, w * weg, 22);
+    uhr(x, y0, w * weg, 22 * w); // die Spiegel sind in Flugrichtung verkürzt
     if (s.b > 0) c.pfeil(x - 20, 362, x + 24, 362, c.F.blau);
   },
 });

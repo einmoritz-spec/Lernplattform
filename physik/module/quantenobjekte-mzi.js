@@ -4,7 +4,7 @@ import { de } from '../../gemeinsam/nawi/js/kern.js';
 const p1 = (s) => (s.w ? 0.5 : Math.cos((s.phi * Math.PI) / 360) ** 2);
 export default (el) => sim(el, {
   alt: 'Mach-Zehnder-Interferometer mit zwei Strahlteilern, zwei Spiegeln und zwei Detektoren.', hoehe: 310, lauf: 'gleich',
-  regler: [{ id: 'phi', name: 'Phasenverschiebung im unteren Weg', min: 0, max: 360, schritt: 15, wert: 0, einheit: '°' }],
+  regler: [{ id: 'phi', name: 'Phasenverschiebung im unteren Weg', min: 0, max: 360, schritt: 15, wert: 0, text: (v) => `${v}°` }],
   schalter: [{ id: 'w', name: 'Wege markieren (Weginformation)', wert: false }],
   start: (s) => { s.n1 = 0; s.n2 = 0; s.tt = 0; s.ziel = 0; s.rest = 0; },
   geaendert: (s) => { s.n1 = 0; s.n2 = 0; },
@@ -16,8 +16,8 @@ export default (el) => sim(el, {
   anzeige: (s) => { const n = (s.n1 || 0) + (s.n2 || 0); return [['Photonen', de(n)], ['Anteil Detektor 1', n ? `${de((100 * s.n1) / n, 0)} %` : '0 %'], ['Vorhersage', `${de(100 * p1(s), 0)} %`]]; },
   zeichne(c, s) {
     const F = c.F, a = 72, b = c.b - 92, o = 64, u = 214;
-    const teiler = (x, y) => c.linie(x - 13, y - 13, x + 13, y + 13, F.tuerkis, 6);
-    const spiegel = (x, y) => c.linie(x - 13, y - 13, x + 13, y + 13, F.text, 5);
+    const teiler = (x, y) => c.linie(x - 13, y + 13, x + 13, y - 13, F.tuerkis, 6);
+    const spiegel = (x, y) => c.linie(x - 13, y + 13, x + 13, y - 13, F.text, 5);
     const weg = s.w ? [F.blau, F.braun] : [F.rot, F.rot];
     c.linie(14, u, a, u, F.rot, 2.5);
     c.zug([[a, u], [a, o], [b, o]], weg[0], 2.5); c.zug([[a, u], [b, u], [b, o]], weg[1], 2.5);

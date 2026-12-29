@@ -19,16 +19,16 @@ export default (el) => sim(el, {
     const x0 = 112, b = c.b - x0 - 8, X = (u) => x0 + (u / TM) * b, ym = ende + h / 2 - y; // Kurve auf Höhe der Körpermitte
     const Y = (cm) => my - cm * k;
     c.linie(fx - 30, my + ym, x0 + b, my + ym, F.grau, 1, [4, 4]);
-    for (let u = 0; u <= TM; u++) { c.linie(X(u), Y(10) + ym, X(u), Y(-10) + ym, F.fein, 1); c.text(`${u}`, X(u), Y(-10) + ym + 12, { gr: 11, farbe: F.grau }); }
+    const ab = Math.max(0, t - TM); // das Fenster läuft mit, die Zeitmarken auch
+    for (let u = Math.ceil(ab); u <= ab + TM; u++) { c.linie(X(u - ab), Y(10) + ym, X(u - ab), Y(-10) + ym, F.fein, 1); c.text(`${u}`, X(u - ab), Y(-10) + ym + 12, { gr: 11, farbe: F.grau }); }
     for (const v of [-10, 10]) c.text(de(v), x0 - 5, Y(v) + ym, { gr: 11, farbe: F.grau, aus: 'right' });
     c.linie(x0, Y(10) + ym, x0, Y(-10) + ym, F.grau, 1.5);
-    const ab = Math.max(0, t - TM);
     c.zug(Array.from({ length: 181 }, (_, i) => (i / 180) * TM).map((u) => [X(u), Y(s.A * Math.cos(w * (u + ab))) + ym]), F.violett, 2);
     const u = Math.min(t, TM); c.linie(fx + br / 2, y + ym, X(u), y + ym, F.fein, 1); c.kreis(X(u), Y(s.A * q) + ym, 6, F.violett);
     c.text('y in cm', x0 + 4, 14, { gr: 12, farbe: F.grau, aus: 'left' });
     c.text('t in s', c.b - 8, Y(-10) + ym + 27, { gr: 12, farbe: F.grau, aus: 'right' });
     const L = c.b - 150;
-    [['Spannenergie', q * q, F.tuerkis], ['Bewegung', 1 - q * q, F.blau]].forEach(([n, a, farbe], i) => {
+    [['Feder + Höhe', q * q, F.tuerkis], ['Bewegung', 1 - q * q, F.blau]].forEach(([n, a, farbe], i) => {
       const yy = c.h - 40 + i * 24;
       c.text(n, 8, yy, { gr: 12, aus: 'left' });
       c.kasten(120, yy - 8, L, 16, F.grund); c.kasten(120, yy - 8, L * a, 16, farbe);

@@ -57,6 +57,7 @@ export default {
       auswertung: ['Die Teilchen sind negativ, denn sie werden zur positiven Platte gezogen. Lies einen Punkt $(x|y)$ ab und vergleiche mit $y = \\frac{U_y}{4 d U_B} x^2$. Kleine Abweichungen entstehen, weil das Feld am Plattenrand nicht homogen ist.'] },
     { titel: 'Modellversuch mit der schiefen Ebene', frage: 'Warum entsteht eine Parabel?',
       material: ['Brett, etwa 60 cm mal 40 cm, leicht schräg gestellt', 'Stahlkugel', 'kurze Rinne zum Anrollen', 'Kohlepapier und weißes Papier'],
+      sicherheit: 'Fange die Stahlkugel unten auf, damit niemand auf ihr ausrutscht.',
       schritte: ['Lege weißes Papier und darauf Kohlepapier mit der Farbe nach unten auf das Brett.', 'Lass die Kugel aus der Rinne waagerecht auf die schräge Fläche rollen.', 'Wiederhole mit größerer Anlaufhöhe und mit steilerem Brett.'],
       beobachtung: 'Die Spur ist parabelförmig gebogen. Bei schnellerer Kugel ist sie flacher, bei steilerem Brett stärker gekrümmt. Durch Reibung weicht sie etwas von der idealen Parabel ab.',
       auswertung: ['Quer wirkt eine konstante Kraft, längs keine. Die schnellere Kugel entspricht einer größeren Beschleunigungsspannung, das steilere Brett einer größeren Ablenkspannung.'] },
@@ -66,7 +67,7 @@ export default {
     { titel: 'Elektronenvolt', text: '1 eV = $1{,}602 \\cdot 10^{-19}$ J ist eine Einheit der Energie.' },
     { titel: 'Querfeld', text: 'Gleichförmig in Startrichtung, gleichmäßig beschleunigt quer dazu. Die Bahn ist eine Parabel.' },
     { titel: 'Richtung', text: 'Positive Teilchen werden zur negativen Platte abgelenkt, Elektronen zur positiven.' },
-    { titel: 'Nach gleicher Beschleunigung', text: '$y = \\frac{U_y x^2}{4 d U_B}$ hängt weder von Masse noch von Ladung ab.' },
+    { titel: 'Nach gleicher Beschleunigung', text: '$y = \\frac{U_y x^2}{4 d U_B}$: Der Betrag der Ablenkung hängt weder von Masse noch von Ladung ab, nur die Richtung vom Vorzeichen.' },
   ],
   uebungen: [
     { id: 'beschleunigen', titel: 'Beschleunigen', text: 'Energie, Geschwindigkeit, Elektronenvolt',
@@ -82,7 +83,7 @@ export default {
         () => { const k = z.aus([2, 5, 8, 25]); return { art: 'zahl', frage: `Wie viel Joule sind ${k} keV? Gib das Ergebnis in 10⁻¹⁶ J an.`, sym: 'W', wert: k * 1000 * e * 1e16, einheit: '· 10⁻¹⁶ J', st: 2, fallen: [{ wert: (k * 1000 * e * 1e16) / 1000, hinweis: 'k steht für 1000.' }], weg: [`$${k}\\,\\text{keV} = ${tz(k * 1000)} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = ${tz(k * 1.602, 2)} \\cdot 10^{-16}\\,\\text{J}$`] }; },
       ],
       schwer: [
-        () => { const U = z.aus([100, 200, 400]), k = z.aus([4, 9, 16]); return { art: 'zahl', frage: `Ein Elektron hat nach ${de(U)} V die Geschwindigkeit ${de(v6(U), 2)} · 10⁶ m/s. Wie schnell ist es nach der ${k}-fachen Spannung (in 10⁶ m/s)? Rechne, ohne e und die Masse zu benutzen.`, wert: v6(U) * Math.sqrt(k), einheit: '· 10⁶ m/s', st: 2, fallen: [{ wert: v6(U) * k, hinweis: 'v wächst mit der Wurzel aus der Spannung.' }], weg: ['$v \\sim \\sqrt{U}$', `$v_2 = \\sqrt{${k}} \\cdot ${tz(v6(U), 2)} \\cdot 10^6\\,\\text{m/s} = ${tz(v6(U) * Math.sqrt(k), 2)} \\cdot 10^6\\,\\text{m/s}$`] }; },
+        () => { const U = z.aus([100, 200]), k = z.aus([4, 9]); return { art: 'zahl', frage: `Ein Elektron hat nach ${de(U)} V die Geschwindigkeit ${de(v6(U), 2)} · 10⁶ m/s. Wie schnell ist es nach der ${k}-fachen Spannung (in 10⁶ m/s)? Rechne, ohne e und die Masse zu benutzen.`, wert: v6(U) * Math.sqrt(k), einheit: '· 10⁶ m/s', st: 2, fallen: [{ wert: v6(U) * k, hinweis: 'v wächst mit der Wurzel aus der Spannung.' }], weg: ['$v \\sim \\sqrt{U}$', `$v_2 = \\sqrt{${k}} \\cdot ${tz(v6(U), 2)} \\cdot 10^6\\,\\text{m/s} = ${tz(v6(U) * Math.sqrt(k), 2)} \\cdot 10^6\\,\\text{m/s}$`] }; },
         () => { const U = z.aus([200, 400, 500]), d = z.aus([2, 4, 5]); const v = v6(U) * 1e6, t = (2 * (d / 100)) / v * 1e9; return { art: 'zahl', frage: `Ein Elektron startet an der negativen Platte aus der Ruhe und läuft zur ${d} cm entfernten positiven Platte (U = ${U} V). Wie lange dauert das in ns?`, sym: 't', wert: t, einheit: 'ns', st: 2, fallen: [{ wert: t / 2, hinweis: 'Das Elektron hat die Endgeschwindigkeit nicht von Anfang an. Die mittlere Geschwindigkeit ist v/2.' }], weg: [`Endgeschwindigkeit: $v = \\sqrt{2eU/m_e} = ${tz(v / 1e6, 2)} \\cdot 10^6\\,\\text{m/s}$`, 'Gleichmäßig beschleunigt: $d = \\frac{v}{2} t$', `$t = \\frac{2 d}{v} = ${tz(t, 2)}\\,\\text{ns}$`] }; },
         { art: 'offen', frage: 'Begründe, warum man die Endgeschwindigkeit im Längsfeld auch dann mit ½mv² = |q|U berechnen kann, wenn das Feld nicht homogen ist, die Bewegungsgleichungen der gleichmäßigen Beschleunigung aber nicht.', muster: 'Die Spannung ist definiert als Arbeit je Ladung. Die Arbeit zwischen zwei Punkten ist daher immer q U, egal wie das Feld dazwischen aussieht. Die Gleichungen s = ½at² und v = at setzen dagegen eine konstante Kraft voraus, die es nur im homogenen Feld gibt.', punkte: ['Arbeit = q·U für jedes elektrostatische Feld', 'Energieerhaltung', 'Kinematikgleichungen brauchen konstante Beschleunigung'] },
       ] },

@@ -32,13 +32,15 @@ function linien(halb, xm, ym) {
   }
   return cache.get(key);
 }
-const B = (s) => (MU0 * (s.kern === 'eisen' ? 500 : 1) * s.N * s.I) / (s.l / 100);
+const SATT = 1.8; // Eisen sättigt, darüber wächst B kaum noch
+const roh = (s) => (MU0 * (s.kern === 'eisen' ? 500 : 1) * s.N * s.I) / (s.l / 100);
+const B = (s) => Math.max(-SATT, Math.min(SATT, roh(s)));
 export default (el) => sim(el, {
   alt: 'Längsschnitt durch eine stromdurchflossene Spule mit Feldlinien. Innen verlaufen sie parallel.',
   hoehe: (b) => Math.max(250, Math.min(340, b * 0.55)),
   wahl: [{ id: 'kern', name: 'Kern', werte: { luft: 'Luft', eisen: 'Eisen (μr = 500)' }, wert: 'luft' }],
   regler: [{ id: 'I', name: 'Stromstärke I', min: -3, max: 3, schritt: 0.5, wert: 2, einheit: 'A' }, { id: 'N', name: 'Windungszahl N', min: 100, max: 1000, schritt: 100, wert: 500 }, { id: 'l', name: 'Spulenlänge l', min: 20, max: 60, schritt: 5, wert: 40, einheit: 'cm' }],
-  anzeige: (s) => { const b = Math.abs(B(s)); return [['Flussdichte im Inneren', b >= 0.1 ? `${de(b, 2)} T` : `${de(b * 1000, 2)} mT`], ['Nordpol', s.I > 0 ? 'rechts' : s.I < 0 ? 'links' : 'kein Feld']]; },
+  anzeige: (s) => { const b = Math.abs(B(s)); return [['Flussdichte im Inneren', Math.abs(roh(s)) > SATT ? `etwa ${de(SATT)} T (gesättigt)` : b >= 0.1 ? `${de(b, 2)} T` : `${de(b * 1000, 2)} mT`], ['Nordpol', s.I > 0 ? 'rechts' : s.I < 0 ? 'links' : 'kein Feld']]; },
   zeichne(c, s) {
     const k = Math.min(c.h / 5.2, c.b / 7.2), mx = c.b / 2, my = c.h / 2, halb = (s.l / 60) * 2.3, P = (x, y) => [mx + x * k, my - y * k];
     if (s.kern === 'eisen') { c.ctx.globalAlpha = 0.45; c.kasten(mx - (halb + 0.15) * k, my - 0.82 * k, (2 * halb + 0.3) * k, 1.64 * k, c.F.metall); c.ctx.globalAlpha = 1; }

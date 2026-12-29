@@ -6,8 +6,20 @@
 @keyframes sz-zieh{from{transform:translateX(-3%)}to{transform:translateX(3%)}}
 .sz-korn{opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
 
+/* Landschaft blendet ein, sobald sie gezeichnet ist */
+#szHimmel>:is(.sz-ge,.sz-wo,.sz-la){opacity:0;transition:opacity .7s}
+#szHimmel.da>:is(.sz-ge,.sz-wo,.sz-la){opacity:1}
+/* Tablet und Handy: kein Milchglas (kostet bei fallendem Schnee jedes Bild), dafür etwas dichtere Flächen */
+@media (pointer:coarse){
+  body.sz :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a,.st-wk),body.sz .knoepfe::before,body.sz #kMenue{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  body.sz.hg-frost{--g-grund:rgba(255,255,255,.88)}
+  body.sz.hg-frost.sz-nacht{--g-grund:rgba(30,38,64,.82)}
+}
+
 /* Schnee und Laub auf den Symbolen */
 .st-app,.st-such{position:relative}
+/* waagerecht wischen schiebt den Schnee, senkrecht scrollt die Seite */
+body.sz :is(.st-app,.st-such,.stw){touch-action:pan-y}
 .sz-kappe{position:absolute;pointer-events:none;z-index:2;max-width:none}
 .st-app .sz-kappe{transition:transform .16s}
 .st-app:hover .sz-kappe{transform:translateY(-5px)}
@@ -27,6 +39,13 @@ body.sz .st-such{overflow:visible}
 body.sz .st-seite.st-ohne{min-height:calc(100dvh - var(--kopf));padding-bottom:calc(90px + 4vh)}
 @media (max-width:560px){body.sz .st-seite.st-ohne{padding-bottom:104px}}
 body.sz .st-dock{bottom:22px}
+/* Suche: klares Glas im Himmel, nur die Lupe */
+body.sz .st-such{border-radius:28px;color:var(--hg-t,#101828);background:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.12) 45%,rgba(255,255,255,.24))!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.42),inset 0 1.5px 1px rgba(255,255,255,.7),inset 0 -10px 18px -12px rgba(255,255,255,.5),0 10px 30px rgba(20,40,90,.12)!important;transition:transform .16s}
+body.sz .st-seite.st-ohne .st-such{width:min(460px,100%);height:56px}
+body.sz.hg-ton-dunkel .st-such{color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.17),rgba(255,255,255,.04) 45%,rgba(255,255,255,.09))!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.17),inset 0 1.5px 1px rgba(255,255,255,.28),0 10px 30px rgba(4,8,30,.25)!important}
+body.sz .st-such svg{color:inherit}
+@media (hover:hover){body.sz .st-such:hover{transform:translateY(-1px)}}
+@media (hover:none){body.sz .st-such:active{transform:scale(.98)}}
 /* nachts die dunkle Fassung der Symbole */
 body.sz.sz-nacht :is(.st-app,.st-dock) .sym-h{display:none!important}
 body.sz.sz-nacht :is(.st-app,.st-dock) .sym-d{display:block!important}
@@ -42,6 +61,7 @@ body.sz-ruhe #szHimmel *,body.sz-ruhe .sz-fest *{animation:none!important}
 .sz-fest{position:absolute;display:block;line-height:0;z-index:3;pointer-events:none}
 .sz-fest svg{width:100%!important;height:100%!important;stroke:none;fill:none;overflow:visible;display:block}
 .sz-fest.hinter{z-index:-1}
+body.startseite .st-akt{position:relative}
 .sz-fest.ei,.sz-fest .kerze{pointer-events:auto;cursor:pointer}
 .sz-fest.ei{transition:transform .2s;filter:drop-shadow(0 2px 3px rgba(20,30,50,.25))}
 .sz-fest.ei::before{content:"";position:absolute;inset:-9px}
@@ -76,3 +96,33 @@ body.sz .knoepfe>button{color:var(--hg-kt)!important}body.sz .knoepfe>button svg
 .ew-knopf[role=switch].an .m-schalter i{transform:translateX(15px)}
 .ew-hin{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;font-size:14px;color:var(--grau)}
 .ew-hin button{min-height:36px;font-weight:700;color:var(--akzent)}
+
+/* ---------- Handy: Landschaft als Bild oben, darunter eine ruhige Fläche (szene.js, held) ---------- */
+#szHimmel.held{position:absolute}
+html body.sz-held{background:none!important}
+#szHimmel>.sz-le{position:fixed;height:100vh;height:100lvh}
+#szHimmel.held>.sz-korn{display:none}
+#szHimmel.held>.sz-wo{height:var(--sz-wl)}
+#szRand{position:fixed;left:0;right:0;top:0;height:72px;z-index:45;pointer-events:none;background:linear-gradient(var(--sz-rand),color-mix(in srgb,var(--sz-rand) 82%,transparent) 45%,color-mix(in srgb,var(--sz-rand) 0%,transparent))}
+body.st-bearb #szRand{height:56px}
+@media print{#szRand{display:none}}
+@media (max-width:560px){
+  body.sz-held .st-seite.st-ohne{display:block;min-height:0;padding:8px 18px calc(28px + env(safe-area-inset-bottom))}
+  body.sz-held .st-seite.st-ohne h1{margin:1px 0 0;font-size:28px;height:34px;white-space:nowrap}
+  body.sz-held .st-seite.st-ohne .st-such{margin:18px auto 0;width:min(300px,84%);height:48px;border-radius:24px}
+  body.sz-held .st-kopf .st-such{margin:14px auto calc(var(--sz-wl) - 92px);width:100%;height:48px;border-radius:24px}
+  body.sz-held .st-weiter,body.sz-held .st-weiter[hidden]+.st-apps{margin-top:calc(var(--sz-wl) - 70px)}
+  body.sz-held .st-wk a{padding-top:7px;padding-bottom:7px}
+  body.sz-held .st-weiter:not([hidden])+.st-apps{margin-top:22px}
+  body.sz-held .st-apps{row-gap:16px}
+  body.sz-held:not(.sz-nacht) .st-weiter h2{color:#465063}
+  body.sz-held.sz-nacht .st-weiter h2{color:rgba(255,255,255,.82)}
+  body.sz-held .st-app b{text-shadow:none!important}
+  /* auf der ruhigen Fläche genügen flache Karten */
+  body.sz-held:not(.sz-nacht) :is(.st-wk,.st-akt,.stw){--g-grund:rgba(255,255,255,.78);--g-rand:rgba(30,45,80,.07);--g-schatten:0 6px 20px rgba(40,60,110,.06);--g-innen:none}
+  body.sz-held.sz-nacht :is(.st-wk,.st-akt,.stw){--g-grund:rgba(255,255,255,.075);--g-rand:rgba(255,255,255,.08);--g-schatten:none;--g-innen:none}
+  /* Kopfzeile: kein Glas beim Scrollen, der weiche Rand genügt */
+  body.sz-held.hg-scroll .logo-wahl{padding:0;margin-left:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+  body.sz-held.hg-scroll{--hg-kt:#fff;--hg-kt2:rgba(255,255,255,.8);--hg-khover:rgba(255,255,255,.12)}
+  body.sz-held.hg-scroll.hg-oben-hell{--hg-kt:#101828;--hg-kt2:rgba(16,24,40,.8);--hg-khover:rgba(16,24,40,.07)}
+}

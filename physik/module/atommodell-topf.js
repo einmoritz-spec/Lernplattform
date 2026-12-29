@@ -15,7 +15,7 @@ export default (el) => sim(el, {
       c.linie(x0, y, x0 + b, y, F.grau, 1, [4, 4]); c.zug(p, farbe, 2.5);
     };
     bild(92, 44, (u) => Math.sin(s.n * Math.PI * u), F.blau, 'Wellenfunktion ψ');
-    bild(268, 84, (u) => Math.sin(s.n * Math.PI * u) ** 2, F.tuerkis, 'ψ² : Nachweiswahrscheinlichkeit', true);
+    bild(268, 84, (u) => Math.sin(s.n * Math.PI * u) ** 2, F.tuerkis, 'ψ²: Nachweiswahrscheinlichkeitsdichte', true);
     for (const x of [x0, x0 + b]) { c.linie(x, 46, x, 136, F.text, 5); c.linie(x, 176, x, 268, F.text, 5); }
     c.pfeil(c.b / 2, 290, x0, 290, F.grau, { dicke: 1.5 }); c.pfeil(c.b / 2, 290, x0 + b, 290, F.grau, { dicke: 1.5 });
     c.text(`L = ${de(s.L, 2)} nm`, c.b / 2, 307, { gr: 12 });

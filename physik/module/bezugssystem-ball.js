@@ -21,6 +21,6 @@ export default (el) => sim(el, {
     const spur = []; for (let i = 0; i <= 40; i++) { const t2 = (t * i) / 40; spur.push([X(t2), hoch(t2)]); }
     c.zug(spur, c.F.violett, 2.5, { strich: [6, 5] });
     c.kreis(X(t), hoch(t), 9, c.F.gelb, c.F.text);
-    c.text(s.sicht === 'zug' ? 'Die Schwellen ziehen nach hinten.' : 'Der Wagen fährt nach rechts.', c.b / 2, 12, { gr: 12, farbe: c.F.grau });
+    c.text(!s.v ? 'Der Zug steht.' : s.sicht === 'zug' ? 'Die Schwellen ziehen nach hinten.' : 'Der Wagen fährt nach rechts.', c.b / 2, 12, { gr: 12, farbe: c.F.grau });
   },
 });

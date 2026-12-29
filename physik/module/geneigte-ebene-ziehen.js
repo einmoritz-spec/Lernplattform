@@ -7,7 +7,7 @@ const reibung = (s) => (s.gleitet ? werte(s).gl : s.F);
 const pruefe = (s) => { const w = werte(s); if (s.F > w.max) s.gleitet = true; else if (s.F <= w.gl) s.gleitet = false; };
 export default (el) => sim(el, {
   alt: 'Ein Klotz wird waagerecht gezogen. Ein Diagramm zeigt die Reibungskraft über der Zugkraft.', hoehe: 350,
-  wahl: [{ id: 'p', name: 'Flächen', werte: { holz: 'Holz auf Holz', stahl: 'Stahl', gummi: 'Gummi' }, wert: 'holz' }],
+  wahl: [{ id: 'p', name: 'Flächen', werte: { holz: 'Holz auf Holz', stahl: 'Stahl auf Stahl', gummi: 'Gummi auf Asphalt' }, wert: 'holz' }],
   regler: [{ id: 'F', name: 'Zugkraft', min: 0, max: 40, schritt: 0.5, wert: 8, einheit: 'N' }, { id: 'm', name: 'Masse des Klotzes', min: 1, max: 4, schritt: 0.5, wert: 3, einheit: 'kg' }],
   werte: { gleitet: false },
   start: pruefe,
