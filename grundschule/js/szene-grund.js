@@ -350,7 +350,8 @@ function duenenZug() {
    Im Hochformat reichen die Kacheln bis an den Rand, dort liegen die Höhlen um tief Meter weiter unten */
 function spechtOrt(st) {
   const b = st.breit, y = st.wl + (st.hoch - st.wl) * (st.held ? .42 : .29), k = (y - (st.held ? 74 : st.hoch * .15)) / 7.7; if (st.held) return { k, x: b - 1.0 * k, y, tief: 0 };
-  return { k, x: Math.min(b - .5 * k, Math.max(b - 1.75 * k, b >= 1100 ? b / 2 + 526 + .62 * k : 0)), y, tief: st.hoch > b * 1.1 ? .9 : 0 };
+  if (st.hoch > b * 1.1) { const q = Math.min(k, b * .096); return { k: q, x: b - 1.1 * q, y, tief: .9 }; }
+  return { k, x: Math.min(b - .5 * k, Math.max(b - 1.75 * k, b >= 1100 ? b / 2 + 526 + .62 * k : 0)), y, tief: 0 };
 }
 /* Laub des Spechtbaums als eine ruhige Fläche, im Winter ist er kahl */
 function spechtkrone(st) {
