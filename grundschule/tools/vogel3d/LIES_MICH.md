@@ -70,3 +70,13 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 - `flugschwanz`: Schwanzhöhe im Flug, sonst -.52.
 - `schwanz`, `hang`: Faktor auf die Schwanz- und Flügelbewegung im Sitzen, unter 1 bei langen Flügeln.
 - `ruf`: Zahl rauer Rufe statt der Strophe des Zaunkönigs.
+- `lied`: Art des Gesangs: `triller` (Zaunkönig), `strophe` (Vorgabe), `floete`, `meise`, `zilpzalp`, `fink`, `ammer`, `schwatz`, `fein`.
+- `zucken`: 1 oder 2, zuckt ab und zu mit den Flügeln.
+- `gewichte.knicksen`: Vorgabe 0. Nur setzen, wenn die Art wirklich knickst (Zaunkönig, Rotschwänze, Schmätzer, Wasseramsel, Rotkehlchen).
+- Vorgaben: `schwanz` .3, `hang` .3, also ruhiger als beim Zaunkönig.
+
+## Rückenlinie
+
+- Der steile Bürzel gehört nur zum Zaunkönig. Hängt der Schwanz (`winkel` unter 0), rechnet `form.js` Rücken, Bürzel und Schwanzansatz in einem Zug (`glatt`, `senk`), bei aufrechten Arten kommt der Kopf höher (`hoch`, aus `haltung`).
+- Jede Art auch von der Seite ansehen: kein Knick am Bürzel, kein Buckel an den Schultern, Schwanz als Fortsetzung des Rückens.
+- Ein Buckel entsteht bei großer `haltung` zusammen mit weit vorn sitzendem Kopf (`hals`). Bei der Blaumeise halfen `haltung: 12, ruecken: .6, hals: [.2, .14]`.
