@@ -13,15 +13,21 @@ const kopf = (o, winter) => {
   o.misch(ton(winter ? [222, 216, 200] : WE, o, 5), linie(UEBER, dx, dy, winter ? .055 : .064));
   o.misch(ton(winter ? [226, 222, 208] : WE, o, 5), linie(BART, dx, dy, .09));
 };
+/* Gelb am Schwanzansatz: Bürzel grüngelb, Unterschwanz sattgelb, weit genug nach vorn, damit es neben dem Flügel zu sehen ist */
+const hinten = o => {
+  if (o.Z.kopf > .2) return;
+  o.misch(ton([176, 178, 40], o), (1 - o.unten) * o.auf(-.5, -.9, o.x) * o.auf(4.15, 3.85, o.y));
+  o.misch(ton([238, 206, 0], o), o.unten * o.auf(.5, -.3, o.x));
+};
 module.exports = {
   id: "gebirgsstelze", name: "Gebirgsstelze", laenge_cm: 19, sparen: 1.35,
   gestalt: { rumpf: [1.20, .72, .75], haltung: 6, kopf: .74, hals: [0.3, 0.28], ruecken: 0.4, nacken: 0.85, kehle: .15, scheitel: .02, stirn: .03, bein: 1.05, beindicke: .62 },
-  schwanz: { l: 2.75, b: .56, winkel: -32 }, fluegel: { l: 1.3, spitz: 0, hoch: .5, fall: -.12, g: 1.15 },
+  schwanz: { l: 2.75, b: .56, winkel: -32 }, fluegel: { l: .92, spitz: 0, neig: .05, hoch: .45, fall: -.12, g: 1.15 },
   schnabel: { l: .98, h: .66, b: .7, oben: [44, 42, 44], unten: [72, 66, 64] }, auge: { r: 1.0, iris: [30, 20, 16], ring: [120, 118, 116] }, beinfarbe: [146, 114, 100], krallen: [70, 56, 50],
   farben: { ruecken: GR, schulter: GR, buerzel: [146, 148, 44], oberschwanz: [150, 150, 40], bauch: [234, 206, 8], brust: GELB, flanke: [218, 208, 150], steiss: [236, 210, 0], hose: [196, 188, 132], nacken: GR, halsseite: [116, 122, 130], kopf: GR, scheitel: GR, stirn: GR, ring: [110, 114, 120] },
   schwinge: { hand: { c: [46, 43, 44] }, arm: { c: D, saum: [130, 128, 122], saumbreit: .12, basis: [216, 214, 206], basislang: .22 }, schirm: { c: [36, 35, 38], saum: WE, saumbreit: .28 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: D, spitze: [150, 148, 140], spitzelang: .16 }, mittlere: { c: D, spitze: [140, 138, 134], spitzelang: .2 }, kleine: { c: GR }, unter: { c: [214, 208, 176] } },
   schwanzfedern: { alle: { c: [30, 30, 32] }, innen: { c: [40, 40, 40], aussen: [150, 148, 60], aussenstark: .4 }, 3: { c: WE, aussen: [40, 40, 40], aussenstark: .7 }, 4: { c: WE }, aussen: { c: WE } },
-  extra(o) { kopf(o, false); if (o.Z.buerzel > .1 && o.x > -1.45 && o.n[1] > -.1) o.misch(GR, o.auf(-1.5, -1.2, o.x)); },
+  extra(o) { kopf(o, false); hinten(o); },
   wesen: { gang: "laufen", schlag: 16, wippen: 2.2, gewichte: { singen: 1.2 } },
-  kleider: { winter: { extra(o) { kopf(o, true); }, farben: { ruecken: [120, 122, 124], schulter: [120, 122, 124], nacken: [120, 120, 120], kopf: [120, 120, 120], bauch: [224, 214, 170], brust: [216, 196, 154], flanke: [214, 206, 180], hose: [190, 180, 150] } } }
+  kleider: { winter: { extra(o) { kopf(o, true); hinten(o); }, farben: { ruecken: [120, 122, 124], schulter: [120, 122, 124], nacken: [120, 120, 120], kopf: [120, 120, 120], bauch: [224, 214, 170], brust: [216, 196, 154], flanke: [214, 206, 180], hose: [190, 180, 150] } } }
 };
