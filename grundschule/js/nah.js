@@ -202,8 +202,11 @@ function* platte(n) {
 async function totholz(n, li) {
   const { st, t: { z } } = n, o = st.lichtung.vorn.filter(b => b.id === "stubben" || b.id === "liegend").sort((a, b) => Math.abs(a.x - z.x) - Math.abs(b.x - z.x))[0], art = o && `${o.id}-${st.jahr === "winter" ? "winter" : "sommer"}`, a = window.SzWald?.NAH[art], klein = SzWald.anker(o?.id); if (!a || !klein) return;
   const i = new Image(); i.src = `bilder/wald/nah-${art}.webp`; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
-  const c = lw(i.naturalWidth, i.naturalHeight), x = c.getContext("2d"); x.drawImage(i, 0, 0); x.globalCompositeOperation = "source-atop"; for (const [f, m] of [[li.map(v => klemm(v)), "multiply"]]) { x.globalCompositeOperation = m; x.fillStyle = `rgb(${f.map(v => Math.round(v * 255))})`; x.fillRect(0, 0, c.width, c.height); } x.globalCompositeOperation = "destination-in"; x.drawImage(i, 0, 0);
-  const k = a[2] / (o.h / klein), m = o.um ? -1 : 1; R.dazu.sitz({ c, b: c.width, h: c.height, ax: a[0] + m * (z.x - o.x) * k, ay: a[1] + (z.y - o.y) * k, q: k * n.s0, fest: true }); n.steht = true;
+  /* Nur der Ausschnitt um den Vogel, damit das Bild auf jede Grafikkarte passt. Das Tageslicht rechnet der Shader, sonst bekommen die Kanten einen hellen Saum */
+  const k = a[2] / (o.h / klein), X = a[0] + (o.um ? -1 : 1) * (z.x - o.x) * k, Y = a[1] + (z.y - o.y) * k, von = Math.max(0, Math.round(X - 1800)), bis = Math.min(i.naturalWidth, Math.round(X + 1800)), c = lw(bis - von, i.naturalHeight); c.getContext("2d").drawImage(i, -von, 0);
+  R.dazu.sitz({ c, b: c.width, h: c.height, ax: X - von, ay: Y, q: k * n.s0, fest: true, ton: li.map(v => klemm(v)) });
+  const f = Math.min(1, 2400 / i.naturalWidth), g = lw(i.naturalWidth * f, i.naturalHeight * f), y = g.getContext("2d"); y.imageSmoothingQuality = "high"; y.drawImage(i, 0, 0, g.width, g.height); R.dazu.fern({ c: g, b: g.width, h: g.height, ax: X * f, ay: Y * f, q: k * n.s0 * f, ton: li.map(v => klemm(v)) });   // das ganze Holz für die Fahrt
+  n.steht = n.echt = n.holz = true;
 }
 function sitzplatz(n, sitz, li) {
   const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (sitz === "z" && st.wald) return totholz(n, li);
@@ -254,7 +257,7 @@ function bild(jetzt) {
   n.modell = n.mod ? klemm((jetzt - n.da) / 260) : 0; if (n.modell > 0 && !n.ziel && e < .10) n.modell = e / .10;
   if (n.neuPr) { n.pr = n.neuPr; n.neuPr = 0; R.groesse(n.W, n.H, n.pr); }   // vor dem Zeichnen: Die neue Größe leert die Leinwand
   const m = n.mod && leben(n, T, dt);
-  R.zeichne({ ...l, e, T, un: e * (n.boden ? .75 : .95), ein: n.boden ? weich(.04, .34, e) : 0, wuchs: weich(.22, .8, e), luft: n.luft ? weich(.2, .8, e) : 0, modell: n.modell, dir: n.dir, tier: m, sitz: n.platz ? 0 : n.sitzt ? n.echt ? weich(.28, .5, e) : weich(0, .16, e) : 0, saum: n.steht ? 0 : n.echt ? .22 * (1 - weich(.9, .995, e)) : n.sitzt && !n.steht ? .34 * (1 - weich(.82, .995, e)) : 0, steil: n.steil, fern: n.baum ? weich(.22, .40, e) : 1, ...(n.platz ? { F: n.platz.F0.map((v, i) => misch(v, n.platz.F1[i], weich(0, .3, e))), dicke: weich(0, .35, e) * (n.platz.seitlich ? 1 : Math.sin((7 + n.neig) * Math.PI / 180)) } : {}), kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht });
+  R.zeichne({ ...l, e, T, un: e * (n.boden ? .75 : .95), ein: n.boden ? weich(.04, .34, e) : 0, wuchs: weich(.22, .8, e), luft: n.luft ? weich(.2, .8, e) : 0, modell: n.modell, dir: n.dir, tier: m, sitz: n.platz ? 0 : n.sitzt ? n.echt ? weich(.28, .5, e) : weich(0, .16, e) : 0, saum: n.steht ? 0 : n.echt ? .22 * (1 - weich(.9, .995, e)) : n.sitzt && !n.steht ? .34 * (1 - weich(.82, .995, e)) : 0, steil: n.steil, fern: n.baum ? weich(.22, .40, e) : n.holz ? weich(.05, .26, e) : 1, ...(n.platz ? { F: n.platz.F0.map((v, i) => misch(v, n.platz.F1[i], weich(0, .3, e))), dicke: weich(0, .35, e) * (n.platz.seitlich ? 1 : Math.sin((7 + n.neig) * Math.PI / 180)) } : {}), kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht });
   /* Solange das Original noch ausblendet, fährt es mit */
   if (n.original && n.ziel && !n.platzWeg) { const { el, G, F0 } = n.platz, k = l.s / n.s0, x = l.ax - F0[0] * k, y = l.ay - F0[1] * k, dx = x + G[0] * k / 2 - (n.platz.ort[0] + G[0] / 2), dy = y + G[1] * k / 2 - (n.platz.ort[1] + G[1] / 2); if (T > .5) { n.platzWeg = true; el.style.translate = el.style.scale = ""; } else { el.style.translate = `${dx}px ${dy}px`; el.style.scale = k; } }
   /* Stockt es, wird etwas gröber gezeichnet */

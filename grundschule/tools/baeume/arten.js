@@ -68,7 +68,7 @@ function stubben(jahr, o) {
 }
 function liegend(jahr, o) {
   const B = new Baum(o.saat), wi = jahr === "winter", l = o.lang, r = o.r, f = (u, v, n, p) => { const q = rausch(p[0] * 3, v * 60) * .55 + rausch(p[0] * 9, v * 130) * .45, c = M("#4e4138", "#8d7a69", o.nah ? q * .62 + rausch(p[0] * 34, v * 420) * .22 + rausch(p[0] * 110, v * 1100) * .16 : q); return wi ? M(c, SCHNEE, weich(.3, .5, n[1] + (q - .5) * .4)) : c; }, A = t => [l * (t - .5), r * (1.0 - t * .30) + Math.sin(t * 5) * .03, Math.sin(t * 3) * .12, r * (1 - t * .34) * (1 + .1 * rausch(t * 14, 5))];
-  B.rohr(Array.from({ length: o.nah ? 1100 : 70 }, (_, i) => A(i / (o.nah ? 1099 : 69))), f, o.nah ? 500 : 80, HOLZ); { const e = A(0), P = [[e[0] + .02, e[1], e[2], e[3]], [e[0], e[1], e[2], e[3]]]; B.rohr(P, f, 40, HOLZ); }
+  B.rohr(Array.from({ length: o.nah ? 2200 : 70 }, (_, i) => A(i / (o.nah ? 2199 : 69))), f, o.nah ? 500 : 80, HOLZ); { const e = A(0), P = [[e[0] + .02, e[1], e[2], e[3]], [e[0], e[1], e[2], e[3]]]; B.rohr(P, f, 40, HOLZ); }
   for (const [t, a, z] of [[.3, 60, .5], [.52, 118, .34], [.74, 52, .62]]) { const x = l * (t - .5), P = []; for (let i = 0; i <= 5; i++) P.push([x + Math.cos(a / 57.3) * z * i / 5, r * 1.2 + Math.sin(a / 57.3) * z * i / 5 + r * .3, .12 * i / 5, .05 * (1 - i / 6)]); B.rohr(P, f, 10, HOLZ); }
   if (!wi) moos(B, o.nah ? 150000 : 15000, w => { const t = w(), a = w() * 6.283, e = A(t), n = [0, Math.sin(a), Math.cos(a)]; return [[e[0], e[1] + n[1] * e[3], e[2] + n[2] * e[3]], n, .5]; }); return B;
 }

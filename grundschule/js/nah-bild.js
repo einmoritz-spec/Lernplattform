@@ -222,8 +222,8 @@ function neu(c, grob) {
     if (fern) { eben(E.w.t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
     if (platte) platteMalen(z, 0);
-    if (fern2) { const f = S.fern2; flach(fern2.t, z.ax + (f.b / 2 - f.ax) * z.s / f.q, z.ay + (f.h / 2 - f.ay) * z.s / f.q, f.b * z.s / f.q, f.h * z.s / f.q, { lod: 0, al: z.fern ?? 1 }); }
-    if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0 }); }
+    if (fern2) { const f = S.fern2; flach(fern2.t, z.ax + (f.b / 2 - f.ax) * z.s / f.q, z.ay + (f.h / 2 - f.ay) * z.s / f.q, f.b * z.s / f.q, f.h * z.s / f.q, { lod: 0, al: z.fern ?? 1, ton: f.ton }); }
+    if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0, ton: S.sitz.ton }); }
     if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T });
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: z.steil || (z.kipp || 0) * dir });
     if (platte?.hn) platteMalen(z, 1);
