@@ -56,6 +56,7 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `einbauen.js` | übernimmt gebackene Vögel gepackt in die App (`bilder/voegel/3d/`, mit `index.json`) |
 | `../../js/nah-vogel3d.js` | setzt den Vogel beim Heranzoomen ein (Maß, Fußpunkt, Stamm, Flug) |
 | `pruefen.js` | Prüftafel einer Art |
+| `umriss.js` | Umriss ohne Federn in Sekunden, zum Einstellen von Haltung, Hals und Rücken |
 | `uebersicht.js` | viele Arten nebeneinander |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
@@ -77,6 +78,6 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 
 ## Rückenlinie
 
-- Der steile Bürzel gehört nur zum Zaunkönig. Hängt der Schwanz (`winkel` unter 0), rechnet `form.js` Rücken, Bürzel und Schwanzansatz in einem Zug (`glatt`, `senk`), bei aufrechten Arten kommt der Kopf höher (`hoch`, aus `haltung`).
+- Der steile Bürzel gehört nur zum Zaunkönig. Hängt der Schwanz (`winkel` unter 0), rechnet `form.js` Rücken, Bürzel und Schwanzansatz in einem Zug (`glatt`, `senk`), bei aufrechten Arten kommt der Kopf höher (`hoch`, aus `haltung`). Der Kopf sitzt abgesetzt, dahinter liegt eine flache Kerbe. `nacken` füllt sie auf (0 lässt sie frei).
 - Jede Art auch von der Seite ansehen: kein Knick am Bürzel, kein Buckel an den Schultern, Schwanz als Fortsetzung des Rückens.
 - Ein Buckel entsteht bei großer `haltung` zusammen mit weit vorn sitzendem Kopf (`hals`). Bei der Blaumeise halfen `haltung: 12, ruecken: .6, hals: [.2, .14]`.
