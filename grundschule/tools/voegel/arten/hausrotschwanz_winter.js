@@ -1,0 +1,2 @@
+/* Hausrotschwanz, Männchen im Schlichtkleid: Schwarz nur noch im Gesicht und an der Kehle, Brust und Rücken grauer */
+kleid("hausrotschwanz", "winter", "Männchen im Schlichtkleid", a => ({ farbe(p) { const r = a.farbe.call(this, p), { kx, ky, x, y } = p; if ((x + 1.55) * .75 + (y - 3.65) * .66 < .1) return r; return getoent(r, "#74716f", kx > -.45 && ky > -1.2 && ky < .3 ? .12 : kx > -1.3 && ky > .3 ? .3 : .55); } }));
