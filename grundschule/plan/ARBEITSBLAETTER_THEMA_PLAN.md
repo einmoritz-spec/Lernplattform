@@ -9,7 +9,7 @@ Im Reiter „Aufgaben & Material“ stehen zuerst alle fertigen Arbeitsblätter 
 - Code: `js/thema-blaetter.js`, `css/thema-blaetter.css`. In der Planung heißen die eigenen Blätter `ab:<fach>/<id>`.
 
 ## Übersicht aller Blätter
-- `#/blaetter` (Kachel „Arbeitsblätter“ auf der Startseite, „Fertige Blätter“ im Editor unter Datei): alle Blätter nach Thema, mit Fach, Bereich, Klasse und Suche. Code: `js/blaetter-uebersicht.js`, `css/blaetter-uebersicht.css`; Karte, Vorschau und Großansicht teilt sie mit der Themenseite (`js/thema-blaetter.js`).
+- `#/blaetter` (Kachel „Arbeitsblätter“ auf der Startseite, „Fertige Blätter“ im Editor unter Datei): kleine Kacheln je Thema (Illustration und erstes Blatt), mit Fach, Bereich, Klasse und Suche. Ein Tipp zeigt die Blätter des Themas (`#/blaetter/<fach>/thema/<id>`), die Suche zeigt gleich Blätter. Code: `js/blaetter-uebersicht.js`, `css/blaetter-uebersicht.css`; Karte, Vorschau und Großansicht teilt sie mit der Themenseite (`js/thema-blaetter.js`).
 - Jedes Blatt hat eine Adresse: `#/blaetter/<von>/<id>`, z. B. `#/blaetter/ab:mathe/geld/k2`. Die Portal-Suche führt dorthin (Gruppe „Fertige Arbeitsblätter“).
 - Neue Blätter erscheinen nach `werkzeug.js index` von selbst.
 - Test: `node grundschule/tools/test/blaetter_uebersicht_test.js`.

@@ -1358,7 +1358,7 @@ async function zeigeBlaetter(teile) {
   kopf(""); unterleiste(""); const da = nochDa();
   await Promise.all([cssLaden("css/planung.css"), cssLaden("css/planung-beispiele.css"), cssLaden("css/blaetter-uebersicht.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/blaetter-uebersicht.js")]);
   if (da()) await BlaetterUebersicht.zeige(haupt(), { teile, da, themen: Z.index.filter(passtLand), faecher: faecherSichtbar().map(f => [f, fachName(f)]), bereiche: f => FAECHER[f].bereiche,
-    klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (location.hash === "#/blaetter") route(); else location.hash = "#/blaetter"; } });
+    klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (/^#\/blaetter(\/[^/]+\/thema\/.+)?$/.test(location.hash)) route(); else location.hash = "#/blaetter"; } });
 }
 /* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
