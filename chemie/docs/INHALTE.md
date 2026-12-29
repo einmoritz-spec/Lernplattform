@@ -10,3 +10,13 @@ Jedes Thema ist eine Datei `themen/<id>.js` in Kurzschreibweise. `js/bauen.js` m
 - **Versuche:** immer mit Sicherheitshinweis, wenn etwas gefährlich ist, und mit Entsorgung.
 
 Prüfen: `node chemie/tests/inhalt.js` rechnet jede Gleichung nach. `node gemeinsam/tools/nawi_test.js --browser chemie` öffnet jede Seite (Webserver auf Port 8765).
+
+## Eingaben, Tastatur, Lösungswege
+
+- `js/kern/schreiben.js` setzt Formeln beim Tippen: `SO42-` wird SO₄²⁻, `2H2+O2->2H2O` wird 2 H₂ + O₂ → 2 H₂O. Gilt für jede Tastatur.
+- `js/tastatur.js` enthält die Belegungen: `formel`, `gleichung`, `pse`, `neben`, `anzahl`. Ab 600 px Breite ist die Tastatur das Periodensystem, die Lücke oben enthält Ziffern und Ladungen. Langes Drücken zeigt Elemente derselben Gruppe oder weitere Ladungen.
+- Aus `gleichungen` eines Themas entsteht ab vier geeigneten Einträgen die Übung „Gleichungen aufstellen“ (Art `reaktion`). Vorgänge, deren Produkte aus dem Text nicht hervorgehen, stehen in `UNKLAR` in `js/bauen.js`.
+- Fehlt eine Erklärung, ergänzt `js/erklaeren.js` sie bei Formeln und Gleichungen selbst. Alle anderen Auswahlaufgaben brauchen eine eigene.
+- Werkzeug `rechner`: molare Masse, Umrechnen, Ausgleichen, Umsatz. In einem Abschnitt mit `m: ['rechner', { wert: 'H2O' }]`.
+
+Prüfen: `node chemie/tests/inhalt.js`, `node chemie/tests/schreiben.js`, `node chemie/tests/tastatur.js [Bilderordner]` (simulierte Berührungen auf fünf Bildschirmgrößen).

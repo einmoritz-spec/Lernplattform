@@ -10,10 +10,13 @@ const linie = '<p class="bl-antwort">Antwort: <i></i></p>';
 // Android setzt Wörter erst am Ende zusammen: bis dahin zeigt die Vorschau die fertige Schreibweise
 const feldHtml = (art, name, platz) => `<input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-tastatur="${art}" enterkeyhint="done" aria-label="${name}" placeholder="${platz}">`;
 
+// Mit der eigenen Bildschirmtastatur hilft ein anderer Hinweis als an echten Tasten
+const tippHinweis = (t) => (window.Bildschirmtastatur?.verfuegbar && window.Bildschirmtastatur.einstellungen().an ? 'Lange drücken zeigt verwandte Elemente und weitere Ladungen.' : t);
+
 const formel = {
   baue(el, a, melde) {
     const soll = a.formel.split('|');
-    el.innerHTML = `<div class="ue-zahl ch-eingabe">${feldHtml('formel', 'Formel', 'Formel')}</div><p class="ue-hinweis">Einfach tippen: Aus H2O wird H₂O, aus Mg2+ wird Mg²⁺.</p>`;
+    el.innerHTML = `<div class="ue-zahl ch-eingabe">${feldHtml('formel', 'Formel', 'Formel')}</div><p class="ue-hinweis">${tippHinweis('Einfach tippen: Aus H2O wird H₂O, aus Mg2+ wird Mg²⁺.')}</p>`;
     const e = $('input', el);
     schreibfeld(e, { danach: () => { e.classList.remove('falsch'); melde(); } });
     return {
@@ -98,7 +101,7 @@ export function pruefeReaktion(text, soll) {
 const roh = (f) => glaetten(f);
 const reaktion = {
   baue(el, a, melde) {
-    el.innerHTML = `<div class="ue-zahl ch-eingabe breit">${feldHtml('gleichung', 'Reaktionsgleichung', 'Ausgangsstoffe → Produkte')}</div><p class="ue-hinweis">Einfach tippen: Aus 2H2+O2-&gt;2H2O wird 2 H₂ + O₂ → 2 H₂O.</p>`;
+    el.innerHTML = `<div class="ue-zahl ch-eingabe breit">${feldHtml('gleichung', 'Reaktionsgleichung', 'Ausgangsstoffe → Produkte')}</div><p class="ue-hinweis">${tippHinweis('Einfach tippen: Aus 2H2+O2-&gt;2H2O wird 2 H₂ + O₂ → 2 H₂O.')}</p>`;
     const e = $('input', el);
     schreibfeld(e, { gleichung: true, danach: () => { e.classList.remove('falsch'); melde(); } });
     return {

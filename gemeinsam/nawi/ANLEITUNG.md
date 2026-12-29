@@ -84,6 +84,10 @@ Alle: `frage`, dazu `bild?` (wie oben), `tipp?`, `erkl?` (ein, zwei Sätze nach 
 ```
 `tol` ist relativ (0.02 = 2 %), `st` die Nachkommastellen in der Lösung.
 
+**Rechnen im Antwortfeld:** In `zahl` darf statt der Zahl eine Rechnung stehen, etwa `12,5 : 36,5` oder `-lg(1,8·10^-5)`. Das Ergebnis erscheint daneben (`js/rechnen.js`).
+
+**Bildschirmtastatur:** `zahl` öffnet die Ebene `rechnen`. Mit `tastatur: 'name'` nimmt eine Aufgabe eine andere Ebene. Eigene Ebenen meldet ein Fach einmal beim Laden an: `window.Bildschirmtastatur?.belege({ ebenen, tasten })`. Beschreibung in `gemeinsam/tastatur.js` bei `belege`, Beispiel `chemie/js/tastatur.js`. Mehrzeilige Textfelder bekommen mit `data-tastatur-zeile="₂ ⁺ →"` eine Zusatzreihe.
+
 Statt eines Objekts geht eine Funktion, die jedes Mal eine neue Aufgabe liefert: `() => { const s = z.ganz(2, 9) * 10; return { … }; }` mit `z.ganz(a, b)`, `z.schritt(a, b, s)`, `z.aus(liste)`, `de(zahl, stellen)` für Text und `tz(zahl)` für Formeln aus `../../gemeinsam/nawi/js/kern.js`.
 
 Eine Runde hat sechs Aufgaben. Je Übung und Stufe mindestens sechs feste Aufgaben oder ein Generator (der Test verlangt mindestens drei). Zwei oder drei Übungen je Thema. Leicht: Begriffe erkennen. Mittel: anwenden. Schwer: begründen, mehrere Schritte, Übertragung.
