@@ -575,3 +575,15 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-apps .st-trenn{display:none}
 }
 @media (min-width:561px) and (max-width:789px){.st-apps{max-width:470px;margin-left:auto;margin-right:auto}}
+
+/* Antippen: keine blaue Fläche des Browsers (sie umfasst auch den Schnee und ragt in die Landschaft), stattdessen gibt das Angetippte sanft nach */
+.st-seite :is(a,button),.st-schub :is(a,button,label){-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.st-app img,.st-dock img{-webkit-user-drag:none}
+@media (hover:none){
+  .st-app:hover img{transform:none;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
+  .st-app:hover .sz-kappe{transform:none!important}
+  .st-app img,.st-wk a,.st-akt :is(a,button),.stw :is(a,button){transition:transform .14s,opacity .14s}
+  .st-app:active img{transform:scale(.95)}
+  .st-app:active .sz-kappe{transform:translateY(2px) scaleX(.95)!important}
+  :is(.st-wk a,.st-akt a,.st-akt button):active{opacity:.6}
+}
