@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "rendern": "node rendern.js" },
+  "dependencies": { "three": "0.170.0", "three-mesh-bvh": "0.8.3" }
+}

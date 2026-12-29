@@ -27,7 +27,7 @@ async function vorrat() {
 }
 addEventListener("load", () => setTimeout(() => (window.requestIdleCallback || setTimeout)(() => { try { vorwaermen(); } catch (e) { console.error(e); } }), 3000));
 const artVon = t => t.haltung ? "stand:" + t.haltung : t.z.luft ? "flug" : t.z.nass ? "wasser" : t.m.nur && !/^[skzp]$/.test(t.m.nur) ? "sitz" : "stand";   // sitz: auf dem Ast, Zehen umgreifen ihn
-function vor(t) { if (t?.m?.b && t.z && kann()) modell(t.m.b.n, artVon(t)); if (!R && kann()) setTimeout(() => R || (R = NahBild.neu(document.createElement("canvas"), GROB)), 0); }
+function vor(t) { window.NahTricks?.bereit(); if (t?.m?.b && t.z && kann()) modell(t.m.b.n, artVon(t)); if (!R && kann()) setTimeout(() => R || (R = NahBild.neu(document.createElement("canvas"), GROB)), 0); }
 
 let R = null, geht; const kann = () => geht ??= !!window.NahBild && !!window.Worker && (() => { try { const g = document.createElement("canvas").getContext("webgl2"); g?.getExtension("WEBGL_lose_context")?.loseContext(); return !!g; } catch { return false; } })();
 
@@ -138,10 +138,10 @@ function auf(t, o) {
   const wasser = !P && (z.nass || z.wat), art = luft || sitz ? 0 : wasser ? (st.meer ? 2 : 1) : st.meer ? t.m.salz ? 3 : 4 : winter ? 5 : 3; n.boden = art;
   n.xE = W * .5; n.yE = P ? H * (schmal ? .76 : .80) : luft ? H * .45 : Math.min(H * (sitz ? .64 : .72), H * (schmal ? .43 : .445) + n.bh * n.sE * .5); n.hyE = art ? n.yE - H * (P ? .20 : wasser ? .30 : .27) : 0;
   if (n.platz) rahmen(n); else if (sitz === "k") n.xE = W * (W < 700 ? .42 : .56); n.fuss = sitz === "p" || sitz === "z" && !st.wald;
-  document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) modell(t.m.b.n, artVon(t)).catch(() => { });
+  document.documentElement.classList.add("nah-an"); oberflaeche(n); n.trick = n.ruhig ? null : window.NahTricks?.neu(n); if (!n.trick) menueWeg(n); Szene.ruht?.(true); if (!P) modell(t.m.b.n, artVon(t)).catch(() => { });
   /* Aufbau in kleinen Stücken: Zuerst entsteht das flache Bild der Landschaft, damit fährt die Kamera sofort los (vorfahrt). Das bewegt der Browser neben der Seite, es bleibt also flüssig, während hier Gras, Sitzplatz und Tier entstehen.
      Liegt alles auf der Grafikkarte, übernimmt sie mitten in der Fahrt, an derselben Stelle und mit demselben Tempo (los). Ein Stück darf ein Versprechen liefern, dann wird darauf gewartet */
-  n.ab = performance.now(); const g = aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }), dran = v => requestAnimationFrame(() => setTimeout(stueck, 0, v)), stueck = v => { if (N !== n) return; if (!n.ziel) return umkehren(n); try { const r = g.next(v); if (r.done) return los(n); r.value?.then ? r.value.then(dran, dran) : dran(); } catch (e) { console.error("Heranzoomen:", e); ende(); } }; dran(); return true;
+  n.ab = performance.now(); const g = aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }), dran = v => requestAnimationFrame(() => setTimeout(stueck, 0, v)), stueck = v => { if (N !== n) return; if (!n.ziel) return n.trick ? 0 : umkehren(n); try { const r = g.next(v); if (r.done) return n.trick ? trickAuf(n) : los(n); r.value?.then ? r.value.then(dran, dran) : dran(); } catch (e) { console.error("Heranzoomen:", e); ende(); } }; dran(); return true;
 }
 const pause = ms => new Promise(r => setTimeout(r, Math.max(0, ms))), seit = n => performance.now() - n.ab;
 /* Nachts hat die Landschaft ihre eigene Farbe (Schnee ist dann blau). Der nahe Boden übernimmt sie, sonst wechselt er beim Heranfahren sichtbar den Ton */
@@ -151,7 +151,7 @@ function bodenfarbe(S, c, st, wie) {
 }
 function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }) {
   const { c, hoch } = landschaft(st, H, !art, sitz === "a"); n.hoch = st.held ? st.hoch * .82 : H; n.K = Math.max(art ? 1.9 : 1.7, art ? n.hyE / st.wl * 1.02 : H / n.hoch * 1.04); n.wl = st.wl; n.rollt = rollt;
-  if (!n.ruhig) { vorfahrt(n, c, hoch, P ? pflanzenbild(n, st, P, Math.min(L * n.sE * n.pr, L * s0 * 4 * n.pr), L) : t.bild && kleinVogel(t, s0, st)); yield; }
+  if (!n.ruhig && !n.trick) { vorfahrt(n, c, hoch, P ? pflanzenbild(n, st, P, Math.min(L * n.sE * n.pr, L * s0 * 4 * n.pr), L) : t.bild && kleinVogel(t, s0, st)); yield; }
   const f = H * 1.9, S = { seite: c, breit: st.breit, hoch, wl: st.wl, weich: GROB ? [2, 4] : [3, 5], f, L, li: li0.map(v => Math.max(v, .16 + .08 * hell)), ton: li.map((v, i) => Math.max(v, [.44, .48, .60][i])), saum: st.h.schein.map(v => v / 255 * misch(.30, .22, hell)), boden: art, wind: n.ruhig ? 0 : .55, sch: st.h.schein.map(v => v / 255), G: [st.g?.x ?? st.breit * .5, 0], glanz: st.zeit === false ? .3 : klemm(.35 + st.h.tief * .8) * (st.g?.sonne === false && hell < .5 ? .3 : 1), scharf: [-.9, 2.6], schatten: z?.wat ? 0 : 1 };
   const G = WIESE[st.jahr].map(hex); [S.H1, S.H2, S.H3] = G; if (art === 1) { S.F1 = [.10, .22, .27]; S.F2 = [.24, .42, .47]; } else if (art === 2) { S.F1 = [.08, .24, .30]; S.F2 = [.25, .47, .50]; } else if (art === 4) { S.F1 = [.93, .85, .69]; S.F2 = [.80, .69, .52]; S.H1 = hex("#7c7d4c"); S.H2 = hex("#aeae78"); S.H3 = hex("#d9d3a0"); } else if (art === 5) { S.F1 = [.98, .99, 1]; S.F2 = [.78, .84, .93]; } else { S.F1 = G[0].map(v => v * .85); S.F2 = G[1]; }
   if (art > 2 && !st.wiese && !st.wald) S.uferab = st.meer ? 5 : 3.2; if (art > 2 && art !== 4) [S.halme, S.tupfer] = halme(L, n.sE, W, H, f, st, art === 4 ? "sand" : P ? "pflanze" : "wiese");
@@ -159,10 +159,10 @@ function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz 
   R.groesse(W, H, n.pr); R.szene(S); yield;
   if (P) yield* pflanze(n, P, st); else if (t.bild) R.dazu.klein(n.klein = kleinVogel(t, s0, st));
   if (n.platz) { yield; yield* platte(n); } else if (sitz) { yield; const w = sitzplatz(n, sitz, li); if (w?.then) yield Promise.race([w, pause(1100 - seit(n))]); }
-  if (!P) { yield Promise.race([tier(n), pause(n.ruhig ? 0 : 1000 - seit(n))]); while (n.lade) { lade(n); yield; } }
+  if (!P) { yield Promise.race([tier(n), pause(n.ruhig ? 0 : (n.trick ? 3500 : 1000) - seit(n))]); while (n.lade) { lade(n); yield; } }
   if (n.ruhig) return;
   /* Probe: einmal alles zeichnen, bevor es zu sehen ist (die Grafikkarte legt dabei ihre Programme und Zwischenbilder an), dann ein Bild messen. Ist sie zu langsam, von Anfang an etwas gröber statt mitten in der Fahrt */
-  const probe = () => R.zeichne(szenenbild(n, .97, 0, 0)); probe(); yield R.warte(); if (seit(n) < 1500) { probe(); const ms = yield R.warte(); if (ms > 16) { n.pr = Math.max(Math.min(n.pr, .8), n.pr * Math.max(.5, Math.sqrt(11 / ms))); R.groesse(W, H, n.pr); } }
+  const probe = () => R.zeichne(szenenbild(n, n.trick ? 1 : .97, 0, 0)); probe(); yield R.warte(); if (seit(n) < 1500) { probe(); const ms = yield R.warte(); if (ms > 16) { n.pr = Math.max(Math.min(n.pr, .8), n.pr * Math.max(.5, Math.sqrt(11 / ms))); R.groesse(W, H, n.pr); } }
 }
 /* ---------- Fahrt ---------- */
 const FAHRT = 2.3, weg2e = u => { const a = u ** 1.9; return a / (a + (1 - u) ** 2.5); };   // weich anfahren, weich ankommen
@@ -181,6 +181,13 @@ function vorfahrt(n, c, hoch, kl) {
   if (n.platz) for (const el of [n.platz.el, n.platz.el.nextElementSibling]) if (el === n.platz.el || el?.matches?.(".sz-kappe")) { const b = el.getBoundingClientRect(), mx = b.x + b.width / 2, my = b.y + b.height / 2; n.vorTeile.push([el, l => { const k = l.s / n.s0; return `translate(${l.ax + (mx - n.x0) * k - mx}px,${l.ay + (my - n.y0) * k - my}px) scale(${k})`; }]); }
   document.getElementById("szHimmel").after(v); bewege(n, t => vorUhr(t)[0], 6, 90); v.animate({ opacity: [0, 1] }, { duration: 200, easing: "linear" });
 }
+/* Verdeckter Übergang (js/nah-tricks.js): keine Fahrt. Alles entsteht, solange das Bild verdeckt ist, und steht beim Aufdecken schon fertig da */
+async function trickAuf(n) {
+  await n.trick.zu; if (N !== n || !n.ziel) return; n.u = n.e = 1; n.v = 0; n.T0 = n.letzte = performance.now(); n.da = 0; n.verdeckt = true; menueWeg(n); for (const t of n.teile) t.a.finish();
+  const c = n.bildEl = R.c; c.className = "nah-bild"; c.setAttribute("aria-hidden", "true"); bild(n.T0); n.trick.schnapp(c); document.getElementById("szHimmel").after(c); await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+  if (N !== n || !n.ziel) return; n.offenAb = performance.now(); setTimeout(() => { n.verdeckt = false; }, 520); n.trick.auf();
+}
+function trickZu(n) { n.trick.zu.then(() => { if (N !== n) return; const t = n.trick; t.zurueck(() => { if (N !== n) return; n.trick = null; n.sofort = true; ende(); }); }); }
 function los(n) {
   const jetzt = performance.now(), [u, r] = n.vorA ? vorUhr(n.vorA[0].currentTime / 1000) : [0, 1]; n.u = u; n.v = r / FAHRT; n.T0 = n.letzte = jetzt; const c = R.c; c.className = "nah-bild"; c.setAttribute("aria-hidden", "true"); bild(jetzt); (n.vor || document.getElementById("szHimmel")).after(c); const D = n.ruhig ? 1 : 240; c.animate({ opacity: [0, 1] }, { duration: D, easing: "linear" });
   if (!n.vor) return; bewege(n, danachUhr(u, r), .4, 12); for (const [el] of n.vorTeile) if (!n.vor.contains(el)) (n.original ||= []).push(el.animate({ opacity: [1, 0] }, { duration: 120, delay: 200, fill: "both" }));
@@ -196,7 +203,7 @@ function umkehren(n) { if (!n.vorA) return ende(); if (n.kehrt) return; n.kehrt 
 const TEIL = ".st-app,.st-such,.stw,.st-dock,.st-akt,button,a,h1,svg,.sz-fest,.sz-fall";
 function teile(e, L) {
   const S = N?.platz?.el; if (e === S || S && e.matches?.(".sz-kappe") && e.previousElementSibling === S) return L;
-  if (e.id === "szHimmel" || e.id === "nah" || /^(SCRIPT|STYLE|TEMPLATE|LINK)$/.test(e.tagName) || e.classList?.contains("nah-bild")) return L; const s = getComputedStyle(e); if (s.display === "none" || s.visibility === "hidden" && !e.children.length) return L;
+  if (e.id === "szHimmel" || e.id === "nah" || e.id === "nahTrick" || /^(SCRIPT|STYLE|TEMPLATE|LINK)$/.test(e.tagName) || e.classList?.contains("nah-bild")) return L; const s = getComputedStyle(e); if (s.display === "none" || s.visibility === "hidden" && !e.children.length) return L;
   const flaeche = s.backgroundImage !== "none" || !/, 0\)$|^transparent$/.test(s.backgroundColor) || s.boxShadow !== "none" || (s.backdropFilter || "none") !== "none", text = [...e.childNodes].some(k => k.nodeType === 3 && k.data.trim());
   if (e !== document.body && !(S && e.contains(S)) && (e.matches(TEIL) || !e.children.length || flaeche || text)) { const r = e.getBoundingClientRect(); if (r.width && r.height && r.bottom > -40 && r.top < innerHeight + 40 && +s.opacity) L.push([e, r]); return L; } for (const k of e.children) teile(k, L); return L;
 }
@@ -306,13 +313,13 @@ function bild(jetzt) {
   /* Fällt ein einzelnes Bild aus, springt die Kamera nicht, sondern holt es über die nächsten Bilder auf */
   n.mittel = misch(n.mittel ?? 17, klemm(echt, 4, 260), .12); const dt = Math.max(0, Math.min(echt, n.mittel * 1.5)) / 1000; if (n.lade) lade(n);
   /* Tempo ändert sich nur weich. Fehlt das Modell noch, fährt die Kamera langsamer, bis es da ist */
-  if (n.ruhig) n.u = n.ziel; else { const wartet = n.ziel && !n.t.p && !n.mod && !n.ohne && n.u > .30, soll = n.ziel ? (wartet ? Math.max(.12, 1 - (n.u - .30) * 3) : 1) / FAHRT : -1 / 1.25; n.v += (soll - n.v) * (1 - Math.exp(-dt / (n.ziel ? ANLAUF : .10))); n.u += n.v * dt; if (n.u >= 1) { n.u = 1; n.v = Math.min(0, n.v); } n.u = Math.max(0, n.u); } const u = n.u, e = n.e = weg2e(u);
+  if (n.trick) n.u = 1; else if (n.ruhig) n.u = n.ziel; else { const wartet = n.ziel && !n.t.p && !n.mod && !n.ohne && n.u > .30, soll = n.ziel ? (wartet ? Math.max(.12, 1 - (n.u - .30) * 3) : 1) / FAHRT : -1 / 1.25; n.v += (soll - n.v) * (1 - Math.exp(-dt / (n.ziel ? ANLAUF : .10))); n.u += n.v * dt; if (n.u >= 1) { n.u = 1; n.v = Math.min(0, n.v); } n.u = Math.max(0, n.u); } const u = n.u, e = n.e = weg2e(u);
   n.nahE = (n.nahE || 0) + ((n.offen ? 1 : 0) - (n.nahE || 0)) * (1 - Math.exp(-dt * 2.6));
   if (n.neuPr) { n.pr = n.neuPr; n.neuPr = 0; R.groesse(n.W, n.H, n.pr); }   // vor dem Zeichnen: Die neue Größe leert die Leinwand
   R.zeichne(szenenbild(n, e, T, dt));
   /* Stockt es trotz der Probe, wird gröber gezeichnet, am liebsten erst nach der Ankunft */
   if (n.ziel && u > .05) { n.zeiten.push(echt); if (n.zeiten.length > 24) { const d = n.zeiten.sort((a, b) => a - b)[12]; n.zeiten = []; if (d > (u < 1 ? 50 : 30) && n.pr > .8) n.neuPr = Math.max(.75, n.pr * .8); } }
-  if (n.ziel && u >= (n.ruhig ? .5 : .80) && !n.frag) { n.frag = true; n.el.classList.add("frage"); }
+  if (n.ziel && !n.verdeckt && u >= (n.ruhig ? .5 : .80) && !n.frag) { n.frag = true; n.el.classList.add("frage"); }
   if (!n.ziel && u <= .5) menueDa(n); if (!n.ziel && u <= 0) ende();
 }
 
@@ -335,7 +342,7 @@ function tipp(n) {
   const zu = [...n.el.querySelectorAll(".nah-name i:not(.an)")]; n.tipps = (n.tipps || 0) + 1; const i = n.tipps === 1 ? zu[0] : zu[Math.floor(wuerfel(n.zahl * 31 + n.tipps * 7)() * zu.length)]; if (!i) return; i.classList.add("an", "einzeln"); const da = n.zahl - zu.length + 1; n.el.querySelector(".nah-info").innerHTML = `<span class="nur-lesen">Buchstabe ${+i.dataset.i + 1}: ${esc(i.textContent)}</span>`; if (da >= Math.floor(n.zahl / 2)) n.el.querySelector(".nah-tipp").disabled = true;
 }
 function aufdecken(n) {
-  if (n.offen) return; n.offen = true; n.neu = n.o.aufgedeckt(); const unten = n.el.querySelector(".nah-unten"), geht = [".nah-frage", ".nah-tun"].map(q => n.el.querySelector(q)); unten.style.minHeight = unten.offsetHeight + "px";
+  if (n.offen) return; n.offen = true; n.trick?.klick?.(); n.neu = n.o.aufgedeckt(); const unten = n.el.querySelector(".nah-unten"), geht = [".nah-frage", ".nah-tun"].map(q => n.el.querySelector(q)); unten.style.minHeight = unten.offsetHeight + "px";
   /* Frage und Knöpfe gehen erst weich weg, dann wächst der Name aus den Strichen */
   if (n.ruhig) return zeigeName(n); for (const e of geht) { e.style.pointerEvents = "none"; e.animate({ opacity: 0 }, { duration: 170, easing: "ease-in", fill: "forwards" }); } setTimeout(() => N === n && n.ziel && zeigeName(n), 170);
 }
@@ -344,9 +351,9 @@ function zeigeName(n) {
   el.querySelector(".nah-info").innerHTML = `<span class="nur-lesen">${esc(A.n)}</span><p>${[A.l && `<i>${esc(A.l)}</i>`, n.o.kleid && esc(n.o.kleid), gr].filter(Boolean).join(" · ")}</p>`; const tun = el.querySelector(".nah-tun"); tun.innerHTML = `<a class="nah-link${neu ? " neu" : ""}" href="${n.o.ziel}">${neu ? "Neu in deiner Sammlung" : "In der Sammlung ansehen"}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>`; tun.querySelector("a").focus({ preventScroll: true });
   if (!n.ruhig) { const r = na.getBoundingClientRect(), dy = vor.y + vor.height / 2 - r.y - r.height / 2; na.animate({ transform: [`translateY(${dy}px) scale(.82)`, "none"] }, { duration: 620, easing: "cubic-bezier(.2,.7,.2,1)" }); }
 }
-function zu() { const n = N; if (!n || !n.ziel) return; n.ziel = 0; n.kopfZ = [0, 0, 0]; n.zieht = null; n.el.classList.remove("frage"); n.el.classList.add("weg"); }
+function zu() { const n = N; if (!n || !n.ziel) return; n.ziel = 0; n.kopfZ = [0, 0, 0]; n.zieht = null; n.el.classList.remove("frage"); n.el.classList.add("weg"); if (n.trick) trickZu(n); }
 function ende() {
-  const n = N; if (!n) return; N = null; setTimeout(() => N || document.documentElement.classList.remove("nah-an"), n.sofort ? 0 : 700); cancelAnimationFrame(n.lauf); Szene.ruht?.(false); n.el.remove(); for (const [c] of n.mit || []) c.remove(); vorWeg(n); n.lade?.return(); for (const a of n.original || []) a.cancel(); if (n.sofort) for (const t of n.teile || []) t.a.cancel(); else menueDa(n);
+  const n = N; if (!n) return; N = null; n.trick?.weg(); setTimeout(() => N || document.documentElement.classList.remove("nah-an"), n.sofort ? 0 : 700); cancelAnimationFrame(n.lauf); Szene.ruht?.(false); n.el.remove(); for (const [c] of n.mit || []) c.remove(); vorWeg(n); n.lade?.return(); for (const a of n.original || []) a.cancel(); if (n.sofort) for (const t of n.teile || []) t.a.cancel(); else menueDa(n);
   /* Das letzte Bild gleicht der Startseite: kurz überblenden, dann erst wegräumen */
   const c = R.c, fort = () => { if (N) return; c.remove(); R.frei(); }; if (!c.isConnected || n.sofort) fort(); else c.animate({ opacity: [1, 0] }, { duration: 220, fill: "forwards" }).onfinish = e => { fort(); e.target.cancel(); };
   if (n.vorher?.isConnected && n.vorher !== document.body) n.vorher.focus({ preventScroll: true });

@@ -1,0 +1,40 @@
+{
+  "breite": 1200,
+  "hoehe": 744,
+  "neigung_grad": 14,
+  "fluchtpunkt": {
+    "x": 600,
+    "y": -303.7
+  },
+  "ebenen": {
+    "hinten": {
+      "datei": "fernglas-hinten.webp",
+      "abstand": 43.09,
+      "webp_guete": 0.94
+    },
+    "mitte": {
+      "datei": "fernglas-mitte.webp",
+      "abstand": 36.19,
+      "webp_guete": 0.94
+    },
+    "vorn": {
+      "datei": "fernglas-vorn.webp",
+      "abstand": 31.58,
+      "webp_guete": 0.94
+    }
+  },
+  "okulare": [
+    {
+      "seite": "links",
+      "x": 238.1,
+      "y": 515.6,
+      "radius": 158.9
+    },
+    {
+      "seite": "rechts",
+      "x": 961.9,
+      "y": 515.6,
+      "radius": 158.9
+    }
+  ]
+}

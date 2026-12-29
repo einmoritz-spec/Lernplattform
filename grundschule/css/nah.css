@@ -45,3 +45,13 @@ html.nah-an,html.nah-an body{overflow-x:clip}
 @media (max-height:480px){#nah .nah-unten{padding-top:40px;padding-bottom:14px;gap:8px}#nah .nah-tun :is(button,a){min-height:44px}}
 @media (prefers-reduced-motion:reduce){#nah,#nah *{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
 @media print{#nah,.nah-bild,.nah-vor,.nah-mit{display:none!important}}
+/* Verdeckte Übergänge (js/nah-tricks.js) */
+#nahTrick{position:fixed;inset:0;z-index:130;overflow:hidden;pointer-events:none;contain:strict}
+#nahTrick .nt-voll{position:absolute;inset:0;width:100%;height:100%;will-change:opacity}
+#nahTrick .nt-teil{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#nahTrick .nt-mess{position:absolute;will-change:transform,opacity}
+#nahTrick .nt-mess i{position:absolute;width:24%;height:24%;border:solid #fff;border-width:2.5px 0 0 2.5px;border-radius:5px 0 0;filter:drop-shadow(0 0 3px rgba(0,0,0,.45));transition:border-color .08s}
+#nahTrick .nt-mess i:nth-child(2){right:0;rotate:90deg}#nahTrick .nt-mess i:nth-child(3){right:0;bottom:0;rotate:180deg}#nahTrick .nt-mess i:nth-child(4){bottom:0;rotate:270deg}
+#nahTrick .nt-mess.scharf i{border-color:#ffd84d}
+@media print{#nahTrick{display:none!important}}
+#nahTrick .nt-glanz{background:radial-gradient(38% 20% at 40% 36%,rgba(110,90,190,.30),transparent),radial-gradient(30% 16% at 62% 52%,rgba(50,150,120,.22),transparent)}
