@@ -30,6 +30,7 @@ Die fünf Räume ergeben DANKE. Das steht erst auf der letzten Seite.
 ## Regeln beim Ändern
 
 - **Wenig Text vor einem Rätsel:** höchstens drei Schritte, nur vor dem ersten Fall sechs. Danach höchstens sechs, nur der Schluss hat mehr. Ein Schritt hat höchstens 175 Zeichen. `fest_texte_test.js` prüft das.
+- **Die Rätsel bleiben leicht, auch hinten** (Rückmeldung von Moritz, 29.12.2026: „zu kompliziert, gerade in der zweiten Hälfte“). In jedem Fall steht mindestens eine Figur sofort fest, und danach hat immer jemand nur noch ein Feld übrig. Niemand muss ausprobieren oder mehrere Reihen im Kopf vergleichen. Höchstens zwei Hinweise je Figur, Vergleiche nur mit Figuren, die dann schon stehen. `fest_test.js` prüft das. In Fall 6 löst eine Zahl einen Hinweis auf, in Fall 3 bleibt für Dilara nur in einem der beiden Becken Platz.
 - **Die Frage nennt genau das, was man herausfindet.** Gesucht ist das Feld, das übrig bleibt (`rest`). In Fall 8 steht fest, wo die Kiste war, gefragt ist, wer allein bei ihr war.
 - In Fall 2 bis 7 ist genau eine Person mit dem Gesuchten in einem Raum. `fest_test.js` prüft das, auch für Fall 8 und 9.
 - Vor einem Rätsel zeigt kein Bild und kein Satz, wo das Gesuchte ist.

@@ -20,6 +20,16 @@ for (const f of F) {
   for (const [, , text] of f.regeln || []) if (!text) m.push('feste Angabe ohne Satz');
   pruefe(`${f.id}: ${L.length} Lösung, ${t.length} Tipps`, !m.length, [...new Set(m)].join('; '));
 }
+// Leicht genug: Vom leeren Plan an hat immer jemand nur noch ein Feld übrig, wenn man die gesetzten Figuren (und in Fall 6 die Zahlen) beachtet. Bei zwei Lesarten müssen alle anderen ohne das Wort feststehen
+for (const f of F) {
+  const p = Kern.plan(f), s = stand(f), l = Kern.lesarten(f), H = l ? l.L[l.gilt].hinweise : f.hinweise, da = {}, xy = (k) => k.split(','), m = [];
+  const passt = (w, k) => H[w].every(([a, ...r]) => Kern.EINS[a] ? Kern.EINS[a](p, k, ...r) : Kern.ZWEI[a] ? !da[r[0]] || Kern.ZWEI[a](p, k, da[r[0]], r[1]) : true)
+    && Object.values(da).every((q) => xy(q)[0] != xy(k)[0] && xy(q)[1] != xy(k)[1]) && (!f.schilder || Object.keys(da).filter((o) => p.raum[da[o]] == p.raum[k]).length < f.schilder[p.raum[k]]);
+  const eins = (w) => p.frei.filter((k) => passt(w, k)).length == 1, sofort = f.personen.filter(eins).length;
+  for (let offen = [...f.personen]; offen.length;) { const w = offen.find((o) => eins(o) && !(l && o == f.wisch.wer && offen.length > 1)); if (!w) { m.push('hier hat niemand nur noch ein Feld: ' + offen); break; } da[w] = s[w]; offen = offen.filter((o) => o != w); }
+  if (!sofort) m.push('niemand steht sofort fest'); if (f.personen.some((w) => f.hinweise[w].length > 2)) m.push('mehr als zwei Hinweise für eine Figur');
+  pruefe(`${f.id}: leicht genug, ${sofort} sofort`, !m.length, m.join('; '));
+}
 pruefe('Fall 9 spielt auf dem Plan von Fall 7', fest.fest9.karte == fest.fest7.karte && fest.fest9.dinge == fest.fest7.dinge);
 const allein = (f, wer) => { const r = Kern.plan(f).raum, s = stand(f); return Object.keys(s).filter((w) => w != wer && r[s[w]] == r[s[wer]]); };   // wer noch im selben Raum ist
 pruefe('Fall 8: Asta war allein bei der Kiste', allein(fest.fest8, '?') + '' == 'fest_asta');
