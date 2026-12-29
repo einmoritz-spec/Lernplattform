@@ -20,6 +20,6 @@ export function alles(x) {
   if (typeof x === 'string') return text(x);
   if (Array.isArray(x)) return x.map(alles);
   if (typeof x === 'function') return () => alles(x());
-  if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k === 'warum' ? k : k, ROH.has(k) ? v : k === 'warum' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [text(a), text(b)])) : alles(v)]));
+  if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k === 'warum' ? k : k, ROH.has(k) ? v : k === 'groessen' && Array.isArray(v) ? v.map(([a, ...b]) => [a, ...alles(b)]) : k === 'warum' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [text(a), text(b)])) : alles(v)]));
   return x;
 }

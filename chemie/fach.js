@@ -39,7 +39,7 @@ export default {
     t('nachweise', '7-8', 'salze', 'Ionen und Gase nachweisen', 'Chlorid, Sulfat, Carbonat, Kohlenstoffdioxid', 'fällung niederschlag silbernitrat bariumchlorid kalkwasser'),
 
     t('kohlenstoff', '9', 'stoffe', 'Diamant, Graphit, Nanotubes', 'Kohlenstoff in vielen Formen', 'modifikation fulleren graphen atomgitter'),
-    t('kohlenstoffoxide', '9', 'reaktionen', 'Kohlenstoffoxide und Klima', 'Verbrennung, Kohlenmonooxid, Treibhauseffekt', 'kohlenstoffkreislauf co2'),
+    t('kohlenstoffoxide', '9', 'reaktionen', 'Kohlenstoffoxide und Klima', 'Verbrennung, Kohlenstoffmonooxid, Treibhauseffekt', 'kohlenstoffkreislauf co2'),
     t('alkane', '9', 'organik', 'Alkane', 'Homologe Reihe, Isomerie, Siedetemperaturen', 'methan van der waals nomenklatur'),
     t('erdoel', '9', 'organik', 'Erdöl und Erdgas', 'Entstehung, Destillation, Cracken', 'fraktionen benzin raffinerie octanzahl'),
     t('alkene', '9', 'organik', 'Alkene und Alkine', 'Mehrfachbindung, Addition, Eliminierung', 'ethen ethin bromwasser substitution'),
