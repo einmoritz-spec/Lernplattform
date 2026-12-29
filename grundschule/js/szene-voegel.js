@@ -80,7 +80,7 @@ function gang(b, von, nach, r0 = true, r1 = r0) {
   else { const A = strecke(b, von), B = strecke(b, nach), i = A.findIndex(f => B.includes(f)); W = (i < 0 ? [von, nach] : [...A.slice(0, i + 1), ...B.slice(0, B.indexOf(A[i])).reverse()]).filter(f => b.F[f]).map(f => [f, r0]); if (!W.length) W = [[nach, r0]]; }
   G.set(k, W); return W;
 }
-function schau(W, q) { const p = klemm(q) * (W.length - 1), i = Math.min(W.length - 1, Math.ceil(p)), f = W[i], v = W[i - 1], w = weich(.2, .8, p - i + 1); return { fr: f[0], re: f[1], vor: v && w < 1 && v[1] === f[1] ? v[0] : null, mi: v ? w : 1 }; }
+function schau(W, q) { const p = klemm(q) * (W.length - 1), i = Math.min(W.length - 1, Math.ceil(p)), f = W[i], v = W[i - 1], w = weich(.28, .72, p - i + 1); return { fr: f[0], re: f[1], vor: v && w < 1 && v[1] === f[1] ? v[0] : null, mi: v ? w : 1 }; }
 const sanft = q => q * q * (3 - 2 * q);
 /* Abfolge von Haltungen: [[ab, bild, re, tempo], …], tempo 2 = halb so schnell. Eine Bewegung ist immer fertig, bevor die nächste beginnt */
 function posen(m, L, tempo = 1) {
@@ -255,7 +255,7 @@ function wiesenbesuch(r, id, ms, dauer) {
   const lage = f => x => misch(st.wl, st.boden(x), f), f0 = zw(r, gross ? .3 : .45, gross ? .62 : .8), x0 = zw(r, .2, .5) * B, xl = B * (st.handy ? .1 : .14), xr = B * (st.handy ? .6 : .63);
   const trocken = (x, y, vor) => { const c = st.bach?.(y); if (!c) return x; const w = c.b / 2 + 16; return Math.abs(x - c.x) < w ? c.x + (x < c.x ? -w : w) : x; };
   kl.forEach((f, i) => {
-    const q = wurf(id, ms, i, "b"), b = blatt(kleid(id, f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: zw(q, 0, 4) + i * .9, ph: q(), g: f === "w" ? .94 : 1, re: von }, ziel = (cx, k) => { const ff = klemm(f0 + ((i * 37 % 10) / 10 - .45) * .3 + zw(q, -.05, .05), .16, .86); let x = klemm(cx + (i - (n - 1) / 2) * zw(q, 34, 52) * (gross ? 1.8 : .85) * tiefe(lage(ff)(cx)) + zw(q, -10, 10), xl, xr), y = lage(ff)(x); x = trocken(x, y); return { x, y }; }; let c = x0; const z = ziel(c); Object.assign(m, z); m.s = tiefe(z.y) * m.g;
+    const q = wurf(id, ms, i, "b"), b = blatt(kleid(id, f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: zw(q, 0, 4) + i * .9, ph: q(), g: f === "w" ? .94 : 1, re: von }, ziel = (cx, k) => { const ff = klemm(f0 + ((i * 37 % 10) / 10 - .45) * .3 + zw(q, -.05, .05), .16, .86); let x = klemm(cx + (i - (n - 1) / 2) * zw(q, 34, 52) * (gross ? 2.7 : .85) * tiefe(lage(ff)(cx)) + zw(q, -10, 10), xl, xr), y = lage(ff)(x); x = trocken(x, y); return { x, y }; }; let c = x0; const z = ziel(c); Object.assign(m, z); m.s = tiefe(z.y) * m.g;
     flug(m, rand(q, von, st.wl * .35, st.wl * .75), z, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); falte(m, false, amBoden(m)); const ende = dauer * zw(q, .82, .88); const g = wurf(id, ms, "gruppe");
     while (m.t < ende) { stehe(m, q, zw(q, 4, gross ? 16 : 7), ms); if (m.t < ende - 12) { c = klemm(x0 + zw(g, -.16, .16) * B, xl, xr); const w = ziel(c), s = st.bach?.(m.y), quer = s && (w.x < s.x) !== (m.x < s.x); gehe(m, q, quer ? klemm(m.x + zw(q, -30, 30), xl, xr) : w.x, quer ? m.y : w.y, gross); if (quer) { const x = trocken(m.x, m.y); if (x !== m.x) gehe(m, q, x, m.y, gross); } } }
     wende(m, !von, amBoden(m)); falte(m, true, amBoden(m)); flug(m, { x: m.x, y: m.y }, rand(wurf(ms, id, "raus", i), !von, st.wl * .2, st.wl * .5), { s0: m.s, s1: m.s * .7, ab: true, vonMitte: true }); M.push(m);
