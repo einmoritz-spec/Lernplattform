@@ -1,6 +1,7 @@
 import { thema, w, m, z, r, n, l, f, g, o, zuf } from '../js/bauen.js';
 export default thema({
-  id: 'metallbindung', klasse: 7, bereich: 'stoffe', titel: 'Metallbindung', kurz: 'Warum Metalle leiten und sich verformen lassen',
+  einstieg: 'Ein Kupferdraht lässt sich hundertmal biegen und leitet trotzdem noch Strom. Ein Salzkristall würde sofort brechen.',
+  fakten: [['Im Metall bewegen sich Elektronen frei zwischen den Atomrümpfen.', 'Im Metall wandern die Atomrümpfe, wenn Strom fließt.'], ['Ein Metallstück ist insgesamt elektrisch neutral.', 'Ein Metallstück ist wegen der freien Elektronen negativ geladen.'], ['Atomrümpfe sind positiv geladen.', 'Atomrümpfe sind negativ geladen.'], ['Heißes Kupfer leitet schlechter als kaltes.', 'Heißes Kupfer leitet besser als kaltes.'], ['Legierungen sind oft härter als die reinen Metalle.', 'Legierungen sind immer weicher als die reinen Metalle.'], ['Metalle sind verformbar, weil Schichten aneinander gleiten können.', 'Metalle sind verformbar, weil ihre Atome weich sind.']],
   abschnitte: [
     { t: 'Atomrümpfe und Elektronengas', x: 'Metallatome haben wenige Außenelektronen und geben sie leicht ab. Im Metall sitzen positiv geladene **Atomrümpfe** in einem regelmäßigen **Metallgitter**. Die abgegebenen Elektronen bewegen sich frei dazwischen, wie ein Gas. Die Anziehung zwischen Atomrümpfen und Elektronengas ist die **Metallbindung**.' },
     { t: 'Aus dem Bau folgen die Eigenschaften', x: 'Übe Kraft aus oder lege eine Spannung an. Vergleiche Metall und Legierung.', modul: ['gitter', { arten: ['metall', 'legierung'] }] },

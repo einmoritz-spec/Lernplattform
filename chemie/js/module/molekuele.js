@@ -10,6 +10,7 @@ const TEXT = {
   CH4: 'Vier gleiche Bindungen. Räumlich zeigen sie in die Ecken eines Tetraeders (109,5°).', CO2: 'Zwei Doppelbindungen in einer Linie (180°). Die Bindungen sind polar, das Molekül im Ganzen ist kein Dipol.',
   C2H6: 'Nur Einfachbindungen, ein gesättigter Kohlenwasserstoff.', C2H4: 'Die Doppelbindung ist die reaktive Stelle. Alle Atome liegen in einer Ebene (120°).', C2H2: 'Dreifachbindung, alle vier Atome liegen in einer Linie.',
   CH3OH: 'Der einfachste Alkohol. Sehr giftig.', C2H5OH: 'Die Hydroxygruppe ist polar, der Rest unpolar. Deshalb mischt sich Ethanol mit Wasser und mit Benzin.', CH3COOH: 'Die Carboxygruppe gibt ein Proton ab, deshalb reagiert die wässrige Lösung sauer.',
+  CH3CHO: 'Die Aldehydgruppe CHO lässt sich leicht weiter oxidieren.', C3H6: 'Eine Doppelbindung wie im Ethen, dazu eine Methylgruppe.', C3H8: 'Drei Kohlenstoffatome, nur Einfachbindungen.', C4H10: 'Hier als gerade Kette. Es gibt auch das verzweigte 2-Methylpropan.', C6H6: 'Eine von zwei Grenzformeln. In Wirklichkeit sind alle sechs Bindungen im Ring gleich lang.',
   CO: 'Eine Dreifachbindung zwischen Kohlenstoff und Sauerstoff. Das Gas ist giftig und nicht zu riechen.', SO2: 'Gewinkeltes Molekül. Mit Wasser entsteht schweflige Säure.', SO3: 'Alle Atome liegen in einer Ebene. Mit Wasser entsteht Schwefelsäure.',
 };
 export function zeige(el, { liste = ['H2', 'O2', 'N2', 'H2O', 'CO2', 'NH3', 'CH4'], start = null, art = 'kugel' } = {}) {

@@ -1,6 +1,8 @@
 import { thema, w, m, z, r, n, l, f, g, o, zuf } from '../js/bauen.js';
 export default thema({
-  id: 'ionen', klasse: 8, bereich: 'stoffe', titel: 'Ionen', kurz: 'Geladene Teilchen, Lösen von Kochsalz, Leitfähigkeit',
+  einstieg: 'Reines Wasser leitet Strom kaum, mit einem Löffel Kochsalz dagegen gut. Im Wasser müssen also geladene Teilchen unterwegs sein.',
+  fakten: [['Kationen sind positiv geladen.', 'Kationen sind negativ geladen.'], ['Bei der Ionenbildung ändert sich die Zahl der Protonen nicht.', 'Ein Kation hat zusätzliche Protonen bekommen.'], ['Festes Kochsalz leitet den Strom nicht.', 'Festes Kochsalz leitet den Strom, weil es aus Ionen besteht.'], ['Magnesium bildet zweifach positive Ionen.', 'Magnesium bildet zweifach negative Ionen.'], ['Gelöste Ionen sind von Wassermolekülen umgeben.', 'Beim Lösen verschwinden die Ionen.'], ['Ein Chlorid-Ion hat 18 Elektronen.', 'Ein Chlorid-Ion hat 17 Elektronen.'], ['Chloratome nehmen ein Elektron auf.', 'Chloratome geben sieben Elektronen ab.']],
+  stoffe: [['Natrium-Ion', 'Na^+'], ['Magnesium-Ion', 'Mg^2+'], ['Aluminium-Ion', 'Al^3+'], ['Chlorid-Ion', 'Cl^-'], ['Oxid-Ion', 'O^2-'], ['Sulfid-Ion', 'S^2-'], ['Kalium-Ion', 'K^+'], ['Calcium-Ion', 'Ca^2+']],
   abschnitte: [
     { t: 'Aus Atomen werden Ionen', x: '**Ionen** sind elektrisch geladene Teilchen. Metallatome geben Außenelektronen ab und werden zu positiven **Kationen**. Nichtmetallatome nehmen Elektronen auf und werden zu negativen **Anionen**. Danach ist die äußere Schale voll besetzt wie bei einem Edelgas.', modul: ['ionenbildung'] },
     { t: 'Ladung aus dem Periodensystem', x: 'Die Gruppe verrät die Ladung.', tab: [['Gruppe', 'Ion', 'Beispiel'], ['1', 'einfach positiv', '{Na+}, {K+}'], ['2', 'zweifach positiv', '{Mg^2+}, {Ca^2+}'], ['13', 'dreifach positiv', '{Al^3+}'], ['16', 'zweifach negativ', '{O^2-}, {S^2-}'], ['17', 'einfach negativ', '{Cl-}, {Br-}']] },

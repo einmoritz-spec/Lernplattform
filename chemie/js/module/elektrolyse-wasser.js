@@ -3,7 +3,7 @@ import { $, regler, binde, setzeAus, zahl, schleife, ruhig } from './hilfen.js';
 
 export function zeige(el) {
   let v = 0, probe = '';
-  el.innerHTML = `<div class="cm cm-hof"><div class="cm-zwei"><div class="cm-bild"></div><div class="cm-text"><dl><div><dt>Minuspol (Kathode)</dt><dd data-h></dd></div><div><dt>Pluspol (Anode)</dt><dd data-o></dd></div></dl><p aria-live="polite" data-p></p><div class="cm-steuer"><button type="button" class="cm-knopf leise" data-t="h">Knallgasprobe</button><button type="button" class="cm-knopf leise" data-t="o">Glimmspanprobe</button></div></div></div>
+  el.innerHTML = `<div class="cm cm-hof"><div class="cm-zwei"><div class="cm-bild"></div><div class="cm-text"><dl><div><dt>Minuspol (Katode)</dt><dd data-h></dd></div><div><dt>Pluspol (Anode)</dt><dd data-o></dd></div></dl><p aria-live="polite" data-p></p><div class="cm-steuer"><button type="button" class="cm-knopf leise" data-t="h">Knallgasprobe</button><button type="button" class="cm-knopf leise" data-t="o">Glimmspanprobe</button></div></div></div>
     <div class="cm-steuer">${regler('t', { min: 0, max: 20, schritt: .5, wert: 0, name: 'Zeit' })}</div></div>`;
   $('.cm-bild', el).innerHTML = `<svg viewBox="0 0 260 320" width="260" role="img" aria-label="Zwei Rohre mit Wasser, links sammelt sich doppelt so viel Gas wie rechts">
     <g class="hof-wasser"><rect x="50" y="40" width="34" height="220"/><rect x="176" y="40" width="34" height="220"/><rect x="84" y="196" width="92" height="20"/><rect x="122" y="90" width="16" height="110"/><path d="M104 60h52l-18 32h-16z"/></g>

@@ -81,3 +81,14 @@
 }
 .dia { max-width: 470px; } .dia.niveau .linie { stroke: var(--linie-stark); stroke-width: 2.4; } .cm-schalen .cm-zwei { min-height: 270px; }
 html.gs-dunkel .cm { --akz: color-mix(in srgb, var(--farbe, #7c3aed) 62%, #fff); } html.gs-dunkel .cm-knopf:not(.leise) { color: #0f172a; }
+
+/* Schreibweise im Text und eigene Übungsarten */
+.ch { white-space: nowrap; } .ch-gl { white-space: normal; }
+.ch sub, .ch sup, .ch-vorschau sub, .ch-vorschau sup { font-size: .72em; line-height: 0; } .ch .zustand { font-size: .68em; color: var(--grau); }
+.ch-eingabe input { width: min(260px, 100%); } .ch-vorschau { font-size: 22px; font-weight: 650; }
+.ch-ausgleich { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; font-size: 19px; font-weight: 600; margin: 6px 0; }
+.ch-ausgleich > b { color: var(--grau); font-weight: 600; }
+.ch-teil { display: inline-flex; align-items: center; gap: 7px; }
+.ch-ausgleich input { width: 46px; height: 46px; padding: 0; text-align: center; border: 1.5px solid var(--linie-stark); border-radius: 11px; background: var(--flaeche); color: var(--text); font: 650 18px Inter, sans-serif; }
+.ch-eingabe input.falsch, .ch-ausgleich input.falsch { border-color: var(--rot); }
+.ch-luecke { display: inline-block; width: 30px; height: 26px; border-bottom: 1.5px solid currentColor; }

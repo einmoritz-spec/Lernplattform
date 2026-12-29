@@ -1,6 +1,7 @@
 import { thema, w, m, z, r, n, l, f, g, o, zuf } from '../js/bauen.js';
 export default thema({
-  id: 'stoffmenge', klasse: 8, bereich: 'reaktionen', titel: 'Masse, Stoffmenge, molare Masse', kurz: 'Zählen durch Wiegen',
+  einstieg: 'In einem Schluck Wasser sind mehr Moleküle als Sandkörner an allen Stränden der Erde. Zählen kann sie niemand, wiegen schon.',
+  fakten: [['Ein Mol jedes Stoffs enthält gleich viele Teilchen.', 'Ein Mol jedes Stoffs wiegt gleich viel.'], ['Die molare Masse von Wasser ist 18 g/mol.', 'Die molare Masse von Wasser ist 17 g/mol.'], ['Die Stoffmenge berechnet man als Masse geteilt durch molare Masse.', 'Die Stoffmenge berechnet man als Masse mal molare Masse.'], ['Die Zahlen vor den Formeln geben das Verhältnis der Stoffmengen an.', 'Die Zahlen vor den Formeln geben das Verhältnis der Massen an.'], ['32 g Sauerstoff {O2} sind 1 mol.', '16 g Sauerstoff {O2} sind 1 mol.'], ['Bei {2 H2 + O2 -> 2 H2O} entstehen aus 2 mol Wasserstoff 2 mol Wasser.', 'Bei {2 H2 + O2 -> 2 H2O} entstehen aus 2 mol Wasserstoff 3 mol Wasser.']],
   abschnitte: [
     { t: 'Das Mol', x: 'Atome sind zu klein zum Zählen. Man fasst sie zu Paketen zusammen: Ein **Mol** enthält rund $6{,}022 \\cdot 10^{23}$ Teilchen. Die Größe heißt **Stoffmenge** $n$.' },
     { t: 'Molare Masse', x: 'Die **molare Masse** $M$ gibt an, wie viel Gramm ein Mol wiegt. Für ein Element steht der Zahlenwert im Periodensystem: Die Atommasse von Kohlenstoff ist 12 u, die molare Masse 12 g/mol. Bei Verbindungen addiert man:\n\n$M(\\text{H}_2\\text{O}) = 2 \\cdot 1\\,\\frac{\\text{g}}{\\text{mol}} + 16\\,\\frac{\\text{g}}{\\text{mol}} = 18\\,\\frac{\\text{g}}{\\text{mol}}$' },

@@ -35,6 +35,7 @@ export function leseFormel(text) {
     ladung = (Number(zahl || 1)) * (l[2] === '+' ? 1 : -1);
     t = vor;
   }
+  if (t === 'e' && ladung === -1) return { atome: {}, ladung }; // Elektron
   const atome = {};
   for (const teil of t.split('·')) {
     const m = /^(\d*)(.*)$/.exec(teil);
