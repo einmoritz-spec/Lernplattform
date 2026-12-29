@@ -428,7 +428,7 @@
     const aktiv = S.w.filter(w => W[w.id]);
     r.onclick = null;
     if (!aktiv.length) { r.innerHTML = `<div class="st-leer"><div class="st-leer-t">Rechts Widgets einschalten</div></div>`; return; }
-    r.innerHTML = aktiv.map((w, i) => `<section class="stw g${w.g || W[w.id].std}" data-i="${i}" data-id="${esc(w.id)}"${bearbeiten ? "" : ` style="min-height:${StartVorab.hoehe(w.id, w.g || W[w.id].std)}px"`}>
+    r.innerHTML = aktiv.map((w, i) => `<section class="stw g${w.g || W[w.id].std}" data-i="${i}" data-id="${esc(w.id)}"${(h => bearbeiten || !h ? "" : ` style="min-height:${h}px"`)(StartVorab.hoehe(w.id, w.g || W[w.id].std))}>
       ${bearbeiten ? `<div class="stw-bearb"><button class="stw-griff" data-griff aria-label="Verschieben">${IC.griff}</button><span class="stw-gr">${["S", "M", "L"].map(g => `<button data-g="${g}" class="${(w.g || W[w.id].std) === g ? "an" : ""}">${g}</button>`).join("")}</span><button class="stw-x" data-weg data-tip="Entfernen">${IC.weg}</button></div>` : ""}
       <div class="stw-in"><div class="stw-lade"></div></div></section>`).join("");
     const braucht = aktiv.some(w => W[w.id].planung);

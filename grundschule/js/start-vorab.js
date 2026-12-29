@@ -1,8 +1,10 @@
-/* Startseite beim Laden: Statt einer Ladeanzeige steht sofort die Seite selbst da, erst in Flächen, dann kommen die Details.
+/* Startseite beim Laden: zwei Bilder, mehr nicht. Erst steht die ganze Seite schemenhaft da (Flächen, blasse Schrift, leere Kacheln), dann blendet alles
+   zusammen auf: Symbole, Schrift, Landschaft, Pflanzen, Tiere, Schnee. Nichts davon darf einzeln erscheinen.
    1. kopf()   im <head>: Himmelsfarbe für das allererste Bild
    2. anfang() am Anfang von <body> (frueh-seite.js): Himmel und Flächen der Landschaft (szene-grund.js) oder der eigene Hintergrund
-   3. seite()  in #haupt (lader.js): Datum, Suche, Fächer, Widgets als leere Karten in der Größe vom letzten Mal, Symbole blenden ein, sobald sie da sind
-   4. fertig() aus app.js: die echte Seite steht an derselben Stelle, szene.js blendet die gezeichnete Landschaft über die Flächen
+   3. seite()  in #haupt (lader.js): Datum, Suche, Fächer, Widgets als leere Karten in der Größe vom letzten Mal. Mit der Schrift zusammen wird das Schemen sichtbar
+   4. fertig() aus app.js: die echte Seite steht an derselben Stelle, noch schemenhaft (body.vb-schemen)
+   5. auf()    wenn bereit() (Symbole, Widgets, Ferien) erfüllt ist und szene.js die Landschaft samt Tieren fertig hat: alles blendet in einem Zug auf
    Der Aufbau der Seite (html) ist derselbe, den js/start.js benutzt, so springt beim Wechsel nichts. Schon hier Angetipptes gilt: Fächer öffnen sich, Knöpfe
    lösen aus, sobald die App da ist. Gemerkt wird je Gerät, in „lernplattform:vorab“: Größe der Widgets, eigener Hintergrund, Name des Festes. */
 window.StartVorab = (() => {
@@ -13,7 +15,8 @@ window.StartVorab = (() => {
   const merken = x => { try { localStorage.setItem(LS, JSON.stringify({ ...lies(LS), ...x })); } catch { } };
   const dunkel = () => document.documentElement.classList.contains("gs-dunkel"), modus = () => dunkel() ? "dunkel" : "hell";
   const heute = d => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-  let an = false, warte = null, st = null;
+  let an = false, warte = null, st = null, schemen = false, steht = 0;
+  const pause = ms => new Promise(r => setTimeout(r, ms));
 
   /* Geht es überhaupt zur Startseite? Nicht bei geteilter Tafel, Planung, Arbeitsblatt und nicht, wenn zuletzt die Tafel offen war */
   function zurStartseite() {
@@ -32,16 +35,21 @@ window.StartVorab = (() => {
   function kopf() {
     if (!zurStartseite()) return; an = true; const E = landschaft(); if (!E || !E.zeit) return;
     const f = SzGrund.licht(new Date(), E.jahr ? SzGrund.JAHR[new Date().getMonth()] : null).farben.map(c => dunkel() ? SzGrund.mix(c, [24, 32, 48], .7) : c);
-    document.documentElement.style.background = `linear-gradient(${SzGrund.css(f[0])},${SzGrund.css(f[1])} 48vh,${SzGrund.css(f[2])} 88vh)`;
+    document.documentElement.style.backgroundImage = `linear-gradient(${SzGrund.css(f[0])},${SzGrund.css(f[1])} 48vh,${SzGrund.css(f[2])} 88vh)`;
   }
   function anfang() {
-    if (!an) return; const b = document.body, E = landschaft(), h = eigener(); b.classList.add("startseite", "vorab"); document.documentElement.style.background = "";
+    if (!an) return; const b = document.body, E = landschaft(), h = eigener(); b.classList.add("startseite", "vorab", "vb-schemen", "vb-zu"); schemen = true; setTimeout(zeigen, 2500);
     try {
-      if (E) { st = SzGrund.stell(new Date(), E, feste(E)); SzGrund.flaechen(st, Math.min(2, devicePixelRatio || 1)); }
+      if (E) { st = SzGrund.stell(new Date(), E, feste(E)); SzGrund.flaechen(st, Math.min(2, devicePixelRatio || 1));
+        /* am Handy endet der Himmel vor dem ersten Bild schon dort, wo später die ruhige Fläche beginnt */
+        if (st.held && E.zeit) { const f = st.h.farben.map(c => SzGrund.css(c)), g = SzGrund.css(st.grund); document.documentElement.style.backgroundImage = `linear-gradient(${f[0]},${f[1]} ${Math.round(st.held * .5)}px,${f[2]} ${Math.round(st.held * .8)}px,${g} ${st.held}px)`; } }
       else if (h) { const e = document.createElement("div"); e.id = "hgEbene"; e.className = h.foto ? "foto" : ""; e.setAttribute("aria-hidden", "true"); e.style.background = h.hinter; e.style.setProperty("--hg-korn", h.korn); b.prepend(e);
         b.classList.add(...h.klassen.filter(k => /^hg(-[a-z]+)*$/.test(k))); b.style.setProperty("--hg-blur", h.blur); b.style.setProperty("--hg-dunkler", h.dunkler); const m = $('meta[name="theme-color"]'); if (m && h.rand) m.content = h.rand; }
     } catch (e) { console.error(e); }
   }
+
+  /* Das Schemen erscheint als Ganzes, bis dahin steht nur der Himmel */
+  function zeigen() { if (steht) return; steht = performance.now(); document.body.classList.remove("vb-zu"); setTimeout(() => { document.documentElement.style.backgroundImage = ""; }, 400); }
 
   /* ---------- Aufbau der Startseite, für js/start.js und die Vorschau ---------- */
   const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
@@ -92,22 +100,38 @@ window.StartVorab = (() => {
     const faecher = [...Faecher.sichtbar().map(f => ({ id: f, name: Faecher.name(f, land) })), { id: "gestalten", name: "Unterricht gestalten" }, { id: "arbeitsblatt", name: "Arbeitsblätter", ziel: "blaetter" }];
     h.innerHTML = html({ faecher, leer: !reihe().length, vorab: true, fest: v?.tag === heute(new Date()) ? v.name : "" }) + `<p class="vb-hinweis" role="status"><span class="nur-vorlesen">Startseite wird geladen.</span><span class="lader-hinweis" aria-hidden="true">Das dauert länger als sonst – vermutlich ist die Verbindung langsam.</span></p>`;
     /* Karten wie zuletzt gepackt */ if (reihe().length) window.StartRaster?.an($("#stRaster")); if (st) SzGrund.ton();
-    /* Symbole: sobald eines da ist, blendet es über seiner Kachel ein */
-    for (const i of $$("img[data-sym]", h)) { if (getComputedStyle(i).display === "none") continue; const b = new Image(); b.onload = () => { if (!i.isConnected) return; const k = i.cloneNode(); k.src = b.src; k.removeAttribute("data-sym"); k.className += " vb-da"; k.style.cssText += `;position:absolute;left:${i.offsetLeft}px;top:${i.offsetTop}px;width:${i.offsetWidth}px;height:${i.offsetHeight}px`; i.after(k); }; b.src = i.dataset.sym; }
+    /* Symbole schon holen, gezeigt werden sie erst mit allem anderen */
+    for (const i of $$("img[data-sym]", h)) if (getComputedStyle(i).display !== "none") new Image().src = i.dataset.sym;
+    Promise.race([Promise.all(["700 14px Nunito", "800 14px Nunito"].map(f => document.fonts.load(f))).catch(() => { }), pause(700)]).then(() => requestAnimationFrame(zeigen));
     h.addEventListener("click", tipp); addEventListener("hashchange", anders); return true;
   }
   function tipp(e) { const k = e.target.closest(".st-such,[data-tafel-auf],#stAnpassen"); if (!k || !an) return; warte = k.matches("[data-tafel-auf]") ? "[data-tafel-auf]" : "#" + k.id; k.classList.add("vb-warte"); }
   /* Vor dem Fertigwerden ein Fach angetippt: die Landschaft räumt den Platz für die Ladeanzeige der neuen Seite */
   function anders() { if (!an || zurStartseite()) return; weg(); if (!window.Portal) $("#haupt").innerHTML = GSLader.html(GSLader.art()); }
   function weg() {
-    if (!an) return; an = false; const b = document.body; removeEventListener("hashchange", anders); b.classList.remove("vorab", "startseite", "hg-klar", "hg-rauch", ...SzGrund.KLASSEN); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler");
+    if (schemen) { schemen = false; zeigen(); document.body.classList.remove("vb-schemen"); } if (!an) return; an = false; const b = document.body; removeEventListener("hashchange", anders); b.classList.remove("vorab", "startseite", "hg-klar", "hg-rauch", ...SzGrund.KLASSEN); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler");
     $("#szHimmel")?.remove(); $("#szRand")?.remove(); const e = $("#hgEbene"); if (e) e.style.background = ""; document.documentElement.style.background = ""; const m = $('meta[name="theme-color"]'); if (m) m.content = dunkel() ? "#1b1d20" : "#faf8f4";
   }
   /* Die echte Startseite steht. Ab jetzt sind hintergrund.js und szene.js zuständig */
   function fertig() {
     if (!an) return; an = false; removeEventListener("hashchange", anders); const b = document.body; b.classList.remove("vorab"); b.classList.add("vb-eben"); setTimeout(() => b.classList.remove("vb-eben"), 1500);
+    bereit().then(() => { if (!landschaft() || !window.Szene) auf(); }); setTimeout(auf, 12000);   // sonst öffnet szene.js, spätestens nach zwölf Sekunden geht es ohne Landschaft weiter
     if (warte) { const w = warte; warte = null; setTimeout(() => $(w)?.click(), 0); }
   }
+  /* Ist die Seite selbst vollständig? Symbole geladen, Widgets gefüllt, Ferien bekannt (Name des Festes). Wartet höchstens fünf Sekunden */
+  const sichtbar = () => $$(".st-app img,.st-dock img").filter(i => i.offsetWidth);
+  async function bereit() {
+    if (!schemen) return; const ende = performance.now() + 5000;
+    while (schemen && performance.now() < ende && (an || $(".vb-leer") || $("#stRaster .stw-lade") || sichtbar().some(i => !i.complete))) await pause(40);
+    if (!schemen) return; await Promise.race([Promise.all([window.SzeneStart?.ferien?.(), ...sichtbar().map(i => i.decode().catch(() => { }))]), pause(Math.max(0, ende - performance.now()))]);
+    await pause(Math.max(0, 500 - (performance.now() - steht)));   // ein Schemen, das nur kurz aufblitzt, wirkt wie ein Flackern
+  }
+  /* Alles zusammen aufblenden. Über jedem Symbol liegt dafür kurz sein Bild, die Kachel darunter bleibt stehen */
+  function auf() {
+    if (!schemen) return; schemen = false; zeigen(); const ruhig = matchMedia("(prefers-reduced-motion:reduce)").matches;
+    if (!ruhig) for (const i of sichtbar()) { if (!i.naturalWidth) continue; const s = document.createElement("span"), a = i.getBoundingClientRect(), p = i.parentElement.getBoundingClientRect(); s.className = "sz-sym"; s.style.cssText = `left:${a.left - p.left}px;top:${a.top - p.top}px;width:${a.width}px;height:${a.height}px;border-radius:${getComputedStyle(i).borderRadius};background-image:url("${i.src}")`; i.classList.add("vb-warten"); i.after(s); setTimeout(() => { i.classList.remove("vb-warten"); requestAnimationFrame(() => s.remove()); }, 950); }
+    document.body.classList.add("vb-auf"); document.body.classList.remove("vb-schemen"); setTimeout(() => document.body.classList.remove("vb-auf"), 1000);
+  }
   kopf();
-  return { anfang, seite, fertig, weg, html, symbol, hoehe, merken, laeuft: () => an };
+  return { bereit, auf, anfang, seite, fertig, weg, html, symbol, hoehe, merken, laeuft: () => an };
 })();

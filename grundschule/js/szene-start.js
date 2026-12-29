@@ -21,7 +21,7 @@ window.SzeneStart = (() => {
 
   /* Sommerferien des eigenen Bundeslandes */
   const land = () => { const plan = lies("gsp.jahresplaene")?.einst?.land; return plan || { he: "HE", th: "TH", lsa: "ST" }[lies("gsp.land")] || Schuljahr.land(); };
-  let kal = "";
+  let kal = "", holtFerien = null;
   async function ferien() {
     if (!E.feste) return; const l = land(); if (kal === l) return;
     const k = await Schuljahr.laden(); if (!k) return; kal = l;
@@ -36,7 +36,7 @@ window.SzeneStart = (() => {
     warte = setTimeout(() => { warte = 0; festName(); Szene.nachziehen(); }, 60); });
 
   function zeige() {
-    festName(); ferien();
+    festName(); holtFerien = ferien();
     if (!E.zeit && !E.jahr && !E.feste) return false;
     Szene.an(); blick.observe(document.body, { childList: true, subtree: true }); return true;
   }
@@ -75,5 +75,5 @@ window.SzeneStart = (() => {
   /* Kachel „Landschaft“ in der Hintergrundwahl */
   const landschaft = () => E.zeit || E.jahr;
   const landschaftAn = () => { if (!landschaft()) { E.zeit = E.jahr = true; speichern(); } };
-  return { zeige, weg, einstellungen, landschaft, landschaftAn };
+  return { ferien: () => holtFerien, zeige, weg, einstellungen, landschaft, landschaftAn };
 })();
