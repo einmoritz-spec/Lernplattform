@@ -21,8 +21,9 @@ const flach = P => { const F = new Float32Array(P.length * 6); P.forEach((v, i) 
 const modelle = new Map(), SCHLAEGE = 12;
 /* ---------- Säugetiere ---------- */
 self.TIERE = {}; self.tier = (id, a) => TIERE[id] = a; let tiereDa = null;
+const tiereMotor = () => { if (!tiereDa) { tiereDa = new Set(); ["motor", "bilder"].forEach(f => lade("../tiere/" + f + ".js")); } };
 async function saeugetier(nr, id, haltung) {
-  if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } if (!tiereDa) { tiereDa = new Set(); ["motor", "bilder"].forEach(f => lade("../tiere/" + f + ".js")); }
+  if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } tiereMotor();
   const art = id.split("-")[0]; for (const f of [art, ...(/-jung/.test(id) && art === "reh" ? ["reh_kitz"] : [])]) if (!tiereDa.has(f)) { tiereDa.add(f); lade("../tiere/arten/" + f + ".js"); }
   const a = TIERE[id]; if (!a) throw new Error("kein Modell für " + id); const v = new Tier(a), H = a.haltungen, h = aufBoden(v, voll(a, H[haltung] || H.ruhe)), { D, I, mitte, T } = v.bauen(h), n = D.length / 24, B = new Float32Array(n);
   /* Mittellinie zum Drehen von Hals und Kopf: 0–9 Rumpf (atmet), 10–14 vom Halsansatz zum Kopfgelenk */
@@ -34,7 +35,7 @@ async function saeugetier(nr, id, haltung) {
 }
 self.onmessage = async ({ data: { nr, id, art } }) => {
   try {
-    if (art === "vorab") { if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } return self.postMessage({ nr, FS }); }
+    if (art === "vorab") { if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } tiereMotor(); return self.postMessage({ nr, FS, FELL: typeof FS_FELL === "string" ? FS_FELL : null }); }
     if (id.startsWith("tier/")) return await saeugetier(nr, id.slice(5), art.split(":")[1]);
     const a = await hole(id); if (!a) throw new Error("kein Modell für " + id); let v = modelle.get(id); if (!v) { v = new Vogel(a); modelle.set(id, v); if (modelle.size > 3) modelle.delete(modelle.keys().next().value); }
     const h0 = a.haltungen, fliegt = art === "flug" && a.offen, gleit = a.gleiten || { arm: 9, hand: -5, pfeil: 2, pfeilHand: 14, biegung: .05 }, h = fliegt ? { ...h0.flug, fluegel: gleit } : { ...(art !== "wasser" && h0.sitz || h0.ruhe) }, tief = art === "sitz" && a.bein && !a.bein.schwimm ? a.bein.lauf * (a.laenge < 30 ? .42 : .2) : 0, gier = h.gier || 0; h.gier = 0; delete h.fisch; if (tief) { h.greift = true; h.bein = [0, 1].map(i => ({ ...h.bein?.[i], y: (h.bein?.[i]?.y || 0) + tief })); }   // sitzt: Bauch tief über dem Ast, Zehen greifen

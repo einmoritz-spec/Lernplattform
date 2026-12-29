@@ -150,7 +150,7 @@ function neu(c, grob) {
   const fertig = p => { if (p.ok === undefined) { p.ok = g.getProgramParameter(p, g.LINK_STATUS); if (!p.ok) { const t = [g.getProgramInfoLog(p), g.getShaderInfoLog(p[g.VERTEX_SHADER]), g.getShaderInfoLog(p[g.FRAGMENT_SHADER])].join(" | "); console.error("Heranzoomen:", t); throw new Error(t); } } return p; };
   let P; const nimm = p => { P = fertig(p); g.useProgram(p); }, ort = n => { if (!P.u.has(n)) P.u.set(n, g.getUniformLocation(P, n)); return P.u.get(n); };
   const u = (n, ...v) => { const o = ort(n); if (o === null) return; const w = v[0]; Array.isArray(w) ? g["uniform" + w.length + "f"](o, ...w) : g["uniform" + v.length + "f"](o, ...v); }, tx = (n, i, t) => { g.activeTexture(g.TEXTURE0 + i); g.bindTexture(g.TEXTURE_2D, t); g.uniform1i(ort(n), i); };
-  const pW = prog(VQ, FW), pAb = prog(VQ, FAB), pAuf = prog(VQ, FAUF), pF = prog(VF, FF), pH = prog(VH, FH), pP = prog(VP, FP), pS = prog(VTS, FTS), pQ = prog(VQ, FQ); let pT = null;
+  const pW = prog(VQ, FW), pAb = prog(VQ, FAB), pAuf = prog(VQ, FAUF), pF = prog(VF, FF), pH = prog(VH, FH), pP = prog(VP, FP), pS = prog(VTS, FTS), pQ = prog(VQ, FQ); let pT = null; const pTs = new Map();   // je Shader ein Programm: Vögel und Säugetiere haben eigene
   const vaQ = g.createVertexArray(), bQ = g.createBuffer(); g.bindVertexArray(vaQ); g.bindBuffer(g.ARRAY_BUFFER, bQ); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0);
   for (const p of [pW, pAb, pAuf, pF, pQ]) g.bindAttribLocation(p, 0, "a"); for (const p of [pH, pP]) { g.bindAttribLocation(p, 0, "a"); g.bindAttribLocation(p, 1, "i"); g.bindAttribLocation(p, 2, "j"); } for (const p of [pW, pAb, pAuf, pF, pH, pP, pQ]) g.linkProgram(p);
   const voll = () => { g.bindVertexArray(vaQ); g.drawArrays(g.TRIANGLE_STRIP, 0, 4); };
@@ -181,7 +181,7 @@ function neu(c, grob) {
   function flach(t, x, y, b, h, o = {}) { nimm(pF); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); u("r", [x, y, b, h]); u("W", [W, H]); u("dir", o.dir || 1); u("rot", o.rot || 0); u("al", o.al ?? 1); u("um", o.um ? 1 : 0); u("lod", o.lod || 0); u("weht", o.weht || 0); u("zeit", o.zeit || 0); u("saum", o.saum || 0); u("ton", o.ton || [1, 1, 1]); tx("t", 0, t); voll(); }
 
   /* ---------- Tier ---------- */
-  function tierProgramm(FS) { if (!pT) { let f = FS; const a = "void main(){", e = /o=vec4\(pow\(clamp\(f,0\.,1\.\),vec3\(1\.\)\),1\.\);/; f = f.replace(a, "in float hoeh;uniform vec3 ton,saum;\n" + a + "if(hoeh<0.)discard;"); f = e.test(f) ? f.replace(e, "float rl=pow(1.-clamp(N.z,0.,1.),2.6)*smoothstep(-.2,.8,N.y*.8-N.x*.45+.25);o=vec4(clamp(f*ton+saum*rl*(.35+c),0.,1.),1.);") : f; pT = prog(VT, f); } }
+  function tierProgramm(FS) { pT = pTs.get(FS); if (!pT) { let f = FS; const a = "void main(){", e = /o=vec4\(pow\(clamp\(f,0\.,1\.\),vec3\(1\.\)\),1\.\);/; f = f.replace(a, "in float hoeh;uniform vec3 ton,saum;\n" + a + "if(hoeh<0.)discard;"); f = e.test(f) ? f.replace(e, "float rl=pow(1.-clamp(N.z,0.,1.),2.6)*smoothstep(-.2,.8,N.y*.8-N.x*.45+.25);o=vec4(clamp(f*ton+saum*rl*(.35+c),0.,1.),1.);") : f; pT = prog(VT, f); pTs.set(FS, pT); } }
   function modell(m) {
     tierWeg(); tierProgramm(m.FS);
     const va = g.createVertexArray(), v = { m, va, puffer: [], n: m.I.length }, puf = (z, d) => { const b = g.createBuffer(); g.bindBuffer(z, b); g.bufferData(z, d, g.STATIC_DRAW); v.puffer.push(b); return b; };
