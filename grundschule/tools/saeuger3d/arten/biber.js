@@ -23,7 +23,7 @@ module.exports = bau({
   mittelfuss: [.15, .3],
   schwanz: { g: [[-20.6, 6.4, 0], [-24.0, 3.8, 0], [-27.6, 2.2, 0], [-31.4, 1.6, 0], [-35.4, 1.4, 0], [-39.4, 1.25, 0]], r: [2.9, 1.9, .95, .62, .55, .4] },
   krallen: [40, 33, 29], kralle: .95, sohle: [44, 37, 34], fein: { pfote: 2.9, nah: 21.2 + DX }, schnurr: schnurr(22.7 + DX, 9.7 + DY, 2.1, 12, 4.4),
-  beinstrich: [8, 5], haarab: .5, mitte: [-4, 11, 0],
+  schnurrfarbe: [96, 74, 58], beinstrich: [8, 5], haarab: .5, mitte: [-4, 11, 0],
   fell(p, n, g, z) {
     let [x, y] = p; const s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.35, .9, n[1]), fl = r(2.2);
     let a = M([66, 47, 35], [52, 37, 29], o), b = M([118, 86, 63], [98, 71, 52], o), l = 4.2, d = .80, dunkel = .35 + .3 * o, steif = .35, mel = 1;
@@ -41,5 +41,5 @@ module.exports = bau({
     return { a, b, l, d, dunkel, steif };
   },
   ohrfell: (rand, innen) => innen ? M([58, 43, 36], [80, 56, 41], auf(.4, .9, rand)) : M([60, 41, 30], [84, 58, 41], auf(.5, .95, rand)),
-  wesen: { bauch: 10.6, gesaess: 9.4, formen: { liegen: { brust: -.12, hals: -.10 }, keulen: { nick: 1.12, lende: -.30, brust: -.42, schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, sitz: { schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, hoch: { hand: [4.2, .2, 2.3, 0, -2.5, .3, .35] } }, kann: ["schwimmen", "nagen"], futter: { art: "zweig", r: .45, farbe: [148, 128, 84] }, gewichte: { huschen: 0, gehen: 3, knabbern: 3.4, maennchen: .8, putzen: 1.6, nagen: 2.4, schwimmen: 2.4 }, gang: { art: "gehen", wiege: .8, federn: .8 }, schwanzdick: [2.4, 1.4, 1, .9, .8], wedeln: .25, traege: .75, weg: [16, 40] },
+  wesen: { bauch: 10.6, gesaess: 9.4, formen: { liegen: { brust: -.12, hals: -.10 }, keulen: { nick: 1.12, lende: -.30, brust: -.42, schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, sitz: { schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, hoch: { hand: [4.2, .2, 2.3, 0, -2.5, .3, .35] } }, kann: ["schwimmen", "nagen"], futter: { art: "zweig", r: .55, farbe: [148, 128, 84] }, gewichte: { huschen: 0, gehen: 3, knabbern: 3.4, maennchen: .8, putzen: 1.6, nagen: 2.4, schwimmen: 2.4 }, gang: { art: "gehen", wiege: .8, federn: .8 }, schwanzdick: [2.4, 1.4, 1, .9, .8], wedeln: .25, traege: .75, weg: [16, 40] },
 });

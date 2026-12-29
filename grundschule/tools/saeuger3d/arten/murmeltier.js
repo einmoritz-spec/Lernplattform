@@ -19,7 +19,7 @@ module.exports = bau({
   mittelfuss: [.18, .42],
   schwanz: { g: [[-19.6, 7.6, 0], [-22.6, 6.0, 0], [-25.4, 4.6, 0], [-28.0, 3.6, 0], [-30.6, 3.0, 0], [-33.0, 2.8, 0]], r: [1.7, 1.5, 1.4, 1.3, 1.1, .6] },
   krallen: [38, 32, 28], kralle: .8, sohle: [62, 50, 45], fein: { pfote: 3.2, nah: 16.2 + DX }, schnurr: schnurr(19.9 + DX, 14.9 + DY, 1.5, 12, 3.6),
-  beinstrich: [9, 5.5], haarab: .5, mitte: [-3, 11, 0],
+  schnurrfarbe: [70, 60, 54], beinstrich: [9, 5.5], haarab: .5, mitte: [-3, 11, 0],
   fell(p, n, g, z) {
     let [x, y] = p; const s = Math.abs(p[2]), r = z.rauschen, f = r(.8) - .5, o = auf(-.35, .9, n[1]), fl = r(2.3);
     /* Rücken graubraun gestichelt, Flanken und Brust gelblich rostfarben */
