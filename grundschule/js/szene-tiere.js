@@ -49,21 +49,25 @@ const laenge = cm => 70 * (cm / 55) ** (cm < 55 ? .8 : .62), tiefe = y => { cons
 const proCm = (m, y) => laenge(m.A.cm) / m.A.cm * tiefe(y);
 
 /* ---------- Auslosung ---------- */
-const DAUER = 1200;
-const KANAL = [{ n: "gross", v: 0, wer: a => !a.klein, p: .95 }, { n: "klein", v: 640, wer: a => a.klein, p: .85, handy: 0 }, { n: "klein2", v: 260, wer: a => a.klein, p: .8, ab: 1700 }];
+/* Der Regler „Wie viele Tiere?“ (Szene.viel) kürzt ab Stufe 4 die Besuche und lässt zusätzliche Kanäle zu */
+let DAUER = 1200, stufe = 0;
+const KANAL = [{ n: "gross", v: 0, wer: a => !a.klein, p: .95 }, { n: "klein", v: 640, wer: a => a.klein, p: .85, handy: 4 }, { n: "klein2", v: 260, wer: a => a.klein, p: .8, handy: 5, ab: 1700, abStufe: 4 }, { n: "klein3", v: 930, wer: a => a.klein, p: .8, handy: 9, stufe: 5 }];
+const versatz = k => k.v * DAUER / 1200;
+function einteilen() { const v = Szene.viel(); if (v.menge === stufe) return; stufe = v.menge; DAUER = v.dauer; auftritte.clear(); }
 const phase = ms => { const s = Szene.sonne(new Date(ms)); return s.hoehe < -5 ? 0 : s.hoehe < 11 ? s.h < s.mittag ? 1 : 3 : 2; };
-function waehle(r, ms, k) { const mo = new Date(ms).getMonth(), p = phase(ms), l = Object.entries(ART).filter(([, a]) => k.wer(a) || st.handy).map(([i, a]) => [i, (+a.j[mo]) * (+a.h[p]) ** 1.5 * a.rang]).filter(x => x[1]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if ((s -= g) <= 0) return i; return null; }
+function waehle(r, ms, k) { const mo = new Date(ms).getMonth(), p = phase(ms), l = Object.entries(ART).filter(([, a]) => k.wer(a) || st.handy && k.n === "gross" && stufe < 4).map(([i, a]) => [i, (+a.j[mo]) * (+a.h[p]) ** 1.5 * a.rang]).filter(x => x[1]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if ((s -= g) <= 0) return i; return null; }
 function auftritt(k, n) {
-  const key = k.n + ":" + n; let b = auftritte.get(key); if (b) return b; const ms = (n * DAUER + k.v) * 1000, r = wurf(k.n, n, "tier"); b = { ms, M: [] }; auftritte.set(key, b); for (const [q] of auftritte) if (auftritte.size > 8) auftritte.delete(q); else break;
-  if (r() > k.p) return b; const id = waehle(r, ms, k); if (!id) return b; const mo = new Date(ms).getMonth(), wer = gruppe(id, r, mo, st.handy ? 2 : 3).filter(w => IDX[bildname(id, w, mo)]), S = wegplan(r, id, k);
+  const key = k.n + ":" + n; let b = auftritte.get(key); if (b) return b; const ms = (n * DAUER + versatz(k)) * 1000, r = wurf(k.n, n, "tier"); b = { ms, M: [] }; auftritte.set(key, b); for (const [q] of auftritte) if (auftritte.size > 14) auftritte.delete(q); else break;
+  if (r() > Math.min(1, k.p * Szene.viel().oft)) return b; const id = waehle(r, ms, k); if (!id) return b; const mo = new Date(ms).getMonth(), wer = gruppe(id, r, mo, st.handy ? 2 : 3).filter(w => IDX[bildname(id, w, mo)]), S = wegplan(r, id, k);
   wer.forEach((w, i) => { const name = bildname(id, w, mo), m = { id, wer: w, name, A: ART[id], I: IDX[name], i, S: [], r: wurf(k.n, n, i) }; drehbuch(m, S, wer, mo); b.M.push(m); }); return b;
 }
 
 /* ---------- Ablauf ---------- */
 /* Rastplätze der Gruppe: Zeiten und Orte. Rein und raus geht es hinter den Baumgruppen am Rand */
 function wegplan(r, id, k) {
-  const klein = ART[id].klein, B = st.breit, D = st.hoch - st.wl, links = r() < .5 && !klein, raus = klein ? false : r() < .65 ? links : !links, n = 5 + Math.floor(r() * 3), P = [], hinten = r() < .35;
-  let x = links ? .26 : .74; for (let i = 0; i < n; i++) { const vorn = Math.min((st.boden(x * B) - st.wl) / D - .06, st.held ? .42 : .72), t = klein ? misch(.34, vorn, .35 + .6 * r()) : misch(.13, Math.max(.2, vorn * .92), hinten ? r() * .4 : .25 + .7 * r()); P.push({ x: x * B, y: st.wl + D * Math.min(t, vorn) }); x = klemm(x + (r() - .5) * (st.handy ? .5 : .36), st.handy ? .24 : .25, st.handy ? .76 : .74); }
+  const klein = ART[id].klein, B = st.breit, D = st.hoch - st.wl, links = r() < .5 && !klein, eng = stufe > 3, spur = { gross: .66, klein: .34, klein2: .68, klein3: .5 }[k.n], raus = klein ? false : r() < .65 ? links : !links, n = Math.max(3, Math.round((5 + Math.floor(r() * 3)) * DAUER / 1200)), P = [], hinten = r() < .35 || eng;   // eng: Sind viele da, bleiben die Großen hinten und jeder Kleine in seiner Spur vorn
+ 
+  let x = eng && klein ? spur : links ? .26 : .74; for (let i = 0; i < n; i++) { const vorn = Math.min((st.boden(x * B) - st.wl) / D - .06, st.held ? .42 : .72), t = klein ? misch(.34, vorn, eng ? { klein: .88, klein2: .7, klein3: .52 }[k.n] + .1 * r() : .35 + .6 * r()) : misch(.13, Math.max(.2, vorn * .92), hinten ? r() * .4 : .25 + .7 * r()); P.push({ x: x * B, y: st.wl + D * Math.min(t, vorn) }); x = eng && klein ? spur + (r() - .5) * .12 : klemm(x + (r() - .5) * (st.handy ? .5 : .36), st.handy ? .24 : .25, st.handy ? .76 : .74); }
   const zeiten = [], ende = DAUER - 60; let t = 40 + r() * 20; for (let i = 0; i < n; i++) { zeiten.push(t); t += (ende - 50) / n * (.75 + .5 * r()); } const f = (ende - 40) / t; /* Nur manchmal führt der Weg an den Bach, dann einmal */
   const trink = r() < (id === "eichhoernchen" ? .3 : .5) ? 1 + Math.floor(r() * (n - 2)) : -1; if (trink > 0) P[trink] = { x: st.bach(P[trink].y).x + B * .07 * (klein || P[trink].x > st.bach(P[trink].y).x ? 1 : -1), y: P[trink].y };
   return { P, trink, zeiten: zeiten.map(z => z * Math.min(1, f)), ende, links, raus };
@@ -169,14 +173,14 @@ const an = () => !!(st?.wald && st.lichtung && Szene.E.tiere !== false);
 function bauen(s) { st = s; if (!an()) return; index(); const k = [s.breit, s.hoch, s.wl, s.ort, s.jahr].join(); if (k !== schluessel) { schluessel = k; auftritte.clear(); } bauen.licht = s.h.licht.map(v => v.toFixed(2)).join(); }
 function uhr(t, B) { const j = Szene.jetzt().getTime(); if (j !== basis) { basis = j; stand = t; } const z = j + (t - stand); return B ? z : Math.floor(z / 60000) * 60000 + 30000; }
 const lage = (m, u) => { const S = m.S; if (!S.length || u < S[0].a) return null; let a = 0, b = S.length - 1; while (a < b) { const q = a + b + 1 >> 1; S[q].a <= u ? a = q : b = q - 1; } const s = S[a]; return u > s.a + s.d + .05 ? null : s.z(u - s.a); };
-const kanaele = () => KANAL.filter(k => !(st.handy && k.handy === 0) && !(k.ab && st.breit < k.ab));
-function jetztDa() { const l = []; for (const k of kanaele()) { const n = Math.floor((T / 1000 - k.v) / DAUER); for (const x of [n - 1, n]) { if (x < n && !auftritte.has(k.n + ":" + x)) continue; const b = auftritt(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { const z = lage(m, u); if (z) l.push([m, z]); } } } return l; }
+const kanaele = () => { einteilen(); return KANAL.filter(k => !(st.handy && k.handy > stufe) && !(k.stufe > stufe) && !(k.ab && !st.handy && st.breit < k.ab && !(stufe >= k.abStufe))); };
+function jetztDa() { const l = []; for (const k of kanaele()) { const n = Math.floor((T / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { if (x < n && !auftritte.has(k.n + ":" + x)) continue; const b = auftritt(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { const z = lage(m, u); if (z) l.push([m, z]); } } } return l; }
 function bild(c, dt, t, s, B) {
   sicht = []; st = s; if (!an() || !IDX) return; T = uhr(t, B); zuletzt = performance.now(); const l = jetztDa().sort((a, b) => (a[1].stamm ?? a[1].y) - (b[1].stamm ?? b[1].y)); for (const [m, z] of l) male(c, m, z);
   for (const [n] of blaetter) if (blaetter.size > 7 && !l.some(([m]) => m.name === n)) { blaetter.delete(n); break; }
 }
 /* So viele Tiere sind im Fenster um ms da, damit es mit den Vögeln nicht zu voll wird */
-const anzahl = ms => { if (!an() || !IDX) return 0; const z = ms => { let s = 0; for (const k of kanaele()) s += Math.min(2, auftritt(k, Math.floor((ms / 1000 - k.v) / DAUER)).M.length); return s; }; return Math.max(z(ms), z(ms + 1190000)); };
+const anzahl = ms => { if (!an() || !IDX) return 0; const z = ms => { let s = 0; for (const k of kanaele()) s += Math.min(2, auftritt(k, Math.floor((ms / 1000 - versatz(k)) / DAUER)).M.length); return s; }; return Math.max(z(ms), z(ms + DAUER * 1000 - 10000)); };
 /* erst wenn das feststeht, dürfen die Vögel geplant werden (oder die Säugetiere fehlen ganz) */
 const bereit = () => !an() || !!IDX || fehlt;
 
@@ -192,5 +196,10 @@ async function portraet(ziel, id, f) {
   const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .88 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
 }
 window.Sammlung?.quelle?.("tier", { ART, treffer, portraet });
-return { ART, bauen, bild, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, DAUER, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
+/* Vor wem die Vögel am Boden auffliegen: Fuchs, Marder und die Großen im Gehen. Von und bis in ms, siehe SzVoegel.stoerer */
+function stoert(von, bis) {
+  if (!an() || !IDX) return []; const L = []; for (const k of kanaele()) { const n = Math.floor((von / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { const b = auftritt(k, x), m = b.M[0]; if (!m || m.A.cm < 45 || m.id === "hase") continue; for (let t = von; t < bis; t += 1500) { const z = lage(m, (t - b.ms) / 1000); if (z?.geht && z.x > 0 && z.x < st.breit) { L.push({ t, x: z.x, y: z.y, r: 190 * tiefe(z.y) }); break; } } } }
+  return L;
+}
+return { ART, bauen, bild, stoert, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
 })();

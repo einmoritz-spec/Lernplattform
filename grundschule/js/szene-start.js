@@ -10,6 +10,7 @@ window.SzeneStart = (() => {
   function laden() {
     const x = lies(LS) || {}; for (const k of NAMEN) E[k] = x[k] !== false;
     E.ort = Szene.ORTE.some(o => o.id === x.ort) ? x.ort : "";
+    E.menge = x.menge >= 1 && x.menge <= 5 ? Math.round(x.menge) : 3;
     E.aus = Array.isArray(x.aus) ? SzFeste.LISTE.map(l => l[0]).filter(f => x.aus.includes(f)) : [];
   }
   const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(E)); } catch { } };
@@ -53,10 +54,13 @@ window.SzeneStart = (() => {
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
   const ORTE = [["", "Zufällig"], ...Szene.ORTE.map(o => [o.id, o.n])];
+  const MENGE = ["Nur ab und zu ein Tier", "Wenige Tiere", "Ein paar Tiere", "Viele Tiere, sie wechseln öfter", "Sehr viele Tiere, ständig kommen neue"];
+  document.addEventListener("input", e => { const i = e.target; if (!i.matches?.("#ewStart [data-szm]")) return; E.menge = +i.value; speichern(); const t = MENGE[E.menge - 1], r = i.closest(".ew-regler"); i.setAttribute("aria-valuetext", t); r.style.setProperty("--p", (E.menge - 1) * 25 + "%"); $("b", r).textContent = E.menge; $("small", r).textContent = t; });
   function einstellungen() {
     const b = $("#ewStart"); if (!b) return;
     b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
       <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}" data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
+      <div class="ew-feste ew-menge"${E.voegel || E.tiere ? "" : " inert"}><p id="ewMenge">Wie viele Tiere?</p><div class="ew-regler" style="--p:${(E.menge - 1) * 25}%"><input type="range" min="1" max="5" step="1" value="${E.menge}" data-szm aria-labelledby="ewMenge" aria-valuetext="${MENGE[E.menge - 1]}"><b>${E.menge}</b><small>${MENGE[E.menge - 1]}</small></div></div>
       <div class="ew-feste"${E.jahr ? "" : " inert"}><p>Welche Landschaft?</p><span class="ew-chips">${ORTE.map(([k, n]) => `<button class="ew-chip ${E.ort === k ? "an" : ""}" data-szo="${k}" aria-pressed="${E.ort === k}">${HAKEN}${n}</button>`).join("")}</span></div>
       <div class="ew-feste"${E.feste ? "" : " inert"}><p>Welche Feste?</p><span class="ew-chips">${SzFeste.LISTE.map(([k, n]) => { const an = !E.aus.includes(k); return `<button class="ew-chip ${an ? "an" : ""}" data-szf="${k}" aria-pressed="${an}">${HAKEN}${n}</button>`; }).join("")}</span></div>`;
   }
