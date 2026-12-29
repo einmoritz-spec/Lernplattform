@@ -86,21 +86,38 @@ function stamm(L, q, W, H, st, li) {
   return { c, b, h, ax: l, ay: h * .5, q };
 }
 
+/* Der Spechtbaum aus der Nähe, Maße in cm vom Fuß des Vogels (szene-hoehle.js, nah). Wird nicht gespiegelt, auch wenn der Vogel nach links schaut */
+function spechtbaum(n, q, W, H, li) {
+  const T = n.baum, w = wuerfel(4711), rand = 6, b = (T.rechts - T.links + rand * 2) * q, h = H * 2.2, c = lw(b, h), x = c.getContext("2d"), l0 = rand * q, B = (T.rechts - T.links) * q, y0 = h * .5, F = (f, a = 1) => `rgba(${hex(f).map((v, i) => Math.round(255 * klemm(v * li[i])))},${a})`, bu = T.baum === "buche", L = y => l0 + Math.sin(y / h * 7 + 1) * B * .006, R = y => l0 + B + Math.sin(y / h * 6) * B * .008;
+  const g = x.createLinearGradient(l0, 0, l0 + B, 0); for (const [t, f] of bu ? [[0, "#8b8b7e"], [.12, "#a9a897"], [.40, "#97978a"], [.75, "#6b6d65"], [1, "#4a4e49"]] : [[0, "#8a6f58"], [.14, "#b1967a"], [.40, "#a08468"], [.75, "#6d5645"], [1, "#46372d"]]) g.addColorStop(t, F(f)); x.beginPath(); for (let i = 0; i <= 60; i++) x.lineTo(L(h * i / 60), h * i / 60); for (let i = 60; i >= 0; i--) x.lineTo(R(h * i / 60), h * i / 60); x.closePath(); x.fillStyle = g; x.fill(); x.save(); x.clip(); x.lineCap = "round"; const X = () => l0 + B * (.5 - .5 * Math.cos(Math.PI * w()));
+  if (bu) {   /* Buche: glatt, mit weichen Flecken, Flechten und kurzen Querrissen */
+    for (let i = 0; i < 90; i++) { const a = X(), y = w() * h, r = q * (1.2 + w() * 3.4); x.save(); x.translate(a, y); x.scale(.42, 1); const G = x.createRadialGradient(0, 0, 0, 0, 0, r); G.addColorStop(0, F(w() < .5 ? "#c4c5b3" : "#5d6058", .20)); G.addColorStop(1, F("#8a8a7e", 0)); x.fillStyle = G; x.fillRect(-r, -r, r * 2, r * 2); x.restore(); }
+    for (let i = 0; i < 420; i++) { const a = X(), y = w() * h, r = q * (.12 + w() * .55), d = q * (.02 + w() * .05); x.strokeStyle = F("#3f423c", .14 + w() * .26); x.lineWidth = d; x.beginPath(); x.moveTo(a - r, y); x.quadraticCurveTo(a, y + r * .16, a + r, y + (w() - .5) * r * .2); x.stroke(); x.strokeStyle = F("#d2d2c2", .14); x.beginPath(); x.moveTo(a - r, y + d * 1.4); x.quadraticCurveTo(a, y + r * .16 + d * 1.4, a + r, y + d * 1.4); x.stroke(); }
+    for (let i = 0; i < 1500; i++) { x.fillStyle = F(w() < .5 ? "#474a44" : "#cfd0c0", .10 + w() * .18); x.beginPath(); x.ellipse(X(), w() * h, q * (.02 + w() * .06), q * (.02 + w() * .05), 0, 0, TAU); x.fill(); } }
+  else for (let i = 0; i < 1300; i++) { const a = X(), y = w() * h, d = q * (.03 + w() * .12), m = q * (1 + w() * 5), z = (w() - .5) * q * .3; for (const [f, k, o] of [["#33261d", .34, 0], ["#dcc19c", .22, d * .9]]) { x.strokeStyle = F(f, k); x.lineWidth = o ? d * .5 : d; x.beginPath(); x.moveTo(a + o, y); x.quadraticCurveTo(a + z + o, y + m / 2, a + o, y + m); x.stroke(); } }
+  for (let i = 0; i < 40; i++) { const a = X(), y = w() * h, m = q * (.2 + w() * .6); x.fillStyle = F(w() < .6 ? "#a9b48c" : "#c2b76e", .24); for (let j = 0; j < 7; j++) { x.beginPath(); x.ellipse(a + (w() - .5) * m * 3, y + (w() - .5) * m * 3, m * (.3 + w() * .5), m * (.3 + w() * .4), 0, 0, TAU); x.fill(); } }
+  /* Rindenschatten rechts, dann die Löcher */
+  const px = d => l0 + (d - T.links) * q, py = d => y0 + (d + n.kante) * q; for (const o of T.L) if (Math.abs(py(o.dy) - y0) < h * .6) SzHoehle.loch(x, px(o.dx), py(o.dy), o.w * q, o.h * q, { ...o, baum: T.baum, L: li, fein: true }); x.restore();
+  const ax = px(0); return { c, b, h, ax: n.dir < 0 ? b - ax : ax, ay: y0, q, fest: true };
+}
+
 /* ---------- Ablauf ---------- */
 let N = null;
 const BODEN = { see: 1, meer: 2, wiese: 3, sand: 4, schnee: 5 };
-/* Bildausschnitt des kleinen Vogels, unter der Wasserlinie abgeschnitten */
-function kleinVogel(t, s0) { const { bf: f, k, z } = t, tief = ((z.sink || 0) + (z.wat || 0)) / k, h = z.nass || z.wat ? klemm(f[5] - tief, 2, f[3]) : f[3], c = lw(f[2], h); c.getContext("2d").drawImage(t.bild, f[0], f[1], f[2], h, 0, 0, f[2], h); return { c, b: f[2], h, ax: f[4], ay: f[5] - tief, q: s0 / k, rot: z.rot || 0 }; }
+/* Bildausschnitt des kleinen Vogels, unter der Wasserlinie oder der Lochkante abgeschnitten */
+function kleinVogel(t, s0, kante = 0) { const { bf: f, k, z } = t, tief = ((z.sink || 0) + (z.wat || 0) + kante * s0) / k, h = z.nass || z.wat || kante ? klemm(f[5] - tief, 2, f[3]) : f[3], c = lw(f[2], h); c.getContext("2d").drawImage(t.bild, f[0], f[1], f[2], h, 0, 0, f[2], h); return { c, b: f[2], h, ax: f[4], ay: f[5] - tief, q: s0 / k, rot: z.rot || 0 }; }
 function auf(t, o) {
   const st = window.Szene?.zustand?.(); if (N || !st?.jahr || st.schlicht || !kann() || !(t.z && t.m?.b && t.bf || t.p)) return false;
   try { R ||= NahBild.neu(document.createElement("canvas"), GROB); if (!R || R.g.isContextLost()) { R = null; return false; } } catch (e) { console.error(e); return false; }
   const W = innerWidth, H = innerHeight, rollt = st.held ? scrollY : 0, pr0 = Math.min(devicePixelRatio || 1, 2), P = t.p, z = t.z, n = N = { t, o, st, W, H, pr: pr0, e: 0, ziel: 1, T0: performance.now(), letzte: performance.now(), zeiten: [], gier: 0, gierZ: 0, neig: 0, neigZ: 0, kopf: [0, 0, 0], kopfZ: [0, 0, 0], kopfAb: 0, modell: 0, dir: P ? 1 : z.re === false ? -1 : 1, ruhig: RUHE.matches || !Szene.bewegt() };
   const li0 = st.h.licht, li = li0.map(v => klemm(v * .9 + .10)), hell = st.dunkelheit; const L = n.L = P ? Math.max(4, P.t.a.h) : t.m.b.L, s0 = n.s0 = P ? P.hoehe / L : t.k * t.m.b.q * (t.bf[6] || 1);
   if (P) { n.bb = L * .7; n.bh = L; } else { const g = t.m.b.q * (t.bf[6] || 1); const F = t.ganz || t.bf; n.bb = Math.max(L * .92, F[2] / g); n.bh = Math.max(F[3] / g, z.luft ? L : 0); }
+  /* Spechtbaum im Wald: Der Stamm dahinter ist derselbe mit denselben Löchern. Schaut ein Vogel aus dem Loch, liegt sein Bezugspunkt an der Lochkante, der Körper darunter bleibt verborgen */
+  n.baum = !P && (t.m.nur === "k" || z.loch) && window.SzHoehle?.nah(st, z, s0) || null; n.kante = n.baum?.kante || 0; if (n.kante) { n.bb = L * .52; n.bh = L * .42; }
   const schmal = W < 700; n.sE = Math.max(s0 * 1.15, P ? Math.min(H * .60 / n.bh, W * (schmal ? .95 : .5) / n.bb) : Math.min(W * (schmal ? .84 : z.luft ? .40 : .50) / n.bb, H * (z.luft ? .46 : schmal ? .44 : .52) / n.bh));
-  n.x0 = P ? P.x : z.x; n.y0 = (P ? P.y : z.y) - rollt;
+  n.x0 = P ? P.x : z.x; n.y0 = (P ? P.y : z.y) - rollt - n.kante * s0;
   /* Wo ist es: Boden, Wasser, Luft oder ein Sitzplatz */
-  n.steil = !P && Math.abs(z.rot || 0) > 1 && !z.luft ? z.rot : 0; const nur = P ? null : t.m.nur, luft = !P && z.luft && !z.nass, sitz = !P && !luft && !z.nass && !z.wat && nur && nur !== "s" ? nur : null; n.luft = luft; n.sitzt = sitz; const winter = st.jahr === "winter";
+  n.steil = !P && Math.abs(z.rot || 0) > 1 && !z.luft ? z.rot : 0; const nur = P ? null : t.m.nur || (z.loch ? "k" : ""), luft = !P && z.luft && !z.nass, sitz = !P && !luft && !z.nass && !z.wat && nur && nur !== "s" ? nur : null; n.luft = luft; n.sitzt = sitz; const winter = st.jahr === "winter";
   const wasser = !P && (z.nass || z.wat), art = luft || sitz ? 0 : wasser ? (st.meer ? 2 : 1) : st.meer ? 4 : winter ? 5 : 3; n.boden = art;
   n.xE = W * .5; n.yE = P ? H * (schmal ? .76 : .80) : luft ? H * .45 : Math.min(H * (sitz ? .64 : .72), H * (schmal ? .43 : .445) + n.bh * n.sE * .5); n.hyE = art ? n.yE - H * (P ? .20 : wasser ? .30 : .27) : 0;
   oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) modell(t.m.b.n, artVon(t));
@@ -113,7 +130,7 @@ function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz 
   const G = WIESE[st.jahr].map(hex); [S.H1, S.H2, S.H3] = G; if (art === 1) { S.F1 = [.10, .22, .27]; S.F2 = [.24, .42, .47]; } else if (art === 2) { S.F1 = [.08, .24, .30]; S.F2 = [.25, .47, .50]; } else if (art === 4) { S.F1 = [.93, .85, .69]; S.F2 = [.80, .69, .52]; S.H1 = hex("#7c7d4c"); S.H2 = hex("#aeae78"); S.H3 = hex("#d9d3a0"); } else if (art === 5) { S.F1 = [.98, .99, 1]; S.F2 = [.78, .84, .93]; } else { S.F1 = G[0].map(v => v * .85); S.F2 = G[1]; }
   if (art > 2 && !st.wiese && !st.wald) S.uferab = st.meer ? 5 : 3.2; if (art > 2) [S.halme, S.tupfer] = halme(L, n.sE, W, H, f, st, art === 4 ? "sand" : P ? "pflanze" : "wiese"); n.S = S; yield;
   R.groesse(W, H, n.pr); R.szene(S); yield;
-  if (P) yield* pflanze(n, P, st); else if (t.bild) R.dazu.klein(n.klein = kleinVogel(t, s0));
+  if (P) yield* pflanze(n, P, st); else if (t.bild) R.dazu.klein(n.klein = kleinVogel(t, s0, n.kante));
   if (sitz) { yield; sitzplatz(n, sitz, li); }
 }
 function los(n) {
@@ -142,7 +159,7 @@ function menueWeg(n) {
 }
 function menueDa(n) { if (n.zurueck) return; n.zurueck = true; for (const a of n.teile || []) { a.playbackRate = -.85; a.play(); a.onfinish = () => a.cancel(); } }
 function sitzplatz(n, sitz, li) {
-  const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (sitz === "k") s = stamm(L, q, W * pr, H * pr, st, li); else if (sitz === "z" || sitz === "p") { const p = (st.sitze || []).concat(st.kueste?.sitze || []).sort((a, b) => Math.hypot(a.x - t.z.x, a.y - t.z.y) - Math.hypot(b.x - t.z.x, b.y - t.z.y))[0]; s = pfosten(L, q, (H - n.yE + 90) * q / sE, (p?.b || 5) / n.s0, st, li, sitz === "p"); }
+  const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (sitz === "k") s = n.baum ? spechtbaum(n, q, W * pr, H * pr, li) : stamm(L, q, W * pr, H * pr, st, li); else if (sitz === "z" || sitz === "p") { const p = (st.sitze || []).concat(st.kueste?.sitze || []).sort((a, b) => Math.hypot(a.x - t.z.x, a.y - t.z.y) - Math.hypot(b.x - t.z.x, b.y - t.z.y))[0]; s = pfosten(L, q, (H - n.yE + 90) * q / sE, (p?.b || 5) / n.s0, st, li, sitz === "p"); }
   else s = ast(L, q, W * 1.5 * q / sE, st, li); R.dazu.sitz(s);
 }
 /* Aus der flachen Zeichnung wird aus der Nähe ein Körper: Licht von links oben an den Kanten, Schatten rechts unten, feine Maserung */
@@ -169,7 +186,7 @@ function leben(n, T, dt) {
   const k = 1 - Math.exp(-dt * 13); for (let i = 0; i < 3; i++) n.kopf[i] += (n.kopfZ[i] - n.kopf[i]) * k; n.gier += (n.gierZ - n.gier) * (1 - Math.exp(-dt * 7)); n.neig += (n.neigZ - n.neig) * (1 - Math.exp(-dt * 7));
   const [g0, n0] = luft ? n.mod.kreist && /^k/.test(t.z.fr || "") ? [-20, -30] : [-14, -5] : n.sitzt ? [-20, 4] : t.z.nass ? [-10, 9] : [-20, 6], da = n.ziel ? 1 : weich(.03, .5, n.e);   // gedreht wird nur mit der Hand; erst beim Zurückfahren findet das Tier in die Haltung der Startseite
   const takt = 1.1 * klemm(9 / Math.sqrt(n.L) , .9, 3.4) , zyk = T % 6.5, gleit = !luft || n.ruhig ? 1 : n.mod.kreist ? weich(0, .5, zyk) * (1 - weich(5.2, 5.8, zyk)) : weich(4.2, 4.7, zyk) * (1 - weich(6, 6.5, zyk));
-  const m = n.mod, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined; return { gier: g0 + n.gier * da, neig: n0 + n.neig * da, kopf: n.kopf, atem: n.ruhig ? 0 : m.laenge * .0035 * Math.sin(T * 2.3), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
+  const m = n.mod, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : n.kante ? m.fuss[1] + n.kante : undefined; return { gier: g0 + n.gier * da, neig: n0 + n.neig * da, kopf: n.kopf, atem: n.ruhig ? 0 : m.laenge * .0035 * Math.sin(T * 2.3), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
 }
 function lageBei(n, e, T) {
   const k = n.K ** e, s = n.s0 * (n.sE / n.s0) ** e, w = 1 - (1 - e) ** 1.7, ax = misch(n.x0, n.xE, w), wippt = n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0, ay = misch(n.y0, n.yE, w) + wippt, hy0 = n.wl - n.rollt; let hy, oy, ox = klemm(ax - n.x0 * k, n.W - n.W * k, 0);

@@ -36,7 +36,7 @@ function stueck() { wartet = false; if (!dran) return; const ende = performance.
 kanal.port1.onmessage = stueck;
 function* malen() {
   if (st.schlicht) { bereit = true; return; }
-  if (st.wald && !SzWald.bilder(st, dpr, zeichne)) return;   // die Bäume laden noch, solange stehen die Flächen
+  if (st.wald && [SzWald.bilder(st, dpr, zeichne), !window.SzHoehle || SzHoehle.bilder(st, zeichne)].includes(false)) return;   // die Bäume laden noch, solange stehen die Flächen
   yield* feldBauen(); if (st.jahr) yield* landBauen();
   gestirne(); yield; wolken(); yield; yield* land(); bereit = true; el.classList.add("da"); setTimeout(() => el.classList.contains("da") && el.classList.add("fertig"), 1500); window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen);
 }
@@ -196,7 +196,7 @@ function* land() {
     if (st.zeit && st.g.sonne && h.tief > .03) { const q = B / breit, R = breit * .42 * q, G = x.createRadialGradient(g.x * q, H * .5, 0, g.x * q, H * .5, R), a = .55 * h.tief * (1 - e.tiefe * .72) * (st.dunkel ? .3 : 1); G.addColorStop(0, css(h.schein, a)); G.addColorStop(1, css(h.schein, 0)); x.fillStyle = G; x.fillRect(0, 0, B, H); }
     x.globalCompositeOperation = "source-over"; c.drawImage(tmp, 0, e.y ?? (e.vorn || e.grund ? hoch : wl + 1) - e.h, breit, e.h); };
   for (const e of ebenen) { if (e.vorn || e.grund) continue; male(e); if (e.nr === 3) fenster(c); yield; }
-  if (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12)) { const G = c.createLinearGradient(0, wl - 70 * st.s, 0, wl + 4); G.addColorStop(0, css(hor, 0)); G.addColorStop(.75, css(hor, st.feste.includes("halloween") ? .75 : .45)); G.addColorStop(1, css(hor, .3)); c.fillStyle = G; c.fillRect(0, wl - 70 * st.s, breit, 74 * st.s); }
+  if (!st.wald && (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12))) { const G = c.createLinearGradient(0, wl - 70 * st.s, 0, wl + 4); G.addColorStop(0, css(hor, 0)); G.addColorStop(.75, css(hor, st.feste.includes("halloween") ? .75 : .45)); G.addColorStop(1, css(hor, .3)); c.fillStyle = G; c.fillRect(0, wl - 70 * st.s, breit, 74 * st.s); }
   st.ton = { L, k: 1 - (wi ? .16 : st.meer ? .20 : st.wald ? .26 : .42) * gegen, hor }; window.SzFeste?.land?.(c, st);
   if (st.meer) { SzKueste.meer(st); for (const e of ebenen) if (e.grund) { if (e.buhne) SzKueste.buhneMalen(e, st); male(e); yield; } const v = ebenen[ebenen.length - 1]; male(v); vornMerken(tmp, v.h); SzKueste.halme(v.halme); SzKueste.fertig(st, st.ton); window.SzFeste?.vorn?.(c, st); return fertig(); }
   if (st.wald) { st.schichten = []; for (const e of ebenen) { if (e.grund) { male(e); if (e.fuss) st.schichten.push(SzWald.merken(tmp, e)); yield; } } SzWald.wasser(c, st); yield; male(ebenen.at(-1)); vornMerken(tmp, ebenen.at(-1).h); SzWald.fertig(st, c); window.SzFeste?.vorn?.(c, st); return fertig(); }
