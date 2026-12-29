@@ -2,47 +2,13 @@
    Das Bild ist eine echte Perspektive: Kamera H Meter über dem Strand, Brennweite F, Horizont bei st.wl. Zwei Achsen am Boden: d = Abstand zur Wasserlinie
    (minus: im Meer, plus: Land), l = Weg am Strand entlang. ort(d, l) rechnet in Bildpunkte um, dieselbe Rechnung steckt im Shader (FS).
    Wasser und Strand zeichnet die Grafikkarte (WebGL 2) auf eine eigene Leinwand unter dem Land, ohne WebGL gibt es ein stilles Bild.
-   Einhängen: szene.js ruft lage() (Orte), ebenen() (Dünen, einmal je Größe und Jahreszeit), nach dem Land fertig(), dann bild() je Bild. */
+   Einhängen: szene.js ruft ebenen() (Dünen, einmal je Größe und Jahreszeit), nach dem Land fertig(), dann bild() je Bild. */
 window.SzKueste = (() => {
 "use strict";
 const { rgb, mix, css, klemm, weich, wuerfel, leinwand, fbm, rausch } = Szene, TAU = Math.PI * 2;
 
-/* ---------- Kalender und Gezeiten ---------- */
-/* Ebbe und Flut im echten Takt (Mond, 12 Stunden 25 Minuten): 1 = Hochwasser, -1 = Niedrigwasser. Uhrzeit frei gewählt, kein Gezeitenkalender */
-const flut = d => Math.cos((d / 36e5 % 12.4206) / 12.4206 * TAU);
-
-/* ---------- Perspektive ---------- */
-let P = null;
-/* Buchten der Wasserlinie, auch im Shader */
-const bucht = l => 2.2 * Math.sin(l * .021 + 1.1) + .7 * Math.sin(l * .083 + 2.3);
-/* ort: feste Punkte an Land, d ab der Hochwasserlinie. boden und linie: d ab der Wasserlinie von jetzt */
-function ort(d, l, h = 0) { const q = (d - bucht(l)) * P.w + P.c0, z = (l * P.w - P.v * q) / (1 + P.v * P.v), X = P.v * z + q; return { x: P.xc + X / z * P.f, y: P.wl + (P.h - h) * P.f / z, m: P.f / z, z }; }
-const boden = (x, y, c = P.c) => { const t = Math.max(.5, y - P.wl), z = P.h * P.f / t, X = P.h * (x - P.xc) / t, l = (z + P.v * X) / P.w; return { d: (X - P.v * z - c) / P.w + bucht(l), l, z }; };
-/* Höhe der Linie d = konstant bei x */
-function linie(x, d, c = P.c) { let a = P.wl + 1, b = P.wl + (P.hoch - P.wl) * 6; if (boden(x, a, c).d > d) return a; for (let i = 0; i < 22; i++) { const m = (a + b) / 2; boden(x, m, c).d < d ? a = m : b = m; } return (a + b) / 2; }
-
-/* ---------- Orte: wo Wasser, Strand und Dünen sind, wo man sitzen kann ---------- */
-function lage(st) {
-  const { handy, held, wl, s: S, breit: B, hoch } = st, D = hoch - wl, f = B * (held ? 1.35 : handy ? 1.3 : .86), h = 3.1, xc = B / 2, xf = B * (held ? .90 : .845), v = (xf - xc) / f, w = Math.sqrt(1 + v * v), tide = flut(+st.d), ebbe = (1 - tide) * (held ? 3 : 3.9);   // so viele Meter ist das Wasser gerade hinter der Hochwasserlinie
-  /* unten soll die Wasserlinie bei u0 ankommen, mit der Flut weiter vorn */
-  const tu = held ? D * .62 : D, u0 = held ? .10 : .13, c0 = h * (u0 * B - xc) / tu - v * h * f / tu;
-  P = { B, hoch, D, S, wl, f, h, xc, xf, v, w, held, handy, c0: c0 + 1.8 * w, c: c0 + (1.8 - ebbe) * w, tide, ebbe };
-  st.boden = x => { const u = x / B, li = weich(held ? .27 : .25, held ? -.10 : -.05, u), re = weich(held ? .58 : .60, 1.03, u), wv = S * 5 * (rausch(x / 74 / S, 6) - .5) * Math.max(li, re); return hoch + 12 * S - (held ? D * .62 : 0) * 0 - D * (held ? .66 : .47) * li ** .72 - D * (held ? .98 : .86) * re ** 1.25 + wv; };
-  const strand = x => linie(x, 0);
-  st.ufer = x => Math.min(strand(x), st.boden(x));
-  /* Buhne: alte Pfahlreihe vom Strand ins Meer. Feste Lage, Fuß im Wasser oder Sand */
-  const buhne = [], r = wuerfel(37), l0 = held ? 34 : 45; for (let i = 0; i < (handy ? 22 : 32); i++) { const p = ort(5.4 - i * 1.02 + (r() - .5) * .22, l0 + (r() - .5) * .35), hh = (.92 - i * .012 + r() * .26 - (r() < .18 ? .34 : 0)) * p.m, x = p.x, y = p.y; if (x < -20 || y > st.boden(x) - 2) continue; buhne.push({ art: "buhne", x, fuss: y, h: hh, y: y - hh, b: Math.max(1.8, .235 * p.m), neig: (r() - .5) * .07, m: p.m, nass: boden(x, y).d < .3 }); }
-  /* Dünenzaun: Pfosten rechts auf der vorderen Düne */
-  st.sitze = []; const q = wuerfel(29), n = handy ? 4 : 6; for (let i = 0; i < n; i++) { const x = B * (held ? .70 + .083 * i : .735 + .052 * i), hh = S * (held ? 25 : 40) * (.9 + q() * .2); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - hh, h: hh, b: S * (held ? 2.5 : 3.6), neig: (q() - .5) * .16 }); }
-  st.kueste = { flut: tide, strand, /* Hochwasserlinie: dazwischen liegt bei Ebbe das Watt */ hochwasser: x => linie(x, 0, P.c0), linie, buhne, ort, boden, /* Bildpunkte je Meter bei Höhe y */ meter: y => Math.max(0, y - wl) / h, mass: y => klemm(.16 + 1.02 * (y - wl) / D, .16, 1.1), turm: turmOrt() };
-}
-/* Oberkante der Dünenkette bei x, damit der Turm immer auf dem Boden steht */
-function kamm(x) { let y = P.wl; for (let l = 1500; l > 16; l *= .985) for (const d of [38, 42, 46, 50, 54]) { const p = ort(d, l, hoeheB(d, l)), n = ort(d, l * .985, hoeheB(d, l * .985)); if (p.z > 4 && n.z > 4 && (p.x - x) * (n.x - x) <= 0) y = Math.min(y, p.y, n.y); } return y; }
-const turmOrt = () => { const x = P.B * (P.held ? .945 : .93); return { x, y: kamm(x), h: (P.held ? 58 : 92) * P.S }; };
-/* Querschnitt der Kette: Fuß bei 21 m, Kamm bei etwa 46 m */
-const hoeheB = (d, l) => { const u = klemm((d - 21 - 3 * Math.sin(l / 17)) / 25); return duenenH(l) * (u * u * (3 - 2 * u)) * (.92 + .16 * fbm(l / 13, d / 9, 2)); };
-/* Höhe des Dünenkamms in Metern */
-const duenenH = l => 9.5 + 6 * fbm(l / 46 + 3.1, 2.2, 3) + 2.4 * Math.sin(l / 31);
+/* Gezeiten, Perspektive und Orte rechnet szene-grund.js, damit Meer und Dünen schon beim Laden an der richtigen Stelle liegen */
+const { P, flut, bucht, ort, boden, linie, hoeheB, duenenH } = SzGrund.kueste;
 
 /* ---------- Kleid der Dünen ---------- */
 const KLEID = {
@@ -258,5 +224,5 @@ function bild(c, t, st, B) {
   if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
 }
 function weg() { el?.remove(); gr?.remove(); werte = null; st0 = null; halme = []; letzt = 0; }
-return { flut, buhneMalen, lage, ebenen, meer, fertig, bild, weg, KLEID, bueschel, halme: h => { halme = h; } };
+return { flut, buhneMalen, ebenen, meer, fertig, bild, weg, KLEID, bueschel, halme: h => { halme = h; } };
 })();

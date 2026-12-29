@@ -1,0 +1,314 @@
+/* Lebendige Startseite, Grundlage: Farben, Sonnenstand, Licht, Lage der Landschaft, Himmel und die ersten Flächen.
+   Läuft schon im Kopf der Seite (index.html), damit die Startseite sofort in der richtigen Farbe und Helligkeit steht (js/start-vorab.js).
+   js/szene.js baut darauf auf und blendet die gezeichnete Landschaft über die Flächen. */
+window.SzGrund = (() => {
+"use strict";
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+/* ---------- Zahlen, Rauschen, Farben ---------- */
+const wuerfel = s => () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+const klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, weich = (a, b, x) => { x = klemm((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+const TAB = (() => { const w = wuerfel(77), t = new Float32Array(65536); for (let i = 0; i < 65536; i++) t[i] = w(); return t; })();
+function rausch(x, y) {
+  const X = Math.floor(x), Y = Math.floor(y), a = x - X, b = y - Y, u = a * a * (3 - 2 * a), v = b * b * (3 - 2 * b), i0 = ((X & 255) + 1) * 73, i1 = ((X + 1 & 255) + 1) * 73, j0 = (Y & 255) * 287, j1 = (Y + 1 & 255) * 287;
+  const p = TAB[i0 + j0 & 65535], q = TAB[i1 + j0 & 65535], r = TAB[i0 + j1 & 65535], s = TAB[i1 + j1 & 65535]; return p + (q - p) * u + (r - p) * v + (p - q - r + s) * u * v;
+}
+const fbm = (x, y, n = 5) => { let s = 0, a = .5; for (let i = 0; i < n; i++) { s += a * rausch(x, y); x = x * 2.03 + 17.1; y = y * 2.03 + 9.2; a *= .5; } return s; };
+const grat = (x, y, n = 5) => { let s = 0, a = .5; for (let i = 0; i < n; i++) { s += a * (1 - Math.abs(2 * rausch(x, y) - 1)); x = x * 2.07 + 7.7; y = y * 2.07 + 3.1; a *= .5; } return s; };
+const rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, n >> 8 & 255, n & 255]; };
+const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t), css = (c, a) => { const s = c.map(v => Math.round(klemm(v, 0, 255))).join(","); return a === undefined ? `rgb(${s})` : `rgba(${s},${a})`; };
+const lum = c => { const f = x => { x /= 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }; return .2126 * f(c[0]) + .7152 * f(c[1]) + .0722 * f(c[2]); };
+const leinwand = (b, h) => { const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(b)); c.height = Math.max(1, Math.round(h)); return c; };
+
+/* ---------- Sonne (Mitte Deutschlands, 51° Nord, 10° Ost) ---------- */
+const RAD = Math.PI / 180;
+function sonne(d) {
+  const tag = Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5);
+  const neig = -23.44 * Math.cos(RAD * 360 / 365 * (tag + 10)) * RAD, b = RAD * 360 / 365 * (tag - 81), phi = 51 * RAD;
+  const mittag = 12 - d.getTimezoneOffset() / 60 - 10 / 15 - (9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b)) / 60;
+  const halb = Math.acos((Math.sin(-.83 * RAD) - Math.sin(phi) * Math.sin(neig)) / (Math.cos(phi) * Math.cos(neig))) / RAD / 15;
+  const h = d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600;
+  const hoehe = x => Math.asin(Math.sin(phi) * Math.sin(neig) + Math.cos(phi) * Math.cos(neig) * Math.cos((x - mittag) * 15 * RAD)) / RAD;
+  return { h, mittag, auf: mittag - halb, unter: mittag + halb, hoehe: hoehe(h), max: hoehe(mittag) };
+}
+const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
+
+/* Landschaften. Neue Landschaft: hier eintragen, dann erscheint sie in den Einstellungen und wird mit ausgelost. da: Datei geladen? */
+const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }];
+/* Ohne feste Wahl lost das Datum die Landschaft aus: neu laden ändert nichts, dieselbe darf auch mehrere Tage bleiben */
+const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.imul(Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), 0x9E3779B1); h = Math.imul(h ^ h >>> 15, 0x85EBCA6B); h = Math.imul(h ^ h >>> 13, 0xC2B2AE35); return L[((h ^ h >>> 16) >>> 0) % L.length].id; };
+
+/* ---------- Licht: Höhe der Sonne → [oben, Mitte, Horizont, Schein um die Sonne, Licht auf dem Land] ---------- */
+const NACHT = ["#060b1e", "#0d1836", "#22365f", "#2c4170", [.13, .18, .33]], TAG = ["#9cc3e6", "#cfe2f1", "#f1f1ec", "#fffaf0", [1, 1, 1]];
+const MORGEN = [[-15, ...NACHT], [-9, "#0f1a40", "#2b3a72", "#7f6f98", "#a98699", [.21, .25, .42]], [-4, "#4d6aa6", "#a6a5cb", "#f3b9a8", "#ffc0a0", [.46, .44, .56]], [.5, "#86aad6", "#dccfd8", "#ffd0a2", "#ffd49a", [.82, .70, .64]], [6, "#97bee4", "#d8e2ea", "#fbe9cf", "#fff0cf", [1, .93, .85]], [14, ...TAG]];
+const ABEND = [[-15, ...NACHT], [-9, "#0d1638", "#2a2f66", "#7d5578", "#a86a70", [.19, .20, .37]], [-4, "#2f3f7c", "#8b6b98", "#f0896a", "#ff9a62", [.40, .34, .44]], [.5, "#6f8fc4", "#dcaeb4", "#ffad70", "#ffb866", [.84, .60, .48]], [6, "#92b8df", "#e9dcd6", "#ffdaa2", "#ffe2a4", [1, .88, .74]], [14, ...TAG]];
+const HAUCH = { fruehling: ["#a4cbe8", "#d6e8ee", "#f3f4e8"], sommer: ["#83b8e8", "#c3def3", "#f3f1e6"], herbst: ["#adc4d8", "#dfe2df", "#f5eadb"], winter: ["#adc3da", "#d5e0eb", "#eef0f3"] };
+function licht(d, jahr) {
+  const s = sonne(d), reihe = s.h < s.mittag ? MORGEN : ABEND, f = Math.min(1, s.max * .8 / 14), H = s.hoehe > 0 ? s.hoehe / f : s.hoehe;   // im Winter steigt die Sonne nur 15°
+  let i = 0; while (i < reihe.length - 2 && H > reihe[i + 1][0]) i++;
+  const a = reihe[i], b = reihe[i + 1], t = klemm((H - a[0]) / (b[0] - a[0]));
+  let farben = [1, 2, 3].map(k => mix(rgb(a[k]), rgb(b[k]), t)); const schein = mix(rgb(a[4]), rgb(b[4]), t), l = mix(a[5], b[5], t), tag = klemm((H - 1) / 11);
+  if (jahr) farben = farben.map((c, k) => mix(c, rgb(HAUCH[jahr][k]), tag * .9));
+  return { ...s, farben, schein, licht: l, tag, nacht: klemm((-H - 3) / 8), tief: Math.exp(-((H - 0) ** 2) / 40), H };
+}
+
+/* ---------- Aufbau ---------- */
+let vorab = true, breit = 0, hoch = 0, sicht = 0, dunkel = false, E, st = null, el, hi, ge, wo, la, ti, le, fl;
+function baue() {
+  if (el) return { el, ge, wo, la, ti, le };
+  el = document.createElement("div"); el.id = "szHimmel"; el.setAttribute("aria-hidden", "true");
+  el.innerHTML = `<canvas class="sz-hi"></canvas><canvas class="sz-fl"></canvas><canvas class="sz-ge"></canvas><canvas class="sz-wo"></canvas><canvas class="sz-la"></canvas><div class="sz-aus"></div><div class="sz-korn"></div><canvas class="sz-ti"></canvas><canvas class="sz-le"></canvas>`;
+  [hi, fl, ge, wo, la, ti, le] = $$("canvas", el); return { el, ge, wo, la, ti, le };
+}
+const masse = (c, b, h) => { b = Math.round(b); h = Math.round(h); if (c.width !== b || c.height !== h) { c.width = b; c.height = h; return true; } };
+
+/* Am Handy zählt die Höhe ohne Adressleiste, sonst würde beim Scrollen ständig neu gezeichnet */
+const fern = matchMedia("(pointer:coarse)");
+const masseSeite = () => { le.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(le.offsetHeight) || innerHeight]; };
+/* Handy: Die Landschaft steht als Bild oben auf der Seite, scrollt mit und läuft unter dem See in eine ruhige Fläche aus.
+   Suche, Fächer und Karten liegen auf dieser Fläche. held = Höhe der Wasserlinie */
+const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return !!JSON.parse(localStorage.getItem("gsp.start"))?.reihe && (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
+/* Solange die Startseite noch nicht steht, zählt, ob Widgets gewählt sind */
+const ohneWidgets = () => { if ($(".st-seite")) return !!$(".st-ohne"); try { return !JSON.parse(localStorage.getItem("gsp.start"))?.w?.length; } catch { return true; } };
+const held = () => breit <= 560 ? Math.round(klemm(sicht * (!ohneWidgets() || kurz() ? .305 : .4), 228, 380)) : 0;
+/* Rechnet Licht und Lage für die Zeit d aus und stellt Himmel, ruhige Fläche und Schriftfarben hin. ein: Einstellungen (Szene.E), feste: heutige Feste */
+function stell(d, ein, feste = []) {
+  E = ein; baue(); if (!el.isConnected) document.body.prepend(el); const jahr = E.jahr ? JAHR[d.getMonth()] : null;
+  [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
+  dunkel = document.documentElement.classList.contains("gs-dunkel");
+  const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
+  const h = licht(m, jahr), handy = breit < 600;
+  if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
+  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese";   // meer: szene-kueste.js
+  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : 0) : Math.round(hoch * (meer ? .785 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  if (!jahr) st.wl = hoch * 1.02;
+  st.grund = grundTon(); if (st.schlicht) st.held = 0;
+  el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
+  lage(); bahn(); if (!st.schlicht) himmel(); auslauf(); ton(); rand();
+  return st;
+}
+/* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
+function lage() {
+  if (!st.jahr) return; const { handy, wl, s: S } = st, B = breit, D = hoch - wl, H = hoch;
+  st.haus = () => handy ? .63 : .69; st.huegel = (nr, x) => wl - HUEGEL[nr](x, S, B);
+  st.ufer = u => { const q = Math.abs(u / B - .5) * 2; return H - D * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70, 4) - .3) * weich(.45, .7, q) + S * 5; };
+  /* Oberkante des vorderen Bodens: am See das Ufer, an Wiesentagen der vordere Hang */
+  st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
+  /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
+  st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
+  if (st.meer) kueste.lage(st);
+  st.bach = y => { const t = klemm((y - wl) / D); return { x: B * (.60 - .20 * t + .05 * Math.sin(t * 7 + .6) * (.35 + t)), b: B * (.0035 + .05 * t ** 1.4) }; };
+}
+/* Ruhige Fläche unter der Landschaft: hell wie Papier oder tief wie der Nachthimmel, dazwischen nichts (Lesbarkeit) */
+function grundTon() {
+  const h = st.h, F = h.farben; if (dunkel) return mix([24, 27, 33], F[0], .28);
+  if (st.zeit && h.H < -3.2) return mix(mix([20, 27, 52], F[0], .4), h.schein, .10 * (1 - h.nacht));
+  return mix(mix([249, 248, 245], F[2], .22 - .10 * h.tief), h.schein, .10 * h.tief);
+}
+const gdunkel = () => lum(st.grund) < .3;
+/* Landschaft nach unten in die Fläche auslaufen lassen */
+function auslauf() {
+  const a = $(".sz-aus", el); if (!st.held) { a.style.background = ""; return; }
+  const von = st.jahr ? st.held + (st.meer ? 24 : 14) : hoch * .5; a.style.background = `linear-gradient(${Array.from({ length: 9 }, (_, i) => `${css(st.grund, +weich(0, 1, i / 8).toFixed(3))} ${Math.round(von + (hoch - 6 - von) * i / 8)}px`).join(",")})`;
+}
+/* Oberer Rand am Handy: Statusleiste und Kopfzeile in der Farbe, die gerade darunter liegt, ohne Kante */
+let kopfFarbe = "";
+function rand() {
+  const b = document.documentElement; let s = $("#szRand");
+  if (!st?.held) { s?.remove(); kopfFarbe = ""; return; }
+  if (!s) { s = document.createElement("div"); s.id = "szRand"; s.setAttribute("aria-hidden", "true"); document.body.append(s); }
+  const y = Math.max(0, scrollY), m = [0, 0, 0]; for (let i = 0; i < 9; i++) himmelBei(breit * (i + .5) / 9, Math.min(y + 2, st.wl - 1)).forEach((v, k) => m[k] += v / 9);
+  const f = mix(m, st.grund, weich(st.wl * .45, st.wl + 10, y)), t = css(f); if (t === kopfFarbe) return; kopfFarbe = t;
+  b.style.setProperty("--sz-rand", t); const meta = $('meta[name="theme-color"]'); if (meta) meta.content = "#" + f.map(v => Math.round(klemm(v, 0, 255)).toString(16).padStart(2, "0")).join("");
+  document.body.classList.toggle("hg-oben-hell", 1.05 / (lum(f) + .05) < (lum(f) + .05) / .058);
+}
+/* Bahn: Die Sonne geht links auf und rechts unter, der Mond folgt ihr nachts */
+function bahn() {
+  const h = st.h, tags = h.h > h.auf - .6 && h.h < h.unter + .6; let u;
+  if (h.h > h.auf - .6 && h.h < h.unter + .6) u = (h.h - h.auf) / (h.unter - h.auf); else { const n = h.h > 12 ? h.h - h.unter : h.h + 24 - h.unter; u = n / (24 - (h.unter - h.auf)); }
+  /* An der Küste geht sie im Meer auf und unter, der Untergang liegt links neben den Dünen */
+  const q = Math.min(1.25, Math.abs(2 * u - 1)), oben = hoch * (st.handy ? .1 : .12), unten = st.wl + (st.meer ? 22 * st.s : -62 * st.s);
+  st.g = { sonne: tags, x: breit * (st.meer ? .10 + (st.held ? .56 : .60) * u : .03 + .94 * u), y: unten - (unten - oben) * (1 - q ** 3.2), q };
+}
+
+/* ---------- Himmel ---------- */
+let puffer, HB = 0, HH = 0;
+function himmel() {
+  HB = st.handy ? 120 : 288; HH = Math.round(HB * hoch / breit); if (masse(hi, HB, HH) || !puffer) puffer = hi.getContext("2d").createImageData(HB, HH);
+  const { farben: [a, b, c], schein: G, tag, tief, nacht } = st.h, D = puffer.data, w = st.wl / hoch * HH, sx = st.g.x / breit * HB, sy = Math.min(st.g.y / hoch * HH, w * 1.02), on = st.zeit && st.g.sonne, sk = 1 / HH;
+  const nah = on ? .5 + .4 * tief : 0, weit = on ? .10 * tag + .62 * tief : 0, ms = st.zeit ? nacht ** 2 * (st.dunkel ? .5 : 1) * (1 - .55 * hell(st.d)) : 0, mo = st.zeit && !st.g.sonne ? .16 * hell(st.d) * nacht : 0; let p = 0;
+  for (let y = 0; y < HH; y++) {
+    const v = klemm(y / w), t = v < .55 ? v / .55 : (v - .55) / .45, e = t * t * (3 - 2 * t) * .5 + t * .5, A = v < .55 ? a : b, B = v < .55 ? b : c, r0 = A[0] + (B[0] - A[0]) * e, g0 = A[1] + (B[1] - A[1]) * e, b0 = A[2] + (B[2] - A[2]) * e, dy = (y - sy) * sk * (1 + .9 * tief);
+    for (let x = 0; x < HB; x++) {
+      const dx = (x - sx) * sk, r = Math.sqrt(dx * dx * (1 - .45 * tief) + dy * dy), m = Math.min(1, nah * Math.exp(-r * 7.5) + weit * Math.exp(-r * 2.3)), k = mo * Math.exp(-r * 5.5), n = (TAB[(p * 7 + y * 13) & 65535] - .5) * 1.4;
+      D[p] = r0 + (G[0] - r0) * m + 130 * k + n; D[p + 1] = g0 + (G[1] - g0) * m + 155 * k + n; D[p + 2] = b0 + (G[2] - b0) * m + 215 * k + n; D[p + 3] = 255; p += 4;
+    }
+  }
+  if (ms > .02) { p = 0; for (let y = 0; y < HH; y++) for (let x = 0; x < HB; x++, p += 4) { const a = x / HH, b = y / HH, q = (b - .62 + a * .42) / .19, f = Math.exp(-q * q) * (1 - weich(.45, .85, b)); if (f < .03) continue; const m = (f - .03) * ms * (.25 + 1.5 * weich(.34, .72, fbm(a * 5 + 3, b * 7, 4))) * (1 - .6 * Math.exp(-(((q + .1) * 4) ** 2)) * weich(.4, .6, fbm(a * 8, b * 8 + 5, 3))); D[p] += 34 * m; D[p + 1] += 36 * m; D[p + 2] += 52 * m; } }
+  hi.getContext("2d").putImageData(puffer, 0, 0);
+}
+const himmelBei = (x, y) => { const i = (klemm(Math.round(y / hoch * HH), 0, HH - 1) * HB + klemm(Math.round(x / breit * HB), 0, HB - 1)) * 4; return [puffer.data[i], puffer.data[i + 1], puffer.data[i + 2]]; };
+
+/* ---------- Mond: echte Phase ---------- */
+const mondAlter = d => (((d - Date.UTC(2000, 0, 6, 18, 14)) / 864e5) % 29.530588 + 29.530588) % 29.530588 / 29.530588, hell = d => (1 - Math.cos(mondAlter(d) * 2 * Math.PI)) / 2;
+
+/* ---------- Kleid und Hügel ---------- */
+const KLEID = {
+  fruehling: { fels: "#93a193", schnee: .42, wald: "#7c9a72", nadel: ["#4c6e54", "#5a7b5c", "#42634d"], laub: ["#a4bf78", "#b8cd8c", "#8fb06c", "#e6d3cf"], boden: "#8fae67", halm: "#7f9c55" },
+  sommer: { fels: "#87988f", schnee: 0, wald: "#5f8765", nadel: ["#38594a", "#456853", "#2f4f43"], laub: ["#5f8d53", "#73a061", "#4d7b4b"], boden: "#7a9c58", halm: "#8d9a55" },
+  herbst: { fels: "#94948d", schnee: .30, wald: "#a68c62", nadel: ["#3f5a4a", "#4b6652"], laub: ["#c98f42", "#b8683a", "#d9b05c", "#a3533a", "#c07a38"], boden: "#a59458", halm: "#b8974f" },
+  winter: { fels: "#8494a8", schnee: .95, wald: "#a9b9ca", nadel: ["#4f6670", "#5b727c", "#465c67"], laub: null, boden: "#eef3f9", halm: "#b9b3a5" },
+};
+const HUEGEL = [
+  (x, S, B) => B <= 560 ? S * (46 + 74 * Math.exp(-(Math.abs((x / B - .24) / .17) ** 1.5)) + 58 * Math.exp(-(Math.abs((x / B - .86) / .15) ** 1.5)) + 96 * grat(x / S / 210 + 3.3, 1.7, 5) ** 1.6) : S * (128 + 118 * grat(x / S / 330 + 3.3, 1.7, 5) ** 1.5 - 28 * Math.exp(-(((x / B - .47) / .2) ** 2))),
+  (x, S, B) => S * (52 + 74 * fbm(x / S / 300 + 8.2, 4.4, 4) + 26 * Math.cos((x / B - .5) * 5.4 + 3.14)),
+  (x, S, B) => S * (24 + 44 * fbm(x / S / 220 + 1.4, 9.1, 3) + 22 * Math.abs(x / B - .5)),
+  (x, S) => S * (4 + 7 * rausch(x / S / 160 + 5, 2.2)),
+];
+
+/* ---------- Küste: Gezeiten, Perspektive, Orte (gezeichnet wird sie in szene-kueste.js) ---------- */
+const kueste = (() => {
+const TAU = Math.PI * 2;
+/* Ebbe und Flut im echten Takt (Mond, 12 Stunden 25 Minuten): 1 = Hochwasser, -1 = Niedrigwasser. Uhrzeit frei gewählt, kein Gezeitenkalender */
+const flut = d => Math.cos((d / 36e5 % 12.4206) / 12.4206 * TAU);
+
+/* ---------- Perspektive ---------- */
+const P = {};
+/* Buchten der Wasserlinie, auch im Shader (szene-kueste.js) */
+const bucht = l => 2.2 * Math.sin(l * .021 + 1.1) + .7 * Math.sin(l * .083 + 2.3);
+/* ort: feste Punkte an Land, d ab der Hochwasserlinie. boden und linie: d ab der Wasserlinie von jetzt */
+function ort(d, l, h = 0) { const q = (d - bucht(l)) * P.w + P.c0, z = (l * P.w - P.v * q) / (1 + P.v * P.v), X = P.v * z + q; return { x: P.xc + X / z * P.f, y: P.wl + (P.h - h) * P.f / z, m: P.f / z, z }; }
+const boden = (x, y, c = P.c) => { const t = Math.max(.5, y - P.wl), z = P.h * P.f / t, X = P.h * (x - P.xc) / t, l = (z + P.v * X) / P.w; return { d: (X - P.v * z - c) / P.w + bucht(l), l, z }; };
+/* Höhe der Linie d = konstant bei x */
+function linie(x, d, c = P.c) { let a = P.wl + 1, b = P.wl + (P.hoch - P.wl) * 6; if (boden(x, a, c).d > d) return a; for (let i = 0; i < 22; i++) { const m = (a + b) / 2; boden(x, m, c).d < d ? a = m : b = m; } return (a + b) / 2; }
+
+/* ---------- Orte: wo Wasser, Strand und Dünen sind, wo man sitzen kann ---------- */
+function lage(st) {
+  const { handy, held, wl, s: S, breit: B, hoch } = st, D = hoch - wl, f = B * (held ? 1.35 : handy ? 1.3 : .86), h = 3.1, xc = B / 2, xf = B * (held ? .90 : .845), v = (xf - xc) / f, w = Math.sqrt(1 + v * v), tide = flut(+st.d), ebbe = (1 - tide) * (held ? 3 : 3.9);   // so viele Meter ist das Wasser gerade hinter der Hochwasserlinie
+  /* unten soll die Wasserlinie bei u0 ankommen, mit der Flut weiter vorn */
+  const tu = held ? D * .62 : D, u0 = held ? .10 : .13, c0 = h * (u0 * B - xc) / tu - v * h * f / tu;
+  Object.assign(P, { B, hoch, D, S, wl, f, h, xc, xf, v, w, held, handy, c0: c0 + 1.8 * w, c: c0 + (1.8 - ebbe) * w, tide, ebbe });
+  st.boden = x => { const u = x / B, li = weich(held ? .27 : .25, held ? -.10 : -.05, u), re = weich(held ? .58 : .60, 1.03, u), wv = S * 5 * (rausch(x / 74 / S, 6) - .5) * Math.max(li, re); return hoch + 12 * S - (held ? D * .62 : 0) * 0 - D * (held ? .66 : .47) * li ** .72 - D * (held ? .98 : .86) * re ** 1.25 + wv; };
+  const strand = x => linie(x, 0);
+  st.ufer = x => Math.min(strand(x), st.boden(x));
+  /* Buhne: alte Pfahlreihe vom Strand ins Meer. Feste Lage, Fuß im Wasser oder Sand */
+  const buhne = [], r = wuerfel(37), l0 = held ? 34 : 45; for (let i = 0; i < (handy ? 22 : 32); i++) { const p = ort(5.4 - i * 1.02 + (r() - .5) * .22, l0 + (r() - .5) * .35), hh = (.92 - i * .012 + r() * .26 - (r() < .18 ? .34 : 0)) * p.m, x = p.x, y = p.y; if (x < -20 || y > st.boden(x) - 2) continue; buhne.push({ art: "buhne", x, fuss: y, h: hh, y: y - hh, b: Math.max(1.8, .235 * p.m), neig: (r() - .5) * .07, m: p.m, nass: boden(x, y).d < .3 }); }
+  /* Dünenzaun: Pfosten rechts auf der vorderen Düne */
+  st.sitze = []; const q = wuerfel(29), n = handy ? 4 : 6; for (let i = 0; i < n; i++) { const x = B * (held ? .70 + .083 * i : .735 + .052 * i), hh = S * (held ? 25 : 40) * (.9 + q() * .2); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - hh, h: hh, b: S * (held ? 2.5 : 3.6), neig: (q() - .5) * .16 }); }
+  st.kueste = { flut: tide, strand, /* Hochwasserlinie: dazwischen liegt bei Ebbe das Watt */ hochwasser: x => linie(x, 0, P.c0), linie, buhne, ort, boden, /* Bildpunkte je Meter bei Höhe y */ meter: y => Math.max(0, y - wl) / h, mass: y => klemm(.16 + 1.02 * (y - wl) / D, .16, 1.1), turm: turmOrt() };
+}
+/* Oberkante der Dünenkette bei x, damit der Turm immer auf dem Boden steht */
+function kamm(x) { let y = P.wl; for (let l = 1500; l > 16; l *= .985) for (const d of [38, 42, 46, 50, 54]) { const p = ort(d, l, hoeheB(d, l)), n = ort(d, l * .985, hoeheB(d, l * .985)); if (p.z > 4 && n.z > 4 && (p.x - x) * (n.x - x) <= 0) y = Math.min(y, p.y, n.y); } return y; }
+const turmOrt = () => { const x = P.B * (P.held ? .945 : .93); return { x, y: kamm(x), h: (P.held ? 58 : 92) * P.S }; };
+/* Querschnitt der Kette: Fuß bei 21 m, Kamm bei etwa 46 m */
+const hoeheB = (d, l) => { const u = klemm((d - 21 - 3 * Math.sin(l / 17)) / 25); return duenenH(l) * (u * u * (3 - 2 * u)) * (.92 + .16 * fbm(l / 13, d / 9, 2)); };
+/* Höhe des Dünenkamms in Metern */
+const duenenH = l => 9.5 + 6 * fbm(l / 46 + 3.1, 2.2, 3) + 2.4 * Math.sin(l / 31);
+return { P, flut, bucht, ort, boden, linie, hoeheB, duenenH, lage };
+})();
+
+/* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
+const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
+function ton() {
+  if (st.schlicht) { document.body.classList.remove(...KLASSEN); const m = $('meta[name="theme-color"]'); if (m) m.content = dunkel ? "#1b1d20" : "#faf8f4"; return; }
+  const b = document.body, H = document.documentElement.classList, feld = (y0, y1, a, e) => { let mi = 1, ma = 0; for (let i = 0; i <= 3; i++) for (let k = 0; k <= 8; k++) { const l = lum(himmelBei((a + (e - a) * k / 8) * breit, y0 + (y1 - y0) * i / 3)); mi = Math.min(mi, l); ma = Math.max(ma, l); } return 1.05 / (ma + .05) > (mi + .05) / .058; }, lage = (q, a, e) => { const k = $(q)?.getBoundingClientRect(); const o = st.held ? scrollY : 0; return k && k.height && k.bottom + o > 0 && k.top + o < hoch ? [k.top + o, k.bottom + o] : [hoch * a, hoch * e]; };
+  const dkl = (r, a = .32, e = .68) => feld(r[0], r[1], a, e); let mitte = dkl(lage(".st-ohne h1", .25, .3)), glas = dkl(lage(".st-such", .33, .4)), namen = dkl(lage(".st-app b", .6, .63), .1, .9), oben = dkl([10, 46], .02, st.handy ? .98 : .14), R = document.documentElement.style;
+  if (st.held) glas = namen = gdunkel(); b.classList.toggle("sz-held", !!st.held); R.setProperty("--sz-wl", st.held + "px"); R.backgroundColor = st.held ? css(st.grund) : "";
+  b.classList.add("hg", "hg-frost", "sz"); b.classList.toggle("hg-ton-hell", !mitte); b.classList.toggle("hg-ton-dunkel", mitte); b.classList.toggle("hg-oben-hell", !oben); b.classList.toggle("hg-glas-hell", !glas); b.classList.toggle("hg-glas-dunkel", glas); b.classList.toggle("sz-nacht", glas); b.classList.toggle("sz-namen-hell", namen);
+  const meta = $('meta[name="theme-color"]'); if (meta && !st.held) meta.content = css(st.h.farben[0]); kopfFarbe = "";
+}
+/* ---------- Bäume am Rand des Vordergrunds: Lage, für die Flächen und die Zeichnung ---------- */
+function randbaeume(st, w) {
+  const { breit, handy, s: S } = st, tr = []; for (const [von, bis, n] of st.wiese ? (handy ? [[-.04, .12, 4]] : [[-.02, .13, 8]]) : handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
+  return tr;
+}
+
+/* ---------- Flächen: das erste Bild der Landschaft ----------
+   Beim Laden steht sofort jede große Form in ihrer Farbe da, ohne Bäume, Wolken und Halme. Darüber blendet szene.js die gezeichnete Landschaft ein.
+   Neue Landschaft: eine Funktion unter ihrer id (ORTE). Sie bekommt st (samt lage()) und gibt die Flächen von hinten nach vorn zurück:
+     oben   Oberkante, x → y in Bildpunkten (oder umriss: [[x, y], …], eine geschlossene Form)
+     f      Farbe bei Tag [oben, unten]; Licht, Dämmerung und Nacht rechnet flaechen() dazu
+     hoehe  so weit reicht der Verlauf von f und dunst nach unten
+     dunst  Schleier in der Farbe des Horizonts [oben, unten], tiefe 0 (fern) bis 1 (vorn): beides wie in der Zeichnung
+     f gemessen: platz = Stelle in FARBE, nr = Nummer der Ebene in szene.js, -1 = die vorderste
+     unten  Unterkante (sonst: Wasserlinie, bei tiefe 1 der untere Rand) · baeume [[x, Fuß, Höhe], …] als spitze Formen
+   Oder eine Funktion (c, licht) für etwas Besonderes, etwa Wasser. Die Farben sind an der fertigen Zeichnung gemessen: tools/flaechen_farben.js */
+const FARBE = /*FARBE*/{
+  see: {
+    fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#90af67","#627c50"]],
+    sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#7c9d59","#577348"]],
+    herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#a89659","#706e48"]],
+    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#eef3f9","#d9e3ee"]],
+  },
+  wiese: {
+    fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#829d5f","#5a744b"],["#b1c289","#94ae6c"]],
+    sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#799256","#516b45"],["#a9ba82","#8da464"]],
+    herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#9d8c55","#666745"],["#bdb682","#b19e62"]],
+    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#e3e9f1","#d5e0ee"],["#e4ebee","#e3eaef"]],
+  },
+  kueste: {
+    fruehling: [["#c7ba98","#c7ba98"],["#889567","#889567"],["#b5b287","#e6d2b6"]],
+    sommer: [["#cabb93","#cabb93"],["#839166","#839166"],["#b3b184","#ecd5b1"]],
+    herbst: [["#beaa89","#beaa89"],["#988961","#988961"],["#bea980","#d5c0a3"]],
+    winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
+  },
+}/**/;
+/* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
+const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#456672", "#93a596", "#dfc9a8", "#a08f77"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
+const farben = (ort, st) => FARBE[ort]?.[st.jahr] || [];
+const FLAECHEN = {
+  see: st => { const F = farben("see", st); return [...huegel(st, F), spiegeln, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: st.hoch - st.wl, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
+  wiese: st => { const F = farben("wiese", st), D = st.hoch - st.wl; return [...huegel(st, F),
+    { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.42, .01], tiefe: .85 },
+    { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .8, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
+  kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
+    { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
+    { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
+};
+/* Gebirge, Waldhang, Hügel und Ufer hinter Wasser und Wiese */
+function huegel(st, F) {
+  const S = st.s, o = (nr, d = 0) => x => st.wl - HUEGEL[nr](x, S, st.breit) - d * S;
+  return [{ oben: o(0), f: F[0], platz: 0, nr: 0, hoehe: 290 * S, von0: st.wl - 290 * S, dunst: st.held ? [.20, .84] : [.40, .90], tiefe: .1 }, { oben: o(1), f: F[1], platz: 1, nr: 1, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 },
+    { oben: x => o(2, 6 + 7 * rausch(x / S / 9, 2))(x), f: F[2], platz: 2, nr: 2, hoehe: 122 * S, von0: st.wl - 122 * S, dunst: [.2, .62], tiefe: .5 }, { oben: x => o(3, 9 * weich(.40, .52, fbm(x / S / 130 + 21, 3.3, 3)) * (.6 + .8 * rausch(x / S / 11, 5)))(x), f: F[3], platz: 3, nr: 3, hoehe: 74 * S, von0: st.wl - 74 * S, dunst: [.07, .16], tiefe: .8 }];
+}
+/* Wasser: das Bild darüber gespiegelt, nach vorn dunkler */
+function spiegeln(c, { L }) {
+  const { wl, held } = st, D = hoch - wl, k = c.canvas.width / breit; c.save(); c.beginPath(); c.rect(0, wl, breit, D + 1); c.clip(); c.translate(0, wl); c.scale(1, -1 / 1.55);
+  c.drawImage(hi, 0, 0, hi.width, hi.height * wl / hoch, 0, -wl, breit, wl); c.drawImage(c.canvas, 0, 0, c.canvas.width, wl * k, 0, -wl, breit, wl); c.restore();
+  const t = mix([24, 52, 74], [8, 14, 30], st.dunkelheit).map((v, i) => v * (.35 + .65 * L[i])), G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(t, .06)); G.addColorStop(1, css(t, st.jahr === "winter" ? .30 : .38)); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
+}
+/* Meer: hinten dunkler, vorn flach und heller, davor der Strand bis zur Wasserlinie von jetzt */
+function meerFlaeche(c) {
+  const { wl, h } = st, L = h.licht, him0 = .28 * h.tief * (st.g.sonne ? 1 : .5), D = hoch - wl, F = NASS[st.jahr], li = f => rgb(f).map((v, i) => v * L[i]), him = mix(h.farben[2], h.farben[1], .5), zug = (d, c0) => { c.beginPath(); c.moveTo(-5, hoch + 5); for (let x = -5; x <= breit + 6; x += 8) c.lineTo(x, kueste.linie(x, d, c0)); c.lineTo(breit + 6, hoch + 5); c.closePath(); };
+  const G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(mix(li(F[0]), him, .62 + him0))); G.addColorStop(.35, css(mix(li(F[0]), him, .34 + him0))); G.addColorStop(1, css(mix(li(F[1]), him, .30 + him0))); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
+  zug(0); c.fillStyle = css(mix(li(F[3]), him, .18)); c.fill(); zug(0, kueste.P.c0); c.fillStyle = css(li(F[2]).map(v => v * (1 - .2 * h.tief))); c.fill();
+}
+/* Dünenkette am Strand entlang: Kamm von hinten nach vorn, Fuß wieder zurück */
+function duenenZug() {
+  const K = kueste, kamm = [], fuss = []; for (let l = 1500; l > 14; l *= .96) { const p = K.ort(46, l, K.hoeheB(46, l)), q = K.ort(21, l, 0); if (p.z > 3 && p.x < breit * 3) kamm.push([p.x, p.y]); if (q.z > 3 && q.x < breit * 3) fuss.push([q.x, q.y]); }
+  return [...kamm, ...fuss.reverse()];
+}
+/* Umriss und Lage des Farbverlaufs einer Fläche */
+function verlauf(e) {
+  const vorn = e.tiefe === 1, unten = e.unten ?? (vorn ? hoch : st.wl + 1), a = (e.von ?? 0) * breit - (e.von ? 0 : 6), b = (e.bis ?? 1) * breit + (e.bis ? 0 : 6), U = e.umriss || Array.from({ length: Math.ceil((b - a) / 5) + 1 }, (_, i) => { const x = Math.min(b, a + i * 5); return [x, e.oben(x)]; });
+  return { unten, U, o0: e.von0 ?? Math.max(vorn ? 0 : st.wl - 60 * st.s, Math.min(...U.map(p => p[1]))) };
+}
+/* Zeichnet die Flächen in das Bild .sz-fl, mit demselben Licht wie land() in szene.js */
+function flaechen(st, dpr = 1) {
+  const c = fl.getContext("2d"), liste = st.jahr && !st.schlicht ? FLAECHEN[st.ort]?.(st) : null, k = dpr; el.classList.remove("fertig"); masse(fl, breit * k, hoch * k); c.setTransform(k, 0, 0, k, 0, 0); c.clearRect(0, 0, breit, hoch); if (!liste) return;
+  const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (g.sonne ? 1 : .4);
+  for (const e of liste) {
+    if (typeof e === "function") { e(c, { L, hor, gegen }); continue; }
+    const { unten, o0, U } = verlauf(e);
+    const s = 1 - (wi ? .16 : st.meer ? .20 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], farbe = t => { const f = mix(rgb(e.f?.[0] || "#808080"), rgb(e.f?.[1] || "#808080"), t).map((v, i) => v * L[i] * s); return css(mix(f, hor, da + (db - da) * klemm((t - .1) / .9))); };
+    const G = c.createLinearGradient(0, o0, 0, o0 + e.hoehe); for (let i = 0; i <= 4; i++) G.addColorStop(i / 4, farbe(i / 4)); c.fillStyle = G;
+    const zug = () => { c.beginPath(); if (e.umriss) { U.forEach(p => c.lineTo(...p)); return c.closePath(); } c.moveTo(U[0][0], unten + 1); for (const p of U) c.lineTo(p[0], Math.min(p[1], unten + 1)); c.lineTo(U.at(-1)[0], unten + 1); c.closePath(); };
+    if (e.baeume) { c.save(); c.fillStyle = farbe(0); for (const [x, y, hh] of e.baeume) { const m = hh * .19; c.fillStyle = css(rgb(e.baum || BAUM[st.jahr]).map((v, i) => v * L[i] * s)); c.beginPath(); c.moveTo(x, y - hh); c.quadraticCurveTo(x + m * .35, y - hh * .45, x + m, y); c.lineTo(x - m, y); c.quadraticCurveTo(x - m * .35, y - hh * .45, x, y - hh); c.fill(); } c.restore(); }
+    zug(); c.fill();
+    if (st.zeit && g.sonne && h.tief > .03) { const R = breit * .42, m = o0 + (unten - o0) * .5, A = c.createRadialGradient(g.x, m, 0, g.x, m, R), q = .55 * h.tief * (1 - e.tiefe * .72) * (st.dunkel ? .3 : 1); A.addColorStop(0, css(h.schein, q)); A.addColorStop(1, css(h.schein, 0)); c.fillStyle = A; zug(); c.fill(); }
+  }
+}
+const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
+
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, baue, stell, ton, rand, flaechen, verlauf, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+  /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
+})();
