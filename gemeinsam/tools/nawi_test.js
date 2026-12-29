@@ -68,7 +68,7 @@ for (const id of faecher) {
   for (const [n, lade] of Object.entries(f.module || {})) { zahl.module++; try { if (typeof (await lade()).default !== 'function') nein(`${id} Modul ${n}`, 'kein default export'); } catch (e) { nein(`${id} Modul ${n}`, e.message); } }
   for (const t of f.themen) {
     if (!dran(t.id)) continue;
-    const wo = `${id}/${t.id}`; zahl.themen++;
+    const wo = `${id}/${t.id}`; zahl.themen++; if (t.bild && !existsSync(join(WURZEL, id, t.bild))) nein(wo, `Kartenbild fehlt: ${t.bild}`);
     if (!f.stufen.some((s) => s.id === t.stufe)) nein(wo, `unbekannte stufe ${t.stufe}`); if (!f.bereiche.some((b) => b.id === t.bereich)) nein(wo, `unbekannter bereich ${t.bereich}`);
     if (!/^[a-z0-9-]+$/.test(t.id)) nein(wo, 'id nur aus a bis z, Ziffern und -');
     let I; try { I = (await t.laden()).default; } catch (e) { nein(wo, `lädt nicht: ${e.message}`); continue; }
