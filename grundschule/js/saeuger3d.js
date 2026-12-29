@@ -19,14 +19,14 @@ const F_HAUT = `#version 300 es
 precision highp float;in vec3 vN,vP,vC,vS,vD,vO,vDo;in float vA,vL;flat in float vArt;out vec4 o;uniform vec3 uMitte;${LICHT}
 float h3(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}float n3(vec3 p){vec3 i=floor(p),f=p-i;f=f*f*(3.-2.*f);return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}
 void main(){vec3 N=normalize(vN),V=normalize(uAuge-vP);if(dot(N,V)<0.)N=-N;float s=schat(vS,.004);vec3 c=vC,H=normalize(uSonne+V);float nl=dot(N,uSonne);vec3 li;
-  if(vArt<.5){/* kurzes Fell zwischen den Büscheln */vec3 T=normalize(vD),g=vO-uMitte;g-=normalize(vDo)*dot(g,normalize(vDo))*.86;float t=n3(g*7.)*.5+n3(g*17.)*.5;c*=mix(.62,1.22,t)*mix(1.,.80,smoothstep(.8,2.6,vL));float th=dot(T,uSonne),di=mix(clamp((nl+.35)/1.35,0.,1.),sqrt(max(0.,1.-th*th))*clamp(nl*1.2+.25,0.,1.),.4);li=uSF*di*mix(s,1.,.08)+um(N)+fuell(N,V);o=vec4(ton(c*li*mix(.35,1.,vA)),1.);}
+  if(vArt<.5){/* kurzes Fell zwischen den Büscheln */vec3 T=normalize(vD),g=vO-uMitte*smoothstep(uMitte.x-5.,uMitte.x-2.,vO.x);g-=normalize(vDo)*dot(g,normalize(vDo))*.93;float gr=mix(1.,.55,smoothstep(1.,3.,vL)),t=smoothstep(.2,.8,n3(g*5.*gr)*.45+n3(g*12.*gr)*.55);c*=mix(.58,1.30,t)*mix(1.,.80,smoothstep(.8,2.6,vL));float th=dot(T,uSonne),di=mix(clamp((nl+.35)/1.35,0.,1.),sqrt(max(0.,1.-th*th))*clamp(nl*1.2+.25,0.,1.),.4);li=uSF*di*mix(s,1.,.08)+um(N)+fuell(N,V);o=vec4(ton(c*li*mix(.35,1.,vA)),1.);}
   else{float rau=n3(vO*(vArt<1.5?22.:9.));N=normalize(N+(rau-.5)*(vArt<1.5?.28:.08));float g=vArt<1.5?16.:vArt<2.5?60.:40.,st=vArt<1.5?.055:vArt<2.5?.25:vArt<3.5?.10:.35;if(vArt>1.5&&vArt<2.5)c*=mix(.25,1.,vA);li=uSF*clamp((nl+.1)/1.1,0.,1.)*s+um(N)+fuell(N,V);float fr=pow(1.-max(0.,dot(N,V)),4.);o=vec4(ton(c*mix(.8,1.1,rau)*li*mix(.45,1.,vA)+uSF*pow(max(0.,dot(N,H)),g)*st*s+uHimmel*(fr*.14+.012)),1.);}
 }`;
 const V_FELL = `#version 300 es
 precision highp float;precision highp int;layout(location=0)in vec2 a;layout(location=1)in vec4 iP;layout(location=2)in vec4 iN;layout(location=3)in vec4 iD;layout(location=4)in vec4 iA;layout(location=5)in vec4 iC;layout(location=6)in uvec4 iB;layout(location=7)in vec4 iW;layout(location=8)in vec4 iX;${KN}${LIN}
 uniform mat4 uV,uL;uniform vec3 uAuge,uWind;uniform float uStraub,uAtem,uBreit,uZeit;out vec2 u;out vec3 vN,vT,vP,vS,vA,vB;out vec4 vM;
 void main(){vec3 p=iP.xyz*uMass,n=normalize(iN.xyz),d=normalize(iD.xyz);float L=iP.w*uMass,z=iN.w,f=a.y,steif=iD.w,ab=iX.y*2.55*L;p+=n*uAtem*.22*smoothstep(-13.,0.,p.x)*smoothstep(13.,5.,p.x)*smoothstep(7.,14.,p.y);haut(ivec4(iB),iW,p,n,d);vec3 s=normalize(cross(n,d));
-  float br=max(ab*1.25,L*.17)*uBreit,heb=mix(.13,.52,steif)+.10*iX.x+.65*uStraub,fall=mix(.10,.30,steif)*(1.-uStraub*.5);
+  float br=max(ab*1.25,L*.17)*uBreit,heb=mix(.20,.52,steif)+.10*iX.x+.65*uStraub,fall=mix(.10,.30,steif)*(1.-uStraub*.5);
   vec3 r=p-n*.04*L+d*L*f*(1.-.25*uStraub)+n*L*(heb*f-fall*f*f)+s*(a.x*br*(1.-.12*f)+z*.20*L*f*f);r.y-=.05*L*f*f;r-=n*a.x*a.x*br*.28;r+=uWind*L*f*f*(.6+.6*z);
   vT=normalize(d+n*(heb-2.*fall*f)+s*z*.3*f);vN=normalize(n-d*(heb-2.*fall*f)*.6+s*a.x*.45);vP=r;u=a;vA=lin(iA.rgb);vB=lin(iC.rgb);vM=vec4(iA.a,iC.a,iX.x,L);vec4 q=uL*vec4(r+n*.45,1.);vS=q.xyz*.5+.5;vS.z-=.0024;
   float hin=dot(n,normalize(uAuge-p));gl_Position=hin<-.45?vec4(2,2,2,1):uV*vec4(r,1.);}`;
@@ -41,7 +41,7 @@ void main(){float k=floor(vM.z*3.999);vec2 t=vec2((k+.5+u.x*.49)*.25,u.y*.985+.0
   float di=mix(clamp((nl+.38)/1.38,0.,1.),clamp(nl*1.3+.30,0.,1.)*haar,.45),rand=pow(1.-abs(dot(N,V)),3.);
   vec3 li=uSF*di*s+um(N)+fuell(N,V);li+=uSF*rand*.55*max(0.,dot(-V,uSonne)*.6+.45)*s+uHimmel*rand*.30;
   vec3 H=normalize(uSonne+V);float tv=dot(T,H),sp=pow(sqrt(max(0.,1.-tv*tv)),50.)*max(0.,nl+.15),tv2=dot(normalize(T+N*.14),H),sp2=pow(sqrt(max(0.,1.-tv2*tv2)),16.)*max(0.,nl+.1);
-  o=vec4(ton(c*li*mix(.42,1.,vM.x)+uSF*s*f.r*(sp*.050+sp2*.09*c)*smoothstep(.2,.6,u.y)),a);}`;
+  o=vec4(ton(c*li*mix(.42,1.,vM.x)+uSF*s*f.r*(sp*.45+sp2*.12)*(c+.004)*smoothstep(.2,.6,u.y)),a);}`;
 const V_AUGE = `#version 300 es
 precision highp float;layout(location=0)in vec3 a;uniform vec4 uK[3];uniform vec3 uM,uX,uY,uZ;uniform float uR;uniform mat4 uV,uL;out vec3 l,vN,vP,vS;void main(){l=a;vec3 n=uX*a.x+uY*a.y+uZ*a.z;vec4 q=vec4(uM+n*uR,1);vP=vec3(dot(uK[0],q),dot(uK[1],q),dot(uK[2],q));vN=vec3(dot(uK[0].xyz,n),dot(uK[1].xyz,n),dot(uK[2].xyz,n));vec4 s=uL*vec4(vP+vN*.3,1);vS=s.xyz*.5+.5;vS.z-=.002;gl_Position=uV*vec4(vP,1);}`;
 const F_AUGE = `#version 300 es
@@ -49,7 +49,7 @@ precision highp float;in vec3 l,vN,vP,vS;out vec4 o;uniform vec3 uIris,uUm,uRing
 void main(){vec3 N=normalize(vN),V=normalize(uAuge-vP);float s=schat(vS,.004);vec2 g=l.xy-uLid.yz*.24;float r=length(g);
   vec3 c=mix(vec3(.004,.003,.003),uIris*(.7+.5*smoothstep(.60,.42,r)),smoothstep(uLid.w,uLid.w+.05,r));c=mix(c,vec3(.010,.007,.006),smoothstep(.52,.66,r));
   vec3 R=reflect(-V,N);float fr=.04+.6*pow(1.-max(0.,dot(N,V)),5.);vec3 sp=mix(uBoden*.4,uHimmel*1.5,smoothstep(-.2,.5,R.y));vec3 e=c*(uHimmel*1.1+uSF*.5*s+.25)+sp*fr;
-  vec3 re=normalize(cross(vec3(0,1,0),V)),gl=normalize(V+vec3(0,.62,0)+re*.30*sign(dot(re,uSonne)+.01));float gk=dot(N,gl);e+=vec3(1.,.98,.94)*(1.7*smoothstep(.972,.984,gk)+.07*smoothstep(.80,.97,gk));vec3 g2=normalize(V-vec3(0,.45,0)-re*.35);e+=vec3(.5,.48,.42)*.22*smoothstep(.955,.99,dot(N,g2));
+  vec3 re=normalize(cross(vec3(0,1,0),V)),gl=normalize(V+vec3(0,.62,0)+re*.14*sign(dot(re,uSonne)+.01));float gk=dot(N,gl);e+=vec3(1.,.98,.94)*(1.7*smoothstep(.972,.984,gk)+.07*smoothstep(.80,.97,gk));vec3 g2=normalize(V-vec3(0,.45,0)-re*.35);e+=vec3(.5,.48,.42)*.22*smoothstep(.955,.99,dot(N,g2));
   vec3 li=uSF*(max(0.,dot(N,uSonne))*.8+.1)*s+um(N)+fuell(N,V);
   /* Lidspalte: mandelförmig, vorn tiefer. Oberes Lid senkt sich beim Schließen */
   vec2 m=vec2(l.x*.985-l.y*.17,l.y*.985+l.x*.17);float ob=mix(.60,-.40,uLid.x)*sqrt(max(0.,1.-m.x*m.x*1.45))+.04,un=mix(-.60,-.42,uLid.x)*sqrt(max(0.,1.-m.x*m.x*1.45));float in_=min(ob-m.y,m.y-un);if(abs(m.x)>.83)in_=-.2;

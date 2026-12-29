@@ -52,7 +52,7 @@ module.exports = {
       /* Maske: ums Auge, nach außen unten breit auslaufend */
       const mx = se * .90 - ob * .44, my = ob * .90 + se * .44, mitte = Math.hypot((mx - 1.55) / 3.05, (my + .40) / (1.36 + .10 * mx)), maske = auf(1.10, .90, mitte + f * .35) * vorn * auf(.75, 1.2, s) * auf(30.0, 29.1, x); c = M(c, [24, 19, 17], maske); h = M(h, [40, 32, 28], maske);
       /* dunkle Kehle hinter dem Kinn */ const ke = auf(20.9, 19.8, y) * auf(26.5, 24.5, x) * .5; c = M(c, [80, 68, 60], ke); h = M(h, [120, 106, 94], ke);
-      a = M(a, c, g.kopf); b = M(b, h, g.kopf); const kn = Math.hypot(x - 32.3, y - 23.1, s), L = .42 + 2.7 * auf(4.5, 12.0, kn) + .9 * backe * auf(8, 12, kn); l += (L - l) * g.kopf; d += (.36 + .42 * auf(3, 12, kn) - d) * g.kopf; dunkel = dunkel * (1 - g.kopf) + g.kopf * .35 * stirn * (1 - weiss); steif = .22;
+      a = M(a, c, g.kopf); b = M(b, h, g.kopf); const kn = Math.hypot(x - 32.3, y - 23.1, s), L = .42 + 2.7 * auf(4.5, 12.0, kn) + .9 * backe * auf(8, 12, kn); l += (L - l) * g.kopf; d += (.36 + .42 * auf(3, 12, kn) - d) * g.kopf; dunkel = dunkel * (1 - g.kopf) + g.kopf * .35 * stirn * (1 - weiss); steif += (.22 - steif) * g.kopf;
     }
     return { a, b, l, d, dunkel, steif };
   },
