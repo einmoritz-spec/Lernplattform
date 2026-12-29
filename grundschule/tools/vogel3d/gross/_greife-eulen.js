@@ -51,7 +51,7 @@ function greif(alt, H, o = {}) {
     ...(w ? [[K[0] + ex * kr, K[1] + (ey + R * 1.12) * kr, kr * .50, kr * .52, kr * R * (.4 + .35 * w), kr * .32, kr * .4]] : []),
     [K[0] + kr * 1.18, K[1] + ey * kr - kr * .12, kr * 1.0, kr * .52, kr * .34, kr * .40, kr * .45, true], ...(o.plus || [])];
   return {
-    kette, plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
+    kette, plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: o.lidfarbe || "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
     d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14 }, federn: 6800, ...o.d3, wesen: { vform: .12, ...o.wesen } },
     ...(o.schnabel ? { schnabel: { ...alt.schnabel, ...o.schnabel } } : {}), ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), ...(o.offen ? { offen: { ...alt.offen, ...o.offen } } : {}), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
     farbe(p) {
@@ -68,7 +68,7 @@ function greif(alt, H, o = {}) {
       if (o.schwinge) { const r = o.schwinge.call(this, g, i, n, seite, f, H); if (r !== undefined && r !== f) return r; }
       if (seite === "u" || !D || !/^(GD|MD|KD|SF|TF)$/.test(g)) return f;
       const z = (i * 7 + g.charCodeAt(0)) % 5 / 5, hell = g === "GD" || g === "TF" ? .12 : 0;
-      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [D.saum, D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
+      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [M(D.farben[1], D.saum, .38), D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
     },
   };
 }
