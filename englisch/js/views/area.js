@@ -13,6 +13,9 @@ const featured = e => isTrainer(e) || ['verblist', 'fflist', 'daily'].includes(e
 const split = t => { const m = String(t).split(/\s[–—]\s/); return [m[0], m.slice(1).join(' – ')]; };
 const filters = {};   // Filter je Bereich, bleibt während der Sitzung erhalten
 
+// Themenwortschatz: jedes Thema hat ein eigenes kleines Bild (gezeichnet in tools/wortschatzbilder)
+const hatBild = e => e.type === 'vocab' && e.area === 'themen';
+
 const pctOf = e => e.n ? Math.round(store.share([e]) * 100) : 0;
 const isDone = e => store.prefixDone(e.key);
 
@@ -35,10 +38,11 @@ function card(e, mixed, klasse, badge){
   const seg = parts.length > 1 ? `<span class="ar-seg">${parts.map(x => `<i style="--f:${share(x)}%"></i>`).join('')}</span>`
     : n > 1 && n <= 10 ? `<span class="ar-seg">${Array.from({ length: n }, (_, k) => `<i style="--f:${k < filled ? 100 : 0}%"></i>`).join('')}</span>`
     : n ? `<span class="ar-seg"><i style="--f:${p}%"></i></span>` : '';
-  return `<a class="ar-card${done ? ' done' : p ? ' go' : ''}${klasse && e.grade > klasse ? ' later' : ''}" href="${href(e)}">
-    <span class="ar-top"><b>${badge && e.grade ? `<em class="ar-kb">Kl. ${e.grade}</em>` : ''}${esc(t)}</b>${state}</span>${sub ? `<small>${esc(sub)}</small>` : ''}
+  const bild = hatBild(e);
+  return `<a class="ar-card${bild ? ' mit-bild' : ''}${done ? ' done' : p ? ' go' : ''}${klasse && e.grade > klasse ? ' later' : ''}" href="${href(e)}">
+    ${bild ? `<img class="ar-bild" src="assets/wortschatz/${esc(e.id)}.svg" alt="" width="72" height="72" loading="lazy" decoding="async"><span class="ar-tx">` : ''}<span class="ar-top"><b>${badge && e.grade ? `<em class="ar-kb">Kl. ${e.grade}</em>` : ''}${esc(t)}</b>${state}</span>${sub ? `<small>${esc(sub)}</small>` : ''}
     ${seg}
-    <span class="ar-meta">${esc(meta)}</span></a>`;
+    <span class="ar-meta">${esc(meta)}</span>${bild ? '</span>' : ''}</a>`;
 }
 
 export function areaView(tab, area, main){

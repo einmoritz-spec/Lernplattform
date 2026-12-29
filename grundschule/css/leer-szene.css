@@ -1,0 +1,47 @@
+/* Leere Seiten: Szene über die ganze Breite am unteren Rand, Text in der freien Mitte (js/leer-szene.js) */
+body{--ls-boden:#efe4cf;--ls-kante:#dcc9a6;--ls-papier:#fffdf6;--ls-punkte:#cdb992;--ls-metall:#22366b;--ls-leine:#8a5030;--ls-schatten:rgba(27,36,64,.12)}
+html.gs-dunkel body{--ls-boden:#2a2724;--ls-kante:#453c31;--ls-papier:#e9e4da;--ls-metall:#8fa0ce;--ls-leine:#8a7b66;--ls-schatten:rgba(0,0,0,.3)}
+.ls-seite{position:relative;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:16px 16px calc(var(--ls-h,0px) + 12px);text-align:center;color:var(--grau)}
+.ls-text{flex:none;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2cqmin,18px);max-width:100%}
+.ls-text>b{font-size:clamp(20px,3.3cqmin,44px);line-height:1.2;font-weight:800;color:var(--tinte);text-wrap:balance}
+.ls-text p{margin:-6px 0 0;font-size:16.5px;font-weight:600;line-height:1.5;text-wrap:balance}
+.ls-text p svg{width:16px;height:16px;vertical-align:-2px;fill:var(--akzent);stroke:none}
+.ls-wege{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.ls-wege a{display:flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:12px;background:var(--flaeche);color:var(--tinte);font:800 15px Nunito,sans-serif;text-decoration:none}
+.ls-wege a:hover{background:var(--linie)}
+.ls-wege a.haupt{background:var(--akzent);color:#fff}
+.ls-wege a.haupt:hover{filter:brightness(.94)}
+.ls-streifen{pointer-events:none;user-select:none;-webkit-user-select:none;line-height:0;overflow:hidden}
+.ls-streifen[hidden]{display:none}
+.ls-seite>.ls-streifen{position:absolute;left:0;right:0;bottom:0}
+.ls-streifen svg{display:block;width:100%;fill:none;stroke:none}
+.ls-boden{fill:var(--ls-boden)}.ls-kante{fill:var(--ls-kante)}.ls-papier{fill:var(--ls-papier)}.ls-schatten{fill:var(--ls-schatten)}.ls-knauf{fill:var(--ls-metall)}
+.ls-punkte{fill:none;stroke:var(--ls-punkte);stroke-linecap:round}
+.ls-haken{fill:none;stroke:var(--ls-metall);stroke-width:8;stroke-linecap:round}
+.ls-leine{fill:none;stroke:var(--ls-leine);stroke-width:4}
+.ls-streifen text{font:800 42px Nunito,sans-serif;text-anchor:middle}
+
+/* Merkliste: von der Überschrift bis zum unteren Rand */
+.mz-leer-kopf{padding-bottom:0}
+.mz-leer{min-height:max(300px,calc(100dvh - var(--ls-top,130px)))}
+
+/* Tafel: die Szene reicht bis an die Ränder, die Bühne gibt ihren Abstand ab */
+body.kw-modus #kwSeite:has(>.ls-seite){padding:0;max-width:none;width:auto;margin-inline:0}
+.kw-seite{--ls-rand:clamp(14px,3cqw,44px)}
+.kw-feld-inhalt{--ls-rand:var(--kw-pad)}
+.kw-leer.ls-seite{gap:0}
+.kw-feld-inhalt>.kw-leer.ls-seite{padding:var(--kw-pad) var(--kw-pad) calc(var(--ls-h,0px) + 12px)}
+.ls-text .kw-l-neu input{width:250px;box-sizing:border-box}
+.kw-ablauf>.ls-streifen{flex:none;margin-inline:calc(-1*var(--ls-rand))}
+.kw-ablauf:has(>.ls-streifen:not([hidden])) .kw-tp-leer>svg{display:none}
+.kw-ablauf:has(>.ls-streifen) .kw-tp-leer b{font-size:clamp(20px,3.3cqmin,44px)}
+@media (max-width:600px){
+  .kw-seite{--ls-rand:12px}
+  .ls-text .kw-l-neu input{width:min(216px,54cqw)}
+  .ls-wege{display:grid;grid-template-columns:1fr 1fr;width:min(300px,100%)}
+  .ls-wege a{padding:0 6px}.ls-wege a.haupt{grid-column:1/-1}
+}
+@container feld (max-width:600px){.ls-text .kw-l-neu input{width:min(216px,54cqw)}}
+@media print{.ls-streifen{display:none}}
+/* sonst steht die Szene am Handy zwei Punkte über dem Rand und die Seite rollt */
+body.kw-voll #haupt:has(>#kwSeite>.ls-seite){min-height:0}

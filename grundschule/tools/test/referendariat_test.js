@@ -52,6 +52,15 @@ const SEITEN = ["", "bewerbung", "ausbildung", "besuch", "entwurf", "lehrprobe",
   await p.locator("#rf-faecher .rf-haken").click(); await p.reload(); await p.waitForSelector("#rf-faecher");
   ok("Häkchen bleibt", await p.locator("#rf-faecher .rf-haken").getAttribute("aria-checked"), "true");
 
+  ok("Stand im Kopf", await text(p, ".rf-stand b"), "1 von 7 erledigt");
+  ok("„Jetzt dran“ am ersten offenen Schritt", await p.locator(".dran").evaluateAll(l => l.map(e => e.id)), ["rf-melden"]);
+  await p.locator("#rf-melden > .rf-haken").click(); ok("„Jetzt dran“ rückt weiter", await p.locator(".dran").evaluateAll(l => l.map(e => e.id)), ["rf-thema"]);
+  await geh(p, ""); await p.waitForSelector(".rf-karte-st");
+  ok("Überblick: acht Stationen, alle Bilder laden", await p.evaluate(async () => { const l = [...document.querySelectorAll(".rf-seite img")]; l.forEach(i => i.loading = "eager"); await Promise.all(l.map(i => i.decode().catch(() => 0))); return [document.querySelectorAll(".rf-karte-st").length, l.filter(i => !i.naturalWidth).length]; }), [8, 0]);
+  ok("Überblick zählt mit", await text(p, '.rf-karte-st[href$="/pruefung"] .gest-zahl'), "2 von 7");
+  await geh(p, "entwurf"); await p.locator("#rf-deckblatt > .rf-haken").click(); await p.locator("[data-neu]").click(); ok("Neu beginnen", await text(p, ".rf-stand b"), "0 von 11 erledigt");
+  await p.locator("#rf-deckblatt > .rf-haken").click(); ok("danach lässt sich wieder abhaken", await text(p, ".rf-stand b"), "1 von 11 erledigt");
+
   await geh(p, "unterlagen"); await p.locator(".rf-such input").fill("Nachteilsausgleich");
   await p.waitForFunction(() => document.querySelector(".rf-fund") && !/geladen/.test(document.querySelector(".rf-funde").innerText), null, { timeout: 20000 });
   ok("Textsuche findet § 23 auf S. 19", await p.locator('.rf-fund[data-buch="ref-thuerazstplvo|19"] mark').first().innerText(), "Nachteilsausgleich");
@@ -65,7 +74,7 @@ const SEITEN = ["", "bewerbung", "ausbildung", "besuch", "entwurf", "lehrprobe",
   await geh(p, "lehrprobe"); await p.locator('.rf-noten [data-n="6"]').click(); ok("Leistungsbild Note 6", (await text(p, ".rf-bild")).includes("ist konzeptionslos"));
   ok("Ablauf endet 13:05", (await text(p, ".rf-uhr .ende")).includes("13:05"));
   await geh(p, "lehrprobe"); await p.locator("#rf-anmelden .rf-s").first().click(); await p.waitForFunction(() => document.querySelector(".pdf-leser, #pdfLeser, .pl-leser, [class*=leser]"), null, { timeout: 15000 }); ok("Beleg öffnet den Leser", true);
-  for (const [alt, neuS] of [["grundlagen", "Unterlagen"], ["fach", "Unterlagen"], ["planung", "Unterlagen"]]) { await p.goto(`${B}?alt=${alt}#/referendariat/${alt}`); await p.waitForSelector(".rf-kopf h1"); ok(`alte Adresse ${alt}`, await text(p, ".rf-kopf h1"), neuS); }
+  for (const [alt, neuS] of [["grundlagen", "Unterlagen"], ["fach", "Unterlagen"], ["planung", "Unterlagen"]]) { await p.goto(`${B}?alt=${alt}#/referendariat/${alt}`); await p.waitForSelector(".rf-seite h1"); ok(`alte Adresse ${alt}`, await text(p, ".rf-seite h1"), neuS); }
 
   await p.locator("#kSuche").click(); await p.locator("#suchEingabe").fill("vertretung"); const fund = p.locator('a[href="#/referendariat/ausbildung/w4"]').first();
   await fund.waitFor({ timeout: 15000 }); await fund.click(); await p.waitForSelector("#rf-w4"); ok("App-Suche führt zur Stelle", (await text(p, "#rf-w4 dt")), "Vertretung");

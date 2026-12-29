@@ -4,10 +4,11 @@ Moritz hat am 28.12.2026 den Stil „Illustration“ gewählt. Ziel: Wer die Fac
 
 ## Technik
 - Gezeichnet wird in `tools/themenbilder/<fach>.py`, je Thema eine Funktion mit `@bild("<id>", hoch=(x, y, b, h))`. Gemeinsame Formen, Farben, Menschen, Pflanzen: `kit.py`. Was nur ein Fach braucht, steht als Funktion oben in dessen Datei. Neue gemeinsame Helfer nur unten in `kit.py` anhängen, vorhandene nicht ändern (andere Fächer nutzen sie).
-- `python3 tools/themenbilder/bauen.py <fach> [id …]` schreibt `bilder/themen/<fach>/<id>.svg` (960 × 540, randlos) und `<id>-q.svg` (Ausschnitt `hoch` fürs Handy, den Themenkopf am Handy und die Suche) und trägt das Fach in `js/themenbilder.js` ein. Braucht `fonttools` und `brotli`. `--stand` zeigt, was fehlt.
+- `python3 tools/themenbilder/bauen.py <fach> [id …]` schreibt `bilder/themen/<fach>/<id>.svg` (960 × 540, randlos) und `<id>-q.svg` (Ausschnitt `hoch` für die Themenkarten am Handy und die Suche; der Themenkopf nutzt überall das breite Bild und schneidet es am Computer rechts bündig, am Handy 9:4 zu) und trägt das Fach in `js/themenbilder.js` ein. Braucht `fonttools` und `brotli`. `--stand` zeigt, was fehlt.
 - `node tools/themenbilder/schau.js <fach> [id …] --aus=/tmp/schau` macht die Bilder zum Prüfen: `gross`, `hoch`, `karten`, `dunkel`, `handy`, `kopf`.
 - Fehlt ein Bild, zeigt die App das alte (`bild` in `daten/index.json`). Die alten Dateien bleiben: Sie sind Material für Arbeitsblätter.
 - „Unterricht gestalten“ ist ein eigenes Fach `gestalten`: `gestalten.py` lädt `gestalten_a.py` bis `gestalten_e.py`, die Kennungen stehen in `gestalten_ids.py` (Klassenleben-Kategorien, `did-…` für Didaktik, dazu `planung`, `jahr`, `beobachtungen`). Neue Kategorie oder neues Didaktik-Thema: Kennung dort eintragen und Bild zeichnen.
+- „Referendariat“ ist ebenso ein eigenes Fach `referendariat`: je Station ein Bild (`tools/themenbilder/referendariat.py`, Kennungen in `IDS`), gleiche Namen wie in `js/referendariat.js`.
 - Keine Schrift als `<text>` (lädt in `<img>` nicht), sondern `wort()`. Höchstens 60 KB je Bild.
 
 ## Stil

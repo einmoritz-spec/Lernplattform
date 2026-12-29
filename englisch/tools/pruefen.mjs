@@ -80,6 +80,7 @@ for(const tab of manifest.tabs) for(const area of tab.areas) for(const e of area
     });
   }
   if(e.type === 'vocab'){
+    if(area.id === 'themen') try { readFileSync(new URL(`../assets/wortschatz/${e.id}.svg`, root)); } catch { melde(e.file, 'Bild fehlt (tools/wortschatzbilder/README.md)'); }
     pruefeDoppelt(e.file, d.words.map(w => w.en), 'Wort');
     // gleiche Bedeutung zweimal: beim Zuordnen wäre nicht klar, welches Paar gemeint ist
     pruefeDoppelt(e.file, d.words.map(w => w.de), 'Bedeutung');

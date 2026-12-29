@@ -73,7 +73,7 @@ Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Port
 
 ## Navigation der Themenseiten
 
-`grundschule/js/thema-navigation.js` (`ThemaNav`) und `css/thema-navigation.css`: Auf einer Themenseite stehen im Kopf nur der Pfeil zur Übersicht, die Reiter des Themas, Suche und Menü. Links eine schmale Leiste mit kurzen Wörtern (`KURZ`); ein Tipp auf den aktiven Eintrag öffnet die Unterkapitel. Am Handy liegen die Reiter unten, die Unterkapitel hinter dem Listenknopf im Kopf. Neue Abschnitte bekommen in `KURZ` ein kurzes Wort. Bundesland, Tafel und dunkler Modus stehen im Menü. Prüfen: `node grundschule/tools/test/thema_navigation_test.js` (Server auf 8765).
+`grundschule/js/thema-navigation.js` (`ThemaNav`) und `css/thema-navigation.css`: Auf einer Themenseite stehen im Kopf nur der Pfeil zur Übersicht, die Reiter des Themas, Suche und Menü. Links eine schmale Leiste mit kurzen Wörtern (`KURZ`); ein Tipp auf den aktiven Eintrag öffnet die Unterkapitel. Am Handy liegen die Reiter unten, die Unterkapitel hinter dem Listenknopf im Kopf. Neue Abschnitte bekommen in `KURZ` ein kurzes Wort. Bundesland, Tafel und dunkler Modus stehen im Menü. Prüfen: `node grundschule/tools/test/thema_navigation_test.js` (Server auf 8765). Darunter steht der Titel auf der Seite, das Themenbild läuft rechts bis an den Rand und zur Schrift hin weich aus, am Handy steht es randlos über dem Titel.
 
 ## Als App installieren
 
