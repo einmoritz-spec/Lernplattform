@@ -2259,6 +2259,7 @@ async function routeZeigen(p) {
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
   else if (p[0] === "lehrplan") await zeigeLehrplan(p[1], p[2], p[3]);
   else if (p[0] === "merkliste") zeigeMerkliste();
+  else if (p[0] === "sammlung") { kopf(""); unterleiste(""); Sammlung.seite(haupt(), p[1], p[2]); }
   else if (p[0] === "zettel") { kopf(""); unterleiste(""); window.Zettel?.seite(haupt()); }
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "blaetter") await zeigeBlaetter(p.slice(1));
@@ -2313,6 +2314,7 @@ function binden() {
   $("#kMerk").onclick = () => location.hash = "#/merkliste";
   $("#kZettelListe").onclick = () => location.hash = "#/zettel";
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
+  $("#kSammlung").onclick = () => location.hash = "#/sammlung";
   $("#kGalerie").onclick = () => location.hash = "#/galerie";
   $("#kZeitschriften").onclick = () => location.hash = "#/zeitschriften";
   $("#kZeitschriften").classList.toggle("zu", !Z.hefte.length);
