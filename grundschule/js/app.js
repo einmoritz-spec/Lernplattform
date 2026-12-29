@@ -2337,12 +2337,12 @@ function binden() {
   $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
   $("#kFaecher").onclick = einstellungenAuf;
   Suche.binden({ Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben });
-  $$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
+  $$(".overlay").forEach(o => o.addEventListener("click", e => { if (o.id === "suche") { if (e.target === o || e.target.classList.contains("such-box")) Suche.zu(); } else if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
 
   document.addEventListener("keydown", e => {
     if (NUR_TAFEL && !["ArrowLeft", "ArrowRight"].includes(e.key)) return; // geteiltes Tafeltool: keine Portal-Kürzel
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
-    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
+    if (e.key === "Escape") { if (offen) { if (offen.id === "suche") Suche.zu(); else offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen?.id === "spielDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); spielBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;

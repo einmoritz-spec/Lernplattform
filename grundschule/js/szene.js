@@ -388,6 +388,32 @@ function rutschen(o, t) {
   for (let i = 0; i < k.n; i++) { if (y[i] > k.r * .42 && h[i] > .05) { const m = h[i] * .35; h[i] -= m; pulver(o, i, m, i < k.n / 2 ? -16 : 16); bewegt += m; } }
   if (bewegt > .05) k.wach = t; k.alt = k.neu = true;
 }
+/* Alles fällt herunter: ein Fach oder die Suche geht auf. Die Decke bricht in Stücke, dazwischen stäubt es. Eigene kleine Fläche, damit es vor dem Symbol fällt. Gibt es nichts, ist die Antwort false */
+function fallen(ort) {
+  const k = kappen.find(k => k.ort === ort); if (!k || !bewegt()) return false; const wi = k.jahr === "winter", r = Math.random, b = k.c.getBoundingClientRect(); if (wi ? Math.max(...k.h) < .8 : !k.liegt.length) return false;
+  const R = 40, H = 230, q = k.q, f = document.createElement("canvas"), c = f.getContext("2d"), teile = []; f.className = "sz-fall"; f.width = (b.width + R * 2) * q; f.height = H * q; f.style.cssText = `left:${b.left - R}px;top:${b.top}px;width:${b.width + R * 2}px;height:${H}px`; f.setAttribute("aria-hidden", "true");
+  if (wi) {
+    const alt = document.createElement("canvas"); alt.width = k.c.width; alt.height = k.c.height; alt.getContext("2d").drawImage(k.c, 0, 0);
+    for (let x = 0; x < b.width;) { const w = Math.min(b.width - x, 9 + r() * 15), m = (x + w / 2) / b.width - .5; teile.push({ bild: alt, sx: x, w: w + .6, x: x + w / 2, y: 0, h: b.height, t: -r() * .07, vx: m * 46, vy: 0, a: 0, d: (r() - .5) * 2.4 }); x += w; }
+    for (let i = 1, s = Math.max(1, Math.round(k.n / 56)); i < k.n; i += s) if (k.h[i] > .6) teile.push({ g: .7 + r() ** 2 * 1.9, x: i * 2, y: Y0 + k.rand[i] - k.h[i] * r(), t: -r() * .16, vx: (i / k.n - .5) * 70 + (r() - .5) * 40, vy: r() * 40 });
+  } else for (const l of k.liegt) teile.push({ l, x: l.x, y: Y0 + k.rand[klemm(Math.round(l.x / 2), 0, k.n - 1)] - 2.2, t: -r() * .06, vx: (r() - .5) * 60, vy: 0, a: l.dreh, d: (r() - .5) * 9 });
+  k.h.fill(0); k.liegt = []; k.wach = performance.now(); k.alt = k.neu = true; k.c.getContext("2d").clearRect(0, 0, k.c.width, k.c.height); document.body.append(f);
+  let vor = performance.now(), zeit = 0;
+  (function bild(t) {
+    const dt = Math.min(.04, Math.max(0, (t - vor) / 1000)); vor = t; zeit += dt; if (zeit > .7 || !ort.isConnected) return f.remove(); c.setTransform(q, 0, 0, q, 0, 0); c.clearRect(0, 0, f.width, H); c.translate(R, 0);
+    for (const p of teile) {
+      if ((p.t += dt) > 0) { p.vy += (p.g ? 1150 : 1500) * dt; p.x += p.vx * dt; p.y += p.vy * dt; if (p.d) p.a += p.d * dt; } c.globalAlpha = klemm((H - 30 - p.y) / 90) * klemm((.7 - zeit) * 6);
+      if (p.g) { c.fillStyle = "#8ea6c6"; c.beginPath(); c.arc(p.x, p.y + .7, p.g, 0, 7); c.fill(); c.fillStyle = "#fff"; c.beginPath(); c.arc(p.x, p.y, p.g, 0, 7); c.fill(); continue; }
+      c.save(); if (p.l) { c.translate(p.x, p.y); c.rotate(p.a); c.scale(p.l.s, p.l.s); form(c, p.l); } else { c.translate(p.x, p.y + Y0); c.rotate(p.a); c.drawImage(p.bild, p.sx * q, 0, p.w * q, p.bild.height, -p.w / 2, -Y0, p.w, p.h); } c.restore();
+    }
+    requestAnimationFrame(bild);
+  })(vor); return true;
+}
+/* Fach öffnen: erst rutscht der Schnee ab, dann geht es weiter */
+document.addEventListener("click", e => {
+  const a = e.target.closest?.(".st-app"); if (!a || !st || !e.isTrusted || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; if (a.dataset.faellt) { e.preventDefault(); e.stopPropagation(); return; } if (!fallen(a)) return;
+  e.preventDefault(); e.stopPropagation(); a.dataset.faellt = 1; setTimeout(() => { delete a.dataset.faellt; if (a.isConnected) a.click(); }, 320);
+}, true);
 /* In Ruhe schneit es langsam wieder zu, Haufen setzen sich */
 function zuschneien(k, t) { if (k.jahr !== "winter" || t - (k.wach || -1e9) < 7000 || k.wach === undefined) return; let d = 0; for (let i = 0; i < k.n; i++) { const a = (k.soll[i] - k.h[i]) * .035; k.h[i] += a; d = Math.max(d, Math.abs(a)); } if (d > .004) k.alt = true; else k.wach = undefined; }
 
@@ -449,5 +475,5 @@ function nachziehen() { if (!st) return; if (st.held && held() !== st.held) retu
 const leeren = () => { teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
 function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true; zeichne(); }
 function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; bereit = false; el?.classList.remove("da"); leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe"); }
-return { E, an, aus, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+return { E, an, aus, fallen, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();
