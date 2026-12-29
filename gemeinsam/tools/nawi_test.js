@@ -1,7 +1,7 @@
 /* Prüft alle Themen und Aufgaben von Physik, Biologie und Chemie.
      node gemeinsam/tools/nawi_test.js [physik|biologie|chemie …]             Daten: Aufbau, Formeln, Bilder mit Quelle, Aufgaben, Generatoren
      node gemeinsam/tools/nawi_test.js --browser [fach …]                      zusätzlich jede Seite bei 390 px und 1280 px (Webserver auf Port 8765)
-     NUR=<thema> …                                                             nur diese Themen (genaue ids, mit Komma getrennt) */
+     NUR=<thema> …                                                             nur diese Themen (genaue ids, mit Komma getrennt), NUR=seiten nur Start, Werkzeuge, Simulationen und Probearbeit */
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -105,7 +105,7 @@ console.log(`${zahl.themen} Themen, ${zahl.aufgaben} Aufgaben, ${zahl.module} Mo
 if (browser) {
   const pw = await import('playwright').catch(() => { const w = holen('node:child_process').execSync('npm root -g').toString().trim(); return holen(join(w, 'playwright')); });
   const b = await (pw.chromium || pw.default.chromium).launch(), seiten = [];
-  for (const f of FACHLISTE) { if (!nur.length) seiten.push([f.id, '#/'], [f.id, '#/lernstand'], [f.id, '#/fit'], ...f.stufen.map((s) => [f.id, `#/k/${s.id}`]), [f.id, '#/arbeit'], ...(f.werkzeuge?.length ? [[f.id, '#/werkzeuge']] : []), ...(f.werkzeuge || []).flatMap((w) => [[f.id, `#/werkzeug/${w.id}`], ...[...new Set(Object.values(w.themen || {}).filter(Boolean))].map((x) => [f.id, `#/werkzeug/${w.id}/${encodeURIComponent(x)}`])]), ...(f.simulationen ? [[f.id, '#/simulationen'], ...(await f.simulationen.laden()).default.map((x) => [f.id, `#/sim/${x.t}/${x.n}`])] : [])); for (const t of f.themen) { if (!dran(t.id)) continue; const I = (await t.laden()).default; seiten.push(...['', '/versuche', '/ueben', '/merken'].map((x) => [f.id, `#/t/${t.id}${x}`]), [f.id, `#/blatt/${t.id}`], ...I.uebungen.flatMap((u) => ['leicht', 'mittel', 'schwer'].map((s) => [f.id, `#/ueben/${t.id}/${u.id}/${s}`]))); } }
+  for (const f of FACHLISTE) { if (!nur.length || nur.includes('seiten')) seiten.push([f.id, '#/'], [f.id, '#/lernstand'], [f.id, '#/fit'], ...f.stufen.map((s) => [f.id, `#/k/${s.id}`]), [f.id, '#/arbeit'], ...(f.werkzeuge?.length ? [[f.id, '#/werkzeuge']] : []), ...(f.werkzeuge || []).flatMap((w) => [[f.id, `#/werkzeug/${w.id}`], ...[...new Set(Object.values(w.themen || {}).filter(Boolean))].map((x) => [f.id, `#/werkzeug/${w.id}/${encodeURIComponent(x)}`])]), ...(f.simulationen ? [[f.id, '#/simulationen'], ...(await f.simulationen.laden()).default.map((x) => [f.id, `#/sim/${x.t}/${x.n}`])] : [])); for (const t of f.themen) { if (!dran(t.id)) continue; const I = (await t.laden()).default; seiten.push(...['', '/versuche', '/ueben', '/merken'].map((x) => [f.id, `#/t/${t.id}${x}`]), [f.id, `#/blatt/${t.id}`], ...I.uebungen.flatMap((u) => ['leicht', 'mittel', 'schwer'].map((s) => [f.id, `#/ueben/${t.id}/${u.id}/${s}`]))); } }
   let i = 0, alt = fehler;
   // Jede Aufgabe bauen, Lösung eintragen lassen und prüfen: muss als richtig gelten
   for (const f of FACHLISTE) {
