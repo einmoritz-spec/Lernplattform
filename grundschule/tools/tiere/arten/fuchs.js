@@ -61,7 +61,7 @@
       ruhe: { vr: F_(-3.5), hr: F_(5), hl: F_(-1.5), schwanz: [0, 4, 4, 4] },
       gucken: { gier: -68, hals: [3, 3], ohr: [-4, 2], schwanz: [0, 4, 4, 4] },
       lauschen: { y: -1.5 * s, nick: -4, hals: [-20, -10], kopf: -8, schief: 14, gier: -8, ohr: [-24, -6], schwanz: [4, 6, 4, 2], vl: F_(1), vr: F_(-3), hr: F_(4), hl: F_(-2) },
-      sitzen: { y: -21.8 * s, nick: 52, lende: 2, brust: -5, hals: [-20, -18], kopf: -12, vl: F_(-10), vr: F_(-12.5), hl: sitzH, hr: { frei: [62, -26, 70, 27] }, schwanz: [-72, -24, -6, -2], schwanzGier: 14 },
+      sitzen: { y: (s < 1 ? -21.6 : -22.1) * s, nick: s < 1 ? 49 : 55, lende: 2, brust: -5, hals: [-20, -20], kopf: -15, vl: F_(-6), vr: F_(-9), hl: sitzH, hr: { frei: [62, -26, 70, 27] }, schwanz: [-72, -24, -6, -2], schwanzGier: 14 },
       schnueffeln: { y: -2 * s, nick: -7, brust: -7, hals: [-50, -20], kopf: 30, ohr: [10, 2], vl: F_(5), vr: F_(-4), hr: F_(5), hl: F_(-2), schwanz: [8, 6, 2, 0] },
       liegen: { y: -21 * s, nick: 1, hals: [8, 4], kopf: -6, gier: -18, vl: { frei: [-26, 82, 68, 31] }, vr: { frei: [-32, 88, 68, 31] }, hl: { frei: [58, -34, 70, 27] }, hr: { frei: [52, -30, 70, 27] }, schwanz: [-40, -2, 8, 12], schwanzGier: 40 },
       /* Mäusesprung */
