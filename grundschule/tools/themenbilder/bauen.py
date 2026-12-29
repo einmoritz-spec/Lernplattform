@@ -11,7 +11,7 @@ import importlib, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kit
-FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "musik", "kunst", "gestalten", "referendariat"]
+FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "musik", "kunst", "englisch", "gestalten", "referendariat"]
 THEMEN = json.loads((kit.GS / "daten" / "index.json").read_text(encoding="utf-8"))
 BILDER = {}
 def kennungen(fach):

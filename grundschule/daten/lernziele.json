@@ -566,6 +566,10 @@
   "kunst": {
    "form": "k",
    "pruef": "op"
+  },
+  "englisch": {
+   "form": "k",
+   "pruef": "op"
   }
  },
  "satzform": {
@@ -627,6 +631,10 @@
    "kunst": [
     "th/kunst",
     "7"
+   ],
+   "englisch": [
+    "th/englisch",
+    "5"
    ]
   }
  },
@@ -1388,7 +1396,8 @@
     "schulgarten": "Die Schülerinnen und Schüler",
     "werken": "Die Schülerinnen und Schüler",
     "musik": "Die Schülerinnen und Schüler",
-    "kunst": "Die Schülerinnen und Schüler"
+    "kunst": "Die Schülerinnen und Schüler",
+    "englisch": "Die Schülerinnen und Schüler"
    }
   },
   "komponenten": {

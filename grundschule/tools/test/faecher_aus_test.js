@@ -16,8 +16,10 @@ let fehler = 0; const ok = (b, t) => { console.log((b ? "ok     " : "FEHLER ") +
     await p.evaluate(() => Suche.auf ? Suche.auf() : document.querySelector("#kSuche")?.click()); const feld = p.locator("#suchEingabe");
     if (await feld.isVisible().catch(() => false)) { await feld.fill(f.name); await p.waitForTimeout(1800); gut(await p.locator(`#suchTreffer a[href^="#/thema/${f.id}/"], #suchTreffer a[href="#/${f.id}"], #suchTreffer a[href^="#/lehrplan/${f.id}"]`).count(), "Suche nach dem Fach"); if (f.id === "musik") { await feld.fill("Bruder Jakob"); await p.waitForTimeout(700); gut(await p.locator('a[href="#/musik/lieder/bruder-jakob"]').count(), "Lied in der Suche"); } await p.keyboard.press("Escape"); } else ok(false, "Suche nicht gefunden");
     await auf(p, "#/arbeitsblatt"); await p.waitForFunction(() => window.ABEditor && document.querySelector("#abBib .ab-bib-el"), null, { timeout: 60000 });
-    gut(await p.locator(`.ab-rail [data-fach="${f.editor}"], .ab-fach[data-fach="${f.editor}"]`).count(), "Bausteine im Editor");
-    gut(await p.evaluate(k => ABEditor.bausteinListe().filter(e => e.f === k).length, f.editor), "Bausteinliste");
+    const hatBst = await p.evaluate(id => (AB.themenBausteine || []).some(t => t.fach === id), f.id);   // neues Fach noch ohne eigene Bausteine: dann ist auch eingeschaltet nichts da
+    if (soll && !hatBst) console.log("Hinweis " + f.name + ": noch keine eigenen Bausteine");
+    if (!soll || hatBst) gut(await p.locator(`.ab-rail [data-fach="${f.editor}"], .ab-fach[data-fach="${f.editor}"]`).count(), "Bausteine im Editor");
+    if (!soll || hatBst) gut(await p.evaluate(k => ABEditor.bausteinListe().filter(e => e.f === k).length, f.editor), "Bausteinliste");
     for (const h of ["#/gestalten/planung", "#/gestalten/jahr", "#/blaetter", "#/gestalten/planung/beispiele", "#/gestalten/beobachtungen", "#/lehrplan/deutsch"]) { await auf(p, h); if (!soll) gut(await p.evaluate(n => [...document.querySelectorAll("main *, #haupt *, header *, nav *")].filter(e => !e.children.length && e.textContent.trim() === n && e.offsetParent).length, f.name), h); }
     await auf(p, `#/thema/${f.id}/x`); if (!soll) ok(/ausgeschaltet/.test(await p.locator("body").innerText()), f.name + " aus: alter Link erklärt sich");
     await auf(p, `#/${f.id}`); ok(/ausgeschaltet/.test(await p.locator("#haupt, main").first().innerText()) !== soll, `${f.name} ${soll ? "an" : "aus"}: Fachseite`);

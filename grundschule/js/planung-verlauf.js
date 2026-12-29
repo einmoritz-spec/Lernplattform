@@ -124,7 +124,7 @@
       { id: "de-grammatik", name: "Grammatik – die 4 „B“", lb: ["Sprache und Sprachgebrauch untersuchen", "Über Sprache, Sprachverwendung und Sprachenlernen reflektieren"], seite: "13", ph: [["Benutzen", 10], ["Betrachten", 12], ["Begründen", 12], ["Bezeichnen", 11]] },
       { id: "de-buchstabe", name: "Anfangsunterricht – Buchstabenerarbeitung", lb: [], seite: "14–16", ph: [["Lautgewinnung", 15], ["Leseübungen mit dem neuen Buchstaben", 15], ["Schreiben des neuen Buchstabens", 15]] },
     ].map(v => ({ ...v, quelle: "Startseminar Deutsch: didaktische Stufenfolgen", buch: DE_ST })).concat([SEM_ALLG]),
-    sachunterricht: [HSK_VL, SEM_ALLG], schulgarten: [HSK_VL, SEM_ALLG], werken: [SEM_ALLG], musik: [SEM_ALLG], kunst: [SEM_ALLG],
+    sachunterricht: [HSK_VL, SEM_ALLG], schulgarten: [HSK_VL, SEM_ALLG], werken: [SEM_ALLG], musik: [SEM_ALLG], kunst: [SEM_ALLG], englisch: [SEM_ALLG],
   };
   const PHASEN = [...new Set(["Einstieg", "Hinführung", "Erarbeitung", "Sicherung", "Übung", "Transfer", "Präsentation", "Reflexion", "Abschluss", "Bewegungspause", ...VORLAGEN.flatMap(v => v.ph.map(x => x[0])), ...Object.values(FACH_VL).flat().flatMap(v => v.ph.map(x => x[0]))])];
   /* Studienseminar-Modus und Fach der Stunde */

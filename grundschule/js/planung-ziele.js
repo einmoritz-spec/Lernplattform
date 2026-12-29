@@ -385,7 +385,7 @@
       if (fach === "schulgarten") return LZ.schulgarten.operatoren.gruppen.map(g => `<div class="zw-op-g"><span data-tip="${esc(LZ.schulgarten.operatoren.tip)} (Thüringer Lehrplan Schulgarten, S. 6–7)">${esc(g.name)}</span>${g.verben.map(([v, f]) => opKnopf(v, `data-fk="${f}"`)).join("")}</div>`).join("") + weitere;
       if (fach === "werken") return `<div class="zw-op-g"><span data-tip="Tätigkeiten der technischen Denk- und Arbeitsweisen (Thüringer Lehrplan Werken, S. ${LZ.werken.taetigkeiten.seite})">Tätigkeiten</span>${LZ.werken.taetigkeiten.liste.map(v => opKnopf(v)).join("")}</div>` + weitere;
       if (fach === "kunst") return LZ.kunst.operatoren.gruppen.map(g => `<div class="zw-op-g"><span data-tip="${esc(g.tip)} (Thüringer Lehrplan Kunsterziehung, S. ${LZ.kunst.operatoren.seite})">${esc(g.name)}</span>${g.verben.map(v => opKnopf(v)).join("")}</div>`).join("") + weitere;
-      if (fach === "musik") return `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
+      if (["musik", "englisch"].includes(fach)) return `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
       return `<div class="zw-op-g"><span data-tip="Verben der Kompetenzfaktoren in den Beispielen bei Blumberg (S. ${LZ.blumbergVerben.seite})">Faktor</span>${LZ.blumbergVerben.liste.map(v => opKnopf(v, `data-fk="${LZ.faktoren.liste.find(f => f.verbenIntern.includes(v))?.id || ""}"`, unb(v))).join("")}</div>`
         + `<div class="zw-op-g"><span data-tip="${esc(LZ.operatoren.hinweis)}">Tun</span>${hh()}</div>`;
     };
@@ -405,7 +405,7 @@
         return zeile("Lernbereich", chips(l.map(x => [x, x]), meta[k], k), ""); };
       const th = SEM() ? "" : zeile("Kompetenzmodell", chips(LZ.thModell.liste, meta.th || [], "th"), lpLink(thLp[0], thLp[1], "Thüringer Lehrplan: Lernkompetenzen"), LZ.thModell.tip);
       const dim = zeile("Dimension", chips(LZ.taxonomie.bereiche.map(b => [b.id, b.name, b.kriterium + ": " + b.stufen.join(" · ")]), meta.dim, "dim"), sLink("tlgus", LZ.taxonomie.seite, "Taxonomie von Lernzielen (Tab. 2)"), "", "dim");
-      const qa = zeile("Querschnitt", chips(LZ.querschnitt.liste.map(([k, n]) => [k, k, n]), meta.qa || [], "qa"), lpLink(qaLp[0], qaLp[1], "Thüringer Lehrplan: Beitrag des Faches zu den Querschnittsaufgaben"), "", "qa");
+      const qa = !qaLp ? "" : zeile("Querschnitt", chips(LZ.querschnitt.liste.map(([k, n]) => [k, k, n]), meta.qa || [], "qa"), lpLink(qaLp[0], qaLp[1], "Thüringer Lehrplan: Beitrag des Faches zu den Querschnittsaufgaben"), "", "qa");
       const abZ = f => zeile("Anforderungsbereich", chips(LZ.ab[f].liste.map(a => [a.id, a.id + " · " + (f === "mathe" ? a.name : ["Wiedergeben", "Zusammenhänge", "Reflektieren"][["I", "II", "III"].indexOf(a.id)]), a.t]), meta.ab, "ab"), lpLink(LZ.ab[f].lp, LZ.ab[f].seite, "KMK-Bildungsstandards"));
       const faktor = () => SEM() ? "" : zeile("Kompetenzfaktor", chips(LZ.faktoren.liste.map(f => [f.id, f.name, f.t]), meta.faktor, "faktor"), sLink("tlgus", LZ.faktoren.seite, "Kompetenzfaktoren nach Lauterbach"));
       let oben = "", mehr = "";
@@ -423,7 +423,7 @@
         const d = LZ.werken.daw;
         oben = zeile("Denk- und Arbeitsweise", d.gruppen.map(g => `<span class="zw-chip-g">${esc(g.name)}</span>${chips(g.liste.map(([id, n]) => [id, n]), meta.daw, "daw")}`).join(""), lpLink(d.lp, d.seite, "Thüringer Lehrplan Werken: technische Denk- und Arbeitsweisen")) + th + dim;
         mehr = qa;
-      } else if (fach === "musik" || fach === "kunst") {
+      } else if (["musik", "kunst", "englisch"].includes(fach)) {
         oben = th + dim;
         mehr = qa;
       } else {

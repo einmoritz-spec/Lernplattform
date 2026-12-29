@@ -28,6 +28,9 @@
     kunst: { name: "Kunst", nameLsa: "Gestalten", kuerzel: "Ku", editor: "f:kunst", spaeter: true, bereiche: [
       ["farbe", "Farbe"], ["grafik", "Grafik, Druck, Schrift"], ["raum", "Fläche, Körper, Raum"],
       ["spiel", "Spiel"], ["kunst", "Kunst begegnen"], ["medien", "Foto und Film"]] },
+    englisch: { name: "Englisch", kuerzel: "En", editor: "f:englisch", spaeter: true, bereiche: [
+      ["ich", "Ich und andere"], ["alltag", "Schule und Alltag"], ["natur", "Tiere und Natur"],
+      ["kultur", "Feste und Länder"], ["texte", "Geschichten und Reime"], ["sprache", "Sprache lernen"]] },
   };
   const F = Object.fromEntries(Object.entries(ALLE).filter(([, x]) => !x.bald));
   const lies = k => { try { const a = JSON.parse(localStorage.getItem(k)); return Array.isArray(a) ? a : []; } catch { return []; } };
