@@ -15,8 +15,10 @@ const plus = (a, b, s = 1) => [a[0] + b[0] * s, a[1] + b[1] * s, a[2] + b[2] * s
 let W0; const werkstatt = () => W0 ||= (() => { const { dateien } = require(path.join(WERK, "laden.js")), lies = f => fs.readFileSync(f, "utf8");
   return vm.runInThisContext(["motor.js", "helfer.js"].map(f => lies(path.join(WERK, f))).join("\n") + "\nconst ARTEN={},art=(id,a)=>{ARTEN[id]=a};\n" + dateien().map(lies).join("\n;\n") + "\n;({ARTEN,Vogel,V,F,M,schlag,rahmen,spline,abart,weich,linie,oval,flaeche,rausch})"); })();
 /* Datenblatt: Werkstatt, darüber die Änderungen aus gross/<id>.js: (alt, kleid, hilfen) => { ... }, Felder bis in die zweite Ebene */
-function blatt(id, kleid = "") { const X = werkstatt(), n = id + (kleid ? "-" + kleid : ""), alt = X.ARTEN[n]; if (!alt) throw Error(n + " fehlt in tools/voegel/arten"); const f = path.join(__dirname, "gross", id + ".js"); return fs.existsSync(f) ? X.abart(alt, require(f)(alt, kleid, X) || {}) : alt; }
-const kleider = id => Object.keys(werkstatt().ARTEN).filter(k => k.startsWith(id + "-") && !k.includes("-jung")).map(k => k.slice(id.length + 1));
+/* Weitere Fassungen aus gross/<id>.js: module.exports.fassungen = { "wasser": "" } heißt, <id>-wasser entsteht aus dem Kleid "" (Kormoran schwimmend) */
+const fassungen = id => { const f = path.join(__dirname, "gross", id + ".js"); return fs.existsSync(f) && require(f).fassungen || {}; };
+function blatt(id, kleid = "") { const X = werkstatt(), n = id + (kleid ? "-" + kleid : ""), g = fassungen(id)[kleid], alt = X.ARTEN[g === undefined ? n : id + (g ? "-" + g : "")]; if (!alt) throw Error(n + " fehlt in tools/voegel/arten"); const f = path.join(__dirname, "gross", id + ".js"); return fs.existsSync(f) ? X.abart(alt, require(f)(alt, kleid, X) || {}) : alt; }
+const kleider = id => Object.keys(werkstatt().ARTEN).filter(k => k.startsWith(id + "-") && !k.includes("-jung")).map(k => k.slice(id.length + 1)).concat(Object.keys(fassungen(id)));
 
 function backe(id, kleid = "") {
   const X = werkstatt(), { V, F, Vogel, rahmen, spline, rausch } = X, A = blatt(id, kleid), D3 = A.d3 || {};
