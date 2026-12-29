@@ -6,7 +6,7 @@ module.exports = {
   schwanz: { l: 1.7, b: 1.25, winkel: -48, stufe: 1.15 }, fluegel: { l: 1.32, spitz: .2, g: 1.35, hoch: .6, fall: -.1 },
   schnabel: { l: 2.25, h: 3.6, b: 2, kegel: .22, bogen: .3, haken: .22, oben: [10, 10, 12], unten: [20, 20, 23] },
   auge: { ...R.auge, r: .8 },
-  muster: { kehle: { art: "strich", farbe: [50, 52, 68], staerke: .9, abstand: .1, gross: 6 }, kinn: { art: "strich", farbe: [46, 48, 62], staerke: .8, abstand: .1, gross: 5 }, brust: { art: "strich", farbe: [50, 52, 66], staerke: .55, abstand: .24, gross: 1.7 } },
+  muster: { kehle: { art: "strich", farbe: [50, 52, 68], staerke: .9, abstand: .1, gross: 3.2 }, kinn: null, brust: { art: "strich", farbe: [50, 52, 66], staerke: .55, abstand: .24, gross: 1.7 } },
   schiller: { ueberall: .11, a: [56, 70, 130], b: [92, 60, 138] },
   wesen: { gang: "laufen", schlag: 4, wippen: 0 }
 };

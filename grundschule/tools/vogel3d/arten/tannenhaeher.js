@@ -14,7 +14,7 @@ module.exports = {
   schwinge: { hand: { c: S }, arm: { c: S }, schirm: { c: S }, handdecken: { c: S }, daumen: { c: S }, grosse: { c: S }, mittlere: { c: S, spitze: W, spitzelang: .09 }, kleine: { c: [58, 44, 38], spitze: W, spitzelang: .2 }, unter: { c: [70, 64, 62], spitze: [210, 204, 196] } },
   schwanzfedern: { alle: { c: S, spitze: W, spitzelang: .1 }, innen: { c: S }, aussen: { c: S, spitze: W, spitzelang: .28 } },
   wesen: { gang: "huepfen", schlag: 7, wippen: .2 },
-  feder: .72,
+  feder: .95,
   extra(o) { /* dunkle Kappe ohne Flecken, weißer Steiß bis unter den Schwanz */
     const kappe = o.auf(.16, .26, o.dy + .06 * Math.min(0, o.dx + .3)) * o.auf(-1.5, -1.2, o.dx);
     if (kappe > 0) { o.misch(K, kappe); if (kappe > .4) o.m = { ...o.m, staerke: 0 }; }

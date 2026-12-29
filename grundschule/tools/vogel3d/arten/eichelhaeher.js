@@ -18,7 +18,7 @@ module.exports = {
     mittlere: { c: [148, 106, 94] }, kleine: { c: [158, 112, 97] }, unter: { c: [150, 132, 122] } },
   schwanzfedern: { alle: { c: [34, 33, 37] }, aussen: { c: [46, 43, 46] } },
   wesen: { gang: "huepfen", schlag: 7, wippen: .3 },
-  feder: .76,
+  feder: .95,
   extra(o) { /* breiter Bartstreif vom Schnabelgrund schräg nach hinten unten, rosa Flanke bis an den Bürzel */
     o.misch([176, 132, 112], o.auf(.85, 1.15, o.z) * o.auf(-1.9, -1.3, o.x) * o.auf(-.4, -.9, o.x) * o.auf(3.9, 3.4, o.y));
     o.misch([172, 134, 120], Math.max(o.Z.kehle, o.Z.kinn) * o.auf(-.62, -.90, o.dy + .16 * (o.zufall - .5))); /* Kehle weich in die Brust */

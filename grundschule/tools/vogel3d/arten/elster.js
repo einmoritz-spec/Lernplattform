@@ -17,7 +17,7 @@ module.exports = {
   schwanzfedern: { alle: { c: [30, 66, 60], spitze: [58, 44, 92], spitzelang: .22 }, aussen: { c: [34, 56, 82], spitze: [52, 40, 82], spitzelang: .25 } },
   schiller: { ueberall: .05, a: [36, 110, 130], b: [54, 83, 143], schwanzA: [40, 130, 96], schwanzB: [90, 60, 150] },
   wesen: { gang: "huepfen", schlag: 8, wippen: .5 },
-  feder: .7,
+  feder: .95,
   extra(o) { /* weißer Bauch mit scharfer, gerader Grenze; darüber weißer Schulterfleck */
     const linie = 3.05 + (1.8 - o.x) * .28;
     const bauch = o.auf(.05, -.05, o.y - linie) * o.auf(-.95, -.65, o.x);

@@ -10,6 +10,6 @@ module.exports = {
   muster: { brust: { art: "strich", farbe: [58, 60, 76], staerke: .2, abstand: .2, gross: 1.1 } },
   schwinge: { hand: H, arm: F, schirm: F, handdecken: H, daumen: H, grosse: F, mittlere: F, kleine: F, unter: { c: [36, 36, 42] } },
   schwanzfedern: { alle: { c: [35, 37, 48] }, aussen: { c: [32, 34, 43] } },
-  feder: .75, schiller: { ueberall: .07, a: [56, 70, 128], b: [76, 66, 130] },
+  feder: .95, schiller: { ueberall: .07, a: [56, 70, 128], b: [76, 66, 130] },
   wesen: { gang: "laufen", schlag: 5, wippen: 0 }
 };
