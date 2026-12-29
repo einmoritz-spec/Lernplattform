@@ -27,7 +27,7 @@
   // große Bildordner nur auf Wunsch; Startbilder und kleine Ordner (Geld, Mathe, Textaufgaben …) gehören zu den Grundlagen
   // Vorschaubilder (bilder/_v/…) gehören zum selben Paket wie ihre Originale
   const ORIGINAL = (p) => p.replace(/^grundschule\/bilder\/_v\//, 'grundschule/bilder/');
-  const GROSSE_BILDER = /^grundschule\/bilder\/(material|zeitschriften|sachunterricht|schulgarten|praxis)\//;
+  const GROSSE_BILDER = /^grundschule\/bilder\/(material|zeitschriften|sachunterricht|schulgarten|praxis|voegel)\//;
   const PAKETE = [
     { id: 'kern', name: 'Grundlagen', info: 'App, Arbeitsblatt-Editor, Inhalte, Mathe', auto: true, passt: (p) => {
       if (['index.html', 'manifest.webmanifest', 'icon.svg'].includes(p) || p.startsWith('icons/')) return true;

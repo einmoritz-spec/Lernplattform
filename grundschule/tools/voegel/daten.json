@@ -1,0 +1,3583 @@
+{
+ "stockente": {
+  "name": "Stockente",
+  "latein": "Anas platyrhynchos",
+  "laenge": 55,
+  "laenge_bereich": [
+   50,
+   60
+  ],
+  "spannweite": 88,
+  "spannweite_bereich": [
+   81,
+   95
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   30
+  ],
+  "prachtkleid": [
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "satz": "Manche Weibchen brüten in Balkonkästen, dann bringen Helfer die Küken zum Teich.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/stockente",
+   "https://de.wikipedia.org/wiki/Stockente"
+  ]
+ },
+ "krickente": {
+  "name": "Krickente",
+  "latein": "Anas crecca",
+  "laenge": 36,
+  "laenge_bereich": [
+   34,
+   38
+  ],
+  "spannweite": 56,
+  "spannweite_bereich": [
+   53,
+   59
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   20
+  ],
+  "prachtkleid": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Verlässt das Weibchen beim Brüten kurz das Nest, begleitet das Männchen es stets eng.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/krickente",
+   "https://de.wikipedia.org/wiki/Krickente"
+  ]
+ },
+ "knaekente": {
+  "name": "Knäkente",
+  "latein": "Spatula querquedula",
+  "laenge": 39,
+  "laenge_bereich": [
+   37,
+   41
+  ],
+  "spannweite": 63,
+  "spannweite_bereich": [
+   59,
+   67
+  ],
+  "monate": [
+   0,
+   0,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "prachtkleid": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Im Winter zieht diese kleine Ente nach Afrika und überquert dabei sogar die Sahara.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/knaekente"
+  ]
+ },
+ "pfeifente": {
+  "name": "Pfeifente",
+  "latein": "Mareca penelope",
+  "laenge": 46,
+  "laenge_bereich": [
+   42,
+   50
+  ],
+  "spannweite": 78,
+  "spannweite_bereich": [
+   71,
+   85
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 3
+  },
+  "status": "Wintergast",
+  "trupp": [
+   2,
+   20
+  ],
+  "prachtkleid": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Eine spiegelnde Schicht im Auge lässt sie auch nachts so gut sehen wie eine Katze.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/pfeifente"
+  ]
+ },
+ "schnatterente": {
+  "name": "Schnatterente",
+  "latein": "Mareca strepera",
+  "laenge": 51,
+  "laenge_bereich": [
+   46,
+   56
+  ],
+  "spannweite": 84,
+  "spannweite_bereich": [
+   78,
+   90
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   16
+  ],
+  "prachtkleid": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Selbst das Männchen wirkt schlicht, doch ein weißes Feld im Flügel verrät die Art.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schnatterente"
+  ]
+ },
+ "spiessente": {
+  "name": "Spießente",
+  "latein": "Anas acuta",
+  "laenge": 56.5,
+  "laenge_bereich": [
+   51,
+   62
+  ],
+  "spannweite": 92,
+  "spannweite_bereich": [
+   87,
+   97
+  ],
+  "monate": [
+   1,
+   2,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   1
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   1,
+   10
+  ],
+  "prachtkleid": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Der älteste bekannte Vogel dieser Art wurde 27 Jahre alt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/spiessente",
+   "https://de.wikipedia.org/wiki/Spie%C3%9Fente"
+  ]
+ },
+ "loeffelente": {
+  "name": "Löffelente",
+  "latein": "Spatula clypeata",
+  "laenge": 48,
+  "laenge_bereich": [
+   44,
+   52
+  ],
+  "spannweite": 77.5,
+  "spannweite_bereich": [
+   73,
+   82
+  ],
+  "monate": [
+   0,
+   1,
+   3,
+   3,
+   2,
+   1,
+   1,
+   2,
+   3,
+   3,
+   1,
+   0
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Durchzügler",
+  "trupp": [
+   2,
+   15
+  ],
+  "prachtkleid": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Gebrütet wird sogar in Hochmooren, die nach dem Torfabbau wieder vernässt wurden.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/loeffelente"
+  ]
+ },
+ "brandgans": {
+  "name": "Brandgans",
+  "latein": "Tadorna tadorna",
+  "laenge": 60,
+  "laenge_bereich": [
+   55,
+   65
+  ],
+  "spannweite": 110,
+  "spannweite_bereich": [
+   100,
+   120
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "see": 1,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Gebrütet wird sogar in bewohnten Fuchsbauen, denn mit dem Fuchs herrscht Burgfrieden.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/brandgans",
+   "https://de.wikipedia.org/wiki/Brandgans"
+  ]
+ },
+ "reiherente": {
+  "name": "Reiherente",
+  "latein": "Aythya fuligula",
+  "laenge": 43.5,
+  "laenge_bereich": [
+   40,
+   47
+  ],
+  "spannweite": 68.5,
+  "spannweite_bereich": [
+   65,
+   72
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Standvogel",
+  "trupp": [
+   2,
+   40
+  ],
+  "prachtkleid": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Vor 200 Jahren wäre eine Brut in Mitteleuropa noch eine echte Sensation gewesen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/reiherente"
+  ]
+ },
+ "tafelente": {
+  "name": "Tafelente",
+  "latein": "Aythya ferina",
+  "laenge": 45.5,
+  "laenge_bereich": [
+   42,
+   49
+  ],
+  "spannweite": 71,
+  "spannweite_bereich": [
+   67,
+   75
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 1,
+   "abend": 2,
+   "nacht": 3
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   30
+  ],
+  "prachtkleid": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Ihr lateinischer Beiname bedeutet Wildbret, denn sie wurde früher gern verspeist.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/tafelente"
+  ]
+ },
+ "schellente": {
+  "name": "Schellente",
+  "latein": "Bucephala clangula",
+  "laenge": 44,
+  "laenge_bereich": [
+   40,
+   48
+  ],
+  "spannweite": 69.5,
+  "spannweite_bereich": [
+   62,
+   77
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   12
+  ],
+  "prachtkleid": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Die Küken springen teils über zehn Meter aus der Nisthöhle und tun sich nichts.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schellente"
+  ]
+ },
+ "kolbenente": {
+  "name": "Kolbenente",
+  "latein": "Netta rufina",
+  "laenge": 55,
+  "laenge_bereich": [
+   53,
+   57
+  ],
+  "spannweite": 87.5,
+  "spannweite_bereich": [
+   85,
+   90
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   10
+  ],
+  "prachtkleid": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Auffallend viele ihrer Eier landen in fremden Nestern und werden dort ausgebrütet.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kolbenente"
+  ]
+ },
+ "gaensesaeger": {
+  "name": "Gänsesäger",
+  "latein": "Mergus merganser",
+  "laenge": 63,
+  "laenge_bereich": [
+   58,
+   68
+  ],
+  "spannweite": 86,
+  "spannweite_bereich": [
+   78,
+   94
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   1,
+   15
+  ],
+  "prachtkleid": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "satz": "Die frisch geschlüpften Jungen müssen teils einige Meter tief aus dem Nest springen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gaensesaeger",
+   "https://de.wikipedia.org/wiki/G%C3%A4nses%C3%A4ger"
+  ]
+ },
+ "zwergsaeger": {
+  "name": "Zwergsäger",
+  "latein": "Mergellus albellus",
+  "laenge": 41,
+  "laenge_bereich": [
+   38,
+   44
+  ],
+  "spannweite": 57,
+  "spannweite_bereich": [
+   44,
+   70
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   1,
+   8
+  ],
+  "prachtkleid": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "satz": "Die Brut findet hoch im Norden statt, gern in alten Höhlen von Spechten.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zwergsaeger",
+   "https://de.wikipedia.org/wiki/Zwergs%C3%A4ger"
+  ]
+ },
+ "haubentaucher": {
+  "name": "Haubentaucher",
+  "latein": "Podiceps cristatus",
+  "laenge": 48.5,
+  "laenge_bereich": [
+   46,
+   51
+  ],
+  "spannweite": 66,
+  "spannweite_bereich": [
+   59,
+   73
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   8
+  ],
+  "prachtkleid": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "satz": "Schon die Küken werden von den Eltern gelegentlich mit Federn gefüttert.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/haubentaucher",
+   "https://de.wikipedia.org/wiki/Haubentaucher"
+  ]
+ },
+ "zwergtaucher": {
+  "name": "Zwergtaucher",
+  "latein": "Tachybaptus ruficollis",
+  "laenge": 26,
+  "laenge_bereich": [
+   23,
+   29
+  ],
+  "spannweite": 42.5,
+  "spannweite_bereich": [
+   40,
+   45
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "see": 3,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   6
+  ],
+  "prachtkleid": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "satz": "Bei Gefahr taucht er ab und warnt andere, indem er mit den Füßen Wasser aufspritzt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zwergtaucher",
+   "https://de.wikipedia.org/wiki/Zwergtaucher"
+  ]
+ },
+ "blaesshuhn": {
+  "name": "Blässhuhn",
+  "latein": "Fulica atra",
+  "laenge": 39,
+  "laenge_bereich": [
+   36,
+   42
+  ],
+  "spannweite": 75,
+  "spannweite_bereich": [
+   70,
+   80
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Standvogel",
+  "trupp": [
+   2,
+   40
+  ],
+  "satz": "Vor dem Abheben nimmt es lange Anlauf und platscht mit den Füßen übers Wasser.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/blaesshuhn",
+   "https://en.wikipedia.org/wiki/Eurasian_coot"
+  ]
+ },
+ "teichhuhn": {
+  "name": "Teichhuhn",
+  "latein": "Gallinula chloropus",
+  "laenge": 29,
+  "laenge_bereich": [
+   27,
+   31
+  ],
+  "spannweite": 52.5,
+  "spannweite_bereich": [
+   50,
+   55
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Hier kämpfen die Weibchen um die Partner, begehrt sind wohlgenährte Männchen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/teichhuhn",
+   "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/teichhuhn/"
+  ]
+ },
+ "hoeckerschwan": {
+  "name": "Höckerschwan",
+  "latein": "Cygnus olor",
+  "laenge": 150,
+  "laenge_bereich": [
+   140,
+   160
+  ],
+  "spannweite": 240,
+  "spannweite_bereich": [
+   240,
+   240
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   8
+  ],
+  "satz": "So elegant er wirkt, im Frühjahr zeigt er am Brutplatz ein angriffslustiges Verhalten.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/hoeckerschwan",
+   "https://de.wikipedia.org/wiki/H%C3%B6ckerschwan"
+  ]
+ },
+ "graugans": {
+  "name": "Graugans",
+  "latein": "Anser anser",
+  "laenge": 79,
+  "laenge_bereich": [
+   74,
+   84
+  ],
+  "spannweite": 158.5,
+  "spannweite_bereich": [
+   149,
+   168
+  ],
+  "monate": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   30
+  ],
+  "satz": "Bei diesen Vögeln gibt es auch Partnerschaften zwischen zwei Männchen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/graugans"
+  ]
+ },
+ "kormoran": {
+  "name": "Kormoran",
+  "latein": "Phalacrocorax carbo",
+  "laenge": 90,
+  "laenge_bereich": [
+   80,
+   100
+  ],
+  "spannweite": 135,
+  "spannweite_bereich": [
+   121,
+   149
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   20
+  ],
+  "prachtkleid": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "satz": "Sein Gefieder fettet er nicht ein und muss es deshalb nach dem Tauchen trocknen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kormoran",
+   "https://de.wikipedia.org/wiki/Kormoran_(Art)"
+  ]
+ },
+ "graureiher": {
+  "name": "Graureiher",
+  "latein": "Ardea cinerea",
+  "laenge": 93,
+  "laenge_bereich": [
+   84,
+   102
+  ],
+  "spannweite": 185,
+  "spannweite_bereich": [
+   175,
+   195
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "satz": "Brutkolonien findet man inzwischen teilweise sogar in Zoos mitten in Städten.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/graureiher",
+   "https://de.wikipedia.org/wiki/Graureiher"
+  ]
+ },
+ "silberreiher": {
+  "name": "Silberreiher",
+  "latein": "Ardea alba",
+  "laenge": 92.5,
+  "laenge_bereich": [
+   85,
+   100
+  ],
+  "spannweite": 157.5,
+  "spannweite_bereich": [
+   145,
+   170
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   1,
+   8
+  ],
+  "satz": "Zur Paarungszeit färbt sich sein Schnabel ganz oder teilweise schwarz.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/silberreiher",
+   "https://de.wikipedia.org/wiki/Silberreiher"
+  ]
+ },
+ "weissstorch": {
+  "name": "Weißstorch",
+  "latein": "Ciconia ciconia",
+  "laenge": 102.5,
+  "laenge_bereich": [
+   95,
+   110
+  ],
+  "spannweite": 210,
+  "spannweite_bereich": [
+   200,
+   220
+  ],
+  "monate": [
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Er ist ziemlich stumm und verständigt sich am Nest durch hölzernes Schnabelklappern.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/weissstorch",
+   "https://de.wikipedia.org/wiki/Wei%C3%9Fstorch"
+  ]
+ },
+ "kranich": {
+  "name": "Kranich",
+  "latein": "Grus grus",
+  "laenge": 106,
+  "laenge_bereich": [
+   96,
+   116
+  ],
+  "spannweite": 232.5,
+  "spannweite_bereich": [
+   220,
+   245
+  ],
+  "monate": [
+   1,
+   2,
+   3,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   3,
+   1
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   2,
+   60
+  ],
+  "satz": "Im Havelland wurden an einem einzigen Tag bis zu 80.000 rastende Vögel gezählt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kranich",
+   "https://de.wikipedia.org/wiki/Kranich"
+  ]
+ },
+ "lachmoewe": {
+  "name": "Lachmöwe",
+  "latein": "Chroicocephalus ridibundus",
+  "laenge": 37,
+  "laenge_bereich": [
+   35,
+   39
+  ],
+  "spannweite": 92.5,
+  "spannweite_bereich": [
+   86,
+   99
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   30
+  ],
+  "prachtkleid": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "satz": "In die Brutkolonie darf erst, wer im dritten Jahr einen klar dunklen Kopf trägt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/lachmoewe",
+   "https://de.wikipedia.org/wiki/Lachm%C3%B6we"
+  ]
+ },
+ "kiebitz": {
+  "name": "Kiebitz",
+  "latein": "Vanellus vanellus",
+  "laenge": 29.5,
+  "laenge_bereich": [
+   28,
+   31
+  ],
+  "spannweite": 69.5,
+  "spannweite_bereich": [
+   67,
+   72
+  ],
+  "monate": [
+   0,
+   2,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   25
+  ],
+  "satz": "Das Männchen baut Scheinnester, um Weibchen von seinem Geschick zu überzeugen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kiebitz"
+  ]
+ },
+ "fasan": {
+  "name": "Fasan",
+  "latein": "Phasianus colchicus",
+  "laenge": 71,
+  "laenge_bereich": [
+   53,
+   89
+  ],
+  "spannweite": 71,
+  "spannweite_bereich": [
+   56,
+   86
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Schon die alten Römer und Griechen hielten diesen Vogel als Delikatesse.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/jagdfasan",
+   "https://en.wikipedia.org/wiki/Common_pheasant"
+  ]
+ },
+ "maeusebussard": {
+  "name": "Mäusebussard",
+  "latein": "Buteo buteo",
+  "laenge": 52,
+  "laenge_bereich": [
+   46,
+   58
+  ],
+  "spannweite": 120.5,
+  "spannweite_bereich": [
+   113,
+   128
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "satz": "Manche sind fast ganz weiß, andere dunkelbraun, dazwischen gibt es viele Varianten.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/maeusebussard",
+   "https://de.wikipedia.org/wiki/M%C3%A4usebussard"
+  ]
+ },
+ "rotmilan": {
+  "name": "Rotmilan",
+  "latein": "Milvus milvus",
+  "laenge": 66.5,
+  "laenge_bereich": [
+   61,
+   72
+  ],
+  "spannweite": 165,
+  "spannweite_bereich": [
+   150,
+   180
+  ],
+  "monate": [
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Kein anderer Vogel brütet mit einem so großen Teil seines Weltbestands in Deutschland.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rotmilan",
+   "https://de.wikipedia.org/wiki/Rotmilan"
+  ]
+ },
+ "schwarzmilan": {
+  "name": "Schwarzmilan",
+  "latein": "Milvus migrans",
+  "laenge": 53,
+  "laenge_bereich": [
+   48,
+   58
+  ],
+  "spannweite": 136.5,
+  "spannweite_bereich": [
+   120,
+   153
+  ],
+  "monate": [
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Die Schweden nennen ihn Braunmilan, was zu seinem Gefieder viel besser passt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schwarzmilan",
+   "https://de.wikipedia.org/wiki/Schwarzmilan"
+  ]
+ },
+ "turmfalke": {
+  "name": "Turmfalke",
+  "latein": "Falco tinnunculus",
+  "laenge": 34,
+  "laenge_bereich": [
+   31,
+   37
+  ],
+  "spannweite": 75.5,
+  "spannweite_bereich": [
+   75,
+   76
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Er kann in der Luft rüttelnd auf der Stelle stehen und dabei nach Beute spähen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/turmfalke",
+   "https://de.wikipedia.org/wiki/Turmfalke"
+  ]
+ },
+ "seeadler": {
+  "name": "Seeadler",
+  "latein": "Haliaeetus albicilla",
+  "laenge": 84,
+  "laenge_bereich": [
+   76,
+   92
+  ],
+  "spannweite": 210,
+  "spannweite_bereich": [
+   180,
+   240
+  ],
+  "monate": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Sein Horst kann einen Durchmesser von bis zu zwei Metern erreichen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/seeadler"
+  ]
+ },
+ "fischadler": {
+  "name": "Fischadler",
+  "latein": "Pandion haliaetus",
+  "laenge": 57,
+  "laenge_bereich": [
+   52,
+   62
+  ],
+  "spannweite": 150.5,
+  "spannweite_bereich": [
+   127,
+   174
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Aus der Entfernung sieht er manchmal aus wie eine riesige Möwe.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/fischadler",
+   "https://de.wikipedia.org/wiki/Fischadler"
+  ]
+ },
+ "sperber": {
+  "name": "Sperber",
+  "latein": "Accipiter nisus",
+  "laenge": 34.5,
+  "laenge_bereich": [
+   32,
+   37
+  ],
+  "spannweite": 69,
+  "spannweite_bereich": [
+   58,
+   80
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Neuerdings brütet er mitten in Großstädten, etwa auf Friedhöfen und in Parks.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/sperber",
+   "https://de.wikipedia.org/wiki/Sperber_(Art)"
+  ]
+ },
+ "waldkauz": {
+  "name": "Waldkauz",
+  "latein": "Strix aluco",
+  "laenge": 40,
+  "laenge_bereich": [
+   37,
+   43
+  ],
+  "spannweite": 88.5,
+  "spannweite_bereich": [
+   81,
+   96
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 0,
+   "tag": 0,
+   "abend": 2,
+   "nacht": 3
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Sein Ruf wird in Filmen und Serien gern eingespielt, sobald die Nacht anbricht.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/waldkauz",
+   "https://de.wikipedia.org/wiki/Waldkauz"
+  ]
+ },
+ "schleiereule": {
+  "name": "Schleiereule",
+  "latein": "Tyto alba",
+  "laenge": 34,
+  "laenge_bereich": [
+   34,
+   34
+  ],
+  "spannweite": 87.5,
+  "spannweite_bereich": [
+   80,
+   95
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 0,
+   "tag": 0,
+   "abend": 1,
+   "nacht": 3
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Es gibt zwei Farbvarianten, deren Zweck der Wissenschaft bis heute Rätsel aufgibt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schleiereule",
+   "https://de.wikipedia.org/wiki/Schleiereule"
+  ]
+ },
+ "buntspecht": {
+  "name": "Buntspecht",
+  "latein": "Dendrocopos major",
+  "laenge": 24.5,
+  "laenge_bereich": [
+   23,
+   26
+  ],
+  "spannweite": 36.5,
+  "spannweite_bereich": [
+   34,
+   39
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "An manchen seiner Zapfenschmieden sollen schon Tausende leere Zapfen gelegen haben.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/buntspecht",
+   "https://de.wikipedia.org/wiki/Buntspecht"
+  ]
+ },
+ "kuckuck": {
+  "name": "Kuckuck",
+  "latein": "Cuculus canorus",
+  "laenge": 34,
+  "laenge_bereich": [
+   32,
+   36
+  ],
+  "spannweite": 57.5,
+  "spannweite_bereich": [
+   55,
+   60
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Farbe und Größe seiner Eier richten sich nach den Eiern der Wirtsvögel.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kuckuck",
+   "https://de.wikipedia.org/wiki/Kuckuck"
+  ]
+ },
+ "eisvogel": {
+  "name": "Eisvogel",
+  "latein": "Alcedo atthis",
+  "laenge": 18.2,
+  "laenge_bereich": [
+   17,
+   19.5
+  ],
+  "spannweite": 25,
+  "spannweite_bereich": [
+   25,
+   25
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Oft brütet das Weibchen schon wieder, während das Männchen noch Küken füttert.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eisvogel",
+   "https://de.wikipedia.org/wiki/Eisvogel"
+  ]
+ },
+ "wiedehopf": {
+  "name": "Wiedehopf",
+  "latein": "Upupa epops",
+  "laenge": 27.5,
+  "laenge_bereich": [
+   26,
+   29
+  ],
+  "spannweite": 46,
+  "spannweite_bereich": [
+   44,
+   48
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Bei Gefahr vertreiben Weibchen und Junge Feinde mit einem übel riechenden Sekret.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wiedehopf",
+   "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/wiedehopf/"
+  ]
+ },
+ "blaumeise": {
+  "name": "Blaumeise",
+  "latein": "Cyanistes caeruleus",
+  "laenge": 11.5,
+  "laenge_bereich": [
+   11.5,
+   11.5
+  ],
+  "spannweite": 18.8,
+  "spannweite_bereich": [
+   17.5,
+   20
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "satz": "Sie wiegt nur ungefähr so viel wie zwei Münzen zu 20 Cent.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/blaumeise",
+   "https://en.wikipedia.org/wiki/Eurasian_blue_tit"
+  ]
+ },
+ "kohlmeise": {
+  "name": "Kohlmeise",
+  "latein": "Parus major",
+  "laenge": 14.2,
+  "laenge_bereich": [
+   13.5,
+   15
+  ],
+  "spannweite": 24,
+  "spannweite_bereich": [
+   22.5,
+   25.5
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "satz": "Genistet wird meist in Baumhöhlen, nicht selten aber auch in Briefkästen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kohlmeise"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "schwanzmeise": {
+  "name": "Schwanzmeise",
+  "latein": "Aegithalos caudatus",
+  "laenge": 14,
+  "laenge_bereich": [
+   13,
+   15
+  ],
+  "spannweite": 17.5,
+  "spannweite_bereich": [
+   16,
+   19
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   5,
+   15
+  ],
+  "satz": "Die dünnen, langen Schwanzfedern machen 60 Prozent der Körperlänge aus.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schwanzmeise"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "kleiber": {
+  "name": "Kleiber",
+  "latein": "Sitta europaea",
+  "laenge": 13.2,
+  "laenge_bereich": [
+   12,
+   14.5
+  ],
+  "spannweite": 24.8,
+  "spannweite_bereich": [
+   22.5,
+   27
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Den Eingang seiner Nisthöhle verkleidet er sich wie ein Maurer mit Lehm.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kleiber",
+   "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+  ]
+ },
+ "rotkehlchen": {
+  "name": "Rotkehlchen",
+  "latein": "Erithacus rubecula",
+  "laenge": 13.2,
+  "laenge_bereich": [
+   12.5,
+   14
+  ],
+  "spannweite": 21,
+  "spannweite_bereich": [
+   20,
+   22
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Hier singen auch die Weibchen, nur etwas leiser und kürzer als die Männchen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rotkehlchen",
+   "https://de.wikipedia.org/wiki/Rotkehlchen"
+  ]
+ },
+ "amsel": {
+  "name": "Amsel",
+  "latein": "Turdus merula",
+  "laenge": 26,
+  "laenge_bereich": [
+   23,
+   29
+  ],
+  "spannweite": 36.2,
+  "spannweite_bereich": [
+   34,
+   38.5
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Heute auf vielen Rasen zu Hause, war sie früher ein sehr scheuer Waldbewohner.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/amsel",
+   "https://de.wikipedia.org/wiki/Amsel"
+  ]
+ },
+ "singdrossel": {
+  "name": "Singdrossel",
+  "latein": "Turdus philomelos",
+  "laenge": 21,
+  "laenge_bereich": [
+   20,
+   22
+  ],
+  "spannweite": 34.5,
+  "spannweite_bereich": [
+   33,
+   36
+  ],
+  "monate": [
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   3
+  ],
+  "satz": "Schneckenhäuser knackt sie auf Steinen, ihr Werkplatz heißt Drosselschmiede.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/singdrossel"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "wacholderdrossel": {
+  "name": "Wacholderdrossel",
+  "latein": "Turdus pilaris",
+  "laenge": 24.5,
+  "laenge_bereich": [
+   22,
+   27
+  ],
+  "spannweite": 40.5,
+  "spannweite_bereich": [
+   39,
+   42
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   3,
+   30
+  ],
+  "satz": "Greifvögel nahe der Kolonie bespritzt sie mit Kot, bis diese kurz flugunfähig sind.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wacholderdrossel",
+   "https://en.wikipedia.org/wiki/Fieldfare"
+  ]
+ },
+ "star": {
+  "name": "Star",
+  "latein": "Sturnus vulgaris",
+  "laenge": 20.5,
+  "laenge_bereich": [
+   19,
+   22
+  ],
+  "spannweite": 37.5,
+  "spannweite_bereich": [
+   31,
+   44
+  ],
+  "monate": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   3,
+   80
+  ],
+  "prachtkleid": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "satz": "In seinen Gesang baut er Tierlaute ein, die verraten, wer in der Nähe lebt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/star",
+   "https://en.wikipedia.org/wiki/Common_starling"
+  ]
+ },
+ "zaunkoenig": {
+  "name": "Zaunkönig",
+  "latein": "Troglodytes troglodytes",
+  "laenge": 9.8,
+  "laenge_bereich": [
+   9,
+   10.5
+  ],
+  "spannweite": 14.5,
+  "spannweite_bereich": [
+   14,
+   15
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Mit bis zu 90 Dezibel ist der winzige Sänger fast 500 Meter weit zu hören.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zaunkoenig",
+   "https://de.wikipedia.org/wiki/Zaunk%C3%B6nig"
+  ]
+ },
+ "feldlerche": {
+  "name": "Feldlerche",
+  "latein": "Alauda arvensis",
+  "laenge": 17,
+  "laenge_bereich": [
+   16,
+   18
+  ],
+  "spannweite": 32.5,
+  "spannweite_bereich": [
+   30,
+   35
+  ],
+  "monate": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1
+  ],
+  "see": 0,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   8
+  ],
+  "satz": "Bis zu 15 Minuten singt sie im Flug und steigt dabei bis zu 100 Meter hoch.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/feldlerche",
+   "https://de.wikipedia.org/wiki/Feldlerche"
+  ]
+ },
+ "rabenkraehe": {
+  "name": "Rabenkrähe",
+  "latein": "Corvus corone",
+  "laenge": 47,
+  "laenge_bereich": [
+   45,
+   49
+  ],
+  "spannweite": 98.5,
+  "spannweite_bereich": [
+   93,
+   104
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   15
+  ],
+  "satz": "Walnüsse legt sie an roten Ampeln auf die Straße und lässt Autos sie knacken.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rabenkraehe"
+  ]
+ },
+ "elster": {
+  "name": "Elster",
+  "latein": "Pica pica",
+  "laenge": 45.5,
+  "laenge_bereich": [
+   40,
+   51
+  ],
+  "spannweite": 50.5,
+  "spannweite_bereich": [
+   48,
+   53
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Die Paare kraulen einander das Gefieder und bleiben oft ein Leben lang zusammen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/elster",
+   "https://de.wikipedia.org/wiki/Elster"
+  ]
+ },
+ "eichelhaeher": {
+  "name": "Eichelhäher",
+  "latein": "Garrulus glandarius",
+  "laenge": 33.5,
+  "laenge_bereich": [
+   32,
+   35
+  ],
+  "spannweite": 56,
+  "spannweite_bereich": [
+   54,
+   58
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Seine versteckten Eicheln haben erheblich geholfen, unsere Eichenwälder auszubreiten.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eichelhaeher"
+  ]
+ },
+ "buchfink": {
+  "name": "Buchfink",
+  "latein": "Fringilla coelebs",
+  "laenge": 15,
+  "laenge_bereich": [
+   14,
+   16
+  ],
+  "spannweite": 26.5,
+  "spannweite_bereich": [
+   25,
+   28
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   10
+  ],
+  "satz": "Je nach Gegend singt er in unterschiedlichen Dialekten.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/buchfink",
+   "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/buchfink/"
+  ]
+ },
+ "bergfink": {
+  "name": "Bergfink",
+  "latein": "Fringilla montifringilla",
+  "laenge": 15,
+  "laenge_bereich": [
+   14,
+   16
+  ],
+  "spannweite": 25.5,
+  "spannweite_bereich": [
+   25,
+   26
+  ],
+  "monate": [
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   5,
+   100
+  ],
+  "prachtkleid": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "satz": "In manchen Wintern fallen riesige Schwärme aus dem Norden bei uns ein.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bergfink"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "gruenfink": {
+  "name": "Grünfink",
+  "latein": "Chloris chloris",
+  "laenge": 15,
+  "laenge_bereich": [
+   14,
+   16
+  ],
+  "spannweite": 26,
+  "spannweite_bereich": [
+   24.5,
+   27.5
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   10
+  ],
+  "satz": "Im Frühjahr taumelt er manchmal singend durch die Luft, fast wie eine Fledermaus.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gruenfink",
+   "https://en.wikipedia.org/wiki/European_greenfinch"
+  ]
+ },
+ "stieglitz": {
+  "name": "Stieglitz",
+  "latein": "Carduelis carduelis",
+  "laenge": 12.8,
+  "laenge_bereich": [
+   12,
+   13.5
+  ],
+  "spannweite": 23,
+  "spannweite_bereich": [
+   21,
+   25
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   2,
+   20
+  ],
+  "satz": "Mit dem spitzen Schnabel holt er Samen aus Disteln, Kletten und Karden.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/stieglitz",
+   "https://de.wikipedia.org/wiki/Stieglitz"
+  ]
+ },
+ "erlenzeisig": {
+  "name": "Erlenzeisig",
+  "latein": "Spinus spinus",
+  "laenge": 11.5,
+  "laenge_bereich": [
+   11,
+   12
+  ],
+  "spannweite": 21.5,
+  "spannweite_bereich": [
+   20,
+   23
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   3,
+   3
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   4,
+   50
+  ],
+  "satz": "Kopfüber an Zapfen hängend, zupft er die Samen heraus wie mit einer Pinzette.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/erlenzeisig",
+   "https://de.wikipedia.org/wiki/Erlenzeisig"
+  ]
+ },
+ "gimpel": {
+  "name": "Gimpel",
+  "latein": "Pyrrhula pyrrhula",
+  "laenge": 16.2,
+  "laenge_bereich": [
+   15.5,
+   17
+  ],
+  "spannweite": 25.5,
+  "spannweite_bereich": [
+   22,
+   29
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   6
+  ],
+  "satz": "Trotz seiner leuchtenden Brust ist das Männchen im Gebüsch leicht zu übersehen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gimpel"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "haussperling": {
+  "name": "Haussperling",
+  "latein": "Passer domesticus",
+  "laenge": 15,
+  "laenge_bereich": [
+   14,
+   16
+  ],
+  "spannweite": 23,
+  "spannweite_bereich": [
+   23,
+   23
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 1,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   3,
+   20
+  ],
+  "satz": "Im 19. Jahrhundert gab es eine Steuer, die aus 20 Köpfen dieses Vogels bestand.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/haussperling",
+   "https://de.wikipedia.org/wiki/Haussperling"
+  ]
+ },
+ "goldammer": {
+  "name": "Goldammer",
+  "latein": "Emberiza citrinella",
+  "laenge": 16.2,
+  "laenge_bereich": [
+   15.5,
+   17
+  ],
+  "spannweite": 26.2,
+  "spannweite_bereich": [
+   23,
+   29.5
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Standvogel",
+  "trupp": [
+   1,
+   20
+  ],
+  "satz": "Mit etwas Fantasie hört man in seinem Gesang „wie wie wie hab ich die liiiieb“.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/goldammer",
+   "https://en.wikipedia.org/wiki/Yellowhammer"
+  ]
+ },
+ "seidenschwanz": {
+  "name": "Seidenschwanz",
+  "latein": "Bombycilla garrulus",
+  "laenge": 19.5,
+  "laenge_bereich": [
+   18,
+   21
+  ],
+  "spannweite": 33.8,
+  "spannweite_bereich": [
+   32,
+   35.5
+  ],
+  "monate": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "see": 1,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Wintergast",
+  "trupp": [
+   5,
+   40
+  ],
+  "satz": "An einem einzigen Tag kann er doppelt so viel fressen, wie er selbst wiegt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/seidenschwanz",
+   "https://en.wikipedia.org/wiki/Bohemian_waxwing"
+  ]
+ },
+ "rauchschwalbe": {
+  "name": "Rauchschwalbe",
+  "latein": "Hirundo rustica",
+  "laenge": 18,
+  "laenge_bereich": [
+   17,
+   19
+  ],
+  "spannweite": 33.2,
+  "spannweite_bereich": [
+   32,
+   34.5
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   2,
+   30
+  ],
+  "satz": "Im Flug erreicht sie ein Tempo von bis zu 20 Metern in der Sekunde.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rauchschwalbe",
+   "https://de.wikipedia.org/wiki/Rauchschwalbe"
+  ]
+ },
+ "mehlschwalbe": {
+  "name": "Mehlschwalbe",
+  "latein": "Delichon urbicum",
+  "laenge": 14,
+  "laenge_bereich": [
+   13,
+   15
+  ],
+  "spannweite": 27.5,
+  "spannweite_bereich": [
+   26,
+   29
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   3,
+   30
+  ],
+  "satz": "Für ein einziges Nest sammelt sie bis zu 1500 Kügelchen aus Lehm.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mehlschwalbe",
+   "https://en.wikipedia.org/wiki/Western_house_martin"
+  ]
+ },
+ "mauersegler": {
+  "name": "Mauersegler",
+  "latein": "Apus apus",
+  "laenge": 17.8,
+  "laenge_bereich": [
+   17,
+   18.5
+  ],
+  "spannweite": 42,
+  "spannweite_bereich": [
+   40,
+   44
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   3,
+   30
+  ],
+  "satz": "Er bleibt monatelang in der Luft und kann dabei sogar schlafen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mauersegler",
+   "https://de.wikipedia.org/wiki/Mauersegler"
+  ]
+ },
+ "bachstelze": {
+  "name": "Bachstelze",
+  "latein": "Motacilla alba",
+  "laenge": 17.5,
+  "laenge_bereich": [
+   16,
+   19
+  ],
+  "spannweite": 27.5,
+  "spannweite_bereich": [
+   25,
+   30
+  ],
+  "monate": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0
+  ],
+  "see": 2,
+  "wiese": 3,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Ihr Spiegelbild in Autoscheiben hält sie oft für einen Rivalen und greift es an.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bachstelze"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "gebirgsstelze": {
+  "name": "Gebirgsstelze",
+  "latein": "Motacilla cinerea",
+  "laenge": 19,
+  "laenge_bereich": [
+   18,
+   20
+  ],
+  "spannweite": 26,
+  "spannweite_bereich": [
+   25,
+   27
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "see": 3,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Das Wippen mit dem Schwanz ist wohl eher ein Signal als eine Hilfe zur Balance.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gebirgsstelze"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "hausrotschwanz": {
+  "name": "Hausrotschwanz",
+  "latein": "Phoenicurus ochruros",
+  "laenge": 14,
+  "laenge_bereich": [
+   13,
+   15
+  ],
+  "spannweite": 26,
+  "spannweite_bereich": [
+   26,
+   26
+  ],
+  "monate": [
+   0,
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0
+  ],
+  "see": 1,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Schon vor der Morgendämmerung stimmt er als einer der Ersten seinen Gesang an.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/hausrotschwanz",
+   "https://de.wikipedia.org/wiki/Hausrotschwanz"
+  ]
+ },
+ "gartenrotschwanz": {
+  "name": "Gartenrotschwanz",
+  "latein": "Phoenicurus phoenicurus",
+  "laenge": 14,
+  "laenge_bereich": [
+   13,
+   15
+  ],
+  "spannweite": 22.2,
+  "spannweite_bereich": [
+   20.5,
+   24
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 1,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Den Winter verbringt er südlich der Sahara in der afrikanischen Savanne.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gartenrotschwanz"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "neuntoeter": {
+  "name": "Neuntöter",
+  "latein": "Lanius collurio",
+  "laenge": 17,
+  "laenge_bereich": [
+   17,
+   17
+  ],
+  "spannweite": 25.5,
+  "spannweite_bereich": [
+   24,
+   27
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 2,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Vorräte spießt er auf Dornen auf, manchmal dient ihm dafür auch Stacheldraht.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/neuntoeter"
+  ],
+  "spannweite_ohne_quelle": true
+ },
+ "pirol": {
+  "name": "Pirol",
+  "latein": "Oriolus oriolus",
+  "laenge": 23.5,
+  "laenge_bereich": [
+   22,
+   25
+  ],
+  "spannweite": 45.5,
+  "spannweite_bereich": [
+   44,
+   47
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "see": 2,
+  "wiese": 1,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Sein Nest flicht er wie einen Korb in eine Astgabel hoch oben in den Bäumen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/pirol"
+  ],
+  "spannweite_ohne_quelle": true
+ }
+}
