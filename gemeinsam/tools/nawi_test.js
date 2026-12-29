@@ -1,7 +1,7 @@
 /* Prüft alle Themen und Aufgaben von Physik, Biologie und Chemie.
      node gemeinsam/tools/nawi_test.js [physik|biologie|chemie …]             Daten: Aufbau, Formeln, Bilder mit Quelle, Aufgaben, Generatoren
      node gemeinsam/tools/nawi_test.js --browser [fach …]                      zusätzlich jede Seite bei 390 px und 1280 px (Webserver auf Port 8765)
-     NUR=<thema> …                                                             nur Themen, deren id mit <thema> beginnt */
+     NUR=<thema> …                                                             nur diese Themen (genaue ids, mit Komma getrennt) */
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,7 +14,7 @@ globalThis.window = globalThis; globalThis.katex = katex;
 lade('gemeinsam/nawi/vendor/mhchem.min.js', () => katex);
 const { ARTEN, fertig } = await import('../nawi/js/arten.js'), { teilHtml, versuchHtml, flach, MODELL_NAMEN } = await import('../nawi/js/teile.js'), { txt } = await import('../nawi/js/kern.js');
 
-const args = process.argv.slice(2), browser = args.includes('--browser'), nur = process.env.NUR || '';
+const args = process.argv.slice(2), browser = args.includes('--browser'), nur = (process.env.NUR || '').split(',').filter(Boolean), dran = (id) => !nur.length || nur.includes(id);
 const faecher = args.filter((a) => a[0] !== '-').length ? args.filter((a) => a[0] !== '-') : ['physik', 'biologie', 'chemie'].filter((f) => existsSync(join(WURZEL, f, 'fach.js')));
 let fehler = 0, zahl = { themen: 0, aufgaben: 0, module: 0 };
 const nein = (wo, was) => { fehler++; console.log(`✗ ${wo}: ${was}`); };
@@ -67,7 +67,7 @@ for (const id of faecher) {
   const doppelt = f.themen.map((t) => t.id).filter((x, i, l) => l.indexOf(x) !== i); if (doppelt.length) nein(id, `Thema doppelt: ${doppelt}`);
   for (const [n, lade] of Object.entries(f.module || {})) { zahl.module++; try { if (typeof (await lade()).default !== 'function') nein(`${id} Modul ${n}`, 'kein default export'); } catch (e) { nein(`${id} Modul ${n}`, e.message); } }
   for (const t of f.themen) {
-    if (!t.id.startsWith(nur)) continue;
+    if (!dran(t.id)) continue;
     const wo = `${id}/${t.id}`; zahl.themen++;
     if (!f.stufen.some((s) => s.id === t.stufe)) nein(wo, `unbekannte stufe ${t.stufe}`); if (!f.bereiche.some((b) => b.id === t.bereich)) nein(wo, `unbekannter bereich ${t.bereich}`);
     if (!/^[a-z0-9-]+$/.test(t.id)) nein(wo, 'id nur aus a bis z, Ziffern und -');
@@ -93,14 +93,14 @@ console.log(`${zahl.themen} Themen, ${zahl.aufgaben} Aufgaben, ${zahl.module} Mo
 if (browser) {
   const pw = await import('playwright').catch(() => { const w = holen('node:child_process').execSync('npm root -g').toString().trim(); return holen(join(w, 'playwright')); });
   const b = await (pw.chromium || pw.default.chromium).launch(), seiten = [];
-  for (const f of FACHLISTE) { seiten.push([f.id, '#/'], [f.id, '#/lernstand'], [f.id, '#/fit'], ...f.stufen.map((s) => [f.id, `#/k/${s.id}`]), ...(f.werkzeuge || []).map((w) => [f.id, `#/werkzeug/${w.id}`])); for (const t of f.themen) { if (!t.id.startsWith(nur)) continue; const I = (await t.laden()).default; seiten.push(...['', '/versuche', '/ueben', '/merken'].map((x) => [f.id, `#/t/${t.id}${x}`]), [f.id, `#/blatt/${t.id}`], ...I.uebungen.flatMap((u) => ['leicht', 'mittel', 'schwer'].map((s) => [f.id, `#/ueben/${t.id}/${u.id}/${s}`]))); } }
+  for (const f of FACHLISTE) { if (!nur.length) seiten.push([f.id, '#/'], [f.id, '#/lernstand'], [f.id, '#/fit'], ...f.stufen.map((s) => [f.id, `#/k/${s.id}`]), ...(f.werkzeuge || []).map((w) => [f.id, `#/werkzeug/${w.id}`])); for (const t of f.themen) { if (!dran(t.id)) continue; const I = (await t.laden()).default; seiten.push(...['', '/versuche', '/ueben', '/merken'].map((x) => [f.id, `#/t/${t.id}${x}`]), [f.id, `#/blatt/${t.id}`], ...I.uebungen.flatMap((u) => ['leicht', 'mittel', 'schwer'].map((s) => [f.id, `#/ueben/${t.id}/${u.id}/${s}`]))); } }
   let i = 0, alt = fehler;
   // Jede Aufgabe bauen, Lösung eintragen lassen und prüfen: muss als richtig gelten
   for (const f of FACHLISTE) {
     const p = await b.newPage(); p.on('pageerror', (e) => nein(f.id, e.message)); await p.goto(`http://localhost:8765/${f.id}/`);
     const l = await p.evaluate(async ([id, nur]) => {
       const F = (await import(`/${id}/fach.js`)).default, { ARTEN, fertig } = await import('/gemeinsam/nawi/js/arten.js'), A = { ...ARTEN, ...(F.arten || {}) }, aus = [], el = document.createElement('div'); document.body.append(el);
-      for (const t of F.themen) { if (!t.id.startsWith(nur)) continue; const I = (await t.laden()).default; for (const u of I.uebungen) for (const s of ['leicht', 'mittel', 'schwer']) for (const [n, roh] of (u[s] || []).entries()) for (let k = 0; k < (typeof roh === 'function' ? 15 : 1); k++) {
+      for (const t of F.themen) { if (nur.length && !nur.includes(t.id)) continue; const I = (await t.laden()).default; for (const u of I.uebungen) for (const s of ['leicht', 'mittel', 'schwer']) for (const [n, roh] of (u[s] || []).entries()) for (let k = 0; k < (typeof roh === 'function' ? 15 : 1); k++) {
         const wo = `${id}/${t.id}/${u.id}/${s}[${n}]`; try { const a = fertig(roh, A); if (A[a.art].selbst) continue; el.innerHTML = ''; const x = A[a.art].baue(el, a, () => {}); x.zeige(); if (a.art !== 'reihenfolge' && !x.bereit()) aus.push(`${wo}: Lösung nicht vollständig`); const r = x.pruefe(); if (!r.ok) { aus.push(`${wo}: eigene Lösung gilt als falsch (${el.querySelector('input')?.value ?? ''}, wert ${a.wert}, ${r.hinweis})`); break; } } catch (e) { aus.push(`${wo}: ${e.message}`); break; }
       } }
       return aus;
@@ -109,6 +109,7 @@ if (browser) {
   }
   const arbeiter = async (breit) => {
     const p = await b.newPage({ viewport: { width: breit, height: 850 } }); let wo = '', fach = '';
+    await p.route('https://**', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' })); // nichts von außen (offline.js fragt GitHub)
     p.on('pageerror', (e) => nein(`${wo} (${breit})`, e.message)); p.on('console', (m) => m.type() === 'error' && nein(`${wo} (${breit})`, m.text().slice(0, 200)));
     for (let n; (n = i++) < seiten.length;) {
       const [f, h] = seiten[n]; wo = f + h;

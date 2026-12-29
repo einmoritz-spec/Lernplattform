@@ -10,7 +10,7 @@ Jedes Fach liefert nur Inhalte. Seiten, Übungen, Lernstand, Suche, Arbeitsblatt
 | `module/<id>.js` | Simulation oder anderes zum Ausprobieren |
 | `bilder/` | Fotos und Zeichnungen (webp, höchstens etwa 200 KB), im Thema mit `src: 'bilder/x.webp'` |
 
-Prüfen (im Repo, Webserver `python3 -m http.server 8765`): `node gemeinsam/tools/nawi_test.js biologie`, danach mit `--browser`. `NUR=zelle` prüft nur Themen, deren id so beginnt.
+Prüfen (im Repo, Webserver `python3 -m http.server 8765`): `node gemeinsam/tools/nawi_test.js biologie`, danach mit `--browser`. `NUR=zelle,osmose` prüft nur diese Themen.
 
 Solange ein Fach nicht fertig ist, steht in `gemeinsam/fachwahl.js` bei ihm `bald: true`. Das Fach ist dann nur über seine Adresse zu erreichen. Mit dem ersten eigenen Pull Request streichen.
 
