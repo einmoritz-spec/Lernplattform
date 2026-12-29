@@ -5,6 +5,6 @@ module.exports = (alt, kleid, X) => mitMulde(alt, {
   fluegel: { ...alt.fluegel, schulter: [3.6, 9.2], spitze: [-14.4, 3], hoehe: 4.4, aussen: .7, schulterfedern: .5, armEnde: .6 },
   schwanz: { ...alt.schwanz, ort: [-7.6, 4.7], winkel: 9 },
   schwinge: fluegel(alt, (u, v, g) => X.M(X.M("#626972", "#5a616b", v), "#40454c", g === "HS" ? X.weich(.4, .6, u) : X.weich(.6, .85, u) * .6), { saum: ["#727983", .05] }),
-  farbe: farbe(alt, p => p.s < .2 && p.v > -.35 ? { c: X.M("#636a73", "#595f68", p.w), b: .36 } : p.v <= .2 && p.s <= .63 - .08 * p.v && p.s >= .16 ? { c: Math.sin(p.x * 7.4 - p.y * 2.2) > .42 ? "#54585d" : X.M("#dad7ce", "#cfccc2", p.w), b: .5, l: .7 } : null),
+  farbe: farbe(alt, p => p.s < .2 && p.v > -.35 ? { c: X.M("#636a73", "#595f68", p.w), b: .36 } : p.v <= .2 && p.s <= .63 - .08 * p.v && p.s >= .16 ? { c: Math.sin(p.x * 9.6 - p.y * 2.6) > .5 ? "#54585d" : X.M("#dad7ce", "#cfccc2", p.w), b: .5, l: .5 } : null),
   d3: { schlag: 5, wesen: { ruf: 6, gewichte: { schreiten: 0, lauern: 0, picken: .3, schauen: 5, rufen: 2.5 } } },
 });
