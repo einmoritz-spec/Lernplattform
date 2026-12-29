@@ -118,6 +118,7 @@
 }
 
 .flash {
+  width: max-content; max-width: calc(100vw - 32px);
   position: fixed; left: 50%; bottom: 24px; z-index: 100;
   transform: translate(-50%, 12px);
   padding: 8px 14px; border-radius: 10px;

@@ -18,7 +18,7 @@ const matheFarben = {
 };
 const mathe = {
   ...matheFarben, ziel: 'mathe/css/dunkel.css',
-  dateien: [...['basis', 'seiten', 'trainer', 'grafik', 'rechner', 'arbeit', 'nachhilfe', 'lernstand', 'loeser-neu'].map((x) => `mathe/css/${x}.css`), G + 'fachwahl.css', G + 'tastatur.css'],
+  dateien: [...['basis', 'seiten', 'trainer', 'grafik', 'rechner', 'arbeit', 'pruefung', 'nachhilfe', 'lernstand', 'loeser-neu'].map((x) => `mathe/css/${x}.css`), G + 'fachwahl.css', G + 'tastatur.css'],
   spaet: ['sicherung', 'teilen', 'sync', 'fortschritt'].map((x) => `${G}${x}.css`), zeichnungen: ['mathe/js'], bilder: '.fw-marke *,.fw-menue *,.hell *',
   variablen: { '--bg': '#0f131c', '--flaeche': M.karte, '--linie': M.linie, '--linie-stark': M.linie2, '--text': M.text, '--grau': M.grau, '--hell': M.flaeche, '--blau': '#7ea6ff', '--gruen': '#5fdca0', '--rot': '#ff8fa3', '--dunkel': undefined },
 };

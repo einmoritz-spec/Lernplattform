@@ -1,7 +1,7 @@
 // Anschluss an „Mit Lehrer verbinden“ (gemeinsam/fortschritt.js): Übungen, Nachhilfe und Klassenarbeiten melden.
 // Ohne Verbindung tut LPMelden.eintrag nichts. Texte gehen als Klartext mit Formeln in \( … \) hinaus, nie als HTML.
 import { einlesen, tex } from './core/ausdruck.js';
-import { alleThemen } from './daten.js';
+import { alleThemen, andereThemen } from './daten.js';
 import { standDaten } from './lernstand.js';
 import { uebungszeit } from '../../gemeinsam/uebungszeit.js';
 
@@ -54,21 +54,21 @@ export function meldeLauf({ u, t, th, st, art = 'aufgabe' }, merk = null) {
   };
 }
 
-const THEMA = () => Object.fromEntries(alleThemen().map((t) => [t.id, t.titel]));
+const THEMA = () => Object.fromEntries([...andereThemen(), ...alleThemen()].map((t) => [t.id, t.titel]));
 export function meldeArbeit(b, erg, { eid, start, dauer }) {
   const n = THEMA(), namen = (b.themen || []).map((t) => n[t]).filter(Boolean), falsch = [];
   erg.aufgaben.forEach((a, i) => a.teile.forEach((t, j) => {
     if (t.p >= t.max) return;
     const auf = b.aufgaben[i], s = auf.teile[j].step;
-    falsch.push({ q: `Aufgabe ${i + 1}: ${klartext(s.frage)}`, e: t.antwort == null ? 'keine Antwort' : eingabeText(s, t.antwort), r: klartext(s.loesung) });
+    falsch.push({ q: `${b.namen?.[i] || `Aufgabe ${i + 1}`}: ${klartext(s.frage)}`, e: t.antwort == null ? 'keine Antwort' : eingabeText(s, t.antwort), r: klartext(s.loesung) });
   }));
-  melde({ i: `m${eid}`, u: `arbeit:${(b.themen || []).join('+')}`, t: `Klassenarbeit${namen.length ? ': ' + namen.join(', ') : ''}`, th: namen.join(', '), art: 'arbeit', z: start, d: dauer, n: erg.max, ok: erg.p, fertig: true, f: falsch });
+  melde({ i: `m${eid}`, u: `arbeit:${(b.themen || []).join('+')}`, t: `${{ pr: 'Probeprüfung', pr1: 'Prüfungsteil 1', pra: 'Prüfungsaufgabe' }[b.x] || 'Klassenarbeit'}${namen.length ? ': ' + namen.join(', ') : ''}`, th: namen.join(', '), art: 'arbeit', z: start, d: dauer, n: erg.max, ok: erg.p, fertig: true, f: falsch });
 }
 
 // Verlauf von vor dem Verbinden, nur wenn der Schüler ihn mitschicken will
 function frueheres(speicher) {
   const n = THEMA(), m = {};
-  for (const t of alleThemen()) for (const x of t.module) if (x.id) m[x.id] = { t: x.titel, th: t.titel };
+  for (const t of [...andereThemen(), ...alleThemen()]) for (const x of t.module) if (x.id) m[x.id] = { t: x.titel, th: t.titel };
   return (speicher.verlauf || []).flatMap((e) => {
     const d = Math.min(Math.round((e.dauer ?? (e.ende - e.zeit) / 1000) || 0), 3600);
     if (e.art === 'arbeit') { const l = (e.themen || []).map((t) => n[t]).filter(Boolean); return [{ i: `m${e.eid}`, u: `arbeit:${(e.themen || []).join('+')}`, t: `Klassenarbeit${l.length ? ': ' + l.join(', ') : ''}`, th: l.join(', '), art: 'arbeit', z: e.zeit, d, n: e.max, ok: e.p, fertig: true }]; }

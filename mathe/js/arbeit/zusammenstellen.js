@@ -4,6 +4,7 @@ import { mulberry32 } from '../core/samen.js';
 import { katalog, kurzId, kurzVerfuegbar, kurzPool, materialisiere } from './bausteine.js';
 
 export const DAUER = { 30: { pt: 25, kurz: 5 }, 45: { pt: 40, kurz: 8 }, 90: { pt: 80, kurz: 12 } };
+const PRUEFUNG = { pr: 180, pr1: 20, pra: 30 }; // Abschlussprüfung: Art und Minuten, siehe js/pruefung/form.js
 export const NIVEAU = {
   grund: { titel: 'Grundlagen', ziel: [50, 40, 10] },
   standard: { titel: 'Standard', ziel: [40, 40, 20] },
@@ -78,13 +79,15 @@ export async function plane(konfig, seed = Math.floor(Math.random() * 2 ** 31)) 
 const b64 = (s) => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const ub64 = (s) => decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/'))));
 export function zuCode(a) {
-  return b64(JSON.stringify({ v: 1, t: a.themen, ...(a.teile && Object.keys(a.teile).length ? { u: a.teile } : {}), d: a.d, n: a.n, h: a.h, m: a.m, p: a.p }));
+  return b64(JSON.stringify({ v: 1, ...(a.x ? { x: a.x } : {}), t: a.themen, ...(a.teile && Object.keys(a.teile).length ? { u: a.teile } : {}), d: a.d, n: a.n, h: a.h, m: a.m, p: a.p }));
 }
 export function ausCode(code) {
   try {
     const o = JSON.parse(ub64(code));
-    if (o.v !== 1 || !Array.isArray(o.p) || !DAUER[o.d]) return null;
-    return { themen: o.t, teile: o.u || {}, d: o.d, n: o.n, h: o.h, m: o.m, p: o.p };
+    if (o.v !== 1 || !Array.isArray(o.p) || !(o.x ? PRUEFUNG[o.x] === o.d : DAUER[o.d])) return null;
+    // eine Probeprüfung hat immer sieben Aufgaben: Teil 1, drei Pflicht- und drei Wahlaufgaben
+    if (o.x && (o.p.length !== (o.x === 'pr' ? 7 : 1) || !o.p.every(([id]) => String(id).startsWith('pr:')))) return null;
+    return { ...(o.x ? { x: o.x } : {}), themen: o.t, teile: o.u || {}, d: o.d, n: o.n, h: o.h, m: o.m, p: o.p };
   } catch { return null; }
 }
 
@@ -92,5 +95,6 @@ export function ausCode(code) {
 export async function baue(arbeit) {
   const aufgaben = [];
   for (const [id, samen] of arbeit.p) aufgaben.push(await materialisiere(id, samen));
-  return { ...arbeit, aufgaben, pt: aufgaben.reduce((s, a) => s + a.pt, 0) };
+  // in der Probeprüfung zählt nur eine der drei Wahlaufgaben
+  return { ...arbeit, aufgaben, pt: aufgaben.reduce((s, a, i) => s + (arbeit.x === 'pr' && i > 4 ? 0 : a.pt), 0) };
 }

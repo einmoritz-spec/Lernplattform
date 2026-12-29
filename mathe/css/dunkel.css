@@ -39,6 +39,11 @@ html.gs-dunkel{--bg:#0f131c;--flaeche:#181e2b;--linie:#2b3446;--linie-stark:#465
 :where(html.gs-dunkel) .klasse-wahl{background:#181e2b;box-shadow:var(--schatten-gross);border:1px solid var(--linie)}
 :where(html.gs-dunkel) .klasse-wahl button:hover{background:var(--hell)}
 :where(html.gs-dunkel) .klasse-wahl button.aktiv{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .schulform{background:var(--hell)}
+:where(html.gs-dunkel) .schulform button,:where(html.gs-dunkel) .klasse-wahl .schulform button,:where(html.gs-dunkel) .wz-menue .schulform button{color:#b9c2d0}
+:where(html.gs-dunkel) .schulform button[aria-pressed="true"],:where(html.gs-dunkel) .klasse-wahl .schulform button[aria-pressed="true"],:where(html.gs-dunkel) .wz-menue .schulform button[aria-pressed="true"]{background:#181e2b;color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,0.42)}
+:where(html.gs-dunkel) .wz-form{border-top:1px solid var(--linie)}
+:where(html.gs-dunkel) .wz-form > span{color:var(--grau)}
 :where(html.gs-dunkel) .feld input{border:1.5px solid var(--linie-stark);background:#181e2b;color:var(--text)}
 :where(html.gs-dunkel) .feld input:focus{outline:none;border-color:var(--blau);box-shadow:0 0 0 3px rgba(37, 99, 235, .15)}
 :where(html.gs-dunkel) .feld-vorschau{color:#b6c2d3}
@@ -872,6 +877,37 @@ html:where(.gs-dunkel) #lpt-tastatur{--lpt-flaeche:#232b3b;--lpt-rand:#46536c;--
 :where(html.gs-dunkel) .arb-zeit-um{background:#232b3b;border-bottom:1px solid #753342;color:#ef7697}
 :where(html.gs-dunkel) .arb-vreihen{color:var(--text)}
 :where(html.gs-dunkel) .dr-platz{border:1px solid #46536c;background-image:linear-gradient(#2f394d 1px, transparent 1px), linear-gradient(90deg, #2f394d 1px, transparent 1px);background-size:5mm 5mm}
+:where(html.gs-dunkel) .pruef-kopf p{color:var(--grau)}
+:where(html.gs-dunkel) .pruef-karte{background:#181e2b;border:1px solid var(--linie);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .pruef-karte h3{color:#b9c2d0}
+:where(html.gs-dunkel) .pruef-ablauf li{border-top:1px solid var(--linie)}
+:where(html.gs-dunkel) .pruef-ablauf li:first-child{border-top:0}
+:where(html.gs-dunkel) .pruef-ablauf span{color:#b9c2d0}
+:where(html.gs-dunkel) .pruef-frueher a{color:var(--text);text-decoration:none}
+:where(html.gs-dunkel) .pruef-frueher i{background:linear-gradient(#2f66ea, #2f66ea) 0 / var(--w) 100% no-repeat var(--hell)}
+:where(html.gs-dunkel) .pruef-zeile{background:var(--hell)}
+:where(html.gs-dunkel) .pruef-zeile small{color:#b9c2d0}
+:where(html.gs-dunkel) .pruef-chips > *{border:1px solid var(--linie);background:#181e2b;color:var(--text);text-decoration:none}
+:where(html.gs-dunkel) .pruef-chips > :hover,:where(html.gs-dunkel) .pruef-zeile:hover{border-color:#94a3b8;background:#232b3b}
+:where(html.gs-dunkel) .pruef-h span{color:var(--grau)}
+:where(html.gs-dunkel) .pruef-koennen h3{color:var(--text)}
+:where(html.gs-dunkel) .pruef-koennen h3 i{background:var(--farbe)}
+:where(html.gs-dunkel) .pruef-koennen a{color:var(--text);text-decoration:none}
+:where(html.gs-dunkel) .pruef-koennen a:hover{background:var(--hell)}
+:where(html.gs-dunkel) .pruef-koennen em i{border:1.5px solid #94a3b8}
+:where(html.gs-dunkel) .pruef-koennen em i.an{background:#2f66ea;border-color:var(--blau)}
+:where(html.gs-dunkel) .pruef-koennen em.da .ic{color:var(--gruen)}
+:where(html.gs-dunkel) .pruef-quelle{color:var(--grau)}
+:where(html.gs-dunkel) .pruef-teil{border-bottom:1px solid var(--linie)}
+:where(html.gs-dunkel) .pruef-teil span{color:#b9c2d0}
+:where(html.gs-dunkel) .arb-wahl{background:#181e2b;border:1px solid var(--linie);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .arb-wahl p{color:#b9c2d0}
+:where(html.gs-dunkel) .arb-wahl button{border:1.5px solid var(--linie);background:#181e2b;color:var(--text)}
+:where(html.gs-dunkel) .arb-wahl button[aria-checked="true"]{border-color:var(--blau);background:#1e2c43;color:#86abff}
+:where(html.gs-dunkel) table.tk{background:#181e2b;color:#e8edf6}
+:where(html.gs-dunkel) table.tk th,:where(html.gs-dunkel) table.tk td{border:1px solid #46536c}
+:where(html.gs-dunkel) table.tk th{background:#232b3b;color:#b9c2d0}
+:where(html.gs-dunkel) table.tk .tk-ziel{background:#223554;box-shadow:inset 0 0 0 2px #2563eb}
 :where(html.gs-dunkel) .nachhilfe .nh-kopf small{color:#b8c2d0}
 :where(html.gs-dunkel) .nachhilfe .uz-stand.ohne{color:var(--gruen)}
 :where(html.gs-dunkel) .nh-leer{color:#b8c2d0}
@@ -1069,6 +1105,8 @@ html.gs-dunkel .lpm-toast{background:#e8edf6;color:#0f172a}
 :where(html.gs-dunkel svg [stroke="#d97706"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){stroke:#f9b86c}
 :where(html.gs-dunkel svg [fill="#db2777"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){fill:#e97cac}
 :where(html.gs-dunkel svg [stroke="#db2777"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){stroke:#e97cac}
+:where(html.gs-dunkel svg [fill="#dbe3ee"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){fill:#223554}
+:where(html.gs-dunkel svg [stroke="#dbe3ee"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){stroke:#223554}
 :where(html.gs-dunkel svg :not(text,tspan)[fill="#dbe6fd"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){fill:#223254}
 :where(html.gs-dunkel svg [stroke="#dbe6fd"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){stroke:#223254}
 :where(html.gs-dunkel svg :not(text,tspan)[fill="#dbeafe"]:not(.fw-marke *,.fw-menue *,.hell *,[class*="qr"] *)){fill:#223554}

@@ -154,7 +154,7 @@ body[data-rechner-sperre="1"] #knopfRechner { opacity: .4; }
 .dr-frage em { margin-left: auto; font-style: normal; color: #475569; font-size: 12.5px; white-space: nowrap; }
 .dr-frage b { min-width: 18px; }
 .dr-felder { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 6px 0 0 26px; }
-.dr-felder span { display: inline-flex; align-items: flex-end; gap: 6px; }
+.dr-felder > span { display: inline-flex; align-items: flex-end; gap: 6px; }
 .dr-felder i { width: 90px; border-bottom: 1px solid #111; height: 1.2em; }
 .dr-opt { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 4px 0 0 26px; }
 .dr-opt > span { display: inline-flex; align-items: center; gap: 7px; }

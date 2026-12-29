@@ -109,7 +109,7 @@ export function sucheIndex({ themen, bereiche, jahrgaenge, werkzeuge, extra, ist
     }
   }
   for (const e of extra) if (!wzGesehen.has(e.href)) { wzGesehen.add(e.href); add({ art: 'werkzeug', unter: 'Werkzeug', inhalte: '', ...e }); }
-  for (const b of bereiche) add({ art: 'bereich', titel: b.titel, stich: b.kurz, href: `#/b/${b.id}`, unter: 'Bereich · Klasse 5–12', farbe: b.farbe });
+  for (const b of bereiche) add({ art: 'bereich', titel: b.titel, stich: b.kurz, href: `#/b/${b.id}`, unter: `Bereich · Klasse 5–${jahrgaenge.at(-1).klassen.at(-1)}`, farbe: b.farbe });
   return docs;
 }
 

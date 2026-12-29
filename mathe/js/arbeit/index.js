@@ -1,12 +1,15 @@
 // Klassenarbeiten: Konfigurator, Vorschau, Arbeit, Auswertung (Router-Einstieg)
 
 import { icon } from '../ui/icons.js';
+import { jgTitel } from '../daten.js';
 import { mitFormeln } from '../ui/formel.js';
 import { plane, zuCode, ausCode, baue, DAUER, NIVEAU, STANDARD } from './zusammenstellen.js';
 import { hatArbeit, katalog, TYPEN, istKurz, lieseKurzId, kurzId, unterthemen } from './bausteine.js';
 import { arbeitAnsicht, texZeilen, zeigeGrafik, zeigeBalken } from './ansicht.js';
 import { auswertung } from './auswertung.js';
 import { druckSeite } from './druck.js';
+import { istPruefung, gewertet, TITEL } from '../pruefung/form.js';
+import { pruefungStart } from '../pruefung/index.js';
 
 const OPT = {
   d: [[30, '30 min'], [45, '45 min'], [90, '90 min']],
@@ -28,7 +31,8 @@ export async function arbeitSeite(host, teile, ktx) {
     if (!arbeit) { location.replace('#/arbeit'); return null; }
     const gebaut = await baue(arbeit).catch(() => null);
     if (!gebaut) return kaputt(host);
-    auswertung(host, gebaut, e, ktx);
+    const g = gewertet(gebaut, e.antworten, e.wahl);
+    auswertung(host, g.b, { ...e, antworten: g.antworten }, ktx);
     return null;
   }
   const arbeit = ausCode(a);
@@ -38,11 +42,12 @@ export async function arbeitSeite(host, teile, ktx) {
     let l = speicher.arbeiten.laufend;
     // eine andere angefangene Arbeit nicht stillschweigend überschreiben: erst fragen (Vorschau)
     if (l && l.code !== a && hatAntworten(l)) { location.replace(`#/arbeit/${a}`); return null; }
-    if (!l || l.code !== a) l = speicher.arbeiten.laufend = { code: a, start: Date.now(), antworten: {} };
+    if (!l || l.code !== a) l = speicher.arbeiten.laufend = { code: a, start: Date.now(), antworten: {}, ...(gebaut.x ? { pruefung: gebaut.x } : {}) };
     sichern();
     return arbeitAnsicht(host, gebaut, ktx, { code: a, laufend: l });
   }
   if (b === 'druck') return druckSeite(host, gebaut, a);
+  if (istPruefung(gebaut)) { pruefungStart(host, gebaut, a, ktx, laufendHTML, laufendKnoepfe); startKnopf(host, a, ktx); return null; }
   return vorschau(host, gebaut, a, ktx);
 }
 
@@ -55,7 +60,7 @@ const hatAntworten = (l) => Object.keys(l?.antworten || {}).length > 0;
 const seit = (ms) => new Date(ms).toLocaleString('de-DE', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 
 // Hinweis auf eine angefangene Arbeit mit „Weiterschreiben“ und „Verwerfen“
-const laufendHTML = (l) => `<div class="arb-laufend"><span><b>Du hast eine angefangene Arbeit.</b><small>Begonnen am ${seit(l.start)} Uhr. ${Object.keys(l.antworten || {}).length} ${Object.keys(l.antworten || {}).length === 1 ? 'Antwort ist' : 'Antworten sind'} gespeichert.</small></span>
+const laufendHTML = (l) => `<div class="arb-laufend"><span><b>Du hast eine angefangene ${TITEL[l.pruefung] || 'Arbeit'}.</b><small>Begonnen am ${seit(l.start)} Uhr. ${Object.keys(l.antworten || {}).length} ${Object.keys(l.antworten || {}).length === 1 ? 'Antwort ist' : 'Antworten sind'} gespeichert.</small></span>
   <a class="knopf haupt" href="#/arbeit/${l.code}/start">${icon('play')}Weiterschreiben</a><button type="button" class="knopf" data-verwerfen>Verwerfen</button></div>`;
 function laufendKnoepfe(host, { speicher, sichern }) {
   const bt = host.querySelector('[data-verwerfen]'); if (!bt) return;
@@ -95,7 +100,7 @@ function konfigurator(host, ktx, vorThema) {
         const ts = themen.filter((t) => t.bereich === b.id);
         if (!ts.length) return '';
         return `<details class="arb-gruppe" style="--farbe:${b.farbe}"><summary><i></i>${b.titel}<small data-z="${b.id}"></small></summary>
-          ${ts.map((t) => `<label class="arb-thema" data-q="${(t.titel + ' ' + t.inhalte).toLowerCase()}"><input type="checkbox" value="${t.id}" ${k.themen.includes(t.id) ? 'checked' : ''}><span><b>${t.titel}</b><small>Klasse ${t.jahrgang}</small></span></label>${teileHTML(t)}`).join('')}</details>`;
+          ${ts.map((t) => `<label class="arb-thema" data-q="${(t.titel + ' ' + t.inhalte).toLowerCase()}"><input type="checkbox" value="${t.id}" ${k.themen.includes(t.id) ? 'checked' : ''}><span><b>${t.titel}</b><small>Klasse ${jgTitel(t.jahrgang)}</small></span></label>${teileHTML(t)}`).join('')}</details>`;
       }).join('')}</div>
       <div class="arb-reihen">
         <div><h3>Dauer</h3>${seg('d', k.d)}</div>
@@ -155,6 +160,19 @@ function konfigurator(host, ktx, vorThema) {
   return null;
 }
 
+// Starten: eine andere angefangene Arbeit nur nach Rückfrage verwerfen
+function startKnopf(host, code, { speicher, sichern }) {
+  host.querySelector('#arbStart').onclick = (e) => {
+    const alt = speicher.arbeiten.laufend;
+    if (!alt || alt.code === code || !hatAntworten(alt)) return;
+    e.preventDefault();
+    const bt = e.currentTarget;
+    if (!bt.dataset.sicher) { bt.dataset.sicher = '1'; bt.textContent = 'Alte Arbeit verwerfen und starten?'; return; }
+    delete speicher.arbeiten.laufend; sichern();
+    location.hash = `#/arbeit/${code}/start`;
+  };
+}
+
 // ---------- Vorschau ----------
 function vorschau(host, b, code, ktx) {
   const { flash, speicher, sichern } = ktx;
@@ -186,15 +204,7 @@ function vorschau(host, b, code, ktx) {
     </div>
   </section>`;
   laufendKnoepfe(host, ktx);
-  host.querySelector('#arbStart').onclick = (e) => {
-    const alt = speicher.arbeiten.laufend;
-    if (!alt || alt.code === code || !hatAntworten(alt)) return;
-    e.preventDefault();
-    const bt = e.currentTarget;
-    if (!bt.dataset.sicher) { bt.dataset.sicher = '1'; bt.textContent = 'Alte Arbeit verwerfen und starten?'; return; }
-    delete speicher.arbeiten.laufend; sichern();
-    location.hash = `#/arbeit/${code}/start`;
-  };
+  startKnopf(host, code, ktx);
   b.aufgaben.forEach((a, i) => {
     const h = host.querySelector(`#vb${i}`); if (!h) return;
     if (a.grafik) zeigeGrafik(h, a.grafik);

@@ -37,7 +37,7 @@ export function bewerteTeil(teil, antwort) {
 // antworten: { "<aufgabeIndex>:<teilIndex>": Eingabe }
 export function bewerte(arbeit, antworten) {
   const aufgaben = arbeit.aufgaben.map((a, i) => {
-    const teile = a.teile.map((t, j) => ({ ...bewerteTeil(t, antworten[`${i}:${j}`]), max: t.p, afb: t.afb, thema: t.thema || a.thema, antwort: antworten[`${i}:${j}`] ?? null }));
+    const teile = a.teile.map((t, j) => ({ ...bewerteTeil(t, antworten[`${i}:${j}`]), max: t.p, afb: t.afb, thema: t.step.thema || t.thema || a.thema, ueb: t.step.ueb || null, antwort: antworten[`${i}:${j}`] ?? null }));
     return { id: a.id, typ: a.typ, thema: a.thema, trainer: a.trainer, quelle: a.quelle, teile, p: teile.reduce((s, t) => s + t.p, 0), max: a.pt };
   });
   const p = aufgaben.reduce((s, a) => s + a.p, 0), max = aufgaben.reduce((s, a) => s + a.max, 0);
@@ -50,6 +50,10 @@ export function bewerte(arbeit, antworten) {
 }
 
 export function empfehlungen(ergebnis) {
+  // Abschlussprüfung: Übung je Teilaufgabe, die mit den meisten verlorenen Punkten zuerst
+  const m = new Map();
+  for (const t of ergebnis.aufgaben.flatMap((a) => a.teile)) if (t.ueb && t.p < t.max) m.set(t.ueb, (m.get(t.ueb) || 0) + t.max - t.p);
+  if (m.size) return [...m].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([trainer]) => ({ trainer, stufe: 'mittel' }));
   const schwach = ergebnis.aufgaben.filter((a) => a.max && a.p / a.max < 0.5 && a.trainer);
   const gesehen = new Set();
   return schwach.filter((a) => (gesehen.has(a.trainer) ? false : gesehen.add(a.trainer)))

@@ -5,13 +5,14 @@ import { icon } from '../ui/icons.js';
 import { TYPEN } from './bausteine.js';
 import { NIVEAU } from './zusammenstellen.js';
 import { texZeilen, zeigeGrafik, zeigeBalken } from './ansicht.js';
+import { istPruefung, istWahl, nameVon, TITEL } from '../pruefung/form.js';
 
 const BUCH = 'abcdefghijkl';
 const pText = (p) => `${String(p).replace('.', ',')} P`;
 // Rechenplatz (Karos) unter Teilen, bei denen man etwas ausrechnet
 const platz = (typ, t) => {
   const art = t.step.eingabe.art;
-  if (typ === 'kurz' || art === 'auswahl' || art === 'reihen' || art === 'tabelle') return 0;
+  if (typ === 'kurz' || typ === 'pr1' || art === 'auswahl' || art === 'reihen' || art === 'tabelle') return 0;
   return Math.min(190, (typ === 'text' ? 70 : 45) + 25 * t.p);
 };
 const linie = (name, f) => (f ? mitFormeln(`\\(${String(f).replace(/\\\(|\\\)/g, '')}\\)`) : name);
@@ -40,17 +41,17 @@ const loesungText = (s) => {
 };
 
 function blatt(b, loesung) {
-  const seiten = b.aufgaben.map((a, i) => `<section class="dr-aufgabe dr-${a.typ}">
-    <header><b>Aufgabe ${i + 1}</b><span>${TYPEN[a.typ] || ''}</span><em>${pText(a.pt)}</em></header>
+  const seiten = b.aufgaben.map((a, i) => `${b.x === 'pr' && i === 1 ? '<h2 class="dr-abschnitt neu">Teil 2: 160 Minuten, mit Taschenrechner und Tafelwerk</h2>' : ''}${istWahl(b, i) && !istWahl(b, i - 1) ? '<h2 class="dr-abschnitt neu">Wahlaufgaben: Bearbeite eine der drei Aufgaben</h2>' : ''}<section class="dr-aufgabe dr-${a.typ}">
+    <header><b>${nameVon(b, i)}</b><span>${TYPEN[a.typ] || ''}</span><em>${pText(a.pt)}</em></header>
     <p>${mitFormeln(a.text || '')}</p>${texZeilen(a.tex)}${a.grafik ? `<div class="dr-bild" id="drg${i}" hidden></div>` : ''}${a.balken ? `<div class="dr-bild" id="drb${i}" hidden></div>` : ''}${a.raum ? `<div class="dr-bild" id="drr${i}"></div>` : ''}
     ${a.teile.map((t, j) => `<div class="dr-teil">
-      <div class="dr-frage"><b>${a.teile.length > 1 ? (a.typ === 'kurz' ? `${j + 1}.` : `${BUCH[j]})`) : ''}</b><span>${mitFormeln(t.step.frage)}</span><em>${pText(t.p)}</em></div>
+      <div class="dr-frage"><b>${a.teile.length > 1 ? (a.typ === 'kurz' || a.typ === 'pr1' ? `${j + 1}.` : `${BUCH[j]})`) : ''}</b><span>${mitFormeln(t.step.frage)}</span><em>${pText(t.p)}</em></div>
       ${loesung ? `<div class="dr-loesung">${loesungText(t.step)}</div>` : `${platz(a.typ, t) ? `<div class="dr-platz" style="height:${platz(a.typ, t)}px"></div>` : ''}${eingabeDruck(t.step)}`}
     </div>`).join('')}
   </section>`).join('');
   return `<article class="dr-blatt">
-    <header class="dr-kopf"><h1>${loesung ? 'Lösungsblatt' : 'Klassenarbeit'}</h1>
-      <div class="dr-meta"><span>${b.d} Minuten</span><span>${b.pt} Punkte</span><span>${NIVEAU[b.n]?.titel || ''}</span></div>
+    <header class="dr-kopf"><h1>${loesung ? 'Lösungsblatt' : TITEL[b.x] || 'Klassenarbeit'}</h1>
+      <div class="dr-meta"><span>${b.d} Minuten</span><span>${b.pt} Punkte</span><span>${istPruefung(b) ? 'Realschulabschluss' : NIVEAU[b.n]?.titel || ''}</span></div>
       ${loesung ? '' : '<div class="dr-name"><span>Name: <i></i></span><span>Datum: <i></i></span><span>Punkte: <i class="kurz"></i> / ' + b.pt + '</span></div>'}
     </header>${seiten}</article>`;
 }
