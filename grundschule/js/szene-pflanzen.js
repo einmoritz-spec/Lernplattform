@@ -542,7 +542,13 @@ function naechste(x, y, r) {
   let best = null, bd = r + .01; for (const p of wuchs) { if (!p.bild || !p.z || p.z.g < .3) continue; const k = p.x + p.nei * p.hoehe * .35, b = Math.max(3, p.hoehe * .2), q = Math.hypot(Math.max(0, Math.abs(x - k) - b), Math.max(0, p.y - p.hoehe - y, y - p.y - 2)); if (q < bd || (q === bd && best && p.y > best.y)) { bd = q; best = p; } } return best && { p: best, d: bd };
 }
 const stufe = z => z.s > .1 ? "frucht" : z.b < .3 ? "knospe" : "bluete";
-function treffer(x, y, r = 8) { if (!st || !el?.isConnected) return null; const w = st.held ? scrollY : 0, n = naechste(x, y + w, r); return n && { id: n.p.t.id, stufe: stufe(n.p.z), x: n.p.x + n.p.nei * n.p.hoehe * .4, y: n.p.y - w - n.p.hoehe * 1.08, d: n.d }; }
+function treffer(x, y, r = 8) { if (!st || !el?.isConnected) return null; const w = st.held ? scrollY : 0, n = naechste(x, y + w, r); return n && { id: n.p.t.id, stufe: stufe(n.p.z), x: n.p.x + n.p.nei * n.p.hoehe * .4, y: n.p.y - w - n.p.hoehe * 1.08, d: n.d, p: n.p, nachbarn: [...new Map(wuchs.filter(p => p.bild && p.z?.g > .5 && p.t.id !== n.p.t.id).sort((a, b) => Math.abs(a.x - n.p.x) - Math.abs(b.x - n.p.x)).map(p => [p.t.id, p])).values()] }; }
+/* Eine Pflanze der Szene in beliebiger Größe, Fuß im Ursprung, im Licht der Landschaft (Heranzoomen, js/nah.js) */
+function gross(c, p, h) {
+  const B = Math.ceil(h * 1.6), H = Math.ceil(h * 1.4), u = Math.ceil(h * .08), t = leinwand(B, H + u), x = t.getContext("2d", { willReadFrequently: true }), L = st.ton; x.translate(B / 2, H); duenn = .85; x.globalAlpha = 1 - .55 * p.z.welk;
+  const z = zustand(p.t, p, heute(st.d)) || p.z;   // fertig gewachsen, auch wenn es auf der Startseite gerade noch nachwächst; Knospen blühen auf, damit man etwas zum Raten hat
+  p.t.a.z(x, probe(p.t.id, h, { ...z, b: z.s > .1 || z.v > .1 ? z.b : Math.max(z.b, .92), auf: p.auf, d: p.nei * .5, sorte: p.t.sorte, monat: st.d.getMonth() + 1, leer: p.leer }, p.r)); const I = x.getImageData(0, 0, B, H + u), D = I.data, m = [0, 1, 2].map(k => klemm(L.L[k] * L.k)); for (let i = 0; i < D.length; i += 4) if (D[i + 3]) { D[i] *= m[0]; D[i + 1] *= m[1]; D[i + 2] *= m[2]; } x.putImageData(I, 0, 0); c.drawImage(t, -B / 2, -H);
+}
 /* Angetippt: Die Pflanze wippt, eine Pusteblume lässt ihre Schirmchen los (x, y in Szenenkoordinaten) */
 function klick(x, y) { if (!st || !Szene.bewegt()) return; const n = naechste(x, y, matchMedia("(pointer:coarse)").matches ? 24 : 8); if (!n) return; n.p.v += 1.1 * (n.p.r[0] > .5 ? 1 : -1); if (n.p.t.id === "loewenzahn" && n.p.z.s > .12 && n.p.leer < 1) pusten(n.p, 9, 6); }
 document.addEventListener("pointermove", e => { if (!st) return; const y = e.clientY + (st.held ? scrollY : 0); if (zeiger) { zeiger.x = e.clientX; zeiger.y = y; } else zeiger = { x: e.clientX, y, ax: e.clientX }; }, { passive: true });
@@ -551,5 +557,5 @@ for (const n of ["pointerup", "pointercancel"]) document.addEventListener(n, e =
 /* Eine Art allein und scharf, für die Sammlung: stufe knospe, bluete, frucht */
 function portraet(ziel, id, stufe = "bluete") { duenn = .8; const a = ART[id], c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, w = wuerfel(id.length * 97 + 5), r = Array.from({ length: 40 }, w), h = Math.min(H * .7, B * .8); c.save(); c.translate(B / 2, H * .93); const e = h / 120; c.scale(e, e); a.z(c, probe(id, 120, { b: stufe === "knospe" ? 0 : 1, s: stufe === "frucht" && a.nach >= SAMT ? .5 : 0, d: .1, monat: stufe === "frucht" ? 10 : 6 }, r)); c.restore(); }
 window.Sammlung?.quelle?.("pflanze", { ART, treffer, portraet });
-return { ART, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
+return { ART, gross, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
 })();

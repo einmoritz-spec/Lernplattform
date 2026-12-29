@@ -35,8 +35,9 @@ window.Sammlung = (() => {
 
   /* ---------- Antippen auf der Startseite ----------
      Eigene Tipp-Erkennung statt „click“: Safari schickt auf leerer Fläche keinen Klick, und Rollen soll nichts auslösen */
+  const FRAGE = { vogel: "Welcher Vogel ist das?", pflanze: "Welche Pflanze ist das?", tier: "Welches Tier ist das?" };
   const KNOPF = "a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest,.zt,#smSchild";
-  const daheim = () => document.body.classList.contains("startseite") && !document.body.classList.contains("st-bearb");
+  const daheim = () => document.body.classList.contains("startseite") && !document.body.classList.contains("st-bearb") && !window.Nah?.offen();
   let ab = null, schluck = 0;
   function such(x, y, ziel, r) {
     const knopf = ziel?.closest?.(KNOPF); if (ziel?.closest?.(".overlay,.hg-panel,.st-schub,#kopf,#smSchild,.zt")) return null; let best = null;
@@ -48,18 +49,21 @@ window.Sammlung = (() => {
   document.addEventListener("pointerdown", e => {
     ab = null; if (!e.isPrimary || e.button || !daheim()) return;
     /* beim Aufsetzen suchen: Der Vogel fliegt vielleicht weiter, während der Finger noch liegt */
-    const t = such(e.clientX, e.clientY, e.target, e.pointerType === "mouse" ? 8 : 24); ab = { x: e.clientX, y: e.clientY, z: performance.now(), t };
+    const t = such(e.clientX, e.clientY, e.target, e.pointerType === "mouse" ? 8 : 24); ab = { x: e.clientX, y: e.clientY, z: e.timeStamp, t }; if (t) window.Nah?.vor(t);
   }, true);
   document.addEventListener("pointercancel", () => { ab = null; }, true);
   document.addEventListener("pointerup", e => {
-    const a = ab; ab = null; if (!a || Math.hypot(e.clientX - a.x, e.clientY - a.y) > 10 || performance.now() - a.z > 700) return;
+    const a = ab; ab = null; if (!a || Math.hypot(e.clientX - a.x, e.clientY - a.y) > 10 || e.timeStamp - a.z > 700) return;
     if (!a.t) { if (!e.target.closest?.("#smSchild")) weg(); return; }
-    schluck = performance.now(); Q[a.t.art].getippt?.(a.t.id); schild(a.t, merke(a.t.art, a.t.id, a.t.f));
+    schluck = performance.now(); weg(true); const { art, id, f } = a.t, A = Q[art].ART[id];
+    /* Erst hinfahren und raten lassen, entdeckt ist die Art beim Aufdecken. Kann das Gerät es nicht, kommt gleich das Namensschild */
+    if (window.Nah?.auf(a.t, { A, kleid: kleid(A, f), frage: FRAGE[art] || "Was ist das?", ziel: `#/sammlung/${art}/${id}`, aufgedeckt: () => merke(art, id, f) })) return;
+    Q[art].getippt?.(id); schild(a.t, merke(art, id, f));
   }, true);
   /* sitzt der Vogel auf der Suche, soll sie nicht mit aufgehen */
   document.addEventListener("click", e => { if (performance.now() - schluck < 400 && !e.target.closest?.("#smSchild")) { schluck = 0; e.preventDefault(); e.stopPropagation(); } }, true);
   /* Maus: Zeiger zeigt, dass sich etwas antippen lässt */
-  let mz = 0, mp = null; document.addEventListener("pointermove", e => { if (e.pointerType !== "mouse") return; mp = [e.clientX, e.clientY, e.target]; if (!mz) mz = setTimeout(() => { mz = 0; document.documentElement.classList.toggle("sm-hand", daheim() && !!such(...mp, 8)); }, 70); }, { passive: true });
+  let mz = 0, mp = null; document.addEventListener("pointermove", e => { if (e.pointerType !== "mouse") return; mp = [e.clientX, e.clientY, e.target]; if (!mz) mz = setTimeout(() => { mz = 0; const t = daheim() && such(...mp, 8); document.documentElement.classList.toggle("sm-hand", !!t); if (t) window.Nah?.vor(null); }, 70); }, { passive: true });
 
   /* ---------- Namensschild ---------- */
   let sch = null, uhr = 0;
@@ -115,7 +119,7 @@ window.Sammlung = (() => {
     const teil = (t, l, k) => l.length ? `<section class="sm-teil">${t ? `<h3>${t}<small>${l.length}</small></h3>` : ""}<div class="sm-raster">${l.map(k).join("")}</div></section>` : "";
     ziel.innerHTML = `<div class="seite sm"><div class="bereich-titel"><h2>Sammlung</h2></div>
       <div class="sm-kopf">${da.length > 1 ? `<div class="sm-wahl">${da.map(a => `<a href="#/sammlung/${a}"${a === art ? ' class="an" aria-current="page"' : ""}>${ARTEN[a][0]}</a>`).join("")}</div>` : ""}<p><b>${hab.length}</b> von ${alle.length} entdeckt</p></div>
-      ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
+      ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an und löse den Namen auf. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
       ${teil(art !== "pflanze" ? "Gerade unterwegs" : "Gerade zu finden", nun, umriss)}${teil("Zu einer anderen Jahreszeit", spaeter, umriss)}</div>`;
     maleAlle(ziel);
     ziel.querySelector(".sm").addEventListener("click", e => { const k = e.target.closest("a.sm-k"); if (!k || e.ctrlKey || e.metaKey) return; e.preventDefault(); const i = decodeURIComponent(k.hash.split("/")[3]); gross(art, i, fund(i), k); });
