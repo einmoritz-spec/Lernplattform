@@ -36,7 +36,7 @@ art("rotmilan", {
       default: return { c: M("#a27a5a", "#8a6248", i % 4 / 4), muster: ["#463025", 1, .3], saum: ["#c9a37f", .12] };
     }
   },
-  fluegel: { schulter: [5.2, 27.6], spitze: [-22, -12], hoehe: 11.2, bogen: .045, schulterfedern: 1, schirm: .60, ende: .2 },
+  fluegel: { schulter: [5.2, 27.6], spitze: [-22, -12], aussen: 2.9, hoehe: 11.2, bogen: .045, schulterfedern: 1, schirm: .60, ende: .2 },
   offen: { ort: [6, 27, 4.2], arm: 34, hand: 15.5, hs: [27, 35, 39.5, 40, 37, 31, 26.5, 24, 22.5, 21.5], breite: 2.8, tiefe: 21.5, nAS: 16, winkel: [16, 84, .85], finger: 5, innen: .95 },
   schwanz: { ort: [-9.6, 7], dach: .5, n: 12, laengen: [25.5, 26.4, 28, 30.6, 34.4, 39], breite: 4.4, ruhe: 3.2, winkel: 57 },
   gleiten: { arm: 8, hand: 0, pfeil: -11, pfeilHand: 12, biegung: .09 },

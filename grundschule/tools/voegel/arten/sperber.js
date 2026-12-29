@@ -34,7 +34,7 @@ art("sperber", {
       default: return { c: M("#5d656e", "#51595f", i % 4 / 4), saum: ["#74828e", .08] };
     }
   },
-  fluegel: { schulter: [1.7, 15.2], spitze: [-7.2, .2], hoehe: 5, bogen: .045, schulterfedern: 1.1, schirm: .7, ende: .2 },
+  fluegel: { schulter: [1.7, 15.2], spitze: [-7.2, .2], aussen: 1.5, hoehe: 5, bogen: .045, schulterfedern: 1.1, schirm: .7, ende: .2 },
   offen: { ort: [2.6, 13.4, 1.8], arm: 11.4, hand: 5.4, hs: [11.5, 14, 15.8, 16.9, 17.4, 17.2, 16.4, 15.2, 14, 13, 12.2, 11.6, 11.1, 10.8], breite: 1.45, tiefe: 10.6, nAS: 10, winkel: [14, 84, .82], innen: .95 },
   schwanz: { ort: [-3.8, 5.3], dach: .5, n: 12, laengen: [15.6, 15.6, 15.5, 15.4, 15.2, 14.9], breite: 2.3, ruhe: 3, winkel: 62 },
   gleiten: { arm: 5, hand: -3, pfeil: -4, pfeilHand: 9, biegung: .05 },
