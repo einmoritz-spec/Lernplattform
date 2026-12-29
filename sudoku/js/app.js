@@ -1,7 +1,7 @@
 /* Sudoku: Startseite, Spielfeld, Eingabe, Tipps, Dialoge. Regeln und Speicher: js/stand.js, Lösen: js/kern.js, Texte der Tipps: js/tipp.js */
 (() => {
 "use strict";
-const K = window.SudokuKern, S = window.SudokuStand, T = window.SudokuTipp;
+const K = window.SudokuKern, S = window.SudokuStand, T = window.SudokuTipp, Tisch = window.SudokuTisch;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
 const IC = {
@@ -32,7 +32,9 @@ for (const e of ["fullscreenchange", "webkitfullscreenchange"]) document.addEven
 
 /* ---------- Aussehen ---------- */
 const dunkelM = matchMedia("(prefers-color-scheme: dark)");
-function aussehen() { const d = E().aussehen === "dunkel" || E().aussehen === "auto" && dunkelM.matches; wurzel.classList.toggle("dunkel", d); $('meta[name="theme-color"]').content = d ? "#11151f" : "#f3f5fa"; }
+function aussehen() { const d = E().aussehen === "dunkel" || E().aussehen === "auto" && dunkelM.matches; wurzel.classList.toggle("dunkel", d); leistenFarbe(); }
+/* Statusleiste am Handy: auf der Startseite in der Farbe des Tisches */
+function leistenFarbe() { $('meta[name="theme-color"]').content = getComputedStyle(wurzel).getPropertyValue($("#start").hidden ? "--grund" : "--tisch").trim(); }
 dunkelM.addEventListener("change", aussehen); aussehen();
 
 /* ---------- Teilen ---------- */
@@ -109,19 +111,26 @@ function vorschau(g) {
   let d = "", f = ""; for (let i = 1; i < n; i++) { const a = `M${i * k} 0V${w}`, b = `M0 ${i * k}H${w}`; i % bb ? f += a : d += a; i % bh ? f += b : d += b; }
   return `<svg class="mini" viewBox="-1 -1 ${w + 2} ${w + 2}" aria-hidden="true"><path class="fein" d="${f}"/><path d="${d}M0 0H${w}V${w}H0Z"/>${s}</svg>`;
 }
-const anteil = g => { const vor = K.lang(g.vor), leer = vor.filter(v => !v).length; return Math.round(100 * g.f.filter((v, i) => v && !vor[i]).length / leer); };
+/* Auf dem Tisch liegt, was als Nächstes dran ist: das angefangene Spiel, sonst das Rätsel des Tages */
+function blatt(g, heute) {
+  const istTag = g.id === "tag:" + heute, zeit = S.tage[heute], fertig = istTag && zeit && !g.zug.length, d = new Date();
+  const name = istTag ? "Rätsel des Tages" : titelVon(g), offen = g.f.filter(v => !v).length, stufe = S.STUFEN[g.n][g.stufe - 1];
+  const unter = fertig ? `${IC.haken}${E().zeit ? `Gelöst in ${uhr(zeit)}` : "Gelöst"}` : g.zug.length || g.zeit > 5 ? `${istTag ? stufe : `${g.n} × ${g.n}`}, noch ${offen} ${offen === 1 ? "Feld" : "Felder"}${E().zeit ? ` · ${uhr(g.zeit)}` : ""}` : `${d.getDate()}. ${MONAT[d.getMonth()]}, ${stufe}`;
+  const ziel = fertig ? 'data-t="kal"' : S.spiele[g.id] ? `data-id="${g.id}"` : `data-tag="${heute}"`;
+  return `<div class="stapel"><div class="blatt"><div class="titel"><div><h2>${name}</h2><p${fertig ? ' class="ok"' : ""}>${unter}</p></div>${istTag && !fertig ? `<button class="kn" data-t="kal">${IC.kal}<span>Alle Tage</span></button>` : ""}</div>
+    <button class="feld" ${ziel} tabindex="-1" aria-hidden="true">${vorschau(fertig ? { ...g, f: g.loes } : g)}</button>
+    <button class="haupt los" ${ziel}>${fertig ? "Andere Tage" : g.zug.length || g.zeit > 5 ? "Weiterspielen" : "Spielen"}</button></div></div>`;
+}
 function zeichneStart() {
-  const n = E().groesse, l = S.laufend()[0], heute = S.tagText(new Date()), fertig = S.tage[heute], d = new Date();
-  start.innerHTML = `<header class="leiste">${von ? `<a class="kn" href="${von}" aria-label="Zurück zur Lernplattform">${IC.zurueckPfeil}</a>` : ""}<span class="luft"></span>${vollKnopf()}<button class="kn" data-t="teilen" aria-label="Teilen" title="Teilen">${IC.teilen}</button><button class="kn" data-t="stat" aria-label="Statistik" title="Statistik">${IC.stat}</button><button class="kn" data-t="einst" aria-label="Einstellungen" title="Einstellungen">${IC.regler}</button></header>
-    <main><h1>${"Sudoku".split("").map(x => `<span>${x}</span>`).join("")}</h1>
-    <div class="spalten"><div class="oben">
-      ${l ? `<button class="karte lauf" data-id="${l.id}">${vorschau(l)}<span><small>Weiterspielen</small><b>${titelVon(l)}</b><em>${l.n} × ${l.n}${E().zeit ? ` · ${uhr(l.zeit)}` : ""}</em><span class="fort"><i style="width:${anteil(l)}%"></i></span></span></button>` : ""}
-      <div class="karte tag"><button data-tag="${heute}"><span class="datum"><small>${MONAT[d.getMonth()].slice(0, 3)}</small><b>${d.getDate()}</b></span><span><b>Rätsel des Tages</b><em>${fertig ? E().zeit ? `Gelöst in ${uhr(fertig)}` : "Gelöst" : S.STUFEN[9][S.tagStufe(heute) - 1]}</em></span>${fertig ? `<span class="ok">${IC.haken}</span>` : ""}</button><button class="kn" data-t="kal" aria-label="Alle Tage" title="Alle Tage">${IC.kal}</button></div>
-    </div>
+  const n = E().groesse, l = S.laufend()[0], heute = S.tagText(new Date()), g = l || S.tagesRaetsel(heute), d = new Date();
+  start.innerHTML = `<header class="leiste">${von ? `<a class="kn" href="${von}" aria-label="Zurück zur Lernplattform">${IC.zurueckPfeil}</a>` : ""}<h1 aria-label="Sudoku">${"Sudoku".split("").map(x => `<span>${x}</span>`).join("")}</h1><span class="luft"></span>${vollKnopf()}<button class="kn" data-t="teilen" aria-label="Teilen" title="Teilen">${IC.teilen}</button><button class="kn" data-t="stat" aria-label="Statistik" title="Statistik">${IC.stat}</button><button class="kn" data-t="einst" aria-label="Einstellungen" title="Einstellungen">${IC.regler}</button></header>
+    <section class="tisch" aria-label="Weiter geht es hier">${Tisch.licht}${Tisch.pflanze}${Tisch.keks}${Tisch.tasse}${blatt(g, heute)}${Tisch.stift}</section>
+    <main class="auswahlseite">
+      ${g.id === "tag:" + heute ? "" : `<div class="karte tag"><button data-tag="${heute}"><span class="datum"><small>${MONAT[d.getMonth()].slice(0, 3)}</small><b>${d.getDate()}</b></span><span><b>Rätsel des Tages</b><em>${S.tage[heute] ? E().zeit ? `Gelöst in ${uhr(S.tage[heute])}` : "Gelöst" : S.STUFEN[9][S.tagStufe(heute) - 1]}</em></span>${S.tage[heute] ? `<span class="ok">${IC.haken}</span>` : ""}</button><button class="kn" data-t="kal" aria-label="Alle Tage" title="Alle Tage">${IC.kal}</button></div>`}
     <section class="neu" aria-label="Neues Spiel"><div class="seg gross">${[4, 6, 9].map(x => `<button data-n="${x}" aria-pressed="${x === n}">${x} × ${x}</button>`).join("")}</div>
       <div class="stufen">${S.STUFEN[n].map((name, i) => { const k = `${n}-${i + 1}`, s = S.stat[k], g = S.spiele[k];
         return `<button data-stufe="${i + 1}">${balken(i + 1, S.STUFEN[n].length)}<span><b>${name}</b><em>${S.KANN[n][i]}</em></span>${g?.zug.length ? '<small class="offen">angefangen</small>' : s?.best && E().zeit ? `<small>${uhr(s.best)}</small>` : ""}</button>`; }).join("")}</div>
-    </section></div></main>`;
+    </section></main>`;
 }
 start.addEventListener("click", e => {
   /* genau dorthin zurück, wo man herkam (Themenseite, Menü) */
@@ -147,11 +156,11 @@ let spiel = null, wahl = -1, notizen = false, festeZahl = 0, tipp = null, tippAu
 function beginne(g, ausVerlauf) {
   spiel = g; wahl = -1; notizen = false; festeZahl = 0; tipp = null; tippZuletzt = ""; pause = false; zeigFehler = false; ende = false;
   if (!g.zug.length) g.seit = Date.now(); S.sichern(); if (!ausVerlauf && history.state?.spiel !== g.id) history[history.state?.spiel ? "replaceState" : "pushState"]({ spiel: g.id }, "");
-  start.hidden = true; feldEl.hidden = false; document.title = `Sudoku ${titelVon(g)}`; aufbau(); zeichneSpiel(); uhrAn(); wach(); scrollTo(0, 0);
+  start.hidden = true; feldEl.hidden = false; leistenFarbe(); document.title = `Sudoku ${titelVon(g)}`; aufbau(); zeichneSpiel(); uhrAn(); wach(); scrollTo(0, 0);
 }
 function verlasse() {
   if (!spiel) return; uhrAus(); const g = spiel; spiel = null; if (!ende && !g.zug.length && !g.id.startsWith("link")) delete S.spiele[g.id];
-  S.sichern(); wachAus(); dialogZu(); feldEl.hidden = true; start.hidden = false; document.title = "Sudoku"; zeichneStart(); scrollTo(0, 0);
+  S.sichern(); wachAus(); dialogZu(); feldEl.hidden = true; start.hidden = false; leistenFarbe(); document.title = "Sudoku"; zeichneStart(); scrollTo(0, 0);
 }
 const zumStart = () => history.state?.spiel ? history.back() : verlasse();
 addEventListener("popstate", () => {
@@ -348,7 +357,7 @@ history.scrollRestoration = "manual"; history.replaceState(null, "", location.hr
 
 /* Offline: Der gemeinsame Service Worker nimmt auf, was geladen wird. Die eigenen Dateien kommen gleich beim ersten Besuch dazu */
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("../sw.js").then(() => navigator.serviceWorker.ready).then(async () => {
-  const c = await caches.open("lernplattform-v1"), l = ["./", "sudoku.css", "manifest.webmanifest", "icon.svg", ...["frueh", "kern", "vorrat", "tipp", "stand", "app"].map(x => `js/${x}.js`), "../gemeinsam/teilen.js", "../gemeinsam/teilen.css", "../grundschule/js/blatt/qrcode-lib.js", ...[600, 700, 800].map(x => `../grundschule/fonts/nunito-latin-${x}-normal.woff2`)];
+  const c = await caches.open("lernplattform-v1"), l = ["./", "sudoku.css", "manifest.webmanifest", "icon.svg", ...["frueh", "kern", "vorrat", "tipp", "stand", "tisch", "app"].map(x => `js/${x}.js`), "../gemeinsam/teilen.js", "../gemeinsam/teilen.css", "../grundschule/js/blatt/qrcode-lib.js", ...[600, 700, 800].map(x => `../grundschule/fonts/nunito-latin-${x}-normal.woff2`)];
   for (const u of l) if (!await caches.match(u, { ignoreSearch: true })) await c.add(u).catch(() => { });
 }).catch(() => { });
 window.Sudoku = { get spiel() { return spiel; }, get tipp() { return tipp; } };   // für tools/test.js

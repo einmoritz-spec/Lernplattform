@@ -11,6 +11,7 @@ Eigenständige Seite (`sudoku/`): Wer den Link bekommt, sieht nur das Spiel, ohn
 | `js/vorrat.js` | erzeugter Vorrat an Rätseln, nicht von Hand ändern |
 | `js/stand.js` | Speicher (`sudoku.v1`), Züge, neue Rätsel, Rätsel des Tages, Statistik |
 | `js/tipp.js` | Texte und Hervorhebungen der Tipps |
+| `js/tisch.js` | Zeichnungen auf dem Schreibtisch der Startseite |
 | `js/app.js` | Anzeige und Eingabe |
 
 ## Schwierigkeit
