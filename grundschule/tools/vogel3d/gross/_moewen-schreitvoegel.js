@@ -11,29 +11,59 @@ function imFluegel(W, x, y) {
 const unterlegt = (alt, W, farbe, ab) => function (p) { const [u, v] = imFluegel(W, p.x, p.y); if (p.s < .6 && u > ab && u < 1.05 && v > -.02 && v < .92 && Math.abs(p.z) > W.hoehe * .1) return { c: farbe, b: .3, l: .8, heb: 0 }; return alt.farbe.call(this, p); };
 /* Schlanke Schwingenspitze: außen am längsten, nach innen rasch kürzer, breiter überlappt */
 const spitzig = (alt, f, breit) => ({ breite: alt.offen.breite * breit, hs: alt.offen.hs.map((v, i) => v * (f[i] ?? 1)) });
-function moewe(alt) {
-  const W = alt.fluegel, h = W.hoehe, S = alt.schwanz;
-  return { auge: { r: alt.auge.r * (alt.kapuze && alt.auge.pupille === undefined ? 1.15 : 1.28) },
-    /* Spitzen liegen flach knapp über dem Schwanz, der Schwanz rückt dafür hoch */
-    fluegel: { spitze: [W.spitze[0] - h * .12, W.spitze[1] - h * .18], ende: .06, bogen: .03 },
-    schwanz: { ort: [S.ort[0], S.ort[1] - h * .025], winkel: 1, breite: S.breite * 1.2 },
+/* Weiß und Grau des Rumpfs kühler: im warmen Licht wirkt es sonst cremefarben und der Flügel daneben wie aufgeklebt. Nimmt auch Farbverläufe */
+const zahl = c => typeof c === "string" ? [1, 3, 5].map(i => parseInt(c.length < 7 ? c[(i + 1) / 2].repeat(2) : c.slice(i, i + 2), 16) / 255) : c;
+const kuehl = c => { if (typeof c === "function") return (t, q) => kuehl(c(t, q)); const f = zahl(c), w = auf(.72, .84, Math.min(...f)), g = Math.max(...f) - Math.min(...f) < .1 ? auf(.2, .4, Math.min(...f)) * (1 - w) : 0; return f.map((x, i) => Math.min(1, x * (1 + ([.985, 1.0, 1.045][i] - 1) * w + ([.982, .987, 1.034][i] - 1) * g))); };
+/* glatt: kurze, anliegende Federn am Halsansatz, sonst stehen sie beim gesenkten Hals wie ein Kamm hoch */
+const weiss = (f, glatt) => function (p) { let r = f.call(this, p); if (glatt && p.s > .40 && p.s < .68 && p.v > -.35) r = { ...(r.c ? r : { c: r }), l: Math.min(r.l ?? 1, .6), b: Math.max(r.b ?? .36, .4), heb: 0 }; return r.c ? { ...r, c: kuehl(r.c), ...(r.saum ? { saum: [kuehl(r.saum[0]), r.saum[1] * .6] } : {}) } : { c: kuehl(r) }; };
+/* Rücken, Schultern und alles unter dem angelegten Flügel in der Mantelfarbe, Rand aus kurzen Federn. ab, bis: Anfang vorn und Ende hinten in u */
+const mantel = (alt, W, [m1, m2], ab = -.015, bis = .8) => function (p) {
+  const [u, v] = imFluegel(W, p.x, p.y), rand = (p.w - .5) * .03;
+  if (p.s < .66 && u > ab + rand + .10 * Math.max(0, v - .75) && u < bis && v > .02 + rand + .30 * auf(.12, -.06, u)) return { c: (t, q) => { const a = zahl(m1), b = zahl(m2); return a.map((x, i) => mi(x, b[i], p.w)); }, b: .34, l: .7, heb: .02 };
+  const r = alt.farbe.call(this, p); return u > -.22 && u < 0 && p.s < .66 && v > -.2 ? { ...(r.c ? r : { c: r }), l: .7, b: .38 } : r;
+};
+/* Möwen. Maße der Kette in Einheiten der Lachmöwe, k: hals (Fülle), flach (niedriger Scheitel der Großmöwen), kopf (Größe) */
+function moewe(alt, kleid, X, k = {}) {
+  const m = alt.offen.arm / 14, W0 = alt.fluegel, h = W0.hoehe, S = alt.schwanz, hals = k.hals ?? 1, kopf = k.kopf ?? 1, flach = k.flach ?? 0, mal = K => K.map(p => [p[0] * m, p[1] * m, ...(p[2] === undefined ? [] : [p[2] * m]), ...(p[3] === undefined ? [] : [p[3]])]);
+  /* Der Nacken läuft schräg und voll in den Rücken, die Brust ist rund */
+  const W = { ...W0, schulter: [7.3 * m, 14.9 * m], spitze: [W0.spitze[0] - h * .12, W0.spitze[1] - h * .10], hoehe: h * 1.02, ende: .07, bogen: .035 };
+  const bein = [-.2, 8.8], land = [[-10.6, 9.4], [-7.8, 9.9], [-3.4, 10.8], [1.3, 12.2], [5.4, 14.6], [7.1, 18.1], [7.8, 21.1], [9.4, 23.2]];
+  const M1 = k.mantel || ["#a6aeb4", "#afb7bc"];
+  return { kette: mal([[-11, 12.9, 1.2, 1.2], [-8, 12.4, 2.7, 1.15], [-3.5, 11.9, 4.1, 1.1], [1.5, 12.1, 4.8, 1.05], [5.7, 13.8, 4.35, 1.0], [7.5, 17, 3.35 * hals, .98], [8.4, 19.9, 2.65 * hals, .97], [10.0, 21.9, 2.5 * kopf, .92]]),
+    plus: mal([[11.5, 21.7 - flach * .2, 0, 1.9 + flach * .3, 1.65 - flach * .2, 1.4, 1]]).map(p => [p[0], p[1], 0, p[3] * 1, 1.65 * m, 1.4 * m, 1 * m]),
+    farbe: weiss(mantel(alt, W, M1)),
+    auge: { r: alt.auge.r * (alt.kapuze && alt.auge.pupille === undefined ? 1.15 : k.auge ?? 1.2) },
+    fluegel: { schulter: W.schulter, spitze: W.spitze, hoehe: W.hoehe, ende: W.ende, bogen: W.bogen },
+    schwanz: { ort: [S.ort[0], S.ort[1] + h * .09], winkel: 1, breite: S.breite * 1.2 },
     offen: spitzig(alt, [1.13, 1.03, .99, .96, .95], 1.3),
+    haltungen: { land: { kette: mal(land) } },
     bein: { flug: [-1, .75] },
     d3: { gleiten: .35, wesen: { gewichte: { gruendeln: 0, tauchen: 0, schwimmen: 5, picken: 1.4, rufen: .9, schwanzwackeln: .4 }, ruf: 4, schnabelruf: .6, schlag: alt.laenge > 50 ? 2.6 : 3.2, vform: .12 } } };
 }
-function seeschwalbe(alt) {
-  const m = alt.offen.arm / 13, d = 1.8 * m, W = alt.fluegel, h = W.hoehe, S = alt.schwanz, runter = p => p && p.length ? [p[0], p[1] - d, ...p.slice(2)] : p, H = {};
+/* Unterseite der Flügel heller und kühler, sie liegt im Schatten und wirkt sonst braun */
+const unten = f => (g, i, n, seite) => { const r = f(g, i, n, seite); if (seite !== "u") return r; const hell = c => typeof c === "function" ? (t, q) => hell(c(t, q)) : (() => { const x = zahl(c); return Math.min(...x) < .4 ? x : kuehl(x.map(y => Math.min(1, y * 1.09))); })(); return r.c ? { ...r, c: hell(r.c) } : { c: hell(r) }; };
+/* Schirmfedern mit breitem weißem Ende: der weiße Halbmond vor den schwarzen Spitzen */
+const halbmond = (alt, c) => (g, i, n, seite) => { if (seite !== "u" && g === "TF") return { c: t => t > .80 ? "#e9e9e8" : c }; if (seite !== "u" && g === "AS") return { c: t => t > .93 ? "#e9e9e8" : c }; return alt.schwinge(g, i, n, seite); };
+/* Winterkleid: feine graubraune Striche auf weißem Kopf, dichter um Auge und Nacken */
+const gestrichelt = f => function (p) { const r = f.call(this, p); if (p.s < .60 || p.ky < -1.9) return r; const n = .60 + .16 * auf(.2, 1.1, p.kx) + .2 * auf(-.4, -1.6, p.ky); return p.w > n ? { c: "#a3988a", b: .15, l: 1, heb: .02 } : { c: kuehl("#e9e8e5"), b: .32, l: 1 }; };
+const grossmoewe = (farben, k = {}) => (alt, kleid, X) => { const g = moewe(alt, kleid, X, { mantel: farben, auge: 1.45, ...k }); return { ...g, ...(kleid ? { farbe: gestrichelt(g.farbe) } : {}), schwinge: unten(halbmond(alt, farben[0])) }; };
+function seeschwalbe(alt, kleid, X, k = {}) {
+  const m = alt.offen.arm / 13, d = 1.8 * m, W0 = alt.fluegel, h = W0.hoehe, S = alt.schwanz, runter = p => p && p.length ? [p[0], p[1] - d, ...p.slice(2)] : p, H = {}, M1 = k.mantel || ["#a3abb1", "#aeb5ba"];
   for (const [n, x] of Object.entries(alt.haltungen)) H[n] = x.kette ? { ...x, kette: x.kette.map(runter) } : x;
-  /* kurze Beine, schlanker Rumpf, flacher Kopf; Flügel lang über den Gabelschwanz hinaus */
-  return { kette: alt.kette.map((p, i) => [p[0], p[1] - d, p[2] * (i > 0 && i < 6 ? .9 : i >= 6 ? .95 : 1), p[3]]), plus: alt.plus && alt.plus.map(runter), haltungen: H,
-    farbe(p) { return alt.farbe.call(this, { ...p, y: p.y + d }); },
-    fluegel: { schulter: [W.schulter[0], W.schulter[1] - d], spitze: [W.spitze[0] * 1.14, W.spitze[1] - d - h * .15], hoehe: h * .9, ende: .06, bogen: .025 },
-    schwanz: { ort: [S.ort[0], S.ort[1] - d - h * .12], winkel: -2, breite: S.breite * 1.2 },
+  const W = { ...W0, schulter: [W0.schulter[0] + .3 * m, W0.schulter[1] - d + .2 * m], spitze: [W0.spitze[0] * 1.14, W0.spitze[1] - d - h * .22], hoehe: h * .98, ende: .13, bogen: .01 };
+  const gefieder = { farbe(p) { return alt.farbe.call(this, { ...p, y: p.y + d }); } };
+  /* kurze Beine, schlanker Rumpf, flacher Kopf; Nacken läuft in den Rücken; Flügel lang über den Gabelschwanz hinaus */
+  return { kette: alt.kette.map((p, i) => [p[0] - (i === 5 ? .5 * m : i === 6 ? .3 * m : 0), p[1] - d - (i >= 6 ? .5 * m : 0), p[2] * (i > 0 && i < 5 ? .92 : i === 5 ? 1.12 : i === 6 ? 1.05 : .95), p[3]]), plus: alt.plus && alt.plus.map(p => { const q = runter(p); q[1] -= .5 * m; return q; }), haltungen: H,
+    farbe: weiss(mantel(gefieder, W, M1, -.01, .75)),
+    fluegel: { schulter: W.schulter, spitze: W.spitze, hoehe: W.hoehe, ende: W.ende, bogen: W.bogen },
+    schwanz: { ort: [S.ort[0], S.ort[1] - d - h * .01], winkel: 0, breite: S.breite * 1.2 },
     offen: { ...spitzig(alt, [1.14, 1.02, 1, .96, .95], 1.3), ort: [alt.offen.ort[0], alt.offen.ort[1] - d, alt.offen.ort[2]] },
-    bein: { ort: [alt.bein.ort[0], alt.bein.ort[1] - d, alt.bein.ort[2]], lauf: alt.bein.lauf * .8, flug: [-1, .8] }, auge: { r: alt.auge.r * 1.18 },
+    bein: { ort: [alt.bein.ort[0], alt.bein.ort[1] - d, alt.bein.ort[2]], lauf: alt.bein.lauf * .8, flug: [-1, .8] }, auge: { r: alt.auge.r * 1.18 }, schwinge: unten((...a) => alt.schwinge(...a)),
     d3: { gleiten: .15, wesen: { gewichte: { schreiten: .5, picken: .2, lauern: 0, putzen: 1.5, rufen: 1.2 }, ruf: 3, schnabelruf: .6, schlag: 3.2, schritt: .45, vform: .1 } } };
 }
 const reiher = () => ({ d3: { gleiten: .35, wesen: { gewichte: { lauern: 4.5, schreiten: 2.2, picken: .8, rufen: .2 }, schrittdauer: .55, schritt: .7, ruf: 1, schlag: 2 } } });
+/* Kurzer Schwanz, der unter den Flügelspitzen verschwindet */
+const kurzschwanz = (alt, f = .78) => ({ laengen: alt.schwanz.laengen.map(v => v * f), breite: alt.schwanz.breite * 1.1 });
 /* Störche klappern statt zu rufen, lauern nicht, sondern schreiten suchend */
-const storch = () => ({ d3: { wesen: { gewichte: { schreiten: 4.5, picken: 3, lauern: 0, rufen: .6 }, schrittdauer: .45, ruf: 9, schnabelruf: .18, schlag: 2, vform: .05 } } });
-module.exports = { imFluegel, unterlegt, spitzig, moewe, seeschwalbe, reiher, storch };
+const storch = () => ({ d3: { bau: "steher", wesen: { gewichte: { schreiten: 4.5, picken: 3, lauern: 0, rufen: .6 }, schrittdauer: .45, ruf: 9, schnabelruf: .18, schlag: 2, vform: .05 } } });
+module.exports = { imFluegel, unterlegt, spitzig, kuehl, weiss, mantel, grossmoewe, halbmond, unten, kurzschwanz, moewe, seeschwalbe, reiher, storch };
