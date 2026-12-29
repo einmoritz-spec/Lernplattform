@@ -70,7 +70,7 @@ window.Sammlung = (() => {
     const b = s.offsetWidth, h = s.offsetHeight, x = Math.max(10, Math.min(innerWidth - b - 10, t.x - b / 2)), oben = t.y - h - 12, unten = Math.min(innerHeight - h - 10, (t.u || t.y + 34) + 10);
     /* über der Art, sonst darunter: nie über Suche, Symbolen oder Karten, wenn es sich vermeiden lässt */
     const frei = y => [0, .5, 1].every(i => [2, h - 2].every(j => !document.elementFromPoint(Math.min(x + b * i, innerWidth - 1), y + j)?.closest(KNOPF))), y = oben > 8 && (frei(oben) || !frei(unten)) ? oben : unten;
-    s.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`; s.style.pointerEvents = ""; requestAnimationFrame(() => s.classList.add("an")); uhr = setTimeout(weg, neu ? 5200 : 3400);
+    s.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`; /* wer schnell mehrere Blumen antippt, soll nicht aus Versehen das Schild treffen */ setTimeout(() => { s.style.pointerEvents = ""; }, 600); requestAnimationFrame(() => s.classList.add("an")); uhr = setTimeout(weg, neu ? 5200 : 3400);
   }
   addEventListener("scroll", () => weg(), { passive: true }); addEventListener("hashchange", () => { weg(true); document.documentElement.classList.remove("sm-hand"); zu(); }); addEventListener("resize", () => weg(true));
 
