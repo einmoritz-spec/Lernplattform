@@ -26,7 +26,8 @@ export default (el) => sim(el, {
   zeichne(c, s) {
     const q = bei(s, s.t), e = fahrt(s).ende, x0 = 20, L = c.b - 40, x = x0 + (q.weg / 200) * L;
     c.linie(x0, 46, x0 + L, 46, c.F.linie, 4);
-    const rot = s.t > 0 && q.weg > 99 && q.v < 0.05;
+    // rot vom Beginn des Bremsens bis zum Ende der Wartezeit
+    const t0 = AN + fahrt(s).teile[1][0], rot = s.t >= t0 && s.t < t0 + AN + s.p;
     c.linie(x0 + L / 2, 46, x0 + L / 2, 24, c.F.text, 2); c.kreis(x0 + L / 2, 18, 7, rot ? c.F.rot : c.F.gruen);
     c.kreis(x, 46, 9, c.F.violett);
     c.text('Start', x0, 68, { aus: 'left', gr: 12 }); c.text('Ampel', x0 + L / 2, 68, { gr: 12 }); c.text('200 m', x0 + L, 68, { aus: 'right', gr: 12 });

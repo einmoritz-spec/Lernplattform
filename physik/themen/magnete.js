@@ -4,12 +4,13 @@ const zwei = (a, b, c, d) => ({ svg: `<svg viewBox="0 0 360 70">${stab(30, 18, a
 const nadelbild = { svg: `<svg viewBox="0 0 360 170">${stab(120, 68, 'N', 'S')}<path d="M110 62C40 -5 320 -5 250 62" fill="none" stroke="var(--grau)" stroke-width="2"/><path d="M110 108C40 175 320 175 250 108" fill="none" stroke="var(--grau)" stroke-width="2"/><path d="M190 12l-12 -1m12 1l-9 8" stroke="none"/><text x="180" y="40" font-size="20" text-anchor="middle" fill="var(--text)">?</text></svg>`, alt: 'Stabmagnet mit dem Nordpol links und dem Südpol rechts, oben und unten eine Feldlinie vom einen zum anderen Ende' };
 
 export default {
-  einstieg: 'Eine Büroklammer springt an den Magneten, noch bevor er sie berührt. Ein Geldstück aus Kupfer bleibt dagegen einfach liegen.',
+  einstieg: 'Eine Büroklammer springt an den Magneten, noch bevor er sie berührt. Ein Stück Kupferdraht bleibt dagegen einfach liegen.',
   abschnitte: [
     { titel: 'Was ein Magnet anzieht', teile: [
       'Ein **Magnet**, der seine Kraft dauerhaft behält, heißt **Dauermagnet**. Er zieht Körper aus **Eisen**, **Nickel** und **Cobalt** an, auch viele Stahlsorten, denn Stahl besteht vor allem aus Eisen. Diese Stoffe heißen **ferromagnetisch** oder einfach **magnetisierbar**.',
-      { art: 'tabelle', kopf: ['wird angezogen', 'wird nicht angezogen'], zeilen: [['Eisennagel', 'Kupfermünze'], ['Büroklammer aus Stahl', 'Alufolie'], ['Nickelblech', 'Holz, Glas, Kunststoff'], ['Kühlschranktür aus Stahlblech', 'Gold und Silber']] },
+      { art: 'tabelle', kopf: ['wird angezogen', 'wird nicht angezogen'], zeilen: [['Eisennagel', 'Kupferdraht'], ['Büroklammer aus Stahl', 'Alufolie'], ['Nickelblech', 'Holz, Glas, Kunststoff'], ['Kühlschranktür aus Stahlblech', 'Gold und Silber']] },
       { art: 'irrtum', falsch: 'Magnete ziehen alle Metalle an.', richtig: 'Nur wenige Metalle werden angezogen. Aluminium, Kupfer, Gold und viele Edelstahlsorten nicht.' },
+      'Die kupferfarbenen 1-, 2- und 5-Cent-Münzen haften trotzdem: Sie bestehen aus Stahl und haben nur außen eine Schicht Kupfer.',
       'Die magnetische Kraft wirkt durch Papier, Glas, Holz und Wasser hindurch. Der Magnet zieht das Eisen an, und das Eisen zieht den Magneten genauso stark an.',
     ] },
     { titel: 'Nordpol und Südpol', teile: [
@@ -84,7 +85,7 @@ export default {
       schwer: [
         { art: 'offen', frage: 'An einem Magneten hängt eine Kette aus drei Büroklammern, ohne dass sie ineinander stecken. Erkläre das.', muster: 'Im Feld des Magneten richten sich die Elementarmagnete der ersten Klammer aus. Sie wird selbst zum Magneten und zieht die nächste an, diese die dritte.', punkte: ['Klammern werden magnetisiert', 'Elementarmagnete richten sich aus', 'jede zieht die nächste an'] },
         { frage: 'Ein Nordpol wird an das linke Ende eines unmagnetischen Nagels gehalten. Welcher Pol entsteht dort im Nagel?', richtig: 'ein Südpol', falsch: ['ein Nordpol', 'gar keiner'], erkl: 'Deshalb wird Eisen von beiden Polen angezogen.' },
-        { frage: 'Zwei gleiche Stricknadeln, nur eine ist magnetisch. Du hast sonst nichts. Wie findest du sie?', richtig: 'Mit dem Ende der einen die Mitte der anderen berühren: Zieht es an, ist diese erste die magnetische.', falsch: ['Die Enden aneinanderhalten: Die angezogene ist der Magnet.', 'Die schwerere ist der Magnet.'], tipp: 'Wie stark ist ein Magnet in der Mitte?' },
+        { frage: 'Zwei gleiche Stricknadeln, nur eine ist magnetisch. Du hast sonst nichts. Wie findest du sie?', richtig: 'Mit dem Ende der einen die Mitte der anderen berühren: Zieht es an, ist diese erste die magnetische.', falsch: ['Die beiden Enden aneinanderhalten: Die Nadel, die angezogen wird, ist der Magnet.', 'Beide in der Hand wiegen: Die etwas schwerere der beiden Nadeln ist der Magnet.'], tipp: 'Wie stark ist ein Magnet in der Mitte?' },
         { art: 'offen', frage: 'Warum verliert ein Magnet an Stärke, wenn man ihn oft auf den Boden fallen lässt?', muster: 'Durch die Stöße geraten die ausgerichteten Elementarmagnete wieder durcheinander. Ihre Wirkungen heben sich dann teilweise auf.', punkte: ['Erschütterung', 'Elementarmagnete durcheinander', 'schwächeres Feld'] },
       ] },
     { id: 'feld', titel: 'Magnetfeld und Feldlinien', text: 'Feldlinienbilder lesen',
@@ -107,7 +108,7 @@ export default {
         { art: 'offen', frage: 'Beschreibe, wie sich das Feld zwischen zwei Nordpolen von dem zwischen Nord- und Südpol unterscheidet.', muster: 'Zwischen Nord- und Südpol laufen die Linien von einem zum anderen, die Magnete ziehen sich an. Zwischen zwei Nordpolen biegen die Linien zur Seite ab und weichen sich aus, in der Mitte ist das Feld sehr schwach, die Magnete stoßen sich ab.', punkte: ['N und S: Linien verbinden', 'N und N: Linien weichen aus', 'schwache Stelle in der Mitte', 'Anziehung und Abstoßung'] },
         { frage: 'Warum ordnen sich Eisenfeilspäne entlang der Feldlinien, Kupferspäne aber nicht?', richtig: 'Die Eisenspäne werden selbst zu kleinen Magneten, Kupfer nicht.', falsch: ['Kupferspäne sind zu schwer.', 'Feldlinien gehen nicht durch Kupfer.'] },
         { frage: 'Ein Kompass liegt an einer Stelle zwischen zwei Magneten. Kann die Nadel dort zwei Richtungen gleichzeitig zeigen?', richtig: 'Nein, die Wirkungen beider Magnete ergeben zusammen eine Richtung.', falsch: ['Ja, jeder Magnet hat seine eigenen Linien, die sich kreuzen.', 'Ja, die Nadel bricht in zwei Teile.'] },
-        { frage: 'Welche Aussage über das Feldlinienmodell stimmt?', richtig: 'Es zeigt Richtung und Stärke des Feldes, obwohl es die Linien nicht wirklich gibt.', falsch: ['Die Linien sind dünne Fäden um den Magneten.', 'Außerhalb der gezeichneten Linien wirkt der Magnet nicht.'] },
+        { frage: 'Welche Aussage über das Feldlinienmodell stimmt?', richtig: 'Es zeigt Richtung und Stärke des Feldes, obwohl es die Linien nicht wirklich gibt.', falsch: ['Die Linien sind dünne, unsichtbare Fäden, die rings um den Magneten gespannt sind.', 'Außerhalb der gezeichneten Linien wirkt der Magnet nicht.'] },
       ] },
   ],
 };

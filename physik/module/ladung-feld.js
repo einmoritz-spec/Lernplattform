@@ -52,6 +52,8 @@ export default (el) => sim(el, {
     if (s.linien) {
       if (L.g) { for (let i = -4; i <= 4; i++) zeig(linie(L, (i * L.w) / 4.5, -L.g + 5, 1, c.b, c.h), 1); }
       else for (const [qx, qy, q] of L.q) if (q > 0) for (let k = 0; k < 12; k++) { const a = ((k + (s.anordnung === 'gleich' ? 0.5 : 0)) * Math.PI) / 6; zeig(linie(L, qx + 14 * Math.cos(a), qy + 14 * Math.sin(a), 1, c.b, c.h), 1); }
+      // Linien, die von außerhalb des Bildes an der negativen Ladung enden
+      for (const [qx, qy, q] of L.g ? [] : L.q) if (q < 0) for (let k = 0; k < 12; k++) { const a = (k * Math.PI) / 6, p = linie(L, qx + 14 * Math.cos(a), qy + 14 * Math.sin(a), -1, c.b, c.h), [ex, ey] = p.at(-1); if (Math.abs(ex) > c.b / 2 || Math.abs(ey) > c.h / 2) if (Math.abs(a - Math.PI) > 1.6) zeig(p, -1); }
     }
     if (L.g) for (const [vz, f, z] of [[-1, c.F.rot, '+'], [1, c.F.blau, '−']]) {
       c.kasten(mx - L.w, my + vz * L.g - 6, 2 * L.w, 12, f, { r: 3 });

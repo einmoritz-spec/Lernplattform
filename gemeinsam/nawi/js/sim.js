@@ -10,6 +10,7 @@
 //     schritt: (s, dt) => { s.x += s.v * dt; },
 //     zeichne: (c, s) => { … },                // c: ctx-Helfer (siehe unten), s: alle Werte + s.t
 //     zieh: (s, x, y, art) => { … },           // Finger/Maus auf der Fläche, art: 'an' | 'zieh' | 'ab'
+//     Regler sperren oder setzen: s.regler('v', { wert: 5, aus: true })  (aus: gesperrt)
 //     anzeige: (s) => [['Weg', '12 m']],       // Messwerte unter dem Bild
 //   });
 import { de, icon, txt, $, $$ } from './kern.js';
@@ -53,7 +54,7 @@ export function sim(el, plan) {
       const X = (v) => x + ((v - xMin) / (xMax - xMin)) * b, Y = (v) => y + h - ((v - yMin) / (yMax - yMin)) * h;
       const sch = (sp, n) => { const r = sp / n, e = 10 ** Math.floor(Math.log10(r)); return [1, 2, 5, 10].map((q) => q * e).find((q) => q >= r) || r; };
       const dx = sch(xMax - xMin, Math.max(3, b / 60)), dy = sch(yMax - yMin, Math.max(2, h / 38));
-      for (let v = Math.ceil(xMin / dx) * dx; v <= xMax + 1e-9; v += dx) { c.linie(X(v), y, X(v), y + h, F.fein, 1); c.text(de(v), X(v), Y(Math.max(0, yMin)) + 12, { gr: 11, farbe: F.grau }); }
+      for (let v = Math.ceil(xMin / dx) * dx; v <= xMax + 1e-9; v += dx) { c.linie(X(v), y, X(v), y + h, F.fein, 1); c.text(de(v), X(v), y + h + 12, { gr: 11, farbe: F.grau }); }
       for (let v = Math.ceil(yMin / dy) * dy; v <= yMax + 1e-9; v += dy) { c.linie(x, Y(v), x + b, Y(v), F.fein, 1); if (Math.abs(v) > 1e-9) c.text(de(v), X(Math.max(0, xMin)) - 6, Y(v), { gr: 11, farbe: F.grau, aus: 'right' }); }
       c.linie(x, Y(Math.max(0, yMin)), x + b + 6, Y(Math.max(0, yMin)), F.grau, 1.5); c.linie(X(Math.max(0, xMin)), y + h, X(Math.max(0, xMin)), y - 6, F.grau, 1.5);
       if (xName) c.text(xName, x + b, y + h + 27, { gr: 12, farbe: F.grau, aus: 'right' }); if (yName) c.text(yName, x - 4, y - 14, { gr: 12, farbe: F.grau, aus: 'left' });
@@ -80,6 +81,7 @@ export function sim(el, plan) {
   const halt = () => { laeuft = false; cancelAnimationFrame(uhr); knopf(); };
   const neu = () => { s.t = 0; plan.start?.(s); s.fertig = false; knopf(); zeichne(); };
   s.halt = halt; s.los = an;
+  s.regler = (id, { wert, aus } = {}) => { const e = $(`[data-r="${id}"]`, box); if (wert !== undefined) { s[id] = wert; e.value = wert; } if (aus !== undefined) e.disabled = aus; zahlen(); };
   box.addEventListener('input', (e) => {
     const r = e.target.dataset.r, h = e.target.dataset.h; if (!r && !h) return;
     if (r) s[r] = +e.target.value; else s[h] = e.target.checked;

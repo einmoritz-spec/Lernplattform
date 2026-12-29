@@ -4,7 +4,7 @@ import { de } from '../../gemeinsam/nawi/js/kern.js';
 const ERDE = 20; // waagerechter Anteil des Erdfelds in Mitteleuropa, Mikrotesla
 // Stärke als magnetisches Moment in Am² (typische Beispielwerte), Gegenstand liegt östlich, Nordpol zum Kompass gedreht (nach Westen)
 const DINGE = { magnet: ['kleiner Magnet', 0.1], laut: ['Lautsprecher', 1], handy: ['Handyhülle mit Magnet', 0.3] };
-const winkel = (s) => { const b = (2e-7 * 2 * DINGE[s.ding][1]) / (s.d / 100) ** 3 * 1e6; return (Math.atan2(b, ERDE) * 180) / Math.PI; }; // Ablenkung nach Westen
+const winkel = (s) => { const b = (2e-7 * DINGE[s.ding][1]) / (s.d / 100) ** 3 * 1e6; return (Math.atan2(b, ERDE) * 180) / Math.PI; }; // Ablenkung nach Westen
 
 export default (el) => sim(el, {
   alt: 'Ein Kompass, daneben ein magnetischer Gegenstand. Die Nadel wird umso stärker abgelenkt, je näher er liegt.', hoehe: (b) => Math.min(290, Math.max(240, b * 0.46)),

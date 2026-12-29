@@ -5,9 +5,9 @@ const G = 9.81, A = 0.2, REIB = { keine: 0, wenig: 0.12, viel: 0.5 }; // Bahn y 
 const hoehe = (x) => A * x * x;
 function energie(s) {
   const lage = s.m * G * hoehe(s.x), bew = 0.5 * s.m * (1 + (2 * A * s.x) ** 2) * s.vx * s.vx, ges = s.m * G * s.h;
-  return s.reib === 'keine' ? { ges, lage, bew: Math.max(0, ges - lage), warm: 0 } : { ges, lage, bew: Math.min(bew, ges - lage), warm: Math.max(0, ges - lage - bew) };
+  return s.reib === 'keine' && !s.gebremst ? { ges, lage, bew: Math.max(0, ges - lage), warm: 0 } : { ges, lage, bew: Math.min(bew, ges - lage), warm: Math.max(0, ges - lage - bew) };
 }
-const start = (s) => { s.x = -Math.sqrt(s.h / A); s.vx = 0; };
+const start = (s) => { s.x = -Math.sqrt(s.h / A); s.vx = 0; s.gebremst = false; }; // gebremst: seit dem Start lief der Wagen mit Reibung, die Wärme bleibt
 export default (el) => sim(el, {
   alt: 'Ein Wagen rollt in einer Mulde hin und her. Balken zeigen die Energieformen.', hoehe: 370, lauf: true,
   wahl: [{ id: 'reib', name: 'Reibung', werte: { keine: 'Keine', wenig: 'Wenig', viel: 'Viel' }, wert: 'keine' }],
@@ -15,6 +15,7 @@ export default (el) => sim(el, {
   start,
   geaendert: (s, id) => { if (id !== 'reib') { s.halt(); s.t = 0; start(s); } },
   schritt: (s, dt) => {
+    if (s.reib !== 'keine') s.gebremst = true;
     for (let i = 0, d = dt / 200; i < 200; i++) {
       const y1 = 2 * A * s.x;
       s.vx += (-(y1 * (G + 2 * A * s.vx * s.vx)) / (1 + y1 * y1) - REIB[s.reib] * s.vx) * d;

@@ -77,8 +77,8 @@ export default {
       ],
       mittel: [
         { frage: 'Wer ist schneller: A mit 10 m/s oder B mit 30 km/h?', richtig: 'A', falsch: ['B', 'beide gleich'], warum: { B: 'Vergleiche in derselben Einheit: 10 m/s sind 36 km/h.' } },
-        { frage: 'Zwei Kinder laufen 50 m. Ali braucht 9 s, Ben 10 s. Wer ist schneller?', richtig: 'Ali, weil er für denselben Weg weniger Zeit braucht', falsch: ['Ben, weil seine Zahl größer ist', 'beide, weil der Weg gleich ist'] },
-        { frage: 'Ein Auto und ein Rad fahren 10 Minuten lang. Wer war schneller?', richtig: 'wer in dieser Zeit den längeren Weg schafft', falsch: ['wer die kürzere Zeit hat', 'das lässt sich nie sagen'] },
+        { frage: 'Zwei Kinder laufen 50 m. Ali braucht 9 s, Ben 10 s. Wer ist schneller?', richtig: 'Ali, weil er für denselben Weg weniger Zeit braucht', falsch: ['Ben, weil seine Zahl größer ist und eine größere Zahl mehr Tempo bedeutet', 'beide, weil der Weg gleich ist'] },
+        { frage: 'Ein Auto und ein Rad fahren 10 Minuten lang. Wer war schneller?', richtig: 'wer in dieser Zeit den längeren Weg schafft', falsch: ['wer die kürzere Zeit hat', 'das lässt sich nur sagen, wenn beide denselben Weg fahren'] },
         { art: 'reihenfolge', frage: 'Ordne von langsam nach schnell.', folge: ['Fußgänger', 'Radfahrerin', 'Auto in der Stadt', 'ICE auf Schnellstrecke', 'Schall in Luft'] },
         { art: 'luecken', frage: 'Setze ein.', text: 'Bei einer {gleichförmigen} Bewegung legt ein Körper in gleichen Zeiten {gleiche} Wege zurück.', dazu: ['ungleichförmigen', 'verschiedene'] },
         { frage: 'Welche Bahn beschreibt ein schräg geworfener Ball?', richtig: 'eine gekrümmte Linie', falsch: ['eine gerade Linie', 'einen vollen Kreis'] },
@@ -86,10 +86,10 @@ export default {
       schwer: [
         { art: 'offen', frage: 'Tina sagt: „Die Fahrerin im Auto bewegt sich.“ Max sagt: „Sie bewegt sich nicht.“ Wie können beide recht haben?', muster: 'Gegenüber der Straße bewegt sie sich, weil sich ihr Ort dort ändert. Gegenüber dem Auto ruht sie. Man muss den Bezugspunkt nennen.', punkte: ['gegenüber der Straße bewegt', 'gegenüber dem Auto in Ruhe', 'Bezugspunkt nennen'] },
         { art: 'zahl', frage: 'Ein Auto fährt mit 50 km/h. Die Reaktionszeit ist 1 s. Wie weit fährt es, bevor die Bremse wirkt? Runde auf ganze Meter.', wert: 14, einheit: 'm', tol: 0.03, fallen: [{ wert: 50, hinweis: 'Rechne erst km/h in m/s um.' }], weg: ['$50 : 3{,}6 \\approx 13{,}9$, also rund 14 m/s', 'In 1 s sind das rund 14 m.'] },
-        { frage: 'Ein Kind rennt zwischen parkenden Autos auf die Straße, das Auto ist noch 10 m entfernt und fährt 50 km/h, Reaktionszeit 1 s. Was ist richtig?', richtig: 'Das Auto erreicht die Stelle, bevor die Bremse überhaupt wirkt.', falsch: ['Das Auto steht noch rechtzeitig.', 'Die Reaktionszeit verkürzt den Weg.'] },
+        { frage: 'Ein Kind rennt zwischen parkenden Autos auf die Straße, das Auto ist noch 10 m entfernt und fährt 50 km/h, Reaktionszeit 1 s. Was ist richtig?', richtig: 'Das Auto erreicht die Stelle, bevor die Bremse überhaupt wirkt.', falsch: ['Das Auto steht noch rechtzeitig, weil in der Reaktionszeit schon gebremst wird.', 'Die Reaktionszeit verkürzt den Weg.'] },
         { frage: 'Du fährst den Hinweg mit 20 km/h und denselben Weg zurück mit 10 km/h. Die Durchschnittsgeschwindigkeit ist …', richtig: 'kleiner als 15 km/h', falsch: ['genau 15 km/h', 'größer als 15 km/h'], erkl: 'Die langsame Rückfahrt dauert doppelt so lange und zählt deshalb mehr.' },
         { art: 'offen', frage: 'Begründe eine Verhaltensregel für Radfahrende mit dem Weg während der Reaktionszeit.', muster: 'Zum Beispiel Abstand halten: Bremst vorn jemand, fahre ich während der Reaktionszeit ungebremst weiter, bei 5 m/s etwa 5 m. Diesen Abstand brauche ich mindestens.', punkte: ['eine Regel', 'Weg in der Reaktionszeit', 'Zahlenbeispiel oder Folge'] },
-        { frage: 'Ein Sprinter läuft 100 m in 10 s. War er die ganze Zeit 10 m/s schnell?', richtig: 'Nein, am Start war er langsamer und später schneller als 10 m/s.', falsch: ['Ja, 100 : 10 = 10.', 'Nein, er war immer schneller als 10 m/s.'] },
+        { frage: 'Ein Sprinter läuft 100 m in 10 s. War er die ganze Zeit 10 m/s schnell?', richtig: 'Nein, am Start war er langsamer und später schneller als 10 m/s.', falsch: ['Ja, denn 100 m : 10 s sind 10 m/s, also zeigt das sein Tempo in jedem Augenblick.', 'Nein, er war immer schneller als 10 m/s.'] },
       ] },
   ],
 };

@@ -1,0 +1,131 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+
+const DIODE = `<svg viewBox="0 0 360 150" font-size="14" fill="var(--text)"><path d="M40 60H150M210 60H320" stroke="var(--text)" stroke-width="2.5"/><path d="M150 32V88L210 60Z" fill="var(--z-metall)" stroke="var(--text)" stroke-width="2.5"/><path d="M210 32V88" stroke="var(--text)" stroke-width="3.5"/><path d="M52 34H110" stroke="var(--z-orange)" stroke-width="3"/><path d="M118 34L104 28V40Z" fill="var(--z-orange)"/><text x="84" y="18" text-anchor="middle" fill="var(--z-orange)">Strom I</text><text x="90" y="88" text-anchor="middle">Anode</text><text x="90" y="108" text-anchor="middle">p-Seite</text><text x="272" y="88" text-anchor="middle">Kathode</text><text x="272" y="108" text-anchor="middle">n-Seite</text><text x="180" y="138" text-anchor="middle">Durchlass: Pluspol an der Anode</text></svg>`;
+
+export default {
+  einstieg: 'Eine LED-Lampe leuchtet nur, wenn der Strom in der richtigen Richtung durch ihre Leuchtdioden fließt. In solchen Bauteilen und in jedem Computerchip stecken Halbleiter.',
+  abschnitte: [
+    { titel: 'Wie ein Stoff den Strom leitet', teile: [
+      'Ein elektrischer Strom ist die gerichtete Bewegung von Ladungsträgern. Das **Leitungsmodell** erklärt die Leitfähigkeit mit zwei Fragen: Wie viele bewegliche Ladungsträger gibt es, und wie leicht kommen sie voran?',
+      'In **Metallen** sind sehr viele **freie Elektronen** zwischen den fest sitzenden Atomrümpfen beweglich. Wird das Metall heißer, schwingen die Atomrümpfe stärker und stören die Elektronen mehr. Der Widerstand steigt.',
+      { art: 'tabelle', kopf: ['Stoffe', 'Bewegliche Ladungsträger', 'Beispiele'], zeilen: [['Leiter', 'sehr viele, auch bei Kälte', 'Kupfer, Aluminium, Eisen'], ['Halbleiter', 'wenige, ihre Zahl hängt stark von Temperatur, Licht und Zusätzen ab', 'Silicium, Germanium'], ['Isolatoren', 'fast keine', 'Glas, Porzellan, Gummi']] },
+    ] },
+    { titel: 'Reine Halbleiter', teile: [
+      'Ein **Silicium**atom hat vier Außenelektronen. Im Kristall teilt es sich mit jedem seiner vier Nachbarn ein Elektronenpaar. Bei sehr tiefer Temperatur sind alle Elektronen in diesen Bindungen fest, der Kristall leitet nicht.',
+      'Durch Wärme oder Licht werden einige Bindungen aufgebrochen. Das freie Elektron hinterlässt eine Lücke, die **Loch** heißt. Ein Nachbarelektron kann in das Loch springen, dadurch wandert das Loch weiter. Es verhält sich wie eine bewegliche positive Ladung.',
+      { art: 'merke', text: '**Eigenleitung:** In einem reinen Halbleiter entstehen Elektronen und Löcher immer paarweise. An einer Spannung wandern die Elektronen zum Pluspol, die Löcher zum Minuspol. Je wärmer, desto mehr Paare, desto kleiner der Widerstand.' },
+      { art: 'modul', laden: () => import('../module/halbleiter-gitter.js'), titel: 'Blick ins Kristallgitter', text: 'Erhöhe die Temperatur beim reinen Silicium. Wähle dann eine Dotierung und vergleiche, welche Ladungsträger in der Überzahl sind.' },
+      'Ein **Heißleiter** (NTC-Widerstand) nutzt das zur Temperaturmessung. Ein **Fotowiderstand** leitet bei Licht besser, weil das Licht zusätzliche Ladungsträger freisetzt. Er schaltet zum Beispiel Lampen bei Dämmerung ein.',
+      { art: 'irrtum', falsch: 'Alle elektrischen Leiter haben bei höherer Temperatur einen größeren Widerstand.', richtig: 'Bei Metallen ist das so. Beim Halbleiter nimmt der Widerstand ab, weil die Zahl der Ladungsträger stark wächst.' },
+    ] },
+    { titel: 'Dotieren', teile: [
+      'Beim **Dotieren** ersetzt man sehr wenige Siliciumatome durch Fremdatome. Schon ein Fremdatom auf eine Million Siliciumatome erhöht die Leitfähigkeit enorm.',
+      { art: 'tabelle', kopf: ['', 'n-Halbleiter', 'p-Halbleiter'], zeilen: [['Fremdatom', 'fünf Außenelektronen, z. B. Phosphor', 'drei Außenelektronen, z. B. Bor'], ['Folge', 'ein Elektron wird nicht gebraucht und ist frei', 'ein Elektron fehlt, es entsteht ein Loch'], ['Mehrheit', 'Elektronen (negativ)', 'Löcher (positiv)']] },
+      { art: 'merke', text: 'Auch dotierte Halbleiter sind als Ganzes elektrisch neutral. Jedes Fremdatom bringt genauso viele Protonen wie Elektronen mit.' },
+    ] },
+    { titel: 'p-n-Übergang und Diode', teile: [
+      'Grenzen ein p-Gebiet und ein n-Gebiet aneinander, wandern Elektronen aus dem n-Gebiet hinüber und füllen dort Löcher. Nahe der Grenze gibt es dann kaum noch bewegliche Ladungsträger. Diese Zone heißt **Grenzschicht**.',
+      'Zurück bleiben ortsfeste geladene Atomrümpfe: auf der n-Seite positive, auf der p-Seite negative. Ihr elektrisches Feld verhindert, dass noch mehr Elektronen hinüberwandern.',
+      'Ein Bauteil mit einem solchen Übergang heißt **Diode**.',
+      { art: 'liste', punkte: ['**Durchlassrichtung:** Pluspol an der p-Seite. Die Ladungsträger werden in die Grenzschicht gedrängt, sie wird schmal. Bei Silicium fließt ab etwa 0,6 V bis 0,7 V ein deutlicher Strom.', '**Sperrrichtung:** Pluspol an der n-Seite. Die Ladungsträger werden von der Grenze weggezogen, sie wird breit. Es fließt fast kein Strom.'] },
+      { art: 'bild', svg: DIODE, breit: 440, alt: 'Schaltzeichen der Diode: ein Dreieck, dessen Spitze gegen einen Strich zeigt. Links Anode, rechts Kathode.', unterschrift: 'Das Schaltzeichen zeigt wie ein Pfeil in die technische Stromrichtung beim Durchlass' },
+      { art: 'modul', laden: () => import('../module/halbleiter-diode.js'), titel: 'Diode mit veränderbarer Spannung', text: 'Schiebe die Spannung von negativen zu positiven Werten. Beobachte die Grenzschicht und die Kennlinie.' },
+      'Weil eine Diode den Strom nur in einer Richtung durchlässt, kann sie aus Wechselstrom Gleichstrom machen. So eine Schaltung heißt **Gleichrichter** und steckt in jedem Ladegerät.',
+    ] },
+    { titel: 'Leuchtdiode und Solarzelle', teile: [
+      'In einer **Leuchtdiode** (LED) treffen in Durchlassrichtung Elektronen und Löcher an der Grenzschicht zusammen. Dabei wird Energie als Licht abgegeben. Die Farbe hängt vom Halbleitermaterial ab. Eine LED braucht meist einen **Vorwiderstand**, der die Stromstärke begrenzt.',
+      { art: 'tabelle', kopf: ['Lampen mit ähnlicher Helligkeit', 'Glühlampe', 'LED-Lampe'], zeilen: [['Leistung', 'etwa 60 W', 'etwa 8 W'], ['Lebensdauer', 'etwa 1000 Stunden', 'oft 15 000 Stunden und mehr'], ['Was aus der Energie wird', 'fast nur Wärme', 'ein viel größerer Teil Licht'], ['Entsorgung', 'Restmüll', 'Elektroschrott']], titel: 'Nachhaltigkeit' },
+      'Eine **Solarzelle** ist eine großflächige Diode mit sehr dünner oberer Schicht. Licht setzt an der Grenzschicht Elektron-Loch-Paare frei. Das Feld der Grenzschicht trennt sie: Elektronen kommen auf die n-Seite, Löcher auf die p-Seite. Die n-Seite wird zum Minuspol, die p-Seite zum Pluspol.',
+      'Eine Siliciumzelle liefert etwa 0,5 V bis 0,6 V. Für höhere Spannungen schaltet man viele Zellen in Reihe zu einem **Modul**. Der **Wirkungsgrad** sagt, welcher Anteil der Strahlungsenergie zu elektrischer Energie wird. Heutige Module erreichen etwa 20 %.',
+      { art: 'modul', laden: () => import('../module/halbleiter-solar.js'), titel: 'Wie viel Fläche braucht Solarstrom?', text: 'Stelle den Jahresbedarf eines Haushalts ein und verändere Wirkungsgrad und Einstrahlung. Jedes Feld ist ein Quadratmeter.' },
+      { art: 'mehr', titel: 'Und für ein ganzes Land?', teile: [
+        'Deutschland braucht im Jahr rund 500 Milliarden kWh elektrische Energie. Ein Quadratmeter Modul liefert bei 1000 kWh Einstrahlung und 20 % Wirkungsgrad etwa 200 kWh im Jahr. Rechnerisch wären das 2,5 Milliarden m², also 2500 km² Modulfläche, ungefähr 0,7 % der Landesfläche.',
+        'Die Rechnung ist sehr vereinfacht: Sie lässt die Abstände zwischen Modulreihen weg und auch, dass die Sonne nachts und im Winter wenig liefert. Dafür braucht man Speicher und andere Quellen.',
+      ] },
+    ] },
+  ],
+  versuche: [
+    { titel: 'Kennlinie einer Leuchtdiode', frage: 'Wie hängt die Stromstärke in einer LED von der Spannung ab?',
+      material: ['rote Leuchtdiode', 'Widerstand 330 Ω', 'regelbares Netzgerät für Gleichspannung', 'Spannungsmessgerät und Strommessgerät', 'Kabel oder Steckbrett'],
+      sicherheit: 'Nie ohne Vorwiderstand anschließen. Höchstens 6 V in Durchlassrichtung und 4 V in Sperrrichtung einstellen.',
+      schritte: ['Schalte Netzgerät, Strommessgerät, Widerstand und LED in Reihe. Das lange Bein der LED (Anode) zeigt zum Pluspol.', 'Schließe das Spannungsmessgerät parallel zur LED an.', 'Erhöhe die Spannung des Netzgeräts in kleinen Schritten und notiere Spannung an der LED und Stromstärke.', 'Pole die LED um und wiederhole einige Werte bis 4 V.', 'Zeichne die Stromstärke über der Spannung an der LED auf.'],
+      beobachtung: 'Unterhalb von etwa 1,5 V misst man praktisch keinen Strom und die LED bleibt dunkel. Darüber steigt die Stromstärke steil an, während sich die Spannung an der LED nur noch wenig ändert. Umgepolt fließt kein messbarer Strom.',
+      auswertung: ['Die Kennlinie ist keine Gerade, für die LED gilt das ohmsche Gesetz nicht. Sie leitet nur in einer Richtung und erst oberhalb einer Schwellenspannung.'] },
+    { titel: 'Widerstand, der fühlt', frage: 'Wie reagieren Heißleiter und Fotowiderstand auf ihre Umgebung?',
+      material: ['Heißleiter (NTC)', 'Fotowiderstand (LDR)', 'Vielfachmessgerät als Widerstandsmesser', 'Kabel mit Klemmen'],
+      schritte: ['Schließe den Heißleiter an und lies den Widerstand ab.', 'Halte ihn zwischen den Fingern und beobachte die Anzeige.', 'Schließe den Fotowiderstand an.', 'Miss bei Raumlicht, mit der Hand darüber und dicht unter einer Lampe.'],
+      beobachtung: 'Beim Heißleiter sinkt der Widerstand langsam, während die Finger ihn erwärmen, und steigt danach wieder. Beim Fotowiderstand ist der Widerstand im Dunkeln viel größer als im Hellen. Die Zahlen schwanken mit jeder kleinen Bewegung.',
+      auswertung: ['Wärme und Licht setzen im Halbleiter zusätzliche Ladungsträger frei. Mehr Ladungsträger bedeuten kleineren Widerstand.'] },
+  ],
+  merken: [
+    { titel: 'Leitung', text: 'Metalle leiten mit freien Elektronen, ihr Widerstand steigt beim Erwärmen. Halbleiter leiten mit Elektronen und Löchern, ihr Widerstand sinkt beim Erwärmen und bei Licht.' },
+    { titel: 'Dotieren', text: 'n-Leiter: Fremdatome mit 5 Außenelektronen, Elektronen in der Mehrheit. p-Leiter: Fremdatome mit 3 Außenelektronen, Löcher in der Mehrheit.' },
+    { titel: 'Grenzschicht', text: 'Am p-n-Übergang entsteht eine Zone fast ohne bewegliche Ladungsträger.' },
+    { titel: 'Diode', text: 'Durchlass, wenn die p-Seite am Pluspol liegt. In der anderen Richtung sperrt sie.' },
+    { titel: 'LED und Solarzelle', text: 'Die LED macht aus elektrischer Energie Licht. Die Solarzelle macht aus Licht elektrische Energie.' },
+  ],
+  uebungen: [
+    { id: 'leitung', titel: 'Ladungsträger', text: 'Metalle, reine und dotierte Halbleiter',
+      leicht: [
+        { art: 'sortieren', frage: 'Leiter, Halbleiter oder Isolator?', gruppen: { Leiter: ['Kupfer', 'Aluminium'], Halbleiter: ['Silicium', 'Germanium'], Isolator: ['Porzellan', 'Gummi'] } },
+        { frage: 'Was ist im Halbleiter ein Loch?', richtig: 'ein fehlendes Elektron in einer Bindung', falsch: ['eine sichtbare Lücke im Kristall', 'ein fehlendes Atom im Kristallgitter'] },
+        { art: 'zuordnen', frage: 'Ordne zu.', paare: [['Phosphor im Silicium', 'n-Halbleiter'], ['Bor im Silicium', 'p-Halbleiter'], ['reines Silicium', 'Eigenleitung']] },
+        { frage: 'Was passiert mit dem Widerstand eines reinen Halbleiters, wenn er wärmer wird?', richtig: 'Er wird kleiner.', falsch: ['Er wird größer.', 'Er bleibt gleich.'], warum: { 'Er wird größer.': 'So verhält sich ein Metall. Was passiert im Halbleiter mit der Zahl der Ladungsträger?' } },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Im n-Halbleiter sind {Elektronen} in der Mehrheit, im p-Halbleiter die {Löcher}. Beide Kristalle sind als Ganzes {neutral}.', dazu: ['Protonen', 'negativ geladen'] },
+        { frage: 'Welche Ladungsträger bewegen sich in einem Kupferdraht?', richtig: 'freie Elektronen', falsch: ['Löcher und Elektronen', 'positive Atomrümpfe'] },
+      ],
+      mittel: [
+        { frage: 'Warum leitet reines Silicium bei Zimmertemperatur viel schlechter als Kupfer?', richtig: 'Es hat viel weniger bewegliche Ladungsträger.', falsch: ['Seine Atome haben gar keine Elektronen.', 'Seine Elektronen sind positiv geladen.'] },
+        { frage: 'Ein Phosphoratom wird in den Siliciumkristall eingebaut. Warum entsteht ein freies Elektron?', richtig: 'Nur vier seiner fünf Außenelektronen werden für Bindungen gebraucht.', falsch: ['Das Phosphoratom gibt eines seiner Protonen ab.', 'Das Phosphoratom bricht die Bindung zweier Nachbarn auf.'] },
+        { frage: 'In welche Richtung wandern die Löcher, wenn man eine Spannung anlegt?', richtig: 'zum Minuspol', falsch: ['zum Pluspol', 'Sie bleiben an ihrem Platz.'], erkl: 'Elektronen springen nach und nach Richtung Pluspol, die Lücke wandert dabei entgegengesetzt.' },
+        { frage: 'Welche Bauteile nutzen aus, dass sich die Zahl der Ladungsträger im Halbleiter ändern lässt?', richtig: ['Heißleiter', 'Fotowiderstand'], falsch: ['Kupferdraht', 'Porzellanisolator'] },
+        { frage: 'Ein p-Halbleiter enthält Löcher als Mehrheit. Wie ist der Kristall insgesamt geladen?', richtig: 'gar nicht, er ist neutral', falsch: ['positiv', 'negativ'], warum: { positiv: 'Die Boratome haben auch ein Proton weniger als Silicium.' } },
+        { art: 'sortieren', frage: 'Metall oder reiner Halbleiter?', gruppen: { Metall: ['Widerstand steigt beim Erwärmen', 'sehr viele freie Elektronen auch bei Kälte'], Halbleiter: ['Widerstand sinkt beim Erwärmen', 'Elektron-Loch-Paare entstehen durch Licht'] } },
+      ],
+      schwer: [
+        { art: 'offen', frage: 'Erkläre mit dem Leitungsmodell, warum sich Metall und reiner Halbleiter beim Erwärmen entgegengesetzt verhalten.', muster: 'Im Metall gibt es schon sehr viele freie Elektronen, ihre Zahl ändert sich kaum. Die Atomrümpfe schwingen stärker und behindern die Elektronen mehr, der Widerstand steigt. Im Halbleiter brechen Bindungen auf, es entstehen viele zusätzliche Elektron-Loch-Paare. Das überwiegt die Behinderung, der Widerstand sinkt.', punkte: ['Metall: Zahl der Träger bleibt, Behinderung wächst', 'Halbleiter: Zahl der Träger wächst stark', 'Folge für den Widerstand'] },
+        { frage: 'Ein Heißleiter liegt mit einer Lampe in Reihe an fester Spannung. Er wird erwärmt. Was passiert?', richtig: 'Die Lampe leuchtet heller.', falsch: ['Die Lampe wird dunkler.', 'Die Helligkeit bleibt gleich.'], erkl: 'Sein Widerstand sinkt, also steigt die Stromstärke im ganzen Stromkreis.' },
+        { frage: 'Ein Fotowiderstand liegt mit einem Festwiderstand in Reihe an 6 V. Es wird dunkel. Was passiert mit der Spannung am Fotowiderstand?', richtig: 'Sie wird größer.', falsch: ['Sie wird kleiner.', 'Sie bleibt 3 V.'], erkl: 'Sein Widerstand wächst, am größeren Widerstand liegt in der Reihenschaltung die größere Spannung.' },
+        { frage: 'Ein sehr kalter reiner Siliciumkristall wird mit hellem Licht bestrahlt. Was geschieht?', richtig: 'Er leitet besser, weil Licht Bindungen aufbricht.', falsch: ['Er leitet weiterhin nicht, weil er kalt bleibt.', 'Er leitet, weil Licht Elektronen hineinbringt.'], erkl: 'Die Elektronen waren schon im Kristall. Das Licht macht einige von ihnen beweglich.' },
+        { frage: 'In einem n-Halbleiter wird es wärmer. Welche Ladungsträger gibt es dann?', richtig: 'viele Elektronen vom Dotieren und einige Elektron-Loch-Paare', falsch: ['nur die Elektronen, die vom Dotieren stammen', 'nur noch Löcher, weil die Elektronen abwandern'] },
+        { art: 'offen', frage: 'Erkläre, warum man Halbleiter dotiert und nicht einfach reines Silicium verwendet.', muster: 'Reines Silicium hat bei Zimmertemperatur nur wenige Ladungsträger, und ihre Zahl hängt stark von der Temperatur ab. Durch Dotieren legt man fest, wie viele Ladungsträger es gibt und ob Elektronen oder Löcher in der Mehrheit sind. Aus p- und n-Gebieten kann man Dioden und Solarzellen bauen.', punkte: ['viel bessere Leitfähigkeit', 'Art der Mehrheitsträger wählbar', 'Voraussetzung für den p-n-Übergang'] },
+      ] },
+    { id: 'diode', titel: 'Diode und LED', text: 'Durchlass, Sperren und Vorwiderstand',
+      leicht: [
+        { frage: 'An welcher Seite liegt bei Durchlassrichtung der Pluspol?', richtig: 'an der p-Seite', falsch: ['an der n-Seite', 'Das ist gleichgültig.'] },
+        { frage: 'Was geschieht in einer Diode in Sperrrichtung?', richtig: 'Die Grenzschicht wird breiter.', falsch: ['Die Grenzschicht verschwindet.', 'Die Grenzschicht wird schmaler.'] },
+        { art: 'sortieren', frage: 'Was wird in dem Bauteil umgewandelt?', gruppen: { 'elektrisch zu Licht': ['LED in einer Taschenlampe', 'Kontrollleuchte am Ladegerät'], 'Licht zu elektrisch': ['Solarzelle am Taschenrechner', 'Modul auf dem Dach'] } },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Am p-n-Übergang entsteht eine {Grenzschicht}. Eine Diode lässt den Strom nur in {einer} Richtung durch. Deshalb eignet sie sich als {Gleichrichter}.', dazu: ['beiden', 'Transformator'] },
+        { frage: 'Wozu dient der Vorwiderstand einer LED?', richtig: 'Er begrenzt die Stromstärke.', falsch: ['Er erhöht die Helligkeit.', 'Er speichert die Energie.'] },
+        { frage: 'Ab welcher Spannung leitet eine Siliciumdiode in Durchlassrichtung deutlich?', richtig: 'ab etwa 0,6 V bis 0,7 V', falsch: ['ab der kleinsten Spannung', 'erst ab etwa 230 V'] },
+      ],
+      mittel: [
+        () => { const Uq = z.aus([5, 6, 9, 12]), I = z.aus([10, 15, 20]), Ud = z.aus([2, 3]); const R = ((Uq - Ud) * 1000) / I; return { art: 'zahl', frage: `Eine LED (${Ud} V, ${I} mA) soll an ${Uq} V betrieben werden. Welchen Vorwiderstand braucht sie?`, gegeben: [['U', `${Uq} V`], ['U_{LED}', `${Ud} V`], ['I', `${I} mA`]], sym: 'R', wert: R, einheit: 'Ω', st: 0, fallen: [{ wert: (Uq * 1000) / I, hinweis: 'Am Vorwiderstand liegt nur der Rest der Spannung.' }, { wert: (Uq - Ud) / I, hinweis: 'Rechne mA in A um.' }], weg: [`Spannung am Vorwiderstand: $${Uq}\\,\\text{V} - ${Ud}\\,\\text{V} = ${Uq - Ud}\\,\\text{V}$`, `$R = \\frac{U_R}{I} = \\frac{${Uq - Ud}\\,\\text{V}}{${tz(I / 1000)}\\,\\text{A}} = ${tz(R, 0)}\\,\\Omega$`] }; },
+        { frage: 'Eine Diode und eine Lampe liegen in Reihe an einer Batterie. Die Lampe bleibt dunkel. Du drehst die Batterie um, und sie leuchtet. Was war vorher der Fall?', richtig: 'Die Diode war in Sperrrichtung geschaltet.', falsch: ['Die Diode war in Durchlassrichtung geschaltet.', 'Die Lampe lässt Strom nur in einer Richtung durch.'] },
+        { frage: 'Eine Diode liegt mit einem Widerstand an Wechselspannung. Wie fließt der Strom im Widerstand?', richtig: 'nur in einer Richtung, mit Pausen', falsch: ['gleichmäßig wie aus einem Akku', 'abwechselnd in beiden Richtungen'] },
+        { art: 'reihenfolge', frage: 'Ordne: So entsteht die Grenzschicht.', folge: ['p-Gebiet und n-Gebiet grenzen aneinander.', 'Elektronen wandern ins p-Gebiet und füllen Löcher.', 'Geladene ortsfeste Atomrümpfe bleiben zurück.', 'Ihr Feld stoppt das weitere Hinüberwandern.'] },
+      ],
+      schwer: [
+        () => { const n = z.aus([2, 3, 4]), Uq = z.aus([12, 24]), I = z.aus([20, 25]); const U = Uq - 2 * n, R = (U * 1000) / I; return { art: 'zahl', frage: `${n} LEDs (je 2 V) und ein Vorwiderstand liegen in Reihe an ${Uq} V. Es sollen ${I} mA fließen. Wie groß muss der Widerstand sein?`, sym: 'R', wert: R, einheit: 'Ω', st: 0, fallen: [{ wert: ((Uq - 2) * 1000) / I, hinweis: 'Alle LEDs in der Reihe brauchen Spannung.' }, { wert: (Uq * 1000) / I, hinweis: 'Die Spannung an den LEDs fehlt.' }], weg: [`An den LEDs: $${n} \\cdot 2\\,\\text{V} = ${2 * n}\\,\\text{V}$`, `Am Widerstand: $${Uq}\\,\\text{V} - ${2 * n}\\,\\text{V} = ${U}\\,\\text{V}$`, `$R = \\frac{${U}\\,\\text{V}}{${tz(I / 1000)}\\,\\text{A}} = ${tz(R, 0)}\\,\\Omega$`] }; },
+        { art: 'offen', frage: 'Erkläre, warum die Grenzschicht in Sperrrichtung breiter wird und deshalb fast kein Strom fließt.', muster: 'In Sperrrichtung liegt der Minuspol an der p-Seite und der Pluspol an der n-Seite. Die Löcher werden zum Minuspol, die Elektronen zum Pluspol gezogen, also von der Grenze weg. Die Zone ohne bewegliche Ladungsträger wird breiter, durch sie kann fast kein Strom fließen.', punkte: ['richtige Polung genannt', 'Ladungsträger werden von der Grenze weggezogen', 'Zone ohne Träger wird breiter'] },
+        { frage: 'Eine Kennlinie verläuft bis etwa 1,8 V fast auf der Null-Linie und steigt dann steil an. Was folgt daraus?', richtig: 'Stromstärke und Spannung sind nicht proportional.', falsch: ['Der Widerstand des Bauteils ist bei jeder Spannung gleich.', 'Das Bauteil leitet in beiden Richtungen gleich gut.'] },
+      ] },
+    { id: 'solar', titel: 'Licht und Energie nutzen', text: 'LED, Solarzellen und Flächenbedarf',
+      leicht: [
+        { frage: 'Was setzt das Licht in einer Solarzelle frei?', richtig: 'Elektron-Loch-Paare', falsch: ['Protonen aus den Kernen', 'neue Siliciumatome'] },
+        { frage: 'Welche Spannung liefert eine einzelne Siliciumzelle ungefähr?', richtig: '0,5 V', falsch: ['12 V', '230 V'] },
+        () => { const A = z.aus([5, 10, 20, 30]), e = z.aus([150, 180, 200]); return { art: 'zahl', frage: `Ein Quadratmeter Solarmodul liefert im Jahr ${e} kWh. Wie viel liefern ${A} m²?`, wert: A * e, einheit: 'kWh', fallen: [{ wert: e / A, hinweis: 'Mehr Fläche liefert mehr Energie.' }], weg: [`$E = ${A} \\cdot ${e}\\,\\text{kWh} = ${tz(A * e)}\\,\\text{kWh}$`] }; },
+        { frage: 'Warum ist eine LED-Lampe nachhaltiger als eine Glühlampe?', richtig: ['Sie braucht für dieselbe Helligkeit weniger Leistung.', 'Sie hält viel länger.'], falsch: ['Sie braucht gar keine elektrische Energie.', 'Sie darf in den Restmüll.'] },
+      ],
+      mittel: [
+        () => { const E = z.aus([2000, 3000, 4000, 4800]), H = z.aus([1000, 1100]), eta = z.aus([20, 16]); const A = E / ((H * eta) / 100); return { art: 'zahl', frage: `Ein Haushalt braucht ${de(E)} kWh im Jahr. Die Einstrahlung beträgt ${de(H)} kWh je m², der Wirkungsgrad ${eta} %. Welche Modulfläche ist rechnerisch nötig?`, gegeben: [['E', `${de(E)} kWh`], ['H', `${de(H)} kWh/m²`], ['\\eta', `${eta} %`]], sym: 'A', wert: A, einheit: 'm²', st: 1, fallen: [{ wert: E / H, hinweis: 'Nur ein Teil der Einstrahlung wird umgewandelt.' }], weg: [`Ertrag je m²: $${tz(H)}\\,\\text{kWh} \\cdot ${tz(eta / 100)} = ${tz((H * eta) / 100)}\\,\\text{kWh}$`, `$A = \\frac{${tz(E)}\\,\\text{kWh}}{${tz((H * eta) / 100)}\\,\\text{kWh/m}^2} = ${tz(A, 1)}\\,\\text{m}^2$`] }; },
+        () => { const h = z.aus([500, 800, 1000, 1500, 2000]); const E = (52 * h) / 1000; return { art: 'zahl', frage: `Eine 8-W-LED-Lampe ersetzt eine 60-W-Glühlampe und brennt ${de(h)} Stunden im Jahr. Wie viel Energie spart das im Jahr?`, sym: '\\Delta E', wert: E, einheit: 'kWh', fallen: [{ wert: 52 * h, hinweis: 'Das sind Wattstunden. Teile durch 1000.' }, { wert: (60 * h) / 1000, hinweis: 'Die LED braucht auch Energie. Rechne mit dem Unterschied der Leistungen.' }], weg: ['$\\Delta P = 60\\,\\text{W} - 8\\,\\text{W} = 52\\,\\text{W}$', `$\\Delta E = 0{,}052\\,\\text{kW} \\cdot ${tz(h)}\\,\\text{h} = ${tz(E)}\\,\\text{kWh}$`] }; },
+        { frage: 'Du brauchst 12 V aus Solarzellen mit je 0,5 V. Wie schaltest du sie?', richtig: '24 Zellen in Reihe', falsch: ['24 Zellen parallel', '6 Zellen in Reihe'] },
+      ],
+      schwer: [
+        () => { const A = z.aus([20, 25, 40]), eta = z.aus([18, 20]), S = z.aus([800, 1000]); const P = (A * S * eta) / 100000; return { art: 'zahl', frage: `Auf ${A} m² Module treffen mittags ${de(S)} W je m² Strahlung. Der Wirkungsgrad ist ${eta} %. Welche elektrische Leistung liefert die Anlage?`, sym: 'P', wert: P, einheit: 'kW', fallen: [{ wert: (A * S) / 1000, hinweis: 'Das ist die eingestrahlte Leistung.' }], weg: [`Eingestrahlt: $${A}\\,\\text{m}^2 \\cdot ${tz(S)}\\,\\text{W/m}^2 = ${tz(A * S)}\\,\\text{W}$`, `Elektrisch: $${tz(A * S)}\\,\\text{W} \\cdot ${tz(eta / 100)} = ${tz(P * 1000)}\\,\\text{W} = ${tz(P)}\\,\\text{kW}$`] }; },
+        () => { const h = z.aus([5000, 10000, 15000]), p = z.aus([0.3, 0.4]); const K = (52 * h) / 1000 * p; return { art: 'zahl', frage: `Eine 8-W-LED ersetzt 60-W-Glühlampen über ${de(h)} Betriebsstunden. 1 kWh kostet ${de(p, 2)} €. Wie viel Stromkosten spart das?`, wert: K, einheit: '€', st: 2, fallen: [{ wert: 52 * h * p, hinweis: 'Rechne die Energie in kWh, nicht in Wh.' }], weg: [`$\\Delta E = 0{,}052\\,\\text{kW} \\cdot ${tz(h)}\\,\\text{h} = ${tz((52 * h) / 1000)}\\,\\text{kWh}$`, `Ersparnis: $${tz((52 * h) / 1000)} \\cdot ${tz(p, 2)}\\,€ = ${tz(K, 2)}\\,€$`] }; },
+        { art: 'offen', frage: 'Deine Rechnung ergibt: 15 m² Module liefern so viel Energie, wie dein Haushalt im Jahr braucht. Warum reicht das allein noch nicht zur Versorgung?', muster: 'Die Rechnung gilt für die Summe über das Jahr. Nachts liefern die Module nichts, im Winter wenig, der Bedarf besteht aber ständig. Man braucht Speicher, das Stromnetz oder andere Quellen.', punkte: ['nur Jahressumme', 'Tag und Nacht, Sommer und Winter', 'Speicher, Netz oder andere Quellen nötig'] },
+      ] },
+  ],
+};
