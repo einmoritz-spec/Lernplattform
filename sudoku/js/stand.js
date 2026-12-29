@@ -55,10 +55,13 @@ function neu(n, stufe) {
 /* Rätsel des Tages: auf jedem Gerät dasselbe, zum Wochenende hin schwerer */
 const tagText = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const tagStufe = tag => [5, 1, 2, 2, 3, 3, 4][new Date(tag + "T12:00").getDay()];
-function vomTag(tag) {
-  const id = "tag:" + tag; if (D.spiele[id]) return D.spiele[id];
-  const s = tagStufe(tag), l = vorrat("9-" + s), z = K.zufallVon(tag); return D.spiele[id] = bau(id, 9, s, K.verwandle(K.lang(l[Math.floor(z() * l.length)]), z));
+/* nur ansehen (Startseite): wird erst durch vomTag zu einem Spiel */
+const TAGE = {};
+function tagesRaetsel(tag) {
+  const id = "tag:" + tag; if (D.spiele[id]) return D.spiele[id]; if (TAGE[tag]) return TAGE[tag];
+  const s = tagStufe(tag), l = vorrat("9-" + s), z = K.zufallVon(tag); return TAGE[tag] = bau(id, 9, s, K.verwandle(K.lang(l[Math.floor(z() * l.length)]), z));
 }
+function vomTag(tag) { const id = "tag:" + tag, g = tagesRaetsel(tag); delete TAGE[tag]; return D.spiele[id] = g; }
 /* Rätsel aus einem Link: nur mit genau einer Lösung. Die Stufe wird nachgerechnet */
 function vomLink(text) {
   const vor = K.lang(text); if (!vor || vor.every(Boolean) || K.loese(vor).anzahl !== 1) return null;
@@ -101,6 +104,6 @@ function serie(heute = new Date()) {
 }
 const laufend = () => Object.values(D.spiele).filter(g => g.zug.length || g.zeit > 5).sort((a, b) => b.seit - a.seit);
 
-return { STUFEN, KANN, get einst() { return D.einst; }, get spiele() { return D.spiele; }, get stat() { return D.stat; }, get tage() { return D.tage; }, lade, sichern, neu, vomTag, vomLink, tagText, tagStufe,
+return { STUFEN, KANN, get einst() { return D.einst; }, get spiele() { return D.spiele; }, get stat() { return D.stat; }, get tage() { return D.tage; }, lade, sichern, neu, vomTag, tagesRaetsel, vomLink, tagText, tagStufe,
   setze, notiere, loesche, alleNotizen, ziehe, zurueck, vorwaerts, vonVorn, falsche, fest, geloest, serie, laufend };
 })();
