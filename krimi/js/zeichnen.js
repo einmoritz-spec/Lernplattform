@@ -182,6 +182,7 @@ function plan(d,o={}){
   if(istNeu(n,o)){const s=JSON.stringify([n,ton,q]),da=schon[s];b+=`<g transform="translate(${x*100} ${y*100+(M[n].flach?2:1)})${einpassen(n,x,y,q,at,MASSE_NEU)}">${da?`<use href="#${da}"/>`:`<g id="${schon[s]='n'+(++uid)}">${NEU[n](q)}</g>`}</g>`;frei=0;continue}
   const flach=M[n].flach&&n!='katze',i=`<g transform="translate(${x*100} ${y*100+(flach?2:1)})${einpassen(n,x,y,q,at)}" filter="url(#${id}${flach?'t':'f'})">${M[n].z(q)}</g>`;b+=i;frei=0}
  const lin=(p,c,w)=>p?`<path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="square"/>`:'';ton=null;
+ if(o.nur=='wand')b='';   // nur Wände, Türen und Schilder, als eigene Schicht über den ausgestrichenen Feldern
  b+=lin(weich,ink,8)+lin(wd,ink,11);
  for(const[x,y,a]of d.tueren||[])b+=a=='u'?R(x*100+24,y*100+93,52,14,3,'#c98a4e'):R(x*100+93,y*100+24,14,52,3,'#c98a4e');
  const zu=new Set();for(const[n,x,y,q={}]of d.dinge||[])if(!M[n].s)for(let i=0;i<(q.w||M[n].w||1);i++)for(let j=0;j<(q.h||M[n].h||1);j++)zu.add((x+i)+','+(y+j));
