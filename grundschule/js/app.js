@@ -2,22 +2,7 @@
 (() => {
 "use strict";
 
-const FAECHER = {
-  mathe: { name: "Mathematik", bereiche: [
-    ["zahl", "Zahl und Operation"], ["raum", "Raum und Form"], ["groessen", "Größen und Messen"],
-    ["muster", "Muster und Strukturen"], ["daten", "Daten und Zufall"]] },
-  deutsch: { name: "Deutsch", bereiche: [
-    ["sprechen", "Sprechen und Zuhören"], ["schreiben", "Schreiben"], ["rechtschreibung", "Rechtschreibung"],
-    ["lesen", "Lesen"], ["literatur", "Literatur"], ["texte", "Sachtexte und Medien"], ["sprache", "Sprache untersuchen"]] },
-  sachunterricht: { name: "Sachunterricht", nameTh: "Heimat- und Sachkunde", bereiche: [
-    ["natur", "Tiere und Pflanzen"], ["mensch", "Mensch und Gesundheit"], ["phaenomene", "Natur und Technik"],
-    ["raum", "Raum und Mobilität"], ["zeit", "Zeit und Wandel"], ["gesellschaft", "Zusammenleben"], ["medien", "Medien"]] },
-  schulgarten: { name: "Schulgarten", nur: ["th"], bereiche: [
-    ["gestalten", "Garten gestalten"], ["anbau", "Anbau und Pflege"], ["ernte", "Ernte und Verwertung"], ["natur", "Natur erleben und schützen"]] },
-  werken: { name: "Werken", nur: ["th"], bereiche: [
-    ["werkraum", "Werkraum und Planung"], ["papier", "Papier"], ["textil", "Textil"], ["holz", "Holz"],
-    ["modelle", "Modelle und Fahrzeuge"], ["strom", "Strom und Getriebe"], ["programmieren", "Programmieren"]] },
-};
+const FAECHER = Faecher.F;   // js/faecher.js
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
 // Perspektivrahmen Sachunterricht (GDSU) steht wie ein Lehrplan im Lehrplan-Werkzeug, ist aber kein Bundesland
@@ -83,7 +68,11 @@ const Z = {
   merk: [...new Set(ls.get("merk", []).map(neuKey))],
   zuletzt: [...new Set(ls.get("zuletzt", []).map(neuKey))],
   leisteZu: ls.get("leisteZu", false),
-  index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
+  /* Themen: ohne die abgeschalteten späteren Fächer (Musik, Kunst …), so fehlen sie in jeder Liste */
+  alleThemen: [], _i: null, _a: "",
+  get index() { const a = Faecher.aus().filter(f => FAECHER[f].spaeter).join(); if (!this._i || a !== this._a) { this._a = a; const weg = a.split(","); this._i = a ? this.alleThemen.filter(t => !weg.includes(t.fach)) : this.alleThemen; } return this._i; },
+  set index(v) { this.alleThemen = v; this._i = null; },
+  lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); zaehler(); };
 /* ---------- Bundesländer & Lehrpläne (Einstellungen): Abgeschaltetes verschwindet überall ----------
@@ -100,10 +89,8 @@ const laenderAn = () => landListe().filter(landAn);
 function landPruefen() { const an = laenderAn(); if (an.length === 1) Z.land = an[0]; else if (Z.land !== "alle" && !an.includes(Z.land)) Z.land = "alle"; }
 landPruefen();
 // Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter; abschalten lässt sich jedes Fach unter „Meine Fächer“ (gsp.faecherAus)
-const faecherAus = () => { const a = ls.get("faecherAus", []); return Array.isArray(a) ? a : []; };
-const fachAn = f => !faecherAus().includes(f);
-const faecherSichtbar = () => Object.keys(FAECHER).filter(fachAn);
-const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
+const faecherAus = Faecher.aus, fachAn = Faecher.an, faecherSichtbar = Faecher.sichtbar;
+const fachName = f => (Z.land === "th" && FAECHER[f].nameTh) || (Z.land === "lsa" && FAECHER[f].nameLsa) || FAECHER[f].name;   // Heimat- und Sachkunde (Thüringen), Gestalten (Sachsen-Anhalt)
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
 const passtLand = t => fachAn(t.fach) && (!t.laender.length || !!FAECHER[t.fach]?.nur || (Z.land === "alle" ? t.laender.some(landAn) : t.laender.includes(Z.land)));
@@ -111,7 +98,8 @@ const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k)
 
 let blattVorher = -1;
 function zaehler() {
-  $("#merkZahl").textContent = Z.merk.length || "";
+  const merkDa = Z.merk.filter(k => { const f = k.replace(/^(st|bl):(ab:)?/, "").split("/")[0]; return !FAECHER[f]?.spaeter || fachAn(f); }).length;   // Gemerktes aus abgeschalteten Fächern bleibt gespeichert, zählt aber nicht
+  $("#merkZahl").textContent = merkDa || "";
   const nb = window.ABSpeicher ? ABSpeicher.anzahl() : 0;
   $("#blattZahl").textContent = nb || "";
   // aktuelles Blatt mit Aufgaben: sichtbar in der Kopfzeile
@@ -122,7 +110,7 @@ function zaehler() {
     if (blattVorher >= 0 && nb > blattVorher) { chip.classList.remove("neu"); void chip.offsetWidth; chip.classList.add("neu"); }
     blattVorher = nb;
   }
-  $("#menuePunkt").hidden = !(Z.merk.length || nb);
+  $("#menuePunkt").hidden = !(merkDa || nb);
 }
 
 /* ---------- Laden ---------- */
@@ -148,7 +136,7 @@ async function holeRest() {
       Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel.split(" | ").pop(), kurz: b.titel.split(" | ")[0], k, plan,
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ").replace(/\*/g, "") };
   }
-  for (const t of Z.index) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
+  for (const t of Z.alleThemen) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
   Z.lit = lit;
   /* Eigene Literatur liegt nur im geschützten Repo: Liste und PDFs gibt es erst mit Code */
   if (frei) try {   // was schon mit Kürzel in literatur.json steht, nicht doppelt zeigen
@@ -205,9 +193,10 @@ function klassenWahl() {
     `<button data-klasse="${k}" class="${Z.klassen.has(k) ? "an" : ""}">${k}</button>`).join("")}</div>`;
 }
 function fachUnterleiste(fach, bereich) {
-  const b = FAECHER[fach].bereiche.map(([k, n]) => `<a href="#/${fach}/${k}" class="ul-l ${k === bereich ? "aktiv" : ""}">${n}</a>`).join("");
+  const da = new Set(Z.index.filter(t => t.fach === fach).map(t => t.bereich)), b = FAECHER[fach].bereiche.filter(x => da.has(x[0])).map(([k, n]) => `<a href="#/${fach}/${k}" class="ul-l ${k === bereich ? "aktiv" : ""}">${n}</a>`).join("");
   const fd = (Z.zsFach?.[fach] || []).length ? `<a href="#/${fach}/fachdidaktik" class="ul-l ul-fd ${bereich === "fachdidaktik" ? "aktiv" : ""}">Fachdidaktik</a>` : "";
-  unterleiste(`<a href="#/${fach}" class="ul-l ${!bereich ? "aktiv" : ""}">Alle</a>${b}${fd}${klassenWahl()}`);
+  const mu = fach === "musik" ? [["lieder", "Lieder"], ["rhythmus", "Rhythmusbaukasten"]].map(([k, n]) => `<a href="#/musik/${k}" class="ul-l ul-fd ${bereich === k ? "aktiv" : ""}">${n}</a>`).join("") : "";
+  unterleiste(`<a href="#/${fach}" class="ul-l ${!bereich ? "aktiv" : ""}">Alle</a>${b}${mu}${fd}${klassenWahl()}`);
 }
 /* Fachdidaktik eines Fachs: Grundlagen und fachübergreifende Praxis aus den Zeitschriften, nach Didaktik-Schwerpunkt */
 function zeigeFachdidaktik(fach) {
@@ -300,7 +289,7 @@ function buchChips(t) {
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
 /* Illustration des Themas (js/themenbilder.js), am Handy der quadratische Ausschnitt; ohne Illustration das alte Bild */
 const illuBild = (il, faul) => `<picture><source media="(max-width:700px)" srcset="${esc(il.q)}"><img src="${esc(il.src)}" alt=""${faul ? ' loading="lazy"' : ""}></picture>`;
-const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : ""}</div>`; };
+const kartenBild = t => { const il = window.Themenbild?.von(t); return il ? `<div class="kbild il">${illuBild(il, true)}</div>` : `<div class="kbild">${t.bild ? `<img src="${esc(t.bild)}" alt="" loading="lazy">` : FAECHER[t.fach]?.spaeter ? `<img class="ksymbol sym-h" src="bilder/symbol-${t.fach}.svg" alt="" loading="lazy"><img class="ksymbol sym-d" src="bilder/symbol-${t.fach}-dunkel.svg" alt="" loading="lazy">` : ""}</div>`; };
 function karte(t) {
   const gemerkt = Z.merk.includes(themaKey(t));
   return `<a class="karte" href="#/thema/${t.fach}/${t.id}" style="--akzent:var(--${t.fach});--akzent-hell:var(--${t.fach}-hell)">
@@ -346,9 +335,10 @@ function zeigeStart() {
   Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden, klassenleben, ladeSkript, sucheAuf });
 }
 
-function zeigeFach(fach, bereich) {
+function zeigeFach(fach, bereich, mehr) {
   if (bereich === "fachdidaktik") return zeigeFachdidaktik(fach);
   if (fach === "deutsch" && bereich === "literatur") return zeigeLiteratur();
+  if (fach === "musik" && (bereich === "lieder" || bereich === "rhythmus")) return zeigeMusik(bereich, mehr);
   kopf(fach); fachUnterleiste(fach, bereich);
   const liste = Z.index.filter(t => t.fach === fach && passtLand(t) && passtKlasse(t));
   const bereiche = bereich ? FAECHER[fach].bereiche.filter(b => b[0] === bereich) : FAECHER[fach].bereiche;
@@ -364,7 +354,26 @@ function zeigeFach(fach, bereich) {
     html += `<div class="bereich-titel"><h2>${n}</h2>${!bereich ? `<a href="#/${fach}/${k}">${ts.length} Themen</a>` : ""}</div>
       <div class="raster">${kacheln.join("")}</div>`;
   }
+  if (fach === "musik" && !bereich) { cssLaden("css/musik.css"); html = MUSIK_START + html; }
   haupt().innerHTML = `<div class="seite">${html || `<div class="leer">Für diese Auswahl gibt es keine Themen.</div>`}</div>`;
+}
+
+/* Musik: Lieder zum Anhören und Rhythmusbaukasten (js/musik/) */
+const MUSIK_START = `<div class="mus-start"><a href="#/musik/lieder"><svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span><b>Lieder anhören und mitsingen</b><small>47 Lieder mit Noten, die beim Abspielen mitlaufen</small></span></a>
+  <a href="#/musik/rhythmus"><svg viewBox="0 0 24 24"><path d="M8 17V5h9v12"/><circle cx="5.5" cy="17" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg><span><b>Rhythmusbaukasten</b><small>Rhythmen legen, hören und nachspielen</small></span></a></div>`;
+const musikSkripte = art => Promise.all([cssLaden("css/musik.css"), ...["zeichen", "ton", art].map(f => ladeSkript(`js/musik/${f}.js`))]);
+async function zeigeMusik(art, id) {
+  kopf("musik"); fachUnterleiste("musik", art); const da = nochDa(); await musikSkripte(art); if (!da()) return;
+  const h = haupt(); h.innerHTML = `<div class="seite">${art === "rhythmus" ? `<div class="bereich-titel"><h2>Rhythmusbaukasten</h2></div><div class="mr-seite"></div>` : `<div id="musikLieder"></div>`}</div>`;
+  if (art === "rhythmus") MusikRhythmus.zeige($(".mr-seite", h)); else await MusikLieder.seite($("#musikLieder", h), id);
+}
+/* Werkzeuge der Musik auf den Themenseiten („lieder:…“, „rhythmus“) laden ihre Skripte erst hier */
+window.MusikWerkzeug = async (box, art, arg) => { try { await musikSkripte(art); } catch (e) { console.error(e); return; } if (!box.isConnected) return; art === "rhythmus" ? MusikRhythmus.zeige(box, arg || "thema") : MusikLieder.einbau(box, arg); };
+/* Adresse eines abgeschalteten Fachs (alter Link, Lesezeichen) */
+function zeigeAus(fach) {
+  ThemaNav.weg(); kopf(""); unterleiste("");
+  haupt().innerHTML = `<div class="seite leer">Das Fach ${esc(fachName(fach))} ist ausgeschaltet.<br><button class="knopf" id="fachWiederAn" style="margin-top:14px">Einstellungen öffnen</button></div>`;
+  $("#fachWiederAn").onclick = einstellungenAuf;
 }
 
 async function zeigeThema(fach, id) {
@@ -428,7 +437,7 @@ async function zeigeThema(fach, id) {
   const gemerkt = Z.merk.includes(key), il = window.Themenbild?.von({ fach, id });
   haupt().innerHTML = `
     <div class="thema-kopf${il ? " mit-bild" : ""}" id="themaKopf">
-      ${il ? `<div class="tbild il"><img src="${esc(il.src)}" alt=""></div>` : `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>`}
+      ${il ? `<div class="tbild il"><img src="${esc(il.src)}" alt=""></div>` : t.bild || !FAECHER[t.fach]?.spaeter ? `<div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>` : ""}
       <div class="tn-text"><h1>${esc(t.titel)}</h1>
         <div class="meta">${klChips(t.klassen)}<span class="kurz">${esc(t.kurz)}</span>${buchChips(t)}</div>
       <div class="aktionen">
@@ -733,7 +742,7 @@ function siPacken(r) {
 }
 
 /* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
-const BLATT_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "druckvorlagen-daten", "bausteine-druckvorlage", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-wuerfelmaterial", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-knobeln", "bausteine-sudoku", "../../../krimi/js/leute", "../../../krimi/js/leute-orte", "../../../krimi/js/zeichnen", "../../../krimi/js/vorrat-alltag", "../../../krimi/js/vorrat-antarktis", "../../../krimi/js/vorrat-buehne", "../../../krimi/js/vorrat-burg", "../../../krimi/js/vorrat-kairo", "../../../krimi/js/vorrat-masse", "../../../krimi/js/vorrat-nairobi", "../../../krimi/js/vorrat-paris", "../../../krimi/js/vorrat-sachen", "../../../krimi/js/vorrat-stadt", "../../../krimi/js/vorrat-tokio", "../../../krimi/js/vorrat-weltraum", "../../../krimi/js/vorrat-winter", "../../../krimi/js/vorrat-zoo", "../../../krimi/js/vorrat-zusatz", "../../../krimi/js/neu-stift", "../../../krimi/js/neu-alltag", "../../../krimi/js/neu-antarktis", "../../../krimi/js/neu-bahn", "../../../krimi/js/neu-buehne", "../../../krimi/js/neu-burg", "../../../krimi/js/neu-draussen", "../../../krimi/js/neu-kairo", "../../../krimi/js/neu-masse", "../../../krimi/js/neu-moebel", "../../../krimi/js/neu-nairobi", "../../../krimi/js/neu-paris", "../../../krimi/js/neu-stadt", "../../../krimi/js/neu-tokio", "../../../krimi/js/neu-weltraum", "../../../krimi/js/neu-winter", "../../../krimi/js/neu-wohnen", "../../../krimi/js/neu-zoo", "../../../krimi/js/neu-zusatz", "../../../krimi/js/faelle", "../../../krimi/js/kern", "../../../krimi/js/tipps", "krimi-schrift", "krimi-pruefen", "krimi-vorlagen", "krimi-tipps", "bausteine-krimi", "bausteine-tagbogen", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "bildquellen-daten", "bildquellen", "layout", "vorschlaege", "lehrplan-hilfe"];
+const BLATT_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "../musik/zeichen", "bausteine-musik", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "druckvorlagen-daten", "bausteine-druckvorlage", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-wuerfelmaterial", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-knobeln", "bausteine-sudoku", "../../../krimi/js/leute", "../../../krimi/js/leute-orte", "../../../krimi/js/zeichnen", "../../../krimi/js/vorrat-alltag", "../../../krimi/js/vorrat-antarktis", "../../../krimi/js/vorrat-buehne", "../../../krimi/js/vorrat-burg", "../../../krimi/js/vorrat-kairo", "../../../krimi/js/vorrat-masse", "../../../krimi/js/vorrat-nairobi", "../../../krimi/js/vorrat-paris", "../../../krimi/js/vorrat-sachen", "../../../krimi/js/vorrat-stadt", "../../../krimi/js/vorrat-tokio", "../../../krimi/js/vorrat-weltraum", "../../../krimi/js/vorrat-winter", "../../../krimi/js/vorrat-zoo", "../../../krimi/js/vorrat-zusatz", "../../../krimi/js/neu-stift", "../../../krimi/js/neu-alltag", "../../../krimi/js/neu-antarktis", "../../../krimi/js/neu-bahn", "../../../krimi/js/neu-buehne", "../../../krimi/js/neu-burg", "../../../krimi/js/neu-draussen", "../../../krimi/js/neu-kairo", "../../../krimi/js/neu-masse", "../../../krimi/js/neu-moebel", "../../../krimi/js/neu-nairobi", "../../../krimi/js/neu-paris", "../../../krimi/js/neu-stadt", "../../../krimi/js/neu-tokio", "../../../krimi/js/neu-weltraum", "../../../krimi/js/neu-winter", "../../../krimi/js/neu-wohnen", "../../../krimi/js/neu-zoo", "../../../krimi/js/neu-zusatz", "../../../krimi/js/faelle", "../../../krimi/js/kern", "../../../krimi/js/tipps", "krimi-schrift", "krimi-pruefen", "krimi-vorlagen", "krimi-tipps", "bausteine-krimi", "bausteine-tagbogen", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "bildquellen-daten", "bildquellen", "layout", "vorschlaege", "lehrplan-hilfe"];
 /* ---------- Exkursion: Spielkarten (Abschnitt „Exkursion“) öffnen als Pop-up; Knöpfe legen Bausteine aufs Arbeitsblatt ---------- */
 let spielAkt = null;
 function spielAuf(karte) {
@@ -1504,7 +1513,7 @@ const blattApi = {
     return out;
   },
 };
-const EDITOR_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "druckvorlagen-daten", "bausteine-druckvorlage", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-wuerfelmaterial", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-knobeln", "bausteine-sudoku", "../../../krimi/js/leute", "../../../krimi/js/leute-orte", "../../../krimi/js/zeichnen", "../../../krimi/js/vorrat-alltag", "../../../krimi/js/vorrat-antarktis", "../../../krimi/js/vorrat-buehne", "../../../krimi/js/vorrat-burg", "../../../krimi/js/vorrat-kairo", "../../../krimi/js/vorrat-masse", "../../../krimi/js/vorrat-nairobi", "../../../krimi/js/vorrat-paris", "../../../krimi/js/vorrat-sachen", "../../../krimi/js/vorrat-stadt", "../../../krimi/js/vorrat-tokio", "../../../krimi/js/vorrat-weltraum", "../../../krimi/js/vorrat-winter", "../../../krimi/js/vorrat-zoo", "../../../krimi/js/vorrat-zusatz", "../../../krimi/js/neu-stift", "../../../krimi/js/neu-alltag", "../../../krimi/js/neu-antarktis", "../../../krimi/js/neu-bahn", "../../../krimi/js/neu-buehne", "../../../krimi/js/neu-burg", "../../../krimi/js/neu-draussen", "../../../krimi/js/neu-kairo", "../../../krimi/js/neu-masse", "../../../krimi/js/neu-moebel", "../../../krimi/js/neu-nairobi", "../../../krimi/js/neu-paris", "../../../krimi/js/neu-stadt", "../../../krimi/js/neu-tokio", "../../../krimi/js/neu-weltraum", "../../../krimi/js/neu-winter", "../../../krimi/js/neu-wohnen", "../../../krimi/js/neu-zoo", "../../../krimi/js/neu-zusatz", "../../../krimi/js/faelle", "../../../krimi/js/kern", "../../../krimi/js/tipps", "krimi-schrift", "krimi-pruefen", "krimi-vorlagen", "krimi-tipps", "bausteine-krimi", "bausteine-tagbogen", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "bildquellen-daten", "bildquellen", "layout", "bausteine-auswahl", "vorschlaege", "lehrplan-hilfe", "sammlungen", "wuerfelbau-ed", "krimi-ed", "zeilen-editor", "plan-vollbild", "menue", "quelle-fragen", "editor"];
+const EDITOR_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "../musik/zeichen", "bausteine-musik", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "druckvorlagen-daten", "bausteine-druckvorlage", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-wuerfelmaterial", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-knobeln", "bausteine-sudoku", "../../../krimi/js/leute", "../../../krimi/js/leute-orte", "../../../krimi/js/zeichnen", "../../../krimi/js/vorrat-alltag", "../../../krimi/js/vorrat-antarktis", "../../../krimi/js/vorrat-buehne", "../../../krimi/js/vorrat-burg", "../../../krimi/js/vorrat-kairo", "../../../krimi/js/vorrat-masse", "../../../krimi/js/vorrat-nairobi", "../../../krimi/js/vorrat-paris", "../../../krimi/js/vorrat-sachen", "../../../krimi/js/vorrat-stadt", "../../../krimi/js/vorrat-tokio", "../../../krimi/js/vorrat-weltraum", "../../../krimi/js/vorrat-winter", "../../../krimi/js/vorrat-zoo", "../../../krimi/js/vorrat-zusatz", "../../../krimi/js/neu-stift", "../../../krimi/js/neu-alltag", "../../../krimi/js/neu-antarktis", "../../../krimi/js/neu-bahn", "../../../krimi/js/neu-buehne", "../../../krimi/js/neu-burg", "../../../krimi/js/neu-draussen", "../../../krimi/js/neu-kairo", "../../../krimi/js/neu-masse", "../../../krimi/js/neu-moebel", "../../../krimi/js/neu-nairobi", "../../../krimi/js/neu-paris", "../../../krimi/js/neu-stadt", "../../../krimi/js/neu-tokio", "../../../krimi/js/neu-weltraum", "../../../krimi/js/neu-winter", "../../../krimi/js/neu-wohnen", "../../../krimi/js/neu-zoo", "../../../krimi/js/neu-zusatz", "../../../krimi/js/faelle", "../../../krimi/js/kern", "../../../krimi/js/tipps", "krimi-schrift", "krimi-pruefen", "krimi-vorlagen", "krimi-tipps", "bausteine-krimi", "bausteine-tagbogen", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "bildquellen-daten", "bildquellen", "layout", "bausteine-auswahl", "vorschlaege", "lehrplan-hilfe", "sammlungen", "wuerfelbau-ed", "krimi-ed", "zeilen-editor", "plan-vollbild", "menue", "quelle-fragen", "editor"];
 async function zeigeBlatt(teil) {
   if (!window.ABEditor) { kopf(""); unterleiste(""); if (blattMobil()) setzeViewport(VP_BLATT_MOBIL); }
   const da = nochDa(), lader = window.ABEditor ? null : zeigeLader("blatt", haupt(), { dunkel: blattDunkel() });
@@ -1723,9 +1732,9 @@ const lpJahr = p => p.fassung || (String(p.stand || p.titel || "").match(/\b(?:1
 function lpKarte(l) {
   const plaene = Z.lp[l] || {}, nachFach = {};
   for (const k of Object.keys(plaene)) (nachFach[k.split("~")[0]] ||= []).push(k);
-  const reihe = [...Object.keys(FAECHER).filter(f => nachFach[f]), ...Object.keys(nachFach).filter(f => !FAECHER[f])];
+  const reihe = [...Object.keys(FAECHER).filter(f => nachFach[f] && (!FAECHER[f].spaeter || fachAn(f))), ...Object.keys(nachFach).filter(f => !FAECHER[f])];
   const an = landAn(l), rahmen = !!RAHMEN[l], letztes = !rahmen && an && laenderAn().length === 1;
-  const fName = f => FAECHER[f] ? (f === "sachunterricht" && l === "th" ? FAECHER[f].nameTh : FAECHER[f].name) : f;
+  const fName = f => FAECHER[f] ? (l === "th" && FAECHER[f].nameTh) || (l === "lsa" && FAECHER[f].nameLsa) || FAECHER[f].name : f;
   const zeilen = reihe.map(f => {
     const keys = nachFach[f].sort((a, b) => String(lpJahr(plaene[b])).localeCompare(String(lpJahr(plaene[a]))));
     return `<div class="ew-fach"><i style="background:var(--${FAECHER[f] ? f : "grau"})"></i><span>${esc(fName(f))}</span>
@@ -1780,10 +1789,9 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("change", e => {
   const c = e.target.closest?.("[data-fachan]"); if (!c) return;
-  const f = c.dataset.fachan, aus = faecherAus().filter(x => x !== f && FAECHER[x]);
-  if (!c.checked) aus.push(f);
+  const f = c.dataset.fachan;
   const sy = $("#faecherInhalt").scrollTop;
-  ls.set("faecherAus", aus); route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
+  Faecher.setze(f, c.checked); zaehler(); route(); $("#faecher").hidden = false; faecherZeichnen(); $("#faecherInhalt").scrollTop = sy;
 });
 document.addEventListener("change", e => {
   const c = e.target.closest?.("[data-halbjahr]"); if (c) ls.set("halbjahr", c.checked);
@@ -2243,7 +2251,8 @@ async function routeZeigen(p) {
     if (nr !== routeNr) return;   // inzwischen weitergeklickt
   }
   if (!p[0]) zeigeStart();
-  else if (FAECHER[p[0]]) zeigeFach(p[0], p[1]);
+  else if (Faecher.verborgen(p[0] === "thema" || p[0] === "lehrplan" ? p[1] : p[0]) && FAECHER[p[0] === "thema" || p[0] === "lehrplan" ? p[1] : p[0]].spaeter) zeigeAus(p[0] === "thema" || p[0] === "lehrplan" ? p[1] : p[0]);
+  else if (FAECHER[p[0]]) await zeigeFach(p[0], p[1], p[2]);
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
   else if (p[0] === "lehrplan") await zeigeLehrplan(p[1], p[2], p[3]);
   else if (p[0] === "merkliste") zeigeMerkliste();
@@ -2337,12 +2346,12 @@ function binden() {
   $("#kTeilen").onclick = () => window.LernplattformTeilen?.oeffnen({ akzent: "var(--akzent)", flaeche: "var(--flaeche)" });
   $("#kFaecher").onclick = einstellungenAuf;
   Suche.binden({ Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben });
-  $$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
+  $$(".overlay").forEach(o => o.addEventListener("click", e => { if (o.id === "suche") { if (e.target === o || e.target.classList.contains("such-box")) Suche.zu(); } else if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
 
   document.addEventListener("keydown", e => {
     if (NUR_TAFEL && !["ArrowLeft", "ArrowRight"].includes(e.key)) return; // geteiltes Tafeltool: keine Portal-Kürzel
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
-    if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
+    if (e.key === "Escape") { if (offen) { if (offen.id === "suche") Suche.zu(); else offen.hidden = true; return; } if (window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(eltern()); else location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen?.id === "spielDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); spielBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;

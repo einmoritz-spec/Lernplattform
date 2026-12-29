@@ -6,7 +6,7 @@ html[data-akzent] body,html[data-akzent] body[data-fach]{--akzent:var(--akzent-w
 /* Karten eines Fachs auf der eigenen Fachseite folgen der gewählten Farbe; in gemischten Listen (Suche, Merkliste) zeigen sie weiter ihr Fach */
 html[data-akzent] body[data-fach=mathe] [style*="var(--mathe)"],html[data-akzent] body[data-fach=deutsch] [style*="var(--deutsch)"],
 html[data-akzent] body[data-fach=sachunterricht] [style*="var(--sachunterricht)"],html[data-akzent] body[data-fach=schulgarten] [style*="var(--schulgarten)"],
-html[data-akzent] body[data-fach=werken] [style*="var(--werken)"]{--akzent:var(--akzent-wahl)!important;--akzent-hell:color-mix(in srgb,var(--akzent-wahl) 11%,#fff)!important}
+html[data-akzent] body[data-fach=werken] [style*="var(--werken)"],html[data-akzent] body[data-fach=musik] [style*="var(--musik)"],html[data-akzent] body[data-fach=kunst] [style*="var(--kunst)"]{--akzent:var(--akzent-wahl)!important;--akzent-hell:color-mix(in srgb,var(--akzent-wahl) 11%,#fff)!important}
 
 /* Knopf in der Kopfzeile und Farbwahl (frei wählbar: Farbfläche + Farbton) */
 .gsd-punkt{display:block;width:16px;height:16px;border-radius:50%;background:var(--p,var(--akzent));box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.12)}
@@ -34,11 +34,11 @@ html[data-akzent] body[data-fach=werken] [style*="var(--werken)"]{--akzent:var(-
 @media screen{
 html.gs-dunkel{
   --papier:#1b1d20; --karte:#25282c; --tinte:#e4e7eb; --grau:#a2a9b3; --hell:#939ba6; --linie:#3a3f46; --flaeche:#30343a;
-  --mathe:#5789e5; --deutsch:#e87462; --sachunterricht:#4fa97b; --schulgarten:#96a549; --werken:#c28455; --zs-fm:#a17dd2;
+  --mathe:#5789e5; --deutsch:#e87462; --sachunterricht:#4fa97b; --schulgarten:#96a549; --werken:#c28455; --musik:#dfa63f; --kunst:#e07aac; --zs-fm:#a17dd2;
   --zs-gsm:#d9a04a; --zs-gm:#5789e5; --zs-gd:#e87462; --zs-gs:#4fa97b; --zs-kk:#d9709a; --zs-htw:#c0a15c; --zs-gsz:#3fa9ae; --zs-bp:#d26795;
   --mathe-hell:color-mix(in srgb,var(--mathe) 20%,#25282c); --deutsch-hell:color-mix(in srgb,var(--deutsch) 20%,#25282c);
   --sachunterricht-hell:color-mix(in srgb,var(--sachunterricht) 20%,#25282c); --schulgarten-hell:color-mix(in srgb,var(--schulgarten) 20%,#25282c);
-  --werken-hell:color-mix(in srgb,var(--werken) 20%,#25282c);
+  --werken-hell:color-mix(in srgb,var(--werken) 20%,#25282c); --musik-hell:color-mix(in srgb,var(--musik) 20%,#25282c); --kunst-hell:color-mix(in srgb,var(--kunst) 20%,#25282c);
   --akzent:var(--mathe); --akzent-hell:var(--mathe-hell);
   --schatten:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
   color-scheme:dark;
@@ -47,7 +47,7 @@ html.gs-dunkel[data-akzent]{--akzent-wahl-d:color-mix(in srgb,var(--akzent-wahl)
 html.gs-dunkel[data-akzent] body,html.gs-dunkel[data-akzent] body[data-fach]{--akzent:var(--akzent-wahl-d);--akzent-hell:color-mix(in srgb,var(--akzent-wahl) 22%,#25282c)}
 html.gs-dunkel[data-akzent] body[data-fach=mathe] [style*="var(--mathe)"],html.gs-dunkel[data-akzent] body[data-fach=deutsch] [style*="var(--deutsch)"],
 html.gs-dunkel[data-akzent] body[data-fach=sachunterricht] [style*="var(--sachunterricht)"],html.gs-dunkel[data-akzent] body[data-fach=schulgarten] [style*="var(--schulgarten)"],
-html.gs-dunkel[data-akzent] body[data-fach=werken] [style*="var(--werken)"]{--akzent:var(--akzent-wahl-d)!important;--akzent-hell:color-mix(in srgb,var(--akzent-wahl) 22%,#25282c)!important}
+html.gs-dunkel[data-akzent] body[data-fach=werken] [style*="var(--werken)"],html.gs-dunkel[data-akzent] body[data-fach=musik] [style*="var(--musik)"],html.gs-dunkel[data-akzent] body[data-fach=kunst] [style*="var(--kunst)"]{--akzent:var(--akzent-wahl-d)!important;--akzent-hell:color-mix(in srgb,var(--akzent-wahl) 22%,#25282c)!important}
 html.gs-dunkel body[data-fach=referendariat]{--akzent-hell:color-mix(in srgb,var(--zs-gsz) 20%,#25282c)}
 html.gs-dunkel body[data-fach=gestalten]{--akzent-hell:color-mix(in srgb,var(--zs-fm) 20%,#25282c)}
 html.gs-dunkel body{background:var(--papier);color:var(--tinte)}
@@ -67,6 +67,7 @@ html.gs-dunkel .ab-rahmen.handy .ab-datei-nav{background:var(--papier);box-shado
 html.gs-dunkel .ab-rahmen.handy .ab-datei-nav>button{background:var(--karte)}
 /* Bilder-Flächen: Zeichnungen haben dunkle Linien und Schrift – auf gedämpft hellem Grund bleiben sie lesbar */
 html.gs-dunkel .karte .kbild,html.gs-dunkel .thema-kopf .tbild:not(.il){background:color-mix(in srgb,var(--akzent) 13%,#cfd3d9)}
+html.gs-dunkel .karte .kbild:has(.ksymbol){background:var(--akzent-hell)}
 /* Kopfzeile */
 html.gs-dunkel [data-tip]::after{background:rgba(27,29,32,.92)}
 html.gs-dunkel .klassen button{background:rgba(255,255,255,.08)}

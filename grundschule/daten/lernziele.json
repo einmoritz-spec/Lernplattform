@@ -558,6 +558,10 @@
   "werken": {
    "form": "k",
    "pruef": "op"
+  },
+  "musik": {
+   "form": "k",
+   "pruef": "op"
   }
  },
  "satzform": {
@@ -611,6 +615,10 @@
    "werken": [
     "th/werken",
     "6"
+   ],
+   "musik": [
+    "th/musik",
+    "8"
    ]
   }
  },
@@ -661,6 +669,10 @@
    "werken": [
     "th/werken",
     "8"
+   ],
+   "musik": [
+    "th/musik",
+    "9"
    ]
   }
  },
@@ -1323,7 +1335,8 @@
     "sachunterricht": "Der Schüler",
     "deutsch": "Die Schülerinnen und Schüler",
     "schulgarten": "Die Schülerinnen und Schüler",
-    "werken": "Die Schülerinnen und Schüler"
+    "werken": "Die Schülerinnen und Schüler",
+    "musik": "Die Schülerinnen und Schüler"
    }
   },
   "komponenten": {

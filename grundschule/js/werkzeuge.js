@@ -598,6 +598,7 @@ return {
   zeige(name, box) {
     const [n, arg] = name.split(":");
     if (n === "rechnen" && GENERATOREN[arg]) return rechnen(box, arg);
+    if (n === "lieder" || n === "rhythmus") { const [, inh] = rahmen(box, n === "lieder" ? "Lieder anhören und mitsingen" : "Rhythmusbaukasten"); window.MusikWerkzeug?.(inh, n, arg); return; }
     if (REGISTER[n]) return REGISTER[n](box, arg ? +arg : undefined);
   },
 };

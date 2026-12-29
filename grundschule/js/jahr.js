@@ -14,7 +14,7 @@
     griff: ic('<circle cx="9" cy="6" r="1.2"/><circle cx="15" cy="6" r="1.2"/><circle cx="9" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><circle cx="9" cy="18" r="1.2"/><circle cx="15" cy="18" r="1.2"/>'),
     haken: ic("M5 12.5l4.5 4.5L19 7"), einheit: ic('<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>'),
     hoch: ic("M6 15l6-6 6 6"), runter: ic("M6 9l6 6 6-6"), buch: ic("M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5") };
-  const FACH_KURZ = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
+  const FACH_KURZ = Faecher.namen();
   const PORTAL_LAND = { HE: "he", TH: "th", ST: "lsa" };
   const WH = 40, BH = 30; // Zeilenhöhe Woche, Ferienband
   const tag = 864e5;
@@ -58,7 +58,7 @@
   /* alle Stufen der Klasse (Jahrgangsmischung 1–3 → [1, 2, 3]) */
   const stufen = k => window.PlanKlassen?.stufenVon(stufe(k)) || [+stufe(k)];
   const fuerStufe = (t, k) => { const l = stufen(k); return !!t.klassen?.some(x => l.includes(+x)); };
-  function faecher(e) { return ["mathe", "deutsch", "sachunterricht", ...(e.land === "TH" ? ["schulgarten", "werken"] : [])]; }
+  function faecher(e) { return ["mathe", "deutsch", "sachunterricht", ...(e.land === "TH" ? ["schulgarten", "werken"] : []), ...Faecher.ids.filter(f => Faecher.F[f].spaeter)].filter(Faecher.an); }
   const themen = () => new Map(C.Z.index.map(t => [t.fach + "/" + t.id, t]));
   const titelVon = (x, th = themen()) => th.get(x.thema)?.titel || x.text || "?";
 

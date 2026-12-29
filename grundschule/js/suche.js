@@ -9,6 +9,7 @@ window.Suche = (() => {
   let Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben;
   const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
   const IC = {
+    note: '<svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>',
     krimi: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8.7 9a2 2 0 1 1 2.7 1.9q-.8.3-.8 1.1M10.6 13.6v.1"/>',
     sudoku: '<rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/>',
     blatt: "M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6", kal: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
@@ -118,7 +119,7 @@ window.Suche = (() => {
     Q.zettel = [...zt, ...nt];
   }
   /* Bausteine: aus dem geladenen Editor (mit eigenen Namen), sonst aus dem Verzeichnis – eigene Namen und Ausgeblendetes von Hand anwenden */
-  const BFACH = { mathe: ["Mathe", "mathe"], deutsch: ["Deutsch", "deutsch"], sache: ["Sachunterricht", "sachunterricht"], "f:schulgarten": ["Schulgarten", "schulgarten"], "f:werken": ["Werken", "werken"], text: ["Gestalten"], quiz: ["Rätsel"], bewertung: ["Bewerten"], material: ["Klasse"], eigene: ["Eigene"] };
+  const BFACH = { mathe: ["Mathe", "mathe"], deutsch: ["Deutsch", "deutsch"], sache: ["Sachunterricht", "sachunterricht"], "f:schulgarten": ["Schulgarten", "schulgarten"], "f:werken": ["Werken", "werken"], "f:musik": ["Musik", "musik"], "f:kunst": ["Kunst", "kunst"], text: ["Gestalten"], quiz: ["Rätsel"], bewertung: ["Bewerten"], material: ["Klasse"], eigene: ["Eigene"] };
   function bausteine() {
     let l = null; try { l = window.ABEditor?.bausteinListe?.(); } catch { }
     if (!l) {
@@ -133,6 +134,10 @@ window.Suche = (() => {
   }
   const themen = () => Q.themen ||= Z.index.map(t => feld({ t, kurz: glatt(t.kurz) }, t.titel, t.text));
   const lehrplan = () => Q.lehrplan ||= Object.values(Z.knoten).map(r => feld({ r }, r.k.titel, r.text));
+  /* Lieder zum Anhören und Rhythmusbaukasten, nur wenn das Fach Musik an ist */
+  let liederRoh = null;
+  const lieder = () => !window.Faecher.an("musik") || !FAECHER.musik ? [] : Q.lieder ||= [["Rhythmusbaukasten", "rhythmus", "rhythmus noten klatschen takt instrumente silben"], ["Lieder anhören und mitsingen", "lieder", "lied singen noten liederbuch kanon"], ...(liederRoh || []).map(l => [l.t, "lieder/" + l.id, "lied noten singen " + l.g + " " + l.q])]
+    .map(([b, h, s]) => feld({ href: "#/musik/" + h, b, ic: IC.note, f: "var(--musik)", k: h.startsWith("lieder/") ? "Lied" : "Musik" }, b, s));
   const auf = () => Q.auf ||= SEITEN.map(([b, href, ic, s]) => feld({ href: href[0] === "@" ? "#" : href, knopf: href[0] === "@" ? href.slice(1) : "", b, ic: IC[ic], f: "var(--akzent)", k: /^#\/klasse/.test(href) ? "Tafeltool" : /^#\/gestalten/.test(href) ? "Unterricht gestalten" : "" }, b, s));
   const druck = () => (window.Druckmaterial?.liste() || []).map(m => ({ m, ti: glatt(m.titel), tx: glatt(Druckmaterial.suchtext(m) + " ausdrucken druckmaterial kopiervorlage"), kl: m.klassen, titel0: m.titel }));   // nur mit Code
   const klassenl = () => Q.kl ||= !Z.kl?.eintraege ? null : Z.kl.eintraege.map(e => {
@@ -202,7 +207,7 @@ window.Suche = (() => {
     const E = {};
     E.themen = top(themen().filter(x => passtLand(x.t)), F, (x, w) => { const g = zaehle(x.tx, " " + w[0] + " ", 8); return g * .3 + Math.min(4, zaehle(x.tx, " " + w[0], g + 4) - g) * .1 + (x.kurz.includes(" " + w[0]) ? 1.5 : 0); });
     for (const t of E.themen) t.ganz = t.w.every(x => zaehle(t.x.tx, " " + x + " ", 3) === 3);   // das Wort kommt im Thema oft vor
-    E.auf = top(auf(), F).filter(x => x.s >= 2);
+    E.auf = top([...auf(), ...lieder()], F).filter(x => x.s >= 2);
     for (const k of ["blaetter", "planung", "zettel", "bausteine"]) E[k] = top(Q[k], F);
     E.stunden = top(stunden(), F);
     E.fertig = top(fertige(), F);
@@ -241,7 +246,7 @@ window.Suche = (() => {
     return v[b.length];
   }
   const vokabeln = () => woerter([...Z.index.map(t => t.titel + " " + t.kurz), ...lehrplan().map(x => x.titel0),
-      ...[Q.bausteine, klassenl(), stunden(), fertige(), referendariat(), arten(), auf(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
+      ...[Q.bausteine, klassenl(), stunden(), fertige(), referendariat(), arten(), auf(), lieder(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
   function aehnlich(w, vok) {
     if (w.length < 5 || vok.has(w)) return null;   // bekannte Wörter nicht „verbessern“
     const max = w.length > 9 ? 2 : 1;
@@ -312,13 +317,20 @@ window.Suche = (() => {
   const nachladen = () => { if (!$("#suche").hidden && letzte) suchen(letzte, true); };
   function bereichSetzen(b) { bereich = b; suchen($("#suchEingabe").value); $("#suchTreffer").scrollTop = 0; $("#suchChips .an")?.scrollIntoView({ block: "nearest", inline: "center" }); }
   function auf_() {
-    $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; bereich = ""; letzte = "";
+    const offen = !$("#suche").hidden && !geht; $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; bereich = ""; letzte = "";
+    i.placeholder = innerWidth < 560 ? "Thema, Arbeitsblatt …" : "Thema, Baustein, Arbeitsblatt, Zettel …";
     eigenes(); if (window.ABEditor || bs) bausteine();
-    suchen(""); i.focus();
-    setTimeout(() => { themen(); lehrplan(); }, 30);   // Thementexte schon vor dem ersten Buchstaben vorbereiten
+    suchen(""); knopf(); i.focus({ preventScroll: true }); if (!offen) bewege(true);
+    clearTimeout(spaeter); vorher = vorbereiten; spaeter = setTimeout(() => vorher?.(), 340);   // Großes erst nach der Bewegung laden oder mit dem ersten Buchstaben
+  }
+  let spaeter = 0, vorher = null;
+  function vorbereiten() {
+    vorher = null; themen(); lehrplan();
     themenTexte();
     if (!bs) fetch("daten/bausteine-suche.json").then(r => r.json()).then(d => { bs = d; bausteine(); eigenes(); nachladen(); }).catch(() => { });
     if (window.Druckmaterial && !Druckmaterial.liste().length) Druckmaterial.daten().then(l => { if (l.length) nachladen(); });
+    Q.themen = null;   // Fächer können ein- oder ausgeschaltet worden sein
+    if (!liederRoh && window.Faecher.an("musik")) fetch("daten/lieder.json").then(r => r.json()).then(d => { liederRoh = d; Q.lieder = null; nachladen(); }).catch(() => { });
     if (!Z.kl) klassenleben().then(nachladen).catch(() => { });
     /* Beispielstunden und Referendariat erst jetzt laden */
     if (!stundenRoh) fetch("daten/beispielstunden.json").then(r => r.json()).then(d => { stundenRoh = d; Q.stunden = null; nachladen(); }).catch(() => { });
@@ -330,11 +342,41 @@ window.Suche = (() => {
     if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; nachladen(); }).catch(() => { }); }
     volltext();
   }
-  const zu = () => { $("#suche").hidden = true; };
+  /* ---------- Öffnen und Schließen: Die Glasleiste der Startseite gleitet nach oben und wird zum Suchfeld, die Treffer blenden darunter ein ---------- */
+  let geht = false, laufend = [], farbe = null;
+  const ruhig = matchMedia("(prefers-reduced-motion:reduce)");
+  function bewege(auf) {
+    const o = $("#suche"), feld = $(".such-feld", o), karte = $(".su-karte", o); laufend.forEach(a => a.cancel()); laufend = []; geht = !auf; o.classList.toggle("geht", geht);
+    const fertig = () => { laufend.forEach(a => a.cancel()); laufend = []; if (!auf) { geht = false; o.classList.remove("geht"); o.hidden = true; } };
+    leiste(auf); if (ruhig.matches || !feld.animate) return fertig();
+    const l = $(".st-such"), q = l?.getBoundingClientRect(), f = feld.getBoundingClientRect(), von = q && q.width && q.bottom > 0 && q.top < innerHeight, cs = getComputedStyle(feld), voll = cs.backgroundColor, r = cs.borderTopLeftRadius;
+    if (auf && von) window.Szene?.fallen?.(l);
+    const klein = von ? { transform: `translate(${q.left - f.left}px,${q.top - f.top}px)`, clipPath: `inset(0 ${Math.max(0, f.width - q.width)}px ${f.height - q.height}px 0 round ${getComputedStyle(l).borderTopLeftRadius})`, backgroundColor: "rgba(255,255,255,.3)" } : { transform: "translateY(-10px)", opacity: 0 },
+      gross = von ? { transform: "none", clipPath: `inset(0 0 0 0 round ${r})`, backgroundColor: voll } : { transform: "none", opacity: 1 };
+    const zeit = { duration: auf ? 340 : 240, easing: auf ? "cubic-bezier(.22,.9,.24,1)" : "cubic-bezier(.4,0,.2,1)", fill: "both" }, lauf = (e, a, b, mehr) => laufend.push(e.animate(auf ? [a, b] : [b, a], { ...zeit, ...mehr }));
+    lauf(feld, klein, gross); lauf(o, { backgroundColor: "rgba(20,30,52,0)" }, { backgroundColor: getComputedStyle(o).backgroundColor });
+    lauf(karte, { opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }, auf ? { delay: 70, duration: 300 } : { duration: 140 });
+    for (const e of [$("input", feld), $("button", feld)]) lauf(e, { opacity: 0 }, { opacity: 1 }, auf ? { delay: 90, duration: 200 } : { duration: 110 });
+    const dies = laufend; Promise.all(dies.map(a => a.finished)).then(() => { if (dies === laufend) fertig(); }).catch(() => { });
+  }
+  /* Statusleiste am Handy dunkelt mit ab */
+  function leiste(auf) {
+    const m = $('meta[name="theme-color"]'); if (!m) return;
+    if (!auf) { if (farbe && m.content === farbe[1]) m.content = farbe[0]; farbe = null; return; }
+    if (farbe) return; const t = document.createElement("i"); t.style.color = m.content; document.body.append(t); const a = getComputedStyle(t).color.match(/[\d.]+/g)?.map(Number), b = getComputedStyle($("#suche")).backgroundColor.match(/[\d.]+/g)?.map(Number); t.remove(); if (!a || !b) return;
+    const k = b[3] ?? 1, neu = `rgb(${[0, 1, 2].map(i => Math.round(a[i] * (1 - k) + b[i] * k)).join(",")})`; farbe = [m.content, neu]; m.content = neu;
+  }
+  const knopf = () => $("#suchZu").setAttribute("aria-label", $("#suchEingabe").value ? "Eingabe löschen" : "Suche schließen");
+  /* sofort: es folgt eine andere Seite oder ein anderes Fenster */
+  const zu = sofort => { const o = $("#suche"); if (o.hidden || geht && !sofort) return; clearTimeout(spaeter); $("#suchEingabe").blur(); if (!sofort) return bewege(false); laufend.forEach(a => a.cancel()); laufend = []; geht = false; o.classList.remove("geht"); leiste(false); o.hidden = true; };
   function binden(C) {
     ({ Z, FAECHER, RAHMEN, themaKey, passtLand, planAn, fachAn, lpName, zsHeftName, zsKlasse, klassenleben } = C);
     const i = $("#suchEingabe"), box = $("#suchTreffer"), ch = $("#suchChips");
-    let t = 0; i.oninput = () => { clearTimeout(t); t = setTimeout(() => suchen(i.value), 60); };
+    new MutationObserver(() => { if ($("#suche").hidden) { laufend.forEach(a => a.cancel()); laufend = []; geht = false; $("#suche").classList.remove("geht"); leiste(false); } }).observe($("#suche"), { attributes: true, attributeFilter: ["hidden"] });
+    $("#suchZu").onclick = () => { if (!i.value) return zu(); i.value = ""; suchen(""); knopf(); i.focus({ preventScroll: true }); };
+    /* Treffer enden über der Bildschirmtastatur */
+    const vv = window.visualViewport, hoch = () => $("#suche").style.setProperty("--su-h", Math.round(vv.height) + "px"); if (vv) { hoch(); vv.addEventListener("resize", hoch); }
+    let t = 0; i.oninput = () => { vorher?.(); knopf(); clearTimeout(t); t = setTimeout(() => suchen(i.value), 60); };
     i.onkeydown = e => {
       const as = zeilen();
       if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); auswahl += e.key === "ArrowDown" ? 1 : -1; waehle(); as[auswahl]?.scrollIntoView({ block: "nearest" }); }
@@ -345,12 +387,12 @@ window.Suche = (() => {
     box.onclick = e => {
       const g = e.target.closest(".su-gr[data-b]"); if (g) return bereichSetzen(g.dataset.b);
       const a = e.target.closest("a"); if (!a) return;
-      if (a.dataset.knopf) { e.preventDefault(); zu(); setTimeout(() => $(a.dataset.knopf)?.click()); return; }
-      if (a.dataset.zettel) { e.preventDefault(); zu(); window.Zettel?.springe?.(a.dataset.zettel); return; }
-      if (!a.dataset.zs) zu(); // Zeitschriften schließt die Suche selbst (app.js)
+      if (a.dataset.knopf) { e.preventDefault(); zu(true); setTimeout(() => $(a.dataset.knopf)?.click()); return; }
+      if (a.dataset.zettel) { e.preventDefault(); zu(true); window.Zettel?.springe?.(a.dataset.zettel); return; }
+      if (!a.dataset.zs) zu(true); // Zeitschriften schließt die Suche selbst (app.js)
     };
   }
   /* für andere Listen (js/blaetter-uebersicht.js): Einträge mit ti (Titel) und tx (Text), beide durch glatt, mit derselben Sprache vergleichen */
   const vergleich = q => { const F = frage(q); return { klasse: F.klasse, punkte: x => passt(F, x.ti, x.tx) }; };
-  return { auf: auf_, binden, glatt, vergleich };
+  return { auf: auf_, zu, binden, glatt, vergleich };
 })();

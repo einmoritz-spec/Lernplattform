@@ -257,7 +257,7 @@ function offen(a, st) {
 /* ---------- Pflanzen in die Landschaft setzen ---------- */
 let el, cx, wuchs = [], st = null, samen = [], key = "", weht = 0, zeiger = null, neuVon = null;
 const GRUND = { fruehling: "#8fae67", sommer: "#7a9c58", herbst: "#a59458", winter: "#eef3f9" }, GRAS = { fruehling: "#7f9c55", sommer: "#728f4e", herbst: "#a88f4c", winter: "#b9b3a5" };
-const PX = h => 6.1 * Math.sqrt(h);
+const PX = h => 6.1 * Math.sqrt(h), FUSS = h => 5 + PX(h) * .11;
 function setzen(s) {
   const wiese = s.wiese, lage = s.meer ? "duene" : (wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : ""), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
   for (const t of plan(lage, s.d.getFullYear() + (s.d.getMonth() > 9 ? 0 : 0))) {
@@ -266,8 +266,12 @@ function setzen(s) {
     const vorn = x => { const o = s.boden(x); return s.held ? Math.min(H, s.wl + (wiese ? 76 : 48)) : H; }; let y0, x0, g0;
     if (weit) { y0 = s.wl + (H - s.wl) * -tf; g0 = .2 + .72 * -tf; const b = s.bach(y0); x0 = Math.abs(u) === 1 ? b.x + u * (b.b * .5 + 14 * S * g0) : u * B; } else { x0 = u * B; const o = s.boden(x0); y0 = o + (vorn(x0) - o) * tf; g0 = .82 + .3 * tf; }
     for (let i = 0; i < n; i++) {
-      const breit = Math.sqrt(n) * PX(Math.min(t.a.h, 60)) * .33 * S * g0, a = w() * TAU, q = Math.sqrt(w()), x = x0 + cos(a) * q * breit * 1.5; let y = y0 + sin(a) * q * breit * (weit ? .3 : .55); const r = Array.from({ length: 40 }, w), kl = .8 + w() * .36, f = w(), nei = (w() - .5) * .42;
-      if (x < -6 || x > B + 6) continue; if (weit) { const b = s.bach(y); if (Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else y = klemm(y, s.boden(x) + (s.meer ? 7 : 5) * S, vorn(x) + (s.held ? 0 : 2));
+      const breit = Math.sqrt(n) * PX(Math.min(t.a.h, 60)) * .33 * S * g0, a = w() * TAU, q = Math.sqrt(w()); let x = x0 + cos(a) * q * breit * 1.5, y = y0 + sin(a) * q * breit * (weit ? .3 : .55); const r = Array.from({ length: 40 }, w), kl = .8 + w() * .36, f = w(), nei = (w() - .5) * .42;
+      if (x < -6 || x > B + 6) continue; if (weit) { const b = s.bach(y); if (Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else {
+        /* Der ganze Fuß steht auf dem Boden, nicht nur die Mitte: am Seeufer landeinwärts rücken, bis links und rechts Land ist */
+        const fuss = FUSS(t.a.h) * S, land = x => Math.max(s.boden(x - fuss), s.boden(x), s.boden(x + fuss)) + (s.meer ? 7 : 5) * S, tief = x => vorn(x) + (s.held ? (wiese ? 0 : -14) : 2);
+        if (!wiese) for (let k = 0; k < 90 && land(x) > Math.min(y, tief(x)); k++) x += x < B / 2 ? -2 : 2; if (x < 2 || x > B - 2) continue; y = klemm(y, land(x), Math.max(land(x), tief(x)));
+      }
       if (!weit && wiese && t.a.h > 45 && s.sitze.some(z => Math.abs(z.x - x) < 12 * S)) continue;
       const g = weit ? .2 + .72 * klemm((y - s.wl) / (H - s.wl)) : .82 + .3 * klemm((y - s.boden(x)) / Math.max(20, H - s.boden(x))), p = { t, x, y, r, nei, h: PX(t.a.h) * S * g * kl, von: t.von + f * D * .42, weit, ph: w() * 6, v: 0, aus: 0, leer: 0 }; p.bis = p.von + D * .58; if (zustand(t, p, d)) aus.push(p);
     }
@@ -333,5 +337,5 @@ for (const n of ["pointerup", "pointercancel"]) document.addEventListener(n, e =
 /* Eine Art allein und scharf, für die Sammlung: stufe knospe, bluete, frucht */
 function portraet(ziel, id, stufe = "bluete") { duenn = .8; const a = ART[id], c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, w = wuerfel(id.length * 97 + 5), r = Array.from({ length: 40 }, w), h = Math.min(H * .7, B * .8); c.save(); c.translate(B / 2, H * .93); const e = h / 120; c.scale(e, e); a.z(c, probe(id, 120, { b: stufe === "knospe" ? 0 : 1, s: stufe === "frucht" && a.nach >= SAMT ? .5 : 0, d: .1, monat: stufe === "frucht" ? 10 : 6 }, r)); c.restore(); }
 window.Sammlung?.quelle?.("pflanze", { ART, treffer, portraet });
-return { ART, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, liste: () => wuchs.map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
+return { ART, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
 })();
