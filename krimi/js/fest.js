@@ -4,7 +4,7 @@ window.KrimiFest = (() => {
 'use strict';
 if (!FEST || !FestBilder || FEST_FAELLE.length < 10) return null;
 const T = FEST, IDS = T.akte.flatMap(([, l]) => l), S = 'krimi.fest', { bild, klein } = FestBilder;
-const FAELLE = FEST_FAELLE.map((f) => { const t = T.faelle[f.id]; return { ...f, nacht: 1, heim: 'fest', titel: t.titel, art: t.art, ein: t.ein, ich: t.ich, rest: t.rest, der: t.der, dem: t.dem, tat: t.tat, taeter: t.taeter || f.taeter, jetzt: t.jetzt, rollen: Object.fromEntries(f.personen.map((p) => [p, T.wer[p]])), schluss: t.fertig, spruch: t.spruch, miene: t.miene, ohneBlatt: 1 }; });
+const FAELLE = FEST_FAELLE.map((f) => { const t = T.faelle[f.id]; return { ...f, nacht: 1, heim: 'fest', titel: `${t.wo}: ${t.titel}`, art: t.art, ein: t.ein, ich: t.ich, rest: t.rest, der: t.der, dem: t.dem, tat: t.tat, taeter: t.taeter || f.taeter, jetzt: t.jetzt, rollen: Object.fromEntries(f.personen.map((p) => [p, T.wer[p]])), schluss: t.fertig, spruch: t.spruch, miene: t.miene, ohneBlatt: 1 }; });
 const fall = (id) => FAELLE.find((f) => f.id == id), nr = (id) => IDS.indexOf(id) + 1;
 const FARBE = { A: '#c4424c', B: '#2f6ea6', C: '#3c8653', D: '#b9740f', E: '#7a56a6', F: '#26808a', G: '#a84f86', J: '#2f6ea6', K: '#b9740f', L: '#c4424c', T: '#7a56a6', W: '#b3343d' }, farbe = (p) => FARBE[Leute.L[p].n[0]] || '#2b2030';
 let app = null, g = lies();   // g: welche Szenen schon zu Ende gesehen sind, { fest1: { vor: 1, nach: 1 }, geschenk: 'buch' }
