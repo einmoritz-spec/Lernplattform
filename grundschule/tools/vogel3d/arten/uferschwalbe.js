@@ -1,0 +1,18 @@
+/* Maße und Farben am Foto geschätzt, relativ zum Zaunkönig, siehe LIES_MICH.md */
+module.exports = {
+  id: "uferschwalbe",
+  name: "Uferschwalbe",
+  laenge_cm: 12.5,
+  gestalt: { rumpf: [1.08, .88, .9], haltung: 26, kopf: 1.0, hals: [0, 0], scheitel: -.1, stirn: -.15, haube: 0, bein: .5, beindicke: .7 },
+  schwanz: { l: 1.1, b: .9, winkel: -55, kerbe: .3, stufe: 0, spiess: 0 },
+  fluegel: { l: 2.0, spitz: 1 },
+  schnabel: { l: .42, h: .85, b: 1.7, kegel: .1, bogen: .15, haken: .1, kreuz: 0, oben: [26, 25, 28], unten: [30, 28, 30] },
+  auge: { r: .88, iris: [34, 24, 20], ring: [28, 28, 38] },
+  beinfarbe: [62, 50, 46],
+  farben: { ruecken: [118, 100, 84], schulter: [114, 97, 82], buerzel: [126, 108, 92], oberschwanz: [112, 95, 80], brust: [136, 117, 100], bauch: [245, 243, 238], flanke: [214, 204, 192], steiss: [242, 240, 234], kehle: [245, 243, 238], kinn: [243, 241, 236], halsseite: [128, 110, 94], nacken: [116, 99, 84], scheitel: [110, 93, 79], stirn: [122, 104, 88], zuegel: [92, 77, 65], ueberauge: [126, 108, 92], augenstrich: [104, 88, 74], ohr: [108, 91, 77], wange: [120, 102, 87], bart: [232, 226, 216] },
+  muster: {},
+  schwinge: { hand: { c: [72, 61, 54], saum: [98, 84, 73] }, arm: { c: [72, 61, 54], saum: [98, 84, 73] }, schirm: { c: [72, 61, 54], saum: [98, 84, 73] }, handdecken: { c: [72, 61, 54], saum: [98, 84, 73] }, daumen: { c: [72, 61, 54], saum: [98, 84, 73] }, grosse: { c: [72, 61, 54], saum: [98, 84, 73] }, mittlere: { c: [100, 84, 71], saum: [130, 112, 96] }, kleine: { c: [110, 93, 79], saum: [134, 116, 100] }, unter: { c: [98, 84, 74] } },
+  schwanzfedern: { innen: { c: [80, 68, 59], fleck: [238, 236, 230] }, aussen: { c: [76, 64, 56], fleck: [238, 236, 230] } },
+  wesen: { gang: "laufen", schlag: 8, wippen: 0, gewichte: { singen: 2 } },
+  feder: .85,
+};

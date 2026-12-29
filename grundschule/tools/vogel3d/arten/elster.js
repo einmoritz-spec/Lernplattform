@@ -1,0 +1,20 @@
+/* Maße und Farben am Foto geschätzt, relativ zum Zaunkönig, siehe LIES_MICH.md */
+module.exports = {
+  id: "elster",
+  name: "Elster",
+  laenge_cm: 46,
+  gestalt: { rumpf: [1, 1, .98], haltung: 22, kopf: .95, hals: [.15, .25], scheitel: 0, stirn: 0, haube: 0, bein: 1.2, beindicke: 1.2 },
+  schwanz: { l: 2.75, b: 1.05, winkel: -35, kerbe: 0, stufe: 1, spiess: 0 },
+  fluegel: { l: 1.05, spitz: 0 },
+  schnabel: { l: .95, h: 1.6, b: 1.2, kegel: .2, bogen: .35, haken: .12, kreuz: 0, oben: [38, 38, 41], unten: [34, 34, 37] },
+  auge: { r: .78, iris: [42, 28, 20], ring: [24, 24, 27] },
+  beinfarbe: [32, 32, 34],
+  farben: { ruecken: [30, 31, 38], schulter: [238, 236, 230], buerzel: [90, 90, 94], oberschwanz: [26, 26, 30], brust: [27, 27, 33], bauch: [238, 236, 230], flanke: [238, 236, 230], steiss: [25, 25, 28], kehle: [26, 26, 30], kinn: [26, 26, 30], halsseite: [26, 26, 30], nacken: [26, 26, 30], scheitel: [28, 29, 36], stirn: [26, 26, 30], zuegel: [26, 26, 30], ueberauge: [26, 26, 30], augenstrich: [26, 26, 30], ohr: [26, 26, 30], wange: [26, 26, 30], bart: [26, 26, 30] },
+  muster: {},
+  schwinge: { hand: { c: [30, 34, 44], innen: [238, 236, 230] }, arm: { c: [34, 62, 112], saum: [52, 104, 150] }, schirm: { c: [34, 60, 112], saum: [44, 46, 58] }, handdecken: { c: [28, 48, 66] }, daumen: { c: [28, 29, 36] }, grosse: { c: [36, 66, 112], saum: [50, 96, 140] }, mittlere: { c: [28, 29, 36], saum: [44, 46, 58] }, kleine: { c: [28, 29, 36], saum: [44, 46, 58] }, unter: { c: [28, 29, 36] } },
+  schwanzfedern: { innen: { c: [30, 58, 54] }, aussen: { c: [36, 58, 84] } },
+  wesen: { gang: "huepfen", schlag: 8, wippen: .5, gewichte: {} },
+  feder: .7,
+  schiller: { farbe: [36, 110, 130], staerke: .6, schwanz: [40, 130, 96], schwinge: [40, 90, 190] },
+  borsten: 1,
+};
