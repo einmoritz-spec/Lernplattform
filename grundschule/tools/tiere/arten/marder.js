@@ -86,7 +86,7 @@
     plus: [["kopf", 18.6, 18.6, 1.9, 2.2, 1.8, 1.3, 1], ["hl0", -10.5, 10.6, 3, 4, 4.4, 2.2, 1.8], ["vl1", 6.6, 8, 2.6, 1.4, 2.4, 1.1, .8]],
     haar: { laenge: 1.6, dichte: 1.15, teile: { kopf: .5, kiefer: .45, vorn: .6, hinten: .7, hals: 1, schwanz: 1.7 } }, streu: .16,
     ohr,
-    auge: { ort: [20.7, 20.5], r: .66, vor: -.18, farbe: "#2a170a", ring: "#140c07", pupille: .65, hoch: .85, schraeg: 14 },
+    auge: { ort: [20.7, 20.5], r: .68, vorn: .3, farbe: "#2a170a", ring: "#140c07", pupille: .65, hoch: .8, schraeg: 14 },
     nase: { ort: [25.5, 17.6], r: [.55, .62, .72], winkel: -18, farbe: "#2b1b14", glanz: .5 },
     farbe: farbeMarder,
     zusatz: (t) => { beiwerk(t); busch(t, 2300, 4.9); },

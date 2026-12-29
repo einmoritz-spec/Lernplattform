@@ -3,7 +3,7 @@
   const farbeReh = (K) => (p) => {
     const { x, y, z, teil, u, v, kx, ky, kz, w, r, r2 } = p, d = r * .5 + w * .5;
     if (teil === "kopf" || teil === "kiefer") {
-      let c = M(K.kopf, K.kopf2, d); if (kx > 1.7) c = M(c, "#4a3a30", weich(1.7, 2.5, kx) * (ky > -1.6 ? .55 : .2)); c = M(c, K.hell, oval(1.35, -1.55, 1.7, .55, kx, ky, .5) * .8); if (kx > 2.95 && ky < -1.05) c = M(c, "#efe9e0", .8);
+      let c = M(K.kopf, K.kopf2, d); c = M(c, "#6b5a4c", weich(.2, .9, ky) * weich(-.3, .4, kx) * .35); c = M(c, "#4a3a30", weich(1.7, 2.6, kx) * weich(-1.75, -1.2, ky) * .45); c = M(c, K.hell, oval(1.35, -1.6, 1.7, .5, kx, ky, .6) * .8); c = M(c, "#2b211c", oval(2.95, -.95, .42, .75, kx, ky, .5) * .8); c = M(c, "#efe9e0", oval(3.35, -1.15, .22, .28, kx, ky, .6) * .9); c = M(c, "#efe9e0", weich(2.0, 2.7, kx) * weich(-1.62, -1.78, ky));
       c = M(c, K.hell, oval(.75, .1, .85, .8, kx, ky, .5) * (kz > .5 ? .35 : 0)); return { c, l: .55 };
     }
     let c = M(K.ruecken, K.seite, weich(.75, -.1, v) * .8 + (d - .5) * .5); c = M(c, K.bauch, weich(-.35, -.8, v) * (teil === "rumpf" ? .9 : .25));
@@ -17,7 +17,7 @@
   const WINTER = { kopf: "#7f7265", kopf2: "#6b6056", ruecken: "#6b6156", seite: "#8b7e6d", bauch: "#a89c8c", hals: "#8d8171", bein: "#8b7a66", hell: "#cfc6b8", spiegel: "#f6f3ec", winter: true };
   const stange = z => { const f = (u, r) => M(M("#4b3a2c", "#6d5742", r), "#d9cdb5", weich(.72, 1, u)); return [
     { p: [[43.6, 104, z, 1.5], [42.4, 109, z + 1, 1.15], [42.6, 115, z + 2, .85], [43.4, 121, z + 1.6, .62], [43, 126.5, z + .8, .2]], farbe: (u, r) => u < .12 ? M("#5d4a39", "#7d6850", r) : f(u, r) }, { p: [[42.8, 116, z + 1.9, .8], [45.4, 119.5, z + 2, .55], [47, 123.4, z + 2.2, .16]], farbe: f }, { p: [[43.2, 121, z + 1.5, .6], [41, 123, z + 1.4, .42], [39.2, 126, z + 1.4, .14]], farbe: f }]; };
-  const ohr = K2 => ({ ort: [40.8, 103.4, 3.2], laenge: 12.5, breite: 6.6, winkel: 24, aus: 38, dreh: 40, bauch: .8, farbe: (t, x, inn, w) => inn ? M("#e6dccd", "#a08b78", x > .8 ? .8 : w * .5) : M(K2, "#3a2c23", weich(.72, 1, t) * .8 + weich(.8, 1, x) * .5) });
+  const ohr = K2 => ({ ort: [40.8, 103.4, 3.2], laenge: 13.2, breite: 7.4, winkel: 24, aus: 38, dreh: 40, bauch: .8, farbe: (t, x, inn, w) => inn ? M("#e6dccd", "#a08b78", x > .8 ? .8 : w * .5) : M(K2, "#3a2c23", weich(.72, 1, t) * .8 + weich(.8, 1, x) * .5) });
   const REH = {
     name: "Rehbock", latein: "Capreolus capreolus", laenge: 115, hoehe: 72, weich: 5, kopfWeich: 2.2, kopfMass: 5.2,
     gelenke: { becken: [-33, 64], lende: [-14, 66], brust: [6, 65], hals: [[25, 66], [34, 80]], kopf: [43, 99], kiefer: [45, 97] },
@@ -30,7 +30,7 @@
     plus: [["kopf", 45.5, 102.2, 1.4, 3.2, 2.2, 2.6, 1.6], ["vl1", 18.8, 38, 5.8, 2.3, 7, 2.2, 1.6], ["hl0", -37, 50, 6.4, 6, 10, 4.4, 4], ["hl1", -35, 38.5, 6.4, 2.6, 7, 1.9, 2]],
     haar: { laenge: 2.7, teile: { kopf: .55, kiefer: .5, vorn: .75, hinten: .85, hals: 1 } },
     ohr: ohr("#85603f"),
-    auge: { ort: [49, 100.3], r: 1.35, farbe: "#1f130d", ring: "#1c1512", pupille: .5, hoch: .82, schraeg: -12 }, nase: { ort: [61.6, 92.2], r: [1.7, 1.75, 1.75], winkel: -20 },
+    auge: { ort: [49, 100.1], r: 1.6, vorn: .2, farbe: "#1f130d", ring: "#1c1512", pupille: .5, hoch: .80, schraeg: -10 }, nase: { ort: [61.9, 92.4], r: [1.2, 1.45, 1.75], winkel: -20 },
     geweih: stange(2.6), farbe: farbeReh(SOMMER),
     haltungen: {
       ruhe: { vr: { x: -5 }, hr: { x: 9 }, hl: { x: -3 } },
