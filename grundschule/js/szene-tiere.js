@@ -93,8 +93,10 @@ function wegplan(r, id, k) {
   const klein = ART[id].klein, B = st.breit, D = st.hoch - st.wl, links = r() < .5 && !klein, eng = stufe > 3, spur = { gross: .66, klein: .34, klein2: .68, klein3: .5 }[k.n], raus = klein ? false : r() < .65 ? links : !links, n = Math.max(3, Math.round((5 + Math.floor(r() * 3)) * DAUER / 1200)), P = [], hinten = r() < .35 || eng;   // eng: Sind viele da, bleiben die Großen hinten und jeder Kleine in seiner Spur vorn
  
   let x = eng && klein ? spur : links ? .26 : .74; for (let i = 0; i < n; i++) { const vorn = Math.min((st.boden(x * B) - st.wl) / D - .06, st.held ? .42 : .72), t = klein ? misch(.34, vorn, eng ? { klein: .88, klein2: .7, klein3: .52 }[k.n] + .1 * r() : .35 + .6 * r()) : misch(.13, Math.max(.2, vorn * .92), hinten ? r() * .4 : .25 + .7 * r()); P.push({ x: x * B, y: st.wl + D * Math.min(t, vorn) }); x = eng && klein ? spur + (r() - .5) * .12 : klemm(x + (r() - .5) * (st.handy ? .5 : .36), st.handy ? .24 : .25, st.handy ? .76 : .74); }
+  if (!klein && st.teich) for (const q of P) q.y = Math.min(q.y, st.teich.y - st.teich.ry * 1.7);   // hinter dem Wasserloch vorbei, nicht hindurch
   const zeiten = [], ende = DAUER - 60; let t = 40 + r() * 20; for (let i = 0; i < n; i++) { zeiten.push(t); t += (ende - 50) / n * (.75 + .5 * r()); } const f = (ende - 40) / t; /* Nur manchmal führt der Weg an den Bach, dann einmal */
   const trink = r() < (id === "eichhoernchen" ? .3 : .5) && st.bach ? 1 + Math.floor(r() * (n - 2)) : -1; if (trink > 0) P[trink] = { x: st.bach(P[trink].y).x + B * .07 * (klein || P[trink].x > st.bach(P[trink].y).x ? 1 : -1), y: P[trink].y };
+  if (trink > 0 && st.teich && r() < .7) { const T = st.teich; P[trink] = { x: T.x + (klein || P[trink].x > T.x ? 1 : -1) * T.rx * 1.3, y: T.y - T.ry * .15 }; }   // meistens ans Wasserloch
   return { P, trink, zeiten: zeiten.map(z => z * Math.min(1, f)), ende, links, raus };
 }
 /* Dasselbe für Böschung, Wasser und Strand */
@@ -118,7 +120,8 @@ function drehbuch(m, W, alle, mo) {
   const dreh = nach => { if (nach === re) return; zu("ruhe"); const X = x, Y = y, R = re, L = ["ruhe", "dreh1", "dreh2", "dreh3", "dreh4"], d = klemm(A.cm / 150, .45, 1.15); stueck(d, u => { const f = klemm(u / d) * 8.98, i = Math.floor(f), vor = i < 5, q = vor ? i : 9 - i, n = vor ? Math.min(4, q + 1) : Math.max(0, q - 1); return { x: X, y: Y, re: vor ? R : !R, b: L[Math.min(4, q)], b2: vor && q === 4 ? null : L[n], m: f - i }; }); re = nach; };
   const gangart = weit => I.gang.sprung ? "sprung" : weit && I.gang.trab ? "trab" : "schritt";
   /* Gehen ohne Rutschen: Die Bilder folgen dem zurückgelegten Weg */
-  const gehe = (zx, zy, g = gangart(false), tempo = 1) => {
+  const gehe = (zx, zy, g = gangart(false), tempo = 1, mal = 0) => {
+    const u = mal < 3 && st.umTeich?.(x, y, zx, zy); if (u) { gehe(...u, g, tempo, mal + 1); return gehe(zx, zy, g, tempo, mal + 1); }
     const dx = zx - x, dy = zy - y; if (Math.hypot(dx, dy) < 5) return; if (Math.abs(dx) > 3) dreh(dx > 0); zu("ruhe"); const [n, cm] = I.gang[g], X = x, Y = y, R = re, um = cm * (proCm(m, y) + proCm(m, zy)) / 2, lang = Math.hypot(dx, dy * 1.6), z0 = TEMPO[g][id] ?? (typeof TEMPO[g] === "number" ? TEMPO[g] : .8), sek = z0 * (kind ? .72 : 1) / tempo, ab0 = H ? y - H.b(x) : 0, ab1 = H ? zy - H.b(zx) : 0, u0 = Math.max(1, Math.round(lang / um)), d = u0 * sek;
     stueck(d, u => { const q = klemm(u / d), p = q * u0, f = p % 1 * n, i = Math.floor(f), ein = Math.min(1, u / .18, (d - u) / .18); return { x: X + dx * q, y: H ? H.b(X + dx * q) + misch(ab0, ab1, q) : Y + dy * q, re: R, b: ein < .5 ? "ruhe" : g + i % n, b2: ein < .5 ? null : g + (i + 1) % n, m: f - i, geht: true, a: u }; }); x = zx; y = zy; };
   const nah = (dx, dy = 0) => { if (H) { const zx = x + dx < H.lo || x + dx > H.hi ? klemm(x - dx, H.lo, H.hi) : x + dx; return gehe(zx, H.b(zx) + y - H.b(x)); } const zx = klemm(x + dx, st.breit * .2, st.breit * .8); const zy = klemm(y + dy, st.wl + D * .1, st.boden(zx) - 8 * st.s); gehe(trocken(zx, zy), zy); };
