@@ -61,6 +61,7 @@ function greif(alt, H, o = {}) {
         c = { ...c, l: (c.l || 1) * (e < R + .24 ? .5 : .85) * (1 - .5 * stirn), heb: 0 };
         if (o.braue && linie([[ex + R * 1.7, ey + R * .9], [ex, ey + R * 1.3], [ex - R * 2.2, ey + R * .85]], p.kx, p.ky, .085, .5) > .5) return { c: o.braue, b: .25, l: .6, heb: 0 };
       }
+      /* Kehle kurz, sonst steht im Flug ein Zipfel unter dem Kinn */ if (p.s > .62 && p.v < -.35) c = { ...c, l: (c.l || 1) * .6 };
       return c;
     },
     schwinge(g, i, n, seite) {
