@@ -77,6 +77,16 @@ Am Handy (`held`) scrollt die Landschaft mit der Seite. Alles Bewegte, das zu ih
 
 Die Bilder in `bilder/voegel/` sind aus eigenen räumlichen Modellen mit einzelnen Federn gebacken: `tools/voegel/LIES_MICH.md` erklärt, wie eine Art beschrieben, angesehen und mit `node tools/voegel/backen.js <art>` neu gebacken wird. Test: `tools/test/startseite_voegel_test.js` (Port 8765) rechnet ganze Tage durch.
 
+### Heranzoomen und Raten
+Antippen zeigt nicht mehr gleich den Namen. Die Kamera fährt in gut zwei Sekunden hin, dann kommt die Frage mit einem Strich je Buchstabe, „Tipp“ (erst der Anfangsbuchstabe, höchstens die Hälfte) und „Auflösen“. In die Sammlung kommt die Art erst beim Auflösen. Schließen, Esc und Zurück fahren wieder hinaus.
+- `js/nah.js`: Ablauf, Oberfläche, Farben des Bodens, Halme, gezeichnete Sitzplätze (Ast, Stamm, Pfosten). `css/nah.css`.
+- `js/nah-bild.js`: alles in WebGL 2. Die Raumrechnung steht oben in der Datei, sie gilt vom ersten bis zum letzten Bild.
+- `js/nah-werkstatt.js`: Web Worker, der das räumliche Modell aus `tools/voegel/` live rechnet. Deshalb braucht es keine großen Bilder, und die Artdateien dort gehören zur ausgelieferten App (`gemeinsam/offline.js`). Modelle dürfen kein DOM benutzen.
+- Pflanzen zeichnet `SzPflanzen.gross()` in beliebiger Größe aus derselben Zeichnung.
+- Eine Quelle der Sammlung wird herangezoomt, wenn ihr Treffer `m`, `z`, `bf`, `k`, `bild` (wie in `szene-voegel.js`) oder `p` (wie in `szene-pflanzen.js`) mitliefert. Sonst und auf Geräten ohne WebGL 2 erscheint das alte Namensschild.
+- Stockt es, sinkt die Auflösung von selbst. Bei „wenig Bewegung“ gibt es keine Fahrt.
+- Test: `grundschule/tools/test/heranzoomen_test.js` (Port 8765).
+
 ## Bildschirmtastatur
 
 `gemeinsam/tastatur.js` + `tastatur-belegung.js` + `tastatur.css` (bisher in Englisch eingebunden): eigene Tastatur für Handy und Tablet statt der Gerätetastatur – kleiner, ohne Wortvorschläge und Autokorrektur. Am PC (Maus als Hauptzeiger) standardmäßig aus.

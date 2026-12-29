@@ -448,7 +448,7 @@ function maleVogel(c, m, z) {
     if (z.boden) m.nur === "s" ? 0 : halme(c, m, z);
   }
   c.restore(); c.globalAlpha = 1;
-  const x0 = X - (dir > 0 ? f[4] : f[2] - f[4]) * k, y0 = Y - f[5] * k + (z.sink || 0) + (z.wat || 0), y1 = z.nass || z.wat ? Y + 2 : Y + (f[3] - f[5]) * k; sicht.push({ m, id: m.id, f: m.f || undefined, x0, x1: x0 + f[2] * k, y0, y1, vorn: !!z.fest, sitzt: z.sitzt });
+  const x0 = X - (dir > 0 ? f[4] : f[2] - f[4]) * k, y0 = Y - f[5] * k + (z.sink || 0) + (z.wat || 0), y1 = z.nass || z.wat ? Y + 2 : Y + (f[3] - f[5]) * k; sicht.push({ m, id: m.id, f: m.f || undefined, x0, x1: x0 + f[2] * k, y0, y1, vorn: !!z.fest, sitzt: z.sitzt, z, k, bf: f });
 }
 /* Ein paar Halme vor den Füßen, im Winter ein wenig Schnee */
 function halme(c, m, z) { const li = st.h.licht, wi = st.jahr === "winter", F = (wi ? [236, 242, 250] : st.jahr === "herbst" ? [150, 143, 84] : [118, 146, 84]).map((v, i) => Math.round(misch([206, 214, 168][i], v, wi ? 1 : .35 + .6 * klemm((z.s - .4) / .5)) * (li[i] * .85 + .12))), w = wurf(Math.round(z.x / 26), m.id), b = (6 + ART[m.id].cm * .13) * z.s; c.globalAlpha = klemm((performance.now() - m.b.da) / 700); if (wi) { c.fillStyle = `rgb(${F})`; c.beginPath(); c.ellipse(0, 1.4 * z.s, b * 1.1, 2 * z.s, 0, 0, 7); c.fill(); return; } c.lineCap = "round"; for (let i = 0; i < 7; i++) { const x = (w() - .5) * 2.6 * b, h = (2.5 + w() ** 2 * 6) * z.s; c.strokeStyle = `rgba(${F.map(v => Math.round(v * (.8 + w() * .4)))},.95)`; c.lineWidth = .8 + z.s * .5; c.beginPath(); c.moveTo(x, 2 * z.s); c.quadraticCurveTo(x, -h * .5, x + (w() - .5) * h * .7, -h); c.stroke(); } }
@@ -494,8 +494,8 @@ function verdecken(c, h) { const v = st.vorn; if (!v || !h) return; const x = Ma
 let letzter = null;
 function treffer(x, y, r = 8) {
   if (!st || performance.now() - zuletzt > 1500 && Szene.bewegt()) return null; const w = st.held ? scrollY : 0; let best = null;
-  for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(3, (s.x1 - s.x0) * .08), dx = Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), dy = Math.max(s.y0 - (y + w), 0, y + w - s.y1 - (s.vorn ? 9 : 0)), d = Math.hypot(dx, dy); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: s.vorn, m: s.m }; }
-  letzter = best; return best;
+  for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(3, (s.x1 - s.x0) * .08), dx = Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), dy = Math.max(s.y0 - (y + w), 0, y + w - s.y1 - (s.vorn ? 9 : 0)), d = Math.hypot(dx, dy); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: s.vorn, m: s.m, z: s.z, k: s.k, bf: s.bf }; }
+  if (best?.z) best.bild = best.m.b.ton || best.m.b.img; letzter = best; return best;
 }
 function getippt(id) { if (!letzter || letzter.id !== id) return; reaktion = { m: letzter.m, ab: performance.now(), bis: performance.now() + 1700 }; }
 const gross = new Map();
