@@ -34,5 +34,5 @@ module.exports = glatt(bau({
     return { a, b, l, d, dunkel, steif };
   },
   ohrfell: (rand, innen, y) => innen ? M([126, 97, 72], [204, 174, 132], auf(.35, .95, rand)) : M([62, 45, 34], [204, 174, 132], auf(.90, .97, rand)),
-  wesen: { buckel: .1, gewichte: { hoppeln: 4, gehen: 2 }, hoppeln: { bogen: 1.35, vorsetz: [1.5, 7] }, formen: { gang: { y: 1.2 } } },
+  wesen: { kann: ["klettern"], buckel: .1, gewichte: { hoppeln: 4, gehen: 2 }, hoppeln: { bogen: 1.35, vorsetz: [1.5, 7] }, formen: { gang: { y: 1.2 }, klettern: { kn: -.35, hals: -.15 } } },
 }));
