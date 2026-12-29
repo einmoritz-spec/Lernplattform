@@ -33,7 +33,7 @@ function sonne(d) {
 const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
 
 /* Landschaften. Neue Landschaft: hier eintragen, dann erscheint sie in den Einstellungen und wird mit ausgelost. da: Datei geladen? */
-const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }];
+const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }];
 /* Ohne feste Wahl lost das Datum die Landschaft aus: neu laden ändert nichts, dieselbe darf auch mehrere Tage bleiben */
 const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.imul(Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), 0x9E3779B1); h = Math.imul(h ^ h >>> 15, 0x85EBCA6B); h = Math.imul(h ^ h >>> 13, 0xC2B2AE35); return L[((h ^ h >>> 16) >>> 0) % L.length].id; };
 
@@ -78,8 +78,8 @@ function stell(d, ein, feste = []) {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese";   // meer: szene-kueste.js
-  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : 0) : Math.round(hoch * (meer ? .785 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald";   // meer: szene-kueste.js, wald: szene-wald.js
+  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02;
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
@@ -95,7 +95,7 @@ function lage() {
   st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
   st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
-  if (st.meer) kueste.lage(st);
+  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st);
   /* Feldweg: von der Kirchentür in einem Bogen bis zum unteren Bildrand, nach vorn breiter */
   if (st.wiese) { const x0 = st.haus() * B, y0 = wl + 3 - HUEGEL[3](x0, S, B), q = Math.min(B * (handy ? .30 : .27), (H - y0) * 2); st.weg = y => { const t = klemm((y - y0) / (H - y0)), u = t ** .8; return { x: x0 - q * (weich(.04, .95, u) - .08 * Math.sin(u * Math.PI * 2) * u), b: S * (5 + (handy ? 50 : 74) * t ** 1.2), t }; }; st.weg.von = y0; }
 }
@@ -207,6 +207,45 @@ const duenenH = l => 9.5 + 6 * fbm(l / 46 + 3.1, 2.2, 3) + 2.4 * Math.sin(l / 31
 return { P, flut, bucht, ort, boden, linie, hoeheB, duenenH, lage };
 })();
 
+/* ---------- Wald: Lichtung, Bäume und alles, was darauf steht (gezeichnet wird in szene-wald.js) ---------- */
+const wald = (() => {
+/* Der Waldrand steht links und rechts hoch, in der Mitte öffnet er sich zu einer Lücke mit Blick auf ferne Rücken */
+const LUECKE = .47, offen = u => Math.min(1.1, Math.abs(u - LUECKE) / .5);
+const WALD = { links: ["buche1", "buche2", "eiche", "buche1", "birke", "fichte2"], rechts: ["fichte1", "fichte2", "kiefer", "fichte1", "buche2", "birke"] };
+function lage(st) {
+  const { held, handy, wl, s: S, breit: B, hoch } = st, D = hoch - wl, w = wuerfel(311), da = (von, bis) => von + (bis - von) * w();
+  st.boden = x => { const u = x / B; return hoch - D * (held ? .52 : .19) - D * (held ? .15 : .34) * weich(.60, 1.03, u) - D * (held ? .18 : .36) * weich(.36, -.03, u) - S * 6 * (rausch(x / 90 / S, 26) - .5); };
+  /* Kante der Lichtung am Waldrand und Höhe der Bäume darüber */
+  const kante = x => wl + S * (3 + 5 * rausch(x / 130 / S, 8)) + D * .05 * offen(x / B) ** 2, hoehe = x => S * (held ? 58 + 128 * offen(x / B) ** 1.5 : 80 + 62 * offen(x / B) + 300 * weich(.70, 1, offen(x / B))), art = (u, q) => (q < .5 + .42 * Math.sign(LUECKE - u) * Math.min(1, offen(u) * 2.2) ? WALD.links : WALD.rechts)[Math.floor(w() * 6)];
+  const fern = [], hinten = [], mitte = [], vorn = [];
+  for (let r = 0; r < 3; r++) for (let x = -20; x < B + 20; x += S * da(7, 15)) fern.push({ x, y: wl - ferne(x, S, B) + S * (r * 13 + da(0, 8)), h: S * da(20, 36) * (held ? .8 : 1), id: w() < .52 ? "fichte" + (w() < .5 ? 1 : 2) : "buche" + (w() < .5 ? 1 : 2) });
+  for (let r = 0; r < 3; r++) for (let x = -30 * S; x < B + 30 * S;) { const h = hoehe(x) * [1.06, .92, .74][r] * da(.74, 1.12), u = x / B; hinten.push({ x, y: kante(x) - S * (2 - r) * 3.2, h, r, id: art(u, w()), um: w() < .5 }); x += h * (held ? .23 : .20) * da(.7, 1.5) + 5 * S; }
+  for (let x = 0; x < B; x += S * da(16, 52)) if (w() < .35 + .5 * offen(x / B)) hinten.push({ x, y: kante(x) + S * da(0, 4), h: S * da(11, 25) * (.7 + .6 * offen(x / B)), r: 3, id: w() < .4 ? "hasel" : w() < .6 ? "busch" : "fichte3", um: w() < .5 });
+  /* Baumgruppen links und rechts vor dem Waldrand: dahinter kommen die Tiere hervor. m = Höhe in Metern für alles, was neben Tieren stimmen muss */
+  const T = (L, u, t, h, id, um) => L.push({ x: B * u, y: wl + D * t, h: S * h, id, um }), M = (L, u, t, m, id, um) => { const x = B * u, y = L === vorn ? st.boden(x) + D * t : wl + D * t; L.push({ x, y, h: m * meter(st, y), id, um, ding: true }); };
+  if (held) { T(mitte, -.02, .13, 196, "buche1"); T(mitte, .085, .15, 150, "birke", true); T(mitte, 1.01, .14, 206, "fichte1"); T(mitte, .925, .16, 186, "kiefer"); M(mitte, .03, .17, 1.5, "busch"); M(mitte, .13, .165, .9, "farn"); M(mitte, .97, .175, 1.9, "fichte3"); M(mitte, .875, .17, .8, "stein1"); M(mitte, .72, .035, 3, "hochsitz"); }
+  else { T(mitte, -.012, .16, 560, "buche1"); T(mitte, .034, .13, 410, "eiche"); T(mitte, .078, .165, 300, "birke", true); T(mitte, 1.012, .16, 590, "fichte1"); T(mitte, .942, .155, 470, "kiefer"); T(mitte, .915, .15, 372, "fichte2", true); T(mitte, .866, .12, 165, "fichte2");
+    M(mitte, .03, .17, 2.6, "hasel"); M(mitte, .10, .175, 1.5, "busch"); M(mitte, .165, .165, 1.1, "farn"); M(mitte, .185, .15, .8, "farn2"); M(mitte, .148, .18, .75, "stein1"); M(mitte, .985, .17, 3, "fichte3"); M(mitte, .93, .18, 1.6, "busch", true); M(mitte, .885, .17, 2.3, "fichte3", true); M(mitte, .842, .165, 1, "farn"); M(mitte, .775, .03, 5.4, "hochsitz"); }
+  if (held) { M(vorn, .135, .05, .55, "stubben"); M(vorn, .055, .09, .9, "farn"); M(vorn, .90, .10, .82, "liegend"); M(vorn, .985, .16, .9, "farn2"); }
+  else { M(vorn, .118, .10, .62, "stubben"); M(vorn, .038, .13, 1.15, "farn"); M(vorn, .082, .24, .85, "farn2"); M(vorn, .165, .20, .5, "stein2"); M(vorn, .888, .14, .92, "liegend"); M(vorn, .975, .24, 1.15, "farn"); M(vorn, .80, .22, .8, "farn2"); M(vorn, .945, .34, .6, "stein2", true); }
+  for (const L of [hinten, mitte, vorn]) L.sort((a, b) => (a.r ?? 0) - (b.r ?? 0) || a.y - b.y);
+  st.lichtung = { kante, hoehe, fern, hinten, mitte, vorn, luecke: LUECKE, fuss: wl + D * .185, offen };
+  /* Kiefer, an der das Eichhörnchen hinauf- und hinunterläuft: linke Kante des Stamms, Höhe bis in die Krone */
+  { const k = mitte.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70 }; }
+  /* Kleiner Bach: kommt links aus dem Wald, schlängelt sich über die Lichtung und verschwindet hinter dem Hang vorn. st.weg heißt: Pflanzen und Vögel stehen nicht darin */
+  const lauf = t => B * (.345 - .11 * t + (held ? .085 * Math.sin(t * 9 + .9) : (.05 + .045 * t) * Math.sin(t * 11.2 + 1.2) + .016 * Math.sin(t * 27 + 2))), flach = held ? .34 : .26;   // flach: so stark ist der Boden verkürzt, quer laufende Strecken werden dadurch breit und niedrig
+  st.bach = st.weg = y => { const t = klemm((y - wl) / D), n = (lauf(t + .012) - lauf(t - .012)) / (D * .024); return { x: lauf(t) + S * 5 * (rausch(t * 23, 43) - .5), b: meter(st, y) * (.38 + .34 * weich(.02, .5, t)) * (1 + .5 * (rausch(t * 15, 41) - .5)) * Math.hypot(1, n * flach), t }; }; st.bach.von = wl + D * .035;
+  { let y = st.bach.von; while (y < hoch && y < st.boden(st.bach(y).x) + 10 * S) y += 2; st.bach.bis = y; }
+  /* Sitzplätze: Stubben, liegender Stamm, Stein und Kanzel */
+  const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id); st.sitze = [sitz(o("stubben"), 0, .86), sitz(o("liegend"), -1.9, .66), sitz(o("liegend"), -.6, .62), sitz(o("liegend"), 1.5, .55)];
+}
+/* Bildpunkte je Meter in der Höhe y: dieselbe Rechnung wie bei Vögeln und Säugetieren (tiefe in szene-voegel.js), auf ein Reh bezogen */
+const meter = (st, y) => { const f = klemm((y - st.wl) / (st.hoch - st.wl)); return 95 * (st.held ? (.38 + .6 * f) * .74 : (.28 + .7 * f) * Math.max(1, st.s) ** .6) * (st.handy && !st.held ? .8 : 1); };
+/* Bewaldeter Rücken hinter der Lücke */
+const ferne = (x, S, B) => S * (20 + 46 * Math.abs(x / B - .5) + 30 * fbm(x / S / 240 + 4.4, 7.7, 3));
+return { lage, meter, ferne, offen, LUECKE };
+})();
+
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
 const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
 function ton() {
@@ -252,6 +291,12 @@ const FARBE = /*FARBE*/{
     herbst: [["#beaa89","#beaa89"],["#988961","#988961"],["#bea980","#d5c0a3"]],
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
+  wald: {
+    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#6f8a55","#4f6545"],["#9fa772","#94b16d"],["#76834d","#5f7a52"]],
+    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#52714a","#38503a"],["#99a26c","#8ba665"],["#687948","#577248"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#9a7238","#5d4a32"],["#af9f6a","#b19e63"],["#7f6f45","#747149"]],
+    winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#7d8d95","#6f8096"],["#e2e9ee","#e5ebef"],["#eef3f9","#d9e3ee"]],
+  },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
 const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#456672", "#93a596", "#dfc9a8", "#a08f77"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
@@ -261,6 +306,10 @@ const FLAECHEN = {
   wiese: st => { const F = farben("wiese", st), D = st.hoch - st.wl; return [...huegel(st, F),
     { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.42, .01], tiefe: .85 },
     { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .8, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }, wegFlaeche]; },
+  wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
+    return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
+      { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
+      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
@@ -315,6 +364,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, baue, stell, ton, rand, flaechen, verlauf, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

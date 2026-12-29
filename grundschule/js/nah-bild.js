@@ -155,8 +155,9 @@ function neu(c, grob) {
      z: e Fortschritt 0..1, k und ver Landschaft, ax ay s Tier, hy Horizont, T Zeit, un Unschärfe hinten, ein Boden eingeblendet, wuchs Halme, luft, modell Anteil des räumlichen Tiers */
   function zeichne(z) {
     if (!S) return; let lage = null; if (tier && z.modell > 0) { lage = tierMalen({ ...z.tier, s: z.s }); }
-    const dir = z.dir || 1, q = lage && lage.cm * z.s, tm = lage ? [z.ax - lage.dx * z.s * dir, z.ay + lage.dy * z.s + (z.hub || 0), q, q] : null;
-    const kl = klein && [z.ax + (S.klein.b / 2 - S.klein.ax) * z.s / S.klein.q * dir, z.ay + (S.klein.h / 2 - S.klein.ay) * z.s / S.klein.q, S.klein.b * z.s / S.klein.q, S.klein.h * z.s / S.klein.q], spiegelt = z.modell > .5 ? tm : kl;
+    const dir = z.dir || 1, sc = Math.cos(z.steil || 0), ss = Math.sin(z.steil || 0), um = r => { if (z.steil) { const x = r[0] - z.ax, y = r[1] - z.ay; r[0] = z.ax + x * sc - y * ss; r[1] = z.ay + x * ss + y * sc; } return r; };   // steil: am Stamm, um den Fußpunkt gedreht
+    const q = lage && lage.cm * z.s, tm = lage ? um([z.ax - lage.dx * z.s * dir, z.ay + lage.dy * z.s + (z.hub || 0), q, q]) : null;
+    const kl = klein && um([z.ax + (S.klein.b / 2 - S.klein.ax) * z.s / S.klein.q * dir, z.ay + (S.klein.h / 2 - S.klein.ay) * z.s / S.klein.q, S.klein.b * z.s / S.klein.q, S.klein.h * z.s / S.klein.q]), spiegelt = z.modell > .5 ? tm : kl;
     const p = c.width, h = c.height, B = S.boden && z.ein > 0, fern = B && halme && !z.schlicht;
     if (fern) { if (!zH) zH = ziel(p / 2, h / 2); g.bindFramebuffer(g.FRAMEBUFFER, zH.fb); g.viewport(0, 0, zH.b, zH.h); g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); gras(z, 1e9, S.scharf[1], pr / 2); if (E.w) wegZiel(E.w); E.w = weich(zH.t, zH.b, zH.h, 2);
       if (!zV) zV = ziel(p / 4, h / 4); g.bindFramebuffer(g.FRAMEBUFFER, zV.fb); g.viewport(0, 0, zV.b, zV.h); g.clear(g.COLOR_BUFFER_BIT); gras(z, S.scharf[0], -1e9, pr / 4); if (E.v) wegZiel(E.v); E.v = weich(zV.t, zV.b, zV.h, 2); }
@@ -165,9 +166,9 @@ function neu(c, grob) {
     const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 });
     if (fern) { eben(E.w.t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
-    if (sitz && z.sitz > 0) { const b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0 }); }
-    if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T });
-    if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: (z.kipp || 0) * dir });
+    if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0 }); }
+    if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T });
+    if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: z.steil || (z.kipp || 0) * dir });
     if (z.nachher) z.nachher({ flach, lage: tm });
     if (fern) { gras(z, 0, S.scharf[0], pr); eben(E.v.t); }
     zahl++;
