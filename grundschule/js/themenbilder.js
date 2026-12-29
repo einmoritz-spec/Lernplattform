@@ -31,6 +31,10 @@ const DA = {
   //
   kunst: "",
   //
+  // ---------- Englisch ----------
+  //
+  englisch: "essen-trinken halloween haustiere-bauernhof kennenlernen koerper lesen-schreiben schule storytelling weihnachten wetter-jahreszeiten",
+  //
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //
   gestalten: "abschluss begruessung beobachtungen bewegung did-aktivierung did-ausserschulisch did-begabung did-bewegung did-bilderbuch did-bne did-darstellungen did-daz did-diagnose did-differenzierung did-digital did-elternarbeit did-gespraech did-inklusion did-ki did-kooperativ did-lernstrategien did-methoden did-schulrecht did-sichern did-spiele did-sprache did-uebergaenge einstieg gruppen jahr jahreskreis klassenfuehrung kooperativ planung ruhe spiele tagesrituale vertretung",

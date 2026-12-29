@@ -118,7 +118,7 @@ window.Suche = (() => {
     Q.zettel = [...zt, ...nt];
   }
   /* Bausteine: aus dem geladenen Editor (mit eigenen Namen), sonst aus dem Verzeichnis – eigene Namen und Ausgeblendetes von Hand anwenden */
-  const BFACH = { mathe: ["Mathe", "mathe"], deutsch: ["Deutsch", "deutsch"], sache: ["Sachunterricht", "sachunterricht"], "f:schulgarten": ["Schulgarten", "schulgarten"], "f:werken": ["Werken", "werken"], "f:musik": ["Musik", "musik"], "f:kunst": ["Kunst", "kunst"], text: ["Gestalten"], quiz: ["Rätsel"], bewertung: ["Bewerten"], material: ["Klasse"], eigene: ["Eigene"] };
+  const BFACH = { mathe: ["Mathe", "mathe"], deutsch: ["Deutsch", "deutsch"], sache: ["Sachunterricht", "sachunterricht"], "f:schulgarten": ["Schulgarten", "schulgarten"], "f:werken": ["Werken", "werken"], "f:musik": ["Musik", "musik"], "f:kunst": ["Kunst", "kunst"], "f:englisch": ["Englisch", "englisch"], text: ["Gestalten"], quiz: ["Rätsel"], bewertung: ["Bewerten"], material: ["Klasse"], eigene: ["Eigene"] };
   function bausteine() {
     let l = null; try { l = window.ABEditor?.bausteinListe?.(); } catch { }
     if (!l) {

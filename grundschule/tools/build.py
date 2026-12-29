@@ -7,7 +7,7 @@ import functools, html, json, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "musik", "kunst"]
+FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "musik", "kunst", "englisch"]
 ABSCHNITTE = {
     "sachinfo": "Sachinfo",
     "steckbriefe": "Steckbriefe",
@@ -40,6 +40,7 @@ AKTUELL = {}          # Thema, das gerade gebaut wird
 REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", "Salate", "Gemüse und Obst", "Warme Gerichte", "Backen", "Süße Speisen"]
 REZEPT_UEBERSICHT = '<div class="rezept-alle"></div>'
 REIHE = {
+    "englisch": "kennenlernen familie-freunde gefuehle koerper kleidung zuhause hobbys-medien zahlen-farben schule uhr-tagesablauf essen-trinken einkaufen stadt-wege wetter-jahreszeiten haustiere-bauernhof wilde-tiere natur-umwelt geburtstag-kalender halloween weihnachten feste-im-jahr englischsprachige-welt storytelling reime-lieder classroom-english hoeren-sprechen lesen-schreiben sprache-entdecken",
     "kunst": "",
     "musik": "stimme lieder-lernen lieder-jahr koerperklaenge grundschlag-takt bausteine orff klanggeschichten genau-hoeren orchester musik-malen",
     "werken": "werkraum-sicherheit planen-orientierungshilfen messen-anreissen praesentieren-bewerten papier-sorten falten-falzen schneiden-kleben kleisterpapier-schoepfen buchbinden fasern-faeden knoten-flechten filzen naehen-sticken weben holz-baum-brett saegen-feilen-schleifen bohren-nageln-leimen oberflaechen konstruktionen fahrzeugbau foerdertechnik ton stromkreis-modell energie-kraftwerk motor-getriebe roboterspiel-algorithmen grafisch-programmieren",
