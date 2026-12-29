@@ -2034,6 +2034,8 @@ const RAIL = {
   deutsch: ["Deutsch", null, "M3 19L8.5 5h1L15 19M5.3 14h7.4M17 19v-6.5a2.3 2.3 0 0 1 4.5 0V19M17 16h4.5"],
   sache: ["SU", null, "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c3.2 3.5 3.2 14.5 0 18M12 3c-3.2 3.5-3.2 14.5 0 18"],
   "f:schulgarten": ["SG", null, "M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 15c0-3-2-5-7-5 0 4 3 5 7 5"],
+  "f:kunst": ["Kunst", null, "M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.500-2.200-.6-1.500.3-2.800 2-2.800H18a3 3 0 0 0 3-3c0-5.500-4-10-9-10zM7.500 11.500v.01M10.500 7.500v.01M15 8v.01"],
+  "f:musik": ["Musik", null, "M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"],
   quiz: ["Rätsel", null, "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 16.6v.4"],
   bewertung: ["Bewerten", null, "M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6h9M11 12h9M11 18h9"],
   material: ["Klasse", null, "M4 20v-1a4 4 0 0 1 4-4h0a4 4 0 0 1 4 4v1M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM14 20v-1a4 4 0 0 0-1.2-2.8M15 15a4 4 0 0 1 5 4v1M16 11a3 3 0 1 0-1.5-5.6"],
@@ -2134,8 +2136,7 @@ function bibDaten() {
   for (const f of out) for (const b of f.bereiche) b.items = [...(b.ds ? b.ds.map(d => ({ k: "t:" + d.typ, d })) : b.recs.map(r => ({ k: "p:" + r.preset, r }))), ...(b.extra || []).map(r => ({ k: "r:" + recKey(r), r }))];
   bereicheUmbauen(out);
   // unter „Meine Fächer“ abgeschaltete Fächer auch hier ausblenden
-  const aus = lsGet("faecherAus", []), PORTAL = { mathe: "mathe", deutsch: "deutsch", sache: "sachunterricht", "f:schulgarten": "schulgarten", "f:werken": "werken" };
-  if (Array.isArray(aus) && aus.length) out = out.filter(f => !aus.includes(PORTAL[f.key]));
+  out = out.filter(f => { const fach = Faecher.ausEditor(f.key); return !fach || Faecher.an(fach); });
   const geordnet = ordnungAnwenden(out);
   // jeder Lernbereich nur einmal: Bereiche nach Lernbereich bündeln (eigene Reihenfolge innerhalb bleibt)
   for (const f of geordnet) {

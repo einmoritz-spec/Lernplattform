@@ -2,22 +2,7 @@
 (() => {
 "use strict";
 
-const FAECHER = {
-  mathe: { name: "Mathematik", bereiche: [
-    ["zahl", "Zahl und Operation"], ["raum", "Raum und Form"], ["groessen", "Größen und Messen"],
-    ["muster", "Muster und Strukturen"], ["daten", "Daten und Zufall"]] },
-  deutsch: { name: "Deutsch", bereiche: [
-    ["sprechen", "Sprechen und Zuhören"], ["schreiben", "Schreiben"], ["rechtschreibung", "Rechtschreibung"],
-    ["lesen", "Lesen"], ["literatur", "Literatur"], ["texte", "Sachtexte und Medien"], ["sprache", "Sprache untersuchen"]] },
-  sachunterricht: { name: "Sachunterricht", nameTh: "Heimat- und Sachkunde", bereiche: [
-    ["natur", "Tiere und Pflanzen"], ["mensch", "Mensch und Gesundheit"], ["phaenomene", "Natur und Technik"],
-    ["raum", "Raum und Mobilität"], ["zeit", "Zeit und Wandel"], ["gesellschaft", "Zusammenleben"], ["medien", "Medien"]] },
-  schulgarten: { name: "Schulgarten", nur: ["th"], bereiche: [
-    ["gestalten", "Garten gestalten"], ["anbau", "Anbau und Pflege"], ["ernte", "Ernte und Verwertung"], ["natur", "Natur erleben und schützen"]] },
-  werken: { name: "Werken", nur: ["th"], bereiche: [
-    ["werkraum", "Werkraum und Planung"], ["papier", "Papier"], ["textil", "Textil"], ["holz", "Holz"],
-    ["modelle", "Modelle und Fahrzeuge"], ["strom", "Strom und Getriebe"], ["programmieren", "Programmieren"]] },
-};
+const FAECHER = Faecher.F;   // js/faecher.js
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
 // Perspektivrahmen Sachunterricht (GDSU) steht wie ein Lehrplan im Lehrplan-Werkzeug, ist aber kein Bundesland
@@ -100,10 +85,8 @@ const laenderAn = () => landListe().filter(landAn);
 function landPruefen() { const an = laenderAn(); if (an.length === 1) Z.land = an[0]; else if (Z.land !== "alle" && !an.includes(Z.land)) Z.land = "alle"; }
 landPruefen();
 // Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter; abschalten lässt sich jedes Fach unter „Meine Fächer“ (gsp.faecherAus)
-const faecherAus = () => { const a = ls.get("faecherAus", []); return Array.isArray(a) ? a : []; };
-const fachAn = f => !faecherAus().includes(f);
-const faecherSichtbar = () => Object.keys(FAECHER).filter(fachAn);
-const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
+const faecherAus = Faecher.aus, fachAn = Faecher.an, faecherSichtbar = Faecher.sichtbar;
+const fachName = f => (Z.land === "th" && FAECHER[f].nameTh) || (Z.land === "lsa" && FAECHER[f].nameLsa) || FAECHER[f].name;   // Heimat- und Sachkunde (Thüringen), Gestalten (Sachsen-Anhalt)
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
 const passtLand = t => fachAn(t.fach) && (!t.laender.length || !!FAECHER[t.fach]?.nur || (Z.land === "alle" ? t.laender.some(landAn) : t.laender.includes(Z.land)));
@@ -205,7 +188,7 @@ function klassenWahl() {
     `<button data-klasse="${k}" class="${Z.klassen.has(k) ? "an" : ""}">${k}</button>`).join("")}</div>`;
 }
 function fachUnterleiste(fach, bereich) {
-  const b = FAECHER[fach].bereiche.map(([k, n]) => `<a href="#/${fach}/${k}" class="ul-l ${k === bereich ? "aktiv" : ""}">${n}</a>`).join("");
+  const da = new Set(Z.index.filter(t => t.fach === fach).map(t => t.bereich)), b = FAECHER[fach].bereiche.filter(x => da.has(x[0])).map(([k, n]) => `<a href="#/${fach}/${k}" class="ul-l ${k === bereich ? "aktiv" : ""}">${n}</a>`).join("");
   const fd = (Z.zsFach?.[fach] || []).length ? `<a href="#/${fach}/fachdidaktik" class="ul-l ul-fd ${bereich === "fachdidaktik" ? "aktiv" : ""}">Fachdidaktik</a>` : "";
   unterleiste(`<a href="#/${fach}" class="ul-l ${!bereich ? "aktiv" : ""}">Alle</a>${b}${fd}${klassenWahl()}`);
 }
@@ -1725,7 +1708,7 @@ function lpKarte(l) {
   for (const k of Object.keys(plaene)) (nachFach[k.split("~")[0]] ||= []).push(k);
   const reihe = [...Object.keys(FAECHER).filter(f => nachFach[f]), ...Object.keys(nachFach).filter(f => !FAECHER[f])];
   const an = landAn(l), rahmen = !!RAHMEN[l], letztes = !rahmen && an && laenderAn().length === 1;
-  const fName = f => FAECHER[f] ? (f === "sachunterricht" && l === "th" ? FAECHER[f].nameTh : FAECHER[f].name) : f;
+  const fName = f => FAECHER[f] ? (l === "th" && FAECHER[f].nameTh) || (l === "lsa" && FAECHER[f].nameLsa) || FAECHER[f].name : f;
   const zeilen = reihe.map(f => {
     const keys = nachFach[f].sort((a, b) => String(lpJahr(plaene[b])).localeCompare(String(lpJahr(plaene[a]))));
     return `<div class="ew-fach"><i style="background:var(--${FAECHER[f] ? f : "grau"})"></i><span>${esc(fName(f))}</span>
