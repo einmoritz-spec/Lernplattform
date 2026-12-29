@@ -17,11 +17,11 @@ let st = null, key = "", IDX = null, holt = null, an = true, T = 0;
 const blaetter = new Map();
 function index() { return holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); return d; }).catch(() => { setTimeout(() => holt = null, 30000); }); }
 /* Wendebilder: eigenes Blatt je Art (<id>-d.webp) mit dem Vogel schräg, von hinten und von vorn, erst geholt, wenn eine Kurve bevorsteht */
-let WENDE = null, wendeHolt = null; const wenden = new Map();
+const wenden = new Map();
 function wendeblatt(n) {
-  wendeHolt ||= fetch(PFAD + "wende.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { WENDE = d; }).catch(() => { setTimeout(() => wendeHolt = null, 60000); });
-  const d = WENDE?.[n]; if (!d) return null; let b = wenden.get(n); if (b) { b.zuletzt = T; return b; }
-  b = { ...d, img: new Image(), da: 0, ton: null, zuletzt: T }; wenden.set(n, b); b.img.decoding = "async"; b.img.src = PFAD + n + "-d.webp?" + d.s; b.img.decode().then(() => { if (b.img.naturalWidth === d.g[0] && b.img.naturalHeight === d.g[1]) b.da = performance.now(); }).catch(() => { });
+  let b = wenden.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]?.f.f0) return null;
+  b = { img: new Image(), da: 0, ton: null, zuletzt: T }; wenden.set(n, b); b.img.decoding = "async";
+  fetch(PFAD + n + "-d.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(async d => { Object.assign(b, d); b.img.src = PFAD + n + "-d.webp?" + d.s; await b.img.decode(); if (b.img.naturalWidth === d.g[0] && b.img.naturalHeight === d.g[1]) b.da = performance.now(); }).catch(() => setTimeout(() => wenden.delete(n), 60000));
   if (wenden.size > 10) for (const [k, x] of wenden) if (T - x.zuletzt > 180000) wenden.delete(k); return b;
 }
 /* Bald kommt eine Kurve (m.kurven: Zeiten im Ablauf)? Dann das Blatt holen */

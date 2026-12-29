@@ -1,5 +1,5 @@
 /* Backt die Bilder für das Wenden im Flug: node wenden.js [art …]   (ohne Angabe: alle Arten mit Flügeln, schneller geht es mit vier Aufrufen nebeneinander, je ein Teil der Arten)
-   Je Art entsteht ../../bilder/voegel/<id>-d.webp mit dem ganzen Flügelschlag in mehreren Richtungen, dazu ein Eintrag in wende.json:
+   Je Art entsteht ../../bilder/voegel/<id>-d.webp mit dem ganzen Flügelschlag in mehreren Richtungen, dazu <id>-d.json:
    { f, r: [Gier je Richtung], b: { "<Richtung>.<Schlagbild 0–7, 8 = Gleiten>": [x, y, breite, hoehe, ankerX, ankerY] }, s Stempel, g Blattgröße }
    Gier: 0 nach rechts, 90 vom Betrachter weg, −90 auf ihn zu. Gewöhnliche Flugbilder stehen bei −14. Nach Änderungen am Modell nach backen.js laufen lassen. */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), ZIEL = path.join(__dirname, "../../bilder/voegel"), { dateien } = require("./laden.js");
@@ -7,7 +7,6 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
   const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
   const seite = async () => { const p = await b.newPage(); p.on("pageerror", e => console.log("FEHLER", e.message)); await p.goto("file://" + path.join(__dirname, "seite.html")); for (const f of dateien()) await p.addScriptTag({ path: f }); return p; };
   const p0 = await seite(), alle = await p0.evaluate(() => Object.keys(ARTEN).filter(i => ARTEN[i].offen)), wahl = process.argv.slice(2), offen = alle.filter(i => !wahl.length || wahl.includes(i)); await p0.close();
-  const datei = path.join(ZIEL, "wende.json"), schreib = (id, d) => { const I = fs.existsSync(datei) ? JSON.parse(fs.readFileSync(datei)) : {}; I[id] = d; const neu = datei + process.pid; fs.writeFileSync(neu, JSON.stringify(Object.fromEntries(Object.entries(I).sort(([a], [b]) => a < b ? -1 : 1)))); fs.renameSync(neu, datei); };
   await Promise.all(Array.from({ length: Math.min(+process.env.SEITEN || 1, offen.length) }, async () => {
     while (offen.length) {
       const id = offen.shift(), p = await seite(), t = Date.now();
@@ -21,7 +20,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
         const C = document.createElement("canvas"); C.width = W; C.height = Y + H; const x = C.getContext("2d"); for (const m of O) x.drawImage(m.c, m.x0, m.y0, m.w, m.h, m.X, m.Y, m.w, m.h);
         return { u: C.toDataURL("image/webp", .82), rand: T.filter(m => m.rand).map(m => m.n), d: { f: F, r: G, b: Object.fromEntries(T.map(m => [m.n, [m.X, m.Y, m.w, m.h, m.ax, m.ay]])), g: [W, Y + H] } };
       }, id);
-      const A = Buffer.from(r.u.split(",")[1], "base64"); fs.writeFileSync(path.join(ZIEL, id + "-d.webp"), A); r.d.s = require("crypto").createHash("md5").update(A).digest("hex").slice(0, 6); schreib(id, r.d); console.log(id, r.d.g.join("×"), Math.round(A.length / 1024) + " KB", r.rand.length ? "RAND " + r.rand : "", Math.round((Date.now() - t) / 1000) + " s"); await p.close();
+      const A = Buffer.from(r.u.split(",")[1], "base64"); fs.writeFileSync(path.join(ZIEL, id + "-d.webp"), A); r.d.s = require("crypto").createHash("md5").update(A).digest("hex").slice(0, 6); fs.writeFileSync(path.join(ZIEL, id + "-d.json"), JSON.stringify(r.d)); console.log(id, r.d.g.join("×"), Math.round(A.length / 1024) + " KB", r.rand.length ? "RAND " + r.rand : "", Math.round((Date.now() - t) / 1000) + " s"); await p.close();
     }
   })); await b.close();
 })();
