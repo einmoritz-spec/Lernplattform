@@ -411,7 +411,7 @@
   function seite() {
     const d = new Date(), kwN = (() => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); })();
     const tag = `${WT_L[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, leer = !bearbeiten && !S.w.some(w => W[w.id]);
-    const such = `<button class="st-such" id="suchStart">${IC.such}<span>${leer ? "Thema, Baustein oder Idee suchen" : "Suchen"}</span><kbd>f</kbd></button>`;
+    const such = `<button class="st-such" id="suchStart" aria-label="Suchen" title="Suchen (Taste F)">${IC.such}</button>`;
     if (leer) el.innerHTML = `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">KW ${kwN}<span class="st-fest"></span></span><h1>${tag}</h1>${such}
         <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten" hidden></section>
         <nav class="st-apps">${C.faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f)}<b>${esc(f.name)}</b></a>`).join("")}</nav>

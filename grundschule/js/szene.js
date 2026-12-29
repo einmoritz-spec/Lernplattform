@@ -369,15 +369,17 @@ function schieben(o, z, t) {
   for (let s = 1; s <= schritte; s++) {
     const x = z.ax + dx * s / schritte - o.l, m = Math.round(x / 2), b = Math.ceil(R / 2); let last = 0;
     for (let i = Math.max(0, m - b); i <= Math.min(k.n - 1, m + b); i++) { if (k.h[i] <= .02) continue; const d = i * 2 - x, unten = z.y + Math.sqrt(Math.max(0, R * R - d * d)), frei = Math.max(0, o.o + k.rand[i] - unten), weg = k.h[i] - frei; if (weg > 0) { k.h[i] = frei; last += weg; } }
-    if (last < .01) continue; k.wach = t; pulver(o, m + w * b, last * .01, tempo); last *= .99;
-    const L = klemm(Math.round(last / 4), 5, 26); for (let q = 1; q <= L; q++) { const i = m + w * (b + q), a = last * 2 * (L + 1 - q) / (L * (L + 1)); if (i >= 0 && i < k.n && k.rand[i] < k.r * .5) k.h[i] += a; else pulver(o, i, a, tempo); }
+    if (last < .01) continue; k.wach = t; pulver(o, m + w * b, last * .004, tempo); last *= .996;
+    const L = klemm(Math.round(last / 3), 5, 34); for (let q = 1; q <= L; q++) { const i = m + w * (b + q), a = last * 2 * (L + 1 - q) / (L * (L + 1)); if (i >= 0 && i < k.n && k.rand[i] < k.r * .5) k.h[i] += a; else pulver(o, i, a, tempo); }
   }
 }
 function rutschen(o, t) {
   const k = o.k, h = k.h, y = k.rand; let bewegt = 0;
-  for (let u = 0; u < 10; u++) for (let v = 0; v < k.n - 1; v++) { const i = u % 2 ? k.n - 2 - v : v, d = (h[i] - y[i]) - (h[i + 1] - y[i + 1]), a = d > 0 ? i : i + 1, b = d > 0 ? i + 1 : i, s = Math.abs(d), eben = Math.abs(y[i] - y[i + 1]) < .8;
-    const m = Math.max(s > 1.05 ? Math.min((h[a] - k.grenze[a] * 1.15), (s - 1.05) * .3) : 0, eben && s > 2.4 ? Math.min(h[a], (s - 2.4) * .3) : 0); if (m > .01) { h[a] -= m; h[b] += m; bewegt += m; } }
-  for (let i = 0; i < k.n; i++) { if (h[i] > 19) { pulver(o, i, h[i] - 19, 0); h[i] = 19; } if (y[i] > k.r * .42 && h[i] > .05) { const m = h[i] * .35; h[i] -= m; pulver(o, i, m, i < k.n / 2 ? -16 : 16); bewegt += m; } }
+  for (let u = 0; u < 24; u++) for (let v = 0; v < k.n - 1; v++) { const i = u % 2 ? k.n - 2 - v : v, d = (h[i] - y[i]) - (h[i + 1] - y[i + 1]), a = d > 0 ? i : i + 1, b = d > 0 ? i + 1 : i, s = Math.abs(d), eben = Math.abs(y[i] - y[i + 1]) < .8;
+    const m = Math.max(s > .5 ? Math.min((h[a] - k.grenze[a] * 1.15), (s - .5) * .42) : 0, eben && s > 2.4 ? Math.min(h[a], (s - 2.4) * .3) : 0); if (m > .01) { h[a] -= m; h[b] += m; bewegt += m; } }
+  /* höher als 16 wird kein Haufen, er geht in die Breite */
+  for (let u = 0; u < 40; u++) { let voll = false; for (let v = 0; v < k.n; v++) { const i = u % 2 ? k.n - 1 - v : v, m = h[i] - 16; if (m <= .02) continue; voll = true; h[i] = 16; if (i > 0) h[i - 1] += m / 2; if (i < k.n - 1) h[i + 1] += m / 2; } if (!voll) break; }
+  for (let i = 0; i < k.n; i++) { if (y[i] > k.r * .42 && h[i] > .05) { const m = h[i] * .35; h[i] -= m; pulver(o, i, m, i < k.n / 2 ? -16 : 16); bewegt += m; } }
   if (bewegt > .05) k.wach = t; k.alt = k.neu = true;
 }
 /* In Ruhe schneit es langsam wieder zu, Haufen setzen sich */
