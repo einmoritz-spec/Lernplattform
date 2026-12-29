@@ -170,7 +170,7 @@ function spaene(c, e, u, st) { const r = wurf(e.a), li = st.h.licht; c.fillStyle
 /* ---------- Heranzoomen ---------- */
 /* Was nah.js zum Stamm hinter dem Vogel wissen muss, alles in cm vom Fuß des Vogels aus: Ränder (kante: d cm unter dem Fuß, v 0 links, 1 rechts), Baumart, Löcher (in Seitenkoordinaten) und bei einem Kopf im Loch dessen Mitte */
 function nah(st, z, s0) {
-  if (!st?.wald) return null; const S = lage(st), h = (S.y - z.y) / S.k, l = S.rand(h), r = S.rand(h, 1); if (!z.ast && (z.x < l - 60 || z.x > r + 60)) return null;   return { baum: S.baum, links: (l - z.x) / s0, rechts: (r - z.x) / s0, L: S.L, kante: (d, v) => (S.rand((S.y - z.y - d * s0) / S.k, v) - z.x) / s0, innen: z.loch && { dx: (z.loch.x - z.x) / s0, dy: (z.loch.y - z.y) / s0 } };
+  if (!st?.wald) return null; const S = lage(st), h = (S.y - z.y) / S.k, l = S.rand(h), r = S.rand(h, 1); const nahe = 4 + S.k * .05; if (!z.ast && (z.x < l - nahe || z.x > r + nahe)) return null;   /* sonst klettert er an der Kiefer daneben */   return { baum: S.baum, links: (l - z.x) / s0, rechts: (r - z.x) / s0, L: S.L, kante: (d, v) => (S.rand((S.y - z.y - d * s0) / S.k, v) - z.x) / s0, innen: z.loch && { dx: (z.loch.x - z.x) / s0, dy: (z.loch.y - z.y) / s0 } };
 }
 return { ART, plan, stand, lage, bilder, nahBild, male, loch, plaetze, besitzer, besuch, imLoch, oeffnung, dunkel, spaene, nah };
 })();
