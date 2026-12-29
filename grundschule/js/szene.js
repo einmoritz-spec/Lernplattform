@@ -402,5 +402,7 @@ function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gema
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
 const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
 SzGrund.geladen();
-return { E, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+/* Schneedecke eines Elements für das Heranzoomen: Höhe je 2 px, geglättet wie gezeichnet */
+const decke = e => { const k = kappen.find(k => k.el === e); if (!k || k.jahr !== "winter") return null; const h = i => k.h[klemm(i, 0, k.n - 1)]; return { h: k.h.map((_, i) => (h(i - 2) + 3 * h(i - 1) + 4 * h(i) + 3 * h(i + 1) + h(i + 2)) / 12), ton: schneeTon() }; };
+return { E, decke, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();

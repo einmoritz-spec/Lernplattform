@@ -1,7 +1,8 @@
 /* Heranzoomen (js/nah.js, nah-bild.js, nah-werkstatt.js): hinfahren, raten, Tipp, aufdecken, zurück, dazu Handy, ruhige Darstellung und Geräte ohne WebGL.
-   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] */
+   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] · TEIL=1 nur der Ablauf, TEIL=2 nur die Sitzplätze */
 const { chromium } = require("playwright");
-const B = "http://localhost:8765/grundschule/index.html", BILDER = process.argv[2]; let schlecht = 0;
+const B = "http://localhost:8765/grundschule/index.html", BILDER = process.argv[2], TEIL = process.env.TEIL;   // TEIL=1 Ablauf, TEIL=2 Sitzplätze, sonst beides
+ let schlecht = 0;
 const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok    " : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class extends D { constructor(...a) { a.length ? super(...a) : super(D.now() + o); } static now() { return D.now() + o; } }; };
 (async () => {
@@ -14,7 +15,7 @@ const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class 
   /* Mitte eines sichtbaren Vogels oder einer Pflanze antippen, bis die Fahrt beginnt */
   const tippe = async (p, handy, art, erfolg) => { for (let i = 0; i < 12; i++) { const z = await p.evaluate(art => { const w = document.querySelector("#szHimmel.held") ? scrollY : 0, frei = l => l.find(([x, y]) => x > 12 && x < innerWidth - 12 && y > 60 && y < innerHeight - 4 && !document.elementFromPoint(x, y)?.closest("a,button")); return frei(art === "vogel" ? SzVoegel.sicht().filter(s => s.z && s.bf).map(s => [(s.x0 + s.x1) / 2, (s.y0 + s.y1) / 2 - w]) : SzPflanzen.liste().filter(s => s.g > .5).map(s => [s.x, s.y - s.h / 2 - w])); }, art); if (z) { handy ? await p.touchscreen.tap(...z) : await p.mouse.click(...z); if (await p.waitForSelector(erfolg, { timeout: 5000 }).then(() => 1, () => 0)) return true; } await p.waitForTimeout(1000); } return false; };
   const funde = p => p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("gsp.funde") || "{}"))), nah = p => p.waitForFunction(() => window.Nah.stand()?.u >= 1), bunt = p => p.evaluate(() => new Promise(r => requestAnimationFrame(() => { const c = document.querySelector(".nah-bild"), k = document.createElement("canvas"); k.width = k.height = 24; const x = k.getContext("2d"); x.drawImage(c, 0, 0, 24, 24); const d = x.getImageData(0, 0, 24, 24).data; r(new Set(Array.from({ length: 576 }, (_, i) => [d[i * 4] >> 4, d[i * 4 + 1] >> 4, d[i * 4 + 2] >> 4].join())).size); })));
-  await Promise.all([
+  if (TEIL !== "2") await Promise.all([
     (async () => { const n = "Computer, See", p = await auf(n, false, "see", "2027-05-12T10:07"), t = (a, j, x) => ok(n + ": " + a, j, x);
       t("Antippen startet die Fahrt", await tippe(p, false, "vogel", "#nah")); const platz = () => p.evaluate(() => SzVoegel.sicht().map(s => [s.id, Math.round(s.x0), Math.round(s.y0)])), davor = await platz(); t("kein Namensschild, noch nichts gesammelt", !await p.locator("#smSchild").count() && !(await funde(p)).length); await nah(p); await p.waitForSelector("#nah.frage"); await p.waitForTimeout(600);
       const s = await p.evaluate(() => Nah.stand()); t("räumliches Tier steht im Bild", s.modell === 1 && !s.ohne && s.sE > s.s0 * 3, s); t("Bild ist gemalt", await bunt(p) > 12, await bunt(p)); if (BILDER) await p.screenshot({ path: BILDER + "/raten.png" });
@@ -35,5 +36,12 @@ const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class 
     (async () => { const n = "Ruhige Darstellung", p = await auf(n, false, "wiese", "2027-06-12T10:07", { reducedMotion: "reduce" }), t = (a, j, x) => ok(n + ": " + a, j, x); t("springt gleich hin", await tippe(p, false, "pflanze", "#nah.frage")); const s = await p.evaluate(() => Nah.stand()); t("ohne Fahrt", s?.u === 1, s); await p.click(".nah-zu"); await p.waitForSelector("#nah", { state: "detached" }); t("zurück", true); })(),
     (async () => { const n = "Ohne WebGL", p = await auf(n, false, "wiese", "2027-06-12T10:07", {}, () => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (a, ...r) { return /webgl/.test(a) ? null : g.call(this, a, ...r); }; }), t = (a, j, x) => ok(n + ": " + a, j, x); t("Namensschild wie bisher", await tippe(p, false, "pflanze", "#smSchild.an")); t("und gesammelt", (await funde(p)).length === 1); })(),
   ]);
+  /* Der Vogel sitzt aus der Nähe auf dem, worauf er auf der Startseite sitzt */
+  const plaetze = [["Kachel oder Suche", "see", "2027-05-12T10:07", "t", /kachel|suche/], ["Ast", "see", "2027-10-20T16:07", "a", /^ast$/], ["Pfosten", "see", "2027-10-20T10:07", "p", /^pfosten$/], ["Kachelrand", "see", "2027-04-08T10:07", "k", /kachel/]], sitzt = async ([wo, ort, zeit, nur, soll]) => { const n = "Sitzplatz " + wo, p = await auf(n, false, ort, zeit), t = (a, j, x) => ok(n + ": " + a, j, x); let da = false;
+      for (let i = 0; i < 15 && !da; i++) { const z = await p.evaluate(nur => SzVoegel.sicht().filter(s => s.z?.sitzt && s.m.nur === nur).map(s => [(s.x0 + s.x1) / 2, (s.y0 + s.y1) / 2])[0], nur); if (z) { await p.mouse.click(...z); await p.waitForTimeout(300); da = await p.locator("#nah").count() > 0; } else await p.waitForTimeout(1200); }
+      t("Fahrt beginnt", da); if (!da) return; await nah(p); await p.waitForSelector("#nah.frage"); const s = await p.evaluate(() => Nah.stand()); t("sitzt auf seinem echten Platz", s.sitz === nur && soll.test(s.platz) && !s.ohne, s); t("Bild ist gemalt", await bunt(p) > 12); if (BILDER) await p.screenshot({ path: `${BILDER}/sitz-${nur}.png` });
+      await p.keyboard.press("Escape"); await p.waitForSelector("#nah", { state: "detached" }); await p.waitForTimeout(700); t("Symbole und Suche stehen wieder wie vorher", await p.evaluate(() => [...document.querySelectorAll(".st-such,.st-app img")].every(e => { const c = getComputedStyle(e); return +c.opacity === 1 && c.translate === "none" && c.scale === "none"; }))); };
+  /* Höchstens zwei Seiten zugleich, sonst wird es ohne Grafikchip zu langsam */
+  if (TEIL !== "1") for (const i of [0, 2]) await Promise.all(plaetze.slice(i, i + 2).map(sitzt));
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();
