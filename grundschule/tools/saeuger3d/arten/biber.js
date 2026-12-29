@@ -18,7 +18,7 @@ module.exports = bau({
   horn: [{ glatt: 1, farbe: [206, 118, 42], spitze: [222, 152, 78], p: [k(23.5, 9.0, .31), k(23.6, 8.45, .31), k(23.6, 7.9, .31), k(23.5, 7.45, .31)], r: [.34, .34, .33, .29] }],
   ohr: { ort: k(14.9, 15.3, 3.35), hoch: 1.15, breit: 1.0, dick: .3, neig: -22, aus: 24, dreh: 40, spitz: .02, fein: .6 },
   auge: { ort: k(AX, AY, 2.6), r: .68, tief: .62, iris: [44, 28, 19], ring: [20, 14, 12], um: [96, 68, 50], rund: .7, pupille: .47, richt: [.42, .20, .88] },
-  vorn: { g: [[6.4, 8.6, 3.4], [4.4, 5.2, 4.1], [6.4, 2.3, 3.7], [7.5, .95, 3.8]], r: [3.4, 2.0, 1.15, .92], flach: .8, fuss: "hand", lang: 2.6, breit: 1.35, dick: 1.05 },
+  vorn: { g: [[7.6, 9.0, 3.5], [3.6, 5.6, 4.2], [6.8, 2.3, 3.7], [7.5, .95, 3.8]], r: [3.4, 2.0, 1.15, .92], flach: .8, fuss: "hand", lang: 2.6, breit: 1.35, dick: 1.05 },
   hinten: { g: [[-11.8, 8.8, 3.8], [-6.6, 5.4, 5.8], [-13.6, 1.9, 5.3], [-8.6, 1.0, 5.6]], r: [6.2, 3.8, 1.5, 1.15], flach: .62, fuss: "fluke", lang: 4.6, breit: 2.9, dick: [.62, .40], haut: .5, dahin: [.98, -.12, .12], quer: [0, 0, 1], strahlen: [.78, .96, 1.04, 1, .84], ansatz: 1.05, kralle: .9 },
   mittelfuss: [.15, .3],
   schwanz: { g: [[-20.6, 6.4, 0], [-24.0, 3.8, 0], [-27.6, 2.2, 0], [-31.4, 1.6, 0], [-35.4, 1.4, 0], [-39.4, 1.25, 0]], r: [2.9, 1.9, .95, .62, .55, .4] },
@@ -41,5 +41,5 @@ module.exports = bau({
     return { a, b, l, d, dunkel, steif };
   },
   ohrfell: (rand, innen) => innen ? M([58, 43, 36], [80, 56, 41], auf(.4, .9, rand)) : M([60, 41, 30], [84, 58, 41], auf(.5, .95, rand)),
-  wesen: { bauch: 10.6, gesaess: 9.4, formen: { liegen: { brust: -.12, hals: -.10 }, keulen: { nick: 1.12, lende: -.30, brust: -.42, schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, sitz: { schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, hoch: { hand: [4.2, .2, 2.3, 0, -2.5, .3, .35] } }, kann: ["schwimmen", "nagen"], futter: { art: "zweig", r: .55, farbe: [148, 128, 84] }, gewichte: { huschen: 0, gehen: 3, knabbern: 3.4, maennchen: .8, putzen: 1.6, nagen: 2.4, schwimmen: 2.4 }, gang: { art: "gehen", wiege: .8, federn: .8 }, schwanzdick: [2.4, 1.4, 1, .9, .8], wedeln: .25, traege: .75, weg: [16, 40] },
+  wesen: { nase: [NX + DX + 3.4, NY + DY - 2.7], bauch: 10.6, gesaess: 9.4, formen: { liegen: { brust: -.12, hals: -.10 }, keulen: { nick: 1.18, lende: -.34, brust: -.46, hals: -.26, kn: -.40, schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, sitz: { schw: [-1.0, -.62, -.12, 0, 0], liegt: 0 }, hoch: { hand: [4.2, .2, 2.3, 0, -2.5, .3, .35] } }, kann: ["schwimmen", "nagen"], futter: { art: "zweig", r: .55, farbe: [148, 128, 84] }, gewichte: { huschen: 0, gehen: 3, knabbern: 3.4, maennchen: .8, putzen: 1.6, nagen: 2.4, schwimmen: 2.4 }, gang: { art: "gehen", wiege: .8, federn: .8 }, schwanzdick: [2.4, 1.4, 1, .9, .8], wedeln: .25, traege: .75, weg: [16, 40] },
 });
