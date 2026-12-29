@@ -2,12 +2,12 @@
 const AY = .15, MASKE = [[.98, -.10], [.62, .14], [.25, .24], [-.15, .24], [-.6, .17], [-.98, .0], [-.92, -.18], [-.6, -.29], [-.15, -.25], [.3, -.29], [.95, -.45]];
 /* Abstand zum Vieleck, innen negativ */
 const feld = (P, x, y) => { let d = 9, innen = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [a, b] = P[i], [c, e] = P[j], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))); d = Math.min(d, Math.hypot(x - a - u * t, y - b - v * t)); if ((b > y) !== (e > y) && x < a + u * (y - b) / v) innen = !innen; } return innen ? -d : d; };
-const RB = [158, 92, 58], GR = [150, 157, 168], SW = [30, 29, 32], WS = [228, 225, 218];
+const RB = [146, 96, 64], GR = [150, 157, 168], SW = [30, 29, 32], WS = [228, 225, 218];
 const br = [62, 48, 40];
 module.exports = {
   id: "neuntoeter", name: "Neuntöter", laenge_cm: 17.5,
-  gestalt: { rumpf: [1.14, .90, .90], haltung: 28, kopf: 1.08, hals: [0, 0], scheitel: .02, stirn: .06, bein: .72, beindicke: 1.0 },
-  schwanz: { l: 1.75, b: 1.12, winkel: -54, stufe: .25 }, fluegel: { l: 1.28, spitz: .25 },
+  gestalt: { rumpf: [1.14, .84, .86], haltung: 28, kopf: .92, hals: [.26, .34], ruecken: .55, kehle: .15, scheitel: .02, stirn: .06, bein: .72, beindicke: 1.0 },
+  schwanz: { l: 1.75, b: 1.12, winkel: -54, stufe: .25 }, fluegel: { l: 1.28, spitz: .25, hoch: .5, fall: -.12, g: 1.25 },
   schnabel: { l: .66, h: 1.85, b: 1.15, kegel: .1, bogen: .3, haken: 1, oben: [48, 48, 54], unten: [98, 98, 108], spitze: [28, 27, 30], spitzeab: .6 },
   auge: { r: 1.05, y: AY, iris: [38, 22, 14], ring: [32, 28, 28] }, beinfarbe: [62, 56, 56], krallen: [36, 32, 32],
   farben: { ruecken: RB, schulter: RB, buerzel: [128, 126, 132], oberschwanz: [112, 112, 118], bauch: [222, 204, 194], brust: [208, 164, 148], flanke: [204, 164, 148], steiss: WS, hose: [204, 190, 182], nacken: GR, halsseite: WS, kopf: GR, scheitel: GR, stirn: GR, kehle: WS, wange: WS, ohr: WS, zuegel: WS, kinn: WS, ring: SW },
@@ -26,6 +26,8 @@ module.exports = {
     o.misch(RB, ruecken);
     /* weiße Kehle und Wange unter der Maske */
     o.misch(WS, o.auf(-.22, -.30, y + w) * o.auf(-1.0, -.75, x + (y + .3) * .5) * o.auf(-1.25, -.95, y));
+    /* unter der Kehle beginnt die rosa Brust, sonst läuft das Weiß vorn herab */
+    o.misch([208, 164, 148], o.auf(-1.0, -1.25, y + w * 3) * o.auf(-.3, .1, x) * o.auf(3.3, 3.6, o.y));
     /* feiner heller Überaugenstreif */
     o.misch([222, 222, 220], Math.exp(-Math.pow((y - .29 + .12 * x * x) / .06, 4)) * o.auf(-.5, -.2, x) * o.auf(.95, .7, x) * o.auf(.2, .35, o.z) * .85);
     if (o.z > .2 || x > .55) o.misch(SW, o.auf(.03, -.03, feld(MASKE, x, y) + w * .6));

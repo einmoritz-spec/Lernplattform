@@ -15,8 +15,8 @@ const kopf = (o, w) => {
 };
 module.exports = {
   id: "schafstelze", name: "Wiesenschafstelze", laenge_cm: 17, sparen: 1.35,
-  gestalt: { rumpf: [1.18, .76, .79], haltung: 10, kopf: .84, hals: [.16, -.10], scheitel: .02, stirn: .02, bein: 1.32, beindicke: .62, kralle: 1.25 },
-  schwanz: { l: 1.9, b: .62, winkel: -34 }, fluegel: { l: 1.34, spitz: 0, g: .88 },
+  gestalt: { rumpf: [1.18, .75, .78], haltung: 10, kopf: .77, hals: [.36, .40], ruecken: .5, kehle: .15, scheitel: .02, stirn: .02, bein: 1.15, beindicke: .62, kralle: 1.25 },
+  schwanz: { l: 1.9, b: .62, winkel: -34 }, fluegel: { l: 1.34, spitz: 0, hoch: .5, fall: -.12, g: 1.15 },
   schnabel: { l: .96, h: .68, b: .7, oben: [36, 34, 36], unten: [66, 60, 58] }, auge: { r: 1.0, iris: [30, 20, 16], ring: [60, 56, 56] }, beinfarbe: [52, 44, 40], krallen: [34, 30, 28],
   farben: { ruecken: OL, schulter: OL, buerzel: [132, 134, 48], oberschwanz: [92, 90, 48], bauch: GELB, brust: GELB, flanke: [220, 182, 0], steiss: [232, 206, 48], hose: [196, 170, 46], nacken: [104, 114, 100], halsseite: [168, 160, 44], kopf: BG, kehle: GELB, kinn: GELB, ring: BG },
   schwinge: { hand: { c: [54, 48, 40] }, arm: { c: D, saum: [176, 172, 120], saumbreit: .16 }, schirm: { c: [46, 40, 34], saum: [214, 206, 158], saumbreit: .28 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: D, spitze: [220, 214, 164], spitzelang: .2 }, mittlere: { c: D, spitze: [222, 216, 170], spitzelang: .28 }, kleine: { c: [104, 104, 52] }, unter: { c: [212, 200, 130] } },

@@ -15,8 +15,8 @@ const kopf = (o, winter) => {
 };
 module.exports = {
   id: "gebirgsstelze", name: "Gebirgsstelze", laenge_cm: 19, sparen: 1.35,
-  gestalt: { rumpf: [1.20, .73, .77], haltung: 6, kopf: .82, hals: [.2, -.12], scheitel: .02, stirn: .03, bein: 1.2, beindicke: .62 },
-  schwanz: { l: 2.75, b: .56, winkel: -32 }, fluegel: { l: 1.3, spitz: 0, g: .88 },
+  gestalt: { rumpf: [1.20, .72, .75], haltung: 6, kopf: .74, hals: [.38, .38], ruecken: .5, kehle: .15, scheitel: .02, stirn: .03, bein: 1.05, beindicke: .62 },
+  schwanz: { l: 2.75, b: .56, winkel: -32 }, fluegel: { l: 1.3, spitz: 0, hoch: .5, fall: -.12, g: 1.15 },
   schnabel: { l: .98, h: .66, b: .7, oben: [44, 42, 44], unten: [72, 66, 64] }, auge: { r: 1.0, iris: [30, 20, 16], ring: [120, 118, 116] }, beinfarbe: [146, 114, 100], krallen: [70, 56, 50],
   farben: { ruecken: GR, schulter: GR, buerzel: [146, 148, 44], oberschwanz: [150, 150, 40], bauch: [234, 206, 8], brust: GELB, flanke: [218, 208, 150], steiss: [236, 210, 0], hose: [196, 188, 132], nacken: GR, halsseite: [116, 122, 130], kopf: GR, scheitel: GR, stirn: GR, ring: [110, 114, 120] },
   schwinge: { hand: { c: [46, 43, 44] }, arm: { c: D, saum: [130, 128, 122], saumbreit: .12, basis: [216, 214, 206], basislang: .22 }, schirm: { c: [36, 35, 38], saum: WE, saumbreit: .28 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: D, spitze: [150, 148, 140], spitzelang: .16 }, mittlere: { c: D, spitze: [140, 138, 134], spitzelang: .2 }, kleine: { c: GR }, unter: { c: [214, 208, 176] } },

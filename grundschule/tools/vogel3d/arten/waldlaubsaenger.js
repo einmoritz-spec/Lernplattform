@@ -2,10 +2,10 @@
 const D = [80, 80, 46], S = [142, 150, 44], GE = [220, 198, 52], GR = [112, 118, 42], W = [230, 232, 224];
 module.exports = {
   id: "waldlaubsaenger", name: "Waldlaubsänger", laenge_cm: 12,
-  gestalt: { rumpf: [1.1, .90, .90], haltung: 18, kopf: .95, hals: [.02, 0], scheitel: .02, stirn: .02, bein: 1.05, beindicke: .7 },
-  schwanz: { l: 1.0, b: .88, winkel: -46, kerbe: .2 }, fluegel: { l: 1.36, spitz: .45 },
+  gestalt: { rumpf: [1.12, .82, .84], haltung: 18, kopf: .86, hals: [.24, .22], ruecken: .55, kehle: .15, scheitel: .02, stirn: .02, bein: 1.05, beindicke: .7 },
+  schwanz: { l: 1.0, b: .88, winkel: -46, kerbe: .2 }, fluegel: { l: 1.24, spitz: .35, hoch: .4, fall: -.12, g: 1.15 },
   schnabel: { l: .74, h: .8, b: .85, oben: [96, 72, 52], unten: [212, 156, 100], spitze: [86, 64, 48], spitzeab: .75 },
-  auge: { r: 1.05, iris: [34, 22, 14], ring: [116, 104, 50], lid: [186, 176, 80] }, beinfarbe: [172, 126, 88], krallen: [116, 88, 64],
+  auge: { r: 1.05, iris: [34, 22, 14], ring: [116, 104, 50], lid: [186, 176, 80] }, beinfarbe: [160, 126, 92], krallen: [116, 88, 64],
   farben: { ruecken: GR, buerzel: [132, 140, 46], oberschwanz: [110, 112, 50], bauch: W, brust: W, flanke: [218, 220, 210], steiss: [232, 234, 224], hose: [196, 194, 160], halsseite: [160, 154, 52], nacken: GR, kopf: [130, 130, 44], scheitel: [112, 112, 40], stirn: [132, 128, 42], kehle: [224, 206, 80], wange: [188, 172, 56], ohr: [142, 136, 46], kinn: GE },
   schwinge: { hand: { c: D, aussen: S, aussenstark: .6 }, arm: { c: [90, 92, 46], aussen: S, aussenstark: .85 }, schirm: { c: [80, 82, 44], saum: [170, 178, 92], saumbreit: .3 }, handdecken: { c: [96, 102, 42] }, daumen: { c: [92, 96, 42] }, grosse: { c: [84, 88, 40], saum: [140, 148, 46], saumbreit: .3 }, mittlere: { c: [100, 108, 40] }, kleine: { c: [112, 120, 42] }, unter: { c: [224, 214, 96] } },
   schwanzfedern: { alle: { c: [68, 66, 44], aussen: [132, 138, 46], aussenstark: .55 } },

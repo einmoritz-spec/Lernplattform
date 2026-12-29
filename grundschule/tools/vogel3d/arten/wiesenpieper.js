@@ -3,10 +3,10 @@ const OL = [134, 116, 76], HELL = [222, 208, 170], DU = [66, 50, 32];
 const m = (art, staerke, abstand, gross) => ({ art, farbe: DU, staerke, abstand, gross });
 module.exports = {
   id: "wiesenpieper", name: "Wiesenpieper", laenge_cm: 15, unruhe: 1,
-  gestalt: { rumpf: [1.12, .84, .84], haltung: 14, kopf: .84, hals: [.12, -.02], scheitel: -.02, bein: 1.24, beindicke: .78, zehe: 1.1, kralle: 1.9 },
-  schwanz: { l: 1.5, b: .9, winkel: -34, kerbe: .14 }, fluegel: { l: 1.2, spitz: .08 },
+  gestalt: { rumpf: [1.16, .78, .80], haltung: 14, kopf: .77, hals: [.34, .40], ruecken: .5, kehle: .15, scheitel: -.02, bein: 1.24, beindicke: .78, zehe: 1.1, kralle: 1.9 },
+  schwanz: { l: 1.5, b: .9, winkel: -34, kerbe: .14 }, fluegel: { l: 1.2, spitz: .08, hoch: .5, fall: -.12, g: 1.2 },
   schnabel: { l: .88, h: .82, b: .84, oben: [74, 60, 48], unten: [206, 156, 112], spitze: [62, 50, 42], spitzeab: .65 },
-  auge: { r: .95, iris: [40, 26, 18], ring: [200, 186, 150] }, beinfarbe: [190, 134, 108], krallen: [130, 100, 82],
+  auge: { r: .95, iris: [40, 26, 18], ring: [200, 186, 150] }, beinfarbe: [164, 126, 106], krallen: [130, 100, 82],
   farben: { ruecken: OL, schulter: [130, 112, 74], buerzel: [134, 118, 78], oberschwanz: [116, 100, 68], bauch: [228, 220, 192], brust: HELL, flanke: [206, 184, 134], steiss: [226, 218, 196], hose: [196, 178, 138], halsseite: [172, 154, 108], nacken: [138, 120, 80], kopf: [146, 128, 84], kehle: [230, 220, 182], wange: [156, 136, 90], scheitel: [128, 110, 70], stirn: [136, 116, 76], ueberauge: [186, 170, 120], zuegel: [180, 162, 114], ring: [220, 206, 164] },
   muster: { ruecken: m("strich", .9, .23, 1), schulter: m("strich", .9, .23, 1), buerzel: m("strich", .35, .3, 1), oberschwanz: false, bauch: false, brust: m("strich", 1, .20, .7), flanke: m("strich", .9, .22, .85), steiss: false, halsseite: m("strich", .7, .2, .6), nacken: m("strich", .6, .2, .8), kopf: false, scheitel: m("strich", .95, .16, .75), kehle: false, ueberauge: false, wange: false },
   schwinge: { hand: { c: [96, 82, 60], aussen: [150, 134, 90], aussenstark: .5 }, arm: { c: [88, 74, 54], saum: [172, 154, 108], saumbreit: .3 }, schirm: { c: [76, 62, 44], saum: [186, 166, 118], saumbreit: .36 }, handdecken: { c: [70, 58, 44] }, daumen: { c: [70, 58, 44] }, grosse: { c: [78, 64, 46], saum: [166, 146, 100], saumbreit: .3, spitze: [220, 208, 170], spitzelang: .16 }, mittlere: { c: [80, 66, 46], spitze: [222, 210, 174], spitzelang: .22 }, kleine: { c: [118, 102, 66] }, unter: { c: [206, 194, 166] } },

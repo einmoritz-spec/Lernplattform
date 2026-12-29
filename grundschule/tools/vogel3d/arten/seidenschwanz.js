@@ -2,8 +2,8 @@
 const K = [160, 130, 114], SW = [28, 26, 28], W = [230, 226, 216], GE = [230, 194, 44], RO = [186, 46, 36], GRAU = [126, 122, 124], ROST = [136, 66, 40];
 module.exports = {
   id: "seidenschwanz", name: "Seidenschwanz", laenge_cm: 19, unruhe: .3, sparen: 1.5,
-  gestalt: { rumpf: [1.14, 1.04, 1.06], haltung: 27, kopf: .92, hals: [.02, -.06], nacken: 1.0, stirn: .02, haube: 1.5, haubeauf: .26, bein: .72, beindicke: 1.1 },
-  schwanz: { l: 1.08, b: 1.12, winkel: -45 }, fluegel: { l: 1.16, spitz: .35 },
+  gestalt: { rumpf: [1.16, .94, .96], haltung: 27, kopf: .80, hals: [.30, .28], ruecken: .6, kehle: .15, nacken: 1.0, stirn: .02, haube: .95, haubeauf: .08, bein: .72, beindicke: 1.1 },
+  schwanz: { l: 1.08, b: 1.12, winkel: -45 }, fluegel: { l: 1.16, spitz: .35, hoch: .6, fall: -.12, g: 1.3 },
   schnabel: { l: .62, h: 1.1, b: 1.3, kegel: .25, haken: .12, oben: [34, 30, 32], unten: [70, 62, 62], spitze: [28, 26, 28], spitzeab: .7 },
   auge: { r: .95, iris: [56, 24, 16], ring: [30, 27, 28] }, beinfarbe: [62, 54, 52], krallen: [36, 32, 32],
   farben: { ruecken: [134, 110, 96], schulter: [130, 108, 96], buerzel: GRAU, oberschwanz: [118, 116, 120], bauch: [176, 166, 158], brust: [170, 142, 126], flanke: [164, 146, 134], steiss: ROST, hose: [150, 136, 126], halsseite: K, nacken: [142, 116, 100], kopf: K, kehle: K, wange: [176, 122, 92], scheitel: [150, 114, 96], stirn: [146, 74, 44], ueberauge: [160, 100, 70], zuegel: SW, ring: [160, 100, 70] },

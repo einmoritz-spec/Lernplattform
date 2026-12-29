@@ -2,9 +2,9 @@
 const D = [86, 78, 56], S = [126, 118, 74];
 module.exports = {
   id: "zilpzalp", name: "Zilpzalp", laenge_cm: 11,
-  gestalt: { rumpf: [1.05, .88, .88], haltung: 18, kopf: .94, hals: [.02, 0], scheitel: .03, stirn: .03, bein: 1.18, beindicke: .66 },
-  schwanz: { l: 1.32, b: .9, winkel: -46, kerbe: .12 }, fluegel: { l: 1.08 },
-  schnabel: { l: .7, h: .74, b: .74, oben: [46, 38, 32], unten: [120, 90, 62], spitze: [40, 34, 30], spitzeab: .6 },
+  gestalt: { rumpf: [1.06, .80, .82], haltung: 18, kopf: .86, hals: [.22, .24], ruecken: .55, kehle: .15, scheitel: .03, stirn: .03, bein: 1.18, beindicke: .66 },
+  schwanz: { l: 1.32, b: .9, winkel: -46, kerbe: .12 }, fluegel: { l: 1.08, hoch: .4, fall: -.12, g: 1.12 },
+  schnabel: { l: .7, h: .74, b: .74, oben: [46, 38, 32], unten: [88, 68, 52], spitze: [40, 34, 30], spitzeab: .6 },
   auge: { r: 1.0, iris: [34, 22, 14], ring: [96, 84, 60], lid: [160, 148, 112] }, beinfarbe: [66, 54, 46], krallen: [48, 40, 34],
   farben: { ruecken: [108, 101, 74], buerzel: [118, 112, 76], oberschwanz: [106, 98, 72], bauch: [208, 204, 182], brust: [176, 167, 130], flanke: [164, 150, 112], steiss: [214, 206, 172], hose: [150, 136, 100], halsseite: [140, 126, 88], nacken: [108, 100, 74], kopf: [116, 107, 78], scheitel: [102, 93, 68], stirn: [108, 97, 70], kehle: [190, 180, 142], wange: [156, 142, 102], ohr: [132, 118, 84], kinn: [196, 188, 156] },
   muster: { brust: { art: "strich", farbe: [190, 176, 112], staerke: .35, freq: 2 } },

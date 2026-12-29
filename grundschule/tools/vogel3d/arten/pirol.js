@@ -5,8 +5,8 @@ const feld = (P, x, y) => { let d = 9, innen = false; for (let i = 0, j = P.leng
 const GE = [236, 202, 0], HG = [238, 208, 0], SW = [30, 29, 32], BL = [226, 212, 140];
 module.exports = {
   id: "pirol", name: "Pirol", laenge_cm: 24, farbtreue: .35,
-  gestalt: { rumpf: [1.30, .80, .80], haltung: 24, kopf: .83, hals: [.2, -.05], scheitel: 0, stirn: .02, bein: .68, beindicke: 1.1 },
-  schwanz: { l: 1.75, b: 1.15, winkel: -46 }, fluegel: { l: 1.26, spitz: .35 },
+  gestalt: { rumpf: [1.32, .76, .80], haltung: 24, kopf: .74, hals: [.45, .36], ruecken: .5, kehle: .15, scheitel: 0, stirn: .02, bein: .68, beindicke: 1.1 },
+  schwanz: { l: 1.75, b: 1.15, winkel: -46 }, fluegel: { l: 1.12, spitz: .25, hoch: .6, fall: -.12, g: 1.35 },
   schnabel: { l: 1.12, h: 1.75, b: 1.2, kegel: .08, bogen: .55, haken: .15, oben: [168, 70, 62], unten: [178, 88, 76], rand: [128, 62, 58], spitze: [140, 76, 70], spitzeab: .7 },
   auge: { r: 1.0, y: AY, iris: [132, 34, 24], ring: [96, 44, 30] }, beinfarbe: [88, 88, 96], krallen: [44, 42, 44],
   farben: { ruecken: [224, 190, 0], schulter: GE, buerzel: HG, oberschwanz: [214, 188, 0], bauch: [238, 210, 0], brust: GE, flanke: GE, steiss: HG, hose: [214, 176, 30], nacken: GE, halsseite: GE, kopf: GE, scheitel: GE, stirn: GE, kehle: GE, wange: GE, ohr: GE, zuegel: GE, kinn: GE, ring: GE },

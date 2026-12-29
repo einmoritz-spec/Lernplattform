@@ -5,8 +5,8 @@ const feld = (P, x, y) => { let d = 9, innen = false; for (let i = 0, j = P.leng
 const GR = [128, 136, 148], SW = [28, 28, 31], WS = [230, 229, 224], UN = [220, 219, 214];
 module.exports = {
   id: "raubwuerger", name: "Raubwürger", laenge_cm: 24,
-  gestalt: { rumpf: [1.18, .90, .90], haltung: 20, kopf: 1.05, hals: [0, 0], scheitel: .02, stirn: .06, bein: .75, beindicke: 1.05 },
-  schwanz: { l: 1.9, b: 1.1, winkel: -40, stufe: .5 }, fluegel: { l: 1.18, spitz: .1 },
+  gestalt: { rumpf: [1.18, .84, .86], haltung: 20, kopf: .86, hals: [.32, .36], ruecken: .55, kehle: .15, scheitel: .02, stirn: .06, bein: .75, beindicke: 1.05 },
+  schwanz: { l: 1.9, b: 1.1, winkel: -40, stufe: .5 }, fluegel: { l: 1.18, spitz: .1, hoch: .55, fall: -.12, g: 1.25 },
   schnabel: { l: .68, h: 1.9, b: 1.15, kegel: .1, bogen: .3, haken: 1, oben: [40, 40, 45], unten: [84, 82, 88], spitze: [26, 25, 28], spitzeab: .55 },
   auge: { r: 1.0, y: AY, iris: [40, 24, 16], ring: [30, 28, 28] }, beinfarbe: [52, 50, 52], krallen: [32, 30, 30],
   farben: { ruecken: GR, schulter: [188, 193, 198], buerzel: [186, 190, 192], oberschwanz: [120, 124, 130], bauch: UN, brust: UN, flanke: [204, 204, 202], steiss: WS, hose: [198, 197, 194], nacken: GR, halsseite: [206, 208, 208], kopf: GR, scheitel: GR, stirn: [186, 188, 188], kehle: WS, wange: WS, ohr: WS, zuegel: WS, kinn: WS, ring: SW },
