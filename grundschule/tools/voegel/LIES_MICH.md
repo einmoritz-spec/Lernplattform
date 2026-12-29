@@ -29,3 +29,6 @@ Maße in cm. Vogel schaut nach +x (rechts), oben +y, zum Betrachter +z. Stehende
 - `haltungen`: `ruhe`, `flug`, nach Bedarf `sitz`, `schlaf`, `putzen`, `picken`, `gruendeln`, `tauchen`, `singen`. Angaben: `kette` (gleich viele Punkte `[x, y, r]`, nur die Form wird gebogen, der Kopf bleibt starr und waagerecht wie in Ruhe, `kopf` dreht ihn), `gier` (Kopf drehen, − = zum Betrachter), `nick` (+ = hoch), `roll`, `schnabel` Öffnung, `faecher`, `schwanz`, `beine: false`/`"flug"`, `fluegel`.
 - Weibchen: zweites `art("<id>-w", { ...ARTEN.<id>, name: …, farbe, schwinge })` in derselben Datei.
 - Sonderbilder: `bilder(liste) { return [...liste, { id: "x0", haltung, blick }] }`.
+
+## In die App bringen
+`node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (rund acht Minuten). Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`.
