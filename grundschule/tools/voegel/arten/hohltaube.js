@@ -7,7 +7,7 @@ art("hohltaube", nach(ARTEN.ringeltaube, .8, {
   schnabel: { farbe: t => t < .42 ? M("#c9707a", "#c04f4a", weich(.2, .4, t)) : M("#d8a07a", "#e2c25a", weich(.55, .8, t)) },
   bein: { farbe: "#c7626a", hoseFarbe: "#8d97a3" },
   farbe: zonen([
-    [p => p.s > .60 && p.s < .80 && p.v > -.25 && p.v < .75 && p.y > 12.8 && p.y < 15.2 + .5 * p.r && p.x < 6.0 + .5 * p.r && p.x > 3.8, "#3d6f66", "#527f70", { glanz: .55, saum: ["#6b6d85", .16] }],
+    [p => p.s > .58 && p.v > -.35 && oval(5.0, 13.9, 1.7, 1.35, p.x + (p.y - 13.9) * .35, p.y, .7) > .25 + .5 * p.r, "#4c706c", "#677f80", { glanz: .5, saum: ["#75708a", .2] }],
     [p => p.s > .74, "#66737f", "#73808c"],
     [p => p.v > .28, "#6f7b89", "#7a8693"],
     [p => p.x > 0 && p.y > 8.0, "#90818e", "#9b8b96"],

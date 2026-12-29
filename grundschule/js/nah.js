@@ -14,7 +14,7 @@ const RUHE = matchMedia("(prefers-reduced-motion:reduce)"), GROB = matchMedia("(
 /* ---------- Werkstatt neben der Seite ---------- */
 let arbeiter = null, nr = 0; const wartet = new Map(), fertig = new Map(), MODELLE = GROB ? 2 : 4;
 function modell(id, art) {
-  const k = id + "|" + art; if (fertig.has(k)) return fertig.get(k); const p = new Promise((ja, nein) => { if (!arbeiter) { arbeiter = new Worker("js/nah-werkstatt.js"); arbeiter.onmessage = ({ data }) => { const w = wartet.get(data.nr); wartet.delete(data.nr); if (w) data.fehler ? w[1](new Error(data.fehler)) : w[0](data); }; arbeiter.onerror = e => { for (const w of wartet.values()) w[1](e); wartet.clear(); arbeiter = null; }; } wartet.set(++nr, [ja, nein]); arbeiter.postMessage({ nr, id, art }); });
+  const k = id + "|" + art; if (fertig.has(k)) return fertig.get(k); const p = new Promise((ja, nein) => { if (!arbeiter) { arbeiter = new Worker("js/nah-werkstatt.js"); arbeiter.onmessage = ({ data }) => { const w = wartet.get(data.nr); wartet.delete(data.nr); if (w) data.fehler ? w[1](new Error(data.fehler)) : w[0](data); }; arbeiter.onerror = e => { for (const w of wartet.values()) w[1](e); wartet.clear(); arbeiter = null; }; } wartet.set(++nr, [ja, nein]); arbeiter.postMessage({ nr, id, art, grob: GROB }); });
   fertig.set(k, p); p.catch(() => { }); while (fertig.size > MODELLE) fertig.delete(fertig.keys().next().value); return p;
 }
 /* In einer ruhigen Minute alles bereitlegen, was beim ersten Antippen sonst stocken würde: Zeichenprogramme der Grafikkarte und Werkstatt */
@@ -321,7 +321,18 @@ function* pflanze(n, P, st) {
 function lade(n) { if (n.lade.next().done) { n.lade = null; n.mod = n.laden; n.da = performance.now(); } }
 async function tier(n) {
   try { const m = await modell(n.t.m.b.n, artVon(n.t)); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
-  catch (e) { /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
+  catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
+}
+/* Eigenleben aus der Nähe: blinzeln, sich aufplustern und schütteln, singen, Wind im Gefieder. Alles beginnt und endet bei null, damit das erste und das letzte Bild der Startseite gleichen */
+function regung(n, T) {
+  const m = n.mod, r = Math.random, nah = n.ziel ? weich(.55, .95, n.e) : weich(.2, .9, n.e), L = n.rg ||= { blinzel: T + 1.2, tut: null, ab: T + 3.5 + r() * 2 }; if (!m.lebt || n.ruhig) return {};
+  if (T > L.blinzel + .24) L.blinzel = T + (r() < .18 ? .12 : 1.8 + r() * 4); const b = (T - L.blinzel) / .24, lid = b > 0 && b < 1 ? weich(0, .35, b) * (1 - weich(.5, 1, b)) : 0;
+  if (!n.luft && n.ziel && n.e > .95 && !L.tut && T > L.ab) { const sing = m.singt && r() < .55; L.tut = { sing, von: T, dauer: sing ? 2.4 + r() * 1.6 : 3.4, w: r() * 9 }; }
+  if (L.tut && T > L.tut.von + L.tut.dauer) { L.tut = null; L.ab = T + 5 + r() * 8; }
+  let plustern = 0, schnabel = 0, roll = 0, nick = 0; if (L.tut) { const { sing, von, dauer, w } = L.tut, t = T - von, an = weich(0, .35, t) * (1 - weich(dauer - .4, dauer, t));
+    if (sing) { schnabel = an * (5 + 17 * Math.max(0, Math.sin(t * 19 + 2 * Math.sin(t * 5 + w))) * (.55 + .45 * Math.sin(t * 3.1 + w))); nick = an * 7; plustern = an * .25; }
+    else { plustern = weich(0, .9, t) * (1 - weich(2.5, dauer, t)); const s = weich(1.35, 1.5, t) * (1 - weich(1.95, 2.25, t)); roll = s * 17 * Math.sin(t * 52); plustern *= 1 + .16 * s * Math.sin(t * 61); } }
+  const wind = n.luft ? .5 : Math.max(0, Math.sin(T * .7) * .5 + Math.sin(T * .31 + 1) * .5) * .55; return { lid: lid * nah, plustern: plustern * nah, schnabel: schnabel * nah, wind: wind * nah, uhr: T, kopfZu: [0, nick * nah, roll * nah] };
 }
 /* z.blick: Richtung mitten in einer Kurve. Ganz von hinten wäre nichts zu raten, darum dreht sich der Vogel beim Hinfahren so weit, dass man ihn erkennt */
 /* Blick und Kopf: ruhig, mit kurzen Wendungen wie bei echten Vögeln */
@@ -332,7 +343,8 @@ function leben(n, T, dt) {
   const takt = 1.1 * klemm(9 / Math.sqrt(n.L) , .9, 3.4) , zyk = T % 6.5, gleit = !luft || n.ruhig ? 1 : n.mod.kreist ? weich(0, .5, zyk) * (1 - weich(5.2, 5.8, zyk)) : weich(4.2, 4.7, zyk) * (1 - weich(6, 6.5, zyk));
   /* An der Höhle, die gerade entsteht, hämmert der Specht: kurze Folgen von Schlägen, dazwischen schaut er sich um */
   if (n.hackt && !n.ruhig) { const u = (T - 2.4) % 4.6, an = u > .4 && u < 2.5 ? weich(.4, .7, u) * (1 - weich(2.2, 2.5, u)) : 0; n.hieb = an * (24 + 22 * Math.max(0, Math.sin((u - .7) * 21)) ** 2); if (an) for (let i = 0; i < 3; i++) n.kopf[i] *= 1 - .3 * an; } else n.hieb = 0;
-  const linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined, hd = n.im ? .3 : 1, K = n.kopf; return { gier: g0 + n.gier * da * hd, neig: n0 + n.neig * da * hd, kipp: amStamm, kopf: amStamm ? [0, K[1] * hd - n.hieb, -K[0] * (n.im ? .35 : .8)] : K, atem: n.ruhig ? 0 : m.laenge * .0035 * Math.sin(T * 2.3), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
+  /* In der Höhle und beim Hämmern nur blinzeln */
+  const g0r = regung(n, T), g = n.hackt || n.im ? { ...g0r, plustern: 0, schnabel: 0, kopfZu: null } : g0r, linie = t.z.nass ? m.fuss[1] + (t.z.sink || 0) / n.s0 : t.z.wat ? t.z.wat / n.s0 : undefined, hd = n.im ? .3 : 1, K = g.kopfZu ? n.kopf.map((v, i) => v + g.kopfZu[i]) : n.kopf; return { gier: g0 + n.gier * da * hd, neig: n0 + n.neig * da * hd, kipp: amStamm, ...g, kopf: amStamm ? [0, K[1] * hd - n.hieb, -K[0] * (n.im ? .35 : .8)] : K, atem: n.ruhig ? 0 : m.laenge * (.0035 * Math.sin(T * 2.3) + .016 * (g.plustern || 0)), schlag: T * takt, gleit, linie, anker: luft ? m.mitte : null };
 }
 function lageBei(n, e, T) {
   let k = n.K ** e; const s = n.s0 * (n.sE / n.s0) ** e, w = 1 - (1 - e) ** 1.7, ax = misch(n.x0, n.xE, w), wippt = n.ruhig ? 0 : n.luft ? Math.sin(T * 1.3) * n.H * .008 * e : n.boden && n.boden < 3 && n.t.z.nass ? Math.sin(T * 1.7) * n.H * .0022 * e : 0, ay = misch(n.y0, n.yE, w) + wippt, hy0 = n.wl - n.rollt; let hy, oy;

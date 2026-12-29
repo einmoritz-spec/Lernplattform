@@ -113,6 +113,11 @@ function posen(m, L, tempo = 1) {
     if (fr === "s6" || fr === "w5") { const w = u - a - D[i], n = Math.sin(w * 1.9) > -.35 ? Math.abs(Math.sin(w * 7.5)) : 0, W = strecke(b, fr); if (W[1] && n > .02) return schau([[fr, r], [W[1], r]], n); }   // knabbert am Gefieder
     return { fr, re: r, vor: null, mi: 1 }; };
 }
+/* Aufplustern und schütteln: Gefieder langsam heben, kurz und schnell schütteln, wieder anlegen. Beginnt und endet mit dem Grundbild g, gibt die Dauer zurück */
+function plustere(m, r, L, t, re, g = "s0") {
+  const [a, b, c] = g === "w0" ? ["w11", "w12", "w13"] : ["p1", "p2", "p3"], S = SCHRITT(m), t0 = t; if (!hat(m, a)) return 0; L.push([t, a, re, 3.4]); t += S * 14 + zw(r, .5, 1.4);
+  const n = 3 + Math.floor(r() * 3); for (let i = 0; i < n; i++) { L.push([t, i % 2 ? c : b, re, .7]); t += S * 3.2; } L.push([t, a, re, .8]); t += zw(r, .4, 1.1); L.push([t, g, re, 3]); return t + S * 13 - t0;
+}
 /* Ein Stück an Ort und Stelle: wo(u) → Lage ohne Bild */
 const zeige = (m, W, d, wo) => stueck(m, d, u => ({ ...wo(u), ...schau(W, sanft(klemm(u / d))) }));
 /* Nach der Landung die Flügel anlegen, vor dem Abflug öffnen */
@@ -165,7 +170,7 @@ function spritz(m, a, x, y, g) { m.fx.push({ a, x, y, g, d: .7, tr: 1 }); ringe(
 const SCHWIMM = (m, u) => Math.sin(u * 1.7 + m.ph * 9) * .5;
 function ruheBild(m, r, d, nachts) {
   const L = [[0, "w0"]]; let t = zw(r, .4, 2.2); if (nachts || m.muede && d > 9) { L.push([t, "w4"]); if (d - t > 14) L.push([d - 1.4, "w0"]); return posen(m, L, 2.6); }
-  while (t < d - .7) { const z = r(), f = z < .26 ? "w1" : z < .46 ? "w2" : z < .6 ? "w3" : z < .74 ? "w5" : z < .78 && hat(m, "w10") ? "w10" : "w0"; if (f === "w10") { L.push([t, "w3"]); const z = SCHRITT(m) * 5; t += .3; L.push([t, "w10", , .8]); for (let i = 0; i < 4; i++) t += i ? z * .55 : z * 1.1, L.push([t, i % 2 ? "w10" : "w10~2", , .8]); t += z * .7; L.push([t, "w0"]); t += .4; } else L.push([t, f]); t += f === "w5" ? zw(r, 2.4, 5) : zw(r, .8, 3.4); } L.push([Math.max(t, d - .4), "w0"]); return posen(m, L.sort((a, b) => a[0] - b[0]));
+  while (t < d - .7) { const z = r(), f = z < .26 ? "w1" : z < .46 ? "w2" : z < .6 ? "w3" : z < .74 ? "w5" : z < .78 && hat(m, "w10") ? "w10" : z < .84 && d - t > 6 && hat(m, "w11") ? "w11" : "w0"; if (f === "w11") { t += plustere(m, r, L, t, undefined, "w0"); continue; } if (f === "w10") { L.push([t, "w3"]); const z = SCHRITT(m) * 5; t += .3; L.push([t, "w10", , .8]); for (let i = 0; i < 4; i++) t += i ? z * .55 : z * 1.1, L.push([t, i % 2 ? "w10" : "w10~2", , .8]); t += z * .7; L.push([t, "w0"]); t += .4; } else L.push([t, f]); t += f === "w5" ? zw(r, 2.4, 5) : zw(r, .8, 3.4); } L.push([Math.max(t, d - .4), "w0"]); return posen(m, L.sort((a, b) => a[0] - b[0]));
 }
 function ruhe(m, r, d, nachts) { const p = ruheBild(m, r, d, nachts), { x, y, re } = m, s = m.s; stueck(m, d, u => ({ x: x + Math.sin(u * .23 + m.ph * 5) * 1.5 * s, y: y + SCHWIMM(m, u), ...p(u, re), s, nass: true })); }
 function drehe(m, re) {
@@ -249,6 +254,7 @@ function wasser(r, id, ms, dauer, k) {
 }
 
 /* ---------- Sitzen, Hüpfen, Singen ---------- */
+const KALT = new Set([11, 12, 1, 2]);   // bei Kälte plustern sich Vögel öfter auf
 const SINGT = { 1: .3, 2: .6, 3: 1, 4: 1, 5: 1, 6: .9, 7: .5 };
 function sitzBild(m, r, d, ms) {
   const L = [[0, "s0", m.re]], mo = new Date(ms).getMonth() + 1, ph = phase(ms), sing = hat(m, "s5") && r() < (SINGT[mo] || .06) * (ph === 1 || ph === 0 ? .9 : ph === 3 ? .6 : .4), wippt = hat(m, "x1") && ART[m.id].g === "sing" && ART[m.id].cm < 20; let re = m.re, t = .25;
@@ -256,7 +262,7 @@ function sitzBild(m, r, d, ms) {
   while (t < d - .5) {
     const z = r(); if (sing && z < .55) { const e = Math.min(d - .5, t + zw(r, 1.6, 3.6)); while (t < e) { L.push([t, "s5", re]); t += zw(r, .16, .5); L.push([t, "s3", re]); t += zw(r, .08, .2); } }
     else if (wippt && z < .35) wippe(); else if (z < .14 && !/a|k/.test(m.nur || "")) { re = !re; L.push([t, "s0", re]); t += SCHRITT(m) * 8; }
-    else if (z < .3) for (let i = 0; i < 2; i++) { L.push([t, "s4", re]); t += SCHRITT(m) * 4 + zw(r, .1, .3); L.push([t, i ? "s0" : "s4~1", re]); t += SCHRITT(m) * 4; } else if (z < .4 && d > 12) { L.push([t, "s6", re]); t += zw(r, 2, 4.5); L.push([t, "s0", re]); t += .3; } else L.push([t, aus(r, ["s1", "s2", "s0", "s3", "s1", "s7", "s0"]), re]);
+    else if (z < .3) for (let i = 0; i < 2; i++) { L.push([t, "s4", re]); t += SCHRITT(m) * 4 + zw(r, .1, .3); L.push([t, i ? "s0" : "s4~1", re]); t += SCHRITT(m) * 4; } else if (z < .4 && d > 12) { L.push([t, "s6", re]); t += zw(r, 2, 4.5); L.push([t, "s0", re]); t += .3; } else if (z < (KALT.has(mo) ? .52 : .46) && d - t > 6 && hat(m, "p1")) t += plustere(m, r, L, t, re); else L.push([t, aus(r, ["s1", "s2", "s0", "s3", "s1", "s7", "s0"]), re]);
     t += SCHRITT(m) * 3 + zw(r, .5, ART[m.id].cm > 35 ? 5 : 2.4);
   } L.push([Math.max(t, d - .4), "s0", re]); m.re = re; return posen(m, L.sort((a, b) => a[0] - b[0]));
 }
@@ -349,7 +355,7 @@ function stehe(m, r, d, ms, nass) {
         L.push([t, "x1", re, 1.8]); t += S * 1.6 + zw(r, 2, 5); if (r() < .5 && t < d - 6) { L.push([t, "x2", re, .28]); if (nass) spritz(m, m.t + t + S * .2, m.x + (re ? 1 : -1) * 30 * m.s, m.y, .4); t += S * .35 + .25; if (nass && hat(m, "y5") && r() < .6) { L.push([t, "y5", re], [t + .12, "y0", re]); t += S + .7; L.push([t, "y3", re]); t += S * .6 + .5; L.push([t, "y4", re]); t += .4; L.push([t, "s3", re]); t += .7; } L.push([t, "s0", re]); t += S * .6; } }
       else if (pick === "x2") { L.push([t, "x2", re]); t += S + zw(r, .2, .7); for (let i = Math.floor(r() * 3); i-- > 0;) { L.push([t, hat(m, "x2~9") ? "x2~9" : "x2~5", re]); t += .3; L.push([t, "x2", re]); t += zw(r, .3, .8); } L.push([t, "s0", re]); t += S; }
       else for (let i = 0; i < 2; i++) { L.push([t, pick, re]); t += S * .55 + zw(r, .1, gross ? .8 : .3); L.push([t, i ? "s0" : pick + "~1", re]); t += S * .5; } }
-    else if (z < .52) { L.push([t, "s6", re]); t += S + zw(r, 1.6, 3.4); L.push([t, "s0", re]); t += S * .6; } else if (jagt && z < .68) L.push([t, "x0", re, 1.6]), t += 6; else L.push([t, aus(r, ["s1", "s2", "s3", "s0"]), re]), t += S * .5; t += zw(r, .7, gross ? 5 : 2.2); }
+    else if (z < .52) { L.push([t, "s6", re]); t += S + zw(r, 1.6, 3.4); L.push([t, "s0", re]); t += S * .6; } else if (!jagt && z < .57 && d - t > 6 && hat(m, "p1")) t += plustere(m, r, L, t, re); else if (jagt && z < .68) L.push([t, "x0", re, 1.6]), t += 6; else L.push([t, aus(r, ["s1", "s2", "s3", "s0"]), re]), t += S * .5; t += zw(r, .7, gross ? 5 : 2.2); }
   const e = d - Math.min(S, d * .3), K = L.filter(x => x[0] < e - .1).sort((a, b) => a[0] - b[0]); K.push([e, "s0", re]); const p = posen(m, K), { x, y, s } = m; stueck(m, d, u => ({ x, y, ...p(u, re), s, boden: !nass, wat: nass ? TIEF(m.id) * s : 0 }));
 }
 /* Reiher am See: steht im flachen Wasser vor der Böschung */
