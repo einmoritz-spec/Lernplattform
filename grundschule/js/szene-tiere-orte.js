@@ -1,0 +1,100 @@
+/* Säugetiere außerhalb des Waldes: wer wo vorkommt, und was im Wasser, am Strand und am eigenen Bau anders läuft als auf der Lichtung.
+   Ablauf und Zeichnen stehen in szene-tiere.js, das diese Datei benutzt. Neue Landschaft: Zeile in GAESTE und OFT, dazu der Streifen in hang().
+   GAESTE: [Art, Gewicht, Platz]. Platz: feld (Fläche hinter dem Hang), hang (Böschung oder Düne vorn), wasser, strand */
+window.SzTierOrte = (() => {
+"use strict";
+const { klemm, weich } = Szene, misch = (a, b, t) => a + (b - a) * t;
+const GAESTE = {
+  wiese: [["reh", 1.7, "feld"], ["hase", 1.5, "hang"], ["fuchs", .8, "feld"], ["wildschwein", .22, "feld"], ["hirsch", .10, "feld"], ["igel", .8, "hang"], ["hermelin", .4, "hang"], ["feldhamster", .5, "hang"], ["wolf", .05, "feld"]],
+  see: [["biber", 1.6, "wasser"], ["otter", .3, "wasser"], ["biber", .5, "hang"], ["otter", .25, "hang"], ["murmeltier", 1.1, "hang"], ["gaemse", .8, "hang"], ["reh", .5, "hang"], ["waschbaer", .5, "hang"], ["hirsch", .06, "hang"]],
+  kueste: [["seehund", 1.5, "strand"], ["kegelrobbe", 1.1, "strand"], ["seehund", .8, "wasser"], ["schweinswal", .6, "wasser"], ["kaninchen", 1.6, "hang"], ["hase", .35, "hang"]],
+  wald: [["waschbaer", .35, "feld"], ["luchs", .08, "feld"], ["wolf", .04, "feld"]]   // zusätzlich zu den neun Waldarten
+};
+/* Wie oft in einem Zeitfenster überhaupt jemand kommt: Säugetiere sollen etwas Besonderes bleiben. Im Wald gelten die Werte der Kanäle */
+const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35] };
+
+/* Freie Wasserfläche auf der Höhe y, von links nach rechts */
+function frei(st, y) {
+  const B = st.breit; if (st.meer) { let b = .1; while (b < .62 && st.kueste.hochwasser(b * B) > y + 16) b += .01; return [0, b * B]; }
+  let a = .5, b = .5; while (a > 0 && st.ufer(a * B) > y + 8) a -= .01; while (b < 1 && st.ufer(b * B) > y + 8) b += .01; return [a * B, b * B];
+}
+/* Böschung: Streifen, auf dem ein Tier vorn stehen kann. seite: links oder rechts */
+function hang(st, r, id, kanal, mehrere) {
+  const L = { wiese: st.handy ? [[.05, .36]] : [[.05, .36], [.64, .93]], see: st.handy ? [[.075, .13], [.87, .925]] : [[.025, .145], [.855, .975]], kueste: [st.handy ? [.89, .97] : [.745, .94]] }[st.ort], w = r(); let i = Math.floor(w * L.length);
+  if (st.ort === "wiese" && id !== "hermelin" && w < .8) i = 0; if (id === "murmeltier" || id === "biber") i = 0; if (mehrere) i = kanal === "klein" ? 0 : L.length - 1; const [a, b] = L[Math.min(i, L.length - 1)], lo = a * st.breit, hi = b * st.breit;
+  /* Steile Böschung: Die Tiere gehen weiter unten auf einer flacheren Linie, sonst hingen sie schräg in der Luft */
+  const g = .40 * (a < .5 ? 1 : -1); let c = -1e9, steil = 0; for (let i = 0; i <= 12; i++) { const x = misch(lo, hi, i / 12); c = Math.max(c, st.boden(x) - g * x); steil = Math.max(steil, Math.abs(st.boden(x + 3) - st.boden(x - 3)) / 6); }
+  const boden = steil > .45 ? x => Math.max(st.boden(x), g * x + c) : st.boden;
+  return { b: boden, lo, hi, links: a < .5, tief: (st.held ? 7 : 11) * st.s, mehr: (st.held ? 5 : 12) * st.s };
+}
+
+/* ---------- Im Wasser ---------- */
+/* m.S bekommt Abschnitte mit nass (Wasserlinie schneidet das Bild ab) und sink (so weit steckt es darin, Bildpunkte). null: gerade untergetaucht */
+function imWasser(m, st, ende, W) {
+  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.held ? [.07, .15] : [.11, .30];
+  const y = st.wl + D * misch(...h, W.tiefe) + m.i * 5 * st.s, k = W.mass(m, y), [w0, w1] = frei(st, y), lang = I.w * k, haltung = wal ? "atmen" : robbe ? "schauen" : "schwimmen", hoch = q => (I.f[q] || I.f.ruhe)[5] / I.q * k, voll = hoch(haltung) + 3, linie = robbe ? voll - 52 * k : { biber: 26, otter: 21 }[id] * k;
+  let t = W.ab, x, re = W.links; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, fort = d => stueck(d, () => null), lo = Math.max(w0, 0) + lang * .8, hi = Math.min(w1, st.breit) - lang * .8;
+  if (hi - lo < lang * 1.5) return;
+  if (wal) {
+    /* Drei bis fünf Atemzüge dicht hintereinander, dann eine lange Pause: Rücken und Finne rollen durch die Oberfläche */
+    x = W.links ? lo : hi; if (m.i) { x -= (re ? 1 : -1) * lang * .8; t += .9; }
+    while (t < ende) { for (let i = 0, n = 3 + Math.floor(W.r() * 3); i < n; i++) { const X = x, R = re, d = 1.9, weg = lang * .85, v = R ? 1 : -1; stueck(d, u => { const q = klemm(u / d), b = Math.sin(q * Math.PI) ** .8, z = q < .45 ? "atmen" : "abtauchen"; return { x: X + v * weg * q, y, re: R, b: "atmen", b2: "abtauchen", m: weich(.35, .85, q), nass: 1, sink: misch(voll, hoch("ruhe") - 27 * k, b), neig: v * misch(-.20, .26, q), welle: b }; }); x += v * weg; const p = 3.2 + W.r() * 3; x += v * lang * .28 * p; fort(p); if (x < lo && !re || x > hi && re) break; } if (x < lo + (hi - lo) * .2) re = true; else if (x > hi - (hi - lo) * .2) re = false; x = klemm(x, lo, hi); fort(28 + W.r() * 45); }
+    return;
+  }
+  const auf = (d, runter) => { const X = x, R = re, v = R ? 1 : -1; stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d), e = weich(0, 1, q); return { x: X + v * (runter ? 1 : -1) * e * lang * (robbe ? 0 : .22), y, re: R, b: haltung, nass: 1, sink: misch(linie, voll + 2, e), neig: robbe ? 0 : v * .42 * Math.sin(q * Math.PI * .8) * (runter ? 1 : -.7), ring: u }; }); if (!robbe) x += v * (runter ? 1 : 0) * lang * .22; };
+  if (robbe) {
+    /* Nur der Kopf schaut heraus, dreht sich nach einer Pause woanders wieder herauf */
+    fort(4 + r() * 12); while (t < ende - 30) { x = misch(lo, hi, r()); re = r() < .5; auf(1.8, false); const X = x, R = re, d = 9 + r() * 20, p = r() * 6; stueck(d, u => ({ x: X + Math.sin(u * .23) * 2, y, re: R, b: haltung, nass: 1, sink: linie + Math.sin(u * 1.5 + p) * 1.2 * k * Math.min(1, u, d - u), ruht: 1 })); auf(1.6, true); fort(14 + r() * 34); } return;
+  }
+  /* Biber und Otter schwimmen hinter dem Ufer hervor, tauchen, kommen woanders hoch und verschwinden wieder hinter dem Ufer */
+  const schnell = (id === "otter" ? 34 : 25) * (k / .5) ** .5, draussen = l => { let q = l ? lo : hi; const v = l ? -1 : 1; while (q > -lang * 2 && q < st.breit + lang * 2 && !(st.ufer(q - v * lang * .6) < y - lang * .32)) q += v * 6; return q; };   // so weit, dass das Ufer davor alles verdeckt
+  const fahre = (zx, sanft) => { const X = x, dx = zx - x, R = dx > 0, p = r() * 6, d = Math.abs(dx) / schnell + sanft * .8; re = R; stueck(d, u => { const q = klemm(u / d), a = Math.min(.45, 1.6 / d), f = q < a ? q * q / (2 * a) : q > 1 - a ? 1 - a - (1 - q) ** 2 / (2 * a) : q - a / 2, v = klemm(Math.min(u, d - u) / 1.6); return { x: X + dx * f / (1 - a), y, re: R, b: haltung, nass: 1, sink: linie + Math.sin(u * 1.9 + p) * .7 * k, fahrt: v, a: u }; }); x = zx; };
+  const treibe = d => { const X = x, R = re, p = r() * 6; stueck(d, u => ({ x: X, y, re: R, b: haltung, nass: 1, sink: linie + Math.sin(u * 1.5 + p) * .9 * k * Math.min(1, u, d - u), ruht: 1 })); };
+  x = draussen(W.links); while (t < ende - 40) {
+    let v = x < (lo + hi) / 2 ? 1 : -1, n = 2 + Math.floor(r() * 3); fahre(misch(lo, hi, v > 0 ? .25 + r() * .25 : .5 + r() * .25), 1);
+    for (let i = 0; i < n && t < ende - 40; i++) { if (r() < .4) treibe(4 + r() * 9); auf(1.5, true); fort((id === "otter" ? 7 : 11) + r() * 18); x = misch(lo, hi, .15 + .7 * r()); re = r() < .5; auf(1.5, false); if (re ? x < hi - lang : x > lo + lang) fahre(re ? misch(x, hi, .4 + .4 * r()) : misch(x, lo, .4 + .4 * r()), 1); }
+    treibe(1 + r() * 4); fahre(draussen(!re), 1); fort(12 + r() * 40); }
+}
+
+/* ---------- Robben am Strand ---------- */
+/* Seehunde kommen aus dem Wasser, Kegelrobben mit weißem Jungen hinter der Salzwiese hervor (die Jungen schwimmen noch nicht).
+   Gerechnet wird an der festen Hochwasserlinie, beim Zeichnen rückt alles mit der Tide mit (flut) */
+function amStrand(m, st, W, H) {
+  const { r, S, I } = m, K = st.kueste, D = st.hoch - st.wl, s = st.s, jung = m.wer === "k", vom = m.id === "kegelrobbe" && W.familie, k0 = W.mass(m, st.wl + D * .7), L = I.w * k0;
+  const px = W.platz * st.breit + (jung ? L * 1.5 : m.i ? L * 1.15 : 0), land = x => Math.min(K.hochwasser(x) + (19 + 9 * W.tiefe + (jung ? 7 : m.i ? -7 : 0)) * s, st.boden(x) - 7 * s, st.hoch - 6 * s), nass = (x, y) => K.hochwasser(x) - y; H.start(m.i * 5 + r() * 4);
+  const flut = n => { for (const q of S.slice(n)) { const z = q.z; q.z = u => { const p = z(u); return p && { tide: 1, ...p }; }; } };
+  const kopf = ["ruhe", ...[1, 2, 3, 4, 5].map(i => "kopfhoch~" + i).filter(q => I.f[q]), "kopfhoch"], hebe = q => { const f = klemm(q) * (kopf.length - 1), i = Math.min(kopf.length - 2, Math.floor(f)); return { b: kopf[i], b2: kopf[i + 1], m: f - i }; };
+  /* robben: der Rumpf staucht und streckt sich, der Weg kommt in Schüben */
+  const robbe = (zx, zy, x0, y0, f0 = 1, f1 = 1) => { const re = zx > x0, lang = Math.hypot(zx - x0, zy - y0), hub = L * .24, n = Math.max(1, Math.round(lang / hub)), takt = jung ? .95 : 1.15, d = n * takt; H.stueck(d, u => { const q = klemm(u / d) * n, i = Math.min(n - 1, Math.floor(q)), f = q - i, g = (i + weich(.25, .9, f)) / n, x = misch(x0, zx, g), y = misch(y0, zy, g), t = nass(x, y), schwimmt = weich(0, 26 * s, t); return { x, y, re, tide: misch(f0, f1, g), ...hebe(Math.sin(Math.PI * f) * .7 * (1 - schwimmt) * Math.min(1, u, d - u) + schwimmt * .5), sink: Math.min(L * .13, Math.max(0, t) * .42), nass: t > 0 ? 1 : 0, geht: true, fahrt: schwimmt, a: u, hoch: t > 0 ? 0 : Math.sin(Math.PI * f) * L * .012 }; }); H.setze(zx, zy, re); };
+  const py = land(px), sx = px - 105 * s - L * .4, reihe = K.buhne.reduce((a, p) => Math.abs(p.x - sx) < Math.abs(a.x - sx) ? p : a, K.buhne[0]), sy = Math.max(st.wl + D * .16, K.hochwasser(sx) - 62 * s, reihe ? reihe.fuss + 9 * s : 0);   // diesseits der Buhne
+  const tauche = (x, y, re, runter) => { const d = 1.6; H.stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d); return { x, y, re, ...hebe(.5), sink: misch(L * .13, L * .5, weich(0, 1, q)), nass: 1, ring: u }; }); H.setze(x, y, re); };
+  /* Versteck hinter der Salzwiese: dort, wo der Strand schon trocken ist */
+  let vx = 0; while (vx < px - L * 1.5 && K.hochwasser(vx) + 22 * s > st.boden(vx)) vx += 4; vx = Math.max(-L, vx - m.i * L * .4); const vy = st.boden(Math.max(0, vx) + L * .5) + L * .42;
+  if (vom) { H.setze(vx, vy, true); H.stueck(.1, () => null); robbe(px, py, vx, vy, 0, 1); }
+  else { tauche(sx, sy, true, false); robbe(px, py, sx, sy); }
+  /* ruhen, den Kopf heben, herüberschauen, die Krumme Haltung der Seehunde */
+  if (r() < .5 && !jung) H.dreh(r() < .5); const ende = W.ende - (vom ? 45 : 18) - m.i * 4;
+  while (H.t() < ende) H.wahl([5, () => { H.zu("schlafen"); H.halte(18 + r() * 40); H.zu("ruhe"); }], [2, () => { H.zu("kopfhoch"); H.halte(3 + r() * 6); H.zu("ruhe"); }], [1.6, () => { H.zu("gucken"); H.halte(3 + r() * 6); H.zu("ruhe"); }], [I.f.banane ? 2.4 : 0, () => { H.zu("banane"); H.halte(14 + r() * 30); H.zu("ruhe"); }], [2, () => H.halte(5 + r() * 10)]);
+  H.dreh(false); if (vom) robbe(vx, vy, px, py, 1, 0); else { robbe(sx, sy, px, py); tauche(sx, sy, false, true); } flut(0);
+}
+
+/* ---------- Wasser und Bau zeichnen ---------- */
+/* Spiegelbild und Linie am Wasser. bild(c) malt das Tier an seinen Platz, geschnitten an der Wasserlinie y */
+function wasser(c, st, z, lang, h, ein, bild) {
+  const li = st.h.licht, hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, { x, y } = z, g = Math.max(.6, lang * .011), da = klemm(h / (lang * .06));
+  if (!st.meer && h > 1) { c.save(); c.beginPath(); c.rect(x - lang * 1.6, y, lang * 3.2, h * .8); c.clip(); c.translate(0, 2 * y); c.scale(1, -1); c.globalAlpha = ein * .30; c.translate(0, y * .3); c.scale(1, .7); bild(c); c.restore(); }
+  c.save(); c.beginPath(); c.rect(x - lang * 1.8, y - h - lang, lang * 3.6, h + lang + .3); c.clip(); c.globalAlpha = ein; bild(c); c.restore();
+  c.save(); c.globalAlpha = ein * da; c.lineCap = "round"; const w = lang * (z.b === "schauen" ? .17 : .40);
+  c.strokeStyle = hell(.55); c.lineWidth = g; c.beginPath(); c.moveTo(x - w, y + .4); c.quadraticCurveTo(x, y + g * 1.4, x + w * 1.05, y + .3); c.stroke(); c.strokeStyle = dunkel(.28); c.beginPath(); c.moveTo(x - w * .9, y + g * 1.3); c.lineTo(x + w * .9, y + g * 1.3); c.stroke();
+  /* Kielwasser: zwei Linien, die hinter dem Tier auseinanderlaufen */
+  if (z.fahrt > .02) for (const s of [-1, 1]) for (let i = 0; i < 2; i++) { const L = lang * (1.5 + i * .9) * z.fahrt, G = c.createLinearGradient(x + v * w, 0, x - v * L, 0); G.addColorStop(0, hell(.5 - i * .2)); G.addColorStop(1, hell(0)); c.strokeStyle = G; c.lineWidth = g * (.9 - i * .25); c.beginPath(); c.moveTo(x + v * w * (1 - i * .5), y + .5); for (let q = 1; q <= 8; q++) { const u = q / 8; c.lineTo(x + v * w * (1 - i * .5) - v * (L + w) * u, y + s * u * lang * (s > 0 ? .17 : .10) * (1 + i * .5) + Math.sin(u * 9 - t * 2.4) * g * .5 * u); } c.stroke(); }
+  c.restore(); if (z.ring != null || z.ruht || z.welle) { c.save(); c.strokeStyle = hell(1); const T = performance.now() / 1000, u = z.ring ?? T; for (let i = 0; i < 3; i++) { const q = z.ring != null ? klemm(u / 1.6 - i * .16) : (u / 3.2 + i / 3) % 1; if (q <= 0) continue; c.globalAlpha = ein * (z.ruht ? .28 : .55) * (1 - q); c.lineWidth = g * .9; c.beginPath(); c.ellipse(x, y + .5, w * (.7 + 1.1 * q), w * (.14 + .24 * q), 0, 0, 7); c.stroke(); } c.restore(); }
+}
+/* Eingang eines Baus: dunkles Loch mit ausgeworfener Erde. Liegt da, solange der Bewohner unterwegs ist */
+function bau(c, st, b, a) {
+  const li = st.h.licht, F = (f, o) => `rgba(${f.map((v, i) => Math.round(v * Math.min(1, li[i] * .92 + .04)))},${o})`, w = b.w, erde = st.meer ? [214, 196, 156] : st.jahr === "winter" ? [196, 200, 208] : [142, 114, 80]; c.save(); c.globalAlpha = a; c.translate(b.x, b.y); c.rotate(b.rot);
+  c.fillStyle = F(erde.map(v => v * .82), .9); c.beginPath(); c.ellipse(0, w * .10, w * 1.02, w * .30, 0, 0, 7); c.fill(); c.fillStyle = F(erde, .95); c.beginPath(); c.ellipse(-w * .06, w * .16, w * .84, w * .21, 0, 0, 7); c.fill();
+  const G = c.createLinearGradient(0, -w * .22, 0, w * .14); G.addColorStop(0, F([26, 20, 15], 1)); G.addColorStop(1, F([66, 50, 36], 1)); c.fillStyle = G; c.beginPath(); c.ellipse(0, 0, w * .56, w * .19, 0, 0, 7); c.fill(); c.restore();
+}
+return { GAESTE, OFT, hang, imWasser, amStrand, wasser, bau, frei };
+})();
