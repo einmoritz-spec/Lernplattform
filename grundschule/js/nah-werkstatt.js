@@ -1,5 +1,6 @@
 /* Heranzoomen (js/nah.js): baut das räumliche Modell eines Tiers neben der Seite her (Web Worker), damit beim Heranfahren nichts stockt.
    Modell und Artdateien sind dieselben, aus denen die kleinen Bilder gebacken werden (tools/voegel/, LIES_MICH.md).
+   Säugetiere (id „tier/<name>“) kommen aus tools/tiere/, ihre Haltung steht hinter dem Doppelpunkt: „stand:sitzen“.
    Auftrag { nr, id, art: "stand" | "wasser" | "flug" } → { nr, D Punkte (24 Werte je Punkt), B Bindung an die Mittellinie, I Dreiecke ohne Flügel,
    FI Dreiecke der Flügel (ab Punkt fa), S Flügelstellungen eines Schlags [Lage und Normale je Punkt], achse, i0, i1, gelenk, mass … } oder { nr, fehler } */
 "use strict";
@@ -18,8 +19,22 @@ async function hole(id) {
 }
 const flach = P => { const F = new Float32Array(P.length * 6); P.forEach((v, i) => { F.set(v.p, i * 6); F.set(v.n, i * 6 + 3); }); return F; };
 const modelle = new Map(), SCHLAEGE = 12;
+/* ---------- Säugetiere ---------- */
+self.TIERE = {}; self.tier = (id, a) => TIERE[id] = a; let tiereDa = null;
+async function saeugetier(nr, id, haltung) {
+  if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } if (!tiereDa) { tiereDa = new Set(); ["motor", "bilder"].forEach(f => lade("../tiere/" + f + ".js")); }
+  const art = id.split("-")[0]; for (const f of [art, ...(/-jung/.test(id) && art === "reh" ? ["reh_kitz"] : [])]) if (!tiereDa.has(f)) { tiereDa.add(f); lade("../tiere/arten/" + f + ".js"); }
+  const a = TIERE[id]; if (!a) throw new Error("kein Modell für " + id); const v = new Tier(a), H = a.haltungen, h = aufBoden(v, voll(a, H[haltung] || H.ruhe)), { D, I, mitte, T } = v.bauen(h), n = D.length / 24, B = new Float32Array(n);
+  /* Mittellinie zum Drehen von Hals und Kopf: 0–9 Rumpf (atmet), 10–14 vom Halsansatz zum Kopfgelenk */
+  const nh = a.gelenke.hals.length, i0 = 10, i1 = 14, achse = new Float32Array(16 * 3), k = T.kopf.o, u = T.hals0.o; for (let i = 0; i < 16; i++) { const t = klemm((i - i0) / (i1 - i0)); for (let j = 0; j < 3; j++) achse[i * 3 + j] = misch(u[j], k[j], t); }
+  let g = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]; for (let i = 0; i < n; i++) {
+    let ko = 0, ha = 0, be = 0; for (const [kn, w] of v.P[i].b) { if (/^(kopf|kiefer|ohr)/.test(kn)) ko += w; else if (/^hals/.test(kn)) ha += w * (+kn.slice(4) + 1) / (nh + 1); else if (/^([vh][lr]|schwanz)/.test(kn)) be += w; }
+    B[i] = ko + ha > .02 ? i0 + (i1 - i0) * Math.min(1, ko + ha) : be > .3 ? -1 : 5; for (let q = 0; q < 3; q++) { const x = D[i * 24 + q]; g[q] = Math.min(g[q], x); g[q + 3] = Math.max(g[q + 3], x); } }
+  const aus = { nr, saeuger: true, D, B, I, FI: null, fa: 0, S: [], achse, i0, i1, gier: 0, mitte, grenzen: g, fuss: [a.mitteX ?? 0, 0], laenge: a.laenge, sw: 0, schlag: {}, FS }; self.postMessage(aus, [D.buffer, B.buffer, I.buffer, achse.buffer]);
+}
 self.onmessage = async ({ data: { nr, id, art } }) => {
   try {
+    if (id.startsWith("tier/")) return await saeugetier(nr, id.slice(5), art.split(":")[1]);
     const a = await hole(id); if (!a) throw new Error("kein Modell für " + id); let v = modelle.get(id); if (!v) { v = new Vogel(a); modelle.set(id, v); if (modelle.size > 3) modelle.delete(modelle.keys().next().value); }
     const h0 = a.haltungen, fliegt = art === "flug" && a.offen, gleit = a.gleiten || { arm: 9, hand: -5, pfeil: 2, pfeilHand: 14, biegung: .05 }, h = fliegt ? { ...h0.flug, fluegel: gleit } : { ...(art === "stand" && h0.sitz || h0.ruhe) }, gier = h.gier || 0; h.gier = 0; delete h.fisch;
     const { D, I, mitte } = v.bauen(h), Q = v.haltung(h), n = D.length / 24, B = new Float32Array(n).fill(-1); let o = 0; for (const t of [v.fest, v.ges]) { for (let i = 0; i < t.n; i++) B[o + i] = t.P[i].b ?? -1; o += t.n; }
