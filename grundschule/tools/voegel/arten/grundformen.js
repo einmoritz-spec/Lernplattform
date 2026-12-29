@@ -27,3 +27,49 @@ const schwingen = (o, u = {}) => (g, i, n, seite) => { const T = seite === "u" ?
 const saum = (c, s, b = .12) => ({ c, saum: [s, b] }), spitze = (c, s, t = .78, x) => ({ c: v => v > t ? s : c, ...x });
 /* Schwanzwippen als x0 und x1 */
 const wippend = (auf = -12, ab = 9) => function (l) { const h = this.haltungen.ruhe, k = { gier: -20, neig: 6 }; return [...l, { id: "x0", haltung: { ...h, schwanz: auf }, blick: k }, { id: "x1", haltung: { ...h, schwanz: ab }, blick: k }]; };
+/* Schleier-Eulen: Bau wie der Waldkauz, Kleid aus Farben. ohr = [Länge, Breite, Farbe] setzt Federohren auf */
+function eule(m, F0, eigen, ohr) {
+  const A = [.06, .40], vor = ARTEN.waldkauz, augen = v => { if (v.augen) return; v.augen = 1; for (const q of v.ges.P) if (q.e === 7) q.p = [q.p[0] + .35 * m, q.p[1], q.p[2] - Math.sign(q.p[2]) * 1.2 * m]; };
+  return nach(vor, m, {
+    strich(p, s) { const K = this.kette[this.kette.length - 1], kx = (p[0] - K[0]) / K[2]; if (s < .86 || kx < .42) return [0, 0, 0]; const y = (p[1] - K[1]) / K[2] - A[0], z = Math.abs(p[2]) / K[2] - A[1], l = Math.hypot(y, z) || 1; return [0, y / l * 5, z / l * 5 * Math.sign(p[2] || 1)]; },
+    farbe(p) {
+      const { kx, ky, kz, w, s, v } = p;
+      if (s > .74 && kx > .30 && ky > -1.2) {
+        const d = Math.hypot((ky - A[0]) * .92, kz - A[1]);
+        if (linie([[.06, .02], [.13, .45], [.34, .86]], kz, ky, F0.braueBreit ?? .085) > .5 || linie([[.10, -.18], [.22, -.42]], kz, ky, .09) > .5) return { c: F0.braue, b: .3, l: .8, heb: .16 };
+        if (kz < .11) return { c: ky > .1 ? F0.ober[0] : F0.schleier[1], b: .3, l: .7 };
+        if (d < .25) return { c: F0.augenring ?? "#4b3a2e", b: .3, l: .6 };
+        if (d < .55 && kx > .42) return { c: M(F0.schleier[0], F0.schleier[1], .5 + .5 * Math.sin(d * 34) * .6 + (w - .5) * .3), b: .26, l: .85 };
+        if (d < .70) return { c: F0.rand, b: .3, l: .7 };
+        if (F0.kehle && ky < -.62) return { c: F0.kehle, b: .34 };
+      }
+      if (s > .74) return { c: M(...F0.ober, w), muster: F0.kopfmuster ?? [F0.strich, 1, .22], b: .4 };
+      if (v > .3) return { c: M(...F0.ober, w), muster: F0.ruecken ?? [F0.strich, 1, .24], saum: [F0.saum, .1] };
+      return { c: M(...F0.unter, w), muster: p.y > this.kette[3][1] ? F0.brust ?? [F0.strich, 1, .2] : F0.bauch ?? [F0.strich, 1, .13], b: .42, l: 1.05 };
+    },
+    schwinge(g, i, n, seite) {
+      if (seite === "u") return g === "HS" || g === "AS" ? { c: F0.unten ?? "#d9cdb8", muster: [F0.band, 2, g === "HS" ? 5 : 4] } : g === "ST" ? { c: F0.unten ?? "#d0c3ad", muster: [F0.band, 2, 6] } : { c: F0.unten ?? "#d9cdb8" };
+      if (g === "HS" || g === "AS" || g === "TF" || g === "ST") return { c: F0.schwinge, muster: [F0.band, 2, 5.5] };
+      return { c: i % 4 === 1 && F0.tupfen ? (t, q) => t > .66 && q > 0 ? F0.tupfen : F0.ober[0] : M(...F0.ober, i % 4 / 4), muster: F0.ruecken ?? [F0.strich, 1, .22] };
+    },
+    zusatz(v) {
+      augen(v); if (!ohr) return; const k = v.kopf, [l, b, c] = ohr;
+      for (const z of [1, -1]) for (let j = 0; j < 5; j++) for (const s of [1, -1]) { const q0 = (j - 2) * .16, L = l * (1 - Math.abs(j - 1.6) * .13), d = V.norm([-.30, 1, z * (.42 + q0 * .55)]), a = [k.x + k.r * (.34 - j * .02), k.y + k.r * .60, z * k.r * (.52 + q0 * .34)], quer = V.norm([.12, -.36, z * .92]);
+        v.feder(L, b, 6, 2, (t, q) => ({ p: V.add(V.add(a, V.mul(d, L * t)), V.add(V.mul(quer, q * b * .5 * (1 - .55 * t)), [s * .03, 0, 0])), n: V.norm([s, .25, z * .3]) }), (t, q) => Math.abs(q) > .55 ? F(c[1]) : F(c[0]), {}, KN - .001, 2); }
+    }, ...eigen });
+}
+/* Weihen: schlank, langer Schwanz, lange Flügel, im Gleiten flaches V */
+const weihe = (m, e) => nach(ARTEN.maeusebussard, m, { kreist: true, kette: skaliert(ARTEN.maeusebussard, m).kette.map((k, i) => [k[0], k[1], k[2] * (i < 5 ? .86 : .88), k[3]]), plus: undefined, schnabel: { ort: [.96, -.10], laenge: 2.1 * m },
+    offen: { hs: [19, 26, 31, 33, 32, 28, 24, 21.5, 20, 19].map(v => v * m), tiefe: 18.5 * m, breite: 2.3 * m, arm: 27 * m, finger: 5 }, schwanz: { laengen: [26, 26, 25.8, 25.4, 24.6, 23.6].map(v => v * m), breite: 3.9 * m, winkel: 60 }, fluegel: { spitze: [-20 * m, -10 * m], hoehe: 10.4 * m }, bein: { hose: 3 * m, dicke: .42, lauf: 4 }, gleiten: { arm: 16, hand: 9, pfeil: -4, pfeilHand: 8, biegung: .06 }, schlag: { amp: 34, hub: 14, falte: 28 }, ...e });
+/* Zonen in Einheiten der Vorlage: Maßstab m und Hub dy werden vor dem Vergleich herausgerechnet */
+const zonenIn = (m, dy, Z, ab, grund) => zonen(Z.map(([t, ...r]) => [p => t({ ...p, x: p.x / m, y: p.y / m - dy }), ...r]), ab, grund);
+/* Watvögel nach dem Kiebitz ohne Haube: b.lang/dick/bogen Schnabel (Kiebitz-Einheiten), hub längere Beine, kurz eingezogener Hals */
+function watvogel(m, b, eigen) {
+  const K = ARTEN.kiebitz, hub = b.hub ?? (b.kurz ? -2 : 0), k = b.kurz ? [-.7, -1.5] : [0, 0], sch = b.schlank || 1, kette = K.kette.map((p, i) => [p[0] + k[0] * [0, 0, 0, 0, 0, .6, 1, 1][i], p[1] + k[1] * [0, 0, 0, 0, 0, .5, 1, 1][i], p[2] * (i > 0 && i < 6 ? sch : b.kopf || 1), p[3]]);
+  let a = abart(K, { zusatz: undefined, kette, plus: [[11 + k[0], 20.1 + k[1], 0, 1.4, 1.4, 1.15, .9].map((v, i) => i > 2 ? v * (b.kopf || 1) : v), K.plus[1]], bein: { dicke: b.beinDick || .2, lauf: 5 + hub * .62 }, fluegel: { hoehe: 5.2 * sch, spitze: [-14.6, 9.8], ende: .16 },
+    schnabel: { laenge: b.lang, bogen: b.bogen || 0, winkel: b.winkel ?? -9, form: b.form || [[0, .40, -.36, .32, -.04], [.25, .28, -.27, .22, -.03], [.7, .17, -.17, .14, -.02], [.94, .12, -.13, .11, -.01], [1, .01, -.05, .04, -.02]].map(q => [q[0], ...q.slice(1).map(v => v * (b.dick || 1))]) },
+    offen: { arm: 10.4, hand: 6.4, hs: [16.6, 16.8, 16, 14.8, 13.4, 12, 10.8, 9.9, 9.2, 8.8], breite: 1.35, tiefe: 8.8, nAS: 14, winkel: [8, 85, .85] }, schwanz: { laengen: b.schwanz || [7.6, 7.5, 7.4, 7.2, 7], breite: 1.8 }, gleiten: { arm: 10, hand: -10, pfeil: -6, pfeilHand: 20, biegung: .03 } });
+  a = gestellt(a, 0, hub); const kopfY = b.lang * .93 + 1.1, P = K.haltungen.picken.kette.map(p => p.slice()), q = P[4]; for (let i = 0; i < 5; i++) P[i][1] += hub * (i > 2 ? .75 : 1); [[.42, 0], [.76, 0], [1, 0]].forEach(([t], i) => { P[5 + i][0] = q[0] + 7 * Math.pow(t, .9); P[5 + i][1] = misch(q[1], Math.max(3.4, kopfY), Math.pow(t, 1.25)); });
+  a = { ...a, haltungen: { ...a.haltungen, picken: { ...K.haltungen.picken, kette: P, kopf: b.lang > 5 ? -72 : -66 } } };
+  const { zone, schwinge, ...rest } = eigen; return nach(a, m, { ...rest, farbe: zonenIn(m, hub, zone, .56), schwinge: schwingen(...schwinge) });
+}
