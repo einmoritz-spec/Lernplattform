@@ -17,7 +17,7 @@ module.exports = (alt, X, id, o) => {
   const A = P(f.fl[0]), B = P(f.fl[1]), hipY = P([bx, f.k[3][1]])[1] - f.k[3][2] * c * .55, lauf = (boden - f.bein[1]) * c;
   /* ---- Haltungen: Rumpf um die Hüfte kippen, Hals zum Ziel legen ---- */
   const H0 = [0, hipY], dreh = (q, w, m = H0) => { const x = q[0] - m[0], y = q[1] - m[1], a = Math.cos(w), b = Math.sin(w); return [m[0] + x * a - y * b, m[1] + x * b + y * a]; };
-  const L = [4, 5, 6].map(i => Math.hypot(kette[i + 1][0] - kette[i][0], kette[i + 1][1] - kette[i][1])), Lh = (L[0] + L[1] + L[2]) * (o.streck ?? 1.3);
+  const L = [4, 5, 6].map(i => Math.hypot(kette[i + 1][0] - kette[i][0], kette[i + 1][1] - kette[i][1])), Lh = (L[0] + L[1] + L[2]) * (o.streck ?? (L[0] + L[1] + L[2] < kr * 3.6 ? 1.04 : 1.2));
   const spitzeRel = [S1[0] - K7[0], S1[1] - K7[1]];
   /* Picken: Schnabelspitze am Boden (oder ziel cm darüber), der Rumpf kippt nur so weit wie nötig */
   const d67 = Math.atan2(kette[7][1] - kette[6][1], kette[7][0] - kette[6][0]), halsZu = (k4, k7, w, beule) => { /* der Hals kommt unter demselben Winkel am Kopf an wie in Ruhe, sonst reißt das Nackengefieder auf */
