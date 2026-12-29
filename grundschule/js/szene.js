@@ -368,13 +368,13 @@ function maleKappe(k) {
 let zeiger = null;
 const pulver = (o, i, menge, vx) => { const k = o.k, r = Math.random; k.los = (k.los || 0) + menge; for (let n = 0; k.los > 2.2 && n < 5; n++) { k.los -= 2.2; if (teilchen.length < 500) teilchen.push({ art: "schnee", frei: true, x: o.l + klemm(i, 0, k.n - 1) * 2 + (r() - .5) * 4, y: o.o + k.rand[klemm(i, 0, k.n - 1)] - 2 - r() * 3, vx: vx * (.4 + r() * .6) + (r() - .5) * 14, vy: -6 - r() * 14, g: .6 + r() ** 2 * 1.5, p: r() * 6, o: .95, schwer: 210, rest: .7 + r() * .5 }); } };
 function schieben(o, z, t) {
-  const k = o.k, R = z.finger ? 13 : 9, dx = z.x - z.ax; if (Math.abs(dx) < .5 || z.y < o.o - 34 || z.y > o.o + (z.finger ? 30 : 12) || Math.max(z.x, z.ax) < o.l - R || Math.min(z.x, z.ax) > o.r + R) return;
-  const w = Math.sign(dx), schritte = Math.min(200, Math.ceil(Math.abs(dx) / 2)), tempo = klemm(dx * 4, -70, 70);
-  if (k.jahr !== "winter") { for (const l of k.liegt) { const x = o.l + l.x; if (x > Math.min(z.x, z.ax) - R && x < Math.max(z.x, z.ax) + R) { l.x = z.x + w * R - o.l; l.dreh += dx * .02; k.alt = k.neu = true; } }
+  const k = o.k, R = z.finger ? 13 : 9, dx = z.x - z.ax; const dy = z.y - z.ay, trifft = y => y > o.o - 34 && y < o.o + (z.finger ? 30 : 12); if (Math.abs(dx) < .5 || Math.max(z.y, z.ay) < o.o - 34 || Math.min(z.y, z.ay) > o.o + (z.finger ? 30 : 12) || Math.max(z.x, z.ax) < o.l - R || Math.min(z.x, z.ax) > o.r + R) return;
+  const w = Math.sign(dx), schritte = Math.min(900, Math.ceil(Math.abs(dx) / 2)), tempo = klemm(dx * 4, -70, 70);
+  if (k.jahr !== "winter") { if (trifft(z.y)) for (const l of k.liegt) { const x = o.l + l.x; if (x > Math.min(z.x, z.ax) - R && x < Math.max(z.x, z.ax) + R) { l.x = z.x + w * R - o.l; l.dreh += dx * .02; k.alt = k.neu = true; } }
     k.liegt = k.liegt.filter(l => { if (l.x > k.r * .5 && l.x < k.b - k.r * .5) return true; teilchen.push({ ...l, frei: true, x: o.l + l.x, y: o.o + 2, vx: tempo * .6, vy: -12, r: l.dreh, dr: w * 2, schwer: 60, p: 0 }); return false; }); return; }
   for (let s = 1; s <= schritte; s++) {
-    const x = z.ax + dx * s / schritte - o.l, m = Math.round(x / 2), b = Math.ceil(R / 2); let last = 0;
-    for (let i = Math.max(0, m - b); i <= Math.min(k.n - 1, m + b); i++) { if (k.h[i] <= .02) continue; const d = i * 2 - x, unten = z.y + Math.sqrt(Math.max(0, R * R - d * d)), frei = Math.max(0, o.o + k.rand[i] - unten), weg = k.h[i] - frei; if (weg > 0) { k.h[i] = frei; last += weg; } }
+    const x = z.ax + dx * s / schritte - o.l, y = z.ay + dy * s / schritte; if (!trifft(y)) continue; const m = Math.round(x / 2), b = Math.ceil(R / 2); let last = 0;
+    for (let i = Math.max(0, m - b); i <= Math.min(k.n - 1, m + b); i++) { if (k.h[i] <= .02) continue; const d = i * 2 - x, unten = y + Math.sqrt(Math.max(0, R * R - d * d)), frei = Math.max(0, o.o + k.rand[i] - unten), weg = k.h[i] - frei; if (weg > 0) { k.h[i] = frei; last += weg; } }
     if (last < .01) continue; k.wach = t; pulver(o, m + w * b, last * .004, tempo); last *= .996;
     const L = klemm(Math.round(last / 3), 5, 34); for (let q = 1; q <= L; q++) { const i = m + w * (b + q), a = last * 2 * (L + 1 - q) / (L * (L + 1)); if (i >= 0 && i < k.n && k.rand[i] < k.r * .5) k.h[i] += a; else pulver(o, i, a, tempo); }
   }
@@ -404,7 +404,7 @@ function bild(t) {
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
   if (bereit && weit < hoch) window.SzFeste?.bild(c, dt, t, st, B); c.restore();
   const orte = kappen.map(k => { const b = k.c.getBoundingClientRect(); return { k, l: b.left, o: b.top + Y0, r: b.right }; }), hellerTag = st.dunkelheit < .3, boden = sicht + (st.jahr ? 4 : 20), fl = flocke();
-  if (zeiger) { for (const o of orte) schieben(o, zeiger, t); zeiger.ax = zeiger.x; }
+  if (zeiger) { for (const o of orte) schieben(o, zeiger, t); zeiger.ax = zeiger.x; zeiger.ay = zeiger.y; }
   for (const o of orte) if (o.k.jahr === "winter" && t - o.k.wach < 260) rutschen(o, t);
   if (kappen.length && t - neuschnee > 600 / kappen.length) { neuschnee = t; zuschneien(kappen[++nk % kappen.length], t); }
   teilchen = teilchen.filter(p => {
@@ -432,7 +432,7 @@ const start = () => { if (!lauf && !document.hidden) lauf = requestAnimationFram
 document.addEventListener("visibilitychange", () => { if (!document.hidden) zeichne(); });
 
 /* ---------- Überfahren, Antippen ---------- */
-const setze = e => { if (!kappen.length || !bewegt()) return; if (zeiger) { zeiger.x = e.clientX; zeiger.y = e.clientY; } else zeiger = { x: e.clientX, y: e.clientY, ax: e.clientX, finger: e.pointerType !== "mouse" }; };
+const setze = e => { if (!kappen.length || !bewegt()) return; if (zeiger) { zeiger.x = e.clientX; zeiger.y = e.clientY; } else zeiger = { x: e.clientX, y: e.clientY, ax: e.clientX, ay: e.clientY, finger: e.pointerType !== "mouse" }; };
 document.addEventListener("pointermove", setze, { passive: true });
 for (const n of ["pointerup", "pointercancel"]) document.addEventListener(n, e => { if (e.pointerType !== "mouse") zeiger = null; });
 document.documentElement.addEventListener("pointerleave", () => { zeiger = null; });
