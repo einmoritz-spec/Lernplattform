@@ -471,7 +471,7 @@ function lichten(k, b) {
 }
 const besuche = new Map(); let spaeter = false;
 function besuch(k, n) {
-  const id = k.n + ":" + n; let b = besuche.get(id); if (b && !(b.neu < performance.now())) return b; const alt = b, ms = (n * k.d + (k.v || 0)) * 1000, r = wurf(k.n, n), v = Szene.viel(), p = !dabei(k) ? 0 : Math.min(1, k.p[phase(ms)] * (st.handy ? (k.handy ?? 1) ** (v.menge > 3 ? .5 : 1) : 1) * v.oft); b = { ms, M: [] }; spaeter = false; if (r() < p) try { b.M = k.bau(r, ms, k, n) || []; } catch (e) { console.warn("Vögel", k.n, e); } b.M = b.M.filter(m => m.b); if (spaeter) b.neu = performance.now() + 700; spaeter = false; lichten(k, b); if (alt) for (const m of b.M) m.kommt = T; besuche.set(id, b); if (besuche.size > 220) { const a = [...besuche.keys()].slice(0, 90); a.forEach(x => besuche.delete(x)); } return b;
+  const id = k.n + ":" + n; let b = besuche.get(id); if (b && !(b.neu < performance.now())) return b; const alt = b, ms = (n * k.d + (k.v || 0)) * 1000, r = wurf(k.n, n), v = Szene.viel(), p = !dabei(k) ? 0 : Math.min(1, k.p[phase(ms)] * (st.handy ? (k.handy ?? 1) ** (v.menge > 3 ? .5 : 1) : 1) * v.oft); b = { ms, M: [] }; spaeter = false; if (r() < p) try { b.M = k.bau(r, ms, k, n) || []; } catch (e) { console.warn("Vögel", k.n, e); } b.M = b.M.filter(m => m.b); if (spaeter) b.neu = performance.now() + 700; spaeter = false; lichten(k, b); if (alt) for (const m of b.M) m.kommt = T; besuche.set(id, b); if (besuche.size > 600) { const a = [...besuche.keys()].slice(0, 200); a.forEach(x => besuche.delete(x)); } return b;
 }
 
 /* Später dazugekommen (sein Platz war weg und ist wieder da): heranfliegen statt auftauchen */
