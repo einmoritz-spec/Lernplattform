@@ -3,7 +3,7 @@ const h = require("./haussperling.js"), KA = [126, 62, 38], WE = [218, 216, 210]
 const strich = { art: "strich", farbe: [34, 24, 20], staerke: .95, abstand: .22 };
 module.exports = {
   ...h, id: "feldsperling", name: "Feldsperling", laenge_cm: 13.5, kleider: {},
-  gestalt: { ...h.gestalt, rumpf: [1.08, .89, .92], haltung: 18, kopf: .88, hals: [.24, .22], ruecken: .6, kehle: .7 },
+  gestalt: { ...h.gestalt, rumpf: [1.08, .89, .92], haltung: 13, kopf: .88, hals: [0.18, 0.18], ruecken: .6, kehle: 1.1, nacken: 0.3 },
   schnabel: { l: .76, h: 1.32, b: 1.20, kegel: .86, oben: [34, 32, 36], unten: [62, 58, 60] }, auge: { r: .94, iris: [52, 28, 18], ring: [40, 32, 30] },
   farben: { ruecken: [150, 100, 60], schulter: [144, 90, 54], buerzel: [146, 120, 88], oberschwanz: [132, 108, 82], bauch: [200, 190, 176], brust: [186, 176, 162], flanke: [174, 150, 120], steiss: [212, 200, 180], hose: [164, 142, 116], halsseite: WE, kopf: WE, kehle: WE, wange: WE, ohr: WE, nacken: KA, scheitel: KA, stirn: [112, 56, 38], ring: SW },
   schwinge: { ...h.schwinge, grosse: { ...h.schwinge.grosse, spitze: W, spitzelang: .16 }, mittlere: { c: D, spitze: W, spitzelang: .34 }, kleine: { c: [138, 76, 46] } },
