@@ -77,7 +77,7 @@
   const SCHEMA = {
     'gsp.planungen': PLANUNG, 'gsp.einheiten': PLANUNG, 'gsp.planung.klassen': KLASSEN, 'gsp.klassenwerkzeuge': KLASSEN, 'gsp.jahresplaene': PLANUNG,
     'gsp.start': KLASSEN, 'gsp.tafel.bilder': KLASSEN, 'gsp.tafelstift': KLASSEN, 'gsp.merk': KLASSEN, 'gsp.gcal': KLASSEN, 'gsp.ref': PLANUNG,
-    'gsp.zettel': ZETTEL, 'lernplattform:zettelFest': ZETTEL, 'mathe:zettel': ZETTEL, 'lae.zettel': ZETTEL,
+    'gsp.zettel': ZETTEL, 'lernplattform:zettelFest': ZETTEL, 'mathe:zettel': ZETTEL, 'lae.zettel': ZETTEL, 'physik:zettel': ZETTEL, 'biologie:zettel': ZETTEL, 'chemie:zettel': ZETTEL,
   };
   const wert = (key, v) => (SCHEMA[key] ? rein(v, '', SCHEMA[key]) : v);
   /* nichts Auffälliges im Text: gar nicht erst zerlegen */

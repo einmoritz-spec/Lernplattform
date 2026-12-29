@@ -10,7 +10,7 @@ let fehler = 0; const pruefe = (was, ok) => { if (!ok) fehler++; console.log((ok
 let aktuell = true; try { execFileSync('node', [fileURLToPath(new URL('dunkel_bauen.js', import.meta.url)), '--pruefen']); } catch { aktuell = false; }
 pruefe('dunkel.css ist überall gebaut (sonst: node gemeinsam/tools/dunkel_bauen.js)', aktuell);
 
-const SEITEN = { mathe: 'mathe/', ableiten: 'mathe/apps/ableiten/index.html', wegweiser: 'mathe/apps/wegweiser/index.html', englisch: 'englisch/', krimi: 'krimi/', schueler: 'schueler/', grundschule: 'grundschule/index.html' };
+const SEITEN = { mathe: 'mathe/', ableiten: 'mathe/apps/ableiten/index.html', wegweiser: 'mathe/apps/wegweiser/index.html', englisch: 'englisch/', krimi: 'krimi/', schueler: 'schueler/', physik: 'physik/', grundschule: 'grundschule/index.html' };
 const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1100, height: 800 }, locale: 'de-DE', serviceWorkers: 'block' });
 const S = await Promise.all(Object.entries(SEITEN).map(async ([name, u]) => { const p = await c.newPage(); p.on('pageerror', (e) => pruefe(`${name}: Skriptfehler ${e.message}`, false)); await p.goto(WURZEL + u); await p.waitForTimeout(1500); return [name, p]; }));
 const licht = (p) => p.evaluate(() => { const x = document.createElement('canvas').getContext('2d', { willReadFrequently: true }), farbe = (e) => getComputedStyle(e).backgroundColor; let f = farbe(document.body); if (/, 0\)$/.test(f)) f = farbe(document.documentElement); x.fillStyle = '#fff'; x.fillRect(0, 0, 1, 1); x.fillStyle = f; x.fillRect(0, 0, 1, 1); const [r, g, bl] = x.getImageData(0, 0, 1, 1).data; return (r + g + bl) / 765; });

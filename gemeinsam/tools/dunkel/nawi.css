@@ -1,0 +1,23 @@
+/* Physik, Biologie, Chemie im Dunkeln: Einzelheiten, die sich nicht aus den hellen Farben ergeben */
+html.gs-dunkel{--fach-hell:color-mix(in srgb,var(--fach) 52%,#fff);--z-blau:#7ea6ff;--z-rot:#ff7b84;--z-gruen:#5fdca0;--z-gelb:#f5cf4a;--z-orange:#fb9a5b;--z-violett:#b69bff;--z-tuerkis:#4fd6c8;--z-braun:#d2a35c;--z-himmel:#1c2c4a;--z-wasser:#33609f;--z-licht:#ffe066;--z-nacht:#05070c;--z-metall:#8b98ad}
+html.gs-dunkel body[data-seite="start"]{background:radial-gradient(900px 520px at 12% -8%,#1d2547,transparent 70%),radial-gradient(900px 560px at 95% 12%,#2a1c3a,transparent 68%),#0f131c}
+html.gs-dunkel .held-karte{background:linear-gradient(135deg,#4a2150 0%,#83402f 58%,#8f5a22 100%);color:#fff}
+html.gs-dunkel .held-karte .hk-art{color:#ffd08a}
+html.gs-dunkel .held-karte p{color:#f8e4cb}
+html.gs-dunkel .hk-knopf{background:#ffd98a;color:#2a1804}
+html.gs-dunkel .woche-karte{background:linear-gradient(160deg,#18304a,#2b2550);color:#e8edf6}
+:where(html.gs-dunkel) .wk-tage i{background:#151b28}
+html.gs-dunkel .wk-tage .heute i{box-shadow:0 0 0 2px #a9a3ff}
+html.gs-dunkel .fit{background:#232b3f;color:#fff}
+html.gs-dunkel .fit:hover{background:#2c364e}
+html.gs-dunkel .bild.hell .bild-flaeche{background:#fff}
+html.gs-dunkel .bild-punkt{color:#fff;border-color:#fff;background:#0f172a}
+html.gs-dunkel .bild-punkt.offen{background:#4f46e5}html.gs-dunkel .bild-punkt.an:not(.offen){background:#15803d}html.gs-dunkel .bild-punkt.falsch{background:#c81e46}
+html.gs-dunkel .bl-seite{background:#fff;color:#0f172a}
+html.gs-dunkel .bl-seite .bild-punkt{background:#fff;color:#000;border-color:#000}
+html.gs-dunkel :is(.sim-wahl .an,.stufen .aktiv){background:#3a465d;color:#fff;box-shadow:none}
+html.gs-dunkel .so-gruppen .an{background:var(--fach);color:#fff}
+:where(html.gs-dunkel textarea,html.gs-dunkel select,html.gs-dunkel input:not([type="range"],[type="checkbox"],[type="radio"],[type="color"])){background-color:#1d2432;color:#e8edf6}
+html.gs-dunkel .lpt-ov{--lpt-f:#232b3b!important}html.gs-dunkel .lps-ov{--lps-f:#232b3b!important}
+html.gs-dunkel [class*="qr"]>svg{background:#fff}
+html.gs-dunkel #lpt-tastatur{--lpt-haupt:#e8edf6;--lpt-haupt-tinte:#0f172a;--lpt-schatten:#0a0e16}

@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Lernplattform",
   "short_name": "Lernplattform",
-  "description": "Mathe, Englisch und Grundschule",
+  "description": "Mathe, Englisch, Physik, Biologie, Chemie und Grundschule",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

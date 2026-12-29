@@ -7,7 +7,7 @@
 //   Speicherwache      – schlägt Speichern fehl (Speicher voll …), erscheint ein Hinweis; es wird von selbst erneut versucht.
 (() => {
   'use strict';
-  const PRAEFIXE = ['gsp.', 'mathe:', 'lae.', 'lernplattform:'];
+  const PRAEFIXE = ['gsp.', 'mathe:', 'lae.', 'physik:', 'biologie:', 'chemie:', 'lernplattform:'];
   const S = Storage.prototype, setRoh = S.setItem;
 
   /* ---------- Mischen ---------- */

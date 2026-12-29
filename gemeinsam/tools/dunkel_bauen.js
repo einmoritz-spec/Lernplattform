@@ -1,5 +1,5 @@
 /* Dunkles Design: baut aus den hellen Stylesheets die Dateien dunkel.css
-     node gemeinsam/tools/dunkel_bauen.js            schreibt mathe/, englisch/, schueler/ und mathe/apps/ableiten/ neu
+     node gemeinsam/tools/dunkel_bauen.js            schreibt mathe/, englisch/, schueler/, gemeinsam/nawi/ (Physik, Biologie, Chemie) und mathe/apps/ableiten/ neu
      node gemeinsam/tools/dunkel_bauen.js --pruefen  meldet nur, ob eine Datei veraltet ist (Ende 1)
    Nach jeder Änderung an einer hellen CSS-Datei laufen lassen. Farben je Bereich: dunkel/farben.js, Einzelheiten von Hand: dunkel/<bereich>.css.
    So geht es: Jede Regel, die Farben setzt, kommt in derselben Reihenfolge noch einmal, nur mit dunklen Farben. Weil auch die unveränderten
