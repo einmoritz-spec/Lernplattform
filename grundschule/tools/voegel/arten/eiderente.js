@@ -1,0 +1,11 @@
+/* braucht: schellente */
+/* Eiderente. 63 cm, Spannweite 100 cm. Große Meeresente mit keilförmigem Kopf: Männchen oben weiß, unten schwarz, Nacken moosgrün; Weibchen braun gebändert */
+{
+  const m = 1.36, S0 = skaliert(ARTEN.schellente, m), keil = { latein: "Somateria mollissima", laenge: 63, linie: -.6, plus: [[17.6, 19.6, 0, 3.4, 2.1, 2.2, 2.4], [20.6, 18.2, 0, 3.4, 2.0, 2.0, 2.2], [16.6, 15.6, 1.2, 3.8, 3.0, 2.5, 2]], schnabel: { ort: [1.10, .06], winkel: -24, laenge: 7.4, flach: true, form: [[0, 1.5, -1.6, 1.35, -.7], [.25, 1.35, -1.4, 1.3, -.65], [.55, .85, -1.1, 1.25, -.5], [.8, .55, -.85, 1.2, -.35], [.94, .4, -.6, .85, -.2], [1, 0, -.35, .4, -.15]] } };
+  art("eiderente", nach(ARTEN.schellente, m, { name: "Eiderente", ...keil, auge: { ort: [.34, .22], r: .12, farbe: "#24170f", ring: "#1a1919", pupille: .5 }, schnabel: { ...keil.schnabel, farbe: t => M("#8f9a6c", "#b7bda0", t) },
+    farbe: zonen([[p => p.s > .74 && p.ky > .26 + p.kx * .16 && p.kx > -1.0 && p.kz > .16, "#1b1b1f", "#27272b"], [p => p.s > .72 && p.kx < -.36 && p.ky > -.85, "#8fae8d", "#a2bf9f"], [p => p.s > .66, "#e4e3de", "#edece8"], [p => p.x > 8.6 && p.y > 1.4, "#dcc9b6", "#e6d7c8"], [p => p.x < -18 && p.y > 1 && p.x > -20.6 && p.v < .5, "#e0deda", "#eae8e4"], [p => p.v > .42 && p.x > -14, "#e3e2de", "#edece8"], [immer, "#1a191b", "#262527"]], .6),
+    schwinge: schwingen({ HS: "#2b2826", HD: "#2b2826", AS: "#1f1e1f", ST: "#232122", x: ["#e2e1dd", "#ecebe7", { saum: ["#cfcdc7", .07] }] }, { HS: "#a19d98", x: "#e4e2de" }) }));
+  art("eiderente-w", nach(ARTEN.schellente, m * .95, { name: "Eiderente, Weibchen", ...keil, laenge: 60, plus: keil.plus.map(p => p.map(v => v * .95)), auge: { ort: [.34, .22], r: .12, farbe: "#24170f", ring: "#4a382b", pupille: .5 }, schnabel: { ...keil.schnabel, laenge: 6.9, farbe: t => M("#5f6256", "#83877a", t) },
+    farbe: zonen([[p => p.s > .68, "#7f6147", "#8f7056", { muster: ["#4a3526", 1, .14] }], [p => p.v > .45, "#5c4330", "#6c523d", { saum: ["#96755a", .16] }], [immer, "#7f6048", "#8f7058", { muster: ["#35261b", 2, 2.2] }]], .6),
+    schwinge: schwingen({ HS: "#3a2d25", HD: "#3a2d25", AS: { c: t => t > .92 ? "#dcd8d0" : "#43342a" }, ST: "#443429", x: ["#5c4330", "#6d533e", { saum: ["#a08064", .18] }] }, { HS: "#9d958b", x: "#a89a8b" }) }));
+}

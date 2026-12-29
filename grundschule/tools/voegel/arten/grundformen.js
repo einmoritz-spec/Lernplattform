@@ -73,3 +73,28 @@ function watvogel(m, b, eigen) {
   a = { ...a, haltungen: { ...a.haltungen, picken: { ...K.haltungen.picken, kette: P, kopf: b.lang > 5 ? -72 : -66 } } };
   const { zone, schwinge, ...rest } = eigen; return nach(a, m, { ...rest, farbe: zonenIn(m, hub, zone, .56), schwinge: schwingen(...schwinge) });
 }
+/* Gänse nach der Graugans, Zonen in deren Einheiten (17 = Wasserlinie). hals < 1 kürzt den Hals */
+function gans(m, eigen, hals = 1) {
+  const A = ARTEN.graugans, k0 = A.kette, y0 = 30, kz = K => K.map((p, i) => p.length && i > 5 ? [p[0], y0 + (p[1] - y0) * hals, ...p.slice(2)] : p), { zone, schwinge, ...rest } = eigen, H = { ...A.haltungen, sitz: { ...A.haltungen.sitz, kette: A.haltungen.sitz.kette.map((p, i) => i > 5 ? [p[0], 38.5 + (p[1] - 38.5) * hals, ...p.slice(2)] : p) } };
+  const d = (54.4 - y0) * (hals - 1), a = { ...A, kette: kz(k0), plus: A.plus.map((p, i) => i ? p : [p[0], p[1] + d, ...p.slice(2)]), haltungen: H };
+  return nach(a, m, { ...rest, farbe: zonenIn(m, 0, zone, .56), schwinge: schwingen(...schwinge) });
+}
+const gansSaum = (a, b, s) => [a, b, { saum: [s, .14] }];
+/* Möwen und Seeschwalben nach der Lachmöwe: b.zone Kopfzeichnung, b.mantel Rücken, b.spitze schwarze Flügelspitze, b.schwalbe Schwanzlängen */
+function moewe(m, b, eigen) {
+  const L = ARTEN.lachmoewe, [m1, m2] = b.mantel, sch = b.schlank || 1, mantel = [m1, m2, { saum: [b.saum || m2, .08] }], fluss = b.schwalbe;
+  return nach(L, m, { kette: skaliert(L, m).kette.map((p, i) => [p[0], p[1], p[2] * (i > 0 && i < 6 ? sch : b.kopf || 1), p[3]]), wasser: b.wasser ?? true, farbe: zonenIn(m, 0, [...(b.zone || []), [p => p.x < 3.5 && p.v > .5 && p.x > -7, m1, m2], [p => b.bauch && p.y < 13.4 && p.v < .1 && p.x < 5, ...(b.bauch || ["#fff", "#fff"])], [immer, "#e3e2de", "#ebeae7"]], .6),
+    schwinge: (g, i, n, seite) => {
+      if (g === "ST") return b.band ? { c: t => t > .8 ? "#2b2a2b" : "#e8e7e3" } : { c: "#e8e7e3", saum: ["#d6d5d1", .07] };
+      const sw = b.spitze || "#1d1e21", ab = b.ab ?? .62;
+      if (seite === "u") return g === "HS" ? { c: fluss ? t => t > .84 && i < 6 ? "#5b5d61" : "#e2e1de" : t => t > ab + i * .055 ? "#2b2c2f" : b.dunkel ? "#8b8f93" : "#d9d9d6" } : g === "AS" ? { c: b.dunkel ? "#a4a8ab" : "#d5d6d5" } : { c: "#e4e3e0" };
+      if (g === "HS" && n === 7) return { c: fluss ? "#7b8187" : t => t > .56 ? (t > .955 && i > 0 ? "#e3e2de" : sw) : m1, saum: ["#a9adb0", fluss ? .08 : .02] };
+      if (g === "HS") return fluss ? { c: M(i < 5 ? "#8d9499" : m2, m2, i / 9), saum: ["#a9afb3", .08] } : { c: t => i < 8 && t > ab + i * .055 ? (t > .955 || i < 2 && t > .82 && t < .92 ? "#e6e5e1" : sw) : t > .94 ? "#e3e2de" : m1 };
+      if (g === "AS" || g === "TF") return { c: t => t > .90 && !fluss ? "#e8e7e3" : m1 };
+      return { c: M(...b.mantel, i % 3 / 3), saum: [b.saum || m2, .08] };
+    }, ...eigen });
+}
+/* Seeschwalben: schlank, schmale lange Flügel, tief gegabelter Schwanz, Kappe */
+const seeschwalbe = (m, b, eigen) => { const d = 3 * m, t = seeschwalbeHoch(m, b, eigen), f = t.farbe, r = gestellt(t, 0, -d), S = r.haltungen.sitz; return { ...r, farbe(p) { return f.call({ ...this, kette: t.kette }, { ...p, y: p.y + d }); }, haltungen: { ...r.haltungen, sitz: { ...S, kette: S.kette.map(q => [q[0], q[1] - d, ...q.slice(2)]) } } }; };
+const seeschwalbeHoch = (m, b, eigen) => moewe(m, { wasser: false, schlank: .80, kopf: .92, schwalbe: true, mantel: ["#a3abb1", "#aeb5ba"], ...b }, { sitzt: true, linie: undefined, schwanz: { laengen: (b.gabel || [7.2, 7.8, 9, 11.4, 15, 19.5]).map(v => v * m), breite: 1.7 * m, ruhe: 5, spitz: true }, fluegel: { spitze: [-23 * m, 14.4 * m], hoehe: 5.2 * m }, offen: { arm: 13 * m, hand: 8.4 * m, hs: [31, 30, 27, 23.6, 20.4, 17.4, 15, 13.2, 12, 11.2].map(v => v * m), breite: 1.8 * m, tiefe: 8.6 * m }, bein: { lauf: 2.4 * m, schwimm: false, ...(eigen.bein || {}) }, gleiten: { arm: 12, hand: -14, pfeil: -8, pfeilHand: 26, biegung: .02 }, schlag: { amp: 42, hub: 8, falte: 22 }, ...Object.fromEntries(Object.entries(eigen).filter(([k]) => k !== "bein")) });
+const kappe = (ab = .10, stirn = 9) => [[p => p.s > .72 && p.ky > ab - (p.kx < -.2 ? (-.2 - p.kx) * .55 : 0) && p.kx < stirn, "#1b1b1e", "#272629", { glanz: .3 }]];

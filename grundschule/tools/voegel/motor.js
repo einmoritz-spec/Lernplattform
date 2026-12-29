@@ -135,12 +135,20 @@ class Vogel {
     if (gier || nick || roll) { const o = Q[i1].c, ach = [0, 1, 0]; for (let i = i0; i <= KN; i++) { const f = weich(i0, i1, i), q = Q[i], t = p => { let x = V.dreh(p, [0, 0, 1], nick * f); x = V.dreh(x, [1, 0, 0], roll * f); return V.dreh(x, ach, gier * f); }; q.c = i < i1 ? V.add(o, V.sub(q.c, o)) : V.add(o, t(V.sub(q.c, o))); q.t = t(q.t); q.u = t(q.u); q.w = t(q.w); } }
     return Q;
   }
-  /* ---- Offener Flügel ---- */
+  /* ---- Offener Flügel ----
+     falt 1..0: Der Flügel kommt aus der angelegten Lage. Knochen und Federn sind dann ineinandergeschoben und liegen in Richtung des angelegten Flügels */
+  mitRumpf(h, ort) { const Q = this.haltung(h), i = Math.min(KN - 1, Math.round(this.nah(ort[0], ort[1], 0, Math.floor(this.hals * KN)))), q = Q[i], R = this.R[i], w = Math.atan2(q.t[1], q.t[0]) - Math.atan2(R.t[1], R.t[0]); return p => { const x = p[0] - R.c[0], y = p[1] - R.c[1]; return [q.c[0] + x * Math.cos(w) - y * Math.sin(w), q.c[1] + x * Math.sin(w) + y * Math.cos(w)]; }; }
+  halbOffen(fa, h) {
+    const O = this.a.offen, W = this.a.fluegel; if (!fa || !W) return O; const mit = this.mitRumpf(h, W.schulter);   // der angelegte Flügel folgt dem aufgerichteten Rumpf
+    const A = mit(W.schulter), B = mit(W.spitze), l = Math.hypot(B[0] - A[0], B[1] - A[1]), e = fa * fa * (3 - 2 * fa), lang = O.hand * .5 + O.hs[1], k = misch(1, l * .92 / lang, e);
+    return { ...O, zu: [(B[0] - A[0]) / l, (B[1] - A[1]) / l, .1], ort: [misch(O.ort[0], A[0], e), misch(O.ort[1], A[1], e), O.ort[2] * misch(1, 1.5, e)], arm: O.arm * misch(1, .2, e), hand: O.hand * misch(1, .5, e) * k, hs: O.hs.map(v => v * k), tiefe: O.tiefe * misch(1, .72, e), breite: O.breite * misch(1, .8, e), winkel: [(O.winkel?.[0] ?? 10) * ge(fa), (O.winkel?.[1] ?? 84) * ge(fa), O.winkel?.[2] ?? .8] };
+    function ge(q) { return 1 - .86 * q; }
+  }
   offen(h) {
-    const O = this.a.offen; this.neu(); const g = wuerfel(5), nH = O.hs.length, nA = O.nAS ?? 11, f = h.fluegel;
+    const f = h.fluegel, O = this.halbOffen(f.falt || 0, h), ge = 1 - .82 * (f.falt || 0); this.neu(); const g = wuerfel(5), nH = O.hs.length, nA = O.nAS ?? 11;
     for (const z of [1, -1]) {
       const m = z > 0 ? f : (h.fluegelLinks || f), S = [O.ort[0], O.ort[1], (O.ort[2]) * z], e1 = m.arm * G, e2 = (m.arm + m.hand) * G, p1 = (m.pfeil ?? 0) * G, p2 = (m.pfeilHand ?? 10) * G, tw = (m.dreh ?? 0) * G;
-      const ri = (e, p) => [-Math.sin(p) * Math.cos(e * .3), Math.sin(e) * Math.cos(p), Math.cos(e) * Math.cos(p) * z], d1 = V.norm(ri(e1, p1)), d2 = V.norm(ri(e2, p2)), hin = (d, w) => { let b = V.norm(V.sub([-1, 0, 0], V.mul(d, -d[0]))); return V.norm(V.dreh(b, d, w * z)); }, b1 = hin(d1, tw), b2 = hin(d2, tw * 1.4);
+      const ri = (e, p) => [-Math.sin(p) * Math.cos(e * .3), Math.sin(e) * Math.cos(p), Math.cos(e) * Math.cos(p) * z], fa = m.falt || 0, zu = O.zu && [O.zu[0], O.zu[1], O.zu[2] * z], d1 = V.norm(zu ? V.mix(ri(e1, p1), zu, fa) : ri(e1, p1)), d2 = V.norm(zu ? V.mix(ri(e2, p2), zu, fa) : ri(e2, p2)), hin = (d, w) => { let b = V.norm(V.sub([-1, 0, 0], V.mul(d, -d[0]))); return V.norm(V.dreh(b, d, w * z)); }, b1 = hin(d1, tw), b2 = hin(d2, tw * 1.4);
       const E = V.add(S, V.mul(d1, O.arm)), HB = O.hand, spitz = V.add(E, V.mul(d2, HB)), no = (d, b) => { const n = V.norm(V.cross(d, b)); return n[1] * 1 + n[0] * 0 >= 0 || Math.abs(n[1]) < .02 && n[2] * z < 0 ? n : V.mul(n, -1); };
       /* obere Seite: für beide Flügel gleich gerichtet */
       const n1 = V.mul(V.cross(b1, d1), z), n2 = V.mul(V.cross(b2, d2), z), wo = u => { const t = klemm(u), k = V.add(S, V.mul(d1, O.arm * t)); return k; };
@@ -151,12 +159,12 @@ class Vogel {
         const L = seite === "u" ? [["HS", 1, 0], ["AS", 1, 0], ["UG", O.unterdecke ?? .50, 1.3], ["UM", .36, 2.3], ["UK", .22, 3.3]] : [["HS", 1, 0], ["AS", 1, 0], ["GD", O.decke ?? .54, 1.5], ["MD", .36, 2.5], ["KD", .22, 3.5]];
         for (const [gr, anteil, lage] of L) {
           if (gr === "HS") for (let i = nH - 1; i >= 0; i--) { const w = faHand(i), base = V.add(E, V.mul(d2, HB * misch(1, .04, Math.pow(i / (nH - 1), .8)))), dir = V.norm(V.add(V.mul(d2, Math.cos(w)), V.mul(b2, Math.sin(w)))); leg("HS", i, nH, base, dir, n2, O.hs[i], O.breite * (1.1 - .15 * (i < 3 ? 1 : 0)), lage + i * .02, seite, bend * (1 - i / nH * .7)); }
-          else if (gr === "AS") for (let i = 0; i < nA; i++) { const u = i / (nA - 1), base = wo(1 - u * .97), w = misch(86, 97, u) * G, dir = V.norm(V.add(V.mul(d1, Math.cos(w)), V.mul(b1, Math.sin(w)))); leg("AS", i, nA, base, dir, V.norm(V.mix(n2, n1, weich(0, .4, u))), tiefe * misch(1, O.innen ?? .92, u), O.arm / nA * .95, lage + .25 + i * .015, seite, bend * .4); }
+          else if (gr === "AS") for (let i = 0; i < nA; i++) { const u = i / (nA - 1), base = wo(1 - u * .97), w = misch(86, 97, u) * ge * G, dir = V.norm(V.add(V.mul(d1, Math.cos(w)), V.mul(b1, Math.sin(w)))); leg("AS", i, nA, base, dir, V.norm(V.mix(n2, n1, weich(0, .4, u))), tiefe * misch(1, O.innen ?? .92, u), O.arm / nA * .95, lage + .25 + i * .015, seite, bend * .4); }
           else {
             const nn = gr === "KD" || gr === "UK" ? 2 : 1; for (let r = 0; r < nn; r++) { const an = anteil * (r ? .55 : 1);
               const mA = Math.round(nA * (1 + (lage > 2 ? .5 : 0))), mH = Math.round(nH * (lage > 2 ? .9 : 1));
               for (let i = 0; i < mH; i++) { const f = i / (mH - 1), w = misch(O.winkel?.[0] ?? 10, O.winkel?.[1] ?? 84, Math.pow(f, .55)) * G, base = V.add(E, V.mul(d2, HB * misch(.98, .02, f))), dir = V.norm(V.add(V.mul(d2, Math.cos(w)), V.mul(b2, Math.sin(w)))), len = Math.min(misch(tiefe * .5, tiefe, weich(0, .7, f)), O.hs[Math.min(nH - 1, Math.round(f * (nH - 1)))] * .8) * an * .95; leg(seite === "u" ? gr : lage < 2 ? "HD" : gr, i, mH, base, dir, n2, len, Math.max(HB / mH * 1.15, len * .2), lage + r + .5, seite, 0); }
-              for (let i = 0; i < mA; i++) { const u = i / (mA - 1), base = wo(1 - u * .98), w = misch(86, 97, u) * G, dir = V.norm(V.add(V.mul(d1, Math.cos(w)), V.mul(b1, Math.sin(w)))); leg(gr, i, mA, base, dir, n1, tiefe * an, O.arm / mA * 1.05, lage + r, seite, 0); } }
+              for (let i = 0; i < mA; i++) { const u = i / (mA - 1), base = wo(1 - u * .98), w = misch(86, 97, u) * ge * G, dir = V.norm(V.add(V.mul(d1, Math.cos(w)), V.mul(b1, Math.sin(w)))); leg(gr, i, mA, base, dir, n1, tiefe * an, O.arm / mA * 1.05, lage + r, seite, 0); } }
           }
         } };
       teile("o"); teile("u");
@@ -177,7 +185,7 @@ class Vogel {
   beine(h) {
     const B = this.a.bein; this.neu(); if (!B || h.beine === false) return { P: [], I: [], n: 0 }; const c = B.farbe, st = h.beine || "sitz";
     for (const z of [1, -1]) {
-      const lage = (h.bein && (z > 0 ? h.bein[0] : h.bein[1])) || {}, hu = [B.ort[0], B.ort[1], B.ort[2] * z];
+      const lage = (h.bein && (z > 0 ? h.bein[0] : h.bein[1])) || {}, hu = [...(h.hueft ? this.mitRumpf(h, B.ort)(B.ort) : [B.ort[0], B.ort[1]]), B.ort[2] * z];
       if (st === "flug") { const d = B.flug ?? [-1, -.05], a = hu, b = V.add(a, [d[0] * B.lauf, d[1] * B.lauf, 0]); this.rohr(a, b, B.dicke, B.dicke * .8, c); for (const w of [-.12, 0, .12]) this.rohr(b, V.add(b, [d[0] * B.zehe, d[1] * B.zehe - .05 * B.zehe, w * B.zehe]), B.dicke * .7, B.dicke * .3, c); continue; }
       const fx = (B.fuss?.[0] ?? B.ort[0]) + (lage.x || 0), fy = (B.fuss?.[1] ?? 0) + (lage.y || 0), fuss = [fx, fy + B.dicke * .8, B.ort[2] * z * (B.weit ?? 1)], fersW = (B.neig ?? 18) * G, ferse = V.add(fuss, [-Math.sin(fersW) * B.lauf, Math.cos(fersW) * B.lauf, 0]);
       if (B.hose) this.schenkel(hu, ferse, B); else this.rohr(hu, ferse, B.dicke * 1.3, B.dicke, c); this.rohr(ferse, fuss, B.dicke, B.dicke * .82, c); { const ab = V.norm(V.sub(fuss, ferse)), g = B.dicke * 1.5; this.rohr(V.sub(ferse, V.mul(ab, g)), ferse, B.dicke * .95, B.dicke * 1.32, c); this.rohr(ferse, V.add(ferse, V.mul(ab, g)), B.dicke * 1.32, B.dicke * .95, c); } const kr = B.kralle || M(typeof c === 'function' ? c(1) : c, '#17130f', .8); if (h.greift) { for (const w of [-.28, 0, .28]) { const m = V.add(fuss, [B.zehe * .5, B.dicke * .3, w * B.zehe]); this.rohr(fuss, m, B.dicke * .8, B.dicke * .7, c); const m2 = V.add(m, [B.zehe * .16, -B.zehe * .20, 0]); this.rohr(m, m2, B.dicke * .72, B.dicke * .5, c); this.rohr(m2, V.add(m2, [B.zehe * .05, -B.zehe * .24, 0]), B.dicke * .42, B.dicke * .08, kr); } this.rohr(fuss, V.add(fuss, [-B.zehe * .4, -B.zehe * .1, 0]), B.dicke * .8, B.dicke * .4, c); }
@@ -189,9 +197,18 @@ class Vogel {
     const f = q => { const c = typeof B.hoseFarbe === "function" ? B.hoseFarbe(q) : B.hoseFarbe || B.farbe; return c.c ? c : { c }; }, d = V.norm(V.sub(b, a)), q = V.norm(V.cross(d, [0, 0, 1])), r = V.cross(d, q), l = V.len(V.sub(b, a)), R = t => misch(B.hose, B.dicke * 1.5, Math.pow(t, 1.25)), fl = B.hoseFeder ?? B.hose * .85, g = wuerfel(11); this.rohr(a, b, B.hose * .9, B.dicke * 1.3, F(typeof f(0).c === "function" ? f(0).c(.5, 0) : f(0).c), 10, -1, 0);
     for (let i = 0; i < 130; i++) { const t = i / 130 * .92 + g() * .03, w = i * 2.4 + g() * .4, n = V.add(V.mul(q, Math.cos(w)), V.mul(r, Math.sin(w))), quer = V.cross(n, d), o = V.add(V.mix(a, b, t), V.mul(n, R(t) * .92)), le = fl * (1 - t * .45) * (.8 + g() * .4), br = le * .4, m = f(t), h = 1 + (g() - .5) * .1; this.feder(le, br, 3, 2, (u, x) => ({ p: V.add(V.add(o, V.mul(d, le * (u - .2))), V.add(V.mul(quer, x * br), V.mul(n, (u - .3) * le * .10 - u * le * (B.hose / l) * .55 * (1 - t) - Math.abs(x) * br * .2))), n: V.norm(V.add(n, V.mul(quer, x * .3))) }), typeof m.c === "function" ? (u, x) => V.mul(F(m.c(u, x)), h) : V.mul(F(m.c), h), { ...m, saat: g() }, -1, 1); }
   }
+  /* Kleiner Fisch im Schnabel. bei = Stelle am Schnabel (0 Wurzel, 1 Spitze), hin = Richtung zum Kopf des Fischs, x entlang des Schnabels */
+  fisch({ cm, hin, bei }) {
+    this.neu(); const S = this.a.schnabel, W = this.schnabelAchse, ca = Math.cos(W), sa = Math.sin(W), l = S.laenge * bei, dreh = v => [v[0] * ca - v[1] * sa, v[0] * sa + v[1] * ca, v[2]], o = V.add(this.gelenk, dreh([l, 0, 0])), d = V.norm(dreh(hin)), hoch = V.norm(V.cross(Math.abs(d[2]) > .95 ? [1, 0, 0] : [0, 0, 1], d)), q = V.cross(d, hoch), N = 18, U = 14, KS = KN - .001, i0 = this.n;
+    const r = t => .125 * cm * Math.pow(Math.sin(Math.PI * Math.pow(klemm(t * .93 + .035), .78)), .8) + .012 * cm;
+    for (let i = 0; i <= N; i++) for (let j = 0; j <= U; j++) { const t = i / N, w = j / U * 2 * Math.PI, y = Math.sin(w), z = Math.cos(w), n = V.add(V.mul(hoch, y), V.mul(q, z)), p = V.add(V.add(o, V.mul(d, (t - .5) * cm * .84 + cm * .05)), V.add(V.mul(hoch, y * r(t)), V.mul(q, z * r(t) * .55))); const auge = Math.abs(t - .89) < .035 && Math.abs(y - .25) < .3; this.punkt(p, n, 0, 0, F(auge ? "#14181a" : V.mix(F("#e3ebec"), F("#5c7278"), weich(-.15, .6, y))), { glanz: 1.2 }, KS, 8); }
+    for (let i = 0; i < N; i++) for (let j = 0; j < U; j++) { const a = i0 + i * (U + 1) + j, b = a + U + 1; this.I.push(a, b, a + 1, a + 1, b, b + 1); }
+    const f0 = this.n, e = V.add(o, V.mul(d, -.36 * cm)); for (const [x, y] of [[0, .03], [-.17, .13], [-.12, 0], [-.17, -.13], [0, -.03]]) this.punkt(V.add(e, V.add(V.mul(d, x * cm), V.mul(hoch, y * cm))), q, 0, 0, F("#9db0b2"), { glanz: .6 }, KS, 8); this.I.push(f0, f0 + 1, f0 + 2, f0, f0 + 2, f0 + 4, f0 + 4, f0 + 2, f0 + 3);
+    return { P: this.P, I: this.I, n: this.n };
+  }
   /* ---- Alles zusammen in eine Haltung bringen ---- */
   bauen(h = {}) {
-    const Q = this.haltung(h), R = this.R, teile = [this.fest, this.ges]; if (h.fluegel) teile.push(this.offen(h)); else teile.push(this.falt); teile.push(this.schwanz(h, Q), this.beine(h)); let n = 0, m = 0; for (const t of teile) { n += t.n; m += t.I.length; }
+    const Q = this.haltung(h), R = this.R, teile = [this.fest, this.ges]; if (h.fluegel) teile.push(this.offen(h)); else teile.push(this.falt); teile.push(this.schwanz(h, Q), this.beine(h)); if (h.fisch) teile.push(this.fisch(h.fisch)); let n = 0, m = 0; for (const t of teile) { n += t.n; m += t.I.length; }
     const D = new Float32Array(n * 24), I = new Uint32Array(m); let p = 0, q = 0, o = 0, auf = (h.schnabel || 0) * G, gz = this.gelenk, mitte = Q[Math.round(KN * .4)];
     for (const t of teile) {
       for (const v of t.P) {

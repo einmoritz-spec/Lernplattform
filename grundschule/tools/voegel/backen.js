@@ -1,6 +1,7 @@
 /* Backt die Bilder der Startseite: node backen.js [art …]   (ohne Angabe: alle Arten)
    Je Art entstehen ../../bilder/voegel/<id>.webp (alle Einzelbilder auf einem Blatt) und <id>-p.webp (großes Bild für die Sammlung).
    index.json je Art: { q Bildpunkte je cm, w Breite in cm, f { bild: [x, y, breite, hoehe, ankerX, ankerY, verkleinert?] } }
+   v { bild: Ausgangsbild } sagt, zwischen welchen Bildern es Zwischenbilder „bild~1“, „bild~2“ … gibt, s ist der Stempel des Blatts
    Anker: schwimmend = Rumpfmitte auf der Wasserlinie, stehend = Fuß, fliegend = Rumpfmitte */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), ZIEL = path.join(__dirname, "../../bilder/voegel"), { dateien } = require("./laden.js");
 (async () => {
@@ -12,7 +13,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
     while (offen.length) {
       const id = offen.shift(), p = await seite(), t = Date.now();
       const r = await p.evaluate(async id => {
-        const a = ARTEN[id], L = a.laenge, v = new Vogel(a), PX = 1600, B = new Buehne(PX), B2 = new Buehne(2600), dpx = 15 * L ** .42 * 2.2, q = dpx / L, sw = a.offen ? 2 * (a.offen.ort[2] + a.offen.arm + a.offen.hand + a.offen.hs[1]) : 0;
+        const a = ARTEN[id], L = a.laenge, v = new Vogel(a), PX = 1600, B = new Buehne(PX), B2 = new Buehne(2600), dpx = 70 * (L / 55) ** (L < 55 ? .8 : .62) * misch(2.9, 2.2, klemm(L / 90)), q = dpx / L, sw = a.offen ? 2 * (a.offen.ort[2] + a.offen.arm + a.offen.hand + a.offen.hs[1]) : 0;
         const anker = (netz, blick, art) => {
           const { gier = 0, neig = 6, kipp = 0, roll = 0, drehpunkt, mitte: o = [0, 0] } = blick, K = a.kette, bein = a.bein;
           const P = art === "flug" ? netz.mitte : art === "wasser" ? [misch(K[0][0], K[Math.floor(a.halsAb ?? 3)][0], .5), a.linie ?? 0, 0] : [(bein?.fuss?.[0] ?? bein?.ort?.[0] ?? 0) + (bein?.zehe || 0) * .25, 0, 0];
@@ -24,7 +25,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
           const D = x.getImageData(0, 0, z, z).data; let x0 = z, y0 = z, x1 = 0, y1 = 0; for (let y = 0; y < z; y++) for (let X = 0; X < z; X++) if (D[(y * z + X) * 4 + 3] > 10) { if (X < x0) x0 = X; if (X > x1) x1 = X; if (y < y0) y0 = y; if (y > y1) y1 = y; }
           const rand = x0 < 1 || y0 < 1 || x1 > z - 2 || y1 > z - 2; const [ax, ay] = anker(netz, bl, art); return { c: x.canvas, x0, y0, w: x1 - x0 + 1, h: y1 - y0 + 1, ax: +(z / 2 + ax * z / cm - x0).toFixed(1), ay: +(z / 2 - ay * z / cm - y0).toFixed(1), rand };
         };
-        const warn = [], T = bilderliste(a).map(l => { const art = l.haltung.fluegel && !/^w|^x/.test(l.id) || /^[fkr]\d/.test(l.id) || (l.haltung.beine === false && !a.wasser) ? "flug" : a.wasser && /^[wgt]/.test(l.id) ? "wasser" : "stand", f = /^k/.test(l.id) ? .62 : /^[fr]/.test(l.id) ? .85 : 1, m = nimm(l.haltung, l.blick, art, q * f); if (m.rand) warn.push(l.id); return { id: l.id, f, ...m }; });
+        const warn = [], T = bilderliste(a).map(l => { const art = l.art, f = /^k/.test(l.id) ? .62 : /^[fFr]/.test(l.id) ? .85 : 1, m = nimm(l.haltung, l.blick, art, q * f); if (m.rand) warn.push(l.id); return { id: l.id, f, ...m }; });
         /* aufs Blatt legen, hohe zuerst */
         const W = Math.min(1400, Math.max(512, Math.ceil(Math.sqrt(T.reduce((s, m) => s + (m.w + 2) * (m.h + 2), 0)) * 1.15), ...T.map(m => m.w + 2))); let X = 0, Y = 0, H = 0; const F = {}; const O = [...T].sort((m, n) => n.h - m.h); for (const m of O) { if (X + m.w + 2 > W) { X = 0; Y += H; H = 0; } m.X = X + 1; m.Y = Y + 1; X += m.w + 2; H = Math.max(H, m.h + 2); }
         const C = document.createElement("canvas"); C.width = W; C.height = Y + H; const x = C.getContext("2d"); for (const m of O) x.drawImage(m.c, m.x0, m.y0, m.w, m.h, m.X, m.Y, m.w, m.h); for (const m of T) F[m.id] = [m.X, m.Y, m.w, m.h, m.ax, m.ay, ...(m.f !== 1 ? [m.f] : [])];
@@ -37,9 +38,9 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
           if (a.stamm) { const d = Math.round(g.h * .3), k = rinde(d, g.h, true); P.width = Math.round(g.ax + d); P.height = g.h; y.drawImage(k, g.ax - 2, 0); } else { P.height = g.h; if (haengt) { const d = Math.round(g.w * .11), k = rinde(Math.round(g.w * 1.3), d); P.width = k.width; y.translate(Math.round(g.w * .15), 0); y.drawImage(g.c, g.x0, g.y0, g.w, g.h, 0, 0, g.w, g.h); y.drawImage(k, -g.w * .15, g.ay - d * .12); y.save(); y.beginPath(); y.rect(g.ax - g.w * .32, 0, g.w * .75, g.ay + d * .1); y.clip(); } }
           y.drawImage(g.c, g.x0, g.y0, g.w, g.h, 0, 0, g.w, g.h);
         }
-        return { blatt: C.toDataURL("image/webp", .86), gross: P.toDataURL("image/webp", .86), d: { q: +q.toFixed(3), w: +L.toFixed(1), f: F }, warn, n: T.length, mass: [W, Y + H] };
+        return { blatt: C.toDataURL("image/webp", .86), gross: P.toDataURL("image/webp", .86), d: { q: +q.toFixed(3), w: +L.toFixed(1), v: bilderliste(a).wege, f: F }, warn, n: T.length, mass: [W, Y + H] };
       }, id);
-      const auf = u => Buffer.from(u.split(",")[1], "base64"), A = auf(r.blatt), P = auf(r.gross); fs.writeFileSync(path.join(ZIEL, id + ".webp"), A); fs.writeFileSync(path.join(ZIEL, id + "-p.webp"), P); schreib(id, r.d); console.log(id, r.n, "Bilder", r.mass.join("×"), Math.round(A.length / 1024) + " KB", Math.round(P.length / 1024) + " KB", r.warn.length ? "RAND " + r.warn : "", Math.round((Date.now() - t) / 1000) + " s"); await p.close();
+      const auf = u => Buffer.from(u.split(",")[1], "base64"), A = auf(r.blatt), P = auf(r.gross); fs.writeFileSync(path.join(ZIEL, id + ".webp"), A); fs.writeFileSync(path.join(ZIEL, id + "-p.webp"), P); r.d.s = require("crypto").createHash("md5").update(A).digest("hex").slice(0, 6); schreib(id, r.d); console.log(id, r.n, "Bilder", r.mass.join("×"), Math.round(A.length / 1024) + " KB", Math.round(P.length / 1024) + " KB", r.warn.length ? "RAND " + r.warn : "", Math.round((Date.now() - t) / 1000) + " s"); await p.close();
     }
   })); await b.close();
 })();

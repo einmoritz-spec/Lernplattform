@@ -50,6 +50,6 @@ art("kormoran", {
     const H = this.haltungen, S = H.sitz, T = H.trocknen, fl = d => ({ ...T, fluegel: { arm: 14 + d, hand: -34 - d * .6, pfeil: -8, pfeilHand: 14 + d * .5, dreh: 62 + d, biegung: .04 } }), k = { gier: -52, neig: 5 };
     const T0 = { beine: false, kette: [[], [], [], [], [9.4, 26.6], [16.4, 30.6], [21.6, 32.4, 3.3], [26.4, 30.4, 2.7], [29, 26], [29.8, 23]], kopf: -95 }, T1 = { beine: false, kette: [[], [], [], [], [], [16.4, 28], [23.4, 29], [30, 29.4], [35.6, 29.6], [39, 29.8]], kopf: -34 };
     return [...l.map(q => q.id === "t0" ? { ...q, haltung: T0, blick: { ...q.blick, kipp: -8 } } : q.id === "t1" ? { ...q, haltung: T1 } : q.id === "s6" ? { ...q, haltung: { ...S, gier: -122, nick: -30 } } : q.id === "w10" ? { ...q, blick: { ...q.blick, kipp: 30 } } : q),
-      { id: "x0", haltung: fl(0), blick: k }, { id: "x1", haltung: fl(7), blick: k }, { id: "x2", haltung: fl(-7), blick: k }];
+      { id: "x0", haltung: fl(0), blick: k, ueber: { ...T, schwanz: -4, fluegel: { arm: 30, hand: -22, pfeil: 14, pfeilHand: 40, dreh: 22, biegung: .04 } } }, { id: "x1", haltung: fl(7), blick: k }, { id: "x2", haltung: fl(-7), blick: k }];
   },
 });
