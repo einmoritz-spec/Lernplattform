@@ -224,14 +224,18 @@ function lage(st) {
   /* Baumgruppen links und rechts vor dem Waldrand: dahinter kommen die Tiere hervor. m = Höhe in Metern für alles, was neben Tieren stimmen muss */
   const T = (L, u, t, h, id, um) => L.push({ x: B * u, y: wl + D * t, h: S * h, id, um }), M = (L, u, t, m, id, um) => { const x = B * u, y = L === vorn ? st.boden(x) + D * t : wl + D * t; L.push({ x, y, h: m * meter(st, y), id, um, ding: true }); };
   if (held) { T(mitte, -.02, .13, 196, "buche1"); T(mitte, .085, .15, 150, "birke", true); T(mitte, 1.01, .14, 206, "fichte1"); T(mitte, .925, .16, 186, "kiefer"); M(mitte, .03, .17, 1.5, "busch"); M(mitte, .13, .165, .9, "farn"); M(mitte, .97, .175, 1.9, "fichte3"); M(mitte, .875, .17, .8, "stein1"); M(mitte, .72, .035, 3, "hochsitz"); }
-  else { T(mitte, -.012, .16, 560, "buche1"); T(mitte, .045, .13, 430, "eiche"); T(mitte, .098, .165, 330, "birke", true); T(mitte, 1.012, .16, 590, "fichte1"); T(mitte, .955, .13, 470, "kiefer"); T(mitte, .915, .15, 372, "fichte2", true); T(mitte, .866, .12, 165, "fichte2");
+  else { T(mitte, -.012, .16, 560, "buche1"); T(mitte, .034, .13, 410, "eiche"); T(mitte, .078, .165, 300, "birke", true); T(mitte, 1.012, .16, 590, "fichte1"); T(mitte, .942, .155, 470, "kiefer"); T(mitte, .915, .15, 372, "fichte2", true); T(mitte, .866, .12, 165, "fichte2");
     M(mitte, .03, .17, 2.6, "hasel"); M(mitte, .10, .175, 1.5, "busch"); M(mitte, .165, .165, 1.1, "farn"); M(mitte, .185, .15, .8, "farn2"); M(mitte, .148, .18, .75, "stein1"); M(mitte, .985, .17, 3, "fichte3"); M(mitte, .93, .18, 1.6, "busch", true); M(mitte, .885, .17, 2.3, "fichte3", true); M(mitte, .842, .165, 1, "farn"); M(mitte, .775, .03, 5.4, "hochsitz"); }
   if (held) { M(vorn, .135, .05, .55, "stubben"); M(vorn, .055, .09, .9, "farn"); M(vorn, .90, .10, .82, "liegend"); M(vorn, .985, .16, .9, "farn2"); }
   else { M(vorn, .118, .10, .62, "stubben"); M(vorn, .038, .13, 1.15, "farn"); M(vorn, .082, .24, .85, "farn2"); M(vorn, .165, .20, .5, "stein2"); M(vorn, .888, .14, .92, "liegend"); M(vorn, .975, .24, 1.15, "farn"); M(vorn, .80, .22, .8, "farn2"); M(vorn, .945, .34, .6, "stein2", true); }
   for (const L of [hinten, mitte, vorn]) L.sort((a, b) => (a.r ?? 0) - (b.r ?? 0) || a.y - b.y);
   st.lichtung = { kante, hoehe, fern, hinten, mitte, vorn, luecke: LUECKE, fuss: wl + D * .185, offen };
   /* Kiefer, an der das Eichhörnchen hinauf- und hinunterläuft: linke Kante des Stamms, Höhe bis in die Krone */
-  { const k = mitte.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0155, y: k.y, oben: k.h * .70 }; }
+  { const k = mitte.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70 }; }
+  /* Kleiner Bach: kommt links aus dem Wald, schlängelt sich über die Lichtung und verschwindet hinter dem Hang vorn. st.weg heißt: Pflanzen und Vögel stehen nicht darin */
+  const lauf = t => B * (.345 - .11 * t + (held ? .085 * Math.sin(t * 9 + .9) : (.05 + .045 * t) * Math.sin(t * 11.2 + 1.2) + .016 * Math.sin(t * 27 + 2))), flach = held ? .34 : .26;   // flach: so stark ist der Boden verkürzt, quer laufende Strecken werden dadurch breit und niedrig
+  st.bach = st.weg = y => { const t = klemm((y - wl) / D), n = (lauf(t + .012) - lauf(t - .012)) / (D * .024); return { x: lauf(t) + S * 5 * (rausch(t * 23, 43) - .5), b: meter(st, y) * (.38 + .34 * weich(.02, .5, t)) * (1 + .5 * (rausch(t * 15, 41) - .5)) * Math.hypot(1, n * flach), t }; }; st.bach.von = wl + D * .035;
+  { let y = st.bach.von; while (y < hoch && y < st.boden(st.bach(y).x) + 10 * S) y += 2; st.bach.bis = y; }
   /* Sitzplätze: Stubben, liegender Stamm, Stein und Kanzel */
   const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id); st.sitze = [sitz(o("stubben"), 0, .86), sitz(o("liegend"), -1.9, .66), sitz(o("liegend"), -.6, .62), sitz(o("liegend"), 1.5, .55)];
 }

@@ -64,6 +64,9 @@ function* boden(st, neu, K, wi) {
   /* Waldboden unter den Bäumen */
   const erde = wi ? [206, 218, 234] : jahr === "herbst" ? [158, 110, 58] : [122, 108, 68]; for (const [u, a, k] of [[-.03, .27, .75], [1.03, .27, .75], [.12, .14, .35], [.88, .14, .35]]) schatten(x, B * u, wl + D * .16, B * a, D * .46, k * (wi ? .5 : 1), erde.join()); for (let i = 0; i < B; i += 14 * S) schatten(x, i, W.kante(i), 26 * S, (4 + 5 * W.offen(i / B)) * S, wi ? .12 : .30, wi ? "90,112,148" : "28,42,30");
   yield; const n = Math.min(5200, B * 2.6) * (wi ? .10 : 1); x.lineCap = "round"; for (let i = 0; i < n; i++) { const t = i / n, a = w() * B, y = wl + 4 * S + D * t ** 1.5, l = S * (1.4 + 10 * t ** 1.3) * (.6 + w() * .8), rand = W.offen(a / B); if (y < W.kante(a) + 2 || fbm(a / S / 46, y / S / 9 + 4, 2) < .28 + w() * .25 + .2 * rand ** 2 * (1 - t)) continue; x.strokeStyle = css(mix(rgb(K.halm), w() > .52 ? [246, 240, 196] : [46, 72, 48], w() * .55), .32 + .4 * t); x.lineWidth = .5 + t * .8; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + l * .05, y - l * .6, a + (w() - .45) * l * .7, y - l); x.stroke(); if (i % 260 === 0) yield; }
+  /* Bett des Bachs: feuchtes, ausgewaschenes Ufer. Wasser, Steine und Ufergras kommen in wasser() dazu */
+  { const e = wi ? [186, 200, 222] : jahr === "herbst" ? [104, 84, 54] : [92, 92, 58]; for (const [q, z, a] of [[9, 5, .10], [5.5, 4, .20], [2.6, 3, .45]]) { x.fillStyle = css(mix(e, bo, a > .4 ? .1 : .35), wi ? a * .8 : a); pfad(x, uferlinie(st, q * S, z)); x.fill(); } }
+  yield;
   /* Laub, das hinausgeweht ist */
   const F = LAUB[jahr].map(rgb), m = B * { fruehling: .5, sommer: .25, herbst: 1.7, winter: .02 }[jahr]; for (let i = 0; i < m; i++) { const a = w() * B, t = w() ** 1.3, y = wl + 5 * S + D * t; if (w() > .12 + W.offen(a / B) ** 1.5) continue; const g = S * (.6 + 1.9 * t); x.fillStyle = css(mix(F[Math.floor(w() * F.length)], [70, 54, 34], w() * .35), .8); x.beginPath(); x.ellipse(a, y, g, g * .45, w() - .5, 0, 7); x.fill(); } yield;
   /* Schattenwurf der Gruppen (Sonne von links) und Sonnenfleck */
@@ -71,10 +74,39 @@ function* boden(st, neu, K, wi) {
   x.globalCompositeOperation = "soft-light"; schatten(x, B * .50, wl + D * .34, B * .30, D * .36, wi ? .4 : .75, "255,244,190"); x.globalCompositeOperation = "source-over"; x.restore(); return { c, h: hh, y: o, dunst: [.16, 0], tiefe: .85, grund: true };
 }
 
+/* ---------- Bach ---------- */
+/* Umriss, rand Bildpunkte breiter als das Wasser, z wie unruhig */
+const uferlinie = (st, rand, z) => { const P = [], R = [], { von, bis } = st.bach; for (let y = von - rand * .35; y <= bis + 3; y += 1.5) { const b = st.bach(Math.max(y, von)), e = klemm((y - von + rand * .35) / (7 * st.s)) ** .5, j = z * st.s, w = b.b / 2 + rand; P.push([b.x - (w + j * (rausch(y / 4, 61) - .5)) * e, y]); R.push([b.x + (w + j * (rausch(y / 4, 67) - .5)) * e, y]); } return [...P, ...R.reverse()]; };
+const pfad = (c, P) => { c.beginPath(); P.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); };
+/* Wasser: flach gesehen spiegelt es hinten den dunklen Waldrand, nach vorn immer mehr Himmel. Darüber Steine und Gras, das über die Ufer hängt */
+function wasser(c, st) {
+  const { h, jahr, s: S } = st, K = KLEID[jahr], wi = jahr === "winter", li = st.ton.L, w = wuerfel(211), L = f => f.map((v, i) => v * Math.min(1, li[i] * .95 + .02)), himmel = mix(h.farben[0], h.farben[1], .45), baum = L(mix(rgb(TIEFE[jahr]), rgb(K.nadel[0]), .4)), P = uferlinie(st, 0, 1.6), { von, bis } = st.bach, H = bis - von; c.save(); pfad(c, P); c.clip();
+  const G = c.createLinearGradient(0, von, 0, bis); G.addColorStop(0, css(mix(baum, himmel, .42))); G.addColorStop(.4, css(mix(baum, himmel, .55))); G.addColorStop(1, css(mix(baum, himmel, .74))); c.fillStyle = G; c.fillRect(0, von - 6, st.breit, H + 14);
+  /* Spiegelungen: waagerechte dunkle und helle Flecken */
+  for (let i = 0; i < 90; i++) { const q = w(), y = von + H * q, b = st.bach(y), l = b.b * (.10 + .32 * w()), d = w() < .6; c.fillStyle = css(d ? baum : mix(himmel, [255, 255, 255], .35), d ? .30 : .26); c.beginPath(); c.ellipse(b.x + (w() - .5) * b.b, y, l, Math.max(.5, (.6 + 1.3 * q) * S * (.5 + w())), 0, 0, 7); c.fill(); }
+  /* Böschung: hinten liegt ihr Schatten auf dem Wasser */
+  c.lineJoin = "round"; c.translate(0, -.8 * S); for (const [b, a] of [[7, .16], [4, .22], [1.8, .4]]) { c.strokeStyle = css(L(wi ? [96, 118, 150] : [34, 40, 24]), a); c.lineWidth = b * S; pfad(c, P); c.stroke(); } c.restore();
+  if (wi) { c.save(); c.strokeStyle = css(L([240, 246, 253]), .9); c.lineWidth = 2.2 * S; c.lineJoin = "round"; pfad(c, uferlinie(st, .6 * S, 1.6)); c.stroke(); c.restore(); }
+  /* Steine in Gruppen */
+  const stein = (x, y, g) => { const k = 96 + w() * 62, F = L([k, k * .98, k * .92]); c.fillStyle = css(L([24, 30, 24]), .35); c.beginPath(); c.ellipse(x + g * .15, y + g * .18, g * 1.15, g * .45, 0, 0, 7); c.fill(); const V = c.createLinearGradient(x - g * .5, y - g * .7, x + g * .5, y + g * .3); V.addColorStop(0, css(mix(F, [255, 252, 240], .28 * (1 - h.nacht)))); V.addColorStop(1, css(mix(F, [20, 26, 24], .45))); c.fillStyle = V; c.beginPath(); c.moveTo(x - g, y + g * .12); c.bezierCurveTo(x - g * .95, y - g * .5, x - g * .3, y - g * .72, x + g * .15, y - g * .62); c.bezierCurveTo(x + g * .8, y - g * .5, x + g, y - g * .1, x + g * .95, y + g * .14); c.quadraticCurveTo(x, y + g * .42, x - g, y + g * .12); c.fill(); if (wi || w() < .5) { c.fillStyle = css(L(wi ? [246, 250, 255] : [104, 132, 70]), wi ? .95 : .55); c.beginPath(); c.ellipse(x - g * .05, y - g * .5, g * .6, g * .17, -.05, 0, 7); c.fill(); } };
+  const halm = (x, y, l) => { const f = L(mix(mix(rgb(K.boden), rgb(K.halm), w()), w() > .5 ? [226, 232, 170] : [38, 64, 40], .15 + w() * .45)); c.strokeStyle = css(f, .95); c.lineWidth = Math.max(.6, l * .085); c.beginPath(); c.moveTo(x, y + 1); c.quadraticCurveTo(x, y - l * .6, x + (w() - .5) * l * .9, y - l); c.stroke(); };
+  c.save(); c.lineCap = "round"; const Z = []; for (let y = von + 2; y < bis; y += .55) for (const v of [-1, 1]) { const b = st.bach(y), m = ORT.meter(st, y), n = rausch(y / 9 / S + v * 7, 71); if (w() < (wi ? .04 : .5) * (.35 + n)) Z.push([y, () => halm(b.x + v * (b.b * .5 + (w() * 1.6 - .25) * m * .07), y, m * (.10 + w() * .16) * (.6 + n * .7))]); if (w() < .10 && n > .56) Z.push([y, () => stein(b.x + v * b.b * (.47 + w() * .08), y, m * (.035 + .085 * w() ** 2))]); }
+  for (const [q, u] of [[.30, .1], [.56, -.22], [.60, .12], [.80, .25]]) { const y = von + H * q, b = st.bach(y); Z.push([y, () => stein(b.x + u * b.b, y, ORT.meter(st, y) * (.09 + .05 * w()))]); } Z.sort((a, b) => a[0] - b[0]).forEach(z => z[1]()); c.restore();
+}
+/* Strömung: feine helle Streifen ziehen mit */
+let zug = null;
+function stroemen(c, t, st) {
+  const { von, bis } = st.bach, H = bis - von, n = st.handy ? 16 : 34, F = mix(mix(st.h.farben[1], st.h.schein, .35), [255, 255, 255], .5 * (1 - st.h.nacht)); if (!zug) { const w = wuerfel(77); zug = Array.from({ length: 34 }, (_, i) => [i / 34, w(), w(), w()]); } c.save(); c.lineCap = "round"; c.strokeStyle = css(F);
+  for (const [p, a, b, d] of zug.slice(0, n)) { const q = (p + t / (26000 + 12000 * a)) % 1, y = von + H * (.03 + .93 * q), l = H * (.012 + .022 * d), o = (b - .5) * .72; c.globalAlpha = Math.sin(q * Math.PI) ** .5 * (.10 + .26 * a) * (.55 + .45 * Math.sin(t / 520 + p * 40)); c.lineWidth = Math.max(.5, (.5 + .9 * q) * st.s); c.beginPath(); for (let i = 0; i <= 5; i++) { const Y = y + l * i / 5, B = st.bach(Y), X = B.x + o * B.b; i ? c.lineTo(X, Y) : c.moveTo(X, Y); } c.stroke(); }
+  c.restore();
+}
+
 /* ---------- Licht: Strahlen durch die Kronen und Morgennebel ---------- */
 let strahl = null, nebel = null;
 function merken(t, e) { const c = leinwand(t.width, t.height); c.getContext("2d").drawImage(t, 0, 0); return { c, y: e.y, h: e.h, fuss: e.fuss }; }
-function fertig(st) {
+function fertig(st, la) {
+  /* Mondlicht liegt auf der Lichtung und streift den Waldrand */
+  { const m = st.h.nacht * st.mondhell * (st.zeit ? 1 : 0); if (m > .05 && !st.g.sonne) { const B = st.breit, D = st.hoch - st.wl; la.save(); la.beginPath(); la.moveTo(0, st.hoch); for (let i = 0; i <= B + 8; i += 8) la.lineTo(i, st.lichtung.kante(i)); la.lineTo(B, st.hoch); la.clip(); la.globalCompositeOperation = "screen"; schatten(la, B * .48, st.wl + D * .32, B * .42, D * .60, .26 * m, "104,140,170"); schatten(la, B * .46, st.wl + D * .26, B * .22, D * .30, .10 * m, "130,165,190"); la.restore(); } }
   strahl = nebel = null; const { h, g, breit: B, hoch, wl, s: S } = st; if (!st.zeit) return; const D = hoch - wl;
   const k = g.sonne ? weich(-1, 5, h.H) * (1 - weich(26, 48, h.H)) * (st.dunkel ? .25 : 1) * (st.jahr === "winter" ? .55 : 1) : 0;
   if (k > .04) { const q = .5, c = leinwand(B * q, hoch * q), x = c.getContext("2d"), w = wuerfel(tagNr(st.d) * 7 + 5), links = g.x < B * .5, F = mix(h.schein, [255, 246, 214], .5); x.scale(q, q); x.globalCompositeOperation = "lighter"; for (let i = 0; i < 9; i++) { const s = i / 8, X = links ? B * (-.04 + s * .40 + w() * .03) : B * (1.04 - s * .40 - w() * .03), Y = wl - S * (st.held ? 150 : 300) * (1 - s * .75), r = links ? 1 : -1, len = wl + D * (.25 + w() * .45), dx = r * (len - Y) * (.42 + s * .1), b = S * (10 + w() * 26), G = x.createLinearGradient(X, Y, X + dx, len), a = .15 * k * (.5 + w() * .6); G.addColorStop(0, css(F, 0)); G.addColorStop(.18, css(F, a)); G.addColorStop(.7, css(F, a * .55)); G.addColorStop(1, css(F, 0)); x.fillStyle = G; x.beginPath(); x.moveTo(X - b * .3, Y); x.lineTo(X + b * .3, Y); x.lineTo(X + dx + b * 1.5, len); x.lineTo(X + dx - b * 1.5, len); x.fill(); }
@@ -85,10 +117,10 @@ const tagNr = d => Math.floor(d / 864e5) % 1000;
 function weichzeichnen(c, n) { for (let i = 0; i < n; i++) { const k = leinwand(c.width / 2, c.height / 2), x = k.getContext("2d"); x.imageSmoothingQuality = "high"; x.drawImage(c, 0, 0, k.width, k.height); c = k; } return c; }
 /* Je Bild: Strahlen atmen, Nebel zieht. Beides liegt hinter den Tieren vorn und bleibt am Handy in der Landschaft */
 function bild(c, t, st, B) {
-  const { breit: W, hoch, wl, s: S } = st, D = hoch - wl; if (!B) t = 4000;
+  const { breit: W, hoch, wl, s: S } = st, D = hoch - wl; if (!B) t = 4000; stroemen(c, t, st);
   if (nebel) { for (const [y, h, v, k] of [[wl - 26 * S, 44 * S, 90000, .75], [wl - 6 * S, 34 * S, 60000, .55]]) { const u = t / v % 1; c.globalAlpha = nebel.k * k; c.drawImage(nebel.c, -u * W, y, W + 1, h); c.drawImage(nebel.c, W - u * W, y, W + 1, h); } c.globalAlpha = 1; }
   if (strahl) { c.save(); c.globalCompositeOperation = "screen"; c.globalAlpha = .78 + .22 * Math.sin(t / 5200); c.drawImage(strahl, 0, 0, W, hoch); c.restore(); }
 }
 const weg = () => { strahl = nebel = null; };
-return { bilder, ebenen, merken, fertig, bild, weg };
+return { bilder, ebenen, wasser, merken, fertig, bild, weg };
 })();

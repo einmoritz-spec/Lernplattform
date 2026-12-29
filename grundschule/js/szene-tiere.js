@@ -22,8 +22,8 @@ for (const a of Object.values(ART)) { a.m = [...a.j].map((v, i) => +v ? i + 1 : 
 /* Kleid nach Monat (0 = Januar). wer: m, w, k (Jungtier) */
 function bildname(id, wer, mo) {
   const wi = mo < 3 || mo > 9;
-  if (id === "reh") return wer === "k" ? "reh-kitz" : "reh" + (wer === "w" ? "-w" : "") + (mo < 4 || mo > 9 ? wer === "m" && mo > 1 && mo < 4 ? "-winter" : "-winter" : "");
-  if (id === "hirsch") return wer === "k" ? "hirsch-jung" : wer === "w" ? "hirsch-w" + (wi || mo === 3 ? "-winter" : "") : mo > 2 && mo < 7 ? "hirsch-bast" : mo === 7 ? "hirsch" : "hirsch-winter";
+  if (id === "reh") return wer === "k" ? "reh-kitz" : "reh" + (wer === "w" ? "-w" : "") + (mo < 4 || mo > 9 ? "-winter" : "");
+  if (id === "hirsch") return wer === "k" ? "hirsch-jung" : wer === "w" ? "hirsch-w" + (wi || mo === 3 || mo === 9 ? "-winter" : "") : mo > 2 && mo < 7 ? "hirsch-bast" : mo === 7 || mo === 8 ? "hirsch" : "hirsch-winter";
   if (id === "wildschwein") return wer === "k" ? "wildschwein-jung" : "wildschwein" + (wer === "w" ? "-w" : "") + (mo > 3 && mo < 9 ? "-sommer" : "");
   if (id === "fuchs") return wer === "k" ? "fuchs-jung" : "fuchs" + (wi ? "-winter" : "");
   if (id === "eichhoernchen") return wer === "d" ? "eichhoernchen-dunkel" : "eichhoernchen" + (wi ? "-winter" : "");
@@ -40,8 +40,8 @@ function gruppe(id, r, mo, n) {
 const TEMPO = { schritt: { reh: 1.15, hirsch: 1.45, wildschwein: .95, fuchs: .85, dachs: .72, igel: .5 }, trab: .62, sprung: { hase: .52, eichhoernchen: .36, marder: .46 }, klettern: .34 };   // Sekunden je Umlauf
 
 /* ---------- Zustand ---------- */
-let IDX = null, holt = null, st = null, T = 0, basis = 0, stand = 0, sicht = [], schluessel = "", letzter = null, zuletzt = 0; const blaetter = new Map(), auftritte = new Map();
-const index = () => holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); }).catch(() => { setTimeout(() => holt = null, 30000); });
+let pflanzen = { t: -1e9, l: [] }, IDX = null, holt = null, st = null, T = 0, basis = 0, stand = 0, sicht = [], schluessel = "", letzter = null, zuletzt = 0, fehlt = false; const blaetter = new Map(), auftritte = new Map();
+const index = () => holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); }).catch(() => { fehlt = true; setTimeout(() => holt = null, 30000); });
 function blatt(n) { let b = blaetter.get(n); if (b) return b; b = { img: new Image(), da: 0 }; blaetter.set(n, b); b.img.src = `${PFAD}${n}.webp?${IDX[n].s}`; b.img.decode().then(() => { b.da = performance.now(); Szene.rege?.(); }).catch(() => setTimeout(() => blaetter.delete(n), 30000)); return b; }
 const wurf = (...a) => { let h = 2166136261; for (const c of a.join("|")) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 0x85EBCA6B); h ^= h >>> 13; return wuerfel((h >>> 0) % 2147483646 + 1); };
 const laenge = cm => 70 * (cm / 55) ** (cm < 55 ? .8 : .62), tiefe = y => { const f = klemm((y - st.wl) / (st.hoch - st.wl)); return st.held ? (.38 + .6 * f) * (st.handy ? .74 : 1) : (.28 + .7 * f) * Math.max(1, st.s) ** .6 * (st.handy ? .8 : 1); };
@@ -62,9 +62,11 @@ function auftritt(k, n) {
 /* ---------- Ablauf ---------- */
 /* Rastplätze der Gruppe: Zeiten und Orte. Rein und raus geht es hinter den Baumgruppen am Rand */
 function wegplan(r, id, k) {
-  const B = st.breit, D = st.hoch - st.wl, links = r() < .5, raus = r() < .65 ? links : !links, n = 5 + Math.floor(r() * 3), P = [], klein = ART[id].klein, hinten = r() < .35;
+  const klein = ART[id].klein, B = st.breit, D = st.hoch - st.wl, links = r() < .5 && !klein, raus = klein ? false : r() < .65 ? links : !links, n = 5 + Math.floor(r() * 3), P = [], hinten = r() < .35;
   let x = links ? .26 : .74; for (let i = 0; i < n; i++) { const vorn = Math.min((st.boden(x * B) - st.wl) / D - .06, st.held ? .42 : .72), t = klein ? misch(.34, vorn, .35 + .6 * r()) : misch(.13, Math.max(.2, vorn * .92), hinten ? r() * .4 : .25 + .7 * r()); P.push({ x: x * B, y: st.wl + D * Math.min(t, vorn) }); x = klemm(x + (r() - .5) * (st.handy ? .5 : .36), st.handy ? .24 : .25, st.handy ? .76 : .74); }
-  const zeiten = [], ende = DAUER - 60; let t = 40 + r() * 20; for (let i = 0; i < n; i++) { zeiten.push(t); t += (ende - 50) / n * (.75 + .5 * r()); } const f = (ende - 40) / t; return { P, zeiten: zeiten.map(z => z * Math.min(1, f)), ende, links, raus };
+  const zeiten = [], ende = DAUER - 60; let t = 40 + r() * 20; for (let i = 0; i < n; i++) { zeiten.push(t); t += (ende - 50) / n * (.75 + .5 * r()); } const f = (ende - 40) / t; /* Nur manchmal führt der Weg an den Bach, dann einmal */
+  const trink = r() < (id === "eichhoernchen" ? .3 : .5) ? 1 + Math.floor(r() * (n - 2)) : -1; if (trink > 0) P[trink] = { x: st.bach(P[trink].y).x + B * .07 * (klein || P[trink].x > st.bach(P[trink].y).x ? 1 : -1), y: P[trink].y };
+  return { P, trink, zeiten: zeiten.map(z => z * Math.min(1, f)), ende, links, raus };
 }
 /* Bilder einer Haltung samt Zwischenbildern, vom Ausgang her */
 const folge = (m, z) => { const L = []; for (let i = 1; m.I.f[z + "~" + i]; i++) L.push(z + "~" + i); return [m.I.v[z] || "ruhe", ...L, z]; };
@@ -80,9 +82,9 @@ function drehbuch(m, W, alle, mo) {
   const gangart = weit => I.gang.sprung ? "sprung" : weit && I.gang.trab ? "trab" : "schritt";
   /* Gehen ohne Rutschen: Die Bilder folgen dem zurückgelegten Weg */
   const gehe = (zx, zy, g = gangart(false), tempo = 1) => {
-    const dx = zx - x, dy = zy - y; if (Math.hypot(dx, dy) < 5) return; if (Math.abs(dx) > 3) dreh(dx > 0); zu("ruhe"); const [n, cm] = I.gang[g], X = x, Y = y, R = re, um = cm * (proCm(m, y) + proCm(m, zy)) / 2, lang = Math.hypot(dx, dy * 1.6), z0 = TEMPO[g][id] ?? (typeof TEMPO[g] === "number" ? TEMPO[g] : .8), sek = z0 * (kind ? .72 : 1) / tempo, u0 = Math.max(1, Math.round(lang / um)), d = u0 * sek, sprung = g === "sprung";
-    stueck(d, u => { const q = klemm(u / d), p = q * u0, f = p % 1 * n, i = Math.floor(f), ein = Math.min(1, u / .18, (d - u) / .18); return { x: X + dx * q, y: Y + dy * q, re: R, b: ein < .5 ? "ruhe" : g + i % n, b2: ein < .5 ? null : g + (i + 1) % n, m: f - i, hoch: sprung ? 0 : 0, geht: true }; }); x = zx; y = zy; };
-  const nah = (dx, dy = 0) => { const zx = klemm(x + dx, st.breit * .2, st.breit * .8); gehe(zx, klemm(y + dy, st.wl + D * .1, st.boden(zx) - 8 * st.s)); };
+    const dx = zx - x, dy = zy - y; if (Math.hypot(dx, dy) < 5) return; if (Math.abs(dx) > 3) dreh(dx > 0); zu("ruhe"); const [n, cm] = I.gang[g], X = x, Y = y, R = re, um = cm * (proCm(m, y) + proCm(m, zy)) / 2, lang = Math.hypot(dx, dy * 1.6), z0 = TEMPO[g][id] ?? (typeof TEMPO[g] === "number" ? TEMPO[g] : .8), sek = z0 * (kind ? .72 : 1) / tempo, u0 = Math.max(1, Math.round(lang / um)), d = u0 * sek;
+    stueck(d, u => { const q = klemm(u / d), p = q * u0, f = p % 1 * n, i = Math.floor(f), ein = Math.min(1, u / .18, (d - u) / .18); return { x: X + dx * q, y: Y + dy * q, re: R, b: ein < .5 ? "ruhe" : g + i % n, b2: ein < .5 ? null : g + (i + 1) % n, m: f - i, geht: true, a: u }; }); x = zx; y = zy; };
+  const nah = (dx, dy = 0) => { const zx = klemm(x + dx, st.breit * .2, st.breit * .8); const zy = klemm(y + dy, st.wl + D * .1, st.boden(zx) - 8 * st.s); gehe(trocken(zx, zy), zy); };
   const w = (...l) => { let s = l.reduce((a, q) => a + q[0], 0) * r(); for (const [g, f] of l) if ((s -= g) <= 0) return f(); };
   /* Was ein Tier an seinem Platz macht, bis zur Zeit e */
   const guck = () => { zu("gucken"); halte(1.2 + r() * 3); zu("ruhe"); }, schritte = s => nah((r() < .75 ? re ? 1 : -1 : re ? -1 : 1) * laenge(A.cm) * tiefe(y) * (s + r() * s));
@@ -102,16 +104,23 @@ function drehbuch(m, W, alle, mo) {
     { const X2 = x, z = "schnueffeln"; stueck(.3, u => ({ x: X2, y: Y, re: R, b: "maus4", b2: z, m: klemm(u / .3) })); hal = z; halte(1 + r() * 2); zu("ruhe"); }
   }
   /* Platz in der Gruppe: neben- und hintereinander, Jungtiere nah bei der Mutter */
-  const L0 = laenge(A.cm), seite = m.i % 2 ? -1 : 1, rang = Math.ceil(m.i / 2), versatz = q => ({ dx: m.i ? seite * L0 * tiefe(q.y) * (kind ? .62 + .5 * (rang - 1) : 1.25 * rang) * (.9 + .25 * r()) : 0, dy: m.i ? (kind ? D * .05 * (m.i % 3 ? 1 : -.6) : -seite * D * (.05 + .05 * r())) : 0 }), ziel = q => { const v = versatz(q), X = klemm(q.x + v.dx, st.breit * .19, st.breit * .81); return [X, klemm(q.y + v.dy, st.wl + D * .09, st.boden(X) - 9 * st.s)]; };
+  const L0 = laenge(A.cm), seite = m.i % 2 ? -1 : 1, rang = Math.ceil(m.i / 2), versatz = q => ({ dx: m.i ? seite * L0 * tiefe(q.y) * (kind ? .62 + .5 * (rang - 1) : 1.25 * rang) * (.9 + .25 * r()) : 0, dy: m.i ? (kind ? D * .05 * (m.i % 3 ? 1 : -.6) : -seite * D * (.05 + .05 * r())) : 0 }), ziel = q => { const v = versatz(q), X = klemm(q.x + v.dx, st.breit * .19, st.breit * .81); const Y = klemm(q.y + v.dy, st.wl + D * .09, st.boden(X) - 9 * st.s); return [trocken(X, Y), Y]; };
+  /* niemand bleibt im Bach stehen, kleine Tiere bleiben auf ihrer Seite */
+  const trocken = (X, Y) => { const b = st.bach(Y), w = b.b * .5 + L0 * tiefe(Y) * .62; return A.klein ? Math.max(X, b.x + w) : Math.abs(X - b.x) < w ? b.x + (X < b.x ? -w : w) : X; };
   const rand = links => { const tr = st.lichtung.kletterbaum; if (id === "eichhoernchen" && tr) return null; return [links ? -L0 * 1.3 - m.i * L0 * .6 : st.breit + L0 * 1.3 + m.i * L0 * .6, st.wl + D * (.10 + .05 * ((m.i * .37 + .2) % 1))]; };
   const baum = id === "eichhoernchen" && st.lichtung.kletterbaum;
   /* Am Stamm: das Bild steht senkrecht, die Füße zum Holz. Oben verschwindet es in der Krone */
-  const klettere = auf => { const [n, cm] = I.gang.klettern, k = proCm(m, baum.y), h = baum.oben, um = cm * k * 1.6, z = h / um, d = z * .30, X = baum.x, Y = baum.y; re = auf; stueck(d, u => { const q = klemm(u / d), p = auf ? q : 1 - q, f = q * z % 1 * n, i = Math.floor(f); return { x: X - 1, y: Y - 6 * k - p * h, re: auf, b: "klettern" + i, b2: "klettern" + (i + 1) % n, m: f - i, rot: -Math.PI / 2, stamm: Y }; }); x = X - 8 * k; y = Y + 1; re = false; hal = "ruhe"; };
+  const klettere = auf => { const [n, cm] = I.gang.klettern, k = proCm(m, baum.y), h = baum.oben, um = cm * k * 1.6, z = h / um, d = z * .30, X = baum.x, Y = baum.y; re = auf; stueck(d, u => { const q = klemm(u / d), p = auf ? q : 1 - q, f = q * z % 1 * n, i = Math.floor(f); return { x: X, y: Y - 6 * k - p * h, re: auf, b: "klettern" + i, b2: "klettern" + (i + 1) % n, m: f - i, rot: -Math.PI / 2, stamm: Y, krone: klemm((1 - p) / .10) }; }); x = X - 8 * k; y = Y + 1; re = false; hal = "ruhe"; };
   if (baum) { t = 6 + r() * 20; klettere(false); } else { [x, y] = rand(W.links); re = W.links; t = m.i * 1.3 + r(); }
+  const bach = st.bach, durst = W.trink;
+  /* Trinken: ans Ufer, Schnauze ans Wasser, zwischendurch sichern */
+  const saufe = () => { const y0 = klemm(W.P[durst].y + D * .055 * (m.i % 2 ? m.i : -m.i), bach.von + D * .06, st.boden(bach(W.P[durst].y).x) - 12 * st.s), b = bach(y0), v = A.klein || x > b.x ? 1 : -1, z = { reh: "aesen", hirsch: "aesen", wildschwein: "wuehlen", hase: "fressen" }[id] || "schnueffeln", f = I.f[z]; if (!f) return; const vor = (f[2] - f[4]) / I.q * proCm(m, y0), X = b.x + v * (b.b * .5 + vor * .86), S0 = b.x + v * (b.b * .5 - vor * .10);
+    gehe(X, y0); dreh(v < 0); for (let i = 0, n = 2 + Math.floor(r() * 2); i < n; i++) { zu(z); const d = 5 + r() * 7, a = t; halte(d); const q = S.at(-1), alt = q.z; q.z = u => ({ ...alt(u), trinkt: { x: S0, y: y0, u } }); zu("ruhe"); if (I.f.wachsam && r() < .5) { zu("wachsam"); halte(1.5 + r() * 2.5); zu("ruhe"); } else guck(); } };
   /* erst hinter der Gruppe bis ins Freie, dann zum Platz */
   if (!baum) gehe(st.breit * (W.links ? .20 : .80), y, gangart(!m.i && r() < .3));
   for (let i = 0; i < W.P.length; i++) {
     const [zx, zy] = ziel(W.P[i]), los = W.zeiten[i] + m.i * (.6 + r() * 1.6); if (i) while (t < los) TUN[A.tun](); zu("ruhe"); gehe(zx, zy, gangart(Math.abs(zx - x) > st.breit * .3)); if (m.i && r() < .5) dreh(r() < .5);
+    if (i === durst) saufe();
     /* lange Ruhe: hinlegen */
     const bis = i + 1 < W.P.length ? W.zeiten[i + 1] : W.ende; if (I.f.liegen && bis - t > 70 && r() < (kind ? .4 : .22)) { zu("liegen"); halte(Math.min(bis - t - 12, 45 + r() * 60)); zu("ruhe"); }
   }
@@ -125,27 +134,34 @@ function bildchen(m, z, k, d) {
   const b = m.blatt, F = m.I.f, f = F[z.b] || F.ruhe, g = z.b2 && z.m > .02 && F[z.b2], l = Math.max(f[4], g ? g[4] : 0) + 2, o = Math.max(f[5], g ? g[5] : 0) + 2, B = l + Math.max(f[2] - f[4], g ? g[2] - g[4] : 0) + 2, H = o + Math.max(f[3] - f[5], g ? g[3] - g[5] : 0) + 2, q = k * d, w = Math.ceil(B * q), h = Math.ceil(H * q);
   const key = [z.b, z.b2, g ? Math.round(z.m * 12) : 0, w, h, bauen.licht].join(); if (m.key === key) return m.klein; m.key = key; const c = m.leinwand ||= leinwand(1, 1); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } const x = c.getContext("2d"); x.globalCompositeOperation = "copy"; x.imageSmoothingQuality = "high"; const male = (f, a) => { x.globalAlpha = a; x.drawImage(b.img, f[0], f[1], f[2], f[3], (l - f[4]) * q, (o - f[5]) * q, f[2] * q, f[3] * q); };
   if (g) { const a = Math.round(z.m * 12) / 12; male(f, a < .5 ? 1 : 2 - 2 * a); x.globalCompositeOperation = a < .5 ? "source-over" : "destination-over"; male(g, a < .5 ? 2 * a : 1); } else male(f, 1);
-  x.globalAlpha = 1; x.globalCompositeOperation = "source-atop"; const li = st.h.licht, mi = (li[0] + li[1] + li[2]) / 3; if (mi < .98) { x.globalCompositeOperation = "multiply"; const v = m.tmp ||= leinwand(1, 1); v.width = w; v.height = h; const y = v.getContext("2d"); y.drawImage(c, 0, 0); x.fillStyle = `rgb(${li.map(q => Math.round(255 * Math.min(1, q * .94 + .05)))})`; x.fillRect(0, 0, w, h); x.globalCompositeOperation = "destination-in"; x.drawImage(v, 0, 0); }
+  x.globalAlpha = 1; x.globalCompositeOperation = "source-atop"; const li = st.h.licht, mi = (li[0] + li[1] + li[2]) / 3; if (mi < .98) { x.globalCompositeOperation = "multiply"; const v = m.tmp ||= leinwand(1, 1); v.width = w; v.height = h; const y = v.getContext("2d"); y.drawImage(c, 0, 0); x.globalCompositeOperation = "source-over"; for (let i = 0; i < 3; i++) x.drawImage(c, 0, 0); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${li.map(q => Math.round(255 * Math.min(1, q * .94 + .05)))})`; x.fillRect(0, 0, w, h); x.globalCompositeOperation = "destination-in"; x.drawImage(v, 0, 0); }
   return m.klein = { c, l: l * k, o: o * k, b: w / d, h: h / d };
 }
 function male(c, m, z) {
   m.blatt = blatt(m.name); if (!m.blatt.da) return; const cm = proCm(m, z.stamm ?? z.y), k = cm / m.I.q, d = Math.min(2, devicePixelRatio || 1), p = bildchen(m, z, k, d), ein = klemm((performance.now() - m.blatt.da) / 700), s = tiefe(z.y), wi = st.jahr === "winter", X = z.x, Y = z.y - (z.hoch || 0), lang = m.I.w * cm;
   c.save(); if (!z.rot) { c.globalAlpha = ein * (z.hoch ? .16 : .30) * (1 - st.dunkelheit * .5); c.translate(X + lang * .06, z.y + .5); c.scale(1, .16); const G = c.createRadialGradient(0, 0, 0, 0, 0, lang * .62); G.addColorStop(0, wi ? "rgba(52,72,108,1)" : "rgba(16,28,18,1)"); G.addColorStop(.6, wi ? "rgba(52,72,108,.5)" : "rgba(16,28,18,.5)"); G.addColorStop(1, "rgba(16,28,18,0)"); c.fillStyle = G; c.fillRect(-lang, -lang, lang * 2, lang * 2); c.setTransform(c.getTransform().scale(1, 1 / .16)); c.translate(-X - lang * .06, -z.y - .5); }
-  c.globalAlpha = ein; c.translate(X, Y); if (z.rot) c.rotate(z.rot); c.scale(z.re ? 1 : -1, 1); c.drawImage(p.c, -p.l, -p.o, p.b, p.h); c.restore();
+  c.globalAlpha = ein * (z.krone ?? 1); c.translate(X, Y); if (z.rot) c.rotate(z.rot); c.scale(z.re ? 1 : -1, 1); c.drawImage(p.c, -p.l, -p.o, p.b, p.h); c.restore();
   const h = z.rot ? { x0: X - p.o, x1: X + 4, y0: Y - p.b * .6, y1: Y + p.b * .6 } : { x0: X - (z.re ? p.l : p.b - p.l), y0: Y - p.o, y1: Y - p.o + p.h }; h.x1 ??= h.x0 + p.b;
-  if (!z.rot && !z.hoch) halme(c, m, z, lang, s, ein); verdecken(c, h, z.stamm ?? z.y);
+  const bach = st.bach(z.y), nass = !z.rot && Math.abs(z.x - bach.x) < bach.b * .5 + lang * .3; if (z.trinkt) kreise(c, z.trinkt.x, z.trinkt.y, z.trinkt.u, s * (.5 + m.A.cm / 160)); else if (nass && z.geht) kreise(c, klemm(z.x, bach.x - bach.b * .3, bach.x + bach.b * .3), z.y, z.a || 0, s * .8);
+  if (!z.rot && !z.hoch && !nass) halme(c, m, z, lang, s, ein); verdecken(c, h, z.stamm ?? z.y, z.stamm);
   if (h.x1 > 4 && h.x0 < st.breit - 4) sicht.push({ m, z, k, id: m.id, f: m.wer === "d" ? "" : m.wer, ...h, bild: F0(m, z) });
 }
 const F0 = (m, z) => m.I.f[z.b] || m.I.f.ruhe;
+/* Kreise auf dem Wasser */
+function kreise(c, x, y, u, g) { c.save(); c.strokeStyle = `rgb(${st.h.licht.map(v => Math.round(235 * Math.min(1, v * .9 + .12)))})`; for (let i = 0; i < 3; i++) { const q = (u / 1.5 + i / 3) % 1; c.globalAlpha = .5 * (1 - q) * klemm(u * 2); c.lineWidth = 1.1 * (1 - q * .5); c.beginPath(); c.ellipse(x, y, (2 + 13 * q) * g, (.7 + 4.2 * q) * g, 0, 0, 7); c.stroke(); } c.restore(); }
 /* Halme vor den Füßen, damit das Tier im Gras steht. Beim Gehen fest am Boden */
 function halme(c, m, z, lang, s, ein) {
   const wi = st.jahr === "winter", li = st.h.licht, F = (wi ? [232, 239, 248] : st.jahr === "herbst" ? [150, 140, 82] : [116, 144, 82]).map((v, i) => v * (li[i] * .88 + .08)), n = 5.5 * s, a = Math.floor((z.x - lang * .55) / n), e = Math.ceil((z.x + lang * .55) / n); c.save(); c.lineCap = "round"; for (let i = a; i <= e; i++) { const r = wurf(i, Math.round(z.y / 9)), x = (i + r()) * n, u = Math.abs(x - z.x) / (lang * .55), h = (2 + r() ** 2 * 7) * s * (wi ? .45 : 1), g = .8 + r() * .4; if (r() < .25) continue; c.globalAlpha = ein * klemm(3 - 3 * u) * .95; c.strokeStyle = `rgb(${F.map(v => Math.round(v * g))})`; c.lineWidth = .7 + s * .6; c.beginPath(); c.moveTo(x, z.y + 2.2 * s); c.quadraticCurveTo(x, z.y - h * .4, x + (r() - .5) * h * .8, z.y - h); c.stroke(); } c.restore();
 }
 /* Baumgruppen, Hang und Pflanzen, die näher sind, liegen über dem Tier */
-function verdecken(c, h, y) {
+function verdecken(c, h, y, stamm) {
   const x = Math.max(0, Math.floor(h.x0 - 3)), w = Math.min(st.breit, Math.ceil(h.x1 + 3)) - x, o = Math.max(0, Math.floor(h.y0 - 3)), u = Math.min(st.hoch, Math.ceil(h.y1 + 8)); if (w <= 0 || u <= o) return;
   const lege = (e, H) => { const q = e.c.width / st.breit, a = Math.max(o, e.y), b = Math.min(u, e.y + H); if (b > a) c.drawImage(e.c, x * q, (a - e.y) * q, w * q, (b - a) * q, x, a, w, b - a); };
-  for (const e of st.schichten || []) if (e.fuss > y) lege(e, e.h); if (st.vorn) lege(st.vorn, st.hoch - st.vorn.y); const p = document.querySelector("#szHimmel .sz-pf"); if (p?.width) lege({ c: p, y: 0 }, st.hoch);
+  if (stamm) { /* am Stamm: nur unten hinter Busch und Gras, oben verschwindet es in der Krone */ const t = Math.max(o, y - 46 * st.s), q = st.schichten?.[0]; if (q && u > t) { const k = q.c.width / st.breit; c.drawImage(q.c, x * k, (t - q.y) * k, w * k, (u - t) * k, x, t, w, u - t); } return; }
+  for (const e of st.schichten || []) if (e.fuss > y) lege(e, e.h); if (st.vorn) lege(st.vorn, st.hoch - st.vorn.y); const p = document.querySelector("#szHimmel .sz-pf"); if (!p?.width) return;
+  /* nur Pflanzen, deren Fuß näher ist als der des Tiers */
+  if (performance.now() - pflanzen.t > 4000) pflanzen = { t: performance.now(), l: window.SzPflanzen?.liste?.() || [] }; const q = p.width / st.breit;
+  for (const b of pflanzen.l) { const r = Math.max(12, b.h * .8), a = Math.max(x, b.x - r), e = Math.min(x + w, b.x + r), v = Math.max(o, b.y - b.h * 1.3), z = Math.min(u, b.y + 5); if (b.y > y && e > a && z > v) c.drawImage(p, a * q, v * q, (e - a) * q, (z - v) * q, a, v, e - a, z - v); }
 }
 
 /* ---------- Einhängen ---------- */
@@ -157,10 +173,12 @@ const kanaele = () => KANAL.filter(k => !(st.handy && k.handy === 0) && !(k.ab &
 function jetztDa() { const l = []; for (const k of kanaele()) { const n = Math.floor((T / 1000 - k.v) / DAUER); for (const x of [n - 1, n]) { if (x < n && !auftritte.has(k.n + ":" + x)) continue; const b = auftritt(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { const z = lage(m, u); if (z) l.push([m, z]); } } } return l; }
 function bild(c, dt, t, s, B) {
   sicht = []; st = s; if (!an() || !IDX) return; T = uhr(t, B); zuletzt = performance.now(); const l = jetztDa().sort((a, b) => (a[1].stamm ?? a[1].y) - (b[1].stamm ?? b[1].y)); for (const [m, z] of l) male(c, m, z);
-  for (const [n, b] of blaetter) if (blaetter.size > 7 && !l.some(([m]) => m.name === n)) { blaetter.delete(n); break; }
+  for (const [n] of blaetter) if (blaetter.size > 7 && !l.some(([m]) => m.name === n)) { blaetter.delete(n); break; }
 }
 /* So viele Tiere sind im Fenster um ms da, damit es mit den Vögeln nicht zu voll wird */
-const anzahl = ms => { if (!an() || !IDX) return 0; let s = 0; for (const k of kanaele()) s += Math.min(3, auftritt(k, Math.floor((ms / 1000 - k.v) / DAUER)).M.length); return s; };
+const anzahl = ms => { if (!an() || !IDX) return 0; const z = ms => { let s = 0; for (const k of kanaele()) s += Math.min(2, auftritt(k, Math.floor((ms / 1000 - k.v) / DAUER)).M.length); return s; }; return Math.max(z(ms), z(ms + 1190000)); };
+/* erst wenn das feststeht, dürfen die Vögel geplant werden (oder die Säugetiere fehlen ganz) */
+const bereit = () => !an() || !!IDX || fehlt;
 
 /* ---------- Sammlung ---------- */
 function treffer(x, y, r = 8) {
@@ -174,5 +192,5 @@ async function portraet(ziel, id, f) {
   const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .88 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
 }
 window.Sammlung?.quelle?.("tier", { ART, treffer, portraet });
-return { ART, bauen, bild, weg: () => { st = null; sicht = []; }, anzahl, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, DAUER, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
+return { ART, bauen, bild, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, DAUER, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
 })();
