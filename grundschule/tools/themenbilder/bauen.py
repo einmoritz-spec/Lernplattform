@@ -5,17 +5,21 @@
   python3 tools/themenbilder/bauen.py --stand           was je Fach noch fehlt
   … --nur-bilder                                        Liste in js/themenbilder.js nicht anfassen (mehrere zeichnen gleichzeitig)
 "gestalten" ist kein Fach, sondern der Bereich „Unterricht gestalten“: Kennungen in gestalten_ids.py.
+"referendariat" ebenso: acht Stationen, Kennungen in referendariat.py.
 Braucht fonttools und brotli. Stilregeln: plan/THEMENBILDER.md"""
 import importlib, json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kit
-FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "gestalten"]
+FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken", "gestalten", "referendariat"]
 THEMEN = json.loads((kit.GS / "daten" / "index.json").read_text(encoding="utf-8"))
 BILDER = {}
 def kennungen(fach):
     if fach == "gestalten":
         from gestalten_ids import IDS
+        return IDS
+    if fach == "referendariat":
+        from referendariat import IDS
         return IDS
     return [t["id"] for t in THEMEN if t["fach"] == fach]
 

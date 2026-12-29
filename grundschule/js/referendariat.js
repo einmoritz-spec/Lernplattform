@@ -22,17 +22,12 @@
     weiter: svg('<path d="M9 5l7 7-7 7"/>'),
     haken: svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),
     kopie: svg('<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/>'),
-    bewerbung: svg('<path d="M3.5 7.5l8.5 6 8.5-6"/><rect x="3" y="5" width="18" height="14" rx="2"/>'),
-    ausbildung: svg('<path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v5c2.8 2.2 7.2 2.2 10 0v-5M21 9v5"/>'),
-    besuch: svg('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l1.5-4M16 20l-1.5-4M7.5 8.5h6M7.5 11.5h4"/>'),
-    entwurf: svg(DOK + '<path d="M8.5 12h7M8.5 15h7M8.5 18h4"/>'),
-    lehrprobe: svg('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4M9 14.5l2.2 2.2 4-4"/>'),
-    pruefung: svg('<circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5M9.8 9l1.6 1.6 2.9-2.9"/>'),
-    muendlich: svg('<path d="M20 4H4v12h4v4l5-4h7z"/><path d="M8 8.5h8M8 11.5h5"/>'),
-    unterlagen: svg('<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2.5h8.5A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18z"/>'),
   };
   const NAV = [["", "Überblick"], ["bewerbung", "Bewerbung"], ["ausbildung", "Ausbildung"], ["besuch", "Unterrichtsbesuch"], ["entwurf", "Entwurf"], ["lehrprobe", "Lehrprobe"],
     ["pruefung", "Praktische Prüfung"], ["muendlich", "Mündliche Prüfung"], ["unterlagen", "Unterlagen"]];
+  /* Farbe je Station (Karte, Seite, Fahrplan), Bild: bilder/themen/referendariat/<id>.svg */
+  const FARBE = { bewerbung: "#a86c00", ausbildung: "#c4532f", besuch: "#2c7d56", entwurf: "#2c5fb5", lehrprobe: "#b3323a", pruefung: "#0f7a80", muendlich: "#8a4a9e", unterlagen: "#4b6186" };
+  const GRUPPEN = [["Ankommen", ["bewerbung", "ausbildung"]], ["Unterricht planen und zeigen", ["besuch", "entwurf"]], ["Lehrproben und Prüfungen", ["lehrprobe", "pruefung", "muendlich"]], ["Nachschlagen", ["unterlagen"]]];
   const ALT = { planung: "unterlagen", fach: "unterlagen", grundlagen: "unterlagen" };   // Adressen aus der alten Gliederung
   const TERMIN_NAMEN = { blp: "Tag der Lehrprobe", plp1: "1. Prüfungslehrprobe", plp2: "2. Prüfungslehrprobe", mp: "Mündliche Prüfung" };
   const NOTEN = ["", "sehr gut", "gut", "befriedigend", "ausreichend", "mangelhaft", "ungenügend"];
@@ -112,7 +107,28 @@
   };
   const kasten = (id, an, name) => `<button type="button" class="rf-haken" role="checkbox" aria-checked="${!!an}" aria-label="${esc(name)}" data-an="${esc(id)}">${SVG.haken}</button>`;
   const suchfeld = (wert, platz) => `<label class="rf-such">${SVG.lupe}<input type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-label="${platz}" placeholder="${platz}" value="${esc(wert || "")}"></label>`;
-  const kopfzeile = (titel, satz, rechts = "") => `<header class="rf-kopf"><div><h1>${esc(titel)}</h1><p>${esc(satz)}</p></div>${rechts}</header>`;
+  /* art: "" breites Bild, "q" kleiner Ausschnitt, "karte" am Handy der Ausschnitt */
+  const bild = (id, art = "") => { const il = window.Themenbild?.von({ fach: "referendariat", id }); return !il ? "" : art === "karte" ? `<picture><source media="(max-width:700px)" srcset="${il.q}"><img src="${il.src}" alt=""></picture>` : `<img src="${art === "q" ? il.q : il.src}" alt=""${art === "q" ? ' loading="lazy"' : ""}>`; };
+  const farbe = id => `style="--k:${FARBE[id]}"`;
+  const bildkopf = (id, innen, klasse = "") => `<header class="gk rf-f ${klasse}" ${farbe(id)}><div class="gk-text">${innen}</div><div class="gk-bild il">${bild(id)}</div></header>`;
+  const balken = (n, von) => `<span class="rf-balken"><i style="width:${100 * n / von}%"></i></span>`;
+  const stationskopf = (id, satz, mehr = "") => bildkopf(id, `<h1>${esc(NAV.find(n => n[0] === id)[1])}</h1><p>${esc(satz)}</p>${mehr}`);
+  /* Kennungen der Schritte zum Abhaken; was regelmäßig wiederkehrt (immer), zählt nicht mit */
+  const kennungen = id => id === "entwurf" ? W.entwurf.teile.map(t => "entwurf/" + t.id) : (W.stationen.find(s => s.id === id)?.schritte || []).filter(s => !s.immer).map(s => `${id}/${s.id}`);
+  /* Stand im Seitenkopf und „Jetzt dran“ am ersten offenen Schritt, sobald etwas erledigt ist */
+  function stand(haupt, id) {
+    const an = S.lies().an || {}, alle = kennungen(id), n = alle.filter(k => an[k]).length, dran = n ? alle.find(k => !an[k]) : null;
+    haupt.querySelector(".rf-stand b").textContent = n === alle.length ? "Alles erledigt" : `${n} von ${alle.length} erledigt`;
+    haupt.querySelector(".rf-stand i").style.width = 100 * n / alle.length + "%";
+    haupt.querySelectorAll(".dran").forEach(e => { e.classList.remove("dran"); e.querySelector(".rf-dran").remove(); });
+    const e = dran && haupt.querySelector("#rf-" + CSS.escape(dran.split("/")[1])); if (!e) return n;
+    e.classList.add("dran"); e.lastElementChild.insertAdjacentHTML("afterbegin", `<span class="rf-dran">Jetzt dran</span>`); return n;
+  }
+  const STAND = `<div class="rf-stand"><b></b>${balken(0, 1)}</div>`;
+  function weiter(id) {
+    const l = GRUPPEN.flatMap(g => g[1]), i = l.indexOf(id), k = (x, wort, kl) => x ? `<a class="${kl}" href="#/referendariat/${x}">${bild(x)}<span>${wort}<b>${esc(NAV.find(n => n[0] === x)[1])}</b></span></a>` : "";
+    return `<nav class="rf-weiter" aria-label="Weitere Stationen">${k(l[i - 1], "Davor", "vor")}${k(l[i + 1], "Weiter mit", "nach")}</nav>`;
+  }
 
   function haken(wurzel) {
     wurzel.addEventListener("click", e => {
@@ -143,7 +159,7 @@
   function naechste(z) {
     const start = datum(z.start), h = heute(), l = [], an = z.an || {};
     if (!start) return l;
-    if (h < start) return W.stationen[0].schritte.filter(s => !an["bewerbung/" + s.id]).slice(0, 3).map(s => ({ titel: s.titel, zeit: "", h: `#/referendariat/bewerbung/${s.id}` }));
+    if (h < start) return W.stationen[0].schritte.filter(s => !an["bewerbung/" + s.id]).slice(0, 3).map(s => ({ titel: s.titel, zeit: "", zu: "bewerbung", h: `#/referendariat/bewerbung/${s.id}` }));
     for (const st of W.stationen) for (const s of st.schritte) {
       if (an[`${st.id}/${s.id}`] || s.immer) continue;
       const t = zeitVon(s, z), f = W.fristen.find(x => x.zu === st.id && x.schritt === s.id), m = f && jeStart(f.m, start);
@@ -151,9 +167,9 @@
       const bis = tag || (t.tage.length ? null : t.bis || (m && plusTage(monatsBeginn(start, m[1] + 1), -1)));
       const von = tag || t.von || (m && monatsBeginn(start, m[0]));
       if (!bis || bis < h) continue;
-      l.push({ titel: s.tag ? f?.name || s.titel : s.titel, zeit: tag ? tagText(tag) : monateText(start, m || s.m), von, bis, h: `#/referendariat/${st.id}/${s.id}` });
+      l.push({ titel: s.tag ? f?.name || s.titel : s.titel, zeit: tag ? tagText(tag) : monateText(start, m || s.m), von, bis, zu: st.id, h: `#/referendariat/${st.id}/${s.id}` });
     }
-    return l.sort((a, b) => (a.von > h ? a.von : h) - (b.von > h ? b.von : h) || a.bis - b.bis).slice(0, 4);
+    return l.sort((a, b) => (a.von > h ? a.von : h) - (b.von > h ? b.von : h) || a.bis - b.bis).slice(0, 3);
   }
 
   function fahrplan(z) {
@@ -162,7 +178,7 @@
     const STD = ["Hospitation", "angeleitet", "selbstständig"];
     const phasen = W.phasen.map(p => `<div class="rf-phase" style="grid-column:${p.m[0]}/${p.m[1] + 1}">${p.h.map((x, i) => x ? `<span class="p${i}" style="flex-grow:${(x[0] + x[1]) / 2}"><b>${x[0]}–${x[1]}</b><i>${STD[i]}</i></span>` : "").join("")}</div>`).join("");
     const reihen = W.fristen.map(f => { const m = jeStart(f.m, start);
-      return `<a class="rf-bahn ${f.gross ? "gross" : ""}" href="#/referendariat/${f.zu}/${f.schritt}"><span class="rf-bn">${esc(f.kurz || f.name)}<small>${monateText(start, m)}</small></span><span class="rf-bz"><i style="grid-column:${m[0]}/${m[1] + 1}"></i></span></a>`; }).join("");
+      return `<a class="rf-bahn rf-f ${f.gross ? "gross" : ""}" ${farbe(f.zu)} href="#/referendariat/${f.zu}/${f.schritt}"><span class="rf-bn">${bild(f.zu, "q")}<span>${esc(f.kurz || f.name)}</span><small>${monateText(start, m)}</small></span><span class="rf-bz"><i style="grid-column:${m[0]}/${m[1] + 1}"></i></span></a>`; }).join("");
     return `<section class="rf-plan" ${n > 0 && n <= 12 ? `style="--jetzt:${n - 1}"` : ""}>
       <div class="rf-ph"><h2>Fahrplan</h2>${belege([...W.phasenQ, "terminkette|2"])}</div>
       <p class="rf-klein">Für zwölf Monate${start ? "" : ". Die Zahlen sind die Monate des Vorbereitungsdienstes"}. Den genauen Kalender gibt das Seminar vor.</p>
@@ -174,15 +190,19 @@
   function ueberblick(haupt) {
     const z = S.lies(), start = datum(z.start), an = z.an || {}, nl = naechste(z);
     const wahl = `<label class="rf-start"><span>Einstellungstermin</span><select><option value="">noch offen</option>${[...new Set([...starts().map(iso), ...(start ? [z.start] : [])])].sort().map(d => `<option value="${d}" ${d === z.start ? "selected" : ""}>${MONATE[datum(d).getMonth()]} ${datum(d).getFullYear()}</option>`).join("")}</select></label>`;
-    const kacheln = NAV.slice(1).map(([id, name]) => {
-      const st = W.stationen.find(s => s.id === id), alle = id === "entwurf" ? W.entwurf.teile.map(t => "entwurf/" + t.id) : st ? st.schritte.map(s => `${id}/${s.id}`) : [], n = alle.filter(k => an[k]).length;
-      const satz = id === "entwurf" ? "Elf Teile mit Leitfragen und Vorgaben" : id === "unterlagen" ? `${D.eintraege.length} Dateien, auch im Text durchsuchbar` : st.satz;
-      return `<a class="rf-kachel" href="#/referendariat/${id}"><span class="rf-ki">${SVG[id]}</span><span><b>${esc(name)}</b><small>${esc(satz)}</small>${n ? `<em>${n} von ${alle.length} erledigt</em>` : ""}</span></a>`;
-    }).join("");
-    haupt.innerHTML = `<div class="seite rf-seite">${kopfzeile("Referendariat", start ? standText(start) : "Mit dem Einstellungstermin werden aus Monaten echte Daten.", wahl)}
-      ${suchfeld("", "In allen Unterlagen suchen")}
-      ${nl.length ? `<section class="rf-next"><h2>Als Nächstes</h2><div>${nl.map(x => `<a href="${x.h}"><b>${esc(x.titel)}</b>${x.zeit ? `<small>${esc(x.zeit)}</small>` : ""}${SVG.weiter}</a>`).join("")}</div></section>` : ""}
-      <nav class="rf-kacheln" aria-label="Stationen">${kacheln}</nav>${fahrplan(z)}</div>`;
+    const karte = (id, breit) => {
+      const st = W.stationen.find(x => x.id === id), alle = kennungen(id), n = alle.filter(k => an[k]).length;
+      const satz = id === "entwurf" ? "Elf Teile mit Leitfragen und Vorgaben" : id === "unterlagen" ? "Formulare, Vorgaben, Recht und Beispiele" : st.satz;
+      const fuss = !alle.length ? `<span class="gest-zahl">${D.eintraege.length} Dateien</span>` : !n ? `<span class="gest-zahl">${alle.length} ${id === "entwurf" ? "Teile" : "Schritte"}</span>`
+        : n === alle.length ? `<span class="gest-zahl rf-ganz">${SVG.haken}Alles erledigt</span>` : `${balken(n, alle.length)}<span class="gest-zahl" aria-label="${n} von ${alle.length} erledigt">${n} von ${alle.length}</span>`;
+      return `<a class="karte gest-karte rf-karte-st rf-f${breit ? " breit" : ""}" ${farbe(id)} href="#/referendariat/${id}"><div class="kbild il">${bild(id, breit ? "" : "karte")}</div><div class="kinhalt"><h3>${esc(NAV.find(x => x[0] === id)[1])}</h3><p>${esc(satz)}</p><div class="fuss">${fuss}</div></div></a>`;
+    };
+    /* am Handy (zwei Spalten) füllt die erste Karte einer ungeraden Gruppe die ganze Zeile */
+    const gruppen = GRUPPEN.map(([name, ids]) => `<section class="rf-grp" style="--n:${ids.length}"><h2>${esc(name)}</h2><div>${ids.map((id, i) => karte(id, ids.length % 2 && !i)).join("")}</div></section>`).join("");
+    const [erst, ...dann] = nl;
+    haupt.innerHTML = `<div class="seite rf-seite"><header class="rf-kopf"><div><h1>Referendariat</h1><p>${esc(start ? standText(start) : "Mit dem Einstellungstermin werden aus Monaten echte Daten.")}</p></div>${suchfeld("", "In allen Unterlagen suchen")}${wahl}</header>
+      ${erst ? bildkopf(erst.zu, `<p class="rf-als">Als Nächstes</p><h2><a href="${erst.h}">${esc(erst.titel)}</a></h2>${erst.zeit ? `<p>${esc(erst.zeit)}</p>` : ""}${dann.length ? `<div class="rf-dann">${dann.map(x => `<a class="rf-f" ${farbe(x.zu)} href="${x.h}">${bild(x.zu, "q")}<span><b>${esc(x.titel)}</b>${x.zeit ? `<small>${esc(x.zeit)}</small>` : ""}</span></a>`).join("")}</div>` : ""}`, "rf-next") : ""}
+      <nav class="rf-gruppen" aria-label="Stationen">${gruppen}</nav>${fahrplan(z)}</div>`;
     haupt.querySelector(".rf-start select").onchange = e => { S.aendere(x => { if (e.target.value) x.start = e.target.value; else delete x.start; }); ueberblick(haupt); };
     const f = haupt.querySelector(".rf-such input");
     f.onkeydown = e => { if (e.key === "Enter" && f.value.trim()) { suchwort = f.value.trim(); location.hash = "#/referendariat/unterlagen"; } };
@@ -202,13 +222,13 @@
   function station(haupt, st, ziel) {
     const z = S.lies();
     const termine = st.termine ? `<div class="rf-termine">${st.termine.map(k => `<label><span>${TERMIN_NAMEN[k]}</span><input type="date" data-termin="${k}" value="${esc(z.termine?.[k] || "")}"></label>`).join("")}</div>` : "";
-    haupt.innerHTML = `<div class="seite rf-seite">${kopfzeile(st.name, st.satz, termine)}
+    haupt.innerHTML = `<div class="seite rf-seite rf-f" ${farbe(st.id)}>${stationskopf(st.id, st.satz, STAND + termine)}
       <div class="rf-zwei"><div class="rf-haupt"><ol class="rf-schritte"></ol></div>
       <aside class="rf-seitlich"><section><h2>Gut zu wissen</h2><dl>${st.wissen.map((w, i) => `<div id="rf-w${i}"><dt>${esc(w.titel)}</dt><dd>${esc(w.text)}${belege(w.q)}</dd></div>`).join("")}</dl></section>
       <section><h2>Unterlagen</h2><div class="rf-dokliste">${st.dok.map(dokChip).join("")}${st.id === "ausbildung" ? ratgeber().map(h => `<a class="rf-dok" href="#/zeitschriften/${esc(h.id)}">${SVG.dok}<span>${esc(h.titel)}</span></a>`).join("") : ""}</div></section></aside>
-      ${st.werkzeuge ? `<div class="rf-werke">${st.werkzeuge.map(w => `<section class="rf-werk" id="rf-${w}" data-werk="${w}"></section>`).join("")}</div>` : ""}</div></div>`;
-    const ol = haupt.querySelector(".rf-schritte"), male = () => { const n = S.lies(); ol.innerHTML = st.schritte.map(s => schrittHtml(st, s, n)).join(""); };
-    male(); haken(haupt);
+      ${st.werkzeuge ? `<div class="rf-werke">${st.werkzeuge.map(w => `<section class="rf-werk" id="rf-${w}" data-werk="${w}"></section>`).join("")}</div>` : ""}</div>${weiter(st.id)}</div>`;
+    const ol = haupt.querySelector(".rf-schritte"), male = () => { const n = S.lies(); ol.innerHTML = st.schritte.map(s => schrittHtml(st, s, n)).join(""); stand(haupt, st.id); };
+    male(); haken(haupt); haupt.addEventListener("rf-haken", () => stand(haupt, st.id));
     haupt.querySelectorAll("[data-termin]").forEach(i => i.onchange = () => {
       S.aendere(x => { x.termine ||= {}; if (datum(i.value)) x.termine[i.dataset.termin] = i.value; else delete x.termine[i.dataset.termin]; }); male();
     });
@@ -229,16 +249,15 @@
       return `<li class="rf-teil ${an[id] ? "fertig" : ""}" id="rf-${t.id}">${kasten(id, an[id], t.name + " fertig")}<div><h3><i>${i + 1}</i>${esc(t.name)}</h3><p>${esc(t.text)}</p>
         ${t.zitat ? `<blockquote>${esc(t.zitat)}</blockquote><button type="button" class="rf-app" data-kopie>${SVG.kopie}<span>Wortlaut kopieren</span></button>` : ""}
         ${t.liste ? `<ul class="rf-liste">${t.liste.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${belege(t.q)}${chips(t)}</div></li>`; };
-    haupt.innerHTML = `<div class="seite rf-seite">${kopfzeile("Entwurf", "Für Lehrprobe und praktische Prüfung gelten dieselben Vorgaben.", `<div class="rf-stand"><b></b><span><i></i></span><button type="button" data-neu>Neu beginnen</button></div>`)}
+    haupt.innerHTML = `<div class="seite rf-seite rf-f" ${farbe("entwurf")}>${stationskopf("entwurf", "Für Lehrprobe und praktische Prüfung gelten dieselben Vorgaben.", STAND + `<button type="button" class="rf-neu" data-neu>Neu beginnen</button>`)}
       <div class="rf-zwei"><div class="rf-haupt"><ol class="rf-schritte rf-teile">${E.teile.map(teil).join("")}</ol></div>
       <aside class="rf-seitlich"><section><h2>Form</h2><dl class="rf-form">${E.form.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>${belege(E.formQ)}</section>
       <section><h2>In der App schreiben</h2><p class="rf-klein">Die Stundenplanung gibt einen Word-Entwurf nach der Gliederung des Studienseminars aus.</p><div class="rf-chips">${appChip(["Stunde planen", "#/gestalten/planung"])}</div></section>
-      <section><h2>Beispiele und Vorgaben</h2><div class="rf-dokliste">${E.beispiele.map(dokChip).join("")}</div></section></aside></div></div>`;
+      <section><h2>Beispiele und Vorgaben</h2><div class="rf-dokliste">${E.beispiele.map(dokChip).join("")}</div></section></aside></div>${weiter("entwurf")}</div>`;
     haken(haupt);
-    const stand = () => { const a = S.lies().an || {}, n = E.teile.filter(t => a["entwurf/" + t.id]).length, k = haupt.querySelector(".rf-stand");
-      k.querySelector("b").textContent = `${n} von ${E.teile.length} fertig`; k.querySelector("span i").style.width = 100 * n / E.teile.length + "%"; k.querySelector("button").hidden = !n; };
-    stand(); haupt.addEventListener("rf-haken", stand);
-    haupt.querySelector("[data-neu]").onclick = () => { S.aendere(x => { for (const t of E.teile) delete x.an["entwurf/" + t.id]; }); entwurf(haupt); };
+    const zeigeStand = () => { haupt.querySelector("[data-neu]").hidden = !stand(haupt, "entwurf"); };
+    zeigeStand(); haupt.addEventListener("rf-haken", zeigeStand);
+    haupt.querySelector("[data-neu]").onclick = () => { S.aendere(x => { for (const t of E.teile) delete x.an["entwurf/" + t.id]; }); haupt.querySelectorAll(".rf-teil").forEach(e => { e.classList.remove("fertig"); e.querySelector(".rf-haken").setAttribute("aria-checked", "false"); }); zeigeStand(); };
     const k = haupt.querySelector("[data-kopie]");
     k.onclick = async () => { try { await navigator.clipboard.writeText(E.teile.find(t => t.zitat).zitat); k.lastElementChild.textContent = "Kopiert"; } catch { k.lastElementChild.textContent = "Kopieren nicht möglich"; } setTimeout(() => k.lastElementChild.textContent = "Wortlaut kopieren", 1800); };
     zeigeStelle(haupt, ziel);
@@ -355,7 +374,7 @@
     const name = e => e.gruppe ? `${e.gruppe} ${e.kurz}` : e.titel;
     const inKat = k => [...D.eintraege.filter(e => e.kat === k), ...(D.auch || []).filter(a => a.kat === k).map(a => dokVon(a.id)).filter(Boolean)];
     const kats = D.kategorien.filter(k => inKat(k.id).length), akt = kats.find(k => k.id === kat);
-    haupt.innerHTML = `<div class="seite rf-seite">${kopfzeile("Unterlagen", "Dateien des Studienseminars Erfurt, Recht und Bildungspläne")}${suchfeld(suchwort, "In Titeln und im Text suchen")}
+    haupt.innerHTML = `<div class="seite rf-seite rf-f" ${farbe("unterlagen")}>${stationskopf("unterlagen", "Dateien des Studienseminars Erfurt, Recht und Bildungspläne", suchfeld(suchwort, "In Titeln und im Text suchen"))}
       <div class="rf-ablage"><nav class="rf-kats" aria-label="Bereiche"><a href="#/referendariat/unterlagen" class="${akt ? "" : "aktiv"}">Alle<small>${D.eintraege.length}</small></a>${kats.map(k => `<a href="#/referendariat/unterlagen/${k.id}" class="${k === akt ? "aktiv" : ""}">${esc(k.name)}<small>${inKat(k.id).length}</small></a>`).join("")}</nav><div class="rf-funde"></div></div></div>`;
     const ziel = haupt.querySelector(".rf-funde"), feld = haupt.querySelector(".rf-such input");
     const liste = () => (akt ? [akt] : kats).map(k => {

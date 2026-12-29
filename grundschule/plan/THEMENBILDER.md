@@ -8,6 +8,7 @@ Moritz hat am 28.12.2026 den Stil „Illustration“ gewählt. Ziel: Wer die Fac
 - `node tools/themenbilder/schau.js <fach> [id …] --aus=/tmp/schau` macht die Bilder zum Prüfen: `gross`, `hoch`, `karten`, `dunkel`, `handy`, `kopf`.
 - Fehlt ein Bild, zeigt die App das alte (`bild` in `daten/index.json`). Die alten Dateien bleiben: Sie sind Material für Arbeitsblätter.
 - „Unterricht gestalten“ ist ein eigenes Fach `gestalten`: `gestalten.py` lädt `gestalten_a.py` bis `gestalten_e.py`, die Kennungen stehen in `gestalten_ids.py` (Klassenleben-Kategorien, `did-…` für Didaktik, dazu `planung`, `jahr`, `beobachtungen`). Neue Kategorie oder neues Didaktik-Thema: Kennung dort eintragen und Bild zeichnen.
+- „Referendariat“ ist ebenso ein eigenes Fach `referendariat`: je Station ein Bild (`tools/themenbilder/referendariat.py`, Kennungen in `IDS`), gleiche Namen wie in `js/referendariat.js`.
 - Keine Schrift als `<text>` (lädt in `<img>` nicht), sondern `wort()`. Höchstens 60 KB je Bild.
 
 ## Stil
