@@ -4,6 +4,8 @@
                       data-haupt="#1b2b4f" data-kopf=".topbar,.subbar" data-dunkel=".gs-dunkel"></script>
    Felder: data-tastatur="de|en|mix|ziffern|term|zahl|aus" (am Feld oder einem Vorfahren), enterkeyhint, data-tastatur-gruppe (Container),
    Mathe: data-tastatur-var="t" (Variable), data-tastatur-extra="; < >" (Zusatzreihe, ␣ = Leerzeichen); Optionen standard="term", ziffern="zahl".
+   Eigene Ebenen eines Fachs: Bildschirmtastatur.belege({ ebenen, tasten, varianten }), siehe unten bei „belege“ und chemie/js/tastatur.js;
+   data-tastatur-zeile="₂ ⁺ →" gibt mehrzeiligen Textfeldern eine Zusatzreihe über den Buchstaben.
    Die Systemtastatur bleibt über inputmode="none" zu; Schreibmarke, Markieren und Einfügen macht weiter der Browser.
    Plan und Entscheidungen: gemeinsam/plan/TASTATUR_PLAN.md · Prüfen: python3 gemeinsam/tools/tastatur_pruefen.py */
 window.Bildschirmtastatur = (() => {
@@ -37,6 +39,8 @@ window.Bildschirmtastatur = (() => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const TYPEN = new Set(["", "text", "search", "tel", "url"]);
   const MATHE = new Set(["term", "fx", "zahl"]);   // Mathe-Ebenen (gemeinsam/plan/TASTATUR_MATHE_PLAN.md)
+  const EIGEN = {};                                // Ebenen der Fächer: name → { reihen, raster, max, breit, … }
+  const eigen = () => { const d = EIGEN[ebene]; return !d ? null : d.breit && innerWidth >= (d.ab || 600) && innerHeight >= (d.abHoehe || 560) ? { ...d, ...d.breit, istBreit: true } : d; };
   const tex = t => { try { return window.katex ? window.katex.renderToString(t, { throwOnError: false }) : esc(t); } catch { return esc(t); } };
 
   let opt = {}, gestartet = false;
@@ -146,6 +150,8 @@ window.Bildschirmtastatur = (() => {
 
   function tokens(reihe){
     return reihe.split(" ").filter(Boolean).map(t => {
+      const e = t.match(/^\{(m|zu):([^:{}]+)(?::([\d.]+))?\}$/);   // {m:name:2} breite Taste, {zu:ebene:2} Wechsel in eine eigene Ebene
+      if(e) return e[1] === "m" ? { m: e[2], w: +(e[3] || 1) } : { zu: e[2], w: +(e[3] || 1) };
       const m = t.match(/^\{(\w+)(?::([\w.]+))?\}$/);
       if(!m) return { k: t, w: 1 };
       if(m[1] === "m") return { m: m[2], w: 1 };
@@ -154,8 +160,9 @@ window.Bildschirmtastatur = (() => {
     });
   }
   function tasteHtml(t){
-    if(t.halb) return `<i class="lpt-halb" style="flex-grow:${t.w}"></i>`;
-    const st = `style="flex-grow:${t.w}"`;
+    const st = `style="flex-grow:${t.w}${eigen()?.raster ? `;grid-column:span ${t.w}` : ""}"`;
+    if(t.halb) return `<i class="lpt-halb" ${st}></i>`;
+    if(t.zu) return `<div class="lpt-t lpt-fn lpt-wechsel" data-f="zu" data-zu="${t.zu}" ${st} role="button" aria-label="${esc(EIGEN[t.zu]?.name || t.zu)}"><span>${EIGEN[t.zu]?.taste || esc(t.zu)}</span></div>`;
     if(t.m) return matheHtml(t.m, st);
     if(t.k != null){
       const b = /^\p{L}$/u.test(t.k) ? " data-b" : "";
@@ -181,28 +188,29 @@ window.Bildschirmtastatur = (() => {
   }
   function matheBeschriftung(name){
     const sp = B.mathe[name] || {};
-    return sp.tex != null ? tex(sp.tex) : esc(sp.text ?? name);
+    return sp.tex != null ? tex(sp.tex) : sp.html ?? esc(sp.text ?? name);
   }
   function matheHtml(name, st){
     const sp = B.mathe[name]; if(!sp) return "";
-    const kl = sp.art === "v" ? " lpt-mv" : sp.art === "o" ? " lpt-mo" : "";
-    return `<div class="lpt-t lpt-m${kl}" data-m="${name}" ${st} role="button" aria-label="${esc(sp.text || sp.tex || name)}"><span>${matheBeschriftung(name)}</span></div>`;
+    const kl = (sp.art === "v" ? " lpt-mv" : sp.art === "o" ? " lpt-mo" : "") + (sp.klasse ? " " + sp.klasse : "");
+    return `<div class="lpt-t lpt-m${kl}" data-m="${esc(name)}"${sp.vorschau ? " data-vorschau" : ""} ${st} role="button" aria-label="${esc(sp.ansage || sp.text || sp.tex || name)}">${sp.ecke ? `<small>${esc(sp.ecke)}</small>` : ""}<span>${matheBeschriftung(name)}</span></div>`;
   }
   // Jede Ebene (Buchstaben je Sprache, Zahlen, Zeichen, Ziffern, Mathe) wird einmal gebaut und danach nur umgeschaltet
   const ebenen = new Map();
   let aktiv_ = null;
   function zeichnen(){
     const breit = ebene === "term" && innerWidth >= 900;
-    const key = ebene + "|" + sprache + "|" + sprachTaste + "|" + breit;
+    const eig = eigen();
+    const key = ebene + "|" + sprache + "|" + sprachTaste + "|" + (breit || !!eig?.istBreit);
     if(key !== layoutKey){
       layoutKey = key;
       let c = ebenen.get(key);
       if(!c){
         const reihen = ebene === "buchstaben"
           ? [...(B.buchstaben[sprache] || B.buchstaben.en), sprachTaste || sprache !== (opt.sprache || "en") ? B.untenSprache : B.unten]
-          : B[breit ? "termBreit" : ebene];
-        c = document.createElement("div"); c.className = "lpt-ebene";
-        c.innerHTML = reihen.map(r => `<div class="lpt-reihe">${tokens(r).map(tasteHtml).join("")}</div>`).join("");
+          : eig ? eig.reihen : B[breit ? "termBreit" : ebene];
+        c = document.createElement("div"); c.className = "lpt-ebene" + (eig ? ` lpt-eigen lpt-e-${ebene}${eig.istBreit ? " lpt-e-breit" : ""}` : "");
+        c.innerHTML = reihen.map(r => `<div class="lpt-reihe${eig?.raster ? " lpt-raster" : ""}"${eig?.raster ? ` style="--lpt-n:${eig.raster}"` : ""}>${tokens(r).map(tasteHtml).join("")}</div>`).join("");
         tasten.appendChild(c); ebenen.set(key, c);
       }
       for(const x of ebenen.values()){ const an = x === c; x.hidden = !an; x.classList.toggle("lpt-an", an); }
@@ -218,7 +226,9 @@ window.Bildschirmtastatur = (() => {
   }
   // Zusatzreihe mit Zeichen für das Thema (data-tastatur-extra), nur in Mathe-Ebenen
   function zeigeExtra(){
-    const s = feld && MATHE.has(ebene) ? feld.closest("[data-tastatur-extra]")?.dataset.tastaturExtra || "" : "";
+    const zeile = feld?.tagName === "TEXTAREA" && ebene === "buchstaben";
+    const s = !feld ? "" : MATHE.has(ebene) ? feld.closest("[data-tastatur-extra]")?.dataset.tastaturExtra || "" : zeile ? feld.closest("[data-tastatur-zeile]")?.dataset.tastaturZeile || "" : "";
+    extraEl.classList.toggle("lpt-zeile", zeile);
     if(s === extraJetzt) return;
     extraJetzt = s;
     extraEl.innerHTML = s ? `<div class="lpt-reihe">${s.split(" ").filter(Boolean).map(z => z === "␣"
@@ -240,7 +250,7 @@ window.Bildschirmtastatur = (() => {
   }
   function zeigeLeiste(){
     const l = feld ? felderVon(feld) : [];
-    schmal = l.length < 2;
+    schmal = l.length < 2 || EIGEN[art]?.leiste === false;
     root.toggleAttribute("data-schmal", schmal);
     if(schmal) return;
     const i = l.indexOf(feld);
@@ -258,17 +268,18 @@ window.Bildschirmtastatur = (() => {
     let fs = quer ? (h < 480 ? 17 : 19) : (handy ? 20 : 22);
     const f = { klein: .88, mittel: 1, gross: 1.12 }[E.groesse] || 1;
     kh *= f; fs *= f;
-    const gap = handy || quer ? 6 : 7, pad = handy ? 5 : 7, reihen = 4;
+    const gap = handy || quer ? 6 : 7, pad = handy ? 5 : 7, eig = eigen(), reihen = eig ? eig.reihen.length : 4;
     const zusatz = extraEl && !extraEl.hidden;
     const extra = (schmal ? 0 : 40) + (zusatz ? Math.round(kh * .78) + gap : 0);
-    const max = h * (quer ? 0.5 : 0.4);
+    if(eig?.hoehe) kh *= eig.hoehe;
+    const max = h * (quer ? 0.5 : reihen > 4 ? 0.44 : 0.4);
     const gesamt = pad * 2 + reihen * kh + (reihen - 1) * gap + extra;
     if(gesamt > max) kh = (max - pad * 2 - (reihen - 1) * gap - extra) / reihen;
     kh = Math.max(30, Math.round(kh));
     const st = root.style;
     st.setProperty("--lpt-kh", kh + "px"); st.setProperty("--lpt-fs", Math.round(Math.min(fs, kh * .5)) + "px");
     st.setProperty("--lpt-gap", gap + "px"); st.setProperty("--lpt-pad", pad + "px");
-    const breite = ebene === "ziffern" || ebene === "zahl" ? 460 : MATHE.has(ebene) ? (w >= 900 ? 1240 : 720) : 1100;
+    const breite = eig ? eig.max || 720 : ebene === "ziffern" || ebene === "zahl" ? 460 : MATHE.has(ebene) ? (w >= 900 ? 1240 : 720) : 1100;
     st.setProperty("--lpt-max", Math.min(w, breite) + "px");
     root.classList.toggle("lpt-handy", w < 600);
     html.style.setProperty("--lpt-h", hoehe() + "px");
@@ -456,6 +467,9 @@ window.Bildschirmtastatur = (() => {
         while(i > 0 && /\s/.test(v[i - 1])) i--;
         while(i > 0 && !/\s/.test(v[i - 1])) i--;
         if(i < s){ feld.setSelectionRange(i, s); s = i; }
+      } else if(s === e && EIGEN[art]?.loeschen){   // zusammengehörige Zeichen auf einmal, etwa „Na“
+        const n = EIGEN[art].loeschen(feld.value.slice(0, s));
+        if(n > 1){ feld.setSelectionRange(s - n, s); s -= n; }
       }
       if(s !== e || s > 0){
         let ok = false;
@@ -507,7 +521,8 @@ window.Bildschirmtastatur = (() => {
       else { text = sel && ein[0] === "^" ? `(${sel})${ein}` : ein; pos = text.length; }
     }
     einfuegen(text);
-    try { feld.setSelectionRange(a + pos, a + pos); } catch {}
+    if(ein === "BRUCH" || ein.includes("|") || sel) try { feld.setSelectionRange(a + pos, a + pos); } catch {}
+    if(EIGEN[ebene]?.zurueck){ ebene = art; zeichnen(); messen(); }   // Auswahlebene (Periodensystem): nach einer Taste zurück
     nachher();
   }
   // ‹ ›: Schreibmarke bewegen; in Mathe vom Zähler direkt in den Nenner bzw. in die Hochzahl und zurück
@@ -594,6 +609,7 @@ window.Bildschirmtastatur = (() => {
       vorschau(el);
       if(variantenVon(z.k)) z.langT = setTimeout(() => variantenAuf(z), 340);
     } else if(z.m){
+      vorschau(el);
       if(matheVarianten(z.m)) z.langT = setTimeout(() => variantenAuf(z), 340);
     } else if(z.f === "links" || z.f === "rechts"){
       const d = z.f === "links" ? -1 : 1; z.gedrueckt = true;
@@ -644,7 +660,8 @@ window.Bildschirmtastatur = (() => {
     switch(z.f){
       case "space": if(!z.wisch) zeichen(" "); else { letzteTaste = jetzt(); nachher(); } break;
       case "enter": enter(); break;
-      case "zahlen": ebene = MATHE.has(art) ? (art === "zahl" ? "zahl" : "term") : art === "ziffern" ? "ziffern" : "zahlen"; zeichnen(); messen(); break;
+      case "zahlen": ebene = MATHE.has(art) ? (art === "zahl" || EIGEN[art] ? art : "term") : art === "ziffern" ? "ziffern" : "zahlen"; zeichnen(); messen(); break;
+      case "zu": ebene = z.el.dataset.zu === "zurueck" ? art : z.el.dataset.zu; zeichnen(); messen(); sichtbar(false); break;
       case "term": ebene = "term"; zeichnen(); messen(); break;
       case "fx": ebene = "fx"; zeichnen(); messen(); break;
       case "links": if(!z.gedrueckt) pfeil(-1); break;
@@ -659,10 +676,10 @@ window.Bildschirmtastatur = (() => {
   }
   function vorschau(el){
     if(!vorschauEl) return;
-    if(!el || !root.classList.contains("lpt-handy") || el.dataset.k == null){ vorschauEl.hidden = true; return; }
+    if(!el || !root.classList.contains("lpt-handy") || (el.dataset.k == null && el.dataset.vorschau == null)){ vorschauEl.hidden = true; return; }
     const r = el.getBoundingClientRect(), rr = root.getBoundingClientRect();
     const w = Math.max(r.width + 16, 46), h = r.height + 20;
-    vorschauEl.textContent = zeichenFuer(el.dataset.k);
+    vorschauEl.textContent = el.dataset.k != null ? zeichenFuer(el.dataset.k) : el.querySelector("span").textContent;
     Object.assign(vorschauEl.style, { width: w + "px", height: h + "px",
       left: Math.max(2, Math.min(rr.width - w - 2, r.left - rr.left + r.width / 2 - w / 2)) + "px", top: (r.top - rr.top - h + 4) + "px" });
     vorschauEl.hidden = false;
@@ -801,6 +818,17 @@ window.Bildschirmtastatur = (() => {
     schliessen: () => einklappen(),
     get offen(){ return offen; },
     markePos: () => markePos(),
+    /* Eigene Ebenen eines Fachs. Ein Feld wählt sie mit data-tastatur="name".
+       ebenen: { name: { reihen: ["…"], raster: 9 (gleich breite Spalten, Tastenbreiten dann ganzzahlig), max: 620 (größte Breite), hoehe: 1.1,
+         leiste: false (keine Sprungleiste), breit: { reihen, raster, max }, ab: 600 (breite Fassung ab dieser Fensterbreite), abHoehe: 560,
+         zurueck: true (nach einer Taste zur Ebene des Feldes), name, taste (Beschriftung der Taste {zu:name}), loeschen: textDavor → Anzahl } }
+       tasten: wie „mathe“ in tastatur-belegung.js, dazu html, klasse, ecke (kleine Zahl), vorschau, ansage. {m:name:2} doppelt breit, {zu:zurueck} zurück. */
+    belege({ ebenen: neu = {}, tasten: t = {}, varianten = {} }){
+      Object.assign(B.mathe, t); Object.assign(B.variantenMathe, varianten);
+      for(const [n, d] of Object.entries(neu)){ EIGEN[n] = d; MATHE.add(n); }
+      layoutKey = "";
+      if(offen) { einrichten(true); messen(); }
+    },
   };
   if(SKRIPT && SKRIPT.hasAttribute("data-sprache")) start();
   return api;
