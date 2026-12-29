@@ -113,6 +113,7 @@ html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc26
 :where(html.gs-dunkel) .klassen-raster span{color:var(--grau)}
 :where(html.gs-dunkel) .gruppe h2{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
 :where(html.gs-dunkel) .thema-karte2{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .tk-bild{outline:1px solid var(--linie)}
 :where(html.gs-dunkel) .tk-text{color:var(--grau)}
 :where(html.gs-dunkel) .tk-stand{color:var(--gruen)}
 :where(html.gs-dunkel) .zurueck{color:var(--grau)}

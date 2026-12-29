@@ -23,6 +23,7 @@ export default {
   bereiche: [{ id: 'zelle', titel: 'Zellen', farbe: '#0f766e' }, …],  // Überschriften innerhalb einer Stufe, Reihenfolge zählt
   themen: [{ id: 'zellen-mikroskop', stufe: '7-8', bereich: 'zelle', titel: 'Zellen unter dem Mikroskop',
     inhalte: 'Tierzelle, Pflanzenzelle, Mikroskop', stichworte: 'nur für die Suche', ea: false,
+    bild: 'bilder/karten/zellen-mikroskop.webp',                      // optional: kleines Bild auf der Themenkarte, quadratisch, 144 px oder svg, weißer Grund. Fremdes Bild nur, wenn es mit Quelle auch im Thema steht
     laden: () => import('./themen/zellen-mikroskop.js') }],
   module: { osmose: () => import('./module/osmose.js') },
   werkzeuge: [{ id: 'pse', titel: 'Periodensystem', text: 'kurz', icon: 'werkzeug', laden: () => import('./module/pse.js') }], // eigene Seiten, optional
