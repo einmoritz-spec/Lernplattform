@@ -21,9 +21,9 @@ const kopf = mann => function (o) {
 module.exports = {
   id: "wintergoldhaehnchen", name: "Wintergoldhähnchen", laenge_cm: 9, feder: .95, unruhe: 1.1,
   gestalt: { rumpf: [.91, 1.02, 1.02], haltung: 14, kopf: 1.10, hals: [-.08, -.10], nacken: .8, scheitel: -.02, stirn: .02, bein: 1.02, beindicke: .68 },
-  schwanz: { l: 1.14, b: .80, winkel: -30, kerbe: .22 }, fluegel: { l: 1.16, spitz: .08 },
-  schnabel: { l: .52, h: .66, b: .72, kegel: .15, bogen: .26, oben: [26, 26, 26], unten: [44, 40, 36] }, auge: { r: 1.16, x: -.03, iris: [22, 14, 10], ring: [52, 44, 34] }, beinfarbe: [142, 98, 62], krallen: [150, 112, 66],
-  farben: { ruecken: [116, 116, 46], schulter: [122, 120, 46], buerzel: [138, 142, 54], oberschwanz: [104, 106, 50], bauch: [188, 180, 144], brust: [172, 156, 118], flanke: [156, 148, 90], steiss: [192, 188, 156], hose: [150, 140, 100], halsseite: [138, 128, 84], kopf: [142, 130, 94], nacken: [124, 120, 70], kehle: [180, 162, 124], wange: [170, 156, 118], stirn: [156, 134, 88], ring: [206, 200, 176] },
+  schwanz: { l: 1.14, b: .80, winkel: -30, kerbe: .22 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.16, spitz: .08 },
+  schnabel: { l: .52, h: .66, b: .72, kegel: .15, bogen: .26, oben: [26, 26, 26], unten: [44, 40, 36] }, auge: { r: 1.16, x: -.03, iris: [22, 14, 10], ring: [52, 44, 34] }, beinfarbe: [128, 100, 72], krallen: [150, 112, 66],
+  farben: { ruecken: [116, 116, 46], schulter: [122, 120, 46], buerzel: [138, 142, 54], oberschwanz: [104, 106, 50], bauch: [204, 197, 170], brust: [196, 184, 154], flanke: [176, 168, 122], steiss: [192, 188, 156], hose: [150, 140, 100], halsseite: [138, 128, 84], kopf: [142, 130, 94], nacken: [124, 120, 70], kehle: [204, 192, 164], wange: [182, 172, 142], stirn: [156, 134, 88], ring: [206, 200, 176] },
   schwinge: { hand: { c: [40, 36, 30], aussen: [166, 160, 54], aussenstark: .55 }, arm: { c: [36, 33, 26], aussen: [180, 174, 52], aussenstark: .6, basis: S, basislang: .48, spitze: W, spitzelang: .05 }, schirm: { c: [40, 36, 30], saum: [176, 170, 104], saumbreit: .14, spitze: W, spitzelang: .16 }, handdecken: { c: [50, 46, 36] }, daumen: { c: [72, 64, 66] }, grosse: { c: [40, 36, 28], spitze: W, spitzelang: .26 }, mittlere: { c: [76, 76, 36], spitze: W, spitzelang: .18 }, kleine: { c: [112, 112, 46] }, unter: { c: [208, 204, 176] } },
   schwanzfedern: { alle: { c: [74, 68, 46], aussen: [164, 164, 66], aussenstark: .8 } },
   extra: kopf(true),

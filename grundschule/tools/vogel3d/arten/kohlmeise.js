@@ -16,7 +16,7 @@ const kohl = (breit) => function (o) {
 module.exports = {
   id: "kohlmeise", name: "Kohlmeise", laenge_cm: 14,
   gestalt: { rumpf: [1.04, .93, .95], haltung: 22, kopf: .97, scheitel: .05, stirn: .05, bein: .98, beindicke: 1.1 },
-  schwanz: { l: 1.42, b: 1.0, winkel: -50, kerbe: .05 }, fluegel: { l: 1.15, spitz: .08 },
+  schwanz: { l: 1.42, b: 1.0, winkel: -50, kerbe: .05 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.15, spitz: .08 },
   schnabel: { l: .50, h: 1.12, b: 1.05, kegel: .5, oben: [36, 36, 40], unten: [56, 58, 64] }, auge: { r: .92, iris: [38, 24, 18], ring: [26, 28, 34] }, beinfarbe: [98, 112, 132], krallen: [58, 62, 72],
   farben: { ruecken: [118, 128, 70], schulter: [112, 124, 74], buerzel: [120, 134, 124], oberschwanz: [104, 124, 146], bauch: GELB, brust: GELB, flanke: [204, 188, 80], steiss: [232, 232, 222], hose: [206, 200, 160], halsseite: [112, 124, 74], kopf: S, kehle: S, ring: S },
   schiller: { kopf: .25, scheitel: .3, a: [50, 66, 110], b: [30, 34, 46] },

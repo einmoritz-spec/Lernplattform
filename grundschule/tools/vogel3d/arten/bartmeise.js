@@ -2,14 +2,14 @@
 const ZIMT = [184, 122, 62], BLAU = [134, 146, 162], S = [24, 22, 24], W = [234, 231, 224], C = [236, 224, 198];
 const zug = (P, x, y) => { let d = 9; for (let i = 1; i < P.length; i++) { const [a, b, r] = P[i - 1], [c, e, s] = P[i], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))); d = Math.min(d, Math.hypot(x - a - u * t, y - b - v * t) - (r + (s - r) * t)); } return d; };
 /* Bart: [dx, dy, halbe Breite], vom Zügel nach unten spitz auslaufend */
-const BART = [[.50, .02, .08], [.16, -.06, .23], [.10, -.48, .30], [-.02, -.94, .22], [-.22, -1.44, .10], [-.38, -1.78, .01]];
+const BART = [[.62, .02, .07], [.36, -.06, .20], [.26, -.45, .27], [.12, -.88, .21], [-.04, -1.32, .11], [-.18, -1.7, .01]];
 module.exports = {
   id: "bartmeise", name: "Bartmeise", laenge_cm: 14.5,
   gestalt: { rumpf: [.98, .94, .94], haltung: 18, kopf: .97, scheitel: .08, stirn: .12, nacken: .5, bein: .96, beindicke: 1.1 },
-  schwanz: { l: 2.1, b: 1.0, winkel: -40, stufe: 1.3 }, fluegel: { l: 1.02, spitz: -.04 },
+  schwanz: { l: 2.1, b: 1.0, winkel: -40, stufe: 1.3 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.02, spitz: -.04 },
   schnabel: { l: .42, h: .95, b: .6, kegel: .45, bogen: .2, oben: [222, 146, 40], unten: [232, 176, 66], rand: [176, 112, 36], spitze: [150, 100, 40], spitzeab: .75 },
   auge: { r: .94, iris: [230, 190, 66], ring: [44, 36, 30] }, beinfarbe: [36, 32, 34], krallen: [28, 24, 26],
-  farben: { ruecken: ZIMT, schulter: [190, 130, 68], buerzel: [188, 122, 60], oberschwanz: [182, 116, 56], bauch: [224, 208, 190], brust: [216, 210, 204], flanke: [204, 138, 78], steiss: S, hose: [196, 144, 96], halsseite: BLAU, kopf: BLAU, nacken: BLAU, kehle: W },
+  farben: { ruecken: ZIMT, schulter: [190, 130, 68], buerzel: [188, 122, 60], oberschwanz: [182, 116, 56], bauch: [224, 208, 190], brust: [216, 210, 204], flanke: [204, 138, 78], steiss: S, hose: [196, 144, 96], halsseite: [188, 176, 170], kopf: BLAU, nacken: BLAU, kehle: W },
   schwinge: { hand: { c: [50, 42, 38], aussen: [232, 226, 212], aussenstark: .85 }, arm: { c: [40, 32, 30], aussen: [186, 122, 60], aussenstark: .9 }, schirm: { c: S, aussen: ZIMT, aussenstark: .8, saum: C, saumbreit: .4 }, handdecken: { c: [30, 26, 26] }, daumen: { c: [32, 28, 28] }, grosse: { c: [46, 34, 28], aussen: [190, 128, 66], aussenstark: .8 }, mittlere: { c: [170, 110, 56] }, kleine: { c: [186, 126, 66] }, unter: { c: [226, 212, 190] } },
   schwanzfedern: { alle: { c: [180, 112, 54], aussen: [192, 126, 64], aussenstark: .5 }, 3: { c: [176, 112, 58], spitze: C, spitzelang: .1 }, 4: { c: [120, 82, 54], aussen: [220, 208, 184], aussenstark: .8, spitze: W, spitzelang: .2 }, 5: { c: [46, 38, 36], aussen: [228, 220, 204], aussenstark: .9, spitze: W, spitzelang: .3 } },
   extra(o) {
@@ -26,7 +26,7 @@ module.exports = {
   wesen: { schlag: 15, gewichte: { knicksen: .4, singen: 1.4, picken: 2 } },
   kleider: { w: {
     schnabel: { oben: [176, 124, 58], unten: [222, 168, 80], rand: [150, 104, 46], spitze: [90, 66, 44] },
-    farben: { kopf: [166, 128, 94], nacken: [172, 124, 80], halsseite: [180, 150, 122], brust: [212, 196, 176], bauch: [220, 204, 184], steiss: [214, 182, 144], kehle: [232, 227, 216] },
+    farben: { kopf: [166, 128, 94], nacken: [172, 124, 80], halsseite: [180, 150, 122], brust: [212, 196, 176], bauch: [220, 204, 184], steiss: [214, 182, 144], kehle: [222, 212, 196] },
     extra(o) {
       const { dx, dy, z, x, y } = o, r = o.zufall - .5;
       if (y > 3.8 && dx > -.9) { /* helle Wange und dunkler Zügel */ o.misch([190, 166, 144], o.auf(-.05, -.3, dy + .2 * r) * o.auf(-.9, -.5, dx) * o.auf(.4, .6, z)); o.misch([92, 72, 58], .7 * o.auf(.16, .06, Math.hypot((dx - .34) / 1.7, dy + .03) + .04 * r) * o.auf(.3, .5, z)); }
