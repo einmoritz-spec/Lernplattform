@@ -62,7 +62,7 @@ window.Sammlung = (() => {
   /* ---------- Namensschild ---------- */
   let sch = null, uhr = 0;
   const kleid = (A, f) => (A.f || []).find(x => x[0] === f)?.[1] || "";
-  function weg(gleich) { clearTimeout(uhr); if (!sch) return; const s = sch; sch = null; s.classList.remove("an"); setTimeout(() => s.remove(), gleich ? 0 : 260); }
+  function weg(gleich = false) { clearTimeout(uhr); if (!sch) return; const s = sch; sch = null; if (gleich) return s.remove(); s.classList.remove("an"); setTimeout(() => s.remove(), 260); }
   function schild(t, neu) {
     weg(true); const A = Q[t.art].ART[t.id], s = sch = document.createElement("a"); s.id = "smSchild"; s.style.pointerEvents = "none"; s.href = `#/sammlung/${t.art}/${t.id}`; s.draggable = false;
     const zeile = neu ? "Neu in deiner Sammlung" : kleid(A, t.f);
@@ -70,7 +70,7 @@ window.Sammlung = (() => {
     const b = s.offsetWidth, h = s.offsetHeight, x = Math.max(10, Math.min(innerWidth - b - 10, t.x - b / 2)), oben = t.y - h - 12, unten = Math.min(innerHeight - h - 10, (t.u || t.y + 34) + 10);
     /* über der Art, sonst darunter: nie über Suche, Symbolen oder Karten, wenn es sich vermeiden lässt */
     const frei = y => [0, .5, 1].every(i => [2, h - 2].every(j => !document.elementFromPoint(Math.min(x + b * i, innerWidth - 1), y + j)?.closest(KNOPF))), y = oben > 8 && (frei(oben) || !frei(unten)) ? oben : unten;
-    s.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`; /* wer schnell mehrere Blumen antippt, soll nicht aus Versehen das Schild treffen */ setTimeout(() => { s.style.pointerEvents = ""; }, 600); requestAnimationFrame(() => s.classList.add("an")); uhr = setTimeout(weg, neu ? 5200 : 3400);
+    s.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`; /* wer schnell mehrere Blumen antippt, soll nicht aus Versehen das Schild treffen */ setTimeout(() => { s.style.pointerEvents = ""; }, 600); requestAnimationFrame(() => s.classList.add("an")); uhr = setTimeout(() => weg(), neu ? 5200 : 3400);
   }
   addEventListener("scroll", () => weg(), { passive: true }); addEventListener("hashchange", () => { weg(true); document.documentElement.classList.remove("sm-hand"); zu(); }); addEventListener("resize", () => weg(true));
 
