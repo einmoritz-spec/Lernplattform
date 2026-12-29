@@ -15,3 +15,7 @@ node zeigen.js /tmp/x.png winter kiefer      # nur eine
 
 ## In die App bringen
 `node backen.js [jahreszeit …]` schreibt `bilder/wald/<jahreszeit>.webp` (Computer), `<jahreszeit>-k.webp` (Handy) und das Verzeichnis `BLATT` in `js/szene-wald.js`. `BLATT` nie von Hand ändern. Wo ein Baum steht, bestimmen `js/szene-wald.js` und die Lage in `js/szene-grund.js`.
+
+## Totholz aus der Nähe
+`node nah.js` backt Baumstumpf und liegenden Stamm groß (`bilder/wald/nah-…webp`, Verzeichnis `NAH` in `js/szene-wald.js`). Darauf sitzen Vögel beim Heranzoomen. Nach Änderungen an diesen beiden Modellen neu backen.
+`python3 borke.py` rechnet die Kiefernborke (`bilder/wald/borke-kiefer.webp`) für Spechte am Stamm.

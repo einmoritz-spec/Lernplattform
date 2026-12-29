@@ -235,13 +235,13 @@ function lage(st) {
   for (const L of [hinten, mitte, nah, vorn]) L.sort((a, b) => (a.r ?? 0) - (b.r ?? 0) || a.y - b.y);
   st.lichtung = { kante, hoehe, fern, hinten, mitte, nah, vorn, luecke: LUECKE, fuss: wl + D * (held ? .135 : .17), fussNah: wl + D * (held ? .315 : .385), offen };
   /* Kiefer, an der das Eichhörnchen hinauf- und hinunterläuft: linke Kante des Stamms, Höhe bis in die Krone */
-  { const k = nah.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70 }; }
+  { const k = nah.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70, dick: k.h * .0236 }; }
   /* Kleiner Bach: kommt links aus dem Wald, schlängelt sich über die Lichtung und verschwindet hinter dem Hang vorn. st.weg heißt: Pflanzen und Vögel stehen nicht darin */
   const lauf = t => B * (.395 - .10 * t + (held ? .03 + .06 * t : .018 + .062 * t) * Math.sin((t + .04) ** .72 * 11.5 + 2.2) + .006 * Math.sin(t * 31 + 2)), flach = held ? .34 : .24;   // flach: so stark ist der Boden verkürzt, quer laufende Strecken werden dadurch breit und niedrig
   st.bach = st.weg = y => { const t = klemm((y - wl) / D), n = (lauf(t + .012) - lauf(t - .012)) / (D * .024); return { x: lauf(t) + S * 5 * (rausch(t * 23, 43) - .5), b: meter(st, y) * (.42 + .72 * weich(.02, .6, t)) * (1 + .62 * (rausch(t * 11, 41) - .5)) * Math.min(2.6, Math.hypot(1, n * flach)), t }; }; st.bach.von = wl + D * .035;
   { let y = st.bach.von; while (y < hoch && y < st.boden(st.bach(y).x) + 10 * S) y += 2; st.bach.bis = y; }
   /* Sitzplätze: Stubben, liegender Stamm, Stein und Kanzel */
-  const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id); st.sitze = [sitz(o("stubben"), 0, .86), sitz(o("liegend"), -1.9, .66), sitz(o("liegend"), -.6, .62), sitz(o("liegend"), 1.5, .55)];
+  const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id); st.sitze = [sitz(o("stubben"), 0, st.jahr === "winter" ? .85 : .786), sitz(o("liegend"), -1.9, .604), sitz(o("liegend"), -.6, .556), sitz(o("liegend"), 1.5, .429)];   // Höhen an den gebackenen Bildern gemessen, sonst schwebt der Vogel aus der Nähe
 }
 /* Bildpunkte je Meter in der Höhe y: dieselbe Rechnung wie bei Vögeln und Säugetieren (tiefe in szene-voegel.js), auf ein Reh bezogen */
 const meter = (st, y) => { const f = klemm((y - st.wl) / (st.hoch - st.wl)); return 95 * (st.held ? (.38 + .6 * f) * .74 : (.28 + .7 * f) * Math.max(1, st.s) ** .6) * (st.handy && !st.held ? .8 : 1); };

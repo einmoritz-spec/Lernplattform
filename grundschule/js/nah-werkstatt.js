@@ -15,7 +15,7 @@ async function datei(n) {
 }
 async function hole(id) {
   if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } for (const f of ["allgemein", "grundformen", "_kleid"]) await datei(f);
-  const [a, ...r] = id.split("-"); await datei(a); for (let i = 0; i < r.length && !ARTEN[id]; i++) await datei([a, ...r.slice(0, i + 1)].join("_")); if (!ARTEN[id] && r.length > 1) await datei(a + "_" + r.at(-1)); return ARTEN[id];
+  const [a, ...r] = id.split("-"); await datei(a); if (r.length && !ARTEN[id]) await datei(id); for (let i = 0; i < r.length && !ARTEN[id]; i++) await datei([a, ...r.slice(0, i + 1)].join("_")); if (!ARTEN[id] && r.length > 1) await datei(a + "_" + r.at(-1)); return ARTEN[id];
 }
 const flach = P => { const F = new Float32Array(P.length * 6); P.forEach((v, i) => { F.set(v.p, i * 6); F.set(v.n, i * 6 + 3); }); return F; };
 const modelle = new Map(), SCHLAEGE = 12;

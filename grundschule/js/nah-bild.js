@@ -61,6 +61,61 @@ const VF = `#version 300 es
 in vec2 a;uniform vec4 r;uniform vec2 W;uniform float dir,rot;out vec2 u;void main(){u=a*.5+.5;vec2 q=a*.5*r.zw;q.x*=dir;float c=cos(rot),s=sin(rot);q=vec2(q.x*c-q.y*s,q.x*s+q.y*c);vec2 p=r.xy+q;gl_Position=vec4(p.x/W.x*2.-1.,1.-p.y/W.y*2.,0.,1.);}`;
 const FF = `#version 300 es
 precision highp float;in vec2 u;out vec4 o;uniform sampler2D t;uniform float al,um,lod,weht,zeit,saum;uniform vec3 ton;void main(){vec2 v=um>.5?vec2(u.x,1.-u.y):u;if(weht>0.){float h=1.-v.y;v.x+=weht*h*h*(sin(zeit*1.3+h*1.6)+.5*sin(zeit*2.9+h*3.));}vec4 c=textureLod(t,v,lod);if(lod<.01)c=texture(t,v);if(saum>0.)c*=smoothstep(0.,saum,u.x)*smoothstep(0.,saum,1.-u.x)*smoothstep(0.,saum,1.-u.y);o=vec4(c.rgb*ton,c.a)*al;}`;
+/* Platte: eine Kachel oder die Suchleiste der Startseite als fester Körper, auf dem (oder an dem) der Vogel sitzt. Gerechnet wird in den Maßen der Seite, deshalb ist das erste Bild
+   dasselbe wie dort und die Kante bleibt bei jeder Nähe scharf. q Ort auf dem Element, F Fuß des Vogels, sv Hälfte der sichtbaren Dicke, mat 0 Kachel, 1 Glas, 2 Karte, hn Schneehöhe */
+const FQ = `#version 300 es
+precision highp float;precision highp int;out vec4 o;
+uniform vec2 R,A,F,G,sv,seite,ver;uniform float pr,z,ra,mat,e,un,k,L,sn,vor,nacht,seitlich;uniform vec3 li,a3,ton,sf;uniform vec4 tr;uniform sampler2D t,hn,bg,bg1,bg2;${RAUSCH}
+vec3 land(vec2 p,float b){vec2 u=clamp((p-ver)/k/seite,vec2(.001),vec2(.999));return b<1.?mix(texture(bg,u).rgb,texture(bg1,u).rgb,clamp(b,0.,1.)):mix(texture(bg1,u).rgb,texture(bg2,u).rgb,clamp(b-1.,0.,1.));}
+float rr(vec2 q){vec2 d=abs(q-G*.5)-G*.5+ra;return length(max(d,0.))+min(max(d.x,d.y),0.)-ra;}
+float rand(float x){float d=min(x,G.x-x);return d<ra?ra-sqrt(max(0.,ra*ra-(ra-d)*(ra-d))):0.;}
+float ho(float x){float u=x/G.x,d=1.6/G.x;return (texture(hn,vec2(u-d,.5)).r+2.*texture(hn,vec2(u,.5)).r+texture(hn,vec2(u+d,.5)).r)*.25;}
+float relief(vec2 q){vec2 a=mat2(.8,.6,-.6,.8)*q,b=mat2(.28,.96,-.96,.28)*q,c=mat2(.96,-.28,.28,.96)*q;return n2(a*.32+3.)*1.1+n2(b*.83+1.)*.42+n2(c*2.1)*.16+n2(a*5.3)*.06;}
+vec4 bild(vec2 q){vec2 u=(q-tr.xy)/tr.zw;if(u.x<0.||u.y<0.||u.x>1.||u.y>1.)return vec4(0);return texture(t,u);}
+void main(){
+  vec2 p=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/pr,q=(p-A)/z+F,qf=q-sv;float px=1./(z*pr);vec3 l=normalize(vec3(-.42,.78,.52));
+  float df=rr(qf),dm=df;for(int i=1;i<9;i++)dm=min(dm,rr(q-sv*(1.-float(i)*.25)));
+  float da=clamp(.5-dm/px,0.,1.),fr=clamp(.5-df/px,0.,1.),nah=smoothstep(0.,.3,e);vec4 aus=vec4(0);
+  vec2 g=vec2(rr(qf+vec2(.05,0))-rr(qf-vec2(.05,0)),rr(qf+vec2(0,.05))-rr(qf-vec2(0,.05)));g/=max(length(g),1e-4);
+  vec3 weiss=mix(vec3(1),li,nah);
+  if(vor<.5){
+    /* Schatten in der Luft dahinter wie auf der Startseite */
+    float s=mat<.5?.10*exp(-pow(max(0.,rr(q-vec2(0,7.))+9.)/13.,2.)):mat<1.5?.09*exp(-pow(max(0.,rr(q-vec2(0,9.))+10.)/16.,2.)):.08*exp(-pow(max(0.,rr(q-vec2(0,8.))+9.)/15.,2.));aus=vec4(vec3(.10,.14,.24)*s,s);
+    if(dm<px){
+      float rb=mat<.5?1.15:mat<1.5?.9:1.5,w=clamp(1.+df/rb,0.,1.);vec3 n=normalize(vec3(vec2(g.x,-g.y)*sin(w*1.45),cos(w*1.45))),h=normalize(l+vec3(0,0,1.));vec3 c;
+      float quer=seitlich>.5?(q.y-F.y)/(.30*L):(q.x-F.x-.03*L)/(.12*L),ao=exp(-quer*quer);
+      if(mat<.5||mat>1.5){
+        vec4 b=bild(clamp(qf,vec2(.4),G-.4));vec2 inn=qf-g*max(0.,df+3.);vec4 rnd=bild(clamp(inn,vec2(.4),G-.4));if(mat>1.5){b=vec4(mix(land(p,max(un,1.4)),ton,a3.x),1.);rnd=b;}
+        c=b.rgb/max(b.a,.02);if(b.a<.5)c=rnd.rgb/max(rnd.a,.02);vec3 kante=rnd.rgb/max(rnd.a,.02);
+        float hl=mix(1.,.80+.385*dot(n,l),nah);vec3 vorn=c*hl;
+        /* Glasur: ganz schwache Spiegelung des Himmels, feine Unebenheit */
+        float wol=fb(qf*.055+3.);vorn=mix(vorn,vorn+.10*(land(vec2(p.x,ver.y+wol*seite.y*k*.35),2.)-.35),nah*.55);vorn*=1.+nah*((n2(qf*7.)-.5)*.012+(n2(qf*23.)-.5)*.010);
+        vorn+=pow(max(dot(n,h),0.),70.)*.42*w*nah*weiss;vorn*=1.-.30*nah*ao*exp(-max(-df,0.)/(.035*L));
+        float u=clamp(df/max(2.*length(sv),1e-3),0.,1.);vec3 oben=kante*(seitlich>.5?.93:1.10)+.05*land(vec2(p.x,ver.y+seite.y*k*.2),2.);oben*=1.-.10*u;oben*=1.-.40*ao*(1.-.35*u);oben+=.10*smoothstep(.12,.0,u);
+        c=mix(oben,vorn,fr)*mix(vec3(1),li,nah*.55);
+      }else{
+        /* Glas: am Rand bricht es das Licht, innen sieht man die Landschaft hindurch */
+        float eb=clamp(1.+df/6.,0.,1.),bi=eb*eb*eb;vec3 d=land(p-g*bi*15.*z*nah,max(un*.9,.55*nah));vec2 ri=vec2(.342,.940);float tt=dot(qf-G*.5,ri)/(G.x*.342+G.y*.940)+.5,a=tt<.45?mix(a3.x,a3.y,tt/.45):mix(a3.y,a3.z,(tt-.45)/.55);
+        d=mix(d,weiss,a);float ring=smoothstep(mix(1.,.32,nah),mix(.6,.14,nah),-df)*smoothstep(-px,0.,-df);d=mix(d,weiss,ring*a3.x*mix(1.,.35,nah));d=mix(d,weiss,(1.-nah)*a3.x*1.2*smoothstep(1.6,.2,-df)*max(0.,-g.y));
+        float unten=smoothstep(.2,1.,g.y),licht=pow(max(dot(n,h),0.),48.)*w;d+=nah*weiss*(licht*.38+bi*.09*max(0.,-g.y)+bi*unten*.12+.055*exp(-pow((-df-4.6)/.45,2.))*max(0.,-g.y*.8+.1));d*=1.-nah*.16*bi*abs(g.x);d*=1.-nah*.10*exp(-pow((-df-2.9)/.8,2.));
+        d*=1.-.20*nah*ao*exp(-max(-df,0.)/(.06*L));vec4 b=bild(qf);d=d*(1.-b.a)+b.rgb*mix(vec3(1),li,nah*.6);
+        float u=clamp(df/max(2.*length(sv),1e-3),0.,1.);vec3 oben=mix(land(p-vec2(0,18.*z*nah),1.2),weiss,.30+.18*u);oben*=1.-.40*ao*(1.-.3*u);oben+=weiss*(.22*smoothstep(.14,0.,u)+.20*smoothstep(.84,1.,u));c=mix(oben,d,fr);
+      }
+      aus=mix(aus,vec4(min(c,vec3(1.)),1.),da);
+    }
+  }
+  if(sn>.5){
+    float h=ho(q.x)*step(0.,q.x)*step(q.x,G.x),fein=nah*(fb(vec2(q.x*.55,7.))-.5);h=h>.3?h+fein*1.1:0.;float T=rand(q.x),ob=T-h-sv.y*.6+.3,un1=T+sv.y+.3+min(1.,h/5.)*(1.2+1.5*nah*fb(vec2(q.x*.5,2.)));
+    if(vor>.5)ob=max(ob,F.y-L*(.012+.030*n2(vec2(q.x*24./L,1.)))+max(0.,abs(q.x-F.x)-.10*L)*.10);
+    float a=h>.3?smoothstep(-px,px,q.y-ob)*smoothstep(px,-px,q.y-un1):0.;if(vor>.5)a*=smoothstep(.34*L,.18*L,abs(q.x-F.x));
+    if(vor<.5&&a<1.&&h>.3){float s=.24*smoothstep(3.6,0.,q.y-un1)*step(un1-1.,q.y)*da;aus.rgb*=1.-s;}
+    if(a>0.){float v=clamp((q.y-(T-h-sv.y*.6))/(h+1.8+1.6*sv.y),0.,1.),bu=relief(q+vec2(.12,.16))-relief(q-vec2(.12,.16)),hs1=ho(q.x+1.)-ho(q.x-1.);
+      vec3 hell=mix(sf,vec3(1),.55),tief=mix(sf,vec3(.57,.67,.82),.55);vec3 c=mix(hell,sf,smoothstep(0.,.45,v));c=mix(c,tief,smoothstep(.4,1.,v));c*=1.+nah*(clamp(bu*.55,-.11,.09)-hs1*.03);
+      float ko=n2(q*26.);c*=1.+nah*(ko-.5)*.035;c+=nah*step(.9955,hs(floor(q*13.)))*smoothstep(.5,.1,length(fract(q*13.)-.5))*.4*(1.-v);float quer=(q.x-F.x)/(.15*L);c*=1.-.26*nah*exp(-quer*quer)*smoothstep(F.y-.10*L,F.y+.02*L,q.y);c+=.30*smoothstep(1.1,0.,q.y-(T-h-sv.y*.6))*(1.-.6*nacht)*(1.-nah*.6);
+      c*=mix(vec3(1),min(vec3(1),li*1.05+.02),nah*nacht);aus=mix(aus,vec4(min(c,vec3(1.)),1.),a);}
+  }
+  if(aus.a<.002)discard;o=aus;
+}`;
 /* Halme: jeder ein schmaler, gebogener Streifen */
 const VH = `#version 300 es
 in vec2 a;in vec4 i;in vec4 j;uniform vec2 W;uniform vec2 A;uniform float hy,s,f,L,T,wuchs,wind,pr;out vec4 v;out float w;
@@ -87,8 +142,7 @@ void main(){vec3 q=p,m=n;haut(q,m);vec3 l=LB*(q-M0);gl_Position=vec4(l.xy*1.5/cm
 const FTS = `#version 300 es
 precision highp float;in vec2 u;flat in float a;void main(){float A=floor(a+.01);if(A>.5&&A<4.5&&abs(u.y)>1.2-pow(u.x,3.))discard;}`;
 const klemm2 = (x, a) => Math.max(a, x), mal3 = (A, B) => { const R = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) R[i * 3 + j] = A[i * 3] * B[j] + A[i * 3 + 1] * B[3 + j] + A[i * 3 + 2] * B[6 + j]; return R; }, spalten = B => new Float32Array([B[0], B[3], B[6], B[1], B[4], B[7], B[2], B[5], B[8]]), mv = (B, v) => [0, 1, 2].map(i => B[i * 3] * v[0] + B[i * 3 + 1] * v[1] + B[i * 3 + 2] * v[2]);
-/* kipp stellt einen Specht an den senkrechten Stamm */
-const blick = (gier, neig, roll, kipp = 0) => { const kk = kipp * Math.PI / 180, a = gier * Math.PI / 180, b = neig * Math.PI / 180, r = roll * Math.PI / 180; return mal3([1, 0, 0, 0, Math.cos(b), -Math.sin(b), 0, Math.sin(b), Math.cos(b)], mal3([Math.cos(a), 0, Math.sin(a), 0, 1, 0, -Math.sin(a), 0, Math.cos(a)], mal3([Math.cos(kk), -Math.sin(kk), 0, Math.sin(kk), Math.cos(kk), 0, 0, 0, 1], [1, 0, 0, 0, Math.cos(r), -Math.sin(r), 0, Math.sin(r), Math.cos(r)]))); };
+const blick = (gier, neig, roll, kipp = 0) => { const a = gier * Math.PI / 180, b = neig * Math.PI / 180, r = roll * Math.PI / 180; return mal3([1, 0, 0, 0, Math.cos(b), -Math.sin(b), 0, Math.sin(b), Math.cos(b)], mal3([Math.cos(a), 0, Math.sin(a), 0, 1, 0, -Math.sin(a), 0, Math.cos(a)], mal3([Math.cos(kipp * Math.PI / 180), -Math.sin(kipp * Math.PI / 180), 0, Math.sin(kipp * Math.PI / 180), Math.cos(kipp * Math.PI / 180), 0, 0, 0, 1], [1, 0, 0, 0, Math.cos(r), -Math.sin(r), 0, Math.sin(r), Math.cos(r)]))); };
 
 function neu(c, grob) {
   const g = c.getContext("webgl2", { alpha: false, antialias: true, powerPreference: "high-performance", preserveDrawingBuffer: false }); if (!g) return null;
@@ -96,9 +150,9 @@ function neu(c, grob) {
   const fertig = p => { if (p.ok === undefined) { p.ok = g.getProgramParameter(p, g.LINK_STATUS); if (!p.ok) { const t = [g.getProgramInfoLog(p), g.getShaderInfoLog(p[g.VERTEX_SHADER]), g.getShaderInfoLog(p[g.FRAGMENT_SHADER])].join(" | "); console.error("Heranzoomen:", t); throw new Error(t); } } return p; };
   let P; const nimm = p => { P = fertig(p); g.useProgram(p); }, ort = n => { if (!P.u.has(n)) P.u.set(n, g.getUniformLocation(P, n)); return P.u.get(n); };
   const u = (n, ...v) => { const o = ort(n); if (o === null) return; const w = v[0]; Array.isArray(w) ? g["uniform" + w.length + "f"](o, ...w) : g["uniform" + v.length + "f"](o, ...v); }, tx = (n, i, t) => { g.activeTexture(g.TEXTURE0 + i); g.bindTexture(g.TEXTURE_2D, t); g.uniform1i(ort(n), i); };
-  const pW = prog(VQ, FW), pAb = prog(VQ, FAB), pAuf = prog(VQ, FAUF), pF = prog(VF, FF), pH = prog(VH, FH), pP = prog(VP, FP), pS = prog(VTS, FTS); let pT = null;
+  const pW = prog(VQ, FW), pAb = prog(VQ, FAB), pAuf = prog(VQ, FAUF), pF = prog(VF, FF), pH = prog(VH, FH), pP = prog(VP, FP), pS = prog(VTS, FTS), pQ = prog(VQ, FQ); let pT = null;
   const vaQ = g.createVertexArray(), bQ = g.createBuffer(); g.bindVertexArray(vaQ); g.bindBuffer(g.ARRAY_BUFFER, bQ); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0);
-  for (const p of [pW, pAb, pAuf, pF]) g.bindAttribLocation(p, 0, "a"); for (const p of [pH, pP]) { g.bindAttribLocation(p, 0, "a"); g.bindAttribLocation(p, 1, "i"); g.bindAttribLocation(p, 2, "j"); } for (const p of [pW, pAb, pAuf, pF, pH, pP]) g.linkProgram(p);
+  for (const p of [pW, pAb, pAuf, pF, pQ]) g.bindAttribLocation(p, 0, "a"); for (const p of [pH, pP]) { g.bindAttribLocation(p, 0, "a"); g.bindAttribLocation(p, 1, "i"); g.bindAttribLocation(p, 2, "j"); } for (const p of [pW, pAb, pAuf, pF, pH, pP, pQ]) g.linkProgram(p);
   const voll = () => { g.bindVertexArray(vaQ); g.drawArrays(g.TRIANGLE_STRIP, 0, 4); };
   const leer = (b, h, mip, tex) => { const t = tex || g.createTexture(); g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, t); if (b) g.texImage2D(g.TEXTURE_2D, 0, g.RGBA8, b, h, 0, g.RGBA, g.UNSIGNED_BYTE, null); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, mip ? g.LINEAR_MIPMAP_LINEAR : g.LINEAR); return t; };
   const ziel = (b, h, mip) => { b = Math.max(2, Math.round(b)); h = Math.max(2, Math.round(h)); const t = leer(b, h, mip), fb = g.createFramebuffer(); g.bindFramebuffer(g.FRAMEBUFFER, fb); g.framebufferTexture2D(g.FRAMEBUFFER, g.COLOR_ATTACHMENT0, g.TEXTURE_2D, t, 0); return { t, fb, b, h }; }, wegZiel = z => { if (z) { g.deleteTexture(z.t); g.deleteFramebuffer(z.fb); } };
@@ -108,7 +162,7 @@ function neu(c, grob) {
   function weich(t, b, h, n) { g.disable(g.BLEND); const Z = []; let q = t, x = b, y = h; for (let i = 0; i < n; i++) { nimm(pAb); u("q", [.5 / x, .5 / y]); const z = ziel(x / 2, y / 2); g.viewport(0, 0, z.b, z.h); tx("t", 0, q); voll(); Z.push(z); q = z.t; x = z.b; y = z.h; } for (let i = n - 2; i >= 0; i--) { nimm(pAuf); u("q", [.5 / Z[i + 1].b, .5 / Z[i + 1].h]); g.bindFramebuffer(g.FRAMEBUFFER, Z[i].fb); g.viewport(0, 0, Z[i].b, Z[i].h); tx("t", 0, Z[i + 1].t); voll(); } Z.slice(1).forEach(wegZiel); return Z[0]; }
 
   /* ---------- Szene ---------- */
-  let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, klein, baum = null, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0;
+  let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, fern2, platte, klein, baum = null, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0;
   const E = { };
   function groesse(w, h, p) { W = w; H = h; pr = p; const b = Math.round(w * p), k = Math.round(h * p); if (c.width !== b || c.height !== k) { c.width = b; c.height = k; wegZiel(zH); wegZiel(zV); zH = zV = null; } }
   /* s: { seite: Leinwand der Startseite in ganzer Breite, … Farben und Maße } */
@@ -167,21 +221,28 @@ function neu(c, grob) {
     const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 });
     if (fern) { eben(E.w.t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
-    const legt = (o, al) => flach(o.t.t ?? o.t, z.ax + (o.b / 2 - o.ax) * z.s / o.q, z.ay + (o.h / 2 - o.ay) * z.s / o.q, o.b * z.s / o.q, o.h * z.s / o.q, { al });
+    const legt = (o, al) => flach(o.t.t, z.ax + (o.b / 2 - o.ax) * z.s / o.q, z.ay + (o.h / 2 - o.ay) * z.s / o.q, o.b * z.s / o.q, o.h * z.s / o.q, { al });
+    if (platte) platteMalen(z, 0);
     if (baum) legt(baum.fern, 1);
-    if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0 }); }
+    if (fern2) { const f = S.fern2; flach(fern2.t, z.ax + (f.b / 2 - f.ax) * z.s / f.q, z.ay + (f.h / 2 - f.ay) * z.s / f.q, f.b * z.s / f.q, f.h * z.s / f.q, { lod: 0, al: z.fern ?? 1, ton: f.ton }); }
+    if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0, ton: S.sitz.ton }); }
     if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T });
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: z.steil || (z.kipp || 0) * dir });
+    if (platte?.hn) platteMalen(z, 1);
     /* Schaut der Vogel aus dem Loch, liegt der Stamm mit ausgesparter Öffnung noch einmal davor */
     if (baum?.fernVor) { legt(baum.fernVor, 1); if (z.sitz > 0) legt(baum.nahVor, z.sitz); }
     if (z.nachher) z.nachher({ flach, lage: tm });
     if (fern) { gras(z, 0, S.scharf[0], pr); eben(E.v.t); }
     zahl++;
   }
-  const baumWeg = () => { if (baum) for (const o of Object.values(baum)) if (o) g.deleteTexture(o.t.t ?? o.t); baum = null; };
-  const dazu = { baum: B => { baumWeg(); baum = {}; for (const [k, o] of Object.entries(B)) baum[k] = o && { ...o, t: bild(o.c), c: null }; }, sitz: s => { S.sitz = s; if (sitz) g.deleteTexture(sitz.t); sitz = s && bild(s.c); }, klein: s => { S.klein = s; if (klein) g.deleteTexture(klein.t); klein = s && bild(s.c); }, mit: l => { mit = l.sort((a, b) => b.dz - a.dz).map(m => ({ ...m, t: bild(m.c) })); } };
-  function frei() { baumWeg(); for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein]) if (t) g.deleteTexture(t.t); wegZiel(bg1); wegZiel(bg2); wegZiel(E.w); wegZiel(E.v); E.w = E.v = null; bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
-  return { groesse, szene, tierProgramm, modell, zeichne, dazu, frei, g, c, tier: () => tier, zahl: () => zahl, warm: () => { try { [pW, pAb, pAuf, pF, pH, pP, pS].forEach(fertig); return true; } catch { return false; } } };
+  function platteMalen(z, vor) {
+    const p = S.platte, q = z.s / p.s0; nimm(pQ); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); u("R", [c.width, c.height]); u("pr", pr); u("A", [z.ax, z.ay]); u("z", q); u("F", z.F); u("G", p.G); u("ra", p.ra); u("mat", p.mat); u("sv", p.seitlich ? [p.dick * .10 * z.dicke, p.dick * .045 * z.dicke] : [0, p.dick * .5 * z.dicke]); u("seitlich", p.seitlich ? 1 : 0); u("a3", p.a3); u("ton", p.ton); u("tr", p.tr); u("L", S.L * p.s0);
+    u("e", z.e); u("un", z.un); u("k", z.k); u("ver", [z.ox, z.oy]); u("seite", [S.breit, S.hoch]); u("li", S.li); u("nacht", p.nacht); u("sn", platte.hn ? 1 : 0); u("sf", p.sf || [1, 1, 1]); u("vor", vor); tx("t", 0, platte.t?.t || bg2.t); tx("hn", 1, platte.hn || bg2.t); tx("bg", 2, bg.t); tx("bg1", 3, bg1.t); tx("bg2", 4, bg2.t); voll();
+  }
+  const baumWeg = () => { if (baum) for (const o of Object.values(baum)) if (o) g.deleteTexture(o.t.t); baum = null; };
+  const dazu = { baum: B => { baumWeg(); baum = {}; for (const [k, o] of Object.entries(B)) baum[k] = o && { ...o, t: bild(o.c), c: null }; }, fern: s => { S.fern2 = s; if (fern2) g.deleteTexture(fern2.t); fern2 = s && bild(s.c); }, platte: p => { S.platte = p; platte = { t: p.c && bild(p.c) }; if (p.schnee) { const t = platte.hn = g.createTexture(); g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, t); g.texImage2D(g.TEXTURE_2D, 0, g.R16F, p.schnee.length, 1, 0, g.RED, g.FLOAT, new Float32Array(p.schnee)); for (const [a, b] of [[g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE], [g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE], [g.TEXTURE_MIN_FILTER, g.LINEAR], [g.TEXTURE_MAG_FILTER, g.LINEAR]]) g.texParameteri(g.TEXTURE_2D, a, b); } }, plattenbild: k => { if (!platte) return; if (platte.t) g.deleteTexture(platte.t.t); platte.t = bild(k); }, sitz: s => { S.sitz = s; if (sitz) g.deleteTexture(sitz.t); sitz = s && bild(s.c); }, klein: s => { S.klein = s; if (klein) g.deleteTexture(klein.t); klein = s && bild(s.c); }, mit: l => { mit = l.sort((a, b) => b.dz - a.dz).map(m => ({ ...m, t: bild(m.c) })); } };
+  function frei() { baumWeg(); for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein, fern2, platte?.t]) if (t) g.deleteTexture(t.t); if (platte?.hn) g.deleteTexture(platte.hn); fern2 = platte = null; wegZiel(bg1); wegZiel(bg2); wegZiel(E.w); wegZiel(E.v); E.w = E.v = null; bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
+  return { groesse, szene, tierProgramm, modell, zeichne, dazu, frei, g, c, tier: () => tier, zahl: () => zahl, warm: () => { try { [pW, pAb, pAuf, pF, pH, pP, pS, pQ].forEach(fertig); return true; } catch { return false; } } };
 }
 return { neu };
 })();
