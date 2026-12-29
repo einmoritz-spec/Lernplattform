@@ -48,7 +48,7 @@ const haltung = () => ({
 /* ---------- Schattierer ---------- */
 const FARBE = `vec3 lin(vec3 c){return c*c*(c*.305306+.682171)+c*.0125229;}`;
 const KNOCHEN = `
-uniform mat4 uK;uniform vec4 uQ[5],uP[5],uE[5],uHQ[10],uHP[10],uHE[10];
+uniform mat4 uK;uniform vec4 uQ[5],uP[5],uE[5],uHQ[12],uHP[12],uHE[12];
 vec3 dr(vec4 q,vec3 p){return p+2.*cross(q.xyz,cross(q.xyz,p)+q.w*p);}
 void gelenk(int b,float w,inout vec3 p,inout vec3 n,inout vec3 d){ if(b>4){int i=b-5;vec3 P=dr(uHQ[i],p-uHP[i].xyz)+uHP[i].xyz+uHE[i].xyz,N=dr(uHQ[i],n),D=dr(uHQ[i],d);if(w>0.){int j=i+1;P=mix(P,dr(uHQ[j],p-uHP[j].xyz)+uHP[j].xyz+uHE[j].xyz,w);N=mix(N,dr(uHQ[j],n),w);D=mix(D,dr(uHQ[j],d),w);}p=P;n=normalize(N);d=normalize(D);}else if(b>0&&w>0.){vec4 a=normalize(mix(vec4(0,0,0,1),uQ[b],w));p=dr(a,p-uP[b].xyz)+uP[b].xyz+uE[b].xyz*w;n=dr(a,n);d=dr(a,d);} p=(uK*vec4(p,1.)).xyz;n=mat3(uK)*n;d=mat3(uK)*d; }`;
 /* Licht: warme Sonne mit Schatten, kühler Himmel, Widerschein vom Boden. Haariges Material streut weich. */
@@ -290,7 +290,7 @@ function bild(gl, bin, federbild, wahl = {}) {
   const { HUEFTE, HALS, SCHW, KNIE, FERSE } = art, KIEFER = GR0 ? art.KIEFER : kp([2.62, 5.28, 0]), T0 = v.l(v.p(FERSE, KNIE, -1)), TARSUS = GR0 ? art.tarsus : 1.62 * art.bein, HEBEN = (art.bein - 1) * 2.35, FH = GR0 ? art.fh : .16, ST0 = art.stand, KOE = new Float32Array(art.koerper.flatMap(([m, r, w, k]) => [m[0], m[1], k, w, r[0], r[1], r[2], 0])), WG = (art.fluegel ? art.fluegel.g : 1) * art.RUMPF[0], DK = art.beindicke;
   const boden = wahl.boden || (() => 0), lin = c => c.map(x => pow(x / 255, 2.2)), SCHIL = (() => { const S = art.schillern || {}, a = S.a || [40, 150, 110], b = S.b || [120, 60, 170]; return new Float32Array([a, b, S.schwanzA || a, S.schwanzB || b].flatMap(lin)); })();
   /* Große Bautypen: der Hals hat acht Gelenke. Haltungen aus der Werkstatt (art.posen) sagen je Glied, um wie viel es sich dreht und streckt, und mischen sich nach Gewicht */
-  const HG = GR0 ? art.HALS : [], NG = HG.length - 1, HQ = new Float32Array(40), HP = new Float32Array(40), HE = new Float32Array(40);
+  const HG = GR0 ? art.HALS : [], NG = HG.length - 1, HQ = new Float32Array(48), HP = new Float32Array(48), HE = new Float32Array(48);
   function posen(h) {
     const r = { w: Array(NG).fill(0), l: Array(NG).fill(1), nick: 0, dx: 0, dy: 0, kopf: 0, kn: 0, kd: 0, kr: 0, schnabel: 0, schwanz: 0 }, L = { ...h.posen }; if (h.flug && art.posen.flug && L.flug === undefined) L.flug = h.flug;
     for (const n in L) { const p = art.posen[n], g = L[n]; if (!p || !(g > .0005)) continue; for (let i = 0; i < NG; i++) { r.w[i] += p.w[i] * g; r.l[i] += (p.l[i] - 1) * g; } for (const k of ["nick", "dx", "dy", "kopf", "kn", "kd", "kr", "schnabel", "schwanz"]) r[k] += p[k] * g; } return r;
@@ -304,6 +304,7 @@ function bild(gl, bin, federbild, wahl = {}) {
     for (let i = 1; i < NG; i++) { const f = [0, 0, 0, 0, 0, .22, .58][i] || 0, w = mi((p.w[i - 1] + p.w[i]) / 2, kopfN, f); T.push(q.mal(q.a(0, 1, 0, kd * .72 * pow(i / NG, 1.4)), q.a(0, 0, 1, w))); } T.push(lokal);
     const setz = (i, Q, von, nach) => { HQ.set(Q, i * 4); HP.set(von, i * 4); HE.set(v.p(nach, von, -1), i * 4); }; for (let i = 0; i <= NG; i++) { const f = i / NG; setz(i, T[i], [...HG[i], 0], v.p(P2[i], [h.halsv * .6 * f, h.hals * .6 * f, 0])); }
     const K7 = [...HG[NG], 0], N7 = v.p(P2[NG], [h.halsv * .6, h.hals * .6, 0]), sch = h.schnabel + p.schnabel, kief = v.p(N7, q.dreh(lokal, v.p(KIEFER, K7, -1))); setz(NG + 1, q.mal(lokal, q.a(0, 0, 1, sch * .22)), KIEFER, kief); setz(NG + 2, q.mal(lokal, q.a(0, 0, 1, -sch * .78)), KIEFER, kief);
+    /* Federohren: Gelenk am Kopf, im Flug nach hinten angelegt */ if (art.ohr) { const o = [...art.ohr.ort, 0], an = max(h.ohr || 0, h.flug || 0); setz(NG + 3, lokal, K7, N7); setz(NG + 4, q.mal(lokal, q.a(0, 0, 1, art.ohr.winkel * an)), o, v.p(N7, q.dreh(lokal, v.p(v.p(o, K7, -1), [0, -(art.ohr.tief || 0) * an, 0])))); }
     const qs = q.mal(q.a(0, 0, 1, -h.schwanz + p.schwanz * (h.flug ? 1 - h.flug : 1)), q.a(0, 1, 0, h.schwanzs)); const Q = [[0, 0, 0, 1], lokal, qs], P = [[0, 0, 0], K7, SCHW], E = [[0, 0, 0], v.p(N7, K7, -1), [0, 0, 0]]; G.kopf = lokal; beinG(h, G, Q, P, E); G.Q = Q; G.P = P; G.E = E; return G;
   }
   /* Beine großer Vögel: wie bei den kleinen, nur mit den wahren Längen */

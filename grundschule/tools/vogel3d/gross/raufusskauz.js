@@ -1,7 +1,7 @@
 "use strict";
 const { eule, klemm } = require("./_greife-eulen.js");
 /* Raufußkauz: großer eckiger Kopf, fast weißer Schleier mit dunklem Rand, hochgezogene Brauen (erstaunter Blick), dunkler Keil zwischen Auge und Schnabel, Füße dicht befiedert */
-module.exports = (alt, kleid, H) => { const { M, weich } = H; return eule(alt, H, {
+module.exports = (alt, kleid, H) => { const { M, weich } = H; return eule(alt, H, { spreite: { },
   ton: .55, gross: .92, lid: .80, neig: .04, auge: { farbe: "#f4cf30", pupille: .46, ring: "#14100c" }, schnabel: { laenge: 1.05 }, wesen: { gewichte: { kopfwippen: .6, schlafen: 2, schreiten: 0, picken: 0 } },
   gesicht: { scheibe: ["#ddd4c4", "#f2ede2"], ab: .64, hoch: .80, tief: 1.0, ringe: .1, seite: 1.1, augen: "#4a392c", augenweit: .10, augenstark: .8, rand: "#35241a", randBreit: .12, striche: [[[[.20, -.02], [.12, -.18]], "#33251c", .08, .7], [[[.10, .34], [.24, .58], [.46, .74]], "#fbf8f1", .09, .7]] },
   kopf(p) { return { c: M("#6d4f39", "#83634a", p.w), muster: p.w > .4 ? ["#ece2cf", 4, .09] : null, b: .4 }; },
