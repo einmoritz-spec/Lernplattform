@@ -29,7 +29,7 @@ const DA = {
   //
   // ---------- Kunst ----------
   //
-  kunst: "",
+  kunst: "abstrakte-kunst ausstellung-museum bauen-architektur bildaufbau bilder-betrachten collage-montage drucken farben-entdecken farben-herstellen farben-mischen farben-wirkung fotografie kunst-aus-thueringen land-art landschaft-jahreszeiten lebende-bilder malen-techniken masken-verkleiden plastisches-gestalten portraet punkt-linie-muster raeume-verwandeln schattentheater schrift-gestalten spielfiguren spuren-stempeln tiere-in-der-kunst trickfilm zeichnen-hinsehen",
   //
   // ---------- Englisch ----------
   //

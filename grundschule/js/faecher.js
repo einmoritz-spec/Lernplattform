@@ -25,7 +25,7 @@
     musik: { name: "Musik", kuerzel: "Mu", editor: "f:musik", spaeter: true, bereiche: [
       ["singen", "Singen und Sprechen"], ["musizieren", "Musizieren"], ["hoeren", "Musik hören"],
       ["bewegen", "Musik und Bewegung"], ["zeichen", "Noten und Zeichen"], ["kultur", "Musik in unserer Welt"]] },
-    kunst: { name: "Kunst", nameLsa: "Gestalten", kuerzel: "Ku", editor: "f:kunst", spaeter: true, bald: true, bereiche: [
+    kunst: { name: "Kunst", nameLsa: "Gestalten", kuerzel: "Ku", editor: "f:kunst", spaeter: true, bereiche: [
       ["farbe", "Farbe"], ["grafik", "Grafik, Druck, Schrift"], ["raum", "Fläche, Körper, Raum"],
       ["spiel", "Spiel"], ["kunst", "Kunst begegnen"], ["medien", "Foto und Film"]] },
     englisch: { name: "Englisch", kuerzel: "En", editor: "f:englisch", spaeter: true, bereiche: [

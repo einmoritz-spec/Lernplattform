@@ -2,7 +2,8 @@
    Aufruf: node grundschule/tools/test/blaetter_uebersicht_test.js [URL]   (vorher im Repo: python3 -m http.server 8766) */
 const { chromium } = require("playwright");
 const U = process.argv[2] || "http://localhost:8766/grundschule/";
-const V = require("../../daten/arbeitsblaetter.json"), ALLE = Object.values(V).flat().length;
+const SPAETER = [...require("fs").readFileSync(__dirname + "/../../js/faecher.js", "utf8").matchAll(/^ {4}(\w+): \{.*spaeter: true/gm)].map(m => m[1]);   // anfangs ausgeschaltete Fächer
+const V = Object.fromEntries(Object.entries(require("../../daten/arbeitsblaetter.json")).filter(([k]) => !SPAETER.includes(k.split("/")[0]))), ALLE = Object.values(V).flat().length;
 let gut = 0, fehler = 0;
 const ok = (was, ja, info = "") => { if (ja) { gut++; return; } fehler++; console.log("FEHLER " + was + (info !== "" ? " (" + info + ")" : "")); };
 

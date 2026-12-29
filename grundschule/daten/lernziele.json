@@ -563,6 +563,10 @@
    "form": "k",
    "pruef": "op"
   },
+  "kunst": {
+   "form": "k",
+   "pruef": "op"
+  },
   "englisch": {
    "form": "k",
    "pruef": "op"
@@ -624,6 +628,10 @@
     "th/musik",
     "8"
    ],
+   "kunst": [
+    "th/kunst",
+    "7"
+   ],
    "englisch": [
     "th/englisch",
     "5"
@@ -681,6 +689,10 @@
    "musik": [
     "th/musik",
     "9"
+   ],
+   "kunst": [
+    "th/kunst",
+    "10"
    ]
   }
  },
@@ -1279,6 +1291,45 @@
      ]
     }
    ]
+  },
+  "kunst": {
+   "lp": "th/kunst",
+   "seite": "7",
+   "gruppen": [
+    {
+     "t": "Sach- und Methodenkompetenz",
+     "th": [
+      "methode"
+     ],
+     "l": [
+      "Wissen über Materialien, Techniken, Fachbegriffe sowie kunsthistorische Zusammenhänge anwenden",
+      "Bilder und Kunstwerke wahrnehmen, analysieren, interpretieren und reflektieren und sich deren Inhalt über verschiedene methodische und mediale Zugänge erschließen",
+      "aus einem Fundus künstlerischer Strategien, Verfahren und Techniken, Materialien und gestalterischer Mittel entsprechend der Gestaltungsabsicht wählen und diese gezielt anwenden",
+      "selbst gestalterisch produzieren, Ergebnisse reflektieren und weiterentwickeln",
+      "sich durch den bewussten Einsatz von Sprache, Mimik und Gestik ausdrücken",
+      "über verschiedene Kompositionselemente, künstlerische Verfahren und Ausdrucksmöglichkeiten reflektieren"
+     ]
+    },
+    {
+     "t": "Selbst- und Sozialkompetenz",
+     "th": [
+      "selbst",
+      "sozial"
+     ],
+     "l": [
+      "ästhetische Phänomene sensibel wahrnehmen und situationsbezogen sowohl verbal als auch gestalterisch darauf reagieren",
+      "ausdauernd und konzentriert arbeiten",
+      "sorgfältig mit Werkzeugen und sinnvoll mit Materialien umgehen",
+      "sich als agierendes Subjekt wahrnehmen und Vertrauen in die eigenen Fähigkeiten entwickeln",
+      "in kooperativen Arbeitsformen eigene Stärken und die der anderen erkennen, nutzen und einschätzen",
+      "Genussfähigkeit entwickeln",
+      "eigene kreative Umsetzungen begründen",
+      "Hinweise aufgreifen und umsetzen",
+      "unterschiedliche Sicht- und Ausdrucksweisen tolerieren",
+      "Irritationen, Enttäuschungen und Frustrationen aushalten, bewältigen und als neue Lernchance nutzen"
+     ]
+    }
+   ]
   }
  },
  "zielebenen": {
@@ -1345,6 +1396,7 @@
     "schulgarten": "Die Schülerinnen und Schüler",
     "werken": "Die Schülerinnen und Schüler",
     "musik": "Die Schülerinnen und Schüler",
+    "kunst": "Die Schülerinnen und Schüler",
     "englisch": "Die Schülerinnen und Schüler"
    }
   },
@@ -2106,6 +2158,55 @@
     "inhalt": "Inhalt …",
     "op": "Operator …"
    }
+  }
+ },
+ "kunst": {
+  "operatoren": {
+   "lp": "th/kunst",
+   "seite": "23–24",
+   "gruppen": [
+    {
+     "name": "Praktisch",
+     "tip": "Praktische Operatoren",
+     "verben": [
+      "skizzieren",
+      "zeichnen",
+      "malen",
+      "drucken",
+      "formen",
+      "konstruieren",
+      "gestalten",
+      "darstellen",
+      "experimentieren",
+      "ergänzen",
+      "vervollständigen",
+      "verändern",
+      "planen",
+      "entwickeln",
+      "konzipieren"
+     ]
+    },
+    {
+     "name": "Theoretisch",
+     "tip": "Theoretische Operatoren",
+     "verben": [
+      "nennen",
+      "aufzählen",
+      "beschreiben",
+      "betrachten",
+      "vergleichen",
+      "zusammenfassen",
+      "erklären",
+      "untersuchen",
+      "auswählen",
+      "entscheiden",
+      "begründen",
+      "beurteilen",
+      "reflektieren",
+      "interpretieren"
+     ]
+    }
+   ]
   }
  }
 }

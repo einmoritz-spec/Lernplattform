@@ -2228,6 +2228,10 @@
   "wm-1d745d23": [
    "Hemmer at French Wikipedia, CC BY-SA 3.0, commons.wikimedia.org",
    "Hemmer at French Wikipedia, CC BY-SA 3.0"
+  ],
+  "hokusai": [
+   "Katsushika Hokusai: Unter der Welle bei Kanagawa, um 1830–32, The Metropolitan Museum of Art, gemeinfrei",
+   "Hokusai, Unter der Welle bei Kanagawa, The Met, gemeinfrei"
   ]
  },
  "ordner": {
@@ -3779,7 +3783,8 @@
   "sachunterricht/obst-gemuese/steck-zitrone.webp": "wm-3231405b",
   "sachunterricht/obst-gemuese/steck-rote-bete.webp": "wm-28bb661f",
   "sachunterricht/obst-gemuese/steck-pastinake.webp": "wm-536efd0b",
-  "sachunterricht/haustiere/steck-frettchen.webp": "wm-1d745d23"
+  "sachunterricht/haustiere/steck-frettchen.webp": "wm-1d745d23",
+  "kunst/welle.webp": "hokusai"
  },
  "offen": {}
 }

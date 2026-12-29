@@ -3,7 +3,7 @@ Dazu bilder/symbol-<fach>-dunkel.svg für den dunklen Modus: dunkel getönte Fl�
 Aufruf: python3 tools/symbole_start.py"""
 from pathlib import Path
 ZIEL = Path(__file__).resolve().parent.parent / "bilder"
-FARBE = dict(mathe="#2d6cdf", deutsch="#e2513b", sachunterricht="#23935a", schulgarten="#7c8f1c", werken="#b3652a", musik="#c98300", englisch="#1189b0", gestalten="#8a5cc7", arbeitsblatt="#4a5568")
+FARBE = dict(mathe="#2d6cdf", deutsch="#e2513b", sachunterricht="#23935a", schulgarten="#7c8f1c", werken="#b3652a", musik="#c98300", kunst="#cc3a83", englisch="#1189b0", gestalten="#8a5cc7", arbeitsblatt="#4a5568")
 
 def mix(c, p, zu="#ffffff"):
     a = [int(c[i:i + 2], 16) for i in (1, 3, 5)]; b = [int(zu[i:i + 2], 16) for i in (1, 3, 5)]
@@ -31,6 +31,10 @@ def symbol(f, dunkel=False):
         musik="".join(f'<rect y="{30 + 16 * i}" width="120" height="3" fill="{t2}"/>' for i in range(5))
               + f'<path d="M46 34l46-10v13L46 47z" fill="{d}"/><rect x="42" y="34" width="7" height="52" rx="3" fill="{d}"/><rect x="85" y="25" width="7" height="52" rx="3" fill="{d}"/>'
               + "".join(f'<ellipse cx="{x}" cy="{y}" rx="14" ry="10.5" transform="rotate(-18 {x} {y})" fill="{c}"/>' for x, y in ((36, 86), (79, 77))),
+        # Malpalette mit Pinsel
+        kunst=f'<path d="M57 26C31 26 14 43 14 64c0 21 17 36 39 36 9 0 12-5 10-12-2-8 3-13 11-13h12c10 0 16-6 16-15C102 39 82 26 57 26z" fill="{t3}"/>'
+              + "".join(f'<circle cx="{x}" cy="{y}" r="8.5" fill="{f_}"/>' for x, y, f_ in ((36, 60, c), (50, 43, weiss), (72, 42, d), (41, 81, t2)))
+              + f'<g transform="rotate(40 82 64)"><rect x="77" y="14" width="10" height="50" rx="5" fill="{d}"/><rect x="75.5" y="60" width="13" height="14" fill="{weiss}"/><path d="M75 74h14c3 10-1 19-7 26-6-7-10-16-7-26z" fill="{c}"/></g>',
         # zwei Sprechblasen, in der großen „Hi“, in der kleinen drei Punkte
         englisch=f'<path d="M66 60h30a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10v11l-13-11H66a10 10 0 0 1-10-10V70a10 10 0 0 1 10-10z" fill="{t3}"/><path d="M26 20h54a12 12 0 0 1 12 12v30a12 12 0 0 1-12 12H48L32 89V74h-6a12 12 0 0 1-12-12V32a12 12 0 0 1 12-12z" fill="{c}"/>'
                  + strich("M35 34v26M53 34v26M35 47h18M68 46v14", weiss, 6.5) + f'<circle cx="68" cy="36" r="4" fill="{weiss}"/>' + "".join(f'<circle cx="{x}" cy="78" r="3.6" fill="{weiss}"/>' for x in (72, 83, 94)),
