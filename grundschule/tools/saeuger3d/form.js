@@ -52,7 +52,7 @@ function backe(id) {
     [oben, F.netz[0], kiste, p => p[0] < F.kopf + .3 && p[1] > F.pfote - .3], [oben, F.netz[1], [[F.kopf - 1, F.nah + 1], ky, [-hk, hk]], p => p[0] > F.kopf - .3 && p[0] < F.nah + .2 && p[1] > F.pfote], [oben, F.netz[2], [[F.nah - .6, kx[1]], [ky[1] > 0 ? g.kopf[1] - 8 : 0, g.kopf[1] + 7], [-6, 6]], p => p[0] > F.nah - .2],
     ...(F.pfote < 0 ? [] : [1, -1]).map(s => [oben, .235, [kx.map((x, i) => i ? min(x, F.kopf) : x), [-.6, F.pfote + .8], s > 0 ? [0, kz[1]] : [kz[0], 0]], p => p[1] < F.pfote && p[0] < F.kopf]),
     [unten, F.netz[2], [[MX - 2.4, kx[1]], [g.kopf[1] - 7, g.kopf[1] + 1], [-4, 4]], () => true, "kiefer"],
-    ...(O.keins ? [] : [1, -1]).map(s => { const R = max(O.hoch, O.breit) + .6; return [ohr, .23, [[O.ort[0] - R, O.ort[0] + R], [O.ort[1] - R, O.ort[1] + R], [s * O.ort[2] - R, s * O.ort[2] + R]], () => true, "ohr" + (s > 0 ? "R" : "L")]; }),
+    ...(O.keins ? [] : [1, -1]).map(s => { const R = max(O.hoch, O.breit) + .6; return [ohr, .23, [[O.ort[0] - R, O.ort[0] + R], [O.ort[1] - R, O.ort[1] + R], [s * O.ort[2] - R, s * O.ort[2] + R]], p => p[2] * s > 0, "ohr" + (s > 0 ? "R" : "L")]; }),
   ];
   const AU = A.auge, NA = A.nase.ort, z = { rauschen: null, laengs: 0 };
   /* Haut verschiebt sich nur dort zum Auge hin, wo die Lider sitzen */
