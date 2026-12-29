@@ -24,7 +24,7 @@ const A = aussagen([
   ['Weiße Blutkörperchen transportieren Sauerstoff.', 'Sie wehren Krankheitserreger ab. Sauerstoff transportieren die roten.'],
 ]);
 export default {
-  einstieg: 'Dein Herz schlägt etwa 100 000 Mal am Tag und macht nie Pause.',
+  einstieg: 'Dein Herz schlägt etwa 100 000 Mal am Tag und macht nie Pause.',
   abschnitte: [
     { titel: 'Das Herz', teile: [
       bild('herz', 'Herz im Längsschnitt, vom Betrachter aus gesehen'),

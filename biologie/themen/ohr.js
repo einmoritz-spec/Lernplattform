@@ -30,7 +30,7 @@ export default {
     { titel: 'So hörst du', teile: [
       { art: 'liste', nummern: true, punkte: ['Die Ohrmuschel fängt Schallwellen auf, der Gehörgang leitet sie weiter.', 'Das **Trommelfell** beginnt zu schwingen.', '**Hammer, Amboss und Steigbügel** übertragen die Schwingung und verstärken den Druck etwa 20-fach.', 'In der flüssigkeitsgefüllten **Schnecke** entsteht eine Welle.', '**Haarsinneszellen** werden abgebogen und wandeln die Bewegung in Erregung um.', 'Der **Hörnerv** leitet sie zum Gehirn.'] },
       bild('corti'),
-      'Hohe Töne reizen Sinneszellen am Anfang der Schnecke, tiefe an der Spitze. Junge Menschen hören etwa 20 bis 20 000 Hertz.',
+      'Hohe Töne reizen Sinneszellen am Anfang der Schnecke, tiefe an der Spitze. Junge Menschen hören etwa 20 bis 20 000 Hertz.',
       { art: 'merke', text: 'Schallwellen werden zuerst in mechanische Schwingungen und dann in elektrische Erregung umgewandelt.' },
     ] },
     { titel: 'Gleichgewicht', teile: [
@@ -38,7 +38,9 @@ export default {
     ] },
     { titel: 'Lärm macht krank', teile: [
       'Haarsinneszellen wachsen beim Menschen nicht nach. Dauerhafter Lärm ab 85 Dezibel schädigt sie, sehr laute Geräusche sofort. Stelle Kopfhörer höchstens auf 60 Prozent der Lautstärke und mache Hörpausen.',
-      { art: 'tabelle', kopf: ['Geräusch', 'Schalldruckpegel'], zeilen: [['Flüstern', '30 dB'], ['Gespräch', '60 dB'], ['starker Straßenverkehr', '80 dB'], ['Konzert, laute Kopfhörer', '100 dB'], ['Schmerzgrenze', 'etwa 120 bis 130 dB'], ['Auge', 'Ohr'], ['Reiz: Licht', 'Reiz: Schall'], ['Stäbchen und Zapfen', 'Haarsinneszellen'], ['Sehnerv', 'Hörnerv'], ['beide wandeln einen Reiz in elektrische Erregung um', 'beide brauchen das Gehirn zum Wahrnehmen']] },
+      { art: 'tabelle', kopf: ['Geräusch', 'Schalldruckpegel'], zeilen: [['Flüstern', '30 dB'], ['Gespräch', '60 dB'], ['starker Straßenverkehr', '80 dB'], ['Konzert, laute Kopfhörer', '100 dB'], ['Schmerzgrenze', 'etwa 120 bis 130 dB']] },
+      { art: 'tabelle', kopf: ['Auge', 'Ohr'], zeilen: [['Reiz: Licht', 'Reiz: Schall'], ['Stäbchen und Zapfen', 'Haarsinneszellen'], ['Sehnerv', 'Hörnerv']] },
+      'Beide wandeln einen Reiz in elektrische Erregung um, und erst das Gehirn macht daraus eine Wahrnehmung.',
     ] },
     { titel: 'Häufige Irrtümer', teile: [
       { art: 'irrtum', falsch: 'Man hört mit der Ohrmuschel.', richtig: 'Sie fängt nur den Schall auf. Umgewandelt wird er in der Schnecke, wahrgenommen im Gehirn.' },

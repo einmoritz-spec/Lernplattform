@@ -27,7 +27,8 @@ export default {
   abschnitte: [
     { titel: 'Botenstoffe im Blut', teile: [
       '**Hormone** werden in Drüsen gebildet und mit dem Blut im ganzen Körper verteilt. Sie wirken nur an **Zielzellen** mit passenden **Rezeptoren**. Schon winzige Mengen genügen.',
-      { art: 'tabelle', kopf: ['Drüse', 'Hormon', 'Wirkung'], zeilen: [['Hypophyse', 'zum Beispiel Wachstumshormon, FSH, LH', 'steuert Wachstum und andere Drüsen'], ['Schilddrüse', 'Thyroxin', 'regelt den Energieumsatz'], ['Nebennieren', 'Adrenalin, Cortisol', 'machen den Körper leistungsbereit'], ['Bauchspeicheldrüse', 'Insulin, Glucagon', 'regeln den Blutzucker'], ['Eierstöcke, Hoden', 'Östrogen, Testosteron', 'Geschlechtsmerkmale, Fortpflanzung'], ['Merkmal', 'Nervensystem', 'Hormonsystem'], ['Signal', 'elektrisch, an Synapsen chemisch', 'chemisch'], ['Weg', 'Nerven', 'Blut'], ['Geschwindigkeit', 'Millisekunden', 'Sekunden bis Stunden'], ['Dauer der Wirkung', 'kurz', 'länger']] },
+      { art: 'tabelle', kopf: ['Drüse', 'Hormon', 'Wirkung'], zeilen: [['Hypophyse', 'zum Beispiel Wachstumshormon, FSH, LH', 'steuert Wachstum und andere Drüsen'], ['Schilddrüse', 'Thyroxin', 'regelt den Energieumsatz'], ['Nebennieren', 'Adrenalin, Cortisol', 'machen den Körper leistungsbereit'], ['Bauchspeicheldrüse', 'Insulin, Glucagon', 'regeln den Blutzucker'], ['Eierstöcke, Hoden', 'Östrogen, Testosteron', 'Geschlechtsmerkmale, Fortpflanzung']] },
+      { art: 'tabelle', kopf: ['Merkmal', 'Nervensystem', 'Hormonsystem'], zeilen: [['Signal', 'elektrisch, an Synapsen chemisch', 'chemisch'], ['Weg', 'Nerven', 'Blut'], ['Geschwindigkeit', 'Millisekunden', 'Sekunden bis Stunden'], ['Dauer der Wirkung', 'kurz', 'länger']] },
       'Beide arbeiten zusammen: Der **Hypothalamus** im Zwischenhirn gehört zum Nervensystem und steuert die Hypophyse.',
     ] },
     { titel: 'Der Blutzucker', teile: [

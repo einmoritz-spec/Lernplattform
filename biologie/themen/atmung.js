@@ -22,7 +22,7 @@ const A = aussagen([
   ['Vapes sind harmlos, weil nur Wasserdampf entsteht.', 'Der Dampf enthält Reizstoffe und meist Nikotin, das süchtig macht.'],
 ]);
 export default {
-  einstieg: 'Rund 20 000 Mal am Tag holst du Luft. Der Sauerstoff wird in jeder einzelnen Zelle gebraucht.',
+  einstieg: 'Rund 20 000 Mal am Tag holst du Luft. Der Sauerstoff wird in jeder einzelnen Zelle gebraucht.',
   abschnitte: [
     { titel: 'Der Weg der Luft', teile: [
       bild('lunge', 'Lunge mit Luftröhre'),

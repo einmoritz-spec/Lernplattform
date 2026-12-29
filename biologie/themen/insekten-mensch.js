@@ -25,7 +25,7 @@ export default {
   abschnitte: [
     { titel: 'Das Bienenvolk', teile: [
       bild('f-honigbiene'),
-      'In einem Volk leben eine **Königin**, im Sommer etwa 40 000 **Arbeiterinnen** und einige Hundert männliche **Drohnen**. Die Königin legt die Eier. Eine Arbeiterin putzt zuerst Zellen, dann füttert sie Larven, baut Waben, bewacht den Stock und sammelt zuletzt Nektar und Pollen.',
+      'In einem Volk leben eine **Königin**, im Sommer etwa 40 000 **Arbeiterinnen** und einige Hundert männliche **Drohnen**. Die Königin legt die Eier. Eine Arbeiterin putzt zuerst Zellen, dann füttert sie Larven, baut Waben, bewacht den Stock und sammelt zuletzt Nektar und Pollen.',
       bild('schwaenzeltanz', 'Schwänzeltanz: Richtung und Dauer verraten, wo Futter ist.'),
       'Mit dem **Schwänzeltanz** zeigen Sammlerinnen den anderen eine Futterquelle. Der Winkel gibt die Richtung zur Sonne an, die Dauer des Schwänzelns die Entfernung.',
     ] },

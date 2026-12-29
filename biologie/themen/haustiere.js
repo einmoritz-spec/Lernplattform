@@ -71,7 +71,7 @@ export default {
       mittel: [
         { frage: 'Warum gelten einstreulose Buchten ohne Beschäftigung für Schweine als nicht verhaltensgerecht?', richtig: 'Schweine wollen wühlen und ihre Umgebung erkunden.', falsch: ['Schweine brauchen dort zu viel Futter.', 'Schweine sind Einzelgänger.', 'Schweine müssen klettern können.'], erkl: 'Wühlen gehört zum angeborenen Verhalten. Ohne Material kommt es häufiger zu Störungen, etwa zum Beißen in Schwänze.' },
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Alle Hunderassen gehören zu einer {Art}. Sie entstanden durch {Züchtung} aus dem {Wolf}.', dazu: [] },
-        { art: 'zahl', frage: 'Ein Hund frisst täglich 400 g Futter. Ein Sack enthält 12 kg. Für wie viele Tage reicht er?', wert: 30, einheit: 'Tage', tol: 0.001, weg: ['12 kg = 12 000 g, und 12 000 : 400 = 30.'] },
+        { art: 'zahl', frage: 'Ein Hund frisst täglich 400 g Futter. Ein Sack enthält 12 kg. Für wie viele Tage reicht er?', wert: 30, einheit: 'Tage', tol: 0.001, weg: ['12 kg = 12 000 g, und 12 000 : 400 = 30.'] },
         A.mehrere,
       ],
       schwer: [

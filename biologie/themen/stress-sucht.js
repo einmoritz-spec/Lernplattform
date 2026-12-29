@@ -36,7 +36,7 @@ export default {
     { titel: 'Sucht', teile: [
       'Im Gehirn gibt es ein **Belohnungssystem**. Der Botenstoff **Dopamin** meldet: Das war gut, mach es wieder. Suchtmittel setzen viel mehr davon frei als Essen oder Lob. Das Gehirn passt sich an und braucht immer mehr, das ist die **Toleranz**.',
       { art: 'tabelle', kopf: ['Zeichen einer Abhängigkeit'], zeilen: [['starkes Verlangen'], ['Kontrollverlust: mehr als geplant'], ['Steigerung der Menge'], ['Entzugserscheinungen'], ['anderes wird vernachlässigt']] },
-      'Auch Verhalten kann süchtig machen, etwa Glücksspiel oder Computerspiele. **Hilfe:** Suchtberatungsstellen, Schulsozialarbeit, Nummer gegen Kummer 116 111 oder die Sucht- und Drogenhotline.',
+      'Auch Verhalten kann süchtig machen, etwa Glücksspiel oder Computerspiele. **Hilfe:** Suchtberatungsstellen, Schulsozialarbeit, Nummer gegen Kummer 116 111 oder die Sucht- und Drogenhotline.',
       { art: 'merke', text: 'Sucht ist eine Krankheit, keine Charakterschwäche. Je früher man Hilfe holt, desto besser.' },
     ] },
     { titel: 'Häufige Irrtümer', teile: [

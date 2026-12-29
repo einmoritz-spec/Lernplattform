@@ -28,7 +28,7 @@ export default {
       'Die Pflanze legt Vorräte für den Keimling oder den nächsten Austrieb an. Weizen, Mais und Reis liefern einen großen Teil der Nahrungsenergie der Menschheit.',
     ] },
     { titel: 'Vom Wildgras zum Weizen', teile: [
-      'Vor über 10 000 Jahren begannen Menschen, Wildgräser anzubauen. Sie säten immer wieder die Körner der besten Pflanzen aus. So entstanden durch **Auslesezüchtung** große Ähren, deren Körner beim Ernten nicht ausfallen.',
+      'Vor über 10 000 Jahren begannen Menschen, Wildgräser anzubauen. Sie säten immer wieder die Körner der besten Pflanzen aus. So entstanden durch **Auslesezüchtung** große Ähren, deren Körner beim Ernten nicht ausfallen.',
     ] },
     { titel: 'Stärke und Fett nachweisen', teile: [
       { art: 'merke', text: 'Iod-Kaliumiodid-Lösung (Lugolsche Lösung) färbt Stärke blau bis schwarzviolett. Fett hinterlässt auf Papier einen durchscheinenden Fleck, der beim Trocknen bleibt.' },

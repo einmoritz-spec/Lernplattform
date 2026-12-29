@@ -81,7 +81,7 @@ export default {
       mittel: [
         { art: 'reihenfolge', frage: 'Ordne von der kleinsten zur größten Ebene.', folge: ['Chloroplast', 'Blattzelle', 'Laubblatt', 'Rotbuche', 'Buchenwald', 'Biosphäre'] },
         { art: 'zuordnen', frage: 'Welche Strategie nutzt das Tier im Winter?', paare: [['Igel', 'Winterschlaf'], ['Eichhörnchen', 'Winterruhe'], ['Frosch', 'Winterstarre'], ['Reh', 'winteraktiv mit dichtem Fell']] },
-        { art: 'zahl', frage: 'Unter freiem Himmel misst du 40 000 Lux, am Boden des Buchenwalds 800 Lux. Wie viel Prozent des Lichts kommen an?', wert: 2, einheit: '%', tol: 0.025, weg: ['800 : 40 000 = 0,02', '0,02 = 2 %'] },
+        { art: 'zahl', frage: 'Unter freiem Himmel misst du 40 000 Lux, am Boden des Buchenwalds 800 Lux. Wie viel Prozent des Lichts kommen an?', wert: 2, einheit: '%', tol: 0.025, weg: ['800 : 40 000 = 0,02', '0,02 = 2 %'] },
         A.mehrere,
       ],
       schwer: [

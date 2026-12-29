@@ -46,7 +46,7 @@ export default {
       'Wasche die äußeren Geschlechtsorgane täglich mit warmem Wasser. Bei Jungen gehört die Stelle unter der Vorhaut dazu, soweit sie sich ohne Schmerzen zurückschieben lässt. In die Scheide gehört keine Seife, sie reinigt sich selbst. Binden, Tampons oder Tassen regelmäßig wechseln.',
     ] },
     { titel: 'Mein Körper gehört mir', teile: [
-      'Niemand darf dich gegen deinen Willen anfassen, Bilder von dir verlangen oder dir welche aufdrängen. Du darfst immer **Nein** sagen, auch zu Menschen, die du kennst. Hilfe zu holen ist kein Petzen. Kostenlos und ohne deinen Namen zu nennen: **Nummer gegen Kummer 116 111**.',
+      'Niemand darf dich gegen deinen Willen anfassen, Bilder von dir verlangen oder dir welche aufdrängen. Du darfst immer **Nein** sagen, auch zu Menschen, die du kennst. Hilfe zu holen ist kein Petzen. Kostenlos und ohne deinen Namen zu nennen: **Nummer gegen Kummer 116 111**.',
       'Körper und Rollenbilder in Filmen und sozialen Medien sind oft bearbeitet oder gestellt. Sie zeigen nicht, wie Menschen wirklich sind.',
       { art: 'merke', text: 'Du bestimmst über deinen Körper. Schuld hat nie das Opfer, sondern immer der Täter oder die Täterin.' },
     ] },
