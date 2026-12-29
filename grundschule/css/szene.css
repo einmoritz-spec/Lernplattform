@@ -41,6 +41,9 @@ body.sz.sz-nacht{--g-sat:1.25;--g-grund:rgba(24,32,54,.46);--g-rand:rgba(255,255
 html.gs-dunkel body.sz.sz-nacht{--g-grund:rgba(38,43,54,.62)}
 body.sz:not(.sz-namen-hell) .st-app b{color:#0d1424;text-shadow:none}
 body.sz.sz-namen-hell .st-app b{color:#fff;text-shadow:0 1px 8px rgba(8,14,40,.45)}
+/* Wald: Die Namen stehen teils vor Laub, ein weicher Schein trennt sie */
+body.sz.sz-wald:not(.sz-namen-hell) .st-app b{text-shadow:0 0 3px rgba(255,255,255,.75),0 0 9px rgba(255,255,255,.7),0 0 16px rgba(255,255,255,.45)}
+body.sz.sz-wald.sz-namen-hell .st-app b{text-shadow:0 0 4px rgba(8,14,30,.8),0 1px 10px rgba(8,14,30,.6)}
 body.sz .st-such{overflow:visible}
 body.sz .st-seite.st-ohne{min-height:calc(100dvh - var(--kopf));padding-bottom:calc(90px + 4vh)}
 @media (max-width:560px){body.sz .st-seite.st-ohne{padding-bottom:104px}}
