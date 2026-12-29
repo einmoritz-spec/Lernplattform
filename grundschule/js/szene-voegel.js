@@ -25,7 +25,7 @@ function wendeblatt(n) {
   if (wenden.size > 10) for (const [k, x] of wenden) if (T - x.zuletzt > 180000) wenden.delete(k); return b;
 }
 /* Bald kommt eine Kurve (m.kurven: Zeiten im Ablauf)? Dann das Blatt holen */
-const kurveNah = (m, u) => { if (m.kurven?.some(a => u > a - 45 && u < a + 30)) wendeblatt(m.b.n); };
+const kurveNah = (m, u) => { if (!m.kurven?.some(a => u > a - 45 && u < a + 30)) return; const b = wendeblatt(m.b.n); if (b?.da && !b.ton && !b.faerbt) { b.faerbt = 1; (window.requestIdleCallback || (f => setTimeout(f, 300)))(() => { if (!st) return; const c = document.createElement("canvas"); c.width = c.height = 2; c.getContext("2d").drawImage(getoent(b), 0, 0, 2, 2); }, { timeout: 1500 }); } };   // schon vor der Kurve ins Licht der Szene tauchen und einmal zeichnen, sonst stockt ihr erstes Bild
 function blatt(n) {
   let b = blaetter.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]) return null;
   b = { n, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; const src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : ""), g = IDX[n].g, lade = mal => { b.img.src = src + (mal ? "." + mal : ""); b.img.decode().then(() => {
