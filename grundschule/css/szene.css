@@ -1,0 +1,78 @@
+/* Lebendige Startseite (js/szene.js, js/szene-feste.js) */
+#szHimmel{position:fixed;left:0;right:0;top:0;z-index:-1;overflow:hidden;pointer-events:none}
+#szHimmel.schlicht>:not(.sz-le){display:none}
+#szHimmel>*{position:absolute;left:0;top:0;width:100%;height:100%}
+#szHimmel>.sz-wo{left:-4%;width:112%;height:80%;animation:sz-zieh 240s ease-in-out infinite alternate}
+@keyframes sz-zieh{from{transform:translateX(-3%)}to{transform:translateX(3%)}}
+.sz-korn{opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* Schnee und Laub auf den Symbolen */
+.st-app,.st-such{position:relative}
+.sz-kappe{position:absolute;pointer-events:none;z-index:2;max-width:none}
+.st-app .sz-kappe{transition:transform .16s}
+.st-app:hover .sz-kappe{transform:translateY(-5px)}
+
+body.st-bearb .sz-kappe{display:none}
+
+/* Schrift und Glas */
+body.sz{background:none}
+body.sz.hg-frost{--g-grund:rgba(255,255,255,.8);--g-rand:rgba(255,255,255,.75);--g-schatten:0 8px 30px rgba(40,60,110,.12);--g-blur:16px}
+body.sz.hg-ton-hell{--hg-t:#101828;--hg-t2:rgba(16,24,40,.92)}
+body.sz.hg-ton-dunkel{--hg-t2:rgba(255,255,255,.93)}
+body.sz.sz-nacht{--g-sat:1.25;--g-grund:rgba(24,32,54,.46);--g-rand:rgba(255,255,255,.14);--g-schatten:0 10px 34px rgba(4,8,30,.3);--g-innen:inset 0 1px 0 rgba(255,255,255,.12)}
+html.gs-dunkel body.sz.sz-nacht{--g-grund:rgba(38,43,54,.62)}
+body.sz:not(.sz-namen-hell) .st-app b{color:#0d1424;text-shadow:none}
+body.sz.sz-namen-hell .st-app b{color:#fff;text-shadow:0 1px 8px rgba(8,14,40,.45)}
+body.sz .st-such{overflow:visible}
+body.sz .st-seite.st-ohne{min-height:calc(100dvh - var(--kopf));padding-bottom:calc(90px + 4vh)}
+@media (max-width:560px){body.sz .st-seite.st-ohne{padding-bottom:104px}}
+body.sz .st-dock{bottom:22px}
+/* nachts die dunkle Fassung der Symbole */
+body.sz.sz-nacht :is(.st-app,.st-dock) .sym-h{display:none!important}
+body.sz.sz-nacht :is(.st-app,.st-dock) .sym-d{display:block!important}
+body.sz .st-seite.st-ohne h1{letter-spacing:-.03em}
+body.sz .st-kw{letter-spacing:.01em}
+
+body.sz-ruhe #szHimmel *,body.sz-ruhe .sz-fest *{animation:none!important}
+@media (prefers-reduced-motion:reduce){#szHimmel *,.sz-fest *{animation:none!important}}
+@media print{#szHimmel,#szVorn,.sz-kappe,.sz-fest{display:none!important}}
+
+/* ---------- Feste ---------- */
+.st-app,.st-such{isolation:isolate}
+.sz-fest{position:absolute;display:block;line-height:0;z-index:3;pointer-events:none}
+.sz-fest svg{width:100%!important;height:100%!important;stroke:none;fill:none;overflow:visible;display:block}
+.sz-fest.hinter{z-index:-1}
+.sz-fest.ei,.sz-fest .kerze{pointer-events:auto;cursor:pointer}
+.sz-fest.ei{transition:transform .2s;filter:drop-shadow(0 2px 3px rgba(20,30,50,.25))}
+.sz-fest.ei::before{content:"";position:absolute;inset:-9px}
+.sz-fest.ei:hover{transform:translateY(-4px)}
+.lat{z-index:-1}
+.lat .kette{position:absolute;left:50%;bottom:calc(100% - 7%);width:1px;margin-left:-.5px;background:linear-gradient(rgba(214,186,124,.35),#c9a868)}
+.lat .glut{position:absolute;inset:-60% -110%;background:radial-gradient(closest-side,rgba(255,190,104,.38),rgba(255,180,90,.1) 55%,transparent)}
+.lat svg{position:relative}
+.pendel{transform-origin:50% 0;animation:sz-pendel 7s ease-in-out infinite alternate}
+@keyframes sz-pendel{from{transform:rotate(-1.4deg)}to{transform:rotate(1.4deg)}}
+.flamme{transform-box:fill-box;transform-origin:50% 100%;animation:sz-flamme 1.9s ease-in-out infinite}
+@keyframes sz-flamme{0%,100%{transform:scale(1)}30%{transform:scale(.92,1.07) skewX(1.5deg)}65%{transform:scale(1.05,.95) skewX(-2deg)}}
+#szSag{position:fixed;left:50%;bottom:118px;transform:translate(-50%,20px);z-index:60;background:#fff;color:#1e2633;font-weight:800;font-size:15px;padding:9px 18px;border-radius:999px;box-shadow:0 8px 30px rgba(20,30,70,.25);opacity:0;pointer-events:none;transition:.25s;white-space:nowrap}
+#szSag.an{opacity:1;transform:translate(-50%,0)}
+body.sz #kopf .knoepfe button:not(:hover){background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+body.sz.sz-nacht .st-akt>:not(.st-wplus) svg:first-child{color:#93b6ff}
+body.sz #kopf #kSuche:not(:hover){background:none!important;box-shadow:none!important}
+body.sz .st-akt{position:relative;overflow:visible}
+body.sz.hg-oben-hell:not(.hg-scroll){--hg-kt:#101828}
+body.sz .st-akt>.sz-fest{display:block;height:auto;padding:0;border:0;gap:0;background:none}
+body.sz.hg-oben-hell:not(.hg-scroll){--hg-kt2:rgba(16,24,40,.8)}
+body.sz .knoepfe::before,body.sz .knoepfe::after{display:none}
+@media(max-width:600px){#szSag{bottom:22px}}
+body.sz .knoepfe>button{color:var(--hg-kt)!important}body.sz .knoepfe>button svg{stroke:currentColor}
+
+/* Einstellungen: welche Feste */
+.ew-feste{margin-top:14px}.ew-feste p{margin:0 0 8px;font-weight:700;font-size:14px;color:var(--grau)}
+.ew-feste .ew-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.ew-feste .ew-chip{height:36px;padding:0 13px 0 9px;font-size:13.5px}
+.ew-feste[inert]{opacity:.4}
+.ew-knopf[role=switch].an .m-schalter{background:var(--akzent)}
+.ew-knopf[role=switch].an .m-schalter i{transform:translateX(15px)}
+.ew-hin{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;font-size:14px;color:var(--grau)}
+.ew-hin button{min-height:36px;font-weight:700;color:var(--akzent)}

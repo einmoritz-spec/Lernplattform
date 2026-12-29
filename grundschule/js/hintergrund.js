@@ -103,6 +103,9 @@ window.GSHg = (() => {
       else v = verlauf(STD[modus()].bg); /* Foto liegt nur auf dem Gerät, auf dem es gewählt wurde */ }
     if (v) { ton = tonVerlauf(v); hinter = css(v); }
     const an = start && !!hinter;
+    /* ohne Verlauf und Foto: die lebendige Landschaft (js/szene-start.js), außer sie ist ausgeschaltet oder „Ohne“ gewählt */
+    if (start && !an && e.bg !== "nichts" && window.SzeneStart?.zeige()) { b.classList.remove("hg-klar", "hg-rauch"); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler"); if (ebene) ebene.style.background = ""; scrollPruefen(); return; }
+    window.SzeneStart?.weg();
     const meta = document.querySelector('meta[name="theme-color"]');
     if (!an) { b.classList.remove(...KL); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler"); if (ebene) ebene.style.background = "";
       if (meta) meta.content = window.GSD?.istDunkel() ? "#1b1d20" : "#faf8f4"; return; }
@@ -150,6 +153,7 @@ window.GSHg = (() => {
     if (!panel) return;
     panel.remove(); panel = null; werk = null; vorschau = null; document.body.classList.remove("hg-offen"); anwenden();
   }
+  const landschaft = () => E().bg === "ohne" && !!window.SzeneStart?.landschaft();
   const kachel = (id, stil, name, extra = "") => `<button class="hg-ka ${E().bg === id ? "an" : ""}" data-bg="${id}" style="${stil}" aria-label="${esc(name)}" data-tip="${esc(name)}">${extra}</button>`;
   function zeichnen() {
     if (!panel) return;
@@ -163,14 +167,15 @@ window.GSHg = (() => {
         <div class="hg-glaeser">${GLAESER.map(([g, n]) => `<button class="hg-gl ${e.glas === g ? "an" : ""}" data-glas="${g}"><span class="hg-gl-bild" style="background:${akt}"><i class="hg-muster-${g}"><b></b><b></b></i></span>${n}</button>`).join("")}</div>
         <div class="hg-ab">Hintergrund</div>
         <div class="hg-gitter">
-          ${kachel("ohne", "", "Ohne", IC.ohne)}
+          ${window.SzeneStart ? `<button class="hg-ka hg-land ${landschaft() ? "an" : ""}" data-bg="ohne" aria-label="Landschaft" data-tip="Landschaft"></button>` : ""}
+          <button class="hg-ka ${!landschaft() && ["ohne", "nichts"].includes(e.bg) ? "an" : ""}" data-bg="nichts" aria-label="Ohne" data-tip="Ohne">${IC.ohne}</button>
           ${VOR.map(v => kachel(v.id, `background:${css(v)}`, v.name, `<i class="hg-st" data-werk="${v.id}" role="button" aria-label="Als Vorlage bearbeiten">${IC.stift}</i>`)).join("")}
           ${D.eigene.map((v, i) => kachel(v.id, `background:${css(v)}`, v.name || `Eigener Verlauf ${i + 1}`, `<i class="hg-st" data-werk="${v.id}" role="button" aria-label="Bearbeiten">${IC.stift}</i>`)).join("")}
           ${foto ? kachel("foto", `background:center/cover url('${foto.url}')`, "Eigenes Foto", `<i class="hg-st" data-fotoweg role="button" aria-label="Foto entfernen">${IC.weg}</i>`) : ""}
           <button class="hg-ka hg-neu" data-neu data-tip="Eigener Verlauf">${IC.plus}<small>Verlauf</small></button>
           <button class="hg-ka hg-neu" data-fotoauf data-tip="${foto ? "Anderes Foto" : "Eigenes Foto"}">${IC.foto}<small>Foto</small></button>
         </div>
-        <div class="hg-regler ${e.bg === "ohne" ? "aus" : ""}">
+        <div class="hg-regler ${e.bg === "ohne" || e.bg === "nichts" ? "aus" : ""}">
           <label><span>Unschärfe</span><input type="range" min="0" max="2" step=".05" value="${e.blur}" data-wert="blur"></label>
           <label><span>Abdunkeln</span><input type="range" min="0" max=".6" step=".02" value="${e.dunkler}" data-wert="dunkler"></label>
         </div>
@@ -188,7 +193,7 @@ window.GSHg = (() => {
       if (t.closest("[data-fotoweg]")) { ev.stopPropagation(); await fotoWeg(); anwenden(); zeichnen(); return; }
       if (t.closest("[data-fotoauf]")) return $("[data-datei]", panel).click();
       if (t.closest("[data-neu]")) return werkAuf(null);
-      const k = t.closest("[data-bg]"); if (k) { E().bg = k.dataset.bg; speichern(); anwenden(); zeichnen(); }
+      const k = t.closest("[data-bg]"); if (k) { E().bg = k.dataset.bg; if (k.dataset.bg === "ohne") window.SzeneStart?.landschaftAn(); speichern(); anwenden(); zeichnen(); }
     });
     panel.addEventListener("input", ev => {
       const r = ev.target.closest("[data-wert]"); if (r) { E()[r.dataset.wert] = +r.value; speichern(); anwenden(); return; }
@@ -360,5 +365,7 @@ window.GSHg = (() => {
     werk.rad.hell = +r.value; neuRechnen();
   }
 
-  return { auf, zu, anwenden, VOR, css };
+  /* eigener Verlauf, Foto oder „Ohne“ gewählt: dann ist die Landschaft verdeckt */
+  const eigen = () => E().bg !== "ohne";
+  return { auf, zu, anwenden, eigen, setze: bg => { E().bg = bg; speichern(); anwenden(); }, VOR, css };
 })();
