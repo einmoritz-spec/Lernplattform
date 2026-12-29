@@ -70,3 +70,31 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 - `flugschwanz`: Schwanzhöhe im Flug, sonst -.52.
 - `schwanz`, `hang`: Faktor auf die Schwanz- und Flügelbewegung im Sitzen, unter 1 bei langen Flügeln.
 - `ruf`: Zahl rauer Rufe statt der Strophe des Zaunkönigs.
+
+## Große Vögel (alles außer Singvögeln)
+
+Enten, Gänse, Taucher, Reiher, Störche, Greife, Eulen, Watvögel, Möwen, Hühner, Tauben, Spechte und Einzelgänger wie der Eisvogel: 113 Arten, mit Weibchen und anderen Kleidern 183 Vögel.
+Sie laufen durch denselben Zeichner (`js/vogel3d.js`), haben aber einen eigenen Bäcker und ein eigenes Verhalten:
+
+| Datei | Zweck |
+|---|---|
+| `gross.js` | backt aus den geprüften Datenblättern der Werkstatt (`tools/voegel/arten/`) die `.bin`-Datei. Körperlinie, Maße, Farben, Muster, Haltungen kommen von dort |
+| `gross/<id>.js` | nur was in 3D anders sein soll: `module.exports = (alt, kleid, hilfen) => ({ ... })`, Felder bis in die zweite Ebene. Gilt für alle Kleider der Art, `kleid` ist `""`, `"w"`, `"winter"` ... |
+| `js/vogel3d-gross.js` | Verhalten je Bautyp, `Vogel3D.leben` wählt es bei `art.gross` von selbst. Nach `vogel3d-leben.js` laden |
+| `gross-pruefen.js` | Tafel einer Art, `--nah` Kopf von acht Seiten, `--tat gruendeln --dauer 7` Bildfolge einer Bewegung, `--foto ordner` Fotos darunter, `--viele bild.png id id:w ...` Übersicht, `--pose flug` |
+| `gross-test.js` | rechnet jede Bewegung aller gebackenen Vögel durch |
+
+Backen: `node gross.js <id> [kleid]`, alle auf einmal rund zweieinhalb Minuten (vier Aufrufe nebeneinander). Rund 5500 Federn und 0,4 MB je Vogel.
+
+**Felder der Werkstatt**, die man in `gross/<id>.js` ändert (Aufbau: `tools/voegel/LIES_MICH.md`), alles in cm, Winkel in Grad:
+`kette` (Körperlinie vom Schwanzansatz bis zum Scheitel: `[x, y, Radius, Breite zu Höhe]`), `plus` (Zusatzkörper), `schnabel`, `auge`, `bein`, `fluegel` (angelegter Flügel: `schulter`, `spitze`, `hoehe`, `ende`, `bogen`, `flanke`), `offen` (offener Flügel), `schwanz`, `farbe(p)`, `schwinge(gruppe, i, n, seite)`, `haltungen`, `schlag` (`amp`, `hub` in Grad).
+
+**Feld `d3`**, nur für 3D: `farbtreue` (0 bis 1, Aufhellung dunkler Farben, 1 ist normal), `feder` (Länge des Kleingefieders, 1 ist normal), `federn` (Ziel 5600), `mass`, `auge: { vor }`, `bau` (`schwimmer`, `steher`, `greif`, `eule`, `specht`), `lappen` (Schwimmlappen: Blässhuhn, Taucher), `schlag` (Flügelschläge je Sekunde), `gleiten` (0 bis .9, Anteil Segeln), `wesen`.
+
+**`d3.wesen`**: `gewichte` je Bewegung (0 schaltet ab), `kopfruck` (.12 bis .3, Kopfnicken beim Gehen und Schwimmen: Tauben, Hühner, Rallen), `schritt`, `schrittdauer`, `tempo` (Schwimmen), `picktempo`, `ruf` (Zahl der Rufe), `schnabelruf`, `vform` (Flügel beim Segeln angehoben, Bogenmaß: Weihen .35, Adler .05), `flugfaecher`, `radschlag`.
+Bewegungen: `schauen`, `schwimmen`, `gruendeln`, `tauchen`, `fluegelschlagen`, `schwanzwackeln`, `schlafen`, `schreiten`, `picken`, `lauern`, `kopfwippen`, `kopfdrehen`, `blinzeln`, `putzen`, `schuetteln`, `strecken`, `trocknen`, `balz`, `rufen`, `klettern`, `klopfen`, `trommeln`, `fliegen`. Geknickst wird nirgends.
+
+**Worauf Moritz achtet:** Rückenlinie vom Nacken bis zur Schwanzspitze in einem Zug, kein Buckel, kein Knick, kein abstehendes Hinterteil. Haltung wie auf Fotos. Kopfform der Enten. Echte, lebendige Augen, besonders bei Eulen. Immer auch von vorn und schräg ansehen. Bewegungen, die zur Art passen.
+Vergleichsfotos liegen außerhalb des Repos und kommen nicht in die App.
+
+Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße in `art.box` (`[[x0, x1], [y0, y1]]`), Schnabelspitze `art.SPITZE`. Schwimmer brauchen `h.wasser` (setzt das Verhalten selbst), der Wasserspiegel ist y = 0.
