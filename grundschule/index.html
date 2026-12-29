@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="css/thema-hefte.css">
 <link rel="stylesheet" href="css/thema-blaetter.css">
 <link rel="stylesheet" href="css/merkliste.css">
+<link rel="stylesheet" href="css/sammlung.css">
 <link rel="stylesheet" href="css/leer-szene.css">
 <link rel="stylesheet" href="css/druckmaterial.css">
 <link rel="stylesheet" href="css/bildschirm.css">
@@ -59,7 +60,7 @@
       <button class="gs-menue-eintrag" id="kFach"><svg viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 0 2 2h12v-4"/><path d="M9 8h5M9 11h3"/></svg>Wortschatz</button>
       <div class="gs-menue-zeile"><a class="gs-menue-eintrag" id="kSudoku" href="../sudoku/?von=grundschule"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></svg>Sudoku</a><a class="gs-menue-eintrag" id="kKrimi" aria-label="Krimi-Rätsel" href="../krimi/?von=grundschule"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8.7 9a2 2 0 1 1 2.7 1.9q-.8.3-.8 1.1M10.6 13.6v.1"/></svg>Krimi</a></div>
       <button class="gs-menue-eintrag" id="kZeitschriften"><svg viewBox="0 0 24 24"><path d="M4 4h12v16H6a2 2 0 0 1-2-2z"/><path d="M16 8h4v10a2 2 0 0 1-4 0M7 8h6M7 12h6M7 16h4"/></svg>Zeitschriften<svg class="hs-zu" viewBox="0 0 24 24" aria-label="gesperrt"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></button>
-      <button class="gs-menue-eintrag" id="kGalerie"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Galerie</button>
+      <div class="gs-menue-zeile"><button class="gs-menue-eintrag" id="kGalerie"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Galerie</button><button class="gs-menue-eintrag" id="kSammlung" hidden><svg viewBox="0 0 24 24"><path d="M20.5 8.5 17.6 7A4.3 4.3 0 0 0 9.5 8.7c0 1.7-1.3 2.5-3 3.5L3 14.3c1.7 3 4.5 4.7 8 4.7 4.3 0 7-3 7-7.2V9.6z"/><path d="M14.3 7.7v.1M10.5 19v2M13.5 18.7V21"/></svg>Sammlung<i class="sm-punkt" id="sammZahl" role="img" aria-label="neu" hidden></i></button></div>
       <button class="gs-menue-eintrag" id="kReferendariat"><svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4.5c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5V11M21 9v5"/></svg>Referendariat</button>
       <hr class="gs-menue-trenner">
       <button class="gs-menue-eintrag" id="kMDunkel"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Dunkler Modus<span class="m-schalter"><i></i></span></button>
@@ -137,6 +138,7 @@
 <script src="js/gkal.js"></script>
 <script src="js/start-raster.js"></script>
 <script src="js/start.js"></script>
+<script src="js/sammlung.js"></script>
 <script src="js/szene.js"></script>
 <script src="js/szene-feste.js"></script>
 <script src="js/szene-start.js"></script>
