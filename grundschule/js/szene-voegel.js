@@ -16,6 +16,16 @@ let st = null, key = "", IDX = null, holt = null, an = true, T = 0;
 /* ---------- Bilder ---------- */
 const blaetter = new Map();
 function index() { return holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); return d; }).catch(() => { setTimeout(() => holt = null, 30000); }); }
+/* Wendebilder: eigenes Blatt je Art (<id>-d.webp) mit dem Vogel schräg, von hinten und von vorn, erst geholt, wenn eine Kurve bevorsteht */
+const wenden = new Map();
+function wendeblatt(n) {
+  let b = wenden.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]?.f.f0) return null;
+  b = { img: new Image(), da: 0, ton: null, zuletzt: T }; wenden.set(n, b); b.img.decoding = "async";
+  fetch(PFAD + n + "-d.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(async d => { Object.assign(b, d); b.img.src = PFAD + n + "-d.webp?" + d.s; await b.img.decode(); if (b.img.naturalWidth === d.g[0] && b.img.naturalHeight === d.g[1]) b.da = performance.now(); }).catch(() => setTimeout(() => wenden.delete(n), 60000));
+  if (wenden.size > 10) for (const [k, x] of wenden) if (T - x.zuletzt > 180000) wenden.delete(k); return b;
+}
+/* Bald kommt eine Kurve (m.kurven: Zeiten im Ablauf)? Dann das Blatt holen */
+const kurveNah = (m, u) => { if (!m.kurven?.some(a => u > a - 45 && u < a + 30)) return; const b = wendeblatt(m.b.n); if (b?.da && !b.ton && !b.faerbt) { b.faerbt = 1; (window.requestIdleCallback || (f => setTimeout(f, 300)))(() => { if (!st) return; const c = document.createElement("canvas"); c.width = c.height = 2; c.getContext("2d").drawImage(getoent(b), 0, 0, 2, 2); }, { timeout: 1500 }); } };   // schon vor der Kurve ins Licht der Szene tauchen und einmal zeichnen, sonst stockt ihr erstes Bild
 function blatt(n) {
   let b = blaetter.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]) return null;
   b = { n, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; const src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : ""), g = IDX[n].g, lade = mal => { b.img.src = src + (mal ? "." + mal : ""); b.img.decode().then(() => {
@@ -136,10 +146,16 @@ function bogen(m, P, o = {}) {
   for (let i = 0; i < P.length - 1; i++) { const a = P[Math.max(0, i - 1)], b = P[i], c = P[i + 1], d = P[Math.min(P.length - 1, i + 2)]; for (let j = i ? 1 : 0; j <= N; j++) { const t = j / N; K.push({ x: g(a.x, b.x, c.x, d.x, t), y: g(a.y, b.y, c.y, d.y, t), s: Math.max(.08, g(a.s, b.s, c.s, d.s, t)) }); } }
   let weit = 0; K.forEach((k, i) => { if (!i) return void (k.w = 0); const a = K[i - 1], q = (a.s + k.s) / 2; k.dx = (k.x - a.x) / q; k.dz = RAUM * (1 / k.s - 1 / a.s); k.w = weit += Math.hypot(k.dx, (k.y - a.y) / q, k.dz); });
   let t = 0; K[0].t = 0; for (let i = 1; i < K.length; i++) { const a = K[i - 1], w = (a.w + K[i].w) / 2, z = (o.ab ? 1 + .9 * (1 - klemm(w / 90)) : 1) * (o.an ? 1 + 1.1 * (1 - klemm((weit - w) / 110)) : 1); K[i].t = t += (K[i].w - a.w) / v * z; }
-  K[0].dx = K[1].dx; K[0].dz = K[1].dz; for (let i = 0; i < K.length; i++) { let x = 0, z = 0; for (let j = Math.max(0, i - 3); j <= Math.min(K.length - 1, i + 3); j++) { x += K[j].dx; z += K[j].dz; } const h = Math.hypot(x, z) || 1; K[i].c = x / h; }
+  K[0].dx = K[1].dx; K[0].dz = K[1].dz; for (let i = 0; i < K.length; i++) { let x = 0, z = 0; for (let j = Math.max(0, i - 3); j <= Math.min(K.length - 1, i + 3); j++) { x += K[j].dx; z += K[j].dz; } const h = Math.hypot(x, z) || 1; K[i].c = x / h; K[i].h = z / h; }
+  /* Blickrichtung über die Zeit (0 rechts, 90 Grad weg, 180 links): Kehren dauern, auch wenn die Bahn eng ist, und Anfang und Ende stehen zur Seite, denn dort schließen Sitzen und Schwimmen an */
+  const G = [], g0 = t, R = 30, mg = Math.max(2, Math.ceil(t * R)), W = Math.round((ART[m.id].cm < 27 ? .26 : .4) * R); { let w = Math.atan2(K[0].h, K[0].c), i = 1; const S = [0], roh = []; K[0].w = w; for (let j = 1; j < K.length; j++) { const a = K[j - 1], b = K[j]; b.w = w += Math.atan2(b.h * a.c - b.c * a.h, a.c * b.c + a.h * b.h); }
+    for (let j = 0; j <= mg; j++) { const x = j / mg * g0; while (i < K.length - 1 && K[i].t < x) i++; roh.push(misch(K[i - 1].w, K[i].w, klemm((x - K[i - 1].t) / (K[i].t - K[i - 1].t || 1)))); S.push(S[j] + roh[j]); }
+    const seite = v => Math.round(v / Math.PI) * Math.PI, v0 = seite(roh[0]), v1 = seite(roh[mg]); for (let j = 0; j <= mg; j++) { const n = Math.min(W, j, mg - j), v = (S[j + n + 1] - S[j - n]) / (2 * n + 1), x = Math.min(.5, g0 / 2) * R; G.push(misch(v1, misch(v0, v, weich(0, x, j)), weich(0, x, mg - j))); } }
+  const blick = u => { const x = klemm(u / g0) * mg, i = Math.min(mg - 1, Math.floor(x)); return misch(G[i], G[i + 1], x - i); }, dreht = u => { const a = Math.max(0, u - .1), b = Math.min(g0, u + .1); return (blick(b) - blick(a)) / (b - a || 1); };   // Drehrate: Wer nach links kreist, legt sich nach links
+  (m.kurven ||= []).push(m.t);
   const d = t, a0 = P[0], b0 = P.at(-1), hol = (f, z, mit) => { const q = f?.(); return q ? { x: q.x - z.x, y: q.y - mit - z.y } : { x: 0, y: 0 }; }, m0 = o.von ? mitte(m, a0.s) : 0, m1 = o.nach ? mitte(m, b0.s) : 0;
-  stueck(m, d, u => { let i = 1; while (i < K.length - 1 && K[i].t < u) i++; const a = K[i - 1], b = K[i], q = klemm((u - a.t) / (b.t - a.t || 1)), w = d - u, e = misch(a.c, b.c, q), n = Math.abs(e), br = o.an && w < .45 ? 1 - w / .45 : 0, landet = br > 0 || o.wasser && w < .8, [fr, bog] = fluegel(m, landet ? u - d : u, o.ab && u < 1 || landet), A = u < .6 ? hol(o.von, a0, m0) : { x: 0, y: 0 }, E = w < 1.2 ? hol(o.nach, b0, m1) : { x: 0, y: 0 }, fa = 1 - klemm(u / .6), fe = 1 - klemm(w / 1.2);
-    return { x: misch(a.x, b.x, q) + A.x * fa + E.x * fe, y: misch(a.y, b.y, q) + bog * (1 - br) * klemm(w) * klemm(u) + A.y * fa + E.y * fe, fr: o.wasser && w < 1.5 && w > .7 ? "f8" : fr, re: e > 0, eng: Math.max(.3, n), rot: klemm(Math.atan2(b.y - a.y, Math.abs(b.x - a.x) + 1.2), -.5, .42) * .7 * weich(.2, .8, n) - br * .42, s: misch(a.s, b.s, q), luft: true }; }); return d;
+  stueck(m, d, u => { let i = 1; while (i < K.length - 1 && K[i].t < u) i++; const a = K[i - 1], b = K[i], q = klemm((u - a.t) / (b.t - a.t || 1)), w = d - u, bl = blick(u), e = Math.cos(bl), h = Math.sin(bl), n = Math.abs(e), br = o.an && w < .45 ? 1 - w / .45 : 0, landet = br > 0 || o.wasser && w < .8, [fr, bog] = fluegel(m, landet ? u - d : u, o.ab && u < 1 || landet), A = u < .6 ? hol(o.von, a0, m0) : { x: 0, y: 0 }, E = w < 1.2 ? hol(o.nach, b0, m1) : { x: 0, y: 0 }, fa = 1 - klemm(u / .6), fe = 1 - klemm(w / 1.2);
+    return { x: misch(a.x, b.x, q) + A.x * fa + E.x * fe, y: misch(a.y, b.y, q) + bog * (1 - br) * klemm(w) * klemm(u) + A.y * fa + E.y * fe, fr: o.wasser && w < 1.5 && w > .7 ? "f8" : fr, re: e > 0, eng: Math.max(.6, n), gier: Math.atan2(h, n) / Math.PI * 180, rot: klemm(Math.atan2(b.y - a.y, Math.abs(b.x - a.x) + 1.2), -.5, .42) * .7 * weich(.2, .8, n) - br * .42, neig: -klemm(dreht(u) * .3, -.55, .55) * h, s: misch(a.s, b.s, q), luft: true }; }); return d;
 }
 const rand = (r, re, y0, y1) => ({ x: re ? -70 : st.breit + 70, y: zw(r, y0, y1) });
 
@@ -524,10 +540,15 @@ function malePfaehle(c) {
 /* ---------- Zeichnen ---------- */
 let aktive = [], sicht = [], zuletzt = 0, basis = 0, stand = 0, reaktion = null;
 function bildchen(c, img, f, k, al) { c.globalAlpha = al; c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
+/* Das passende Wendebild. z.gier: 0 nach rechts (oder gespiegelt nach links), 90 vom Betrachter weg, -90 auf ihn zu. Gewöhnliche Flugbilder schauen bei -14 schon etwas her */
+function wendebild(m, z, fr) {
+  const g = z.gier < 0 ? misch(-14, -90, z.gier / -90) : misch(-14, 90, z.gier / 90), p = /^f(\d)/.exec(fr)?.[1]; z.blick = -14; if (p === undefined) return null; const b = Math.abs(g + 14) > 8 && wendeblatt(m.b.n); if (!b?.da) return null;
+  let j = -1, best = Math.abs(g + 14); b.r.forEach((x, i) => { if (Math.abs(x - g) < best) { best = Math.abs(x - g); j = i; } }); const f = b.b[j + "." + p]; if (!f) return null; z.blick = b.r[j]; return { img: getoent(b), f, q: b.f };
+}
 function maleVogel(c, m, z) {
   if (z.loch) { const l = z.loch; SzHoehle.imLoch(c, l, () => maleVogel(c, m, { ...z, loch: null }), st); const s = sicht.at(-1); if (s?.m === m) Object.assign(s, { z, x0: l.x - l.w * 1.1, x1: l.x + l.w * .6, y0: l.y - l.h * .8, y1: l.y + l.h * .6 }); return; }
   const b = m.b; if (!b.da) return; const ein = klemm((performance.now() - b.da) / 700) * (z.al ?? 1), img = getoent(b), re = reaktion && reaktion.m === m && performance.now() < reaktion.bis && !z.luft; let fr = z.fr, vor = z.vor, mi = z.mi; if (re && /^[ws][0-36](~|$)/.test(fr)) { const x = z.nass ? "w1" : m.nur === "k" ? "s2" : "s1", n = performance.now(); if (b.F[x]) ({ fr, vor, mi } = schau(gang(b, fr, x), sanft(klemm(Math.min(n - reaktion.ab, reaktion.bis - n) / 220)))); }
-  const f = b.F[fr] || b.F[z.luft ? "f8" : z.nass ? "w0" : "s0"] || Object.values(b.F)[0], km = mass(m, z.s), k = km / (f[6] || 1), fv = vor && mi < 1 ? b.F[vor] : null, hopp = re ? Math.sin(klemm((performance.now() - reaktion.ab) / 260) * Math.PI) * 4 * z.s : 0, X = z.x, Y = z.y - (z.nass ? 0 : hopp), dir = z.re ? 1 : -1;
+  let f = b.F[fr] || b.F[z.luft ? "f8" : z.nass ? "w0" : "s0"] || Object.values(b.F)[0], wimg = null, k; const km = mass(m, z.s); k = km / (f[6] || 1); const fv = vor && mi < 1 ? b.F[vor] : null, hopp = re ? Math.sin(klemm((performance.now() - reaktion.ab) / 260) * Math.PI) * 4 * z.s : 0, X = z.x, Y = z.y - (z.nass ? 0 : hopp), dir = z.re ? 1 : -1;
   c.save(); c.translate(X, Y);
   if (z.nass && !z.ganz) {   // Spiegelbild in Streifen, dann der Vogel bis zur Wasserlinie
     const sink = z.sink || 0, H = Math.max(0, f[5] * k - sink), n = Math.max(3, Math.min(9, Math.round(H / 4))), t = T / 1000; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n, w = Math.sin(t * 2.1 + i * 1.25 + m.ph * 9) * (.35 + i * .3) * z.s; c.globalAlpha = ein * .34 * (1 - i / n * .75); c.save(); c.translate(w, (i + .5) * h * .78); c.scale(1, -1); c.drawImage(img, f[0], Math.max(f[1], f[1] + f[5] - (sink + (i + 1) * h) / k), f[2], h / k, -f[4] * k, -h * .4, f[2] * k, h * .8); c.restore(); } c.restore();
@@ -540,11 +561,11 @@ function maleVogel(c, m, z) {
   } else {
     if (z.unter !== undefined && z.nass) { c.beginPath(); c.rect(-200, -300, 400, 300 + z.linie - Y); c.clip(); c.translate(0, z.unter); }
     if (z.boden) { c.globalAlpha = ein * .2 * (1 - st.dunkelheit * .6); c.fillStyle = "#1d2a1c"; c.beginPath(); c.ellipse(dir * 3 * z.s, .5, f[2] * k * .3, 2.6 * z.s, 0, 0, 7); c.fill(); }
-    if (z.rot) c.rotate(z.rot * dir); c.scale(dir * (z.eng ?? 1), 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); c.setTransform(c.getTransform().scale(dir, 1));
+    const w = z.gier !== undefined && !z.fisch && wendebild(m, z, fr); if (w) { z.rot = (z.rot || 0) + z.neig * dir; f = w.f; k = km / w.q; wimg = w.img; } if (z.rot) c.rotate(z.rot * dir); if (w) { c.scale(dir, 1); bildchen(c, w.img, f, k, ein); } else { c.scale(dir * (z.eng ?? 1), 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); } c.setTransform(c.getTransform().scale(dir, 1));
     if (z.boden) m.nur === "s" ? 0 : halme(c, m, z);
   }
   c.restore(); c.globalAlpha = 1;
-  const x0 = X - (dir > 0 ? f[4] : f[2] - f[4]) * k, y0 = Y - f[5] * k + (z.sink || 0) + (z.wat || 0), y1 = z.nass || z.wat ? Y + 2 : Y + (f[3] - f[5]) * k; sicht.push({ m, id: m.id, f: m.f || undefined, x0, x1: x0 + f[2] * k, y0, y1, vorn: !!z.fest, sitzt: z.sitzt, z, k, bf: f });
+  const x0 = X - (dir > 0 ? f[4] : f[2] - f[4]) * k, y0 = Y - f[5] * k + (z.sink || 0) + (z.wat || 0), y1 = z.nass || z.wat ? Y + 2 : Y + (f[3] - f[5]) * k; sicht.push({ m, id: m.id, f: m.f || undefined, x0, x1: x0 + f[2] * k, y0, y1, vorn: !!z.fest, sitzt: z.sitzt, z, k, bf: f, wimg });
 }
 /* Ein paar Halme vor den Füßen, im Winter ein wenig Schnee */
 function halme(c, m, z) { const li = st.h.licht, wi = st.jahr === "winter", F = (wi ? [236, 242, 250] : st.jahr === "herbst" ? [150, 143, 84] : [118, 146, 84]).map((v, i) => Math.round(misch([206, 214, 168][i], v, wi ? 1 : .35 + .6 * klemm((z.s - .4) / .5)) * (li[i] * .85 + .12))), w = wurf(Math.round(z.x / 26), m.id), b = (6 + ART[m.id].cm * .13) * z.s; c.globalAlpha = klemm((performance.now() - m.b.da) / 700); if (wi) { c.fillStyle = `rgb(${F})`; c.beginPath(); c.ellipse(0, 1.4 * z.s, b * 1.1, 2 * z.s, 0, 0, 7); c.fill(); return; } c.lineCap = "round"; for (let i = 0; i < 7; i++) { const x = (w() - .5) * 2.6 * b, h = (2.5 + w() ** 2 * 6) * z.s; c.strokeStyle = `rgba(${F.map(v => Math.round(v * (.8 + w() * .4)))},.95)`; c.lineWidth = .8 + z.s * .5; c.beginPath(); c.moveTo(x, 2 * z.s); c.quadraticCurveTo(x, -h * .5, x + (w() - .5) * h * .7, -h); c.stroke(); } }
@@ -576,9 +597,9 @@ function bild(c, dt, t, s, B) {
   for (const k of KANAL) {
     const q = T / 1000 - (k.v || 0), n = Math.floor(q / k.d); const spart = x => !B && !besuche.has(k.n + ":" + x) && performance.now() - zuletzt > 8;   // Auftritte über mehrere Bilder verteilt ausdenken, damit nichts stockt
     if (q / k.d - n > 1 - 25 / k.d && !spart(n + 1)) besuch(k, n + 1); if (!B && k.n === "l") continue;
-    for (const x of [n - 1, n]) { if (x < n && !besuche.has(k.n + ":" + x) || spart(x)) continue; const b = besuch(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { m.u = u; const e = m.S.at(-1); if (!e || u > e.a + e.d + 6) continue; aktive.push(m); m.b.zuletzt = T; if (m.schwarm) { schwarm(c, m, u, e.d); continue; } let z = m.flucht ? { s: m.ls } : jetztLage(m, u); if (z?.flucht || m.flucht) z = flucht(m, z); else if (z) { m.lx = z.x; m.ly = z.y; m.ls = z.s; if (m.kommt) z = herbei(m, z); } if (m.flucht && T - m.flucht.t > 8000 && b.neu === undefined) b.neu = performance.now(); l.push([m, z, k.n === "l"]); } }
+    for (const x of [n - 1, n]) { if (x < n && !besuche.has(k.n + ":" + x) || spart(x)) continue; const b = besuch(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { m.u = u; kurveNah(m, u); const e = m.S.at(-1); if (!e || u > e.a + e.d + 6) continue; aktive.push(m); m.b.zuletzt = T; if (m.schwarm) { schwarm(c, m, u, e.d); continue; } let z = m.flucht ? { s: m.ls } : jetztLage(m, u); if (z?.flucht || m.flucht) z = flucht(m, z); else if (z) { m.lx = z.x; m.ly = z.y; m.ls = z.s; if (m.kommt) z = herbei(m, z); } if (m.flucht && T - m.flucht.t > 8000 && b.neu === undefined) b.neu = performance.now(); l.push([m, z, k.n === "l"]); } }
   }
-  if (B && Szene.bewegt()) for (const [m, u] of begegnung?.gaeste(T, zuletzt) || []) { m.u = u; aktive.push(m); m.b.zuletzt = T; l.push([m, lage(m, u), m.fern]); }
+  if (B && Szene.bewegt()) for (const [m, u] of begegnung?.gaeste(T, zuletzt) || []) { m.u = u; kurveNah(m, u); aktive.push(m); m.b.zuletzt = T; l.push([m, lage(m, u), m.fern]); }
   for (const [m, z, fern] of l) if (fern && z) maleVogel(c, m, z); deko();   // hoch oben hinter dem Ast
   for (const [m, z, fern] of l) if (z?.luft && !fern) maleVogel(c, m, z);
   const unten = l.filter(([, z]) => z && !z.luft && !z.sitzt).sort((a, b) => a[1].y - b[1].y);
@@ -593,8 +614,8 @@ function verdecken(c, h) { const v = st.vorn; if (!v || !h) return; const x = Ma
 let letzter = null;
 function treffer(x, y, r = 8) {
   if (!st || performance.now() - zuletzt > 1500 && Szene.bewegt()) return null; const w = st.held ? scrollY : 0; let best = null;
-  for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(3, (s.x1 - s.x0) * .08), dx = Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), dy = Math.max(s.y0 - (y + w), 0, y + w - s.y1 - (s.vorn ? 9 : 0)), d = Math.hypot(dx, dy); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: s.vorn, m: s.m, z: s.z, k: s.k, bf: s.bf }; }
-  if (best?.z) best.bild = best.m.b.ton || best.m.b.img; letzter = best; return best;
+  for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(3, (s.x1 - s.x0) * .08), dx = Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), dy = Math.max(s.y0 - (y + w), 0, y + w - s.y1 - (s.vorn ? 9 : 0)), d = Math.hypot(dx, dy); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: s.vorn, m: s.m, z: s.z, k: s.k, bf: s.bf, wimg: s.wimg }; }
+  if (best?.z) best.bild = best.wimg || best.m.b.ton || best.m.b.img; letzter = best; return best;
 }
 function getippt(id) { if (!letzter || letzter.id !== id) return; reaktion = { m: letzter.m, ab: performance.now(), bis: performance.now() + 1700 }; }
 const gross = new Map();
