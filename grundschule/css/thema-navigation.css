@@ -110,17 +110,22 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
 
 /* ---------- Handy ---------- */
 @media (max-width:700px){
-  :root{--tn-unten:calc(62px + env(safe-area-inset-bottom))}
+  /* Reiter als frei stehende Pille: --tn-rand ist der Abstand zum Rand, --tn-unten der Platz, den sie samt Abstand unten braucht */
+  :root{--tn-rand:max(12px,env(safe-area-inset-bottom));--tn-unten:calc(62px + var(--tn-rand))}
   html.thema{scroll-padding-top:calc(var(--kopf-h,52px) + 14px)}
   html.thema .logo-wahl{display:none}
   .tn-inhalt{display:grid!important}.tn-inhalt[hidden]{display:none!important}
   .tn-zurueck{height:38px;margin:0 8px 0 0;padding:0 15px 0 8px;max-width:60%;font-size:14.5px;flex:0 1 auto;min-width:0}.tn-zurueck::after{content:none}
   .tn-titel{justify-content:flex-start;text-align:left;padding:0 6px 0 0;font-size:14px}
   html.titel-weg .tn-zurueck{width:38px;padding:0;justify-content:center;flex:none}html.titel-weg .tn-zurueck span{display:none}
-  .th-reiter{position:fixed;left:0;right:0;bottom:0;z-index:45;height:var(--tn-unten);padding:0 4px env(safe-area-inset-bottom);background:var(--karte);border-top:1px solid var(--linie)}
-  .th-reiter a{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:1px;padding:0;font-size:11.5px;font-weight:700}
-  .th-reiter svg{display:block!important;width:52px;height:28px;padding:3px 0;border-radius:14px;transition:background .15s}
-  .th-reiter a.aktiv{font-weight:800}.th-reiter a.aktiv svg{background:var(--akzent-hell)}
+  .th-reiter{position:fixed;left:12px;right:12px;bottom:var(--tn-rand);z-index:45;box-sizing:border-box;height:62px;max-width:460px;margin:0 auto;padding:4px;border:1px solid var(--linie);border-radius:31px;background:color-mix(in srgb,var(--karte) 86%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 10px 30px rgba(20,30,50,.18),0 2px 6px rgba(20,30,50,.08)}
+  /* Der Text läuft unter der Pille sanft aus */
+  html.thema body::after{content:"";position:fixed;left:0;right:0;bottom:0;z-index:44;height:calc(var(--tn-unten) + 14px);background:linear-gradient(to top,var(--papier) 12px,transparent);pointer-events:none}
+  html.thema body.hg::after{content:none}
+  html.gs-dunkel .th-reiter{border-color:rgba(255,255,255,.12);background:color-mix(in srgb,color-mix(in srgb,#fff 5%,var(--karte)) 90%,transparent);box-shadow:0 12px 32px rgba(0,0,0,.5),0 2px 6px rgba(0,0,0,.3)}
+  .th-reiter a{flex:1 1 auto;min-width:0;flex-direction:column;justify-content:center;gap:1px;padding:0 5px;border-radius:26px;font-size:11.5px;font-weight:700;transition:background .2s,color .15s}
+  .th-reiter svg{display:block!important;width:24px;height:24px}
+  .th-reiter a.aktiv{font-weight:800;background:var(--akzent-hell)}
   .th-reiter a.aktiv::after,.th-reiter .r-lang,.th-reiter small{display:none}.th-reiter .r-kurz{display:block!important}
   html.thema body{padding-bottom:var(--tn-unten)}
   html.thema :is(.zt-toast,.ab-meldung,.lpm-toast,.rg-zurueck,.arb-wahl){bottom:calc(var(--tn-unten) + 12px)}
@@ -144,7 +149,7 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
   .mit-leiste.thema-seite,.mit-leiste.thema-seite.ohne-leiste{display:block;padding:16px 16px 60px}
   .m-tn a{padding:12px 20px;border-radius:0;font-size:16px}.m-tn .tn-u{padding:9px 20px 9px 38px;font-size:14.5px;font-weight:600;color:var(--grau)}
 }
-@media print{.th-reiter{display:none!important}}
+@media print{.th-reiter,html.thema body::after{display:none!important}}
 
 /* ---------- Menü: Bundesland der Lehrpläne ---------- */
 .gm-land{display:flex;align-items:center;gap:8px;padding:4px 12px 6px 42px}

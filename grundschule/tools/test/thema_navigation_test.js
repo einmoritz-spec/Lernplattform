@@ -24,8 +24,11 @@ async function lauf(b, [name, width, height]) {
     t("nichts ragt seitlich heraus", l.breit <= width, l.breit);
     t("Titel steht auf der Seite", !!l.titel);
     t("Reiter in einer Zeile, ohne Überlappung", l.a.every((x, i) => Math.abs(x[2] - l.a[0][2]) < 2 && x[1] <= width + 1 && (!i || x[0] >= l.a[i - 1][1] - 1)), l.a);
-    if (handy) t("Reiter am unteren Rand, groß genug", l.a[0][3] >= height - 40 && l.a.every(x => x[3] - x[2] >= 40), l.a);
-    else {
+    if (handy) {
+      t("Reiter am unteren Rand, groß genug", l.a[0][3] >= height - 40 && l.a.every(x => x[3] - x[2] >= 40), l.a);
+      const pille = await p.evaluate(() => { const n = document.querySelector("#themaReiter"), x = n.getBoundingClientRect(); return { l: x.left, r: innerWidth - x.right, u: innerHeight - x.bottom, rund: parseFloat(getComputedStyle(n).borderRadius) >= x.height / 2 - 1, passt: [...n.querySelectorAll("a")].every(a => a.scrollWidth <= a.clientWidth) }; });
+      t("Reiter stehen als Pille frei", pille.l >= 8 && Math.abs(pille.l - pille.r) < 2 && pille.u >= 8 && pille.rund && pille.passt, pille);
+    } else {
       t("Reiter beginnen links nach dem Zurück-Pfeil", l.a[0][0] - l.zurueck.r < 40, [l.zurueck, l.a[0]]);
       t("Reiter stoßen nicht an die Knöpfe rechts", l.a.at(-1)[1] < l.suche.l, l);
       t("Leiste schmal und neben dem Text", l.leiste.r - l.leiste.l <= 130 && l.leiste.r <= l.text.l, [l.leiste, l.text]);
