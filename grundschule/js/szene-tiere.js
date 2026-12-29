@@ -183,6 +183,8 @@ function bild(c, dt, t, s, B) {
 const anzahl = ms => { if (!an() || !IDX) return 0; const z = ms => { let s = 0; for (const k of kanaele()) s += Math.min(2, auftritt(k, Math.floor((ms / 1000 - versatz(k)) / DAUER)).M.length); return s; }; return Math.max(z(ms), z(ms + DAUER * 1000 - 10000)); };
 /* erst wenn das feststeht, dürfen die Vögel geplant werden (oder die Säugetiere fehlen ganz) */
 const bereit = () => !an() || !!IDX || fehlt;
+/* Alle Bilder da, die gerade gebraucht werden? (szene.js blendet erst dann ein) */
+const geladen = () => !an() || fehlt || !!IDX && zuletzt > 0 && [...blaetter.values()].every(b => b.da);
 
 /* ---------- Sammlung ---------- */
 function treffer(x, y, r = 8) {
@@ -201,5 +203,5 @@ function stoert(von, bis) {
   if (!an() || !IDX) return []; const L = []; for (const k of kanaele()) { const n = Math.floor((von / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { const b = auftritt(k, x), m = b.M[0]; if (!m || m.A.cm < 45 || m.id === "hase") continue; for (let t = von; t < bis; t += 1500) { const z = lage(m, (t - b.ms) / 1000); if (z?.geht && z.x > 0 && z.x < st.breit) { L.push({ t, x: z.x, y: z.y, r: 190 * tiefe(z.y) }); break; } } } }
   return L;
 }
-return { ART, bauen, bild, stoert, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
+return { ART, bauen, bild, stoert, weg: () => { st = null; sicht = []; }, anzahl, bereit, geladen, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
 })();

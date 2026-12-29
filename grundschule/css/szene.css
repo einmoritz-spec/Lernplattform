@@ -7,12 +7,13 @@
 .sz-korn{opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 /* Blumen: eigene Leinwand vor dem Land */
-#szHimmel>.sz-pf{opacity:1}
+#szHimmel>.sz-pf{opacity:0}
 
-/* Landschaft blendet ein, sobald sie gezeichnet ist */
-#szHimmel>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr){opacity:0;transition:opacity .9s ease-out}
-#szHimmel>:is(.sz-ge,.sz-wo){transition:opacity 1.2s ease-in-out .15s}
-#szHimmel.da>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr){opacity:1}
+/* Alles Gezeichnete blendet zusammen ein, sobald es vollständig ist (szene.js, oeffne): Landschaft, Himmel, Pflanzen, Tiere, Schnee, Zeichen der Feste */
+#szHimmel:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:0;transition:opacity .9s ease-out}
+#szHimmel.da:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:1}
+body.sz-wartet :is(.sz-kappe,.sz-fest,#szVorn){opacity:0!important}
+.sz-kappe,.sz-fest,#szVorn{transition:opacity .9s ease-out}
 /* Flächen vom Laden (szene-grund.js): bleiben darunter stehen, bis alles eingeblendet ist */
 #szHimmel.fertig>.sz-fl{display:none}
 /* Tablet und Handy: kein Milchglas (kostet bei fallendem Schnee jedes Bild), dafür etwas dichtere Flächen */
@@ -27,7 +28,7 @@
 /* waagerecht wischen schiebt den Schnee, senkrecht scrollt die Seite */
 body.sz :is(.st-app,.st-such,.stw){touch-action:pan-y}
 .sz-kappe{position:absolute;pointer-events:none;z-index:2;max-width:none}
-.st-app .sz-kappe{transition:transform .16s}
+.st-app .sz-kappe{transition:transform .16s,opacity .9s ease-out}
 .st-app:hover .sz-kappe{transform:translateY(-5px)}
 
 body.st-bearb .sz-kappe{display:none}
@@ -73,7 +74,7 @@ body.sz-ruhe #szHimmel *,body.sz-ruhe .sz-fest *{animation:none!important}
 .sz-fest.hinter{z-index:-1}
 body.startseite .st-akt{position:relative}
 .sz-fest.ei,.sz-fest .kerze{pointer-events:auto;cursor:pointer}
-.sz-fest.ei{transition:transform .2s;filter:drop-shadow(0 2px 3px rgba(20,30,50,.25))}
+.sz-fest.ei{transition:transform .2s,opacity .9s ease-out;filter:drop-shadow(0 2px 3px rgba(20,30,50,.25))}
 .sz-fest.ei::before{content:"";position:absolute;inset:-9px}
 .sz-fest.ei:hover{transform:translateY(-4px)}
 .lat{z-index:-1}
