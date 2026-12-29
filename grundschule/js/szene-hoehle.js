@@ -53,7 +53,7 @@ const FARBE = { buche: { rinde: [128, 128, 118], frisch: [226, 194, 146], alt: [
 const css = (f, a = 1) => `rgba(${f.map(v => Math.round(klemm(v, 0, 255))).join()},${a})`, mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
 /* Loch bei x, y mit Breite w und Höhe h. q wie weit gebaut: erst abgeschlagene Rinde, dann eine Mulde, dann das tiefe Loch. alt in Jahren, L Licht, fein: aus der Nähe */
 function loch(c, x, y, w, h, { q = 1, alt = 0, baum = "buche", saat = 1, L = [1, 1, 1], fein = false }) {
-  const F = FARBE[baum], r = wurf("loch", saat), li = f => f.map((v, i) => v * L[i]), holz = mix(F.frisch, F.alt, weich(.05, .9, alt)), rauh = fein ? 72 : 26, tief = weich(.28, .62, q), gr = weich(0, .45, q), Z = Array.from({ length: rauh }, () => r());
+  const F = FARBE[baum], r = wurf("loch", saat), li = f => f.map((v, i) => v * L[i]), holz = mix(F.frisch, F.alt, weich(.05, .9, alt)), rauh = fein ? 120 : 26, tief = weich(.28, .62, q), gr = weich(0, .45, q), R = Array.from({ length: 24 }, () => r()), Z = Array.from({ length: rauh }, (_, i) => { if (!fein) return R[i % 24]; const u = i / rauh * 24, a = Math.floor(u), f = weich(0, 1, u - a); return misch(R[a % 24], R[(a + 1) % 24], f) * .72 + r() * .28; });
   const form = (s, z, dy = 0) => { c.beginPath(); for (let i = 0; i < rauh; i++) { const a = i / rauh * TAU, k = s * (1 + (Z[i] - .5) * z + .05 * Math.sin(a * 3 + saat)); c.lineTo(x + Math.cos(a) * w / 2 * k, y + dy + Math.sin(a) * h / 2 * k); } c.closePath(); };
   c.save(); c.lineJoin = "round";
   /* abgeschlagene Rinde, das helle Holz darunter */
@@ -115,19 +115,22 @@ function besuch(W, st, r, ms, dauer) {
   /* flügge: Die Jungen klettern am Stamm, ein Altvogel füttert noch */
   if (r() > .72) return null; const O = (st.held ? [1.75, 2.45] : [1.5, 2.6]).slice(0, S.tag < 6 ? 2 : 1); O.forEach((h, i) => { const Q = { art: "k", m: () => s, p: () => ({ x: S.rand(h) + 1, y: S.y - h * S.k }) }, m = i || S.tag > 7 ? W.vogel(S.id + "-jung", "", d, S.id, r()) : W.vogel(S.id, "m", d, S.id, r()); if (!m) return; m.last = .6; const l = W.klettert(r, m, Q, dauer, 2 + i * 6); if (l) M.push(l); }); return M;
 }
-/* Zeichnet einen Vogel, der aus dem Loch schaut: rechts verschwindet er im Dunkeln, unten hinter der Kante */
-function imLoch(c, l, zeichne, st) {
-  c.save(); c.beginPath(); c.moveTo(l.x - l.w * 2.6, l.y - l.h * 1.1); c.lineTo(l.x, l.y - l.h * 1.1); c.lineTo(l.x, l.y - l.h * .46); c.ellipse(l.x, l.y, l.w * .48, l.h * .48, 0, -Math.PI / 2, Math.PI / 2); c.ellipse(l.x, l.y, l.w * .48, l.h * .48, 0, Math.PI / 2, Math.PI * .86); c.lineTo(l.x - l.w * .44, Math.min(l.kinn, l.y + l.h * .30)); c.lineTo(l.x - l.w * 2.6, Math.min(l.kinn, l.y + l.h * .30)); c.closePath(); c.clip(); zeichne(); c.restore();
+/* Wo ein Vogel zu sehen ist, der aus dem Loch schaut: rechts verschwindet er im Dunkeln, unten hinter der Kante */
+function oeffnung(c, l) {
+  c.beginPath(); c.moveTo(l.x - l.w * 2.6, l.y - l.h * 1.1); c.lineTo(l.x, l.y - l.h * 1.1); c.lineTo(l.x, l.y - l.h * .46); c.ellipse(l.x, l.y, l.w * .48, l.h * .48, 0, -Math.PI / 2, Math.PI / 2); c.ellipse(l.x, l.y, l.w * .48, l.h * .48, 0, Math.PI / 2, Math.PI * .86); c.lineTo(l.x - l.w * .44, Math.min(l.kinn, l.y + l.h * .30)); c.lineTo(l.x - l.w * 2.6, Math.min(l.kinn, l.y + l.h * .30)); c.closePath();
+}
+/* Schatten der Höhle auf dem Vogel */
+function dunkel(c, l) {
   c.save(); c.beginPath(); c.ellipse(l.x, l.y, l.w * .48, l.h * .48, 0, 0, TAU); c.clip(); const G = c.createLinearGradient(l.x - l.w * .5, 0, l.x + l.w * .5, 0), t = misch(.75, 0, l.a); G.addColorStop(0, `rgba(10,7,5,${t})`); G.addColorStop(.42, `rgba(10,7,5,${t})`); G.addColorStop(1, "rgba(10,7,5,.88)"); c.fillStyle = G; c.fillRect(l.x - l.w, l.y - l.h, l.w * 2, l.h * 2); c.restore();
 }
+function imLoch(c, l, zeichne) { c.save(); oeffnung(c, l); c.clip(); zeichne(); c.restore(); dunkel(c, l); }
 /* Späne fliegen beim Hacken */
 function spaene(c, e, u, st) { const r = wurf(e.a), li = st.h.licht; c.fillStyle = `rgb(${[236, 208, 160].map((v, i) => Math.round(v * (li[i] * .85 + .12)))})`; for (let i = 0; i < 3; i++) { const vx = -(8 + r() * 34) * e.k / 150, vy = -(4 + r() * 22) * e.k / 150, y = vy * u + 150 * e.k / 150 * u * u; c.globalAlpha = klemm((e.d - u) * 3); c.save(); c.translate(e.x + vx * u, e.y + y); c.rotate(u * 9 * (r() - .5) + r() * 3); c.fillRect(-e.k * .009, -e.k * .004, e.k * .018, e.k * .008); c.restore(); } c.globalAlpha = 1; }
 
 /* ---------- Heranzoomen ---------- */
-/* Was nah.js zum Stamm hinter dem Vogel wissen muss, alles in cm vom Fuß des Vogels aus: Ränder, Baumart, Löcher und bei einem Kopf im Loch die Kante, hinter der der Körper verschwindet */
+/* Was nah.js zum Stamm hinter dem Vogel wissen muss, alles in cm vom Fuß des Vogels aus: Ränder (kante: d cm unter dem Fuß, v 0 links, 1 rechts), Baumart, Löcher (in Seitenkoordinaten) und bei einem Kopf im Loch dessen Mitte */
 function nah(st, z, s0) {
-  if (!st?.wald) return null; const S = lage(st), h = (S.y - z.y) / S.k, l = S.rand(h), r = S.rand(h, 1); if (z.x < l - 60 || z.x > r + 60) return null; const L = S.L.map(o => ({ ...o, dx: (o.x - z.x) / s0, dy: (o.y - z.y) / s0, w: o.w / s0, h: o.hh / s0 }));
-  return { baum: S.baum, links: (l - z.x) / s0, rechts: (r - z.x) / s0, L, kante: z.loch ? (z.y - Math.max(z.loch.kinn, z.loch.y + z.loch.h * .38)) / s0 : 0, innen: z.loch && { dx: (z.loch.x - z.x) / s0, dy: (z.loch.y - z.y) / s0 } };
+  if (!st?.wald) return null; const S = lage(st), h = (S.y - z.y) / S.k, l = S.rand(h), r = S.rand(h, 1); if (z.x < l - 60 || z.x > r + 60) return null;   return { baum: S.baum, links: (l - z.x) / s0, rechts: (r - z.x) / s0, L: S.L, kante: (d, v) => (S.rand((S.y - z.y - d * s0) / S.k, v) - z.x) / s0, innen: z.loch && { dx: (z.loch.x - z.x) / s0, dy: (z.loch.y - z.y) / s0 } };
 }
-return { ART, plan, stand, lage, bilder, male, loch, plaetze, besitzer, besuch, imLoch, spaene, nah };
+return { ART, plan, stand, lage, bilder, male, loch, plaetze, besitzer, besuch, imLoch, oeffnung, dunkel, spaene, nah };
 })();

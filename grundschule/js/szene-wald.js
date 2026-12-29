@@ -48,8 +48,10 @@ function* ebenen(st, neu, gebirge) {
     x.lineCap = "round"; const halme = (n, von, bis) => { for (let i = 0; i < n; i++) { const a = w() * B, t = von + (bis - von) * w(), y = Y(a, t), l = S * (6 + w() * 13) * (.7 + t * .6), k = (w() - .45) * l * .8; if (fbm(a / S / 60, t * 3 + 2, 2) < .34 + w() * .2) continue; x.strokeStyle = css(mix(mix(bo, rgb(K.halm), w()), w() > .52 ? [246, 240, 200] : [36, 54, 40], w() * .42), .9); x.lineWidth = .7 + w() * .8; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + k * .2, y - l * .6, a + k, y - l); x.stroke(); } };
     halme(B * (wi ? .10 : .8), 0, .35); yield; for (const b of W.vorn) { schatten(x, b.x + b.h * .2, b.y, b.h * (b.id === "liegend" ? 3.2 : .8), b.h * .16 + 3 * S, wi ? .3 : .45, wi ? "70,92,128" : "20,34,26"); baum(x, b, w); saum(x, b.x, b.y, b.h * (b.id === "liegend" ? 5.4 : 1.1), S, K, w, wi ? 4 : b.id === "liegend" ? 46 : 14); }
     /* Spechtbaum ganz vorn am Rand */
-    if (window.SzHoehle) { const P = SzHoehle.lage(st), y = P.y - .10 * P.k; if (!held) schatten(x, P.x + P.k * .3, y, P.k * .9, P.k * .10, wi ? .3 : .5, wi ? "70,92,128" : "20,34,26"); SzHoehle.male(x, st); if (!held) saum(x, P.x, y + P.k * .05, P.k * .75, S * 1.7, K, w, wi ? 8 : 60); } yield; halme(B * (wi ? .10 : 1.1), .3, 1);
-    L.push({ c, h: vh, dunst: [0, 0], tiefe: 1, vorn: true }); }
+    let ohne, fuss2; if (window.SzHoehle) { const P = SzHoehle.lage(st), y = P.y - .10 * P.k; fuss2 = z => { if (!held) saum(z, P.x, y + P.k * .05, P.k * .75, S * 1.7, K, wuerfel(93), wi ? 8 : 60); };
+      { const X = Math.max(0, Math.floor(P.x - 1.2 * P.k)), b = B - X, q = c.width / B, k = document.createElement("canvas"); k.width = Math.ceil(b * q); k.height = c.height; const z = k.getContext("2d"); z.drawImage(c, -X * q, 0); z.setTransform(q, 0, 0, q, -X * q, -o * q); fuss2(z); ohne = { c: k, x: X, b }; }
+      if (!held) schatten(x, P.x + P.k * .3, y, P.k * .9, P.k * .10, wi ? .3 : .5, wi ? "70,92,128" : "20,34,26"); SzHoehle.male(x, st); fuss2(x); } yield; halme(B * (wi ? .10 : 1.1), .3, 1);
+    L.push({ c, h: vh, dunst: [0, 0], tiefe: 1, vorn: true, ohne, fuss2 }); }
   return L;
 }
 /* Laub am Boden: ein Tupfer je Blatt */

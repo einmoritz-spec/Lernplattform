@@ -87,7 +87,8 @@ void main(){vec3 q=p,m=n;haut(q,m);vec3 l=LB*(q-M0);gl_Position=vec4(l.xy*1.5/cm
 const FTS = `#version 300 es
 precision highp float;in vec2 u;flat in float a;void main(){float A=floor(a+.01);if(A>.5&&A<4.5&&abs(u.y)>1.2-pow(u.x,3.))discard;}`;
 const klemm2 = (x, a) => Math.max(a, x), mal3 = (A, B) => { const R = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) R[i * 3 + j] = A[i * 3] * B[j] + A[i * 3 + 1] * B[3 + j] + A[i * 3 + 2] * B[6 + j]; return R; }, spalten = B => new Float32Array([B[0], B[3], B[6], B[1], B[4], B[7], B[2], B[5], B[8]]), mv = (B, v) => [0, 1, 2].map(i => B[i * 3] * v[0] + B[i * 3 + 1] * v[1] + B[i * 3 + 2] * v[2]);
-const blick = (gier, neig, roll) => { const a = gier * Math.PI / 180, b = neig * Math.PI / 180, r = roll * Math.PI / 180; return mal3([1, 0, 0, 0, Math.cos(b), -Math.sin(b), 0, Math.sin(b), Math.cos(b)], mal3([Math.cos(a), 0, Math.sin(a), 0, 1, 0, -Math.sin(a), 0, Math.cos(a)], [1, 0, 0, 0, Math.cos(r), -Math.sin(r), 0, Math.sin(r), Math.cos(r)])); };
+/* kipp stellt einen Specht an den senkrechten Stamm */
+const blick = (gier, neig, roll, kipp = 0) => { const kk = kipp * Math.PI / 180, a = gier * Math.PI / 180, b = neig * Math.PI / 180, r = roll * Math.PI / 180; return mal3([1, 0, 0, 0, Math.cos(b), -Math.sin(b), 0, Math.sin(b), Math.cos(b)], mal3([Math.cos(a), 0, Math.sin(a), 0, 1, 0, -Math.sin(a), 0, Math.cos(a)], mal3([Math.cos(kk), -Math.sin(kk), 0, Math.sin(kk), Math.cos(kk), 0, 0, 0, 1], [1, 0, 0, 0, Math.cos(r), -Math.sin(r), 0, Math.sin(r), Math.cos(r)]))); };
 
 function neu(c, grob) {
   const g = c.getContext("webgl2", { alpha: false, antialias: true, powerPreference: "high-performance", preserveDrawingBuffer: false }); if (!g) return null;
@@ -107,7 +108,7 @@ function neu(c, grob) {
   function weich(t, b, h, n) { g.disable(g.BLEND); const Z = []; let q = t, x = b, y = h; for (let i = 0; i < n; i++) { nimm(pAb); u("q", [.5 / x, .5 / y]); const z = ziel(x / 2, y / 2); g.viewport(0, 0, z.b, z.h); tx("t", 0, q); voll(); Z.push(z); q = z.t; x = z.b; y = z.h; } for (let i = n - 2; i >= 0; i--) { nimm(pAuf); u("q", [.5 / Z[i + 1].b, .5 / Z[i + 1].h]); g.bindFramebuffer(g.FRAMEBUFFER, Z[i].fb); g.viewport(0, 0, Z[i].b, Z[i].h); tx("t", 0, Z[i + 1].t); voll(); } Z.slice(1).forEach(wegZiel); return Z[0]; }
 
   /* ---------- Szene ---------- */
-  let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, klein, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0;
+  let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, klein, baum = null, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0;
   const E = { };
   function groesse(w, h, p) { W = w; H = h; pr = p; const b = Math.round(w * p), k = Math.round(h * p); if (c.width !== b || c.height !== k) { c.width = b; c.height = k; wegZiel(zH); wegZiel(zV); zH = zV = null; } }
   /* s: { seite: Leinwand der Startseite in ganzer Breite, … Farben und Maße } */
@@ -140,7 +141,7 @@ function neu(c, grob) {
   function tierZiel(px) { px = Math.min(px, grob ? 1150 : 1900, MAX); px = Math.ceil(px / 128) * 128; if (zT && zT.px === px) return; if (zT) { wegZiel(zT); g.deleteFramebuffer(zT.ms); g.deleteRenderbuffer(zT.r1); g.deleteRenderbuffer(zT.r2); } const z = ziel(px, px, true); z.px = px; z.ms = g.createFramebuffer(); g.bindFramebuffer(g.FRAMEBUFFER, z.ms); const n = Math.min(grob ? 2 : 4, g.getParameter(g.MAX_SAMPLES)); z.r1 = g.createRenderbuffer(); g.bindRenderbuffer(g.RENDERBUFFER, z.r1); g.renderbufferStorageMultisample(g.RENDERBUFFER, n, g.RGBA8, px, px); g.framebufferRenderbuffer(g.FRAMEBUFFER, g.COLOR_ATTACHMENT0, g.RENDERBUFFER, z.r1); z.r2 = g.createRenderbuffer(); g.bindRenderbuffer(g.RENDERBUFFER, z.r2); g.renderbufferStorageMultisample(g.RENDERBUFFER, n, g.DEPTH_COMPONENT24, px, px); g.framebufferRenderbuffer(g.FRAMEBUFFER, g.DEPTH_ATTACHMENT, g.RENDERBUFFER, z.r2); zT = z; }
   /* z: gier, neig, roll Blick · kopf [gier, nick, roll] · atem · schlag (0..1) · gleit 0..1 · linie Wasserlinie in cm */
   function tierMalen(z) {
-    const v = tier, m = v.m, cm = v.weite, B = blick(z.gier, z.neig, z.roll || 0), l = [-.42, .78, .52], ll = Math.hypot(...l), lz = l.map(x => x / ll), lx = (() => { const n = Math.hypot(lz[2], lz[0]); return [lz[2] / n, 0, -lz[0] / n]; })(), ly = [lz[1] * lx[2] - lz[2] * lx[1], lz[2] * lx[0] - lz[0] * lx[2], lz[0] * lx[1] - lz[1] * lx[0]], LB = mal3([...lx, ...ly, ...lz], B), b3 = spalten(B), l3 = spalten(LB), M0 = v.mitte;
+    const v = tier, m = v.m, cm = v.weite, B = blick(z.gier, z.neig, z.roll || 0, z.kipp || 0), l = [-.42, .78, .52], ll = Math.hypot(...l), lz = l.map(x => x / ll), lx = (() => { const n = Math.hypot(lz[2], lz[0]); return [lz[2] / n, 0, -lz[0] / n]; })(), ly = [lz[1] * lx[2] - lz[2] * lx[1], lz[2] * lx[0] - lz[0] * lx[2], lz[0] * lx[1] - lz[1] * lx[0]], LB = mal3([...lx, ...ly, ...lz], B), b3 = spalten(B), l3 = spalten(LB), M0 = v.mitte;
     if (!karte) karteBauen(); tierZiel(cm * z.s * pr * (grob ? 1.15 : 1.35)); const N = v.S?.length - 1, gl = z.gleit ?? 1, ph = ((z.schlag || 0) % 1 + 1) % 1 * N, i0 = Math.floor(ph), A = v.S && (gl > 0 ? 1 + (Math.round(ph) % N) : 1 + i0 % N), C = v.S && (gl > 0 ? 0 : 1 + (i0 + 1) % N), mi = gl > 0 ? gl : ph - i0;
     const teile = p => { nimm(p); u("dreh", z.kopf.map(x => x * Math.PI / 180)); u("ii", [m.i0, m.i1]); u("atem", z.atem || 0); u("cm", cm); u("M0", M0); g.uniform3fv(ort("Z[0]") ?? ort("Z"), m.achse); g.uniformMatrix3fv(ort("LB"), false, l3); };
     const zeichne = () => { u("mi", 0); g.bindVertexArray(v.va); g.drawElements(g.TRIANGLES, v.n, g.UNSIGNED_INT, 0); if (v.S) { u("mi", Math.max(mi, .0001)); g.bindVertexArray(v.vf); g.vertexAttrib1f(8, -1); g.bindBuffer(g.ARRAY_BUFFER, v.S[A]); g.vertexAttribPointer(0, 3, g.FLOAT, false, 24, 0); g.vertexAttribPointer(1, 3, g.FLOAT, false, 24, 12); g.bindBuffer(g.ARRAY_BUFFER, v.S[C]); g.vertexAttribPointer(9, 3, g.FLOAT, false, 24, 0); g.vertexAttribPointer(10, 3, g.FLOAT, false, 24, 12); g.drawElements(g.TRIANGLES, v.nf, g.UNSIGNED_INT, 0); } };
@@ -166,15 +167,20 @@ function neu(c, grob) {
     const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 });
     if (fern) { eben(E.w.t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
+    const legt = (o, al) => flach(o.t.t ?? o.t, z.ax + (o.b / 2 - o.ax) * z.s / o.q, z.ay + (o.h / 2 - o.ay) * z.s / o.q, o.b * z.s / o.q, o.h * z.s / o.q, { al });
+    if (baum) legt(baum.fern, 1);
     if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0 }); }
     if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T });
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, um: 1, rot: z.steil || (z.kipp || 0) * dir });
+    /* Schaut der Vogel aus dem Loch, liegt der Stamm mit ausgesparter Öffnung noch einmal davor */
+    if (baum?.fernVor) { legt(baum.fernVor, 1); if (z.sitz > 0) legt(baum.nahVor, z.sitz); }
     if (z.nachher) z.nachher({ flach, lage: tm });
     if (fern) { gras(z, 0, S.scharf[0], pr); eben(E.v.t); }
     zahl++;
   }
-  const dazu = { sitz: s => { S.sitz = s; if (sitz) g.deleteTexture(sitz.t); sitz = s && bild(s.c); }, klein: s => { S.klein = s; if (klein) g.deleteTexture(klein.t); klein = s && bild(s.c); }, mit: l => { mit = l.sort((a, b) => b.dz - a.dz).map(m => ({ ...m, t: bild(m.c) })); } };
-  function frei() { for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein]) if (t) g.deleteTexture(t.t); wegZiel(bg1); wegZiel(bg2); wegZiel(E.w); wegZiel(E.v); E.w = E.v = null; bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
+  const baumWeg = () => { if (baum) for (const o of Object.values(baum)) if (o) g.deleteTexture(o.t.t ?? o.t); baum = null; };
+  const dazu = { baum: B => { baumWeg(); baum = {}; for (const [k, o] of Object.entries(B)) baum[k] = o && { ...o, t: bild(o.c), c: null }; }, sitz: s => { S.sitz = s; if (sitz) g.deleteTexture(sitz.t); sitz = s && bild(s.c); }, klein: s => { S.klein = s; if (klein) g.deleteTexture(klein.t); klein = s && bild(s.c); }, mit: l => { mit = l.sort((a, b) => b.dz - a.dz).map(m => ({ ...m, t: bild(m.c) })); } };
+  function frei() { baumWeg(); for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein]) if (t) g.deleteTexture(t.t); wegZiel(bg1); wegZiel(bg2); wegZiel(E.w); wegZiel(E.v); E.w = E.v = null; bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
   return { groesse, szene, tierProgramm, modell, zeichne, dazu, frei, g, c, tier: () => tier, zahl: () => zahl, warm: () => { try { [pW, pAb, pAuf, pF, pH, pP, pS].forEach(fertig); return true; } catch { return false; } } };
 }
 return { neu };
