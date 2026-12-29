@@ -10,8 +10,8 @@
 #szHimmel>.sz-pf{opacity:1}
 
 /* Landschaft blendet ein, sobald sie gezeichnet ist */
-#szHimmel>:is(.sz-ge,.sz-wo,.sz-la){opacity:0;transition:opacity .7s}
-#szHimmel.da>:is(.sz-ge,.sz-wo,.sz-la){opacity:1}
+#szHimmel>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr){opacity:0;transition:opacity .7s}
+#szHimmel.da>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr){opacity:1}
 /* Tablet und Handy: kein Milchglas (kostet bei fallendem Schnee jedes Bild), dafür etwas dichtere Flächen */
 @media (pointer:coarse){
   body.sz :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a,.st-wk),body.sz .knoepfe::before,body.sz #kMenue{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
