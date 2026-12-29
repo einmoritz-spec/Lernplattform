@@ -18,7 +18,7 @@ function modell(id, art) {
   fertig.set(k, p); p.catch(() => { }); while (fertig.size > MODELLE) fertig.delete(fertig.keys().next().value); return p;
 }
 /* Singvögel gibt es als lebendiges 3D-Modell (nah-vogel3d.js), alles andere rechnet die Werkstatt */
-const raum = t => { const w = () => modell(t.m.b.n, artVon(t)); return window.NahVogel3d?.passt(t) ? NahVogel3d.hole(t).catch(w) : w(); };
+const raum = (t, frist) => { const w = () => modell(t.m.b.n, artVon(t)); if (!window.NahVogel3d?.passt(t)) return w(); const p = NahVogel3d.hole(t); /* frist: Bei langsamem Netz nicht ewig warten, sondern das gerechnete Modell nehmen. Das andere lädt weiter und ist beim nächsten Mal da */ return (frist ? Promise.race([p, new Promise((_, nein) => setTimeout(nein, frist, new Error("3D-Vogel lädt zu lange")))]) : p).catch(w); };
 /* In einer ruhigen Minute alles bereitlegen, was beim ersten Antippen sonst stocken würde: Zeichenprogramme der Grafikkarte und Werkstatt */
 const nahOffen = () => !!document.querySelector("#nah");
 function vorwaermen() { if (!document.body.classList.contains("startseite") || !kann()) return; R ||= NahBild.neu(document.createElement("canvas"), GROB); modell("", "vorab").then(d => { fertig.delete("|vorab"); if (!nahOffen()) for (const f of [d.FELL, d.FS]) if (f) R?.tierProgramm(f); window.NahVogel3d?.vorab(R.g).catch(() => { }); setTimeout(vorrat, 600); }).catch(() => { }); }
@@ -324,9 +324,12 @@ function* pflanze(n, P, st) {
   const w = wuerfel(P.x * 7 | 0), L = [], N0 = (n.t.nachbarn || []).slice(0, 4); for (let i = 0; i < (GROB ? 5 : 8); i++) { const p = i < 3 || !N0.length ? P : N0[i % N0.length], g = p === P ? .72 + w() * .3 : klemm(p.t.a.h / P.t.a.h, .3, 1.5) * (.8 + w() * .25), dz = [1.1, 1.9, 2.9, 1.5, 3.8, 4.8, 6, 7.5][i], x = [-.95, 1.05, -1.6, .8, 1.9, -.5, -2.9, 3][i] * (1 + dz * .18) + (w() - .5) * .3; L.push({ ...male(p, Math.min(n.L * max * g * .5, 620), n.L * g), x, dz, sp: w() < .5 ? -1 : 1 }); yield; }
   R.dazu.mit(L);
 }
-function lade(n) { if (n.lade.next().done) { n.lade = null; n.mod = n.laden; n.da = performance.now(); } }
+function lade(n) {
+  try { if (n.lade.next().done) { n.lade = null; n.mod = n.laden; n.da = performance.now(); } }
+  catch (e) { if (!n.laden?.v3d) throw e; /* Grafikkarte schafft den 3D-Vogel nicht: gerechnetes Modell nehmen */ console.warn("Heranzoomen:", e.message); n.lade = null; modell(n.t.m.b.n, artVon(n.t)).then(m => { if (N === n) { n.lade = R.modell(m); n.laden = m; } }, () => { n.ohne = true; }); }
+}
 async function tier(n) {
-  try { const m = await raum(n.t); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
+  try { const m = await raum(n.t, 3500); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
   catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
 }
 /* Eigenleben aus der Nähe: blinzeln, sich aufplustern und schütteln, singen, Wind im Gefieder. Alles beginnt und endet bei null, damit das erste und das letzte Bild der Startseite gleichen */

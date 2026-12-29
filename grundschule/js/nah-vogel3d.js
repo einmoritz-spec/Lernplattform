@@ -46,7 +46,7 @@ function bauen(g, grob, bin, federn, { L, luft, ast, stamm }) {
   /* im Flug: schlagen, bei großen Arten dazwischen gleiten, Füße angezogen */
   const flug = (T, dt) => {
     const hz = W.schlag || 15; phase += dt * hz * 2 * Math.PI; const h = Vogel3D.haltung(), f = Vogel3D.schlag(phase, h); if (W.gleiten) { const u = T * .45 % 1, k = weich(.5 - W.gleiten * .5, .62 - W.gleiten * .5, u) * (1 - weich(.88, 1, u)), m = (x, z) => x + (z - x) * k; f.fl = f.fr = m(f.fl, .96); f.sl = f.sr = m(f.sl, .14); f.vl = f.vr = m(f.vl, 0); }
-    const hoch = W.gleiten ? 1.75 : .95; return Object.assign(h, f, { phase, schwirr: hz >= 10 ? 1 : 0, flug: 1, duck: .1, nick: -.12, hals: -.08, halsv: .1, schwanz: W.flugschwanz ?? -.52, faecher: .28, zeit: T, y: .06 * Math.sin(phase + 1) * Math.min(4, 15 / hz), fuss: [0, 1].map(i => [W.gleiten ? -1.5 : -.55, hoch, (i ? -1 : 1) * .42, 0, .75]) });
+    return Object.assign(h, f, { phase, schwirr: hz >= 10 ? 1 : 0, flug: 1, duck: .1, nick: -.30, hals: -.14, halsv: .14, schwanz: W.flugschwanz ?? -.40, faecher: .28, zeit: T, y: .06 * Math.sin(phase + 1) * Math.min(4, 15 / hz), fuss: [0, 1].map(i => [-1.35, 2.3, (i ? -1 : 1) * .34, 0, 1.2]) });
   };
   return {
     v3d: true, cm: weite, puffer: [], B, leben,
