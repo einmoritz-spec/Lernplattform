@@ -11,10 +11,10 @@
   const HIER = document.currentScript?.src || location.href;
   const CSS_URL = new URL('teilen.css', HIER).href;
   const QR_URL = new URL('../grundschule/js/blatt/qrcode-lib.js', HIER).href;
-  const NAMEN = { mathe: 'Mathe', englisch: 'Englisch', grundschule: 'Grundschule' };
+  const NAMEN = { mathe: 'Mathe', englisch: 'Englisch', physik: 'Physik', biologie: 'Biologie', chemie: 'Chemie', grundschule: 'Grundschule' };
 
   const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const fachJetzt = () => window.LernplattformFachwahl?.fach || (location.pathname.match(/\/(mathe|englisch|grundschule)\//) || [])[1] || 'mathe';
+  const fachJetzt = () => window.LernplattformFachwahl?.fach || (location.pathname.match(/\/(mathe|englisch|physik|biologie|chemie|grundschule)\//) || [])[1] || 'mathe';
   const logos = () => Object.fromEntries((window.LernplattformFachwahl?.faecher || []).map((x) => [x.id, x.logo]));
   const sperre = () => { try { const f = localStorage.getItem(SPERRE) || ''; return NAMEN[f] ? f : ''; } catch { return ''; } };
   const setzeSperre = (f) => { try { f ? localStorage.setItem(SPERRE, f) : localStorage.removeItem(SPERRE); } catch { /* privat */ } dispatchEvent(new Event('lernplattform-sperre')); };
@@ -76,7 +76,7 @@
     box.innerHTML = `<div class="lpt-kopf"><h2>Teilen</h2><button class="lpt-zu" data-t="zu" aria-label="Schließen">${IK.zu}</button></div>
       <div class="lpt-wahl">
         <button data-w="fach" class="${wahl === 'fach' ? 'an' : ''}"><span class="lpt-logos">${L[f] || ''}</span><b>Nur ${esc(NAMEN[f])}</b><small>Andere Fächer gesperrt</small></button>
-        <button data-w="alles" class="${wahl === 'alles' ? 'an' : ''}${zu ? ' zu' : ''}"><span class="lpt-logos viele">${['mathe', 'englisch', 'grundschule'].map((x) => L[x] || '').join('')}</span><b>Ganze Lernplattform</b><small>Alle Fächer</small>${zu ? `<i class="lpt-schloss">${IK.schloss}</i>` : ''}</button>
+        <button data-w="alles" class="${wahl === 'alles' ? 'an' : ''}${zu ? ' zu' : ''}"><span class="lpt-logos viele">${Object.values(L).join('')}</span><b>Ganze Lernplattform</b><small>Alle Fächer</small>${zu ? `<i class="lpt-schloss">${IK.schloss}</i>` : ''}</button>
       </div>
       ${nachCode ? `<div class="lpt-code"><input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="Code" aria-label="Code"><button class="lpt-k" data-t="abbr">Abbrechen</button></div>` : `
       <div class="lpt-teilen">

@@ -43,3 +43,33 @@ art("tafelente", {
   },
 });
 }
+/* Weibchen: Kopf und Brust matt braun mit heller Augenlinie, hellem Zügel und Kinn, Körper graubraun, graue Schnabelbinde */
+{
+const glatt = c => { const h = V.mul(F(c), 1.14); return (t, q) => t === .6 && q === 0 ? h : c; };
+art("tafelente-w", {
+  ...ARTEN.tafelente, name: "Tafelente, Weibchen",
+  schnabel: { ...ARTEN.tafelente.schnabel, farbe: (t, h, z, ob) => t > .82 || !ob && t < .3 ? "#1b1c1f" : M("#2d2e32", "#7a8994", weich(.52, .62, t) * (1 - weich(.76, .82, t))) },
+  auge: { ...ARTEN.tafelente.auge, farbe: "#4a2c18", ring: "#c9b49c", pupille: .4 },
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .02 > .715) {
+      const hell = Math.max(linie([[.3, .06], [-.1, .06], [-.45, -.02], [-.9, -.22]], kx, ky, .09, 1) * .42, oval(.98, -.42, .36, .32, kx, ky, .8) * .6, weich(-.75, -1.15, ky) * weich(-.1, .5, kx) * .8);
+      return { c: M(M(M("#644634", "#543a2b", w), "#4f3222", weich(.3, 1, ky) * .5), "#b5a08a", hell), b: .44, glanz: .15 };
+    }
+    if (x > 6 + (y - 2) * .16 + w * 1.4) return { c: M("#524034", "#44352b", w), saum: ["#74604f", .14], b: .44, heb: .05 };
+    if (x < -11.4 + (y - 2) * .12 + w * .9) return { c: M("#4d4038", "#5b4c42", w), saum: ["#75665a", .1] };
+    if (v > .5) return { c: M("#6f6862", "#7c756e", w), muster: ["#67605a", 7, 9], b: .44, l: 1.15, heb: .04 };
+    return { c: glatt(M("#8f857b", "#7b7168", w)), muster: ["#756b62", 7, 8], saum: [M("#8d7565", "#a89a8c", w), .1], b: .46, l: 1.25, heb: .08 };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u" || g === "HS" || g === "AS") return ARTEN.tafelente.schwinge(g, i, n, seite);
+    switch (g) {
+      case "ST": return { c: "#50453d" };
+      case "HD": return { c: "#6f6963" };
+      case "TF": return { c: M("#6f6760", "#827970", i / n), saum: ["#91877c", .07] };
+      case "SF": return { c: M("#706862", "#80786f", i % 5 / 5), muster: ["#6b645d", 7, 15], saum: ["#9b9085", .06] };
+      default: return { c: M("#7b746d", "#89827a", i % 4 / 4), saum: ["#978e84", .08] };
+    }
+  },
+});
+}

@@ -43,3 +43,37 @@ art("gaensesaeger", {
   },
 });
 }
+/* Weibchen: rotbrauner Kopf mit struppigem Schopf, scharf begrenzt, weißes Kinn, grauer Körper, Brust weißlich */
+{
+const glatt = c => { const h = V.mul(F(c), 1.14); return (t, q) => t === .6 && q === 0 ? h : c; };
+art("gaensesaeger-w", {
+  ...ARTEN.gaensesaeger, name: "Gänsesäger, Weibchen",
+  plus: [[18.3, 16.5, 0, 2.2, 1.7, 1.45, 1.6], [15.4, 17.9, 0, 2.6, 1.5, 1.6, 1.8], [13.0, 16.5, 0, 1.9, 1.7, 1.2, 1.5], [11.5, 15.7, 0, 1.4, .9, .7, 1.1], [12.2, 14.4, 0, 1.0, 1.1, .6, 1.1]],
+  strich: p => p[0] < 13.8 && p[1] > 13 ? [-.9, p[1] > 15.4 ? .1 : -.7, 0] : [0, 0, 0],
+  schnabel: { ...ARTEN.gaensesaeger.schnabel, farbe: (t, h, z, ob) => t > .92 ? "#2c1718" : M(M("#8f2b22", "#a8382c", t), "#4a2420", ob ? weich(.72, .92, h) * .8 : 0) },
+  farbe(p) {
+    const { x, y, s, v, kx, ky, w } = p;
+    if (s + (w - .5) * .012 > .705) {
+      const kinn = flaeche([[1.5, -.42], [.75, -.50], [.25, -.78], [-.05, -1.3], [.6, -1.75], [1.6, -1.4]], kx, ky, .1);
+      const schopf = kx < -.7 && ky > -1.1; return { c: M(M(M("#6b3d2a", "#7e4a32", w), "#573124", weich(.1, .9, ky) * .45), "#e8e2d8", kinn), glanz: .2, b: schopf ? .2 : .4, l: schopf ? 3 : 1.05, heb: schopf ? .16 : .1 };
+    }
+    const vorn = weich(7.5, 13, x + (5 - y) * .45 + w * 1.4);
+    if (y < -.9 && x < 9) return { c: glatt("#ece7dd"), b: .46 };
+    if (v > .6) return { c: M(M("#7f858a", "#8d9398", w), "#a3a7aa", vorn), saum: ["#9ea4a8", .09], b: .46 };
+    return { c: glatt(M(M("#9ba1a5", "#8b9196", w), "#d6d5d1", vorn)), saum: [M("#b4b8bb", "#e6e4df", vorn), .13], b: .48, l: 1.25, heb: .08 };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u") return ARTEN.gaensesaeger.schwinge(g, i, n, seite);
+    switch (g) {
+      case "HS": return { c: "#2c2d30", glanz: .2 };
+      case "AS": return n === 8 ? { c: "#dfdeda", saum: ["#b9b9b7", .1] } : i > 4 ? { c: "#eceae5" } : { c: "#3a3b3e" };
+      case "GD": return n === 9 ? { c: (t) => t > .8 ? "#d8d8d5" : "#858b90" } : { c: (t) => t > .55 ? "#e6e4df" : "#7d8388" };
+      case "TF": return { c: M("#6e7479", "#80868b", i / n), saum: ["#989da1", .08] };
+      case "SF": return { c: M("#7b8186", "#8b9196", i % 5 / 5), saum: ["#9fa4a8", .09], muster: ["#646a6f", 1, .05] };
+      case "ST": return { c: "#777c81", saum: ["#93989c", .1] };
+      case "HD": return { c: "#36373a" };
+      default: return { c: M("#828890", "#8f959a", i % 4 / 4), saum: ["#a5aaad", .11] };
+    }
+  },
+});
+}

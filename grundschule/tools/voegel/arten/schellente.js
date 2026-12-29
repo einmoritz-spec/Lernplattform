@@ -45,3 +45,38 @@ art("schellente", {
   },
 });
 }
+/* Weibchen: schokobrauner Kopf ohne Fleck und weniger spitz, heller Halsring, graue Flanken, weißes Flügelfeld, Schnabel dunkel mit gelber Binde */
+{
+const glatt = c => { const h = V.mul(F(c), 1.14); return (t, q) => t === .6 && q === 0 ? h : c; };
+art("schellente-w", {
+  ...ARTEN.schellente, name: "Schellente, Weibchen",
+  plus: [[12.1, 15.3, 0, 1.9, 1.6, 1.5, 2.2], [14.6, 13.2, 0, 2.0, 1.9, 1.75, 1.6], [12.6, 11.7, 1.1, 2.7, 2.3, 1.8, 1.5], [10.1, 13.0, 0, 1.5, 2.1, 1.5, 1.6]],
+  schnabel: { ...ARTEN.schellente.schnabel, farbe: (t, h, z, ob) => t > .92 ? "#2a2826" : M("#2b2d30", "#b9803a", weich(.66, .74, t)) },
+  auge: { ...ARTEN.schellente.auge, farbe: "#d2bb62" },
+  farbe(p) {
+    const { x, y, s, v, kx, ky, w } = p;
+    if (s > .735) return { c: M(M("#432d20", "#523828", w), "#37251b", weich(0, -1, ky) * .5), glanz: .25, b: .46, l: ky > .9 || kx < -.8 ? 1.3 : 1 };
+    if (s > .655) return { c: glatt(M("#dad8d3", "#c9c8c4", w)), b: .46 };
+    if (s > .60) return { c: M("#b3b3b2", "#9c9d9d", w), saum: ["#c4c4c2", .12], b: .46 };
+    if (y < -1.8 && x < 7) return { c: glatt("#e6e4df") };
+    if (x < -11.6 + (y - 2) * .1 + w * .8) return { c: M("#5d5e60", "#6e6f70", w), saum: ["#828385", .1] };
+    if (v > .60 && x < 7 + w) return { c: M("#4d4f52", "#5b5d60", w), saum: ["#74777a", .11] };
+    return { c: glatt(M("#898c8f", "#787b7f", w)), saum: [M("#b4b6b7", "#a3a5a7", w), .15], b: .48, l: 1.25, heb: .07 };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u") return ARTEN.schellente.schwinge(g, i, n, seite);
+    const zu = n === 7 || g === "AS" && n === 8 || g === "GD" && n === 9;
+    switch (g) {
+      case "HS": return { c: "#2b2b2d", glanz: .2 };
+      case "AS": return zu ? { c: "#e6e5e1", saum: ["#bdbcb8", .1] } : i > 2 ? { c: "#eceae6" } : { c: "#3a3b3d" };
+      case "GD": return { c: "#e6e4df", muster: ["#3b3c3e", 3, .9] };
+      case "MD": return { c: zu ? "#8a8c8e" : "#cfceca", saum: ["#a6a7a8", .14] };
+      case "TF": return { c: "#424447", saum: ["#6d7073", .08] };
+      case "SF": return { c: M("#4b4d50", "#5f6265", i % 6 / 5), saum: ["#82858a", .12] };
+      case "ST": return { c: "#46474a" };
+      case "HD": return { c: "#2c2c2e" };
+      default: return { c: M("#5c5f62", "#6d7073", i % 4 / 4), saum: ["#8b8e91", .12] };
+    }
+  },
+});
+}

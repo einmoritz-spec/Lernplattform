@@ -48,3 +48,30 @@
     },
   });
 }
+/* Weibchen: schlank und langhalsig, einfarbig zimtbrauner Kopf, grauer Schnabel, spitzer Schwanz ohne Spieß */
+art("spiessente-w", {
+  ...ARTEN.spiessente, name: "Spießente, Weibchen", laenge: 56, feder: { kopf: .37, rumpf: 1.55 }, streu: .1,
+  schnabel: { ...ARTEN.spiessente.schnabel, farbe: (t, h, z, ob) => t > .94 ? "#2a2c2f" : ob ? M("#4d5358", "#5f686f", weich(.9, .4, h)) : "#4a4d50" },
+  schwanz: { ...ARTEN.spiessente.schwanz, laengen: [10.6, 9.8, 8.6, 7.8, 6.8, 5.6], winkel: -13 },
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .05 > .76) { const k = weich(.3, .8, ky), h = weich(-.3, -1.6, ky); return { c: M(M(M("#8b6b50", "#785b45", w), "#604733", k * .75), "#b89b7a", h * .8), muster: ["#5a402d", 1, .16], b: .38 }; }
+    if (s > .64) return { c: M("#b5a083", "#a08a6e", w), muster: ["#5a4837", 1, .3], b: .42, l: .9 };
+    if (x < -16.2) return { c: "#cfc4ae", muster: ["#54463a", 1, .36] };
+    if (y < 0 && x < 6) return { c: "#d6cfc0", b: .6 };
+    if (v > .5) return { c: M("#40352c", "#4f4237", w), saum: ["#a8957c", .13] };
+    const f = weich(4, 9, x);
+    return { c: M("#6b5a49", "#57483a", w), saum: [M("#cabda3", "#b7a486", f), .20], muster: ["#c0b092", 5, .5], b: .5, l: 1.35 - .6 * f };
+  },
+  schwinge(g, i, n, seite) {
+    if (g === "ST") return seite === "u" ? { c: "#b5aca0" } : { c: "#6d5d4d", saum: ["#c9bda4", .15], muster: ["#a8987f", 5, .6] };
+    if (seite === "u" || g === "HS" || g === "HD") return ARTEN.spiessente.schwinge(g, i, n, seite);
+    switch (g) {
+      case "AS": return { c: (t) => t > .88 ? "#e2ddd0" : t < .42 ? "#5f5851" : "#5b4d3b" };
+      case "GD": return { c: (t) => t > .86 ? "#c6b89e" : "#756b61" };
+      case "TF": return { c: "#463a30", saum: ["#c6b89c", .13] };
+      case "SF": return { c: M("#3e332a", "#4f4236", i % 3 / 2), saum: ["#c2b192", .13], muster: ["#a08a6c", 5, .45] };
+      default: return { c: "#74695e", saum: ["#aea08b", .14] };
+    }
+  },
+});

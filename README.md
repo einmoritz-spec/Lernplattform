@@ -1,11 +1,12 @@
 # Lernplattform
 
-Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kleine Pfeil neben dem Logo das Fach.
+Mathe, Englisch, Physik, Biologie, Chemie und Grundschule unter einer Adresse. Oben links wechselt der kleine Pfeil neben dem Logo das Fach.
 
 | Ordner | Inhalt |
 |---|---|
 | `mathe/` | Mathe-Lernplattform Gymnasium (früher LernappMathe), Doku in `mathe/docs/`, Tests: `cd mathe && node tests/alle.js` |
 | `englisch/` | Englisch-Lernapp Klasse 5–12 (früher LernappEnglisch), Dateiliste/Suchindex neu bauen: `cd englisch && node tools/index.mjs` |
+| `physik/`, `biologie/`, `chemie/` | Physik, Biologie und Chemie am Gymnasium, gemeinsames Gerüst in `gemeinsam/nawi/`, Anleitung `gemeinsam/nawi/ANLEITUNG.md`, Test: `node gemeinsam/tools/nawi_test.js --browser` |
 | `grundschule/` | Themenportal Grundschule (früher Grundschulportal) |
 | `sudoku/` | Sudoku zum Spielen, eigenständige Seite ohne Fach-Auswahl, einzeln teilbar; Doku in `sudoku/README.md` |
 | `krimi/` | Krimi-Rätsel (Logikrätsel) zum Spielen und als Arbeitsblatt, eigenständige Seite, einzeln teilbar; Doku in `krimi/README.md` |
@@ -47,7 +48,7 @@ Auf einem gesperrten Gerät brauchen „Ganze Lernplattform“ und das Ausschalt
 ## Dunkles Design
 
 Ein Schalter für alles: `gemeinsam/dunkel.js` setzt `gs-dunkel` am `<html>` (Speicher `gsp.dunkel`, wie in der Grundschule) und schaltet offene Seiten in anderen Tabs mit um. Der Schalter steht in Mathe und Englisch im Menü, im Krimi unter „Mehr“, in Meine Schüler in den Einstellungen. Gedruckt wird immer hell. Sudoku hat eine eigene Einstellung.
-- **Nach jeder Änderung an einem Stylesheet** von `mathe/`, `englisch/` oder `schueler/`: `node gemeinsam/tools/dunkel_bauen.js`. Das baut die `css/dunkel.css` aus den hellen Farben neu, nicht von Hand ändern. Farben: `gemeinsam/tools/dunkel/farben.js`, Handgeschriebenes je Fach: `gemeinsam/tools/dunkel/<fach>.css`. Danach für Englisch `node englisch/tools/index.mjs`.
+- **Nach jeder Änderung an einem Stylesheet** von `mathe/`, `englisch/`, `schueler/` oder `gemeinsam/nawi/`: `node gemeinsam/tools/dunkel_bauen.js`. Das baut die `css/dunkel.css` aus den hellen Farben neu, nicht von Hand ändern. Farben: `gemeinsam/tools/dunkel/farben.js`, Handgeschriebenes je Fach: `gemeinsam/tools/dunkel/<fach>.css`. Danach für Englisch `node englisch/tools/index.mjs`.
 - `krimi/dunkel.css` ist von Hand geschrieben: Ränder heißen dort `--rand`, gefüllte Knöpfe `--voll` und `--aufvoll`.
 - Zeichnungen auf Canvas: `Dunkel.stift(ctx, neuZeichnen)` übersetzt die hellen Farben.
 - **Prüfen:** `node gemeinsam/tools/dunkel_test.js` (Server auf Port 8765).
@@ -55,6 +56,8 @@ Ein Schalter für alles: `gemeinsam/dunkel.js` setzt `gs-dunkel` am `<html>` (Sp
 ## Lebendige Startseite
 
 `grundschule/js/szene.js` zeichnet hinter der Startseite eine Landschaft am See: Licht nach echtem Sonnenstand, Kleid nach Jahreszeit, Schnee und Laub auf Symbolen und Widgets. `js/szene-feste.js` enthält zehn Feste (Zeitraum, Name neben der Kalenderwoche, Zeichen in der Landschaft), `js/szene-start.js` die Schalter (Einstellungen, Abschnitt „Startseite“) und den Speicher `gsp.szene`. Alles ist Leinwand, ohne Bilddateien. Ein gewählter Verlauf, ein Foto oder „Ohne“ in der Hintergrundwahl geht vor (`js/hintergrund.js` ruft `SzeneStart.zeige()` und `weg()`). Bis 560 px Breite steht die Landschaft als Bild oben auf der Seite und läuft unter dem Suchfeld in eine ruhige Fläche aus (`held()`, Klasse `sz-held`), die Statusleiste nimmt beim Scrollen die Farbe darunter an. Aufwendiges zeichnet `malen()` in Stücken von etwa 7 ms, damit die Seite sofort bedienbar ist: neue teure Schritte dort mit `yield` einhängen. Schnee ist ein Höhenprofil je Symbol (`schieben()`, `rutschen()`, `zuschneien()`): Finger oder Maus schieben ihn beiseite, in Ruhe schneit es wieder zu. „Weiterarbeiten“ ist von Anfang an aus (`gsp.start`, Feld `reihe`, `Start.weiter(true)`). Die Sommerferien kommen je Bundesland aus `daten/kalender.json`. Bestimmten Tag ansehen: in der Konsole `Szene.stelle(new Date("2027-10-31T18:00")); Szene.zeichne()`. Neues Fest: Eintrag in `LISTE` und `name()`. Prüfen: `node grundschule/tools/test/startseite_szene_test.js` (Server auf 8765).
+
+`Szene.fallen(ort)` lässt Schnee oder Laub von einem Symbol fallen. Der Schneestand je Symbol steht für die Sitzung in `gsp.szene.schnee`, damit Gefallenes beim Zurückkommen nicht plötzlich wieder da ist; es schneit in rund acht Minuten langsam zu. Beim Antippen eines Fachs geschieht das zuerst, die Seite wechselt 0,32 Sekunden später (ohne Bewegung oder ohne Schnee sofort). Die Suche (`js/suche.js`, `bewege`) gleitet aus der Glasleiste der Startseite heraus und beim Schließen zurück; schließen immer mit `Suche.zu()`, bei einem Seitenwechsel mit `Suche.zu(true)`.
 
 ## Bildschirmtastatur
 

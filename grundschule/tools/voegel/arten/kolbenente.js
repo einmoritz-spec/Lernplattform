@@ -45,3 +45,32 @@ art("kolbenente", {
   },
 });
 }
+/* Weibchen: dunkelbraune Kappe bis unter das Auge, scharf abgesetzte hellgraue Wange, Körper mattbraun, Schnabel dunkel mit rosa Binde */
+{
+const glatt = c => { const h = V.mul(F(c), 1.14); return (t, q) => t === .6 && q === 0 ? h : c; };
+art("kolbenente-w", {
+  ...ARTEN.kolbenente, name: "Kolbenente, Weibchen",
+  plus: [[17.4, 17.1, 0, 2.3, 2.2, 2.0, 1.8], [15.2, 18.3, 0, 2.6, 1.9, 2.0, 1.8], [13.2, 16.7, 0, 1.9, 2.4, 1.8, 1.8], [16.8, 15.2, 1.0, 2.3, 1.9, 1.6, 1.6]],
+  schnabel: { ...ARTEN.kolbenente.schnabel, farbe: (t, h, z, ob) => t > .92 && Math.abs(z) < .6 ? "#c9a596" : M(M("#3a3535", "#4a4242", t), "#b0625c", Math.max(weich(.66, .78, t), weich(.4, .1, h) * .6)) },
+  auge: { ...ARTEN.kolbenente.auge, farbe: "#4a2a1c", pupille: .4 }, bein: { ...ARTEN.kolbenente.bein, farbe: "#8a6f60" },
+  feder: { kopf: .62, rumpf: 1.95 },
+  haltungen: { ...ARTEN.kolbenente.haltungen, gruendeln: { ...ARTEN.kolbenente.haltungen.tauchen, nick: -12 } },
+  farbe(p) {
+    const { x, y, s, v, kx, ky, w } = p;
+    if (s > .66) {
+      /* Kappe läuft hinten als schmaler dunkler Streif den Nacken hinunter */
+      const kappe = flaeche([[1.7, -.06], [.95, -.10], [.45, -.10], [-.1, -.08], [-.55, -.3], [-.72, -.9], [-.8, -1.8], [-.95, -3], [-2.6, -3], [-2.4, 1.6], [1.7, 1.6]], kx, ky, .06);
+      const hals = weich(-1.5, -2.6, ky); return { c: M(M(M("#c9c5bd", "#b8b3aa", w), "#a18b76", hals), M("#483023", "#583c2c", w), kappe * (1 - .5 * hals)), b: .42, l: ky > .6 ? 1.2 : 1 };
+    }
+    if (x > 7 + w) return { c: M("#8a705a", "#786049", w), saum: ["#a68c74", .12], b: .46, heb: .05 };
+    if (x < -14 - w && v < .35) return { c: M("#c9bdad", "#b8aa98", w), l: .9 };
+    if (v > .55) return { c: M("#6c5542", "#7a614c", w), saum: ["#8c735c", .09] };
+    return { c: glatt(M("#a08871", "#8d755f", w)), saum: [M("#bda68e", "#ac947c", w), .16], b: .48, l: 1.25, heb: .08 };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u" || g === "HS" || g === "AS") return ARTEN.kolbenente.schwinge(g, i, n, seite);
+    if (g === "ST") return { c: "#7b6856", saum: ["#a5937f", .1] };
+    return { c: M("#755d49", "#876d57", i % 5 / 5), saum: ["#98806a", .10] };
+  },
+});
+}

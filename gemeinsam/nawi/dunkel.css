@@ -1,0 +1,382 @@
+/* Erzeugt von gemeinsam/tools/dunkel_bauen.js, nicht von Hand ändern (Einzelheiten: gemeinsam/tools/dunkel/nawi.css) */
+@media screen{
+html.gs-dunkel{color-scheme:dark}
+html.gs-dunkel{--bg:#0f131c;--flaeche:#181e2b;--linie:#2b3446;--linie-stark:#46536c;--text:#e8edf6;--grau:#9aa6ba;--hell:#232b3b;--blau:#7ea6ff;--gruen:#5fdca0;--rot:#ff8fa3;--schatten:0 1px 2px rgba(0,0,0,0.13), 0 4px 16px rgba(0,0,0,0.16);--schatten-gross:0 14px 44px rgba(0,0,0,0.42), 0 2px 6px rgba(0,0,0,0.16);--kopf:60px}
+:where(html.gs-dunkel) body{background:var(--bg);color:var(--text)}
+:where(html.gs-dunkel) a{color:inherit;text-decoration:none}
+:where(html.gs-dunkel) button{color:inherit;border:0;background:none}
+:where(html.gs-dunkel) :focus-visible{outline:2px solid var(--blau)}
+:where(html.gs-dunkel) .kopf{background:rgba(24,30,43,0.94)}
+:where(html.gs-dunkel) .kopf.durchsichtig{background:transparent}
+:where(html.gs-dunkel) .reiter a{color:#b9c2d0}
+:where(html.gs-dunkel) .reiter a:hover{color:var(--text)}
+:where(html.gs-dunkel) .reiter a.aktiv{color:color-mix(in srgb,var(--farbe) 52%,#fff);background:color-mix(in srgb,var(--farbe) 18%, #181e2b)}
+:where(html.gs-dunkel) .kopf.durchsichtig .reiter a{color:#b6c2d3}
+:where(html.gs-dunkel) .symbol{color:#b9c2d0}
+:where(html.gs-dunkel) .symbol:hover{background:var(--hell);color:var(--text)}
+:where(html.gs-dunkel) .unterleiste{background:color-mix(in srgb, var(--farbe,#2f66ea) 9%, #181e2b);border-bottom:1px solid color-mix(in srgb, color-mix(in srgb,var(--farbe,#7ea6ff) 74%,#fff) 14%, #181e2b)}
+:where(html.gs-dunkel) .unterleiste a{color:#b9c2d0}
+:where(html.gs-dunkel) .unterleiste a:hover{color:var(--text)}
+:where(html.gs-dunkel) .unterleiste a.aktiv{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
+:where(html.gs-dunkel) .unterleiste a.aktiv::after{background:var(--farbe)}
+:where(html.gs-dunkel) .unterleiste .mein{background:currentColor}
+@media (hover: hover){:where(html.gs-dunkel) [data-tip]::after{background:rgba(51, 65, 85, .72);color:#ffffff}
+}
+:where(html.gs-dunkel) .knopf.haupt{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .knopf.haupt:hover{background:#e8edf6}
+:where(html.gs-dunkel) .knopf.leise{background:var(--flaeche);border:1px solid var(--linie);color:#b6c2d3}
+:where(html.gs-dunkel) .knopf.leise:hover{background:var(--hell)}
+:where(html.gs-dunkel) .knopf.mini{background:var(--hell);color:#b9c2d0}
+:where(html.gs-dunkel) .knopf.mini:hover{background:#46536c}
+:where(html.gs-dunkel) .knopf.schalter.an{background:#33232e;color:#f27392}
+:where(html.gs-dunkel) .overlay{background:rgba(15, 23, 42, .32)}
+:where(html.gs-dunkel) .suche-box{background:#181e2b;box-shadow:var(--schatten-gross)}
+:where(html.gs-dunkel) .suche-feld{border-bottom:1px solid var(--linie);color:var(--grau)}
+:where(html.gs-dunkel) .suche-feld input{border:0;outline:none;color:var(--text);background:none}
+:where(html.gs-dunkel) .suche-ergebnis a{border-left:3px solid color-mix(in srgb,var(--farbe) 74%,#fff)}
+:where(html.gs-dunkel) .suche-ergebnis a:hover{background:var(--hell)}
+:where(html.gs-dunkel) .suche-ergebnis a span{color:var(--grau)}
+:where(html.gs-dunkel) .klasse-wahl{background:#181e2b;box-shadow:var(--schatten-gross);border:1px solid var(--linie)}
+:where(html.gs-dunkel) .klasse-wahl button:hover{background:var(--hell)}
+:where(html.gs-dunkel) .klasse-wahl button.aktiv{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .schulform{background:var(--hell)}
+:where(html.gs-dunkel) .schulform button,:where(html.gs-dunkel) .klasse-wahl .schulform button,:where(html.gs-dunkel) .wz-menue .schulform button{color:#b9c2d0}
+:where(html.gs-dunkel) .schulform button[aria-pressed="true"],:where(html.gs-dunkel) .klasse-wahl .schulform button[aria-pressed="true"],:where(html.gs-dunkel) .wz-menue .schulform button[aria-pressed="true"]{background:#181e2b;color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,0.42)}
+:where(html.gs-dunkel) .wz-form{border-top:1px solid var(--linie)}
+:where(html.gs-dunkel) .wz-form > span{color:var(--grau)}
+:where(html.gs-dunkel) .feld input{border:1.5px solid var(--linie-stark);background:#181e2b;color:var(--text)}
+:where(html.gs-dunkel) .feld input:focus{outline:none;border-color:var(--blau);box-shadow:0 0 0 3px rgba(37, 99, 235, .15)}
+:where(html.gs-dunkel) .feld-vorschau{color:#b6c2d3}
+:where(html.gs-dunkel) .symbolleiste{background:#232b3b;border-top:1px solid var(--linie)}
+:where(html.gs-dunkel) .symbolleiste button{background:#181e2b;box-shadow:0 1px 2px rgba(0,0,0,0.31)}
+:where(html.gs-dunkel) .leer{color:var(--grau)}
+:where(html.gs-dunkel) .symbol.offen{background:var(--hell);color:var(--text)}
+:where(html.gs-dunkel) .wz-menue{background:#181e2b;box-shadow:var(--schatten-gross);border:1px solid var(--linie)}
+:where(html.gs-dunkel) .wz-menue a,:where(html.gs-dunkel) .wz-menue button{color:#b6c2d3}
+:where(html.gs-dunkel) .wz-menue a:hover,:where(html.gs-dunkel) .wz-menue button:hover{background:var(--hell);color:var(--text)}
+:where(html.gs-dunkel) .wz-menue .ic{color:#bbc3ce}
+:where(html.gs-dunkel) .wz-menue .aktiv{background:var(--hell);color:var(--blau)}
+:where(html.gs-dunkel) .wz-menue .aktiv .ic{color:var(--blau)}
+:where(html.gs-dunkel) .wz-menue .wz-neben:hover .ic{color:var(--blau)}
+:where(html.gs-dunkel) .wz-menue kbd{border:1px solid var(--linie);color:#b8c2d0;background:#1d2432}
+:where(html.gs-dunkel) .such-h{color:#b8c2d0}
+:where(html.gs-dunkel) .suche-ergebnis a.such-t{border-left:0}
+:where(html.gs-dunkel) .suche-ergebnis a.gewaehlt{background:var(--hell)}
+:where(html.gs-dunkel) .such-ic{background:color-mix(in srgb,var(--farbe) 23%, #181e2b);color:color-mix(in srgb,var(--farbe) 52%,#fff)}
+:where(html.gs-dunkel) .such-punkt::after{background:var(--farbe)}
+:where(html.gs-dunkel) .such-text b{color:var(--text)}
+:where(html.gs-dunkel) .such-art{color:#b8c2d0}
+:where(html.gs-dunkel) .ff.formel:not(.roh) input{color:transparent;caret-color:transparent}
+:where(html.gs-dunkel) .ff.formel:not(.roh) input::selection{background:transparent}
+:where(html.gs-dunkel) .ff-anz{color:var(--text)}
+:where(html.gs-dunkel) .ff .tr-cursor{border-left:2px solid var(--blau)}
+:where(html.gs-dunkel) .symbolleiste.schwebend{border:1px solid var(--linie);background:#181e2b;box-shadow:var(--schatten-gross)}
+:where(html.gs-dunkel) .symbolleiste.schwebend button{background:var(--hell);box-shadow:none}
+:where(html.gs-dunkel) .symbolleiste.schwebend button:hover{background:#2f394d}
+:where(html.gs-dunkel) .symbolleiste.inline{background:none;border:0}
+:where(html.gs-dunkel) .symbolleiste.inline button{background:var(--hell);box-shadow:none}
+:where(html.gs-dunkel) .symbolleiste.inline button:hover{background:#2f394d}
+html:where(.gs-dunkel) #lpt-tastatur{--lpt-flaeche:#232b3b;--lpt-rand:#46536c;--lpt-taste:#181e2b;--lpt-tinte:#e8edf6;--lpt-druck:#2f394d;--lpt-fn:#2f394d;--lpt-fn-tinte:#b6c2d3;--lpt-fn-druck:#46536c;--lpt-schatten:#46536c;--lpt-leise:#bbc3ce;--lpt-op:#1d2432;--lpt-var:#1e2a43;--lpt-var-tinte:#86abff;--lpt-var-schatten:#2f497f;--lpt-var-druck:#223154}
+:where(html.gs-dunkel) .wz-menue .wz-an{color:var(--grau)}
+:where(html.gs-dunkel) .touch-tipp{background:rgba(30, 41, 59, .9);color:#ffffff}
+html.gs-dunkel{--fach:#4f46e5;--farbe:var(--fach);--z-blau:#2f66ea;--z-rot:#dc2626;--z-gruen:#15803d;--z-gelb:#eab308;--z-orange:#ea580c;--z-violett:#7c3aed;--z-tuerkis:#0d9488;--z-braun:#a16207;--z-himmel:#223554;--z-wasser:#254062;--z-licht:#fde047;--z-nacht:#e8edf6;--z-metall:#5a6880}
+:where(html.gs-dunkel) .flash{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .ea{background:var(--hell);color:var(--grau)}
+:where(html.gs-dunkel) .suche-ergebnis a.gewaehlt{background:var(--hell)}
+:where(html.gs-dunkel) .knopf.still{color:#b9c2d0}
+:where(html.gs-dunkel) .knopf.still:hover{background:var(--hell)}
+:where(html.gs-dunkel) .knopf.gefahr{background:#33232e;color:#f27392}
+:where(html.gs-dunkel) body[data-seite="start"]{background:linear-gradient(160deg, #1e2843 0%, #232b3b 38%, #232b3b 70%, #1e3839 100%)}
+:where(html.gs-dunkel) .start-kopf p{color:#bbc3ce}
+:where(html.gs-dunkel) .start-suche{background:rgba(24,30,43,0.85);border:1px solid rgba(255,255,255,0.092);color:var(--grau)}
+:where(html.gs-dunkel) .start-suche kbd{border:1px solid var(--linie);color:#bbc3ce}
+:where(html.gs-dunkel) .held-karte{background:linear-gradient(135deg, #332330 0%, #555033 55%, #554333 100%);color:#e8edf6}
+:where(html.gs-dunkel) .held-karte:hover{box-shadow:0 10px 30px rgba(194, 65, 12, .12)}
+:where(html.gs-dunkel) .hk-art{color:#ef9476}
+:where(html.gs-dunkel) .held-karte p{color:#ec9679}
+:where(html.gs-dunkel) .hk-knopf{background:#e8edf6;color:#0f172a}
+:where(html.gs-dunkel) .woche-karte{background:linear-gradient(160deg, #1e2f43 0%, #222343 100%);color:#e8edf6}
+:where(html.gs-dunkel) .woche-karte:hover{box-shadow:0 10px 30px rgba(67, 56, 202, .1)}
+:where(html.gs-dunkel) .woche-karte .hk-art,:where(html.gs-dunkel) .wk-link{color:#b9b4ff}
+:where(html.gs-dunkel) .wk-tage{color:#b9c2d0}
+:where(html.gs-dunkel) .wk-tage i{background:rgba(24,30,43,0.7)}
+:where(html.gs-dunkel) .wk-tage .zukunft i{background:rgba(255,255,255,0.16)}
+:where(html.gs-dunkel) .wk-tage .w1 i{background:#292654}
+:where(html.gs-dunkel) .wk-tage .w2 i{background:#253262}
+:where(html.gs-dunkel) .wk-tage .w3 i{background:#6366f1}
+:where(html.gs-dunkel) .wk-tage .heute i{box-shadow:0 0 0 2px #7370cc}
+:where(html.gs-dunkel) .fit{background:#e8edf6;color:#0f172a}
+:where(html.gs-dunkel) .fit:hover{background:#e8edf6}
+:where(html.gs-dunkel) .fit small{color:#cbd5e1}
+:where(html.gs-dunkel) .klassen-raster a{background:rgba(24,30,43,0.85)}
+:where(html.gs-dunkel) .klassen-raster a:hover,:where(html.gs-dunkel) .thema-karte2:hover{box-shadow:0 8px 22px rgba(0,0,0,0.21)}
+:where(html.gs-dunkel) .klassen-raster span{color:var(--grau)}
+:where(html.gs-dunkel) .gruppe h2{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
+:where(html.gs-dunkel) .thema-karte2{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .tk-text{color:var(--grau)}
+:where(html.gs-dunkel) .tk-stand{color:var(--gruen)}
+:where(html.gs-dunkel) .zurueck{color:var(--grau)}
+:where(html.gs-dunkel) .zurueck:hover{color:var(--text)}
+:where(html.gs-dunkel) .th-unter{color:var(--grau)}
+:where(html.gs-dunkel) .th-reiter{border-bottom:1px solid var(--linie-stark)}
+:where(html.gs-dunkel) .th-reiter a{border-bottom:3px solid transparent;color:#b9c2d0}
+:where(html.gs-dunkel) .th-reiter a:hover{color:var(--text)}
+:where(html.gs-dunkel) .th-reiter a.aktiv{border-color:color-mix(in srgb,var(--fach) 60%,#fff);color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .th-inhalt b{color:var(--grau)}
+:where(html.gs-dunkel) .th-inhalt button{color:#b9c2d0}
+:where(html.gs-dunkel) .th-inhalt button:hover{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .karte-weiss{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .th-quellen{color:var(--grau)}
+:where(html.gs-dunkel) .th-quellen a,:where(html.gs-dunkel) .bild-quelle a{text-decoration:underline}
+:where(html.gs-dunkel) .th-weiter a:hover{background:var(--flaeche)}
+:where(html.gs-dunkel) .th-weiter small{color:var(--grau)}
+:where(html.gs-dunkel) .t-merke{background:color-mix(in srgb,var(--fach) 18%, var(--flaeche))}
+:where(html.gs-dunkel) .t-merke b{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .t-formel{background:var(--hell)}
+:where(html.gs-dunkel) .t-formel dd i{color:var(--grau)}
+:where(html.gs-dunkel) .t-liste li::marker{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .t-tabelle th,:where(html.gs-dunkel) .t-tabelle td{border-bottom:1px solid var(--linie)}
+:where(html.gs-dunkel) .t-tabelle thead th{color:var(--grau)}
+:where(html.gs-dunkel) details.t-beispiel,:where(html.gs-dunkel) details.t-mehr{border:1px solid var(--linie-stark)}
+:where(html.gs-dunkel) .t-beispiel summary b{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .t-irrtum p{background:#332331}
+:where(html.gs-dunkel) .t-irrtum p + p{background:#1e3839}
+:where(html.gs-dunkel) .t-irrtum b{color:#f27392}
+:where(html.gs-dunkel) .t-irrtum p + p b{color:#6cf9d1}
+:where(html.gs-dunkel) .t-warnung{background:#232b3b;color:#ef9476}
+:where(html.gs-dunkel) .bild.hell .bild-flaeche{background:#181e2b}
+:where(html.gs-dunkel) .bild figcaption{color:#b9c2d0}
+:where(html.gs-dunkel) .bild-quelle{color:var(--grau)}
+:where(html.gs-dunkel) .bild-punkt{border:2px solid #181e2b;background:#e8edf6;color:#0f172a;box-shadow:0 1px 5px rgba(0,0,0,0.6)}
+:where(html.gs-dunkel) .bild-punkt.offen{background:#4f46e5}
+:where(html.gs-dunkel) .bild-punkt.an{background:#15803d}
+:where(html.gs-dunkel) .bild-punkt.offen.an{background:#4f46e5}
+:where(html.gs-dunkel) .bild-punkt.falsch{background:#dc2626}
+:where(html.gs-dunkel) .t-punkt-text{background:var(--hell)}
+:where(html.gs-dunkel) .t-modell-feld{background:var(--hell)}
+:where(html.gs-dunkel) .sim{border:1px solid var(--linie-stark);background:var(--flaeche)}
+:where(html.gs-dunkel) .sim canvas{border-bottom:1px solid var(--linie)}
+:where(html.gs-dunkel) .sim-werte span{color:var(--grau)}
+:where(html.gs-dunkel) .sim-werte b{color:var(--text)}
+:where(html.gs-dunkel) .sim-regler input{accent-color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .sim-wahl > div,:where(html.gs-dunkel) .stufen{background:var(--hell)}
+:where(html.gs-dunkel) .sim-wahl button,:where(html.gs-dunkel) .stufen > *{color:#b9c2d0}
+:where(html.gs-dunkel) .sim-wahl button:hover,:where(html.gs-dunkel) .stufen > :hover{color:var(--text)}
+:where(html.gs-dunkel) .sim-wahl .an,:where(html.gs-dunkel) .stufen .aktiv{background:var(--flaeche);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,0.42)}
+:where(html.gs-dunkel) .stufen .ic{color:var(--gruen)}
+:where(html.gs-dunkel) .sim-schalter input,:where(html.gs-dunkel) .bl-haken input,:where(html.gs-dunkel) .ue-haken input{accent-color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .versuch-nr{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .merk h2{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .uebung-karte{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .uebung-karte > div > span{color:var(--grau)}
+:where(html.gs-dunkel) .blatt-link{border:1px solid var(--linie-stark)}
+:where(html.gs-dunkel) .blatt-link:hover{background:var(--flaeche)}
+:where(html.gs-dunkel) .blatt-link small{color:var(--grau)}
+:where(html.gs-dunkel) .ue-leiste small{color:color-mix(in srgb,var(--farbe) 52%,#fff)}
+:where(html.gs-dunkel) .ue-zurueck{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .aufgabe-karte{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .aufgabe-karte.klein{background:var(--hell);box-shadow:none}
+:where(html.gs-dunkel) .ue-stand i{background:var(--linie)}
+:where(html.gs-dunkel) .ue-stand .jetzt{background:var(--text)}
+:where(html.gs-dunkel) .ue-stand .ok{background:#22c55e}
+:where(html.gs-dunkel) .ue-stand .nein{background:#fb923c}
+:where(html.gs-dunkel) .ue-stand span{color:var(--grau)}
+:where(html.gs-dunkel) .ue-von{color:color-mix(in srgb,var(--fach) 52%,#fff)}
+:where(html.gs-dunkel) .ue-hinweis{color:var(--grau)}
+:where(html.gs-dunkel) .ue-wahl button{border:1.5px solid var(--linie-stark);background:var(--flaeche)}
+:where(html.gs-dunkel) .ue-wahl button:hover:enabled{border-color:var(--grau)}
+:where(html.gs-dunkel) .ue-wahl i{border:2px solid var(--linie-stark)}
+:where(html.gs-dunkel) .ue-wahl .an{border-color:color-mix(in srgb,var(--fach) 60%,#fff);background:color-mix(in srgb,var(--fach) 17%, var(--flaeche))}
+:where(html.gs-dunkel) .ue-wahl .an i{border:6px solid color-mix(in srgb,var(--fach) 60%,#fff)}
+:where(html.gs-dunkel) .ue-wahl .falsch{border-color:#f43f5e;background:#332331}
+:where(html.gs-dunkel) .ue-wahl .falsch i{border-color:#f43f5e}
+:where(html.gs-dunkel) .ue-wahl .richtig{border-color:#5ae28c;background:#1e3839}
+:where(html.gs-dunkel) .ue-wahl .richtig i{border-color:#54e88b}
+:where(html.gs-dunkel) .ue-gegeben dt{color:var(--grau)}
+:where(html.gs-dunkel) .ue-zahl input,:where(html.gs-dunkel) .ue-zahl select,:where(html.gs-dunkel) .ue-luecken select{border:1.5px solid var(--linie-stark);background:var(--flaeche);color:var(--text)}
+:where(html.gs-dunkel) .ue-luecken .an{border-color:color-mix(in srgb,var(--fach) 60%,#fff)}
+:where(html.gs-dunkel) .ueben :is(input, select).falsch,:where(html.gs-dunkel) .t-frage :is(input, select).falsch{border-color:#f43f5e;background:#332331}
+:where(html.gs-dunkel) .zu-links button{border:1.5px solid var(--linie-stark);background:var(--flaeche)}
+:where(html.gs-dunkel) .zu-links em,:where(html.gs-dunkel) .be-liste em{color:var(--grau)}
+:where(html.gs-dunkel) .zu-links .an em,:where(html.gs-dunkel) .be-liste .an em{color:var(--text)}
+:where(html.gs-dunkel) .ueben .offen:is(button),:where(html.gs-dunkel) .t-frage .offen:is(button){border-color:color-mix(in srgb,var(--fach) 60%,#fff)}
+:where(html.gs-dunkel) .zu-links .offen{box-shadow:0 0 0 1px var(--fach)}
+:where(html.gs-dunkel) .zu-links .falsch,:where(html.gs-dunkel) .so-zeile.falsch,:where(html.gs-dunkel) .ue-folge .falsch,:where(html.gs-dunkel) .be-liste .falsch{border-color:#f43f5e;background:#332331}
+:where(html.gs-dunkel) .zu-rechts button{background:var(--hell)}
+:where(html.gs-dunkel) .klein .zu-rechts button{background:var(--flaeche)}
+:where(html.gs-dunkel) .zu-rechts button:hover{background:var(--linie)}
+:where(html.gs-dunkel) .so-zeile{border:1.5px solid var(--linie-stark)}
+:where(html.gs-dunkel) .so-gruppen button{background:var(--hell)}
+:where(html.gs-dunkel) .so-gruppen .an{background:var(--fach);color:#ffffff}
+:where(html.gs-dunkel) .ue-folge li{border:1.5px solid var(--linie-stark)}
+:where(html.gs-dunkel) .ue-folge b{color:var(--grau)}
+:where(html.gs-dunkel) .ue-folge button{background:var(--hell)}
+:where(html.gs-dunkel) .be-liste button{border:1.5px solid var(--linie-stark)}
+:where(html.gs-dunkel) .ue-offen{border:1.5px solid var(--linie-stark);background:var(--flaeche);color:var(--text)}
+:where(html.gs-dunkel) .ue-muster{background:var(--hell)}
+:where(html.gs-dunkel) .ue-rueck{background:var(--hell)}
+:where(html.gs-dunkel) .klein .ue-rueck.gezeigt,:where(html.gs-dunkel) .klein .ue-rueck.tipp{background:var(--flaeche)}
+:where(html.gs-dunkel) .ue-rueck.richtig{background:#1e3839}
+:where(html.gs-dunkel) .ue-rueck.richtig > b{color:#6cf9d1}
+:where(html.gs-dunkel) .ue-rueck.falsch{background:#332331}
+:where(html.gs-dunkel) .ue-rueck.falsch > b{color:#f27392}
+:where(html.gs-dunkel) .ue-ende p{color:var(--grau)}
+:where(html.gs-dunkel) .ue-ring{background:radial-gradient(closest-side, var(--flaeche) 79%, transparent 80%), conic-gradient(#22c55e calc(var(--p) * 360deg), var(--linie) 0)}
+:where(html.gs-dunkel) .ls-liste a{background:var(--flaeche);box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .ls-liste small{color:var(--grau)}
+:where(html.gs-dunkel) .ls-liste em{color:var(--grau)}
+:where(html.gs-dunkel) .ls-balken{background:var(--linie)}
+:where(html.gs-dunkel) .ls-balken i{background:#22c55e}
+:where(html.gs-dunkel) .bl-seite{background:#181e2b;color:#e8edf6;box-shadow:var(--schatten)}
+:where(html.gs-dunkel) .bl-seite header i{border-bottom:1px solid #8e9bae}
+:where(html.gs-dunkel) .bl-seite .bild-punkt{background:#181e2b;color:#e8edf6;border:1.5px solid #9aa6ba;box-shadow:none}
+:where(html.gs-dunkel) .bl-kreuz li::before{border:1.4px solid #869ab6}
+:where(html.gs-dunkel) .bl-rechnen{background:linear-gradient(#2f394d 1px, transparent 1px) 0 0 / 5mm 5mm, linear-gradient(90deg, #2f394d 1px, transparent 1px) 0 0 / 5mm 5mm;border:solid #2b3446;border-width:0 1px 1px 0}
+:where(html.gs-dunkel) .bl-antwort i,:where(html.gs-dunkel) .bl-luecken i{border-bottom:1px solid #869ab6}
+:where(html.gs-dunkel) .bl-woerter{border:1px solid #94a3b8}
+:where(html.gs-dunkel) .bl-zu i{border-bottom:1px solid #869ab6}
+:where(html.gs-dunkel) .bl-folge i{border:1.4px solid #869ab6}
+:where(html.gs-dunkel) .bl-gruppen th,:where(html.gs-dunkel) .bl-gruppen td{border:1px solid #94a3b8}
+:where(html.gs-dunkel) .bl-beschriften i{border-bottom:1px solid #869ab6}
+:where(html.gs-dunkel) .bl-zeilen i{border-bottom:1px solid #94a3b8}
+:where(html.gs-dunkel) .fw-marke{color:inherit;text-decoration:none}
+:where(html.gs-dunkel) .fw-marke svg,:where(html.gs-dunkel) .fw-menue svg{fill:#e8edf6;stroke:none}
+:where(html.gs-dunkel) .fw-knopf{border:0;background:none;color:#b8c2d0}
+:where(html.gs-dunkel) .fw-knopf svg{fill:none;stroke:currentColor}
+:where(html.gs-dunkel) .fw-knopf:hover,:where(html.gs-dunkel) .fw-knopf.offen{background:rgba(255,255,255,0.069);color:#e8edf6}
+:where(html.gs-dunkel) .fw-menue{background:#181e2b;border:1px solid #2b3446;box-shadow:0 14px 44px rgba(0,0,0,0.42), 0 2px 6px rgba(0,0,0,0.16)}
+:where(html.gs-dunkel) .fw-menue a{color:#b6c2d3;text-decoration:none}
+:where(html.gs-dunkel) .fw-menue a:hover{background:#232b3b;color:#e8edf6}
+:where(html.gs-dunkel) .fw-menue a.aktiv{background:#232b3b;color:#e8edf6}
+:where(html.gs-dunkel) #lpt-tastatur{--lpt-kh:44px;--lpt-fs:20px;--lpt-gap:6px;--lpt-pad:6px;--lpt-max:1100px;--lpt-flaeche:#46536c;--lpt-rand:#46536c;--lpt-taste:#181e2b;--lpt-tinte:#e8edf6;--lpt-druck:#46536c;--lpt-fn:#46536c;--lpt-fn-tinte:#a8b9e1;--lpt-fn-druck:#46536c;--lpt-schatten:#c4bba8;--lpt-leise:#8f9bb0;--lpt-akzent:var(--lpt-fach-akzent,#ffc845);--lpt-akzent-tinte:var(--lpt-fach-akzent-tinte,#e8edf6);--lpt-haupt:var(--lpt-fach-haupt,#1b2b4f);--lpt-haupt-tinte:var(--lpt-fach-haupt-tinte,#ffffff);color:var(--lpt-tinte);background:var(--lpt-flaeche);border-top:1px solid var(--lpt-rand);box-shadow:0 -8px 26px -16px rgba(0,0,0,0.6)}
+:where(html.gs-dunkel) #lpt-tastatur svg:not(.katex *){fill:none;stroke:currentColor}
+:where(html.gs-dunkel) .lpt-t{background:var(--lpt-taste);color:var(--lpt-tinte);box-shadow:0 1px 0 var(--lpt-schatten)}
+:where(html.gs-dunkel) .lpt-t.lpt-druck{background:var(--lpt-druck)}
+:where(html.gs-dunkel) .lpt-fn{background:var(--lpt-fn);color:var(--lpt-fn-tinte)}
+:where(html.gs-dunkel) .lpt-fn.lpt-druck{background:var(--lpt-fn-druck)}
+:where(html.gs-dunkel) .lpt-space{color:var(--lpt-leise)}
+:where(html.gs-dunkel) .lpt-enter{background:var(--lpt-haupt);color:var(--lpt-haupt-tinte);box-shadow:none}
+:where(html.gs-dunkel) .lpt-enter.lpt-druck{background:var(--lpt-haupt)}
+:where(html.gs-dunkel) .lpt-t[data-f="shift"]:not([data-zustand="aus"]){background:var(--lpt-akzent);color:var(--lpt-akzent-tinte)}
+:where(html.gs-dunkel) .lpt-t[data-f="shift"][data-zustand="fest"]::after{background:currentColor}
+:where(html.gs-dunkel) .lpt-mv{background:var(--lpt-var,#1e2a43);color:var(--lpt-var-tinte,#86abff);box-shadow:0 1px 0 var(--lpt-var-schatten,#2f497f)}
+:where(html.gs-dunkel) .lpt-mv.lpt-druck{background:var(--lpt-var-druck,#223154)}
+:where(html.gs-dunkel) .lpt-mo{background:var(--lpt-op,#232b3b);color:var(--lpt-op-tinte,var(--lpt-tinte))}
+:where(html.gs-dunkel) .lpt-mo.lpt-druck{background:var(--lpt-druck)}
+:where(html.gs-dunkel) .lpt-pf{background:var(--lpt-fn)}
+:where(html.gs-dunkel) .lpt-pf .lpt-t{box-shadow:none}
+:where(html.gs-dunkel) .lpt-pf .lpt-t+.lpt-t{border-left:1px solid var(--lpt-schatten)}
+:where(html.gs-dunkel) .lpt-x{background:var(--lpt-var,#1e2a43);color:var(--lpt-var-tinte,#86abff);box-shadow:none}
+:where(html.gs-dunkel) .lpt-lk{color:var(--lpt-fn-tinte)}
+:where(html.gs-dunkel) .lpt-lk.lpt-druck{background:var(--lpt-fn)}
+:where(html.gs-dunkel) .lpt-zahl{color:var(--lpt-leise)}
+:where(html.gs-dunkel) .lpt-griff{background:var(--lpt-flaeche);border:1px solid var(--lpt-rand);border-bottom:0;color:var(--lpt-leise)}
+:where(html.gs-dunkel) .lpt-vorschau{background:var(--lpt-taste);color:var(--lpt-tinte);box-shadow:0 4px 18px -6px rgba(0,0,0,0.6),0 0 0 1px rgba(0,0,0,0.13)}
+:where(html.gs-dunkel) .lpt-varianten{background:var(--lpt-taste);box-shadow:0 8px 26px -8px rgba(0,0,0,0.6),0 0 0 1px rgba(0,0,0,0.16)}
+:where(html.gs-dunkel) .lpt-v{color:var(--lpt-tinte)}
+:where(html.gs-dunkel) .lpt-v.lpt-sel{background:var(--lpt-akzent);color:var(--lpt-akzent-tinte)}
+:where(html.gs-dunkel) #lpt-tastatur.lpt-navy{--lpt-flaeche:#0f1b33;--lpt-rand:#0f1b33;--lpt-taste:#22345a;--lpt-tinte:#ffffff;--lpt-druck:#2f4573;--lpt-fn:#1a2a4b;--lpt-fn-tinte:#c9d0de;--lpt-fn-druck:#22345a;--lpt-schatten:#9aa6ba;--lpt-leise:#bac1ce;--lpt-haupt:var(--lpt-akzent);--lpt-haupt-tinte:var(--lpt-akzent-tinte)}
+:where(html.gs-dunkel) #lpt-tastatur.lpt-dunkel{--lpt-flaeche:#e8edf6;--lpt-rand:#e8edf6;--lpt-taste:#e8edf6;--lpt-tinte:#e9ecef;--lpt-druck:#e8edf6;--lpt-fn:#e8edf6;--lpt-fn-tinte:#b9c0c9;--lpt-fn-druck:#e8edf6;--lpt-schatten:#9aa6ba;--lpt-leise:#8f9bb0;--lpt-haupt:var(--lpt-akzent);--lpt-haupt-tinte:#ffffff}
+:where(html.gs-dunkel) .lpt-chip{border:1px solid #46536c;background:#181e2b;color:#a8b9e1;box-shadow:0 4px 16px -6px rgba(0,0,0,0.6)}
+:where(html.gs-dunkel) .lpt-chip svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lps-ov{--lps-a:#2f66ea;--lps-at:#181e2b;--lps-f:#46536c;--lps-karte:var(--karte,#181e2b);--lps-ink:var(--tinte,var(--ink,var(--text,#e8edf6)));--lps-grau:var(--grau,var(--muted,#9aa6ba));--lps-linie:var(--linie,var(--line,#46536c));background:rgba(30,38,51,.38)}
+html.gs-dunkel .lps-box{background:var(--lps-karte);color:var(--lps-ink);box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+html.gs-dunkel .lps-box h2{color:inherit}
+html.gs-dunkel .lps-zeile{border-top:1px solid var(--lps-linie)}
+html.gs-dunkel .lps-zeile:first-of-type{border-top:0}
+html.gs-dunkel .lps-text small{color:var(--lps-grau)}
+html.gs-dunkel .lps-k{border:0;color:var(--lps-grau);background:var(--lps-f);text-decoration:none}
+html.gs-dunkel .lps-k:hover{color:var(--lps-ink)}
+html.gs-dunkel .lps-k svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lps-k.lps-p{background:var(--lps-a);color:var(--lps-at)}
+html.gs-dunkel .lps-k.lps-p:hover{color:var(--lps-at)}
+html.gs-dunkel .lps-schalter i{background:#46536c}
+html.gs-dunkel .lps-schalter i::after{background:#181e2b;box-shadow:0 1px 3px rgba(0,0,0,0.52)}
+html.gs-dunkel .lps-schalter input:checked+i{background:var(--lps-a)}
+html.gs-dunkel .lps-warn{color:var(--lps-grau)}
+html.gs-dunkel .lps-fuss{border-top:1px solid var(--lps-linie);color:var(--lps-grau)}
+html.gs-dunkel .lps-pw{background:var(--lps-f);color:var(--lps-grau)}
+html.gs-dunkel .lps-pw:focus-within{box-shadow:0 0 0 2px var(--lps-a)}
+html.gs-dunkel .lps-pw>svg,html.gs-dunkel .lps-auge svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lps-pw input{border:0;background:none;color:var(--lps-ink);outline:none}
+html.gs-dunkel .lps-auge{border:0;background:none;color:inherit}
+html.gs-dunkel .lps-auge:hover{color:var(--lps-ink)}
+html.gs-dunkel .lps-fehler{color:#f6966f}
+html.gs-dunkel .lps-hinweis{color:var(--lps-grau)}
+html.gs-dunkel .lps-erinnern{background:var(--karte,#181e2b);color:var(--grau,#9aa6ba);box-shadow:0 8px 28px rgba(0,0,0,0.47),0 0 0 1px rgba(0,0,0,0.13)}
+html.gs-dunkel .lps-erinnern button{border:0}
+html.gs-dunkel .lps-e-los{background:var(--akzent,#2f66ea);color:#ffffff}
+html.gs-dunkel .lps-e-zu{background:none;color:inherit}
+html.gs-dunkel .lps-e-zu svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lpt-ov{--lpt-a:#2f66ea;--lpt-at:#181e2b;--lpt-f:#46536c;--lpt-karte:var(--karte,#181e2b);--lpt-ink:var(--tinte,var(--ink,var(--text,#e8edf6)));--lpt-grau:var(--grau,var(--muted,#9aa6ba));--lpt-linie:var(--linie,var(--line,#46536c));background:rgba(30,38,51,.38)}
+html.gs-dunkel .lpt-box{background:var(--lpt-karte);color:var(--lpt-ink);box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+html.gs-dunkel .lpt-zu svg,html.gs-dunkel .lpt-k svg,html.gs-dunkel .lpt-schloss svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lpt-kopf h2{color:inherit}
+html.gs-dunkel .lpt-zu{border:0;background:none;color:var(--lpt-grau)}
+html.gs-dunkel .lpt-zu:hover{background:var(--lpt-f);color:var(--lpt-ink)}
+html.gs-dunkel .lpt-wahl button{border:1.5px solid var(--lpt-linie);background:none;color:inherit}
+html.gs-dunkel .lpt-wahl button:hover{border-color:color-mix(in srgb,var(--lpt-a) 45%,var(--lpt-linie))}
+html.gs-dunkel .lpt-wahl button.an{border-color:var(--lpt-a);background:color-mix(in srgb,var(--lpt-a) 15%,transparent)}
+html.gs-dunkel .lpt-wahl small{color:var(--lpt-grau)}
+html.gs-dunkel .lpt-logos svg{fill:#e8edf6;stroke:none}
+html.gs-dunkel .lpt-schloss{color:var(--lpt-grau)}
+html.gs-dunkel .lpt-ik{background:var(--lpt-f);color:var(--lpt-ink)}
+html.gs-dunkel .lpt-wahl button.an .lpt-ik{background:color-mix(in srgb,var(--lpt-a) 27%,transparent);color:var(--lpt-a)}
+html.gs-dunkel .lpt-ik svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lpt-url{color:var(--lpt-grau)}
+html.gs-dunkel .lpt-k{border:0;color:var(--lpt-grau);background:var(--lpt-f)}
+html.gs-dunkel .lpt-k:hover{color:var(--lpt-ink)}
+html.gs-dunkel .lpt-k.lpt-p{background:var(--lpt-a);color:var(--lpt-at)}
+html.gs-dunkel .lpt-k.lpt-p:hover{color:var(--lpt-at)}
+html.gs-dunkel .lpt-code input{border:1.5px solid var(--lpt-linie);background:none;color:inherit;outline:0}
+html.gs-dunkel .lpt-code input::placeholder{color:var(--lpt-grau)}
+html.gs-dunkel .lpt-code input:focus{border-color:var(--lpt-a)}
+html.gs-dunkel .lpt-code input.falsch{border-color:#dc4c3e}
+html.gs-dunkel .lpt-geraet{border-top:1px solid var(--lpt-linie);color:var(--lpt-grau)}
+html.gs-dunkel .lpt-schalter i{background:#46536c}
+html.gs-dunkel .lpt-schalter i::after{background:#181e2b;box-shadow:0 1px 3px rgba(0,0,0,0.52)}
+html.gs-dunkel .lpt-schalter input:checked+i{background:var(--lpt-a)}
+html.gs-dunkel .lsy-chip{border:0;background:var(--karte,#181e2b);color:var(--tinte,#e8edf6);box-shadow:0 8px 28px rgba(0,0,0,0.47),0 0 0 1px rgba(0,0,0,0.13)}
+html.gs-dunkel .lsy-chip svg,html.gs-dunkel .lsy-toast svg{fill:none;stroke:currentColor}
+html.gs-dunkel .lsy-chip span{color:var(--grau,#9aa6ba)}
+html.gs-dunkel .lsy-chip b{background:var(--akzent,#2f66ea);color:#ffffff}
+html.gs-dunkel .lsy-toast{background:rgba(30,34,40,.92);color:#ffffff;box-shadow:0 8px 24px rgba(0,0,0,0.52)}
+html.gs-dunkel .lsy-code{color:var(--lps-ink)}
+html.gs-dunkel .lsy-code.alt{text-decoration:line-through}
+html.gs-dunkel .lpm-ov{background:rgba(15,23,42,.45)}
+html.gs-dunkel .lpm-box{background:#181e2b;color:#e8edf6;box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+html.gs-dunkel .lpm-box h2{color:inherit}
+html.gs-dunkel .lpm-box h3{color:inherit}
+html.gs-dunkel .lpm-karte{border:1px solid #2b3446}
+html.gs-dunkel .lpm-code{border:1.5px solid #46536c;background:#181e2b;color:#e8edf6}
+html.gs-dunkel .lpm-box .lpm-klein{color:#b9c1d0}
+html.gs-dunkel .lpm-box .lpm-hinweis{background:#232b3b;color:#f9ca6c}
+html.gs-dunkel .lpm-box .lpm-fehler{color:#f17493}
+html.gs-dunkel .lpm-knoepfe button{border:1px solid #46536c;background:#181e2b;color:#e8edf6}
+html.gs-dunkel .lpm-knoepfe .lpm-haupt{background:#2f66ea;border-color:#7ea6ff;color:#ffffff}
+html.gs-dunkel .lpm-knoepfe .lpm-weg{color:#f17493}
+html.gs-dunkel .lpm-box :focus-visible{outline:3px solid #2f497f}
+html.gs-dunkel .lpm-toast{background:#e8edf6;color:#0f172a}
+html.gs-dunkel{--fach-hell:color-mix(in srgb,var(--fach) 52%,#fff);--z-blau:#7ea6ff;--z-rot:#ff7b84;--z-gruen:#5fdca0;--z-gelb:#f5cf4a;--z-orange:#fb9a5b;--z-violett:#b69bff;--z-tuerkis:#4fd6c8;--z-braun:#d2a35c;--z-himmel:#1c2c4a;--z-wasser:#33609f;--z-licht:#ffe066;--z-nacht:#05070c;--z-metall:#8b98ad}
+html.gs-dunkel body[data-seite="start"]{background:radial-gradient(900px 520px at 12% -8%,#1d2547,transparent 70%),radial-gradient(900px 560px at 95% 12%,#2a1c3a,transparent 68%),#0f131c}
+html.gs-dunkel .held-karte{background:linear-gradient(135deg,#4a2150 0%,#83402f 58%,#8f5a22 100%);color:#fff}
+html.gs-dunkel .held-karte .hk-art{color:#ffd08a}
+html.gs-dunkel .held-karte p{color:#f8e4cb}
+html.gs-dunkel .hk-knopf{background:#ffd98a;color:#2a1804}
+html.gs-dunkel .woche-karte{background:linear-gradient(160deg,#18304a,#2b2550);color:#e8edf6}
+:where(html.gs-dunkel) .wk-tage i{background:#151b28}
+html.gs-dunkel .wk-tage .heute i{box-shadow:0 0 0 2px #a9a3ff}
+html.gs-dunkel .fit{background:#232b3f;color:#fff}
+html.gs-dunkel .fit:hover{background:#2c364e}
+html.gs-dunkel .bild.hell .bild-flaeche{background:#fff}
+html.gs-dunkel .bild-punkt{color:#fff;border-color:#fff;background:#0f172a}
+html.gs-dunkel .bild-punkt.offen{background:#4f46e5}html.gs-dunkel .bild-punkt.an:not(.offen){background:#15803d}html.gs-dunkel .bild-punkt.falsch{background:#c81e46}
+html.gs-dunkel .bl-seite{background:#fff;color:#0f172a}
+html.gs-dunkel .bl-seite .bild-punkt{background:#fff;color:#000;border-color:#000}
+html.gs-dunkel :is(.sim-wahl .an,.stufen .aktiv){background:#3a465d;color:#fff;box-shadow:none}
+html.gs-dunkel .so-gruppen .an{background:var(--fach);color:#fff}
+:where(html.gs-dunkel textarea,html.gs-dunkel select,html.gs-dunkel input:not([type="range"],[type="checkbox"],[type="radio"],[type="color"])){background-color:#1d2432;color:#e8edf6}
+html.gs-dunkel .lpt-ov{--lpt-f:#232b3b!important}html.gs-dunkel .lps-ov{--lps-f:#232b3b!important}
+html.gs-dunkel [class*="qr"]>svg{background:#fff}
+html.gs-dunkel #lpt-tastatur{--lpt-haupt:#e8edf6;--lpt-haupt-tinte:#0f172a;--lpt-schatten:#0a0e16}
+}

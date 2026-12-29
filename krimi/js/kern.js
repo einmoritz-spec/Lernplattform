@@ -106,24 +106,16 @@ function zeichen(k, { seite, wo, sw } = {}) {
 }
 /* ---------- Fälle, in denen ein Hinweis zwei Lesarten hat ----------
    f.wisch: ein Wort ist verwischt. { wer, nr: welcher Hinweis, wort: [zwei Wörter], hinweis: [zwei Hinweise], ende: was man noch lesen kann, gilt }
-   f.kopfueber: eine der beiden Figuren hing kopfüber, bei ihr sind oben und unten vertauscht. { leute: [zwei Figuren], gilt }
    Eine Lesart: { hinweise, saetze (für die Tipps), frage, also (was folgt, wenn sie stimmt) }. sicher: die Hinweise, die in jedem Fall gelten */
-const OU = { oben: 'unten', unten: 'oben', ueber: 'unter', unter: 'ueber' };
-const kopfueber = ([k, a, c], n) => OU[k] ? [OU[k], a] : k == 'ganz' && OU[a] ? [k, OU[a]] : k == 'reihe' ? [k, n - 1 - a] : k == 'reihen' ? [k, a, -c] : [k, a, c].filter((v) => v !== undefined);
 const lesbar = new WeakMap();
 function lesarten(f) {
-  if (!f.wisch && !f.kopfueber) return null; if (lesbar.has(f)) return lesbar.get(f);
-  const L = [], n = f.karte.length, H = f.hinweise, w = f.wisch, u = f.kopfueber, gleich = (a, c) => a + '' == c + ''; let sicher;
-  if (w) { sicher = { ...H, [w.wer]: H[w.wer].filter((_, i) => i != w.nr) };
-    w.hinweis.forEach((h, i) => L.push({ hinweise: { ...H, [w.wer]: H[w.wer].map((o, j) => j == w.nr ? h : o) }, saetze: {}, frage: (nm) => `wenn bei ${b(nm(w.wer))} „${w.wort[i]}“ steht`, also: (nm) => `Bei ${b(nm(w.wer))} heißt es also „${w.wort[i]}“.` })); }
-  else { sicher = { ...H }; for (const q of u.leute) sicher[q] = H[q].filter((h) => gleich(kopfueber(h, n), h));
-    for (const q of u.leute) L.push({ hinweise: { ...H, [q]: H[q].map((h) => kopfueber(h, n)) }, kopf: q, frage: (nm) => `wenn ${b(nm(q))} kopfüber hing`, also: (nm) => `${b(nm(q))} hing also kopfüber.`,
-      saetze: { [q]: H[q].map((h) => gleich(kopfueber(h, n), h) ? null : (nm) => satz(f, nm(q), kopfueber(h, n), nm).replace(/ war /, ' hing kopfüber und war also ')) } }); }
-  const aus = { L, sicher, gilt: (w || u).gilt }; lesbar.set(f, aus); return aus;
+  if (!f.wisch) return null; if (lesbar.has(f)) return lesbar.get(f);
+  const L = [], H = f.hinweise, w = f.wisch, sicher = { ...H, [w.wer]: H[w.wer].filter((_, i) => i != w.nr) };
+  w.hinweis.forEach((h, i) => L.push({ hinweise: { ...H, [w.wer]: H[w.wer].map((o, j) => j == w.nr ? h : o) }, saetze: {}, frage: (nm) => `wenn bei ${b(nm(w.wer))} „${w.wort[i]}“ steht`, also: (nm) => `Bei ${b(nm(w.wer))} heißt es also „${w.wort[i]}“.` }));
+  const aus = { L, sicher, gilt: w.gilt }; lesbar.set(f, aus); return aus;
 }
 // Satz zu einem Hinweis. wer = Name der Figur
 function satz(f, wer, h, namen) {
-  if (f.fahrplan) { const [k, a, c] = h, { nach, zeiten } = f.fahrplan, t = { in: () => b(nach[a]), nichtin: () => b('nicht ' + nach[a]), in2: () => `${b(nach[a])} oder ${b(nach[c])}`, spalte: () => `um ${b(zeiten[a].replace(/^\S+ /, ''))}`, links: () => `${b('vor')} ${namen(a)} los`, rechts: () => `${b('nach')} ${namen(a)} los` }[k]; return `${wer} fährt ${t()}.`; }
   const [k, a, c] = h, r = f.raeume, d = DING[a], nm = (id) => namen(id), n = f.karte.length;
   switch (k) {
     case 'in': return `${wer} war ${b(r[a].in)}.`;
@@ -140,7 +132,7 @@ function satz(f, wer, h, namen) {
     case 'spalte': return `${wer} war in der ${b((a == n - 1 ? 'letzten' : ORD[a]) + ' Spalte')}.`;
     case 'reihemit': return `In der ${b('Reihe')} von ${wer} gab es ${wen(d)} ${b(d[2])}.`;
     case 'ohnewand': return `${wer} war ${b('nicht neben einer Wand')}.`;
-    case 'allein': return `Bei ${wer} war ${b('sonst niemand')} im Raum.`;
+    case 'allein': return `Bei ${wer == 'Ich' ? 'mir' : wer} war ${b('sonst niemand')} im Raum.`;
     case 'mit': return `${wer} und ${nm(a)} waren im ${b('selben Raum')}.`;
     case 'ohne': return `${wer} und ${nm(a)} waren ${b('nicht im selben Raum')}.`;
     case 'oben': case 'unten': case 'links': case 'rechts': { const w = wort(f, k), i = w.lastIndexOf(' '), t = /^(als|von)$/.test(w.slice(i + 1)); return `${wer} war ${b(t ? w.slice(0, i) : w)}${t ? w.slice(i) : ''} ${nm(a)}.`; }
@@ -152,6 +144,6 @@ function satz(f, wer, h, namen) {
 }
 // In einem Flunker-Fall sprechen die Figuren selbst
 const ich = (f, h, namen) => `„${satz(f, 'Ich', h, namen)}“`;
-return { plan, satz, lesarten, kopfueber, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, NORMAL, an, wort, erklaere, zeichen };
+return { plan, satz, lesarten, ich, DING, EINS, ZWEI, ALLE, art, WOERTER, LAGE, LAGEWOERTER, NORMAL, an, wort, erklaere, zeichen };
 })();
 if (typeof module != 'undefined') module.exports = Kern;

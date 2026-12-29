@@ -123,7 +123,7 @@
   const artVon = n => window.PlanungVerlauf?.art(n) || (/einstieg|hinführ|ziel|motiv|vorphase|aktivier/i.test(n) ? "einstieg" : /reflexion|abschluss|ausblick/i.test(n) ? "reflexion" : /sicher|präsent|auswert/i.test(n) ? "sicherung" : /übung|transfer|anwend/i.test(n) ? "uebung" : /pause|beweg/i.test(n) ? "bewegung" : "erarbeitung");
   const escH = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const adresse = id => `#/gestalten/planung/beispiele/${id}`;
-  const FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
+  const FACHNAME = Faecher.namen();
   const karte = (x, thematitel) => window.Merk.huelle("st:" + x.id, `<a class="pb-karte" href="${adresse(x.id)}" style="--f:var(--${x.thema.split("/")[0]})">
       <small>${escH(thematitel || "")}</small><b>${escH(x.titel)}</b><span class="pb-kurz">${escH(x.kurz)}</span>${zeitband(x.phasen)}
       <span class="pb-fuss"><i>Klasse ${escH(x.klasse)}</i><i>${x.dauer} Min.</i>${x.blaetter ? `<i>${x.blaetter} ${x.blaetter === 1 ? "Arbeitsblatt" : "Arbeitsblätter"}</i>` : ""}</span></a>`);

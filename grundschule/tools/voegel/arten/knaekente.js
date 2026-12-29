@@ -51,3 +51,36 @@
     },
   });
 }
+/* Weibchen: Streifengesicht (dunkle Kappe, heller Überaugenstreif, Augenstrich, Wangenstrich), heller Fleck am Schnabelgrund, Kehle weiß */
+art("knaekente-w", {
+  ...ARTEN.knaekente, name: "Knäkente, Weibchen",
+  schnabel: { ...ARTEN.knaekente.schnabel, farbe: (t, h, z, ob) => ob ? M("#565a5e", "#3c3f43", t) : "#4c4c4b" },
+  auge: { ...ARTEN.knaekente.auge, ring: "#2a2018" }, feder: { kopf: .3, rumpf: 1.25 }, streu: .1,
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .03 > .72) {
+      const kappe = weich(.54, .74, ky + kx * kx * .22), auge = linie([[-1.3, -.3], [-.8, -.02], [-.3, .12], [.3, .1], [1.0, -.06]], kx, ky, .11, .8), wange = linie([[-1.0, -.72], [-.4, -.46], [.1, -.36], [.8, -.30]], kx, ky, .09, .9) * .75;
+      const fleck = oval(.86, -.42, .24, .17, kx, ky, .35), kehle = weich(-.62, -.85, ky) * weich(-.5, .2, kx) * weich(-2, -1.4, ky), braue = linie([[-1.15, -.02], [-.75, .24], [-.2, .37], [.3, .35], [.85, .18]], kx, ky, .095, .9);
+      const hell = Math.max(fleck, kehle, braue * .62), dunkel = Math.max(kappe * .92, auge, wange) * (1 - fleck);
+      return { c: M(M(M("#a08c71", "#8c7860", w), "#ddd3bf", hell), "#382b21", dunkel), muster: hell > .4 || dunkel > .6 ? undefined : ["#5a4836", 1, .2], b: .38, l: .9 };
+    }
+    if (x < -11) return { c: "#c0b296", muster: ["#4d3e30", 1, .4], l: .85 };
+    if (v > .5) return { c: M("#3f342a", "#4e4135", w), saum: ["#a8957a", .13], b: .5 };
+    if (y < .2 && x < 5) return { c: "#d3ccbe", l: .9 };
+    const brust = weich(3, 7, x);
+    return { c: M("#5a4a3a", "#4a3c2f", w), saum: [M("#c4b498", "#a8916f", brust), .18], muster: ["#af9c80", 5, .52], l: 1.25 - .5 * brust };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u") return ARTEN.knaekente.schwinge(g, i, n, seite);
+    switch (g) {
+      case "HS": return ARTEN.knaekente.schwinge(g, i, n, seite);
+      case "AS": return { c: (t) => t > .88 ? "#e2ddd2" : t < .45 ? "#6a635c" : "#4c5448" };
+      case "GD": return { c: (t) => t > .84 ? "#d9d3c6" : "#77706a" };
+      case "ST": return { c: "#776653", saum: ["#c4b498", .16] };
+      case "TF": return { c: "#43372c", saum: ["#c2b190", .12] };
+      case "SF": return { c: M("#3a2f26", "#4a3d31", i % 3 / 2), saum: ["#bda98a", .13] };
+      case "HD": return { c: "#6c655e" };
+      default: return { c: "#756d66", saum: ["#a49a8b", .14] };
+    }
+  },
+});

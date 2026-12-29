@@ -1,0 +1,96 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+const GERAETE = [['ein Wasserkocher', 2300], ['ein Toaster', 920], ['ein Föhn', 1840], ['ein Bügeleisen', 2070], ['eine Kaffeemaschine', 1150], ['ein Staubsauger', 690]];
+export default {
+  einstieg: 'Ein Wasserkocher bringt Wasser in wenigen Minuten zum Kochen, ein Handyladegerät wird dabei kaum warm. Beide hängen an derselben Steckdose mit 230 V und setzen doch ganz verschieden viel Energie pro Sekunde um.',
+  abschnitte: [
+    { titel: 'Was die Leistung angibt', teile: [
+      'Elektrische Geräte wandeln Energie um: in Wärme, Licht oder Bewegung. Die **elektrische Leistung** $P$ gibt an, wie viel Energie ein Gerät in jeder Sekunde umwandelt. Ihre Einheit ist das **Watt** (W). $1\\,\\text{W}$ bedeutet $1\\,\\text{J}$ pro Sekunde.',
+      { art: 'formel', tex: 'P = \\frac{E}{t}', groessen: [['P', 'Leistung', 'W'], ['E', 'umgewandelte Energie', 'J'], ['t', 'Zeit', 's']] },
+      'Die Leistung steht auf dem **Typenschild** eines Geräts. $1000\\,\\text{W}$ sind $1\\,\\text{kW}$ (Kilowatt).',
+      { art: 'tabelle', titel: 'Typische Leistungen', kopf: ['Gerät', 'Leistung ungefähr'], zeilen: [['LED-Lampe', '5 bis 15 W'], ['Laptop', '30 bis 90 W'], ['Fernseher', '50 bis 200 W'], ['Staubsauger', '500 bis 900 W'], ['Föhn', '1000 bis 2200 W'], ['Wasserkocher', '2000 bis 2400 W']] },
+      { art: 'irrtum', falsch: 'Ein Gerät mit großer Leistung verbraucht immer viel Energie.', richtig: 'Es kommt auch auf die Zeit an. Ein Toaster, der drei Minuten läuft, braucht weniger Energie als ein Fernseher an einem langen Abend.' },
+    ] },
+    { titel: 'Leistung aus Spannung und Stromstärke', teile: [
+      'Die Leistung ist umso größer, je größer die Spannung $U$ und je größer die Stromstärke $I$ ist. Es gilt:',
+      { art: 'formel', tex: 'P = U \\cdot I', groessen: [['P', 'Leistung', 'W'], ['U', 'Spannung', 'V'], ['I', 'Stromstärke', 'A']], text: '$1\\,\\text{W} = 1\\,\\text{V} \\cdot 1\\,\\text{A}$' },
+      { art: 'beispiel', aufgabe: 'Ein Wasserkocher hat an 230 V eine Leistung von 2000 W. Wie groß ist die Stromstärke?', schritte: ['Gegeben: $U = 230\\,\\text{V}$, $P = 2000\\,\\text{W}$', 'Umstellen: $I = \\frac{P}{U}$', '$I = \\frac{2000\\,\\text{W}}{230\\,\\text{V}} \\approx 8{,}7\\,\\text{A}$'] },
+      'An einer Mehrfachsteckdose liegen alle Geräte parallel. Ihre Stromstärken addieren sich in der gemeinsamen Leitung. Wird die Stromstärke zu groß, erhitzt sich die Leitung. Davor schützt eine **Sicherung**: Sie schaltet den Stromkreis bei Überlastung ab. Im Haushalt ist sie oft für 16 A ausgelegt.',
+      { art: 'modul', laden: () => import('../module/elektrische-leistung-steckdose.js'), titel: 'Wann wird es zu viel?', text: 'Schalte nacheinander Geräte zu und beobachte die Stromstärke. Welche Geräte dürfen zusammen laufen?' },
+      { art: 'merke', titel: 'Sicherheit', text: 'Schließe nicht mehrere Geräte mit großer Leistung an dieselbe Mehrfachsteckdose an. Stecke Mehrfachsteckdosen nicht hintereinander.' },
+    ] },
+    { titel: 'Elektrische Energie', teile: [
+      'Aus $P = \\frac{E}{t}$ folgt, wie viel Energie ein Gerät umwandelt. Die vom elektrischen Strom übertragene Energie heißt auch **elektrische Arbeit** $W$.',
+      { art: 'formel', tex: 'W = P \\cdot t = U \\cdot I \\cdot t', groessen: [['W', 'elektrische Arbeit (Energie)', 'J oder Ws'], ['P', 'Leistung', 'W'], ['t', 'Zeit', 's']] },
+      '$1\\,\\text{J}$ ist dasselbe wie $1\\,\\text{Ws}$ (Wattsekunde). Das ist sehr wenig. Stromrechnungen verwenden deshalb die **Kilowattstunde** (kWh): die Energie, die ein Gerät mit $1\\,\\text{kW}$ in einer Stunde umwandelt.',
+      { art: 'merke', text: '$1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s} = 3\\,600\\,000\\,\\text{J}$' },
+      { art: 'beispiel', aufgabe: 'Ein Fernseher mit 100 W läuft 3 Stunden. Wie viel Energie ist das in kWh?', schritte: ['$100\\,\\text{W} = 0{,}1\\,\\text{kW}$', '$W = P \\cdot t = 0{,}1\\,\\text{kW} \\cdot 3\\,\\text{h} = 0{,}3\\,\\text{kWh}$'] },
+      'Der **Stromzähler** im Haus misst genau diese Energie. Der Alltagsausdruck „Stromverbrauch“ meint sie. Der Strom selbst wird dabei nicht verbraucht: Er fließt vollständig wieder zurück.',
+    ] },
+    { titel: 'Stromkosten und Energie sparen', teile: [
+      'Bezahlt wird jede Kilowattstunde. Den Preis findest du auf der Stromrechnung. Die Aufgaben hier rechnen mit angenommenen Preisen.',
+      { art: 'formel', tex: 'K = W \\cdot p', groessen: [['K', 'Kosten', '€'], ['W', 'Energie', 'kWh'], ['p', 'Preis je Kilowattstunde', '€/kWh']] },
+      { art: 'modul', laden: () => import('../module/elektrische-leistung-kosten.js'), titel: 'Leistung mal Zeit', text: 'Vergleiche die Geräte. Wie lange muss der Fernseher laufen, um so viel Energie zu brauchen wie der Heizlüfter in einer halben Stunde?' },
+      'Im **Stand-by** ist ein Gerät scheinbar aus, wandelt aber weiter Energie um. Wenige Watt ergeben über ein ganzes Jahr mit 8760 Stunden viele Kilowattstunden.',
+      'Ein Gerät nutzt nie die ganze Energie so, wie du willst. Der **Wirkungsgrad** ist der Anteil der genutzten an der zugeführten Energie. Eine LED-Lampe gibt viel mehr Licht je Watt ab als eine alte Glühlampe.',
+      { art: 'bild', svg: '<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" style="max-width:420px;display:block;margin:auto" font-size="15" fill="var(--text)"><text x="8" y="22" font-weight="700">Gleich helles Licht</text><text x="8" y="56">Glühlampe, 60 W</text><rect x="8" y="66" width="344" height="24" rx="4" fill="var(--z-orange)"/><text x="8" y="122">LED-Lampe, etwa 8 W</text><rect x="8" y="132" width="46" height="24" rx="4" fill="var(--z-orange)"/></svg>', alt: 'Zwei Balken: Die Glühlampe braucht 60 Watt, eine gleich helle LED-Lampe nur etwa 8 Watt.' },
+      'Energie zu sparen schont den Geldbeutel und die Umwelt, denn viele Kraftwerke verbrennen Kohle oder Gas. Du kannst die Leistung verringern (sparsame Geräte) oder die Zeit (ausschalten, Deckel auf den Topf, nur so viel Wasser kochen wie nötig).',
+    ] },
+  ],
+  versuche: [
+    { titel: 'Typenschilder lesen und rechnen', frage: 'Welche Geräte zu Hause haben die größte Leistung?',
+      sicherheit: 'Schau nur außen auf Geräte, die ausgeschaltet sind. Öffne kein Gerät und ziehe keine fest eingebauten Geräte hervor.',
+      material: ['fünf elektrische Geräte oder Netzteile', 'Notizblatt', 'Taschenrechner'],
+      schritte: ['Suche bei jedem Gerät das Typenschild und notiere die Leistung.', 'Steht dort keine Leistung, sondern Ausgangsspannung und Ausgangsstromstärke, dann berechne $P = U \\cdot I$.', 'Schätze, wie viele Stunden am Tag jedes Gerät läuft.', 'Berechne die Energie pro Tag in kWh und ordne die Geräte.'],
+      beobachtung: 'Geräte, die heizen, haben die größten Leistungen. Bei der Energie pro Tag liegen oft Geräte vorn, die lange laufen.',
+      auswertung: ['Für die Energie zählt das Produkt aus Leistung und Zeit. Die Angabe auf dem Typenschild ist meist der Höchstwert, im Betrieb kann die Leistung kleiner sein.'] },
+    { titel: 'Wasser kochen und Energie messen', frage: 'Wie viel Energie braucht ein Liter kochendes Wasser?',
+      sicherheit: 'Nur zusammen mit einer erwachsenen Person. Kochendes Wasser und Dampf verbrühen. Messgerät, Stecker und Hände bleiben trocken.',
+      material: ['Wasserkocher', 'Energiekostenmessgerät für die Steckdose', 'Messbecher'],
+      schritte: ['Stecke das Messgerät in die Steckdose und den Wasserkocher in das Messgerät.', 'Fülle 1 Liter kaltes Wasser ein und schalte ein.', 'Lies während des Kochens die Leistung ab.', 'Lies nach dem Abschalten die Energie in kWh ab.', 'Wiederhole den Versuch mit einem halben Liter.'],
+      beobachtung: 'Die Leistung bleibt fast gleich. Für 1 Liter zeigt das Gerät ungefähr 0,1 kWh an, für einen halben Liter gut die Hälfte davon.',
+      auswertung: ['Die doppelte Wassermenge braucht bei gleicher Leistung etwa die doppelte Zeit und damit etwa die doppelte Energie. Wer mehr Wasser kocht als nötig, bezahlt dafür.'] },
+  ],
+  merken: [
+    { titel: 'Leistung', text: 'Die Leistung gibt an, wie viel Energie in jeder Sekunde umgewandelt wird. Einheit: $1\\,\\text{W} = 1\\,\\text{J/s}$.' },
+    { titel: 'Berechnen', text: '$P = U \\cdot I$, umgestellt $I = \\frac{P}{U}$ und $U = \\frac{P}{I}$.' },
+    { titel: 'Elektrische Arbeit', text: '$W = P \\cdot t = U \\cdot I \\cdot t$, Einheiten J, Ws und kWh.' },
+    { titel: 'Kilowattstunde', text: '$1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J}$. Sie ist eine Einheit der Energie, nicht der Leistung.' },
+    { titel: 'Mehrfachsteckdose', text: 'Die Stromstärken aller Geräte addieren sich. Zu große Stromstärken lösen die Sicherung aus.' },
+  ],
+  uebungen: [
+    { id: 'leistung', titel: 'Leistung berechnen', text: 'Spannung, Stromstärke, Leistung',
+      leicht: [
+        () => { const u = z.aus([6, 12, 24]), i = z.schritt(0.5, 4, 0.5), p = u * i; return { art: 'zahl', frage: 'Wie groß ist die Leistung der Lampe?', gegeben: [['U', `${u} V`], ['I', `${de(i)} A`]], sym: 'P', wert: p, einheit: 'W', fallen: [{ wert: u / i, hinweis: 'Spannung und Stromstärke werden multipliziert, nicht geteilt.' }], weg: ['$P = U \\cdot I$', `$P = ${u}\\,\\text{V} \\cdot ${tz(i)}\\,\\text{A} = ${tz(p)}\\,\\text{W}$`] }; },
+        { frage: 'In welcher Einheit wird die elektrische Leistung angegeben?', richtig: 'Watt', falsch: ['Volt', 'Ampere', 'Kilowattstunde'], warum: { Kilowattstunde: 'Das ist eine Einheit der Energie: Leistung mal Zeit.' } },
+        { frage: 'Was bedeutet die Angabe 60 W auf einer Lampe?', richtig: 'Sie wandelt in jeder Sekunde 60 J Energie um.', falsch: ['Sie braucht eine Spannung von 60 V.', 'Sie verbraucht 60 A Strom.', 'Sie leuchtet 60 Stunden lang.'] },
+        { art: 'zuordnen', frage: 'Welche Leistung passt ungefähr zu welchem Gerät?', paare: [['LED-Lampe', '8 W'], ['Fernseher', '100 W'], ['Wasserkocher', '2000 W']] },
+      ],
+      mittel: [
+        () => { const [g, p] = z.aus(GERAETE), i = p / 230; return { art: 'zahl', frage: `An 230 V hat ${g} eine Leistung von ${p} W. Wie groß ist die Stromstärke?`, gegeben: [['U', '230 V'], ['P', `${p} W`]], sym: 'I', wert: i, einheit: 'A', st: 1, tol: 0.02, fallen: [{ wert: 230 / p, hinweis: 'Falsch umgestellt: Es ist I = P : U.' }, { wert: p * 230, hinweis: 'Stelle zuerst P = U · I nach I um.' }], weg: ['$I = \\frac{P}{U}$', `$I = \\frac{${p}\\,\\text{W}}{230\\,\\text{V}} = ${tz(i, 1)}\\,\\text{A}$`] }; },
+        () => { const u = z.aus([12, 24, 230]), i = z.aus([0.5, 2, 4]), p = u * i; return { art: 'zahl', frage: `Ein Gerät hat die Leistung ${de(p / 1000)} kW. Dabei fließen ${de(i)} A. An welcher Spannung ist es angeschlossen?`, gegeben: [['P', `${de(p / 1000)} kW`], ['I', `${de(i)} A`]], sym: 'U', wert: u, einheit: 'V', fallen: [{ wert: u / 1000, hinweis: 'Rechne die Kilowatt zuerst in Watt um.' }], weg: [`$P = ${tz(p / 1000)}\\,\\text{kW} = ${tz(p)}\\,\\text{W}$`, `$U = \\frac{P}{I} = \\frac{${tz(p)}\\,\\text{W}}{${tz(i)}\\,\\text{A}} = ${u}\\,\\text{V}$`] }; },
+        { frage: 'Zwei Lampen hängen an 230 V. Durch Lampe A fließt ein doppelt so großer Strom wie durch Lampe B. Was gilt für die Leistung von A?', richtig: 'Sie ist doppelt so groß.', falsch: ['Sie ist halb so groß.', 'Sie ist gleich groß, weil die Spannung gleich ist.', 'Sie ist viermal so groß.'], erkl: 'Bei gleicher Spannung ist die Leistung zur Stromstärke proportional.' },
+      ],
+      schwer: [
+        () => { const a = z.aus([2000, 2300, 1800]), b = z.aus([920, 1150, 700]), c = z.aus([1200, 1600, 1000]), i = (a + b + c) / 230; return { art: 'zahl', frage: `An einer Mehrfachsteckdose (230 V) laufen gleichzeitig ein Wasserkocher (${a} W), ein Toaster (${b} W) und eine Mikrowelle (${c} W). Wie groß ist die Stromstärke in der gemeinsamen Zuleitung?`, wert: i, einheit: 'A', st: 1, tol: 0.02, weg: [`Gesamtleistung: $P = ${a}\\,\\text{W} + ${b}\\,\\text{W} + ${c}\\,\\text{W} = ${a + b + c}\\,\\text{W}$`, `$I = \\frac{P}{U} = \\frac{${a + b + c}\\,\\text{W}}{230\\,\\text{V}} = ${tz(i, 1)}\\,\\text{A}$`, i > 16 ? 'Das sind mehr als 16 A: Die Mehrfachsteckdose ist überlastet.' : 'Das sind nicht mehr als 16 A.'] }; },
+        () => { const u = 230, p = z.aus([920, 1150, 1380, 1610, 1840, 2070, 2300]), r = u / (p / u); return { art: 'zahl', frage: `Ein Heizgerät hat an 230 V eine Leistung von ${p} W. Welchen elektrischen Widerstand hat es im Betrieb?`, wert: r, einheit: 'Ω', st: 1, tol: 0.02, tipp: 'Berechne zuerst die Stromstärke, dann R = U : I.', fallen: [{ wert: p / u, hinweis: 'Das ist die Stromstärke. Berechne damit noch den Widerstand.' }], weg: [`$I = \\frac{P}{U} = \\frac{${p}\\,\\text{W}}{230\\,\\text{V}} = ${tz(p / u, 2)}\\,\\text{A}$`, `$R = \\frac{U}{I} = \\frac{230\\,\\text{V}}{${tz(p / u, 2)}\\,\\text{A}} = ${tz(r, 1)}\\,\\Omega$`] }; },
+        { frage: 'Die Sicherung eines Stromkreises verträgt 16 A bei 230 V. Schon eingeschaltet ist ein Heizlüfter mit 2000 W. Welches Gerät darf im selben Stromkreis zusätzlich laufen?', richtig: 'ein Fernseher mit 100 W', falsch: ['ein Wasserkocher mit 2000 W', 'ein Föhn mit 1800 W'], erkl: 'Zusammen sind höchstens 230 V · 16 A = 3680 W möglich.' },
+      ] },
+    { id: 'energie', titel: 'Energie und Kosten', text: 'Kilowattstunden und Stromrechnung',
+      leicht: [
+        () => { const p = z.aus([2, 1.5, 0.5]), t = z.ganz(2, 6); return { art: 'zahl', frage: 'Wie viel Energie wandelt das Gerät um?', gegeben: [['P', `${de(p)} kW`], ['t', `${t} h`]], sym: 'W', wert: p * t, einheit: 'kWh', weg: ['$W = P \\cdot t$', `$W = ${tz(p)}\\,\\text{kW} \\cdot ${t}\\,\\text{h} = ${tz(p * t)}\\,\\text{kWh}$`] }; },
+        { frage: 'Welche Einheit ist eine Einheit der Energie?', richtig: ['Kilowattstunde', 'Joule', 'Wattsekunde'], falsch: ['Kilowatt', 'Ampere'] },
+        { frage: 'Was misst der Stromzähler im Haus?', richtig: 'die umgewandelte elektrische Energie', falsch: ['die Stromstärke', 'die Spannung', 'die Leistung eines einzelnen Geräts'] },
+        { frage: 'Wodurch sparst du beim Wasserkochen Energie?', richtig: 'Nur so viel Wasser einfüllen, wie du brauchst.', falsch: ['Den Kocher immer ganz füllen, auch für eine Tasse.', 'Den Deckel offen lassen, damit der Dampf entweicht.'] },
+      ],
+      mittel: [
+        () => { const p = z.aus([50, 100, 200, 400]), t = z.aus([3, 4, 5, 6]), d = 30, w = (p * t * d) / 1000; return { art: 'zahl', frage: `Ein Gerät mit ${p} W läuft ${d} Tage lang jeden Tag ${t} Stunden. Wie viele Kilowattstunden sind das?`, wert: w, einheit: 'kWh', fallen: [{ wert: p * t * d, hinweis: 'Das sind Wattstunden. 1000 Wh sind 1 kWh.' }, { wert: (p * t) / 1000, hinweis: 'Das ist die Energie für einen Tag.' }], weg: [`Zeit: $${t}\\,\\text{h} \\cdot ${d} = ${t * d}\\,\\text{h}$`, `$W = ${tz(p / 1000)}\\,\\text{kW} \\cdot ${t * d}\\,\\text{h} = ${tz(w)}\\,\\text{kWh}$`] }; },
+        () => { const w = z.schritt(1200, 3200, 100), ct = z.aus([30, 35, 40]), k = (w * ct) / 100; return { art: 'zahl', frage: `Ein Haushalt braucht im Jahr ${w} kWh. Eine Kilowattstunde kostet ${ct} ct. Wie viel Euro sind das?`, wert: k, einheit: '€', st: 2, fallen: [{ wert: w * ct, hinweis: 'Das sind Cent. Rechne in Euro um.' }], weg: [`$K = ${w}\\,\\text{kWh} \\cdot ${tz(ct / 100, 2)}\\,\\tfrac{€}{\\text{kWh}} = ${tz(k, 2)}\\,€$`] }; },
+        () => { const p = z.aus([1000, 1500, 2000]), min = z.aus([2, 3, 5]), j = p * min * 60; return { art: 'zahl', frage: `Ein Gerät mit ${p} W läuft ${min} Minuten. Wie viel Energie in Kilojoule (kJ) ist das?`, wert: j / 1000, einheit: 'kJ', fallen: [{ wert: (p * min) / 1000, hinweis: 'Rechne die Minuten in Sekunden um.' }, { wert: j, hinweis: 'Das sind Joule. Gefragt sind Kilojoule.' }], weg: [`$t = ${min}\\,\\text{min} = ${min * 60}\\,\\text{s}$`, `$W = P \\cdot t = ${p}\\,\\text{W} \\cdot ${min * 60}\\,\\text{s} = ${tz(j)}\\,\\text{J} = ${tz(j / 1000)}\\,\\text{kJ}$`] }; },
+      ],
+      schwer: [
+        () => { const p = z.aus([2, 4, 5, 10]), ct = z.aus([30, 35, 40]), w = (p * 8760) / 1000, k = (w * ct) / 100; return { art: 'zahl', frage: `Ein Gerät im Stand-by hat eine Leistung von ${p} W und wird nie ganz ausgeschaltet. Was kostet das in einem Jahr mit 365 Tagen bei ${ct} ct je Kilowattstunde?`, wert: k, einheit: '€', st: 2, tol: 0.01, fallen: [{ wert: (p * 365 * ct) / 100000, hinweis: 'Jeder Tag hat 24 Stunden.' }, { wert: k * 1000, hinweis: 'Rechne die Leistung in kW um.' }], weg: ['$t = 365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$', `$W = ${tz(p / 1000)}\\,\\text{kW} \\cdot 8760\\,\\text{h} = ${tz(w, 2)}\\,\\text{kWh}$`, `$K = ${tz(w, 2)}\\,\\text{kWh} \\cdot ${tz(ct / 100, 2)}\\,\\tfrac{€}{\\text{kWh}} = ${tz(k, 2)}\\,€$`] }; },
+        () => { const h = z.aus([1000, 1500, 2000]), alt = z.aus([60, 75]), neu = z.aus([8, 10]), ct = z.aus([30, 35, 40]), w = ((alt - neu) * h) / 1000, k = (w * ct) / 100; return { art: 'zahl', frage: `Eine ${alt}-W-Glühlampe wird durch eine gleich helle ${neu}-W-LED ersetzt. Sie leuchtet ${h} Stunden im Jahr, eine Kilowattstunde kostet ${ct} ct. Wie viel Euro sparst du im Jahr?`, wert: k, einheit: '€', st: 2, tol: 0.01, weg: [`Gesparte Leistung: $${alt}\\,\\text{W} - ${neu}\\,\\text{W} = ${alt - neu}\\,\\text{W}$`, `Gesparte Energie: $${tz((alt - neu) / 1000)}\\,\\text{kW} \\cdot ${h}\\,\\text{h} = ${tz(w)}\\,\\text{kWh}$`, `Gesparte Kosten: $${tz(w)} \\cdot ${tz(ct / 100, 2)}\\,€ = ${tz(k, 2)}\\,€$`] }; },
+        { art: 'offen', frage: 'Lea sagt: „Unser Wasserkocher hat 2000 W, der Router nur 10 W. Also ist der Router für die Stromrechnung egal.“ Prüfe die Aussage. Der Kocher läuft 10 Minuten am Tag, der Router immer.', muster: 'Kocher: 2 kW mal 1/6 h sind etwa 0,33 kWh am Tag. Router: 0,01 kW mal 24 h sind 0,24 kWh am Tag. Der Router braucht fast so viel Energie wie der Kocher, weil er ununterbrochen läuft.', punkte: ['Energie ist Leistung mal Zeit', 'Kocher etwa 0,33 kWh, Router 0,24 kWh pro Tag', 'Die Aussage ist falsch.'] },
+      ] },
+  ],
+};

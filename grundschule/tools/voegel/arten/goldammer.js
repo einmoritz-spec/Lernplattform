@@ -1,4 +1,6 @@
 /* Goldammer, Männchen. 16,5 cm, Spannweite 26 cm. Langer gekerbter Schwanz */
+/* Feine Farbgrenzen am Kopf: die Zeichnung wird an jeder Stelle der Feder abgefragt statt einmal je Feder */
+Vogel.fein ??= (a, p, f, ab = .55) => { const g0 = f(p), g = g0.c ? g0 : { c: g0 }; if (p.s < ab) return g; const K = a.kette, n = K.length - 1, i = Math.min(n - 1, Math.floor(p.s * n)), dx = K[i][0] - K[i + 1][0], dy = K[i][1] - K[i + 1][1], L = Math.hypot(dx, dy), l = a.feder.kopf, le = l * (g.l || 1), br = le * (g.b || .46) * p.n[2]; return { ...g, c: (t, q) => { const haut = t === .6 && !q, e = haut ? 0 : le * (t - .25) - l * .42, m = haut ? 0 : q * br, x = p.x + (dx * e - dy * m) / L, y = p.y + (dy * e + dx * m) / L, r = f({ ...p, x, y, kx: (x - K[n][0]) / K[n][2], ky: (y - K[n][1]) / K[n][2] }); let c = r.c ?? r; if (typeof c === "function") c = c(t, q); return haut ? V.mul(F(c), 1.12) : F(c); } }; };
 art("goldammer", {
   name: "Goldammer", latein: "Emberiza citrinella", laenge: 16.5, groesse: 48, nah: 4.6, singt: true,
   kette: [[-3.81, 2.37, .57, 1.05], [-2.58, 2.73, 1.24, 1.05], [-1.03, 3.3, 1.92, 1.04], [.52, 4.22, 2.27, 1], [1.65, 5.36, 2.06, .98], [2.16, 6.49, 1.65, .95], [2.52, 7.26, 1.32, .93]],
@@ -8,21 +10,21 @@ art("goldammer", {
   auge: { ort: [.40, .12], r: .165, farbe: "#22150d" },
   bein: { ort: [-.36, 2.27, .88], lauf: 1.65, dicke: .1, zehe: 1.03, farbe: "#a5826f", hose: .64, hoseFarbe: "#c9ba5a", hoseFeder: .52, fuss: [.36, 0], neig: 38 },
   feder: { kopf: .25, rumpf: .43 },
-  farbe(p) {
-    const { x, y, v, w, r } = p, q = (r - .5) * .22, b = .34, kx = p.kx + (w * 7 % 1 - .5) * .13, ky = p.ky + (w * 13 % 1 - .5) * .13;
+  farbe(p) { return Vogel.fein(this, p, p => {
+    const { x, y, v, w, r } = p, q = (r - .5) * .22, b = .34, { kx, ky } = p;
 
     /* Kopf zitronengelb mit wenigen dunklen Strichen, Brust rostfarben gewölkt, Flanken gestrichelt, Bürzel rostrot */
-    if (kx > -1.3 && ky > -1.05) {
-      const strich = Math.max(linie([[.55, .52], [-.1, .74], [-.8, .62], [-1.2, .2]], kx, ky, .09), linie([[.2, .06], [-.35, .02], [-.72, -.18], [-.78, -.5], [-.45, -.68]], kx, ky, .08), linie([[.72, -.38], [.4, -.62], [.1, -.75]], kx, ky, .05));
-      if (strich > .45) return { c: M("#5a5230", "#6b6238", w), b };
-      return { c: M("#bd9f34", "#ccae43", w), b };
+    if (kx > -1.18 - .22 * ky + .12 * Math.sin(w * 6) && ky > -1.05) {
+      const strich = Math.max(linie([[.62, .50], [.1, .72], [-.6, .72], [-1.15, .42]], kx, ky, .045, .4), linie([[.12, .04], [-.4, .06], [-.80, -.06], [-.92, -.34], [-.72, -.60]], kx, ky, .045, .4), linie([[.80, -.42], [.45, -.62], [.05, -.76]], kx, ky, .03, .4));
+      if (strich > .5) return { c: M("#6a5f2e", "#7a6d36", w), b };
+      return { c: M("#cbae2f", "#d8bd42", w), b };
     }
-    if (kx < -.9 && ky > -1.7 && v > 0) return { c: M("#74704a", "#827c4e", w), b };
+    if (kx < -.9 && ky > -1.7 && v > 0) return { c: M("#857a40", "#93874a", w), muster: w > .45 ? ["#4d4128", 1, .26] : null, b };
     if (v > .22 + q && x < 1.9) return x < -1.3 + q ? { c: M("#8a4a2c", "#9a5a38", w), saum: ["#a88460", .1], b } : { c: M("#7e5c3c", "#8f6d49", w), muster: ["#2f2720", 1, .30], b: .42, l: 1.35 };
     const brust = oval(2.1, 4.7, 1.9, .85, x, y - q * 2, .5) , seit = weich(.8, 1.3, p.z);
     if (seit > .5 && x < 1.2 && y < 4.4 && w > .55) return { c: M("#b59a44", "#c2a850", w), muster: ["#6e4026", 1, .26], b: .4, l: 1.4 };
     return { c: M(M("#b99c38", "#c8ac46", w), M("#8f6a34", "#a2783a", w), brust * (.55 + .45 * r)), b };
-  },
+  }, .62); },
   schwinge(g, i, n, seite) {
     if (seite === "u") return g === "HS" || g === "AS" ? { c: "#8d877c" } : g === "ST" ? { c: i > 3 ? "#d9d5cb" : "#7d766c" } : { c: "#d0c47e" };
     switch (g) {
@@ -32,7 +34,7 @@ art("goldammer", {
       case "HD": return { c: "#37302a", saum: ["#877a50", .12] };
       case "GD": return { c: "#2e2722", saum: ["#a4744a", .26], muster: ["#c4a981", 3, .9] };
       case "MD": return { c: "#2f2823", muster: ["#b79a6c", 3, .72] };
-      case "KD": return { c: M("#6e6844", "#7a734b", i % 3 / 3) };
+      case "KD": return { c: M("#7d6640", "#8a734a", i % 3 / 3), muster: ["#4b3a28", 1, .22] };
       case "ST": return i > 3 ? { c: (t, q) => q < .3 && t > .55 ? "#e6e3da" : "#2f2823" } : { c: "#2f2823", saum: ["#7b6c50", .1] };
       default: return { c: i % 3 === 1 ? "#9b8250" : M("#7e5c3c", "#8a6844", i % 5 / 5), muster: ["#2a221d", 1, .34] };
     }

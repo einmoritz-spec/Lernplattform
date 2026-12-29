@@ -39,3 +39,27 @@ art("buchfink", {
   schlag: { amp: 52, hub: 12, falte: 48 },
   haltungen: { ruhe: {}, flug: { kette: [[-3.8, 4.6], [-2.5, 4.65, 1.05], [-1, 4.8, 1.55], [.6, 5.0, 1.75], [1.9, 5.35, 1.36], [2.9, 5.65, 1.4], [3.5, 5.9]], schwanz: 0, beine: false, faecher: 20 } },
 });
+/* Weibchen: olivgraubraun statt rostrot, Bauch hell, dieselben zwei weißen Flügelbinden, Bürzel grünlich */
+art("buchfink-w", {
+  ...ARTEN.buchfink, name: "Buchfink, Weibchen",
+  schnabel: { ...ARTEN.buchfink.schnabel, farbe: (t, h, z, ob) => M(M("#a08f80", "#7d6f65", h), "#4a4039", weich(.6, .95, t)) },
+  bein: { ...ARTEN.buchfink.bein, hoseFarbe: "#c2bbae" },
+  farbe(p) {
+    const { x, y, v, w, r } = p, q = (r - .5) * .22, b = .34, kx = p.kx + (w * 7 % 1 - .5) * .16, ky = p.ky + (w * 13 % 1 - .5) * .16;
+    if (kx > -1.5 && ky > -1.15) {
+      const seite = weich(.2, .55, ky) * weich(1.2, .3, kx) + weich(-.45, -.95, kx) * .6, auge = oval(.42, .13, .42, .34, kx, ky, .4), strich = linie([[.35, .1], [-.75, -.05]], kx, ky, .12) * .45, kehle = weich(-.4, -1, ky);
+      return { c: M(M(M(M("#8b7f6d", "#7d715f", w), "#665a48", Math.min(1, seite)), "#b8ab98", Math.max(auge * .5 * (1 - strich), kehle * .5)), "#584f40", strich), b };
+    }
+    if (v > .22 + q && x < 1.9) return x < -1.9 + q ? { c: M("#6d7148", "#7d8056", w), b } : { c: M("#6b6350", "#7a705c", w), b };
+    const bauch = Math.max(weich(-.1, -2, x + q * 2), weich(1.2, .4, p.z) * weich(4.4, 2.8, y));
+    return { c: M(M("#9e907d", "#ad9f8d", w), M("#cdc7bb", "#dad5ca", w), bauch * .9), b };
+  },
+  schwinge(g, i, n, seite) {
+    if (g === "KD" && seite === "o") return i < 12 ? { c: M("#6b6656", "#5e594b", i % 3 / 3) } : { c: "#dcdacf" };
+    if (g === "MD" && seite === "o") return { c: M("#eeece2", "#dfddd2", i % 3 / 3) };
+    if (g === "ST" && i < 1 && seite === "o") return { c: "#5c584c", saum: ["#85816a", .12] };
+    if (g === "SF") return { c: M("#6b6350", "#7a705c", i % 5 / 5) };
+    if (g === "TF") return { c: "#38322c", saum: ["#a09a78", .16] };
+    return ARTEN.buchfink.schwinge(g, i, n, seite);
+  },
+});

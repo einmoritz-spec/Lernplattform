@@ -25,6 +25,9 @@
   const FAECHER = {
     mathe: { name: 'Mathe', ls: ['mathe:', 'ableiten:'], dbs: [], inhalt: 'Fortschritt, Verlauf und Einstellungen' },
     englisch: { name: 'Englisch', ls: ['lae.', 'englishApp'], dbs: [], inhalt: 'Fortschritt, Wortliste, Karteikarten, Texte, Einstellungen' },
+    physik: { name: 'Physik', ls: ['physik:'], dbs: [], inhalt: 'Lernstand, Notizen und Einstellungen' },
+    biologie: { name: 'Biologie', ls: ['biologie:'], dbs: [], inhalt: 'Lernstand, Notizen und Einstellungen' },
+    chemie: { name: 'Chemie', ls: ['chemie:'], dbs: [], inhalt: 'Lernstand, Notizen und Einstellungen' },
     grundschule: { name: 'Grundschule', ls: ['gsp.', ZETTEL_FEST], dbs: ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'], nurSicherung: ['gsp-hg'] /* eigenes Hintergrundfoto: nie im Sync */, inhalt: 'Arbeitsblätter, Planungen, Zettel, Notizen, Klassen, Einstellungen' },
   };
   const gehoert = (fach, k) => FAECHER[fach]?.ls.some((p) => k.startsWith(p));
@@ -228,7 +231,7 @@
   function uebersicht(d) {
     const ls = d.localStorage || {}, j = (k, def) => { try { return JSON.parse(ls[k]) ?? def; } catch { return def; } };
     const db = (n, s) => d.indexedDB?.find((x) => x.name === n)?.speicher.find((x) => x.name === s)?.eintraege.length || 0;
-    const zettel = ['gsp.zettel', 'mathe:zettel', 'lae.zettel', 'lernplattform:zettelFest'].flatMap((k) => { const v = j(k, []); return Array.isArray(v) ? v : []; });
+    const zettel = ['gsp.zettel', 'mathe:zettel', 'lae.zettel', 'physik:zettel', 'biologie:zettel', 'chemie:zettel', 'lernplattform:zettelFest'].flatMap((k) => { const v = j(k, []); return Array.isArray(v) ? v : []; });
     return {
       erstellt: d.erstellt ? new Date(d.erstellt) : null,
       blaetter: db('gsp-arbeitsblatt', 'blaetter'),
@@ -239,6 +242,7 @@
       notizen: Object.keys(ls).filter((k) => k.startsWith('gsp.notiz.') && ls[k] && ls[k] !== '""').length,
       mathe: Object.keys(ls).some((k) => k.startsWith('mathe')),
       englisch: Object.keys(ls).some((k) => k.startsWith('lae.') || k.startsWith('englishApp')),
+      nawi: ['physik', 'biologie', 'chemie'].filter((f) => Object.keys(ls).some((k) => k.startsWith(f + ':'))).map((f) => FAECHER[f].name),
       eintraege: Object.keys(ls).length,
       mitDateien: d.mitDateien !== false,
     };
@@ -489,7 +493,7 @@
     const box = ov?.querySelector('.lps-box'); if (!box) return;
     const u = uebersicht(d), zahl = (n, eins, viele) => (n ? `${n} ${n === 1 ? eins : viele}` : '');
     const teile = [zahl(u.blaetter, 'Arbeitsblatt', 'Arbeitsblätter'), zahl(u.planungen, 'Planung', 'Planungen'), zahl(u.bausteine, 'eigener Baustein', 'eigene Bausteine'), zahl(u.zettel, 'Zettel', 'Zettel'),
-      zahl(u.notizen, 'Notiz', 'Notizen'), zahl(u.pdfs, 'PDF', 'PDFs'), u.mathe && !d.fach ? 'Mathe' : '', u.englisch && !d.fach ? 'Englisch' : ''].filter(Boolean);
+      zahl(u.notizen, 'Notiz', 'Notizen'), zahl(u.pdfs, 'PDF', 'PDFs'), u.mathe && !d.fach ? 'Mathe' : '', u.englisch && !d.fach ? 'Englisch' : '', ...(d.fach ? [] : u.nawi)].filter(Boolean);
     if (d.fach && !teile.length) teile.push(FAECHER[d.fach].inhalt);
     const wann = u.erstellt && !isNaN(u.erstellt) ? u.erstellt.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : 'unbekannt';
     box.innerHTML = `<h2>Sicherung laden</h2>

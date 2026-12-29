@@ -47,3 +47,28 @@
     },
   });
 }
+/* Weibchen: riesiger Löffelschnabel, oliv mit orangen Rändern, warm braun mit groben Schuppen */
+art("loeffelente-w", {
+  ...ARTEN.loeffelente, name: "Löffelente, Weibchen", feder: { kopf: .38, rumpf: 1.7 }, streu: .1,
+  schnabel: { ...ARTEN.loeffelente.schnabel, farbe: (t, h, z, ob) => ob ? M("#b9713a", M("#6a6048", "#5b523f", t), weich(.42, .66, h)) : "#bd7438" },
+  auge: { ...ARTEN.loeffelente.auge, farbe: "#7a5426", ring: "#2a2018" },
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .03 > .70) { const kappe = weich(.42, .8, ky), strich = linie([[-1.2, -.1], [-.7, .1], [-.2, .2], [.3, .17], [.8, .02]], kx, ky, .1, .9) * .7, h = weich(-.35, -.9, ky); return { c: M(M(M("#a08a6d", "#8a745a", w), "#bba27e", h * .6), "#4b3a2b", Math.max(kappe * .65, strich)), muster: ["#574330", 1, .26 - .12 * h], b: .36 }; }
+    if (x < -15.4) return { c: "#cdbb9b", muster: ["#5f4a35", 1, .34] };
+    if (v > .5) return { c: M("#3b2e24", "#4a3a2d", w), saum: ["#b0946f", .13] };
+    const f = weich(4, 8, x);
+    return { c: M("#6a4f38", "#543f2d", w), saum: [M("#bea380", "#b3926a", f), .2], muster: ["#b09572", 5, .52], b: .52, l: 1.45 - .65 * f };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u" || g === "HS" || g === "HD") return ARTEN.loeffelente.schwinge(g, i, n, seite);
+    switch (g) {
+      case "AS": return { c: (t) => t < .4 ? "#4c453f" : M("#2d4a3d", "#3b4238", i / n), glanz: .4 };
+      case "GD": return { c: (t) => t > .8 ? "#dcd7cb" : "#626a70" };
+      case "ST": return { c: "#cbb998", muster: ["#7a624a", 1, .35] };
+      case "TF": return { c: "#46372b", saum: ["#c0a47c", .12] };
+      case "SF": return { c: M("#3c2e24", "#4d3c2e", i % 3 / 2), saum: ["#c4a67c", .14] };
+      default: return seite === "o" && n !== 32 ? { c: "#76838e", saum: ["#8c969d", .1] } : { c: "#76838e", saum: ["#a09c93", .1] };
+    }
+  },
+});

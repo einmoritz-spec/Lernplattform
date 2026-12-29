@@ -41,3 +41,31 @@ art("haussperling", {
   schlag: { amp: 52, hub: 12, falte: 48 },
   haltungen: { ruhe: {}, flug: { kette: [[-3.8, 4.6], [-2.5, 4.65, 1.05], [-1, 4.8, 1.55], [.6, 5, 1.75], [1.9, 5.35, 1.36], [2.9, 5.65, 1.4], [3.5, 5.9]], schwanz: 0, beine: false, faecher: 20 } },
 });
+/* Weibchen: schlicht sandbraun, breiter rahmfarbener Streif hinter dem Auge, Rücken gestreift, Schnabel hornfarben, ohne Latz */
+art("haussperling-w", {
+  ...ARTEN.haussperling, name: "Haussperling, Weibchen",
+  schnabel: { ...ARTEN.haussperling.schnabel, farbe: (t, h, z, ob) => ob ? M(M("#a08a6c", "#6f5e4b", h), "#584a3c", weich(.6, 1, t)) : "#b89f78" },
+  farbe(p) {
+    const { x, y, v, w, r } = p, q = (r - .5) * .22, b = .34, kx = p.kx + (w * 7 % 1 - .5) * .12, ky = p.ky + (w * 13 % 1 - .5) * .12;
+    if (kx > -1.35 && ky > -1.15) {
+      const kappe = weich(.42, .56, ky + Math.max(0, -kx) * -.05), braue = linie([[.25, .3], [-.15, .36], [-.6, .30], [-1.0, .12]], kx, ky, .13, .8), strich = linie([[.3, .08], [-.4, .02], [-1.0, -.12]], kx, ky, .1);
+      return { c: M(M(M(M("#a39781", "#958972", w), M("#7a6a55", "#6b5c49", w), Math.max(kappe, weich(-.85, -1.15, kx) * .8)), "#cfc2a6", braue * .68), "#63523f", strich * .85), b };
+    }
+    if (v > .22 + q && x < 1.9) return x < -1.7 + q ? { c: M("#847762", "#92856f", w), b } : { c: M("#8a745a", "#9a8468", w), muster: ["#352b23", 1, .34], b: .42, l: 1.3 };
+    return { c: M(M("#a4957d", "#b1a28a", w), "#c9c1b0", weich(1.0, .3, p.z) * .7 + weich(-1, -3, x) * .3), b };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u") return ARTEN.haussperling.schwinge(g, i, n, seite);
+    switch (g) {
+      case "HS": return { c: (t, q) => q > .45 && (t < .4 || t > .5) ? "#a08a6a" : "#40372f" };
+      case "AS": return { c: (t, q) => q > .35 ? "#98795a" : "#3d342d" };
+      case "TF": return { c: "#352d27", saum: ["#b0926c", .28] };
+      case "HD": return { c: "#40372f", saum: ["#86705a", .15] };
+      case "GD": return { c: "#382f29", saum: ["#a88a64", .26] };
+      case "MD": return { c: (t) => t > .62 ? "#c6b594" : "#382f29" };
+      case "KD": return { c: M("#83705a", "#948068", i % 3 / 3), saum: ["#a5927a", .12] };
+      case "ST": return { c: "#50463b", saum: ["#8f7f69", .13] };
+      default: return { c: i % 3 === 1 ? "#c2ac84" : M("#86705a", "#97805f", i % 5 / 5), muster: ["#2e2620", 6, .1] };
+    }
+  },
+});

@@ -4,7 +4,7 @@
    Anker: Seite/Bereich (Route) + Grundelement (id, Baustein-Typ, Listeneintrag, Blattseite) + Pfad + Textabdruck,
    Lage als Bruchteil der Fläche des Zielelements. Zettel an einem Baustein gelten für das Format (jedes Blatt). */
 (() => {
-  const FAECHER = { grundschule: "gsp.", mathe: "mathe:", englisch: "lae." };
+  const FAECHER = { grundschule: "gsp.", mathe: "mathe:", englisch: "lae.", physik: "physik:", biologie: "biologie:", chemie: "chemie:" };
   const FACH = location.pathname.split("/").filter(Boolean).reverse().find(x => FAECHER[x]) || "grundschule";
   const LS = FAECHER[FACH] + "zettel", LS_AUS = FAECHER[FACH] + "zettelAus", LS_FEST = "lernplattform:zettelFest";
   const FARBEN = ["#fff3b0", "#fbc6c0", "#c6ebac", "#c6def8"];

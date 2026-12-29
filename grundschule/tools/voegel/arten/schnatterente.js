@@ -45,3 +45,33 @@
     },
   });
 }
+/* Weibchen: wie eine schlankere Stockente mit steiler Stirn, grauem Kopf, orangen Schnabelseiten und weißem Spiegel */
+art("schnatterente-w", {
+  ...ARTEN.schnatterente, name: "Schnatterente, Weibchen", feder: { kopf: .38, rumpf: 1.55 }, streu: .1,
+  schnabel: { ...ARTEN.schnatterente.schnabel, farbe: (t, h, z, ob) => { const f = weich(.50, .62, h + .05 * Math.sin(t * 26)) * (ob ? 1 : 0); return t > .94 && Math.abs(z) < .5 ? "#3a2f22" : M(M("#c07a34", "#b56f30", t), "#36342f", Math.max(f, ob && Math.sin(t * 61) * Math.sin(h * 37) > .8 ? .6 : 0)); } },
+  bein: { ...ARTEN.schnatterente.bein, farbe: "#c08a3a" },
+  fluegel: { ...ARTEN.schnatterente.fluegel, flanke: .2 },
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .03 > .72) {
+      const kappe = weich(.38, .85, ky + kx * .12), strich = linie([[-1.2, -.1], [-.7, .1], [-.2, .2], [.3, .17], [.9, 0]], kx, ky, .09, .9) * .75, kehle = weich(-.5, -.9, ky) * weich(-.3, .4, kx);
+      return { c: M(M(M("#a99c87", "#938571", w), "#c2b7a2", kehle), "#463b31", Math.max(kappe * .8, strich)), muster: ["#54473a", 1, .24 - .14 * kehle], b: .36 };
+    }
+    if (x < -15.5) return { c: "#c3b397", muster: ["#54432f", 1, .38] };
+    if (y < .2 && x < 6) return { c: "#d5cebf", muster: ["#8e7c66", 4, .12] };
+    if (v > .5) return { c: M("#3a2f27", "#493c31", w), saum: ["#a28b6c", .12] };
+    const f = weich(4, 9, x);
+    return { c: M("#584534", "#44362a", w), saum: [M("#b9a687", "#a08a6c", f), .17], muster: ["#ab9778", 5, .52], b: .5, l: 1.35 - .55 * f };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u" || g === "HS" || g === "HD") return ARTEN.schnatterente.schwinge(g, i, n, seite);
+    switch (g) {
+      case "AS": return n === 8 ? { c: "#eceae3", saum: ["#c9c2b4", .08] } : { c: (t) => t < .35 ? "#5d564f" : i > n * .52 ? "#e9e6df" : i > n * .35 ? "#2b2724" : "#6e665e" };
+      case "GD": return n === 9 ? { c: (t) => t > .84 ? "#2b2622" : "#75695e", saum: ["#a08e76", .1] } : { c: (t) => i > n * .45 && t > .55 ? "#2b2622" : "#6b6058", saum: ["#9c8b74", .1] };
+      case "ST": return { c: "#8b7a64", saum: ["#c9b999", .18] };
+      case "TF": return { c: "#4d4035", saum: ["#b39c7a", .12] };
+      case "SF": return { c: M("#3a2f27", "#4c3e32", i % 3 / 2), saum: ["#b99f79", .13] };
+      default: return { c: "#6b5f54", saum: ["#a08d74", .14] };
+    }
+  },
+});

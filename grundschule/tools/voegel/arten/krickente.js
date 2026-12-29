@@ -52,3 +52,30 @@
     },
   });
 }
+/* Weibchen: klein, graubraun geschuppt, Schnabel dunkel mit etwas Orange am Grund, heller Strich neben dem Schwanz, grüner Spiegel */
+art("krickente-w", {
+  ...ARTEN.krickente, name: "Krickente, Weibchen",
+  schnabel: { ...ARTEN.krickente.schnabel, farbe: (t, h, z, ob) => M(ob ? M("#4a4a48", "#34363a", t) : "#5b5048", "#a07048", weich(.42, .22, h) * weich(.55, .1, t) * .75) },
+  auge: { ...ARTEN.krickente.auge, ring: "#2a2018" }, feder: { kopf: .34, rumpf: 1.15 }, streu: .1,
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .03 > .72) {
+      const kappe = weich(.42, .85, ky + kx * .12), strich = linie([[-1.25, -.1], [-.7, .1], [-.2, .2], [.3, .17], [.95, -.04]], kx, ky, .10, .9), kehle = weich(-.55, -.95, ky) * weich(-.2, .5, kx);
+      return { c: M(M(M("#9a866d", "#826e58", w), "#b9a88c", kehle), "#3c3027", Math.max(kappe * .85, strich * .85)), muster: ["#4a3a2d", 1, .24 - .16 * kehle], b: .36 };
+    }
+    /* heller Längsstrich an der Schwanzseite */
+    if (linie([[-10.2, 5.1], [-13.6, 5.9]], x, y, .36) > .5 && v < .8) return { c: "#b9a985", l: .8 };
+    if (x < -10.4) return { c: "#a5937a", muster: ["#463729", 1, .38], l: .8 };
+    if (v > .5) return { c: M("#3a3028", "#4a3d32", w), saum: ["#94806a", .13], b: .5 };
+    if (y < .4 && x < 5) return { c: "#c9bfae", muster: ["#7d6b57", 4, .16] };
+    const brust = weich(3, 7, x);
+    return { c: M("#54453a", "#42362c", w), saum: [M("#ac9a80", "#9a8367", brust), .16], muster: ["#a08b70", 5, .48], l: 1.2 - .45 * brust };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u" || g === "AS" || g === "HS" || g === "HD" || g === "GD") return ARTEN.krickente.schwinge(g, i, n, seite);
+    if (g === "ST") return { c: "#6d5d4c", saum: ["#b8a78c", .14] };
+    if (g === "TF") return { c: "#40352b", saum: ["#a69277", .11] };
+    if (g === "SF") return { c: M("#362c24", "#463a2f", i % 3 / 2), saum: ["#a8947a", .12], muster: ["#7c6850", 5, .42] };
+    return { c: "#5f5247", saum: ["#93826c", .14] };
+  },
+});

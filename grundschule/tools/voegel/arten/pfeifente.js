@@ -46,3 +46,28 @@
     },
   });
 }
+/* Weibchen: rostbraun und wenig gemustert, runder graubrauner Kopf mit dunklem Augenfeld, kurzer blaugrauer Schnabel mit schwarzer Spitze, weißer Bauch */
+art("pfeifente-w", {
+  ...ARTEN.pfeifente, name: "Pfeifente, Weibchen", feder: { kopf: .38, rumpf: 1.55 }, streu: .1,
+  farbe(p) {
+    const { x, y, s, v, w } = p, kx = p.kx, ky = p.ky + (w * 7 % 1 - .5) * .13;
+    if (s + (w - .5) * .04 > .69) { const a = oval(.12, .16, .5, .34, kx, ky, .6), k = weich(.35, .8, ky); return { c: M(M(M("#7f6350", "#6b5242", w), "#947560", weich(-.4, -1.3, ky) * .6), "#3f2c23", Math.min(1, a * .75 + k * .5)), muster: ["#3e2b21", 4, .13], b: .36 }; }
+    if (x < -15.2 + (y - 4) * .1) return { c: v > .6 ? "#6a5a4c" : "#cfc6b6", muster: ["#4d3f33", 1, .4], l: .85 };
+    if (v > .55) return { c: M("#423529", "#53433a", w), saum: ["#8f7660", .12] };
+    if (y < .3 && x < 6) return { c: "#dcd7cc", b: .6 };
+    const f = weich(4, 8, x);
+    return { c: M(M("#7d5642", "#6a4737", w), M("#7d6150", "#6b5143", w), f), saum: [M("#9a7660", "#987a67", f), .12], b: .5, l: 1.2 - .4 * f };
+  },
+  schwinge(g, i, n, seite) {
+    if (seite === "u") return ARTEN.pfeifente.schwinge(g, i, n, seite);
+    switch (g) {
+      case "HS": case "HD": return ARTEN.pfeifente.schwinge(g, i, n, seite);
+      case "AS": return { c: (t) => t > .9 ? "#d2ccc0" : t < .5 ? "#5a524b" : "#33403a" };
+      case "GD": return { c: (t) => t > .86 ? "#e0dcd2" : "#726860" };
+      case "TF": return { c: "#2b2521", saum: ["#d2c8b6", .13] };
+      case "SF": return { c: M("#40332a", "#544338", i % 3 / 2), saum: ["#a98b70", .13] };
+      case "ST": return { c: i < 2 ? "#4a4039" : "#6b5f54", saum: ["#b9ad9b", .13] };
+      default: return { c: "#776a60", saum: ["#b8aa9a", .17] };
+    }
+  },
+});

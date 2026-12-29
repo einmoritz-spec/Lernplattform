@@ -1,0 +1,136 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+
+// Schema: Ladungstrennung beim Reiben (vorher neutral, nachher getrennt)
+const zeichenfeld = (x, y, liste) => liste.map((z2, i) => `<text x="${x + (i % 4) * 30}" y="${y + Math.floor(i / 4) * 22}" font-size="20" font-weight="700" text-anchor="middle" font-family="Inter, system-ui, sans-serif" fill="var(${z2 === '+' ? '--z-rot' : '--z-blau'})">${z2}</text>`).join('');
+const kiste = (x, y, name, l) => `<rect x="${x}" y="${y}" width="130" height="70" rx="10" fill="var(--hell)" stroke="var(--linie-stark)" stroke-width="2"/>${zeichenfeld(x + 20, y + 30, l)}<text x="${x + 65}" y="${y + 90}" font-size="14" text-anchor="middle" font-family="Inter, system-ui, sans-serif" fill="var(--text)">${name}</text>`;
+const trennung = `<svg viewBox="0 0 360 258" xmlns="http://www.w3.org/2000/svg"><text x="180" y="18" font-size="15" font-weight="700" text-anchor="middle" font-family="Inter, system-ui, sans-serif" fill="var(--text)">vor dem Reiben: beide neutral</text>${kiste(30, 28, 'Wolltuch', ['+', '−', '+', '−', '+', '−', '+', '−'])}${kiste(200, 28, 'Luftballon', ['+', '−', '+', '−', '+', '−', '+', '−'])}<text x="180" y="148" font-size="15" font-weight="700" text-anchor="middle" font-family="Inter, system-ui, sans-serif" fill="var(--text)">danach: Elektronen sind gewandert</text>${kiste(30, 158, 'positiv geladen', ['+', '−', '+', '−', '+', '', '+', ''])}${kiste(200, 158, 'negativ geladen', ['+', '−', '+', '−', '+', '−', '+', '−'])}<text x="265" y="223" font-size="20" font-weight="700" text-anchor="middle" font-family="Inter, system-ui, sans-serif" fill="var(--z-blau)">− −</text></svg>`;
+
+export default {
+  einstieg: 'Du ziehst im Winter den Pullover über den Kopf, es knistert, und deine Haare stehen ab. Manchmal bekommst du danach an der Türklinke einen kleinen Schlag. Beides hat mit elektrischer Ladung zu tun.',
+  abschnitte: [
+    { titel: 'Aufladen durch Reiben', teile: [
+      'Alle Stoffe bestehen aus Atomen. Im Kern eines Atoms sitzen positiv geladene **Protonen**, außen herum befinden sich negativ geladene **Elektronen**. Ein Körper mit gleich viel positiver wie negativer Ladung ist nach außen **neutral**.',
+      'Reibst du einen Luftballon an einem Wolltuch, wechseln Elektronen vom Tuch auf den Ballon. Der Ballon hat dann einen **Elektronenüberschuss** und ist negativ geladen. Dem Tuch fehlen Elektronen, es ist positiv geladen. Diesen Vorgang nennt man **Ladungstrennung**.',
+      { art: 'bild', svg: trennung, alt: 'Vor dem Reiben haben Tuch und Ballon gleich viele Plus- und Minuszeichen. Danach fehlen dem Tuch zwei Minuszeichen, der Ballon hat zwei mehr.', breit: 420 },
+      { art: 'merke', text: 'Beim Reiben entsteht keine Ladung. Vorhandene Ladung wird nur getrennt. In festen Körpern wandern dabei die Elektronen, die Protonen bleiben an ihrem Platz.' },
+      { art: 'tabelle', kopf: ['Körper', 'gerieben mit', 'Ladung des Körpers'], zeilen: [['Luftballon', 'Wolle oder Haare', 'negativ'], ['Kunststoffstab aus PVC', 'Wolle oder Fell', 'negativ'], ['Glasstab', 'Seide', 'positiv']] },
+      '**Gleichnamige** Ladungen (plus und plus, minus und minus) stoßen sich ab. **Ungleichnamige** Ladungen (plus und minus) ziehen sich an.',
+      'Ob ein Körper geladen ist, zeigt ein **Elektroskop**. Berührst du seine Metallplatte mit einem geladenen Stab, verteilt sich die Ladung auf die Metallteile. Gleichnamig geladene Teile stoßen sich ab, der Zeiger schlägt aus.',
+      { art: 'irrtum', falsch: 'Ein positiv geladener Körper hat zusätzliche Protonen bekommen.', richtig: 'Ihm fehlen Elektronen. Die Protonen sitzen fest in den Atomkernen.' },
+    ] },
+    { titel: 'Ladung messen: die Elementarladung', teile: [
+      'Die **elektrische Ladung** ist eine physikalische Größe. Ihr Formelzeichen ist $Q$, ihre Einheit das **Coulomb** (C).',
+      'Ladung lässt sich nicht beliebig fein teilen. Die kleinste frei vorkommende Menge heißt **Elementarladung** $e$. Ein Elektron trägt die Ladung $-e$, ein Proton $+e$.',
+      { art: 'formel', tex: 'e \\approx 1{,}602 \\cdot 10^{-19}\\,\\text{C}', groessen: [['e', 'Elementarladung', 'C']] },
+      'Die Ladung eines Körpers ist deshalb immer ein ganzzahliges Vielfaches von $e$. Hat er $N$ Elektronen zu viel oder zu wenig, gilt für den Betrag der Ladung:',
+      { art: 'formel', tex: 'Q = N \\cdot e', groessen: [['Q', 'Ladung', 'C'], ['N', 'Anzahl der überzähligen oder fehlenden Elektronen', ''], ['e', 'Elementarladung', 'C']] },
+      { art: 'beispiel', aufgabe: 'Ein geriebener Stab hat 20 Milliarden Elektronen zu viel. Wie groß ist seine Ladung?', schritte: ['20 Milliarden sind $N = 2 \\cdot 10^{10}$.', '$Q = N \\cdot e = 2 \\cdot 10^{10} \\cdot 1{,}6 \\cdot 10^{-19}\\,\\text{C} = 3{,}2 \\cdot 10^{-9}\\,\\text{C}$', 'Das sind 3,2 Nanocoulomb (nC). 1 nC ist der milliardste Teil eines Coulomb. Weil Elektronen zu viel sind, ist die Ladung negativ.'] },
+    ] },
+    { titel: 'Das elektrische Feld', teile: [
+      'Ein geladener Ballon zieht deine Haare an, ohne sie zu berühren. Im Raum um einen geladenen Körper besteht ein **elektrisches Feld**. In diesem Feld wirken Kräfte auf andere geladene Körper.',
+      'Das Feld selbst siehst du nicht. Nachweisen kannst du es durch seine Wirkung, zum Beispiel mit Grießkörnern, die auf Öl zwischen zwei geladenen Metallstücken schwimmen. Sie ordnen sich zu Ketten an.',
+      'Das Modell **Feldlinien** beschreibt das Feld:',
+      { art: 'liste', punkte: ['Feldlinien zeigen an jeder Stelle die Richtung der Kraft auf einen positiv geladenen kleinen Körper, die **Probeladung**.', 'Sie beginnen bei positiver Ladung und enden bei negativer Ladung.', 'Sie kreuzen sich nie.', 'Wo sie dicht liegen, ist das Feld stark.'] },
+      'Zwei parallele Metallplatten, die entgegengesetzt geladen sind, heißen **Plattenkondensator**. Zwischen den Platten verlaufen die Feldlinien parallel und in gleichen Abständen. Dort ist das Feld überall gleich stark und gleich gerichtet, man nennt es **homogen**. Am Rand biegen sich die Linien nach außen.',
+      { art: 'modul', laden: () => import('../module/ladung-feld.js'), titel: 'Felder untersuchen', text: 'Ziehe die Probeladung durch das Feld. Wie ändert sich die Kraft zwischen den Platten, wie neben einer Kugel? Stelle dann die Probeladung auf negativ.' },
+      'Auch neutrale Körper werden angezogen. In einem Metall verschiebt das Feld die Elektronen, so dass die nahe Seite ungleichnamig geladen ist. Das heißt **Influenz**. In Isolatoren wie Papier verschieben sich die Ladungen nur ein winziges Stück innerhalb der Teilchen. Weil die ungleichnamige Ladung näher ist, überwiegt die Anziehung.',
+      { art: 'tabelle', titel: 'Elektrisches und magnetisches Feld', kopf: ['', 'Elektrisches Feld', 'Magnetfeld'], zeilen: [['entsteht um', 'geladene Körper', 'Magnete und stromführende Leiter'], ['Kraft auf', 'geladene Körper, auch Anziehung neutraler Körper', 'Magnete, Eisen, stromführende Leiter'], ['Feldlinien', 'von plus nach minus', 'außerhalb des Magneten vom Nordpol zum Südpol, in sich geschlossen'], ['Pole oder Ladungen', 'plus und minus kann man trennen', 'Nord- und Südpol gibt es nur gemeinsam'], ['gemeinsam', 'Wirkung ohne Berührung, Feldlinienmodell, gleiches stößt sich ab, ungleiches zieht sich an', 'ebenso']] },
+    ] },
+    { titel: 'Entladung und Blitz', teile: [
+      'Getrennte Ladungen gleichen sich aus, sobald sie können. Dabei fließen Ladungen, kurz: es fließt ein **Entladestrom**. Der Schlag an der Türklinke ist so ein Entladestrom. Du hast dich beim Gehen aufgeladen, und kurz vor der Berührung springt ein Funke über.',
+      'In einer Gewitterwolke reiben und stoßen Eisteilchen aneinander, und Aufwinde tragen die Ladungen auseinander. Meist sammelt sich unten in der Wolke negative und oben positive Ladung. Wird die Spannung groß genug, leitet die Luft, und der **Blitz** entlädt die Wolke zur Erde oder innerhalb der Wolke. Die Luft wird dabei so heiß, dass sie sich schlagartig ausdehnt. Das hörst du als Donner.',
+      { art: 'tabelle', titel: 'Größenordnungen', kopf: ['Vorgang', 'Spannung', 'Stromstärke'], zeilen: [['Schlag an der Türklinke', 'einige tausend Volt', 'kurz, winzige Ladungsmenge'], ['Blitz', 'viele Millionen Volt', 'einige zehntausend Ampere'], ['zum Vergleich: Batterie', '1,5 V', 'meist unter 1 A'], ['zum Vergleich: Steckdose', '230 V', 'bis 16 A']] },
+      'Der Schlag an der Klinke ist trotz der hohen Spannung harmlos, weil nur sehr wenig Ladung fließt. Beim Blitz ist das anders, er ist lebensgefährlich.',
+      { art: 'merke', titel: 'Bei Gewitter', text: 'Geh in ein Haus oder in ein Auto mit geschlossenem Metalldach. Meide einzelne Bäume, freie Flächen, Hügel und Gewässer. Ein Blitzableiter führt den Entladestrom außen am Haus in die Erde.' },
+    ] },
+  ],
+  versuche: [
+    { titel: 'Luftballons laden', frage: 'Wann stoßen sich geladene Körper ab, wann ziehen sie sich an?',
+      material: ['zwei Luftballons', 'zwei Fäden, je etwa 50 cm', 'Wolltuch oder Wollpullover', 'kleine Papierschnipsel'],
+      sicherheit: 'Wer eine Latexallergie hat, fasst die Ballons nicht an.',
+      schritte: ['Puste die Ballons auf, verknote sie und hänge sie an den Fäden nebeneinander auf.', 'Reibe beide Ballons kräftig mit dem Wolltuch und lass sie los.', 'Halte das Wolltuch zwischen die Ballons.', 'Halte einen geriebenen Ballon dicht über die Papierschnipsel.'],
+      beobachtung: 'Die geriebenen Ballons hängen auseinander. Zum Wolltuch bewegen sie sich hin. Einige Schnipsel springen an den Ballon, manche fallen nach kurzer Zeit wieder ab. Bei feuchter Luft klappt alles schlechter.',
+      auswertung: ['Beide Ballons sind negativ geladen und stoßen sich ab. Das Tuch ist positiv geladen und zieht sie an. Die Schnipsel sind neutral und werden trotzdem angezogen, weil sich ihre Ladungen ein wenig verschieben.'] },
+    { titel: 'Ein Elektroskop aus dem Marmeladenglas', frage: 'Wie kann man Ladung nachweisen?',
+      material: ['leeres, trockenes Glas', 'Pappdeckel', 'aufgebogene Büroklammer aus blankem Metall', 'zwei schmale Streifen dünne Alufolie, je etwa 3 cm lang', 'Kugel aus Alufolie', 'Kunststofflineal und Wolltuch'],
+      schritte: ['Stecke den Draht durch die Mitte des Pappdeckels und setze oben die Alukugel auf.', 'Biege den Draht unten zu einem Haken und hänge beide Folienstreifen daran, so dass sie sich berühren.', 'Setze den Deckel auf das Glas.', 'Reibe das Lineal mit dem Tuch und streiche damit über die Kugel.', 'Berühre danach die Kugel mit dem Finger.'],
+      beobachtung: 'Die Folienstreifen spreizen sich. Berührst du die Kugel, fallen sie zusammen. Sehr dünne Folie bewegt sich deutlicher als dicke.',
+      auswertung: ['Die Ladung verteilt sich über Kugel und Draht auf beide Streifen. Sie sind gleichnamig geladen und stoßen sich ab. Über deinen Finger fließt die Ladung ab, das Elektroskop ist wieder neutral.'] },
+  ],
+  merken: [
+    { titel: 'Zwei Arten von Ladung', text: 'Es gibt positive und negative Ladung. Gleichnamige stoßen sich ab, ungleichnamige ziehen sich an.' },
+    { titel: 'Ladungstrennung', text: 'Beim Aufladen wandern Elektronen. Elektronenüberschuss heißt negativ, Elektronenmangel heißt positiv geladen.' },
+    { titel: 'Elementarladung', text: 'Ladung $Q$ in Coulomb. Jede Ladung ist ein Vielfaches von $e \\approx 1{,}6 \\cdot 10^{-19}\\,\\text{C}$: $Q = N \\cdot e$.' },
+    { titel: 'Elektrisches Feld', text: 'Um geladene Körper besteht ein Feld, in dem Kräfte auf Ladungen wirken. Feldlinien verlaufen von plus nach minus. Im Plattenkondensator ist das Feld homogen.' },
+    { titel: 'Entladung', text: 'Beim Ladungsausgleich fließt ein Entladestrom. Der Blitz ist eine sehr große Entladung.' },
+  ],
+  uebungen: [
+    { id: 'aufladen', titel: 'Aufladen und Entladen', text: 'Ladungen, Kräfte, Blitz',
+      leicht: [
+        { frage: 'Zwei negativ geladene Ballons hängen nebeneinander. Was passiert?', richtig: 'Sie stoßen sich ab.', falsch: ['Sie ziehen sich an.', 'Nichts, nur plus und minus wirken aufeinander.'] },
+        { frage: 'Welche Teilchen wechseln beim Reiben von einem Körper auf den anderen?', richtig: 'Elektronen', falsch: ['Protonen', 'ganze Atomkerne'], warum: { Protonen: 'Protonen sitzen fest im Atomkern.' } },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Hat ein Körper Elektronen zu viel, ist er {negativ} geladen. Fehlen ihm Elektronen, ist er {positiv} geladen. Bei gleich viel Plus und Minus ist er {neutral}.', dazu: ['magnetisch', 'leer'] },
+        { art: 'sortieren', frage: 'Ziehen sich die Ladungen an oder stoßen sie sich ab?', gruppen: { 'Anziehung': ['plus und minus', 'minus und plus'], 'Abstoßung': ['plus und plus', 'minus und minus'] } },
+        { frage: 'Womit kannst du nachweisen, ob ein Körper geladen ist?', richtig: 'mit einem Elektroskop', falsch: ['mit einem Thermometer', 'mit einem Kompass allein'] },
+        { frage: 'Was ist ein Blitz?', richtig: 'eine sehr große elektrische Entladung', falsch: ['brennende Luft ohne elektrischen Strom', 'Sonnenlicht, das in der Wolke gespiegelt wird'] },
+      ],
+      mittel: [
+        { frage: 'Ein Glasstab wird mit Seide gerieben und ist danach positiv geladen. Wie ist die Seide geladen?', richtig: 'negativ', falsch: ['positiv', 'Sie bleibt neutral.'], erkl: 'Die Elektronen, die dem Glas fehlen, sitzen jetzt auf der Seide.' },
+        { art: 'reihenfolge', frage: 'Ordne, was beim Schlag an der Türklinke passiert.', folge: ['Du gehst mit Kunststoffsohlen über den Teppich.', 'Ladungen werden getrennt, dein Körper lädt sich auf.', 'Deine Hand nähert sich der Metallklinke.', 'Ein Funke springt über, die Ladung fließt ab.'] },
+        { art: 'offen', frage: 'Ein geriebener Ballon bleibt an der Zimmerwand hängen, obwohl die Wand neutral ist. Erkläre das.', muster: 'Der Ballon ist negativ geladen. In der Wand verschieben sich die Ladungen ein wenig: Die positiven Anteile liegen dem Ballon näher als die negativen. Weil die Anziehung über die kürzere Entfernung stärker ist als die Abstoßung, haftet der Ballon.', punkte: ['Ballon ist geladen', 'Ladungen in der Wand verschieben sich', 'nähere ungleichnamige Ladung, Anziehung überwiegt'] },
+        { frage: 'Warum ist man bei Gewitter in einem Auto mit Metalldach gut geschützt?', richtig: 'Der Entladestrom fließt außen durch das Metall zur Erde.', falsch: ['Die Gummireifen halten den Blitz fern.', 'Metall wird nie vom Blitz getroffen.'], warum: { 'Die Gummireifen halten den Blitz fern.': 'Ein Blitz hat Hunderte Meter Luft überwunden, ein paar Zentimeter Gummi halten ihn nicht auf.' } },
+        { frage: 'Bei welcher Luft halten Ladungen auf einem Ballon am längsten?', richtig: 'bei trockener Luft', falsch: ['bei feuchter Luft', 'Die Feuchte spielt keine Rolle.'], erkl: 'Bei Feuchtigkeit fließt die Ladung über die Oberflächen schneller ab.' },
+        { frage: 'Welche Größenordnung hat die Stromstärke in einem Blitz?', richtig: 'einige zehntausend Ampere', falsch: ['einige Milliampere', 'etwa 16 Ampere wie im Haushalt'] },
+      ],
+      schwer: [
+        { art: 'offen', frage: 'Tankwagen werden vor dem Abfüllen von Benzin mit einem Kabel geerdet. Begründe.', muster: 'Beim Fahren und beim Fließen des Benzins können sich Ladungen trennen. Ein Entladefunke könnte Benzindämpfe entzünden. Über das Erdungskabel fließt die Ladung ab, bevor ein Funke entstehen kann.', punkte: ['Ladungstrennung durch Reibung oder Strömen', 'Funke kann Dämpfe entzünden', 'Erdung leitet die Ladung ab'] },
+        { frage: 'Ein negativ geladener Stab nähert sich der Kugel eines neutralen Elektroskops, ohne sie zu berühren. Der Zeiger schlägt aus. Warum?', richtig: 'Elektronen werden von der Kugel weg in den Zeiger gedrängt.', falsch: ['Elektronen springen vom Stab auf die Kugel.', 'Protonen wandern in den Zeiger.'], warum: { 'Elektronen springen vom Stab auf die Kugel.': 'Dann müsste der Ausschlag bleiben, wenn du den Stab wegnimmst. Er geht aber zurück.' } },
+        { frage: 'Ein geladenes Elektroskop zeigt einen Ausschlag. Du näherst einen Körper mit gleichnamiger Ladung, ohne ihn zu berühren. Was passiert mit dem Ausschlag?', richtig: 'Er wird größer.', falsch: ['Er wird kleiner.', 'Er ändert sich nicht.'], erkl: 'Gleichnamige Ladung wird in den Zeiger gedrängt, die Abstoßung dort wächst.' },
+        { art: 'offen', frage: 'Warum ist der Funke an der Türklinke harmlos, obwohl dabei einige tausend Volt auftreten können?', muster: 'Es ist nur sehr wenig Ladung getrennt. Sie fließt in sehr kurzer Zeit ab, danach ist die Spannung weg. Eine Steckdose kann dagegen dauerhaft Strom liefern.', punkte: ['nur winzige Ladungsmenge', 'Entladung dauert nur sehr kurz', 'keine Quelle liefert Ladung nach'] },
+        { frage: 'Zwischen Blitz und Donner vergehen 6 Sekunden. Schall legt in Luft etwa 340 m in der Sekunde zurück. Wie weit ist der Blitz ungefähr entfernt?', richtig: 'etwa 2 km', falsch: ['etwa 6 km', 'etwa 340 m'], weg: ['$6\\,\\text{s} \\cdot 340\\,\\tfrac{\\text{m}}{\\text{s}} = 2040\\,\\text{m}$', 'Das sind etwa 2 km. Du bist noch in Gefahr.'] },
+        { art: 'sortieren', frage: 'Was schützt bei Gewitter, was nicht?', gruppen: { 'schützt': ['Haus mit Blitzableiter', 'Auto mit Metalldach'], 'gefährlich': ['einzeln stehende Eiche', 'Baden im See', 'Regenschirm auf freiem Feld'] } },
+      ] },
+    { id: 'feld', titel: 'Elektrisches Feld', text: 'Feldlinien und Kräfte',
+      leicht: [
+        { frage: 'Von wo nach wo zeigen elektrische Feldlinien?', richtig: 'von plus nach minus', falsch: ['von minus nach plus', 'vom Nordpol zum Südpol'] },
+        { frage: 'Woran erkennst du im Feldlinienbild ein starkes Feld?', richtig: 'Die Linien liegen dicht.', falsch: ['Die Linien sind besonders lang.', 'Die Linien kreuzen sich.'] },
+        { frage: 'Wie verlaufen die Feldlinien in der Mitte eines Plattenkondensators?', richtig: 'parallel und in gleichen Abständen', falsch: ['kreisförmig um die Mitte', 'von beiden Platten zur Mitte hin'] },
+        { art: 'luecken', frage: 'Setze die Wörter ein.', text: 'Um einen geladenen Körper besteht ein elektrisches {Feld}. Feldlinien sind ein {Modell}. Im Plattenkondensator ist das Feld {homogen}.', dazu: ['magnetisch', 'Gegenstand'] },
+        { frage: 'Womit macht man die Struktur eines elektrischen Feldes sichtbar?', richtig: 'mit Grießkörnern auf Öl', falsch: ['mit Eisenspänen allein durch ihre Magnetisierung', 'mit einer Lupe'] },
+        { frage: 'Eine positive Probeladung liegt neben einer positiv geladenen Kugel. Wohin zeigt die Kraft auf sie?', richtig: 'von der Kugel weg', falsch: ['zur Kugel hin', 'im Kreis um die Kugel'] },
+      ],
+      mittel: [
+        { frage: 'Eine negative Probeladung liegt zwischen den Platten eines Kondensators. Die obere Platte ist positiv. Wohin wird sie gezogen?', richtig: 'nach oben', falsch: ['nach unten', 'Sie bleibt liegen.'], erkl: 'Auf negative Ladung wirkt die Kraft gegen die Feldlinienrichtung.' },
+        { frage: 'Du verschiebst eine Probeladung im Inneren eines Plattenkondensators von der positiven Platte bis kurz vor die negative. Wie ändert sich die Kraft?', richtig: 'Sie bleibt gleich groß.', falsch: ['Sie wird immer kleiner.', 'Sie wechselt in der Mitte die Richtung.'], warum: { 'Sie wird immer kleiner.': 'Die positive Platte ist zwar weiter weg, die negative dafür näher. Die Feldlinien bleiben gleich dicht.' } },
+        { art: 'sortieren', frage: 'Elektrisches Feld oder Magnetfeld?', gruppen: { 'elektrisches Feld': ['Linien von plus nach minus', 'um einen geriebenen Stab'], 'Magnetfeld': ['Kompassnadel richtet sich aus', 'um einen Draht, in dem Strom fließt', 'Nord- und Südpol immer gemeinsam'] } },
+        { frage: 'Warum können sich zwei Feldlinien nicht kreuzen?', richtig: 'Die Kraft hat an jeder Stelle nur eine Richtung.', falsch: ['Die Ladungen lassen das nicht zu, weil sie sich abstoßen.', 'Weil man sie mit dem Lineal zeichnet.'] },
+        { frage: 'Welche Aussagen über Feldlinien stimmen?', richtig: ['Sie sind ein Modell.', 'Sie zeigen die Kraftrichtung auf eine positive Probeladung.'], falsch: ['Sie sind dünne Fäden, die man anfassen kann.', 'Zwischen zwei Feldlinien gibt es kein Feld.'] },
+        { art: 'offen', frage: 'Nenne zwei Gemeinsamkeiten und zwei Unterschiede von elektrischem und magnetischem Feld.', muster: 'Gemeinsam: Beide wirken ohne Berührung und werden mit Feldlinien beschrieben. Unterschiede: Das elektrische Feld entsteht um Ladungen, das Magnetfeld um Magnete und Ströme. Plus und minus kann man trennen, Nord- und Südpol nicht.', punkte: ['Wirkung ohne Berührung oder Feldlinienmodell', 'zweite Gemeinsamkeit, etwa Anziehung und Abstoßung', 'verschiedene Ursachen', 'Ladungen trennbar, Pole nicht'] },
+      ],
+      schwer: [
+        { art: 'offen', frage: 'Beschreibe, wie die Feldlinien zwischen einer positiven und einer negativen Kugel verlaufen, und begründe die Richtung.', muster: 'Die Linien beginnen auf der positiven Kugel und laufen in Bögen zur negativen. Zwischen den Kugeln liegen sie dicht. Eine positive Probeladung wird von der positiven Kugel abgestoßen und von der negativen angezogen, deshalb zeigt die Richtung von plus nach minus.', punkte: ['von plus nach minus', 'gebogene Linien, dazwischen dicht', 'Begründung mit der Kraft auf eine positive Probeladung'] },
+        { frage: 'Genau in der Mitte zwischen zwei gleich großen positiven Ladungen liegt eine Probeladung. Welche Kraft wirkt auf sie?', richtig: 'keine, die beiden Kräfte heben sich auf', falsch: ['die doppelte Kraft zur einen Seite', 'eine Kraft von beiden weg entlang der Verbindungslinie'] },
+        { frage: 'Staubfilter in Schornsteinen laden Staubteilchen negativ auf und führen sie an geladenen Platten vorbei. Wie müssen die Sammelplatten geladen sein?', richtig: 'positiv', falsch: ['negativ', 'Das ist egal.'] },
+        { frage: 'Eine negativ geladene Kugel hängt an einem Faden zwischen den senkrecht stehenden Platten eines Kondensators. Links ist plus, rechts minus. Wie hängt sie?', richtig: 'nach links ausgelenkt', falsch: ['nach rechts ausgelenkt', 'senkrecht nach unten'] },
+        { art: 'offen', frage: 'Eine negativ geladene Kugel hängt an einem Faden zwischen den Platten eines Kondensators und berührt die positive Platte. Beschreibe, was danach geschieht.', muster: 'Sie gibt Elektronen ab und wird positiv geladen. Nun stößt die positive Platte sie ab und die negative zieht sie an. Dort nimmt sie Elektronen auf, wird wieder negativ und pendelt zurück. So transportiert sie Ladung hin und her.', punkte: ['Ladung der Kugel wechselt', 'Abstoßung und Anziehung', 'sie pendelt und transportiert Ladung'] },
+        { art: 'reihenfolge', frage: 'Ein Stück neutrales Metall wird von einem positiven Stab angezogen. Ordne die Schritte.', folge: ['Der positive Stab kommt in die Nähe.', 'Elektronen im Metall wandern zur Seite des Stabs.', 'Die nahe Seite ist negativ, die ferne positiv.', 'Die Anziehung auf die nahe Seite überwiegt.'] },
+      ] },
+    { id: 'elementar', titel: 'Elementarladung', text: 'Ladungen zählen und berechnen',
+      leicht: [
+        () => { const p = z.ganz(20, 90) * 100, d = z.ganz(1, 9) * 10, neg = z.aus([true, false]); const n = neg ? p + d : p - d; return { art: 'zahl', frage: `Ein winziges Staubkorn enthält ${de(p)} Protonen und ${de(n)} Elektronen. Wie viele Elementarladungen beträgt seine Ladung? Gib den Betrag an.`, wert: d, einheit: '', tol: 0.001, fallen: [{ wert: p + n, hinweis: 'Plus und Minus heben sich auf. Bilde die Differenz, nicht die Summe.' }], weg: [`Überzählig: $|${p} - ${n}| = ${d}$ Ladungen`, `Das Korn ist ${neg ? 'negativ' : 'positiv'} geladen, Betrag $${d} \\cdot e$.`] }; },
+        { frage: 'Welche Ladung trägt ein Elektron?', richtig: '$-e$', falsch: ['$+e$', '$-1\\,\\text{C}$'] },
+        { frage: 'In welcher Einheit wird die elektrische Ladung gemessen?', richtig: 'Coulomb', falsch: ['Volt', 'Ampere'] },
+        { frage: 'Kann ein Körper die Ladung von zweieinhalb Elementarladungen tragen?', richtig: 'Nein, nur ganzzahlige Vielfache von $e$.', falsch: ['Ja, jede Ladung ist möglich.', 'Ja, wenn er groß genug ist.'] },
+      ],
+      mittel: [
+        () => { const k = z.ganz(2, 30); return { art: 'zahl', frage: `Ein Stab hat $${k} \\cdot 10^{10}$ Elektronen zu viel. Wie groß ist der Betrag seiner Ladung in Nanocoulomb? Rechne mit $e = 1{,}6 \\cdot 10^{-19}\\,\\text{C}$.`, gegeben: [['N', `$${k} \\cdot 10^{10}$`], ['e', '$1{,}6 \\cdot 10^{-19}$ C']], sym: 'Q', wert: k * 1.6, einheit: 'nC', st: 1, fallen: [{ wert: k / 1.6, hinweis: 'Multipliziere mit e, teile nicht durch e.' }], weg: [`$Q = N \\cdot e = ${k} \\cdot 10^{10} \\cdot 1{,}6 \\cdot 10^{-19}\\,\\text{C}$`, `$Q = ${tz(k * 1.6, 1)} \\cdot 10^{-9}\\,\\text{C} = ${tz(k * 1.6, 1)}\\,\\text{nC}$`] }; },
+        { frage: 'Was bedeutet $Q = -3{,}2 \\cdot 10^{-19}\\,\\text{C}$?', richtig: 'Der Körper hat zwei Elektronen zu viel.', falsch: ['Dem Körper fehlen zwei Elektronen.', 'Der Körper hat ein halbes Elektron zu viel.'] },
+        { frage: 'Zwei gleiche Metallkugeln, eine mit $+6\\,\\text{nC}$, eine mit $-2\\,\\text{nC}$, berühren sich kurz. Welche Ladung hat danach jede?', richtig: '$+2\\,\\text{nC}$', falsch: ['$+4\\,\\text{nC}$', '$0\\,\\text{nC}$'], weg: ['Gesamtladung: $+6\\,\\text{nC} - 2\\,\\text{nC} = +4\\,\\text{nC}$', 'Gleiche Kugeln teilen sie gleich auf: je $+2\\,\\text{nC}$.'] },
+      ],
+      schwer: [
+        () => { const k = z.ganz(2, 25); return { art: 'zahl', frage: `Ein Luftballon trägt die Ladung $-${tz(k * 1.6, 1)}\\,\\text{nC}$. Wie viele Milliarden Elektronen hat er zu viel? Rechne mit $e = 1{,}6 \\cdot 10^{-19}\\,\\text{C}$.`, gegeben: [['Q', `${de(k * 1.6, 1)} nC (Betrag)`], ['e', '$1{,}6 \\cdot 10^{-19}$ C']], sym: 'N', wert: k * 10, einheit: 'Milliarden', fallen: [{ wert: k * 1.6 * 1.6, hinweis: 'Stelle um: N = Q : e.' }, { wert: k, hinweis: 'Achte auf die Zehnerpotenzen. 10 hoch 10 sind 10 Milliarden.' }], weg: [`$N = \\dfrac{Q}{e} = \\dfrac{${tz(k * 1.6, 1)} \\cdot 10^{-9}\\,\\text{C}}{1{,}6 \\cdot 10^{-19}\\,\\text{C}}$`, `$N = ${k} \\cdot 10^{10}$, das sind ${k * 10} Milliarden.`] }; },
+        { frage: 'Wie viele Elektronen ergeben zusammen den Betrag 1 C?', richtig: 'etwa $6{,}2 \\cdot 10^{18}$', falsch: ['etwa $1{,}6 \\cdot 10^{-19}$', 'etwa $1{,}6 \\cdot 10^{19}$'], weg: ['$N = 1\\,\\text{C} : (1{,}6 \\cdot 10^{-19}\\,\\text{C}) \\approx 6{,}2 \\cdot 10^{18}$'] },
+        { art: 'offen', frage: 'Ein geriebener Stab trägt einige Nanocoulomb. Erkläre, warum man beim Rechnen nicht merkt, dass Ladung nur in Portionen vorkommt.', muster: 'Schon 1 nC besteht aus etwa 6 Milliarden Elementarladungen. Ein einzelnes Elektron mehr oder weniger ändert die Ladung so wenig, dass man es nicht messen kann.', punkte: ['1 nC sind Milliarden von Elektronen', 'ein Elektron ist im Vergleich winzig'] },
+      ] },
+  ],
+};
