@@ -4,7 +4,9 @@
 window.Szene = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, tiere: true, spiel: true, ort: "", aus: [] };          // Einstellungen
+const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, tiere: true, spiel: true, ort: "", aus: [], menge: 3 };          // Einstellungen
+/* Regler „Wie viele Tiere?“ 1 bis 5, 3 = gewöhnlich. zahl: Faktor für die Höchstzahl zugleich, oft: Faktor für die Wahrscheinlichkeit je Zeitfenster, dauer: Länge eines Fensters in s (bis 3 mindestens 15 Minuten derselbe Besuch, darüber wechselt es schneller), neues: Faktor für Begegnungen */
+const viel = () => { const i = Math.min(5, Math.max(1, E.menge || 3)) - 1; return { menge: i + 1, zahl: [.4, .7, 1, 1.5, 2.1][i], oft: [.45, .75, 1, 1.25, 1.5][i], dauer: [1200, 1200, 1200, 900, 600][i], neues: [.3, .6, 1, 1.4, 2][i] }; };
 let uhr = null;                                                                     // gestellte Zeit (Tests), sonst die echte
 const jetzt = () => uhr ? new Date(uhr) : new Date();
 const { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, himmelBei, masseSeite, held, randbaeume } = SzGrund, ton = SzGrund.ton, rand = SzGrund.rand;   // Farben, Licht, Lage: szene-grund.js
@@ -406,5 +408,5 @@ const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return
 SzGrund.geladen();
 /* Schneedecke eines Elements für das Heranzoomen: Höhe je 2 px, geglättet wie gezeichnet */
 const decke = e => { const k = kappen.find(k => k.el === e); if (!k || k.jahr !== "winter") return null; const h = i => k.h[klemm(i, 0, k.n - 1)]; return { h: k.h.map((_, i) => (h(i - 2) + 3 * h(i - 1) + 4 * h(i) + 3 * h(i + 1) + h(i + 2)) / 12), ton: schneeTon() }; };
-return { E, decke, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+return { E, viel, decke, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();
