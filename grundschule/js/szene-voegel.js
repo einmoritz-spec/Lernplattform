@@ -583,6 +583,8 @@ function uhr(t, B) { const j = Szene.jetzt().getTime(); if (j !== basis) { basis
 function bauen(s) {
   if (!an || !Szene.E.voegel) return; st = s; index(); einteilen(); const d = s.d, k = [s.breit, s.hoch, s.wl, s.ort, s.jahr, tag(+d)].join(); pfaehleBauen(); if (k !== key) { key = k; besuche.clear(); begegnung?.leeren(); aktive = []; } if (k + st.h.licht.map(v => v.toFixed(2)) !== bauen.a) { bauen.a = k + st.h.licht.map(v => v.toFixed(2)); astBauen(d); }
 }
+/* Alle Bilder da, die gerade gebraucht werden? (szene.js blendet erst dann ein) */
+const geladen = () => !an || !Szene.E.voegel || !holt || !!IDX && !!bild.ab && aktive.every(m => !m.b?.img || m.b.da);
 function bild(c, dt, t, s, B) {
   sicht = []; if (!Szene.E.voegel || !st) return; st = s; einteilen(); T = uhr(t, B); zuletzt = performance.now(); bild.ab ||= zuletzt; const ein = klemm((zuletzt - bild.ab) / 700), deko = () => { c.save(); c.globalAlpha = ein; maleAst(c); c.globalAlpha = ein; malePfaehle(c); c.restore(); }; if (!IDX || st.wald && window.SzTiere && !SzTiere.bereit()) return deko();   // im Wald zählen die Säugetiere mit, sie stehen zuerst fest
   aktive = []; const l = [];
@@ -617,5 +619,5 @@ async function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etw
 const stoerer = [(a, b) => st?.wald && Szene.E.tiere && window.SzTiere?.stoert(a, b) || []], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, rundenhoehe, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
-return { ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
+return { geladen, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
 })();

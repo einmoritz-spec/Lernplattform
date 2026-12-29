@@ -38,5 +38,5 @@
   const spaeter = () => { if (geplant) return; geplant = requestAnimationFrame(() => { geplant = 0; packen(r); }); };
   addEventListener("resize", spaeter); document.fonts?.ready.then(spaeter);
   /* Raster beobachten: neu anordnen, sobald sich Inhalte ändern (Stile zählen nicht, daher keine Schleife) */
-  window.StartRaster = { an(el) { mo?.disconnect(); r = el; mo = new MutationObserver(spaeter); mo.observe(el, { childList: true, subtree: true }); spaeter(); }, neu: spaeter };
+  window.StartRaster = { an(el) { mo?.disconnect(); r = el; mo = new MutationObserver(spaeter); mo.observe(el, { childList: true, subtree: true }); packen(r); }, neu: spaeter };
 })();
