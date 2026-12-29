@@ -2,7 +2,7 @@
 const bd = (c, x = {}) => ({ c, band: 1, ...x });
 module.exports = {
   id: "zaunkoenig", name: "Zaunkönig", laenge_cm: 9.5, sparen: 1.35, farbtreue: 0,
-  schwanz: { winkel: 0 },
+  gestalt: { ruecken: 0, kehle: 0 }, schwanz: { winkel: 0 },
   schnabel: { oben: [52, 38, 32], unten: [196, 160, 126], rand: [146, 112, 84], spitze: [98, 72, 56] },
   auge: { iris: [42, 30, 22], ring: [48, 42, 38] },
   farben: {

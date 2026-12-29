@@ -24,6 +24,8 @@ Zahlen sind relativ zum Zaunkönig (1 = gleich), Farben sRGB 0 bis 255. Die Farb
 | `gestalt.kopf`, `hals`, `nacken` | Kopfgröße, Verschiebung [vor, hoch], Fülle im Nacken |
 | `gestalt.scheitel`, `stirn`, `haube`, `haubeauf` | Kopfform, Länge und Steilheit der Haube |
 | `gestalt.bein`, `beindicke`, `zehe`, `kralle` | Beinlänge, Dicke, Hinterzehe, Hinterkralle |
+| `gestalt.ruecken` | 0 bis 1.2, füllt die Senke zwischen Schultern und Bürzel (üblich .7) |
+| `gestalt.kehle` | 0 bis 1.3, füllt die Kerbe zwischen Kinn und Brust (üblich .7) |
 | `gestalt.borsten` | 0 bis 1, Federn über dem Schnabelgrund (Rabenvögel) |
 | `beinfedern: [rgb]` | befiederte Beine (Mehlschwalbe) |
 | `kahl: { r, c }` | nackte Haut am Schnabelgrund, Umkreis und Farbe (Saatkrähe) |
