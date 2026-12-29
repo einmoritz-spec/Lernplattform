@@ -562,6 +562,10 @@
   "musik": {
    "form": "k",
    "pruef": "op"
+  },
+  "englisch": {
+   "form": "k",
+   "pruef": "op"
   }
  },
  "satzform": {
@@ -619,6 +623,10 @@
    "musik": [
     "th/musik",
     "8"
+   ],
+   "englisch": [
+    "th/englisch",
+    "5"
    ]
   }
  },
@@ -1336,7 +1344,8 @@
     "deutsch": "Die Schülerinnen und Schüler",
     "schulgarten": "Die Schülerinnen und Schüler",
     "werken": "Die Schülerinnen und Schüler",
-    "musik": "Die Schülerinnen und Schüler"
+    "musik": "Die Schülerinnen und Schüler",
+    "englisch": "Die Schülerinnen und Schüler"
    }
   },
   "komponenten": {

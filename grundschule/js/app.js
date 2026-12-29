@@ -399,7 +399,10 @@ async function zeigeThema(fach, id) {
   /* Heftbeiträge stehen nur im Reiter „Zeitschriften“; Ideen im Text, die einen davon beschreiben, kommen dort dazu */
   const heftListe = Z.zsThema[id] || [], heftIdeen = new Map(), nIdeen = heftListe.filter(a => a.art === "Unterrichtsidee").length;
   const ideenVerweis = nIdeen ? `<button class="th-verweis" data-heftideen>${nIdeen === 1 ? "Eine Unterrichtsidee" : nIdeen + " Unterrichtsideen"} aus Zeitschriften${ICON.rechts}</button>` : "";
+  /* Thema angelegt, aber noch ohne Inhalt: nur der Lehrplanbezug, keine leeren Reiter */
+  const ohneInhalt = !abschnitte.length && !aufgaben.length && !t.werkzeuge.length && !heftListe.length && !medien.length && !druckmat.some(m => m.orte.includes(druckOrt));
   for (const key of ABSCHNITT_REIHE) {
+    if (ohneInhalt && ["beispiel", "blaetter", "aufgaben"].includes(key)) continue;
     if (key === "mediathek") { if (medien.length) teile.push({ key, name: Mediathek.titel(medien), html: '<div id="medPlatz"></div>' }); continue; }   // Bilder, Klexikon, Tiere, Wortschatz … (js/mediathek.js)
     if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
     if (key === "blaetter") { teile.push({ key, html: `<div id="themaBlaetter" class="tb-warten"></div>` }); continue; }
