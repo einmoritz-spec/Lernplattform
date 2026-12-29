@@ -9,7 +9,7 @@ module.exports = {
   id: "gartenrotschwanz", name: "Gartenrotschwanz", laenge_cm: 14,
   gestalt: { rumpf: [.92, .84, .86], haltung: 29, kopf: .88, hals: [.4, .2], ruecken: .5, kehle: 1.3, stirn: .05, bein: 1.08, beindicke: .72 },
   schwanz: { l: 1.3, b: .95, winkel: -44 },
-  fluegel: { l: 1.09, spitz: .5, g: 1.2, hoch: .5, fall: .03 },
+  fluegel: { l: 1.09, spitz: .5, g: 1.2, hoch: .5, fall: -.1 },
   schnabel: { l: .88, h: .92, b: .95, oben: [30, 28, 29], unten: [38, 35, 35] },
   auge: { r: 1.0, iris: [30, 20, 14], ring: [34, 32, 34] }, beinfarbe: [40, 36, 37],
   farben: { kopf: [124, 130, 140], ruecken: [122, 128, 138], schulter: [120, 126, 136], buerzel: [192, 92, 48], oberschwanz: [194, 92, 46], brust: [214, 112, 54], bauch: [238, 228, 214], flanke: [220, 142, 90], steiss: [232, 198, 164], kehle: [214, 112, 54], kinn: [214, 112, 54], halsseite: [124, 130, 140], nacken: [126, 132, 142], scheitel: [134, 140, 149] },
@@ -19,5 +19,5 @@ module.exports = {
   wesen: { gang: "huepfen", schlag: 13, wippen: .7, zittern: 1, gewichte: { knicksen: 4, singen: 2.4, picken: 1.4 } },
   kleider: {
     w: { extra(o) {}, farben: { kopf: [142, 124, 105], ruecken: [140, 121, 101], schulter: [140, 121, 101], brust: [214, 180, 144], bauch: [234, 224, 208], flanke: [216, 184, 150], steiss: [232, 196, 160], kehle: [230, 218, 200], kinn: [232, 221, 204], halsseite: [160, 140, 118], nacken: [140, 121, 101], scheitel: [136, 117, 98], wange: [164, 144, 122], ohr: [148, 128, 107] }, auge: { ring: [226, 212, 190] }, schwinge: { mittlere: { c: [122, 105, 88] }, kleine: { c: [134, 115, 96] }, grosse: { c: [106, 91, 77], saum: [170, 148, 122] } } },
-    winter: { extra: maske(.7), farben: { ruecken: [132, 124, 116], nacken: [134, 127, 120], scheitel: [136, 129, 121], kopf: [134, 126, 118], brust: [210, 134, 84] }, muster: { kehle: { art: "saum", farbe: [150, 140, 130], staerke: .45 }, brust: { art: "saum", farbe: [232, 196, 160], staerke: .4 }, wange: { art: "saum", farbe: [120, 108, 96], staerke: .3 } } } },
+    winter: { extra: maske(.8), farben: { kehle: [120, 108, 98], kinn: [96, 86, 80], ruecken: [132, 124, 116], nacken: [134, 127, 120], scheitel: [136, 129, 121], kopf: [134, 126, 118], brust: [210, 134, 84] }, muster: { brust: { art: "saum", farbe: [232, 196, 160], staerke: .15 }, wange: { art: "saum", farbe: [120, 108, 96], staerke: .3 } } } },
 };

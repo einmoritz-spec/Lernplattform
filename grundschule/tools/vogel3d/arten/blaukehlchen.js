@@ -5,7 +5,7 @@ module.exports = {
   id: "blaukehlchen", name: "Blaukehlchen", laenge_cm: 14,
   gestalt: { rumpf: [.95, .88, .9], haltung: 30, kopf: .88, hals: [.18, .06], ruecken: .5, kehle: 1.3, bein: 1.25, beindicke: .72 },
   schwanz: { l: 1.25, b: 1.0, winkel: -46 },
-  fluegel: { l: 1.02, spitz: .5, g: 1.2, hoch: .5, fall: .03 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.2, hoch: .5, fall: -.1 },
   schnabel: { l: .92, h: .95, b: .95, oben: [36, 32, 32], unten: [52, 46, 44] },
   auge: { r: 1.02, iris: [32, 21, 15], ring: [120, 104, 86] }, beinfarbe: [58, 46, 42],
   farben: { kopf: [108, 94, 79], ruecken: [110, 95, 79], schulter: [110, 95, 79], buerzel: [118, 100, 80], oberschwanz: [128, 94, 66], brust: [222, 208, 188], bauch: [230, 224, 213], flanke: [206, 190, 168], steiss: [226, 208, 180], kehle: [120, 104, 90], kinn: [128, 112, 96], halsseite: [112, 98, 84], nacken: [108, 94, 79], scheitel: [102, 88, 74], stirn: [106, 92, 78], zuegel: [74, 66, 60], ueberauge: [218, 206, 184], augenstrich: [78, 67, 58], ohr: [116, 101, 84], wange: [112, 98, 84], bart: [92, 80, 70] },
@@ -13,10 +13,10 @@ module.exports = {
   schwanzfedern: { alle: { c: [58, 47, 41], basis: [186, 92, 48] }, innen: { c: [70, 58, 50] }, aussen: { c: [58, 47, 41], basis: [186, 92, 48] } },
   extra(o) { /* von oben nach unten: blaue Kehle mit weißem Stern, schwarzes, weißes und rostrotes Band, weich und leicht ausgefranst */
     const v = vorn(o); if (v < .01) return; const h = o.y - .08 * o.z * o.z + (o.rauschen(3) - .5) * .06, t = 14 * (o.zufall - .5);
-    o.misch([168 + t, 72 + t * .6, 36], v * o.auf(1.55, 1.73, h));
+    o.misch([182 + t, 88 + t * .6, 44], v * o.auf(1.55, 1.73, h));
     o.misch([234, 230, 220], v * o.auf(2.01, 2.07, h));
     o.misch([30, 30, 38], v * o.auf(2.20, 2.26, h));
-    o.misch([24 + t * .5, 92 + t, 196 + t], v * o.auf(2.50, 2.58, h));
+    o.misch([24 + t * .5, 92 + t, 196 + t], v * o.auf(2.40, 2.52, h));
     const a = Math.atan2(o.z, o.y - 4.12), r = Math.hypot(o.z, (o.y - 4.12) * 1.15) * (1 - .22 * Math.cos(5 * a));
     o.misch([244, 243, 238], v * o.auf(.42, .28, r)); },
   wesen: { gang: "huepfen", schlag: 14, wippen: .5, gewichte: { singen: 3, knicksen: 2, picken: 2 } },

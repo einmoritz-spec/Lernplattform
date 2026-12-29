@@ -17,9 +17,9 @@ function mann(o) {
 }
 module.exports = {
   id: "schwarzkehlchen", name: "Schwarzkehlchen", laenge_cm: 12.5,
-  gestalt: { rumpf: [.95, .95, .98], haltung: 36, kopf: .98, hals: [.52, .15], ruecken: .5, kehle: 1.3, scheitel: .04, stirn: .05, bein: 1.1, beindicke: .78 },
-  schwanz: { l: 1.02, b: .92, winkel: -58 },
-  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: .05 },
+  gestalt: { rumpf: [.89, .90, .92], haltung: 29, kopf: 1.0, hals: [.42, .24], ruecken: .5, kehle: 1.3, scheitel: .04, stirn: .05, bein: 1.1, beindicke: .78 },
+  schwanz: { l: 1.12, b: .92, winkel: -46 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: -.12 },
   schnabel: { l: .82, h: .95, b: 1.0, oben: [27, 26, 27], unten: [32, 30, 31] },
   auge: { r: 1.0, iris: [30, 20, 14], ring: [28, 26, 27] }, beinfarbe: [28, 27, 28],
   farben: { kopf: [28, 27, 27], ruecken: [54, 45, 39], schulter: [54, 45, 39], buerzel: [214, 196, 172], oberschwanz: [150, 126, 102], brust: [206, 104, 54], bauch: [238, 222, 200], flanke: [220, 152, 102], steiss: [238, 224, 203], kehle: [27, 26, 27], kinn: [26, 25, 26], halsseite: [246, 245, 241], nacken: [36, 32, 30], scheitel: [30, 28, 28], stirn: [28, 27, 27], zuegel: [26, 25, 26], ueberauge: [28, 27, 27], augenstrich: [26, 25, 26], ohr: [28, 27, 27], wange: [27, 26, 27], bart: [27, 26, 27] },
@@ -32,6 +32,6 @@ module.exports = {
       const { x, y, dx, dy } = o, vorn = o.auf(-.10, .10, x - linie(y, [[2.6, -.4], [3.6, .35], [4.3, .95], [4.9, 1.5]]));
       if (vorn > 0 && y < 4.95) { o.misch([236, 212, 180], vorn); o.misch([214, 134, 72], vorn * o.auf(1.8, 2.9, y)); o.misch([150, 116, 88], vorn * o.auf(4.35, 4.8, y)); glatt(o); }
       if (o.unten > .35) glatt(o);
-      if (o.Z.kopf > .3) { const s = weg(dx, dy, [[.75, .20, .03], [.1, .29, .065], [-.5, .25, .055], [-.95, .15, .02]]); o.misch([186, 154, 114], o.auf(.04, -.03, s) * .85); o.misch([62, 47, 37], o.auf(.08, -.08, weg(dx, dy, [[.3, -.06, .08], [-.6, -.25, .24]])) * .7); }
+      if (o.Z.kopf > .3) { const s = weg(dx, dy, [[.75, .20, .03], [.1, .29, .065], [-.5, .25, .055], [-.95, .15, .02]]); o.misch([186, 154, 114], o.auf(.04, -.03, s) * .4); o.misch([78, 60, 47], o.auf(.08, -.08, weg(dx, dy, [[.3, -.06, .08], [-.6, -.25, .24]])) * .7); }
     }, farben: { ruecken: [104, 82, 62], schulter: [104, 82, 62], buerzel: [168, 128, 90], brust: [212, 144, 94], bauch: [236, 216, 190], kehle: [112, 88, 68], kinn: [136, 112, 88], halsseite: [206, 184, 154], nacken: [102, 80, 60], scheitel: [90, 70, 53], stirn: [96, 75, 57], zuegel: [104, 82, 62], ueberauge: [136, 110, 84], augenstrich: [86, 67, 51], ohr: [94, 73, 55], wange: [98, 77, 58], bart: [104, 82, 63] }, muster: { ruecken: { art: "strich", farbe: [54, 42, 33], staerke: .9 }, scheitel: { art: "strich", farbe: [54, 42, 33], staerke: .7 } }, auge: { ring: [140, 116, 92] }, schwinge: { hand: { c: [74, 60, 49], saum: [128, 104, 80] }, arm: { c: [76, 61, 49], saum: [146, 118, 88] }, schirm: { c: [70, 56, 45], saum: [162, 130, 95], basis: [228, 218, 200] }, grosse: { c: [72, 58, 47], saum: [152, 122, 90] }, mittlere: { c: [82, 66, 52] }, kleine: { c: [90, 71, 55] } } } },
 };

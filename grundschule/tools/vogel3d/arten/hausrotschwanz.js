@@ -9,7 +9,7 @@ module.exports = {
   id: "hausrotschwanz", name: "Hausrotschwanz", laenge_cm: 14.5,
   gestalt: { rumpf: [.92, .84, .86], haltung: 29, kopf: .88, hals: [.4, .2], ruecken: .5, kehle: 1.3, bein: 1.12, beindicke: .72 },
   schwanz: { l: 1.3, b: .95, winkel: -44 },
-  fluegel: { l: 1.09, spitz: .5, g: 1.2, hoch: .5, fall: .03 },
+  fluegel: { l: 1.09, spitz: .5, g: 1.2, hoch: .5, fall: -.1 },
   schnabel: { l: .90, h: .92, b: .95, oben: [28, 27, 28], unten: [34, 32, 33] },
   auge: { r: .98, iris: [30, 20, 14], ring: [40, 39, 41] }, beinfarbe: [36, 34, 36],
   farben: { kopf: [78, 82, 91], ruecken: [92, 97, 106], schulter: [92, 97, 106], buerzel: [172, 84, 48], oberschwanz: [178, 86, 48], brust: [88, 89, 94], bauch: [152, 149, 148], flanke: [92, 92, 97], steiss: [206, 150, 112], kehle: [60, 61, 66], kinn: [56, 57, 62], halsseite: [82, 86, 94], nacken: [94, 99, 108], scheitel: [98, 103, 112], stirn: [84, 88, 96], zuegel: [26, 26, 28], ohr: [62, 64, 70], wange: [50, 51, 56], bart: [48, 49, 54], augenstrich: [40, 41, 45] },

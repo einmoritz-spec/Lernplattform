@@ -6,7 +6,7 @@ module.exports = {
   id: "star", name: "Star", laenge_cm: 21,
   gestalt: { rumpf: [1.10, .80, .84], haltung: 26, kopf: .70, hals: [.55, .50], ruecken: .45, kehle: 1.3, scheitel: -.24, stirn: -.38, bein: 1.08, beindicke: 1.0 },
   schwanz: { l: 1.04, b: .95, winkel: -44, kerbe: .05 },
-  fluegel: { l: .98, spitz: .65, g: 1.3, hoch: .84, fall: -.05 },
+  fluegel: { l: .98, spitz: .65, g: 1.3, hoch: .84, fall: -.1 },
   schnabel: { l: 1.65, h: 1.22, b: 1.12, bogen: -.03, oben: [226, 188, 66], unten: [232, 196, 80] },
   auge: { r: .76, iris: [40, 26, 18], ring: [30, 26, 28] }, beinfarbe: [170, 96, 78],
   farben: { kopf: [28, 32, 40], ruecken: [27, 46, 40], schulter: [28, 50, 40], buerzel: [30, 44, 46], oberschwanz: [32, 38, 38], brust: [46, 34, 66], bauch: [26, 40, 40], flanke: [28, 36, 54], steiss: [40, 39, 40], kehle: [64, 34, 80], kinn: [34, 30, 46], halsseite: [78, 40, 92], nacken: [58, 36, 74], scheitel: [26, 34, 38], stirn: [24, 30, 34], zuegel: [18, 18, 20], ueberauge: [28, 32, 40], augenstrich: [20, 20, 23], ohr: [30, 32, 42], wange: [30, 30, 42], bart: [36, 30, 46] },
