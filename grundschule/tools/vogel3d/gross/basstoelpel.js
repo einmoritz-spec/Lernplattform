@@ -21,5 +21,5 @@ module.exports = (alt, kleid, X) => { const { M } = X, weiss = ["#f6f4e2", "#efe
     picken: { beine: false, kette: [[], [], [], [], [12, 28.6], [19, 32.6], [25.4, 33.6], [31, 30.6], [33.6, 26.4], [35, 23]], kopf: -52 },
     schlaf: { beine: false, kette: [[], [], [], [], [], [17, 34], [17, 39], [14, 42], [10, 42.6], [6.4, 41.6]], gier: 164, nick: -20 },
     flug: { beine: false, faecher: 8, kopf: -10, kette: [[-26, 32.4, 2], [-18, 32.2, 4.8], [-8, 32, 7.2], [3, 32.2, 8], [12, 33, 6.8], [19.6, 34, 4.9], [26.4, 35, 3.9], [32.6, 35.9, 3.6], [37.4, 36.6], [41, 36.8]] } },
-  d3: { ...alt.d3, schlag: 2.4, gleiten: .6, wesen: { flugfaecher: .05, gewichte: { gruendeln: 0, picken: 0, tauchen: 0, schwimmen: 4, fluegelschlagen: .8, schlafen: .6 } } },
+  d3: { ...alt.d3, schlag: 2.4, gleiten: .6, wesen: { schlank: .06, flugfaecher: .05, gewichte: { gruendeln: 0, picken: 0, tauchen: 0, schwimmen: 4, fluegelschlagen: .8, schlafen: .6 } } },
 }; };
