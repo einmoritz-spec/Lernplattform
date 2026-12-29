@@ -43,14 +43,16 @@ Kr.dazu({
   sachen: {
     // Von oben sehen alle Pakete gleich aus. Die Unterseiten zeigt erst fest-bilder.js
     fest_paket: { ort: 'fest', t: ['Paket', 'Das Paket', 'dem Paket', '', '', '', ''], z: () => P('M10 30L22 14H78L90 30V84Q90 90 84 90H16Q10 90 10 84Z', PA) + P('M10 30L22 14H78L90 30Z', '#e8be86') + P('M72 30H90V84Q90 90 84 90H72Z', '#bf8a4c', 0) + P('M10 30L22 14H78L90 30V84Q90 90 84 90H16Q10 90 10 84Z', 'none') + L('M10 30H90', '', 3) + L('M48 14V90', '', 9) + L('M48 14V90', '#f4e6c8', 4) + L('M11 58H89', '', 9) + L('M11 58H89', '#f4e6c8', 4) + L('M50 58Q60 62 62 66', '', 3) + `<g transform="rotate(12 68 72)">${P('M54 66L60 61H84V79H60L54 74Z', '#ffffff')}${E(60, 70, 2, 2, TI, 0)}${L('M66 67h13M66 73h9', '#a49bb0', 2.5)}</g>` },
-    fest_buch: { ort: 'fest', t: ['Fahrtenbuch', 'Das Fahrtenbuch', 'dem Fahrtenbuch', '', '', '', ''], z: () => `<g transform="rotate(-6 50 50)">${R(18, 12, 66, 80, 5, '#6d3a2c')}${R(24, 16, 60, 72, 3, CR)}${L('M28 84h52M28 80h52', '#cdbfa0', 2)}${R(14, 8, 66, 76, 5, '#a8553a')}${R(14, 8, 13, 76, 5, '#7d3b29')}${L('M20 18v6M20 66v6', GE, 4)}${P('M53 24l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z', GE)}${E(64, 72, 8, 7, 'none', 0)}<circle cx="64" cy="71" r="8" fill="none" stroke="#6d3a2c" stroke-width="3" opacity=".7"/>${L('M80 40h10v14H80', '', 9)}${L('M80 40h10v14H80', '#d99f33', 4)}</g>` },
+    fest_liste: { ort: 'fest', t: ['Liste', 'Die Liste', 'der Liste', '', '', '', ''], z: () => `<g transform="rotate(-6 50 50)">${R(18, 12, 64, 82, 6, HO)}${R(25, 20, 50, 68, 2, '#ffffff')}${R(36, 5, 28, 15, 4, ST)}${[32, 44, 56, 68, 79].map((y, i) => L(`M31 ${y}l3 3 5-6`, GR, 3.5) + L(`M45 ${y}h${[22, 17, 24, 19, 14][i]}`, '#8d879a', 3.5)).join('')}</g>` },
+    fest_kiste: { ort: 'fest', t: ['Kiste', 'Die Kiste', 'der Kiste', '', '', '', ''], z: () => Kr.M.briefkiste.z() },
+    fest_teretia: { ort: 'fest', t: ['Teretia', 'Teretia', 'Teretia', '', '', '', ''], z: () => `<g transform="translate(50 56) scale(.92)">${(typeof Leute != 'undefined' ? Leute : require('./leute.js')).kopf('fest_teretia')}</g>` },
     fest_umschlag: { ort: 'fest', t: ['Umschlag', 'Der Umschlag', 'dem Umschlag', '', '', '', ''], z: () => `<g transform="rotate(-7 50 50)">${P('M8 40L50 10 92 40Z', '#e8d9b8')}${P('M16 40L50 17 84 40Z', '#8a6a5a', 0)}${R(8, 38, 84, 50, 4, CR)}${L('M10 86L42 60M90 86L58 60', '#cdbfa0', 3)}${P('M8 40L50 68 92 40', 'none')}<g transform="rotate(-9 68 72)"><rect x="50" y="62" width="36" height="17" rx="3" fill="none" stroke="#c8463c" stroke-width="3.5"/>${L('M56 70.500h24', '#c8463c', 4)}</g></g>` }
   },
   // Grundfarbe, Kachel und Muster hinter den Figuren, je Ort
   welten: {
     festnord: ['Nordstation', '#8fb7bd', '#c9e0e0', '#b0d0d2', 'stern'], festnewyork: ['New York', '#9aa6c4', '#cbd3e6', '#b3bed8', 'linien'], festreykjavik: ['Reykjavík', '#93c6cc', '#cbe6e8', '#afd6da', 'welle'],
     festschlitten: ['Postschlitten', '#8fa9cc', '#c6d5ea', '#adc1de', 'stern'], festkolkata: ['Kolkata', '#e6b184', '#f6d9b8', '#ecc49b', 'raute'], festsydney: ['Sydney', '#ecd08a', '#f8e8bd', '#efd899', 'welle'],
-    festkiritimati: ['Kiritimati', '#7f9cc0', '#bdd6e0', '#9fc2d2', 'stern'], festkarte: ['Fahrplan', '#d9b98a', '#efdcb8', '#e2c79c', 'streifen']
+    festkiritimati: ['Kiritimati', '#7f9cc0', '#bdd6e0', '#9fc2d2', 'stern']
   }
 });
 // Abstand zum Rand der Felder (links, oben, rechts, unten), gemessen wie in tools/masse.js: So schneidet keine Wand etwas ab
@@ -74,7 +76,7 @@ const O = {
     dinge: [['herd', 1, 0], ['fass', 1, 2], ['postsack', 3, 0], ['paketkarre', 5, 0], ['postsack', 5, 2], ['schreibtisch', 2, 2], ['drehstuhl', 3, 3], ['bank1', 0, 3], ['garderobe', 2, 4], ['winterlaterne', 1, 5], ['kiste', 3, 5], ['leiter', 5, 4]],
     tueren: [], fenster: [] },
   fest5: { welt: 'festkolkata', karte: ['BBBNNN', 'BBBNNN', 'BBHHLL', 'GHHHLL', 'GGGLLL', 'GGGLLL'], raeume: raeume({ B: 'Backstube|in der Backstube|steinplatten|#a8503a|#f0a880', N: 'Nusskammer|in der Nusskammer|dielen|#a08a4a|#eee0b4', L: 'Laden|im Laden|kacheln|#d0a03f|#ffe6a0', H: 'Hof|im Hof|gras|#5a9450', G: 'Gasse|in der Gasse|kopfstein|#6f6a98' }),
-    dinge: [['backofen', 0, 0], ['blechwagen', 2, 0], ['mehlsack', 0, 2], ['nusssack', 3, 0], ['regal', 4, 0], ['nusssack', 5, 1], ['waeschestaender', 3, 2], ['kartonstapel', 5, 2], ['kuchentheke', 4, 4], ['kartonstapel', 3, 5], ['strassenlaterne', 0, 3], ['taxi', 0, 5]],
+    dinge: [['backofen', 0, 0], ['blechwagen', 2, 0], ['mehlsack', 0, 2], ['nusssack', 3, 0], ['brotregal', 4, 0], ['nusssack', 5, 1], ['waeschestaender', 3, 2], ['kartonstapel', 5, 2], ['kuchentheke', 4, 4], ['kartonstapel', 3, 5], ['strassenlaterne', 0, 3], ['taxi', 0, 5]],
     tueren: [[2, 1, 'r'], [1, 2, 'r'], [4, 1, 'u'], [2, 4, 'r']], fenster: [[1, 0], [4, 0]] },
   fest6: { welt: 'festsydney', karte: ['PPPPKKK', 'PPPPKKK', 'DDDPKKK', 'DDDBBBB', 'SSSBBBB', 'SSSSSSS', 'WWWWWWW'], raeume: raeume({ P: 'Promenade|auf der Promenade|steinplatten|#a0886a', K: 'Klubraum|im Klubraum|teppichboden|#b5484f|#ffd0c0', D: 'Duschplatz|auf dem Duschplatz|bad|#5fa39a', B: 'Bootshalle|in der Bootshalle|halle|#c9963f|#ffe3a0', S: 'Strand|am Strand|sand|#d9b06a', W: 'Brandung|in der Brandung|wasser|#2f78b0' }),
     dinge: [['araukarie', 0, 0], ['araukarie', 3, 1], ['bank1', 1, 0], ['sofa', 4, 0], ['kuehlschrank', 6, 0], ['stranddusche', 0, 2], ['rettungsboot', 3, 3], ['flaggenstaender', 6, 3], ['surfbrett', 5, 4], ['rettungsturm', 1, 4], ['schirm', 5, 5], ['surfbrett', 1, 6]],
@@ -82,14 +84,12 @@ const O = {
   fest7: { welt: 'festkiritimati', karte: ['EEEEFFF', 'EEEEFFF', 'EEVVFFF', 'VVVVVMM', 'KKKMMMM', 'KKKMMMM', 'KKMMMMM'], raeume: raeume({ E: 'Empfang|im Empfang|linoleum|#c9743f|#ffe0b0', F: 'Funkraum|im Funkraum|teppichboden|#4468a8|#b9cdf0', V: 'Veranda|auf der Veranda|dielen|#a8784a', M: 'Messwiese|auf der Messwiese|gras|#3f8060', K: 'Lagune|in der Lagune|wasser|#2fb5b0' }),
     dinge: [['empfangstresen', 0, 1], ['sessel', 0, 2], ['pflanze', 3, 1], ['funkpult', 4, 0], ['drehstuhl', 5, 1], ['globus', 6, 0], ['liege', 1, 3], ['stadtrad', 4, 3], ['wetterhuette', 3, 4], ['windsack', 6, 3], ['regenmesser', 5, 5], ['stamm', 3, 6], ['fregattvogel', 0, 5]],
     tueren: [[3, 0, 'r'], [1, 2, 'r'], [3, 2, 'r'], [5, 2, 'u']], fenster: [[1, 0], [5, 0]] },
-  fest9: { welt: 'festkarte', karte: ['ZZ.....', '.SS....', '...KK..', '.GGGGG.', '....RR.', '.....YY', 'NNNNNNN'], raeume: raeume({ Z: 'Zu Hause|bei dir zu Hause|dielen|#d98a5a', S: 'Sydney|in Sydney|sternenboden|#6b62a8', K: 'Kolkata|in Kolkata|sternenboden|#6b62a8', G: 'Schlitten|beim großen Schlitten|sternenboden|#6b62a8', R: 'Reykjavík|in Reykjavík|sternenboden|#6b62a8', Y: 'New York|in New York|sternenboden|#6b62a8', N: 'Nordstation|an der Nordstation|sternenboden|#6b62a8' }),
-    dinge: [],
-    tueren: [], fenster: [] },
   fest10: { welt: 'festnord', karte: ['PPPHHHH', 'PPPHHHH', 'TTFFHHH', 'TTTFKKK', 'TTTFKKK', 'SSSSKKK', 'SSSSKKK'], raeume: raeume({ P: 'Poststube|in der Poststube|dielen|#3f7f86|#a9d5d2', H: 'Packhalle|in der Packhalle|halle|#c98a3c|#f3d79a', T: 'Teeküche|in der Teeküche|kacheln|#b5563f|#ffc9a8', S: 'Stall|im Stall|kopfstein|#8a7452|#d9c08a', F: 'Flur|im Flur|flur|#8a7aa8|#d8cdea', K: 'Kaminstube|in der Kaminstube|teppichboden|#a8433f|#f2b8a0' }),
     dinge: [['regal', 0, 0], ['postsack', 2, 0], ['papierrolle', 5, 0], ['paketkarre', 3, 1], ['zaehlwerk', 6, 2], ['teekessel', 0, 2], ['briefkiste', 0, 3], ['tisch', 2, 4], ['garderobe', 3, 2], ['burgkamin', 4, 3], ['tanne', 6, 3], ['sessel', 5, 5], ['kissen', 4, 6], ['rentier', 0, 5], ['strohballen', 3, 6]],
     tueren: [[2, 0, 'r'], [1, 1, 'u'], [2, 3, 'r'], [2, 1, 'u'], [5, 2, 'u'], [3, 4, 'r'], [6, 4, 'r'], [1, 4, 'u']], fenster: [[1, 0], [5, 0]] }
 };
-O.fest8 = O.fest7;   // dieselbe Wetterstation, eine halbe Stunde später
+O.fest8 = { ...O.fest10, dinge: O.fest10.dinge.filter(([d]) => d != 'briefkiste') };   // eine Woche vorher: Die Kiste ist gesucht und darum nicht zu sehen
+O.fest9 = O.fest7;   // dieselbe Wetterstation, kurz vor Mitternacht
 return O;
 })();
 if (typeof module != 'undefined') module.exports = FEST_ORTE;

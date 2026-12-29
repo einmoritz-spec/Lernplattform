@@ -6,38 +6,38 @@ Zehn Fälle, die eine Geschichte erzählen, auf `krimi/` als eigene Karte über 
 
 ## Die Geschichte
 
-Am Morgen des 24. Dezember fehlen dem Weihnachtsmann fünf Pakete. Sein Zählwerk lässt den großen Schlitten erst los, wenn alles da ist, und um elf muss er starten. Du suchst mit seiner Mannschaft die Strecke der Probefahrt ab. In jedem Ort findet jemand ein Paket, jedes Mal jemand anderes.
+Am Morgen des 24. Dezember fehlen dem Weihnachtsmann fünf Pakete. Am Tag davor ist seine Mannschaft die Strecke zur Probe geflogen: 1005 Pakete gingen mit, 1000 kamen zurück. Du suchst mit der Mannschaft an den fünf Orten, an denen sie Pause gemacht hat. Alle erzählen, wo sie in der Pause waren. Auf dem Feld, das übrig bleibt, liegt das Paket, und wer allein in dem Raum war, hat es versteckt.
 
-**Auflösung:** Es gibt keinen Dieb. Neben dem Teekessel steht eine Kiste mit Briefen, die zu spät gekommen sind. In fünf davon wünscht sich ein Kind etwas für jemand anderen. Bosse, Corvin, Dilara, Ernst und Fenja haben beim Warten auf den Kessel je einen gelesen, heimlich ein Paket gepackt und es bei der Probefahrt dort versteckt, wo es hingehört. Jeder dachte, er sei der Einzige. Beim Suchen wollten sie ihr Paket besser verstecken oder retten und wurden dabei von dir überrascht. „Gefunden!“ ist eine Ausrede.
+**Auflösung:** Es gibt keinen Dieb. Auf der Liste stehen 1000 Namen, die fünf Pakete kommen dazu. Neben dem Teekessel steht eine Kiste mit Briefen, die zu spät gekommen sind. Die liest der Weihnachtsmann erst im nächsten Jahr, das ist seine Regel. In fünf davon wünscht sich ein Kind etwas für jemand anderen. Bosse, Corvin, Dilara, Ernst und Fenja haben beim Warten auf den Tee je einen gelesen, heimlich ein Paket gepackt und es in der Pause dort versteckt, wo es hingehört. Jeder dachte, er sei der Einzige. Asta hat die Kiste in die Teeküche gestellt und die Pausen genau an diese fünf Orte gelegt.
 
-**Drei Wendungen:** Es gibt keinen Dieb (Fall 7). Die Pakete lagen richtig und müssen wieder zurück (Fall 8 und 9). Das sechste Paket in Astas Tasche ist von dir, für den Weihnachtsmann (Fall 10).
+**Drei Wendungen:** Es sind lauter Geschenke, und sie lagen richtig (Fall 7). Asta steckt dahinter (Fall 8), das erste Paket muss vor Mitternacht heimlich zurück (Fall 9). Das sechste Paket ist deins, für den Weihnachtsmann (Fall 10).
 
-| Fall | Ort, Zeit bei dir / dort | Gesucht | Kniff |
+| Fall | Ort, Zeit bei dir / dort | Frage und Antwort | Was man danach weiß |
 |---|---|---|---|
-| 1 | Nordstation, 6:00 | Fahrtenbuch (Teeküche) | Das Feld, das übrig bleibt |
-| 2 | New York, 6:30 / 0:30 | Paket, Bosse, **D**ienstraum | |
-| 3 | Reykjavík, 7:30 / 6:30 | Paket, Corvin, **A**ufsichtsraum | Ein Wort ist verwischt |
-| 4 | Über den Wolken, 8:00 | Umschlag, Ernst | Einer hing kopfüber |
-| 5 | Kolkata, 8:30 / 13:00 | Paket, Dilara, **N**usskammer | |
-| 6 | Sydney, 9:30 / 19:30 | Paket, Ernst, **K**lubraum | Zahlen an den Räumen |
-| 7 | Kiritimati, 10:30 / 23:30 (am 24.) | Paket, Fenja, **E**mpfang | |
-| 8 | Kiritimati, 11:10 / 0:10 (am 25.) | Alle stehen Wache | Das Paket muss an seine alte Stelle |
-| 9 | Fahrplan, 11:40 | Wer fährt wann wohin? | Reihen sind Orte, Spalten Uhrzeiten |
-| 10 | Nordstation, 25. Dezember, 11:55 | Der freie Platz ist für den Weihnachtsmann | |
+| 1 | Nordstation, 6:00 | Wo ist die Liste? Teeküche | Die fünf Pakete stehen auf keiner Liste. ZU SPÄT auf der leeren Kiste |
+| 2 | New York, 6:30 / 0:30 | Wo ist das Paket? **D**ienstraum | Bosse hat es versteckt, sagt aber nicht, warum |
+| 3 | Reykjavík, 7:30 / 6:30 | Wo ist das Paket? **A**ufsichtsraum | Corvin, auch selbst gepackt. Ein Wort ist verwischt |
+| 4 | Über den Wolken, 8:00 | Wo ist der Umschlag? Küche | Ernst hat einen späten Brief aus der Kiste |
+| 5 | Kolkata, 8:30 / 13:00 | Wo ist das Paket? **N**usskammer | Dilara. Drei Pakete, drei Verstecker |
+| 6 | Sydney, 9:30 / 19:30 | Wo ist das Paket? **K**lubraum | Ernsts Brief: Es ist für Lucy. Zahlen an den Räumen |
+| 7 | Kiritimati, 10:30 / 23:30 (am 24.) | Wo ist das Paket? **E**mpfang | Fenja. Fünf Briefe, fünf Geschenke |
+| 8 | Kiritimati, 10:45 / 23:45, Plan der Nordstation am Putztag | Wer war bei der Kiste? Asta | Warum die Briefe in der Teeküche waren |
+| 9 | Kiritimati, 10:55 / 23:55 | Wo ist Teretia? Funkraum | Im Empfang ist nur Fenja mit dem Paket |
+| 10 | Nordstation, 25. Dezember, 11:55 | Wohin kommt das Paket? Sessel | |
 
 Die fünf Räume ergeben DANKE. Das steht erst auf der letzten Seite.
 
-**Was früh verraten ist, ohne aufzufallen:** Bosse „liest“ ohne Brille vor (Fall 2). Das Papier ist trotz Dampf trocken (3). Dilara kennt das Gewicht ohne Waage (5). Fenja weiß, dass Glas im Paket ist (7). Für jeden Namen auf der Liste ist ein Paket da (1). Sieben Becher für acht (1), am Ende acht (10).
-
 ## Regeln beim Ändern
 
-- Alle Texte stehen in `js/fest-texte.js`, dort ist oben erklärt, welche Arten von Schritten es gibt. Ein Schritt hat höchstens 175 Zeichen.
-- Vor einem Rätsel zeigt kein Bild und kein Satz, wo das Gesuchte ist oder wer dabei ist.
-- Niemand sieht etwas hinter einer Wand. Wer nicht mitkommt, wird genannt (Ernst und Fenja in Fall 2, Fenja in 3 und 5).
-- Jede Person von der Mannschaft hat eine Macke, und die zählt am Ende. Die fünf Menschen vor Ort haben Namen, einen Beruf und etwas, das ihnen fehlt. Keine Klischees, keine Verkleidung.
-- Zeiten: gerechnet für Winterzeit in Deutschland, New York −6, Reykjavík −1, Kolkata +4:30, Sydney +10, Kiritimati +13 Stunden.
+- **Wenig Text vor einem Rätsel:** höchstens drei Schritte, nur vor dem ersten Fall sechs. Danach höchstens sechs, nur der Schluss hat mehr. Ein Schritt hat höchstens 175 Zeichen. `fest_texte_test.js` prüft das.
+- **Die Frage nennt genau das, was man herausfindet.** Gesucht ist das Feld, das übrig bleibt (`rest`). In Fall 8 steht fest, wo die Kiste war, gefragt ist, wer allein bei ihr war.
+- In Fall 2 bis 7 ist genau eine Person mit dem Gesuchten in einem Raum. `fest_test.js` prüft das, auch für Fall 8 und 9.
+- Vor einem Rätsel zeigt kein Bild und kein Satz, wo das Gesuchte ist.
+- Niemand sieht etwas hinter einer Wand. Wer nicht auf dem Plan steht, wird genannt (Ernst und Fenja in Fall 2, Fenja in 3, 4 und 5).
+- Die fünf Menschen vor Ort sagen vor dem Rätsel, was ihnen fehlt: Heimweg, Umhang, Kuchen, Baden, dass jemand nach ihnen fragt. Das bekommen sie am Ende. Keine Klischees, keine Verkleidung.
+- Zeiten: gerechnet für Winterzeit in Deutschland, New York −6, Reykjavík −1, Kolkata +4:30, Sydney +10, Kiritimati +13 Stunden. Die Uhren in den Bildern passen dazu.
 - **Nichts bewegt sich dauerhaft**, auch nicht am Computer. Bewegte Bilder haben in der ersten Kampagne am Handy geflackert.
-- Fall 7 und 8 haben denselben Plan. Ändert sich das Versteck in Fall 7, ändert es sich auch in Fall 8.
+- Fall 7 und 9 haben denselben Plan, Fall 8 und 10 auch (in Fall 8 ohne die Briefkiste, weil sie gesucht ist).
 
 ## Dateien
 
