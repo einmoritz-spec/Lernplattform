@@ -17,15 +17,15 @@ export default (el) => sim(el, {
     c.kasten(x0, y - 9, xe - x0, 18, farbe, { rand: c.F.text, dicke: 1.5 });
     c.text(`${s.L} m`, (x0 + xe) / 2, y - 24, {});
     // Lupe auf das Ende: 1 mm ist viele Pixel
-    const ly = 92, lh = c.h - ly - 8, mm = (w - 40) / 40, mitte = w / 2, ym = ly + 34;
+    const ly = 92, lh = c.h - ly - 8, mm = (w - 40) / 90, mitte = w / 2, ym = ly + 34;
     c.kasten(8, ly, w - 16, lh, c.F.grund, { r: 10, rand: c.F.linie });
     c.linie(xe, y + 10, Math.min(xe, w - 40), ly, c.F.grau, 1.5, [4, 4]);
     const ende = mitte + dl(s) * mm;
     c.kasten(10, ym - 14, Math.max(0, ende - 10), 28, farbe, { rand: c.F.text, dicke: 1.5 });
     c.linie(mitte, ly + 8, mitte, ym + 30, c.F.text, 2, [5, 4]);
     const sy = ym + 36;
-    c.linie(mitte - 18 * mm, sy, mitte + 18 * mm, sy, c.F.grau, 1.5);
-    for (let v = -18; v <= 18; v++) { const g = v % 6 === 0; c.linie(mitte + v * mm, sy, mitte + v * mm, sy + (g ? 9 : 4), c.F.grau, g ? 1.5 : 1); if (g) c.text(de(v), mitte + v * mm, sy + 19, { gr: 11, farbe: c.F.grau }); }
+    c.linie(mitte - 45 * mm, sy, mitte + 45 * mm, sy, c.F.grau, 1.5);
+    for (let v = -45; v <= 45; v++) { const g = v % 15 === 0; c.linie(mitte + v * mm, sy, mitte + v * mm, sy + (g ? 9 : v % 5 ? 3 : 6), c.F.grau, g ? 1.5 : 1); if (g) c.text(de(v), mitte + v * mm, sy + 19, { gr: 11, farbe: c.F.grau }); }
     c.text('Ende vergrößert, Skala in mm', mitte, c.h - 18, { gr: 12, farbe: c.F.grau });
   },
 });

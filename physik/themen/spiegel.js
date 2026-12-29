@@ -39,7 +39,7 @@ export default {
       'Ein Teil des Lichts wird nicht zurückgeworfen, sondern vom Körper aufgenommen. Das ist **Absorption**. Schwarze Flächen absorbieren fast alles Licht und werden in der Sonne warm, weiße werfen das meiste zurück.',
       'Im Straßenverkehr sieht man dich nur, wenn genug Licht von dir zum Auge des Fahrers gelangt. **Rückstrahler** bestehen aus vielen kleinen spiegelnden Flächen oder Kügelchen. Sie werfen das Scheinwerferlicht dorthin zurück, wo es herkommt.',
       { art: 'tabelle', titel: 'Ungefähr so weit ist eine Person im Abblendlicht zu erkennen', kopf: ['Kleidung', 'Entfernung'], zeilen: [['dunkel', 'etwa 25 m'], ['hell', 'etwa 40 m'], ['mit Reflektoren', 'etwa 140 m']] },
-      'Ein Auto, das 50 km/h fährt, braucht rund 30 m, bis es steht. Mit dunkler Kleidung sieht dich der Fahrer also womöglich zu spät.',
+      'Ein Auto, das 50 km/h fährt, braucht selbst bei einer Vollbremsung rund 30 m, bis es steht, auf nasser Straße mehr. Mit dunkler Kleidung sieht dich der Fahrer also womöglich zu spät.',
     ] },
   ],
   versuche: [
@@ -75,7 +75,7 @@ export default {
         () => { const a = z.schritt(10, 80, 5); return { art: 'zahl', frage: `Ein Lichtstrahl trifft mit dem Einfallswinkel ${a}° auf einen ebenen Spiegel. Wie groß ist der Reflexionswinkel?`, wert: a, einheit: '°', tol: 0.001, fallen: [{ wert: 90 - a, hinweis: 'Beide Winkel werden zum Lot gemessen, und sie sind gleich groß.' }].filter((f) => f.wert !== a), weg: [`Reflexionswinkel gleich Einfallswinkel: $${a}°$`] }; },
         { art: 'beschriften', frage: 'Beschrifte die Zeichnung. Das Licht kommt von links.', bild: { svg: SVG, alt: 'Lichtstrahl trifft auf einen Spiegel, gestrichelte Senkrechte und zwei Winkel.' }, punkte: [{ x: 22, y: 30, name: 'einfallender Strahl' }, { x: 78, y: 30, name: 'reflektierter Strahl' }, { x: 50, y: 14, name: 'Lot' }, { x: 80, y: 85, name: 'Spiegel' }] },
         { frage: 'Zu welcher Linie misst man den Einfallswinkel?', richtig: 'zum Lot', falsch: ['zum Spiegel', 'zum Tischrand'] },
-        { frage: 'Was ist das Lot?', richtig: 'eine Linie senkrecht zum Spiegel an der Auftreffstelle', falsch: ['der zurückgeworfene Strahl', 'die Kante des Spiegels'] },
+        { frage: 'Was ist das Lot?', richtig: 'eine Linie senkrecht zum Spiegel an der Auftreffstelle', falsch: ['der Strahl, der vom Spiegel an der Auftreffstelle zurückgeworfen wird', 'die Kante des Spiegels'] },
       ],
       mittel: [
         () => { const b = z.schritt(10, 80, 5); return { art: 'zahl', frage: `Ein Lichtstrahl bildet mit der Spiegelfläche einen Winkel von ${b}°. Wie groß ist der Reflexionswinkel?`, wert: 90 - b, einheit: '°', tol: 0.001, tipp: 'Zwischen Spiegel und Lot liegen 90°.', fallen: b === 45 ? [] : [{ wert: b, hinweis: 'Das ist der Winkel zum Spiegel. Gemessen wird zum Lot.' }], weg: [`Einfallswinkel: $90° - ${b}° = ${90 - b}°$`, `Reflexionswinkel gleich Einfallswinkel: $${90 - b}°$`] }; },
@@ -88,7 +88,7 @@ export default {
         () => { const d = z.schritt(20, 150, 10); return { art: 'zahl', frage: `Zwischen einfallendem und reflektiertem Strahl liegt ein Winkel von ${d}°. Wie groß ist der Einfallswinkel?`, wert: d / 2, einheit: '°', tol: 0.001, fallen: [{ wert: d, hinweis: 'Der Winkel teilt sich auf Einfallswinkel und Reflexionswinkel auf.' }], weg: [`Das Lot halbiert den Winkel: $${d}° : 2 = ${d / 2}°$`] }; },
         () => { const a = z.schritt(15, 65, 5), m = z.schritt(5, 15, 5); return { art: 'zahl', frage: `Ein Strahl hat den Einfallswinkel ${a}°. Nun wird der Einfallswinkel um ${m}° vergrößert. Wie groß ist jetzt der Winkel zwischen einfallendem und reflektiertem Strahl?`, wert: 2 * (a + m), einheit: '°', tol: 0.001, fallen: [{ wert: 2 * a + m, hinweis: 'Der Reflexionswinkel wächst genauso mit.' }], weg: [`Neuer Einfallswinkel: $${a}° + ${m}° = ${a + m}°$`, `Winkel zwischen den Strahlen: $2 \\cdot ${a + m}° = ${2 * (a + m)}°$`] }; },
         { art: 'offen', frage: 'Mit zwei ebenen Spiegeln kannst du über eine Mauer schauen. Beschreibe, wie sie stehen müssen.', muster: 'Die Spiegel stehen übereinander in einem Rohr, beide um 45° geneigt und parallel zueinander. Der obere lenkt das waagerecht ankommende Licht senkrecht nach unten, der untere wieder waagerecht ins Auge. Das Gerät heißt Periskop.', punkte: ['ein Spiegel oben, einer unten', 'beide um 45° geneigt', 'Licht wird zweimal um 90° umgelenkt'] },
-        { frage: 'Warum wirft ein Blatt Papier Licht in alle Richtungen, obwohl auch dort das Reflexionsgesetz gilt?', richtig: 'Die winzigen Flächenstücke sind verschieden geneigt, jedes hat sein eigenes Lot.', falsch: ['Bei Papier ist der Reflexionswinkel zufällig.', 'Papier erzeugt selbst Licht.'] },
+        { frage: 'Warum wirft ein Blatt Papier Licht in alle Richtungen, obwohl auch dort das Reflexionsgesetz gilt?', richtig: 'Die winzigen Flächenstücke sind verschieden geneigt, jedes hat sein eigenes Lot.', falsch: ['Bei Papier gilt für jeden einzelnen Strahl ein zufälliger Reflexionswinkel, der nichts mit dem Einfall zu tun hat.', 'Papier erzeugt selbst Licht.'] },
       ] },
     { id: 'bilder', titel: 'Spiegelbilder und Verkehr', text: 'Ebene und gekrümmte Spiegel, sehen und gesehen werden',
       leicht: [

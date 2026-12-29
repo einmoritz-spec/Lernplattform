@@ -44,6 +44,8 @@ export default (el) => sim(el, {
         if (ry < -0.02) { const Lr = Math.min((u - 14) / -ry, rx > 0.01 ? (c.b - 6 - x) / rx : rx < -0.01 ? (x - 6) / -rx : 999, L); strahl(c, x, u, x + Lr * rx, u + Lr * ry, c.F.gruen, 1.8); }
       }
       c.text('raue Oberfläche, stark vergrößert', m, u + 22, { gr: 12 });
+      c.text('ankommend', 6, 12, { aus: 'left', gr: 12, farbe: c.F.orange, grund: true });
+      c.text('zurückgeworfen', c.b - 6, 12, { aus: 'right', gr: 12, farbe: c.F.gruen, grund: true });
     }
   },
 });

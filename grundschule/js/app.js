@@ -574,9 +574,51 @@ function eintraegeAnklickbar() {
   });
 }
 
+/* Seitenangaben an Überschriften: je Werk eine Gruppe mit Buchzeichen, jede Seite nur einmal und einzeln anklickbar
+   („S. 200, 206 · 206 · 207“ → „S. 200, 206, 207“). Der Titel steht in .h-t, die Angaben in .h-q (Aussehen in app.css, am Handy mobil.css). */
+const SEITEN_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 2.5 4.5v13c4.5 0 7.5.5 9.5 2 2-1.5 5-2 9.5-2v-13c-4.5 0-7.5.5-9.5 2zM12 6.5v13"/></svg>`;
+function kopfBelege(h) {
+  const q = $$(".quelle", h).filter(a => !a.hidden), t = document.createElement("span"); t.className = "h-t";
+  t.append(...[...h.childNodes].filter(n => n.nodeType === 3 || !n.matches(".quelle, .h-q, .ohnebeleg")));
+  t.normalize(); if (t.lastChild?.nodeType === 3) t.lastChild.textContent = t.lastChild.textContent.trimEnd();
+  h.prepend(t); h.classList.add("h-kopf");
+  if (!q.length) return;
+  const werke = new Map(), ziele = a => a.dataset.ziele ? a.dataset.ziele.split(" ") : null;
+  q.forEach(a => {
+    const id = (a.dataset.buch || "").split("|")[0], w = werke.get(id) || werke.set(id, { seiten: [], sonst: [] }).get(id);
+    const m = /^(?:S\.\s*)?(\d+(?:\s*[–-]\s*\d+)?(?:,\s*\d+(?:\s*[–-]\s*\d+)?)*)$/.exec(a.textContent.trim());
+    if (!m || !/^\d+$/.test(a.dataset.buch.split("|")[1] || "")) { w.sonst.push(a); return; }
+    m[1].split(",").forEach(x => { const [von, bis = von] = x.split(/[–-]/).map(Number); w.seiten.push({ a, von, bis, z: ziele(a) }); });
+  });
+  const box = document.createElement("span"); box.className = "h-q";
+  let zahl = 0;
+  werke.forEach(({ seiten, sonst }, id) => {
+    const g = document.createElement("span"); g.className = "q-werk";
+    /* Seite, die schon in einer anderen Angabe steckt, geht darin auf; ohne Ziele gilt die Angabe für den ganzen Abschnitt */
+    const l = [];
+    seiten.sort((x, y) => x.von - y.von || y.bis - x.bis).forEach(s => {
+      const da = l.find(x => x.von <= s.von && x.bis >= s.bis);
+      if (da) da.z = da.z && s.z ? [...new Set([...da.z, ...s.z])] : null; else l.push(s);
+    });
+    if (l.length) g.innerHTML = SEITEN_SVG;
+    l.forEach((s, i) => {
+      const a = s.a.cloneNode(), nr = s.bis > s.von ? `${s.von}–${s.bis}` : `${s.von}`;
+      a.classList.remove("q-f"); a.dataset.buch = `${id}|${s.von}`; a.textContent = (i ? "" : "S.\u00a0") + nr;
+      if (s.z) a.dataset.ziele = s.z.join(" "); else delete a.dataset.ziele;
+      if (a.dataset.tip) a.dataset.tip = a.dataset.tip.replace(/ · S\. [\d\s,–-]+(?=\n|$)/, ` · S. ${nr}`).replace(/auf S\. \d+$/, `auf S. ${s.von}`);
+      if (i) g.append(", "); g.append(a);
+    });
+    sonst.forEach(a => { if (g.childNodes.length) g.append(" "); g.append(a); });
+    zahl += l.length + sonst.length; box.append(g);
+  });
+  $$(":scope > .h-q, :scope > .quelle:not([hidden])", h).forEach(x => x.remove());
+  h.append(box); h.classList.toggle("viel", zahl > 6);
+}
+
 /* Sachinfo: ein Block je Unterthema (h4), angeordnet als Raster – kurze Blöcke nebeneinander, lange über zwei Spalten.
    Gelesen wird Block für Block, nie in Spalten hoch und runter. */
 function sachinfoRaster() {
+  $$('.abschnitt:not([data-key="ideen"], [data-key="spiele"]) > .text > h4').forEach(kopfBelege);
   $$('.abschnitt:is([data-key="sachinfo"], [data-key="ziele"]) > .text').forEach(text => {
     const r = document.createElement("div"); r.className = "si-raster";
     let b = null;

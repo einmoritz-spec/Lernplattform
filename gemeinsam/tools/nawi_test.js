@@ -45,7 +45,7 @@ function aufgabe(roh, f, arten, wo) {
   for (let i = 0; i < n; i++) {
     let a; const vor = fehler;
     try { a = fertig(roh, arten); } catch (e) { return nein(wo, `läuft nicht: ${e.message}`); }
-    const q = `${wo} „${String(a.frage).slice(0, 50)}“`; gesehen.add(JSON.stringify([a.frage, a.gegeben, a.richtig, a.wert, a.text]));
+    const q = `${wo} „${String(a.frage).slice(0, 50)}“`; gesehen.add(JSON.stringify([a.frage, a.gegeben, a.richtig, a.wert, a.text, a.paare, a.gruppen, a.folge, a.punkte]));
     if (!a.frage) nein(q, 'ohne frage');
     texte(a, f, q); bild(a.bild, f, q); bild(a.beschriftung, f, q);
     if (a.art === 'wahl') { if (!a.falsch.length) nein(q, 'keine falsche Antwort'); const alle = [...a.richtig, ...a.falsch].map(String); if (new Set(alle).size !== alle.length) nein(q, `doppelte Antwort: ${alle.join(' | ')}`); if (a.reihenfolge && (a.reihenfolge.length !== alle.length || alle.some((x) => !a.reihenfolge.includes(x)))) nein(q, 'reihenfolge passt nicht zu den Antworten'); for (const k of Object.keys(a.warum || {})) if (!alle.includes(k)) nein(q, `warum zu unbekannter Antwort „${k}“`); }
@@ -108,9 +108,9 @@ if (browser) {
     l.forEach((x) => nein('Lösung', x)); await p.close();
   }
   const arbeiter = async (breit) => {
-    const p = await b.newPage({ viewport: { width: breit, height: 850 } }); let wo = '', fach = '';
-    await p.route('https://**', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' })); // nichts von außen (offline.js fragt GitHub)
-    p.on('pageerror', (e) => nein(`${wo} (${breit})`, e.message)); p.on('console', (m) => m.type() === 'error' && nein(`${wo} (${breit})`, m.text().slice(0, 200)));
+    const p = await b.newPage({ viewport: { width: breit, height: 850 }, serviceWorkers: 'block' }); let wo = '', fach = '';
+    await p.addInitScript(() => { const f = window.fetch; window.fetch = (u, o) => (/^https:/.test(u?.url || u) ? Promise.reject(new Error('Test ohne Netz')) : f(u, o)); }); // nichts von außen (offline.js fragt GitHub)
+    p.on('pageerror', (e) => nein(`${wo} (${breit})`, e.message)); p.on('console', (m) => m.type() === 'error' && nein(`${wo} (${breit})`, `${m.text().slice(0, 200)} ${m.location()?.url || ''}`));
     for (let n; (n = i++) < seiten.length;) {
       const [f, h] = seiten[n]; wo = f + h;
       if (f !== fach) { await p.goto(`http://localhost:8765/${f}/${h}`); fach = f; } else await p.evaluate((x) => { location.hash = x; }, h);

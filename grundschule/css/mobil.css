@@ -285,6 +285,7 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
 @media (hover:none){
   .quelle,.pl-s{padding:8px 5px;margin:-8px -5px -8px -3px;background-clip:content-box}
   .quelle.q-f{margin-left:-5px}
+  .h-kopf .h-q .quelle,.h-kopf .h-q .quelle:first-child{padding:8px 4px;margin:-8px -4px}
   .art-link{padding:7px 0;margin:-7px 0}
   .klassen button{height:40px}
   .pl-klein{min-height:40px}
@@ -302,6 +303,12 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .si-raster.ein .si-b.klapp+.si-b.klapp{margin-top:0}
   .si-b.klapp>h4:first-child{display:flex;align-items:center;flex-wrap:nowrap;gap:8px;min-height:50px;cursor:pointer;-webkit-tap-highlight-color:transparent}
   .si-b.klapp.zu>:not(h4:first-child){display:none!important}
+  /* Seitenangaben: zugeklappt gar nicht, offen in einer eigenen Zeile unter dem Titel */
+  .text h4.h-kopf,.si-b.klapp>h4.h-kopf:first-child{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px}
+  .h-kopf>.h-t{grid-column:1}
+  .h-kopf>.h-q{grid-column:1/-1;grid-row:2;justify-content:flex-start;max-width:none;margin:2px 0 4px;font-size:13.5px}
+  .h-kopf>.si-pfeil{grid-column:2;grid-row:1}
+  .si-b.klapp.zu>.h-kopf>.h-q{display:none}
   .si-b.klapp:not(.zu){padding-bottom:18px}
   .si-pfeil{display:grid;place-items:center;flex:none;width:36px;height:40px;margin:0 -8px 0 auto;border:0;padding:0;background:none;color:var(--akzent);cursor:pointer}
   .si-pfeil svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(180deg)}

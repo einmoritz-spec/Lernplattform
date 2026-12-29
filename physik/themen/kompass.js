@@ -24,7 +24,7 @@ export default {
       'Das Magnetfeld schützt uns auch: Es lenkt die meisten Teilchen ab, die von der Sonne kommen. Manche gelangen nahe den Polen in die Lufthülle und lassen sie als **Polarlicht** leuchten. Zugvögel und Meeresschildkröten können das Erdfeld zur Orientierung nutzen.',
     ] },
     { titel: 'Störungen erkennen', teile: [
-      'Das Magnetfeld der Erde ist schwach. Ein Magnet oder ein Stück Eisen in der Nähe kann die Nadel leicht ablenken. Störer sind zum Beispiel Lautsprecher, Kopfhörer, Magnetverschlüsse, Autos, Geländer aus Stahl und Stromleitungen mit starkem Strom.',
+      'Das Magnetfeld der Erde ist schwach. Ein Magnet oder ein Stück Eisen in der Nähe kann die Nadel leicht ablenken. Störer sind zum Beispiel Lautsprecher, Kopfhörer, Magnetverschlüsse, Autos, Geländer aus Stahl und Leitungen mit starkem Gleichstrom, etwa bei der Straßenbahn.',
       { art: 'modul', laden: () => import('../module/kompass-stoerung.js'), titel: 'Wie nah darf ein Magnet sein?', text: 'Schiebe den Gegenstand näher an den Kompass. Ab welchem Abstand ist der Fehler kleiner als 5 Grad? Die Stärken sind Beispielwerte.' },
       'So vermeidest du Fehler: Geh ein paar Schritte weg von Metall und Geräten, halte den Kompass waagerecht und miss an zwei Stellen. Zeigen beide dasselbe, kannst du dem Ergebnis trauen.',
     ] },

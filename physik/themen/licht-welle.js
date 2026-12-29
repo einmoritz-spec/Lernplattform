@@ -1,0 +1,120 @@
+import { z, de, tz } from '../../gemeinsam/nawi/js/kern.js';
+
+export default {
+  einstieg: 'Der Himmel ist blau, die untergehende Sonne rot, und eine Sonnenbrille mit Polfilter nimmt Spiegelungen auf dem Wasser fast weg. All das erklärt sich, wenn man Licht als Welle beschreibt.',
+  abschnitte: [
+    { titel: 'Die Lichtgeschwindigkeit', teile: [
+      'Licht breitet sich in einem einheitlichen Stoff geradlinig und gleichförmig aus, es gilt $s = c \\cdot t$. Im Vakuum ist seine Geschwindigkeit eine Naturkonstante:',
+      { art: 'formel', tex: 'c = 299\\,792\\,458\\,\\frac{\\text{m}}{\\text{s}} \\approx 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}', groessen: [['c', 'Vakuumlichtgeschwindigkeit', 'm/s']] },
+      { art: 'merke', text: 'Die Vakuumlichtgeschwindigkeit ist für jeden Beobachter gleich, egal wie sich Quelle oder Beobachter bewegen. Kein Körper erreicht oder übertrifft sie.' },
+      'In Stoffen ist Licht langsamer. Die **Brechzahl** $n$ sagt, wievielmal:',
+      { art: 'formel', tex: 'c_n = \\frac{c}{n}', groessen: [['c_n', 'Lichtgeschwindigkeit im Stoff', 'm/s'], ['n', 'Brechzahl', '']] },
+      { art: 'tabelle', kopf: ['Stoff', 'n', 'Geschwindigkeit'], zeilen: [['Vakuum', '1 (genau)', '$2{,}998 \\cdot 10^8$ m/s'], ['Luft', '1,0003', 'fast wie im Vakuum'], ['Wasser', '1,33', '$2{,}25 \\cdot 10^8$ m/s'], ['Kronglas', '1,52', '$1{,}97 \\cdot 10^8$ m/s'], ['Diamant', '2,42', '$1{,}24 \\cdot 10^8$ m/s']] },
+      { art: 'mehr', titel: 'Wie man sie gemessen hat', teile: [
+        'Ole Rømer bemerkte 1676, dass die Verfinsterungen des Jupitermondes Io verspätet erscheinen, wenn die Erde weiter vom Jupiter entfernt ist. Er schloss: Licht braucht Zeit.',
+        'Hippolyte Fizeau schickte 1849 Licht durch die Lücken eines schnell drehenden Zahnrads zu einem Spiegel in gut 8 km Entfernung. Hatte sich bis zur Rückkehr ein Zahn an die Stelle der Lücke gedreht, blieb es dunkel. Aus Drehzahl und Weg folgte $c$.',
+        'Seit 1983 ist der Wert von $c$ festgelegt, und das Meter wird daraus abgeleitet.',
+      ] },
+    ] },
+    { titel: 'Licht als elektromagnetische Welle', teile: [
+      'In einer Lichtwelle schwingen ein elektrisches und ein magnetisches Feld. Beide stehen senkrecht zueinander und senkrecht zur Ausbreitungsrichtung. Licht ist also eine **Querwelle**. Es braucht **keinen Träger** und läuft auch durch das Vakuum.',
+      { art: 'formel', tex: 'c = \\lambda \\cdot f', groessen: [['\\lambda', 'Wellenlänge im Vakuum', 'm'], ['f', 'Frequenz', 'Hz']] },
+      'Licht mit nur einer Frequenz heißt **monochromatisch** (einfarbig), ein Laser kommt dem sehr nahe. Die Frequenz legt die Farbe fest. Tritt Licht in Glas ein, bleibt $f$ gleich, Geschwindigkeit und Wellenlänge werden kleiner: $\\lambda_n = \\frac{\\lambda}{n}$.',
+      { art: 'tabelle', titel: 'Sichtbares Licht (Vakuumwellenlängen, ungefähr)', kopf: ['Farbe', 'λ in nm', 'f in THz'], zeilen: [['violett', '380 bis 430', '790 bis 700'], ['blau', '430 bis 490', '700 bis 610'], ['grün', '490 bis 570', '610 bis 525'], ['gelb und orange', '570 bis 620', '525 bis 485'], ['rot', '620 bis 780', '485 bis 385']] },
+      { art: 'modul', laden: () => import('../module/licht-welle-spektrum.js'), titel: 'Das ganze Spektrum', text: 'Sichtbares Licht ist nur ein schmaler Ausschnitt. Schiebe die Wellenlänge von ganz klein bis ganz groß und vergleiche Frequenz und Energie.' },
+      { art: 'tabelle', titel: 'Wellenlängenbereiche', kopf: ['Bereich', 'λ etwa'], zeilen: [['Radiowellen', 'über 1 m'], ['Mikrowellen', '1 mm bis 1 m'], ['Infrarot (IR)', '780 nm bis 1 mm'], ['sichtbares Licht', '380 nm bis 780 nm'], ['Ultraviolett (UV)', '10 nm bis 380 nm'], ['Röntgenstrahlung', '0,01 nm bis 10 nm'], ['Gammastrahlung', 'unter 0,01 nm']] },
+      'Die Grenzen sind Vereinbarungen. Röntgen- und Gammastrahlung überlappen sich, man unterscheidet sie nach der Herkunft.',
+      { art: 'liste', punkte: ['**Infrarot** wird von der Haut aufgenommen und wärmt. Chemische Bindungen bricht es kaum.', '**Ultraviolett** ist energiereicher. Es löst chemische Reaktionen aus: Die Haut bildet Vitamin D und bräunt, Farben bleichen. Zu viel verursacht Sonnenbrand, schädigt die Erbsubstanz und kann Hautkrebs auslösen. Schutz bieten Schatten, Kleidung, Sonnencreme und Brille.'] },
+      { art: 'mehr', titel: 'Nur eA: Energie und Frequenz', teile: [
+        'Licht wird in Portionen abgegeben und aufgenommen, den Photonen. Die Energie einer Portion wächst mit der Frequenz:',
+        { art: 'formel', tex: 'E = h \\cdot f', groessen: [['E', 'Energie eines Photons', 'J'], ['h', 'Planck-Konstante $6{,}626 \\cdot 10^{-34}$', 'Js']] },
+        'Deshalb kann schon schwaches UV-Licht Moleküle verändern, starkes rotes Licht aber nicht. Die Intensität zählt dagegen die Zahl der Portionen je Sekunde und Fläche.',
+      ] },
+      { art: 'mehr', titel: 'Sonnenlicht als Energiequelle', teile: [
+        'Außerhalb der Atmosphäre liefert die Sonne etwa $1361\\,\\text{W/m}^2$, am Boden an klaren Tagen bei senkrechtem Einfall rund $1000\\,\\text{W/m}^2$. Ein Solarmodul mit $2\\,\\text{m}^2$ und 20 % Wirkungsgrad gibt dann $400\\,\\text{W}$ ab.',
+        'Sonnenstrom entsteht ohne Verbrennung und hilft, Kohle und Gas zu ersetzen. Er schwankt aber mit Tageszeit, Wetter und Jahreszeit. Deshalb braucht die Energiewende außerdem Speicher, Netze und andere Quellen wie Wind.',
+      ] },
+    ] },
+    { titel: 'Dispersion und Streuung', teile: [
+      'Die Brechzahl eines Stoffes hängt etwas von der Wellenlänge ab. Das heißt **Dispersion**. In Glas ist $n$ für violettes Licht größer als für rotes, violett wird also stärker gebrochen. Ein **Prisma** zerlegt deshalb weißes Licht in ein **Spektrum**. Im Regenbogen übernehmen das die Wassertropfen.',
+      'Trifft Licht auf Teilchen, wird ein Teil in alle Richtungen abgelenkt: **Streuung**. An Luftmolekülen, die viel kleiner als die Wellenlänge sind, streut kurzwelliges Licht viel stärker (etwa proportional zu $\\frac{1}{\\lambda^4}$).',
+      { art: 'liste', punkte: ['**Blauer Himmel:** Aus allen Richtungen kommt gestreutes Licht in dein Auge, und darin überwiegt das kurzwellige.', '**Rote Abendsonne:** Ihr Licht hat einen langen Weg durch die Luft. Das Blau ist unterwegs weggestreut, Rot kommt an.', '**Weiße Wolken:** Die Tröpfchen sind viel größer als die Wellenlänge und streuen alle Farben etwa gleich.'] },
+      { art: 'irrtum', falsch: 'Der Himmel ist blau, weil sich das blaue Meer darin spiegelt.', richtig: 'Er ist auch über der Wüste blau. Ursache ist die Streuung an den Molekülen der Luft. Umgekehrt trägt der Himmel zur Farbe des Meeres bei.' },
+    ] },
+    { titel: 'Polarisation', teile: [
+      'Sonne und Glühlampe senden **unpolarisiertes** Licht: Die Schwingungsrichtung des elektrischen Feldes wechselt ständig. Ein **Polarisationsfilter** lässt nur den Anteil in seiner Durchlassrichtung durch. Danach ist das Licht **linear polarisiert**.',
+      { art: 'modul', laden: () => import('../module/licht-welle-polarisation.js'), titel: 'Zwei Filter', text: 'Drehe den zweiten Filter. Bei welchem Winkel wird es dunkel, wann wieder hell?' },
+      { art: 'merke', text: 'Licht lässt sich polarisieren. Also ist es eine Querwelle. Schall in Luft lässt sich nicht polarisieren, er ist eine Längswelle.' },
+      'Auch bei Reflexion an Wasser oder Glas und bei der Streuung am Himmel wird Licht teilweise polarisiert. Polfilterbrillen und Fotografen nutzen das gegen Spiegelungen. LCD-Bildschirme steuern mit Polfiltern und Flüssigkristallen die Helligkeit jedes Bildpunkts.',
+      { art: 'mehr', titel: 'Gesetz von Malus', teile: [
+        { art: 'formel', tex: 'I = I_1 \\cdot \\cos^2\\varphi', groessen: [['I_1', 'Intensität des polarisierten Lichts vor dem zweiten Filter', 'W/m²'], ['\\varphi', 'Winkel zwischen Schwingungsrichtung und Durchlassrichtung', '°']], text: 'Gilt für ideale Filter. Der erste Filter lässt von unpolarisiertem Licht die Hälfte durch.' },
+        'Vom elektrischen Feld kommt nur die Komponente $E \\cos\\varphi$ durch. Die Intensität wächst mit dem Quadrat der Feldstärke.',
+      ] },
+      { art: 'mehr', titel: 'Was ist Licht? Eine lange Geschichte', teile: [
+        { art: 'liste', punkte: ['Ende des 17. Jahrhunderts: Newton beschreibt Licht vor allem als Strom von Teilchen, Huygens als Welle.', '1801 bis 1807: Young erklärt Interferenzversuche, auch am Doppelspalt, und stützt damit die Wellentheorie.', '1860er Jahre: Maxwell sagt elektromagnetische Wellen voraus, die mit Lichtgeschwindigkeit laufen. Hertz weist sie 1886 bis 1888 nach.', '1905: Einstein erklärt den Photoeffekt mit Lichtquanten. Heute beschreibt die Quantenphysik beides.'] },
+      ] },
+    ] },
+  ],
+  versuche: [
+    { titel: 'Abendrot im Wasserglas', frage: 'Warum wird Licht auf langem Weg rötlich?',
+      material: ['ein hohes Glas oder eine durchsichtige Wanne mit Wasser', 'ein paar Tropfen Milch', 'eine helle weiße Taschenlampe', 'ein weißes Blatt', 'ein abgedunkelter Raum'],
+      sicherheit: 'Schau nicht aus der Nähe in die Lampe.',
+      schritte: ['Leuchte durch das klare Wasser auf das weiße Blatt.', 'Gib einen Tropfen Milch dazu und rühre um.', 'Betrachte das Wasser von der Seite und den Lichtfleck hinter dem Glas.', 'Wiederhole das mit weiteren Tropfen.'],
+      beobachtung: 'Von der Seite schimmert das trübe Wasser bläulich, der Fleck hinter dem Glas wird gelblich bis orange. Der Farbunterschied ist schwach und hängt von Lampe, Milchmenge und Weglänge ab. Mit zu viel Milch wird alles nur trüb weiß.',
+      auswertung: ['Sehr kleine Fetttröpfchen streuen kurzwelliges Licht stärker. Es geht zur Seite verloren, im durchgehenden Licht überwiegen die längeren Wellen.'] },
+    { titel: 'Spiegelungen und Bildschirm durch den Polfilter', frage: 'Welches Licht ist polarisiert?',
+      material: ['eine Sonnenbrille mit Polfilter', 'ein LCD-Bildschirm', 'eine Glasscheibe oder ein glänzender Tisch', 'eine Schreibtischlampe'],
+      sicherheit: 'Schau auch mit Polfilter nie in die Sonne.',
+      schritte: ['Betrachte den weißen Bildschirm durch die Brille und kippe die Brille langsam um 90°.', 'Betrachte schräg die Spiegelung der Lampe auf der Glasscheibe und drehe wieder.', 'Betrachte die Lampe direkt und drehe.'],
+      beobachtung: 'Der Bildschirm wird in einer Stellung deutlich dunkler. Die Spiegelung wird schwächer und stärker, verschwindet aber nur bei einem bestimmten Blickwinkel fast ganz. Beim direkten Blick auf die Lampe ändert sich nichts.',
+      auswertung: ['Der Bildschirm sendet polarisiertes Licht aus, die Reflexion polarisiert teilweise, das direkte Lampenlicht ist unpolarisiert.'] },
+  ],
+  merken: [
+    { titel: 'Lichtgeschwindigkeit', text: 'Im Vakuum $2{,}998 \\cdot 10^8$ m/s, für jeden Beobachter gleich. Im Stoff $c_n = \\frac{c}{n}$.' },
+    { titel: 'Elektromagnetische Welle', text: 'Querwelle aus elektrischem und magnetischem Feld, ohne Träger. $c = \\lambda f$.' },
+    { titel: 'Spektrum', text: 'Von Radio über Mikrowellen, IR, sichtbares Licht (380 bis 780 nm) und UV bis Röntgen- und Gammastrahlung.' },
+    { titel: 'Dispersion', text: 'Die Brechzahl hängt von der Wellenlänge ab. Ein Prisma zerlegt weißes Licht.' },
+    { titel: 'Streuung', text: 'Kurzwelliges Licht wird an Luftmolekülen stärker gestreut: blauer Himmel, rote Abendsonne.' },
+    { titel: 'Polarisation', text: 'Nur Querwellen lassen sich polarisieren. Gekreuzte Filter sperren das Licht.' },
+  ],
+  uebungen: [
+    { id: 'groessen', titel: 'Wellenlänge, Frequenz, Geschwindigkeit', text: 'Rechnen mit Licht',
+      leicht: [
+        () => { const l = z.aus([400, 450, 500, 600, 750]); const f = +(300000 / l).toFixed(1); return { art: 'zahl', frage: `Wie groß ist die Frequenz von Licht mit ${l} nm Wellenlänge? Rechne mit c = 3,00 · 10⁸ m/s und gib in THz an.`, sym: 'f', wert: f, einheit: 'THz', st: 1, fallen: [{ wert: +(3e8 * l * 1e-9).toFixed(1), hinweis: 'Teile $c$ durch $\\lambda$.' }, { wert: f * 1000, hinweis: '$1\\,\\text{THz} = 10^{12}\\,\\text{Hz}$.' }], weg: [`$f = \\frac{c}{\\lambda} = \\frac{3{,}00 \\cdot 10^8\\,\\text{m/s}}{${l} \\cdot 10^{-9}\\,\\text{m}}$`, `$f \\approx ${tz(f, 1)} \\cdot 10^{12}\\,\\text{Hz} = ${tz(f, 1)}\\,\\text{THz}$`] }; },
+        { frage: 'Welches Licht hat die größte Frequenz?', richtig: 'violettes', falsch: ['rotes', 'grünes', 'gelbes'] },
+        { art: 'reihenfolge', frage: 'Ordne nach wachsender Wellenlänge.', folge: ['Röntgenstrahlung', 'Ultraviolett', 'sichtbares Licht', 'Infrarot', 'Mikrowellen'] },
+        { frage: 'Was schwingt in einer Lichtwelle?', richtig: 'elektrisches und magnetisches Feld', falsch: ['die Teilchen der Luft', 'ein unsichtbarer Stoff im Vakuum', 'die Atomkerne im Glas'] },
+      ],
+      mittel: [
+        () => { const [name, n] = z.aus([['Wasser', 1.33], ['Kronglas', 1.52], ['Plexiglas', 1.49], ['Diamant', 2.42]]); const v = +(2.998 / n).toFixed(3); return { art: 'zahl', frage: `Wie schnell ist Licht in ${name} (n = ${de(n)})? Gib den Wert in 10⁸ m/s an.`, sym: 'c_n', wert: v, einheit: '10⁸ m/s', st: 2, tol: 0.01, fallen: [{ wert: +(2.998 * n).toFixed(3), hinweis: 'Im Stoff ist Licht langsamer, nicht schneller.' }], weg: [`$c_n = \\frac{c}{n} = \\frac{2{,}998 \\cdot 10^8\\,\\text{m/s}}{${tz(n)}}$`, `$c_n \\approx ${tz(v, 2)} \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}$`] }; },
+        () => { const l = z.aus([532, 589, 633, 650]), [name, n] = z.aus([['Wasser', 1.33], ['Glas', 1.5]]); const w = +(l / n).toFixed(1); return { art: 'zahl', frage: `Licht mit ${l} nm (im Vakuum) tritt in ${name} mit n = ${de(n)} ein. Wie groß ist die Wellenlänge dort?`, sym: '\\lambda_n', wert: w, einheit: 'nm', st: 0, tol: 0.006, fallen: [{ wert: +(l * n).toFixed(0), hinweis: 'Die Wellen werden im Stoff kürzer.' }, { wert: l, hinweis: 'Die Frequenz bleibt gleich, die Wellenlänge nicht.' }], weg: [`$\\lambda_n = \\frac{\\lambda}{n} = \\frac{${l}\\,\\text{nm}}{${tz(n)}} \\approx ${tz(w, 0)}\\,\\text{nm}$`] }; },
+        { art: 'zahl', frage: 'Die mittlere Entfernung Sonne bis Erde ist 1,496 · 10¹¹ m. Wie lange braucht das Licht? Gib in Sekunden an.', sym: 't', wert: 499, einheit: 's', st: 0, tol: 0.005, fallen: [{ wert: 8.3, hinweis: 'Gefragt sind Sekunden, nicht Minuten.' }], weg: ['$t = \\frac{s}{c} = \\frac{1{,}496 \\cdot 10^{11}\\,\\text{m}}{2{,}998 \\cdot 10^8\\,\\text{m/s}} \\approx 499\\,\\text{s}$'] },
+        { frage: 'Ein roter Laserstrahl läuft aus der Luft ins Wasser. Welche Größe bleibt gleich?', richtig: 'die Frequenz', falsch: ['die Wellenlänge', 'die Geschwindigkeit', 'die Richtung bei schrägem Einfall'] },
+      ],
+      schwer: [
+        () => { const d = z.aus([10, 20, 30, 50]), n = z.aus([1.46, 1.48, 1.5]); const t = +((d * 1000 * n) / 2.998e8 * 1e6).toFixed(2); return { art: 'zahl', frage: `Ein Signal läuft durch ${d} km Glasfaser (n = ${de(n)}). Wie lange ist es unterwegs? Gib in Mikrosekunden an.`, sym: 't', wert: t, einheit: 'µs', st: 1, tol: 0.005, fallen: [{ wert: +(t / n).toFixed(2), hinweis: 'In der Faser ist das Licht langsamer als im Vakuum.' }, { wert: t / 1000, hinweis: 'Rechne km in m und s in µs um.' }], weg: [`$c_n = \\frac{c}{n} = \\frac{2{,}998 \\cdot 10^8}{${tz(n)}}\\,\\frac{\\text{m}}{\\text{s}} \\approx ${tz(2.998 / n, 3)} \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}$`, `$t = \\frac{s}{c_n} = \\frac{${tz(d * 1000)}\\,\\text{m}}{c_n} \\approx ${tz(t, 1)}\\,\\text{µs}$`] }; },
+        { art: 'zahl', frage: 'Fizeaus Anordnung: Das Licht läuft 8,6 km zu einem Spiegel und zurück. Wie lange ist es unterwegs? Gib in Mikrosekunden an.', sym: 't', wert: 57.4, einheit: 'µs', st: 1, tol: 0.01, fallen: [{ wert: 28.7, hinweis: 'Das Licht läuft hin und zurück.' }], weg: ['$s = 2 \\cdot 8{,}6\\,\\text{km} = 17{,}2 \\cdot 10^3\\,\\text{m}$', '$t = \\frac{s}{c} = \\frac{17{,}2 \\cdot 10^3}{2{,}998 \\cdot 10^8}\\,\\text{s} \\approx 57{,}4\\,\\text{µs}$'] },
+        { art: 'offen', frage: 'Nur eA: Eine UV-Quelle (300 nm) und eine rote Lampe (700 nm) strahlen. Vergleiche die Energie eines Photons und erkläre, warum nur eine davon Sonnenbrand verursachen kann.', muster: '$E = h\\frac{c}{\\lambda}$: bei 300 nm etwa $6{,}6 \\cdot 10^{-19}$ J, bei 700 nm etwa $2{,}8 \\cdot 10^{-19}$ J. Die UV-Portion hat gut die doppelte Energie und kann Bindungen in Molekülen wie der DNA verändern. Bei rotem Licht reicht eine Portion dafür nicht, mehr Intensität bedeutet nur mehr solche Portionen und mehr Wärme.', punkte: ['E = h·f mit beiden Wellenlängen', 'Verhältnis etwa 2,3', 'Energie je Portion entscheidet, nicht die Intensität'] },
+        { art: 'offen', frage: 'Weißes Licht fällt schräg auf ein Glasprisma. Erkläre mit n und c, warum ein Spektrum entsteht und welche Farbe am stärksten abgelenkt wird.', muster: 'Die Brechzahl von Glas hängt von der Wellenlänge ab (Dispersion). Für violettes Licht ist n am größten, es ist im Glas am langsamsten und wird an beiden Grenzflächen am stärksten gebrochen. So fächern die Farben auf, rot wird am wenigsten abgelenkt.', punkte: ['n hängt von λ ab', 'violett: größtes n, kleinste Geschwindigkeit', 'violett am stärksten, rot am wenigsten abgelenkt'] },
+      ] },
+    { id: 'phaenomene', titel: 'Polarisation, Streuung, Strahlung', text: 'Erscheinungen erklären',
+      leicht: [
+        { frage: 'Zwei Polfilter stehen gekreuzt (90°). Was kommt hinter dem zweiten an?', richtig: 'praktisch kein Licht', falsch: ['die Hälfte des Lichts', 'das ganze Licht', 'nur blaues Licht'] },
+        { frage: 'Welche Eigenschaft des Lichts zeigt die Polarisation?', richtig: 'Licht ist eine Querwelle.', falsch: ['Licht ist eine Längswelle.', 'Licht braucht einen Träger.', 'Licht ist unendlich schnell.'] },
+        { art: 'zuordnen', frage: 'Welche Erscheinung steckt dahinter?', paare: [['Regenbogenfarben am Prisma', 'Dispersion'], ['blauer Himmel', 'Streuung'], ['Brille nimmt Spiegelungen weg', 'Polarisation']], dazu: ['Resonanz'] },
+        { art: 'sortieren', frage: 'Infrarot oder Ultraviolett?', gruppen: { Infrarot: ['Wärmebildkamera', 'Signal der Fernbedienung', 'Rotlichtlampe'], Ultraviolett: ['Sonnenbrand', 'Echtheitsprüfung von Geldscheinen', 'Entkeimungslampe'] } },
+      ],
+      mittel: [
+        { art: 'zahl', frage: 'Polarisiertes Licht der Intensität 80 W/m² trifft auf ein ideales Filter, das um 60° gegen die Schwingungsrichtung gedreht ist. Welche Intensität kommt durch?', sym: 'I', wert: 20, einheit: 'W/m²', fallen: [{ wert: 40, hinweis: 'Der Cosinus wird quadriert.' }, { wert: 60, hinweis: 'Es zählt $\\cos^2$, nicht $\\sin^2$.' }], weg: ['$I = I_1 \\cos^2\\varphi = 80 \\cdot \\cos^2 60°\\,\\frac{\\text{W}}{\\text{m}^2}$', '$I = 80 \\cdot 0{,}25\\,\\frac{\\text{W}}{\\text{m}^2} = 20\\,\\frac{\\text{W}}{\\text{m}^2}$'] },
+        { frage: 'Warum sieht die Sonne kurz vor dem Untergang rot aus?', richtig: 'Auf dem langen Weg wird viel kurzwelliges Licht zur Seite gestreut.', falsch: ['Die Sonne ist abends kühler und sendet deshalb rotes Licht.', 'Die Luft wirkt wie ein Spiegel, der nur Rot durchlässt.', 'Rotes Licht ist schneller und kommt deshalb allein an.'] },
+        { frage: 'Ein Astronaut auf dem Mond sieht den Himmel auch bei Sonnenschein schwarz. Warum?', richtig: 'Ohne Atmosphäre wird kein Sonnenlicht zu ihm gestreut.', falsch: ['Das Sonnenlicht ist auf dem Mond zu schwach.', 'Licht kann sich im Vakuum nicht ausbreiten.', 'Der Mondstaub verschluckt alles Licht des Himmels.'] },
+        { frage: 'Welche Aussagen über elektromagnetische Wellen im Vakuum stimmen?', richtig: ['Alle sind gleich schnell.', 'Sie brauchen keinen Träger.', 'Größere Frequenz bedeutet kleinere Wellenlänge.'], falsch: ['Röntgenstrahlung ist schneller als Radiowellen.'] },
+      ],
+      schwer: [
+        { art: 'zahl', frage: 'Zwischen zwei gekreuzte ideale Polfilter wird ein drittes im Winkel von 45° gestellt. Unpolarisiertes Licht der Intensität 200 W/m² fällt ein. Welche Intensität kommt am Ende an?', sym: 'I', wert: 25, einheit: 'W/m²', fallen: [{ wert: 0, hinweis: 'Das mittlere Filter dreht die Schwingungsrichtung. Verfolge das Licht Filter für Filter.' }, { wert: 50, hinweis: 'Der erste Filter halbiert, dann folgt zweimal $\\cos^2 45°$.' }], weg: ['nach Filter 1: $100\\,\\text{W/m}^2$', 'nach Filter 2: $100 \\cdot \\cos^2 45° = 50\\,\\text{W/m}^2$', 'nach Filter 3: $50 \\cdot \\cos^2 45° = 25\\,\\text{W/m}^2$'] },
+        { art: 'zahl', frage: 'Die Streuung an Luftmolekülen ist etwa proportional zu 1/λ⁴. Wievielmal so stark wird Licht mit 450 nm gestreut wie Licht mit 650 nm?', sym: 'k', wert: 4.35, einheit: '', st: 1, tol: 0.03, fallen: [{ wert: 1.44, hinweis: 'Das Verhältnis der Wellenlängen muss hoch 4 genommen werden.' }], weg: ['$k = \\left(\\frac{650}{450}\\right)^4 \\approx 1{,}444^4 \\approx 4{,}35$'] },
+        { art: 'offen', frage: 'Ein Angler will Fische unter der Wasseroberfläche sehen, aber der Himmel spiegelt sich stark. Erkläre, warum eine Polfilterbrille hilft und wann sie wenig nützt.', muster: 'Schräg am Wasser reflektiertes Licht ist überwiegend waagerecht polarisiert. Die Brille hat eine senkrechte Durchlassrichtung und sperrt es, während das Licht aus dem Wasser teilweise durchkommt. Beim fast senkrechten Blick von oben ist die Reflexion kaum polarisiert, dann hilft die Brille wenig.', punkte: ['Reflexion polarisiert teilweise waagerecht', 'Durchlassrichtung der Brille senkrecht', 'Blickwinkel entscheidet'] },
+        { art: 'offen', frage: 'Beurteile: „UV-Strahlung ist nur bei Hitze gefährlich.“', muster: 'Die Aussage ist falsch. Wärme spürt man vor allem durch Infrarot und sichtbares Licht, UV fühlt man nicht. Auch an kühlen, sonnigen Tagen, im Gebirge, auf Schnee oder bei dünnen Wolken kann viel UV ankommen und Sonnenbrand verursachen.', punkte: ['Wärmegefühl und UV sind verschieden', 'Beispiele mit viel UV trotz Kühle', 'Folge: Schutz unabhängig von der Temperatur'] },
+      ] },
+  ],
+};

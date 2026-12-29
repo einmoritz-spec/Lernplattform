@@ -14,7 +14,7 @@ export default {
       'Die Leistung ist umso größer, je größer die Spannung $U$ und je größer die Stromstärke $I$ ist. Es gilt:',
       { art: 'formel', tex: 'P = U \\cdot I', groessen: [['P', 'Leistung', 'W'], ['U', 'Spannung', 'V'], ['I', 'Stromstärke', 'A']], text: '$1\\,\\text{W} = 1\\,\\text{V} \\cdot 1\\,\\text{A}$' },
       { art: 'beispiel', aufgabe: 'Ein Wasserkocher hat an 230 V eine Leistung von 2000 W. Wie groß ist die Stromstärke?', schritte: ['Gegeben: $U = 230\\,\\text{V}$, $P = 2000\\,\\text{W}$', 'Umstellen: $I = \\frac{P}{U}$', '$I = \\frac{2000\\,\\text{W}}{230\\,\\text{V}} \\approx 8{,}7\\,\\text{A}$'] },
-      'An einer Mehrfachsteckdose liegen alle Geräte parallel. Ihre Stromstärken addieren sich in der gemeinsamen Leitung. Wird die Stromstärke zu groß, erhitzt sich die Leitung. Deshalb schaltet eine **Sicherung** den Stromkreis ab, im Haushalt oft bei mehr als 16 A.',
+      'An einer Mehrfachsteckdose liegen alle Geräte parallel. Ihre Stromstärken addieren sich in der gemeinsamen Leitung. Wird die Stromstärke zu groß, erhitzt sich die Leitung. Davor schützt eine **Sicherung**: Sie schaltet den Stromkreis bei Überlastung ab. Im Haushalt ist sie oft für 16 A ausgelegt.',
       { art: 'modul', laden: () => import('../module/elektrische-leistung-steckdose.js'), titel: 'Wann wird es zu viel?', text: 'Schalte nacheinander Geräte zu und beobachte die Stromstärke. Welche Geräte dürfen zusammen laufen?' },
       { art: 'merke', titel: 'Sicherheit', text: 'Schließe nicht mehrere Geräte mit großer Leistung an dieselbe Mehrfachsteckdose an. Stecke Mehrfachsteckdosen nicht hintereinander.' },
     ] },
@@ -80,7 +80,7 @@ export default {
         () => { const p = z.aus([2, 1.5, 0.5]), t = z.ganz(2, 6); return { art: 'zahl', frage: 'Wie viel Energie wandelt das Gerät um?', gegeben: [['P', `${de(p)} kW`], ['t', `${t} h`]], sym: 'W', wert: p * t, einheit: 'kWh', weg: ['$W = P \\cdot t$', `$W = ${tz(p)}\\,\\text{kW} \\cdot ${t}\\,\\text{h} = ${tz(p * t)}\\,\\text{kWh}$`] }; },
         { frage: 'Welche Einheit ist eine Einheit der Energie?', richtig: ['Kilowattstunde', 'Joule', 'Wattsekunde'], falsch: ['Kilowatt', 'Ampere'] },
         { frage: 'Was misst der Stromzähler im Haus?', richtig: 'die umgewandelte elektrische Energie', falsch: ['die Stromstärke', 'die Spannung', 'die Leistung eines einzelnen Geräts'] },
-        { frage: 'Wodurch sparst du beim Wasserkochen Energie?', richtig: 'Nur so viel Wasser einfüllen, wie du brauchst.', falsch: ['Den Kocher immer ganz füllen.', 'Den Deckel offen lassen.'] },
+        { frage: 'Wodurch sparst du beim Wasserkochen Energie?', richtig: 'Nur so viel Wasser einfüllen, wie du brauchst.', falsch: ['Den Kocher immer ganz füllen, auch für eine Tasse.', 'Den Deckel offen lassen, damit der Dampf entweicht.'] },
       ],
       mittel: [
         () => { const p = z.aus([50, 100, 200, 400]), t = z.aus([3, 4, 5, 6]), d = 30, w = (p * t * d) / 1000; return { art: 'zahl', frage: `Ein Gerät mit ${p} W läuft ${d} Tage lang jeden Tag ${t} Stunden. Wie viele Kilowattstunden sind das?`, wert: w, einheit: 'kWh', fallen: [{ wert: p * t * d, hinweis: 'Das sind Wattstunden. 1000 Wh sind 1 kWh.' }, { wert: (p * t) / 1000, hinweis: 'Das ist die Energie für einen Tag.' }], weg: [`Zeit: $${t}\\,\\text{h} \\cdot ${d} = ${t * d}\\,\\text{h}$`, `$W = ${tz(p / 1000)}\\,\\text{kW} \\cdot ${t * d}\\,\\text{h} = ${tz(w)}\\,\\text{kWh}$`] }; },

@@ -8,7 +8,7 @@ export default {
   einstieg: 'Ein Kilogramm Federn und ein Kilogramm Eisen haben dieselbe Masse, aber der Federsack ist riesig und der Eisenklotz passt in eine Hand. Die Größe, die diesen Unterschied beschreibt, heißt Dichte.',
   abschnitte: [
     { titel: 'Volumen und Masse', teile: [
-      'Jeder Körper nimmt Raum ein. Wie viel, gibt das **Volumen** $V$ an. Die **Masse** $m$ sagt, wie viel ein Körper auf einer Waage anzeigt, gemessen in Gramm oder Kilogramm. Im Alltag sagt man dazu oft „Gewicht“.',
+      'Jeder Körper nimmt Raum ein. Wie viel, gibt das **Volumen** $V$ an. Die **Masse** $m$ ist das, was eine Waage bestimmt, angegeben in Gramm oder Kilogramm. Im Alltag sagt man dazu oft „Gewicht“.',
       { art: 'liste', punkte: ['$1\\,\\text{cm}^3 = 1\\,\\text{ml}$ (ein Würfel mit 1 cm Kantenlänge)', '$1\\,\\text{dm}^3 = 1\\,\\text{l} = 1000\\,\\text{cm}^3$', '$1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$', '$1\\,\\text{kg} = 1000\\,\\text{g}$, $1\\,\\text{t} = 1000\\,\\text{kg}$'] },
       'Das Volumen eines **Quaders** berechnest du aus Länge mal Breite mal Höhe. Flüssigkeiten füllst du in einen Messzylinder. Für einen unregelmäßigen Körper wie einen Stein nimmst du die **Verdrängung**: Er schiebt beim Eintauchen so viel Wasser zur Seite, wie er selbst Platz braucht.',
       { art: 'modul', laden: () => import('../module/dichte-messzylinder.js'), titel: 'Volumen durch Eintauchen', text: 'Tauche einen Körper ein und bestimme sein Volumen aus den beiden Wasserständen. Berechne die Dichte selbst, bevor du die Rechnung einblendest.' },
@@ -16,7 +16,7 @@ export default {
     ] },
     { titel: 'Masse und Volumen gehören zusammen', teile: [
       'Untersuchst du verschieden große Körper aus **demselben** Stoff, findest du: Doppeltes Volumen, doppelte Masse. Dreifaches Volumen, dreifache Masse. Masse und Volumen sind **proportional**.',
-      { art: 'modul', laden: () => import('../module/dichte-waage.js'), titel: 'Würfel wiegen', text: 'Vergrößere den Würfel und beobachte den Quotienten aus Masse und Volumen. Wechsle dann den Stoff und vergleiche die Geraden.' },
+      { art: 'modul', laden: () => import('../module/dichte-waage.js'), titel: 'Würfel wiegen', text: 'Vergrößere den Würfel und beobachte den Quotienten aus Masse und Volumen. Wechsle dann den Stoff und vergleiche, wie weit die m-Achse jeweils reicht.' },
     ] },
     { titel: 'Die Dichte', teile: [
       'Teilt man die Masse durch das Volumen, kommt für einen Stoff immer derselbe Wert heraus. Er heißt **Dichte** $\\rho$ (Rho). Die Dichte ist eine Stoffeigenschaft.',
