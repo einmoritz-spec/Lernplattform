@@ -10,9 +10,9 @@ module.exports = bau({
   hals: [[5.5, 21.8, 4.6, 3.3], [9.6, 25.2, 4.6, 3.6], [13.3, 29.3, 3.6, 3.3]], kopfgelenk: [KX, KY],
   kopf: [k(1.0, .5, 2.5, 3.3), k(3.0, .75, 2.5, 3.9), k(4.6, .50, 2.15, 3.2), k(6.0, -.40, 1.45, 1.65), k(7.8, -1.0, 1.08, 1.2), k(9.6, -1.25, .84, .90)],
   backen: [k(2.8, -.6, 2.7), [2.2, 1.7, 2.1], -12], nase: [k(10.4, -.95), [.55, .50, .60]],
-  maul: { x: KX + 6.7, y: x => KY - 1.62 - .05 * (x - KX - 6.2), kinn: KX + 9.4, dick: .60, zunge: [k(8.4, -2.0, 0), [1.6, .16, .42]] },
-  ohr: { ort: k(1.5, 4.5, 3.15), hoch: 2.85, breit: 2.1, dick: .38, neig: -4, aus: 24, dreh: 48, spitz: .80, fein: .85 },
-  auge: { ort: k(5.65, .70, 1.62), r: .90, tief: .74, iris: [158, 100, 42], ring: [18, 13, 11], um: [98, 57, 35], pupille: .38, richt: [.88, .12, .46], lid: .06, schraeg: .20, weite: 1.2 },
+  maul: { x: KX + 7.1, y: x => KY - 1.90 + .055 * (x - KX - 7.1), kinn: KX + 9.4, dick: .56, linie: [58, 44, 38], zunge: [k(8.4, -2.0, 0), [1.6, .16, .42]] },
+  ohr: { ort: k(1.5, 4.3, 3.05), hoch: 3.0, breit: 2.65, dick: .34, neig: -4, aus: 24, dreh: 48, spitz: 1.05, fein: .62 },
+  auge: { ort: k(5.45, .66, 1.72), r: .92, tief: .74, iris: [124, 74, 32], ring: [16, 12, 10], um: [104, 60, 36], richt: [.86, .14, .49], lid: .10, schraeg: .26, weite: 1.1, pupille: .40, ho: [112, 62, 36], hu: [104, 58, 36] },
   vorn: { g: [[7.0, 21.4, 2.2], [4.3, 15.0, 2.6], [5.7, 6.4, 2.4], [6.4, .95, 2.4]], r: [2.9, 1.9, 1.0, .86], fuss: "pfote", lang: 1.6, breit: .95 },
   hinten: { g: [[-14.4, 22.6, 2.1], [-10.4, 15.4, 2.8], [-17.0, 8.3, 2.5], [-15.0, .95, 2.5]], r: [4.2, 2.5, 1.04, .86], flach: .62, fuss: "pfote", lang: 1.6, breit: .92 },
   mittelfuss: [.35, .55],
@@ -36,9 +36,10 @@ module.exports = bau({
       const stirn = auf(1.6, 3.2, W); c = M(c, [110, 64, 39], stirn * .6); h = M(h, [154, 98, 62], stirn * .6);
       /* dunkler Strich vom inneren Augenwinkel zu den Schnurrhaaren */
       const strich = gl(W, .35 - (U - 6) * .36, .34) * auf(5.6, 6.1, U) * auf(9.0, 7.8, U) * auf(.5, .8, s) * .75; c = M(c, [62, 40, 30], strich); h = M(h, [92, 62, 45], strich);
+      const lid = auf(1.15, .55, Math.hypot((U - 6.0) * .9, (W - .76) + (U - 6.0) * .3)) * auf(.9, 1.3, s) * .28; c = M(c, [54, 34, 26], lid); h = M(h, [78, 50, 36], lid);
       const kn = Math.hypot(U - 10.4, W + .95, s); a = M(a, c, g.kopf); b = M(b, h, g.kopf); l = mi(l, .26 + 1.7 * auf(4, 10, kn) + 1.3 * backe * auf(5.5, 8.5, kn), g.kopf); d = mi(d, .30 + .32 * auf(3, 10, kn), g.kopf); dunkel *= 1 - g.kopf; steif = mi(steif, .18, g.kopf); }
     return { a, b, l, d, dunkel, steif };
   },
-  ohrfell: (rand, innen, y) => innen ? M([146, 128, 116], [214, 204, 190], auf(.25, .95, rand)) : M([126, 78, 48], [34, 27, 25], auf(-.45, 0, y)),
+  ohrfell: (rand, innen, y) => innen ? M(M([120, 104, 94], [218, 209, 196], auf(.2, .62, rand)), M([150, 92, 56], [44, 34, 30], auf(-.45, .1, y)), auf(.70, .84, rand)) : M([126, 78, 48], [34, 27, 25], auf(-.45, 0, y)),
   wesen: { bauch: 8.0, gesaess: 7.4, schwanzdick: [2.6, 3.4, 4.0, 4.0, 3.2], gewichte: { maeusesprung: 1.2, lauschen: 2.4 } },
 });
