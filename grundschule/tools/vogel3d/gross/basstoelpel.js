@@ -14,7 +14,8 @@ module.exports = (alt, kleid, X) => { const { M } = X, weiss = ["#f6f4e2", "#efe
   /* warmes Weiß wie am Körper, sonst wirkt der Flügel bläulich. Nur die Handschwingen sind schwarz */
   schwinge(g, i, n, seite) { if (g === "HS" && seite !== "u") return { c: "#1d1c1e", saum: ["#3a393b", .08] }; return seite === "u" || g === "HD" ? alt.schwinge(g, i, n, seite) : { c: M(...weiss, i % 3 / 2), saum: ["#ddd8c8", .12] }; },
   fluegel: { ...alt.fluegel, schulter: [13.5, 32.4], spitze: [-45, 31.2], hoehe: 13, schulterfedern: 1.2, schirm: .8, ende: .13, gd: .05 },
-  offen: { ...alt.offen, ort: [9, 32.4, 6], hs: [50, 47, 42, 36.5, 31.5, 27.5, 24.5, 22, 20.5, 19.5], breite: 3, tiefe: 17 },
+  /* lang, schmal und spitz: Handgelenk weit vorn, äußere Handschwingen liegen fast parallel und schließen die Spitze */
+  offen: { ...alt.offen, ort: [9, 32.4, 6], arm: 45, hand: 23, hs: [52, 49.5, 45, 40, 34.5, 29.5, 25, 21, 18, 16], breite: 3.7, tiefe: 14.8, innen: 1.12, winkel: [5, 84, 1.75], knick: [.15, 20] },
   schwanz: { ...alt.schwanz, ort: [-23, 29], winkel: -1, breite: 3.4, dach: .5, ruhe: 5, laengen: [27, 23, 18.6, 15, 12, 10] },
   haltungen: { ruhe: { beine: false }, sitz: { kette: [[-25, 20], [-17.4, 21.4], [-8, 24], [2.4, 27.6], [10.6, 32.6], [15.4, 39.6], [16.4, 46.8], [16.6, 53.4], [18.4, 58], [21.8, 59.6]] },
     picken: { beine: false, kette: [[], [], [], [], [12, 28.6], [19, 32.6], [25.4, 33.6], [31, 30.6], [33.6, 26.4], [35, 23]], kopf: -52 },
