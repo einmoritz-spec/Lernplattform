@@ -22,7 +22,7 @@ module.exports = {
   schwinge: { hand: { c: S, aussen: [200, 190, 50], aussenstark: .6, basis: Y, basislang: .30, nach: i => i > 7 ? { basis: null, aussenstark: .3 } : {} }, arm: { c: S, basis: Y, basislang: .42, aussen: [176, 170, 50], aussenstark: .45 }, schirm: { c: [38, 36, 30], saum: [196, 194, 138], saumbreit: .22 }, handdecken: { c: K }, daumen: { c: K }, grosse: { c: K, spitze: Y, spitzelang: .36 }, mittlere: { c: K, spitze: Y, spitzelang: .5 }, kleine: { c: [118, 124, 46] }, unter: { c: [224, 218, 150] } },
   schwanzfedern: { alle: { c: S, aussen: [150, 146, 50], aussenstark: .5, basis: Y, basislang: .55 }, innen: { c: S, aussen: [128, 130, 52], aussenstark: .6 } },
   extra: gesicht,
-  wesen: { schlag: 20, gewichte: { singen: 2 } },
+  wesen: { lied: "schwatz", schlag: 20, gewichte: { singen: 2 } },
   kleider: { w: {
     farben: { ruecken: [128, 126, 72], schulter: [120, 118, 70], buerzel: [184, 182, 80], oberschwanz: [118, 114, 68], bauch: [232, 230, 218], brust: [214, 212, 164], flanke: [224, 222, 204], nacken: [134, 132, 76], halsseite: [186, 184, 128], kopf: [146, 142, 80], scheitel: [120, 116, 68], stirn: [140, 134, 74], kehle: [208, 206, 164], wange: [172, 166, 94], ohr: [134, 130, 80], zuegel: [156, 150, 96], ring: [176, 172, 112] },
     muster: { ruecken: st([44, 42, 26], .85, .22, 1), schulter: st([44, 42, 26], .8, .22, 1), scheitel: st([40, 38, 24], .85, .16, .9), nacken: st([52, 50, 30], .6, .2, .9), brust: st([56, 52, 34], .9, .19, 1.2), flanke: st([42, 38, 28], .95, .19, 1.15), bauch: st([70, 64, 46], .4, .34, .9), halsseite: st([80, 76, 48], .5, .22, .85), kopf: st([70, 66, 36], .45, .2, .8), wange: false, ohr: false, kehle: false },

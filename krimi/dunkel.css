@@ -11,7 +11,6 @@ html.gs-dunkel{color-scheme:dark;background:#171022;--papier:#2b2239;--linie:#46
 .gs-dunkel .leute .nix{color:color-mix(in srgb,var(--f) 60%,#fff)}
 .gs-dunkel .nein b,.gs-dunkel .melde p>b[style]{filter:brightness(1.35)}
 .gs-dunkel .unten input,.gs-dunkel .dw input{accent-color:#f2c14e}
-.gs-dunkel .kreuz{stroke:#2b2030}
 .gs-dunkel .hilfe input:checked{background:radial-gradient(circle at 35px 50%,#fff 8px,#0000 8.5px) #3c8653}
 .gs-dunkel .knoepfe .haupt,.gs-dunkel .weiter,.gs-dunkel .los,.gs-dunkel .tu .haupt{border-color:#0d0814}
 .gs-dunkel .stufen [aria-pressed=true],.gs-dunkel .knoepfe [aria-pressed=true]{border-color:#0d0814}

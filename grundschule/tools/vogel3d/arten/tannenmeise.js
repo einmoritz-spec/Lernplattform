@@ -2,7 +2,7 @@
 const W = [236, 236, 230], S = [24, 25, 30], GR = [116, 128, 138], U = [222, 213, 194];
 module.exports = {
   id: "tannenmeise", name: "Tannenmeise", laenge_cm: 11,
-  gestalt: { rumpf: [.91, .93, .96], haltung: 22, kopf: 1.08, scheitel: .08, stirn: .06, nacken: .25, bein: .96, beindicke: 1.0 },
+  gestalt: { rumpf: [.91, .93, .96], haltung: 13, kopf: 1.08, scheitel: .08, stirn: .06, nacken: .25, bein: .96, beindicke: 1.0, ruecken: .6, hals: [.10, .10], kehle: 1.3 },
   schwanz: { l: .96, b: .92, winkel: -45, kerbe: .12 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.08, spitz: .05 },
   schnabel: { l: .46, h: .92, b: .9, kegel: .42, oben: [30, 31, 36], unten: [56, 58, 64] }, auge: { r: .95, iris: [42, 24, 18], ring: [40, 40, 46] }, beinfarbe: [86, 100, 120], krallen: [52, 58, 70],
   farben: { ruecken: GR, schulter: GR, buerzel: [140, 138, 122], oberschwanz: [96, 104, 112], bauch: U, brust: [226, 220, 206], flanke: [196, 170, 132], steiss: [208, 190, 158], hose: [178, 162, 134], halsseite: GR, nacken: GR, kopf: S, kehle: S, ring: S },
@@ -23,5 +23,5 @@ module.exports = {
     /* Latz: unter dem Kinn breit, an den Rändern ausgefranst */
     if (o.x > .8 && o.unten > .1) o.misch(S, o.auf(-1.62, -1.38, o.dy + (o.zufall - .5) * .3 + .25 * o.z - .12 * o.rauschen(5)) * o.auf(-1.2, -.8, o.dx) * o.auf(1.1, .85, o.z) * o.auf(4.95, 4.7, o.y));
   },
-  wesen: { schlag: 19, gewichte: { knicksen: .4, singen: 2, picken: 1.8 } }
+  wesen: { lied: "meise", schwanz: .3, hang: .3, schlag: 19, gewichte: { singen: 2, picken: 1.8 } }
 };

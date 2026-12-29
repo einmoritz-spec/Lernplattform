@@ -8,5 +8,5 @@ module.exports = {
   auge: { ...R.auge, r: .8 },
   muster: { kehle: { art: "strich", farbe: [50, 52, 68], staerke: .9, abstand: .1, gross: 3.2 }, kinn: null, brust: { art: "strich", farbe: [50, 52, 66], staerke: .55, abstand: .24, gross: 1.7 } },
   schiller: { ueberall: .11, a: [56, 70, 130], b: [92, 60, 138] },
-  wesen: { gang: "laufen", schlag: 3.8, flugschwanz: -.1, gleiten: .55, wippen: 0, schwanz: .25, ruf: 3, gewichte: { knicksen: 0, picken: 2.4 } }
+  wesen: { gang: "laufen", schlag: 3.8, flugschwanz: -.1, gleiten: .55, wippen: 0, schwanz: .25, ruf: 3, gewichte: { picken: 2.4 } }
 };

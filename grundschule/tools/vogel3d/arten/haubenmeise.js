@@ -3,7 +3,7 @@ const W = [220, 219, 212], S = [26, 26, 30], BR = [128, 108, 82];
 const zug = (P, x, y) => { let d = 9; for (let i = 1; i < P.length; i++) { const [a, b] = P[i - 1], [c, e] = P[i], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))); d = Math.min(d, Math.hypot(x - a - u * t, y - b - v * t)); } return d; };
 module.exports = {
   id: "haubenmeise", name: "Haubenmeise", laenge_cm: 11.5,
-  gestalt: { rumpf: [.97, .93, .96], haltung: 22, kopf: 1.0, scheitel: .08, stirn: .06, haube: .95, haubespitz: 1, haubeauf: 2.6, bein: 1.02, beindicke: 1.05 },
+  gestalt: { rumpf: [.97, .93, .96], haltung: 13, kopf: 1.0, scheitel: .08, stirn: .06, haube: .95, haubespitz: 1, haubeauf: 2.6, bein: 1.02, beindicke: 1.05, ruecken: .6, hals: [.14, .12], kehle: 1.3 },
   schwanz: { l: 1.22, b: .95, winkel: -46, kerbe: .06 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.12, spitz: .05 },
   schnabel: { l: .42, h: 1.12, b: 1.0, kegel: .55, oben: [32, 32, 36], unten: [52, 50, 54] }, auge: { r: .95, iris: [128, 36, 24], ring: [34, 30, 32] }, beinfarbe: [88, 104, 128], krallen: [66, 74, 92],
   farben: { ruecken: BR, schulter: BR, buerzel: [140, 118, 88], oberschwanz: [124, 104, 80], bauch: [222, 216, 202], brust: [224, 219, 207], flanke: [200, 168, 126], steiss: [204, 180, 142], hose: [180, 160, 130], halsseite: BR, nacken: [120, 102, 80], kopf: W, kehle: W, ring: [168, 158, 146] },
@@ -28,5 +28,5 @@ module.exports = {
       o.misch(S, o.auf(br + .08, br - .06, z + r) * o.auf(-.22, -.32, dy + r - .3 * Math.max(0, dx - .5)) * o.auf(-1.34, -1.18, dy + r) * o.auf(-.35, -.1, dx - .25 * (dy + .3)));
     }
   },
-  wesen: { schlag: 18, gewichte: { knicksen: .4, singen: 1.6, picken: 1.8, warnen: .8 } }
+  wesen: { lied: "meise", schwanz: .3, hang: .3, schlag: 18, gewichte: { singen: 1.6, picken: 1.8, warnen: .8 } }
 };

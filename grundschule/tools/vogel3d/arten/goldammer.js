@@ -35,7 +35,7 @@ module.exports = {
     /* gelber Mittelscheitel und Kehle ohne Kante, rostig überhauchte Brustseite */
     if (o.unten > .5 && o.Z.kopf < .4) o.misch([150, 110, 44], o.auf(.9, .2, Math.hypot((o.x - 2.2) * .9, (o.y - 3.35) * 1.5)) * o.auf(.45, 1.0, Math.abs(o.z)) * .5);
   },
-  wesen: { schlag: 16, gang: "huepfen", wippen: 0, gewichte: { singen: 2, knicksen: .3 } },
+  wesen: { lied: "ammer", schlag: 16, gang: "huepfen", wippen: 0, gewichte: { singen: 2 } },
   kleider: {
     w: {
       farben: { ruecken: [132, 108, 68], schulter: [126, 100, 62], bauch: [224, 206, 110], brust: [186, 164, 88], flanke: [194, 172, 104], steiss: [228, 218, 160], nacken: [128, 116, 72], halsseite: [168, 150, 82], kopf: [196, 172, 74], kehle: [224, 200, 80], wange: [168, 146, 80], ohr: [132, 114, 68], scheitel: [128, 112, 58], stirn: [160, 138, 58], zuegel: [184, 162, 90], ueberauge: [226, 200, 74], augenstrich: [112, 94, 54], kinn: [228, 204, 90], ring: [208, 186, 90] },

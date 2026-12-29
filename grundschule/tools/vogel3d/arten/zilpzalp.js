@@ -16,5 +16,5 @@ module.exports = {
     o.misch([78, 66, 46], .55 * auf(.12, .05, Math.abs(dy + .01 + .05 * auf(0, -1, dx))) * vorn);
     o.misch([180, 167, 118], .6 * auf(.095, .04, Math.abs(dy - .29 + .02 * dx + .10 * auf(-.4, -1.2, dx))) * vorn);
     const r = Math.hypot(dx, dy); o.misch([204, 193, 154], .85 * auf(.36, .30, r) * auf(.19, .23, r) * auf(.07, .13, Math.abs(dy))); },
-  wesen: { schlag: 19, wippen: .6, gewichte: { singen: 2 } }
+  wesen: { lied: "zilpzalp", schlag: 19, wippen: .6, gewichte: { singen: 2 } }
 };

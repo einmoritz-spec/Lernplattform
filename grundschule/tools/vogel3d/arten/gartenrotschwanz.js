@@ -16,7 +16,7 @@ module.exports = {
   schwinge: { hand: { c: [80, 71, 64], saum: [132, 118, 105] }, arm: { c: [84, 75, 67], saum: [140, 126, 112] }, schirm: { c: [86, 77, 69], saum: [156, 140, 124] }, handdecken: { c: [80, 72, 65] }, daumen: { c: [72, 66, 61] }, grosse: { c: [88, 82, 78], saum: [146, 136, 126] }, mittlere: { c: [100, 102, 107] }, kleine: { c: [112, 117, 126] }, unter: { c: [216, 158, 112] } },
   schwanzfedern: { alle: { c: [194, 91, 45] }, innen: { c: [92, 56, 40] }, aussen: { c: [198, 94, 46] } },
   extra: maske(1),
-  wesen: { gang: "huepfen", schlag: 13, wippen: .7, zittern: 1, gewichte: { knicksen: 4, singen: 2.4, picken: 1.4 } },
+  wesen: { schwanz: 0.3, gang: "huepfen", schlag: 13, wippen: .7, zittern: 1, gewichte: { knicksen: 1.4, singen: 2.4, picken: 1.4 } },
   kleider: {
     w: { extra(o) {}, farben: { kopf: [142, 124, 105], ruecken: [140, 121, 101], schulter: [140, 121, 101], brust: [214, 180, 144], bauch: [234, 224, 208], flanke: [216, 184, 150], steiss: [232, 196, 160], kehle: [230, 218, 200], kinn: [232, 221, 204], halsseite: [160, 140, 118], nacken: [140, 121, 101], scheitel: [136, 117, 98], wange: [164, 144, 122], ohr: [148, 128, 107] }, auge: { ring: [226, 212, 190] }, schwinge: { mittlere: { c: [122, 105, 88] }, kleine: { c: [134, 115, 96] }, grosse: { c: [106, 91, 77], saum: [170, 148, 122] } } },
     winter: { extra: maske(.8), farben: { kehle: [120, 108, 98], kinn: [96, 86, 80], ruecken: [132, 124, 116], nacken: [134, 127, 120], scheitel: [136, 129, 121], kopf: [134, 126, 118], brust: [210, 134, 84] }, muster: { brust: { art: "saum", farbe: [232, 196, 160], staerke: .15 }, wange: { art: "saum", farbe: [120, 108, 96], staerke: .3 } } } },

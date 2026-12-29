@@ -5,7 +5,7 @@ const zug = (P, x, y) => { let d = 9; for (let i = 1; i < P.length; i++) { const
 const BART = [[.68, .0, .07], [.34, -.05, .20], [.22, -.36, .28], [.12, -.72, .19], [.02, -1.02, .09], [-.04, -1.26, .01]];
 module.exports = {
   id: "bartmeise", name: "Bartmeise", laenge_cm: 14.5,
-  gestalt: { rumpf: [.98, .94, .94], haltung: 18, kopf: .97, scheitel: .08, stirn: .12, nacken: .5, bein: .96, beindicke: 1.1 },
+  gestalt: { rumpf: [.98, .94, .94], haltung: 13, kopf: .97, scheitel: .08, stirn: .12, nacken: .5, bein: .96, beindicke: 1.1, ruecken: .6, hals: [.10, .06], kehle: 1.3 },
   schwanz: { l: 2.1, b: 1.0, winkel: -40, stufe: 1.3 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.02, spitz: -.04 },
   schnabel: { l: .42, h: .95, b: .6, kegel: .45, bogen: .2, oben: [222, 146, 40], unten: [232, 176, 66], rand: [176, 112, 36], spitze: [150, 100, 40], spitzeab: .75 },
   auge: { r: .94, iris: [224, 160, 60], ring: [44, 36, 30] }, beinfarbe: [36, 32, 34], krallen: [28, 24, 26],
@@ -24,7 +24,7 @@ module.exports = {
       o.misch(S, o.auf(.035, -.045, zug(BART, dx, dy) + .07 * r + .05 * o.rauschen(6) - .025) * o.auf(.25, .45, z));
     }
   },
-  wesen: { schlag: 15, gewichte: { knicksen: .4, singen: 1.4, picken: 2 } },
+  wesen: { lied: "fein", schwanz: .3, hang: .3, schlag: 15, gewichte: { singen: 1.4, picken: 2 } },
   kleider: { w: {
     schnabel: { oben: [176, 124, 58], unten: [222, 168, 80], rand: [150, 104, 46], spitze: [90, 66, 44] },
     farben: { kopf: [166, 128, 94], nacken: [172, 124, 80], halsseite: [180, 150, 122], brust: [212, 196, 176], bauch: [220, 204, 184], steiss: [214, 182, 144], kehle: [222, 212, 196] },

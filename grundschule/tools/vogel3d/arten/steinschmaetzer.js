@@ -34,6 +34,6 @@ module.exports = {
   schwinge: { hand: { c: [42, 38, 37], saum: [86, 79, 73] }, arm: { c: [40, 37, 36], saum: [104, 94, 85] }, schirm: { c: [40, 37, 36], saum: [126, 112, 98] }, handdecken: { c: [36, 33, 33] }, daumen: { c: [32, 30, 30] }, grosse: { c: [38, 35, 35], saum: [104, 94, 85] }, mittlere: { c: [35, 32, 32] }, kleine: { c: [36, 34, 34] }, unter: { c: [150, 146, 142] } },
   schwanzfedern: { alle: { c: [246, 245, 241], spitze: [30, 28, 29] }, innen: { c: [30, 28, 29], basis: [246, 245, 241] }, aussen: { c: [246, 245, 241], spitze: [30, 28, 29] } },
   extra(o) { kopfzeichnung(o, M); },
-  wesen: { gang: "laufen", schlag: 12, wippen: .9, gewichte: { knicksen: 4.5, singen: 1.2, picken: 2.4 } },
+  wesen: { schwanz: 0.5, gang: "laufen", schlag: 12, wippen: .9, gewichte: { knicksen: 3.5, singen: 1.2, picken: 2.4 } },
   kleider: { w: { extra(o) { kopfzeichnung(o, W); }, farben: { ruecken: [160, 142, 120], schulter: [160, 142, 120], nacken: [160, 143, 122], scheitel: [156, 139, 118], stirn: [178, 160, 137], zuegel: [120, 102, 85], augenstrich: [112, 94, 77], ohr: [142, 118, 94], wange: [220, 194, 160], ueberauge: [238, 226, 206], brust: [232, 202, 162] }, schwinge: { hand: { c: [78, 67, 57], saum: [140, 122, 101] }, arm: { c: [82, 70, 60], saum: [156, 136, 112] }, schirm: { c: [84, 72, 61], saum: [176, 154, 127] }, handdecken: { c: [76, 65, 56] }, daumen: { c: [70, 60, 52] }, grosse: { c: [84, 72, 61], saum: [170, 148, 121] }, mittlere: { c: [92, 79, 67], saum: [168, 146, 120] }, kleine: { c: [116, 101, 85] } } } },
 };

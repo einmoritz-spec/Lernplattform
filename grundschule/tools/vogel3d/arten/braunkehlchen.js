@@ -36,6 +36,6 @@ module.exports = {
   schwinge: { hand: { c: [72, 59, 48], saum: [130, 107, 80] }, arm: { c: [74, 60, 48], saum: [156, 127, 93] }, schirm: { c: [66, 53, 43], saum: [178, 145, 104] }, handdecken: { c: [66, 54, 45], basis: [240, 237, 230] }, daumen: { c: [58, 47, 39] }, grosse: { c: [70, 56, 45], saum: [170, 138, 99] }, mittlere: { c: [236, 232, 223], nach: i => (i > 3 ? { c: [78, 62, 49], saum: [170, 138, 99] } : {}) }, kleine: { c: [104, 83, 61] }, unter: { c: [214, 194, 166] } },
   schwanzfedern: { alle: { c: [66, 53, 43], basis: [242, 239, 232], saum: [190, 162, 126] }, innen: { c: [62, 50, 41], basis: [240, 236, 228] }, aussen: { c: [66, 53, 43], basis: [242, 239, 232], saum: [190, 162, 126] } },
   extra(o) { zeichnung(o, M); },
-  wesen: { gang: "huepfen", schlag: 14, wippen: .8, gewichte: { knicksen: 4, singen: 2, picken: 1 } },
+  wesen: { zucken: 1, schwanz: 0.4, gang: "huepfen", schlag: 14, wippen: .8, gewichte: { knicksen: 2.5, singen: 2, picken: 1 } },
   kleider: { w: { extra(o) { zeichnung(o, W); }, farben: { ohr: [142, 113, 82], wange: [138, 109, 79], zuegel: [150, 122, 92], augenstrich: [116, 92, 68], ueberauge: [236, 218, 186], brust: [228, 178, 128], kehle: [236, 200, 156], scheitel: [128, 101, 73], bart: [238, 220, 190] }, schwinge: { mittlere: { c: [116, 94, 70], spitze: [226, 210, 184] }, handdecken: { c: [70, 58, 48] } } } },
 };

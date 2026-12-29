@@ -27,7 +27,7 @@ module.exports = {
     const d = Math.hypot((o.x - 2.0) / 1.15, (o.y - 3.45) / .95, (Math.abs(o.z) - 1.0) / 1.05), w = o.auf(1.25, .7, d + (o.rauschen(3.2) - .5) * .55) * o.auf(.3, .7, o.unten) * o.auf(4.45, 4.05, o.y);
     o.misch([ROT[0] + 50 * (o.zufall - .5), ROT[1] + 30 * (o.zufall - .5), ROT[2]], w * .88);
   },
-  wesen: { schlag: 19, gewichte: { singen: 2.4 } },
+  wesen: { lied: "schwatz", schlag: 19, gewichte: { singen: 2.4 } },
   kleider: { w: {
     farben: { ruecken: [134, 100, 68], schulter: [130, 94, 62], buerzel: [166, 144, 116], bauch: [228, 218, 198], brust: [204, 162, 118], flanke: [192, 140, 96], nacken: [140, 124, 106], halsseite: [160, 144, 122], kopf: [142, 124, 104], scheitel: [128, 108, 88], stirn: [140, 120, 98], kehle: [218, 206, 184], wange: [152, 134, 112], ohr: [128, 108, 90], zuegel: [156, 140, 118], ueberauge: [168, 150, 126], ring: [190, 174, 150] },
     muster: { ruecken: st([60, 40, 28], .85, .22, 1), schulter: st([60, 40, 28], .75, .24, 1), scheitel: st([58, 44, 34], .8, .16, .9), nacken: st([80, 64, 50], .5, .22, .9), brust: st([92, 64, 44], .75, .22, 1), flanke: st([100, 68, 46], .8, .22, 1.1), kehle: st([112, 90, 72], .7, .18, .85), halsseite: st([92, 72, 54], .45, .22, .85), wange: false },

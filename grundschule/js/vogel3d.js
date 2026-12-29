@@ -347,9 +347,9 @@ function bild(gl, bin, federbild, wahl = {}) {
     for (const s of [1, -1]) {
       const o = s > 0 ? h.fr : h.fl, w = s > 0 ? h.sr : h.sl, vw = s > 0 ? h.vr : h.vl, t = auf(0, 1, o);
       /* angelegt: am Körper entlang, Fläche zeigt zur Seite. offen: waagerecht, Schlag um die Längsachse */
-      const hg = h.hang * (1 - t); const pl = h.plust; const Xz = v.e([-1, -.308 - .20 * hg - (art.fluegel.fall || 0), .022 + .10 * hg]), Nz0 = [-.05, .214, 1]; const Nz = v.e(v.p(Nz0, Xz, -v.k(Nz0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz);
+      const hg = h.hang * (1 - t); const pl = h.plust; const Xz = v.e([-1, -.308 - .20 * hg - (art.fluegel.fall || 0) - .11 * (art.senk || 0), .022 + .10 * hg]), Nz0 = [-.05, .214, 1]; const Nz = v.e(v.p(Nz0, Xz, -v.k(Nz0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz);
       const fw = q.a(1, 0, 0, -w), Xo = q.dreh(fw, v.e([-1, vw, 0])), Yo = q.dreh(fw, [0, 0, 1]), qo = q.achsen(Xo, Yo, v.x(Xo, Yo)); const r = q.misch(qz, qo, t);
-      const X = q.dreh(r, [1, 0, 0]), Y = q.dreh(r, [0, 1, 0]), N = q.dreh(r, [0, 0, 1]), ur = v.mi(rum([1.08 + (art.fluegel.vor || 0), 4.50 - .06 * hg + (art.fluegel.hoch || 0), 1.73 + .14 * hg]), rum([.95, 4.10, .95]), t); const sp = a => [a[0], a[1], a[2] * s]; const Yk = Y;
+      const X = q.dreh(r, [1, 0, 0]), Y = q.dreh(r, [0, 1, 0]), N = q.dreh(r, [0, 0, 1]), ur = v.mi(rum([1.08 + (art.fluegel.vor || 0), 4.50 - .06 * hg + (art.fluegel.hoch || 0) - .10 * (art.senk || 0), 1.73 + .14 * hg]), rum([.95, 4.10, .95]), t); const sp = a => [a[0], a[1], a[2] * s]; const Yk = Y;
       GM.push(rahmen(G.K, sp(v.m(X, WG)), sp(v.m(Yk, WG)), sp(v.m(N, WG)), sp(ur))); GR.push([mi(.472, .10, t), mi(.394, .8, t), mi(.055, .0, t), s > 0 ? 1 : -1]);
       const gz = [.18, PI - .42, .40], go = [.95, 1.98, 1.50], g = [0, 1, 2].map(i => mi(gz[i], go[i], t)), S = [0, 0], El = [OBERARM * cos(g[0]), OBERARM * sin(g[0])], Ha = [El[0] + UNTERARM * cos(g[1]), El[1] + UNTERARM * sin(g[1])], Sp = [Ha[0] + HAND * cos(g[2]), Ha[1] + HAND * sin(g[2])];
       const va = [-sin(g[1]) * -1, cos(g[1]) * -1]; /* Vorderkante des Unterarms */ const vk = [mi(0, -1, t), mi(1, .1, t)];

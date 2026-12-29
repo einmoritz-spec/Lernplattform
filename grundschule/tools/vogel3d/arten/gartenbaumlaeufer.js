@@ -7,10 +7,10 @@ function bau(T) {
   const { BR, DU, HE, BI, FL, U } = T, fl = { c: DU, basis: T.matt, basislang: .5, spitze: BI, spitzelang: .05 };
   const fleck = (abstand, gross, staerke = .95) => ({ art: "tropfen", farbe: HE, staerke, abstand, gross }), strich = (abstand, staerke) => ({ art: "strich", farbe: HE, staerke, abstand });
   return {
-    gestalt: { rumpf: [1.10, .68, .76], haltung: 4, kopf: .86, hals: [.12, .06], kehle: .5, nacken: .9, scheitel: -.04, stirn: -.06, bein: .5, beindicke: .80, zehe: 1.15, kralle: 1.9 },
+    gestalt: { rumpf: [1.12, .72, .76], haltung: 8, kopf: .80, hals: [.18, -.10], ruecken: 1.15, kehle: 1.1, nacken: .9, scheitel: -.04, stirn: -.06, bein: .5, beindicke: .80, zehe: 1.15, kralle: 1.9 },
     schwanz: { l: 1.55, b: .92, winkel: -66, stufe: .80 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.02, spitz: 0 },
     auge: { r: .90, iris: [40, 24, 16], ring: [86, 66, 50] }, beinfarbe: [156, 124, 102], krallen: [92, 72, 58],
-    farben: { ruecken: BR, schulter: BR, buerzel: T.buerzel, oberschwanz: T.buerzel, bauch: U, brust: U, flanke: FL, steiss: T.steiss, hose: FL, halsseite: U, nacken: BR, kopf: BR, scheitel: DU, stirn: DU, kehle: [238, 236, 230], wange: U },
+    farben: { ruecken: BR, schulter: BR, buerzel: T.buerzel, oberschwanz: T.buerzel, bauch: U, brust: U, flanke: FL, steiss: T.steiss, hose: FL, halsseite: U, nacken: BR, kopf: BR, scheitel: DU, stirn: DU, kehle: T.kehle || [238, 236, 230], wange: U },
     muster: { ruecken: fleck(.25, 1.05, .8), schulter: fleck(.26, 1.05, .8), nacken: strich(.17, .7), kopf: strich(.19, .45), scheitel: strich(.15, .8), stirn: strich(.2, .3), buerzel: false, oberschwanz: false, bauch: false, brust: false, flanke: false, kehle: false, wange: false, halsseite: false, hose: false, steiss: false },
     schwinge: { hand: { ...fl, nach: i => i > 6 ? { basis: null } : {} }, arm: fl, schirm: { c: DU, saum: T.matt, saumbreit: .2, spitze: HE, spitzelang: .08 }, handdecken: { c: DU, spitze: HE, spitzelang: .12 }, daumen: { c: DU }, grosse: { c: DU, spitze: T.matt, spitzelang: .16 }, mittlere: { c: DU, spitze: HE, spitzelang: .12 }, kleine: { c: BR, spitze: BI, spitzelang: .2 }, unter: { c: [214, 206, 190] } },
     schwanzfedern: { alle: { c: T.schwanz, aussen: T.saum, aussenstark: .7 } },
@@ -22,20 +22,20 @@ function bau(T) {
         /* dunkle Maske vom Zügel über die Ohrdecken, darunter weiße Kehle */
         const [dm] = zug([[.75, -.02], [.1, -.03], [-.45, -.14], [-1.05, -.22]], dx, dy), maske = o.auf(.23, .12, dm + r);
         const unter = o.auf(-.14, -.26, dy + r - .12 * Math.max(0, dx)) * o.auf(-1.2, -.85, dx + .25 * (dy + .5) + r);
-        o.misch([238, 236, 230], unter); o.misch(T.ohr, maske * .92); o.misch(HE, .5 * maske * o.auf(.60, .72, o.rauschen(9))); weg(Math.max(unter, maske));
+        o.misch(T.kehle || [238, 236, 230], unter * (T.kehle ? .9 : 1)); o.misch(T.ohr, maske * .92); o.misch(HE, .5 * maske * o.auf(.60, .72, o.rauschen(9))); weg(Math.max(unter, maske));
         /* Überaugenstreif */
         const [d, s] = zug(T.streif, dx, dy + r * .4), br = o.auf(T.breit + .045, T.breit - .03, d) * (s < .8 ? T.vorn : 1);
         o.misch(T.weiss, br); weg(br);
       }
     },
-    wesen: { klettern: 1, schlag: 19, gewichte: { knicksen: .2, singen: 1.4, picken: 2.6 } }
+    wesen: { lied: "fein", schwanz: .3, hang: .3, klettern: 1, schlag: 19, gewichte: { singen: 1.4, picken: 2.6 } }
   };
 }
 module.exports = {
   id: "gartenbaumlaeufer", name: "Gartenbaumläufer", laenge_cm: 12.5,
   ...bau({
-    BR: [112, 93, 74], DU: [78, 64, 51], HE: [210, 200, 182], BI: [190, 165, 128], U: [222, 218, 208], FL: [176, 158, 134], buerzel: [138, 108, 78], steiss: [196, 176, 148], schwanz: [112, 90, 70], saum: [146, 120, 92], ohr: [92, 74, 60],
-    weiss: [218, 210, 194], streif: [[.72, .14], [.15, .29], [-.55, .28], [-1.25, .08]], breit: .075, vorn: .5
+    BR: [116, 97, 76], DU: [78, 64, 51], HE: [210, 200, 182], BI: [190, 165, 128], U: [196, 186, 168], FL: [166, 146, 118], buerzel: [138, 108, 78], steiss: [196, 176, 148], schwanz: [112, 90, 70], saum: [146, 120, 92], ohr: [92, 74, 60],
+    kehle: [220, 214, 200], weiss: [214, 206, 188], streif: [[.72, .14], [.15, .29], [-.55, .28], [-1.25, .08]], breit: .075, vorn: .5
   }),
   schnabel: { l: 2.05, h: .74, b: .72, bogen: .85, oben: [64, 50, 42], unten: [188, 164, 140], spitze: [70, 56, 46], spitzeab: .7 },
   bau

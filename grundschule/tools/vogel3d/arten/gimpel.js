@@ -14,6 +14,6 @@ module.exports = {
   schwinge: { hand: { c: [26, 26, 34], schiller: .3 }, arm: { c: BL, schiller: .55 }, schirm: { c: [30, 32, 46], schiller: .35, nach: i => i === 0 ? { c: [118, 120, 132], aussen: [150, 112, 110], aussenstark: .35 } : {} }, handdecken: { c: SZ }, daumen: { c: SZ }, grosse: { c: SZ, spitze: [220, 220, 224], spitzelang: .46 }, mittlere: { c: [34, 34, 42] }, kleine: { c: GR }, unter: { c: [224, 220, 216] } },
   schwanzfedern: { alle: { c: BL, schiller: .35 } },
   extra(o) { kappe(o, SZ); rumpfzeichnung(o, GR); },
-  wesen: { schlag: 15, gewichte: { singen: 1 } },
+  wesen: { lied: "fein", schlag: 15, gewichte: { singen: 1 } },
   kleider: { w: { farben: { buerzel: [126, 118, 112], ruecken: [118, 98, 82], schulter: [124, 102, 84], bauch: [178, 136, 116], brust: [170, 126, 104], flanke: [164, 122, 100], halsseite: [166, 128, 108], kopf: [166, 126, 104], kehle: [174, 132, 110], wange: [164, 122, 100], ohr: [160, 128, 110], nacken: [138, 134, 136], hose: [196, 176, 160] }, extra(o) { kappe(o, SZ); rumpfzeichnung(o, [126, 118, 114]); }, schwinge: { kleine: { c: [118, 106, 96] }, schirm: { nach: i => i === 0 ? { c: [120, 104, 94] } : {} }, grosse: { spitze: [200, 190, 180] } } } }
 };

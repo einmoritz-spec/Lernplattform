@@ -18,5 +18,5 @@ module.exports = {
     o.misch([68, 64, 26], .9 * auf(.125, .06, Math.abs(dy + .01 + .05 * auf(0, -1, dx))) * vorn);
     o.misch([238, 212, 48], auf(.15, .08, Math.abs(dy - .29 + .02 * dx + .12 * auf(-.4, -1.2, dx))) * vorn);
     const r = Math.hypot(dx, dy); o.misch([226, 204, 70], auf(.34, .28, r) * auf(.19, .23, r) * auf(-.04, -.12, dy)); },
-  wesen: { schlag: 19, gewichte: { singen: 3 } }
+  wesen: { lied: "ammer", schlag: 19, gewichte: { singen: 3 } }
 };

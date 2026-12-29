@@ -32,7 +32,7 @@ module.exports = {
     o.misch([222, 222, 220], Math.exp(-Math.pow((y - .29 + .12 * x * x) / .06, 4)) * o.auf(-.5, -.2, x) * o.auf(.95, .7, x) * o.auf(.2, .35, o.z) * .85);
     if (o.z > .2 || x > .55) o.misch(SW, o.auf(.03, -.03, feld(MASKE, x, y) + w * .6));
   },
-  wesen: { schlag: 15, gang: "huepfen", wippen: 0, gewichte: { singen: 1.2, knicksen: .3, warnen: 1.5 } },
+  wesen: { lied: "schwatz", schlag: 15, gang: "huepfen", wippen: 0, gewichte: { singen: 1.2, warnen: 1.5 } },
   kleider: {
     /* Weibchen: braun, keine schwarze Maske, nur ein brauner Ohrfleck, Unterseite hell mit feinen Bogen */
     w: {

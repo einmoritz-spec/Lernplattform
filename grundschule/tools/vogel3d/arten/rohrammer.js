@@ -45,7 +45,7 @@ module.exports = {
     const w = Math.max(haube, latz);
     if (w > .02) { o.misch(K, w); if (w > .35) o.m = { ...o.m, staerke: 0 }; }
   },
-  wesen: { schlag: 17, gang: "huepfen", gewichte: { singen: 1.8, knicksen: .5 } },
+  wesen: { lied: "ammer", schlag: 17, gang: "huepfen", gewichte: { singen: 1.8 } },
   kleider: {
     w: {
       farben: { ruecken: [176, 126, 68], schulter: [164, 108, 56], buerzel: [164, 126, 84], bauch: [236, 224, 196], brust: [222, 192, 146], flanke: [208, 164, 110], steiss: [238, 228, 204], nacken: [170, 128, 80], halsseite: [204, 166, 114], kopf: [150, 110, 68], kehle: [238, 230, 208], wange: [168, 128, 82], ohr: [146, 104, 62], scheitel: [128, 82, 42], stirn: [120, 78, 42], zuegel: [176, 146, 104], ueberauge: [216, 192, 150], kinn: [238, 230, 208] },

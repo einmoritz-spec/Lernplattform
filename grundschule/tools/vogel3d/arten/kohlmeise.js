@@ -15,7 +15,7 @@ const kohl = (breit) => function (o) {
 };
 module.exports = {
   id: "kohlmeise", name: "Kohlmeise", laenge_cm: 14,
-  gestalt: { rumpf: [1.04, .93, .95], haltung: 22, kopf: .97, scheitel: .05, stirn: .05, bein: .98, beindicke: 1.1 },
+  gestalt: { rumpf: [1.04, .93, .95], haltung: 13, kopf: .97, scheitel: .05, stirn: .05, bein: .98, beindicke: 1.1, ruecken: .6, hals: [.14, .12], kehle: 1.3 },
   schwanz: { l: 1.42, b: 1.0, winkel: -50, kerbe: .05 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.15, spitz: .08 },
   schnabel: { l: .50, h: 1.12, b: 1.05, kegel: .5, oben: [36, 36, 40], unten: [56, 58, 64] }, auge: { r: .92, iris: [38, 24, 18], ring: [26, 28, 34] }, beinfarbe: [98, 112, 132], krallen: [58, 62, 72],
   farben: { ruecken: [118, 128, 70], schulter: [112, 124, 74], buerzel: [120, 134, 124], oberschwanz: [104, 124, 146], bauch: GELB, brust: GELB, flanke: [204, 188, 80], steiss: [232, 232, 222], hose: [206, 200, 160], halsseite: [112, 124, 74], kopf: S, kehle: S, ring: S },
@@ -23,6 +23,6 @@ module.exports = {
   schwinge: { hand: { c: [56, 64, 76], aussen: [140, 158, 176], aussenstark: .8 }, arm: { c: [54, 64, 78], aussen: [116, 138, 160], aussenstark: .8 }, schirm: { c: [70, 80, 90], saum: [196, 202, 190], saumbreit: .25 }, handdecken: { c: [66, 80, 100] }, daumen: { c: [60, 72, 90] }, grosse: { c: [78, 98, 122], spitze: W, spitzelang: .26 }, mittlere: { c: [92, 112, 134] }, kleine: { c: [96, 116, 136] }, unter: { c: [206, 208, 206] } },
   schwanzfedern: { alle: { c: [68, 86, 112], aussen: [98, 122, 152], aussenstark: .6 }, aussen: { c: [96, 106, 120], aussen: W, aussenstark: 1, spitze: W, spitzelang: .2 } },
   extra: kohl(.30),
-  wesen: { schlag: 16, gewichte: { knicksen: .4, singen: 2, picken: 1.6 } },
+  wesen: { lied: "meise", schwanz: .3, hang: .3, schlag: 16, gewichte: { singen: 2, picken: 1.6 } },
   kleider: { w: { farben: { bauch: [212, 190, 78], brust: [212, 188, 74] }, extra: kohl(.15) } }
 };

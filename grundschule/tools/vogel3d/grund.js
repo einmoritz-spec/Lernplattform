@@ -10,5 +10,5 @@ module.exports = {
   farben: { ruecken: [110, 90, 70], bauch: [200, 190, 175] }, muster: {},
   schwinge: { hand: { c: d }, arm: { c: d }, schirm: { c: b }, handdecken: { c: d }, daumen: { c: d }, grosse: { c: b }, mittlere: { c: b }, kleine: { c: b }, unter: { c: [170, 160, 148] } },
   schwanzfedern: { alle: { c: d } },
-  wesen: { gang: "huepfen", schlag: 15, wippen: 0, unruhe: 1, gewichte: {} }
+  wesen: { gang: "huepfen", schlag: 15, wippen: 0, unruhe: 1, schwanz: .3, hang: .3, lied: "strophe", gewichte: {} }
 };

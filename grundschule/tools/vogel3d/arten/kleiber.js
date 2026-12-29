@@ -6,7 +6,7 @@ const STRICH = [[1.05, 0], [.3, .03], [-.6, .02], [-1.3, -.16], [-2.0, -.55]];
 module.exports = {
   id: "kleiber", name: "Kleiber", laenge_cm: 14,
   gestalt: { rumpf: [1.14, .93, 1.02], haltung: 4, kopf: 1.02, hals: [.14, -.30], nacken: .92, scheitel: -.08, stirn: -.04, bein: .72, beindicke: 1.3, zehe: 1.3, kralle: 1.45 },
-  schwanz: { l: 1.0, b: 1.1, winkel: -24 }, fluegel: { hoch: .4, fall: -.08, g: 1.15, l: .93, spitz: .14 },
+  schwanz: { l: 1.0, b: 1.1, winkel: -36 }, fluegel: { hoch: .4, fall: -.08, g: 1.15, l: .93, spitz: .14 },
   schnabel: { l: 1.5, h: 1.2, b: .92, kegel: .3, bogen: -.05, oben: [62, 70, 82], unten: [142, 152, 164], spitze: [36, 40, 48], spitzeab: .55 }, auge: { r: .96, iris: [44, 26, 18], ring: [112, 102, 94] }, beinfarbe: [146, 112, 76], krallen: [78, 62, 50],
   farben: { ruecken: BG, schulter: BG, buerzel: [110, 134, 154], oberschwanz: [108, 132, 152], bauch: OR, brust: [214, 156, 100], flanke: [180, 100, 58], steiss: KA, hose: [168, 98, 58], halsseite: OR, nacken: BG, kopf: BG, scheitel: [102, 126, 148], kehle: W, ring: S },
   schwinge: { hand: { c: [66, 74, 86], aussen: [128, 146, 164], aussenstark: .6 }, arm: { c: D, aussen: [100, 122, 144], aussenstark: .9 }, schirm: { c: [96, 118, 140], saum: [60, 70, 86], saumbreit: .18 }, handdecken: { c: [70, 82, 100] }, daumen: { c: D }, grosse: { c: [78, 96, 118], aussen: BG, aussenstark: .8, spitze: [66, 80, 98], spitzelang: .12 }, mittlere: { c: BG }, kleine: { c: BG }, unter: { c: [150, 140, 132] } },
@@ -30,5 +30,5 @@ module.exports = {
     /* Unterschwanzdecken: rostbraun mit weißen Flecken */
     const st = o.Z.steiss; if (st > .4 && o.unten > .3) { o.misch(KA, st); o.misch(W, o.auf(.54, .62, o.rauschen(3.6))); }
   },
-  wesen: { klettern: -1, schlag: 17, gewichte: { knicksen: .2, singen: 1.4, picken: 2.4 } }
+  wesen: { lied: "meise", schwanz: .3, hang: .3, klettern: -1, schlag: 17, gewichte: { singen: 1.4, picken: 2.4 } }
 };

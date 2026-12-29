@@ -41,7 +41,7 @@ module.exports = {
   },
   schwanzfedern: { alle: { c: S, saum: [180, 140, 100], saumbreit: .14 }, 2: { c: S, saum: HELL, saumbreit: .16 }, 3: { c: W, spitze: S, spitzelang: .35 }, 4: { c: W, spitze: S, spitzelang: .28 }, aussen: { c: W, spitze: S, spitzelang: .2 } },
   extra(o) { rost(o, .95, .95, .9, [80, 52, 34]); },
-  wesen: { schlag: 15, gang: "laufen", gewichte: { singen: .8, knicksen: .2 } },
+  wesen: { lied: "ammer", schlag: 15, gang: "laufen", gewichte: { singen: .8 } },
   kleider: {
     w: {
       farben: { ruecken: [146, 114, 82], schulter: [118, 90, 64], buerzel: [176, 140, 102], oberschwanz: [180, 160, 134], nacken: [162, 134, 106], halsseite: [222, 208, 186], kopf: [220, 204, 180], wange: [214, 194, 166], ohr: [190, 154, 118], scheitel: [156, 116, 80], stirn: [184, 154, 118] },
