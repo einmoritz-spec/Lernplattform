@@ -458,7 +458,7 @@ for (const K of KANAL) { K.d0 = K.d; K.v0 = K.v || 0; K.block0 = K.block; }
 const HOECHSTENS = () => Math.max(1, Math.round((st.handy ? 3 : klemm(Math.round(st.breit / 240), 4, 12)) * Szene.viel().zahl));
 /* Regler „Wie viele Tiere?“: kürzere Fenster, höhere Wahrscheinlichkeit, ab Stufe 4 zusätzliche Kanäle. Kanäle auf dem Himmel (block) behalten ihre Länge */
 let stufe = 0; const dabei = K => !(K.stufe > stufe) && !(K.ab > st.breit * (stufe > 4 ? 2 : stufe > 3 ? 1.4 : 1));
-function einteilen() { const v = Szene.viel(); if (v.menge === stufe) return; stufe = v.menge; for (const K of KANAL) if (K.block) K.block = Math.max(4, Math.round(K.block0 * v.dauer / BLEIBT)); else { K.d = K.d0 * v.dauer / BLEIBT; K.v = K.v0 * v.dauer / BLEIBT; } besuche.clear(); begegnung?.leeren(); aktive = []; }
+function einteilen() { const v = Szene.viel(); if (v.menge === stufe) return; stufe = v.menge; for (const K of KANAL) if (K.block) K.block = Math.max(4, Math.round(K.block0 * v.dauer / BLEIBT)); else { K.d = K.d0 * v.dauer / BLEIBT; K.v = K.v0 * v.dauer / BLEIBT; } besuche.clear(); begegnung?.leeren(); aktive = []; bild.ab = 0; }
 const last = (b, t) => { let n = 0; for (const m of b.M) { const a = b.ms / 1000 + (m.S[0]?.a ?? 0); if (t >= a - 1 && t <= b.ms / 1000 + m.t + 1) n += m.kueken ? .12 : m.schwarm ? 2 : m.last || 1; } return n; };
 /* Platz schaffen: Wer den niedrigeren Rang hat, kommt nicht oder mit kleinerem Trupp. Es zählt nur, was schon feststeht, deshalb bleibt alles eine Funktion der Uhr */
 function lichten(k, b) {
