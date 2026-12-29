@@ -122,7 +122,7 @@ Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße
 
 ### Flug der großen Vögel (gemeinsamer Code)
 
-- `d3.offen.knick = [vor, hand]`: Knick am Handgelenk. `vor` ist der Anteil der Armlänge, um den das Handgelenk vorsteht (Standard .05), `hand` die Drehung der Hand nach hinten in Grad (Standard 6).
+- `offen.knick = [vor, hand]`: Knick am Handgelenk. `vor` ist der Anteil der Armlänge, um den das Handgelenk vorsteht (Standard .05), `hand` die Drehung der Hand nach hinten in Grad (Standard 6).
 - `Vogel3D.flugfuss(art)`: Ziel der Füße im Flug. Lange Beine (Lauf über 1.6) gestreckt nach hinten, kurze unter dem Bauchgefieder.
 - Halsfedern folgen der gebogenen Haut (`gelenk()` in `js/vogel3d.js`), nötig sind dafür keine Angaben im Datenblatt.
 - Prüfen: `node gross-pruefen.js <id> --flug` zeigt vier große Ansichten, `--land` stellt Schwimmvögel an Land.

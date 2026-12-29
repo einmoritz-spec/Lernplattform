@@ -50,7 +50,7 @@ const FARBE = `vec3 lin(vec3 c){return c*c*(c*.305306+.682171)+c*.0125229;}`;
 const KNOCHEN = `
 uniform mat4 uK;uniform vec4 uQ[5],uP[5],uE[5],uHQ[12],uHP[12],uHE[12];
 vec3 dr(vec4 q,vec3 p){return p+2.*cross(q.xyz,cross(q.xyz,p)+q.w*p);}
-float stauch=1.;void gelenk(int b,float w,inout vec3 p,inout vec3 n,inout vec3 d){ if(b>4){int i=b-5;vec3 P=dr(uHQ[i],p-uHP[i].xyz)+uHP[i].xyz+uHE[i].xyz,N=dr(uHQ[i],n),D=dr(uHQ[i],d);if(w>0.){int j=i+1;vec3 Pj=dr(uHQ[j],p-uHP[j].xyz)+uHP[j].xyz+uHE[j].xyz,ax=uHP[j].xyz-uHP[i].xyz;N=mix(N,dr(uHQ[j],n),w);D=mix(D,dr(uHQ[j],d),w);vec3 zu=(Pj-P)*(dot(d,ax)/max(dot(ax,ax),1e-4))*uHP[i].w;zu*=min(1.,1.6*length(D)/max(length(zu),1e-5));vec3 D2=D+zu,N2=N-D2*(dot(N,D2)/max(dot(D2,D2),1e-4));P=mix(P,Pj,w);if(uHP[i].w>0.&&dot(N2,N2)>.1){D=D2;N=N2;stauch=clamp(length(D2),.35,1.);}}p=P;n=normalize(N);d=normalize(D);}else if(b>0&&w>0.){vec4 a=normalize(mix(vec4(0,0,0,1),uQ[b],w));p=dr(a,p-uP[b].xyz)+uP[b].xyz+uE[b].xyz*w;n=dr(a,n);d=dr(a,d);} p=(uK*vec4(p,1.)).xyz;n=mat3(uK)*n;d=mat3(uK)*d; }`;
+float stauch=1.;void gelenk(int b,float w,inout vec3 p,inout vec3 n,inout vec3 d){ if(b>4){int i=b-5;vec3 P=dr(uHQ[i],p-uHP[i].xyz)+uHP[i].xyz+uHE[i].xyz,N=dr(uHQ[i],n),D=dr(uHQ[i],d);if(w>0.){int j=i+1;vec3 Pj=dr(uHQ[j],p-uHP[j].xyz)+uHP[j].xyz+uHE[j].xyz,ax=uHP[j].xyz-uHP[i].xyz;N=mix(N,dr(uHQ[j],n),w);D=mix(D,dr(uHQ[j],d),w);vec3 zu=(Pj-P)*(dot(d,ax)/max(dot(ax,ax),1e-4))*uHP[i].w;zu*=min(1.,1.6*length(D)/max(length(zu),1e-5));vec3 D2=D+zu,N2=N-D2*(dot(N,D2)/max(dot(D2,D2),1e-4));P=mix(P,Pj,w);if(uHP[i].w>0.&&dot(N2,N2)>.1){D=D2;N=N2;stauch=clamp(length(D2)*1.12,.35,2.6);}}p=P;n=normalize(N);d=normalize(D);}else if(b>0&&w>0.){vec4 a=normalize(mix(vec4(0,0,0,1),uQ[b],w));p=dr(a,p-uP[b].xyz)+uP[b].xyz+uE[b].xyz*w;n=dr(a,n);d=dr(a,d);} p=(uK*vec4(p,1.)).xyz;n=mat3(uK)*n;d=mat3(uK)*d; }`;
 /* Licht: warme Sonne mit Schatten, kühler Himmel, Widerschein vom Boden. Haariges Material streut weich. */
 const LICHT = `
 uniform vec3 uSonne,uSF,uHimmel,uBoden,uAuge;uniform highp sampler2DShadow uSch;uniform float uAlles,uGross,uWasser;
@@ -82,7 +82,7 @@ void main(){
   vec3 t=normalize(d+n*(heb-fall*1.8*f));vec3 nn=normalize(n-d*(heb-fall*1.6*f)*.85+q*a.x*.26);
   vec3 t2=t,n2=nn,n3=n,r2=g;
   /* am Hals: Wurzel mit der Haut bewegen, die ganze Feder dort neu anlegen, sonst steht sie bei gebeugtem Hals ab */
-  if(b>4){vec3 d3=d,o=r-g;gelenk(b,w,r2,n3,d3);vec3 q3=cross(n3,d3);mat3 A=mat3(n3,d3,q3);r=r2+A*vec3(dot(o,n)*stauch,dot(o,d)*stauch,dot(o,q));nn=normalize(A*vec3(dot(n2,n),dot(n2,d),dot(n2,q)));t=normalize(A*vec3(dot(t2,n),dot(t2,d),dot(t2,q)));}
+  if(b>4){vec3 d3=d,o=r-g;gelenk(b,w,r2,n3,d3);vec3 q3=cross(n3,d3);mat3 A=mat3(n3,d3,q3);r=r2+A*vec3(dot(o,n)*min(1.,stauch),dot(o,d)*stauch,dot(o,q)*clamp(stauch,1.,1.5));nn=normalize(A*vec3(dot(n2,n),dot(n2,d),dot(n2,q)));t=normalize(A*vec3(dot(t2,n),dot(t2,d),dot(t2,q)));}
   else{gelenk(b,w,r,nn,t);gelenk(b,w,r2,n3,t2);}
   vG=n3;vN=nn;vD=t;vP=r;u=vec2(a.x,a.y);vC=lin(iC.rgb)*vec3(1.,.995,.88);vM=vec4(iC.a,iX.x+f*L*3.6,iX.y,iW.w);
   vec4 s=uL*vec4(r+n3*.05,1.);vS=s.xyz*.5+.5;vS.z-=.0016;vD=t;vC*=mix(.34,1.,iW.z);
