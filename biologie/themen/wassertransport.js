@@ -1,4 +1,8 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
+import { balken } from '../diagramm.js';
+const M = {
+  mangel: balken({ titel: 'Wachstum in verschiedenen Nährlösungen', modell: true, y: 'Trockenmasse nach 4 Wochen in g', namen: ['alles enthalten', 'ohne Nitrat', 'ohne Phosphat', 'ohne Magnesium', 'nur Wasser'], reihen: [['Maispflanze', [10, 2, 3, 4, 1]]] }),
+};
 const B = begriffe([
   ['Xylem', 'Leitungsbahn für Wasser und Mineralstoffe'],
   ['Phloem', 'Leitungsbahn für Zucker und andere Nährstoffe'],
@@ -76,18 +80,30 @@ export default {
         { art: 'zuordnen', frage: 'Was gehört zusammen?', paare: [['Xylem', 'Wasser und Mineralstoffe'], ['Phloem', 'Zucker'], ['Wurzelhaar', 'große Oberfläche'], ['Schließzellen', 'regeln die Spaltöffnung']] },
         { frage: 'Welcher Vorgang zieht das Wasser nach oben?', richtig: 'Transpiration', falsch: ['Fotosynthese', 'Bestäubung', 'Quellung'] },
         { art: 'reihenfolge', frage: 'Ordne den Weg des Wassers.', folge: ['Wurzelhaar', 'Xylem der Wurzel', 'Xylem der Sprossachse', 'Blattader', 'Schwammgewebe', 'Spaltöffnung'] },
+        { frage: 'In welcher Leitungsbahn steigt das Wasser von der Wurzel nach oben?', richtig: 'im Xylem', falsch: ['im Phloem', 'im Wurzelhaar', 'in der Kutikula'], erkl: 'Das Xylem oder der Holzteil leitet Wasser und Mineralstoffe.' },
+        { frage: 'Welche Stoffe nimmt eine Pflanze vor allem mit der Wurzel aus dem Boden auf?', richtig: ['Wasser', 'Nitrat', 'Phosphat'], falsch: ['Traubenzucker', 'Kohlenstoffdioxid'], erkl: 'Zucker stellt die Pflanze selbst her, Kohlenstoffdioxid kommt durch die Spaltöffnungen.' },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Wasserdampf verlässt das Blatt durch die {Spaltöffnungen}. Sie werden von zwei {Schließzellen} geregelt. Die Abgabe heißt {Transpiration}.', dazu: ['Wurzelhaare', 'Osmose'] },
+        { frage: 'Ohne welchen einzelnen Mineralstoff wächst der Mais am schlechtesten?', richtig: 'ohne Nitrat', falsch: ['ohne Phosphat', 'ohne Magnesium'], erkl: 'Ohne Nitrat werden nur 2 g Trockenmasse gebildet.', bild: M.mangel },
         A.eine,
       ],
       mittel: [
         { frage: 'An welchen Tagen verdunstet eine Pflanze besonders viel?', richtig: ['bei Wind', 'bei trockener Luft', 'bei Wärme'], falsch: ['bei Nebel', 'bei Kälte'] },
         { frage: 'Bei einem Baum wird rundherum ein Ring Rinde mit dem Phloem entfernt. Was passiert?', richtig: 'Die Wurzeln bekommen keinen Zucker mehr und sterben nach einiger Zeit ab.', falsch: ['Die Blätter bekommen sofort kein Wasser mehr.', 'Nichts, die Rinde ist nur Schutz.', 'Der Baum wächst schneller.'] },
         { art: 'zahl', frage: 'Ein Messzylinder zeigt am Montag 80 ml, am Mittwoch 56 ml. Wie viel Milliliter verdunstet der Zweig durchschnittlich am Tag?', wert: 12, einheit: 'ml', tol: 0.0083, weg: ['80 ml − 56 ml = 24 ml', '24 ml : 2 Tage = 12 ml'] },
+        { frage: 'Eine Gärtnerin pflanzt einen Strauch um und entfernt dabei viele Wurzelhaare. Warum welkt er?', richtig: 'Er kann weniger Wasser aufnehmen.', falsch: ['Er kann weniger Zucker aufnehmen.', 'Er verdunstet nun viel mehr Wasser.', 'Seine Blätter bilden mehr Wasser.'], erkl: 'Die Wurzelhaare liefern den größten Teil der Oberfläche für die Wasseraufnahme.' },
+        { art: 'zuordnen', frage: 'Welcher Mangel passt zur Beobachtung?', paare: [['blasse, gelbe Blätter', 'zu wenig Nitrat'], ['braune Blattränder', 'zu wenig Kalium'], ['gelbe Flecken zwischen den Adern', 'zu wenig Magnesium'], ['kümmerlicher Wuchs, wenig Blüten', 'zu wenig Phosphat']] },
+        { art: 'reihenfolge', frage: 'Die Sonne geht auf und erwärmt ein Blatt. Ordne die Folgen.', folge: ['Die Spaltöffnungen sind geöffnet', 'Wasserdampf verlässt das Blatt', 'In den Blattzellen entsteht ein Wassermangel', 'Wasser wird aus dem Xylem nachgezogen', 'Die Wurzel nimmt Wasser aus dem Boden auf'] },
+        { frage: 'Wozu dient der Ansatz, der alle Mineralstoffe enthält?', richtig: 'als Kontrolle zum Vergleich mit den anderen', falsch: ['als Vorrat an Lösung für die anderen Gefäße', 'als Nachweis, dass Mais kein Licht braucht', 'als Ansatz, der die Messfehler ganz verhindert'], erkl: 'Erst der Vergleich zeigt, wie stark ein fehlender Stoff das Wachstum hemmt.', bild: M.mangel },
         A.mehrere,
       ],
       schwer: [
         { frage: 'Bei der Seerose liegen die Spaltöffnungen auf der Blattoberseite. Warum?', richtig: 'Die Unterseite liegt auf dem Wasser, dort gäbe es keinen Kontakt zur Luft.', falsch: ['Oben verdunstet weniger Wasser.', 'Die Unterseite hat keine Zellen.', 'So können Fische sie nicht fressen.'] },
         { art: 'offen', frage: 'Schnittblumen halten länger, wenn man sie schräg anschneidet und sofort ins Wasser stellt. Erkläre.', muster: 'Beim Schneiden an der Luft dringen Luftbläschen in das Xylem und unterbrechen die Wasserfäden. Der frische Schnitt entfernt verstopfte Bahnen. Die schräge Fläche ist größer und liegt nicht flach auf dem Glasboden auf.' },
         { art: 'offen', frage: 'Ein Feld bekommt sehr viel Nitrat, die Ernte steigt trotzdem kaum. Der Boden enthält fast kein Phosphat. Erkläre und gib einen Rat.', muster: 'Nach dem Minimumgesetz begrenzt der knappste Stoff das Wachstum, hier das Phosphat. Noch mehr Nitrat hilft nicht und belastet das Grundwasser. Man sollte den Boden untersuchen und gezielt Phosphat düngen.' },
+        { frage: 'Auf die Blattunterseite eines Zweiges wird Vaseline gestrichen, bei einem zweiten auf die Oberseite. Der erste verliert viel weniger Wasser. Was folgt?', richtig: 'Die meisten Spaltöffnungen liegen unten.', falsch: ['Die meisten Spaltöffnungen liegen oben.', 'Vaseline wird nur unten vom Blatt verbraucht.', 'Das Wasser verlässt das Blatt nur am Stiel.'], erkl: 'Werden die Öffnungen unten verschlossen, kann dort kaum Wasserdampf entweichen.' },
+        { frage: 'An einem heißen Mittag schließt eine Pflanze ihre Spaltöffnungen. Welchen Nachteil nimmt sie damit in Kauf?', richtig: 'Es gelangt weniger Kohlenstoffdioxid ins Blatt.', falsch: ['Es gelangt weniger Licht durch die Blattoberfläche.', 'Sie verliert dadurch deutlich mehr Wasser als zuvor.', 'Ihre Wurzeln geben dann Wasser an den Boden ab.'], erkl: 'Durch die Spalten gehen Wasserdampf und Kohlenstoffdioxid, ohne dieses sinkt die Fotosynthese.' },
+        { art: 'offen', frage: 'Du stellst einen weißen Blütenstängel in rot gefärbtes Wasser. Was erwartest du, und was zeigt der Versuch?', muster: 'Nach einigen Stunden färben sich die Adern der Blütenblätter rot. Das Wasser wird mit dem Farbstoff im Xylem nach oben gezogen. Der Antrieb ist vor allem die Verdunstung an Blättern und Blüten.', punkte: ['Blüten färben sich', 'Transport im Xylem', 'Sog durch Verdunstung'] },
+        { frage: 'Welche Bedingungen müssen in allen Gefäßen gleich sein, damit der Vergleich gilt?', richtig: ['Lichtmenge und Temperatur', 'Größe der Keimlinge zu Beginn', 'Menge der Lösung'], falsch: ['Gehalt an Nitrat', 'Trockenmasse am Ende'], erkl: 'Nur der untersuchte Mineralstoff darf sich unterscheiden, die Masse am Ende ist das Messergebnis.', bild: M.mangel },
         A.berichtige,
       ] },
   ],

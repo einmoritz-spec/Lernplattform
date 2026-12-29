@@ -1,4 +1,8 @@
 import { aussagen, begriffe } from '../helfer.js';
+import { tabelle } from '../diagramm.js';
+const M = {
+  funde: tabelle({ titel: 'Vier Blütenfunde', modell: true, kopf: ['Fund', 'Kronblätter', 'Staubblätter', 'Besonderes'], zeilen: [['A', '4', '6', '2 sind kürzer'], ['B', '5', 'sehr viele', 'Blatt gesägt'], ['C', '2 Lippen', '4', 'Stängel 4-kantig'], ['D', '5 ungleiche', '10', 'Frucht Hülse']] }),
+};
 const B = begriffe([
   ['Bestimmungsschlüssel', 'Folge von Fragen, die zum Namen einer Art führt'],
   ['Pflanzenfamilie', 'Gruppe verwandter Pflanzen mit ähnlichem Blütenbau'],
@@ -62,16 +66,28 @@ export default {
       leicht: [
         { art: 'zuordnen', frage: 'Ordne die Pflanze ihrer Familie zu.', paare: [['Raps', 'Kreuzblütler'], ['Apfel', 'Rosengewächse'], ['Erbse', 'Schmetterlingsblütler'], ['Sonnenblume', 'Korbblütler'], ['Taubnessel', 'Lippenblütler']] },
         { frage: 'Eine Blüte hat vier Kronblätter in Kreuzform. Welche Familie ist es wahrscheinlich?', richtig: 'Kreuzblütler', falsch: ['Korbblütler', 'Lippenblütler', 'Rosengewächse'] },
+        { frage: 'Wie viele Möglichkeiten stehen bei einem Schritt im Bestimmungsschlüssel meist zur Wahl?', richtig: 'zwei', falsch: ['vier', 'fünf', 'zehn'], erkl: 'Bei jedem Schritt entscheidet man zwischen zwei Möglichkeiten.' },
+        { art: 'zuordnen', frage: 'Welches Wort beschreibt welches Blatt?', paare: [['gesägt', 'Rand mit spitzen, schrägen Zacken'], ['glatt', 'Rand ohne Einschnitte'], ['gegenständig', 'zwei Blätter einander gegenüber'], ['zusammengesetzt', 'Fläche aus mehreren Teilblättern']] },
+        { frage: 'Welche Pflanzen sind Korbblütler?', richtig: ['Löwenzahn', 'Gänseblümchen'], falsch: ['Taubnessel', 'Kirsche'], erkl: 'Bei Korbblütlern stehen viele kleine Blüten in einem Korb.' },
+        { frage: 'Welcher Fund hat sehr viele Staubblätter?', richtig: 'Fund B', falsch: ['Fund A', 'Fund C', 'Fund D'], erkl: 'In der Zeile von Fund B steht bei den Staubblättern „sehr viele“.', bild: M.funde },
         A.eine,
       ],
       mittel: [
         { frage: 'Welche Merkmale passen zu Lippenblütlern?', richtig: ['vierkantiger Stängel', 'Ober- und Unterlippe'], falsch: ['vier Kronblätter über Kreuz', 'Hülsenfrucht'] },
         { frage: 'Weshalb gehören Erdbeere und Apfelbaum zur selben Familie, obwohl sie so verschieden aussehen?', richtig: 'Ihre Blüten sind gleich gebaut.', falsch: ['Beide tragen rote Früchte.', 'Beide wachsen im Garten.', 'Beide schmecken süß.'] },
+        { frage: 'Eine Pflanze hat einen vierkantigen Stängel, gegenständige Blätter und Blüten mit Ober- und Unterlippe. Zu welcher Familie gehört sie?', richtig: 'Lippenblütler', falsch: ['Kreuzblütler', 'Korbblütler', 'Schmetterlingsblütler'], erkl: 'Diese drei Merkmale zusammen sind typisch für Lippenblütler.' },
+        { frage: 'Eine Wicke hat Blüten mit Fahne, Flügeln und Schiffchen. Welche Frucht erwartest du?', richtig: 'eine Hülse', falsch: ['eine Kirsche', 'einen Apfel', 'eine Nuss'], erkl: 'Die Wicke ist ein Schmetterlingsblütler, und diese bilden Hülsen.' },
+        { art: 'reihenfolge', frage: 'Ordne, wie du eine unbekannte Pflanze sicher bestimmst.', folge: ['Blätter, Stängel und Blüte genau ansehen', 'erste Frage im Schlüssel beantworten', 'weiteren Fragen bis zu einem Namen folgen', 'Namen an Bild und Fundort überprüfen'] },
+        { frage: 'Welcher Fund könnte eine Erbse sein?', richtig: 'Fund D', falsch: ['Fund A', 'Fund B', 'Fund C'], erkl: 'Fünf ungleiche Kronblätter und eine Hülse passen zu den Schmetterlingsblütlern.', bild: M.funde },
         A.mehrere,
       ],
       schwer: [
         { art: 'offen', frage: 'Bärlauch riecht nach Knoblauch, das giftige Maiglöckchen sieht im Blatt sehr ähnlich aus. Warum reicht ein Foto in der App nicht, und wie kannst du sie unterscheiden?', muster: 'Eine Verwechslung kann tödlich sein, und die App nennt nur eine Wahrscheinlichkeit. Beim Bärlauch hat jedes Blatt einen eigenen Stiel aus dem Boden, die Unterseite ist matt. Beim Maiglöckchen sitzen meist zwei Blätter an einem gemeinsamen Stängel, die Unterseite glänzt. Der Geruch täuscht, weil er an den Fingern haften bleibt. Im Zweifel stehen lassen.' },
         { art: 'offen', frage: 'Schreibe einen Schlüssel mit höchstens drei Fragen für Eiche, Rosskastanie, Fichte und Birke.', muster: 'Zum Beispiel: 1. Nadeln? ja: Fichte, nein: weiter zu 2. 2. Blatt aus mehreren Teilblättern zusammengesetzt? ja: Rosskastanie, nein: weiter zu 3. 3. Blattrand rund gebuchtet? ja: Eiche, nein (doppelt gesägt, dreieckig bis rautenförmig): Birke. Jede Frage hat genau zwei Antworten.' },
+        { frage: 'Ein Schlüssel fragt zuerst: „Ist die Pflanze groß?“ Warum ist diese Frage ungeeignet?', richtig: 'Die Größe hängt von Alter und Standort ab.', falsch: ['Die Größe lässt sich mit nichts messen.', 'Die Größe ist bei allen Familien gleich.', 'Die Größe zeigt nur die Blütenfarbe an.'], erkl: 'Ein Merkmal muss eindeutig und möglichst unveränderlich sein.' },
+        { frage: 'Jan findet eine weiße Blüte mit fünf Kronblättern und sehr vielen Staubblättern. Welche Aussagen sind sinnvoll?', richtig: ['Sie könnte zu den Rosengewächsen gehören.', 'Er sollte zusätzlich die Blätter untersuchen.'], falsch: ['Sie ist sicher ein Kreuzblütler, weil sie weiß ist.', 'Sie ist ein Korbblütler, weil sie viele Teile hat.'], erkl: 'Zahl der Kronblätter und Staubblätter passt zu Rosengewächsen. Die Farbe entscheidet nichts, für die Art braucht man weitere Merkmale.' },
+        { art: 'offen', frage: 'Lina meint: „Zwei Pflanzen mit gelben Blüten sind näher verwandt als eine gelbe und eine weiße.“ Prüfe diese Behauptung an Raps, Löwenzahn und Kresse.', muster: 'Die Behauptung stimmt nicht. Raps blüht gelb, die Gartenkresse weiß, beide haben aber vier Kronblätter über Kreuz und sind Kreuzblütler. Der gelbe Löwenzahn ist ein Korbblütler mit vielen kleinen Blüten im Korb. Für die Verwandtschaft zählt der Bau der Blüte, nicht die Farbe.', punkte: ['Raps und Kresse Kreuzblütler', 'Löwenzahn Korbblütler', 'Bau statt Farbe'] },
+        { frage: 'Welche Zuordnungen sind mit der Tabelle gut begründet?', richtig: ['Fund A gehört zu den Kreuzblütlern.', 'Fund C gehört zu den Lippenblütlern.'], falsch: ['Fund B gehört zu den Korbblütlern.', 'Fund D gehört zu den Rosengewächsen.'], erkl: 'Vier Kronblätter mit zwei kürzeren Staubblättern und Lippenblüte mit vierkantigem Stängel sind eindeutige Kennzeichen.', bild: M.funde },
         A.berichtige,
       ] },
   ],

@@ -1,4 +1,8 @@
 import { aussagen, begriffe, bild } from '../helfer.js';
+import { balken } from '../diagramm.js';
+const M = {
+  zucker: balken({ titel: 'Gasmenge von Backhefe nach 30 Minuten bei 35 °C', modell: true, y: 'Kohlenstoffdioxid in ml', namen: ['Traubenzucker', 'Haushaltszucker', 'Milchzucker', 'ohne Zucker'], reihen: [['Backhefe', [40, 38, 1, 1]]] }),
+};
 const B = begriffe([
   ['Hefe', 'einzelliger Pilz'],
   ['Knospung', 'Vermehrung, bei der eine Tochterzelle aus der Mutterzelle herauswächst'],
@@ -68,18 +72,30 @@ export default {
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Bei der alkoholischen Gärung entstehen aus Traubenzucker {Ethanol|Alkohol} und {Kohlenstoffdioxid}.', dazu: ['Sauerstoff', 'Stärke'] },
         { frage: 'Wie vermehrt sich Hefe meistens?', richtig: 'durch Knospung', falsch: ['durch Samen', 'durch Sporen im Wind', 'gar nicht'] },
         { art: 'sortieren', frage: 'Hefe oder Bakterium?', gruppen: { Hefe: ['Zellkern vorhanden', 'Knospung', 'macht Teig locker'], Bakterium: ['Erbgut frei im Zellplasma', 'Zweiteilung', 'macht aus Milch Joghurt'] } },
+        { frage: 'Zu welcher Gruppe von Lebewesen gehört die Backhefe?', richtig: 'zu den Pilzen', falsch: ['zu den Bakterien', 'zu den Pflanzen', 'zu den Tieren'], erkl: 'Hefen sind einzellige Pilze.' },
+        { frage: 'Was findest du in einer Hefezelle?', richtig: ['Zellkern', 'Zellwand', 'Mitochondrien'], falsch: ['Chloroplasten', 'eine lange Geißel'], erkl: 'Hefen haben keine Chloroplasten und bewegen sich nicht mit Geißeln.' },
+        { art: 'reihenfolge', frage: 'Bringe die Schritte der Knospung in die richtige Reihenfolge.', folge: ['Die Mutterzelle bildet eine kleine Ausstülpung', 'Die Ausstülpung wächst', 'Ein Zellkern gelangt in die Knospe', 'Die Tochterzelle trennt sich ab'] },
+        { frage: 'Mit welchem Zusatz entsteht die größte Gasmenge?', richtig: 'mit Traubenzucker', falsch: ['mit Haushaltszucker', 'mit Milchzucker', 'ohne jeden Zucker'], erkl: 'Der Balken für Traubenzucker ist mit 40 ml am längsten.', bild: M.zucker },
         A.eine,
       ],
       mittel: [
         { frage: 'Warum soll der Hefeteig an einem warmen Ort stehen?', richtig: 'Bei Wärme arbeiten die Hefen schneller und bilden mehr Gas.', falsch: ['Die Wärme tötet die Hefen.', 'Nur bei Wärme verdunstet der Zucker.', 'Damit Sauerstoff entsteht.'] },
         { frage: 'Woran erkennt man im Ballonversuch, dass Gärung stattfindet?', richtig: 'Der Ballon wird vom entstehenden Gas aufgeblasen.', falsch: ['Das Wasser wird blau.', 'Der Ballon wird eingesaugt.', 'Das Glas wird kalt.'] },
         { frage: 'Welche Bedingungen müssen im Temperaturversuch in allen Gefäßen gleich sein?', richtig: ['Menge der Hefe', 'Menge des Zuckers', 'Wassermenge'], falsch: ['Temperatur'] },
+        { frage: 'Ein Hefeteig geht auf, nach dem Backen schmeckt das Brot aber kaum nach Alkohol. Warum?', richtig: 'Der Alkohol verdampft in der Hitze des Ofens.', falsch: ['Der Alkohol wird im Ofen zu neuem Zucker.', 'Im Teig entsteht bei der Gärung kein Alkohol.', 'Das Kohlenstoffdioxid zerstört den Alkohol.'], erkl: 'Ethanol verdampft beim Backen, die Löcher im Brot stammen vom Gas.' },
+        { art: 'sortieren', frage: 'Zellatmung oder alkoholische Gärung?', gruppen: { Zellatmung: ['mit Sauerstoff', 'viel Energie', 'kein Alkohol'], 'alkoholische Gärung': ['ohne Sauerstoff', 'wenig Energie', 'Ethanol entsteht'] } },
+        { frage: 'Traubensaft steht in einem Gefäß mit Gärröhrchen und wird zu Wein. Was beobachtest oder misst du?', richtig: ['Gasblasen steigen im Saft auf.', 'Der Zuckergehalt nimmt ab.', 'Der Alkoholgehalt nimmt zu.'], falsch: ['Der Zuckergehalt steigt stark an.', 'Sauerstoff strömt aus dem Gärröhrchen.'], erkl: 'Die Hefen bauen Zucker zu Ethanol und Kohlenstoffdioxid ab.' },
+        { frage: 'Was folgt aus dem Ergebnis mit Milchzucker?', richtig: 'Backhefe kann Milchzucker kaum vergären.', falsch: ['Backhefe kann Milchzucker gut vergären.', 'Milchzucker tötet Hefe schneller als Hitze.', 'Aus Milchzucker entsteht ein anderes Gas.'], erkl: 'Mit Milchzucker entsteht nur so wenig Gas wie ganz ohne Zucker.', bild: M.zucker },
         A.mehrere,
       ],
       schwer: [
         { art: 'zahl', frage: 'Eine Hefekultur verbraucht bei der Gärung 180 g Traubenzucker. Dabei entstehen 92 g Ethanol und sonst nur Kohlenstoffdioxid. Wie viel Gramm Kohlenstoffdioxid sind das?', wert: 88, einheit: 'g', tol: 0.0057, weg: ['Bei einer chemischen Reaktion bleibt die Masse gleich.', '180 g − 92 g = 88 g'] },
         { art: 'offen', frage: 'Beim Weinmachen wird das Gefäß mit einem Gärröhrchen verschlossen. Gas kann hinaus, Luft aber nicht hinein. Warum?', muster: 'Das Kohlenstoffdioxid muss entweichen, sonst platzt das Gefäß. Luft soll draußen bleiben, weil die Hefe mit Sauerstoff atmet und dann keinen Alkohol bildet. Außerdem könnten Essigsäurebakterien mit Sauerstoff aus dem Alkohol Essig machen.' },
         { art: 'offen', frage: 'Jemand gibt zu viel Zucker in den Hefeteig, und er geht kaum auf. Erkläre.', muster: 'Bei sehr viel Zucker wird den Hefezellen Wasser entzogen. Sie arbeiten langsamer und bilden weniger Kohlenstoffdioxid. Auf dieselbe Weise macht Zucker Marmelade haltbar.' },
+        { frage: 'Ein Winzer findet: Sein Wein hat 15 % Alkohol, aber noch viel Zucker. Warum gärt er nicht weiter?', richtig: 'Der viele Alkohol hemmt die Hefezellen.', falsch: ['Der Zucker ist für Hefezellen nicht nutzbar.', 'Den Hefen fehlt jetzt Sauerstoff zum Gären.', 'Das entstandene Gas hat allen Zucker ersetzt.'], erkl: 'Ab etwa 15 % ist Ethanol für die meisten Hefen giftig, obwohl noch Nahrung da ist.' },
+        { frage: 'Eine Brauerei will möglichst viel Hefe züchten und keinen Alkohol gewinnen. Was sollte sie tun?', richtig: 'viel Luft in die Nährlösung mit Zucker blasen', falsch: ['die Nährlösung mit Zucker luftdicht verschließen', 'die Nährlösung mit Zucker auf 70 °C erhitzen', 'die Nährlösung ohne Zucker luftdicht verschließen'], erkl: 'Mit Sauerstoff gewinnt Hefe durch Zellatmung viel mehr Energie und kann sich stärker vermehren.' },
+        { art: 'offen', frage: 'Ein Schüler behauptet, der Ballon im Gärversuch blähe sich nur auf, weil die Luft im Glas warm wird. Wie prüfst du das?', muster: 'Man setzt einen Kontrollversuch mit gleich viel warmem Wasser und Zucker, aber ohne Hefe an. Alle anderen Bedingungen bleiben gleich. Bläht sich nur der Ballon mit Hefe deutlich auf, stammt das Gas von der Gärung.', punkte: ['Kontrolle ohne Hefe', 'sonst gleiche Bedingungen', 'Vergleich der Ballons'] },
+        { art: 'offen', frage: 'Erkläre, wozu der Ansatz ohne Zucker dient und wie du die 1 ml dort deuten kannst.', muster: 'Er ist die Kontrolle und zeigt, wie viel Gas ohne zugesetzten Zucker entsteht. Nur was darüber hinausgeht, stammt aus dem Zucker. Die kleine Menge kann aus Vorräten der Hefezellen oder aus erwärmter Luft stammen.', punkte: ['Kontrollansatz', 'Vergleich zeigt Wirkung des Zuckers', 'Rest aus Vorräten oder erwärmter Luft'], bild: M.zucker },
         A.berichtige,
       ] },
   ],

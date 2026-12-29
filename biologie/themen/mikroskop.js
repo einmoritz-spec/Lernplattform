@@ -1,5 +1,9 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
 import { vergroesserung } from '../generatoren.js';
+import { tabelle } from '../diagramm.js';
+const M = {
+  feld: tabelle({ titel: 'Sichtfeld bei verschiedenen Objektiven (Okular 10-fach)', modell: true, kopf: ['Objektiv', 'Gesamt', 'Sichtfeld'], zeilen: [['4-fach', '40-fach', '4,5 mm'], ['10-fach', '100-fach', '1,8 mm'], ['40-fach', '400-fach', '0,45 mm']] }),
+};
 const B = begriffe([
   ['Okular', 'Linse, durch die man in das Mikroskop schaut'],
   ['Objektiv', 'Linse dicht über dem Präparat'],
@@ -75,18 +79,30 @@ export default {
         { frage: 'Womit beginnst du beim Mikroskopieren?', richtig: 'mit dem kleinsten Objektiv', falsch: ['mit dem größten Objektiv', 'mit dem Feintrieb', 'mit dem Färben'], erkl: 'Beim kleinsten Objektiv siehst du den größten Ausschnitt und findest das Objekt schnell.' },
         { art: 'reihenfolge', frage: 'Bringe die Schritte für ein Frischpräparat in die richtige Reihenfolge.', folge: ['Wassertropfen auf den Objektträger', 'dünnes Häutchen abziehen', 'Häutchen in den Tropfen legen', 'Deckglas schräg absenken', 'mikroskopieren'] },
         vergroesserung(1),
+        { frage: 'Welches Teil des Mikroskops regelt Helligkeit und Kontrast des Bildes?', richtig: 'die Blende', falsch: ['der Feintrieb', 'das Okular', 'der Objekttisch'], erkl: 'Mit der Blende stellst du ein, wie viel Licht durch das Präparat fällt.' },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Durch das {Okular} schaust du hinein. Dicht über dem Präparat sitzt das {Objektiv}. Das Präparat liegt auf dem {Objekttisch}.', dazu: ['Grobtrieb', 'Deckglas'] },
+        { art: 'sortieren', frage: 'Haltbar oder nicht?', gruppen: { 'Frischpräparat': ['aus frischem Material', 'hält nur kurz'], 'Dauerpräparat': ['haltbar gemacht', 'Deckglas fest verklebt'] } },
+        { frage: 'Wie breit ist der sichtbare Ausschnitt bei 100-facher Gesamtvergrößerung?', richtig: '1,8 mm', falsch: ['4,5 mm', '0,45 mm', '10 mm'], erkl: 'In der Zeile mit 100-facher Vergrößerung steht ein Sichtfeld von 1,8 mm.', bild: M.feld },
         A.eine,
       ],
       mittel: [
         vergroesserung(2),
         { frage: 'Warum senkt man das Deckglas schräg ab?', richtig: 'damit keine Luftblasen eingeschlossen werden', falsch: ['damit das Objekt gefärbt wird', 'damit mehr Licht hindurchfällt', 'damit das Wasser nicht verdunstet'] },
         { frage: 'Was gehört auf eine mikroskopische Zeichnung?', richtig: ['Name des Objekts', 'Vergrößerung', 'Beschriftung'], falsch: ['Buntstiftfarben nach Gefallen', 'Dinge, die man nicht sieht, aber kennt'] },
+        { art: 'zahl', frage: 'Das Okular vergrößert 15-fach, das Objektiv 40-fach. Wie groß ist die Gesamtvergrößerung?', wert: 600, einheit: 'fach', tol: 0.001, weg: ['Die Vergrößerungen werden multipliziert.', '15 · 40 = 600'] },
+        { frage: 'Du wechselst vom 10er zum 40er Objektiv. Wie verändert sich das Bild?', richtig: 'Der Ausschnitt wird kleiner und das Bild dunkler.', falsch: ['Der Ausschnitt wird größer und das Bild dunkler.', 'Der Ausschnitt wird kleiner und das Bild heller.', 'Der Ausschnitt wird größer und das Bild heller.'], erkl: 'Bei stärkerer Vergrößerung siehst du nur einen kleineren Teil des Präparats, und davon gelangt weniger Licht ins Auge.' },
+        { frage: 'Du siehst im Mikroskop nur Schwarz oder sehr dunkles Grau. Was solltest du prüfen?', richtig: ['ob die Lampe eingeschaltet ist', 'ob die Blende weit genug geöffnet ist', 'ob das Objektiv richtig eingerastet ist'], falsch: ['ob die Zeichnung beschriftet ist', 'ob der Bleistift gespitzt ist'], erkl: 'Alle drei Ursachen verhindern, dass genug Licht vom Präparat ins Auge gelangt.' },
+        { art: 'zahl', frage: 'Bei 100-facher Vergrößerung liegen genau 6 Zwiebelzellen der Länge nach quer durch das Sichtfeld. Wie lang ist eine Zelle?', wert: 0.3, einheit: 'mm', tol: 0.0333, weg: ['Das Sichtfeld ist 1,8 mm breit.', '1,8 mm : 6 = 0,3 mm'], bild: M.feld },
         A.mehrere,
       ],
       schwer: [
         vergroesserung(3),
         { art: 'offen', frage: 'Jonas sieht im Mikroskop dunkle Ringe mit dickem schwarzem Rand und zeichnet sie als Zellen. Was hat er wahrscheinlich gezeichnet, und wie kann er das prüfen?', muster: 'Das sind Luftblasen. Sie sind rund, haben einen dicken dunklen Rand und innen keine Strukturen. Er kann ein neues Präparat herstellen und das Deckglas schräg absenken oder leicht auf das Deckglas tippen, dann bewegen sich die Blasen.' },
         { art: 'offen', frage: 'Warum bringt es nichts, bei einem Lichtmikroskop ein noch stärkeres Okular einzusetzen, um Viren zu sehen?', muster: 'Entscheidend ist die Auflösung. Viren sind kleiner als der Mindestabstand von etwa 0,0002 mm, den das Lichtmikroskop trennen kann. Ein stärkeres Okular würde nur ein größeres, aber unscharfes Bild liefern. Man braucht ein Elektronenmikroskop.' },
+        { frage: 'Lea will ein Stück Apfel mikroskopieren, sieht aber nur eine dunkle Fläche, obwohl die Lampe brennt. Was ist am wahrscheinlichsten?', richtig: 'Das Stück ist so dick, dass kaum Licht durchkommt.', falsch: ['Das Stück ist so dünn, dass kaum Licht durchkommt.', 'Das Okular vergrößert das Stück nicht noch einmal.', 'Der Apfel hat keine Zellen, die man sehen könnte.'], erkl: 'Beim Lichtmikroskop fällt das Licht durch das Objekt. Deshalb braucht man einen sehr dünnen Schnitt.' },
+        { frage: 'Ben dreht beim 40er Objektiv den Tisch mit dem Grobtrieb nach oben und schaut dabei durch das Okular. Welche Kritik ist berechtigt?', richtig: ['Er kann so das Deckglas zerdrücken.', 'Er hätte mit dem kleinsten Objektiv beginnen sollen.', 'Beim starken Objektiv nutzt man den Feintrieb.'], falsch: ['Er müsste zuerst das Präparat färben.', 'Er müsste ein stärkeres Okular einsetzen.'], erkl: 'Beim starken Objektiv ist der Abstand zum Glas sehr klein, deshalb stellt man dort nur noch fein nach.' },
+        { art: 'offen', frage: 'Unter dem Mikroskop wandert ein Pantoffeltierchen scheinbar nach links aus dem Bild. In welche Richtung musst du den Objektträger schieben? Begründe.', muster: 'Das Lichtmikroskop zeigt das Bild seitenverkehrt und auf dem Kopf stehend. Wenn das Tier scheinbar nach links wandert, bewegt es sich in Wirklichkeit nach rechts. Man schiebt den Objektträger also nach links, dann kommt es zurück zur Bildmitte.', punkte: ['Bild ist seitenverkehrt', 'Tier bewegt sich in Wirklichkeit nach rechts', 'Objektträger nach links schieben'] },
+        { frage: 'Ein Objekt ist 1 mm lang. Du willst es vollständig sehen und so groß wie möglich. Welches Objektiv wählst du?', richtig: 'das 10-fache Objektiv', falsch: ['das 4-fache Objektiv', 'das 40-fache Objektiv', 'keines der drei passt'], erkl: 'Beim 10er Objektiv passt 1 mm in das 1,8 mm breite Sichtfeld, beim 40er nur 0,45 mm.', bild: M.feld },
         A.berichtige,
       ] },
   ],

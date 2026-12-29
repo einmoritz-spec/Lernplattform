@@ -1,4 +1,8 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
+import { tabelle } from '../diagramm.js';
+const M = {
+  drei: tabelle({ titel: 'Drei unbekannte Zellen', modell: true, kopf: ['Bestandteil', 'Zelle A', 'Zelle B', 'Zelle C'], zeilen: [['Zellkern', 'ja', 'ja', 'ja'], ['Zellwand', 'ja', 'nein', 'ja'], ['große Vakuole', 'ja', 'nein', 'ja'], ['Chloroplasten', 'ja', 'nein', 'nein']] }),
+};
 const B = begriffe([
   ['Zelle', 'kleinste lebende Einheit aller Lebewesen'],
   ['Zellkern', 'enthält das Erbgut und steuert die Zelle'],
@@ -76,18 +80,30 @@ export default {
         { art: 'sortieren', frage: 'Wo kommt es vor?', gruppen: { 'nur in Pflanzenzellen': ['Zellwand', 'Chloroplast', 'große Vakuole'], 'in beiden': ['Zellkern', 'Zellmembran', 'Mitochondrium'] } },
         { frage: 'Welches Organell enthält das Erbgut?', richtig: 'Zellkern', falsch: ['Vakuole', 'Zellwand', 'Chloroplast'] },
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Pflanzen sind {autotroph}, denn ihre {Chloroplasten} stellen mit Licht Nährstoffe her.', dazu: ['heterotroph', 'Mitochondrien'] },
+        { frage: 'Welches Organell stellt durch Zellatmung Energie bereit?', richtig: 'Mitochondrium', falsch: ['Chloroplast', 'Vakuole', 'Zellkern'], erkl: 'In den Mitochondrien läuft die Zellatmung ab.' },
+        { art: 'zuordnen', frage: 'Welche Aufgabe hat der Bestandteil?', paare: [['Zellwand', 'gibt Form und Festigkeit'], ['Zellmembran', 'regelt den Stoffaustausch'], ['Vakuole', 'speichert Zellsaft'], ['Chloroplast', 'betreibt Fotosynthese']] },
+        { frage: 'Welche Bestandteile haben Tierzellen und Pflanzenzellen?', richtig: ['Zellkern', 'Zellplasma', 'Zellmembran'], falsch: ['Zellwand', 'Chloroplasten'], erkl: 'Zellwand und Chloroplasten kommen bei Tieren nicht vor.' },
+        { frage: 'Welche Zelle hat keine Zellwand?', richtig: 'nur Zelle B', falsch: ['nur Zelle A', 'nur Zelle C', 'Zelle A und C'], erkl: 'In der Zeile Zellwand steht nur bei Zelle B ein Nein.', bild: M.drei },
         A.eine,
       ],
       mittel: [
         { frage: 'Unter dem Mikroskop siehst du eckige Zellen mit Zellkern und großer Vakuole, aber ohne grüne Körnchen. Woher stammen sie wahrscheinlich?', richtig: 'aus einer Zwiebel', falsch: ['aus der Mundschleimhaut', 'aus einem Buchenblatt', 'aus einem Bakterium'] },
         { frage: 'Welche Bestandteile findest du in einer Muskelzelle?', richtig: ['Zellkern', 'Mitochondrien', 'Zellmembran'], falsch: ['Chloroplasten', 'Zellwand'] },
         { art: 'zuordnen', frage: 'Ordne den Teilen einer Fabrik das Zellorganell zu.', paare: [['Leitung mit Bauplänen', 'Zellkern'], ['Kraftwerk', 'Mitochondrium'], ['Werkstor mit Kontrolle', 'Zellmembran'], ['Solaranlage', 'Chloroplast']] },
+        { frage: 'Du untersuchst Zellen aus der Wurzel einer Möhrenpflanze, die unter der Erde wächst. Was findest du dort nicht?', richtig: 'Chloroplasten', falsch: ['Mitochondrien', 'einen Zellkern', 'eine Zellwand'], erkl: 'Ohne Licht ist im Boden keine Fotosynthese möglich, Wurzelzellen bilden keine Chloroplasten.' },
+        { art: 'sortieren', frage: 'Autotroph oder heterotroph?', gruppen: { autotroph: ['Blattzelle der Buche', 'grüne Alge im Teich'], heterotroph: ['Leberzelle der Maus', 'Hutzelle eines Pilzes'] } },
+        { frage: 'Eine Zelle hat eine Zellwand, aber keine Chloroplasten. Von welchen Lebewesen könnte sie stammen?', richtig: ['aus der Wurzel einer Pflanze', 'aus einer Zwiebelschuppe', 'von einem Pilz'], falsch: ['aus der Mundschleimhaut eines Menschen', 'aus dem Muskel eines Fisches'], erkl: 'Tierzellen haben nie eine Zellwand, Pilze und viele Pflanzenzellen ohne Licht haben keine Chloroplasten.' },
+        { art: 'zuordnen', frage: 'Ordne jeder Zelle ihre wahrscheinliche Herkunft zu.', paare: [['Zelle A', 'Blatt einer Wasserpest'], ['Zelle B', 'Mundschleimhaut'], ['Zelle C', 'Schuppe einer Küchenzwiebel']], bild: M.drei },
         A.mehrere,
       ],
       schwer: [
         { frage: 'Welche Zelle enthält vermutlich besonders viele Mitochondrien?', richtig: 'eine Herzmuskelzelle', falsch: ['eine verhornte Hautzelle', 'eine Fettzelle', 'ein rotes Blutkörperchen'], erkl: 'Der Herzmuskel arbeitet ununterbrochen und braucht sehr viel Energie.' },
         { art: 'offen', frage: 'Welke Salatblätter werden in Wasser wieder knackig, ein Stück Fleisch nicht. Erkläre das mit dem Bau der Zellen.', muster: 'Pflanzenzellen nehmen Wasser in die Vakuole auf. Sie drückt von innen gegen die feste Zellwand, das Blatt wird straff. Tierzellen haben weder eine große Vakuole noch eine Zellwand, gegen die ein Druck aufgebaut werden könnte.' },
         { art: 'offen', frage: 'Das Augentierchen Euglena hat Chloroplasten, kann aber im Dunkeln auch Nährstoffe aufnehmen. Ist es autotroph oder heterotroph?', muster: 'Beides ist möglich, man nennt das mixotroph. Im Licht stellt es Nährstoffe durch Fotosynthese selbst her, dann ist es autotroph. Im Dunkeln nimmt es Nährstoffe auf und lebt heterotroph. Es zeigt, dass die Einteilung in Pflanzen und Tiere bei Einzellern an Grenzen stößt.' },
+        { frage: 'Eine Zimmerpflanze steht eine Woche im dunklen Schrank und lebt weiter. Womit gewinnen ihre Blattzellen in dieser Zeit Energie?', richtig: 'durch Zellatmung mit gespeicherten Stoffen', falsch: ['durch Fotosynthese mit gespeicherten Stoffen', 'durch Aufnahme von Zucker aus der Blumenerde', 'durch Aufnahme von Wärme aus der Zimmerluft'], erkl: 'Ohne Licht gibt es keine Fotosynthese. Die Mitochondrien bauen aber weiter gespeicherte Nährstoffe ab.' },
+        { frage: 'Tom behauptet: Alle grünen Lebewesen sind Pflanzen, alle anderen sind Tiere. Welche Beobachtungen widerlegen das?', richtig: ['Das Augentierchen ist ein grüner Einzeller mit Geißel.', 'Pilze haben Zellwände, aber keine Chloroplasten.', 'Die Wurzeln einer Eiche sind nicht grün.'], falsch: ['Grashalme enthalten sehr viele Chloroplasten.', 'Hunde nehmen ihre Nahrung mit dem Maul auf.'], erkl: 'Die grüne Farbe zeigt nur, ob Chloroplasten vorhanden sind, sie reicht zur Einteilung nicht aus.' },
+        { art: 'offen', frage: 'Eine Schülerin sagt: „Pflanzen brauchen keine Mitochondrien, sie haben ja Chloroplasten.“ Widerlege die Aussage.', muster: 'Chloroplasten stellen mit Licht Nährstoffe her. Die Energie für die Lebensvorgänge wird daraus erst durch Zellatmung in den Mitochondrien bereitgestellt. Das ist auch nachts nötig und in Zellen ohne Chloroplasten, etwa in der Wurzel.', punkte: ['Chloroplasten bauen Nährstoffe auf', 'Mitochondrien stellen daraus Energie bereit', 'auch nachts und in der Wurzel nötig'] },
+        { frage: 'Welche Zellen aus der Tabelle müssen ihre Nährstoffe von außen erhalten?', richtig: 'die Zellen B und C', falsch: ['nur die Zelle B', 'die Zellen A und C', 'nur die Zelle A'], erkl: 'Ohne Chloroplasten kann eine Zelle keine Nährstoffe selbst herstellen, auch wenn sie eine Zellwand hat.', bild: M.drei },
         A.berichtige,
       ] },
   ],

@@ -1,4 +1,8 @@
-import { aussagen, begriffe } from '../helfer.js';
+import { aussagen, begriffe, bild } from '../helfer.js';
+import { tabelle } from '../diagramm.js';
+const M = {
+  proben: tabelle({ titel: 'Vier unbekannte Proben', modell: true, kopf: ['Probe', 'Lugolsche Lösung', 'Fleck trocken'], zeilen: [['A', 'blauschwarz', 'verschwindet'], ['B', 'gelbbraun', 'bleibt'], ['C', 'gelbbraun', 'verschwindet'], ['D', 'blauschwarz', 'bleibt']] }),
+};
 const B = begriffe([
   ['Speicherstoff', 'Nährstoff, den eine Pflanze als Vorrat anlegt'],
   ['Kulturpflanze', 'vom Menschen gezüchtete und angebaute Pflanze'],
@@ -24,6 +28,7 @@ export default {
   einstieg: 'Warum wir von gespeicherten Nährstoffen leben und wie man sie nachweist.',
   abschnitte: [
     { titel: 'Pflanzen speichern Vorräte', teile: [
+      bild('raps', 'Raps speichert Öl in seinen Samen. Daraus werden Speiseöl und Biodiesel.'),
       { art: 'tabelle', kopf: ['Speicherstoff', 'Pflanzen', 'Verwendung'], zeilen: [['Stärke', 'Weizen, Mais, Reis, Kartoffel', 'Brot, Nudeln, Papierkleber'], ['Zucker', 'Zuckerrübe, Zuckerrohr', 'Zucker, Bioethanol'], ['Fett (Öl)', 'Raps, Sonnenblume, Olive', 'Speiseöl, Biodiesel'], ['Eiweiß', 'Erbse, Bohne, Soja', 'Nahrung, Tierfutter']] },
       'Die Pflanze legt Vorräte für den Keimling oder den nächsten Austrieb an. Weizen, Mais und Reis liefern einen großen Teil der Nahrungsenergie der Menschheit.',
     ] },
@@ -67,17 +72,29 @@ export default {
       leicht: [
         { art: 'zuordnen', frage: 'Welcher Speicherstoff überwiegt?', paare: [['Weizen', 'Stärke'], ['Raps', 'Fett'], ['Zuckerrübe', 'Zucker'], ['Soja', 'Eiweiß']] },
         { frage: 'Welche Farbe zeigt die Lugolsche Lösung bei Stärke?', richtig: 'blauschwarz', falsch: ['grün', 'ziegelrot', 'farblos'] },
+        { frage: 'Aus welcher Pflanze gewinnt man in Deutschland vor allem Zucker?', richtig: 'Zuckerrübe', falsch: ['Sonnenblume', 'Weizen', 'Sojabohne'], erkl: 'Die Zuckerrübe speichert viel Zucker in ihrem verdickten unteren Teil.' },
+        { frage: 'Welche Pflanzen nutzt man vor allem, um Speiseöl zu gewinnen?', richtig: ['Raps', 'Olive'], falsch: ['Reis', 'Kartoffel'], erkl: 'Raps und Olive speichern Fett, Reis und Kartoffel vor allem Stärke.' },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Weizen wurde aus {Wildgräsern} gezüchtet. Stärke färbt sich mit Lugolscher Lösung {blauschwarz|blau|schwarzviolett}.', dazu: ['Waldbäumen', 'ziegelrot'] },
+        { frage: 'Welche Probe enthält Stärke, aber kaum Fett?', richtig: 'Probe A', falsch: ['Probe B', 'Probe C', 'Probe D'], erkl: 'Die blauschwarze Farbe zeigt Stärke, der verschwundene Fleck spricht gegen viel Fett.', bild: M.proben },
         A.eine,
       ],
       mittel: [
         { frage: 'Ein Fleck auf dem Filterpapier ist nach dem Trocknen verschwunden. Was bedeutet das?', richtig: 'Die Probe enthielt Wasser, aber kaum Fett.', falsch: ['Die Probe enthielt viel Fett.', 'Die Probe enthielt Stärke.', 'Der Versuch ist misslungen.'] },
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Iodlösung weist {Stärke} nach. Ein Feld mit nur einer Pflanzenart nennt man {Monokultur}.', dazu: [] },
         { frage: 'Was verringert den Einsatz von Pflanzenschutzmitteln?', richtig: ['Fruchtwechsel', 'Hecken für Nützlinge'], falsch: ['jedes Jahr dieselbe Pflanze', 'größere Felder ohne Ränder'] },
+        { frage: 'Du reibst eine Walnuss auf Papier. Wie prüfst du richtig, ob der Fleck von Fett stammt?', richtig: 'Papier trocknen lassen und gegen das Licht halten', falsch: ['sofort gegen das Licht halten und Farbe ansehen', 'Iodlösung auf das Papier tropfen und abwarten', 'das Papier in Wasser legen und wieder wiegen'], erkl: 'Ein Wasserfleck verschwindet beim Trocknen, ein Fettfleck bleibt durchscheinend.' },
+        { art: 'reihenfolge', frage: 'Ordne die Schritte der Auslesezüchtung.', folge: ['viele Pflanzen anbauen und vergleichen', 'Pflanzen mit den größten Körnern auswählen', 'deren Körner im nächsten Jahr aussäen', 'über viele Jahre wieder auswählen'] },
+        { art: 'zuordnen', frage: 'Welche Maßnahme hat welchen Nutzen?', paare: [['Blühstreifen', 'Nahrung für Bestäuber'], ['Fruchtwechsel', 'Schädlinge finden schlechter ihre Pflanze'], ['Hecke', 'Versteck und Brutplatz für Nützlinge']] },
+        { frage: 'Welche Probe könnten zerdrückte Rapssamen sein?', richtig: 'Probe B', falsch: ['Probe A', 'Probe C', 'Probe D'], erkl: 'Rapssamen speichern vor allem Fett und kaum Stärke.', bild: M.proben },
         A.mehrere,
       ],
       schwer: [
         { art: 'zahl', frage: '100 g Rapssamen enthalten etwa 40 g Öl. Wie viel Kilogramm Öl stecken in 250 kg Rapssamen?', wert: 100, einheit: 'kg', tol: 0.001, weg: ['40 % von 250 kg sind 100 kg.'] },
         { art: 'offen', frage: 'Auf Feldern kann man Raps für Biodiesel oder Weizen für Brot anbauen. Nenne je ein Argument und bewerte.', muster: 'Für Biodiesel: Raps ist nachwachsend und ersetzt einen Teil des Erdöls. Dagegen: Die Fläche fehlt für Nahrung, Dünger und Pflanzenschutz belasten die Umwelt, und die Spritmenge je Fläche ist gering. Für Weizen: Er ernährt Menschen direkt. Eine Bewertung nennt das Kriterium, zum Beispiel Ernährung geht vor.' },
+        { art: 'zahl', frage: 'In 100 g Weizenmehl sind etwa 70 g Stärke. Ein Brötchen enthält 40 g Mehl. Wie viel Gramm Stärke stecken in 5 Brötchen?', wert: 140, einheit: 'g', tol: 0.001, weg: ['40 g Mehl enthalten 28 g Stärke', '5 mal 28 g sind 140 g'] },
+        { frage: 'Ein Bauer baut fünf Jahre lang auf demselben großen Feld nur Mais an. Welche Folgen sind zu befürchten?', richtig: ['Schädlinge des Mais vermehren sich stark.', 'Dem Boden werden einseitig Mineralstoffe entzogen.'], falsch: ['Es stellen sich immer mehr verschiedene Tierarten ein.', 'Der Mais braucht nach und nach keinen Dünger mehr.'], erkl: 'Dieselbe Pflanze bietet ihren Schädlingen jedes Jahr Nahrung und verbraucht immer die gleichen Stoffe.' },
+        { art: 'offen', frage: 'Sophie will zeigen, dass in einer Banane beim Reifen aus Stärke Zucker wird. Plane einen Versuch mit Vergleich und nenne das erwartete Ergebnis.', muster: 'Man nimmt eine grüne und eine reife, braun gefleckte Banane derselben Sorte. Auf gleich große Scheiben gibt man jeweils gleich viel Lugolsche Lösung. Die grüne Scheibe sollte sich stark blauschwarz färben, die reife deutlich schwächer. Das zeigt, dass die Stärke abnimmt. Zum Nachweis von Zucker bräuchte man noch einen eigenen Test.', punkte: ['Vergleich grün und reif', 'Lugolsche Lösung', 'erwartete Färbung', 'Grenze des Nachweises'] },
+        { frage: 'Mara sagt: „Probe C enthält gar keine Speicherstoffe.“ Warum ist das voreilig?', richtig: 'Zucker und Eiweiß wurden nicht geprüft.', falsch: ['Die Iodlösung färbt auch Fett gelbbraun.', 'Ein verschwundener Fleck beweist viel Fett.', 'Stärke zeigt sich erst nach dem Trocknen.'], erkl: 'Die beiden Tests erfassen nur Stärke und Fett.', bild: M.proben },
         A.berichtige,
       ] },
   ],

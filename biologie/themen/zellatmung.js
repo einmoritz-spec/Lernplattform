@@ -1,6 +1,11 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
 import { atp } from '../generatoren.js';
 import * as S from '../schemata.js';
+import { balken, linien } from '../diagramm.js';
+const M = {
+  sauer: linien({ titel: 'Mitochondrien mit Pyruvat: ADP bei Minute 2, Cyanid bei Minute 6', modell: true, x: 'Zeit in min', y: 'Sauerstoff in der Lösung in %', reihen: [['Sauerstoffgehalt', [[0, 100], [1, 97], [2, 94], [3, 82], [4, 70], [5, 58], [6, 46], [7, 46], [8, 46]]]] }),
+  erbsen: balken({ titel: 'Sauerstoffverbrauch von je 50 g Erbsen', modell: true, y: 'ml O₂ pro Stunde', namen: ['10 °C', '20 °C', '30 °C'], reihen: [['keimende Erbsen', [0.4, 0.9, 1.7]], ['trockene Erbsen', [0.02, 0.03, 0.05]]] }),
+};
 const B = begriffe([
   ['Glykolyse', 'Abbau von Glucose zu zwei Pyruvat im Zellplasma'],
   ['Pyruvat', 'Endprodukt der Glykolyse mit drei Kohlenstoffatomen'],
@@ -77,6 +82,9 @@ export default {
       leicht: [
         { art: 'reihenfolge', frage: 'Ordne die Teilschritte.', folge: ['Glykolyse', 'oxidative Decarboxylierung', 'Tricarbonsäurezyklus', 'Atmungskette'] },
         { art: 'sortieren', frage: 'Wo läuft es ab?', gruppen: { Zellplasma: ['Glykolyse'], Matrix: ['Tricarbonsäurezyklus', 'oxidative Decarboxylierung'], 'innere Membran': ['Atmungskette'] } },
+        { art: 'zuordnen', frage: 'Ordne jedem Teilschritt ein Ergebnis zu.', paare: [['Glykolyse', '2 Pyruvat'], ['Oxidative Decarboxylierung', '2 Acetyl-CoA'], ['Tricarbonsäurezyklus', '2 FADH₂'], ['Atmungskette', 'Wasser']] },
+        { frage: 'Welcher Stoff nimmt am Ende der Atmungskette die Elektronen auf?', richtig: 'Sauerstoff', falsch: ['Kohlenstoffdioxid', 'Wasser', 'Pyruvat'], erkl: 'Sauerstoff wird dabei mit Protonen zu Wasser reduziert.' },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'In der inneren Membran bildet die {ATP-Synthase} das meiste ATP. Angetrieben wird sie vom Rückstrom der {Protonen}.', dazu: ['Elektronen', 'Amylase'] },
         A.eine,
       ],
       mittel: [
@@ -84,13 +92,35 @@ export default {
         atp(1),
         { frage: 'Cyanid blockiert das letzte Enzym der Atmungskette. Was folgt zuerst?', richtig: 'NADH staut sich, der Protonengradient bricht zusammen.', falsch: ['Die Glykolyse bildet mehr Sauerstoff.', 'Kohlenstoffdioxid entsteht schneller.', 'Die ATP-Synthase pumpt stärker.'] },
         { frage: 'In braunem Fettgewebe lässt ein Protein Protonen an der ATP-Synthase vorbei zurückströmen. Was entsteht?', richtig: 'Wärme statt ATP', falsch: ['mehr ATP', 'mehr Glucose', 'Sauerstoff'] },
+        { art: 'zahl', frage: 'Wie viele Moleküle Kohlenstoffdioxid entstehen beim vollständigen Abbau von 3 Molekülen Glucose?', wert: 18, einheit: 'Moleküle', tol: 0.001, weg: ['Je Glucose entstehen 6 CO₂.', '3 · 6 = 18'] },
+        { frage: 'NADH gibt an einen Enzymkomplex der inneren Membran Elektronen ab. Wie bezeichnest du diesen Vorgang für NADH?', richtig: 'Oxidation, weil NADH dabei Elektronen abgibt.', falsch: ['Reduktion, weil NADH dabei Elektronen abgibt.', 'Oxidation, weil NADH dabei Elektronen aufnimmt.', 'Reduktion, weil dabei Sauerstoff freigesetzt wird.'], erkl: 'Oxidation ist die Abgabe von Elektronen, dabei entsteht NAD⁺.' },
+        { frage: 'Ein Stoff macht die innere Mitochondrienmembran für Protonen durchlässig. Welche Folgen erwartest du?', richtig: ['Mehr Energie wird als Wärme frei.', 'Der Sauerstoffverbrauch steigt.'], falsch: ['Je Glucose entsteht mehr ATP.', 'Der Abbau von Glucose kommt zum Stillstand.'], erkl: 'Die Protonen umgehen die ATP-Synthase. Die Atmungskette läuft ungebremst, die Energie wird aber kaum noch als ATP gespeichert.' },
         A.mehrere,
       ],
       schwer: [
         atp(2),
         { art: 'offen', frage: 'Mit dem Isotop ¹⁸O markierter Sauerstoff wird Zellen angeboten. In welchem Produkt findet man es, und was zeigt das?', muster: 'Man findet es im Wasser. Sauerstoff nimmt am Ende der Atmungskette Elektronen und Protonen auf. Die Tracer-Methode zeigt damit, dass der eingeatmete Sauerstoff nicht direkt in das Kohlenstoffdioxid gelangt.' },
         { art: 'offen', frage: 'Man bringt Mitochondrien aus pH 8 rasch in eine Lösung mit pH 4, dazu ADP und Phosphat. Ohne Nährstoffe entsteht kurz ATP. Deute.', muster: 'Außen ist die Konzentration der Protonen nun viel höher als in der Matrix. Es besteht ein Protonengradient ohne Elektronentransport. Protonen strömen durch die ATP-Synthase ein, ATP entsteht. Ist der Gradient ausgeglichen, endet die Bildung. Das stützt die chemiosmotische Theorie.' },
+        { art: 'offen', frage: 'Ohne Sauerstoff kommt auch der Tricarbonsäurezyklus zum Stillstand, obwohl er selbst keinen Sauerstoff verbraucht. Erkläre.', muster: 'Ohne Sauerstoff kann die Atmungskette keine Elektronen mehr abgeben und kommt zum Stehen. NADH und FADH₂ werden nicht mehr oxidiert. Dadurch fehlen NAD⁺ und FAD, die der Tricarbonsäurezyklus als Elektronenempfänger braucht.', punkte: ['Atmungskette steht', 'NADH und FADH₂ stauen sich', 'NAD⁺ und FAD fehlen'] },
+        { art: 'zahl', frage: 'Glucose liefert bei vollständiger Oxidation etwa 2870 kJ/mol. Welcher Anteil wird in 30 ATP gespeichert, wenn je Mol ATP 30 kJ gerechnet werden?', wert: 31, einheit: '%', tol: 0.0323, weg: ['30 · 30 kJ = 900 kJ', '900 : 2870 ≈ 0,31, also etwa 31 %'] },
+        { frage: 'Ein Hemmstoff verschließt den Protonenkanal der ATP-Synthase. Warum sinkt dadurch auch der Sauerstoffverbrauch?', richtig: 'Der Protonengradient wird so steil, dass der Elektronentransport fast stoppt.', falsch: ['Die ATP-Synthase ist das Enzym, das den Sauerstoff zu Wasser umsetzt.', 'Ohne Rückstrom gelangt kein Sauerstoff mehr durch die innere Membran.', 'Der Protonengradient bricht zusammen, sodass keine Elektronen fließen.'], erkl: 'Die Komplexe müssen gegen den immer höheren Gradienten pumpen. Elektronentransport und ATP-Bildung sind gekoppelt.' },
         A.berichtige,
+      ] },
+    { id: 'material', titel: 'Material auswerten', text: 'Diagramme und Tabellen lesen, deuten und erklären.',
+      leicht: [
+        { art: 'zahl', frage: 'Wie viel Prozent Sauerstoff enthält die Lösung nach 6 Minuten?', wert: 46, einheit: '%', tol: 0.0217, weg: ['Bei Minute 6 liegt der Punkt bei 46 %.'], bild: M.sauer },
+        { frage: 'In welchem Zeitraum nimmt der Sauerstoffgehalt am schnellsten ab?', richtig: 'von Minute 2 bis Minute 6', falsch: ['von Minute 0 bis Minute 2', 'von Minute 6 bis Minute 8', 'überall gleich schnell'], erkl: 'In diesem Abschnitt fällt die Kurve am steilsten.', bild: M.sauer },
+        { art: 'zahl', frage: 'Wie viel Sauerstoff verbrauchen die keimenden Erbsen bei 20 °C in einer Stunde?', wert: 0.9, einheit: 'ml', tol: 0.0556, weg: ['Balken der keimenden Erbsen bei 20 °C ablesen: 0,9 ml'], bild: M.erbsen },
+      ],
+      mittel: [
+        { art: 'zahl', frage: 'Um wie viele Prozentpunkte sinkt der Sauerstoffgehalt zwischen Minute 2 und 6 durchschnittlich je Minute?', wert: 12, einheit: 'Prozentpunkte', tol: 0.0417, weg: ['94 % − 46 % = 48 Prozentpunkte', '48 : 4 = 12 je Minute'], bild: M.sauer },
+        { frage: 'Warum beschleunigt die Zugabe von ADP den Sauerstoffverbrauch?', richtig: 'Protonen strömen nun durch die ATP-Synthase, der Elektronenfluss nimmt zu.', falsch: ['ADP wird in der Atmungskette verbrannt und bindet dabei viel Sauerstoff.', 'ADP ersetzt das Pyruvat als Brennstoff und liefert mehr Elektronen.', 'ADP pumpt Protonen in den Intermembranraum und verbraucht dabei Sauerstoff.'], erkl: 'Mit ADP kann ATP gebildet werden. Dadurch sinkt der Protonengradient, und die Atmungskette arbeitet schneller.', bild: M.sauer },
+        { art: 'zahl', frage: 'Auf das Wievielfache steigt der Verbrauch der keimenden Erbsen von 10 °C auf 20 °C?', wert: 2.25, einheit: '', tol: 0.0222, weg: ['0,9 ml : 0,4 ml = 2,25'], bild: M.erbsen },
+      ],
+      schwer: [
+        { art: 'offen', frage: 'Erkläre, warum die Kurve nach der Zugabe von Cyanid waagerecht verläuft, obwohl noch Sauerstoff vorhanden ist.', muster: 'Cyanid hemmt den letzten Komplex der Atmungskette. Elektronen können nicht mehr auf Sauerstoff übertragen werden. Der gesamte Elektronentransport staut sich, und es wird kein Sauerstoff mehr verbraucht.', punkte: ['Hemmung des letzten Komplexes', 'keine Elektronen auf Sauerstoff', 'Stau des Elektronentransports'], bild: M.sauer },
+        { frage: 'Gemessen wird die Volumenabnahme in einem geschlossenen Gefäß mit Kalilauge, die CO₂ bindet. Welcher Zusatzansatz schließt Schwankungen von Luftdruck und Raumtemperatur aus?', richtig: 'ein gleiches Gefäß mit Glasperlen vom Volumen der Erbsen', falsch: ['ein gleiches Gefäß mit keimenden Erbsen ohne Kalilauge', 'ein größeres Gefäß mit der doppelten Menge keimender Erbsen', 'ein offenes Gefäß mit trockenen Erbsen und etwas Wasser'], erkl: 'Ohne Lebewesen ändert sich das Volumen nur durch äußere Einflüsse, die man so abziehen kann.', bild: M.erbsen },
+        { frage: 'Welche Deutungen sind durch das Diagramm gedeckt?', richtig: ['Trockene Samen haben einen sehr geringen Stoffwechsel.', 'Die Atmung keimender Samen nimmt bis 30 °C zu.'], falsch: ['Trockene Samen sind abgestorben und atmen deshalb kaum.', 'Die Atmung steigt auch oberhalb von 60 °C weiter an.'], erkl: 'Gemessen wurde nur bis 30 °C. Trockene Samen leben und können später keimen.', bild: M.erbsen },
       ] },
   ],
 };

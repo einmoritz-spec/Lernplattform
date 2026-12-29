@@ -1,4 +1,8 @@
 import { aussagen, begriffe } from '../helfer.js';
+import { linien } from '../diagramm.js';
+const M = {
+  cotwo: linien({ titel: 'Kohlenstoffdioxid in einem dichten Glaskasten mit Pflanzen', modell: true, x: 'Uhrzeit in Stunden', y: 'CO₂-Gehalt der Luft in ppm', reihen: [['Kasten', [[0, 500], [4, 600], [6, 640], [8, 580], [12, 360], [16, 240], [18, 230], [20, 300], [24, 420]]]] }),
+};
 const B = begriffe([
   ['Fotosynthese', 'Aufbau von Glucose aus Kohlenstoffdioxid und Wasser mit Lichtenergie'],
   ['Chlorophyll', 'grüner Farbstoff, der Licht aufnimmt'],
@@ -76,18 +80,30 @@ export default {
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Aus {Kohlenstoffdioxid} und Wasser entstehen mithilfe von Licht {Glucose} und {Sauerstoff}.', dazu: ['Stickstoff', 'Stärke'] },
         { art: 'sortieren', frage: 'Fotosynthese oder Zellatmung?', gruppen: { Fotosynthese: ['nur bei Licht', 'Glucose entsteht', 'Chloroplast'], Zellatmung: ['Tag und Nacht', 'Glucose wird abgebaut', 'Mitochondrium'] } },
         { frage: 'Welche Aufgabe hat das Chlorophyll?', richtig: 'Es nimmt Licht auf.', falsch: ['Es speichert Stärke.', 'Es transportiert Wasser.', 'Es lockt Insekten an.'] },
+        { frage: 'Welches Gas geben grüne Pflanzen bei der Fotosynthese ab?', richtig: 'Sauerstoff', falsch: ['Kohlenstoffdioxid', 'Stickstoff', 'Wasserstoff'], erkl: 'Sauerstoff entsteht neben Glucose.' },
+        { frage: 'Was braucht eine Pflanze für die Fotosynthese?', richtig: ['Licht', 'Wasser', 'Kohlenstoffdioxid'], falsch: ['Glucose aus dem Boden', 'Sauerstoff aus der Luft'], erkl: 'Glucose und Sauerstoff sind Produkte, keine Ausgangsstoffe.' },
+        { art: 'zuordnen', frage: 'Was wird aus der Glucose in der Pflanze?', paare: [['Stärke', 'Vorratsstoff in der Kartoffelknolle'], ['Zellulose', 'Baustoff der Zellwand'], ['Fett', 'Vorrat in vielen Samen']] },
+        { frage: 'Wann ist der Gehalt an Kohlenstoffdioxid im Kasten am höchsten?', richtig: 'um 6 Uhr', falsch: ['um 0 Uhr', 'um 12 Uhr', 'um 18 Uhr'], erkl: 'Die Kurve erreicht um 6 Uhr mit 640 ppm ihren höchsten Wert.', bild: M.cotwo },
         A.eine,
       ],
       mittel: [
         { frage: 'Eine Wasserpest bildet bei hellem Licht 30 Bläschen pro Minute. Doppelt so helles Licht ändert nichts. Mehr Kohlenstoffdioxid im Wasser erhöht die Zahl auf 45. Was war der begrenzende Faktor?', richtig: 'Kohlenstoffdioxid', falsch: ['Licht', 'Wasser', 'Sauerstoff'] },
         { frage: 'Unter welchen Bedingungen gibt ein Blatt Sauerstoff an die Luft ab?', richtig: ['an einem sonnigen Mittag', 'an einem bewölkten Vormittag'], falsch: ['um Mitternacht', 'in einer dunklen Kiste'] },
         { art: 'reihenfolge', frage: 'Ordne den Versuch zum Stärkenachweis im Blatt.', folge: ['Pflanze einen Tag ins Dunkle stellen', 'Teil des Blattes abdecken', 'Pflanze belichten', 'Chlorophyll herauslösen', 'Lugolsche Lösung zugeben'] },
+        { frage: 'Ein Blatt hat grüne und weiße Stellen. Nach einem sonnigen Tag macht man die Stärkeprobe. Was erwartest du?', richtig: 'Nur die grünen Stellen färben sich dunkel.', falsch: ['Nur die weißen Stellen färben sich dunkel.', 'Alle Stellen färben sich gleich stark dunkel.', 'Keine Stelle des Blattes färbt sich dunkel.'], erkl: 'In den weißen Stellen fehlt Chlorophyll, dort wird keine Glucose durch Fotosynthese gebildet.' },
+        { art: 'sortieren', frage: 'Ausgangsstoff oder Produkt der Fotosynthese?', gruppen: { Ausgangsstoff: ['Wasser', 'Kohlenstoffdioxid'], Produkt: ['Glucose', 'Sauerstoff'] } },
+        { frage: 'Eine Pflanze steht nachts im dunklen Zimmer. Welche Vorgänge laufen ab?', richtig: ['Sie nimmt Sauerstoff auf.', 'Sie gibt Kohlenstoffdioxid ab.', 'Sie baut Glucose oder Stärke ab.'], falsch: ['Sie stellt mit Chlorophyll Glucose her.', 'Sie gibt viel Sauerstoff ab.'], erkl: 'Ohne Licht läuft nur die Zellatmung.' },
+        { frage: 'Warum sinkt der Gehalt zwischen 8 und 16 Uhr?', richtig: 'Die Fotosynthese verbraucht mehr, als die Zellatmung bildet.', falsch: ['Die Zellatmung verbraucht mehr, als die Fotosynthese bildet.', 'Die Pflanzen stellen am Tag jede Zellatmung völlig ein.', 'Die warme Luft zerstört am Tag das Kohlenstoffdioxid.'], erkl: 'Bei Licht überwiegt die Fotosynthese, die Zellatmung läuft trotzdem weiter.', bild: M.cotwo },
         A.mehrere,
       ],
       schwer: [
         { art: 'zahl', frage: 'Ein Hektar Buchenwald bindet im Jahr etwa 12 Tonnen Kohlenstoffdioxid. Ein Mensch in Deutschland verursacht rund 10 Tonnen Treibhausgase im Jahr. Wie viele Hektar Wald bräuchte man rechnerisch für eine Klasse mit 24 Kindern?', wert: 20, einheit: 'ha', tol: 0.005, weg: ['24 · 10 t = 240 t', '240 t : 12 t = 20 ha'] },
         { art: 'offen', frage: 'In Gewächshäusern wird Kohlenstoffdioxid zugesetzt. Wann lohnt sich das, wann nicht?', muster: 'Es lohnt sich, wenn genug Licht, Wärme und Wasser vorhanden sind und Kohlenstoffdioxid der begrenzende Faktor ist. An dunklen Wintertagen begrenzt das Licht. Dann bringt mehr Kohlenstoffdioxid kaum etwas, außer man beleuchtet zusätzlich.' },
         { art: 'offen', frage: 'Ein geschlossenes Glas mit Erde, Wasser und Pflanzen bleibt jahrelang grün. Erkläre, wie das ohne Zufuhr von Luft möglich ist.', muster: 'Bei Licht bilden die Pflanzen Glucose und Sauerstoff. Durch Zellatmung der Pflanzen und durch Bodenbakterien, die totes Material zersetzen, entstehen wieder Kohlenstoffdioxid, Wasser und Mineralstoffe. Die Stoffe laufen im Kreis, nur Energie kommt als Licht von außen dazu.' },
+        { frage: 'Eine Wasserpest liegt in abgekochtem, wieder abgekühltem Wasser im hellen Licht und bildet fast keine Bläschen. Warum?', richtig: 'Dem Wasser fehlt das gelöste Kohlenstoffdioxid.', falsch: ['Dem Wasser fehlt das Licht für das Chlorophyll.', 'Dem Wasser fehlt die Glucose für die Pflanze.', 'Die Pflanze hat im kühlen Wasser kein Chlorophyll.'], erkl: 'Beim Kochen entweichen die gelösten Gase, ohne Kohlenstoffdioxid gibt es keine Fotosynthese.' },
+        { art: 'reihenfolge', frage: 'Ordne den Weg der Energie, bis du mit ihr laufen kannst.', folge: ['Licht fällt auf ein Weizenblatt', 'Lichtenergie wird in Glucose gespeichert', 'Die Pflanze lagert Stärke im Korn ein', 'Du isst Brot und verdaust die Stärke', 'Deine Muskelzellen bauen Glucose ab'] },
+        { art: 'offen', frage: 'Ein Schüler will zeigen, dass Fotosynthese Licht braucht. Er stellt Pflanze 1 ans Fenster und Pflanze 2 in den Kühlschrank. Verbessere den Versuch.', muster: 'Im Kühlschrank ist es nicht nur dunkel, sondern auch kalt. Man weiß also nicht, was die Ursache ist. Beide Pflanzen müssen gleich warm stehen und gleich versorgt sein, nur das Licht darf sich unterscheiden, etwa durch einen Karton über einer Pflanze.', punkte: ['zwei Bedingungen geändert', 'nur Licht ändern', 'Temperatur und Versorgung gleich'] },
+        { art: 'offen', frage: 'Sage voraus, wie die Kurve verliefe, wenn der Kasten den ganzen Tag abgedunkelt wäre, und begründe.', muster: 'Die Kurve würde durchgehend steigen. Ohne Licht findet keine Fotosynthese statt, die Kohlenstoffdioxid verbraucht. Die Zellatmung läuft aber weiter und gibt das Gas ab, bis die Vorräte knapp werden.', punkte: ['stetiger Anstieg', 'keine Fotosynthese ohne Licht', 'Zellatmung läuft weiter'], bild: M.cotwo },
         A.berichtige,
       ] },
   ],

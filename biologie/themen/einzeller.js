@@ -1,4 +1,8 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
+import { linien } from '../diagramm.js';
+const M = {
+  puls: linien({ titel: 'Pulsierende Vakuole bei verschiedenem Salzgehalt', modell: true, x: 'Salzgehalt des Wassers in %', y: 'Entleerungen pro Minute', reihen: [['Pantoffeltierchen', [[0, 10], [0.2, 7], [0.4, 4], [0.6, 2], [0.8, 1]]]], art: 'punkte' }),
+};
 const B = begriffe([
   ['Einzeller', 'Lebewesen aus einer einzigen Zelle'],
   ['Vielzeller', 'Lebewesen aus vielen spezialisierten Zellen'],
@@ -73,17 +77,29 @@ export default {
       leicht: [
         { art: 'zuordnen', frage: 'Welche Aufgabe hat der Zellbestandteil?', paare: [['Wimpern', 'Fortbewegung'], ['Nahrungsvakuole', 'Verdauung'], ['pulsierende Vakuole', 'Wasser hinauspumpen'], ['Großkern', 'Steuerung']] },
         { art: 'reihenfolge', frage: 'Ordne vom einfachsten zum kompliziertesten Aufbau.', folge: ['Chlamydomonas', 'Gonium', 'Volvox', 'Mensch'] },
+        { frage: 'Womit bewegt sich das Augentierchen vorwärts?', richtig: 'mit einer langen Geißel', falsch: ['mit vielen kurzen Wimpern', 'mit kleinen Scheinfüßen', 'mit seinem Augenfleck'], erkl: 'Euglena hat eine Geißel, der Augenfleck hilft nur bei der Orientierung zum Licht.' },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Das Pantoffeltierchen schwimmt mit {Wimpern}. Es verdaut Bakterien in {Nahrungsvakuolen}. Überschüssiges Wasser entfernt die {pulsierende Vakuole}.', dazu: ['Geißeln', 'Zellwand'] },
+        { art: 'sortieren', frage: 'Einzeller oder Vielzeller?', gruppen: { Einzeller: ['Pantoffeltierchen', 'Augentierchen', 'Chlamydomonas'], Vielzeller: ['Volvox', 'Eiche', 'Regenwurm'] } },
+        { frage: 'Wie oft entleert sich die Vakuole bei 0,2 % Salzgehalt in einer Minute?', richtig: '7-mal', falsch: ['10-mal', '4-mal', '2-mal'], erkl: 'Der Punkt bei 0,2 % liegt bei 7 Entleerungen.', bild: M.puls },
         A.eine,
       ],
       mittel: [
         { frage: 'Ein Pantoffeltierchen wird aus Süßwasser in reines, salzfreies Wasser gesetzt. Was passiert mit der pulsierenden Vakuole?', richtig: 'Sie arbeitet schneller.', falsch: ['Sie hört auf zu arbeiten.', 'Sie färbt sich grün.', 'Sie verdaut Nahrung.'], erkl: 'Je weniger Salze außen sind, desto mehr Wasser strömt ein.' },
         { frage: 'Woran erkennst du, dass Volvox mehr ist als eine Zellkolonie?', richtig: 'Es gibt Körperzellen und Fortpflanzungszellen.', falsch: ['Alle Zellen sind gleich.', 'Die Zellen sind grün.', 'Er lebt im Wasser.'] },
         { frage: 'Welche Vorteile hat ein Vielzeller gegenüber einem Einzeller?', richtig: ['Zellen können sich spezialisieren.', 'Er kann viel größer werden.'], falsch: ['Jede Zelle kann allein weiterleben.', 'Er braucht keine Nährstoffe.'] },
+        { frage: 'Du hältst ein Glas mit Augentierchen ins Dunkle und beleuchtest nur eine Seite. Was erwartest du?', richtig: 'Sie sammeln sich auf der hellen Seite.', falsch: ['Sie sammeln sich auf der dunklen Seite.', 'Sie verteilen sich weiter gleichmäßig.', 'Sie sinken alle sofort auf den Boden.'], erkl: 'Der Augenfleck hilft Euglena, zum Licht zu schwimmen, wo es Fotosynthese betreiben kann.' },
+        { art: 'zuordnen', frage: 'Welcher Teil des Augentierchens erfüllt die Aufgabe?', paare: [['Chloroplast', 'stellt Nährstoffe her'], ['Geißel', 'sorgt für Fortbewegung'], ['Augenfleck', 'hilft beim Finden des Lichts'], ['Zellkern', 'enthält das Erbgut']] },
+        { frage: 'Ein Pantoffeltierchen ist ein vollständiges Lebewesen. Welche Beobachtungen zeigen Merkmale des Lebens?', richtig: ['Es weicht einem Hindernis aus.', 'Es teilt sich in zwei Tiere.', 'Es nimmt Bakterien als Nahrung auf.'], falsch: ['Es ist durchsichtig und farblos.', 'Es liegt in einem Wassertropfen.'], erkl: 'Reizbarkeit, Fortpflanzung und Stoffwechsel sind Merkmale des Lebens, Farbe und Fundort nicht.' },
+        { frage: 'Was lässt sich aus den Messwerten ablesen?', richtig: 'Je salziger das Wasser, desto seltener wird gepumpt.', falsch: ['Je salziger das Wasser, desto häufiger wird gepumpt.', 'Der Salzgehalt hat keinen Einfluss auf das Pumpen.', 'Ab 0,4 % Salz hört die Vakuole ganz auf zu pumpen.'], erkl: 'Die Werte sinken von 10 auf 1 Entleerung pro Minute, weil immer weniger Wasser eindringt.', bild: M.puls },
         A.mehrere,
       ],
       schwer: [
         { art: 'offen', frage: 'Beim Süßwasserpolypen kann aus einem kleinen Stück ein ganzes Tier nachwachsen, beim Menschen nicht. Was sagt das über die Spezialisierung der Zellen?', muster: 'Beim Süßwasserpolypen sind viele Zellen wenig spezialisiert und können noch alle Zelltypen bilden. Beim Menschen sind die Zellen stark spezialisiert. Sie leisten einzeln mehr, können aber kaum noch andere Aufgaben übernehmen. Nur Haut oder Leber wachsen teilweise nach.' },
         { art: 'offen', frage: 'Warum kann eine einzelne Zelle nicht so groß werden wie ein Fußball? Denke an die Aufnahme von Stoffen.', muster: 'Stoffe gelangen über die Oberfläche in die Zelle. Wächst die Zelle, nimmt ihr Rauminhalt schneller zu als ihre Oberfläche. Eine riesige Zelle könnte nicht genug Sauerstoff und Nährstoffe aufnehmen, und die Wege im Inneren wären zu lang.' },
+        { frage: 'Trennt man eine Zelle von Gonium ab, lebt und teilt sie sich weiter. Eine Körperzelle von Volvox stirbt. Was folgt daraus?', richtig: 'Bei Volvox sind die Zellen aufeinander angewiesen.', falsch: ['Bei Gonium sind die Zellen aufeinander angewiesen.', 'Volvox besteht nur aus lauter gleichen Zellen.', 'Gonium hat mehr Zelltypen als die Kugelalge Volvox.'], erkl: 'Spezialisierte Zellen übernehmen nur einen Teil der Aufgaben und können allein nicht überleben.' },
+        { art: 'reihenfolge', frage: 'Ein Heuaufguss wird beobachtet. Bringe die Ereignisse in die richtige Reihenfolge.', folge: ['Stoffe aus dem Heu lösen sich im Wasser', 'Bakterien vermehren sich stark', 'Pantoffeltierchen finden viel Nahrung', 'die Zahl der Pantoffeltierchen steigt'] },
+        { art: 'offen', frage: 'Meerwasser enthält viel Salz. Viele Einzeller im Meer haben keine pulsierende Vakuole. Erkläre, warum sie ohne auskommen.', muster: 'Wasser strömt in eine Zelle, wenn innen mehr Stoffe gelöst sind als außen. Im salzigen Meer ist dieser Unterschied klein oder nicht vorhanden. Es dringt also kaum zusätzliches Wasser ein, das hinausgepumpt werden müsste.', punkte: ['Wassereinstrom hängt vom Salzgehalt ab', 'im Meer kaum Unterschied zwischen innen und außen', 'kein Hinauspumpen nötig'] },
+        { frage: 'Ein Schüler will den Versuch wiederholen. Worauf muss er achten, damit die Werte vergleichbar sind?', richtig: ['gleiche Temperatur in allen Ansätzen', 'dieselbe Art von Einzellern verwenden', 'bei jedem Salzgehalt mehrere Tiere zählen'], falsch: ['bei jedem Salzgehalt anders lange zählen', 'Temperatur und Salzgehalt zugleich ändern'], erkl: 'Nur der Salzgehalt darf sich ändern, und mehrere Tiere gleichen Zufälle aus.', bild: M.puls },
         A.berichtige,
       ] },
   ],

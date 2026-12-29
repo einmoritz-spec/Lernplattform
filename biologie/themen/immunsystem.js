@@ -1,4 +1,8 @@
 import { aussagen, begriffe, bild } from '../helfer.js';
+import { linien } from '../diagramm.js';
+const M = {
+  akoerper: linien({ titel: 'Antikörper nach erstem und zweitem Kontakt', modell: true, x: 'Zeit in Tagen', y: 'Antikörpermenge (Einheiten)', reihen: [['gegen Erreger A', [[0, 0], [5, 1], [10, 10], [15, 15], [25, 8], [40, 4], [45, 60], [50, 100], [60, 80]]], ['gegen Erreger B', [[40, 0], [45, 1], [50, 10], [55, 15], [60, 12]]]] }),
+};
 const B = begriffe([
   ['Antigen', 'Merkmal auf der Oberfläche eines Erregers, das die Abwehr erkennt'],
   ['Antikörper', 'Protein, das genau zu einem Antigen passt und Erreger verklumpt'],
@@ -36,6 +40,7 @@ export default {
       { art: 'merke', text: 'Antikörper passen zu ihrem Antigen wie ein Schlüssel zum Schloss. Gedächtniszellen machen immun.' },
     ] },
     { titel: 'Impfen', teile: [
+      { art: 'modul', id: 'immunantwort', titel: 'Erster und zweiter Kontakt', text: 'Vergleiche den Verlauf mit und ohne Impfung.' },
       { art: 'tabelle', kopf: ['Impfung', 'Was gegeben wird', 'Schutz'], zeilen: [['aktive Immunisierung', 'abgeschwächte oder tote Erreger, Teile davon oder deren Bauanleitung', 'Körper bildet selbst Antikörper und Gedächtniszellen, wirkt nach ein bis zwei Wochen, hält lange'], ['passive Immunisierung', 'fertige Antikörper', 'wirkt sofort, aber nur Wochen bis wenige Monate']] },
       'Sind sehr viele geimpft, kann sich ein Erreger kaum ausbreiten. Diese **Herdenimmunität** schützt auch Menschen, die nicht geimpft werden können, zum Beispiel Neugeborene.',
     ] },
@@ -71,17 +76,29 @@ export default {
         { art: 'zuordnen', frage: 'Welche Aufgabe hat die Abwehrzelle?', paare: [['Fresszelle', 'nimmt Erreger auf'], ['Plasmazelle', 'bildet Antikörper'], ['Killerzelle', 'zerstört befallene Zellen'], ['Gedächtniszelle', 'erinnert sich an den Erreger']] },
         { art: 'sortieren', frage: 'Aktive oder passive Immunisierung?', gruppen: { aktiv: ['Körper bildet selbst Antikörper', 'hält lange', 'vorbeugend'], passiv: ['fertige Antikörper', 'wirkt sofort', 'hält nur kurz'] } },
         { frage: 'Welche Krankheit wird von Viren verursacht?', richtig: 'Masern', falsch: ['Scharlach', 'Fußpilz', 'Wundstarrkrampf'] },
+        { frage: 'Welche Zellen bilden Antikörper?', richtig: 'Plasmazellen', falsch: ['Fresszellen', 'Killerzellen', 'rote Blutkörperchen'], erkl: 'Plasmazellen geben passende Antikörper ab.' },
+        { art: 'sortieren', frage: 'Zu welcher Abwehrlinie gehört es?', gruppen: { Barriere: ['Haut', 'Magensäure', 'Schleimhaut'], 'unspezifische Abwehr': ['Fresszelle'], 'spezifische Abwehr': ['Antikörper', 'Gedächtniszelle'] } },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Die Zeit zwischen Ansteckung und ersten Beschwerden heißt {Inkubationszeit}. Merkmale eines Erregers, die die Abwehr erkennt, heißen {Antigene}.', dazu: ['Antikörper', 'Herdenimmunität'] },
+        { frage: 'Am Tag 0 und am Tag 40 gelangt Erreger A in den Körper. Wann entstehen mehr Antikörper gegen ihn?', richtig: 'nach dem zweiten Kontakt', falsch: ['nach dem ersten Kontakt', 'nach beiden gleich viele', 'nach keinem der beiden'], erkl: 'Die Kurve steigt nach Tag 40 bis 100 Einheiten, zuvor nur bis 15.', bild: M.akoerper },
         A.eine,
       ],
       mittel: [
         { art: 'reihenfolge', frage: 'Ordne die spezifische Abwehr beim ersten Kontakt.', folge: ['Fresszelle nimmt den Erreger auf', 'sie zeigt seine Antigene einer Helferzelle', 'Helferzelle aktiviert passende Lymphozyten', 'Plasmazellen bilden Antikörper', 'Antikörper verklumpen die Erreger', 'Gedächtniszellen bleiben zurück'] },
         { frage: 'Jemand verletzt sich an einem rostigen Nagel und weiß nicht, ob er gegen Tetanus geimpft ist. Warum bekommt er beide Impfungen?', richtig: 'Die passive schützt sofort, die aktive langfristig.', falsch: ['Doppelt wirkt immer besser.', 'Die passive tötet Bakterien, die aktive Viren.', 'Die aktive wirkt sofort.'] },
         { frage: 'Warum muss man sich jedes Jahr neu gegen Grippe impfen lassen?', richtig: 'Die Antigene der Grippeviren verändern sich schnell.', falsch: ['Die Antikörper werden im Winter kalt.', 'Grippe wird von Bakterien verursacht.', 'Man wird sonst resistent.'] },
+        { frage: 'Ein Säugling bekommt mit der Muttermilch fertige Antikörper. Um welche Art von Schutz handelt es sich?', richtig: 'um einen passiven Schutz für kurze Zeit', falsch: ['um einen aktiven Schutz für viele Jahre', 'um einen passiven Schutz fürs ganze Leben', 'um einen aktiven Schutz für wenige Tage'], erkl: 'Das Kind bildet diese Antikörper nicht selbst, sie werden nach und nach abgebaut.' },
+        { frage: 'Welche Maßnahmen verringern die Ansteckung mit Grippeviren?', richtig: ['gründliches Händewaschen', 'in die Armbeuge husten', 'sich impfen lassen'], falsch: ['ein Antibiotikum vorbeugend nehmen', 'Taschentücher mehrmals gemeinsam benutzen'], erkl: 'Antibiotika wirken nicht gegen Viren.' },
+        { art: 'zuordnen', frage: 'Ordne jedem Beispiel den Begriff zu.', paare: [['Gabe fertiger Antikörper nach Schlangenbiss', 'passive Immunisierung'], ['Masernimpfung mit abgeschwächten Viren', 'aktive Immunisierung'], ['viele Geimpfte schützen ein Neugeborenes', 'Herdenimmunität']] },
+        { frage: 'Erreger B kommt am Tag 40 zum ersten Mal. Warum steigt seine Kurve so schwach wie anfangs die von A?', richtig: 'Für B gibt es noch keine Gedächtniszellen.', falsch: ['Für B reichen die Antikörper gegen A aus.', 'Die Abwehr ist nach Erreger A verbraucht.', 'Erreger B hat gar keine Antigene an sich.'], erkl: 'Gedächtniszellen gegen A helfen nur gegen A.', bild: M.akoerper },
         A.mehrere,
       ],
       schwer: [
         { art: 'offen', frage: 'Ein Kind hatte Windpocken und steckt sich nicht wieder an. Bei Schnupfen passiert das ständig. Erkläre.', muster: 'Nach den Windpocken bleiben Gedächtniszellen für genau dieses Virus, das sich kaum verändert. Schnupfen wird von über hundert verschiedenen Viren mit unterschiedlichen Antigenen ausgelöst. Die Gedächtniszellen gegen eines passen nicht zum nächsten.' },
         { art: 'offen', frage: 'Ein Freund meint: „Wenn alle anderen geimpft sind, brauche ich das nicht.“ Nimm Stellung.', muster: 'Kurzfristig wäre er durch die Herdenimmunität teilweise geschützt. Denken viele so, sinkt die Impfquote, und der Erreger breitet sich wieder aus. Menschen, die nicht geimpft werden können, sind dann gefährdet. Außerdem fehlt ihm selbst der Schutz, etwa auf Reisen. Gegen Tetanus hilft Herdenimmunität gar nicht, weil der Erreger aus dem Boden kommt.' },
+        { frage: 'Bei einer HIV-Infektion ohne Behandlung sinkt die Zahl der Helferzellen. Warum werden auch harmlose Keime gefährlich?', richtig: 'Die anderen Abwehrzellen werden kaum noch aktiviert.', falsch: ['Die roten Blutkörperchen transportieren kein HIV mehr.', 'Die Haut verliert dadurch sofort jede Schutzwirkung.', 'Die harmlosen Keime verwandeln sich dadurch in Viren.'], erkl: 'Helferzellen geben das Signal für Plasmazellen und Killerzellen.' },
+        { frage: 'Ein geimpftes Kind hat Kontakt mit dem echten Erreger. Warum bemerkt es davon meist nichts?', richtig: 'Gedächtniszellen starten sehr schnell die Abwehr.', falsch: ['Die Impfstoffe töten den Erreger noch nach Jahren.', 'Der Erreger kann in geimpfte Körper nicht eindringen.', 'Die Fresszellen sind nach der Impfung verschwunden.'], erkl: 'Die Impfung verhindert nicht das Eindringen, sie beschleunigt die Abwehr.' },
+        { art: 'offen', frage: 'Eine Impfung wirkt erst nach ein bis zwei Wochen. Jemand steckt sich drei Tage danach an und wird krank. Hat die Impfung versagt?', muster: 'Nicht unbedingt. In drei Tagen hat der Körper noch nicht genug Antikörper und Gedächtniszellen gebildet. Die Ansteckung traf also vor dem Aufbau des Schutzes ein. Ein Urteil über die Wirkung ist erst später möglich.', punkte: ['Aufbau des Schutzes braucht Zeit', 'Ansteckung zu früh', 'kein Beweis für Versagen'] },
+        { frage: 'Welche Aussagen werden durch die Kurven gestützt?', richtig: ['Die zweite Abwehr gegen A ist schneller und stärker.', 'Die Abwehr unterscheidet zwischen A und B.'], falsch: ['Nach Tag 15 bleibt die Antikörpermenge gleich hoch.', 'Die erste Abwehr wirkt schon am ersten Tag voll.', 'Antikörper gegen A schützen auch gegen B.'], erkl: 'Die Menge sinkt nach dem ersten Kontakt wieder, die Gedächtniszellen bleiben aber erhalten.', bild: M.akoerper },
         A.berichtige,
       ] },
   ],

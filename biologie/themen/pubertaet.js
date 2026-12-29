@@ -1,4 +1,8 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
+import { linien } from '../diagramm.js';
+const M = {
+  wachsen: linien({ titel: 'Durchschnittliches Wachstum pro Jahr', modell: true, x: 'Alter in Jahren', y: 'Zuwachs in cm pro Jahr', reihen: [['Mädchen', [[8, 6], [10, 6], [12, 8], [14, 4], [16, 1]]], ['Jungen', [[8, 6], [10, 5], [12, 6], [14, 9], [16, 4]]]] }),
+};
 const B = begriffe([
   ['Pubertät', 'Zeit, in der sich der Körper vom Kind zum Erwachsenen entwickelt'],
   ['Hormone', 'Botenstoffe, die mit dem Blut transportiert werden'],
@@ -84,7 +88,11 @@ export default {
       leicht: [
         { art: 'zuordnen', frage: 'Welche Aufgabe hat das Organ?', paare: [['Eierstock', 'Eizellen reifen'], ['Hoden', 'Spermienzellen entstehen'], ['Gebärmutter', 'hier wächst ein Kind heran'], ['Eileiter', 'leitet die Eizelle weiter']] },
         { frage: 'Was löst die Veränderungen in der Pubertät aus?', richtig: 'Hormone', falsch: ['Vitamine', 'Bakterien', 'viel Sport'] },
+        { frage: 'Wie nennt man das Freisetzen einer reifen Eizelle aus dem Eierstock?', richtig: 'Eisprung', falsch: ['Menstruation', 'Befruchtung', 'Samenerguss'], erkl: 'Beim Eisprung verlässt die Eizelle den Eierstock und gelangt in den Eileiter.' },
+        { frage: 'Welche Veränderungen treten in der Pubertät bei allen Jugendlichen auf?', richtig: ['ein Wachstumsschub', 'Haare unter den Achseln'], falsch: ['der erste Samenerguss', 'die erste Regelblutung'], erkl: 'Wachstum und Körperbehaarung betreffen alle. Samenerguss und Regelblutung betreffen jeweils nur ein Geschlecht.' },
+        { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Spermienzellen entstehen in den {Hoden}. Botenstoffe im Blut, die die Pubertät auslösen, heißen {Hormone}.', dazu: ['Eierstöcken', 'Vitamine'] },
         { frage: 'Wo wächst ein Kind vor der Geburt heran?', richtig: 'in der Gebärmutter', falsch: ['im Magen', 'im Eierstock', 'im Eileiter'] },
+        { frage: 'In welchem der gezeigten Alter wachsen die Jungen im Durchschnitt am schnellsten?', richtig: 'mit 14 Jahren', falsch: ['mit 10 Jahren', 'mit 12 Jahren', 'mit 16 Jahren'], erkl: 'Die Linie der Jungen ist bei 14 Jahren mit 9 cm pro Jahr am höchsten.', bild: M.wachsen },
         A.eine,
       ],
       mittel: [
@@ -92,11 +100,19 @@ export default {
         { art: 'zahl', frage: 'Lena trägt den ersten Tag ihrer Blutung ein: 3. März und 31. März. Wie lang war dieser Zyklus?', wert: 28, einheit: 'Tage', tol: 0.001, weg: ['Vom 3. bis zum 30. März sind es 28 Tage. Der 31. März ist schon Tag 1 des nächsten Zyklus.'] },
         { frage: 'Welche Aussagen zur Hygiene stimmen?', richtig: ['Warmes Wasser reicht für die äußeren Geschlechtsorgane.', 'Tampons müssen regelmäßig gewechselt werden.'], falsch: ['Die Scheide soll innen mit Seife gewaschen werden.', 'Pickel kommen immer von mangelnder Hygiene.'] },
         { frage: 'Jemand im Chat, den du nicht kennst, möchte ein Foto von dir im Badeanzug. Was ist richtig?', richtig: 'nichts schicken, blockieren und einer Person erzählen, der du vertraust', falsch: ['nur ein Foto schicken', 'selbst zuerst eins verlangen', 'es niemandem erzählen, weil es peinlich ist'] },
+        { art: 'reihenfolge', frage: 'Ordne den Weg der Spermienzellen.', folge: ['Hoden', 'Nebenhoden', 'Spermienleiter', 'Harn-Spermien-Röhre im Penis'] },
+        { frage: 'Bei einem Mädchen ist die Regelblutung im ersten Jahr mal nach 25, mal nach 40 Tagen gekommen. Wie ist das einzuordnen?', richtig: 'Am Anfang ist der Zyklus oft unregelmäßig.', falsch: ['Der Zyklus muss immer genau 28 Tage dauern.', 'Ein langer Zyklus bedeutet eine Schwangerschaft.', 'Die Pubertät ist damit schon abgeschlossen.'], erkl: 'In den ersten Jahren muss sich das Zusammenspiel der Hormone erst einspielen.' },
+        { frage: 'Ein Junge merkt, dass seine Stimme kippt und er stärker schwitzt. Was passt dazu?', richtig: ['Sein Kehlkopf wächst gerade stärker.', 'Tägliches Waschen und frische Kleidung helfen.'], falsch: ['Er sollte die Stimme durch Schreien trainieren.', 'Er hat sich sicher eine Erkältung eingefangen.'], erkl: 'Stimmbruch und stärkeres Schwitzen sind normale Zeichen der Pubertät.' },
+        { frage: 'Warum sind in einer 6. Klasse oft viele Mädchen größer als die Jungen?', richtig: 'Ihr Wachstumsschub beginnt im Durchschnitt früher.', falsch: ['Sie wachsen ihr ganzes Leben lang schneller.', 'Jungen wachsen vor 14 Jahren gar nicht.', 'Ihr Zuwachs bleibt bis 16 Jahre gleich hoch.'], erkl: 'Um 12 Jahre ist der Zuwachs der Mädchen im Durchschnitt am größten.', bild: M.wachsen },
         A.mehrere,
       ],
       schwer: [
         { art: 'offen', frage: 'Ein Freund sagt: „Alle in meiner Klasse haben schon den Stimmbruch, mit mir stimmt etwas nicht.“ Was antwortest du ihm aus biologischer Sicht?', muster: 'Die Pubertät beginnt, wenn der Körper bestimmte Hormone bildet, und das ist bei jedem Menschen zu einer anderen Zeit. Bei Jungen liegt der Beginn meist zwischen 9 und 14 Jahren. Ein später Start ist meist normal und oft bei den Eltern ähnlich gewesen. Wer sich Sorgen macht, kann in der Kinderarztpraxis fragen.' },
         { art: 'offen', frage: 'In sozialen Medien siehst du nur makellose Haut und perfekte Körper. Nimm dazu Stellung.', muster: 'Viele Bilder sind ausgewählt, gestellt und mit Filtern bearbeitet. Mit ihnen wird oft Geld verdient. In der Pubertät bildet die Haut mehr Talg, Pickel sind normal. Der Vergleich ist also unfair und kann das Selbstbild verschlechtern. Es hilft, Bilder kritisch zu prüfen und Konten, die einen schlecht fühlen lassen, nicht mehr zu folgen.' },
+        { frage: 'Ein Onkel, den du gern hast, will dich beim Umziehen fotografieren und sagt: „Das bleibt unser Geheimnis.“ Was ist richtig?', richtig: 'Nein sagen und es einer Vertrauensperson erzählen', falsch: ['mitmachen, weil er zur eigenen Familie gehört', 'schweigen, damit es in der Familie keinen Streit gibt', 'erst zustimmen und später das Bild löschen lassen'], erkl: 'Niemand darf Bilder von dir verlangen. Schlechte Geheimnisse darfst und sollst du weitersagen.' },
+        { art: 'zahl', frage: 'Ayla hat ihre Blutung am 5. April, am 2. Mai und am 1. Juni begonnen. Wie viele Tage dauerte der längere der beiden Zyklen?', wert: 30, einheit: 'Tage', tol: 0.001, weg: ['Vom 5. April bis 2. Mai sind es 27 Tage', 'vom 2. Mai bis 1. Juni sind es 30 Tage', 'der längere Zyklus dauerte also 30 Tage'] },
+        { art: 'offen', frage: 'In einer Werbung steht: „Echte Jungen sind stark und weinen nie, echte Mädchen sind immer hübsch.“ Nimm dazu Stellung.', muster: 'Die Werbung zeigt Rollenbilder und keine biologischen Tatsachen. Gefühle wie Traurigkeit haben alle Menschen, und in der Pubertät schwanken sie oft stark. Körper entwickeln sich sehr verschieden und in eigenem Tempo. Solche Sätze setzen unter Druck, jeder Mensch darf auf seine Weise Junge oder Mädchen sein.', punkte: ['Rollenbild statt Tatsache', 'Gefühle haben alle', 'Vielfalt und Druck'] },
+        { frage: 'Welche Aussagen lassen sich mit dem Diagramm begründen?', richtig: ['Mit 16 Jahren wachsen Jungen im Durchschnitt noch stärker.', 'Der Schub der Jungen liegt später als der der Mädchen.'], falsch: ['Jedes einzelne Mädchen ist mit 12 Jahren größer als jeder Junge.', 'Mit 14 Jahren sind die Mädchen im Durchschnitt geschrumpft.'], erkl: 'Das Diagramm zeigt den jährlichen Zuwachs als Durchschnitt. Ein kleinerer Zuwachs ist kein Schrumpfen, und Einzelne weichen ab.', bild: M.wachsen },
         A.berichtige,
       ] },
   ],

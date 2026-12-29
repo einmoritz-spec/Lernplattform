@@ -12,7 +12,7 @@ export function bild(id, unterschrift) {
 // Dasselbe Bild zum Beschriften: k Punkte, dazu f Begriffe zu viel
 export const besch = (id, k = 6, f = 0) => () => {
   const { punkte, ...b } = BILDER[id], p = n(punkte, k), rest = punkte.filter((x) => !p.includes(x)).map((x) => x.name);
-  return { art: 'beschriften', frage: `Beschrifte: ${b.alt}.`, bild: b, punkte: p.map(({ x, y, name }) => ({ x, y, name })), dazu: n(rest, f) };
+  return { art: 'beschriften', frage: `Beschrifte: ${b.alt}.`, beschriftung: b, punkte: p.map(({ x, y, name }) => ({ x, y, name })), dazu: n(rest, f) };
 };
 
 // liste: [[Begriff, Bedeutung], …]
