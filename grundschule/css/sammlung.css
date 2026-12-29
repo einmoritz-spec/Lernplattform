@@ -48,7 +48,7 @@ html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
 .sm-blatt{position:relative;display:grid;grid-template-columns:1.25fr 1fr;width:min(860px,100%);max-height:100%;overflow:auto;border-radius:22px;background:var(--karte);box-shadow:0 24px 80px rgba(20,28,50,.3)}
 .sm-bild{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px 20px 18px;background:var(--sm-grund)}
 .sm-bild canvas{width:100%;aspect-ratio:4/3}
-.sm-bild .sm-wahl{background:rgba(255,255,255,.55)}html.gs-dunkel .sm-bild .sm-wahl{background:rgba(0,0,0,.22)}
+.sm-bild .sm-wahl{flex-wrap:wrap;justify-content:center;background:rgba(255,255,255,.55)}.sm-bild .sm-wahl button{padding:0 14px}html.gs-dunkel .sm-bild .sm-wahl{background:rgba(0,0,0,.22)}
 .sm-text{padding:34px 28px 28px;align-self:center}
 .sm-text h2{margin:0;padding-right:30px;font-size:27px;font-weight:800;line-height:1.2;overflow-wrap:break-word;hyphens:auto}
 .sm-text p{margin:0;font-size:15.5px;font-weight:600;line-height:1.5}

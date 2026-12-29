@@ -497,8 +497,8 @@ function treffer(x, y, r = 8) {
 }
 function getippt(id) { if (!letzter || letzter.id !== id) return; reaktion = { m: letzter.m, ab: performance.now(), bis: performance.now() + 1700 }; }
 const gross = new Map();
-async function portraet(ziel, id, f) {
-  const n = id + (f === "w" ? "-w" : ""); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode(); const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .9 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
+async function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
+  const [g, kl] = (f || "").split("-"), n = id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode(); const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .9 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
 }
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };

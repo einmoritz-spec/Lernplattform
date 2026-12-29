@@ -128,11 +128,18 @@ window.Sammlung = (() => {
   let tafel = null, herkunft = null;
   function zu() { tafel?.remove(); tafel = null; if (herkunft?.isConnected) herkunft.focus({ preventScroll: true }); herkunft = null; }
   const stimmen = async A => { const { arten } = await (await fetch("daten/arten/voegel.json")).json(); return arten.find(a => a.latein === A.l); };
+  /* Auswahl im großen Bild: Männchen und Weibchen, dazu die Kleider nach Jahreszeit (A.kl) */
+  function kleider(A) {
+    const L = (A.f || []).slice(); for (const [k, wer] of A.kl || []) {
+      const [sonst, dann] = k === "winter" ? ["im Sommer", "im Winter"] : k === "schlicht" ? A.f ? ["", "im Sommer"] : ["zur Brutzeit", "übrige Zeit"] : wer === "m" ? ["im Winter", "im Frühling"] : ["übrige Zeit", "zur Brutzeit"], gr = t => t[0].toUpperCase() + t.slice(1);
+      if (A.f) { const w = wer || "m", n = wer && A.f.find(x => x[0] === wer)?.[1]; L.push([w + "-" + k, n ? n + " " + dann : gr(dann)]); } else { if (!L.length) L.push(["", gr(sonst)]); L.push(["-" + k, gr(dann)]); }
+    } return L;
+  }
   function gross(art, id, F, woher) {
-    const A = Q[art].ART[id], s = monate(A), h = jetzt().getMonth(), el = tafel = document.createElement("div"), f0 = F.f?.[0] || A.f?.[0]?.[0] || ""; el.className = "overlay sm-gross"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", A.n);
+    const A = Q[art].ART[id], s = monate(A), h = jetzt().getMonth(), el = tafel = document.createElement("div"), f0 = F.f?.[0] || A.f?.[0]?.[0] || "", W = kleider(A); el.className = "overlay sm-gross"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", A.n);
     const groesse = A.cm ? `${A.cm} cm lang` : A.h ? `bis ${A.h} cm hoch` : "", mal = +F.n > 1 ? `, seitdem an ${+F.n - 1 === 1 ? "einem weiteren Tag" : `${+F.n - 1} weiteren Tagen`} gesehen` : "";
     el.innerHTML = `<div class="sm-blatt"><button type="button" class="sm-zu" aria-label="Schließen">${svg('<path d="M6 6l12 12M18 6 6 18"/>')}</button>
-      <div class="sm-bild">${leinwand(art, id, f0)}${A.f?.length > 1 ? `<div class="sm-wahl klein">${A.f.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
+      <div class="sm-bild">${leinwand(art, id, f0)}${W.length > 1 ? `<div class="sm-wahl klein">${W.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
       <div class="sm-text"><h2>${esc(A.n)}</h2><p class="sm-lat">${esc(A.l || "")}${A.l && groesse ? " · " : ""}${groesse}</p>
         <div class="sm-jahr" role="img" aria-label="${art === "vogel" ? "Zu sehen" : "Blüht"}: ${spanne(A)}">${MONATE.map((m, i) => `<i class="${s.has(i) ? "an" : ""}${i === h ? " jetzt" : ""}"><span>${m[0]}</span></i>`).join("")}</div>
         ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun"></div></div></div>`;
