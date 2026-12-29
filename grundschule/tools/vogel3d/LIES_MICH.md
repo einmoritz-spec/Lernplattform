@@ -126,3 +126,4 @@ Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße
 - `Vogel3D.flugfuss(art)`: Ziel der Füße im Flug. Lange Beine (Lauf über 1.6) gestreckt nach hinten, kurze unter dem Bauchgefieder.
 - Halsfedern folgen der gebogenen Haut (`gelenk()` in `js/vogel3d.js`), nötig sind dafür keine Angaben im Datenblatt. Wo der Kopf auf dem Rücken aufliegt, verteilt `gross.js` die Halsglieder im Nacken weich, damit beim Strecken keine nackte Haut erscheint.
 - Prüfen: `node gross-pruefen.js <id> --flug` zeigt vier große Ansichten, `--land` stellt Schwimmvögel an Land.
+- `wesen.schlank`: Anteil, um den der Bauch im Flug flacher wird (Standard .28 bei Schwimmvögeln, .34 bei tauchenden, sonst 0).
