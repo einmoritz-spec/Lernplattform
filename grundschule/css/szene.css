@@ -54,7 +54,8 @@ body.sz .st-kw{letter-spacing:.01em}
 
 body.sz-ruhe #szHimmel *,body.sz-ruhe .sz-fest *{animation:none!important}
 @media (prefers-reduced-motion:reduce){#szHimmel *,.sz-fest *{animation:none!important}}
-@media print{#szHimmel,#szVorn,.sz-kappe,.sz-fest{display:none!important}}
+.sz-fall{position:fixed;z-index:30;pointer-events:none}
+@media print{#szHimmel,#szVorn,.sz-fall,.sz-kappe,.sz-fest{display:none!important}}
 
 /* ---------- Feste ---------- */
 .st-app,.st-such{isolation:isolate}
