@@ -1,6 +1,6 @@
 /* Tannenhäher: schokoladenbraun mit weißen Tropfen, ungefleckte dunkle Kappe, langer spitzer Schnabel, schwarze Flügel, weißer Steiß und Schwanzsaum */
 const W = [238, 236, 230], S = [34, 36, 46], B = [82, 58, 45], K = [48, 32, 27];
-const tr = (abstand, gross, staerke = 1) => ({ art: "tropfen", farbe: W, staerke, abstand, gross });
+const tr = (abstand, gross, staerke = 1) => ({ art: "tropfen", farbe: W, staerke, abstand, gross: gross * .72 });
 const fein = { art: "strich", farbe: W, staerke: .9, abstand: .15, gross: .95 };
 module.exports = {
   id: "tannenhaeher", name: "Tannenhäher", laenge_cm: 33,
@@ -21,5 +21,5 @@ module.exports = {
     const st = o.auf(-.7, -1.0, o.x) * o.auf(3.25, 2.95, o.y + (o.x + 1.7) * .4);
     if (st > 0) { o.misch(W, st); if (st > .3) o.m = { ...o.m, staerke: 0 }; }
     const vorn = o.auf(.9, 1.4, o.x) * o.auf(2.75, 3.15, o.y) * o.auf(4.75, 4.4, o.y); /* Vorderbrust: Flecken in die Federfarbe, dort verdecken sich die Tropfen */
-    if (vorn > 0) o.misch(W, vorn * o.auf(.56, .62, o.rauschen(8.5))); }
+    if (vorn > 0) o.misch(W, vorn * o.auf(.56, .62, o.rauschen(11))); }
 };
