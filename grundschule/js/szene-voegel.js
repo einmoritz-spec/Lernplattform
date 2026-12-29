@@ -81,7 +81,8 @@ const mitte = (m, s) => { const f = m.b.F[m.nass ? "w0" : "s0"] || m.b.F.f8; ret
 const mass = (m, s) => Math.hypot(s * laenge(m.id), 6) / m.b.L / m.b.q;
 /* ---- Von Haltung zu Haltung ----
    Zu vielen Bildern gibt es Zwischenbilder „ziel~1 … ziel~n“ ab dem Ausgangsbild b.V[ziel]. gang() reiht alles auf, was zwischen zwei Haltungen liegt,
-   beim Umdrehen über die Ansicht von vorn, und schau() zeigt daraus das Bild an der Stelle q (0..1) */
+   beim Umdrehen über die Ansicht von vorn, und schau() zeigt daraus das Bild an der Stelle q (0..1).
+   Überblendet wird nur, wo es keine Zwischenbilder gibt, sonst sähe man kurz zwei Köpfe. Vögel ab 60 cm haben 1,8-mal so viele Bilder für dieselbe Dauer */
 const SCHRITT = m => m.takt ||= klemm(.02 + ART[m.id].cm * .00062, .028, .08);
 function strecke(b, f) { const L = [f]; let [z, i] = f.split("~"); if (i) { for (let k = i - 1; k > 0; k--) L.push(z + "~" + k); if (!b.V[z]) return L; L.push(z = b.V[z]); } while (b.V[z]) { let n = 0; while (b.F[z + "~" + (n + 1)]) n++; for (; n > 0; n--) L.push(z + "~" + n); L.push(z = b.V[z]); } return L; }
 function gang(b, von, nach, r0 = true, r1 = r0) {
@@ -90,11 +91,11 @@ function gang(b, von, nach, r0 = true, r1 = r0) {
   else { const A = strecke(b, von), B = strecke(b, nach), i = A.findIndex(f => B.includes(f)); W = (i < 0 ? [von, nach] : [...A.slice(0, i + 1), ...B.slice(0, B.indexOf(A[i])).reverse()]).filter(f => b.F[f]).map(f => [f, r0]); if (!W.length) W = [[nach, r0]]; }
   G.set(k, W); return W;
 }
-function schau(W, q) { const p = klemm(q) * (W.length - 1), i = Math.min(W.length - 1, Math.ceil(p)), f = W[i], v = W[i - 1], w = weich(.28, .72, p - i + 1); return { fr: f[0], re: f[1], vor: v && w < 1 && v[1] === f[1] ? v[0] : null, mi: v ? w : 1 }; }
+function schau(W, q) { const p = klemm(q) * (W.length - 1), i = Math.min(W.length - 1, Math.ceil(p)), f = W[i], v = W[i - 1], w = W.length > 2 ? 1 : p - i + 1; return { fr: f[0], re: f[1], vor: v && w < 1 && v[1] === f[1] ? v[0] : null, mi: v ? w : 1 }; }
 const sanft = q => q * q * (3 - 2 * q);
 /* Abfolge von Haltungen: [[ab, bild, re, tempo], …], tempo 2 = halb so schnell. Eine Bewegung ist immer fertig, bevor die nächste beginnt */
 function posen(m, L, tempo = 1) {
-  const b = m.b, S = SCHRITT(m); for (const l of L) if (!b.F[l[1]]) l[1] = l[1].split("~")[0]; const D = L.map(([a, fr, re, t = tempo], i) => { if (!i) return 0; const W = gang(b, L[i - 1][1], fr, true, (L[i - 1][2] ?? true) === (re ?? true)); return Math.min(W.length < 3 ? Math.max(.07, S * 1.6) * Math.min(t, 1.6) : (W.length - 1) * S * t, ((L[i + 1]?.[0] ?? 1e9) - a) * .92); });
+  const b = m.b, S = SCHRITT(m) / (b.F["s1~5"] || b.F["w1~5"] ? 1.8 : 1); for (const l of L) if (!b.F[l[1]]) l[1] = l[1].split("~")[0]; const D = L.map(([a, fr, re, t = tempo], i) => { if (!i) return 0; const W = gang(b, L[i - 1][1], fr, true, (L[i - 1][2] ?? true) === (re ?? true)); return Math.min(W.length < 3 ? Math.max(.07, SCHRITT(m) * 1.6) * Math.min(t, 1.6) : (W.length - 1) * S * t, ((L[i + 1]?.[0] ?? 1e9) - a) * .92); });
   return (u, re) => { let i = 0; while (i < L.length - 1 && L[i + 1][0] <= u) i++; const [a, fr, r = re] = L[i], v = L[i - 1], q = v ? (u - a) / D[i] : 1; if (q < 1) return schau(gang(b, v[1], fr, v[2] ?? re, r), sanft(q));
     if (fr === "s6" || fr === "w5") { const w = u - a - D[i], n = Math.sin(w * 1.9) > -.35 ? Math.abs(Math.sin(w * 7.5)) : 0, W = strecke(b, fr); if (W[1] && n > .02) return schau([[fr, r], [W[1], r]], n); }   // knabbert am Gefieder
     return { fr, re: r, vor: null, mi: 1 }; };
@@ -252,7 +253,7 @@ function stehe(m, r, d, ms, nass) {
     const z = r(); if (z < .42) {
       if (jagt) {   // lauern, zustoßen, manchmal mit Fisch hochkommen
         L.push([t, "x1", re, 1.8]); t += S * 1.6 + zw(r, 2, 5); if (r() < .5 && t < d - 6) { L.push([t, "x2", re, .28]); if (nass) spritz(m, m.t + t + S * .2, m.x + (re ? 1 : -1) * 30 * m.s, m.y, .4); t += S * .35 + .25; if (nass && hat(m, "y5") && r() < .6) { L.push([t, "y5", re], [t + .12, "y0", re]); t += S + .7; L.push([t, "y3", re]); t += S * .6 + .5; L.push([t, "y4", re]); t += .4; L.push([t, "s3", re]); t += .7; } L.push([t, "s0", re]); t += S * .6; } }
-      else if (pick === "x2") { L.push([t, "x2", re]); t += S + zw(r, .2, .7); for (let i = Math.floor(r() * 3); i-- > 0;) { L.push([t, "x2~5", re]); t += .3; L.push([t, "x2", re]); t += zw(r, .3, .8); } L.push([t, "s0", re]); t += S; }
+      else if (pick === "x2") { L.push([t, "x2", re]); t += S + zw(r, .2, .7); for (let i = Math.floor(r() * 3); i-- > 0;) { L.push([t, hat(m, "x2~9") ? "x2~9" : "x2~5", re]); t += .3; L.push([t, "x2", re]); t += zw(r, .3, .8); } L.push([t, "s0", re]); t += S; }
       else for (let i = 0; i < 2; i++) { L.push([t, pick, re]); t += S * .55 + zw(r, .1, gross ? .8 : .3); L.push([t, i ? "s0" : pick + "~1", re]); t += S * .5; } }
     else if (z < .52) { L.push([t, "s6", re]); t += S + zw(r, 1.6, 3.4); L.push([t, "s0", re]); t += S * .6; } else if (jagt && z < .68) L.push([t, "x0", re, 1.6]), t += 6; else L.push([t, aus(r, ["s1", "s2", "s3", "s0"]), re]), t += S * .5; t += zw(r, .7, gross ? 5 : 2.2); }
   const e = d - Math.min(S, d * .3), K = L.filter(x => x[0] < e - .1).sort((a, b) => a[0] - b[0]); K.push([e, "s0", re]); const p = posen(m, K), { x, y, s } = m; stueck(m, d, u => ({ x, y, ...p(u, re), s, boden: !nass, wat: nass ? TIEF(m.id) * s : 0 }));
