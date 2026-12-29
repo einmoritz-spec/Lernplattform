@@ -15,10 +15,10 @@ let st = null, key = "", IDX = null, holt = null, an = true, T = 0;
 
 /* ---------- Bilder ---------- */
 const blaetter = new Map();
-function index() { return holt ||= fetch(PFAD + "index.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); return d; }).catch(() => { setTimeout(() => holt = null, 30000); }); }
+function index() { return holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); return d; }).catch(() => { setTimeout(() => holt = null, 30000); }); }
 function blatt(n) {
   let b = blaetter.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]) return null;
-  b = { n, F: IDX[n].f, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; b.img.src = PFAD + n + ".webp";
+  b = { n, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; b.img.src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : "");
   b.img.decode().then(() => { b.da = performance.now(); Szene.rege?.(); }).catch(() => { }); return b;
 }
 /* Licht der Szene auf dem Gefieder: einmal je Lichtstufe eingefärbt */
@@ -69,22 +69,49 @@ const hat = (m, f) => !!m.b.F[f];
 const mitte = (m, s) => { const f = m.b.F[m.nass ? "w0" : "s0"] || m.b.F.f8; return (f[5] - f[3] * (m.nass ? .62 : .5)) * mass(m, s); };
 /* Ganz Kleines in der Ferne bleibt als Vogel erkennbar (nie unter 6 Bildpunkte) */
 const mass = (m, s) => Math.hypot(s * laenge(m.id), 6) / m.b.L / m.b.q;
-/* Abfolge von Posen: [[ab, bild, re], …] */
-function posen(L, blende = .1) { return (u, re) => { let i = 0; while (i < L.length - 1 && L[i + 1][0] <= u) i++; const [a, fr, r = re] = L[i], v = L[i - 1]; return { fr, re: r, vor: v && u - a < blende && (v[2] ?? re) === r ? v[1] : null, mi: v ? klemm((u - a) / blende) : 1 }; }; }
+/* ---- Von Haltung zu Haltung ----
+   Zu vielen Bildern gibt es Zwischenbilder „ziel~1 … ziel~n“ ab dem Ausgangsbild b.V[ziel]. gang() reiht alles auf, was zwischen zwei Haltungen liegt,
+   beim Umdrehen über die Ansicht von vorn, und schau() zeigt daraus das Bild an der Stelle q (0..1) */
+const SCHRITT = m => m.takt ||= klemm(.02 + ART[m.id].cm * .00062, .028, .08);
+function strecke(b, f) { const L = [f]; let [z, i] = f.split("~"); if (i) { for (let k = i - 1; k > 0; k--) L.push(z + "~" + k); if (!b.V[z]) return L; L.push(z = b.V[z]); } while (b.V[z]) { let n = 0; while (b.F[z + "~" + (n + 1)]) n++; for (; n > 0; n--) L.push(z + "~" + n); L.push(z = b.V[z]); } return L; }
+function gang(b, von, nach, r0 = true, r1 = r0) {
+  const k = [von, nach, r0, r1].join(), G = b.G ||= new Map(); let W = G.get(k); if (W) return W;
+  if (r0 !== r1) { const v = b.F.s9 && !/^[wgty]/.test(von) ? "s9" : b.F.w8 && /^[wgty]/.test(von) ? "w8" : ""; W = v ? [...gang(b, von, v, r0), ...gang(b, v, nach, r1).slice(1)] : [[von, r0], [nach, r1]]; }
+  else { const A = strecke(b, von), B = strecke(b, nach), i = A.findIndex(f => B.includes(f)); W = (i < 0 ? [von, nach] : [...A.slice(0, i + 1), ...B.slice(0, B.indexOf(A[i])).reverse()]).filter(f => b.F[f]).map(f => [f, r0]); if (!W.length) W = [[nach, r0]]; }
+  G.set(k, W); return W;
+}
+function schau(W, q) { const p = klemm(q) * (W.length - 1), i = Math.min(W.length - 1, Math.ceil(p)), f = W[i], v = W[i - 1], w = weich(.28, .72, p - i + 1); return { fr: f[0], re: f[1], vor: v && w < 1 && v[1] === f[1] ? v[0] : null, mi: v ? w : 1 }; }
+const sanft = q => q * q * (3 - 2 * q);
+/* Abfolge von Haltungen: [[ab, bild, re, tempo], …], tempo 2 = halb so schnell. Eine Bewegung ist immer fertig, bevor die nächste beginnt */
+function posen(m, L, tempo = 1) {
+  const b = m.b, S = SCHRITT(m), D = L.map(([a, fr, re, t = tempo], i) => { if (!i) return 0; const W = gang(b, L[i - 1][1], fr, true, (L[i - 1][2] ?? true) === (re ?? true)); return Math.min(W.length < 3 ? Math.max(.07, S * 1.6) * Math.min(t, 1.6) : (W.length - 1) * S * t, ((L[i + 1]?.[0] ?? 1e9) - a) * .92); });
+  return (u, re) => { let i = 0; while (i < L.length - 1 && L[i + 1][0] <= u) i++; const [a, fr, r = re] = L[i], v = L[i - 1], q = v ? (u - a) / D[i] : 1; if (q < 1) return schau(gang(b, v[1], fr, v[2] ?? re, r), sanft(q));
+    if (fr === "s6" || fr === "w5") { const w = u - a - D[i], n = Math.sin(w * 1.9) > -.35 ? Math.abs(Math.sin(w * 7.5)) : 0, W = strecke(b, fr); if (W[1] && n > .02) return schau([[fr, r], [W[1], r]], n); }   // knabbert am Gefieder
+    return { fr, re: r, vor: null, mi: 1 }; };
+}
+/* Ein Stück an Ort und Stelle: wo(u) → Lage ohne Bild */
+const zeige = (m, W, d, wo) => stueck(m, d, u => ({ ...wo(u), ...schau(W, sanft(klemm(u / d))) }));
+/* Nach der Landung die Flügel anlegen, vor dem Abflug öffnen */
+function falte(m, auf, wo) { const A = m.fisch && hat(m, "A1") ? "A" : "a", s0 = m.fisch && hat(m, "y0") ? "y0" : "s0"; if (!hat(m, "a1")) return; const W = [[s0, m.re], [A + 1, m.re], [A + 2, m.re], [A + 3, m.re]], d = SCHRITT(m) * (auf ? 3.4 : 4.6); stueck(m, d, u => { const o = wo(u); return o && { ...o, ...schau(auf ? W : [...W].reverse(), u / d) }; }); }
+/* Auf der Stelle umdrehen */
+function wende(m, re, wo) { if (m.re === re) return; const W = gang(m.b, "s0", "s0", m.re, re), d = W.length > 3 ? (W.length - 1) * SCHRITT(m) * 1.1 : .12; stueck(m, d, u => { const o = wo(u); return o && { ...o, ...schau(W, sanft(klemm(u / d))) }; }); m.re = re; }
+const amPlatz = (m, P) => () => { const o = P.p(); return o ? { x: o.x, y: o.y, s: P.m() * m.g, sitzt: true, fest: o.fest } : null; };
+const amBoden = (m, wat) => { const { x, y, s } = m; return () => ({ x, y, s, boden: !wat, wat: wat ? 9 * s : 0 }); };
 /* Flügelschlag: groß langsam, klein schnell, dazwischen Gleiten nach Art des Vogels */
 const takt = id => { const A = ART[id], f = 9 / Math.sqrt(A.sw / 10); return A.g === "enten" || id === "blaesshuhn" || id === "zwergtaucher" ? f * 1.5 : f; };
 const GLEIT = { maeusebussard: .5, rotmilan: .55, schwarzmilan: .55, seeadler: .35, fischadler: .35, turmfalke: .3, sperber: .45, lachmoewe: .3, weissstorch: .5, kranich: .12, rabenkraehe: .15, rauchschwalbe: .35, mehlschwalbe: .4, mauersegler: .55, elster: .3, waldkauz: .45, schleiereule: .4 };
+const schlagbild = (m, p) => { const F = m.fisch && hat(m, "F0") ? "F" : "f"; p -= Math.floor(p); if (!hat(m, "f0h")) return F + Math.floor(p * 8); const i = Math.floor(p * 16); return F + (i >> 1) + (i & 1 ? "h" : ""); };
 function fluegel(m, u, kraft) {
-  const id = m.id, g = GLEIT[id], klein = ART[id].cm < 27 && !g && ART[id].g !== "enten", t = u * takt(id) + m.ph; if (kraft) return ["f" + Math.floor((t * 1.25 % 1) * 8), 0];
-  if (klein) { const p = (u * 1.25 + m.ph) % 1, bog = Math.sin(p * TAU) * 5; return [p < .56 ? "f" + Math.floor((t % 1) * 8) : "f2", bog]; }          // Bogenflug
-  if (g) { const p = (u / (m.gz ||= 2.6 + m.ph * 2) + m.ph * 7) % 1; if (p < g) return ["f8", 0]; } return ["f" + Math.floor((t % 1) * 8), 0];
+  const id = m.id, g = GLEIT[id], klein = ART[id].cm < 27 && !g && ART[id].g !== "enten", t = u * takt(id) + m.ph; if (kraft) return [schlagbild(m, u * takt(id) * 1.25 + .125), 0];   // beginnt und endet mit hohen Flügeln
+  if (klein) { const p = (u * 1.25 + m.ph) % 1, bog = Math.sin(p * TAU) * 5; return [p < .56 ? schlagbild(m, t) : schlagbild(m, .25), bog]; }          // Bogenflug
+  if (g) { const p = (u / (m.gz ||= 2.6 + m.ph * 2) + m.ph * 7) % 1; if (p < g) return ["f8", 0]; } return [schlagbild(m, t), 0];
 }
 /* Flug von A nach B (Punkte oder Funktionen). an: Landung, ab: Start, wasser: flach übers Wasser */
 function flug(m, A, B, o = {}) {
   const pa = typeof A === "function" ? A : () => A, pb = typeof B === "function" ? B : () => B, a0 = pa(), b0 = pb(); if (!a0 || !b0) return false; const re = b0.x > a0.x, L = Math.hypot(b0.x - a0.x, b0.y - a0.y), v = o.v || (ART[m.id].cm < 27 ? 250 : 190) * (st.handy ? .72 : 1) * klemm((o.s0 || 1) + .25, .55, 1.1), d = Math.max(.7, L / v), sa = o.s0 ?? 1, sb = o.s1 ?? 1, hoch = o.hoch ?? 0;
   const weg = q => { const a = pa() || a0, b = pb() || (o.b = o.b || b0), w = b.x - a.x, h = b.y - a.y, ya = a.y - (o.vonMitte ? mitte(m, sa) : 0), yb = b.y - (o.zuMitte ? mitte(m, sb) : 0), c1x = a.x + w * (o.ab ? .22 : .34), c1y = o.ab ? ya - Math.abs(w) * .05 - 14 : ya + h * .12 - hoch, c2x = b.x - w * (o.wasser ? .3 : .2), c2y = o.wasser ? yb - Math.min(90, L * .12) : o.an ? yb + (h > 0 ? -Math.min(34, h * .3) : 16) : yb - h * .1 - hoch, i = 1 - q; return { x: i * i * i * a.x + 3 * i * i * q * c1x + 3 * i * q * q * c2x + q * q * q * b.x, y: i * i * i * ya + 3 * i * i * q * c1y + 3 * i * q * q * c2y + q * q * q * yb }; };
   const lauf = q => { if (o.ab && !o.an) return q * q * .4 + q * .6; if (o.an) { const e = 1 - (1 - q) ** 1.7; return misch(q, e, .8); } return q; };
-  stueck(m, d, u => { const q = lauf(klemm(u / d)), p = weg(q), n = weg(Math.min(1, q + .012)), dx = n.x - p.x, dy = n.y - p.y, rest = d - u, br = o.an && rest < .45 ? 1 - rest / .45 : 0, [fr, bog] = fluegel(m, u, o.ab && u < 1 || br > 0 || o.wasser && rest < .8); return { x: p.x, y: p.y + bog * (1 - br) * klemm(rest) * klemm(u), fr: o.wasser && rest < 1.5 && rest > .7 ? "f8" : fr, re, rot: klemm(Math.atan2(dy, Math.abs(dx) + .001), -.5, .42) * .75 - br * .42, s: misch(sa, sb, q), luft: true }; }, o.fx); return true;
+  stueck(m, d, u => { const q = lauf(klemm(u / d)), p = weg(q), n = weg(Math.min(1, q + .012)), dx = n.x - p.x, dy = n.y - p.y, rest = d - u, br = o.an && rest < .45 ? 1 - rest / .45 : 0, landet = br > 0 || o.wasser && rest < .8, [fr, bog] = fluegel(m, landet ? u - d : u, o.ab && u < 1 || landet); return { x: p.x, y: p.y + bog * (1 - br) * klemm(rest) * klemm(u), fr: o.wasser && rest < 1.5 && rest > .7 ? "f8" : fr, re, rot: klemm(Math.atan2(dy, Math.abs(dx) + .001), -.5, .42) * .75 - br * .42, s: misch(sa, sb, q), luft: true }; }, o.fx); return true;
 }
 const rand = (r, re, y0, y1) => ({ x: re ? -70 : st.breit + 70, y: zw(r, y0, y1) });
 
@@ -93,24 +120,25 @@ function ringe(m, a, x, y, g, n = 1) { for (let i = 0; i < n; i++) m.fx.push({ a
 function spritz(m, a, x, y, g) { m.fx.push({ a, x, y, g, d: .7, tr: 1 }); ringe(m, a, x, y, g, 2); }
 const SCHWIMM = (m, u) => Math.sin(u * 1.7 + m.ph * 9) * .5;
 function ruheBild(m, r, d, nachts) {
-  const L = [[0, "w0"]]; let t = zw(r, .4, 2.2); if (nachts || m.muede && d > 9) { L.push([t, "w4"]); if (d - t > 14) L.push([d - 1.4, "w0"]); return posen(L, .35); }
-  while (t < d - .7) { const z = r(), f = z < .26 ? "w1" : z < .46 ? "w2" : z < .6 ? "w3" : z < .74 ? "w5" : z < .78 && hat(m, "w10") ? "w10" : "w0"; if (f === "w10") { L.push([t, "w3"]); for (let i = 0; i < 4; i++) L.push([t + .25 + i * .26, i % 2 ? "w3" : "w10"]); t += 1.5; L.push([t, "w0"]); } else L.push([t, f]); t += f === "w5" ? zw(r, 2.4, 5) : zw(r, .8, 3.4); } L.push([d - .3, "w0"]); return posen(L, .16);
+  const L = [[0, "w0"]]; let t = zw(r, .4, 2.2); if (nachts || m.muede && d > 9) { L.push([t, "w4"]); if (d - t > 14) L.push([d - 1.4, "w0"]); return posen(m, L, 2.6); }
+  while (t < d - .7) { const z = r(), f = z < .26 ? "w1" : z < .46 ? "w2" : z < .6 ? "w3" : z < .74 ? "w5" : z < .78 && hat(m, "w10") ? "w10" : "w0"; if (f === "w10") { L.push([t, "w3"]); const z = SCHRITT(m) * 5; t += .3; L.push([t, "w10", , .8]); for (let i = 0; i < 4; i++) t += i ? z * .55 : z * 1.1, L.push([t, i % 2 ? "w10" : "w10~2", , .8]); t += z * .7; L.push([t, "w0"]); t += .4; } else L.push([t, f]); t += f === "w5" ? zw(r, 2.4, 5) : zw(r, .8, 3.4); } L.push([Math.max(t, d - .4), "w0"]); return posen(m, L.sort((a, b) => a[0] - b[0]));
 }
 function ruhe(m, r, d, nachts) { const p = ruheBild(m, r, d, nachts), { x, y, re } = m, s = m.s; stueck(m, d, u => ({ x: x + Math.sin(u * .23 + m.ph * 5) * 1.5 * s, y: y + SCHWIMM(m, u), ...p(u, re), s, nass: true })); }
 function drehe(m, re) {
-  if (m.re === re) return; const { x, y, s } = m, von = m.re, F = [["w0", von], ["w6", von], ["w7", von], ["w8", von], ["w7", re], ["w6", re], ["w0", re]], d = 1.05; ringe(m, m.t + .3, x, y, .5);
-  stueck(m, d, u => { const q = u / d * 6, i = Math.min(6, Math.floor(q)), j = Math.min(6, i + 1), f = F[i], n = F[j], w = klemm((q - i - .45) / .55); return { x: x + (re ? 1 : -1) * u * u * 2 * s, y: y + SCHWIMM(m, u), fr: w > .5 ? n[0] : f[0], re: w > .5 ? n[1] : f[1], s, nass: true, vor: w > .5 && f[1] === n[1] ? f[0] : null, mi: w > .5 ? (w - .5) * 2 : 1 }; }); m.x = x + (re ? 1 : -1) * d * d * 2 * s; m.re = re;
+  if (m.re === re) return; const { x, y, s } = m, W = gang(m.b, "w0", "w0", m.re, re), d = 1.05; ringe(m, m.t + .3, x, y, .5);
+  stueck(m, d, u => ({ x: x + (re ? 1 : -1) * u * u * 2 * s, y: y + SCHWIMM(m, u), ...schau(W, u / d), s, nass: true })); m.x = x + (re ? 1 : -1) * d * d * 2 * s; m.re = re;
 }
 function schwimme(m, r, zx, zy, v = 21) {
   const { x, y } = m, w = zx - x; if (Math.abs(w) < 5 * m.s) return; drehe(m, w > 0); const x0 = m.x, W = zx - x0, vv = v * (m.tempo || 1) * misch(.5, 1, m.s), d = Math.max(1.2, Math.abs(W) / vv + .8), s0 = m.s, s1 = tiefe(zy) * m.g, L = [[0, "w0"]]; let t = zw(r, 2, 6); while (t < d - 1.5) { L.push([t, aus(r, ["w1", "w2", "w3"])]); t += zw(r, .7, 2); L.push([t, "w0"]); t += zw(r, 3, 9); }
-  const p = posen(L, .16), re = m.re, e = Math.min(.45, 1.2 / d), lauf = q => { const f = 1 / (1 - e); return q < e ? f * q * q / (2 * e) : q > 1 - e ? 1 - f * (1 - q) ** 2 / (2 * e) : f * (q - e / 2); };
+  const p = posen(m, L), re = m.re, e = Math.min(.45, 1.2 / d), lauf = q => { const f = 1 / (1 - e); return q < e ? f * q * q / (2 * e) : q > 1 - e ? 1 - f * (1 - q) ** 2 / (2 * e) : f * (q - e / 2); };
   stueck(m, d, u => { const q = lauf(klemm(u / d)); return { x: x0 + W * q, y: misch(y, zy, q) + SCHWIMM(m, u), ...p(u, re), s: misch(s0, s1, q), nass: true, zug: weich(0, 1.4, u) * weich(0, 1.4, d - u) }; }); m.x = zx; m.y = zy; m.s = s1;
 }
-function gruendle(m, r) { const { x, y, re, s } = m, d = zw(r, 2.4, 5.5); ringe(m, m.t + .1, x, y, .8, 2); ringe(m, m.t + d - .2, x, y, .8, 2); const p = posen([[0, "g0"], [.2, "g1"], [d - .32, "g0"], [d - .12, "w3"]], .12); stueck(m, d, u => ({ x, y: y + SCHWIMM(m, u), ...p(u, re), rot: u > .2 && u < d - .3 ? Math.sin(u * 5.2 + m.ph) * .05 * klemm(u - .2) : 0, s, nass: true })); }
+function gruendle(m, r) { const { x, y, re, s } = m, d = zw(r, 2.4, 5.5); ringe(m, m.t + .1, x, y, .8, 2); ringe(m, m.t + d - .2, x, y, .8, 2); const p = posen(m, [[0, "w0"], [.02, "g1"], [d - .75, "w3"], [d - .2, "w0"]], .85); stueck(m, d, u => ({ x, y: y + SCHWIMM(m, u), ...p(u, re), rot: u > .5 && u < d - .75 ? Math.sin(u * 5.2 + m.ph) * .05 * klemm((u - .5) * 2) * klemm((d - .75 - u) * 4) : 0, s, nass: true })); }
 function tauche(m, r, dx) {
-  const { x, y, s } = m, re = m.re, h = m.b.F.t1[5] * mass(m, s) + 6; spritz(m, m.t + .22, x + (re ? 8 : -8) * s, y, .7); stueck(m, .62, u => u < .18 ? { x, y, fr: "t0", vor: "w0", mi: u / .12, re, s, nass: true } : { x: x + (re ? 1 : -1) * 16 * s * (u - .18), y, fr: "t1", vor: u < .28 ? "t0" : null, mi: (u - .18) / .1, re, s, nass: true, sink: h * weich(.24, .62, u) });
+  const { x, y, s } = m, re = m.re, h = m.b.F.t1[5] * mass(m, s) + 6, W = gang(m.b, "w0", "t1", re); spritz(m, m.t + .3, x + (re ? 8 : -8) * s, y, .7); stueck(m, .74, u => ({ x: x + (re ? 1 : -1) * 16 * s * Math.max(0, u - .24), y, ...schau(W, sanft(klemm(u / .42))), s, nass: true, sink: h * weich(.3, .74, u) }));
   stueck(m, zw(r, 4.5, 11), () => null); const [a, b] = freiesWasser(y); m.x = klemm(x + dx, a + 40, b - 40); const X = m.x, H = m.b.F.w0[5] * mass(m, s) + 3; ringe(m, m.t, X, y, .9, 3);
-  stueck(m, .9, u => ({ x: X, y: y + Math.sin(u * 9) * 2 * (1 - u), fr: "w3", re, s, nass: true, sink: H * (1 - weich(0, .34, u)) }));
+  const fang = hat(m, "y4") && r() < .4, p = posen(m, fang ? [[0, "y0"], [zw(r, .9, 1.5), "y3"], [2.3, "y4"], [2.6, "w3"], [3.3, "w0"]] : [[0, "w3"], [.55, "w0"]]);   // manchmal mit Fisch, der gleich geschluckt wird
+  stueck(m, fang ? 3.7 : .95, u => ({ x: X, y: y + Math.sin(u * 9) * 2 * Math.max(0, 1 - u), ...p(u, re), s, nass: true, sink: H * (1 - weich(0, .34, u)) }));
 }
 const SCHREITER = /weissstorch|kranich|kiebitz|fasan|reiher$/;
 const paarung = (r, id, n) => Array.from({ length: n }, (_, i) => ART[id].f ? i % 2 ? "w" : "m" : "");
@@ -130,7 +158,7 @@ function wasser(r, id, ms, dauer, k) {
     const reihe = i >> 1, ox = e.k ? 0 : (i % 2 ? 1 : 0) * (102 + q() * 16) * s * laenge(id) / 81 + reihe * 235 * s * laenge(id) / 81, oy = e.k ? 0 : ((i % 2 ? 1 : -.2) * 7 + reihe * 5 * (i % 2 ? -1 : 1)) * s, spaet = e.k ? .5 + i * .22 : i * zw(q, .5, 1.1);
     const ort = (P, vonRechts) => e.k ? { x: P.x + (vonRechts ? 1 : -1) * (44 + (i - 1) * 15 + versatz[i][0] * 9) * s, y: P.y + ((i % 3) - .8 + versatz[i][1] * .8) * 6.5 * s } : { x: P.x + ox, y: Math.min(P.y + oy, st.wl + D * .8) };
     m.t = spaet; const P0 = plan[0], z0 = ort(P0, !rechts); m.y = z0.y; m.s = tiefe(m.y) * m.g; m.re = rechts;
-    if (land) { const skid = 44 * m.s, X = z0.x - (rechts ? 1 : -1) * skid, sw = m.s; flug(m, rand(q, rechts, st.wl * .25, st.wl * .6), { x: X, y: m.y }, { s0: sw * .8, s1: sw, wasser: true, zuMitte: true, an: true }); const a = m.t, yy = m.y, re = m.re; spritz(m, a, X, yy, 1); ringe(m, a + .2, X + (re ? 1 : -1) * skid * .5, yy, 1, 2); stueck(m, 1.1, u => ({ x: X + (re ? 1 : -1) * skid * (1 - (1 - u / 1.1) ** 2), y: yy, fr: u < .3 ? "w10" in b.F ? "w10" : "w3" : "w3", vor: u > .3 && u < .45 ? "w10" in b.F ? "w10" : null : null, mi: (u - .3) / .15, re, s: sw, nass: true, zug: 1 - u / 1.1 })); m.x = z0.x; }
+    if (land) { const skid = 44 * m.s, X = z0.x - (rechts ? 1 : -1) * skid, sw = m.s; flug(m, rand(q, rechts, st.wl * .25, st.wl * .6), { x: X, y: m.y }, { s0: sw * .8, s1: sw, wasser: true, zuMitte: true, an: true }); const a = m.t, yy = m.y, re = m.re; const W = "w10" in b.F ? gang(b, "w10", "w3", re) : [["w3", re]]; spritz(m, a, X, yy, 1); ringe(m, a + .2, X + (re ? 1 : -1) * skid * .5, yy, 1, 2); stueck(m, 1.1, u => ({ x: X + (re ? 1 : -1) * skid * (1 - (1 - u / 1.1) ** 2), y: yy, ...schau(W, sanft(klemm((u - .22) / .6))), re, s: sw, nass: true, zug: 1 - u / 1.1 })); m.x = z0.x; }
     else { m.x = (rechts ? -60 : B + 60) - (rechts ? 1 : -1) * (e.k ? (44 + i * 15) * s : ox * .4 + 10); schwimme(m, q, z0.x, z0.y, 24); }
     let soll = spaet + (land ? 14 : Math.abs(P0.x - (rechts ? 0 : B)) / 18 + 4);
     for (let w = 0; w < plan.length; w++) {
@@ -139,7 +167,7 @@ function wasser(r, id, ms, dauer, k) {
       const N = plan[w + 1]; if (!N || m.t > dauer - 75) break; const z = ort(N, N.x < P.x); schwimme(m, q, z.x, z.y); soll = ende + Math.abs(N.x - P.x) / 17 + 2;
     }
     if (nachts) ruhe(m, q, Math.max(1, dauer - 60 - m.t), true);
-    if (zuFuss || (weg && land)) { const { x, y, s: sw } = m, re = q() < 2 && weg; drehe(m, re); const X = m.x, lang = 74 * sw, a = m.t; for (let i = 0; i < 5; i++) spritz(m, a + i * .13, X + (re ? 1 : -1) * lang * (i / 5) ** 1.6, y, .55); stueck(m, .75, u => { const w = u / .75; return { x: X + (re ? 1 : -1) * lang * w ** 1.6, y: y - mitte(m, sw) - 13 * sw * w * w, fr: fluegel(m, u, true)[0], re, rot: -.16 * w, s: sw, luft: true, spiegel: y }; }); const p = { x: X + (re ? 1 : -1) * lang, y: y - mitte(m, sw) - 13 * sw }; flug(m, p, rand(q, !re, st.wl * .18, st.wl * .5), { s0: sw, s1: sw * .72, ab: true }); }
+    if (zuFuss || (weg && land)) { const { x, y, s: sw } = m, re = q() < 2 && weg; drehe(m, re); if (hat(m, "w10")) zeige(m, gang(b, "w0", "w10", re), .34, u => ({ x: m.x, y: y + SCHWIMM(m, u), s: sw, nass: true })); const X = m.x, lang = 74 * sw, a = m.t; for (let i = 0; i < 5; i++) spritz(m, a + i * .13, X + (re ? 1 : -1) * lang * (i / 5) ** 1.6, y, .55); stueck(m, .75, u => { const w = u / .75; return { x: X + (re ? 1 : -1) * lang * w ** 1.6, y: y - mitte(m, sw) - 13 * sw * w * w, fr: fluegel(m, u, true)[0], re, rot: -.16 * w, s: sw, luft: true, spiegel: y }; }); const p = { x: X + (re ? 1 : -1) * lang, y: y - mitte(m, sw) - 13 * sw }; flug(m, p, rand(q, !re, st.wl * .18, st.wl * .5), { s0: sw, s1: sw * .72, ab: true }); }
     else schwimme(m, q, weg ? B + 80 + i * 14 : -80 - i * 14, m.y, 26);
     M.push(m);
   });
@@ -153,70 +181,84 @@ function sitzBild(m, r, d, ms) {
   const wippe = () => { for (let i = 0; i < 3; i++) L.push([t, "x0", re], [t + .11, "x1", re]), t += .22; L.push([t, "s0", re]); t += .2; }; if (wippt) wippe();
   while (t < d - .5) {
     const z = r(); if (sing && z < .55) { const e = Math.min(d - .5, t + zw(r, 1.6, 3.6)); while (t < e) { L.push([t, "s5", re]); t += zw(r, .16, .5); L.push([t, "s3", re]); t += zw(r, .08, .2); } }
-    else if (wippt && z < .35) wippe(); else if (z < .14 && !/a|k/.test(m.nur || "")) { re = !re; L.push([t, "s0", re]); }
-    else if (z < .3) for (let i = 0; i < 2; i++) { L.push([t, "s4", re]); t += zw(r, .25, .5); L.push([t, "s0", re]); t += .22; } else if (z < .4 && d > 12) { L.push([t, "s6", re]); t += zw(r, 1.2, 3); } else L.push([t, aus(r, ["s1", "s2", "s0", "s3", "s1", "s7", "s0"]), re]);
-    t += zw(r, .5, ART[m.id].cm > 35 ? 5 : 2.4);
-  } L.push([Math.max(t, d - .25), "s0", re]); m.re = re; return posen(L.sort((a, b) => a[0] - b[0]), .07);
+    else if (wippt && z < .35) wippe(); else if (z < .14 && !/a|k/.test(m.nur || "")) { re = !re; L.push([t, "s0", re]); t += SCHRITT(m) * 8; }
+    else if (z < .3) for (let i = 0; i < 2; i++) { L.push([t, "s4", re]); t += SCHRITT(m) * 4 + zw(r, .1, .3); L.push([t, i ? "s0" : "s4~1", re]); t += SCHRITT(m) * 4; } else if (z < .4 && d > 12) { L.push([t, "s6", re]); t += zw(r, 2, 4.5); L.push([t, "s0", re]); t += .3; } else L.push([t, aus(r, ["s1", "s2", "s0", "s3", "s1", "s7", "s0"]), re]);
+    t += SCHRITT(m) * 3 + zw(r, .5, ART[m.id].cm > 35 ? 5 : 2.4);
+  } L.push([Math.max(t, d - .4), "s0", re]); m.re = re; return posen(m, L.sort((a, b) => a[0] - b[0]));
 }
 function sitz(m, r, d, P, ms) {
   const p = sitzBild(m, r, d, ms); m.halt = P; let letzter = P.p(); if (P.art === "a") m.lande = [...(m.lande || []), m.t];
-  stueck(m, d, u => { const o = P.p(); if (!o) return { flucht: true, ...letzter, fr: "f0", re: m.re, s: P.m() }; letzter = o; const q = p(u, true), hup = q.vor && q.mi < 1 ? 0 : 0; return { x: o.x, y: o.y - hup, ...q, s: P.m() * m.g, sitzt: true, fest: o.fest }; });
+  stueck(m, d, u => { const o = P.p(); if (!o) return { flucht: true, ...letzter, fr: "f0", re: m.re, s: P.m() }; letzter = o; const q = p(u, true); return { x: o.x, y: o.y, ...q, s: P.m() * m.g, sitzt: true, fest: o.fest }; });
 }
 const GRUPPE = { schwanzmeise: 5, haussperling: 3, erlenzeisig: 3, seidenschwanz: 4, bergfink: 3, star: 2, mehlschwalbe: 3, stieglitz: 2 }, ALLEIN = /rotkehlchen|zaunkoenig|sperber|waldkauz|kuckuck|pirol|eisvogel|turmfalke|maeusebussard|neuntoeter|schleiereule|kormoran|graureiher/;
 function sitzbesuch(r, id, ort, ms, dauer, k) {
   let P = plaetze(ort); if (!P.length) return null; P = P.filter((_, i) => P.length < 4 || i % 2 === (k.teil || 0)); const d = new Date(ms), n = Math.min(P.length, GRUPPE[id] || (ALLEIN.test(id) ? 1 : r() < (ART[id].f ? .5 : .25) ? 2 : 1), st.handy ? 2 : 5), kl = paarung(r, id, n), von = r() < .5, M = [], start = Math.floor(r() * P.length), gross = ART[id].cm > 40, ab = zw(r, 0, dauer * .12), lang = ort === "p" || ort === "z" || gross ? dauer * .8 : zw(r, .5, .78) * dauer;
   kl.forEach((f, i) => {
     const q = wurf(id, ms, i, ort), b = blatt(kleid(id, n === 1 && ART[id].f && q() < .4 ? (f = "w") : f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: ab + i * zw(q, .4, 1.6), ph: q(), g: 1, nur: ort }; let p = P[(start + i) % P.length], platz = 0; const o = p.p(); if (!o) return;
-    const re = ort === "a" && ast.rechts ? true : von; m.re = re; const s = p.m(); if (!flug(m, rand(q, re, Math.max(40, o.y - 170), o.y - 10), p.p, { s0: s * .85, s1: s, an: true, zuMitte: true, hoch: 20 })) return;
+    const re = ort === "a" && ast.rechts ? true : von; m.re = re; const s = p.m(); if (!flug(m, rand(q, re, Math.max(40, o.y - 170), o.y - 10), p.p, { s0: s * .85, s1: s, an: true, zuMitte: true, hoch: 20 })) return; falte(m, false, amPlatz(m, p));
     const ende = ab + lang;
     if (id === "kormoran" && ort === "p") kormoranTrocknet(m, q, ende - m.t, p); else if (id === "eisvogel" && ort === "p") eisvogel(m, q, ende, p, ms);
-    else while (m.t < ende) { const rest = ende - m.t, dd = Math.min(rest, zw(q, 8, 24)); sitz(m, q, dd, p, ms); if (ende - m.t > 7 && P.length >= 2 * n && !gross && q() < .6) { const z = P[(start + i + (platz ^= 1) * n) % P.length], a = p.p(), c = z.p(); if (a && c && Math.hypot(a.x - c.x, a.y - c.y) < st.breit * .5) { m.re = c.x > a.x; flug(m, p.p, z.p, { s0: p.m(), s1: z.m(), an: true, ab: true, vonMitte: true, zuMitte: true, hoch: 14 }); p = z; } } }
-    const w = p.p() || o, raus = ort === "a" ? !ast.rechts : i ? M[0].raus ?? m.re : m.re; m.raus = raus; flug(m, p.p, rand(q, !raus, Math.max(30, w.y - 220), w.y - 30), { s0: p.m(), s1: p.m() * .8, ab: true, vonMitte: true }); M.push(m);
+    else while (m.t < ende) { const rest = ende - m.t, dd = Math.min(rest, zw(q, 8, 24)); sitz(m, q, dd, p, ms); if (ende - m.t > 7 && P.length >= 2 * n && !gross && q() < .6) { const z = P[(start + i + (platz ^= 1) * n) % P.length], a = p.p(), c = z.p(); if (a && c && Math.hypot(a.x - c.x, a.y - c.y) < st.breit * .5) { wende(m, c.x > a.x, amPlatz(m, p)); falte(m, true, amPlatz(m, p)); flug(m, p.p, z.p, { s0: p.m(), s1: z.m(), an: true, ab: true, vonMitte: true, zuMitte: true, hoch: 14 }); p = z; falte(m, false, amPlatz(m, p)); } } }
+    const w = p.p() || o, raus = ort === "a" ? !ast.rechts : i ? M[0].raus ?? m.re : m.re; m.raus = raus; wende(m, raus, amPlatz(m, p)); falte(m, true, amPlatz(m, p)); flug(m, p.p, rand(q, !raus, Math.max(30, w.y - 220), w.y - 30), { s0: p.m(), s1: p.m() * .8, ab: true, vonMitte: true }); M.push(m);
   }); return M;
 }
-function kormoranTrocknet(m, r, d, P) { const L = [[0, "s0"], [1.2, "x0"]]; let t = 2; while (t < d - 9) { L.push([t, aus(r, ["x1", "x0", "x2"])]); t += zw(r, .5, 2.2); } L.push([t, "s0"]); while (t < d - 1) { t += zw(r, 1, 2.5); L.push([t, aus(r, ["s1", "s2", "s3", "s0"])]); } const p = posen(L, .3); stueck(m, d, u => { const o = P.p(); return { ...o, ...p(u, true), re: m.re, s: P.m(), sitzt: true }; }); }
-/* Eisvogel: vom Pfahl kopfüber ins Wasser und zurück */
+function kormoranTrocknet(m, r, d, P) {   // breitet die Flügel langsam aus, wedelt ab und zu, legt sie wieder an
+  const L = [[0, "s0"], [1.2, "x0", , 1.5]]; let t = 3; while (t < d - 9) { if (r() < .45) for (let i = 0; i < 4; i++) L.push([t, i % 2 ? "x2" : "x1", , .9]), t += SCHRITT(m) * 5; L.push([t, "x0", , 2.2]); t += zw(r, 1.6, 5); } L.push([t, "s0", , 1.5]); t += 1.2; while (t < d - 1) { t += zw(r, 1, 2.5); L.push([t, aus(r, ["s1", "s2", "s3", "s0"])]); }
+  const p = posen(m, L), wo = amPlatz(m, P), re = m.re; stueck(m, d, u => { const o = wo(); return o ? { ...o, ...p(u, re) } : { flucht: true, x: 0, y: -99, fr: "f0", re, s: 1 }; });
+}
+/* Eisvogel: vom Pfahl kopfüber ins Wasser und zurück, oft mit einem kleinen Fisch. Den schlägt er auf den Pfahl und schluckt ihn */
 function eisvogel(m, r, ende, P, ms) {
-  while (m.t < ende) {
-    sitz(m, r, zw(r, 9, 17), P, ms); if (m.t > ende - 4 || !hat(m, "x0")) continue; const o = P.p(), dir = m.re ? 1 : -1, s = P.m(), zx = o.x + dir * 34 * s, zy = o.y + (pfaehle[0]?.h || 30) * 1.05, h = m.b.F.x0[3] * mass(m, s); spritz(m, m.t + .34, zx, zy, 1); const re = m.re;
-    stueck(m, .5, u => { const q = klemm(u / .36); return { x: misch(o.x + 4 * dir, zx, q), y: misch(o.y - 10, zy, q * q), fr: "x0", re, s, nass: q >= .7, ganz: true, sink: 0, linie: zy, unter: q * q > .8 ? h * weich(.3, .5, u) : 0 }; }); stueck(m, .5, () => null); const X = zx + dir * 5; spritz(m, m.t, X, zy, .9); m.re = !re; stueck(m, .16, u => ({ x: X, y: zy - 4, fr: "f3", re: !re, s, nass: true, ganz: true, linie: zy, unter: h * (1 - u / .16) })); flug(m, { x: X, y: zy - 4 }, P.p, { s0: s, s1: s, an: true, ab: true, zuMitte: true, v: 120 });
+  let n = 0; while (m.t < ende) {
+    sitz(m, r, n ? zw(r, 9, 17) : zw(r, 4, 8), P, ms); if (m.t > ende - 12 || !hat(m, "x0")) continue; const o = P.p(), re = m.re, dir = re ? 1 : -1, s = P.m(), zx = o.x + dir * 34 * s, zy = o.y + (pfaehle[0]?.h || 30) * 1.05, h = m.b.F.x0[3] * mass(m, s), W = gang(m.b, "s0", "x0", re), y0 = o.y - mitte(m, s), hoch = 5 * s;
+    spritz(m, m.t + .52, zx, zy, 1); stueck(m, .72, u => { const q = klemm((u - .08) / .46); return { x: misch(o.x, zx, q ** 1.25), y: misch(y0, zy, q * q) - Math.sin(q * Math.PI) * hoch, ...schau(W, klemm(u / .3)), s, nass: q >= .7, ganz: true, sink: 0, linie: zy, unter: h * weich(.5, .7, u) }; }); stueck(m, .55, () => null);
+    const X = zx + dir * 5; m.fisch = hat(m, "y0") && (!n++ || r() < .7); const F = m.fisch; m.re = !re; spritz(m, m.t, X, zy, .9); stueck(m, .16, u => ({ x: X, y: zy - 4, fr: F ? "F3" : "f3", re: !re, s, nass: true, ganz: true, linie: zy, unter: h * (1 - u / .16) }));
+    const f = m.S.length; flug(m, { x: X, y: zy - 4 }, P.p, { s0: s, s1: s, an: true, ab: true, zuMitte: true, v: 120 }); falte(m, false, amPlatz(m, P)); m.fisch = false; if (F) for (const i of [f]) { const z = m.S[i].z; m.S[i].z = u => { const l = z(u); return { ...l, fr: l.fr.replace("f", "F") }; }; } if (!F) continue;
+    const L = [[0, "y0"], [.7, "y1"], [1.5, "y0"]]; let t = 2; for (let i = 0, k = 3 + Math.floor(r() * 3); i < k; i++) L.push([t, "y2", , .8], [t + .17, "y2~1", , .8]), t += .36; L.push([t, "y0"]); t += .8; L.push([t, "y3"]); t += .65; L.push([t, "y4"]); t += .3; L.push([t, "s3"]); t += .5; L.push([t, "s0"]); t += .4;
+    const p = posen(m, L), wo = amPlatz(m, P), ri = m.re; stueck(m, t, u => { const o = wo(); return o ? { ...o, ...p(u, ri) } : { flucht: true, x: 0, y: -99, fr: "f0", re: ri, s }; });
   }
 }
 /* Specht: klammert seitlich an einem Symbol, klopft in Wirbeln */
 function specht(r, id, ms, dauer) {
-  const P = plaetze("k"); if (!P.length) return null; const p = aus(r, P), d = new Date(ms), f = r() < .5 ? "w" : "m", b = blatt(kleid(id, f, d)); if (!b) return null; const m = { id, f, b, S: [], fx: [], t: r() * 6, ph: r(), g: 1, re: true }, o = p.p(); if (!o) return null; const s = p.m(); if (!flug(m, rand(r, true, o.y - 60, o.y + 30), p.p, { s0: s * .85, s1: s, an: true, zuMitte: true })) return null;
+  const P = plaetze("k"); if (!P.length) return null; const p = aus(r, P), d = new Date(ms), f = r() < .5 ? "w" : "m", b = blatt(kleid(id, f, d)); if (!b) return null; const m = { id, f, b, S: [], fx: [], t: r() * 6, ph: r(), g: 1, re: true }, o = p.p(); if (!o) return null; const s = p.m(); if (!flug(m, rand(r, true, o.y - 60, o.y + 30), p.p, { s0: s * .85, s1: s, an: true, zuMitte: true })) return null; falte(m, false, amPlatz(m, p));
   const D = zw(r, .45, .7) * dauer, L = [[0, "s0"]]; let t = .7, h = 0; const H = [[0, 0]]; while (t < D - .8) { const z = r(); if (z < .45) { const n = 7 + Math.floor(r() * 8); for (let i = 0; i < n; i++) { L.push([t, "x0"], [t + .045, "x1"]); t += .09; } L.push([t, "s0"]); } else if (z < .7) { h = klemm(h - zw(r, 4, 9), -14, 14); if (h < -12) h = 8; H.push([t, h]); L.push([t, "s3"], [t + .2, "s0"]); } else L.push([t, aus(r, ["s1", "s2", "s4", "s0"])]); t += zw(r, .5, 1.8); } L.push([D - .2, "s0"]);
-  const q = posen(L, .035); m.nur = "k"; stueck(m, D, u => { const o = p.p(); if (!o) return { flucht: true, x: 0, y: -99, fr: "f0", re: true, s }; let i = 0; while (i < H.length - 1 && H[i + 1][0] < u) i++; const a = H[Math.max(0, i - 1)][1], y = misch(a, H[i][1], i ? weich(0, .16, u - H[i][0]) : 1); return { x: o.x, y: o.y + y * s, ...q(u, true), re: true, s: p.m(), sitzt: true, fest: true }; });
+  const q = posen(m, L, .8); m.nur = "k"; stueck(m, D, u => { const o = p.p(); if (!o) return { flucht: true, x: 0, y: -99, fr: "f0", re: true, s }; let i = 0; while (i < H.length - 1 && H[i + 1][0] < u) i++; const a = H[Math.max(0, i - 1)][1], y = misch(a, H[i][1], i ? weich(0, .16, u - H[i][0]) : 1); return { x: o.x, y: o.y + y * s, ...q(u, true), re: true, s: p.m(), sitzt: true, fest: true }; });
   flug(m, p.p, rand(r, false, o.y - 160, o.y - 60), { s0: s, s1: s * .8, ab: true, vonMitte: true }); return [m];
 }
 
 /* ---------- Ufer und Wiese ---------- */
 function gehe(m, r, zx, zy, grossSchritt) {
-  const x0 = m.x, y0 = m.y, W = zx - x0; if (Math.abs(W) < 4) return; m.re = W > 0; const re = m.re, s0 = m.s, s1 = tiefe(zy) * m.g;
-  if (grossSchritt) { const a = hat(m, "x4") ? ["x3", "s0", "x4", "s0"] : ["x0", "s0", "x1", "s0"], v = 15 * m.s, d = Math.abs(W) / v, f = 1.5; stueck(m, d, u => { const i = Math.floor(u * f * 2), q = (u * f * 2) % 1; return { x: x0 + W * u / d, y: misch(y0, zy, u / d), fr: a[i % 4], vor: i && q < .5 ? a[(i + 3) % 4] : null, mi: q * 2, re, s: misch(s0, s1, u / d), boden: true }; }); }
+  const x0 = m.x, y0 = m.y, W = zx - x0; if (Math.abs(W) < 4) return; wende(m, W > 0, amBoden(m, m.wat)); const re = m.re, s0 = m.s, s1 = tiefe(zy) * m.g;
+  if (grossSchritt) { const [a, b] = hat(m, "x4") ? ["x3", "x4"] : ["x0", "x1"], B = m.b, R = [...gang(B, "s0", a, re), ...gang(B, a, "s0", re).slice(1), ...gang(B, "s0", b, re).slice(1), ...gang(B, b, "s0", re).slice(1)], T0 = 1.33, n = Math.max(1, Math.round(Math.abs(W) / (15 * m.s) / T0)), d = n * T0; stueck(m, d, u => ({ x: x0 + W * u / d, y: misch(y0, zy, u / d), ...schau(R, u >= d ? 1 : u / T0 % 1), s: misch(s0, s1, u / d), boden: true })); }
   else { const n = Math.max(1, Math.round(Math.abs(W) / (13 * m.s))), d = n * .3; stueck(m, d, u => { const i = Math.min(n - 1, Math.floor(u / .3)), q = klemm((u / .3 - i) / .6), w = (i + weich(0, 1, q)) / n; return { x: x0 + W * w, y: misch(y0, zy, w) - Math.sin(q * Math.PI) * 5 * m.s, fr: "s0", re, s: misch(s0, s1, w), boden: true }; }); }
   m.x = zx; m.y = zy; m.s = s1;
 }
 function stehe(m, r, d, ms, nass) {
   const L = [[0, "s0"]], jagt = hat(m, "x4"), pick = jagt ? "x1" : SCHREITER.test(m.id) && hat(m, "x2") ? "x2" : "s4"; let t = zw(r, .4, 1.6), re = m.re; const gross = ART[m.id].cm > 40;
-  while (t < d - 1) { const z = r(); if (z < .42) { if (jagt) { L.push([t, "x1", re]); t += zw(r, 2, 5); if (r() < .4 && t < d - 1) { L.push([t, "x2", re]); if (nass) spritz(m, m.t + t, m.x + (re ? 1 : -1) * 30 * m.s, m.y, .4); t += .35; L.push([t, "s0", re]); } } else for (let i = 0; i < 2; i++) { L.push([t, pick, re]); t += zw(r, .4, gross ? 1.2 : .6); L.push([t, "s0", re]); t += .3; } } else if (z < .52) L.push([t, "s6", re]), t += 2; else if (jagt && z < .68) L.push([t, "x0", re]), t += 6; else L.push([t, aus(r, ["s1", "s2", "s3", "s0"]), re]); t += zw(r, .7, gross ? 5 : 2.2); }
-  L.push([d - .2, "s0", re]); const p = posen(L.filter(x => x[0] <= d).sort((a, b) => a[0] - b[0]), gross ? .2 : .08), { x, y, s } = m; stueck(m, d, u => ({ x, y, ...p(u, re), s, boden: !nass, wat: nass ? 9 * s : 0 }));
+  const S = SCHRITT(m) * 7;
+  while (t < d - 1) {
+    const z = r(); if (z < .42) {
+      if (jagt) {   // lauern, zustoßen, manchmal mit Fisch hochkommen
+        L.push([t, "x1", re, 1.8]); t += S * 1.6 + zw(r, 2, 5); if (r() < .5 && t < d - 6) { L.push([t, "x2", re, .28]); if (nass) spritz(m, m.t + t + S * .2, m.x + (re ? 1 : -1) * 30 * m.s, m.y, .4); t += S * .35 + .25; if (nass && hat(m, "y5") && r() < .6) { L.push([t, "y5", re], [t + .12, "y0", re]); t += S + .7; L.push([t, "y3", re]); t += S * .6 + .5; L.push([t, "y4", re]); t += .4; L.push([t, "s3", re]); t += .7; } L.push([t, "s0", re]); t += S * .6; } }
+      else if (pick === "x2") { L.push([t, "x2", re]); t += S + zw(r, .2, .7); for (let i = Math.floor(r() * 3); i-- > 0;) { L.push([t, "x2~5", re]); t += .3; L.push([t, "x2", re]); t += zw(r, .3, .8); } L.push([t, "s0", re]); t += S; }
+      else for (let i = 0; i < 2; i++) { L.push([t, pick, re]); t += S * .55 + zw(r, .1, gross ? .8 : .3); L.push([t, i ? "s0" : pick + "~1", re]); t += S * .5; } }
+    else if (z < .52) { L.push([t, "s6", re]); t += S + zw(r, 1.6, 3.4); L.push([t, "s0", re]); t += S * .6; } else if (jagt && z < .68) L.push([t, "x0", re, 1.6]), t += 6; else L.push([t, aus(r, ["s1", "s2", "s3", "s0"]), re]), t += S * .5; t += zw(r, .7, gross ? 5 : 2.2); }
+  const e = d - Math.min(S, d * .3), K = L.filter(x => x[0] < e - .1).sort((a, b) => a[0] - b[0]); K.push([e, "s0", re]); const p = posen(m, K), { x, y, s } = m; stueck(m, d, u => ({ x, y, ...p(u, re), s, boden: !nass, wat: nass ? 9 * s : 0 }));
 }
 /* Reiher am See: steht im flachen Wasser vor der Böschung */
 function uferbesuch(r, id, ms, dauer) {
   const d = new Date(ms), b = blatt(id), links = r() < .5, B = st.breit; if (!b) return null; const u = links ? zw(r, .17, .25) : zw(r, .69, .75), x = B * (st.handy ? links ? .2 : .72 : u), y = Math.min(st.ufer(x) - 7 * st.s, st.wl + (st.hoch - st.wl) * (st.held ? .34 : .72)), m = { id, f: "", b, S: [], fx: [], t: zw(r, 0, 20), ph: r(), g: .95, re: links }; if (y < st.wl + 8) return null; m.x = x; m.y = y; m.s = tiefe(y) * m.g;
-  flug(m, rand(r, links, st.wl * .3, st.wl * .6), { x, y: y + 9 * m.s }, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); ringe(m, m.t, x, y, .8, 3); const ende = dauer * zw(r, .7, .9); while (m.t < ende) { stehe(m, r, zw(r, 14, 40), ms, true); if (m.t < ende - 30 && r() < .7) { const zx = klemm(m.x + zw(r, 12, 30) * (r() < .5 ? 1 : -1), B * .15, B * .8), zy = Math.min(m.y, st.ufer(zx) - 6 * st.s), n = m.S.length; ringe(m, m.t + .6, m.x, m.y, .5); ringe(m, m.t + 1.9, zx, zy, .5); gehe(m, r, zx, zy, true); const z = m.S[n]?.z; if (z) m.S[n].z = u => ({ ...z(u), boden: false, wat: 9 * m.s }); } }
-  flug(m, { x: m.x, y: m.y + 9 * m.s }, rand(r, !m.re, st.wl * .2, st.wl * .45), { s0: m.s, s1: m.s * .75, ab: true, vonMitte: true }); return [m];
+  flug(m, rand(r, links, st.wl * .3, st.wl * .6), { x, y: y + 9 * m.s }, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); ringe(m, m.t, x, y, .8, 3); m.wat = true; falte(m, false, amBoden(m, true)); const ende = dauer * zw(r, .7, .9); while (m.t < ende) { stehe(m, r, zw(r, 14, 40), ms, true); if (m.t < ende - 30 && r() < .7) { const zx = klemm(m.x + zw(r, 12, 30) * (r() < .5 ? 1 : -1), B * .15, B * .8), zy = Math.min(m.y, st.ufer(zx) - 6 * st.s), n = m.S.length; ringe(m, m.t + .6, m.x, m.y, .5); ringe(m, m.t + 1.9, zx, zy, .5); gehe(m, r, zx, zy, true); for (const S of m.S.slice(n)) { const z = S.z; S.z = u => ({ ...z(u), boden: false, wat: 9 * m.s }); } } }
+  falte(m, true, amBoden(m, true)); flug(m, { x: m.x, y: m.y + 9 * m.s }, rand(r, !m.re, st.wl * .2, st.wl * .45), { s0: m.s, s1: m.s * .75, ab: true, vonMitte: true }); return [m];
 }
 function wiesenbesuch(r, id, ms, dauer) {
   const d = new Date(ms), B = st.breit, gross = SCHREITER.test(id), n = { weissstorch: 1 + (r() < .4), kranich: 2, graureiher: 1, silberreiher: 1, fasan: 2, kiebitz: 3, star: 5, wacholderdrossel: 4, rabenkraehe: 2, elster: 2, amsel: ART.amsel.f ? 2 : 1 }[id] || 1 + (r() < .4), kl = paarung(r, id, st.handy ? Math.min(n, 2) : n), von = r() < .5, M = [];
   const lage = f => x => misch(st.wl, st.boden(x), f), f0 = zw(r, gross ? .3 : .45, gross ? .62 : .8), x0 = zw(r, .2, .5) * B, xl = B * (st.handy ? .1 : .14), xr = B * (st.handy ? .6 : .63);
   const trocken = (x, y, vor) => { const c = st.bach?.(y); if (!c) return x; const w = c.b / 2 + 16; return Math.abs(x - c.x) < w ? c.x + (x < c.x ? -w : w) : x; };
   kl.forEach((f, i) => {
-    const q = wurf(id, ms, i, "b"), b = blatt(kleid(id, f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: zw(q, 0, 4) + i * .9, ph: q(), g: f === "w" ? .94 : 1, re: von }, ziel = (cx, k) => { const ff = klemm(f0 + ((i * 37 % 10) / 10 - .45) * .3 + zw(q, -.05, .05), .16, .86); let x = klemm(cx + (i - (n - 1) / 2) * zw(q, 34, 52) * (gross ? 1.8 : .85) * tiefe(lage(ff)(cx)) + zw(q, -10, 10), xl, xr), y = lage(ff)(x); x = trocken(x, y); return { x, y }; }; let c = x0; const z = ziel(c); Object.assign(m, z); m.s = tiefe(z.y) * m.g;
-    flug(m, rand(q, von, st.wl * .35, st.wl * .75), z, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); const ende = dauer * zw(q, .82, .88); const g = wurf(id, ms, "gruppe");
+    const q = wurf(id, ms, i, "b"), b = blatt(kleid(id, f, d)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: zw(q, 0, 4) + i * .9, ph: q(), g: f === "w" ? .94 : 1, re: von }, ziel = (cx, k) => { const ff = klemm(f0 + ((i * 37 % 10) / 10 - .45) * .3 + zw(q, -.05, .05), .16, .86); let x = klemm(cx + (i - (n - 1) / 2) * zw(q, 34, 52) * (gross ? 2.7 : .85) * tiefe(lage(ff)(cx)) + zw(q, -10, 10), xl, xr), y = lage(ff)(x); x = trocken(x, y); return { x, y }; }; let c = x0; const z = ziel(c); Object.assign(m, z); m.s = tiefe(z.y) * m.g;
+    flug(m, rand(q, von, st.wl * .35, st.wl * .75), z, { s0: m.s * .85, s1: m.s, an: true, zuMitte: true }); falte(m, false, amBoden(m)); const ende = dauer * zw(q, .82, .88); const g = wurf(id, ms, "gruppe");
     while (m.t < ende) { stehe(m, q, zw(q, 4, gross ? 16 : 7), ms); if (m.t < ende - 12) { c = klemm(x0 + zw(g, -.16, .16) * B, xl, xr); const w = ziel(c), s = st.bach?.(m.y), quer = s && (w.x < s.x) !== (m.x < s.x); gehe(m, q, quer ? klemm(m.x + zw(q, -30, 30), xl, xr) : w.x, quer ? m.y : w.y, gross); if (quer) { const x = trocken(m.x, m.y); if (x !== m.x) gehe(m, q, x, m.y, gross); } } }
-    flug(m, { x: m.x, y: m.y }, rand(wurf(ms, id, "raus", i), !von, st.wl * .2, st.wl * .5), { s0: m.s, s1: m.s * .7, ab: true, vonMitte: true }); M.push(m);
+    wende(m, !von, amBoden(m)); falte(m, true, amBoden(m)); flug(m, { x: m.x, y: m.y }, rand(wurf(ms, id, "raus", i), !von, st.wl * .2, st.wl * .5), { s0: m.s, s1: m.s * .7, ab: true, vonMitte: true }); M.push(m);
   }); return M;
 }
 
@@ -320,21 +362,21 @@ function malePfaehle(c) {
 let aktive = [], sicht = [], zuletzt = 0, basis = 0, stand = 0, reaktion = null;
 function bildchen(c, img, f, k, al) { c.globalAlpha = al; c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
 function maleVogel(c, m, z) {
-  const b = m.b; if (!b.da) return; const ein = klemm((performance.now() - b.da) / 700) * (z.al ?? 1), img = getoent(b), re = reaktion && reaktion.m === m && performance.now() < reaktion.bis && !z.luft; let fr = z.fr, vor = z.vor; if (re) { const x = z.nass ? "w1" : m.nur === "k" ? "s2" : "s1"; if (b.F[x] && /^[ws][0-36]$/.test(fr)) { fr = x; vor = null; } }
-  const f = b.F[fr] || b.F[z.luft ? "f8" : z.nass ? "w0" : "s0"] || Object.values(b.F)[0], km = mass(m, z.s), k = km / (f[6] || 1), fv = vor && z.mi < 1 ? b.F[vor] : null, hopp = re ? Math.sin(klemm((performance.now() - reaktion.ab) / 260) * Math.PI) * 4 * z.s : 0, X = z.x, Y = z.y - (z.nass ? 0 : hopp), dir = z.re ? 1 : -1;
+  const b = m.b; if (!b.da) return; const ein = klemm((performance.now() - b.da) / 700) * (z.al ?? 1), img = getoent(b), re = reaktion && reaktion.m === m && performance.now() < reaktion.bis && !z.luft; let fr = z.fr, vor = z.vor, mi = z.mi; if (re && /^[ws][0-36](~|$)/.test(fr)) { const x = z.nass ? "w1" : m.nur === "k" ? "s2" : "s1", n = performance.now(); if (b.F[x]) ({ fr, vor, mi } = schau(gang(b, fr, x), sanft(klemm(Math.min(n - reaktion.ab, reaktion.bis - n) / 220)))); }
+  const f = b.F[fr] || b.F[z.luft ? "f8" : z.nass ? "w0" : "s0"] || Object.values(b.F)[0], km = mass(m, z.s), k = km / (f[6] || 1), fv = vor && mi < 1 ? b.F[vor] : null, hopp = re ? Math.sin(klemm((performance.now() - reaktion.ab) / 260) * Math.PI) * 4 * z.s : 0, X = z.x, Y = z.y - (z.nass ? 0 : hopp), dir = z.re ? 1 : -1;
   c.save(); c.translate(X, Y);
   if (z.nass && !z.ganz) {   // Spiegelbild in Streifen, dann der Vogel bis zur Wasserlinie
     const sink = z.sink || 0, H = Math.max(0, f[5] * k - sink), n = Math.max(3, Math.min(9, Math.round(H / 4))), t = T / 1000; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n, w = Math.sin(t * 2.1 + i * 1.25 + m.ph * 9) * (.35 + i * .3) * z.s; c.globalAlpha = ein * .34 * (1 - i / n * .75); c.save(); c.translate(w, (i + .5) * h * .78); c.scale(1, -1); c.drawImage(img, f[0], Math.max(f[1], f[1] + f[5] - (sink + (i + 1) * h) / k), f[2], h / k, -f[4] * k, -h * .4, f[2] * k, h * .8); c.restore(); } c.restore();
-    c.save(); if (z.rot) c.rotate(z.rot * dir); c.beginPath(); c.moveTo(-200, .5); c.quadraticCurveTo(0, 1.6 * z.s, 200, .5); c.lineTo(200, -300); c.lineTo(-200, -300); c.clip(); c.scale(dir, 1); c.translate(0, sink); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * z.mi : ein); c.restore();
+    c.save(); if (z.rot) c.rotate(z.rot * dir); c.beginPath(); c.moveTo(-200, .5); c.quadraticCurveTo(0, 1.6 * z.s, 200, .5); c.lineTo(200, -300); c.lineTo(-200, -300); c.clip(); c.scale(dir, 1); c.translate(0, sink); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); c.restore();
     const lw = f[2] * k * .5, mx = (f[2] / 2 - f[4]) * k * dir; if (H > 3) { c.globalAlpha = ein * (.5 - .3 * st.dunkelheit); c.strokeStyle = "#fff"; c.lineWidth = .8; c.beginPath(); c.ellipse(mx * .7, 1.2 * z.s, lw * (.72 + .03 * Math.sin(t * 2 + m.ph * 8)), 1.9 * z.s, 0, .15, Math.PI - .15); c.stroke(); }
     if (z.zug > .05) { c.lineWidth = .9; const g = c.createLinearGradient(0, 0, -dir * 74 * z.s, 0); g.addColorStop(0, `rgba(255,255,255,${.5 * z.zug * (1 - .6 * st.dunkelheit)})`); g.addColorStop(1, "rgba(255,255,255,0)"); c.strokeStyle = g; c.globalAlpha = ein; for (const q of [-1, 1]) { c.beginPath(); c.moveTo(dir * lw * .55, .6); c.quadraticCurveTo(-dir * 22 * z.s, q * 3.4 * z.s + 1, -dir * 76 * z.s, q * 8.5 * z.s + 1.5); c.stroke(); } }
   } else if (z.wat) {   // im flachen Wasser: Beine tauchen ein
     const H = f[5] * k - z.wat, t = T / 1000, n = 10; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n; c.globalAlpha = ein * .26 * (1 - i / n * .7); c.save(); c.translate(Math.sin(t * 2 + i) * (.3 + i * .14), (i + .5) * h * .62); c.scale(1, -1); c.drawImage(img, f[0], f[1] + f[3] - (f[3] - f[5]) - (z.wat + (i + 1) * h) / k, f[2], h / k, -f[4] * k, -h * .32, f[2] * k, h * .64); c.restore(); } c.restore();
-    c.save(); c.beginPath(); c.rect(-300, -400, 600, 400); c.clip(); c.translate(0, z.wat); c.scale(dir, 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * z.mi : ein); c.restore(); c.globalAlpha = ein * .5; c.strokeStyle = "#fff"; c.lineWidth = .7; c.beginPath(); c.ellipse(0, .4, 9 * z.s + Math.sin(t * 1.6) * .8, 2 * z.s, 0, 0, 7); c.stroke();
+    c.save(); c.beginPath(); c.rect(-300, -400, 600, 400); c.clip(); c.translate(0, z.wat); c.scale(dir, 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); c.restore(); c.globalAlpha = ein * .5; c.strokeStyle = "#fff"; c.lineWidth = .7; c.beginPath(); c.ellipse(0, .4, 9 * z.s + Math.sin(t * 1.6) * .8, 2 * z.s, 0, 0, 7); c.stroke();
   } else {
     if (z.unter !== undefined && z.nass) { c.beginPath(); c.rect(-200, -300, 400, 300 + z.linie - Y); c.clip(); c.translate(0, z.unter); }
     if (z.boden) { c.globalAlpha = ein * .2 * (1 - st.dunkelheit * .6); c.fillStyle = "#1d2a1c"; c.beginPath(); c.ellipse(dir * 3 * z.s, .5, f[2] * k * .3, 2.6 * z.s, 0, 0, 7); c.fill(); }
-    if (z.rot) c.rotate(z.rot * dir); c.scale(dir, 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * z.mi : ein); c.setTransform(c.getTransform().scale(dir, 1));
+    if (z.rot) c.rotate(z.rot * dir); c.scale(dir, 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); c.setTransform(c.getTransform().scale(dir, 1));
     if (z.boden) halme(c, m, z);
   }
   c.restore(); c.globalAlpha = 1;
