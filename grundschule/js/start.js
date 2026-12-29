@@ -34,8 +34,8 @@
 
   let S = { w: [] };
   const laden = () => { try { S = { w: [], ...JSON.parse(localStorage.getItem(LS)) }; } catch { S = { w: [] }; }
-    /* „Weiterarbeiten“ gehört von Anfang an dazu: vorhandene Zusammenstellungen bekommen es einmal vorn dazu (danach frei zu verschieben oder zu entfernen) */
-    if (!S.weiter && S.w.some(w => W[w.id])) { if (!S.w.some(w => w.id === "weiter")) S.w.unshift({ id: "weiter", g: W.weiter.std }); S.weiter = 1; speichern(); } };
+    /* „Weiterarbeiten“ ist von Anfang an aus. Bis 29.12.2026 kam es ungefragt vorn dazu (weiter: 1): das einmal zurücknehmen */
+    if (S.weiter === 1) { const [a, ...r] = S.w; if (a?.id === "weiter" && a.g === W.weiter.std && r.length) S.w = r; S.weiter = 2; S.reihe = S.w.some(w => w.id === "weiter"); speichern(); } };
   const speichern = () => { try { localStorage.setItem(LS, JSON.stringify(S)); } catch { } };
   let C, el, bearbeiten = false, plan = null;
   const sitzung = {}; // Blättern im Kalender (nicht gespeichert)
@@ -227,9 +227,9 @@
     box.innerHTML = kopfW("Weiterarbeiten") + (l.length ? `<div class="stw-li">${l.map(x => `<a href="${esc(x.href)}" style="--f:var(--${x.f})">${x.bild}<span><b>${esc(x.titel)}</b><small>${esc([x.art, x.zusatz].filter(Boolean).join(" · "))}</small></span>${x.zeit ? `<time>${esc(vorStd(x.zeit).replace("vor ", ""))}</time>` : ""}</a>`).join("")}</div>` : `<div class="stw-hin">Noch nichts geöffnet</div>`);
     vorschauenFuellen(box, l.filter(x => x.d).map(x => x.d));
   }
-  /* Ohne Widgets: dieselbe Liste als schmale Reihe unter der Suche; solange nichts geöffnet war, bleibt sie weg */
+  /* Ohne Widgets: dieselbe Liste als schmale Reihe unter der Suche, wenn sie eingeschaltet ist (S.reihe) und schon etwas geöffnet war */
   async function weiterReihe() {
-    const box = $("#stWeiter", el); if (!box) return;
+    const box = $("#stWeiter", el); if (!box || !S.reihe) return;
     const l = await zuletzt(matchMedia("(max-width:560px)").matches ? 3 : 4); if (!l.length || !box.isConnected) return;
     box.innerHTML = `<h2>Weiterarbeiten</h2><div class="st-wk">${l.map(x => `<a href="${esc(x.href)}" style="--f:var(--${x.f})">${x.bild}<span><b>${esc(x.titel)}</b><small>${esc([x.art, x.zeit ? vorStd(x.zeit) : x.zusatz].filter(Boolean).join(" · "))}</small></span></a>`).join("")}</div>`;
     box.hidden = false;
@@ -451,12 +451,19 @@
     window.StartRaster?.an(r);
   }
   /* Erstes Widget: „Weiterarbeiten“ zieht aus der Reihe unter der Suche mit ins Raster um */
-  const hinzu = id => { if (!S.w.length && id !== "weiter") S.w.push({ id: "weiter", g: W.weiter.std }); S.weiter = 1; if (!S.w.some(w => w.id === id)) S.w.push({ id, g: W[id].std }); speichern(); };
+  const hinzu = id => { if (id === "weiter") S.reihe = true; else if (!S.w.length && S.reihe) S.w.push({ id: "weiter", g: W.weiter.std }); S.weiter = 2; if (!S.w.some(w => w.id === id)) S.w.push({ id, g: W[id].std }); speichern(); };
+  const weg = id => { S.w = S.w.filter(w => w.id !== id); if (id === "weiter") S.reihe = false; speichern(); };
+  /* Schalter in den Einstellungen: ohne Wert nur nachsehen */
+  function weiterAn(an) {
+    if (!bearbeiten) laden(); if (an === undefined) return !!S.reihe || S.w.some(w => w.id === "weiter");
+    if (!an) weg("weiter"); else if (S.w.some(w => W[w.id])) hinzu("weiter"); else { S.reihe = true; S.weiter = 2; speichern(); }
+    if (el?.isConnected && $(".st-seite", el)) seite();
+  }
   function bearbBinden(r, aktiv) {
     r.onclick = e => {
       const s = e.target.closest(".stw"); if (!s) return; const w = aktiv[+s.dataset.i];
       const g = e.target.closest("[data-g]"); if (g) { w.g = g.dataset.g; speichern(); raster(); return; }
-      if (e.target.closest("[data-weg]")) { S.w = S.w.filter(x => x !== w); speichern(); raster(); schubNeu(); }
+      if (e.target.closest("[data-weg]")) { weg(w.id); raster(); schubNeu(); }
     };
     r.onpointerdown = e => {
       const h = e.target.closest("[data-griff]"); if (!h) return; e.preventDefault();
@@ -477,13 +484,13 @@
     $(".st-schub")?.remove();
     if (an) {
       const sb = document.createElement("aside"); sb.className = "st-schub"; document.body.append(sb); schubNeu();
-      sb.onchange = e => { const c = e.target.closest("[data-w]"); if (!c) return; if (c.checked) hinzu(c.dataset.w); else { S.w = S.w.filter(w => w.id !== c.dataset.w); speichern(); } raster(); schubNeu(); };
+      sb.onchange = e => { const c = e.target.closest("[data-w]"); if (!c) return; if (c.checked) hinzu(c.dataset.w); else weg(c.dataset.w); raster(); schubNeu(); };
       sb.onclick = e => {
         if (e.target.closest("[data-zu]")) return modus(false);
         if (e.target.closest("[data-hg]")) { modus(false); window.GSHg?.auf(); return; }
         if (e.target.closest("[data-auf]")) { sb.classList.toggle("offen"); return; }
         const t = e.target.closest("[data-wt]"); if (!t) return; const id = t.dataset.wt;
-        if (S.w.some(w => w.id === id)) { S.w = S.w.filter(w => w.id !== id); speichern(); } else hinzu(id);
+        if (S.w.some(w => w.id === id)) weg(id); else hinzu(id);
         raster(); schubNeu();
         if (!t.classList.contains("an")) return; /* frisch eingeschaltet: zum neuen Widget scrollen */
         setTimeout(() => $(`.stw[data-id="${id}"]`, el)?.scrollIntoView({ behavior: "smooth", block: "center" }), 60);
@@ -506,5 +513,5 @@
   /* Minütlich auffrischen (Uhrzeit, „läuft“), wenn die Startseite offen ist */
   setInterval(() => { if (el?.isConnected && $(".st-seite", el) && !bearbeiten && !document.querySelector(".pl-pop") && document.visibilityState === "visible") $$(".stw", el).forEach(s => { const w = S.w.filter(x => W[x.id])[+s.dataset.i]; if (w && ["kalender", "naechstes", "todo", "ferien"].includes(w.id) && plan) W[w.id].zeichne($(".stw-in", s), w).catch(() => { }); }); }, 60000);
 
-  window.Start = { zeige };
+  window.Start = { zeige, weiter: weiterAn };
 })();

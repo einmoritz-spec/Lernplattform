@@ -67,7 +67,7 @@ const fern = matchMedia("(pointer:coarse)");
 const masseSeite = () => { le.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(le.offsetHeight) || innerHeight]; };
 /* Handy: Die Landschaft steht als Bild oben auf der Seite, scrollt mit und läuft unter dem See in eine ruhige Fläche aus.
    Suche, Fächer und Karten liegen auf dieser Fläche. held = Höhe der Wasserlinie */
-const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
+const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return !!JSON.parse(localStorage.getItem("gsp.start"))?.reihe && (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
 const held = () => breit <= 560 ? Math.round(klemm(sicht * (!$(".st-ohne") || kurz() ? .305 : .4), 228, 380)) : 0;
 function zeichne() {
   if (!aktiv) return; baue(); if (!el.isConnected) document.body.prepend(el);

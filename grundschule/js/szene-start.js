@@ -51,11 +51,13 @@ window.SzeneStart = (() => {
   function einstellungen() {
     const b = $("#ewStart"); if (!b) return;
     b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
-      <div class="ew-knoepfe">${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}" data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
+      <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}" data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
       <div class="ew-feste"${E.feste ? "" : " inert"}><p>Welche Feste?</p><span class="ew-chips">${SzFeste.LISTE.map(([k, n]) => { const an = !E.aus.includes(k); return `<button class="ew-chip ${an ? "an" : ""}" data-szf="${k}" aria-pressed="${an}">${HAKEN}${n}</button>`; }).join("")}</span></div>`;
   }
   document.addEventListener("click", e => {
-    const t = e.target.closest?.("#ewStart button"); if (!t) return; const k = t.dataset.szk, f = t.dataset.szf;
+    const t = e.target.closest?.("#ewStart button"); if (!t) return;
+    if ("szw" in t.dataset) { Start.weiter(!Start.weiter()); einstellungen(); $("#ewStart [data-szw]")?.focus({ preventScroll: true }); return; }
+    const k = t.dataset.szk, f = t.dataset.szf;
     if (k) E[k] = !E[k]; else if (f) E.aus = E.aus.includes(f) ? E.aus.filter(x => x !== f) : [...E.aus, f]; else { landschaftAn(); window.GSHg?.setze("ohne"); }
     speichern(); neu(); einstellungen(); $(k ? `[data-szk="${k}"]` : f ? `[data-szf="${f}"]` : "[data-szk]", $("#ewStart"))?.focus({ preventScroll: true });
   });
