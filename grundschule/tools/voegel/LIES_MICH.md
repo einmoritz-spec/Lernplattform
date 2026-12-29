@@ -33,5 +33,9 @@ Maße in cm. Vogel schaut nach +x (rechts), oben +y, zum Betrachter +z. Stehende
 
 - Freiwillig: `fluegel.frei` 0..1 wie weit der angelegte Flügel über den Rücken hinausragen darf (Vorgabe .28), `fluegel.aussen` cm: Schwingenspitzen liegen seitlich auf dem Schwanz statt dahinter (Greife), `schnabel.nase` [t, h, Größe] Nasenloch oder `false`, `bein.kralle` Farbe der Krallen, `haken: true` Unterschnabel endet vor dem Haken des Oberschnabels, `zusatz(v, h)` eigene Bauteile (Haube, Schmuckfedern). Schnabelspalt, weicher Rand des Kleingefieders und Zehenglieder macht der Motor von selbst.
 
+## Zwischenbilder
+Zwischen zwei Haltungen überblendet die App nicht, sie zeigt echte Bilder aus dem Modell: `zwischen.js` biegt eine Haltung in die andere (Hals über Winkel und Längen, Flügel über `halbOffen` in `motor.js`), `bilder.js` legt sie als `ziel~1 … ziel~n` an. `WEGE` nennt für alle Arten Ausgangsbild und Anzahl, `EIGENE` für die Sonderbilder einzelner Arten. Eine Haltung in der Mitte des Wegs gibt `ueber` am Bild an (Kormoran `x0`). Dazu `f0h … f7h` (halbe Flügelschläge ab 42 cm), `a1 … a3` (Flügel anlegen nach der Landung), `s9` (Ansicht von vorn zum Umdrehen).
+Beute: `FISCHT` in `bilder.js` nennt Art und Länge des Fischs, daraus entstehen `y0` bis `y5` und `F0 … F7` (Bedeutung steht dort). In einer Haltung heißt das `fisch: { cm, hin, bei }`.
+
 ## In die App bringen
-`node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (rund acht Minuten). Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`.
+`node backen.js [art …]` legt `bilder/voegel/<id>.webp` (alle Einzelbilder), `<id>-p.webp` (großes Bild der Sammlung) und den Eintrag in `index.json` an, ohne Angabe für alle Arten (rund 20 Minuten). Danach `python3 daten_bauen.py`: neue Arten brauchen einen Eintrag in `daten.json` und in `ORTE`.
