@@ -77,7 +77,7 @@ function loch(c, x, y, w, h, { q = 1, alt = 0, baum = "buche", saat = 1, L = [1,
 function male(c, st) {
   const S = lage(st), B = BAUM[S.baum].b[st.jahr], e = geholt.get(S.baum + "-" + st.jahr); if (!e?.img) return; const q = S.k / B[4]; c.save(); c.imageSmoothingQuality = "high"; c.drawImage(e.img, S.x - B[2] * q, S.y - B[3] * q, B[0] * q, B[1] * q); c.restore();
   /* hinter Datum und Knöpfen oben wird das Laub lichter, damit man sie gut lesen kann */
-  const hell = (x, y, a, b, t) => { c.save(); c.globalCompositeOperation = "destination-out"; c.translate(x, y); c.scale(1, b / a); const G = c.createRadialGradient(0, 0, 0, 0, 0, a); G.addColorStop(0, `rgba(0,0,0,${t})`); G.addColorStop(.55, `rgba(0,0,0,${t * .8})`); G.addColorStop(1, "rgba(0,0,0,0)"); c.fillStyle = G; c.fillRect(-a, -a, a * 2, a * 2); c.restore(); }; if (st.held) hell(st.breit * .5, 94, 150, 62, .62); else if (st.breit > 700) hell(st.breit - 77, 26, 110, 56, .5);
+  const hell = (x, y, a, b, t) => { c.save(); c.globalCompositeOperation = "destination-out"; c.translate(x, y); c.scale(1, b / a); const G = c.createRadialGradient(0, 0, 0, 0, 0, a); G.addColorStop(0, `rgba(0,0,0,${t})`); G.addColorStop(.55, `rgba(0,0,0,${t * .8})`); G.addColorStop(1, "rgba(0,0,0,0)"); c.fillStyle = G; c.fillRect(-a, -a, a * 2, a * 2); c.restore(); }; if (st.held) hell(st.breit * .5, 94, 190, 64, .8); else if (st.breit > 700) { hell(st.breit - 77, 26, 110, 56, .5); hell(st.breit * .5, st.hoch * .272, 330, 84, .85); }
   for (const l of S.L) loch(c, l.x, l.y, l.w, l.hh, { ...l, baum: S.baum });
   /* frische Späne am Fuß */
   if (S.phase === "bauen" && !st.held) { const r = wurf("spaene", S.jetzt.saat), n = 40 + 110 * S.q; for (let i = 0; i < n; i++) { const X = S.x + (r() + r() - 1.25) * S.k * .55, Y = Math.min(st.hoch - 2, S.y - S.k * .06 + r() * S.k * .14); c.save(); c.translate(X, Y); c.rotate(r() * 3); c.fillStyle = css(mix([232, 202, 154], [180, 146, 100], r())); c.fillRect(0, 0, S.k * (.012 + .02 * r()), S.k * .008); c.restore(); } }
@@ -87,7 +87,7 @@ function male(c, st) {
 /* Welche Art hat den Baum gerade für sich? */
 const besitzer = st => { const S = lage(st); return /frei|schlafen/.test(S.phase) ? null : S.id; };
 /* Freie Plätze am Stamm für andere Gäste, ein Stück unter den Löchern */
-function plaetze(st) { const S = lage(st); if (besitzer(st)) return []; const m = 1.2 * S.k / 100; return (st.held ? [1.72, 2.74] : [1.40, 1.68, 2.76]).map(h => ({ art: "k", m: () => m, p: () => ({ x: S.rand(h) + 1, y: S.y - h * S.k }) })); }
+function plaetze(st) { const S = lage(st); if (besitzer(st)) return []; const m = 1.2 * S.k / 100; return (st.held ? [1.72, 2.60] : [1.40, 1.68, 2.60]).map(h => ({ art: "k", m: () => m, p: () => ({ x: S.rand(h) + 1, y: S.y - h * S.k }) })); }
 function besuch(W, st, r, ms, dauer) {
   const S = lage(st), z = S.jetzt, A = ART[S.id], d = new Date(ms), ph = W.phase(ms); if (!z || !W.da(S.id) || ph === 4) return null;   // ph: 0 früh, 1 und 2 am Tag, 3 abends, 4 nachts
   const s = A.cm * S.c / W.laenge(S.id), gr = A.cm / 23, M = [], alt = f => { const m = W.vogel(S.id, f, d, S.id, r()); if (m) { m.nur = "k"; m.re = true; } return m; }, G = { x: z.x, y: z.y, w: z.w, h: z.hh };
@@ -95,7 +95,7 @@ function besuch(W, st, r, ms, dauer) {
   const paar = r() < .5 ? ["m", "w"] : ["w", "m"], pech = L => L[Math.floor(r() * L.length)];
   /* Kopf im Loch: a 0 drinnen, 1 weit draußen. ox, oy Versatz für Geschwister, g Größe */
   const kopf = (k, a, ox = 0, oy = 0, g = 1) => ({ x: z.x + (misch(.95, A.cm > 40 ? -.26 : -.42, a) + ox) * z.w - k[0] * S.c * g, y: z.y + (.02 + oy) * z.hh + k[1] * S.c * g });
-  const kommen = (m, Q = P) => { m.re = true; const o = Q.p(); W.flug(m, { x: -70 + r() * st.breit * .4, y: o.y - 20 - r() * 90 }, Q.p, { s0: s * .85, s1: s, an: true, zuMitte: true, hoch: 12 }); W.falte(m, false, W.amPlatz(m, Q)); };
+  const kommen = (m, Q = P) => { m.re = true; const o = Q.p(); W.flug(m, { x: -70, y: Math.max(40, o.y - 40 - r() * 150) }, Q.p, { s0: s * .85, s1: s, an: true, zuMitte: true, hoch: 12 }); W.falte(m, false, W.amPlatz(m, Q)); };
   const gehen = (m, Q = P) => { W.falte(m, true, W.amPlatz(m, Q)); const o = Q.p(); W.flug(m, Q.p, { x: -80, y: Math.max(30, o.y - 60 - r() * 150) }, { s0: s, s1: s * .8, ab: true, vonMitte: true }); };
   const bleibe = (m, L, D, Q = P) => { L.push([D - .2, "s0"]); const p = W.posen(m, L.sort((a, b) => a[0] - b[0]), .8); W.stueck(m, D, u => ({ ...Q.p(), ...p(u, true), re: true, s, sitzt: true })); };
   const warte = (m, D) => W.stueck(m, D, () => null);

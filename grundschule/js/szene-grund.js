@@ -281,7 +281,7 @@ const FARBE = /*FARBE*/{
     fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#90af67","#627c50"]],
     sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#7c9d59","#577348"]],
     herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#a89659","#706e48"]],
-    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#eef3f9","#d9e3ee"]],
+    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#dce0d8","#d8ddd6"]],
   },
   wiese: {
     fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#7f9c5d","#61784f"],["#b1c289","#95ae6d"]],
@@ -296,10 +296,10 @@ const FARBE = /*FARBE*/{
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
   wald: {
-    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#6f8a55","#4f6545"],["#9fa772","#94b16d"],["#76834d","#5f7a52"]],
-    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#52714a","#38503a"],["#99a26c","#8ba665"],["#687948","#577248"]],
-    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#9a7238","#5d4a32"],["#af9f6a","#b19e63"],["#7f6f45","#747149"]],
-    winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#7d8d95","#6f8096"],["#e2e9ee","#e5ebef"],["#eef3f9","#d9e3ee"]],
+    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#5a7046","#4c5e43"],["#9fa771","#8ea967"],["#778c4f","#617850"]],
+    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#405739","#36493a"],["#98a16b","#89a061"],["#657f47","#597048"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#6e5830","#544a34"],["#af9f69","#a99a5f"],["#847544","#737048"]],
+    winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#868d84","#77817a"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
@@ -313,7 +313,7 @@ const FLAECHEN = {
   wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
-      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }]; },
+      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
@@ -345,6 +345,12 @@ function meerFlaeche(c) {
 function duenenZug() {
   const K = kueste, kamm = [], fuss = []; for (let l = 1500; l > 14; l *= .96) { const p = K.ort(46, l, K.hoeheB(46, l)), q = K.ort(21, l, 0); if (p.z > 3 && p.x < breit * 3) kamm.push([p.x, p.y]); if (q.z > 3 && q.x < breit * 3) fuss.push([q.x, q.y]); }
   return [...kamm, ...fuss.reverse()];
+}
+/* Stamm des Spechtbaums im Wald, Ort und Maß wie lage() in szene-hoehle.js: [Höhe, links, rechts] in Metern */
+const STAMM = { fruehling: ["#7e826c", "#7e826c"], sommer: ["#7e826c", "#7e826c"], herbst: ["#80846d", "#80846d"], winter: ["#70735c", "#7f836b"] };
+function spechtstamm(st) {
+  const k = st.held ? 120 : Math.max(190 * Math.min(1.35, st.s), st.hoch / 4.7), y = st.hoch + (st.held ? 1.08 : -.10) * k, x = st.breit - (st.held ? .40 : .54) * k, U = [[-.15, -.98, .95], [0, -.88, .86], [.1, -.69, .67], [.3, -.49, .48], [.6, -.38, .37], [1, -.34, .33], [1.6, -.32, .29], [2.2, -.33, .26], [2.8, -.40, .27], [3.1, -.40, .30], [3.5, -.45, .21], [4, -.37, .18], [5, -.39, .13], [6.5, -.37, .10]];
+  return [...U.map(u => [x + u[1] * k, y - u[0] * k]), ...U.reverse().map(u => [x + u[2] * k, y - u[0] * k])];
 }
 /* Umriss und Lage des Farbverlaufs einer Fläche */
 function verlauf(e) {
