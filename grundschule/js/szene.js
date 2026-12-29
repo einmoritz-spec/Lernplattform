@@ -164,6 +164,12 @@ let mb, mk = ""; const mondBild = (d, spuk) => { const k = Math.floor(d / 36e5) 
 /* Großer Wagen, Lage der Sterne nach ihren Himmelskoordinaten */
 const WAGEN = [[-11.7, 6.7], [-8.4, 1.1], [-4.2, 0], [1.2, -1], [4.2, 2.3], [11.5, -.4], [11.2, -5.75]];
 let wagenAn = 0;
+/* Der Mond steht nie hinter Datum oder Suche, sonst rückt er darüber */
+function mondFrei(x, y, r) {
+  const o = $(".st-ohne .st-kw")?.getBoundingClientRect(), u = $(".st-ohne .st-such")?.getBoundingClientRect(), t = $(".st-ohne h1")?.getBoundingClientRect(); if (!o || !u || !t) return [x, y]; const w = st.held ? scrollY : 0, a = r + 8;
+  if (y < o.top + w - a || y > u.bottom + w + a || x < Math.min(u.left, st.held ? 0 : u.left) - a || x > u.right + (st.held ? 99 : a)) return [x, y];
+  return [st.held ? klemm(x, 104, breit - 124) : x, Math.max(r + 4, o.top + w - r - (st.held ? 8 : 26))];
+}
 function gestirne() {
   masse(ge, breit * dpr, hoch * dpr); const c = ge.getContext("2d"), { h, g, d, handy } = st; c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, breit, hoch); st.wagen = null; st.funkel = []; if (!st.zeit) return;
   const sicht = h.nacht ** 1.4;
@@ -176,7 +182,7 @@ function gestirne() {
     c.globalAlpha = 1;
   }
   if (g.sonne && !st.dunkel) { const t = h.tief, r = (handy ? 11 : 15) + (handy ? 8 : 13) * t, warm = mix([255, 255, 252], [255, 226, 176], t), G = c.createRadialGradient(g.x, g.y, 0, g.x, g.y, r * 7); G.addColorStop(0, css(warm, 1)); G.addColorStop(.12, css(warm, 1)); G.addColorStop(.155, css(warm, .55)); G.addColorStop(.4, css(warm, .16)); G.addColorStop(1, css(warm, 0)); c.fillStyle = G; c.fillRect(g.x - r * 7, g.y - r * 7, r * 14, r * 14); }
-  else if (!g.sonne) { const spuk = st.feste.includes("halloween"), r = spuk ? (handy ? 24 : 58) : handy ? 17 : 24, x = spuk ? breit * (handy ? .915 : .86) : g.x, y = spuk ? hoch * (handy ? .475 : .3) : g.y; c.globalAlpha = klemm(.5 + h.nacht); c.drawImage(mondBild(d, spuk), x - r, y - r, r * 2, r * 2); c.globalAlpha = 1;
+  else if (!g.sonne) { const spuk = st.feste.includes("halloween"), r = spuk ? (handy ? 24 : 58) : handy ? 17 : 24, [x, y] = spuk ? [breit * (handy ? .915 : .86), hoch * (handy ? .475 : .3)] : mondFrei(g.x, g.y, r); c.globalAlpha = klemm(.5 + h.nacht); c.drawImage(mondBild(d, spuk), x - r, y - r, r * 2, r * 2); c.globalAlpha = 1;
     if (spuk) { const G = c.createRadialGradient(x, y, r * .9, x, y, r * 5); G.addColorStop(0, "rgba(255,190,120,.20)"); G.addColorStop(1, "rgba(255,190,120,0)"); c.fillStyle = G; c.fillRect(x - r * 5, y - r * 5, r * 10, r * 10); } st.mondOrt = { x, y, r }; }
 }
 
