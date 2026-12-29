@@ -5,7 +5,7 @@ import sys,re,html,urllib.request,urllib.parse,time,os,fcntl
 from PIL import Image
 import io
 kat=sys.argv[1]; n=int(sys.argv[2]) if len(sys.argv)>2 else 6; ziel=sys.argv[3] if len(sys.argv)>3 else '/tmp/ref'
-os.makedirs(ziel,exist_ok=True); UA={'User-Agent':'GrundschulLernplattform/1.0 (https://einmoritz-spec.github.io/)'}
+os.makedirs(ziel,exist_ok=True); UA={'User-Agent':'Vergleichsbilder/1.0'}
 def hol(u):
     with open('/tmp/ref.lock','w') as f:
         fcntl.flock(f,fcntl.LOCK_EX)

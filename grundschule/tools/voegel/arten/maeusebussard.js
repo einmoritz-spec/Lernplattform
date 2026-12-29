@@ -1,40 +1,47 @@
-/* Mäusebussard. 54 cm, Spannweite 122 cm */
+/* Mäusebussard. 54 cm, Spannweite 122 cm. Kompakt, kurzer dicker Hals, runder Kopf; im Segeln breite Flügel, kurzer runder Fächerschwanz, helles Brustband, dunkler Bugfleck */
+/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
+if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("maeusebussard", {
   name: "Mäusebussard", latein: "Buteo buteo", laenge: 54, groesse: 70, kreist: true,
-  kette: [[-11, 13, 2.2, 1], [-7.5, 15.5, 4.6, 1], [-2.5, 20, 6.6, 1], [2.2, 26, 7.2, 1], [5, 32.5, 6.0, 1], [6.4, 38, 4.4, .98], [7.4, 41.6, 3.9, .92]],
+  steil: true, haken: true,
+  kette: [[-9.4, 6.6, 2.6, 1], [-7, 10, 5.4, 1], [-3, 15, 7.6, 1.03], [.6, 20.8, 8.0, 1.05], [3.2, 26.4, 6.9, 1.04], [5, 30.8, 5.2, 1], [6.4, 33.9, 4.1, .95]],
   halsAb: 4.2, kopfAb: 5.3,
-  plus: [[9.4, 41.6, 0, 3.0, 2.7, 2.4, 1.5]],
-  schnabel: { ort: [1.10, .02], winkel: -6, laenge: 3.0, bogen: -.05, form: [[0, 1.25, -.75, .95, -.35], [.3, 1.2, -.75, .85, -.4], [.55, .95, -.7, .6, -.4], [.8, .35, -.62, .35, -.45], [.94, -.55, -1.15, .16, -.62], [1, -1.35, -1.5, .06, -1.4]], farbe: (t, h, z, ob) => t < .34 ? "#e8c32e" : M("#69727a", "#1c1e21", weich(.4, .8, t)) },
-  auge: { ort: [.62, .26], r: .19, farbe: "#6b4620", pupille: .45 },
-  bein: { ort: [-.5, 13, 2.6], lauf: 7, dicke: .55, zehe: 3.6, farbe: "#e6bd35", hose: 2.3, hoseFarbe: "#8a6748", fuss: [2.2, 0], neig: 12 },
-  feder: { kopf: 1.1, rumpf: 3.0 },
+  plus: [[8.4, 33.6, 0, 2.7, 2.5, 2.3, 1.6], [8.9, 35.6, 1.9, 1.7, .55, .8, .9]],
+  schnabel: { ort: [1.06, -.10], winkel: -10, laenge: 2.7, unter: .78, form: [[0, 1.15, -.75, .95, -.3], [.3, 1.1, -.75, .82, -.36], [.6, .72, -.7, .56, -.46], [.8, .1, -.66, .36, -.66], [.93, -.6, -1.15, .17, -1.15], [1, -1.25, -1.45, .05, -1.45]], farbe: (t) => t < .36 ? "#d9b22e" : M("#6d757c", "#1b1d20", weich(.36, .75, t)) },
+  auge: { ort: [.56, .17], r: .2, farbe: "#7a5228", pupille: .3 },
+  bein: { ort: [-1, 10.5, 3.2], lauf: 2.4, dicke: .6, zehe: 3.6, farbe: "#d9b033", hose: 3.9, hoseFarbe: q => ({ c: M("#7d5f45", "#6a4d37", q), muster: ["#4d3626", 2, 2] }), fuss: [1.6, 0], neig: 10 },
+  feder: { kopf: 1.05, rumpf: 2.7 },
   farbe(p) {
-    const { x, y, v, kx, ky, kopf, w, s } = p;
-    if (s > .72) return { c: M("#6a4b33", "#87664a", w), muster: ["#3f2b1d", 1, .22] };
-    if (v > .3) return { c: M("#5b3f2b", "#6d4e37", w), saum: ["#8b6a4e", .12] };
-    if (y > 27) return { c: M("#6d4e37", "#7d5c42", w), muster: ["#4c3424", 1, .3] };
-    if (y > 22.5) return { c: M("#d9c7a8", "#b8997a", w), muster: ["#7d5a3e", 4, .3] };
-    return { c: M("#c9b394", "#ab8c6c", w), muster: ["#6d4c34", 2, 2.2] };
+    const { x, y, v, kx, ky, kopf, w, s, r } = p;
+    if (s > .78) { if (ky < -.35 && kx > .1) return { c: M("#8d7258", "#a28a6e", w), muster: ["#5b412e", 1, .2] }; return { c: M("#644733", "#7c5d45", w), muster: ["#3f2b1d", 1, .2], b: .4 }; }
+    if (v > .3) return x < -7.2 && y < 11.6 ? { c: "#8a6e55", saum: ["#c0a88a", .12] } : { c: M("#553b29", "#674a35", w), saum: ["#8b6a4e", .12] };
+    const h = y + 6.4 + (r - .5) * 5;
+    if (h > 29) return { c: M("#5f4431", "#73543d", w), muster: ["#442e20", 1, .28], saum: ["#8a6c52", .1], b: .4 };
+    if (h > 24) return { c: M("#d3c1a3", "#bca486", w), muster: ["#75543a", 4, .26], b: .42 };
+    if (s < .2 && v < 0) return { c: "#d5c5aa", muster: ["#8a6a4e", 2, 1.4] };
+    return { c: M("#cbb797", "#b39678", w), muster: ["#694a34", 2, 2.4], b: .42 };
   },
   schwinge(g, i, n, seite) {
     if (seite === "u") switch (g) {
-      case "HS": return { c: (t) => t > (i < 5 ? .55 : .86) ? "#2f2824" : "#ece4d6", muster: ["#8d7a68", 2, 6] };
-      case "AS": return { c: (t) => t > .86 ? "#3d332c" : "#d9cdbb", muster: ["#8d7a68", 2, 6] };
-      case "ST": return { c: (t) => t > .9 ? "#5b4a3c" : "#d6c6ae", muster: ["#94806a", 2, 9] };
-      case "UG": return { c: "#b9a084", muster: ["#7b5d44", 3, .6] };
-      default: return { c: M("#7a5a40", "#5f4330", i % 3 / 3), saum: ["#a98a6a", .14] };
+      case "HS": return { c: (t) => t > (i < 5 ? .60 : .87) ? "#2b2522" : M("#efe8dc", "#d9cebd", Math.max(0, i - 4) / 5), muster: i < 5 ? null : ["#bdae9c", 2, 5] };
+      case "AS": return { c: (t) => t > .87 ? "#372d27" : "#d8ccba", muster: ["#a08d79", 2, 6.5] };
+      case "ST": return { c: (t) => t > .90 ? "#5b4a3c" : "#d9cab3", muster: ["#94806a", 2, 9] };
+      case "UG": return n < 11 ? { c: "#33251c" } : { c: "#c3ad90", muster: ["#7b5d44", 2, 3] };
+      case "UM": if (n < 11) return { c: "#3a2a20" };
+      default: return { c: M("#8a694c", "#6d4f39", i % 3 / 3), saum: ["#b59676", .16] };
     }
     switch (g) {
-      case "HS": return { c: (t) => t > .5 ? "#2b211b" : "#4b392c", muster: ["#33271f", 2, 6] };
-      case "AS": return { c: "#574232", muster: ["#3a2b20", 2, 6] };
-      case "ST": return { c: "#7d624b", muster: ["#4b382a", 2, 10], saum: ["#a88d72", .05] };
-      default: return { c: M("#5b412e", "#6b4e39", i % 4 / 4), saum: ["#94765a", .10] };
+      case "HS": return { c: (t) => t > .55 ? "#2b211b" : "#4b392c", muster: ["#33271f", 2, 6] };
+      case "AS": return { c: (t) => t > .87 ? "#33261d" : "#574232", muster: ["#3a2b20", 2, 6] };
+      case "ST": return { c: (t) => t > .9 ? "#4b382a" : "#7d624b", muster: ["#4b382a", 2, 10], saum: ["#a88d72", .05] };
+      case "SF": return { c: M("#523827", "#61452f", i % 4 / 4), saum: ["#8e7056", .10], muster: ["#3d2a1d", 1, .12] };
+      default: return { c: M("#5b412e", "#6e513b", i % 4 / 4), saum: ["#9a7c60", .10] };
     }
   },
-  fluegel: { schulter: [7.2, 31], spitze: [-17.5, 5.5], hoehe: 11.5, bogen: .06, schulterfedern: 1, schirm: .66, ende: .2 },
-  offen: { ort: [3.5, 30, 4.5], arm: 25, hand: 12, hs: [21, 27, 30.5, 32, 31, 27.5, 24, 22, 21, 20.5], breite: 2.3, tiefe: 21, nAS: 13, winkel: [16, 84, .85], finger: 5 },
-  schwanz: { ort: [-10.5, 13.5], n: 12, laengen: [22, 22.4, 22.4, 22, 21.4, 20.5], breite: 5, ruhe: 5, winkel: 42 },
-  gleiten: { arm: 10, hand: 4, pfeil: -4, pfeilHand: 6, biegung: .10 },
+  fluegel: { schulter: [5.4, 27], spitze: [-17, -6], hoehe: 11.8, bogen: .05, schulterfedern: 1.1, schirm: .66, ende: .22 },
+  offen: { ort: [6, 27.5, 4.5], arm: 25, hand: 11.5, hs: [21, 26.5, 30, 31, 29.5, 26.5, 24, 22.5, 21.5, 21], breite: 2.6, tiefe: 22.5, nAS: 13, winkel: [14, 84, .85], finger: 5, innen: .95 },
+  schwanz: { ort: [-9, 7], dach: .5, n: 12, laengen: [21, 21.2, 21.2, 20.8, 20, 19], breite: 4.6, ruhe: 5, winkel: 56 },
+  gleiten: { arm: 11, hand: 5, pfeil: -5, pfeilHand: 5, biegung: .10 },
   schlag: { amp: 30, hub: 8, falte: 26 },
-  haltungen: { ruhe: {}, flug: { kette: [[-13, 26], [-9, 26.4], [-3, 27], [3.6, 27.6], [9.5, 28.6], [14, 29.6], [17.4, 30.2]], schwanz: -40, beine: false, faecher: 58 } },
+  haltungen: { ruhe: { greift: true }, flug: { kette: [[-10.5, 26], [-7, 26.4, 5], [-1.5, 26.8, 7.1], [4.4, 27.2, 7.3], [10, 27.8, 6], [14.2, 28.6, 4.3], [17, 29.2]], schwanz: -2, kopf: 0, beine: false, faecher: 50 } },
 });
