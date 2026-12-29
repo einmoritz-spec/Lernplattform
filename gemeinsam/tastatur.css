@@ -60,6 +60,14 @@
 .lpt-v .katex{font-size:1.1em}
 .lpt-m[data-m="mal"] span,.lpt-m[data-m="minus"] span,.lpt-m[data-m="plus"] span{font-size:1.25em}
 
+/* Eigene Ebenen der Fächer (Bildschirmtastatur.belege): gleich breite Spalten, kleine Zahl in der Ecke, Zusatzreihe über Buchstaben */
+.lpt-raster{display:grid;grid-template-columns:repeat(var(--lpt-n),minmax(0,1fr))}
+.lpt-t small{position:absolute;top:3px;left:5px;font-size:9.5px;line-height:1;opacity:.62;pointer-events:none}
+.lpt-m sub,.lpt-m sup{font-size:.68em;line-height:0}
+.lpt-wechsel{font-size:max(12px,calc(var(--lpt-fs) * .66))}
+.lpt-wechsel svg{pointer-events:none}
+.lpt-zeile .lpt-x{flex:1 1 0}
+
 /* Sprungleiste (nur bei mehreren Feldern) und Griff (schmale Fassung) */
 .lpt-leiste{display:flex;align-items:center;gap:2px;height:34px;margin:-1px 0 6px}
 .lpt-lk{height:34px;min-width:48px;display:flex;align-items:center;justify-content:center;border-radius:8px;color:var(--lpt-fn-tinte);cursor:pointer}

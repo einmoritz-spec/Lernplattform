@@ -27,7 +27,7 @@ export function aufgabeZeigen(el, roh, arten, { kopf = '', knopf = 'Weiter', nac
   const zeig = (kl, html) => { rueck.className = `ue-rueck ${kl}`; rueck.innerHTML = html; rueck.hidden = false; };
   const ende = (ok, text) => {
     phase = 'fertig'; u.sperre(); el.querySelectorAll('[data-u="tipp"],[data-u="loesung"]').forEach((k) => k.remove());
-    zeig(ok ? 'richtig' : 'gezeigt', `<b>${text}</b>${loesungsweg(a)}`);
+    zeig(ok ? 'richtig' : 'gezeigt', `<b>${!ok && !loesungsweg(a) ? 'Das ist die Lösung.' : text}</b>${loesungsweg(a)}`);
     haupt.disabled = false; haupt.innerHTML = `${knopf}${icon('pfeil')}`; if (klein) haupt.hidden = true; else haupt.focus({ preventScroll: true });
     if (!klein) rueck.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     ergebnis = ok && versuche === 1 && !hilfe; if (klein) nach?.(ergebnis);

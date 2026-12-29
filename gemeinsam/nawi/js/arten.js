@@ -1,8 +1,9 @@
 // Übungsarten. Jede Art: { baue(el, a, melde) → { bereit(), pruefe() → { ok, hinweis?, halb? }, zeige(), sperre() }, druck(a), loesung(a) }
 //   melde() rufen, sobald sich die Eingabe ändert (schaltet „Prüfen“ frei). zeige() trägt die richtige Lösung ein.
 //   Eigene Arten eines Fachs: fach.arten = { name: { … } }, gleicher Aufbau.
-import { $, $$, txt, esc, de, lies, mische, icon } from './kern.js';
+import { $, $$, txt, esc, de, mische, icon } from './kern.js';
 import { bildHtml } from './bild.js';
+import { rechne, zahlOderRechnung, istRechnung, ergebnis, schoen } from './rechnen.js';
 
 const reihe = (a) => (a.fest ? a._opt || [...a.richtig, ...a.falsch] : a._opt ||= mische([...a.richtig, ...a.falsch]));
 const liste = (x) => (Array.isArray(x) ? x : [x]);
@@ -37,15 +38,19 @@ const nah = (x, w, tol) => (w === 0 ? Math.abs(x) <= tol : Math.abs(x - w) <= Ma
 const zahl = {
   baue(el, a, melde) {
     const tol = a.tol ?? 0.02;
-    el.innerHTML = `${gegeben(a)}<div class="ue-zahl">${a.sym ? `<label for="ueZahl">${txt(`$${a.sym} =$`)}</label>` : ''}<input id="ueZahl" type="text" inputmode="decimal" autocomplete="off" data-tastatur="ziffern" aria-label="Ergebnis"${a.sym ? '' : ' placeholder="Ergebnis"'}>${a.einheiten ? `<select aria-label="Einheit"><option value="">Einheit</option>${a.einheiten.map((e) => `<option>${esc(e)}</option>`).join('')}</select>` : a.einheit ? `<span>${txt(a.einheit)}</span>` : ''}</div>`;
-    const f = $('input', el), s = $('select', el);
-    f.oninput = () => { f.classList.remove('falsch'); melde(); }; if (s) s.onchange = () => { s.classList.remove('falsch'); melde(); };
+    el.innerHTML = `${gegeben(a)}<div class="ue-zahl">${a.sym ? `<label for="ueZahl">${txt(`$${a.sym} =$`)}</label>` : ''}<input id="ueZahl" type="text" inputmode="decimal" autocomplete="off" data-tastatur="${esc(a.tastatur || 'rechnen')}" aria-label="Ergebnis"${a.sym ? '' : ' placeholder="Ergebnis"'}>${a.einheiten ? `<select aria-label="Einheit"><option value="">Einheit</option>${a.einheiten.map((e) => `<option>${esc(e)}</option>`).join('')}</select>` : a.einheit ? `<span>${txt(a.einheit)}</span>` : ''}<output class="ue-rechnung" aria-live="polite"></output></div>`;
+    const f = $('input', el), s = $('select', el), aus = $('.ue-rechnung', el);
+    const zwischen = () => { const x = istRechnung(f.value) ? rechne(f.value) : NaN; aus.textContent = Number.isNaN(x) ? '' : `= ${ergebnis(x)}`; };
+    f.oninput = (e) => {
+      if (!e?.isComposing) { const n = schoen(f.value); if (n !== f.value) { const p = schoen(f.value.slice(0, f.selectionStart)).length; f.value = n; f.setSelectionRange(p, p); } }
+      f.classList.remove('falsch'); zwischen(); melde();
+    }; if (s) s.onchange = () => { s.classList.remove('falsch'); melde(); };
     return {
       feld: f,
       bereit: () => f.value.trim() !== '' && (!s || s.value !== ''),
       pruefe() {
-        const x = lies(f.value);
-        if (Number.isNaN(x)) { f.classList.add('falsch'); return { ok: false, unlesbar: true, hinweis: 'Gib nur eine Zahl ein, zum Beispiel 12,5.' }; }
+        const x = zahlOderRechnung(f.value);
+        if (Number.isNaN(x)) { f.classList.add('falsch'); return { ok: false, unlesbar: true, hinweis: 'Das lässt sich nicht lesen. Gib eine Zahl wie 12,5 oder eine Rechnung wie 12,5 : 4 ein.' }; }
         const zOk = nah(x, a.wert, tol), eOk = !s || s.value === a.einheit;
         f.classList.toggle('falsch', !zOk); s?.classList.toggle('falsch', !eOk);
         if (zOk && eOk) return { ok: true };
@@ -54,7 +59,7 @@ const zahl = {
         const zehner = a.wert && x / a.wert > 0 ? Math.log10(x / a.wert) : NaN;
         return { ok: false, hinweis: falle?.hinweis || (Math.abs(zehner - Math.round(zehner)) < 0.006 && Math.abs(zehner) > 0.5 ? 'Die Ziffern stimmen, aber das Komma sitzt falsch. Prüfe die Umrechnung der Einheiten.' : '') };
       },
-      zeige() { f.value = de(a.wert, a.st ?? (Math.abs(a.wert) < 1 ? 4 : 2)); f.classList.remove('falsch'); if (s) { s.value = a.einheit; s.classList.remove('falsch'); } },
+      zeige() { f.value = de(a.wert, a.st ?? (Math.abs(a.wert) < 1 ? 4 : 2)); aus.textContent = ''; f.classList.remove('falsch'); if (s) { s.value = a.einheit; s.classList.remove('falsch'); } },
       sperre() { f.disabled = true; if (s) s.disabled = true; },
     };
   },
