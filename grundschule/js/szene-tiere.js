@@ -238,6 +238,8 @@ function bild(c, dt, t, s, B) {
 const anzahl = ms => { if (!an() || !IDX) return 0; const z = ms => { let s = 0; for (const k of kanaele()) s += Math.min(2, auftritt(k, Math.floor((ms / 1000 - versatz(k)) / DAUER)).M.length); return s; }; return Math.max(z(ms), z(ms + DAUER * 1000 - 10000)); };
 /* erst wenn das feststeht, dürfen die Vögel geplant werden (oder die Säugetiere fehlen ganz) */
 const bereit = () => !an() || !!IDX || fehlt;
+/* Alle Bilder da, die gerade gebraucht werden? (szene.js blendet erst dann ein) */
+const geladen = () => !an() || fehlt || !!IDX && zuletzt > 0 && [...blaetter.values()].every(b => b.da);
 
 /* ---------- Sammlung ---------- */
 function treffer(x, y, r = 8) {
@@ -264,5 +266,5 @@ function belegt(von, bis) {
   for (const k of kanaele()) for (let n = Math.floor((von / 1000 - versatz(k)) / DAUER) - 1; (n * DAUER + versatz(k)) * 1000 < bis; n++) { const b = auftritt(k, n); for (const m of b.M) if (m.wo === "wasser" || m.wo === "strand") for (let t = Math.ceil(Math.max(von, b.ms) / TAKT) * TAKT; t < Math.min(bis, b.ms + 13e5); t += TAKT) { const z = abschnitt(m, (t - b.ms) / 1000); if (!z) continue; const w = m.I.w * proCm(m, z.y) * .5, h = (m.wo === "strand" ? 13 : 8) * st.s, v = z.tide ? tideWeg(t, z.x) * z.tide : 0, q = { x0: z.x - w, x1: z.x + w, y0: z.y + Math.min(0, v) - h, y1: z.y + Math.max(0, v) + h }; if (L.has(t)) L.get(t).push(q); else L.set(t, [q]); } }
   return L;
 }
-return { ART, bauen, bild, stoert, belegt, weg: () => { st = null; sicht = []; }, anzahl, bereit, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
+return { ART, bauen, bild, stoert, belegt, weg: () => { st = null; sicht = []; }, anzahl, bereit, geladen, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
 })();

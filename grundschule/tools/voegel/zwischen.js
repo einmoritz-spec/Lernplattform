@@ -1,5 +1,5 @@
 /* Zwischenbilder: biegt das Modell von einer Haltung in die andere, statt zwei Bilder zu überblenden */
-const Z_ZAHL = ["gier", "nick", "roll", "schnabel", "kopf", "schwanz", "haube"], z_mix = (a, b, t) => a + (b - a) * t;
+const Z_ZAHL = ["gier", "nick", "roll", "schnabel", "kopf", "schwanz", "haube", "plustern"], z_mix = (a, b, t) => a + (b - a) * t;
 /* Mittellinie über Winkel und Längen mischen: Ein Hals, der sich beugt, bleibt gleich lang */
 function mischKette(a, A, B, t) {
   const voll = K => a.kette.map((p, i) => [K?.[i]?.[0] ?? p[0], K?.[i]?.[1] ?? p[1], K?.[i]?.[2] ?? p[2]]), P = voll(A), Q = voll(B), R = [P[0].map((v, k) => z_mix(v, Q[0][k], t))]; let dreh = 0;
