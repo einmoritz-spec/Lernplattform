@@ -43,6 +43,7 @@ Vorlage ist der Waschbär. Anders als die Vögel aus Federn: ein geschlossener K
 - Kopf: `kopfgross` vergrößert den ganzen Kopf. `ohr.keins`, `ohr.fein`, `ohr.spitz`. `auge.richt`, `auge.pupille`, `auge.rund`. `maul.linie`, `nasenfarbe`, `nasenweich`.
 - `horn`: Pfade aus Punkten und Radien für Geweih und Gehörn, `spitze` färbt die Enden (`stange()` in `rehbock.js`).
 - Sehr kurzes, glattes Fell: Haarlänge unter `haarab` lassen, dann zeichnet die Haut die feinen Haare. `ohnefell` für Robben, `glanz` nur für nasses oder glattes Robbenfell. `fein.netz: [Rumpf, Kopf, Gesicht]` macht Flecken schärfer.
+- Stacheln: gibt `fell()` an einer Stelle `stachel: 1` zurück, steht dort ein Büschel dicker, spitzer Stacheln statt Haare. `a` ist das dunkle Band, `b` die helle Spitze, `l` die Länge, `d` der Abstand. Sie stellen sich mit `straub` auf (`igel`).
 - `teile`: weitere Ellipsoide `e` und Zapfen `z`, etwa Keulen, Sprunggelenk, Kieferwinkel.
 
 ## Was sich bewährt hat
