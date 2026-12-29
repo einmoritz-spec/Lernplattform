@@ -32,6 +32,9 @@ Nach Stationen statt nach Dateien, weil man mit einer Frage kommt („Was muss i
 - Der Fahrplan gilt für zwölf Monate, denn nur dafür gibt es eine Terminkette. Für 18 Monate liegt keine Unterlage vor.
 - Bewerbungsfristen 2026 stammen aus den Folien der Infoveranstaltung und sind als Anhaltspunkt gekennzeichnet; neue Termine stehen beim Ministerium.
 - Eigene Angaben (Termine, Häkchen, Notizen) liegen nur im Browser unter `gsp.ref` und gehen mit Sichern & Laden mit.
+- Gestaltung (29. Dez. 2026, von Moritz als Entwurf ausgesucht): je Station ein Bild (`bilder/themen/referendariat/`, gezeichnet in `tools/themenbilder/referendariat.py`)
+  und eine Farbe (`FARBE` in `js/referendariat.js`, im CSS `.rf-f`). Karten in vier Gruppen (`GRUPPEN`), dieselben Farben im Fahrplan, Bildkopf auf den Unterseiten.
+  „Jetzt dran“ steht am ersten offenen Schritt, sobald etwas abgehakt ist. Was regelmäßig wiederkehrt (`immer`), zählt beim Stand nicht mit.
 - Test: `node tools/test/referendariat_test.js`.
 
 ## Erkenntnisse für die Planung (Studienseminar Erfurt)
