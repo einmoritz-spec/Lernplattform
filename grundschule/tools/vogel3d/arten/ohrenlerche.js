@@ -3,7 +3,7 @@ const GE = [240, 218, 98], SW = [34, 31, 33], W = [242, 239, 232], R = [160, 122
 const strich = (farbe, staerke, abstand, gross) => ({ art: "strich", farbe, staerke, abstand, gross });
 module.exports = {
   id: "ohrenlerche", name: "Ohrenlerche", laenge_cm: 17,
-  gestalt: { rumpf: [1.2, .9, .92], haltung: 17, kopf: .88, hals: [.14, .14], nacken: .42, scheitel: 0, stirn: .04, haube: .14, haubeauf: .45, bein: .95, beindicke: .9, kralle: 2 },
+  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.2, .9, .92], haltung: 17, kopf: .88, hals: [.14, .14], nacken: .42, scheitel: 0, stirn: .04, haube: .14, haubeauf: .45, bein: .95, beindicke: .9, kralle: 2 },
   schwanz: { l: 1.5, b: 1.05, winkel: -47, kerbe: .12 }, fluegel: { l: 1.34, spitz: .15 },
   schnabel: { l: .76, h: 1.15, b: 1, kegel: .34, bogen: .1, oben: [70, 70, 78], unten: [140, 140, 148] },
   auge: { r: .92, iris: [40, 26, 20], ring: [52, 42, 34] }, beinfarbe: [44, 40, 42], krallen: [30, 28, 30],

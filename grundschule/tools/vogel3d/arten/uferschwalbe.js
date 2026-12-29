@@ -2,7 +2,7 @@
 const B = [122, 104, 86], D = [108, 90, 75], W = [240, 237, 230], F = [80, 68, 58], S = [100, 86, 72];
 module.exports = {
   id: "uferschwalbe", name: "Uferschwalbe", laenge_cm: 12.5, feder: .85,
-  gestalt: { rumpf: [1.22, .76, .81], haltung: 6, kopf: .86, hals: [.12, -.12], scheitel: -.22, stirn: -.2, bein: .48, beindicke: .7, nacken: .6 },
+  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.22, .76, .81], haltung: 6, kopf: .86, hals: [.12, -.12], scheitel: -.22, stirn: -.2, bein: .48, beindicke: .7, nacken: .6 },
   schwanz: { l: .98, b: .9, winkel: -45, kerbe: .34 }, fluegel: { l: 1.22, spitz: .55 },
   schnabel: { l: .5, h: .8, b: 1.75, kegel: .1, haken: .05, oben: [34, 28, 26], unten: [60, 48, 40] },
   auge: { r: .92, iris: [34, 24, 20], ring: [52, 42, 36] }, beinfarbe: [66, 52, 46],

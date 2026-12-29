@@ -2,7 +2,7 @@
 const K = [40, 40, 47], KOPF = [38, 39, 47], F = { c: [38, 40, 52], saum: [62, 66, 82], saumbreit: .2, schiller: .12 }, H = { c: [34, 35, 44], schiller: .08 };
 module.exports = {
   id: "rabenkraehe", name: "Rabenkrähe", laenge_cm: 47,
-  gestalt: { rumpf: [1.38, .82, .84], haltung: 20, kopf: .8, hals: [.62, .2], scheitel: -.12, stirn: -.04, bein: 1.05, beindicke: 1.6, borsten: .5, nacken: .3 },
+  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.38, .82, .84], haltung: 20, kopf: .8, hals: [.62, .2], scheitel: -.12, stirn: -.04, bein: 1.05, beindicke: 1.6, borsten: .5, nacken: .3 },
   schwanz: { l: 1.45, b: 1.25, winkel: -50, stufe: .24 }, fluegel: { l: 1.34, spitz: .12, g: 1.12 },
   schnabel: { l: 2.25, h: 3.4, b: 1.9, kegel: .2, bogen: .27, haken: .14, oben: [14, 14, 16], unten: [22, 22, 25] },
   auge: { r: .92, iris: [50, 32, 22], ring: [34, 34, 38] }, beinfarbe: [38, 38, 41],

@@ -2,7 +2,7 @@
 const K = [38, 38, 45], W = [240, 238, 232];
 module.exports = {
   id: "elster", name: "Elster", laenge_cm: 46,
-  gestalt: { rumpf: [1.2, .88, .88], haltung: 20, kopf: .82, hals: [.22, .1], nacken: .5, bein: 1.25, beindicke: 1.2, borsten: .5 },
+  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.2, .88, .88], haltung: 20, kopf: .82, hals: [.22, .1], nacken: .5, bein: 1.25, beindicke: 1.2, borsten: .5 },
   schwanz: { l: 2.75, b: 1.3, winkel: -30, stufe: 2 },
   fluegel: { l: 1.12, g: 1.12 },
   schnabel: { l: 1.35, h: 2.1, b: 1.25, kegel: .2, bogen: .18, haken: .1, oben: [42, 42, 46], unten: [38, 38, 42] },

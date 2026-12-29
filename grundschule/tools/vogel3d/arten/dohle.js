@@ -2,7 +2,7 @@
 const R = require("./rabenkraehe.js"), D = [62, 64, 73], S = [28, 29, 36];
 module.exports = {
   ...R, id: "dohle", name: "Dohle", laenge_cm: 33,
-  gestalt: { ...R.gestalt, rumpf: [1.24, .86, .88], haltung: 23, kopf: .86, hals: [.45, .2], scheitel: .02, stirn: .06, nacken: .4 },
+  gestalt: { ruecken: 1, kehle: .7, ...R.gestalt, rumpf: [1.24, .86, .88], haltung: 23, kopf: .86, hals: [.45, .2], scheitel: .02, stirn: .06, nacken: .4 },
   schwanz: { l: 1.28, b: 1.2, winkel: -50, stufe: .1 }, fluegel: { l: 1.3, spitz: .12, g: 1.08 },
   schnabel: { l: 1.05, h: 2.3, b: 1.55, kegel: .25, bogen: .2, haken: .05, oben: [14, 14, 16], unten: [22, 22, 25] },
   auge: { r: 1.2, iris: [222, 232, 240], ring: [30, 30, 34] },

@@ -2,7 +2,7 @@
 const B = [34, 42, 68], W = [242, 241, 236], F = [54, 48, 46];
 module.exports = {
   id: "mehlschwalbe", name: "Mehlschwalbe", laenge_cm: 14, feder: .85,
-  gestalt: { rumpf: [1.24, .76, .83], haltung: 6, kopf: .86, hals: [.12, -.12], scheitel: -.24, stirn: -.2, bein: .5, beindicke: 1.25, nacken: .6 },
+  gestalt: { ruecken: 1, kehle: .7, rumpf: [1.24, .76, .83], haltung: 6, kopf: .86, hals: [.12, -.12], scheitel: -.24, stirn: -.2, bein: .5, beindicke: 1.25, nacken: .6 },
   schwanz: { l: 1.0, b: .9, winkel: -45, kerbe: .7 }, fluegel: { l: 1.28, spitz: .55 },
   schnabel: { l: .5, h: .8, b: 1.8, kegel: .1, haken: .05, oben: [28, 27, 30], unten: [38, 34, 36] },
   auge: { r: .92, iris: [62, 40, 28], ring: [62, 58, 64] }, beinfarbe: [222, 196, 186], beinfedern: [244, 242, 236],
