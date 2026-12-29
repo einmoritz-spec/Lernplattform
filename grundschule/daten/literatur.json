@@ -58550,12 +58550,12 @@
     "drive": "",
     "pdf": "https://archiv.hbksaar.de/uploads/tx_obj/Drucken_ohne_Presse.pdf",
     "apa": {
-      "org": "Hochschule der Bildenden Künste Saar",
       "url": "https://archiv.hbksaar.de/uploads/tx_obj/Drucken_ohne_Presse.pdf",
       "zusatz": "abgerufen am 29.12.2026",
       "autoren": [
         "Kuhn, A."
-      ]
+      ],
+      "verlag": "Hochschule der Bildenden Künste Saar"
     },
     "web": true
   },
@@ -58573,13 +58573,13 @@
     "drive": "",
     "pdf": "https://kunst.kmst.tu-dortmund.de/storages/kunst-kmst/r/KA_GRAPHIK/HochdruckAnleitung1-19__1_.pdf",
     "apa": {
-      "org": "Technische Universität Dortmund",
       "url": "https://kunst.kmst.tu-dortmund.de/storages/kunst-kmst/r/KA_GRAPHIK/HochdruckAnleitung1-19__1_.pdf",
       "zusatz": "abgerufen am 29.12.2026",
       "autoren": [
         "Flügge, J."
       ],
-      "ohneJahr": true
+      "ohneJahr": true,
+      "verlag": "Technische Universität Dortmund"
     },
     "web": true
   },
@@ -58592,17 +58592,17 @@
     "jahr": "1998",
     "isbn": "",
     "fach": "kunst",
-    "seiten": 2,
+    "seiten": 1,
     "versatz": 0,
     "drive": "",
     "pdf": "https://opus.bibliothek.uni-augsburg.de/opus4/files/45330/Scan_23_45330-CK.pdf",
     "apa": {
-      "org": "Kunst + Unterricht, Heft 223/224",
       "url": "https://opus.bibliothek.uni-augsburg.de/opus4/files/45330/Scan_23_45330-CK.pdf",
-      "zusatz": "S. 22–23, abgerufen am 29.12.2026",
+      "zusatz": "S. 22; abgerufen am 29.12.2026",
       "autoren": [
         "Kirchner, C."
-      ]
+      ],
+      "verlag": "Kunst + Unterricht, Heft 223/224"
     },
     "web": true
   },
@@ -58620,12 +58620,12 @@
     "drive": "",
     "pdf": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Stempeldruck.pdf",
     "apa": {
-      "org": "Horst-Janssen-Museum Oldenburg",
       "url": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Stempeldruck.pdf",
       "zusatz": "abgerufen am 29.12.2026",
       "autoren": [
         "Keppel, L."
-      ]
+      ],
+      "verlag": "Horst-Janssen-Museum Oldenburg"
     },
     "web": true
   },
@@ -58643,12 +58643,12 @@
     "drive": "",
     "pdf": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Monotypie.pdf",
     "apa": {
-      "org": "Horst-Janssen-Museum Oldenburg",
       "url": "https://www.horst-janssen-museum.de/fileadmin/user_upload/PDF/DIY/DIY_Monotypie.pdf",
       "zusatz": "abgerufen am 29.12.2026",
       "autoren": [
         "Feldmann, H."
-      ]
+      ],
+      "verlag": "Horst-Janssen-Museum Oldenburg"
     },
     "web": true
   },
@@ -58687,13 +58687,13 @@
     "drive": "",
     "pdf": "https://www.uni-bielefeld.de/fakultaeten/erziehungswissenschaft/studium-und-lehre/einrichtungen/lernwerkstatt/schuldruckerei/Anleitung-Drucken.pdf",
     "apa": {
-      "org": "Universität Bielefeld, Lernwerkstatt",
       "url": "https://www.uni-bielefeld.de/fakultaeten/erziehungswissenschaft/studium-und-lehre/einrichtungen/lernwerkstatt/schuldruckerei/Anleitung-Drucken.pdf",
       "zusatz": "abgerufen am 29.12.2026",
       "autoren": [
         "Ritter, M."
       ],
-      "ohneJahr": true
+      "ohneJahr": true,
+      "verlag": "Universität Bielefeld, Lernwerkstatt"
     },
     "web": true
   },
@@ -58711,13 +58711,13 @@
     "drive": "",
     "pdf": "https://germanistik.uni-wuppertal.de/fileadmin/germanistik/Personal/Efing/Efing_Drucken_GS.pdf",
     "apa": {
-      "org": "Pädagogische Hochschule Heidelberg",
       "url": "https://germanistik.uni-wuppertal.de/fileadmin/germanistik/Personal/Efing/Efing_Drucken_GS.pdf",
       "zusatz": "abgerufen am 29.12.2026",
       "autoren": [
         "Efing, C."
       ],
-      "ohneJahr": true
+      "ohneJahr": true,
+      "verlag": "Pädagogische Hochschule Heidelberg"
     },
     "web": true
   },

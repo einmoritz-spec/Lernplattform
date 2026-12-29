@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Stempeln, Materialdruck, Moosgummidruck und Monotypie: Druckstöcke bauen, einfärben, mehrmals abdrucken und vergleichen.
 lehrplan: th26-ku-6, th26-ku-g11, th26-ku-18
 bild: kunst/welle.webp
-buch: lpku26 12, 15–16, 21–22 | hbkdruck 4–8, 11–13, 15–21, 25, 28–29 | tudohoch 2–4, 10, 12–15, 18–19 | kirchdruck 22–23 | hjmat 1–5 | hjmono 1–5
+buch: lpku26 12, 15–16, 21–22 | hbkdruck 4–8, 11–13, 15–21, 25, 28–29 | tudohoch 2–4, 10, 12–15, 18–19 | kirchdruck 22 | hjmat 1–5 | hjmono 1–5
 schlagworte: Drucken, Druck, Hochdruck, Tiefdruck, Flachdruck, Siebdruck, Stempel, Stempeln, Materialdruck, Moosgummi, Moosgummidruck, Monotypie, Milchtütendruck, Rollendruck, Druckstock, Walze, Abzug, Auflage, Holzschnitt, Linolschnitt, Hokusai, spiegelverkehrt
 ---
 ## Sachinfo

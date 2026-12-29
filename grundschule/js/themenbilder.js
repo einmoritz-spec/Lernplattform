@@ -29,7 +29,7 @@ const DA = {
   //
   // ---------- Kunst ----------
   //
-  kunst: "drucken",
+  kunst: "bilder-betrachten collage-montage drucken farben-entdecken farben-mischen land-art plastisches-gestalten punkt-linie-muster schattentheater schrift-gestalten",
   //
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //

@@ -122,7 +122,6 @@ const THEMEN = {
   "kunst/zeichnen-hinsehen": "Bleistift",
   "kunst/drucken": "Holzschnitt|Buchdruck",
   "kunst/schrift-gestalten": "Schrift|Alphabet|Hieroglyphen",
-  "kunst/collage-montage": "Mosaik",
   "kunst/plastisches-gestalten": "Bildhauer|Statue",
   "kunst/bauen-architektur": "Architektur",
   "kunst/spielfiguren": "Kasperletheater|Marionette",
