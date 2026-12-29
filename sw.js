@@ -45,15 +45,21 @@ async function alsBereich(req, r) {
     'Content-Type': r.headers.get('Content-Type') || '', 'Content-Range': `bytes ${von}-${bis}/${blob.size}`, 'Content-Length': String(bis - von + 1), 'Accept-Ranges': 'bytes' } });
 }
 
+/* Bei Bildern mit Stempel ältere Stände derselben Datei weglassen */
+async function ersetzen(c, req, r) {
+  const url = new URL(req.url);
+  if (url.search && BILD_ORDNER.test(url.pathname.slice(BASIS_PFAD.length))) for (const alt of await c.keys(req, { ignoreSearch: true })) if (alt.url !== req.url) await c.delete(alt);
+  await c.put(req, r);
+}
 /* Neue Fassung aus dem Netz dort ablegen, wo die Datei schon liegt (Offline-Paket), sonst im allgemeinen Zwischenspeicher */
 async function ablegen(req, r) {
   if (req.headers.has('range') || r.status !== 200) return;
   for (const name of await caches.keys()) {
     if (!name.startsWith('lp-off-') || name === 'lp-off-meta') continue;
     const c = await caches.open(name);
-    if (await c.match(req, { ignoreSearch: true })) { await c.put(req, r); return; }
+    if (await c.match(req, { ignoreSearch: true })) { await ersetzen(c, req, r); return; }
   }
-  await (await caches.open(CACHE)).put(req, r);
+  await ersetzen(await caches.open(CACHE), req, r);
 }
 
 async function netzZuerst(e) {
@@ -76,7 +82,10 @@ async function netzZuerst(e) {
    erst nach der Rückfrage beim Server, eins nach dem anderen. Aufgefrischt wird im Hintergrund, je Bild höchstens einmal in der Stunde. */
 const BILD_ORDNER = /^grundschule\/bilder\/.+\.(svg|webp|png|jpe?g)$/i, geprueft = new Map();
 async function bildZuerst(e) {
-  const da = await ausVorrat(e.request), url = e.request.url;
+  const url = e.request.url;
+  // Adresse mit Stempel (Vogelblätter „kormoran.webp?a1b2c3“): Der Inhalt gehört fest zum Stempel, ein anderer Stand zählt nur ohne Netz
+  if (new URL(url).search) return (await caches.match(e.request)) || netzZuerst(e);
+  const da = await ausVorrat(e.request);
   if (!da) { geprueft.set(url, Date.now()); return netzZuerst(e); }
   if (Date.now() - (geprueft.get(url) || 0) > 36e5) {
     geprueft.set(url, Date.now());
