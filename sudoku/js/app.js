@@ -34,7 +34,7 @@ for (const e of ["fullscreenchange", "webkitfullscreenchange"]) document.addEven
 const dunkelM = matchMedia("(prefers-color-scheme: dark)");
 function aussehen() { const d = E().aussehen === "dunkel" || E().aussehen === "auto" && dunkelM.matches; wurzel.classList.toggle("dunkel", d); leistenFarbe(); }
 /* Statusleiste am Handy: auf der Startseite in der Farbe des Tisches */
-function leistenFarbe() { $('meta[name="theme-color"]').content = getComputedStyle(wurzel).getPropertyValue($("#start").hidden ? "--grund" : "--tisch").trim(); }
+function leistenFarbe() { $('meta[name="theme-color"]').content = getComputedStyle($(".tisch:not([hidden] *)") || wurzel).getPropertyValue($("#start").hidden ? "--grund" : "--leiste").trim(); }
 dunkelM.addEventListener("change", aussehen); aussehen();
 
 /* ---------- Teilen ---------- */
@@ -123,8 +123,9 @@ function blatt(g, heute) {
 }
 function zeichneStart() {
   const n = E().groesse, l = S.laufend()[0], heute = S.tagText(new Date()), g = l || S.tagesRaetsel(heute), d = new Date();
+  const szene = Tisch.wann(); start.classList.toggle("nachts", szene.zeit === "nacht");
   start.innerHTML = `<header class="leiste">${von ? `<a class="kn" href="${von}" aria-label="Zurück zur Lernplattform">${IC.zurueckPfeil}</a>` : ""}<h1 aria-label="Sudoku">${"Sudoku".split("").map(x => `<span>${x}</span>`).join("")}</h1><span class="luft"></span>${vollKnopf()}<button class="kn" data-t="teilen" aria-label="Teilen" title="Teilen">${IC.teilen}</button><button class="kn" data-t="stat" aria-label="Statistik" title="Statistik">${IC.stat}</button><button class="kn" data-t="einst" aria-label="Einstellungen" title="Einstellungen">${IC.regler}</button></header>
-    <section class="tisch" aria-label="Weiter geht es hier">${Tisch.licht}${Tisch.pflanze}${Tisch.keks}${Tisch.tasse}${blatt(g, heute)}${Tisch.stift}</section>
+    ${Tisch.zeichne(szene, blatt(g, heute))}
     <main class="auswahlseite">
       ${g.id === "tag:" + heute ? "" : `<div class="karte tag"><button data-tag="${heute}"><span class="datum"><small>${MONAT[d.getMonth()].slice(0, 3)}</small><b>${d.getDate()}</b></span><span><b>Rätsel des Tages</b><em>${S.tage[heute] ? E().zeit ? `Gelöst in ${uhr(S.tage[heute])}` : "Gelöst" : S.STUFEN[9][S.tagStufe(heute) - 1]}</em></span>${S.tage[heute] ? `<span class="ok">${IC.haken}</span>` : ""}</button><button class="kn" data-t="kal" aria-label="Alle Tage" title="Alle Tage">${IC.kal}</button></div>`}
     <section class="neu" aria-label="Neues Spiel"><div class="seg gross">${[4, 6, 9].map(x => `<button data-n="${x}" aria-pressed="${x === n}">${x} × ${x}</button>`).join("")}</div>
@@ -132,6 +133,10 @@ function zeichneStart() {
         return `<button data-stufe="${i + 1}">${balken(i + 1, S.STUFEN[n].length)}<span><b>${name}</b><em>${S.KANN[n][i]}</em></span>${g?.zug.length ? '<small class="offen">angefangen</small>' : s?.best && E().zeit ? `<small>${uhr(s.best)}</small>` : ""}</button>`; }).join("")}</div>
     </section></main>`;
 }
+/* bleibt die Startseite offen, wandert das Licht mit (und um Mitternacht kommt das neue Tagesrätsel) */
+let gezeichnet = ""; const jetzt = () => { const w = Tisch.wann(); return `${S.tagText(new Date())} ${w.jahr} ${w.zeit}`; };
+const nachUhr = () => { const j = jetzt(); if (j === gezeichnet) return; if (!start.hidden && !document.hidden && !dialog) { gezeichnet = j; zeichneStart(); leistenFarbe(); } };
+gezeichnet = jetzt(); setInterval(nachUhr, 60000); document.addEventListener("visibilitychange", nachUhr);
 start.addEventListener("click", e => {
   /* genau dorthin zurück, wo man herkam (Themenseite, Menü) */
   if (e.target.closest("a") && von && document.referrer.includes(von.slice(2)) && history.length > 1 && !(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); history.back(); return; }
@@ -160,7 +165,7 @@ function beginne(g, ausVerlauf) {
 }
 function verlasse() {
   if (!spiel) return; uhrAus(); const g = spiel; spiel = null; if (!ende && !g.zug.length && !g.id.startsWith("link")) delete S.spiele[g.id];
-  S.sichern(); wachAus(); dialogZu(); feldEl.hidden = true; start.hidden = false; leistenFarbe(); document.title = "Sudoku"; zeichneStart(); scrollTo(0, 0);
+  S.sichern(); wachAus(); dialogZu(); feldEl.hidden = true; start.hidden = false; document.title = "Sudoku"; zeichneStart(); leistenFarbe(); scrollTo(0, 0);
 }
 const zumStart = () => history.state?.spiel ? history.back() : verlasse();
 addEventListener("popstate", () => {
@@ -353,7 +358,7 @@ function vomLink() {
   beginne(g); return true;
 }
 addEventListener("hashchange", () => { if (/^#r=/.test(location.hash)) { if (spiel) verlasse(); vomLink(); } });
-history.scrollRestoration = "manual"; history.replaceState(null, "", location.href); zeichneStart(); vomLink();
+history.scrollRestoration = "manual"; history.replaceState(null, "", location.href); zeichneStart(); leistenFarbe(); vomLink();
 
 /* Offline: Der gemeinsame Service Worker nimmt auf, was geladen wird. Die eigenen Dateien kommen gleich beim ersten Besuch dazu */
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("../sw.js").then(() => navigator.serviceWorker.ready).then(async () => {
