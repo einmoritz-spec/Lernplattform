@@ -53,6 +53,7 @@ html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
 .sm-text h2{margin:0;padding-right:30px;font-size:27px;font-weight:800;line-height:1.2;overflow-wrap:break-word;hyphens:auto}
 .sm-text p{margin:0;font-size:15.5px;font-weight:600;line-height:1.5}
 .sm-text .sm-lat{margin-top:4px;color:var(--grau)}
+.sm-text .sm-wann{margin-top:8px;color:var(--grau)}
 .sm-jahr{display:flex;gap:3px;margin:24px 0 22px}
 .sm-jahr i{flex:1;padding-top:9px;font-style:normal;text-align:center;position:relative}
 .sm-jahr i::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-radius:3px;background:var(--linie)}

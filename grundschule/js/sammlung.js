@@ -2,7 +2,7 @@
    Die Szene meldet je Gruppe eine Quelle an (js/szene-voegel.js, js/szene-pflanzen.js), hier liegen Tippen, Namensschild, Speichern und die Seite:
      Sammlung.quelle("vogel" | "pflanze", { ART, treffer, portraet, getippt })
        ART       { kennung: { n Name, l lateinisch, m [Monate] oder t [von, bis] als Monat.Tag, zeit "tag" | "nacht" | "daemmerung", wo, cm oder h Größe in cm,
-                   f [["m", "Männchen"], ["w", "Weibchen"]] } }. Kennungen nie umbenennen, daran hängt der Fund.
+                   f [["m", "Männchen"], ["w", "Weibchen"]], satz ein Satz zur Art für die Großansicht } }. Kennungen nie umbenennen, daran hängt der Fund.
        treffer(x, y, r)  nächste sichtbare Art im Umkreis r (Fenster) → { id, f, x, y, u, d, vorn } oder null; x, y = Oberkante Mitte, u = Unterkante, d = Abstand (0 = direkt),
                    vorn = sitzt vor einem Knopf oder einer Karte und darf dort angetippt werden
        portraet(leinwand, id, f)  zeichnet die Art eingepasst und durchsichtig, darf ein Promise liefern, geht auch ohne laufende Szene
@@ -133,7 +133,7 @@ window.Sammlung = (() => {
       <div class="sm-bild">${leinwand(art, id, f0)}${A.f?.length > 1 ? `<div class="sm-wahl klein">${A.f.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
       <div class="sm-text"><h2>${esc(A.n)}</h2><p class="sm-lat">${esc(A.l || "")}${A.l && groesse ? " · " : ""}${groesse}</p>
         <div class="sm-jahr" role="img" aria-label="${art === "vogel" ? "Zu sehen" : "Blüht"}: ${spanne(A)}">${MONATE.map((m, i) => `<i class="${s.has(i) ? "an" : ""}${i === h ? " jetzt" : ""}"><span>${m[0]}</span></i>`).join("")}</div>
-        <p>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun"></div></div></div>`;
+        ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun"></div></div></div>`;
     herkunft = woher; document.body.append(el); male($("canvas", el)); $(".sm-zu", el).focus({ preventScroll: true });
     el.addEventListener("click", e => {
       const k = e.target.closest("[data-kleid]"); if (k) { el.querySelectorAll("[data-kleid]").forEach(x => { x.classList.toggle("an", x === k); x.setAttribute("aria-pressed", x === k); }); const c = $("canvas", el); c.dataset.f = k.dataset.kleid; male(c); return; }
