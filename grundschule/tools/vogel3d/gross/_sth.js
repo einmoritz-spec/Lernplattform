@@ -17,26 +17,44 @@ function lage(A, g, i, n) {
   }
   return null;
 }
+/* Unterseite der Schwingen etwas dunkler: angelegt schaut hinten die Innenseite des fernen Flügels hervor und blitzte dort weiß auf */
+const dunkler = c => { const h = parseInt(c.slice(1), 16); return "#" + [16, 8, 0].map(s => Math.round((h >> s & 255) * .78).toString(16).padStart(2, "0")).join(""); };
+const unten = (alt, o) => { const f = c => typeof c === "string" ? dunkler(c) : typeof c === "function" ? (t, q) => f(c(t, q)) : Array.isArray(c) ? c.map(x => x * .78) : c; if (!o) return o; const x = typeof o === "string" ? { c: o } : { ...o }; x.c = f(x.c); if (x.muster) x.muster = [f(x.muster[0]), ...x.muster.slice(1)]; return x; };
 /* fn(u, v, g, i) -> Farbe (oder null = Farbe der Werkstatt); extra: Saum und Muster für alle Federn */
 const fluegel = (alt, fn, extra = {}) => function (g, i, n, seite) {
-  const o0 = alt.schwinge.call(this, g, i, n, seite), z = seite !== "u" && lage(this, g, i, n); if (!z) return o0; const o = o0?.c ? o0 : { c: o0 };
+  const o0 = alt.schwinge.call(this, g, i, n, seite), z = seite !== "u" && lage(this, g, i, n); if (!z) return g === "HS" || g === "AS" ? unten(alt, o0) : o0; const o = o0?.c ? o0 : { c: o0 };
   return { glanz: o.glanz, ...extra, c: (t, q) => fn(mi(z[0], z[2], t), mi(z[1], z[3], t) - q * z[4] / 2, g, i) ?? (typeof o.c === "function" ? o.c(t, q) : o.c) };
 };
 
-/* Spechte: der Schwanz ist steif und stützt am Stamm. Flach gezeichnet war er von der Seite ein Strich, deshalb gewölbt, breiter, etwas kürzer
-   und am Ansatz von Schwanzdecken umschlossen. */
-function specht(alt, kurz = .9) {
-  const s = alt.schwanz, k = alt.kette[0], r = alt.kette[1][2];
+/* Farbe je Stelle: fn(p) liefert eine Farbe oder nichts, dann gilt die Werkstatt */
+const farbe = (alt, fn) => function (p) { const r = fn(p); return r ?? alt.farbe.call(this, p); };
+const gross = (P, m) => P.map(p => [p[0] * m, p[1] * m, p[2] * m, p[3] ?? 1]);
+
+/* flache Mulde im Rumpf unter dem angelegten Flügel. Der Flügel richtet sich nicht nach ihr, deshalb drückt dort kein Kleingefieder mehr durch */
+function mulde(kette, F, tief = .22, bei = .52) {
+  const x = F.schulter[0] + (F.spitze[0] - F.schulter[0]) * bei, y = F.schulter[1] + (F.spitze[1] - F.schulter[1]) * bei, L = Math.hypot(F.spitze[0] - F.schulter[0], F.spitze[1] - F.schulter[1]), i = Math.max(1, kette.findIndex(p => p[0] > x)), a = kette[i - 1], b = kette[i], t = (x - a[0]) / (b[0] - a[0]);
+  const [, my, r, zs] = a.map((q, k) => mi(q, b[k], t)), z = zs * Math.sqrt(Math.max(.1 * r * r, r * r - (y - my) ** 2)), d = tief / 1.52 * Math.max(...kette.map(p => p[2])), rz = r * .5;
+  return [x, y - F.hoehe * .06, z + rz - d, L * .22, Math.min(F.hoehe * .42, r * .72), rz, d * .8, 1];
+}
+/* hängt die Mulde an ein fertiges Blatt mit eigener `kette` und eigenem `fluegel` */
+const mitMulde = (alt, o, tief) => ({ ...o, plus: [...(o.plus || alt.plus || []), mulde(o.kette, o.fluegel, tief)] });
+/* Spechte, Gestalt in cm des Buntspechts, `alt` bringt die eigene Größe mit: schlanker Rumpf, der ohne Stufe in den Stützschwanz läuft, schmaler Hals,
+   der Flügel deckt die ganze Seite. Der Schwanz ist gewölbt und berührt mit der Spitze gerade die Rinde (y = 0). */
+function specht(alt, o = {}) {
+  const s = alt.schwanz, m = alt.kette[0][0] / -5.4, kurz = o.kurz ?? .9;
+  const kette = gross([[-6.2, 1.35, .45, .95], [-4.4, 2.05, 1.08, .95], [-1.8, 3.1, 1.9, 1], [1, 4.2, 2.2, 1.04], [3.4, 5.35, 1.84, 1], [5.1, 6.3, 1.56, .98], [6.4, 6.95, 1.5, .96]], m), fl = { ...alt.fluegel, schulter: [4 * m, 5.15 * m], spitze: [-8.3 * m, 1.35 * m], hoehe: 4 * m, ende: .2, armEnde: .68, schirm: .68, aussen: .7 * m, bogen: .012 };
   return {
+    kette, fluegel: fl,
+    plus: [mulde(kette, fl, .34), gross([[7.2, 6.98, 0, 1]], m)[0].slice(0, 3).concat([1.0 * m, .92 * m, .85 * m, .7 * m]), [-6.4 * m, 1.35 * m, 0, 1.2 * m, .42 * m, .5 * m, .6 * m]],
     auge: { ...alt.auge, r: alt.auge.r * 1.22 },
-    schwanz: { ...s, laengen: s.laengen.map(l => l * kurz), breite: s.breite * 1.35, dach: .75, ruhe: 8 },
-    plus: [...(alt.plus || []), [k[0] - r * .15, k[1] + r * .02, 0, r * 1.05, r * .42, r * .55, r * .7]],
+    bein: { ...alt.bein, hose: alt.bein.hose * .82 },
+    schwanz: { ...s, ort: [-5.9 * m, 1.45 * m], winkel: 9, laengen: s.laengen.map(l => l * kurz), breite: s.breite * 1.35, dach: .75, ruhe: 8 },
   };
 }
 /* Grün- und Grauspecht: olivgrüner Flügel in einem Ton, nur die Handschwingen dunkel mit hellen Querflecken */
 const gruenFluegel = (alt, X) => fluegel(alt, (u, v, g) => {
   const gruen = X.M("#616b2b", "#727b37", X.weich(.3, .9, v));
-  if (g === "HS") return u > .52 && Math.sin(u * 46) > .45 ? "#b9b79c" : X.M(gruen, "#3a382c", X.weich(.45, .62, u));
+  if (g === "HS") return u > .55 && v < .42 && Math.sin(u * 58) > .6 ? "#a3a287" : X.M(gruen, "#3a382c", X.weich(.45, .62, u));
   return X.M(gruen, "#4b4a2e", X.weich(.55, .72, u) * X.weich(.62, .4, v));
 });
-module.exports = { fluegel, specht, gruenFluegel };
+module.exports = { fluegel, farbe, mitMulde, gross, specht, gruenFluegel };
