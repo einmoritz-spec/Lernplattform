@@ -1,13 +1,13 @@
 /* Pfeifente, Männchen im Prachtkleid. 49 cm, Spannweite 80 cm */
 {
-  const R = [[-19.14, 7.13, 1.65, 1.2], [-14.79, 5.57, 3.65, 1.28], [-7.83, 3.74, 6, 1.3], [0, 3.13, 6.7, 1.26], [7.39, 3.65, 5.92, 1.16], [11.66, 6.96, 4, 1.02], [13.5, 10.55, 2.83, .95], [14.56, 13.21, 2.83, .9], [15.8, 14.62, 3.06, .84]], H = (...k) => [...R.slice(0, 9 - k.length).map(p => p.slice(0, 3)), ...k];
+  const R = schlank([[-19.14, 7.13, 1.65, 1.2], [-14.79, 5.57, 3.65, 1.28], [-7.83, 3.74, 6, 1.3], [0, 3.13, 6.7, 1.26], [7.39, 3.65, 5.92, 1.16], [11.66, 6.96, 4, 1.02], [13.5, 10.55, 2.83, .95], [14.56, 13.21, 2.83, .9], [15.8, 14.62, 3.06, .84]], 0.92), H = (...k) => [...R.slice(0, 9 - k.length).map(p => p.slice(0, 3)), ...k];
   /* Ort auf dem Flügel [längs, hoch] einer Schulterfeder, für durchgehende Streifen */
   const lage = (i, t, q) => { const r = i / 6 | 0, f = (i % 6 + r * .3) / 6, a = .04 + f * .36, h = 1.12 - .05 * r; return [a + (.17 + .11 * f) * 1.35 * t, h + ([1.02, .745, .47][r] - f * .1 - h) * t - q * .13]; };
   art("pfeifente", {
     name: "Pfeifente", latein: "Mareca penelope", laenge: 49, wasser: true, gruendelt: true, linie: 1.48, kette: R, halsAb: 4.6, kopfAb: 7,
-    plus: [[17.96, 14.44, 0, 2.34, 2.25, 1.71, 1.44], [15.08, 13.27, .9, 2.7, 2.16, 1.71, 1.35], [14.63, 14.8, 0, 2.34, 2.25, 1.98, 1.26]],
-    schnabel: { ort: [.72, -.24], winkel: -15, laenge: 5, flach: true, bogen: 0.03, form: [[0, 1.28, -1.04, .75, -.64], [.2, 1.16, -1, .72, -.66], [.36, .76, -.92, .71, -.62], [.54, .4, -.82, .78, -.56], [.74, .22, -.72, .87, -.48], [.88, .16, -.62, .84, -.4], [.96, .04, -.53, .63, -.36], [1, -.16, -.4, .31, -.32]], farbe: (t, h, z, ob) => t > .82 + .06 * Math.abs(z) ? "#1d1f22" : ob ? M("#8496a3", "#74858f", t) : "#5f6c75" },
-    auge: { ort: [.26, .16], r: .16, farbe: "#33200f", ring: "#24130c" },
+    plus: entenkopf(R[8], R[8][2], { stirn: .16, scheitel: [-.20, .20, .92] }),
+    schnabel: { ...entenschnabel(R[8][2], { lang: 1.50, hoch: .92, breit: .86, hohl: .8 }), farbe: (t, h, z, ob) => t > .82 + .06 * Math.abs(z) ? "#1d1f22" : ob ? M("#8496a3", "#74858f", t) : "#5f6c75" },
+    auge: { lid: { farbe: "#5d2716", oben: .74 }, ort: [.26, .16], r: .16, farbe: "#33200f", ring: "#24130c" },
     bein: { ort: [-2.61, -.87, 3.04], lauf: 3.92, dicke: .39, zehe: 4.35, farbe: "#6f7274", schwimm: true, fuss: [-1.74, -5.22] },
     feder: { kopf: .41, rumpf: 1.52 }, streu: .08,
     farbe(p) {
