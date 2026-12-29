@@ -1,19 +1,15 @@
-/* Rabenkrähe: Maße und Farben am Foto geschätzt */
+/* Rabenkrähe: ganz schwarz mit leisem Blauglanz, gestreckt, kräftiger dunkler Schnabel mit gebogenem First, etwa so lang wie der Kopf */
+const K = [40, 40, 47], KOPF = [38, 39, 47], F = { c: [38, 40, 52], saum: [62, 66, 82], saumbreit: .2, schiller: .12 }, H = { c: [34, 35, 44], schiller: .08 };
 module.exports = {
-  id: "rabenkraehe",
-  name: "Rabenkrähe",
-  laenge_cm: 47,
-  gestalt: { rumpf: [1.25, .86, .86], haltung: 28, kopf: .78, hals: [.3, .15], scheitel: -.1, stirn: -.1, haube: 0, bein: 1, beindicke: 1.5, borsten: .5, nacken: .6 },
-  schwanz: { l: 1.4, b: 1.35, winkel: -55, kerbe: 0, stufe: .24, spiess: 0 },
-  fluegel: { l: 1.5, spitz: .15, g: 1.15 },
-  schnabel: { l: 1.5, h: 2.4, b: 1.5, kegel: .2, bogen: .2, haken: .12, kreuz: 0, oben: [38, 38, 41], unten: [34, 34, 37] },
-  auge: { r: .85, iris: [42, 28, 20], ring: [24, 24, 27] },
-  beinfarbe: [32, 32, 34],
-  farben: { ruecken: [30, 31, 38], schulter: [31, 32, 40], buerzel: [26, 26, 30], oberschwanz: [26, 26, 30], brust: [27, 27, 33], bauch: [26, 26, 28], flanke: [26, 26, 30], steiss: [25, 25, 27], kehle: [26, 26, 30], kinn: [26, 26, 30], halsseite: [26, 26, 30], nacken: [26, 26, 30], scheitel: [28, 29, 36], stirn: [26, 26, 30], zuegel: [26, 26, 30], ueberauge: [26, 26, 30], augenstrich: [26, 26, 30], ohr: [26, 26, 30], wange: [26, 26, 30], bart: [26, 26, 30], kopf: [26, 26, 30] },
-  muster: {  },
-  schwinge: { hand: { c: [28, 29, 36], schiller: .12 }, arm: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .2, saumbreit: .22 }, schirm: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .2, saumbreit: .22 }, handdecken: { c: [28, 29, 36], schiller: .15 }, daumen: { c: [28, 29, 36] }, grosse: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .15, saumbreit: .22 }, mittlere: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .12, saumbreit: .22 }, kleine: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .08, saumbreit: .22 }, unter: { c: [28, 29, 36] } },
-  schwanzfedern: { alle: { c: [27, 28, 35] }, aussen: { c: [26, 27, 33] } },
-  wesen: { gang: "laufen", schlag: 5, wippen: 0, gewichte: {  } },
-  feder: .62,
-  schiller: { ueberall: .08, a: [60, 70, 130], b: [80, 76, 140] },
+  id: "rabenkraehe", name: "Rabenkrähe", laenge_cm: 47,
+  gestalt: { rumpf: [1.38, .82, .84], haltung: 20, kopf: .8, hals: [.62, .2], scheitel: -.12, stirn: -.04, bein: 1.05, beindicke: 1.6, borsten: .5, nacken: .3 },
+  schwanz: { l: 1.45, b: 1.25, winkel: -50, stufe: .24 }, fluegel: { l: 1.34, spitz: .12, g: 1.12 },
+  schnabel: { l: 2.25, h: 3.4, b: 1.9, kegel: .2, bogen: .27, haken: .14, oben: [14, 14, 16], unten: [22, 22, 25] },
+  auge: { r: .92, iris: [50, 32, 22], ring: [34, 34, 38] }, beinfarbe: [38, 38, 41],
+  farben: { ruecken: [40, 42, 54], schulter: [42, 44, 57], buerzel: K, oberschwanz: K, bauch: [38, 38, 43], brust: [40, 41, 50], flanke: K, steiss: [36, 36, 40], hose: [36, 36, 40], halsseite: [40, 41, 50], nacken: [42, 43, 54], kopf: KOPF, scheitel: [38, 40, 54], stirn: KOPF, kehle: K, wange: KOPF, ohr: KOPF, zuegel: [34, 34, 39], kinn: K },
+  muster: { brust: { art: "strich", farbe: [58, 60, 76], staerke: .2, abstand: .2, gross: 1.1 } },
+  schwinge: { hand: H, arm: F, schirm: F, handdecken: H, daumen: H, grosse: F, mittlere: F, kleine: F, unter: { c: [36, 36, 42] } },
+  schwanzfedern: { alle: { c: [35, 37, 48] }, aussen: { c: [32, 34, 43] } },
+  feder: .75, schiller: { ueberall: .07, a: [56, 70, 128], b: [76, 66, 130] },
+  wesen: { gang: "laufen", schlag: 5, wippen: 0 }
 };

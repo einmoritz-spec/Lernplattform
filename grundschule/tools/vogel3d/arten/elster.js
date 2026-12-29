@@ -1,19 +1,26 @@
-/* Elster: Maße und Farben am Foto geschätzt */
+/* Elster: schwarz mit gerader Grenze zum weißen Bauch, weißer Schulterfleck, blau glänzende Flügel, sehr langer gestufter Schwanz */
+const K = [38, 38, 45], W = [240, 238, 232];
 module.exports = {
-  id: "elster",
-  name: "Elster",
-  laenge_cm: 46,
-  gestalt: { rumpf: [1.1, .92, .92], haltung: 22, kopf: .8, hals: [.2, .1], scheitel: 0, stirn: 0, haube: 0, bein: 1.2, beindicke: 1.2, borsten: .5, nacken: .5 },
-  schwanz: { l: 2.75, b: 1.05, winkel: -35, kerbe: 0, stufe: 2, spiess: 0 },
-  fluegel: { l: 1.1, spitz: 0, g: 1.15 },
-  schnabel: { l: 1.3, h: 2, b: 1.2, kegel: .2, bogen: .2, haken: .12, kreuz: 0, oben: [38, 38, 41], unten: [34, 34, 37] },
-  auge: { r: .88, iris: [42, 28, 20], ring: [24, 24, 27] },
-  beinfarbe: [32, 32, 34],
-  farben: { ruecken: [30, 31, 38], schulter: [238, 236, 230], buerzel: [90, 90, 94], oberschwanz: [26, 26, 30], brust: [27, 27, 33], bauch: [238, 236, 230], flanke: [238, 236, 230], steiss: [25, 25, 28], kehle: [26, 26, 30], kinn: [26, 26, 30], halsseite: [26, 26, 30], nacken: [26, 26, 30], scheitel: [28, 29, 36], stirn: [26, 26, 30], zuegel: [26, 26, 30], ueberauge: [26, 26, 30], augenstrich: [26, 26, 30], ohr: [26, 26, 30], wange: [26, 26, 30], bart: [26, 26, 30], kopf: [26, 26, 30] },
-  muster: {  },
-  schwinge: { hand: { c: [30, 34, 44], schiller: .48, basis: [238, 236, 230], basislang: .7 }, arm: { c: [34, 62, 112], saum: [52, 104, 150], schiller: .48, saumbreit: .22 }, schirm: { c: [34, 60, 112], saum: [44, 46, 58], schiller: .48, saumbreit: .22 }, handdecken: { c: [28, 48, 66], schiller: .48 }, daumen: { c: [28, 29, 36] }, grosse: { c: [36, 66, 112], saum: [50, 96, 140], schiller: .48, saumbreit: .22 }, mittlere: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .48, saumbreit: .22 }, kleine: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .48, saumbreit: .22 }, unter: { c: [28, 29, 36] } },
-  schwanzfedern: { alle: { c: [30, 58, 54] }, aussen: { c: [36, 58, 84] } },
-  wesen: { gang: "huepfen", schlag: 8, wippen: .5, gewichte: {  } },
+  id: "elster", name: "Elster", laenge_cm: 46,
+  gestalt: { rumpf: [1.2, .88, .88], haltung: 20, kopf: .82, hals: [.22, .1], nacken: .5, bein: 1.25, beindicke: 1.2, borsten: .5 },
+  schwanz: { l: 2.75, b: 1.3, winkel: -30, stufe: 2 },
+  fluegel: { l: 1.12, g: 1.12 },
+  schnabel: { l: 1.35, h: 2.1, b: 1.25, kegel: .2, bogen: .18, haken: .1, oben: [42, 42, 46], unten: [38, 38, 42] },
+  auge: { r: .9, iris: [50, 32, 22], ring: [26, 26, 30] }, beinfarbe: [44, 44, 48],
+  farben: { ruecken: K, buerzel: [78, 78, 86], oberschwanz: K, bauch: K, hose: K, kopf: K },
+  schwinge: {
+    hand: { c: W, aussen: [34, 52, 92], spitze: [34, 40, 58], spitzelang: .26, schiller: .25, nach: i => i < 4 ? { c: [34, 40, 58] } : {} },
+    arm: { c: [34, 100, 174], saum: [60, 142, 200], saumbreit: .2, schiller: .35 }, schirm: { c: [30, 68, 112], saum: [40, 54, 70], saumbreit: .2, schiller: .3 },
+    handdecken: { c: [32, 50, 74], schiller: .2 }, daumen: { c: K },
+    grosse: { c: [30, 50, 74], saum: [42, 70, 96], saumbreit: .2, schiller: .25 },
+    mittlere: { c: W, nach: i => i < 3 || i > 7 ? { c: K } : {} }, kleine: { c: W }, unter: { c: K } },
+  schwanzfedern: { alle: { c: [30, 66, 60], spitze: [58, 44, 92], spitzelang: .22 }, aussen: { c: [34, 56, 82], spitze: [52, 40, 82], spitzelang: .25 } },
+  schiller: { ueberall: .05, a: [36, 110, 130], b: [54, 83, 143], schwanzA: [40, 130, 96], schwanzB: [90, 60, 150] },
+  wesen: { gang: "huepfen", schlag: 8, wippen: .5 },
   feder: .7,
-  schiller: { ueberall: .06, a: [36, 110, 130], b: [54, 83, 143], schwanzA: [40, 130, 96], schwanzB: [60, 70, 150] },
+  extra(o) { /* weißer Bauch mit scharfer, gerader Grenze; darüber weißer Schulterfleck */
+    const linie = 3.05 + (1.8 - o.x) * .28;
+    const bauch = o.auf(.05, -.05, o.y - linie) * o.auf(-.95, -.65, o.x);
+    const schulter = o.auf(1.15, .9, Math.hypot((o.x + .1) / .85, (o.y - 4.05) / .45)) * o.auf(.55, .8, o.z);
+    const w = Math.max(bauch, schulter); if (w > 0) { o.misch(W, w); if (w > .5) o.schiller = 0; } }
 };

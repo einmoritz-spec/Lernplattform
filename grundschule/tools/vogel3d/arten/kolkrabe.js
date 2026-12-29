@@ -1,19 +1,12 @@
-/* Kolkrabe: Maße und Farben am Foto geschätzt */
+/* Kolkrabe: riesig, mächtiger hoher Schnabel mit Borsten, flache Stirn, struppiger Kehlbart, langer keilförmiger Schwanz */
+const R = require("./rabenkraehe.js");
 module.exports = {
-  id: "kolkrabe",
-  name: "Kolkrabe",
-  laenge_cm: 61,
-  gestalt: { rumpf: [1.18, .95, .92], haltung: 25, kopf: .98, hals: [.3, .25], scheitel: -.2, stirn: -.2, haube: 0, bein: 1, beindicke: 1.5, borsten: 1 },
-  schwanz: { l: 1.6, b: 1.35, winkel: -55, kerbe: 0, stufe: 1.1, spiess: 0 },
-  fluegel: { l: 1.7, spitz: .4 },
-  schnabel: { l: 1.3, h: 2.4, b: 1.6, kegel: .2, bogen: .5, haken: .3, kreuz: 0, oben: [38, 38, 41], unten: [34, 34, 37] },
-  auge: { r: .64, iris: [42, 28, 20], ring: [24, 24, 27] },
-  beinfarbe: [32, 32, 34],
-  farben: { ruecken: [30, 31, 38], schulter: [31, 32, 40], buerzel: [26, 26, 30], oberschwanz: [26, 26, 30], brust: [27, 27, 33], bauch: [26, 26, 28], flanke: [26, 26, 30], steiss: [25, 25, 27], kehle: [26, 26, 30], kinn: [26, 26, 30], halsseite: [26, 26, 30], nacken: [26, 26, 30], scheitel: [28, 29, 36], stirn: [26, 26, 30], zuegel: [26, 26, 30], ueberauge: [26, 26, 30], augenstrich: [26, 26, 30], ohr: [26, 26, 30], wange: [26, 26, 30], bart: [26, 26, 30], kopf: [26, 26, 30] },
-  muster: {  },
-  schwinge: { hand: { c: [28, 29, 36], schiller: .4 }, arm: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .4, saumbreit: .22 }, schirm: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .4, saumbreit: .22 }, handdecken: { c: [28, 29, 36], schiller: .4 }, daumen: { c: [28, 29, 36] }, grosse: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .4, saumbreit: .22 }, mittlere: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .4, saumbreit: .22 }, kleine: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .4, saumbreit: .22 }, unter: { c: [28, 29, 36] } },
-  schwanzfedern: { alle: { c: [27, 28, 35] }, aussen: { c: [26, 27, 33] } },
-  wesen: { gang: "laufen", schlag: 5, wippen: 0, gewichte: {  } },
-  feder: .55,
-  schiller: { ueberall: .5, a: [70, 74, 140], b: [105, 56, 154] },
+  ...R, id: "kolkrabe", name: "Kolkrabe", laenge_cm: 62,
+  gestalt: { ...R.gestalt, rumpf: [1.42, .86, .88], kopf: .84, hals: [.6, .16], scheitel: -.22, stirn: -.18, nacken: .45, beindicke: 1.9, borsten: .5 },
+  schwanz: { l: 1.7, b: 1.25, winkel: -48, stufe: 1.15 }, fluegel: { l: 1.45, spitz: .2, g: 1.15 },
+  schnabel: { l: 2.5, h: 4.5, b: 2.5, kegel: .22, bogen: .3, haken: .22, oben: [10, 10, 12], unten: [20, 20, 23] },
+  auge: { ...R.auge, r: .8 },
+  muster: { kehle: { art: "strich", farbe: [50, 52, 68], staerke: .9, abstand: .1, gross: 6 }, kinn: { art: "strich", farbe: [46, 48, 62], staerke: .8, abstand: .1, gross: 5 }, brust: { art: "strich", farbe: [50, 52, 66], staerke: .55, abstand: .24, gross: 1.7 } },
+  schiller: { ueberall: .11, a: [56, 70, 130], b: [92, 60, 138] },
+  wesen: { gang: "laufen", schlag: 4, wippen: 0 }
 };

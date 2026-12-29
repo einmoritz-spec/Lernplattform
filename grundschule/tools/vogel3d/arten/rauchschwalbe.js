@@ -1,19 +1,20 @@
-/* Rauchschwalbe: Maße und Farben am Foto geschätzt */
+/* Rauchschwalbe: rostrote Stirn und Kehle, schwarzblaues Brustband, cremeweißer Bauch, stahlblaue Oberseite, tiefe Schwanzgabel mit langen Spießen und weißen Flecken */
+const B = [34, 44, 72], D = [30, 36, 56], R = [170, 76, 36], W = [236, 232, 222], S = [42, 42, 50];
 module.exports = {
-  id: "rauchschwalbe",
-  name: "Rauchschwalbe",
-  laenge_cm: 18,
-  gestalt: { rumpf: [1.25, .76, .82], haltung: 24, kopf: .85, hals: [.1, -.05], scheitel: -.18, stirn: -.15, haube: 0, bein: .45, beindicke: .7, nacken: .7 },
-  schwanz: { l: 1.35, b: .9, winkel: -55, kerbe: .96, stufe: 0, spiess: 1.5 },
-  fluegel: { l: 1.7, spitz: .6 },
-  schnabel: { l: .5, h: 1.1, b: 1.7, kegel: .1, bogen: 0, haken: .1, kreuz: 0, oben: [26, 25, 28], unten: [30, 28, 30] },
-  auge: { r: .88, iris: [34, 24, 20], ring: [28, 28, 38] },
-  beinfarbe: [52, 42, 40],
-  farben: { ruecken: [30, 38, 70], schulter: [30, 38, 70], buerzel: [30, 38, 70], oberschwanz: [30, 38, 70], brust: [28, 34, 60], bauch: [240, 226, 206], flanke: [238, 222, 200], steiss: [238, 214, 188], kehle: [172, 74, 34], kinn: [172, 74, 34], halsseite: [30, 38, 70], nacken: [30, 38, 70], scheitel: [30, 38, 70], stirn: [168, 72, 34], zuegel: [150, 62, 34], ueberauge: [30, 38, 70], augenstrich: [30, 38, 70], ohr: [30, 36, 62], wange: [34, 38, 60], bart: [30, 38, 70], kopf: [30, 36, 62] },
-  muster: {  },
-  schwinge: { hand: { c: [34, 36, 48], schiller: .05 }, arm: { c: [34, 36, 48], schiller: .08 }, schirm: { c: [34, 36, 48], schiller: .08 }, handdecken: { c: [34, 36, 48], schiller: .1 }, daumen: { c: [34, 36, 48] }, grosse: { c: [32, 37, 58], schiller: .15 }, mittlere: { c: [30, 38, 70], schiller: .25 }, kleine: { c: [30, 38, 72], schiller: .25 }, unter: { c: [226, 206, 184] } },
-  schwanzfedern: { alle: { c: [30, 34, 52] }, aussen: { c: [28, 31, 46] } },
-  wesen: { gang: "laufen", schlag: 8, wippen: 0, gewichte: { singen: 2 } },
-  feder: .85,
-  schiller: { ueberall: .22, a: [40, 70, 150], b: [50, 60, 150], kehle: 0, stirn: 0, kinn: 0, bauch: 0, flanke: 0, steiss: 0 },
+  id: "rauchschwalbe", name: "Rauchschwalbe", laenge_cm: 18, feder: .85,
+  gestalt: { rumpf: [1.36, .70, .77], haltung: 6, kopf: .80, hals: [.16, -.14], scheitel: -.30, stirn: -.22, bein: .42, beindicke: .65, nacken: .65 },
+  schwanz: { l: 1.02, b: .85, winkel: -49, kerbe: .9, spiess: 1.5 }, fluegel: { l: 1.2, spitz: .55 },
+  schnabel: { l: .52, h: .8, b: 1.8, kegel: .1, haken: .05, oben: [30, 28, 30], unten: [40, 36, 36] },
+  auge: { r: .92, iris: [34, 24, 20], ring: [28, 28, 38] }, beinfarbe: [70, 54, 50],
+  farben: { ruecken: B, schulter: B, buerzel: B, oberschwanz: B, brust: D, bauch: [240, 228, 208], flanke: [234, 220, 200], steiss: [238, 216, 188], hose: [180, 164, 150], halsseite: B, nacken: B, kopf: B, scheitel: B, wange: D, ohr: D, kehle: R },
+  schwinge: { hand: { c: S }, arm: { c: S }, schirm: { c: S, schiller: .08 }, handdecken: { c: [40, 42, 54] }, daumen: { c: S }, grosse: { c: [36, 42, 62], schiller: .12 }, mittlere: { c: B, schiller: .18 }, kleine: { c: B, schiller: .18 }, unter: { c: [222, 200, 176] } },
+  schwanzfedern: { alle: { c: [38, 40, 52] }, 1: { c: W, basis: [38, 40, 52], basislang: .56, spitze: [38, 40, 52], spitzelang: .30 }, 2: { c: W, basis: [38, 40, 52], basislang: .54, spitze: [38, 40, 52], spitzelang: .30 }, 3: { c: W, basis: [38, 40, 52], basislang: .52, spitze: [38, 40, 52], spitzelang: .32 }, 4: { c: W, basis: [38, 40, 52], basislang: .50, spitze: [38, 40, 52], spitzelang: .34 }, 5: { c: W, basis: [38, 40, 52], basislang: .42, spitze: [36, 38, 50], spitzelang: .48 } },
+  extra(o) { /* Brustband unter der Kehle, dann das rostrote Gesicht; der schwarze Zügel trennt Stirn und Auge */
+    const band = o.auf(3.72, 3.86, o.y) * o.auf(4.52, 4.38, o.y) * o.auf(.3, .8, o.x);
+    if (band > 0) { o.misch(D, band); o.schiller *= 1 - .4 * band; }
+    if (o.x < 1.4 || o.y < 4.2) return;
+    const kehle = o.auf(-.25, -.33, o.dy) * o.auf(-1.2, -1.08, o.dy - .12 * o.dx) * o.auf(-.22, -.04, o.dx), stirn = o.auf(.5, .6, o.dx) * o.auf(.44, .34, o.dy) * o.auf(-.5, -.3, o.dy), r = Math.max(kehle, stirn);
+    if (r > 0) { o.misch([R[0] + 16 * (o.zufall - .5), R[1] + 10 * (o.zufall - .5), R[2]], r); o.schiller *= 1 - r; } },
+  wesen: { gang: "laufen", schlag: 8, gewichte: { singen: 2 } },
+  schiller: { ueberall: .14, a: [34, 74, 130], b: [40, 52, 120], kehle: 0, bauch: 0, flanke: 0, steiss: 0, hose: 0 }
 };

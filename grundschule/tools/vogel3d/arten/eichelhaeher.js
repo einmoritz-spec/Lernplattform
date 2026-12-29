@@ -1,18 +1,27 @@
-/* Eichelhäher: Maße und Farben am Foto geschätzt */
+/* Eichelhäher: rosabraun, breiter schwarzer Bartstreif, gestrichelter heller Scheitel, blau gebändertes Flügelfeld, weißer Bürzel, schwarzer Schwanz */
+const W = [238, 236, 230], S = [40, 38, 42], BL = { c: [62, 152, 222], quer: 1, aussen: [20, 44, 96], saum: [160, 210, 244] };
+const strich = { art: "strich", farbe: [34, 28, 28], staerke: .95, abstand: .15, gross: 1.15 };
 module.exports = {
-  id: "eichelhaeher",
-  name: "Eichelhäher",
-  laenge_cm: 34,
-  gestalt: { rumpf: [1.08, 1, .98], haltung: 28, kopf: 1.02, hals: [.1, .2], scheitel: .12, stirn: .1, haube: .25, bein: .95, beindicke: 1.15 },
-  schwanz: { l: 1.6, b: 1.25, winkel: -55, kerbe: 0, stufe: .16, spiess: 0 },
-  fluegel: { l: 1.2, spitz: 0 },
-  schnabel: { l: .85, h: 1.5, b: 1.2, kegel: .15, bogen: .3, haken: .15, kreuz: 0, oben: [42, 40, 42], unten: [50, 47, 48] },
-  auge: { r: .85, iris: [166, 196, 218], ring: [120, 96, 86] },
-  beinfarbe: [140, 112, 98],
-  farben: { ruecken: [158, 122, 110], schulter: [152, 118, 108], buerzel: [238, 236, 230], oberschwanz: [238, 236, 230], brust: [180, 138, 118], bauch: [192, 156, 136], flanke: [180, 134, 112], steiss: [240, 236, 228], kehle: [226, 214, 202], kinn: [232, 222, 212], halsseite: [174, 124, 104], nacken: [172, 120, 100], scheitel: [196, 172, 156], stirn: [222, 212, 202], zuegel: [196, 176, 162], ueberauge: [176, 132, 114], augenstrich: [176, 132, 114], ohr: [176, 126, 106], wange: [178, 130, 110], bart: [22, 21, 23], kopf: [176, 126, 106] },
-  muster: { scheitel: { art: "strich", farbe: [34, 30, 32], staerke: .9 }, stirn: { art: "strich", farbe: [34, 30, 32], staerke: .9 } },
-  schwinge: { hand: { c: [46, 44, 48], aussen: [196, 196, 196] }, arm: { c: [24, 24, 27], basis: [238, 236, 230] }, schirm: { c: [26, 24, 27], basis: [110, 52, 34] }, handdecken: { c: [70, 146, 206], quer: 1, aussen: [24, 28, 40], saum: [224, 234, 240] }, daumen: { c: [70, 146, 206], quer: 1, aussen: [24, 28, 40], saum: [224, 234, 240] }, grosse: { c: [34, 32, 36] }, mittlere: { c: [158, 112, 94] }, kleine: { c: [164, 106, 84] }, unter: { c: [150, 132, 122] } },
-  schwanzfedern: { alle: { c: [28, 27, 30] }, aussen: { c: [34, 32, 35] } },
-  wesen: { gang: "huepfen", schlag: 7, wippen: .3, gewichte: {  } },
-  feder: .78,
+  id: "eichelhaeher", name: "Eichelhäher", laenge_cm: 34,
+  gestalt: { rumpf: [1.18, .91, .91], haltung: 22, kopf: .92, hals: [.18, .12], nacken: .45, scheitel: .08, stirn: .04, haube: .06, bein: 1.05, beindicke: 1.15, borsten: .4 },
+  schwanz: { l: 1.65, b: 1.25, winkel: -44, stufe: .16 },
+  fluegel: { l: 1.2, g: 1.08 },
+  schnabel: { l: 1, h: 1.75, b: 1.25, kegel: .2, bogen: .2, haken: .12, oben: [50, 46, 46], unten: [66, 58, 56] },
+  auge: { r: 1, iris: [150, 194, 224], ring: [96, 70, 62] }, beinfarbe: [148, 116, 100],
+  farben: { ruecken: [144, 106, 100], schulter: [140, 102, 96], buerzel: W, oberschwanz: W, brust: [170, 122, 104], bauch: [188, 150, 130], flanke: [170, 120, 98], steiss: W, kehle: [232, 224, 212], kinn: [232, 224, 212], halsseite: [166, 110, 90], nacken: [160, 104, 86], scheitel: [200, 188, 176], stirn: [210, 200, 190], zuegel: [196, 174, 158], kopf: [168, 112, 92] },
+  muster: { scheitel: strich, stirn: strich },
+  schwinge: {
+    hand: { c: [44, 42, 46], aussen: [206, 208, 212], aussenstark: .85, spitze: [40, 38, 42], spitzelang: .2 },
+    arm: { c: S, basis: W, basislang: .32, nach: i => i > 0 && i < 5 ? { basislang: .64 } : {} },
+    schirm: { c: S, basis: [120, 56, 34], basislang: .4 },
+    handdecken: BL, daumen: BL, grosse: { c: [36, 34, 38], nach: i => i < 4 ? BL : {} },
+    mittlere: { c: [146, 100, 88] }, kleine: { c: [156, 102, 84] }, unter: { c: [150, 132, 122] } },
+  schwanzfedern: { alle: { c: [34, 33, 37] }, aussen: { c: [46, 43, 46] } },
+  wesen: { gang: "huepfen", schlag: 7, wippen: .3 },
+  feder: .76,
+  extra(o) { /* breiter Bartstreif vom Schnabelgrund schräg nach hinten unten, rosa Flanke bis an den Bürzel */
+    o.misch([176, 132, 112], o.auf(.85, 1.15, o.z) * o.auf(-1.9, -1.3, o.x) * o.auf(-.4, -.9, o.x) * o.auf(3.9, 3.4, o.y));
+    const ax = .72, ay = -.22, bx = -.2, by = -.62, t = Math.max(0, Math.min(1, ((o.dx - ax) * (bx - ax) + (o.dy - ay) * (by - ay)) / ((bx - ax) ** 2 + (by - ay) ** 2)));
+    const d = Math.hypot(o.dx - ax - t * (bx - ax), o.dy - ay - t * (by - ay));
+    if (o.x > 1.3) { const w = o.auf(.19, .13, d); if (w > 0) { o.misch([24, 22, 26], w); if (w > .4) o.m = { ...o.m, staerke: 0 }; } } }
 };

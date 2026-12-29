@@ -1,18 +1,25 @@
-/* Tannenhäher: Maße und Farben am Foto geschätzt */
+/* Tannenhäher: schokoladenbraun mit weißen Tropfen, ungefleckte dunkle Kappe, langer spitzer Schnabel, schwarze Flügel, weißer Steiß und Schwanzsaum */
+const W = [238, 236, 230], S = [34, 36, 46], B = [82, 58, 45], K = [48, 32, 27];
+const tr = (abstand, gross, staerke = 1) => ({ art: "tropfen", farbe: W, staerke, abstand, gross });
+const fein = { art: "strich", farbe: W, staerke: .9, abstand: .15, gross: .95 };
 module.exports = {
-  id: "tannenhaeher",
-  name: "Tannenhäher",
-  laenge_cm: 33,
-  gestalt: { rumpf: [1.08, .98, .96], haltung: 28, kopf: 1, hals: [.15, .2], scheitel: -.12, stirn: -.12, haube: 0, bein: .95, beindicke: 1.25 },
-  schwanz: { l: 1.2, b: 1.25, winkel: -55, kerbe: 0, stufe: .16, spiess: 0 },
-  fluegel: { l: 1.3, spitz: .1 },
-  schnabel: { l: 1.25, h: 1.45, b: 1.1, kegel: .1, bogen: .12, haken: 0, kreuz: 0, oben: [36, 35, 37], unten: [42, 40, 42] },
-  auge: { r: .82, iris: [52, 32, 22], ring: [190, 180, 166] },
-  beinfarbe: [34, 33, 35],
-  farben: { ruecken: [76, 58, 48], schulter: [72, 55, 46], buerzel: [60, 48, 42], oberschwanz: [34, 30, 32], brust: [78, 60, 49], bauch: [92, 72, 58], flanke: [88, 68, 55], steiss: [242, 240, 234], kehle: [96, 82, 72], kinn: [110, 98, 88], halsseite: [78, 60, 49], nacken: [56, 42, 35], scheitel: [52, 38, 32], stirn: [50, 37, 31], zuegel: [206, 198, 186], ueberauge: [78, 60, 49], augenstrich: [78, 60, 49], ohr: [96, 80, 68], wange: [104, 88, 76], bart: [78, 60, 49], kopf: [96, 80, 68] },
-  muster: { brust: { art: "tropfen", farbe: [236, 230, 218], staerke: 1 }, bauch: { art: "tropfen", farbe: [236, 230, 218], staerke: .8 }, flanke: { art: "tropfen", farbe: [236, 230, 218], staerke: .8 }, ruecken: { art: "tropfen", farbe: [236, 230, 218], staerke: .85 }, schulter: { art: "tropfen", farbe: [236, 230, 218], staerke: .75 }, kehle: { art: "tropfen", farbe: [236, 230, 218], staerke: .8 }, halsseite: { art: "tropfen", farbe: [236, 230, 218], staerke: 1 }, ohr: { art: "tropfen", farbe: [236, 230, 218], staerke: .9 }, wange: { art: "tropfen", farbe: [236, 230, 218], staerke: .9 } },
-  schwinge: { hand: { c: [27, 28, 34] }, arm: { c: [27, 28, 34] }, schirm: { c: [27, 28, 34] }, handdecken: { c: [27, 28, 34] }, daumen: { c: [27, 28, 34] }, grosse: { c: [27, 28, 34] }, mittlere: { c: [28, 28, 33], spitze: [226, 220, 208] }, kleine: { c: [34, 31, 35], spitze: [226, 220, 208] }, unter: { c: [70, 64, 62], spitze: [210, 204, 196] } },
-  schwanzfedern: { alle: { c: [25, 26, 32], spitze: [240, 238, 232], spitzelang: .06 }, aussen: { c: [26, 27, 33], spitze: [242, 240, 234], spitzelang: .22 } },
-  wesen: { gang: "huepfen", schlag: 7, wippen: .2, gewichte: {  } },
+  id: "tannenhaeher", name: "Tannenhäher", laenge_cm: 33,
+  gestalt: { rumpf: [1.18, .92, .91], haltung: 24, kopf: .9, hals: [.18, .14], nacken: .45, scheitel: -.08, stirn: -.08, bein: 1.05, beindicke: 1.25, borsten: .4 },
+  schwanz: { l: 1.25, b: 1.3, winkel: -46, stufe: .16 },
+  fluegel: { l: 1.3, spitz: .08 },
+  schnabel: { l: 1.6, h: 1.85, b: 1.2, kegel: .15, bogen: .08, oben: [40, 40, 44], unten: [48, 46, 50] },
+  auge: { r: .88, iris: [62, 34, 22], ring: [176, 164, 148] }, beinfarbe: [40, 39, 42],
+  farben: { ruecken: B, buerzel: [62, 46, 38], oberschwanz: S, brust: B, bauch: [94, 68, 50], flanke: [92, 64, 46], steiss: W, kehle: [110, 92, 80], halsseite: B, nacken: [62, 44, 35], scheitel: K, stirn: K, zuegel: [186, 176, 162], kopf: [92, 72, 60] },
+  muster: { ruecken: tr(.34, 1.05, .9), schulter: tr(.32, 1.05, .9), brust: tr(.24, 1.4), bauch: tr(.34, 1.1, .85), flanke: tr(.33, 1.1, .85), halsseite: tr(.19, 1.1), kehle: fein, wange: fein, ohr: fein, kopf: fein, nacken: tr(.3, .8, .8), buerzel: { staerke: 0 }, hose: null, steiss: null, scheitel: null, stirn: null },
+  schwinge: { hand: { c: S }, arm: { c: S }, schirm: { c: S }, handdecken: { c: S }, daumen: { c: S }, grosse: { c: S }, mittlere: { c: S, spitze: W, spitzelang: .09 }, kleine: { c: [58, 44, 38], spitze: W, spitzelang: .2 }, unter: { c: [70, 64, 62], spitze: [210, 204, 196] } },
+  schwanzfedern: { alle: { c: S, spitze: W, spitzelang: .1 }, innen: { c: S }, aussen: { c: S, spitze: W, spitzelang: .28 } },
+  wesen: { gang: "huepfen", schlag: 7, wippen: .2 },
   feder: .72,
+  extra(o) { /* dunkle Kappe ohne Flecken, weißer Steiß bis unter den Schwanz */
+    const kappe = o.auf(.16, .26, o.dy + .06 * Math.min(0, o.dx + .3)) * o.auf(-1.5, -1.2, o.dx);
+    if (kappe > 0) { o.misch(K, kappe); if (kappe > .4) o.m = { ...o.m, staerke: 0 }; }
+    const st = o.auf(-.7, -1.0, o.x) * o.auf(3.25, 2.95, o.y + (o.x + 1.7) * .4);
+    if (st > 0) { o.misch(W, st); if (st > .3) o.m = { ...o.m, staerke: 0 }; }
+    const vorn = o.auf(.9, 1.4, o.x) * o.auf(3.1, 3.5, o.y) * o.auf(4.75, 4.4, o.y); /* Vorderbrust: Flecken in die Federfarbe, dort verdecken sich die Tropfen */
+    if (vorn > 0) o.misch(W, vorn * o.auf(.60, .72, o.rauschen(7.5))); }
 };

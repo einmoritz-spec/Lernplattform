@@ -1,20 +1,18 @@
-/* Mehlschwalbe: Maße und Farben am Foto geschätzt */
+/* Mehlschwalbe: oben blauschwarz mit matt braunschwarzen Flügeln, reinweißer Bürzel und Unterseite, weiß befiederte Füße, kurze Gabel */
+const B = [34, 42, 68], W = [242, 241, 236], F = [54, 48, 46];
 module.exports = {
-  id: "mehlschwalbe",
-  name: "Mehlschwalbe",
-  laenge_cm: 14,
-  gestalt: { rumpf: [1.08, .92, .95], haltung: 16, kopf: 1, hals: [0, 0], scheitel: -.1, stirn: -.15, haube: 0, bein: .5, beindicke: 1.3 },
-  schwanz: { l: 1.15, b: .9, winkel: -55, kerbe: .66, stufe: 0, spiess: 0 },
-  fluegel: { l: 2.05, spitz: 1 },
-  schnabel: { l: .42, h: .85, b: 1.7, kegel: .1, bogen: .15, haken: .1, kreuz: 0, oben: [26, 25, 28], unten: [30, 28, 30] },
-  auge: { r: .88, iris: [34, 24, 20], ring: [28, 28, 38] },
-  beinfarbe: [222, 196, 186],
-  farben: { ruecken: [28, 38, 74], schulter: [30, 38, 70], buerzel: [242, 241, 236], oberschwanz: [34, 38, 56], brust: [243, 241, 235], bauch: [245, 243, 238], flanke: [236, 233, 226], steiss: [242, 240, 234], kehle: [245, 243, 238], kinn: [243, 241, 236], halsseite: [242, 240, 234], nacken: [30, 38, 70], scheitel: [30, 38, 70], stirn: [28, 34, 60], zuegel: [26, 29, 42], ueberauge: [30, 38, 70], augenstrich: [30, 38, 70], ohr: [29, 36, 64], wange: [238, 236, 230], bart: [30, 38, 70], kopf: [29, 36, 64] },
-  muster: {  },
-  schwinge: { hand: { c: [50, 46, 48], schiller: .6000000000000001 }, arm: { c: [50, 46, 48], schiller: .6000000000000001 }, schirm: { c: [52, 47, 48], schiller: .6000000000000001 }, handdecken: { c: [34, 36, 48], schiller: .6000000000000001 }, daumen: { c: [34, 36, 48] }, grosse: { c: [48, 45, 50], schiller: .6000000000000001 }, mittlere: { c: [30, 38, 70], schiller: .6000000000000001 }, kleine: { c: [30, 38, 72], schiller: .6000000000000001 }, unter: { c: [176, 170, 162] } },
-  schwanzfedern: { alle: { c: [34, 36, 48] }, aussen: { c: [34, 36, 48] } },
-  wesen: { gang: "laufen", schlag: 8, wippen: 0, gewichte: { singen: 2 } },
-  feder: .85,
-  schiller: { ueberall: .75, a: [46, 86, 196], b: [69, 65, 216] },
-  beinfedern: [244, 242, 236],
+  id: "mehlschwalbe", name: "Mehlschwalbe", laenge_cm: 14, feder: .85,
+  gestalt: { rumpf: [1.24, .76, .83], haltung: 6, kopf: .86, hals: [.12, -.12], scheitel: -.24, stirn: -.2, bein: .5, beindicke: 1.25, nacken: .6 },
+  schwanz: { l: 1.0, b: .9, winkel: -45, kerbe: .7 }, fluegel: { l: 1.28, spitz: .55 },
+  schnabel: { l: .5, h: .8, b: 1.8, kegel: .1, haken: .05, oben: [28, 27, 30], unten: [38, 34, 36] },
+  auge: { r: .92, iris: [62, 40, 28], ring: [62, 58, 64] }, beinfarbe: [222, 196, 186], beinfedern: [244, 242, 236],
+  farben: { ruecken: B, schulter: B, buerzel: B, oberschwanz: [36, 38, 50], brust: W, bauch: W, flanke: [236, 234, 228], steiss: W, hose: W, halsseite: W, nacken: B, kopf: B, scheitel: B },
+  schwinge: { hand: { c: F }, arm: { c: F }, schirm: { c: F }, handdecken: { c: [46, 42, 46] }, daumen: { c: F }, grosse: { c: [48, 45, 50] }, mittlere: { c: B, schiller: .15 }, kleine: { c: B, schiller: .18 }, unter: { c: [150, 142, 134] } },
+  schwanzfedern: { alle: { c: [40, 38, 44] } },
+  extra(o) { /* gerade Grenze unter dem Auge, breiter weißer Bürzel */
+    const kopf = o.auf(4.15, 4.4, o.y) * o.auf(.2, .6, o.x), weiss = o.auf(-.15, -.21, o.dy + .03 * o.dx - .7 * Math.min(0, o.dx + .55)) * kopf * o.auf(-1.75, -1.3, o.dx);
+    const buerzel = o.auf(-1.2, -1.45, o.x) * o.auf(-2.45, -2.15, o.x) * o.auf(3.0, 3.3, o.y), w = Math.max(weiss, buerzel);
+    if (w > 0) { o.misch(W, w); o.schiller *= 1 - w; } },
+  wesen: { gang: "laufen", schlag: 9, gewichte: { singen: 2 } },
+  schiller: { ueberall: .16, a: [36, 66, 130], b: [46, 50, 124], bauch: 0, brust: 0, flanke: 0, steiss: 0, hose: 0, halsseite: 0 }
 };

@@ -1,20 +1,16 @@
-/* Saatkrähe: Maße und Farben am Foto geschätzt */
+/* Saatkrähe: nackte helle Haut am Schnabelgrund, steile Stirn, höchster Punkt über dem Auge, spitzer grauer Schnabel, struppige Hosen, violetter Glanz */
+const R = require("./rabenkraehe.js"), H = [142, 132, 126], violett = o => ({ ...o, saum: o.saum && [62, 58, 84], schiller: .14 });
 module.exports = {
-  id: "saatkraehe",
-  name: "Saatkrähe",
-  laenge_cm: 45,
-  gestalt: { rumpf: [1.15, .95, .93], haltung: 25, kopf: .88, hals: [.15, .25], scheitel: .2, stirn: .25, haube: 0, bein: 1, beindicke: 1.5 },
-  schwanz: { l: 1.4, b: 1.35, winkel: -55, kerbe: 0, stufe: .4, spiess: 0 },
-  fluegel: { l: 1.5, spitz: .3 },
-  schnabel: { l: 1.2, h: 1.45, b: 1.1, kegel: .2, bogen: .22, haken: 0, kreuz: 0, oben: [104, 100, 100], unten: [112, 106, 104] },
-  auge: { r: .72, iris: [42, 28, 20], ring: [24, 24, 27] },
-  beinfarbe: [32, 32, 34],
-  farben: { ruecken: [30, 31, 38], schulter: [31, 32, 40], buerzel: [26, 26, 30], oberschwanz: [26, 26, 30], brust: [28, 27, 36], bauch: [26, 26, 28], flanke: [26, 26, 30], steiss: [25, 25, 27], kehle: [26, 26, 30], kinn: [186, 174, 164], halsseite: [26, 26, 30], nacken: [30, 28, 42], scheitel: [29, 28, 40], stirn: [60, 56, 58], zuegel: [180, 168, 160], ueberauge: [26, 26, 30], augenstrich: [26, 26, 30], ohr: [26, 26, 30], wange: [26, 26, 30], bart: [26, 26, 30], kopf: [26, 26, 30] },
-  muster: {  },
-  schwinge: { hand: { c: [28, 29, 36], schiller: .44000000000000006 }, arm: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .44000000000000006, saumbreit: .22 }, schirm: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .44000000000000006, saumbreit: .22 }, handdecken: { c: [28, 29, 36], schiller: .44000000000000006 }, daumen: { c: [28, 29, 36] }, grosse: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .44000000000000006, saumbreit: .22 }, mittlere: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .44000000000000006, saumbreit: .22 }, kleine: { c: [28, 29, 36], saum: [44, 46, 58], schiller: .44000000000000006, saumbreit: .22 }, unter: { c: [28, 29, 36] } },
-  schwanzfedern: { alle: { c: [27, 28, 35] }, aussen: { c: [26, 27, 33] } },
-  wesen: { gang: "laufen", schlag: 5, wippen: 0, gewichte: {  } },
-  feder: .62,
-  schiller: { ueberall: .55, a: [92, 70, 150], b: [138, 53, 165] },
-  kahl: { r: .42, c: [190, 178, 168] },
+  ...R, id: "saatkraehe", name: "Saatkrähe", laenge_cm: 45,
+  gestalt: { ...R.gestalt, rumpf: [1.34, .84, .84], kopf: .8, scheitel: .3, stirn: .2, borsten: 0 },
+  schwanz: { ...R.schwanz, stufe: .45 },
+  schnabel: { l: 2.15, h: 2.55, b: 1.45, kegel: .2, bogen: .06, haken: 0, oben: [102, 97, 98], unten: [118, 110, 106], spitze: [46, 44, 50], spitzeab: .62 },
+  kahl: { r: .43, c: [172, 160, 152] },
+  farben: { ...R.farben, kopf: [38, 38, 48], scheitel: [40, 39, 55], nacken: [42, 40, 54], halsseite: [40, 39, 50], brust: [40, 39, 50], hose: [42, 40, 46] },
+  muster: { brust: R.muster.brust, hose: { art: "strich", farbe: [44, 42, 52], staerke: .9, abstand: .11, gross: 3 }, bauch: { art: "strich", farbe: [48, 46, 58], staerke: .4, abstand: .24, gross: 1.6 } },
+  schwinge: Object.fromEntries(Object.entries(R.schwinge).map(([k, v]) => [k, k === "unter" ? v : violett(v)])),
+  schiller: { ueberall: .09, a: [80, 62, 138], b: [110, 60, 132] },
+  extra(o) { /* die kahle Stelle reicht über Zügel und Kinn, mit unscharfem Federrand */
+    const d = Math.hypot((o.dx - .82) / .5, (o.dy + .22) / .42) - 1 + (o.rauschen(7) - .5) * .5;
+    if (o.dx > .25) { const w = o.auf(.1, -.15, d); o.misch([H[0] + 16 * (o.zufall - .5), H[1] + 16 * (o.zufall - .5), H[2]], w); if (w > .3) o.schiller = 0; } }
 };
