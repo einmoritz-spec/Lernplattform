@@ -3,7 +3,7 @@ const W = [232, 234, 230], D = [36, 46, 72], KAPPE = [62, 108, 168], BL = [74, 1
 const zug = (P, x, y) => { let d = 9; for (let i = 1; i < P.length; i++) { const [a, b] = P[i - 1], [c, e] = P[i], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))); d = Math.min(d, Math.hypot(x - a - u * t, y - b - v * t)); } return d; };
 module.exports = {
   id: "blaumeise", name: "Blaumeise", laenge_cm: 11.5,
-  gestalt: { rumpf: [1.0, .92, .93], haltung: 30, kopf: .95, hals: [.42, .08], kehle: 1.3, scheitel: .08, stirn: .10, bein: .68, beindicke: 1.1 },
+  gestalt: { rumpf: [1.0, .92, .93], haltung: 12, ruecken: 0.6, kopf: .95, hals: [0.2, 0.14], kehle: 1.3, scheitel: .08, stirn: .10, bein: .68, beindicke: 1.1 },
   schwanz: { l: 1.3, b: .95, winkel: -42, kerbe: .06 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.12, spitz: .05 },
   schnabel: { l: .40, h: 1.08, b: 1.0, kegel: .5, oben: [44, 46, 52], unten: [70, 74, 82] }, auge: { r: .92, iris: [38, 24, 18], ring: [34, 38, 52] }, beinfarbe: [84, 98, 122], krallen: [52, 58, 70],
   farben: { ruecken: [122, 134, 86], schulter: [120, 134, 90], buerzel: [128, 142, 100], oberschwanz: [104, 134, 150], bauch: GELB, brust: [222, 194, 56], flanke: [206, 188, 78], steiss: [212, 206, 140], hose: [190, 184, 130], halsseite: [128, 138, 92], kopf: W, nacken: [122, 134, 92], kehle: W, ring: D },
