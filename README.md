@@ -59,6 +59,8 @@ Ein Schalter für alles: `gemeinsam/dunkel.js` setzt `gs-dunkel` am `<html>` (Sp
 
 `Szene.fallen(ort)` lässt Schnee oder Laub von einem Symbol fallen. Der Schneestand je Symbol steht für die Sitzung in `gsp.szene.schnee`, damit Gefallenes beim Zurückkommen nicht plötzlich wieder da ist; es schneit in rund acht Minuten langsam zu. Beim Antippen eines Fachs geschieht das zuerst, die Seite wechselt 0,32 Sekunden später (ohne Bewegung oder ohne Schnee sofort). Die Suche (`js/suche.js`, `bewege`) gleitet aus der Glasleiste der Startseite heraus und beim Schließen zurück; schließen immer mit `Suche.zu()`, bei einem Seitenwechsel mit `Suche.zu(true)`.
 
+**Blumen** (`js/szene-pflanzen.js`): 45 Arten, alle im Code gezeichnet. `ART` hält je Art Blütezeit (`t`, Monat.Tag immer zweistellig: `4.04`), Höhe, Standort, Tageszeiten (`uhr`, in Winterzeit) und die Zeichnung `z(c, q)`. `plan()` verteilt die Trupps je Jahr auf wenige feste Plätze (`PLATZ`, getrennt nach Ufer, Wiese, Düne und Handy); ist keiner frei, fällt die Art dieses Jahr aus und ist im nächsten zuerst dran. Der Stand hängt nur vom Datum ab. War jemand ein paar Tage nicht da (`szene.blumentag`, je Gerät), wächst es beim Öffnen einmal sichtbar nach. Neue Art: Eintrag in `ART`, danach `SzPflanzen.portraet(leinwand, id)` ansehen. Prüfen: `node grundschule/tools/test/szene_pflanzen_test.js` (Server auf 8765).
+
 ## Bildschirmtastatur
 
 `gemeinsam/tastatur.js` + `tastatur-belegung.js` + `tastatur.css` (bisher in Englisch eingebunden): eigene Tastatur für Handy und Tablet statt der Gerätetastatur – kleiner, ohne Wortvorschläge und Autokorrektur. Am PC (Maus als Hauptzeiger) standardmäßig aus.
