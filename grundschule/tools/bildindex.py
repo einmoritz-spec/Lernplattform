@@ -33,6 +33,12 @@ FAECHER = [
     ("schulgarten", "Schulgarten", [("gestalten", "Garten gestalten"), ("anbau", "Anbau und Pflege"), ("ernte", "Ernte und Verwertung"), ("natur", "Natur erleben und schützen")]),
     ("werken", "Werken", [("werkraum", "Werkraum und Planung"), ("papier", "Papier"), ("textil", "Textil"), ("holz", "Holz"),
                           ("modelle", "Modelle und Fahrzeuge"), ("strom", "Strom und Getriebe"), ("programmieren", "Programmieren")]),
+    ("musik", "Musik", [("singen", "Singen und Sprechen"), ("musizieren", "Musizieren"), ("hoeren", "Musik hören"),
+                        ("bewegen", "Musik und Bewegung"), ("zeichen", "Noten und Zeichen"), ("kultur", "Musik in unserer Welt")]),
+    ("kunst", "Kunst", [("farbe", "Farbe"), ("grafik", "Grafik, Druck, Schrift"), ("raum", "Fläche, Körper, Raum"), ("spiel", "Spiel"),
+                        ("kunst", "Kunst begegnen"), ("medien", "Foto und Film")]),
+    ("englisch", "Englisch", [("ich", "Ich und andere"), ("alltag", "Schule und Alltag"), ("natur", "Tiere und Natur"),
+                              ("kultur", "Feste und Länder"), ("texte", "Geschichten und Reime"), ("sprache", "Sprache lernen")]),
 ]
 
 gruppen = []          # [id, name, eltern, sort]

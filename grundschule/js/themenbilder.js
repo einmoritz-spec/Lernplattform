@@ -1,6 +1,6 @@
 /* Illustrationen der Themen: welche es gibt (Zeilen erzeugt von tools/themenbilder/bauen.py, Stilregeln: plan/THEMENBILDER.md).
    Themenbild.von(t) → { src, q } oder null: src randlos 16:9 für die Karte, q annähernd quadratisch für Handy und kleine Flächen.
-   Fehlt eine Illustration, zeigt die App weiter t.bild. Material und Arbeitsblätter behalten immer t.bild. */
+   Fehlt eine Illustration, zeigt die App weiter t.bild und ohne t.bild das Symbol des Fachs (Themenbild.ersatz). Material und Arbeitsblätter behalten immer t.bild. */
 (() => {
 const DA = {
   // ---------- Mathematik ----------
@@ -23,6 +23,18 @@ const DA = {
   //
   werken: "bohren-nageln-leimen buchbinden energie-kraftwerk fahrzeugbau falten-falzen fasern-faeden filzen foerdertechnik grafisch-programmieren holz-baum-brett kleisterpapier-schoepfen knoten-flechten konstruktionen messen-anreissen motor-getriebe naehen-sticken oberflaechen papier-sorten planen-orientierungshilfen praesentieren-bewerten roboterspiel-algorithmen saegen-feilen-schleifen schneiden-kleben stromkreis-modell ton weben werkraum-sicherheit",
   //
+  // ---------- Musik ----------
+  //
+  musik: "bach band-welt bausteine begleiten formen genau-hoeren grundschlag-takt instrumente-bauen kanon klanggeschichten koerperklaenge komponisten konzert-theater lieder-jahr lieder-lernen lieder-welt musik-bewegung musik-erzaehlt musik-malen musik-medien musikland-thueringen noten-lesen notenwerte orchester orff sprechverse-rap stimme taenze tanz-erfinden tonleiter-dur-moll vortragszeichen",
+  //
+  // ---------- Kunst ----------
+  //
+  kunst: "abstrakte-kunst ausstellung-museum bauen-architektur bildaufbau bilder-betrachten collage-montage drucken farben-entdecken farben-herstellen farben-mischen farben-wirkung fotografie kunst-aus-thueringen land-art landschaft-jahreszeiten lebende-bilder malen-techniken masken-verkleiden plastisches-gestalten portraet punkt-linie-muster raeume-verwandeln schattentheater schrift-gestalten spielfiguren spuren-stempeln tiere-in-der-kunst trickfilm zeichnen-hinsehen",
+  //
+  // ---------- Englisch ----------
+  //
+  englisch: "classroom-english einkaufen englischsprachige-welt essen-trinken familie-freunde feste-im-jahr geburtstag-kalender gefuehle halloween haustiere-bauernhof hobbys-medien hoeren-sprechen kennenlernen kleidung koerper lesen-schreiben natur-umwelt reime-lieder schule sprache-entdecken stadt-wege storytelling uhr-tagesablauf weihnachten wetter-jahreszeiten wilde-tiere zahlen-farben zuhause",
+  //
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //
   gestalten: "abschluss begruessung beobachtungen bewegung did-aktivierung did-ausserschulisch did-begabung did-bewegung did-bilderbuch did-bne did-darstellungen did-daz did-diagnose did-differenzierung did-digital did-elternarbeit did-gespraech did-inklusion did-ki did-kooperativ did-lernstrategien did-methoden did-schulrecht did-sichern did-spiele did-sprache did-uebergaenge einstieg gruppen jahr jahreskreis klassenfuehrung kooperativ planung ruhe spiele tagesrituale vertretung",
@@ -32,5 +44,5 @@ const DA = {
   referendariat: "ausbildung besuch bewerbung entwurf lehrprobe muendlich pruefung unterlagen",
 };
 const da = new Set(Object.entries(DA).flatMap(([f, l]) => l.split(" ").filter(Boolean).map(id => f + "/" + id)));
-window.Themenbild = { von: t => { const k = t && t.fach + "/" + t.id; return da.has(k) ? { src: `bilder/themen/${k}.svg`, q: `bilder/themen/${k}-q.svg` } : null; } };
+window.Themenbild = { von: t => { const k = t && t.fach + "/" + t.id; return da.has(k) ? { src: `bilder/themen/${k}.svg`, q: `bilder/themen/${k}-q.svg` } : null; }, ersatz: t => t.bild || `bilder/symbol-${t.fach}.svg` };
 })();

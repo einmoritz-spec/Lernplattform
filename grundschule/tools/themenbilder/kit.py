@@ -184,3 +184,40 @@ def hand(x, y, s=1, haut=1, w=0, aermel=(BLAU, BLAU_D)):
     h, d = HAUT[haut]
     return g(rect(150, -46, 330, 92, h, 30) + rect(150, 10, 330, 36, d, 18) + pfad("M20 -14C40 -34 90 -62 150 -60C190 -58 200 -40 200 0C200 44 170 58 130 56C90 54 60 40 40 28C24 22 26 8 44 8L84 10C60 2 34 4 20 6C2 6 4 -10 20 -14Z", h)
         + pfad("M40 28C24 22 26 8 44 8L96 12C120 20 160 20 200 8C198 46 170 58 130 56C90 54 60 40 40 28Z", d) + rect(250, -60, 300, 120, aermel[0], 24) + rect(250, 10, 300, 50, aermel[1], 24), x, y, s, w)
+
+# ---------- Kunst, Musik, Englisch (Entwürfe, 29.12.2026) ----------
+FACH.update(kunst=("#F9D9E8", "#F3BBD6", "#D8719F", "#7B2A55"), musik=("#FDEBC0", "#F9D98C", "#E0A53A", "#74490F"), englisch=("#CBECF5", "#9FD8EA", "#4BA9C8", "#17566E"))
+def pinsel(l=300, f=ROT, stiel=(HOLZ, HOLZ_D), br=30):
+    """Pinsel, Spitze bei (0, 0), Stiel nach rechts; f = Farbe an den Borsten"""
+    b = br/2; haar = pfad(f"M0 0C{b*1.2} {-b*1.3} {b*2.6} {-b*1.25} {b*4} {-b}V{b}C{b*2.6} {b*1.25} {b*1.2} {b*1.3} 0 0Z", "#5B3A2A")
+    s = haar + in_form(haar, rect(0, -40, b*2.5, 80, f) + rect(0, b*.25, 200, 40, "#1B2440", 0, 'opacity=".2"'))
+    s += rect(b*3.9, -b, b*3.2, br, METALL, 3) + rect(b*3.9, b*.2, b*3.2, b*.8, METALL_D, 2) + "".join(rect(b*x, -b, 3, br, "#9BA7B0") for x in (4.6, 6.3))
+    return s + pfad(f"M{b*7} {-b*.95}C{b*10} {-b*1.15} {b*12} {-b*.8} {l} {-b*.3}Q{l+8} 0 {l} {b*.3}C{b*12} {b*.8} {b*10} {b*1.15} {b*7} {b*.95}Z", stiel[0]) + pfad(f"M{b*7} {b*.15}L{l+4} 0Q{l+4} {b*.3} {l} {b*.3}C{b*12} {b*.8} {b*10} {b*1.15} {b*7} {b*.95}Z", stiel[1]) + linie(f"M{b*8} {-b*.5}L{l*.8} {-b*.35}", "#FFFFFF", 4, 'opacity=".35"')
+def ruecken(x, y, s=1, haut=1, haar="braun", frisur="kurz", kleid=(ROT, ROT_D), arme=None, neig=0):
+    """Kind von hinten, Maße wie mensch() als Halbfigur. frisur: kurz, lang, locken, zoepfe, bob, dutt, kopftuch (Farbe = haar nicht genutzt, TUERKIS)"""
+    h, hd = HAUT[haut]; k, kd = HAAR[haar]; f, fd = kleid; br = 58; arme = arme or ((-76, -36, -72, 34), (76, -36, 72, 34)); o = ""
+    for i, (ex, ey, hx, hy) in enumerate(arme):
+        sx = -46 if i == 0 else 46; c, e = (f, h) if i == 0 else (fd, hd); mx, my = ex+(hx-ex)*.55, ey+(hy-ey)*.55
+        o += linie(f"M{r_(ex)} {r_(ey)}L{r_(hx)} {r_(hy)}", e, 21) + kreis(hx, hy, 15, e) + linie(f"M{sx} -60L{r_(ex)} {r_(ey)}L{r_(mx)} {r_(my)}", c, 31)
+    ru = pfad(f"M{-br} -56C{-br+2} -88 -34 -94 0 -94C34 -94 {br-2} -88 {br} -56L{br-6} 70H{-br+6}Z", f)
+    o = pfad("M-17 -112H17V-86H-17Z", hd) + ru + in_form(ru, pfad("M18 -110C28 -50 20 0 26 74H120V-110Z", fd)) + o
+    kopf = {"lang": "M-60 -6C-62 -84 62 -84 60 -6L64 78C40 92 -40 92 -64 78Z", "bob": "M-60 -6C-66 -86 66 -86 60 -6L62 40C36 52 -36 52 -62 40Z"}.get(frisur, "M-56 -10C-60 -84 60 -84 56 -10C54 22 34 44 0 44C-34 44 -54 22 -56 -10Z")
+    a, b = (TUERKIS, TUERKIS_D) if frisur == "kopftuch" else (k, kd)
+    q = "" if frisur in ("lang", "bob", "kopftuch") else kreis(-55, 4, 11, h) + kreis(55, 4, 11, hd)
+    if frisur == "zoepfe": q += ell(-66, 34, 17, 42, k, 14) + ell(66, 34, 17, 42, kd, -14)
+    if frisur == "locken": q += "".join(kreis(48*cos(t), 48*sin(t)-10, 24, k if cos(t) < .3 else kd) for t in [i*2*pi/11 for i in range(11)])
+    if frisur == "kopftuch": kopf = "M-58 -8C-62 -86 62 -86 58 -8C58 30 74 60 62 78C30 92 -30 92 -62 78C-74 60 -58 30 -58 -8Z"
+    q += pfad(kopf, a) + in_form(pfad(kopf, "#000"), pfad("M18 -100C46 -30 40 40 16 100H100V-100Z", b))
+    if frisur == "zoepfe": q += linie("M0 -64V40", kd, 3) + kreis(-58, 0, 9, GELB) + kreis(58, 0, 9, GELB)
+    if frisur == "dutt": q += kreis(0, -50, 30, k) + in_form(kreis(0, -50, 30, "#000"), rect(8, -90, 40, 80, kd))
+    return g(o + g(q, 0, -146, 1, neig), x, y, s)
+def flache_hand(haut=1, aermel=(BLAU, BLAU_D), daumen="rechts", arm=260):
+    """offene Hand von hinten, Finger nach oben, Handmitte (0, 0), Arm nach unten"""
+    h, d = HAUT[haut]; s = 1 if daumen == "rechts" else -1
+    o = rect(-34, 30, 68, arm, h, 20) + linie(f"M{s*30} 26Q{s*66} 6 {s*70} -30", d if s > 0 else h, 25)
+    o += "".join(linie(f"M{x} 0L{x*1.12:.0f} {-l}", h, 22.5) for x, l in ((-34, 72 if s > 0 else 92), (-11.5, 96), (11.5, 98), (34, 92 if s > 0 else 72)))
+    o += "".join(linie(f"M{x} -20L{x*1.06:.0f} -62", d, 3) for x in (-23, 0, 23)) + rect(-46, -24, 92, 78, h, 24) + pfad("M46 -10V40Q46 54 26 54H4C30 44 34 10 30 -14Z", d)
+    return o + rect(-46, 74, 92, arm, aermel[0], 16) + rect(8, 74, 38, arm, aermel[1], 16) + rect(-50, 70, 100, 20, aermel[1], 9)
+def augen_zu(x, y, s, haut, haar="braun"):
+    """schließt die Augen einer mensch()-Figur an derselben Stelle"""
+    h = HAUT[haut][0]; return g("".join(ell(a, 1, 9, 10, h) + linie(f"M{a-9} 1Q{a} 9 {a+9} 1", HAAR[haar][1], 4.5) for a in (-19, 19)), x, y-146*s, s)

@@ -7,7 +7,7 @@
    Auswahl je Klasse und Feld (einst „thema“, weitere Felder „thema2“ …). Plan: plan/TAFEL_THEMA_PLAN.md. */
 (() => {
   const { $, $$, ic, esc, einst, speichern, W } = KL;
-  const FACH = { sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", deutsch: "Deutsch", mathe: "Mathematik", werken: "Werken" };
+  const FACH = Faecher.namen();
   const IC = {
     such: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-3.5-3.5", zurueck: "M15 5l-7 7 7 7", vor: "M9 5l7 7-7 7",
     raster: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z", plus: "M12 5v14M5 12h14", x: "M6 6l12 12M18 6L6 18",

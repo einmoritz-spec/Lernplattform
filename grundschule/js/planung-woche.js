@@ -19,14 +19,14 @@
   const minuten = s => { const m = /^(\d{1,2}):(\d{2})$/.exec(s || ""); return m ? +m[1] * 60 + +m[2] : null; };
 
   /* Fächer im Stundenplan: die des Portals (planbar mit Themen) und weitere (grau) */
-  const PORTAL = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"];
+  const PORTAL = Faecher.planbar();
   const NAMEN = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken",
     englisch: "Englisch", sport: "Sport", musik: "Musik", kunst: "Kunst", religion: "Religion / Ethik", foerder: "Förderstunde", freiarbeit: "Freiarbeit",
     schwimmen: "Schwimmen", wochenplan: "Wochenplan", lesen: "Lesezeit", projekt: "Projekt", computer: "Computer" };
   const KURZ = { mathe: "Mathe", sachunterricht: "HSK", schulgarten: "Garten", religion: "Reli/Ethik" };
   /* ganz kurz für schmale Bildschirme (Stundenplan-Raster am Handy) */
   const KUERZEL = { mathe: "Ma", deutsch: "De", sachunterricht: "HSK", schulgarten: "SG", werken: "We", englisch: "En", sport: "Sp", musik: "Mu", kunst: "Ku", religion: "Re", foerder: "Fö", freiarbeit: "FA", schwimmen: "Sw" };
-  const ANDERE = ["englisch", "sport", "musik", "kunst", "religion", "foerder", "freiarbeit", "schwimmen"];
+  const ANDERE = ["englisch", "sport", "musik", "kunst", "religion", "foerder", "freiarbeit", "schwimmen"].filter(f => !PORTAL.includes(f));
   const fachName = f => NAMEN[f] || f || "";
   const istPortal = f => PORTAL.includes(f);
   const ZEITEN = [["08:00", "08:45"], ["08:50", "09:35"], ["09:55", "10:40"], ["10:45", "11:30"], ["11:50", "12:35"], ["12:40", "13:25"]];

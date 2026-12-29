@@ -72,7 +72,7 @@
     $("#peThema", el).onclick = x => L().themaWaehlen(x.currentTarget, e, () => { const tt = themaVon(e); if (tt) e.fach = tt.fach; aendern(true); });
     $("#peUeber", el).onclick = () => semAnsicht ? semDrucken(e) : uebersichtDrucken(e);
     $$("[data-ans]", el).forEach(b => b.onclick = () => { e.ansicht = b.dataset.ans; aendern(true); });
-    $("#peFach", el)?.addEventListener("click", x => L().pop(x.currentTarget, `<div class="pl-pop-titel">Fach</div>${Object.entries(FACHNAME).map(([k, n]) => `<button class="pl-pop-eintrag ${e.fach === k ? "an" : ""}" data-fach="${k}">${esc(n)}</button>`).join("")}`, pp => {
+    $("#peFach", el)?.addEventListener("click", x => L().pop(x.currentTarget, `<div class="pl-pop-titel">Fach</div>${Object.entries(FACHNAME).filter(([k]) => Faecher.an(k)).map(([k, n]) => `<button class="pl-pop-eintrag ${e.fach === k ? "an" : ""}" data-fach="${k}">${esc(n)}</button>`).join("")}`, pp => {
       pp.onclick = y => { const b = y.target.closest("[data-fach]"); if (!b) return; e.fach = b.dataset.fach; pp.remove(); aendern(true); };
     }));
     if (semAnsicht) { semBinden(el, e, { aendern, fach }); return; }
