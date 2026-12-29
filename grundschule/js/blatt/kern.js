@@ -89,6 +89,7 @@ async function schriftenLaden(doc) {
   basisDa ||= Promise.all(SCHRIFTEN_BASIS.map(f => document.fonts.load(f).catch(() => {})));
   await basisDa;
   await Promise.all(spaetFuer(doc).map(f => schriftSpaet(f)));
+  if (doc && /"typ":"liedblatt"/.test(JSON.stringify(doc.bs || []))) await AB.musikLaden?.();   // Noten des Liedblatts, sonst fehlen sie beim Drucken
   if (neu) { messCache.clear(); setTimeout(() => { schriftSpaet("GSB"); schriftSpaet("Noto"); }, 3000); }
   await arten;
 }
