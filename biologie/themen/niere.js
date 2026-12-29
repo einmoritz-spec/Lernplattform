@@ -1,7 +1,7 @@
 import { aussagen, begriffe, besch, bild } from '../helfer.js';
 import { tabelle } from '../diagramm.js';
 const M = {
-  harn: tabelle({ titel: 'Stoffmengen in Gramm je Liter', modell: true, kopf: ['Stoff', 'Blutplasma', 'Primärharn', 'Urin'], zeilen: [['Eiweiß', '75', '0', '0'], ['Glucose', '1', '1', '0'], ['Harnstoff', '0,3', '0,3', '20']] }),
+  harn: tabelle({ titel: 'Gehalt in Gramm je Liter', modell: true, kopf: ['Stoff', 'Blutplasma', 'Primärharn', 'Urin'], zeilen: [['Eiweiß', '75', '0', '0'], ['Glucose', '1', '1', '0'], ['Harnstoff', '0,3', '0,3', '20']] }),
 };
 const B = begriffe([
   ['Harnstoff', 'Abfallstoff aus dem Abbau von Proteinen'],

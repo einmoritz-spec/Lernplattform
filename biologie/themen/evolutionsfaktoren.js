@@ -77,7 +77,7 @@ export default {
         { frage: 'Was schafft als einziger Faktor völlig neue Allele?', richtig: 'Mutation', falsch: ['Selektion', 'Gendrift', 'Isolation'] },
         { frage: 'Wie nennt man die Gesamtheit aller Allele einer Population?', richtig: 'Genpool', falsch: ['Genotyp', 'Genom', 'Genfluss'], erkl: 'Der Genotyp beschreibt ein Individuum, der Genpool die ganze Population.' },
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Verändern sich Allelhäufigkeiten durch Zufall, spricht man von {Gendrift}. Der Austausch von Allelen durch Zuwanderung heißt {Genfluss}.', dazu: ['Selektion', 'Rekombination'] },
-        { art: 'zuordnen', frage: 'Welcher Evolutionsfaktor wirkt hier?', paare: [['ein Kopierfehler erzeugt ein neues Allel', 'Mutation'], ['Crossing-over mischt elterliche Allele', 'Rekombination'], ['ein Sturm tötet zufällig viele Käfer', 'Gendrift'], ['zugewanderte Frösche pflanzen sich ein', 'Genfluss']] },
+        { art: 'zuordnen', frage: 'Welcher Evolutionsfaktor wirkt hier?', paare: [['ein Kopierfehler erzeugt ein neues Allel', 'Mutation'], ['Crossing-over mischt elterliche Allele', 'Rekombination'], ['ein Sturm tötet zufällig viele Käfer', 'Gendrift'], ['zugewanderte Frösche pflanzen sich hier fort', 'Genfluss']] },
         A.eine,
       ],
       mittel: [

@@ -49,7 +49,7 @@ export default {
     ] },
     { titel: 'Telomere und Altern', teile: [
       { art: 'bild', ...S.telomer, unterschrift: 'Telomere als Schutzkappen an den Enden der Chromosomen' },
-      '**Telomere** sind kurze, vielfach wiederholte Basenfolgen an den Chromosomenenden. Die DNA-Polymerase kann das Ende des Folgestrangs nicht vollständig kopieren. Deshalb werden Telomere bei jeder Teilung etwas kürzer. Sind sie zu kurz, teilt sich die Zelle nicht mehr. Das Enzym **Telomerase** verlängert sie wieder. Es ist in Keimzellen und Stammzellen aktiv, in den meisten Körperzellen kaum, in vielen Krebszellen dagegen wieder.',
+      '**Telomere** sind kurze, vielfach wiederholte Basenfolgen an den Chromosomenenden. Die DNA-Polymerase kann das Ende des Folgestrangs nicht vollständig kopieren. Deshalb werden Telomere bei jeder Teilung etwas kürzer. Sind sie zu kurz, teilt sich die Zelle nicht mehr. Das gilt als eine von mehreren Ursachen des Alterns. Das Enzym **Telomerase** verlängert sie wieder. Es ist in Zellen der Keimbahn und in Stammzellen aktiv, in den meisten Körperzellen kaum, in vielen Krebszellen dagegen wieder.',
     ] },
     { titel: 'Das Karyogramm', teile: [
       bild('karyo-frau', 'Karyogramm des Menschen'),

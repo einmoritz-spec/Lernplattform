@@ -76,7 +76,7 @@ export default {
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Für die Fotosynthese braucht die Pflanze {Licht}, Wasser und {Kohlenstoffdioxid}. Es entstehen Traubenzucker und {Sauerstoff}.', dazu: [] },
         { frage: 'Welches Pflanzenorgan verankert die Pflanze im Boden?', richtig: 'Wurzel', falsch: ['Sprossachse', 'Laubblatt', 'Blüte'], erkl: 'Die Wurzel hält die Pflanze fest und nimmt Wasser auf.' },
         { frage: 'Was braucht ein grünes Blatt, um Traubenzucker herzustellen?', richtig: ['Licht', 'Kohlenstoffdioxid'], falsch: ['Sauerstoff', 'Stärke'], erkl: 'Aus Wasser und Kohlenstoffdioxid entsteht mithilfe von Licht Traubenzucker. Sauerstoff wird dabei frei.' },
-        { art: 'reihenfolge', frage: 'Ordne die Pflanzenteile von unten nach oben.', folge: ['Wurzelhaare im Boden', 'Hauptwurzel', 'Stängel', 'Blüte an der Spitze'] },
+        { art: 'reihenfolge', frage: 'Ordne die Pflanzenteile von unten nach oben.', folge: ['Spitze der Wurzel', 'oberer Teil der Wurzel', 'Stängel', 'Blüte an der Spitze'] },
         { frage: 'Wie viel Wasser fehlt nach 2 Tagen im Glas mit dem Zweig mit allen Blättern?', richtig: '24 ml', falsch: ['13 ml', '2 ml', '26 ml'], erkl: 'Die Säule für alle Blätter reicht bis 24 ml.', bild: M.wasser },
         A.eine,
       ],

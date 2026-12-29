@@ -72,7 +72,7 @@ export default {
         { frage: 'Welches Hormon hemmt am Ende der langsamen Stressachse deren Beginn?', richtig: 'Cortisol', falsch: ['Adrenalin', 'Insulin', 'Thyroxin'] },
         { frage: 'Wo liegt der Rezeptor eines Steroidhormons wie Cortisol?', richtig: 'im Zellplasma oder Zellkern', falsch: ['außen an der Zellmembran', 'in der Membran der Vesikel', 'im synaptischen Spalt'], erkl: 'Steroidhormone sind fettlöslich und gelangen durch die Membran in die Zelle.' },
         { art: 'zuordnen', frage: 'Ordne jedes Hormon seinem Bildungsort zu.', paare: [['CRH', 'Hypothalamus'], ['ACTH', 'Hypophyse'], ['Cortisol', 'Nebennierenrinde'], ['Adrenalin', 'Nebennierenmark'], ['Insulin', 'Bauchspeicheldrüse']] },
-        { frage: 'Was ist typisch für Eustress?', richtig: ['Er ist meist von kurzer Dauer.', 'Er kann die Leistung steigern.'], falsch: ['Er schwächt auf Dauer die Abwehr.', 'Er stört über lange Zeit den Schlaf.'], erkl: 'Die beiden letzten Folgen sind für lang anhaltenden Disstress kennzeichnend.' },
+        { frage: 'Was ist typisch für Eustress?', richtig: ['Er ist meist von kurzer Dauer.', 'Er kann die Leistung steigern.'], falsch: ['Er schwächt auf Dauer die Abwehr.', 'Er stört über lange Zeit den Schlaf.'], erkl: 'Geschwächte Abwehr und gestörter Schlaf sind für lang anhaltenden Disstress kennzeichnend.' },
         A.eine,
       ],
       mittel: [

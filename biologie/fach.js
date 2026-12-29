@@ -27,7 +27,7 @@ export default {
   ],
   themen: [
     t('lebewesen', '5-6', 'lebewesen', 'Merkmale von Lebewesen', 'Fünf Merkmale, Lebewesen erkennen, Lupe', 'stoffwechsel reizbarkeit fortpflanzung entwicklung wachstum biologie lupe'),
-    t('forschen', '5-6', 'lebewesen', 'Wie Biologen forschen', 'Wie du aus einer Frage einen fairen Versuch machst und ihn richtig aufschreibst.', 'Protokoll, Experiment, Versuch, Vermutung, Kontrolle, Modell'),
+    t('forschen', '5-6', 'lebewesen', 'Wie Biologen forschen', 'Frage, Vermutung, Kontrollversuch, Protokoll, Modell', 'Protokoll, Experiment, Versuch, Vermutung, Kontrolle, Modell'),
     t('haustiere', '5-6', 'lebewesen', 'Haustiere und Nutztiere halten', 'Züchtung, artgerechte Haltung, Verantwortung', 'züchtung wildform artgerecht rasse nutztier tierschutzgesetz'),
     t('saeugetiere', '5-6', 'wirbeltiere', 'Säugetiere', 'Fell, Säugen, Gebisse, Angepasstheit', 'säugen gleichwarm gebärmutter fangzahn winterschlaf winterruhe fluchttier'),
     t('voegel', '5-6', 'wirbeltiere', 'Vögel', 'Federn, leichter Körper, Ei', 'schwungfeder daunenfeder luftsäcke brustbeinkamm keimscheibe dotter hagelschnur'),

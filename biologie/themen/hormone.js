@@ -106,7 +106,7 @@ export default {
       ],
       mittel: [
         { frage: 'Welche Deutung passt zu Person X?', richtig: 'Sie bildet kaum Insulin, wie bei Diabetes Typ 1.', falsch: ['Sie bildet viel Insulin, wie bei Diabetes Typ 2.', 'Sie bildet genug Insulin, wie bei Gesunden üblich.', 'Sie nimmt keine Glucose aus ihrem Darm auf.'], erkl: 'Trotz des Getränks steigt ihr Insulin nicht an.', bild: M.insulin },
-        { art: 'zahl', frage: 'Wie viel Gramm Glykogen verliert die Leber in den ersten 12 Stunden im Mittel pro Stunde? Runde auf eine Stelle.', wert: 4.2, einheit: 'g', tol: 0.0238, weg: ['100 g minus 50 g = 50 g', '50 g : 12 h = 4,2 g je Stunde'], bild: M.leber },
+        { art: 'zahl', frage: 'Wie viel Gramm Glykogen verliert die Leber in den ersten 12 Stunden im Mittel pro Stunde? Runde auf eine Nachkommastelle.', wert: 4.2, einheit: 'g', tol: 0.0238, weg: ['100 g minus 50 g = 50 g', '50 g : 12 h = 4,2 g je Stunde'], bild: M.leber },
         { frage: 'Warum nimmt das Glykogen in der Leber beim Fasten ab?', richtig: 'Glucagon veranlasst den Abbau, die Glucose geht ins Blut.', falsch: ['Insulin veranlasst den Abbau, die Glucose geht ins Blut.', 'Glucagon veranlasst den Aufbau, die Glucose bleibt dort.', 'Insulin veranlasst den Aufbau, die Glucose geht in Muskeln.'], erkl: 'Ohne Nahrung hält die Leber so den Blutzucker nahe am Normalwert.', bild: M.leber },
       ],
       schwer: [

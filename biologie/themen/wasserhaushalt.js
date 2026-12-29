@@ -39,7 +39,7 @@ export default {
       { art: 'formel', tex: 'S = O - W', text: 'Saugkraft S gleich osmotischer Wert O minus Wanddruck W' },
       'Bei voller Zelle ist O = W, dann nimmt sie kein Wasser mehr auf. Bei beginnender Plasmolyse ist W = 0 und S = O. **Deplasmolyse** heißt die Umkehr in hypotonischer Lösung.',
       { art: 'bild', ...S.zustandsdiagramm, unterschrift: 'Osmotisches Zustandsdiagramm: Druck in Abhängigkeit vom Zellvolumen' },
-      'So liest du es: Links ist die Zelle plasmolysiert, der Wanddruck ist null. Je mehr Wasser einströmt, desto stärker drückt die Zelle gegen die Wand. Dabei sinkt der osmotische Wert leicht, weil der Zellsaft verdünnt wird. Wo sich O und W schneiden, ist die Saugkraft null.',
+      'So liest du es: Links ist die Zelle plasmolysiert, der Wanddruck ist null. Ab der Grenzplasmolyse gilt: Je mehr Wasser einströmt, desto stärker drückt der Zellinhalt gegen die Wand. Dabei sinkt der osmotische Wert leicht, weil der Zellsaft verdünnt wird. Wo sich O und W schneiden, ist die Saugkraft null.',
     ] },
     { titel: 'Der Weg des Wassers', teile: [
       { art: 'liste', nummern: true, punkte: ['**Wurzelhaare** nehmen Wasser osmotisch auf. Mineralsalz-Ionen werden aktiv aufgenommen.', 'Der **Casparysche Streifen** in der Endodermis zwingt Wasser und Ionen durch die Zellen und macht so eine Kontrolle möglich.', 'Im **Xylem** steigt eine zusammenhängende Wassersäule auf.', 'Durch die **Spaltöffnungen** verdunstet Wasser (**Transpiration**).'] },

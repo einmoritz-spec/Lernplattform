@@ -81,7 +81,7 @@ export default {
         { art: 'luecken', frage: 'Ergänze die Lücken.', text: 'Fische atmen mit {Kiemen}. Ihre Eier im Wasser nennt man {Laich}.', dazu: ['Lungen', 'Kaulquappen'] },
         { frage: 'Wozu dient der Schleim auf der Haut eines Fisches vor allem?', richtig: 'Er verringert den Widerstand und schützt.', falsch: ['Er nimmt den Sauerstoff aus dem Wasser auf.', 'Er sorgt für den Auftrieb beim Schweben.', 'Er hält die Körperwärme im kalten Wasser.'], erkl: 'Der glatte Schleim lässt das Wasser besser vorbeigleiten und schützt die Haut.' },
         { frage: 'Was trifft auf Haie zu?', richtig: ['Sie atmen mit Kiemen.', 'Sie haben keine Schwimmblase.'], falsch: ['Sie säugen ihre Jungen.', 'Sie holen an der Oberfläche Luft.'], erkl: 'Haie sind Fische. Sie atmen unter Wasser und haben keine Schwimmblase.' },
-        { frage: 'Wie oft schlagen die Kiemendeckel bei 20 °C in einer Minute?', richtig: '75 mal', falsch: ['55 mal', '40 mal', '100 mal'], erkl: 'Bei 20 °C liest du 75 Schläge ab.', bild: M.deckel },
+        { frage: 'Wie oft schlagen die Kiemendeckel bei 20 °C in einer Minute?', richtig: '75-mal', falsch: ['55-mal', '40-mal', '100-mal'], erkl: 'Bei 20 °C liest du 75 Schläge ab.', bild: M.deckel },
         A.eine,
       ],
       mittel: [

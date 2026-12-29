@@ -49,7 +49,7 @@ export default {
     ] },
     { titel: 'Medizin, die zum Erbgut passt', teile: [
       '**Personalisierte Medizin** wählt Mittel nach genetischen Merkmalen aus. Vor manchen Krebstherapien prüft man zum Beispiel, ob der Tumor eine bestimmte Mutation trägt. Nur dann hilft das Mittel.',
-      '**Reproduktionsmedizin:** Bei der **In-vitro-Fertilisation** (IVF) werden Eizellen im Labor befruchtet und in die Gebärmutter übertragen. Bei der **Präimplantationsdiagnostik** (PID) untersucht man Zellen des Embryos vorher auf schwere Erbkrankheiten. In Deutschland ist sie nur in Ausnahmefällen erlaubt, eine Ethikkommission muss zustimmen.',
+      '**Reproduktionsmedizin:** Bei der **In-vitro-Fertilisation** (IVF) werden Eizellen im Labor befruchtet und die Embryonen in die Gebärmutter übertragen. Bei der **Präimplantationsdiagnostik** (PID) untersucht man Zellen des Embryos vorher auf schwere Erbkrankheiten. In Deutschland ist sie nur in Ausnahmefällen erlaubt, eine Ethikkommission muss zustimmen.',
       { art: 'tabelle', kopf: ['Dafür spricht', 'Dagegen spricht'], zeilen: [['Paare mit hohem Risiko können schweres Leid vermeiden', 'Embryonen werden ausgewählt und verworfen'], ['spätere Schwangerschaftsabbrüche werden seltener', 'Sorge vor Druck auf Menschen mit Behinderung']] },
     ] },
     { titel: 'Häufige Irrtümer', teile: [

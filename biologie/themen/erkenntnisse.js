@@ -44,11 +44,11 @@ export default {
       'Treten zwei Größen gemeinsam auf, spricht man von einer **Korrelation**. Eine Ursache ist damit nicht belegt. Oft steckt ein dritter Faktor dahinter: Eisverkauf und Sonnenbrände steigen beide, weil die Sonne scheint.',
     ] },
     { titel: 'Modelle', teile: [
-      'Modelle vereinfachen. Beurteile sie nach zwei Fragen: Was erklären sie, und wo weichen sie vom Original ab? Das Lotka-Volterra-Modell beschreibt gekoppelte Schwankungen von Räuber und Beute, lässt aber Nahrungsangebot, Krankheiten und weitere Arten weg.',
+      'Modelle vereinfachen. Beurteile sie nach zwei Fragen: Was erklären sie, und wo weichen sie vom Original ab? Das Lotka-Volterra-Modell beschreibt gekoppelte Schwankungen von Räuber und Beute, lässt aber das Nahrungsangebot der Beute, Krankheiten und weitere Arten weg.',
     ] },
     { titel: 'Diagramme auswerten', teile: [
       { art: 'liste', nummern: true, punkte: ['**Beschreiben:** Thema, Achsen mit Einheiten, Verlauf mit konkreten Werten', '**Deuten:** Verlauf mit Fachwissen erklären', '**Schluss ziehen:** auf Frage oder Hypothese beziehen, Grenzen nennen'] },
-      { art: 'beispiel', aufgabe: 'Ein Enzym wird bei pH 4, 7 und 10 getestet. Gemessen werden 5, 90 und 12 µmol Produkt je Minute. Werte die Daten aus.', schritte: ['Beschreiben: Die Produktbildung ist bei pH 7 mit 90 µmol je Minute am größten und bei pH 4 und 10 sehr klein.', 'Deuten: Abweichende pH-Werte ändern Ladungen von Aminosäureresten. Das aktive Zentrum verliert seine passende Form.', 'Schluss: Das Optimum liegt im neutralen Bereich. Für den genauen Wert braucht es weitere Messungen zwischen pH 5 und 9.'] },
+      { art: 'beispiel', aufgabe: 'Ein Enzym wird bei pH 4, 7 und 10 getestet. Gemessen werden 5, 90 und 12 µmol Produkt je Minute. Werte die Daten aus.', schritte: ['Beschreiben: Die Produktbildung ist bei pH 7 mit 90 µmol je Minute am größten und bei pH 4 und 10 sehr klein.', 'Deuten: Abweichende pH-Werte ändern Ladungen von Aminosäureresten. Das aktive Zentrum verliert seine passende Form.', 'Schluss: Das Optimum liegt vermutlich im neutralen Bereich. Für den genauen Wert braucht es weitere Messungen zwischen pH 5 und 9.'] },
     ] },
     { titel: 'Häufige Irrtümer', teile: [
       { art: 'irrtum', falsch: 'Die Evolutionstheorie ist nur eine Vermutung.', richtig: 'Eine wissenschaftliche Theorie ist durch sehr viele Befunde gestützt.' },
@@ -89,7 +89,7 @@ export default {
       ],
       schwer: [
         { art: 'offen', frage: 'Entwickle ein Experiment zu der Hypothese, dass Koffein die Herzfrequenz von Wasserflöhen erhöht. Nenne Variablen und Kontrolle.', muster: 'Unabhängige Variable ist die Koffeinkonzentration, abhängige die Herzschläge je Minute. Mehrere Wasserflöhe je Gruppe werden in Wasser mit verschiedenen, niedrigen Konzentrationen gezählt. Die Kontrolle enthält nur Wasser. Temperatur, Licht und Wartezeit bleiben gleich. Steigt die Frequenz gegenüber der Kontrolle nicht, ist die Hypothese widerlegt.', punkte: ['unabhängige und abhängige Variable', 'Kontrolle ohne Koffein', 'konstante Bedingungen', 'mehrere Tiere'] },
-        { frage: 'Eine Studie findet bei Menschen, die viel Kaffee trinken, häufiger Lungenkrebs. Was muss zuerst geprüft werden?', richtig: 'ob Kaffeetrinkende häufiger rauchen', falsch: ['ob Kaffee braun färbt', 'ob Lungenkrebs erblich sein kann', 'ob der Kaffee teuer war'], erkl: 'Rauchen kann mit beiden Größen zusammenhängen und das Ergebnis erklären.' },
+        { frage: 'Eine Studie findet bei Menschen, die viel Kaffee trinken, häufiger Lungenkrebs. Was muss zuerst geprüft werden?', richtig: 'ob Kaffeetrinkende häufiger rauchen', falsch: ['ob Koffein den Puls erhöht', 'ob Lungenkrebs erblich sein kann', 'ob Kaffee die Zähne verfärbt'], erkl: 'Rauchen kann mit beiden Größen zusammenhängen und das Ergebnis erklären.' },
         { art: 'offen', frage: 'Beurteile die Aussage: „Die Hypothese wurde zehnmal bestätigt, also ist sie bewiesen.“', muster: 'Zehn passende Ergebnisse stützen die Hypothese stark. Ein Beweis sind sie nicht, denn ein einziges gut gesichertes Gegenergebnis kann zeigen, dass sie so nicht gilt. Aussagekräftig wird die Bestätigung erst, wenn ernsthaft versucht wurde, sie zu widerlegen.', punkte: ['Bestätigung stützt', 'kein endgültiger Beweis', 'Widerlegung bleibt möglich'] },
         A.berichtige,
       ] },

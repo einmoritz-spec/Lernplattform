@@ -2,7 +2,7 @@ import { aussagen, begriffe } from '../helfer.js';
 import * as S from '../schemata.js';
 import { balken, tabelle } from '../diagramm.js';
 const M = {
-  kresse: balken({ titel: 'Gekeimte Samen nach fünf Tagen', modell: true, y: 'Anzahl von 20', namen: ['hell, feucht', 'trocken', 'dunkel, feucht', 'kalt, dunkel'], reihen: [['Kresse', [19, 0, 18, 2]]] }),
+  kresse: balken({ titel: 'Kresse: hell, warm und feucht, wenn nichts anderes dasteht', modell: true, y: 'Anzahl von 20 nach 5 Tagen', namen: ['hell, feucht', 'trocken', 'dunkel, feucht', 'kalt, dunkel'], reihen: [['Kresse', [19, 0, 18, 2]]] }),
   asseln: tabelle({ titel: '20 Asseln in einer Kammer mit zwei Hälften', modell: true, kopf: ['Minute', 'feuchte Hälfte', 'trockene Hälfte'], zeilen: [['0', '10', '10'], ['5', '14', '6'], ['10', '17', '3']] }),
 };
 const B = begriffe([
@@ -78,7 +78,7 @@ export default {
         A.eine,
       ],
       mittel: [
-        { frage: 'Lena will wissen, ob Dünger Tomaten wachsen lässt. Pflanze A bekommt Dünger und steht am Fenster. Pflanze B bekommt keinen und steht im Keller. Was ist der Fehler?', richtig: 'Es sind zwei Bedingungen verschieden.', falsch: ['Tomaten brauchen niemals Dünger.', 'Der Versuch hat zu wenig Wasser.', 'Man darf Pflanzen nicht vergleichen.'], erkl: 'Dünger und Licht unterscheiden sich. So bleibt offen, woran der Unterschied liegt.' },
+        { frage: 'Lena will wissen, ob Dünger Tomaten wachsen lässt. Pflanze A bekommt Dünger und steht am Fenster. Pflanze B bekommt keinen und steht im Keller. Was ist der Fehler?', richtig: 'Es sind mehrere Bedingungen verschieden.', falsch: ['Tomaten brauchen niemals Dünger.', 'Der Versuch hat zu wenig Wasser.', 'Man darf Pflanzen nicht vergleichen.'], erkl: 'Nicht nur der Dünger, auch Licht und Wärme unterscheiden sich. So bleibt offen, woran der Unterschied liegt.' },
         { frage: 'Du prüfst, ob Asseln lieber im Dunkeln sitzen. Was muss in beiden Hälften gleich sein?', richtig: ['die Feuchtigkeit', 'die Temperatur', 'der Boden'], falsch: ['die Helligkeit'], erkl: 'Die Helligkeit ist die Bedingung, die du untersuchst. Sie muss verschieden sein.' },
         { art: 'zuordnen', frage: 'Ordne jedem Teil des Protokolls ein Beispiel zu.', paare: [['Frage', 'Keimt Kresse im Dunkeln?'], ['Vermutung', 'Ich glaube, sie keimt auch dort.'], ['Beobachtung', '18 von 20 Samen sind gekeimt.'], ['Deutung', 'Kresse braucht zum Keimen kein Licht.']] },
         A.mehrere,
@@ -92,7 +92,7 @@ export default {
     { id: 'material', titel: 'Material auswerten', text: 'Diagramme und Tabellen lesen, deuten und erklären.',
       leicht: [
         { frage: 'Unter welcher Bedingung ist kein Samen gekeimt?', richtig: 'trocken', falsch: ['hell, feucht', 'dunkel, feucht', 'kalt, dunkel'], erkl: 'Der Balken für trocken hat die Höhe null.', bild: M.kresse },
-        { art: 'zahl', frage: 'Wie viele Asseln sitzen nach zehn Minuten in der feuchten Hälfte?', wert: 17, einheit: 'Asseln', tol: 0.001, weg: ['In der letzten Zeile steht der Wert 17'], bild: M.asseln },
+        { art: 'zahl', frage: 'Wie viele Asseln sitzen nach zehn Minuten in der feuchten Hälfte?', wert: 17, einheit: 'Asseln', tol: 0.001, weg: ['In der letzten Zeile steht der Wert 17.'], bild: M.asseln },
         { frage: 'Wie viele Samen lagen in jeder Schale?', richtig: '20', falsch: ['19', '18', '5'], erkl: 'Die Beschriftung sagt: Anzahl von 20.', bild: M.kresse },
       ],
       mittel: [
@@ -102,7 +102,7 @@ export default {
       ],
       schwer: [
         { frage: 'Mia sagt: „Die Kälte ist schuld, dass bei trocken nichts keimt.“ Was stimmt?', richtig: 'Es liegt am fehlenden Wasser, die Schale stand warm.', falsch: ['Es liegt am Licht, die Schale stand dunkel.', 'Mia hat recht, die Schale stand kalt.', 'Man kann aus dem Versuch nichts ablesen.'], erkl: '„Trocken“ unterscheidet sich von „hell, feucht“ nur im Wasser.', bild: M.kresse },
-        { art: 'offen', frage: 'Beurteile, ob der Versuch schon beweist, dass alle Asseln Feuchtigkeit bevorzugen.', muster: 'Der Versuch spricht dafür, weil nach zehn Minuten 17 von 20 im Feuchten sitzen. Es ist aber nur ein Durchgang mit 20 Tieren. Man sollte ihn wiederholen und die Hälften tauschen, damit zum Beispiel die Helligkeit keine Rolle spielt.', punkte: ['17 von 20 im Feuchten', 'Wiederholung nötig', 'andere Bedingungen ausschließen'], bild: M.asseln },
+        { art: 'offen', frage: 'Beurteile, ob der Versuch schon beweist, dass alle Asseln Feuchtigkeit bevorzugen.', muster: 'Der Versuch spricht dafür, weil nach zehn Minuten 17 von 20 im Feuchten sitzen. Dass alle Asseln Feuchtigkeit bevorzugen, ist damit nicht bewiesen: 3 sitzen im Trockenen, und es ist nur ein Durchgang mit 20 Tieren. Man sollte ihn wiederholen und die Hälften tauschen, damit zum Beispiel die Helligkeit keine Rolle spielt.', punkte: ['17 von 20 im Feuchten, also nicht alle', 'Wiederholung nötig', 'andere Bedingungen ausschließen'], bild: M.asseln },
         { art: 'zahl', frage: 'Um wie viele Tiere hat die Zahl in der feuchten Hälfte von Minute 0 bis Minute 10 zugenommen?', wert: 7, einheit: 'Tiere', tol: 0.001, weg: ['17 − 10 = 7'], bild: M.asseln },
       ] },
   ],
