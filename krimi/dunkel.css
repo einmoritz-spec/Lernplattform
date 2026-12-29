@@ -1,0 +1,39 @@
+/* Dunkles Design (Klasse gs-dunkel, Schalter: gemeinsam/dunkel.js). Es ist Nacht im selben Haus: Jeder Fall behält seine Grundfarbe als Nachtton.
+   Tatort, Figuren und Arbeitsblatt bleiben hell und farbig wie sonst, gedruckt wird immer hell. */
+@media screen{
+html.gs-dunkel{color-scheme:dark;background:#171022;--papier:#2b2239;--linie:#46395a;--grau:#c5b7cf;--ink:#fbf1dc;--sch:5px 6px 0 #0007;--rand:#6b5a80;--voll:#f2c14e;--aufvoll:#24182c}
+.gs-dunkel :focus-visible{outline-color:#8fb6ff}
+.gs-dunkel body{background:radial-gradient(1100px 620px at 74% 34%,color-mix(in srgb,var(--grund,#ecdcb6) 34%,#1c1429),transparent 75%) fixed,color-mix(in srgb,var(--grund,#ecdcb6) 15%,#171022)}
+.gs-dunkel body:has(#liste){background:radial-gradient(1200px 700px at 80% 0%,#37285e,transparent 70%),#1a142b}
+.gs-dunkel .stufen{background:#1a142b}
+.gs-dunkel .vor{background:color-mix(in srgb,var(--g) 62%,#1c1330)}.gs-dunkel .gel{color:#8fd9a5}
+.gs-dunkel .ka>svg>rect:first-of-type{filter:brightness(.52) saturate(.95)}.gs-dunkel .ka .bu{text-shadow:0 1px 2px #0006}
+.gs-dunkel .leute .nix{color:color-mix(in srgb,var(--f) 60%,#fff)}
+.gs-dunkel .nein b,.gs-dunkel .melde p>b[style]{filter:brightness(1.35)}
+.gs-dunkel .unten input,.gs-dunkel .dw input{accent-color:#f2c14e}
+.gs-dunkel .kreuz{stroke:#2b2030}
+.gs-dunkel .hilfe input:checked{background:radial-gradient(circle at 35px 50%,#fff 8px,#0000 8.5px) #3c8653}
+.gs-dunkel .knoepfe .haupt,.gs-dunkel .weiter,.gs-dunkel .los,.gs-dunkel .tu .haupt{border-color:#0d0814}
+.gs-dunkel .stufen [aria-pressed=true],.gs-dunkel .knoepfe [aria-pressed=true]{border-color:#0d0814}
+.gs-dunkel .tipp{background:#43361c}.gs-dunkel .tipp.probe{background:repeating-linear-gradient(135deg,#2a3049 0 14px,#30385a 14px 28px)}
+.gs-dunkel mark{background:#6d5514}.gs-dunkel .wende{background:#43361c}.gs-dunkel .foto{background:#46395a}
+.gs-dunkel .bilder figure{background:#2b2239}
+.gs-dunkel .nass{filter:brightness(1.1)}
+.gs-dunkel .stempel{color:#c5b7cf}.gs-dunkel .stempel svg{stroke:#7d6d92}
+.gs-dunkel .stempel.da svg{stroke:#ff8f97}.gs-dunkel .stempel.da:nth-child(even) svg{stroke:#8db8f0}.gs-dunkel .stempel.da g{fill:#ff8f97}.gs-dunkel .stempel.da:nth-child(even) g{fill:#8db8f0}.gs-dunkel .stempel.da .luecke{fill:var(--papier)}.gs-dunkel .stempel.da [fill=none]{fill:none}
+.gs-dunkel #druck{background:#1e1733}
+.gs-dunkel .bsp text{fill:#2b2030}
+@media(hover:hover){.gs-dunkel body:not(.app) .knoepfe button:not(:disabled):hover{background:#3a2f4d}.gs-dunkel body:not(.app) .knoepfe .haupt:not(:disabled):hover,.gs-dunkel body:not(.app) .knoepfe [aria-pressed=true]:not(:disabled):hover{background:#ffd36b}}
+/* Handy */
+.gs-dunkel .app :is(.links,.knoepfe,.wahl){background:#231a30}
+.gs-dunkel .app .knoepfe .haupt{color:#8fd9a5}.gs-dunkel .app .knoepfe [aria-pressed=true]{color:#24182c}
+.gs-dunkel .app .melde.neu p>b[style]{color:#24182c!important;filter:none}
+.gs-dunkel .app .ka.blitz{animation-name:blitz-dunkel}
+/* Kampagnen: die Nacht ist schon dunkel, „Fünf Pakete fehlen“ bekommt Abendlicht. Bilder, Briefmarken und Notizbuch bleiben Papier */
+.gs-dunkel .nachtseite{background:linear-gradient(#0f122c,#1d2249 60%,#2b2750) fixed}.gs-dunkel .nachtspiel{background:linear-gradient(#141939,#262d58) fixed}.gs-dunkel .nachtspiel.tag{background:linear-gradient(#4a2c3a,#3a2a44) fixed}
+html.gs-dunkel:has(.festseite,.festspiel){background:#241813}
+.gs-dunkel .festseite:not(:has(.nszene)){background:#2a1c17;color:#f6e6cf}.gs-dunkel .fhub h2{color:#ffb9a6}.gs-dunkel .fhub .nbuch h2{color:#7d2b2b}.gs-dunkel .festseite :is(.nbuch,.fmarke:not(.zu)){color:#2b1a18}.gs-dunkel .fmarke.zu{color:#d9b98a}.gs-dunkel .festspiel{background:linear-gradient(#35251d,#241813) fixed}
+/* Teilen-Fenster (gemeinsam/teilen.css) */
+.gs-dunkel .lpt-ov{--lpt-karte:#2b2239;--lpt-f:#3a2f4d!important}
+}
+@keyframes blitz-dunkel{0%,60%{background:#6d5514}}

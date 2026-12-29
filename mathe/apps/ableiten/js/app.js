@@ -252,6 +252,7 @@ function guideShow() {
 
 let keyTop = '', keyBottom = '';
 // Schrift geladen: Beschriftungen neu zeichnen
+document.addEventListener('gs-darstellung', () => { cachesLeeren(); keyTop = keyBottom = ''; render(); }); // hell oder dunkel
 document.fonts?.ready.then(() => { cachesLeeren(); keyTop = keyBottom = ''; requestRender(); });
 
 function render() {

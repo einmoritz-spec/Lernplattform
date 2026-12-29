@@ -1,0 +1,22 @@
+/* Englisch im Dunkeln: Einzelheiten von Hand. Gelb heißt hier: drücken. Große Tafeln, die im Hellen dunkelblau sind, bleiben blau */
+html.gs-dunkel .hero{background:radial-gradient(900px 420px at 78% 20%,#1c2c55,transparent 70%),#080e1d}
+html.gs-dunkel :is(.subbar,.tab.active,.subbar.all){background:#111b34}
+html.gs-dunkel :is(.ar-feat,.next-card,.nb-new,.tg-daily){background:linear-gradient(100deg,#24376a,#1a2748);color:#fff}
+html.gs-dunkel :is(.player,.flash-back,.cm.me .cb){background:#24376a;border-color:#33487f;color:#fff}
+html.gs-dunkel .popover{background:#22304f}
+html.gs-dunkel .toast{background:#e8edf6;color:#141d33}
+html.gs-dunkel .hero .btn:not(.ghost){color:#141d33}
+html.gs-dunkel .btn.red{color:#fff;background:#d23c2e;border-color:#d23c2e}
+html.gs-dunkel :is(.qn,.opt.ok .key,.opt.bad .key){color:#0c1427}
+html.gs-dunkel .lpt-ov{--lpt-f:#1e2b4b!important}html.gs-dunkel .lps-ov{--lps-f:#1e2b4b!important}
+html.gs-dunkel [class*="qr"]>svg{background:#fff}
+:where(html.gs-dunkel textarea,html.gs-dunkel select,html.gs-dunkel input:not([type="range"],[type="checkbox"],[type="radio"],[type="color"])){background-color:#111b34;color:#eef1f8}
+html.gs-dunkel mark{color:#fff3cf}
+html.gs-dunkel .levels{background:#22304f}
+html.gs-dunkel .explain table mark{color:#ffd878}
+html.gs-dunkel [role="switch"][aria-checked="true"]>.dk-schalter{background:#ffc845}
+html.gs-dunkel [role="switch"][aria-checked="true"]>.dk-schalter::after{background:#141d33}
+/* Farben, die in den Aufgabendaten am Element stehen */
+html.gs-dunkel [style*="background:#fff"]{background:#1e2b4b!important}
+html.gs-dunkel .tg-mist .tg-num{color:#ff8a7a}
+html.gs-dunkel #lpt-tastatur{--lpt-leise:#c9d3ea;--lpt-haupt:#ffc845;--lpt-haupt-tinte:#141d33;--lpt-schatten:#0a0e16}

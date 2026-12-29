@@ -78,5 +78,6 @@ export function druckSeite(host, b, code) {
     zeichne();
   });
   host.querySelector('#drDruck').onclick = () => window.print();
-  return null;
+  window.Dunkel?.pause(true); // Papier ist weiß: Die Vorschau bleibt hell, bis man die Seite verlässt
+  return () => window.Dunkel?.pause(false);
 }

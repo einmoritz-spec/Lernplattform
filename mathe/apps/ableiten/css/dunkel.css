@@ -1,0 +1,148 @@
+/* Erzeugt von gemeinsam/tools/dunkel_bauen.js, nicht von Hand ändern (Einzelheiten: gemeinsam/tools/dunkel/ableiten.css) */
+@media screen{
+html.gs-dunkel{color-scheme:dark}
+html.gs-dunkel{--bg:#0f131c;--panel:#181e2b;--line:#2b3446;--line-strong:#46536c;--text:#e8edf6;--muted:#9aa6ba;--soft:#232b3b;--blue:#7ea6ff;--blue-soft:#22305a;--teal:#55d3c2;--red:#ff8fa3;--green:#5fdca0;--violet:#bda3ff;--radius:12px;--shadow:0 1px 2px rgba(0,0,0,0.13), 0 4px 14px rgba(0,0,0,0.16);--shadow-lg:0 12px 40px rgba(0,0,0,0.42), 0 2px 6px rgba(0,0,0,0.16)}
+html:where(.gs-dunkel),:where(html.gs-dunkel) body{background:var(--bg);color:var(--text)}
+:where(html.gs-dunkel) button{color:inherit;border:0;background:none}
+:where(html.gs-dunkel) button:focus-visible,:where(html.gs-dunkel) input:focus-visible{outline:2px solid var(--blue)}
+:where(html.gs-dunkel) .topbar{background:var(--panel);border-bottom:1px solid var(--line)}
+:where(html.gs-dunkel) .fn-pill{background:var(--soft);border:1px solid var(--line)}
+:where(html.gs-dunkel) .fn-pill:hover{background:#232b3b}
+:where(html.gs-dunkel) .fn-pill[aria-expanded="true"]{background:#181e2b;border-color:var(--blue);box-shadow:0 0 0 3px rgba(37, 99, 235, .15)}
+:where(html.gs-dunkel) .fn-pill .chev{color:var(--muted)}
+:where(html.gs-dunkel) .fn-label{color:var(--blue)}
+:where(html.gs-dunkel) .frac > span:first-child{border-bottom:1.2px solid currentColor}
+:where(html.gs-dunkel) .icon-btn{color:#b6c2d3}
+:where(html.gs-dunkel) .icon-btn:hover{background:var(--soft)}
+:where(html.gs-dunkel) .icon-btn.accent{background:#2f66ea;color:#ffffff;box-shadow:0 2px 8px rgba(37, 99, 235, .3)}
+:where(html.gs-dunkel) .icon-btn.accent:hover{background:#3f74f2}
+:where(html.gs-dunkel) .icon-btn.danger:hover{background:#232b3b;color:var(--red)}
+:where(html.gs-dunkel) .btn-solution{background:var(--soft);color:var(--text);border:1px solid var(--line)}
+:where(html.gs-dunkel) .btn-solution:hover{background:#232b3b}
+:where(html.gs-dunkel) .btn-solution.on{background:#0f766e;border-color:var(--teal);color:#ffffff}
+:where(html.gs-dunkel) .btn-check{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .btn-check:hover{background:#e8edf6}
+:where(html.gs-dunkel) .popover{background:#181e2b;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+:where(html.gs-dunkel) .fn-form input{border:1px solid var(--line-strong);background:var(--soft);color:var(--text)}
+:where(html.gs-dunkel) .fn-form input:focus{background:#181e2b;border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(37, 99, 235, .15)}
+:where(html.gs-dunkel) .btn-primary{background:#2f66ea;color:#ffffff}
+:where(html.gs-dunkel) .btn-primary:hover{background:#3f74f2}
+:where(html.gs-dunkel) .fn-error{color:var(--red)}
+:where(html.gs-dunkel) .pop-title{color:var(--muted)}
+:where(html.gs-dunkel) .preset{border:1px solid var(--line);background:#181e2b}
+:where(html.gs-dunkel) .preset:hover{border-color:#5b84e8;background:var(--blue-soft)}
+:where(html.gs-dunkel) .preset-expr{color:var(--muted)}
+:where(html.gs-dunkel) .chip{border:1px solid var(--line-strong);color:#b9c2d0}
+:where(html.gs-dunkel) .chip:hover{border-color:#5b84e8}
+:where(html.gs-dunkel) .chip.active{background:var(--blue-soft);border-color:var(--blue);color:#86abff}
+:where(html.gs-dunkel) .guide{background:var(--panel);border-left:1px solid var(--line)}
+:where(html.gs-dunkel) .guide-count{color:var(--muted)}
+:where(html.gs-dunkel) .guide-x{color:var(--muted)}
+:where(html.gs-dunkel) .guide-x:hover{background:var(--soft);color:var(--text)}
+:where(html.gs-dunkel) .guide-bar button{background:var(--line)}
+:where(html.gs-dunkel) .guide-bar button.done{background:#253d62}
+:where(html.gs-dunkel) .guide-bar button.cur{background:#2f66ea}
+:where(html.gs-dunkel) .guide-body{color:#b6c2d3}
+:where(html.gs-dunkel) .guide-body b{color:var(--text)}
+:where(html.gs-dunkel) .guide-body .go{background:var(--blue-soft);color:#a9c3ff}
+:where(html.gs-dunkel) .guide-body .go b{color:#a9c3ff}
+:where(html.gs-dunkel) .mk-x{color:var(--red)}
+:where(html.gs-dunkel) .rows li{border-left:3px solid;background:var(--soft)}
+:where(html.gs-dunkel) .rows li > span:first-child{color:var(--muted)}
+:where(html.gs-dunkel) .rows li.up{border-color:var(--green)}
+:where(html.gs-dunkel) .rows li.more{border:0;background:none;color:var(--muted)}
+:where(html.gs-dunkel) .rows li.down{border-color:#f0844c}
+:where(html.gs-dunkel) .checks li::before{color:var(--teal)}
+:where(html.gs-dunkel) .chip-val{background:#232b3b;color:#bb9ced}
+:where(html.gs-dunkel) .chip-val i{color:#a78bfa}
+:where(html.gs-dunkel) .muted{color:var(--muted)}
+:where(html.gs-dunkel) .guide-nav{background:var(--panel)}
+:where(html.gs-dunkel) .guide-btn.ghost{background:var(--soft);border:1px solid var(--line)}
+:where(html.gs-dunkel) .guide-btn.ghost:hover:not(:disabled){background:#232b3b}
+:where(html.gs-dunkel) .guide-btn.primary{background:#2f66ea;color:#ffffff}
+:where(html.gs-dunkel) .guide-btn.primary:hover{background:#3f74f2}
+:where(html.gs-dunkel) .guide-btn.primary.finish{background:#0f766e}
+:where(html.gs-dunkel) .pane{background:var(--panel)}
+:where(html.gs-dunkel) .badge{color:#ffffff;box-shadow:var(--shadow)}
+:where(html.gs-dunkel) .badge-f{background:#2f66ea}
+:where(html.gs-dunkel) .badge-fp{background:#0f766e}
+:where(html.gs-dunkel) .tangent-badge{background:rgba(24,30,43,0.92);border:1px solid #45337f;box-shadow:var(--shadow);color:#b6c2d3}
+:where(html.gs-dunkel) .tangent-badge b{color:var(--violet)}
+:where(html.gs-dunkel) .dotsep{background:#292654}
+:where(html.gs-dunkel) .zoom{background:rgba(24,30,43,0.92);border:1px solid var(--line);box-shadow:var(--shadow)}
+:where(html.gs-dunkel) .zoom button{color:#b9c2d0}
+:where(html.gs-dunkel) .zoom button:hover{background:var(--soft);color:var(--text)}
+:where(html.gs-dunkel) .toolbar{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+:where(html.gs-dunkel) .seg,:where(html.gs-dunkel) .helps{background:#181e2b;border:1px solid var(--line);box-shadow:0 1px 2px rgba(0,0,0,0.1)}
+:where(html.gs-dunkel) .seg button,:where(html.gs-dunkel) .helps button{color:#b9c2d0}
+:where(html.gs-dunkel) .seg button:hover,:where(html.gs-dunkel) .helps button:hover:not(:disabled){background:var(--soft);color:var(--text)}
+:where(html.gs-dunkel) .seg button.active{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .seg button.toggle.active{background:var(--blue-soft);color:#86abff}
+:where(html.gs-dunkel) .seg button.toggle.active .ic{color:#86abff}
+:where(html.gs-dunkel) .seg button.t-zero .ic{color:var(--red)}
+:where(html.gs-dunkel) .seg button.t-dot .ic{color:var(--violet)}
+:where(html.gs-dunkel) .seg button.active .ic{color:#ffffff}
+:where(html.gs-dunkel) .helps button.active.h-red{background:#332331;color:#f27392}
+:where(html.gs-dunkel) .helps button.active.h-green{background:#224a3d;color:#7ce9a5}
+:where(html.gs-dunkel) .helps button.active.h-violet{background:#222343;color:#bb9bed}
+:where(html.gs-dunkel) .vsep{background:var(--line)}
+:where(html.gs-dunkel) .toast{background:rgba(24,30,43,0.96);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,0.31)}
+:where(html.gs-dunkel) .toast > button{color:#b8c2d0}
+:where(html.gs-dunkel) .toast > button:hover{background:var(--soft);color:var(--muted)}
+:where(html.gs-dunkel) .toast.warn{color:#f2a373;border-color:#fcd34d}
+:where(html.gs-dunkel) .t-ring circle{fill:none}
+:where(html.gs-dunkel) .t-ring .bg{stroke:#2b3446}
+:where(html.gs-dunkel) .t-ring .fg{stroke:color-mix(in srgb,var(--ton) 58%,#fff)}
+:where(html.gs-dunkel) .t-zahl{color:#e8edf6}
+:where(html.gs-dunkel) .t-zahl small{color:#bbc3ce}
+:where(html.gs-dunkel) .t-urteil{color:color-mix(in srgb,var(--ton) 58%,#fff)}
+:where(html.gs-dunkel) .t-hinweis{color:#b9c2d0}
+:where(html.gs-dunkel) .t-strip i{background:#2f394d}
+:where(html.gs-dunkel) .t-strip i.gut{background:#22c55e}
+:where(html.gs-dunkel) .t-strip i.falsch{background:#f43f5e}
+:where(html.gs-dunkel) .t-strip i.aus{background:transparent}
+:where(html.gs-dunkel) .t-serie{color:#f6966f}
+:where(html.gs-dunkel) .t-serie.aus{color:#b8c2d0}
+:where(html.gs-dunkel) .toast.good{--ton:#16a34a}
+:where(html.gs-dunkel) .toast.mid{--ton:#d97706}
+:where(html.gs-dunkel) .toast.bad{--ton:#e11d48}
+:where(html.gs-dunkel) .flash{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .tip{background:rgba(51, 65, 85, .72);color:#ffffff}
+:where(html.gs-dunkel) .tip kbd{background:rgba(255,255,255,0.07);color:rgba(255, 255, 255, .85)}
+:where(html.gs-dunkel) .streak{background:#232b3b;border:1px solid #75583a;color:#f6966f}
+:where(html.gs-dunkel) .level{border:1px solid var(--line-strong)}
+:where(html.gs-dunkel) .level small{color:var(--muted)}
+:where(html.gs-dunkel) .level:hover{border-color:#5b84e8}
+:where(html.gs-dunkel) .level.active{background:var(--blue-soft);border-color:var(--blue)}
+:where(html.gs-dunkel) .level.active span{color:#86abff}
+:where(html.gs-dunkel) .guide-bar button.ok{background:#0f766e}
+:where(html.gs-dunkel) .guide-bar button.here{box-shadow:0 0 0 2px #2b3446, 0 0 0 3.5px var(--blue)}
+:where(html.gs-dunkel) .guide-body .todo{color:var(--text)}
+:where(html.gs-dunkel) .status{background:#232b3b;color:#ef9476}
+:where(html.gs-dunkel) .status.ok{background:#1e3839;color:#6cf9d1}
+:where(html.gs-dunkel) .solution{border-top:1px dashed var(--line-strong)}
+:where(html.gs-dunkel) .guide-reveal{color:var(--muted);text-decoration:underline;text-decoration-color:#cbd5e1}
+:where(html.gs-dunkel) .guide-reveal:hover{color:var(--text)}
+:where(html.gs-dunkel) .guide-check{background:var(--text);color:#0f172a}
+:where(html.gs-dunkel) .sign-row{background:var(--soft)}
+:where(html.gs-dunkel) .sign-row > span{color:var(--muted)}
+:where(html.gs-dunkel) .sign-btns button{border:1px solid var(--line-strong);background:#181e2b;color:#b9c2d0}
+:where(html.gs-dunkel) .sign-btns button:hover{border-color:#5b84e8}
+:where(html.gs-dunkel) .sign-btns button.pick.right{background:#224a3d;border-color:var(--green);color:#7ce9a5}
+:where(html.gs-dunkel) .sign-btns button.pick.wrong{background:#332330;border-color:#fb7185;color:#f27392}
+:where(html.gs-dunkel) .sign-btns button.right.ghost{border-color:var(--green);border-style:dashed}
+@media (max-width: 760px){:where(html.gs-dunkel) .guide{border-left:0;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,0.21)}
+}
+html:where(.gs-dunkel).eingebettet .topbar{box-shadow:none}
+@media (min-width: 761px), (min-width: 560px) and (max-height: 500px){:where(html.gs-dunkel) .workspace > .pane:last-child{border-top:1px solid var(--line)}
+:where(html.gs-dunkel) .workspace > .toolbar{border-top:0;border-bottom:0;border-right:1px solid var(--line)}
+:where(html.gs-dunkel) .workspace.rechts > .toolbar{border-right:0;border-left:1px solid var(--line)}
+:where(html.gs-dunkel) .toolbar.zieht{box-shadow:var(--shadow-lg)}
+:where(html.gs-dunkel) .rail-griff span{background:#46536c}
+:where(html.gs-dunkel) .rail-griff:hover span{background:var(--muted)}
+}
+@media (min-width: 761px){:where(html.gs-dunkel) .workspace > .pane:last-child{border-top:2px solid #46536c}
+}
+@media (min-width: 560px) and (max-width: 760px) and (max-height: 500px){:where(html.gs-dunkel) .guide{border-top:0;border-left:1px solid var(--line)}
+}
+}

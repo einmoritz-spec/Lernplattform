@@ -147,6 +147,7 @@ const AKTION = {
   async kopieren() { try { await navigator.clipboard.writeText(this.dataset.l); this.textContent = 'Kopiert'; } catch { this.textContent = 'Bitte von Hand kopieren'; } },
   async teilen() { try { await navigator.share({ url: this.dataset.l }); } catch { /* abgebrochen */ } },
   einstellungen: () => dialog(`<h2 id="dtitel">Einstellungen</h2><form data-f="name"><label>Dein Name, wie ihn Schüler sehen<input name="name" maxlength="60" required value="${esc(B.bund().name)}"></label><p class="fehler" role="alert"></p><button>Name speichern</button></form>
+    <button type="button" class="dk-zeile" data-dunkel role="switch" aria-checked="${!!window.Dunkel?.an()}">Dunkles Design<i class="dk-schalter"></i></button>
     <div class="auch">${link('kopplung', 'Weiteres Gerät verbinden')}${link('pwneu', 'Passwort ändern')}</div><div class="knoepfe">${zuKnopf('Fertig')}</div>`),
   async kopplung() { const k = await B.kopplung(); dialog(`<h2 id="dtitel">Weiteres Gerät verbinden</h2><p>Öffne „Meine Schüler“ auf dem anderen Gerät, wähle „Dieses Gerät verbinden“ und gib diesen Code und dein Passwort ein. Er gilt bis ${uhr(k.bis)} Uhr.</p><p class="code">${esc(codeSchoen(k.code))}</p><div class="knoepfe">${zuKnopf('Fertig')}</div>`); },
   pwneu: () => formular('Passwort ändern', 'pwneu', KONTO + pwFelder(`Neues Passwort (mindestens ${B.MIN_PW} Zeichen)`), 'Ändern'),

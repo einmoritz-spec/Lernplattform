@@ -1,0 +1,7 @@
+/* Schalter „Dunkles Design“ (Knopf mit data-dunkel, siehe dunkel.js) */
+.dk-schalter { flex: none; position: relative; display: inline-block; width: 36px; height: 21px; margin-left: auto; border-radius: 99px; background: #aab4c4; transition: background .18s; }
+.dk-schalter::after { content: ""; position: absolute; left: 3px; top: 3px; width: 15px; height: 15px; border-radius: 50%; background: #fff; transition: transform .18s; }
+[aria-checked="true"] > .dk-schalter { background: #2563eb; }
+[aria-checked="true"] > .dk-schalter::after { transform: translateX(15px); }
+@media (prefers-reduced-motion: reduce) { .dk-schalter, .dk-schalter::after { transition: none; } }
+@media (forced-colors: active) { .dk-schalter { border: 1px solid ButtonText; } .dk-schalter::after { background: ButtonText; } }

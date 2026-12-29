@@ -1,0 +1,32 @@
+/* Mathe im Dunkeln: Einzelheiten, die sich nicht aus den hellen Farben ergeben */
+html.gs-dunkel body[data-seite="start"]{background:radial-gradient(900px 520px at 12% -8%,#1d2547,transparent 70%),radial-gradient(900px 560px at 95% 12%,#2a1c3a,transparent 68%),#0f131c}
+html.gs-dunkel .logo svg rect{fill:#e8edf6}
+html.gs-dunkel .logo svg path:nth-of-type(1){stroke:#0f172a}
+html.gs-dunkel .heute-held{background:linear-gradient(135deg,#4a2150 0%,#83402f 58%,#8f5a22 100%);color:#fff}
+html.gs-dunkel .heute-held .heute-art,html.gs-dunkel .heute-held .weiter-weg{color:#ffd08a}
+html.gs-dunkel :is(.heute-held p,.heute-zahl,.heute-danach,.heute-danach a){color:#f8e4cb}
+html.gs-dunkel .heute-knopf{background:#ffd98a;color:#2a1804}
+html.gs-dunkel .heute-woche{background:linear-gradient(160deg,#18304a,#2b2550);color:#e8edf6}
+html.gs-dunkel .heute-kopf .start-suche{background:rgba(24,30,43,.85);border-color:rgba(255,255,255,.08)}
+html.gs-dunkel .fit-karte:not(.fertig){background:#232b3f;color:#fff}
+html.gs-dunkel .fit-karte:not(.fertig):hover{background:#2c364e}
+html.gs-dunkel .p-zahlen{--tint:#33301f;--band:#f0a63a;--dunkel:#f6b65c}
+html.gs-dunkel .p-raum{--tint:#17343a;--band:#2fbfae;--dunkel:#55d3c2}
+html.gs-dunkel .p-funktionen{--tint:#1f2c4f;--band:#5f8cff;--dunkel:#86abff}
+html.gs-dunkel .p-daten{--tint:#2b2750;--band:#9b7bff;--dunkel:#bda3ff}
+html.gs-dunkel :is(.segment,.rw .segment,.rw-kopf .segment,.lo .segment,html .rw .segment) .aktiv{background:#3a465d;color:#fff;box-shadow:none}
+html.gs-dunkel .weg-nr{background:#36425a;color:#d5ddea}
+html.gs-dunkel .weg li.aktiv .weg-nr{background:#f6b65c;color:#2a1804}
+/* Eingabefelder ohne eigene Farbe und Farben, die im Skript am Element stehen */
+:where(html.gs-dunkel textarea,html.gs-dunkel select,html.gs-dunkel input:not([type="range"],[type="checkbox"],[type="radio"],[type="color"])){background-color:#1d2432;color:#e8edf6}
+html.gs-dunkel [style*="background:#fff"]{background:#181e2b!important}
+html.gs-dunkel [style*="color:#64748b"]{color:#9aa6ba!important}
+html.gs-dunkel [style*="solid #cbd5e1"]{border-color:#46536c!important}
+html.gs-dunkel [style="color:#2563eb"]{color:#86abff!important}
+html.gs-dunkel [style="color:#ea580c"]{color:#fb923c!important}
+html.gs-dunkel .lpt-ov{--lpt-f:#232b3b!important}html.gs-dunkel .lps-ov{--lps-f:#232b3b!important}
+html.gs-dunkel [class*="qr"]>svg{background:#fff}
+:where(html.gs-dunkel) .woche-tage i{background:#151b28}
+:where(html.gs-dunkel) .woche-tage .zukunft i{background:rgba(21,27,40,.55)}
+html.gs-dunkel .woche-tage .heute i{box-shadow:0 0 0 2px #a9a3ff}
+html.gs-dunkel #lpt-tastatur{--lpt-haupt:#e8edf6;--lpt-haupt-tinte:#0f172a;--lpt-schatten:#0a0e16}
