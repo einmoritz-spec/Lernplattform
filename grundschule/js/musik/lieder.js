@@ -25,7 +25,9 @@ window.MusikLieder = (() => {
   const taktLaenge = l => l.m === "6/8" ? 2 : +l.m[0];
 
   /* ABC-Text; namen: zusätzliche Zeilen mit den Notennamen */
-  const abcText = (l, namen) => `X:1\nL:1/8\nM:${l.m}\nK:${l.key}\n` + l.abc.map((z, i) => z + (i % 2 && namen ? "\nw: " + namen[(i - 1) / 2] : "")).join("\n");
+  /* Wortende im Liedtext bekommt ein festes Leerzeichen: abcjs rückt Silben sonst so dicht, dass Wörter zusammenstoßen */
+  const luft = z => /^\s*w:/.test(z) ? z.replace(/([^\s*_|:-])(?=\s|$)/g, "$1~") : z;
+  const abcText = (l, namen) => `X:1\nL:1/8\nM:${l.m}\nK:${l.key}\n` + l.abc.map((z, i) => luft(z) + (i % 2 && namen ? "\nw: " + namen[(i - 1) / 2] : "")).join("\n");
   const setze = (ziel, l, tr, namen, o = {}) => ABCJS.renderAbc(ziel, abcText(l, namen), { add_classes: true, visualTranspose: tr, germanAlphabet: true, responsive: "resize", staffwidth: 740, paddingtop: 4, paddingbottom: 4, paddingleft: 2, paddingright: 2,
     format: { vocalfont: "Nunito 15 bold", gchordfont: "Nunito 13 bold", measurefont: "Nunito 10" }, ...o })[0];
   /* Quellnoten in der Reihenfolge des Textes: [{ zeichen: startChar, zeile }] */
@@ -48,7 +50,7 @@ window.MusikLieder = (() => {
         <button class="knopf" data-tu="ton" data-tip="Den ersten Ton vorgeben">${IC.ton}<span>Anfangston</span></button>
         <button class="knopf" data-tu="voll">${IC.voll}<span>Groß zeigen</span></button>
         <button class="knopf" data-tu="druck">${IC.druck}<span>Drucken</span></button>
-        <button class="knopf kl-blatt" data-baustein="${esc(JSON.stringify({ typ: "liedblatt", lied: l.id }))}">${IC.blatt}<span>Aufs Arbeitsblatt</span></button></div></div>
+        <button class="knopf kl-blatt" data-baustein="${esc(JSON.stringify({ typ: "liedblatt", d: { lied: l.id } }))}">${IC.blatt}<span>Aufs Arbeitsblatt</span></button></div></div>
       <div class="ml-leiste">
         <button class="ml-play" data-tu="play" aria-label="Abspielen">${IC.an}<span>Abspielen</span></button>
         <button class="ml-chip" data-an="echo" aria-pressed="false" data-tip="Ein Stück vorspielen, dann singt die Klasse es nach">Vor- und nachsingen</button>
