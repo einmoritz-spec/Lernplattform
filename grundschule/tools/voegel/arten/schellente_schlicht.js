@@ -1,0 +1,2 @@
+/* Schellerpel im Schlichtkleid: brauner Kopf mit Rest des weißen Wangenflecks, grauer Körper, viel Weiß im Flügel, Schnabel dunkel */
+erpel("schellente", (m, w) => ({ farbe(p) { const r = w.farbe.call(this, p); if (p.s > .735) { const f = oval(.80, -.40, .27, .33, p.kx, p.ky, .35); return getoent(getoent(r, "#1f1815", .35), "#cfc8be", f > .35 && p.w < .72 ? .7 : 0); } return getoent(r, p.v > .55 ? "#2b2c2f" : "#8d8e90", p.v > .55 ? .45 : .1); } }));
