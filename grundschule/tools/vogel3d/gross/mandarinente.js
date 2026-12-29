@@ -3,7 +3,7 @@ module.exports = (alt, kleid, X) => {
   const { V, F, M } = X, K = [11.6, 14.8, 3.15], r = K[2], o = { m: .74, hoch: 1.08, kopf: K, schnabel: .8, fluegel: { flanke: .3, schulterfedern: 1.6 } };
   const teil = (dx, dy, a, b, c) => [K[0] + dx * r, K[1] + dy * r, 0, a * r, b * r, c * r, .35 * r], weich = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
   if (kleid) return E.form(alt, X, { ...o, weib: true, muster: .6, plus0: [], plus: [teil(-.35, .28, .95, .62, .60), teil(-.95, -.08, .62, .52, .38)] });
-  return E.form(alt, X, { ...o, plus0: [], plus: [teil(-.35, .42, 1.05, .62, .62), teil(-1.05, .06, .82, .56, .42), teil(-1.5, -.48, .46, .62, .28)],
+  return E.form(alt, X, { ...o, plus0: [], plus: [teil(-.35, .42, 1.05, .62, .62), teil(-1.05, .06, .82, .56, .42), teil(-1.42, -.16, .42, .44, .28)],
     farbe(p) { const { kx, ky, w, s, X: x, Y: y } = p, g = (a, b) => M(a, b, w);
       if (s > .60 && x > 7.5 || y > 11) { const oben = kx > -.3 ? .56 + .12 * kx : .56 + (kx + .3) * .62, unten = kx > .1 ? .30 : .30 + (kx - .1) * .42;
         /* Scheitel: vorn grün, Mitte kupfern, Haubenende grün */ if (ky > oben || kx < -1.45) return kx > .15 ? { c: g("#1f4f48", "#2b4a78"), glanz: 1 } : kx > -.95 ? { c: g("#9a3f20", "#b1502a"), glanz: .6, l: 1.5, b: .3 } : { c: g("#1c4a44", "#27605a"), glanz: 1, l: 1.7, b: .28 };
