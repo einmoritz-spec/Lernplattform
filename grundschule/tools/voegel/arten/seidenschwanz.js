@@ -14,9 +14,9 @@ art("seidenschwanz", {
     /* rosig graubraun, schwarze Maske und Kehle, Gesicht rostfarben, Steiß kastanienbraun, Bürzel grau */
     if (linie([[1.0, .12], [.45, .13], [-.15, .26], [-.72, .52]], kx, ky, .15) > .45 || kx > .72 && ky > -.1 && ky < .3) return { c: M("#19181a", "#262426", w), b, l: .9 };
     if (kx > .40 - (ky + .5) * .2 && ky < -.42 && ky > -1.12) return { c: M("#1b1a1b", "#282627", w), b };
-    if (kx > .3 && ky > -.42 && ky < -.12) return { c: M("#a98f80", "#b89f90", w), b };
-    if (kx > .15 && ky > .2) return { c: M("#965b42", "#a2684e", w), b };
-    if (kx > -1 && ky > -1.05) return { c: M(M("#97705c", "#a57d68", w), "#8d7568", weich(.1, -.9, kx)), b, l: ky > .75 && kx < -.1 ? 1.9 : 1 };
+    if (kx > .2 + .25 * r && ky > -.5 + .12 * r && ky < -.12) return { c: M("#a98f80", "#b89f90", w), b };
+    if (kx > .15 && ky > .2) return { c: M(M("#965b42", "#a2684e", w), M("#97705c", "#a57d68", w), weich(.55, .15, kx)), b };
+    if (kx > -1.15 + .3 * r && ky > -1.25 + .4 * r) return { c: M(M("#97705c", "#a57d68", w), "#8d7568", weich(.1, -.9, kx)), b, l: ky > .75 && kx < -.1 ? 1.9 : 1 };
     if (x < -2.7 + (y - 3) * .3) return y < 3.0 + q ? { c: M("#7d432b", "#8c5035", w), b } : { c: M("#777578", "#848285", w), b };
     if (v > .22 + q && x < 1.9 || kx < -1) return { c: M("#77655c", "#837068", w), b };
     return { c: M(M("#957e72", "#a18a7e", w), M("#a89c93", "#b4a89f", w), weich(3.6, 2, y + x * .3)), b };
