@@ -66,12 +66,12 @@ window.GSHg = (() => {
   const rgba = (h, a) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
   const css = v => [...v.f.map(([x, y, r, c, a]) => `radial-gradient(${r}% ${Math.round(r * 1.12)}% at ${x}% ${y}%,${rgba(c, a)} 0%,${rgba(c, 0)} 62%)`), `linear-gradient(180deg,${v.b[0]},${v.b[1]})`].join(",");
   /* Helligkeit (0–1) oben (Datum, Kopfzeile) und insgesamt – Verlauf im Kleinen nachgezeichnet bzw. Foto verkleinert */
-  function helligkeit(zeichne) {
+  function helligkeit(zeichne, bild) {
     const c = document.createElement("canvas"); c.width = 64; c.height = 40; const g = c.getContext("2d"); zeichne(g, 64, 40);
     const d = g.getImageData(0, 0, 64, 40).data, L = (i) => { const f = x => { x /= 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }; return .2126 * f(d[i]) + .7152 * f(d[i + 1]) + .0722 * f(d[i + 2]); };
     let o = 0, no = 0, a = 0; const rgb = [0, 0, 0];
     for (let y = 0; y < 40; y++) for (let x = 0; x < 64; x++) { const i = (y * 64 + x) * 4, l = L(i); a += l; if (y < 12) { o += l; no++; } if (y < 2) for (let c = 0; c < 3; c++) rgb[c] += d[i + c]; }
-    return { oben: o / no, alle: a / 2560, rand: rgb.map(v => v / 128) }; /* rand: Farbe ganz oben (für die Statusleiste am Handy) */
+    return { klein: bild ? c.toDataURL("image/jpeg", .7) : "", oben: o / no, alle: a / 2560, rand: rgb.map(v => v / 128) }; /* rand: Farbe ganz oben (für die Statusleiste am Handy) */
   }
   const tonCache = new Map();
   function tonVerlauf(v) {
@@ -86,7 +86,7 @@ window.GSHg = (() => {
   async function tonFoto() {
     if (!foto) return null; if (foto.ton) return foto.ton;
     const img = new Image(); img.src = foto.url; await img.decode().catch(() => { });
-    foto.ton = helligkeit((g, w, h) => { const s = Math.max(w / img.naturalWidth, h / img.naturalHeight), iw = img.naturalWidth * s, ih = img.naturalHeight * s; g.drawImage(img, (w - iw) / 2, (h - ih) / 2, iw, ih); });
+    foto.ton = helligkeit((g, w, h) => { const s = Math.max(w / img.naturalWidth, h / img.naturalHeight), iw = img.naturalWidth * s, ih = img.naturalHeight * s; g.drawImage(img, (w - iw) / 2, (h - ih) / 2, iw, ih); }, true);
     return foto.ton;
   }
 
@@ -109,7 +109,7 @@ window.GSHg = (() => {
     const meta = document.querySelector('meta[name="theme-color"]');
     if (!an) { b.classList.remove(...KL); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler"); if (ebene) ebene.style.background = "";
       if (meta) meta.content = window.GSD?.istDunkel() ? "#1b1d20" : "#faf8f4"; return; }
-    if (!ebene) { ebene = document.createElement("div"); ebene.id = "hgEbene"; ebene.setAttribute("aria-hidden", "true"); b.prepend(ebene); }
+    ebene ||= document.getElementById("hgEbene"); if (!ebene) { ebene = document.createElement("div"); ebene.id = "hgEbene"; ebene.setAttribute("aria-hidden", "true"); b.prepend(ebene); }
     ebene.style.background = hinter;
     ebene.classList.toggle("foto", !v);
     ebene.style.setProperty("--hg-korn", v ? String((v.k ?? .35) * .2) : "0");
@@ -125,14 +125,19 @@ window.GSHg = (() => {
     if (obenHell) b.classList.add("hg-oben-hell");
     b.style.setProperty("--hg-blur", String(Number.isFinite(+e.blur) ? Math.max(0, Math.min(2, +e.blur)) : 1));
     b.style.setProperty("--hg-dunkler", String(dk));
+    /* für das Laden beim nächsten Mal (js/start-vorab.js); vom Foto eine winzige, unscharfe Fassung */
+    if (!vorschau) vorabMerken({ bg: e.bg, foto: !v, hinter: v ? hinter : ton.klein ? `center/cover no-repeat url("${ton.klein}")` : "", korn: v ? String((v.k ?? .35) * .2) : "0", klassen: KL.filter(k => b.classList.contains(k)), blur: b.style.getPropertyValue("--hg-blur"), dunkler: String(dk), rand: meta?.content });
     scrollPruefen();
   }
+  let gemerkt = "";
+  function vorabMerken(h) { const t = modus() + JSON.stringify(h); if (t === gemerkt) return; gemerkt = t; const alt = (() => { try { return JSON.parse(localStorage.getItem("lernplattform:vorab"))?.hg; } catch { return null; } })(); window.StartVorab?.merken({ hg: { ...alt, [modus()]: h } }); }
   const scrollPruefen = () => document.body?.classList.toggle("hg-scroll", scrollY > 6);
   addEventListener("scroll", scrollPruefen, { passive: true });
   /* Startseite betreten/verlassen: app.js setzt body.startseite */
   let warStart = null;
   const beobachten = () => {
-    new MutationObserver(() => { const s = document.body.classList.contains("startseite"); if (s !== warStart) { warStart = s; anwenden(); if (!s) zu(); } }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+    new MutationObserver(() => { if (window.StartVorab?.laeuft()) return; const s = document.body.classList.contains("startseite"); if (s !== warStart) { warStart = s; anwenden(); if (!s) zu(); } }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+    if (window.StartVorab?.laeuft()) return;   // beim Laden steht der Hintergrund schon (js/start-vorab.js)
     warStart = document.body.classList.contains("startseite"); anwenden();
   };
   if (document.body) beobachten(); else document.addEventListener("DOMContentLoaded", beobachten);
