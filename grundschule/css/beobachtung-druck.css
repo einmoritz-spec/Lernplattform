@@ -3,7 +3,7 @@
 @font-face{font-family:Nunito;font-weight:700;src:url(../fonts/nunito-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
 @page{size:A4 portrait;margin:0}
-:root{--mathe:#2d6cdf;--deutsch:#c8402b;--sachunterricht:#1f8350;--schulgarten:#6d7e18;--werken:#a35a23;--zs-fm:#7c4fc0;--grau:#555}
+:root{--mathe:#2d6cdf;--deutsch:#c8402b;--sachunterricht:#1f8350;--schulgarten:#6d7e18;--werken:#a35a23;--musik:#9a6300;--kunst:#b32d70;--zs-fm:#7c4fc0;--grau:#555}
 html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font:400 11pt/1.45 Nunito,sans-serif;color:#111}
 body>table{width:100%;border-collapse:collapse}

@@ -10,7 +10,7 @@ const fett = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "
 const ohneFett = s => String(s ?? "").replace(/\*\*/g, "");
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss");
 const coll = new Intl.Collator("de", { sensitivity: "base", numeric: true });
-const FACH = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken", grammatik: "Grammatik" };
+const FACH = { ...Faecher.kurznamen(), grammatik: "Grammatik" };
 const IC = {
   suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   text: '<svg viewBox="0 0 24 24"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/><circle cx="18" cy="17" r="3"/><path d="m20.2 19.2 1.8 1.8"/></svg>',

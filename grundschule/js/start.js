@@ -20,7 +20,7 @@
     liste: ic("M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"), zettel: ic('<path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/>'), blitz: ic("M13 3L5 13.5h6L10 21l8-10.5h-6z"),
     druck: ic('<path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'), stift: ic("M4 20h4L19 9l-4-4L4 16zM14 6l4 4"), bild: ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15c3-3 5.5-3.5 8-1.5s5 1.5 10-3"/>'), baustein: ic('<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/><path d="M16.5 4v7M13 7.5h7"/>'), stern: ic("M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"),
   };
-  const FN = { mathe: "Mathe", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
+  const FN = Faecher.kurznamen();
   const WT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], WT_L = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
   const MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -185,7 +185,7 @@
     const p = l[0];
     box.closest(".stw")?.classList.remove("farbig");
     if (!p) {
-      const z = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"].map(f => PK().naechsteFrei(k, f, hh, PK().tagesStunden(k, hh).filter(x => min(x.von) <= jm).length, 14)).filter(Boolean).sort((a, b) => a.datum.localeCompare(b.datum) || a.nr - b.nr)[0];
+      const z = Faecher.sichtbar().map(f => PK().naechsteFrei(k, f, hh, PK().tagesStunden(k, hh).filter(x => min(x.von) <= jm).length, 14)).filter(Boolean).sort((a, b) => a.datum.localeCompare(b.datum) || a.nr - b.nr)[0];
       box.innerHTML = kopfW("Als Nächstes") + `<div class="stw-nx-leer">Keine Stunde geplant${z ? `<div class="stw-kn"><button class="stw-b h" data-plan>${IC.plus}${esc(PK().fachName(z.fach))} ${z.datum === plus(hh, 1) ? "morgen" : "am " + WT[datum(z.datum).getDay()] + " " + kurz(z.datum)} planen</button></div>` : ""}</div>`;
       box.onclick = e => { if (e.target.closest("[data-plan]") && z) PK().neueStunde(e.target.closest("[data-plan]"), k, z); };
       return;

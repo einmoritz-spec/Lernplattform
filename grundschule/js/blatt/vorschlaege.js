@@ -158,6 +158,28 @@ const SPEZIAL = {
     ["nuetzlinge", { modus: "richtig" }, "Richtig oder falsch?"], ["nuetzlinge", { modus: "reihe", was: "ameisenloewe" }, "Ameisenlöwe ordnen"], ["nuetzlinge", { modus: "beobachten" }, "Beobachtungsbogen"], ["steckbrief", { art: "tier" }]],
   // Werken
   "werken/praesentieren-bewerten": [["selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" }]],
+  "musik/stimme": [["liedblatt", { lied: "auf-der-mauer" }, "Auf der Mauer, auf der Lauer"]],
+  "musik/lieder-lernen": [["liedblatt", { lied: "bruder-jakob" }, "Bruder Jakob"], ["liedblatt", { lied: "alle-meine-entchen" }, "Alle meine Entchen"], ["liedblatt", { lied: "der-mond-ist" }, "Der Mond ist aufgegangen"]],
+  "musik/lieder-jahr": [["liedblatt", { lied: "alle-voegel-sind" }, "Alle Vögel sind schon da"], ["liedblatt", { lied: "laterne-laterne" }, "Laterne, Laterne"], ["liedblatt", { lied: "schneefloeckchen-weissroeckchen" }, "Schneeflöckchen, Weißröckchen"], ["liedblatt", { lied: "es-war-eine" }, "Es war eine Mutter"]],
+  "musik/kanon": [["liedblatt", { lied: "bruder-jakob" }, "Bruder Jakob"], ["liedblatt", { lied: "froh-zu-sein" }, "Froh zu sein bedarf es wenig"]],
+  "musik/koerperklaenge": [["rhythmuszeile", { modus: "lesen" }, "Rhythmus lesen und klatschen"], ["rhythmuszeile", { modus: "erfinden" }, "Rhythmus erfinden"]],
+  "musik/grundschlag-takt": [["rhythmuszeile", { modus: "striche" }, "Taktstriche setzen"], ["rhythmuszeile", { modus: "lesen" }, "Rhythmus lesen und klatschen"]],
+  "musik/bausteine": [["rhythmuszeile", { modus: "lesen" }, "Rhythmus lesen und klatschen"], ["rhythmuszeile", { modus: "silben" }, "Rhythmussilben schreiben"], ["rhythmuszeile", { modus: "luecke" }, "Fehlende Noten ergänzen"], ["rhythmuszeile", { modus: "erfinden" }, "Rhythmus erfinden"]],
+  "musik/orff": [["rhythmuszeile", { modus: "lesen" }, "Rhythmus lesen und spielen"], ["klangpartitur", { modus: "spielen" }, "Klangpartitur spielen"], ["klangpartitur", { modus: "erfinden" }, "Eigene Klangpartitur"]],
+  "musik/klanggeschichten": [["klangpartitur", { modus: "spielen" }, "Klangpartitur spielen"], ["klangpartitur", { modus: "erfinden" }, "Eigene Klangpartitur"]],
+  "musik/musik-malen": [["klangpartitur", { modus: "spielen" }, "Klangpartitur spielen"], ["klangpartitur", { modus: "erfinden" }, "Eigene Klangpartitur"]],
+  "musik/genau-hoeren": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/orchester": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/musik-erzaehlt": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/band-welt": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/komponisten": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/bach": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/konzert-theater": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/formen": [["hoerbogen", {}, "Hörbogen"]],
+  "musik/notenwerte": [["rhythmuszeile", { modus: "luecke" }, "Fehlende Noten ergänzen"], ["rhythmuszeile", { modus: "silben" }, "Rhythmussilben schreiben"], ["rhythmuszeile", { modus: "striche" }, "Taktstriche setzen"]],
+  "musik/noten-lesen": [["notennamen", { modus: "benennen" }, "Noten benennen"], ["notennamen", { modus: "malen" }, "Noten eintragen"], ["notennamen", { modus: "worte" }, "Wörter aus Noten"], ["notenlinien", { schl: "spur", gr: "gross", n: 3 }, "Violinschlüssel nachspuren"]],
+  "musik/tonleiter-dur-moll": [["notennamen", { modus: "benennen" }, "Noten benennen"], ["notenlinien", {}, "Notenlinien"]],
+  "musik/sprechverse-rap": [["rhythmuszeile", { modus: "erfinden" }, "Rhythmus erfinden"]],
 };
 
 const ohneHtml = h => AB.ausHtml ? AB.ausHtml(String(h || "")).replace(/\*\*|__|==/g, "").replace(/\*/g, "") : String(h || "").replace(/<[^>]+>/g, "");

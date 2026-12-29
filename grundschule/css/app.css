@@ -9,7 +9,7 @@
 
 :root{
   --papier:#faf8f4; --karte:#fff; --tinte:#1e2633; --grau:#5b6270; --hell:#666d79; --linie:#e8e4dc; --flaeche:#f2efe8;
-  --mathe:#2d6cdf; --mathe-hell:#e8f0fd; --deutsch:#e2513b; --deutsch-hell:#fdecea; --sachunterricht:#23935a; --sachunterricht-hell:#e5f5ec; --schulgarten:#7c8f1c; --schulgarten-hell:#f2f5e1; --werken:#b3652a; --werken-hell:#f8ede3;
+  --mathe:#2d6cdf; --mathe-hell:#e8f0fd; --deutsch:#e2513b; --deutsch-hell:#fdecea; --sachunterricht:#23935a; --sachunterricht-hell:#e5f5ec; --schulgarten:#7c8f1c; --schulgarten-hell:#f2f5e1; --werken:#b3652a; --werken-hell:#f8ede3; --musik:#a86c00; --musik-hell:#fdf1d8; --kunst:#cc3a83; --kunst-hell:#fbe8f1;
   --akzent:#2d6cdf; --akzent-hell:#e8f0fd;
   --zs-gsm:#c07a12; --zs-gm:#2d6cdf; --zs-gd:#e2513b; --zs-gs:#23935a; --zs-fm:#8a5cc7; --zs-pg:#5a6b7d; --zs-kk:#c2477a; --zs-htw:#8d6e2e; --zs-gsz:#0f7f86; --zs-bp:#b0336b;
   --kopf:56px; --unter:44px; --rad:14px; --schatten:0 1px 2px rgba(30,38,51,.06),0 4px 14px rgba(30,38,51,.06);
@@ -20,6 +20,8 @@ body[data-fach=gestalten]{--akzent:var(--zs-fm);--akzent-hell:#f0e8fa}
 body[data-fach=referendariat]{--akzent:var(--zs-gsz);--akzent-hell:#e2f2f2}
 body[data-fach=schulgarten]{--akzent:var(--schulgarten);--akzent-hell:var(--schulgarten-hell)}
 body[data-fach=werken]{--akzent:var(--werken);--akzent-hell:var(--werken-hell)}
+body[data-fach=musik]{--akzent:var(--musik);--akzent-hell:var(--musik-hell)}
+body[data-fach=kunst]{--akzent:var(--kunst);--akzent-hell:var(--kunst-hell)}
 *{box-sizing:border-box}
 html{scroll-padding-top:calc(var(--kopf) + var(--unter) + 84px)}
 body{margin:0;background:var(--papier);color:var(--tinte);font:16px/1.6 Nunito,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -120,6 +122,7 @@ kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;b
 .karte .kbild img{max-height:112px;max-width:88%;object-fit:contain}
 /* Illustration (js/themenbilder.js): randlos, beim Überfahren kommt sie einen Hauch näher */
 .il picture{display:contents}
+.karte .kbild img.ksymbol{width:72px;opacity:.55}
 .karte .kbild.il img,.thema-kopf .tbild.il img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 .karte .kbild.il img{transition:transform .5s cubic-bezier(.2,.7,.3,1)}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){.karte:hover .kbild.il img{transform:scale(1.045)}}
