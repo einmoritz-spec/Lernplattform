@@ -1,6 +1,4 @@
 /* Eisvogel, Männchen. 17 cm, Spannweite 25 cm. Großer Kopf, dolchlanger schwarzer Schnabel, orange Unterseite, leuchtend türkisblauer Rückenstreif, sehr kurzer Schwanz, rote Füße; x0 = Sturzflug */
-/* Zusatz zum Motor, nur für Arten mit `steil`/`zusatz`: Ebene der Steuerfedern auch bei steil hängendem Schwanz richtig, Unterschnabel endet vor dem Haken, eigene Bauteile (Haube) */
-if (!Vogel.prototype.mitZusatz) { const P = Vogel.prototype, alt = P.schwanz, neu = Function("return function " + alt.toString().replace("V.norm([Math.sin(-ne) * -1,", "V.norm([Math.sin(-ne),"))(); P.mitZusatz = true; P.schwanz = function (h, Q) { if (this.a.haken && !this.kurz) { this.kurz = 1; const U = this.ges.P.filter(v => v.e === 6); U.forEach((v, i) => { if (i >= 306) v.p = U[289 + i % 17].p; }); } const r = (this.a.steil ? neu : alt).call(this, h, Q); if (!this.a.zusatz) return r; this.a.zusatz(this, h); return { P: this.P, I: this.I, n: this.n }; }; }
 art("eisvogel", {
   name: "Eisvogel", latein: "Alcedo atthis", laenge: 17, groesse: 42, nah: 6, steil: true,
   kette: [[-2.9, 0.75, .85, 1], [-2.2, 1.85, 1.65, 1], [-1.1, 3.45, 2.1, 1.02], [0, 5.15, 2.15, 1.03], [.9, 6.65, 1.9, 1.0], [1.5, 7.85, 1.78, .98], [2.1, 8.65, 1.72, .94]],
