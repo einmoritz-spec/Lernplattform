@@ -37,7 +37,7 @@ art("fischadler", {
       default: return { c: M("#4b3a2f", "#5a473a", i % 4 / 4), saum: ["#8f7b69", .10] };
     }
   },
-  fluegel: { schulter: [4.8, 27.6], spitze: [-21.4, -10.4], hoehe: 11, bogen: .045, schulterfedern: 1, schirm: .56, ende: .18 },
+  fluegel: { schulter: [4.8, 27.6], spitze: [-21.4, -10.4], aussen: 2.8, hoehe: 11, bogen: .045, schulterfedern: 1, schirm: .56, ende: .18 },
   offen: { ort: [6.4, 27, 4.2], arm: 36, hand: 15.5, hs: [27, 34.5, 36.5, 35, 30.5, 26, 23, 21.5, 20.5, 20], breite: 2.6, tiefe: 19.5, nAS: 17, winkel: [12, 84, .85], finger: 4, innen: .95, kante: .028 },
   schwanz: { ort: [-9.2, 7], dach: .5, n: 12, laengen: [20.5, 20.6, 20.5, 20.2, 19.6, 18.8], breite: 4.2, ruhe: 4, winkel: 56 },
   gleiten: { arm: 14, hand: -14, pfeil: -15, pfeilHand: 17, biegung: .05 },

@@ -3,7 +3,7 @@ art("hoeckerschwan", {
   name: "Höckerschwan", latein: "Cygnus olor", laenge: 150, groesse: 110, nah: 7, wasser: true, gruendelt: true, linie: 0,
   kette: [[-46, 14, 2, 1.7], [-35.5, 11, 7.6, 1.4], [-20, 8, 13.5, 1.25], [-5, 7, 16, 1.2], [10, 7.5, 15.5, 1.15], [22, 10, 12, 1.1], [29.4, 16, 7.6, 1], [31.6, 26, 5.2, 1], [30, 37, 4.3, 1], [29.6, 48, 4.0, 1], [33.2, 56.4, 4.05, .95], [39.5, 58, 4.4, .84]],
   halsAb: 6, kopfAb: 10.2,
-  plus: [[43.4, 56.4, 0, 3.6, 2.9, 2.4, 2], [45.6, 58.6, 0, 1.6, 1.5, 1.1, .7]],
+  plus: [[43.4, 56.4, 0, 3.6, 2.9, 2.4, 2], [45.3, 59.0, 0, 2.1, 2.1, 1.35, .8]],
   schnabel: { ort: [1.35, -.28], winkel: -33, laenge: 9.2, flach: true, form: [[0, 2.2, -1.9, 1.75, -.9], [.15, 1.9, -1.7, 1.6, -.9], [.45, 1.1, -1.4, 1.5, -.75], [.75, .8, -1.05, 1.6, -.4], [.92, .7, -.8, 1.4, -.3], [1, .1, -.5, .6, -.2]], farbe: (t, h, z, ob) => t > .9 && Math.abs(z) < .6 || t < .07 ? "#1d1a18" : !ob ? "#8a4a2c" : linie([[.12, .4], [.34, .5]], t, h, .10) > .5 ? "#23201d" : h < .22 && t < .8 ? "#2a2420" : M("#d9612c", "#e07a45", t) },
   auge: { ort: [.62, .16], r: .115, farbe: "#2a1a12", ring: "#141210" },
   bein: { ort: [-12, -2, 7], lauf: 11, dicke: 1.1, zehe: 13, farbe: "#2e2d2c", schwimm: true, fuss: [-14, -14] },
@@ -21,7 +21,7 @@ art("hoeckerschwan", {
     if (seite === "u") return g === "HS" || g === "AS" || g === "ST" ? { c: "#dedcd6", saum: ["#c9c6bf", .08] } : { c: "#e8e6df", saum: ["#d2cfc8", .1] };
     return { c: M("#ebe9e4", "#e3e1da", i % 3 / 3), saum: ["#d3d1ca", g === "HS" || g === "AS" ? .10 : .07] };
   },
-  fluegel: { schulter: [19, 15], spitze: [-47, 21], hoehe: 23, flanke: .06, bogen: .115, schulterfedern: 1.25, schirm: .84, ende: .22, dicke: .02 },
+  fluegel: { schulter: [19, 15], spitze: [-47, 21], hoehe: 23, frei: .62, flanke: .06, bogen: .115, schulterfedern: 1.25, schirm: .84, ende: .22, dicke: .02 },
   offen: { ort: [13, 16, 10], arm: 48, hand: 19, hs: [32, 37, 38, 37, 35, 32, 30, 28, 27, 26], breite: 3, tiefe: 27, nAS: 20, winkel: [9, 84, .8] },
   schwanz: { ort: [-42, 13.6], dach: .7, n: 16, laengen: [17, 16.4, 15, 13, 11], breite: 4.6, ruhe: 9, winkel: 0 },
   schlag: { amp: 34, hub: 10, falte: 20 },
