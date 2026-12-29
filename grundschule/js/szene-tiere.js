@@ -99,7 +99,7 @@ function drehbuch(m, W, alle, mo) {
   };
   /* Mäusesprung: lauschen, ducken, im hohen Bogen, Nase im Gras */
   function maus() {
-    const L = laenge(A.cm) * tiefe(y), weit = L * 1.15, hoch = L * .62, dir = re ? 1 : -1; if (x + dir * weit < st.breit * .22 || x + dir * weit > st.breit * .78) return guck(); zu("lauschen"); halte(2.5 + r() * 3); zu("maus1"); halte(.7 + r() * .8);
+    const L = laenge(A.cm) * tiefe(y), weit = L * 1.15, hoch = L * .62, dir = re ? 1 : -1; if (x + dir * weit < st.breit * .22 || x + dir * weit > st.breit * .78 || Math.abs(trocken(x + dir * weit, y) - x - dir * weit) > 1) return guck(); zu("lauschen"); halte(2.5 + r() * 3); zu("maus1"); halte(.7 + r() * .8);
     const X = x, Y = y, R = re, L1 = [...folge(m, "maus2"), ...folge(m, "maus3").slice(1), ...folge(m, "maus4").slice(1)], n = L1.length - 1, d = .92; stueck(d, u => { const q = klemm(u / d), f = Math.min(n - .001, q * n), i = Math.floor(f), fl = klemm((q - .16) / .74); return { x: X + dir * weit * fl, y: Y, re: R, b: L1[i], b2: L1[i + 1], m: f - i, hoch: 4 * fl * (1 - fl) * hoch }; }); x += dir * weit; hal = "maus4"; halte(1.6 + r() * 2);
     { const X2 = x, z = "schnueffeln"; stueck(.3, u => ({ x: X2, y: Y, re: R, b: "maus4", b2: z, m: klemm(u / .3) })); hal = z; halte(1 + r() * 2); zu("ruhe"); }
   }

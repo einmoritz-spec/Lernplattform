@@ -488,7 +488,7 @@ function bauen(s) {
   if (!an || !Szene.E.voegel) return; st = s; index(); const d = s.d, k = [s.breit, s.hoch, s.wl, s.ort, s.jahr, tag(+d)].join(); pfaehleBauen(); if (k !== key) { key = k; besuche.clear(); aktive = []; } if (k + st.h.licht.map(v => v.toFixed(2)) !== bauen.a) { bauen.a = k + st.h.licht.map(v => v.toFixed(2)); astBauen(d); }
 }
 function bild(c, dt, t, s, B) {
-  sicht = []; if (!Szene.E.voegel || !st) return; st = s; T = uhr(t, B); zuletzt = performance.now(); bild.ab ||= zuletzt; const ein = klemm((zuletzt - bild.ab) / 700), deko = () => { c.save(); c.globalAlpha = ein; maleAst(c); c.globalAlpha = ein; malePfaehle(c); c.restore(); }; if (!IDX) return deko();
+  sicht = []; if (!Szene.E.voegel || !st) return; st = s; T = uhr(t, B); zuletzt = performance.now(); bild.ab ||= zuletzt; const ein = klemm((zuletzt - bild.ab) / 700), deko = () => { c.save(); c.globalAlpha = ein; maleAst(c); c.globalAlpha = ein; malePfaehle(c); c.restore(); }; if (!IDX || st.wald && window.SzTiere && !SzTiere.bereit()) return deko();   // im Wald zählen die Säugetiere mit, sie stehen zuerst fest
   aktive = []; const l = [];
   for (const k of KANAL) {
     const q = T / 1000 - (k.v || 0), n = Math.floor(q / k.d); const spart = x => !B && !besuche.has(k.n + ":" + x) && performance.now() - zuletzt > 8;   // Auftritte über mehrere Bilder verteilt ausdenken, damit nichts stockt

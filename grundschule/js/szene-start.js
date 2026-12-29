@@ -49,6 +49,7 @@ window.SzeneStart = (() => {
     ["jahr", "Jahreszeit", "Landschaft, Schnee und Laub", '<path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 20c2-5 5-8 9-10"/>'],
     ["blumen", "Blumen", "Wachsen, blühen und verblühen mit dem Kalender", '<circle cx="12" cy="8" r="2"/><path d="M12 6c-1.500-4 1.500-4 0 0M14 8c4-1.500 4 1.500 0 0M10 8c-4-1.500-4 1.500 0 0M12 10v11M12 17c-1-3-3.500-4-6-4 .5 3 3 4.500 6 4.500M12 19c1-2.500 3-3.500 5.500-3.500-.5 2.500-2.500 4-5.500 4"/><circle cx="12" cy="8" r="4.500"/>'],
     ["voegel", "Vögel", "Kommen und gehen mit Monat und Uhrzeit", '<path d="M3 14c4 0 6-1 8-4 1.500-2.500 3.500-4 6-4 1.700 0 2.800 1 3 2.500l2 1-2 1c0 5-4 8.500-9 8.500-3.500 0-6-2-8-5z"/><path d="M8 13.500c2 1.500 5 1.500 7-1"/><path d="M11 19v2.500M14 18.500V21"/><circle cx="17" cy="9" r=".6"/>'],
+    ["tiere", "Säugetiere", "Rehe, Füchse und andere im Wald", '<path d="M8 21v-6M16.500 21v-6.500M8 15c3 .8 6 .6 8.500-.5 1.200-1 1.500-3 .3-4.500L9 10.500 7 5"/><path d="M7 5 3.500 7.500 4 9l3.500-.3L8 15M7 5l.5-3M7 5 9.500 3.500"/>'],
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
   const ORTE = [["", "Zufällig"], ...Szene.ORTE.map(o => [o.id, o.n])];

@@ -1,6 +1,6 @@
-/* Sammlung: Vögel und Pflanzen, die man auf der Startseite antippt, Seite #/sammlung.
-   Die Szene meldet je Gruppe eine Quelle an (js/szene-voegel.js, js/szene-pflanzen.js), hier liegen Tippen, Namensschild, Speichern und die Seite:
-     Sammlung.quelle("vogel" | "pflanze", { ART, treffer, portraet, getippt })
+/* Sammlung: Vögel, Säugetiere und Pflanzen, die man auf der Startseite antippt, Seite #/sammlung.
+   Die Szene meldet je Gruppe eine Quelle an (js/szene-voegel.js, js/szene-tiere.js, js/szene-pflanzen.js), hier liegen Tippen, Namensschild, Speichern und die Seite:
+     Sammlung.quelle("vogel" | "tier" | "pflanze", { ART, treffer, portraet, getippt })
        ART       { kennung: { n Name, l lateinisch, m [Monate] oder t [von, bis] als Monat.Tag, zeit "tag" | "nacht" | "daemmerung", wo, cm oder h Größe in cm,
                    f [["m", "Männchen"], ["w", "Weibchen"]], satz ein Satz zur Art für die Großansicht } }. Kennungen nie umbenennen, daran hängt der Fund.
        treffer(x, y, r)  nächste sichtbare Art im Umkreis r (Fenster) → { id, f, x, y, u, d, vorn } oder null; x, y = Oberkante Mitte, u = Unterkante, d = Abstand (0 = direkt),
@@ -10,7 +10,7 @@
    Gespeichert in gsp.funde (wird abgeglichen): { "vogel:stockente": { e erster Tag, z letzter Tag, n Tage, f ["m"], g 1 = in der Sammlung angesehen } } */
 window.Sammlung = (() => {
   "use strict";
-  const LS = "gsp.funde", ARTEN = { vogel: ["Vögel", "Vogel"], pflanze: ["Pflanzen", "Pflanze"], tier: ["Säugetiere", "Säugetier"] }, Q = {};
+  const LS = "gsp.funde", ARTEN = { vogel: ["Vögel", "Vogel"], tier: ["Säugetiere", "Säugetier"], pflanze: ["Pflanzen", "Pflanze"] }, Q = {};
   const $ = (s, el = document) => el.querySelector(s), esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`, RECHTS = svg('<path d="m9 6 6 6-6 6"/>');
   const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
