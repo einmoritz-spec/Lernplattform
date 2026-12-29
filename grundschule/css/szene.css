@@ -102,7 +102,8 @@ body.sz .knoepfe>button{color:var(--hg-kt)!important}body.sz .knoepfe>button svg
 .ew-hin button{min-height:36px;font-weight:700;color:var(--akzent)}
 
 /* ---------- Handy: Landschaft als Bild oben, darunter eine ruhige Fläche (szene.js, held) ---------- */
-#szHimmel.held{position:absolute}
+#szHimmel.held{position:absolute;overflow:clip visible}
+#szHimmel:not(.held)>.sz-ti{display:none}
 html body.sz-held{background:none!important}
 #szHimmel>.sz-le{position:fixed;height:100vh;height:100lvh}
 #szHimmel.held>.sz-korn{display:none}
