@@ -59,18 +59,28 @@ function farn(jahr, o) {
     B.rohr(P, () => F("#7a7a3c"), 3); const quer = [-Math.sin(a), 0, Math.cos(a)], c0 = K[Math.floor(w() * 97) % K.length]; for (let j = 2; j <= N; j++) for (const v of [1, -1]) for (const h of [0, .5]) { const p = P[Math.min(N, j)], t = (j + h) / N, b = l * .30 * Math.sin(Math.PI * klemm(t * .86 + .13)) ** .8, vor = norm(add(P[Math.min(N, j)], P[j - 1], -1)), d = norm(add(mal(quer, v), vor, .45)); B.laub(add(p, vor, h * l / N), [d[0], d[1] - .12, d[2]], add([0, 1, 0], vor, -.3), b, l * .042, mal(c0, .82 + w() * .32)); } }
   return B;
 }
-/* Stubben, liegender Stamm, Findling */
-const HOLZ = (f, v) => M("#c9a877", "#9c7848", (Math.sin(f * 34 + Math.sin(v * 12.566) * .5) * .5 + .5) * .5 + rausch(f * 6, v * 9) * .35);
-function stubben(jahr, o) {
-  const B = new Baum(o.saat), wi = jahr === "winter", h = o.hoehe, r = o.r, R = (t, w) => r * (1 + .5 * Math.exp(-t * 7) * (.55 + .6 * Math.max(0, Math.sin(w * 5 + o.saat))) + .035 * Math.sin(w * 7) + .03 * rausch(w * 9, t * 2)), f = (u, v, n, p) => { const q = rausch(v * 60, p[1] * 5) * .55 + rausch(v * 150, p[1] * 14) * .45; return M("#4b3e35", "#8f7b68", o.nah ? q * .62 + rausch(v * 420, p[1] * 40) * .22 + rausch(v * 1100, p[1] * 130) * .16 : q); }, n = o.nah ? 260 : 26;
-  B.rohr(Array.from({ length: n }, (_, i) => { const t = i / (n - 1); return [0, h * t, 0, w => R(t, w)]; }), f, o.nah ? 900 : 110, (q, v) => wi ? SCHNEE : HOLZ(q, v));
-  if (!wi) moos(B, o.nah ? 60000 : 5200, w => { const a = w() * 6.283, t = w(); if (w() < .12) { const q = (.75 + .25 * w()) * r; return [[Math.cos(a) * q, h + .01, Math.sin(a) * q], [0, 1, 0], .55]; } const q = R(t, a) + .004; return [[Math.cos(a) * q, h * t, Math.sin(a) * q], [Math.cos(a), .75 * (1 - t) + .1, Math.sin(a)], .42]; }); return B;
+/* Totholz und Findling. Nichts ist gesägt: Der Wald soll unberührt aussehen */
+/* Bruchkante statt Sägeschnitt: um den Rand laufende Splitter, 0 bis 1. a Winkel, k wie grob */
+const splitter = (a, s, k = 1) => { const x = Math.cos(a), y = Math.sin(a), q = f => rausch(x * f * k + s + 31, y * f * k + s * 1.7 + 47), z = f => 1 - Math.abs(2 * q(f) - 1); return .50 * q(1.3) + .30 * z(3.1) * q(2.3) * 1.5 + .22 * z(9) ** 1.5 + .10 * z(24) + .04 * z(61); };
+/* Rohr mit Wandstärke und hohlem, morschem Inneren. P Mitte und Radius von unten nach oben, bis(a) wie weit die Wand an dieser Stelle reicht (Anteil), achse 0 quer liegend, 1 stehend */
+function hohl(B, P, farbe, nv, bis, achse, wi, wand = .74) {
+  const l0 = P[0][achse], l1 = P.at(-1)[achse], reihe = (r, f, um) => { const i0 = B.n; B.rohr(P.map((p, i) => { const s = um ? misch(r, .97, weich(.45, 1, i / (P.length - 1))) : r; return [p[0], p[1], p[2], typeof p[3] === "function" ? w => p[3](w) * s : p[3] * s]; }), f, nv); const n = P.length; for (let i = 0; i < n; i++) for (let k = 0; k <= nv; k++) { const a = k / nv * 6.283185, q = (i0 + i * (nv + 1) + k) * 11, t = (B.D[q + achse] - l0) / (l1 - l0), g = bis(a), e = weich(.35, 1, t); B.D[q + achse] = l0 + (l1 - l0) * misch(t, t * g, e); if (um) { B.D[q + 3] *= -1; B.D[q + 4] *= -1; B.D[q + 5] *= -1; B.D[q + 10] = .35 + .65 * weich(.55, 1, t); } } return i0 + (n - 1) * (nv + 1); };
+  const holz = (u, v, n, p) => { const q = rausch(v * 70, 3) * .5 + rausch(v * 190, p[achse] * 3) * .5; return M(M("#4a372a", "#9a7c5c", q), "#6f7a4a", weich(.62, .8, rausch(v * 9 + 4, p[achse] * 6)) * (wi ? 0 : .5)); };
+  const a = reihe(1, farbe), b = reihe(wand, holz, true); for (let k = 0; k < nv; k++) B.I.push(a + k, b + k, a + k + 1, a + k + 1, b + k, b + k + 1);
 }
+/* Rest eines umgestürzten Baums: abgebrochen, innen morsch und hohl, rundherum bemoost */
+function stubben(jahr, o) {
+  const B = new Baum(o.saat), wi = jahr === "winter", h = o.hoehe, r = o.r, R = (t, w) => r * (1 + .5 * Math.exp(-t * 7) * (.55 + .6 * Math.max(0, Math.sin(w * 5 + o.saat))) + .035 * Math.sin(w * 7) + .03 * rausch(w * 9, t * 2)), f = (u, v, n, p) => { const q = rausch(v * 60, p[1] * 5) * .55 + rausch(v * 150, p[1] * 14) * .45; return M("#4b3e35", "#8f7b68", o.nah ? q * .62 + rausch(v * 420, p[1] * 40) * .22 + rausch(v * 1100, p[1] * 130) * .16 : q); }, n = o.nah ? 260 : 40, bis = a => .50 + .62 * splitter(a, 4.3);
+  hohl(B, Array.from({ length: n }, (_, i) => { const t = i / (n - 1); return [0, h * t, 0, w => R(t, w)]; }), f, o.nah ? 900 : 160, bis, 1, wi);
+  { const m = B.punkt([0, h * .34, 0], [0, 1, 0], F(wi ? "#e8eef6" : "#4c3c2a"), 0, .6), z = 40, L = []; for (let k = 0; k <= z; k++) { const a = k / z * 6.283; L.push(B.punkt([Math.cos(a) * r * .9, h * .30, Math.sin(a) * r * .9], [0, 1, 0], F(wi ? "#c8d2e0" : "#35291d"), 0, .4)); } for (let k = 0; k < z; k++) B.I.push(m, L[k], L[k + 1]); }
+  if (!wi) moos(B, o.nah ? 60000 : 5200, w => { const a = w() * 6.283, t = w(), k = Math.floor(a / 6.283185 * (o.nah ? 900 : 160)), z = Math.floor(t * (n - 1)), q = (z * ((o.nah ? 900 : 160) + 1) + k) * 11; if (rausch(Math.cos(a) * 1.8 + 13, Math.sin(a) * 1.8 + t * 1.6 + 21) + (w() - .5) * .45 < .30 + .55 * t) return null; return [[B.D[q], B.D[q + 1], B.D[q + 2]], [B.D[q + 3], .75 * (1 - t) + .22, B.D[q + 5]], -9]; }); return B;
+}
+/* Umgestürzter Stamm: an beiden Enden gebrochen, die dünnen Äste laufen spitz aus */
 function liegend(jahr, o) {
-  const B = new Baum(o.saat), wi = jahr === "winter", l = o.lang, r = o.r, f = (u, v, n, p) => { const q = rausch(p[0] * 3, v * 60) * .55 + rausch(p[0] * 9, v * 130) * .45, c = M("#4e4138", "#8d7a69", o.nah ? q * .62 + rausch(p[0] * 34, v * 420) * .22 + rausch(p[0] * 110, v * 1100) * .16 : q); return wi ? M(c, SCHNEE, weich(.3, .5, n[1] + (q - .5) * .4)) : c; }, A = t => [l * (t - .5), r * (1.0 - t * .30) + Math.sin(t * 5) * .03, Math.sin(t * 3) * .12, r * (1 - t * .34) * (1 + .1 * rausch(t * 14, 5))];
-  B.rohr(Array.from({ length: o.nah ? 2200 : 70 }, (_, i) => A(i / (o.nah ? 2199 : 69))), f, o.nah ? 500 : 80, HOLZ); { const e = A(0), P = [[e[0] + .02, e[1], e[2], e[3]], [e[0], e[1], e[2], e[3]]]; B.rohr(P, f, 40, HOLZ); }
-  for (const [t, a, z] of [[.3, 60, .5], [.52, 118, .34], [.74, 52, .62]]) { const x = l * (t - .5), P = []; for (let i = 0; i <= 5; i++) P.push([x + Math.cos(a / 57.3) * z * i / 5, r * 1.2 + Math.sin(a / 57.3) * z * i / 5 + r * .3, .12 * i / 5, .05 * (1 - i / 6)]); B.rohr(P, f, 10, HOLZ); }
-  if (!wi) moos(B, o.nah ? 150000 : 15000, w => { const t = w(), a = w() * 6.283, e = A(t), n = [0, Math.sin(a), Math.cos(a)]; return [[e[0], e[1] + n[1] * e[3], e[2] + n[2] * e[3]], n, .5]; }); return B;
+  const B = new Baum(o.saat), wi = jahr === "winter", l = o.lang, r = o.r, f = (u, v0, n, p) => { const v = Math.atan2(n[1], n[2]) / 6.283185 + .5, q = rausch(p[0] * 3, v * 60) * .55 + rausch(p[0] * 9, v * 130) * .45, c = M("#4e4138", "#8d7a69", o.nah ? q * .62 + rausch(p[0] * 34, v * 420) * .22 + rausch(p[0] * 110, v * 1100) * .16 : q); return wi ? M(c, SCHNEE, weich(.3, .5, n[1] + (q - .5) * .4)) : c; }, A = t => [l * (t - .5), r * (1.0 - t * .30) + Math.sin(t * 5) * .03, Math.sin(t * 3) * .12, r * (1 - t * .34) * (1 + .1 * rausch(t * 14, 5))];
+  const nv = o.nah ? 500 : 110, seite = (von, zu, s, tief) => { const N = o.nah ? 1100 : 60; hohl(B, Array.from({ length: N }, (_, i) => A(misch(von, zu, i / (N - 1)))), f, nv, a => 1 - tief + tief * 1.5 * splitter(a, s, 1.2), 0, wi, .70); }; seite(.5, 0, 7.1, .20); seite(.5, 1, 2.6, .26);
+  for (const [t, a, z] of [[.3, 60, .5], [.52, 118, .34], [.74, 52, .62]]) { const x = l * (t - .5), P = []; for (let i = 0; i <= 9; i++) { const u = i / 9; P.push([x + Math.cos(a / 57.3) * z * u + .03 * Math.sin(u * 5), r * 1.2 + Math.sin(a / 57.3) * z * u + r * .3, .12 * u + .02 * Math.sin(u * 7), .05 * (1 - u) ** .7 + .003]); } B.rohr(P, f, 10); }
+  if (!wi) moos(B, o.nah ? 150000 : 15000, w => { const t = .06 + .86 * w(), a = w() * 6.283, e = A(t), n = [0, Math.sin(a), Math.cos(a)]; return [[e[0], e[1] + n[1] * e[3], e[2] + n[2] * e[3]], n, .25 + w() * .7]; }); return B;
 }
 function stein(jahr, o) {
   const B = new Baum(o.saat), wi = jahr === "winter", nu = 70, nv = 100, P = (u, v) => { const a = u * Math.PI, b = v * 2 * Math.PI, n = [Math.sin(a) * Math.cos(b), Math.cos(a), Math.sin(a) * Math.sin(b)], k = 1 + .30 * (rausch(n[0] * 1.6 + o.saat, n[1] * 1.6 + n[2] * 1.3) - .5) + .12 * (rausch(n[0] * 5 + 9, n[1] * 5 + n[2] * 4) - .5), e = 1 / Math.max(Math.abs(n[0]), Math.abs(n[1]) * 1.1, Math.abs(n[2])); const s = misch(1, e, .45) * k; return [n[0] * s * o.b, Math.max(-.02, n[1] * s * o.h * .62 + o.h * .42), n[2] * s * o.b * .7]; }, ix = [];
@@ -80,13 +90,6 @@ function stein(jahr, o) {
 }
 /* Moospolster: feine Halme auf allem, was nach oben zeigt */
 function moos(B, n, wo) { const w = B.w; for (let i = 0; i < n; i++) { const q = wo(w); if (!q) continue; const [p, nn, k] = q; if (nn[1] * .8 + (rausch(p[0] * 2.6 + 7, p[2] * 2.6 + p[1] * 2) - .5) * 1.5 < (k ?? .45)) continue; const d = norm([nn[0] + (w() - .5) * 1.4, nn[1] + (w() - .5) * 1.2, nn[2] + (w() - .5) * 1.4]); B.laub(p, d, [nn[0], nn[1] + .6, nn[2] + .3], .035 + w() * .03, .013 + w() * .01, mal(M(M("#6f8a44", "#8fa85a", w()), "#a9b96c", rausch(p[0] * 9, p[2] * 9) * .6), .8 + w() * .35), 1.5); } return B; }
-/* Hochsitz: Leiter und Kanzel aus Stangen */
-function hochsitz(jahr) {
-  const B = new Baum(5), wi = jahr === "winter", f = rinde("#7a6a58", "#a08e76", 0, wi), st = (a, b, r = .06) => B.rohr([[...a, r], [...[0, 1, 2].map(i => (a[i] + b[i]) / 2), r], [...b, r]], f, 7), H = 3.4, brett = (x0, x1, y0, y1, z, z1 = z) => { for (let i = 0, n = 6; i < n; i++) { const a = y0 + (y1 - y0) * i / n, b = y0 + (y1 - y0) * (i + .9) / n, c = M("#7d6c58", "#a8957b", rausch(i * 3.1, x0 * 3 + z)), k = [[x0, a, z], [x1, a, z1], [x1, b, z1], [x0, b, z]].map(p => B.punkt(p, norm([z1 - z, .1, x1 - x0]), c, 0)); B.I.push(k[0], k[1], k[2], k[0], k[2], k[3]); } };
-  for (const x of [-.62, .62]) for (const z of [-.55, .55]) st([x * 1.35, 0, z * 1.35], [x, H + (z > 0 ? 1.95 : 1.75), z], .065); st([-.8, 1.2, .72], [.72, 2.7, .64], .04); st([.8, 1.2, .72], [-.72, 2.7, .64], .04); for (const y of [H, H + .02]) { st([-.75, y, .6], [.75, y, .6]); st([-.75, y, -.6], [.75, y, -.6]); }
-  brett(-.66, .66, H, H + .95, .58); brett(-.66, -.66, H, H + .95, -.58, .58); brett(.66, .66, H, H + .95, -.58, .58); for (let i = 0; i < 9; i++) { const z = -.85 + i * .2, y = H + 1.78 + (z + .85) * .16; const c = wi ? SCHNEE : M("#6b5d4e", "#8f7d68", rausch(i * 2.3, 1)), k = [[-.9, y, z], [.9, y, z], [.9, y + .03, z + .2], [-.9, y + .03, z + .2]].map(p => B.punkt(p, [0, 1, .2], c, 0)); B.I.push(k[0], k[1], k[2], k[0], k[2], k[3]); } st([-.92, H + 2.02, .92], [.92, H + 2.02, .92], wi ? .09 : .05);
-  for (const x of [.95, 1.35]) st([x + .75, 0, .5], [x - .28, H + .35, .5], .045); for (let i = 1; i < 11; i++) { const t = i / 11, x = .95 + .75 - 1.03 * t, y = (H + .35) * t; st([x - .03, y, .5], [x + .43, y, .5], .03); } return B;
-}
 const ARTEN = {
   buche1: [40, j => laubbaum(j, { saat: 21, laub: "buche", hoehe: 24, breite: 13.5, dick: .42, ab: .16, aeste: 46, rinde: wi => rinde("#77756c", "#9d9b8f", .55, wi, .6), dichte: 44, teile: [9, 5] })],
   buche2: [38, j => laubbaum(j, { saat: 58, laub: "buche", hoehe: 19, breite: 11, dick: .32, ab: .2, aeste: 38, rinde: wi => rinde("#77756c", "#9d9b8f", .45, wi, .6), dichte: 44, teile: [9, 5], schief: .12 })],
@@ -104,5 +107,4 @@ const ARTEN = {
   liegend: [110, j => liegend(j, { saat: 8, lang: 5.2, r: .34 })],
   stein1: [150, j => stein(j, { saat: 3, b: .85, h: .9 })],
   stein2: [150, j => stein(j, { saat: 14, b: .55, h: .5 })],
-  hochsitz: [64, j => hochsitz(j)],
 };
