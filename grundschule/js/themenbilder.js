@@ -33,7 +33,7 @@ const DA = {
   //
   // ---------- Englisch ----------
   //
-  englisch: "essen-trinken halloween haustiere-bauernhof kennenlernen koerper lesen-schreiben schule storytelling weihnachten wetter-jahreszeiten",
+  englisch: "classroom-english einkaufen englischsprachige-welt essen-trinken familie-freunde feste-im-jahr geburtstag-kalender gefuehle halloween haustiere-bauernhof hobbys-medien hoeren-sprechen kennenlernen kleidung koerper lesen-schreiben natur-umwelt reime-lieder schule sprache-entdecken stadt-wege storytelling uhr-tagesablauf weihnachten wetter-jahreszeiten wilde-tiere zahlen-farben zuhause",
   //
   // ---------- Unterricht gestalten (Klassenleben, Didaktik mit did-, Startseiten der Planung) ----------
   //
