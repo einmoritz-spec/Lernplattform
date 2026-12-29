@@ -1,4 +1,8 @@
-/* rennt vor den Wellen her. Große Decken angelegt wie die übrigen, standen als grauer Klotz; im Sommer fein gestrichelt statt grob gefleckt */
-module.exports = (alt, kleid) => { const r = require('./_watvoegel')(alt, 'laeufer'), f = r.schwinge, rost = { c: "#83593d", muster: ["#3f2c1e", 1, .22], saum: ["#c9b091", .1] };
-  r.schwinge = (g, i, n, seite) => seite === "u" || ["HS", "HD", "ST"].includes(g) ? f(g, i, n, seite) : !kleid ? rost : g === "GD" || g === "AS" ? f("MD", i % 9, 9, seite) : f(g, i, n, seite);
-  r.d3 = { wesen: { ...r.d3.wesen, schrittdauer: .09, schritt: .55, gewichte: { schreiten: 6, picken: 3, lauern: 0 } } }; return r; };
+/* Sanderling: rennt vor den Wellen her. Im Winter fast weiß mit schwarzem Flügelbug, im Sommer rostbraun gescheckt mit weißem Bauch */
+const wat = require("./_watvoegel");
+module.exports = (alt, kleid, X) => { const winter = kleid === "winter", ws = "#f3f1ee", ws2 = "#faf8f6", g = winter ? "#b9bbbc" : "#4a2f1d", g2 = winter ? "#c6c8c8" : "#5e3d25", rand = winter ? { muster: ["#8d9092", 1, .08], saum: ["#ecebe8", .10] } : { muster: ["#1d140e", 4, .32], saum: ["#c98a50", .14] };
+  return wat(alt, X, "sanderling", { art: "laeufer", schnabel: () => "#19191a", bein: "#1f1f21", auge: "#120c09", augeR: .17, schnabelDick: .22, schlag: 5.6, pickZiel: 0, wesen: { schrittdauer: .085, schritt: .85, picktempo: 3, gewichte: { schreiten: 7, picken: 4, lauern: 0, schauen: 2 } },
+    zonen: ({ feld }) => [
+      ...(winter ? [[p => p.s > .74 && p.ky > .55 && p.kx < .6, "#d3d3d1", "#dededc", { muster: ["#a7a9aa", 1, .12] }]] : [[p => p.s > .8 && p.kx > -.05 && p.ky > -1.2 && p.ky < -.62 && p.kx > .1, "#e6d8c6", "#efe4d5"], [p => p.s > .56 || p.X > 560 && p.Y < 370, "#b5703d", "#c98a58", p => ({ muster: ["#3a2416", 1, p.w > .5 ? .26 : .14], saum: ["#e6cfb2", .08] })]]),
+      [feld([[600, 215], [598, 262], [560, 300], [500, 370], [400, 378], [250, 335], [120, 330], [120, 200], [400, 180]]), g, g2, rand], [1, ws, ws2]],
+    schwingen: [{ HS: "#222122", HD: "#222122", AS: { c: t => t > .85 ? "#e9e7e2" : winter ? "#8e9092" : "#4b372a" }, KD: (i, n) => winter && i % 8 < 4 && i < 20 ? "#3a3a3d" : [g, g2, rand], ST: i => ({ c: i < 2 ? "#3a3634" : "#cfccc6" }), x: [g, g2, rand] }, { HS: { c: t => t > .8 ? "#8b8782" : "#dedcd7" }, x: "#ebe9e5" }] }); };
