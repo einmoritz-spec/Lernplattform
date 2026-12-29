@@ -175,7 +175,7 @@ function gleiteAus(m, X, y, re, s) {
 }
 /* Auffliegen, eine Runde über dem See drehen und an anderer Stelle (zx, zy) wieder wassern. G: gemeinsame Würfe der Gruppe, i der wievielte */
 function umsiedeln(m, zx, zy, G, i) {
-  const B = st.breit, re = G.re, dir = re ? 1 : -1, s0 = m.s, s1 = tiefe(zy) * m.g, H = st.wl, off = (i % 2 ? 1 : -1) * Math.ceil(i / 2); if (i) ruhe(m, wurf(m.ph, "wartet"), .2 + i * .22); const p = hebeAb(m, re), k = (s0 + s1) / 2, L = laenge(m.id), X0 = zx + dir * 44 * s1, wende = klemm(Math.max(re ? p.x : B - p.x, re ? zx : B - zx) + G.weit * B, 0, B * 1.12), xw = (re ? wende : B - wende) - dir * i * L * .5 * k, oben = Math.max(st.held ? 90 : st.hoch * .1, H * G.hoch) + off * L * .3 * k;
+  const B = st.breit, re = G.re, dir = re ? 1 : -1, s0 = m.s, s1 = tiefe(zy) * m.g, H = st.wl, off = (i % 2 ? 1 : -1) * Math.ceil(i / 2); if (i) ruhe(m, wurf(m.ph, "wartet"), .2 + i * .22); const p = hebeAb(m, re), k = (s0 + s1) / 2, L = laenge(m.id), X0 = zx + dir * 44 * s1, wende = klemm(Math.max(re ? p.x : B - p.x, re ? zx : B - zx) + G.weit * B, 0, B * 1.12), xw = (re ? wende : B - wende) - dir * i * L * .5 * k, oben = Math.max(st.held ? 90 : st.hoch * .1, rundenhoehe(G.hoch)) + off * L * .3 * k;
   const y1 = zy - mitte(m, s1); bogen(m, [{ ...p, s: s0 }, { x: misch(p.x, xw, .42), y: misch(p.y, oben, .62), s: misch(s0, k, .5) }, { x: xw, y: oben, s: k * .8 }, { x: misch(xw, X0, .22), y: oben - 6 * k, s: k * .62 }, { x: misch(xw, X0, .6), y: misch(oben, y1, .5), s: misch(k * .62, s1, .62) }, { x: X0 + dir * 60 * s1, y: y1 - 16 * s1, s: s1 * .97 }, { x: X0, y: y1, s: s1 }], { ab: true, an: true, wasser: true }); gleiteAus(m, X0, zy, !re, s1);
 }
 /* Baden: untertauchen, dass das Wasser über den Rücken läuft, dann aufrichten und die Flügel schlagen */
@@ -206,7 +206,7 @@ function wasser(r, id, ms, dauer, k) {
   const alle = kueken ? [...kl.map(f => ({ f })), ...Array.from({ length: kueken }, () => ({ k: 1 }))] : kl.map(f => ({ f }));
   /* Ein- bis zweimal fliegt die Gruppe auf und lässt sich woanders nieder, oft weiter hinten auf dem See */
   if (land && !kueken && plan.length > 9) for (let i = Math.floor(zw(r, 2, 6)), n = 0; i < plan.length - 5 && n < 2; i += Math.floor(zw(r, 10, 22)), n++) {
-    if (n && r() < .4) break; const fern = !n && !st.meer && r() < .72, yf = fern ? st.wl + D * zw(r, .06, .12) : y, [a, b] = freiesWasser(yf), lo2 = st.meer ? lo : a + 70, hi2 = st.meer ? hi : b - 110; let x = zw(r, lo2, Math.max(lo2 + 10, hi2)); plan[i].flug = { re: r() < .5, weit: zw(r, .14, .3), hoch: st.held ? zw(r, .5, .78) : zw(r, .74, .88) };
+    if (n && r() < .4) break; const fern = !n && !st.meer && r() < .72, yf = fern ? st.wl + D * zw(r, .06, .12) : y, [a, b] = freiesWasser(yf), lo2 = st.meer ? lo : a + 70, hi2 = st.meer ? hi : b - 110; let x = zw(r, lo2, Math.max(lo2 + 10, hi2)); plan[i].flug = { re: r() < .5, weit: zw(r, .14, .3), hoch: r() };
     for (let j = i; j < plan.length; j++) { const s2 = tiefe(yf); if (j > i) { const dx = zw(r, 60, 240) * s2 * (r() < .5 ? -1 : 1); x = x + dx > hi2 || x + dx < lo2 ? x - dx : x + dx; } plan[j].x = klemm(x, lo2, Math.max(lo2, hi2)); plan[j].y = klemm(yf + zw(r, -.02, .02) * D, st.wl + D * .05, st.wl + D * Math.max(zone[1], .12)); }
   }
   const versatz = alle.map(() => [r() - .5, r() - .5]);
@@ -391,6 +391,8 @@ function stossflug(r, id, ms, dauer, g, neu, klein) {
 
 /* ---------- Luft ---------- */
 function fliege(m, W, d, s, extra) { stueck(m, d, u => { const p = W(u), n = W(u + .06), dx = n.x - p.x, dy = n.y - p.y, [fr, bog] = fluegel(m, u); return { x: p.x, y: p.y + bog * s, fr: p.fr || fr, re: dx > 0, rot: klemm(Math.atan2(dy, Math.abs(dx) + .001), -.6, .6) * .8, s: s * (p.sq ? 1 : 1), luft: true, eng: p.eng, al: p.al ?? extra?.al }; }); }
+/* Höhe für tiefe Runden über See und Wiese, h von 0 oben bis 1 unten. Am Computer im freien Streifen zwischen den Schaltflächen und dem Ufer, damit niemand hinter Schrift verschwindet */
+function rundenhoehe(h) { if (!st.held) { const u = Math.max(0, ...$$(".st-akt,.st-app,.stw").filter(frei).map(e => e.getBoundingClientRect().bottom)) + 34, o = st.wl - 26; if (u > 40 && o - u > 24) return misch(u, o, h); return st.wl * misch(.74, .88, h); } return st.wl * misch(.5, .8, h); }
 const oben = () => st.held ? [70, st.wl * .62] : [st.hoch * .07, st.wl * .5];
 function luft(r, id, ms, dauer, g, erst) {   // g: Würfel des Blocks, damit derselbe Trupp wiederkommt
   const A = ART[id], d = new Date(ms), mo = d.getMonth() + 1, B = st.breit, [ya, yb] = oben(), re = r() < .5, dir = re ? 1 : -1, bild = f => blatt(kleid(id, f, d)), neu = (f, t) => ({ id, f, b: bild(f), S: [], fx: [], t, ph: r(), g: 1 }), M = [], klein = st.handy ? .72 : 1;
@@ -591,7 +593,7 @@ const gross = new Map();
 async function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
   const [g, kl] = (f || "").split("-"), n = id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode(); const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .9 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
 }
-const stoerer = [], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
+const stoerer = [(a, b) => st?.wald && Szene.E.tiere && window.SzTiere?.stoert(a, b) || []], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, rundenhoehe, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
 return { ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter };
