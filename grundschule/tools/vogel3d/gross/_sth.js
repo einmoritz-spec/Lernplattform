@@ -23,7 +23,7 @@ const unten = (alt, o) => { const f = c => typeof c === "string" ? dunkler(c) : 
 /* fn(u, v, g, i) -> Farbe (oder null = Farbe der Werkstatt); extra: Saum und Muster für alle Federn */
 const fluegel = (alt, fn, extra = {}) => function (g, i, n, seite) {
   const o0 = alt.schwinge.call(this, g, i, n, seite), z = seite !== "u" && lage(this, g, i, n); if (!z) return g === "HS" || g === "AS" ? unten(alt, o0) : o0; const o = o0?.c ? o0 : { c: o0 };
-  return { glanz: o.glanz, ...extra, c: (t, q) => fn(mi(z[0], z[2], t), mi(z[1], z[3], t) - q * z[4] / 2, g, i) ?? (typeof o.c === "function" ? o.c(t, q) : o.c) };
+  return { glanz: o.glanz, ...extra, c: (t, q) => fn(mi(z[0], z[2], t), mi(z[1], z[3], t) - q * z[4] / 2, g, i, t, q) ?? (typeof o.c === "function" ? o.c(t, q) : o.c) };
 };
 
 /* Farbe je Stelle: fn(p) liefert eine Farbe oder nichts, dann gilt die Werkstatt */
@@ -37,18 +37,18 @@ function mulde(kette, F, tief = .22, bei = .52) {
   return [x, y - F.hoehe * .06, z + rz - d, L * .22, Math.min(F.hoehe * .42, r * .72), rz, d * .8, 1];
 }
 /* hängt die Mulde an ein fertiges Blatt mit eigener `kette` und eigenem `fluegel` */
-const mitMulde = (alt, o, tief) => ({ ...o, plus: [...(o.plus || alt.plus || []), mulde(o.kette, o.fluegel, tief)] });
+const mitMulde = (alt, o, tief, hinten) => ({ ...o, plus: [...(o.plus || alt.plus || []), mulde(o.kette, o.fluegel, tief), ...(hinten ? [mulde(o.kette, o.fluegel, hinten, .72)] : [])] });
 /* Spechte, Gestalt in cm des Buntspechts, `alt` bringt die eigene Größe mit: schlanker Rumpf, der ohne Stufe in den Stützschwanz läuft, schmaler Hals,
    der Flügel deckt die ganze Seite. Der Schwanz ist gewölbt und berührt mit der Spitze gerade die Rinde (y = 0). */
 function specht(alt, o = {}) {
   const s = alt.schwanz, m = alt.kette[0][0] / -5.4, kurz = o.kurz ?? .9;
-  const kette = gross([[-6.2, 1.35, .45, .95], [-4.4, 2.05, 1.08, .95], [-1.8, 3.1, 1.9, 1], [1, 4.2, 2.2, 1.04], [3.4, 5.35, 1.84, 1], [5.1, 6.3, 1.56, .98], [6.4, 6.95, 1.5, .96]], m), fl = { ...alt.fluegel, schulter: [4 * m, 5.15 * m], spitze: [-8.3 * m, 1.35 * m], hoehe: 4 * m, ende: .2, armEnde: .68, schirm: .68, aussen: .7 * m, bogen: .012 };
+  const kette = gross([[-8.6, .98, .32, 1.5], [-4.7, 1.95, 1.05, 1], [-1.8, 3.1, 1.9, 1], [1, 4.2, 2.2, 1.04], [3.4, 5.3, 2.0, 1], [5.1, 6.2, 1.74, .98], [6.4, 6.95, 1.5, .96]], m), fl = { ...alt.fluegel, schulter: [4 * m, 5.15 * m], spitze: [-8.3 * m, 1.35 * m], hoehe: 4 * m, ende: .2, armEnde: .68, schirm: .68, aussen: .7 * m, bogen: .012 };
   return {
     kette, fluegel: fl,
     plus: [mulde(kette, fl, .34), gross([[7.2, 6.98, 0, 1]], m)[0].slice(0, 3).concat([1.0 * m, .92 * m, .85 * m, .7 * m]), [-6.4 * m, 1.35 * m, 0, 1.2 * m, .42 * m, .5 * m, .6 * m]],
     auge: { ...alt.auge, r: alt.auge.r * 1.22 },
     bein: { ...alt.bein, hose: alt.bein.hose * .82 },
-    schwanz: { ...s, ort: [-5.9 * m, 1.45 * m], winkel: 9, laengen: s.laengen.map(l => l * kurz), breite: s.breite * 1.35, dach: .75, ruhe: 8 },
+    schwanz: { ...s, ort: [-5.9 * m, 1.45 * m], winkel: 9, laengen: s.laengen.map(l => l * kurz), breite: s.breite * 1.35, dach: 1.1, ruhe: 8 },
   };
 }
 /* Grün- und Grauspecht: olivgrüner Flügel in einem Ton, nur die Handschwingen dunkel mit hellen Querflecken */
