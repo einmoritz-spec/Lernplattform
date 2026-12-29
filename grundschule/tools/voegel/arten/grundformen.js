@@ -27,6 +27,16 @@ const schwingen = (o, u = {}) => (g, i, n, seite) => { const T = seite === "u" ?
 const saum = (c, s, b = .12) => ({ c, saum: [s, b] }), spitze = (c, s, t = .78, x) => ({ c: v => v > t ? s : c, ...x });
 /* Schwanzwippen als x0 und x1 */
 const wippend = (auf = -12, ab = 9) => function (l) { const h = this.haltungen.ruhe, k = { gier: -20, neig: 6 }; return [...l, { id: "x0", haltung: { ...h, schwanz: auf }, blick: k }, { id: "x1", haltung: { ...h, schwanz: ab }, blick: k }]; };
+/* Kopf und Schnabel der Enten in Kopfhalbmessern. K = Kopfpunkt der Kette [x, y, r]. Volle Wangen, Stirn trifft den Schnabel im Winkel, Oberkante des Schnabels hohl geschwungen, vorn breit.
+   entenkopf: stirn (Höhe), vor (Länge des Gesichts), wange, scheitel [x, y, Höhe], nacken. entenschnabel: lang, hoch, breit, spatel (Breite vorn), winkel */
+function entenkopf([kx, ky, , ...x], r, { stirn = 0, vor = 0, wange = 1, scheitel = [-.30, .12, .92], nacken = .78 } = {}) {
+  const e = (x, y, z, a, b, c, k) => [kx + x * r, ky + y * r, z * r, a * r, b * r, c * r, k * r];
+  return [e(.50 + vor, -.22 + stirn, 0, .84, .74, .62, .30), e(.20, -.52, .26, .88, .62 * wange, .56 * wange, .34), e(scheitel[0], scheitel[1], 0, .90, scheitel[2], .74, .34), e(-.62, -.42, 0, .62, nacken, .60, .40)];
+}
+const entenschnabel = (r, { lang = 1.9, hoch = 1, breit = 1, spatel = 1, winkel = -11, ort = [1.02, -.34], hohl = 1, nase } = {}) => ({ ort, winkel, laenge: lang * r, flach: true, bogen: .02, unter: .95, nase: nase ?? [.27, .80, .035],
+  form: [[0, .50, -.36, .42, -.17], [.14, .42, -.35, .40, -.17], [.30, .30 - .02 * hohl, -.32, .37, -.16], [.46, .21 - .03 * hohl, -.29, .37, -.14], [.62, .155 - .03 * hohl, -.25, .39 * spatel, -.12], [.76, .125 - .02 * hohl, -.22, .42 * spatel, -.10], [.88, .11, -.18, .40 * spatel, -.085], [.95, .08, -.15, .31 * spatel, -.075], [1, -.02, -.10, .13 * spatel, -.07]].map(([t, o, u, b, m]) => [t, o * hoch * r, u * hoch * r, b * breit * r, m * hoch * r]) });
+/* Hals unter dem Kopf schlanker, damit sich der Kopf absetzt */
+const schlank = (R, f) => R.map((p, i) => i === 6 || i === 7 ? [p[0], p[1], p[2] * f, ...p.slice(3)] : p);
 /* Gesicht der Eulen: feine Federn strahlen vom Auge weg, die Farbe wird an jeder Stelle der Feder abgefragt. Werte in Kopfhalbmessern, A = Auge [hoch, seitlich].
    F0: schleier [hell, dunkel], ringe 0..1 feine Kreise, augenring + augenweit, braue + braueBreit + brauen (eigene Linien), zuegel dunkler Keil zum Schnabel, rand + randAb + randBreit, borsten Farbe über der Schnabelwurzel, form(ky, kz) eigener Abstand zum Rand (< 0 innen) */
 const BRAUEN = [[[.05, -.10], [.13, .30], [.30, .74]], [[.08, -.16], [.17, -.36], [.30, -.50]]];

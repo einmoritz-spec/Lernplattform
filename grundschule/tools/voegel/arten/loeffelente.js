@@ -1,13 +1,13 @@
 /* Löffelente, Männchen im Prachtkleid. 50 cm, Spannweite 78 cm */
 {
-  const R = [[-18.92, 7.05, 1.63, 1.2], [-14.62, 5.5, 3.61, 1.28], [-7.74, 3.7, 5.93, 1.3], [0, 3.1, 6.62, 1.26], [7.31, 3.61, 5.85, 1.16], [11.52, 6.88, 3.96, 1.02], [13.41, 10.12, 2.77, .95], [14.56, 12.45, 2.77, .9], [15.88, 13.57, 2.99, .84]], H = (...k) => [...R.slice(0, 9 - k.length).map(p => p.slice(0, 3)), ...k];
+  const R = schlank([[-18.92, 7.05, 1.63, 1.2], [-14.62, 5.5, 3.61, 1.28], [-7.74, 3.7, 5.93, 1.3], [0, 3.1, 6.62, 1.26], [7.31, 3.61, 5.85, 1.16], [11.52, 6.88, 3.96, 1.02], [13.41, 10.12, 2.77, .95], [14.56, 12.45, 2.77, .9], [15.88, 13.57, 2.99, .84]], 0.95), H = (...k) => [...R.slice(0, 9 - k.length).map(p => p.slice(0, 3)), ...k];
   /* Ort auf dem Flügel [längs, hoch] einer Schulterfeder, für durchgehende Streifen */
   const lage = (i, t, q) => { const r = i / 6 | 0, f = (i % 6 + r * .3) / 6, a = .04 + f * .36, h = 1.12 - .05 * r; return [a + (.17 + .11 * f) * 1.35 * t, h + ([1.02, .745, .47][r] - f * .1 - h) * t - q * .13]; };
   art("loeffelente", {
     name: "Löffelente", latein: "Spatula clypeata", laenge: 50, wasser: true, gruendelt: true, linie: 1.7, kette: R, halsAb: 4.6, kopfAb: 7,
-    plus: [[17.99, 12.51, 0, 2.29, 1.67, 1.67, 1.41], [15.17, 12.25, .88, 2.64, 2.11, 1.67, 1.32], [14.29, 13.57, 0, 2.29, 2.2, 1.94, 1.23]],
-    schnabel: { ort: [.72, -.24], winkel: -21, laenge: 8.1, flach: true, bogen: 0.05, form: [[0, 1.4, -1.15, 1.05, -.7], [.16, 1.3, -1.12, 1, -.75], [.32, .85, -1.1, .98, -.78], [.5, .5, -1.15, 1.1, -.8], [.68, .36, -1.2, 1.4, -.78], [.82, .24, -1.12, 1.62, -.68], [.92, .06, -.9, 1.45, -.54], [.97, -.12, -.62, 1, -.4], [1, -.25, -.45, .5, -.34]], farbe: (t, h, z, ob) => ob ? M("#26282b", "#1b1c1f", t) : "#2d2c2b" },
-    auge: { ort: [.3, .2], r: .17, farbe: "#d9a928", ring: "#12201a", pupille: .44 },
+    plus: entenkopf(R[8], R[8][2], { stirn: -.06, vor: .05, scheitel: [-.30, .02, .90] }),
+    schnabel: { ...entenschnabel(R[8][2], { lang: 2.55, hoch: 1.06, breit: 1.02, spatel: 1.46, winkel: -16, hohl: .6 }), farbe: (t, h, z, ob) => ob ? M("#26282b", "#1b1c1f", t) : "#2d2c2b" },
+    auge: { lid: { farbe: "#0f2a20", oben: .74 }, ort: [.3, .2], r: .17, farbe: "#d9a928", ring: "#12201a", pupille: .34 },
     bein: { ort: [-2.58, -.86, 3.01], lauf: 3.87, dicke: .39, zehe: 4.3, farbe: "#d9682a", schwimm: true, fuss: [-1.72, -5.16] },
     feder: { kopf: .48, rumpf: 1.5 }, streu: .08,
     farbe(p) {
