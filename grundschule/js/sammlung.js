@@ -40,7 +40,9 @@ window.Sammlung = (() => {
   let ab = null, schluck = 0;
   function such(x, y, ziel, r) {
     const knopf = ziel?.closest?.(KNOPF); if (ziel?.closest?.(".overlay,.hg-panel,.st-schub,#kopf,#smSchild,.zt")) return null; let best = null;
-    for (const art of Object.keys(ARTEN)) { const t = Q[art]?.treffer?.(x, y, knopf ? 0 : r); if (!t || !Q[art].ART[t.id] || knopf && !(t.vorn && !t.d)) continue; if (!best || (t.d || 0) < (best.d || 0)) best = { ...t, art }; }
+    /* Kleiner Vogel auf der Kante: Am oberen Rand des Knopfs zählt der Finger auch knapp daneben, weiter unten gilt der Knopf */
+    const rand = knopf && !knopf.matches(".sz-fest") && r > 8 && y - knopf.getBoundingClientRect().top < 9 ? 9 : 0;
+    for (const art of Object.keys(ARTEN)) { const t = Q[art]?.treffer?.(x, y, knopf ? rand : r); if (!t || !Q[art].ART[t.id] || knopf && !t.vorn) continue; if (!best || (t.d || 0) < (best.d || 0)) best = { ...t, art }; }
     return best;
   }
   document.addEventListener("pointerdown", e => {
