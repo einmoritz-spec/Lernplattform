@@ -150,7 +150,7 @@ const SCHATTEN = [40, 55, 78], SONNIG = [255, 250, 240], SCHNEE0 = [176, 194, 22
 let ebenen, landKey = "", ebenenAlt = new Map();
 /* Tageslichtfassung aller Ebenen, einmal je Größe und Jahreszeit */
 function* landBauen() {
-  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.alpen, st.wiese, st.wald && window.SzHoehle ? st.d.toDateString() : st.wald, st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; if (ebenenAlt.has(key)) { ebenen = ebenenAlt.get(key); landKey = key; return; } const fertig = [];
+  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.alpen && SzAlpen.da(), st.wiese, st.wald && window.SzHoehle ? st.d.toDateString() : st.wald, st.wald && SzWald.da(), st.wald && window.SzHoehle?.da(st), st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; if (ebenenAlt.has(key)) { ebenen = ebenenAlt.get(key); landKey = key; return; } const fertig = [];
   const K = KLEID[jahr], wi = jahr === "winter", nadel = K.nadel.map(rgb), laub = K.laub?.map(rgb), H = Math.ceil(290 * S), neu = (hh, q = dpr) => { const c = leinwand(breit * q, hh * q), x = c.getContext("2d"); x.setTransform(q, 0, 0, q, 0, 0); return [c, x]; };
   if (meer) fertig.push(...yield* SzKueste.ebenen(st, neu)); else if (st.wald) fertig.push(...yield* SzWald.ebenen(st, neu, gebirge)); else if (st.alpen) fertig.push(...yield* SzAlpen.ebenen(st, neu)); else {
   {

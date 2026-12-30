@@ -1,5 +1,6 @@
 """Fächer-Symbole der Startseite (bilder/symbol-<fach>.svg): quadratisch, je Fach nur Töne der Fachfarbe („Papier“).
 Dazu bilder/symbol-<fach>-dunkel.svg für den dunklen Modus: dunkel getönte Fläche, helle Formen.
+„-frei“: ohne Fläche, für die Startseite. Dort legt css/start.css die Fläche darunter, am Handy als getöntes Glas.
 Aufruf: python3 tools/symbole_start.py"""
 from pathlib import Path
 ZIEL = Path(__file__).resolve().parent.parent / "bilder"
@@ -11,7 +12,7 @@ def mix(c, p, zu="#ffffff"):
 
 KARTE_DUNKEL = "#25282c"
 
-def symbol(f, dunkel=False):
+def symbol(f, dunkel=False, grund=True):
     c = FARBE[f]; t1 = mix(c, .15); t2 = mix(c, .36); t3 = mix(c, .64); d = mix(c, .76, "#000000"); weiss = "#fff"
     if dunkel:
         t1 = mix(c, .2, KARTE_DUNKEL); t2 = mix(c, .42, KARTE_DUNKEL); t3 = mix(c, .66, KARTE_DUNKEL); d = mix(c, .45); c = mix(c, .82); weiss = "#dfe3e8"
@@ -42,10 +43,12 @@ def symbol(f, dunkel=False):
         gestalten=f'<rect x="20" y="22" width="80" height="78" rx="12" fill="{weiss}"/><path d="M20 34a12 12 0 0 1 12-12h56a12 12 0 0 1 12 12v8H20z" fill="{c}"/>'
                   + "".join(f'<rect x="{30 + 22 * i}" y="{52 + 20 * j}" width="16" height="14" rx="4" fill="{[[t2, c, t2], [t3, t2, t3]][j][i]}"/>' for j in range(2) for i in range(3)),
         arbeitsblatt=f'<rect x="24" y="24" width="52" height="68" rx="7" fill="{t2}" transform="rotate(-9 50 58)"/><rect x="38" y="26" width="54" height="72" rx="7" fill="{weiss}"/><rect x="48" y="40" width="34" height="5" rx="2.5" fill="{t3}"/><rect x="48" y="54" width="34" height="5" rx="2.5" fill="{t2}"/><rect x="48" y="68" width="22" height="5" rx="2.5" fill="{t2}"/><g transform="rotate(38 84 80)"><rect x="79" y="52" width="11" height="42" rx="3" fill="{c}"/><path d="M79 94h11l-5.5 11z" fill="{d}"/></g>')
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="{t1}"/>{g[f]}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">' + (f'<rect width="120" height="120" fill="{t1}"/>' if grund else "") + g[f] + "</svg>"
 
 if __name__ == "__main__":
     for f in FARBE:
         (ZIEL / f"symbol-{f}.svg").write_text(symbol(f), encoding="utf-8")
         (ZIEL / f"symbol-{f}-dunkel.svg").write_text(symbol(f, True), encoding="utf-8")
-    print(2 * len(FARBE), "Symbole geschrieben")
+        (ZIEL / f"symbol-{f}-frei.svg").write_text(symbol(f, grund=False), encoding="utf-8")
+        (ZIEL / f"symbol-{f}-frei-dunkel.svg").write_text(symbol(f, True, False), encoding="utf-8")
+    print(4 * len(FARBE), "Symbole geschrieben")

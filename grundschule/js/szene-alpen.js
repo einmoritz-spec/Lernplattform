@@ -14,15 +14,14 @@ function lage(st) {
   let i = 0; while (i < 3 && u > RICHTUNG[i + 1]) i++; return { u, a: i, b: i + 1, t: klemm((u - RICHTUNG[i]) / (RICHTUNG[i + 1] - RICHTUNG[i])) };
 }
 function hole(n, dann) {
-  const da = geholt.get(n); if (da) return da; const img = new Image(), e = { img: null, fertig: false }; geholt.set(n, e);
-  const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(n), 60000); dann(); }; img.src = n[0] === "/" ? BILDORT + `bilder${n}` : BILDORT + `bilder/alpen/${n}.webp`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return e;
+  const da = geholt.get(n); if (da) return da; const e = SzGrund.hole(n[0] === "/" ? BILDORT + `bilder${n}` : BILDORT + `bilder/alpen/${n}.webp`, dann); geholt.set(n, e); return e;
 }
 const namen = st => { const k = st.held ? "-k" : "", { a, b } = lage(st); return [`berge-${st.jahr}${k}`, `ao${k}`, `dunst${k}`, `licht-${a}${k}`, `licht-${b}${k}`]; };
 const mattenNamen = st => { const w = st.jahr === "winter" ? "-w" : "", k = st.matte.hk ? "-k" : "", { a, b } = lage(st); return [`matte-${st.jahr}${k}`, `matte-ao${w}${k}`, `matte-licht-${a}${w}${k}`, `matte-licht-${b}${w}${k}`, `matte-fels${w}${k}`]; };
-let wartet = null;
+let wartet = null, zuletzt = null;
 /* true, wenn alle Bilder da sind (oder nicht kommen). Sonst meldet sich dann(), sobald die zuletzt gewünschten da sind, auch wenn sie schon eine frühere Zeichnung bestellt hat */
 function bilder(st, dpr, dann) {
-  const L = [...namen(st), ...mattenNamen(st)], da = () => L.every(n => geholt.get(n)?.fertig), e = wartet = { da, dann }; for (const n of L) hole(n, () => { const w = wartet; if (w?.da()) { wartet = null; w.dann(); } });
+  const L = [...namen(st), ...mattenNamen(st)], da = () => L.every(n => geholt.get(n)?.fertig), e = wartet = { da, dann }; zuletzt = dann; for (const n of L) hole(n, () => { const w = wartet; if (w) { if (w.da()) { wartet = null; w.dann(); } } else if (geholt.get(n)?.img) zuletzt(); });
   if (!da()) return false; if (wartet === e) wartet = null; return true;
 }
 
@@ -83,7 +82,7 @@ let matte0 = null, matteKey = "";
 function* matteRechnen(st, dpr) {
   const M = st.matte, [f, ao, l0, l1, fe] = mattenNamen(st).map(n => geholt.get(n)?.img), { a, t } = lage(st); if (!f || !ao || !l0 || !l1) return null;
   const m0 = klemm(-M.x0 / M.k, 0, M.W), m1 = klemm((st.breit - M.x0) / M.k, 0, M.W), q = f.naturalWidth / M.W, un = klemm((st.hoch - M.y0) / M.k / M.H), W = Math.round(Math.min((m1 - m0) * Math.max(q, 1), (m1 - m0) * M.k * dpr)), H = Math.round(W * M.H * un / (m1 - m0));
-  const key = [st.jahr, W, H, Math.round(m0), Math.round(st.h.H * 5), Math.round(t * 40), a, st.zeit, st.dunkel, st.g.sonne, Math.round(st.nacht * 20)].join(); if (key === matteKey) return matte0;
+  const key = [st.jahr, W, H, !!fe, Math.round(m0), Math.round(st.h.H * 5), Math.round(t * 40), a, st.zeit, st.dunkel, st.g.sonne, Math.round(st.nacht * 20)].join(); if (key === matteKey) return matte0;
   const lies = img => { const z = leinwand(W, H), x = z.getContext("2d", { willReadFrequently: true }); x.imageSmoothingQuality = "high"; const r = img.naturalWidth / M.W; x.drawImage(img, m0 * r, 0, (m1 - m0) * r, img.naturalHeight * un, 0, 0, W, H); return x.getImageData(0, 0, W, H); };
   const I = lies(f), Z = I.data; yield; const A = lies(ao).data; yield; const L0 = lies(l0).data; yield; const L1 = lies(l1).data; yield; const { sonne, amb, tags, HH } = stunde(st), tor = tags ? weich(-1.2, 3.2, HH) : 1, wi = st.jahr === "winter", SL = sonne.map(v => v * 1024 * tor * (wi ? .40 : 1)), AL = amb.map((v, i) => v * 1024 * (wi ? [.50, .56, .66][i] : 1));   // Schnee ist hell: knapper belichten
   for (let y = 0, p = 0; y < H; y++) { for (let x = 0; x < W; x++, p += 4) { if (!Z[p + 3]) continue; const s = QUAD[L0[p]] * (1 - t) + QUAD[L1[p]] * t, o = HIMMEL[A[p]]; for (let i = 0; i < 3; i++) Z[p + i] = KURVE[Math.min(4096, (LIN[Z[p + i]] * (s * SL[i] + o * AL[i])) | 0)]; } if (y % 12 === 11) yield; }
@@ -111,5 +110,7 @@ function* matte(c, st, dpr, himmel) {
   const o = Math.floor(Math.min(...Array.from({ length: 30 }, (_, i) => st.boden(i / 29 * st.breit)))) - 4, h = st.hoch - o, v = leinwand(Math.round(st.breit * dpr), Math.round(h * dpr)), x = v.getContext("2d"); x.setTransform(dpr, 0, 0, dpr, 0, -o * dpr); x.beginPath(); x.moveTo(-5, st.hoch); for (let i = -5; i <= st.breit + 6; i += 3) x.lineTo(i, st.boden(i) - (rausch(i / 2.3, 5) * 5 * st.s)); x.lineTo(st.breit + 6, st.hoch); x.closePath(); x.clip(); if (m) x.drawImage(m.c, m.x, m.y, m.b, m.h); M.vorn = v; M.vornH = h;
 }
 const fertig = () => { }, bild = () => { }, weg = () => { };
-return { tierlicht, talnebel, bilder, berge, ebenen, matte, fertig, bild, weg };
+/* Wie viele Bilder da sind: kommt eines verspätet, wird neu gezeichnet */
+const da = () => [...geholt.values()].filter(e => e.img).length;
+return { da, tierlicht, talnebel, bilder, berge, ebenen, matte, fertig, bild, weg };
 })();

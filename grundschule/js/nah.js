@@ -286,7 +286,10 @@ function rahmen(n) {
 }
 function* platte(n) {
   const p = n.platz, dunkel = document.body.classList.contains("hg-ton-dunkel"), nacht = n.st.dunkelheit, P = { s0: n.s0, G: p.G, ra: p.ra, mat: p.art, seitlich: p.seitlich, dick: p.art === 1 ? 11 : 9, nacht, a3: dunkel ? [.17, .04, .09] : [.42, .12, .24], ton: [1, 1, 1], tr: [0, 0, ...p.G], schnee: p.decke?.h, sf: p.decke?.ton.map(v => v / 255) };
-  if (p.art === 0 && p.el.naturalWidth) { const Q = GROB ? 1280 : 2048, c = lw(Q, Q * p.G[1] / p.G[0]); c.getContext("2d").drawImage(p.el, 0, 0, c.width, c.height); P.c = c; yield; }
+  if (p.art === 0 && p.el.naturalWidth) { const Q = GROB ? 1280 : 2048, c = lw(Q, Q * p.G[1] / p.G[0]), x = c.getContext("2d"), s = getComputedStyle(p.el), f = s.backgroundColor, w = [...s.backgroundImage.matchAll(/rgba\(255, 255, 255, ([\d.]+)\)/g)].map(m => +m[1]);
+    x.fillStyle = f; x.fillRect(0, 0, c.width, c.height);
+    if (w.length === 3) { const u = 155 * Math.PI / 180, l = (Math.abs(Math.sin(u)) * c.width + Math.abs(Math.cos(u)) * c.height) / 2, g = x.createLinearGradient(c.width / 2 - Math.sin(u) * l, c.height / 2 + Math.cos(u) * l, c.width / 2 + Math.sin(u) * l, c.height / 2 - Math.cos(u) * l); w.forEach((a, i) => g.addColorStop([0, .55, 1][i], `rgba(255,255,255,${a})`)); x.fillStyle = g; x.fillRect(0, 0, c.width, c.height); P.a3 = [1, 0, 0]; } else P.a3 = [0, 0, 0];
+    x.drawImage(p.el, 0, 0, c.width, c.height); P.c = c; yield; }
   if (p.art === 2) { const f = (getComputedStyle(p.el).backgroundColor.match(/[\d.]+/g) || [255, 255, 255, .8]).map(Number); P.ton = f.slice(0, 3).map(v => v / 255); P.a3 = [f[3] ?? 1, 0, 0]; }
   if (p.art === 1) {   // die Lupe, scharf aus derselben Zeichnung
     const e = p.el.querySelector("svg"), b = e?.getBoundingClientRect(), o = p.el.getBoundingClientRect(); P.c = lw(2, 2); if (b?.width) { P.tr = [b.left - o.left, b.top - o.top, b.width, b.height]; const k = e.cloneNode(true), s = getComputedStyle(e); k.setAttribute("xmlns", "http://www.w3.org/2000/svg"); k.setAttribute("width", 1024); k.setAttribute("height", 1024 * b.height / b.width); k.removeAttribute("class"); k.style.cssText = `color:${s.color};fill:${s.fill};stroke:${s.stroke};stroke-width:${s.strokeWidth};stroke-linecap:${s.strokeLinecap};stroke-linejoin:${s.strokeLinejoin}`;

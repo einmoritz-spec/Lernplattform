@@ -131,7 +131,7 @@ window.Sammlung = (() => {
       <div class="sm-kopf">${da.length > 1 ? `<div class="sm-wahl">${da.map(a => `<a href="#/sammlung/${a}"${a === art ? ' class="an" aria-current="page"' : ""}>${ARTEN[a][0]}</a>`).join("")}</div>` : ""}<p><b>${hab.length}</b> von ${alle.length} entdeckt</p></div>
       ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an und löse den Namen auf. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
       ${teil(art !== "pflanze" ? "Gerade unterwegs" : "Gerade zu finden", nun, umriss)}${teil("Zu einer anderen Jahreszeit", spaeter, umriss)}</div>`;
-    maleAlle(ziel); if (art === "vogel") stimmen().catch(() => { });   // damit die Großansicht gleich weiß, ob der Knopf dazugehört
+    maleAlle(ziel); echtes().catch(() => { });   // damit unten in der Großansicht gleich steht, was dazugehört
     ziel.querySelector(".sm").addEventListener("click", e => { const k = e.target.closest("a.sm-k"); if (!k || e.ctrlKey || e.metaKey) return; e.preventDefault(); const i = decodeURIComponent(k.hash.split("/")[3]); gross(art, i, fund(i), k); });
     /* gesehen: der Punkt im Menü geht weg, „Neu“ bleibt bis zum nächsten Besuch stehen */
     const y = lies(); let m = false; for (const i of hab) if (!y[art + ":" + i].g) { y[art + ":" + i].g = 1; m = true; } if (m) schreib(y);
@@ -153,11 +153,37 @@ window.Sammlung = (() => {
   }
   /* weich: hinausfahren, sonst sofort weg (Seitenwechsel) */
   function zu(weich) {
-    const el = tafel; tafel = null; if (el) { if (weich === true && el.classList.contains("an")) { el.hidden = false; el.inert = true; fahre(el, false).then(() => el.remove()); } else el.remove(); }
+    const el = tafel; tafel = null; still(); if (el) { if (weich === true && el.classList.contains("an")) { el.hidden = false; el.inert = true; fahre(el, false).then(() => el.remove()); } else el.remove(); }
     if (herkunft?.isConnected) herkunft.focus({ preventScroll: true }); herkunft = null;
   }
-  let stimmListe = null, stimmNamen = null;
-  const stimmen = () => stimmListe ||= fetch("daten/arten/voegel.json").then(r => { if (!r.ok) throw new Error("voegel " + r.status); return r.json(); }).then(({ arten }) => stimmNamen = new Set(arten.map(a => a.latein))).catch(e => { stimmListe = null; throw e; });
+  /* Echte Fotos und Stimme, von Hand ausgesucht: { "vogel:amsel": { fotos: [{ id, w Urheber, l Lizenz, o Original }], ton: { u, art, s, w, l, o } } }.
+     Beides liegt bei iNaturalist und xeno-canto und lädt erst beim Ansehen und Abspielen */
+  let echtLaedt = null, echt = null; const echtes = () => echtLaedt ||= fetch("daten/arten/sammlung.json").then(r => { if (!r.ok) throw new Error("sammlung " + r.status); return r.json(); }).then(x => echt = x).catch(e => { echtLaedt = null; throw e; });
+  const fotoUrl = (f, gr) => "https://inaturalist-open-data.s3.amazonaws.com/photos/" + f.id.replace(".", `/${gr}.`), ort = x => /xeno-canto/.test(x.o) ? "xeno-canto" : "iNaturalist";
+  const SPIEL = svg('<path d="M8.5 5.6v12.8a.7.7 0 0 0 1.1.6l9.6-6.4a.7.7 0 0 0 0-1.2L9.6 5a.7.7 0 0 0-1.1.6z"/>'), PAUSE = svg('<rect x="7" y="5.5" width="3.6" height="13" rx="1.1"/><rect x="13.4" y="5.5" width="3.6" height="13" rx="1.1"/>');
+  function echtLeiste(k, n) {
+    const E = echt?.[k]; if (!E?.fotos.length && !E?.ton) return "";
+    return `<div><div class="sm-echt">${E.ton ? `<button type="button" class="sm-ton" aria-label="${esc(E.ton.art)} abspielen: ${esc(n)}">${SPIEL}</button>` : ""}${E.fotos.map((f, i) => `<button type="button" class="sm-klein" data-foto="${i}" aria-pressed="false" aria-label="Echtes Foto ${i + 1}: ${esc(n)}"><img src="${fotoUrl(f, "small")}" alt="" draggable="false"></button>`).join("")}</div><p class="sm-nach"></p></div>`;
+  }
+  /* Bedienung der Leiste: Foto antippen legt es über das Bild, noch einmal antippen nimmt es weg. Die Quelle steht darunter, solange etwas zu sehen oder zu hören ist */
+  let ton = null; const still = () => { if (ton) { ton.pause(); ton.removeAttribute("src"); ton = null; } };
+  function echtBedienen(el, k) {
+    let offen = -1, hin = false, zuletzt = ""; const E = () => echt[k], nach = (was, x) => { $(".sm-nach", el).innerHTML = x ? `<a href="${esc(x.o)}" target="_blank" rel="noopener noreferrer">${esc(was)}: ${esc(x.w)}, ${ort(x)}, ${esc(x.l)}</a>` : esc(was || ""); }, quelle = () => { const an = ton && !ton.paused; if (offen >= 0 && !(an && zuletzt === "ton")) nach("Foto", E().fotos[offen]); else if (an) nach(E().ton.art, E().ton); else nach(hin ? "Die Aufnahme lässt sich gerade nicht laden." : ""); };
+    const foto = i => {
+      offen = i; zuletzt = "foto"; el.querySelectorAll("[data-foto]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.foto === i)); $(".sm-blatt", el).classList.toggle("mit-foto", i >= 0); quelle();
+      el.querySelectorAll(".sm-foto").forEach(x => { x.classList.remove("an"); setTimeout(() => x.remove(), 260); }); if (i < 0) return;
+      const f = E().fotos[i], x = document.createElement("button"), g = new Image(); x.type = "button"; x.className = "sm-foto" + ($(`[data-foto="${i}"] .hoch`, el) ? " hoch" : ""); x.setAttribute("aria-label", "Foto schließen"); x.style.backgroundImage = `url("${fotoUrl(f, "small")}")`; g.alt = ""; g.draggable = false; g.src = fotoUrl(f, "large"); g.decode().then(() => g.classList.add("da"), () => { }); x.append(g); $(".sm-bild", el).append(x); getComputedStyle(x).opacity; x.classList.add("an");
+    };
+    const malen = () => { const b = $(".sm-ton", el); if (!b) return; const an = !!ton && !ton.paused; if (b.classList.contains("an") !== an) { b.classList.toggle("an", an); b.innerHTML = an ? PAUSE : SPIEL; b.setAttribute("aria-label", `${E().ton.art} ${an ? "anhalten" : "abspielen"}`); quelle(); } b.classList.toggle("laedt", an && ton.readyState < 3); b.style.setProperty("--p", ton?.duration > 0 && isFinite(ton.duration) ? ton.currentTime / ton.duration : 0); };
+    const spiele = () => {
+      if (ton && !ton.paused) { ton.pause(); return; } hin = false; zuletzt = "ton";
+      if (!ton) { const t = ton = new Audio(E().ton.u); for (const n of ["play", "pause", "playing", "waiting", "timeupdate", "ended"]) t.addEventListener(n, () => { if (ton !== t) return; if (n === "ended") t.currentTime = 0; malen(); }); }
+      const t = ton; t.play().catch(e => { if (e.name === "AbortError" || ton !== t) return; hin = true; still(); malen(); quelle(); });
+    };
+    el.addEventListener("click", e => { const b = e.target.closest("[data-foto]"); if (b) foto(+b.dataset.foto === offen ? -1 : +b.dataset.foto); else if (e.target.closest(".sm-foto")) foto(-1); else if (e.target.closest(".sm-ton")) spiele(); });
+    el.addEventListener("load", e => { if (e.target.matches?.(".sm-klein img")) e.target.classList.toggle("hoch", e.target.naturalHeight > e.target.naturalWidth); }, true);
+    el.addEventListener("error", e => { if (e.target.matches?.(".sm-klein img")) e.target.parentNode.classList.add("fehlt"); }, true);
+  }
   /* Das Bild der Karte groß in die Leinwand, eingepasst wie das spätere: steht sofort da, bis das scharfe gerechnet ist */
   function vomKaertchen(c, k) {
     const q = k?.querySelector("canvas.da"); if (!q?.width || !c.clientWidth) return false; const W = q.width, H = q.height, d = q.getContext("2d").getImageData(0, 0, W, H).data; let x0 = W, y0 = H, x1 = -1, y1 = -1;
@@ -180,31 +206,30 @@ window.Sammlung = (() => {
   function gross(art, id, F, woher) {
     const A = Q[art].ART[id], s = monate(A), h = jetzt().getMonth(), el = tafel = document.createElement("div"), f0 = F.f?.[0] || A.f?.[0]?.[0] || "", W = kleider(A); el.className = "overlay sm-gross"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", A.n);
     const groesse = A.cm ? `${A.cm} cm lang` : A.h ? `bis ${A.h} cm hoch` : "", mal = +F.n > 1 ? `, seitdem an ${+F.n - 1 === 1 ? "einem weiteren Tag" : `${+F.n - 1} weiteren Tagen`} gesehen` : "";
-    const knopf = `<div><button type="button" class="knopf" data-mehr>${svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/>')}<span>Fotos und Stimme</span></button></div>`, stimme = art === "vogel" && A.l && window.Artenstimmen, gleich = stimme && stimmNamen?.has(A.l);
+    const k0 = art + ":" + id, leiste = echtLeiste(k0, A.n), rein = () => { const t = $(".sm-tun", el); if (t.firstChild) return false; t.innerHTML = echtLeiste(k0, A.n); return !!t.firstChild; };
     el.innerHTML = `<i class="sm-dunst"></i><div class="sm-blatt"><button type="button" class="sm-zu" aria-label="Schließen">${svg('<path d="M6 6l12 12M18 6 6 18"/>')}</button>
       <div class="sm-bild"><div class="sm-platz">${leinwand(art, id, f0)}</div>${W.length > 1 ? `<div class="sm-wahl klein">${W.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
       <div class="sm-text"><h2>${esc(A.n)}</h2><p class="sm-lat">${esc(A.l || "")}${A.l && groesse ? " · " : ""}${groesse}</p>
         <div class="sm-jahr" role="img" aria-label="${art !== "pflanze" ? "Zu sehen" : "Blüht"}: ${spanne(A)}">${MONATE.map((m, i) => `<i class="${s.has(i) ? "an" : ""}${i === h ? " jetzt" : ""}"><span>${m[0]}</span></i>`).join("")}</div>
-        ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun${gleich ? " da" : ""}">${gleich ? knopf : ""}</div></div></div>`;
-    herkunft = woher; document.body.append(el); $(".sm-zu", el).focus({ preventScroll: true });
+        ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun${leiste ? " da" : ""}">${leiste}</div></div></div>`;
+    herkunft = woher; document.body.append(el); echtBedienen(el, k0); $(".sm-zu", el).focus({ preventScroll: true });
     /* Pflanzen werden gerechnet, das hält kurz alles an: solange steht das Bild der Karte da. Vögel und Säugetiere haben ihr kleines Bild schon, das große wartet die Fahrt ab */
-    const c0 = $("canvas", el), karte = art === "pflanze" && vomKaertchen(c0, woher); let still; c0.ruhe = new Promise(r => { still = r; });
+    const c0 = $("canvas", el), karte = art === "pflanze" && vomKaertchen(c0, woher); let steht; c0.ruhe = new Promise(r => { steht = r; });
     const erstes = karte ? null : new Promise(r => { if (art === "pflanze") return r(); male(c0); new MutationObserver((_, o) => { o.disconnect(); r(); }).observe(c0, { attributes: true, attributeFilter: ["class"] }); });
-    Promise.race([Promise.all([erstes, stimme && !stimmNamen && stimmen().catch(() => { })]), new Promise(r => setTimeout(r, 200))]).then(async () => {
-      if (tafel !== el) return; if (stimme && stimmNamen?.has(A.l) && !$("[data-mehr]", el)) { const t = $(".sm-tun", el); t.innerHTML = knopf; t.classList.add("da"); }
-      await fahre(el, true); still(); if (tafel !== el) return; if (art === "pflanze") { if ($("canvas", el) === c0) wechsle(el, f0); }
-      if (stimme && !stimmNamen) stimmen().then(n => { if (n.has(A.l) && tafel === el) { const t = $(".sm-tun", el); t.innerHTML = knopf; t.offsetHeight; t.classList.add("da"); } }).catch(() => { });
+    Promise.race([Promise.all([erstes, !echt && echtes().catch(() => { })]), new Promise(r => setTimeout(r, 200))]).then(async () => {
+      if (tafel !== el) return; if (rein()) $(".sm-tun", el).classList.add("da");
+      await fahre(el, true); steht(); if (tafel !== el) return; if (art === "pflanze") { if ($("canvas", el) === c0) wechsle(el, f0); }
+      if (!echt) echtes().then(() => { if (tafel === el && rein()) { const t = $(".sm-tun", el); t.offsetHeight; t.classList.add("da"); } }).catch(() => { });
     });
     el.addEventListener("click", e => {
       const k = e.target.closest("[data-kleid]"); if (k) { el.querySelectorAll("[data-kleid]").forEach(x => { x.classList.toggle("an", x === k); x.setAttribute("aria-pressed", x === k); }); if ($("canvas", el).dataset.f !== k.dataset.kleid) wechsle(el, k.dataset.kleid); return; }
-      if (e.target.closest("[data-mehr]")) { Artenstimmen.auf({ sammlung: "voegel", latein: A.l, name: A.n }); return; }
       if (e.target === el || e.target.closest(".sm-zu")) schliessen();
     });
     /* Verschwindet das Fenster durch Esc oder „Zurück“, gehört auch die Adresse zurück */
     new MutationObserver(() => { if (el.hidden && tafel === el) schliessen(); }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
   }
   function schliessen() { zu(true); const p = location.hash.split("/"); if (p[1] === "sammlung" && p[3]) history.replaceState(history.state, "", `#/sammlung/${p[2]}`); }
-  document.addEventListener("keydown", e => { if (!tafel || document.querySelector("#artenstimmen:not([hidden])")) return;
+  document.addEventListener("keydown", e => { if (!tafel) return;
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); schliessen(); }
     else if (e.key === "Tab") { const l = [...tafel.querySelectorAll("button")], i = l.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === l.length - 1) { e.preventDefault(); l.at(e.shiftKey ? -1 : 0).focus(); } } }, true);
   document.addEventListener("DOMContentLoaded", menue);
