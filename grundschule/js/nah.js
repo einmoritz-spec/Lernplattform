@@ -195,6 +195,16 @@ function bodenfarbe(S, c, st, wie) {
   const k = document.createElement("canvas"); k.width = 16; k.height = 1; const x = k.getContext("2d", { willReadFrequently: true }), q = c.height / S.hoch, y = st.wl + ((st.held ? st.hoch * .82 : st.hoch) - st.wl) * .3; x.imageSmoothingQuality = "low"; x.drawImage(c, 0, y * q, c.width, 8 * q, 0, 0, 16, 1); const d = x.getImageData(0, 0, 16, 1).data, m = [0, 1, 2].map(i => { const l = []; for (let j = 0; j < 16; j++) l.push(d[j * 4 + i]); return l.sort((a, b) => a - b)[8] / 255; });
   const F = m.map((v, i) => misch(1, klemm(v / Math.max(.02, (S.F1[i] + S.F2[i]) / 2 * S.li[i]), .45, 1.5), wie)); for (const w of ["F1", "F2", "H1", "H2", "H3"]) S[w] = S[w].map((v, i) => v * F[i]);
 }
+/* Woraus die Lichtscheiben im Hintergrund entstehen: aus den hellsten kleinen Stellen der Landschaft, die am Ende zu sehen ist (Schnee auf Zweigen, Fenster, Himmel zwischen den Bäumen), dazu Glitzern auf dem Wasser. Große helle Flecken wie erleuchtete Fenster werden schon beim Mitteln zu Scheiben */
+function lichter(n, c, st, S) {
+  const l = lageBei(n, 1, 0), q = c.width / st.breit, B = 160, x0 = -l.ox / l.k, y0 = Math.max(0, -l.oy / l.k), b = n.W / l.k, h = n.wl - y0, H = Math.max(8, Math.round(B * h / b)), k = lw(B, H), x = k.getContext("2d", { willReadFrequently: true }), w = wuerfel(4711), aus = []; if (h < 4) return aus;
+  x.imageSmoothingQuality = "high"; x.drawImage(c, x0 * q, y0 * q, b * q, h * q, 0, 0, B, H); const D = x.getImageData(0, 0, B, H).data, hell = new Float32Array(B * H); for (let i = 0; i < hell.length; i++) hell[i] = (D[i * 4] * .3 + D[i * 4 + 1] * .5 + D[i * 4 + 2] * .2) / 255;
+  /* je Punkt: wie viel heller als seine Umgebung */ const R = 9, K = []; for (let j = 1; j < H - 1; j += 2) for (let i = 1; i < B - 1; i += 2) { let s = 0, z = 0; for (let v = -R; v <= R; v += 3) for (let u = -R; u <= R; u += 3) { const a = i + u, e = j + v; if (a >= 0 && a < B && e >= 0 && e < H) { s += hell[e * B + a]; z++; } } const d = hell[j * B + i] - s / z; if (d > .05) K.push([d * (.6 + .8 * w()), i, j]); }
+  K.sort((a, b) => b[0] - a[0]); const gut = []; for (const p of K) { if (gut.length > 25) break; if (gut.every(o => Math.hypot(o[1] - p[1], o[2] - p[2]) > 8)) gut.push(p); }
+  for (const [d, i, j] of gut) { const o = (j * B + i) * 4, m = Math.max(D[o], D[o + 1], D[o + 2], 1), F = [0, 1, 2].map(z => (D[o + z] / m) ** 1.5 * (.35 + .65 * m / 255)), z = w(); for (const art of [0, 1]) aus.push([x0 + i / B * b, y0 + j / H * h, klemm(d * 1.5, .08, .34) * (.22 + 1.1 * z ** 2.4) * (d > .2 ? .35 : 1), z, ...F, art]); }
+  const sch = S.sch.map((v, i) => misch(v, S.li[i], .4)); for (let i = 0; i < 70; i++) { const fern = i < 56; aus.push([(w() + w() + w() - 1.5) * 1.3, fern ? 1.2 / (.03 + w()) - .9 : -.35 - w() * .9, (fern ? .42 : .22) * (.4 + .6 * S.glanz) * (.5 + .5 * w()), w(), ...sch, 2]); }
+  return aus;
+}
 function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }) {
   const { c, hoch } = landschaft(st, H, !art, sitz === "a", !!n.specht, n.y0 + rollt < (st.hoch || 0)); n.ganz = hoch; n.hoch = st.held ? st.hoch * .82 : H; n.wl = st.wl; n.rollt = rollt;
   let G0 = null; if (n.specht) { yield; G0 = ganzerBaum(n); yield; }   // Der Spechtbaum wächst mit dem Vogel, deshalb fährt er als eigenes Teil vor der Landschaft
@@ -202,7 +212,10 @@ function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz 
   const f = H * 1.9, S = { seite: c, breit: st.breit, hoch, wl: st.wl, weich: GROB ? [2, 4] : [3, 5], f, L, li: li0.map(v => Math.max(v, .16 + .08 * hell)), ton: li.map((v, i) => Math.max(v, [.44, .48, .60][i])), saum: st.h.schein.map(v => v / 255 * misch(.30, .22, hell)), boden: art, wind: n.ruhig ? 0 : .55, sch: st.h.schein.map(v => v / 255), G: [st.g?.x ?? st.breit * .5, 0], glanz: st.zeit === false ? .3 : klemm(.35 + st.h.tief * .8) * (st.g?.sonne === false && hell < .5 ? .3 : 1), scharf: [-.9, 2.6], schatten: z?.wat ? 0 : 1 };
   const G = WIESE[st.jahr].map(hex); [S.H1, S.H2, S.H3] = G; if (art === 1) { S.F1 = [.10, .22, .27]; S.F2 = [.24, .42, .47]; } else if (art === 2) { S.F1 = [.08, .24, .30]; S.F2 = [.25, .47, .50]; } else if (art === 4) { S.F1 = [.93, .85, .69]; S.F2 = [.80, .69, .52]; S.H1 = hex("#7c7d4c"); S.H2 = hex("#aeae78"); S.H3 = hex("#d9d3a0"); } else if (art === 5) { S.F1 = [.98, .99, 1]; S.F2 = [.78, .84, .93]; } else { S.F1 = G[0].map(v => v * .85); S.F2 = G[1]; }
   if (art > 2 && !st.wiese && !st.wald) S.uferab = st.meer ? 5 : 3.2; if (art > 2 && art !== 4) [S.halme, S.tupfer] = halme(L, n.sE, W, H, f, st, art === 4 ? "sand" : P ? "pflanze" : "wiese");
-  if (art > 2 && hell > .1) bodenfarbe(S, c, st, hell * .85); n.S = S; yield;
+  if (art > 2 && hell > .1) bodenfarbe(S, c, st, hell * .85); 
+  /* Erst einmal nur bei der Nilgans: Unschärfe wie mit einem lichtstarken Teleobjektiv. Schneit es auf der Startseite, fallen auch hier Flocken */
+  if (!P && t.m.b.n === "nilgans" && art === 1) { S.blende = 11; S.lichter = lichter(n, c, st, S); if (!n.ruhig && st.jahr === "winter") { const w = wuerfel(77); S.flocken = Array.from({ length: 64 }, (_, i) => [w(), w(), i < 56 ? 1.2 + w() ** 1.3 * 20 : -1.2 - w() * 1.2, .45 + w() * .5, w(), w(), w(), w()]); } }
+  n.S = S; yield;
   R.groesse(W, H, n.pr); R.szene(S); yield;
   if (P) yield* pflanze(n, P); else if (t.bild) R.dazu.klein(n.klein = kleinVogel(t, s0, st));
   if (n.platz) { yield; yield* platte(n); } else if (n.specht) {

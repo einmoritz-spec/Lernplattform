@@ -56,6 +56,42 @@ void main(){
   }
   c+=(hs(gl_FragCoord.xy)-.5)*.008;vec2 v=(p/vec2(W,H)-.5);c*=1.-e*.20*smoothstep(.30,.95,dot(v,v)*2.1);o=vec4(c,1.);
 }`;
+/* ---------- Unschärfe wie bei einer lichtstarken Kamera (S.blende = Durchmesser der Öffnung in cm) ----------
+   Dünne Linse: Ein Punkt mit dem Maßstab sy wird zu einer Scheibe mit dem Durchmesser blende · |s − sy|. Ganz hinten (sy = 0) sind das blende · s, beim Tier null, davor wächst sie wieder.
+   Gemittelt wird über die Scheibe und in linearem Licht, helle Punkte zählen mehr (auf dem Film sind sie viel heller, als ein Bild es zeigen kann) und werden deshalb zu Lichtscheiben.
+   Vier Schritte: FERN (Landschaft in halber Auflösung) → Scheiben → WELT ins Zwischenbild (Wasser spiegelt die unscharfe Landschaft) → Scheiben je nach Tiefe → WELT auf den Schirm, scharf nur in der Ebene des Tiers */
+const FB = `#version 300 es
+precision highp float;out vec4 o;uniform vec2 M,L0,L1,ver,seite;uniform float k;uniform sampler2D bg;void main(){vec2 p=L0+vec2(gl_FragCoord.x,M.y-gl_FragCoord.y)/M*L1,u=abs((p-ver)/k/seite);u=clamp(1.-abs(1.-u),vec2(.001),vec2(.999));o=vec4(texture(bg,u).rgb,1.);}`;
+/* q Bildpunkte je Seitenpunkt, d größter Durchmesser in Seitenpunkten, tiefe 1 = Durchmesser je Zeile verschieden (Wasser), auge wie stark die Scheiben zum Rand hin zur Katzenaugenform werden, licht Gewicht der hellen Punkte */
+const ZAHL = 160, FS_ = `#version 300 es
+precision highp float;out vec4 o;uniform sampler2D t;uniform vec2 M;uniform float q,d,tiefe,ay,hy,auge,licht,lod;
+float gr(float y){return tiefe<.5?d:max(0.,d*min(abs(1.-max(0.,y-hy)/(ay-hy)),1.25)-1.5);}
+void main(){vec2 g=gl_FragCoord.xy,v=g/M*2.-1.;float y0=(M.y-g.y)/q,r=gr(y0)*.5*q;if(r<.6){o=textureLod(t,g/M,0.);return;}
+  vec3 a=vec3(0);float n=0.;vec2 e=v*auge;for(int i=0;i<${ZAHL};i++){float f=sqrt((float(i)+.5)/${ZAHL}.),w=float(i)*2.39996323;vec2 k=f*vec2(cos(w),sin(w));float s=smoothstep(1.06,.98,length(k+e));if(s<=0.)continue;vec2 z=g+k*r;
+    if(tiefe>.5)s*=clamp(gr((M.y-z.y)/q)*.5*q-f*r+1.5,0.,1.);if(s<=0.)continue;
+    vec2 u=z/M;vec3 c=textureLod(t,u,lod*min(1.,r/8.)).rgb,m=textureLod(t,u,4.5).rgb;float h=max(0.,dot(c-m,vec3(.3,.5,.2)));s*=(1.+licht*h*h)*(.92+.16*f*f*f*f);a+=c*c*s;n+=s;}
+  o=vec4(n>0.?sqrt(a/n):textureLod(t,g/M,0.).rgb,1.);}`;
+const FWB = FW.replace(/vec3 land\(vec2 p,float b\)\{[^\n]*/, `uniform sampler2D LB,WB;uniform vec2 L0,L1;uniform float stufe,blende;
+vec3 land(vec2 p,float b){vec2 u=abs((p-ver)/k/seite);u=clamp(1.-abs(1.-u),vec2(.001),vec2(.999));vec2 w=(p-L0)/L1;w=clamp(1.-abs(1.-abs(w)),vec2(.002),vec2(.998));return mix(texture(bg,u).rgb,texture(LB,vec2(w.x,1.-w.y)).rgb,smoothstep(1.5,7.,blende));}`)
+  .replace("vec4 ti=dort", "float un2=blende*min(abs(1.-t/(A.y-hy)),1.25);if(stufe>.5)bw=mix(bw,texture(WB,vec2(p.x/W,1.-p.y/H)).rgb,smoothstep(1.2,4.5,un2));if(stufe>.5){vec4 ti=dort")
+  .replace("smoothstep(-.04,.03,(p.y-A.y)/(L*s)));", "smoothstep(-.04,.03,(p.y-A.y)/(L*s)));}")
+  .replace("bw+=sch*fu", "if(stufe<.5||un2<4.5)bw+=(1.-stufe*smoothstep(1.2,4.5,un2))*sch*fu").replace("bw+=(li*.5+.5)*pow", "bw+=(1.-stufe*smoothstep(1.2,4.5,un2))*(li*.5+.5)*pow")
+  .replace("c+=(hs(gl_FragCoord.xy)-.5)*.008;", "if(stufe<.5){o=vec4(c,1.);return;}c+=(hs(gl_FragCoord.xy)-.5)*.008;");
+/* Schneeflocken in der Luft: jede eine Scheibe, so groß wie ihre Unschärfe. i: Ort x, y (0..1), Abstand hinter dem Tier in Körperlängen, Größe in cm · j: Zufall */
+const VK = `#version 300 es
+in vec2 a;in vec4 i;in vec4 j;uniform vec2 W;uniform float s,f,L,T,blende,vorn,e;out vec2 u,m;out float al,ra;void main(){gl_Position=vec4(2.);if((i.z<0.)!=(vorn>.5))return;float sy=1./(i.z*L/f+1./s);if(sy<0.)return;
+  float g=i.w*sy,d=blende*abs(1.-sy/s),r=.5*sqrt(g*g+d*d);vec2 R=W+2.*r,p=vec2(i.x+(j.x-.5)*T*.02,i.y+T*(7.+5.*j.y)*sy/W.y)*1.;p=fract(p)*R-r;p.x+=sin(T*(.5+j.z)+j.w*6.3)*2.2*sy;
+  u=a;m=(p/W-.5)*2.;ra=r;al=e*clamp(g*g/(4.*r*r)*9.,.0,1.)*.8;al=min(al,mix(.62,vorn>.5?.10:.13,smoothstep(2.,15.,r)));gl_Position=vec4((p.x+a.x*(r+1.))/W.x*2.-1.,1.-(p.y+a.y*(r+1.))/W.y*2.,0.,1.);}`;
+const FK = `#version 300 es
+precision highp float;in vec2 u,m;in float al,ra;out vec4 o;uniform vec3 ton;uniform float pr,auge;void main(){float r=length(u),q=1./(ra*pr),a=smoothstep(1.,1.-q*2.5-.05,r)*smoothstep(1.,1.-q*2.5-.05,length(u+m*auge*vec2(1.,1.)*step(6.,ra)));a*=.85+.3*r*r*r;o=vec4(ton,1.)*a*al;}`;
+/* Lichtpunkte, die zu Scheiben werden. i: x, y, Stärke, Zufall · j: Farbe, Art. Art 0 ein heller Punkt der Landschaft (Ort dort), 1 sein Spiegelbild im Wasser, 2 ein Glitzern auf dem Wasser (x, Abstand in Körperlängen) */
+const VL = `#version 300 es
+in vec2 a;in vec4 i;in vec4 j;uniform vec2 W,A,ver;uniform float s,f,L,T,blende,k,hy,sx;out vec2 u,m;out vec3 c;out float ra;void main(){gl_Position=vec4(2.);vec2 p;float r=blende*.5,st=i.z;
+  if(j.w<1.5){p=ver+k*i.xy;st*=.93+.07*sin(T*(.6+i.w)+i.w*40.);if(j.w>.5){float t=(hy-p.y)/.94;p=vec2(p.x+sin(T*.9+i.w*50.)*2.,hy+t);st*=.42*(.75+.25*sin(T*(1.4+i.w)+i.w*90.))*smoothstep(1.,.55,t/(A.y-hy));}}
+  else{float sy=1./(i.y*L/f+1./s);if(sy<0.)return;p=vec2(sx+i.x*W.x*(.30+.30*sy/s),hy+(A.y-hy)*sy/s);r*=min(abs(1.-sy/s),1.25);float q=sin(T*(.7+1.1*i.w)+i.w*77.);st*=smoothstep(.35,1.,q);}
+  if(st<.01||r<.8)return;u=a;m=(p/W-.5)*2.;c=j.rgb*st*smoothstep(3.,22.,blende);ra=r;gl_Position=vec4((p.x+a.x*(r+1.))/W.x*2.-1.,1.-(p.y+a.y*(r+1.))/W.y*2.,0.,1.);}`;
+const FL = `#version 300 es
+precision highp float;in vec2 u,m;in vec3 c;in float ra;out vec4 o;uniform float pr;void main(){float q=min(.5,2./(ra*pr))+.03,r=length(u),a=smoothstep(1.,1.-q,r)*smoothstep(1.,1.-q,length(u+m*.32));o=vec4(min(c*a*(.80+.28*r*r*r*r),vec3(1.)),1.);}`;
 /* Flache Bilder: Sitzplatz, Pflanze, kleines Bild vom Anfang, gerechnetes Tier, weiche Ebenen */
 const VF = `#version 300 es
 in vec2 a;uniform vec4 r;uniform vec2 W;uniform float dir,rot;out vec2 u;void main(){u=a*.5+.5;vec2 q=a*.5*r.zw;q.x*=dir;float c=cos(rot),s=sin(rot);q=vec2(q.x*c-q.y*s,q.x*s+q.y*c);vec2 p=r.xy+q;gl_Position=vec4(p.x/W.x*2.-1.,1.-p.y/W.y*2.,0.,1.);}`;
@@ -158,9 +194,11 @@ function neu(c, grob) {
   const fertig = p => { if (p.ok === undefined) { p.ok = g.getProgramParameter(p, g.LINK_STATUS); if (!p.ok) { const t = [g.getProgramInfoLog(p), g.getShaderInfoLog(p[g.VERTEX_SHADER]), g.getShaderInfoLog(p[g.FRAGMENT_SHADER])].join(" | "); console.error("Heranzoomen:", t); throw new Error(t); } } return p; };
   let P; const nimm = p => { P = fertig(p); g.useProgram(p); }, ort = n => { if (!P.u.has(n)) P.u.set(n, g.getUniformLocation(P, n)); return P.u.get(n); };
   const u = (n, ...v) => { const o = ort(n); if (o === null) return; const w = v[0]; Array.isArray(w) ? g["uniform" + w.length + "f"](o, ...w) : g["uniform" + v.length + "f"](o, ...v); }, tx = (n, i, t) => { g.activeTexture(g.TEXTURE0 + i); g.bindTexture(g.TEXTURE_2D, t); g.uniform1i(ort(n), i); };
-  const pW = prog(VQ, FW), pAb = prog(VQ, FAB), pAuf = prog(VQ, FAUF), pF = prog(VF, FF), pH = prog(VH, FH), pP = prog(VP, FP), pS = prog(VTS, FTS), pZ = prog(VTZ, FTS), pQ = prog(VQ, FQ); let pT = null; const pTs = new Map();   // je Shader ein Programm: Vögel und Säugetiere haben eigene
+  const pW = prog(VQ, FW), pAb = prog(VQ, FAB), pAuf = prog(VQ, FAUF), pF = prog(VF, FF), pH = prog(VH, FH), pP = prog(VP, FP), pS = prog(VTS, FTS), pZ = prog(VTZ, FTS), pQ = prog(VQ, FQ); let pB = null, pT = null; const pTs = new Map();   // je Shader ein Programm: Vögel und Säugetiere haben eigene
   const vaQ = g.createVertexArray(), bQ = g.createBuffer(); g.bindVertexArray(vaQ); g.bindBuffer(g.ARRAY_BUFFER, bQ); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0);
   for (const p of [pW, pAb, pAuf, pF, pQ]) g.bindAttribLocation(p, 0, "a"); for (const p of [pH, pP]) { g.bindAttribLocation(p, 0, "a"); g.bindAttribLocation(p, 1, "i"); g.bindAttribLocation(p, 2, "j"); } for (const p of [pW, pAb, pAuf, pF, pH, pP, pQ]) g.linkProgram(p);
+  /* Programme für die Unschärfe erst anlegen, wenn sie gebraucht werden */
+  const blendenProgramme = () => { if (pB) return pB; pB = { fern: prog(VQ, FB), scheibe: prog(VQ, FS_), welt: prog(VQ, FWB), flocke: prog(VK, FK), licht: prog(VL, FL) }; for (const p of Object.values(pB)) { ["a", "i", "j"].forEach((n, i) => g.bindAttribLocation(p, i, n)); g.linkProgram(p); } return pB; };
   const voll = () => { g.bindVertexArray(vaQ); g.drawArrays(g.TRIANGLE_STRIP, 0, 4); };
   const leer = (b, h, mip, tex) => { const t = tex || g.createTexture(); g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, t); if (b) g.texImage2D(g.TEXTURE_2D, 0, g.RGBA8, b, h, 0, g.RGBA, g.UNSIGNED_BYTE, null); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, mip ? g.LINEAR_MIPMAP_LINEAR : g.LINEAR); return t; };
   const ziel = (b, h, mip) => { b = Math.max(2, Math.round(b)); h = Math.max(2, Math.round(h)); const t = leer(b, h, mip), fb = g.createFramebuffer(); g.bindFramebuffer(g.FRAMEBUFFER, fb); g.framebufferTexture2D(g.FRAMEBUFFER, g.COLOR_ATTACHMENT0, g.TEXTURE_2D, t, 0); return { t, fb, b, h }; }, wegZiel = z => { if (z) { g.deleteTexture(z.t); g.deleteFramebuffer(z.fb); } };
@@ -170,13 +208,14 @@ function neu(c, grob) {
   function weich(t, b, h, n, alt) { g.disable(g.BLEND); const Z = []; let q = t, x = b, y = h; for (let i = 0; i < n; i++) { nimm(pAb); u("q", [.5 / x, .5 / y]); const z = alt?.[i] || ziel(x / 2, y / 2); g.bindFramebuffer(g.FRAMEBUFFER, z.fb); g.viewport(0, 0, z.b, z.h); tx("t", 0, q); voll(); Z.push(z); q = z.t; x = z.b; y = z.h; } for (let i = n - 2; i >= 0; i--) { nimm(pAuf); u("q", [.5 / Z[i + 1].b, .5 / Z[i + 1].h]); g.bindFramebuffer(g.FRAMEBUFFER, Z[i].fb); g.viewport(0, 0, Z[i].b, Z[i].h); tx("t", 0, Z[i + 1].t); voll(); } if (alt) alt.splice(0, 9, ...Z); else Z.slice(1).forEach(wegZiel); return Z[0]; }   // alt: Zwischenbilder behalten, wird je Bild gebraucht
 
   /* ---------- Szene ---------- */
-  let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, fern2, platte, klein, baum = null, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0;
+  let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, fern2, platte, klein, baum = null, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0, B1 = null, flocken = null, lichter = null;
   const E = { w: [], v: [] };
-  function groesse(w, h, p) { W = w; H = h; pr = p; const b = Math.round(w * p), k = Math.round(h * p); if (c.width !== b || c.height !== k) { c.width = b; c.height = k; wegZiel(zH); wegZiel(zV); zH = zV = null; weichWeg(); } }
+  function groesse(w, h, p) { W = w; H = h; pr = p; const b = Math.round(w * p), k = Math.round(h * p); if (c.width !== b || c.height !== k) { c.width = b; c.height = k; wegZiel(zH); wegZiel(zV); zH = zV = null; weichWeg(); blendeWeg(); } }
+  const blendeWeg = () => { if (B1) for (const z of [B1.l, B1.lb, B1.w, B1.wb]) wegZiel(z); B1 = null; };
   const weichWeg = () => { for (const l of [E.w, E.v]) l.splice(0).forEach(wegZiel); };
   /* s: { seite: Leinwand der Startseite in ganzer Breite, … Farben und Maße } */
   function szene(s) {
-    frei(); S = s; bg = bild(s.seite); g.bindTexture(g.TEXTURE_2D, bg.t); bg1 = weich(bg.t, bg.b, bg.h, s.weich[0]); bg2 = weich(bg.t, bg.b, bg.h, s.weich[1]); if (s.halme) { halme = buesche(s.halme); tupfer = s.tupfer?.length ? punkte(s.tupfer) : null; }
+    frei(); S = s; bg = bild(s.seite); g.bindTexture(g.TEXTURE_2D, bg.t); bg1 = weich(bg.t, bg.b, bg.h, s.weich[0]); bg2 = weich(bg.t, bg.b, bg.h, s.weich[1]); if (s.halme) { halme = buesche(s.halme); tupfer = s.tupfer?.length ? punkte(s.tupfer) : null; } if (s.blende) { blendenProgramme(); if (s.lichter?.length) lichter = reihe(new Float32Array(s.lichter.flat()), [-1, -1, 1, -1, -1, 1, 1, 1], 4); if (s.flocken) flocken = reihe(new Float32Array(s.flocken.flat()), [-1, -1, 1, -1, -1, 1, 1, 1], 4); }
   }
   function reihe(D, ecken, je) { const va = g.createVertexArray(), a = g.createBuffer(), b = g.createBuffer(); g.bindVertexArray(va); g.bindBuffer(g.ARRAY_BUFFER, a); g.bufferData(g.ARRAY_BUFFER, new Float32Array(ecken), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0); g.bindBuffer(g.ARRAY_BUFFER, b); g.bufferData(g.ARRAY_BUFFER, D, g.STATIC_DRAW); for (const i of [1, 2]) { g.enableVertexAttribArray(i); g.vertexAttribDivisor(i, 1); } return { va, a, b, je }; }
   const ab = (r, n) => { g.bindBuffer(g.ARRAY_BUFFER, r.b); for (const i of [1, 2]) g.vertexAttribPointer(i, 4, g.FLOAT, false, 32, n * 32 + (i - 1) * 16); };
@@ -235,7 +274,8 @@ function neu(c, grob) {
     if (fern) { if (!zH) zH = ziel(p / 2, h / 2); g.bindFramebuffer(g.FRAMEBUFFER, zH.fb); g.viewport(0, 0, zH.b, zH.h); g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); gras(z, 1e9, S.scharf[1], pr / 2); weich(zH.t, zH.b, zH.h, 2, E.w);
       if (!zV) zV = ziel(p / 4, h / 4); g.bindFramebuffer(g.FRAMEBUFFER, zV.fb); g.viewport(0, 0, zV.b, zV.h); g.clear(g.COLOR_BUFFER_BIT); gras(z, S.scharf[0], -1e9, pr / 4); weich(zV.t, zV.b, zV.h, 2, E.v); }
     g.bindFramebuffer(g.FRAMEBUFFER, null); g.viewport(0, 0, p, h); g.disable(g.BLEND); g.disable(g.DEPTH_TEST);
-    nimm(pW); u("R", [p, h]); u("pr", pr); u("seite", [S.breit, S.hoch]); u("ver", [z.ox, z.oy]); u("k", z.k); u("dehn", z.dehn ?? 1); u("wl", S.wl); u("f", S.f); u("s", z.s); u("A", [z.ax, z.ay]); u("L", S.L); u("T", z.T); u("e", z.e); u("un", z.un); u("ein", z.ein); u("art", B && z.ay > z.hy + 1 ? S.boden : 0); u("luft", z.luft || 0); u("wind", S.wind); u("glanz", S.glanz); u("uferab", S.uferab || 0); u("zug", S.schatten ?? 1); u("dir", dir); u("li", S.li); u("F1", S.F1); u("F2", S.F2); u("F3", S.F2); u("sch", S.sch); u("G", [S.G[0] * z.k + z.ox, S.G[1]]); u("T4", spiegelt || [-9e4, 0, 1, 1]); u("Tal", 1); u("Tt", tier?.v3d && z.modell > .5 ? S.ton : [1, 1, 1]); u("Tm", z.modell > .5 ? 1 : 0); tx("bg", 0, bg.t); tx("bg1", 1, bg1.t); tx("bg2", 2, bg2.t); tx("tier", 3, z.modell > .5 ? zT.t : klein ? klein.t : bg.t); voll();
+    const welt = (P, R, q) => { nimm(P); u("R", R); u("pr", q); u("seite", [S.breit, S.hoch]); u("ver", [z.ox, z.oy]); u("k", z.k); u("dehn", z.dehn ?? 1); u("wl", S.wl); u("f", S.f); u("s", z.s); u("A", [z.ax, z.ay]); u("L", S.L); u("T", z.T); u("e", z.e); u("un", z.un); u("ein", z.ein); u("art", B && z.ay > z.hy + 1 ? S.boden : 0); u("luft", z.luft || 0); u("wind", S.wind); u("glanz", S.glanz); u("uferab", S.uferab || 0); u("zug", S.schatten ?? 1); u("dir", dir); u("li", S.li); u("F1", S.F1); u("F2", S.F2); u("F3", S.F2); u("sch", S.sch); u("G", [S.G[0] * z.k + z.ox, S.G[1]]); u("T4", spiegelt || [-9e4, 0, 1, 1]); u("Tal", 1); u("Tt", tier?.v3d && z.modell > .5 ? S.ton : [1, 1, 1]); u("Tm", z.modell > .5 ? 1 : 0); tx("bg", 0, bg.t); tx("bg1", 1, bg1.t); tx("bg2", 2, bg2.t); tx("tier", 3, z.modell > .5 ? zT.t : klein ? klein.t : bg.t); };
+    if (S.blende) unscharf(z, welt); else { welt(pW, [p, h], pr); voll(); }
     const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 });
     if (fern) { eben(E.w[0].t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
@@ -247,21 +287,37 @@ function neu(c, grob) {
     if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T, ton: z.tonKlein, al: z.kleinAl ?? 1 });
     /* am dicken Stamm liegt ein weicher Schatten auf der Rinde, neben einem dünnen wäre dort Luft */
     if (lage && tier.amStamm && !sitz) for (const [q, al] of [[.010, .16], [.018, .13], [.028, .09]]) flach(zT.t, tm[0] + tm[2] * q, tm[1] + tm[3] * q * 1.3, tm[2], tm[3], { dir, al: al * z.modell, ton: [0, 0, 0], um: 1, lod: 3, rot: z.steil });
+    if (flocken) schneit(z, 0);
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, ton: tier.v3d ? S.ton.map((v, i) => v * (z.tonTier?.[i] ?? 1)) : z.tonTier, um: 1, rot: z.steil || (z.kipp || 0) * dir });
     if (platte?.hn) platteMalen(z, 1);
     /* Schaut der Vogel aus dem Loch, liegt der Stamm mit ausgesparter Öffnung noch einmal davor */
     if (baum?.fernVor) { if (z.sitz < 1) legt(baum.fernVor, 1); if (z.sitz > 0) legt(baum.nahVor, z.sitz); }
+    if (flocken) schneit(z, 1);
     if (z.nachher) z.nachher({ flach, lage: tm });
     if (fern) { gras(z, 0, S.scharf[0], pr); eben(E.v[0].t); }
     zahl++;
   }
+  const oeffnung = z => S.blende * z.s * klemm2((z.e - .2) / .8, 0) ** 1.3;   // Durchmesser der Scheiben ganz hinten, in Seitenpunkten
+  function unscharf(z, welt) {
+    const d = oeffnung(z), p = c.width, h = c.height, x0 = -50, y0 = Math.min(0, z.hy - (H - z.hy) * .94 - 60), L0 = [x0, y0], L1 = [W + 100, H - y0], ql = .5;
+    /* ganz am Anfang steht der Horizont tief, dann reicht die feste Größe */
+    if (!B1) { const b = L1[0] * ql, k = H * 1.45 * ql; B1 = { l: ziel(b, k, true), lb: ziel(b, k), w: ziel(W, H, true), wb: ziel(W, H) }; }
+    const rein = o => { g.bindFramebuffer(g.FRAMEBUFFER, o.fb); g.viewport(0, 0, o.b, o.h); }, mip = o => { g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, o.t); g.generateMipmap(g.TEXTURE_2D); }, scheibe = (von, nach, q, o) => { nimm(pB.scheibe); rein(nach); tx("t", 0, von.t); u("M", [nach.b, nach.h]); u("q", q); u("d", d); u("ay", z.ay); u("hy", z.hy); for (const k in o) u(k, o[k]); voll(); };
+    /* Die Landschaft steht nach der Fahrt still, dann bleibt ihr Bild */
+    const wo = [z.k, z.ox, z.oy, z.hy, d].map(v => v.toFixed(3)).join(); if (d > 1.5 && wo !== B1.wo) { B1.wo = wo; nimm(pB.fern); rein(B1.l); tx("bg", 0, bg.t); u("M", [B1.l.b, B1.l.h]); u("L0", L0); u("L1", L1); u("ver", [z.ox, z.oy]); u("k", z.k); u("seite", [S.breit, S.hoch]); voll(); mip(B1.l); scheibe(B1.l, B1.lb, B1.l.b / L1[0], { tiefe: 0, auge: .32, licht: 60, lod: 1 }); }
+    const mehr = s => { u("stufe", s); u("blende", d); u("L0", L0); u("L1", L1); tx("LB", 4, B1.lb.t); tx("WB", 5, s ? B1.wb.t : bg.t); };
+    if (d > 1.5) { rein(B1.w); welt(pB.welt, [B1.w.b, B1.w.h], B1.w.b / W); mehr(0); voll(); mip(B1.w); scheibe(B1.w, B1.wb, B1.w.b / W, { tiefe: 1, auge: .25, licht: 90, lod: 1.6 }); }
+    g.bindFramebuffer(g.FRAMEBUFFER, null); g.viewport(0, 0, p, h); welt(pB.welt, [p, h], pr); mehr(1); voll();
+    if (lichter && d > 2) { nimm(pB.licht); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_COLOR); g.bindVertexArray(lichter.va); ab(lichter, 0); u("W", [W, H]); u("A", [z.ax, z.ay]); u("ver", [z.ox, z.oy]); u("s", z.s); u("f", S.f); u("L", S.L); u("T", z.T); u("blende", d); u("k", z.k); u("hy", z.hy); u("sx", Math.max(W * .15, Math.min(W * .85, S.G[0] * z.k + z.ox))); u("pr", pr); g.drawArraysInstanced(g.TRIANGLE_STRIP, 0, 4, S.lichter.length); }
+  }
+  function schneit(z, vorn) { nimm(pB.flocke); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); g.bindVertexArray(flocken.va); ab(flocken, 0); u("W", [W, H]); u("s", z.s); u("f", S.f); u("L", S.L); u("T", z.T); u("blende", oeffnung(z)); u("vorn", vorn); u("e", klemm2((z.e - .5) * 2, 0)); u("ton", S.li.map(v => .25 + .75 * v)); u("pr", pr); u("auge", .3); g.drawArraysInstanced(g.TRIANGLE_STRIP, 0, 4, S.flocken.length); }
   function platteMalen(z, vor) {
     const p = S.platte, q = z.s / p.s0; nimm(pQ); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); u("R", [c.width, c.height]); u("pr", pr); u("A", [z.ax, z.ay]); u("z", q); u("F", z.F); u("G", p.G); u("ra", p.ra); u("mat", p.mat); u("sv", p.seitlich ? [p.dick * .10 * z.dicke, p.dick * .045 * z.dicke] : [0, p.dick * .5 * z.dicke]); u("seitlich", p.seitlich ? 1 : 0); u("a3", p.a3); u("ton", p.ton); u("tr", p.tr); u("L", S.L * p.s0);
     u("e", z.e); u("un", z.un); u("k", z.k); u("ver", [z.ox, z.oy]); u("seite", [S.breit, S.hoch]); u("li", S.li); u("nacht", p.nacht); u("sn", platte.hn ? 1 : 0); u("sf", p.sf || [1, 1, 1]); u("vor", vor); tx("t", 0, platte.t?.t || bg2.t); tx("hn", 1, platte.hn || bg2.t); tx("bg", 2, bg.t); tx("bg1", 3, bg1.t); tx("bg2", 4, bg2.t); voll();
   }
   const baumWeg = () => { if (baum) for (const o of Object.values(baum)) if (o) g.deleteTexture(o.t.t); baum = null; };
   const dazu = { baum: B => { baumWeg(); baum = {}; for (const [k, o] of Object.entries(B)) baum[k] = o && { ...o, t: bild(o.c), c: null }; }, fern: s => { S.fern2 = s; if (fern2) g.deleteTexture(fern2.t); fern2 = s && bild(s.c); }, platte: p => { S.platte = p; platte = { t: p.c && bild(p.c) }; if (p.schnee) { const t = platte.hn = g.createTexture(); g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, t); g.texImage2D(g.TEXTURE_2D, 0, g.R16F, p.schnee.length, 1, 0, g.RED, g.FLOAT, new Float32Array(p.schnee)); for (const [a, b] of [[g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE], [g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE], [g.TEXTURE_MIN_FILTER, g.LINEAR], [g.TEXTURE_MAG_FILTER, g.LINEAR]]) g.texParameteri(g.TEXTURE_2D, a, b); } }, plattenbild: k => { if (!platte) return; if (platte.t) g.deleteTexture(platte.t.t); platte.t = bild(k); }, sitz: s => { S.sitz = s; if (sitz) g.deleteTexture(sitz.t); sitz = s && bild(s.c); }, klein: s => { S.klein = s; if (klein) g.deleteTexture(klein.t); klein = s && bild(s.c); }, mit: l => { mit = l.sort((a, b) => b.dz - a.dz).map(m => ({ ...m, t: bild(m.c) })); } };
-  function frei() { baumWeg(); for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein, fern2, platte?.t]) if (t) g.deleteTexture(t.t); if (platte?.hn) g.deleteTexture(platte.hn); fern2 = platte = null; wegZiel(bg1); wegZiel(bg2); bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
+  function frei() { baumWeg(); blendeWeg(); for (const r of [flocken, lichter]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } flocken = lichter = null; for (const m of mit) g.deleteTexture(m.t.t); mit = []; for (const t of [bg, sitz, klein, fern2, platte?.t]) if (t) g.deleteTexture(t.t); if (platte?.hn) g.deleteTexture(platte.hn); fern2 = platte = null; wegZiel(bg1); wegZiel(bg2); bg = bg1 = bg2 = sitz = klein = null; for (const r of [halme, tupfer]) if (r) { g.deleteBuffer(r.a); g.deleteBuffer(r.b); g.deleteVertexArray(r.va); } halme = tupfer = null; tierWeg(); S = null; }
   /* Wartet, bis die Grafikkarte alles bisher Gezeichnete fertig hat, und nennt die Zeit in ms */
   const warte = () => new Promise(ja => { const f = g.fenceSync(g.SYNC_GPU_COMMANDS_COMPLETE, 0), t = performance.now(); g.flush(); const schau = () => { const d = performance.now() - t; if (!f || d > 1500 || g.isContextLost() || g.clientWaitSync(f, 0, 0) !== g.TIMEOUT_EXPIRED) { if (f) g.deleteSync(f); ja(d); } else setTimeout(schau, 1); }; setTimeout(schau, 0); });
   return { warte, groesse, szene, tierProgramm, modell, zeichne, dazu, frei, g, c, tier: () => tier, zahl: () => zahl, warm: () => { try { [pW, pAb, pAuf, pF, pH, pP, pS, pZ, pQ].forEach(fertig); return true; } catch { return false; } } };
