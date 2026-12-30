@@ -26,7 +26,7 @@ const QUELLE = () => addEventListener("DOMContentLoaded", () => {
     /* Fotos und Töne kommen von fremden Seiten, hier Ersatz */
     await p.route(/inaturalist-open-data/, r => r.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200"><rect width="300" height="200" fill="#7a9"/></svg>' })); await p.route(/xeno-canto\.org/, r => r.fulfill({ contentType: "audio/wav", body: STILLE }));
     await p.addInitScript(() => { window.__toene = []; const A = window.Audio; window.Audio = function (...a) { const x = new A(...a); __toene.push(x); return x; }; });
-    await p.addInitScript(QUELLE); await p.goto(B + "#/"); await p.waitForSelector(".st-such"); await p.waitForTimeout(1200);
+    await p.addInitScript(() => { if (!localStorage.getItem("gsp.szene")) localStorage.setItem("gsp.szene", JSON.stringify({ ort: "see" })); }); await p.addInitScript(QUELLE); await p.goto(B + "#/"); await p.waitForSelector(".st-such"); await p.waitForTimeout(1200);
     /* Antippen */
     await (touch ? tipp(250, 390) : tipp(60, 200)); await p.waitForTimeout(150); t("daneben getippt: nichts", !Object.keys(await funde()).length && !await p.locator("#smSchild").count());
     await tipp(touch ? 146 : 122, 336); await p.waitForSelector("#smSchild.an"); await p.waitForTimeout(350); await bild("schild");

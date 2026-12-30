@@ -1,0 +1,11 @@
+/* Grauschnäpper: aufrechter Ansitzjäger, graubraun, feine Strichel auf Scheitel und Brust, lange Flügel, kräftiger breiter Schnabel, kurze schwarze Beine */
+const T = require("./trauerschnaepper"), GR = [134, 121, 106], HELL = [230, 224, 212];
+module.exports = { id: "grauschnaepper", name: "Grauschnäpper", laenge_cm: 14.5,
+  gestalt: { ...T.gestalt, rumpf: [1.0, .82, .84], haltung: 30, kopf: .9, stirn: -.02 }, schwanz: { l: 1.36, b: .95, winkel: -47 }, fluegel: { l: 1.12, spitz: .6, g: 1.24, hoch: .5, fall: -.12 },
+  schnabel: { l: .95, h: .95, b: 1.25, oben: [40, 36, 34], unten: [62, 54, 48] }, auge: { r: 1.08, iris: [34, 22, 16], ring: [196, 184, 164] }, beinfarbe: [38, 34, 33],
+  farben: { kopf: [150, 137, 121], ruecken: GR, schulter: GR, buerzel: [132, 119, 104], oberschwanz: [108, 96, 84], brust: [220, 212, 198], bauch: [240, 236, 228], flanke: [214, 203, 187], steiss: [240, 236, 227], kehle: [232, 226, 214], kinn: [234, 228, 217], halsseite: [172, 159, 142], nacken: GR, scheitel: [142, 129, 114], stirn: [172, 160, 144], zuegel: [184, 172, 154], ueberauge: [176, 163, 146], ohr: [152, 139, 123], wange: [176, 163, 146], bart: [200, 188, 171] },
+  muster: { scheitel: { art: "strich", farbe: [84, 72, 61], staerke: .8, freq: 3 }, stirn: { art: "strich", farbe: [96, 83, 71], staerke: .7, freq: 3 }, brust: { art: "strich", farbe: [160, 146, 129], staerke: .65, freq: 2.2 } },
+  schwinge: { hand: { c: [82, 72, 63], saum: [112, 100, 87] }, arm: { c: [84, 74, 64], saum: [170, 156, 138], saumbreit: .16 }, schirm: { c: [84, 73, 63], saum: [204, 191, 170], saumbreit: .24 }, handdecken: { c: [84, 74, 64] }, daumen: { c: [80, 70, 61] }, grosse: { c: [98, 86, 74], saum: [190, 176, 156], saumbreit: .2 }, mittlere: { c: [112, 99, 86], saum: [160, 146, 128], saumbreit: .2 }, kleine: { c: [126, 113, 99] }, unter: { c: [204, 192, 174] } },
+  schwanzfedern: { alle: { c: [88, 77, 67], saum: [118, 105, 91] } },
+  extra(o) { if (o.dx > -1.3 && o.y > 4 && o.oben > .3) o.misch([84, 72, 61], .55 * o.auf(.56, .68, o.rauschen(7)) * o.auf(.2, .4, o.dy)); if (o.x < -.6) o.misch([132, 119, 104], o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x)); },
+  wesen: { ...T.wesen, wippen: .2, lied: "fein", gewichte: { schauen: 7, singen: .8, picken: .3 } } };

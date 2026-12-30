@@ -82,3 +82,12 @@ Das Auge ist eine flache Linse. Die Lider sind echte Form darüber und laufen in
 - `wesen.futter = { art: "nuss" | "zweig" | "korn", r, farbe }`: liegt beim Knabbern zwischen den Händen.
 - Klettern: Der Stamm steht in `H.stamm` und wird mitgezeichnet. Eine Bühne mit eigenem Baum übergibt `stamm` und baut mit `ohnestamm: true`.
 - Wasser: `leben(saat, { nass: true, pegel })` lässt Schwimmer schwimmen. `H.nass` (0 bis 1) macht das Fell dunkler und glänzend.
+
+## Zwergmaus: Halm und Greifschwanz
+
+Beides sind freiwillige Felder, ohne sie ändert sich für keine Art etwas.
+
+- `greifschwanz: { r, oben, unten, ansatz }` auf dem Datenblatt: Der Schwanz steckt nicht im Netz, sondern ist ein eigener glatter Schlauch (`saeuger3d.js`). Er liegt entlang der Schwanzgelenke und windet sich mit `H.greif` um `H.stamm`.
+- `wesen.halm: { r, sitz, hoch, griff }`: Tätigkeit `halm` (sitzen, schnuppern, umschauen, putzen, höher klettern, kopfunter hinab). `L.amHalm()` setzt das Tier ohne Anlauf an den Halm, `L.tu("schnuppern")` und `L.tu("putzen")` wirken auch dort.
+- Zeichnet die Bühne den Halm selbst: `leben(…, { stamm: { x, z, r: 2.7 } })` und `bild(…, { ohnestamm: true })`. Ändert sie `stamm.x` und `.z`, wiegt sich die Maus mit. Der Halm muss senkrecht stehen.
+- Maßstab 0,15 cm je Einheit: Die Bühne verkleinert die Maus entsprechend.
