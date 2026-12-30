@@ -82,3 +82,4 @@ Das Auge ist eine flache Linse. Die Lider sind echte Form darüber und laufen in
 - `wesen.futter = { art: "nuss" | "zweig" | "korn", r, farbe }`: liegt beim Knabbern zwischen den Händen.
 - Klettern: Der Stamm steht in `H.stamm` und wird mitgezeichnet. Eine Bühne mit eigenem Baum übergibt `stamm` und baut mit `ohnestamm: true`.
 - Wasser: `leben(saat, { nass: true, pegel })` lässt Schwimmer schwimmen. `H.nass` (0 bis 1) macht das Fell dunkler und glänzend.
+- Tauchen: `leben(saat, { nass: true, pegel, taucht: true })` lässt Otter, Biber, Nutria, Schermaus und Wasserspitzmaus ab und zu abtauchen, `unten: true` hält sie unter Wasser (Unterwasserteil der Flusslandschaft). `wesen.wasser.tauchtief` ist die Tiefe des Rückens. Ohne diese Angaben bleibt alles wie bisher. Ansehen: `node tauchbild.js ziel.png fischotter biber`.
