@@ -82,6 +82,9 @@ Das Auge ist eine flache Linse. Die Lider sind echte Form darüber und laufen in
 - `wesen.futter = { art: "nuss" | "zweig" | "korn", r, farbe }`: liegt beim Knabbern zwischen den Händen.
 - Klettern: Der Stamm steht in `H.stamm` und wird mitgezeichnet. Eine Bühne mit eigenem Baum übergibt `stamm` und baut mit `ohnestamm: true`.
 - Wasser: `leben(saat, { nass: true, pegel })` lässt Schwimmer schwimmen. `H.nass` (0 bis 1) macht das Fell dunkler und glänzend.
+- Tauchen: `leben(saat, { nass: true, pegel, taucht: true })` lässt Otter, Biber, Nutria, Schermaus und Wasserspitzmaus ab und zu abtauchen, `unten: true` hält sie unter Wasser (Unterwasserteil der Flusslandschaft). `wesen.wasser.tauchtief` ist die Tiefe des Rückens. Ohne diese Angaben bleibt alles wie bisher. Ansehen: `node tauchbild.js ziel.png fischotter biber`.
+- Trinken: `leben(saat, { trinkt: { pegel: -2 } })` lässt Reh, Hirsch, Gämse, Wildschwein, Fuchs, Wolf und Luchs ab und zu ans Wasser gehen (`tu("trinken")`). `pegel` ist der Wasserspiegel gegenüber dem Stand. `H.trinkt` ist `[x, z, Stärke]` oder `null`, dort gehören die Ringe hin. Ansehen: `node trinkbild.js ziel.png reh-w rothirsch`.
+- Startseitenbilder: `node blatt.js [blatt …]` rendert aus den 3D-Modellen Blätter für `bilder/tiere/` (Liste `BLAETTER`), für den Fluss mit 4 bis 8 Bildpunkten je cm. `<art>-tauch` enthält `zug0…` (Schwimmen, `l` cm über dem Anker liegt die Wasserlinie) und `tauchen0…` (Anker in der Körpermitte). `node einbauen.js <id …>` ergänzt einzelne Modelle, ohne die übrigen zu löschen.
 
 ## Zwergmaus: Halm und Greifschwanz
 

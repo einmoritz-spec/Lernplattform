@@ -1,0 +1,11 @@
+/* Vorschau zum Veröffentlichen packen: node packen.js <zielordner> [id …]   ohne ids alle gebackenen Arten in der Reihenfolge unten */
+"use strict";
+const fs = require("fs"), path = require("path"), zlib = require("zlib"), H = __dirname, J = path.join(H, "../../js"), [ziel, ...ids] = process.argv.slice(2);
+if (!ziel) { console.log("node packen.js <zielordner> [id …]"); process.exit(1); }
+const REIHE = ["feuersalamander", "feuersalamander-larve", "feuersalamander-larve-gross", "feuersalamander-jung", "grasfrosch", "grasfrosch~wasser", "grasfrosch-laich", "quappe", "quappe-beine", "jungfrosch", "seefrosch", "bergmolch", "bergmolch-w", "bergmolch-ei", "bergmolch-larve"], NAME = { "feuersalamander-larve-gross": "Feuersalamander, ältere Larve", "grasfrosch~wasser": "Grasfrosch unter Wasser" };
+fs.mkdirSync(path.join(ziel, "daten"), { recursive: true });
+const liste = (ids.length ? ids : REIHE).map(id => { const roh = id.split("~")[0], b = fs.readFileSync(path.join(H, "daten", roh + ".bin")); fs.writeFileSync(path.join(ziel, "daten", roh + ".js"), `(window.LURCH_DATEN=window.LURCH_DATEN||{})[${JSON.stringify(roh)}]="${zlib.gzipSync(b, { level: 9 }).toString("base64")}";\n`); return [id, NAME[id] || JSON.parse(b.subarray(4, 4 + b.readUInt32LE(0))).name]; });
+fs.writeFileSync(path.join(ziel, "daten/liste.js"), `window.LURCH_LISTE=${JSON.stringify(liste)};\n`);
+const JS = ["saeuger3d-knochen.js", "lurch3d-knochen.js", "lurch3d.js", "lurch3d-frosch.js", "lurch3d-leben.js"]; for (const f of JS) fs.copyFileSync(path.join(J, f), path.join(ziel, f)); fs.copyFileSync(path.join(H, "buehne.js"), path.join(ziel, "buehne.js"));
+fs.writeFileSync(path.join(ziel, "index.html"), fs.readFileSync(path.join(H, "vorschau.html"), "utf8").replace("<!doctype html>", "<!DOCTYPE html>").replace("</title>", '</title><meta name="claude:search" content="Vorschau heimischer Lurche als bewegte 3D-Modelle: Feuersalamander mit Larven, Grasfrosch mit Laich und Kaulquappen, Seefrosch und Bergmolch. Tier oben wählen, mit dem Finger drehen, unten Verhalten antippen.">').replaceAll("../../js/", "").replace("<!--skripte-->", '<script src="daten/liste.js"></script>'));
+console.log(liste.map(x => x[1]).join(", "));

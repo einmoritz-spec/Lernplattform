@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fische im Fluss</title><meta name="claude:search" content="Bewegte 3D-Vorschau heimischer Fische und Wassertiere unter Wasser: Bachforelle, Äsche, Elritzen, Groppe, Edelkrebs und Köcherfliegenlarve über Kiesgrund. Man wählt ein Tier, dreht die Ansicht, holt es heran und lässt es schwimmen, schnappen, huschen oder fliehen.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;height:100%;background:#173029;color:#eef3ec;font:16px/1.45 system-ui,sans-serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.l{position:fixed;left:0;right:0;display:flex;gap:6px;padding:12px 14px;overflow-x:auto;scrollbar-width:none}.l::-webkit-scrollbar{display:none}
+#arten{top:env(safe-area-inset-top,0)}#taten{bottom:calc(8px + env(safe-area-inset-bottom,0px));justify-content:center}
+button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:rgba(14,32,27,.62);color:inherit;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#eef3ec;color:#173029}button:focus-visible{outline:3px solid #ffd76a;outline-offset:2px}
+#was{position:fixed;left:18px;bottom:76px;margin:0;max-width:34em;text-shadow:0 1px 6px #0009}#was b{font-size:1.25rem;font-weight:600}#was i{opacity:.8}
+@media(max-width:600px){#was{right:18px;font-size:15px}}
+</style></head><body><canvas id="c"></canvas><nav id="arten" class="l" aria-label="Tier wählen"></nav><p id="was" aria-live="polite"></p><div id="taten" class="l"></div>
+<script src="../../js/wasser3d.js"></script><script src="../../js/wasser3d-arten.js"></script><script src="../../js/wasser3d-leben.js"></script><script src="buehne.js"></script>
+<script>
+const c = document.getElementById("c"), T = { alle: ["Alle zusammen", "", "Die Größen stimmen zueinander. Ziehen dreht die Ansicht, Rad oder zwei Finger holen heran.", []], bachforelle: ["Bachforelle", "32 cm", "Steht mit dem Kopf gegen die Strömung und schnappt nach Treibendem.", [["schnappen", "Schnappen"], ["ziehen", "Weiterschwimmen"], ["fliehen", "Erschrecken"]]], aesche: ["Äsche", "38 cm", "Die große Rückenflosse ist beim Stehen halb angelegt und stellt sich beim Schwimmen auf.", [["schnappen", "Schnappen"], ["ziehen", "Weiterschwimmen"], ["fliehen", "Erschrecken"]]], elritze: ["Elritzen", "bis 9 cm", "Kleiner Schwarm, jede etwas anders gezeichnet.", [["fliehen", "Erschrecken"]]], groppe: ["Groppe", "13 cm", "Liegt auf den Brustflossen und huscht nur in kurzen Sätzen über den Grund.", [["huschen", "Huschen"]]], edelkrebs: ["Edelkrebs", "12 cm", "Läuft auf acht Beinen und flieht rückwärts mit Schwanzschlägen.", [["laufen", "Laufen"], ["drohen", "Scheren heben"], ["fliehen", "Erschrecken"]]], koecherfliege: ["Köcherfliegenlarve", "2,4 cm", "Trägt eine Röhre aus Steinchen und zieht sie ruckweise nach.", [["laufen", "Krabbeln"], ["ruhen", "Ausruhen"]]] };
+let B, art; try { B = Buehne(c); } catch (e) { document.getElementById("was").textContent = "Die Vorschau braucht WebGL 2. Dieser Browser bietet es nicht an."; }
+const knopf = (t, f) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.onclick = f; return b; }, arten = document.getElementById("arten"), taten = document.getElementById("taten");
+function zeige(id) { art = id; B.zeige(id); [...arten.children].forEach(b => b.setAttribute("aria-pressed", b.dataset.id === id)); const [n, g, s, L] = T[id]; const w = document.getElementById("was"); w.replaceChildren(Object.assign(document.createElement("b"), { textContent: n }), g ? " " + g : "", document.createElement("br"), s); taten.replaceChildren(...L.map(([k, t]) => knopf(t, () => B.tu(k)))); history.replaceState(null, "", "#" + id); }
+if (B) {
+  for (const id in T) { const b = knopf(T[id][0], () => zeige(id)); b.dataset.id = id; arten.append(b); }
+  const P = new Map(); let weit = 0; c.onpointerdown = e => { P.set(e.pointerId, e); c.setPointerCapture(e.pointerId); weit = 0; }; c.onpointerup = c.onpointercancel = e => { P.delete(e.pointerId); weit = 0; };
+  const zoom = f => { const k = B.kamera; k.ab0 ||= k.ab; k.ab = Math.min(k.ab0 * 1.6, Math.max(k.ab0 * .35, k.ab * f)); };
+  c.onpointermove = e => { const v = P.get(e.pointerId); if (!v) return; if (P.size === 1) { const k = B.kamera; k.az += (v.clientX - e.clientX) * .3; k.el = Math.min(80, Math.max(-2, k.el + (e.clientY - v.clientY) * .25)); } P.set(e.pointerId, e); if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY); if (weit) zoom(weit / d); weit = d; } };
+  c.onwheel = e => { e.preventDefault(); zoom(Math.exp(e.deltaY * .001)); };
+  zeige(T[location.hash.slice(1)] ? location.hash.slice(1) : "alle"); let alt = 0, q = Math.min(devicePixelRatio, 2), lang = 0;
+  const lauf = t => { requestAnimationFrame(lauf); const dt = Math.min(.1, (t - alt) / 1000); alt = t; if (document.hidden) return; /* langsame Geräte: weniger Bildpunkte */ lang = lang * .95 + dt * .05; if (lang > .034 && q > .75) { q *= .85; lang = .016; } const b = Math.round(innerWidth * q), h = Math.round(innerHeight * q); if (c.width !== b || c.height !== h) { c.width = b; c.height = h; } B.bild(dt); }; requestAnimationFrame(lauf);
+}
+</script></body></html>

@@ -1,0 +1,4 @@
+/* Larve des Bergmolchs: schmaler Kopf, lange Kiemen, heller Leib ohne die hellen Flecken an den Beinansätzen */
+"use strict";
+const B = require("./teile/salamanderlarve.js")(0, {}, .80);
+module.exports = { ...B, name: "Larve des Bergmolchs", zusatz: "Zwei bis vier Monate im Wasser, mit Kiemenbüscheln.", laenge: 3.2, massstab: .22, wesen: { lidlos: 1, tief: .03, gang: { takt: 1.3, schritt: 1.2, hub: .3, welle: .3 }, gewichte: { gehen: 2, schauen: 3, schwimmen: 2.5, ruhen: 1 } }, kiemen: B.kiemen.map(k => ({ ...k, p: k.p.map((q, i) => i ? q.map((x, j) => k.p[0][j] * [1, 1, .84][j] + (x - k.p[0][j]) * 1.15) : [q[0], q[1], q[2] * .84]), farbe: [128, 108, 74], spitze: [140, 74, 56] })), auge: { ...B.auge, m: [3.98, 1.32, .84], r: .20, iris: [186, 150, 74] }, farbe(p, n, z) { const f = B.farbe(p, n, z); return { ...f, c1: f.c1.map((x, i) => x + ([168, 142, 92][i] - x) * .5), c3: [58, 48, 32], f1: -1 }; } };

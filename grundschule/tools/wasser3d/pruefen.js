@@ -1,0 +1,16 @@
+/* Prüftafel: node pruefen.js <ziel.png> [art ...] [--ansicht seite,schraeg,oben,vorn,kopf] [--kachel 900x420] [--saat 11]   (NODE_PATH=$(npm root -g)) */
+"use strict";
+const { chromium } = require("playwright"), path = require("path"), fs = require("fs"), J = path.join(__dirname, "../../js"), a = process.argv.slice(2), opt = (n, d) => { const i = a.indexOf("--" + n); return i < 0 ? d : a.splice(i, 2)[1]; };
+const saat = +opt("saat", 11), an = opt("ansicht", "seite,schraeg,vorn,kopf").split(","), [W, H] = opt("kachel", "900x420").split("x").map(Number), [ziel = "/tmp/wasser.png", ...wahl] = a;
+(async () => {
+  const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }), p = await b.newPage({ viewport: { width: W * Math.min(2, an.length), height: 100 } }); p.on("pageerror", e => console.log("FEHLER", e.message)); p.on("console", m => /Driver/.test(m.text()) || console.log(m.text()));
+  await p.setContent("<body style='margin:0;background:#7f8c86'></body>"); for (const f of ["wasser3d.js", "wasser3d-arten.js", "wasser3d-leben.js"]) if (fs.existsSync(path.join(J, f))) await p.addScriptTag({ content: fs.readFileSync(path.join(J, f), "utf8") });
+  const h = await p.evaluate(([wahl, an, W, H, saat]) => {
+    const { M4, neu, fischhaltung, ARTEN, K, v } = Wasser3D, alle = wahl.length ? wahl : Object.keys(ARTEN), S = Math.min(2, an.length), Z = Math.ceil(an.length / S), c = document.createElement("canvas"); c.width = S * W; c.height = alle.length * Z * H; c.style.display = "block"; document.body.append(c);
+    const g = c.getContext("webgl2", { antialias: true, preserveDrawingBuffer: true }); g.clearColor(.44, .50, .47, 1); g.clear(g.COLOR_BUFFER_BIT | g.DEPTH_BUFFER_BIT); const licht = { sonne: v.e([.3, .85, .42]), sf: [1.25, 1.2, 1.1], himmel: [.40, .44, .44], grund: [.16, .15, .12] };
+    alle.forEach((id, n) => { const F = neu(g, id, saat), A = ARTEN[id], ha = A.haltung ? A.haltung(A.probe) : fischhaltung(A, { phase: 1.2, schlag: .03, brust: [[.1, .25, 0], [.1, .25, 0]], zeit: 2 });
+      an.forEach((q, i) => { const x = i % S * W, y = c.height - (n * Z + Math.floor(i / S) + 1) * H, [az, el, br, zi] = { seite: [0, 4, 1.18, [-.5, .01, 0]], schraeg: [38, 28, 1.1, [-.5, 0, 0]], oben: [0, 88, 1.18, [-.5, 0, 0]], vorn: [80, 10, .62, [-.12, 0, 0]], kopf: [22, 10, .44, [-.14, .0, 0]], links: [180, 4, 1.18, [-.5, .01, 0]], hinten: [-50, 20, 1.1, [-.5, 0, 0]] }[q], r = Math.PI / 180, zz = A.haltung && q !== "kopf" && q !== "vorn" ? v.p(zi, [id === "edelkrebs" ? .22 : .06, 0, 0]) : zi, d = 6, e = v.p(zz, [Math.sin(az * r) * Math.cos(el * r) * d, Math.sin(el * r) * d, Math.cos(az * r) * Math.cos(el * r) * d]); g.viewport(x, y, W, H);
+        const bb = br * (id === "edelkrebs" && q !== "kopf" ? 1.35 : 1), V = M4.mal(M4.linse(2 * Math.atan(bb / 2 * H / W / d), W / H, 1, 12), M4.blick(e, zz)); F.zeichne({ M: M4.aus(A.haltung ? K.eins() : K.eins()), V, auge: e, haltung: ha, licht }); }); });
+    console.log("Fehler", g.getError()); return c.height;
+  }, [wahl, an, W, H, saat]); await p.setViewportSize({ width: W * Math.min(2, an.length), height: h }); await p.screenshot({ path: ziel }); await b.close();
+})();
