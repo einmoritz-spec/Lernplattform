@@ -1,0 +1,267 @@
+{
+ "thema": "musik/musikland-thueringen",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Vier Musiker und ihre Orte in Thüringen",
+   "kurz": "Schütz, Bach, Liszt und Reger ihren Orten zuordnen und unterscheiden, wer dort geboren wurde und wer dort arbeitete.",
+   "s": {
+    "titel": "Vier Musiker und ihre Orte",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Heinrich Schütz** wurde in Köstritz geboren. Als Junge sang er im Chor an einem Hof. Später arbeitete er viele Jahre in Dresden.\n**Johann Sebastian Bach** wurde in Eisenach geboren. Auch Verwandte waren Musiker.\n**Franz Liszt** arbeitete viele Jahre in Weimar. Er gab Klavierstunden.\n**Max Reger** leitete drei Jahre lang das Orchester in Meiningen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wer passt zum Ort? Was geschah dort? Trage ein und kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "Musiker",
+       "hier geboren",
+       "hier gearbeitet"
+      ],
+      [
+       "Bad Köstritz",
+       "Heinrich Schütz",
+       "☒",
+       "☐"
+      ],
+      [
+       "Eisenach",
+       "[Johann Sebastian Bach]",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Meiningen",
+       "[Max Reger]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Weimar",
+       "[Franz Liszt]",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32,0,34,38",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "An jedem Ort gibt es ein Museum oder eine Sammlung. Wohin fährt das Kind?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Mila: „Ich habe Klavierstunden. Wer gab früher welche?“",
+       "[Weimar]"
+      ],
+      [
+       "Emil: „Ich singe im Chor. Welcher Junge tat das auch?“",
+       "[Bad Köstritz]"
+      ],
+      [
+       "Ida: „Meine Verwandten sind Musiker. Bei wem war das so?“",
+       "[Eisenach]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,40",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zu welcher Stadt passt Schütz besser? Finde Gründe.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Für Dresden:",
+       "[Dort arbeitete er viele Jahre.]"
+      ],
+      [
+       "Für Bad Köstritz:",
+       "[Dort wurde er geboren.]"
+      ],
+      [
+       "Ich meine:",
+       "[Zum Beispiel: Er gehört zu beiden Städten.]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "42,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Der Sängerkrieg auf der Wartburg: Ist das wirklich passiert?",
+   "kurz": "Beim Sängerkrieg Sage und gesichertes Wissen trennen, ein Schild berichtigen und Beweise nach ihrem Wert beurteilen.",
+   "s": {
+    "titel": "Der Sängerkrieg auf der Wartburg",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "Im Mittelalter herrschte Landgraf Hermann über Thüringen. Er baute die Wartburg bei Eisenach aus. Zu seinem Kreis gehörten berühmte Dichter. Sie sangen ihre Gedichte vor. Einer von ihnen war Walther von der Vogelweide.\nEine alte Dichtung erzählt: An Hermanns Hof traten Sänger gegeneinander an. Das ist die Sage vom **Sängerkrieg**. Ob es ihn wirklich gab, ist ungewiss.\nIm Jahr 1845 erzählte Richard Wagner die Sage in einer Oper.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was wissen wir sicher? Was erzählt nur die Sage? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "sicher",
+       "nur Sage"
+      ],
+      [
+       "Hermann baute die Wartburg aus.",
+       "☒",
+       "☐"
+      ],
+      [
+       "An Hermanns Hof gab es einen Wettstreit der Sänger.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Walther gehörte zu Hermanns Kreis.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "In Wagners Oper kommt der Sängerkrieg vor.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8.5,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,26,28",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein Schild sagt: „Hier war der Sängerkrieg.“ Schreibe es so, dass es stimmt.",
+     "loesung": "Zum Beispiel: Eine Sage erzählt, dass hier der Sängerkrieg war. Ob es ihn wirklich gab, ist ungewiss.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gab es den Sängerkrieg? Stell dir vor, jemand findet diese drei Dinge. Welches hilft am meisten? Warum helfen die anderen weniger?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "**A** ein Bild vom Sängerkrieg, 600 Jahre später gemalt",
+       "**B** das Tagebuch von einem Gast an Hermanns Hof",
+       "**C** ein Zettel von Wagner zu seiner Oper"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "B hilft am meisten. Der Gast war damals an Hermanns Hof. Er konnte einen Wettstreit selbst sehen. Der Maler und Wagner lebten viel später.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

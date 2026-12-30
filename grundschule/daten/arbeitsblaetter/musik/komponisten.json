@@ -1,0 +1,237 @@
+{
+ "thema": "musik/komponisten",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Clara und Fanny: zwei Komponistinnen",
+   "kurz": "Ohne Musik lösbar: über Clara Schumann und Fanny Hensel lesen, Hindernisse finden und eine falsche Behauptung widerlegen.",
+   "s": {
+    "titel": "Clara und Fanny komponieren",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Clara Schumann** (1819 bis 1896) war eine berühmte Pianistin: Sie spielte Klavier in Konzerten. Sie schrieb auch eigene Musik. Ihr Mann Robert war Komponist. Ihr Klavierspiel störte ihn beim Komponieren, also musste sie sich einschränken. Nach ihrem Tod wurde sie als Komponistin bald vergessen.\n**Fanny Hensel** war auch Pianistin und Komponistin. Ihr Vater verbot ihr, Musik zum Beruf zu machen. Vater und Bruder wollten nicht, dass sie ihre Stücke veröffentlicht. Im Haus der Familie führte sie eigene Musik auf.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Zu wem passt der Satz? Kreuze an. Manchmal passt er zu beiden.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Clara",
+       "Fanny"
+      ],
+      [
+       "Sie spielte eigene Musik im Haus der Familie.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Ihr Mann komponierte auch.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Sie spielte Klavier und komponierte.",
+       "☐[x]",
+       "☐[x]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,28,28",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wer machte es den beiden schwer? Schreibe auch, warum.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Clara",
+       "[Ihr Mann Robert. Ihr Klavierspiel störte ihn beim Komponieren.]"
+      ],
+      [
+       "Fanny",
+       "[Vater und Bruder. Sie wollten nicht, dass sie ihre Stücke veröffentlicht.]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 15,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Tom sagt: „Früher gab es keine Komponistinnen.“ Was antwortest du ihm? Erkläre auch, warum er das glaubt.",
+     "loesung": "Doch, zum Beispiel Clara und Fanny. Clara wurde vergessen. Fanny sollte ihre Stücke nicht veröffentlichen. Darum kennt Tom sie nicht.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Unsere Hymne: Wer schrieb die Musik, wer den Text?",
+   "kurz": "Ohne Aufnahme lösbar: Urheber der Nationalhymne zuordnen, am Zeitstrahl rechnen und eine Behauptung widerlegen.",
+   "s": {
+    "titel": "Unsere Hymne: Wer schrieb was?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**1797** erklang in Wien ein Lied für Kaiser Franz: „Gott erhalte Franz, den Kaiser“. Joseph Haydn hatte dafür ein Gedicht von Leopold Haschka vertont.\n**1809** starb Haydn.\n**1841** schrieb Hoffmann von Fallersleben auf der Insel Helgoland einen neuen Text: „Das Lied der Deutschen“. Man singt ihn zu Haydns Melodie.\nHeute ist die dritte Strophe dieses Liedes unsere **Nationalhymne**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Kaiserlied",
+       "Lied der Deutschen"
+      ],
+      [
+       "Jahr",
+       "[1797]",
+       "[1841]"
+      ],
+      [
+       "Textdichter",
+       "[Leopold Haschka]",
+       "[Hoffmann von Fallersleben]"
+      ],
+      [
+       "Komponist",
+       "[Joseph Haydn]",
+       "[Joseph Haydn]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "48,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zeichne drei Pfeile an den Zeitstrahl: **M** für die Melodie, **H** für Haydns Tod, **T** für den neuen Text. Rechne danach.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDI0NScgd2lkdGg9JzE3NzAnIGhlaWdodD0nMjQ1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PGxpbmUgeDE9JzMwJyB5MT0nMTUwJyB4Mj0nMTc0NScgeTI9JzE1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE3NDUnIHkxPScxNTAnIHgyPScxNzIwJyB5Mj0nMTM2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48bGluZSB4MT0nMTc0NScgeTE9JzE1MCcgeDI9JzE3MjAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSc2MCcgeTE9JzEyMCcgeDI9JzYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nODcuNScgeTE9JzEzNicgeDI9Jzg3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTUnIHkxPScxMzYnIHgyPScxMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDIuNScgeTE9JzEzNicgeDI9JzE0Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcwJyB5MT0nMTM2JyB4Mj0nMTcwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTk3LjUnIHkxPScxMzYnIHgyPScxOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzIyNScgeTE9JzEzNicgeDI9JzIyNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzI1Mi41JyB5MT0nMTM2JyB4Mj0nMjUyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScyODAnIHkxPScxMzYnIHgyPScyODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSczMDcuNScgeTE9JzEzNicgeDI9JzMwNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMzM1JyB5MT0nMTIwJyB4Mj0nMzM1JyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMzYyLjUnIHkxPScxMzYnIHgyPSczNjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEzNicgeDI9JzM5MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzQxNy41JyB5MT0nMTM2JyB4Mj0nNDE3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NDUnIHkxPScxMzYnIHgyPSc0NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NzIuNScgeTE9JzEzNicgeDI9JzQ3Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTAwJyB5MT0nMTM2JyB4Mj0nNTAwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTI3LjUnIHkxPScxMzYnIHgyPSc1MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU1NScgeTE9JzEzNicgeDI9JzU1NScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU4Mi41JyB5MT0nMTM2JyB4Mj0nNTgyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc2MTAnIHkxPScxMjAnIHgyPSc2MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjxsaW5lIHgxPSc2MzcuNScgeTE9JzEzNicgeDI9JzYzNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjY1JyB5MT0nMTM2JyB4Mj0nNjY1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjkyLjUnIHkxPScxMzYnIHgyPSc2OTIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzcyMCcgeTE9JzEzNicgeDI9JzcyMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzc0Ny41JyB5MT0nMTM2JyB4Mj0nNzQ3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc3NzUnIHkxPScxMzYnIHgyPSc3NzUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc4MDIuNScgeTE9JzEzNicgeDI9JzgwMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODMwJyB5MT0nMTM2JyB4Mj0nODMwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODU3LjUnIHkxPScxMzYnIHgyPSc4NTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzg4NScgeTE9JzEyMCcgeDI9Jzg4NScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzkxMi41JyB5MT0nMTM2JyB4Mj0nOTEyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NDAnIHkxPScxMzYnIHgyPSc5NDAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NjcuNScgeTE9JzEzNicgeDI9Jzk2Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nOTk1JyB5MT0nMTM2JyB4Mj0nOTk1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTAyMi41JyB5MT0nMTM2JyB4Mj0nMTAyMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTA1MCcgeTE9JzEzNicgeDI9JzEwNTAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMDc3LjUnIHkxPScxMzYnIHgyPScxMDc3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTA1JyB5MT0nMTM2JyB4Mj0nMTEwNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExMzIuNScgeTE9JzEzNicgeDI9JzExMzIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExNjAnIHkxPScxMjAnIHgyPScxMTYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMTE4Ny41JyB5MT0nMTM2JyB4Mj0nMTE4Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTIxNScgeTE9JzEzNicgeDI9JzEyMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjQyLjUnIHkxPScxMzYnIHgyPScxMjQyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjcwJyB5MT0nMTM2JyB4Mj0nMTI3MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEyOTcuNScgeTE9JzEzNicgeDI9JzEyOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEzMjUnIHkxPScxMzYnIHgyPScxMzI1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM1Mi41JyB5MT0nMTM2JyB4Mj0nMTM1Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM4MCcgeTE9JzEzNicgeDI9JzEzODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDA3LjUnIHkxPScxMzYnIHgyPScxNDA3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDM1JyB5MT0nMTIwJyB4Mj0nMTQzNScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE0NjIuNScgeTE9JzEzNicgeDI9JzE0NjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE0OTAnIHkxPScxMzYnIHgyPScxNDkwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTUxNy41JyB5MT0nMTM2JyB4Mj0nMTUxNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTU0NScgeTE9JzEzNicgeDI9JzE1NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNTcyLjUnIHkxPScxMzYnIHgyPScxNTcyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNjAwJyB5MT0nMTM2JyB4Mj0nMTYwMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2MjcuNScgeTE9JzEzNicgeDI9JzE2MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2NTUnIHkxPScxMzYnIHgyPScxNjU1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTY4Mi41JyB5MT0nMTM2JyB4Mj0nMTY4Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcxMCcgeTE9JzEyMCcgeDI9JzE3MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjx0ZXh0IHg9JzYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTc5MDwvdGV4dD48dGV4dCB4PSczMzUnIHk9JzIyOCcgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xODAwPC90ZXh0Pjx0ZXh0IHg9JzYxMCcgeT0nMjI4JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE4MTA8L3RleHQ+PHRleHQgeD0nODg1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgyMDwvdGV4dD48dGV4dCB4PScxMTYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgzMDwvdGV4dD48dGV4dCB4PScxNDM1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg0MDwvdGV4dD48dGV4dCB4PScxNzEwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg1MDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.1384,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDI0NScgd2lkdGg9JzE3NzAnIGhlaWdodD0nMjQ1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PGxpbmUgeDE9JzMwJyB5MT0nMTUwJyB4Mj0nMTc0NScgeTI9JzE1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE3NDUnIHkxPScxNTAnIHgyPScxNzIwJyB5Mj0nMTM2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48bGluZSB4MT0nMTc0NScgeTE9JzE1MCcgeDI9JzE3MjAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSc2MCcgeTE9JzEyMCcgeDI9JzYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nODcuNScgeTE9JzEzNicgeDI9Jzg3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTUnIHkxPScxMzYnIHgyPScxMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDIuNScgeTE9JzEzNicgeDI9JzE0Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcwJyB5MT0nMTM2JyB4Mj0nMTcwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTk3LjUnIHkxPScxMzYnIHgyPScxOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzIyNScgeTE9JzEzNicgeDI9JzIyNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzI1Mi41JyB5MT0nMTM2JyB4Mj0nMjUyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScyODAnIHkxPScxMzYnIHgyPScyODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSczMDcuNScgeTE9JzEzNicgeDI9JzMwNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMzM1JyB5MT0nMTIwJyB4Mj0nMzM1JyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMzYyLjUnIHkxPScxMzYnIHgyPSczNjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEzNicgeDI9JzM5MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzQxNy41JyB5MT0nMTM2JyB4Mj0nNDE3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NDUnIHkxPScxMzYnIHgyPSc0NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NzIuNScgeTE9JzEzNicgeDI9JzQ3Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTAwJyB5MT0nMTM2JyB4Mj0nNTAwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTI3LjUnIHkxPScxMzYnIHgyPSc1MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU1NScgeTE9JzEzNicgeDI9JzU1NScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU4Mi41JyB5MT0nMTM2JyB4Mj0nNTgyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc2MTAnIHkxPScxMjAnIHgyPSc2MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjxsaW5lIHgxPSc2MzcuNScgeTE9JzEzNicgeDI9JzYzNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjY1JyB5MT0nMTM2JyB4Mj0nNjY1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjkyLjUnIHkxPScxMzYnIHgyPSc2OTIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzcyMCcgeTE9JzEzNicgeDI9JzcyMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzc0Ny41JyB5MT0nMTM2JyB4Mj0nNzQ3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc3NzUnIHkxPScxMzYnIHgyPSc3NzUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc4MDIuNScgeTE9JzEzNicgeDI9JzgwMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODMwJyB5MT0nMTM2JyB4Mj0nODMwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODU3LjUnIHkxPScxMzYnIHgyPSc4NTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzg4NScgeTE9JzEyMCcgeDI9Jzg4NScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzkxMi41JyB5MT0nMTM2JyB4Mj0nOTEyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NDAnIHkxPScxMzYnIHgyPSc5NDAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NjcuNScgeTE9JzEzNicgeDI9Jzk2Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nOTk1JyB5MT0nMTM2JyB4Mj0nOTk1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTAyMi41JyB5MT0nMTM2JyB4Mj0nMTAyMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTA1MCcgeTE9JzEzNicgeDI9JzEwNTAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMDc3LjUnIHkxPScxMzYnIHgyPScxMDc3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTA1JyB5MT0nMTM2JyB4Mj0nMTEwNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExMzIuNScgeTE9JzEzNicgeDI9JzExMzIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExNjAnIHkxPScxMjAnIHgyPScxMTYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMTE4Ny41JyB5MT0nMTM2JyB4Mj0nMTE4Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTIxNScgeTE9JzEzNicgeDI9JzEyMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjQyLjUnIHkxPScxMzYnIHgyPScxMjQyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjcwJyB5MT0nMTM2JyB4Mj0nMTI3MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEyOTcuNScgeTE9JzEzNicgeDI9JzEyOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEzMjUnIHkxPScxMzYnIHgyPScxMzI1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM1Mi41JyB5MT0nMTM2JyB4Mj0nMTM1Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM4MCcgeTE9JzEzNicgeDI9JzEzODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDA3LjUnIHkxPScxMzYnIHgyPScxNDA3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDM1JyB5MT0nMTIwJyB4Mj0nMTQzNScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE0NjIuNScgeTE9JzEzNicgeDI9JzE0NjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE0OTAnIHkxPScxMzYnIHgyPScxNDkwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTUxNy41JyB5MT0nMTM2JyB4Mj0nMTUxNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTU0NScgeTE9JzEzNicgeDI9JzE1NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNTcyLjUnIHkxPScxMzYnIHgyPScxNTcyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNjAwJyB5MT0nMTM2JyB4Mj0nMTYwMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2MjcuNScgeTE9JzEzNicgeDI9JzE2MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2NTUnIHkxPScxMzYnIHgyPScxNjU1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTY4Mi41JyB5MT0nMTM2JyB4Mj0nMTY4Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcxMCcgeTE9JzEyMCcgeDI9JzE3MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjx0ZXh0IHg9JzYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTc5MDwvdGV4dD48dGV4dCB4PSczMzUnIHk9JzIyOCcgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xODAwPC90ZXh0Pjx0ZXh0IHg9JzYxMCcgeT0nMjI4JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE4MTA8L3RleHQ+PHRleHQgeD0nODg1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgyMDwvdGV4dD48dGV4dCB4PScxMTYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgzMDwvdGV4dD48dGV4dCB4PScxNDM1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg0MDwvdGV4dD48dGV4dCB4PScxNzEwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg1MDwvdGV4dD48bGluZSB4MT0nMjUyLjUnIHkxPSc3MCcgeDI9JzI1Mi41JyB5Mj0nMTQ4JyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PScyNTIuNScgeT0nNTYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+TTwvdGV4dD48bGluZSB4MT0nNTgyLjUnIHkxPSc3MCcgeDI9JzU4Mi41JyB5Mj0nMTQ4JyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PSc1ODIuNScgeT0nNTYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+SDwvdGV4dD48bGluZSB4MT0nMTQ2Mi41JyB5MT0nNzAnIHgyPScxNDYyLjUnIHkyPScxNDgnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nNycvPjx0ZXh0IHg9JzE0NjIuNScgeT0nNTYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+VDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1384
+      }
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Wie viele Jahre liegen zwischen der Melodie und dem neuen Text?",
+       "[44 Jahre]"
+      ],
+      [
+       "Wie viele Jahre war Haydn 1841 schon tot?",
+       "[32 Jahre]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "140,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „Haydn und Hoffmann haben unsere Hymne zusammen geschrieben.“ Antworte ihm und begründe mit Jahreszahlen.",
+     "loesung": "Das kann nicht sein. Haydn starb 1809. Den Text schrieb Hoffmann erst 1841, also 32 Jahre später. Haydn hat ihn nie gelesen. Seine Melodie war für ein anderes Lied.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
