@@ -26,7 +26,7 @@ const sonne = v.e([.28, 1, .36]), licht = { sonne, sf: [1.45, 1.42, 1.25], himme
 const bach = { bachforelle: { m: .45, z: [.0, .095, 0], ab: .56, az: 190, el: 5 }, aesche: { m: .5, z: [.0, .125, 0], ab: .68, az: 172, el: 5 }, elritze: { m: .28, z: [0, .10, 0], ab: .46, az: 184, el: 6 }, groppe: { m: .16, z: [.012, .016, .01], ab: .21, az: 152, el: 20 }, edelkrebs: { m: .16, z: [0, .012, .0], ab: .30, az: 28, el: 24 }, koecherfliege: { m: .030, z: [0, .003, 0], ab: .050, az: 24, el: 22 }, alle: { m: .52, z: [0, .135, 0], ab: 1.06, az: 180, el: 5 } };
 let art = "alle", M, zeit = 0, T = [], kam = {}, erd = boden;
 function zeige(id) {
-  for (const t of T) t.b.weg(); nach = [0, 0, 0]; art = id; M = bach[id]; kam = { az: M.az, el: M.el, ab: M.ab }; streue(M.m, id === "alle" ? .2 : .75); const k = M.m, saat = 3, neu = (id, t) => ({ t, b: W.neu(g, id, id === "groppe" ? 11 : t.S.t * 3.1 % 40) });
+  for (const t of T) t.b.weg(); nach = [0, 0, 0]; art = id; M = bach[id]; kam = { az: M.az, el: M.el, ab: M.ab }; streue(M.m, id === "alle" ? .2 : .75); const k = M.m, saat = 3, neu = (id, t) => ({ t, b: W.neu(g, id, id === "groppe" ? 11 : t.S.t * 3.1 % 40, art === "alle" || id === "elritze" ? 400 : 9999) });
   /* die Tiere gehen auf den Spitzen der Kiesel */ erd = (x, z) => boden(x, z) + k * .008; const r = { x: [-.42 * k, .42 * k], y: [.05, .34], z: [-.22 * k, .16 * k] }, uhr = () => zeit, l = { boden: erd, saat }; T = [];
   if (id === "bachforelle") T.push(neu(id, W.leben(id, { ...l, raum: r, platz: [-.02, 0, 0] })));
   if (id === "aesche") T.push(neu(id, W.leben(id, { ...l, raum: r, platz: [0, 0, 0] })));

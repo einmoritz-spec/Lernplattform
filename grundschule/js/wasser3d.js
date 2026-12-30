@@ -1,6 +1,7 @@
 /* Tiere unter Wasser in 3D, live gerechnet mit WebGL 2: Netz mit Knochen, Muster im Shader, ohne Bilddateien.
      Wasser3D.neu(gl, id)  → { art, laenge, zeichne(L), schatten(L), weg() }   Datenblätter: wasser3d-arten.js, Bewegung: wasser3d-leben.js
    Raum: Maul bzw. Stirn bei x = 0, Körper nach -x, oben +y, rechte Seite +z, Gesamtlänge = 1. t läuft von 0 (Maul) bis 1 (Ende der Schwanzflosse).
+   neu(gl, id, saat, px) nimmt ein leichteres Netz und einen sparsamen Shader, wenn das Tier klein im Bild ist; lade(gl, [[id, px]]) bereitet alles im Hintergrund vor.
    L: { M Lage als 4x4, V Blick mal Linse, auge, haltung: {k Knochen, falt Flossenwinkel, zeit, atem}, licht, wasser } */
 globalThis.Wasser3D = (() => {
 "use strict";
@@ -23,7 +24,7 @@ function kurve(P, k) {
 /* Weicher Zug durch Punkte beliebiger Dimension, u von 0 bis 1 */
 function zug(P, u) { const n = P.length - 1, x = kl(u) * n, i = min(n - 1, floor(x)), f = x - i, g = j => P[kl(j, 0, n)]; return P[0].map((_, k) => { const a = g(i - 1)[k], b = g(i)[k], c = g(i + 1)[k], d = g(i + 2)[k]; return n < 2 ? mi(b, c, f) : .5 * (2 * b + (c - a) * f + (2 * a - 5 * b + 4 * c - d) * f * f + (3 * b - a - 3 * c + d) * f * f * f); }); }
 /* Eckpunkt: Ort 3, Normale 3, Muster 4 (a, b, Stoff, Strahl), Farbe 3, Knochen 3 (a, b, Anteil b), Flosse 4 (Weg vom Ansatz 3, Nummer) */
-const B = 20;
+const B = 20; /* Feinheit des Netzes, siehe stufe() */ let FEIN = 1; const teil = (n, min_, gerade) => FEIN >= 1 ? n : gerade ? 2 * max(min_ / 2, Math.round(n * FEIN / 2)) : max(min_, Math.round(n * FEIN));
 class Netz {
   constructor() { this.V = []; this.fest = []; this.zart = []; }
   get n() { return this.V.length / B; }
@@ -32,11 +33,11 @@ class Netz {
   /* Normalen eines Gitters aus seinen Nachbarn; rund: Naht in U-Richtung schließen */
   normalen(i0, N, U, rund, aussen) { const V = this.V, P = (i, j) => { const o = (i0 + i * (U + 1) + j) * B; return [V[o], V[o + 1], V[o + 2]]; }; for (let i = 0; i <= N; i++) for (let j = 0; j <= U; j++) { const a = P(max(0, i - 1), j), b = P(min(N, i + 1), j), c = P(i, j > 0 ? j - 1 : rund ? U - 1 : 0), d = P(i, j < U ? j + 1 : rund ? 1 : U), n = v.e(v.k(v.m(b, a), v.m(d, c))), p = P(i, j), o = (i0 + i * (U + 1) + j) * B, r = aussen ? sign(v.d(n, aussen(p, i / N, j / U))) || 1 : 1; V[o + 3] = n[0] * r; V[o + 4] = n[1] * r; V[o + 5] = n[2] * r; } }
   /* Körper um eine Achse: ringe [x, y, z, ry, rz, (Kante)], quer zur x-Richtung des Knochens. m(u, w) liefert Muster */
-  rohr(R, { N = 16, U = 14, stoff, farbe, k, muster, kappe = 1, form }) {
+  rohr(R, { N = 16, U = 14, stoff, farbe, k, muster, kappe = 1, form }) { N = min(N, teil(N, 6)); U = min(U, teil(U, 6));
     const F = Array.isArray(farbe) ? () => farbe : farbe, KN = typeof k === "function" ? k : () => [k, k, 0], i0 = this.gitter(N, U, (u, w) => { const r = zug(R, u), a = w * 2 * PI, e = r[5] ?? 1, zu = kappe ? sqrt(max(0, 1 - pow(max(0, 1 - u * 14), 2))) * sqrt(max(0, 1 - pow(max(0, 1 - (1 - u) * 14), 2))) : 1; let s = sin(a), c = cos(a); s = sign(s) * pow(abs(s), e); c = sign(c) * pow(abs(c), e); let p = [r[0], r[1] + s * r[3] * zu, r[2] + c * r[4] * zu]; if (form) p = form(p, u, a); return [p, [0, 1, 0], [u, a, stoff, muster || 0], F(u, a), KN(u)]; });
     this.normalen(i0, N, U, true, (p, u) => { const r = zug(R, u); return [u < .04 ? r[0] - zug(R, .1)[0] : u > .96 ? r[0] - zug(R, .9)[0] : 0, p[1] - r[1], p[2] - r[2]]; }); return i0;
   }
-  kugel(m, r, { N = 16, U = 20, stoff, farbe, k, achse = [0, 0, 1], muster = 0 }) { const z = v.e(achse), x = v.e(v.k(abs(z[1]) > .9 ? [1, 0, 0] : [0, 1, 0], z)), y = v.k(z, x), rr = Array.isArray(r) ? r : [r, r, r]; this.gitter(N, U, (u, w) => { const a = u * PI, b = w * 2 * PI, l = [sin(a) * cos(b), sin(a) * sin(b), cos(a)], h = (q) => [0, 1, 2].map(i => x[i] * q[0] + y[i] * q[1] + z[i] * q[2]); return [v.p(m, h(l.map((c, i) => c * rr[i]))), v.e(h(l.map((c, i) => c / rr[i]))), [l[0], l[1], stoff, muster], farbe, [k, k, 0]]; }); }
+  kugel(m, r, { N = 16, U = 20, stoff, farbe, k, achse = [0, 0, 1], muster = 0 }) { N = min(N, teil(N, 6)); U = min(U, teil(U, 8)); const z = v.e(achse), x = v.e(v.k(abs(z[1]) > .9 ? [1, 0, 0] : [0, 1, 0], z)), y = v.k(z, x), rr = Array.isArray(r) ? r : [r, r, r]; this.gitter(N, U, (u, w) => { const a = u * PI, b = w * 2 * PI, l = [sin(a) * cos(b), sin(a) * sin(b), cos(a)], h = (q) => [0, 1, 2].map(i => x[i] * q[0] + y[i] * q[1] + z[i] * q[2]); return [v.p(m, h(l.map((c, i) => c * rr[i]))), v.e(h(l.map((c, i) => c / rr[i]))), [l[0], l[1], stoff, muster], farbe, [k, k, 0]]; }); }
 }
 /* ---------- Fische ---------- */
 const WIRBEL = 26, ruhe = i => i / (WIRBEL - 1), F_KIEFER = WIRBEL, F_PAAR = WIRBEL + 1;
@@ -53,7 +54,7 @@ function haut(A) {
     return [x, y, z]; } };
 }
 function fisch(A, N) {
-  const H = haut(A), NT = A.ringe || 150, U = 88, ml = A.maul[0], t = u => H.t1 * mi(u, u * u, .62);
+  const H = haut(A), NT = teil(A.ringe || 150, 36), U = teil(88, 24, true), ml = A.maul[0], t = u => H.t1 * mi(u, u * u, .62);
   /* Bogenlänge vom Rücken aus, damit Schuppen und Tupfen überall gleich groß sind */
   const bogen = []; for (let i = 0; i <= NT; i++) { const L = [0]; let p = H.punkt(t(i / NT), PI / 2); for (let j = 1; j <= U / 2; j++) { const q = H.punkt(t(i / NT), PI / 2 - j / U * 2 * PI); L.push(L[j - 1] + hypot(q[1] - p[1], q[2] - p[2])); p = q; } bogen.push(L); }
   const i0 = N.gitter(NT, U, (u, w, i, j) => { const T = t(u), a = PI / 2 + w * 2 * PI, p = H.punkt(T, a), s = sin(a), jj = min(j, U - j), unten = T < ml * 1.6 && p[1] < H.maul(min(T, ml)) ? (1 - gl_(ml * .7, ml * 1.6, T)) : 0, [k, k2, g] = wirbel(T);
@@ -64,7 +65,7 @@ function fisch(A, N) {
 }
 /* Flosse: Ansatz und Rand als Linien [t, y], Strahlen dazwischen. paar: [Ansatz seitlich, Spreizung, Neigung] hat eigene Knochen */
 function flosse(A, N, F, nr, s) {
-  const st = F.strahlen || 0, n = kl(st * 3, 12, 66), m = F.fein || 14, c0 = F.farbe[0], c1 = F.farbe[1], dick = F.fett ? .004 : 0;
+  const st = F.strahlen || 0, n = min(kl(st * 3, 12, 66), teil(66, 12)), m = teil(F.fein || 14, 5), c0 = F.farbe[0], c1 = F.farbe[1], dick = F.fett ? .004 : 0;
   const punkt = (u, w) => { const a = zug(F.basis, u), b = zug(F.rand, u), l = F.bogen ? F.bogen * sin(w * PI) : 0, x = -mi(a[0], b[0], w), y = mi(a[1], b[1], w) + l; return { p: [x, y], a, l: hypot(b[0] - a[0], b[1] - a[1]) * w }; };
   for (const seite of dick ? [1, -1] : [1]) N.gitter(n, m, (u, w) => {
     const q = punkt(u, w), bt = kl(q.a[0]), f = [0, 1, 2].map(i => mi(c0[i], c1[i], pow(w, .8)) / 255), art = 1 + (F.muster || 0) * .1 + (F.stachel ? .01 : 0) + (F.basis.length > 4 ? .02 : 0); let p, k, e;
@@ -79,7 +80,7 @@ function fischhaltung(A, h) {
   const k = [], L = 1 / (WIRBEL - 1), P = [], W = [], stelle = s => h.schlag * huelle(s) * sin(2 * PI * s / (h.welle || .85) - h.phase); let x = 0, y = 0, z = 0, i;
   for (i = 0; i < WIRBEL; i++) { const s = ruhe(i), e = .01, st = gl_(.16, .5, s), dz = (stelle(s + e) - stelle(s - e)) / (2 * e), gier = Math.atan(dz) + (h.bogen || 0) * (s - .3) * st * 1.6, nick = (h.heben || 0) * gl_(.35, 1, s) * (s - .3); W.push([gier, nick]); if (i) { const g = (W[i - 1][0] + gier) / 2, q = (W[i - 1][1] + nick) / 2; x -= L * cos(g) * cos(q); y += L * sin(q); z += L * sin(g) * cos(q); } P.push([x, y, z]); }
   /* Dreh- und Angelpunkt bei einem Drittel der Länge */ const a = 9, o = [P[a][0] + ruhe(a), P[a][1], P[a][2] - stelle(ruhe(a))];
-  for (i = 0; i < WIRBEL; i++) k.push(K.mal(K.ort(P[i][0] - o[0], P[i][1] - o[1], P[i][2] - o[2]), K.y(W[i][0]), K.z(-W[i][1]), K.ort(ruhe(i), 0, 0)));
+  for (i = 0; i < WIRBEL; i++) { /* Ort · Dreh y · Dreh z · Ort, ausmultipliziert */ const c = cos(W[i][0]), s = sin(W[i][0]), cn = cos(W[i][1]), sn = sin(W[i][1]), r = ruhe(i); k.push([c * cn, c * sn, s, P[i][0] - o[0] + r * c * cn, -sn, cn, 0, P[i][1] - o[1] - r * sn, -s * cn, -s * sn, c, P[i][2] - o[2] - r * s * cn]); }
   const H = haut(A), [ml, , y1] = A.maul; k.push(K.mal(k[1], K.ort(-ml, y1, 0), K.z(-(h.maul || 0)), K.ort(ml, -y1, 0)));
   for (const F of A.flossen) if (F.paar) { const nr = F_PAAR + (F.knochen || 0) * 2, pa = F.paar[3] || F.basis[0], st = (F.knochen ? h.bauch : h.brust) || [[0, 0, 0], [0, 0, 0]]; [1, -1].forEach((s, j) => { const w = st[j] || st[0], b = k[kl(Math.round(pa[0] * (WIRBEL - 1)), 0, WIRBEL - 1)]; k[nr + j] = K.mal(b, K.ort(-pa[0], pa[1], s * F.paar[0]), K.y(s * (F.paar[1] + w[1])), K.z(w[0]), K.x(s * ((F.paar[2] || 0) + w[2]))); }); }
   for (i = 0; i < F_PAAR + 4; i++) k[i] ||= K.eins();
@@ -170,24 +171,46 @@ else{c=vF;rau=.5;}
   vec3 um=umgebung(R)*ao;vec3 gl=um*mix(vec3(spek),vec3(1.),fr*.55)*(1.-rau*.8)+so*D*mix(spek,1.,fr)*max(nl,0.)*.30;
   silber*=smoothstep(.0,.16,dot(c,vec3(.33)));if(silber>0.){vec3 ti=mix(vec3(1.),normalize(c+.02)*1.7,.55);li=mix(li,(um*1.05+so*max(nl,0.)*.32+him*.25)*ti*.72,clamp(silber,0.,.92));gl+=so*pow(nh,26.)*silber*.35;}
   vec3 ou=dunst(li+gl,vP);if(st>=1.&&st<1.9)al=clamp(al+fr*.25,0.,1.);o=vec4(ton(ou),1.)*(al*uAlpha);}`;
-const programme = new WeakMap();
+const programme = new WeakMap(), QUELLE = () => FS().replace("uniform int uMuster;", "uniform int uMuster;uniform vec3 uMassV;");
+/* Sparsamer Shader für kleine Tiere: weniger Rauschen, weicher Schatten aus einer Probe, kein eigenes Lichtnetz */
+const sparsam = q => { const r = (a, b) => { if (!q.includes(a)) throw Error("Wasser3D: sparsam " + a); q = q.replaceAll(a, b); }; r("for(int i=0;i<5;i++)", "for(int i=0;i<3;i++)"); r("for(int n=0;n<4;n++)", "for(int n=0;n<2;n++)"); r("c/4.,1.4", "c/2.,1.4"); r("for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)s+=texture(uSchat,vec3(S.xy+vec2(x,y)*.0014,S.z-b));return s/9.;", "return texture(uSchat,vec3(S.xy,S.z-b));"); return q; };
+/* Übersetzen in zwei Schritten: anstoßen und erst abfragen, wenn der Treiber fertig ist. Abfragen davor hielte die Seite an */
+function anstoss(gl, vs, fs) { const p = gl.createProgram(), S = [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]].map(([a, q]) => { const s = gl.createShader(a); gl.shaderSource(s, q); gl.compileShader(s); gl.attachShader(p, s); return s; }); gl.linkProgram(p); const o = {}; return { p, S, u: n => o[n] === undefined ? o[n] = gl.getUniformLocation(p, n) : o[n] }; }
+function pruefe(gl, P) { if (!P.ok) { if (!gl.getProgramParameter(P.p, gl.LINK_STATUS)) throw Error("Wasser3D: " + (P.S.map(s => gl.getShaderInfoLog(s)).join(" ") || gl.getProgramInfoLog(P.p))); P.ok = 1; } return P; }
 function programm(gl) {
-  let E = programme.get(gl); if (E) return E; const bau = (vs, fs) => { const p = gl.createProgram(); for (const [a, q] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const s = gl.createShader(a); gl.shaderSource(s, q); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error("Wasser3D: " + gl.getShaderInfoLog(s)); gl.attachShader(p, s); } gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error("Wasser3D: " + gl.getProgramInfoLog(p)); const o = {}; return { p, u: n => o[n] === undefined ? o[n] = gl.getUniformLocation(p, n) : o[n] }; };
-  E = { bild: bau(VS, FS().replace("uniform int uMuster;", "uniform int uMuster;uniform vec3 uMassV;")), schat: bau(VSS, "#version 300 es\nprecision highp float;void main(){}"), bau }; programme.set(gl, E); return E;
+  let E = programme.get(gl); if (E) return E; const hole = (n, fs, vs = VS) => { let P; return { get stoss() { return P ||= anstoss(gl, vs, fs()); }, get da() { return pruefe(gl, this.stoss); } }; };
+  const bild = hole(0, QUELLE), klein = hole(0, () => sparsam(QUELLE())), schat = hole(0, () => "#version 300 es\nprecision highp float;void main(){}", VSS);
+  E = { roh: { bild, klein, schat }, get bild() { return bild.da; }, get klein() { return klein.da; }, get schat() { return schat.da; }, bau: (vs, fs) => pruefe(gl, anstoss(gl, vs, fs)), gpu: {} }; programme.set(gl, E); return E;
 }
 /* Licht und Wasser für jedes Programm setzen, das GEMEIN enthält */
 function licht(gl, P, L) { const B = L.licht, W = L.wasser || {}; gl.uniform3fv(P.u("uSonne"), B.sonne); gl.uniform3fv(P.u("uSF"), B.sf); gl.uniform3fv(P.u("uHimmel"), B.himmel); gl.uniform3fv(P.u("uGrund"), B.grund); gl.uniform3fv(P.u("uAuge"), L.auge); gl.uniform4fv(P.u("uDunst"), W.dunst || [0, 0, 0, 0]); gl.uniform1f(P.u("uNetz"), W.netz || 0); gl.uniform1f(P.u("uSpiegel"), W.ab || 0); gl.uniform1f(P.u("uWelle"), W.welle || 2.4); gl.uniform1f(P.u("uZeit"), L.haltung ? L.haltung.zeit : L.zeit || 0); gl.uniform1f(P.u("uSchatt"), B.schatten ? 1 : 0); gl.uniform1i(P.u("uSchat"), 1); if (B.uL) gl.uniformMatrix4fv(P.u("uL"), false, B.uL); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, B.schatten || null); gl.activeTexture(gl.TEXTURE0); }
 const lin = c => c.map(x => pow(x / 255, 2.2)), ARTEN = {}, netze = {};
-function netz(id) { const A = ARTEN[id]; if (!netze[id]) { const N = new Netz(); A.bau ? A.bau(N) : fisch(A, N); for (let i = 0; i < N.V.length; i += B) for (let j = 10; j < 13; j++) if (N.V[i + 8] >= 1) N.V[i + j] = pow(max(0, N.V[i + j]), 2.2); netze[id] = { V: new Float32Array(N.V), I: new Uint32Array([...N.fest, ...N.zart]), nF: N.fest.length, nZ: N.zart.length }; } return netze[id]; }
-function neu(gl, id, saat) {
-  const A = ARTEN[id]; saat ??= A.saaten ? A.saaten[floor(Math.random() * A.saaten.length)] : Math.random() * 40; const E = programm(gl), Q = netz(id), va = gl.createVertexArray(), b1 = gl.createBuffer(), b2 = gl.createBuffer(); gl.bindVertexArray(va); gl.bindBuffer(gl.ARRAY_BUFFER, b1); gl.bufferData(gl.ARRAY_BUFFER, Q.V, gl.STATIC_DRAW); let o = 0; [3, 3, 4, 3, 3, 4].forEach((n, i) => { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, gl.FLOAT, false, B * 4, o); o += n * 4; }); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, b2); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, Q.I, gl.STATIC_DRAW); gl.bindVertexArray(null);
-  const au3 = A.auge ? haut(A).punkt(A.auge.t, asin(A.auge.s)) : [9, 9, 9], nas = A.auge ? haut(A).punkt(A.auge.t * .50, asin(min(.9, A.auge.s + .12))) : [9, 9, 9], KF = new Float32Array(MAXK * 12), FA = new Float32Array(8), ag = A.auge ? [A.auge.t, A.auge.s, haut(A).punkt(A.auge.t, asin(A.auge.s))[1], A.auge.r] : [0, 0, 0, 1];
-  const gemein = (P, L) => { gl.useProgram(P.p); gl.uniformMatrix4fv(P.u("uM"), false, L.M); KF.fill(0); L.haltung.k.forEach((m, i) => KF.set(m, i * 12)); gl.uniform4fv(P.u("uK"), KF); FA.fill(0); (L.haltung.falt || []).forEach((w, i) => FA[i] = w || 0); gl.uniform1fv(P.u("uFalt"), FA); gl.uniform1f(P.u("uZeit"), L.haltung.zeit || 0); gl.uniform1f(P.u("uAtem"), L.haltung.atem || 0); gl.bindVertexArray(va); };
-  return { id, art: A, laenge: A.laenge,
-    zeichne(L) { const P = E.bild; gemein(P, L); licht(gl, P, L); gl.uniformMatrix4fv(P.u("uV"), false, L.V); gl.uniform1i(P.u("uMuster"), A.muster || 0); gl.uniform3fv(P.u("uFa"), A.farben.flatMap((f, i) => i === 3 && A.auge ? [A.auge.pupille ?? .55, 0, 0] : lin(f))); gl.uniform4fv(P.u("uSch"), A.schuppen || [0, 0, 0, 0]); gl.uniform4fv(P.u("uAug"), ag); gl.uniform3fv(P.u("uNas"), nas); gl.uniform3fv(P.u("uAu3"), au3); gl.uniform1f(P.u("uSaat"), saat); gl.uniform1f(P.u("uMaul"), A.maul ? A.maul[0] : 0); gl.uniform1f(P.u("uAlpha"), L.alpha ?? 1); gl.uniform3f(P.u("uMassV"), hypot(L.M[0], L.M[1], L.M[2]), 0, 0);
-      gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.disable(gl.CULL_FACE); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(true); gl.drawElements(gl.TRIANGLES, Q.nF, gl.UNSIGNED_INT, 0); if (Q.nZ) { gl.depthMask(false); gl.drawElements(gl.TRIANGLES, Q.nZ, gl.UNSIGNED_INT, Q.nF * 4); gl.depthMask(true); } gl.disable(gl.BLEND); gl.bindVertexArray(null); },
-    /* in eine Schattenkarte: L.V ist die Sicht der Sonne */ schatten(L) { const P = E.schat; gemein(P, L); gl.uniformMatrix4fv(P.u("uV"), false, L.V); gl.enable(gl.DEPTH_TEST); gl.disable(gl.CULL_FACE); gl.drawElements(gl.TRIANGLES, Q.nF + Q.nZ, gl.UNSIGNED_INT, 0); gl.bindVertexArray(null); },
-    weg() { gl.deleteBuffer(b1); gl.deleteBuffer(b2); gl.deleteVertexArray(va); } };
+/* Feinheit nach der Länge auf dem Bildschirm in Gerätepunkten: 0 klein, 1 mittel, 2 ganz nah */
+const STUFEN = [.24, .42, 1], stufe = px => px < 130 ? 0 : px < 520 ? 1 : 2;
+function netz(id, st = 2) { const A = ARTEN[id], n = id + st; if (!netze[n]) { const N = new Netz(); FEIN = STUFEN[st]; try { A.bau ? A.bau(N) : fisch(A, N); } finally { FEIN = 1; } for (let i = 0; i < N.V.length; i += B) for (let j = 10; j < 13; j++) if (N.V[i + 8] >= 1) N.V[i + j] = pow(max(0, N.V[i + j]), 2.2); const I = N.fest.concat(N.zart); netze[n] = { V: new Float32Array(N.V), I: N.n < 65536 ? new Uint16Array(I) : new Uint32Array(I), nF: N.fest.length, nZ: N.zart.length }; } return netze[n]; }
+/* Alles vorbereiten, ohne die Seite anzuhalten: Netze rechnet ein Worker, Shader übersetzt der Treiber nebenher.
+   lade(gl, [[id, px], …], pfad) → Promise. Erst danach neu() aufrufen. pfad: Ordner der Skripte */
+let werk, nr = 0; const unterwegs = {}; const wartet = new Map();
+function rechne(id, st, pfad) { const n = id + st; if (netze[n]) return Promise.resolve(); if (unterwegs[n]) return unterwegs[n]; if (typeof Worker !== "function") { netz(id, st); return Promise.resolve(); }
+  return unterwegs[n] = new Promise(ja => { const selbst = () => { werk = null; for (const [k, f] of wartet) { wartet.delete(k); f(); } }; try { werk ||= Object.assign(new Worker(pfad + "wasser3d-werk.js"), { onmessage: e => { const { k, n, Q } = e.data; netze[n] ||= Q; wartet.get(k)?.(); wartet.delete(k); }, onerror: selbst }); const k = ++nr; wartet.set(k, ja); werk.postMessage({ k, id, st }); } catch { selbst(); ja(); } }); }
+async function lade(gl, L, pfad = "js/") {
+  const E = programm(gl), S = L.map(([id, px]) => [id, stufe(px)]), ext = gl.getExtension("KHR_parallel_shader_compile"), P = [...new Set(S.map(([, st]) => st < 2 ? "klein" : "bild"))].map(n => E.roh[n].stoss);
+  await Promise.all(S.map(([id, st]) => rechne(id, st, pfad))); if (werk && !wartet.size) { werk.terminate(); werk = null; }
+  if (ext) while (!gl.isContextLost() && P.some(q => !gl.getProgramParameter(q.p, ext.COMPLETION_STATUS_KHR))) await new Promise(f => setTimeout(f, 30));
+  for (const [id, st] of S) { await new Promise(f => setTimeout(f, 0)); speicher(gl, id, st); }
 }
-return { ARTEN, neu, netz, programm, licht, fischhaltung, haut, zug, K, M4, v, GEMEIN, hilf: { mi, kl, gl: gl_ } };
+/* Puffer auf der Grafikkarte, alle Tiere einer Art teilen sie sich */
+function speicher(gl, id, st) { const G = programm(gl).gpu, n = id + st; if (G[n]) return G[n]; const Q = netz(id, st), va = gl.createVertexArray(), b1 = gl.createBuffer(), b2 = gl.createBuffer(); gl.bindVertexArray(va); gl.bindBuffer(gl.ARRAY_BUFFER, b1); gl.bufferData(gl.ARRAY_BUFFER, Q.V, gl.STATIC_DRAW); let o = 0; [3, 3, 4, 3, 3, 4].forEach((n, i) => { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, gl.FLOAT, false, B * 4, o); o += n * 4; }); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, b2); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, Q.I, gl.STATIC_DRAW); gl.bindVertexArray(null); return G[n] = { va, b1, b2, nF: Q.nF, nZ: Q.nZ, typ: Q.I.BYTES_PER_ELEMENT === 2 ? gl.UNSIGNED_SHORT : gl.UNSIGNED_INT, breite: Q.I.BYTES_PER_ELEMENT, zahl: 0 }; }
+/* px: Länge auf dem Bildschirm in Gerätepunkten, bestimmt die Feinheit. Ohne Angabe volle Feinheit */
+function neu(gl, id, saat, px = 9999) {
+  const A = ARTEN[id]; saat ??= A.saaten ? A.saaten[floor(Math.random() * A.saaten.length)] : Math.random() * 40; const E = programm(gl), st = stufe(px), Q = speicher(gl, id, st); Q.zahl++;
+  const FB = new Float32Array(A.farben.flatMap((f, i) => i === 3 && A.auge ? [A.auge.pupille ?? .55, 0, 0] : lin(f))), au3 = A.auge ? haut(A).punkt(A.auge.t, asin(A.auge.s)) : [9, 9, 9], nas = A.auge ? haut(A).punkt(A.auge.t * .50, asin(min(.9, A.auge.s + .12))) : [9, 9, 9], KF = new Float32Array(MAXK * 12), FA = new Float32Array(8), ag = A.auge ? [A.auge.t, A.auge.s, haut(A).punkt(A.auge.t, asin(A.auge.s))[1], A.auge.r] : [0, 0, 0, 1];
+  const gemein = (P, L) => { gl.useProgram(P.p); gl.uniformMatrix4fv(P.u("uM"), false, L.M); { const H = L.haltung.k; for (let i = 0; i < H.length; i++) KF.set(H[i], i * 12); } gl.uniform4fv(P.u("uK"), KF); FA.fill(0); (L.haltung.falt || []).forEach((w, i) => FA[i] = w || 0); gl.uniform1fv(P.u("uFalt"), FA); gl.uniform1f(P.u("uZeit"), L.haltung.zeit || 0); gl.uniform1f(P.u("uAtem"), L.haltung.atem || 0); gl.bindVertexArray(Q.va); };
+  return { id, art: A, laenge: A.laenge,
+    zeichne(L) { const P = st < 2 ? E.klein : E.bild; gemein(P, L); licht(gl, P, L); gl.uniformMatrix4fv(P.u("uV"), false, L.V); gl.uniform1i(P.u("uMuster"), A.muster || 0); gl.uniform3fv(P.u("uFa"), FB); gl.uniform4fv(P.u("uSch"), A.schuppen || [0, 0, 0, 0]); gl.uniform4fv(P.u("uAug"), ag); gl.uniform3fv(P.u("uNas"), nas); gl.uniform3fv(P.u("uAu3"), au3); gl.uniform1f(P.u("uSaat"), saat); gl.uniform1f(P.u("uMaul"), A.maul ? A.maul[0] : 0); gl.uniform1f(P.u("uAlpha"), L.alpha ?? 1); gl.uniform3f(P.u("uMassV"), hypot(L.M[0], L.M[1], L.M[2]), 0, 0);
+      gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.disable(gl.CULL_FACE); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(true); gl.drawElements(gl.TRIANGLES, Q.nF, Q.typ, 0); if (Q.nZ) { gl.depthMask(false); gl.drawElements(gl.TRIANGLES, Q.nZ, Q.typ, Q.nF * Q.breite); gl.depthMask(true); } gl.disable(gl.BLEND); gl.bindVertexArray(null); },
+    /* in eine Schattenkarte: L.V ist die Sicht der Sonne */ schatten(L) { const P = E.schat; gemein(P, L); gl.uniformMatrix4fv(P.u("uV"), false, L.V); gl.enable(gl.DEPTH_TEST); gl.disable(gl.CULL_FACE); gl.drawElements(gl.TRIANGLES, Q.nF + Q.nZ, Q.typ, 0); gl.bindVertexArray(null); },
+    weg() { if (--Q.zahl) return; gl.deleteBuffer(Q.b1); gl.deleteBuffer(Q.b2); gl.deleteVertexArray(Q.va); delete E.gpu[id + st]; } };
+}
+return { ARTEN, neu, lade, netz, programm, licht, fischhaltung, haut, zug, K, M4, v, GEMEIN, hilf: { mi, kl, gl: gl_ } };
 })();

@@ -5,6 +5,7 @@ Sechs Tiere für den Unterwasserteil der Flusslandschaft: Bachforelle, Äsche, E
 | Datei | Inhalt |
 | --- | --- |
 | `js/wasser3d.js` | Zeichnen: `Wasser3D.neu(gl, id, saat)` liefert `zeichne`, `schatten`, `weg` |
+| `js/wasser3d-werk.js` | Web Worker, der die Netze abseits der Seite rechnet |
 | `js/wasser3d-arten.js` | je Art ein Datenblatt mit Maßen in Metern, Form, Flossen, Zeichnung |
 | `js/wasser3d-leben.js` | Verhalten: `Wasser3D.leben(id, {…})` mit `schritt(dt)`, `haltung()`, `lage()`, `tu(name)`, dazu `Wasser3D.schwarm` |
 | `buehne.js`, `vorschau.html` | Vorschau unter Wasser, nur zum Ansehen |
@@ -25,6 +26,12 @@ node packen.js /tmp/vorschau.html
 - Bachforelle und Äsche: `stehen`, `ziehen`, `schnappen`, `fliehen`. Sie stehen mit dem Kopf gegen die Strömung.
 - Elritze: Schwarm, `fliehen`. Groppe: `liegen`, `huschen`. Edelkrebs und Larve: `ruhen`, `laufen`, der Krebs auch `drohen` und `fliehen`.
 - Die Schwanzschläge folgen Messungen an Forellen (Webb u. a. 1984).
+
+## Flüssig bleiben
+- Vor dem ersten Auftauchen `await Wasser3D.lade(gl, [["bachforelle", 266], …])` aufrufen (Länge auf dem Bildschirm in Gerätepunkten). Netze rechnet der Worker, die Shader übersetzt der Treiber nebenher. Ohne `lade` steht die Seite beim ersten Bild kurz still.
+- `Wasser3D.neu(gl, id, saat, px)` mit derselben Länge: Unter 520 Punkten nimmt es ein leichtes Netz und einen sparsamen Shader. Tiere einer Art teilen sich die Puffer.
+- Nur zeichnen, wenn ein Tier im Bild ist, und nicht bei verdeckter Seite. Lichtnetz und Dunst abschalten (`netz: 0`, vierter Wert von `dunst` 0), wenn das Wasser der Landschaft sie selbst zeichnet.
+- Gemessen ohne Grafikkarte: Forelle bei 266 Punkten 7.696 statt 37.132 Dreiecke und 15 statt 43 ms. Elritze bei 65 Punkten 3.040 statt 35.896 und 4,5 statt 14 ms. Längste Pause beim Laden aller sechs Arten 30 ms bei sechsfach gebremstem Prozessor.
 
 ## Regeln
 - Muster rechnet der Shader, es gibt keine Bilddateien. `saat` ändert die Zeichnung von Tier zu Tier.
