@@ -37,8 +37,9 @@ function getoent(b) {
   const l = st.h.licht.map(v => Math.round((st.dunkel ? v * .6 + .4 : v * .8 + .2) * 25) / 25), k = l.join(); if (b.ton && b.k === k) return b.ton; if (l.every(v => v > .97)) { b.k = k; return b.ton = b.img; }
   const c = b.lw ||= document.createElement("canvas"); c.width = b.img.naturalWidth; c.height = b.img.naturalHeight; const x = c.getContext("2d"); x.drawImage(b.img, 0, 0); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${l.map(v => Math.round(v * 255))})`; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = "destination-in"; x.drawImage(b.img, 0, 0); b.k = k; return b.ton = c;
 }
-/* Länge in Bildpunkten bei Maß 1. Bis zur Stockente (55 cm = 70) fast im echten Verhältnis: Zaunkönig 18, Eisvogel 29, Amsel 38. Darüber etwas gestaucht: Reiher 97, Schwan 130 */
-const laenge = id => 70 * (ART[id].cm / 55) ** (ART[id].cm < 55 ? .8 : .62);
+/* Länge in Bildpunkten bei Maß 1. Bis zur Stockente (55 cm = 70) fast im echten Verhältnis: Zaunkönig 18, Eisvogel 29, Amsel 38. Darüber etwas gestaucht: Reiher 97, Schwan 130.
+   Spechte stehen oft am selben Baum im Vergleich, deshalb unter sich fast ungestaucht: Kleinspecht 22, Buntspecht 36, Grünspecht 46, Schwarzspecht 73 */
+const laenge = id => /specht$/.test(id) ? 36 * (ART[id].cm / 24) ** .92 : 70 * (ART[id].cm / 55) ** (ART[id].cm < 55 ? .8 : .62);
 /* Welches Kleid ein Vogel heute trägt: Bild <id>[-w][-<kleid>]. Monate stehen in tools/voegel/kleider.json. Im Monat der Umfärbung (1) wechselt jeder Vogel an seinem eigenen Tag, i = der wievielte der Gruppe. Fehlt das Bild, bleibt es beim gewöhnlichen Kleid */
 function anteil(j, d) { const m = d.getMonth(); if (j[m] !== "1") return j[m] / 2; let a = 0, b = 0; while (a < 12 && j[(m - a + 12) % 12] === "1") a++; while (b < 12 && j[(m + b) % 12] === "1") b++; const v = j[(m - a + 24) % 12] / 2, n = j[(m + b) % 12] / 2, q = (a - 1 + (d.getDate() - .5) / new Date(d.getFullYear(), m + 1, 0).getDate()) / (a + b - 1); return v === n ? .5 : misch(v, n, q); }
 function kleid(id, f, d, i = 0) {
