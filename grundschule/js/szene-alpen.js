@@ -15,7 +15,7 @@ function lage(st) {
 }
 function hole(n, dann) {
   const da = geholt.get(n); if (da) return da; const img = new Image(), e = { img: null, fertig: false }; geholt.set(n, e);
-  const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(n), 60000); dann(); }; img.src = n[0] === "/" ? `bilder${n}` : `bilder/alpen/${n}.webp`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return e;
+  const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(n), 60000); dann(); }; img.src = n[0] === "/" ? BILDORT + `bilder${n}` : BILDORT + `bilder/alpen/${n}.webp`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return e;
 }
 const namen = st => { const k = st.held ? "-k" : "", { a, b } = lage(st); return [`berge-${st.jahr}${k}`, `ao${k}`, `dunst${k}`, `licht-${a}${k}`, `licht-${b}${k}`]; };
 const mattenNamen = st => { const w = st.jahr === "winter" ? "-w" : "", k = st.matte.hk ? "-k" : "", { a, b } = lage(st); return [`matte-${st.jahr}${k}`, `matte-ao${w}${k}`, `matte-licht-${a}${w}${k}`, `matte-licht-${b}${w}${k}`, `matte-fels${w}${k}`]; };

@@ -63,7 +63,7 @@ async function oeffne() {
   requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); start(); setTimeout(() => el.classList.contains("da") && el.classList.add("fertig"), 1200); });
 }
 let bereit = false, gemalt = null;
-let rr = 0; addEventListener("scroll", () => { if (st?.held && !rr) rr = requestAnimationFrame(() => { rr = 0; rand(); }); }, { passive: true });
+let rr = 0; addEventListener("scroll", () => { if (st?.held && !rr) rr = requestAnimationFrame(() => { rr = 0; if (st) rand(); }); }, { passive: true });
 
 /* ---------- Mond: Meere aus Rauschen ---------- */
 function mond(d, voll, warm) {
@@ -429,7 +429,7 @@ function an() { const dk = document.documentElement.classList.contains("gs-dunke
   /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
   if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) el.classList.remove("da");
   zeichne(); }
-function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); rand(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
+function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); SzGrund.randWeg(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
 const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
 SzGrund.geladen();

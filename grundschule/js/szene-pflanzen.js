@@ -103,7 +103,7 @@ function setzen(s) {
 }
 /* Eine Pflanze zeichnen: Schatten, Pflanze, davor ein paar Halme oder ein Loch im Schnee, dann das Licht der Landschaft darüber */
 /* Bilder je Art: Zeilen sind drei verschiedene Pflanzen, Spalten die Zustände */
-const BILD = "bilder/pflanzen/", blaetter = {}, holt = {}; let index = null;
+const BILD = BILDORT + "bilder/pflanzen/", blaetter = {}, holt = {}; let index = null;
 const verzeichnis = () => index ||= fetch(BILD + "index.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { index = null; throw e; });
 const hole = id => holt[id] ||= verzeichnis().then(async I => { if (!I[id]) throw new Error("kein Bild: " + id); const i = new Image(); i.src = `${BILD}${id}.webp?${I[id].v}`; await i.decode(); return blaetter[id] = { ...I[id], bild: i }; }).catch(e => { console.warn("Pflanze", id, e.message); setTimeout(() => delete holt[id], 20000); return null; });
 /* Bild einer Pflanze mit dem Fuß im Ursprung, h Höhe einer ausgewachsenen in px. Liefert ihre jetzige Höhe */

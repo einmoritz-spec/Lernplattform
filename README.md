@@ -19,6 +19,15 @@ Mathe, Englisch, Physik, Biologie, Chemie und Grundschule unter einer Adresse. O
 
 **Starten:** GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`).
 
+## Große Bilder der Startseite: Repo Lernplattform-Dateien
+
+Eine GitHub-Seite darf höchstens 1 GB groß sein. Die gebackenen Bilder und 3D-Modelle der Startseite (`grundschule/bilder/voegel`, `tiere`, `wald`, `pflanzen`, dazu neue Landschaften) liegen deshalb im Repo `Lernplattform-Dateien` unter `docs/grundschule/bilder/…` und werden als eigene GitHub-Seite daneben veröffentlicht (Settings → Pages → Branch `main`, Ordner `/docs`). Der Server ist derselbe, also gilt dieselbe Herkunft: kein CORS, Leinwand und WebGL gehen wie immer.
+- **Im Code** steht vor solchen Pfaden immer `BILDORT` (`BILDORT + "bilder/voegel/…"`, festgelegt oben in `grundschule/js/szene-grund.js`). Online zeigt es auf `/Lernplattform-Dateien/grundschule/`, lokal und in der Windows-App ist es leer.
+- **Lokal** beide Repos nebeneinander klonen und `bash grundschule/tools/bilder_verknuepfen.sh` aufrufen. Danach sind die Ordner Verknüpfungen: Server, Tests und Werkzeuge arbeiten wie bisher, geschrieben wird ins andere Repo.
+- **Reihenfolge beim Veröffentlichen:** erst die Bilder in `Lernplattform-Dateien`, dann den Code hier. Bilder mit neuem Zuschnitt brauchen eine neue Stempelnummer.
+- **Offline:** `sw.js` erkennt am `stand.txt` der zweiten Seite, ob sich dort etwas geändert hat, `gemeinsam/offline.js` liest die Dateilisten beider Repos.
+- **Prüfen:** `node grundschule/tools/test/bildort_test.js` (eigener Server, ahmt beide Seiten nach).
+
 ## Schutz vor Datenverlust
 
 - `gemeinsam/zusammen.js` (Grundschule, vor `sync.js`): mischt zwei Stände Eintrag für Eintrag (Sync und zwei offene Fenster). Neue Werkzeuge mit eigenem localStorage-Schlüssel speichern über `Zusammen.ablage(key, () => daten)` und `.sichern()`, nie mit blindem `setItem` beim Schließen. Schlägt Speichern fehl, zeigt die Speicherwache einen Hinweis und versucht es weiter.

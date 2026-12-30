@@ -1,6 +1,10 @@
 /* Lebendige Startseite, Grundlage: Farben, Sonnenstand, Licht, Lage der Landschaft, Himmel und die ersten Flächen.
    Läuft schon im Kopf der Seite (index.html), damit die Startseite sofort in der richtigen Farbe und Helligkeit steht (js/start-vorab.js).
    js/szene.js baut darauf auf und blendet die gezeichnete Landschaft über die Flächen. */
+/* Wo die großen Bilder der Startseite liegen (bilder/voegel, tiere, wald, pflanzen und neue Landschaften): online in der Schwesterseite „Lernplattform-Dateien“,
+   dort im Ordner docs/, weil eine GitHub-Seite höchstens 1 GB groß sein darf. Gleicher Server, gleiche Herkunft. Lokal und in der Windows-App wie bisher neben der App
+   (Verknüpfungen: tools/bilder_verknuepfen.sh). Neue Stellen immer BILDORT + "bilder/…" schreiben. Dieselbe Regel steht in gemeinsam/offline.js. */
+window.BILDORT ??= /\.github\.io$/.test(location.hostname) ? "/Lernplattform-Dateien/grundschule/" : "";
 window.SzGrund = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -125,6 +129,8 @@ function rand() {
   b.style.setProperty("--sz-rand", t); const meta = $('meta[name="theme-color"]'); if (meta) meta.content = "#" + f.map(v => Math.round(klemm(v, 0, 255)).toString(16).padStart(2, "0")).join("");
   document.body.classList.toggle("hg-oben-hell", 1.05 / (lum(f) + .05) < (lum(f) + .05) / .058);
 }
+/* Startseite verlassen: der Rand liegt über allem und muss mit. st bleibt hier stehen, rand() allein würde ihn also behalten */
+const randWeg = () => { $("#szRand")?.remove(); kopfFarbe = ""; };
 /* Bahn: Die Sonne geht links auf und rechts unter, der Mond folgt ihr nachts */
 function bahn() {
   const h = st.h, tags = h.h > h.auf - .6 && h.h < h.unter + .6; let u;
@@ -428,6 +434,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, alpen, bergJahr, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, alpen, bergJahr, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

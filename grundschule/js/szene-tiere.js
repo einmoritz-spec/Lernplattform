@@ -5,7 +5,7 @@
    Drehbuch: Abschnitte { a Beginn, d Dauer (s), z(u) → { x, y, b Bild, b2 zweites Bild, m Mischung, re schaut nach rechts, hoch Höhe über dem Boden, rot } } */
 window.SzTiere = (() => {
 "use strict";
-const { klemm, weich, mix, leinwand, wuerfel } = Szene, O = SzTierOrte, PFAD = "bilder/tiere/", misch = (a, b, t) => a + (b - a) * t;
+const { klemm, weich, mix, leinwand, wuerfel } = Szene, O = SzTierOrte, PFAD = BILDORT + "bilder/tiere/", misch = (a, b, t) => a + (b - a) * t;
 
 /* ---------- Arten: j Monate 0 bis 3, h Nacht, Morgen, Tag, Abend 0 bis 3, tun was sie in Ruhe machen. Einschätzungen nach Deutscher Wildtier Stiftung und NABU ---------- */
 const ART = {
