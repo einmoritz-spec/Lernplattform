@@ -27,7 +27,7 @@ Maße in cm, y nach oben, z zum Betrachter. Der Fuß steht bei 0/0/0. `h` üblic
 | `leer` | Anteil weggepusteter Schirmchen |
 | `klein` | 1 = Fassung für die Startseite, nur 18 bis 78 Bildpunkte hoch: ein Trieb statt drei, Blüten 1,3- bis 1,8-mal so groß, Stiele dicker, weniger Teile |
 
-Welche Felder eine Art braucht, zeigt ihre alte Zeichnung in `js/szene-pflanzen.js`. Zufall nur über `P.z()` und `P.zz(a, b)`, nie `Math.random`, damit eine Pflanze immer gleich aussieht.
+Welche Felder eine Art braucht, zeigt ihre alte Zeichnung (`git show f8bda8fc:grundschule/js/szene-pflanzen.js`). Zufall nur über `P.z()` und `P.zz(a, b)`, nie `Math.random`, damit eine Pflanze immer gleich aussieht.
 
 ## Bausteine
 - **Orte** `{ p, T, N }`: Punkt, Richtung, Oberseite. `ort`, `schiebe(r, entlang)`, `abgang(r, rundherum, winkel, abstand)` zweigt von einer Achse ab, `rolle`, `kippe`, `schwenke`. Blattstellung über `i * GOLD`.
@@ -46,3 +46,13 @@ Welche Felder eine Art braucht, zeigt ihre alte Zeichnung in `js/szene-pflanzen.
 - Nichts darf durch Blütenblätter stechen: Hülle und Kelch bei offener Blüte mit abspreizen.
 - Nichts Gesägtes, Gebautes oder Erfundenes dazu. Kein Boden, kein Topf.
 - Gruppen ändern nur eigene Datenblätter. Fehlt im Motor etwas, dem Thread „Pflanzen der Startseite detailgetreu neu gestalten“ sagen.
+
+## Bilder für die Startseite
+Die Landschaft zeigt fertige kleine Bilder, das 3D-Modell lädt erst beim Antippen und in der Sammlung. Nach jeder Änderung an einem Datenblatt:
+
+`NODE_PATH=$(npm root -g) node grundschule/tools/pflanze3d/bilder.js [id …]` schreibt `bilder/pflanzen/<id>.webp` und `index.json`. Das macht der Baukasten-Thread, Gruppen liefern nur Datenblätter (Prüfen mit `bilder.js` ist erwünscht, die Ergebnisse nicht mit einreichen).
+
+- Zeilen sind drei verschiedene Pflanzen, Spalten die Zustände aus `js/szene-pflanzen-arten.js`: Austrieb, Trieb, Knospe, halb offen, offen, geschlossen, verblüht, Frucht.
+- Fruchtzustände kommen immer mit `b: 0, v: 1` und `s > 0.1`: Dann keine Blütenblätter mehr zeichnen.
+- `sorten: [0, 1, 4]` im Datenblatt nennt die drei Farbspielarten der Zeilen, Vorgabe `[0, 1, 2]`. Nötig bei seltenen Spielarten (etwa weiße Schachbrettblume `sorte % 5 === 4`).
+- Mit `klein: 1` gebaut. Breite Pflanzen sind erlaubt, das Bild wird so breit wie die Pflanze.

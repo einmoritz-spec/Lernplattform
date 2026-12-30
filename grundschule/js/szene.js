@@ -48,7 +48,7 @@ function* malen() {
 let runde = 0;
 async function oeffne() {
   const nr = ++runde, warte = ms => new Promise(r => setTimeout(r, ms)), ende = performance.now() + 2500; start(); let ruhe = 0;
-  while (ruhe < 3 && performance.now() < ende) { await warte(50); ruhe = (window.SzTiere?.geladen() ?? true) && (window.SzVoegel?.geladen() ?? true) ? ruhe + 1 : 0; }
+  while (ruhe < 3 && performance.now() < ende) { await warte(50); ruhe = (window.SzTiere?.geladen() ?? true) && (window.SzVoegel?.geladen() ?? true) && (window.SzPflanzen?.geladen?.() ?? true) ? ruhe + 1 : 0; }
   await window.StartVorab?.bereit(); if (nr !== runde || !st) return;
   requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); setTimeout(() => el.classList.contains("da") && el.classList.add("fertig"), 1200); });
 }

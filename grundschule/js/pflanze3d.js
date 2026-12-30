@@ -175,16 +175,18 @@ vec3 lin(vec3 c){return c*c*(c*.305306+.682171)+c*.0125229;}
 float hs(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hs(i),hs(i+vec2(1,0)),f.x),mix(hs(i+vec2(0,1)),hs(i+vec2(1,1)),f.x),f.y);}
 /* Linie bei x = 0: Breite w in eigenen Maßen, nie dünner als ein Bildpunkt, wird statt dessen blasser */
-float strich(float x,float w){float f=fwidth(x)+1e-6,b=max(w,f*.75);return smoothstep(b+f*.5,b-f*.5,abs(x))*min(1.,w/b);}
-float reihe(float s,float w){float f=fwidth(s);if(f>.6)return 0.;return strich(abs(fract(s)-.5)-.0,w)*smoothstep(.6,.3,f);}
+/* f ist die Ableitung vor dem Betrag: Auf der Linie selbst wäre sie sonst null, und die Ader zerfiele in Punkte */
+float linie(float x,float w,float f){f+=1e-6;float b=max(w,f*.75);return smoothstep(b+f*.5,b-f*.5,abs(x))*min(1.,w/b);}
+float strich(float x,float w){return linie(x,w,fwidth(x));}
+float reihe(float s,float w){float f=fwidth(s);if(f>.6)return 0.;return linie(fract(s)-.5,w,f)*smoothstep(.6,.3,f);}
 float schat(vec3 s,vec3 N){float b=.0011+.0022*(1.-abs(dot(N,uSonne)));s.z-=b;float a=hs(gl_FragCoord.xy*.37)*6.283;mat2 m=mat2(cos(a),sin(a),-sin(a),cos(a));float r=0.;for(int i=0;i<8;i++){float f=float(i),k=sqrt((f+.5)/8.);r+=texture(uSch,vec3(s.xy+m*vec2(cos(f*2.4),sin(f*2.4))*k*uTexel*3.2,s.z));}return r/8.;}
 vec3 beule(vec3 P,vec3 N,float h){vec3 x=dFdx(P),y=dFdy(P),a=cross(y,N),b=cross(N,x);float d=dot(x,a);vec3 g=sign(d)*(dFdx(h)*a+dFdy(h)*b);return normalize(abs(d)*N-g);}
 void main(){
   vec3 N=normalize(vN),V=normalize(uAuge-vP);bool vorn=gl_FrontFacing;if(!vorn)N=-N;int k=int(vM.x+.5);float st=vM.z,n=vM.y;vec3 c=vorn?vC:vB;float h=0.,ad=0.,gl=vF.x;
   float dz=length(fwidth(vP));/* cm je Bildpunkt: feine Maserung nur, wo man sie sieht */
-  if(k==1){float y=abs(vU.y),mr=strich(vU.y,.010*(1.15-vU.x)),s=(vU.x-y*.85)*n+(vU.y>0.?.23:0.);float a=reihe(s,.055)*smoothstep(0.,.03,y);float f=abs(fract(s)-.5);ad=max(mr,a*.62);h=-(ad)*.4+.55*smoothstep(0.,.42,f)*smoothstep(.0,.06,y);float ne=reihe((vU.x+y*1.6)*n*4.3+.8*n2(vU*n*7.),.10);ad=max(ad,ne*.16);}
+  if(k==1){float y=abs(vU.y),mr=strich(vU.y,.010*(1.15-vU.x)),s=(vU.x-y*.85)*n+(vU.y>0.?.23:0.);float a=reihe(s,.055)*smoothstep(0.,.03,y);float f=abs(fract(s)-.5);ad=max(mr,a*.62);/* Höhe nur aus der breiten Wölbung: Die Ader selbst ist oft nur einen Bildpunkt breit und flimmerte als Punktreihe */h=.62*smoothstep(0.,.42,f)*smoothstep(.0,.06,y);float ne=reihe((vU.x+y*1.6)*n*4.3+.8*n2(vU*n*7.),.10);ad=max(ad,ne*.16);}
   else if(k==2){float s=vQ*n*.5;float a=reihe(s,.09);ad=a*.55;h=.35*cos(s*6.283);ad=max(ad,strich(vQ,.05)*.6);}
-  else if(k==3){float r=length(vU),w=atan(vU.y,vU.x),s=w/6.2832*n+.5;float f=abs(fract(s)-.5)*r*6.2832/n;ad=strich(f,.012*(1.2-r))*smoothstep(1.,.75,r);/* Seitenadern gabeln sich */float s2=r*5.+f*3.2;ad=max(ad,reihe(s2,.05)*.45*smoothstep(.15,.4,r));h=-ad*.4+.5*smoothstep(0.,.2,f);}
+  else if(k==3){float r=length(vU),w=atan(vU.y,vU.x),s=w/6.2832*n+.5;float f=abs(fract(s)-.5)*r*6.2832/n;ad=linie(f,.012*(1.2-r),min(fwidth(s),.2)*r*6.2832/n)*smoothstep(1.,.75,r);/* Seitenadern gabeln sich */float s2=r*5.+f*3.2;ad=max(ad,reihe(s2,.05)*.45*smoothstep(.15,.4,r));h=.6*smoothstep(0.,.2,f);}
   else if(k==5){float s=vQ*n*.5+.35*(n2(vU*vec2(5.,30.))-.5);ad=reihe(s,.10)*smoothstep(1.,.55,vU.x);h=.25*cos(s*6.283);}
   else if(k==6){vec2 q=vec2(vU.x*n,vQ*n*.42);vec2 z=abs(fract(q)-.5);float e=fwidth(q.x)+.02;float a=step(.5,fract(q.x*.5)),b=step(.5,fract(q.y*.5));float m=abs(a-b);ad=mix(.5,m,smoothstep(.9,.4,fwidth(q.x)));}
   else if(k==7){vec2 q=vec2(vU.x,vU.y)*n;vec2 i=floor(q);float d=9.;for(int a=-1;a<2;a++)for(int b=-1;b<2;b++){vec2 j=i+vec2(a,b);if(hs(j+7.)<.75)d=min(d,length(q-j-.2-.6*vec2(hs(j),hs(j+3.)))/(.16+.22*hs(j+5.)));}ad=smoothstep(1.1,.8,d);}

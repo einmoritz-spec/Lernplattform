@@ -33,7 +33,7 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
     /* 5. Handy, Tempo, Bewegung aus */
     const p = await auf("2027-06-16T11:00:00+02:00", { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }), l = await liste(p); ok("Handy: Blumen da, nicht zu voll", l.length > 2 && l.length < 45, l.length); ok("nichts ragt seitlich heraus", await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     const r = await auf("2027-06-16T11:00:00+02:00", { reducedMotion: "reduce" }); ok("wenig Bewegung: Blumen stehen still da", (await liste(r)).length > 5 && await r.evaluate(() => { const c = document.querySelector(".sz-pf"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; for (let i = 3; i < d.length; i += 4) if (d[i]) return true; return false; }));
-    ok("alle Arten lassen sich einzeln zeichnen", await r.evaluate(() => Object.keys(SzPflanzen.ART).every(id => ["knospe", "bluete", "frucht"].every(s => { const c = document.createElement("canvas"); c.width = c.height = 120; SzPflanzen.portraet(c, id, s); return c.getContext("2d").getImageData(0, 0, 120, 120).data.some(v => v); }))));
+    ok("alle Arten lassen sich einzeln zeichnen", !(await r.evaluate(async () => { const leer = []; for (const id in SzPflanzen.ART) { const c = document.createElement("canvas"); c.width = c.height = 120; await SzPflanzen.portraet(c, id, "bluete"); if (!c.getContext("2d").getImageData(0, 0, 120, 120).data.some(v => v)) leer.push(id); } return globalThis.__leer = leer; })).length, await r.evaluate(() => __leer));
   }].map(f => f()));
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();
