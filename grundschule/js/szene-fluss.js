@@ -107,7 +107,7 @@ float ho(vec2 u){ vec2 w=vec2(fw(u+.2,3.),fw(u+.6,3.))-.5; return fw(u+w*.22,5.)
 float zell(vec2 u,float n){ vec2 w=vec2(fw(u+.31,4.),fw(u+.77,4.))-.5; vec2 p=(u+w*.16)*n,i=floor(p),g=p-i; float a=9.,b=9.; for(int y=-1;y<=1;y++) for(int x=-1;x<=1;x++){ vec2 c=vec2(x,y); vec2 z=c+vec2(hs(i+c,n),hs(i+c+n*3.+vec2(0.,1.),n*1.))*.8+.1-g; float d=length(z); if(d<a){ b=a; a=d; } else b=min(b,d); } return b-a; }
 void main(){ vec2 u=gl_FragCoord.xy/512.; float e=1.5/512.; float h=ho(u); vec2 n=vec2(h-ho(u+vec2(e,0.)),h-ho(u+vec2(0.,e)))/e*.16; aus=vec4(clamp(n+.5,0.,1.),pow(1.-clamp(zell(u,7.)*1.5,0.,1.),4.),fw(u,32.)); }`;
 let wa = null, wp = null, weltT = null, strom = null;
-let el = null, gl = null, pr = null, U = new Map(), werte = null, letzt = 0, fein = 1, kaputt = false, dt0 = 0, lahm = 0, tex = {}, warte = null;
+let el = null, gl = null, pr = null, U = new Map(), werte = null, kaputt = false, tex = {}, warte = null;
 const geholt = new Map();
 /* Bilder dieser Jahreszeit und dieses Formats. true: da (oder aufgegeben), false: laden noch */
 function bilder(st, dann) {
@@ -158,13 +158,13 @@ function fertig(st) {
   /* Land: einmal in voller Schärfe malen und auf die ruhige Leinwand übertragen */
   const d = Math.min(2, devicePixelRatio || 1); bb = st.breit; bh = st.hoch; el.width = Math.round(bb * d); el.height = Math.round(bh * d); wa.width = el.width; wa.height = el.height; werte.Ecke = [0, 0]; alle(d, 0); setze("T", 33.5); if (!krautT) krautBild(); gl.drawArrays(gl.TRIANGLES, 0, 3); el.getContext("2d").drawImage(wa, 0, 0);
   /* Wasser: nur der Streifen vom Horizont bis unten */
-  oben0 = Math.max(0, Math.floor(P.y0 + K.yh * P.k) - 2); wa.style.cssText = `width:${bb}px;height:${bh - oben0}px;top:${oben0}px;bottom:auto`; werte.Ecke = [0, oben0]; groesse(); krautBild(); male(performance.now()); st.flussBild = el; tiereAn(st);
+  oben0 = Math.max(0, Math.floor(P.y0 + K.yh * P.k) - 2); wa.style.cssText = `width:${bb}px;height:${bh - oben0}px;top:${oben0}px;bottom:auto`; werte.Ecke = [0, oben0]; groesse(); krautBild(); if (Szene.bewegt()) TAKT.messe(gl, () => gl.drawArrays(gl.TRIANGLES, 0, 3), st); male(performance.now()); st.flussBild = el; tiereAn(st);
 }
 let bb = 0, bh = 0, oben0 = 0;
 function alle(q, art) { werte.q = q; werte.R = [wa.width, wa.height]; gl.viewport(0, 0, wa.width, wa.height); gl.disable(gl.BLEND); for (const n in werte) setze(n, werte[n]); gl.uniform1i(gl.getUniformLocation(pr, "art"), art); }
 /* Das Wasser ist weich, dafür reichen 1,5 Punkte je CSS-Punkt. Höchstens 1,6 Millionen Punkte je Bild */
-function groesse() { const h = bh - oben0, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(1.6e6 / (bb * h))) * fein; wa.width = Math.round(bb * q); wa.height = Math.round(h * q); alle(wa.width / bb, 1); }
-function male(t) { if (!gl || !werte) return; const b = Szene.bewegt(), T = b ? (t / 1000) % 3600 + 20 : 33.5; setze("T", T); gl.drawArrays(gl.TRIANGLES, 0, 3); for (const f of tiere) f.male(t / 1000, wa.width / bb, oben0, T, b, lahm); }
+function groesse() { const h = bh - oben0, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(1.6e6 / (bb * h))) * TAKT.fein; wa.width = Math.round(bb * q); wa.height = Math.round(h * q); alle(wa.width / bb, 1); }
+function male(t) { if (!gl || !werte) return; const b = Szene.bewegt(), T = b ? (t / 1000) % 3600 + 20 : 33.5; setze("T", T); gl.drawArrays(gl.TRIANGLES, 0, 3); for (const f of tiere) f.male(t / 1000, wa.width / bb, oben0, T, b, TAKT.lahm); }
 /* Fische (szene-fluss-fische.js) und Lurche (szene-fluss-lurche.js) zeichnen nach dem Wasser in dieselbe Leinwand. Ihre Skripte kommen erst, wenn der Fluss steht und Tiere eingeschaltet sind */
 let tiere = [], skripte = null, tierSt = null;
 const SKRIPTE = ["wasser3d", "wasser3d-arten", "wasser3d-leben", "wasser3d-becken", "fluss-wassertiere", "szene-fluss-fische", "saeuger3d-knochen", "lurch3d-knochen", "lurch3d", "lurch3d-frosch", "lurch3d-leben", "lurch3d-becken", "fluss-lurche", "szene-fluss-lurche"];
@@ -176,10 +176,10 @@ function tiereAn(st) {
   skripte.then(() => { if (!gl || !werte || tiere.length || !Szene.E.tiere) return; tiere = [SzFlussLurche(gl), SzFlussFische(gl)]; tierLage(); if (!Szene.bewegt()) { let n = 0; const i = setInterval(() => { if (++n > 20 || !tiere.length || Szene.bewegt()) return clearInterval(i); male(performance.now()); }, 400); } }, () => { skripte = null; });
 }
 const tierLage = () => { const l = werte.himmelL.map((v, i) => v * .75 + werte.sonneL[i] * .35), licht = { himmel: werte.himmelL, sonne: werte.sonneL, wasser: werte.wasser.map((v, i) => zuLin(v * 255) * l[i] * 1.1) }; for (const t of tiere) t.lage(tierSt, licht, { wellen: weltT, lage: tex.lage.t }); };
-/* Je Bild. Auf langsamen Geräten wird das Wasser erst gröber, dann ruhiger */
+/* Je Bild. Wie oft und wie fein, sagt wassertakt() in szene-grund.js */
+const TAKT = SzGrund.wassertakt(() => groesse());
 function bild(t, B) {
-  if (!B || !werte) return; const d = t - letzt; if (letzt && d < (lahm > 1 ? 95 : 30)) return; letzt = t;
-  if (d < 400) { dt0 = dt0 * .92 + d * .08; if (dt0 > 62 && lahm < 3) { lahm++; dt0 = 34; fein = [1, .8, .66, .6][lahm]; groesse(); } } male(t);
+  if (B && werte && TAKT.dran(t)) male(t);
 }
 /* Wasserpflanzen aus js/szene-pflanzen.js: einmal in ein Bild über dem Wasserstreifen, der Shader bewegt sie */
 let krautL = [], krautT = null;
@@ -196,6 +196,6 @@ function tiefe(st) {
 }
 /* Farbe des Lichts für Bilder von Pflanzen und Tieren */
 const ton = st => { const { himmelL, sonneL } = lichter(st); return himmelL.map((v, i) => Math.min(1.08, (v * .55 + sonneL[i] * .5) ** (1 / 2.2))); };
-function weg() { keine(); krautL = []; el?.remove(); wa?.remove(); werte = null; letzt = 0; warte = null; }
+function weg() { keine(); krautL = []; el?.remove(); wa?.remove(); werte = null; TAKT.neu(); warte = null; }
 return { bilder, fertig, bild, weg, male, kraut, tiefe, ton, da, tiere: () => tiere };
 })();

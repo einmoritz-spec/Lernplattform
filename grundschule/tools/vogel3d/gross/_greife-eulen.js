@@ -50,11 +50,11 @@ function greif(alt0, H, o = {}) {
   const K = kette[n], kr = K[2], T = { ...TYP[o.typ || "bussard"], ...o.kopfform }, R = T.auge * (o.gross ?? 1), w = o.wulst ?? T.wulst, ex = T.ex, ey = T.ey;
   const plus = [...schnauze(K, T), ...(w ? [[K[0] + (ex - .04) * kr, K[1] + (ey + R * 1.10) * kr, kr * T.wz, kr * .36, kr * R * (.35 + .35 * w), kr * .32, kr * .25]] : []), ...(o.plus || [])];
   return {
-    kette: breiter(kette, o.breit), plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: o.lidfarbe || "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
-    d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14, frei: T.frei }, federn: 6800, schuppen: o.schuppen ?? 1.7, ...o.d3, wesen: { vform: .12, ...o.wesen } },
-    haken: true, schnabel: { ...hakenschnabel(T, kr, M, weich), ...o.schnabel }, ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), offen: spreite(alt.offen, o.spreite), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
+    kette: breiter(kette, (o.breit ?? 1) * .93), plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: o.lidfarbe || "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
+    d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14, frei: T.frei }, federn: 6800, schuppen: o.schuppen ?? 1.7, huelle: .055, ...o.d3, wesen: { vform: .12, ...o.wesen } },
+    haken: true, schnabel: { ...hakenschnabel(T, kr, M, weich), ...o.schnabel }, schwanz: { ...alt.schwanz, ...o.schwanz }, fluegel: { ...alt.fluegel, ...o.fluegel }, offen: spreite(alt.offen, o.spreite), bein: { ...alt.bein, ...o.bein },
     farbe(p0) {
-      const p = zurueck(p0), amKopf = p.s > .76 && p.ky > -1.05, unten = p.v < (o.grenze ?? .28) - .54 * weich(.26, .50, p.s), teil = amKopf ? o.kopfkleid : unten ? o.unten : o.oben; let c = teil && teil.call(this, p, H) || alt.farbe.call(this, p); c = c && c.c ? c : { c };
+      const p = { ...zurueck(p0), kz: Math.abs(p0.z || 0) / kr }, amKopf = p.s > .76 && p.ky > -1.05, unten = p.v < (o.grenze ?? .28) - .54 * weich(.26, .50, p.s), teil = amKopf ? o.kopfkleid : unten ? o.unten : o.oben; let c = teil && teil.call(this, p, H) || alt.farbe.call(this, p); c = c && c.c ? c : { c };
       if (p.s > .76 && p.kx > -.2) {
         const e = Math.hypot(p.kx - ex, p.ky - ey), stirn = klemm((p.kx - .62) / .35);
         c = { ...c, l: (c.l || 1) * (e < R + .24 ? .5 : .85) * (1 - .5 * stirn), heb: 0 };

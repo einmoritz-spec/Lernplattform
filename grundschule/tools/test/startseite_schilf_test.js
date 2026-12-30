@@ -32,6 +32,16 @@ const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, 
         G.texImage2D = function (...a) { const c = a.at(-1); if (c?.x) { r.n++; const D = c.x.getImageData(0, 0, c.width, c.height).data; if (!D.some((v, i) => i % 4 === 3 && v > 8)) r.leer++; } return x.apply(this, a); }; setTimeout(() => f(r), 6000); }));
       ok("Tiere flackern nicht", r.n > 20 && !r.blatt && !r.leer, r); await p.context().close();
     },
+    async () => {   // Dasselbe für Biber und Otter: einen Auftritt suchen, dann genau dorthin
+      let p = await auf("2026-12-30T17:00:00+01:00", undefined, { szene: { menge: 5 } }); await p.waitForTimeout(1500);
+      const wann = await p.evaluate(() => { const W = {}, t = Szene.jetzt().getTime() / 1000; for (const k of SzTiere.kanaele()) for (let i = 1; i < 120; i++) { const b = SzTiere.auftritt(k.n, Math.floor(t / SzTiere.DAUER) + i); for (const m of b.M) if (!W[m.id]) for (let u = 5; u < SzTiere.DAUER; u += 3) { const z = SzTiere.lage(m, u), q = SzTiere.lage(m, u + 6); if (z?.b === "schwimmen" && q?.b === "schwimmen" && !z.ring && Math.abs(z.x - 720) < 300 && Math.abs(q.x - 720) < 300) { W[m.id] = b.ms + u * 1000; break; } } } return W; }); await p.context().close();
+      ok("Biber und Otter kommen ins Schilf", wann.biber && wann.otter, wann);
+      for (const [id, ms] of Object.entries(wann)) { const p = await auf(new Date(ms).toISOString(), undefined, { szene: { menge: 5 } }), r = await p.evaluate(id => new Promise(f => {
+        const C = CanvasRenderingContext2D.prototype, d = C.drawImage, alt = SzSchilf.setzeTiere, mal = {}, r = { n: 0, leer: 0, karte: 0, blatt: 0 };
+        C.drawImage = function (q, ...a) { if (/tiere\//.test(q.src || "") && a.length > 4) { const k = q.src + a.slice(0, 4); if ((mal[k] = (mal[k] || 0) + 1) > 1) r.blatt++; } return d.call(this, q, ...a); };
+        SzSchilf.setzeTiere = (L, g) => { if (g === "tiere") for (const e of L) if (e.m.id === id) { r.n++; if (!e.c.x) r.karte++; else if (!e.c.x.getImageData(0, 0, e.c.width, e.c.height).data.some((v, i) => i % 4 === 3 && v > 8)) r.leer++; } return alt(L, g); }; let w = 0; const h = setInterval(() => { if (r.n >= 12 || ++w > 80) { clearInterval(h); f(r); } }, 250); }), id);
+        ok(id + " flackert nicht", r.n > 2 && !r.leer && !r.karte && !r.blatt, r); await p.context().close(); }
+    },
     async () => {   // Libellen und Zwergmaus: nach Monat, immer mit gültiger Lage
       for (const [zeit, da, nie] of [["2027-07-15T13:00:00+02:00", /libelle|jungfer/, null], ["2027-01-15T13:00:00+01:00", null, /./]]) { const p = await auf(zeit, undefined, { szene: { voegel: false, menge: 5 } }); await p.waitForTimeout(2500); const L = await p.evaluate(() => SzSchilfKlein.stand()); if (da) ok("im Juli fliegen Libellen", L.some(l => da.test(l.id)) && L.every(l => isFinite(l.x + l.y + l.z) && l.z > 1), L); if (nie) ok("im Januar keine", !L.length, L); await p.context().close(); }
     }

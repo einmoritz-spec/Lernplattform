@@ -102,7 +102,7 @@ const flussSicht = (st, wo) => streifen(st, wo).length > 0;
    Otter, Nutria und Waschbär werden im selben Verhältnis kleiner */
 const NAH = { kolk: .20, schwimm: .165, flach: .165 };
 function flussplan(st, r, id, wo, DAUER, A) {
-  const F = window.SzFlussOrte, [Y0, Y1] = AMFLUSS[wo], L = streifen(st, wo), Y = misch(Y0, Y1, r()), s = L[Math.floor(r() * L.length)], X = u => st.fluss.ort(u, Y).x, O = st.fluss.ort(.5, Y, 0), W = { wo, ende: DAUER - 60, trink: -1, P: [], links: r() < .5, fluss: { Y, cm: O.m / 100, wl: O.y } }; let lo = X(s[0]), hi = X(s[1]);
+  const F = window.SzFlussOrte, [Y0, Y1] = AMFLUSS[wo], L = streifen(st, wo), Y = misch(Y0, Y1, r()), s = L[Math.floor(r() * L.length)], X = u => st.fluss.ort(u, Y).x, O = st.fluss.ort(.5, Y, 0), W = { wo, ende: DAUER - 60, trink: -1, P: [], links: r() < .5, fluss: { Y, cm: O.m / 100, wl: O.y, flach: wo === "flach" } }; let lo = X(s[0]), hi = X(s[1]);
   if (NAH[wo]) W.fluss.cm *= Math.min(1, NAH[wo] * misch(1.65, 1, klemm((st.breit - 390) / 1050, 0, 1)) * st.breit / (130 * W.fluss.cm));
   if (id === "schermaus") W.fluss.cm *= .7;   // sitzt ganz vorn und wäre sonst fast so groß wie der Biber dahinter
   if (/schwimm|kolk|bucht/.test(wo)) return Object.assign(W, { schwimmt: 1, scheibe: wo !== "schwimm", lo, hi });

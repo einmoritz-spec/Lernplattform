@@ -3,6 +3,7 @@
 #nah:active{cursor:grabbing}
 /* Auseinanderlaufende Menüteile dürfen die Seite nicht verbreitern: Handys verkleinern sonst mitten in der Fahrt die ganze Ansicht */
 html.nah-an,html.nah-an body{overflow-x:clip}
+html.nah-dicht #szHimmel,html.nah-dicht #szHimmel>*{visibility:hidden}
 /* Das Bild liegt hinter Menü und Symbolen, direkt über der Landschaft der Startseite */
 .nah-bild{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
 .nah-vor{position:fixed;inset:0;z-index:-1;overflow:hidden;contain:strict;pointer-events:none}
