@@ -1,8 +1,8 @@
 /* Singvögel am senkrechten Halm: seitlich landen, sich mit gespreizten Beinen festhalten, klettern, die Seite wechseln, singen, auffliegen.
    Vorlage sind Fotos von Rohrsängern: Der Halm läuft an der Flanke vorbei, der Bauch hängt frei. Das Bein auf der Halmseite ist angewinkelt und greift oben,
    das andere ist gestreckt und greift tiefer. Der Körper steht schräg, der Kopf bleibt waagerecht, der Schwanz hängt fast senkrecht.
-     const L = Vogel3D.amHalm(saat, { art, r, fuss, neig, von, bis, landen, flucht })   art = B.art
-       r Halbmesser des Halms, fuss wie tief unter dem Vogel der Halm steht (Einheiten des Modells, 1 = HALM.cm(art) cm), neig Schräge [x, z]
+     const L = Vogel3D.amHalm(saat, { art, r, fuss, neig, von, bis, landen, treu })   art = B.art
+       treu: wechselt nicht von selbst die Seite · r Halbmesser des Halms, fuss wie tief unter dem Vogel der Halm steht (Einheiten des Modells, 1 = HALM.cm(art) cm), neig Schräge [x, z]
      L.weiter(s) → Haltung für B.zeichne · L.tu(name) · L.taten · L.punkt(y) → [x, y, z] Mitte des Halms in Höhe y
      L.greif → Höhe zwischen den Füßen (Griffpunkt) · L.seite 1 rechts, -1 links · L.da false, solange er in der Luft ist · L.halm Auslenkung (für die Landschaft)
    Alles, was Kopf und Gefieder tun (schauen, singen, putzen ...), kommt aus Vogel3D.leben und wird hier nur an den Halm gesetzt.
@@ -28,8 +28,8 @@ function amHalm(saat = 1, wahl = {}) {
   const FH = new Feder(hoehe, 4.2, .85), FT = new Feder(TILT, 4, .75), FY = new Feder(dreh, 3.2, .85), FS = new Feder(seite, 3.6, .95), FW = new Feder(0, 7, .8), FR = new Feder(0, 4, .7);
   const klettere = (d, n = 3) => { plan.push({ art: "klettern", d, n }); };
   function starteSchritt(p) { const auf1 = p.d > 0, obenI = seite > 0 ? 0 : 1; /* beim Hinaufklettern greift zuerst der obere Fuß, beim Hinunter der untere */ const i = (p.k || 0) % 2 === 0 === auf1 ? obenI : 1 - obenI; schritt = { i, von: g[i], nach: g[i] + p.d, t: 0, d: zw(.15, .21) }; p.k = (p.k || 0) + 1; }
-  function los(n) {
-    tatname = n; if (n === "klettern") klettere(zw(.9, 1.25), 2 + zz() * 3 | 0); else if (n === "hinunter") klettere(-zw(.8, 1.1), 2 + zz() * 2 | 0);
+  function los(n, w) { /* w: beim Klettern { d, n } Weite und Zahl der Griffe */
+    tatname = n; if (n === "klettern" && w) klettere(w.d, w.n); else if (n === "klettern") klettere(zw(.9, 1.25), 2 + zz() * 3 | 0); else if (n === "hinunter") klettere(-zw(.8, 1.1), 2 + zz() * 2 | 0);
     else if (n === "wechseln") plan.push({ art: "wechseln" }); else if (n === "auffliegen") plan.push({ art: "auffliegen" }); else if (n === "landen") { plan = []; flug = { t: 0, ph: 0, rein: true }; } else L.tu(n);
   }
   /* Flugbahn: im flachen Bogen seitlich heran, das letzte Stück steil aufgerichtet und gebremst */
@@ -47,7 +47,7 @@ function amHalm(saat = 1, wahl = {}) {
       if (schritt) { schritt.t += dt / schritt.d; const u = min(1, schritt.t); g[schritt.i] = mi(schritt.von, schritt.nach, auf(0, 1, u)); if (u >= 1) schritt = null; FH.z = (g[0] + g[1]) / 2 - (OBEN + UNTEN) / 2; }
       else if (wendung) { wendung.t += dt / .36; const u = wendung.t; if (u >= 1) { wendung = null; g = griffe(FH.z, seite); HX.t += 2.2 * cos(dreh); } }
       else if (plan.length) { const p = plan[0]; if (p.art === "klettern") { const ziel = FH.z + p.d; if (p.n-- > 0 && ziel < BIS + h0 && ziel > VON + h0 || (p.k || 0) % 2) starteSchritt(p); else plan.shift(); } else if (p.art === "wechseln") { plan.shift(); wendung = { t: 0 }; seite = -seite; dreh += PI * (zz() < .5 ? 1 : -1); FS.z = seite; FY.z = dreh; } else { plan.shift(); flug = { t: 0, ph: 0, raus: true, w: -(dreh + zw(-.3, .3)) }; HX.t -= 5 * cos(dreh); } }
-      else if (!wahl.still && (naechste -= dt) < 0) { const x = zz(); if (/^(singen|putzen|ruhen)$/.test(L.tat)) naechste = 1; else { los(x < .52 ? (FH.z > h0 + (BIS + VON) / 2 + 1 ? "hinunter" : "klettern") : x < .72 ? "wechseln" : x < .86 ? "hinunter" : "klettern"); naechste = zw(3, 7); } }
+      else if (!wahl.still && (naechste -= dt) < 0) { const x = zz(); if (/^(singen|putzen|ruhen)$/.test(L.tat)) naechste = 1; else { los(x < .52 ? (FH.z > h0 + (BIS + VON) / 2 + 1 ? "hinunter" : "klettern") : x < .72 && !wahl.treu ? "wechseln" : x < .86 ? "hinunter" : "klettern"); naechste = zw(3, 7); } }
     }
     const l = L.weiter(dt), tat = L.tat, h = Object.assign(Vogel3D.haltung(), l);
     /* Anflug und Abflug */

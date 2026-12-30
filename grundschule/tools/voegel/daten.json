@@ -2100,7 +2100,12 @@
    "himmel": 0
   },
   "stufe": 3,
-  "wald": 2
+  "wald": 2,
+  "schilf": 2,
+  "sf": [
+   "weide",
+   "luft"
+  ]
  },
  "eisvogel": {
   "name": "Eisvogel",
@@ -2243,7 +2248,11 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/blaumeise",
    "https://en.wikipedia.org/wiki/Eurasian_blue_tit"
   ],
-  "wald": 3
+  "wald": 3,
+  "schilf": 2,
+  "sf": [
+   "weide"
+  ]
  },
  "kohlmeise": {
   "name": "Kohlmeise",
@@ -2643,7 +2652,11 @@
    "himmel": 2
   },
   "stufe": 2,
-  "wald": 1
+  "wald": 1,
+  "schilf": 2,
+  "sf": [
+   "luft"
+  ]
  },
  "zaunkoenig": {
   "name": "Zaunkönig",
@@ -2691,7 +2704,12 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zaunkoenig",
    "https://de.wikipedia.org/wiki/Zaunk%C3%B6nig"
   ],
-  "wald": 3
+  "wald": 3,
+  "schilf": 2,
+  "sf": [
+   "kante",
+   "knick"
+  ]
  },
  "feldlerche": {
   "name": "Feldlerche",
@@ -3401,7 +3419,11 @@
    "himmel": 2
   },
   "stufe": 2,
-  "wald": 1
+  "wald": 1,
+  "schilf": 4,
+  "sf": [
+   "luft"
+  ]
  },
  "mehlschwalbe": {
   "name": "Mehlschwalbe",
@@ -3854,6 +3876,12 @@
   "satz": "Bartmeisenpaare bleiben ihr Leben lang zusammen.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Bartmeise"
+  ],
+  "schilf": 7,
+  "sf": [
+   "halm",
+   "rispe",
+   "kante"
   ]
  },
  "baumfalke": {
@@ -4096,6 +4124,13 @@
   "satz": "Seine blaue Kehle leuchtet auch in ultraviolettem Licht, das nur Vögel sehen, wir Menschen nicht.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Blaukehlchen"
+  ],
+  "schilf": 5,
+  "sf": [
+   "rispe",
+   "knick",
+   "halm",
+   "schlamm"
   ]
  },
  "braunkehlchen": {
@@ -5343,7 +5378,13 @@
    "salzwiese": 1,
    "himmel": 0
   },
-  "stufe": 2
+  "stufe": 2,
+  "schilf": 8,
+  "sf": [
+   "rispe",
+   "halm",
+   "weide"
+  ]
  },
  "rohrweihe": {
   "name": "Rohrweihe",
@@ -8774,6 +8815,10 @@
   "satz": "Sie gräbt lange Brutröhren in sandige Steilwände.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/uferschwalbe"
+  ],
+  "schilf": 2,
+  "sf": [
+   "luft"
   ]
  },
  "mittelspecht": {
@@ -9348,5 +9393,258 @@
    "https://www.oiseaux.net/birds/eurasian.three-toed.woodpecker.html"
   ],
   "selten": 2
+ },
+ "teichrohrsaenger": {
+  "name": "Teichrohrsänger",
+  "latein": "Acrocephalus scirpaceus",
+  "laenge": 13,
+  "laenge_bereich": [
+   12.5,
+   14
+  ],
+  "spannweite": 19,
+  "monate": [
+   0,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Er flicht sein Nest um mehrere Schilfhalme, sodass es über dem Wasser hängt.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/teichrohrsaenger/"
+  ],
+  "schilf": 9,
+  "sf": [
+   "halm",
+   "knick"
+  ]
+ },
+ "drosselrohrsaenger": {
+  "name": "Drosselrohrsänger",
+  "latein": "Acrocephalus arundinaceus",
+  "laenge": 19,
+  "laenge_bereich": [
+   18,
+   20
+  ],
+  "spannweite": 27,
+  "monate": [
+   0,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Sein lautes Lied klingt wie „karre karre kiet kiet“, manchmal sogar nachts.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/drosselrohrsaenger/"
+  ],
+  "schilf": 5,
+  "sf": [
+   "rispe",
+   "halm"
+  ]
+ },
+ "schilfrohrsaenger": {
+  "name": "Schilfrohrsänger",
+  "latein": "Acrocephalus schoenobaenus",
+  "laenge": 12.5,
+  "laenge_bereich": [
+   11.5,
+   13
+  ],
+  "spannweite": 19,
+  "monate": [
+   0,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Beim Singen steigt er steil in die Luft und schwebt dann langsam ins Schilf zurück.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schilfrohrsaenger/",
+   "https://en.wikipedia.org/wiki/Sedge_warbler"
+  ],
+  "schilf": 6,
+  "sf": [
+   "rispe",
+   "halm",
+   "weide"
+  ]
+ },
+ "rohrschwirl": {
+  "name": "Rohrschwirl",
+  "latein": "Locustella luscinioides",
+  "laenge": 14,
+  "laenge_bereich": [
+   13.5,
+   15
+  ],
+  "spannweite": 20,
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 2,
+   "tag": 1,
+   "abend": 3,
+   "nacht": 3
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Sein Lied ist ein langes Schwirren, das eher nach einem Insekt klingt als nach einem Vogel.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rohrschwirl/"
+  ],
+  "schilf": 3,
+  "sf": [
+   "halm",
+   "knick"
+  ]
+ },
+ "beutelmeise": {
+  "name": "Beutelmeise",
+  "latein": "Remiz pendulinus",
+  "laenge": 11,
+  "laenge_bereich": [
+   10,
+   11.5
+  ],
+  "spannweite": 17,
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "unsicher": [
+   "spannweite"
+  ],
+  "satz": "Ihr Nest aus weicher Pflanzenwolle hängt wie ein Beutel an einem Zweig.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/beutelmeise/"
+  ],
+  "schilf": 4,
+  "sf": [
+   "halm",
+   "rispe",
+   "weide"
+  ]
  }
 }
