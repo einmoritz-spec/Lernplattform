@@ -1,0 +1,532 @@
+{
+ "thema": "musik/orff",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Lang oder kurz?",
+   "kurz": "Lehrkraft spielt Triangel, Klanghölzer, Becken (frei hängend), Trommel. Dann: Klanghölzer, Klanghölzer, Triangel, Trommel.",
+   "s": {
+    "titel": "Lang oder kurz?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Triangel, Klanghölzer, Becken, Trommel, Buntstift.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzEwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzYwJyB5PSc0JyB3aWR0aD0nMzUwJyBoZWlnaHQ9JzkyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nMTMwJyBjeT0nNTAnIHI9JzE2JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzE5MCcgeT0nNjQnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPmt1cno8L3RleHQ+PHJlY3QgeD0nNDkwJyB5PSc0JyB3aWR0aD0nMzUwJyBoZWlnaHQ9JzkyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PGxpbmUgeDE9JzUyMCcgeTE9JzUwJyB4Mj0nNjYwJyB5Mj0nNTAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMTMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzcwMCcgeT0nNjQnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPmxhbmc8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1111,
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Höre jeden Klang. Male Punkt oder Strich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTc4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjInIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4xPC90ZXh0PjxyZWN0IHg9JzIyOScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScxNzAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScyNDcnIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4yPC90ZXh0PjxyZWN0IHg9JzQ1NCcgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScxNzAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NzInIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4zPC90ZXh0PjxyZWN0IHg9JzY3OScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScxNzAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc2OTcnIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz40PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1978,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTc4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjInIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4xPC90ZXh0PjxsaW5lIHgxPSc0NCcgeTE9JzEwNCcgeDI9JzE3NCcgeTI9JzEwNCcgc3Ryb2tlPSdyZ2IoMjAwLDQwLDQwKScgc3Ryb2tlLXdpZHRoPScxMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzE3MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPjI8L3RleHQ+PGNpcmNsZSBjeD0nMzM0JyBjeT0nMTA0JyByPScxNicgZmlsbD0ncmdiKDIwMCw0MCw0MCknLz48cmVjdCB4PSc0NTQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDcyJyB5PSc0MicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+MzwvdGV4dD48bGluZSB4MT0nNDk0JyB5MT0nMTA0JyB4Mj0nNjI0JyB5Mj0nMTA0JyBzdHJva2U9J3JnYigyMDAsNDAsNDApJyBzdHJva2Utd2lkdGg9JzEzJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+NDwvdGV4dD48Y2lyY2xlIGN4PSc3ODQnIGN5PScxMDQnIHI9JzE2JyBmaWxsPSdyZ2IoMjAwLDQwLDQwKScvPjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "Höre vier Klänge nacheinander. Male sie.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTUwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMTQyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PC9zdmc+",
+     "ratio": 0.1667,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTUwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMTQyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nMTI1JyBjeT0nNzUuMCcgcj0nMTYnIGZpbGw9J3JnYigyMDAsNDAsNDApJy8+PGNpcmNsZSBjeD0nMzQwJyBjeT0nNzUuMCcgcj0nMTYnIGZpbGw9J3JnYigyMDAsNDAsNDApJy8+PGxpbmUgeDE9JzQ5NScgeTE9Jzc1LjAnIHgyPSc2MjAnIHkyPSc3NS4wJyBzdHJva2U9J3JnYigyMDAsNDAsNDApJyBzdHJva2Utd2lkdGg9JzEzJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3NzAnIGN5PSc3NS4wJyByPScxNicgZmlsbD0ncmdiKDIwMCw0MCw0MCknLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Male eine Reihe. Spiele sie nur auf der Triangel.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTgwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE4MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMTcyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PC9zdmc+",
+     "ratio": 0.2,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: Strich, Punkt, Strich. Beim Punkt halte ich die Triangel gleich fest.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "text": "Wie wird ein Triangelklang kurz? Zeig es.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Fell, Holz oder Metall?",
+   "kurz": "Lehrkraft spielt verdeckt: 1 Triangel, 2 Xylofon, 3 Trommel, 4 Klanghölzer. Die Kinder ordnen nach Material.",
+   "s": {
+    "titel": "Fell, Holz oder Metall?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Instrumente und eine Schellentrommel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was schwingt: Fell, Holz oder Metall? Schreibe jedes Wort in eine Spalte.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "text": "**Triangel · Xylofon · Trommel · Becken · Klanghölzer · Glockenspiel**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Fell",
+       "Holz",
+       "Metall"
+      ],
+      [
+       "Handtrommel",
+       "[Xylofon]",
+       "[Triangel]"
+      ],
+      [
+       "[Trommel]",
+       "[Klanghölzer]",
+       "[Becken]"
+      ],
+      [
+       "",
+       "",
+       "[Glockenspiel]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Du siehst die Instrumente nicht. Höre und kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Klang",
+       "Fell",
+       "Holz",
+       "Metall"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "[X]"
+      ],
+      [
+       "2",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "3",
+       "[X]",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "[X]",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Klopfe auf die Schellentrommel. Dann schüttle sie. Warum passt sie in zwei Spalten?",
+     "loesung": "Sie hat ein Fell und Schellen aus Metall. Beim Klopfen schwingt das Fell. Beim Schütteln klingen die Schellen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Hoch und tief am Stabspiel",
+   "kurz": "Lehrkraft spielt verdeckt vier Tonpaare: c und c' (hoch), c' und e, d und a, g und c. Kinder hören höher oder tiefer.",
+   "s": {
+    "titel": "Hoch und tief",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** ein Stabspiel und einen Schlägel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Schlage locker aus dem Handgelenk. Der Schlägel federt sofort wieder hoch.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schlage den längsten und den kürzesten Stab an. Kreuze an.",
+     "text": "Der längste Stab klingt:\n- hoch\n+ tief\nDer kürzeste Stab klingt:\n+ hoch\n- tief",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "niveau": 1,
+     "typ": "auswahl",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "Du siehst das Stabspiel nicht. Höre zwei Töne. Ist der zweite höher oder tiefer?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Tonpaar",
+       "höher",
+       "tiefer"
+      ],
+      [
+       "1",
+       "[X]",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "[X]"
+      ],
+      [
+       "3",
+       "[X]",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Drei Stäbe aus einem Stabspiel sind 18 cm, 24 cm und 21 cm lang. Ordne sie. Begründe dann.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "tiefster Ton",
+       "mittlerer Ton",
+       "höchster Ton"
+      ],
+      [
+       "[24 cm]",
+       "[21 cm]",
+       "[18 cm]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "Der längste Stab klingt am tiefsten. Je kürzer der Stab ist, desto höher ist sein Ton.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Richtig spielen, damit es klingt",
+   "kurz": "Die Kinder lernen Spielregeln für Triangel, Becken, Stabspiel und Trommel, finden Fehler und erklären sie mit der Schwingung.",
+   "s": {
+    "titel": "Richtig spielen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Triangel, zwei Becken, Rahmentrommel, Stabspiel und Schlägel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "Klang und Schwingung",
+     "text": "Ein Klang entsteht, wenn etwas schnell hin und her schwingt. Wer das Instrument festhält, stoppt die Schwingung.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "So spielst du richtig. Verbinde. Probiere es dann aus.",
+     "text": "Triangel = an der Schnur halten\nzwei Becken = nur an den Lederriemen halten\nStabspiel = Schlägel sofort hochfedern lassen\nRahmentrommel = mit den Fingern spielen",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "niveau": 1,
+     "typ": "zuordnen",
+     "sym": [
+      "verbinden"
+     ]
+    },
+    {
+     "anw": "Hier stimmt etwas nicht. Schreibe auf, wie es richtig geht.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Das macht das Kind",
+       "So ist es richtig"
+      ],
+      [
+       "Ali hält die Triangel am Metall fest.",
+       "[Er hält sie nur an der Schnur.]"
+      ],
+      [
+       "Mia lässt den Schlägel auf dem Stab liegen.",
+       "[Der Schlägel federt sofort hoch.]"
+      ],
+      [
+       "Ben hält die zwei Becken am Metall.",
+       "[Er hält sie an den Lederriemen.]"
+      ],
+      [
+       "Lea haut fest auf das Glockenspiel.",
+       "[Sie schlägt sanft an.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "92,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum klingt die Triangel bei Ali nicht lange? Erkläre mit dem Wort „schwingen“.",
+     "loesung": "Seine Hand hält das Metall fest. Dann kann die Triangel nicht mehr schwingen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "text": "Wann ist Festhalten beim Musizieren trotzdem nützlich? Nenne ein Beispiel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: wenn am Ende des Stücks alle Klänge gleichzeitig aufhören sollen.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

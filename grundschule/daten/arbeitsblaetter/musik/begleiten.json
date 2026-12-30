@@ -1,0 +1,420 @@
+{
+ "thema": "musik/begleiten",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Bruder Jakob begleiten: Grundschlag, Ostinato, Bordun",
+   "kurz": "Lehrkraft singt „Bruder Jakob“ in F oder spielt es aus der App ohne Begleitung. Die Kinder patschen, klatschen und spielen dazu.",
+   "s": {
+    "titel": "Bruder Jakob begleiten",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** das Lied „Bruder Jakob“ und die Klangbausteine f, c, e und h.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Patsche den **Grundschlag** zum Lied. Male für jeden Schlag einen Punkt, auch bei der Pause.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Bru",
+       "der",
+       "Ja",
+       "kob"
+      ],
+      [
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]"
+      ],
+      [
+       "schläfst",
+       "du",
+       "noch?",
+       "(Pause)"
+      ],
+      [
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein **Ostinato** ist ein Muster, das immer gleich wiederholt wird. Kreuze jedes Ostinato an. Spiele eines zum Lied.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen",
+      "spielen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "\n+ patsch klatsch patsch klatsch,   patsch klatsch patsch klatsch\n- patsch patsch klatsch klatsch,   stampf klatsch patsch patsch\n+ stampf stampf klatsch klatsch,   stampf stampf klatsch klatsch\n- klatsch klatsch stampf stampf,   stampf stampf klatsch klatsch",
+     "nebeneinander": false,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Ein **Bordun** sind hier zwei Töne, die immer mitklingen. Spiele zum Lied erst f und c, dann e und h. Welches Paar passt? Schreibe auf, was du beim anderen hörst.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "spielen",
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "\n+ f und c\n- e und h",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: e und h klingen schief.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Zwei Grundtöne für Hänsel und Gretel",
+   "kurz": "Lehrkraft singt „Hänsel und Gretel“ oder spielt es aus der App ohne Begleitung. Die Kinder begleiten mit den Grundtönen d und a.",
+   "s": {
+    "titel": "Zwei Töne begleiten ein Lied",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Klangbausteine d und a.\n**Akkord** D hat den **Grundton** d, A und A7 haben a. Er gilt bis zum nächsten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "lied": "haensel-und-gretel",
+     "titel": false,
+     "text": true,
+     "akk": true,
+     "str": false,
+     "quelle": true,
+     "gr": "klein",
+     "tr": 0,
+     "typ": "liedblatt"
+    },
+    {
+     "anw": "Schreibe die Grundtöne zur 1. Zeile. Spielt und singt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1. Zeile",
+       "d",
+       "[d]",
+       "[a]",
+       "[d]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nun Zeile 2 bis 4. „Sie“ ist noch kein Takt. Spielt das ganze Lied.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "2. Zeile",
+       "[d]",
+       "[d]",
+       "[a]",
+       "[d]"
+      ],
+      [
+       "3. Zeile",
+       "[a]",
+       "[a]",
+       "[d]",
+       "[d]"
+      ],
+      [
+       "4. Zeile",
+       "[d]",
+       "[d]",
+       "[a]",
+       "[d]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tom spielt nur d. Wo stört das? Warum?",
+     "loesung": "Wo a steht. d passt nicht zu A und A7.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Bordun oder Grundtöne: Was passt zum Akkord?",
+   "kurz": "Lehrkraft singt „Auf uns’rer Wiese gehet was“ oder spielt es aus der App ohne Begleitung. Die Kinder prüfen Bordun und Grundtöne.",
+   "s": {
+    "titel": "Was passt, was stört?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** das Lied „Auf uns’rer Wiese gehet was“ und Klangbausteine g, c und d.\nZum Akkord passen seine Töne. Der **Bordun** g und d klingt immer weiter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Welche Töne jedes Akkords sind auch im Bordun? Schreibe sie auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Akkord",
+       "Töne des Akkords",
+       "auch im Bordun"
+      ],
+      [
+       "G",
+       "g   h   d",
+       "g und d"
+      ],
+      [
+       "C",
+       "c   e   g",
+       "[nur g]"
+      ],
+      [
+       "D",
+       "d   fis   a",
+       "[nur d]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,60,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe zu jedem Akkord seinen **Grundton**. Zwei Akkorde in einem Takt brauchen zwei Töne. Spielt diese zwei Liedteile.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Takt",
+       "uns’rer Wiese",
+       "gehet was,",
+       "watet durch die",
+       "Sümpfe."
+      ],
+      [
+       "Akkord",
+       "G",
+       "D",
+       "C   D",
+       "G"
+      ],
+      [
+       "Grundton",
+       "[g]",
+       "[d]",
+       "[c   d]",
+       "[g]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "26,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "Takt",
+       "Fängt die Frösche:",
+       "schnapp, schnapp,",
+       "klappert lustig:",
+       "klapperdiklapp."
+      ],
+      [
+       "Akkord",
+       "G",
+       "C",
+       "D",
+       "G"
+      ],
+      [
+       "Grundton",
+       "[g]",
+       "[c]",
+       "[d]",
+       "[g]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "26,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Plane eine Begleitung, die nie stört und den Bordun nutzt. Was spielst du bei G, bei C und bei D? Begründe.",
+     "loesung": "Zum Beispiel: Bei G den Bordun g und d, beide passen. Bei C nur c, bei D nur d. Der Grundton passt immer.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    }
+   ]
+  }
+ ]
+}
