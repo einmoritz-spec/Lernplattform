@@ -40,6 +40,8 @@ Welche Felder eine Art braucht, zeigt ihre alte Zeichnung (`git show f8bda8fc:gr
 - Farben als `"#rrggbb"`, `misch`, `hell`, `dunkel`, Verlauf als Liste vom Ansatz zur Spitze oder `(x, y) => Farbe`.
 
 ## Regeln
+- Eine Farbfunktion bei `stiel` und `koerper` muss `Pflanze3D.F("#…")` liefern, reiner Text wird dort nicht umgewandelt. Dunkles Braun wirkt schnell rot, für Trockenes ein graueres Braun nehmen.
+- Fotos zum Vergleich: `fotos.py` (botanikus.de) oder GBIF (`api.gbif.org`, `mediaType=StillImage`).
 - Grün eher gedämpft und warm wählen (`#48702c` bis `#6d9150`), der Schattierer hellt auf. Blütenfarben wie auf den Fotos, nicht bunter.
 - Höchstens 100 000 Dreiecke groß und 6000 klein, Bauzeit groß unter 300 ms.
 - Haare fein und sparsam, sie dürfen von weitem nicht als Punkte auffallen.

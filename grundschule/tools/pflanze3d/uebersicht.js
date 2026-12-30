@@ -14,7 +14,7 @@ const bl=b.blick||a.blick||[0,G[4]*.85,0],nw=a.nah||G[4]*.4;if(${nah})male(W,H,P
 f.append(n);r.weg();}return fehlt.length?"ohne Datenblatt: "+fehlt.join(", "):"alle "+${ids.length}+" gezeichnet, Fehler "+g.getError();};</script>`;
 (async () => {
   const s = http.createServer((r, a) => { const u = r.url.split("?")[0]; if (u === "/") { a.setHeader("content-type", "text/html; charset=utf-8"); return a.end(SEITE); } if (u.endsWith(".js")) a.setHeader("content-type", "text/javascript; charset=utf-8"); try { a.end(fs.readFileSync(path.join(JS, u))); } catch { a.statusCode = 404; a.end(); } }).listen(0);
-  const namen = {}; for (const m of fs.readFileSync(path.join(JS, "szene-pflanzen.js"), "utf8").matchAll(/^\s*"?([a-z0-9]+)"?: \{ n: "([^"]+)"/gm)) namen[m[1]] = m[2];
+  const namen = {}; for (const m of fs.readFileSync(path.join(JS, "szene-pflanzen-arten.js"), "utf8").matchAll(/^\s*"?([a-z0-9]+)"?: \{ n: "([^"]+)"/gm)) namen[m[1]] = m[2];
   const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }), p = await b.newPage({ viewport: { width: spalten * Z, height: 800 }, deviceScaleFactor: spalten > 5 ? 1.5 : 2 }); p.on("pageerror", e => console.log("Fehler:", e.message));
   try { await p.goto(`http://127.0.0.1:${s.address().port}/`); console.log(await p.evaluate(n => window.los(n), namen)); await p.screenshot({ path: ziel, fullPage: true }); console.log(ziel); } finally { await b.close(); s.close(); }
 })().catch(e => { console.error(e.message || e); process.exit(1); });
