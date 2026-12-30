@@ -19,6 +19,16 @@ Mathe, Englisch, Physik, Biologie, Chemie und Grundschule unter einer Adresse. O
 
 **Starten:** GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`).
 
+## Große Bilder der Startseite: Repo Lernplattform-Dateien
+
+Eine GitHub-Seite darf höchstens 1 GB groß sein. Die gebackenen Bilder und 3D-Modelle der Startseite (`grundschule/bilder/voegel`, `tiere`, `wald`, `pflanzen`, dazu neue Landschaften) liegen deshalb im Repo `Lernplattform-Dateien` unter `docs/grundschule/bilder/…` und werden als eigene GitHub-Seite daneben veröffentlicht (Settings → Pages → Branch `main`, Ordner `/docs`). Der Server ist derselbe, also gilt dieselbe Herkunft: kein CORS, Leinwand und WebGL gehen wie immer.
+- **Im Code** steht vor solchen Pfaden immer `BILDORT` (`BILDORT + "bilder/voegel/…"`, festgelegt oben in `grundschule/js/szene-grund.js`). Online zeigt es auf `/Lernplattform-Dateien/grundschule/`, lokal und in der Windows-App ist es leer.
+- **Lokal** beide Repos nebeneinander klonen und `python3 grundschule/tools/bilder_verknuepfen.py` aufrufen. Danach sind die Ordner Verknüpfungen: Server, Tests und Werkzeuge arbeiten wie bisher, geschrieben wird ins andere Repo.
+- **Zweige von vor dem Umzug:** main nicht selbst hineinmergen, sondern alles committen und `git fetch origin main; git show origin/main:grundschule/tools/bilder_verknuepfen.py | python3 -` aufrufen. Das Skript bringt die eigenen Bilder hinüber, führt die Verzeichnisse zusammen und mergt main.
+- **Reihenfolge beim Veröffentlichen:** erst die Bilder in `Lernplattform-Dateien`, dann den Code hier. Bilder mit neuem Zuschnitt brauchen eine neue Stempelnummer.
+- **Offline:** `sw.js` erkennt am `stand.txt` der zweiten Seite, ob sich dort etwas geändert hat, `gemeinsam/offline.js` liest die Dateilisten beider Repos.
+- **Prüfen:** `node grundschule/tools/test/bildort_test.js` (eigener Server, ahmt beide Seiten nach).
+
 ## Schutz vor Datenverlust
 
 - `gemeinsam/zusammen.js` (Grundschule, vor `sync.js`): mischt zwei Stände Eintrag für Eintrag (Sync und zwei offene Fenster). Neue Werkzeuge mit eigenem localStorage-Schlüssel speichern über `Zusammen.ablage(key, () => daten)` und `.sichern()`, nie mit blindem `setItem` beim Schließen. Schlägt Speichern fehl, zeigt die Speicherwache einen Hinweis und versucht es weiter.
@@ -88,6 +98,8 @@ Beim Heranzoomen liegt der Vogel vor demselben Baum: `st.ohneBaum` ist die Lands
 
 **Wenden im Flug:** Freie Flüge laufen über `bogen()` in `js/szene-voegel.js`, eine Kurve durch den Raum. Sie liefert mit `gier` die Blickrichtung (0 zur Seite, 90 vom Betrachter weg, -90 auf ihn zu) und mit `neig` die Schräglage in der Kurve. `wendebild()` wählt dazu das nächste Bild aus `bilder/voegel/<id>-d.webp` (Maße in `<id>-d.json`, gerechnet mit `tools/voegel/wenden.js`). Das Blatt wird erst geholt, wenn bei einem Vogel eine Kurve bevorsteht. Vögel nie durch Stauchen drehen, das sieht flach aus.
 
+**Watvögel mit Küken** (`js/szene-kueken.js`): Zur Brutzeit führen am Strand fünf Arten ihre Küken: Austernfischer, Säbelschnäbler, Sand- und Seeregenpfeifer, Rotschenkel. `FAMILIE` sagt, von wann bis wann, wie viele Küken und wie viele Altvögel, `los` wie oft die Art drankommt, `OFT` wie häufig. Die Familie läuft vom Rand herein und bleibt mindestens eine Viertelstunde, denn Küken können nicht fliegen. `SZENEN` enthält die Begegnungen (wärmen, ducken, Wettlauf, Kabbelei, füttern, nachmachen, Flügelchen üben). Neue Szene: Eintrag mit Gewicht `g` und Ablauf `spiel`. Andere Begegnungen lassen Familien in Ruhe (`m.familie`). Test: `tools/test/startseite_kueken_test.js`.
+
 **Wie viele Tiere?** Der Regler in den Einstellungen (`gsp.szene.menge`, 1 bis 5, Mitte ist der Normalfall) wirkt über `Szene.viel()` auf Vögel und Säugetiere: `zahl` streckt die Höchstzahl, `oft` die Wahrscheinlichkeit eines Besuchs, `neues` die Begegnungen, `dauer` die Länge der Fenster. Bis Stufe 3 bleibt jedes Tier mindestens 15 Minuten, ab Stufe 4 kürzer. Kanäle mit `stufe` gibt es erst ab dieser Stufe.
 
 Die Bilder in `bilder/voegel/` sind aus eigenen räumlichen Modellen mit einzelnen Federn gebacken: `tools/voegel/LIES_MICH.md` erklärt, wie eine Art beschrieben, angesehen und mit `node tools/voegel/backen.js <art>` neu gebacken wird. Test: `tools/test/startseite_voegel_test.js` (Port 8765) rechnet ganze Tage durch.
@@ -137,7 +149,7 @@ Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Port
 
 ## Sammlung
 
-`grundschule/js/sammlung.js` + `css/sammlung.css`: Vögel, Säugetiere und Pflanzen, die man auf der Startseite antippt, kommen in die Sammlung (`#/sammlung`, Menü). Tippen, Namensschild, Speichern (`gsp.funde`, wird abgeglichen) und die Seite liegen nur hier. Die Szene meldet sich mit `Sammlung.quelle("vogel" | "tier" | "pflanze", { ART, treffer, portraet, getippt })` an, Felder im Kopf der Datei; ohne Quelle bleibt der Menüeintrag verborgen. Kennungen in `ART` nie umbenennen, daran hängt der Fund. Noch nicht Entdecktes steht als Umriss ohne Namen da. Vögel und Säugetiere zeigen Bilder aus ihren 3D-Modellen (`bilder/voegel/portraet/`, `bilder/tiere/portraet/`, `Sammlung.bild()`): `<name>-k.webp` auf den Karten, `<name>.webp` mit 1200 Punkten in der Großansicht. Nach jeder Änderung an einem Modell `node grundschule/tools/portraet/backen.js <name>` laufen lassen; wo eine Art sitzt, steht oder schwimmt, regelt `tools/portraet/arten.js`. Prüfen: `node grundschule/tools/test/sammlung_test.js` (Server auf 8765).
+`grundschule/js/sammlung.js` + `css/sammlung.css`: Vögel, Säugetiere und Pflanzen, die man auf der Startseite antippt, kommen in die Sammlung (`#/sammlung`, Menü). Tippen, Namensschild, Speichern (`gsp.funde`, wird abgeglichen) und die Seite liegen nur hier. Die Szene meldet sich mit `Sammlung.quelle("vogel" | "tier" | "pflanze", { ART, treffer, portraet, getippt })` an, Felder im Kopf der Datei; ohne Quelle bleibt der Menüeintrag verborgen. Kennungen in `ART` nie umbenennen, daran hängt der Fund. Noch nicht Entdecktes steht als Umriss ohne Namen da. Vögel und Säugetiere zeigen Bilder aus ihren 3D-Modellen (`bilder/voegel/portraet/`, `bilder/tiere/portraet/`, `Sammlung.bild()`): `<name>-k.webp` auf den Karten, `<name>.webp` mit 1200 Punkten in der Großansicht. Nach jeder Änderung an einem Modell `node grundschule/tools/portraet/backen.js <name>` laufen lassen; wo eine Art sitzt, steht oder schwimmt, regelt `tools/portraet/arten.js`. Die Großansicht fährt am Handy von unten herein und wieder hinaus (`fahre()`). Während der Fahrt ändert sich im Blatt nichts: Der Knopf „Fotos und Stimme“ steht vorher fest, gerechnete Pflanzen und das große Bild kommen erst danach und blenden über (`wechsle()`). Prüfen: `node grundschule/tools/test/sammlung_test.js` (Server auf 8765).
 
 ## Als App installieren
 
