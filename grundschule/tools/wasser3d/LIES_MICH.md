@@ -24,7 +24,7 @@ node packen.js /tmp/vorschau.html
 ```
 
 ## Was die Tiere tun
-- Bachforelle und Äsche: `stehen`, `ziehen`, `schnappen`, `fliehen`. Sie stehen mit dem Kopf gegen die Strömung.
+- Bachforelle und Äsche: `stehen`, `ziehen`, `schnappen`, `fliehen`. Im Fluss kommt die Strömung auf uns zu (`strom: [0, .28]`): Stehende Fische schauen schräg ins Bild hinein, beim Ziehen schwimmen sie quer in beide Richtungen. In der Vorschau läuft sie nach rechts.
 - Elritze: Schwarm, `fliehen`. Groppe: `liegen`, `huschen`. Edelkrebs und Larve: `ruhen`, `laufen`, der Krebs auch `drohen` und `fliehen`.
 - Die Schwanzschläge folgen Messungen an Forellen (Webb u. a. 1984).
 
