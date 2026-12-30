@@ -1,0 +1,525 @@
+{
+ "thema": "musik/formen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Gleich oder anders?",
+   "kurz": "Lehrkraft singt auf „la“ oder spielt aus der App: „Hänsel und Gretel“ und „Ich geh’ mit meiner Laterne“.",
+   "s": {
+    "titel": "Gleich oder anders?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Buntstifte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre „Hänsel und Gretel“. Male gleiche Formen gleich an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyMicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjE8L3RleHQ+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSczMzQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nMjQ3JyB5PSc0MicgZm9udC1zaXplPSczNCc+MjwvdGV4dD48cmVjdCB4PSc0NTQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxyZWN0IHg9JzQ5MycgeT0nNTcnIHdpZHRoPScxMzInIGhlaWdodD0nMTMyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNDcyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MzwvdGV4dD48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9Jzc4NCcgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PSc2OTcnIHk9JzQyJyBmb250LXNpemU9JzM0Jz40PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2435754189944134,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Kreise in einer Farbe, das Viereck in einer anderen.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3JnYigyNTUsMjEzLDc5KScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nMjInIHk9JzQyJyBmb250LXNpemU9JzM0Jz4xPC90ZXh0PjxyZWN0IHg9JzIyOScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PGNpcmNsZSBjeD0nMzM0JyBjeT0nMTIzJyByPSc2OCcgZmlsbD0ncmdiKDI1NSwyMTMsNzkpJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyNDcnIHk9JzQyJyBmb250LXNpemU9JzM0Jz4yPC90ZXh0PjxyZWN0IHg9JzQ1NCcgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHJlY3QgeD0nNDkzJyB5PSc1Nycgd2lkdGg9JzEzMicgaGVpZ2h0PScxMzInIGZpbGw9J3JnYigxMDAsMTgxLDI0NiknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzQ3MicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjM8L3RleHQ+PHJlY3QgeD0nNjc5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSc3ODQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSdyZ2IoMjU1LDIxMyw3OSknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzY5NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjQ8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Höre das Laternenlied. Male für jeden Teil eine Form. Klingt er gleich, male die gleiche Form.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzIyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MTwvdGV4dD48cmVjdCB4PScyMjknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjI8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PSc0NzInIHk9JzQyJyBmb250LXNpemU9JzM0Jz4zPC90ZXh0PjxyZWN0IHg9JzY3OScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2435754189944134,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: Kreis, Kreis, Viereck, Viereck.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyMicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjE8L3RleHQ+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSczMzQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nMjQ3JyB5PSc0MicgZm9udC1zaXplPSczNCc+MjwvdGV4dD48cmVjdCB4PSc0NTQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxyZWN0IHg9JzQ5MycgeT0nNTcnIHdpZHRoPScxMzInIGhlaWdodD0nMTMyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNDcyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MzwvdGV4dD48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxyZWN0IHg9JzcxOCcgeT0nNTcnIHdpZHRoPScxMzInIGhlaWdodD0nMTMyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Male selbst vier Formen. Klatsche beim Kreis. Stampfe beim Viereck.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzIyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MTwvdGV4dD48cmVjdCB4PScyMjknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjI8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PSc0NzInIHk9JzQyJyBmb250LXNpemU9JzM0Jz4zPC90ZXh0PjxyZWN0IHg9JzY3OScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2435754189944134,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: klatschen, stampfen, stampfen, klatschen.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyMicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjE8L3RleHQ+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48cmVjdCB4PScyNjgnIHk9JzU3JyB3aWR0aD0nMTMyJyBoZWlnaHQ9JzEzMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjI8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48cmVjdCB4PSc0OTMnIHk9JzU3JyB3aWR0aD0nMTMyJyBoZWlnaHQ9JzEzMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzQ3MicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjM8L3RleHQ+PHJlY3QgeD0nNjc5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSc3ODQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Die Vogelhochzeit: Strophe und Refrain",
+   "kurz": "Die Klasse singt „Die Vogelhochzeit“, findet den Refrain, schreibt die Reihenfolge auf und dichtet eine Strophe.",
+   "s": {
+    "titel": "Strophe und Refrain",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: einen gelben Stift. Singt zuerst „Die Vogelhochzeit“.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Der **Refrain** kommt immer wieder. Male ihn gelb an.",
+     "loesung": "Gelb: die zwei Zeilen mit „Fiderallala“.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Ein Vogel wollte Hochzeit machen in dem grünen Walde."
+      ],
+      [
+       "Fiderallala, fiderallala, fiderallalalala!"
+      ],
+      [
+       "Die Amsel war die Braute, trug einen Kranz von Raute."
+      ],
+      [
+       "Fiderallala, fiderallala, fiderallalalala!"
+      ]
+     ],
+     "zl": 4,
+     "sp": 1,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nach jeder **Strophe** kommt der Refrain. Ihr singt vier Strophen. Schreibe S für Strophe und R für Refrain.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "S",
+       "[R]",
+       "[S]",
+       "[R]",
+       "[S]",
+       "[R]",
+       "[S]",
+       "[R]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "text": "In jeder Strophe ist der Text [neu]. Im Refrain ist der Text [gleich].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Dichte eine neue Strophe. Sie soll sich reimen. Singt sie mit dem Refrain.",
+     "loesung": "Zum Beispiel: Die kleine Maus,\ndie tanzt im ganzen Haus.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Lieder mit Buchstaben beschreiben",
+   "kurz": "Lehrkraft singt oder spielt aus der App: „Hänsel und Gretel“, „Still, still, still“ und „Kuckuck, Kuckuck“.",
+   "s": {
+    "titel": "Teile bekommen Buchstaben",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "So geht es",
+     "text": "Gleiche Melodie: gleicher Buchstabe.\nNeue Melodie: neuer Buchstabe.\nEin wenig verändert: Buchstabe mit Strich, zum Beispiel A’ (sprich „A Strich“).",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Singt „Hänsel und Gretel“. Schreibe zu jedem Teil den Buchstaben.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Teil",
+       "So beginnt der Teil",
+       "Buchstabe"
+      ],
+      [
+       "1",
+       "Hänsel und Gretel …",
+       "A"
+      ],
+      [
+       "2",
+       "Es war so finster …",
+       "[A]"
+      ],
+      [
+       "3",
+       "Sie kamen an ein Häuschen …",
+       "[B]"
+      ],
+      [
+       "4",
+       "Wer mag der Herr wohl …",
+       "[A]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "18,0,35",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre „Still, still, still“. Es hat drei Teile. Trage die Buchstaben ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Teil 1",
+       "Teil 2",
+       "Teil 3"
+      ],
+      [
+       "[A]",
+       "[B]",
+       "[A]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre „Kuckuck, Kuckuck, ruft’s aus dem Wald“. Ben schreibt A B A. Mia schreibt A B A’. Wer hat recht? Vergleiche den Anfang von Teil 1 und Teil 3. Begründe.",
+     "loesung": "Mia hat recht. In Teil 3 ist der erste Ton länger. Sonst sind die Töne gleich hoch.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Das Rondo: hören und selbst planen",
+   "kurz": "Lehrkraft spielt: klatschen, patschen, klatschen, stampfen, klatschen, auf den Tisch klopfen, klatschen.",
+   "s": {
+    "titel": "Das Rondo",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Rondo",
+     "text": "Ein Hauptteil A kommt immer wieder. Dazwischen stehen Zwischenteile. Sie klingen anders als A.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Höre das Körper-Rondo. Schreibe die Buchstaben auf. klatschen = A, patschen = B, stampfen = C, auf den Tisch klopfen = D",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7"
+      ],
+      [
+       "A",
+       "[B]",
+       "[A]",
+       "[C]",
+       "[A]",
+       "[D]",
+       "[A]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Reihen sind ein Rondo? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Das ist ein Rondo:\n+ A B A C A\n- A B C D E\n- A A B B\n+ A C A B A",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "text": "Warum ist A B C D E kein Rondo?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "loesung": "Kein Teil kommt wieder. Es fehlt der Hauptteil, der immer zurückkehrt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Plant zu viert ein eigenes Rondo. A spielen alle. Jeden Zwischenteil spielt ein Kind allein. Führt es vor.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "gruppe",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Buchstabe",
+       "Wer spielt?",
+       "Was wird gespielt?"
+      ],
+      [
+       "A",
+       "alle",
+       "[Zum Beispiel: klatschen, klatschen, patschen]"
+      ],
+      [
+       "[B]",
+       "[Ali]",
+       "[stampfen]"
+      ],
+      [
+       "[A]",
+       "[alle]",
+       "[wie oben]"
+      ],
+      [
+       "[C]",
+       "[Lea]",
+       "[schnipsen]"
+      ],
+      [
+       "[A]",
+       "[alle]",
+       "[wie oben]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,35,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}
