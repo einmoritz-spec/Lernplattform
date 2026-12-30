@@ -44,6 +44,7 @@ function plan(lage, j) {
   for (let y = 2025; y <= j; y++) {
     const auf = [], w = wuerfel(y * 131 + lage.length * 17); raus = [];
     for (const [id, a] of Object.entries(ART)) {
+      if (a.wo === "alpen") continue;   // nur in der Landschaft Alpen
       const wald = lage.startsWith("wald"); if (wald ? !(a.wo === "wald" || a.wald) : a.wo === "wald") continue;
       const kueste = a.wo === "strand"; if (lage.startsWith("duene") ? !kueste && !a.duene : kueste) continue; const v = tag(y, a.t[0]), b = tag(a.t[1] < a.t[0] ? y + 1 : y, a.t[1]), D = a.dauer || b - v, mal = a.dauer ? klemm(Math.round((b - v) / D * (lage.startsWith("wiese") || wald ? 1.1 : .75)), 1, 5) : 1;
       for (let m = 0; m < mal; m++) { const q = w(), z = w(), s = Math.floor(w() * 60), n = w(); if (!a.oft && !fehlt[id] && q > (lage.startsWith("wiese") || wald ? .8 : .6)) continue; const rest = Math.max(0, b - v - D), s0 = v + rest * (mal > 1 ? (m + z * .8) / mal : z * .7); auf.push({ id, a, von: s0, bis: s0 + D, sorte: s, saat: y * 1000 + auf.length * 7 + 3, w: n, vorrang: (fehlt[id] || 0) * 30 + (a.oft && !SOLO[id] ? 20 : 0) }); }
