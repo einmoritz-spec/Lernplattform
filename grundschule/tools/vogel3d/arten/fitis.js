@@ -8,7 +8,7 @@ module.exports = { ...Z, id: "fitis", name: "Fitis", laenge_cm: 12,
   muster: { brust: { art: "strich", farbe: [214, 200, 118], staerke: .5, freq: 2 } },
   schwinge: { ...Z.schwinge, hand: { c: D, aussen: S, aussenstark: .7 }, arm: { c: D, aussen: S, aussenstark: .8 }, unter: { c: [222, 212, 140] } },
   extra(o) { if (o.x < -.6) o.misch([124, 122, 78], o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x));
-    const { dx, dy, auf } = o, vorn = auf(-1.6, -1.2, dx) * auf(.95, .75, dx); if (o.y > 4.1) o.m = { ...o.m, staerke: 0 };
-    o.misch([82, 72, 46], .8 * auf(.13, .05, Math.abs(dy + .01 + .06 * auf(0, -1, dx))) * vorn);
-    o.misch([232, 224, 166], .95 * auf(.15, .07, Math.abs(dy - .30 + .02 * dx + .10 * auf(-.4, -1.3, dx))) * vorn); },
+    const { dx, dy, auf } = o, vorn = auf(-1.35, -.9, dx) * auf(.95, .75, dx); if (o.y > 4.1) o.m = { ...o.m, staerke: 0 };
+    o.misch([82, 72, 46], .6 * auf(.12, .05, Math.abs(dy + .01 + .06 * auf(0, -1, dx))) * vorn);
+    o.misch([214, 205, 150], .75 * auf(.12, .3, o.z) * auf(.11, .05, Math.abs(dy - .29 + .02 * dx + .10 * auf(-.4, -1.3, dx))) * vorn); },
   wesen: { ...Z.wesen, lied: "floete", wippen: .2, gewichte: { singen: 2.5, picken: 1.6 } } };

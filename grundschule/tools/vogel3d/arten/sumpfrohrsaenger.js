@@ -11,6 +11,6 @@ module.exports = {
   schwanzfedern: { alle: { c: D, aussen: [120, 108, 80], aussenstark: .5 } },
   extra(o) { if (o.x < -.6) o.misch([134, 120, 86], o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x));
     const { dx, dy, auf } = o; /* heller Streif nur vom Schnabel bis zum Auge */
-    o.misch([226, 214, 178], .8 * auf(.13, .06, Math.abs(dy - .27)) * auf(-.35, .05, dx) * auf(.95, .75, dx)); o.misch([104, 91, 66], .6 * auf(.10, .04, Math.abs(dy + .01)) * auf(.15, .3, dx) * auf(.95, .75, dx));
+    o.misch([226, 214, 178], .65 * auf(.2, .36, o.z) * auf(.12, .05, Math.abs(dy - .26)) * auf(-.35, .05, dx) * auf(.95, .75, dx)); o.misch([104, 91, 66], .6 * auf(.10, .04, Math.abs(dy + .01)) * auf(.15, .3, dx) * auf(.95, .75, dx));
     o.misch(WEISS, .9 * auf(-.50, -.72, dy) * auf(-.5, -.1, dx)); },
   wesen: { lied: "schwatz", schlag: 16, schwanz: .3, gewichte: { singen: 5, picken: 1.4 } } };
