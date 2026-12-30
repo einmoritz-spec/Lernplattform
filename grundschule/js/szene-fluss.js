@@ -12,7 +12,7 @@ const VS = `#version 300 es
 void main(){ gl_Position=vec4(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.,0.,1.); }`;
 const FS = `#version 300 es
 precision highp float; precision highp int; out vec4 aus;
-uniform sampler2D farbe,lage,spiegel,wellen,strom; uniform vec2 R,Bild,Los,Ecke; uniform int art; uniform float q,mass,f,yh,wl,auge,T,tief,nacht,winter,sonneAn,held,ende,trueb;
+uniform sampler2D farbe,lage,spiegel,wellen,strom,kraut; uniform vec2 R,Bild,Los,Ecke; uniform int art; uniform float q,mass,f,yh,wl,auge,T,tief,nacht,winter,sonneAn,held,ende,trueb;
 uniform vec3 himmelL,sonneL,oben,mitte,hor,schein,wasser,grund; uniform vec2 sonneXY;
 float hs(vec2 p){ uvec2 u=uvec2(ivec2(p)+ivec2(32768)); u=u*uvec2(1597334673u,3812015801u); uint n=(u.x^u.y)*1597334673u; return float(n>>8)*(1./16777216.); }
 float n2(vec2 p){ vec2 i=floor(p),g=p-i; g=g*g*g*(g*(g*6.-15.)+10.); return mix(mix(hs(i),hs(i+vec2(1,0)),g.x),mix(hs(i+vec2(0,1)),hs(i+vec2(1,1)),g.x),g.y); }
@@ -58,7 +58,8 @@ void main(){
     } else {
       /* unter Wasser: durch die Scheibe */
       float ty=p.y-lin0, h=ty*3./f; vec2 wk=vec2(sin(p.y*.05+t*1.1)+sin(p.y*.11-t*.8),cos(p.x*.04+t*.9))*.55; vec2 vp=p+wk; vec3 L2=lageB(vp); if(L2.g<.6){ vp=p; L2=L; } float D2=weit(L2.b), weg=max(D2-2.6,.05); float Yg=(auge+.34)/blick.y; vec2 g2=vec2(blick.x*Yg,Yg*.42); float td=max(0.,(vp.y-yh)/f*D2-auge);
-      vec3 bett=bildF(vp); float ne=netz(g2,t); bett*=.92+(himmelL*.10+sonneL*1.15)*(ne-.30)*exp(-td*1.1)*exp(-weg*.12); vec3 zehr=exp(-weg*vec3(.50,.245,.29)*trueb); 
+      vec3 bett=bildF(vp); float ne=netz(g2,t); if(pc.y>Ecke.y){ /* Wasserpflanzen wiegen sich */ vec2 kp=pc-Ecke+wk*1.4+vec2(sin(t*1.25+p.x*.021+p.y*.035)*2.2+sin(t*.7+p.y*.05)*1.4,sin(t*1.7+p.x*.05)*.7); vec4 kr=texture(kraut,kp/(R/q)); if(kr.a>.01) bett=bett*(1.-kr.a)+lin(kr.rgb/kr.a)*kr.a*(himmelL*.34+sonneL*.30); }
+      bett*=.92+(himmelL*.10+sonneL*1.15)*(ne-.30)*exp(-td*1.1)*exp(-weg*.12); vec3 zehr=exp(-weg*vec3(.50,.245,.29)*trueb); 
       vec3 innen=tief3*(1.35-.45*smoothstep(0.,.5,h)); c=bett*zehr*1.06+innen*(1.-zehr);
       /* Lichtstreifen von oben, Schwebteilchen */
       float st=n2(vec2((p.x+ty*.45)*.014,t*.14))*.6+n2(vec2((p.x+ty*.45)*.037,3.+t*.12))*.4; c+=sonneL*lin(wasser)*smoothstep(.42,.85,st)*exp(-h*3.2)*.5;
@@ -146,6 +147,7 @@ function lichter(st) {
 }
 /* Nach dem Land: Leinwand einhängen, Licht und Maße setzen, ein Bild malen */
 function fertig(st) {
+  st.ton = { L: ton(st), k: 1, hor: st.h.farben[2] };
   const b = geholt.get(F.format(st).id + "-" + st.jahr); if (!b?.ok || !grafik()) { werte = null; el?.remove(); wa?.remove(); return; }
   const hi = document.getElementById("szHimmel"); if (!el.isConnected || !wa.isConnected) { const la = hi.querySelector(".sz-la"); hi.insertBefore(el, la); hi.insertBefore(wa, la); } el.style.width = st.breit + "px"; el.style.height = st.hoch + "px";
   const P = st.fluss, K = P.K, h = st.h, { himmelL, sonneL } = lichter(st), c = v => v.map(x => klemm(x / 255)), W = { fruehling: [104, 134, 112], sommer: [92, 126, 98], herbst: [118, 120, 82], winter: [98, 128, 134] }[st.jahr];
@@ -154,9 +156,9 @@ function fertig(st) {
     himmelL, sonneL, oben: c(h.farben[0]), mitte: c(h.farben[1]), hor: c(h.farben[2]), schein: st.zeit && !st.g.sonne ? [.80, .87, 1] : c(h.schein), wasser: c(W), grund: c(st.grund), sonneXY: [(st.g.x - P.x0) / P.k, 0] };
   { const k = K.id || F.format(st).id; if (strom?.k !== k) { if (strom) gl.deleteTexture(strom.t); strom = { k, t: stromBild(K) }; } } lege("wellen", 3, weltT); lege("strom", 4, strom.t);
   /* Land: einmal in voller Schärfe malen und auf die ruhige Leinwand übertragen */
-  const d = Math.min(2, devicePixelRatio || 1); bb = st.breit; bh = st.hoch; el.width = Math.round(bb * d); el.height = Math.round(bh * d); wa.width = el.width; wa.height = el.height; werte.Ecke = [0, 0]; alle(d, 0); setze("T", 33.5); gl.drawArrays(gl.TRIANGLES, 0, 3); el.getContext("2d").drawImage(wa, 0, 0);
+  const d = Math.min(2, devicePixelRatio || 1); bb = st.breit; bh = st.hoch; el.width = Math.round(bb * d); el.height = Math.round(bh * d); wa.width = el.width; wa.height = el.height; werte.Ecke = [0, 0]; alle(d, 0); setze("T", 33.5); if (!krautT) krautBild(); gl.drawArrays(gl.TRIANGLES, 0, 3); el.getContext("2d").drawImage(wa, 0, 0);
   /* Wasser: nur der Streifen vom Horizont bis unten */
-  oben0 = Math.max(0, Math.floor(P.y0 + K.yh * P.k) - 2); wa.style.cssText = `width:${bb}px;height:${bh - oben0}px;top:${oben0}px;bottom:auto`; werte.Ecke = [0, oben0]; groesse(); male(performance.now()); st.flussBild = el;
+  oben0 = Math.max(0, Math.floor(P.y0 + K.yh * P.k) - 2); wa.style.cssText = `width:${bb}px;height:${bh - oben0}px;top:${oben0}px;bottom:auto`; werte.Ecke = [0, oben0]; groesse(); krautBild(); male(performance.now()); st.flussBild = el;
 }
 let bb = 0, bh = 0, oben0 = 0;
 function alle(q, art) { werte.q = q; werte.R = [wa.width, wa.height]; gl.viewport(0, 0, wa.width, wa.height); gl.disable(gl.BLEND); for (const n in werte) setze(n, werte[n]); gl.uniform1i(gl.getUniformLocation(pr, "art"), art); }
@@ -168,6 +170,21 @@ function bild(t, B) {
   if (!B || !werte) return; const d = t - letzt; if (letzt && d < (lahm > 1 ? 95 : 30)) return; letzt = t;
   if (d < 400) { dt0 = dt0 * .92 + d * .08; if (dt0 > 62 && lahm < 3) { lahm++; dt0 = 34; fein = [1, .8, .66, .6][lahm]; groesse(); } } male(t);
 }
-function weg() { el?.remove(); wa?.remove(); werte = null; letzt = 0; warte = null; }
-return { bilder, fertig, bild, weg, male };
+/* Wasserpflanzen aus js/szene-pflanzen.js: einmal in ein Bild über dem Wasserstreifen, der Shader bewegt sie */
+let krautL = [], krautT = null;
+function krautBild() {
+  if (!gl || !werte) return; const q = Math.min(1.5, devicePixelRatio || 1), c = document.createElement("canvas"), h = bh - oben0; c.width = krautL.length ? Math.round(bb * q) : 1; c.height = krautL.length ? Math.round(h * q) : 1; const x = c.getContext("2d"); if (krautL.length) { x.setTransform(q, 0, 0, q, 0, -oben0 * q); for (const p of krautL) x.drawImage(p.bild, p.x - p.B / 2, p.y - p.H, p.B, p.H + p.u); }
+  if (krautT) gl.deleteTexture(krautT); krautT = gl.createTexture(); gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, krautT); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); lege("kraut", 5, krautT);
+}
+function kraut(L) { krautL = L; krautBild(); if (werte && !Szene.bewegt()) male(performance.now()); }
+const satz = st => geholt.get(F.format(st).id + "-" + st.jahr), da = st => !!satz(st)?.ok;
+/* Entfernung des gerechneten Bilds an einem Punkt der Seite, in Metern. Damit stehen Pflanzen und Tiere hinter Gras und Steinen */
+function tiefe(st) {
+  const e = satz(st); if (!e?.ok) return null; if (!e.t) { const b = e.lage.width >> 1, h = Math.round(e.lage.height / 3), c = document.createElement("canvas"); c.width = b; c.height = h; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(e.lage, b, h * 2, b, h, 0, 0, b, h); const d = x.getImageData(0, 0, b, h).data, a = new Float32Array(b * h), w = Float32Array.from({ length: 256 }, (_, i) => 130 ** (i / 255)); for (let i = 0; i < a.length; i++) a[i] = w[d[i * 4]]; e.t = { a, b, h }; }
+  const { a, b, h } = e.t, P = st.fluss, m = b / (P.K.W * P.k); return (x, y) => { const i = Math.round((x - P.x0) * m), j = Math.round((y - P.y0) * m); return i < 0 || j < 0 || i >= b || j >= h ? 130 : a[j * b + i]; };
+}
+/* Farbe des Lichts für Bilder von Pflanzen und Tieren */
+const ton = st => { const { himmelL, sonneL } = lichter(st); return himmelL.map((v, i) => Math.min(1.08, (v * .55 + sonneL[i] * .5) ** (1 / 2.2))); };
+function weg() { krautL = []; el?.remove(); wa?.remove(); werte = null; letzt = 0; warte = null; }
+return { bilder, fertig, bild, weg, male, kraut, tiefe, ton, da };
 })();

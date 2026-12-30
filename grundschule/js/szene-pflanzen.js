@@ -73,7 +73,18 @@ let el, cx, wuchs = [], st = null, samen = [], key = "", weht = 0, zeiger = null
 const GRUND = { fruehling: "#8fae67", sommer: "#7a9c58", herbst: "#a59458", winter: "#eef3f9" }, GRAS = { fruehling: "#7f9c55", sommer: "#728f4e", herbst: "#a88f4c", winter: "#b9b3a5" };
 const PX = h => 6.1 * Math.sqrt(h), FUSS = h => 5 + PX(h) * .11;
 const lageVon = s => s.wald ? (s.handy ? "waldHandy" : "wald") : s.meer ? (s.held ? "dueneHandy" : "duene") : (s.wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : "");
+/* Fluss: feste Plätze in Metern (js/fluss-orte.js, geschrieben von tools/fluss/orte.py), Größe wie in der Natur. Vorn verdecken Gras und Steine des gerechneten Bilds den Fuß (SzFluss.tiefe) */
+function flussplan(s, d) {
+  const L = [], O = window.FlussOrte?.pflanzen[s.fluss.K.id] || {}; for (const id in O) { const a = ART[id]; if (!a) continue; O[id].forEach((ort, i) => { for (const y of [s.d.getFullYear() - 1, s.d.getFullYear()]) { const v = tag(y, a.t[0]), b = tag(a.t[1] < a.t[0] ? y + 1 : y, a.t[1]), D = Math.min(b - v, a.dauer || 1e9), saat = y * 100 + i * 37 + id.length * 7 + a.h, von = v + (b - v - D) * (O[id].length > 1 ? i / (O[id].length - 1) * .7 : .25); if (d >= von - a.vor && d <= von + D + a.nach) { L.push({ id, a, von, bis: von + D, sorte: i + y, saat, ort }); break; } } }); } return L;
+}
+function flussSetzen(s, d) {
+  const aus = []; for (const t of flussplan(s, d)) { const [u, Y, z, g] = t.ort, w = wuerfel(t.saat), a = t.a, unter = a.ort === "unter", n = unter ? 1 : a.h < 26 ? (s.held ? 3 : 5) : a.h < 80 ? 3 : 2;
+    for (let i = 0; i < n; i++) { const r = Array.from({ length: 40 }, w), f = w(), Yi = Y + (i ? (w() - .5) * .5 : 0), o = s.fluss.ort(u, Yi, unter ? z : Math.max(z, -.04)), m = o.m, x = o.x + (i ? (w() - .5) * (.16 + a.h / 260) * 2 * m : 0), D = t.bis - t.von;
+      const p = { t, x, y: o.y, r, nei: unter ? 0 : (w() - .5) * .34, h: a.h / 84 * m * g * (.84 + w() * .3), von: t.von + f * D * .3, Y: Yi, unter, ph: w() * 6, v: 0, aus: 0, leer: 0 }; p.bis = t.von + D * (.75 + .25 * f); if (zustand(t, p, d)) aus.push(p); } }
+  return aus.sort((a, b) => b.Y - a.Y);
+}
 function setzen(s) {
+  if (s.fluss) return flussSetzen(s, heute(s.d));
   const wiese = s.wiese || !!s.wald, lage = lageVon(s), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
   for (const t of plan(lage, s.d.getFullYear() + (s.d.getMonth() > 9 ? 0 : 0))) {
     if (d < t.von - t.a.vor || d > t.bis + t.a.nach) continue; const [u, tf] = PLATZ[lage][t.platz], w = wuerfel(t.saat), n0 = t.a.m[0] + w() * (t.a.m[1] - t.a.m[0]), n = Math.max(1, Math.round(n0 * (s.handy ? .62 : 1))), weit = tf < 0, D = t.bis - t.von;
@@ -111,27 +122,32 @@ function male(p, d) {
   const z = zustand(p.t, p, d), dpr = Math.min(2, devicePixelRatio || 1), I = blaetter[p.t.id]; if (!z || !I) { p.bild = null; return; }
   p.auf = offen(p.t.a, st); const k = stufeVon(p, z, p.auf, p.leer), h = groesse(p, z, k), m = h / I.q, B = Math.ceil(Math.max(I.b * m + p.h * .1, p.h * .7) + 6), H = Math.ceil((I.h - I.u) * m + 4), u = Math.ceil(Math.max(p.h * .14 + 5, I.u * m + 2));
   const BB = Math.round(B * dpr), HH = Math.round((H + u) * dpr); tisch ||= leinwand(1, 1); p.B = B; p.H = H; p.u = u; p.hoehe = h * I.o[Math.max(0, I.s.indexOf(k))]; p.z = z; const c = tisch.getContext("2d", { willReadFrequently: true }); if (tisch.width < BB || tisch.height < HH) { tisch.width = Math.max(tisch.width, BB); tisch.height = Math.max(tisch.height, HH); } c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, tisch.width, tisch.height); duenn = p.weit ? .65 : .85; c.setTransform(dpr, 0, 0, dpr, B / 2 * dpr, H * dpr); const schnee = st.jahr === "winter", w = Math.min(p.h * .3, 9 + p.h * .06);
-  const G = c.createRadialGradient(0, 0, 0, 0, 0, w); G.addColorStop(0, schnee ? "rgba(92,104,78,.75)" : "rgba(30,44,24,.34)"); G.addColorStop(schnee ? .5 : .4, schnee ? "rgba(120,140,150,.4)" : "rgba(30,44,24,.18)"); G.addColorStop(1, "rgba(30,44,40,0)"); c.save(); c.scale(1, .3); c.fillStyle = G; c.fillRect(-w, -w, w * 2, w * 2); c.restore();
+  if (!p.unter) { const G = c.createRadialGradient(0, 0, 0, 0, 0, w); G.addColorStop(0, schnee ? "rgba(92,104,78,.75)" : "rgba(30,44,24,.34)"); G.addColorStop(schnee ? .5 : .4, schnee ? "rgba(120,140,150,.4)" : "rgba(30,44,24,.18)"); G.addColorStop(1, "rgba(30,44,40,0)"); c.save(); c.scale(1, .3); c.fillStyle = G; c.fillRect(-w, -w, w * 2, w * 2); c.restore(); }
   c.globalAlpha = 1 - .55 * z.welk; zeichne(c, p.t.id, k, zeileVon(p), h, { neig: p.nei * .35, seite: p.r[1] > .5 ? -1 : 1 }); c.globalAlpha = 1;
-  if (schnee) { c.fillStyle = "rgba(246,249,253,.96)"; c.beginPath(); c.ellipse(0, w * .16, w * .62, w * .13, 0, 0, TAU); c.fill(); } else if (!st.meer || p.r[3] > .5) for (let i = 0; i < 5; i++) { const a = (p.r[i] - .5) * w * 1.5, l = (3 + p.r[i + 5] * 5) * p.h / 40 + 1.6; band(c, bogen(a, 1.4, a + (p.r[i + 10] - .5) * l * .9, 1.4 - l, (p.r[i + 15] - .5) * l * .3), Math.max(.6, l * .11), .25, mix(rgb(st.meer ? "#a8ab78" : GRAS[st.jahr]), p.r[i + 20] > .5 ? [236, 232, 190] : [48, 70, 44], p.r[i + 25] * .35), 4); }
+  if (st.fluss); else if (schnee) { c.fillStyle = "rgba(246,249,253,.96)"; c.beginPath(); c.ellipse(0, w * .16, w * .62, w * .13, 0, 0, TAU); c.fill(); } else if (!st.meer || p.r[3] > .5) for (let i = 0; i < 5; i++) { const a = (p.r[i] - .5) * w * 1.5, l = (3 + p.r[i + 5] * 5) * p.h / 40 + 1.6; band(c, bogen(a, 1.4, a + (p.r[i + 10] - .5) * l * .9, 1.4 - l, (p.r[i + 15] - .5) * l * .3), Math.max(.6, l * .11), .25, mix(rgb(st.meer ? "#a8ab78" : GRAS[st.jahr]), p.r[i + 20] > .5 ? [236, 232, 190] : [48, 70, 44], p.r[i + 25] * .35), 4); }
   /* Licht: dieselben Farben wie das Ufer, je Bildpunkt gerechnet (Mischmodi hellen halb durchsichtige Ränder auf) */
   const L = st.ton, A = c.getImageData(0, 0, BB, HH), D = A.data, fern = p.weit ? .26 * (1 - (p.y - st.wl) / (st.hoch - st.wl)) : 0, f = [0, 1, 2].map(k => klemm(L.L[k] * L.k) * (1 - fern)), o = [0, 1, 2].map(k => L.hor[k] * fern);
-  for (let i = 0; i < D.length; i += 4) if (D[i + 3]) { D[i] = D[i] * f[0] + o[0]; D[i + 1] = D[i + 1] * f[1] + o[1]; D[i + 2] = D[i + 2] * f[2] + o[2]; }
+  if (st.fluss) flussLicht(p, D, BB, HH, dpr); else for (let i = 0; i < D.length; i += 4) if (D[i + 3]) { D[i] = D[i] * f[0] + o[0]; D[i + 1] = D[i + 1] * f[1] + o[1]; D[i + 2] = D[i + 2] * f[2] + o[2]; }
   p.bild ||= leinwand(1, 1); p.bild.width = BB; p.bild.height = HH; p.bild.getContext("2d").putImageData(A, 0, 0);
 }
 let tisch;
+/* Licht des Flusses. Was im gerechneten Bild näher steht, deckt die Pflanze ab. Unter Wasser macht das Wasser selbst das Licht (SzFluss.kraut) */
+function flussLicht(p, D, BB, HH, dpr) {
+  if (p.unter) return; const f = SzFluss.ton(st), T = SzFluss.tiefe(st), x0 = p.x - BB / dpr / 2, y0 = p.y - p.H;
+  for (let j = 0, i = 0; j < HH; j++) for (let k = 0; k < BB; k++, i += 4) if (D[i + 3]) { const v = .80 - .34 * (j / dpr > p.H ? 1 : j / dpr / p.H) ** 2; D[i] *= f[0] * v * .97; D[i + 1] *= f[1] * v; D[i + 2] *= f[2] * v * .94; if (T) D[i + 3] *= klemm((T(x0 + k / dpr, y0 + j / dpr) - p.Y + .5) / .2); }
+}
 /* Wird nach dem Zeichnen der Landschaft aufgerufen, in kurzen Stücken */
 /* false, solange die Bilder der gerade wachsenden Arten noch fehlen. Darauf wartet das Aufblenden kurz (js/szene.js) */
 let fertigW = null; const geladen = () => !st || !el || fertigW === wuchs;   // fertigW: die Pflanzen, die schon alle gemalt sind. Der Aufbau läuft in Stücken, deshalb zählt erst sein Ende
 /* Welche Arten wachsen, sagt schon das Datum: Beim Laden bestellt js/szene.js ihre Bilder, während die Landschaft noch entsteht */
-function vorab(s) { const d = heute(s.d); for (const id of new Set(plan(lageVon(s), s.d.getFullYear()).filter(t => d >= t.von - t.a.vor && d <= t.bis + t.a.nach).map(t => t.id))) hole(id); }
+function vorab(s) { const d = heute(s.d); if (s.fluss) { for (const t of flussplan(s, d)) hole(t.id); return; } for (const id of new Set(plan(lageVon(s), s.d.getFullYear()).filter(t => d >= t.von - t.a.vor && d <= t.bis + t.a.nach).map(t => t.id))) hole(id); }
 function* bauen(s, an) {
   st = s; if (!an || !s.jahr) { weg(); return; } const himmel = document.getElementById("szHimmel"); if (!himmel) return;
   if (!el) { el = document.createElement("canvas"); el.className = "sz-pf"; cx = el.getContext("2d"); } if (!el.isConnected) himmel.insertBefore(el, himmel.querySelector(".sz-aus"));
-  const dpr = Math.min(2, devicePixelRatio || 1), oben = Math.max(0, Math.floor((s.wiese || s.wald ? s.wl : Math.min(s.wl, s.ufer(0), s.ufer(s.breit))) - 118 * klemm(s.s, .7, 1.25))), hh = s.hoch - oben; if (el.width !== Math.round(s.breit * dpr) || el.height !== Math.round(hh * dpr)) { el.width = Math.round(s.breit * dpr); el.height = Math.round(hh * dpr); } el.style.cssText = `top:${oben}px;height:${hh}px`; el.oben = oben;
-  const d = heute(s.d), k = [d, s.breit, s.hoch, s.wiese, s.meer, s.wald].join(); let alt = d;
+  const dpr = Math.min(2, devicePixelRatio || 1), oben = Math.max(0, Math.floor(s.fluss ? s.fluss.horizont - s.fluss.scheibe * .75 : (s.wiese || s.wald ? s.wl : Math.min(s.wl, s.ufer(0), s.ufer(s.breit))) - 118 * klemm(s.s, .7, 1.25))), hh = s.hoch - oben; if (el.width !== Math.round(s.breit * dpr) || el.height !== Math.round(hh * dpr)) { el.width = Math.round(s.breit * dpr); el.height = Math.round(hh * dpr); } el.style.cssText = `top:${oben}px;height:${hh}px`; el.oben = oben;
+  const d = heute(s.d), k = [d, s.breit, s.hoch, s.wiese, s.meer, s.wald, s.fluss && s.fluss.K.id + (window.SzFluss?.da(s) ? 1 : 0)].join(); let alt = d;
   if (k !== key) { key = k; wuchs = setzen(s); samen = []; alt = zuletzt(d); }
-  yield; const lebt = Szene.bewegt() && alt < d, tag = lebt ? alt : d, fertig = () => { fertigW = wuchs; neuVon = lebt ? { von: alt, bis: d, t0: 0, n: 0 } : null; malen(0); }, arten = [...new Set(wuchs.map(p => p.t.id))];
+  yield; const lebt = Szene.bewegt() && alt < d, tag = lebt ? alt : d, fertig = () => { fertigW = wuchs; if (s.fluss) window.SzFluss?.kraut(wuchs.filter(p => p.unter && p.bild)); neuVon = lebt ? { von: alt, bis: d, t0: 0, n: 0 } : null; malen(0); }, arten = [...new Set(wuchs.map(p => p.t.id))];
   if (arten.every(id => blaetter[id])) { for (const p of wuchs) { male(p, tag); yield; } return fertig(); }
   /* Bilder fehlen noch: Die Landschaft wartet nicht darauf. Sind sie da, blenden die Pflanzen in einem Zug ein */
   neuVon = null; malen(0); const w = wuchs; Promise.all(arten.map(hole)).then(async () => { let ab = performance.now(); for (const p of w) { if (wuchs !== w || !st) return; male(p, tag); if (performance.now() - ab > 7) { await new Promise(r => setTimeout(r)); ab = performance.now(); } } if (wuchs !== w || !st) return; fertig(); if (el?.isConnected && Szene.bewegt() && document.querySelector("#szHimmel.da")) el.animate({ opacity: [0, getComputedStyle(el).opacity] }, { duration: 700, easing: "ease-out" }); });
@@ -141,7 +157,7 @@ function zuletzt(d) { let v = d; try { v = +localStorage.getItem("szene.blumenta
 function weg() { el?.remove(); wuchs = []; samen = []; key = ""; st = null; }
 function malen(t) {
   if (!st || !el?.isConnected) return; const dpr = Math.min(2, devicePixelRatio || 1); cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, el.width, el.height);
-  for (const p of wuchs) { if (!p.bild) continue; const m = p.weit ? .6 : 1, wi = t ? (sin(t / 2300 + p.x / 170) * .5 + sin(t / 910 + p.ph) * .28 + sin(t / 6200) * .5) * .035 * m : 0, q = -(wi + p.aus) * klemm(.55 + p.h / 90, .6, 1.15); cx.setTransform(dpr, 0, q * dpr, dpr, p.x * dpr, (p.y - el.oben) * dpr); cx.drawImage(p.bild, -p.B / 2, -p.H, p.B, p.H + p.u); }
+  for (const p of wuchs) { if (!p.bild || p.unter) continue; const m = p.weit ? .6 : 1, wi = t ? (sin(t / 2300 + p.x / 170) * .5 + sin(t / 910 + p.ph) * .28 + sin(t / 6200) * .5) * .035 * m : 0, q = -(wi + p.aus) * klemm(.55 + p.h / 90, .6, 1.15); cx.setTransform(dpr, 0, q * dpr, dpr, p.x * dpr, (p.y - el.oben) * dpr); cx.drawImage(p.bild, -p.B / 2, -p.H, p.B, p.H + p.u); }
 }
 /* Je Bild: Wind, Nachwachsen, ausweichende Halme, fliegende Samen. c ist die bewegte Ebene, in Seitenkoordinaten */
 let gerade = 0, boe = 0;
