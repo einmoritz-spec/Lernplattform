@@ -103,12 +103,12 @@ function wasser(st, bild, L, hor) {
   werte = { k: st.s, wl: st.wl, S: [st.breit, st.wl], ...lichter(st, L), mitte: f(h.farben[1]), hor: f(hor), schein: f(h.schein), glanz: !st.zeit || st.dunkel ? 0 : st.g.sonne ? (.12 + .75 * h.tief) * klemm((h.H + 1) / 3) : h.nacht * st.mondhell * .30, glanzX: st.g.x, grund: f({ fruehling: [44, 98, 104], sommer: [30, 92, 104], herbst: [44, 80, 84], winter: [40, 78, 98] }[st.jahr]) }; mal = [st.breit, st.hoch - st.wl]; groesse(); male(performance.now());
 }
 /* Weiches Wasser braucht höchstens 1,5 Punkte je CSS-Punkt */
-function groesse() { const [b, h] = mal, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(9e5 / (b * h))) * [1, .8, .66, .6][lahm]; el.width = Math.round(b * q); el.height = Math.round(h * q); gl.viewport(0, 0, el.width, el.height); setze(PW, { ...werte, q: el.width / b, R: [el.width, el.height] }); }
+function groesse() { const [b, h] = mal, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(9e5 / (b * h))) * [1, .8, .66, .6, 1][lahm]; el.width = Math.round(b * q); el.height = Math.round(h * q); gl.viewport(0, 0, el.width, el.height); setze(PW, { ...werte, q: el.width / b, R: [el.width, el.height] }); }
 function male(t) { if (!gl || !werte) return; setze(PW, { T: Szene.bewegt() ? (t / 1000) % 3600 + 20 : 33.5 }); gl.drawArrays(gl.TRIANGLES, 0, 3); }
-/* Je Bild, höchstens 30 in der Sekunde. Auf langsamen Geräten wird das Wasser erst gröber, dann ruhiger */
+/* Je Bild, höchstens 30 in der Sekunde. Auf langsamen Geräten wird das Wasser erst gröber, dann ruhiger, zuletzt steht es still */
 function bild(t, B) {
-  if (!B || !werte) return; const d = t - letzt; if (letzt && d < (lahm > 1 ? 95 : 30)) return; letzt = t;
-  if (d < 400) { dt0 = dt0 * .92 + d * .08; if (dt0 > (lahm > 1 ? 150 : 62) && lahm < 3) { lahm++; dt0 = 34; groesse(); } } male(t);
+  if (!B || !werte || lahm > 3) return; const d = t - letzt; if (letzt && d < (lahm > 1 ? 95 : 30)) return; letzt = t;
+  if (d < 2500) { dt0 = dt0 * .92 + Math.min(d, 260) * .08; if (dt0 > (lahm > 1 ? 150 : 62)) { lahm++; dt0 = lahm > 1 ? 95 : 34; groesse(); } } male(t);
 }
 function weg() { el?.remove(); werte = null; letzt = 0; }
 return { bilder, da, land, wasser, bild, weg, geladen: () => geholt };
