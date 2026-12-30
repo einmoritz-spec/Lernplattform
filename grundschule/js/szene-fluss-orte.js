@@ -37,8 +37,10 @@ function sitze(st, art) { if (platz.st !== st) platz = { st, l: {} }; const T = 
 /* Kacheln aus dem fertigen Bild, durchsichtig, wo das Bild weiter weg ist als das Tier. Das Land steht still, deshalb reicht einmal rechnen */
 const K = 64, RAND = 2; let kacheln = new Map(), bild = null;
 function kachel(st, T, i, j, s) {
-  const key = i + "," + j + "," + s; if (kacheln.has(key)) return kacheln.get(key); const F = st.fluss, Y = 1.05 ** s, n = K + 2 * RAND, D = new Uint8ClampedArray(n * n * 4), f = F.K.f * F.k; let da = false;
-  for (let b = 0; b < n; b++) for (let a = 0; a < n; a++) { const x = i * K + a - RAND, y = j * K + b - RAND, d = T(x, y); if (d < Y * .97 - .06 && y < st.wl && F.K.auge - (y - F.horizont) * d / f > .004) { D[(b * n + a) * 4 + 3] = 255 * klemm((Y * .97 - .06 - d) / .06, 0, 1); da = true; } }
+  const key = i + "," + j + "," + s; if (kacheln.has(key)) return kacheln.get(key); const F = st.fluss, Y = 1.05 ** s, n = K + 2 * RAND, D = new Uint8ClampedArray(n * n * 4), f = F.K.f * F.k, vor = Y > 6 ? Y * .75 : Y * .97 - .06 /* hinten deckt nur ab, was deutlich näher ist: Die Büsche dort sind in der Tiefe zu fein und machten Löcher */, nah = (x, y) => T(x, y) < vor; let da = false;
+  /* Einzelne Punkte ferner Zweige zählen nicht, sonst bekommt das Tier dahinter ausgefranste Löcher */
+  const dicht = (x, y) => nah(x - 2, y) + nah(x + 2, y) + nah(x, y - 2) + nah(x, y + 2) + nah(x - 2, y - 2) + nah(x + 2, y - 2) + nah(x - 2, y + 2) + nah(x + 2, y + 2) > 2;
+  for (let b = 0; b < n; b++) for (let a = 0; a < n; a++) { const x = i * K + a - RAND, y = j * K + b - RAND, d = T(x, y); if (d < vor && y < st.wl && F.K.auge - (y - F.horizont) * d / f > .004 && dicht(x, y)) { D[(b * n + a) * 4 + 3] = 255 * klemm((vor - d) / .06, 0, 1); da = true; } }
   let c = null; if (da) { const q = st.flussBild.width / st.breit, m = document.createElement("canvas"); m.width = m.height = n; m.getContext("2d").putImageData(new ImageData(D, n, n), 0, 0); c = document.createElement("canvas"); c.width = c.height = Math.round(K * q); const x = c.getContext("2d"); x.imageSmoothingQuality = "high"; x.drawImage(m, RAND, RAND, K, K, 0, 0, c.width, c.height); x.globalCompositeOperation = "source-in"; x.drawImage(st.flussBild, i * K * q, j * K * q, K * q, K * q, 0, 0, c.width, c.height); }
   if (kacheln.size > 160) kacheln.delete(kacheln.keys().next().value); kacheln.set(key, c); return c;
 }

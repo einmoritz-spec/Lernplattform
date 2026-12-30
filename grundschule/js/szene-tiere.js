@@ -233,7 +233,7 @@ function male(c, m, z) {
   c.globalAlpha = ein * (z.krone ?? 1); bild(c); c.restore(); }
   const h = z.rot ? { x0: X - p.o, x1: X + 4, y0: Y - p.b * .6, y1: Y + p.b * .6 } : { x0: X - (z.re ? p.l : p.b - p.l), y0: Y - p.o + sink, y1: sink ? Y + 1 : Y - p.o + p.h }; h.x1 ??= h.x0 + p.b;
   const bach = st.bach?.(z.y), nass = bach && !z.rot && Math.abs(z.x - bach.x) < bach.b * .5 + lang * .3; if (z.trinkt) kreise(c, z.trinkt.x, z.trinkt.y, z.trinkt.u, s * (.5 + m.A.cm / 160)); else if (nass && z.geht) kreise(c, klemm(z.x, bach.x - bach.b * .3, bach.x + bach.b * .3), z.y, z.a || 0, s * .8);
-  if (!z.rot && !z.hoch && !nass && !sink && !z.oben && !/wasser|gasse|strand/.test(m.wo) && !m.fluss) halme(c, m, z, lang, s, ein); if (m.fluss) { const e = 4 + Math.abs(neig) * lang; if (sink > 1 && !z.nass) kreise(c, X, Y + .5, zuletzt / 2600, lang * .018); SzFlussOrte.davor(c, st, m.fluss.Y, h.x0 - e, h.y0 - e, h.x1 + e, h.y1 + e); } else verdecken(c, h, z.stamm ?? z.y, z.stamm, m.hang, z.oben);
+  if (!z.rot && !z.hoch && !nass && !sink && !z.oben && !/wasser|gasse|strand/.test(m.wo) && !m.fluss) halme(c, m, z, lang, s, ein); if (m.fluss) { const e = 4 + Math.abs(neig) * lang; if (sink > 1 && !z.nass) kreise(c, X, Y + .5, zuletzt / 2600, lang * .018); SzFlussOrte.davor(c, st, m.fluss.flach ? 3.6 : m.fluss.Y /* der tote Ast bleibt hinter dem Waschbären, sonst schneidet er ihm den Kopf ab */, h.x0 - e, h.y0 - e, h.x1 + e, h.y1 + e); } else verdecken(c, h, z.stamm ?? z.y, z.stamm, m.hang, z.oben);
   if (h.x1 > 4 && h.x0 < st.breit - 4) sicht.push({ m, z, k, id: m.id, f: /^[dz]$/.test(m.wer) ? "" : m.wer, ...h, bild: F0(m, z) });
 }
 /* Am Fluss vorn an der Scheibe: unter der Wasserlinie grünlich und gedämpft, darüber wie immer */
