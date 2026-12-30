@@ -1,5 +1,5 @@
 /* Heranzoomen (js/nah.js, nah-bild.js, nah-werkstatt.js): hinfahren, raten, Tipp, aufdecken, zurück, dazu Handy, ruhige Darstellung und Geräte ohne WebGL.
-   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] · TEIL=1 nur der Ablauf, TEIL=2 nur die Sitzplätze, TEIL=3 nur Licht und Losfahren, TEIL=4 nur die 3D-Singvögel · PORT für einen anderen Server */
+   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] · TEIL=1 nur der Ablauf, TEIL=2 nur die Sitzplätze, TEIL=3 nur Licht und Losfahren, TEIL=4 nur die 3D-Singvögel, TEIL=5 nur die Fische · PORT für einen anderen Server */
 const { chromium } = require("playwright");
 const B = `http://localhost:${process.env.PORT || 8765}/grundschule/index.html`, BILDER = process.argv[2], TEIL = process.env.TEIL;   // TEIL=1 Ablauf, TEIL=2 Sitzplätze, TEIL=3 Licht und Losfahren, TEIL=4 3D-Singvögel, sonst alles
  let schlecht = 0;
@@ -57,6 +57,18 @@ const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class 
       t("Fahrt beginnt", da); if (!da) return; await nah(p); await p.waitForFunction(() => Nah.stand().modell === 1); const s = await p.evaluate(() => Nah.stand()); t(soll ? "3D-Modell steht im Bild" : "Modell der Werkstatt springt ein", s.v3d === soll && !s.ohne, s); t("Bild ist gemalt", await bunt(p) > 12); if (BILDER) await p.screenshot({ path: `${BILDER}/singvogel-${soll ? "3d" : "werkstatt"}.png` });
       await p.keyboard.press("Escape"); await p.waitForSelector("#nah", { state: "detached" }); t("zurück zur Startseite", true); await p.close(); };
     await Promise.all([vogel("Singvogel in 3D", undefined, true), vogel("Singvogel ohne DecompressionStream", () => { delete window.DecompressionStream; }, false)]);
+  }
+/* Fische (js/fisch3d.js, js/vogel3d-fang.js): Wer auf der Startseite einen Fisch hat, hat ihn auch von Nahem. Gerechnet ohne zu zeichnen, damit es schnell geht */
+  if (!TEIL || TEIL === "5") {
+    const p = await auf("Fische", false, "see", "2027-01-13T11:47"), l = await p.evaluate(async () => {
+      const g = document.createElement("canvas").getContext("webgl2"), aus = [], ARTEN = { kormoran: "nass", haubentaucher: "nass", rothalstaucher: "nass", zwergtaucher: "nass", sterntaucher: "nass", gaensesaeger: "nass", mittelsaeger: "nass", zwergsaeger: "nass", graureiher: "wat", silberreiher: "wat", eisvogel: "sitzt" };
+      const baue = async (id, fr, wo) => { const m = { b: { n: id, L: 50 } }, M = (await NahVogel3d.hole({ m, z: { fr, [wo]: true } })).bauen(g, true); let T = 0; g.drawElements = g.drawElementsInstanced = () => { }; return { m, M, weiter(s, heim, bis) { for (let i = 0; i < s * 20 && !bis?.(); i++) M.malen({ gier: 0, neig: 6, T: T += .05, heim }, null, 64); return !bis || !!bis(); } }; };
+      for (const [id, wo] of Object.entries(ARTEN)) {
+        let v = await baue(id, "y0", wo); v.weiter(2); const hat = !!v.M.fisch; v.weiter(1.5, true); const heim = !!v.M.fisch && !v.m.satt; v.weiter(1.7); v.M.weg(); v = await baue(id, "y0", wo); const weg = v.weiter(14, false, () => !v.M.fisch) && v.m.satt === true; v.M.weg();
+        v = await baue(id, wo === "nass" ? "w0" : "s0", wo); const ohne = (v.weiter(.5), !v.M.fisch), faengt = wo === "sitzt" || v.weiter(240, false, () => v.M.fisch); if (faengt) v.weiter(1.8, true); const leer = !v.M.fisch || v.M.fang.stand === "schluck"; v.M.weg(); aus.push([id, hat, heim, weg, ohne, faengt, leer, g.getError() === 0]);
+      } return aus; });
+    for (const [id, ...x] of l) ok(`Fisch: ${id} (hält ihn, bringt ihn zurück, frisst ihn, ohne Fisch keiner, fängt selbst, schluckt vor dem Rückweg)`, x.every(Boolean), x);
+    /* Gefressen heißt auch auf der Startseite gefressen */ const satt = await p.evaluate(async () => { const s = SzVoegel.sicht()[0]; if (!s) return null; const m = s.m; for (const S of m.S) { const o = S.z; S.z = u => { const l = o(u); return l && { ...l, fr: "y0", vor: undefined }; }; } const fr = async () => { await new Promise(r => setTimeout(r, 400)); return SzVoegel.sicht().find(x => x.m === m)?.z.fr; }; const a = await fr(); m.satt = true; return [a, await fr()]; }); ok("Fisch: nach dem Fressen ist er auch auf der Startseite weg", satt && satt[0] === "y0" && /^[ws]0$/.test(satt[1]), satt); await p.close();
   }
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();
