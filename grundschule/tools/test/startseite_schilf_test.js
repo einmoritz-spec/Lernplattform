@@ -24,7 +24,10 @@ const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, 
       const p = await auf("2027-07-20T11:00:00+02:00", undefined, { reducedMotion: "reduce", szene: { voegel: false, tiere: false } }), a = await bild(p); await p.waitForTimeout(900); ok("wenig Bewegung: Schilf steht still", !anders(a, await bild(p)) && new Set(a).size > 20); await p.context().close();
     },
     async () => { const p = await auf("2027-07-20T11:00:00+02:00", undefined, { vor: () => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, ...a) { return /webgl/.test(t) ? null : g.call(this, t, ...a); }; } }); ok("ohne WebGL: Seite steht, kein Schilf im Vordergrund", !await p.locator(".sz-sf").count()); await p.screenshot({ path: (process.env.AUS || "/tmp") + "/schilf-ohne-webgl.png" }); await p.context().close(); },
-    async () => { const p = await auf("2027-07-20T11:00:00+02:00"); await p.evaluate(() => { Szene.E.ort = "see"; Szene.zeichne(); }); await p.waitForTimeout(1500); ok("anderer Ort gewählt: Schilf ist weg", !await p.locator(".sz-sf").count()); await p.context().close(); }
+    async () => { const p = await auf("2027-07-20T11:00:00+02:00"); await p.evaluate(() => { Szene.E.ort = "see"; Szene.zeichne(); }); await p.waitForTimeout(1500); ok("anderer Ort gewählt: Schilf ist weg", !await p.locator(".sz-sf").count()); await p.context().close(); },
+    async () => {   // Libellen und Zwergmaus: nach Monat, immer mit gültiger Lage
+      for (const [zeit, da, nie] of [["2027-07-15T13:00:00+02:00", /libelle|jungfer/, null], ["2027-01-15T13:00:00+01:00", null, /./]]) { const p = await auf(zeit, undefined, { szene: { voegel: false, menge: 5 } }); await p.waitForTimeout(2500); const L = await p.evaluate(() => SzSchilfKlein.stand()); if (da) ok("im Juli fliegen Libellen", L.some(l => da.test(l.id)) && L.every(l => isFinite(l.x + l.y + l.z) && l.z > 1), L); if (nie) ok("im Januar keine", !L.length, L); await p.context().close(); }
+    }
   ];
   const wahl = process.argv.slice(2).map(Number), L = wahl.length ? teile.filter((_, i) => wahl.includes(i)) : teile;   // einzelne Teile: node … 0 2
   for (let i = 0; i < L.length; i += 2) await Promise.all(L.slice(i, i + 2).map(f => f().catch(e => ok("Teil läuft durch", false, e.message.slice(0, 300)))));
