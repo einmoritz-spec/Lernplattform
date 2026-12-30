@@ -132,3 +132,12 @@ Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße
 - `nacken`: `gross.js` legt im Flug eine gerade Linie vom Hinterkopf an den Rücken, der Hals wird darauf eingeebnet und die Federn liegen an. `wesen.nacken: false` schaltet das ab. Bei eingezogenem Hals und bei Arten, die sich zum Fliegen um mehr als .6 (rund 35 Grad) nach vorn legen (Greifvögel, Eulen, Eisvogel), gibt es keine Linie und keinen automatisch flacheren Bauch.
 - Der offene Flügel setzt mindestens auf 70 % der Rumpfhöhe an, tiefer stechen die inneren Armschwingen durch den Bauch.
 - Übersicht genau von der Seite: `node gross-pruefen.js --ohne-backen --viele bild.png --pose flug --seite <ids>`. Test in Teilen: `node gross-test.js 1/4` bis `4/4`.
+
+## Singvögel am Schilfhalm
+
+`js/vogel3d-halm.js` setzt jeden Singvogel an einen senkrechten Halm: seitlich landen, mit gespreizten Beinen festhalten, klettern, Seite wechseln, singen, auffliegen. Der Halm gibt unter dem Gewicht nach. Arten im Schilf tragen im Datenblatt `wesen.halm: 1`, `wesen.halmneig` stellt den Körper steiler oder flacher.
+
+- `node halm-pruefen.js bild.png <id> …` zeigt acht Ansichten, `--tat landen --dauer 1.9` eine Bildfolge, `film.mp4 <id> --film klettern@2,singen@4,auffliegen@8` einen Film.
+- `node blatt.js <id>` backt das Bilderblatt der Startseite aus dem 3D-Modell (`<id>.webp`, `-d`, `-p`, Eintrag in `index.json`), etwa eine Minute je Art. `--nur-halm` legt für Arten mit altem Blatt nur `<id>-halm.webp` an. Die Namen der Bilder stehen oben in der Datei.
+- `node einbauen.js <id> …` übernimmt nur diese Arten, ohne dass alle anderen gebacken sein müssen.
+- Von Nahem: `js/nah-vogel3d.js` nimmt den Halm, wenn die Lage `halm` gesetzt hat (wahr oder `{ farbe, dunkel, neig }`).
