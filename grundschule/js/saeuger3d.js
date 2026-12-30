@@ -67,9 +67,9 @@ void main(){if(vP.y<uSchnitt)discard;vec3 N=normalize(vG),V=normalize(uAuge-vP);
   /* Lidrand dunkel und feucht, nach außen Farbe der Umgebung mit feinem Fell */vec3 ra=mix(uUm,uRing,smoothstep(-.15,-.05,in_));ra=mix(ra,mix(uHu,uHo,smoothstep(-.35,.25,l.y)),smoothstep(.10,.32,-in_));ra*=.80+.40*n3(l*vec3(18.,44.,18.));ra*=mix(1.,.62,uNass);ra+=vec3(.05,.045,.04)*smoothstep(-.07,-.03,in_)*step(sq.y,sq.x)*s;vec3 hx=ra*li+uSF*.02*s*pow(max(0.,dot(L,normalize(uSonne+V))),18.);
   o=vec4(ton(mix(hx,e,smoothstep(-w,w,in_))),1.);}`;
 const V_HAAR = `#version 300 es
-precision highp float;layout(location=0)in vec4 a;layout(location=1)in vec4 b;uniform vec4 uK[3];uniform mat4 uV;uniform vec3 uAuge,uHx;uniform float uZeit;out float f;out vec3 n;void main(){f=a.w;vec3 d=normalize(b.xyz);vec3 q=a.xyz+d*b.w*0.;q+=uHx*vec3(.0,.10,.0)*f*b.w*.12;vec3 p=vec3(dot(uK[0],vec4(q,1)),dot(uK[1],vec4(q,1)),dot(uK[2],vec4(q,1)));vec3 t=vec3(dot(uK[0].xyz,d),dot(uK[1].xyz,d),dot(uK[2].xyz,d));vec3 s=normalize(cross(t,uAuge-p));float w=distance(uAuge,p);p+=s*sign(b.w)*max(.016*(1.-f*.85),w*.00020);n=normalize(cross(s,t));gl_Position=uV*vec4(p,1);}`;
+precision highp float;layout(location=0)in vec4 a;layout(location=1)in vec4 b;uniform vec4 uK[3];uniform mat4 uV;uniform vec3 uAuge,uHx;uniform float uZeit;out float f,hY;out vec3 n;void main(){f=a.w;vec3 d=normalize(b.xyz);vec3 q=a.xyz+d*b.w*0.;q+=uHx*vec3(.0,.10,.0)*f*b.w*.12;vec3 p=vec3(dot(uK[0],vec4(q,1)),dot(uK[1],vec4(q,1)),dot(uK[2],vec4(q,1)));vec3 t=vec3(dot(uK[0].xyz,d),dot(uK[1].xyz,d),dot(uK[2].xyz,d));vec3 s=normalize(cross(t,uAuge-p));float w=distance(uAuge,p);p+=s*sign(b.w)*max(.016*(1.-f*.85),w*.00020);n=normalize(cross(s,t));hY=p.y;gl_Position=uV*vec4(p,1);}`;
 const F_HAAR = `#version 300 es
-precision highp float;in float f;in vec3 n;out vec4 o;uniform vec3 uHf;${LICHT}void main(){o=vec4(ton(uHf*(uSF*.45+uHimmel)),mix(.62,.12,f));}`;
+precision highp float;in float f,hY;in vec3 n;out vec4 o;uniform vec3 uHf;uniform float uSchnitt;${LICHT}void main(){if(hY<uSchnitt)discard;o=vec4(ton(uHf*(uSF*.45+uHimmel)),mix(.62,.12,f));}`;
 const F_TIEF = `#version 300 es
 precision highp float;out vec4 o;void main(){o=vec4(1);}`;
 const V_FTIEF = V_FELL.replace("gl_Position=hin<-.45?vec4(2,2,2,1):uV*vec4(r,1.);", "gl_Position=uL*vec4(p+(r-p)*.35,1.);");
