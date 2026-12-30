@@ -643,9 +643,8 @@ function treffer(x, y, r = 8) {
   if (best?.z) best.bild = best.wimg || best.m.b.ton || best.m.b.img; letzter = best; return best;
 }
 function getippt(id) { if (!letzter || letzter.id !== id) return; reaktion = { m: letzter.m, ab: performance.now(), bis: performance.now() + 1700 }; }
-const gross = new Map();
-async function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
-  const [g, kl] = (f || "").split("-"), n = id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode(); const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .9 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
+function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
+  const [g, kl] = (f || "").split("-"); return Sammlung.bild(ziel, PFAD, id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""));
 }
 const stoerer = [(a, b) => st && Szene.E.tiere && window.SzTiere?.stoert(a, b) || []], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, rundenhoehe, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
