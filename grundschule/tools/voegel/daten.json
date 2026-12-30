@@ -9481,5 +9481,61 @@
    "https://www.oiseaux.net/birds/eurasian.three-toed.woodpecker.html"
   ],
   "selten": 2
+ },
+ "rohrdommel": {
+  "name": "Rohrdommel",
+  "latein": "Botaurus stellaris",
+  "laenge": 75,
+  "laenge_bereich": [
+   69,
+   81
+  ],
+  "spannweite": 115,
+  "spannweite_bereich": [
+   100,
+   130
+  ],
+  "monate": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "wald": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 1,
+   "abend": 3,
+   "nacht": 2
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Bei Gefahr streckt sie Hals und Schnabel senkrecht nach oben und ist zwischen den Halmen kaum zu sehen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/rohrdommel",
+   "https://heronconservation.org/herons-of-the-world/list-of-herons/eurasian-bittern",
+   "https://nlwkn.niedersachsen.de/download/50793"
+  ],
+  "selten": 2,
+  "schilf": 2,
+  "sf": [
+   "horst",
+   "kante",
+   "luft"
+  ]
  }
 }
