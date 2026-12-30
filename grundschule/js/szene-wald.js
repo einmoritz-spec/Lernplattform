@@ -162,5 +162,5 @@ function bild(c, t, st, B) {
 const weg = () => { strahl = nebel = null; };
 /* Höhe eines Dings in Metern über seinem Fuß, so wie es auf dem Blatt steht */
 const anker = id => { const f = blatt?.f[id]; return f && f[5] / f[6]; };
-return { NAH, anker, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
+return { NAH, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
 })();

@@ -11,10 +11,11 @@ const masse = b => { const f = b.f; let r = 0; for (let i = 0; i < b.n; i++) { c
 async function hole(t, g) {
   const p = t.p, id = p.t.id; await bereit(id); if (g && !g.isContextLost()) { const P = Pflanze3D.vorab(g), x = g.getExtension("KHR_parallel_shader_compile"); if (x) for (let i = 0; i < 60 && ![P.blatt, P.tief].every(q => g.getProgramParameter(q, x.COMPLETION_STATUS_KHR)); i++) await warte(12); }
   await warte(0); const q = SzPflanzen.lage3d(p), bau = Pflanze3D.baue(id, q, 1), L = Math.max(4, p.t.a.h);
-  return { v3d: true, pflanze: true, laenge: L, fuss: [0, 0, 0], mitte: [0, 0, 0], bauen: (g, grob) => bauen(g, grob, bau, L, q.seite) };
+  return { v3d: true, pflanze: true, laenge: L, fuss: [0, 0, 0], mitte: [0, 0, 0], bauen: (g, grob) => bauen(g, grob, bau, L, q.seite, q.breit > 2.5 ? Pflanze3D.ARTEN[id].h : 0) };
 }
-function bauen(g, grob, bau, L, seite) {
-  const B = Pflanze3D.bild(g, bau, { schatten: grob ? 1024 : 1536 }), M = masse(bau), cm = L / M.o, radius = Math.max((M.o - M.u) / 2, M.r) * 1.08 + .1, M0 = [0, (M.o + M.u) / 2, 0], weite = 2 * radius;
+/* flach: Schwimmpflanzen haben ohne Blüte kaum Höhe, dort gilt die Höhe aus dem Datenblatt */
+function bauen(g, grob, bau, L, seite, flach) {
+  const B = Pflanze3D.bild(g, bau, { schatten: grob ? 1024 : 1536 }), M = masse(bau), cm = L / (flach || M.o), radius = Math.max((M.o - M.u) / 2, M.r) * 1.08 + .1, M0 = [0, (M.o + M.u) / 2, 0], weite = 2 * radius;
   return {
     v3d: true, cm: weite * cm, puffer: [], B, m: { v3d: true, laenge: L, fuss: [0, 0, 0], mitte: [0, 0, 0] },
     /* z: gier, neig Blick in Grad · T Zeit in s · wind 0..1. Liefert den Fuß vom Bildmittelpunkt aus in cm */

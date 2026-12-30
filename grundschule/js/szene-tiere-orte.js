@@ -8,6 +8,8 @@ const GAESTE = {
   wiese: [["reh", 1.7, "feld"], ["hase", 1.5, "hang"], ["fuchs", .8, "feld"], ["wildschwein", .22, "feld"], ["hirsch", .10, "feld"], ["igel", .8, "hang"], ["hermelin", .4, "hang"], ["feldhamster", .5, "hang"], ["wolf", .05, "feld"]],
   see: [["biber", 1.6, "wasser"], ["otter", .3, "wasser"], ["biber", .5, "hang"], ["otter", .25, "hang"], ["reh", .5, "hang"], ["waschbaer", .5, "hang"], ["hirsch", .06, "hang"]],
   kueste: [["seehund", 1.5, "strand"], ["kegelrobbe", 1.1, "strand"], ["seehund", .8, "wasser"], ["schweinswal", .6, "wasser"], ["kaninchen", 1.6, "hang"], ["hase", .35, "hang"]],
+  /* Schilf: beide schwimmen durch die Gassen */
+  schilf: [["biber", .8, "gasse"], ["otter", .4, "gasse"]],
   /* Berge: Gämse, Murmeltier, Steinbock, Schneehase und Schneemaus gibt es nur hier. Plätze: matte, fels, wand, geroell, latsche, schnee */
   alpen: [["gaemse", 1.2, "geroell"], ["gaemse", .8, "matte"], ["gaemse", .4, "fels"], ["steinbock", 1.4, "fels"], ["steinbock", .6, "wand"], ["steinbock", .7, "matte"], ["murmeltier", 2, "matte"], ["schneehase", .8, "latsche"], ["schneehase", .5, "matte"], ["schneehase", .5, "schnee"], ["schneemaus", .8, "geroell"], ["hermelin", .5, "geroell"], ["hermelin", .3, "matte"], ["hirsch", .15, "matte"], ["fuchs", .2, "matte"], ["luchs", .03, "matte"], ["wolf", .03, "matte"]],
   /* Fluss: Plätze in szene-fluss.js. Taucht ein Tier vorn an der Scheibe (kolk, bucht), kommt es aus dem Blatt <art>-tauch: zug0… an der Oberfläche, tauchen0… darunter */
@@ -15,11 +17,11 @@ const GAESTE = {
   wald: [["waschbaer", .35, "feld"], ["luchs", .08, "feld"], ["wolf", .04, "feld"]]   // zusätzlich zu den neun Waldarten
 };
 /* Wie oft in einem Zeitfenster überhaupt jemand kommt: Säugetiere sollen etwas Besonderes bleiben. Im Wald gelten die Werte der Kanäle */
-const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35], alpen: [.6, .5], fluss: [.5, .5] };
+const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35], schilf: [.45, .35], alpen: [.6, .5], fluss: [.5, .5] };
 
 /* Freie Wasserfläche auf der Höhe y, von links nach rechts */
 function frei(st, y) {
-  const B = st.breit; if (st.meer) { let b = .1; while (b < .62 && st.kueste.hochwasser(b * B) > y + 16) b += .01; return [0, b * B]; }
+  const B = st.breit; if (st.schilf) return SzGrund.schilf.gasse(st, y); if (st.meer) { let b = .1; while (b < .62 && st.kueste.hochwasser(b * B) > y + 16) b += .01; return [0, b * B]; }
   let a = .5, b = .5; while (a > 0 && st.ufer(a * B) > y + 8) a -= .01; while (b < 1 && st.ufer(b * B) > y + 8) b += .01; return [a * B, b * B];
 }
 /* Böschung: Streifen, auf dem ein Tier vorn stehen kann. seite: links oder rechts */
@@ -65,7 +67,7 @@ function amFels(m, st, W, H) {
 /* ---------- Im Wasser ---------- */
 /* m.S bekommt Abschnitte mit nass (Wasserlinie schneidet das Bild ab) und sink (so weit steckt es darin, Bildpunkte). null: gerade untergetaucht */
 function imWasser(m, st, ende, W) {
-  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.held ? [.15, .30] : [.13, .32];
+  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.schilf ? st.held ? [.34, .52] : [.42, .62] : st.held ? [.15, .30] : [.13, .32];
   const y = st.wl + D * misch(...h, W.tiefe) + m.i * 5 * st.s, k = W.mass(m, y), [w0, w1] = frei(st, y), lang = I.w * k, haltung = wal ? "atmen" : robbe ? "schauen" : "schwimmen", hoch = q => (I.f[q] || I.f.ruhe)[5] / I.q * k, voll = hoch(haltung) + 3, linie = robbe ? voll - 52 * k : { biber: 26, otter: 21 }[id] * k;
   let t = W.ab, x, re = W.links; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, fort = d => stueck(d, () => null), lo = Math.max(w0, 0) + lang * .8, hi = Math.min(w1, st.breit) - lang * .8;
   if (hi - lo < lang * 1.5) return;
