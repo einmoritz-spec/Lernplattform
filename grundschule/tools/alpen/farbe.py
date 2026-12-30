@@ -49,7 +49,7 @@ for j in KL:
     LT=c({'winter':'#5d6b58','herbst':'#4a5a35'}.get(j,'#48613a'))*(.8+.5*n3)[...,None];G=mi(G,LT,lat*.92)
     B=mi(G,F,fels);B=mi(B,SCH,schutt*(1-lat*.7));s=schneeMenge(j);s=np.where(lat>.5,s*.72,s);A[j]=mi(B,c('#f4f7fb'),s).astype(np.float32)
 # ---------- Bäume ----------
-fein=np.memmap('fein.f32',np.float32,'r',shape=tuple(np.load('fein_meta.npz')['N']))
+fein=np.memmap('staffel.f32',np.float32,'r',shape=tuple(np.load('fein_meta.npz')['N']))
 n=900000;ww=np.random.default_rng(9);al=az+math.radians(90)*(ww.random(n)-.5)*1.02;rr=np.sqrt(ww.uniform(1050**2,4600**2,n));bx=cam[0]+np.sin(al)*rr;by=cam[1]-np.cos(al)*rr;i=(bx/M).astype(int);jj=(by/M).astype(int);ok=(i>4)&(jj>4)&(i<fein.shape[1]-5)&(jj<fein.shape[0]-5);bx,by,rr,al,i,jj=[v[ok] for v in(bx,by,rr,al,i,jj)]
 bz=fein[jj,i];gs=np.hypot(fein[jj,i+3]-fein[jj,i-3],fein[jj+3,i]-fein[jj-3,i])/(6*M)
 no=lambda s,o,m=4:fb(T,(bx/s+o).astype(np.float32)[None],(by/s).astype(np.float32)[None],m)[0]
@@ -89,6 +89,12 @@ def baeume(B,Aa,Li,ao,D,FI,LA):
                 ao[yy,xx]+=(.35+.45*(1-t)-ao[yy,xx])*de;D[yy,xx]=r if (D[yy,xx]<0 and de>.5) else D[yy,xx]
 D=d.copy();baeume(B,Aa,Li,ao,D,FI,LA)
 
+# ferne Kette hinter den Scharten einsetzen
+g2=np.fromfile('w/g.bin',np.float32).reshape(H,W,8);l2=np.fromfile('w/l.bin',np.float32).reshape(NLI,H,W);m2=(D<0)&(g2[...,3]>0);z2=g2[...,2]/float(sys.argv[2]);s2=np.sqrt(np.maximum(0,1-g2[...,6]**2))/np.maximum(g2[...,6],.05);v2=fb(T,(g2[...,0]/60).astype(np.float32),(g2[...,1]/60).astype(np.float32),4)
+for i,j in enumerate(KL):
+    gr=.92*c(KL[j][0]);b2=mi(gr*np.ones((H,W,3),np.float32),c('#9c9a96'),np.maximum(w(.5,.8,s2+(v2-.48)),w(1500,1800,z2)*.8));grenz={'winter':1000,'fruehling':1900,'sommer':2750,'herbst':2300}[j];b2=mi(b2,c('#f4f7fb'),w(grenz-150,grenz+150,z2+500*(v2-.5))*(1-w(.9,1.6,s2)*(.75)));Aa[i][m2]=b2[m2]
+for i in range(NLI): Li[i][m2]=l2[i][m2]
+ao[m2]=g2[...,7][m2];D[m2]=21000
 def klein(a,W2,H2):
     a=np.asarray(a,np.float32);return cv2.resize(a,(W2,H2),interpolation=cv2.INTER_AREA)
 import cv2,os
@@ -104,5 +110,5 @@ def raus(tag,x0,x1,W3,q):
     g.append(('ao',webp('ao'+tag,z(klein(ao*da,W2,H2)/teil[...,0])*255,q)));t=1-np.exp(-np.maximum(0,D-900)/24000);t=np.where(D<0,.2,t)
     a=z(klein(t,W2,H2))*255*2.5;g.append(('dunst',webp('dunst'+tag,cv2.resize(a,(a.shape[1]//4,a.shape[0]//4),interpolation=cv2.INTER_AREA),80)));print(tag,W3,H3,g)
 print('oben',oben,'von',H2)
-raus('',0,2600,2600,80);raus('-k',560,2240,1000,78)
+raus('',0,2600,2600,80);raus('-k',440,2120,1000,78)
 r=A2[oben:];print('Kamm',[int(np.argmax(r[:,x]>.5)) for x in range(0,2600,40)])
