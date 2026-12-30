@@ -13,7 +13,7 @@ const GAESTE = {
   /* Berge: Gämse, Murmeltier, Steinbock, Schneehase und Schneemaus gibt es nur hier. Plätze: matte, fels, wand, geroell, latsche, schnee */
   alpen: [["gaemse", 1.2, "geroell"], ["gaemse", .8, "matte"], ["gaemse", .4, "fels"], ["steinbock", 1.4, "fels"], ["steinbock", .6, "wand"], ["steinbock", .7, "matte"], ["murmeltier", 2, "matte"], ["schneehase", .8, "latsche"], ["schneehase", .5, "matte"], ["schneehase", .5, "schnee"], ["schneemaus", .8, "geroell"], ["hermelin", .5, "geroell"], ["hermelin", .3, "matte"], ["hirsch", .15, "matte"], ["fuchs", .2, "matte"], ["luchs", .03, "matte"], ["wolf", .03, "matte"]],
   /* Fluss: Plätze in szene-fluss.js. Taucht ein Tier vorn an der Scheibe (kolk, bucht), kommt es aus dem Blatt <art>-tauch: zug0… an der Oberfläche, tauchen0… darunter */
-  fluss: [["wasserspitzmaus", 1.3, "ufer"], ["wasserspitzmaus", .7, "bucht"], ["schermaus", 1.3, "ufer"], ["schermaus", .5, "wurzel"], ["biber", .9, "schwimm"], ["biber", .3, "kolk"], ["biber", .3, "kies"], ["otter", .35, "kolk"], ["otter", .25, "schwimm"], ["otter", .25, "kies"], ["nutria", .3, "schwimm"], ["nutria", .3, "kies"], ["waschbaer", .5, "flach"], ["reh", .9, "hinten"], ["fuchs", .4, "hinten"], ["hirsch", .1, "hinten"]],
+  fluss: [["wasserspitzmaus", 1.3, "ufer"], ["wasserspitzmaus", .7, "bucht"], ["schermaus", 1.3, "ufer"], ["biber", .9, "schwimm"], ["biber", .3, "kolk"], ["biber", .3, "kies"], ["otter", .35, "kolk"], ["otter", .25, "schwimm"], ["otter", .25, "kies"], ["nutria", .3, "schwimm"], ["nutria", .3, "kies"], ["waschbaer", .5, "flach"], ["reh", .9, "hinten"], ["fuchs", .4, "hinten"], ["hirsch", .1, "hinten"]],
   wald: [["waschbaer", .35, "feld"], ["luchs", .08, "feld"], ["wolf", .04, "feld"]]   // zusätzlich zu den neun Waldarten
 };
 /* Wie oft in einem Zeitfenster überhaupt jemand kommt: Säugetiere sollen etwas Besonderes bleiben. Im Wald gelten die Werte der Kanäle */
@@ -94,7 +94,7 @@ function imWasser(m, st, ende, W) {
 
 /* ---------- Am Fluss ---------- */
 /* Alles im echten Maß: SzFlussOrte liefert Bildpunkte je Meter für die Entfernung Y. Plätze: [Y von, bis, Streifen als Bildanteil [von, bis, kommt von links]] */
-const AMFLUSS = { ufer: [2.42, 2.6, [[.01, .115, 1], [.90, .955, 0]]], wurzel: [2.75, 2.8, [[.885, .925, 0]]], kies: [10.5, 11.5, [[.212, .27, 1]]], flach: [4.6, 4.9, [[.18, .27, 1]]], hinten: [12.2, 13, [[.22, .36, 1]]], schwimm: [4.5, 4.7, [[.64, .81]]], kolk: [3, 3, [[.44, .82]]], bucht: [3, 3, [[.16, .32]]] };
+const AMFLUSS = { ufer: [2.42, 2.6, [[.01, .115, 1]]], kies: [10.5, 11.5, [[.212, .27, 1]]], flach: [4.6, 4.9, [[.18, .27, 1]]], hinten: [12.2, 13, [[.22, .36, 1]]], schwimm: [4.5, 4.7, [[.64, .81]]], kolk: [3, 3, [[.44, .82]]], bucht: [3, 3, [[.16, .32]]] };
 /* In fast quadratischen Fenstern sind links und rechts Teile des Flusses abgeschnitten: Streifen auf das Sichtbare kürzen, zu kleine Reste fallen weg */
 const streifen = (st, wo) => { const F = window.SzFlussOrte, a = F.u(st, 0) + .015, b = F.u(st, st.breit) - .015; return AMFLUSS[wo][2].map(([x, y, l]) => [Math.max(x, a), Math.min(y, b), l, y - x]).filter(([x, y, , w]) => y - x >= w * .45); };
 const flussSicht = (st, wo) => streifen(st, wo).length > 0;
@@ -104,6 +104,7 @@ const NAH = { kolk: .20, schwimm: .165, flach: .165 };
 function flussplan(st, r, id, wo, DAUER, A) {
   const F = window.SzFlussOrte, [Y0, Y1] = AMFLUSS[wo], L = streifen(st, wo), Y = misch(Y0, Y1, r()), s = L[Math.floor(r() * L.length)], X = u => st.fluss.ort(u, Y).x, O = st.fluss.ort(.5, Y, 0), W = { wo, ende: DAUER - 60, trink: -1, P: [], links: r() < .5, fluss: { Y, cm: O.m / 100, wl: O.y } }; let lo = X(s[0]), hi = X(s[1]);
   if (NAH[wo]) W.fluss.cm *= Math.min(1, NAH[wo] * misch(1.65, 1, klemm((st.breit - 390) / 1050, 0, 1)) * st.breit / (130 * W.fluss.cm));
+  if (id === "schermaus") W.fluss.cm *= .7;   // sitzt ganz vorn und wäre sonst fast so groß wie der Biber dahinter
   if (/schwimm|kolk|bucht/.test(wo)) return Object.assign(W, { schwimmt: 1, scheibe: wo !== "schwimm", lo, hi });
   if (wo === "hinten") { W.rand = X(F.ufer(st, Y)[0]); hi = Math.min(hi, W.rand - A.cm * W.fluss.cm * .5); lo = Math.min(lo, hi - 20); }
   /* Boden an der Stelle x. Im flachen Wasser gilt die Wasserlinie, wie tief die Füße darin stehen, sagt watet(). Näher als die Scheibe (3 m) ist kein Wasser mehr, dort zählt der Kies */
@@ -130,7 +131,7 @@ function flussWasser(m, st, W) {
   while (t < ende - 40) {
     const re = r() < .5, v = re ? 1 : -1, x0 = re ? lo : hi, weg = hi - lo, d = weg / ((.75 + .5 * r()) * v0), atmet = d > 2.2 && r() < .6, h0 = .55 + .45 * r(), h1 = .55 + .45 * r(), p = r() * 6;
     const hoehe = q => { const e = atmet ? weich(.18, .40, q) * (1 - weich(.66, .86, q)) : 0; return [misch(misch(oben + hoch * .35, tiefe(x0 + v * weg * q), misch(h0, h1, q)) + Math.sin(q * 7 + p) * hoch * .05, oben, e), e]; };
-    stueck(d, u => { const q = klemm(u / d), [y, e] = hoehe(q), [y2] = hoehe(q + .01), da = Math.min(weich(0, .16, q), weich(0, .16, 1 - q)), neig = klemm(Math.atan2(y2 - y, weg * .01) * .7, -.30, .30) * v, tief = lauf(nt, tt, u, "tauchen"), an = lauf(nz, tz, u, "zug"), B = e < .4 ? tief : e > .6 ? an : { b: tief.b, b2: an.b, m: (e - .4) / .2 }; return { x: x0 + v * weg * q, y, re, ...B, neig, scheibe: 1, nass: 1, sink: linie, da, a: u, fahrt: e > .85 ? 1 : 0 }; });
+    stueck(d, u => { const q = klemm(u / d), [y, e] = hoehe(q), [y2] = hoehe(q + .01), da = Math.min(weich(0, .16, q), weich(0, .16, 1 - q)), neig = klemm(Math.atan2(y2 - y, weg * .01) * .7, -.30, .30) * v, tief = lauf(nt, tt, u, "tauchen"), an = lauf(nz, tz, u, "zug"), B = e < .5 ? tief : an; /* hart wechseln, überblendet hätte das Tier kurz zwei Köpfe */ return { x: x0 + v * weg * q, y, re, ...B, neig, scheibe: 1, nass: 1, sink: linie, da, a: u, fahrt: e > .85 ? 1 : 0 }; });
     pause(14 + r() * 45);
   }
 }
