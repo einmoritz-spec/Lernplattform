@@ -102,7 +102,7 @@ const geholt = new Map();
 /* Bilder dieser Jahreszeit und dieses Formats. true: da (oder aufgegeben), false: laden noch */
 function bilder(st, dann) {
   const n = F.format(st).id + "-" + st.jahr, da = geholt.get(n); warte = n; if (da) return da.fertig;
-  const e = { fertig: false }; geholt.set(n, e); const hol = async a => { const i = new Image(); i.src = `bilder/fluss/${n}-${a}?${F.STAND}`; await i.decode(); return createImageBitmap(i, { premultiplyAlpha: "none", colorSpaceConversion: "none" }); }, zu = ok => { if (e.fertig) return; e.fertig = true; e.ok = ok; if (!ok) setTimeout(() => geholt.delete(n), 60000); if (warte === n) dann(); };
+  const e = { fertig: false }; geholt.set(n, e); const hol = async a => { const i = new Image(); i.src = `${BILDORT}bilder/fluss/${n}-${a}?${F.STAND}`; await i.decode(); return createImageBitmap(i, { premultiplyAlpha: "none", colorSpaceConversion: "none" }); }, zu = ok => { if (e.fertig) return; e.fertig = true; e.ok = ok; if (!ok) setTimeout(() => geholt.delete(n), 60000); if (warte === n) dann(); };
   Promise.all(["farbe.webp", "lage.webp", "spiegel.webp"].map(hol)).then(B => { [e.farbe, e.lage, e.spiegel] = B; zu(true); }, () => zu(false)); setTimeout(() => zu(false), 15000); return false;
 }
 function programm(fs) {
