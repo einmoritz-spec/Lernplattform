@@ -24,6 +24,6 @@ const { chromium } = require("playwright"), fs = require("fs"), datei = __dirnam
     (raus[ort] ||= {})[jahr] = f;
   }
   await b.close();
-  const alt = fs.readFileSync(datei, "utf8"), vorher = eval("(" + /\/\*FARBE\*\/([\s\S]*?)\/\*\*\//.exec(alt)[1] + ")"), neu = "/*FARBE*/{\n" + Object.entries(raus).filter(([, j]) => Object.keys(j.winter).length).map(([o, j]) => `  ${o}: {\n` + Object.entries(j).map(([k, f]) => `    ${k}: ${JSON.stringify(Array.from({ length: Math.max(...Object.keys(f)) + 1 }, (_, i) => f[i] || vorher[o]?.[k]?.[i] || 0))},`).join("\n") + "\n  },").join("\n") + "\n}/**/";
+  const alt = fs.readFileSync(datei, "utf8"), vorher = eval("(" + /\/\*FARBE\*\/([\s\S]*?)\/\*\*\//.exec(alt)[1] + ")"), neu = "/*FARBE*/{\n" + Object.entries(raus).map(([o, j]) => [o, Object.keys(j.winter).length ? j : vorher[o] || j]).filter(([, j]) => Object.keys(j.winter).length).map(([o, j]) => `  ${o}: {\n` + Object.entries(j).map(([k, f]) => `    ${k}: ${JSON.stringify(Array.from({ length: Math.max(...Object.keys(f)) + 1 }, (_, i) => f[i] || vorher[o]?.[k]?.[i] || 0))},`).join("\n") + "\n  },").join("\n") + "\n}/**/";
   fs.writeFileSync(datei, alt.replace(/\/\*FARBE\*\/[\s\S]*?\/\*\*\//, () => neu)); console.log(neu);
 })();

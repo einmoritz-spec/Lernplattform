@@ -28,3 +28,7 @@ Maße in cm, Boden y = 0, das Tier schaut nach +x (rechts), zum Betrachter +z. A
 
 ## In die App bringen
 `node backen.js [art …]` legt `bilder/tiere/<id>.webp`, `<id>-p.webp` und den Eintrag in `index.json` an. `index.json` nie von Hand mischen.
+
+## Abgeleitete Arten
+
+`arten/masse.js` stellt `masse(blatt, s)` bereit: ein fertiges Datenblatt samt Farbe, Haltungen und Schritten auf andere Größe bringen. So entstehen Steinbock (aus der Gämse), Schneehase (aus dem Feldhasen) und Schneemaus (aus dem Feldhamster). Die Dateien laden nach Namen sortiert, die Vorlage muss also im Alphabet davor stehen.
