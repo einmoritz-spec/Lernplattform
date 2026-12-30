@@ -2199,8 +2199,10 @@ let routeNr = 0;
 /* ---------- Seitenwechsel: erst holen, dann weich überblenden (js/uebergang.js) ---------- */
 const hashTeile = h => h.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
 /* Was die Seite zuerst zeigt: ihre Daten und Skripte, dazu die Bilder der ersten Karten */
+/* Gleich nach dem Öffnen angetippt: Der Rest fehlt noch. Die Startseite bleibt stehen, bis er da ist. Fehler meldet routeZeigen */
+const restHolen = async h => { if ((!restDa || !Nachher.da) && Z.index?.length && hashTeile(h)[0]) await Promise.all([ladenRest(), Nachher.holen()]).catch(() => { }); };
 async function vorladen(h) {
-  if (!restDa) return;
+  await restHolen(h); if (!restDa) return;
   const p = hashTeile(h), handy = matchMedia("(max-width:700px)").matches;
   if (!p[0]) await Uebergang.hoechstens(Uebergang.holen([...faecherSichtbar(), "gestalten", "arbeitsblatt"].map(f => `bilder/symbol-${f}${document.documentElement.classList.contains("gs-dunkel") ? "-dunkel" : ""}.svg`)), 260);
   else if (p[0] === "thema") {
@@ -2219,7 +2221,7 @@ async function vorladen(h) {
 /* Überblendet wird zwischen den Seiten des Portals. Tafel und Arbeitsblatt haben ihre eigene Vollbild-Anzeige,
    Klassenleben-Karten und Zeitschriften wechseln innerhalb ihrer Seite selbst. */
 function blendet(von, nach) {
-  if (!restDa || von == null || NUR_TAFEL || NUR_PLANUNG || nurAB() || GSLader.voll(GSLader.art(von)) || GSLader.voll(GSLader.art(nach))) return false;
+  if (von == null || NUR_TAFEL || NUR_PLANUNG || nurAB() || GSLader.voll(GSLader.art(von)) || GSLader.voll(GSLader.art(nach))) return false;
   const [v, n] = [hashTeile(von), hashTeile(nach)];
   return !(v[0] === n[0] && (v[0] === "zeitschriften" || v[0] === "gestalten" && v[1] === n[1] && v[2] === n[2]));
 }
@@ -2229,7 +2231,7 @@ async function wechsel() {
   if (!blendet(von, nach)) return route();
   fensterZu();   // sofort, damit ein beim Warten geöffnetes Fenster (Suche) danach offen bleibt
   const linie = setTimeout(() => document.body.classList.add("wartet"), 150);
-  try { await Uebergang.hoechstens(vorladen(nach), 2500); } finally { clearTimeout(linie); if (nr === wechselNr) document.body.classList.remove("wartet"); }
+  try { await restHolen(nach); if (nr === wechselNr) await Uebergang.hoechstens(vorladen(nach), 2500); } finally { clearTimeout(linie); if (nr === wechselNr) document.body.classList.remove("wartet"); }
   if (nr !== wechselNr) return;   // inzwischen weitergeklickt
   await Uebergang.los(() => nr === wechselNr ? route(true) : null, von, nach);
 }
