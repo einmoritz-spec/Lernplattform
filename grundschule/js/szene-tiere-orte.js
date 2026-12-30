@@ -102,15 +102,16 @@ function flussplan(st, r, id, wo, DAUER, A) {
   const F = window.SzFlussOrte, [Y0, Y1] = AMFLUSS[wo], L = streifen(st, wo), Y = misch(Y0, Y1, r()), s = L[Math.floor(r() * L.length)], X = u => st.fluss.ort(u, Y).x, O = st.fluss.ort(.5, Y, 0), W = { wo, ende: DAUER - 60, trink: -1, P: [], links: r() < .5, fluss: { Y, cm: O.m / 100, wl: O.y } }; let lo = X(s[0]), hi = X(s[1]);
   if (/schwimm|kolk|bucht/.test(wo)) return Object.assign(W, { schwimmt: 1, scheibe: wo !== "schwimm", lo, hi });
   if (wo === "hinten") { W.rand = X(F.ufer(st, Y)[0]); hi = Math.min(hi, W.rand - A.cm * W.fluss.cm * .5); lo = Math.min(lo, hi - 20); }
-  /* Boden an der Stelle x. Im flachen Wasser gilt die Wasserlinie, wie tief die Füße darin stehen, sagt watet() */
-  const n = Math.max(3, Math.round((4 + Math.floor(r() * 4)) * DAUER / 1200)), b = x => { const p = F.punkt(st, F.u(st, x), Y); return p.nass ?? p.y; }; W.H = { b, lo, hi, links: !!s[2], tief: 0, mehr: 0 }; W.links = W.raus = !!s[2]; for (let i = 0; i < n; i++) { const x = misch(lo, hi, r()); W.P.push({ x, y: b(x) }); }
+  /* Boden an der Stelle x. Im flachen Wasser gilt die Wasserlinie, wie tief die Füße darin stehen, sagt watet(). Näher als die Scheibe (3 m) ist kein Wasser mehr, dort zählt der Kies */
+  const n = Math.max(3, Math.round((4 + Math.floor(r() * 4)) * DAUER / 1200)), b = x => { const p = F.punkt(st, F.u(st, x), Y); return Y < 3 ? p.y : p.nass ?? p.y; }; W.H = { b, lo, hi, links: !!s[2], tief: 0, mehr: 0 }; W.links = W.raus = !!s[2]; for (let i = 0; i < n; i++) { const x = misch(lo, hi, r()); W.P.push({ x, y: b(x) }); }
   let t = 30 + r() * 20; W.zeiten = W.P.map(() => { const q = t; t += (W.ende - 60) / n * (.75 + .5 * r()); return q; }).map(z => z * Math.min(1, (W.ende - 50) / t)); if (wo === "hinten" && r() < .8) W.trink = 1 + Math.floor(r() * (n - 1)); return W;
 }
-const watet = (st, m, x) => { const F = window.SzFlussOrte, p = F.punkt(st, F.u(st, x), m.fluss.Y); return p.nass == null ? 0 : Math.min(p.y - p.nass, m.A.cm * m.fluss.cm * .16); };
+const watet = (st, m, x) => { const F = window.SzFlussOrte, p = F.punkt(st, F.u(st, x), m.fluss.Y); return p.nass == null || m.fluss.Y < 3 ? 0 : Math.min(p.y - p.nass, m.A.cm * m.fluss.cm * .16); };
 /* Schwimmen in der Mitte (taucht auf und wieder ab) und vorn an der Scheibe (kommt aus dem Trüben, taucht durch, holt oft Luft) */
 const SCHNELL = { otter: 55, biber: 42, nutria: 40, schermaus: 24, wasserspitzmaus: 20 };   // cm je Sekunde
 function flussWasser(m, st, W) {
-  const { r, S, I, id } = m, { cm, wl, Y } = m.fluss, { ende } = W, lang = I.w * cm, mitte = (W.lo + W.hi) / 2, halb = Math.max(W.hi - W.lo, W.scheibe ? lang * 2.4 : 0) / 2, lo = mitte - halb, hi = mitte + halb, v0 = SCHNELL[id] * cm, linie = I.l * cm; let t = 5 + r() * 25; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, pause = d => stueck(d, () => null);
+  const { r, S, I, id } = m, { cm, wl, Y } = m.fluss, { ende } = W, lang = I.w * cm, mitte = (W.lo + W.hi) / 2, halb = Math.max(W.hi - W.lo, W.scheibe ? lang * 2.4 : 0) / 2, U = W.scheibe ? window.SzFlussOrte.ufer(st, 3.02).map((u, i) => st.fluss.ort(u, 3).x + (i ? -.22 : .22) * lang) : [-1e9, 1e9],   // an der Scheibe nicht über das Ufer hinaus
+    eng = U[1] - U[0] < lang * .5, lo = eng ? mitte - lang * .3 : Math.max(mitte - halb, U[0]), hi = eng ? mitte + lang * .3 : Math.min(mitte + halb, U[1]), v0 = SCHNELL[id] * cm, linie = I.l * cm; let t = 5 + r() * 25; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, pause = d => stueck(d, () => null);
   if (!W.scheibe) {
     const voll = I.f.schwimmen[5] / I.q * cm + 3, bild = "schwimmen"; let x, re;
     const auf = (d, runter) => { const X = x, R = re, v = R ? 1 : -1; stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d), e = weich(0, 1, q); return { x: X + v * (runter ? 1 : -1) * e * lang * .22, y: wl, re: R, b: bild, nass: 1, sink: misch(linie, voll + 2, e), neig: v * .42 * Math.sin(q * Math.PI * .8) * (runter ? 1 : -.7), ring: u }; }); if (runter) x += v * lang * .22; };
