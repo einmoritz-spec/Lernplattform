@@ -123,7 +123,10 @@ Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße
 ### Flug der großen Vögel (gemeinsamer Code)
 
 - `offen.knick = [vor, hand]`: Knick am Handgelenk. `vor` ist der Anteil der Armlänge, um den das Handgelenk vorsteht (Standard .05), `hand` die Drehung der Hand nach hinten in Grad (Standard 6).
-- `Vogel3D.flugfuss(art)`: Ziel der Füße im Flug. Lange Beine (Lauf über 1.6) gestreckt nach hinten, kurze unter dem Bauchgefieder.
+- `Vogel3D.flugfuss(art)`: Ziel der Füße im Flug. Lange Beine (Lauf über 1.6) gestreckt nach hinten, kurze nach hinten unter den Schwanz. `Vogel3D.anzug(art)` zieht das Knie dafür in den Rumpf, der Schenkel verschwindet im Bauchgefieder (`uBein`).
 - Halsfedern folgen der gebogenen Haut (`gelenk()` in `js/vogel3d.js`), nötig sind dafür keine Angaben im Datenblatt. Wo der Kopf auf dem Rücken aufliegt, verteilt `gross.js` die Halsglieder im Nacken weich, damit beim Strecken keine nackte Haut erscheint.
 - Prüfen: `node gross-pruefen.js <id> --flug` zeigt vier große Ansichten, `--land` stellt Schwimmvögel an Land.
-- `wesen.schlank`: Anteil, um den der Bauch im Flug flacher wird (Standard .28 bei Schwimmvögeln, .34 bei tauchenden, sonst 0).
+- `wesen.schlank`: Anteil, um den der Bauch im Flug flacher wird. Ohne Angabe rechnet `Vogel3D.schlank` ihn bei Schwimmvögeln und Stehern aus Höhe und Länge des Rumpfs.
+- `nacken`: `gross.js` legt im Flug eine gerade Linie vom Hinterkopf an den Rücken, der Hals wird darauf eingeebnet und die Federn liegen an. `wesen.nacken: false` schaltet das ab. Bei eingezogenem Hals und bei Arten, die sich zum Fliegen um mehr als .6 (rund 35 Grad) nach vorn legen (Greifvögel, Eulen, Eisvogel), gibt es keine Linie und keinen automatisch flacheren Bauch.
+- Der offene Flügel setzt mindestens auf 70 % der Rumpfhöhe an, tiefer stechen die inneren Armschwingen durch den Bauch.
+- Übersicht genau von der Seite: `node gross-pruefen.js --ohne-backen --viele bild.png --pose flug --seite <ids>`. Test in Teilen: `node gross-test.js 1/4` bis `4/4`.
