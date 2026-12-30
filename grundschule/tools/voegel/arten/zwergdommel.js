@@ -45,6 +45,8 @@ const eigen = w => ({
   offen: { ort: [5.2, 13.6, 2.7], arm: 10.4, hand: 5.4, hs: [11.2, 12.2, 12.2, 11.6, 10.8, 10, 9.4, 8.9, 8.6, 8.4], breite: 1.35, tiefe: 9.2, nAS: 13, winkel: [12, 84, .8] },
   schwanz: { ort: P(238, 334), n: 10, laengen: [4.6, 4.6, 4.4, 4.1, 3.7], breite: 1.5, dach: .5, ruhe: 5, winkel: 4 },
   schlag: { amp: 44, hub: 8, falte: 28 },
+  /* x1 lauern, x2 zustoßen, x5 Pfahlstellung: dieselben Namen wie bei der Rohrdommel */
+  bilder(l) { const H = this.haltungen, k = { gier: -20, neig: 6 }; return [...l, { id: "x1", haltung: H.lauern, blick: k }, { id: "x2", haltung: H.stoss, blick: k }, { id: "x5", haltung: H.pfahl, blick: k }]; },
   haltungen: {
     ruhe: {},
     /* Pfahlstellung: ganzer Vogel senkrecht und schmal, Schnabel zum Himmel */
