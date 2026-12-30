@@ -6,6 +6,7 @@
    hals     [[x, y, halbe Dicke, halbe Breite], …]  Mitte des Halses, beginnt im Rumpf, endet im Hinterkopf
    kopf     [[x, y, halbe Höhe, halbe Breite], …]  vom Hinterkopf bis kurz vor die Nase. gelenk: kopfgelenk [x, y]
    backen   [[x, y, z], [rx, ry, rz]]   nase [[x, y], [rx, ry, rz]]
+   kopfachse  [x, y, 0]  Richtung, in der die Haut vom Hals auf den Kopf übergeht. Bei steilem Hals schräg nach vorn stellen, sonst hängt das Kinn halb am Hals
    maul     { x: Mundwinkel, y: Höhe der Mundspalte, kinn: x vorn, dick: halbe Dicke des Unterkiefers }
    vorn, hinten  { g: [Schulter, Ellbogen, Handgelenk, Ballen], r: [vier Radien], flach, fuss: "pfote" | "huf" | "hand" | "lauf" | "flosse", lang, breit }
    schwanz  { g: sechs Punkte, r: sechs Radien } */

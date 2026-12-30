@@ -39,7 +39,7 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
   ];
   const B = bau({
     name, latein: "Capreolus capreolus", laenge_cm: F.laenge_cm, massstab: F.massstab, bauart: "huf",
-    rumpf: F.rumpf.map(([x, o, u, b]) => [x, o + dick, u - dick, b + dick]), hals: F.hals.map(([x, y, h, b]) => [x, y, h * (w || kitz ? .97 : 1.03) + dick, b + dick]), halsweich: 3.4, halsgelenk: F.halsgelenk, kopfgelenk: k(15.4, 34.5),
+    rumpf: F.rumpf.map(([x, o, u, b]) => [x, o + dick, u - dick, b + dick]), hals: F.hals.map(([x, y, h, b]) => [x, y, h * (w || kitz ? .97 : 1.03) + dick, b + dick]), halsweich: 3.4, halsgelenk: F.halsgelenk, kopfgelenk: k(15.4, 34.5), /* steiler Hals: sonst hinge das Kinn halb am Hals und stünde beim Äsen ab */ kopfachse: [.8, .6, 0],
     kopf: F.kopf.map(([x, y, a, b]) => [...k(x, y), a, b]), backen: [k3(18.4, 33.6, .85), [2.0, 1.4, 1.15], -6], nase: [N, F.nr, -22], nasenfarbe: [30, 27, 27],
     kopfgross: F.gross, maul: { x: mx, y: my, kinn: N[0] - .4, dick: .31, bogen: -.02, linie: winter ? [104, 94, 83] : [116, 96, 78], zunge: [[N[0] - .7, my(N[0] - .7) - .36, 0], [.8, .13, .34]] },
     ohr: { dick: .24, neig: 14, aus: 27, dreh: 42, spitz: .55, fein: .5, ...F.ohr, ort: k3(...F.ohr.ort) },
@@ -96,7 +96,7 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
     ohrfell: (rand, innen, y) => innen ? M([128, 108, 92], winter ? [214, 206, 190] : [206, 188, 160], auf(.30, .85, rand)) : M(winter ? [82, 72, 60] : [104, 74, 51], [38, 30, 26], auf(.45, .95, y) * .85),
     wesen: { bauch: kitz ? 6.3 : 7.2 },
   });
-  /* Äsen: Hals senkt sich, der Bug bleibt hoch, die Vorderläufe fast gestreckt. Halswinkel so suchen, dass die Nase den Boden erreicht */
-  const f = kitz ? { y: -2.6, nick: -.17, lende: -.04, brust: -.30, kn: -.85 } : { y: -.4, nick: -.03, lende: -.05, brust: -.50, kn: -1.0 }, G = S3.geruest(B.gelenke), nase = hals => { const h = S3.haltung(); h.y = f.y; h.nick = f.nick; h.brust[0] = f.brust; h.hals[0] = hals; h.kn = f.kn; h.pfoten.forEach((q, i) => { [q.x, , q.z] = G.stand(i); }); return G.punkt(G.rechne(h), "kopf", [N[0], N[1], 0])[1]; };
-  let u = -2.2, o = 0; for (let i = 0; i < 26; i++) { const q = (u + o) / 2; if (nase(q) < 1) u = q; else o = q; } B.wesen.formen = { liegen: { fuss: [6, 1.2], lauf: [{ n: -1.571, k: 1.15, kipp: 0, pol: [-.2, .35, .8] }, { n: 0, k: 0, kipp: 1.276, pol: [.3, .5, .8] }] }, wach: { hals: .0, brust: .02 }, tief: { ...f, hals: o } }; if (process.env.GROB) console.log("Hals", o, nase(o)); return B;
+  /* Äsen: Hals senkt sich, der Bug bleibt hoch, damit die Vorderläufe fast gestreckt stehen. Halswinkel so suchen, dass die Nase den Boden erreicht. Das Kitz hat einen kurzen Hals und zupft an den Spitzen, sonst knickt es ein */
+  const f = kitz ? { y: -1.2, nick: -.06, lende: -.05, brust: -.50, kn: -.90 } : { y: -.1, nick: .06, lende: -.05, brust: -.60, kn: -1.10 }, G = S3.geruest(B.gelenke), nase = hals => { const h = S3.haltung(); h.y = f.y; h.nick = f.nick; h.brust[0] = f.brust; h.hals[0] = hals; h.kn = f.kn; h.pfoten.forEach((q, i) => { [q.x, , q.z] = G.stand(i); }); return G.punkt(G.rechne(h), "kopf", [N[0], N[1], 0])[1]; };
+  let u = -1.8, o = 0; /* tiefer käme der Kopf zwischen die Läufe */ for (let i = 0; i < 26; i++) { const q = (u + o) / 2; if (nase(q) < (kitz ? 4 : 1.2)) u = q; else o = q; } B.wesen.formen = { liegen: { fuss: [6, 1.2], lauf: [{ n: -1.571, k: 1.15, kipp: 0, pol: [-.2, .35, .8] }, { n: 0, k: 0, kipp: 1.276, pol: [.3, .5, .8] }] }, wach: { hals: .0, brust: .02 }, tief: { ...f, hals: o } }; if (process.env.GROB) console.log("Hals", o, nase(o)); return B;
 };
