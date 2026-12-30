@@ -5,5 +5,91 @@ klassen: 1, 2, 3, 4
 kurz: Lautstärke, Tempo und Tonhöhe mit dem Körper zeigen.
 lehrplan: th26-mu-1, th26-mu-2, th26-mu-3, th26-mu-22, th10-mu-16, th10-mu-17, th10-mu-18
 werkzeug: lieder:Spiel und Bewegung
-schlagworte: Bewegung, Tanzen, Tempo, Tücher
+schlagworte: Bewegung, Tanzen, Tempo, Lautstärke, Tonhöhe, Charakter, freie Bewegung, Metrum, Rhythmik, Jaques-Dalcroze, Hellerau, Improvisation, Groove, Tücher, Stopptanz, Raumregeln
+buch: mubeweis 1 | mubtalsa 27, 9, 29, 28, 27–29 | mubestup 1 | mubekues 1 | mubtahh 8 | mubesenn 1 | mubesen18 1 | mubekrag 1 | mubegoet 1 | mubeoeml 1 | mubestei 1 | sddguvw 12–13, 29, 32–33
 ---
+
+## Sachinfo
+### Musik und Bewegung
+Musik zu machen, Musik zu hören und sich zu bewegen sind Vorgänge, die in der Zeit ablaufen und die Zeit gliedern. [[mubeweis 1]] Darum lassen sich beide aufeinander beziehen. Die **Rhythmik** ist das Fachgebiet, das diese Beziehung zum Thema macht und in künstlerisch-pädagogische Aufgaben fasst. [[mubeweis 1]] Mehr zu festen Tanzformen steht unter [Tänze](#/thema/musik/taenze) und [Tänze erfinden](#/thema/musik/tanz-erfinden).
+
+### Freie und metrisch gebundene Bewegung
+Bei der **freien Bewegung** sind keine Schritte vorgegeben: Man bewegt sich improvisierend, also mit im Augenblick erfundenen Bewegungen, zur Musik. [[mubtalsa 27]] Ausgangspunkt können einfache Fortbewegungen wie Gehen, Hüpfen und Drehen sein. [[mubtalsa 9]]
+
+Bei der **metrisch gebundenen Bewegung** richtet man sich nach den gleichmäßigen Schlägen der Musik und ihrem **Metrum**, der regelmäßigen Ordnung aus betonten und unbetonten Zählzeiten: Man bewegt sich im Takt. [[mubestup 1]] Haben alle in einer Gruppe dasselbe Metrum im Kopf, fällt es leichter, sich gleichzeitig zu bewegen. [[mubestup 1]] Frei und gebunden schließen sich nicht aus: Innerhalb eines gemeinsamen Takts bleibt beim Tanzen Platz für eigene, unterschiedliche Bewegungen. [[mubestup 1]] Takt und Metrum selbst behandelt [Grundschlag und Takt](#/thema/musik/grundschlag-takt).
+
+### Lautstärke, Tempo und Tonhöhe in Bewegung
+Erwachsene verbinden Eigenschaften eines Klangs mit Eigenschaften einer Bewegung. In einer Untersuchung zeigten 64 von ihnen einfache, sich verändernde Töne gleichzeitig mit der Hand an. [[mubekues 1]]
+
+| In der Musik ändert sich … | In den Bewegungen der Erwachsenen zeigte sich … |
+|---|---|
+| die **Tonhöhe** | Höhere Töne wurden weiter oben im Raum gezeigt, tiefere weiter unten. |
+| die **Lautstärke** | Mit zunehmender Lautstärke schüttelte sich die Hand häufiger, mit abnehmender seltener. |
+| das **Tempo** | Mit langsamerem Tempo wurde die Handbewegung langsamer, mit schnellerem meist schneller. |
+
+[[mubekues 1]]
+
+Diese Zuordnungen gelten nicht für alle gleich. Am deutlichsten war die Verbindung von Tonhöhe und Höhe, und bei musikalisch Ausgebildeten war sie noch enger. Erwachsene ohne Ausbildung bewegten die Hand bei steigendem Tempo nicht schneller. Änderten sich mehrere Eigenschaften zugleich, beeinflussten sie sich gegenseitig. Änderte sich nur die Lautstärke, wurde sie auch durch die Höhe der Hand angezeigt, aber schwächer als die Tonhöhe. [[mubekues 1]]
+
+Die Rhythmik rät davon ab, Musik nach festen Regeln in Raum, Zeit, Kraft und Form zu „übersetzen“, denn einfache Zuordnungen wie „laut heißt viel Krafteinsatz“ werden dem Charakter einer Stelle nicht immer gerecht. Wirkt ein **Fortissimo**, eine sehr laute Stelle, wie die Entladung einer Spannung, passt möglicherweise ein Fall des Körpers durch plötzliche Entspannung besser. [[mubeweis 1]] Zum Gestalten dienen unter anderem die Abwandlung einer Geste, der Weg durch den Raum, die Wiederaufnahme eines Bewegungsmotivs und Aufstellungen zu zweit, zu viert oder in der Gruppe. [[mubeweis 1]]
+
+### Bilder und Motive in Bewegung
+Auch was ein Stück darstellt, lässt sich in Bewegung zeigen. Beim „Aquarium“ aus dem „Karneval der Tiere“ von Camille Saint-Saëns können Kinder darauf achten, wie die Musik Fische, Wasser und Pflanzen darstellt, und dazu Bewegungen finden. [[mubtahh 8]] Zu den verschiedenen Motiven in Émile Waldteufels „Die Schlittschuhläufer“ passen zum Beispiel Gleiten, Drehen, Springen und Trippeln. [[mubtalsa 27]]
+
+### Warum Musik zum Bewegen anregt
+Den angenehm erlebten Drang, sich zu einem Rhythmus zu bewegen, nennt die Forschung **Groove**. [[mubestup 1]] Er ist nicht an eine Musikrichtung gebunden. [[mubestup 1]]
+
+Eine verbreitete Erklärung lautet: Das Gehirn sagt beim Hören voraus, wann der nächste Schlag kommt. Am stärksten ist der Bewegungsdrang, wenn ein Rhythmus regelmäßig genug ist, um ihn vorauszuahnen, und zugleich kleine Überraschungen enthält. Eine solche Überraschung ist die **Synkope**: Ein Ton erklingt auf einer unbetonten Stelle, und auf der folgenden betonten Stelle bleibt es still. Sehr einfache Rhythmen wirken demnach langweilig, sehr verwickelte lassen sich kaum erfassen. Die Bewegung im Takt stützt die innere Vorstellung vom Metrum. [[mubestup 1]]
+
+Ganz gesichert ist diese Erklärung nicht. In einem Hörversuch mit Erwachsenen änderte die wahrgenommene Kompliziertheit von Schlagzeugmustern nichts am Bewegungsdrang. [[mubesenn 1]] In einem anderen Versuch, ebenfalls vor allem mit Erwachsenen, hingen die Groove-Urteile viel stärker davon ab, ob jemand den Stil mochte und das Muster kannte, als von Merkmalen des Rhythmus. [[mubesen18 1]]
+
+### Wie Kinder sich zur Musik bewegen
+Schon Kinder im Alter von drei bis sechs Jahren reagieren auf Groove: In einer Untersuchung zu Hause tanzten 78 Kinder zu Musik, die Erwachsene als besonders mitreißend bewertet hatten, mehr und mit mehr Energie, und ihr Bewegungstempo passte besser zur Musik. [[mubekrag 1]]
+
+Genau im Takt zu bleiben ist dagegen schwer zu lernen, und Kindern gelingt es oft noch nicht gut. [[mubekrag 1]] Auch das Tempo macht einen Unterschied: Kinder, die zum Metronom gingen, trafen den Takt in ihrem selbst gewählten Gehtempo am besten und bei einem um ein Zehntel langsameren Tempo am schlechtesten. [[mubegoet 1]]
+
+### Rhythmik nach Jaques-Dalcroze
+Die Rhythmik geht auf den Komponisten und Musikpädagogen **Émile Jaques-Dalcroze** (1865–1950) zurück. Er wurde als Kind Schweizer Eltern in Wien geboren und wirkte vor allem in Genf. [[mubeoeml 1]] Dort war er Professor für Solfège und Theorie am Konservatorium. [[mubestei 1]] Er erkannte, welche Möglichkeiten im Zusammenhang von Bewegungssinn und Musikalität liegen. [[mubeweis 1]] Seine Methode verband Musik und Bewegung, 1907 erschien dazu sein Band „Rhythmische Gymnastik“. Ihre Gedanken gingen in die Musikpädagogik und die Therapie ein und bildeten eine körperliche Grundlage für den Ausdruckstanz. [[mubeoeml 1]]
+
+Von 1910 bis 1914 arbeitete er in **Hellerau** bei Dresden, wohin er berufen worden war. Für Deutschland gilt Hellerau als Wiege der Rhythmik. [[mubestei 1]] Das dortige Institut wurde ab 1911 in ganz Europa zum bekannten Zentrum seiner Methode. [[mubeoeml 1]] Jaques-Dalcroze forderte seine Schülerinnen und Schüler auf, seine Ideen weiterzuentwickeln. [[mubestei 1]] Heute ist die Rhythmik in vielen pädagogischen Einrichtungen verankert. [[mubeoeml 1]]
+
+Kennzeichnend für ihre Arbeitsweise ist das **Improvisieren**. Meist geht es darum, dass jede Person eigene Lösungen findet. [[mubeweis 1]] Geschult werden sollen Körperbewusstsein, Präsenz und Bewegungskönnen sowie der musikalische Ausdruck allein und in der Gruppe. Gearbeitet wird mit Musik, Raum, Gruppe und Gegenständen. [[mubeweis 1]]
+
+### Tücher und andere Gegenstände
+Gegenstände wie Tücher können Hemmungen beim Bewegen abbauen. [[mubtalsa 9]] Mit Tüchern oder Bändern lässt sich das Erfinden von Bewegungen auch für unterschiedliche Voraussetzungen abwandeln. [[mubtahh 8]] Leichte Chiffontücher schweben, wenn man sie hochwirft, und lassen sich mit verschiedenen Körperteilen auffangen. [[sddguvw 29]]
+
+### Raum, Regeln und Stopp
+Bewegt sich eine ganze Klasse zur Musik, gehört dazu, vereinbarte Regeln einzuhalten sowie gemeinsam zu beginnen und zu enden. [[mubtahh 8]] Beim freien Bewegen im Raum ist auf genügend Abstand zu den anderen zu achten. [[sddguvw 32]] Für Begegnungen kann die Regel „rechts aneinander vorbei“ vereinbart werden. [[sddguvw 33]] Beim Laufen zu einer Wand liegt das Ziel besser auf einer Linie mit sicherem Abstand davor. [[sddguvw 33]]
+
+Ein **Signal** gibt an, wann sich etwas ändert. Das kann der **Musikstopp** sein, auf den hin die Kinder zum Beispiel eine neue Haltung einnehmen und bis zum nächsten Signal halten oder einen bestimmten Platz aufsuchen. An die Stelle des Hörsignals kann auch ein sichtbares Zeichen treten. [[sddguvw 12–13]]
+
+## Typische Fehler
+- „Laut heißt immer viel Kraft.“ Solche einfachen Zuordnungen werden der einzelnen Stelle nicht immer gerecht. [[mubeweis 1]]
+- Sich genau im Takt zu bewegen ist schwer zu lernen und gelingt Kindern oft noch nicht gut. [[mubekrag 1]]
+
+## Unterrichtsideen
+- **Laut und leise zeigen** (Kl. 1–2): Ein Kind macht unterschiedlich laute Geräusche, ein Partnerkind stellt die Unterschiede durch Bewegungen dar. [[sddguvw 32]]
+- **Gehen, traben, galoppieren** (Kl. 1–2): Die Kinder setzen vorgegebene Rhythmen in Gangarten eines Pferdes um. Den Rhythmus geben Lehrkraft, ein Kind oder passende Musik vor. [[sddguvw 32]]
+- **Parkplatz suchen** (Kl. 1–4): Die Kinder laufen zur Musik zwischen verteilten Teppichfliesen. Beim Musikstopp „parken“ sie auf den Fliesen. Nach jeder Runde liegen weniger Fliesen da, sodass mehrere Kinder sich eine teilen. [[sddguvw 13]]
+- **Atomspiel** (Kl. 1–4): Alle laufen frei zur Musik. Die Lehrkraft ruft eine Zahl, und die Kinder finden sich in Gruppen dieser Größe zusammen. [[sddguvw 33]]
+- **Im Aquarium** (Kl. 1–2): Saint-Saëns' „Das Aquarium“ zweimal hören und darauf achten, wie die Musik Fische, Wasser und Pflanzen darstellt. Zu zweit oder in Kleingruppen Bewegungen finden und Tempo (schnell, langsam) und Lautstärke (laut, leise) benennen. Wer wenig Vorerfahrung hat, kann sich an Bildern orientieren. [[mubtahh 8]]
+- **Schlittschuhläufer** (Kl. 1–2): Zu den vier Motiven aus Waldteufels „Die Schlittschuhläufer“ Bewegungen finden, etwa Gleiten, Drehen, Springen und Trippeln, und sie mit Tüchern umsetzen. Als „Schlittschuhe“ dienen Überziehschuhe aus der Berufskleidung. [[mubtalsa 27]]
+- **Schlittenfahrt** (Kl. 1–2): Paarweise als Pferdchen und Kutscher zur „Musikalischen Schlittenfahrt“ von Leopold Mozart bewegen, farbige Rhythmiktücher sind die Zügel. [[mubtalsa 27, 29]]
+- **Schneeflöckchen tanzen** (Kl. 1–2): Zum Lied im Kreis gehen, zur Mitte und zurück, sich drehen, kleine Kreise bilden und am Ende in die Hocke gehen und „schlafen“. [[mubtalsa 28]]
+
+## Wortschatz
+### Bewegen zur Musik
+- sich frei bewegen: eigene Bewegungen zur Musik erfinden [[mubtalsa 27]]
+- sich im Takt bewegen: die Bewegungen passen zu den gleichmäßigen Schlägen [[mubestup 1]]
+- der Stopp: ein vereinbartes Zeichen, bei dem sich alle anders verhalten, zum Beispiel eine Haltung einnehmen und halten [[sddguvw 12–13]]
+- der Abstand: der Platz zwischen mir und den anderen [[sddguvw 32]]
+### Wie die Musik klingt
+- laut und leise: die Lautstärke; man kann Unterschiede durch Bewegungen zeigen [[sddguvw 32]]
+- schnell und langsam: das Tempo [[mubekues 1]]
+- hoch und tief: die Tonhöhe [[mubekues 1]]
+
+## Bücher und Medien
+- Deutsche Gesetzliche Unfallversicherung: Wahrnehmen und Bewegen (DGUV Information 202-050), Spiele mit Musik, Tüchern und Signalen [[sddguvw 13, 29, 32–33]]
+- LISA Sachsen-Anhalt: Wege zur Musik, mit Bewegungsideen zum Winter [[mubtalsa 9, 27–29]]
+- Fachcurriculum Musik Grundschule Hamburg, Vorhaben „Alles in Bewegung“ für Klasse 1 und 2 [[mubtahh 8]]
+- Dorothea Weise: Das Bildungskonzept der Rhythmik, Fachbeitrag zur Vorbereitung der Lehrkraft [[mubeweis 1]]
