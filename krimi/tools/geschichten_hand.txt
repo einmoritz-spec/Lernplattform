@@ -1,5 +1,6 @@
 # Figuren und Texte der 14 von Hand gebauten Fälle, Aufbau wie geschichten.txt. Ihre Pläne werden nie neu gewürfelt,
 # faelle_bauen.js --texte trägt nur Figuren und Texte nach.
+# Titel: ohne Ort. faelle_bauen.js setzt ihn davor („In der Schule: …“, Liste WO in grundschule/js/blatt/krimi-vorlagen.js).
 kuchen4 | haus | 4 | 1 | 2 | kuchen | ada bruno* caruso | | Wer hat vom Kuchen genascht? | Auf dem Teller fehlt ein Stück. Und dann noch eins. | Der Kuchen | dem Kuchen | hat genascht | Nur ein Stück. Gut, zwei.
 limo | baumhaus | 4 | 1 | 1 | limo | alma bela* cem | | Wer hat die Limo ausgetrunken? | Am Baumhaus steht nur noch ein leeres Glas. | Die Limo | der Limo | hat sie ausgetrunken | Bis nach oben ins Baumhaus wäre sie sowieso verschüttet.
 hausschuh | haus | 5 | 2 | 1 | hausschuh | ada bruno caruso* dario | | Wer hat Opa Brunos linken Hausschuh? | Opa Bruno hüpft auf einem Bein durchs Haus. | Der Hausschuh | dem Hausschuh | hat ihn stibitzt | Wuff! Er riecht so schön nach Bruno.
@@ -13,4 +14,4 @@ zeh | museum | 8 | 4 | | knochen | albert bianca cyrus dario edda fred greta* | 
 pokal | schule | 7 | 4 | | pokal | ada berta cem dario elif* fred | | Wer hat den Pokal versteckt? | Gleich ist Siegerehrung, und der Pokal ist weg. | Der Pokal | dem Pokal | hat ihn versteckt | Ich wollte ihn nur noch schnell polieren.
 badehose | bad | 6 | 4 | | badehose | ahmet basti charlotte dina* emil | | Die Glücksbadehose | Ohne seine Glücksbadehose springt der Bademeister nicht vom Dreier. | Die Badehose | der Badehose | hat sie | Ich habe mein Seepferdchen geschafft. Sie bringt wirklich Glück!
 papagei | schiff | 8 | 5 | | papagei | anton britta curt dario* ebba fiete greta | | Wer hat den Papagei freigelassen? | Der Käfig ist leer, und vom Mast ruft jemand „Schiffszwieback!“. | Der Käfig | dem Käfig | hat die Tür aufgemacht | Er hat ‚bitte‘ gesagt.
-knochen9 | museum | 9 | 5 | | knochen | albert bianca cyrus doris edda fred greta hugo* | | Der Knochen aus dem Museum | Schon wieder fehlt dem Dinosaurier etwas. | Der Knochen | dem Knochen | hat ihn | Ich dachte, das ist Sperrmüll.
+knochen9 | museum | 9 | 5 | | knochen | albert bianca cyrus doris edda fred greta hugo* | | Der verschwundene Knochen | Schon wieder fehlt dem Dinosaurier etwas. | Der Knochen | dem Knochen | hat ihn | Ich dachte, das ist Sperrmüll.

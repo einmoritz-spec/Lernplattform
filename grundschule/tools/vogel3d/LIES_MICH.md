@@ -56,6 +56,7 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `einbauen.js` | übernimmt gebackene Vögel gepackt in die App (`bilder/voegel/3d/`, mit `index.json`) |
 | `../../js/nah-vogel3d.js` | setzt den Vogel beim Heranzoomen ein (Maß, Fußpunkt, Stamm, Flug) |
 | `pruefen.js` | Prüftafel einer Art |
+| `umriss.js` | Umriss ohne Federn in Sekunden, zum Einstellen von Haltung, Hals und Rücken |
 | `uebersicht.js` | viele Arten nebeneinander |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
@@ -70,3 +71,62 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 - `flugschwanz`: Schwanzhöhe im Flug, sonst -.52.
 - `schwanz`, `hang`: Faktor auf die Schwanz- und Flügelbewegung im Sitzen, unter 1 bei langen Flügeln.
 - `ruf`: Zahl rauer Rufe statt der Strophe des Zaunkönigs.
+- `lied`: Art des Gesangs: `triller` (Zaunkönig), `strophe` (Vorgabe), `floete`, `meise`, `zilpzalp`, `fink`, `ammer`, `schwatz`, `fein`.
+- `zucken`: 1 oder 2, zuckt ab und zu mit den Flügeln.
+- `gewichte.knicksen`: Vorgabe 0. Nur setzen, wenn die Art wirklich knickst (Zaunkönig, Rotschwänze, Schmätzer, Wasseramsel, Rotkehlchen).
+- Vorgaben: `schwanz` .3, `hang` .3, also ruhiger als beim Zaunkönig.
+
+## Rückenlinie
+
+- Hängt der Schwanz (`winkel` unter 0), legt `form.js` den Rücken als feste Linie an: gerade vom Hinterkopf bis zum Schwanzansatz. Bis zu ihr wird aufgefüllt, darüber abgeschnitten. Buckel, Kerbe oder Bürzelstufe können so nicht entstehen. Unten läuft der Bauch ebenso flach in den Schwanz.
+- `gestalt.woelbung` (Vorgabe -.05, in cm der Vorlage) wölbt die Linie nach außen (+) oder innen (-). `ruecken` und `nacken` wirken dadurch kaum noch.
+- `haltung` über 12 wird gestaucht (30 wird zu 20), sonst steht der Rücken fast senkrecht.
+- Zaunkönig (Schwanz gestelzt) bleibt unberührt, die Wasseramsel fast.
+- Mit `umriss.js` und einem Profilfoto prüfen.
+
+
+## Große Vögel (alles außer Singvögeln)
+
+Enten, Gänse, Taucher, Reiher, Störche, Greife, Eulen, Watvögel, Möwen, Hühner, Tauben, Spechte und Einzelgänger wie der Eisvogel: 113 Arten, mit Weibchen und anderen Kleidern 183 Vögel.
+Sie laufen durch denselben Zeichner (`js/vogel3d.js`), haben aber einen eigenen Bäcker und ein eigenes Verhalten:
+
+| Datei | Zweck |
+|---|---|
+| `gross.js` | backt aus den geprüften Datenblättern der Werkstatt (`tools/voegel/arten/`) die `.bin`-Datei. Körperlinie, Maße, Farben, Muster, Haltungen kommen von dort |
+| `gross/<id>.js` | nur was in 3D anders sein soll: `module.exports = (alt, kleid, hilfen) => ({ ... })`, Felder bis in die zweite Ebene. Gilt für alle Kleider der Art, `kleid` ist `""`, `"w"`, `"winter"` ... |
+| `js/vogel3d-gross.js` | Verhalten je Bautyp, `Vogel3D.leben` wählt es bei `art.gross` von selbst. Nach `vogel3d-leben.js` laden |
+| `gross-pruefen.js` | Tafel einer Art, `--nah` Kopf von acht Seiten, `--tat gruendeln --dauer 7` Bildfolge einer Bewegung, `--foto ordner` Fotos darunter, `--viele bild.png id id:w ...` Übersicht, `--pose flug` |
+| `gross-test.js` | rechnet jede Bewegung aller gebackenen Vögel durch |
+
+Backen: `node gross.js <id> [kleid]`, alle auf einmal rund zweieinhalb Minuten (vier Aufrufe nebeneinander). Rund 5500 Federn und 0,4 MB je Vogel.
+
+**Felder der Werkstatt**, die man in `gross/<id>.js` ändert (Aufbau: `tools/voegel/LIES_MICH.md`), alles in cm, Winkel in Grad:
+`kette` (Körperlinie vom Schwanzansatz bis zum Scheitel: `[x, y, Radius, Breite zu Höhe]`), `plus` (Zusatzkörper), `schnabel`, `auge`, `bein`, `fluegel` (angelegter Flügel: `schulter`, `spitze`, `hoehe`, `ende`, `bogen`, `flanke`), `offen` (offener Flügel), `schwanz`, `farbe(p)`, `schwinge(gruppe, i, n, seite)`, `haltungen`, `schlag` (`amp`, `hub` in Grad).
+
+**Feld `d3`**, nur für 3D: `farbtreue` (1 ist normal, kleinere Werte hellen das Bild auf), `feder` (Länge des Kleingefieders, 1 ist normal), `federn` (Ziel 5600), `mass`, `auge: { vor }`, `bau` (`schwimmer`, `steher`, `greif`, `eule`, `specht`), `lappen` (Schwimmlappen: Blässhuhn, Taucher), `schlag` (Flügelschläge je Sekunde), `gleiten` (0 bis .9, Anteil Segeln), `huelle` (hebt den angelegten Flügel um so viele Einheiten über das Gefieder, Enten .07), `wesen`. Dazu `fluegel.hd` (Höhe der Handdecken im angelegten Flügel, normal .055; Enten .004, sonst verdecken sie den Spiegel).
+
+**Enten:** Die Körperform kommt aus `gross/_enten.js` (`form(alt, X, { typ, m, kopf, hals, ... })`): eine nach Fotos geformte Rumpflinie je Typ (`schwimm`, `tauch`, `saeger`), Größe `m` gegenüber der Stockente, Kopf in cm. Farben und Haltungen der Werkstatt werden umgerechnet, je Art bleiben wenige Zeilen.
+
+**`d3.wesen`**: `gewichte` je Bewegung (0 schaltet ab), `kopfruck` (.12 bis .3, Kopfnicken beim Gehen und Schwimmen: Tauben, Hühner, Rallen), `schritt`, `schrittdauer`, `tempo` (Schwimmen), `picktempo`, `ruf` (Zahl der Rufe), `schnabelruf`, `vform` (Flügel beim Segeln angehoben, Bogenmaß: Weihen .35, Adler .05), `flugfaecher`, `radschlag`.
+Bewegungen: `schauen`, `schwimmen`, `gruendeln`, `tauchen`, `fluegelschlagen`, `schwanzwackeln`, `schlafen`, `schreiten`, `picken`, `lauern`, `kopfwippen`, `kopfdrehen`, `blinzeln`, `putzen`, `schuetteln`, `strecken`, `trocknen`, `balz`, `rufen`, `klettern`, `klopfen`, `trommeln`, `wippen` (Flussuferläufer), `seihen` (Löffler), `ruetteln` (Turmfalke), `fliegen`. Geknickst wird nirgends.
+
+**Worauf Moritz achtet:** Rückenlinie vom Nacken bis zur Schwanzspitze in einem Zug, kein Buckel, kein Knick, kein abstehendes Hinterteil. Haltung wie auf Fotos. Kopfform der Enten. Echte, lebendige Augen, besonders bei Eulen. Immer auch von vorn und schräg ansehen. Bewegungen, die zur Art passen.
+Vergleichsfotos liegen außerhalb des Repos und kommen nicht in die App.
+
+Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße in `art.box` (`[[x0, x1], [y0, y1]]`), Schnabelspitze `art.SPITZE`. Schwimmer brauchen `h.wasser` (setzt das Verhalten selbst), der Wasserspiegel ist y = 0. `Vogel3D.leben(saat, { art, wasser: false })` stellt Enten, Gänse und Möwen an Land.
+
+- Weitere Fassungen einer Art: `module.exports.fassungen = { wasser: "" }` in `gross/<id>.js` backt zusätzlich `<id>-wasser` aus dem Kleid `""`. So gibt es den Kormoran stehend (`kormoran`) und schwimmend (`kormoran-wasser`).
+- Klappbare Haube: Nutzt `zusatz(v, h)` im Werkstatt-Blatt `h.haube` (0 angelegt, 1 aufgestellt), backt `gross.js` vier Stellungen mit, `H.haube` klappt sie (Wiedehopf).
+- Bleibt nach `wesen.gewichte` nur `fliegen` übrig, fliegt die Art dauernd und landet nie (Mauersegler).
+- Spechte halten am Stamm immer die Haltung `sitz`, der Schnabel zeigt zum Holz.
+
+### Flug der großen Vögel (gemeinsamer Code)
+
+- `offen.knick = [vor, hand]`: Knick am Handgelenk. `vor` ist der Anteil der Armlänge, um den das Handgelenk vorsteht (Standard .05), `hand` die Drehung der Hand nach hinten in Grad (Standard 6).
+- `Vogel3D.flugfuss(art)`: Ziel der Füße im Flug. Lange Beine (Lauf über 1.6) gestreckt nach hinten, kurze nach hinten unter den Schwanz. `Vogel3D.anzug(art)` zieht das Knie dafür in den Rumpf, der Schenkel verschwindet im Bauchgefieder (`uBein`).
+- Halsfedern folgen der gebogenen Haut (`gelenk()` in `js/vogel3d.js`), nötig sind dafür keine Angaben im Datenblatt. Wo der Kopf auf dem Rücken aufliegt, verteilt `gross.js` die Halsglieder im Nacken weich, damit beim Strecken keine nackte Haut erscheint.
+- Prüfen: `node gross-pruefen.js <id> --flug` zeigt vier große Ansichten, `--land` stellt Schwimmvögel an Land.
+- `wesen.schlank`: Anteil, um den der Bauch im Flug flacher wird. Ohne Angabe rechnet `Vogel3D.schlank` ihn bei Schwimmvögeln und Stehern aus Höhe und Länge des Rumpfs.
+- `nacken`: `gross.js` legt im Flug eine gerade Linie vom Hinterkopf an den Rücken, der Hals wird darauf eingeebnet und die Federn liegen an. `wesen.nacken: false` schaltet das ab. Bei eingezogenem Hals und bei Arten, die sich zum Fliegen um mehr als .6 (rund 35 Grad) nach vorn legen (Greifvögel, Eulen, Eisvogel), gibt es keine Linie und keinen automatisch flacheren Bauch.
+- Der offene Flügel setzt mindestens auf 70 % der Rumpfhöhe an, tiefer stechen die inneren Armschwingen durch den Bauch.
+- Übersicht genau von der Seite: `node gross-pruefen.js --ohne-backen --viele bild.png --pose flug --seite <ids>`. Test in Teilen: `node gross-test.js 1/4` bis `4/4`.

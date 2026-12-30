@@ -6,7 +6,7 @@ const kehlband = c => o => { /* Kehle und Brust gehen ohne Absatz ineinander üb
 const brust = o => { /* Orange endet in weichem Bogen über dem weißen Bauch */ if (o.unten > .3 && o.Z.kopf < .4) o.misch([242, 238, 230], o.unten * o.auf(3.35, 2.45, o.y + .5 * (o.rauschen(3) - .5) + .30 * o.z - .06 * Math.max(0, o.x)) * o.auf(1.35, .7, o.z)); };
 module.exports = {
   id: "bergfink", name: "Bergfink", laenge_cm: 15,
-  gestalt: { ...b.gestalt, rumpf: [1.14, .86, .89], kopf: .79, hals: [.32, .36] },
+  gestalt: { ...b.gestalt, rumpf: [1.14, .86, .89], kopf: 0.84, hals: [0.22, 0.27], nacken: 0.4 },
   schwanz: { ...b.schwanz, l: 1.28, kerbe: .35 }, fluegel: b.fluegel,
   schnabel: { l: .74, h: 1.15, b: 1.08, kegel: .9, oben: [214, 170, 84], unten: [222, 182, 104], spitze: [48, 42, 40], spitzeab: .68 }, auge: { r: .98, iris: [36, 24, 18], ring: [44, 38, 36] }, beinfarbe: [146, 108, 88],
   farben: { ruecken: S, schulter: S, buerzel: [240, 236, 228], oberschwanz: [150, 142, 132], bauch: [240, 236, 226], brust: OR, flanke: [224, 188, 148], steiss: [242, 238, 230], hose: [232, 224, 210], nacken: [152, 142, 126], halsseite: [168, 140, 106], kopf: [96, 80, 64], kehle: OR, wange: [120, 98, 76], ohr: [98, 82, 66], scheitel: [66, 56, 48], stirn: [58, 50, 44], zuegel: [96, 80, 62], ring: [92, 76, 62] },

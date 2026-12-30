@@ -1,23 +1,24 @@
 /* Gartenbaumläufer: schlank, dünner abwärts gebogener Schnabel, rindenbraun mit hellen Längsflecken, weißlicher Überaugenstreif,
    weißliche Unterseite mit bräunlichen Flanken, gestufte beige Flügelbinde, langer steifer Stützschwanz, lange Hinterkralle.
    `bau` wird vom Waldbaumläufer mitbenutzt: gleiche Gestalt, andere Töne. */
+/* Gestalt für den senkrechten Stamm: Körper gestreckt, Kopf in Verlängerung, der Schwanz stützt. Ansehen mit gekippter Kamera (Vorschau) */
 const zug = (P, x, y) => { let d = 9, s = 0; for (let i = 1; i < P.length; i++) { const [a, b] = P[i - 1], [c, e] = P[i], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))), h = Math.hypot(x - a - u * t, y - b - v * t); if (h < d) { d = h; s = i - 1 + t; } } return [d, s]; };
 function bau(T) {
   T.matt = T.BI.map((x, i) => Math.round(x * .72 + T.DU[i] * .28)); // Flügelbinde, etwas gedämpft
   const { BR, DU, HE, BI, FL, U } = T, fl = { c: DU, basis: T.matt, basislang: .5, spitze: BI, spitzelang: .05 };
   const fleck = (abstand, gross, staerke = .95) => ({ art: "tropfen", farbe: HE, staerke, abstand, gross }), strich = (abstand, staerke) => ({ art: "strich", farbe: HE, staerke, abstand });
   return {
-    gestalt: { rumpf: [1.12, .72, .76], haltung: 8, kopf: .80, hals: [.18, -.10], ruecken: 1.15, kehle: 1.1, nacken: .9, scheitel: -.04, stirn: -.06, bein: .5, beindicke: .80, zehe: 1.15, kralle: 1.9 },
-    schwanz: { l: 1.55, b: .92, winkel: -66, stufe: .80 }, fluegel: { hoch: .4, fall: -.12, g: 1.15, l: 1.02, spitz: 0 },
+    gestalt: { rumpf: [1.0, .70, .74], haltung: -4, kopf: .86, hals: [1.9, -1.1], ruecken: .5, kehle: .3, nacken: .2, scheitel: -.04, stirn: -.06, bein: .5, beindicke: .80, zehe: 1.15, kralle: 1.9 },
+    schwanz: { l: 1.55, b: .92, winkel: -62, stufe: .80 }, fluegel: { hoch: -.3, fall: -.2, g: 1.15, l: 1.02, spitz: 0 },
     auge: { r: .90, iris: [40, 24, 16], ring: [86, 66, 50] }, beinfarbe: [156, 124, 102], krallen: [92, 72, 58],
     farben: { ruecken: BR, schulter: BR, buerzel: T.buerzel, oberschwanz: T.buerzel, bauch: U, brust: U, flanke: FL, steiss: T.steiss, hose: FL, halsseite: U, nacken: BR, kopf: BR, scheitel: DU, stirn: DU, kehle: T.kehle || [238, 236, 230], wange: U },
-    muster: { ruecken: fleck(.25, 1.05, .8), schulter: fleck(.26, 1.05, .8), nacken: strich(.17, .7), kopf: strich(.19, .45), scheitel: strich(.15, .8), stirn: strich(.2, .3), buerzel: false, oberschwanz: false, bauch: false, brust: false, flanke: false, kehle: false, wange: false, halsseite: false, hose: false, steiss: false },
+    muster: { ruecken: fleck(.25, 1.05, .8), schulter: fleck(.26, 1.05, .8), nacken: strich(.17, .7), kopf: strich(.19, .45), scheitel: strich(.15, .8), stirn: strich(.2, .3), buerzel: fleck(.27, .95, .55), oberschwanz: false, bauch: false, brust: false, flanke: false, kehle: false, wange: false, halsseite: false, hose: false, steiss: false },
     schwinge: { hand: { ...fl, nach: i => i > 6 ? { basis: null } : {} }, arm: fl, schirm: { c: DU, saum: T.matt, saumbreit: .2, spitze: HE, spitzelang: .08 }, handdecken: { c: DU, spitze: HE, spitzelang: .12 }, daumen: { c: DU }, grosse: { c: DU, spitze: T.matt, spitzelang: .16 }, mittlere: { c: DU, spitze: HE, spitzelang: .12 }, kleine: { c: BR, spitze: BI, spitzelang: .2 }, unter: { c: [214, 206, 190] } },
     schwanzfedern: { alle: { c: T.schwanz, aussen: T.saum, aussenstark: .7 } },
     extra(o) {
       const { dx, dy, z } = o, r = (o.zufall - .5) * .08, weg = w => { if (w > .5) o.m = { ...o.m, staerke: 0 }; };
       /* Rindenmuster: dunkle und helle Flecken auf der Oberseite */
-      if (o.oben > .5 && o.x > -1.8) { o.misch(DU, .8 * o.auf(.55, .68, o.rauschen(4.2, 3))); o.misch(BI, .55 * o.auf(.66, .74, o.rauschen(5, 9))); }
+      if (o.oben > .5 && o.x > -2.3) { o.misch(DU, .8 * o.auf(.55, .68, o.rauschen(4.2, 3))); o.misch(BI, .55 * o.auf(.66, .74, o.rauschen(5, 9))); }
       if (o.Z.kopf > .1 || o.y > 3.9) {
         /* dunkle Maske vom Zügel über die Ohrdecken, darunter weiße Kehle */
         const [dm] = zug([[.75, -.02], [.1, -.03], [-.45, -.14], [-1.05, -.22]], dx, dy), maske = o.auf(.23, .12, dm + r);
@@ -28,13 +29,13 @@ function bau(T) {
         o.misch(T.weiss, br); weg(br);
       }
     },
-    wesen: { lied: "fein", schwanz: .3, hang: .3, klettern: 1, schlag: 19, gewichte: { singen: 1.4, picken: 2.6 } }
+    wesen: { lied: "fein", schwanz: .3, hang: .3, klettern: 1, schlag: 19, gewichte: { singen: 1.4, picken: 2.6, putzen: 0 } }
   };
 }
 module.exports = {
   id: "gartenbaumlaeufer", name: "Gartenbaumläufer", laenge_cm: 12.5,
   ...bau({
-    BR: [116, 97, 76], DU: [78, 64, 51], HE: [210, 200, 182], BI: [190, 165, 128], U: [196, 186, 168], FL: [166, 146, 118], buerzel: [138, 108, 78], steiss: [196, 176, 148], schwanz: [112, 90, 70], saum: [146, 120, 92], ohr: [92, 74, 60],
+    BR: [106, 88, 68], DU: [70, 57, 45], HE: [210, 200, 182], BI: [190, 165, 128], U: [198, 191, 178], FL: [162, 146, 122], buerzel: [126, 100, 74], steiss: [196, 176, 148], schwanz: [112, 90, 70], saum: [146, 120, 92], ohr: [92, 74, 60],
     kehle: [220, 214, 200], weiss: [214, 206, 188], streif: [[.72, .14], [.15, .29], [-.55, .28], [-1.25, .08]], breit: .075, vorn: .5
   }),
   schnabel: { l: 2.05, h: .74, b: .72, bogen: .85, oben: [64, 50, 42], unten: [188, 164, 140], spitze: [70, 56, 46], spitzeab: .7 },

@@ -1,11 +1,11 @@
 # Krimi-Rätsel
 
-Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Reihe und jeder Spalte ist genau eine Figur oder das Gesuchte („?“). Wer am Ende allein mit dem Gesuchten in einem Raum ist, war es. Wo das Gesuchte lag, zeigt der Plan erst nach dem Lösen.
+Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Zeile und jeder Spalte ist genau eine Figur oder das Gesuchte („?“). Wer am Ende allein mit dem Gesuchten in einem Raum ist, war es. Wo das Gesuchte lag, zeigt der Plan erst nach dem Lösen.
 
 - **Adressen:** `krimi/` Übersicht · `krimi/#kuchen4` ein bestimmter Fall · `krimi/?von=grundschule|mathe` aus der Lernplattform geöffnet, nur dann gibt es einen Pfeil zurück.
 - **Übersicht:** nach Stufen, eine Stufe auf einmal, darin nach feiner Stufe und Größe. Die gewählte Stufe bleibt gemerkt (`krimi.stufe`). Pläne werden erst gezeichnet, wenn sie ins Bild kommen.
 - **Bilder:** Alle Gegenstände gibt es detailreich (`js/neu-*.js`, voreingestellt) und schlicht (`z` in `zeichnen.js` und den Vorratsdateien). Umschalten in der Übersicht oder unter „Mehr“ (`krimi.bilder` im Browser gemerkt), im Baustein über „Gegenstände“ (`dinge`: `neu` oder `alt`). Zeichnen: `VORRAT.md`, Abschnitt „Detailreiche Bilder“. In jeden Fall und jede Kampagne gehören beide Fassungen.
-- **Eintragen:** Feld antippen, dann wählen, wer dort war. Kleiner Buchstabe = vielleicht, ✗ = hier war niemand, ? = das Gesuchte. Die Hilfe, die Reihe und Spalte von selbst ausstreicht, ist von sich aus aus (`krimi.hilfe`).
+- **Eintragen:** Feld antippen, dann wählen, wer dort war. Kleiner Buchstabe = vielleicht, ✗ = hier war niemand, ? = das Gesuchte. Die Hilfe, die Zeile und Spalte von selbst ausstreicht, ist von sich aus aus (`krimi.hilfe`).
 - **Zwei Ansichten** (`body.app` in `krimi.css`, Schalter `APP` in `app.js`): Am Handy und Tablet steht alles auf einem Bildschirm, die Seite selbst rollt nie. Von oben: Plan, schmale Meldezeile, Hinweise (nur sie rollen, bei großen Plänen zieht der Knopf oben rechts sie groß), Werkzeuge ganz unten. Quer stehen Plan und Hinweise nebeneinander. Die Gesichter kommen erst, wenn ein Feld angetippt ist, und legen sich unten über die Hinweise, nie über den Plan (Wunsch von Moritz, 27.12.2026). Am Computer geht dieselbe Auswahl am Feld auf.
 - **Plan in vier Schichten:** `.boden` (Räume und Möbel, nur einmal gezeichnet), `.weg-felder` (ausgeschlossene Felder: fast farblos und leicht grau mit zartem schwarzem Kreuz, im Tipp rot; ohne `mix-blend-mode:saturation`, etwa in Safari, nur grau, von selbst ausgestrichene mit blasserem Kreuz), `.wand` (Wände, Türen, Schilder, nur einmal, damit Grau sie nicht überdeckt) und `.oben` (Figuren, Markierungen). Nur die zweite und die letzte werden nach jedem Tippen neu gezeichnet, so bleibt es am Handy flüssig.
 - **Werkzeuge:** Vielleicht, Rückgängig, Tipp, Prüfen. Seltenes steht unter „Mehr“: Ausstreichen, Regeln, Drucken, Teilen, Von vorn, Lösung zeigen (erst nach Nachfrage).
@@ -28,9 +28,11 @@ Eigenständige Seite (`krimi/`): Logikrätsel mit harmlosen Fällen. In jeder Re
 
 ## Einen Fall anlegen
 
-`karte` hat je Zeichen ein Feld mit dem Buchstaben des Raums, `.` liegt außerhalb. `dinge` sind `[Name, Spalte, Reihe, { w, h }]`, gezählt ab 0, ebenso `loesung`. Auf Dinge mit `s: 1` in `zeichnen.js` kann jemand sein, auf andere nicht.
+`karte` hat je Zeichen ein Feld mit dem Buchstaben des Raums, `.` liegt außerhalb. `dinge` sind `[Name, Spalte, Zeile, { w, h }]`, gezählt ab 0, ebenso `loesung`. Auf Dinge mit `s: 1` in `zeichnen.js` kann jemand sein, auf andere nicht.
 
 Hinweise sind `[Art, Angabe …]`, der Satz entsteht daraus in `kern.js`, Text und Rechnung können also nicht auseinanderlaufen. „Neben“ heißt direkt links, rechts, darüber oder darunter und im selben Raum, außer der Fall legt es mit `woerter` anders fest. `spuren` sind Hinweise außerhalb der Karten, bei Hinweisen zu einer Figur steht sie am Ende. `schilder` zeigt am Raum die Zahl der Figuren. Bei `luege` ist genau eine Aussage falsch, die der gesuchten Figur.
+
+Im Titel steht immer der Ort vor der Frage („In der Schule: Wer hat zu früh geläutet?“). In `geschichten*.txt` steht der Titel ohne Ort, `faelle_bauen.js` und der Baustein setzen ihn davor (`WO` in `krimi-vorlagen.js`, bei einem neuen Ort dort eintragen). Die Kampagnen nehmen `wo` aus ihren Texten. Waagerecht heißt es überall „Zeile“, senkrecht „Spalte“, nie „Reihe“.
 
 Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buchstabe hat überall dieselbe Farbe. Greta fährt Rollstuhl, sie „steht“ nicht und sitzt nicht auf Stühlen.
 
@@ -38,7 +40,7 @@ Bei N × N Feldern gibt es N − 1 Figuren, mit Namen lückenlos ab A. Jeder Buc
 
 `woerter` an einem Fall legt fest, welche Wörter gelten: `neben: 'seite'` heißt nur links oder rechts, `an` sind die Hinweisarten, die gewürfelt und vorgeschlagen werden, `text` ist der eigene Wortlaut (`{ ueber: 'hinter', unter: 'vor' }`). Satz, Rechnung und Tipps richten sich danach. „Nächster Fall“ bleibt bei den Lagebeziehungen unter sich, damit „neben“ nicht mitten im Üben seine Bedeutung wechselt. Fehlt `woerter`, bleibt alles wie oben. Alle Wörter mit Beispiel stehen in `WOERTER` in `kern.js`, die Auswahl für Lagebeziehungen in `LAGEWOERTER`.
 
-„Über“, „unter“, „links neben“, „rechts neben“ und „zwischen“ meinen immer das Feld direkt am Gegenstand, im selben Raum. Zu Figuren geht nur „weiter oben als“ und so weiter, denn zwei Figuren stehen nie in derselben Reihe oder Spalte.
+„Über“, „unter“, „links neben“, „rechts neben“ und „zwischen“ meinen immer das Feld direkt am Gegenstand, im selben Raum. Zu Figuren geht nur „weiter oben als“ und so weiter, denn zwei Figuren stehen nie in derselben Zeile oder Spalte.
 
 Zwölf Fälle mit `lage: 1` stehen in der Übersicht unter „Lagebeziehungen“ und im Arbeitsblatt-Editor auf der Themenseite. Ihre Geschichten stehen in `tools/geschichten_lage.txt`, gebaut werden sie wie die leichten Fälle. „Unter“ kommt nicht bei Dingen vor, unter denen man wirklich sein kann (Tisch, Baum, Sonnenschirm), siehe `DARUNTER` in `krimi-pruefen.js`.
 
@@ -75,8 +77,8 @@ Der Reiter „Weltreise“ zeigt alle Fälle, deren Ort in seiner Vorratsdatei `
 
 | Stufe | Was vorkommt |
 |---|---|
-| 1 | nur „war im …“, „saß auf …“, „stand neben …“, Reihe, Spalte und ganz links oder rechts. Immer steht für eine Figur nur noch ein Feld offen. `fein` steigt mit der Größe und damit, wie viele Figuren nicht sofort feststehen |
-| 2 | dazu „oder“ und Vergleiche mit einer anderen Figur. `fein` 1: höchstens zwei davon, `fein` 2: höchstens vier oder ein Schluss über eine ganze Reihe oder Spalte, `fein` 3: mehr |
+| 1 | nur „war im …“, „saß auf …“, „stand neben …“, Zeile, Spalte und ganz links oder rechts. Immer steht für eine Figur nur noch ein Feld offen. `fein` steigt mit der Größe und damit, wie viele Figuren nicht sofort feststehen |
+| 2 | dazu „oder“ und Vergleiche mit einer anderen Figur. `fein` 1: höchstens zwei davon, `fein` 2: höchstens vier oder ein Schluss über eine ganze Zeile oder Spalte, `fein` 3: mehr |
 | 3 bis 5 | mehrere Schlüsse hintereinander, Türschilder, Flunkern |
 
 **Leichte Fälle bauen:** Geschichten stehen in `tools/geschichten.txt`. `node krimi/tools/faelle_bauen.js` würfelt Plan und Hinweise für alle, die noch fehlen, mit Kennungen dahinter würfelt es diese Fälle neu. Danach die drei Tests unten laufen lassen und den Plan ansehen.

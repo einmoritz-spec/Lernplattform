@@ -9,7 +9,7 @@ const NACHT = {
   akte: [['Die Spur', ['nacht1', 'nacht2', 'nacht3']], ['Die Verfolgung', ['nacht4', 'nacht5', 'nacht6']], ['Die Wahrheit', ['nacht7', 'nacht8', 'nacht9', 'nacht10']]],
   faelle: {
     nacht1: {
-      uhr: '19:00', ort: 'Uhrturm', titel: 'Als das Licht ausging', art: 'Wer war beim Zahnrad?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
+      uhr: '19:00', ort: 'Uhrturm', wo: 'Im Uhrturm', titel: 'Als das Licht ausging', art: 'Wer war beim Zahnrad?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
       ich: 1, ein: 'Im Dunkeln hat jemand das Zahnrad gestohlen. Lies, was die vier dir erzählt haben. Wer war mit dem gestohlenen Zahnrad allein in einem Raum? Das <b>?</b> ist das Zahnrad.',
       rollen: { alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Bartolo war allein beim Zahnrad!', spruch: 'Moment mal! Ich saß doch bloß auf einem Hocker!',
       vor: [
@@ -39,7 +39,7 @@ const NACHT = {
       kram: ['farbeimer', 'Frische Farbe', 'Die Bank in der Turmstube ist frisch gestrichen. Die grüne Farbe klebt noch.', 'Wer auf dieser Bank saß, hat jetzt grüne Streifen. Dario hat welche. Alma hat keine.']
     },
     nacht2: {
-      uhr: '20:00', ort: 'Marktplatz', titel: 'Caruso nimmt die Spur auf', art: 'Wer hat sie gefunden?', der: 'Die Sternkarte', dem: 'der Sternkarte', tat: 'hat sie gefunden',
+      uhr: '20:00', ort: 'Marktplatz', wo: 'Auf dem Marktplatz', titel: 'Caruso nimmt die Spur auf', art: 'Wer hat sie gefunden?', der: 'Die Sternkarte', dem: 'der Sternkarte', tat: 'hat sie gefunden',
       ein: 'Bartolo hat auf der Flucht noch eine Karte verloren. Ihr schwärmt aus und sucht sie. Wer war mit der Karte allein an einem Ort und hat sie gefunden?',
       rollen: { berta: 'Bürgermeisterin', alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Dario hat die Karte!', spruch: 'Hier! Und guck mal hinten drauf, da steht was!',
       vor: [
@@ -60,7 +60,7 @@ const NACHT = {
       kram: ['handschuhe', 'Ofenhandschuhe', 'In der Bäckerei fehlen die dicken Ofenhandschuhe. Eben hingen sie noch am Backofen.', 'Die braucht man, wenn man ein glühend heißes Zahnrad aus dem Feuer holt.', 'Vorsicht, der Ofen ist heiß!']
     },
     nacht3: {
-      uhr: '21:00', ort: 'Theater', titel: 'Garderobe 13', art: 'Wo ist der Kasten?', der: 'Der Samtkasten', dem: 'dem Samtkasten', tat: 'hat ihn gefunden', rest: 'Finde heraus, wo alle waren. Dann bleibt ein Feld übrig. Dort steht der Kasten.',
+      uhr: '21:00', ort: 'Theater', wo: 'Im Theater', titel: 'Garderobe 13', art: 'Wo ist der Kasten?', der: 'Der Samtkasten', dem: 'dem Samtkasten', tat: 'hat ihn gefunden', rest: 'Finde heraus, wo alle waren. Dann bleibt ein Feld übrig. Dort steht der Kasten.',
       ein: 'Vom Samtkasten ist nichts zu sehen, also suchen alle im ganzen Theater. Finde heraus, wo sie waren. Auf dem Feld, das übrig bleibt, steht der Kasten.',
       rollen: { alma: 'Kakaowagen', bruno: 'Pförtner', elif: 'Zauberlehrling' }, fertig: 'Der Kasten steht doch in Garderobe 13!', spruch: 'Hier, hinter den Kostümen! Aber er ist leer. Nur eine runde Delle ist im Samt.',
       vor: [
@@ -104,7 +104,7 @@ const NACHT = {
       kram: ['hammer', 'Ein Hammer', 'Am Hau-den-Lukas ist der kleine Hammer weg. Der große ist noch da.', 'Damit klopft man heißes Metall wieder glatt.', 'Da klopft einem ja das Herz.']
     },
     nacht5: {
-      uhr: '23:00', ort: 'Bahnhof', titel: 'Der letzte Zug', art: 'Wer hat ihn gesehen?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gesehen',
+      uhr: '23:00', ort: 'Bahnhof', wo: 'Am Bahnhof', titel: 'Der letzte Zug', art: 'Wer hat ihn gesehen?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gesehen',
       ein: 'Zwei Züge stehen bereit, gleich pfeift es. Nur eine Person war am selben Ort wie Bartolo und hat ihn gesehen. Wer war das, und wo?',
       rollen: { berta: 'Bürgermeisterin', alma: 'Kakaowagen' }, fertig: 'Carla hat ihn gesehen!', spruch: 'Na klar, auf dem Bahnsteig! Er hat mir sogar gewinkt.',
       vor: [
@@ -125,7 +125,7 @@ const NACHT = {
       kram: ['oelkanne', 'Eine Ölkanne', 'Neben der Dampflok fehlt die Ölkanne. Nur ein Ölfleck ist noch da.', 'Ein Tropfen Öl, und ein Zahnrad läuft wieder ganz leise.', 'Dann läuft alles wie geschmiert.']
     },
     nacht6: {
-      uhr: '0:00', ort: 'Nachtzug', titel: 'Um Mitternacht', art: 'Wer hat ihn gefunden?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gefunden',
+      uhr: '0:00', ort: 'Nachtzug', wo: 'Im Nachtzug', titel: 'Um Mitternacht', art: 'Wer hat ihn gefunden?', der: 'Der Zauberer', dem: 'dem Zauberer', tat: 'hat ihn gefunden',
       ein: 'Der Zug hält nicht an, also muss Bartolo noch hier sein. Wer hat ihn gefunden, und in welchem Wagen?',
       rollen: { alma: 'Kakaowagen', bruno: 'Pförtner', dario: 'Conrads Enkel', edda: 'Stadtarchiv' }, fertig: 'Edda hat ihn gefunden!', spruch: 'Psst! Hier schnarcht ein Zauberhut.',
       vor: [
@@ -149,7 +149,7 @@ const NACHT = {
       kram: ['waage', 'Die Gepäckwaage', 'Jemand hat im Gepäckwagen etwas gewogen. Der Zeiger steht noch auf sieben Kilo.', 'Sieben Kilo. Genau so viel wiegt das goldene Zahnrad.', 'Uff, so ein Wagen ist ganz schön schwer!']
     },
     nacht7: {
-      uhr: '1:00', ort: 'Speisewagen', titel: 'Einer flunkert', art: 'Wer flunkert?', der: 'Der Zettel', dem: 'dem Zettel', tat: 'hat ihn versteckt',
+      uhr: '1:00', ort: 'Speisewagen', wo: 'Im Speisewagen', titel: 'Einer flunkert', art: 'Wer flunkert?', der: 'Der Zettel', dem: 'dem Zettel', tat: 'hat ihn versteckt',
       ein: 'Aus Bartolos Hut ist ein Zettel gefallen, und jemand hat ihn schnell versteckt. Wer hat ihn, und wer flunkert?',
       rollen: { alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Conrad hat den Zettel!', spruch: 'Na schön. Ich habe geflunkert. Da ist er.',
       vor: [
@@ -174,7 +174,7 @@ const NACHT = {
       kram: ['loeffel', 'Ein Silberlöffel', 'Auf dem Tisch im Speisewagen fehlt ein Löffel aus Silber. Die Gabel liegt noch da.', 'Silber schmilzt im Feuer. Damit füllt man einen Riss.', 'Umrühren müsst ihr leider mit der Gabel.']
     },
     nacht8: {
-      uhr: '3:00', ort: 'Stadtarchiv', titel: 'Das alte Foto', art: 'Wo ist das Foto?', der: 'Das Foto', dem: 'dem Foto', tat: 'hat es gefunden', rest: 'Finde heraus, wo alle waren. Dann bleibt ein Feld übrig. Dort steckt das Foto.',
+      uhr: '3:00', ort: 'Stadtarchiv', wo: 'Im Stadtarchiv', titel: 'Das alte Foto', art: 'Wo ist das Foto?', der: 'Das Foto', dem: 'dem Foto', tat: 'hat es gefunden', rest: 'Finde heraus, wo alle waren. Dann bleibt ein Feld übrig. Dort steckt das Foto.',
       ein: 'Irgendwo im Archiv steckt das alte Foto, und alle suchen mit. Finde heraus, wo sie waren. Auf dem Feld, das übrig bleibt, liegt das Foto.',
       rollen: { berta: 'Bürgermeisterin', alma: 'Kakaowagen', edda: 'Stadtarchiv', fred: 'Bäcker' }, fertig: 'Das Foto steckt im Magazin!', spruch: 'Hier! Sechzig Jahre alt! Und unten hat jemand etwas draufgeschrieben.',
       vor: [
@@ -197,7 +197,7 @@ const NACHT = {
       kram: ['lupe', 'Eine Lupe', 'Vom Lesetisch im Archiv ist die Lupe verschwunden.', 'Damit prüft man, ob der Riss auch wirklich ganz zu ist.', 'Wer hier etwas finden will, muss ganz genau hinsehen.']
     },
     nacht9: {
-      uhr: '5:00', ort: 'Uhrturm', titel: 'Noch einmal sieben Uhr', art: 'Wer war es wirklich?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
+      uhr: '5:00', ort: 'Uhrturm', wo: 'Im Uhrturm', titel: 'Noch einmal sieben Uhr', art: 'Wer war es wirklich?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'hat es mitgenommen',
       ein: 'Noch einmal der Moment, als das Licht ausging. Alma saß nicht auf der Bank. Wer war nun wirklich mit dem Zahnrad allein in einem Raum?',
       rollen: { alma: 'Kakaowagen', dario: 'Conrads Enkel' }, fertig: 'Alma war beim Zahnrad!', spruch: 'Endlich! Ich dachte schon, mich fragt nie jemand.',
       vor: [
@@ -222,7 +222,7 @@ const NACHT = {
       ]
     },
     nacht10: {
-      uhr: '6:50', ort: 'Uhrturm', titel: 'Punkt sieben', art: 'Wer muss wohin?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'setzt es ein',
+      uhr: '6:50', ort: 'Uhrturm', wo: 'Im Uhrturm', titel: 'Punkt sieben', art: 'Wer muss wohin?', der: 'Das Zahnrad', dem: 'dem Zahnrad', tat: 'setzt es ein',
       ein: 'Noch zehn Minuten, und alle packen mit an! Finde heraus, wer jetzt wohin muss.',
       rollen: { alma: 'Uhrmacherin', dario: 'Conrads Enkel', edda: 'Stadtarchiv', fred: 'Bäcker' }, fertig: 'Alma setzt das Zahnrad ein!', spruch: 'Alle bereit? Dann los. Drei, zwei, eins …',
       vor: [
