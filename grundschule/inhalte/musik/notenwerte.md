@@ -6,7 +6,7 @@ kurz: Achtel, Viertel, Halbe, Ganze, punktierte Noten, Pausen.
 lehrplan: th26-mu-16, th26-mu-17, th26-mu-23, th10-mu-19, th10-mu-20, th10-mu-23
 werkzeug: rhythmus
 schlagworte: Ganze, Halbe, Viertel, Achtel, Pausen, punktierte Note
-buch: mudnote 1 | mudomtno 1 | mudomtrh 1 | mudomt 1 | mucomts 1 | mudhalte 1 | mudbrun 81, 82, 81–82, 83, 81–83 | mudoenot 1 | mudmensur 1 | mudlisa 9
+buch: mudnote 1 | mudomtno 1 | mudomtrh 1 | mudomt 1 | mucomts 1 | mudbrun 81, 82, 83, 81–83 | mudwichi 1 | mudgudm 335 | mudoenot 1 | mudmensur 1 | mudlisa 9
 ---
 ## Sachinfo
 ### Was ist ein Notenwert?
@@ -48,18 +48,23 @@ Die ganze und die halbe Pause haben ähnliche Formen und unterscheiden sich durc
 ### Punktierung und Haltebogen
 Ein Punkt rechts neben einer Note oder Pause verlängert ihren Wert um die Hälfte. Das heißt **Punktierung**. Eine punktierte halbe Note ist so lang wie drei Viertel (drei Schläge), eine punktierte Viertel so lang wie drei Achtel (anderthalb Schläge). Ein zweiter Punkt fügt noch die Hälfte des ersten Zusatzes an. [[mudomtrh 1]]
 
-Der **Haltebogen** verbindet Noten gleicher Tonhöhe und zählt ihre Dauern zusammen. Der Ton wird nur einmal angesungen oder angespielt. Eine halbe und eine angebundene Viertel klingen deshalb wie eine punktierte halbe Note. [[mudomtrh 1]] So lassen sich auch Dauern schreiben, die über einen Taktstrich hinausreichen. [[mudhalte 1]] Pausen werden nicht gebunden. Ein gleich aussehender Bogen über verschieden hohen Tönen ist kein Haltebogen, sondern ein Bindebogen, der die Art des Spielens angibt. [[mudomtrh 1]]
+Der **Haltebogen** verbindet Noten gleicher Tonhöhe und zählt ihre Dauern zusammen. Der Ton wird nur einmal angesungen oder angespielt. Eine halbe und eine angebundene Viertel klingen deshalb wie eine punktierte halbe Note. [[mudomtrh 1]] Pausen werden nicht gebunden. Ein gleich aussehender Bogen über verschieden hohen Tönen ist kein Haltebogen, sondern ein Bindebogen, der die Art des Spielens angibt. [[mudomtrh 1]]
 
 ### Rhythmussprache
 Zum Sprechen von Rhythmen gibt es mehrere Systeme mit festen Silben oder Wörtern: [[mudbrun 81]]
-- Bei **Kodály** führen Silben zur Notenschrift hin, etwa *ta* für die Viertel und *ti* für die Achtel. [[mudbrun 81]]
+- Bei **Kodály** führen Silben zur Notenschrift hin, etwa *ta* für die Viertel und *ti* für die Achtel. [[mudbrun 81]] Eine an der Wichita State University beschriebene Kodály-Abfolge spricht zwei Achtel *ti-ti*, die halbe Note *ta-o*, die punktierte halbe *ta-o-a* und die ganze Note *ta-o-a-o*, also mit einem weiteren Vokal für jeden weiteren Schlag. [[mudwichi 1]]
 - **Edwin Gordon** verwendet Silben wie *du* und *dei* oder *du, da, di*. [[mudbrun 81]] Sie richten sich nach dem Metrum: *du-dei* steht für ein Zweiermetrum, *du-da-di* für ein Dreiermetrum. [[mudbrun 82]]
 - **Carl Orff und Gunild Keetman** arbeiten mit Wörtern, zum Beispiel *Bir-nen* oder *Sil-vi-a*. [[mudbrun 81]]
 
-Der Aufbauende Musikunterricht hat sich für Gordons Sprache entschieden, weil sie den Lernweg von der Körperbewegung bis zur Notation begleitet. [[mudbrun 81–82]]
+Der Aufbauende Musikunterricht hat sich für Gordons Sprache entschieden, weil sie den Lernweg von der Körperbewegung bis zur Notation begleitet. [[mudbrun 81]]
+
+Ein Forschungsüberblick kommt zu dem Ergebnis, dass Verfahren mit Sprechsilben wie bei Gordon und Kodály in der dritten und vierten Klasse wirksam und angemessen zu sein scheinen. Zählen mit Fußtippen hilft älteren Kindern, erwies sich in diesem Alter aber als unwirksam und ablenkend. [[mudgudm 335]]
 
 ### Geschichte
 Als seit dem 12. Jahrhundert mehrstimmige Werke mit Quadratnoten auf Linien notiert wurden, waren die Tonhöhen eindeutig, die Dauern aber noch nicht. Die Schrift kannte keine eigenen Zeichen für lang und kurz. Der Rhythmus folgte wenigen Mustern aus Längen und Kürzen, den **Modi**, die man nur an der Gruppierung der Zeichen erkannte. [[mudoenot 1]] Die spätere **Mensuralnotation** gab die Tondauer mit unterschiedlichen Noten- und Pausenzeichen an. [[mudmensur 1]] Um 1430 ging man bei den größeren Werten dazu über, nur noch die Umrisse zu schreiben, weil die Tinte beim Ausmalen durch das damalige Papier schlug: Die Noten wurden „weiß“. Die heutige Notenschrift ist eine Weiterentwicklung der Mensuralnotation, aus eckigen Noten wurden runde. [[mudoenot 1]]
+
+## Typische Fehler
+- **Der Rhythmus gerät aus dem Blick:** Beim Lesen von Noten achten Kinder eher auf die Tonhöhe, und die zeitliche Genauigkeit leidet darunter. [[mudgudm 335]]
 
 ## Unterrichtsideen
 - **Rhythmen sprechen und mit dem Körper spielen:** Beim Arrangieren wird zuerst mit Körperinstrumenten gearbeitet: Rhythmen sprechen, klatschen, stampfen. Instrumente kommen danach nacheinander dazu. [[mudlisa 9]]

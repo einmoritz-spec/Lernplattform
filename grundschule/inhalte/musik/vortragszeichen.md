@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Lautstärke, Tempo, gebunden und abgesetzt mit Zeichen und Fachwörtern.
 lehrplan: th26-mu-7, th26-mu-16, th26-mu-22, th10-mu-19, th10-mu-22
 schlagworte: Dynamik, piano, forte, crescendo, legato, staccato, Tempo
-buch: mudomt 1 | mudaml 1, 4 | mudstmk 1, 2, 5 | muduba 1 | ubaknall 6 | mudbeet 1 | mudmetro 1 | muametro 1 | mudsaxo 1 | mudforte 1 | mudpiano 1 | mudand 1 | mudadag 1 | mudall 1 | mudcresc 1 | mudtempo 1 | mudleise 1 | mudlangs 1 | mudomtrh 1 | mudgoll 8 | mudmezzo 1 | muddecr 1 | mudaccel 1 | mudritar 1 | mudlegato 1 | mudstacc 1
+buch: mudomt 1 | mudaml 1, 4 | mudkosta 91 | mudstmk 1, 2, 5 | muduba 1 | ubaknall 6 | mudbeet 1 | mudmetro 1 | muametro 1 | mudsaxo 1 | mudforte 1 | mudpiano 1 | mudand 1 | mudadag 1 | mudall 1 | mudcresc 1 | mudtempo 1 | mudleise 1 | mudlangs 1 | mudomtrh 1 | mudgoll 8 | mudmezzo 1 | muddecr 1 | mudaccel 1 | mudritar 1 | mudlegato 1 | mudstacc 1
 ---
 ## Sachinfo
 ### Was Vortragszeichen regeln
@@ -26,6 +26,8 @@ Grundwörter sind **piano** (leise) und **forte** (laut). Sie lassen sich abstuf
 [[mudaml 1]] [[mudomt 1]]
 
 Seltener begegnen ppp und fff. [[mudomt 1]]
+
+Eine feste Lautstärke ist mit diesen Zeichen nicht verbunden. Auswertungen von Aufnahmen zeigen, dass dieselbe Angabe innerhalb eines Stücks teils sehr unterschiedlich laut ausgeführt wird, abhängig auch davon, wo sie im Verhältnis zu den vorausgehenden Angaben steht. [[mudkosta 91]]
 
 **Crescendo** (cresc.) heißt lauter werden, **decrescendo** (decresc.) und **diminuendo** (dim.) heißen leiser werden. Statt der Wörter stehen oft **Gabeln**, zwei Striche, die im Englischen „hairpins“ (Haarnadeln) heißen. [[mudomt 1]] Beim crescendo laufen die Striche nach rechts auseinander, beim decrescendo laufen sie nach rechts zusammen. [[mudaml 1]]
 

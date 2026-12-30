@@ -6,7 +6,7 @@ kurz: Schütz, Bach, Liszt, Reger, Liederdichter aus Thüringen, Rennsteiglied, 
 lehrplan: th26-mu-19, th26-mu-20, th26-mu-21, th10-mu-7, th10-mu-8, th10-mu-9
 laender: th
 schlagworte: Thüringen, Schütz, Liszt, Reger, Rennsteiglied, Wartburg
-buch: mudrehm 2 | mudmizmus 1 | mudoeminn 1 | mudndherm 642–643 | mudoewalt 1 | mudsaebsz 1 | mudndbsz 662–664 | mudbmag 6, 26, 44 | mudndbach 485–488 | mudmeinhk 1 | mudoehofk 1 | mudweimar 1 | mudndlisz 701–703 | mudkls 1 | mudndbue 734 | mudmeinth 1 | mudndreg 261–263 | mudfalk 1 | mudweiwei 1 | mudndfroe 643–644 | mudmizorc 1 | mudmizthe 1 | mudsgkr 1
+buch: mudrehm 2 | mudmizmus 1 | mudoeminn 1 | mudndherm 642–643 | mudoewalt 1 | mudsaebsz 1 | mudndbsz 662–664 | mudbmag 6, 26, 44 | mudndbach 485–488 | mudmeinhk 1 | mudoehofk 1 | mudweimar 1 | mudndlisz 701–703 | mudkls 1 | mudndbue 734 | mudmeinth 1 | mudndreg 261–263 | mudfalk 1 | mudweiwei 1 | mudndfroe 643–644 | mudmizorc 1 | mudmizthe 1 | mudsgkr 1 | mudrenn 1 | mudroth 1
 ---
 ## Sachinfo
 ### Eine Musiklandschaft
@@ -54,6 +54,8 @@ Der Komponist **Max Reger** leitete die Hofkapelle von 1911 bis 1914. Die Arbeit
 Der Schriftsteller und Sozialpädagoge **Johannes Daniel Falk** (1768–1826) lebte seit 1797 in Weimar, wo er ein Rettungshaus für obdachlose und elternlose Kinder führte. [[mudfalk 1]] Hier schrieb er die erste Strophe des Liedes **„O du fröhliche“**. Ein reines Weihnachtslied wurde es erst später mit weiteren Strophen, die ein Gehilfe Falks aufschrieb. [[mudweiwei 1]]
 
 **Friedrich Fröbel**, der 1816 in Griesheim bei Arnstadt eine Schule gründete und sie ein Jahr später nach Keilhau verlegte, sammelte volkstümliche Reime und deutete sie pädagogisch. Seine „Mutter- und Koselieder“ erschienen 1844. Aus seinen Bemühungen um die frühe Kindheit ging der **Kindergarten** hervor. [[mudndfroe 643–644]]
+
+Auch das **Rennsteiglied** kommt aus Thüringen. Es stammt von Herbert Roth und Karl Müller und wurde am 15. April 1951 in Hirschbach bei Suhl uraufgeführt, beim ersten öffentlichen Auftritt der Instrumentalgruppe von Herbert Roth. [[mudrenn 1]] Roth wurde 1926 in Suhl geboren und starb 1983. Den Text des Liedes schrieb sein Freund Karl Müller. [[mudroth 1]]
 
 ### Orgeln
 In Thüringen gibt es rund 2000 Orgeln aus sechs Jahrhunderten. [[mudbmag 44]]

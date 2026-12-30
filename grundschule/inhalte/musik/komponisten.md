@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Vivaldi, Mozart, Beethoven, Clara Schumann, Haydn und die Nationalhymne.
 lehrplan: th26-mu-19, th26-mu-20, th26-mu-21, th10-mu-7, th10-mu-8, th10-mu-9
 schlagworte: Komponist, Komponistin, Mozart, Beethoven, Vivaldi, Clara Schumann, Haydn, Nationalhymne
-buch: mudkompv 1 | mudkompn 1 | mudinter 1 | mudtextd 1 | mudlibr 1 | mudarrm 1 | mudklass 1 | mudvival 1 | mudndhay 1 | mudoper 1 | mudhymne 32–33, 16, 15, 32, 33, 34, 32–35 | mudndmoz 1 | mudoebee 1 | mudbonn 1 | mudndbeet 1 | mudndschu 1 | mudoesch 1 | mudfanny 1 | mud1922 1 | mudpoetz 1 | mudclara 3–7, 7, 3–8 | mudflpm 16, 17
+buch: mudkompv 1 | mudkompn 1 | mudinter 1 | mudtextd 1 | mudlibr 1 | mudarrm 1 | mudklass 1 | mudvival 1 | mudndhay 1 | mudoper 1 | mudhymne 32–33, 16, 15, 32, 33, 34, 32–35 | mudndmoz 1 | mudoebee 1 | mudbonn 1 | mudndbeet 1 | mudndschu 1 | mudoesch 1 | mudfanny 1 | mud1922 1 | mudhym52 1 | mudpoetz 1 | mudclara 5, 8, 4, 3–8 | mudflpm 16, 17
 ---
 ## Sachinfo
 ### Komponieren und die Beteiligten
@@ -54,7 +54,7 @@ Den Text „Das Lied der Deutschen“ schrieb der Germanist **August Heinrich Ho
 ### Die Nationalhymne: Geschichte
 - **1922:** Reichspräsident Friedrich Ebert bestimmt am 11. August, dem Verfassungstag, das Deutschlandlied zur Hymne der Weimarer Republik. [[mud1922 1]]
 - **1933 bis 1945:** Gesungen werden soll nur die erste Strophe, danach folgt das nationalsozialistische „Horst-Wessel-Lied“. [[mudhymne 33]]
-- **1952:** Das Grundgesetz regelt die Hymne nicht. Bundeskanzler Konrad Adenauer bittet Bundespräsident Theodor Heuss, das Deutschlandlied anzuerkennen, bei staatlichen Veranstaltungen soll die **dritte Strophe** gesungen werden. Heuss stimmt am 2. Mai 1952 zu. [[mud1922 1]] Die DDR hatte eine eigene Hymne, „Auferstanden aus Ruinen“. [[mudhymne 33]]
+- **1952:** Das Grundgesetz regelt die Hymne nicht. Bundeskanzler Konrad Adenauer bittet Bundespräsident Theodor Heuss in einem Schreiben vom 29. April, das Deutschlandlied anzuerkennen, bei staatlichen Veranstaltungen soll die **dritte Strophe** gesungen werden. Heuss stimmt am 2. Mai 1952 zu. [[mud1922 1]] [[mudhym52 1]] Die DDR hatte eine eigene Hymne, „Auferstanden aus Ruinen“. [[mudhymne 33]]
 - **1991:** In einem Briefwechsel vom 19. und 23. August legen Bundespräsident Richard von Weizsäcker und Bundeskanzler Helmut Kohl fest, dass die dritte Strophe die Nationalhymne für das deutsche Volk ist. [[mudhymne 34]] [[mudpoetz 1]]
 
 Die dritte Strophe beginnt mit den Worten „Einigkeit und Recht und Freiheit“. [[mudpoetz 1]]
@@ -65,10 +65,10 @@ Die dritte Strophe beginnt mit den Worten „Einigkeit und Recht und Freiheit“
 - „Mozart hat alles in einem Zug und ohne Korrekturen aufgeschrieben.“ Seine erhaltenen Skizzen zeigen eine abwägende und überlegte Arbeitsweise. [[mudndmoz 1]]
 
 ## Unterrichtsideen
-- **Claras Geschichte im Rollenspiel:** Die Geschichte von Clara und Robert wird gespielt. [[mudclara 3–7]]
-- **Ein Bild von Clara:** Die Kinder sammeln Adjektive, die zu Clara Schumann passen, und malen dazu Farbbilder. [[mudclara 3–7]]
-- **Zwei Rollen zugleich:** Ausgehend von Clara als Tochter und Schülerin eines Vaters, der zugleich ihr Lehrer war, wird über Doppelrollen im Alltag gesprochen. [[mudclara 3–7]]
-- **Blumenbuch:** Nach dem Vorbild von Claras Blumenbuch legen die Kinder eine Woche lang ein eigenes an. [[mudclara 7]]
+- **Claras Geschichte im Rollenspiel:** Die Klasse führt ein kleines Theaterstück über Clara und Robert auf. [[mudclara 5]]
+- **Ein Bild von Clara:** Die Kinder überlegen zu zweit drei Adjektive, die zu Clara Schumann passen. [[mudclara 8]]
+- **Zwei Rollen zugleich:** Clara war Tochter und Schülerin, ihr Vater zugleich ihr Lehrer. Die Klasse trägt zusammen, welche Schwierigkeiten durch solche Doppelrollen entstehen. [[mudclara 4]]
+- **Blumenbuch:** Die Kinder legen ein eigenes Blumenbuch an und sammeln dafür eine Woche lang jeden Tag eine Blume. [[mudclara 8]]
 - **Lebenswelten vergleichen:** Die Kinder entwickeln Vorstellungen davon, wie Komponistinnen und Komponisten lebten, und suchen Anknüpfungspunkte zum eigenen Leben. [[mudflpm 16]]
 - **Musikschaffende befragen:** Eine Person, die selbst Musik macht, wird zu ihrem Wirken befragt. [[mudflpm 17]]
 

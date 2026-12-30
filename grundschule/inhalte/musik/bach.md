@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Leben und Musik, Eisenach, Arnstadt, Mühlhausen, Weimar.
 lehrplan: th26-mu-19, th26-mu-20, th26-mu-21, th10-mu-7, th10-mu-8, th10-mu-9
 schlagworte: Bach, Barock, Orgel, Eisenach, Arnstadt, Mühlhausen, Weimar
-buch: mudndbach 485, 485–488 | mudoebar 1 | mudrehm 2 | mudbmag 3, 6, 22, 9, 16, 17, 37, 26 | mudkantor 1 | mudorgan 1 | muakonz 1 | mudkapm 1 | mudoehofk 1 | mudoekant 1 | mudoefug 1 | mudoekonz 1 | mudoepass 1 | mudsengh 1 | mudorgel 1 | mudoecemb 1 | mudndgold 603 | mudndmend 53–58 | mudmizmus 1 | mudsaepez 2 | mudkonz 1 | mudbarock 1 | mudkaiser 2
+buch: mudndbach 485, 485–488 | mudoebar 1 | mudrehm 2 | mudbmag 3, 6, 22, 9, 16, 17, 37, 26 | mudkantor 1 | mudorgan 1 | muakonz 1 | mudkapm 1 | mudoehofk 1 | mudoekant 1 | mudoefug 1 | mudoekonz 1 | mudoepass 1 | mudsengh 1 | mudorgel 1 | mudoecemb 1 | mudndgold 603 | mudndmend 53–58 | mudmizmus 1 | mudsaepez 2 | mudkonz 1 | mudbarock 1 | mudkaiser 2 | mudkal 50, 51, 50–51 | ptbkal 1
 ---
 ## Sachinfo
 ### Wer war Johann Sebastian Bach?
@@ -59,8 +59,8 @@ Die **Orgel** ist ein großes Tasteninstrument mit mehreren Manualen (Tastenreih
 ### Nachwirkung
 Bach wurde an der Johanniskirche in Leipzig beigesetzt, und das Grab geriet bald in Vergessenheit. 1949 wurde der Sarg in den Chorraum der Thomaskirche überführt. [[mudndbach 485–488]] Am 11. März 1829 leitete Felix Mendelssohn Bartholdy in der Berliner Singakademie eine Aufführung der Matthäus-Passion, mit der eine Bach-Renaissance begann. [[mudndmend 53–58]] Von 1850 bis 1900 gab die Bach-Gesellschaft eine kritische Gesamtausgabe der Werke in 46 Bänden heraus. [[mudndbach 485–488]] Heute erinnern unter anderem das Bachhaus in Eisenach, das Bach-Stammhaus in Wechmar und eine Ausstellung im Schlossmuseum Arnstadt an ihn. [[mudmizmus 1]] → [Musikland Thüringen](#/thema/musik/musikland-thueringen)
 
-### Unsicheres: der Geburtstag
-Für Bachs Geburtstag stehen zwei Daten nebeneinander, der 21. und der 31. März 1685. [[mudndbach 485]]
+### Die zwei Geburtsdaten
+Für Bachs Geburtstag stehen zwei Daten nebeneinander, der 21. und der 31. März 1685. [[mudndbach 485]] Sie gehören zu zwei Kalendern. Im älteren julianischen Kalender war das durchschnittliche Jahr etwas länger als das Sonnenjahr, sodass sich mit der Zeit ganze Tage ansammelten. [[mudkal 50]] Papst Gregor XIII. führte deshalb 1582 den gregorianischen Kalender ein. Damals wurden zehn Tage übersprungen: Auf den 4. Oktober folgte der 15. Oktober. [[ptbkal 1]] [[mudkal 50]] Die protestantischen Länder Europas übernahmen den neuen Kalender meist erst 1700. [[mudkal 51]] Bei Bachs Geburt 1685 in Eisenach lagen beide Zählungen noch zehn Tage auseinander. Der 21. März ist das Datum nach altem, der 31. März das Datum nach neuem Stil. [[mudkal 50–51]]
 
 ## Typische Fehler
 - „Das berühmte Menuett in G-Dur ist von Bach.“ Komponiert hat es der Dresdner Organist **Christian Petzold** (1677–1733). Bach übertrug das Stück in das zweite Klavierbüchlein für Anna Magdalena, weshalb es lange ihm zugeschrieben wurde. [[mudsaepez 2]]
@@ -79,5 +79,5 @@ Für Bachs Geburtstag stehen zwei Daten nebeneinander, der 21. und der 31. März
 - der Barock: Kunststil von etwa 1600 bis 1750 [[mudbarock 1]]
 
 ## Bücher und Medien
-- Ulrich Kaiser und Andreas Helmberger, „Johann Sebastian Bach. Ein Superstar gestern & heute“, freies Unterrichtsheft (OpenBook), Kopieren für den Unterricht erlaubt, keine kommerzielle Nutzung und keine Veränderung [[mudkaiser 2]]
+- Ulrich Kaiser und Andreas Helmberger, „Johann Sebastian Bach. Ein Superstar gestern & heute“, Unterrichtsheft (OpenBook); kommerzielle Nutzung und Veränderungen sind untersagt [[mudkaiser 2]]
 - Bachhaus Eisenach, Museum mit Musikinstrumentensammlung [[mudmizmus 1]], mit kurzen Live-Konzerten auf historischen Instrumenten [[mudbmag 9]]
