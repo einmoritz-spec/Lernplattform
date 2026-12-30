@@ -62,12 +62,11 @@ window.StartVorab = (() => {
   /* helles und dunkles Symbol; css/start.css blendet je nach Modus eines aus */
   const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="--k:${KACHEL[id][d]}"` : ""}>`).join("");
   const WT = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"], MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
-  const kw = d => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())), n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); };
   /* Schnellzugriffe: volles Wort am Computer, kurzes in der schwebenden Pille am Handy (css/start.css) */
   const kurz = (lang, k) => `<span><i class="lang">${lang}</i><i class="kurz">${k}</i></span>`;
   /* faecher: [{ id, name, ziel }], leer: ohne Widgets, bearbeiten: Widgets werden gerade angeordnet, vorab: Symbole noch nicht einsetzen, fest: Text neben der Woche */
   function html({ faecher, leer, bearbeiten, vorab, fest = "" }) {
-    const d = new Date(), tag = `${WT[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, woche = `KW ${kw(d)}<span class="st-fest">${esc(fest)}</span>`;
+    const d = new Date(), tag = `${WT[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, woche = `<span class="st-fest">${esc(fest)}</span>`;   // Name des Festes, sonst leer
     const such = `<button class="st-such" id="suchStart" aria-label="Suchen" title="Suchen (Taste F)">${IC.such}</button>`;
     if (leer) return `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">${woche}</span><h1>${tag}</h1>${such}
         <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten"${weiterAnzahl() ? "" : " hidden"}>${weiterAnzahl() ? `<h2>Weiterarbeiten</h2><div class="st-wk vb-leer">${"<a><span></span></a>".repeat(weiterAnzahl())}</div>` : ""}</section>

@@ -22,12 +22,12 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   await Promise.all([async () => {
   /* 1. Winter und Fest */
   let p = await neu("2026-12-20T16:20:00+01:00"), d = await da(p);
-  ok("Szene ist von Anfang an da", d.himmel && d.sz && d.hg && !d.schlicht, d); ok("Schnee auf den Symbolen", d.kappen > 6, d.kappen); ok("vier Kerzen", await p.locator(".kerze").count() === 4); ok("Name neben der Woche", d.kw === "KW 51 · 4. Advent", d.kw); await bild(p, "advent");
+  ok("Szene ist von Anfang an da", d.himmel && d.sz && d.hg && !d.schlicht, d); ok("Schnee auf den Symbolen", d.kappen > 6, d.kappen); ok("vier Kerzen", await p.locator(".kerze").count() === 4); ok("Name über dem Datum", d.kw === "4. Advent", d.kw); await bild(p, "advent");
   await p.locator('[data-sz="kerze1"]').click(); ok("Kerze geht aus", await p.locator(".flamme").count() === 3);
   await auf(p); await bild(p, "einstellungen");
   /* 2. Schalter einzeln */
-  await klick(p, '[data-szf="advent"]'); d = await da(p); ok("Fest einzeln aus", !(await p.locator(".kerze").count()) && d.kw !== "KW 51 · 4. Advent", d); ok("Einstellungen bleiben offen", await p.isVisible("#faecher"));
-  await klick(p, '[data-szk="feste"]'); d = await da(p); ok("Feste aus", d.kw === "KW 51" && !d.feste, d);
+  await klick(p, '[data-szf="advent"]'); d = await da(p); ok("Fest einzeln aus", !(await p.locator(".kerze").count()) && d.kw !== "4. Advent", d); ok("Einstellungen bleiben offen", await p.isVisible("#faecher"));
+  await klick(p, '[data-szk="feste"]'); d = await da(p); ok("Feste aus", d.kw === "" && !d.feste, d);
   await klick(p, '[data-szk="spiel"]'); d = await da(p); ok("Bewegung aus", d.kappen === 0 && await p.evaluate(() => document.body.classList.contains("sz-ruhe")), d);
   await klick(p, '[data-szk="zeit"]'); ok("Tageszeit aus: heller Mittag", await p.evaluate(() => !document.body.classList.contains("sz-nacht") && Szene.zustand().jahr === "winter"));
   await klick(p, '[data-szk="jahr"]'); d = await da(p); ok("alles aus: schlichte Seite", !d.himmel && !d.sz && !d.hg, d);
@@ -55,7 +55,7 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   const ferien = async (land, tag) => { const p = await neu(tag, { vorher: { "gsp.land": land } }); await p.waitForTimeout(400); const r = (await da(p)).kw; if (land === "th") await bild(p, "sommerferien"); await p.context().close(); return r; };
   const kal = require("../../daten/kalender.json").laender, erster = l => kal[l].ferien.find(x => /sommer/i.test(x[2]) && x[0].startsWith("2027"))[0];
   const [th, he] = await Promise.all([ferien("th", erster("TH") + "T12:00:00+02:00"), ferien("he", erster("TH") + "T12:00:00+02:00")]);
-  ok("Sommerferien nach Bundesland", / · Sommerferien$/.test(th) && (/ · Sommerferien$/.test(he) === (Math.abs(new Date(erster("TH")) - new Date(erster("HE"))) <= 3 * 864e5)), [th, he, erster("TH"), erster("HE")]);
+  ok("Sommerferien nach Bundesland", th === "Sommerferien" && ((he === "Sommerferien") === (Math.abs(new Date(erster("TH")) - new Date(erster("HE"))) <= 3 * 864e5)), [th, he, erster("TH"), erster("HE")]);
 
   }, async () => {
   /* 6. Widgets, dunkler Modus, Handy, wenig Bewegung */
