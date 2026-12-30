@@ -98,8 +98,12 @@ const AMFLUSS = { ufer: [2.42, 2.6, [[.01, .115, 1], [.90, .955, 0]]], wurzel: [
 /* In fast quadratischen Fenstern sind links und rechts Teile des Flusses abgeschnitten: Streifen auf das Sichtbare kürzen, zu kleine Reste fallen weg */
 const streifen = (st, wo) => { const F = window.SzFlussOrte, a = F.u(st, 0) + .015, b = F.u(st, st.breit) - .015; return AMFLUSS[wo][2].map(([x, y, l]) => [Math.max(x, a), Math.min(y, b), l, y - x]).filter(([x, y, , w]) => y - x >= w * .45); };
 const flussSicht = (st, wo) => streifen(st, wo).length > 0;
+/* Im echten Maß wäre der Biber (130 cm samt Schwanz) an der Scheibe am Handy zwei Drittel so breit wie das Bild, Moritz war das zu groß. Er nimmt höchstens diesen Anteil der Breite ein, am Handy das 1,65-Fache.
+   Otter, Nutria und Waschbär werden im selben Verhältnis kleiner */
+const NAH = { kolk: .20, schwimm: .165, flach: .165 };
 function flussplan(st, r, id, wo, DAUER, A) {
   const F = window.SzFlussOrte, [Y0, Y1] = AMFLUSS[wo], L = streifen(st, wo), Y = misch(Y0, Y1, r()), s = L[Math.floor(r() * L.length)], X = u => st.fluss.ort(u, Y).x, O = st.fluss.ort(.5, Y, 0), W = { wo, ende: DAUER - 60, trink: -1, P: [], links: r() < .5, fluss: { Y, cm: O.m / 100, wl: O.y } }; let lo = X(s[0]), hi = X(s[1]);
+  if (NAH[wo]) W.fluss.cm *= Math.min(1, NAH[wo] * misch(1.65, 1, klemm((st.breit - 390) / 1050, 0, 1)) * st.breit / (130 * W.fluss.cm));
   if (/schwimm|kolk|bucht/.test(wo)) return Object.assign(W, { schwimmt: 1, scheibe: wo !== "schwimm", lo, hi });
   if (wo === "hinten") { W.rand = X(F.ufer(st, Y)[0]); hi = Math.min(hi, W.rand - A.cm * W.fluss.cm * .5); lo = Math.min(lo, hi - 20); }
   /* Boden an der Stelle x. Im flachen Wasser gilt die Wasserlinie, wie tief die Füße darin stehen, sagt watet(). Näher als die Scheibe (3 m) ist kein Wasser mehr, dort zählt der Kies */
