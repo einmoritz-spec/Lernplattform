@@ -63,6 +63,8 @@ window.StartVorab = (() => {
   const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="background:${KACHEL[id][d]}"` : ""}>`).join("");
   const WT = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"], MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   const kw = d => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())), n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); };
+  /* Schnellzugriffe: volles Wort am Computer, kurzes in der schwebenden Pille am Handy (css/start.css) */
+  const kurz = (lang, k) => `<span><i class="lang">${lang}</i><i class="kurz">${k}</i></span>`;
   /* faecher: [{ id, name, ziel }], leer: ohne Widgets, bearbeiten: Widgets werden gerade angeordnet, vorab: Symbole noch nicht einsetzen, fest: Text neben der Woche */
   function html({ faecher, leer, bearbeiten, vorab, fest = "" }) {
     const d = new Date(), tag = `${WT[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, woche = `KW ${kw(d)}<span class="st-fest">${esc(fest)}</span>`;
@@ -70,7 +72,7 @@ window.StartVorab = (() => {
     if (leer) return `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">${woche}</span><h1>${tag}</h1>${such}
         <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten"${weiterAnzahl() ? "" : " hidden"}>${weiterAnzahl() ? `<h2>Weiterarbeiten</h2><div class="st-wk vb-leer">${"<a><span></span></a>".repeat(weiterAnzahl())}</div>` : ""}</section>
         <nav class="st-apps">${faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f.id, vorab)}<b>${esc(f.name)}</b></a>`).join("")}</nav>
-        <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}<span>Neues Arbeitsblatt</span>${IC.rechts}</a><button data-tafel-auf>${IC.tafel}<span>Tafel öffnen</span>${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}<span>Stunde planen</span>${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}<span>Widgets hinzufügen</span></button></div>
+        <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}${kurz("Neues Arbeitsblatt", "Neues Blatt")}${IC.rechts}</a><button data-tafel-auf>${IC.tafel}${kurz("Tafel öffnen", "Tafel")}${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}${kurz("Stunde planen", "Planen")}${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}${kurz("Widgets hinzufügen", "Widgets")}</button></div>
       </div></div>`;
     return `<div class="st-seite">
         <div class="st-kopf"><div><h1>${tag}</h1><p>${woche}</p></div>${such}

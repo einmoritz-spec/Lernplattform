@@ -73,7 +73,8 @@ const masseSeite = () => { le.style.height = fern.matches ? "100lvh" : "100vh"; 
 const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return !!JSON.parse(localStorage.getItem("gsp.start"))?.reihe && (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
 /* Solange die Startseite noch nicht steht, zählt, ob Widgets gewählt sind */
 const ohneWidgets = () => { if ($(".st-seite")) return !!$(".st-ohne"); try { return !JSON.parse(localStorage.getItem("gsp.start"))?.w?.length; } catch { return true; } };
-const held = () => breit <= 560 ? Math.round(klemm(sicht * (!ohneWidgets() || kurz() ? .305 : .4), 228, 380)) : 0;
+/* Ohne Widgets bleiben 476 px frei: zwei Reihen Fächer, die Pille darunter und die Adressleiste. So passt alles auf einen Blick */
+const held = () => breit <= 560 ? Math.round(klemm(!ohneWidgets() || kurz() ? sicht * .305 : Math.min(sicht * .4, sicht - 476), 228, 380)) : 0;
 /* Rechnet Licht und Lage für die Zeit d aus und stellt Himmel, ruhige Fläche und Schriftfarben hin. ein: Einstellungen (Szene.E), feste: heutige Feste */
 function stell(d, ein, feste = []) {
   E = ein; baue(); if (!el.isConnected) document.body.prepend(el); const jahr = E.jahr ? JAHR[d.getMonth()] : null;

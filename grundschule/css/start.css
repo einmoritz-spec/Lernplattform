@@ -47,6 +47,8 @@ html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba
 .st-akt svg{width:19px;height:19px;color:var(--akzent)}
 .st-akt svg:last-child:not(:first-child){display:none}
 .st-akt .st-wplus,.st-akt .st-wplus svg{color:var(--grau)}
+.st-akt i{font-style:normal}
+.st-akt .kurz{display:none}
 
 /* Mit Widgets */
 .st-kopf{display:flex;align-items:center;gap:16px;margin-bottom:22px}
@@ -506,12 +508,22 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-app{width:calc((100vw - 48px)/4);max-width:92px;gap:7px}
   .st-app img{width:72px;height:72px;border-radius:19px;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
   .st-app b{font-size:12px}
-  .st-akt{flex-direction:column;flex-wrap:nowrap;align-self:stretch;gap:0;margin-top:28px;background:var(--karte);border-radius:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05)}
-  .st-akt>*{height:52px;padding:0 14px 0 16px;gap:12px;font-size:15px;border-radius:0;border-top:1px solid var(--linie)}
-  .st-akt>*:first-child{border-top:0}
-  .st-akt svg:last-child:not(:first-child){display:block;margin-left:auto;width:16px;height:16px;color:var(--hell)}
-  .st-akt>*:hover{background:none}
-  .st-akt .st-wplus{justify-content:center;color:var(--grau)}
+  /* Schnellzugriffe als frei stehende Pille unten, wie die Reiter der Themenseiten: immer da, ohne zu scrollen.
+     --st-pille ist der Platz, den sie samt Abstand unten braucht */
+  body.startseite{--st-rand:max(12px,env(safe-area-inset-bottom));--st-pille:calc(62px + var(--st-rand))}
+  body.startseite .st-ohne .st-akt{position:fixed;left:12px;right:12px;bottom:var(--st-rand);z-index:40;box-sizing:border-box;height:62px;max-width:460px;margin:0 auto;padding:4px;flex-wrap:nowrap;gap:0;border-radius:31px;background:var(--st-pille-grund,color-mix(in srgb,var(--karte) 88%,transparent));-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 0 0 1px var(--linie),0 10px 30px rgba(20,30,50,.18),0 2px 6px rgba(20,30,50,.08)}
+  /* In der Landschaft ohne Milchglas (Tempo), dafür fast deckend, damit Durchlaufendes nicht stört */
+  body.startseite.sz{--st-pille-grund:rgba(255,255,255,.985)}
+  body.startseite.sz.hg-glas-dunkel{--st-pille-grund:rgba(38,46,72,.985)}
+  .st-akt>:is(a,button){flex:1 1 0;min-width:0;height:54px;flex-direction:column;justify-content:center;gap:2px;padding:0 4px;border-radius:27px;font-size:12px;font-weight:700;line-height:1.25;white-space:nowrap}
+  .st-akt>:is(a,button) svg{width:23px;height:23px}
+  .st-akt .lang{display:none}
+  /* nicht höher als der Inhalt: 100vh zählt am Handy die Adressleiste mit, die Seite ließe sich sonst immer ein Stück schieben */
+  body.startseite main{min-height:0}
+  .st-akt .kurz{display:inline}
+  .st-seite.st-ohne{min-height:calc(100dvh - var(--kopf) - 8px);padding-bottom:calc(var(--st-pille) + 16px)}
+  body.startseite .vb-hinweis{bottom:calc(var(--st-pille) + 10px)}
+  body.startseite :is(.zt-toast,.ab-meldung,.lpm-toast,#szSag){bottom:calc(var(--st-pille) + 12px)}
   .st-kopf{flex-wrap:wrap;gap:0 10px;margin-bottom:14px}
   .st-kopf>div{order:1;flex:1;min-width:0;display:flex;flex-direction:column-reverse}
   .st-kopf h1{font-size:26px}
@@ -605,5 +617,6 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-app img,.st-wk a,.st-akt :is(a,button),.stw :is(a,button){transition:transform .14s,opacity .14s}
   .st-app:active img{transform:scale(.95)}
   .st-app:active .sz-kappe{transform:translateY(2px) scaleX(.95)!important}
-  :is(.st-wk a,.st-akt a,.st-akt button):active{opacity:.6}
+  .st-wk a:active{opacity:.6}
+  .st-akt :is(a,button):active{transform:scale(.94);opacity:.7}
 }
