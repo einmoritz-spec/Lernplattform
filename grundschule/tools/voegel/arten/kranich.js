@@ -1,60 +1,77 @@
-/* Kranich. 115 cm, Spannweite 228 cm. Flugkörper 16 cm weiter vorn, damit die Beine hinten ansetzen */
-/* Feine Farbgrenzen am Kopf: die Zeichnung wird an jeder Stelle der Feder abgefragt statt einmal je Feder */
-Vogel.fein ??= (a, p, f, ab = .55) => { const g0 = f(p), g = g0.c ? g0 : { c: g0 }; if (p.s < ab) return g; const K = a.kette, n = K.length - 1, i = Math.min(n - 1, Math.floor(p.s * n)), dx = K[i][0] - K[i + 1][0], dy = K[i][1] - K[i + 1][1], L = Math.hypot(dx, dy), l = a.feder.kopf, le = l * (g.l || 1), br = le * (g.b || .46) * p.n[2]; return { ...g, c: (t, q) => { const haut = t === .6 && !q, e = haut ? 0 : le * (t - .25) - l * .42, m = haut ? 0 : q * br, x = p.x + (dx * e - dy * m) / L, y = p.y + (dy * e + dx * m) / L, r = f({ ...p, x, y, kx: (x - K[n][0]) / K[n][2], ky: (y - K[n][1]) / K[n][2] }); let c = r.c ?? r; if (typeof c === "function") c = c(t, q); return haut ? V.mul(F(c), 1.12) : F(c); } }; };
+/* Kranich, nach Fotos von Grund auf gebaut (Dezember 2026). Etwa 115 cm lang und hoch, Spannweite rund 220 cm.
+   Maße aus Seitenfotos: tiefer Rumpf (26 cm mit Flügel), Hals unten dick und oben schlank, großer langer Kopf, kräftige Beine mit grau befiederten Schenkeln, darüber die lockere Schleppe. */
 art("kranich", {
   name: "Kranich", latein: "Grus grus", laenge: 116, groesse: 110, nah: 12, kreist: true, schraeglage: 14,
-  kette: [[-22, 50, 2.8, 1.05], [-17.5, 52.8, 6, 1.05], [-9.5, 57.8, 9.2, 1.02], [0, 62.4, 10.2, 1], [7.6, 68, 8.3, .98], [11.8, 75.6, 5.0, .96], [12.6, 84, 3.2, .96], [11.4, 93, 2.35, .96], [10.8, 101.4, 2.1, .95], [12.4, 107.8, 2.2, .92], [16, 110.4, 2.75, .82]],
+  /* Schwanzansatz, Rumpf, Hals, Scheitel */
+  kette: [[-21, 58.6, 3.4, 1.05], [-15.5, 60.4, 7.2, .98], [-7, 62.6, 10.6, .9], [2, 65, 11.8, .86], [10.5, 68.6, 10.4, .86], [16.6, 74.2, 7.5, .9], [19.6, 81.6, 5.0, .94], [20.2, 90, 3.5, .95], [19.4, 98.4, 2.75, .95], [20.2, 105.6, 2.65, .92], [23.6, 109.6, 3.05, .8]],
   halsAb: 5, kopfAb: 9.2,
-  plus: [[18.6, 109.8, 0, 2.7, 1.9, 1.7, 1.4], [-3, 52, 3.4, 3, 5.8, 2.5, 2.8]],
-  schnabel: { ort: [1.62, -.14], winkel: -7, laenge: 11, unter: .98, form: [[0, 1.1, -.95, .85, -.2], [.2, .9, -.82, .68, -.15], [.6, .6, -.55, .44, -.05], [.9, .26, -.25, .2, 0], [1, .02, -.06, .04, -.02]], farbe: (t, h, z, ob) => M("#7f7a68", "#a59a78", weich(.1, .8, t)) },
-  auge: { ort: [.72, .22], r: .16, farbe: "#b5452c", ring: "#1c1a1a", pupille: .34 },
-  bein: { ort: [-3, 55, 3.6], lauf: 25, dicke: .72, zehe: 7.6, farbe: "#2b2a2a", fuss: [.5, 0], neig: 5, flug: [-1.4, -.03] },
-  feder: { kopf: .85, rumpf: 3.7 },
-  farbe(p) { return Vogel.fein(this, p, p => {
-    const { x, y, z, s, v, kx, ky, w } = p, dicht = c => (t, q) => t === .6 && !q ? V.mul(F(c), 1.1) : c;
-    const schwarz = { c: M("#1d1f22", "#2a2c30", w), b: .28, l: 1.3, heb: .05 }, hell = { c: dicht(M("#e2e0da", "#d2d0ca", w)), b: .28, l: 1.3, heb: .05 };
-    if (s > .915) {
-      if (ky > .56 && kx > -1.1 && kx < .55) return { c: M("#a83a2c", "#8f2f25", w), l: .7, b: .35 };
-      if (kx > .5 || ky > .5) return schwarz;
-      if (linie([[.75, -.05], [-.3, -.10], [-1.4, -.5], [-1.9, -1.4], [-2.1, -2.6]], kx, ky, .52, .1) > .5) return hell;
+  /* langer flacher Vorderkopf, Bauch läuft sanft zum Schwanz */
+  plus: [[26.6, 109.0, 0, 3.3, 2.15, 1.95, 1.5], [-9, 57.5, 0, 9, 5.6, 6.4, 4]],
+  schnabel: { ort: [1.82, -.20], winkel: -9, laenge: 11.6, unter: .98, form: [[0, 1.25, -1.0, .95, -.2], [.18, 1.02, -.92, .76, -.15], [.55, .68, -.62, .5, -.05], [.88, .32, -.30, .24, 0], [1, .03, -.06, .05, -.02]], farbe: (t, h, z, ob) => M(M("#6f6a5e", "#9c927c", weich(.05, .4, t)), "#8a8069", weich(.7, 1, t)) },
+  auge: { ort: [.78, .16], r: .19, farbe: "#c4512a", ring: "#1c1a1a", pupille: .42 },
+  bein: { ort: [-.5, 56.5, 4.4], lauf: 26, dicke: .95, zehe: 8.4, farbe: q => "#34343a", fuss: [1.5, 0], neig: 4, flug: [-1.4, .02], hose: 3.2, hoseEnde: 1.38, hoseForm: .75,
+    hoseFarbe: t => t < .5 ? { c: M("#959aa3", "#7a7f87", weich(.1, .5, t)), l: .8 } : { c: M("#5b5c60", "#38393d", weich(.5, .68, t)), l: .45 } },
+  feder: { kopf: .8, rumpf: 4.0 },
+  farbe(p) {
+    const { x, y, s, v, kx, ky, w } = p, kurz = { b: .34, l: .72, heb: .02 };
+    const schwarz = { c: M("#1c1d20", "#292a2e", w), ...kurz }, weiss = { c: M("#eeece6", "#dedcd6", w), ...kurz };
+    /* unterster Rand der befiederten Schenkel, liegt schon am nackten Bein */
+    if (y < 46) return { c: M("#8d9095", "#38393d", weich(44, 40, y)), l: .4, b: .4, heb: 0 };
+    /* Kopf: schwarz, weißes Band vom Auge über die Wange in den Nacken, rote Haut auf dem Scheitel */
+    if (s > .905) {
+      if (ky > .60 && kx > -.95 && kx < .45) return { c: M("#b5322a", "#97271f", w), l: .45, b: .4, heb: 0 };
+      const mitte = -.02 - .20 * weich(.3, -1.2, kx), halb = .16 + .42 * weich(.75, -.5, kx);
+      if (kx < .62 && Math.abs(ky - mitte) < halb) return weiss;
+      if (kx < -.35 && ky < mitte && v > .05) return weiss;
       return schwarz;
     }
-    if (s > .60) {
-      /* Kehle und Vorderhals schwarz, Nacken und Halsseiten weiß; beide laufen unten weich ins Grau aus */
-      const unten = weich(.66, .76, s + (w - .5) * .03), vorn = weich(.26, -.06, v + (w - .5) * .16 + .5 * weich(.90, .96, s)), grau = M("#a5a9ab", "#b2b5b5", w);
-      return { c: M(M(grau, M("#e2e0da", "#d2d0ca", w), unten), M("#1f2124", "#2b2d31", w), vorn * weich(.645, .72, s + (w - .5) * .03)), b: .24, l: 1.45, heb: .05 };
+    /* Hals: vorn und an den Seiten schwarz, hinten weiß, oben breit und nach unten schmaler; unten läuft beides ins Grau */
+    if (s > .50) {
+      const grau = M("#979ca5", "#8b919a", w), kante = misch(.42, .02, weich(.70, .92, s)) + (w - .5) * .10, vorn = weich(kante + .05, kante - .05, v), ende = weich(.655, .705, s + (w - .5) * .045 - .02 * v), hell = weich(.60, .78, s) * (.55 + .45 * weich(-.2, .5, v));
+      return { c: M(M(grau, M("#eceae5", "#dddbd5", w), hell), M("#1d1e21", "#2b2c30", w), vorn * ende), b: .32, l: s > .62 ? .75 : misch(1, .5, weich(-.3, .3, v)), heb: .03 * weich(.4, -.2, v) };
     }
-    return { c: M(M("#969b9e", "#878c90", w), "#a5a9ab", weich(.2, -.7, v) * .6), saum: ["#a9adaf", .07], b: .38, l: 1.15, ...(x < -10 && v > -.3 ? { heb: 0, l: .7 } : {}) };
-  }, .6); },
+    /* Rumpf hellgrau, unten eine Spur heller, am Bürzel dunkler */
+    const ruecken = weich(.1, .8, v), b = M(M("#8e949e", "#9ca1aa", weich(.2, -.7, v)), "#828892", ruecken * .7);
+    return { c: M(b, "#a5abb4", (w - .5) * .4 + .1), saum: ["#a9aeb7", .06], b: .40, l: 1, ...(x < -12 && v > -.3 ? { heb: 0, l: .7 } : {}), /* Nacken und Vorderrücken kurz, sonst stehen sie beim Fressen als Kamm ab */ ...(s > .34 && v > -.3 ? { heb: 0, l: misch(1, .5, weich(.34, .46, s) * weich(-.3, .3, v)) } : {}) };
+  },
   schwinge(g, i, n, seite) {
-    if (seite === "u") return g === "HS" || g === "AS" ? { c: t => M("#54575c", "#3a3c41", weich(.3, .8, t)), saum: ["#2c2d31", .06] } : g === "ST" ? { c: "#4c5055" } : { c: g === "UG" ? t => M(M("#9ba0a3", "#8e9396", i % 3 / 3), "#3d4045", weich(.62, 1, t)) : M("#9ba0a3", "#8e9396", i % 3 / 3) };
+    const streu = (i * 7 % 5) / 5;
+    /* Unterseite: Decken grau, Schwingen dunkelgrau, Handschwingen fast schwarz */
+    if (seite === "u") return g === "HS" ? { c: t => M(M("#3a3b3f", "#5c5e62", Math.sqrt(i / n)), M("#1e1f22", "#424449", Math.sqrt(i / n)), weich(.2, .6, t)) } : g === "AS" ? { c: t => M("#55575b", "#393b3f", weich(.35, .95, t)), saum: ["#2a2b2f", .05] } : g === "ST" ? { c: "#54575b" } : g === "UG" ? { c: M("#8f9294", "#85888b", streu), saum: ["#6d7073", .10] } : { c: M("#a9abac", "#9b9ea0", streu), saum: ["#b7b9b9", .08] };
     switch (g) {
-      case "HS": return { c: "#212328", glanz: .3 };
-      case "AS": return { c: "#2d3035", saum: ["#474b50", .05] };
-      case "HD": return { c: "#3a3d42" };
-      case "TF": return { c: (t, q) => M("#8b9093", "#24272c", weich(.42, .74, t + Math.abs(q) * .06)), saum: ["#5a5f64", .05] };
-      case "ST": return { c: (t) => M("#565a5f", "#1f2226", weich(.3, .7, t)) };
-      case "GD": return { c: M("#868b8f", "#92979a", i % 3 / 3), saum: ["#a9adaf", .08] };
-      case "SF": return { c: M("#8f9396", "#9da1a3", i % 4 / 4), saum: ["#b4b7b8", .10] };
-      default: return { c: M("#959a9d", "#a1a5a8", i % 4 / 4), saum: ["#b4b8b9", .10] };
+      case "HS": return { c: M("#1f2024", "#292b2f", i / n), glanz: .3 };
+      case "AS": return { c: M("#292b2f", M("#3b3d42", "#34363b", streu), weich(0, 7, i)), saum: ["#55585d", .05] };
+      case "HD": return { c: t => M("#686b70", "#3e4045", weich(.4, 1, t)), saum: ["#7d8084", .06] };
+      case "TF": return { c: (t, q) => M(M("#8f9295", "#7d8084", streu), "#26272b", weich(.45, .85, t + Math.abs(q) * .10)), saum: ["#5a5d62", .06] };
+      case "ST": return { c: t => M("#6a6d71", "#26282c", weich(.35, .8, t)) };
+      case "GD": return { c: t => M(M("#8f9399", "#9da0a5", streu), "#a9acb0", weich(.55, 1, t)), saum: ["#b9bcbf", .08] };
+      case "SF": return { c: t => M(M("#83878d", "#92969b", streu), "#9b9fa3", weich(.5, 1, t)), saum: ["#aeb1b4", .10] };
+      default: return { c: t => M(M("#8b8f95", "#999da2", streu), "#a4a7ab", weich(.5, 1, t)), saum: ["#b4b7ba", .10] };
     }
   },
-  fluegel: { schulter: [9.6, 69.4], spitze: [-35, 38], hoehe: 18, flanke: 0, bogen: .075, schulterfedern: 1, schirm: 1.02, ende: .42, dicke: .024 },
-  offen: { ort: [19.5, 64.4, 5.6], arm: 47, hand: 19, hs: [33, 40, 43, 43.5, 42, 39.5, 38, 37, 36.5, 36, 36], breite: 4.3, tiefe: 37, nAS: 20, winkel: [12, 84, .85], finger: 5 },
-  schwanz: { ort: [-20.5, 51.4], n: 12, laengen: [17, 17, 16.6, 16, 15], breite: 5, dach: .6, ruhe: 9, winkel: 46 },
+  fluegel: { schulter: [14.5, 71.5], spitze: [-27, 50.5], hoehe: 20, flanke: 0, bogen: .06, schulterfedern: 1, schirm: .98, ende: .46, dicke: .024, gd: .12 },
+  offen: { ort: [14, 67, 6.4], arm: 45, hand: 21, hs: [35, 42, 45, 45.5, 44, 41, 39, 37.5, 36.5, 36, 36], breite: 4.5, tiefe: 37, nAS: 20, winkel: [14, 86, .85], finger: 6, knick: [.10, 9], decke: .52, unterdecke: .5 },
+  schwanz: { ort: [-20, 59], n: 12, laengen: [18, 18, 17.6, 17, 16], breite: 5, dach: .6, ruhe: 9, winkel: 38 },
   gleiten: { arm: 7, hand: 1, pfeil: -3, pfeilHand: 6, biegung: .09 },
-  schlag: { amp: 32, hub: 8, falte: 22 },
+  schlag: { amp: 34, hub: 9, falte: 24 },
   haltungen: {
     ruhe: {},
-    picken: { kette: [[-24.4, 57], [-19.6, 58], [-10.4, 60], [0, 61.4], [9, 60.8, 7.8], [17, 57.2, 5], [24.6, 50.4, 3.5], [30.4, 41.6], [34, 32], [36.6, 22.4], [39.2, 16.4]], kopf: -88 },
-    flug: { kette: [[-18, 60.4], [-13.4, 60.8, 5], [-2, 61.4, 7.4], [11, 62.4, 8.6], [22, 63.4, 7.2], [32, 64.4, 4.5], [41.6, 65, 2.9], [51.4, 65.2, 2.2], [60.4, 65.2, 2.0], [67.4, 65.6], [71.4, 66.4]], kopf: -10, beine: "flug", faecher: 24 },
+    /* Fressen: Rumpf waagerecht, Hals in weitem Bogen zum Boden */
+    picken: { kette: [[-23, 62.5], [-17, 63.2], [-8, 64], [2, 63.8], [11.8, 61.6, 10], [19.6, 56.4, 7], [25.4, 48.4, 5], [29, 39], [31, 29.4], [33, 20.4], [36, 14.4]], kopf: -62 },
+    /* Flug: Hals und Beine in einer Linie gestreckt, Kopf eine Spur tiefer als der Rücken */
+    flug: { kette: [[-24, 63.6], [-18.4, 63.9], [-9.4, 64.4], [0, 65], [9.4, 65.4], [18.4, 65], [27, 64], [35.6, 63], [44, 62.4], [51.4, 62.4], [56.6, 63]], kopf: -6, beine: "flug", faecher: 26 },
   },
-  /* Schmuckfedern: verlängerte Schirmfedern hängen als lockerer Busch über den Schwanz */
+  /* Schleppe: verlängerte innere Armschwingen, locker und zerschlissen, fallen in weichem Bogen über den Schwanz. Außen lang und schwarz, darüber kürzere graue mit dunkler Spitze.
+     Im Flug (anflug 1) liegt sie eng am Rumpf und verschwindet unter dem Flügel */
   zusatz(v, h) {
-    if (h.fluegel) return; const g = wuerfel(21), N = 30, an = h.anflug || 0, kurz = 1 - .42 * an; /* anflug 0..1: im Flug (nur 3D) liegt der Busch flach auf dem Schwanz */ for (let i = 0; i < N; i++) for (const s of [1, -1]) {
-      const f = i / (N - 1), l = misch(16, 27, Math.sin(Math.PI * (.15 + .75 * f))) * (.85 + g() * .3), x0 = misch(-18, -11, g()), y0 = misch(50, 64, f) + g() * 1.2, z0 = misch(1, .35, f * f) * v.seite(x0, y0) + 1.4 + g() * .8, w0 = misch(misch(200, 176, f) + g() * 16, misch(208, 200, f), an), fall = misch(misch(50, 104, f) + g() * 16, 4, an), aus = (g() - .3) * .12, n = 10, P = [];
-      let x = x0, y = y0; for (let j = 0; j <= n; j++) { const a = (w0 + fall * Math.pow(j / n, .8)) * G; P.push([x, y, a]); x += Math.cos(a) * l / n; y += Math.sin(a) * l / n; }
-      const bu = Math.min(KN * .4, v.nah(x0, y0, 0)), br = 1.0 + g() * .7, hell = g(); v.feder(l, br, n, 2, (t, q) => { const [X0, Y0, a] = P[Math.round(t * n)], X = x0 + (X0 - x0) * kurz, Y = y0 + (Y0 - y0) * kurz, b = br * q; return { p: [X - Math.sin(a) * b, Y + Math.cos(a) * b, s * (z0 + aus * l * t + (1 - q * q) * .25)], n: V.norm([-Math.sin(a) * q * .5, .25 + Math.cos(a) * q * .5, s]) }; }, t => M(M("#7f8488", "#6b7075", hell), M("#1e2023", "#2f3135", hell), weich(.10, .5, t)), { saat: g(), saum: ["#4a4d52", .05] }, bu, 3);
+    if (h.fluegel) return; const g = wuerfel(21), an = h.anflug || 0, N = 46;
+    for (let i = 0; i < N; i++) for (const s of [1, -1]) {
+      const lage = i / (N - 1), f = g(), aussen = 1 - lage, l = misch(33, 17, lage) * (.82 + g() * .36), x0 = misch(-13, -5, lage) + g() * 3 - 3 * f, y0 = misch(misch(56, 60, lage), misch(67, 71.5, lage), f) + g();
+      const start = misch(212, 184, f) + (g() - .5) * 16, fall = misch(46, 92, f) * (.8 + g() * .45), kringel = g() < .3 ? 30 : 0, n = 12, P = []; let x = x0, y = y0;
+      for (let j = 0; j <= n; j++) { const t = j / n, a = misch(start + fall * Math.pow(t, .75) + kringel * t * t * t, 184, an) * G; P.push([x, y, a]); x += Math.cos(a) * l / n; y += Math.sin(a) * l / n; }
+      const z0 = misch(1, .25, f * f) * v.seite(x0, y0) + .6 + lage * 1.8, aus = (g() - .35) * .16, kurz = 1 - .80 * an, br = misch(1.15, .85, lage) + g() * .5, bu = Math.min(KN * .4, v.nah(x0, y0, 0)), hell = g(), sp = misch(.10, .40, lage), welle = (g() - .5) * 1.4;
+      v.feder(l, br, n, 2, (t, q) => { const [X0, Y0, a] = P[Math.round(t * n)], X = x0 + (X0 - x0) * kurz, Y = y0 + (Y0 - y0) * kurz, b = br * q * (1 - .4 * an); return { p: [X - Math.sin(a) * b, Y + Math.cos(a) * b, s * misch(z0 + aus * l * t + welle * Math.sin(t * 5) + (1 - q * q) * .3, z0 * .55, an)], n: V.norm([-Math.sin(a) * q * .5, .25 + Math.cos(a) * q * .5, s]) }; },
+        t => M(M(M("#7b7f85", "#8d9196", hell), "#5f6267", aussen * .7), M("#1f2024", "#33353a", hell * .7), weich(sp, sp + .34, t)), { saat: g(), saum: ["#5d6065", .06] }, bu, 3);
     }
   },
   bilder(l) {
