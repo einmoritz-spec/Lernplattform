@@ -172,7 +172,7 @@ function neu(c, grob) {
   /* ---------- Szene ---------- */
   let S = null, W = 1, H = 1, pr = 1, bg, bg1, bg2, sitz, fern2, platte, klein, baum = null, tier = null, zT = null, halme = null, tupfer = null, mit = [], zH = null, zV = null, zahl = 0;
   const E = { w: [], v: [] };
-  function groesse(w, h, p) { W = w; H = h; pr = p; const b = Math.round(w * p), k = Math.round(h * p); if (c.width !== b || c.height !== k) { c.width = b; c.height = k; wegZiel(zH); wegZiel(zV); zH = zV = null; weichWeg(); } }
+  function groesse(w, h, p) { W = w; H = h; pr = p; const b = Math.round(w * p), k = Math.round(h * p); if (c.width !== b || c.height !== k) { c.width = b; c.height = k; wegZiel(zH); wegZiel(zV); wegZiel(zB); zH = zV = zB = null; weichWeg(); } }
   const weichWeg = () => { for (const l of [E.w, E.v]) l.splice(0).forEach(wegZiel); };
   /* s: { seite: Leinwand der Startseite in ganzer Breite, … Farben und Maße } */
   function szene(s) {
@@ -190,7 +190,7 @@ function neu(c, grob) {
   function flach(t, x, y, b, h, o = {}) { nimm(pF); g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); u("r", [x, y, b, h]); u("W", [W, H]); u("dir", o.dir || 1); u("rot", o.rot || 0); u("al", o.al ?? 1); u("um", o.um ? 1 : 0); u("lod", o.lod || 0); u("weht", o.weht || 0); u("zeit", o.zeit || 0); u("saum", o.saum || 0); u("ton", o.ton || [1, 1, 1]); tx("t", 0, t); voll(); }
 
   /* ---------- Tier ---------- */
-  const fein = () => grob ? 1.15 : pr > 1.4 ? 1.1 : 1.35;   // Bildpunkte des Tiers je Bildpunkt des Schirms: Auf feinen Schirmen sieht man den Unterschied nicht
+  const fein = () => grob ? 1.15 : pr > 1.4 ? 1 : 1.35;   // Bildpunkte des Tiers je Bildpunkt des Schirms: Auf feinen Schirmen sieht man den Unterschied nicht
   function tierProgramm(FS) { pT = pTs.get(FS); if (!pT) { let f = FS; const nA = grob ? 8 : 13, nS = grob ? 6 : 9; if (/uniform highp sampler2D tiefe/.test(f)) f = f.replace("i<20", "i<" + nA).replace("/20.", "/" + nA + ".").replace("i<16", "i<" + nS).replace("sch/=16.", "sch/=" + nS + ".").replace("void main(){", "void main(){" + VERDECKT); f = f.replace("vec2 sz=vec2(textureSize(tiefe,0))", "vec2 sz=zg").replace("uniform highp sampler2D tiefe;", "uniform highp sampler2D tiefe;uniform vec2 zg;"); const a = "void main(){", e = /o=vec4\(pow\(clamp\(f,0\.,1\.\),vec3\(1\.\)\),1\.\);/; f = f.replace(a, "in float hoeh;uniform vec3 ton,saum;\n" + a + "if(hoeh<0.)discard;"); f = e.test(f) ? f.replace(e, "float rl=pow(1.-clamp(N.z,0.,1.),2.6)*smoothstep(-.2,.8,N.y*.8-N.x*.45+.25);o=vec4(clamp(f*ton+saum*rl*(.35+c),0.,1.),1.);") : f; pT = prog(VT, f); pTs.set(FS, pT); } }
   /* Das Netz wandert in Stücken auf die Grafikkarte, eines je Bild: Alles auf einmal hält auf dem Handy die Fahrt an. Erst am Ende (return) ist das Tier da */
   function* modell(m) {
@@ -233,6 +233,7 @@ function neu(c, grob) {
 
   /* ---------- ein Bild ----------
      z: e Fortschritt 0..1, k und ver Landschaft, ax ay s Tier, hy Horizont, T Zeit, un Unschärfe hinten, ein Boden eingeblendet, wuchs Halme, luft, modell Anteil des räumlichen Tiers */
+  let zB = null, hintenAlt = false;
   function zeichne(z) {
     if (!S) return; let lage = null; if (tier && z.modell > 0) { lage = tierMalen({ ...z.tier, s: z.s, sZiel: z.sZiel }); }
     const dir = z.dir || 1, sc = Math.cos(z.steil || 0), ss = Math.sin(z.steil || 0), um = r => { if (z.steil) { const x = r[0] - z.ax, y = r[1] - z.ay; r[0] = z.ax + x * sc - y * ss; r[1] = z.ay + x * ss + y * sc; } return r; };   // steil: am Stamm, um den Fußpunkt gedreht
@@ -241,17 +242,22 @@ function neu(c, grob) {
     const p = c.width, h = c.height, B = S.boden && z.ein > 0, fern = B && halme && !z.schlicht;
     if (fern) { if (!zH) zH = ziel(p / 2, h / 2); g.bindFramebuffer(g.FRAMEBUFFER, zH.fb); g.viewport(0, 0, zH.b, zH.h); g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); gras(z, 1e9, S.scharf[1], pr / 2); weich(zH.t, zH.b, zH.h, 2, E.w);
       if (!zV) zV = ziel(p / 4, h / 4); g.bindFramebuffer(g.FRAMEBUFFER, zV.fb); g.viewport(0, 0, zV.b, zV.h); g.clear(g.COLOR_BUFFER_BIT); gras(z, S.scharf[0], -1e9, pr / 4); weich(zV.t, zV.b, zV.h, 2, E.v); }
-    g.bindFramebuffer(g.FRAMEBUFFER, null); g.viewport(0, 0, p, h); g.disable(g.BLEND); g.disable(g.DEPTH_TEST);
+    const legt = (o, al) => flach(o.t.t, z.ax + (o.b / 2 - o.ax) * z.s / o.q, z.ay + (o.h / 2 - o.ay) * z.s / o.q, o.b * z.s / o.q, o.h * z.s / o.q, { al });
+    /* Am Ziel steht die Kamera (z.steht): Alles hinter dem Tier kommt in ein Zwischenbild und wird nur in jedem zweiten Bild neu gerechnet */
+    const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 }), merkt = z.steht && !grob; if (!merkt) hintenAlt = false; else if (!zB || zB.b !== p || zB.h !== h) { wegZiel(zB); zB = ziel(p, h); hintenAlt = false; }
+    if (merkt && hintenAlt) hintenAlt = false; else { hinten(merkt ? zB.fb : null); hintenAlt = merkt; }
+    if (merkt) { g.bindFramebuffer(g.FRAMEBUFFER, null); g.viewport(0, 0, p, h); g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); eben(zB.t); }
+    function hinten(auf) {
+    g.bindFramebuffer(g.FRAMEBUFFER, auf); g.viewport(0, 0, p, h); g.disable(g.BLEND); g.disable(g.DEPTH_TEST);
     nimm(pW); u("R", [p, h]); u("pr", pr); u("seite", [S.breit, S.hoch]); u("ver", [z.ox, z.oy]); u("k", z.k); u("dehn", z.dehn ?? 1); u("wl", S.wl); u("f", S.f); u("s", z.s); u("A", [z.ax, z.ay]); u("L", S.L); u("T", z.T); u("e", z.e); u("un", z.un); u("ein", z.ein); u("art", B && z.ay > z.hy + 1 ? S.boden : 0); u("luft", z.luft || 0); u("wind", S.wind); u("glanz", S.glanz); u("uferab", S.uferab || 0); u("zug", S.schatten ?? 1); u("dir", dir); u("li", S.li); u("F1", S.F1); u("F2", S.F2); u("F3", S.F2); u("sch", S.sch); u("G", [S.G[0] * z.k + z.ox, S.G[1]]); u("T4", spiegelt || [-9e4, 0, 1, 1]); u("Tal", 1); u("Tt", tier?.v3d && z.modell > .5 ? S.ton : [1, 1, 1]); u("Tm", z.modell > .5 ? 1 : 0); tx("bg", 0, bg.t); tx("bg1", 1, bg1.t); tx("bg2", 2, bg2.t); tx("tier", 3, z.modell > .5 ? zT.t : klein ? klein.t : bg.t); voll();
-    const eben = t => flach(t, W / 2, H / 2, W, H, { um: 1, al: 1 });
     if (fern) { eben(E.w[0].t); gras(z, S.scharf[1], 0, pr); }
     for (const m of mit) { const sy = 1 / (m.dz * S.L / S.f + 1 / z.s), x = z.ax + m.x * S.L * sy, y = z.hy + (z.ay - z.hy) / z.s * sy, q = sy / m.q; if (z.wuchs > .02) flach(m.t.t, x, y + (m.h / 2 - m.ay) * q, m.b * q, m.h * q, { dir: m.sp, al: z.wuchs, lod: klemm2(Math.log2(1 / (q * pr)), 0) + 1.1 + m.dz * .25, weht: z.weht, zeit: z.T + m.x }); }
-    const legt = (o, al) => flach(o.t.t, z.ax + (o.b / 2 - o.ax) * z.s / o.q, z.ay + (o.h / 2 - o.ay) * z.s / o.q, o.b * z.s / o.q, o.h * z.s / o.q, { al });
     if (platte) platteMalen(z, 0);
     if (baum) legt(baum.fern, 1);
     if (fern2) { const f = S.fern2; flach(fern2.t, z.ax + (f.b / 2 - f.ax) * z.s / f.q, z.ay + (f.h / 2 - f.ay) * z.s / f.q, f.b * z.s / f.q, f.h * z.s / f.q, { lod: 0, al: z.fern ?? 1, ton: f.ton }); }
     if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0, ton: S.sitz.ton }); }
     if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T, ton: z.tonKlein, al: z.kleinAl ?? 1 });
+    }
     /* am dicken Stamm liegt ein weicher Schatten auf der Rinde, neben einem dünnen wäre dort Luft */
     if (lage && tier.amStamm && !sitz) for (const [q, al] of [[.010, .16], [.018, .13], [.028, .09]]) flach(zT.t, tm[0] + tm[2] * q, tm[1] + tm[3] * q * 1.3, tm[2], tm[3], { dir, al: al * z.modell, ton: [0, 0, 0], um: 1, lod: 3, rot: z.steil });
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, ton: tier.v3d ? S.ton.map((v, i) => v * (z.tonTier?.[i] ?? 1)) : z.tonTier, um: 1, rot: z.steil || (z.kipp || 0) * dir });
