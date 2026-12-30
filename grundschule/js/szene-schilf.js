@@ -69,6 +69,7 @@ float dunstig(float z,float y,float x){ float s=.55+.9*fb(vec2(x*.10+T*.022,z*.0
 /* Halm: Punkt in der Höhe u (0 Wasser, 1 Spitze). a: x z Länge Neigung, b: Phase Zufall Dicke Nummer */
 float boe(vec2 p){ float h=.5+.5*sin(T*.21-p.x*.11+sin(T*.083)*1.7), g=sin(T*.95-p.x*.42-p.y*.23)*.6+sin(T*1.63-p.x*.87+p.y*.31+1.3)*.4; return (.30+.70*h)*(.55+.45*g); }
 float biegung(vec4 a,vec4 b){ return W*(.07+.30*boe(a.xy))+(.010+.020*W)*sin(T*(1.9+.8*fract(b.x))+b.x); }
+float traegt(vec4 b){ for(int i=0;i<6;i++) if(last[i].x==b.w) return last[i].w; return 0.; }
 float druck(vec4 b,out float wo){ wo=1.; for(int i=0;i<6;i++) if(last[i].x==b.w){ wo=last[i].y; return last[i].z; } return 0.; }
 vec2 halm(float u,vec4 a,float k,float d,float wo){ float v=u-.0, s=a.w*u+k*pow(u,2.1)+d*(u<wo?pow(u/wo,1.8)*wo:wo+(u-wo)*1.8), y=u-.46*s*s/max(u,.05); return vec2(s,y)*a.z; }`;
 const LICHT = `
@@ -79,7 +80,7 @@ in vec3 e; in vec4 a,b,c; in vec3 f; uniform int art; out vec3 vf;
 void main(){
   float wo,d=druck(b,wo),k=biegung(a,b); vec3 w; vec2 t; float br,hell=1.,durch=0.; vec3 fa=f;
   if(art==0){ float u=e.x; vec2 p=halm(u,a,k,d,wo),p1=halm(u+.02,a,k,d,wo); t=normalize(p1-p); w=vec3(a.x+p.x,p.y,a.y); br=b.z*(1.-.62*u);
-    float kn=fract(u*a.z/.14+b.y); hell=.95+.10*smoothstep(.0,.12,kn)-.20*smoothstep(.93,1.,kn); hell*=e.y>0.?1.10:.80; durch=.25; }
+    float kn=fract(u*a.z/.14+b.y); hell=.95+.10*smoothstep(.0,.12,kn)-.20*smoothstep(.93,1.,kn); hell*=e.y>0.?1.10:.80; durch=.25; float tr=traegt(b); br*=1.+.75*tr; hell*=1.+.14*tr; }   /* der Halm, der gerade einen Vogel trägt, hebt sich ein wenig ab, sonst scheint der Vogel zu schweben */
   else if(art==1){ /* c: Ansatz am Halm, Seite, Länge, Winkel */
     vec2 p=halm(c.x,a,k,d,wo),p1=halm(c.x+.02,a,k,d,wo),st=normalize(p1-p); float s=e.x, z=c.y, L=c.z, fl=.05*sin(T*(2.3+fract(b.x*3.7))+b.x*5.+c.x*9.)*(.4+W)*s;
     /* quer zum Wind drehen sich die Blätter auf die Leeseite */
@@ -230,7 +231,7 @@ function* fertig(st, himmel, c) {
     schein: !st.zeit ? 0 : g.sonne ? klemm(h.tief * weich(-6, 1, h.H)) * (st.dunkel ? .35 : 1) : .22 * hell * h.nacht, glanz: !st.zeit ? .1 : g.sonne ? (st.dunkel ? .25 : 1) * (.16 * h.tag + .55 * h.tief) * weich(-1.2, 1.5, h.H) : .5 * hell * h.nacht,
     tief: f0(rgb(tf)), flach: f0(rgb(fl)), eis: st.jahr === "winter" ? .35 + .5 * weich(338, 380, J.n < 100 ? J.n + 365 : J.n) * (1 - weich(405, 424, J.n < 100 ? J.n + 365 : J.n)) : 0 };
   gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.bindTexture(gl.TEXTURE_2D, tb); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, himmel); for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
-  yield; groesse(); male(uhr ?? performance.now() - Szene.versatz()); st.schilfland.halme = halme;
+  groesse(); yield; male(uhr ?? performance.now() - Szene.versatz()); st.schilfland.halme = halme;
 }
 function groesse() {
   const st = st0, q = Math.min(st.held ? 2 : 1.5, devicePixelRatio || 1) * fein, b = Math.round(st.breit * q), hc = st.hoch - werte.oben, h = Math.round(hc * q); if (el.width !== b || el.height !== h) { el.width = b; el.height = h; } el.style.cssText = `top:${werte.oben}px;height:${hc}px`;
@@ -242,7 +243,7 @@ function groesse() {
 const zeit = t => Szene.bewegt() ? (t / 1000) % 7200 + 40 : 47.5;
 function nutze(p, sp, T) {
   gl.useProgram(p.p); const u = p.u, w = werte; gl.uniform4f(u("K"), ...w.K); gl.uniform4f(u("R"), ...w.R); for (const n of ["W", "zn", "q", "nebel", "schein", "tagl"]) gl.uniform1f(u(n), w[n]); gl.uniform1f(u("T"), T); gl.uniform1f(u("sp"), sp); for (const n of ["li", "hor", "sch"]) gl.uniform3f(u(n), ...w[n]); gl.uniform2f(u("G"), ...w.G);
-  const L = new Float32Array(24).fill(-1); let i = 0; for (const [nr, l] of lasten) { if (i > 5) break; L.set([nr, l.u, l.k, 0], i++ * 4); } gl.uniform4fv(u("last[0]") ?? u("last"), L);
+  const L = new Float32Array(24).fill(-1); let i = 0; for (const [nr, l] of lasten) { if (i > 5) break; L.set([nr, l.u, l.k, l.da ?? 1], i++ * 4); } gl.uniform4fv(u("last[0]") ?? u("last"), L);
 }
 const instanzen = n => { const m = netz[n]; if (!m || !m.n) return; gl.bindVertexArray(m.v); gl.drawArraysInstanced(gl.TRIANGLES, 0, m.f.n, m.n); };
 function gewaechs(sp, T) {
@@ -295,8 +296,10 @@ let platzliste = null;
 function plaetze(st, zu = []) {
   if (!gl || !halme.length || st0?.breit !== st.breit) return []; const key = bauKey + zu.map(b => Math.round(b.left + b.top)).join(); if (platzliste?.key === key) return platzliste; const L = [], w = wuerfel(771), hd = !!st.held; L.key = key;
   const frei = (x, y) => x > st.breit * .03 && x < st.breit * .97 && y > 60 && !zu.some(b => x > b.left - 24 && x < b.right + 24 && y > b.top - 34 && y < b.bottom + 6) && !L.some(l => Math.hypot(l.x - x, l.y - y) < (hd ? 26 : 44));
+  /* Wie viele Halme davor stehen: Wer mitten im Dickicht sitzt, scheint zu schweben */
+  const dicht = (h, x) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .8 && Math.abs(P.xc + o.x / o.z * P.f - x) < .045 * h.m && ++n > 1) return true; return false; };
   const folge = halme.map((h, nr) => [w(), nr, h]).sort((a, b) => a[0] - b[0]);
-  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .90, .94], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
+  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .90, .94], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y) || art !== "knick" && dicht(h, p.x)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
   if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
   return platzliste = L;
 }
@@ -322,7 +325,7 @@ function tiereLaden() {
   for (const [nr, l] of lasten) if (l.ziel !== undefined && !voll.has(nr)) l.ziel = 0;
 }
 /* Der Halm federt: gibt beim Landen nach, schwingt nach und richtet sich wieder auf */
-function federn(dt) { for (const [nr, l] of lasten) { if (l.ziel === undefined) continue; for (let i = 0; i < 4; i++) { const h = Math.min(.1, dt) / 4; l.v += ((l.ziel - l.k) * 62 - l.v * 2.6) * h; l.k += l.v * h; } if (!l.ziel && Math.abs(l.k) + Math.abs(l.v) < .004) lasten.delete(nr); } }
+function federn(dt) { for (const [nr, l] of lasten) { if (l.ziel === undefined) continue; l.da = klemm((l.da || 0) + (l.ziel ? 1 : -1) * dt * 3); for (let i = 0; i < 4; i++) { const h = Math.min(.1, dt) / 4; l.v += ((l.ziel - l.k) * 62 - l.v * 2.6) * h; l.k += l.v * h; } if (!l.ziel && !l.da && Math.abs(l.k) + Math.abs(l.v) < .004) lasten.delete(nr); } }
 const tiefeAn = y => P.h * P.f / Math.max(1, y - P.wl);
 /* Gewicht auf einem Halm: k = zusätzliche Neigung (Rohrsänger etwa .12, Rohrdommel .5), 0 nimmt es weg */
 const belaste = (nr, u, k) => k ? lasten.set(nr, { u, k }) : lasten.delete(nr);
@@ -331,13 +334,14 @@ const ring = (x, z, k = 1, t = uhr ?? 0) => ringe.push({ x, z, k, t: zeit(t) });
 /* Je Bild: so oft der Bildschirm zeichnet. Wird es zäh, erst 30-mal je Sekunde, dann gröber, hilft auch das nicht, steht es still */
 let naechster = 0, takt = 0, dran = false;
 function bild(c, t, st, B) {
+  if (!B && gl && werte && !ruhig) { uhr ??= t; for (const l of lasten.values()) if (l.ziel !== undefined) l.k = l.ziel; dran = true; return; }   // wenig Bewegung: ein stehendes Bild mit allem, was gerade da ist
   if (!B || !gl || !werte || ruhig || letzt && t - letzt < takt) return; const dt = t - letzt; letzt = t; uhr = t; dran = true; federn(dt / 1000);
   /* ab und zu steigt ein Fisch */
   if (t > naechster) { if (naechster && st.jahr !== "winter") { const p = ORT.boden(st.breit * (.34 + .34 * Math.random()), P.wl + P.D * (.25 + .5 * Math.random())); ring(p.x, p.z, .5 + .5 * Math.random(), t); } naechster = t + 5000 + Math.random() * 9000; }
-  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
+  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else { ruhig = true; for (const g in gruppen) delete gruppen[g]; lasten.clear(); dran = true; } } last = []; } }   // steht das Schilf still, zeichnet szene-voegel.js die Vögel selbst darüber
 }
 /* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
 function zeichne() { if (!dran) return; dran = false; tiereLaden(); male(uhr); }
 function weg() { el?.remove(); tiere = []; for (const g in gruppen) delete gruppen[g]; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
-return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
+return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && !ruhig && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();
