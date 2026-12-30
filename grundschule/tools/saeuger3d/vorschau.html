@@ -1,0 +1,13 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Säugetiere in 3D</title><meta name="claude:search" content="Säugetiere in 3D: heimische Säugetiere am Waldbach, Art auswählbar, mit Bewegungen, von allen Seiten drehbar">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;height:100%;background:#4a4f3c;color:#f6f1e6;font:500 16px/1.4 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.leiste{position:fixed;left:0;right:0;bottom:0;padding:28px 12px calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;align-items:center;background:linear-gradient(transparent,rgba(20,22,14,.62));pointer-events:none}
+.reihe{display:flex;gap:6px;max-width:100%;overflow-x:auto;pointer-events:auto;scrollbar-width:none;padding:2px}
+button{flex:none;min-height:44px;padding:0 15px;border:0;border-radius:22px;background:rgba(28,30,20,.62);color:inherit;font:inherit;cursor:pointer}button:hover{background:rgba(60,62,44,.8)}button:focus-visible{outline:3px solid #f3d9a4;outline-offset:1px}button[aria-pressed=true]{background:#f0dfbb;color:#33281a}
+#tierart{position:fixed;left:12px;top:calc(12px + env(safe-area-inset-top));min-height:44px;max-width:62vw;padding:0 14px;border:0;border-radius:22px;background:#f0dfbb;color:#33281a;font:inherit;font-weight:600}#mess{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));font-size:13px;padding:5px 11px;border-radius:14px;background:rgba(28,30,20,.55);font-variant-numeric:tabular-nums}#fehler{position:fixed;inset:0;display:grid;place-items:center;padding:30px;text-align:center}#fehler:empty{display:none}
+.pur .leiste,.pur #mess,.pur #tierart{display:none}
+</style></head><body><canvas id="c" aria-label="Säugetier am Ufer eines Waldbachs. Ziehen dreht die Ansicht."></canvas><div id="mess" title="Bilder je Sekunde auf diesem Gerät"></div>
+<div class="leiste"><div class="reihe" id="taten"></div><div class="reihe" id="sicht"></div></div><div id="fehler"></div>
+<script src="saeuger3d-knochen.js"></script><script src="saeuger3d.js"></script><script src="saeuger3d-leben.js"></script><script src="buehne.js"></script>
+</body></html>
