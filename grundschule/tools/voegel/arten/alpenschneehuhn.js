@@ -59,7 +59,7 @@
   });
   /* Winter: rein weiß. Der schwarze Schwanz schaut unter den weißen Oberschwanzdecken nur am Rand und an der Spitze hervor */
   const schneeweiss = zug => zonen([...(zug ? [[p => p.s > .80 && schmal(p), "#b8392b", "#c94a38", { l: .5, b: .7 }], [p => p.s > .80 && zuegel(p), "#151213", "#201b1b"]] : []), [p => p.s > .8, "#f4f2ec", "#fcfbf7"], [immer, ...WEISS, { saum: ["#e3e0d8", .05] }]], .58);
-  const schneeschwinge = schwinge(null, null, null, weiss());
+  const warm = schwinge(null, null, null, weiss()), schneeschwinge = (g, ...x) => { const q = warm(g, ...x); return g === "ST" || typeof q !== "object" || typeof q.c === "function" ? q : { ...q, c: "#fffaf0", saum: ["#efeae0", .05] }; };
   art("alpenschneehuhn-winter", { ...H, name: "Alpenschneehuhn, Winterkleid", farbe: schneeweiss(true), schwinge: schneeschwinge });
   art("alpenschneehuhn-w-winter", { ...H, name: "Alpenschneehuhn, Weibchen im Winterkleid", laenge: 34, auge: { ...H.auge, ring: "#2a2422" }, farbe: schneeweiss(false), schwinge: schneeschwinge });
   /* Herbst: hellgrau und fein gewellt, dazwischen kommen überall schon weiße Federn. Größere weiße Flecken statt einzelner Punkte */

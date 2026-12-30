@@ -1,7 +1,7 @@
 /* Bartgeier. 110 cm, Spannweite 265 cm. Umriss nach Profilfotos abgemessen: Rücken in einem Zug bis zur Spitze des langen Keilschwanzes,
    weite Federhosen bis auf die Zehen, schwarze Maske mit Borstenbart, rot umrandetes Auge. Rahmfarben bis rostorange (Eisenocker aus Schlammbädern) */
 {
-  const HELL = "#e6dccb", RAHM = "#dcc09a", ROST = "#d08a4c", SCHWARZ = "#17171b", RUECKEN = "#25262b", SCHAFT = "#cfc8ba";
+  const HELL = "#e6dccb", RAHM = "#dcc09a", ROST = "#c4854f", SCHWARZ = "#17171b", RUECKEN = "#25262b", SCHAFT = "#cfc8ba";
   /* Zeichnung des Kopfs in Kopfhalbmessern: Maske vom Auge zum Schnabel, vorn an der Stirn schmaler, dünner Strich nach oben hinten, Strich an der Wange */
   const MASKE = [[-.10, .10], [-.12, .36], [.02, .50], [.34, .52], [.72, .42], [1.15, .26], [1.75, .12], [1.75, -.62], [1.22, -.52], [.86, -.24], [.44, -.10], [.16, -.08]];
   const kopffarbe = (kx, ky, w) => {
@@ -37,8 +37,8 @@
         if (oben > 0 && grenze < .5) return { c: M(RUECKEN, "#33343a", w), muster: [SCHAFT, 1, .07], saum: ["#3e3f46", .10], b: .34, glanz: .3 };
         if (s > .52) return { c: M(M(RAHM, "#e6cfa9", w), ROST, klemm(weich(.52, .62, s) * (1 - weich(.72, .84, s)) * .35 + .45 - v * .35 + (r - .5) * .5)), b: .30, l: 1.25, heb: .14 };
         /* einzelne schwarze Tupfen quer über die obere Brust */
-        if (s > .44 && r > .62 && w > .5) return { c: t => t > .45 ? "#2a2322" : "#d9ab77", b: .34 };
-        return { c: M(M(ROST, RAHM, w * .6 + .25), "#e2cda6", weich(.45, .15, s) * .7), b: .38, l: 1.1 };
+        if (s > .47 && s < .52 && r > .90 && w > .5) return { c: t => t > .7 ? "#5a4438" : "#d9ab77", b: .34 };
+        return { c: M(M(ROST, RAHM, w * .6 + .25), "#e2cda6", weich(.56, .10, s + (w - .5) * .1) * .7), b: .38, l: 1.1 };
       }, .8);
     },
     schwinge(g, i, n, seite) {
