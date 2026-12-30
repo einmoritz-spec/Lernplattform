@@ -303,6 +303,14 @@ function plaetze(st, zu = []) {
   if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
   return platzliste = L;
 }
+/* Für die Kleinsten (szene-schilf-klein.js): nahe Halme, die keinem Vogel gehören. maus: aufrechte Halme, libelle: auch niedrige und geknickte */
+function kleinplaetze(zu = []) {
+  const R = { maus: [], libelle: [] }, w = wuerfel(505), vergeben = new Set((platzliste || []).map(p => p.nr)); if (!gl || !halme.length) return R;
+  const folge = halme.map((h, nr) => [w(), nr, h]).filter(([, nr, h]) => h.m > (st0.held ? 40 : 75) && h.tief < .06 && !vergeben.has(nr)).sort((a, b) => a[0] - b[0]), frei = (L, x, y) => x > st0.breit * .03 && x < st0.breit * .97 && y < st0.hoch - 30 && !zu.some(b => x > b.left - 12 && x < b.right + 12 && y > b.top - 14 && y < b.bottom + 4) && !L.some(l => Math.hypot(l.x - x, l.y - y) < 30);
+  const vorn = (h, x) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .6 && Math.abs(P.xc + o.x / o.z * P.f - x) < .04 * h.m) n++; return n; };
+  for (const [q, nr, h] of folge) { if (R.maus.length >= 8 && R.libelle.length >= 16) break; const maus = R.maus.length < 8 && h.art !== "knick" && h.L > 1.2 && h.m > (st0.held ? 55 : 100), u = maus ? .38 + .3 * (q * 89 % 1) : .6 + .38 * (q * 89 % 1), p = punkt(nr, u, uhr ?? 0), L = maus ? R.maus : R.libelle; if (!p || L.length >= 16 || !frei(L, p.x, p.y) || vorn(h, p.x) > 1) continue; L.push({ art: h.art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); }
+  return R;
+}
 /* Angetippte Pflanze, für SzPflanzen.treffer: Fensterkoordinaten, am Handy ist die Seite um scrollY verschoben */
 function treffer(x, y, r = 8) {
   if (!gl || !werte || !st0) return null; const w = st0.held ? scrollY : 0, L = []; const A = window.SzPflanzen?.ART || {};
@@ -341,7 +349,7 @@ function bild(c, t, st, B) {
   if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else { ruhig = true; for (const g in gruppen) delete gruppen[g]; lasten.clear(); dran = true; } } last = []; } }   // steht das Schilf still, zeichnet szene-voegel.js die Vögel selbst darüber
 }
 /* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
-function zeichne() { if (!dran) return; dran = false; tiereLaden(); male(uhr); }
+function zeichne() { if (!dran) return; dran = false; if (st0 && gl && werte && !ruhig) window.SzSchilfKlein?.bild(st0, uhr, Szene.bewegt()); tiereLaden(); male(uhr); }
 function weg() { el?.remove(); tiere = []; for (const g in gruppen) delete gruppen[g]; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
-return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && !ruhig && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
+return { kleinplaetze, stand: () => bauKey, bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && !ruhig && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();
