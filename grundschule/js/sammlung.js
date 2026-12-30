@@ -119,7 +119,16 @@ window.Sammlung = (() => {
   function maleAlle(el) { const io = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { io.unobserve(x.target); male(x.target); } }), { rootMargin: "300px" }); el.querySelectorAll("canvas[data-art]").forEach(c => io.observe(c)); }
 
   /* ---------- Seite ---------- */
+  /* Alle Vögel in 3D (js/vogelschau.js), erst geladen, wenn man sie öffnet. Liegt über dieser Seite, deshalb steht sie darunter schon da */
+  const lade = (tag, attr) => new Promise((ja, nein) => { const e = document.createElement(tag); Object.assign(e, attr); e.onload = ja; e.onerror = () => { e.remove(); nein(new Error(attr.src || attr.href)); }; document.head.append(e); });
+  let schauCode = null; const schauLaden = () => schauCode ||= Promise.all([lade("link", { rel: "stylesheet", href: "css/vogelschau.css" }), lade("script", { src: "js/vogelschau.js" }), window.NahVogel3d?.bereit().then(() => lade("script", { src: "js/vogelschau-buehne.js" }))]).catch(e => { schauCode = null; throw e; });
+  const SCHAU = "#/sammlung/schau", schauOffen = () => location.hash.startsWith(SCHAU), schauZu = () => window.LP_ZURUECK ? LP_ZURUECK.seiteZurueck("#/sammlung/vogel") : location.hash = "#/sammlung/vogel";
+  async function schau(id) { try { await schauLaden(); if (!schauOffen()) return; if (!Vogelschau.kann()) throw new Error("kein WebGL 2"); Vogelschau.auf(id, { ART: Q.vogel.ART, kleider, zurueck: schauZu }); } catch (e) { console.warn("Vogelschau:", e); if (schauOffen()) { history.replaceState(history.state, "", "#/sammlung/vogel"); const b = $(".sm-schau b"); if (b) b.textContent = "Die 3D-Ansicht lässt sich gerade nicht öffnen"; } } }
+  const schauLink = () => { const l = ["eisvogel", "buntspecht", "stieglitz", "kiebitz"].filter(i => Q.vogel.ART[i]); return `<a class="sm-schau" href="${SCHAU}"><b>Alle Vögel in 3D</b>${RECHTS}<span>${l.map(i => leinwand("vogel", i, Q.vogel.ART[i].f?.[0]?.[0])).join("")}</span></a>`; };
+  addEventListener("hashchange", () => { if (!schauOffen()) window.Vogelschau?.zu(); });
+
   function seite(ziel, art, id) {
+    const inSchau = art === "schau" && Q.vogel; if (inSchau) { schau(id); art = "vogel"; id = null; }
     const da = Object.keys(ARTEN).filter(a => Q[a]); if (!Q[art]) art = da[0]; zu();
     if (!art) { ziel.innerHTML = `<div class="seite leer">Die Sammlung ist noch leer.</div>`; return; }
     const ART = Q[art].ART, x = lies(), fund = i => x[art + ":" + i], alle = Object.keys(ART), hab = alle.filter(i => fund(i)?.e).sort((a, b) => (fund(b).e > fund(a).e) - (fund(b).e < fund(a).e) || ART[a].n.localeCompare(ART[b].n, "de"));
@@ -129,13 +138,14 @@ window.Sammlung = (() => {
     const teil = (t, l, k) => l.length ? `<section class="sm-teil">${t ? `<h3>${t}<small>${l.length}</small></h3>` : ""}<div class="sm-raster">${l.map(k).join("")}</div></section>` : "";
     ziel.innerHTML = `<div class="seite sm"><div class="bereich-titel"><h2>Sammlung</h2></div>
       <div class="sm-kopf">${da.length > 1 ? `<div class="sm-wahl">${da.map(a => `<a href="#/sammlung/${a}"${a === art ? ' class="an" aria-current="page"' : ""}>${ARTEN[a][0]}</a>`).join("")}</div>` : ""}<p><b>${hab.length}</b> von ${alle.length} entdeckt</p></div>
-      ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an und löse den Namen auf. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
+      ${art === "vogel" && window.NahVogel3d ? schauLink() : ""}${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an und löse den Namen auf. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
       ${teil(art !== "pflanze" ? "Gerade unterwegs" : "Gerade zu finden", nun, umriss)}${teil("Zu einer anderen Jahreszeit", spaeter, umriss)}</div>`;
+    ziel.querySelector(".sm-schau")?.addEventListener("pointerdown", () => schauLaden().catch(() => { }), { once: true });
     maleAlle(ziel); echtes().catch(() => { });   // damit unten in der Großansicht gleich steht, was dazugehört
     ziel.querySelector(".sm").addEventListener("click", e => { const k = e.target.closest("a.sm-k"); if (!k || e.ctrlKey || e.metaKey) return; e.preventDefault(); const i = decodeURIComponent(k.hash.split("/")[3]); gross(art, i, fund(i), k); });
     /* gesehen: der Punkt im Menü geht weg, „Neu“ bleibt bis zum nächsten Besuch stehen */
     const y = lies(); let m = false; for (const i of hab) if (!y[art + ":" + i].g) { y[art + ":" + i].g = 1; m = true; } if (m) schreib(y);
-    if (id && ART[id] && fund(id)?.e) gross(art, id, fund(id));
+    if (inSchau) return; if (id && ART[id] && fund(id)?.e) gross(art, id, fund(id));
   }
 
   /* ---------- Großansicht ---------- */
