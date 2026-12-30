@@ -20,3 +20,17 @@ Im Browser, in dieser Reihenfolge: `js/saeuger3d-knochen.js` (Rechenhilfen), `lu
 ## Fachlich
 
 Der Feuersalamander setzt Larven ab, keine Eier. Larven, Laich und Molche gehören in die stille, fischfreie Bucht, nicht in die Strömung. Fotos dienten nur zum Vergleich und liegen nicht im Repo.
+
+## In die Flusslandschaft zeichnen
+- `node leicht.js` macht aus `daten/<id>.bin` leichte Netze (2.200 bis 14.000 statt 20.000 bis 113.000 Dreiecke, 59 bis 535 KB) in `grundschule/modelle/lurche/`. Es braucht das npm-Paket `meshoptimizer` (nur zum Backen).
+- `js/lurch3d-becken.js` zeichnet sie live in den WebGL-Kontext der Landschaft, unter Wasser und an Land. Gebackene Bilder gibt es keine. Aufruf und Maße stehen am Anfang der Datei.
+- `js/fluss-lurche.js` hält Arten, Plätze, Monate, Tageszeiten. `FlussLurche.waehle(monat, zeit, { plaetze, ohne, regen })` zieht eine passende Zeile.
+- Skripte in dieser Reihenfolge: `saeuger3d-knochen`, `lurch3d-knochen`, `lurch3d`, `lurch3d-frosch`, `lurch3d-leben`, `lurch3d-becken`, `fluss-lurche`.
+```js
+const B = Lurch3D.becken(gl); await B.lade(["bergmolch"]);
+const t = B.neu("bergmolch", { nass: true, platz: [.95, -.19, 0], raum: { x: [-.24, .24], z: [-.06, .06] }, blick: .3 });
+/* je Bild, nach dem Wasser */ t.schritt(sekunden); B.male([t], sicht);
+t.nach(-.2, 0); /* geht aus dem Bild, solange t.unterwegs */
+```
+- Gemessen ohne Grafikkarte: ein Tier rund 13 ms, das Wasser der Landschaft allein 104 ms (1440 × 900, doppelte Dichte).
+- Test: `node grundschule/tools/test/startseite_lurche_test.js`

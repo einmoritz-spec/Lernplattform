@@ -14,7 +14,8 @@ function leben(saat, wahl) {
   const bewege = ["blinzeln", () => { if (T > lidT && !W.lidlos) { const u = (T - lidT) / .34; H.lid = sin(PI * klemm(u, 0, 1)); H.augenein = H.lid * (W.augenein ?? .5); if (u >= 1) { lidT = T + zw(3, 9); H.lid = H.augenein = 0; } } if (T > blickT) { F.bx.z = zw(-.6, .6); blickT = T + zw(1.2, 4); } H.blick = [F.bx.w, 0]; }];
   const wahlTat = (T_, G_) => { const l = Object.entries(G_).filter(([n, g]) => T_[n] && g > 0 && n !== tat?.name || Object.keys(G_).length < 2); let k = l.reduce((a, x) => a + x[1], 0) * zz(); for (const [n, g] of l) if ((k -= g) <= 0) return n; return l[0][0]; };
   const TATEN = {}, starte = n => { if (!TATEN[n]) return; tat = Object.create(TATEN[n]); tat.name = n; tat.d = tat.dauer(); t0 = T; tat.los && tat.los(); }; let schritt, setze;
-  const ziel = () => { let best = [0, 0], bw = 1e9; for (let i = 0; i < 9; i++) { const p = [zw(...raum.x), zw(...raum.z)], l = hypot(p[0] - ort[0], p[1] - ort[1]), k = abs(wink(atan2(-(p[1] - ort[1]), p[0] - ort[0]) - dreh)) * 5 - min(l, 12); if (k < bw) { bw = k; best = p; } } return best; };
+  let fest = null; /* von außen gesetztes Ziel (nach) */
+  const ziel = () => { if (fest) return fest; let best = [0, 0], bw = 1e9; for (let i = 0; i < 9; i++) { const p = [zw(...raum.x), zw(...raum.z)], l = hypot(p[0] - ort[0], p[1] - ort[1]), k = abs(wink(atan2(-(p[1] - ort[1]), p[0] - ort[0]) - dreh)) * 5 - min(l, 12); if (k < bw) { bw = k; best = p; } } return best; };
 
   if (art.bauart === "molch") {
     const g = { takt: 1.6, schritt: 1.4, hub: .4, welle: .3, ...W.gang }, B = G.BEIN, ruhe = B.map(b => b.p[3]); let ph = 0, lauf = 0, weg = null, schwimm = 0, sph = 0, faech = 0, mitte = art.gelenke.achse[8][0]; const nass = !!wahl.wasser, SV = new Feder(0, .7), RK = new Feder(zw(-1, 1), .25);
@@ -36,8 +37,9 @@ function leben(saat, wahl) {
   }
   if (L3.mehrLeben) { const m = L3.mehrLeben({ art, G, W, H, F, wahl, zz, zw, ziel, boden, TATEN, Feder, wink, um, mischBein, z: { get T() { return T; }, get t0() { return t0; }, get tat() { return tat; }, get ort() { return ort; }, set ort(x) { ort = x; }, get dreh() { return dreh; }, set dreh(x) { dreh = x; } } }); if (m) { schritt = m.schritt; setze = m.setze; } }
   const GEW = { ...(W.gewichte || {}) }; for (const n in TATEN) if (GEW[n] === undefined) GEW[n] = 1; starte(wahl.anfang || (TATEN.schauen ? "schauen" : Object.keys(TATEN)[0]));
-  const weiter = dt => { const n = max(1, Math.ceil(dt / .012)); for (let i = 0; i < n; i++) { const e = dt / n; T += e; if (T - t0 > tat.d) starte(still ? (TATEN.ruhen ? "ruhen" : tat.name) : wahlTat(TATEN, GEW)); schritt(e); for (const k in F) F[k].los(e); } bewege[1](); H.zeit = T; setze(); return H; };
-  return { weiter, tu: starte, taten: Object.entries(TATEN).map(([n, t]) => [n, t.titel]), H, get ort() { return ort; }, get dreh() { return dreh; }, get tat() { return tat.name; }, set stillstand(x) { still = x; } };
+  const reise = ["schwimmen", "gehen", "huepfen"].find(n => TATEN[n] && (n !== "schwimmen" || wahl.wasser)); /* nach(x, z): dorthin gehen, hüpfen oder schwimmen. Danach geht es mit dem gewohnten Verhalten weiter */ const nach = (x, z) => { fest = [x, z]; if (reise) starte(reise); };
+  const weiter = dt => { const n = max(1, Math.ceil(dt / .012)); for (let i = 0; i < n; i++) { const e = dt / n; T += e; if (fest && hypot(fest[0] - ort[0], fest[1] - ort[1]) < 3) fest = null; if (T - t0 > tat.d) starte(fest && reise ? (tat.name === "huepfen" ? "sitzen" : reise) : still ? (TATEN.ruhen ? "ruhen" : tat.name) : wahlTat(TATEN, GEW)); schritt(e); for (const k in F) F[k].los(e); } bewege[1](); H.zeit = T; setze(); return H; };
+  return { weiter, nach, get unterwegs() { return !!fest; }, tu: starte, taten: Object.entries(TATEN).map(([n, t]) => [n, t.titel]), H, get ort() { return ort; }, get dreh() { return dreh; }, get tat() { return tat.name; }, set stillstand(x) { still = x; } };
 }
 L3.leben = leben;
 })();
