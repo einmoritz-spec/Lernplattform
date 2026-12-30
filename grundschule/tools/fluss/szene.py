@@ -147,8 +147,8 @@ uhr("Kräuter")
 saat(100)
 # ---------------------------------------------------------------- unter Wasser
 hf = [flut(f"hahnenfuss{i}", wasserblatt, 46, 1.15, ["#46592a", "#5c7034", "#38491f", "#6d7c40"] if not WI else ["#3d4f28", "#4b5c30"], .0016, 7) for i in range(2)]; qm = [flut(f"quellmoos{i}", wasserblatt, 30, .22, ["#26381a", "#364c22", "#475c2c"], .0045, 7, .2) for i in range(2)]
-for i, (u, Y, g) in enumerate([(.605, 2.75, .62), (.70, 3.3, .72), (.60, 4.6, .8), (.72, 5.6, .9)]): p = P1(u, Y, .0); streue(f"hf{i}", hf[i % 2], p, [min(g, 1.25) * (.8 if WI else 1)], gier=.12 * rng.normal())
-for i, (u, Y, g) in enumerate([(.52, 2.55, .9), (.645, 2.45, 1.), (.775, 2.6, 1.), (.82, 3.25, 1.1)]): p = P1(u, Y, .05); streue(f"qm{i}", qm[i % 2], p, [g], gier=.15 * rng.normal())
+for i, (u, Y, g) in enumerate([(.60, 3.35, .62), (.70, 3.85, .72), (.585, 5.2, .8), (.70, 6.2, .9)]): p = P1(u, Y, .0); streue(f"hf{i}", hf[i % 2], p, [min(g, 1.25) * (.8 if WI else 1)], gier=-1.571 + .2 * rng.normal())
+for i, (u, Y, g) in enumerate([(.52, 2.75, .9), (.645, 2.65, 1.), (.775, 2.8, 1.), (.82, 3.4, 1.1)]): p = P1(u, Y, .05); streue(f"qm{i}", qm[i % 2], p, [g], gier=-1.571 + .25 * rng.normal())
 saat(101)
 # Erlenwurzeln am rechten Ufer und der gesunkene Ast
 def wurzeln(u, Y, n, l, name):

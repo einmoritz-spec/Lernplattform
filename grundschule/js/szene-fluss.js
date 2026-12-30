@@ -2,7 +2,7 @@
    Ufer, Steine, Bett und Bäume sind als räumliche Szene gerechnet (tools/fluss, bilder/fluss): je Format und Jahreszeit ein Farbbild (oben Licht vom Himmel, darunter Licht der Sonne),
    eine Lage (Deckung, unter Wasser, Entfernung) und ein Spiegelbild.
    Damit nichts ruckelt: Das Land malt die Grafikkarte einmal (.sz-fu, steht dann still). Bewegt wird nur ein zweites Bild über der Wasserfläche. Wellen und Lichtnetz liegen fertig in einer kleinen Kachel (wellen),
-   Schaum und Tempo um die Steine in einem kleinen Bild (strom), das Bild für Bild nur noch gelesen wird.
+   Schaum, Tempo und Stromlinien um die Steine in einem kleinen Bild (strom), das Bild für Bild nur noch gelesen wird.
    Maße: SzGrund.fluss (szene-grund.js). Einhängen: szene.js ruft bilder(), dann fertig(), je Bild bild() */
 window.SzFluss = (() => {
 "use strict";
@@ -12,8 +12,8 @@ const VS = `#version 300 es
 void main(){ gl_Position=vec4(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.,0.,1.); }`;
 const FS = `#version 300 es
 precision highp float; precision highp int; out vec4 aus;
-uniform sampler2D farbe,lage,spiegel,wellen,strom; uniform vec2 R,Bild,Los,Ecke; uniform int art; uniform float q,mass,f,yh,wl,auge,T,tief,nacht,winter,sonneAn,held,ende,trueb,feld;
-uniform vec3 himmelL,sonneL,oben,mitte,hor,schein,wasser,grund; uniform vec4 steine[16]; uniform vec2 sonneXY;
+uniform sampler2D farbe,lage,spiegel,wellen,strom; uniform vec2 R,Bild,Los,Ecke; uniform int art; uniform float q,mass,f,yh,wl,auge,T,tief,nacht,winter,sonneAn,held,ende,trueb;
+uniform vec3 himmelL,sonneL,oben,mitte,hor,schein,wasser,grund; uniform vec2 sonneXY;
 float hs(vec2 p){ uvec2 u=uvec2(ivec2(p)+ivec2(32768)); u=u*uvec2(1597334673u,3812015801u); uint n=(u.x^u.y)*1597334673u; return float(n>>8)*(1./16777216.); }
 float n2(vec2 p){ vec2 i=floor(p),g=p-i; g=g*g*g*(g*(g*6.-15.)+10.); return mix(mix(hs(i),hs(i+vec2(1,0)),g.x),mix(hs(i+vec2(0,1)),hs(i+vec2(1,1)),g.x),g.y); }
 float fb(vec2 p){ return .53*n2(p)+.27*n2(p*2.03+7.3)+.14*n2(p*4.1+3.1)+.06*n2(p*8.3+1.7); }
@@ -24,16 +24,16 @@ vec3 bildF(vec2 p){ vec2 u=clamp(uvB(p),vec2(.001),vec2(.999)); float l=max(0.,l
 vec3 lageB(vec2 p){ return texture(lage,clamp(uvB(p),vec2(.002),vec2(.998))).rgb; }
 float weit(float b){ return pow(130.,b); }
 vec3 himmel(float e){ return e<.3?mix(hor,mitte,smoothstep(0.,.3,e)):mix(mitte,oben,smoothstep(.3,1.,e)); }
-/* Strömung: nach rechts und auf uns zu, um die Steine herum schneller, hinter ihnen ruhig */
-/* Wellen: zwei Züge derselben Kachel, verschieden schnell. Die Mipmaps glätten die Ferne von selbst */
-vec2 neigung(vec2 o,float t){ return (texture(wellen,vec2(o.x*.42-t*.105,o.y*.62+t*.03)).rg-.5)*1.25+(texture(wellen,vec2(o.x*1.05-t*.36,o.y*1.7-t*.05)+.37).rg-.5)*.85; }
+/* Strömung: aus dem Tal auf uns zu. o ist (quer, Entfernung): quer folgt den Ufern und weicht den Steinen aus (strom), deshalb zieht alles auf gebogenen Bahnen.
+   Wellen: zwei Züge derselben Kachel, verschieden schnell. Die Mipmaps glätten die Ferne von selbst */
+vec2 neigung(vec2 o,float t){ return (texture(wellen,vec2(o.x*.42,o.y*.62+t*.33)).rg-.5)*1.25+(texture(wellen,vec2(o.x*1.05,o.y*1.7+t*.80)+.37).rg-.5)*.85; }
 /* Lichtnetz am Grund */
-float netz(vec2 p,float t){ return min(texture(wellen,p*.55+vec2(-t*.045,t*.018)).b,texture(wellen,p*.47+vec2(-t*.02,-t*.027)+.41).b)*2.1; }
+float netz(vec2 p,float t){ return min(texture(wellen,p*.55+vec2(-t*.012,t*.055)).b,texture(wellen,p*.47+vec2(t*.017,t*.022)+.41).b)*2.1; }
 void main(){
   vec2 pc=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/q+Ecke; vec2 p=(pc-Los)/mass; float t=T;
   vec3 L=lageB(p); if(art==1&&L.g<.004){ aus=vec4(0.); return; } float D=weit(L.b); vec3 c; float a=L.r;
   /* Wasserlinie an der Scheibe schwappt ganz leicht */
-  float lin0=wl+(sin(p.x*.021+t*.9)*.9+sin(p.x*.047-t*1.35)*.6+(n2(vec2(p.x*.03-t*.6,t*.25))-.5)*3.2);
+  float lin0=wl+(sin(p.x*.021)*sin(t*.9)*.9+sin(p.x*.047+1.)*sin(t*1.35)*.6+(n2(vec2(p.x*.03,t*.55))-.5)*3.4);
   vec2 blick=vec2((p.x-Bild.x*.5)/f,(p.y-yh)/f);   // je Meter Entfernung: seitlich, nach unten
   vec3 land=vec3(0.); if(art==0){ land=bildF(p); float dunst=1.-exp(-max(D-9.,0.)*.0105); land=mix(land,mix(lin(hor),lin(mitte),.55)*.96,dunst*(1.-L.g)*.66); }
   float u=L.g; vec3 nassF=vec3(0.); 
@@ -42,7 +42,7 @@ void main(){
     if(p.y<lin0){
       /* Oberfläche von oben gesehen */
       float Yo=min(auge/max(blick.y,.0004),90.); vec2 o=vec2(blick.x*Yo,Yo); float fern=smoothstep(4.,22.,Yo), fs=Yo*Yo/(f*auge*mass*q);
-      vec2 sr=texture(strom,uvB(p)).rg; float sch=sr.r*1.6, schnell=.55+sr.g*2.; vec2 n=neigung(o,t)*.42*(schnell+.2)*mix(1.,.6,fern);
+      vec3 sr=texture(strom,vec2(p.x/Bild.x,(p.y-yh)/(wl-yh))).rgb; vec2 of=vec2(sr.b,Yo); float sch=sr.r*1.6, schnell=.55+sr.g*2.; vec2 n=neigung(of,t)*.42*(schnell+.2)*mix(1.,.6,fern);
       /* Brechung: der Grund verschiebt sich mit den Wellen */
       float weg=max(D-Yo,.02); vec2 vp=p+vec2(n.x*1.3,n.y*.55)*min(weg,1.2)*f/D*.55; vec3 L2=lageB(vp); if(L2.g<.6||vp.y<yh+1.){ vp=p; L2=L; } float D2=weit(L2.b), weg2=max(D2-Yo,.02)*.55; float Yg=min((auge+.22)/max(blick.y,.0004),60.); vec2 g2=vec2(blick.x*Yg,Yg)+n*.3;
       vec3 bett=bildF(vp); bett*=1.+sonneL*1.15*(netz(g2,t)-.35)*exp(-weg2*.5)*(1.-fern); vec3 zehr=exp(-weg2*vec3(1.05,.52,.62)*trueb); vec3 innen=bett*zehr+tief3*(1.-zehr);
@@ -51,9 +51,9 @@ void main(){
       vec2 sp=vec2(p.x+n.x*f*.32,Bild.y-p.y-n.y*f*.42-abs(n.y)*f*.12); sp.y=min(sp.y,Bild.y-yh-1.); vec4 r=vec4(0.); float sg=5.+16.*smoothstep(0.,.12,fs)+9.*schnell, gw=0.; for(int i=-2;i<=2;i++){ float k=float(i)*.9, g=exp(-k*k*.5); vec4 z=textureLod(spiegel,clamp(uvB(vec2(sp.x+k*.7,min(sp.y+k*sg,Bild.y-p.y-1.))),vec2(.002),vec2(.998)),1.8); r+=vec4(z.rgb*z.a,z.a)*g; gw+=g; } r/=gw; r.rgb/=max(r.a,.001); vec3 him=lin(himmel(clamp((Bild.y-yh-sp.y)/f*1.5+.03,0.,1.)));
       vec3 rf=mix(him,lin(r.rgb)*(himmelL*.62+sonneL*.52),r.a); c=mix(innen,rf,F0);
       /* Glitzern der Sonne */
-      vec2 gw2=texture(wellen,vec2(o.x*1.9-t*.42,o.y*2.6+t*.06)).rg-.5; float dx=(p.x-sonneXY.x)/f*(3.2-1.4*tief)+gw2.x*.9, gl=exp(-dx*dx*3.)*(smoothstep(.10,.30,gw2.y+n.y*1.5)*.9+.05); c+=lin(schein)*gl*sonneAn*(.75+1.8*tief);
+      vec2 gw2=texture(wellen,vec2(of.x*1.9,of.y*2.6+t*1.15)).rg-.5; float dx=(p.x-sonneXY.x)/f*(3.2-1.4*tief)+gw2.x*.9, gl=exp(-dx*dx*3.)*(smoothstep(.10,.30,gw2.y+n.y*1.5)*.9+.05); c+=lin(schein)*gl*sonneAn*(.75+1.8*tief);
       /* Schaum */
-      float ko=texture(wellen,vec2(o.x*.55-t*.13,o.y*.8)).a*.55+texture(wellen,vec2(o.x*2.3-t*.3,o.y*2.9)).a*.45; sch=clamp(sch,0.,1.3)*smoothstep(.40,.70,ko+sch*.16); c=mix(c,(himmelL*.85+sonneL*.55)*vec3(.93,.96,.98),clamp(sch,0.,1.)*.82);
+      float ko=texture(wellen,vec2(of.x*.8,of.y*.5+t*.25)).a*.55+texture(wellen,vec2(of.x*2.6,of.y*1.7+t*.85)).a*.45; sch=clamp(sch,0.,1.3)*smoothstep(.40,.70,ko+sch*.16); c=mix(c,(himmelL*.85+sonneL*.55)*vec3(.93,.96,.98),clamp(sch,0.,1.)*.82);
       /* feiner nasser Saum am Ufer */
     } else {
       /* unter Wasser: durch die Scheibe */
@@ -61,10 +61,11 @@ void main(){
       vec3 bett=bildF(vp); float ne=netz(g2,t); bett*=.92+(himmelL*.10+sonneL*1.15)*(ne-.30)*exp(-td*1.1)*exp(-weg*.12); vec3 zehr=exp(-weg*vec3(.50,.245,.29)*trueb); 
       vec3 innen=tief3*(1.35-.45*smoothstep(0.,.5,h)); c=bett*zehr*1.06+innen*(1.-zehr);
       /* Lichtstreifen von oben, Schwebteilchen */
-      float st=n2(vec2((p.x+ty*.45)*.014-t*.05,t*.12))*.6+n2(vec2((p.x+ty*.45)*.037+t*.03,3.+t*.1))*.4; c+=sonneL*lin(wasser)*smoothstep(.42,.85,st)*exp(-h*3.2)*.5;
-      for(int i=0;i<2;i++){ float k=float(i); vec2 z=vec2(p.x*(.030+.018*k)-t*(.55+.4*k),p.y*(.034+.02*k)+sin(t*.3+k)*.4); vec2 ze=floor(z); float w=hs(ze+k*37.); vec2 m=z-ze-vec2(.2+.6*w,.2+.6*hs(ze+91.)); float r=length(m)/(.030+.018*k); c+=licht*.16*step(.80,w)*exp(-r*r*2.); }
+      float st=n2(vec2((p.x+ty*.45)*.014,t*.14))*.6+n2(vec2((p.x+ty*.45)*.037,3.+t*.12))*.4; c+=sonneL*lin(wasser)*smoothstep(.42,.85,st)*exp(-h*3.2)*.5;
+      /* Schwebteilchen treiben auf uns zu: Sie rücken vom Fluchtpunkt nach außen und werden größer */
+      for(int i=0;i<2;i++){ float ph=t*.16+float(i)*.5, zy=floor(ph), k=ph-zy, gr=.55/(1.-.72*k); vec2 z=(p-vec2(Bild.x*.5,wl-14.))/gr*.024+zy*7.3+float(i)*31.; vec2 ze=floor(z); float w=hs(ze+17.); vec2 m=z-ze-vec2(.2+.6*w,.2+.6*hs(ze+91.)); float r=length(m)/.024*gr; c+=licht*.17*step(.80,w)*sin(3.14159*k)*exp(-r*r*1.6/(gr+.5)); }
       /* Unterseite der Oberfläche und heller Saum genau an der Linie */
-      float band=exp(-ty*.16); c=mix(c,tief3*1.5+lin(hor)*.10,band*.42); float sil=exp(-pow((ty-3.2-sin(p.x*.03+t)*1.2)*.55,2.)); c+=(himmelL*.20+sonneL*.10)*sil*.55; 
+      float band=exp(-ty*.16); c=mix(c,tief3*1.5+lin(hor)*.10,band*.42); float sil=exp(-pow((ty-3.2-sin(p.x*.03)*sin(t)*1.2)*.55,2.)); c+=(himmelL*.20+sonneL*.10)*sil*.55; 
     }
     { float k=exp(-pow((p.y-lin0)*.95,2.)); c=mix(c,(himmelL*.62+sonneL*.25)*vec3(.80,.92,.93),k*.55); }
     nassF=c;
@@ -77,12 +78,20 @@ void main(){
   aus=vec4(clamp(c,0.,1.)*a,a);
 }`;
 
-/* einmal je Maß: Schaum (r) und Tempo (g) um die Steine */
-const FV = `#version 300 es
-precision highp float; out vec4 aus; uniform vec2 Bild,G; uniform float f,yh,auge; uniform vec4 steine[16];
-void main(){ vec2 p=vec2(gl_FragCoord.x,gl_FragCoord.y)/G*Bild; float Yo=min(auge/max((p.y-yh)/f,.0004),90.); vec2 o=vec2((p.x-Bild.x*.5)/f*Yo,Yo); float sch=0.,schnell=0.;
-  for(int i=0;i<16;i++){ vec4 s=steine[i]; if(s.z<=0.) continue; vec2 d=(o-s.xy)/s.z; float r=length(d*vec2(1.,1.25)); float vor=exp(-pow((r-1.05)*5.5,2.))*smoothstep(.5,-.9,d.x); float lauf=smoothstep(.4,1.2,d.x)*exp(-d.x*.42)*exp(-pow((abs(d.y)-.85-.10*d.x)*2.6,2.)); float hinten=smoothstep(.2,.9,d.x)*exp(-d.x*.75)*exp(-d.y*d.y*1.6); sch+=s.w*(vor*.95+lauf*.85+hinten*.35); schnell+=s.w*(lauf*1.3+vor*.6); }
-  aus=vec4(clamp(sch/1.6,0.,1.),clamp(schnell*.5,0.,1.),0.,1.); }`;
+/* einmal je Maß, für die Wasserfläche vom Horizont bis zur Scheibe: Schaum (r), Tempo (g) und die Bahn quer zur Strömung (b). Gleiche Bahn heißt gleiche Stromlinie: Sie folgt den Ufern L und R und weicht den Steinen aus */
+function stromBild(K) {
+  const B = 480, H = 240, a = new Float32Array(B * H * 4), stein = K.steine.filter(s => s[3] > 0).map(([u, Y, g, s]) => [(u - .5) * K.W / K.f * Y, Y, g * .5, s]), auf = (T, Y) => { let i = 1; while (i < T.length - 1 && T[i][0] < Y) i++; const [y0, u0] = T[i - 1], [y1, u1] = T[i], k = klemm((Y - y0) / (y1 - y0)); return u0 + (u1 - u0) * k * k * (3 - 2 * k); };
+  const ex = Math.exp, st = (a, b, x) => { const k = klemm((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+  for (let j = 0; j < H; j++) { const Y = Math.min(K.auge * K.f / ((j + .5) / H * (K.wl - K.yh)), 90), n = Math.max(1, 5.5 / Y) ** .85 /* vorn geradeaus auf uns zu */, l = .5 + (auf(K.L, Math.max(Y, 5.5)) - .5) * n, r = .5 + (auf(K.R, Math.max(Y, 5.5)) - .5) * n, eng = 5 / Math.max(.8, (r - l) * K.W / K.f * Y);
+    for (let i = 0; i < B; i++) { const u = (i + .5) / B, x = (u - .5) * K.W / K.f * Y; let bahn = ((u - l) / (r - l) - .5) * 5, sch = 0, tempo = 0;
+      for (const [sx, sy, g, w] of stein) { const q = (x - sx) / g, v = (sy - Y) / g /* flussab, zu uns hin */, rr = q * q + v * v; if (rr > 160) continue; const d = Math.hypot(q, v * 1.15);
+        bahn -= q * g * eng * .8 / Math.max(rr, 1);
+        const vor = ex(-(((d - 1.05) * 5.5) ** 2)) * (1 - st(-.9, .5, v)), lauf = st(.2, 1, v) * ex(-v * .30) * ex(-(((Math.abs(q) - .85 - .10 * v) * 2.6) ** 2)), hinten = st(.2, .9, v) * ex(-v * .6) * ex(-q * q * 1.6); sch += w * (vor * .95 + lauf * .85 + hinten * .4); tempo += w * (lauf * 1.3 + vor * .6); }
+      a.set([Math.min(1, sch / 1.6), Math.min(1, tempo * .5), bahn, 1], (j * B + i) * 4); } }
+  return zahlen(B, H, a);
+}
+/* Zahlen als Textur */
+function zahlen(b, h, a) { const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, b, h, 0, gl.RGBA, gl.FLOAT, a); for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); return t; }
 /* Lage auspacken: Deckung, unter Wasser, Entfernung in eine Textur, dann reicht je Bildpunkt ein Griff */
 const FL = `#version 300 es
 precision highp float; out vec4 aus; uniform sampler2D roh; uniform vec2 G;
@@ -141,10 +150,9 @@ function fertig(st) {
   const hi = document.getElementById("szHimmel"); if (!el.isConnected || !wa.isConnected) { const la = hi.querySelector(".sz-la"); hi.insertBefore(el, la); hi.insertBefore(wa, la); } el.style.width = st.breit + "px"; el.style.height = st.hoch + "px";
   const P = st.fluss, K = P.K, h = st.h, { himmelL, sonneL } = lichter(st), c = v => v.map(x => klemm(x / 255)), W = { fruehling: [104, 134, 112], sommer: [92, 126, 98], herbst: [118, 120, 82], winter: [98, 128, 134] }[st.jahr];
   gl.useProgram(pr); textur("farbe", 0, b.farbe); textur("lage", 1, b.lage); textur("spiegel", 2, b.spiegel);
-  const S = K.steine.flatMap(([u, Y, g, s]) => [(u - .5) * K.W / K.f * Y, Y, g * .5, s]); while (S.length < 64) S.push(0, 0, 0, 0);
   werte = { Bild: [K.W, K.H], Los: [P.x0, P.y0], mass: P.k, f: K.f, yh: K.yh, wl: K.wl, auge: K.auge, tief: h.tief, nacht: h.nacht, winter: +(st.jahr === "winter"), sonneAn: !st.zeit ? 0 : st.g.sonne ? klemm((h.H + 1) / 4) : h.nacht * st.mondhell * .3, held: st.held ? st.held + P.aus[0] : 0, ende: st.held ? st.hoch - 6 : 1, trueb: { fruehling: 1.1, sommer: .95, herbst: 1.05, winter: .85 }[st.jahr],
-    himmelL, sonneL, oben: c(h.farben[0]), mitte: c(h.farben[1]), hor: c(h.farben[2]), schein: st.zeit && !st.g.sonne ? [.80, .87, 1] : c(h.schein), wasser: c(W), grund: c(st.grund), steine: S, sonneXY: [(st.g.x - P.x0) / P.k, 0] };
-  { const k = K.id || F.format(st).id; if (strom?.k !== k) { if (strom) gl.deleteTexture(strom.t); strom = { k, t: vorab(FV, 800, Math.round(800 * K.H / K.W), false, { G: [800, Math.round(800 * K.H / K.W)], Bild: werte.Bild, f: K.f, yh: K.yh, auge: K.auge, steine: S }) }; } } lege("wellen", 3, weltT); lege("strom", 4, strom.t);
+    himmelL, sonneL, oben: c(h.farben[0]), mitte: c(h.farben[1]), hor: c(h.farben[2]), schein: st.zeit && !st.g.sonne ? [.80, .87, 1] : c(h.schein), wasser: c(W), grund: c(st.grund), sonneXY: [(st.g.x - P.x0) / P.k, 0] };
+  { const k = K.id || F.format(st).id; if (strom?.k !== k) { if (strom) gl.deleteTexture(strom.t); strom = { k, t: stromBild(K) }; } } lege("wellen", 3, weltT); lege("strom", 4, strom.t);
   /* Land: einmal in voller Schärfe malen und auf die ruhige Leinwand übertragen */
   const d = Math.min(2, devicePixelRatio || 1); bb = st.breit; bh = st.hoch; el.width = Math.round(bb * d); el.height = Math.round(bh * d); wa.width = el.width; wa.height = el.height; werte.Ecke = [0, 0]; alle(d, 0); setze("T", 33.5); gl.drawArrays(gl.TRIANGLES, 0, 3); el.getContext("2d").drawImage(wa, 0, 0);
   /* Wasser: nur der Streifen vom Horizont bis unten */

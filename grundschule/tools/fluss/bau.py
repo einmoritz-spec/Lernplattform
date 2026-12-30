@@ -223,7 +223,7 @@ def grossblatt(name, mat, n, h, d, c, bl=None):
     return S.netz(name, mat, szene=False)
 
 def flut(name, mat, n, L, c, breit=.004, fein=5, wedel=.10):
-    """flutender Schopf (Wasserhahnenfuß, Quellmoos): Stränge treiben mit der Strömung nach +x"""
+    """flutender Schopf (Wasserhahnenfuß, Quellmoos): Stränge zeigen nach +x, szene.py dreht sie mit der Strömung nach vorn"""
     S = Sammler()
     for i in range(n):
         l = L * (.55 + .55 * rng.random()); k = 26; t = np.linspace(0, 1, k); p, q = rng.random(2) * TAU; heb = .05 + .13 * rng.random(); y = rng.normal(0, L * .05) + np.sin(t * 5 + p) * wedel * L * t + rng.normal(0, .08) * l * t; z = heb * L * np.sin(np.minimum(t * 2.4, 1.4)) * (1 - .35 * t) + np.sin(t * 7 + q) * L * .025 * t
