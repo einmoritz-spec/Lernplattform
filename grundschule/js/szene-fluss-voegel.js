@@ -7,7 +7,7 @@ const { klemm } = Szene, O = () => window.SzFlussOrte, zw = (r, a, b) => a + (b 
 /* Kanalort → Platzarten aus den Daten (fl). Rohrammer und Sumpfrohrsänger sitzen auf dem Ast zwischen den Halmen */
 const FACH = { z: /stein/, p: /ansitz|wurzel|schilf/, q: /weide/, b: /kies/, u: /flach/, w: /schwimm/, l: /luft/ };
 /* Ob eine Art zu einem Kanalort passt. t: auf den Kacheln der Seite singen dieselben, die sonst in den Büschen sitzen */
-const hier = (id, ort, fl, f) => !!fl && (ort === "t" ? /weide/.test(fl) && !!f.s0 && id !== "waldkauz" : ort === "u" ? /reiher|storch/.test(id) : ort === "p" && id === "wasserralle" ? false : !!FACH[ort]?.test(fl)) && (ort === "w" ? !!f.w0 : ort === "l" ? !!f.f0 : !!f.s0);
+const hier = (id, ort, fl, f) => !!fl && (ort === "t" ? /weide/.test(fl) && !!f.s0 && id !== "waldkauz" : ort === "u" ? /reiher|storch/.test(id) : ort === "p" && id === "wasserralle" || ort === "b" && id === "wasseramsel" ? false : !!FACH[ort]?.test(fl)) && (ort === "w" ? !!f.w0 : ort === "l" ? !!f.f0 : !!f.s0);
 
 /* ---------- Maß und Wasser ---------- */
 let grund = 0;   // Höhe des Bodens in Metern, solange ein Weg über Kies geplant wird
@@ -28,13 +28,15 @@ function plaetze(st, ort) {
 }
 
 /* ---------- Auftritte ---------- */
-/* Welcher Kanal am Fluss was tut */
+/* Welcher Kanal am Fluss was tut. Eisvogel und Wasseramsel (lieb) kommen öfter, sie gehören zum Fluss wie sonst niemand */
 const KANAL = {
   w1: "w", w2: null, w3: null, w4: null, w5: null, p: "p", u: "u", b: "b", b2: "b", v: "z", z: "z", q: "q", s1: "t", s3: "q", s4: "z", s5: "t", l: "l", l2: "l", l3: "l"
 };
+/* Schwimmer und Kiesbank nicht in jedem Zeitfenster, sonst bleibt am Handy kein Platz für Eisvogel und Wasseramsel */
+const OFT = { w1: [.7, .5], b: [.55, .3] };
 function besuch(W, st, r, ms, k, n) {
-  const o = KANAL[k.n]; if (!o || !O()?.sitze) return null; if (o === "l") return W.luft(r, ms, k, n); if (o === "t") return st.held && k.n !== "s1" ? null : W.singvogel(r, ms, k);
-  const id = W.waehle(r, ms, o, { w: 5, p: 4, z: 5, q: 6, b: 4, f: 4, u: 3 }[o]); if (!id) return null;
+  const o = KANAL[k.n]; if (!o || !O()?.sitze || r() > (OFT[k.n]?.[st.handy ? 1 : 0] ?? 1)) return null; if (o === "l") return W.luft(r, ms, k, n); if (o === "t") return st.held && k.n !== "s1" ? null : W.singvogel(r, ms, k);
+  const lieb = { p: "eisvogel", z: "wasseramsel" }[o], id = lieb && r() < .4 && W.phase(ms) < 4 && W.da(lieb) && W.gern(lieb, ms, o) ? lieb : W.waehle(r, ms, o, { w: 5, p: 4, z: 5, q: 6, b: 4, f: 4, u: 3 }[o]); if (!id) return null;
   if (o === "w") return W.wasser(r, id, ms, k.d - 40, k); if (o === "u") return reiher(W, st, r, id, ms, k.d); if (o === "b" || o === "f") return waten(W, st, r, id, ms, k.d, o === "f"); amGrund = id === "wasseramsel" && !!W.meta("wasseramsel-nah")?.f.u0 && r() < .6; try { return W.sitzbesuch(r, id, o, ms, k.d, k); } finally { amGrund = false; }
 }
 /* Wer am Wasser entlangläuft: auf der Kiesbank links hinten oder vorn durchs flache Wasser der Bucht */
