@@ -34,22 +34,27 @@ const PLATZ = {
   wald: [[.05, .30, "wald hoch"], [.115, .55, "wald farn"], [.185, .25, "farn hoch"], [.225, .72, "klein pilz"], [.30, .5, "klein wald"], [.47, .62, "klein pilz"], [.55, .4, "klein pilz"], [.635, .62, "pilz klein"], [.665, .22, "farn hoch"], [.76, .72, "wald pilz"], [.86, .76, "klein wald"], [.975, .30, "busch"], [.915, .5, "farn wald"],
     [.30, -.62, "hoch farn"], [.17, -.5, "wald"], [.52, -.66, "hoch"], [.58, -.38, "klein wald"], [.08, -.7, "busch"], [.90, -.5, "hoch busch"], [.40, -.3, "wald pilz"], [.78, -.45, "farn wald"]],
   waldHandy: [[.08, .3, "wald farn hoch"], [.22, .5, "klein pilz"], [.36, .45, "klein wald"], [.60, .45, "pilz klein"], [.95, .34, "busch hoch farn"], [.26, -.6, "wald hoch"], [.62, -.5, "farn wald"], [.82, -.7, "hoch busch"]],
+  /* Berge: nass liegt am Ufer des Bergsees (Lage = Winkel um den See, 0..1), fels am Fuß des nächsten Steins, der Rest auf der Matte */
+  alpen: [[.05, .35, "hoch"], [.13, .55, "matte"], [.21, .4, "zwerg matte"], [.29, .6, "matte"], [.38, .45, "matte schnee"], [.46, .65, "matte"], [.54, .4, "schnee matte"], [.62, .6, "matte"], [.71, .5, "zwerg"], [.79, .35, "matte hoch"], [.88, .55, "matte"], [.95, .4, "hoch zwerg"],
+    [.18, -.62, "matte"], [.31, -.72, "matte zwerg"], [.44, -.66, "matte schnee"], [.57, -.58, "matte"], [.66, -.70, "zwerg matte"], [.08, -.5, "zwerg"], [.92, -.62, "matte"], [.60, -.30, "schnee"], [.08, -1, "nass"], [.30, -1, "nass"], [.42, -1, "nass"], [.12, -1, "fels"], [.30, -1, "fels"], [.62, -1, "fels"], [.78, -1, "fels"], [.90, -1, "fels"]],
+  alpenHandy: [[.62, -.20, "matte"], [.78, -.26, "matte zwerg"], [.90, -.16, "zwerg hoch"], [.50, -.30, "matte schnee"], [.10, -.28, "matte hoch"], [.04, -1, "nass"], [.36, -1, "nass"], [.20, -1, "fels"], [.55, -1, "fels"], [.80, -1, "fels"]],
   duene: [[.022, .30, "salz"], [.055, .62, "salz"], [.095, .38, "salz"], [.135, .62, "salz"], [.175, .5, "watt salz"], [.20, .5, "watt"], [.972, .30, "busch"], [.90, .62, "busch"], [.945, .78, "duene"], [.845, .66, "duene"], [.80, .62, "duene hoch"], [.755, .5, "duene"], [.70, .45, "fuss duene"], [.665, .5, "fuss"]],
   dueneHandy: [[.045, .3, "salz"], [.13, .4, "salz watt"], [.95, .30, "busch"], [.86, .34, "duene hoch"], [.76, .3, "duene fuss"]],
 };
 const WALDORTE = ["wald", "farn", "pilz", "klein", "hoch", "busch"];
 const SOLO = { rohrkolben: "schilf", hundsrose: "busch", sanddorn: "busch", kartoffelrose: "busch" }, plaene = {};
 function plan(lage, j) {
-  const k = lage + j; if (plaene[k]) return plaene[k]; const P = PLATZ[lage], frei = P.map(() => -1e9), alles = [], fehlt = {}; let raus = [];
+  const k = lage + j, alpin = lage.startsWith("alpen"); if (plaene[k]) return plaene[k]; const P = PLATZ[lage], frei = P.map(() => -1e9), alles = [], fehlt = {}; let raus = [];
   for (let y = 2025; y <= j; y++) {
     const auf = [], w = wuerfel(y * 131 + lage.length * 17); raus = [];
     for (const [id, a] of Object.entries(ART)) {
-      const wald = lage.startsWith("wald"); if (wald ? !(a.wo === "wald" || a.wald) : a.wo === "wald") continue;
-      const kueste = a.wo === "strand"; if (lage.startsWith("duene") ? !kueste && !a.duene : kueste) continue; const v = tag(y, a.t[0]), b = tag(a.t[1] < a.t[0] ? y + 1 : y, a.t[1]), D = a.dauer || b - v, mal = a.dauer ? klemm(Math.round((b - v) / D * (lage.startsWith("wiese") || wald ? 1.1 : .75)), 1, 5) : 1;
-      for (let m = 0; m < mal; m++) { const q = w(), z = w(), s = Math.floor(w() * 60), n = w(); if (!a.oft && !fehlt[id] && q > (lage.startsWith("wiese") || wald ? .8 : .6)) continue; const rest = Math.max(0, b - v - D), s0 = v + rest * (mal > 1 ? (m + z * .8) / mal : z * .7); auf.push({ id, a, von: s0, bis: s0 + D, sorte: s, saat: y * 1000 + auf.length * 7 + 3, w: n, vorrang: (fehlt[id] || 0) * 30 + (a.oft && !SOLO[id] ? 20 : 0) }); }
+      const wald = lage.startsWith("wald"); if (wald ? !(a.wo === "wald" || a.wald) : a.wo === "wald" && !lage.startsWith("alpen")) continue;
+      const alp = lage.startsWith("alpen"); if (alp ? a.wo !== "alpen" && !a.alpen : a.wo === "alpen") continue;
+      const kueste = a.wo === "strand"; if (alp); else if (lage.startsWith("duene") ? !kueste && !a.duene : kueste) continue; const v = tag(y, a.t[0]), b = tag(a.t[1] < a.t[0] ? y + 1 : y, a.t[1]), D = a.dauer || b - v, mal = a.dauer ? klemm(Math.round((b - v) / D * (/^(wiese|alpen)/.test(lage) || wald ? 1.1 : .75)), 1, 5) : 1;
+      for (let m = 0; m < mal; m++) { const q = w(), z = w(), s = Math.floor(w() * 60), n = w(); if (!a.oft && !fehlt[id] && q > (/^(wiese|alpen)/.test(lage) || wald ? .8 : .6)) continue; const rest = Math.max(0, b - v - D), s0 = v + rest * (mal > 1 ? (m + z * .8) / mal : z * .7); auf.push({ id, a, von: s0, bis: s0 + D, sorte: s, saat: y * 1000 + auf.length * 7 + 3, w: n, vorrang: (fehlt[id] || 0) * 30 + (a.oft && !SOLO[id] ? 20 : 0) }); }
     }
     auf.sort((a, b) => a.von - a.a.vor - a.vorrang - (b.von - b.a.vor - b.vorrang)); const letzte = {};
-    for (const t of auf) { const wunsch = SOLO[t.id] || t.a.ort || "wiese", ort = !lage.startsWith("wald") ? wunsch : t.a.pilz ? "pilz" : WALDORTE.includes(wunsch) ? wunsch : "wald", an = t.von - t.a.vor - 2, such = o => P.map((p, i) => i).filter(i => frei[i] < an && p2(P[i]).includes(o) && !(p2(P[i]).includes("klein") && t.a.h > 50)); let ok = such(ort); if (!ok.length && (ort === "wald" || ort === "nass")) ok = such("wiese"); if (!ok.length && lage.startsWith("wald") && ort !== "pilz" && ort !== "busch") ok = such("wald"); if (!ok.length) continue; const i = ok[Math.floor(t.w * ok.length)]; if (letzte[t.id] > an && !t.a.oft) continue; letzte[t.id] = t.bis; frei[i] = t.bis + t.a.nach + 3; t.platz = i; raus.push(t); }
+    for (const t of auf) { const wunsch = SOLO[t.id] || t.a.ort || "wiese", ort = !lage.startsWith("wald") ? wunsch : t.a.pilz ? "pilz" : WALDORTE.includes(wunsch) ? wunsch : "wald", an = t.von - t.a.vor - 2, such = o => P.map((p, i) => i).filter(i => frei[i] < an && p2(P[i]).includes(o) && !(p2(P[i]).includes("klein") && t.a.h > 50)); let ok = such(ort); if (!ok.length && (ort === "wald" || ort === "nass")) ok = such("wiese"); if (!ok.length && alpin) ok = such("matte"); if (!ok.length && lage.startsWith("wald") && ort !== "pilz" && ort !== "busch") ok = such("wald"); if (!ok.length) continue; const i = ok[Math.floor(t.w * ok.length)]; if (letzte[t.id] > an && !t.a.oft) continue; letzte[t.id] = t.bis; frei[i] = t.bis + t.a.nach + 3; t.platz = i; raus.push(t); }
     /* Wer dieses Jahr keinen Platz fand, ist nächstes Jahr zuerst dran */
     for (const id of Object.keys(ART)) fehlt[id] = raus.some(t => t.id === id) ? 0 : (fehlt[id] || 0) + 1; alles.push(...raus);
   }
@@ -71,14 +76,15 @@ function offen(a, st) {
 let el, cx, wuchs = [], st = null, samen = [], key = "", weht = 0, zeiger = null, neuVon = null;
 const GRUND = { fruehling: "#8fae67", sommer: "#7a9c58", herbst: "#a59458", winter: "#eef3f9" }, GRAS = { fruehling: "#7f9c55", sommer: "#728f4e", herbst: "#a88f4c", winter: "#b9b3a5" };
 const PX = h => 6.1 * Math.sqrt(h), FUSS = h => 5 + PX(h) * .11;
-const lageVon = s => s.wald ? (s.handy ? "waldHandy" : "wald") : s.meer ? (s.held ? "dueneHandy" : "duene") : (s.wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : "");
+const lageVon = s => s.alpen ? (s.held ? "alpenHandy" : "alpen") : s.wald ? (s.handy ? "waldHandy" : "wald") : s.meer ? (s.held ? "dueneHandy" : "duene") : (s.wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : "");
 function setzen(s) {
-  const wiese = s.wiese || !!s.wald, lage = lageVon(s), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
+  const wiese = !!s.trocken, lage = lageVon(s), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
   for (const t of plan(lage, s.d.getFullYear() + (s.d.getMonth() > 9 ? 0 : 0))) {
     if (d < t.von - t.a.vor || d > t.bis + t.a.nach) continue; const [u, tf] = PLATZ[lage][t.platz], w = wuerfel(t.saat), n0 = t.a.m[0] + w() * (t.a.m[1] - t.a.m[0]), n = Math.max(1, Math.round(n0 * (s.handy ? .62 : 1))), weit = tf < 0, D = t.bis - t.von;
     /* Ort: vorn auf dem Boden (Hang), hinten auf der Wiese mit Fernwirkung, am Feldweg entlang */
     const vorn = x => { const o = s.boden(x); return s.held ? Math.min(H, s.wl + (wiese ? 76 : 48)) : H; }; let y0, x0, g0;
-    if (weit) { y0 = s.wl + (H - s.wl) * -tf; g0 = .2 + .72 * -tf; const b = s.weg?.(y0); x0 = Math.abs(u) === 1 && b ? b.x + u * (b.b * .5 + 14 * S * g0) : u * B; } else { x0 = u * B; const o = s.boden(x0); y0 = o + (vorn(x0) - o) * tf; g0 = .82 + .3 * tf; }
+    if (weit) { y0 = s.wl + (H - s.wl) * -tf; g0 = .2 + .72 * -tf; const b = s.weg?.(y0); x0 = Math.abs(u) === 1 && b ? b.x + u * (b.b * .5 + 14 * S * g0) : u * B;
+      if (s.alpen) { const wo = p2(PLATZ[lage][t.platz])[0], T = s.teich, F = wo === "fels" && s.felsfuss.reduce((p, q) => !p || Math.abs(q.x - u * B) < Math.abs(p.x - u * B) ? q : p, null); if (wo === "nass") { const a = u * TAU; x0 = T.x + cos(a) * T.rx * 1.06; y0 = T.y + sin(a) * T.ry * 1.15 + 2 * S; } else if (F) { x0 = F.x; y0 = F.y + 3 * S; } g0 = .2 + .72 * klemm((y0 - s.wl) / (H - s.wl), -.1, 1); } } else { x0 = u * B; const o = s.boden(x0); y0 = o + (vorn(x0) - o) * tf; g0 = .82 + .3 * tf; }
     for (let i = 0; i < n; i++) {
       const breit = Math.sqrt(n) * PX(Math.min(t.a.h, 60)) * .33 * S * g0, a = w() * TAU, q = Math.sqrt(w()); let x = x0 + cos(a) * q * breit * 1.5, y = y0 + sin(a) * q * breit * (weit ? .3 : .55); const r = Array.from({ length: 40 }, w), kl = .8 + w() * .36, f = w(), nei = (w() - .5) * .42;
       if (x < -6 || x > B + 6) continue; if (weit) { const b = s.weg?.(y); if (b && Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else {
@@ -127,8 +133,8 @@ function vorab(s) { const d = heute(s.d); for (const id of new Set(plan(lageVon(
 function* bauen(s, an) {
   st = s; if (!an || !s.jahr) { weg(); return; } const himmel = document.getElementById("szHimmel"); if (!himmel) return;
   if (!el) { el = document.createElement("canvas"); el.className = "sz-pf"; cx = el.getContext("2d"); } if (!el.isConnected) himmel.insertBefore(el, himmel.querySelector(".sz-aus"));
-  const dpr = Math.min(2, devicePixelRatio || 1), oben = Math.max(0, Math.floor((s.wiese || s.wald ? s.wl : Math.min(s.wl, s.ufer(0), s.ufer(s.breit))) - 118 * klemm(s.s, .7, 1.25))), hh = s.hoch - oben; if (el.width !== Math.round(s.breit * dpr) || el.height !== Math.round(hh * dpr)) { el.width = Math.round(s.breit * dpr); el.height = Math.round(hh * dpr); } el.style.cssText = `top:${oben}px;height:${hh}px`; el.oben = oben;
-  const d = heute(s.d), k = [d, s.breit, s.hoch, s.wiese, s.meer, s.wald].join(); let alt = d;
+  const dpr = Math.min(2, devicePixelRatio || 1), oben = Math.max(0, Math.floor((s.trocken ? s.wl : Math.min(s.wl, s.ufer(0), s.ufer(s.breit))) - 118 * klemm(s.s, .7, 1.25))), hh = s.hoch - oben; if (el.width !== Math.round(s.breit * dpr) || el.height !== Math.round(hh * dpr)) { el.width = Math.round(s.breit * dpr); el.height = Math.round(hh * dpr); } el.style.cssText = `top:${oben}px;height:${hh}px`; el.oben = oben;
+  const d = heute(s.d), k = [d, s.breit, s.hoch, s.wiese, s.meer, s.wald, s.alpen].join(); let alt = d;
   if (k !== key) { key = k; wuchs = setzen(s); samen = []; alt = zuletzt(d); }
   yield; const lebt = Szene.bewegt() && alt < d, tag = lebt ? alt : d, fertig = () => { fertigW = wuchs; neuVon = lebt ? { von: alt, bis: d, t0: 0, n: 0 } : null; malen(0); }, arten = [...new Set(wuchs.map(p => p.t.id))];
   if (arten.every(id => blaetter[id])) { for (const p of wuchs) { male(p, tag); yield; } return fertig(); }
