@@ -1,6 +1,6 @@
 /* Säugetiere außerhalb des Waldes: wer wo vorkommt, und was im Wasser, am Strand und am eigenen Bau anders läuft als auf der Lichtung.
    Ablauf und Zeichnen stehen in szene-tiere.js, das diese Datei benutzt. Neue Landschaft: Zeile in GAESTE und OFT, dazu der Streifen in hang().
-   GAESTE: [Art, Gewicht, Platz]. Platz: feld (Fläche hinter dem Hang), hang (Böschung oder Düne vorn), wasser, strand, in den Bergen matte, fels, wand, geroell, latsche, schnee */
+   GAESTE: [Art, Gewicht, Platz]. Platz: feld (Fläche hinter dem Hang), hang (Böschung oder Düne vorn), wasser, strand, in den Bergen matte, fels, wand, geroell, latsche, schnee, am Fluss ufer, bucht, wurzel, kies, flach, schwimm, kolk, hinten */
 window.SzTierOrte = (() => {
 "use strict";
 const { klemm, weich } = Szene, misch = (a, b, t) => a + (b - a) * t;
@@ -10,10 +10,12 @@ const GAESTE = {
   kueste: [["seehund", 1.5, "strand"], ["kegelrobbe", 1.1, "strand"], ["seehund", .8, "wasser"], ["schweinswal", .6, "wasser"], ["kaninchen", 1.6, "hang"], ["hase", .35, "hang"]],
   /* Berge: Gämse, Murmeltier, Steinbock, Schneehase und Schneemaus gibt es nur hier. Plätze: matte, fels, wand, geroell, latsche, schnee */
   alpen: [["gaemse", 1.2, "geroell"], ["gaemse", .8, "matte"], ["gaemse", .4, "fels"], ["steinbock", 1.4, "fels"], ["steinbock", .6, "wand"], ["steinbock", .7, "matte"], ["murmeltier", 2, "matte"], ["schneehase", .8, "latsche"], ["schneehase", .5, "matte"], ["schneehase", .5, "schnee"], ["schneemaus", .8, "geroell"], ["hermelin", .5, "geroell"], ["hermelin", .3, "matte"], ["hirsch", .15, "matte"], ["fuchs", .2, "matte"], ["luchs", .03, "matte"], ["wolf", .03, "matte"]],
+  /* Fluss: Plätze in szene-fluss.js. Taucht ein Tier vorn an der Scheibe (kolk, bucht), kommt es aus dem Blatt <art>-tauch: zug0… an der Oberfläche, tauchen0… darunter */
+  fluss: [["wasserspitzmaus", 1.3, "ufer"], ["wasserspitzmaus", .7, "bucht"], ["schermaus", 1.3, "ufer"], ["schermaus", .5, "wurzel"], ["biber", .9, "schwimm"], ["biber", .3, "kolk"], ["biber", .3, "kies"], ["otter", .35, "kolk"], ["otter", .25, "schwimm"], ["otter", .25, "kies"], ["nutria", .3, "schwimm"], ["nutria", .3, "kies"], ["waschbaer", .5, "flach"], ["reh", .9, "hinten"], ["fuchs", .4, "hinten"], ["hirsch", .1, "hinten"]],
   wald: [["waschbaer", .35, "feld"], ["luchs", .08, "feld"], ["wolf", .04, "feld"]]   // zusätzlich zu den neun Waldarten
 };
 /* Wie oft in einem Zeitfenster überhaupt jemand kommt: Säugetiere sollen etwas Besonderes bleiben. Im Wald gelten die Werte der Kanäle */
-const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35], alpen: [.6, .5] };
+const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35], alpen: [.6, .5], fluss: [.5, .5] };
 
 /* Freie Wasserfläche auf der Höhe y, von links nach rechts */
 function frei(st, y) {
