@@ -37,6 +37,7 @@ def boden(X, Y):
 def am_land(X, Y): return (LI(Y) - X), (X - RE(Y))
 
 neu(); sc = bpy.context.scene; t0 = time.time()
+def saat(n): rng.bit_generator.state = np.random.default_rng(n).bit_generator.state   # gleiche Wurzeln, Äste und Bäume in jeder Jahreszeit
 def uhr(s): print(f"[{time.time() - t0:6.1f}s] {s}", flush=True)
 # ---------------------------------------------------------------- Farben je Jahreszeit
 S1 = 1. if WI else 0.
@@ -58,7 +59,7 @@ def m_erde():
     fb = n.misch(n.weich(n.r("ADD", gr, n.r("MULTIPLY", n.r("SUBTRACT", n.rausch(7, 5), .5), .6)), .35, .6), e, g); fb = n.misch(ki, fb, k); fb = n.misch(sa, fb, w)
     nass = n.weich(n.r("ADD", n.z(), n.r("MULTIPLY", n.rausch(9, 3), .05)), .09, .03); fb = n.misch(n.r("MULTIPLY", nass, .6), fb, n.misch(1., fb, hexf("#8f7d60"), 'MULTIPLY'))
     unter = n.weich(n.z(), .0, -.03); sand = n.misch(n.rausch(90, 4, .7), hexf("#5f5340"), hexf("#a3916c")); sand = n.misch(n.weich(n.rausch(2.5, 5), .45, .65), sand, n.misch(.55, sand, hexf("#4a4a2c"))); fb = n.misch(unter, fb, sand)
-    return n.fertig(n.flaeche(fb, .85, n.buckel(n.rausch(22, 7, .65), .6, .03), .2), .97 * S1, .2, .55)
+    return n.fertig(n.flaeche(fb, .85, n.buckel(n.rausch(22, 7, .65), .6, .03), .2), .97 * S1, .42, .78)
 # ---------------------------------------------------------------- Gelände: feines Netz in Bildanteilen
 def gelaende():
     nu, ny = 720, 620; u = np.linspace(-.45, 1.45, nu); Y = 1.05 * (130 / 1.05) ** np.linspace(0, 1, ny); U, YY = np.meshgrid(u, Y); XX = X_(U, YY); Z = boden(XX, YY); dl, dr = am_land(XX, YY)
@@ -83,7 +84,7 @@ def kies(n, y0, y1, wo, a, b, tief=.25, p=2.2):
     P = punkte(n, y0, y1, wo); g = a + (b - a) * rng.random(len(P)) ** p; P[:, 2] += g * (.30 - tief * rng.random(len(P))); verteile(f"kies{n}{a}", kiesel, P, g, neig=fl(len(P)))
 unterw = lambda X, Y, z, dl, dr: (z < .015) & (dl < .05) & (dr < .05)
 fleck = lambda X, Y: fbm(X * 1.7 + 3, Y * 1.7, 3)
-q = 1 if FO == "breit" else .45
+q = {"breit": 1, "tablet": .75}.get(FO, .45)
 kies(int(60000 * q), 1.1, 5, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .36, .95, .35), .007, .034)
 kies(int(16000 * q), 1.1, 9, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .47, .75, .05), .03, .085)
 kies(int(2600 * q), 1.3, 14, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .45, .45, .08), .08, .17, .3)
@@ -142,10 +143,12 @@ setze("dotter", dotter, [(.142, 3.5, 1.), (.105, 3.0, .9), (.918, 3.05, .85), (.
 setze("iris", iris, [(.150, 3.85, 1.), (.128, 4.3, 1.1), (.932, 3.9, 1.), (.17, 4.6, .9), (.945, 5.1, 1.1)])
 Y = 6.6 + 7 * rng.random(int(900 * q)); xk = np.linspace(-.1, 1.0, 120)[None] + RE(Y)[:, None]; zk = boden(xk, np.repeat(Y[:, None], 120, 1)); j = np.argmax(zk > zk.max(1)[:, None] * .84, 1); P = np.stack([xk[np.arange(len(Y)), j], Y, zk[np.arange(len(Y)), j] - .02], 1); verteile("kante", horst + segge[:1], P, .55 + .5 * rng.random(len(P)), neig=np.stack([-.55 - .5 * rng.random(len(P)), -.25 + .2 * rng.random(len(P))], 1))
 uhr("Kräuter")
+saat(100)
 # ---------------------------------------------------------------- unter Wasser
 hf = [flut(f"hahnenfuss{i}", wasserblatt, 46, 1.15, ["#46592a", "#5c7034", "#38491f", "#6d7c40"] if not WI else ["#3d4f28", "#4b5c30"], .0016, 7) for i in range(2)]; qm = [flut(f"quellmoos{i}", wasserblatt, 30, .22, ["#26381a", "#364c22", "#475c2c"], .0045, 7, .2) for i in range(2)]
 for i, (u, Y, g) in enumerate([(.605, 2.75, .62), (.70, 3.3, .72), (.60, 4.6, .8), (.72, 5.6, .9)]): p = P1(u, Y, .0); streue(f"hf{i}", hf[i % 2], p, [min(g, 1.25) * (.8 if WI else 1)], gier=.12 * rng.normal())
 for i, (u, Y, g) in enumerate([(.52, 2.55, .9), (.645, 2.45, 1.), (.775, 2.6, 1.), (.82, 3.25, 1.1)]): p = P1(u, Y, .05); streue(f"qm{i}", qm[i % 2], p, [g], gier=.15 * rng.normal())
+saat(101)
 # Erlenwurzeln am rechten Ufer und der gesunkene Ast
 def wurzeln(u, Y, n, l, name):
     S = Sammler(); o = P1(u, Y)[0]
@@ -164,8 +167,9 @@ def knorren(P, R, name, mat, aeste=(), n=16, knubbel=.35):
     for (j, d, l, r) in aeste: a = Q[int(j * (m - 1))]; tt = np.linspace(0, 1, 9); d = np.array(d, float); A = a + d[None] * (l * tt)[:, None] + np.array([0, 0, 1.])[None] * (l * .18 * tt ** 2)[:, None] + rng.normal(0, l * .02, (9, 3)); V, F = rohr(A, r * (1 - .9 * tt), 8); S.dazu(V, F, (.5,) * 3)
     S.netz(name, mat, True)
 xp = lambda u, Y, z: (float(X_(u, Y)), Y, z)
+saat(102)
 # Ansitz: toter Ast vom linken Ufer schräg über das Wasser
-knorren([xp(.06, 4.6, .30), xp(.13, 4.4, .42), xp(.20, 4.15, .50), xp(.27, 3.95, .50), xp(.325, 3.85, .56)], [.065, .055, .042, .028, .012], "ansitz", ast_m, [(.45, (.3, .5, .8), .35, .014), (.62, (.7, -.2, .5), .30, .011), (.8, (.8, .3, .2), .22, .008), (.3, (-.1, .6, .9), .28, .013)])
+knorren([xp(.04, 4.6, .28), xp(.10, 4.4, .38), xp(.155, 4.15, .43), xp(.21, 3.95, .43), xp(.252, 3.85, .48)], [.065, .055, .042, .028, .012], "ansitz", ast_m, [(.45, (.3, .5, .8), .35, .014), (.62, (.7, -.2, .5), .30, .011), (.8, (.8, .3, .2), .22, .008), (.3, (-.1, .6, .9), .28, .013)])
 # Moosiges Totholz vorn links, Versteck des Feuersalamanders
 knorren([xp(-.06, 2.75, .34), xp(-.01, 2.62, .29), xp(.045, 2.5, .22), xp(.085, 2.42, .15)], [.088, .086, .078, .062], "moosholz", totholz, [(.55, (.2, -.2, .9), .07, .020)], 40, .5)
 moosk = [grashorst(f"moos{i}", m_blatt("moos", .5 * S1, .3, .7), 160, .028, .0035, ["#3c4d18"], ["#7d9236", "#94a845", "#687f2c"], .045, (.1, 1.2)) for i in range(2)]
@@ -173,6 +177,7 @@ mk = [grashorst(f"mooshalm{i}", m_blatt("moos2", .5 * S1, .4, .8), 26, .016, .00
 for i, (Q, M) in enumerate(MOOS):
     if len(Q): M = M / np.maximum(M[:, 2:3], .3); verteile(f"polster{i}", mk, Q, .8 + .7 * rng.random(len(Q)), neig=M[:, :2])
 P = punkte(int(9000 * q), 1.3, 4.2, lambda X, Y, z, dl, dr: (z > .06) & (dl > .08) & (fbm(X * 3.1, Y * 3.1) > .50)); verteile("moos", moosk, P, .7 + .8 * rng.random(len(P)))
+saat(103)
 # gesunkener Ast im Kolk
 knorren([xp(.845, 2.9, -.10), xp(.79, 2.75, -.27), xp(.735, 2.6, -.38), xp(.68, 2.5, -.40)], [.030, .026, .020, .010], "sunken", ast_m, [(.4, (-.4, -.2, .75), .20, .009), (.65, (-.7, .2, .45), .16, .007)])
 # Falllaub
@@ -181,8 +186,10 @@ if not SO:
     for c in ["#b98436", "#7a4f28", "#c99a44"]: S = Sammler(); S.dazu(*blaetter(np.array([[-.5, 0, 0.]]), np.array([[1., 0, .1]]), np.array([[0, 0, 1.]]), np.ones(1), np.full(1, .7), farben(1, [c], 0), "oval", .35, .15)); L1.append(S.netz("laub" + c, lm, szene=False))
     n = int({"herbst": 26000, "winter": 5000, "fruehling": 6000}[JA] * q); P = punkte(n, 1.05, 11, lambda X, Y, z, dl, dr: (z > .03) * .8 + (z < -.02) * (.16 if HE else .05)); P[:, 2] += .012 + (P[:, 2] > 0) * .03 * rng.random(len(P)); verteile("laub", L1, P, .035 + .035 * rng.random(len(P)), neig=fl(len(P), .35))
 uhr("Wasser und Totholz")
+saat(104)
 # ---------------------------------------------------------------- Bäume
 def baeume(name, T, L, z=-.1):
+    if "baum" in K: L = [(u, Y, g * (K["baum"] if not name.startswith("wald") else K["baum"] ** .4)) for u, Y, g in L]   # am Handy niedriger, sonst steht das Datum vor Laub
     if RUHIG and not name.startswith("wald"): L = [(u, Y, g * (.72 if Y > 13 else .42)) for u, Y, g in L if Y > 9 or name == "busch"]
     for i, (u, Y, g) in enumerate(L): p = P1(u, Y, z); [streue(f"{name}{i}{j}", o, p, [g], gier=1.7 * i + .4) for j, o in enumerate(T)]
 FEIN = dict(m_b=blatt, laub=LAUB)
@@ -190,8 +197,8 @@ erle = baum2("erle", rinde_e, h=6.2, breit=3.3, ansatz=.10, stamm=.085, blatt=("
 weide = baum2("weide", rinde_w, h=5.4, breit=5.0, ansatz=.10, stamm=.12, blatt=("lanze", .10, .020), farb=WEIDE, saat=5, staemme=3, klumpen=24, haengt=.10, je=10, **FEIN); busch = baum2("busch", rinde_w, h=2.1, breit=2.7, ansatz=.03, stamm=.03, blatt=("lanze", .085, .019), farb=WEIDE, saat=12, staemme=6, klumpen=17, je=8, schritt=.30, **FEIN)
 esche = baum2("esche", rinde_w, h=9.2, breit=5.2, ansatz=.20, stamm=.15, blatt=("oval", .095, .040), farb=BUNT, saat=21, klumpen=30, dichte=1.4, **FEIN); ahorn = baum2("ahorn", rinde_w, h=7.8, breit=5.8, ansatz=.18, stamm=.16, blatt=("rund", .11, .10), farb=BUNT, saat=33, klumpen=28, dichte=1.2, je=6, **FEIN)
 fern_a = [erle2, esche, weide, ahorn, erle]; uhr("Bäume gebaut")
-baeume("erle", erle, [(.045, 9.4, .80), (.965, 8.6, .52), (.165, 17, 1.1), (.835, 20, 1.15), (.70, 34, 1.3), (.11, 12.6, .85)]); baeume("erle2", erle2, [(-.02, 8.6, .52), (1.03, 8.2, .38), (.895, 13.2, .62), (.225, 24, 1.05), (.775, 27, 1.1)])
-baeume("weide", weide, [(.10, 14.5, 1.05), (.955, 15.5, .95), (.31, 32, 1.2), (.62, 42, 1.3), (.40, 48, 1.35)]); baeume("esche", esche, [(.03, 15, .9), (.985, 14, .62), (.13, 24, 1.1), (.87, 25, 1.1), (.46, 58, 1.1)])
+baeume("erle", erle, [(.045, 9.4, .60), (.965, 8.6, .47), (.165, 17, 1.1), (.835, 20, 1.15), (.70, 34, 1.3), (.11, 12.6, .68)]); baeume("erle2", erle2, [(-.02, 8.6, .42), (1.03, 8.2, .36), (.895, 13.2, .56), (.225, 24, 1.05), (.775, 27, 1.1)])
+baeume("weide", weide, [(.10, 14.5, .9), (.955, 15.5, .95), (.31, 32, 1.2), (.62, 42, 1.3), (.40, 48, 1.35)]); baeume("esche", esche, [(.03, 15, .68), (.985, 14, .62), (.13, 24, .9), (.87, 25, 1.1), (.46, 58, 1.1)])
 baeume("busch", busch, [(.075, 7.4, .75), (.165, 11.8, .9), (.205, 14, 1.2), (.27, 19, 1.5), (.925, 9.2, .7), (.83, 15, 1.4), (.74, 19, 1.5), (.66, 25, 1.7), (.585, 30, 1.8), (.52, 38, 1.8), (.35, 36, 1.9), (.45, 44, 2.0), (.02, 9.5, 1.), (.985, 9.6, .9), (.03, 6.6, .55), (.79, 16.5, 1.5), (.24, 16, 1.3)])
 fern_L = []; w = np.random.default_rng(77)
 for Y, n, g0 in ((58, 30, .62), (70, 46, .78), (84, 58, .9), (98, 70, 1.0), (112, 84, 1.1), (126, 96, 1.2)):
