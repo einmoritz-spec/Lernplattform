@@ -1,0 +1,360 @@
+{
+ "thema": "musik/konzert-theater",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Leise im Konzert: Warum eigentlich?",
+   "kurz": "Ohne Aufnahme: Ein Kind summt leise, erst bei Stille, dann bei Papierrascheln. Daraus Regeln fürs Konzert ableiten.",
+   "s": {
+    "titel": "Leise im Konzert",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** ein Blatt Papier.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Ein Kind summt ganz leise ein Lied. Wie gut hörst du es? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "gut",
+       "schlecht"
+      ],
+      [
+       "Alle sind still.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Alle rascheln mit Papier.",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,32,32",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ihr geht ins Konzert. Wann passt das? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "vor der Musik",
+       "bei der Musik",
+       "nach der Musik"
+      ],
+      [
+       "Ich suche meinen Platz.",
+       "☒",
+       "☐",
+       "☐"
+      ],
+      [
+       "Ich klatsche für die Musiker.",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Ich schalte das Handy aus.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "Ich sitze still und höre zu.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,32,32,34",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Im Rockkonzert singen viele Leute mit. Warum stört das dort weniger? Denke an den Versuch.",
+     "loesung": "Zum Beispiel: Die Musik ist sehr laut. Man hört sie trotzdem gut.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Einen Spielplan lesen: Oper, Ballett, Musical, Konzert",
+   "kurz": "In einem erfundenen Spielplan die Art der Aufführung erkennen, für andere auswählen und Oper und Musical unterscheiden.",
+   "s": {
+    "titel": "Was läuft im Theater?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Konzert:** Musik wird vor Publikum gespielt oder gesungen.\n**Ballett:** Auf der Bühne wird zu Musik getanzt.\n**Oper:** Fast der ganze Text wird gesungen.\n**Musical:** Es wird gespielt, gesungen und getanzt.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Lies den Spielplan. Welche Art von Aufführung ist es? Trage ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wann?",
+       "Was?",
+       "Art"
+      ],
+      [
+       "Samstag\n16 Uhr",
+       "**Die Schneekönigin.** Tänzer zeigen das Märchen ohne Worte.",
+       "Ballett"
+      ],
+      [
+       "Sonntag\n11 Uhr",
+       "**Musik am Morgen.** Unser Orchester spielt.",
+       "[Konzert]"
+      ],
+      [
+       "Sonntag\n15 Uhr",
+       "**Der gestohlene Mond.** Vom ersten bis zum letzten Satz singen alle.",
+       "[Oper]"
+      ],
+      [
+       "Sonntag\n18 Uhr",
+       "**Radau im Schulhaus.** Lustige Szenen, Lieder und wilde Tänze.",
+       "[Musical]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24,0,34",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wer geht wohin? Schreibe den Titel auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ali mag Tanz. Er hat nur am Sonntag Zeit.",
+       "[Radau im Schulhaus]"
+      ],
+      [
+       "Mia mag Gesang. Um 18 Uhr muss sie zu Hause sein.",
+       "[Der gestohlene Mond]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,62",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „In der Oper und im Musical wird gesungen. Das ist doch das Gleiche!“ Was antwortest du?",
+     "loesung": "In der Oper wird fast alles gesungen. Im Musical wird auch gespielt und getanzt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wer hilft, wenn im Theater etwas schiefgeht?",
+   "kurz": "Berufe am Theater ihren Aufgaben zuordnen, bei Pannen entscheiden und Aufgaben für eine eigene Aufführung auswählen.",
+   "s": {
+    "titel": "Wer macht was im Theater?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde jeden Beruf mit seiner Aufgabe.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Dirigentin = leitet die Musik\nRegisseur = leitet das Spiel auf der Bühne\nBühnenbildner = plant, wie die Bühne aussieht\nKostümbildnerin = entwirft die Kleidung\nMaskenbildner = schminkt und frisiert\nInspizientin = sorgt für den richtigen Ablauf",
+     "reihe": [
+      3,
+      5,
+      0,
+      4,
+      2,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Bei der Probe geht einiges schief. Wer muss helfen? Schreibe den Beruf auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Die Hexe sieht im Gesicht viel zu jung aus.",
+       "[Maskenbildner]"
+      ],
+      [
+       "Die Geigen spielen schneller als die Trompeten.",
+       "[Dirigentin]"
+      ],
+      [
+       "Der König spielt ernst, die Königin albern. Das passt nicht zusammen.",
+       "[Regisseur]"
+      ],
+      [
+       "Der Drache soll gleich auftreten. Er ist noch nicht an der Bühne.",
+       "[Inspizientin]"
+      ],
+      [
+       "Der Zwerg stolpert über seinen langen Mantel.",
+       "[Kostümbildnerin]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,55",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Eure Klasse spielt ein Lied als kleines Theaterstück vor. Ihr könnt nur drei Aufgaben aus dem Theater verteilen. Welche? Worauf verzichtet ihr? Begründet.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufgabe",
+       "Warum?"
+      ],
+      [
+       "[Regisseur]",
+       "[Zum Beispiel: Alle sollen wissen, wie sie spielen.]"
+      ],
+      [
+       "[Dirigentin]",
+       "[Wir sollen gemeinsam anfangen zu singen.]"
+      ],
+      [
+       "[Inspizientin]",
+       "[Jeder soll zur richtigen Zeit auf die Bühne gehen.]"
+      ],
+      [
+       "Wir verzichten auf:",
+       "[Maskenbildner, denn wir spielen ohne Schminke.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}
