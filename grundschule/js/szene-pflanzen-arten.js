@@ -1,6 +1,6 @@
 /* Pflanzen der Startseite: Arten und Zustände, reine Daten. Gebraucht von js/szene-pflanzen.js und tools/pflanze3d/bilder.js.
    n Name · t [Blüte von, bis] als Monat.Tag · h Höhe in cm · m Größe des Trupps · vor/nach Tage Austrieb und Fruchtstand
-   wo: „wald“ nur Wald mit Lichtung, „strand“ nur Küste · wald: true wächst auch im Wald, duene auch an der Küste · pilz: keine Pflanze
+   wo: „wald“ nur Wald mit Lichtung, „strand“ nur Küste, „schilf“ nur Schilflandschaft (setzt js/szene-schilf.js selbst) · wald: true wächst auch im Wald, duene auch an der Küste, schilf auch im Schilf · pilz: keine Pflanze
    ort: nass (am Wasser), wald (bei den Bäumen), hoch (hinten), duene, farn/pilz/klein/busch (Lichtung), sonst Wiese · uhr: [auf, zu] in Winterzeit oder „sonne“
    Die Kennungen nicht umbenennen, daran hängen Funde in der Sammlung.
    Aussehen: js/pflanzen3d/<id>.js. Daraus rechnet tools/pflanze3d/bilder.js die kleinen Bilder bilder/pflanzen/<id>.webp, eines je Zustand aus STUFEN. */
@@ -23,11 +23,11 @@ const ART = {
   loewenzahn: { n: "Löwenzahn", l: "Taraxacum officinale", wo: "beides", t: [4.06, 5.31], h: 20, m: [4, 8], vor: 9, nach: 12, uhr: [6, 17], oft: 1 },
   gaensebluemchen: { n: "Gänseblümchen", l: "Bellis perennis", wo: "beides", t: [3.01, 11.12], h: 9, m: [6, 12], vor: 7, nach: 3, uhr: "sonne", dauer: 34, oft: 1 },
   wiesenschaumkraut: { n: "Wiesen-Schaumkraut", l: "Cardamine pratensis", wo: "beides", t: [4.16, 5.28], h: 34, m: [5, 9], vor: 12, nach: 8, ort: "nass" },
-  sumpfdotterblume: { n: "Sumpfdotterblume", l: "Caltha palustris", wo: "beides", t: [4.01, 5.30], h: 24, m: [2, 4], vor: 12, nach: 8, ort: "nass" },
-  vergissmeinnicht: { n: "Sumpf-Vergissmeinnicht", l: "Myosotis scorpioides", wo: "beides", t: [5.05, 7.08], h: 24, m: [4, 7], vor: 12, nach: 5, ort: "nass" },
+  sumpfdotterblume: { n: "Sumpfdotterblume", l: "Caltha palustris", wo: "beides", t: [4.01, 5.30], h: 24, m: [2, 4], vor: 12, nach: 8, ort: "nass", schilf: true },
+  vergissmeinnicht: { n: "Sumpf-Vergissmeinnicht", l: "Myosotis scorpioides", wo: "beides", t: [5.05, 7.08], h: 24, m: [4, 7], vor: 12, nach: 5, ort: "nass", schilf: true },
   hahnenfuss: { n: "Scharfer Hahnenfuß", l: "Ranunculus acris", wo: "beides", t: [5.06, 7.10], h: 55, m: [4, 8], vor: 14, nach: 6 },
   lichtnelke: { n: "Kuckucks-Lichtnelke", l: "Silene flos-cuculi", wo: "beides", t: [5.12, 7.14], h: 50, m: [4, 7], vor: 14, nach: 6, ort: "nass" },
-  schwertlilie: { n: "Sumpf-Schwertlilie", l: "Iris pseudacorus", wo: "beides", t: [5.20, 6.28], h: 85, m: [2, 4], vor: 20, nach: 25, ort: "nass" },
+  schwertlilie: { n: "Sumpf-Schwertlilie", l: "Iris pseudacorus", wo: "beides", t: [5.20, 6.28], h: 85, m: [2, 4], vor: 20, nach: 25, ort: "nass", schilf: true },
   margerite: { n: "Margerite", l: "Leucanthemum vulgare", wo: "beides", t: [5.22, 9.08], h: 48, m: [4, 8], vor: 14, nach: 6, dauer: 40, oft: 1 },
   klatschmohn: { n: "Klatschmohn", l: "Papaver rhoeas", wo: "beides", t: [5.24, 7.28], h: 55, m: [4, 7], vor: 14, nach: 14, uhr: [5, 18], oft: 1 },
   kornblume: { n: "Kornblume", l: "Centaurea cyanus", wo: "beides", t: [6.02, 8.30], h: 58, m: [5, 8], vor: 14, nach: 6 },
@@ -37,7 +37,7 @@ const ART = {
   schafgarbe: { n: "Schafgarbe", l: "Achillea millefolium", wo: "beides", t: [6.12, 10.20], h: 48, m: [3, 6], vor: 16, nach: 40, dauer: 45, oft: 1 },
   moehre: { n: "Wilde Möhre", l: "Daucus carota", wo: "beides", t: [6.18, 9.26], h: 70, m: [3, 6], vor: 16, nach: 45, dauer: 45, ort: "hoch" },
   wegwarte: { n: "Wegwarte", l: "Cichorium intybus", wo: "beides", t: [7.02, 10.08], h: 75, m: [3, 5], vor: 16, nach: 14, dauer: 45, uhr: [5, 14] },
-  blutweiderich: { n: "Blutweiderich", l: "Lythrum salicaria", wo: "beides", t: [6.26, 9.12], h: 95, m: [4, 7], vor: 18, nach: 30, dauer: 45, ort: "nass" },
+  blutweiderich: { n: "Blutweiderich", l: "Lythrum salicaria", wo: "beides", t: [6.26, 9.12], h: 95, m: [4, 7], vor: 18, nach: 30, dauer: 45, ort: "nass", schilf: true },
   koenigskerze: { n: "Königskerze", l: "Verbascum densiflorum", wo: "beides", t: [7.02, 9.14], h: 140, m: [1, 3], vor: 22, nach: 60, ort: "hoch", dauer: 50 },
   nachtkerze: { n: "Nachtkerze", l: "Oenothera biennis", wo: "beides", t: [6.18, 9.24], h: 95, m: [2, 4], vor: 18, nach: 40, dauer: 45, ort: "hoch", uhr: [20, 6], duene: 1 },
   karde: { n: "Wilde Karde", l: "Dipsacus fullonum", wo: "beides", t: [7.12, 8.30], h: 125, m: [2, 4], vor: 24, nach: 175, ort: "hoch", oft: 1 },
@@ -47,7 +47,7 @@ const ART = {
   herbstzeitlose: { n: "Herbstzeitlose", l: "Colchicum autumnale", wo: "beides", t: [8.24, 10.16], h: 14, m: [5, 9], vor: 5, nach: 4, ort: "nass", dauer: 26, oft: 1 },
   herbstaster: { n: "Herbstaster", l: "Symphyotrichum novi-belgii", wo: "beides", t: [9.02, 11.06], h: 60, m: [2, 4], vor: 16, nach: 10, uhr: "sonne" },
   hundsrose: { n: "Hundsrose", l: "Rosa canina", wo: "beides", t: [6.01, 6.28], h: 120, m: [1, 1], vor: 25, nach: 235, ort: "hoch", oft: 1, wald: true },
-  rohrkolben: { n: "Rohrkolben", l: "Typha latifolia", wo: "beides", t: [6.25, 8.10], h: 150, m: [3, 5], vor: 25, nach: 215, ort: "nass", oft: 1 },
+  rohrkolben: { n: "Rohrkolben", l: "Typha latifolia", wo: "beides", t: [6.25, 8.10], h: 150, m: [3, 5], vor: 25, nach: 215, ort: "nass", oft: 1, schilf: true },
   christrose: { n: "Christrose", l: "Helleborus niger", wo: "beides", t: [12.01, 2.26], h: 22, m: [2, 4], vor: 12, nach: 5, ort: "wald", dauer: 70, oft: 1 },
   fliegenpilz: { n: "Fliegenpilz", l: "Amanita muscaria", wo: "beides", t: [9.12, 11.08], h: 15, m: [2, 4], vor: 6, nach: 4, ort: "wald", dauer: 16, wald: true, pilz: true },
   stranddistel: { n: "Stranddistel", l: "Eryngium maritimum", wo: "strand", t: [6.22, 9.22], h: 40, m: [3, 5], vor: 18, nach: 25, ort: "duene", dauer: 60, oft: 1 },
@@ -79,7 +79,19 @@ const ART = {
   steinpilz: { n: "Steinpilz", l: "Boletus edulis", wo: "wald", pilz: true, t: [7.01, 10.31], h: 16, m: [1, 3], vor: 7, nach: 5, dauer: 16 },
   pfifferling: { n: "Echter Pfifferling", l: "Cantharellus cibarius", wo: "wald", pilz: true, t: [6.15, 10.31], h: 8, m: [3, 6], vor: 7, nach: 5, dauer: 20, oft: 1 },
   parasol: { n: "Parasol (Riesenschirmling)", l: "Macrolepiota procera", wo: "wald", pilz: true, t: [7.15, 10.31], h: 32, m: [1, 2], vor: 7, nach: 5, dauer: 14 },
-  stockschwaemmchen: { n: "Stockschwämmchen", l: "Kuehneromyces mutabilis", wo: "wald", pilz: true, t: [5.01, 11.20], h: 12, m: [1, 2], vor: 8, nach: 5, dauer: 18 }
+  stockschwaemmchen: { n: "Stockschwämmchen", l: "Kuehneromyces mutabilis", wo: "wald", pilz: true, t: [5.01, 11.20], h: 12, m: [1, 2], vor: 8, nach: 5, dauer: 18 },
+  schilfrohr: { n: "Schilfrohr", l: "Phragmites australis", wo: "schilf", t: [7.25, 9.30], h: 240, m: [1, 3], vor: 90, nach: 150 },
+  seerose: { n: "Weiße Seerose", l: "Nymphaea alba", wo: "schilf", t: [6.01, 9.10], h: 9, m: [3, 6], vor: 45, nach: 40, uhr: "sonne" },
+  teichrose: { n: "Gelbe Teichrose", l: "Nuphar lutea", wo: "schilf", t: [6.01, 9.10], h: 11, m: [3, 6], vor: 45, nach: 50 },
+  wasserlinse: { n: "Kleine Wasserlinse", l: "Lemna minor", wo: "schilf", t: [5.15, 10.31], h: 1, m: [6, 12], vor: 30, nach: 30 },
+  froschbiss: { n: "Froschbiss", l: "Hydrocharis morsus-ranae", wo: "schilf", t: [7.01, 9.05], h: 4.5, m: [4, 8], vor: 45, nach: 60 },
+  wasserknoeterich: { n: "Wasser-Knöterich", l: "Persicaria amphibia", wo: "schilf", t: [7.01, 9.20], h: 12, m: [3, 5], vor: 45, nach: 50 },
+  teichbinse: { n: "Gewöhnliche Teichbinse", l: "Schoenoplectus lacustris", wo: "schilf", t: [6.05, 8.15], h: 180, m: [1, 2], vor: 55, nach: 180 },
+  schmalrohrkolben: { n: "Schmalblättriger Rohrkolben", l: "Typha angustifolia", wo: "schilf", t: [7.01, 8.15], h: 200, m: [1, 2], vor: 70, nach: 200 },
+  schwanenblume: { n: "Schwanenblume", l: "Butomus umbellatus", wo: "schilf", t: [6.20, 9.05], h: 105, m: [1, 3], vor: 60, nach: 60 },
+  pfeilkraut: { n: "Gewöhnliches Pfeilkraut", l: "Sagittaria sagittifolia", wo: "schilf", t: [6.20, 9.05], h: 65, m: [2, 4], vor: 45, nach: 60 },
+  froschloeffel: { n: "Gewöhnlicher Froschlöffel", l: "Alisma plantago-aquatica", wo: "schilf", t: [6.25, 9.15], h: 80, m: [1, 3], vor: 60, nach: 150 },
+  zaunwinde: { n: "Echte Zaunwinde", l: "Calystegia sepium", wo: "schilf", t: [6.25, 9.20], h: 150, m: [1, 2], vor: 50, nach: 60 }
 };
 /* Zustände, für die es Bilder gibt: q wie in den Datenblättern (g Wuchs, b Blüte offen, auf zur Tageszeit, v verblüht, s Frucht, leer Pusteblume) */
 const STUFEN = { a: { g: .4, b: 0 }, t: { g: .75, b: 0 }, k: { b: 0 }, h: { b: .45 }, o: {}, z: { auf: 0 }, v: { b: .6, v: .8 }, f: { b: 0, v: 1, s: .3 }, r: { b: 0, v: 1, s: .75 }, y: { b: 0, v: 1, s: .75, leer: .5 }, x: { b: 0, v: 1, s: .75, leer: 1 } };
