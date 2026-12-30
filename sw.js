@@ -13,11 +13,12 @@ self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys().then((k) => Promise.all(k.filter((x) => !BLEIBT(x)).map((x) => caches.delete(x)))).then(umhaengen).catch(() => {}).then(() => self.clients.claim())));
 /* Einmalig nach dem Umzug der großen Bilder (BILDER_SEITE, unten): schon Geladenes unter der neuen Adresse weiterführen statt neu zu laden */
+const UMGEZOGEN = /^grundschule\/bilder\/(voegel|tiere|wald|pflanzen)\//;
 async function umhaengen() {
   if (!BASIS_PFAD.endsWith('/Lernplattform/')) return;
-  const c = await caches.open(CACHE), alt = /^grundschule\/bilder\/(voegel|tiere|wald|pflanzen)\//;
+  const c = await caches.open(CACHE);
   for (const q of await c.keys()) {
-    const u = new URL(q.url); if (!u.pathname.startsWith(BASIS_PFAD) || !alt.test(pfadVon(u))) continue;
+    const u = new URL(q.url); if (!u.pathname.startsWith(BASIS_PFAD) || !UMGEZOGEN.test(pfadVon(u))) continue;
     const neu = u.origin + BILDER_SEITE + pfadVon(u) + u.search, r = await c.match(q);
     if (r && !await c.match(neu)) await c.put(neu, r);
     await c.delete(q);
@@ -206,6 +207,11 @@ self.addEventListener('fetch', (e) => {
   if (req.mode === 'navigate' && url.pathname.startsWith(BASIS_PFAD + 'grundschule/')) frageBilderStand();
   let pfad = ''; try { pfad = decodeURIComponent(pfadVon(url)); } catch { /* seltsame Adresse */ }
   if (url.pathname.startsWith(BILDER_SEITE)) { e.respondWith(BILD_ORDNER.test(pfad) ? bildZuerst(e) : netzZuerst(e)); return; }
+  // Eine noch offene Seite oder alter Code aus dem Vorrat (langsames Netz) fragt nach dem alten Ort der großen Bilder. Den gibt es online nicht mehr
+  if (BASIS_PFAD.endsWith('/Lernplattform/') && UMGEZOGEN.test(pfad)) {
+    const neu = { request: new Request(url.origin + BILDER_SEITE + pfadVon(url) + url.search, { cache: req.cache === 'only-if-cached' ? 'default' : req.cache }), waitUntil: (p) => e.waitUntil(p) };
+    e.respondWith(BILD_ORDNER.test(pfad) ? bildZuerst(neu) : netzZuerst(neu)); return;
+  }
   if (/^grundschule\/(material|extern)\//.test(pfad)) { e.respondWith(hefte().then((h) => ausMaterial(req, pfad, h))); return; }
   if (pfad.startsWith('grundschule/')) {
     e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : BILD_ORDNER.test(pfad) ? bildZuerst(e) : netzZuerst(e)));
