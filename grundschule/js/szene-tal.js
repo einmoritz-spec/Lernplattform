@@ -6,7 +6,7 @@ window.SzTal = (() => {
 "use strict";
 const { klemm, mix, leinwand } = Szene, T = SzGrund.tal;
 /* oben: erste Zeile des Bilds, haus: Fuß des Schulhauses und Bildpunkte je Meter (schreibt tools/tal/packen.py) */
-const MASSE = /*MASSE*/{"see-breit":{"oben":554,"haus":[993.6,784.58,3.0968]},"wiese-breit":{"oben":518,"haus":[993.6,752.04,3.3411]},"wiese-hoch":{"oben":286,"haus":[270.9,470.45,3.3411]}}/**/;
+const MASSE = /*MASSE*/{"see-breit":{"oben":554,"haus":[993.6,784.58,3.0968]},"see-flach":{"oben":267,"haus":[441.0,466.32,3.0968]},"see-hoch":{"oben":266,"haus":[270.9,466.99,3.0968]},"see-tablet":{"oben":560,"haus":[431.25,784.54,3.0968]},"wiese-breit":{"oben":518,"haus":[993.6,752.04,3.3411]},"wiese-flach":{"oben":278,"haus":[441.0,469.78,3.3411]},"wiese-hoch":{"oben":286,"haus":[270.9,470.45,3.3411]},"wiese-tablet":{"oben":545,"haus":[431.25,752.17,3.3411]}}/**/;
 const VS = `#version 300 es
 void main(){ gl_Position=vec4(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.,0.,1.); }`;
 const KOPF = `#version 300 es
@@ -77,7 +77,8 @@ function grafik() {
 const da = st => !!(st.tal && MASSE[`${st.ort}-${st.tal.id}`] && geholt.get(name(st))?.ok && grafik());
 /* licht() aus szene-grund.js nennt die Farbe des Lands, hier wird sie auf Himmel und Sonne verteilt. Nachts scheint statt der Sonne der Mond */
 function lichter(st, L0) {
-  const h = st.h, wi = st.jahr === "winter", L = L0.map(v => v ** 1.75), so = st.zeit ? klemm((h.H + 1.5) / 9) * (h.nacht ? 0 : 1) : 1, d = st.dunkel ? .55 : 1, mond = st.g.sonne || !st.zeit ? 0 : h.nacht * st.mondhell * .07, warm = mix([1, 1, 1], [1.25, .78, .42], h.tief);
+  const h = st.h, wi = st.jahr === "winter", T0 = wi ? mix([1.0, 1.07, .90], [1, 1, 1], h.nacht) : [1, 1, 1], L = L0.map((v, i) => v ** 1.75 * T0[i]),   // Schnee am Tag ohne Lilastich
+    so = st.zeit ? klemm((h.H + 1.5) / 9) * (h.nacht ? 0 : 1) : 1, d = st.dunkel ? .55 : 1, mond = st.g.sonne || !st.zeit ? 0 : h.nacht * st.mondhell * .07, warm = mix([1, 1, 1], [1.25, .78, .42], h.tief);
   return { himmelL: L.map(v => v * (1.05 - .20 * so) * (1 + .4 * h.nacht) * (wi ? .92 : 1)), sonneL: L.map((v, i) => v * so * warm[i] * d * (wi ? .88 : 1) * (1 + .5 * h.tief) + mond * [.6, .78, 1.25][i]) };
 }
 /* Land in den Farben dieser Uhrzeit auf c malen. Zurück kommt der Streifen nur mit dem, was vorn steht ({ c, y, h }) */
