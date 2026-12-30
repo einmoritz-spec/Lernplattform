@@ -57,29 +57,6 @@ Auch der Fastenmonat **Ramadan** richtet sich nach dem islamischen Mondkalender 
 - „Von einem Volkslied gibt es nur eine richtige Fassung.“ Varianten gehören zum Volkslied. [[mubljvlk 1]]
 - „‚Stille Nacht‘ wurde mit Gitarre begleitet, weil eine Maus den Blasebalg der Orgel zerfressen hatte.“ Die Geschichte trifft nicht zu. Warum keine Orgel spielte, ist nicht geklärt. [[mubljstn 1]]
 
-## Für Kinder
-- Manche Lieder singt man zu einer bestimmten Zeit im Jahr, zum Beispiel Frühlingslieder im Frühling. [[mubljfl 1]]
-- Am 11. November ist Martinstag. Viele Kinder gehen dann mit Laternen. [[mubljmar 1]] [[mubljlat 1]]
-- Im Advent bereiten sich Christen auf Weihnachten vor. [[mubljadv 1]]
-- Bei einem Volkslied weiß man oft nicht mehr, wer es erfunden hat. [[mubljvlk 1]]
-- Wenn viele Menschen ein Lied weitersingen, kann es sich verändern. [[mubljzs 1]]
-- Die Melodie von „Stille Nacht“ hat Franz Xaver Gruber geschrieben, den Text Joseph Mohr. [[mubljstn 1]]
-- Nicht alle Menschen feiern die gleichen Feste. Manche gehören zu keiner Religion. [[mubljrel 9]]
-
-## Aufgaben
-### ★
-1. An welchem Tag ist Martinstag? **Lösung:** am 11. November. [[mubljmar 1]]
-2. Wer schrieb den Text und wer die Melodie von „Stille Nacht“? **Lösung:** Joseph Mohr den Text, Franz Xaver Gruber die Melodie. [[mubljstn 1]]
-3. Wer schrieb den Text zu „Alle Vögel sind schon da“? **Lösung:** Hoffmann von Fallersleben. [[mublwhym 32]]
-
-### ★★
-1. Nenne zwei Unterschiede zwischen Volkslied und Kunstlied. **Lösung:** Beim Kunstlied ist der Komponist bekannt, beim Volkslied ist der Urheber oft vergessen. Das Kunstlied ist formal strenger, das Volkslied wird mündlich weitergegeben und verändert. [[mubljkl 1]] [[mubljvlk 1]]
-2. Zwei Kinder kennen dasselbe Lied mit etwas verschiedener Melodie. Wie kann das sein? **Lösung:** Lieder, die ohne gedruckte Vorlage oft gesungen werden, wandeln sich; es entstehen Varianten. [[mubljzs 1]] [[mubljvlk 1]]
-
-### ★★★
-1. Jemand behauptet: „Die Melodie der Nationalhymne wurde für den Text von Hoffmann von Fallersleben komponiert.“ Stimmt das? **Lösung:** Nein. Haydn hatte sie schon 1796/97 für ein Gedicht auf Kaiser Franz II. komponiert, Hoffmann schrieb seinen Text erst 1841. [[mublwhym 32–33]]
-2. Ein geistlicher Text wird auf die Melodie eines weltlichen Liedes gesetzt. Wie heißt das Verfahren? **Lösung:** Kontrafaktur. [[mubljkf 1]]
-
 ## Unterrichtsideen
 - **Schneeflöckchen im Kreis** (Kl. 1–2): Zum Lied „Schneeflöckchen, Weißröckchen“ geht der Kreis erst in Tanzrichtung und dann dagegen, zieht zur Mitte und zurück, die Kinder drehen sich um sich selbst, bilden mehrere kleine Kreise und hocken sich am Ende verteilt „schlafen“. [[muawege 28]] → [Tänze](#/thema/musik/taenze)
 - **Winter in Klängen** (Kl. 1–2): Regen wird mit den Fingern auf Trommel oder Bank dargestellt, Wind mit der Stimme, Schnee mit der Handfläche, die über die Bank streicht, oder am Glockenspiel. Hängende Klangstäbe ergeben „Eiszapfenklänge“. [[muawege 27]] → [Klanggeschichten](#/thema/musik/klanggeschichten)

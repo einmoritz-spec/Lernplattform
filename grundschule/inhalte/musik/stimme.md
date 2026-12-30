@@ -6,7 +6,7 @@ kurz: Haltung, Atmung, Einsingen, hohe und tiefe Töne, Kinder-, Frauen- und Mä
 lehrplan: th26-mu-4, th26-mu-5, th26-mu-6, th26-mu-24, th10-mu-1, th10-mu-2, th10-mu-3, th10-mu-24
 werkzeug: lieder:auf-der-mauer+froh-zu-sein+summ-summ-summ
 schlagworte: Stimme, Singen, Einsingen, Atmung, Stimmbildung, Sopran, Alt, Tenor, Bass, Chor, Solo, Duett
-buch: mubst1 1 | mubst3 1 | mubst5 4 | mubst2 1 | mubst6 14, 17, 16 | mubst20 1 | mubst21 1 | mubst8 9, 27 | mubst7 971, 972, 976, 977, 977–978 | mubst9 1 | mubst10 1 | mubst11 1 | mubst12 1 | mubst13 1 | mubst14 1 | mubst16 1 | mubst17 1 | mubst18 1 | mubst19 1 | mubst15 1 | mubst4 1
+buch: mubst1 1 | mubst3 1 | mubst5 4 | mubst2 1 | mubst20 1 | mubst21 1 | mubst8 9, 27 | mubst7 971, 977–978 | mubst9 1 | mubst10 1 | mubst11 1 | mubst12 1 | mubst13 1 | mubst14 1 | mubst16 1 | mubst17 1 | mubst18 1 | mubst19 1 | mubst15 1 | mubst4 1 | mubst24 1 | mubst22 565 | mubst26 169 | mubst23 580 | mubst25 10
 ---
 ## Sachinfo
 ### Wie die Stimme entsteht
@@ -17,11 +17,11 @@ Etwa in der Mitte des Kehlkopfs liegen die beiden **Stimmlippen**, Falten der Sc
 Die Räume über dem Kehlkopf, also Rachen, Mund und Nase, verändern den Ton und geben ihm seine **Klangfarbe**. Sie wirken als **Resonanzräume**. [[mubst5 4]] Erst zusammen mit den Bewegungen von Zunge und Mund formen sich daraus Sprache und Gesang. [[mubst1 1]]
 
 ### Atmung und Haltung
-Die Atembewegungen erzeugen vor allem das **Zwerchfell** und die Zwischenrippenmuskeln. Beim Einatmen weitet sich der Brustkorb, die Lunge dehnt sich und Luft strömt ein. Beim Ausatmen zieht sich die Lunge wieder zusammen. [[mubst2 1]] Der Strom der Ausatemluft ist die Kraft, die die Stimmlippen schwingen lässt. [[mubst5 4]]
+Die Atembewegungen erzeugen vor allem das **Zwerchfell** und die Zwischenrippenmuskeln. Beim Einatmen weitet sich der Brustkorb, die Lunge dehnt sich und Luft strömt ein. Beim Ausatmen zieht sich die Lunge wieder zusammen. [[mubst2 1]]
 
-Bei der **Bauchatmung** (Zwerchfellatmung) drängt das Zwerchfell die Bauchorgane nach unten, und die Bauchdecke wölbt sich nach außen. Sie gilt als Voraussetzung für eine freie, entspannte Stimme. Ungünstig ist die **Hochatmung**, bei der sich Schultern und Hals verspannen. [[mubst6 14]]
+Als Grundlage des Singens und Sprechens wird meist die **Bauchatmung** (Zwerchfellatmung) gelehrt, bei der man tief einatmet und sich der Bauch weitet. Der Ton entsteht jedoch beim Ausatmen: Lautstärke und Tonhöhe hängen auch vom Luftdruck unter den Stimmlippen ab, den Ein- und Ausatemmuskeln im Zusammenspiel regeln. Eine Übersichtsarbeit von 2026 zu ausgebildeten Stimmen hält deshalb die Steuerung der Ausatmung für wichtiger als die Menge der eingeatmeten Luft. [[mubst24 1]]
 
-Für eine günstige Haltung stehen die Füße hüftbreit und gleichmäßig belastet, die Knie sind nicht durchgedrückt, die Schultern hängen locker und der Bauch wird nicht eingezogen. So kann der Atem fließen. [[mubst6 17]] Auch die Kopfhaltung zählt: Ein steifer Nacken oder eine ungünstige Kopfhaltung kann den Kehlkopf beeinträchtigen. [[mubst6 16]]
+Wer angespannt ist oder immer in die Brust statt in den Bauch atmet, wendet beim Sprechen leicht zu viel Kraft auf und beansprucht die Stimmlippen stark. Auch eine ungünstige Körperhaltung kann zu Stimmproblemen beitragen. [[mubst3 1]] In einer Stimmtherapie wird deshalb geübt, das Zwerchfell stärker einzusetzen, Sprechen und Atmen aufeinander abzustimmen, Verspannungen zu lockern und die Haltung zu verbessern. [[mubst4 1]]
 
 ### Einsingen und Stimmbildung
 Beim **Einsingen** bereitet man die Stimme mit Übungen auf das Singen vor, zum Beispiel vor einer Probe oder einem Auftritt. [[mubst20 1]] **Stimmbildung** meint die Schulung der Stimme und der beteiligten Muskeln, damit man sie beim Singen und beim ausdrucksvollen Sprechen schonend und zweckmäßig gebrauchen kann. [[mubst21 1]]
@@ -29,14 +29,18 @@ Beim **Einsingen** bereitet man die Stimme mit Übungen auf das Singen vor, zum 
 Ein Lied braucht außerdem einen gemeinsamen Anfangston: Die singende Gruppe nimmt ihn zum Beispiel summend auf. [[mubst8 9]]
 
 ### Die Kinderstimme
-Im Kindesalter sind die Stimmlippen von Jungen und Mädchen gleich lang. [[mubst1 1]] Für das Singen im Grundschulalter wird **F-Dur** als günstige Tonart empfohlen, weil dort die „Stimmheimat“ der Kinder liege. [[mubst8 9]]
+Im Kindesalter sind die Stimmlippen von Jungen und Mädchen gleich lang. [[mubst1 1]]
 
-Kinder und Jugendliche, die regelmäßig singen, haben einen größeren **Stimmumfang** als solche, die nicht singen. Vor allem die obere Grenze liegt bei ihnen höher. Untersucht wurde das an 11- bis 16-Jährigen. [[mubst7 971]] Die Angaben zum Umfang jüngerer Kinder gehen in älteren Untersuchungen weit auseinander: Für Siebenjährige reichen sie von 8 bis 16 Halbtönen. [[mubst7 972]]
+Der **Stimmumfang** ist der Abstand zwischen dem tiefsten und dem höchsten Ton, den jemand hervorbringen kann. In einer Messung sangen 1578 meist ungeschulte Kinder und Jugendliche zwischen 7 und 16 Jahren vorgegebene Töne nach. Ihr Umfang lag bei Mädchen wie Jungen in allen Altersstufen im Mittel bei rund 24 Halbtönen, also zwei Oktaven. [[mubst22 565]] Kinder und Jugendliche, die regelmäßig singen, haben einen größeren Stimmumfang als solche, die nicht singen. Vor allem die obere Grenze liegt bei ihnen höher. Untersucht wurde das an 11- bis 16-Jährigen. [[mubst7 971]]
+
+Für das Singen im Grundschulalter wird **F-Dur** als günstige Tonart empfohlen, weil dort die „Stimmheimat“ der Kinder liege. [[mubst8 9]]
 
 ### Stimmwechsel
-In der **Pubertät** wächst der Kehlkopf. Die Stimmlippen werden länger und die Stimme wird tiefer. Vor allem bei Jungen ist das als **Stimmbruch** deutlich zu hören. [[mubst1 1]] Fachlich heißt der Stimmwechsel **Mutation**. Er verläuft bei Jungen und Mädchen verschieden. [[mubst7 971]] Bei Jungen verschieben sich die obere und die untere Grenze des Stimmumfangs nach unten. [[mubst7 976]]
+In der **Pubertät** wächst der Kehlkopf. Die Stimmlippen werden länger und die Stimme wird tiefer. Vor allem bei Jungen ist das als **Stimmbruch** deutlich zu hören. [[mubst1 1]] Fachlich heißt der Stimmwechsel **Mutation**. [[mubst26 169]]
 
-Der Zeitpunkt ist von Kind zu Kind verschieden. Einzelne Jungen sind schon mit 11 und Mädchen schon mit 10 Jahren in der Mutation. [[mubst7 977]] Während des Wachstums ist der Kehlkopf empfindlicher, und vor allem bei Jungen ist die Stimme beim Singen weniger belastbar. [[mubst7 977–978]] Regelmäßiges Singen wirkte sich aber auch in dieser Zeit günstig auf den Stimmumfang aus. [[mubst7 977]]
+Beim Singen verschiebt sich mit dem Alter vor allem bei Jungen der ganze Bereich nach unten. Zwischen 7 und 16 Jahren sank ihr höchster Ton im Mittel von rund 750 auf 400 **Hertz** (Schwingungen je Sekunde) und ihr tiefster von 195 auf 90 Hertz, beides etwa eine Oktave. Bei Mädchen sank der höchste Ton nur von 755 auf 725 und der tiefste von 200 auf 175 Hertz. [[mubst22 565]] Auch die Sprechstimme wird tiefer. Zwischen 6 und 17 Jahren sank ihre Grundfrequenz bei Mädchen von 223 auf 206 Hertz, bei Jungen von 223 auf 102 Hertz. Bei Jungen fiel sie mit 13,5 Jahren am stärksten ab, bei Mädchen ging sie fast gleichmäßig zurück. Wie weit die Stimme gesunken war, hing mit dem körperlichen Reifestand zusammen, nicht mit dem Körpergewicht oder damit, wie viel die Kinder sangen. [[mubst23 580]]
+
+Der Stimmwechsel gilt als empfindliche Phase der Stimme. [[mubst25 10]] Vor allem bei Jungen ist die Stimme beim Singen dann weniger belastbar. [[mubst7 977–978]] Bei 21 Chorknaben ließen sich Veränderungen der Sprechstimme schon sieben und fünf Monate vor Beginn der Mutation messen. Die Stimme ist demnach bereits etwa ein halbes Jahr vorher eingeschränkt. [[mubst26 169]]
 
 Weil der Kehlkopf erwachsener Männer deutlich größer ist als der von Frauen, haben Männer in der Regel die tiefere Stimme. [[mubst1 1]]
 
@@ -68,47 +72,12 @@ Mehr zum mehrstimmigen Singen steht beim Thema [Kanon](#/thema/musik/kanon).
 ### Die Stimme gesund halten
 Wird die Stimme lange überlastet, schwillt die Schleimhaut der Stimmlippen an. Sie schwingen dann unregelmäßig, und die Stimme klingt heiser oder versagt. Aus der Schwellung können **Stimmlippenknötchen** werden, kleine gutartige Verdickungen. Bei Kindern sind sie einer der häufigsten Gründe für Heiserkeit. [[mubst3 1]] Der häufigste Grund für Heiserkeit überhaupt ist eine Kehlkopfentzündung. [[mubst3 1]]
 
-Überlastet wird die Stimme etwa durch häufiges oder lautes Sprechen, durch zu viel Kraft beim Sprechen oder durch Reden gegen Lärm. Auch starke Anspannung, Brustatmung und eine ungünstige Haltung können beitragen. [[mubst3 1]]
+Überlastet wird die Stimme etwa durch häufiges oder lautes Sprechen und durch Reden gegen Lärm. [[mubst3 1]]
 
-Zum Schonen gehören Pausen zwischen den Belastungen [[mubst3 1]] und eine ruhige Umgebung statt Anreden gegen den Lärm. **Flüstern** schont nicht, es strengt die Stimmbänder stark an. Besser ist es, weniger zu sprechen. [[mubst4 1]] Hält eine Veränderung der Stimme an, spricht man von einer **Stimmstörung**. [[mubst4 1]] Erste Anlaufstelle für ärztlichen Rat ist die Praxis für Hals-Nasen-Ohrenheilkunde. [[mubst3 1]]
+Zum Schonen gehören Pausen zwischen den Belastungen [[mubst3 1]] und eine ruhige Umgebung, damit man nicht gegen Lärm anreden muss. **Flüstern** schont nicht, es strengt die Stimmbänder stark an. Besser ist es, weniger zu sprechen. [[mubst4 1]] Hält eine Veränderung der Stimme an, spricht man von einer **Stimmstörung**. [[mubst4 1]] Erste Anlaufstelle für ärztlichen Rat ist die Praxis für Hals-Nasen-Ohrenheilkunde. [[mubst3 1]]
 
 ## Typische Fehler
-- „Wenn ich heiser bin, flüstere ich, das schont die Stimme.“ Flüstern strengt die Stimmbänder stark an. [[mubst4 1]]
-- „Beim tiefen Einatmen ziehe ich die Schultern hoch.“ Diese Hochatmung verspannt Schultern und Hals. Günstig ist die Bauchatmung. [[mubst6 14]]
-- „Einen Stimmwechsel haben nur Jungen.“ Auch Mädchen kommen in die Mutation, bei Jungen ist sie nur deutlicher zu hören. [[mubst1 1]] [[mubst7 977]]
-
-## Für Kinder
-- Deine Stimme entsteht im Kehlkopf. Er sitzt im Hals. [[mubst1 1]]
-- Dort liegen zwei Stimmlippen. Wenn die Luft beim Ausatmen an ihnen vorbeiströmt, schwingen sie und machen Töne. [[mubst1 1]]
-- Mit Zunge und Mund formst du daraus Wörter und Lieder. [[mubst1 1]]
-- Steh locker: die Füße etwa so weit auseinander wie die Hüften, die Knie weich, die Schultern unten. [[mubst6 17]]
-- Vor dem Singen wärmen wir die Stimme auf. Das heißt Einsingen. [[mubst20 1]]
-- Singt einer allein, ist das ein Solo. Singen zwei, ist es ein Duett. Singt eine ganze Gruppe zusammen, ist es ein Chor. [[mubst16 1]] [[mubst17 1]] [[mubst15 1]]
-- Sehr hohe Stimmen heißen Sopran, sehr tiefe Männerstimmen heißen Bass. [[mubst9 1]] [[mubst14 1]]
-- Wenn du heiser bist, sprich weniger. Flüstern hilft nicht. [[mubst4 1]]
-
-## Aufgaben
-### ★
-1. Wo im Körper entsteht die Stimme: in der Lunge, im Kehlkopf oder in der Nase?
-   **Lösung:** im Kehlkopf
-2. Verbinde: Solo, Duett, Chor mit „zwei singen“, „eine Gruppe singt“, „einer singt allein“.
-   **Lösung:** Solo: einer singt allein. Duett: zwei singen. Chor: eine Gruppe singt.
-3. Richtig oder falsch: Wenn man heiser ist, soll man flüstern.
-   **Lösung:** falsch. Flüstern strengt die Stimme an, besser spricht man weniger.
-### ★★
-1. Ordne von hoch nach tief: Bass, Sopran, Tenor, Alt. Alle vier Wörter bezeichnen Stimmlagen. Tipp: Zuerst kommen die beiden Lagen, die meist Frauen und Kinder singen.
-   **Lösung:** Sopran, Alt, Tenor, Bass
-2. Ergänze: Beim Einatmen weitet sich der ______. Beim ______ strömt die Luft an den Stimmlippen vorbei und bringt sie zum ______.
-   **Lösung:** Brustkorb, Ausatmen, Schwingen
-3. Nenne drei Dinge, an denen man eine gute Haltung beim Singen erkennt.
-   **Lösung:** drei von: Füße hüftbreit und gleich belastet, Knie nicht durchgedrückt, Schultern locker, Bauch nicht eingezogen
-### ★★★
-1. Erkläre in zwei Sätzen, wie im Kehlkopf ein Ton entsteht.
-   **Lösung:** Die Stimmlippen werden nah zusammengeführt. Die ausströmende Luft bringt sie zum Schwingen, so entsteht der Ton.
-2. Warum haben erwachsene Männer meist eine tiefere Stimme als Frauen?
-   **Lösung:** In der Pubertät wächst der Kehlkopf und die Stimmlippen werden länger. Der Kehlkopf erwachsener Männer ist deutlich größer als der von Frauen.
-3. Nach einem lauten Schultag ist ein Kind heiser. Was kann an diesem Tag passiert sein, und was hilft jetzt?
-   **Lösung:** Die Stimme wurde durch lautes und häufiges Sprechen oder Reden gegen Lärm überlastet. Jetzt helfen Pausen und wenig Sprechen, nicht Flüstern. Auch eine Entzündung des Kehlkopfs ist möglich; bleibt die Stimme verändert, geht man zum Arzt.
+- „Wer seine Stimme schonen muss, flüstert am besten.“ Flüstern strengt die Stimmbänder stark an. Besser ist es, weniger zu sprechen. [[mubst4 1]]
 
 ## Wortschatz
 ### Körper und Stimme
@@ -130,8 +99,8 @@ Zum Schonen gehören Pausen zwischen den Belastungen [[mubst3 1]] und eine ruhig
 
 ## Unterrichtsideen
 - **Anfangston ansummen** (Kl. 1–4): Die Lehrkraft gibt mit Vorspiel oder durch Ansingen den Anfangston, die Kinder nehmen ihn summend auf. F-Dur wird als Tonart bevorzugt. [[mubst8 9]]
-- **Schön statt laut** (Kl. 1–4): Die Klasse vereinbart, dass schönes Singen vor lautem Singen geht. Zum Singen wird ermutigt, nicht gezwungen, und allein singt nur, wer möchte. [[mubst8 9]]
-- **Wetter klingt** (Kl. 1–2): Zu einem Winterlied gestalten die Kinder Klänge: Regen mit den Fingern auf Trommel oder Bank, Wind mit der Stimme, Donner auf der Trommel, Schnee mit der Handfläche über die Bank. [[mubst8 27]] → [Klanggeschichten](#/thema/musik/klanggeschichten)
+- **Schön statt laut** (Kl. 1–4): Schönes Singen geht vor lautem Singen. Zum Singen wird ermutigt, nicht gezwungen, und allein singt nur, wer möchte. [[mubst8 9]]
+- **Wetter klingt** (Kl. 1): In einer Einheit zum Winter gestalten die Kinder Wetterklänge: Regen mit den Fingern auf Trommel oder Bank, Wind mit der Stimme, Donner auf der Trommel, Schnee mit der Handfläche über die Bank. [[mubst8 27]] → [Klanggeschichten](#/thema/musik/klanggeschichten)
 
 ## Bücher und Medien
 - gesundheitsinformation.de, „Wie funktioniert der Kehlkopf?“: kurze Erklärung mit Abbildung für die eigene Vorbereitung [[mubst1 1]]

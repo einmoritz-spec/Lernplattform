@@ -60,30 +60,6 @@ Der Name eines Tanzes verrät nicht sicher, wo er entstanden ist. Dass sich die 
 
 Bei Tanzliedern und Singtänzen lässt sich oft nur sagen, wo und wann sie aufgezeichnet wurden oder verbreitet waren, und manchmal ist die Herkunft ganz unbekannt. So wird „Der Abt ist nicht zu Hause“ mit einer Aufzeichnung aus Thüringen von 1895 angegeben, der „Hasentanz“ mit einer aus dem Mühlviertel in Österreich von 1924 und der „Staffeltanz“ mit unbekannter Herkunft. [[mubtavk 37–39]]
 
-## Für Kinder
-- Tanzen heißt, sich im Rhythmus zur Musik zu bewegen. [[mubtatanz 1]]
-- Volkstänze sind Tänze, die Menschen an andere weitergegeben haben. [[mubtavt 1]]
-- Man kann im Kreis, in der Reihe oder zu zweit tanzen. [[mubtavk 34–35]]
-- Bei der Zweihandfassung stehst du deinem Partner gegenüber und hältst seine beiden Hände. [[mubtavk 35]]
-- Beim Seitgalopp machst du schnelle Schritte zur Seite und federst dabei. [[mubtavk 35–36]]
-- Die Polonaise ist ein festlicher Tanz, bei dem man schreitet. [[mubtapln 1]]
-- Beim Walzer dreht man sich zu zweit im Dreivierteltakt. [[mubtawal 1]]
-- Die Polka ist ein schneller Tanz, der in Böhmen entstanden ist. [[mubtapka 1]]
-
-## Aufgaben
-### ★
-1. Du und dein Partner steht einander gegenüber und haltet euch an beiden Händen. Wie heißt diese Fassung? **Lösung:** Zweihandfassung. [[mubtavk 35]]
-2. Ein Fuß geht zur Seite, der andere wird dazugestellt. Wie heißt der Schritt? **Lösung:** Seitstellschritt. [[mubtavk 35–36]]
-3. Welcher Tanz hat den Dreivierteltakt: die Polka oder der Walzer? **Lösung:** der Walzer. [[mubtawal 1]] [[mubtapka 1]]
-
-### ★★
-1. Wie unterscheidet sich der Seitgalopp vom Seitstellschritt? **Lösung:** Er ist rasch und hat einen leichten, federnden Absprung. [[mubtavk 35–36]]
-2. Ordne zu: Polka, Ländler, Mazurka. Böhmen, Masowien in Polen, das „Landl“ in Österreich. **Lösung:** Polka und Böhmen [[mubtapka 1]], Ländler und „Landl“ [[mubtalae 1]], Mazurka und Masowien [[mubtamaz 1]].
-
-### ★★★
-1. Jemand sagt: „Die Polonaise heißt ‚polnisch‘, also war sie sicher zuerst ein polnischer Volkstanz.“ Was spricht dagegen? **Lösung:** Der Name ist französisch, und eine direkte Entwicklung aus einem polnischen Volkstanz ist wenig wahrscheinlich. Vermutlich entstand sie als höfischer Tanz außerhalb Polens. [[mubtapln 1]]
-2. Warum kann ein Walzer ein Gesellschaftstanz sein und trotzdem beim Volkstanz vorkommen? **Lösung:** Er gehört zu den bürgerlichen Tänzen, die ab der Mitte des 19. Jahrhunderts zu den älteren ländlichen Tänzen hinzukamen und teilweise als Volkstänze gepflegt werden. [[mubtamlv 1]] [[mubtawal 1]]
-
 ## Unterrichtsideen
 - **Von der Faschingspolonaise zum höfischen Schreittanz** (Kl. 3–4): Zuerst zieht die Klasse singend in einer langen Schlange durch den Raum, auch über Hindernisse. Dann lernt sie die höfische Polonaise kennen, übt die Figuren zunächst ohne Musik, eventuell zur Handtrommel, und setzt sie dann zur Musik zusammen. Ein sicheres Kind führt an, Krepp-Streifen am Boden helfen beim Orientieren. [[mubtahh 9]]
 - **Schneeflöckchen im Kreis** (Kl. 1–2): Zum Lied „Schneeflöckchen, Weißröckchen“ geht der Kreis erst in die Tanzrichtung und dann zurück, zieht zur Mitte, die Kinder drehen sich, bilden mehrere kleine Kreise und hocken sich am Ende verteilt „schlafen“. [[mubtalsa 28]]
