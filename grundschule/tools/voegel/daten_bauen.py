@@ -2,6 +2,7 @@
 ORTE: w schwimmt, u steht am Ufer im flachen Wasser, p Pfahl im See, b Boden der Wiese, z Zaunpfosten, a Ast am Rand, t Suche und Symbole, k klettert an Symbolen, l fliegt durch
 Küste: kueste in daten.json (0 bis 3 für Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel) und stufe (1 oft, 2 ab und zu, 3 selten).
 wald in daten.json (0 bis 3): wie gern die Art auf der Waldlichtung ist
+schilf in daten.json (0 bis 9) und sf: wie gern die Art im Schilf ist und auf welchen Plätzen (wasser, gasse, bucht, kante, schlamm, totholz, knick, halm, luft)
 selten (für See, Wiese und Wald): 1 ab und zu, 2 Glücksfall"""
 import json, os
 hier = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(hier + "/daten.json")); KLEID = json.load(open(hier + "/kleider.json"))
@@ -25,17 +26,18 @@ SELTEN = set("knaekente kolbenente zwergsaeger seeadler fischadler wiedehopf sei
 fr = {os.path.basename(f)[:-5] for f in os.listdir(hier + "/../../bilder/voegel") if f.endswith("-w.webp")}
 aus = {}
 for k, v in D.items():
-    a = {"n": v["name"], "l": v["latein"], "g": G.get(k, "sing"), "m": [i + 1 for i, x in enumerate(v["monate"]) if x], "cm": round(v["laenge"]), "sw": round(v["spannweite"]), "o": ORTE[k], "j": "".join(map(str, v["monate"])), "h": "".join(str(v["zeit"][z]) for z in ("daemmerung", "morgen", "tag", "abend", "nacht")), "r": f"{v['see']}{v['wiese']}{v.get('wald', 0)}"}
+    a = {"n": v["name"], "l": v["latein"], "g": G.get(k, "sing"), "m": [i + 1 for i, x in enumerate(v["monate"]) if x], "cm": round(v["laenge"]), "sw": round(v["spannweite"]), "o": ORTE[k], "j": "".join(map(str, v["monate"])), "h": "".join(str(v["zeit"][z]) for z in ("daemmerung", "morgen", "tag", "abend", "nacht")), "r": f"{v['see']}{v['wiese']}{v.get('wald', 0)}{v.get('alpen', 0)}{v.get('fluss', 0)}{v.get('schilf', 0)}"}
     if k in ("waldkauz", "schleiereule", "raufusskauz"): a["zeit"] = "nacht"
     if k + "-w" in fr: a["f"] = [["m", "Männchen"], ["w", "Weibchen"]]
     if k in KLEID: a["kl"] = [[x["kleid"], x["wer"], x["monate"]] for x in KLEID[k]]
     if v.get("selten") or k in SELTEN: a["selten"] = v.get("selten", 1)
     if v["trupp"][1] > 2: a["t"] = v["trupp"]
+    if "sf" in v: a["sf"] = v["sf"]
     if "kueste" in v: a["ku"] = "".join(str(v["kueste"][x]) for x in ("meer", "spuelsaum", "strand", "duene", "salzwiese", "himmel")); a["ks"] = v["stufe"]
     if "monate_kueste" in v: a["kj"] = "".join(map(str, v["monate_kueste"])); a["m"] = [i + 1 for i in range(12) if v["monate"][i] or v["monate_kueste"][i]]
     a["satz"] = v["satz"]; aus[k] = a
 Z = ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False, separators=(',', ':'))}" for k, v in aus.items())
-open(hier + "/../../js/szene-voegel-daten.js", "w").write('/* Erzeugt von tools/voegel/daten_bauen.py, nicht von Hand ändern. Quellen: tools/voegel/daten.json. Kennungen nie umbenennen (Sammlung).\n   n Name, l lateinisch, g Gruppe, m Monate, cm Länge, sw Spannweite, o Orte, j Häufigkeit je Monat, kl Kleider außer dem gewöhnlichen [Name, wer (m, w oder leer für beide), je Monat 0 nie, 1 Umfärbung, 2 alle], h je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), r See, Wiese und Wald, selten 1 ab und zu oder 2 Glücksfall, t Truppgröße, ku Küste (Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel), ks dort 1 oft bis 3 selten, kj Häufigkeit je Monat an der Küste */\nwindow.SzVogelArten = {\n' + Z + "\n};\n")
+open(hier + "/../../js/szene-voegel-daten.js", "w").write('/* Erzeugt von tools/voegel/daten_bauen.py, nicht von Hand ändern. Quellen: tools/voegel/daten.json. Kennungen nie umbenennen (Sammlung).\n   n Name, l lateinisch, g Gruppe, m Monate, cm Länge, sw Spannweite, o Orte, j Häufigkeit je Monat, kl Kleider außer dem gewöhnlichen [Name, wer (m, w oder leer für beide), je Monat 0 nie, 1 Umfärbung, 2 alle], h je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), r See, Wiese, Wald, Alpen, Fluss (je 0 bis 3) und Schilf (0 bis 9), sf Plätze im Schilf, selten 1 ab und zu oder 2 Glücksfall, t Truppgröße, ku Küste (Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel), ks dort 1 oft bis 3 selten, kj Häufigkeit je Monat an der Küste */\nwindow.SzVogelArten = {\n' + Z + "\n};\n")
 for k, l in KLEID.items():
     assert k in D, k
     for x in l: assert len(x["monate"]) == 12 and set(x["monate"]) <= set("012") and x["wer"] in ("", "m", "w"), (k, x)

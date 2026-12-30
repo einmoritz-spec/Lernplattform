@@ -8,10 +8,12 @@ const GAESTE = {
   wiese: [["reh", 1.7, "feld"], ["hase", 1.5, "hang"], ["fuchs", .8, "feld"], ["wildschwein", .22, "feld"], ["hirsch", .10, "feld"], ["igel", .8, "hang"], ["hermelin", .4, "hang"], ["feldhamster", .5, "hang"], ["wolf", .05, "feld"]],
   see: [["biber", 1.6, "wasser"], ["otter", .3, "wasser"], ["biber", .5, "hang"], ["otter", .25, "hang"], ["murmeltier", 1.1, "hang"], ["gaemse", .8, "hang"], ["reh", .5, "hang"], ["waschbaer", .5, "hang"], ["hirsch", .06, "hang"]],
   kueste: [["seehund", 1.5, "strand"], ["kegelrobbe", 1.1, "strand"], ["seehund", .8, "wasser"], ["schweinswal", .6, "wasser"], ["kaninchen", 1.6, "hang"], ["hase", .35, "hang"]],
+  /* Schilf: beide schwimmen durch die Gassen */
+  schilf: [["biber", .8, "gasse"], ["otter", .4, "gasse"]],
   wald: [["waschbaer", .35, "feld"], ["luchs", .08, "feld"], ["wolf", .04, "feld"]]   // zusätzlich zu den neun Waldarten
 };
 /* Wie oft in einem Zeitfenster überhaupt jemand kommt: Säugetiere sollen etwas Besonderes bleiben. Im Wald gelten die Werte der Kanäle */
-const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35] };
+const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35], schilf: [.45, .35] };
 
 /* Freie Wasserfläche auf der Höhe y, von links nach rechts */
 function frei(st, y) {
