@@ -210,8 +210,8 @@ function gruendle(m, r) { const { x, y, re, s } = m, d = zw(r, 2.4, 5.5); ringe(
 function tauche(m, r, dx) {
   const { x, y, s } = m, re = m.re, h = m.b.F.t1[5] * mass(m, s) + 6, W = gang(m.b, "w0", "t1", re); spritz(m, m.t + .3, x + (re ? 8 : -8) * s, y, .7); stueck(m, .74, u => ({ x: x + (re ? 1 : -1) * 16 * s * Math.max(0, u - .24), y, ...schau(W, sanft(klemm(u / .42))), s, nass: true, sink: h * weich(.3, .74, u) }));
   stueck(m, zw(r, 4.5, 11), () => null); const [a, b] = freiesWasser(y); m.x = klemm(x + dx, a + 40, b - 40); const X = m.x, H = m.b.F.w0[5] * mass(m, s) + 3; ringe(m, m.t, X, y, .9, 3);
-  const fang = hat(m, "y4") && r() < .4, p = posen(m, fang ? [[0, "y0"], [zw(r, .9, 1.5), "y3"], [2.3, "y4"], [2.6, "w3"], [3.3, "w0"]] : [[0, "w3"], [.55, "w0"]]);   // manchmal mit Fisch, der gleich geschluckt wird
-  stueck(m, fang ? 3.7 : .95, u => ({ x: X, y: y + Math.sin(u * 9) * 2 * Math.max(0, 1 - u), ...p(u, re), s, nass: true, sink: H * (1 - weich(0, .34, u)) }));
+  const fang = hat(m, "y4") && r() < .45, fd = zw(r, 3.5, 6), p = posen(m, fang ? [[0, "y0"], [fd - 1.3, "y3"], [fd, "y4"], [fd + .3, "w3"], [fd + 1, "w0"]] : [[0, "w3"], [.55, "w0"]]);   // manchmal mit Fisch. Den hält er ein paar Sekunden, damit man ihn sieht und antippen kann
+  stueck(m, fang ? fd + 1.4 : .95, u => ({ x: X, y: y + Math.sin(u * 9) * 2 * Math.max(0, 1 - u), ...p(u, re), s, nass: true, sink: H * (1 - weich(0, .34, u)) }));
 }
 const SCHREITER = { test: id => /reiher$/.test(id) || id !== "kormoran" && !!IDX?.[id]?.f.x2 };   // hat eigene Schrittbilder
 /* Truppgröße aus den Daten (t), höchstens max */
@@ -559,8 +559,14 @@ function wendebild(m, z, fr) {
   const g = z.gier < 0 ? misch(-14, -90, z.gier / -90) : misch(-14, 90, z.gier / 90), p = /^f(\d)/.exec(fr)?.[1]; z.blick = -14; if (p === undefined) return null; const b = Math.abs(g + 14) > 8 && wendeblatt(m.b.n); if (!b?.da) return null;
   let j = -1, best = Math.abs(g + 14); b.r.forEach((x, i) => { if (Math.abs(x - g) < best) { best = Math.abs(x - g); j = i; } }); const f = b.b[j + "." + p]; if (!f) return null; z.blick = b.r[j]; return { img: getoent(b), f, q: b.f };
 }
+/* Von Nahem hat er den Fisch schon gefressen (vogel3d-fang.js): Dann ist er auch hier für diesen Fang weg */
+function ohneFisch(m, z) {
+  if (m.satt === true) m.satt = T; if (Math.abs(T - m.satt) > 8000) { m.satt = 0; return z; }
+  const o = f => f && f.replace(/^y\d.*$/, z.nass && !z.ganz ? "w0" : "s0").replace(/^F/, "f").replace(/^A/, "a"); return { ...z, fr: o(z.fr), vor: o(z.vor) };
+}
 function maleVogel(c, m, z) {
   if (z.loch) { const l = z.loch; SzHoehle.imLoch(c, l, () => maleVogel(c, m, { ...z, loch: null }), st); const s = sicht.at(-1); if (s?.m === m) Object.assign(s, { z, x0: l.x - l.w * 1.1, x1: l.x + l.w * .6, y0: l.y - l.h * .8, y1: l.y + l.h * .6 }); return; }
+  if (m.satt) z = ohneFisch(m, z);
   const b = m.b; if (!b.da) return; const ein = klemm((performance.now() - b.da) / 700) * (z.al ?? 1), img = getoent(b), re = reaktion && reaktion.m === m && performance.now() < reaktion.bis && !z.luft; let fr = z.fr, vor = z.vor, mi = z.mi; if (re && /^[ws][0-36](~|$)/.test(fr)) { const x = z.nass ? "w1" : m.nur === "k" ? "s2" : "s1", n = performance.now(); if (b.F[x]) ({ fr, vor, mi } = schau(gang(b, fr, x), sanft(klemm(Math.min(n - reaktion.ab, reaktion.bis - n) / 220)))); }
   let f = b.F[fr] || b.F[z.luft ? "f8" : z.nass ? "w0" : "s0"] || Object.values(b.F)[0], wimg = null, k; const km = mass(m, z.s); k = km / (f[6] || 1); const fv = vor && mi < 1 ? b.F[vor] : null, hopp = re ? Math.sin(klemm((performance.now() - reaktion.ab) / 260) * Math.PI) * 4 * z.s : 0, X = z.x, Y = z.y - (z.nass ? 0 : hopp), dir = z.re ? 1 : -1;
   c.save(); c.translate(X, Y);
@@ -642,5 +648,5 @@ const stoerer = [(a, b) => st && Szene.E.tiere && window.SzTiere?.stoert(a, b) |
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 if (window.StartVorab?.mit("voegel")) index();   // beim Laden: Verzeichnis holen, während die Landschaft noch entsteht
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
-return { geladen, bereit: () => !an || !Szene.E.voegel || !!IDX, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
+return { get meer() { return !!st?.meer; }, geladen, bereit: () => !an || !Szene.E.voegel || !!IDX, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
 })();
