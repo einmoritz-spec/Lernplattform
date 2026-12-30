@@ -113,7 +113,7 @@ window.Sammlung = (() => {
     const nr = c.bildNr = (c.bildNr || 0) + 1, I = await (stempel[ordner] ||= fetch(ordner + "portraet/index.json").then(r => { if (!r.ok) throw new Error("index " + r.status); return r.json(); }).catch(() => { delete stempel[ordner]; return {}; }));
     const zeig = i => { if (c.bildNr !== nr) return; const x = c.getContext("2d"), k = Math.min(c.width * .92 / i.naturalWidth, c.height * .9 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; x.clearRect(0, 0, c.width, c.height); x.imageSmoothingQuality = "high"; x.drawImage(i, (c.width - w) / 2, (c.height - h) / 2, w, h); c.classList.add("da"); };
     const alt = () => hole(ordner + name + "-p.webp").then(zeig); if (!I[name]) return alt(); const u = ordner + "portraet/" + name, s = ".webp?" + I[name], klein = hole(u + "-k" + s); if (Math.max(c.width, c.height) <= 620) return klein.then(zeig, alt);
-    let fertig = false; klein.then(i => { if (!fertig) zeig(i); }, () => { }); try { const i = await hole(u + s); fertig = true; zeig(i); } catch { await klein.catch(alt); }
+    let fertig = false; klein.then(i => { if (!fertig) zeig(i); }, () => { }); try { const i = await hole(u + s); await c.ruhe; fertig = true; zeig(i); } catch { await klein.catch(alt); }
   }
   const leinwand = (art, id, f, fremd) => `<canvas data-art="${art}" data-id="${esc(id)}" data-f="${esc(f || "")}"${fremd ? " data-schatten" : ""} aria-hidden="true"></canvas>`;
   function maleAlle(el) { const io = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { io.unobserve(x.target); male(x.target); } }), { rootMargin: "300px" }); el.querySelectorAll("canvas[data-art]").forEach(c => io.observe(c)); }
@@ -131,7 +131,7 @@ window.Sammlung = (() => {
       <div class="sm-kopf">${da.length > 1 ? `<div class="sm-wahl">${da.map(a => `<a href="#/sammlung/${a}"${a === art ? ' class="an" aria-current="page"' : ""}>${ARTEN[a][0]}</a>`).join("")}</div>` : ""}<p><b>${hab.length}</b> von ${alle.length} entdeckt</p></div>
       ${hab.length ? teil("", hab, karte) : `<p class="sm-leer">Tippe auf der Startseite ${{ vogel: "einen Vogel", pflanze: "eine Pflanze", tier: "ein Säugetier" }[art]} an und löse den Namen auf. Dann steht ${{ vogel: "er", pflanze: "sie", tier: "es" }[art]} hier.</p>`}
       ${teil(art !== "pflanze" ? "Gerade unterwegs" : "Gerade zu finden", nun, umriss)}${teil("Zu einer anderen Jahreszeit", spaeter, umriss)}</div>`;
-    maleAlle(ziel);
+    maleAlle(ziel); if (art === "vogel") stimmen().catch(() => { });   // damit die Großansicht gleich weiß, ob der Knopf dazugehört
     ziel.querySelector(".sm").addEventListener("click", e => { const k = e.target.closest("a.sm-k"); if (!k || e.ctrlKey || e.metaKey) return; e.preventDefault(); const i = decodeURIComponent(k.hash.split("/")[3]); gross(art, i, fund(i), k); });
     /* gesehen: der Punkt im Menü geht weg, „Neu“ bleibt bis zum nächsten Besuch stehen */
     const y = lies(); let m = false; for (const i of hab) if (!y[art + ":" + i].g) { y[art + ":" + i].g = 1; m = true; } if (m) schreib(y);
@@ -140,8 +140,36 @@ window.Sammlung = (() => {
 
   /* ---------- Großansicht ---------- */
   let tafel = null, herkunft = null;
-  function zu() { tafel?.remove(); tafel = null; if (herkunft?.isConnected) herkunft.focus({ preventScroll: true }); herkunft = null; }
-  const stimmen = async A => { const { arten } = await (await fetch("daten/arten/voegel.json")).json(); return arten.find(a => a.latein === A.l); };
+  /* Das Blatt fährt am Handy von unten herein und wieder hinaus, am Computer hebt es sich nur leicht. Bewegt werden allein transform und opacity,
+     und während der Fahrt ändert sich im Blatt nichts: Höhe und Bild stehen vorher fest, Scharfes und Gerechnetes kommt danach (canvas.ruhe) */
+  const unten = matchMedia("(max-width:640px)"), ruhig = matchMedia("(prefers-reduced-motion:reduce)");
+  const fern = () => ruhig.matches ? { transform: "none", opacity: 0 } : unten.matches ? { transform: "translateY(100%)", opacity: 1 } : { transform: "translateY(26px) scale(.985)", opacity: 0 };
+  const wo = e => { const s = getComputedStyle(e); return { transform: s.transform, opacity: s.opacity }; };
+  function fahre(el, auf) {
+    const b = $(".sm-blatt", el), d = $(".sm-dunst", el), v = auf ? fern() : wo(b), v2 = auf ? 0 : wo(d).opacity, w = { duration: ruhig.matches ? 120 : auf ? unten.matches ? 420 : 280 : unten.matches ? 260 : 180, easing: auf ? "cubic-bezier(.2,.85,.25,1)" : "cubic-bezier(.4,0,.8,.6)", fill: "both" };
+    if (auf) $("canvas", el) && getComputedStyle($("canvas", el)).opacity;   // Bild steht schon, es soll nicht während der Fahrt einblenden
+    el.classList.add("an"); const l = [b.animate([v, auf ? { transform: "none", opacity: 1 } : fern()], w), d.animate([{ opacity: v2 }, { opacity: auf ? 1 : 0 }], { ...w, easing: "ease-out" })];
+    return Promise.all(l.map(a => a.finished)).then(() => { if (auf) l.forEach(a => a.cancel()); }, () => { });
+  }
+  /* weich: hinausfahren, sonst sofort weg (Seitenwechsel) */
+  function zu(weich) {
+    const el = tafel; tafel = null; if (el) { if (weich === true && el.classList.contains("an")) { el.hidden = false; el.inert = true; fahre(el, false).then(() => el.remove()); } else el.remove(); }
+    if (herkunft?.isConnected) herkunft.focus({ preventScroll: true }); herkunft = null;
+  }
+  let stimmListe = null, stimmNamen = null;
+  const stimmen = () => stimmListe ||= fetch("daten/arten/voegel.json").then(r => { if (!r.ok) throw new Error("voegel " + r.status); return r.json(); }).then(({ arten }) => stimmNamen = new Set(arten.map(a => a.latein))).catch(e => { stimmListe = null; throw e; });
+  /* Das Bild der Karte groß in die Leinwand, eingepasst wie das spätere: steht sofort da, bis das scharfe gerechnet ist */
+  function vomKaertchen(c, k) {
+    const q = k?.querySelector("canvas.da"); if (!q?.width || !c.clientWidth) return false; const W = q.width, H = q.height, d = q.getContext("2d").getImageData(0, 0, W, H).data; let x0 = W, y0 = H, x1 = -1, y1 = -1;
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (d[(y * W + x) * 4 + 3] > 12) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } if (x1 < x0) return false;
+    const f = Math.min(3, devicePixelRatio || 1), B = c.width = c.clientWidth * f, h = c.height = c.clientHeight * f, b = x1 - x0 + 1, t = y1 - y0 + 1, m = Math.min(B / b, h / t) / 1.1, g = c.getContext("2d"); g.imageSmoothingQuality = "high"; g.drawImage(q, x0, y0, b, t, (B - b * m) / 2, (h - t * m) / 2, b * m, t * m); c.classList.add("da"); return true;
+  }
+  /* Anderes Kleid oder schärferes Bild: Das alte bleibt stehen, bis das neue gezeichnet ist, dann blendet es über */
+  function wechsle(el, f) {
+    const p = $(".sm-platz", el), alt = [...p.children], c = alt[0].cloneNode(); c.classList.remove("da", "geht"); c.dataset.f = f; p.prepend(c);
+    const da = new MutationObserver(() => { if (!c.classList.contains("da")) return; da.disconnect(); if (c !== p.firstChild) return c.remove(); alt.forEach(a => a.classList.add("geht")); setTimeout(() => alt.forEach(a => a.remove()), 420); }); da.observe(c, { attributes: true, attributeFilter: ["class"] });
+    return male(c);
+  }
   /* Auswahl im großen Bild: Männchen und Weibchen, dazu die Kleider nach Jahreszeit (A.kl) */
   function kleider(A) {
     const L = (A.f || []).slice(); for (const [k, wer] of A.kl || []) {
@@ -152,22 +180,30 @@ window.Sammlung = (() => {
   function gross(art, id, F, woher) {
     const A = Q[art].ART[id], s = monate(A), h = jetzt().getMonth(), el = tafel = document.createElement("div"), f0 = F.f?.[0] || A.f?.[0]?.[0] || "", W = kleider(A); el.className = "overlay sm-gross"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", A.n);
     const groesse = A.cm ? `${A.cm} cm lang` : A.h ? `bis ${A.h} cm hoch` : "", mal = +F.n > 1 ? `, seitdem an ${+F.n - 1 === 1 ? "einem weiteren Tag" : `${+F.n - 1} weiteren Tagen`} gesehen` : "";
-    el.innerHTML = `<div class="sm-blatt"><button type="button" class="sm-zu" aria-label="Schließen">${svg('<path d="M6 6l12 12M18 6 6 18"/>')}</button>
-      <div class="sm-bild">${leinwand(art, id, f0)}${W.length > 1 ? `<div class="sm-wahl klein">${W.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
+    const knopf = `<div><button type="button" class="knopf" data-mehr>${svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/>')}<span>Fotos und Stimme</span></button></div>`, stimme = art === "vogel" && A.l && window.Artenstimmen, gleich = stimme && stimmNamen?.has(A.l);
+    el.innerHTML = `<i class="sm-dunst"></i><div class="sm-blatt"><button type="button" class="sm-zu" aria-label="Schließen">${svg('<path d="M6 6l12 12M18 6 6 18"/>')}</button>
+      <div class="sm-bild"><div class="sm-platz">${leinwand(art, id, f0)}</div>${W.length > 1 ? `<div class="sm-wahl klein">${W.map(([k, n]) => `<button type="button" data-kleid="${esc(k)}"${k === f0 ? ' class="an"' : ""} aria-pressed="${k === f0}">${esc(n)}</button>`).join("")}</div>` : ""}</div>
       <div class="sm-text"><h2>${esc(A.n)}</h2><p class="sm-lat">${esc(A.l || "")}${A.l && groesse ? " · " : ""}${groesse}</p>
         <div class="sm-jahr" role="img" aria-label="${art !== "pflanze" ? "Zu sehen" : "Blüht"}: ${spanne(A)}">${MONATE.map((m, i) => `<i class="${s.has(i) ? "an" : ""}${i === h ? " jetzt" : ""}"><span>${m[0]}</span></i>`).join("")}</div>
-        ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun"></div></div></div>`;
-    herkunft = woher; document.body.append(el); male($("canvas", el)); $(".sm-zu", el).focus({ preventScroll: true });
+        ${A.satz ? `<p>${esc(A.satz)}</p>` : ""}<p${A.satz ? ' class="sm-wann"' : ""}>Entdeckt am ${datum(F.e)}${mal}.</p><div class="sm-tun${gleich ? " da" : ""}">${gleich ? knopf : ""}</div></div></div>`;
+    herkunft = woher; document.body.append(el); $(".sm-zu", el).focus({ preventScroll: true });
+    /* Pflanzen werden gerechnet, das hält kurz alles an: solange steht das Bild der Karte da. Vögel und Säugetiere haben ihr kleines Bild schon, das große wartet die Fahrt ab */
+    const c0 = $("canvas", el), karte = art === "pflanze" && vomKaertchen(c0, woher); let still; c0.ruhe = new Promise(r => { still = r; });
+    const erstes = karte ? null : new Promise(r => { if (art === "pflanze") return r(); male(c0); new MutationObserver((_, o) => { o.disconnect(); r(); }).observe(c0, { attributes: true, attributeFilter: ["class"] }); });
+    Promise.race([Promise.all([erstes, stimme && !stimmNamen && stimmen().catch(() => { })]), new Promise(r => setTimeout(r, 200))]).then(async () => {
+      if (tafel !== el) return; if (stimme && stimmNamen?.has(A.l) && !$("[data-mehr]", el)) { const t = $(".sm-tun", el); t.innerHTML = knopf; t.classList.add("da"); }
+      await fahre(el, true); still(); if (tafel !== el) return; if (art === "pflanze") { if ($("canvas", el) === c0) wechsle(el, f0); }
+      if (stimme && !stimmNamen) stimmen().then(n => { if (n.has(A.l) && tafel === el) { const t = $(".sm-tun", el); t.innerHTML = knopf; t.offsetHeight; t.classList.add("da"); } }).catch(() => { });
+    });
     el.addEventListener("click", e => {
-      const k = e.target.closest("[data-kleid]"); if (k) { el.querySelectorAll("[data-kleid]").forEach(x => { x.classList.toggle("an", x === k); x.setAttribute("aria-pressed", x === k); }); const c = $("canvas", el); c.dataset.f = k.dataset.kleid; male(c); return; }
+      const k = e.target.closest("[data-kleid]"); if (k) { el.querySelectorAll("[data-kleid]").forEach(x => { x.classList.toggle("an", x === k); x.setAttribute("aria-pressed", x === k); }); if ($("canvas", el).dataset.f !== k.dataset.kleid) wechsle(el, k.dataset.kleid); return; }
       if (e.target.closest("[data-mehr]")) { Artenstimmen.auf({ sammlung: "voegel", latein: A.l, name: A.n }); return; }
       if (e.target === el || e.target.closest(".sm-zu")) schliessen();
     });
     /* Verschwindet das Fenster durch Esc oder „Zurück“, gehört auch die Adresse zurück */
     new MutationObserver(() => { if (el.hidden && tafel === el) schliessen(); }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
-    if (art === "vogel" && A.l && window.Artenstimmen) stimmen(A).then(a => { if (a && tafel === el) $(".sm-tun", el).innerHTML = `<button type="button" class="knopf" data-mehr>${svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/>')}<span>Fotos und Stimme</span></button>`; }).catch(() => { });
   }
-  function schliessen() { zu(); const p = location.hash.split("/"); if (p[1] === "sammlung" && p[3]) history.replaceState(history.state, "", `#/sammlung/${p[2]}`); }
+  function schliessen() { zu(true); const p = location.hash.split("/"); if (p[1] === "sammlung" && p[3]) history.replaceState(history.state, "", `#/sammlung/${p[2]}`); }
   document.addEventListener("keydown", e => { if (!tafel || document.querySelector("#artenstimmen:not([hidden])")) return;
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); schliessen(); }
     else if (e.key === "Tab") { const l = [...tafel.querySelectorAll("button")], i = l.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === l.length - 1) { e.preventDefault(); l.at(e.shiftKey ? -1 : 0).focus(); } } }, true);

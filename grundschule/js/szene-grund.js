@@ -3,7 +3,7 @@
    js/szene.js baut darauf auf und blendet die gezeichnete Landschaft über die Flächen. */
 /* Wo die großen Bilder der Startseite liegen (bilder/voegel, tiere, wald, pflanzen und neue Landschaften): online in der Schwesterseite „Lernplattform-Dateien“,
    dort im Ordner docs/, weil eine GitHub-Seite höchstens 1 GB groß sein darf. Gleicher Server, gleiche Herkunft. Lokal und in der Windows-App wie bisher neben der App
-   (Verknüpfungen: tools/bilder_verknuepfen.sh). Neue Stellen immer BILDORT + "bilder/…" schreiben. Dieselbe Regel steht in gemeinsam/offline.js. */
+   (Verknüpfungen: tools/bilder_verknuepfen.py). Neue Stellen immer BILDORT + "bilder/…" schreiben. Dieselbe Regel steht in gemeinsam/offline.js. */
 window.BILDORT ??= /\.github\.io$/.test(location.hostname) ? "/Lernplattform-Dateien/grundschule/" : "";
 window.SzGrund = (() => {
 "use strict";
