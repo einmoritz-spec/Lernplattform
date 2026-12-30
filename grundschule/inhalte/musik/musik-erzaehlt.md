@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Karneval der Tiere, Peer Gynt, Die Moldau, Vier Jahreszeiten.
 lehrplan: th26-mu-13, th26-mu-14, th26-mu-15, th10-mu-13, th10-mu-14
 schlagworte: Programmmusik, Karneval der Tiere, Peer Gynt, Moldau, Vier Jahreszeiten
-buch: muaprogm 1 | muaabsol 1 | muasinfd 1 | muatonm 1 | mualeitm 1 | muaobers 14–21 | muawskar 5–9, 20–21, 33–34 | muathdo 3–4, 7, 9 | muaqso 1 | muamphil 19–25 | muahogw VIII–XI | muason 1 | muanwd 6, 8–9, 21, 23, 35
+buch: muaprogm 1 | muaabsol 1 | muasinfd 1 | muatonm 1 | mualeitm 1 | muaobers 14–21 | muawskar 5–9, 20–21, 33–34 | muathdo 3–4, 7, 9 | muaqso 1 | muamphil 19–25 | muahogw 1 | muason 1 | muanwd 6, 8–9, 21, 23, 35
 ---
 ## Sachinfo
 ### Programmmusik und absolute Musik
@@ -82,9 +82,9 @@ Die Musik begleitet den Fluss von den Quellen über Prag bis zur Mündung in die
 | Prag | Der Fluss strömt breit und mächtig. Ein Selbstzitat Smetanas, das auf den Prager Burgfelsen verweist, zeigt die Ankunft in der Hauptstadt an. [[muamphil 23–25]] |
 
 ### Antonio Vivaldi: Die vier Jahreszeiten
-„Die vier Jahreszeiten“ sind vier Konzerte mit Solovioline. [[muahogw VIII–IX]] Sie erschienen 1725 in Amsterdam in der Sammlung „Il cimento dell'armonia e dell'inventione“ (Opus 8). Vivaldi widmete sie dem Grafen Wenzel Morzin. In der Widmung schreibt er, die Konzerte hätten dem Grafen schon lange zuvor gefallen; neu dazu kamen Gedichte und Erläuterungen. [[muahogw VIII]]
+„Die vier Jahreszeiten“ sind vier Konzerte mit Solovioline. [[muahogw 1]] Sie erschienen 1725 in Amsterdam in der Sammlung „Il cimento dell'armonia e dell'inventione“ (Opus 8). Vivaldi widmete sie dem Grafen Wenzel Morzin. In der Widmung schreibt er, die Konzerte hätten dem Grafen schon lange zuvor gefallen; neu dazu kamen Gedichte und Erläuterungen. [[muahogw 1]]
 
-Vor jedem Konzert ist ein **Sonett** abgedruckt, ein Gedicht aus 14 Zeilen. [[muahogw X]] [[muason 1]] Buchstaben in den Noten zeigen, welche Stelle der Musik zu welcher Stelle des Gedichts gehört. [[muahogw IX]] Wer die Sonette geschrieben hat, ist nicht bekannt, vielleicht war es Vivaldi selbst. [[muahogw X]] Die Noten enthalten auch Beischriften, etwa zu einem bellenden Hund im „Frühling“, und die Musik ahmt Vogelstimmen und Gewitter nach. [[muahogw IX–XI]]
+Vor jedem Konzert ist ein **Sonett** abgedruckt, ein Gedicht aus 14 Zeilen. [[muahogw 1]] [[muason 1]] Buchstaben in den Noten zeigen, welche Stelle der Musik zu welcher Stelle des Gedichts gehört. [[muahogw 1]] Wer die Sonette geschrieben hat, ist nicht bekannt, vielleicht war es Vivaldi selbst. [[muahogw 1]] Die Noten enthalten auch Beischriften, etwa zu einem bellenden Hund im „Frühling“, und die Musik ahmt Vogelstimmen und Gewitter nach. [[muahogw 1]]
 
 ### Peter und der Wolf
 Sergej Prokofjew schrieb „Peter und der Wolf“ 1936, Uraufführung war am 2. Mai 1936. [[muanwd 6]] Eine Erzählstimme berichtet [[muanwd 6]], und jede Figur hat ihre eigenen Instrumente und ihre eigene Melodie: [[muanwd 8–9]]
