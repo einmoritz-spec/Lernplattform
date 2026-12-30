@@ -23,7 +23,7 @@ function gaemse({ winter: W, name, fein = {} }) {
     backen: [[14.4, 31, .8], [1.9, 1.5, 1.0], -36], nase: [[18.7, 29.3], [.58, .55, .74], -36],
     maul: { x: 17.3, y: x => 28.72 - .56 * (x - 18.3), kinn: 18.3, dick: .50, linie: [112, 90, 73], zunge: [[17.9, 28.5, 0], [.8, .12, .3]] },
     ohr: { ort: [12.0, 36.5, 2.45], hoch: 2.9, breit: 1.15, dick: .2, neig: 20, aus: 22, dreh: 46, spitz: .82, fein: .26 },
-    auge: { ort: [15.25, 32.25, 1.6], r: .68, tief: .64, iris: [104, 62, 30], pupille: .44, ring: [16, 11, 9], um: [52, 38, 30], richt: [.42, .08, .90] },
+    auge: { ort: [15.25, 32.25, 1.6], r: .86, tief: .76, lid: .03, schraeg: .15, weite: 1.1, braue: .3, lidrand: .04, ho: [40, 29, 23], hu: [46, 34, 27], iris: [104, 62, 30], pupille: .44, ring: [16, 11, 9], um: [52, 38, 30], richt: [.42, .08, .90] },
     vorn: { g: [[4.4, 19.4, 2.2], [2.5, 14.6, 2.6], [3.6, 7.9, 2.3], [4.0, 1.4, 2.3]], r: [3.4, 1.85, .76, .57], flach: .64, weich: 1.7, fuss: "huf", lang: 1.8, breit: .60, hufhoch: 1.1, afterweit: .82 },
     hinten: { g: [[-13.8, 20.6, 1.9], [-11.2, 15.8, 2.8], [-17.0, 9.7, 2.4], [-15.7, 1.4, 2.4]], r: [4.5, 2.5, .80, .58], flach: .62, weich: 1.8, fuss: "huf", lang: 1.8, breit: .60, hufhoch: 1.1, afterweit: .82 },
     teile: [
@@ -75,7 +75,7 @@ function gaemse({ winter: W, name, fein = {} }) {
     },
     ohrfell: (rand, innen, y) => innen ? M([150, 124, 98], [200, 178, 148], auf(.25, .8, rand)) : M(K.hals[1], K.zuegel[0], auf(.4, .95, y) * .7),
     /* Liegen: Knie nach vorn an den Bauch, Hinterfüße darunter, Ellbogen am Körper. So bleibt die Keule geschlossen */
-    wesen: { bauch: W ? 8.3 : 7.9, formen: { liegen: { fuss: [5, .3], lauf: [{ n: -1.571, k: 1.15, kipp: 0, pol: [-.6, -.2, .1] }, { n: 0, k: 0, kipp: 1.276, pol: [1, 0, .2] }] } } },
+    wesen: { bauch: W ? 8.3 : 7.9 },
   });
 }
 module.exports = { gaemse };
