@@ -98,5 +98,5 @@ function bauenGross(g, grob, bin, federn, { L, luft, ast, stamm, nass, wat, fang
     weg() { fischig(f => f.weg()); weg(); }, get fisch() { return fisch?.fisch || ""; }, get fang() { return fisch; }
   };
 }
-return { passt, hole, vorab };
+return { passt, hole, vorab, /* für js/vogelschau.js: Verzeichnis samt Federbild, ein Modell */ bereit, daten };
 })();

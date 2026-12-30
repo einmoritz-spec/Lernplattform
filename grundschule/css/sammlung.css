@@ -109,3 +109,10 @@ html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
 .gs-menue-zeile>.gs-menue-eintrag+.gs-menue-eintrag{flex:none;width:134px}
 .gs-menue-zeile>.gs-menue-eintrag:has(+.gs-menue-eintrag){padding-right:2px}
 .sm-punkt{position:absolute;left:26px;top:8px;width:9px;height:9px;border-radius:50%;background:#2f9866;box-shadow:0 0 0 2px var(--karte)}
+
+/* Einstieg in die Vogelschau (js/vogelschau.js) */
+.sm-schau{position:relative;display:flex;align-items:center;gap:14px;height:132px;margin:0 0 30px;padding:0 26px;border-radius:20px;overflow:hidden;text-decoration:none;color:#1e2633;background:linear-gradient(#dbe8ee,#eef0e6 62%,#cbd5ab 62.5%,#b9c892);-webkit-tap-highlight-color:transparent;transition:transform .18s}
+.sm-schau b{position:relative;z-index:1;flex:none;font-size:21px;font-weight:800;line-height:1.2}.sm-schau>svg{position:relative;z-index:1;flex:none;width:22px;height:22px;stroke-width:2.4}
+.sm-schau>span{flex:1;min-width:0;height:100%;display:flex;justify-content:flex-end;gap:10px}.sm-schau canvas{flex:0 1 150px;min-width:0;width:150px;height:112px;align-self:flex-end;margin-bottom:10px}
+@media (hover:hover){.sm-schau:hover{transform:translateY(-2px)}}@media (hover:none){.sm-schau:active{transform:scale(.985)}}
+@media (max-width:640px){.sm-schau{height:112px;margin-bottom:24px;padding:0 16px 0 18px;gap:8px}.sm-schau b{max-width:112px;font-size:19px}.sm-schau canvas{flex-basis:96px;height:84px}.sm-schau canvas:nth-child(n+3){display:none}}

@@ -1,0 +1,54 @@
+/* Vogelschau (js/vogelschau.js): alle Vögel in 3D, bildschirmfüllend. Die Landschaft ist immer hell, deshalb sieht die Bedienung in beiden Designs gleich aus, nur die Übersicht folgt dem Design */
+html.vs-offen{overflow:hidden}
+.vs{--glas:rgba(255,255,255,.80);--vt:#1e2633;position:fixed;inset:0;z-index:400;overflow:hidden;color:var(--vt);background:linear-gradient(#e4ebe6,#c9d3bd);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;animation:vs-auf .3s ease-out}
+@keyframes vs-auf{from{opacity:0}}
+.vs[data-kulisse=see],.vs[data-kulisse=kueste]{background:linear-gradient(#dfe9ec,#b9cccd)}.vs[data-kulisse=berge]{background:linear-gradient(#d3e1ea,#c6d0b9)}
+.vs button{-webkit-tap-highlight-color:transparent}
+.vs :focus-visible{outline:3px solid #2d6cdf;outline-offset:2px}
+.vs-bild{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .17s ease-in;touch-action:none;cursor:grab}.vs-bild.da{opacity:1;transition:opacity .32s ease-out}.vs-bild:active{cursor:grabbing}
+/* Name */
+.vs-kopf{position:absolute;left:0;top:0;max-width:calc(100% - 76px);padding:calc(22px + env(safe-area-inset-top)) 0 0 calc(28px + env(safe-area-inset-left));pointer-events:none}
+.vs-name h2{margin:0;font-size:clamp(27px,3.4vw,42px);font-weight:800;line-height:1.12;letter-spacing:-.01em;overflow-wrap:break-word;hyphens:auto}
+.vs-name p{margin:5px 0 0;font-size:15.5px;font-weight:700;line-height:1.35;color:#414b58}
+.vs-kleid{display:inline-flex;flex-wrap:wrap;margin-top:13px;padding:3px;border-radius:13px;background:var(--glas);pointer-events:auto}.vs-kleid:empty{display:none}
+.vs-kleid button{min-height:38px;padding:0 14px;border-radius:10px;font-size:14.5px;font-weight:700;color:#4b5462}.vs-kleid [aria-pressed=true]{background:#fff;color:var(--vt);box-shadow:0 1px 3px rgba(30,38,51,.16)}
+/* Ecke rechts oben */
+.vs-ecke{position:absolute;right:calc(18px + env(safe-area-inset-right));top:calc(18px + env(safe-area-inset-top));display:flex;flex-direction:column;gap:10px}
+.vs-ecke button{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--glas);font-size:14.5px;font-weight:800;transition:background .15s}.vs-ecke svg{width:21px;height:21px;stroke-width:2}
+.vs-ecke [aria-pressed=true],.vs-taten button:active{background:var(--vt);color:#fff}
+/* unten: Bewegungen, darunter die Vögel */
+.vs-unten{position:absolute;left:0;right:0;bottom:0;padding-bottom:calc(14px + env(safe-area-inset-bottom));pointer-events:none}
+.vs-taten{display:flex;gap:7px;width:max-content;max-width:100%;min-height:42px;margin:0 auto 12px;padding:0 18px;overflow-x:auto;scrollbar-width:none;pointer-events:auto}.vs-taten::-webkit-scrollbar,.vs-leiste::-webkit-scrollbar{display:none}
+.vs-taten button{flex:none;min-height:42px;padding:0 16px;border-radius:21px;background:var(--glas);font-size:15px;font-weight:700;transition:background .15s}
+.vs-wahl{display:flex;align-items:center;gap:8px;max-width:1180px;margin:0 auto;padding:0 18px;pointer-events:auto}
+.vs-alle{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:66px;height:66px;border-radius:18px;background:#fff;font-size:13px;font-weight:800;line-height:1.2;box-shadow:0 2px 10px rgba(30,38,51,.12)}.vs-alle svg{width:20px;height:20px}
+.vs-leiste{position:relative;flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;overscroll-behavior:contain;scrollbar-width:none;padding:3px;margin:-3px 0;border-radius:18px}
+.vs-leiste section{display:flex;gap:6px}.vs-leiste section+section{margin-left:14px}
+.vs-leiste h3,.vs-leiste button span,.vs-suche{display:none}
+.vs-leiste button{flex:none;display:grid;place-items:center;width:84px;height:66px;border-radius:16px;background:rgba(255,255,255,.52)}
+.vs-leiste canvas{width:76px;height:58px;opacity:0;transition:opacity .2s}.vs-leiste canvas.da{opacity:1}
+.vs-leiste [aria-current=true]{background:#fff;box-shadow:0 0 0 2.5px var(--vt)}
+@media (hover:hover){.vs-ecke button:hover,.vs-taten button:hover,.vs-leiste button:hover{background:#fff}.vs-ecke [aria-pressed=true]:hover{background:#38424f}}
+/* Übersicht: dieselbe Leiste, groß aufgeklappt */
+.vs.weit .vs-unten{top:0;padding:0;background:var(--papier);color:var(--tinte);animation:vs-hoch .28s cubic-bezier(.2,.85,.25,1)}@keyframes vs-hoch{from{transform:translateY(40px);opacity:0}}
+.vs.weit :is(.vs-taten,.vs-alle){display:none}.vs.weit .vs-wahl{flex-direction:column;align-items:stretch;gap:0;height:100%;pointer-events:auto}
+.vs.weit .vs-suche{display:flex;gap:10px;padding:calc(18px + env(safe-area-inset-top)) 0 12px}.vs-suche label{flex:1;display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border-radius:24px;background:var(--flaeche);color:var(--grau)}.vs-suche label:focus-within{outline:2.5px solid var(--akzent)}
+.vs-suche input{flex:1;min-width:0;border:0;background:none;color:var(--tinte);font:600 16.5px/1.3 Nunito,system-ui,sans-serif;outline:0;-webkit-user-select:text;user-select:text}.vs .vs-suche input:focus-visible{outline:0}.vs-suche svg{width:20px;height:20px;stroke-width:2;flex:none}.vs-fertig{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--flaeche)}
+.vs.weit .vs-leiste{display:block;overflow:hidden auto;border-radius:0;padding:4px 3px calc(30px + env(safe-area-inset-bottom));margin:0 -3px}
+.vs.weit section{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px 10px;margin:0 0 30px}
+.vs.weit h3{display:block;grid-column:1/-1;margin:8px 0 0;font-size:17px;font-weight:800}.vs.weit h3 small{margin-left:8px;font-size:14px;font-weight:700;color:var(--hell)}
+.vs.weit .vs-leiste button{width:auto;height:auto;align-content:start;gap:6px;padding:13px 6px 11px;background:var(--karte);box-shadow:var(--schatten);content-visibility:auto;contain-intrinsic-size:auto 110px}
+.vs.weit .vs-leiste button span{display:block;max-width:100%;font-size:14px;font-weight:700;line-height:1.25;overflow-wrap:break-word;hyphens:auto}.vs.weit .vs-leiste [aria-current=true]{box-shadow:0 0 0 2.5px var(--akzent)}
+.vs-nichts{margin:30px 0;text-align:center;font-weight:700;color:var(--grau)}
+.vs-meldung{position:absolute;left:50%;top:44%;max-width:min(340px,calc(100% - 40px));margin:0;padding:13px 20px;border-radius:18px;transform:translate(-50%,-50%);background:rgba(255,255,255,.94);font-weight:700;text-align:center}
+.vs.laedt::after{content:"";position:absolute;left:50%;top:44%;width:34px;height:34px;margin:-17px;border-radius:50%;border:3.5px solid rgba(255,255,255,.6);border-top-color:var(--vt);animation:vs-dreh .8s linear infinite;pointer-events:none}@keyframes vs-dreh{to{transform:rotate(1turn)}}
+@media (max-width:640px){
+  .vs-kopf{padding:calc(16px + env(safe-area-inset-top)) 0 0 18px}.vs-name p{font-size:14.5px}.vs-kleid{margin-top:10px}.vs-kleid button{min-height:40px;padding:0 11px;font-size:14px}
+  .vs-ecke{right:12px;top:calc(12px + env(safe-area-inset-top))}.vs-taten{padding:0 12px;margin-bottom:10px}.vs-wahl{padding:0 0 0 12px}.vs-leiste{padding-right:12px;border-radius:18px 0 0 18px}
+  .vs-alle{width:60px;height:60px}.vs-leiste button{width:76px;height:60px}.vs-leiste canvas{width:68px;height:52px}
+  .vs.weit .vs-wahl{padding:0 14px}.vs.weit section{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 8px}.vs.weit .vs-leiste button span{font-size:13px}
+}
+/* flaches Bild (Handy quer): Name klein, Leiste niedriger */
+@media (max-height:460px){.vs-kopf{padding-top:12px}.vs-name h2{font-size:23px}.vs-kleid{margin-top:7px}.vs-ecke{flex-direction:row-reverse}.vs-taten{margin-bottom:7px}.vs-unten{padding-bottom:8px}.vs-alle,.vs-leiste button{height:52px}.vs-leiste canvas{height:46px;width:60px}}
+@media (prefers-reduced-motion:reduce){.vs,.vs.weit .vs-unten{animation:none}.vs-bild,.vs-bild.da{transition:none}}
+
