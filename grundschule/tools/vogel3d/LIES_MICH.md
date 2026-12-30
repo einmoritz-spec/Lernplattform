@@ -60,7 +60,7 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `uebersicht.js` | viele Arten nebeneinander |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
-- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `../../js/vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
+- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `../../js/vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung. Bei Singvögeln liegt nur die Mitte des angelegten Flügels frei, Bug, Ober- und Unterkante stecken im Gefieder (aufgeplustert tiefer). Die Federn `wl` und `wr` in `vogel3d-leben.js` und `vogel3d-gross.js` lassen den Flügel mitatmen, nachfedern und ab und zu zurechtrücken. Prüfen in allen Haltungen: `node fluegel-pruefen.js bild.png <id> ...`.
 - Sparen: `B.dichte` (1 bis 0,45) zeichnet weniger, dafür breitere Federn.
 - Die Federn brauchen Kantenglättung (`antialias: true`), sonst flimmern sie.
 

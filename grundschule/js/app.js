@@ -114,8 +114,8 @@ function zaehler() {
 }
 
 /* ---------- Laden ---------- */
-/* Zwei Teile: ladenKern (Themenliste, Material) braucht jede Seite. Lehrplan, Literatur und Zeitschriften (gepackt über 0,5 MB) braucht alles außer dem
-   Arbeitsblatt-Editor: Wer den Editor direkt öffnet, bekommt sie erst danach. routeZeigen wartet auf sie, bevor eine andere Seite erscheint. */
+/* Zwei Teile: ladenKern (Themenliste, Material) braucht jede Seite. Lehrplan, Literatur und Zeitschriften (gepackt über 0,5 MB) braucht alles außer der
+   Startseite und dem Arbeitsblatt-Editor: Dort kommen sie erst danach, wie die Skripte aus js/nachher.js. routeZeigen wartet auf sie, bevor eine andere Seite erscheint. */
 const holeJson = (u, leer) => fetch(u).then(r => r.ok ? r.json() : Promise.reject(new Error(u))).catch(e => { if (leer === undefined) throw e; return leer; });
 async function ladenKern() {
   await window.Hefte?.bereit;
@@ -327,12 +327,14 @@ function hauptNeu() { const alt = haupt(), neu = alt.cloneNode(false); neu.appen
 /* const da = nochDa(); … await …; if (!da()) return;  – inzwischen weggegangen: nichts mehr zeichnen */
 const nochDa = () => { const h = haupt(); return () => h.isConnected; };
 
+/* Widgets mit Planung oder Klassenleben zeigen Lehrpläne und Zeitschriften */
+const mitRest = f => async () => { await Promise.all([ladenRest(), Nachher.holen()]); return f(); };
 function zeigeStart() {
   document.body.classList.add("startseite");
   kopf(""); unterleiste("");
   const zahl = f => Z.index.filter(t => t.fach === f && passtLand(t)).length;
   const faecher = [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), farbe: f, zahl: zahl(f) })), { id: "gestalten", name: "Unterricht gestalten", farbe: "zs-fm" }, { id: "arbeitsblatt", name: "Arbeitsblätter", farbe: "akzent", ziel: "blaetter", trenn: true }];
-  Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden, klassenleben, ladeSkript, sucheAuf });
+  Start.zeige(haupt(), { Z, LAENDER, thema, faecher, planungLaden: mitRest(planungLaden), klassenleben: mitRest(klassenleben), ladeSkript, sucheAuf });
   StartVorab.fertig();   // die Vorschau vom Laden stand schon an derselben Stelle
 }
 
@@ -1627,7 +1629,7 @@ function lupe(src, titel, t) {
 }
 
 /* ---------- Suche: js/suche.js ---------- */
-const sucheAuf = () => Suche.auf();
+const sucheAuf = () => { Suche.auf(); if (!restDa) Promise.all([ladenRest(), Nachher.holen()]).then(() => Suche.frisch()).catch(() => { }); };
 
 /* ---------- Info ---------- */
 function infoAuf() {
@@ -1776,7 +1778,7 @@ document.addEventListener("click", e => {
   KL.ausblenden(c.dataset.kwan, KL.zeigbar(c.dataset.kwan)); $("#ewTafel").innerHTML = tafelZeilen();
 });
 document.addEventListener("click", e => { if (e.target.closest?.("[data-heftesperren]")) Hefte.sperren().then(() => location.reload()); });
-function einstellungenAuf() { $("#faecher").hidden = false; window.SzeneStart?.einstellungen(); faecherZeichnen(); $("#faecherInhalt").scrollTop = 0; }
+function einstellungenAuf() { $("#faecher").hidden = false; window.SzeneStart?.einstellungen(); faecherZeichnen(); if (!restDa) ladenRest().then(() => $("#faecher").hidden || faecherZeichnen()).catch(() => { }); $("#faecherInhalt").scrollTop = 0; }
 function wahlSetzen(fn) {
   const sy = $("#faecherInhalt").scrollTop;
   fn(WAHL); ls.set("lpWahl", WAHL); landPruefen(); ls.set("land", Z.land);
@@ -2197,8 +2199,10 @@ let routeNr = 0;
 /* ---------- Seitenwechsel: erst holen, dann weich überblenden (js/uebergang.js) ---------- */
 const hashTeile = h => h.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
 /* Was die Seite zuerst zeigt: ihre Daten und Skripte, dazu die Bilder der ersten Karten */
+/* Gleich nach dem Öffnen angetippt: Der Rest fehlt noch. Die Startseite bleibt stehen, bis er da ist. Fehler meldet routeZeigen */
+const restHolen = async h => { if ((!restDa || !Nachher.da) && Z.index?.length && hashTeile(h)[0]) await Promise.all([ladenRest(), Nachher.holen()]).catch(() => { }); };
 async function vorladen(h) {
-  if (!restDa) return;
+  await restHolen(h); if (!restDa) return;
   const p = hashTeile(h), handy = matchMedia("(max-width:700px)").matches;
   if (!p[0]) await Uebergang.hoechstens(Uebergang.holen([...faecherSichtbar(), "gestalten", "arbeitsblatt"].map(f => `bilder/symbol-${f}${document.documentElement.classList.contains("gs-dunkel") ? "-dunkel" : ""}.svg`)), 260);
   else if (p[0] === "thema") {
@@ -2217,7 +2221,7 @@ async function vorladen(h) {
 /* Überblendet wird zwischen den Seiten des Portals. Tafel und Arbeitsblatt haben ihre eigene Vollbild-Anzeige,
    Klassenleben-Karten und Zeitschriften wechseln innerhalb ihrer Seite selbst. */
 function blendet(von, nach) {
-  if (!restDa || von == null || NUR_TAFEL || NUR_PLANUNG || nurAB() || GSLader.voll(GSLader.art(von)) || GSLader.voll(GSLader.art(nach))) return false;
+  if (von == null || NUR_TAFEL || NUR_PLANUNG || nurAB() || GSLader.voll(GSLader.art(von)) || GSLader.voll(GSLader.art(nach))) return false;
   const [v, n] = [hashTeile(von), hashTeile(nach)];
   return !(v[0] === n[0] && (v[0] === "zeitschriften" || v[0] === "gestalten" && v[1] === n[1] && v[2] === n[2]));
 }
@@ -2227,7 +2231,7 @@ async function wechsel() {
   if (!blendet(von, nach)) return route();
   fensterZu();   // sofort, damit ein beim Warten geöffnetes Fenster (Suche) danach offen bleibt
   const linie = setTimeout(() => document.body.classList.add("wartet"), 150);
-  try { await Uebergang.hoechstens(vorladen(nach), 2500); } finally { clearTimeout(linie); if (nr === wechselNr) document.body.classList.remove("wartet"); }
+  try { await restHolen(nach); if (nr === wechselNr) await Uebergang.hoechstens(vorladen(nach), 2500); } finally { clearTimeout(linie); if (nr === wechselNr) document.body.classList.remove("wartet"); }
   if (nr !== wechselNr) return;   // inzwischen weitergeklickt
   await Uebergang.los(() => nr === wechselNr ? route(true) : null, von, nach);
 }
@@ -2290,7 +2294,8 @@ function scrollWieder(y, gilt) {
 }
 const DATEN_FEHLEN = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`;
 async function routeZeigen(p) {
-  if (!restDa && p[0] !== "arbeitsblatt") {
+  if (p[0] && !Nachher.da) { const nr = routeNr; await Nachher.holen(); if (nr !== routeNr) return; }
+  if (p[0] && !restDa && p[0] !== "arbeitsblatt") {
     const nr = routeNr;
     try { await ladenRest(); } catch (e) { console.error(e); if (nr === routeNr) { StartVorab.weg(); haupt().innerHTML = DATEN_FEHLEN; } return; }
     if (nr !== routeNr) return;   // inzwischen weitergeklickt
@@ -2470,6 +2475,7 @@ window.Portal = { ladeSkript, cssLaden, themaBilder, zuReiter, hefte: () => Z.he
 /* ---------- Start ---------- */
 (async () => {
   binden();
+  const start = StartVorab.laeuft(); if (!start) Nachher.holen();
   /* Ziel Tafel oder Arbeitsblatt: deren Dateien gleich mitladen (gleichzeitig mit den Portaldaten), die Startanzeige zeigt den Fortschritt */
   let ziel = location.hash; try { const k = localStorage.getItem("gsp.kwOffen"); if (k && /^#\/klasse\//.test(k) && (!ziel || ziel === "#/" || ziel === "#")) ziel = k; } catch { }
   const zielArt = GSLader.art(ziel);
@@ -2483,11 +2489,11 @@ window.Portal = { ladeSkript, cssLaden, themaBilder, zuReiter, hefte: () => Z.he
     skripteLaden(EDITOR_SKRIPTE, zeigeLader("blatt", haupt(), { dunkel: blattDunkel() }), .85).catch(() => { });
   }
   try { await ABSpeicher.init(); } catch {}
-  try { await Promise.all([ladenKern(), zielArt === "blatt" ? null : ladenRest()]); } catch (e) { datenDa(); StartVorab.weg(); haupt().innerHTML = DATEN_FEHLEN; return; }
+  try { await Promise.all([ladenKern(), start || zielArt === "blatt" ? null : ladenRest(), start ? null : Nachher.holen()]); } catch (e) { datenDa(); StartVorab.weg(); haupt().innerHTML = DATEN_FEHLEN; return; }
   datenDa();
   /* war beim Schließen der App die Tafelansicht (Klassenwerkzeuge) offen, geht es dort weiter */
   try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(history.state, "", offen); } catch { }
-  route().finally(() => ladenRest().catch(() => {}));   // Editor zuerst, der Rest danach im Hintergrund
+  route().finally(async () => { if (start) await StartVorab.danach; Nachher.holen(); ladenRest().catch(() => {}); });   // Startseite oder Editor zuerst, der Rest danach im Hintergrund
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
 })();
 })();

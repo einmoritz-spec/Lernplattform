@@ -394,5 +394,7 @@ window.Suche = (() => {
   }
   /* für andere Listen (js/blaetter-uebersicht.js): Einträge mit ti (Titel) und tx (Text), beide durch glatt, mit derselben Sprache vergleichen */
   const vergleich = q => { const F = frage(q); return { klasse: F.klasse, punkte: x => passt(F, x.ti, x.tx) }; };
-  return { auf: auf_, zu, binden, glatt, vergleich };
+  /* Lehrpläne, Zeitschriften und die Skripte aus nachher.js sind erst jetzt da (app.js): neu suchen */
+  const frisch = () => { Q.lehrplan = Q.hefte = null; vorbereiten(); nachladen(); };
+  return { auf: auf_, zu, frisch, binden, glatt, vergleich };
 })();
