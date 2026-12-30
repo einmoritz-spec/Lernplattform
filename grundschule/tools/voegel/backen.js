@@ -14,7 +14,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
     while (offen.length) {
       const id = offen.shift(), p = await seite(), t = Date.now();
       const r = await p.evaluate(async ([id, nah]) => {
-        const a = ARTEN[id], L = a.laenge, v = new Vogel(a), PX = 1600, B = new Buehne(PX), B2 = new Buehne(2600), dpx = 70 * (L / 55) ** (L < 55 ? .8 : .62) * misch(2.9, 2.2, klemm(L / 90)), q = nah || dpx / L, sw = a.offen ? 2 * (a.offen.ort[2] + a.offen.arm + a.offen.hand + a.offen.hs[1]) : 0;
+        const a = ARTEN[id], L = a.laenge, v = new Vogel(a), PX = 1600, B = new Buehne(PX), B2 = new Buehne(2600), dpx = 70 * (L / 55) ** (L < 55 ? .8 : .62) * misch(2.9, 2.2, klemm(L / 90)), q = nah || dpx / L, fern = nah && L > 24 ? Math.min(1, dpx / L / nah) : 1 /* große Vögel: im Flug bleibt die gewöhnliche Dichte, sonst wird das Blatt für Handys zu groß */, sw = a.offen ? 2 * (a.offen.ort[2] + a.offen.arm + a.offen.hand + a.offen.hs[1]) : 0;
         const anker = (netz, blick, art) => {
           const { gier = 0, neig = 6, kipp = 0, roll = 0, drehpunkt, mitte: o = [0, 0] } = blick, K = a.kette, bein = a.bein;
           const P = art === "flug" ? netz.mitte : art === "wasser" ? [misch(K[0][0], K[Math.floor(a.halsAb ?? 3)][0], .5), a.linie ?? 0, 0] : [(bein?.fuss?.[0] ?? bein?.ort?.[0] ?? 0) + (bein?.zehe || 0) * .25, 0, 0];
@@ -26,7 +26,7 @@ const { chromium } = require("playwright"), fs = require("fs"), path = require("
           const D = x.getImageData(0, 0, z, z).data; let x0 = z, y0 = z, x1 = 0, y1 = 0; for (let y = 0; y < z; y++) for (let X = 0; X < z; X++) if (D[(y * z + X) * 4 + 3] > 10) { if (X < x0) x0 = X; if (X > x1) x1 = X; if (y < y0) y0 = y; if (y > y1) y1 = y; }
           const rand = x0 < 1 || y0 < 1 || x1 > z - 2 || y1 > z - 2; const [ax, ay] = anker(netz, bl, art); return { c: x.canvas, x0, y0, w: x1 - x0 + 1, h: y1 - y0 + 1, ax: +(z / 2 + ax * z / cm - x0).toFixed(1), ay: +(z / 2 - ay * z / cm - y0).toFixed(1), rand };
         };
-        const warn = [], T = bilderliste(a).map(l => { const art = l.art, f = /^k/.test(l.id) ? .62 : /^[fFr]/.test(l.id) ? .85 : 1, m = nimm(l.haltung, l.blick, art, q * f); if (m.rand) warn.push(l.id); return { id: l.id, f, ...m }; });
+        const warn = [], T = bilderliste(a).map(l => { const art = l.art, f = +((/^k/.test(l.id) ? .62 : /^[fFr]/.test(l.id) ? .85 : 1) * (art === "flug" || l.haltung.fluegel ? fern : nah && L > 80 && /~/.test(l.id) ? Math.max(fern, .55) /* Reiher: auch die kurzen Zwischenbilder kleiner */ : 1)).toFixed(3), m = nimm(l.haltung, l.blick, art, q * f); if (m.rand) warn.push(l.id); return { id: l.id, f, ...m }; });
         /* aufs Blatt legen, hohe zuerst */
         const W = Math.min(nah ? 2000 : 1400, Math.max(512, Math.ceil(Math.sqrt(T.reduce((s, m) => s + (m.w + 2) * (m.h + 2), 0)) * 1.15), ...T.map(m => m.w + 2))); let X = 0, Y = 0, H = 0; const F = {}; const O = [...T].sort((m, n) => n.h - m.h); for (const m of O) { if (X + m.w + 2 > W) { X = 0; Y += H; H = 0; } m.X = X + 1; m.Y = Y + 1; X += m.w + 2; H = Math.max(H, m.h + 2); }
         const C = document.createElement("canvas"); C.width = W; C.height = Y + H; const x = C.getContext("2d"); for (const m of O) x.drawImage(m.c, m.x0, m.y0, m.w, m.h, m.X, m.Y, m.w, m.h); for (const m of T) F[m.id] = [m.X, m.Y, m.w, m.h, m.ax, m.ay, ...(m.f !== 1 ? [m.f] : [])];
