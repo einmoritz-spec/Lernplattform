@@ -57,7 +57,7 @@ window.SzeneStart = (() => {
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
   const NAMENSCHALTER = ["namen", "Namen der Fächer", "Stehen auf der Startseite unter den Symbolen", '<rect x="6.5" y="3" width="11" height="11" rx="3"/><path d="M4 18h16M8 21.5h8"/>'];
-  const STILE = [["bunt", "Buntstift", "Ein ruhiges, gemaltes Bild, ab und zu kommt ein Tier. Braucht sehr wenig Leistung."], ["leben", "Lebendig", "Mit bewegtem Wasser, Schnee und vielen Tieren. Braucht am meisten Leistung."]];
+  const STILE = [["bunt", "Buntstift", "Ein gemaltes Bild mit Tieren, die sich langsam abwechseln. Braucht sehr wenig Leistung."], ["leben", "Lebendig", "Mit bewegtem Wasser, Schnee und vielen Tieren. Braucht am meisten Leistung."]];
   const ORTE = [["", "Zufällig"], ...Szene.ORTE.map(o => [o.id, o.n])];
   const MENGE = ["Nur ab und zu ein Tier", "Wenige Tiere", "Ein paar Tiere", "Viele Tiere, sie wechseln öfter", "Sehr viele Tiere, ständig kommen neue"];
   document.addEventListener("input", e => { const i = e.target; if (!i.matches?.("#ewStart [data-szm]")) return; E.menge = +i.value; speichern(); const t = MENGE[E.menge - 1], r = i.closest(".ew-regler"); i.setAttribute("aria-valuetext", t); r.style.setProperty("--p", (E.menge - 1) * 25 + "%"); $("b", r).textContent = E.menge; $("small", r).textContent = t; });
