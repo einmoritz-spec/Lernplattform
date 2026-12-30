@@ -1,0 +1,23 @@
+/* Wiesen-Glockenblume, Campanula patula: zarte, verzweigte Stängel, Trichter mit fünf weit ausgebreiteten spitzen Zipfeln (bis zur Hälfte geteilt), helles Violett, schmale abstehende Kelchzipfel */
+Pflanze3D.art("glockenblume", { h: 45, nah: 13, blatt: [0, 4, 2], blattnah: 14, bau(P, { b, v, s, g, klein }) {
+  const Z = Pflanze3D, { ort, stengel, abgang, schiebe, mi, hell, misch, weich, GOLD } = Z, z = () => P.z(), fuss = ort([0, 0, 0], [0, 1, 0], [0, 0, 1]), gr = "#5c8a45", G = klein ? 1.6 : 1;
+  for (let i = 0; i < 8; i++) P.blatt(abgang(schiebe(fuss, .1), i * GOLD, mi(1.25, .7, i / 8), .15), { l: P.zz(3.4, 5), b: .95, form: "spatel", zahn: { n: 6, tief: .12, art: "kerbe", ab: .3 }, bogen: .4, falte: .15, farbe: ["#7a9a55", gr], unten: hell(gr, .2), adern: 5, stark: .4, glanz: .25, flaum: .12 });
+  /* Blüte: Trichter, dessen Rand in fünf Zipfel ausläuft. Als fünf verwachsene Blätter gebaut */
+  const bluete = (K, L, o) => {
+    P.koerper(schiebe(K, -.05), { profil: [[0, .06], [.12, .15], [.42, .20], [.5, .12]].map(([x, r]) => [x * G, r * G]), form: (u, w) => [1 + .10 * Math.cos(w * 5), 0], farbe: "#6a8a4c", seiten: 15 });
+    P.kranz(schiebe(K, .38 * G), { n: 5, l: L * .52, b: .15 * G, ab: .14 * G, winkel: mi(.18, .95, o), versatz: 0, bogen: -.1, form: "lanzett", farbe: ["#6d9150", "#5b8245"], ader: "laengs", adern: 3, nu: 5, nv: 1 });
+    if (o < .06) { P.koerper(schiebe(K, .4 * G), { profil: [[0, .12], [L * .25, .24], [L * .5, .16], [L * .62, .01]], form: (u, w) => [1 + .12 * Math.cos(w * 5 + u * 3), 0], farbe: ["#a99fd0", "#8478c4", "#7063b4"], seiten: 15 }); return; }
+    const f = v > .6 ? ["#c9c2d8", "#a89cc0", "#97889e"] : ["#d9d6f2", "#b9a6e8", "#a582dc", "#9c70d4"], M = schiebe(K, .42 * G), s2 = Z.S(M);
+    /* Fünf Blätter: bis zur Hälfte verwachsen (gemeinsamer Rand), dann freie, spitz eiförmige Zipfel, die sich nach außen biegen */
+    const nT = P.t(16, 6), nQ = P.t(8, 2); for (let k = 0; k < 5; k++) { const h = P.zz(-.12, .12); P.netz(nT + 1, nQ + 1, (i, j) => { const t = i / nT, q = j / nQ * 2 - 1, y = Math.max(0, t - .42) / .58, br = (1 - Math.pow(y, 2.1)) * (1 - .12 * y), w = (k + .5 + q * .5 * br) * Math.PI * 2 / 5, r = L * (.09 + .33 * Math.pow(t, .7) + (.62 + h) * o * Math.pow(y, 1.35) - .30 * (1 - o) * y) * (1 - .10 * q * q * br * Math.min(1, t * 2)), x = L * (t * 1.02 - (.34 + h) * o * y * y) + q * q * br * y * .12 * L; const c = Math.cos(w) * r, d = Math.sin(w) * r; return [0, 1, 2].map(e => M.p[e] + M.T[e] * x + M.N[e] * c + s2[e] * d); },
+      (i, j) => { const t = i / nT, q = j / nQ * 2 - 1, c = Z.verlauf(f, .15 + t * .85); return { u: t, v: q * .3, q, c: Z.F(misch(c, "#6a4fb4", .5 * Math.exp(-q * q * 90) * (1 - t))), cu: Z.F(misch(Z.verlauf(f, t * 1.05), "#ffffff", .10)), ca: Z.F("#6a48b0") }; }, [5, 6, .35], { glanz: .22, durch: .85, ton: z(), flatter: .5 }); }
+    const E = P.stiel([M.p, schiebe(M, L * .35).p, schiebe(M, L * .66).p], { r: [.05, .06], farbe: ["#efeaf6", "#f6f2e6"], seiten: 6, glieder: 4 }).bei(1); for (let i = 0; i < 3; i++) { const q = abgang(E, i * 2.1, .7); P.stiel(stengel(q.p, q.T, .22, { bieg: 1.8, zu: Z.v.m(q.N, -1) }), { r: .035, farbe: "#faf6ec", seiten: 5, glieder: 4 }); }
+    P.faeden(M, { n: 5, l: L * .30, d: .025, von: .15, spreiz: .35, farbe: "#efe6c0", kopf: { r: .04, l: .3, farbe: "#e8d58a" } });
+  };
+  for (const [a, h, w] of [[0, 1, .05], [2.4, .72, .22]].slice(0, klein ? 1 : 2)) {
+    const zu = [Math.cos(a), 0, Math.sin(a)], H = 40 * h * mi(.6, 1, g), B = stengel([zu[0] * .2, 0, zu[2] * .2], [zu[0] * Math.sin(w), Math.cos(w), zu[2] * Math.sin(w)], H, { bieg: .12, zu: [1, 0, .5], wackel: .03, z });
+    P.stiel(B, { r: [.12, .055], farbe: ["#7f8a54", "#7d9a5a"], ecken: 5, glieder: 22 }); for (let i = 0; i < 7; i++) P.blatt(abgang(B.bei(.08 + i * .085), i * GOLD, .6, .08), { l: mi(4.2, 2, i / 7), b: .42, form: "linear", bogen: .4, falte: .3, farbe: gr, ader: "laengs", adern: 3, nu: 6, nv: 1 });
+    const n = klein ? 5 : 7; for (let i = 0; i < n; i++) { const u = i === n - 1 ? 1 : mi(.52, .93, i / (n - 1)), o = B.bei(u), wo = i === n - 1 ? o : abgang(o, i * 2.55 + a, .55, .04), l = i === n - 1 ? 1.2 : mi(8.5, 3, i / n) * h, A = stengel(wo.p, wo.T, l, { bieg: -.45, zu: Z.v.m(wo.N, -1), wackel: .04, z }); P.stiel(A, { r: .045, farbe: "#82a05f", seiten: 6 }); if (i < n - 1) P.blatt(abgang(o, i * 2.55 + a, .9, .05), { l: 1.7, b: .2, form: "linear", farbe: gr, ader: "nein", nu: 4, nv: 1 });
+      const auf = weich(0, 1, b * 1.5 - (i === n - 1 ? .0 : ((i * 3) % 5) * .13)), jung = !klein && i === n - 3; if (i === n - 1) P.merke(A.bei(1).p); bluete(A.bei(1), P.zz(2.1, 2.5) * G, jung ? 0 : s > .1 ? 0 : auf); }
+  }
+} });
