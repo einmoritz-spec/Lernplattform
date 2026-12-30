@@ -348,7 +348,15 @@ const FLAECHEN = {
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
+  /* Schilf: Farben von Hand, denn das Schilf rechnet die Grafikkarte, flaechen_farben.js misst dort nichts */
+  schilf: st => { const S = st.s, B = st.breit, D = st.hoch - st.wl, n = monatstag(st.d), K = KLEID[st.jahr], [a, b] = schilffarbe(n), hoch = n > 98 && n < 335 ? .10 + .90 * weich(96, 186, n) ** .85 : .84, alt = n < 98 || n >= 335 ? 1 : 1 - .86 * weich(130, 200, n);
+    const insel = i => { const m = schilf.meter(st, st.wl + D * i.t), h = i.h * m * .74 * Math.max(hoch, alt * .84), x0 = i.von * B, x1 = i.bis * B, y = st.wl + D * i.t, L = []; for (let j = 0; j <= 30; j++) { const u = j / 30, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r)) - h * weich(-.05, .8, r) * (.86 + .28 * rausch(u * 9, i.t * 40))]); } for (let j = 10; j >= 0; j--) { const u = j / 10, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r))]); } return { umriss: L, f: [a, b], hoehe: h * 1.1, dunst: i.t < .3 ? [.14, .10] : [.03, 0], tiefe: .85 }; };
+    return [{ oben: x => st.wl - HUEGEL[1](x + 300 * S, S, B) * (st.held ? .72 : .62), f: [K.wald, K.wald], hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.55, .80], tiefe: .15 },
+      { oben: x => st.wl - S * (14 + 40 * fbm(x / B * 5.5 + 2.1, 3.3, 3)), f: [K.wald, K.wald], hoehe: 60 * S, von0: st.wl - 60 * S, dunst: [.34, .46], tiefe: .5 }, { oben: x => st.wl - S * 9, f: [a, a], hoehe: 12 * S, dunst: [.18, .20], tiefe: .6 }, spiegeln, ...[...st.schilfland.inseln].sort((p, q) => p.t - q.t).map(insel)]; },
 };
+/* Tag im Jahr und mittlere Farbe des Schilfs oben und unten */
+const monatstag = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 1)) / 864e5) + 1;
+const schilffarbe = n => { const P = [[0, [178, 158, 118], [104, 86, 58]], [100, [178, 158, 118], [104, 86, 58]], [150, [150, 146, 96], [82, 88, 54]], [195, [96, 134, 78], [52, 76, 46]], [265, [106, 132, 80], [58, 76, 46]], [300, [176, 152, 84], [104, 88, 50]], [335, [178, 158, 118], [104, 86, 58]], [367, [178, 158, 118], [104, 86, 58]]], i = Math.max(1, P.findIndex(p => p[0] >= n)), q = (n - P[i - 1][0]) / (P[i][0] - P[i - 1][0]); const x = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join(""); return [x(mix(P[i - 1][1], P[i][1], q)), x(mix(P[i - 1][2], P[i][2], q))]; };
 /* Gebirge, Waldhang, Hügel und Ufer hinter Wasser und Wiese */
 function huegel(st, F) {
   const S = st.s, o = (nr, d = 0) => x => st.wl - HUEGEL[nr](x, S, st.breit) - d * S;

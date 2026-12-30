@@ -14,7 +14,7 @@ let kartei = null, holt = null; const PB = {};
 const monatsbild = (a, d, zu) => { const z = kartei?.[a]?.m[d.getMonth()]; return !z || z === "-" ? null : z === "o" && zu && kartei[a].s.includes("z") ? "z" : z; };
 function pflanzen(st, dann) {
   if (!kartei) { holt ||= fetch("bilder/schilf/index.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => { kartei = j; dann(); }); return false; }
-  const da = Object.keys(kartei).filter(a => monatsbild(a, st.d)); let offen = 0;
+  if (!Szene.E.blumen) return true; const da = Object.keys(kartei).filter(a => monatsbild(a, st.d)); let offen = 0;
   for (const a of da) { if (!PB[a]) { const i = PB[a] = new Image(); i.onload = i.onerror = () => { i.fertig = true; if (da.every(x => PB[x]?.fertig)) dann(); }; i.src = `bilder/schilf/${a}.webp?v=${kartei[a].v}`; } if (!PB[a].fertig) offen++; }
   return !offen;
 }
@@ -172,7 +172,7 @@ function lade(name, art, f, daten) {
 /* ---------- Schilf setzen ---------- */
 const wahl = (L, w) => L[Math.floor(w * L.length) % L.length], f1 = c => c.map(v => klemm(v / 255));
 function* setzen(st) {
-  const J = jahrlauf(st.d), zu = st.zeit && st.h.H < 4, key = [st.breit, st.hoch, J.n, zu].join(); if (key === bauKey) return; const w = wuerfel(4242), I = st.schilfland.inseln, hd = !!st.held, wi = st.jahr === "winter", D = { hn: [], hf: [], bn: [], bf: [], rn: [], rf: [], k: [], w: [], t: [], bl: [] }; halme = []; frei = []; raender = {};
+  const J = jahrlauf(st.d), zu = st.zeit && st.h.H < 4, key = [st.breit, st.hoch, J.n, zu, Szene.E.blumen].join(); if (key === bauKey) return; const w = wuerfel(4242), I = st.schilfland.inseln, hd = !!st.held, wi = st.jahr === "winter", D = { hn: [], hf: [], bn: [], bf: [], rn: [], rf: [], k: [], w: [], t: [], bl: [] }; halme = []; frei = []; raender = {};
   const setze = (x, z, L, neig, neu, rand, tief, art = "") => {
     const m = P.f / z, nah = m > (hd ? 44 : 62), r = w(), nr = halme.length, ph = w() * 40, stroh = !neu || J.winter, b = [ph, r, (.0085 + .003 * w()) * (neu ? 1 : .9), nr], a = [x, z, L, neig], g = klemm(J.gelb * 1.5 - .5 * w());
     const gruen = mix(wahl(FARBE.jung, w()), wahl(FARBE.gruen, w()), klemm(J.neu * 1.4 - .2)), hf = stroh ? wahl(FARBE.stroh, w()) : mix(mix(gruen, [150, 164, 96], .25), wahl(FARBE.gelb, w()), g * (1 - J.stroh)).map((v, i) => v + (wahl(FARBE.stroh, r)[i] - v) * J.stroh);
@@ -273,8 +273,8 @@ function dingeBauen(st) {
   /* umgestürzter Weidenstamm: ein Ende im Schilf, das andere taucht ins Wasser */
   { const [u, t] = hd ? [.315, .40] : [.272, .47]; stamm = ORT.boden(u * st.breit, P.wl + P.D * t); neu(u, t, 3.8, 1.5, .55, 0, false, x => { x.rotate(.115); x.translate(-.1, .13); SzWald.baum(x, { x: 0, y: 0, h: .50, id: "liegend" }, w); }); }
   /* Pflanzen: am Rand einer Insel [Art, Insel, Stelle 0 bis 1, davor in m] oder frei im Wasser [Art, u, t]. Was schwimmt, liegt flach: die Zeile mit der passenden Neigung, dazu auf den Blickwinkel gestaucht */
-  const zu = st.zeit && st.h.H < 4, zellen = new Map(), rein = (a, x, z) => { const K = kartei?.[a], b = PB[a], c = monatsbild(a, st.d, zu); if (!c || !b?.naturalWidth) return; const flach = K.w.length > 1, nr = Math.floor(w() * K.n), ze = nr + (flach && z < 4 ? K.n : 0), sp = Math.max(0, K.s.indexOf(c)), key = a + ze + sp; let t = zellen.get(key); if (!t) { const l = leinwand(K.b, K.h); l.getContext("2d").drawImage(b, sp * K.b, ze * K.h, K.b, K.h, 0, 0, K.b, K.h); zellen.set(key, t = textur(l)); }
-    const g = .9 + .2 * w(), q = flach ? klemm(Math.sin(Math.atan(P.h / z)) / Math.sin(K.w[z < 4 ? 1 : 0] * Math.PI / 180), .5, 1.35) : 1, k = g / K.pm; dinge.push({ t, x, z, y: -K.u * k * q - (flach ? 0 : .035), b: K.b * k, h: K.h * k * q, weht: flach ? 0 : .05, um: w() < .5 ? -1 : 1, flach }); };
+  const zu = st.zeit && st.h.H < 4, zellen = new Map(), rein = (a, x, z) => { const K = kartei?.[a], b = PB[a], c = monatsbild(a, st.d, zu); if (!c || !b?.naturalWidth || !Szene.E.blumen) return; const flach = K.w.length > 1, nr = Math.floor(w() * K.n), ze = nr + (flach && z < 4 ? K.n : 0), sp = Math.max(0, K.s.indexOf(c)), key = a + ze + sp; let t = zellen.get(key); if (!t) { const l = leinwand(K.b, K.h); l.getContext("2d").drawImage(b, sp * K.b, ze * K.h, K.b, K.h, 0, 0, K.b, K.h); zellen.set(key, t = textur(l)); }
+    const g = .9 + .2 * w(), q = flach ? klemm(Math.sin(Math.atan(P.h / z)) / Math.sin(K.w[z < 4 ? 1 : 0] * Math.PI / 180), .5, 1.35) : 1, k = g / K.pm; dinge.push({ t, x, z, y: -K.u * k * q - (flach ? 0 : .035), b: K.b * k, h: K.h * k * q, weht: flach ? 0 : .05, um: w() < .5 ? -1 : 1, flach, art: a, stufe: c, zeile: nr, hoch: (K.h - K.u) * k * q }); };
   for (const [a, i, u, vor = .1] of hd ? RAND.schmal : RAND.breit) { const R = raender[i]; if (!R) continue; const z = R.kante(u) - vor; rein(a, R.X(u, z), z); }
   for (const [a, u, t, n = 1, r = 0] of hd ? FREI.schmal : FREI.breit) for (let k = 0; k < n; k++) { const e = w() * TAU, q = Math.sqrt(w()) * r, p = ORT.boden((u + Math.cos(e) * q) * st.breit, P.wl + P.D * (t + Math.sin(e) * q * 1.3)); rein(a, p.x, p.z); }
   dinge.sort((a, b) => b.z - a.z);
@@ -299,6 +299,15 @@ function plaetze(st, zu = []) {
   for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .90, .94], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
   if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
   return platzliste = L;
+}
+/* Angetippte Pflanze, für SzPflanzen.treffer: Fensterkoordinaten, am Handy ist die Seite um scrollY verschoben */
+function treffer(x, y, r = 8) {
+  if (!gl || !werte || !st0) return null; const w = st0.held ? scrollY : 0, L = []; const A = window.SzPflanzen?.ART || {};
+  for (const d of dinge) { if (!d.art || !A[d.art]) continue; const o = ORT.ort(d.x, d.z, 0), h = d.hoch * o.m, b = d.b * o.m * (d.flach ? .46 : .30), t = d.flach ? d.h * o.m * .3 : 2; if (o.y > st0.hoch) continue; const q = Math.hypot(Math.max(0, Math.abs(o.x - x) - b), Math.max(0, o.y - h - (y + w), y + w - o.y - t)); if (q < 60) L.push({ d, q, o, h, mx: Math.abs(o.x - x) }); }
+  const T = L.filter(l => l.q <= r).sort((a, b) => a.q - b.q || a.d.z - b.d.z || a.mx - b.mx)[0]; if (!T) return null;
+  const bau = l => { SzPflanzen.hole?.(l.d.art); return SzPflanzen.einzeln?.(l.d.art, l.d.stufe, l.d.zeile, l.o.x, l.o.y, Math.max(A[l.d.art].h, 4) / 100 * l.o.m, l.d.um); }, p = bau(T); if (!p) return null;
+  const da = new Set([T.d.art]), nachbarn = []; for (const l of L.sort((a, b) => a.q - b.q)) { if (nachbarn.length > 3) break; if (l.d.flach || da.has(l.d.art)) continue; da.add(l.d.art); const n = bau(l); if (n) nachbarn.push(n); }
+  return { id: T.d.art, stufe: T.d.stufe, x: T.o.x, y: T.o.y - T.h - w, d: T.q, p, nachbarn };
 }
 /* Tiere im Raum: L = [{ m Schlüssel, c Leinwand, x, y Mitte auf der Seite, r halbe Kantenlänge, z Entfernung, sink, zug Richtung mal Stärke, lang in m, sitz: Platz, kraft }]. Sie stehen zwischen den Halmen, haben ein Spiegelbild und drücken den Halm nieder, auf dem sie sitzen */
 const felle = new Map(), gruppen = {};
@@ -330,5 +339,5 @@ function bild(c, t, st, B) {
 /* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
 function zeichne() { if (!dran) return; dran = false; tiereLaden(); male(uhr); }
 function weg() { el?.remove(); tiere = []; for (const g in gruppen) delete gruppen[g]; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
-return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
+return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();
