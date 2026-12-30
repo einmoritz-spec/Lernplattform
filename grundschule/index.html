@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="css/leer-szene.css">
 <link rel="stylesheet" href="css/druckmaterial.css">
 <link rel="stylesheet" href="css/bildschirm.css">
-<link rel="stylesheet" href="css/blatt.css">
+<link rel="nachher" href="css/blatt.css">
 <link rel="stylesheet" href="css/suche.css">
 <link rel="stylesheet" href="css/frage.css">
 <link rel="stylesheet" href="css/bildbrowser.css">
@@ -41,6 +41,34 @@
 <script src="js/frueh-kopf.js"></script>
 <script src="js/szene-grund.js"></script>
 <script src="js/start-vorab.js"></script>
+<!-- Braucht die Startseite nicht: kommt erst, wenn sie steht (js/nachher.js). Neues, das nur andere Seiten brauchen, bitte hier eintragen -->
+<script type="text/nachher" src="js/nachbarn-lkb.js"></script>
+<script type="text/nachher" src="js/nachbarn-info.js"></script>
+<script type="text/nachher" src="js/werkzeuge.js"></script>
+<script type="text/nachher" src="js/bildbrowser.js"></script>
+<script type="text/nachher" src="js/apa.js"></script>
+<script type="text/nachher" src="js/din.js"></script>
+<script type="text/nachher" src="js/nah-bild.js"></script>
+<script type="text/nachher" src="js/nah-vogel3d.js"></script>
+<script type="text/nachher" src="js/nah-saeuger3d.js"></script>
+<script type="text/nachher" src="js/nah.js"></script>
+<script type="text/nachher" src="js/thema-hefte.js"></script>
+<script type="text/nachher" src="js/druckmaterial.js"></script>
+<script type="text/nachher" src="js/pdfleser.js"></script>
+<script type="text/nachher" src="js/heftmaterial.js"></script>
+<script type="text/nachher" src="js/artenbrowser.js"></script>
+<script type="text/nachher" src="js/pflanzenfinder.js"></script>
+<script type="text/nachher" src="js/fremdbild.js"></script>
+<script type="text/nachher" src="js/mediathek.js"></script>
+<script type="text/nachher" src="js/bilddatenbanken.js"></script>
+<script type="text/nachher" src="js/pflanzenfotos.js"></script>
+<script type="text/nachher" src="js/klexikon.js"></script>
+<script type="text/nachher" src="js/artenstimmen.js"></script>
+<script type="text/nachher" src="js/weltraum.js"></script>
+<script type="text/nachher" src="js/filmplayer.js"></script>
+<script type="text/nachher" src="js/filme.js"></script>
+<script type="text/nachher" src="js/modelle.js"></script>
+<script type="text/nachher" src="js/meinefotos.js"></script>
 </head>
 <body>
 <script src="js/frueh-seite.js"></script>
@@ -81,6 +109,7 @@
 <script src="js/faecher.js"></script>
 <script src="js/start-raster.js"></script>
 <script src="js/lader.js"></script>
+<script src="js/nachher.js"></script>
 <div class="overlay" id="zsDetail" hidden><div class="zs-detail" id="zsInhalt"></div></div>
 <div class="overlay" id="spielDetail" hidden><div class="zs-detail sp-detail" id="spielInhalt"></div></div>
 <div class="overlay" id="suche" hidden>
@@ -133,16 +162,10 @@
 <script src="js/kleinbild.js"></script>
 <script src="js/themenbilder.js"></script>
 <script src="js/blatt/nachbarn-daten.js"></script>
-<script src="js/nachbarn-lkb.js"></script>
-<script src="js/nachbarn-info.js"></script>
 <script src="js/schuljahr.js"></script>
-<script src="js/werkzeuge.js"></script>
 <script src="js/blatt/speicher.js"></script>
 <script src="js/blatt/frage.js"></script>
-<script src="js/bildbrowser.js"></script>
 <script src="js/mobil.js"></script>
-<script src="js/apa.js"></script>
-<script src="js/din.js"></script>
 <script src="js/gkal.js"></script>
 <script src="js/start.js"></script>
 <script src="js/sammlung.js"></script>
@@ -158,35 +181,14 @@
 <script src="js/szene-tiere-orte.js"></script>
 <script src="js/szene-tiere.js"></script>
 <script src="js/szene-start.js"></script>
-<script src="js/nah-bild.js"></script>
-<script src="js/nah-vogel3d.js"></script>
-<script src="js/nah-saeuger3d.js"></script>
-<script src="js/nah.js"></script>
 <script src="js/wortbrowser.js"></script>
 <script src="js/suche.js"></script>
 <script src="js/thema-navigation.js"></script>
-<script src="js/thema-hefte.js"></script>
 <script src="js/thema-blaetter.js"></script>
 <script src="js/leer-szene.js"></script>
 <script src="js/merkliste.js"></script>
-<script src="js/druckmaterial.js"></script>
 <script src="js/uebergang.js"></script>
 <script src="js/app.js"></script>
-<script src="js/pdfleser.js"></script>
-<script src="js/heftmaterial.js"></script>
-<script src="js/artenbrowser.js"></script>
-<script src="js/pflanzenfinder.js"></script>
-<script src="js/fremdbild.js"></script>
-<script src="js/mediathek.js"></script>
-<script src="js/bilddatenbanken.js"></script>
-<script src="js/pflanzenfotos.js"></script>
-<script src="js/klexikon.js"></script>
-<script src="js/artenstimmen.js"></script>
-<script src="js/weltraum.js"></script>
-<script src="js/filmplayer.js"></script>
-<script src="js/filme.js"></script>
-<script src="js/modelle.js"></script>
-<script src="js/meinefotos.js"></script>
 <script src="../gemeinsam/zettel.js"></script>
 <script src="js/tafel.js"></script>
 <script src="js/tafelbild.js"></script>

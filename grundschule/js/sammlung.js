@@ -52,11 +52,12 @@ window.Sammlung = (() => {
     const t = such(e.clientX, e.clientY, e.target, e.pointerType === "mouse" ? 8 : 24); ab = { x: e.clientX, y: e.clientY, z: e.timeStamp, t }; if (t) window.Nah?.vor(t);
   }, true);
   document.addEventListener("pointercancel", () => { ab = null; }, true);
-  document.addEventListener("pointerup", e => {
+  document.addEventListener("pointerup", async e => {
     const a = ab; ab = null; if (!a || Math.hypot(e.clientX - a.x, e.clientY - a.y) > 10 || e.timeStamp - a.z > 700) return;
     if (!a.t) { if (!e.target.closest?.("#smSchild")) weg(); return; }
     schluck = performance.now(); weg(true); const { art, id, f } = a.t, A = Q[art].ART[id];
     /* Erst hinfahren und raten lassen, entdeckt ist die Art beim Aufdecken. Kann das Gerät es nicht, kommt gleich das Namensschild */
+    if (!window.Nah) { await window.Nachher?.holen(); if (!daheim()) return; }   // gleich nach dem Laden angetippt
     if (window.Nah?.auf(a.t, { A, kleid: kleid(A, f), frage: FRAGE[art] || "Was ist das?", ziel: `#/sammlung/${art}/${id}`, aufgedeckt: () => merke(art, id, f) })) return;
     Q[art].getippt?.(id); schild(a.t, merke(art, id, f));
   }, true);

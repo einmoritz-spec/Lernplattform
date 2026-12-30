@@ -30,7 +30,15 @@ function zeichne() {
   st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!st.wald);
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
   if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
-  window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start();
+  window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start(); vorholen();
+}
+/* Beim Laden: Wer da ist, steht mit der Uhr und der Lage (stell) schon fest, bevor etwas gemalt ist. Ein Bild ins Leere bestellt die Bilder der Tiere,
+   dann laden sie, während die Landschaft entsteht, und nicht erst danach */
+let geholt = null;
+function vorholen() {
+  if (!st || st.schlicht || !verdeckt() || geholt === st) return; window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st);
+  if (!(window.SzTiere?.bereit() ?? true) || !(window.SzVoegel?.bereit() ?? true)) return;
+  geholt = st; const c = leinwand(1, 1).getContext("2d"), t = performance.now() - versatz; window.SzTiere?.bild(c, 0, t, st, bewegt()); window.SzVoegel?.bild(c, 0, t, st, bewegt());
 }
 /* Alles Aufwendige läuft in kurzen Stücken neben der Seite her: erst stehen Himmel und Inhalt, dann blendet die Landschaft ein */
 let dran = null, wartet = false; const kanal = new MessageChannel();
@@ -44,13 +52,14 @@ function* malen() {
   gestirne(); yield; wolken(); yield; yield* land(); bereit = true; window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen);
   if (!el.classList.contains("da")) oeffne();
 }
-/* Erst wenn auch die Bilder der Tiere da sind und beim Laden die Seite selbst vollständig ist (start-vorab.js), blendet alles in einem Zug ein. Auf Tiere wartet es höchstens zweieinhalb Sekunden, wer später kommt, blendet für sich ein */
-let runde = 0;
+/* Erst wenn auch die Bilder der Tiere und Pflanzen da sind und beim Laden die Seite selbst vollständig ist (start-vorab.js), blendet alles in einem Zug ein. Auf Tiere wartet es höchstens zweieinhalb Sekunden, wer später kommt, blendet für sich ein */
+let runde = 0, bilder = 0;
 async function oeffne() {
-  const nr = ++runde, warte = ms => new Promise(r => setTimeout(r, ms)), ende = performance.now() + 2500; start(); let ruhe = 0;
-  while (ruhe < 3 && performance.now() < ende) { await warte(50); ruhe = (window.SzTiere?.geladen() ?? true) && (window.SzVoegel?.geladen() ?? true) ? ruhe + 1 : 0; }
+  const nr = ++runde, warte = ms => new Promise(r => setTimeout(r, ms)), ende = performance.now() + 2500; let ruhe = 0;
+  /* je Runde ein Bild: Es sagt, welche Tiere da sind, holt ihre Bilder und taucht sie ins Licht. Fertig ist es, wenn zwei Bilder nacheinander nichts mehr fehlt */
+  while (ruhe < 2 && nr === runde && performance.now() < ende) { const n = bilder; start(true); await new Promise(r => { requestAnimationFrame(r); setTimeout(r, 250); }); await warte(ruhe ? 0 : 20); ruhe = bilder > n && (window.SzTiere?.geladen() ?? true) && (window.SzVoegel?.geladen() ?? true) && (window.SzPflanzen?.geladen?.() ?? true) ? ruhe + 1 : 0; }
   await window.StartVorab?.bereit(); if (nr !== runde || !st) return;
-  requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); setTimeout(() => el.classList.contains("da") && el.classList.add("fertig"), 1200); });
+  requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); start(); setTimeout(() => el.classList.contains("da") && el.classList.add("fertig"), 1200); });
 }
 let bereit = false, gemalt = null;
 let rr = 0; addEventListener("scroll", () => { if (st?.held && !rr) rr = requestAnimationFrame(() => { rr = 0; rand(); }); }, { passive: true });
@@ -360,7 +369,7 @@ function landschaft(c, dt, t, B) {
   if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
 }
 function bild(t) {
-  t -= versatz; lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
+  t -= versatz; lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(true); bilder++; const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
   c.clearRect(0, 0, breit, sicht); const soll = wieViele(), wi = winde(t), faelle = teilchen.filter(p => !p.frei).length;
   if (faelle < soll) for (let i = faelle; i < soll; i++) teilchen.push(neu(!frisch)); if (soll) frisch = false;
   const B = bewegt();
@@ -392,7 +401,10 @@ let gl; function glitzer(c, t) {
 }
 /* Heranzoomen (js/nah.js): Die Szene dahinter steht still. Danach geht es genau dort weiter: Ihre Uhr überspringt die Pause, damit kein Vogel inzwischen woanders ist */
 let pause = false, ab = 0, versatz = 0; const ruht = an => { if (an === pause) return; pause = an; if (an) { ab = performance.now(); cancelAnimationFrame(lauf); lauf = 0; } else { versatz += performance.now() - ab; if (st) start(); } };
-const start = () => { if (!lauf && !document.hidden && !pause) lauf = requestAnimationFrame(bild); };
+/* Solange beim Laden noch das Schemen steht (sz-wartet), läuft keine Bewegung: Jedes Bild wäre unsichtbar und nähme dem Zeichnen der Landschaft am Handy die meiste Zeit.
+   Einzelne Bilder für die Tiere bestellt oeffne() */
+const verdeckt = () => document.body.classList.contains("sz-wartet");
+const start = einzeln => { if (!lauf && !document.hidden && !pause && (einzeln === true || !verdeckt())) lauf = requestAnimationFrame(bild); };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) zeichne(); });
 
 /* ---------- Überfahren, Antippen ---------- */
@@ -421,5 +433,5 @@ const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return
 SzGrund.geladen();
 /* Schneedecke eines Elements für das Heranzoomen: Höhe je 2 px, geglättet wie gezeichnet */
 const decke = e => { const k = kappen.find(k => k.el === e); if (!k || k.jahr !== "winter") return null; const h = i => k.h[klemm(i, 0, k.n - 1)]; return { h: k.h.map((_, i) => (h(i - 2) + 3 * h(i - 1) + 4 * h(i) + 3 * h(i + 1) + h(i + 2)) / 12), ton: schneeTon() }; };
-return { E, viel, land: () => la, decke, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => st && start(), an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
+return { E, viel, land: () => la, decke, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => { if (st) { start(); vorholen(); } }, an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();

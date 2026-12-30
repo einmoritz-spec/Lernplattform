@@ -15,7 +15,7 @@ window.StartVorab = (() => {
   const merken = x => { try { localStorage.setItem(LS, JSON.stringify({ ...lies(LS), ...x })); } catch { } };
   const dunkel = () => document.documentElement.classList.contains("gs-dunkel"), modus = () => dunkel() ? "dunkel" : "hell";
   const heute = d => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-  let an = false, warte = null, st = null, schemen = false, steht = 0;
+  let an = false, warte = null, st = null, schemen = false, steht = 0, frei; const danach = new Promise(ok => frei = ok);
   const pause = ms => new Promise(r => setTimeout(r, ms));
 
   /* Geht es überhaupt zur Startseite? Nicht bei geteilter Tafel, Planung, Arbeitsblatt und nicht, wenn zuletzt die Tafel offen war */
@@ -109,7 +109,7 @@ window.StartVorab = (() => {
   /* Vor dem Fertigwerden ein Fach angetippt: die Landschaft räumt den Platz für die Ladeanzeige der neuen Seite */
   function anders() { if (!an || zurStartseite()) return; weg(); if (!window.Portal) $("#haupt").innerHTML = GSLader.html(GSLader.art()); }
   function weg() {
-    if (schemen) { schemen = false; zeigen(); document.body.classList.remove("vb-schemen"); } if (!an) return; an = false; const b = document.body; removeEventListener("hashchange", anders); b.classList.remove("vorab", "startseite", "hg-klar", "hg-rauch", ...SzGrund.KLASSEN); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler");
+    frei(); if (schemen) { schemen = false; zeigen(); document.body.classList.remove("vb-schemen"); } if (!an) return; an = false; const b = document.body; removeEventListener("hashchange", anders); b.classList.remove("vorab", "startseite", "hg-klar", "hg-rauch", ...SzGrund.KLASSEN); b.style.removeProperty("--hg-blur"); b.style.removeProperty("--hg-dunkler");
     $("#szHimmel")?.remove(); $("#szRand")?.remove(); const e = $("#hgEbene"); if (e) e.style.background = ""; document.documentElement.style.background = ""; const m = $('meta[name="theme-color"]'); if (m) m.content = dunkel() ? "#1b1d20" : "#faf8f4";
   }
   /* Die echte Startseite steht. Ab jetzt sind hintergrund.js und szene.js zuständig */
@@ -130,8 +130,11 @@ window.StartVorab = (() => {
   function auf() {
     if (!schemen) return; schemen = false; zeigen(); const ruhig = matchMedia("(prefers-reduced-motion:reduce)").matches;
     if (!ruhig) for (const i of sichtbar()) { if (!i.naturalWidth) continue; const s = document.createElement("span"), a = i.getBoundingClientRect(), p = i.parentElement.getBoundingClientRect(); s.className = "sz-sym"; s.style.cssText = `left:${a.left - p.left}px;top:${a.top - p.top}px;width:${a.width}px;height:${a.height}px;border-radius:${getComputedStyle(i).borderRadius};background-image:url("${i.src}")`; i.classList.add("vb-warten"); i.after(s); setTimeout(() => { i.classList.remove("vb-warten"); requestAnimationFrame(() => s.remove()); }, 950); }
-    document.body.classList.add("vb-auf"); document.body.classList.remove("vb-schemen"); setTimeout(() => document.body.classList.remove("vb-auf"), 1000);
+    document.body.classList.add("vb-auf"); document.body.classList.remove("vb-schemen"); setTimeout(() => { document.body.classList.remove("vb-auf"); frei(); }, 1000);
   }
   kopf();
-  return { bereit, auf, anfang, seite, fertig, weg, html, symbol, hoehe, merken, laeuft: () => an };
+  /* danach: erfüllt, wenn die Startseite aufgeblendet ist oder es woandershin geht. Bis dahin lädt nichts, was sie nicht braucht.
+     mit("voegel"): Zeigt die Startseite, die gerade lädt, eine Landschaft mit Vögeln? Dann holt szene-voegel.js sein Verzeichnis sofort */
+  const mit = was => an && !!landschaft()?.[was];
+  return { danach, mit, bereit, auf, anfang, seite, fertig, weg, html, symbol, hoehe, merken, laeuft: () => an };
 })();
