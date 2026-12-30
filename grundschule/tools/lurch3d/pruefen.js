@@ -1,0 +1,14 @@
+/* Prüfbild: node pruefen.js <id[~wasser]> --ziel a.png [--blick 0:8,90:8] [--nah 1] [--taten gehen,schauen] [--zeit 2] [--kopf] [--gross 900x620] [--spalten 2]
+   Je Blick (Gier:Neigung[:Nähe]) und Tätigkeit ein Feld. Nutzt das vorinstallierte Playwright */
+"use strict";
+const { chromium } = require("playwright"), http = require("http"), fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
+const a = process.argv.slice(2), id = a[0], w = (n, d) => { const i = a.indexOf("--" + n); return i < 0 ? d : a[i + 1]; }, wurzel = path.join(__dirname, "../..");
+(async () => { process.on("unhandledRejection", e => { console.log(e.stack || e); process.exit(1); });
+  const srv = http.createServer((q, r) => { const f = path.join(wurzel, decodeURIComponent(q.url.split("?")[0])); fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { "content-type": { ".html": "text/html", ".js": "text/javascript" }[path.extname(f)] || "application/octet-stream" }); r.end(d); }); }).listen(0); const port = srv.address().port;
+  const br = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] }), [B, Ho] = w("gross", "900x600").split("x").map(Number), P = [], tmp = fs.mkdtempSync("/tmp/lurch-");
+  const taten = w("taten", "").split(",").filter(Boolean), blicke = w("blick", "28:14").split(",").map(x => x.split(":").map(Number)), zeiten = w("zeit", "1").split(",").map(Number);
+  const pg = await br.newPage({ viewport: { width: B, height: Ho } }); pg.on("pageerror", e => console.log("FEHLER", e.message)); pg.on("console", m => m.type() === "error" && console.log(m.text()));
+  for (const tat of taten.length ? taten : [""]) { await pg.goto("about:blank"); await pg.goto(`http://localhost:${port}/tools/lurch3d/vorschau.html?film&saat=${w("saat", 5)}${tat ? "&tat=" + tat : ""}${a.includes("--kopf") ? "&kopf" : ""}#${id}`); await pg.waitForFunction(() => window.fertig || window.kaputt, null, { timeout: 60000 }); const f = await pg.evaluate(() => window.kaputt); if (f) { console.log(f); break; }
+    let t0 = 0; for (const z of zeiten) { await pg.evaluate(dt => { for (let i = 0; i < dt * 30; i++) schritt(1 / 30); }, z - t0); t0 = z; for (const [g, n, k = 1] of blicke) { await pg.evaluate(([g, n, k]) => { setze({ gier: g, neig: n, nah: k }); male(); male(); }, [g, n, k * +w("nah", 1)]); const f = path.join(tmp, P.length + ".png"); await pg.screenshot({ path: f }); P.push(f); } } }
+  await br.close(); srv.close(); const sp = +w("spalten", Math.min(2, P.length)); if (P.length) execFileSync("python3", ["-c", "import sys\nfrom PIL import Image\nz,s,*P=sys.argv[1:];s=int(s);I=[Image.open(p).convert('RGB') for p in P];w,h=I[0].size\nO=Image.new('RGB',(w*s,h*((len(I)+s-1)//s)))\nfor i,x in enumerate(I):O.paste(x,(i%s*w,i//s*h))\nO.save(z)", w("ziel", "/tmp/lurch.png"), String(sp), ...P]);
+})();

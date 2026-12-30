@@ -1,0 +1,4 @@
+/* Jungtier nach der Verwandlung: gebaut wie die Alten, aber größerer Kopf, größere Augen, eigene Zeichnung */
+"use strict";
+const A = require("./feuersalamander.js"), F = [[2.95, 58, 3.5, 60, .42], [2.9, -60, 3.4, -58, .44], [4.2, 34, 4.4, 26, .24], [4.25, -36, 4.4, -30, .22], [1.7, 30, 1.0, 36, .26], [1.4, -28, .5, -24, .26], [.2, 32, -.5, 22, .26], [-.6, -36, -1.5, -30, .27], [-1.4, 26, -2.2, 36, .26], [-2.5, -30, -3.2, -26, .25], [-3.2, 32, -4.0, 24, .25], [-4.6, -26, -5.2, -20, .22], [-5.8, 24, -6.4, 16, .2], [-7.4, -16, -8, -8, .17], [-9, 8, -9.6, 0, .13], [-.8, 82, -1, 80, .2], [.1, -82, 0, -80, .2]];
+module.exports = { ...A, name: "Feuersalamander, Jungtier", zusatz: "Frisch an Land, rund 6 cm lang. Es atmet jetzt mit Lunge und Haut.", laenge: 6, massstab: .36, farbe: A.faerbe(F), auge: { ...A.auge, r: .33, m: [4.22, 1.66, .74] }, wesen: { ...A.wesen, gang: { takt: 1.1, schritt: 1.35, hub: .42, welle: .34 } } };
