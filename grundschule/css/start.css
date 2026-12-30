@@ -11,6 +11,7 @@ body.startseite .reiter{visibility:hidden}
 .sym-d{display:none!important}
 html.gs-dunkel .sym-h{display:none!important}
 html.gs-dunkel .sym-d{display:block!important}
+:is(.st-app,.st-dock) img{background-color:var(--k)}
 html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 8px 22px rgba(0,0,0,.3)}
 
 /* Ohne Widgets */
@@ -47,6 +48,8 @@ html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba
 .st-akt svg{width:19px;height:19px;color:var(--akzent)}
 .st-akt svg:last-child:not(:first-child){display:none}
 .st-akt .st-wplus,.st-akt .st-wplus svg{color:var(--grau)}
+.st-akt i{font-style:normal}
+.st-akt .kurz{display:none}
 
 /* Mit Widgets */
 .st-kopf{display:flex;align-items:center;gap:16px;margin-bottom:22px}
@@ -506,12 +509,32 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-app{width:calc((100vw - 48px)/4);max-width:92px;gap:7px}
   .st-app img{width:72px;height:72px;border-radius:19px;box-shadow:0 0 0 1px rgba(30,38,51,.06),0 6px 16px rgba(30,38,51,.08)}
   .st-app b{font-size:12px}
-  .st-akt{flex-direction:column;flex-wrap:nowrap;align-self:stretch;gap:0;margin-top:28px;background:var(--karte);border-radius:18px;box-shadow:0 0 0 1px rgba(30,38,51,.05)}
-  .st-akt>*{height:52px;padding:0 14px 0 16px;gap:12px;font-size:15px;border-radius:0;border-top:1px solid var(--linie)}
-  .st-akt>*:first-child{border-top:0}
-  .st-akt svg:last-child:not(:first-child){display:block;margin-left:auto;width:16px;height:16px;color:var(--hell)}
-  .st-akt>*:hover{background:none}
-  .st-akt .st-wplus{justify-content:center;color:var(--grau)}
+  /* Schnellzugriffe als frei stehende Pille unten, wie die Reiter der Themenseiten: immer da, ohne zu scrollen.
+     --st-pille ist der Platz, den sie samt Abstand unten braucht */
+  body.startseite{--st-rand:max(12px,env(safe-area-inset-bottom));--st-pille:calc(52px + var(--st-rand))}
+  body.startseite .st-seite.st-ohne .st-akt{position:fixed;left:30px;right:30px;bottom:var(--st-rand);z-index:40;box-sizing:border-box;height:52px;max-width:310px;margin:0 auto;padding:3px;flex-wrap:nowrap;gap:0;border-radius:26px;background:var(--st-pille-grund,color-mix(in srgb,var(--karte) 88%,transparent));-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 0 0 1px var(--linie),0 4px 14px rgba(20,30,50,.08)}
+  /* Glas mit echter Unschärfe, damit Durchlaufendes beim Scrollen nicht stört. Bei fallendem Schnee kostet das: nur auf diesem schmalen Streifen, nirgends sonst */
+  body.startseite.hg{--st-pille-grund:linear-gradient(rgba(255,255,255,.22),rgba(255,255,255,.12));--st-kante:rgba(255,255,255,.55)}
+  body.startseite.hg.hg-glas-dunkel{--st-pille-grund:linear-gradient(rgba(160,180,235,.09),rgba(150,170,225,.05));--st-kante:rgba(255,255,255,.12)}
+  /* eigener Verlauf oder Foto: dichter, sonst verschwinden die Symbole auf dunklen Bildern */
+  body.startseite.hg:not(.sz){--st-pille-grund:var(--g-grund)}
+  body.startseite.hg .st-seite.st-ohne .st-akt{-webkit-backdrop-filter:blur(14px) saturate(1.4)!important;backdrop-filter:blur(14px) saturate(1.4)!important;box-shadow:inset 0 0 0 1px var(--st-kante),0 3px 12px rgba(30,45,80,.05)}
+  /* Fächer als getöntes Milchglas, damit das Bild wirkt und nicht die Kacheln. Ohne echte Unschärfe (Tempo): dahinter liegt nur der ruhige Auslauf der Landschaft.
+     js/nah.js (platte) liest Farbe und Schimmer für den Blick aus der Nähe */
+  body.startseite.hg .st-app img{background-color:color-mix(in srgb,var(--k) 72%,transparent);background-image:linear-gradient(155deg,rgba(255,255,255,.5),rgba(255,255,255,.04) 55%,rgba(255,255,255,.18));box-shadow:inset 0 0 0 1px rgba(255,255,255,.6),0 4px 14px rgba(40,60,110,.07)}
+  body.startseite.hg:is(.hg-glas-dunkel,.sz-nacht) .st-app img{background-image:linear-gradient(155deg,rgba(255,255,255,.13),rgba(255,255,255,.02) 55%,rgba(255,255,255,.06));box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 4px 14px rgba(0,0,0,.18)}
+  .st-akt>:is(a,button){flex:1 1 0;min-width:0;height:46px;flex-direction:column;justify-content:center;gap:1px;padding:0 2px;border-radius:23px;font-size:10.5px;font-weight:700;line-height:1.25;white-space:nowrap}
+  .st-akt>:is(a,button) svg{width:19px;height:19px;stroke-width:1.8}
+  /* Symbole und Wörter schwarz, im Dunkeln hell: Farbe haben hier nur die Fächer */
+  body.startseite .st-seite.st-ohne .st-akt>:is(a,button),body.startseite .st-seite.st-ohne .st-akt>:is(a,button) svg:first-child{color:#0d1424}
+  :is(html.gs-dunkel body.startseite:not(.hg),body.startseite.hg-glas-dunkel) .st-seite.st-ohne .st-akt>:is(a,button),:is(html.gs-dunkel body.startseite:not(.hg),body.startseite.hg-glas-dunkel) .st-seite.st-ohne .st-akt>:is(a,button) svg:first-child{color:#fff}
+  .st-akt .lang{display:none}
+  /* nicht höher als der Inhalt: 100vh zählt am Handy die Adressleiste mit, die Seite ließe sich sonst immer ein Stück schieben */
+  body.startseite main{min-height:0}
+  .st-akt .kurz{display:inline}
+  .st-seite.st-ohne{min-height:calc(100dvh - var(--kopf) - 8px);padding-bottom:calc(var(--st-pille) + 16px)}
+  body.startseite .vb-hinweis{bottom:calc(var(--st-pille) + 10px)}
+  body.startseite :is(.zt-toast,.ab-meldung,.lpm-toast,#szSag){bottom:calc(var(--st-pille) + 12px)}
   .st-kopf{flex-wrap:wrap;gap:0 10px;margin-bottom:14px}
   .st-kopf>div{order:1;flex:1;min-width:0;display:flex;flex-direction:column-reverse}
   .st-kopf h1{font-size:26px}
@@ -605,5 +628,6 @@ body.st-bearb .st-seite{padding-right:340px}
   .st-app img,.st-wk a,.st-akt :is(a,button),.stw :is(a,button){transition:transform .14s,opacity .14s}
   .st-app:active img{transform:scale(.95)}
   .st-app:active .sz-kappe{transform:translateY(2px) scaleX(.95)!important}
-  :is(.st-wk a,.st-akt a,.st-akt button):active{opacity:.6}
+  .st-wk a:active{opacity:.6}
+  .st-akt :is(a,button):active{transform:scale(.94);opacity:.7}
 }

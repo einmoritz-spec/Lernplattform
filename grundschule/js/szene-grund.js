@@ -67,17 +67,22 @@ const masse = (c, b, h) => { b = Math.round(b); h = Math.round(h); if (c.width !
 
 /* Am Handy zählt die Höhe ohne Adressleiste, sonst würde beim Scrollen ständig neu gezeichnet */
 const fern = matchMedia("(pointer:coarse)");
-const masseSeite = () => { le.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(le.offsetHeight) || innerHeight]; };
+let knapp = 0; const masseSeite = () => { le.style.height = "100svh"; knapp = le.offsetHeight || innerHeight; le.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(le.offsetHeight) || innerHeight]; };
 /* Handy: Die Landschaft steht als Bild oben auf der Seite, scrollt mit und läuft unter dem See in eine ruhige Fläche aus.
    Suche, Fächer und Karten liegen auf dieser Fläche. held = Höhe der Wasserlinie */
 const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return !!JSON.parse(localStorage.getItem("gsp.start"))?.reihe && (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
 /* Solange die Startseite noch nicht steht, zählt, ob Widgets gewählt sind */
 const ohneWidgets = () => { if ($(".st-seite")) return !!$(".st-ohne"); try { return !JSON.parse(localStorage.getItem("gsp.start"))?.w?.length; } catch { return true; } };
-const held = () => breit <= 560 ? Math.round(klemm(sicht * (!ohneWidgets() || kurz() ? .305 : .4), 228, 380)) : 0;
+/* Im Advent stehen Kerzen auf der Pille (szene-feste.js), sie brauchen Platz */
+let kerzen = 0;
+/* Ohne Widgets reicht das Bild so weit hinunter, dass die Fächer (zwei Reihen 338 px, jede weitere 104 px) knapp über der Pille (64 px) enden, gerechnet ohne den Platz der Adressleiste (knapp).
+   Bevor die Seite steht, zählt die Zahl der Fächer vom letzten Mal */
+const reihen = () => { let n = $$(".st-app").length; if (!n) try { n = +JSON.parse(localStorage.getItem("lernplattform:vorab"))?.faecher; } catch { } return Math.max(2, Math.ceil((n || 7) / 4)); };
+const held = () => breit <= 560 ? Math.round(klemm(!ohneWidgets() || kurz() ? sicht * .305 : Math.min(sicht * .5, knapp - 416 - kerzen - 104 * (reihen() - 2)), 228, 460)) : 0;
 /* Rechnet Licht und Lage für die Zeit d aus und stellt Himmel, ruhige Fläche und Schriftfarben hin. ein: Einstellungen (Szene.E), feste: heutige Feste */
 function stell(d, ein, feste = []) {
   E = ein; baue(); if (!el.isConnected) document.body.prepend(el); const jahr = E.jahr ? JAHR[d.getMonth()] : null;
-  [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
+  kerzen = feste.includes("advent") || feste.includes("weihnachten") ? 34 : 0; [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
   dunkel = document.documentElement.classList.contains("gs-dunkel");
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
