@@ -6,7 +6,7 @@ kurz: Haltung, Atmung, Einsingen, hohe und tiefe Töne, Kinder-, Frauen- und Mä
 lehrplan: th26-mu-4, th26-mu-5, th26-mu-6, th26-mu-24, th10-mu-1, th10-mu-2, th10-mu-3, th10-mu-24
 werkzeug: lieder:auf-der-mauer+froh-zu-sein+summ-summ-summ
 schlagworte: Stimme, Singen, Einsingen, Atmung, Stimmbildung, Sopran, Alt, Tenor, Bass, Chor, Solo, Duett
-buch: mubst1 1 | mubst3 1 | mubst5 4 | mubst2 1 | mubst20 1 | mubst21 1 | mubst8 9 | mubst7 976, 977 | mubst9 1 | mubst10 1 | mubst11 1 | mubst12 1 | mubst13 1 | mubst14 1 | mubst16 1 | mubst17 1 | mubst18 1 | mubst19 1 | mubst15 1 | mubst4 1 | mubst24 1 | mubst22 565 | mubst26 169 | mubst23 580 | mubst25 10 | mubst27 1
+buch: mubst1 1 | mubst3 1 | mubst5 4 | mubst2 1 | mubst20 1 | mubst21 1 | muawege 9 | mubst7 976, 977 | mubst9 1 | mubst10 1 | mubst11 1 | mubst12 1 | mubst13 1 | mubst14 1 | mubst16 1 | mubst17 1 | mubst18 1 | mubst19 1 | mubst15 1 | mubst4 1 | mubst24 1 | mubst22 565 | mubst26 169 | mubst23 580 | mubst25 10 | mubst27 1
 ---
 ## Sachinfo
 ### Wie die Stimme entsteht
@@ -30,14 +30,14 @@ Beim **Einsingen** bereitet man die Stimme mit Übungen auf das Singen vor, zum 
 
 **Stimmbildung** meint die Schulung der Stimme und der beteiligten Muskeln, damit man sie beim Singen und beim ausdrucksvollen Sprechen schonend und zweckmäßig gebrauchen kann. [[mubst21 1]]
 
-Ein Lied braucht außerdem einen gemeinsamen Anfangston: Die singende Gruppe nimmt ihn zum Beispiel summend auf. [[mubst8 9]]
+Ein Lied braucht außerdem einen gemeinsamen Anfangston: Die singende Gruppe nimmt ihn zum Beispiel summend auf. [[muawege 9]]
 
 ### Die Kinderstimme
 Im Kindesalter sind die Stimmlippen von Jungen und Mädchen gleich lang. [[mubst1 1]]
 
 Der **Stimmumfang** ist der Abstand zwischen dem tiefsten und dem höchsten Ton, den jemand hervorbringen kann. In einer Messung sangen 1578 meist ungeschulte Kinder und Jugendliche zwischen 7 und 16 Jahren vorgegebene Töne nach. Ihr Umfang lag bei Mädchen wie Jungen in allen Altersstufen im Mittel bei rund 24 Halbtönen, also zwei Oktaven. [[mubst22 565]] Kinder und Jugendliche, die regelmäßig singen, haben einen größeren Stimmumfang als solche, die nicht singen. Vor allem die obere Grenze liegt bei ihnen höher. Untersucht wurde das an 11- bis 16-Jährigen. [[mubst7 976]]
 
-Für das Singen im Grundschulalter wird **F-Dur** als günstige Tonart empfohlen, weil dort die „Stimmheimat“ der Kinder liege. [[mubst8 9]]
+Für das Singen im Grundschulalter wird **F-Dur** als günstige Tonart empfohlen, weil dort die „Stimmheimat“ der Kinder liege. [[muawege 9]]
 
 ### Stimmwechsel
 In der **Pubertät** wächst der Kehlkopf. Die Stimmlippen werden länger und die Stimme wird tiefer. Vor allem bei Jungen ist das als **Stimmbruch** deutlich zu hören. [[mubst1 1]] Fachlich heißt der Stimmwechsel **Mutation**. [[mubst26 169]] Weil der Kehlkopf erwachsener Männer deutlich größer ist als der von Frauen, haben Männer in der Regel die tiefere Stimme. [[mubst1 1]]
@@ -100,9 +100,9 @@ Zum Schonen gehören Pausen zwischen den Belastungen [[mubst3 1]] und eine ruhig
 - der Bass: die tiefste Stimmlage [[mubst14 1]]
 
 ## Unterrichtsideen
-- **Anfangston ansummen** (Kl. 1–4): Die Lehrkraft gibt mit Vorspiel oder durch Ansingen den Anfangston, die Kinder nehmen ihn summend auf. F-Dur wird als Tonart bevorzugt. [[mubst8 9]]
-- **Schön statt laut** (Kl. 1–4): Schönes Singen geht vor lautem Singen. Zum Singen wird ermutigt, nicht gezwungen, und allein singt nur, wer möchte. [[mubst8 9]]
+- **Anfangston ansummen** (Kl. 1–4): Die Lehrkraft gibt mit Vorspiel oder durch Ansingen den Anfangston, die Kinder nehmen ihn summend auf. F-Dur wird als Tonart bevorzugt. [[muawege 9]]
+- **Schön statt laut** (Kl. 1–4): Schönes Singen geht vor lautem Singen. Zum Singen wird ermutigt, nicht gezwungen, und allein singt nur, wer möchte. [[muawege 9]]
 
 ## Bücher und Medien
 - gesundheitsinformation.de, „Wie funktioniert der Kehlkopf?“: kurze Erklärung mit Abbildung für die eigene Vorbereitung [[mubst1 1]]
-- Landesinstitut Sachsen-Anhalt, „Wege zur Musik“: methodische Hinweise zum Singen in der Grundschule [[mubst8 9]]
+- Landesinstitut Sachsen-Anhalt, „Wege zur Musik“: methodische Hinweise zum Singen in der Grundschule [[muawege 9]]

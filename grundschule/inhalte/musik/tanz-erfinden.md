@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Raumwege, Aufstellungen, Choreografie festhalten.
 lehrplan: th26-mu-1, th26-mu-3, th26-mu-26, th10-mu-16, th10-mu-17, th10-mu-26
 schlagworte: Choreografie, Tanz, Raumwege, Aufstellung
-buch: mubtecho 1 | mubteimp 1 | mubteham 7, 21, 8, 10, 20, 9, 7–10 | mubteczy 1 | mubtesyn 1 | mubtemos 7, 12, 11, 8, 14, 6, 5, 5–14 | mubtekan 1 | mudflpm 18, 24 | muadkont 1 | mubtelma 38 | mubtelab 1 | mubtesch 1 | mubtalsa 9, 27 | mubtets 1
+buch: mubtecho 1 | mubteimp 1 | mubteham 7, 21, 8, 10, 20, 9, 7–10 | mubteczy 1 | mubtesyn 1 | mubtemos 7, 12, 11, 8, 14, 6, 5, 5–14 | mucdkano 1 | mudflpm 18, 24 | muadkont 1 | mubtelma 38 | mubtelab 1 | mubtesch 1 | muawege 9, 27 | mubtets 1
 ---
 ## Sachinfo
 ### Was ist eine Choreografie?
@@ -29,7 +29,7 @@ Die **Aufstellung** beschreibt, wie die Tanzenden im Raum verteilt sind. Innerha
 Beim Gestalten kann man Bewegungen rhythmisieren, wiederholen, abwandeln oder synchronisieren. [[mubteczy 1]] Vor allem in der Gruppe lassen sie sich verschieden aufeinander beziehen:
 - **Synchron** heißt gleichzeitig und übereinstimmend. [[mubtesyn 1]] Eine möglichst hohe Gleichzeitigkeit kann ein Ziel der Gruppe sein. [[mubtemos 7]]
 - **Nacheinander:** Die Reihen setzen eine nach der anderen ein, zum Beispiel jeweils um acht Schläge versetzt. [[mubtemos 12]]
-- **Kanon:** In der Musik setzen die Stimmen in bestimmten Abständen nacheinander mit derselben Melodie ein. [[mubtekan 1]] Auch Tanzgruppen können kanonisch, abwechselnd oder verschieden tanzen. [[mubteham 8]] → [Kanon](#/thema/musik/kanon)
+- **Kanon:** In der Musik setzen die Stimmen in bestimmten Abständen nacheinander mit derselben Melodie ein. [[mucdkano 1]] Auch Tanzgruppen können kanonisch, abwechselnd oder verschieden tanzen. [[mubteham 8]] → [Kanon](#/thema/musik/kanon)
 - **Kontrast** ist wie die Wiederholung ein einfaches Gestaltungsprinzip. [[mudflpm 18]] Gemeint ist ein deutlich erkennbarer Gegensatz. [[muadkont 1]]
 - **Spiegeln:** Zwei stehen sich gegenüber, eine Person führt, die andere macht die Bewegung spiegelbildlich mit. Die Führung wechselt. [[mubteham 10]]
 
@@ -54,15 +54,15 @@ Beim Tanzen ist man stärker den Blicken anderer ausgesetzt als in anderen Sport
 ### Einen Tanz festhalten
 Eine **Tanzschrift** ist eine Schrift aus Buchstaben und besonderen Zeichen, mit der eine Choreografie aufgezeichnet wird. [[mubtets 1]] Historisch gab es Schriften mit Wortkürzeln, mit gezeichneten **Bodenwegen**, mit Strichfiguren, mit Noten und mit abstrakten Zeichen. [[mubtesch 1]] Schriften des 16. bis 19. Jahrhunderts halfen, Gesellschafts- und Bühnentänze zu verbreiten. Seit dem Beginn des 20. Jahrhunderts nutzte man sie auch, um Choreografien zu entwerfen. Zu den heute international verwendeten Systemen gehört die **Labannotation**, die aus Labans **Kinetographie** hervorging und in den USA und Europa wohl am weitesten verbreitet ist. [[mubtesch 1]] [[mubtelab 1]]
 
-Ohne besondere Tanzschrift lässt sich ein Ablauf durch Vormachen oder durch Zeichnungen verdeutlichen. [[mubtalsa 9]]
+Ohne besondere Tanzschrift lässt sich ein Ablauf durch Vormachen oder durch Zeichnungen verdeutlichen. [[muawege 9]]
 
 ## Unterrichtsideen
 - **Spiegelbild und Schatten** (Kl. 3–4): Zu zweit gegenüber macht ein Kind vor, das andere spiegelt, oder es folgt beim Schattenlaufen hinter ihm her. Die Führung wird gewechselt. Gut zum Aufwärmen. Aus einem Material für die Sekundarstufe 1. [[mubteham 10]]
 - **Laufen mit Musikstopp** (Kl. 3–4): Die Kinder laufen zur Musik (etwa 120 Schläge pro Minute) und reagieren, sobald die Musik stoppt. Aus einem Material für die Sekundarstufe 1. [[mubteham 10]]
 - **Die Maschine** (Kl. 3–4): Zum Thema „Roboter, die zu Menschen werden“ [[mubteham 20]] denkt sich jede Kleingruppe eine Maschine aus und setzt sie in Bewegung um. Aus einem Material für die Sekundarstufe 1. [[mubteham 21]]
 - **Ein Tag in Bewegung** (Kl. 3–4): Aufwachen, Weg zur Arbeit, Heimweg und Disco werden mit Bewegungsaufgaben erprobt und zu einem Ablauf verbunden. Aus einem Material für die Sekundarstufe 1. [[mubteham 21]]
-- **Schlittschuhläufer** (Kl. 3–4): Zu den vier Motiven in Émile Waldteufels „Die Schlittschuhläufer“ finden die Kinder Bewegungen wie Gleiten, Drehen, Springen und Trippeln und setzen sie mit Tüchern um. Aus einer Einheit für Klasse 1. [[mubtalsa 27]]
-- **Tücher gegen Hemmungen** (Kl. 3–4): Zu Gehen, Hüpfen und Drehen improvisieren, mit Tüchern oder anderen Requisiten. [[mubtalsa 9]]
+- **Schlittschuhläufer** (Kl. 3–4): Zu den vier Motiven in Émile Waldteufels „Die Schlittschuhläufer“ finden die Kinder Bewegungen wie Gleiten, Drehen, Springen und Trippeln und setzen sie mit Tüchern um. Aus einer Einheit für Klasse 1. [[muawege 27]]
+- **Tücher gegen Hemmungen** (Kl. 3–4): Zu Gehen, Hüpfen und Drehen improvisieren, mit Tüchern oder anderen Requisiten. [[muawege 9]]
 - **Reihen nacheinander** (Kl. 3–4): Die Kinder stehen in drei bis fünf Linien. Eine kurze Schrittfolge beginnt vorn, die weiteren Reihen folgen jeweils acht Schläge später. [[mubtemos 12]]
 
 ## Wortschatz
@@ -74,7 +74,7 @@ Ohne besondere Tanzschrift lässt sich ein Ablauf durch Vormachen oder durch Zei
 - der Raumweg: der Weg, den man beim Tanzen am Boden geht [[mubteham 8]]
 - die Aufstellung: wie die Tanzenden im Raum verteilt sind [[mubteham 8]]
 - synchron: gleichzeitig und übereinstimmend [[mubtesyn 1]]
-- der Kanon: nacheinander mit demselben einsetzen [[mubtekan 1]]
+- der Kanon: nacheinander mit demselben einsetzen [[mucdkano 1]]
 - der Kontrast: ein deutlicher Gegensatz [[muadkont 1]]
 
 ## Bücher und Medien

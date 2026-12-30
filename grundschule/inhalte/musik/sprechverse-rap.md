@@ -6,7 +6,7 @@ kurz: Rhythmisch sprechen, Silben betonen, eigene Verse und Raps.
 lehrplan: th26-mu-4, th26-mu-5, th26-mu-7, th10-mu-1, th10-mu-2
 werkzeug: rhythmus
 schlagworte: Sprechvers, Rap, Sprechstück, Abzählreim, Silben
-buch: mubsrsg 1 | mubsrchor 1 | mubsrabz 1 | mubsrzung 1 | mubsrkan 1 | mubsrost 1 | mubsrsilb 1 | mubsrakz 1 | mubsrwak 1 | mubsrrhyt 1 | mubsrtakt 1 | mubsrbeat 1 | mubsrrhy 1 | mubsrreim 1 | mubsrend 1 | mubsrbinn 1 | mubsrpaar 1 | mubsrkreu 1 | mubsrrap 1 | mubsrogb 12, 13–14 | mubsrdiet 5 | mubsrseel 22, 21, 23 | mubsrsoo2 1 | mubsrsoo1 1 | mubsrflow 1 | mubsrflu 46, 9, 26, 37, 3, 11, 24, 33, 36, 10, 50 | mubsredi 3 | mubsrbzkj 1 | mudflpm 14, 19, 25, 20 | muawege 31, 9, 8
+buch: mubsrsg 1 | mubsrchor 1 | mubsrabz 1 | mubsrzung 1 | mucdkano 1 | mubsrost 1 | mubsrsilb 1 | mubsrakz 1 | mubsrwak 1 | mubsrrhyt 1 | mubsrtakt 1 | mucbeat 1 | mucrhyth 1 | mubsrreim 1 | mubsrend 1 | mubsrbinn 1 | mubsrpaar 1 | mubsrkreu 1 | mubsrrap 1 | mubsrogb 12, 13–14 | mubsrdiet 5 | mubsrseel 22, 21, 23 | mubsrsoo2 1 | mubsrsoo1 1 | mubsrflow 1 | mubsrflu 46, 9, 26, 37, 3, 11, 24, 33, 36, 10, 50 | mubsredi 3 | mubsrbzkj 1 | mudflpm 14, 19, 25, 20 | muawege 31, 9, 8
 ---
 
 ## Sachinfo
@@ -15,7 +15,7 @@ buch: mubsrsg 1 | mubsrchor 1 | mubsrabz 1 | mubsrzung 1 | mubsrkan 1 | mubsrost
 
 Ein **Abzählreim** ist ein Spruch, mit dem zufällig jemand oder etwas ausgewählt wird. Meist sagt ein Kind ihn auf und zeigt bei jedem Wort auf ein anderes Kind oder einen anderen Gegenstand. [[mubsrabz 1]] Ein **Zungenbrecher** ist meist eine Wort- oder Satzfolge, die wegen sehr ähnlicher Wörter vor allem bei schnellem Aufsagen schwer auszusprechen ist. [[mubsrzung 1]]
 
-Ein **Kanon** ist ein Musikstück, bei dem verschiedene Stimmen in bestimmten Abständen nacheinander mit derselben Melodie einsetzen können. [[mubsrkan 1]] **Ostinat** heißt in der Musik „ständig wiederholt, immer wiederkehrend“. [[mubsrost 1]] → [Kanon](#/thema/musik/kanon)
+Ein **Kanon** ist ein Musikstück, bei dem verschiedene Stimmen in bestimmten Abständen nacheinander mit derselben Melodie einsetzen können. [[mucdkano 1]] **Ostinat** heißt in der Musik „ständig wiederholt, immer wiederkehrend“. [[mubsrost 1]] → [Kanon](#/thema/musik/kanon)
 
 ### Silbe und Betonung
 Die **Silbe** ist die kleinste sprachliche Einheit, die ein Wort oder einen Teil eines Wortes bildet. Sie besteht aus einem Vokal allein oder aus einem Vokal mit einem oder mehreren Konsonanten. [[mubsrsilb 1]]
@@ -27,7 +27,7 @@ Der Wortakzent liegt nicht immer auf derselben Silbe. In wenigen Fällen untersc
 ### Sprechrhythmus, Grundschlag und Takt
 Das Deutsche ist eine **akzentzählende Sprache**: Sein Sprechrhythmus richtet sich nach den betonten Silben, während in den meisten romanischen Sprachen die Silben einander in der Dauer gleichen. [[mubsrrhyt 1]] Eine betonte Silbe bildet mit den unbetonten Silben davor und danach eine rhythmische Gruppe, die in der Sprachwissenschaft ebenfalls **Takt** heißt. Diese Takte sind beim normalen Sprechen nicht genau gleich lang. Je mehr unbetonte Silben aufeinander folgen, desto eher werden sie verkürzt und abgeschliffen, etwa *haben* zu *ham*. [[mubsrtakt 1]]
 
-Der **Beat** oder **Grundschlag** ist in der Musik ein gleichmäßiger Schlag, der die Grundlage des Metrums bildet. Er ist die Zählzeit im Takt und wird oft hörbar gespielt. [[mubsrbeat 1]] „Beat“ kann auch einen ausgeprägten, gleichmäßigen Rhythmus bezeichnen. [[mubsrbeat 1]] Der **Rhythmus** eines Musikstücks ist seine Gliederung, die sich aus der Betonung von Zählzeiten, aus den Tonlängen und aus dem Tempo ergibt. [[mubsrrhy 1]] Werden deutsche Wörter in einen Takt gesetzt, zählt der Wortakzent: In Dichtung und Vokalmusik gilt es traditionell als Verstoß, betonte Silben auf schwache Taktzeiten zu setzen. [[mubsrwak 1]] → [Grundschlag und Takt](#/thema/musik/grundschlag-takt), [Körperklänge](#/thema/musik/koerperklaenge)
+Der **Beat** oder **Grundschlag** ist in der Musik ein gleichmäßiger Schlag, der die Grundlage des Metrums bildet. Er ist die Zählzeit im Takt und wird oft hörbar gespielt. [[mucbeat 1]] „Beat“ kann auch einen ausgeprägten, gleichmäßigen Rhythmus bezeichnen. [[mucbeat 1]] Der **Rhythmus** eines Musikstücks ist seine Gliederung, die sich aus der Betonung von Zählzeiten, aus den Tonlängen und aus dem Tempo ergibt. [[mucrhyth 1]] Werden deutsche Wörter in einen Takt gesetzt, zählt der Wortakzent: In Dichtung und Vokalmusik gilt es traditionell als Verstoß, betonte Silben auf schwache Taktzeiten zu setzen. [[mubsrwak 1]] → [Grundschlag und Takt](#/thema/musik/grundschlag-takt), [Körperklänge](#/thema/musik/koerperklaenge)
 
 ### Reim und Reimschema
 Ein **Reim** ist der Gleichklang einer oder mehrerer Silben bei verschiedenem Anlaut, besonders am Ende einer Verszeile. [[mubsrreim 1]] Der Reim am Versende heißt **Endreim** [[mubsrend 1]], ein Reim innerhalb einer Verszeile **Binnenreim**. [[mubsrbinn 1]] Endreime können unterschiedlich angeordnet sein, zum Beispiel so:
@@ -42,7 +42,7 @@ Ein **Reim** ist der Gleichklang einer oder mehrerer Silben bei verschiedenem An
 **Hip-Hop** umfasst nach traditioneller Einteilung vier Elemente: DJing (Auflegen von Platten), Rap oder MCing, Breakdance und Graffiti. [[mubsrogb 12]] Im Alltag werden „Rap“ und „Hip-Hop“ oft gleichgesetzt, weil die Musik in den Medien viel präsenter ist als Tanz und Graffiti. [[mubsrdiet 5]] Zum Rappen braucht man weder Instrumente noch einen Probenraum. [[mubsrseel 22]]
 
 ### Beat und Flow
-Gerappt wird in der Regel auf einen **Beat**, die rhythmische Grundlage des Stücks. [[mubsrsoo2 1]] [[mubsrbeat 1]] Durch den Beat zieht sich wie ein roter Faden ein 4/4-Takt. [[mubsrsoo1 1]] Der **Flow** ist der Sprechrhythmus, der dem Beat angepasst ist. [[mubsrflow 1]] Beim Ausarbeiten eines Raps wird zum Beispiel an Binnenreimen gefeilt, werden Laute und Vokale aufeinander abgestimmt und das Timing geübt. [[mubsrflu 46]] Es geht auch ohne Beat: In sogenannten Written Battles, einer Form des Wettkampfs zwischen Rappern, werden vorbereitete Texte a cappella vorgetragen. [[mubsrflu 9]]
+Gerappt wird in der Regel auf einen **Beat**, die rhythmische Grundlage des Stücks. [[mubsrsoo2 1]] [[mucbeat 1]] Durch den Beat zieht sich wie ein roter Faden ein 4/4-Takt. [[mubsrsoo1 1]] Der **Flow** ist der Sprechrhythmus, der dem Beat angepasst ist. [[mubsrflow 1]] Beim Ausarbeiten eines Raps wird zum Beispiel an Binnenreimen gefeilt, werden Laute und Vokale aufeinander abgestimmt und das Timing geübt. [[mubsrflu 46]] Es geht auch ohne Beat: In sogenannten Written Battles, einer Form des Wettkampfs zwischen Rappern, werden vorbereitete Texte a cappella vorgetragen. [[mubsrflu 9]]
 
 Beim **Sampling** werden Teile aus vorhandenen Stücken entnommen, zerschnitten und zu etwas Neuem zusammengesetzt. [[mubsrflu 26]] → [Musik und Medien](#/thema/musik/musik-medien)
 
@@ -68,10 +68,10 @@ Gegen Rap, besonders gegen den Gangsta-Rap, werden häufig die Vorwürfe der Fra
 - der Paarreim: zwei Zeilen hintereinander reimen sich [[mubsrpaar 1]]
 - der Abzählreim: Spruch, mit dem jemand ausgezählt wird [[mubsrabz 1]]
 - der Zungenbrecher: Spruch, der schnell gesprochen sehr schwer ist [[mubsrzung 1]]
-- der Kanon: Stimmen setzen nacheinander mit derselben Melodie ein [[mubsrkan 1]]
+- der Kanon: Stimmen setzen nacheinander mit derselben Melodie ein [[mucdkano 1]]
 ### Rap
 - der Rap: Sprechgesang im Rhythmus [[mubsrrap 1]]
-- der Beat: gleichmäßiger Schlag oder Rhythmus, über dem gerappt wird [[mubsrbeat 1]] [[mubsrsoo2 1]]
+- der Beat: gleichmäßiger Schlag oder Rhythmus, über dem gerappt wird [[mucbeat 1]] [[mubsrsoo2 1]]
 - der Flow: die Art, wie der Sprechrhythmus zum Beat passt [[mubsrflow 1]]
 
 ## Unterrichtsideen

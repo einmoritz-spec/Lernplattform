@@ -6,7 +6,7 @@ kurz: Kanon, Quodlibet, Grundtonbegleitung, zweite Stimme.
 lehrplan: th26-mu-4, th26-mu-6, th26-mu-24, th10-mu-1, th10-mu-24
 werkzeug: lieder:bruder-jakob+froh-zu-sein
 schlagworte: Kanon, Quodlibet, mehrstimmig, zweistimmig, Singen
-buch: mubkaeins 1 | mubkamehr 1 | mubkauni 1 | mubkapoly 1 | mucdkano 1 | mubkaraus 1 | mucmozsp 3, 3–4 | mucblgs 15, 11, 14–15 | mubkahejo 1 | mubkaumn 1 | mubkazirk 1 | mubkaflot 1 | mubkaquo 3, 1, 1–4 | mucblbeg 38, 38–39 | mucbordun 1 | mubsrost 1 | mucdosti 1 | mubkags34 5 | mubkaread 1
+buch: mubkaeins 1 | mubkamehr 1 | mubkauni 1 | mubkapoly 1 | mucdkano 1 | mubkaraus 1 | mucmozsp 3, 3–4 | mucblgs 15, 11, 14–15 | mubkahejo 1 | mubkaumn 1 | mubkazirk 1 | mubkaflot 1 | mubkaquo 3, 1, 1–4 | mucblbeg 38, 38–39 | mucbordun 1 | mubsrost 1 | mucdosti 1 | mubllbl34 5 | mubkaread 1
 ---
 
 ## Sachinfo
@@ -38,7 +38,7 @@ Ein **Quodlibet** entsteht, indem schon vorhandene Melodien oder Teile davon kun
 Der Name geht auf die lateinische „quaestio quodlibetica“ (beliebige Frage) zurück, einen Brauch des Hochmittelalters, bei Streitgesprächen an der Universität auch Scherzfragen zu stellen. Als Unterhaltungsmusik war das Quodlibet vor allem im 15. bis 17. Jahrhundert beliebt. Seit dem 19. Jahrhundert meint das Wort meist nur noch eine beliebige Zusammenstellung, ein Potpourri. [[mubkaflot 1]]
 
 ### Zweite Stimme, Grundton, Bordun und Ostinato
-Anders als im Kanon kann zur Melodie auch eine eigene **zweite Stimme** mit anderen Tönen treten, die zum Beispiel in kleineren Noten gedruckt ist. Kinder mit Erfahrung im mehrstimmigen Singen können sie singen; sie lässt sich auch auf Instrumenten spielen. [[mubkags34 5]]
+Anders als im Kanon kann zur Melodie auch eine eigene **zweite Stimme** mit anderen Tönen treten, die zum Beispiel in kleineren Noten gedruckt ist. Kinder mit Erfahrung im mehrstimmigen Singen können sie singen; sie lässt sich auch auf Instrumenten spielen. [[mubllbl34 5]]
 
 Schon eine einfache Begleitung macht ein Lied mehrstimmig. Eine **Grundtonbegleitung** bringt zu jedem Begleitakkord dessen Grundton, also den Ton, nach dem der Akkord benannt ist. Die Akkorde stehen meist über der Melodie, und je nach Takt und Akkordfolge erklingt der Grundton einmal oder mehrmals. Die Begleitung wechselt also mit den Akkorden. [[mucblbeg 38]]
 

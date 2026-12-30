@@ -6,7 +6,7 @@ kurz: Kreis, Gasse, Reihe, Fassungen, Schritte.
 lehrplan: th26-mu-2, th26-mu-3, th26-mu-26, th10-mu-16, th10-mu-17, th10-mu-18, th10-mu-26
 werkzeug: lieder:es-tanzt-ein+widele-wedele+taler-taler-du
 schlagworte: Tanz, Kreistanz, Gassentanz, Volkstanz, Tanzschritte
-buch: mubtatanz 1 | mubtavt 1 | mubtagt 1 | mubtamlv 1 | mubtavk 34–35, 4, 34–36, 4–5, 8, 25, 37–39 | mubtagas 1 | mubtakr 1 | mubtaquad 1 | mubtareig 1 | mubtaws 1 | mubtakolo 1 | mubtaplu 1 | mubtalsa 9, 28, 8 | mubtapln 1 | mubtawal 1 | mubtalae 1 | mubtapka 1 | mubtasch 1 | mubtamaz 1 | mubtagal 1
+buch: mubtatanz 1 | mubtavt 1 | mubtagt 1 | mubtamlv 1 | mubtavk 34–35, 4, 34–36, 4–5, 8, 25, 37–39 | mubtagas 1 | mubtakr 1 | mubtaquad 1 | mubtareig 1 | mubtaws 1 | mubtakolo 1 | mubtaplu 1 | muawege 9, 28, 8 | mubtapln 1 | mubtawal 1 | mubtalae 1 | mubtapka 1 | mubtasch 1 | mubtamaz 1 | mubtagal 1
 ---
 ## Sachinfo
 ### Was ist ein Tanz?
@@ -61,10 +61,10 @@ Der Name eines Tanzes verrät nicht sicher, wo er entstanden ist. Die UNESCO fü
 Bei Tanzliedern lässt sich oft nur sagen, wo und wann sie aufgezeichnet oder veröffentlicht wurden, und manchmal ist die Herkunft unbekannt. So wird „Der Abt ist nicht zu Hause“ mit einer Veröffentlichung aus Thüringen von 1895 angegeben, der „Hasentanz“ mit einer Aufzeichnung aus dem Mühlviertel in Österreich von 1924 und der „Staffeltanz“ mit unbekannter Herkunft. [[mubtavk 37–39]]
 
 ## Unterrichtsideen
-- **Schneeflöckchen im Kreis** (Kl. 1–2): Zum Lied „Schneeflöckchen, Weißröckchen“ geht der Kreis erst in die Tanzrichtung und dann zurück, zieht zur Mitte, die Kinder drehen sich, bilden mehrere kleine Kreise und hocken sich am Ende verteilt „schlafen“. [[mubtalsa 28]]
-- **Vormachen und zeichnen** (Kl. 1–4): Tanzabläufe durch Vormachen oder Zeichnungen verdeutlichen. [[mubtalsa 9]]
-- **Mit Tüchern** (Kl. 1–4): Zu Gehen, Hüpfen und Drehen improvisieren. Tücher und andere Requisiten helfen, Hemmungen abzubauen. [[mubtalsa 9]]
-- **Paare frei bilden** (Kl. 1–4): Beim Paartanz nicht auf Paare aus Junge und Mädchen bestehen, außer bei Aufführungen. [[mubtalsa 9]]
+- **Schneeflöckchen im Kreis** (Kl. 1–2): Zum Lied „Schneeflöckchen, Weißröckchen“ geht der Kreis erst in die Tanzrichtung und dann zurück, zieht zur Mitte, die Kinder drehen sich, bilden mehrere kleine Kreise und hocken sich am Ende verteilt „schlafen“. [[muawege 28]]
+- **Vormachen und zeichnen** (Kl. 1–4): Tanzabläufe durch Vormachen oder Zeichnungen verdeutlichen. [[muawege 9]]
+- **Mit Tüchern** (Kl. 1–4): Zu Gehen, Hüpfen und Drehen improvisieren. Tücher und andere Requisiten helfen, Hemmungen abzubauen. [[muawege 9]]
+- **Paare frei bilden** (Kl. 1–4): Beim Paartanz nicht auf Paare aus Junge und Mädchen bestehen, außer bei Aufführungen. [[muawege 9]]
 - **Sicher tanzen** (Kl. 1–4): Beim Anleiten auf genügend Platz und einen sicheren Boden achten. [[mubtavk 4–5]]
 
 ## Wortschatz
@@ -83,5 +83,5 @@ Bei Tanzliedern lässt sich oft nur sagen, wo und wann sie aufgezeichnet oder ve
 
 ## Bücher und Medien
 - Volkskultur Niederösterreich, „Tanzlieder und Singtänze“: Tänze für Kinder mit Erklärungen zu Aufstellungen, Fassungen und Schritten [[mubtavk 34–39]]
-- LISA Sachsen-Anhalt, „Wege zur Musik“: Unterrichtseinheiten mit Singen, Spielen und Tanzen [[mubtalsa 8]]
+- LISA Sachsen-Anhalt, „Wege zur Musik“: Unterrichtseinheiten mit Singen, Spielen und Tanzen [[muawege 8]]
 - Österreichisches Musiklexikon online, Artikel „Volkstanz“, für die eigene Vorbereitung [[mubtamlv 1]]

@@ -6,7 +6,7 @@ kurz: Ein Lied einführen, Strophe und Refrain, laut und leise, dirigieren und e
 lehrplan: th26-mu-4, th26-mu-5, th26-mu-6, th26-mu-24, th10-mu-1, th10-mu-2, th10-mu-3, th10-mu-24
 werkzeug: lieder:Tiere+Spiel und Bewegung
 schlagworte: Lied, Liedeinführung, Strophe, Refrain, Singen, Dirigieren, Einzählen
-buch: mubllmll 1 | mubllmel 1 | muadphra 1 | muadstro 1 | muadkehr 1 | muadref 1 | muaverse 1 | muadstrol 1 | muadvor 1 | muadzwi 1 | muadnach 1 | mudomtint 1 | mubllsek 1 | mudomtspk 1 | mubllper 142 | mubllrac 242 | mubllkil 700 | mubllaus 1 | mucblgs 5, 31, 19, 18, 15 | mubllvid 2, 1, 3 | mubllbl34 24, 25 | muawege 9 | mucblbeg 39, 40 | mubllpoe 33–34 | mubllelb 5, 15, 16, 12, 21 | mucauft 1 | muadir 1 | mubkahejo 1 | mubllpia 1 | mubllfor 1 | mudtempo 1
+buch: mubllmll 1 | mubllmel 1 | muadphra 1 | muadstro 1 | muadkehr 1 | muadref 1 | muaverse 1 | muadstrol 1 | muadvor 1 | muadzwi 1 | muadnach 1 | mudomtint 1 | mubllsek 1 | mudomtspk 1 | mubllper 142 | mubllrac 242 | mubllkil 700 | mubllaus 1 | mucblgs 5, 31, 19, 18, 15 | mubllvid 2, 1, 3 | mubllbl34 24, 25 | muawege 9 | mucblbeg 39, 40 | mubllpoe 33–34 | mubllelb 5, 15, 16, 12, 21 | mucauft 1 | muadir 1 | mubkahejo 1 | mudpiano 1 | mudforte 1 | mudtempo 1
 ---
 ## Sachinfo
 ### Was ist ein Lied?
@@ -59,7 +59,7 @@ Während des Stücks werden die Zählzeiten in festen **Schlagfiguren** gezeigt,
 Beim Kanon gibt die Lehrkraft den Gruppen nacheinander die Einsätze. Beendet werden kann er durch **Abwinken**, wobei der laufende Abschnitt noch zu Ende gesungen wird. [[mubkahejo 1]] → [Kanon](#/thema/musik/kanon)
 
 ### Laut und leise, Tempo und Ausdruck
-In der Musik heißt **piano** leise [[mubllpia 1]] und **forte** laut, stark, kräftig [[mubllfor 1]]. Das **Tempo** ist das Zeitmaß, das zu einem Stück gehört und seinem Vortrag angemessen ist. [[mudtempo 1]] Die Zeichen dafür erklärt das Thema [Piano, forte und mehr](#/thema/musik/vortragszeichen).
+In der Musik heißt **piano** leise [[mudpiano 1]] und **forte** laut, stark, kräftig [[mudforte 1]]. Das **Tempo** ist das Zeitmaß, das zu einem Stück gehört und seinem Vortrag angemessen ist. [[mudtempo 1]] Die Zeichen dafür erklärt das Thema [Piano, forte und mehr](#/thema/musik/vortragszeichen).
 
 Mit Lautstärke, Tempo und Tonfall lässt sich der Ausdruck verändern: Ein Sprechvers kann zum Beispiel langsam, schnell, laut, leise, freundlich oder ärgerlich vorgetragen werden [[mucblgs 31]], ein Lied in einer passenden Stimmung wie traurig oder lustig [[mucblgs 19]]. Schön zu singen geht dabei vor laut zu singen. [[muawege 9]]
 
@@ -75,8 +75,8 @@ Mit Lautstärke, Tempo und Tonfall lässt sich der Ausdruck verändern: Ein Spre
 - der Anfangston: der Ton, mit dem das gemeinsame Singen beginnt [[muawege 9]]
 - der Einsatz: das Zeichen, mit dem alle gemeinsam beginnen [[mucblbeg 40]]
 - dirigieren: eine Gruppe beim Musizieren mit Gesten leiten [[mubllelb 5]]
-- piano: leise [[mubllpia 1]]
-- forte: laut [[mubllfor 1]]
+- piano: leise [[mudpiano 1]]
+- forte: laut [[mudforte 1]]
 - auswendig: aus dem Gedächtnis [[mubllaus 1]]
 
 ## Unterrichtsideen

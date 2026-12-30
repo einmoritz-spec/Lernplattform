@@ -6,7 +6,7 @@ kurz: Lautstärke, Tempo und Tonhöhe mit dem Körper zeigen.
 lehrplan: th26-mu-1, th26-mu-2, th26-mu-3, th26-mu-22, th10-mu-16, th10-mu-17, th10-mu-18
 werkzeug: lieder:Spiel und Bewegung
 schlagworte: Bewegung, Tanzen, Tempo, Lautstärke, Tonhöhe, Charakter, freie Bewegung, Metrum, Rhythmik, Jaques-Dalcroze, Hellerau, Improvisation, Groove, Tücher, Stopptanz, Raumregeln
-buch: mubeweis 1 | mubtalsa 27, 9, 29, 28, 27–29 | mubestup 1 | mubekues 1 | mubtahh 8 | mubesenn 1 | mubesen18 1 | mubekrag 1 | mubegoet 1 | mubeoeml 1 | mubestei 1 | sddguvw 12–13, 29, 32–33
+buch: mubeweis 1 | muawege 27, 9, 29, 28, 27–29 | mubestup 1 | mubekues 1 | mubtahh 8 | mubesenn 1 | mubesen18 1 | mubekrag 1 | mubegoet 1 | mubeoeml 1 | mubestei 1 | sddguvw 12–13, 29, 32–33
 ---
 
 ## Sachinfo
@@ -14,7 +14,7 @@ buch: mubeweis 1 | mubtalsa 27, 9, 29, 28, 27–29 | mubestup 1 | mubekues 1 | m
 Musik zu machen, Musik zu hören und sich zu bewegen sind Vorgänge, die in der Zeit ablaufen und die Zeit gliedern. [[mubeweis 1]] Darum lassen sich beide aufeinander beziehen. Die **Rhythmik** ist das Fachgebiet, das diese Beziehung zum Thema macht und in künstlerisch-pädagogische Aufgaben fasst. [[mubeweis 1]] Mehr zu festen Tanzformen steht unter [Tänze](#/thema/musik/taenze) und [Tänze erfinden](#/thema/musik/tanz-erfinden).
 
 ### Freie und metrisch gebundene Bewegung
-Bei der **freien Bewegung** sind keine Schritte vorgegeben: Man bewegt sich improvisierend, also mit im Augenblick erfundenen Bewegungen, zur Musik. [[mubtalsa 27]] Ausgangspunkt können einfache Fortbewegungen wie Gehen, Hüpfen und Drehen sein. [[mubtalsa 9]]
+Bei der **freien Bewegung** sind keine Schritte vorgegeben: Man bewegt sich improvisierend, also mit im Augenblick erfundenen Bewegungen, zur Musik. [[muawege 27]] Ausgangspunkt können einfache Fortbewegungen wie Gehen, Hüpfen und Drehen sein. [[muawege 9]]
 
 Bei der **metrisch gebundenen Bewegung** richtet man sich nach den gleichmäßigen Schlägen der Musik und ihrem **Metrum**, der regelmäßigen Ordnung aus betonten und unbetonten Zählzeiten: Man bewegt sich im Takt. [[mubestup 1]] Haben alle in einer Gruppe dasselbe Metrum im Kopf, fällt es leichter, sich gleichzeitig zu bewegen. [[mubestup 1]] Frei und gebunden schließen sich nicht aus: Innerhalb eines gemeinsamen Takts bleibt beim Tanzen Platz für eigene, unterschiedliche Bewegungen. [[mubestup 1]] Takt und Metrum selbst behandelt [Grundschlag und Takt](#/thema/musik/grundschlag-takt).
 
@@ -34,7 +34,7 @@ Diese Zuordnungen gelten nicht für alle gleich. Am deutlichsten war die Verbind
 Die Rhythmik rät davon ab, Musik nach festen Regeln in Raum, Zeit, Kraft und Form zu „übersetzen“, denn einfache Zuordnungen wie „laut heißt viel Krafteinsatz“ werden dem Charakter einer Stelle nicht immer gerecht. Wirkt ein **Fortissimo**, eine sehr laute Stelle, wie die Entladung einer Spannung, passt möglicherweise ein Fall des Körpers durch plötzliche Entspannung besser. [[mubeweis 1]] Zum Gestalten dienen unter anderem die Abwandlung einer Geste, der Weg durch den Raum, die Wiederaufnahme eines Bewegungsmotivs und Aufstellungen zu zweit, zu viert oder in der Gruppe. [[mubeweis 1]]
 
 ### Bilder und Motive in Bewegung
-Auch was ein Stück darstellt, lässt sich in Bewegung zeigen. Beim „Aquarium“ aus dem „Karneval der Tiere“ von Camille Saint-Saëns können Kinder darauf achten, wie die Musik Fische, Wasser und Pflanzen darstellt, und dazu Bewegungen finden. [[mubtahh 8]] Zu den verschiedenen Motiven in Émile Waldteufels „Die Schlittschuhläufer“ passen zum Beispiel Gleiten, Drehen, Springen und Trippeln. [[mubtalsa 27]]
+Auch was ein Stück darstellt, lässt sich in Bewegung zeigen. Beim „Aquarium“ aus dem „Karneval der Tiere“ von Camille Saint-Saëns können Kinder darauf achten, wie die Musik Fische, Wasser und Pflanzen darstellt, und dazu Bewegungen finden. [[mubtahh 8]] Zu den verschiedenen Motiven in Émile Waldteufels „Die Schlittschuhläufer“ passen zum Beispiel Gleiten, Drehen, Springen und Trippeln. [[muawege 27]]
 
 ### Warum Musik zum Bewegen anregt
 Den angenehm erlebten Drang, sich zu einem Rhythmus zu bewegen, nennt die Forschung **Groove**. [[mubestup 1]] Er ist nicht an eine Musikrichtung gebunden. [[mubestup 1]]
@@ -56,7 +56,7 @@ Von 1910 bis 1914 arbeitete er in **Hellerau** bei Dresden, wohin er berufen wor
 Kennzeichnend für ihre Arbeitsweise ist das **Improvisieren**. Meist geht es darum, dass jede Person eigene Lösungen findet. [[mubeweis 1]] Geschult werden sollen Körperbewusstsein, Präsenz und Bewegungskönnen sowie der musikalische Ausdruck allein und in der Gruppe. Gearbeitet wird mit Musik, Raum, Gruppe und Gegenständen. [[mubeweis 1]]
 
 ### Tücher und andere Gegenstände
-Gegenstände wie Tücher können Hemmungen beim Bewegen abbauen. [[mubtalsa 9]] Mit Tüchern oder Bändern lässt sich das Erfinden von Bewegungen auch für unterschiedliche Voraussetzungen abwandeln. [[mubtahh 8]] Leichte Chiffontücher schweben, wenn man sie hochwirft, und lassen sich mit verschiedenen Körperteilen auffangen. [[sddguvw 29]]
+Gegenstände wie Tücher können Hemmungen beim Bewegen abbauen. [[muawege 9]] Mit Tüchern oder Bändern lässt sich das Erfinden von Bewegungen auch für unterschiedliche Voraussetzungen abwandeln. [[mubtahh 8]] Leichte Chiffontücher schweben, wenn man sie hochwirft, und lassen sich mit verschiedenen Körperteilen auffangen. [[sddguvw 29]]
 
 ### Raum, Regeln und Stopp
 Bewegt sich eine ganze Klasse zur Musik, gehört dazu, vereinbarte Regeln einzuhalten sowie gemeinsam zu beginnen und zu enden. [[mubtahh 8]] Beim freien Bewegen im Raum ist auf genügend Abstand zu den anderen zu achten. [[sddguvw 32]] Für Begegnungen kann die Regel „rechts aneinander vorbei“ vereinbart werden. [[sddguvw 33]] Beim Laufen zu einer Wand liegt das Ziel besser auf einer Linie mit sicherem Abstand davor. [[sddguvw 33]]
@@ -73,13 +73,13 @@ Ein **Signal** gibt an, wann sich etwas ändert. Das kann der **Musikstopp** sei
 - **Parkplatz suchen** (Kl. 1–4): Die Kinder laufen zur Musik zwischen verteilten Teppichfliesen. Beim Musikstopp „parken“ sie auf den Fliesen. Nach jeder Runde liegen weniger Fliesen da, sodass mehrere Kinder sich eine teilen. [[sddguvw 13]]
 - **Atomspiel** (Kl. 1–4): Alle laufen frei zur Musik. Die Lehrkraft ruft eine Zahl, und die Kinder finden sich in Gruppen dieser Größe zusammen. [[sddguvw 33]]
 - **Im Aquarium** (Kl. 1–2): Saint-Saëns' „Das Aquarium“ zweimal hören und darauf achten, wie die Musik Fische, Wasser und Pflanzen darstellt. Zu zweit oder in Kleingruppen Bewegungen finden und Tempo (schnell, langsam) und Lautstärke (laut, leise) benennen. Wer wenig Vorerfahrung hat, kann sich an Bildern orientieren. [[mubtahh 8]]
-- **Schlittschuhläufer** (Kl. 1–2): Zu den vier Motiven aus Waldteufels „Die Schlittschuhläufer“ Bewegungen finden, etwa Gleiten, Drehen, Springen und Trippeln, und sie mit Tüchern umsetzen. Als „Schlittschuhe“ dienen Überziehschuhe aus der Berufskleidung. [[mubtalsa 27]]
-- **Schlittenfahrt** (Kl. 1–2): Paarweise als Pferdchen und Kutscher zur „Musikalischen Schlittenfahrt“ von Leopold Mozart bewegen, farbige Rhythmiktücher sind die Zügel. [[mubtalsa 27, 29]]
-- **Schneeflöckchen tanzen** (Kl. 1–2): Zum Lied im Kreis gehen, zur Mitte und zurück, sich drehen, kleine Kreise bilden und am Ende in die Hocke gehen und „schlafen“. [[mubtalsa 28]]
+- **Schlittschuhläufer** (Kl. 1–2): Zu den vier Motiven aus Waldteufels „Die Schlittschuhläufer“ Bewegungen finden, etwa Gleiten, Drehen, Springen und Trippeln, und sie mit Tüchern umsetzen. Als „Schlittschuhe“ dienen Überziehschuhe aus der Berufskleidung. [[muawege 27]]
+- **Schlittenfahrt** (Kl. 1–2): Paarweise als Pferdchen und Kutscher zur „Musikalischen Schlittenfahrt“ von Leopold Mozart bewegen, farbige Rhythmiktücher sind die Zügel. [[muawege 27, 29]]
+- **Schneeflöckchen tanzen** (Kl. 1–2): Zum Lied im Kreis gehen, zur Mitte und zurück, sich drehen, kleine Kreise bilden und am Ende in die Hocke gehen und „schlafen“. [[muawege 28]]
 
 ## Wortschatz
 ### Bewegen zur Musik
-- sich frei bewegen: eigene Bewegungen zur Musik erfinden [[mubtalsa 27]]
+- sich frei bewegen: eigene Bewegungen zur Musik erfinden [[muawege 27]]
 - sich im Takt bewegen: die Bewegungen passen zu den gleichmäßigen Schlägen [[mubestup 1]]
 - der Stopp: ein vereinbartes Zeichen, bei dem sich alle anders verhalten, zum Beispiel eine Haltung einnehmen und halten [[sddguvw 12–13]]
 - der Abstand: der Platz zwischen mir und den anderen [[sddguvw 32]]
@@ -90,6 +90,6 @@ Ein **Signal** gibt an, wann sich etwas ändert. Das kann der **Musikstopp** sei
 
 ## Bücher und Medien
 - Deutsche Gesetzliche Unfallversicherung: Wahrnehmen und Bewegen (DGUV Information 202-050), Spiele mit Musik, Tüchern und Signalen [[sddguvw 13, 29, 32–33]]
-- LISA Sachsen-Anhalt: Wege zur Musik, mit Bewegungsideen zum Winter [[mubtalsa 9, 27–29]]
+- LISA Sachsen-Anhalt: Wege zur Musik, mit Bewegungsideen zum Winter [[muawege 9, 27–29]]
 - Fachcurriculum Musik Grundschule Hamburg, Vorhaben „Alles in Bewegung“ für Klasse 1 und 2 [[mubtahh 8]]
 - Dorothea Weise: Das Bildungskonzept der Rhythmik, Fachbeitrag zur Vorbereitung der Lehrkraft [[mubeweis 1]]
