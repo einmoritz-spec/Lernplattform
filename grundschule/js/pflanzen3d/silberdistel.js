@@ -1,0 +1,33 @@
+/* Silberdistel (Wetterdistel), Carlina acaulis: fast stängellos, flach dem Boden anliegende Rosette aus tief fiederteiligen, stacheligen Blättern, darin ein großer Korb. Die inneren Hüllblätter stehen silberweiß und papieren wie Strahlen um die breite, bräunlich-weiße Scheibe und schließen sich bei Nässe und am Abend über ihr */
+Pflanze3D.art("silberdistel", { h: 10, nah: 12, blatt: [6.5, 1, 4], blattnah: 11, bau(P, { b, v, s, g, auf, sorte, klein }) {
+  const Z = Pflanze3D, { v: V, ort, abgang, schiebe, mi, hell, dunkel, misch, weich, GOLD, TAU } = Z, z = () => P.z(), fuss = ort([0, 0, 0], [0, 1, 0], [0, 0, 1]);
+  const reif = weich(.1, .5, s); if (s > .1) b = v = 1; const trock = Math.max(reif, v * .45), G = klein ? 1.12 : 1;
+  /* ---------- Rosette: tiefe Buchten, je Lappen mehrere Stacheln, weißliche Mittelrippe ---------- */
+  const umriss = (n) => { const U = [[0, .16], [.08, .24]]; for (let i = 0; i < n; i++) { const x = mi(.14, .80, i / (n - 1)), w = Math.sin(Math.PI * mi(.22, .78, i / (n - 1))) * P.zz(.93, 1.07), d = .66 / n; U.push([x, .2], [x + d * .34, w * .6], [x + d * .32, w * .8], [x + d * .56, w * .68], [x + d * 1.04, w], [x + d * .9, w * .66], [x + d * 1.14, w * .7], [x + d * .9, w * .48], [x + d * .9, .2]); } U.push([.9, .34], [.94, .13], [1, 0]); return U; };
+  /* zwei versetzte Kreise, außen tiefer und länger: so bleibt jedes Blatt für sich erkennbar */
+  const n = klein ? 10 : 17, na = klein ? 6 : 10; for (let i = 0; i < n; i++) { const aussen = i < na, a = aussen ? i * TAU / na + P.zz(-.1, .1) : (i - na) * TAU / (n - na) + TAU / na / 2 + P.zz(-.1, .1), alt = i % 7 === 5, c = misch(misch(["#2f5238", "#3b603f", "#294a34", "#466846"][i % 4], "#8d8a4a", alt ? .4 : 0), ["#b79a5c", "#a58650", "#c2a96c"][i % 3], trock * (.55 + z() * .45));
+    const q = abgang(schiebe(fuss, aussen ? .35 : .95), a, (klein ? (aussen ? 1.36 : 1.2) : aussen ? 1.55 : 1.42) + P.zz(-.04, .04), .8), L = (aussen ? P.zz(10.5, 12) : P.zz(7.6, 9)) * mi(.5, 1, g) * (klein ? 1.08 : 1);
+    P.blatt(q, { l: L, b: L * (klein ? .52 : aussen ? .40 : .42), umriss: umriss(klein ? 3 : 5), bogen: klein ? P.zz(.05, .25) : P.zz(-.03, .12), falte: P.zz(.12, .28), welle: [klein ? .12 : .18, 2.6], dreh: P.zz(-.2, .2), seit: P.zz(-.22, .22), farbe: (x, y) => misch(misch(c, "#c4cc96", weich(.8, 1, Math.abs(y)) * .4), "#a9bc98", Math.max(0, 1 - Math.abs(y) * 9) * (klein ? .2 : .6)), unten: hell(c, .08), adern: 5, stark: .6, aderfarbe: hell(c, .24), glanz: .22, durch: .15, nv: 3, streu: .3 }); }
+  /* ---------- Korb ---------- */
+  const K = schiebe(ort([0, 0, 0], [.02, 1, .2], [0, 0, 1]), 2.7 * mi(.5, 1, g)), R = 2.05 * G * mi(.72, 1, weich(0, .7, b)) * mi(.6, 1, g); P.merke(schiebe(K, 1.2).p);
+  const offen = b * mi(.04, 1, auf);
+  /* Boden des Korbs */
+  P.koerper(schiebe(K, -2.4), { profil: [[0, .5], [.9, R * .6], [2.0, R * 1.02], [2.4, R * .98], [2.45, 0]], farbe: ["#5c6c34", "#6d6c38", "#7c6a3c"].map(c => misch(c, "#9a8454", trock)), seiten: 16, glieder: 8 });
+  /* äußere Hüllblätter: blattartig, stachelig, bräunlich */
+  const no = klein ? 9 : 17; for (let i = 0; i < no; i++) { const c = misch(misch("#61702f", "#83693a", i % 3 ? .5 : .1), "#a88c58", trock);
+    P.blatt(abgang(schiebe(K, -.75), i * TAU / no + P.zz(-.1, .1), mi(.75, 1.38, weich(0, 1, offen)) + P.zz(-.1, .1), R * .8), { l: (i % 2 ? 2.8 : 3.7) * G * P.zz(.85, 1.12) * mi(.6, 1, b), b: 1.0 * G, umriss: [[0, .7], [.12, .9], [.3, .45], [.42, .9], [.4, .42], [.58, .38], [.7, .7], [.69, .3], [.85, .2], [1, 0]], bogen: P.zz(-.15, .3), falte: .25, farbe: [c, c, "#a8955c"], ader: "laengs", adern: 3, stark: .4, glanz: .3, nv: 1 }); }
+  /* silberne Hüllblätter: schmal, steif, spitz, am Grund braun. Geschlossen neigen sie sich zum Kegel */
+  const w = weich(0, 1, offen), silber = c => misch(misch(c, "#d8c69a", v * .5), "#cdb47e", reif * .85), jung = 1 - weich(0, .45, b), F = [misch(silber("#6e4a2c"), "#66703a", jung), misch(silber("#c4ad86"), "#8a9050", jung), misch(silber("#e9e6da"), "#a9a468", jung), misch(silber("#f7f6ee"), "#b89c74", jung), misch(silber("#fdfcf4"), "#8a6440", jung)];
+  for (const [nn, l, ab, ho, dw, vs] of klein ? [[20, 3.7, 1.0, .02, .02, 0], [13, 3.2, .9, .12, -.08, .5]] : [[34, 3.9, 1.02, -.04, .08, 0], [31, 3.6, .97, .06, -.05, .5], [23, 2.8, .93, .15, -.14, .25]]) for (let i = 0; i < nn; i++) {
+    const a = i * TAU / nn + vs * TAU / nn + P.zz(-.07, .07), win = mi(-.42 + dw * .3, 1.45 + dw + P.zz(-.09, .09), w) + reif * P.zz(-.15, .25);
+    P.blatt(abgang(schiebe(K, ho), a, win, R * ab), { l: l * G * P.zz(.86, 1.1) * mi(.8, 1, weich(0, .6, b)) * mi(.6, 1, g), b: (klein ? .82 : .47) * G, form: x => (.5 + .5 * weich(0, .5, x)) * Math.pow(1 - Math.pow(x, 3), .9), bogen: mi(-.25, P.zz(-.05, .12), w) + reif * P.zz(-.2, .3), bogenab: 1.2, mulde: .3, dreh: P.zz(-.2, .2) + reif * P.zz(-.8, .8), seit: P.zz(-.08, .08), farbe: F, unten: silber(jung > .5 ? "#8c7a50" : "#e4ddc8"), ader: "laengs", adern: 3, stark: .28, aderfarbe: silber("#c9c2a8"), glanz: reif > .3 ? .2 : .75, durch: .5, nu: klein ? 5 : 8, nv: 1, streu: .3 }); }
+  /* ---------- Scheibe: außen ein brauner Ring spitzer Spreublätter, innen helle Röhrenblüten ---------- */
+  const mitte = reif > .3 ? ["#d8c8a0", "#c6ac76", "#8a6a44"] : v > .5 ? ["#b59a6c", "#8f6f46", "#5c3e28"] : [["#e4dcb4", "#d9cc9a", "#c4a46e", "#6e4a30"], ["#cdb890", "#a88a62", "#7a5238", "#543424"], ["#ecdc90", "#dcc46a", "#b4904e", "#6a482c"]][sorte % 3];
+  if (w < .08) return;
+  const C = schiebe(K, .05); P.polster(C, { radius: R * .97, hoch: .42, n: klein ? 80 : 300, farbe: mitte, grund: dunkel(mitte[1], .25), offen: reif > .3 ? 0 : .75 * b, hoehe: 1.1, groesse: 1.05, spitz: .8 });
+  /* spitze braune Spreublätter am Rand */
+  for (let i = 0; i < (klein ? 0 : 46); i++) P.blatt(abgang(schiebe(K, .14), i * TAU / 46, .85 + P.zz(-.2, .2), R * .9), { l: .62, b: .17, form: "spitz", bogen: -.4, farbe: [mitte[mitte.length - 1], mitte[mitte.length - 1], "#c9ac78"], ader: "nein", nu: 3, nv: 1 });
+  if (reif > .3) { /* Früchtchen mit strohigem Haarschopf */
+    const m = klein ? 22 : 130; for (let i = 0; i < m; i++) { const q = Math.sqrt((i + .5) / m), e = abgang(schiebe(K, .55 - .25 * q * q), i * GOLD, q * .9, q * R * .85); for (let k = 0; k < 3; k++) { const h = abgang(e, k * 2.1 + i, .45, 0); P.stiel([h.p, schiebe(h, P.zz(.5, .95)).p], { r: klein ? .05 : .018, farbe: ["#bda77a", "#f0e6cc"], seiten: 3, glieder: 1, durch: .9 }); } } }
+  else if (!klein && b > .6 && v < .3) { for (let i = 0; i < 60; i++) { const q = P.zz(.45, .78), e = abgang(schiebe(K, .5 - .18 * q * q), i * GOLD * 1.7, q * .8, q * R * .95); P.stiel([e.p, schiebe(e, P.zz(.25, .4)).p], { r: .014, farbe: ["#d9c9a0", "#f4ecd2"], seiten: 3, glieder: 1 }); } }
+} });
