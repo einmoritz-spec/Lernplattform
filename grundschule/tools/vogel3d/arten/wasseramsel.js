@@ -20,4 +20,10 @@ module.exports = {
     o.misch(ROT, o.auf(.25, -.2, r) * o.auf(1.7, 2.2, o.y) * o.auf(.6, 1.2, o.x) * o.auf(-.5, -.8, o.dy));
     const w = o.auf(.035, -.035, d) * vorn; if (w > .02) { o.misch(WEISS, w); o.m = { ...o.m, staerke: 0 }; o.schiller = 0; } },
   wesen: { lied: "schwatz", schwanz: 0.6, gang: "laufen", schlag: 13, wippen: 1, lidweiss: 1, gewichte: { knicksen: 6, singen: 1.4, picken: 2 } },
+  /* Jungvogel: schiefergrau, Unterseite schmutzig weiß mit grauer Schuppung, kein Rotbraun, helle Säume an den Flügeldecken, blasse Beine */
+  kleider: { jung: { gestalt: { kopf: .84, bein: 1.06 }, schnabel: { l: .92, oben: [66, 62, 60], unten: [150, 126, 96], rand: [214, 176, 96] }, beinfarbe: [164, 146, 134], auge: { iris: [60, 44, 34], ring: [120, 114, 108] },
+    farben: { kopf: [104, 102, 104], ruecken: [98, 97, 101], schulter: [98, 97, 101], buerzel: [102, 101, 104], oberschwanz: [84, 82, 86], brust: [206, 203, 196], bauch: [178, 175, 170], flanke: [138, 135, 134], steiss: [120, 116, 114], kehle: [218, 215, 208], kinn: [214, 211, 204], halsseite: [140, 138, 138], nacken: [104, 102, 105], scheitel: [100, 98, 101], stirn: [104, 102, 104], zuegel: [96, 93, 94], ueberauge: [106, 104, 106], augenstrich: [96, 93, 94], ohr: [112, 110, 111], wange: [140, 137, 136], bart: [186, 183, 177], ring: [150, 146, 142] },
+    muster: { ruecken: { art: "saum", farbe: [62, 60, 66], staerke: .7 }, brust: { art: "saum", farbe: [112, 109, 110], staerke: .85 }, bauch: { art: "saum", farbe: [104, 101, 102], staerke: .85 }, kehle: { art: "saum", farbe: [160, 157, 154], staerke: .5 }, flanke: { art: "saum", farbe: [92, 89, 91], staerke: .7 } },
+    schwinge: { schirm: { c: [84, 82, 84], saum: [196, 192, 186], saumbreit: .16 }, arm: { c: [80, 78, 80], saum: [176, 172, 168], saumbreit: .12 }, hand: { c: [78, 76, 78], saum: [120, 117, 116] }, grosse: { c: [84, 82, 85], spitze: [204, 200, 194], spitzelang: .12 }, mittlere: { c: [88, 86, 90], spitze: [190, 186, 181], spitzelang: .14 }, kleine: { c: [94, 92, 96] } },
+    extra() {}, wesen: { gewichte: { knicksen: 7, singen: 0, picken: 1 } } } },
 };
