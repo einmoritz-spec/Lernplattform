@@ -27,10 +27,34 @@ self.addEventListener('message', (e) => {
   if (e.data === 'englisch-vorladen-falls-leer') e.waitUntil(caches.open(CACHE_EN).then((c) => c.keys()).then((k) => (k.length ? null : englischVorladen())).catch(() => {}));
 });
 
+/* Genau diese Adresse aus dem Vorrat. „ignoreSearch“ geht jedes Mal den ganzen Speicher durch, und der hat mit dem Offline-Paket
+   über 5000 Dateien: am Handy bremst das den Start um Sekunden. Deshalb immer zuerst so suchen */
+async function genau(req) {
+  const url = new URL(req.url);
+  return (await caches.match(url.href)) || (url.search && await caches.match(url.origin + url.pathname)) || null;
+}
+
+/* ---------- Unveränderte Dateien ohne Rückfrage ----------
+   GitHub Pages gibt allen Dateien einer Veröffentlichung dieselbe Zeit (Last-Modified). Die Seite selbst kommt immer frisch aus dem Netz
+   und verrät damit den aktuellen Stand. Was im Vorrat dieselbe Zeit trägt, ist genau dieser Stand und kommt sofort, statt für jede der
+   rund hundert Dateien einzeln beim Server nachzufragen. Nach einer Veröffentlichung passt die Zeit nicht mehr, dann kommt alles aus dem Netz. */
+const STAND_GILT = 10 * 60 * 1000;
+let stand = null; // { zeit: Last-Modified, seit }
+const zeitVon = (r) => r.headers.get('last-modified');
+async function vomStand(req) {
+  if (!stand || Date.now() - stand.seit > STAND_GILT || req.headers.has('range') || req.cache === 'reload' || req.cache === 'no-store') return null;
+  const url = new URL(req.url); if (url.search) return null;
+  for (const name of [CACHE, 'lp-off-kern']) {
+    const r = await caches.match(url.href, { cacheName: name });
+    if (r && zeitVon(r) === stand.zeit) return r;
+  }
+  return null;
+}
+
 /* Aus dem Vorrat: Ordner-Adressen („grundschule/“) als index.html, Bereichsanfragen (PDF, Audio) als 206 */
 async function ausVorrat(req) {
   const url = new URL(req.url);
-  let r = await caches.match(req, { ignoreSearch: true });
+  let r = await genau(req) || await caches.match(req, { ignoreSearch: true });
   if (!r && url.pathname.endsWith('/')) r = await caches.match(url.origin + url.pathname + 'index.html', { ignoreSearch: true });
   if (!r) return null;
   return alsBereich(req, r);
@@ -54,17 +78,23 @@ async function ersetzen(c, req, r) {
 /* Neue Fassung aus dem Netz dort ablegen, wo die Datei schon liegt (Offline-Paket), sonst im allgemeinen Zwischenspeicher */
 async function ablegen(req, r) {
   if (req.headers.has('range') || r.status !== 200) return;
+  const allgemein = await caches.open(CACHE), url = new URL(req.url), adresse = url.origin + url.pathname; // im Offline-Paket liegt alles ohne Stempel
   for (const name of await caches.keys()) {
     if (!name.startsWith('lp-off-') || name === 'lp-off-meta') continue;
     const c = await caches.open(name);
-    if (await c.match(req, { ignoreSearch: true })) { await ersetzen(c, req, r); return; }
+    if (await c.match(adresse) || (url.search && await c.match(url.href))) { await ersetzen(c, req, r); await allgemein.delete(url.href); return; } // sonst läge im allgemeinen Speicher weiter der alte Stand
   }
-  await ersetzen(await caches.open(CACHE), req, r);
+  await ersetzen(allgemein, req, r);
 }
 
 async function netzZuerst(e) {
-  const req = e.request;
-  const netz = fetch(req, { cache: 'no-cache' }).then((r) => { if (r.ok) e.waitUntil(ablegen(req, r.clone()).catch(() => {})); return r; });
+  const req = e.request, seite = req.mode === 'navigate';
+  if (!seite) { const da = await vomStand(req).catch(() => null); if (da) return da; }
+  const netz = fetch(req, { cache: 'no-cache' }).then((r) => {
+    if (r.ok) e.waitUntil(ablegen(req, r.clone()).catch(() => {}));
+    if (seite) stand = r.ok && zeitVon(r) ? { zeit: zeitVon(r), seit: Date.now() } : null;
+    return r;
+  });
   if (self.navigator && self.navigator.onLine === false) {
     const v = await ausVorrat(req);
     if (v) { netz.catch(() => {}); return v; }
@@ -85,7 +115,7 @@ async function bildZuerst(e) {
   const url = e.request.url;
   // Adresse mit Stempel (Vogelblätter „kormoran.webp?a1b2c3“): Der Inhalt gehört fest zum Stempel, ein anderer Stand zählt nur ohne Netz
   if (new URL(url).search) return (await caches.match(e.request)) || netzZuerst(e);
-  const da = await ausVorrat(e.request);
+  const da = await genau(e.request);
   if (!da) { geprueft.set(url, Date.now()); return netzZuerst(e); }
   if (Date.now() - (geprueft.get(url) || 0) > 36e5) {
     geprueft.set(url, Date.now());

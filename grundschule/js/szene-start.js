@@ -26,7 +26,9 @@ window.SzeneStart = (() => {
     if (!E.feste) return; const l = land(); if (kal === l) return;
     const k = await Schuljahr.laden(); if (!k) return; kal = l;
     const s = {}; for (const [von, bis, name] of k.laender?.[l]?.ferien || []) if (/sommer/i.test(name)) s[von.slice(0, 4)] = [von, bis];
-    SzFeste.kalender(s); if (document.body.classList.contains("startseite")) { festName(); Szene.zeichne(); }
+    /* neu zeichnen nur, wenn sich heute dadurch etwas ändert, sonst entstünde die Landschaft beim Laden zweimal */
+    const fest = () => String(SzFeste.heute(Szene.jetzt())), vor = fest(); SzFeste.kalender(s);
+    if (document.body.classList.contains("startseite")) { festName(); if (fest() !== vor) Szene.zeichne(); }
   }
 
   /* Neue Teile auf der Seite (Widgets, „Weiterarbeiten“); eigene Ebenen zählen nicht */

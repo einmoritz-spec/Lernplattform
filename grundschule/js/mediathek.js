@@ -206,6 +206,6 @@ function hin() { const a = da.el.closest(".abschnitt") || da.el, y = a.getBoundi
 /* von außen: Eintrag oder nur die Sammlung öffnen, false = gibt es auf dieser Seite nicht */
 function oeffne(id, o) { if (!hat(id)) return false; da.oeffne(id, o); return true; }
 const hat = id => !!da?.el.isConnected && da.l.some(s => s.id === id);
-document.addEventListener("DOMContentLoaded", () => window.Artenstimmen?.beiTon(() => { if (da?.el.isConnected) da.malen?.(); }));
+Nachher.holen().then(() => window.Artenstimmen?.beiTon(() => { if (da?.el.isConnected) da.malen?.(); }));   // Artenstimmen kommt nach diesem Skript
 return { anmelden, fuer, quellen, titel, einbau, oeffne, hat, istDrauf, aufsBlatt, anDieTafel, REIHE };
 })();
