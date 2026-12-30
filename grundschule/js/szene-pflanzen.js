@@ -71,8 +71,9 @@ function offen(a, st) {
 let el, cx, wuchs = [], st = null, samen = [], key = "", weht = 0, zeiger = null, neuVon = null;
 const GRUND = { fruehling: "#8fae67", sommer: "#7a9c58", herbst: "#a59458", winter: "#eef3f9" }, GRAS = { fruehling: "#7f9c55", sommer: "#728f4e", herbst: "#a88f4c", winter: "#b9b3a5" };
 const PX = h => 6.1 * Math.sqrt(h), FUSS = h => 5 + PX(h) * .11;
+const lageVon = s => s.wald ? (s.handy ? "waldHandy" : "wald") : s.meer ? (s.held ? "dueneHandy" : "duene") : (s.wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : "");
 function setzen(s) {
-  const wiese = s.wiese || !!s.wald, lage = s.wald ? (s.handy ? "waldHandy" : "wald") : s.meer ? (s.held ? "dueneHandy" : "duene") : (wiese ? "wiese" : "ufer") + (s.handy ? "Handy" : ""), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
+  const wiese = s.wiese || !!s.wald, lage = lageVon(s), B = s.breit, H = s.hoch, S = klemm(s.s, .7, 1.25), d = heute(s.d), aus = [];
   for (const t of plan(lage, s.d.getFullYear() + (s.d.getMonth() > 9 ? 0 : 0))) {
     if (d < t.von - t.a.vor || d > t.bis + t.a.nach) continue; const [u, tf] = PLATZ[lage][t.platz], w = wuerfel(t.saat), n0 = t.a.m[0] + w() * (t.a.m[1] - t.a.m[0]), n = Math.max(1, Math.round(n0 * (s.handy ? .62 : 1))), weit = tf < 0, D = t.bis - t.von;
     /* Ort: vorn auf dem Boden (Hang), hinten auf der Wiese mit Fernwirkung, am Feldweg entlang */
@@ -121,6 +122,8 @@ let tisch;
 /* Wird nach dem Zeichnen der Landschaft aufgerufen, in kurzen Stücken */
 /* false, solange die Bilder der gerade wachsenden Arten noch fehlen. Darauf wartet das Aufblenden kurz (js/szene.js) */
 let fertigW = null; const geladen = () => !st || !el || fertigW === wuchs;   // fertigW: die Pflanzen, die schon alle gemalt sind. Der Aufbau läuft in Stücken, deshalb zählt erst sein Ende
+/* Welche Arten wachsen, sagt schon das Datum: Beim Laden bestellt js/szene.js ihre Bilder, während die Landschaft noch entsteht */
+function vorab(s) { const d = heute(s.d); for (const id of new Set(plan(lageVon(s), s.d.getFullYear()).filter(t => d >= t.von - t.a.vor && d <= t.bis + t.a.nach).map(t => t.id))) hole(id); }
 function* bauen(s, an) {
   st = s; if (!an || !s.jahr) { weg(); return; } const himmel = document.getElementById("szHimmel"); if (!himmel) return;
   if (!el) { el = document.createElement("canvas"); el.className = "sz-pf"; cx = el.getContext("2d"); } if (!el.isConnected) himmel.insertBefore(el, himmel.querySelector(".sz-aus"));
@@ -179,5 +182,5 @@ async function portraet(ziel, id, stufe = "bluete") {
 }
 window.Sammlung?.quelle?.("pflanze", { ART, treffer, portraet });
 if (window.StartVorab?.mit?.("blumen")) verzeichnis().catch(() => { });
-return { ART, geladen, gross, lage3d, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.filter(p => p.bild).map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
+return { ART, geladen, vorab, gross, lage3d, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.filter(p => p.bild).map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
 })();
