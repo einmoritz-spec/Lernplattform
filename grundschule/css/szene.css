@@ -10,8 +10,8 @@
 #szHimmel>.sz-pf{opacity:0}
 
 /* Alles Gezeichnete blendet zusammen ein, sobald es vollständig ist (szene.js, oeffne): Landschaft, Himmel, Pflanzen, Tiere, Schnee, Zeichen der Feste */
-#szHimmel:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:0;transition:opacity .9s ease-out}
-#szHimmel.da:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:1}
+#szHimmel:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-ws,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:0;transition:opacity .9s ease-out}
+#szHimmel.da:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-ws,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:1}
 body.sz-wartet :is(.sz-kappe,.sz-fest,#szVorn){opacity:0!important}
 .sz-kappe,.sz-fest,#szVorn{transition:opacity .9s ease-out}
 /* Flächen vom Laden (szene-grund.js): bleiben darunter stehen, bis alles eingeblendet ist */
@@ -150,3 +150,4 @@ body.st-bearb #szRand{height:56px}
   body.sz-held.hg-scroll{--hg-kt:#fff;--hg-kt2:rgba(255,255,255,.8);--hg-khover:rgba(255,255,255,.12)}
   body.sz-held.hg-scroll.hg-oben-hell{--hg-kt:#101828;--hg-kt2:rgba(16,24,40,.8);--hg-khover:rgba(16,24,40,.07)}
 }
+.ew-quelle{display:block;margin-top:8px;font-size:11px;line-height:1.4;opacity:.65}

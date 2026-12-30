@@ -87,19 +87,24 @@ function stell(d, ein, feste = []) {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald";   // meer: szene-kueste.js, wald: szene-wald.js
-  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
-  if (!jahr) st.wl = hoch * 1.02;
+  const s0 = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald", K = ort && !meer && !wald ? tal.format(H0) : null, s = K ? breit / K.W : s0;   // tal: Maßstab der Bilder von See und Wiese. meer: szene-kueste.js, wald: szene-wald.js
+  if (K && H0) hoch = H0 + Math.round((K.H - K.wl) * s);
+  st = { d, ort, tal: K, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  if (!jahr) st.wl = hoch * 1.02; else if (K && !H0) st.wl = hoch - Math.round((K.H - K[ort]) * s);
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
   lage(); bahn(); if (!st.schlicht) himmel(); auslauf(); ton(); rand();
   return st;
 }
+/* See und Wiese sind räumlich gerechnete Bilder (js/szene-tal.js, tools/tal). Jedes Format ist so breit wie das Fenster, der Maßstab st.s ist also Fensterbreite durch W.
+   Alles, was lage() nennt, hängt nur an st.s und der Breite, deshalb passt es in jeder Größe genau aufs Bild. H Höhe, see und wiese Wasserlinie oder Horizont, held: Handy */
+const tal = { STAND: 1, FORMAT: { breit: { W: 1440, H: 900, see: 788, wiese: 752 }, tablet: { W: 625, H: 900, see: 788, wiese: 752 }, hoch: { W: 430, H: 595, wl: 470, held: true }, flach: { W: 700, H: 660, wl: 470, held: true } },
+  format(H0) { const F = this.FORMAT, k = H0 ? (breit * 470 / H0 < 550 ? "hoch" : "flach") : breit < hoch ? "tablet" : "breit"; return { id: k, ...F[k] }; } };
 /* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
 function lage() {
-  if (!st.jahr) return; const { handy, wl, s: S } = st, B = breit, D = hoch - wl, H = hoch;
+  if (!st.jahr) return; const { wl, s: S } = st, handy = st.tal ? !!st.tal.held : st.handy, B = breit, D = hoch - wl, H = hoch;
   st.haus = () => handy ? .63 : .69; st.huegel = (nr, x) => wl - HUEGEL[nr](x, S, B);
-  st.ufer = u => { const q = Math.abs(u / B - .5) * 2; return H - D * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70, 4) - .3) * weich(.45, .7, q) + S * 5; };
+  st.ufer = u => { const q = Math.abs(u / B - .5) * 2; return H - D * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70 / S, 4) - .3) * weich(.45, .7, q) + S * 5; };
   /* Oberkante des vorderen Bodens: am See das Ufer, an Wiesentagen der vordere Hang */
   st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
@@ -276,7 +281,7 @@ function ton() {
 }
 /* ---------- Bäume am Rand des Vordergrunds: Lage, für die Flächen und die Zeichnung ---------- */
 function randbaeume(st, w) {
-  const { breit, handy, s: S } = st, tr = []; for (const [von, bis, n] of st.wiese ? (handy ? [[-.04, .12, 4]] : [[-.02, .13, 8]]) : handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
+  const { breit, s: S } = st, handy = st.tal ? !!st.tal.held : st.handy, tr = []; for (const [von, bis, n] of st.wiese ? (handy ? [[-.04, .12, 4]] : [[-.02, .13, 8]]) : handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
   return tr;
 }
 
@@ -322,7 +327,7 @@ const farben = (ort, st) => FARBE[ort]?.[st.jahr] || [];
 const FLAECHEN = {
   see: st => { const F = farben("see", st); return [...huegel(st, F), spiegeln, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: st.hoch - st.wl, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
   wiese: st => { const F = farben("wiese", st), D = st.hoch - st.wl; return [...huegel(st, F),
-    { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.42, .01], tiefe: .85 },
+    { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.03, 0], tiefe: .85 },
     { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .8, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }, wegFlaeche]; },
   wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
@@ -335,8 +340,8 @@ const FLAECHEN = {
 /* Gebirge, Waldhang, Hügel und Ufer hinter Wasser und Wiese */
 function huegel(st, F) {
   const S = st.s, o = (nr, d = 0) => x => st.wl - HUEGEL[nr](x, S, st.breit) - d * S;
-  return [{ oben: o(0), f: F[0], platz: 0, nr: 0, hoehe: 290 * S, von0: st.wl - 290 * S, dunst: st.held ? [.20, .84] : [.40, .90], tiefe: .1 }, { oben: o(1), f: F[1], platz: 1, nr: 1, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 },
-    { oben: x => o(2, 6 + 7 * rausch(x / S / 9, 2))(x), f: F[2], platz: 2, nr: 2, hoehe: 122 * S, von0: st.wl - 122 * S, dunst: [.2, .62], tiefe: .5 }, { oben: x => o(3, 9 * weich(.40, .52, fbm(x / S / 130 + 21, 3.3, 3)) * (.6 + .8 * rausch(x / S / 11, 5)))(x), f: F[3], platz: 3, nr: 3, hoehe: 74 * S, von0: st.wl - 74 * S, dunst: [.07, .16], tiefe: .8 }];
+  return [{ oben: o(0), f: F[0], platz: 0, nr: 0, hoehe: 290 * S, von0: st.wl - 290 * S, dunst: [.55, .55], tiefe: .1 }, { oben: o(1), f: F[1], platz: 1, nr: 1, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.16, .16], tiefe: .25 },
+    { oben: x => o(2, 6 + 7 * rausch(x / S / 9, 2))(x), f: F[2], platz: 2, nr: 2, hoehe: 122 * S, von0: st.wl - 122 * S, dunst: [.06, .06], tiefe: .5 }, { oben: x => o(3, 9 * weich(.40, .52, fbm(x / S / 130 + 21, 3.3, 3)) * (.6 + .8 * rausch(x / S / 11, 5)))(x), f: F[3], platz: 3, nr: 3, hoehe: 74 * S, von0: st.wl - 74 * S, dunst: [.03, .03], tiefe: .8 }];
 }
 /* Wasser: das Bild darüber gespiegelt, nach vorn dunkler */
 function spiegeln(c, { L }) {
@@ -405,6 +410,6 @@ function hole(url, dann) {
   const los = n => { const img = new Image(); img.src = url; img.decode().then(() => weiter(img), () => { weiter(null); if (n < 6) setTimeout(los, 4000 * 2 ** n, n + 1); }); };
   los(0); setTimeout(() => weiter(null), 15000); return e;
 }
-return { hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { tal, hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

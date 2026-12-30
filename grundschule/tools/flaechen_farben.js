@@ -12,6 +12,13 @@ const { chromium } = require("playwright"), fs = require("fs"), datei = __dirnam
       Szene.E.ort = ort; Szene.stelle(new Date(2027, monat, 15, 13)); document.getElementById("szHimmel").classList.remove("da"); Szene.zeichne();
       while (!document.getElementById("szHimmel").classList.contains("da")) await new Promise(ok => setTimeout(ok, 30));
       const st = Szene.zustand(), E = Szene.ebenen(), aus = {}, hex = c => "#" + c.map(v => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, "0")).join("");
+      if (st.tal) {   // See und Wiese sind fertige Bilder: am gemalten Land messen, Licht und Dunst wieder herausrechnen. Es zählt, was keine Fläche davor verdeckt
+        const la = Szene.land(), q = la.width / st.breit, D = la.getContext("2d").getImageData(0, 0, la.width, la.height).data, li = SzGrund.liste(st), { L, hor } = st.ton, gegen = st.h.tief, wi = st.jahr === "winter";
+        li.forEach((e, nr) => { const lage = SzGrund.verlauf(e), s = 1 - (wi ? .16 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], P = [];
+          for (const [x, y0] of lage.U) { if (x < 2 || x > st.breit - 2) continue; const bis = Math.min(lage.unten - 1, ...li.slice(nr + 1).map(z => z.oben(x) - 8 * st.s)); for (let y = Math.max(y0 + 4, 0); y < bis; y += 2) { const i = (Math.floor(y * q) * la.width + Math.floor(x * q)) * 4; if (D[i + 3] < 250) continue; const t = (y - lage.o0) / e.hoehe, d = da + (db - da) * Math.max(0, Math.min(1, (t - .1) / .9)); P.push([t, ...[0, 1, 2].map(k => (D[i + k] - hor[k] * d) / (1 - d) / (L[k] * s))]); } }
+          if (P.length < 40) return; const n = P.length, mt = P.reduce((a, p) => a + p[0], 0) / n, m = [1, 2, 3].map(k => P.reduce((a, p) => a + p[k], 0) / n), v = P.reduce((a, p) => a + (p[0] - mt) ** 2, 0), sp = Math.max(...P.map(p => p[0])) - Math.min(...P.map(p => p[0])), b = [1, 2, 3].map(k => sp < .4 ? 0 : P.reduce((a, p) => a + (p[0] - mt) * p[k], 0) / v); aus[e.platz] = [hex(m.map((c, k) => c - b[k] * mt)), hex(m.map((c, k) => c + b[k] * (1 - mt)))]; });
+        return aus;
+      }
       for (const e of SzGrund.liste(st)) {
         if (e.nr === undefined) continue; const L = E.at(e.nr), q = L.c.width / st.breit, D = L.c.getContext("2d").getImageData(0, 0, L.c.width, L.c.height).data, oben = (L.vorn || L.grund ? st.hoch : st.wl + 1) - L.h, lage = SzGrund.verlauf(e);
         const stamm = L.ohne ? SzHoehle.lage(st).x - SzHoehle.lage(st).k : 0;   // im Wald steht rechts vorn der Spechtbaum, er hat eine eigene Fläche ohne nr
