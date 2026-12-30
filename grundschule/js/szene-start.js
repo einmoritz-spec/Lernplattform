@@ -4,7 +4,7 @@
    Zeichnen: js/szene.js, Feste: js/szene-feste.js, Stile: css/szene.css */
 window.SzeneStart = (() => {
   "use strict";
-  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"];
+  const LS = "gsp.szene", E = Szene.E, NAMEN = ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel", "namen"];   // namen: Wörter unter den Fächern
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const lies = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
   function laden() {
@@ -44,7 +44,7 @@ window.SzeneStart = (() => {
     Szene.an(); blick.observe(document.body, { childList: true, subtree: true }); return true;
   }
   function weg() { blick.disconnect(); clearTimeout(warte); warte = 0; Szene.aus(); if (document.body.classList.contains("startseite")) { festName(); ferien(); } }
-  const neu = () => { Szene.leeren(); festName(); window.GSHg?.anwenden(); window.StartVorab?.symbole(); };
+  const neu = () => { $$(".st-ohne").forEach(e => e.classList.toggle("st-namenlos", !E.namen)); Szene.leeren(); festName(); window.GSHg?.anwenden(); window.StartVorab?.symbole(); };
   addEventListener("storage", e => { if (e.key === LS) { laden(); neu(); einstellungen(); } });
 
   /* ---------- Einstellungen ---------- */
@@ -56,6 +56,7 @@ window.SzeneStart = (() => {
     ["tiere", "Säugetiere", "Rehe, Füchse und andere im Wald", '<path d="M8 21v-6M16.500 21v-6.500M8 15c3 .8 6 .6 8.500-.5 1.200-1 1.500-3 .3-4.500L9 10.500 7 5"/><path d="M7 5 3.500 7.500 4 9l3.500-.3L8 15M7 5l.5-3M7 5 9.500 3.500"/>'],
     ["feste", "Feste", "Kleine Zeichen an besonderen Tagen", '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'],
     ["spiel", "Bewegung", "Schnee, Laub und alles, was sich regt", '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>']];
+  const NAMENSCHALTER = ["namen", "Namen der Fächer", "Stehen auf der Startseite unter den Symbolen", '<rect x="6.5" y="3" width="11" height="11" rx="3"/><path d="M4 18h16M8 21.5h8"/>'];
   const STILE = [["bunt", "Buntstift", "Ein ruhiges, gemaltes Bild, ab und zu kommt ein Tier. Braucht sehr wenig Leistung."], ["leben", "Lebendig", "Mit bewegtem Wasser, Schnee und vielen Tieren. Braucht am meisten Leistung."]];
   const ORTE = [["", "Zufällig"], ...Szene.ORTE.map(o => [o.id, o.n])];
   const MENGE = ["Nur ab und zu ein Tier", "Wenige Tiere", "Ein paar Tiere", "Viele Tiere, sie wechseln öfter", "Sehr viele Tiere, ständig kommen neue"];
@@ -64,7 +65,7 @@ window.SzeneStart = (() => {
     const b = $("#ewStart"); if (!b) return;
     b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
       <div class="ew-feste ew-stil"${E.jahr ? "" : " inert"}><p>Welcher Stil?</p><span class="ew-chips">${STILE.map(([k, n]) => `<button class="ew-chip ${E.stil === k ? "an" : ""}" data-szs="${k}" aria-pressed="${E.stil === k}">${HAKEN}${n}</button>`).join("")}</span><small class="ew-quelle">${STILE.find(s => s[0] === E.stil)[2]}</small></div>
-      <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${HAUPT.map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}"${k === "blumen" && E.stil === "bunt" && E.jahr ? " disabled" : ""} data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
+      <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${[NAMENSCHALTER, ...HAUPT].map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}"${k === "blumen" && E.stil === "bunt" && E.jahr ? " disabled" : ""} data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
       <div class="ew-feste ew-menge"${E.voegel || E.tiere ? "" : " inert"}><p id="ewMenge">Wie viele Tiere?</p><div class="ew-regler" style="--p:${(E.menge - 1) * 25}%"><input type="range" min="1" max="5" step="1" value="${E.menge}" data-szm aria-labelledby="ewMenge" aria-valuetext="${MENGE[E.menge - 1]}"><b>${E.menge}</b><small>${MENGE[E.menge - 1]}</small></div></div>
       <div class="ew-feste"${E.jahr ? "" : " inert"}><p>Welche Landschaft?</p><span class="ew-chips">${ORTE.map(([k, n]) => `<button class="ew-chip ${E.ort === k ? "an" : ""}" data-szo="${k}" aria-pressed="${E.ort === k}">${HAKEN}${n}</button>`).join("")}</span>${E.ort === "alpen" ? `<small class="ew-quelle">Berge nach dem Höhenmodell Österreichs, data.gv.at (CC BY 4.0), über Terrain Tiles</small>` : ["kueste", "wald"].includes(E.ort) ? "" : `<small class="ew-quelle">Berge bei See und Wiese: Höhendaten © offene Daten Österreichs, DGM Österreich (CC BY 3.0 AT), Copernicus EU-DEM (Europäische Union), angepasst</small>`}</div>
       <div class="ew-feste"${E.feste ? "" : " inert"}><p>Welche Feste?</p><span class="ew-chips">${SzFeste.LISTE.map(([k, n]) => { const an = !E.aus.includes(k); return `<button class="ew-chip ${an ? "an" : ""}" data-szf="${k}" aria-pressed="${an}">${HAKEN}${n}</button>`; }).join("")}</span></div>`;
