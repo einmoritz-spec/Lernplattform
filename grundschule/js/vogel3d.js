@@ -132,11 +132,13 @@ void main(){
   vQx=pp.x;mat3 R=mat3(uG[g]);vec3 P=(uG[g]*vec4(p,1.)).xyz;
   if(g<2){vec3 b=transpose(mat3(uK))*(P-uK[3].xyz);float zu=uGross>.5?uZu[g]:clamp((uR[g].x-.10)/.372,0.,1.),e=koe(b),ziel=.085+.62*max(0.,h)+.74*uPlust,dl=ziel-e;if(uGross>.5){/* Lage auf dem angelegten Flügel: uu nach hinten, vv von der Unterkante. Bug und Unterkante stecken im Körpergefieder */
       float uu=pp.x/uFl.x,hu=uFl.y*mix(mix(.55,1.,smoothstep(-.02,.2,uu)),uFl.w,smoothstep(.3,1.,uu)),vv=.5-pp.y/max(hu,.01),un=uFl.z;ziel-=zu*(.24*(1.-smoothstep(-.02,.26,uu))+(un>.01?.42*(1.-smoothstep(un-.06,un+.12,vv))*(1.-smoothstep(.62,.88,uu)):0.));dl=ziel-e;dl=dl>0.?dl*(1.-.85*smoothstep(.70,.95,uu)):zu*max(dl,-2.4)*smoothstep(2.4,.9,e)*(1.-smoothstep(.55,.80,uu));}
-    else dl=dl>0.?dl:zu*max(dl,-.6)*smoothstep(1.,.45,e)*smoothstep(-.2,.6,b.x+1.6);
+    else{/* Singvögel, x nach hinten, y nach unten: Bug, Oberkante und Unterkante stecken im Gefieder, aufgeplustert noch tiefer. Nur die Mitte des Flügels liegt frei */
+      float hin=1.-smoothstep(1.5,2.6,pp.x),pl=1.+2.4*uPlust;ziel-=zu*(pl*(.34*(1.-smoothstep(-.40,.30,pp.x))+.24*(1.-smoothstep(-.35,.06,pp.y))*hin)+.10*smoothstep(1.05,1.4,pp.y)*hin);dl=ziel-e;
+      dl=dl>0.?dl:zu*max(dl,-1.8)*smoothstep(2.2,.8,e)*smoothstep(-.2,.6,b.x+1.6);}
     if(iM.x>6.5&&h<0.)dl=0.;if(abs(dl)>1e-4){vec2 k=vec2(1,-1);const float E=.02;vec3 n=normalize(k.xyy*koe(b+k.xyy*E)+k.yyx*koe(b+k.yyx*E)+k.yxy*koe(b+k.yxy*E)+k.xxx*koe(b+k.xxx*E));P+=mat3(uK)*n*min(dl,1.4);}
     /* angelegt bleibt jeder Flügel auf seiner Seite, die Spitzen liegen nebeneinander über dem Schwanz */vec3 c=transpose(mat3(uK))*(P-uK[3].xyz);float se=uR[g].w,m=(uGross>.5?max(.10,uR[g].z):.16)+.5*max(0.,h),t=c.z*se-m,w=.5*(t+sqrt(t*t+.05))+m;P+=mat3(uK)*vec3(0.,0.,(w-c.z*se)*se*zu*(uGross>.5?smoothstep(.35,.7,pp.x/uFl.x):smoothstep(-.6,-1.8,c.x)));}
   vec3 X=R*(px-p),Y=R*(py-p),N=normalize(cross(X,Y))*uR[g].w;
-  vP=P;vN=N;vD=normalize(X);u=a;vC=lin(iW.rgb)*vec3(.99,1.,.94);vM=iM;vL=L;vB=iC.a;vec4 s=uL*vec4(P+N*.03,1.);vS=s.xyz*.5+.5;vS.z-=.0016;gl_Position=uV*vec4(P,1.);if(g<2&&iM.x>6.5&&h<0.&&(uGross>.5?uZu[g]>.6:uR[g].x>.40))gl_Position=vec4(2,2,2,1);/* Unterflügeldecken nur am offenen Flügel */
+  vP=P;vN=N;vD=normalize(X);u=a;vC=lin(iW.rgb)*vec3(.99,1.,.94);vM=iM;vL=L;vB=iC.a;vec4 s=uL*vec4(P+N*.03,1.);vS=s.xyz*.5+.5;vS.z-=.0016;gl_Position=uV*vec4(P,1.);if(g<2&&iM.x>6.5&&h<0.&&(uGross>.5?uZu[g]>.6:uR[g].x>.30))gl_Position=vec4(2,2,2,1);/* Unterflügeldecken nur am offenen Flügel */
 }`;
 const F_FAHNE = `#version 300 es
 precision highp float;in vec2 u;in vec3 vN,vD,vP,vC,vS;in vec4 vM;in float vL,vB,vQx;flat in vec4 vSa,vAu,vSp,vBa;flat in float vBand,vSeite,vQuer,vSch,vReihe;flat in vec3 vGw;uniform vec3 uSchil[4],uUt;uniform sampler2D uGrad;out vec4 o;uniform sampler2D uF;uniform float uUn;${LICHT}${MUSTER}
@@ -195,7 +197,7 @@ void main(){
   }else{/* Auge: fast schwarz, spiegelt Himmel und Boden */
     vec3 oo=vO-uAugeM,l=vec3(dot(oo,uKopfX),dot(oo,uKopfY),dot(oo,uKopfZ));float ir=length(l.xy);c=mix(vec3(.004,.003,.003),uIris,smoothstep(.40,.47,ir)*smoothstep(.66,.55,ir));if(uGross>.5){float pu=uLid2.x*.60,wi=atan(l.y,l.x),st=.5+.5*sin(wi*37.+sin(wi*11.)*2.),q=clamp((ir-pu)/(.58-pu),0.,1.);vec3 i=uIris*mix(.82,1.12,st*smoothstep(0.,.5,q))*mix(1.12,.62,smoothstep(.45,1.,q));c=mix(vec3(.004,.003,.004),i,smoothstep(pu-.012,pu+.012,ir));c*=smoothstep(.64,.58,ir);}
     vec3 R=reflect(-V,N);float fr=.045+.75*pow(1.-max(0.,dot(N,V)),5.);vec3 um=mix(uBoden*.35,uHimmel*1.5,smoothstep(-.35,.6,R.y));um+=vec3(1.,.97,.92)*6.*smoothstep(.90,.955,dot(R,normalize(uSonne+vec3(0,.25,0))));
-    vec3 e=c*(uHimmel+uSF*.4)+um*fr*.8+vec3(1.,.98,.95)*.85*smoothstep(.945,.985,dot(R,normalize(uSonne+vec3(0,.25,0))));vec3 hell=uSF*(max(0.,dot(N,uSonne))*.8+.1)*s+mix(uBoden,uHimmel,N.y*.5+.5)+fuell(N,V);
+    /* Lichtpunkt: ein Fenster Himmel schräg über dem Betrachter, ohne ihn wirken dunkle Augen tot */if(uGross>.5)um+=vec3(.9,.95,1.)*22.*smoothstep(.984,.994,dot(N,normalize(V+vec3(0.,.36,0.)+cross(V,vec3(0,1,0))*.20)));vec3 e=c*(uHimmel+uSF*.4)+um*fr*.8+vec3(1.,.98,.95)*.85*smoothstep(.945,.985,dot(R,normalize(uSonne+vec3(0,.25,0))));vec3 hell=uSF*(max(0.,dot(N,uSonne))*.8+.1)*s+mix(uBoden,uHimmel,N.y*.5+.5)+fuell(N,V);
     /* Lidspalte: leicht mandelförmig, schmaler dunkler Lidrand, außen helle Haut. Zum Schließen steigt das untere Lid */
     float sp1=pow(abs(l.x)/.665,1.75)+pow(abs(l.y+.02)/.58,2.1),kl=fwidth(sp1)+.02,ls=mix(-.75,.20,uLid.x)+.35*l.x*l.x*(1.-1.6*uLid.x),lo=mix(.80,.20,uLid.x)+.35*l.x*l.x*(1.-1.6*uLid.x);if(uGross>.5){sp1=pow(abs(l.x)/.635,2.)+pow(abs(l.y)/.625,2.);if(uLid2.y>0.)lo=mix(uLid2.y*.60+uLid2.z*l.x+.30*l.x*l.x*(uLid2.y-.4),.12,uLid.x);}
     e*=mix(.35,1.,smoothstep(1.,.62,sp1+.25*l.y));
@@ -350,7 +352,7 @@ function bild(gl, bin, federbild, wahl = {}) {
   function schwingenGross(h, G) {
     let j = 0; const GM = [], GR = [], F = art.fluegel, S = art.schwanz, bf = art.posen.flug ? art.posen.flug.nick : 0, leer = new Float32Array(16);
     for (const s of [1, -1]) {
-      const o = s > 0 ? h.fr : h.fl, w = s > 0 ? h.sr : h.sl, vw = s > 0 ? h.vr : h.vl, t = auf(0, 1, o), hg = h.hang * (1 - t) * .5; ZU[s > 0 ? 0 : 1] = 1 - t; if (!F) { GM.push(leer); GR.push([0, 0, 0, s]); for (const f of FF) j++; continue; }
+      const o = s > 0 ? h.fr : h.fl, w = s > 0 ? h.sr : h.sl, vw = s > 0 ? h.vr : h.vl, t = auf(0, 1, o), hg = (h.hang * .5 - ((s > 0 ? h.wr : h.wl) || 0)) * (1 - t); ZU[s > 0 ? 0 : 1] = 1 - t; if (!F) { GM.push(leer); GR.push([0, 0, 0, s]); for (const f of FF) j++; continue; }
       const wz = F.richt + hg, Xz = v.e([cos(wz), sin(wz), -(F.z - .22) / F.lang]), N0 = [0, 0, 1], Nz = v.e(v.p(N0, Xz, -v.k(N0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz), bq = q.a(0, 0, 1, -bf), fw = q.mal(bq, q.a(1, 0, 0, -w)), Xo = q.dreh(fw, v.e([-1, vw, 0])), Yo = q.dreh(fw, [0, 0, 1]), qo = q.achsen(Xo, Yo, v.x(Xo, Yo)), r = q.misch(qz, qo, t), sp = a => [a[0], a[1], a[2] * s], ur = v.mi([F.ort[0], F.ort[1], F.z], F.offen, t);
       GM.push(rahmen(G.K, sp(q.dreh(r, [1, 0, 0])), sp(q.dreh(r, [0, 1, 0])), sp(q.dreh(r, [0, 0, 1])), sp(ur))); GR.push([mi(0, (.16 - (h.biegung || 0)) / F.spann, t), 0, F.aussen, s]);
       for (const [z, f, hh, art, rei] of FF) { const m = art === 3 ? 4 : art === 6 ? 4 : art > 3 ? 7 : 1; FA.set([mi(z[0], f[0], t), mi(z[1], f[1], t), mi(z[2], f[2], t), hh * mi(1, .7, t), mi(z[3], f[3], t), mi(z[4], f[4], t), mi(z[5], f[5], t), s > 0 ? 0 : 1, rei, 0, 0, 0, m, (j * .377) % 1, art === 2 && t > .3 ? -1 : 1, m === 1 ? .80 : .6], j * SW); j++; }
@@ -364,7 +366,7 @@ function bild(gl, bin, federbild, wahl = {}) {
     for (const s of [1, -1]) {
       const o = s > 0 ? h.fr : h.fl, w = s > 0 ? h.sr : h.sl, vw = s > 0 ? h.vr : h.vl, t = auf(0, 1, o);
       /* angelegt: am Körper entlang, Fläche zeigt zur Seite. offen: waagerecht, Schlag um die Längsachse */
-      const hg = h.hang * (1 - t); const pl = h.plust; const Xz = v.e([-1, -.308 - .20 * hg - (art.fluegel.fall || 0), .022 + .10 * hg]), Nz0 = [-.05, .214, 1]; const Nz = v.e(v.p(Nz0, Xz, -v.k(Nz0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz);
+      /* wl, wr: der angelegte Flügel rückt ein wenig, hebt und senkt sich mit dem Körper */ const rk = ((s > 0 ? h.wr : h.wl) || 0) * (1 - t), hg = h.hang * (1 - t); const Xz = v.e([-1, -.308 - .20 * hg - (art.fluegel.fall || 0) + rk, .022 + .10 * hg + .5 * abs(rk)]), Nz0 = [-.05, .214, 1]; const Nz = v.e(v.p(Nz0, Xz, -v.k(Nz0, Xz))), qz = q.achsen(Xz, v.x(Nz, Xz), Nz);
       const fw = q.a(1, 0, 0, -w), Xo = q.dreh(fw, v.e([-1, vw, 0])), Yo = q.dreh(fw, [0, 0, 1]), qo = q.achsen(Xo, Yo, v.x(Xo, Yo)); const r = q.misch(qz, qo, t);
       const X = q.dreh(r, [1, 0, 0]), Y = q.dreh(r, [0, 1, 0]), N = q.dreh(r, [0, 0, 1]), ur = v.mi(rum([1.08 + (art.fluegel.vor || 0), 4.50 - .06 * hg + (art.fluegel.hoch || 0), 1.73 + .14 * hg]), rum([.95, 4.10, .95]), t); const sp = a => [a[0], a[1], a[2] * s]; const Yk = Y;
       GM.push(rahmen(G.K, sp(v.m(X, WG)), sp(v.m(Yk, WG)), sp(v.m(N, WG)), sp(ur))); GR.push([mi(.472, .10, t), mi(.394, .8, t), mi(.055, .0, t), s > 0 ? 1 : -1]);

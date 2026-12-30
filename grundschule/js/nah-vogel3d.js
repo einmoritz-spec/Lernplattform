@@ -6,7 +6,7 @@
    Der Vogel wird in ein eigenes, durchsichtiges Bild gezeichnet (nah-bild.js, tierMalen). Wie die Kamera zu ihm kommt, spielt hier keine Rolle. */
 window.NahVogel3d = (() => {
 "use strict";
-const ORT = "bilder/voegel/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x)), weich = (a, b, x) => { const t = klemm((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const ORT = (window.BILDORT || "") + "bilder/voegel/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x)), weich = (a, b, x) => { const t = klemm((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 const skript = s => new Promise((ja, nein) => { const e = document.createElement("script"); e.src = s; e.onload = ja; e.onerror = () => nein(new Error(s)); document.head.append(e); }), hol = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r; };
 let grund = null;
 const bereit = () => grund ||= (async () => {

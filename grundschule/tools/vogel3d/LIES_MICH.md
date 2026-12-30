@@ -53,14 +53,14 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `../../js/vogel3d-leben.js` | Bewegung: `Vogel3D.leben(saat, { art })`, `.weiter(sekunden)`, `.tu("singen")` |
 | `federbild.py` | zeichnet das Federbild `federn.webp` |
 | `buehne.js`, `vorschau.html` | Vorschau mit Stamm, Kamera, Knöpfen und Messung |
-| `einbauen.js` | übernimmt gebackene Vögel gepackt in die App (`bilder/voegel/3d/`, mit `index.json`) |
+| `einbauen.js` | übernimmt gebackene Vögel gepackt in die App (`bilder/voegel/3d/`, mit `index.json`). Mit Namen (`node einbauen.js austernfischer-jung`) nur diese, sonst alle aus `daten/`; was dort fehlt, wird dann gelöscht |
 | `../../js/nah-vogel3d.js` | setzt den Vogel beim Heranzoomen ein (Maß, Fußpunkt, Stamm, Flug) |
 | `pruefen.js` | Prüftafel einer Art |
 | `umriss.js` | Umriss ohne Federn in Sekunden, zum Einstellen von Haltung, Hals und Rücken |
 | `uebersicht.js` | viele Arten nebeneinander |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
-- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `../../js/vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung.
+- Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `../../js/vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung. Bei Singvögeln liegt nur die Mitte des angelegten Flügels frei, Bug, Ober- und Unterkante stecken im Gefieder (aufgeplustert tiefer). Die Federn `wl` und `wr` in `vogel3d-leben.js` und `vogel3d-gross.js` lassen den Flügel mitatmen, nachfedern und ab und zu zurechtrücken. Prüfen in allen Haltungen: `node fluegel-pruefen.js bild.png <id> ...`.
 - Sparen: `B.dichte` (1 bis 0,45) zeichnet weniger, dafür breitere Federn.
 - Die Federn brauchen Kantenglättung (`antialias: true`), sonst flimmern sie.
 

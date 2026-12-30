@@ -2204,7 +2204,7 @@ const restHolen = async h => { if ((!restDa || !Nachher.da) && Z.index?.length &
 async function vorladen(h) {
   await restHolen(h); if (!restDa) return;
   const p = hashTeile(h), handy = matchMedia("(max-width:700px)").matches;
-  if (!p[0]) await Uebergang.hoechstens(Uebergang.holen([...faecherSichtbar(), "gestalten", "arbeitsblatt"].map(f => `bilder/symbol-${f}${document.documentElement.classList.contains("gs-dunkel") ? "-dunkel" : ""}.svg`)), 260);
+  if (!p[0]) await Uebergang.hoechstens(Uebergang.holen([...faecherSichtbar(), "gestalten", "arbeitsblatt"].map(f => `bilder/symbol-${f}-frei${document.documentElement.classList.contains("gs-dunkel") ? "-dunkel" : ""}.svg`)), 260);
   else if (p[0] === "thema") {
     const il = window.Themenbild?.von({ fach: p[1], id: p[2] });
     await Promise.all([thema(p[1], p[2]).catch(() => { }), il && Uebergang.hoechstens(Uebergang.holen([il.src]), 260)]);
