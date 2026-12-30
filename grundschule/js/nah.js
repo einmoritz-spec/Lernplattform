@@ -172,7 +172,7 @@ function auf(t, o) {
   try { R ||= NahBild.neu(document.createElement("canvas"), GROB); if (!R || R.g.isContextLost()) { R = null; return false; } } catch (e) { console.error(e); return false; }
   const W = innerWidth, H = innerHeight, rollt = st.held ? scrollY : 0, pr0 = Math.min(devicePixelRatio || 1, 2), P = t.p, z = t.z, n = N = { t, o, st, W, H, pr: pr0, e: 0, ziel: 1, T0: performance.now(), letzte: performance.now(), zeiten: [], gier: 0, gierZ: 0, neig: 0, neigZ: 0, kopf: [0, 0, 0], kopfZ: [0, 0, 0], kopfAb: 0, modell: 0, dir: P ? 1 : z.re === false ? -1 : 1, ruhig: RUHE.matches || !Szene.bewegt() };
   const li0 = st.h.licht, li = li0.map(v => klemm(v * .9 + .10)), hell = st.dunkelheit; const L = n.L = P ? Math.max(4, P.t.a.h) : t.m.b.L, s0 = n.s0 = P ? P.hoehe / L : t.k * t.m.b.q * (t.bf[6] || 1);
-  if (P) { n.bb = L * .7; n.bh = L; } else { const g = t.m.b.q * (t.bf[6] || 1); const F = t.ganz || t.bf; n.bb = Math.max(L * .92, F[2] / g); n.bh = Math.max(F[3] / g, z.luft ? L : 0); }
+  if (P) { n.bb = L * Math.max(.7, SzPflanzen.lage3d(P).breit); n.bh = L; } else { const g = t.m.b.q * (t.bf[6] || 1); const F = t.ganz || t.bf; n.bb = Math.max(L * .92, F[2] / g); n.bh = Math.max(F[3] / g, z.luft ? L : 0); }
   /* Spechtbaum im Wald: Der Stamm dahinter ist derselbe mit denselben Löchern. Schaut ein Vogel aus dem Loch, steht das Loch in der Mitte, der Körper bleibt hinter dem Stamm */
   n.specht = !P && st.ohneBaum && (t.m.nur === "k" || z.loch) && window.SzHoehle?.nah(st, z, s0) || null; const im = n.im = n.specht?.innen; n.hackt = n.specht && !im && !z.ast && SzHoehle.lage(st).phase === "bauen" && Math.hypot(z.x - SzHoehle.lage(st).jetzt.x, z.y - SzHoehle.lage(st).jetzt.y) < L * s0; if (im) { n.bb = L * .74; n.bh = L * .56; }
   const schmal = W < 700; n.sE = Math.max(s0 * 1.15, P ? Math.min(H * .60 / n.bh, W * (schmal ? .95 : .5) / n.bb) : Math.min(W * (schmal ? .84 : z.luft ? .40 : .50) / n.bb, H * (z.luft ? .46 : schmal ? .44 : .52) / n.bh));
@@ -197,17 +197,17 @@ function bodenfarbe(S, c, st, wie) {
 function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }) {
   const { c, hoch } = landschaft(st, H, !art, sitz === "a", !!n.specht, n.y0 + rollt < (st.hoch || 0)); n.ganz = hoch; n.hoch = st.held ? st.hoch * .82 : H; n.wl = st.wl; n.rollt = rollt;
   let G0 = null; if (n.specht) { yield; G0 = ganzerBaum(n); yield; }   // Der Spechtbaum wächst mit dem Vogel, deshalb fährt er als eigenes Teil vor der Landschaft
-  if (!n.ruhig) { vorfahrt(n, c, hoch, P ? pflanzenbild(n, st, P, Math.min(L * n.sE * n.pr, L * s0 * 4 * n.pr), L) : t.bild && kleinVogel(t, s0, st), G0); yield; }
+  if (!n.ruhig) { vorfahrt(n, c, hoch, P ? pflanzenbild(P, Math.min(L * n.sE * n.pr, L * s0 * 4 * n.pr), L, "jetzt") : t.bild && kleinVogel(t, s0, st), G0); yield; }
   const f = H * 1.9, S = { seite: c, breit: st.breit, hoch, wl: st.wl, weich: GROB ? [2, 4] : [3, 5], f, L, li: li0.map(v => Math.max(v, .16 + .08 * hell)), ton: li.map((v, i) => Math.max(v, [.44, .48, .60][i])), saum: st.h.schein.map(v => v / 255 * misch(.30, .22, hell)), boden: art, wind: n.ruhig ? 0 : .55, sch: st.h.schein.map(v => v / 255), G: [st.g?.x ?? st.breit * .5, 0], glanz: st.zeit === false ? .3 : klemm(.35 + st.h.tief * .8) * (st.g?.sonne === false && hell < .5 ? .3 : 1), scharf: [-.9, 2.6], schatten: z?.wat ? 0 : 1 };
   const G = WIESE[st.jahr].map(hex); [S.H1, S.H2, S.H3] = G; if (art === 1) { S.F1 = [.10, .22, .27]; S.F2 = [.24, .42, .47]; } else if (art === 2) { S.F1 = [.08, .24, .30]; S.F2 = [.25, .47, .50]; } else if (art === 4) { S.F1 = [.93, .85, .69]; S.F2 = [.80, .69, .52]; S.H1 = hex("#7c7d4c"); S.H2 = hex("#aeae78"); S.H3 = hex("#d9d3a0"); } else if (art === 5) { S.F1 = [.98, .99, 1]; S.F2 = [.78, .84, .93]; } else { S.F1 = G[0].map(v => v * .85); S.F2 = G[1]; }
   if (art > 2 && !st.wiese && !st.wald) S.uferab = st.meer ? 5 : 3.2; if (art > 2 && art !== 4) [S.halme, S.tupfer] = halme(L, n.sE, W, H, f, st, art === 4 ? "sand" : P ? "pflanze" : "wiese");
   if (art > 2 && hell > .1) bodenfarbe(S, c, st, hell * .85); n.S = S; yield;
   R.groesse(W, H, n.pr); R.szene(S); yield;
-  if (P) yield* pflanze(n, P, st); else if (t.bild) R.dazu.klein(n.klein = kleinVogel(t, s0, st));
+  if (P) yield* pflanze(n, P); else if (t.bild) R.dazu.klein(n.klein = kleinVogel(t, s0, st));
   if (n.platz) { yield; yield* platte(n); } else if (n.specht) {
     yield; for (const B = SzHoehle.nahBild(st); !B.fertig && seit(n) < 1100;) yield pause(12); const F = spechtbaum(n, Math.min(n.sE * n.pr, 60), W * n.pr, H * n.pr, st.imLicht ? st.ton.L.map(v => v * st.ton.k) : li); yield; R.dazu.sitz(F.sitz); yield; R.dazu.baum({ ...G0, nahVor: F.vor });
   } else if (sitz) { yield; const w = sitzplatz(n, sitz, li); if (w?.then) yield Promise.race([w, pause(1100 - seit(n))]); }
-  if (!P) { yield Promise.race([tier(n), pause(n.ruhig ? 0 : 1000 - seit(n))]); while (n.lade) { lade(n); yield; } }
+  if (!n.ohne) { yield Promise.race([tier(n), pause(n.ruhig ? 0 : 1000 - seit(n))]); while (n.lade) { lade(n); yield; } }
   if (n.ruhig) return;
   /* Probe: einmal alles zeichnen, bevor es zu sehen ist (die Grafikkarte legt dabei ihre Programme und Zwischenbilder an), dann ein Bild messen. Ist sie zu langsam, von Anfang an etwas gröber statt mitten in der Fahrt */
   const probe = () => R.zeichne(szenenbild(n, .97, 0, 0)); probe(); yield R.warte(); if (seit(n) < 1500) { probe(); const ms = yield R.warte(); if (ms > 16) { n.pr = Math.max(Math.min(n.pr, .8), n.pr * Math.max(.5, Math.sqrt(11 / ms))); R.groesse(W, H, n.pr); } }
@@ -309,26 +309,20 @@ function sitzplatz(n, sitz, li) {
   if (sitz === "z" || sitz === "p") { const p = (sitz === "p" ? SzVoegel.pfaehle() : st.sitze || []).sort((a, b) => Math.hypot(a.x - t.z.x, a.y - t.z.y) - Math.hypot(b.x - t.z.x, b.y - t.z.y))[0]; const lang = (H - n.yE + 90) / sE; s = pfosten(L, q, (p?.h ? p.h / n.s0 : lang) * q, (p?.b || 5) / n.s0, st, li, sitz === "p", p?.neig || 0); s.neig = p?.neig || 0; s = amFuss(s, sitz === "p", li); n.steht = true; }
   else { const A = sitz === "a" && echterAst(n); s = ast(L, q, W * 1.5 * q / sE, st, li, A); if (A) { const l = 1.06 * A.lang, q2 = Math.min(q, 2400 / l); R.dazu.fern(ast(L, q2, l * q2 * 2, st, li, A)); n.echt = true; } } R.dazu.sitz(s);
 }
-/* Aus der flachen Zeichnung wird aus der Nähe ein Körper: Licht von links oben an den Kanten, Schatten rechts unten, feine Maserung */
-let korn = null;
-function koerper(c, h, hell) {
-  const x = c.getContext("2d"), t = lw(c.width, c.height), y = t.getContext("2d"), rand = (d, r, farbe, a) => { y.globalCompositeOperation = "copy"; y.filter = "none"; y.drawImage(c, 0, 0); y.globalCompositeOperation = "destination-out"; y.filter = `blur(${r}px)`; y.drawImage(c, d, d); y.filter = "none"; y.globalCompositeOperation = "source-in"; y.fillStyle = farbe; y.fillRect(0, 0, t.width, t.height); x.globalCompositeOperation = "source-atop"; x.globalAlpha = a; x.drawImage(t, 0, 0); };
-  for (const [q, a] of [[.022, .34], [.006, .42]]) { rand(-h * q * .8, h * q * .6, "#0c1a20", a); rand(h * q * .8, h * q * .6, "#fffbe8", a * .8 * hell ** 2); }
-  if (!korn) { const w = wuerfel(9), k = korn = lw(256, 256), z = k.getContext("2d"); for (let i = 0; i < 2600; i++) { z.strokeStyle = w() < .5 ? "rgba(0,0,0,.10)" : "rgba(255,255,255,.12)"; z.lineWidth = .6 + w(); const X = w() * 256, Y = w() * 256; z.beginPath(); z.moveTo(X, Y); z.lineTo(X + (w() - .5) * 5, Y + 8 + w() * 22); z.stroke(); } } x.globalAlpha = .06 + .44 * hell ** 2; x.globalCompositeOperation = "source-atop"; x.fillStyle = x.createPattern(korn, "repeat"); x.fillRect(0, 0, c.width, c.height); x.globalAlpha = 1; x.globalCompositeOperation = "source-over";
-}
-function pflanzenbild(n, st, p, h, cm) { const q = h / cm, b = Math.ceil(h * 1.6 + 20), hh = Math.ceil(h * 1.34 + 10), u = Math.ceil(h * .06 + 4), c = lw(b, hh + u), x = c.getContext("2d"); x.translate(b / 2, hh); SzPflanzen.gross(x, p, h); x.setTransform(1, 0, 0, 1, 0, 0); koerper(c, h, Math.max(...st.h.licht)); return { c, b, h: hh + u, ax: b / 2, ay: hh, q, rot: 0 }; }
-function* pflanze(n, P, st) {
-  const max = n.sE * n.pr, male = (p, h, cm) => pflanzenbild(n, st, p, h, cm);
-  n.klein = male(P, Math.min(n.L * max, 1700), n.L); yield; R.dazu.klein(n.klein); n.weht = n.ruhig ? 0 : .012;
+/* Bild einer Pflanze der Landschaft, h ihre Höhe in Bildpunkten, cm ihre Höhe in cm. wie: „jetzt“ oder „ganz“ (fertig gewachsen, offen) */
+function pflanzenbild(p, h, cm, wie) { const q = h / cm, b = Math.ceil(h * Math.max(1.4, SzPflanzen.lage3d(p).breit * 1.25) + 20), hh = Math.ceil(h * 1.2 + 10), u = Math.ceil(h * .16 + 4), c = lw(b, hh + u), x = c.getContext("2d"); x.translate(b / 2, hh); SzPflanzen.gross(x, p, h, wie); return { c, b, h: hh + u, ax: b / 2, ay: hh, q, rot: 0 }; }
+function* pflanze(n, P) {
+  const max = n.sE * n.pr, male = pflanzenbild; n.klein = male(P, Math.min(n.L * max, 600), n.L, "jetzt"); yield; R.dazu.klein(n.klein); n.weht = n.ruhig ? 0 : .012;
   /* Nachbarn: dieselbe Art noch ein paarmal, dazu, was gerade in der Nähe blüht */
   const w = wuerfel(P.x * 7 | 0), L = [], N0 = (n.t.nachbarn || []).slice(0, 4); for (let i = 0; i < (GROB ? 5 : 8); i++) { const p = i < 3 || !N0.length ? P : N0[i % N0.length], g = p === P ? .72 + w() * .3 : klemm(p.t.a.h / P.t.a.h, .3, 1.5) * (.8 + w() * .25), dz = [1.1, 1.9, 2.9, 1.5, 3.8, 4.8, 6, 7.5][i], x = [-.95, 1.05, -1.6, .8, 1.9, -.5, -2.9, 3][i] * (1 + dz * .18) + (w() - .5) * .3; L.push({ ...male(p, Math.min(n.L * max * g * .5, 620), n.L * g), x, dz, sp: w() < .5 ? -1 : 1 }); yield; }
   R.dazu.mit(L);
 }
 function lade(n) {
   try { if (n.lade.next().done) { n.lade = null; n.mod = n.laden; n.da = performance.now(); } }
-  catch (e) { if (!n.laden?.v3d) throw e; /* Grafikkarte schafft den 3D-Vogel nicht: gerechnetes Modell nehmen */ console.warn("Heranzoomen:", e.message); n.lade = null; modell(n.t.m.b.n, artVon(n.t)).then(m => { if (N === n) { n.lade = R.modell(m); n.laden = m; } }, () => { n.ohne = true; }); }
+  catch (e) { if (!n.laden?.v3d) throw e; if (n.t.p) { console.warn("Heranzoomen:", e.message); n.lade = null; n.ohne = true; return; } /* Grafikkarte schafft den 3D-Vogel nicht: gerechnetes Modell nehmen */ console.warn("Heranzoomen:", e.message); n.lade = null; modell(n.t.m.b.n, artVon(n.t)).then(m => { if (N === n) { n.lade = R.modell(m); n.laden = m; } }, () => { n.ohne = true; }); }
 }
 async function tier(n) {
+  if (n.t.p) try { const p = NahPflanze3d.hole(n.t, R.g), m = await Promise.race([p, new Promise((_, nein) => setTimeout(nein, 3500, new Error("3D-Pflanze lädt zu lange")))]); if (N === n) { n.lade = R.modell(m); n.laden = m; } return; } catch (e) { console.warn("Heranzoomen:", e.message); if (N === n) n.ohne = true; return; }
   try { const m = await raum(n.t, 3500); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
   catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
 }
@@ -346,6 +340,8 @@ function regung(n, T) {
 /* z.blick: Richtung mitten in einer Kurve. Ganz von hinten wäre nichts zu raten, darum dreht sich der Vogel beim Hinfahren so weit, dass man ihn erkennt */
 /* Blick und Kopf: ruhig, mit kurzen Wendungen wie bei echten Vögeln */
 function leben(n, T, dt) {
+  /* Pflanzen: nur Wind, gedreht wird mit der Hand */
+  if (n.t.p) { for (const w of ["gier", "neig"]) n[w] += (n[w + "Z"] - n[w]) * (1 - Math.exp(-dt * 7)); const da = n.ziel ? 1 : weich(.03, .5, n.e); return { T, gier: n.gier * da, neig: 7 + n.neig * da, wind: n.ruhig ? 0 : .55 + .35 * Math.sin(T * .43) + .1 * Math.sin(T * 1.1), kopf: [0, 0, 0] }; }
   const t = n.t, luft = n.luft; if (!n.ruhig && T > n.kopfAb && n.e > .8) { const r = Math.random; n.kopfAb = T + .9 + r() * 2.6; n.kopfZ = luft ? [(r() - .5) * 14, (r() - .5) * 6, 0] : [(r() - .45) * 62, (r() - .5) * 14, (r() - .5) * 16]; if (n.offen && r() < .5) n.kopfZ = [44, 0, 8]; if (n.mod.saeuger) n.kopfZ = [n.kopfZ[0] * .55, n.kopfZ[1] * .5, n.kopfZ[2] * .35]; }
   const k = 1 - Math.exp(-dt * 13); for (let i = 0; i < 3; i++) n.kopf[i] += (n.kopfZ[i] - n.kopf[i]) * k; n.gier += (n.gierZ - n.gier) * (1 - Math.exp(-dt * 7)); n.neig += (n.neigZ - n.neig) * (1 - Math.exp(-dt * 7));
   const m = n.mod, amStamm = n.im || n.sitzt === "k" ? m.stamm : 0, [g0, n0] = n.im && m.blick ? [m.blick.gier, m.blick.neig] : amStamm ? [-14, 3] : luft ? n.mod.kreist && /^k/.test(t.z.fr || "") ? [-20, -30] : [misch(t.z.blick ?? -14, klemm(t.z.blick ?? -14, -60, 52), weich(.25, 1, n.e)), -5] : n.sitzt === "k" && !n.steil ? [-14, 3] : n.sitzt ? [-20, n.platz ? 7 : 4] : t.z.nass ? [-10, 9] : [-20, 6], da = n.ziel ? 1 : weich(.03, .5, n.e);   // gedreht wird nur mit der Hand; erst beim Zurückfahren findet das Tier in die Haltung der Startseite
@@ -366,15 +362,15 @@ function lageBei(n, e, T) {
   return { k, s, ax, ay, hy, ox: ax - n.x0 * k, oy, dehn };
 }
 function szenenbild(n, e, T, dt) {
-  n.start ??= n.klein?.licht; const l = lageBei(n, e, T); { const z = 1 + .055 * (n.nahE || 0) * e; l.s *= z; l.ay += (l.ay - n.H * .45) * (z - 1); } const m = n.mod && leben(n, T, dt), modell = n.mod ? Math.min(klemm((performance.now() - n.da) / 70), n.ruhig ? 1 : weich(.02, .13, e)) : 0; n.modell = modell;
-  return { ...l, sZiel: n.sE * 1.06, tonTier: n.start && !n.ohne ? n.S.ton.map((v, i) => misch(n.start[i] / v, 1, weich(.3, .95, e))) : null, tonKlein: n.klein?.licht && n.S.ton.map((v, i) => misch(n.start[i], v, weich(.3, .95, e)) / n.klein.licht[i]), e, T, un: 1.35 * weich(.25, 1, e), ein: n.boden ? weich(.2, .62, e) : 0, wuchs: weich(.3, .85, e), luft: n.luft ? weich(.2, .8, e) : 0, modell, dir: n.dir, tier: m, sitz: n.platz ? 0 : n.specht ? weich(.42, .72, e) : n.sitzt ? n.echt ? n.baum ? weich(.45, .62, e) : weich(.28, .5, e) : weich(0, .16, e) : 0, saum: n.steht || n.specht ? 0 : n.echt ? .22 * (1 - weich(.9, .995, e)) : n.sitzt && !n.steht ? .34 * (1 - weich(.82, .995, e)) : 0, steil: n.steil, fern: n.baum ? weich(.40, .56, e) : n.holz ? weich(.05, .26, e) : 1, ...(n.platz ? { F: n.platz.F0.map((v, i) => misch(v, n.platz.F1[i], weich(0, .3, e))), dicke: weich(0, .35, e) * (n.platz.seitlich ? 1 : Math.sin((7 + n.neig) * Math.PI / 180)) } : {}), kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht  };
+  n.start ??= n.klein?.licht; const l = lageBei(n, e, T); { const z = 1 + .055 * (n.nahE || 0) * e; l.s *= z; l.ay += (l.ay - n.H * .45) * (z - 1); } const m = n.mod && leben(n, T, dt), modell = n.mod ? Math.min(klemm((performance.now() - n.da) / (n.t.p ? 260 : 70)), n.ruhig ? 1 : n.t.p ? weich(.03, .34, e) : weich(.02, .13, e)) : 0; n.modell = modell;
+  return { ...l, sZiel: n.sE * 1.06, tonTier: n.start && !n.ohne ? n.S.ton.map((v, i) => misch(n.start[i] / v, 1, weich(.3, .95, e))) : null, tonKlein: n.klein?.licht && n.S.ton.map((v, i) => misch(n.start[i], v, weich(.3, .95, e)) / n.klein.licht[i]), e, T, un: 1.35 * weich(.25, 1, e), ein: n.boden ? weich(.2, .62, e) : 0, wuchs: weich(.3, .85, e), luft: n.luft ? weich(.2, .8, e) : 0, modell, dir: n.dir, tier: m, sitz: n.platz ? 0 : n.specht ? weich(.42, .72, e) : n.sitzt ? n.echt ? n.baum ? weich(.45, .62, e) : weich(.28, .5, e) : weich(0, .16, e) : 0, saum: n.steht || n.specht ? 0 : n.echt ? .22 * (1 - weich(.9, .995, e)) : n.sitzt && !n.steht ? .34 * (1 - weich(.82, .995, e)) : 0, steil: n.steil, fern: n.baum ? weich(.40, .56, e) : n.holz ? weich(.05, .26, e) : 1, ...(n.platz ? { F: n.platz.F0.map((v, i) => misch(v, n.platz.F1[i], weich(0, .3, e))), dicke: weich(0, .35, e) * (n.platz.seitlich ? 1 : Math.sin((7 + n.neig) * Math.PI / 180)) } : {}), kipp: n.luft ? (n.t.z.rot || 0) * .5 : 0, weht: n.weht, kleinAl: n.t.p ? klemm(2 - 2 * modell) : 1 };
 }
 function bild(jetzt) {
   const n = N; if (!n) return; n.lauf = requestAnimationFrame(bild); const echt = jetzt - n.letzte; n.letzte = jetzt; const T = (jetzt - n.T0) / 1000;
   /* Fällt ein einzelnes Bild aus, springt die Kamera nicht, sondern holt es über die nächsten Bilder auf */
   n.mittel = misch(n.mittel ?? 17, klemm(echt, 4, 260), .12); const dt = Math.max(0, Math.min(echt, n.mittel * 1.5)) / 1000; if (n.lade) lade(n);
   /* Tempo ändert sich nur weich. Fehlt das Modell noch, fährt die Kamera langsamer, bis es da ist */
-  if (n.ruhig) n.u = n.ziel; else { const wartet = n.ziel && !n.t.p && !n.mod && !n.ohne && n.u > .40, soll = n.ziel ? (wartet ? Math.max(.12, 1 - (n.u - .40) * 4) : 1) / FAHRT : -1 / 1.05; n.v += (soll - n.v) * (1 - Math.exp(-dt / (n.ziel ? ANLAUF : .10))); n.u += n.v * dt; if (n.u >= 1) { n.u = 1; n.v = Math.min(0, n.v); } n.u = Math.max(0, n.u); } const u = n.u, e = n.e = weg2e(u);
+  if (n.ruhig) n.u = n.ziel; else { const wartet = n.ziel && !n.mod && !n.ohne && n.u > .40, soll = n.ziel ? (wartet ? Math.max(.12, 1 - (n.u - .40) * 4) : 1) / FAHRT : -1 / 1.05; n.v += (soll - n.v) * (1 - Math.exp(-dt / (n.ziel ? ANLAUF : .10))); n.u += n.v * dt; if (n.u >= 1) { n.u = 1; n.v = Math.min(0, n.v); } n.u = Math.max(0, n.u); } const u = n.u, e = n.e = weg2e(u);
   n.nahE = (n.nahE || 0) + ((n.offen ? 1 : 0) - (n.nahE || 0)) * (1 - Math.exp(-dt * 2.6));
   if (n.neuPr) { n.pr = n.neuPr; n.neuPr = 0; R.groesse(n.W, n.H, n.pr); }   // vor dem Zeichnen: Die neue Größe leert die Leinwand
   R.zeichne(szenenbild(n, e, T, dt));
@@ -394,7 +390,7 @@ function oberflaeche(n) {
   n.vorher = document.activeElement; const $ = s => el.querySelector(s); el.tabIndex = -1; el.focus({ preventScroll: true });
   $(".nah-zu").onclick = zu; $(".nah-tipp").onclick = () => tipp(n); $(".nah-auf").onclick = () => aufdecken(n);
   /* Ziehen dreht das Tier, Tippen daneben tut nichts, Wischen rollt die Seite dahinter nicht */
-  const c = el; c.onpointerdown = e => { if (!n.mod || e.target !== el) return; n.zieht = { x: e.clientX, y: e.clientY, g: n.gierZ, k: n.neigZ }; c.setPointerCapture?.(e.pointerId); }; c.onpointermove = e => { if (!n.zieht) return; n.gierZ = klemm(n.zieht.g + (e.clientX - n.zieht.x) * n.dir * 220 / n.W, ...(n.sitzt === "k" ? [-35, 35] : [-160, 160])); n.neigZ = klemm(n.zieht.k + (e.clientY - n.zieht.y) * 60 / n.H, ...(n.luft ? [-10, 24] : [-4, 12])); }; c.onpointerup = c.onpointercancel = () => { n.zieht = null; };
+  const c = el; c.onpointerdown = e => { if (!n.mod || e.target !== el) return; n.zieht = { x: e.clientX, y: e.clientY, g: n.gierZ, k: n.neigZ }; c.setPointerCapture?.(e.pointerId); }; c.onpointermove = e => { if (!n.zieht) return; n.gierZ = klemm(n.zieht.g + (e.clientX - n.zieht.x) * n.dir * 220 / n.W, ...(n.sitzt === "k" ? [-35, 35] : [-160, 160])); n.neigZ = klemm(n.zieht.k + (e.clientY - n.zieht.y) * 60 / n.H, ...(n.t.p ? [-10, 45] : n.luft ? [-10, 24] : [-4, 12])); }; c.onpointerup = c.onpointercancel = () => { n.zieht = null; };
   el.addEventListener("wheel", e => e.preventDefault(), { passive: false }); el.addEventListener("touchmove", e => e.preventDefault(), { passive: false });
   new MutationObserver(() => { if (el.hidden && N === n) { el.hidden = false; zu(); } }).observe(el, { attributes: true, attributeFilter: ["hidden"] });
 }

@@ -244,7 +244,7 @@ function neu(c, grob) {
     if (baum) legt(baum.fern, 1);
     if (fern2) { const f = S.fern2; flach(fern2.t, z.ax + (f.b / 2 - f.ax) * z.s / f.q, z.ay + (f.h / 2 - f.ay) * z.s / f.q, f.b * z.s / f.q, f.h * z.s / f.q, { lod: 0, al: z.fern ?? 1, ton: f.ton }); }
     if (sitz && z.sitz > 0) { const dir = z.steil ? 1 : z.dir || 1, b = S.sitz.b * z.s / S.sitz.q, hh = S.sitz.h * z.s / S.sitz.q; flach(sitz.t, z.ax + (S.sitz.b / 2 - S.sitz.ax) * z.s / S.sitz.q * dir, z.ay + (S.sitz.h / 2 - S.sitz.ay) * z.s / S.sitz.q, b, hh, { dir: S.sitz.fest ? 1 : dir, al: z.sitz, saum: z.saum, weht: S.sitz.weht || 0, zeit: z.T, lod: 0, ton: S.sitz.ton }); }
-    if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T, ton: z.tonKlein });
+    if (klein && z.modell < 1) flach(klein.t, ...kl, { dir, rot: z.steil || (S.klein.rot || 0) * (1 - z.e), weht: z.weht || 0, zeit: z.T, ton: z.tonKlein, al: z.kleinAl ?? 1 });
     /* am dicken Stamm liegt ein weicher Schatten auf der Rinde, neben einem dünnen wäre dort Luft */
     if (lage && tier.amStamm && !sitz) for (const [q, al] of [[.010, .16], [.018, .13], [.028, .09]]) flach(zT.t, tm[0] + tm[2] * q, tm[1] + tm[3] * q * 1.3, tm[2], tm[3], { dir, al: al * z.modell, ton: [0, 0, 0], um: 1, lod: 3, rot: z.steil });
     if (lage) flach(zT.t, ...tm, { dir, al: z.modell, ton: tier.v3d ? S.ton.map((v, i) => v * (z.tonTier?.[i] ?? 1)) : z.tonTier, um: 1, rot: z.steil || (z.kipp || 0) * dir });
