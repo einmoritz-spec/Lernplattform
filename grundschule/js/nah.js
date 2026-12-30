@@ -304,8 +304,21 @@ async function totholz(n, li) {
   const f = Math.min(1, 2400 / i.naturalWidth), g = lw(i.naturalWidth * f, i.naturalHeight * f), y = g.getContext("2d"); y.imageSmoothingQuality = "high"; y.drawImage(i, 0, 0, g.width, g.height); R.dazu.fern({ c: g, b: g.width, h: g.height, ax: X * f, ay: Y * f, q: k * n.s0 * f, ton: li.map(v => klemm(v)) });   // das ganze Holz für die Fahrt
   n.steht = n.echt = n.holz = true;
 }
+/* Schilfhalm vom oberen bis zum unteren Bildrand. In der Mitte zeichnet ihn das Tier selbst (nah-vogel3d.js) und läuft weich in diesen hier aus. Daneben unscharf ein paar weiter hinten */
+function halmbild(L, q, H, B, li, dreh) {
+  const w = wuerfel(L * 57 | 0), c = lw(B, H), x = c.getContext("2d"), ax = B * .5, ay = H * .5, r = L * .0272 * q, F = (f, a = 1) => `rgba(${f.map((v, i) => Math.round(255 * klemm(v / 255 * li[i])))},${a})`, neig = .006 * dreh;
+  for (let i = 0; i < 9; i++) { const X = B * (.04 + (i + w() * .7) / 9 * .92), s = (w() - .5) * .10, d = r * (1.1 + w() * 1.2), oben = -9; if (Math.abs(X - ax) < L * q * .5) continue; const f = i % 2 ? [186, 164, 112] : [112, 132, 66]; for (let k = 8; k > 0; k--) { x.strokeStyle = F(f, .075); x.lineWidth = d * (.6 + k * .42); x.beginPath(); x.moveTo(X, H + 9); x.quadraticCurveTo(X + s * H * .2, H * .5, X + s * H, oben); x.stroke(); } }
+  x.transform(1, 0, -neig, 1, neig * ay, 0); const g = x.createLinearGradient(ax - r, 0, ax + r, 0); for (const [t, f] of [[0, [196, 163, 112]], [.25, [214, 180, 126]], [.7, [206, 171, 118]], [1, [150, 120, 80]]]) g.addColorStop(t, F(f)); x.fillStyle = g; x.fillRect(ax - r, -9, r * 2, H + 18);
+  for (let i = 0; i < 90; i++) { const X = ax + (w() * 2 - 1) * r * .92, y = w() * H, l = L * q * (.1 + w() * .5); x.strokeStyle = w() < .5 ? F([120, 88, 50], .10 + w() * .16) : F([240, 208, 150], .10 + w() * .18); x.lineWidth = Math.max(.6, r * .07); x.beginPath(); x.moveTo(X, y); x.lineTo(X, y + l); x.stroke(); }
+  for (let y = ay - L * q * 1.33; y > -9; y -= L * q * 1.2) knoten(y); for (let y = ay + L * q * 1.1; y < H + 9; y += L * q * 1.2) knoten(y);
+  function knoten(y) { x.fillStyle = g; x.beginPath(); x.ellipse(ax, y, r * 1.16, r * .5, 0, 0, TAU); x.fill(); x.fillStyle = F([92, 66, 38], .55); x.fillRect(ax - r * 1.1, y - r * .10, r * 2.2, r * .26); }
+  /* Unterwegs sieht man die Enden: weich auslaufen lassen */
+  x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = "destination-in"; for (const [X, Y] of [[B, 0], [0, H]]) { const m = x.createLinearGradient(0, 0, X, Y); for (const [t, d] of [[0, 0], [.1, 1], [.9, 1], [1, 0]]) m.addColorStop(t, `rgba(0,0,0,${d})`); x.fillStyle = m; x.fillRect(0, 0, B, H); }
+  return { c, b: B, h: H, ax, ay, q };
+}
 function sitzplatz(n, sitz, li) {
   const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (sitz === "z" && st.wald) return totholz(n, li);
+  if (t.z.halm) { const q2 = Math.min(q, 3000 / Math.max(W, H * 1.6) * sE); return R.dazu.sitz(halmbild(L, q2, H * 1.6 * q2 / sE, W * 1.3 * q2 / sE, li, n.dir > 0 ? 1 : -1)); }
   if (sitz === "k") return st.lichtung?.kletterbaum && kiefer(n, q, H * pr, li);
   if (sitz === "z" || sitz === "p") { const p = (sitz === "p" ? SzVoegel.pfaehle() : st.sitze || []).sort((a, b) => Math.hypot(a.x - t.z.x, a.y - t.z.y) - Math.hypot(b.x - t.z.x, b.y - t.z.y))[0]; const lang = (H - n.yE + 90) / sE; s = pfosten(L, q, (p?.h ? p.h / n.s0 : lang) * q, (p?.b || 5) / n.s0, st, li, sitz === "p", p?.neig || 0); s.neig = p?.neig || 0; s = amFuss(s, sitz === "p", li); n.steht = true; }
   else { const A = sitz === "a" && echterAst(n); s = ast(L, q, W * 1.5 * q / sE, st, li, A); if (A) { const l = 1.06 * A.lang, q2 = Math.min(q, 2400 / l); R.dazu.fern(ast(L, q2, l * q2 * 2, st, li, A)); n.echt = true; } } R.dazu.sitz(s);

@@ -62,8 +62,8 @@ function bauen(g, grob, bin, federn, { L, luft, ast, stamm, halm }) {
       const T = z.T || 0, dt = zeit === null ? 0 : klemm(T - zeit, 0, .1); zeit = T;
       if (luft) H = flug(z.ruhig ? .3 : T, z.ruhig ? 0 : dt); else if (z.ruhig) H = am ? H : ruhe; else { if (am && z.heim && !heim && Math.abs(am.greif - g0) > .2) am.tu("klettern", { d: g0 - am.greif, n: 2 }); /* zurück an die Stelle, an der er in der Landschaft sitzt */ heim = !!z.heim; leben.stillstand = !!z.heim; H = { ...leben.weiter(dt) }; }
       if (ast && H.fuss) H = { ...H, fuss: H.fuss.map(f => [f[0], f[1], f[2], f[3], .42]) };
-      const K = kamera(z, M0, radius, stamm), V = K.V; B.zeichne(H, K, { fb, x: 0, y: 0, w: px, h: px, klar: true, vorher: !am ? durchsichtig(g) : uL => { durchsichtig(g)(); rohr.zeichne({ V, auge: K.auge, uL, sonne: B.sonne }, am.punkt, { unten: M0[1] - radius * 1.5, oben: M0[1] + radius * 1.5, ...(halm === true ? {} : halm) }); } });
-      const F = nBei(am ? [0, g0, 0] : luft ? [.1, 3.5, 0] : [.42 - a.haltung * .35, 0, 0], V); return { dx: F[0] * weite / 2, dy: F[1] * weite / 2 };
+      const K = kamera(z, M0, radius, stamm), V = K.V; B.zeichne(H, K, { fb, x: 0, y: 0, w: px, h: px, klar: true, vorher: !am ? durchsichtig(g) : uL => { durchsichtig(g)(); rohr.zeichne({ V, auge: K.auge, uL, sonne: B.sonne }, am.punkt, { unten: M0[1] - radius * 1.5, oben: M0[1] + radius * 1.5, rand: [radius * .74, radius * .96, M0[1]], ...(halm === true ? {} : halm) }); } });
+      const F = nBei(am ? am.punkt(g0) : luft ? [.1, 3.5, 0] : [.42 - a.haltung * .35, 0, 0], V); return { dx: F[0] * weite / 2, dy: F[1] * weite / 2 };
     },
     weg() { if (rohr) rohr.weg(); weg(); }
   };

@@ -21,7 +21,7 @@ const QUELLE = () => addEventListener("DOMContentLoaded", () => {
     const c = await b.newContext({ viewport, hasTouch: touch, isMobile: touch, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE", deviceScaleFactor: BILDER ? 2 : 1 }), p = await c.newPage();
     const t = (n, j, x) => ok(name + ": " + n, j, x), tipp = (x, y) => touch ? p.touchscreen.tap(x, y) : p.mouse.click(x, y), funde = () => p.evaluate(() => JSON.parse(localStorage.getItem("gsp.funde") || "{}")), bild = async n => { if (BILDER) await p.screenshot({ path: `${BILDER}/${n}-${name}.png` }); };
     p.setDefaultTimeout(9000); p.on("pageerror", e => t("Skriptfehler", false, e.message)); await p.clock.setFixedTime(new Date("2026-12-29T12:00:00+01:00"));
-    await p.addInitScript(QUELLE); await p.goto(B + "#/"); await p.waitForSelector(".st-such"); await p.waitForTimeout(1200);
+    await p.addInitScript(() => { if (!localStorage.getItem("gsp.szene")) localStorage.setItem("gsp.szene", JSON.stringify({ ort: "see" })); }); await p.addInitScript(QUELLE); await p.goto(B + "#/"); await p.waitForSelector(".st-such"); await p.waitForTimeout(1200);
     /* Antippen */
     await (touch ? tipp(250, 390) : tipp(60, 200)); await p.waitForTimeout(150); t("daneben getippt: nichts", !Object.keys(await funde()).length && !await p.locator("#smSchild").count());
     await tipp(touch ? 146 : 122, 336); await p.waitForSelector("#smSchild.an"); await p.waitForTimeout(350); await bild("schild");

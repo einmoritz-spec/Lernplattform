@@ -660,10 +660,11 @@ const kleinbild = new WeakMap();
 function imRaum(c, l) {
   const R = window.SzSchilf?.raum?.(), L = [], q = Math.min(2, devicePixelRatio || 1);
   for (const [m] of l) if (m.fx.length) { if (!R) effekte(c, m); else for (const e of m.fx) if (e.tr || e.y === undefined) continue; else if (!e.da && m.u >= e.a && m.u < e.a + .4) { e.da = 1; const z = SzSchilf.tiefeAn(e.y), g = SzGrund.schilf.P; SzSchilf.ring((e.x - g.xc) * z / g.f, z, .55 * e.g); } else if (m.u < e.a) e.da = 0; if (R) { const f = m.fx; m.fx = f.filter(e => e.tr); effekte(c, m); m.fx = f; } }
+  const zeige = (v, m) => { const s = sicht.at(-1); if (v !== m && s?.m === m) { s.m = v; s.wimg ||= m.b.img; } };   // angetippt wird der Vogel selbst, nicht sein Bilderblatt am Halm
   for (const [v, z] of l) { const m = z?.hm || v; if (!z || !m.b.da) continue; m.b.zuletzt = T; const f = m.b.F[z.fr] || m.b.F.s0 || m.b.F.w0, r = Math.hypot(Math.max(f[4], f[2] - f[4]), Math.max(f[5], f[3] - f[5])) * mass(m, z.s) / (f[6] || 1) * 1.08 + 3;
-    if (!R || z.fest || z.y - r < R.oben + 4) { maleVogel(c, m, z.sitzt ? amHalm(m, z) : z); continue; }
+    if (!R || z.fest || z.y - r < R.oben + 4) { maleVogel(c, m, z.sitzt ? amHalm(m, z) : z); zeige(v, m); continue; }
     let k = kleinbild.get(v); if (!k) kleinbild.set(v, k = document.createElement("canvas")); const n = Math.max(8, Math.ceil(2 * r * q)); if (k.width !== n) k.width = k.height = n; const x = k.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, n, n); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); x.translate(-z.x, -z.y);
-    const y = z.sitzt ? amHalm(m, z) : z; roh = true; try { maleVogel(x, m, { ...y, ganz: true, boden: false, wat: 0 }); } finally { roh = false; }
+    const y = z.sitzt ? amHalm(m, z) : z; roh = true; try { maleVogel(x, m, { ...y, ganz: true, boden: false, wat: 0 }); } finally { roh = false; } zeige(v, m);
     const lang = ART[m.id].cm / 100, tz = z.vorne ? SzSchilf.tiefeAn(z.vorne) - z.nahe : z.halt?.z ? z.halt.z - (z.halt.sorte === "totholz" ? .04 : z.halt.sorte === "knick" ? .7 : .35) : z.nass || z.wat ? SzSchilf.tiefeAn(z.y) : z.boden && m.id === "rohrdommel" ? SzSchilf.tiefeAn(z.y) - .16 : R.f / (z.s * 127 / SCHILFMASS()); L.push({ m: v, c: k, x: z.x, y: z.y, r, z: Math.max(1.6, tz), sink: (z.sink || 0) + (z.wat || 0), zug: z.nass && z.zug > .05 ? (z.re ? 1 : -1) * z.zug * .5 : 0, lang, sitz: z.halt, kraft: z.halt?.nr === undefined ? 0 : (z.halt.x < st.breit / 2 ? 1 : -1) * klemm(.05 * (ART[m.id].cm / 13) ** 1.6 * z.halt.u, .02, .4) });
   }
   if (R) SzSchilf.setzeTiere(L, "voegel");
