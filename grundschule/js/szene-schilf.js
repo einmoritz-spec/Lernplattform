@@ -184,7 +184,7 @@ function* setzen(st) {
     for (let i = 0; i < n; i++) { const u = stroh ? .3 + .62 * w() : .24 + .72 * (i + .3 * w()) / n; s = -s; if (!stroh && J.gelb > .7 && u < .25 + .5 * (J.gelb - .7) / .3 && w() < .8) continue; const l = stroh ? .22 + .13 * w() : (.24 + .24 * Math.sin(Math.PI * klemm(.15 + u * .75))) * (.55 + .45 * J.neu) * (.85 + .3 * w()), q = s * (.45 + .55 * w());
       const von = klemm(J.gelb * 1.9 - u * .9), bf = stroh ? wahl(FARBE.stroh, w()) : mix(mix(gruen, w() > .5 ? [150, 178, 104] : [62, 98, 68], .30 * w()), wahl(FARBE.gelb, w()), von * (.75 + .25 * w())).map((v, k) => v + (FARBE.stroh[0][k] - v) * J.stroh * .8);
       (nah ? D.bn : D.bf).push(...a, ...b, u, q, l * (nah ? 1 : 1.15), stroh ? .75 + .65 * w() : .95 - .55 * u + .15 * w(), ...f1(bf)); }
-    const alt = stroh && !(neu && !J.winter), gr = (alt ? J.altRispe : J.rispe) * (rand > .25 ? 1 : .8); if (gr < .08 || w() < (alt ? .18 + .5 * (1 - J.altRispe) : .14)) return; const reif = alt ? 1 : J.reif;
+    const alt = stroh && !(neu && !J.winter), gr = (alt ? J.altRispe : J.rispe) * (rand > .25 ? 1 : .8); if (gr < .08 || w() < (alt ? .18 + .5 * (1 - J.altRispe) : .14)) return; const reif = alt ? 1 : J.reif; halme[nr].rispe = true;
     (nah ? D.rn : D.rf).push(...a, ...b, (.27 + .11 * w()) * (.45 + .55 * gr), .25 + .5 * reif * (.7 + .5 * w()), .30 + .6 * reif, wi ? .55 * (w() < .7) : 0, ...f1(mix(wahl(FARBE.rispeNeu, w()), wahl(FARBE.rispeAlt, w()), klemm(reif * 1.1 - .1 * w()))));
   };
   let teile = 0;
@@ -299,7 +299,7 @@ function plaetze(st, zu = []) {
   /* Wie viele Halme davor stehen: Wer mitten im Dickicht sitzt, scheint zu schweben */
   const dicht = (h, x, viel) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .8 && Math.abs(P.xc + o.x / o.z * P.f - x) < .045 * h.m && ++n > viel) return true; return false; };
   const folge = halme.map((h, nr) => [w(), nr, h]).sort((a, b) => a[0] - b[0]);
-  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .84, .90], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y) || dicht(h, p.x, art === "knick" ? 3 : 1)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
+  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .84, .90], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || art === "rispe" && !h.rispe || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y) || dicht(h, p.x, art === "knick" ? 3 : 1)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
   if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
   return platzliste = L;
 }
