@@ -41,9 +41,9 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
     name, latein: "Capreolus capreolus", laenge_cm: F.laenge_cm, massstab: F.massstab, bauart: "huf",
     rumpf: F.rumpf.map(([x, o, u, b]) => [x, o + dick, u - dick, b + dick]), hals: F.hals.map(([x, y, h, b]) => [x, y, h * (w || kitz ? .97 : 1.03) + dick, b + dick]), halsweich: 3.4, halsgelenk: F.halsgelenk, kopfgelenk: k(15.4, 34.5),
     kopf: F.kopf.map(([x, y, a, b]) => [...k(x, y), a, b]), backen: [k3(18.6, 33.5, .85), [2.0, 1.5, 1.15], -22], nase: [N, F.nr, -22], nasenfarbe: [30, 27, 27],
-    kopfgross: F.gross, maul: { x: mx, y: my, kinn: N[0] - .4, dick: .54, linie: winter ? [104, 94, 83] : [116, 96, 78], zunge: [[N[0] - .7, my(N[0] - .7) - .36, 0], [.8, .13, .34]] },
+    kopfgross: F.gross, maul: { x: mx, y: my, kinn: N[0] - .4, dick: .54, bogen: -.02, linie: winter ? [104, 94, 83] : [116, 96, 78], zunge: [[N[0] - .7, my(N[0] - .7) - .36, 0], [.8, .13, .34]] },
     ohr: { dick: .24, neig: 16, aus: 41, dreh: 48, spitz: .42, fein: .5, ...F.ohr, ort: k3(...F.ohr.ort) },
-    auge: { ort: k3(...F.auge), r: F.ar, tief: .64, iris: [54, 32, 19], pupille: .47, ring: [14, 10, 8], um: winter ? [46, 38, 32] : [54, 39, 29], richt: [.42, -.02, .90] },
+    auge: { ort: k3(...F.auge), r: F.ar * 1.24, tief: .76, lid: .03, schraeg: .13, weite: 1.12, braue: .35, lidrand: .05, ho: winter ? [62, 52, 44] : [78, 52, 36], hu: winter ? [80, 70, 60] : [104, 74, 52], iris: [54, 32, 19], pupille: .47, ring: [14, 10, 8], um: winter ? [46, 38, 32] : [54, 39, 29], richt: [.42, -.02, .90] },
     vorn: { g: F.vorn, r: F.vr, flach: .62, weich: 1.7, fuss: "huf", lang: 1.5, breit: .47, afterweit: vc + .06 },
     hinten: { g: F.hinten, r: F.hr, flach: .60, weich: 2, fuss: "huf", lang: 1.5, breit: .47, afterweit: vc + .06 },
     teile: [
@@ -53,9 +53,7 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
       { k: "vorn2", e: [[VK[0] + .1, VK[1], VK[2]], [vc * 1.02, 1.5, vc * 1.0], 0], w: 1.1, s: 1 }, { k: "vorn2", e: [[VB[0] - .2, 2.5, VB[2]], [vc * .95, .85, vc * .92], 0], w: .7, s: 1 }, { k: "hinten2", e: [[HB[0] - .3, 2.5, HB[2]], [hc * .88, .85, hc * .84], 0], w: .7, s: 1 },
       /* Bug, Ganasche, Unterlippe, Kehle */
       { k: "brust", e: [[5.2, F.vorn[0][1] - .4, F.vorn[0][2] + .1], [2.6, 4.6, 1.5], -14], w: 2.6, s: 1 }, { k: "kopf", e: [k3(20.0, 33.0, 0), [2.3, 1.25, 1.2], -20], w: 1.2 },
-      { k: "kiefer", e: [[N[0] - .62, my(N[0] - .62) - .24, 0], [.64, .42, F.nr[2] * .92], -12], w: .4 }, { k: "hals", e: [k3(16.6, 32.0, 0), [2.0, 1.6, 1.2], 45], w: 2 },
-      /* Oberlid: schneidet das Auge oben an */
-      { k: "kopf", e: [k3(F.auge[0] + .05, F.auge[1] + F.ar * .92, F.auge[2] - .16), [F.ar * .98, F.ar * .26, .20], -14], w: .5, s: 1 },
+      { k: "kiefer", e: [[N[0] - .62, my(N[0] - .62) - (kitz ? .24 : .08), 0], [.70, kitz ? .42 : .50, F.nr[2] * .92], -12], w: .4 }, { k: "hals", e: [k3(16.6, 32.0, 0), [2.0, 1.6, 1.2], 45], w: 2 },
     ],
     mittelfuss: [.25, .5],
     /* Der Schwanz ist beim Reh kaum zu sehen. Im Winter trägt die Ricke die Schürze, ein Haarbüschel unten am Spiegel */
