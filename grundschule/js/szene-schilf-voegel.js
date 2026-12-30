@@ -20,7 +20,7 @@ function halm(W, st, r, id, ms, dauer, k) {
     const am = (p, u, re) => { const h = { ...p, u }; return (bild, frei) => { const o = ort(p, u); return o ? { x: o.x, y: o.y, s: p.m() * m.g, re, rot: o.neig * (re ? 1 : -1), sitzt: true, halm: true, halt: frei ? { ...h, nr: undefined } : h, hm, ...bild } : { flucht: true, x: 0, y: -99, fr: "f0", re, s: 1 }; }; };
     const folge = (z, t) => { let i = 0; while (i < z.length - 1 && z[i + 1] <= t) i++; return i; };
     const lande = () => { const a = am(p, u, m.re), w = v; W.stueck(m, H.l[6] - H.l[0] + .1, x => a({ fr: `h${w}l${folge(H.l, x + H.l[0])}` }, x + H.l[0] < -.04)); }, hebe = () => { const a = am(p, u, m.re), w = v; W.stueck(m, H.u[4] + .03, x => a({ fr: `h${w}u${folge(H.u, x)}` }, x > .14)); };
-    const waehleSeite = () => v = q() < .3 && hb.F.ha0 ? "a" : "b";
+    const waehleSeite = () => v = q() < (id === "blaukehlchen" ? .55 : .14) && hb.F.ha0 ? "a" : "b";
     /* Eine Weile sitzen: umschauen, putzen, singen */
     const sitze = (dd, sing) => {
       const B = x => "h" + v + x, L = [[0, B(0)]]; let t = .3; while (t < dd - .8) {
@@ -69,5 +69,12 @@ function rohrdommel(W, st, r, ms, dauer) {
     if (was === "ruhe") ruhe("x0", zw(r, 8, 20)); else if (was === "lauere") lauere(); else if (was === "pfahl") pfahl(); else if (was === "putze") putze(); else if (was === "rufe") rufe(); else { const dir = m.re ? 1 : -1, platz = (dir > 0 ? x0 + .75 * je - m.x : m.x - x0 + .75 * je) / je; if (platz < .3) drehe(); else schreite(Math.min(platz, zw(r, .4, 1))); } }
   if (m.re) drehe(); tu([[0, "x0"], [.2, "s0", , 2], [1.4, "s3", , 1.2]], 2.6); tu([[0, "s3"], [.1, "s0"]], .5); W.falte(m, true, wo()); const raus = m.re; W.flug(m, { x: m.x, y }, W.rand(r, !raus, Math.max(40, y - 380 * s), y - 230 * s), { s0: s, s1: s * .9, ab: true, vonMitte: true, v: 165 }); m.raus = raus; return [m];
 }
-return { halm, rohrdommel };
+/* Die Wasserralle huscht am Fuß des Altschilfs aus den Halmen, sucht am Rand und verschwindet wieder. Sie kommt nur, wenn die Rohrdommel nicht da ist */
+function ralle(W, st, r, ms, dauer) {
+  const id = "wasserralle", d = new Date(ms), H = st.schilfland?.horst; if (!H || !W.da(id) || r() > W.gern(id, ms, "w") / 9) return null; const m = W.vogel(id, "", d); if (!m) return null; const y0 = st.wl + (st.hoch - st.wl) * H.t, s = W.tiefe(y0), je = 127 * s / SzGrund.schilf.GROSS(st), x0 = H.u * st.breit, rein = x0 + 1.5 * je;
+  Object.assign(m, { t: zw(r, 3, dauer * .3), ph: r(), g: 1, re: false, x: rein, y: y0 - .05 * je, s, eilig: .8 }); const ende = m.t + zw(r, 60, 200);
+  while (m.t < ende) { W.gehe(m, r, x0 + zw(r, -.85, .7) * je, y0 + zw(r, -.05, .05) * je, true); W.stehe(m, r, zw(r, 3, 9), 0); if (r() < .3) { W.gehe(m, r, rein, y0 - .05 * je, true); W.stueck(m, zw(r, 5, 25), () => null); } }
+  m.eilig = .5; W.gehe(m, r, rein, y0 - .05 * je, true); return [m];
+}
+return { halm, rohrdommel, ralle };
 })();

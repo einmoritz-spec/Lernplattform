@@ -78,9 +78,9 @@ vec3 beleuchte(vec3 f,float hell,float durch,vec3 w,vec2 s){ vec3 c=f*li*hell; f
 const VS_HALM = GEMEINSAM + PROJ + LICHT + `
 in vec3 e; in vec4 a,b,c; in vec3 f; uniform int art; out vec3 vf;
 void main(){
-  float wo,d=druck(b,wo),k=biegung(a,b); vec3 w; vec2 t; float br,hell=1.,durch=0.; vec3 fa=f;
+  float wo,d=druck(b,wo),k=biegung(a,b); vec3 w; vec2 t; float br,hell=1.,durch=0.,vor=0.; vec3 fa=f;
   if(art==0){ float u=e.x; vec2 p=halm(u,a,k,d,wo),p1=halm(u+.02,a,k,d,wo); t=normalize(p1-p); w=vec3(a.x+p.x,p.y,a.y); br=b.z*(1.-.62*u);
-    float kn=fract(u*a.z/.14+b.y); hell=.95+.10*smoothstep(.0,.12,kn)-.20*smoothstep(.93,1.,kn); hell*=e.y>0.?1.10:.80; durch=.25; float tr=traegt(b); br*=1.+.75*tr; hell*=1.+.14*tr; }   /* der Halm, der gerade einen Vogel trägt, hebt sich ein wenig ab, sonst scheint der Vogel zu schweben */
+    float kn=fract(u*a.z/.14+b.y); hell=.95+.10*smoothstep(.0,.12,kn)-.20*smoothstep(.93,1.,kn); hell*=e.y>0.?1.10:.80; durch=.25; float tr=traegt(b); vor=.32*tr*smoothstep(.34,.14,abs(u-wo)); br*=1.+tr*(.75+1.1*u*u); hell*=1.+.14*tr*sign(.5-e.y); }   /* der Halm, der gerade einen Vogel trägt, hebt sich ein wenig ab, sonst scheint der Vogel zu schweben */
   else if(art==1){ /* c: Ansatz am Halm, Seite, Länge, Winkel */
     vec2 p=halm(c.x,a,k,d,wo),p1=halm(c.x+.02,a,k,d,wo),st=normalize(p1-p); float s=e.x, z=c.y, L=c.z, fl=.05*sin(T*(2.3+fract(b.x*3.7))+b.x*5.+c.x*9.)*(.4+W)*s;
     /* quer zum Wind drehen sich die Blätter auf die Leeseite */
@@ -94,7 +94,7 @@ void main(){
     float dr=an*s+(.30+.75*c.y)*s*s*sign(an+.01)*.5+.04*sin(T*2.7+n+b.x*3.)*W*s; vec2 r=vec2(sin(dr),cos(dr)-.55*c.y*s)*bl*s; w=vec3(a.x+p.x+ac.x+r.x,p.y+ac.y+r.y,a.y-.01); t=normalize(vec2(sin(dr*1.7),cos(dr*1.7)));
     br=(.007+.017*c.z)*sin(3.14159*clamp(.10+s*.9,0.,1.))*(1.2-.4*v)+.002; hell=(.84+.30*r1)*(e.y>0.?1.06:.92); durch=1.; fa=mix(fa,vec3(.96,.96,.92),c.w*step(.35,r1)*.9); }
   float m=K.w/w.z, hb=max(br*m*.5,.36/q); vec2 s0=px(w); vec2 ns=normalize(vec2(t.y,t.x*sp)); s0+=ns*e.y*hb; 
-  float tief=smoothstep(.0,1.55,w.y); hell*=mix(.56,1.,tief)*mix(.84,1.08,b.y); vf=beleuchte(fa,hell,durch*tief,w,s0); gl_Position=raum(s0,a.y-(art==0?0.:.02)); }`;
+  float tief=smoothstep(.0,1.55,w.y); hell*=mix(.56,1.,tief)*mix(.84,1.08,b.y); vf=beleuchte(fa,hell,durch*tief,w,s0); gl_Position=raum(s0,a.y-(art==0?vor:.02)); }`;
 const FS_FEST = GEMEINSAM + `in vec3 vf; out vec4 o; void main(){ o=vec4(vf,1.); }`;
 /* Dichtes Inneres der Inseln: Streifen aus vielen halb verdeckten Halmen, oben ausgefranst */
 const VS_WAND = GEMEINSAM + PROJ + `
@@ -297,9 +297,9 @@ function plaetze(st, zu = []) {
   if (!gl || !halme.length || st0?.breit !== st.breit) return []; const key = bauKey + zu.map(b => Math.round(b.left + b.top)).join(); if (platzliste?.key === key) return platzliste; const L = [], w = wuerfel(771), hd = !!st.held; L.key = key;
   const frei = (x, y) => x > st.breit * .03 && x < st.breit * .97 && y > 60 && !zu.some(b => x > b.left - 24 && x < b.right + 24 && y > b.top - 34 && y < b.bottom + 6) && !L.some(l => Math.hypot(l.x - x, l.y - y) < (hd ? 26 : 44));
   /* Wie viele Halme davor stehen: Wer mitten im Dickicht sitzt, scheint zu schweben */
-  const dicht = (h, x) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .8 && Math.abs(P.xc + o.x / o.z * P.f - x) < .045 * h.m && ++n > 1) return true; return false; };
+  const dicht = (h, x, viel) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .8 && Math.abs(P.xc + o.x / o.z * P.f - x) < .045 * h.m && ++n > viel) return true; return false; };
   const folge = halme.map((h, nr) => [w(), nr, h]).sort((a, b) => a[0] - b[0]);
-  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .90, .94], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y) || art !== "knick" && dicht(h, p.x)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
+  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .84, .90], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y) || dicht(h, p.x, art === "knick" ? 3 : 1)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
   if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
   return platzliste = L;
 }

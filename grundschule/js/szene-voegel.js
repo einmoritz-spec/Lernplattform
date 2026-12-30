@@ -233,10 +233,11 @@ const trupp = (r, id, max) => { const t = ART[id].t; return t ? klemm(Math.round
 const paarung = (r, id, n) => Array.from({ length: n }, (_, i) => ART[id].f ? i % 2 ? "w" : "m" : "");
 function wasser(r, id, ms, dauer, k) {
   const d = new Date(ms), mo = d.getMonth() + 1, B = st.breit, D = st.hoch - st.wl, A = ART[id], nachts = phase(ms) === 4; let n = { kormoran: 1, hoeckerschwan: 2, zwergtaucher: 1 + (r() < .4), teichhuhn: 1 + (r() < .4), graugans: 2 + 2 * (r() < .4 && !st.handy), lachmoewe: 1 + (r() < .5), sterntaucher: 1, rothalstaucher: 1 + (r() < .4), singschwan: 2, silbermoewe: 1, heringsmoewe: 1, mantelmoewe: 1, sturmmoewe: 1 + (r() < .5) }[id] ?? (r() < .14 ? 1 : r() < .24 && !st.handy ? 4 : 2); if (k.klein) n = Math.min(n, 2);
-  const kueken = id === "stockente" && mo > 4 && mo < 8 && r() < .5 ? 4 + Math.floor(r() * (st.handy ? 3 : 5)) : 0, kl = kueken ? ["w"] : paarung(r, id, n);
+  const kueken = id === "stockente" && mo > 4 && mo < 8 && r() < .5 ? 4 + Math.floor(r() * (st.handy ? 3 : 5)) : id === "blaesshuhn" && mo > 4 && mo < 8 && IDX["kueken-blaesshuhn"] && r() < .5 ? 2 + Math.floor(r() * 3) : 0, KB = id === "stockente" ? "kueken" : "kueken-" + id, KG = id === "stockente" ? .3 : .33;
+  const huckepack = id === "haubentaucher" && mo > 4 && mo < 9 && IDX["kueken-haubentaucher"] && r() < .5 ? 1 + Math.floor(r() * 2.6) : 0, kl = kueken ? ["w"] : paarung(r, id, n);
   const zone = st.schilf ? (/^(teich|zwerg|krick|knaek)/.test(id) ? (st.held ? [.36, .56] : [.42, .66]) : k.fern ? (st.held ? [.17, .28] : [.22, .36]) : (st.held ? [.30, .52] : [.40, .72])) : st.meer ? (st.held ? [.05, .10] : [.07, .17]) : st.held ? k.nah : k.zone, f0 = zw(r, ...zone), y = st.wl + D * f0, [w0, w1] = freiesWasser(y), g = 1, s = tiefe(y), wurfRe = r() < .5, plan = []; if (w1 - w0 < 80) return null;
   /* Wege der Gruppe: Ziel, Zeit. An der Küste liegt rechts der Strand: wer schwimmt, kommt und geht dort links */
-  const lo = w0 + 50 * s, hi = st.meer ? Math.max(lo + 30, freiesWasser(st.wl + D * (st.held ? .12 : .2))[1] - (60 + (kl.length > 1 ? 118 : 0) * laenge(id) / 81 + (kl.length - 1 >> 1) * 235 * laenge(id) / 81) * s) : w1 - (90 + kl.length * 30) * s, land = r() < .55 && !kueken && !nachts && hat({ b: IDX[kleid(id, kl[0], d)] && { F: IDX[kleid(id, kl[0], d)].f } }, "f0"), rechts = wurfRe || !!st.meer && !land, M = []; let zx = zw(r, misch(lo, hi, rechts ? .15 : .45), misch(lo, hi, rechts ? .55 : .85)); plan.push({ x: zx, y, p: zw(r, 9, 26) });
+  const lo = w0 + 50 * s, hi = st.meer ? Math.max(lo + 30, freiesWasser(st.wl + D * (st.held ? .12 : .2))[1] - (60 + (kl.length > 1 ? 118 : 0) * laenge(id) / 81 + (kl.length - 1 >> 1) * 235 * laenge(id) / 81) * s) : w1 - (90 + kl.length * 30) * s, land = r() < .55 && !kueken && !huckepack && !nachts && hat({ b: IDX[kleid(id, kl[0], d)] && { F: IDX[kleid(id, kl[0], d)].f } }, "f0"), rechts = wurfRe || !!st.meer && !land, M = []; let zx = zw(r, misch(lo, hi, rechts ? .15 : .45), misch(lo, hi, rechts ? .55 : .85)); plan.push({ x: zx, y, p: zw(r, 9, 26) });
   for (let t = 60; t < dauer; t += 24) { const dx = zw(r, .12, .42) * (hi - lo) * (r() < .5 ? -1 : 1); zx = zx + dx > hi || zx + dx < lo ? zx - dx : zx + dx; zx = klemm(zx, lo, hi); plan.push({ x: zx, y: klemm(y + zw(r, -.09, .09) * D, st.wl + D * zone[0], st.wl + D * zone[1]), p: zw(r, 10, 34) }); }
   const zuFuss = r() < .5 && !nachts && land, weg = r() < .5 && !(st.meer && !land);
   const alle = kueken ? [...kl.map(f => ({ f })), ...Array.from({ length: kueken }, () => ({ k: 1 }))] : kl.map(f => ({ f }));
@@ -247,7 +248,7 @@ function wasser(r, id, ms, dauer, k) {
   }
   const versatz = alle.map(() => [r() - .5, r() - .5]);
   alle.forEach((e, i) => {
-    const q = wurf(id, ms, i), b = blatt(e.k ? "kueken" : kleid(id, e.f, d, i)); if (!b) return; const m = { id: e.k ? "stockente" : id, f: e.k ? "" : e.f, b, S: [], fx: [], t: 0, ph: q(), nass: true, g: e.k ? .3 + q() * .03 : e.f === "w" ? .95 : 1, muede: nachts || q() < .16, tempo: e.k ? 1.12 : 1 }; if (e.k) m.kueken = true;
+    const q = wurf(id, ms, i), b = blatt(e.k ? KB : kleid(id, e.f, d, i)); if (!b) return; const m = { id, f: e.k ? "" : e.f, b, S: [], fx: [], t: 0, ph: q(), nass: true, g: e.k ? KG + q() * .03 : e.f === "w" ? .95 : 1, muede: nachts || q() < .16, tempo: e.k ? 1.12 : 1 }; if (e.k) m.kueken = true;
     /* Platz in der Gruppe: Paare nebeneinander, Küken als Kette dahinter */
     const reihe = i >> 1, ox = e.k ? 0 : (i % 2 ? 1 : 0) * (102 + q() * 16) * s * laenge(id) / 81 + reihe * 235 * s * laenge(id) / 81, oy = e.k ? 0 : ((i % 2 ? 1 : -.2) * 7 + reihe * 5 * (i % 2 ? -1 : 1)) * s, spaet = e.k ? .5 + i * .22 : i * zw(q, .5, 1.1);
     const ort = (P, vonRechts) => e.k ? { x: P.x + (vonRechts ? 1 : -1) * (44 + (i - 1) * 15 + versatz[i][0] * 9) * s, y: P.y + ((i % 3) - .8 + versatz[i][1] * .8) * 6.5 * s } : { x: P.x + ox, y: Math.min(P.y + oy, st.wl + D * (st.meer ? st.held ? .12 : .2 : .8)) };
@@ -257,13 +258,15 @@ function wasser(r, id, ms, dauer, k) {
     let soll = spaet + (land ? 14 : Math.abs(P0.x - (rechts ? 0 : B)) / 18 + 4);
     for (let w = 0; w < plan.length; w++) {
       const P = plan[w], ende = soll + P.p; let gier = 0;
-      while (m.t < ende - 1) { const rest = ende - m.t, z = q(); if (m.kueken || nachts || m.muede && rest > 8 || rest < 6 || gier > 3) { ruhe(m, q, Math.min(rest, nachts ? 60 : 12), nachts || m.muede); continue; } gier++; if (hat(m, "t0") && z < .62) { tauche(m, q, zw(q, -70, 70) * s); ruhe(m, q, zw(q, 1.5, 4)); } else if (hat(m, "g0") && z < .5) { gruendle(m, q); ruhe(m, q, zw(q, 1, 3)); } else if (z > .95 && rest > 14 && m.nass) { bade(m, q); ruhe(m, q, zw(q, 1, 3)); } else ruhe(m, q, Math.min(rest, zw(q, 3, 9))); }
+      while (m.t < ende - 1) { const rest = ende - m.t, z = q(); if (m.kueken || huckepack && !i || nachts || m.muede && rest > 8 || rest < 6 || gier > 3) { ruhe(m, q, Math.min(rest, nachts ? 60 : 12), nachts || m.muede); continue; } gier++; if (hat(m, "t0") && z < .62) { tauche(m, q, zw(q, -70, 70) * s); ruhe(m, q, zw(q, 1.5, 4)); } else if (hat(m, "g0") && z < .5) { gruendle(m, q); ruhe(m, q, zw(q, 1, 3)); } else if (z > .95 && rest > 14 && m.nass) { bade(m, q); ruhe(m, q, zw(q, 1, 3)); } else ruhe(m, q, Math.min(rest, zw(q, 3, 9))); }
       const N = plan[w + 1]; if (!N || m.t > dauer - 75) break; const z = ort(N, N.x < P.x); if (N.flug) { const k = tiefe(N.y) / s; umsiedeln(m, N.x + ox * k, Math.min(N.y + oy * k, st.wl + D * .8), N.flug, i); N.fd ||= Math.max(4, m.t - ende); soll = ende + N.fd + 1; } else { schwimme(m, q, z.x, z.y); soll = ende + Math.abs(N.x - P.x) / 17 + 2; }
     }
     if (nachts) ruhe(m, q, Math.max(1, dauer - 60 - m.t), true);
     if (zuFuss || (weg && land)) { const { x, y, s: sw } = m, re = q() < 2 && weg; drehe(m, re); const p = hebeAb(m, re, true); flug(m, p, rand(q, !re, st.wl * .18, st.wl * .5), { s0: sw, s1: sw * .72, ab: true }); }
     else schwimme(m, q, weg ? B + 80 + i * 14 : -80 - i * 14, m.y, 26);
     M.push(m);
+    /* Küken des Haubentauchers reiten auf dem Rücken: Sie hängen an der Lage des Altvogels */
+    if (huckepack && !i) for (let j = 0; j < huckepack; j++) { const b = blatt("kueken-haubentaucher"), kk = { id, f: "", b, S: [], fx: [], t: 0, ph: q(), g: 1, kueken: true }; if (!b) break; const L = [[0, "w0"]]; for (let t = zw(q, 1, 5); t < m.t - 3; t += zw(q, 2, 9)) { L.push([t, aus(q, ["w1", "w2", "w3"])]); t += zw(q, .8, 3); L.push([t, "w0"]); } const p = posen(kk, L), g = .25 + q() * .02; stueck(kk, m.t, u => { const z = lage(m, u); if (!z?.nass || z.sink > 1) return null; const l = laenge(id) * z.s; return { x: z.x - (z.re ? 1 : -1) * l * (.02 + j * .15), y: z.y - l * (.115 - j * .012), ...p(u, z.re), s: z.s * g, vorne: z.y - .5 - j * .1, nahe: -.02 - j * .01 }; }); M.push(kk); }
   });
   return M;
 }
@@ -275,6 +278,7 @@ function sitzBild(m, r, d, ms) {
   const L = [[0, "s0", m.re]], mo = new Date(ms).getMonth() + 1, ph = phase(ms), sing = hat(m, "s5") && r() < (SINGT[mo] || .06) * (ph === 1 || ph === 0 ? .9 : ph === 3 ? .6 : .4), wippt = hat(m, "x1") && ART[m.id].g === "sing" && ART[m.id].cm < 20; let re = m.re, t = .25;
   const wippe = () => { for (let i = 0; i < 3; i++) L.push([t, "x0", re], [t + .11, "x1", re]), t += .22; L.push([t, "s0", re]); t += .2; }; if (wippt) wippe();
   while (t < d - .5) {
+    if (hat(m, "x5") && t < d - 9 && r() < .3) { const e = Math.min(d - 3, t + zw(r, 5, 14)); L.push([t, "x5", re, 2.6]); L.push([e, "s0", re, 2.4]); t = e + 2; continue; }   // Pfahlstellung der Zwergdommel
     const z = r(); if (sing && z < .55) { const e = Math.min(d - .5, t + zw(r, 1.6, 3.6)); while (t < e) { L.push([t, "s5", re]); t += zw(r, .16, .5); L.push([t, "s3", re]); t += zw(r, .08, .2); } }
     else if (wippt && z < .35) wippe(); else if (z < .14 && !/a|k/.test(m.nur || "")) { re = !re; L.push([t, "s0", re]); t += SCHRITT(m) * 8; }
     else if (z < .3) for (let i = 0; i < 2; i++) { L.push([t, "s4", re]); t += SCHRITT(m) * 4 + zw(r, .1, .3); L.push([t, i ? "s0" : "s4~1", re]); t += SCHRITT(m) * 4; } else if (z < .4 && d > 12) { L.push([t, "s6", re]); t += zw(r, 2, 4.5); L.push([t, "s0", re]); t += .3; } else if (z < (KALT.has(mo) ? .52 : .46) && d - t > 6 && hat(m, "p1")) t += plustere(m, r, L, t, re); else L.push([t, aus(r, ["s1", "s2", "s0", "s3", "s1", "s7", "s0"]), re]);
@@ -308,7 +312,7 @@ const TEILE = () => 1 + Math.max(...KANAL.map(K => dabei(K) && K.teil || 0));
 const GRUPPE = { schwanzmeise: 5, haussperling: 3, erlenzeisig: 3, seidenschwanz: 4, bergfink: 3, star: 2, mehlschwalbe: 3, stieglitz: 2, feldsperling: 3, bartmeise: 3, fichtenkreuzschnabel: 3, dohle: 2, tannenmeise: 2, wintergoldhaehnchen: 2, bluthaenfling: 3, bienenfresser: 2, rotdrossel: 3, tuerkentaube: 2, silbermoewe: 2, lachmoewe: 2, sturmmoewe: 2, flussseeschwalbe: 2, kuestenseeschwalbe: 2, brandseeschwalbe: 2, steinwaelzer: 2 }, ALLEIN = /uhu|waldohreule|steinkauz|sumpfohreule|habicht|raubwuerger|wasseramsel|nachtigall|heckenbraunelle|blaukehlchen|trauerschnaepper|tannenhaeher|rotkehlchen|zaunkoenig|sperber|waldkauz|kuckuck|pirol|eisvogel|turmfalke|maeusebussard|neuntoeter|schleiereule|kormoran|graureiher/;
 function sitzbesuch(r, id, ort, ms, dauer, k) {
   if (st.schilf && ort === "h" && window.SzSchilfVoegel && r() < (imSchilf(id)?.[1].includes("knick") ? .8 : 1)) { const h = SzSchilfVoegel.halm(WERK, st, r, id, ms, dauer, k); if (h) return h; }
-  let P = plaetze(ort); if (st.schilf && ort === "h") { const o = imSchilf(id)?.[1] || []; P = P.filter(p => o.includes(p.sorte)); } if (!P.length) { spaeter = true; return null; } if (ort === "t") { const n = Math.min(TEILE(), Math.max(1, Math.floor(P.length / 2))), j = k.teil || 0; if (j >= n) return null; P = P.filter((_, i) => i % n === j); } const d = new Date(ms), n = Math.min(P.length, GRUPPE[id] || (ALLEIN.test(id) ? 1 : r() < (ART[id].f ? .5 : .25) ? 2 : 1), st.handy ? 2 : 5), kl = paarung(r, id, n), von = r() < .5, M = [], start = Math.floor(r() * P.length), gross = ART[id].cm > 40, ab = zw(r, 0, dauer * .06), lang = dauer * zw(r, .8, .86);
+  let P = plaetze(ort); if (st.schilf && ort === "h") { const o = imSchilf(id)?.[1] || []; P = P.filter(p => id === "zwergdommel" ? p.sorte === "knick" : o.includes(p.sorte)); } if (!P.length) { spaeter = true; return null; } if (ort === "t") { const n = Math.min(TEILE(), Math.max(1, Math.floor(P.length / 2))), j = k.teil || 0; if (j >= n) return null; P = P.filter((_, i) => i % n === j); } const d = new Date(ms), n = Math.min(P.length, GRUPPE[id] || (ALLEIN.test(id) ? 1 : r() < (ART[id].f ? .5 : .25) ? 2 : 1), st.handy ? 2 : 5), kl = paarung(r, id, n), von = r() < .5, M = [], start = Math.floor(r() * P.length), gross = ART[id].cm > 40, ab = zw(r, 0, dauer * .06), lang = dauer * zw(r, .8, .86);
   kl.forEach((f, i) => {
     const q = wurf(id, ms, i, ort), b = blatt(kleid(id, n === 1 && ART[id].f && q() < .4 ? (f = "w") : f, d, i)); if (!b) return; const m = { id, f, b, S: [], fx: [], t: ab + i * zw(q, .4, 1.6), ph: q(), g: 1, nur: ort }; let p = P[(start + i) % P.length], platz = 0; const o = p.p(); if (!o) return;
     const re = ort === "a" && ast.rechts ? true : von; m.re = re; const s = p.m(); if (!flug(m, rand(q, re, Math.max(40, o.y - 170), o.y - 10), p.p, { s0: s * .85, s1: s, an: true, zuMitte: true, hoch: 20 })) return; falte(m, false, amPlatz(m, p));
@@ -481,10 +485,11 @@ const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.
 /* Auf dem Ast sitzt nur ein Kanal. Nachts sitzt eine Eule auf dem Ast oder im Mai eine Nachtigall */
 const NACHT = /waldkauz|waldohreule|uhu|raufusskauz/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "raufusskauz", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
 const singvogel = (a, n) => (r, ms, k) => { if (st.schilf) { const o = r() < .9 ? "h" : "t", i = waehle(r, ms, o, n + 2); return i && sitzbesuch(r, i, o, ms, k.d, k); } const o = ast && r() < a && phase(ms) % 4 ? "a" : "t", i = waehle(r, ms, o, n); return i && !NACHT.test(i) && sitzbesuch(r, i, o, ms, k.d, k); };
-const WERK = { wurf, laenge, phase, flug, falte, amPlatz, stueck, posen, klettert, da: id => !!IDX?.[id], vogel: neuerVogel, ART, meta: n => IDX?.[n], teile: () => TEILE(), blatt, plaetze, paarung, bogen, mitte, gang, schau, rand, ringe, wende, amBoden, tiefe };
+const WERK = { wurf, laenge, phase, flug, falte, amPlatz, stueck, posen, klettert, da: id => !!IDX?.[id], vogel: neuerVogel, ART, meta: n => IDX?.[n], teile: () => TEILE(), blatt, plaetze, paarung, bogen, mitte, gang, schau, rand, ringe, wende, amBoden, tiefe, gehe, stehe, gern };
 const KANAL = [
   { n: "h", rang: -1, d: BLEIBT, v: 150, p: [1, 1, 1, 1, 0], bau: (r, ms, k) => st.wald && window.SzHoehle?.besuch(WERK, st, r, ms, k.d) },   // Spechthöhle, js/szene-hoehle.js
-  { n: "rd", rang: -1, d: BLEIBT, v: 380, p: [.62, .58, .3, .6, .35], bau: (r, ms, k) => st.schilf && window.SzSchilfVoegel?.rohrdommel(WERK, st, r, ms, k.d) },   // js/szene-schilf-voegel.js
+  { n: "rd", rang: -1, d: BLEIBT, v: 380, p: [.42, .36, .15, .38, .2], bau: (r, ms, k) => st.schilf && window.SzSchilfVoegel?.rohrdommel(WERK, st, r, ms, k.d) },   // js/szene-schilf-voegel.js
+  { n: "ra", rang: 10, d: BLEIBT, v: 380, p: [.6, .5, .35, .55, 0], bau: (r, ms, k, n) => st.schilf && window.SzSchilfVoegel && !besuch(KANAL.find(x => x.n === "rd"), n).M.length && SzSchilfVoegel.ralle(WERK, st, r, ms, k.d) },
   { n: "w1", rang: 1, nah: [.17, .33], d: BLEIBT, p: [1, 1, 1, 1, .9], bau: amSee, zone: [.17, .4] },
   { n: "w2", rang: 7, nah: [.07, .14], d: BLEIBT, v: 420, p: [.5, .72, .62, .6, .15], bau: amSee, zone: [.42, .7], klein: true, fern: true, handy: .3 },
   { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.trocken && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
@@ -526,7 +531,7 @@ function lichten(k, b) {
 }
 const besuche = new Map(); let spaeter = false;
 function besuch(k, n) {
-  const id = k.n + ":" + n; let b = besuche.get(id); if (b && !(b.neu < performance.now())) return b; const alt = b, ms = (n * k.d + (k.v || 0)) * 1000, r = wurf(k.n, n), v = Szene.viel(), p = !dabei(k) ? 0 : Math.min(1, k.p[phase(ms)] * (st.handy ? (k.handy ?? 1) ** (v.menge > 3 ? .5 : 1) : 1) * v.oft); b = { ms, M: [] }; spaeter = false; if (r() < p) try { b.M = k.bau(r, ms, k, n) || []; } catch (e) { console.warn("Vögel", k.n, e); } b.M = b.M.filter(m => m.b); if (spaeter) b.neu = performance.now() + 700; spaeter = false; lichten(k, b); if (alt) for (const m of b.M) m.kommt = T; besuche.set(id, b); if (besuche.size > 600) { const a = [...besuche.keys()].slice(0, 200); a.forEach(x => besuche.delete(x)); } return b;
+  const id = k.n + ":" + n; let b = besuche.get(id); if (b && !(b.neu < performance.now())) return b; const alt = b, ms = (n * k.d + (k.v || 0)) * 1000, r = wurf(k.n, n), v = Szene.viel(), p = !dabei(k) ? 0 : Math.min(1, k.p[phase(ms)] * (st.schilf && k.n === "s2" ? 2 : 1) * (st.handy ? (k.handy ?? 1) ** (v.menge > 3 ? .5 : 1) : 1) * v.oft); b = { ms, M: [] }; spaeter = false; if (r() < p) try { b.M = k.bau(r, ms, k, n) || []; } catch (e) { console.warn("Vögel", k.n, e); } b.M = b.M.filter(m => m.b); if (spaeter) b.neu = performance.now() + 700; spaeter = false; lichten(k, b); if (alt) for (const m of b.M) m.kommt = T; besuche.set(id, b); if (besuche.size > 600) { const a = [...besuche.keys()].slice(0, 200); a.forEach(x => besuche.delete(x)); } return b;
 }
 
 /* Später dazugekommen (sein Platz war weg und ist wieder da): heranfliegen statt auftauchen */
@@ -641,7 +646,7 @@ function bild(c, dt, t, s, B) {
   if (st.schilf) { imRaum(c, l); return aufraeumen(); }
   for (const [m, z, fern] of l) if (fern && z) maleVogel(c, m, z); deko();   // hoch oben hinter dem Ast
   for (const [m, z, fern] of l) if (z?.luft && !fern) maleVogel(c, m, z);
-  const unten = l.filter(([, z]) => z && !z.luft && !z.sitzt).sort((a, b) => a[1].y - b[1].y);
+  const unten = l.filter(([, z]) => z && !z.luft && !z.sitzt).sort((a, b) => (a[1].vorne ?? a[1].y) - (b[1].vorne ?? b[1].y));
   for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { maleVogel(c, m, z); if (z.nass || z.wat || z.boden) verdecken(c, sicht.at(-1)); }
   for (const [m, z] of l) if (z?.sitzt) maleVogel(c, m, z);
   aufraeumen();
@@ -656,7 +661,7 @@ function imRaum(c, l) {
     if (!R || z.fest || z.y - r < R.oben + 4) { maleVogel(c, m, z.sitzt ? amHalm(m, z) : z); continue; }
     let k = kleinbild.get(v); if (!k) kleinbild.set(v, k = document.createElement("canvas")); const n = Math.max(8, Math.ceil(2 * r * q)); if (k.width !== n) k.width = k.height = n; const x = k.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, n, n); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); x.translate(-z.x, -z.y);
     const y = z.sitzt ? amHalm(m, z) : z; roh = true; try { maleVogel(x, m, { ...y, ganz: true, boden: false, wat: 0 }); } finally { roh = false; }
-    const lang = ART[m.id].cm / 100, tz = z.halt?.z ? z.halt.z - .04 : z.nass ? SzSchilf.tiefeAn(z.y) : R.f / (z.s * 127 / SCHILFMASS()); L.push({ m: v, c: k, x: z.x, y: z.y, r, z: Math.max(1.6, tz), sink: z.sink || 0, zug: z.nass && z.zug > .05 ? (z.re ? 1 : -1) * z.zug * .5 : 0, lang, sitz: z.halt, kraft: z.halt?.nr === undefined ? 0 : (z.halt.x < st.breit / 2 ? 1 : -1) * klemm(.05 * (ART[m.id].cm / 13) ** 1.6 * z.halt.u, .02, .4) });
+    const lang = ART[m.id].cm / 100, tz = z.vorne ? SzSchilf.tiefeAn(z.vorne) - z.nahe : z.halt?.z ? z.halt.z - (z.halt.sorte === "totholz" ? .04 : z.halt.sorte === "knick" ? .7 : .35) : z.nass ? SzSchilf.tiefeAn(z.y) : R.f / (z.s * 127 / SCHILFMASS()); L.push({ m: v, c: k, x: z.x, y: z.y, r, z: Math.max(1.6, tz), sink: z.sink || 0, zug: z.nass && z.zug > .05 ? (z.re ? 1 : -1) * z.zug * .5 : 0, lang, sitz: z.halt, kraft: z.halt?.nr === undefined ? 0 : (z.halt.x < st.breit / 2 ? 1 : -1) * klemm(.05 * (ART[m.id].cm / 13) ** 1.6 * z.halt.u, .02, .4) });
   }
   if (R) SzSchilf.setzeTiere(L, "voegel");
 }
@@ -664,7 +669,7 @@ function imRaum(c, l) {
 const HALMBILD = { s0: "h0", s1: "h1", s2: "h2", s3: "h3", s5: "h5", s6: "h4", s7: "h1", s4: "h0" };
 function amHalm(m, z) {
   if (z.hm || z.halt?.nr === undefined) return z; const p = z.halt.p(), w = p?.neig || 0; if (hat(m, "h0") && z.halt.sorte === "halm") { const o = f => f && (HALMBILD[f.split("~")[0]] || "h0"); return { ...z, fr: o(z.fr), vor: undefined, rot: w * (z.re ? 1 : -1) }; }
-  const auf = z.halt.sorte === "rispe" ? .35 : klemm(1.15 - Math.abs(w) * 1.1, .1, .85); return { ...z, rot: -auf };
+  const auf = z.halt.sorte === "rispe" ? .35 : klemm(1.15 - Math.abs(w) * 1.1, .1, .85); return { ...z, rot: -auf * (ART[m.id].cm > 25 ? .25 : 1) };
 }
 /* Böschung, Halme und Bäume vorn liegen über dem Vogel */
 function verdecken(c, h) { const v = st.vorn; if (!v || !h) return; const x = Math.max(0, Math.floor(h.x0 - 4)), w = Math.min(st.breit, Math.ceil(h.x1 + 4)) - x, y = Math.max(v.y, Math.floor(h.y0 - 4)), b = Math.min(st.hoch, Math.ceil(h.y1 + 14)) - y; if (w <= 0 || b <= 0) return; let nah = false; for (let i = 0; i <= 4; i++) if (st.boden(x + w * i / 4) < y + b + 30 * st.s || x + w * i / 4 < st.breit * .2 || x + w * i / 4 > st.breit * .8) nah = true; if (!nah) return; const q = v.c.width / st.breit; c.drawImage(v.c, x * q, (y - v.y) * q, w * q, b * q, x, y, w, b); const p = document.querySelector("#szHimmel .sz-pf"); if (p?.width) { const g = p.width / st.breit; c.drawImage(p, x * g, y * g, w * g, b * g, x, y, w, b); } }
