@@ -293,6 +293,8 @@ function stoert(von, bis) {
   if (!an() || !IDX) return []; const L = []; for (const k of kanaele()) { const n = Math.floor((von / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { const b = auftritt(k, x), m = b.M[0]; if (!m || !/feld|fels/.test(m.wo) || m.A.cm < 45 || m.id === "hase") continue; for (let t = von; t < bis; t += 1500) { const z = lage(m, (t - b.ms) / 1000); if (z?.geht && z.x > 0 && z.x < st.breit) { L.push({ t, x: z.x, y: z.y, r: 190 * tiefe(z.y) }); break; } } } }
   return L;
 }
+/* Fluss: Plätze, an denen zwischen von und bis (ms) ein Säugetier ist */
+function plaetze(von, bis) { const L = new Set(); if (an() && IDX) for (const k of kanaele()) for (let n = Math.floor((von / 1000 - versatz(k)) / DAUER); (n * DAUER + versatz(k)) * 1000 < bis; n++) for (const m of auftritt(k, n).M) L.add(m.wo); return L; }
 /* Wo Schwimmer und Robben zwischen von und bis (ms) sind, alle TAKT ms: Map von t auf Bereiche { x0, x1, y0, y1 }. y meint den Fuß: Wer davor oder dahinter
    steht, stört nicht. Danach planen die Vögel ihre Plätze, deshalb rechnet es nur aus der Uhr, auch die Tide (von der Hochwasserlinie bis dahin, wo das Tier dann liegt) */
 const TAKT = 5000, tideWeg = (t, x) => { const P = SzGrund.kueste.P; return st.kueste.linie(x, 0, P.c0 - (1 - SzKueste.flut(new Date(t))) * (st.held ? 3 : 3.9) * P.w) - st.kueste.hochwasser(x); };
@@ -302,5 +304,5 @@ function belegt(von, bis) {
   return L;
 }
 if (window.StartVorab?.mit("tiere")) index();   // beim Laden: Verzeichnis holen, während die Landschaft noch entsteht
-return { ART, bauen, bild, stoert, belegt, weg: () => { st = null; sicht = []; }, anzahl, bereit, geladen, treffer, portraet, bildname, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
+return { ART, bauen, bild, stoert, belegt, weg: () => { st = null; sicht = []; }, anzahl, bereit, geladen, treffer, portraet, bildname, plaetze, auftritt: (k, n) => auftritt(KANAL.find(q => q.n === k), n), KANAL, kanaele, get DAUER() { return DAUER; }, lage, sicht: () => sicht, index: () => IDX, stand: () => jetztDa().map(([m, z]) => ({ id: m.id, name: m.name, ...z })) };
 })();

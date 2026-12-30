@@ -94,7 +94,7 @@ function imWasser(m, st, ende, W) {
 
 /* ---------- Am Fluss ---------- */
 /* Alles im echten Maß: SzFlussOrte liefert Bildpunkte je Meter für die Entfernung Y. Plätze: [Y von, bis, Streifen als Bildanteil [von, bis, kommt von links]] */
-const AMFLUSS = { ufer: [2.42, 2.6, [[.01, .115, 1], [.90, .955, 0]]], wurzel: [2.75, 2.8, [[.885, .925, 0]]], kies: [10.5, 11.5, [[.17, .33, 1]]], flach: [4.6, 4.9, [[.18, .27, 1]]], hinten: [12.2, 13, [[.22, .36, 1]]], schwimm: [4.5, 4.7, [[.55, .78]]], kolk: [3, 3, [[.50, .90]]], bucht: [3, 3, [[.16, .32]]] };
+const AMFLUSS = { ufer: [2.42, 2.6, [[.01, .115, 1], [.90, .955, 0]]], wurzel: [2.75, 2.8, [[.885, .925, 0]]], kies: [10.5, 11.5, [[.212, .27, 1]]], flach: [4.6, 4.9, [[.18, .27, 1]]], hinten: [12.2, 13, [[.22, .36, 1]]], schwimm: [4.5, 4.7, [[.64, .81]]], kolk: [3, 3, [[.44, .82]]], bucht: [3, 3, [[.16, .32]]] };
 /* In fast quadratischen Fenstern sind links und rechts Teile des Flusses abgeschnitten: Streifen auf das Sichtbare kürzen, zu kleine Reste fallen weg */
 const streifen = (st, wo) => { const F = window.SzFlussOrte, a = F.u(st, 0) + .015, b = F.u(st, st.breit) - .015; return AMFLUSS[wo][2].map(([x, y, l]) => [Math.max(x, a), Math.min(y, b), l, y - x]).filter(([x, y, , w]) => y - x >= w * .45); };
 const flussSicht = (st, wo) => streifen(st, wo).length > 0;

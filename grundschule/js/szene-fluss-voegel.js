@@ -39,6 +39,8 @@ const KANAL = {
 const OFT = { w1: [.7, .5], b: [.55, .3] };
 function besuch(W, st, r, ms, k, n) {
   const o = KANAL[k.n]; if (!o || !O()?.sitze || r() > (OFT[k.n]?.[st.handy ? 1 : 0] ?? 1)) return null; if (o === "l") return W.luft(r, ms, k, n); if (o === "t") return st.held && k.n !== "s1" ? null : W.singvogel(r, ms, k);
+  /* Wo gerade Biber, Otter oder Waschbär sind, landet kein Vogel dazu */
+  const T = /[wub]/.test(o) && Szene.E.tiere !== false && window.SzTiere?.plaetze?.(ms, ms + k.d * 1000); if (T && (o === "w" ? T.has("schwimm") : T.has("kies") || T.has("flach"))) return null;
   const lieb = { p: "eisvogel", z: "wasseramsel" }[o], id = lieb && r() < .4 && W.phase(ms) < 4 && W.da(lieb) && W.gern(lieb, ms, o) ? lieb : W.waehle(r, ms, o, { w: 5, p: 4, z: 5, q: 6, b: 4, f: 4, u: 3 }[o]); if (!id) return null;
   if (o === "w") return W.wasser(r, id, ms, k.d - 40, k); if (o === "u") return reiher(W, st, r, id, ms, k.d); if (o === "b" || o === "f") return waten(W, st, r, id, ms, k.d, o === "f"); amGrund = id === "wasseramsel" && !!W.meta("wasseramsel-nah")?.f.u0 && r() < .6; try { return W.sitzbesuch(r, id, o, ms, k.d, k); } finally { amGrund = false; }
 }
