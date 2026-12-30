@@ -115,7 +115,7 @@ void main(){if(vP.y<uWasser)discard;
 /* Große Federn (Schwingen, Decken, Schwanz): liegen in einer Fläche, die sich um den Körper legt */
 const V_FAHNE = `#version 300 es
 precision highp float;layout(location=0)in vec2 a;layout(location=1)in vec4 iA;layout(location=2)in vec4 iB;layout(location=3)in vec4 iC;layout(location=4)in vec4 iM;layout(location=5)in vec4 iS;layout(location=6)in vec4 iO;layout(location=7)in vec4 iT;layout(location=8)in vec4 iU;layout(location=9)in vec4 iW;
-uniform mat4 uG[3],uV,uL,uK;uniform vec4 uR[3],uKoe[12],uFl;uniform vec3 uZu;uniform float uPlust,uGross;flat out float vReihe;flat out vec3 vGw;uniform vec3 uAuge;flat out vec4 vSa,vAu,vSp,vBa;flat out float vBand,vSeite,vQuer,vSch;out vec2 u;out vec3 vN,vD,vP,vC,vS;out vec4 vM;out float vL,vB,vQx;${FARBE}
+uniform mat4 uG[3],uV,uL,uK;uniform vec4 uR[3],uKoe[12],uFl;uniform vec3 uZu;uniform float uPlust,uGross;flat out float vReihe,vFalt;flat out vec3 vGw;uniform vec3 uAuge;flat out vec4 vSa,vAu,vSp,vBa;flat out float vBand,vSeite,vQuer,vSch;out vec2 u;out vec3 vN,vD,vP,vC,vS;out vec4 vM;out float vL,vB,vQx;${FARBE}
 /* uR: Krümmung quer, Mitte quer, Krümmung längs, Seite */
 vec3 huelle(int g,vec3 p){if(uGross>.5&&g<2){float k=uR[g].x;if(abs(k)<.001)return p;float r=1./k,w=p.y*k;return vec3(p.x,sin(w)*(r+p.z),cos(w)*(r+p.z)-r);}float k=uR[g].x,y=p.y-uR[g].y,h=p.z-uR[g].z*p.x*p.x;if(g<2){float zu=clamp((k-.10)/.372,0.,1.),xe=max(0.,p.x-3.4);y-=zu*xe*(.34+.05*xe);k*=mix(1.,.45,zu*smoothstep(3.4,5.5,p.x));h-=zu*(.40*smoothstep(1.0,-.25,p.x)+.22*smoothstep(.22,-.42,p.y)*smoothstep(2.9,1.3,p.x));}if(k>.01){float r=1./k,w=y*k;return vec3(p.x,sin(w)*(r+h)+uR[g].y,cos(w)*(r+h)-r);}return vec3(p.x,p.y,h);}
 /* Abstand zum Rumpf: fünf weich verschmolzene Ellipsoide wie in form.js. Hält die Flügel in jeder Bewegung außerhalb des Körpers */
@@ -123,7 +123,7 @@ float koe(vec3 p){float d=9.;for(int i=0;i<6;i++){vec4 A=uKoe[i*2],B=uKoe[i*2+1]
 void main(){
   vSa=vec4(lin(iS.rgb),iS.a);vAu=vec4(lin(iO.rgb),iO.a);vSp=vec4(lin(iT.rgb),iT.a);vBa=vec4(lin(iU.rgb),iU.a);vBand=iW.a>.998?1.:0.;vQuer=iW.a>.99&&iW.a<.998?1.:0.;vSch=iW.a<.99?iW.a*1.02:0.;vSeite=iB.w>1.5?sign(iA.y):1.;vReihe=iC.r;vGw=iW.xyz;if(uGross>.5){vBand=vQuer=vSch=0.;}
   /* iA: Ansatz x,y, Winkel, Höhe · iB: Länge, Breite, Biegung, Gruppe · iM: Muster, Zufall, Bänder, Spitze */
-  int g=int(iB.w+.5);float L=iB.x,f=a.y,wi=iA.z+iB.z*(f-.35);vec2 d=vec2(cos(wi),sin(wi)),q=vec2(-d.y,d.x);
+  int g=int(iB.w+.5);vFalt=uGross>.5&&g<2?uZu[g]:0.;float L=iB.x,f=a.y,wi=iA.z+iB.z*(f-.35);vec2 d=vec2(cos(wi),sin(wi)),q=vec2(-d.y,d.x);
   /* Umriss: schmal am Kiel, rund an der Spitze, außen schmale Fahne */
   float um=(iM.x>5.5&&iM.x<6.5?smoothstep(-.3,.75,f):smoothstep(-.10,.24,f)*.86+.14)*sqrt(max(0.,1.-pow(max(0.,(f-iM.w)/(1.-iM.w)),2.2)));float sei=a.x>0.?iB.y*.62:iB.y*1.0;if(iM.x>5.5&&iM.x<6.5)sei=iB.y*.82;if(iM.z<0.)um*=mix(1.,a.x>0.?.42:.40,smoothstep(.40,.62,f));
   float bi=iB.z*.5;vec2 m=iA.xy+vec2(cos(iA.z),sin(iA.z))*L*f+vec2(-sin(iA.z),cos(iA.z))*L*bi*(f*f-.2*f);
@@ -141,7 +141,7 @@ void main(){
   vP=P;vN=N;vD=normalize(X);u=a;vC=lin(iW.rgb)*vec3(.99,1.,.94);vM=iM;vL=L;vB=iC.a;vec4 s=uL*vec4(P+N*.03,1.);vS=s.xyz*.5+.5;vS.z-=.0016;gl_Position=uV*vec4(P,1.);if(g<2&&iM.x>6.5&&h<0.&&(uGross>.5?uZu[g]>.6:uR[g].x>.30))gl_Position=vec4(2,2,2,1);/* Unterflügeldecken nur am offenen Flügel */
 }`;
 const F_FAHNE = `#version 300 es
-precision highp float;in vec2 u;in vec3 vN,vD,vP,vC,vS;in vec4 vM;in float vL,vB,vQx;flat in vec4 vSa,vAu,vSp,vBa;flat in float vBand,vSeite,vQuer,vSch,vReihe;flat in vec3 vGw;uniform vec3 uSchil[4],uUt;uniform sampler2D uGrad;out vec4 o;uniform sampler2D uF;uniform float uUn;${LICHT}${MUSTER}
+precision highp float;in vec2 u;in vec3 vN,vD,vP,vC,vS;in vec4 vM;in float vL,vB,vQx;flat in vec4 vSa,vAu,vSp,vBa;flat in float vBand,vSeite,vQuer,vSch,vReihe,vFalt;flat in vec3 vGw;uniform vec3 uSchil[4],uUt;uniform sampler2D uGrad;out vec4 o;uniform sampler2D uF;uniform float uUn;${LICHT}${MUSTER}
 float hs(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 void main(){if(vP.y<uWasser)discard;
   float m=vM.x,y=u.y,cm=y*vL,wx=fwidth(u.x);vec2 t=vec2(.5+u.x*.49,.756+fract(cm*.62+vM.y)*.24);
@@ -152,9 +152,9 @@ void main(){if(vP.y<uWasser)discard;
   if(sp<.05)discard;
   vec3 dk=vec3(.026,.018,.014),c=vC;float wo=y+(.10/vL)*abs(u.x)*1.2+.012*sin(u.x*7.+vM.y*20.);float n=vM.z,s=wo*n+.12*sin(vM.y*6.283),b;
   float e=max(fwidth(s),.12);float w=abs(fract(s)-.5)*2.;
-  float ux=u.x*vSeite,gz=0.;if(uGross>.5){/* Farbverlauf aus der Werkstatt (außen, innen, unten), darüber Muster und Saum */
-    vec2 gs=vec2(textureSize(uGrad,0));float zeile=vReihe*3.+(un?2.:ux>0.?0.:1.);c=texture(uGrad,vec2(clamp(y,.02,.98),(zeile+.5)/gs.y)).rgb;c=c*c*(c*.305306+.682171)+c*.0125229;
-    vec4 mu=un?vBa:vAu,sa=un?vSp:vSa;float k=floor(mu.a*10.2+.5),we=un?vGw.y:vGw.x;we*=(k==2.||k==7.||k==9.)?31.875:1.02;if(k>.5)c=mix(c,mu.rgb,muster(int(k),we,y,ux,vM.y));sa.a*=.6375;if(sa.a>.004)c=mix(c,sa.rgb,smoothstep(1.-sa.a*1.5,1.-sa.a*.6,max(abs(u.x),smoothstep(.80,1.,y)*.95+.1*abs(u.x))));gz=un?0.:vGw.z;
+  float ux=u.x*vSeite,gz=0.;if(uGross>.5){/* Farbverlauf aus der Werkstatt (außen, innen, unten), darüber Muster und Saum. Am angelegten Flügel bleibt die helle Unterseite verborgen */bool ug=un&&vFalt<.6;
+    vec2 gs=vec2(textureSize(uGrad,0));float zeile=vReihe*3.+(ug?2.:ux>0.?0.:1.);c=texture(uGrad,vec2(clamp(y,.02,.98),(zeile+.5)/gs.y)).rgb;c=c*c*(c*.305306+.682171)+c*.0125229;
+    vec4 mu=ug?vBa:vAu,sa=ug?vSp:vSa;float k=floor(mu.a*10.2+.5),we=ug?vGw.y:vGw.x;we*=(k==2.||k==7.||k==9.)?31.875:1.02;if(k>.5)c=mix(c,mu.rgb,muster(int(k),we,y,ux,vM.y));sa.a*=.6375;if(sa.a>.004)c=mix(c,sa.rgb,smoothstep(1.-sa.a*1.5,1.-sa.a*.6,max(abs(u.x),smoothstep(.80,1.,y)*.95+.1*abs(u.x))));gz=ug?0.:vGw.z;
   }else if(vBand<.5){/* schlicht: Grundfarbe, Feld am Grund, Außenfahne, Saum, Spitze */
     b=.7;c=vC;c=mix(c,vBa.rgb,step(.004,vBa.a)*smoothstep(vBa.a+.03,vBa.a-.03,y+.05*abs(u.x)));float in_=smoothstep(-.05,-.5,ux)*step(m,3.5);c*=mix(1.,.80,in_);
     c=mix(c,vAu.rgb,vAu.a*smoothstep(.02,.14+wx,ux)*smoothstep(1.,.9,y));float br=vSa.a*.5,kr=max(abs(u.x),smoothstep(.80,1.,y)*.9+.12*abs(u.x));c=mix(c,vSa.rgb,step(.004,vSa.a)*smoothstep(1.-br-wx-.06,1.-br*.6,kr)*(m<3.5?smoothstep(-.2,.3,ux)*.9+.1:1.));

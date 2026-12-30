@@ -41,7 +41,7 @@
       if (/^(physik|biologie|chemie)\//.test(p)) return !/\/(tests|tools)\//.test(p) && !/\.md$/.test(p);
       if (p.startsWith('mathe/')) return !/\/(tests|docs)\//.test(p) && !/\.md$|package\.json$/.test(p);
       if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(ORIGINAL(p));
-      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || p === 'grundschule/manifest.webmanifest' || /^grundschule\/(css|js|fonts|daten|rundgang|icons)\//.test(p) || /^grundschule\/tools\/(voegel|tiere)\/(motor|helfer|bilder|arten\/[^/]+)\.js$/.test(p);
+      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || p === 'grundschule/manifest.webmanifest' || /^grundschule\/(css|js|fonts|daten|rundgang|icons)\//.test(p) || /^grundschule\/tools\/(voegel|tiere)\/(motor|helfer|schlank|bilder|arten\/[^/]+)\.js$/.test(p);
       return false;
     } },
     { id: 'bilder', name: 'Bilder', info: 'Fotos und Material der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },
