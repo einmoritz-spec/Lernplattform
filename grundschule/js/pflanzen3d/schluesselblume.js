@@ -1,0 +1,24 @@
+/* Echte Schlüsselblume, Primula veris: Rosette aus runzligen, in den geflügelten Stiel verschmälerten Blättern, ein samtiger Schaft mit einer zur Seite nickenden Dolde: bauchige blassgrüne Kelche, daraus kleine dottergelbe Glocken mit fünf orangen Flecken */
+Pflanze3D.art("schluesselblume", { h: 18, nah: 6.4, blatt: [0, 2, 3], blattnah: 9, bau(P, { b, v, s, g, klein }) {
+  if (v > 0 || s > 0) b = 1; /* nach der Blüte kommt keine Knospe zurück */
+  const Z = Pflanze3D, { ort, stengel, abgang, schiebe, mi, hell, misch, weich, GOLD } = Z, z = () => P.z(), fuss = ort([0, 0, 0], [0, 1, 0], [0, 0, 1]), G = klein ? 1.45 : 1;
+  const n = klein ? 7 : 11; for (let i = 0; i < n; i++) { const u = i / n, vorn = Math.max(0, Math.cos(i * GOLD + .5)), L = mi(7.8, 4.4, u) * P.zz(.88, 1.08) * mi(.6, 1, g), c = ["#4a7639", "#547f41", "#426b35"][i % 3]; P.blatt(abgang(schiebe(fuss, .05), i * GOLD + .5, Math.max(mi(1.22, .45, u) + P.zz(-.1, .1), vorn * 1.18), .15), { l: L, b: L * .47, form: x => x < .24 ? .16 + .22 * x * x / .0576 : .38 + .62 * Math.sin(Math.min(1, (x - .24) / .34) * Math.PI / 2) - .999 * Math.pow(Math.max(0, (x - .60) / .40), 3.2), zahn: klein ? null : { n: 18, tief: .07, art: "kerbe", ab: .3 }, bogen: mi(.45, .75, z()), bogenab: 1.2, falte: .16, mulde: -.18, welle: [.06, 3], farbe: (x, y) => misch(misch("#b6c78a", c, weich(.02, .26, x)), "#c3cf9c", Math.max(0, 1 - Math.abs(y) * 11) * .5), unten: hell(c, .34), adern: 13, stark: 1, aderfarbe: hell(c, .26), glanz: .16, flaum: .25, nu: 14, nv: 4 }); }
+  const mitteB = stengel([0, .1, 0], [.03, 1, .03], (klein ? 14.6 : 15.4) * mi(.5, 1, g), { bieg: .10, zu: [.5, 0, .8], wackel: .02, z });
+  P.stiel(mitteB, { r: [.19 * (klein ? 1.2 : 1), .15 * (klein ? 1.2 : 1)], farbe: ["#a9b87e", "#a4b67a", "#9cb070"], flaum: .5, haare: { n: 16, l: .05, r: .003, farbe: "#e2e8d0", ab: 1.35 } });
+  const K = mitteB.bei(1); P.merke(Z.v.p(K.p, [.35, -.1, .5])); P.kranz(K, { n: 7, l: .55, b: .14, ab: .08, winkel: 1.1, form: "lanzett", farbe: "#a3b578", ader: "nein", nu: 4, nv: 1, wirr: .3 });
+  const N = klein ? 6 : 11, nickt = 1 - weich(.1, .6, s); for (let i = 0; i < N; i++) {
+    /* alle Blüten hängen etwa zur selben Seite (nach vorn rechts) */
+    const a = i * GOLD, x = Math.sin(a), y = Math.cos(a), q = Math.sqrt((i + .5) / N), offen = weich(0, .35, b * 1.35 - (1 - q) * .35), w = mi(.25, 1.0, q), zu = Z.v.e([x * .95 + .3, -.42 + .55 * q * z(), y * .8 + .75]), l = mi(1.1, 2.1, z()) * (klein ? 1.2 : 1), D = stengel(K.p, [x * Math.sin(w), Math.cos(w), y * Math.sin(w)], l, { bieg: .3 * nickt, zu, nick: mi(.1, 1.55 - w * .25, nickt), ab: .35, wackel: .04, z });
+    P.stiel(D, { r: klein ? .075 : .055, farbe: ["#a4b678", "#b0bf86"], flaum: .4, seiten: 6, glieder: 14 }); const M = D.bei(1), k = G * P.zz(.92, 1.08);
+    /* Kelch: fünfkantig aufgeblasen, spitze Zähne */
+    P.koerper(M, { profil: [[-.03, .06], [.12, .20], [.50, .31], [.95, .35], [1.32, .37]].map(e => e.map(t => t * k)), form: (u, t) => [1 + .13 * Math.cos(t * 5) * weich(0, .3, u), u > .7 ? (u - .7) * .55 * k * (Math.cos(t * 5) - .3) : 0], farbe: s > .3 ? ["#b7b07c", "#cfc596"] : (u, t) => misch(misch("#b9c681", "#dde2ae", u), "#93ab5c", Math.pow(Math.max(0, Math.cos(t * 5)), 6) * .7), innen: "#d9deab", seiten: 25, glieder: 9, flaum: .35, durch: .6 });
+    if (s > .2) { P.kugel(schiebe(M, .1), .24 * k, { mittig: false, hoch: 1.5, farbe: "#a88f55", seiten: 8 }); continue; }
+    if (v > .85) continue;
+    if (offen < .05) { P.kugel(schiebe(M, .75 * k), .2 * k, { mittig: false, hoch: 1.4, farbe: "#dcc437", seiten: 8 }); continue; }
+    /* Krone: Röhre und fünf ausgerandete Zipfel, zur Glocke geneigt */
+    const gelb = v > .5 ? ["#c99a2a", "#d9b94a"] : ["#f7c814", "#ffdf2c"], E = schiebe(M, 1.58 * k), sx = Z.S(E), R0 = .20 * k, nT = P.t(8, 3), nQ = P.t(8, 4), auf = mi(.35, 1, offen);
+    P.stiel([schiebe(M, .3 * k).p, E.p], { r: [.12 * k, R0], farbe: [gelb[1], "#f8d024"], seiten: 10, glieder: 3, stumpf: true });
+    for (let j = 0; j < 5; j++) P.netz(nT + 1, nQ + 1, (e, f) => { const t = e / nT, q = f / nQ * 2 - 1, aq = Math.abs(q), len = (.60 - .09 * Math.exp(-q * q * 16) - .13 * Math.pow(aq, 3)) * k * t, w2 = (j + .5 + q * .5 * mi(1.08, 1.0, t)) * Math.PI * .4, nei = mi(.72, .50, t) * auf, r = R0 + len * Math.sin(nei) - .10 * q * q * t * k * .3, h = len * Math.cos(nei * .92) + .05 * k * q * q * t; const c = Math.cos(w2) * r, d = Math.sin(w2) * r; return [0, 1, 2].map(o => E.p[o] + E.T[o] * h + E.N[o] * c + sx[o] * d); },
+      (e, f) => { const t = e / nT, q = f / nQ * 2 - 1; return { u: t, v: q * .3, q, c: Z.F(misch(gelb[0], gelb[1], t * 1.4)), cu: Z.F(misch(misch(gelb[0], gelb[1], t * 1.4), "#ee8a18", .85 * weich(.36, .16, Math.hypot((t - .22) * 1.2, q * .5)))), ca: Z.F("#dca412") }; }, [5, 6, .06], { glanz: .2, durch: 1, ton: .5 + .5 * z(), flatter: .3 });
+  }
+} });
