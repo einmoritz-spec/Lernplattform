@@ -7,16 +7,16 @@ const mi = (a, b, t) => a + (b - a) * t, { hypot, abs, sign, min, max } = Math;
 /* Stange aus Punkten: am Grund geperlt, Spitze blank. bast: dick, rund, samtig */
 const stange = (P, R, perlen, farbe, spitze) => { const p = [], r = []; for (let i = 0; i < P.length - 1; i++) for (let k = 0; k < (i === P.length - 2 ? 4 : 3); k++) { const t = k / 3, u = i + t; p.push(P[i].map((x, m) => mi(x, P[i + 1][m], t))); r.push(max(.03, mi(R[i], R[i + 1], t) + (k % 2 ? perlen : -perlen * .4) * (u < 3.4 ? 1 : 0))); } return { p, r, farbe, spitze }; };
 const FORM = {
-  reh: { massstab: 2.5, laenge_cm: 110, K: [-1.5, 1.1], gross: .92,
-    rumpf: [[-18.4, 25.8, 21.6, 1.8], [-17.0, 28.0, 20.2, 2.9], [-13.4, 29.2, 19.6, 3.4], [-8, 29.0, 18.8, 3.6], [-1.5, 28.6, 17.4, 3.75], [4, 28.3, 16.7, 3.5], [7.6, 27.0, 17.6, 2.8], [9.4, 24.4, 19.4, 1.9]],
-    hals: [[5.4, 23.2, 4.6, 2.6], [9.2, 26.2, 3.2, 2.0], [11.6, 30.3, 2.15, 1.6], [13.6, 34.5, 1.9, 1.6]], halsgelenk: [7.8, 24.6],
-    vorn: [[6.7, 22.6, 1.8], [4.3, 18.2, 2.1], [5.2, 9.6, 1.95], [5.6, 1.3, 1.95]], vr: [2.2, 1.55, .56, .42], hinten: [[-14.3, 24.2, 1.7], [-11.6, 19.2, 2.4], [-17.7, 11.6, 2.05], [-16.2, 1.3, 2.05]], hr: [3.9, 2.1, .62, .44],
-    kopf: [[15.6, 34.7, 1.9, 1.75], [17.4, 34.85, 2.15, 2.25], [19.3, 34.3, 2.0, 2.2], [21.0, 33.7, 1.7, 1.65], [22.3, 33.2, 1.48, 1.38], [23.3, 32.85, 1.28, 1.25]], N: [24.2, 33.05], nr: [.38, .38, .66], auge: [19.35, 35.2, 1.85], ar: .78, mx: 22.95, my: 32.0, ohr: { ort: [15.4, 37.75, 3.35], hoch: 3.3, breit: 1.75 } },
-  kitz: { massstab: 1.55, laenge_cm: 65, K: [-2.0, 1.5], gross: 1.0,
-    rumpf: [[-17.6, 27.4, 23.8, 1.6], [-16.4, 29.2, 22.4, 2.5], [-13.0, 30.2, 21.8, 2.9], [-8, 30.0, 21.4, 3.0], [-1.5, 29.1, 20.4, 3.1], [3.6, 28.6, 19.8, 2.9], [6.8, 27.4, 20.4, 2.3], [8.4, 25.6, 21.8, 1.6]],
-    hals: [[4.8, 24.8, 3.7, 2.1], [8.4, 27.4, 2.7, 1.75], [11.0, 31.1, 2.0, 1.55], [13.1, 35.0, 1.8, 1.55]], halsgelenk: [7.0, 25.4],
-    vorn: [[6.1, 24.4, 1.6], [4.0, 20.4, 1.85], [4.9, 10.8, 1.75], [5.2, 1.3, 1.75]], vr: [1.9, 1.3, .60, .44], hinten: [[-13.9, 25.6, 1.5], [-11.3, 20.8, 2.1], [-16.9, 12.8, 1.85], [-15.4, 1.3, 1.85]], hr: [3.3, 1.75, .64, .46],
-    kopf: [[15.7, 34.8, 1.95, 1.9], [17.5, 35.0, 2.3, 2.35], [19.2, 34.5, 2.1, 2.2], [20.6, 33.75, 1.55, 1.5], [21.8, 33.25, 1.18, 1.14]], N: [22.65, 33.25], nr: [.34, .36, .52], auge: [19.1, 35.1, 1.95], ar: .80, mx: 21.65, my: 32.45, ohr: { ort: [15.5, 37.5, 3.05], hoch: 2.85, breit: 1.55 } }
+  reh: { massstab: 2.5, laenge_cm: 110, K: [-2.9, 2.6], gross: .92,
+    rumpf: [[-17.7, 25.6, 21.4, 1.7], [-16.2, 28.1, 19.4, 2.8], [-13, 29.9, 18.4, 3.45], [-8, 30.0, 17.2, 3.7], [-1.5, 29.2, 15.8, 3.8], [4, 28.7, 15.2, 3.55], [7.4, 27.6, 16.4, 2.8], [9.2, 25.0, 18.6, 1.9]],
+    hals: [[5.2, 23.4, 4.9, 2.6], [8.5, 27.0, 3.5, 2.1], [10.6, 31.4, 2.2, 1.65], [12.2, 36.0, 1.85, 1.6]], halsgelenk: [7.8, 24.6],
+    vorn: [[6.7, 22.6, 1.8], [4.3, 18.2, 2.1], [5.2, 9.6, 1.95], [5.6, 1.3, 1.95]], vr: [2.2, 1.55, .56, .42], hinten: [[-14.3, 24.2, 1.7], [-11.4, 18.2, 2.4], [-18.0, 9.7, 2.05], [-16.6, 1.3, 2.05]], hr: [4.1, 2.35, .62, .44],
+    kopf: [[15.6, 34.7, 1.9, 1.75], [17.4, 34.85, 2.15, 2.25], [19.3, 34.3, 2.0, 2.2], [21.0, 33.7, 1.7, 1.65], [22.3, 33.2, 1.48, 1.38], [23.3, 32.85, 1.28, 1.25]], N: [24.2, 33.05], nr: [.40, .42, .84], auge: [19.35, 35.2, 1.85], ar: .78, mx: 22.95, my: 32.0, ohr: { ort: [15.4, 38.2, 2.95], hoch: 3.75, breit: 1.45 } },
+  kitz: { massstab: 1.55, laenge_cm: 65, K: [-3.0, 2.6], gross: 1.0,
+    rumpf: [[-16.9, 27.2, 23.6, 1.6], [-15.8, 29.2, 22.0, 2.5], [-13.0, 30.2, 21.8, 2.9], [-8, 30.0, 21.4, 3.0], [-1.5, 29.1, 20.4, 3.1], [3.6, 28.6, 19.8, 2.9], [6.8, 27.4, 20.4, 2.3], [8.4, 25.6, 21.8, 1.6]],
+    hals: [[4.8, 24.8, 3.7, 2.1], [8.0, 27.8, 2.8, 1.75], [10.3, 31.8, 2.0, 1.55], [12.1, 36.1, 1.8, 1.55]], halsgelenk: [7.0, 25.4],
+    vorn: [[6.1, 24.4, 1.6], [4.0, 20.4, 1.85], [4.9, 10.8, 1.75], [5.2, 1.3, 1.75]], vr: [1.9, 1.3, .60, .44], hinten: [[-13.9, 25.6, 1.5], [-11.2, 19.6, 2.1], [-17.0, 10.8, 1.85], [-15.6, 1.3, 1.85]], hr: [3.4, 1.9, .64, .46],
+    kopf: [[15.7, 34.8, 1.95, 1.9], [17.5, 35.0, 2.3, 2.35], [19.2, 34.5, 2.1, 2.2], [20.6, 33.75, 1.55, 1.5], [21.8, 33.25, 1.18, 1.14]], N: [22.65, 33.25], nr: [.34, .36, .52], auge: [19.1, 35.1, 1.95], ar: .80, mx: 21.65, my: 32.45, ohr: { ort: [15.5, 37.8, 2.7], hoch: 3.15, breit: 1.35 } }
 };
 /* a Grund, b Haarspitze */
 const KLEID = {
@@ -42,7 +42,7 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
     rumpf: F.rumpf.map(([x, o, u, b]) => [x, o + dick, u - dick, b + dick]), hals: F.hals.map(([x, y, h, b]) => [x, y, h * (w || kitz ? .97 : 1.03) + dick, b + dick]), halsweich: 3.4, halsgelenk: F.halsgelenk, kopfgelenk: k(15.4, 34.5),
     kopf: F.kopf.map(([x, y, a, b]) => [...k(x, y), a, b]), backen: [k3(18.6, 33.5, .85), [2.0, 1.5, 1.15], -22], nase: [N, F.nr, -22], nasenfarbe: [30, 27, 27],
     kopfgross: F.gross, maul: { x: mx, y: my, kinn: N[0] - .4, dick: .54, bogen: -.02, linie: winter ? [104, 94, 83] : [116, 96, 78], zunge: [[N[0] - .7, my(N[0] - .7) - .36, 0], [.8, .13, .34]] },
-    ohr: { dick: .24, neig: 16, aus: 41, dreh: 48, spitz: .42, fein: .5, ...F.ohr, ort: k3(...F.ohr.ort) },
+    ohr: { dick: .24, neig: 14, aus: 27, dreh: 42, spitz: .55, fein: .5, ...F.ohr, ort: k3(...F.ohr.ort) },
     auge: { ort: k3(...F.auge), r: F.ar * 1.24, tief: .76, lid: .03, schraeg: .13, weite: 1.12, braue: .35, lidrand: .05, ho: winter ? [62, 52, 44] : [78, 52, 36], hu: winter ? [80, 70, 60] : [104, 74, 52], iris: [54, 32, 19], pupille: .47, ring: [14, 10, 8], um: winter ? [46, 38, 32] : [54, 39, 29], richt: [.42, -.02, .90] },
     vorn: { g: F.vorn, r: F.vr, flach: .62, weich: 1.7, fuss: "huf", lang: 1.5, breit: .47, afterweit: vc + .06 },
     hinten: { g: F.hinten, r: F.hr, flach: .60, weich: 2, fuss: "huf", lang: 1.5, breit: .47, afterweit: vc + .06 },
@@ -67,7 +67,7 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
       const Y0 = F.rumpf[4][1] - 28.3, fleck = (cx, cy, rx, ry, w) => { const c = Math.cos(w), q = Math.sin(w), X = x - cx, Y = y - cy - Y0; return auf(1, .1, hypot((X * c + Y * q) / rx, (Y * c - X * q) / ry)) * auf(.5, 1.6, s); }, rumpf = 1 - g.kopf;
       const ton = (r(1.7) - .5) * .12 + (r(3.1) - .5) * .09 + f2 * .12 + rumpf * (.16 * fleck(4.4, 23, 2.4, 4.4, .25) - .17 * fleck(.6, 21.6, 1.7, 5, .2) + .10 * fleck(-4.5, 24.4, 4.2, 3, 0) - .15 * fleck(-9.3, 21.4, 2.1, 4, -.35) + .16 * fleck(-14, 23.4, 3, 4, -.3) - .12 * fleck(-1, 18.2, 8, 1.6, 0));
       if (g.hals > 0) { const h = g.hals, vor = auf(.25, .9, n[0]) * auf(.2, -.3, n[1]); a = M(a, C.hals[0], h * .7); b = M(b, C.hals[1], h * .7); a = M(a, C.bauch[0], h * vor * .22); b = M(b, C.bauch[1], h * vor * .22);
-        if (winter) { /* heller Kehlfleck */ const q = auf(1.1, .5, hypot((y - 31.6) / 1.9, s / 1.5) + f * .4) * auf(.1, .5, n[0]) * h; a = M(a, [150, 141, 128], q * .7); b = M(b, [186, 178, 164], q * .7); } }
+        if (winter) { /* heller Kehlfleck */ const q = auf(1.1, .5, hypot((y - 33) / 1.9, s / 1.5) + f * .4) * auf(.1, .5, n[0]) * h; a = M(a, [150, 141, 128], q * .7); b = M(b, [186, 178, 164], q * .7); } }
       if (kitz) { /* kleine runde Tupfen in drei Reihen längs des Rückens */
         const bo = F.rumpf.reduce((q, R, i) => i && x > F.rumpf[i - 1][0] && x <= R[0] ? mi(F.rumpf[i - 1][1], R[1], (x - F.rumpf[i - 1][0]) / (R[0] - F.rumpf[i - 1][0])) : q, 28); let t = 0;
         [.75, 2.7, 4.7].forEach((tief, i) => { const sch = 2.5, m = Math.round((x + i * 1.0) / sch), v = Math.sin(m * 12.9 + i * 78.2) * 43758.5, h = v - Math.floor(v), cx = m * sch - i * 1.0 + (h - .5) * .9, cy = bo - tief + (h * 7 % 1 - .5) * .8; t = max(t, auf(.56, .34, hypot(x - cx, y - cy))); });
@@ -88,7 +88,7 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
         /* schmales dunkles Band hinter dem Nasenspiegel, weiße Oberlippe seitlich, weißes Kinn */
         const nb = kitz ? .8 : 1, band = auf(1.35 * nb, .85 * nb, kn + f * .15) * auf(my(x) + .25, my(x) + .7, y); c = M(c, [40, 33, 30], band * .9); h1 = M(h1, [56, 47, 42], band * .9);
         const lippe = auf(my(x) + 1.0, my(x) + .35, y) * auf(mx - .2, mx + .6, x) * auf(.1, .5, s) * (1 - band); c = M(c, [196, 184, 168], lippe * .5); h1 = M(h1, [228, 219, 204], lippe * .5);
-        const kinn = auf(my(x) + .1, my(x) - .1, y) * auf(mx + .1, mx + 1.1, x) * auf(kitz ? .7 : .85, .3, s) * (.38 + .42 * auf(-.2, -.8, n[1])); c = M(c, [218, 210, 196], kinn); h1 = M(h1, [246, 240, 228], kinn);
+        const kinn = auf(my(x) + .1, my(x) - .1, y) * auf(mx + .1, mx + 1.1, x) * auf(kitz ? .7 : .85, .3, s) * (.72 + .28 * auf(-.2, -.8, n[1])); c = M(c, [218, 210, 196], kinn); h1 = M(h1, [246, 240, 228], kinn);
         const t = 1 + ((r(1.7) - .5) * .10 + (r(3.1) - .5) * .10) * (1 - kinn); a = M(a, c.map(v => v * t), g.kopf); b = M(b, h1.map(v => v * t), g.kopf); l = mi(l, .40 + .08 * auf(3, 8, kn), g.kopf); dd = mi(dd, .42, g.kopf);
       }
       return { a, b, l, d: dd, dunkel, steif };
@@ -97,6 +97,6 @@ module.exports = ({ name, w = false, winter = false, kitz = false }) => {
     wesen: { bauch: kitz ? 6.3 : 7.2 },
   });
   /* Äsen: Hals senkt sich, der Bug bleibt hoch, die Vorderläufe fast gestreckt. Halswinkel so suchen, dass die Nase den Boden erreicht */
-  const f = kitz ? { y: -2.2, nick: -.13, lende: -.06, brust: -.55, kn: -.95 } : { y: -1.5, nick: -.08, lende: -.05, brust: -.46, kn: -1.0 }, G = S3.geruest(B.gelenke), nase = hals => { const h = S3.haltung(); h.y = f.y; h.nick = f.nick; h.brust[0] = f.brust; h.hals[0] = hals; h.kn = f.kn; h.pfoten.forEach((q, i) => { [q.x, , q.z] = G.stand(i); }); return G.punkt(G.rechne(h), "kopf", [N[0], N[1], 0])[1]; };
-  let u = -2.2, o = 0; for (let i = 0; i < 26; i++) { const q = (u + o) / 2; if (nase(q) < 1) u = q; else o = q; } B.wesen.formen = { wach: { hals: .06, brust: .03 }, tief: { ...f, hals: o } }; if (process.env.GROB) console.log("Hals", o, nase(o)); return B;
+  const f = kitz ? { y: -2.6, nick: -.17, lende: -.04, brust: -.30, kn: -.85 } : { y: -.4, nick: -.03, lende: -.05, brust: -.50, kn: -1.0 }, G = S3.geruest(B.gelenke), nase = hals => { const h = S3.haltung(); h.y = f.y; h.nick = f.nick; h.brust[0] = f.brust; h.hals[0] = hals; h.kn = f.kn; h.pfoten.forEach((q, i) => { [q.x, , q.z] = G.stand(i); }); return G.punkt(G.rechne(h), "kopf", [N[0], N[1], 0])[1]; };
+  let u = -2.2, o = 0; for (let i = 0; i < 26; i++) { const q = (u + o) / 2; if (nase(q) < 1) u = q; else o = q; } B.wesen.formen = { liegen: { fuss: [6, 1.2], lauf: [{ n: -1.571, k: 1.15, kipp: 0, pol: [-.2, .35, .8] }, { n: 0, k: 0, kipp: 1.276, pol: [.3, .5, .8] }] }, wach: { hals: .0, brust: .02 }, tief: { ...f, hals: o } }; if (process.env.GROB) console.log("Hals", o, nase(o)); return B;
 };
