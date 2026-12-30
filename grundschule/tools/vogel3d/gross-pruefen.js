@@ -1,6 +1,6 @@
 /* Prüfbild großer Vögel: node gross-pruefen.js <id> [kleid] [--ziel bild.png] [--foto ordner] [--nah] [--ohne-backen]
    Tafel: Seite, schräg, vorn, hinten, oben, Kopf, dazu die Haltungen aus art.posen und der Flug.
-   node gross-pruefen.js --viele bild.png <id[:kleid]> ...   mehrere Arten nebeneinander, --pose name zeigt sie alle in dieser Haltung
+   node gross-pruefen.js --viele bild.png <id[:kleid]> ...   mehrere Arten nebeneinander, --pose name zeigt sie alle in dieser Haltung, --pose flug --seite genau von der Seite
    Fotos nie ins Repo legen. Falls „playwright“ fehlt: NODE_PATH=$(npm root -g) davorsetzen. */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path"), { chromium } = require("playwright"), { backe } = require("./gross.js");
@@ -21,7 +21,7 @@ cv.width=b;cv.height=t;gl.viewport(0,0,b,t);gl.clearColor(...gr,1);gl.clear(gl.C
 const was0=a=>Math.max(3.2,a.kopfmass||0);
 const lade=async id=>{const cv=document.createElement('canvas');cv.width=cv.height=8;const gl=cv.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true,alpha:false}),B=Z.bild(gl,await(await fetch('/daten/'+id+'.bin')).arrayBuffer(),bild);B.gl0=gl;const a=B.art,K=a.KOPF||a.HALS[a.HALS.length-1],P=a.SPITZE||K;a.kopfmass=Math.hypot(P[0]-K[0],P[1]-K[1])*1.35+1.2;B.kopfOrt=[K[0]*.6+P[0]*.4,K[1]*.6+P[1]*.4,0];return[B,cv,gl];};
 const alle=${JSON.stringify(namen)};
-if(${!!viele}){let n=0;for(const id of alle){try{const[B,cv,gl]=await lade(id),p=${JSON.stringify(pose)},x=n%${S}*330,y=Math.floor(n/${S})*300;feld(B,cv,x,y,330,300,p==='flug'?35:${winkel},p==='flug'?-14:7,p==='flug'?FL:p&&B.art.posen[p]?{posen:{[p]:1},land:p==='land'}:{},'',id);aus.push(id+' '+B.art.nF+' '+gl.getError());gl.getExtension('WEBGL_lose_context').loseContext();}catch(f){aus.push(id+' FEHLER '+f.message);}n++;}return aus.join('\\n');}
+if(${!!viele}){let n=0;for(const id of alle){try{const[B,cv,gl]=await lade(id),p=${JSON.stringify(pose)},x=n%${S}*330,y=Math.floor(n/${S})*300;feld(B,cv,x,y,330,300,p==='flug'?${process.argv.includes("--seite") ? 0 : 35}:${winkel},p==='flug'?${process.argv.includes("--seite") ? 0 : -14}:7,p==='flug'?FL:p&&B.art.posen[p]?{posen:{[p]:1},land:p==='land'}:{},'',id);aus.push(id+' '+B.art.nF+' '+gl.getError());gl.getExtension('WEBGL_lose_context').loseContext();}catch(f){aus.push(id+' FEHLER '+f.message);}n++;}return aus.join('\\n');}
 const[B,cv,gl]=await lade(alle[0]),a=B.art;const F=(...k)=>feld(B,cv,...k);
 if(${!!tat}){const L=Z.leben(5,{art:a,still:true,wasser:${!land}}),n=12,D=${dauer};L.tu(${JSON.stringify(tat)});let h;for(let i=0;i<n;i++){for(let t=0;t<D/n;t+=1/60)h=L.weiter(1/60);const m={...h,x:0,z:0,dreh:0};const dr=Z.q.a(0,1,0,-h.dreh);m.y=h.flug?0:h.y;m.fuss=h.fuss.map(f=>{const o=Z.q.dreh(dr,[f[0]-h.x,0,f[2]-h.z]);return[o[0],f[1]-(h.flug?h.y:0),o[2],f[3]-h.dreh,f[4],f[5]];});F(i%4*450,Math.floor(i/4)*430,450,430,h.flug>.5?35:20,h.flug>.5?-12:8,{...m,posen:m.posen},'',(i+1)*D/n+' s '+L.tat);}}
 else if(${nah}){[[0,5],[30,5],[60,8],[90,5],[45,35],[150,15],[90,60],[-30,5]].forEach(([w,e],i)=>F(i%4*450,Math.floor(i/4)*645,450,645,w,e,{},'kopf',''));}
