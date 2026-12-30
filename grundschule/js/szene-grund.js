@@ -33,7 +33,7 @@ function sonne(d) {
 const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
 
 /* Landschaften. Neue Landschaft: hier eintragen, dann erscheint sie in den Einstellungen und wird mit ausgelost. da: Datei geladen? */
-const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }];
+const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }, { id: "schilf", n: "Schilf", da: () => vorab || !!window.SzSchilf }];
 /* Ohne feste Wahl lost das Datum die Landschaft aus: neu laden ändert nichts, dieselbe darf auch mehrere Tage bleiben */
 const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.imul(Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), 0x9E3779B1); h = Math.imul(h ^ h >>> 15, 0x85EBCA6B); h = Math.imul(h ^ h >>> 13, 0xC2B2AE35); return L[((h ^ h >>> 16) >>> 0) % L.length].id; };
 
@@ -78,8 +78,8 @@ function stell(d, ein, feste = []) {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald";   // meer: szene-kueste.js, wald: szene-wald.js
-  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald", schilf = ort === "schilf";   // meer: szene-kueste.js, wald: szene-wald.js, schilf: szene-schilf.js
+  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, schilf, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : schilf ? 62 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : schilf ? .757 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02;
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
@@ -95,7 +95,7 @@ function lage() {
   st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
   st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
-  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st);
+  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st); if (st.schilf) schilf.lage(st);
   /* Feldweg: von der Kirchentür in einem Bogen bis zum unteren Bildrand, nach vorn breiter */
   if (st.wiese) { const x0 = st.haus() * B, y0 = wl + 3 - HUEGEL[3](x0, S, B), q = Math.min(B * (handy ? .30 : .27), (H - y0) * 2); st.weg = y => { const t = klemm((y - y0) / (H - y0)), u = t ** .8; return { x: x0 - q * (weich(.04, .95, u) - .08 * Math.sin(u * Math.PI * 2) * u), b: S * (5 + (handy ? 50 : 74) * t ** 1.2), t }; }; st.weg.von = y0; }
 }
@@ -109,7 +109,7 @@ const gdunkel = () => lum(st.grund) < .3;
 /* Landschaft nach unten in die Fläche auslaufen lassen */
 function auslauf() {
   const a = $(".sz-aus", el); if (!st.held) { a.style.background = ""; return; }
-  const von = st.jahr ? st.held + (st.meer ? 24 : 14) : hoch * .5; a.style.background = `linear-gradient(${Array.from({ length: 9 }, (_, i) => `${css(st.grund, +weich(0, 1, i / 8).toFixed(3))} ${Math.round(von + (hoch - 6 - von) * i / 8)}px`).join(",")})`;
+  const von = st.jahr ? st.held + (st.meer ? 24 : st.schilf ? 46 : 14) : hoch * .5; a.style.background = `linear-gradient(${Array.from({ length: 9 }, (_, i) => `${css(st.grund, +weich(0, 1, i / 8).toFixed(3))} ${Math.round(von + (hoch - 6 - von) * i / 8)}px`).join(",")})`;
 }
 /* Oberer Rand am Handy: Statusleiste und Kopfzeile in der Farbe, die gerade darunter liegt, ohne Kante */
 let kopfFarbe = "";
@@ -253,6 +253,30 @@ const ferne = (x, S, B) => S * (20 + 46 * Math.abs(x / B - .5) + 30 * fbm(x / S 
 return { lage, meter, ferne, offen, LUECKE };
 })();
 
+/* ---------- Schilf: stiller Flachsee aus Kajakhöhe (gezeichnet wird in szene-schilf.js) ----------
+   Echte Perspektive: Auge H Meter über dem Wasser, Horizont bei st.wl. x quer und z in die Tiefe in Metern, y Höhe über dem Wasser */
+const schilf = (() => {
+const P = {};
+const ort = (x, z, y = 0) => ({ x: P.xc + x / z * P.f, y: P.wl + (P.h - y) * P.f / z, m: P.f / z });
+/* Bildpunkt auf dem Wasser → Meter */
+const boden = (x, y) => { const z = P.h * P.f / Math.max(.5, y - P.wl); return { x: (x - P.xc) * z / P.f, z }; };
+const meter = (st, y) => Math.max(0, y - st.wl) / P.h;
+/* Inseln: von, bis (Anteil der Breite), t = Vorderkante (0 Horizont, 1 unterer Rand), tief = Ausdehnung nach hinten (Anteil der Entfernung), h = Höhe in Metern, n = Dichte */
+const INSELN = {
+  breit: [{ id: "vornL", von: -.06, bis: .125, t: .86, tief: .55, h: 2.75 }, { id: "vornR", von: .905, bis: 1.06, t: .80, tief: .6, h: 2.65 }, { id: "linksM", von: .06, bis: .285, t: .37, tief: .55, h: 2.6 }, { id: "rechtsM", von: .735, bis: .97, t: .385, tief: .5, h: 2.55 },
+    { id: "mitteL", von: .335, bis: .455, t: .185, tief: .5, h: 2.4 }, { id: "mitteR", von: .565, bis: .69, t: .215, tief: .4, h: 2.45 }],
+  schmal: [{ id: "vornL", von: -.10, bis: .125, t: .55, tief: .5, h: 2.35 }, { id: "vornR", von: .90, bis: 1.10, t: .53, tief: .5, h: 2.35 }, { id: "linksM", von: .02, bis: .29, t: .29, tief: .5, h: 2.5 }, { id: "rechtsM", von: .69, bis: .99, t: .30, tief: .5, h: 2.5 }, { id: "mitteL", von: .385, bis: .50, t: .155, tief: .4, h: 2.3 }],
+};
+function lage(st) {
+  const { wl, breit: B, hoch, held } = st, D = hoch - wl, h = 1.25; Object.assign(P, { wl, h, f: B * (held ? 1.6 : B < 1000 ? 1.25 : .9), xc: B / 2, D });
+  const tief = !held && (hoch > B || B < 1300),   /* dort reichen die Kacheln bis an den Rand, das Schilf vorn bleibt darunter */
+     L = INSELN[held ? "schmal" : "breit"].map(i => ({ ...i, t: tief && /vorn/.test(i.id) ? i.t * .74 : i.t }));
+  st.sitze = []; st.boden = () => hoch + 40; st.ufer = () => hoch + 40; const o = i => L.find(l => l.id === i);
+  st.schilfland = { inseln: L, ort, boden, /* Platz der Rohrdommel: niedergetretenes Altschilf vor der rechten Insel */ horst: { u: held ? .765 : .80, t: o("rechtsM").t * 1.12 } };
+}
+return { P, ort, boden, meter, lage, hoehe: 2.6 };
+})();
+
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
 const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
 function ton() {
@@ -388,6 +412,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, schilf, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();
