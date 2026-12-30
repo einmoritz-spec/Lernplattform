@@ -82,7 +82,7 @@ const held = () => breit <= 560 ? Math.round(klemm(!ohneWidgets() || kurz() ? si
 /* Rechnet Licht und Lage für die Zeit d aus und stellt Himmel, ruhige Fläche und Schriftfarben hin. ein: Einstellungen (Szene.E), feste: heutige Feste */
 function stell(d, ein, feste = []) {
   E = ein; baue(); if (!el.isConnected) document.body.prepend(el); const jahr = E.jahr ? JAHR[d.getMonth()] : null;
-  kerzen = feste.includes("advent") || feste.includes("weihnachten") ? 34 : 0; [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
+  kerzen = feste.includes("advent") || feste.includes("weihnachten") ? 40 : 0; [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
   dunkel = document.documentElement.classList.contains("gs-dunkel");
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
