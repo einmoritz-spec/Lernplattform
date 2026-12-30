@@ -13,7 +13,7 @@ const BLATT = /*BLATT*/{"fruehling":{"g":[2000,2444],"f":{"buche1":[2,2,584,1089
 const geholt = new Map(); let blatt = null;
 function bilder(st, dpr, dann) {
   const j = st.jahr, B = BLATT[j], klein = st.breit * dpr < 1300, n = j + (klein ? "-k" : ""), da = geholt.get(n); if (!B) return true; if (da) { blatt = da.img ? da : null; return da.fertig; }
-  const img = new Image(), e = { img: null, fertig: false, q: klein ? .5 : 1, f: B.f }; geholt.set(n, e); const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(n), 60000); dann(); }; img.src = `${BILDORT}bilder/wald/${n}.webp?${B.s}`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return false;
+  geholt.set(n, Object.assign(SzGrund.hole(`${BILDORT}bilder/wald/${n}.webp?${B.s}`, dann), { q: klein ? .5 : 1, f: B.f })); return false;
 }
 /* Baum mit Fuß bei x, y und h Bildpunkten Höhe. Fehlt das Bild, steht dort eine gezeichnete Fichte */
 function baum(c, b, w) {
@@ -162,5 +162,5 @@ function bild(c, t, st, B) {
 const weg = () => { strahl = nebel = null; };
 /* Höhe eines Dings in Metern über seinem Fuß, so wie es auf dem Blatt steht */
 const anker = id => { const f = blatt?.f[id]; return f && f[5] / f[6]; };
-return { NAH, anker, baum, bilder, ebenen, wasser, merken, fertig, bild, weg };
+return { NAH, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
 })();

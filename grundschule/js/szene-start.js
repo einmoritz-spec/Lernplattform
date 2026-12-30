@@ -17,7 +17,7 @@ window.SzeneStart = (() => {
   laden();
 
   /* Name des Festes neben der Kalenderwoche */
-  function festName() { const n = E.feste ? SzFeste.name(Szene.jetzt()) : ""; $$(".st-fest").forEach(e => { const t = n ? " · " + n : ""; if (e.textContent !== t) e.textContent = t; }); }
+  function festName() { const n = E.feste ? SzFeste.name(Szene.jetzt()) : ""; $$(".st-fest").forEach(e => { const t = n || ""; if (e.textContent !== t) e.textContent = t; }); }
 
   /* Sommerferien des eigenen Bundeslandes */
   const land = () => { const plan = lies("gsp.jahresplaene")?.einst?.land; return plan || { he: "HE", th: "TH", lsa: "ST" }[lies("gsp.land")] || Schuljahr.land(); };
