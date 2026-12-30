@@ -46,6 +46,21 @@
   }
   addEventListener('hashchange', () => { const n = sperre(); if (n && n !== fach && !einzeltool()) location.replace('../' + n + '/'); });
   if (!einzeltool()) try { localStorage.setItem('lernplattform:fach', fach); } catch { /* privat */ }
+  // Als App installieren: Im HTML stehen Manifest, Symbol und Name der ganzen Lernplattform. Ist das Gerät nur für ein Fach frei
+  // oder kennt es nur ein geteiltes Einzelwerkzeug, gelten die des Fachs (data-nur-fach).
+  const eigenesGeraet = () => { try { return !!localStorage.getItem('lernplattform:fach'); } catch { return false; } };
+  const appAngaben = () => {
+    const nurFach = !!sperre() || (einzeltool() && !eigenesGeraet());
+    document.head.querySelectorAll('[data-nur-fach]').forEach((el) => {
+      const feld = el.tagName === 'META' ? 'content' : 'href';
+      el.dataset.ganz ??= el.getAttribute(feld);
+      const wert = nurFach ? el.dataset.nurFach : el.dataset.ganz;
+      if (el.getAttribute(feld) !== wert) el.setAttribute(feld, wert);
+    });
+  };
+  appAngaben();
+  addEventListener('lernplattform-sperre', appAngaben);
+  addEventListener('storage', (e) => { if (e.key === SPERRE) appAngaben(); });
   // Adresse dieses Fachs für geteilte Links: online die eigene, in der Windows-App (app://) und aus Dateien die Website –
   // sonst zeigen Link und QR-Code auf eine Adresse, die nur auf diesem Rechner geht.
   const PAGES = 'https://einmoritz-spec.github.io/Lernplattform/';

@@ -340,7 +340,7 @@ async def t_installierbar(b):
     d = await s.js("() => fetch('../manifest.webmanifest').then(r => r.json())")
     pruefe("Manifest Lernplattform: PNG und maskable", d.get("name") == "Lernplattform" and any(i.get("purpose") == "maskable" for i in d["icons"]))
     await s.ctx.close()
-    for fach, name in [("englisch/", "Englisch"), ("mathe/", "Mathe"), ("grundschule/", "Grundschule")]:
+    for fach, name in [("englisch/?nur=englisch", "Englisch"), ("mathe/?nur=mathe", "Mathe"), ("grundschule/?nur=grundschule", "Grundschule"), ("mathe/", "Lernplattform")]:
         s = await neue_seite(b, "handy"); await s.p.goto(f"http://127.0.0.1:{PORT}/{fach}"); await s.p.wait_for_timeout(1500)
         m = await s.cdp.send("Page.getAppManifest")
         d = json.loads(m.get("data") or "{}")
