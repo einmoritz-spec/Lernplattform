@@ -15,6 +15,7 @@ HANDY=[
 # RAND: Bäume hinter der Kante etwas heranholen, sonst verdeckt sie der Hang
 BREIT=[(i,x*.89,y*.89,m,u) if y>=36 else (i,x,y,m,u) for i,x,y,m,u in BREIT]
 HANDY=[(i,x*.88,y*.88,m,u) if y>=14 else (i,x,y,m,u) for i,x,y,m,u in HANDY]
+# --
 q=open('/tmp/alpen/matte.py').read()
 def plan(art):
     kopf=q[:q.index('sz=bpy.context.scene')].replace('import bpy,bmesh,','import ');kopf='\n'.join(z for z in kopf.split('\n') if 'mathutils' not in z);sys.argv=['matte.py',art,'gruen','/tmp','1','plan'];g={};exec(kopf,g)

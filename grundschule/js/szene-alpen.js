@@ -19,11 +19,9 @@ function hole(n, dann) {
 }
 const namen = st => { const k = st.held ? "-k" : "", { a, b } = lage(st); return [`berge-${st.jahr}${k}`, `ao${k}`, `dunst${k}`, `licht-${a}${k}`, `licht-${b}${k}`]; };
 const mattenNamen = st => { const w = st.jahr === "winter" ? "-w" : "", k = st.matte.hk ? "-k" : "", { a, b } = lage(st); return [`matte-${st.jahr}${k}`, `matte-ao${w}${k}`, `matte-licht-${a}${w}${k}`, `matte-licht-${b}${w}${k}`, `matte-fels${w}${k}`]; };
-/* Bäume: vorgebackene Bilder (js/szene-alpen-baeume.js), am Handy halb so groß */
-function baumBlatt(st) { const eigen = window.SzAlpenBaeume?.BLATT[st.jahr], B = eigen || SzWald?.BLATT[st.jahr], k = st.held ? "-k" : ""; return B ? [`/${eigen ? "alpen" : "wald"}/${st.jahr}${k}.webp?${B.s}`, B.f, k ? .5 : 1, !eigen] : []; }
 let bestellt = 0;
 /* true, wenn alle Bilder da sind (oder nicht kommen) */
-function bilder(st, dpr, dann) { const L = [...namen(st), ...mattenNamen(st), ...baumBlatt(st).slice(0, 1)], nr = ++bestellt, e = L.map(n => hole(n, () => { if (nr === bestellt && L.every(n => geholt.get(n)?.fertig)) dann(); })); return e.every(x => x.fertig); }
+function bilder(st, dpr, dann) { const L = [...namen(st), ...mattenNamen(st)], nr = ++bestellt, e = L.map(n => hole(n, () => { if (nr === bestellt && L.every(n => geholt.get(n)?.fertig)) dann(); })); return e.every(x => x.fertig); }
 
 /* ---------- Berge im Licht der Uhrzeit ---------- */
 const LIN = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 2.2), QUAD = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 2), HIMMEL = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 1.35);
@@ -62,17 +60,8 @@ function* berge(c, st, dpr) {
 }
 
 /* ---------- Matte davor: ein räumliches Modell (tools/alpen/matte.py), genauso ins Licht der Uhrzeit gesetzt ----------
-   Bergsee: im Bild ausgespart, darunter liegt die Spiegelung. Bäume stehen auf dem Gelände des Modells (MATTE.baum), hinten welche hinter der Kante */
-const MATTE = SzGrund.alpen.MATTE, BAUMBILD = { zirbe1: "kiefer", zirbe2: "kiefer", zirbe3: "fichte2", laerche1: "fichte2", laerche2: "fichte1", laerche3: "fichte3", wetterbaum: "kiefer" };
-function* ebenen(st, neu) {
-  const M = st.matte, hinten = [], vorn = []; for (const [id, x, y, m, um, hinter] of M.baum) (hinter ? hinten : vorn).push({ id, x: M.x0 + x * M.k, y: M.y0 + y * M.k, h: m * M.k, um: !!um });
-  const L = []; for (const G of [hinten, vorn]) { const da = G.filter(b => b.x > -b.h && b.x < st.breit + b.h); const oben = Math.max(0, Math.floor(Math.min(st.hoch - 20, ...da.map(b => b.y - b.h * 1.06)))), un = Math.ceil(Math.max(oben + 10, ...da.map(b => b.y + 8 * st.s))), [c, x] = neu(un - oben), w = wuerfel(37); x.translate(0, -oben); for (const b of da) { baum(x, b, w, st); yield; } L.push({ c, y: oben, h: un - oben, dunst: G === hinten ? [.10, .16] : [.03, .04], tiefe: G === hinten ? .7 : .9, grund: true, baeume: da }); }
-  return L;
-}
-function baum(c, b, w, st) {
-  const [n, F, q, ersatz] = baumBlatt(st), img = geholt.get(n)?.img, f = img && (F[b.id] || F[ersatz ? BAUMBILD[b.id] : ""]); if (!f) return;
-  const k = b.h / f[5]; c.save(); c.translate(b.x, b.y); c.scale(b.um ? -k : k, k); c.imageSmoothingQuality = "high"; c.drawImage(img, f[0] * q, f[1] * q, f[2] * q, f[3] * q, -f[4], -f[5], f[2], f[3]); c.restore();
-}
+   Bergsee: im Bild ausgespart, darunter liegt die Spiegelung. Bäume, Latschen und Felsen gehören zum Modell, deshalb stimmen Verdeckung, Schatten und Licht. Ihre Maße (SzGrund.alpen, MATTE) brauchen nur die Tiere */
+const ebenen = function* () { return []; };
 let matte0 = null, matteKey = "";
 /* Matte im Licht: eine Leinwand in der Größe des sichtbaren Ausschnitts, dazu die Felsen allein */
 function* matteRechnen(st, dpr) {
@@ -95,16 +84,13 @@ function see(c, st, m, himmel) {
   /* fernes Ufer spiegelt sich dunkel im Wasser */
   const L = st.ton.L, G = c.createLinearGradient(0, o, 0, Y + ry), U = mix([74, 92, 58], [40, 60, 50], .3).map((v, i) => v * L[i]), W = [26, 74, 80].map((v, i) => v * (.2 + .8 * L[i])); G.addColorStop(0, css(U, .85)); G.addColorStop(.28, css(U, .55)); G.addColorStop(.42, css(W, .20)); G.addColorStop(1, css(W, .55)); c.fillStyle = G; c.fillRect(x0, o, b, ry * 2); c.restore();
 }
-function* matte(c, st, dpr, male, himmel, L) {
-  const [hinten, vorn] = L; male(hinten); yield; const m = yield* matteRechnen(st, dpr), M = st.matte; st.schichten = [];
+function* matte(c, st, dpr, himmel) {
+  const m = yield* matteRechnen(st, dpr), M = st.matte; st.schichten = [];
   if (m) {
     if (st.jahr !== "winter") see(c, st, m, himmel); yield; c.imageSmoothingQuality = "high"; c.drawImage(m.c, m.x, m.y, m.b, m.h); yield;
-    /* Schatten am Fuß der Bäume, weg von der Sonne */
-    const { g } = st; for (const b of vorn.baeume) { const r = b.h * .3, d = st.g.sonne ? klemm((b.x - g.x) / st.breit * 1.4, -1, 1) : 0, a = .34 * (.4 + .6 * Math.max(...st.h.licht)); c.save(); c.translate(b.x + d * r, b.y); c.scale(1, .16); const G = c.createRadialGradient(0, 0, 0, 0, 0, r * 1.5); G.addColorStop(0, `rgba(16,26,22,${a})`); G.addColorStop(1, "rgba(16,26,22,0)"); c.fillStyle = G; c.fillRect(-r * 2, -r * 2, r * 4, r * 4); c.restore(); }
-    /* Felsen, hinter denen Tiere verschwinden: nach Entfernung in Gruppen */
-    if (m.fels) { const F = M.fels.filter(f => (f[3] - f[2]) * M.k > 16).sort((p, q) => p[3] - q[3]), n = Math.min(5, F.length); for (let i = 0; i < n; i++) { const G = F.slice(Math.floor(i * F.length / n), Math.floor((i + 1) * F.length / n)), o = Math.min(...G.map(f => f[2])) - 2, u = Math.max(...G.map(f => f[3])) + 3, k = m.c.width / m.b, z = leinwand(Math.round(st.breit * k), Math.ceil((u - o) * M.k * k)), x = z.getContext("2d"); x.setTransform(k, 0, 0, k, 0, -(M.y0 + o * M.k) * k); x.beginPath(); for (const f of G) x.rect(M.x0 + (f[0] - 2) * M.k, M.y0 + (f[2] - 2) * M.k, (f[1] - f[0] + 4) * M.k, (f[3] - f[2] + 5) * M.k); x.clip(); x.drawImage(m.fels, m.x, m.y, m.b, m.h); st.schichten.push({ c: z, y: M.y0 + o * M.k, h: (u - o) * M.k, fuss: M.y0 + G.reduce((s, f) => s + f[3], 0) / G.length * M.k }); yield; } }
+    /* Felsen und Bäume, hinter denen Tiere verschwinden: nach Entfernung in Gruppen */
+    if (m.fels) { const F = [...M.fels, ...M.baum.filter(b => b[4] > M.F / (M.hk ? 11.5 : 33)).map(([, x, y, h]) => [x - h * .32, x + h * .32, y - h * 1.03, y])].filter(f => (f[3] - f[2]) * M.k > 16).sort((p, q) => p[3] - q[3]), n = Math.min(6, F.length); for (let i = 0; i < n; i++) { const G = F.slice(Math.floor(i * F.length / n), Math.floor((i + 1) * F.length / n)), o = Math.min(...G.map(f => f[2])) - 2, u = Math.max(...G.map(f => f[3])) + 3, k = m.c.width / m.b, z = leinwand(Math.round(st.breit * k), Math.ceil((u - o) * M.k * k)), x = z.getContext("2d"); x.setTransform(k, 0, 0, k, 0, -(M.y0 + o * M.k) * k); x.beginPath(); for (const f of G) x.rect(M.x0 + (f[0] - 2) * M.k, M.y0 + (f[2] - 2) * M.k, (f[1] - f[0] + 4) * M.k, (f[3] - f[2] + 5) * M.k); x.clip(); x.drawImage(m.fels, m.x, m.y, m.b, m.h); st.schichten.push({ c: z, y: M.y0 + o * M.k, h: (u - o) * M.k, fuss: M.y0 + G.reduce((s, f) => s + f[3], 0) / G.length * M.k }); yield; } }
   }
-  male(vorn); yield;
   /* unterster Streifen: dahinter verschwinden Tiere ganz vorn */
   const o = Math.floor(Math.min(...Array.from({ length: 30 }, (_, i) => st.boden(i / 29 * st.breit)))) - 4, h = st.hoch - o, v = leinwand(Math.round(st.breit * dpr), Math.round(h * dpr)), x = v.getContext("2d"); x.setTransform(dpr, 0, 0, dpr, 0, -o * dpr); x.beginPath(); x.moveTo(-5, st.hoch); for (let i = -5; i <= st.breit + 6; i += 3) x.lineTo(i, st.boden(i) - (rausch(i / 2.3, 5) * 5 * st.s)); x.lineTo(st.breit + 6, st.hoch); x.closePath(); x.clip(); if (m) x.drawImage(m.c, m.x, m.y, m.b, m.h); M.vorn = v; M.vornH = h;
 }

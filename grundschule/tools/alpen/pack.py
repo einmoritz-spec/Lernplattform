@@ -22,5 +22,5 @@ for art,k in (('breit',''),('handy','-k')):
         for i in range(5):
             L=lies(f'{d}/licht-{i}.exr');a=L[...,3];l=rand(L[...,:1]/a.clip(.02)[...,None]/alb,a);speichern(f'matte-licht-{i}{w}{k}',np.repeat(l.clip(0,1)**.5,3,2),qu-14)
         M=lies(f'{d}/maske.exr')[...,3];speichern(f'matte-fels{w}{k}',np.repeat(M[...,None],3,2),50)
-        if not w: P[art]=json.load(open(f'{d}/plan.json'));P[art]['baum']=json.load(open(f'/tmp/alpen/baum-{art}.json'))
+        if not w: P[art]=json.load(open(f'{d}/plan.json'))
 json.dump(P,open(f'{Z}/matte.json','w'),separators=(',',':'))
