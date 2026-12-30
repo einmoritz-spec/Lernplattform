@@ -115,7 +115,7 @@ const FS_TELLER = GEMEINSAM + `in vec3 vf; in vec2 vq; in float va; uniform int 
 const VS_WASSER = `#version 300 es
 in vec2 p; void main(){ gl_Position=vec4(p,0.,1.); }`;
 const FS_WASSER = GEMEINSAM + PROJ + `
-uniform sampler2D bild,halme; uniform vec3 tief,flach; uniform vec4 ring[6]; uniform float eis,glanz,nacht,hoheb; out vec4 o;
+uniform sampler2D bild,halme; uniform vec3 tief,flach; uniform vec4 ring[8]; uniform vec4 schw[6]; uniform float eis,glanz,nacht,hoheb; out vec4 o;
 void main(){
   vec2 s=vec2(gl_FragCoord.x,R.w-gl_FragCoord.y)/q; float t=s.y-K.y; if(t<0.){ /* über dem Horizont nur Nebel */ float ho=-t/K.w; float d=nebel*.80*exp(-ho*46.)*(.62+.6*fb(vec2(s.x/K.w*5.+T*.015,ho*20.-T*.01))); d=clamp(d,0.,.72); float na=exp(-pow((s.x-G.x)/(R.x*.34),2.)); o=vec4(mix(hor,sch,schein*.35*na)*d,d); return; }
   t=max(t,.4); float z=K.z*K.w/t, x=(s.x-K.x)*z/K.w, fz=z/t/q, fx=z/K.w/q; float bw=boe(vec2(x,z));
@@ -124,7 +124,9 @@ void main(){
   vec2 a1=vec2(x*2.1-T*.42,z*1.15+T*.16), a2=vec2(x*5.3-T*.9,z*2.7-T*.35), a3=vec2(x*.62-T*.10,z*.33+T*.06);
   float w1=smoothstep(.9,.15,fz*1.15), w2=smoothstep(.9,.15,fz*2.7), w3=smoothstep(1.2,.2,fz*.33);
   float hh=(n2(a1)-.5)*w1+.45*(n2(a2)-.5)*w2+.5*(n2(a3)-.5)*w3, qu=(n2(a1+31.)-.5)*w1+.45*(n2(a2+17.)-.5)*w2;
-  float ri=0.; for(int i=0;i<6;i++){ if(ring[i].w<=0.) continue; float r=length(vec2(x-ring[i].x,z-ring[i].y)), al=ring[i].z, v=.42*al, d=r-v; ri+=ring[i].w*sin(d*26.)*exp(-d*d*(9./(1.+al*.7)))*exp(-al*.55)*smoothstep(0.,.25,al)*step(r,v+.6); }
+  float ri=0.; for(int i=0;i<8;i++){ if(ring[i].w<=0.) continue; float r=length(vec2(x-ring[i].x,z-ring[i].y)), al=ring[i].z, v=.42*al, d=r-v; ri+=ring[i].w*sin(d*26.)*exp(-d*d*(9./(1.+al*.7)))*exp(-al*.55)*smoothstep(0.,.25,al)*step(r,v+.6); }
+  /* Kielwasser: zwei flache Wellen, die hinter dem Schwimmer auseinanderlaufen. schw: x, z, Richtung mal Stärke, Breite */
+  for(int i=0;i<6;i++){ if(schw[i].w<=0.) continue; float k=abs(schw[i].z), b=(schw[i].x-x)*sign(schw[i].z)+schw[i].w*.7; if(b<0.) continue; float dz=abs(z-schw[i].y), g=dz-schw[i].w*.35-b*.30, a=exp(-b*.85)*smoothstep(0.,schw[i].w,b); ri+=k*a*(sin(g*30.)*exp(-g*g*70.)*1.1+.35*sin(b*24.)*exp(-dz*dz*9./(schw[i].w*schw[i].w+.05))); }
   /* Eis am Schilfrand: im Winter, zur offenen Mitte hin Wasser */
   float eg=0., er=0.; if(eis>0.){ float mi=abs(x*K.w/z/R.x)*2.; eg=smoothstep(.485,.515,fb(vec2(x*.34,z*.17)+3.)+.42*smoothstep(.10,.95,mi)-.60*(1.-eis)-.10); er=eg*(1.-eg)*4.; }
   float glatt=1.-eg*.86, am=(rau*.9+.10)*glatt; vec2 off=vec2(qu*am*7.+ri*3.,(hh*am*26.+ri*11.)*min(1.6,.35+t/90.)); float str=(3.+t*.10)*am+eg*6.;
@@ -139,9 +141,9 @@ void main(){
   float na=exp(-pow((s.x-G.x)/(R.x*.34),2.)), d=dunstig(z,0.,x)*smoothstep(0.,1.,1.); c=mix(c,mix(hor,sch,schein*.35*na),d); c+=(hs(gl_FragCoord.xy)-.5)*.010; o=vec4(c,1.); }`;
 /* Bilder im Raum: Weidenbusch, Totholz, später die Tiere */
 const VS_BILD = GEMEINSAM + PROJ + `in vec2 p; uniform vec4 ort,mass; out vec2 uv; out vec3 w; out vec2 sc; void main(){ float u=p.x*.5+.5,v=p.y*.5+.5; uv=vec2(mass.w>0.?u:1.-u,1.-v); w=vec3(ort.x+(u-.5)*mass.x+boe(ort.xy)*W*mass.z*v*v,ort.z+v*mass.y,ort.y); sc=px(w); gl_Position=raum(sc,ort.y); }`;
-const FS_BILD = GEMEINSAM + PROJ + LICHT + `in vec2 uv; in vec3 w; in vec2 sc; uniform sampler2D tex; uniform float nass; out vec4 o; void main(){ if(w.y<0.&&nass>=0.) discard; vec4 c=texture(tex,uv); if(c.a<.02) discard; vec3 f=c.rgb/c.a; if(nass>=0.) f=mix(f*.45,f,smoothstep(.0,.10+nass,w.y)); o=vec4(beleuchte(f,1.,.3,w,sc),1.)*c.a; }`;
+const FS_BILD = GEMEINSAM + PROJ + LICHT + `in vec2 uv; in vec3 w; in vec2 sc; uniform sampler2D tex; uniform float nass,tier; out vec4 o; void main(){ if(w.y<0.&&nass>=0.) discard; vec4 c=texture(tex,uv); if(c.a<.02) discard; vec3 f=c.rgb/c.a; if(tier>0.) f*=mix(.72,1.,smoothstep(.0,.05,w.y)); else if(nass>=0.) f=mix(f*.45,f,smoothstep(.0,.10+nass,w.y)); o=vec4(beleuchte(f,1.,.3,w,sc),1.)*c.a; }`;
 
-let el = null, gl = null, kaputt = false, pr = {}, form = {}, netz = {}, fbo = null, tb = null, dinge = [], st0 = null, uhr = null, werte = null, bauKey = "", halme = [], raender = {}, ringe = [], lasten = new Map(), fein = 1, ruhig = false, last = [], letzt = 0, frei = [];
+let el = null, gl = null, kaputt = false, pr = {}, form = {}, netz = {}, fbo = null, tb = null, dinge = [], tiere = [], stamm = null, st0 = null, uhr = null, werte = null, bauKey = "", halme = [], raender = {}, ringe = [], lasten = new Map(), fein = 1, ruhig = false, last = [], letzt = 0, frei = [];
 const ANZ = 22;
 function programm(name, v, f) {
   const teil = (a, t) => { const s = gl.createShader(a); gl.shaderSource(s, t.replace(/ANZ/g, ANZ + ".")); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error("Schilf:", name, gl.getShaderInfoLog(s)); return s; }, p = gl.createProgram();
@@ -255,7 +257,7 @@ function male(t) {
   gl.bindFramebuffer(gl.FRAMEBUFFER, fbo.f); gl.viewport(0, 0, fbo.b, fbo.h); gl.clearColor(0, 0, 0, 0); gl.depthMask(true); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gewaechs(-1, T); dingeMalen(-1, T); gl.bindFramebuffer(gl.READ_FRAMEBUFFER, fbo.f); gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, fbo.g); gl.blitFramebuffer(0, 0, fbo.b, fbo.h, 0, 0, fbo.b, fbo.h, gl.COLOR_BUFFER_BIT, gl.NEAREST);
   gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, b, h); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.disable(gl.DEPTH_TEST);
   { const p = pr.wasser, w = werte; nutze(p, 1, T); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, fbo.t); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tb); gl.uniform1i(p.u("bild"), 0); gl.uniform1i(p.u("halme"), 1); for (const n of ["tief", "flach"]) gl.uniform3f(p.u(n), ...w[n]); for (const n of ["eis", "glanz", "nacht"]) gl.uniform1f(p.u(n), w[n]); gl.uniform1f(p.u("hoheb"), w.oben);
-    const Rg = new Float32Array(24); ringe = ringe.filter(r => T - r.t < 7 && T >= r.t); ringe.slice(-6).forEach((r, i) => Rg.set([r.x, r.z, T - r.t, r.k], i * 4)); gl.uniform4fv(p.u("ring[0]") ?? p.u("ring"), Rg); gl.bindVertexArray(null); gl.bindBuffer(gl.ARRAY_BUFFER, form.voll); for (let i = 1; i < 6; i++) gl.disableVertexAttribArray(i); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLES, 0, 6); }
+    const Rg = new Float32Array(32); ringe = ringe.filter(r => T - r.t < 7 && T >= r.t); ringe.slice(-8).forEach((r, i) => Rg.set([r.x, r.z, T - r.t, r.k], i * 4)); gl.uniform4fv(p.u("ring[0]") ?? p.u("ring"), Rg); const Sw = new Float32Array(24); tiere.filter(x => x.zug).slice(0, 6).forEach((x, i) => Sw.set([x.x, x.z, x.zug, x.lang * .5], i * 4)); gl.uniform4fv(p.u("schw[0]") ?? p.u("schw"), Sw); gl.bindVertexArray(null); gl.bindBuffer(gl.ARRAY_BUFFER, form.voll); for (let i = 1; i < 6; i++) gl.disableVertexAttribArray(i); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLES, 0, 6); }
   gewaechs(1, T); nutze(pr.teller, 1, T); const a = pr.teller.u("art"); gl.uniform1i(a, 0); instanzen("t"); gl.uniform1i(a, 1); instanzen("bl"); gl.bindVertexArray(null); dingeMalen(1, T);
 }
 const RAND = {
@@ -272,7 +274,7 @@ function dingeBauen(st) {
   const busch = (id, h) => x => SzWald.baum(x, { x: 0, y: 0, h, id }, w);
   for (const [u, t, h, id, um] of hd ? [[.17, .17, 4.2, "hasel"], [.86, .18, 4.6, "hasel", 1], [.95, .20, 3.4, "busch"]] : [[.135, .245, 3.9, "hasel"], [.205, .22, 3.2, "busch", 1], [.86, .235, 4.3, "hasel", 1], [.93, .25, 3.4, "busch"]]) neu(u, t, h * 1.7, h * 1.2, .1, .10, um, busch(id, h));
   /* umgestürzter Weidenstamm: ein Ende im Schilf, das andere taucht ins Wasser */
-  { const [u, t] = hd ? [.315, .40] : [.272, .47]; neu(u, t, 3.8, 1.5, .55, 0, false, x => { x.rotate(.115); x.translate(-.1, .13); SzWald.baum(x, { x: 0, y: 0, h: .50, id: "liegend" }, w); }); }
+  { const [u, t] = hd ? [.315, .40] : [.272, .47]; stamm = ORT.boden(u * st.breit, P.wl + P.D * t); neu(u, t, 3.8, 1.5, .55, 0, false, x => { x.rotate(.115); x.translate(-.1, .13); SzWald.baum(x, { x: 0, y: 0, h: .50, id: "liegend" }, w); }); }
   /* Pflanzen: am Rand einer Insel [Art, Insel, Stelle 0 bis 1, davor in m] oder frei im Wasser [Art, u, t]. Was schwimmt, liegt flach: die Zeile mit der passenden Neigung, dazu auf den Blickwinkel gestaucht */
   const zu = st.zeit && st.h.H < 4, zellen = new Map(), rein = (a, x, z) => { const K = kartei?.[a], b = PB[a], c = monatsbild(a, st.d, zu); if (!c || !b?.naturalWidth) return; const flach = K.w.length > 1, nr = Math.floor(w() * K.n), ze = nr + (flach && z < 4 ? K.n : 0), sp = Math.max(0, K.s.indexOf(c)), key = a + ze + sp; let t = zellen.get(key); if (!t) { const l = leinwand(K.b, K.h); l.getContext("2d").drawImage(b, sp * K.b, ze * K.h, K.b, K.h, 0, 0, K.b, K.h); zellen.set(key, t = textur(l)); }
     const g = .9 + .2 * w(), q = flach ? klemm(Math.sin(Math.atan(P.h / z)) / Math.sin(K.w[z < 4 ? 1 : 0] * Math.PI / 180), .5, 1.35) : 1, k = g / K.pm; dinge.push({ t, x, z, y: -K.u * k * q, b: K.b * k, h: K.h * k * q, weht: flach ? 0 : .05, um: w() < .5 ? -1 : 1, flach }); };
@@ -281,8 +283,8 @@ function dingeBauen(st) {
   dinge.sort((a, b) => b.z - a.z);
 }
 function dingeMalen(sp, T) {
-  if (!dinge.length) return; const p = pr.bild; nutze(p, sp, T); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); gl.bindBuffer(gl.ARRAY_BUFFER, form.voll); for (let i = 1; i < 6; i++) gl.disableVertexAttribArray(i); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.activeTexture(gl.TEXTURE0); gl.uniform1i(p.u("tex"), 0); 
-  for (const d of dinge) { if (d.flach && sp < 0) continue; gl.uniform1f(p.u("nass"), d.flach ? -1 : .10); gl.bindTexture(gl.TEXTURE_2D, d.t); gl.uniform4f(p.u("ort"), d.x, d.z, d.y, 0); gl.uniform4f(p.u("mass"), d.b, d.h, d.weht, d.um); gl.drawArrays(gl.TRIANGLES, 0, 6); } gl.disable(gl.BLEND); gl.depthMask(true);
+  const alle = tiere.length ? [...dinge, ...tiere].sort((a, b) => b.z - a.z) : dinge; if (!alle.length) return; const p = pr.bild; nutze(p, sp, T); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); gl.bindBuffer(gl.ARRAY_BUFFER, form.voll); for (let i = 1; i < 6; i++) gl.disableVertexAttribArray(i); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.activeTexture(gl.TEXTURE0); gl.uniform1i(p.u("tex"), 0); 
+  for (const d of alle) { if (d.flach && sp < 0) continue; gl.uniform1f(p.u("tier"), d.tier ? 1 : 0); gl.uniform1f(p.u("nass"), d.flach ? -1 : .10); gl.bindTexture(gl.TEXTURE_2D, d.t); gl.uniform4f(p.u("ort"), d.x, d.z, d.y, 0); gl.uniform4f(p.u("mass"), d.b, d.h, d.weht, d.um); gl.drawArrays(gl.TRIANGLES, 0, 6); } gl.disable(gl.BLEND); gl.depthMask(true);
 }
 /* Ohne WebGL: der See als ruhiger Spiegel */
 function still(st, himmel, c) { const { wl, hoch, breit: B } = st, D = hoch - wl; c.save(); c.translate(0, wl); c.scale(1, -1); c.drawImage(himmel, 0, wl - D, B, D, 0, -D, B, D); c.restore(); const G = c.createLinearGradient(0, wl, 0, hoch), f = rgb(WASSER[st.jahr][0]).map((v, i) => v * st.ton.L[i]); G.addColorStop(0, css(f, .05)); G.addColorStop(1, css(f, .5)); c.fillStyle = G; c.fillRect(0, wl, B, D); }
@@ -291,18 +293,44 @@ function still(st, himmel, c) { const { wl, hoch, breit: B } = st, D = hoch - wl
 function punkt(nr, u, t) {
   const a = halme[nr]; if (!a) return null; const T = zeit(t), k = biegung(a.x, a.z, a.ph, T), l = lasten.get(nr), d = l?.k || 0, wo = l?.u ?? 1, p = u => { const s = a.neig * u + k * u ** 2.1 + d * (u < wo ? (u / wo) ** 1.8 * wo : wo + (u - wo) * 1.8); return [s * a.L, (u - .46 * s * s / Math.max(u, .05)) * a.L]; }, [x, y] = p(u), [x1, y1] = p(u + .02), o = ORT.ort(a.x + x, a.z, y); return { x: o.x, y: o.y, m: o.m, z: a.z, neig: Math.atan2(x1 - x, y1 - y) };
 }
+/* Sitzplätze: Halme und Rispen am Rand der Inseln, geknickte Halme über dem Wasser und der liegende Stamm. zu: Kästen der Seite, hinter denen man niemanden sähe */
+let platzliste = null;
+function plaetze(st, zu = []) {
+  if (!gl || !halme.length || st0?.breit !== st.breit) return []; const key = bauKey + zu.map(b => Math.round(b.left + b.top)).join(); if (platzliste?.key === key) return platzliste; const L = [], w = wuerfel(771), hd = !!st.held; L.key = key;
+  const frei = (x, y) => x > st.breit * .03 && x < st.breit * .97 && y > 60 && !zu.some(b => x > b.left - 24 && x < b.right + 24 && y > b.top - 34 && y < b.bottom + 6) && !L.some(l => Math.hypot(l.x - x, l.y - y) < (hd ? 26 : 44));
+  const folge = halme.map((h, nr) => [w(), nr, h]).sort((a, b) => a[0] - b[0]);
+  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .90, .94], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
+  if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
+  return platzliste = L;
+}
+/* Tiere im Raum: L = [{ m Schlüssel, c Leinwand, x, y Mitte auf der Seite, r halbe Kantenlänge, z Entfernung, sink, zug Richtung mal Stärke, lang in m, sitz: Platz, kraft }]. Sie stehen zwischen den Halmen, haben ein Spiegelbild und drücken den Halm nieder, auf dem sie sitzen */
+const felle = new Map();
+function setzeTiere(L) {
+  if (!gl || !werte) return; tiere = []; const da = new Set(), voll = new Map();
+  for (const t of L) { da.add(t.m); let f = felle.get(t.m); if (!f) { felle.set(t.m, f = { t: gl.createTexture() }); gl.bindTexture(gl.TEXTURE_2D, f.t); for (const [a, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, v); }
+    gl.bindTexture(gl.TEXTURE_2D, f.t); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, t.c); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+    const k = t.z / P.f; tiere.push({ tier: 1, t: f.t, x: (t.x - P.xc) * k, z: t.z, y: P.h - (t.y + t.r + (t.sink || 0) - P.wl) * k, b: 2 * t.r * k, h: 2 * t.r * k, weht: 0, um: 1, zug: t.zug || 0, lang: t.lang }); if (t.sitz?.nr !== undefined) voll.set(t.sitz.nr, t); }
+  for (const [m, f] of felle) if (!da.has(m)) { gl.deleteTexture(f.t); felle.delete(m); }
+  for (const [nr, t] of voll) { const l = lasten.get(nr); if (l) { l.u = t.sitz.u; l.ziel = t.kraft; } else if (lasten.size < 6) lasten.set(nr, { u: t.sitz.u, k: 0, v: 0, ziel: t.kraft }); }
+  for (const [nr, l] of lasten) if (l.ziel !== undefined && !voll.has(nr)) l.ziel = 0;
+}
+/* Der Halm federt: gibt beim Landen nach, schwingt nach und richtet sich wieder auf */
+function federn(dt) { for (const [nr, l] of lasten) { if (l.ziel === undefined) continue; for (let i = 0; i < 4; i++) { const h = Math.min(.1, dt) / 4; l.v += ((l.ziel - l.k) * 62 - l.v * 2.6) * h; l.k += l.v * h; } if (!l.ziel && Math.abs(l.k) + Math.abs(l.v) < .004) lasten.delete(nr); } }
+const tiefeAn = y => P.h * P.f / Math.max(1, y - P.wl);
 /* Gewicht auf einem Halm: k = zusätzliche Neigung (Rohrsänger etwa .12, Rohrdommel .5), 0 nimmt es weg */
 const belaste = (nr, u, k) => k ? lasten.set(nr, { u, k }) : lasten.delete(nr);
 const ring = (x, z, k = 1, t = uhr ?? 0) => ringe.push({ x, z, k, t: zeit(t) });
 
 /* Je Bild: so oft der Bildschirm zeichnet. Wird es zäh, erst 30-mal je Sekunde, dann gröber, hilft auch das nicht, steht es still */
-let naechster = 0, takt = 0;
+let naechster = 0, takt = 0, dran = false;
 function bild(c, t, st, B) {
-  if (!B || !gl || !werte || ruhig || letzt && t - letzt < takt) return; const dt = t - letzt; letzt = t;
+  if (!B || !gl || !werte || ruhig || letzt && t - letzt < takt) return; const dt = t - letzt; letzt = t; uhr = t; dran = true; federn(dt / 1000);
   /* ab und zu steigt ein Fisch */
   if (t > naechster) { if (naechster && st.jahr !== "winter") { const p = ORT.boden(st.breit * (.34 + .34 * Math.random()), P.wl + P.D * (.25 + .5 * Math.random())); ring(p.x, p.z, .5 + .5 * Math.random(), t); } naechster = t + 5000 + Math.random() * 9000; }
-  male(t); if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
+  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
 }
-function weg() { el?.remove(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
-return { bilder, ebenen, fertig, bild, weg, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
+/* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
+function zeichne() { if (!dran) return; dran = false; male(uhr); }
+function weg() { el?.remove(); tiere = []; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
+return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();

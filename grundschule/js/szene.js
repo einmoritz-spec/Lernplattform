@@ -367,9 +367,9 @@ const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let neuschn
 function landschaft(c, dt, t, B) {
   if (tief) c.clearRect(0, 0, breit, tief); c.save();
   /* Sterne funkeln, das Licht glitzert auf dem Wasser */
-  if (bereit && st.jahr && st.zeit && !st.dunkel && !st.trocken && !st.meer) glitzer(c, t);
+  if (bereit && st.jahr && st.zeit && !st.dunkel && !st.trocken && !st.meer && !st.schilf) glitzer(c, t);
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
-  if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); if (st.schilf) SzSchilf.bild(c, t, st, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
+  if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); if (st.schilf) SzSchilf.bild(c, t, st, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); if (st.schilf) SzSchilf.zeichne(); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
 }
 function bild(t) {
   t -= versatz; lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(true); bilder++; const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
