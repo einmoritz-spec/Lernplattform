@@ -29,7 +29,7 @@ function bauen(g, grob, bau, L, seite) {
 let feld = null, reihe = Promise.resolve();
 function bild(id, q, b, h) {
   const tu = async () => {
-    await bereit(id); feld ||= document.createElement("canvas"); const g = feld.getContext("webgl2", { antialias: true, alpha: true }); if (!g || g.isContextLost()) { feld = null; throw new Error("kein WebGL 2"); }
+    await bereit(id); if (q.zeig) q = { ...q, ...Pflanze3D.ARTEN[id].zeig }; feld ||= document.createElement("canvas"); const g = feld.getContext("webgl2", { antialias: true, alpha: true }); if (!g || g.isContextLost()) { feld = null; throw new Error("kein WebGL 2"); }
     const bau = Pflanze3D.baue(id, q, .8), [x0, y0, , x1, y1] = bau.grenzen, W = b, H = h, weite = Math.max((y1 - Math.min(0, y0)) * 1.1, (x1 - x0) * 1.1 * H / W); if (feld.width !== W || feld.height !== H) { feld.width = W; feld.height = H; }
     const B = Pflanze3D.bild(g, bau, { schatten: 1024 }), K = Pflanze3D.kamera([(x0 + x1) / 2, (y1 + Math.min(0, y0)) / 2, 0], weite, H, 0, .12, W / H); g.bindFramebuffer(g.FRAMEBUFFER, null); g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT | g.DEPTH_BUFFER_BIT); B.zeichne(K, { x: 0, y: 0, w: W, h: H });
     const c = document.createElement("canvas"); c.width = W; c.height = H; c.getContext("2d").drawImage(feld, 0, 0); B.weg(); await warte(0); return c;
