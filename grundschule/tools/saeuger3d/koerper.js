@@ -9,7 +9,8 @@
    kopfachse  [x, y, 0]  Richtung, in der die Haut vom Hals auf den Kopf übergeht. Bei steilem Hals schräg nach vorn stellen, sonst hängt das Kinn halb am Hals
    maul     { x: Mundwinkel, y: Höhe der Mundspalte, kinn: x vorn, dick: halbe Dicke des Unterkiefers }
    vorn, hinten  { g: [Schulter, Ellbogen, Handgelenk, Ballen], r: [vier Radien], flach, fuss: "pfote" | "huf" | "hand" | "lauf" | "flosse", lang, breit }
-   schwanz  { g: sechs Punkte, r: sechs Radien } */
+   schwanz  { g: sechs Punkte, r: sechs Radien }
+   greifschwanz  { r: sechs Radien, oben, unten, ansatz: Farben }  dünner Schwanz als glatter Schlauch, windet sich um den Halm (wesen.halm) */
 "use strict";
 const mi = (a, b, t) => a + (b - a) * t;
 const FUSS = {
@@ -35,7 +36,8 @@ function bau(P) {
   const M = P.maul, my = typeof M.y === "function" ? M.y : () => M.y; teile.push({ k: "kiefer", z: [[M.x - 2.4, my(M.x) - (M.dick || .9) * 1.05, 0], [M.kinn, my(M.kinn) - (M.dick || .9) * .62, 0], (M.dick || .9) * 1.35, (M.dick || .9) * .62, 1, M.breit], w: 1 });
   teile.push({ k: "kopf", e: [[P.nase[0][0], P.nase[0][1], 0], P.nase[1], P.nase[2] || -10], w: .28, nase: 1 });
   for (const n of ["vorn", "hinten"]) { const F = P[n], [A, B, C, D] = F.g, [a, b, c, d] = F.r; teile.push({ k: n + "0", z: [A, B, a, b, F.flach || .72], w: 2.4, s: 1 }, { k: n + "1", z: [B, C, b * .97, c], w: F.weich || 1.3, s: 1 }, { k: n + "2", z: [C, D, c * .97, d], w: .8, s: 1 }, ...FUSS[F.fuss || "pfote"](D, n + "3", F)); if (F.fuss !== "huf" && F.fuss !== "flosse" && F.fuss !== "fluke") teile.push({ k: n + "2", e: [D, [d * 1.35, d * .85, d * 1.3], 0], w: .6, s: 1 }); }
-  P.schwanz.r.slice(0, 5).forEach((r, i) => teile.push({ k: "schwanz" + i, z: [P.schwanz.g[i], P.schwanz.g[i + 1], r, P.schwanz.r[i + 1]], w: 1.4 }));
+  /* greifschwanz: der Schwanz wird beim Zeichnen als eigener Schlauch gelegt, nicht ins Netz verschmolzen */
+  if (!P.greifschwanz) P.schwanz.r.slice(0, 5).forEach((r, i) => teile.push({ k: "schwanz" + i, z: [P.schwanz.g[i], P.schwanz.g[i + 1], r, P.schwanz.r[i + 1]], w: 1.4 }));
   const K = P.kopfgelenk, gelenke = { becken: [-14, an(-14), 0], lende: [-6, an(-6), 0], brust: [4, an(4), 0], hals: P.halsgelenk ? [...P.halsgelenk, 0] : [P.hals[0][0] + 1.5, P.hals[0][1] + .8, 0], kopf: [K[0], K[1], 0], kiefer: [M.x - 1.8, my(M.x) + .5, 0], ohr: P.ohr.gelenk || [P.ohr.ort[0] + .3, P.ohr.ort[1] - P.ohr.hoch * .75, P.ohr.ort[2] * .88], schwanz: P.schwanz.g, vorn: P.vorn.g, hinten: P.hinten.g, mittelfuss: P.mittelfuss || [0, 0] };
   const Y = P.nase[0][1]; return { ...P, gelenke, teile: [...teile, ...(P.teile || [])], nase: { ort: [P.nase[0][0], Y, 0], r: P.nase[1], farbe: P.nasenfarbe }, maul: { ...M, y: my }, loecher: P.loecher || [[[P.nase[0][0] + P.nase[1][0] * .8, Y + .08, P.nase[1][2] * .5], [P.nase[1][0] * .6, P.nase[1][1] * .26, P.nase[1][2] * .24]]] };
 }
