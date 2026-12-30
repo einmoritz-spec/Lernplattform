@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Lautstärke, Tempo, gebunden und abgesetzt mit Zeichen und Fachwörtern.
 lehrplan: th26-mu-7, th26-mu-16, th26-mu-22, th10-mu-19, th10-mu-22
 schlagworte: Dynamik, piano, forte, crescendo, legato, staccato, Tempo
-buch: mudomt 1 | mudaml 1, 4 | mudkosta 91 | mudstmk 1, 2, 5 | muduba 1 | ubaknall 6 | mudbeet 1 | mudmetro 1 | muametro 1 | mudsaxo 1 | mudforte 1 | mudpiano 1 | mudand 1 | mudadag 1 | mudall 1 | mudcresc 1 | mudtempo 1 | mudleise 1 | mudlangs 1 | mudomtrh 1 | mudgoll 8 | mudmezzo 1 | muddecr 1 | mudaccel 1 | mudritar 1 | mudlegato 1 | mudstacc 1
+buch: mudomt 1 | mudaml 1, 4 | mudkosta 91 | mudstmk 1, 2, 5 | muduba 1 | ubaknall 6 | mudbeet 1 | mudmetro 1 | muametro 1 | mudsaxo 1 | mudforte 1 | mudpiano 1 | mudand 1 | mudadag 1 | mudall 1 | muadcresc 1 | mudtempo 1 | mudleise 1 | mudlangs 1 | mudomtrh 1 | mudgoll 8 | mudmezzo 1 | muddecr 1 | mudaccel 1 | mudritar 1 | mudlegato 1 | mudstacc 1
 ---
 ## Sachinfo
 ### Was Vortragszeichen regeln
@@ -79,7 +79,7 @@ Die folgenden Vortragsbezeichnungen stammen aus dem Italienischen, wo die Wörte
 | adagio [[mudadag 1]] | gemächlich (ad agio) | 1619 bei Praetorius |
 | allegro [[mudall 1]] | munter, heiter, lustig | 17. Jahrhundert |
 | andante [[mudand 1]] | gehend | 18. Jahrhundert |
-| crescendo [[mudcresc 1]] | wachsend | 18. Jahrhundert |
+| crescendo [[muadcresc 1]] | wachsend | 18. Jahrhundert |
 
 Auch das **Pianoforte**, das Hammerklavier, hat seinen Namen von diesen Wörtern: Anders als bei seinen Vorläufern kann man die Tasten leise und laut anschlagen. [[mudpiano 1]] Das Wort **Tempo** kommt von italienisch tempo (Zeit, Zeitmaß), das auf lateinisch tempus zurückgeht. [[mudtempo 1]]
 
@@ -104,7 +104,7 @@ Auch das **Pianoforte**, das Hammerklavier, hat seinen Namen von diesen Wörtern
 - piano (p): leise [[mudpiano 1]]
 - forte (f): laut [[mudforte 1]]
 - mezzoforte (mf): mittellaut [[mudmezzo 1]]
-- crescendo: lauter werdend [[mudcresc 1]]
+- crescendo: lauter werdend [[muadcresc 1]]
 - decrescendo: leiser werdend [[muddecr 1]]
 ### Tempo
 - das Metronom: Gerät, das das Tempo gleichmäßig vorgibt [[mudmetro 1]]

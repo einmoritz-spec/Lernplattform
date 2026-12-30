@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Aufnehmen, Hörspiel und Video vertonen, Urheberrecht, Lautstärke und Gehör.
 lehrplan: th26-mu-10, th26-mu-11, th26-mu-12, th10-mu-10, th10-mu-11, th10-mu-12
 schlagworte: Aufnahme, Hörspiel, Urheberrecht, Kopfhörer, Gehör, Vertonen
-buch: mudmizauf 1 | mudmiznot 1 | mudgema 1 | mudtonf 1 | mudmikro 1 | muddwdigi 1 | muddwmp3 1 | mudgarage 9, 3 | mudphono 1 | mudfilm 1 | mudlsahs 3, 6 | mudurhg 1 | mudbpbvg 1 | mudiright 71, 24, 21, 2, 117 | mudbpbwer 1 | mudmizurh 1 | muddwstre 1 | mudbpbnut 1 | mudbpboer 1 | mudizpb 60 | mudspiel 11 | ubaohr 1 | mudtenac 5, 7, 11, 3 | mudbpbein 21 | mudlsads 2
+buch: mudmizauf 1 | mudmiznot 1 | mudgema 1 | mudtonf 1 | mudmikro 1 | muddwdigi 1 | muddwmp3 1 | mudgarage 9, 3 | mudphono 1 | mudfilm 1 | mudlsahs 3, 6 | mudurhg 1 | mudbpbvg 1 | mudiright 71, 24, 21, 2, 117 | mudbpbwer 1 | mudmizurh 1 | muddwstre 1 | mudbpbnut 1 | mudbpboer 1 | bpbmko 60 | mudspiel 11 | ubaohr 1 | mudtenac 5, 7, 11, 3 | mudbpbein 21 | mudlsads 2
 ---
 ## Sachinfo
 ### Vom Schall zur Aufnahme
@@ -62,7 +62,7 @@ Für Bilder von Personen gilt das **Recht am eigenen Bild**. Es steht in § 22 d
 In der Schule kommt der Datenschutz hinzu. Nach einer Handreichung für Schulen in Sachsen-Anhalt braucht ein Medienprojekt mit Ton- und Videoaufnahmen eine ausdrückliche, auf diesen Zweck bezogene Einwilligung, die nur für die Dauer des Projekts gilt. Bei Kindern bis 14 Jahre müssen die Erziehungsberechtigten in die Veröffentlichung von Fotos, Filmen und Tonaufnahmen einwilligen. Eine Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden. [[mudlsads 2]]
 
 ### Altersfreigaben
-In Deutschland gelten die Stufen ohne Altersbeschränkung, ab 6, ab 12, ab 16 Jahren und keine Jugendfreigabe. Filme für Kino und Datenträger prüft die **FSK**, Computerspiele die **USK**. Die Grundlagen stehen im Jugendschutzgesetz und im Jugendmedienschutz-Staatsvertrag. [[mudizpb 60]] Bei Online-Angeboten gibt es keine umfassende Prüfung vorab. [[mudizpb 60]] Ein Alterskennzeichen der USK sagt nichts über die Qualität oder die pädagogische Eignung aus. [[mudspiel 11]]
+In Deutschland gelten die Stufen ohne Altersbeschränkung, ab 6, ab 12, ab 16 Jahren und keine Jugendfreigabe. Filme für Kino und Datenträger prüft die **FSK**, Computerspiele die **USK**. Die Grundlagen stehen im Jugendschutzgesetz und im Jugendmedienschutz-Staatsvertrag. [[bpbmko 60]] Bei Online-Angeboten gibt es keine umfassende Prüfung vorab. [[bpbmko 60]] Ein Alterskennzeichen der USK sagt nichts über die Qualität oder die pädagogische Eignung aus. [[mudspiel 11]]
 
 ### Kopfhörer und Lautstärke
 Mit Kopfhörern sollte Musik nicht in voller Lautstärke gehört werden. [[ubaohr 1]] → [Genau hören](#/thema/musik/genau-hoeren)
@@ -76,7 +76,7 @@ Mit Kopfhörern sollte Musik nicht in voller Lautstärke gehört werden. [[ubaoh
 - das Hörspiel: eine Geschichte zum Hören mit Stimmen, Geräuschen und Musik [[mudlsahs 3]]
 - die Einwilligung: die Erlaubnis, zum Beispiel für eine Aufnahme [[mudlsads 2]]
 - der Geräuschemacher: erzeugt Geräusche passend zur Handlung [[mudtonf 1]]
-- die Altersfreigabe: sagt, ab welchem Alter ein Film oder Spiel freigegeben ist [[mudizpb 60]]
+- die Altersfreigabe: sagt, ab welchem Alter ein Film oder Spiel freigegeben ist [[bpbmko 60]]
 
 ## Bücher und Medien
 - Urheberrecht im Alltag (Bundeszentrale für politische Bildung, 2008, frei als PDF); die Rechtslage hat sich seither geändert [[mudiright 2]]

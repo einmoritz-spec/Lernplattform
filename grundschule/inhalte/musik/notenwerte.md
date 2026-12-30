@@ -6,7 +6,7 @@ kurz: Achtel, Viertel, Halbe, Ganze, punktierte Noten, Pausen.
 lehrplan: th26-mu-16, th26-mu-17, th26-mu-23, th10-mu-19, th10-mu-20, th10-mu-23
 werkzeug: rhythmus
 schlagworte: Ganze, Halbe, Viertel, Achtel, Pausen, punktierte Note
-buch: mudnote 1 | mudomtno 1 | mudomtrh 1 | mudomt 1 | mucomts 1 | mudbrun 81, 82, 83, 81–83 | mudwichi 1 | mudgudm 335 | mudoenot 1 | mudmensur 1 | mudlisa 9
+buch: mudnote 1 | mudomtno 1 | mudomtrh 1 | mudomt 1 | mucomts 1 | muabrun 81, 82, 83, 81–83 | mudwichi 1 | mudgudm 335 | mudoenot 1 | mudmensur 1 | muawege 9
 ---
 ## Sachinfo
 ### Was ist ein Notenwert?
@@ -51,12 +51,12 @@ Ein Punkt rechts neben einer Note oder Pause verlängert ihren Wert um die Hälf
 Der **Haltebogen** verbindet Noten gleicher Tonhöhe und zählt ihre Dauern zusammen. Der Ton wird nur einmal angesungen oder angespielt. Eine halbe und eine angebundene Viertel klingen deshalb wie eine punktierte halbe Note. [[mudomtrh 1]] Pausen werden nicht gebunden. Ein gleich aussehender Bogen über verschieden hohen Tönen ist kein Haltebogen, sondern ein Bindebogen, der die Art des Spielens angibt. [[mudomtrh 1]]
 
 ### Rhythmussprache
-Zum Sprechen von Rhythmen gibt es mehrere Systeme mit festen Silben oder Wörtern: [[mudbrun 81]]
-- Bei **Kodály** führen Silben zur Notenschrift hin, etwa *ta* für die Viertel und *ti* für die Achtel. [[mudbrun 81]] Eine an der Wichita State University beschriebene Kodály-Abfolge spricht zwei Achtel *ti-ti*, die halbe Note *ta-o*, die punktierte halbe *ta-o-a* und die ganze Note *ta-o-a-o*, also mit einem weiteren Vokal für jeden weiteren Schlag. [[mudwichi 1]]
-- **Edwin Gordon** verwendet Silben wie *du* und *dei* oder *du, da, di*. [[mudbrun 81]] Sie richten sich nach dem Metrum: *du-dei* steht für ein Zweiermetrum, *du-da-di* für ein Dreiermetrum. [[mudbrun 82]]
-- **Carl Orff und Gunild Keetman** arbeiten mit Wörtern, zum Beispiel *Bir-nen* oder *Sil-vi-a*. [[mudbrun 81]]
+Zum Sprechen von Rhythmen gibt es mehrere Systeme mit festen Silben oder Wörtern: [[muabrun 81]]
+- Bei **Kodály** führen Silben zur Notenschrift hin, etwa *ta* für die Viertel und *ti* für die Achtel. [[muabrun 81]] Eine an der Wichita State University beschriebene Kodály-Abfolge spricht zwei Achtel *ti-ti*, die halbe Note *ta-o*, die punktierte halbe *ta-o-a* und die ganze Note *ta-o-a-o*, also mit einem weiteren Vokal für jeden weiteren Schlag. [[mudwichi 1]]
+- **Edwin Gordon** verwendet Silben wie *du* und *dei* oder *du, da, di*. [[muabrun 81]] Sie richten sich nach dem Metrum: *du-dei* steht für ein Zweiermetrum, *du-da-di* für ein Dreiermetrum. [[muabrun 82]]
+- **Carl Orff und Gunild Keetman** arbeiten mit Wörtern, zum Beispiel *Bir-nen* oder *Sil-vi-a*. [[muabrun 81]]
 
-Der Aufbauende Musikunterricht hat sich für Gordons Sprache entschieden, weil sie den Lernweg von der Körperbewegung bis zur Notation begleitet. [[mudbrun 81]]
+Der Aufbauende Musikunterricht hat sich für Gordons Sprache entschieden, weil sie den Lernweg von der Körperbewegung bis zur Notation begleitet. [[muabrun 81]]
 
 Ein Forschungsüberblick kommt zu dem Ergebnis, dass Verfahren mit Sprechsilben wie bei Gordon und Kodály in der dritten und vierten Klasse wirksam und angemessen zu sein scheinen. Zählen mit Fußtippen hilft älteren Kindern, erwies sich in diesem Alter aber als unwirksam und ablenkend. [[mudgudm 335]]
 
@@ -67,12 +67,12 @@ Als seit dem 12. Jahrhundert mehrstimmige Werke mit Quadratnoten auf Linien noti
 - **Der Rhythmus gerät aus dem Blick:** Beim Lesen von Noten achten Kinder eher auf die Tonhöhe, und die zeitliche Genauigkeit leidet darunter. [[mudgudm 335]]
 
 ## Unterrichtsideen
-- **Rhythmen sprechen und mit dem Körper spielen:** Beim Arrangieren wird zuerst mit Körperinstrumenten gearbeitet: Rhythmen sprechen, klatschen, stampfen. Instrumente kommen danach nacheinander dazu. [[mudlisa 9]]
-- **Silben zum Grundpuls:** Im Sitzkreis wird zu einem durchlaufenden Grundpuls mit Rhythmussilben gearbeitet. [[mudbrun 82]]
-- **Eigene Melodien aufschreiben:** Kinder notieren eigene Melodien und spielen sie. Metrum und Notenwerte ergänzt die Lehrkraft oder verbessert sie gemeinsam mit den Kindern. [[mudlisa 9]]
+- **Rhythmen sprechen und mit dem Körper spielen:** Beim Arrangieren wird zuerst mit Körperinstrumenten gearbeitet: Rhythmen sprechen, klatschen, stampfen. Instrumente kommen danach nacheinander dazu. [[muawege 9]]
+- **Silben zum Grundpuls:** Im Sitzkreis wird zu einem durchlaufenden Grundpuls mit Rhythmussilben gearbeitet. [[muabrun 82]]
+- **Eigene Melodien aufschreiben:** Kinder notieren eigene Melodien und spielen sie. Metrum und Notenwerte ergänzt die Lehrkraft oder verbessert sie gemeinsam mit den Kindern. [[muawege 9]]
 
 ## Differenzierung
-- **Erst hören und tun, dann notieren:** Aufgeschrieben wird, was die Kinder vorher musikalisch erfahren haben. [[mudbrun 83]]
+- **Erst hören und tun, dann notieren:** Aufgeschrieben wird, was die Kinder vorher musikalisch erfahren haben. [[muabrun 83]]
 
 ## Wortschatz
 ### Noten
@@ -92,4 +92,4 @@ Als seit dem 12. Jahrhundert mehrstimmige Werke mit Quadratnoten auf Linien noti
 
 ## Bücher und Medien
 - Open Music Theory, Kapitel zu Notation und Rhythmus (englisch, frei im Netz), für die eigene Vorbereitung [[mudomtrh 1]]
-- Georg Brunner, Beispiele für einen Aufbauenden Musikunterricht in der Grundschule (frei auf peDOCS): Rhythmussprache und Weg zur Notenschrift [[mudbrun 81–83]]
+- Georg Brunner, Beispiele für einen Aufbauenden Musikunterricht in der Grundschule (frei auf peDOCS): Rhythmussprache und Weg zur Notenschrift [[muabrun 81–83]]

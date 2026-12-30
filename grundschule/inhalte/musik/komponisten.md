@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Vivaldi, Mozart, Beethoven, Clara Schumann, Haydn und die Nationalhymne.
 lehrplan: th26-mu-19, th26-mu-20, th26-mu-21, th10-mu-7, th10-mu-8, th10-mu-9
 schlagworte: Komponist, Komponistin, Mozart, Beethoven, Vivaldi, Clara Schumann, Haydn, Nationalhymne
-buch: mudkompv 1 | mudkompn 1 | mudinter 1 | mudtextd 1 | mudlibr 1 | mudarrm 1 | mudklass 1 | mudvival 1 | mudndhay 1 | mudoper 1 | mudhymne 32–33, 16, 15, 32, 33, 34, 32–35 | mudndmoz 1 | mudoebee 1 | mudbonn 1 | mudndbeet 1 | mudndschu 1 | mudoesch 1 | mudfanny 1 | mud1922 1 | mudhym52 1 | mudpoetz 1 | mudclara 5, 8, 4, 3–8 | mudflpm 16, 17
+buch: mudkompv 1 | mudkompn 1 | mudinter 1 | mudtextd 1 | mudlibr 1 | mudarrm 1 | mudklass 1 | mudvival 1 | mudndhay 1 | mudoper 1 | mublwhym 32–33, 16, 15, 32, 33, 34, 32–35 | mudndmoz 1 | mudoebee 1 | mudbonn 1 | mudndbeet 1 | mudndschu 1 | mudoesch 1 | mudfanny 1 | mud1922 1 | mudhym52 1 | mudpoetz 1 | mudclara 5, 8, 4, 3–8 | mudflpm 16, 17
 ---
 ## Sachinfo
 ### Komponieren und die Beteiligten
@@ -22,7 +22,7 @@ Haydn wurde wahrscheinlich am 31. März 1732 in **Rohrau** bei Bruck an der Leit
 
 Nach dem Tod von Fürst Nikolaus reiste Haydn 1791/92 und 1794/95 nach **London**, wo er vor einem Publikum aus Adel und Bürgertum große Erfolge hatte und die zwölf „Londoner“ Sinfonien entstanden. Danach lebte er wieder in Wien, wo er am 31. Mai 1809 starb. [[mudndhay 1]]
 
-Sein Schaffen umfasst fast alle Gattungen, darunter mehr als hundert Sinfonien, Streichquartette, Messen und die Oratorien „Die Schöpfung“ und „Die Jahreszeiten“. [[mudndhay 1]] Die Melodie seiner Kaiserhymne verwendete er 1797 auch in einem Streichquartett, das deshalb **Kaiserquartett** heißt (op. 76, Nr. 3). [[mudhymne 32–33]]
+Sein Schaffen umfasst fast alle Gattungen, darunter mehr als hundert Sinfonien, Streichquartette, Messen und die Oratorien „Die Schöpfung“ und „Die Jahreszeiten“. [[mudndhay 1]] Die Melodie seiner Kaiserhymne verwendete er 1797 auch in einem Streichquartett, das deshalb **Kaiserquartett** heißt (op. 76, Nr. 3). [[mublwhym 32–33]]
 
 ### Wolfgang Amadeus Mozart (1756–1791)
 Mozart wurde am 27. Januar 1756 in **Salzburg** geboren. Sein Vater Leopold erkannte früh seine Begabung, unterrichtete ihn ab dem vierten Lebensjahr im Klavierspiel und ab dem sechsten in Komposition und reiste mit ihm durch die Musikzentren Europas. Später stand Mozart im Dienst des Salzburger Fürsterzbischofs, den er als einengend empfand. 1781 verließ er ihn, um in **Wien** als freier Pianist, Komponist und Klavierlehrer zu arbeiten. [[mudndmoz 1]]
@@ -34,7 +34,7 @@ Beethoven wurde im Dezember 1770 in **Bonn** geboren. [[mudoebee 1]] Dort förde
 
 Um 1800 zeigten sich erste Anzeichen eines Gehörleidens, das langsam fortschritt. Wie sehr es ihn belastete, zeigt das **Heiligenstädter Testament** von 1802. [[mudndbeet 1]] Um 1819 war er ertaubt und verständigte sich mit sogenannten **Konversationsheften**, in die seine Gesprächspartner schrieben. Dennoch folgten danach bedeutende Werke wie die Missa solemnis, die 9. Sinfonie und die späten Streichquartette. [[mudoebee 1]]
 
-Am 22. Dezember 1808 erklangen in einem Konzert in Wien unter anderem die 5. und die 6. Sinfonie. [[mudoebee 1]] Die 9. Sinfonie, uraufgeführt am 7. Mai 1824, hat im letzten Satz Solisten und Chor, die Schillers „An die Freude“ singen. [[mudhymne 16]] Die Melodie daraus ist heute die Hymne Europas. [[mudhymne 15]]
+Am 22. Dezember 1808 erklangen in einem Konzert in Wien unter anderem die 5. und die 6. Sinfonie. [[mudoebee 1]] Die 9. Sinfonie, uraufgeführt am 7. Mai 1824, hat im letzten Satz Solisten und Chor, die Schillers „An die Freude“ singen. [[mublwhym 16]] Die Melodie daraus ist heute die Hymne Europas. [[mublwhym 15]]
 
 ### Clara Schumann (1819–1896)
 Clara Schumann, geborene Wieck, kam am 13. September 1819 in **Leipzig** zur Welt. Ihr Vater Friedrich Wieck unterrichtete sie ab dem fünften Lebensjahr im Klavierspiel, dazu erhielt sie Unterricht in Musiktheorie und Komposition. 1830 trat sie als Solistin im Leipziger Gewandhaus auf, 1831 begannen die Konzertreisen. 1840 heiratete sie den Komponisten Robert Schumann; weil der Vater seine Zustimmung verweigerte, musste ein Gericht entscheiden. [[mudndschu 1]]
@@ -48,14 +48,14 @@ Zwei Lebensläufe aus dem 19. Jahrhundert zeigen, was Frauen am Komponieren und 
 
 **Fanny Hensel**, die Schwester von Felix Mendelssohn Bartholdy, war Komponistin und Pianistin. Ihr Vater untersagte ihr eine musikalische Laufbahn. Vater und Bruder drängten sie, nur im privaten Kreis zu spielen und ihre Kompositionen nicht zu veröffentlichen. Eigene Werke konnte sie in den halböffentlichen Sonntagsmusiken im Haus der Familie aufführen. [[mudfanny 1]]
 
-### Die Nationalhymne: Text und Melodie
-Den Text „Das Lied der Deutschen“ schrieb der Germanist **August Heinrich Hoffmann von Fallersleben** (1798–1874) im Jahr 1841 auf Helgoland. [[mudhymne 32]] Die **Melodie** stammt von Joseph Haydn. Er hatte sie 1796/97 zu Ehren von Kaiser Franz II. auf ein Gedicht von Leopold Haschka komponiert, als Hymne „Gott erhalte Franz, den Kaiser“. [[mudhymne 32]] Sie erklang zum ersten Mal am 12. Februar 1797, dem Geburtstag des Kaisers, im Wiener Burgtheater. [[mudndhay 1]] Am 5. Oktober 1841 wurde das Lied in Hamburg zum ersten Mal öffentlich gesungen. [[mudhymne 33]]
+### Das Deutschlandlied: Text und Melodie
+Den Text „Das Lied der Deutschen“ schrieb der Germanist **August Heinrich Hoffmann von Fallersleben** (1798–1874) im Jahr 1841 auf Helgoland. [[mublwhym 32]] Die **Melodie** stammt von Joseph Haydn. Er hatte sie 1796/97 zu Ehren von Kaiser Franz II. auf ein Gedicht von Leopold Haschka komponiert, als Hymne „Gott erhalte Franz, den Kaiser“. [[mublwhym 32]] Sie erklang zum ersten Mal am 12. Februar 1797, dem Geburtstag des Kaisers, im Wiener Burgtheater. [[mudndhay 1]] Am 5. Oktober 1841 wurde das Lied in Hamburg zum ersten Mal öffentlich gesungen. [[mublwhym 33]]
 
-### Die Nationalhymne: Geschichte
+### Wie das Lied zur Nationalhymne wurde
 - **1922:** Reichspräsident Friedrich Ebert bestimmt am 11. August, dem Verfassungstag, das Deutschlandlied zur Hymne der Weimarer Republik. [[mud1922 1]]
-- **1933 bis 1945:** Gesungen werden soll nur die erste Strophe, danach folgt das nationalsozialistische „Horst-Wessel-Lied“. [[mudhymne 33]]
-- **1952:** Das Grundgesetz regelt die Hymne nicht. Bundeskanzler Konrad Adenauer bittet Bundespräsident Theodor Heuss in einem Schreiben vom 29. April, das Deutschlandlied anzuerkennen, bei staatlichen Veranstaltungen soll die **dritte Strophe** gesungen werden. Heuss stimmt am 2. Mai 1952 zu. [[mud1922 1]] [[mudhym52 1]] Die DDR hatte eine eigene Hymne, „Auferstanden aus Ruinen“. [[mudhymne 33]]
-- **1991:** In einem Briefwechsel vom 19. und 23. August legen Bundespräsident Richard von Weizsäcker und Bundeskanzler Helmut Kohl fest, dass die dritte Strophe die Nationalhymne für das deutsche Volk ist. [[mudhymne 34]] [[mudpoetz 1]]
+- **1933 bis 1945:** Gesungen werden soll nur die erste Strophe, danach folgt das nationalsozialistische „Horst-Wessel-Lied“. [[mublwhym 33]]
+- **1952:** Das Grundgesetz regelt die Hymne nicht. Bundeskanzler Konrad Adenauer bittet Bundespräsident Theodor Heuss in einem Schreiben vom 29. April, das Deutschlandlied anzuerkennen, bei staatlichen Veranstaltungen soll die **dritte Strophe** gesungen werden. Heuss stimmt am 2. Mai 1952 zu. [[mud1922 1]] [[mudhym52 1]] Die DDR hatte eine eigene Hymne, „Auferstanden aus Ruinen“. [[mublwhym 33]]
+- **1991:** In einem Briefwechsel vom 19. und 23. August legen Bundespräsident Richard von Weizsäcker und Bundeskanzler Helmut Kohl fest, dass die dritte Strophe die Nationalhymne für das deutsche Volk ist. [[mublwhym 34]] [[mudpoetz 1]]
 
 Die dritte Strophe beginnt mit den Worten „Einigkeit und Recht und Freiheit“. [[mudpoetz 1]]
 
@@ -82,5 +82,5 @@ Die dritte Strophe beginnt mit den Worten „Einigkeit und Recht und Freiheit“
 - die Strophe der Hymne: gesungen wird die dritte Strophe des Deutschlandliedes [[mudpoetz 1]]
 
 ## Bücher und Medien
-- Bundeszentrale für politische Bildung, Heft zu den Nationalhymnen der EU-Staaten mit der Geschichte des Deutschlandliedes, für die eigene Vorbereitung [[mudhymne 32–35]]
+- Bundeszentrale für politische Bildung, Heft zu den Nationalhymnen der EU-Staaten mit der Geschichte des Deutschlandliedes, für die eigene Vorbereitung [[mublwhym 32–35]]
 - Brucknerhaus Linz, Begleitmaterial „Clara Wieck spielt Schumann“ [[mudclara 3–8]]

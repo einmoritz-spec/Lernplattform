@@ -6,7 +6,7 @@ kurz: Fünf Linien, Violinschlüssel, Notennamen, Taktstrich, Wiederholungszeich
 lehrplan: th26-mu-16, th26-mu-17, th26-mu-23, th10-mu-19, th10-mu-20, th10-mu-23
 werkzeug: lieder:alle-meine-entchen+bruder-jakob+summ-summ-summ
 schlagworte: Notensystem, Notenlinien, Violinschlüssel, Notennamen, Taktstrich
-buch: mudnschr 1 | mudomtno 1 | mudomtrh 1 | mudvschl 1 | mudomtcl 1 | mudbschl 1 | mudeinge 1 | mudomtkl 1 | mudstamm 1 | mudomtac 1 | mudsolm 1 | muddurety 1 | mudomtdur 1 | mucomts 1 | mudomt 1 | mudoenot 1 | mudlexneu 1 | mudnolte 36–37, 36, 40, 36–42 | mudlexsol 1 | mudbrun 83, 72, 94 | mudgudm 335 | mudlisa 9, 27
+buch: mudnschr 1 | mudomtno 1 | mudomtrh 1 | mudvschl 1 | mudomtcl 1 | mudbschl 1 | mudeinge 1 | mudomtkl 1 | mudstamm 1 | mudomtac 1 | mudsolm 1 | muddurety 1 | mudomtdur 1 | mucomts 1 | mudomt 1 | mudoenot 1 | mudlexneu 1 | mudnolte 36–37, 36, 40, 36–42 | mudlexsol 1 | muabrun 83, 72, 94 | mudgudm 335 | muawege 9, 27
 ---
 ## Sachinfo
 ### Was die Notenschrift festhält
@@ -57,20 +57,20 @@ Die lateinische Kirche entwickelte im 9. Jahrhundert die **Neumen** für den lit
 
 Zum Lernen der Tonstufen diente der Johannes-Hymnus „Ut queant laxis“. Aus ihm stammen die Silben **ut, re, mi, fa, sol, la**, die seit Guido zur Elementarlehre der Sänger gehörten. Die sechs Stufen haben ihren einzigen Halbtonschritt in der Mitte. Ende des 16. Jahrhunderts kam für die siebte Stufe die Silbe *si* hinzu. [[mudlexsol 1]] Die „Guidonische Hand“ wird Guido oft zugeschrieben, in seinen Schriften kommt sie jedoch nicht vor. [[mudnolte 36]]
 
-Das Blattsingen mit Silben, die den Tonstufen zugeordnet sind, heißt **Solmisation**. [[mudlexsol 1]] Heute lauten die Silben *do, re, mi, fa, sol, la, si*. [[mudsolm 1]] In der **relativen Solmisation** steht *do* für den Grundton in Dur und *la* für den Grundton in Moll, unabhängig von der absoluten Tonhöhe. [[mudbrun 83]]
+Das Blattsingen mit Silben, die den Tonstufen zugeordnet sind, heißt **Solmisation**. [[mudlexsol 1]] Heute lauten die Silben *do, re, mi, fa, sol, la, si*. [[mudsolm 1]] In der **relativen Solmisation** steht *do* für den Grundton in Dur und *la* für den Grundton in Moll, unabhängig von der absoluten Tonhöhe. [[muabrun 83]]
 
 ### Notenlernen
-Von Edwin Gordon stammt der Grundsatz „Sound before Sign“: Der Klang soll dem Zeichen vorausgehen. [[mudbrun 72]] Im Aufbauenden Musikunterricht gilt die Notenschrift nicht als Selbstzweck, sondern als Mittel, das Musizieren zu erleichtern. [[mudbrun 83]] Empirische Studien zu diesem Unterrichtskonzept gibt es nach Brunner (2016) kaum. [[mudbrun 94]]
+Von Edwin Gordon stammt der Grundsatz „Sound before Sign“: Der Klang soll dem Zeichen vorausgehen. [[muabrun 72]] Im Aufbauenden Musikunterricht gilt die Notenschrift nicht als Selbstzweck, sondern als Mittel, das Musizieren zu erleichtern. [[muabrun 83]] Empirische Studien zu diesem Unterrichtskonzept gibt es nach Brunner (2016) kaum. [[muabrun 94]]
 
 ## Typische Fehler
 - **Nur die Tonhöhe wird gelesen:** Kinder richten ihre Aufmerksamkeit beim Notenlesen auf die Tonhöhe, auf Kosten der zeitlichen Genauigkeit. Junge Klavierschüler erfassen offenbar zuerst die Tonhöhen und erst danach den Rhythmus. [[mudgudm 335]]
 
 ## Unterrichtsideen
-- **Melodien erfinden und aufschreiben:** Die Kinder erfinden in Gruppen- oder Partnerarbeit eigene Melodien, schreiben sie auf und spielen sie. Die Lehrkraft ergänzt Metrum und Notenwerte oder verbessert sie gemeinsam mit den Kindern. [[mudlisa 9]]
-- **Im Notenbild orientieren:** Beim Spiel auf Flöte oder Glockenspiel verfolgen die Kinder einfache Melodiebewegungen auf- und abwärts in einem bekannten Tonraum mit den Noten. [[mudlisa 27]]
+- **Melodien erfinden und aufschreiben:** Die Kinder erfinden in Gruppen- oder Partnerarbeit eigene Melodien, schreiben sie auf und spielen sie. Die Lehrkraft ergänzt Metrum und Notenwerte oder verbessert sie gemeinsam mit den Kindern. [[muawege 9]]
+- **Im Notenbild orientieren:** Beim Spiel auf Flöte oder Glockenspiel verfolgen die Kinder einfache Melodiebewegungen auf- und abwärts in einem bekannten Tonraum mit den Noten. [[muawege 27]]
 
 ## Differenzierung
-- **Vom Klang zur Schrift:** Notiert wird, was die Kinder schon musikalisch erfahren haben. [[mudbrun 83]]
+- **Vom Klang zur Schrift:** Notiert wird, was die Kinder schon musikalisch erfahren haben. [[muabrun 83]]
 
 ## Wortschatz
 ### Notensystem
@@ -86,4 +86,4 @@ Von Edwin Gordon stammt der Grundsatz „Sound before Sign“: Der Klang soll de
 ## Bücher und Medien
 - Eckhard Nolte, Zur Bedeutung Guidos von Arezzo als Musikpädagoge (frei auf peDOCS) [[mudnolte 36–42]]
 - Open Music Theory, Kapitel zu Notation und Schlüsseln (englisch, frei im Netz) [[mudomtno 1]]
-- Landesinstitut Sachsen-Anhalt, Wege zur Musik. Musikalische Alphabetisierung in der Grundschule [[mudlisa 9, 27]]
+- Landesinstitut Sachsen-Anhalt, Wege zur Musik. Musikalische Alphabetisierung in der Grundschule [[muawege 9, 27]]
