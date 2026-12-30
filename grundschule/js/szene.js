@@ -32,11 +32,11 @@ function zeichne() {
   if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
   window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start(); vorholen();
 }
-/* Beim Laden: Wer da ist, steht mit der Uhr und der Lage (stell) schon fest, bevor etwas gemalt ist. Ein Bild ins Leere bestellt die Bilder der Tiere,
+/* Beim Laden: Wer da ist, steht mit der Uhr und der Lage (stell) schon fest, bevor etwas gemalt ist. Auch die Pflanzen stehen fest. Ein Bild ins Leere bestellt die Bilder der Tiere,
    dann laden sie, während die Landschaft entsteht, und nicht erst danach */
 let geholt = null;
 function vorholen() {
-  if (!st || st.schlicht || !verdeckt() || geholt === st) return; window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st);
+  if (!st || st.schlicht || !verdeckt() || geholt === st) return; if (E.blumen && st.jahr) window.SzPflanzen?.vorab(st); window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st);
   if (!(window.SzTiere?.bereit() ?? true) || !(window.SzVoegel?.bereit() ?? true)) return;
   geholt = st; const c = leinwand(1, 1).getContext("2d"), t = performance.now() - versatz; window.SzTiere?.bild(c, 0, t, st, bewegt()); window.SzVoegel?.bild(c, 0, t, st, bewegt());
 }
