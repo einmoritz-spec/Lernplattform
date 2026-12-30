@@ -18,7 +18,7 @@ function gaemse({ winter: W, name, fein = {} }) {
   const B = bau({
     name, latein: "Rupicapra rupicapra", laenge_cm: 115, massstab: 2.9, bauart: "huf",
     rumpf: [[-17.4, 22.3, 17.8, 2.0], [-16.0, 24.7, 15.8, 3.2], [-12.8, 26.8, 14.9 - z0, 3.9], [-7.8, 27.55, 14.2 - z0, 4.2], [-1.4, 27.5, 13.3 - z0, 4.35], [3.0, 28.2, 13.0 - z0, 3.95], [6.0, 26.0, 14.4, 3.2], [7.4, 23.6, 16.8, 2.1]],
-    hals: [[3.0, 21.6, 4.9, 3.2], [6.4, 24.9, 4.1, 2.75], [9.6, 28.7, 2.95, 2.2], [12.0, 32.0, 2.15, 1.75]], halsweich: 2.6, halsgelenk: [4.4, 21.6], kopfgelenk: [12.3, 32.6], kopfgross: .97,
+    hals: [[3.0, 21.6, 4.9, 3.2], [6.4, 24.9, 4.1, 2.75], [9.6, 28.7, 2.95, 2.2], [12.0, 32.0, 2.15, 1.75]], halsweich: 2.6, halsgelenk: [4.4, 21.6], kopfgelenk: [12.3, 32.6], kopfachse: [.8, .6, 0], kopfgross: .97,
     kopf: [[12.7, 33.4, 1.9, 1.75], [14.15, 32.35, 2.25, 2.0], [15.95, 31.05, 1.8, 1.55], [17.4, 30, 1.32, 1.15], [18.3, 29.35, 1.08, 1.0]],
     backen: [[14.4, 31, .8], [1.9, 1.5, 1.0], -36], nase: [[18.7, 29.3], [.58, .55, .74], -36],
     maul: { x: 17.3, y: x => 28.72 - .56 * (x - 18.3), kinn: 18.3, dick: .50, linie: [112, 90, 73], zunge: [[17.9, 28.5, 0], [.8, .12, .3]] },
@@ -82,7 +82,7 @@ function gaemse({ winter: W, name, fein = {} }) {
     wesen: { bauch: W ? 8.3 : 7.9 },
   });
   /* Äsen: der Hals senkt sich, der Bug bleibt hoch und die Vorderläufe fast gestreckt. Halswinkel so suchen, dass die Nase den Boden erreicht */
-  const f = { y: -.6, nick: -.03, lende: -.04, brust: -.16, kn: -1.05 }, G = S3.geruest(B.gelenke), nase = hals => { const h = S3.haltung(); h.y = f.y; h.nick = f.nick; h.brust[0] = f.brust; h.hals[0] = hals; h.kn = f.kn; h.pfoten.forEach((q, i) => { [q.x, , q.z] = G.stand(i); }); return G.punkt(G.rechne(h), "kopf", [18.7, 29.3, 0])[1]; };
-  let u = -2.2, o = 0; for (let i = 0; i < 26; i++) { const q = (u + o) / 2; if (nase(q) < 1.1) u = q; else o = q; } B.wesen.formen = { tief: { ...f, hals: o } }; if (process.env.GROB) console.log("Hals", o, nase(o)); return B;
+  const f = { y: -.4, nick: 0, lende: -.05, brust: -.28, kn: -1.05 }, G = S3.geruest(B.gelenke), nase = hals => { const h = S3.haltung(); h.y = f.y; h.nick = f.nick; h.brust[0] = f.brust; h.hals[0] = hals; h.kn = f.kn; h.pfoten.forEach((q, i) => { [q.x, , q.z] = G.stand(i); }); return G.punkt(G.rechne(h), "kopf", [18.7, 29.3, 0])[1]; };
+  let u = -1.55, o = 0; for (let i = 0; i < 26; i++) { const q = (u + o) / 2; if (nase(q) < 1.1) u = q; else o = q; } B.wesen.formen = { tief: { ...f, hals: o } }; if (process.env.GROB) console.log("Hals", o, nase(o)); return B;
 }
 module.exports = { gaemse };
