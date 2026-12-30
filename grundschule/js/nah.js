@@ -305,11 +305,13 @@ async function totholz(n, li) {
   n.steht = n.echt = n.holz = true;
 }
 /* Berge: Felsblock, Felswand oder Baumwipfel, von Nahem gerechnet (tools/alpen/nahsitz.py). Je Bild der Punkt unter den Füßen und die Bildpunkte je cm. Fichte und Latsche: der Wipfel der Zirbe passt zur Latsche */
-const BERG = /*BERG*/{ fels: [750, 150, 10], wand: [1000, 750, 8], zirbe: [750, 80, 10], fichte: [750, 80, 10], laerche: [750, 80, 10] }/**/;
+const BERG = /*BERG*/{"fels-sommer":[750,183,10],"fels-winter":[750,185,10],"fichte-sommer":[741,84,10],"fichte-winter":[741,84,10],"laerche-herbst":[741,84,10],"laerche-sommer":[741,84,10],"laerche-winter":[741,84,10],"wand-sommer":[1000,750,8],"wand-winter":[1000,750,8],"zirbe-sommer":[778,66,10],"zirbe-winter":[726,65,10]}/**/;
 async function bergsitz(n, sitz, li) {
-  const { st, t: { z } } = n, nah = L => L.reduce((a, b) => !a || Math.hypot(b.x - z.x, b.y - z.y) < Math.hypot(a.x - z.x, a.y - z.y) ? b : a, null), w = sitz === "z" ? "fels" : sitz === "k" ? "wand" : (nah([...st.wipfel, ...st.latschen])?.id || "zirbe").replace(/\d+$/, "").replace(/latsche|wetterbaum/, "zirbe"), a = BERG[w], j = st.jahr === "winter" ? "winter" : w === "laerche" && st.jahr === "herbst" ? "herbst" : "sommer";
-  const i = new Image(); i.src = BILDORT + `bilder/alpen/nah-${w}-${j}.webp`; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
-  const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const b = { c, b: c.width, h: c.height, ax: a[0], ay: a[1], q: a[2], ton: li.map(v => klemm(v)) }; R.dazu.sitz({ ...b, fest: true }); R.dazu.fern({ ...b }); n.steht = n.echt = n.holz = true;
+  const { st, t: { z } } = n, nah = L => L.reduce((a, b) => !a || Math.hypot(b.x - z.x, b.y - z.y) < Math.hypot(a.x - z.x, a.y - z.y) ? b : a, null), w = sitz === "z" ? "fels" : sitz === "k" ? "wand" : (nah([...st.wipfel, ...st.latschen])?.id || "zirbe").replace(/\d+$/, "").replace(/latsche|wetterbaum/, "zirbe"), j = st.jahr === "winter" ? "winter" : w === "laerche" && st.jahr === "herbst" ? "herbst" : "sommer";
+  /* Kleine Vögel sieht man so nah, dass der Fels feiner sein muss: -n hat 30 Bildpunkte je cm und liegt dann genau auf dem größeren Bild */
+  const hole = async (k, f) => { const m = `${w}-${j}${k}`, a = BERG[m], i = new Image(); i.src = BILDORT + `bilder/alpen/nah-${m}.webp`; await i.decode().catch(() => { }); if (N !== n || !a || !i.naturalWidth) return null; const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); return { c, b: c.width, h: c.height, ax: a[0], ay: a[1], q: a[2], ton: li.map(v => klemm(v)), fest: f }; };
+  const [fern, nahe] = await Promise.all([hole(""), n.W / n.sE < 60 ? hole("-n", true) : null]); if (N !== n || !fern) return;
+  R.dazu.sitz(nahe || { ...fern, fest: true }); R.dazu.fern(fern); n.steht = n.echt = n.holz = true;
 }
 function sitzplatz(n, sitz, li) {
   const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (st.alpen && /^[zaqk]$/.test(sitz)) return bergsitz(n, sitz, li); if (sitz === "z" && st.wald) return totholz(n, li);
