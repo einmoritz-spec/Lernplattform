@@ -356,9 +356,10 @@ const FLAECHEN = {
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
   /* Schilf: Farben von Hand, denn das Schilf rechnet die Grafikkarte, flaechen_farben.js misst dort nichts */
   schilf: st => { const S = st.s, B = st.breit, D = st.hoch - st.wl, n = monatstag(st.d), K = KLEID[st.jahr], [a, b] = schilffarbe(n), hoch = n > 98 && n < 335 ? .10 + .90 * weich(96, 186, n) ** .85 : .84, alt = n < 98 || n >= 335 ? 1 : 1 - .86 * weich(130, 200, n);
-    const insel = i => { const m = schilf.meter(st, st.wl + D * i.t), h = i.h * m * .74 * Math.max(hoch, alt * .84), x0 = i.von * B, x1 = i.bis * B, y = st.wl + D * i.t, L = []; for (let j = 0; j <= 30; j++) { const u = j / 30, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r)) - h * weich(-.05, .8, r) * (.86 + .28 * rausch(u * 9, i.t * 40))]); } for (let j = 10; j >= 0; j--) { const u = j / 10, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r))]); } return { umriss: L, f: [a, b], hoehe: h * 1.1, dunst: i.t < .3 ? [.14, .10] : [.03, 0], tiefe: .85 }; };
+    const insel = i => { const m = schilf.meter(st, st.wl + D * i.t), h = i.h * m * (st.held ? .90 : .76) * Math.max(hoch, alt * .84), rand = i.von <= 0 || i.bis >= 1 ? .045 : .012, x0 = (i.von - (i.von > 0 ? rand : 0)) * B, x1 = (i.bis + (i.bis < 1 ? rand : 0)) * B, y = st.wl + D * i.t, L = []; for (let j = 0; j <= 30; j++) { const u = j / 30, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r)) - h * (.25 * weich(0, .06, r) + .75 * weich(0, .55, r)) * (1 + .14 * rausch(u * 6, i.t * 40))]); } for (let j = 10; j >= 0; j--) { const u = j / 10, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r))]); } return { umriss: L, f: [a, b], hoehe: h * 1.1, dunst: i.t < .3 ? [.14, .10] : [.03, 0], tiefe: .85 }; };
+    const I = [...st.schilfland.inseln].sort((p, q) => p.t - q.t).map(insel);
     return [{ oben: x => st.wl - HUEGEL[1](x + 300 * S, S, B) * (st.held ? .72 : .62), f: [K.wald, K.wald], hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.55, .80], tiefe: .15 },
-      { oben: x => st.wl - S * (14 + 40 * fbm(x / B * 5.5 + 2.1, 3.3, 3)), f: [K.wald, K.wald], hoehe: 60 * S, von0: st.wl - 60 * S, dunst: [.34, .46], tiefe: .5 }, { oben: x => st.wl - S * 9, f: [a, a], hoehe: 12 * S, dunst: [.18, .20], tiefe: .6 }, spiegeln, ...[...st.schilfland.inseln].sort((p, q) => p.t - q.t).map(insel)]; },
+      { oben: x => st.wl - S * (14 + 40 * fbm(x / B * 5.5 + 2.1, 3.3, 3)), f: [K.wald, K.wald], hoehe: 60 * S, von0: st.wl - 60 * S, dunst: [.34, .46], tiefe: .5 }, { oben: x => st.wl - S * 9, f: [a, a], hoehe: 12 * S, dunst: [.18, .20], tiefe: .6 }, spiegeln, (c, { L }) => schilfspiegel(c, I, b, L), ...I]; },
 };
 /* Tag im Jahr und mittlere Farbe des Schilfs oben und unten */
 const monatstag = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 1)) / 864e5) + 1;
@@ -374,6 +375,11 @@ function spiegeln(c, { L }) {
   const { wl, held } = st, D = hoch - wl, k = c.canvas.width / breit; c.save(); c.beginPath(); c.rect(0, wl, breit, D + 1); c.clip(); c.translate(0, wl); c.scale(1, -1 / 1.55);
   c.drawImage(hi, 0, 0, hi.width, hi.height * wl / hoch, 0, -wl, breit, wl); c.drawImage(c.canvas, 0, 0, c.canvas.width, wl * k, 0, -wl, breit, wl); c.restore();
   const t = mix([24, 52, 74], [8, 14, 30], st.dunkelheit).map((v, i) => v * (.35 + .65 * L[i])), G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(t, .06)); G.addColorStop(1, css(t, st.jahr === "winter" ? .30 : .38)); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
+}
+/* Im Schilf ist das Wasser dunkler und grünlich, und die Schilfinseln I spiegeln sich darin */
+function schilfspiegel(c, I, farbe, L) {
+  const { wl } = st, wi = st.jahr === "winter", ot = st.jahr === "herbst", W = { fruehling: "#55685a", sommer: "#4f6a4c", herbst: "#86683a", winter: "#66717a" }[st.jahr], G = c.createLinearGradient(0, wl, 0, hoch), t = rgb(W).map((v, i) => v * L[i]); G.addColorStop(0, css(t, wi ? .20 : ot ? .5 : .36)); G.addColorStop(1, css(t, wi ? .06 : ot ? .5 : .16)); c.fillStyle = G; c.fillRect(0, wl, breit, hoch - wl + 1);
+  c.fillStyle = css(rgb(farbe).map((v, i) => v * L[i]), wi ? .20 : .46); for (const { umriss: U } of I) { const y = Math.max(...U.map(p => p[1])); c.beginPath(); U.forEach(([x, v]) => c.lineTo(x, y + (y - v) * .8)); c.closePath(); c.fill(); }
 }
 /* Feldweg der Wiese als ein ruhiges Band */
 function wegFlaeche(c, { L, gegen }) {

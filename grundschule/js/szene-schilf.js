@@ -288,8 +288,9 @@ function dingeMalen(sp, T) {
 function still(st, himmel, c) { const { wl, hoch, breit: B } = st, D = hoch - wl; c.save(); c.translate(0, wl); c.scale(1, -1); c.drawImage(himmel, 0, wl - D, B, D, 0, -D, B, D); c.restore(); const G = c.createLinearGradient(0, wl, 0, hoch), f = rgb(WASSER[st.jahr][0]).map((v, i) => v * st.ton.L[i]); G.addColorStop(0, css(f, .05)); G.addColorStop(1, css(f, .5)); c.fillStyle = G; c.fillRect(0, wl, B, D); }
 
 /* ---------- Für Tiere: Halm nr in der Höhe u, Ort auf der Seite, Neigung (0 = senkrecht, plus = nach rechts), Bildpunkte je Meter ---------- */
-function punkt(nr, u, t) {
-  const a = halme[nr]; if (!a) return null; const T = zeit(t), k = biegung(a.x, a.z, a.ph, T), l = lasten.get(nr), d = l?.k || 0, wo = l?.u ?? 1, p = u => { const s = a.neig * u + k * u ** 2.1 + d * (u < wo ? (u / wo) ** 1.8 * wo : wo + (u - wo) * 1.8); return [s * a.L, (u - .46 * s * s / Math.max(u, .05)) * a.L]; }, [x, y] = p(u), [x1, y1] = p(u + .02), o = ORT.ort(a.x + x, a.z, y); return { x: o.x, y: o.y, m: o.m, z: a.z, neig: Math.atan2(x1 - x, y1 - y) };
+/* fest: ohne Gewicht auf dem Halm */
+function punkt(nr, u, t, fest) {
+  const a = halme[nr]; if (!a) return null; const T = zeit(t), k = biegung(a.x, a.z, a.ph, T), l = fest ? null : lasten.get(nr), d = l?.k || 0, wo = l?.u ?? 1, p = u => { const s = a.neig * u + k * u ** 2.1 + d * (u < wo ? (u / wo) ** 1.8 * wo : wo + (u - wo) * 1.8); return [s * a.L, (u - .46 * s * s / Math.max(u, .05)) * a.L]; }, [x, y] = p(u), [x1, y1] = p(u + .02), o = ORT.ort(a.x + x, a.z, y); return { x: o.x, y: o.y, m: o.m, z: a.z, neig: Math.atan2(x1 - x, y1 - y) };
 }
 /* Sitzplätze: Halme und Rispen am Rand der Inseln, geknickte Halme über dem Wasser und der liegende Stamm. zu: Kästen der Seite, hinter denen man niemanden sähe */
 let platzliste = null;
@@ -299,7 +300,7 @@ function plaetze(st, zu = []) {
   /* Wie viele Halme davor stehen: Wer mitten im Dickicht sitzt, scheint zu schweben */
   const dicht = (h, x, viel) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .8 && Math.abs(P.xc + o.x / o.z * P.f - x) < .045 * h.m && ++n > viel) return true; return false; };
   const folge = halme.map((h, nr) => [w(), nr, h]).sort((a, b) => a[0] - b[0]);
-  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .84, .90], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || art === "rispe" && !h.rispe || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, uhr ?? 0); if (!p || !frei(p.x, p.y) || dicht(h, p.x, art === "knick" ? 3 : 1)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
+  for (const [art, max, u0, u1] of [["knick", 6, .55, .85], ["rispe", hd ? 5 : 9, .84, .90], ["halm", hd ? 8 : 14, .42, .80]]) { let n = 0; for (const [q, nr, h] of folge) { if (n >= max) break; if (h.m < (hd ? 24 : 42) || h.tief > .06 || (h.art === "knick") !== (art === "knick") || art === "rispe" && !h.rispe || h.L < (art === "knick" ? .7 : 1.1)) continue; const u = u0 + (u1 - u0) * (q * 97 % 1), p = punkt(nr, u, 0, true); if (!p || !frei(p.x, p.y) || dicht(h, p.x, art === "knick" ? 3 : 1)) continue; L.push({ art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); n++; } }
   if (stamm) for (const [dx, y] of [[-1.05, .30], [-.55, .22], [-.05, .15]]) { const o = ORT.ort(stamm.x + dx, stamm.z, y); if (!zu.some(b => o.x > b.left - 10 && o.x < b.right + 10 && o.y > b.top - 20 && o.y < b.bottom + 6)) L.push({ art: "totholz", x: o.x, y: o.y, z: stamm.z - .06, m: o.m }); }
   return platzliste = L;
 }
@@ -308,7 +309,7 @@ function kleinplaetze(zu = []) {
   const R = { maus: [], libelle: [] }, w = wuerfel(505), vergeben = new Set((platzliste || []).map(p => p.nr)); if (!gl || !halme.length) return R;
   const folge = halme.map((h, nr) => [w(), nr, h]).filter(([, nr, h]) => h.m > (st0.held ? 40 : 75) && h.tief < .06 && !vergeben.has(nr)).sort((a, b) => a[0] - b[0]), frei = (L, x, y) => x > st0.breit * .03 && x < st0.breit * .97 && y < st0.hoch - 30 && !zu.some(b => x > b.left - 12 && x < b.right + 12 && y > b.top - 14 && y < b.bottom + 4) && !L.some(l => Math.hypot(l.x - x, l.y - y) < 30);
   const vorn = (h, x) => { let n = 0; for (const o of halme) if (o.z < h.z - .02 && o.L > .6 && Math.abs(P.xc + o.x / o.z * P.f - x) < .04 * h.m) n++; return n; };
-  for (const [q, nr, h] of folge) { if (R.maus.length >= 8 && R.libelle.length >= 16) break; const maus = R.maus.length < 8 && h.art !== "knick" && h.L > 1.2 && h.m > (st0.held ? 55 : 100), u = maus ? .38 + .3 * (q * 89 % 1) : .6 + .38 * (q * 89 % 1), p = punkt(nr, u, uhr ?? 0), L = maus ? R.maus : R.libelle; if (!p || L.length >= 16 || !frei(L, p.x, p.y) || vorn(h, p.x) > 1) continue; L.push({ art: h.art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); }
+  for (const [q, nr, h] of folge) { if (R.maus.length >= 8 && R.libelle.length >= 16) break; const maus = R.maus.length < 8 && h.art !== "knick" && h.L > 1.2 && h.m > (st0.held ? 55 : 100), u = maus ? .38 + .3 * (q * 89 % 1) : .6 + .38 * (q * 89 % 1), p = punkt(nr, u, 0, true), L = maus ? R.maus : R.libelle; if (!p || L.length >= 16 || !frei(L, p.x, p.y) || vorn(h, p.x) > 1) continue; L.push({ art: h.art, nr, u, x: p.x, y: p.y, z: h.z, m: h.m, L: h.L }); }
   return R;
 }
 /* Angetippte Pflanze, für SzPflanzen.treffer: Fensterkoordinaten, am Handy ist die Seite um scrollY verschoben */

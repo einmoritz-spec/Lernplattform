@@ -10,12 +10,12 @@ const GESANG = { teichrohrsaenger: 1, schilfrohrsaenger: 1, drosselrohrsaenger: 
 /* Besuch einer Art an den Halmen. null: Die Art hat keine Bilder am Halm, dann gilt der gewöhnliche Sitzbesuch */
 function halm(W, st, r, id, ms, dauer, k) {
   const alle = W.plaetze("h").filter(p => p.sorte !== "knick"), n0 = Math.min(W.teile(), Math.max(1, Math.floor(alle.length / 3))), P = alle.filter((_, i) => i % n0 === (k.teil || 0) % n0); if (P.length < 2) return null;
-  const d = new Date(ms), mo = d.getMonth() + 1, n = Math.min(P.length - 1, st.handy ? 2 : 3, id === "bartmeise" ? 2 + (r() < .5) : r() < (id === "blaukehlchen" ? .1 : .35) ? 2 : 1), kl = W.paarung(r, id, n), von = r() < .5, start = Math.floor(r() * P.length), besetzt = new Set(), M = []; let geht = true;
+  const d = new Date(ms), mo = d.getMonth() + 1, n = Math.min(P.length - 1, st.handy ? 2 : 3, id === "bartmeise" ? 2 + (r() < .5) : r() < (id === "blaukehlchen" ? .1 : .35) ? 2 : 1), kl = W.paarung(r, id, n), von = r() < .5, start = Math.floor(r() * P.length), besetzt = new Set(), M = []; let geht = true, denkt = true;   // beim Ausdenken zählt der ruhige Halm, damit der Ablauf nach dem Neuladen derselbe ist
   kl.forEach((f, i) => {
     const q = W.wurf(id, ms, i, "halm"), m = W.vogel(id, n === 1 && f && q() < .3 ? "w" : f, d); if (!m) return; const hb = W.meta(m.b.n + "-halm") ? W.blatt(m.b.n + "-halm") : m.b, H = W.meta(hb.n)?.halm; if (!H || !hb.F.hb0) return void (geht = false);
     const hm = Object.create(m, { b: { value: hb }, takt: { value: undefined, writable: true } }); Object.assign(m, { t: zw(q, 0, dauer * .06) + i * zw(q, .5, 2), ph: q(), g: 1, nur: "h", re: von });
     let p = P[(start + i * 2) % P.length], u = p.u, v = "b"; if (besetzt.has(p)) p = P.find(x => !besetzt.has(x)), u = p.u; besetzt.add(p);
-    const cm = p => p.m() * W.laenge(id) / hb.L, ort = (p, u) => SzSchilf.punkt(p.nr, u, SzSchilf.jetzt()), neben = (p, u, [x, y], re) => () => { const o = ort(p, u); return o && { x: o.x + (re ? 1 : -1) * x * cm(p), y: o.y - y * cm(p) }; }, seite = () => v === "a" ? 0 : 1;
+    const cm = p => p.m() * W.laenge(id) / hb.L, ort = (p, u) => denkt ? SzSchilf.punkt(p.nr, u, 0, true) : SzSchilf.punkt(p.nr, u, SzSchilf.jetzt()), neben = (p, u, [x, y], re) => () => { const o = ort(p, u); return o && { x: o.x + (re ? 1 : -1) * x * cm(p), y: o.y - y * cm(p) }; }, seite = () => v === "a" ? 0 : 1;
     /* Lage am Halm p in der Höhe u. frei: Der Halm trägt ihn (noch) nicht */
     const am = (p, u, re) => { const h = { ...p, u }; return (bild, frei) => { const o = ort(p, u); return o ? { x: o.x, y: o.y, s: p.m() * m.g, re, rot: o.neig * (re ? 1 : -1), sitzt: true, halm: true, halt: frei ? { ...h, nr: undefined } : h, hm, ...bild } : { flucht: true, x: 0, y: -99, fr: "f0", re, s: 1 }; }; };
     const folge = (z, t) => { let i = 0; while (i < z.length - 1 && z[i + 1] <= t) i++; return i; };
@@ -33,17 +33,17 @@ function halm(W, st, r, id, ms, dauer, k) {
     const ausB = () => neben(p, u, H.bis[seite()], m.re), fuss = (g, s) => () => { const o = g(); return o && { x: o.x, y: o.y + W.mitte(m, s) }; };
     /* Zu einem anderen Halm: geradeaus, oder im Bogen zurück */
     const wechsle = () => {
-      const o = ort(p, u); if (!o) return; const L = P.filter(z => z !== p && !besetzt.has(z)).map(z => [z, ort(z, z.u)]).filter(([, c]) => c && Math.hypot(c.x - o.x, c.y - o.y) > 45 && Math.abs(c.x - o.x) < st.breit * .72); if (!L.length) return; L.sort((a, b) => Math.abs(a[1].x - o.x) - Math.abs(b[1].x - o.x)); const [z, c] = L[Math.floor(q() ** 1.6 * L.length)], re = m.re, dir = re ? 1 : -1, s0 = p.m(), s1 = z.m(); hebe(); const A = ausB(), a0 = A(); besetzt.delete(p); p = z; u = z.u; besetzt.add(z); waehleSeite();
+      const o = ort(p, u); if (!o) return; const L = P.filter(z => z !== p && !besetzt.has(z)).map(z => [z, ort(z, z.u)]).filter(([h, c]) => c && Math.hypot(c.x - o.x, c.y - o.y) > 45 && Math.abs(c.x - o.x) < st.breit * .72 && Math.abs(Math.log(h.m() / p.m())) < .45); if (!L.length) return; L.sort((a, b) => Math.abs(a[1].x - o.x) - Math.abs(b[1].x - o.x)); const [z, c] = L[Math.floor(q() ** 1.6 * L.length)], re = m.re, dir = re ? 1 : -1, s0 = p.m(), s1 = z.m(); hebe(); const A = ausB(), a0 = A(); besetzt.delete(p); p = z; u = z.u; besetzt.add(z); waehleSeite();
       if ((c.x - o.x) * dir > 30) W.flug(m, A, neben(p, u, H.von[seite()], re), { s0, s1, an: true, ab: true, hoch: 12 });
       else { const B = neben(p, u, H.von[seite()], !re), b0 = B(), w = zw(q, 60, 120) * s0; W.bogen(m, [{ ...a0, s: s0 }, { x: a0.x + dir * w * .55, y: a0.y - 14 * s0, s: s0 * .98 }, { x: a0.x + dir * w, y: a0.y - 30 * s0, s: s0 * .9 }, { x: a0.x + dir * w * .7, y: Math.min(a0.y, b0.y) - 38 * s0, s: (s0 + s1) / 2 * .88 }, { x: b0.x + dir * 42 * s1, y: b0.y - 10 * s1, s: s1 * .96 }, { ...b0, s: s1 }], { ab: true, an: true, von: fuss(A, s0), nach: fuss(B, s1), v: 190 }); m.re = !re; }
       lande();
     };
     waehleSeite(); const o = ort(p, u); if (!o) return; if (!W.flug(m, W.rand(q, von, o.y - 90, o.y - 12), neben(p, u, H.von[seite()], von), { s0: p.m() * .95, s1: p.m(), an: true, hoch: 8 })) return; lande();
-    const ende = m.t + dauer * zw(q, .74, .84), lust = (GESANG[id] || .3) * (MONAT[mo] || 0) * TAG[W.phase(ms)] * (f === "w" ? .1 : 1);
+    const ende = m.t + dauer * zw(q, .78, .85), lust = (GESANG[id] || .3) * (MONAT[mo] || 0) * TAG[W.phase(ms)] * (f === "w" ? .1 : 1);
     while (m.t < ende) { sitze(zw(q, 5, 17), q() < lust); const z = q(); if (z < .42) klettere(1 + Math.floor(q() * 4), u > p.u - .05 ? -1 : q() < .7 ? 1 : -1); else if (z < .74) wechsle(); }
     const w = ort(p, u) || o, raus = m.re, s = p.m(); hebe(); W.flug(m, ausB(), W.rand(q, !raus, Math.max(30, w.y - 130), w.y - 30), { s0: s, s1: s * .85, ab: true }); m.raus = raus; M.push(m);
   });
-  return geht ? M : null;
+  denkt = false; return geht ? M : null;
 }
 
 /* Die Rohrdommel: fliegt über das Schilf ein, landet am niedergetretenen Altschilf, ruht mit eingezogenem Hals, lauert, streckt sich zur Pfahlstellung und wiegt sich mit den Halmen. Nach ein paar Minuten fliegt sie wieder fort */
@@ -61,7 +61,7 @@ function rohrdommel(W, st, r, ms, dauer) {
   const lauere = () => { const a = zw(r, 6, 18), stoss = r() < .75, fang = stoss && r() < .6 && hat("y5"), L = [[0, "x0"], [.1, "s0", , 2], [1.2, "x1", , 3]]; let t = 3.4 + a; if (stoss) { L.push([t, "x2", , .3]); if (t > 0) W.ringe(m, m.t + t + .16, m.x + (m.re ? 1 : -1) * .55 * je, y, .5, 2); t += .5; if (fang) { L.push([t, "y5", , 1]); t += 2.2; L.push([t, "s0", , 1]); t += .9; for (let i = 0; i < 2; i++) { L.push([t, "x8"]); t += .7; L.push([t, "s0"]); t += .7; } } else { L.push([t, "x1", , 1.6]); t += 2.4; } } L.push([t, "s0", , 2]); t += 1.4; L.push([t, "x0", , 2.6]); tu(L, t + 2.2); };
   const rufe = () => { const L = [[0, "x0"], [.3, "x7", , 2]]; let t = 2; for (let i = 3 + Math.floor(r() * 3); i-- > 0;) { L.push([t, "x9", , 1.5]); t += .75; L.push([t, "x7", , 1.8]); t += 1.7; } L.push([t, "x0", , 2.4]); tu(L, t + 1.8); };
   const putze = () => { const D = zw(r, 5, 10); tu([[0, "x0"], [.2, "s0", , 2], [1.4, "s6", , 1.4], [D - 3, "s0", , 1.6], [D - 1.6, "x0", , 2.4]], D); };
-  const drehe = () => { tu([[0, "x0"], [.1, "s0", , 2]], 1.3); W.wende(m, !m.re, () => wo()()); tu([[0, "s0"], [.2, "x0", , 2.6]], 2.4); };
+  const drehe = () => { tu([[0, "x0"], [.1, "s0", , 2]], 1.3); W.wende(m, !m.re, wo()); tu([[0, "s0"], [.2, "x0", , 2.6]], 2.4); };
 
   if (!W.flug(m, W.rand(r, re, Math.max(40, y - (re ? 250 : 520) * s), Math.max(60, y - (re ? 130 : 400) * s)), { x: m.x, y }, { s0: s * .92, s1: s, an: true, zuMitte: true, hoch: (re ? 20 : 110) * s, v: 165 })) return null;
   W.falte(m, false, wo()); tu([[0, "s0"], [.8, "s3", , 1.4], [2.6, "s1", , 1.4], [4.2, "s0", , 1.6]], 5.4); if (re) drehe(); ruhe(re ? "x0" : "s0", zw(r, 5, 10)); pfahl();
@@ -71,10 +71,10 @@ function rohrdommel(W, st, r, ms, dauer) {
 }
 /* Die Wasserralle huscht am Fuß des Altschilfs aus den Halmen, sucht am Rand und verschwindet wieder. Sie kommt nur, wenn die Rohrdommel nicht da ist */
 function ralle(W, st, r, ms, dauer) {
-  const id = "wasserralle", d = new Date(ms), H = st.schilfland?.horst; if (!H || !W.da(id) || r() > W.gern(id, ms, "w") / 9) return null; const m = W.vogel(id, "", d); if (!m) return null; const y0 = st.wl + (st.hoch - st.wl) * H.t, s = W.tiefe(y0), je = 127 * s / SzGrund.schilf.GROSS(st), x0 = H.u * st.breit, rein = x0 + 1.5 * je;
-  Object.assign(m, { t: zw(r, 3, dauer * .3), ph: r(), g: 1, re: false, x: rein, y: y0 - .05 * je, s, eilig: .8 }); const ende = m.t + zw(r, 60, 200);
-  while (m.t < ende) { W.gehe(m, r, x0 + zw(r, -.85, .7) * je, y0 + zw(r, -.05, .05) * je, true); W.stehe(m, r, zw(r, 3, 9), 0); if (r() < .3) { W.gehe(m, r, rein, y0 - .05 * je, true); W.stueck(m, zw(r, 5, 25), () => null); } }
-  m.eilig = .5; W.gehe(m, r, rein, y0 - .05 * je, true); return [m];
+  const id = "wasserralle", d = new Date(ms), H = st.schilfland?.horst; if (!H || !W.da(id) || r() > W.gern(id, ms, "w") / 9) return null; const m = W.vogel(id, "", d); if (!m) return null; const y0 = st.wl + (st.hoch - st.wl) * H.t, s = W.tiefe(y0), je = 127 * s / SzGrund.schilf.GROSS(st), x0 = H.u * st.breit, Dy = st.hoch - st.wl, R = st.schilfland.inseln.find(i => i.id === "rechtsM"), rein = x0 + 1.1 * je, yr = st.wl + Dy * R.t * .93;   // hinter der Schilfkante, dort sieht man sie nicht
+  Object.assign(m, { t: zw(r, 3, dauer * .3), ph: r(), g: 1, re: false, x: rein, y: yr, s: W.tiefe(yr), eilig: .8 }); const ende = m.t + zw(r, 60, 200);
+  while (m.t < ende) { W.gehe(m, r, x0 + zw(r, -.85, .7) * je, y0 + zw(r, -.05, .05) * je, true); W.stehe(m, r, zw(r, 3, 9), 0); if (r() < .3) { W.gehe(m, r, rein, yr, true); W.stueck(m, zw(r, 5, 25), () => null); } }
+  m.eilig = .5; W.gehe(m, r, rein, yr, true); for (const s of m.S) { const z = s.z; s.z = u => { const o = z(u); return o && o.y < st.wl + Dy * R.t ? { ...o, dickicht: true } : o; }; } return [m];
 }
 return { halm, rohrdommel, ralle };
 })();
