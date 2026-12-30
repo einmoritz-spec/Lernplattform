@@ -21,14 +21,14 @@ let platz = { st: null, l: {} };
 /* Oberkante von etwas, das zwischen den Entfernungen von und bis steht: von oben suchen, ab der Höhe z0 über dem Wasser */
 function spitze(st, T, u, von, bis, z0) {
   const x = st.fluss.ort(u, von).x, y0 = Math.max(0, st.fluss.ort(u, von, z0).y), y1 = st.fluss.ort(u, von, -.02).y; if (x < 6 || x > st.breit - 6) return null;
-  for (let y = y0; y < y1; y++) { const d = T(x, y); if (d >= von && d <= bis && T(x, y + 2) <= bis && T(x, y + 2) >= von) return { x, y: y + 1, m: st.fluss.K.f / d * st.fluss.k, Y: d, u }; } return null;
+  for (let y = y0; y < y1; y++) { const d = T(x, y); if (d >= von && d <= bis && T(x, y + 2) <= bis && T(x, y + 2) >= von) return { x, y: y + 2, m: st.fluss.K.f / d * st.fluss.k, Y: d, u }; } return null;
 }
 const SITZ = {
   stein: st => st.fluss.K.steine.slice(0, 10).concat([st.fluss.K.steine[14]]).filter(s => s[1] < 11).flatMap(([u, Y, g]) => [[u, Y - .8 * g, Y + .8 * g, g * 1.3]]),
   grund: st => { const [u, Y, g] = st.fluss.K.steine[10]; return [[u + .012, Y - .8 * g, Y + .8 * g, g * 1.3]]; },
   ansitz: () => [[.242, 3.6, 4.4, .9], [.222, 3.6, 4.4, .9], [.200, 3.6, 4.5, .9], [.178, 3.6, 4.6, .9]],
   weide: () => [.10, .16, .22, .27, .31, .70, .74, .78, .84, .90].map(u => [u, 4.5, 26, 6]),
-  wurzel: () => [[.905, 2.9, 4.4, .6], [.925, 2.9, 4.2, .6]],
+  wurzel: () => [[.885, 3.15, 3.9, .32], [.862, 3.2, 3.9, .3]],
   steilwand: () => [[.84, 5, 9, .9], [.87, 5, 9, .9]],
 };
 function sitze(st, art) { if (platz.st !== st) platz = { st, l: {} }; const T = window.SzFluss?.tiefe(st); if (!T || !SITZ[art]) return []; return platz.l[art] ||= SITZ[art](st).map(p => spitze(st, T, ...p)).filter(Boolean); }

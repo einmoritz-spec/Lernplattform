@@ -58,7 +58,7 @@ function waten(W, st, r, id, ms, dauer, flach) {
 }
 /* Reiher und Schwarzstorch stehen im flachen Wasser der Bucht, ganz nah */
 function reiher(W, st, r, id, ms, dauer) {
-  const Y = 4.3, d = new Date(ms), m = W.vogel(id, "", d, id, r()); if (!m) return null; const ort = u => O().wasser(st, u, Y), tief = 9; let u = zw(r, .235, .26), p = ort(u); m.t = zw(r, 0, 15); m.Y = Y; m.x = p.x; m.y = p.y; m.s = mass(st, p.y); m.re = true; m.wat = true;
+  const Y = 4.3, d = new Date(ms), m = W.vogel(id, "", d, id, r()); if (!m) return null; const ort = u => O().wasser(st, u, Y), tief = 9; let u = zw(r, .235, .26), p = ort(u); m.t = zw(r, 0, 15); m.Y = 3.5;   /* der tote Ast (3,7 bis 4,3 m) bleibt hinter ihm, sonst verdeckt er den Hals */ m.x = p.x; m.y = p.y; m.s = mass(st, p.y); m.re = true; m.wat = true;
   if (!W.flug(m, W.rand(r, r() < .5, st.wl * .25, st.wl * .45), { x: p.x, y: p.y + tief * m.s }, { s0: m.s * .8, s1: m.s, an: true, zuMitte: true })) return null; W.ringe(m, m.t, p.x, p.y, .7, 3); W.falte(m, false, W.amBoden(m, true)); const ende = dauer * zw(r, .8, .88);
   while (m.t < ende) { W.stehe(m, r, Math.min(zw(r, 14, 40), ende - m.t + 1), ms, true); if (m.t < ende - 30 && r() < .7) { u = zw(r, .23, .27); const x = ort(u).x, a = m.S.length; W.ringe(m, m.t + .6, m.x, m.y, .4); W.gehe(m, r, x, m.y, true); for (const S of m.S.slice(a)) { const f = S.z; S.z = q => ({ ...f(q), boden: false, wat: tief * m.s }); } } }
   W.falte(m, true, W.amBoden(m, true)); W.flug(m, { x: m.x, y: m.y + tief * m.s }, W.rand(r, !m.re, st.wl * .2, st.wl * .4), { s0: m.s, s1: m.s * .75, ab: true, vonMitte: true }); return [m];
