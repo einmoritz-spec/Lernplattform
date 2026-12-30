@@ -56,11 +56,11 @@ window.StartVorab = (() => {
   const IC = { such: ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'), plus: ic("M12 5v14M5 12h14"), rechts: ic("M9 6l6 6-6 6"), haken: ic("M5 12.5l4.5 4.5L19 7"),
     regler: ic('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M18 18h2"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="18" r="2"/>'),
     kal: ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'), blatt: ic("M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6"), tafel: ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>') };
-  /* Grundfarbe der Symbole (bilder/symbol-….svg und -dunkel.svg): so steht die Kachel schon, bevor das Bild da ist */
+  /* Fläche der Kacheln (--k, css/start.css). Die Symbole (bilder/symbol-…-frei.svg) haben selbst keine: so steht die Kachel schon, bevor das Bild da ist, und kann aus Glas sein */
   const KACHEL = { mathe: ["#e0e9fa", "#273650"], deutsch: ["#fbe5e2", "#4b302f"], sachunterricht: ["#deefe6", "#253d35"], schulgarten: ["#ebeedd", "#363d29"], werken: ["#f4e8df", "#41342c"], musik: ["#f7ecd9", "#463a23"], kunst: ["#f7e1ec", "#462c3d"], englisch: ["#dbedf3", "#213b46"], gestalten: ["#ede7f7", "#39324b"], arbeitsblatt: ["#e4e6e8", "#2c3138"] };
-  const adresse = (id, d) => `bilder/symbol-${id}${d ? "-dunkel" : ""}.svg`, LEER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+  const adresse = (id, d) => `bilder/symbol-${id}-frei${d ? "-dunkel" : ""}.svg`, LEER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
   /* helles und dunkles Symbol; css/start.css blendet je nach Modus eines aus */
-  const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="background:${KACHEL[id][d]}"` : ""}>`).join("");
+  const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="--k:${KACHEL[id][d]}"` : ""}>`).join("");
   const WT = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"], MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   const kw = d => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())), n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); };
   /* Schnellzugriffe: volles Wort am Computer, kurzes in der schwebenden Pille am Handy (css/start.css) */
@@ -92,7 +92,7 @@ window.StartVorab = (() => {
   function sichern() {
     if (an || !document.body.classList.contains("startseite") || document.body.classList.contains("st-bearb")) return;
     const f = $(".st-fest")?.textContent || "", z = window.Szene?.zustand(), w = $$("#stRaster>.stw").filter(s => !s.querySelector(".stw-lade"));
-    merken({ fest: { tag: heute(new Date()), name: f, liste: z?.feste || [] }, weiter: $$("#stWeiter:not([hidden]) .st-wk>a").length, ...(w.length ? { platz: { breite: innerWidth, w: w.map(s => ({ id: s.dataset.id, g: (/\bg([SML])\b/.exec(s.className) || [])[1], h: s.offsetHeight })) } } : {}) });
+    merken({ faecher: $$(".st-app").length || lies(LS)?.faecher, fest: { tag: heute(new Date()), name: f, liste: z?.feste || [] }, weiter: $$("#stWeiter:not([hidden]) .st-wk>a").length, ...(w.length ? { platz: { breite: innerWidth, w: w.map(s => ({ id: s.dataset.id, g: (/\bg([SML])\b/.exec(s.className) || [])[1], h: s.offsetHeight })) } } : {}) });
   }
   addEventListener("pagehide", sichern); addEventListener("hashchange", () => sichern()); document.addEventListener("visibilitychange", () => document.hidden && sichern());
 

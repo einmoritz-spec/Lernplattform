@@ -11,6 +11,7 @@ body.startseite .reiter{visibility:hidden}
 .sym-d{display:none!important}
 html.gs-dunkel .sym-h{display:none!important}
 html.gs-dunkel .sym-d{display:block!important}
+:is(.st-app,.st-dock) img{background-color:var(--k)}
 html.gs-dunkel .st-app img,html.gs-dunkel .st-dock img{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 8px 22px rgba(0,0,0,.3)}
 
 /* Ohne Widgets */
@@ -511,10 +512,15 @@ body.st-bearb .st-seite{padding-right:340px}
   /* Schnellzugriffe als frei stehende Pille unten, wie die Reiter der Themenseiten: immer da, ohne zu scrollen.
      --st-pille ist der Platz, den sie samt Abstand unten braucht */
   body.startseite{--st-rand:max(12px,env(safe-area-inset-bottom));--st-pille:calc(62px + var(--st-rand))}
-  body.startseite .st-ohne .st-akt{position:fixed;left:12px;right:12px;bottom:var(--st-rand);z-index:40;box-sizing:border-box;height:62px;max-width:460px;margin:0 auto;padding:4px;flex-wrap:nowrap;gap:0;border-radius:31px;background:var(--st-pille-grund,color-mix(in srgb,var(--karte) 88%,transparent));-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 0 0 1px var(--linie),0 10px 30px rgba(20,30,50,.18),0 2px 6px rgba(20,30,50,.08)}
-  /* In der Landschaft ohne Milchglas (Tempo), dafür fast deckend, damit Durchlaufendes nicht stört */
-  body.startseite.sz{--st-pille-grund:rgba(255,255,255,.985)}
-  body.startseite.sz.hg-glas-dunkel{--st-pille-grund:rgba(38,46,72,.985)}
+  body.startseite .st-seite.st-ohne .st-akt{position:fixed;left:12px;right:12px;bottom:var(--st-rand);z-index:40;box-sizing:border-box;height:62px;max-width:460px;margin:0 auto;padding:4px;flex-wrap:nowrap;gap:0;border-radius:31px;background:var(--st-pille-grund,color-mix(in srgb,var(--karte) 88%,transparent));-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 0 0 1px var(--linie),0 10px 30px rgba(20,30,50,.18),0 2px 6px rgba(20,30,50,.08)}
+  /* Glas mit echter Unschärfe, damit Durchlaufendes beim Scrollen nicht stört. Bei fallendem Schnee kostet das: nur auf diesem schmalen Streifen, nirgends sonst */
+  body.startseite.hg{--st-pille-grund:linear-gradient(rgba(255,255,255,.42),rgba(255,255,255,.26));--st-kante:rgba(255,255,255,.75)}
+  body.startseite.hg.hg-glas-dunkel{--st-pille-grund:linear-gradient(rgba(160,180,235,.17),rgba(150,170,225,.10));--st-kante:rgba(255,255,255,.2)}
+  body.startseite.hg .st-seite.st-ohne .st-akt{-webkit-backdrop-filter:blur(14px) saturate(1.4)!important;backdrop-filter:blur(14px) saturate(1.4)!important;box-shadow:inset 0 0 0 1px var(--st-kante),0 6px 22px rgba(30,45,80,.10)}
+  /* Fächer als getöntes Milchglas, damit das Bild wirkt und nicht die Kacheln. Ohne echte Unschärfe (Tempo): dahinter liegt nur der ruhige Auslauf der Landschaft.
+     js/nah.js (platte) liest Farbe und Schimmer für den Blick aus der Nähe */
+  body.startseite.hg .st-app img{background-color:color-mix(in srgb,var(--k) 72%,transparent);background-image:linear-gradient(155deg,rgba(255,255,255,.5),rgba(255,255,255,.04) 55%,rgba(255,255,255,.18));box-shadow:inset 0 0 0 1px rgba(255,255,255,.6),0 4px 14px rgba(40,60,110,.07)}
+  body.startseite.hg:is(.hg-glas-dunkel,.sz-nacht) .st-app img{background-image:linear-gradient(155deg,rgba(255,255,255,.13),rgba(255,255,255,.02) 55%,rgba(255,255,255,.06));box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 4px 14px rgba(0,0,0,.18)}
   .st-akt>:is(a,button){flex:1 1 0;min-width:0;height:54px;flex-direction:column;justify-content:center;gap:2px;padding:0 4px;border-radius:27px;font-size:12px;font-weight:700;line-height:1.25;white-space:nowrap}
   .st-akt>:is(a,button) svg{width:23px;height:23px}
   .st-akt .lang{display:none}
