@@ -4,7 +4,7 @@
      NahSaeuger3d.vorab(gl)  Zeichenprogramme in Ruhe übersetzen */
 window.NahSaeuger3d = (() => {
 "use strict";
-const ORT = "bilder/tiere/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x));
+const ORT = (window.BILDORT || "") + "bilder/tiere/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x));
 /* Namen der Startseite, die auf dem Datenblatt anders heißen. Was hier und dort fehlt, bleibt beim alten Modell */
 const NAMEN = { fuchs: "rotfuchs", "fuchs-winter": "rotfuchs-winter", "fuchs-jung": "rotfuchs-jung", hase: "feldhase", hirsch: "rothirsch", marder: "baummarder", otter: "fischotter", reh: "rehbock" };
 /* Womit das Tier anfängt, damit es zur Haltung auf der Startseite passt. Die erste Tätigkeit, die es kann, gilt */
