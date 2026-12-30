@@ -11,6 +11,7 @@ WI, HE, FR, SO = [JA == j for j in ("winter", "herbst", "fruehling", "sommer")]
 import json
 FORMAT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'format.json')))
 K = FORMAT[FO]; W, H = K["W"], K["H"]; f = K["m"] * 3.0; AUGE = (K["wl"] - K["yh"]) / K["m"]; FERN = 1.0
+YN = 1.05 if FO != 'tablet' else .5   # nächster Boden: das hohe Bild des Tablets schaut steiler nach unten
 X_ = lambda u, Y: (np.asarray(u) - .5) * W / f * Y
 def glatt(T):
     a = np.array(T, float); Yq = np.linspace(a[0, 0], a[-1, 0], 900); from scipy.interpolate import PchipInterpolator; p = PchipInterpolator(a[:, 0], a[:, 1]); return lambda Y: np.where(Y < a[0, 0], a[0, 1], p(np.clip(Y, a[0, 0], a[-1, 0])))
@@ -62,7 +63,7 @@ def m_erde():
     return n.fertig(n.flaeche(fb, .85, n.buckel(n.rausch(22, 7, .65), .6, .03), .2), .97 * S1, .42, .78)
 # ---------------------------------------------------------------- Gelände: feines Netz in Bildanteilen
 def gelaende():
-    nu, ny = 720, 620; u = np.linspace(-.45, 1.45, nu); Y = 1.05 * (130 / 1.05) ** np.linspace(0, 1, ny); U, YY = np.meshgrid(u, Y); XX = X_(U, YY); Z = boden(XX, YY); dl, dr = am_land(XX, YY)
+    nu, ny = 720, 620; u = np.linspace(-.45, 1.45, nu); Y = YN * (130 / YN) ** np.linspace(0, 1, ny); U, YY = np.meshgrid(u, Y); XX = X_(U, YY); Z = boden(XX, YY); dl, dr = am_land(XX, YY)
     kies = ss(3.4, 4.8, YY) * (1 - ss(10, 13, YY)) * (1 - ss(1.4, 2.4, dl)) * (dl > -.3); st = ss(6.4, 8, YY) * (1 - ss(12, 14.5, YY)); wand = st * (dr > -.1) * (1 - ss(.30, .46, dr + (fbm(YY * 3, YY * 0) - .5) * .25)); gr = np.where(dl > 0, ss(.15, .6, dl) * (1 - kies), ss(.1, .4, dr)) * (1 - wand)
     ein = wand * (fbm(XX * 6, Z * 14 + YY * 2) - .5) * .12; V = np.stack([XX + ein, YY, Z + wand * (fbm(YY * 5, Z * 3) - .5) * .1], -1).reshape(-1, 3); i = (np.arange(ny - 1)[:, None] * nu + np.arange(nu - 1)[None]).ravel(); F = np.stack([i, i + 1, i + nu + 1, i + nu], 1)
     netz("gelaende", V, F, m_erde(), np.stack([gr, kies, wand], -1).reshape(-1, 3), True)
@@ -85,19 +86,19 @@ def kies(n, y0, y1, wo, a, b, tief=.25, p=2.2):
 unterw = lambda X, Y, z, dl, dr: (z < .015) & (dl < .05) & (dr < .05)
 fleck = lambda X, Y: fbm(X * 1.7 + 3, Y * 1.7, 3)
 q = {"breit": 1, "tablet": .75}.get(FO, .45)
-kies(int(60000 * q), 1.1, 5, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .36, .95, .35), .007, .034)
-kies(int(16000 * q), 1.1, 9, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .47, .75, .05), .03, .085)
+kies(int(60000 * q), min(1.1, YN + .05), 5, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .36, .95, .35), .007, .034)
+kies(int(16000 * q), min(1.1, YN + .05), 9, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .47, .75, .05), .03, .085)
 kies(int(2600 * q), 1.3, 14, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .45, .45, .08), .08, .17, .3)
 bank = lambda X, Y, z, dl, dr: (Y > 3.5) & (Y < 12.5) & (dl > -.3) & (dl < 2.3)
 kies(int(60000 * q), 3.5, 12.5, lambda X, Y, z, dl, dr: bank(X, Y, z, dl, dr) * (1 - ss(1.5, 2.3, dl)) * .95, .015, .07)
 kies(int(9000 * q), 3.5, 12.5, lambda X, Y, z, dl, dr: bank(X, Y, z, dl, dr) * (1 - ss(1.3, 2.4, dl)) * .5, .05, .16)
-kies(int(16000 * q), 1.05, 3.8, lambda X, Y, z, dl, dr: (((dl > -.05) & (dl < .30)) | ((dr > -.05) & (dr < .10))) * .8, .008, .045)
+kies(int(16000 * q), YN, 3.8, lambda X, Y, z, dl, dr: (((dl > -.05) & (dl < .30)) | ((dr > -.05) & (dr < .10))) * .8, .008, .045)
 # große Steine: u, Y, Größe, z des Mittelpunkts. Trittsteine für Wasseramsel und Gebirgsstelze
 ST = K['steine'] if not RUHIG else [K['steine'][i] for i in (0, 3, 7, 10, 12)]; MOOS = []
 # Der Stein ist so groß, dass er vom Bett bis über das Wasser reicht: g ist die sichtbare Breite
 for i, (u, Y, g, _) in enumerate(ST):
     d = -min(0., float(boden(X_(u, Y), Y))); G = max(g * 1.15, (d + g * .44) / .60); q0 = np.array([float(X_(u, Y)), Y, g * .44 - G * .30]); gi = rng.random() * 6; ne = fl(1, .10); streue(f"gross{i}", brocken[i % len(brocken)], q0[None], [G], gier=gi, neig=ne); Q, M = oberseite(brocken[i % len(brocken)], q0, G, gi, ne[0], int(26000 * min(1, G)), saat=i, dichte=(.50, .57, .47, .62)[i % 4]); MOOS.append((Q, M))
-P = punkte(int(130000 * q), 1.1, 3.6, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .30, .9, .4)); g = .004 + .010 * rng.random(len(P)); P[:, 2] += g * .1; verteile("grus", kiesel[:6], P, g, neig=fl(len(P)))
+P = punkte(int(130000 * q), min(1.1, YN + .05), 3.6, lambda X, Y, z, dl, dr: unterw(X, Y, z, dl, dr) * np.where(fleck(X, Y) > .30, .9, .4)); g = .004 + .010 * rng.random(len(P)); P[:, 2] += g * .1; verteile("grus", kiesel[:6], P, g, neig=fl(len(P)))
 STU = [(.52, 2.95, .22), (.31, 2.95, .20), (.41, 2.75, .13), (.60, 2.35, .12), (.70, 3.1, .22), (.215, 2.75, .13), (.36, 2.5, .30), (.56, 2.15, .26), (.63, 2.75, .36), (.75, 2.6, .30), (.80, 3.3, .40), (.47, 3.4, .28), (.265, 2.7, .16), (.69, 4.3, .4), (.42, 2.0, .16), (.86, 2.3, .24), (.585, 3.9, .34)]
 for i, (u, Y, g) in enumerate(STU): p = P1(u, Y, g * .16); p[0, 2] = min(p[0, 2], -.03 - g * .30); streue(f"grund{i}", (glattst + brocken[:2])[i % 8], p, [g], gier=rng.random() * 6, neig=fl(1, .15))
 uhr("Steine")

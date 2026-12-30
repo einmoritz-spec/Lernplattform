@@ -51,7 +51,7 @@ void main(){
       vec2 sp=vec2(p.x+n.x*f*.32,Bild.y-p.y-n.y*f*.42-abs(n.y)*f*.12); sp.y=min(sp.y,Bild.y-yh-1.); vec4 r=vec4(0.); float sg=5.+16.*smoothstep(0.,.12,fs)+9.*schnell, gw=0.; for(int i=-2;i<=2;i++){ float k=float(i)*.9, g=exp(-k*k*.5); vec4 z=textureLod(spiegel,clamp(uvB(vec2(sp.x+k*.7,min(sp.y+k*sg,Bild.y-p.y-1.))),vec2(.002),vec2(.998)),1.8); r+=vec4(z.rgb*z.a,z.a)*g; gw+=g; } r/=gw; r.rgb/=max(r.a,.001); vec3 him=lin(himmel(clamp((Bild.y-yh-sp.y)/f*1.5+.03,0.,1.)));
       vec3 rf=mix(him,lin(r.rgb)*(himmelL*.62+sonneL*.52),r.a); c=mix(innen,rf,F0);
       /* Glitzern der Sonne */
-      float gl=pow(max(0.,1.-length(vec2((p.x-sonneXY.x)/f*1.1+n.x*2.2,n.y*1.5-.10-tief*.02))*2.3),14.)*smoothstep(.5,.75,texture(wellen,o*vec2(2.1,2.6)+t*vec2(-.12,.08)).a); c+=lin(schein)*gl*sonneAn*(1.2+2.*tief);
+      vec2 gw2=texture(wellen,vec2(o.x*1.9-t*.42,o.y*2.6+t*.06)).rg-.5; float dx=(p.x-sonneXY.x)/f*(3.2-1.4*tief)+gw2.x*.9, gl=exp(-dx*dx*3.)*(smoothstep(.10,.30,gw2.y+n.y*1.5)*.9+.05); c+=lin(schein)*gl*sonneAn*(.75+1.8*tief);
       /* Schaum */
       float ko=texture(wellen,vec2(o.x*.55-t*.13,o.y*.8)).a*.55+texture(wellen,vec2(o.x*2.3-t*.3,o.y*2.9)).a*.45; sch=clamp(sch,0.,1.3)*smoothstep(.40,.70,ko+sch*.16); c=mix(c,(himmelL*.85+sonneL*.55)*vec3(.93,.96,.98),clamp(sch,0.,1.)*.82);
       /* feiner nasser Saum am Ufer */
@@ -142,8 +142,8 @@ function fertig(st) {
   const P = st.fluss, K = P.K, h = st.h, { himmelL, sonneL } = lichter(st), c = v => v.map(x => klemm(x / 255)), W = { fruehling: [104, 134, 112], sommer: [92, 126, 98], herbst: [118, 120, 82], winter: [98, 128, 134] }[st.jahr];
   gl.useProgram(pr); textur("farbe", 0, b.farbe); textur("lage", 1, b.lage); textur("spiegel", 2, b.spiegel);
   const S = K.steine.flatMap(([u, Y, g, s]) => [(u - .5) * K.W / K.f * Y, Y, g * .5, s]); while (S.length < 64) S.push(0, 0, 0, 0);
-  werte = { Bild: [K.W, K.H], Los: [P.x0, P.y0], mass: P.k, f: K.f, yh: K.yh, wl: K.wl, auge: K.auge, tief: h.tief, nacht: h.nacht, winter: +(st.jahr === "winter"), sonneAn: st.zeit && st.g.sonne ? klemm((h.H + 1) / 4) : 0, held: st.held ? st.held + P.aus[0] : 0, ende: st.held ? st.hoch - 6 : 1, trueb: { fruehling: 1.1, sommer: .95, herbst: 1.05, winter: .85 }[st.jahr],
-    himmelL, sonneL, oben: c(h.farben[0]), mitte: c(h.farben[1]), hor: c(h.farben[2]), schein: c(h.schein), wasser: c(W), grund: c(st.grund), steine: S, sonneXY: [(st.g.x - P.x0) / P.k, 0] };
+  werte = { Bild: [K.W, K.H], Los: [P.x0, P.y0], mass: P.k, f: K.f, yh: K.yh, wl: K.wl, auge: K.auge, tief: h.tief, nacht: h.nacht, winter: +(st.jahr === "winter"), sonneAn: !st.zeit ? 0 : st.g.sonne ? klemm((h.H + 1) / 4) : h.nacht * st.mondhell * .3, held: st.held ? st.held + P.aus[0] : 0, ende: st.held ? st.hoch - 6 : 1, trueb: { fruehling: 1.1, sommer: .95, herbst: 1.05, winter: .85 }[st.jahr],
+    himmelL, sonneL, oben: c(h.farben[0]), mitte: c(h.farben[1]), hor: c(h.farben[2]), schein: st.zeit && !st.g.sonne ? [.80, .87, 1] : c(h.schein), wasser: c(W), grund: c(st.grund), steine: S, sonneXY: [(st.g.x - P.x0) / P.k, 0] };
   { const k = K.id || F.format(st).id; if (strom?.k !== k) { if (strom) gl.deleteTexture(strom.t); strom = { k, t: vorab(FV, 800, Math.round(800 * K.H / K.W), false, { G: [800, Math.round(800 * K.H / K.W)], Bild: werte.Bild, f: K.f, yh: K.yh, auge: K.auge, steine: S }) }; } } lege("wellen", 3, weltT); lege("strom", 4, strom.t);
   /* Land: einmal in voller Schärfe malen und auf die ruhige Leinwand übertragen */
   const d = Math.min(2, devicePixelRatio || 1); bb = st.breit; bh = st.hoch; el.width = Math.round(bb * d); el.height = Math.round(bh * d); wa.width = el.width; wa.height = el.height; werte.Ecke = [0, 0]; alle(d, 0); setze("T", 33.5); gl.drawArrays(gl.TRIANGLES, 0, 3); el.getContext("2d").drawImage(wa, 0, 0);
