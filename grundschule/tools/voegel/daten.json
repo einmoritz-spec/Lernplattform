@@ -62,7 +62,15 @@
    "salzwiese": 1,
    "himmel": 1
   },
-  "stufe": 2
+  "stufe": 2,
+  "schilf": 7,
+  "sf": [
+   "wasser",
+   "gasse",
+   "bucht",
+   "totholz",
+   "luft"
+  ]
  },
  "krickente": {
   "name": "Krickente",
@@ -120,6 +128,12 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/krickente",
    "https://de.wikipedia.org/wiki/Krickente"
+  ],
+  "schilf": 5,
+  "sf": [
+   "bucht",
+   "gasse",
+   "schlamm"
   ]
  },
  "knaekente": {
@@ -173,6 +187,11 @@
   "satz": "Im Winter zieht diese kleine Ente nach Afrika und überquert dabei sogar die Sahara.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/knaekente"
+  ],
+  "schilf": 4,
+  "sf": [
+   "bucht",
+   "gasse"
   ]
  },
  "pfeifente": {
@@ -294,6 +313,11 @@
   "satz": "Selbst das Männchen wirkt schlicht, doch ein weißes Feld im Flügel verrät die Art.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schnatterente"
+  ],
+  "schilf": 5,
+  "sf": [
+   "wasser",
+   "gasse"
   ]
  },
  "spiessente": {
@@ -403,6 +427,11 @@
   "satz": "Gebrütet wird sogar in Hochmooren, die nach dem Torfabbau wieder vernässt wurden.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/loeffelente"
+  ],
+  "schilf": 3,
+  "sf": [
+   "bucht",
+   "wasser"
   ]
  },
  "brandgans": {
@@ -529,6 +558,10 @@
   "satz": "Vor 200 Jahren wäre eine Brut in Mitteleuropa noch eine echte Sensation gewesen.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/reiherente"
+  ],
+  "schilf": 4,
+  "sf": [
+   "wasser"
   ]
  },
  "tafelente": {
@@ -585,6 +618,11 @@
   "satz": "Ihr lateinischer Beiname bedeutet Wildbret, denn sie wurde früher gern verspeist.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/tafelente"
+  ],
+  "schilf": 4,
+  "sf": [
+   "wasser",
+   "gasse"
   ]
  },
  "schellente": {
@@ -697,6 +735,10 @@
   "satz": "Auffallend viele ihrer Eier landen in fremden Nestern und werden dort ausgebrütet.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kolbenente"
+  ],
+  "schilf": 2,
+  "sf": [
+   "wasser"
   ]
  },
  "gaensesaeger": {
@@ -863,6 +905,11 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/haubentaucher",
    "https://de.wikipedia.org/wiki/Haubentaucher"
+  ],
+  "schilf": 7,
+  "sf": [
+   "wasser",
+   "gasse"
   ]
  },
  "zwergtaucher": {
@@ -918,6 +965,11 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zwergtaucher",
    "https://de.wikipedia.org/wiki/Zwergtaucher"
+  ],
+  "schilf": 6,
+  "sf": [
+   "bucht",
+   "gasse"
   ]
  },
  "blaesshuhn": {
@@ -965,6 +1017,12 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/blaesshuhn",
    "https://en.wikipedia.org/wiki/Eurasian_coot"
+  ],
+  "schilf": 9,
+  "sf": [
+   "gasse",
+   "wasser",
+   "bucht"
   ]
  },
  "teichhuhn": {
@@ -1012,6 +1070,13 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/teichhuhn",
    "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/teichhuhn/"
+  ],
+  "schilf": 8,
+  "sf": [
+   "gasse",
+   "bucht",
+   "kante",
+   "totholz"
   ]
  },
  "hoeckerschwan": {
@@ -1068,7 +1133,12 @@
    "salzwiese": 0,
    "himmel": 1
   },
-  "stufe": 2
+  "stufe": 2,
+  "schilf": 4,
+  "sf": [
+   "wasser",
+   "luft"
+  ]
  },
  "graugans": {
   "name": "Graugans",
@@ -1124,7 +1194,14 @@
    "himmel": 2
   },
   "stufe": 1,
-  "wald": 1
+  "wald": 1,
+  "schilf": 5,
+  "sf": [
+   "wasser",
+   "bucht",
+   "kante",
+   "luft"
+  ]
  },
  "kormoran": {
   "name": "Kormoran",
@@ -1242,7 +1319,14 @@
    "salzwiese": 1,
    "himmel": 1
   },
-  "stufe": 2
+  "stufe": 2,
+  "schilf": 5,
+  "sf": [
+   "kante",
+   "bucht",
+   "schlamm",
+   "luft"
+  ]
  },
  "silberreiher": {
   "name": "Silberreiher",
@@ -1289,6 +1373,12 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/silberreiher",
    "https://de.wikipedia.org/wiki/Silberreiher"
+  ],
+  "schilf": 4,
+  "sf": [
+   "kante",
+   "bucht",
+   "luft"
   ]
  },
  "weissstorch": {
@@ -1384,7 +1474,12 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/kranich",
    "https://de.wikipedia.org/wiki/Kranich"
   ],
-  "wald": 1
+  "wald": 1,
+  "schilf": 2,
+  "sf": [
+   "luft",
+   "kante"
+  ]
  },
  "lachmoewe": {
   "name": "Lachmöwe",
@@ -1447,7 +1542,12 @@
    "salzwiese": 2,
    "himmel": 3
   },
-  "stufe": 1
+  "stufe": 1,
+  "schilf": 2,
+  "sf": [
+   "luft",
+   "wasser"
+  ]
  },
  "kiebitz": {
   "name": "Kiebitz",
@@ -2147,6 +2247,11 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/eisvogel",
    "https://de.wikipedia.org/wiki/Eisvogel"
+  ],
+  "schilf": 4,
+  "sf": [
+   "knick",
+   "totholz"
   ]
  },
  "wiedehopf": {
@@ -3902,7 +4007,11 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Baumfalke"
   ],
-  "wald": 1
+  "wald": 1,
+  "schilf": 2,
+  "sf": [
+   "luft"
+  ]
  },
  "bekassine": {
   "name": "Bekassine",
@@ -3948,6 +4057,11 @@
   "satz": "Beim Sturzflug summen ihre Schwanzfedern.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Bekassine"
+  ],
+  "schilf": 3,
+  "sf": [
+   "schlamm",
+   "kante"
   ]
  },
  "bienenfresser": {
@@ -4995,6 +5109,11 @@
   "satz": "Männchen und Weibchen sehen fast gleich aus, das ist bei Enten ungewöhnlich.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Moorente"
+  ],
+  "schilf": 2,
+  "sf": [
+   "gasse",
+   "bucht"
   ]
  },
  "nachtigall": {
@@ -5398,7 +5517,11 @@
    "salzwiese": 1,
    "himmel": 2
   },
-  "stufe": 3
+  "stufe": 3,
+  "schilf": 5,
+  "sf": [
+   "luft"
+  ]
  },
  "rostgans": {
   "name": "Rostgans",
@@ -5538,6 +5661,11 @@
   "satz": "Die Küken reiten auf dem Rücken ihrer Eltern.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Rothalstaucher"
+  ],
+  "schilf": 2,
+  "sf": [
+   "gasse",
+   "wasser"
   ]
  },
  "saatkraehe": {
@@ -5683,6 +5811,11 @@
   "satz": "Die Küken werden in den ersten Tagen auf dem Rücken der Eltern gefüttert.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Schwarzhalstaucher"
+  ],
+  "schilf": 2,
+  "sf": [
+   "wasser",
+   "gasse"
   ]
  },
  "schwarzspecht": {
