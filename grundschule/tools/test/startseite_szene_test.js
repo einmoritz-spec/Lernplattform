@@ -22,12 +22,12 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   await Promise.all([async () => {
   /* 1. Winter und Fest */
   let p = await neu("2026-12-20T16:20:00+01:00"), d = await da(p);
-  ok("Szene ist von Anfang an da", d.himmel && d.sz && d.hg && !d.schlicht, d); ok("Schnee auf den Symbolen", d.kappen > 6, d.kappen); ok("vier Kerzen", await p.locator(".kerze").count() === 4); ok("Name neben der Woche", d.kw === "KW 51 · 4. Advent", d.kw); await bild(p, "advent");
+  ok("Szene ist von Anfang an da", d.himmel && d.sz && d.hg && !d.schlicht, d); ok("Schnee auf den Symbolen", d.kappen > 6, d.kappen); ok("vier Kerzen", await p.locator(".kerze").count() === 4); ok("Name über dem Datum", d.kw === "4. Advent", d.kw); await bild(p, "advent");
   await p.locator('[data-sz="kerze1"]').click(); ok("Kerze geht aus", await p.locator(".flamme").count() === 3);
   await auf(p); await bild(p, "einstellungen");
   /* 2. Schalter einzeln */
-  await klick(p, '[data-szf="advent"]'); d = await da(p); ok("Fest einzeln aus", !(await p.locator(".kerze").count()) && d.kw !== "KW 51 · 4. Advent", d); ok("Einstellungen bleiben offen", await p.isVisible("#faecher"));
-  await klick(p, '[data-szk="feste"]'); d = await da(p); ok("Feste aus", d.kw === "KW 51" && !d.feste, d);
+  await klick(p, '[data-szf="advent"]'); d = await da(p); ok("Fest einzeln aus", !(await p.locator(".kerze").count()) && d.kw !== "4. Advent", d); ok("Einstellungen bleiben offen", await p.isVisible("#faecher"));
+  await klick(p, '[data-szk="feste"]'); d = await da(p); ok("Feste aus", d.kw === "" && !d.feste, d);
   await klick(p, '[data-szk="spiel"]'); d = await da(p); ok("Bewegung aus", d.kappen === 0 && await p.evaluate(() => document.body.classList.contains("sz-ruhe")), d);
   await klick(p, '[data-szk="zeit"]'); ok("Tageszeit aus: heller Mittag", await p.evaluate(() => !document.body.classList.contains("sz-nacht") && Szene.zustand().jahr === "winter"));
   await klick(p, '[data-szk="jahr"]'); d = await da(p); ok("alles aus: schlichte Seite", !d.himmel && !d.sz && !d.hg, d);
@@ -55,7 +55,7 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   const ferien = async (land, tag) => { const p = await neu(tag, { vorher: { "gsp.land": land } }); await p.waitForTimeout(400); const r = (await da(p)).kw; if (land === "th") await bild(p, "sommerferien"); await p.context().close(); return r; };
   const kal = require("../../daten/kalender.json").laender, erster = l => kal[l].ferien.find(x => /sommer/i.test(x[2]) && x[0].startsWith("2027"))[0];
   const [th, he] = await Promise.all([ferien("th", erster("TH") + "T12:00:00+02:00"), ferien("he", erster("TH") + "T12:00:00+02:00")]);
-  ok("Sommerferien nach Bundesland", / · Sommerferien$/.test(th) && (/ · Sommerferien$/.test(he) === (Math.abs(new Date(erster("TH")) - new Date(erster("HE"))) <= 3 * 864e5)), [th, he, erster("TH"), erster("HE")]);
+  ok("Sommerferien nach Bundesland", th === "Sommerferien" && ((he === "Sommerferien") === (Math.abs(new Date(erster("TH")) - new Date(erster("HE"))) <= 3 * 864e5)), [th, he, erster("TH"), erster("HE")]);
 
   }, async () => {
   /* 6. Widgets, dunkler Modus, Handy, wenig Bewegung */
@@ -86,8 +86,17 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
     const o = await m(); ok(n + ": Fächer liegen unter der Landschaft", o.held && !o.quer && o.app >= o.see - 30, o); ok(n + ": kein Milchglas", o.glas === "none", o.glas);
     const blau = await p.evaluate(() => [...document.querySelectorAll(".st-seite a,.st-seite button")].filter(e => { const s = getComputedStyle(e); return s.webkitTapHighlightColor !== "rgba(0, 0, 0, 0)" || s.userSelect !== "none"; }).length); ok(n + ": keine blaue Fläche beim Antippen", blau === 0, blau);
     /* Vögel und Pfähle scrollen mit der Landschaft, noch bevor ein neues Bild gerechnet ist. Die Ebene macht die Seite nicht länger */
+    await p.addStyleTag({ content: ".st-seite{margin-bottom:300px}" }); /* ohne Widgets passt sonst alles auf einen Blick */
     const e = await p.evaluate(() => { const q = s => document.querySelector("#szHimmel>" + s), lang = () => document.documentElement.scrollHeight, ab = () => q(".sz-ti").getBoundingClientRect().top - q(".sz-la").getBoundingClientRect().top, vor = ab(); scrollTo(0, 120); const y = scrollY, nach = ab(); scrollTo(0, 0); const mit = lang(); q(".sz-ti").style.display = "none"; const ohne = lang(); q(".sz-ti").style.display = ""; return { y, vor, nach, mit, ohne }; }); ok(n + ": Vögel bleiben beim Scrollen in der Landschaft", e.y > 0 && e.vor === 0 && e.nach === 0 && e.mit === e.ohne, e);
     await p.evaluate(() => scrollTo(0, 500)); await p.waitForTimeout(200); const u = await m(); ok(n + ": Statusleiste folgt der Seite", u.thema !== o.thema || await p.evaluate(() => scrollY < 200), [o.thema, u.thema]); await p.context().close(); }
+  /* Handy: Schnellzugriffe als schwebende Pille, alles ohne Scrollen zu erreichen, Kerzen stehen darauf */
+  for (const [width, height] of [[360, 640], [360, 740], [412, 780], [430, 932]]) { p = await neu("2026-12-20T12:00:00+01:00", { viewport: { width, height }, hasTouch: true, isMobile: true, vorher: { "gsp.szene": { ort: "see" } } }); await p.waitForSelector("#szHimmel.da"); const n = `Pille ${width}×${height}`;
+    const m = await p.evaluate(() => { const a = document.querySelector(".st-akt").getBoundingClientRect(), k = [...document.querySelectorAll(".kerze")].map(e => e.getBoundingClientRect()), apps = Math.max(...[...document.querySelectorAll(".st-app")].map(e => e.getBoundingClientRect().bottom)); return { rollt: document.documentElement.scrollHeight - innerHeight, unten: innerHeight - a.bottom, luft: a.top - apps, eng: [...document.querySelectorAll(".st-akt>a,.st-akt>button")].filter(e => e.scrollWidth > e.clientWidth || e.offsetHeight < 44).length, namen: [...document.querySelectorAll(".st-akt>a,.st-akt>button")].map(e => e.innerText.trim()).join(), kerzen: k.every(b => b.left >= a.left + 20 && Math.abs(b.bottom - a.top) < 6 && b.top >= apps - 4), zahl: k.length }; });
+    ok(n + ": ohne Scrollen, unter den Fächern", m.rollt <= 0 && m.unten >= 10 && m.unten <= 40 && m.luft >= 0, m); ok(n + ": vier Knöpfe mit kurzem Wort", !m.eng && m.namen === "Neues Blatt,Tafel,Planen,Widgets", m); ok(n + ": Kerzen stehen auf der Pille", m.kerzen && (height < 700 || m.zahl === 4), m);
+    const g = await p.evaluate(() => { const a = s => (/([\d.]+)\)$/.exec(s) || [])[1], k = getComputedStyle(document.querySelector(".st-app img:not([src*=dunkel])")), l = getComputedStyle(document.querySelector(".st-akt")); return { kachel: k.backgroundColor, frei: [...document.querySelectorAll(".st-app img")].every(i => /-frei/.test(i.src)), leiste: l.backgroundColor, verlauf: l.backgroundImage }; });
+    ok(n + ": keine zweite Lupe im Kopf", !(await p.isVisible("#kSuche")) && await p.isVisible(".st-such"));
+    ok(n + ": Fächer und Leiste aus Glas", /\/ 0\.\d+\)|, 0\.\d+\)/.test(g.kachel) && g.frei && g.leiste === "rgba(0, 0, 0, 0)" && /gradient/.test(g.verlauf), g); if (height > 700 && height < 800) ok(n + ": Fächer enden knapp über der Leiste", m.luft < 56, m);
+    await p.locator("#stAnpassen").tap(); await p.waitForTimeout(300); ok(n + ": Widgets geht auf", await p.locator(".st-schub,.st-wi").count() > 0); await p.context().close(); }
   p = await neu("2027-01-19T11:00:00+01:00", { reducedMotion: "reduce" }); ok("wenig Bewegung wird geachtet", await p.evaluate(() => !Szene.bewegt() && document.getAnimations().filter(a => /^sz-/.test(a.animationName)).length === 0)); await p.context().close();
   p = await neu("2027-07-07T21:35:00+02:00"); ok("Tempo je Neuzeichnen", await p.evaluate(() => { const t = performance.now(); Szene.zeichne(); return performance.now() - t; }) < 400); await bild(p, "sommerabend"); await p.context().close();
   }].map(f => f()));

@@ -4,7 +4,7 @@
      NahSaeuger3d.vorab(gl)  Zeichenprogramme in Ruhe übersetzen */
 window.NahSaeuger3d = (() => {
 "use strict";
-const ORT = "bilder/tiere/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x));
+const ORT = (window.BILDORT || "") + "bilder/tiere/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x));
 /* Namen der Startseite, die auf dem Datenblatt anders heißen. Was hier und dort fehlt, bleibt beim alten Modell */
 const NAMEN = { fuchs: "rotfuchs", "fuchs-winter": "rotfuchs-winter", "fuchs-jung": "rotfuchs-jung", hase: "feldhase", hirsch: "rothirsch", marder: "baummarder", otter: "fischotter", reh: "rehbock" };
 /* Womit das Tier anfängt, damit es zur Haltung auf der Startseite passt. Die erste Tätigkeit, die es kann, gilt */
@@ -48,8 +48,8 @@ function amStamm(a, geruest) { const F = Saeuger3D.leben(1, { art: a, geruest })
 function bauen(g, grob, bin, a, { L, nass, stamm, haltung }) {
   const { B, weg } = anlegen(g, grob, bin), { v } = Saeuger3D, W = a.wesen || {}, wal = a.bauart === "wal", cm = L / a.laenge_cm * (a.massstab || 1), G = a.gelenke, [xh, x1, , y1] = umriss(bin, a), /* am Stamm streckt sich der Schwanz */ x0 = stamm ? xh - y1 * .55 : xh, taten = l => l.map(x => x[0]);
   if (grob) B.dichte = .75;
-  /* Platz auch für das aufgerichtete Tier */
-  const auf_ = nass || stamm || a.bauart === "huf" || a.bauart === "hund" ? 0 : a.bauart === "robbe" ? y1 * 1.4 : v.l(v.p(G.kopf, G.becken, -1)) * 1.3 + 9, hoch = Math.max(y1, auf_), M0 = nass ? [(x0 + x1) / 2, 0, 0] : [(x0 + x1) / 2, hoch * .47, 0], radius = Math.max((x1 - x0) / 2 * 1.16, hoch * .60) + 1, weite = 2 * radius * cm;
+  /* Platz auch für das aufgerichtete Tier samt Ohren, beim Hasen ragen sie weit über den Kopf */
+  const auf_ = nass || stamm || a.bauart === "huf" || a.bauart === "hund" ? 0 : a.bauart === "robbe" ? y1 * 1.4 : v.l(v.p(G.kopf, G.becken, -1)) * 1.3 + Math.max(9, y1 - G.kopf[1] + 3), hoch = Math.max(y1, auf_), M0 = nass ? [(x0 + x1) / 2, 0, 0] : [(x0 + x1) / 2, hoch * .47, 0], radius = Math.max((x1 - x0) / 2 * 1.16, hoch * .60) + 1, weite = 2 * radius * cm;
   const gewichte = { ...W.gewichte }; if (stamm) { B.sonne = v.e([.45 * stamm, .80, .50]); for (const [n] of Saeuger3D.leben(1, { art: a, geruest: B.geruest }).taten) gewichte[n] = 0; Object.assign(gewichte, { schauen: 3, lauschen: 1, schnuppern: 1.4 }); } for (const w of WEGE) if (!nass) gewichte[w] = 0; if (wal) gewichte.springen = 0; /* Robben halten den Kopf über Wasser */ if (nass && a.bauart === "robbe") Object.assign(gewichte, { schwimmen: 0, spaehen: 3, treiben: 2 });
   /* Der Wal bleibt nahe der Oberfläche, sonst wäre lange nur Wasser zu sehen */ const flach = stamm ? amStamm(a, B.geruest) : wal ? { tief: 3, treibtief: 1.6, pause: [.6, 1.4] } : {}, leben = Saeuger3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, ...flach, gewichte } }, geruest: B.geruest, ...(nass ? { nass: true, pegel: 0, raum: { x: [-300, 300], z: [-60, 60] } } : { raum: { x: [-7, 7], z: [-4, 4] } }) });
   const kann = taten(leben.taten), los = (stamm ? ["schauen"] : nass && a.bauart === "robbe" ? [haltung === "schwimmen" ? "treiben" : "spaehen"] : ANFANG[haltung] || []).find(n => kann.includes(n)); if (los) leben.tu(los); let H = leben.weiter(.1), zeit = null, mitte = null; if (los) for (let i = 0; i < 12; i++) H = leben.weiter(.1);

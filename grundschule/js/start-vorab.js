@@ -56,21 +56,22 @@ window.StartVorab = (() => {
   const IC = { such: ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'), plus: ic("M12 5v14M5 12h14"), rechts: ic("M9 6l6 6-6 6"), haken: ic("M5 12.5l4.5 4.5L19 7"),
     regler: ic('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M18 18h2"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="18" r="2"/>'),
     kal: ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'), blatt: ic("M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6"), tafel: ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>') };
-  /* Grundfarbe der Symbole (bilder/symbol-….svg und -dunkel.svg): so steht die Kachel schon, bevor das Bild da ist */
+  /* Fläche der Kacheln (--k, css/start.css). Die Symbole (bilder/symbol-…-frei.svg) haben selbst keine: so steht die Kachel schon, bevor das Bild da ist, und kann aus Glas sein */
   const KACHEL = { mathe: ["#e0e9fa", "#273650"], deutsch: ["#fbe5e2", "#4b302f"], sachunterricht: ["#deefe6", "#253d35"], schulgarten: ["#ebeedd", "#363d29"], werken: ["#f4e8df", "#41342c"], musik: ["#f7ecd9", "#463a23"], kunst: ["#f7e1ec", "#462c3d"], englisch: ["#dbedf3", "#213b46"], gestalten: ["#ede7f7", "#39324b"], arbeitsblatt: ["#e4e6e8", "#2c3138"] };
-  const adresse = (id, d) => `bilder/symbol-${id}${d ? "-dunkel" : ""}.svg`, LEER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+  const adresse = (id, d) => `bilder/symbol-${id}-frei${d ? "-dunkel" : ""}.svg`, LEER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
   /* helles und dunkles Symbol; css/start.css blendet je nach Modus eines aus */
-  const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="background:${KACHEL[id][d]}"` : ""}>`).join("");
+  const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="--k:${KACHEL[id][d]}"` : ""}>`).join("");
   const WT = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"], MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
-  const kw = d => { const x = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())), n = x.getUTCDay() || 7; x.setUTCDate(x.getUTCDate() + 4 - n); return Math.ceil(((x - new Date(Date.UTC(x.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); };
+  /* Schnellzugriffe: volles Wort am Computer, kurzes in der schwebenden Pille am Handy (css/start.css) */
+  const kurz = (lang, k) => `<span><i class="lang">${lang}</i><i class="kurz">${k}</i></span>`;
   /* faecher: [{ id, name, ziel }], leer: ohne Widgets, bearbeiten: Widgets werden gerade angeordnet, vorab: Symbole noch nicht einsetzen, fest: Text neben der Woche */
   function html({ faecher, leer, bearbeiten, vorab, fest = "" }) {
-    const d = new Date(), tag = `${WT[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, woche = `KW ${kw(d)}<span class="st-fest">${esc(fest)}</span>`;
+    const d = new Date(), tag = `${WT[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, woche = `<span class="st-fest">${esc(fest)}</span>`;   // Name des Festes, sonst leer
     const such = `<button class="st-such" id="suchStart" aria-label="Suchen" title="Suchen (Taste F)">${IC.such}</button>`;
     if (leer) return `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">${woche}</span><h1>${tag}</h1>${such}
         <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten"${weiterAnzahl() ? "" : " hidden"}>${weiterAnzahl() ? `<h2>Weiterarbeiten</h2><div class="st-wk vb-leer">${"<a><span></span></a>".repeat(weiterAnzahl())}</div>` : ""}</section>
         <nav class="st-apps">${faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f.id, vorab)}<b>${esc(f.name)}</b></a>`).join("")}</nav>
-        <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}<span>Neues Arbeitsblatt</span>${IC.rechts}</a><button data-tafel-auf>${IC.tafel}<span>Tafel öffnen</span>${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}<span>Stunde planen</span>${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}<span>Widgets hinzufügen</span></button></div>
+        <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}${kurz("Neues Arbeitsblatt", "Neues Blatt")}${IC.rechts}</a><button data-tafel-auf>${IC.tafel}${kurz("Tafel öffnen", "Tafel")}${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}${kurz("Stunde planen", "Planen")}${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}${kurz("Widgets hinzufügen", "Widgets")}</button></div>
       </div></div>`;
     return `<div class="st-seite">
         <div class="st-kopf"><div><h1>${tag}</h1><p>${woche}</p></div>${such}
@@ -90,7 +91,7 @@ window.StartVorab = (() => {
   function sichern() {
     if (an || !document.body.classList.contains("startseite") || document.body.classList.contains("st-bearb")) return;
     const f = $(".st-fest")?.textContent || "", z = window.Szene?.zustand(), w = $$("#stRaster>.stw").filter(s => !s.querySelector(".stw-lade"));
-    merken({ fest: { tag: heute(new Date()), name: f, liste: z?.feste || [] }, weiter: $$("#stWeiter:not([hidden]) .st-wk>a").length, ...(w.length ? { platz: { breite: innerWidth, w: w.map(s => ({ id: s.dataset.id, g: (/\bg([SML])\b/.exec(s.className) || [])[1], h: s.offsetHeight })) } } : {}) });
+    merken({ faecher: $$(".st-app").length || lies(LS)?.faecher, fest: { tag: heute(new Date()), name: f, liste: z?.feste || [] }, weiter: $$("#stWeiter:not([hidden]) .st-wk>a").length, ...(w.length ? { platz: { breite: innerWidth, w: w.map(s => ({ id: s.dataset.id, g: (/\bg([SML])\b/.exec(s.className) || [])[1], h: s.offsetHeight })) } } : {}) });
   }
   addEventListener("pagehide", sichern); addEventListener("hashchange", () => sichern()); document.addEventListener("visibilitychange", () => document.hidden && sichern());
 

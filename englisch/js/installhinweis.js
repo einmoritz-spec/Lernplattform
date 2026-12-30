@@ -4,7 +4,7 @@
 // wo er es kann, selbst nach (getInstalledRelatedApps). Einmal weggetippt, kommt er nie wieder.
 // Einstellungen über Attribute am <script>-Tag:
 //   data-schluessel  Name für den Merker (je App eigener)
-//   data-symbol      App-Symbol (Bilddatei)
+//   data-symbol      App-Symbol (Bilddatei), falls die Seite kein apple-touch-icon nennt
 //   data-ueber       Leiste, über der der Hinweis schweben soll (z. B. ".bottom-nav")
 //   data-hg, data-text, data-grau, data-akzent, data-rand   Farben (auch var(--…))
 (function () {
@@ -61,6 +61,9 @@
   }
   window.addEventListener('hashchange', () => setTimeout(platz, 100));
 
+  // dasselbe Symbol, das beim Installieren herauskommt (gemeinsam/fachwahl.js tauscht es je nach Freigabe)
+  const symbol = () => document.querySelector('link[rel="apple-touch-icon"]')?.href || d('symbol', '');
+
   async function zeigen(art) {
     await pruefung;
     if (el || installiert || standalone()) return;
@@ -77,7 +80,7 @@
         ? `<span class="ih-weg">${MENUE} → „Seite hinzufügen zu“ → „Startbildschirm“</span>`
         : '';
     el.innerHTML = `
-      <img class="ih-symbol" src="${d('symbol', '')}" alt="">
+      <img class="ih-symbol" src="${symbol()}" alt="">
       <button class="ih-los" type="button"><b>Auf den Startbildschirm legen</b>${zeile}</button>
       <button class="ih-zu" type="button" aria-label="Nicht mehr anzeigen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`;
     platz();
