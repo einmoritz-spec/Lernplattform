@@ -46,8 +46,8 @@ async function genau(req) {
 }
 
 /* ---------- Unveränderte Dateien ohne Rückfrage ----------
-   GitHub Pages gibt allen Dateien einer Veröffentlichung dieselbe Zeit (Last-Modified). Die Seite selbst kommt immer frisch aus dem Netz
-   und verrät damit den aktuellen Stand. Was im Vorrat dieselbe Zeit trägt, ist genau dieser Stand und kommt sofort, statt für jede der
+   GitHub Pages gibt allen Dateien einer Veröffentlichung fast dieselbe Zeit (Last-Modified). Die Seite selbst kommt immer frisch aus dem Netz
+   und verrät damit den aktuellen Stand. Was im Vorrat dieselbe Zeit trägt (gleicherStand), ist genau dieser Stand und kommt sofort, statt für jede der
    rund hundert Dateien einzeln beim Server nachzufragen. Nach einer Veröffentlichung passt die Zeit nicht mehr, dann kommt alles aus dem Netz. */
 const STAND_GILT = 10 * 60 * 1000;
 let stand = null; // { zeit: Last-Modified, seit }
@@ -61,13 +61,15 @@ function frageBilderStand() {
 /* Pfad im Repo, für beide Seiten gleich: „grundschule/bilder/…“ */
 const pfadVon = (url) => url.pathname.slice((url.pathname.startsWith(BILDER_SEITE) ? BILDER_SEITE : BASIS_PFAD).length);
 const zeitVon = (r) => r.headers.get('last-modified');
+// GitHub entpackt eine Veröffentlichung auf mehreren Servern über einige Sekunden (gemessen am 30.12.2026: bis zu 18), zwei Veröffentlichungen liegen weiter auseinander
+const gleicherStand = (a, b) => !!a && !!b && Math.abs(Date.parse(a) - Date.parse(b)) <= 25000;
 async function vomStand(req) {
   const fremd = new URL(req.url).pathname.startsWith(BILDER_SEITE), s = fremd ? bilderStand : stand;
   if (!s || Date.now() - s.seit > STAND_GILT || req.headers.has('range') || req.cache === 'reload' || req.cache === 'no-store') return null;
   const url = new URL(req.url); if (url.search) return null;
   for (const name of fremd ? [CACHE, 'lp-off-kern', 'lp-off-bilder'] : [CACHE, 'lp-off-kern']) {
     const r = await caches.match(url.href, { cacheName: name });
-    if (r && zeitVon(r) === (fremd ? await Promise.race([s.p, new Promise((ok) => setTimeout(() => ok(''), 3000))]) : s.zeit)) return r;
+    if (r && gleicherStand(zeitVon(r), fremd ? await Promise.race([s.p, new Promise((ok) => setTimeout(() => ok(''), 3000))]) : s.zeit)) return r;
   }
   return null;
 }

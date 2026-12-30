@@ -10,7 +10,7 @@ const WEG = /^\/grundschule\/bilder\/(voegel|tiere|wald|pflanzen)\//, zeit = { a
 const server = wurzel => http.createServer((q, r) => setTimeout(() => {
   let p = decodeURIComponent(q.url.split("?")[0]); if (p.endsWith("/")) p += "index.html"; log.push(q.url); const bild = p.startsWith("/Lernplattform-Dateien/"), rest = p.replace(/^\/Lernplattform(-Dateien)?/, "");
   let b; try { if (!bild && !wurzel && WEG.test(rest)) throw 0; b = fs.readFileSync(path.join(bild ? DATEIEN : wurzel || WURZEL, rest)); } catch { r.writeHead(404); return r.end(); }
-  const s = bild ? zeit.bild : zeit.app, e = `W/"${s.toString(16)}-${b.length.toString(16)}"`, k = { "content-type": ART[path.extname(p)] || "application/octet-stream", etag: e, "last-modified": new Date(s).toUTCString(), "cache-control": "max-age=600" };
+  /* wie GitHub: je Datei bis zu 18 Sekunden Streuung */ const s = (bild ? zeit.bild : zeit.app) + (rest.length * 7 % 19) * 1000, e = `W/"${s.toString(16)}-${b.length.toString(16)}"`, k = { "content-type": ART[path.extname(p)] || "application/octet-stream", etag: e, "last-modified": new Date(s).toUTCString(), "cache-control": "max-age=600" };
   if (q.headers["if-none-match"] === e) { r.writeHead(304, k); return r.end(); } r.writeHead(200, k); r.end(b);
 }, verzug));
 const blobSha = b => crypto.createHash("sha1").update(`blob ${b.length}\0`).update(b).digest("hex");
