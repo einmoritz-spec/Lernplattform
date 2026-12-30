@@ -1,6 +1,6 @@
 /* Heranzoomen auf Säugetiere: Jede Art mit 3D-Modell fährt heran, wird gezeichnet und geht wieder zu. Server: im Ordner des Repos  python3 -m http.server 8765
    Aufruf: node grundschule/tools/test/heranzoomen_tiere_test.js [Ordner für Bilder]   NUR=fuchs,otter nur diese · ORT=wald nur dort · PORT=8765 · BREIT=1440 für Tiere, die nur im breiten Fenster Platz haben (Fluss: schermaus, wasserspitzmaus/ufer, waschbaer) */
-const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), B = `http://localhost:${process.env.PORT || 8765}/grundschule/index.html`, BILDER = process.argv[2], NUR = (process.env.NUR || "").split(",").filter(Boolean);
+const { chromium } = require("./lebendig.js"), fs = require("fs"), path = require("path"), B = `http://localhost:${process.env.PORT || 8765}/grundschule/index.html`, BILDER = process.argv[2], NUR = (process.env.NUR || "").split(",").filter(Boolean);
 let schlecht = 0; const ok = (g, t, x) => { if (!g) schlecht++; console.log(g ? "ok    " : "FEHLER", t, g ? "" : JSON.stringify(x ?? "")); };
 (async () => {
   const D = path.join(__dirname, "../../bilder/tiere/3d"), I = JSON.parse(fs.readFileSync(D + "/index.json")).tiere, fehlt = Object.keys(I).filter(id => !fs.existsSync(`${D}/${id}.s3d`)); ok(!fehlt.length && Object.keys(I).length > 10, "zu jedem Eintrag gibt es ein Modell", fehlt);

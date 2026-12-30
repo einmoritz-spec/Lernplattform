@@ -1,6 +1,6 @@
 /* Schilftage der Startseite (js/szene-schilf.js): Halme bewegen sich stetig, das Jahr verändert sie, Vögel sitzen auf Halmen und schwimmen im Wasser, jede Größe, ohne Bewegung und ohne WebGL.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node tools/test/startseite_schilf_test.js */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+const { chromium } = require("./lebendig.js"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 (async () => {
   const b = await chromium.launch(), auf = async (zeit, [width, height] = [1440, 900], { vor, szene = {}, ...m } = {}) => { const c = await b.newContext({ viewport: { width, height }, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE", ...m }), p = await c.newPage(); p.on("pageerror", e => ok("Skriptfehler " + zeit, false, e.message)); p.on("console", m => /Schilf|Vögel/.test(m.text()) && ok("Meldung " + zeit, false, m.text().slice(0, 300))); await p.clock.setFixedTime(new Date(zeit)); await p.addInitScript(s => localStorage.setItem("gsp.szene", JSON.stringify(s)), { ort: "schilf", ...szene }); if (vor) await p.addInitScript(vor); await p.goto("http://localhost:8765/grundschule/index.html#/"); await p.waitForSelector("#szHimmel.da", { timeout: 60000 }); return p; };
   const teile = [

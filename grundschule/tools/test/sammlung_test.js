@@ -1,6 +1,6 @@
 /* Sammlung (js/sammlung.js): Antippen auf der Startseite, Namensschild, Speichern, Menü, Seite und Großansicht, mit einer nachgestellten Quelle.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/sammlung_test.js [Ordner für Bilder] */
-const { chromium, webkit } = require("playwright");
+const { chromium, webkit } = require("./lebendig.js");
 const B = "http://localhost:8765/grundschule/index.html", BILDER = process.argv[2];
 /* 10 Sekunden Stille als WAV */
 const STILLE = (() => { const n = 80000, b = Buffer.alloc(44 + n, 128); b.write("RIFF", 0); b.writeUInt32LE(36 + n, 4); b.write("WAVEfmt ", 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(8000, 24); b.writeUInt32LE(8000, 28); b.writeUInt16LE(1, 32); b.writeUInt16LE(8, 34); b.write("data", 36); b.writeUInt32LE(n, 40); return b; })();

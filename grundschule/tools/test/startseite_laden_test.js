@@ -1,7 +1,7 @@
 /* Laden der Startseite (js/start-vorab.js, Flächen in js/szene-grund.js): Die Seite steht schemenhaft vor der App, dann blendet alles in einem Zug auf, beim Wechsel zur echten Seite springt nichts,
    Farben passen zur fertigen Zeichnung, frühes Antippen gilt, eigene Hintergründe, dunkles Design, andere Seiten unberührt.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_laden_test.js */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+const { chromium } = require("./lebendig.js"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const URL0 = "http://localhost:8765/grundschule/";
 (async () => {
   const b = await chromium.launch();

@@ -1,7 +1,7 @@
 /* Misst an der fertigen Zeichnung die Farben der ersten Flächen (FARBE in js/szene-grund.js) und schreibt sie dort hinein.
    Nötig, wenn sich eine Landschaft in den Farben ändert oder eine neue dazukommt: Flächen mit nr (Nummer der Ebene in szene.js, -1 = die vorderste) werden gemessen,
    an der Stelle ihrer Farbe in der Liste (platz). Flächen mit Lücken (Waldrand, lichte Bäume) misst es nicht, dort bleibt der Wert von Hand. Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/flaechen_farben.js [see wiese …], ohne Angabe alle */
-const { chromium } = require("playwright"), fs = require("fs"), datei = __dirname + "/../js/szene-grund.js";
+const { chromium } = require("./test/lebendig.js"), fs = require("fs"), datei = __dirname + "/../js/szene-grund.js";
 (async () => {
   const b = await chromium.launch(), p = await (await b.newContext({ viewport: { width: 1440, height: 900 }, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE" })).newPage();
   p.on("pageerror", e => console.log("Seite:", e.message));

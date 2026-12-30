@@ -1,6 +1,6 @@
 /* See und Wiese als gerechnete Bilder (js/szene-tal.js): in jeder Größe und Jahreszeit da, Wasser bewegt sich und steht bei wenig Bewegung, Zaun und Pfähle passen, Rückfall ohne WebGL und ohne Bilder.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_tal_test.js */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+const { chromium } = require("./lebendig.js"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 (async () => {
   const b = await chromium.launch(), auf = async (ort, zeit, [width, height] = [1440, 900], { vor, ohne, ...m } = {}) => {
     const c = await b.newContext({ viewport: { width, height }, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE", ...m }), p = await c.newPage(); p.on("pageerror", e => ok(`Skriptfehler ${ort} ${width}`, false, e.message)); p.on("console", m => /Tal:/.test(m.text()) && ok("Shader", false, m.text()));

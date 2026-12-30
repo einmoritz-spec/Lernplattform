@@ -1,6 +1,6 @@
 /* Blumen auf der Startseite (js/szene-pflanzen.js): Jahreszeit, Tageszeit, ein Tag bleibt gleich, Schalter, Bodenkontakt, Tempo.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node tools/test/szene_pflanzen_test.js */
-const { chromium } = require("playwright");
+const { chromium } = require("./lebendig.js");
 const B = "http://localhost:8765/grundschule/index.html#/"; let schlecht = 0;
 const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 (async () => {

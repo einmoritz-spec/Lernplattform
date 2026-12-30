@@ -2,7 +2,7 @@
    /Lernplattform-Dateien/ mit je eigener Veröffentlichungszeit. Die ausgelagerten Ordner gibt es unter /Lernplattform/ absichtlich nicht mehr.
    Aufruf: node grundschule/tools/test/bildort_test.js (Repo Lernplattform-Dateien daneben, sonst LP_DATEIEN=…). Mit VERGLEICH=/pfad/zu/altem/stand misst er zusätzlich
    Ladezeit und Bild gegen einen Stand vor dem Umzug (dort liegt alles noch in einem Repo). */
-const { chromium } = require("playwright"), http = require("http"), fs = require("fs"), path = require("path"), crypto = require("crypto");
+const { chromium } = require("./lebendig.js"), http = require("http"), fs = require("fs"), path = require("path"), crypto = require("crypto");
 const WURZEL = path.join(__dirname, "../../.."), DATEIEN = path.join(process.env.LP_DATEIEN || path.join(WURZEL, "../Lernplattform-Dateien"), "docs"), ALT = process.env.VERGLEICH;
 let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)?.slice(0, 900)); };
 const ART = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".webp": "image/webp", ".woff2": "font/woff2", ".webmanifest": "application/manifest+json" };
