@@ -69,6 +69,7 @@ html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
   .sm-gross{align-items:flex-end;padding:0}
   .sm-blatt{grid-template-columns:1fr;border-radius:22px 22px 0 0;max-height:94dvh}
   .sm-bild{padding:26px 20px 14px}
+  .sm-bild canvas{aspect-ratio:8/7}
   .sm-text{padding:20px 22px calc(26px + env(safe-area-inset-bottom));align-self:auto}
   .sm-jahr{margin:18px 0 16px}
 }
