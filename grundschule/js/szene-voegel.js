@@ -4,7 +4,7 @@
    Aufbau: Orte (Sitzplätze) · Bausteine einer Bewegung · Besuche (Wasser, Ufer, Wiese, Sitz, Luft) · Kanäle (Zeitfenster) · Zeichnen · Sammlung */
 window.SzVoegel = (() => {
 "use strict";
-const ART = window.SzVogelArten, PFAD = "bilder/voegel/", TAU = Math.PI * 2;
+const ART = window.SzVogelArten, PFAD = BILDORT + "bilder/voegel/", TAU = Math.PI * 2;
 const klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, weich = (a, b, x) => { x = klemm((x - a) / (b - a)); return x * x * (3 - 2 * x); }, misch = (a, b, t) => a + (b - a) * t;
 const $$ = s => [...document.querySelectorAll(s)];
 /* Würfel aus Schlüsseln: gleicher Schlüssel, gleiche Folge */
@@ -37,9 +37,12 @@ function getoent(b) {
   const l = st.h.licht.map(v => Math.round((st.dunkel ? v * .6 + .4 : v * .8 + .2) * 25) / 25), k = l.join(); if (b.ton && b.k === k) return b.ton; if (l.every(v => v > .97)) { b.k = k; return b.ton = b.img; }
   const c = b.lw ||= document.createElement("canvas"); c.width = b.img.naturalWidth; c.height = b.img.naturalHeight; const x = c.getContext("2d"); x.drawImage(b.img, 0, 0); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${l.map(v => Math.round(v * 255))})`; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = "destination-in"; x.drawImage(b.img, 0, 0); b.k = k; return b.ton = c;
 }
-/* Länge in Bildpunkten bei Maß 1. Bis zur Stockente (55 cm = 70) fast im echten Verhältnis: Zaunkönig 18, Eisvogel 29, Amsel 38. Darüber etwas gestaucht: Reiher 97, Schwan 130.
+/* Länge in Bildpunkten bei Maß 1. Bis zur Stockente (55 cm = 70) fast im echten Verhältnis: Zaunkönig 18, Eisvogel 29, Amsel 38. Darüber etwas gestaucht: Reiher 103, Schwan 130.
    Spechte stehen oft am selben Baum im Vergleich, deshalb unter sich fast ungestaucht: Kleinspecht 22, Buntspecht 36, Grünspecht 46, Schwarzspecht 73 */
-const laenge = id => /specht$/.test(id) ? 36 * (ART[id].cm / 24) ** .92 : 70 * (ART[id].cm / 55) ** (ART[id].cm < 55 ? .8 : .62);
+/* Bei Schreitvögeln sagt die Länge wenig über die Höhe im Stehen. Diese Werte gleichen das aus, damit sie nebeneinander stimmen: Kranich 118 cm hoch, Weißstorch 104, Schwarzstorch 97, Reiher 94 bis 97, Löffler 82.
+   Möwen etwas weiter auseinander, sonst wirkt die Lachmöwe neben der Mantelmöwe zu groß */
+const HOCH = { kranich: 1.16, weissstorch: 1.17, schwarzstorch: 1.1, graureiher: 1.07, silberreiher: 1.04, loeffler: 1.05, mantelmoewe: 1.03, silbermoewe: .97, heringsmoewe: .95, sturmmoewe: .95, lachmoewe: .94 };
+const laenge = id => (HOCH[id] || 1) * (/specht$/.test(id) ? 36 * (ART[id].cm / 24) ** .92 : 70 * (ART[id].cm / 55) ** (ART[id].cm < 55 ? .8 : .62));
 /* Welches Kleid ein Vogel heute trägt: Bild <id>[-w][-<kleid>]. Monate stehen in tools/voegel/kleider.json. Im Monat der Umfärbung (1) wechselt jeder Vogel an seinem eigenen Tag, i = der wievielte der Gruppe. Fehlt das Bild, bleibt es beim gewöhnlichen Kleid */
 function anteil(j, d) { const m = d.getMonth(); if (j[m] !== "1") return j[m] / 2; let a = 0, b = 0; while (a < 12 && j[(m - a + 12) % 12] === "1") a++; while (b < 12 && j[(m + b) % 12] === "1") b++; const v = j[(m - a + 24) % 12] / 2, n = j[(m + b) % 12] / 2, q = (a - 1 + (d.getDate() - .5) / new Date(d.getFullYear(), m + 1, 0).getDate()) / (a + b - 1); return v === n ? .5 : misch(v, n, q); }
 function kleid(id, f, d, i = 0) {
@@ -344,7 +347,7 @@ function klettert(r, m, p, dauer, ab) {
 function gehe(m, r, zx, zy, grossSchritt, um = 0) {
   const u = um < 3 && st.wald && st.umTeich(m.x, m.y, zx, zy); if (u) { gehe(m, r, ...u, grossSchritt, um + 1); return gehe(m, r, zx, zy, grossSchritt, um + 1); }
   const x0 = m.x, y0 = m.y, W = zx - x0; if (Math.abs(W) < 4) return; wende(m, W > 0, amBoden(m, m.wat)); const re = m.re, s0 = m.s, s1 = tiefe(zy) * m.g;
-  if (grossSchritt) { const [a, b] = hat(m, "x4") ? ["x3", "x4"] : ["x0", "x1"], B = m.b, R = [...gang(B, "s0", a, re), ...gang(B, a, "s0", re).slice(1), ...gang(B, "s0", b, re).slice(1), ...gang(B, b, "s0", re).slice(1)], kl = ART[m.id].cm < 50, T0 = kl ? (.2 + ART[m.id].cm * .009) * (m.eilig || 1.35) : 1.33, weit = kl ? laenge(m.id) * .6 : 20, n = Math.max(1, Math.round(Math.abs(W) / (weit * m.s))), d = n * T0; stueck(m, d, u => ({ x: x0 + W * u / d, y: misch(y0, zy, u / d), ...schau(R, u >= d ? 1 : u / T0 % 1), s: misch(s0, s1, u / d), boden: true })); }
+  if (grossSchritt) { const [a, b] = hat(m, "x4") ? ["x3", "x4"] : ["x0", "x1"], B = m.b, R = [...gang(B, "s0", a, re), ...gang(B, a, "s0", re).slice(1), ...gang(B, "s0", b, re).slice(1), ...gang(B, b, "s0", re).slice(1)], kl = ART[m.id].cm < 50, T0 = kl ? (.2 + ART[m.id].cm * .009) * (m.eilig || 1.35) : 1.33, weit = kl ? laenge(m.id) * .6 : 20, n = Math.max(1, Math.round(Math.abs(W) / (weit * m.s))), d = n * T0; const e = m.familie ? Math.min(.4, .5 / d) : 0, zug = q => { const f = 1 / (1 - e); return !e ? q : q < e ? f * q * q / (2 * e) : q > 1 - e ? 1 - f * (1 - q) ** 2 / (2 * e) : f * (q - e / 2); }; stueck(m, d, u => { const q = zug(klemm(u / d)); return { x: x0 + W * q, y: misch(y0, zy, q), ...schau(R, u >= d ? 1 : q * n % 1), s: misch(s0, s1, q), boden: true }; }); }
   else { const watschelt = ART[m.id].cm > 30, Z = watschelt ? .44 : .3, n = Math.max(1, Math.round(Math.abs(W) / ((watschelt ? laenge(m.id) * .2 : 13) * m.s))), d = n * Z; stueck(m, d, u => { const i = Math.min(n - 1, Math.floor(u / Z)), q = klemm((u / Z - i) / (watschelt ? 1 : .6)), w = (i + (watschelt ? misch(q, weich(0, 1, q), .5) : weich(0, 1, q))) / n; return { x: x0 + W * w, y: misch(y0, zy, w) - Math.sin(q * Math.PI) * (watschelt ? 1.2 : 5) * m.s, rot: watschelt ? Math.sin(q * Math.PI) * (i % 2 ? 1 : -1) * .035 : 0, fr: "s0", re, s: misch(s0, s1, w), boden: true }; }); }
   m.x = zx; m.y = zy; m.s = s1;
 }
@@ -466,14 +469,16 @@ const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.
 /* Auf dem Ast sitzt nur ein Kanal. Nachts sitzt eine Eule auf dem Ast oder im Mai eine Nachtigall */
 const NACHT = /waldkauz|waldohreule|uhu|raufusskauz/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "raufusskauz", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
 const singvogel = (a, n) => (r, ms, k) => { const o = ast && r() < a && phase(ms) % 4 ? "a" : "t", i = waehle(r, ms, o, n); return i && !NACHT.test(i) && sitzbesuch(r, i, o, ms, k.d, k); };
-const WERK = { wurf, laenge, phase, flug, falte, amPlatz, stueck, posen, klettert, da: id => !!IDX?.[id], vogel: neuerVogel };
+const WERK = { wurf, laenge, phase, flug, falte, amPlatz, stueck, posen, klettert, da: id => !!IDX?.[id], vogel: neuerVogel, ART, blatt, kleid, tiefe, gang, schau, wende, gehe, stehe };
+/* Am Strand haben Watvögel mit Küken (js/szene-kueken.js) im Fenster Vorrang */
+const familie = (ms, k) => { const K = window.SzKueken, id = K?.wer(WERK, st, ms); if (!id) return null; const r = wurf("familie", k.n, ms); return ausweichen(ms, k.d, () => K.besuch(WERK, st, r, id, ms, k.d)); };
 const KANAL = [
   { n: "h", rang: -1, d: BLEIBT, v: 150, p: [1, 1, 1, 1, 0], bau: (r, ms, k) => st.wald && window.SzHoehle?.besuch(WERK, st, r, ms, k.d) },   // Spechthöhle, js/szene-hoehle.js
   { n: "w1", rang: 1, nah: [.17, .33], d: BLEIBT, p: [1, 1, 1, 1, .9], bau: amSee, zone: [.17, .4] },
   { n: "w2", rang: 7, nah: [.07, .14], d: BLEIBT, v: 420, p: [.5, .72, .62, .6, .15], bau: amSee, zone: [.42, .7], klein: true, handy: .3 },
   { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.trocken && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
   { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.trocken && !st.meer && (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1)) },
-  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7)) },
+  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer && familie(ms, k) || (st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7))) },
   { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k, true)))(waehle(r, ms, "v", 4)) },
   { n: "z", rang: 5, handy: .7, d: BLEIBT, v: 500, p: [.6, .8, .7, .8, .5], bau: (r, ms, k) => (st.trocken || st.meer) && (i => i && sitzbesuch(r, i, "z", ms, k.d, k))(waehle(r, ms, "z", 6)) },
   { n: "s1", rang: 3, handy: .85, d: BLEIBT, v: 300, p: [.6, .85, .72, .72, 0], bau: singvogel(.5, 5) },
@@ -588,7 +593,7 @@ function maleVogel(c, m, z) {
   const x0 = X - (dir > 0 ? f[4] : f[2] - f[4]) * k, y0 = Y - f[5] * k + (z.sink || 0) + (z.wat || 0), y1 = z.nass || z.wat ? Y + 2 : Y + (f[3] - f[5]) * k; sicht.push({ m, id: m.id, f: m.f || undefined, x0, x1: x0 + f[2] * k, y0, y1, vorn: !!z.fest, sitzt: z.sitzt, z, k, bf: f, wimg });
 }
 /* Ein paar Halme vor den Füßen, im Winter ein wenig Schnee */
-function halme(c, m, z) { const li = st.h.licht, wi = st.jahr === "winter", F = (wi ? [236, 242, 250] : st.jahr === "herbst" ? [150, 143, 84] : [118, 146, 84]).map((v, i) => Math.round(misch([206, 214, 168][i], v, wi ? 1 : .35 + .6 * klemm((z.s - .4) / .5)) * (li[i] * .85 + .12))), w = wurf(Math.round(z.x / 26), m.id), b = (6 + ART[m.id].cm * .13) * z.s; c.globalAlpha = klemm((performance.now() - m.b.da) / 700); if (wi) { c.fillStyle = `rgb(${F})`; c.beginPath(); c.ellipse(0, 1.4 * z.s, b * 1.1, 2 * z.s, 0, 0, 7); c.fill(); return; } c.lineCap = "round"; for (let i = 0; i < 7; i++) { const x = (w() - .5) * 2.6 * b, h = (2.5 + w() ** 2 * 6) * z.s; c.strokeStyle = `rgba(${F.map(v => Math.round(v * (.8 + w() * .4)))},.95)`; c.lineWidth = .8 + z.s * .5; c.beginPath(); c.moveTo(x, 2 * z.s); c.quadraticCurveTo(x, -h * .5, x + (w() - .5) * h * .7, -h); c.stroke(); } }
+function halme(c, m, z) { const li = st.h.licht, wi = st.jahr === "winter", F = (wi ? [236, 242, 250] : st.jahr === "herbst" ? [150, 143, 84] : [118, 146, 84]).map((v, i) => Math.round(misch([206, 214, 168][i], v, wi ? 1 : .35 + .6 * klemm((z.s - .4) / .5)) * (li[i] * .85 + .12))), w = wurf(Math.round(z.x / 26), m.id), b = (6 + ART[m.id].cm * .13) * z.s; c.globalAlpha = klemm((performance.now() - m.b.da) / 700); if (wi) { c.fillStyle = `rgb(${F})`; c.beginPath(); c.ellipse(0, 1.4 * z.s, b * 1.1, 2 * z.s, 0, 0, 7); c.fill(); return; } c.lineCap = "round"; for (let i = 0; i < 7; i++) { const x = (w() - .5) * 2.6 * b, h = (2.5 + w() ** 2 * 6) * z.s * (m.kueken ? .5 : 1); c.strokeStyle = `rgba(${F.map(v => Math.round(v * (.8 + w() * .4)))},.95)`; c.lineWidth = .8 + z.s * .5; c.beginPath(); c.moveTo(x, 2 * z.s); c.quadraticCurveTo(x, -h * .5, x + (w() - .5) * h * .7, -h); c.stroke(); } }
 function effekte(c, m) {
   const E = m.E?.filter(e => m.u > e.a - 4 && m.u < e.b + 4) || []; for (const e of E.length ? [...m.fx.filter(f => !E.some(e => f.a > e.a - .4 && f.a < e.b)), ...E.flatMap(e => e.m.fx)] : m.fx) { const u = m.u - e.a; if (u < 0 || u > e.d) continue; if (e.span) { SzHoehle.spaene(c, e, u, st); continue; } const s = tiefe(e.y); if (e.tr) { c.fillStyle = "#fff"; const w = wurf(e.a, m.id); for (let i = 0; i < 9; i++) { const vx = (w() - .5) * 62 * s * e.g, vy = -(26 + w() * 58) * s * e.g, y = vy * u + 170 * s * u * u; if (y > 1) continue; c.globalAlpha = .75 * (1 - u / e.d) * (1 - st.dunkelheit * .6); c.beginPath(); c.arc(e.x + vx * u, e.y + y, (.6 + w() * 1.1) * s, 0, 7); c.fill(); } continue; }
     const q = u / e.d, R = (6 + 40 * q ** .7) * s * e.g; c.globalAlpha = .55 * (1 - q) ** 1.4 * (1 - st.dunkelheit * .6); c.strokeStyle = "#fff"; c.lineWidth = 1.1 * (1 - q * .5); c.beginPath(); c.ellipse(e.x, e.y + 1, R, R * .26, 0, 0, 7); c.stroke(); } c.globalAlpha = 1;
@@ -640,9 +645,8 @@ function treffer(x, y, r = 8) {
   if (best?.z) best.bild = best.wimg || best.m.b.ton || best.m.b.img; letzter = best; return best;
 }
 function getippt(id) { if (!letzter || letzter.id !== id) return; reaktion = { m: letzter.m, ab: performance.now(), bis: performance.now() + 1700 }; }
-const gross = new Map();
-async function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
-  const [g, kl] = (f || "").split("-"), n = id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode(); const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .9 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
+function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
+  const [g, kl] = (f || "").split("-"); return Sammlung.bild(ziel, PFAD, id + (g === "w" ? "-w" : "") + (kl ? "-" + kl : ""));
 }
 const stoerer = [(a, b) => st && Szene.E.tiere && window.SzTiere?.stoert(a, b) || []], begegnung = window.SzBegegnung?.({ ART, KANAL, BLEIBT, TAU, get st() { return st; }, get ast() { return ast; }, get IDX() { return IDX; }, stoerer, klemm, weich, misch, zw, aus, wurf, phase, gern, besetzung, kleid, blatt, laenge, tiefe, besuch, dabei, rundenhoehe, last, HOECHSTENS, plaetze, freiesWasser, oben, rand, stueck, hat, mitte, mass, gang, schau, sanft, posen, zeige, falte, wende, amPlatz, amBoden, takt, schlagbild, fluegel, flug, bogen, ringe, spritz, ruhe, drehe, schwimme, tauche, hebeAb, gleiteAus, bade, sitz, stehe, gehe, kormoranTrocknet, fliege, lage, SCHRITT, SCHWIMM, SCHREITER, TIEF });
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });

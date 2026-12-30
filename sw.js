@@ -11,7 +11,19 @@ const EN = new URL('englisch/', self.registration.scope).pathname;
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(
-  caches.keys().then((k) => Promise.all(k.filter((x) => !BLEIBT(x)).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
+  caches.keys().then((k) => Promise.all(k.filter((x) => !BLEIBT(x)).map((x) => caches.delete(x)))).then(umhaengen).catch(() => {}).then(() => self.clients.claim())));
+/* Einmalig nach dem Umzug der großen Bilder (BILDER_SEITE, unten): schon Geladenes unter der neuen Adresse weiterführen statt neu zu laden */
+const UMGEZOGEN = /^grundschule\/bilder\/(voegel|tiere|wald|pflanzen)\//;
+async function umhaengen() {
+  if (!BASIS_PFAD.endsWith('/Lernplattform/')) return;
+  const c = await caches.open(CACHE);
+  for (const q of await c.keys()) {
+    const u = new URL(q.url); if (!u.pathname.startsWith(BASIS_PFAD) || !UMGEZOGEN.test(pfadVon(u))) continue;
+    const neu = u.origin + BILDER_SEITE + pfadVon(u) + u.search, r = await c.match(q);
+    if (r && !await c.match(neu)) await c.put(neu, r);
+    await c.delete(q);
+  }
+}
 
 async function englischVorladen() {
   const liste = await fetch('englisch/data/dateien.json', { cache: 'no-store' }).then((r) => r.json());
@@ -35,18 +47,30 @@ async function genau(req) {
 }
 
 /* ---------- Unveränderte Dateien ohne Rückfrage ----------
-   GitHub Pages gibt allen Dateien einer Veröffentlichung dieselbe Zeit (Last-Modified). Die Seite selbst kommt immer frisch aus dem Netz
-   und verrät damit den aktuellen Stand. Was im Vorrat dieselbe Zeit trägt, ist genau dieser Stand und kommt sofort, statt für jede der
+   GitHub Pages gibt allen Dateien einer Veröffentlichung fast dieselbe Zeit (Last-Modified). Die Seite selbst kommt immer frisch aus dem Netz
+   und verrät damit den aktuellen Stand. Was im Vorrat dieselbe Zeit trägt (gleicherStand), ist genau dieser Stand und kommt sofort, statt für jede der
    rund hundert Dateien einzeln beim Server nachzufragen. Nach einer Veröffentlichung passt die Zeit nicht mehr, dann kommt alles aus dem Netz. */
 const STAND_GILT = 10 * 60 * 1000;
 let stand = null; // { zeit: Last-Modified, seit }
+/* Die großen Bilder der Startseite liegen in der Schwesterseite „Lernplattform-Dateien“ (Ordner docs/, siehe grundschule/js/szene-grund.js). Sie wird für sich
+   veröffentlicht und hat deshalb eine eigene Zeit. Die kleine Datei stand.txt verrät sie, gefragt wird schon beim Öffnen der Seite, nebenher. */
+const BILDER_SEITE = '/Lernplattform-Dateien/';
+let bilderStand = null; // { p: Promise<Last-Modified oder ''>, seit }
+function frageBilderStand() {
+  bilderStand = { seit: Date.now(), p: fetch(BILDER_SEITE + 'stand.txt', { cache: 'no-cache' }).then((r) => (r.ok && zeitVon(r)) || '').catch(() => '') };
+}
+/* Pfad im Repo, für beide Seiten gleich: „grundschule/bilder/…“ */
+const pfadVon = (url) => url.pathname.slice((url.pathname.startsWith(BILDER_SEITE) ? BILDER_SEITE : BASIS_PFAD).length);
 const zeitVon = (r) => r.headers.get('last-modified');
+// GitHub entpackt eine Veröffentlichung auf mehreren Servern über einige Sekunden (gemessen am 30.12.2026: bis zu 18), zwei Veröffentlichungen liegen weiter auseinander
+const gleicherStand = (a, b) => !!a && !!b && Math.abs(Date.parse(a) - Date.parse(b)) <= 25000;
 async function vomStand(req) {
-  if (!stand || Date.now() - stand.seit > STAND_GILT || req.headers.has('range') || req.cache === 'reload' || req.cache === 'no-store') return null;
+  const fremd = new URL(req.url).pathname.startsWith(BILDER_SEITE), s = fremd ? bilderStand : stand;
+  if (!s || Date.now() - s.seit > STAND_GILT || req.headers.has('range') || req.cache === 'reload' || req.cache === 'no-store') return null;
   const url = new URL(req.url); if (url.search) return null;
-  for (const name of [CACHE, 'lp-off-kern']) {
+  for (const name of fremd ? [CACHE, 'lp-off-kern', 'lp-off-bilder'] : [CACHE, 'lp-off-kern']) {
     const r = await caches.match(url.href, { cacheName: name });
-    if (r && zeitVon(r) === stand.zeit) return r;
+    if (r && gleicherStand(zeitVon(r), fremd ? await Promise.race([s.p, new Promise((ok) => setTimeout(() => ok(''), 3000))]) : s.zeit)) return r;
   }
   return null;
 }
@@ -72,7 +96,7 @@ async function alsBereich(req, r) {
 /* Bei Bildern mit Stempel ältere Stände derselben Datei weglassen */
 async function ersetzen(c, req, r) {
   const url = new URL(req.url);
-  if (url.search && BILD_ORDNER.test(url.pathname.slice(BASIS_PFAD.length))) for (const alt of await c.keys(req, { ignoreSearch: true })) if (alt.url !== req.url) await c.delete(alt);
+  if (url.search && BILD_ORDNER.test(pfadVon(url))) for (const alt of await c.keys(req, { ignoreSearch: true })) if (alt.url !== req.url) await c.delete(alt);
   await c.put(req, r);
 }
 /* Neue Fassung aus dem Netz dort ablegen, wo die Datei schon liegt (Offline-Paket), sonst im allgemeinen Zwischenspeicher */
@@ -180,7 +204,14 @@ self.addEventListener('fetch', (e) => {
     })());
     return;
   }
-  let pfad = ''; try { pfad = decodeURIComponent(url.pathname.slice(BASIS_PFAD.length)); } catch { /* seltsame Adresse */ }
+  if (req.mode === 'navigate' && url.pathname.startsWith(BASIS_PFAD + 'grundschule/')) frageBilderStand();
+  let pfad = ''; try { pfad = decodeURIComponent(pfadVon(url)); } catch { /* seltsame Adresse */ }
+  if (url.pathname.startsWith(BILDER_SEITE)) { e.respondWith(BILD_ORDNER.test(pfad) ? bildZuerst(e) : netzZuerst(e)); return; }
+  // Eine noch offene Seite oder alter Code aus dem Vorrat (langsames Netz) fragt nach dem alten Ort der großen Bilder. Den gibt es online nicht mehr
+  if (BASIS_PFAD.endsWith('/Lernplattform/') && UMGEZOGEN.test(pfad)) {
+    const neu = { request: new Request(url.origin + BILDER_SEITE + pfadVon(url) + url.search, { cache: req.cache === 'only-if-cached' ? 'default' : req.cache }), waitUntil: (p) => e.waitUntil(p) };
+    e.respondWith(BILD_ORDNER.test(pfad) ? bildZuerst(neu) : netzZuerst(neu)); return;
+  }
   if (/^grundschule\/(material|extern)\//.test(pfad)) { e.respondWith(hefte().then((h) => ausMaterial(req, pfad, h))); return; }
   if (pfad.startsWith('grundschule/')) {
     e.respondWith(hefte().then((h) => h && h.karte.has(pfad) ? ausHeften(e, pfad, h) : !h && HEFTE_ORDNER.test(pfad) ? new Response('', { status: 404 }) : BILD_ORDNER.test(pfad) ? bildZuerst(e) : netzZuerst(e)));
