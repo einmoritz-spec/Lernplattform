@@ -323,6 +323,14 @@ function treffer(x, y, r = 8) {
 }
 /* Tiere im Raum: L = [{ m Schlüssel, c Leinwand, x, y Mitte auf der Seite, r halbe Kantenlänge, z Entfernung, sink, zug Richtung mal Stärke, lang in m, sitz: Platz, kraft }]. Sie stehen zwischen den Halmen, haben ein Spiegelbild und drücken den Halm nieder, auf dem sie sitzen */
 const felle = new Map(), gruppen = {};
+/* Tierbilder gehen in jedem Bild zur Grafikkarte. Direkt aus den großen Bilderblättern gezeichnet kamen sie auf manchen Rechnern leer an, das Tier flackerte. Deshalb: jede Haltung einmal ausschneiden und prüfen (zelle), dann auf Leinwänden im Arbeitsspeicher zeichnen (tierblatt), nicht auf der Grafikkarte */
+const zellen = new WeakMap(), leer = (x, b, h) => { const d = x.getImageData(0, 0, b, h).data; for (let i = 3; i < d.length; i += 4) if (d[i] > 8) return false; return true; };
+function tierblatt(k, n) { if (!k) { k = document.createElement("canvas"); k.width = 0; k.x = k.getContext("2d", { willReadFrequently: true }); } if (k.width < n || k.width > n * 1.5 + 16) k.width = k.height = Math.ceil(n * 1.12 / 8) * 8; k.x.setTransform(1, 0, 0, 1, 0, 0); k.x.globalAlpha = 1; k.x.clearRect(0, 0, k.width, k.width); return k; }
+function zelle(img, f) {
+  let Z = zellen.get(img); if (!Z) zellen.set(img, Z = new Map()); const key = f[0] + "," + f[1] + "," + f[2] + "," + f[3]; let c = Z.get(key); if (c) { Z.delete(key); Z.set(key, c); return c; }
+  c = document.createElement("canvas"); c.width = Math.ceil(f[2]); c.height = Math.ceil(f[3]); const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(img, f[0], f[1], f[2], f[3], 0, 0, f[2], f[3]); if (leer(x, c.width, c.height)) return null;
+  Z.set(key, c); if (Z.size > 48) Z.delete(Z.keys().next().value); return c;
+}
 const setzeTiere = (L, gruppe) => { gruppen[gruppe] = L; };
 function tiereLaden() {
   if (!gl || !werte) return; const L = Object.values(gruppen).flat(); tiere = []; const da = new Set(), voll = new Map();
@@ -352,5 +360,5 @@ function bild(c, t, st, B) {
 /* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
 function zeichne() { if (!dran) return; dran = false; if (st0 && gl && werte && !ruhig) window.SzSchilfKlein?.bild(st0, uhr, Szene.bewegt()); tiereLaden(); male(uhr); }
 function weg() { el?.remove(); tiere = []; for (const g in gruppen) delete gruppen[g]; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
-return { kleinplaetze, stand: () => bauKey, bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && !ruhig && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
+return { zelle, tierblatt, kleinplaetze, stand: () => bauKey, bilder, ebenen, fertig, bild, zeichne, weg, plaetze, treffer, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && !ruhig && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();
