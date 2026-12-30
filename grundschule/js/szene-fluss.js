@@ -197,5 +197,5 @@ function tiefe(st) {
 /* Farbe des Lichts für Bilder von Pflanzen und Tieren */
 const ton = st => { const { himmelL, sonneL } = lichter(st); return himmelL.map((v, i) => Math.min(1.08, (v * .55 + sonneL[i] * .5) ** (1 / 2.2))); };
 function weg() { keine(); krautL = []; el?.remove(); wa?.remove(); werte = null; TAKT.neu(); warte = null; }
-return { bilder, fertig, bild, weg, male, kraut, tiefe, ton, da, tiere: () => tiere };
+return { bilder, fertig, bild, weg, male, kraut, tiefe, ton, da, tiere: () => tiere, schnell: () => !!werte && TAKT.schnell };
 })();
