@@ -14,4 +14,4 @@ module.exports = (alt, kleid, X) => ({
     if (v > .35 && s < .56) return { c: X.M("#4a3a2c", "#58462f", w), saum: ["#6d573f", .1], b: .46 };
     return { c: X.M("#2f343b", "#3c4249", w), saum: ["#474e55", .08], b: .46 }; },
   schwinge(g, i, n, seite) { if (seite === "u") return alt.schwinge(g, i, n, seite); return g === "HS" ? { c: "#2d261f", saum: ["#463a2e", .1] } : g === "AS" ? { c: "#3b3025", saum: ["#59483a", .14] } : g === "ST" ? { c: "#1f1c19" } : { c: X.M("#4b3a2a", "#594632", i % 3 / 2), saum: ["#755d43", .16] }; },
-  d3: { auge: { vor: .2 }, wesen: { kopfruck: .26, gewichte: { tauchen: .2, gruendeln: 0, picken: 3, schwimmen: 5, schwanzwackeln: 3.5 } } } });
+  d3: { schlag: 6, auge: { vor: .2 }, wesen: { kopfruck: .26, gewichte: { tauchen: .2, gruendeln: 0, picken: 3, schwimmen: 5, schwanzwackeln: 3.5 } } } });

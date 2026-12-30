@@ -52,7 +52,7 @@ function bauen(g, grob, bin, federn, { L, luft, ast, stamm, halm }) {
   /* im Flug: schlagen, bei großen Arten dazwischen gleiten, Füße angezogen */
   const flug = (T, dt) => {
     const hz = W.schlag || 15; phase += dt * hz * 2 * Math.PI; const h = Vogel3D.haltung(), f = Vogel3D.schlag(phase, h); if (W.gleiten) { const u = T * .45 % 1, k = weich(.5 - W.gleiten * .5, .62 - W.gleiten * .5, u) * (1 - weich(.88, 1, u)), m = (x, z) => x + (z - x) * k; f.fl = f.fr = m(f.fl, .96); f.sl = f.sr = m(f.sl, .14); f.vl = f.vr = m(f.vl, 0); }
-    return Object.assign(h, f, { phase, schwirr: hz >= 10 ? 1 : 0, flug: 1, duck: .1, nick: -.30, hals: -.14, halsv: .14, schwanz: W.flugschwanz ?? -.40, faecher: .28, zeit: T, y: .06 * Math.sin(phase + 1) * Math.min(4, 15 / hz), fuss: [0, 1].map(i => [-1.35, 2.3, (i ? -1 : 1) * .34, 0, 1.2]) });
+    return Object.assign(h, f, { phase, schwirr: hz >= 10 ? 1 : 0, flug: 1, duck: .1, nick: -.30, hals: -.14, halsv: .14, schwanz: Vogel3D.schwanzImFlug(a), faecher: .28, zeit: T, y: .06 * Math.sin(phase + 1) * Math.min(4, 15 / hz), fuss: [0, 1].map(i => [-1.35, Vogel3D.fussImFlug(a), (i ? -1 : 1) * .34, 0, 1.2]) });
   };
   return {
     v3d: true, cm: weite, puffer: [], B, leben,
@@ -77,9 +77,9 @@ function bauenGross(g, grob, bin, federn, { L, luft, ast, stamm, nass, wat, fang
   let fisch = null; if (fang && window.VogelFang) try { fisch = VogelFang.neu(g, { B, ...fang }); } catch (e) { console.warn(e); } /* Ein Fehler beim Fisch darf den Vogel nicht mitreißen */ const fischig = f => { if (fisch) try { f(fisch); } catch (e) { console.warn(e); try { fisch.weg(); } catch { } fisch = null; } };
   if (nass) ruhe.wasser = 1; if (grund) ruhe.posen = { [grund]: 1 }; ruhe.y = ab; if (stamm) B.sonne = Vogel3D.v.e([.55, .75, .5]); let zeit = null, phase = 0, H = ruhe;
   const flug = (T, dt) => {
-    const A = a.schlag, G = W.gleiten || 0, y = T * .22 % 1, gl = G ? weich(.96 - G, 1.08 - G, y) * (1 - weich(.94, 1, y)) : 0, m = (p, q) => p + (q - p) * gl; phase += dt * (W.schlag || 3) * 2 * Math.PI * (1 - gl); const c = Math.cos(phase), f = m(1 - .2 * A.falte * Math.max(0, c), 1), s = m(A.hub + A.amp * Math.sin(phase), W.vform ?? .10), hy = -.035 * spann * (1 - gl) * c * A.amp;
-    const F = a.flugbein, l = Math.hypot(a.KNIE[0] - a.FERSE[0], a.KNIE[1] - a.FERSE[1]) + a.tarsus, bl = Math.hypot(...F) || 1, lang = a.tarsus > 1.6, x = a.KNIE[0] + F[0] / bl * l * (lang ? .97 : .62), h = a.KNIE[1] + F[1] / bl * l * .6 + (lang ? .1 : .15);
-    return Object.assign(Vogel3D.haltung(), { fl: f, fr: f, sl: s, sr: s, vl: m(.16 * c, 0), vr: m(.16 * c, 0), biegung: m(-.55 * c * klemm(A.amp / .7, .4, 1.2), .22), flug: 1, phase, schwanz: W.flugschwanz || 0, faecher: .08 + (W.flugfaecher ?? .3), kd: .12 * Math.sin(T * .7), zeit: T, y: hy, fuss: [1, -1].map(i => [x, h + hy, i * a.KNIE[2] * .7, 0, .8, lang ? 2.7 : 1.35]) });
+    const A = a.schlag, G = W.gleiten || 0, y = T * .22 % 1, gl = G ? weich(.96 - G, 1.08 - G, y) * (1 - weich(.94, 1, y)) : 0, m = (p, q) => p + (q - p) * gl; phase += dt * (W.schlag || 3) * 2 * Math.PI * (1 - gl); const c = Math.cos(phase), f = m(1 - .2 * A.falte * Math.max(0, c), 1), s = m(A.hub + A.amp * Math.sin(phase), W.vform ?? .10), hy = -.035 * spann * (1 - gl) * c * A.amp * Math.min(1, 4 / (W.schlag || 3));
+    const FF = Vogel3D.flugfuss(a);
+    return Object.assign(Vogel3D.haltung(), { fl: f, fr: f, sl: s, sr: s, vl: m(.16 * c, 0), vr: m(.16 * c, 0), biegung: m(-.55 * c * klemm(A.amp / .7, .4, 1.2), .22), flug: 1, phase, schwanz: W.flugschwanz || 0, faecher: .08 + (W.flugfaecher ?? .3), kd: .12 * Math.sin(T * .7), zeit: T, y: hy, fuss: [1, -1].map(i => [FF.x, FF.y + hy, i * FF.z, 0, FF.ein, FF.hebt]) });
   };
   return {
     v3d: true, cm: weite, puffer: [], B, leben,

@@ -38,12 +38,16 @@ function mulde(kette, F, tief = .22, bei = .52) {
 }
 /* hängt die Mulde an ein fertiges Blatt mit eigener `kette` und eigenem `fluegel` */
 const mitMulde = (alt, o, tief, hinten) => ({ ...o, plus: [...(o.plus || alt.plus || []), mulde(o.kette, o.fluegel, tief), ...(hinten ? [mulde(o.kette, o.fluegel, hinten, .72)] : [])] });
+/* Kurze Federn im Nacken: beim Picken biegt sich der Hals dort stark, lange Federn stehen dann wie Stacheln ab */
+const nackenKurz = (alt, o) => { const f = o.farbe || alt.farbe; return { ...o, farbe(p) { const r = f.call(this, p); if (!r || p.v < .1 || p.s < .36 || p.s > .84) return r; const c = r.c ? r : { c: r }; return { ...c, l: (c.l ?? 1) * .3 }; } }; };
 /* Spechte, Gestalt in cm des Buntspechts, `alt` bringt die eigene Größe mit: schlanker Rumpf, der ohne Stufe in den Stützschwanz läuft, schmaler Hals,
    der Flügel deckt die ganze Seite. Der Schwanz ist gewölbt und berührt mit der Spitze gerade die Rinde (y = 0). */
 function specht(alt, o = {}) {
   const s = alt.schwanz, m = alt.kette[0][0] / -5.4, kurz = o.kurz ?? .9;
   const kette = gross([[-8.6, .98, .32, 1.5], [-4.7, 1.95, 1.05, 1], [-1.8, 3.1, 1.9, 1], [1, 4.2, 2.2, 1.04], [3.4, 5.3, 2.0, 1], [5.1, 6.2, 1.74, .98], [6.4, 6.95, 1.5, .96]], m), fl = { ...alt.fluegel, schulter: [4 * m, 5.15 * m], spitze: [-8.3 * m, 1.35 * m], hoehe: 4 * m, ende: .2, armEnde: .68, schirm: .68, aussen: .7 * m, bogen: .012 };
   return {
+    /* Spechte schlagen schnell: Kleinspecht rund 8, Buntspecht 7 bis 8, Schwarzspecht 4 bis 5 je Sekunde */
+    d3: { ...alt.d3, schlag: +Math.min(8.5, 7.5 * Math.pow(23 / alt.laenge, .75)).toFixed(1) },
     kette, fluegel: fl,
     plus: [mulde(kette, fl, .34), gross([[7.2, 6.98, 0, 1]], m)[0].slice(0, 3).concat([1.0 * m, .92 * m, .85 * m, .7 * m]), [-6.4 * m, 1.35 * m, 0, 1.2 * m, .42 * m, .5 * m, .6 * m]],
     auge: { ...alt.auge, r: alt.auge.r * 1.22 },
@@ -57,4 +61,4 @@ const gruenFluegel = (alt, X) => fluegel(alt, (u, v, g) => {
   if (g === "HS") return u > .55 && v < .42 && Math.sin(u * 58) > .6 ? "#a3a287" : X.M(gruen, "#3a382c", X.weich(.45, .62, u));
   return X.M(gruen, "#4b4a2e", X.weich(.55, .72, u) * X.weich(.62, .4, v));
 });
-module.exports = { fluegel, farbe, mitMulde, gross, specht, gruenFluegel };
+module.exports = { fluegel, farbe, mitMulde, gross, specht, gruenFluegel, nackenKurz };

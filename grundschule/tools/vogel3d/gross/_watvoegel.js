@@ -54,7 +54,7 @@ module.exports = (alt, X, id, o) => {
     farbe, schwinge: (g, i, n, seite) => eintrag(seite === "u" ? u : ob, g, i, n),
     fluegel: { schulter: A, spitze: B, hoehe: f.fl[2] * c, flanke: o.flanke ?? .1, bogen: o.fluegelbogen ?? .05, schulterfedern: o.schulterfedern ?? 1.05, schirm: o.schirm ?? .84, ende: o.ende ?? .13, armEnde: o.armEnde ?? .56, gd: o.gd ?? .26, dicke: alt.fluegel.dicke },
     schwanz: { ort: so2, n: 12, laengen: [1, .99, .97, .94, .9].map(v => v * sLang * (o.schwanzLang ?? 1)), breite: kr * .82, dach: .4, ruhe: 3, winkel: sWi },
-    haltungen, offen: { ...alt.offen, ort: [A[0] - r4 * .1, A[1] + r4 * .35, r4 * .62] }, bilder: undefined, ...(o.zusatz ? { zusatz: o.zusatz({ P, c, kr, K7 }) } : id === "kiebitz" ? {} : { zusatz: undefined }),
+    haltungen, offen: { ...alt.offen, ort: [A[0] - r4 * .1, A[1] + r4 * .35, r4 * .62] }, /* Schritte und Picken für die Fernansicht: Beinstellung aus der Werkstatt, Haltung von hier */ bilder(l) { const k = { gier: -20, neig: 6 }, H = this.haltungen, L = (alt.bilder ? alt.bilder.call(alt, l) : []).filter(b => /^x[01]$/.test(b.id)); return [...l, ...L.map(b => ({ ...b, haltung: { ...H.ruhe, bein: b.haltung.bein } })), ...(L.length ? [{ id: "x2", haltung: H.picken, blick: k }] : [])]; }, ...(o.zusatz ? { zusatz: o.zusatz({ P, c, kr, K7 }) } : id === "kiebitz" ? {} : { zusatz: undefined }),
     d3: { feder: o.feder ?? .92, schlag: o.schlag, wesen: { ...WESEN[o.art || "steher"], flugfaecher: .3, ...o.wesen }, ...o.d3 },
   };
 };

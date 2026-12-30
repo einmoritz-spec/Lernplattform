@@ -1,6 +1,6 @@
 const G = require("./_gaense-taucher.js");
 /* langer schwarzer Hals, weißes Kinnband von der Kehle bis hinters Auge, helle Brust */
-module.exports = (alt, kleid, X) => { const { M } = X; return G.gans(alt, X, { m: 1.08, hals: 1.28, dick: .95, kopf: 1.02, auge: 1.5, d3: { auge: { vor: .2 } },
+module.exports = (alt, kleid, X) => { const { M } = X; return G.gans(alt, X, { m: 1.08, hals: 1.28, dick: .95, kopf: 1.02, auge: 1.5, d3: { schlag: 3.6, auge: { vor: .2 } },
   farbe(p) { const { X: x, Y: y, s, v, ky, kx, w, r } = p;
     if (s > .84) { const a = (kx + .02 - ky * .22) / .72, b = (ky + .55) / 1.12; if (a * a + b * b < 1 + (r - .5) * .1 && !(kx > -.2 && ky > .08)) return { c: "#eceae3", b: .4, l: .9 }; }
     if (y > 31.5 + (x - 16) * .25 + w * .6 && s > .5) return { c: M("#1b1a1c", "#272628", w), glanz: .3, b: .3, heb: 0, l: s > .84 ? .6 : 1.4 };

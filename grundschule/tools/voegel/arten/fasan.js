@@ -3,7 +3,7 @@ art("fasan", {
   name: "Fasan", latein: "Phasianus colchicus", laenge: 86, groesse: 84, nah: 6.4,
   kette: [[-12, 18.4, 1.9, 1.1], [-9, 18.8, 4.6, 1.1], [-3, 20, 7, 1.08], [4, 22.4, 7.6, 1.05], [9.6, 26.6, 6, 1.02], [12.4, 31.8, 3.9, .98], [13.2, 36.4, 2.9, .96], [15.2, 39.2, 2.8, .9]],
   halsAb: 4.4, kopfAb: 6.2,
-  plus: [[16.8, 38.8, 0, 1.9, 1.8, 1.5, 1.2], [-1.6, 15, 2.8, 2.8, 3.8, 2.2, 2.2]],
+  plus: [[16.8, 38.8, 0, 1.9, 1.8, 1.5, 1.2], [-1.6, 16.4, 2.8, 2.8, 2.8, 2.2, 2.2]],
   schnabel: { ort: [1.16, -.10], winkel: -20, laenge: 2.9, unter: .86, bogen: -.10, form: [[0, .7, -.55, .58, -.12], [.35, .6, -.5, .46, -.14], [.7, .36, -.42, .28, -.18], [.92, .04, -.32, .12, -.2], [1, -.16, -.26, .04, -.24]], farbe: (t) => M("#b9b193", "#cdc6ab", t) },
   auge: { ort: [.42, .20], r: .15, farbe: "#c98a2e", ring: "#5a1512", pupille: .32 },
   bein: { ort: [-1.6, 16, 3], lauf: 7.4, dicke: .55, zehe: 5, farbe: "#8a8174", fuss: [.6, 0], neig: 14 },
@@ -54,7 +54,7 @@ art("fasan", {
 /* Henne: sandbraun mit dunklen Pfeilflecken, kleiner Kopf ohne Rot und Ohrfedern, kürzerer Schwanz. 60 cm */
 art("fasan-w", {
   ...ARTEN.fasan, name: "Fasan, Henne", laenge: 66, groesse: 72,
-  plus: [[16.6, 38.8, 0, 1.9, 1.7, 1.45, 1.2], [-1.6, 15, 2.8, 2.8, 3.8, 2.2, 2.2]],
+  plus: [[16.6, 38.8, 0, 1.9, 1.7, 1.45, 1.2], [-1.6, 16.4, 2.8, 2.8, 2.8, 2.2, 2.2]],
   schnabel: { ...ARTEN.fasan.schnabel, laenge: 2.6, farbe: (t, h, z, ob) => M("#8d8474", "#6f675b", ob ? .8 : .1) },
   auge: { ...ARTEN.fasan.auge, farbe: "#6b4424", ring: "#c4b293", pupille: .4 },
   feder: { kopf: .55, rumpf: 1.9 }, streu: .1,

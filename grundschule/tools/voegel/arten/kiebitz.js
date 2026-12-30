@@ -39,7 +39,7 @@ art("kiebitz", {
     }
   },
   fluegel: { schulter: [6, 14.2], spitze: [-15.6, 9.6], hoehe: 5.9, flanke: .1, bogen: .035, schulterfedern: .75, schirm: .84, ende: .22, dicke: .024 },
-  offen: { ort: [4.4, 14.6, 2.6], arm: 12, hand: 6, hs: [16.5, 19.5, 21, 21.4, 21, 19.8, 18.2, 16.6, 15.2, 14.4], breite: 1.7, tiefe: 13, nAS: 14, winkel: [14, 84, .8] },
+  offen: { ort: [4.4, 14.6, 2.6], arm: 12, hand: 6, hs: [16.5, 19.5, 21, 21.4, 21, 19.8, 18.2, 16.6, 15.2, 14.4], breite: 2.2, tiefe: 13, nAS: 14, winkel: [14, 84, .8] },
   schwanz: { ort: [-8.4, 10], n: 12, laengen: [9, 9, 9, 8.8, 8.6], breite: 2.2, dach: .4, ruhe: 6, winkel: 14 },
   gleiten: { arm: 10, hand: -10, pfeil: -4, pfeilHand: 12, biegung: .03 },
   schlag: { amp: 42, hub: 8, falte: 30 },
@@ -50,7 +50,7 @@ art("kiebitz", {
   },
   /* Haube: vier schmale Federn vom Hinterkopf, eng beisammen, hinten nach oben geschwungen */
   zusatz(v) {
-    const k = v.kopf; [[7.6, 164, 76, .10], [6.7, 168, 70, -.10], [5.3, 170, 58, .22], [3.7, 172, 44, -.22]].forEach(([l, w0, auf, z], i) => {
+    const k = v.kopf; [[6.6, 168, 60, .10], [5.8, 171, 54, -.10], [4.6, 173, 46, .22], [3.3, 175, 36, -.22]].forEach(([l, w0, auf, z], i) => {
       let x = k.x - k.r * .62, y = k.y + k.r * (.70 - i * .08); const n = 16, P = []; for (let j = 0; j <= n; j++) { const a = (w0 - auf * Math.pow(j / n, 1.5)) * G; P.push([x, y, a]); x += Math.cos(a) * l / n; y += Math.sin(a) * l / n; }
       for (const s of [1, -1]) v.feder(l, .2, n, 2, (t, q) => { const [X, Y, a] = P[Math.round(t * n)], b = .125 * (1 - .6 * t * t) * q; return { p: [X - Math.sin(a) * b, Y + Math.cos(a) * b, z + s * .03 * (1 - q * q)], n: V.norm([0, .35, s]) }; }, F("#17191c"), { glanz: .4 }, KN - .001, 2);
     });

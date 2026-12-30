@@ -28,7 +28,7 @@ module.exports = {
     flanke: { art: "strich", farbe: [134, 76, 34], staerke: .9, abstand: .22, gross: 1.1 },
     bauch: false, halsseite: false, nacken: { art: "strich", farbe: [80, 70, 34], staerke: .35, abstand: .2 }, kopf: false, kehle: false
   },
-  schwinge: { hand: { c: D, aussen: [184, 164, 80], aussenstark: .7 }, arm: { c: D, aussen: [156, 102, 54], aussenstark: .8 }, schirm: { c: [44, 34, 28], saum: [170, 108, 56], saumbreit: .34 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: [52, 40, 30], saum: [160, 110, 62], saumbreit: .2, spitze: [204, 170, 112], spitzelang: .16 }, mittlere: { c: [56, 44, 32], spitze: [206, 176, 114], spitzelang: .25 }, kleine: { c: [76, 60, 36], saum: [142, 112, 58], saumbreit: .3 }, unter: { c: [220, 206, 130] } },
+  schwinge: { hand: { c: D, aussen: [184, 164, 80], aussenstark: .7 }, arm: { c: D, aussen: [156, 102, 54], aussenstark: .8 }, schirm: { c: [44, 34, 28], saum: [170, 108, 56], saumbreit: .34 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: [52, 40, 30], saum: [160, 110, 62], saumbreit: .2, spitze: [204, 170, 112], spitzelang: .16 }, mittlere: { c: [56, 44, 32], spitze: [206, 176, 114], spitzelang: .25 }, kleine: { c: [76, 60, 36], saum: [142, 112, 58], saumbreit: .3 }, unter: { c: [216, 208, 176] } },
   schwanzfedern: { alle: { c: [58, 46, 36], saum: [140, 108, 64], saumbreit: .12 }, 4: { c: D, spitze: W, spitzelang: .45 }, aussen: { c: D, aussen: W, spitze: W, spitzelang: .6 } },
   extra(o) {
     kopf(o, 1, OL);

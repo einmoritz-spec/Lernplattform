@@ -170,7 +170,7 @@ const amPlatz = (m, P) => () => { const o = P.p(); return o ? { x: o.x, y: o.y, 
 const TIEF = id => ART[id].cm > 60 ? 9 : ART[id].cm > 35 ? 5 : 1.6;   // so weit stehen die Beine im Wasser
 const amBoden = (m, wat) => { const { x, y, s } = m; return () => ({ x, y, s, boden: !wat, wat: wat ? TIEF(m.id) * s : 0 }); };
 /* Flügelschlag: groß langsam, klein schnell, dazwischen Gleiten nach Art des Vogels */
-const takt = id => { const A = ART[id], f = 9 / Math.sqrt(A.sw / 10); return A.g === "enten" || id === "blaesshuhn" || id === "zwergtaucher" ? f * 1.5 : f; };
+const takt = id => { const A = ART[id], f = 9 / Math.sqrt(A.sw / 10); return A.g === "enten" ? Math.min(9, f * 2.4) : /^(blaesshuhn|teichhuhn|sterntaucher)$|taucher$|gans$/.test(id) ? f * 1.5 : f; };
 const GLEIT = { bartgeier: .7, alpendohle: .45, alpensegler: .55, felsenschwalbe: .45, maeusebussard: .5, rotmilan: .55, schwarzmilan: .55, seeadler: .35, fischadler: .35, turmfalke: .3, sperber: .45, lachmoewe: .3, weissstorch: .5, kranich: .12, rabenkraehe: .15, rauchschwalbe: .35, mehlschwalbe: .4, mauersegler: .55, elster: .3, waldkauz: .45, schleiereule: .4, baumfalke: .35, wanderfalke: .35, habicht: .45, rohrweihe: .5, kornweihe: .5, steinadler: .6, uhu: .45, waldohreule: .45, sumpfohreule: .4, steinkauz: .2, silbermoewe: .45, heringsmoewe: .45, mantelmoewe: .5, sturmmoewe: .35, basstoelpel: .5, schwarzstorch: .5, loeffler: .3, kolkrabe: .35, nebelkraehe: .15, saatkraehe: .15, dohle: .15, uferschwalbe: .4, bienenfresser: .4 };
 const schlagbild = (m, p) => { const F = m.fisch && hat(m, "F0") ? "F" : "f"; p -= Math.floor(p); if (!hat(m, "f0h")) return F + Math.floor(p * 8); const i = Math.floor(p * 16); return F + (i >> 1) + (i & 1 ? "h" : ""); };
 function fluegel(m, u, kraft) {

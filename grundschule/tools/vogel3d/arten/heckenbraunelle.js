@@ -4,7 +4,7 @@ const strich = (staerke, abstand, gross) => ({ art: "strich", farbe: DU, staerke
 module.exports = {
   id: "heckenbraunelle", name: "Heckenbraunelle", laenge_cm: 14.5, unruhe: 1.1,
   gestalt: { rumpf: [1.14, .84, .86], haltung: 8, kopf: .80, hals: [.22, .08], ruecken: .4, kehle: .15, nacken: .85, scheitel: -.03, bein: .98, beindicke: .85 },
-  schwanz: { l: 1.38, b: 1.15, winkel: -40, kerbe: .1 }, fluegel: { l: 1.16, spitz: .08, hoch: .45, fall: -.12, g: 1.2 },
+  schwanz: { l: 1.38, b: 1.15, winkel: -40, kerbe: .1 }, fluegel: { l: 1.02, spitz: .08, hoch: .45, fall: -.12, g: 1.2 },
   schnabel: { l: .80, h: .86, b: .84, oben: [50, 42, 40], unten: [92, 70, 58], spitze: [44, 36, 34], spitzeab: .65 },
   auge: { r: .92, iris: [128, 58, 30], ring: [104, 82, 68] }, beinfarbe: [140, 96, 74], krallen: [80, 60, 48],
   farben: { ruecken: [128, 92, 62], schulter: [124, 88, 58], buerzel: [120, 94, 66], oberschwanz: [104, 84, 62], bauch: [178, 172, 162], brust: GR, flanke: [150, 122, 94], steiss: [178, 164, 142], hose: [140, 118, 96], halsseite: GR, nacken: [112, 108, 104], kopf: GR, kehle: [114, 118, 122], wange: GR, scheitel: [106, 88, 72], stirn: [106, 96, 86], ueberauge: [98, 104, 112], zuegel: [92, 90, 90], ring: [120, 112, 106] },

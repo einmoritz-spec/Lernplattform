@@ -8,5 +8,5 @@ module.exports = (alt, kleid, X) => { const { M } = X, ro = i => ({ c: M("#ad663
     if (x < -19) return { c: M("#1b1b1c", "#262626", w) };
     return { c: M("#a9632f", "#b9733c", w), saum: ["#c8894f", .10], b: .55 }; },
   schwinge(g, i, n, seite) { if (seite === "u") return alt.schwinge(g, i, n, seite); const hell = "#f5f0e1"; return g === "HS" || g === "ST" ? { c: "#19191b" } : g === "AS" ? { c: t => t < .3 ? "#dcd9d2" : "#1f5a44", glanz: .9 } : g === "HD" || g === "MD" && i < 4 || g === "KD" && i % 8 < 3 ? { c: hell } : ro(i); },
-  d3: { auge: { vor: .2 }, wesen: { gewichte: { picken: 2.4 } } },
+  d3: { schlag: 5, auge: { vor: .2 }, wesen: { gewichte: { picken: 2.4 } } },
 }); };

@@ -1,4 +1,6 @@
 /* Silberreiher im Schlichtkleid. 95 cm, Spannweite 160 cm. Im Flug Hals eingezogen; der Flugkörper liegt 14 cm weiter vorn, damit die Beine hinten ansetzen */
+/* Flügelunterseite kühler: im warmen Licht von unten wird helles Weiß und Grau sonst beige. schwingeRoh: ohne das, für das 3D-Modell mit eigenem Licht */
+Vogel.kuehl ??= (...ids) => { for (const id of ids) { const a = ARTEN[id], f = a.schwingeRoh = a.schwinge, k = c => typeof c === "function" ? (t, q) => k(c(t, q)) : F(c).map((x, i) => Math.min(1, x * [.95, .99, 1.06][i])); a.schwinge = function (...q) { const r = f.apply(this, q); return q[3] === "u" ? { ...r, c: k(r.c), ...(r.saum ? { saum: [k(r.saum[0]), r.saum[1]] } : {}) } : r; }; } };
 art("silberreiher", {
   name: "Silberreiher", latein: "Ardea alba", laenge: 95, groesse: 90, nah: 11,
   kette: [[-20, 30, 2.2, 1], [-16, 33.5, 4.4, .98], [-8.5, 40, 7, .95], [0, 46.5, 7.6, .92], [6, 52.5, 6, .9], [9.8, 59, 3.7, .9], [10.8, 67, 2.45, .95], [6.8, 73.6, 2, .95], [5.6, 81, 1.85, .95], [8, 87.2, 1.9, .92], [12, 89.4, 2.15, .82]],
@@ -40,3 +42,4 @@ art("silberreiher", {
       { id: "x3", haltung: { ...R, bein: [{ x: 6 }, { x: -7 }] }, blick: k }, { id: "x4", haltung: { ...R, bein: [{ x: -3 }, { x: 4, y: 6 }] }, blick: k }];
   },
 });
+Vogel.kuehl("silberreiher");

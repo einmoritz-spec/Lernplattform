@@ -11,7 +11,7 @@ module.exports = {
   schwinge: { hand: { c: D, aussen: S, aussenstark: .55 }, arm: { c: D, aussen: S, aussenstark: .65 }, schirm: { c: [104, 78, 55], saum: [122, 94, 68], saumbreit: .3 }, handdecken: { c: [108, 81, 56] }, daumen: { c: [106, 80, 55] }, grosse: { c: [110, 82, 56], saum: [122, 93, 66], saumbreit: .3 }, mittlere: { c: [118, 88, 60] }, kleine: { c: [122, 91, 62] }, unter: { c: [196, 168, 132] } },
   schwanzfedern: { alle: { c: [114, 83, 57], aussen: [130, 96, 65], aussenstark: .5 } },
   extra(o) {
-    ROHR.buerzel(o, [128, 94, 62]); ROHR.kehle(o, [232, 222, 202], [206, 182, 150], [176, 148, 115]);
+    if (o.n[1] > -.75) ROHR.buerzel(o, [128, 94, 62]); ROHR.kehle(o, [232, 222, 202], [206, 182, 150], [176, 148, 115]);
     const { dx, dy, auf } = o;
     o.misch([186, 160, 126], .4 * auf(.2, .45, Math.abs(o.z)) * auf(.10, .02, Math.abs(dy - .23 + .06 * dx)) * auf(-.7, -.2, dx) * auf(.95, .6, dx));
   },

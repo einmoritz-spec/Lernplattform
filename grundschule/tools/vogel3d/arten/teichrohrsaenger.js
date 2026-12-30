@@ -10,7 +10,7 @@ module.exports = {
   schwinge: { hand: { c: D, aussen: S, aussenstark: .55 }, arm: { c: D, aussen: S, aussenstark: .65 }, schirm: { c: [112, 88, 60], saum: [160, 130, 92], saumbreit: .3 }, handdecken: { c: [122, 96, 65] }, daumen: { c: [118, 92, 62] }, grosse: { c: [126, 99, 66], saum: [148, 119, 82], saumbreit: .3 }, mittlere: { c: [140, 109, 71] }, kleine: { c: [146, 113, 73] }, unter: { c: [226, 206, 170] } },
   schwanzfedern: { alle: { c: [118, 92, 62], aussen: [156, 120, 78], aussenstark: .6 } },
   extra(o) {
-    ROHR.buerzel(o, [174, 121, 70]); ROHR.kehle(o, [242, 236, 222], [230, 216, 188], [204, 178, 138]);
+    if (o.n[1] > -.75) ROHR.buerzel(o, [174, 121, 70]); ROHR.kehle(o, [242, 236, 222], [230, 216, 188], [204, 178, 138]);
     const { dx, dy, auf } = o;
     /* heller Zügelstrich vom Schnabel bis zum Auge, dahinter fast nichts */
     o.misch([214, 194, 156], .6 * auf(.10, .02, Math.abs(dy - .17 + .06 * dx)) * auf(-.05, .2, dx) * auf(.95, .6, dx) * auf(.25, .5, Math.abs(o.z)));

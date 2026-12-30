@@ -31,7 +31,7 @@ art("kuckuck", {
     }
   },
   fluegel: { schulter: [3.4, 8.7], spitze: [-14.8, 2.5], aussen: 1.7, hoehe: 3.9, bogen: .02, schulterfedern: 1, schirm: .56, ende: .14 },
-  offen: { ort: [4, 11.2, 1.9], arm: 8.6, hand: 5.6, hs: [12.6, 15.6, 16.8, 16.6, 15.8, 14.8, 13.7, 12.6, 11.6, 10.7, 10, 9.4, 9], breite: 1.35, tiefe: 8.8, nAS: 10, winkel: [6, 84, .8], innen: .95 },
+  offen: { ort: [4, 11.2, 1.9], arm: 8.6, hand: 5.6, hs: [12.4, 12.2, 11.8, 11.3, 10.8, 10.4, 10, 9.6, 9.4, 9.1, 9, 8.9, 8.8, 8.8], breite: 1.35, tiefe: 8.8, nAS: 10, winkel: [18, 86, 1.25], innen: .95 },
   schwanz: { ort: [-6.8, 4.8], dach: .4, n: 10, laengen: [17, 16.8, 16.2, 15, 13], breite: 2.5, ruhe: 4, winkel: 4 },
   gleiten: { arm: 2, hand: -6, pfeil: -4, pfeilHand: 14, biegung: .04 },
   schlag: { amp: 32, hub: -6, falte: 26 },

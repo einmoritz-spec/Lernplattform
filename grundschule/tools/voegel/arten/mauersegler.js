@@ -23,7 +23,7 @@ art("mauersegler", {
       default: return { c: M("#302925", "#3b332e", i % 4 / 4), saum: ["#4b423c", .08] };
     }
   },
-  offen: { ort: [2.3, 5.5, 1.5], arm: 2.3, hand: 3.6, hs: [14.0, 13.9, 12.6, 11.1, 9.6, 8.2, 6.9, 5.8, 4.9, 4.3], breite: 1.15, tiefe: 3.7, nAS: 8, winkel: [14, 88, 1.9], unterdecke: .40, innen: .92 },
+  offen: { ort: [2.3, 5.5, 1.5], arm: 1.15, hand: 3.1, hs: [16, 15.4, 15.1, 10.4, 8.6, 7.4, 6.6, 6, 5.6, 5.2, 4.8, 4.5, 4.3, 4.1, 3.9, 3.7, 3.6, 3.5, 3.4, 3.3, 3.2, 3.1, 3.1, 3, 3, 2.9, 2.9, 2.9], breite: .8, tiefe: 2.9, nAS: 12, winkel: [31, 88, 1.35], unterdecke: .40, innen: .92 },
   schwanz: { ort: [-4.5, 4.55], n: 10, laengen: [3.9, 4.1, 4.5, 5.2, 6.3], breite: .8, ruhe: 5, winkel: 0, spitz: true },
   gleiten: { arm: 7, hand: -10, pfeil: -8, pfeilHand: 30, biegung: .03 },
   schlag: { amp: 38, hub: 6, falte: 30, pfeil: 9 },

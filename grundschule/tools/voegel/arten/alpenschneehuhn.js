@@ -8,8 +8,8 @@
   const bauch = p => p.x < -3.5 ? p.v < -.18 + .3 * p.r : p.y < 7.2 + 1.2 * p.r;
   /* Der angelegte Flügel ist fast ganz von braunen Schulterfedern bedeckt, unten schaut die weiße Schwinge als Kante hervor. Offen ist er weiß */
   const schwinge = (decke, muster, saumfarbe, schwanz, flecken) => schwingen({
-    HS: weiss({ saum: ["#dcd8cf", .06] }), AS: weiss({ saum: ["#dcd8cf", .06] }), HD: weiss(), GD: (i) => i > 6 && decke ? { c: decke[0], muster, saum: saumfarbe } : weiss(), MD: i => i > 4 && decke ? { c: decke[1], muster, saum: saumfarbe } : weiss(),
-    KD: i => i % 8 > 4 && decke && !(flecken && i * 5 % 7 < 3) ? { c: decke[0], muster, saum: saumfarbe } : weiss(), x: decke ? i => flecken && i * 7 % 5 < 2 ? weiss() : ({ c: decke[1], muster, saum: saumfarbe }) : weiss({ saum: ["#e2dfd7", .06] }),
+    HS: weiss({ saum: ["#dcd8cf", .06] }), AS: weiss({ saum: ["#dcd8cf", .06] }), HD: weiss(), /* offener Flügel (andere Anzahl der Decken) ganz weiß, sonst liegen dort braune Klötze */ GD: (i, n) => n === 9 && i > 6 && decke ? { c: decke[0], muster, saum: saumfarbe } : weiss(), MD: (i, n) => n === 9 && i > 4 && decke ? { c: decke[1], muster, saum: saumfarbe } : weiss(),
+    KD: (i, n) => n === 32 && i % 8 > 4 && decke && !(flecken && i * 5 % 7 < 3) ? { c: decke[0], muster, saum: saumfarbe } : weiss(), x: decke ? i => flecken && i * 7 % 5 < 2 ? weiss() : ({ c: decke[1], muster, saum: saumfarbe }) : weiss({ saum: ["#e2dfd7", .06] }),
     ST: (i) => i < 1 && schwanz ? schwanz : { c: t => t > .95 ? "#e8e4db" : "#17161a" },
   }, { HS: "#efede7", AS: "#efede7", x: "#f6f4ef", ST: "#19181b" });
   const grau = ["#7a7067", "#8c8176"], wellen = ["#564d46", 7, 10], fein = ["#5b524a", 7, 16];
@@ -22,7 +22,7 @@
     feder: { kopf: .42, rumpf: 1.15 },
     fluegel: { schulter: [5.0, 13.1], spitze: [-9.4, 7], hoehe: 6.8, schulterfedern: 1.6, flanke: .3 },
     /* Schlagwirbel: kurzer, breiter Flügel, Spannweite 57 cm */
-    offen: { ort: [2.6, 12.6, 2.8], arm: 8.6, hand: 4.9, hs: [9.6, 11.6, 12.2, 12, 11.4, 10.7, 10, 9.4, 9, 8.7], tiefe: 9, breite: 1.25 },
+    offen: { ort: [2.6, 12.6, 2.8], arm: 8.6, hand: 4.9, hs: [9.6, 11.5, 12.2, 12.1, 11.6, 11, 10.4, 9.8, 9.3, 9, 8.7], tiefe: 9, breite: 1.25 },
     schwanz: { ort: [-10.2, 7.35], n: 16, laengen: [8.8, 8.8, 8.7, 8.5, 8.2, 7.8, 7.2], breite: 1.9, winkel: 14, ruhe: 5 },
     haltungen: {
       picken: { kette: [[-12, 14.4], [-7, 13], [-2, 11.6], [2.2, 10.4, 4.9], [5.7, 8.6, 3.5], [8.2, 6.6, 2.4], [9.7, 4.9, 1.8], [10.7, 3.5]], kopf: -70, schwanz: 4 },

@@ -1,3 +1,4 @@
+/* Altes Modell. Die Bilder der Startseite kommen aus dem 3D-Modell: tools/vogel3d/blatt.js */
 /* Backt die Bilder der Startseite: node backen.js [art …]   (ohne Angabe: alle Arten)
    Größer für den Fluss: node backen.js --nah 7.6 eisvogel …   schreibt nur <id>-nah.webp und den Eintrag <id>-nah (Bildpunkte je cm wie angegeben)
    Je Art entstehen ../../bilder/voegel/<id>.webp (alle Einzelbilder auf einem Blatt) und <id>-p.webp (großes Bild für die Sammlung).

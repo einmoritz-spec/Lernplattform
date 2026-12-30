@@ -22,7 +22,7 @@ module.exports = {
     if (vorn && !mitte) { const hals = g(3.7, 4.4, o.y), seite = g(.7, 1.1, o.z), bauch = g(2.9, 2.3, o.y) * (1 - seite); if (bauch < .7) o.m = { art: "tropfen", farbe: P, staerke: .95 - .25 * bauch, abstand: .20 - .02 * hals + .04 * g(3.0, 2.4, o.y), gross: 1.15 + 1.0 * g(3.2, 4.1, o.y) - .15 * seite }; }
     else if (o.Z.scheitel > .5) o.m = { art: "strich", farbe: [78, 82, 92], staerke: .35, abstand: .2 };
   },
-  schwinge: { hand: { c: [50, 45, 45], saum: [120, 116, 116] }, arm: { c: [62, 52, 48], saum: [118, 96, 84] }, schirm: { c: [92, 66, 54], saum: [138, 112, 96] }, handdecken: { c: [52, 47, 47], saum: [116, 112, 112] }, daumen: { c: [48, 44, 44] }, grosse: { c: [120, 86, 68], saum: [142, 130, 126] }, mittlere: { c: [130, 90, 70], saum: [134, 104, 88] }, kleine: { c: [138, 96, 74] }, unter: { c: [242, 240, 236] } },
+  schwinge: { hand: { c: [50, 45, 45], saum: [120, 116, 116] }, arm: { c: [62, 52, 48], saum: [118, 96, 84] }, schirm: { c: [92, 66, 54], saum: [138, 112, 96] }, handdecken: { c: [52, 47, 47], saum: [116, 112, 112] }, daumen: { c: [48, 44, 44] }, grosse: { c: [120, 86, 68], saum: [142, 130, 126] }, mittlere: { c: [130, 90, 70], saum: [134, 104, 88] }, kleine: { c: [138, 96, 74] }, unter: { c: [246, 244, 240], /* Reihe 0 färbt auch die Schwingen von unten */ nach: i => i ? {} : { c: [176, 172, 168] } } },
   schwanzfedern: { alle: { c: [38, 36, 39] }, innen: { c: [36, 34, 37] }, aussen: { c: [40, 38, 41], spitze: [112, 112, 118] } },
   wesen: { lied: "floete", gang: "laufen", schlag: 6, wippen: 0, gewichte: { singen: 1, picken: 3, warnen: 1.4 } },
 };

@@ -1,5 +1,7 @@
 # Vogelwerkstatt
 
+**Die kleinen Bilder der Startseite rechnet seit dem 30.12.2026 `node ../vogel3d/blatt.js` aus demselben 3D-Modell, das man beim Heranzoomen sieht. Diese Werkstatt liefert dafür weiter die Beschreibungen der großen Vögel und die Liste der Bilder (`bilder.js`). `backen.js` und `wenden.js` zeichnen das alte Modell und überschreiben die neuen Bilder, also nicht mehr für Arten mit 3D-Modell benutzen.**
+
 Baut Vögel als räumliche Modelle mit einzelnen Federn und zeichnet daraus die kleinen Bilder der Startseite (`js/szene-voegel.js`).
 `motor.js` Modell und Zeichnen · `helfer.js` Flügelschlag · `bilder.js` welche Einzelbilder entstehen · `arten/<id>.js` je Art eine Beschreibung · `zeigen.js` ansehen · `backen.js` fertige Bilder für die App · `vergleich.py` Vergleichsfotos.
 
@@ -53,6 +55,7 @@ Zwischen zwei Haltungen überblendet die App nicht, sie zeigt echte Bilder aus d
 Beute: `FISCHT` in `bilder.js` nennt Art und Länge des Fischs, daraus entstehen `y0` bis `y5` und `F0 … F7` (Bedeutung steht dort). In einer Haltung heißt das `fisch: { cm, hin, bei }`.
 
 ## Wendebilder
+(Gilt für `wenden.js`, das alte Modell. `blatt.js` rechnet die Wendebilder gleich mit.)
 Im Flug zeigen die gewöhnlichen Bilder den Vogel von der Seite. Für Kurven rechnet `node wenden.js [art …]` je Art ein zweites Blatt `<id>-d.webp` mit dem ganzen Flügelschlag schräg, von hinten und von vorn, die Maße dazu stehen in `<id>-d.json`. Nach `backen.js` immer auch `wenden.js` für dieselben Arten laufen lassen, sonst wechselt der Vogel in der Kurve sein Aussehen. Eine Art braucht 10 bis 20 Sekunden, für alle am besten mehrere Aufrufe mit je einem Teil der Arten nebeneinander starten.
 
 ## In die App bringen

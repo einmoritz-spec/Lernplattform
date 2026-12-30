@@ -5,3 +5,4 @@
   art("silbermoewe", moewe(1.5, b, { name: "Silbermöwe", ...e }));
   art("silbermoewe-winter", moewe(1.5, { ...b, zone: [[p => p.s > .60 && p.w > .42 && p.ky > -1.6, "#b3a898", "#c4baab", { b: .2, l: 1.3 }]] }, { name: "Silbermöwe im Winter", ...e }));
 }
+Vogel.kuehl("silbermoewe", "silbermoewe-winter"); Vogel.moewenkante("silbermoewe", "silbermoewe-winter");

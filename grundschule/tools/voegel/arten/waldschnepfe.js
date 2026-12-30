@@ -4,7 +4,7 @@
 {
   const quer = p => p.s > .72 && p.ky > .28 && p.kz < .85 && (p.kx < .34 && p.kx > .06 || p.kx < -.14 && p.kx > -.42 || p.kx < -.62 && p.kx > -.88 || p.kx < -1.06 && p.kx > -1.3);
   const laub = (a, b, c) => [p => p.v > .28, a, b, p => p.r > .60 ? { c: M("#2c1d12", "#3a2718", p.w), saum: ["#8d6239", .1] } : p.r < .36 ? { c: M(c, "#b3a898", p.w), muster: ["#4d3b2b", 7, 4] } : { muster: ["#2e2015", 2, 2.6], saum: ["#9d7a50", .07] }];
-  art("waldschnepfe", watvogel(1.04, { lang: 7.4, winkel: -24, kurz: true, hub: -2.6, dick: 1.55, schlank: 1.16, kopf: 1.1, schwanz: [6.6, 6.6, 6.4, 6.1, 5.6] }, { name: "Waldschnepfe", latein: "Scolopax rusticola", laenge: 35, groesse: 54,
+  art("waldschnepfe", watvogel(1.04, { lang: 7.4, winkel: -24, kurz: true, hub: -2.6, dick: 1.55, schlank: 1.16, kopf: 1.1, schwanz: [6.6, 6.6, 6.4, 6.1, 5.6] }, { name: "Waldschnepfe", latein: "Scolopax rusticola", offen: { breite: 2, tiefe: 9.8, winkel: [8, 85, 1.05], knick: [.10, 10] }, laenge: 35, groesse: 54,
     schnabel: { farbe: t => M("#b08d7c", "#3b302c", weich(.6, .95, t)) }, bein: { farbe: "#a58f80", lauf: 2.0, dicke: .26 }, auge: { r: .21, ort: [.06, .40], farbe: "#160d08", pupille: .7 },
     zone: [
       [quer, "#24170f", "#33231a"],

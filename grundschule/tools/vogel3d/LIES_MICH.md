@@ -58,6 +58,8 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 | `pruefen.js` | Prüftafel einer Art |
 | `umriss.js` | Umriss ohne Federn in Sekunden, zum Einstellen von Haltung, Hals und Rücken |
 | `uebersicht.js` | viele Arten nebeneinander |
+| `durchsicht.js` | je Art die wichtigsten Bewegungen in der Nahansicht nebeneinander |
+| `blatt.js` | Bilderblatt der Startseite (Fernansicht) aus dem 3D-Modell, für alle Vögel |
 
 - Nichts stammt aus einem Foto. Fotos dienen nur zum Vergleichen und gehören nicht ins Repo.
 - Die Flügel werden beim Zeichnen immer vor den Körper geschoben (`koe` in `../../js/vogel3d.js`), deshalb schneiden sie ihn in keiner Bewegung. Bei Singvögeln liegt nur die Mitte des angelegten Flügels frei, Bug, Ober- und Unterkante stecken im Gefieder (aufgeplustert tiefer). Die Federn `wl` und `wr` in `vogel3d-leben.js` und `vogel3d-gross.js` lassen den Flügel mitatmen, nachfedern und ab und zu zurechtrücken. Prüfen in allen Haltungen: `node fluegel-pruefen.js bild.png <id> ...`.
@@ -68,7 +70,7 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 
 - `schlag` unter 10: der Vogel fliegt mit scharfen Flügeln statt mit Schwirren.
 - `gleiten`: Anteil Gleitflug (0 bis 1), zieht auch die Füße an.
-- `flugschwanz`: Schwanzhöhe im Flug, sonst -.52.
+- Im Flug setzt der Schwanz die Rückenlinie fort, das rechnet `Vogel3D.schwanzImFlug(art)` je Art aus. `schwanztief` (Vorgabe .07) senkt ihn etwas, `flugschwanz` gilt nur noch für große Vögel.
 - `schwanz`, `hang`: Faktor auf die Schwanz- und Flügelbewegung im Sitzen, unter 1 bei langen Flügeln.
 - `ruf`: Zahl rauer Rufe statt der Strophe des Zaunkönigs.
 - `lied`: Art des Gesangs: `triller` (Zaunkönig), `strophe` (Vorgabe), `floete`, `meise`, `zilpzalp`, `fink`, `ammer`, `schwatz`, `fein`.
@@ -107,7 +109,7 @@ Backen: `node gross.js <id> [kleid]`, alle auf einmal rund zweieinhalb Minuten (
 
 **Enten:** Die Körperform kommt aus `gross/_enten.js` (`form(alt, X, { typ, m, kopf, hals, ... })`): eine nach Fotos geformte Rumpflinie je Typ (`schwimm`, `tauch`, `saeger`), Größe `m` gegenüber der Stockente, Kopf in cm. Farben und Haltungen der Werkstatt werden umgerechnet, je Art bleiben wenige Zeilen.
 
-**`d3.wesen`**: `gewichte` je Bewegung (0 schaltet ab), `kopfruck` (.12 bis .3, Kopfnicken beim Gehen und Schwimmen: Tauben, Hühner, Rallen), `schritt`, `schrittdauer`, `tempo` (Schwimmen), `picktempo`, `ruf` (Zahl der Rufe), `schnabelruf`, `vform` (Flügel beim Segeln angehoben, Bogenmaß: Weihen .35, Adler .05), `flugfaecher`, `radschlag`.
+**`d3.wesen`**: `gewichte` je Bewegung (0 schaltet ab), `kopfruck` (.12 bis .3, Kopfnicken beim Gehen und Schwimmen: Tauben, Hühner, Rallen), `schritt`, `schrittdauer`, `tempo` (Schwimmen), `picktempo`, `ruf` (Zahl der Rufe), `schnabelruf`, `vform` (Flügel beim Segeln angehoben, Bogenmaß: Weihen .35, Adler .05), `flugfaecher`, `radschlag`, `beinzug` (0 bis 1: wie weit das Knie beim Fliegen in den Rumpf rückt, klein bei langen Beinen, die weit nach hinten ragen). `d3.flugschmuck: true` legt Schmuckfedern (Schleppe des Kranichs, Segel der Mandarinente) im Flug an.
 Bewegungen: `schauen`, `schwimmen`, `gruendeln`, `tauchen`, `fluegelschlagen`, `schwanzwackeln`, `schlafen`, `schreiten`, `picken`, `lauern`, `kopfwippen`, `kopfdrehen`, `blinzeln`, `putzen`, `schuetteln`, `strecken`, `trocknen`, `balz`, `rufen`, `klettern`, `klopfen`, `trommeln`, `wippen` (Flussuferläufer), `seihen` (Löffler), `ruetteln` (Turmfalke), `schleichen`, `pfahl` und `dommeln` (Rohrdommel, brauchen die gleichnamige Haltung in der Werkstatt), `fliegen`. Geknickst wird nirgends.
 Für heimliche Reiher gibt es dazu in `wesen`: `ruht` (1: beim Schauen in die Haltung `ruhig` einziehen), `schenkel` (Dicke der Schenkel), `hoch` (Höhe in cm, damit die gestreckte Haltung in der Nahansicht ins Bild passt), `baumelt` (1: beim Abflug und Landen hängende Beine und langer Hals), `monate` (`{ dommeln: [2, 3, 4, 5, 6] }`: Bewegung nur in diesen Monaten). Gibt es die Haltung `schlucken`, schluckt der Vogel nach dem Zustoßen.
 
@@ -132,6 +134,19 @@ Einbau in die App: `art.gross` ist 1, Maß `1 / art.mcm` cm je Einheit, Ausmaße
 - `nacken`: `gross.js` legt im Flug eine gerade Linie vom Hinterkopf an den Rücken, der Hals wird darauf eingeebnet und die Federn liegen an. `wesen.nacken: false` schaltet das ab. Bei eingezogenem Hals und bei Arten, die sich zum Fliegen um mehr als .6 (rund 35 Grad) nach vorn legen (Greifvögel, Eulen, Eisvogel), gibt es keine Linie und keinen automatisch flacheren Bauch.
 - Der offene Flügel setzt mindestens auf 70 % der Rumpfhöhe an, tiefer stechen die inneren Armschwingen durch den Bauch.
 - Übersicht genau von der Seite: `node gross-pruefen.js --ohne-backen --viele bild.png --pose flug --seite <ids>`. Test in Teilen: `node gross-test.js 1/4` bis `4/4`.
+
+## Fernansicht: Bilderblatt aus dem 3D-Modell
+
+Von Weitem zeigt die Startseite Einzelbilder, von Nahem das Modell. Damit beides derselbe Vogel ist, rechnet `blatt.js` alle Einzelbilder aus dem 3D-Modell. Nach jeder Änderung am Modell also immer drei Schritte:
+
+1. backen: `node form.js <id> [kleid]` oder `node gross.js <id> [kleid]`
+2. `node einbauen.js <id> …` (Nahansicht)
+3. `node blatt.js <id> …` (Fernansicht; Kleid mit Bindestrich, `amsel-w`), 30 bis 120 Sekunden je Art, `SEITEN=4` rechnet vier zugleich
+
+- Gibt es die Art schon in `index.json`, übernimmt `blatt.js` von dort Größe, Bildnamen und Zwischenbilder. `ZIEL=ordner` schreibt zum Ansehen woandershin (dort muss eine `index.json` liegen, notfalls `{}`), `ALT=datei` nimmt die Vorgaben aus einer anderen `index.json`.
+- Große Vögel: Die Haltungen stehen in `tools/voegel/bilder.js`. `gross.js` schreibt sie nach `daten/<id>.bilder.json`, `NURBILDER=1 node gross.js <id>` nur diese Datei.
+- Fassungen (`-wasser`, `-flug`) landen auf dem Blatt der Art, die passenden Bilder kommen aus ihrem Modell.
+- Größere Blätter für den Fluss: `--nah`. Meldet `blatt.js` `RAND` oder `FEHLT`, ist ein Bild abgeschnitten oder nicht entstanden.
 
 ## Singvögel am Schilfhalm
 

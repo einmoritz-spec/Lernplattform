@@ -13,4 +13,4 @@ module.exports = (alt, kleid, X) => { const dunkel = { muster: ["#1f150d", 4, .3
       [p => p.Y < 385 || p.X < 330, "#ddcfb6", "#e8dcc6", { muster: ["#4d3823", 2, 1.5] }], [1, "#efece4", "#f6f3ec"]],
     schwingen: [{ HS: "#3b2e23", HD: "#3b2e23", AS: ["#4a3826", "#56412c", { saum: ["#cdb184", .08] }], ST: { c: t => t > .68 && t < .88 ? "#b8622e" : t >= .88 ? "#e6dcc6" : "#3a281a" },
       SF: i => i % 6 < 2 ? { c: "#3b2615", muster: ["#e6c582", 6, .38] } : { c: "#432c18", muster: ["#a8713a", 2, 2.4], saum: ["#e0bd7c", .11] }, TF: { c: "#4a311b", muster: ["#b58348", 2, 5], saum: ["#e0c28a", .08] },
-      x: { c: "#5b4127", muster: ["#2a1b10", 1, .3], saum: ["#d9b884", .15] } }, { HS: "#a49a8d", x: { c: "#d3c9b8", muster: ["#7a6a58", 2, 3] } }] }); };
+      x: { c: "#5b4127", muster: ["#2a1b10", 1, .3], saum: ["#d9b884", .15] } }, { AS: "#a49a8d", ST: "#c9b79c", HS: "#a49a8d", x: { c: "#d3c9b8", muster: ["#7a6a58", 2, 3] } }] }); };

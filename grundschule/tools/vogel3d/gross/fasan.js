@@ -1,6 +1,6 @@
-const { fluegel, mitMulde } = require("./_sth");
+const { fluegel, mitMulde, nackenKurz } = require("./_sth");
 /* Hahn: Decken weich von graubraun zu kastanienrot am Rücken. Henne: überall dasselbe Fleckenmuster, keine Blöcke */
-module.exports = (alt, kleid, X) => mitMulde(alt, {
+module.exports = (alt, kleid, X) => nackenKurz(alt, mitMulde(alt, {
   auge: kleid === "w" ? { ...alt.auge, r: .19 } : { ...alt.auge, r: .2, farbe: "#e8b04a", ring: "#2a0d0c", pupille: .45 },
   bein: { ...alt.bein, flug: [-1, .3], hose: 1.6, hoseFarbe: kleid === "w" ? "#a98f6c" : "#5d3522" },
   kette: [[-27, 17.8, 1, 1.6], [-11.5, 19, 3.5, 1.1], [-3.4, 20.6, 6.5, 1.05], [4, 22.8, 7.3, 1.04], [9.6, 27, 5.5, 1.02], [12.4, 31.9, 3.5, .98], [13.4, 36.4, 2.75, .96], [15.2, 39.2, 2.8, .9]],
@@ -13,4 +13,4 @@ module.exports = (alt, kleid, X) => mitMulde(alt, {
       return X.M(decke, "#806040", X.weich(.30, .6, u));
     }, { saum: ["#6a4128", .15] }),
   d3: { schlag: 5.5, gleiten: .3, wesen: { kopfruck: .18, gewichte: { lauern: 0, schreiten: 4, picken: 3.5 } } },
-});
+}));

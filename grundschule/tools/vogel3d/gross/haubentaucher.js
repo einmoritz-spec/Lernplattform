@@ -7,4 +7,4 @@ module.exports = (alt, kleid, X) => ({
   farbe(p) { p = G.gerade(p, this.kette); const o = alt.farbe.call(this, p), { x, y, w, v } = p; if (p.s > .54 || x > 5.6 || y < .2) return o;
     return y > 3.6 + w * .6 || v > .45 ? { c: X.M("#4c4037", "#5c4e43", w), saum: ["#75665a", .12] } : { c: X.M(kleid ? "#8b7d72" : "#7d6452", kleid ? "#a89b8f" : "#9a7c64", w), saum: ["#b39c86", .10], l: 1.2 }; },
   schwinge: G.rueckenfluegel(alt, X, "#53463c", "#605247", "#7d6d60"),
-  d3: { lappen: 1, wesen: { gewichte: { ...G.TAUCHER, balz: 1.2 } } } });
+  d3: { lappen: 1, schlag: 6.2, wesen: { gewichte: { ...G.TAUCHER, balz: 1.2 } } } });
