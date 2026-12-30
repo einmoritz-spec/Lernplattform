@@ -4,6 +4,7 @@ Küste: kueste in daten.json (0 bis 3 für Meer, Spülsaum, Strand, Düne, Salzw
 wald in daten.json (0 bis 3): wie gern die Art auf der Waldlichtung ist
 schilf in daten.json (0 bis 9) und sf: wie gern die Art im Schilf ist und auf welchen Plätzen (wasser, gasse, bucht, kante, schlamm, totholz, knick, halm, luft)
 alpen in daten.json (0 bis 3) und plaetze_alpen: matte, fels, geroell, schnee, latsche, wipfel, wand, ufer, luft. Weicht der Kalender in den Bergen ab, steht er in monate_alpen, die Seltenheit dort in selten_alpen
+fluss in daten.json (0 bis 3) und fl: ansitz, stein, kies, flach, schwimm, schilf, weide, steilwand, ufer, moos, hinten, wurzel, luft, grund (unter Wasser). selten_fluss gilt dort statt selten
 Arten, die es nur in den Alpen gibt, haben bei see, wiese und wald 0 und keinen Eintrag in ORTE
 selten (für See, Wiese und Wald): 1 ab und zu, 2 Glücksfall"""
 import json, os
@@ -21,8 +22,9 @@ gruenspecht:kb schwarzspecht:k kleinspecht:k gartenbaumlaeufer:k ringeltaube:abl
 bartmeise:tp blaukehlchen:tp braunkehlchen:z schwarzkehlchen:z steinschmaetzer:zb trauerschnaepper:at nachtigall:at feldsperling:tz fichtenkreuzschnabel:at haubenmeise:at tannenmeise:at heckenbraunelle:ta kernbeisser:at misteldrossel:abt rotdrossel:ab moenchsgrasmuecke:at zilpzalp:at wintergoldhaehnchen:at
 raubwuerger:z rohrammer:tzp schafstelze:bz wasseramsel:p wiesenpieper:zb strandpieper:b bluthaenfling:zt schneeammer:b ohrenlerche:b
 mittelspecht:k grauspecht:kb waldbaumlaeufer:k sperlingskauz:a raufusskauz:a waldschnepfe:bl auerhuhn:b haselhuhn:ab hohltaube:abl waldlaubsaenger:at sommergoldhaehnchen:at dreizehenspecht:k
-rohrdommel:u teichrohrsaenger:t drosselrohrsaenger:t schilfrohrsaenger:t rohrschwirl:t beutelmeise:at""".split())
-G = {"enten": "stockente krickente knaekente pfeifente schnatterente spiessente loeffelente brandgans reiherente tafelente schellente kolbenente gaensesaeger zwergsaeger mandarinente moorente eiderente mittelsaeger eisente trauerente", "wasser": "wasserralle zwergdommel haubentaucher zwergtaucher blaesshuhn teichhuhn hoeckerschwan graugans kormoran graureiher silberreiher rohrdommel weissstorch kranich lachmoewe kiebitz kanadagans blaessgans nonnengans ringelgans nilgans rostgans singschwan schwarzhalstaucher rothalstaucher sterntaucher silbermoewe heringsmoewe mantelmoewe sturmmoewe flussseeschwalbe kuestenseeschwalbe brandseeschwalbe zwergseeschwalbe basstoelpel schwarzstorch loeffler austernfischer alpenstrandlaeufer sanderling knutt sandregenpfeifer flussregenpfeifer seeregenpfeifer kiebitzregenpfeifer goldregenpfeifer steinwaelzer rotschenkel flussuferlaeufer bekassine brachvogel regenbrachvogel pfuhlschnepfe saebelschnaebler",
+rohrdommel:u teichrohrsaenger:t drosselrohrsaenger:t schilfrohrsaenger:t rohrschwirl:t beutelmeise:at
+waldwasserlaeufer:u weidenmeise:at sumpfrohrsaenger:t grauschnaepper:a fitis:at""".split())
+G = {"enten": "stockente krickente knaekente pfeifente schnatterente spiessente loeffelente brandgans reiherente tafelente schellente kolbenente gaensesaeger zwergsaeger mandarinente moorente eiderente mittelsaeger eisente trauerente", "wasser": "waldwasserlaeufer wasserralle zwergdommel haubentaucher zwergtaucher blaesshuhn teichhuhn hoeckerschwan graugans kormoran graureiher silberreiher rohrdommel weissstorch kranich lachmoewe kiebitz kanadagans blaessgans nonnengans ringelgans nilgans rostgans singschwan schwarzhalstaucher rothalstaucher sterntaucher silbermoewe heringsmoewe mantelmoewe sturmmoewe flussseeschwalbe kuestenseeschwalbe brandseeschwalbe zwergseeschwalbe basstoelpel schwarzstorch loeffler austernfischer alpenstrandlaeufer sanderling knutt sandregenpfeifer flussregenpfeifer seeregenpfeifer kiebitzregenpfeifer goldregenpfeifer steinwaelzer rotschenkel flussuferlaeufer bekassine brachvogel regenbrachvogel pfuhlschnepfe saebelschnaebler",
      "greif": "maeusebussard rotmilan schwarzmilan turmfalke seeadler fischadler sperber baumfalke wanderfalke habicht rohrweihe kornweihe steinadler bartgeier", "eulen": "waldkauz schleiereule uhu waldohreule steinkauz sumpfohreule sperlingskauz raufusskauz", "andere": "fasan buntspecht kuckuck eisvogel wiedehopf rabenkraehe elster eichelhaeher mauersegler rauchschwalbe mehlschwalbe uferschwalbe gruenspecht schwarzspecht kleinspecht ringeltaube tuerkentaube dohle nebelkraehe saatkraehe kolkrabe tannenhaeher rebhuhn bienenfresser mittelspecht grauspecht waldschnepfe auerhuhn haselhuhn hohltaube dreizehenspecht alpendohle alpenschneehuhn birkhuhn steinhuhn alpensegler felsenschwalbe"}
 G = {a: g for g, l in G.items() for a in l.split()}
 SELTEN = set("knaekente kolbenente zwergsaeger seeadler fischadler wiedehopf seidenschwanz eisvogel pirol schleiereule brandgans silberreiher".split())
@@ -38,6 +40,9 @@ for k, v in D.items():
     if "sf" in v: a["sf"] = v["sf"]
     if "kueste" in v: a["ku"] = "".join(str(v["kueste"][x]) for x in ("meer", "spuelsaum", "strand", "duene", "salzwiese", "himmel")); a["ks"] = v["stufe"]
     if "monate_kueste" in v: a["kj"] = "".join(map(str, v["monate_kueste"])); a["m"] = [i + 1 for i in range(12) if v["monate"][i] or v["monate_kueste"][i]]
+    if v.get("fluss"):
+        a["fl"] = v["fl"]; assert set(a["fl"]) <= set("ansitz stein kies flach schwimm schilf weide steilwand ufer moos hinten wurzel luft grund".split()), k
+        if "selten_fluss" in v: a["fs"] = v["selten_fluss"]
     if v.get("alpen"):
         a["al"] = v["plaetze_alpen"]; assert set(a["al"]) <= set("matte fels geroell schnee latsche wipfel wand ufer luft".split()), k
         if "monate_alpen" in v: a["aj"] = "".join(map(str, v["monate_alpen"])); a["as"] = v.get("selten_alpen", 0); a["m"] = [i + 1 for i in range(12) if i + 1 in a["m"] or v["monate_alpen"][i]]

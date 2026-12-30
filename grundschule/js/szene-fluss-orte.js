@@ -25,6 +25,7 @@ function spitze(st, T, u, von, bis, z0) {
 }
 const SITZ = {
   stein: st => st.fluss.K.steine.slice(0, 10).concat([st.fluss.K.steine[14]]).filter(s => s[1] < 11).flatMap(([u, Y, g]) => [[u, Y - .8 * g, Y + .8 * g, g * 1.3]]),
+  grund: st => { const [u, Y, g] = st.fluss.K.steine[10]; return [[u + .012, Y - .8 * g, Y + .8 * g, g * 1.3]]; },
   ansitz: () => [[.242, 3.6, 4.4, .9], [.222, 3.6, 4.4, .9], [.200, 3.6, 4.5, .9], [.178, 3.6, 4.6, .9]],
   weide: () => [.10, .16, .22, .27, .31, .70, .74, .78, .84, .90].map(u => [u, 4.5, 26, 6]),
   wurzel: () => [[.905, 2.9, 4.4, .6], [.925, 2.9, 4.2, .6]],

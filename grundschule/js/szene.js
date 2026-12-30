@@ -386,6 +386,7 @@ function bild(t) {
   if (kappen.length && t - neuschnee > 600 / kappen.length) { neuschnee = t; zuschneien(kappen[++nk % kappen.length], t); }
   teilchen = teilchen.filter(p => {
     if (p.art === "wurm") { p.p += dt; p.q += dt * .7; p.x += Math.cos(p.q * 1.3) * p.v * dt; p.y += Math.sin(p.p) * p.v * dt; const a = Math.max(0, Math.sin(p.p * 1.2)) ** 2; if (a > .02) { const g = c.createRadialGradient(p.x, p.y, 0, p.x, p.y, 9); g.addColorStop(0, `rgba(248,246,180,${a * .95})`); g.addColorStop(.16, `rgba(232,240,140,${a * .5})`); g.addColorStop(1, "rgba(220,240,130,0)"); c.fillStyle = g; c.fillRect(p.x - 9, p.y - 9, 18, 18); } return st.jahr === "sommer" && st.nacht > .3; }
+    if (st.fluss && !p.frei && !p.schwer && p.y + (st.held ? scrollY : 0) > st.wl) return false;   // unter der Wasserlinie fällt nichts mehr
     if (p.schwer) p.vy += p.schwer * dt; const y0 = p.y, sn = p.art === "schnee";
     p.p = (p.p || 0) + dt * 1.500; p.x += (p.vx + (p.schwer ? 0 : wi * (sn ? .5 + Math.min(4, p.g) * .2 : 1.1) + Math.sin(p.p) * (sn ? 7 : 20))) * dt; p.y += p.vy * dt * (sn || p.schwer ? 1 : .8 + .4 * Math.cos(p.p)); if (p.dr) p.r += p.dr * dt;
     if (!p.frei && !p.nah) for (const o of orte) if (p.x > o.l && p.x < o.r && p.y >= o.o - 12 && y0 < o.o + 6) { const i = klemm(Math.round((p.x - o.l) / 2), 0, o.k.n - 1), top = o.o + o.k.rand[i] - (o.k.h[i] || 0);

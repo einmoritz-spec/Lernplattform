@@ -179,11 +179,11 @@ function auf(t, o) {
   if (!P && !im && /specht/.test(t.m.id)) n.sE = Math.max(s0 * 1.15, n.sE * Math.min(1, (L / 46) ** .5));   // Spechte bleiben auch aus der Nähe verschieden groß: Der Schwarzspecht füllt das Bild, Buntspecht 71 %, Kleinspecht 57 % davon
   n.rollt0 = rollt; n.x0 = P ? P.x : z.x; n.y0 = (P ? P.y : z.y) - rollt;
   /* Wo ist es: Boden, Wasser, Luft oder ein Sitzplatz */
-  n.steil = !P && z.ast ? z.rot * n.dir : !P && Math.abs(z.rot || 0) > 1 && !z.luft ? z.rot : 0; const nur = P ? null : t.m.nur || (z.loch ? "k" : ""), luft = !P && z.luft && !z.nass, sitz = !P && !luft && !z.nass && !z.wat && nur && nur !== "s" ? nur : n.steil ? "k" : null; n.luft = luft; n.sitzt = sitz; const el = sitz && /^[tk]$/.test(sitz) && (t.z.halt || t.m.halt)?.el?.(); if (el?.isConnected) platz(n, el); const winter = st.jahr === "winter";
+  n.steil = !P && z.ast ? z.rot * n.dir : !P && Math.abs(z.rot || 0) > 1 && !z.luft ? z.rot : 0; const nur = P ? null : t.m.nur || (z.loch ? "k" : ""), luft = !P && z.luft && !z.nass, sitz = !P && !luft && !z.nass && !z.wat && nur && nur !== "s" ? nur : n.steil ? "k" : st.fluss && !P && !luft && !z.nass && !z.wat ? "z" : null; n.luft = luft; n.sitzt = sitz; const el = sitz && /^[tk]$/.test(sitz) && (t.z.halt || t.m.halt)?.el?.(); if (el?.isConnected) platz(n, el); const winter = st.jahr === "winter";
   const wasser = P ? !!P.fest : z.nass || z.wat, art = luft || sitz ? 0 : wasser ? (st.meer ? 2 : 1) : st.meer ? (P ? /salz/.test(P.t.a.ort) : t.m.salz) ? 3 : 4 : winter ? 5 : 3; n.boden = art;
   n.xE = W * .5; n.yE = P ? H * (n.flach ? .56 : schmal ? .76 : .80) : luft ? H * .45 : Math.min(H * (sitz ? .64 : .72), H * (schmal ? .43 : .445) + n.bh * n.sE * .5); n.hyE = art ? n.yE - H * (P && !wasser ? .20 : wasser ? .30 : .27) : 0;
   if (n.platz) rahmen(n); else if (im) { n.xE -= im.dx * n.sE; n.yE = H * (schmal ? .40 : .42) - im.dy * n.sE; } else if (sitz === "k") { n.xE = W * (W < 700 ? .42 : .56); if (!n.steil) n.yE = H * (schmal ? .36 : .40); else if (t.haltung && z.re) n.yE = H * (schmal ? .33 : .38); /* Kopf oben: Platz für den Schwanz über der Frage */ }   // am Stamm hängt der Körper unter den Füßen
-  n.fuss = sitz === "p" || sitz === "z" && !st.wald && !st.alpen;
+  n.fuss = !st.fluss && (sitz === "p" || sitz === "z" && !st.wald && !st.alpen);
   document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) raum(t).catch(() => { });
   /* Aufbau in kleinen Stücken: Zuerst entsteht das flache Bild der Landschaft, damit fährt die Kamera sofort los (vorfahrt). Das bewegt der Browser neben der Seite, es bleibt also flüssig, während hier Gras, Sitzplatz und Tier entstehen.
      Liegt alles auf der Grafikkarte, übernimmt sie mitten in der Fahrt, an derselben Stelle und mit demselben Tempo (los). Ein Stück darf ein Versprechen liefern, dann wird darauf gewartet */
@@ -329,7 +329,8 @@ async function bergsitz(n, sitz, li) {
   R.dazu.sitz(nahe || { ...fern, fest: true }); R.dazu.fern(fern); n.steht = n.echt = n.holz = true;
 }
 function sitzplatz(n, sitz, li) {
-  const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (st.alpen && /^[zaqk]$/.test(sitz)) return bergsitz(n, sitz, li); if (sitz === "z" && st.wald) return totholz(n, li);
+  const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (st.alpen && /^[zaqk]$/.test(sitz) || st.fluss && sitz === "z") return bergsitz(n, sitz, li); if (sitz === "z" && st.wald) return totholz(n, li);
+  if (st.fluss && sitz === "p") sitz = "a";   // toter Ast oder Wurzel, Pfähle gibt es am Fluss nicht
   if (t.z.halm) { const q2 = Math.min(q, 3000 / Math.max(W, H * 1.6) * sE); return R.dazu.sitz(halmbild(L, q2, H * 1.6 * q2 / sE, W * 1.3 * q2 / sE, li, n.dir > 0 ? 1 : -1)); }
   if (sitz === "k") return st.lichtung?.kletterbaum && kiefer(n, q, H * pr, li);
   if (sitz === "z" || sitz === "p") { const p = (sitz === "p" ? SzVoegel.pfaehle() : st.sitze || []).sort((a, b) => Math.hypot(a.x - t.z.x, a.y - t.z.y) - Math.hypot(b.x - t.z.x, b.y - t.z.y))[0]; const lang = (H - n.yE + 90) / sE; s = pfosten(L, q, (p?.h ? p.h / n.s0 : lang) * q, (p?.b || 5) / n.s0, st, li, sitz === "p", p?.neig || 0); s.neig = p?.neig || 0; s = amFuss(s, sitz === "p", li); n.steht = true; }
