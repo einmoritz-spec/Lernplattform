@@ -17,7 +17,7 @@ const OFT = { wiese: [.55, .45], see: [.45, .40], kueste: [.55, .35], schilf: [.
 
 /* Freie Wasserfläche auf der Höhe y, von links nach rechts */
 function frei(st, y) {
-  const B = st.breit; if (st.meer) { let b = .1; while (b < .62 && st.kueste.hochwasser(b * B) > y + 16) b += .01; return [0, b * B]; }
+  const B = st.breit; if (st.schilf) return SzGrund.schilf.gasse(st, y); if (st.meer) { let b = .1; while (b < .62 && st.kueste.hochwasser(b * B) > y + 16) b += .01; return [0, b * B]; }
   let a = .5, b = .5; while (a > 0 && st.ufer(a * B) > y + 8) a -= .01; while (b < 1 && st.ufer(b * B) > y + 8) b += .01; return [a * B, b * B];
 }
 /* Böschung: Streifen, auf dem ein Tier vorn stehen kann. seite: links oder rechts */
@@ -33,7 +33,7 @@ function hang(st, r, id, kanal, mehrere) {
 /* ---------- Im Wasser ---------- */
 /* m.S bekommt Abschnitte mit nass (Wasserlinie schneidet das Bild ab) und sink (so weit steckt es darin, Bildpunkte). null: gerade untergetaucht */
 function imWasser(m, st, ende, W) {
-  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.held ? [.15, .30] : [.13, .32];
+  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.schilf ? st.held ? [.34, .52] : [.42, .62] : st.held ? [.15, .30] : [.13, .32];
   const y = st.wl + D * misch(...h, W.tiefe) + m.i * 5 * st.s, k = W.mass(m, y), [w0, w1] = frei(st, y), lang = I.w * k, haltung = wal ? "atmen" : robbe ? "schauen" : "schwimmen", hoch = q => (I.f[q] || I.f.ruhe)[5] / I.q * k, voll = hoch(haltung) + 3, linie = robbe ? voll - 52 * k : { biber: 26, otter: 21 }[id] * k;
   let t = W.ab, x, re = W.links; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, fort = d => stueck(d, () => null), lo = Math.max(w0, 0) + lang * .8, hi = Math.min(w1, st.breit) - lang * .8;
   if (hi - lo < lang * 1.5) return;

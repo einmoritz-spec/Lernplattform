@@ -301,9 +301,10 @@ function plaetze(st, zu = []) {
   return platzliste = L;
 }
 /* Tiere im Raum: L = [{ m Schlüssel, c Leinwand, x, y Mitte auf der Seite, r halbe Kantenlänge, z Entfernung, sink, zug Richtung mal Stärke, lang in m, sitz: Platz, kraft }]. Sie stehen zwischen den Halmen, haben ein Spiegelbild und drücken den Halm nieder, auf dem sie sitzen */
-const felle = new Map();
-function setzeTiere(L) {
-  if (!gl || !werte) return; tiere = []; const da = new Set(), voll = new Map();
+const felle = new Map(), gruppen = {};
+const setzeTiere = (L, gruppe) => { gruppen[gruppe] = L; };
+function tiereLaden() {
+  if (!gl || !werte) return; const L = Object.values(gruppen).flat(); tiere = []; const da = new Set(), voll = new Map();
   for (const t of L) { da.add(t.m); let f = felle.get(t.m); if (!f) { felle.set(t.m, f = { t: gl.createTexture() }); gl.bindTexture(gl.TEXTURE_2D, f.t); for (const [a, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, v); }
     gl.bindTexture(gl.TEXTURE_2D, f.t); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, t.c); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
     const k = t.z / P.f; tiere.push({ tier: 1, t: f.t, x: (t.x - P.xc) * k, z: t.z, y: P.h - (t.y + t.r + (t.sink || 0) - P.wl) * k, b: 2 * t.r * k, h: 2 * t.r * k, weht: 0, um: 1, zug: t.zug || 0, lang: t.lang }); if (t.sitz?.nr !== undefined) voll.set(t.sitz.nr, t); }
@@ -327,7 +328,7 @@ function bild(c, t, st, B) {
   if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
 }
 /* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
-function zeichne() { if (!dran) return; dran = false; male(uhr); }
-function weg() { el?.remove(); tiere = []; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
+function zeichne() { if (!dran) return; dran = false; tiereLaden(); male(uhr); }
+function weg() { el?.remove(); tiere = []; for (const g in gruppen) delete gruppen[g]; platzliste = null; if (gl) for (const f of felle.values()) gl.deleteTexture(f.t); felle.clear(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
 return { bilder, ebenen, fertig, bild, zeichne, weg, plaetze, setzeTiere, tiefeAn, jetzt: () => uhr ?? 0, raum: () => gl && werte && el?.isConnected ? { oben: werte.oben, f: P.f } : null, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();

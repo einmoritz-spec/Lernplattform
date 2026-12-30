@@ -274,7 +274,11 @@ function lage(st) {
   st.sitze = []; st.boden = () => hoch + 40; st.ufer = () => hoch + 40; const o = i => L.find(l => l.id === i);
   st.schilfland = { inseln: L, ort, boden, /* Platz der Rohrdommel: niedergetretenes Altschilf vor der rechten Insel */ horst: { u: held ? .765 : .80, t: o("rechtsM").t * 1.12 } };
 }
-return { P, ort, boden, meter, lage, hoehe: 2.6 };
+/* Freies Wasser in der Höhe y: von der Mitte bis zur nächsten Insel, die auf dieser Entfernung steht */
+const gasse = (st, y) => { const B = st.breit, f = (y - st.wl) / (st.hoch - st.wl), m = st.held ? .56 : .51; let a = .02, b = .98; for (const i of st.schilfland.inseln) if (f > i.t / (1 + i.tief) * .92 && f < i.t * 1.12) { if (i.bis < m) a = Math.max(a, i.bis + .012); else if (i.von > m) b = Math.min(b, i.von - .012); } return [a * B, b * B]; };
+/* Maß der Tiere bei y: Meter dahinter (127 Bildpunkte je Meter = 1), alle etwas größer als echt */
+const GROSS = st => st.handy ? 1.45 : 1.15, mass = (st, y) => Math.max(st.handy ? .30 : .22, meter(st, y) / 127 * GROSS(st));
+return { P, ort, boden, meter, lage, gasse, mass, GROSS, hoehe: 2.6 };
 })();
 
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */

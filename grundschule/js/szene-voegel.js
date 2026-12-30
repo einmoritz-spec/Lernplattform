@@ -68,7 +68,7 @@ function gern(id, ms, ort) {
 const KUESTE = { w: k => +k[0], s: k => Math.max(k[1], k[2]), v: k => +k[4], z: k => +k[3], t: k => +k[3], a: k => +k[3], p: k => Math.max(k[0], k[1]), l: k => +k[5], b: k => Math.max(...k) };
 const imSchilf = id => ART[id].sf ? [+ART[id].r[5] || 0, ART[id].sf] : SCHILF[id];
 /* Bis die Daten sf tragen: [wie gern 0 bis 3, Platzarten] */
-const SCHILF = Object.fromEntries("blaesshuhn 3 wasser gasse bucht|teichhuhn 3 bucht gasse|stockente 3 wasser gasse bucht|krickente 2 bucht gasse|schnatterente 2 wasser gasse|knaekente 1.4 bucht gasse|loeffelente 1.4 wasser bucht|reiherente 1.2 wasser|tafelente 1.2 wasser|haubentaucher 2 wasser|zwergtaucher 2 bucht gasse|graugans 1.6 wasser|hoeckerschwan 1.4 wasser|blaukehlchen 2.4 halm rispe knick totholz|rohrammer 3 rispe halm knick|bartmeise 2.4 halm rispe knick|teichrohrsaenger 3 halm|schilfrohrsaenger 2 halm rispe|drosselrohrsaenger 1.4 halm rispe|rohrschwirl 1.2 halm rispe|beutelmeise 1.2 rispe halm|eisvogel 1.4 knick totholz|bachstelze 1 totholz|rohrweihe 2.4 luft|rauchschwalbe 1.6 luft|uferschwalbe 1.6 luft|graureiher 1 luft|star 1 luft|graugans 1.6 wasser luft|lachmoewe 1 luft".split("|").map(z => { const [i, g, ...o] = z.split(" "); return [i, [+g, o]]; }));
+const SCHILF = Object.fromEntries("blaesshuhn 3 wasser gasse bucht|teichhuhn 3 bucht gasse|stockente 3 wasser gasse bucht|krickente 2 bucht gasse|schnatterente 2 wasser gasse|knaekente 1.4 bucht gasse|loeffelente 1.4 wasser bucht|reiherente 1.2 wasser|tafelente 1.2 wasser|haubentaucher 2 wasser|zwergtaucher 2 bucht gasse|graugans 1.6 wasser|hoeckerschwan 1.4 wasser|blaukehlchen 2.4 halm rispe knick totholz|rohrammer 3 rispe halm knick|bartmeise 2.4 halm rispe knick|teichrohrsaenger 3 halm|schilfrohrsaenger 2 halm rispe|drosselrohrsaenger 1.4 halm rispe|rohrschwirl 1.2 halm rispe|beutelmeise 1.2 rispe halm|eisvogel 1.4 knick totholz|bachstelze 1 totholz|rohrweihe 2.4 luft|rauchschwalbe 1.6 luft|uferschwalbe 1.6 luft|graureiher 1 luft|star 1 luft|graugans 1.6 wasser luft|lachmoewe 1 luft".split("|").map(z => { const [i, g, ...o] = z.split(" "); return [i, [+g * 3, o]]; }));
 const PLATZ = { w: /wasser|gasse|bucht/, h: /halm|rispe|knick/, z: /totholz/, l: /luft/, t: /rispe/ };
 const hier = (id, ort) => !IDX?.[id] ? false : st.schilf ? !!(PLATZ[ort] && imSchilf(id)?.[1].some(o => PLATZ[ort].test(o))) && (ort !== "l" || ART[id].o.includes("l")) : st.meer && ort === "s" ? !!IDX[id].f.s0 && !/schwalbe|kormoran|haenfling/.test(id) : st.meer && ort === "v" ? !!IDX[id].f.s0 && !/moewe|seeadler|schwalbe|haenfling|weihe|eule|(eider|stock|pfeif)ente|sandregen|seeregen/.test(id) : ART[id].o.includes(ort);
 /* Besetzung des Tages für einen Ort: wenige Arten, jeden Tag andere */
@@ -76,12 +76,10 @@ const besetzung = (ms, ort, n, nacht) => { const t = tag(ms); return Object.keys
 function waehle(r, ms, ort, n) { const p = phase(ms), l = besetzung(ms, ort, n, p === 4).map(i => [i, (+ART[i].h[p]) ** 1.4]).filter(x => x[1]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if ((s -= g) <= 0) return i; return null; }
 
 /* ---------- Orte ---------- */
-const tiefe = y => { if (st.schilf) return Math.max(st.handy ? .30 : .22, (y - st.wl) / SzGrund.schilf.P.h / 127 * SCHILFMASS()); const f = klemm((y - st.wl) / (st.hoch - st.wl)); return st.held ? (.38 + .6 * f) * (st.handy ? .74 : 1) : (.28 + .7 * f) * Math.max(1, st.s) ** .6; }, nahM = () => st.handy ? .88 : 1.02;
+const tiefe = y => { if (st.schilf) return SzGrund.schilf.mass(st, y); const f = klemm((y - st.wl) / (st.hoch - st.wl)); return st.held ? (.38 + .6 * f) * (st.handy ? .74 : 1) : (.28 + .7 * f) * Math.max(1, st.s) ** .6; }, nahM = () => st.handy ? .88 : 1.02;
 /* freies Wasser bei Höhe y: von, bis */
-const SCHILFMASS = () => st.handy ? 1.45 : 1.15;   // im Schilf stehen Meter dahinter, alle Tiere etwas größer als echt
-const freiesWasser = y => { if (st.schilf) return schilfgasse(y); const B = st.breit; let a = .5, b = .5; while (a > 0 && st.ufer(a * B) > y + 8) a -= .01; while (b < 1 && st.ufer(b * B) > y + 8) b += .01; return [a * B, b * B]; };
-/* Im Schilf: von der Mitte bis zur nächsten Insel, die auf dieser Entfernung steht */
-function schilfgasse(y) { const B = st.breit, f = (y - st.wl) / (st.hoch - st.wl), m = st.held ? .56 : .51; let a = .02, b = .98; for (const i of st.schilfland.inseln) if (f > i.t / (1 + i.tief) * .92 && f < i.t * 1.12) { if (i.bis < m) a = Math.max(a, i.bis + .012); else if (i.von > m) b = Math.min(b, i.von - .012); } return [a * B, b * B]; }
+const SCHILFMASS = () => SzGrund.schilf.GROSS(st);
+const freiesWasser = y => { if (st.schilf) return SzGrund.schilf.gasse(st, y); const B = st.breit; let a = .5, b = .5; while (a > 0 && st.ufer(a * B) > y + 8) a -= .01; while (b < 1 && st.ufer(b * B) > y + 8) b += .01; return [a * B, b * B]; };
 let pfaehle = [], ast = null;
 const frei = e => e && e.isConnected && e.offsetWidth > 0 && !document.body.classList.contains("st-bearb");
 /* Sitzplätze: je Platz p() → { x, y } in Szenenkoordinaten oder null, wenn es ihn nicht mehr gibt */
@@ -658,7 +656,7 @@ function imRaum(c, l) {
     const y = z.sitzt ? amHalm(m, z) : z; roh = true; try { maleVogel(x, m, { ...y, ganz: true, boden: false, wat: 0 }); } finally { roh = false; }
     const lang = ART[m.id].cm / 100, tz = z.halt?.z ? z.halt.z - .04 : z.nass ? SzSchilf.tiefeAn(z.y) : R.f / (z.s * 127 / SCHILFMASS()); L.push({ m, c: k, x: z.x, y: z.y, r, z: Math.max(1.6, tz), sink: z.sink || 0, zug: z.nass && z.zug > .05 ? (z.re ? 1 : -1) * z.zug * .5 : 0, lang, sitz: z.halt, kraft: z.halt?.nr === undefined ? 0 : (z.halt.x < st.breit / 2 ? 1 : -1) * klemm(.05 * (ART[m.id].cm / 13) ** 1.6 * z.halt.u, .02, .4) });
   }
-  if (R) SzSchilf.setzeTiere(L);
+  if (R) SzSchilf.setzeTiere(L, "voegel");
 }
 /* Haltung am Halm: eigene Bilder h0 bis h7, sonst das Sitzbild, am senkrechten Halm schräg aufgerichtet */
 const HALMBILD = { s0: "h0", s1: "h1", s2: "h2", s3: "h3", s5: "h5", s6: "h4", s7: "h1", s4: "h0" };

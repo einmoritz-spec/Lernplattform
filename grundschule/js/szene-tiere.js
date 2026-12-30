@@ -64,7 +64,7 @@ let pflanzen = { t: -1e9, l: [] }, IDX = null, holt = null, st = null, T = 0, ba
 const index = () => holt ||= fetch(PFAD + "index.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { IDX = d; Szene.rege?.(); }).catch(() => { fehlt = true; setTimeout(() => holt = null, 30000); });
 function blatt(n) { let b = blaetter.get(n); if (b) return b; b = { img: new Image(), da: 0 }; blaetter.set(n, b); b.img.src = `${PFAD}${n}.webp?${IDX[n].s}`; b.img.decode().then(() => { b.da = performance.now(); Szene.rege?.(); }).catch(() => setTimeout(() => blaetter.delete(n), 30000)); return b; }
 const wurf = (...a) => { let h = 2166136261; for (const c of a.join("|")) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 0x85EBCA6B); h ^= h >>> 13; return wuerfel((h >>> 0) % 2147483646 + 1); };
-const laenge = cm => 70 * (cm / 55) ** (cm < 55 ? .8 : .62), tiefe = y => { const f = klemm((y - st.wl) / (st.hoch - st.wl)); return st.held ? (.38 + .6 * f) * (st.handy ? .74 : 1) : (.28 + .7 * f) * Math.max(1, st.s) ** .6 * (st.handy ? .8 : 1); };
+const laenge = cm => 70 * (cm / 55) ** (cm < 55 ? .8 : .62), tiefe = y => { if (st.schilf) return SzGrund.schilf.mass(st, y); const f = klemm((y - st.wl) / (st.hoch - st.wl)); return st.held ? (.38 + .6 * f) * (st.handy ? .74 : 1) : (.28 + .7 * f) * Math.max(1, st.s) ** .6 * (st.handy ? .8 : 1); };
 /* Bildpunkte je Zentimeter dieses Bilds auf der Höhe y. Jungtiere stehen im echten Verhältnis zu den Eltern */
 const proCm = (m, y) => laenge(m.A.cm) / m.A.cm * (m.hang ? hangMass : tiefe)(y);
 /* Auf der Böschung vorn am See und auf der Düne ist alles gleich nah */
@@ -101,7 +101,7 @@ function wegplan(r, id, k) {
 }
 /* Dasselbe für Böschung, Wasser und Strand */
 function ortsplan(r, id, k, wo, wer) {
-  const ende = DAUER - 60, W = { wo, ende, trink: -1, P: [], tiefe: r(), links: r() < .5, r: wuerfel(1 + Math.floor(r() * 1e9)), mass: proCm }; if (wo === "wasser") return Object.assign(W, { ab: r() * 6 });
+  const ende = DAUER - 60, W = { wo, ende, trink: -1, P: [], tiefe: r(), links: r() < .5, r: wuerfel(1 + Math.floor(r() * 1e9)), mass: proCm }; if (wo === "wasser" || wo === "gasse") return Object.assign(W, { ab: r() * 6 });
   if (wo === "strand") return Object.assign(W, { platz: (st.handy ? .30 : .25) + r() * (st.handy ? .10 : .14), familie: wer.includes("k") });
   const H = W.H = O.hang(st, r, id, k.n, !st.handy && kanaele().length > 2), n = Math.max(3, Math.round((5 + Math.floor(r() * 4)) * DAUER / 1200)), grund = x => ({ x, y: Math.min(st.hoch - 4, H.b(x) + H.tief + r() * H.mehr) }); W.links = W.raus = H.links;
   for (let i = 0; i < n; i++) W.P.push(grund(misch(H.lo, H.hi, r()))); if (ART[id].bau) W.bau = grund(misch(H.lo, H.hi, .3 + .3 * r())); let t = 30 + r() * 20; W.zeiten = W.P.map(() => { const q = t; t += (ende - 60) / n * (.75 + .5 * r()); return q; }).map(z => z * Math.min(1, (ende - 50) / t)); return W;
@@ -109,7 +109,7 @@ function ortsplan(r, id, k, wo, wer) {
 /* Bilder einer Haltung samt Zwischenbildern, vom Ausgang her */
 const folge = (m, z) => { const L = []; for (let i = 1; m.I.f[z + "~" + i]; i++) L.push(z + "~" + i); return [m.I.v[z] || "ruhe", ...L, z]; };
 function drehbuch(m, W, alle, mo) {
-  if (W.wo === "wasser") return O.imWasser(m, st, W.ende, W); const H = W.H, tf = H ? hangMass : tiefe;
+  if (W.wo === "wasser" || W.wo === "gasse") return O.imWasser(m, st, W.ende, W); const H = W.H, tf = H ? hangMass : tiefe;
   const { r, S, I, A, id } = m, D = st.hoch - st.wl, kind = m.wer === "k"; let t = 0, x, y, re, hal = "ruhe";
   const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; };
   /* Haltung halten, alle paar Sekunden zuckt das Ohr oder wechselt das zweite Bild */
@@ -187,24 +187,33 @@ function bildchen(m, z, k, d) {
   const b = m.blatt, F = m.I.f, f = F[z.b] || F.ruhe, g = z.b2 && z.m > .02 && F[z.b2], l = Math.max(f[4], g ? g[4] : 0) + 2, o = Math.max(f[5], g ? g[5] : 0) + 2, B = l + Math.max(f[2] - f[4], g ? g[2] - g[4] : 0) + 2, H = o + Math.max(f[3] - f[5], g ? g[3] - g[5] : 0) + 2, q = k * d, w = Math.ceil(B * q), h = Math.ceil(H * q);
   const key = [z.b, z.b2, g ? Math.round(z.m * 12) : 0, w, h, bauen.licht].join(); if (m.key === key) return m.klein; m.key = key; const c = m.leinwand ||= leinwand(1, 1); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } const x = c.getContext("2d"); x.globalCompositeOperation = "copy"; x.imageSmoothingQuality = "high"; const male = (f, a) => { x.globalAlpha = a; x.drawImage(b.img, f[0], f[1], f[2], f[3], (l - f[4]) * q, (o - f[5]) * q, f[2] * q, f[3] * q); };
   if (g) { const a = Math.round(z.m * 12) / 12; male(f, a < .5 ? 1 : 2 - 2 * a); x.globalCompositeOperation = a < .5 ? "source-over" : "destination-over"; male(g, a < .5 ? 2 * a : 1); } else male(f, 1);
-  x.globalAlpha = 1; x.globalCompositeOperation = "source-atop"; const li = st.h.licht, mi = (li[0] + li[1] + li[2]) / 3; if (mi < .98) { x.globalCompositeOperation = "multiply"; const v = m.tmp ||= leinwand(1, 1); v.width = w; v.height = h; const y = v.getContext("2d"); y.drawImage(c, 0, 0); x.globalCompositeOperation = "source-over"; for (let i = 0; i < 3; i++) x.drawImage(c, 0, 0); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${li.map(q => Math.round(255 * Math.min(1, q * .94 + .05)))})`; x.fillRect(0, 0, w, h); x.globalCompositeOperation = "destination-in"; x.drawImage(v, 0, 0); }
+  x.globalAlpha = 1; x.globalCompositeOperation = "source-atop"; const li = st.h.licht, mi = (li[0] + li[1] + li[2]) / 3; if (mi < .98 && !st.schilf) { x.globalCompositeOperation = "multiply"; const v = m.tmp ||= leinwand(1, 1); v.width = w; v.height = h; const y = v.getContext("2d"); y.drawImage(c, 0, 0); x.globalCompositeOperation = "source-over"; for (let i = 0; i < 3; i++) x.drawImage(c, 0, 0); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${li.map(q => Math.round(255 * Math.min(1, q * .94 + .05)))})`; x.fillRect(0, 0, w, h); x.globalCompositeOperation = "destination-in"; x.drawImage(v, 0, 0); }
   return m.klein = { c, l: l * k, o: o * k, b: w / d, h: h / d };
 }
 const AUFRECHT = /^(maennchen|pfeifen|aufrecht|sitzen|sichern)/;
 /* So schräg steht ein Tier auf der Böschung. Aufgerichtet bleibt es fast senkrecht */
 const boeschung = (m, x, lang) => { if (!m.hang) return 0; const d = Math.max(4, lang * .4); return Math.atan((m.hang.b(x + d) - m.hang.b(x - d)) / 2 / d); };
 function schraege(m, z, lang) { if (!m.hang) return z.neig || 0; const n = boeschung(m, z.x, lang), f = b => { if (!AUFRECHT.test(b || "")) return .8; const [q, i] = b.split("~"); let k = 1; if (i) { let l = 1; while (m.I.f[q + "~" + (l + 1)]) l++; k = i / (l + 1); } return .8 - .7 * k; }; return n * (z.b2 ? misch(f(z.b), f(z.b2), z.m) : f(z.b)); }
+/* Im Schilf steht das Tier zwischen den Halmen: eigene kleine Leinwand, siehe setzeTiere in szene-schilf.js */
+let raumbild = []; const kleinbild = new WeakMap();
+function raumtier(m, z, p, lang, sink, neig) {
+  const r = Math.hypot(Math.max(p.l, p.b - p.l), Math.max(p.o, p.h - p.o)) + 3, n = Math.ceil(2 * r * Math.min(2, devicePixelRatio || 1)); let k = kleinbild.get(m); if (!k) kleinbild.set(m, k = document.createElement("canvas")); if (k.width !== n) k.width = k.height = n; const x = k.getContext("2d");
+  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, n, n); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); if (neig) x.rotate(neig); x.scale(z.re ? 1 : -1, 1); x.drawImage(p.c, -p.l, -p.o, p.b, p.h); const e = SzSchilf.tiefeAn(z.y);
+  if (z.ring != null && z.ring > .3 && !(m.ringt > m.u - 1.2 && m.ringt <= m.u)) { m.ringt = m.u; const g = SzGrund.schilf.P; SzSchilf.ring((z.x - g.xc) * e / g.f, e, .9); }
+  raumbild.push({ m, c: k, x: z.x, y: z.y, r, z: e, sink, zug: (z.re ? 1 : -1) * (z.fahrt || 0) * .8, lang: m.A.cm / 100 });
+}
 function male(c, m, z) {
   if (m.bau) O.bau(c, st, m.bau, klemm(m.u / 4) * klemm((m.S.at(-1).a + m.S.at(-1).d - m.u) / 4)); if (z.weg) return;
   m.blatt = blatt(m.name); if (!m.blatt.da) return; const cm = proCm(m, z.stamm ?? z.y), k = cm / m.I.q, d = Math.min(2, devicePixelRatio || 1), p = bildchen(m, z, k, d), ein = klemm((performance.now() - m.blatt.da) / 700), s = (m.hang ? hangMass : tiefe)(z.y), wi = st.jahr === "winter", X = z.x, Y = z.y - (z.hoch || 0), lang = m.I.w * cm;
   const neig = schraege(m, z, lang), sink = z.sink || 0, bild = c => { c.save(); c.translate(X, Y); if (z.rot || neig) c.rotate(z.rot || neig); c.translate(0, sink); c.scale(z.re ? 1 : -1, 1); c.drawImage(p.c, -p.l, -p.o, p.b, p.h); c.restore(); };
-  if (z.nass) { if (p.o - sink > .5) O.wasser(c, st, z, lang, p.o - sink, ein, bild); else if (z.ring == null) return; }
+  if (st.schilf && z.nass && window.SzSchilf?.raum?.()) { if (p.o - sink > .5) raumtier(m, z, p, lang, sink, neig); }
+  else if (z.nass) { if (p.o - sink > .5) O.wasser(c, st, z, lang, p.o - sink, ein, bild); else if (z.ring == null) return; }
   else { c.save(); if (sink) { c.beginPath(); c.rect(X - lang * 2, Y - lang * 4, lang * 4, lang * 4 + 1); c.clip(); }
   if (!z.rot && !sink) { c.globalAlpha = ein * (z.hoch ? .16 : .30) * (1 - st.dunkelheit * .5); c.save(); c.translate(X, z.y + .5); c.rotate(boeschung(m, z.x, lang)); c.translate(lang * .06, 0); c.scale(1, .16); const G = c.createRadialGradient(0, 0, 0, 0, 0, lang * .62); G.addColorStop(0, wi ? "rgba(52,72,108,1)" : "rgba(16,28,18,1)"); G.addColorStop(.6, wi ? "rgba(52,72,108,.5)" : "rgba(16,28,18,.5)"); G.addColorStop(1, "rgba(16,28,18,0)"); c.fillStyle = G; c.fillRect(-lang, -lang, lang * 2, lang * 2); c.restore(); }
   c.globalAlpha = ein * (z.krone ?? 1); bild(c); c.restore(); }
   const h = z.rot ? { x0: X - p.o, x1: X + 4, y0: Y - p.b * .6, y1: Y + p.b * .6 } : { x0: X - (z.re ? p.l : p.b - p.l), y0: Y - p.o + sink, y1: sink ? Y + 1 : Y - p.o + p.h }; h.x1 ??= h.x0 + p.b;
   const bach = st.bach?.(z.y), nass = bach && !z.rot && Math.abs(z.x - bach.x) < bach.b * .5 + lang * .3; if (z.trinkt) kreise(c, z.trinkt.x, z.trinkt.y, z.trinkt.u, s * (.5 + m.A.cm / 160)); else if (nass && z.geht) kreise(c, klemm(z.x, bach.x - bach.b * .3, bach.x + bach.b * .3), z.y, z.a || 0, s * .8);
-  if (!z.rot && !z.hoch && !nass && !sink && !/wasser|strand/.test(m.wo)) halme(c, m, z, lang, s, ein); verdecken(c, h, z.stamm ?? z.y, z.stamm, m.hang);
+  if (!z.rot && !z.hoch && !nass && !sink && !/wasser|gasse|strand/.test(m.wo)) halme(c, m, z, lang, s, ein); verdecken(c, h, z.stamm ?? z.y, z.stamm, m.hang);
   if (h.x1 > 4 && h.x0 < st.breit - 4) sicht.push({ m, z, k, id: m.id, f: /^[dz]$/.test(m.wer) ? "" : m.wer, ...h, bild: F0(m, z) });
 }
 const F0 = (m, z) => m.I.f[z.b] || m.I.f.ruhe;
@@ -234,7 +243,7 @@ const lage = (m, u) => { const z = abschnitt(m, u); return z?.tide ? { ...z, y: 
 const kanaele = () => { einteilen(); return KANAL.filter(k => !(st.handy && k.handy > stufe) && !(k.stufe > stufe) && !(k.ab && !st.handy && st.breit < k.ab && !(stufe >= k.abStufe)) && (st.wald || k.n !== "klein3" && !(st.meer && k.n === "klein2"))); };
 function jetztDa() { const l = []; for (const k of kanaele()) { const n = Math.floor((T / 1000 - versatz(k)) / DAUER); for (const x of [n - 1, n]) { if (x < n && !auftritte.has(k.n + ":" + x)) continue; const b = auftritt(k, x), u = (T - b.ms) / 1000; for (const m of b.M) { const z = lage(m, u); if (z) { m.u = u; l.push([m, z]); } } } } return l; }
 function bild(c, dt, t, s, B) {
-  sicht = []; st = s; if (!an() || !IDX) return; T = uhr(t, B); zuletzt = performance.now(); const l = jetztDa().sort((a, b) => (a[1].stamm ?? a[1].y) - (b[1].stamm ?? b[1].y)); for (const [m, z] of l) male(c, m, z);
+  sicht = []; st = s; if (!an() || !IDX) return; T = uhr(t, B); zuletzt = performance.now(); const l = jetztDa().sort((a, b) => (a[1].stamm ?? a[1].y) - (b[1].stamm ?? b[1].y)); raumbild = []; for (const [m, z] of l) male(c, m, z); if (st.schilf) window.SzSchilf?.setzeTiere?.(raumbild, "tiere");
   for (const [n] of blaetter) if (blaetter.size > 7 && !l.some(([m]) => m.name === n)) { blaetter.delete(n); break; }
 }
 /* So viele Tiere sind im Fenster um ms da, damit es mit den Vögeln nicht zu voll wird */
@@ -262,7 +271,7 @@ function stoert(von, bis) {
 const TAKT = 5000, tideWeg = (t, x) => { const P = SzGrund.kueste.P; return st.kueste.linie(x, 0, P.c0 - (1 - SzKueste.flut(new Date(t))) * (st.held ? 3 : 3.9) * P.w) - st.kueste.hochwasser(x); };
 function belegt(von, bis) {
   const L = new Map(); if (!an() || !IDX || st.wald || st.wiese) return L;
-  for (const k of kanaele()) for (let n = Math.floor((von / 1000 - versatz(k)) / DAUER) - 1; (n * DAUER + versatz(k)) * 1000 < bis; n++) { const b = auftritt(k, n); for (const m of b.M) if (m.wo === "wasser" || m.wo === "strand") for (let t = Math.ceil(Math.max(von, b.ms) / TAKT) * TAKT; t < Math.min(bis, b.ms + 13e5); t += TAKT) { const z = abschnitt(m, (t - b.ms) / 1000); if (!z) continue; const w = m.I.w * proCm(m, z.y) * .5, h = (m.wo === "strand" ? 13 : 8) * st.s, v = z.tide ? tideWeg(t, z.x) * z.tide : 0, q = { x0: z.x - w, x1: z.x + w, y0: z.y + Math.min(0, v) - h, y1: z.y + Math.max(0, v) + h }; if (L.has(t)) L.get(t).push(q); else L.set(t, [q]); } }
+  for (const k of kanaele()) for (let n = Math.floor((von / 1000 - versatz(k)) / DAUER) - 1; (n * DAUER + versatz(k)) * 1000 < bis; n++) { const b = auftritt(k, n); for (const m of b.M) if (m.wo === "wasser" || m.wo === "gasse" || m.wo === "strand") for (let t = Math.ceil(Math.max(von, b.ms) / TAKT) * TAKT; t < Math.min(bis, b.ms + 13e5); t += TAKT) { const z = abschnitt(m, (t - b.ms) / 1000); if (!z) continue; const w = m.I.w * proCm(m, z.y) * .5, h = (m.wo === "strand" ? 13 : 8) * st.s, v = z.tide ? tideWeg(t, z.x) * z.tide : 0, q = { x0: z.x - w, x1: z.x + w, y0: z.y + Math.min(0, v) - h, y1: z.y + Math.max(0, v) + h }; if (L.has(t)) L.get(t).push(q); else L.set(t, [q]); } }
   return L;
 }
 if (window.StartVorab?.mit("tiere")) index();   // beim Laden: Verzeichnis holen, während die Landschaft noch entsteht
