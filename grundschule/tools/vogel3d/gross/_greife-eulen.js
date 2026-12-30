@@ -43,22 +43,24 @@ function eule(alt, H, o = {}) {
 /* Greife. Form: Kopf von vorn klar abgesetzt (schmalerer Hals, breite Schultern), im Profil läuft der Nacken gerade in den Rücken, die Kehle ist leicht eingezogen. Zügel eingedrückt, dadurch schauen die Augen etwas nach vorn. Stirnfedern kurz, sonst steht dort ein Büschel.
    o: ton (farbtreue, kleiner = dunkle Farben heller), gross, vor, iris, lid, neig, wulst (Stärke, 0 bis 1), hals (Breite des Halses), kehle (wie weit eingezogen), schultern, kopf (Größe), brust, haltung (Grad mehr aufrecht um die Hüfte)
    o.kopfkleid/unten/oben(p, H): Kleid je Teil, sonst das der Werkstatt. o.decken: { farben: [a, b], saum, breit, muster } für GD, MD, KD, SF. o.schwinge wie in der Werkstatt mit altem Wert als letztem */
-function greif(alt, H, o = {}) {
+function greif(alt0, H, o = {}) {
+  const [alt, zurueck] = neigen(alt0, o.neigung || 0, o.fuss || 0);
   const { M, linie, weich } = H, E = alt.auge, n = alt.kette.length - 1, h = o.hals ?? .84, ke = o.kehle ?? .06, sb = o.schultern ?? 1.08, kg = o.kopf ?? 1;
   const kette = alt.kette.map((k, i) => { let [x, y, r, z = 1] = k; if (i === n) { z = Math.max(z, .98); r *= kg; } if (i === n - 1) { x -= r * ke; r *= 1 - ke; z = h; } if (i === n - 2) { z *= mitteln(sb, 1, .3); } if (i === n - 3) z *= sb; if (i === n - 4) z *= mitteln(sb, 1, .4); return [x, y, r, z]; });
-  const K = kette[n], kr = K[2], kr0 = alt.kette[n][2], R = E.r * (o.gross ?? 1.1), w = o.wulst ?? .6, ex = E.ort[0] + .05, ey = E.ort[1];
-  const plus = [...(alt.plus || []).slice(0, 1).map(p => [K[0] + (p[0] - alt.kette[n][0]) * kg * .94, K[1] + (p[1] - alt.kette[n][1]) * kg, p[2] * kg, p[3] * kg, p[4] * kg, p[5] * kg * 1.08, p[6] * kg]),
-    ...(w ? [[K[0] + ex * kr, K[1] + (ey + R * 1.12) * kr, kr * .50, kr * .52, kr * R * (.4 + .35 * w), kr * .32, kr * .4]] : []),
-    [K[0] + kr * 1.18, K[1] + ey * kr - kr * .12, kr * 1.0, kr * .52, kr * .34, kr * .40, kr * .45, true], ...(o.plus || [])];
+  const K = kette[n], kr = K[2], T = { ...TYP[o.typ || "bussard"], ...o.kopfform }, R = T.auge * (o.gross ?? 1), w = o.wulst ?? T.wulst, ex = T.ex, ey = T.ey;
+  const plus = [...schnauze(K, T), ...(w ? [[K[0] + (ex - .04) * kr, K[1] + (ey + R * 1.10) * kr, kr * T.wz, kr * .36, kr * R * (.35 + .35 * w), kr * .32, kr * .25]] : []), ...(o.plus || [])];
   return {
     kette: breiter(kette, o.breit), plus, feder: { ...alt.feder, kopf: alt.feder.kopf * .85, ...o.feder }, auge: { ...E, ort: [ex, ey], r: R, ...(o.iris ? { farbe: o.iris } : {}), ...(o.ring ? { ring: o.ring } : {}), pupille: o.pupille ?? .46, lid: { farbe: o.lidfarbe || "#3a2a20", ...E.lid, oben: o.lid ?? .56, neig: o.neig ?? -.22 } },
-    d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14 }, federn: 6800, ...o.d3, wesen: { vform: .12, ...o.wesen } },
-    ...(o.schnabel ? { schnabel: { ...alt.schnabel, ...o.schnabel } } : {}), ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), offen: spreite(alt.offen, o.spreite), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
-    farbe(p) {
-      const amKopf = p.s > .76 && p.ky > -1.05, unten = p.v < (o.grenze ?? .28) - .50 * weich(.40, .62, p.s), teil = amKopf ? o.kopfkleid : unten ? o.unten : o.oben; let c = teil && teil.call(this, p, H) || alt.farbe.call(this, p); c = c && c.c ? c : { c };
+    d3: { ...alt.d3, farbtreue: o.ton ?? .6, auge: { vor: o.vor ?? .14, frei: T.frei }, federn: 6800, schuppen: o.schuppen ?? 1.7, ...o.d3, wesen: { vform: .12, ...o.wesen } },
+    haken: true, schnabel: { ...hakenschnabel(T, kr, M, weich), ...o.schnabel }, ...(o.schwanz ? { schwanz: { ...alt.schwanz, ...o.schwanz } } : {}), ...(o.fluegel ? { fluegel: { ...alt.fluegel, ...o.fluegel } } : {}), offen: spreite(alt.offen, o.spreite), ...(o.bein ? { bein: { ...alt.bein, ...o.bein } } : {}),
+    farbe(p0) {
+      const p = zurueck(p0), amKopf = p.s > .76 && p.ky > -1.05, unten = p.v < (o.grenze ?? .28) - .54 * weich(.26, .50, p.s), teil = amKopf ? o.kopfkleid : unten ? o.unten : o.oben; let c = teil && teil.call(this, p, H) || alt.farbe.call(this, p); c = c && c.c ? c : { c };
       if (p.s > .76 && p.kx > -.2) {
         const e = Math.hypot(p.kx - ex, p.ky - ey), stirn = klemm((p.kx - .62) / .35);
         c = { ...c, l: (c.l || 1) * (e < R + .24 ? .5 : .85) * (1 - .5 * stirn), heb: 0 };
+        /* Nackte gelbe Haut: bei Falken vom Auge zur Wachshaut, bei den übrigen der Mundwinkel, der bis unter das Auge reicht */
+        const haut = T.zuegel && linie([[T.x + .1, T.y + T.oben * .25], [ex + R, ey - R * .35]], p.kx, p.ky, T.zuegel, .4) > .5 || T.winkel && linie([[T.x + .1, T.y + T.mund], [T.winkel, T.y + T.mund - .05]], p.kx, p.ky, .036, .4) > .5;
+        if (haut) return { c: M(T.wachs, T.zuegel ? "#8a6a20" : typeof c.c === "string" ? c.c : "#6a5436", T.zuegel ? p.w * .25 : .25 + p.w * .35), b: .5, l: .3, heb: 0 };
         if (o.braue && linie([[ex + R * 1.7, ey + R * .9], [ex, ey + R * 1.3], [ex - R * 2.2, ey + R * .85]], p.kx, p.ky, .085, .5) > .5) return { c: o.braue, b: .25, l: .6, heb: 0 };
       }
       /* Kehle kurz, sonst steht im Flug ein Zipfel unter dem Kinn */ if (p.s > .62 && p.v < -.35) c = { ...c, l: (c.l || 1) * .6 };
@@ -69,9 +71,33 @@ function greif(alt, H, o = {}) {
       if (o.schwinge) { const r = o.schwinge.call(this, g, i, n, seite, f, H); if (r !== undefined && r !== f) return r; }
       if (seite === "u" || !D || !/^(GD|MD|KD|SF|TF)$/.test(g)) return f;
       const z = (i * 7 + g.charCodeAt(0)) % 5 / 5, hell = g === "GD" || g === "TF" ? .12 : 0;
-      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [M(D.farben[1], D.saum, .38), D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
+      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [M(D.farben[1], D.saum, (D.stark ?? .7) * (/^[ST]F$/.test(g) ? .35 : 1)), D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
     },
   };
+}
+/* Sitzhaltung: Rumpf, Schwanz und Flügel um die Hüfte nach vorn legen (Grad), der Kopf bleibt waagerecht. fuß: Füße mit nach vorn, damit der Vogel im Gleichgewicht steht. Das Kleid wird an der alten Stelle gelesen */
+function neigen(alt, grad, fuss) {
+  if (!grad) return [alt, p => p]; const a = -grad * Math.PI / 180, ca = Math.cos(a), sa = Math.sin(a), [hx, hy] = alt.bein.ort, d = ([x, y, ...r], s = 1) => [hx + (x - hx) * ca - (y - hy) * sa * s, hy + (x - hx) * sa * s + (y - hy) * ca, ...r], n = alt.kette.length - 1, K = alt.kette[n], N = d(K), v = [N[0] - K[0], N[1] - K[1]];
+  return [{ ...alt, kette: alt.kette.map(k => d(k)), plus: (alt.plus || []).map(p => [p[0] + v[0], p[1] + v[1], ...p.slice(2)]), schwanz: { ...alt.schwanz, ort: d(alt.schwanz.ort), winkel: alt.schwanz.winkel - grad * .8 }, fluegel: { ...alt.fluegel, schulter: d(alt.fluegel.schulter), spitze: d(alt.fluegel.spitze) }, bein: { ...alt.bein, fuss: [(alt.bein.fuss?.[0] ?? 0) + fuss, alt.bein.fuss?.[1] ?? 0] } }, p => { const [x, y] = d([p.x, p.y], -1); return { ...p, x, y }; }];
+}
+/* Köpfe der Greife im Maß des Kopfradius, vom Foto genommen. x, y: Ansatz des Schnabels, oben/unten: seine Höhe dort (so hoch wie die Schnauze, damit die Stirn ohne Stufe in die Wachshaut läuft), mund: Mundspalte, lang, haken (wie tief die Spitze reicht), breit, wachs: Farbe und Anteil der Wachshaut, horn: [am Ansatz, Spitze], stirn: über 1 steil und rund, unter 1 flach. auge, ex, ey, wz: Größe und Ort des Auges, Lage des Wulsts */
+const TYP = {
+  falke: { x: .93, y: .02, oben: .30, unten: .36, mund: -.10, lang: .62, haken: .46, breit: .31, wachs: "#e8bd35", wa: .26, horn: ["#6c7985", "#1e2227"], zahn: .06, stirn: 1.35, auge: .228, ex: .50, ey: .20, wulst: .25, wz: .52, zuegel: .08, frei: 1.12 },
+  griff: { x: .92, y: .0, oben: .30, unten: .34, mund: -.10, lang: .66, haken: .50, breit: .29, wachs: "#e3c04a", wa: .28, horn: ["#4f5a65", "#1a1d21"], stirn: 1.1, auge: .235, ex: .52, ey: .19, wulst: .7, wz: .56, frei: 1.1 },
+  bussard: { x: .95, y: -.02, oben: .31, unten: .34, mund: -.11, lang: .72, haken: .52, breit: .30, wachs: "#e6bf3a", wa: .33, horn: ["#4e5760", "#17191c"], stirn: 1.05, auge: .205, ex: .55, ey: .20, wulst: .7, wz: .56, winkel: .70, frei: 1.06 },
+  milan: { x: .98, y: -.02, oben: .30, unten: .34, mund: -.11, lang: .86, haken: .52, breit: .28, wachs: "#e6bf3a", wa: .36, horn: ["#5a543f", "#1b1a1a"], stirn: .95, auge: .195, ex: .56, ey: .20, wulst: .5, wz: .54, winkel: .72, frei: 1.06 },
+  adler: { x: .98, y: -.02, oben: .40, unten: .40, mund: -.13, lang: 1.04, haken: .60, breit: .33, wachs: "#e8cf6a", wa: .34, horn: ["#75818c", "#1f2226"], stirn: .9, auge: .19, ex: .56, ey: .24, wulst: 1, wz: .58, winkel: .62, frei: 1.04 },
+  seeadler: { x: .96, y: -.02, oben: .47, unten: .43, mund: -.15, lang: 1.10, haken: .68, breit: .36, wachs: "#efcf5c", wa: .30, horn: ["#ecc850", "#dcb23c"], stirn: .85, auge: .185, ex: .58, ey: .26, wulst: 1, wz: .58, winkel: .66, frei: 1.04 },
+  fischadler: { x: .93, y: -.0, oben: .30, unten: .32, mund: -.10, lang: .80, haken: .64, breit: .27, wachs: "#8d9aa3", wa: .22, horn: ["#33363a", "#141416"], stirn: 1, auge: .22, ex: .54, ey: .19, wulst: .5, wz: .54, frei: 1.06 },
+  weihe: { x: .92, y: .0, oben: .28, unten: .32, mund: -.10, lang: .66, haken: .46, breit: .26, wachs: "#dcc450", wa: .34, horn: ["#4a5560", "#1a1d21"], stirn: 1.15, auge: .215, ex: .52, ey: .18, wulst: .4, wz: .54, frei: 1.06 },
+};
+/* Der Kopf verjüngt sich in einem Zug vom Schädel zum Schnabel */
+const schnauze = (K, T) => { const kr = K[2]; return [.3, .5, .7, .86, 1].map(t => { const q = Math.pow(t, T.stirn), ry = mitteln(.96, (T.oben + T.unten) / 2 * .97, q), rz = mitteln(.90, T.breit * .97, Math.pow(t, 1.15)), rx = mitteln(.55, .16, t), x = mitteln(.12, T.x + .04 - rx, t), y = mitteln(0, T.y + (T.oben - T.unten) / 2, q); return [K[0] + x * kr, K[1] + y * kr, 0, rx * kr, ry * kr, rz * kr, kr * .14]; }); };
+/* Hakenschnabel: First läuft erst mit der Stirn weiter und fällt dann im Bogen zur Spitze, die Schneide biegt erst kurz davor nach unten ab, bei Falken mit Zahn */
+function hakenschnabel(T, kr, M, weich) {
+  const form = [], c = .16, th = .60; for (let i = 0; i <= 28; i++) { const t = i / 28, u = Math.max(0, (t - c) / (1 - c)), s = Math.max(0, (t - th) / (1 - th)); let o = T.oben - .10 * T.oben * Math.min(t, c) / c, m = T.mund - .05 * t; o = -T.haken + (o + T.haken) * Math.sqrt(Math.max(0, 1 - Math.pow(u, 2.15))); m = m + (-T.haken - m) * Math.pow(s, 2.1); m -= (T.zahn || 0) * Math.exp(-(((t - .60) / .045) ** 2)); if (i === 28) { o = m = -T.haken; } o = Math.max(o, m + .004);
+    const g = Math.min(1, t / .78), un = T.mund - (T.mund + T.unten) * Math.pow(1 - g, .55) - .015; form.push([t, o * kr, Math.min(un, m) * kr, T.breit * kr * (1 - .30 * t) * Math.pow(Math.max(.02, 1 - Math.pow(t, 2.6)), .6), m * kr]); }
+  return { ort: [T.x, T.y], winkel: T.neig ?? -4, laenge: T.lang * kr, unter: .96, rund: true, nase: [T.wa * .55, .70, .035], form, farbe: (t, h) => { const a = T.wa + (h - .5) * .07; return t < a ? M(T.wachs, "#b98a28", .10 + .25 * weich(.5, 0, h)) : M(T.horn[0], T.horn[1], weich(a - .1, .82, t)); } };
 }
 /* Offener Flügel: tief (Breite), arm, hand (Längen), knick [vor, Grad] am Handgelenk. Die inneren Handschwingen laufen ohne Stufe in die Armschwingen */
 function spreite(O, f = {}) { const tiefe = O.tiefe * (f.tief ?? 1), n = O.hs.length - 1; return { ...O, tiefe, arm: O.arm * (f.arm ?? 1), hand: O.hand * (f.hand ?? 1), hs: O.hs.map((l, i) => { const t = klemm((i / n - .45) / .55), g = l * (f.hand ?? 1); return g + (tiefe * .99 - g) * t * t * (3 - 2 * t); }), knick: f.knick ?? [.05, 6], ...f.mehr }; }
