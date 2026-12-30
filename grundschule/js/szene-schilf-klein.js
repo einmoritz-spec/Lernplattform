@@ -15,9 +15,9 @@ const ART = {
 };
 let blaetter = null, daten = null, st = null, plaene = new Map(), basis = 0, stand = 0;
 const lade = () => blaetter ||= (() => { const b = {}, hol = (n, u) => { const i = new Image(); i.src = u; i.decode().then(() => { b[n] = i; Szene.rege?.(); }).catch(() => {}); };
-  fetch("bilder/schilf/libellen.json", { cache: "no-cache" }).then(r => r.json()).then(d => { daten = { ...daten, ...d }; hol("libellen", "bilder/schilf/libellen.webp?" + d.s); }).catch(() => {});
-  SzTiere.index?.()?.["zwergmaus-halm"] ? maus(hol) : fetch("bilder/tiere/index.json", { cache: "no-cache" }).then(r => r.json()).then(d => maus(hol, d)).catch(() => {}); return b; })();
-function maus(hol, d = SzTiere.index()) { const m = d["zwergmaus-halm"]; if (!m) return; daten = { ...daten, zwergmaus: m }; hol("zwergmaus", "bilder/tiere/zwergmaus-halm.webp?" + m.s); }
+  fetch(BILDORT + "bilder/schilf/libellen.json", { cache: "no-cache" }).then(r => r.json()).then(d => { daten = { ...daten, ...d }; hol("libellen", BILDORT + "bilder/schilf/libellen.webp?" + d.s); }).catch(() => {});
+  SzTiere.index?.()?.["zwergmaus-halm"] ? maus(hol) : fetch(BILDORT + "bilder/tiere/index.json", { cache: "no-cache" }).then(r => r.json()).then(d => maus(hol, d)).catch(() => {}); return b; })();
+function maus(hol, d = SzTiere.index()) { const m = d["zwergmaus-halm"]; if (!m) return; daten = { ...daten, zwergmaus: m }; hol("zwergmaus", BILDORT + "bilder/tiere/zwergmaus-halm.webp?" + m.s); }
 
 const uhr = (t, B) => { const j = Szene.jetzt().getTime(); if (j !== basis) { basis = j; stand = t + Szene.versatz(); } const z = j + t - stand; return B ? z : Math.floor(z / 60000) * 60000 + 30000; };
 const P = () => SzGrund.schilf.P, welt = o => { const p = P(), k = o.z / p.f; return { x: (o.x - p.xc) * k, y: p.h - (o.y - p.wl) * k, z: o.z }; }, seite = w => { const p = P(), k = p.f / w.z; return { x: p.xc + w.x * k, y: p.wl + (p.h - w.y) * k, z: w.z, m: k }; };

@@ -13,9 +13,9 @@ const bilder = (st, dpr, dann) => ![window.SzWald ? SzWald.bilder(st, dpr, dann)
 let kartei = null, holt = null; const PB = {};
 const monatsbild = (a, d, zu) => { const z = kartei?.[a]?.m[d.getMonth()]; return !z || z === "-" ? null : z === "o" && zu && kartei[a].s.includes("z") ? "z" : z; };
 function pflanzen(st, dann) {
-  if (!kartei) { holt ||= fetch("bilder/schilf/index.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => { kartei = j; dann(); }); return false; }
+  if (!kartei) { holt ||= fetch(BILDORT + "bilder/schilf/index.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => { kartei = j; dann(); }); return false; }
   if (!Szene.E.blumen) return true; const da = Object.keys(kartei).filter(a => monatsbild(a, st.d)); let offen = 0;
-  for (const a of da) { if (!PB[a]) { const i = PB[a] = new Image(); i.onload = i.onerror = () => { i.fertig = true; if (da.every(x => PB[x]?.fertig)) dann(); }; i.src = `bilder/schilf/${a}.webp?v=${kartei[a].v}`; } if (!PB[a].fertig) offen++; }
+  for (const a of da) { if (!PB[a]) { const i = PB[a] = new Image(); i.onload = i.onerror = () => { i.fertig = true; if (da.every(x => PB[x]?.fertig)) dann(); }; i.src = `${BILDORT}bilder/schilf/${a}.webp?v=${kartei[a].v}`; } if (!PB[a].fertig) offen++; }
   return !offen;
 }
 /* ---------- Das Schilfjahr ---------- */

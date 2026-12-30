@@ -13,8 +13,9 @@ const cm = o => ART[o.id].cm;
 /* ---------- Wer ist da ---------- */
 /* Alle Vögel der Kanäle zur Zeit t (s), außer denen an der Spechthöhle (h), dort bleibt die Folge ungestört: { m, id, v Beginn seines Besuchs, k Kanal, b Besuch } */
 function anwesend(t) {
-  const L = []; L.b = []; for (const k of W.KANAL) { if (k.block || !W.dabei(k)) continue; const nr = Math.floor((t - (k.v || 0)) / k.d), b = W.besuch(k, nr); L.b.push([k, nr, b]); for (const m of b.M) if (!m.schwarm && !m.flucht && k.n !== "h") L.push({ m, id: m.id, v: b.ms / 1000, k: k.n, b }); } return L;
+  const L = []; L.b = []; for (const k of W.KANAL) { if (k.block || !W.dabei(k)) continue; const nr = Math.floor((t - (k.v || 0)) / k.d), b = W.besuch(k, nr); L.b.push([k, nr, b]); for (const m of b.M) if (!m.schwarm && !m.flucht && k.n !== "h" && !m.familie) L.push({ m, id: m.id, v: b.ms / 1000, k: k.n, b }); } return L;
 }
+const familien = (L, t) => L.b.reduce((a, [, , b]) => a + b.M.reduce((n, m) => n + (m.familie && t - b.ms / 1000 <= m.t ? m.kueken ? .12 : 1 : 0), 0), 0);   // Watvögel mit Küken bleiben ungestört, zählen aber mit
 const lage = (o, t) => W.lage(o.m, t - o.v);
 /* Sitzt, steht oder schwimmt ruhig an Ort und Stelle */
 function ruhig(o, t) {
@@ -193,7 +194,7 @@ const GEWICHT = { greif: 1, platz: 1.7, revier: 2.4, raub: 1.4, hassen: .6, scha
 function fall(n) {
   let F = faelle.get(n); if (F && F.da.b.every(([k, nr, b]) => W.besuch(k, nr) === b)) return F; if (F) loesen(F);
   const t0 = n * SLOT, r = wurf("begegnung", n), ph = W.phase(t0 * 1000); F = { n, r, t0, bis: t0 + SLOT - 1, E: [], G: [], art: "" }; faelle.set(n, F); if (faelle.size > 30) for (const k of [...faelle.keys()].slice(0, 12)) { loesen(faelle.get(k)); faelle.delete(k); }
-  F.da = anwesend(t0 + 1); F.last = F.da.reduce((a, o) => { const z = lage(o, t0 + 30); return a + (z ? o.m.kueken ? .12 : 1 : 0); }, 0);
+  F.da = anwesend(t0 + 1); F.last = F.da.reduce((a, o) => { const z = lage(o, t0 + 30); return a + (z ? o.m.kueken ? .12 : 1 : 0); }, 0) + familien(F.da, t0 + 30);
   const stoer = W.stoerer.flatMap(f => { try { return f(t0 * 1000 + 2000, (t0 + 60) * 1000) || []; } catch { return []; } }), lose = Object.entries(GEWICHT).filter(([k]) => dran(k, n)).map(([k, g]) => [k, wurf(n, k)() ** (1 / g)]).sort((a, b) => b[1] - a[1]);
   const versuch = (k, f) => { F.E = []; F.G = []; F.r = wurf("begegnung", n, k); try { if (f()) { F.art = k; return true; } } catch (e) { console.warn("Vögel, Begegnung", k, e); } F.E = []; F.G = []; return false; };
   if (!stoer.some(s => versuch("schreck", () => schreck(F, s))) && ph !== 4 && r() < (W.st.handy ? .75 : .95) * Math.min(1.25, Szene.viel().neues + .2)) for (const [k] of lose) if (versuch(k, () => ART_F[k](F))) break;
