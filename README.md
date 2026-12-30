@@ -153,7 +153,7 @@ Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Port
 
 ## Als App installieren
 
-Jedes Fach hat ein eigenes Manifest (`englisch/manifest.webmanifest`, `mathe/…`, `grundschule/…`) mit eigenem Namen und Logo – wer Englisch installiert, bekommt das Englisch-Symbol. Der Bereich (`scope`) bleibt die ganze Lernplattform, damit der Fachwechsel in der App bleibt. Die Startseite behält das Lernplattform-Manifest. Symbole als PNG (192, 512, maskable 512, 180 für iPhone/iPad) erzeugt `python3 gemeinsam/tools/app_symbole.py`.
+Sind auf dem Gerät alle Fächer frei, wird aus jedem Fach heraus die ganze Lernplattform installiert: Name „Lernplattform“, Gipfel-Symbol, Start im zuletzt benutzten Fach. So steht es im `<head>` jedes Fachs. Ist das Gerät nur für ein Fach frei (`?nur=`) oder kennt es nur ein geteiltes Einzelwerkzeug, setzt `gemeinsam/fachwahl.js` Manifest, Symbol und Namen des Fachs ein (Werte in `data-nur-fach`). Der Bereich (`scope`) ist immer die ganze Lernplattform. Sudoku und Krimi-Rätsel bleiben eigene Apps. Die `id` im Haupt-Manifest ist mit Absicht ein voller Pfad: `./` zählt ab der Domain und wäre bei allen Manifesten dieselbe App. Prüfen: `node gemeinsam/tools/installieren_test.cjs` (Server auf 8765). Symbole als PNG (192, 512, maskable 512, 180 für iPhone/iPad) erzeugt `python3 gemeinsam/tools/app_symbole.py`.
 
 Samsung Internet zeigt zum Installieren ein Symbol in der Adresszeile, sonst Menü → „Seite hinzufügen zu“ → „Startbildschirm“. Chrome: Menü → „App installieren“. iPhone/iPad: Teilen → „Zum Home-Bildschirm“.
 
