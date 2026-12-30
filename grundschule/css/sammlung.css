@@ -44,10 +44,16 @@ html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
 .sm-leer{margin:0 0 34px;font-size:16.5px;font-weight:600;color:var(--grau)}
 
 /* Großansicht */
-.sm-gross{align-items:center;padding:20px}
-.sm-blatt{position:relative;display:grid;grid-template-columns:1.25fr 1fr;width:min(860px,100%);max-height:100%;overflow:auto;border-radius:22px;background:var(--karte);box-shadow:0 24px 80px rgba(20,28,50,.3)}
+/* Kein Weichzeichner hinter dem Blatt: Den müsste das Handy bei jedem Bild der Fahrt neu rechnen */
+.overlay.sm-gross{align-items:center;padding:20px;overflow:hidden;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sm-gross:not(.an){opacity:0}
+.sm-dunst{position:absolute;inset:0;background:rgba(30,38,51,.46);pointer-events:none;will-change:opacity}
+.sm-blatt{will-change:transform;position:relative;display:grid;grid-template-columns:1.25fr 1fr;width:min(860px,100%);max-height:100%;overflow:auto;border-radius:22px;background:var(--karte);box-shadow:0 24px 80px rgba(20,28,50,.3)}
 .sm-bild{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:20px 20px 18px;background:var(--sm-grund)}
-.sm-bild canvas{width:100%;aspect-ratio:4/3}
+.sm-platz{display:grid;width:100%;isolation:isolate}
+.sm-bild canvas{grid-area:1/1;width:100%;aspect-ratio:4/3;opacity:0}.sm-bild canvas.da{opacity:1}
+.sm-gross.an canvas{transition:opacity .2s}.sm-bild canvas:first-child{z-index:1}
+.sm-bild canvas.geht{opacity:0;transition:opacity .22s .12s}
 .sm-bild .sm-wahl{flex-wrap:wrap;justify-content:center;background:rgba(255,255,255,.55)}.sm-bild .sm-wahl button{padding:0 14px}html.gs-dunkel .sm-bild .sm-wahl{background:rgba(0,0,0,.22)}
 .sm-text{padding:34px 28px 28px;align-self:center}
 .sm-text h2{margin:0;padding-right:30px;font-size:27px;font-weight:800;line-height:1.2;overflow-wrap:break-word;hyphens:auto}
@@ -60,13 +66,14 @@ html.gs-dunkel :is(.sm,.sm-gross){--sm-grund:linear-gradient(#39434c,#30363b)}
 .sm-jahr i.an::before{background:#2f9866}
 .sm-jahr span{font-size:12px;font-weight:700;color:var(--grau)}
 .sm-jahr .jetzt span{display:inline-block;min-width:20px;border-radius:10px;line-height:20px;background:var(--tinte);color:var(--karte)}
-.sm-tun:not(:empty){margin-top:18px}
+.sm-tun{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .28s,opacity .28s}.sm-tun.da{grid-template-rows:1fr;opacity:1}
+.sm-tun>div{min-height:0;overflow:hidden}.sm-tun .knopf{margin-top:18px}
 .sm-tun .knopf{display:inline-flex;align-items:center;gap:8px;min-height:44px}.sm-tun svg{width:19px;height:19px}
 .sm-zu{position:absolute;right:10px;top:10px;z-index:1;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--grau)}
 .sm-zu svg{width:21px;height:21px}
 @media (max-width:640px){
   .sm-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
-  .sm-gross{align-items:flex-end;padding:0}
+  .overlay.sm-gross{align-items:flex-end;padding:0}
   .sm-blatt{grid-template-columns:1fr;border-radius:22px 22px 0 0;max-height:94dvh}
   .sm-bild{padding:26px 20px 14px}
   .sm-bild canvas{aspect-ratio:8/7}
