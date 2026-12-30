@@ -58,3 +58,9 @@ Die Landschaft zeigt fertige kleine Bilder, das 3D-Modell lädt erst beim Antipp
 - Fruchtzustände kommen immer mit `b: 0, v: 1` und `s > 0.1`: Dann keine Blütenblätter mehr zeichnen.
 - `sorten: [0, 1, 4]` im Datenblatt nennt die drei Farbspielarten der Zeilen, Vorgabe `[0, 1, 2]`. Nötig bei seltenen Spielarten (etwa weiße Schachbrettblume `sorte % 5 === 4`).
 - Mit `klein: 1` gebaut. Breite Pflanzen sind erlaubt, das Bild wird so breit wie die Pflanze.
+
+## Schilflandschaft
+Zwölf Arten gehören zur Schilflandschaft: `schilfrohr seerose teichrose wasserlinse froschbiss wasserknoeterich teichbinse schmalrohrkolben schwanenblume pfeilkraut froschloeffel zaunwinde`. Sie stehen erst dann in `ART`, wenn die Landschaft eingebaut wird.
+- Bei Schwimmpflanzen ist y = 0 der Wasserspiegel, unter Wasser wird nichts gezeichnet.
+- `node tools/pflanze3d/bilder_schilf.js [id …]` rechnet ihre Bilder nach `bilder/schilf/`, alle im selben Maßstab (300 Bildpunkte je Meter), Schwimmpflanzen in zwei Blickneigungen (12 und 25 Grad). `index.json` nennt je Art auch den Zustand für jeden Monat. Nach jeder Änderung an einem dieser Datenblätter neu laufen lassen.
+- `schilfrohr`: `einzel: 1` baut einen einzelnen Halm, `knick: 1` einen abgebrochenen. `bau.halme[i].bei(u)` liefert Punkt, Richtung und Halbmesser `r` in der Höhe u (0 unten bis 1 Ansatz der Rispe), dort können Vögel sitzen.
