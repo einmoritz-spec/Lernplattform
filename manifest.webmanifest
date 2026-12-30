@@ -1,5 +1,5 @@
 {
-  "id": "./",
+  "id": "/Lernplattform/",
   "name": "Lernplattform",
   "short_name": "Lernplattform",
   "description": "Mathe, Englisch, Physik, Biologie, Chemie und Grundschule",
@@ -9,6 +9,7 @@
   "display": "standalone",
   "background_color": "#f5f7fa",
   "theme_color": "#ffffff",
+  "related_applications": [{ "platform": "webapp", "url": "https://einmoritz-spec.github.io/Lernplattform/manifest.webmanifest" }],
   "icons": [
     {
       "src": "icons/app-192.png",

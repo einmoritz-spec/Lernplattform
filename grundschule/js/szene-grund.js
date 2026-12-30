@@ -1,6 +1,10 @@
 /* Lebendige Startseite, Grundlage: Farben, Sonnenstand, Licht, Lage der Landschaft, Himmel und die ersten Flächen.
    Läuft schon im Kopf der Seite (index.html), damit die Startseite sofort in der richtigen Farbe und Helligkeit steht (js/start-vorab.js).
    js/szene.js baut darauf auf und blendet die gezeichnete Landschaft über die Flächen. */
+/* Wo die großen Bilder der Startseite liegen (bilder/voegel, tiere, wald, pflanzen und neue Landschaften): online in der Schwesterseite „Lernplattform-Dateien“,
+   dort im Ordner docs/, weil eine GitHub-Seite höchstens 1 GB groß sein darf. Gleicher Server, gleiche Herkunft. Lokal und in der Windows-App wie bisher neben der App
+   (Verknüpfungen: tools/bilder_verknuepfen.py). Neue Stellen immer BILDORT + "bilder/…" schreiben. Dieselbe Regel steht in gemeinsam/offline.js. */
+window.BILDORT ??= /\.github\.io$/.test(location.hostname) ? "/Lernplattform-Dateien/grundschule/" : "";
 window.SzGrund = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -63,17 +67,22 @@ const masse = (c, b, h) => { b = Math.round(b); h = Math.round(h); if (c.width !
 
 /* Am Handy zählt die Höhe ohne Adressleiste, sonst würde beim Scrollen ständig neu gezeichnet */
 const fern = matchMedia("(pointer:coarse)");
-const masseSeite = () => { le.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(le.offsetHeight) || innerHeight]; };
+let knapp = 0; const masseSeite = () => { le.style.height = "100svh"; knapp = le.offsetHeight || innerHeight; le.style.height = fern.matches ? "100lvh" : "100vh"; return [innerWidth, Math.round(le.offsetHeight) || innerHeight]; };
 /* Handy: Die Landschaft steht als Bild oben auf der Seite, scrollt mit und läuft unter dem See in eine ruhige Fläche aus.
    Suche, Fächer und Karten liegen auf dieser Fläche. held = Höhe der Wasserlinie */
 const kurz = () => { const w = $("#stWeiter"); if (w && !w.hidden) return true; try { return !!JSON.parse(localStorage.getItem("gsp.start"))?.reihe && (JSON.parse(localStorage.getItem("gsp.zuletzt")) || []).length > 0; } catch { return false; } };
 /* Solange die Startseite noch nicht steht, zählt, ob Widgets gewählt sind */
 const ohneWidgets = () => { if ($(".st-seite")) return !!$(".st-ohne"); try { return !JSON.parse(localStorage.getItem("gsp.start"))?.w?.length; } catch { return true; } };
-const held = () => breit <= 560 ? Math.round(klemm(sicht * (!ohneWidgets() || kurz() ? .305 : .4), 228, 380)) : 0;
+/* Im Advent stehen Kerzen auf der Pille (szene-feste.js), sie brauchen Platz */
+let kerzen = 0;
+/* Ohne Widgets reicht das Bild so weit hinunter, dass die Fächer (zwei Reihen 338 px, jede weitere 104 px) knapp über der Pille (64 px) enden, gerechnet ohne den Platz der Adressleiste (knapp).
+   Bevor die Seite steht, zählt die Zahl der Fächer vom letzten Mal */
+const reihen = () => { let n = $$(".st-app").length; if (!n) try { n = +JSON.parse(localStorage.getItem("lernplattform:vorab"))?.faecher; } catch { } return Math.max(2, Math.ceil((n || 7) / 4)); };
+const held = () => breit <= 560 ? Math.round(klemm(!ohneWidgets() || kurz() ? sicht * .305 : Math.min(sicht * .5, knapp - 416 - kerzen - 104 * (reihen() - 2)), 228, 460)) : 0;
 /* Rechnet Licht und Lage für die Zeit d aus und stellt Himmel, ruhige Fläche und Schriftfarben hin. ein: Einstellungen (Szene.E), feste: heutige Feste */
 function stell(d, ein, feste = []) {
   E = ein; baue(); if (!el.isConnected) document.body.prepend(el); const jahr = E.jahr ? JAHR[d.getMonth()] : null;
-  [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
+  kerzen = feste.includes("advent") || feste.includes("weihnachten") ? 40 : 0; [breit, sicht] = masseSeite(); const H0 = held(); hoch = H0 ? H0 + 118 : sicht;
   dunkel = document.documentElement.classList.contains("gs-dunkel");
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
@@ -122,6 +131,8 @@ function rand() {
   b.style.setProperty("--sz-rand", t); const meta = $('meta[name="theme-color"]'); if (meta) meta.content = "#" + f.map(v => Math.round(klemm(v, 0, 255)).toString(16).padStart(2, "0")).join("");
   document.body.classList.toggle("hg-oben-hell", 1.05 / (lum(f) + .05) < (lum(f) + .05) / .058);
 }
+/* Startseite verlassen: der Rand liegt über allem und muss mit. st bleibt hier stehen, rand() allein würde ihn also behalten */
+const randWeg = () => { $("#szRand")?.remove(); kopfFarbe = ""; };
 /* Bahn: Die Sonne geht links auf und rechts unter, der Mond folgt ihr nachts */
 function bahn() {
   const h = st.h, tags = h.h > h.auf - .6 && h.h < h.unter + .6; let u;
@@ -407,6 +418,12 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+/* Bild einer Landschaft holen. Nach 15 Sekunden oder einem Fehler geht es ohne weiter (fertig, img leer), kommt es später doch noch, ruft es dann() wieder auf */
+function hole(url, dann) {
+  const e = { img: null, fertig: false }, weiter = img => { if (e.fertig && !img) return; e.fertig = true; e.img = img; dann(); };
+  const los = n => { const img = new Image(); img.src = url; img.decode().then(() => weiter(img), () => { weiter(null); if (n < 6) setTimeout(los, 4000 * 2 ** n, n + 1); }); };
+  los(0); setTimeout(() => weiter(null), 15000); return e;
+}
+return { hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

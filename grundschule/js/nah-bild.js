@@ -85,7 +85,7 @@ void main(){
       float rb=mat<.5?1.15:mat<1.5?.9:1.5,w=clamp(1.+df/rb,0.,1.);vec3 n=normalize(vec3(vec2(g.x,-g.y)*sin(w*1.45),cos(w*1.45))),h=normalize(l+vec3(0,0,1.));vec3 c;
       float quer=seitlich>.5?(q.y-F.y)/(.30*L):(q.x-F.x-.03*L)/(.12*L),ao=exp(-quer*quer);
       if(mat<.5||mat>1.5){
-        vec4 b=bild(clamp(qf,vec2(.4),G-.4));vec2 inn=qf-g*max(0.,df+3.);vec4 rnd=bild(clamp(inn,vec2(.4),G-.4));if(mat>1.5){b=vec4(mix(land(p,max(un,1.4)),ton,a3.x),1.);rnd=b;}
+        vec4 b=bild(clamp(qf,vec2(.4),G-.4));vec2 inn=qf-g*max(0.,df+3.);vec4 rnd=bild(clamp(inn,vec2(.4),G-.4));/* Kachel aus Glas (a3.x): die Landschaft scheint durch */ if(mat<.5&&a3.x>.5){vec3 la=land(p,max(un,.9));b=vec4(b.rgb+la*(1.-b.a),1.);rnd=vec4(rnd.rgb+la*(1.-rnd.a),1.);}if(mat>1.5){b=vec4(mix(land(p,max(un,1.4)),ton,a3.x),1.);rnd=b;}
         c=b.rgb/max(b.a,.02);if(b.a<.5)c=rnd.rgb/max(rnd.a,.02);vec3 kante=rnd.rgb/max(rnd.a,.02);
         float hl=mix(1.,.80+.385*dot(n,l),nah);vec3 vorn=c*hl;
         /* Glasur: ganz schwache Spiegelung des Himmels, feine Unebenheit */
