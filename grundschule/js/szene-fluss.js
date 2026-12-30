@@ -21,7 +21,7 @@ vec3 lin(vec3 c){ return c*c*(c*.305306+.682171)+c*.012522878; }
 vec3 srgb(vec3 c){ return mix(c*12.92,1.055*pow(max(c,1e-5),vec3(1./2.4))-.055,step(.0031308,c)); }
 vec2 uvB(vec2 p){ return vec2(p.x/Bild.x,p.y/Bild.y); }
 vec3 bildF(vec2 p){ vec2 u=clamp(uvB(p),vec2(.001),vec2(.999)); float l=max(0.,log2(float(textureSize(farbe,0).x)/(Bild.x*mass*q))); return lin(textureLod(farbe,vec2(u.x,u.y*.5),l).rgb)*himmelL+lin(textureLod(farbe,vec2(u.x,.5+u.y*.5),l).rgb)*1.6667*sonneL; }
-vec3 lageB(vec2 p){ vec2 u=clamp(uvB(p),vec2(.002),vec2(.998)); vec2 h=vec2(u.x*.5,(2.+u.y)/3.); return vec3(texture(lage,vec2(u.x,u.y*2./3.)).r,texture(lage,h).r,texture(lage,h+vec2(.5,0.)).r); }
+vec3 lageB(vec2 p){ return texture(lage,clamp(uvB(p),vec2(.002),vec2(.998))).rgb; }
 float weit(float b){ return pow(130.,b); }
 vec3 himmel(float e){ return e<.3?mix(hor,mitte,smoothstep(0.,.3,e)):mix(mitte,oben,smoothstep(.3,1.,e)); }
 /* Strömung: nach rechts und auf uns zu, um die Steine herum schneller, hinter ihnen ruhig */
@@ -35,7 +35,7 @@ void main(){
   /* Wasserlinie an der Scheibe schwappt ganz leicht */
   float lin0=wl+(sin(p.x*.021+t*.9)*.9+sin(p.x*.047-t*1.35)*.6+(n2(vec2(p.x*.03-t*.6,t*.25))-.5)*3.2);
   vec2 blick=vec2((p.x-Bild.x*.5)/f,(p.y-yh)/f);   // je Meter Entfernung: seitlich, nach unten
-  vec3 land=bildF(p); float dunst=1.-exp(-max(D-9.,0.)*.0105); land=mix(land,mix(lin(hor),lin(mitte),.55)*.96,dunst*(1.-L.g)*.66);
+  vec3 land=vec3(0.); if(art==0){ land=bildF(p); float dunst=1.-exp(-max(D-9.,0.)*.0105); land=mix(land,mix(lin(hor),lin(mitte),.55)*.96,dunst*(1.-L.g)*.66); }
   float u=L.g; vec3 nassF=vec3(0.); 
   if(u>.004){
     vec3 licht=himmelL*.75+sonneL*.35, tief3=lin(wasser)*licht;
@@ -83,6 +83,10 @@ precision highp float; out vec4 aus; uniform vec2 Bild,G; uniform float f,yh,aug
 void main(){ vec2 p=vec2(gl_FragCoord.x,gl_FragCoord.y)/G*Bild; float Yo=min(auge/max((p.y-yh)/f,.0004),90.); vec2 o=vec2((p.x-Bild.x*.5)/f*Yo,Yo); float sch=0.,schnell=0.;
   for(int i=0;i<16;i++){ vec4 s=steine[i]; if(s.z<=0.) continue; vec2 d=(o-s.xy)/s.z; float r=length(d*vec2(1.,1.25)); float vor=exp(-pow((r-1.05)*5.5,2.))*smoothstep(.5,-.9,d.x); float lauf=smoothstep(.4,1.2,d.x)*exp(-d.x*.42)*exp(-pow((abs(d.y)-.85-.10*d.x)*2.6,2.)); float hinten=smoothstep(.2,.9,d.x)*exp(-d.x*.75)*exp(-d.y*d.y*1.6); sch+=s.w*(vor*.95+lauf*.85+hinten*.35); schnell+=s.w*(lauf*1.3+vor*.6); }
   aus=vec4(clamp(sch/1.6,0.,1.),clamp(schnell*.5,0.,1.),0.,1.); }`;
+/* Lage auspacken: Deckung, unter Wasser, Entfernung in eine Textur, dann reicht je Bildpunkt ein Griff */
+const FL = `#version 300 es
+precision highp float; out vec4 aus; uniform sampler2D roh; uniform vec2 G;
+void main(){ vec2 u=clamp(gl_FragCoord.xy/G,vec2(.002),vec2(.998)); vec2 h=vec2(u.x*.5,(2.+u.y)/3.); aus=vec4(texture(roh,vec2(u.x,u.y*2./3.)).r,texture(roh,h).r,texture(roh,h+vec2(.5,0.)).r,1.); }`;
 /* Kachel 512: rg Neigung der Wellen, b Lichtnetz, a feines Rauschen. Nahtlos, einmal gerechnet */
 const FW = `#version 300 es
 precision highp float; precision highp int; out vec4 aus;
@@ -106,10 +110,10 @@ function programm(fs) {
   gl.attachShader(p, teil(gl.VERTEX_SHADER, VS)); gl.attachShader(p, teil(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p); return gl.getProgramParameter(p, gl.LINK_STATUS) ? p : null;
 }
 /* malt fs einmal in eine Textur */
-function vorab(fs, b, h, kachel, werteV) {
+function vorab(fs, b, h, kachel, werteV, roh) {
   const p = programm(fs), t = gl.createTexture(), r = gl.createFramebuffer(); if (!p) return null; gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, b, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-  gl.bindFramebuffer(gl.FRAMEBUFFER, r); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); gl.viewport(0, 0, b, h); gl.useProgram(p); const q = pr, u = U; pr = p; U = new Map(); for (const n in werteV) setze(n, werteV[n]); gl.disable(gl.BLEND); gl.drawArrays(gl.TRIANGLES, 0, 3); pr = q; U = u; gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.deleteFramebuffer(r); gl.deleteProgram(p);
-  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, kachel ? gl.REPEAT : gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, kachel ? gl.REPEAT : gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, kachel ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR); if (kachel) { gl.generateMipmap(gl.TEXTURE_2D); const a = gl.getExtension("EXT_texture_filter_anisotropic"); if (a) gl.texParameterf(gl.TEXTURE_2D, a.TEXTURE_MAX_ANISOTROPY_EXT, 4); }
+  gl.bindFramebuffer(gl.FRAMEBUFFER, r); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); gl.viewport(0, 0, b, h); gl.useProgram(p); const q = pr, u = U; pr = p; U = new Map(); for (const n in werteV) setze(n, werteV[n]); if (roh) lege("roh", 6, roh); gl.disable(gl.BLEND); gl.drawArrays(gl.TRIANGLES, 0, 3); pr = q; U = u; gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.deleteFramebuffer(r); gl.deleteProgram(p); gl.activeTexture(gl.TEXTURE7); gl.bindTexture(gl.TEXTURE_2D, t);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, kachel ? gl.REPEAT : gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, kachel ? gl.REPEAT : gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, kachel ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR); if (kachel) { gl.generateMipmap(gl.TEXTURE_2D); }
   gl.useProgram(pr); return t;
 }
 function grafik() {
@@ -121,7 +125,7 @@ const setze = (n, v) => { if (!U.has(n)) U.set(n, gl.getUniformLocation(pr, n));
 const lege = (n, i, t) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(gl.getUniformLocation(pr, n), i); };
 function textur(n, i, b) {
   if (tex[n]?.b !== b) { if (tex[n]) gl.deleteTexture(tex[n].t); const t = gl.createTexture(), grau = n === "lage"; gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false); grau ? gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, gl.RED, gl.UNSIGNED_BYTE, b) : gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, b); if (!grau) gl.generateMipmap(gl.TEXTURE_2D);
-    for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, grau ? gl.LINEAR : gl.LINEAR_MIPMAP_LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); tex[n] = { t, b }; }
+    for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, grau ? gl.LINEAR : gl.LINEAR_MIPMAP_LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); tex[n] = { t, b }; if (grau) { tex[n].t = vorab(FL, b.width, Math.round(b.height * 2 / 3), false, { G: [b.width, Math.round(b.height * 2 / 3)] }, t); gl.deleteTexture(t); } }
   lege(n, i, tex[n].t);
 }
 const zuLin = v => { v /= 255; return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; };
