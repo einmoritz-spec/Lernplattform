@@ -3,6 +3,8 @@ ORTE: w schwimmt, u steht am Ufer im flachen Wasser, p Pfahl im See, b Boden der
 Küste: kueste in daten.json (0 bis 3 für Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel) und stufe (1 oft, 2 ab und zu, 3 selten).
 wald in daten.json (0 bis 3): wie gern die Art auf der Waldlichtung ist
 schilf in daten.json (0 bis 9) und sf: wie gern die Art im Schilf ist und auf welchen Plätzen (wasser, gasse, bucht, kante, schlamm, totholz, knick, halm, luft)
+alpen in daten.json (0 bis 3) und plaetze_alpen: matte, fels, geroell, schnee, latsche, wipfel, wand, ufer, luft. Weicht der Kalender in den Bergen ab, steht er in monate_alpen, die Seltenheit dort in selten_alpen
+Arten, die es nur in den Alpen gibt, haben bei see, wiese und wald 0 und keinen Eintrag in ORTE
 selten (für See, Wiese und Wald): 1 ab und zu, 2 Glücksfall"""
 import json, os
 hier = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(hier + "/daten.json")); KLEID = json.load(open(hier + "/kleider.json"))
@@ -21,13 +23,13 @@ raubwuerger:z rohrammer:tzp schafstelze:bz wasseramsel:p wiesenpieper:zb strandp
 mittelspecht:k grauspecht:kb waldbaumlaeufer:k sperlingskauz:a raufusskauz:a waldschnepfe:bl auerhuhn:b haselhuhn:ab hohltaube:abl waldlaubsaenger:at sommergoldhaehnchen:at dreizehenspecht:k
 rohrdommel:u teichrohrsaenger:t drosselrohrsaenger:t schilfrohrsaenger:t rohrschwirl:t beutelmeise:at""".split())
 G = {"enten": "stockente krickente knaekente pfeifente schnatterente spiessente loeffelente brandgans reiherente tafelente schellente kolbenente gaensesaeger zwergsaeger mandarinente moorente eiderente mittelsaeger eisente trauerente", "wasser": "wasserralle zwergdommel haubentaucher zwergtaucher blaesshuhn teichhuhn hoeckerschwan graugans kormoran graureiher silberreiher rohrdommel weissstorch kranich lachmoewe kiebitz kanadagans blaessgans nonnengans ringelgans nilgans rostgans singschwan schwarzhalstaucher rothalstaucher sterntaucher silbermoewe heringsmoewe mantelmoewe sturmmoewe flussseeschwalbe kuestenseeschwalbe brandseeschwalbe zwergseeschwalbe basstoelpel schwarzstorch loeffler austernfischer alpenstrandlaeufer sanderling knutt sandregenpfeifer flussregenpfeifer seeregenpfeifer kiebitzregenpfeifer goldregenpfeifer steinwaelzer rotschenkel flussuferlaeufer bekassine brachvogel regenbrachvogel pfuhlschnepfe saebelschnaebler",
-     "greif": "maeusebussard rotmilan schwarzmilan turmfalke seeadler fischadler sperber baumfalke wanderfalke habicht rohrweihe kornweihe steinadler", "eulen": "waldkauz schleiereule uhu waldohreule steinkauz sumpfohreule sperlingskauz raufusskauz", "andere": "fasan buntspecht kuckuck eisvogel wiedehopf rabenkraehe elster eichelhaeher mauersegler rauchschwalbe mehlschwalbe uferschwalbe gruenspecht schwarzspecht kleinspecht ringeltaube tuerkentaube dohle nebelkraehe saatkraehe kolkrabe tannenhaeher rebhuhn bienenfresser mittelspecht grauspecht waldschnepfe auerhuhn haselhuhn hohltaube dreizehenspecht"}
+     "greif": "maeusebussard rotmilan schwarzmilan turmfalke seeadler fischadler sperber baumfalke wanderfalke habicht rohrweihe kornweihe steinadler bartgeier", "eulen": "waldkauz schleiereule uhu waldohreule steinkauz sumpfohreule sperlingskauz raufusskauz", "andere": "fasan buntspecht kuckuck eisvogel wiedehopf rabenkraehe elster eichelhaeher mauersegler rauchschwalbe mehlschwalbe uferschwalbe gruenspecht schwarzspecht kleinspecht ringeltaube tuerkentaube dohle nebelkraehe saatkraehe kolkrabe tannenhaeher rebhuhn bienenfresser mittelspecht grauspecht waldschnepfe auerhuhn haselhuhn hohltaube dreizehenspecht alpendohle alpenschneehuhn birkhuhn steinhuhn alpensegler felsenschwalbe"}
 G = {a: g for g, l in G.items() for a in l.split()}
 SELTEN = set("knaekente kolbenente zwergsaeger seeadler fischadler wiedehopf seidenschwanz eisvogel pirol schleiereule brandgans silberreiher".split())
 fr = {os.path.basename(f)[:-5] for f in os.listdir(hier + "/../../bilder/voegel") if f.endswith("-w.webp")}
 aus = {}
 for k, v in D.items():
-    a = {"n": v["name"], "l": v["latein"], "g": G.get(k, "sing"), "m": [i + 1 for i, x in enumerate(v["monate"]) if x], "cm": round(v["laenge"]), "sw": round(v["spannweite"]), "o": ORTE[k], "j": "".join(map(str, v["monate"])), "h": "".join(str(v["zeit"][z]) for z in ("daemmerung", "morgen", "tag", "abend", "nacht")), "r": f"{v['see']}{v['wiese']}{v.get('wald', 0)}{v.get('alpen', 0)}{v.get('fluss', 0)}{v.get('schilf', 0)}"}
+    a = {"n": v["name"], "l": v["latein"], "g": G.get(k, "sing"), "m": [i + 1 for i, x in enumerate(v["monate"]) if x], "cm": round(v["laenge"]), "sw": round(v["spannweite"]), "o": ORTE.get(k, ""), "j": "".join(map(str, v["monate"])), "h": "".join(str(v["zeit"][z]) for z in ("daemmerung", "morgen", "tag", "abend", "nacht")), "r": f"{v['see']}{v['wiese']}{v.get('wald', 0)}{v.get('alpen', 0)}{v.get('fluss', 0)}{v.get('schilf', 0)}"}
     if k in ("waldkauz", "schleiereule", "raufusskauz"): a["zeit"] = "nacht"
     if k + "-w" in fr: a["f"] = [["m", "Männchen"], ["w", "Weibchen"]]
     if k in KLEID: a["kl"] = [[x["kleid"], x["wer"], x["monate"]] for x in KLEID[k]]
@@ -36,9 +38,13 @@ for k, v in D.items():
     if "sf" in v: a["sf"] = v["sf"]
     if "kueste" in v: a["ku"] = "".join(str(v["kueste"][x]) for x in ("meer", "spuelsaum", "strand", "duene", "salzwiese", "himmel")); a["ks"] = v["stufe"]
     if "monate_kueste" in v: a["kj"] = "".join(map(str, v["monate_kueste"])); a["m"] = [i + 1 for i in range(12) if v["monate"][i] or v["monate_kueste"][i]]
+    if v.get("alpen"):
+        a["al"] = v["plaetze_alpen"]; assert set(a["al"]) <= set("matte fels geroell schnee latsche wipfel wand ufer luft".split()), k
+        if "monate_alpen" in v: a["aj"] = "".join(map(str, v["monate_alpen"])); a["as"] = v.get("selten_alpen", 0); a["m"] = [i + 1 for i in range(12) if i + 1 in a["m"] or v["monate_alpen"][i]]
+    assert k in ORTE or v.get("alpen") and not (v["see"] or v["wiese"] or v.get("wald")), k
     a["satz"] = v["satz"]; aus[k] = a
 Z = ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False, separators=(',', ':'))}" for k, v in aus.items())
-open(hier + "/../../js/szene-voegel-daten.js", "w").write('/* Erzeugt von tools/voegel/daten_bauen.py, nicht von Hand ändern. Quellen: tools/voegel/daten.json. Kennungen nie umbenennen (Sammlung).\n   n Name, l lateinisch, g Gruppe, m Monate, cm Länge, sw Spannweite, o Orte, j Häufigkeit je Monat, kl Kleider außer dem gewöhnlichen [Name, wer (m, w oder leer für beide), je Monat 0 nie, 1 Umfärbung, 2 alle], h je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), r See, Wiese, Wald, Alpen, Fluss (je 0 bis 3) und Schilf (0 bis 9), sf Plätze im Schilf, selten 1 ab und zu oder 2 Glücksfall, t Truppgröße, ku Küste (Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel), ks dort 1 oft bis 3 selten, kj Häufigkeit je Monat an der Küste */\nwindow.SzVogelArten = {\n' + Z + "\n};\n")
+open(hier + "/../../js/szene-voegel-daten.js", "w").write('/* Erzeugt von tools/voegel/daten_bauen.py, nicht von Hand ändern. Quellen: tools/voegel/daten.json. Kennungen nie umbenennen (Sammlung).\n   n Name, l lateinisch, g Gruppe, m Monate, cm Länge, sw Spannweite, o Orte, j Häufigkeit je Monat, kl Kleider außer dem gewöhnlichen [Name, wer (m, w oder leer für beide), je Monat 0 nie, 1 Umfärbung, 2 alle], h je Tageszeit (Dämmerung, Morgen, Tag, Abend, Nacht), r See, Wiese, Wald, Alpen, Fluss (je 0 bis 3), Wald und Schilf (0 bis 9), sf Plätze im Schilf, al Plätze in den Alpen, aj Häufigkeit je Monat und as Seltenheit dort, wenn sie abweichen (as 0 häufig, sonst wie selten), selten 1 ab und zu oder 2 Glücksfall, t Truppgröße, ku Küste (Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel), ks dort 1 oft bis 3 selten, kj Häufigkeit je Monat an der Küste */\nwindow.SzVogelArten = {\n' + Z + "\n};\n")
 for k, l in KLEID.items():
     assert k in D, k
     for x in l: assert len(x["monate"]) == 12 and set(x["monate"]) <= set("012") and x["wer"] in ("", "m", "w"), (k, x)

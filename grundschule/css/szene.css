@@ -103,6 +103,7 @@ body.sz .knoepfe>button{color:var(--hg-kt)!important}body.sz .knoepfe>button svg
 .ew-feste .ew-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .ew-feste .ew-chip{height:36px;padding:0 13px 0 9px;font-size:13.5px}
 .ew-feste[inert]{opacity:.4}
+.ew-quelle{display:block;margin-top:8px;font-size:12px;color:var(--grau)}
 /* Regler „Wie viele Tiere?“ */
 .ew-regler{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;max-width:560px}
 .ew-regler input{-webkit-appearance:none;appearance:none;flex:1 1 220px;min-width:0;height:36px;margin:0;background:none;cursor:pointer;touch-action:pan-y}

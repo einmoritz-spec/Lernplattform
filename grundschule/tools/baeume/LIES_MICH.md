@@ -22,3 +22,6 @@ node zeigen.js /tmp/x.png winter kiefer      # nur eine
 
 ## Spechtbaum
 `spechtbaum.js` beschreibt die alte Buche und die alte Fichte am Rand der Lichtung. `node backen.js specht [buche|fichte] [jahreszeit|nah|nah-winter|ast-fruehling|ast-sommer]` schreibt `bilder/wald/specht-…webp` und das Verzeichnis `BAUM` in `js/szene-hoehle.js` (Bildmaße, Umriss des Stamms je 10 cm, Oberkante des Asts, auf dem die Jungen sitzen). `BAUM` nie von Hand ändern. Die Bilder `nah` und `ast` sind für das Heranzoomen. Ändert sich der Umriss, auch `spechtstamm()` in `js/szene-grund.js` anpassen, danach `node ../flaechen_farben.js`.
+
+## Alpen
+`alpen.js` beschreibt Zirbe, Lärche, Bergfichte, Latsche, Grünerle und Wetterbaum für etwa 1800 m Höhe (`ALPENARTEN`), je drei Altersformen und vier Jahreszeiten. Ansehen: `node zeigen.js bild.png herbst alpen laerche1`. `node netz.js <ordner> sommer,herbst [art …]` schreibt sie als Netz (PLY) für Blender, dort rechnet die Landschaft Licht und Verdeckung selbst.
