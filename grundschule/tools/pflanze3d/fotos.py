@@ -1,7 +1,7 @@
 """Vergleichsfotos einer Pflanze holen, nur zum Danebenlegen (nie in die App oder ins Repo).
    python3 fotos.py <zielordner> <id>=<lateinischer Name> ...   legt je Art bis zu neun Fotos und eine Übersicht <id>.jpg ab.
-   Zuerst botanikus.de (dieselbe Datenbank wie js/pflanzenfotos.js), sonst Wikimedia Commons. Wikimedia bremst (429): im Hintergrund laufen lassen, Vorhandenes wird übersprungen."""
-import sys, os, re, json, time, subprocess, urllib.parse, html, tempfile
+   Zuerst botanikus.de (dieselbe Datenbank wie js/pflanzenfotos.js), dann GBIF, sonst Wikimedia Commons. Wikimedia bremst (429): im Hintergrund laufen lassen, Vorhandenes wird übersprungen."""
+import sys, os, re, json, time, subprocess, urllib.parse, html, tempfile, hashlib
 from PIL import Image
 def hol(url, ziel):
     for n in range(4):
@@ -24,13 +24,17 @@ def wikimedia(name):
     z = os.path.join(tmp, "w.json"); q = urllib.parse.urlencode({"action": "query", "generator": "search", "gsrsearch": name + " filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 9, "prop": "imageinfo", "iiprop": "url", "iiurlwidth": 960, "format": "json"})
     if not hol("https://commons.wikimedia.org/w/api.php?" + q, z): return []
     return [p["imageinfo"][0]["thumburl"] for p in sorted(json.load(open(z)).get("query", {}).get("pages", {}).values(), key=lambda p: p["index"]) if p.get("imageinfo")]
+def gbif(name):
+    z = os.path.join(tmp, "g.json")
+    if not hol("https://api.gbif.org/v1/occurrence/search?" + urllib.parse.urlencode({"scientificName": name, "mediaType": "StillImage", "basisOfRecord": "HUMAN_OBSERVATION", "limit": 40}), z): return []
+    return [f"https://api.gbif.org/v1/image/cache/1000x/occurrence/{o['key']}/media/{hashlib.md5(m['identifier'].encode()).hexdigest()}" for o in json.load(open(z))["results"] for m in o.get("media", [])[:1] if m.get("identifier")][::2]
 for auftrag in sys.argv[2:]:
     id, name = auftrag.split("=", 1); z = os.path.join(ordner, id); os.makedirs(z, exist_ok=True)
-    if len(os.listdir(z)) < 3:
-        for quelle, wart in ((botanikus, .5), (wikimedia, 5)):
+    if len(os.listdir(z)) < 6:
+        for quelle, wart in ((botanikus, .5), (gbif, .3), (wikimedia, 5)):
             n = len(os.listdir(z))
-            if n >= 3: break
-            for u in quelle(name)[:9]:
+            if n >= 6: break
+            for u in quelle(name)[:9 - n]:
                 f = os.path.join(z, f"{n}.jpg")
                 if hol(u, f):
                     try: b = Image.open(f).convert("RGB"); b.thumbnail((1100, 1100)); b.save(f, quality=88); n += 1

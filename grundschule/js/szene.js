@@ -27,9 +27,9 @@ function ebene() {
 }
 function zeichne() {
   if (!aktiv) return; baue(); const d = jetzt(); dpr = Math.min(2, devicePixelRatio || 1);
-  st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!st.wald);
+  st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!(st.wald || st.alpen));
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
-  if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (st.ort !== "see") window.SzTal?.weg(); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
+  if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (st.ort !== "see") window.SzTal?.weg(); if (!st.alpen) window.SzAlpen?.weg(); else if (window.SzAlpen && st.jahr) st.tl = SzAlpen.tierlicht(st); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
   window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start(); vorholen();
 }
 /* Beim Laden: Wer da ist, steht mit der Uhr und der Lage (stell) schon fest, bevor etwas gemalt ist. Auch die Pflanzen stehen fest. Ein Bild ins Leere bestellt die Bilder der Tiere,
@@ -48,6 +48,7 @@ kanal.port1.onmessage = stueck;
 function* malen() {
   if (st.schlicht) { bereit = true; return; }
   if (st.wald && [SzWald.bilder(st, dpr, zeichne), !window.SzHoehle || SzHoehle.bilder(st, zeichne)].includes(false)) return;   // die Bäume laden noch, solange stehen die Flächen
+  if (st.alpen && !SzAlpen.bilder(st, dpr, zeichne)) return;
   if (st.jahr && st.tal && window.SzTal && !SzTal.bilder(st, zeichne)) return;   // See und Wiese: die Bilder laden noch
   yield* feldBauen(); if (st.jahr && !(st.tal && window.SzTal?.da(st))) yield* landBauen();
   gestirne(); yield; wolken(); yield; yield* land(); bereit = true; window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen);
@@ -150,9 +151,9 @@ const SCHATTEN = [40, 55, 78], SONNIG = [255, 250, 240], SCHNEE0 = [176, 194, 22
 let ebenen, landKey = "", ebenenAlt = new Map();
 /* Tageslichtfassung aller Ebenen, einmal je Größe und Jahreszeit */
 function* landBauen() {
-  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.wiese, st.wald && window.SzHoehle ? st.d.toDateString() : st.wald, st.wald && SzWald.da(), st.wald && window.SzHoehle?.da(st), st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; if (ebenenAlt.has(key)) { ebenen = ebenenAlt.get(key); landKey = key; return; } const fertig = [];
+  const { jahr, s: S, handy, meer, wl } = st, key = [jahr, breit, hoch, dpr, meer, st.alpen && SzAlpen.da(), st.wiese, st.wald && window.SzHoehle ? st.d.toDateString() : st.wald, st.wald && SzWald.da(), st.wald && window.SzHoehle?.da(st), st.d.getMonth() === 11 && st.feste.some(f => f === "advent" || f === "weihnachten")].join(); if (key === landKey) return; if (ebenenAlt.has(key)) { ebenen = ebenenAlt.get(key); landKey = key; return; } const fertig = [];
   const K = KLEID[jahr], wi = jahr === "winter", nadel = K.nadel.map(rgb), laub = K.laub?.map(rgb), H = Math.ceil(290 * S), neu = (hh, q = dpr) => { const c = leinwand(breit * q, hh * q), x = c.getContext("2d"); x.setTransform(q, 0, 0, q, 0, 0); return [c, x]; };
-  if (meer) fertig.push(...yield* SzKueste.ebenen(st, neu)); else if (st.wald) fertig.push(...yield* SzWald.ebenen(st, neu, gebirge)); else {
+  if (meer) fertig.push(...yield* SzKueste.ebenen(st, neu)); else if (st.wald) fertig.push(...yield* SzWald.ebenen(st, neu, gebirge)); else if (st.alpen) fertig.push(...yield* SzAlpen.ebenen(st, neu)); else {
   {
     fertig.push({ c: yield* gebirge(Math.round(breit * .8), Math.round(H * .8), x => HUEGEL[0](x, S, breit), .8, K.schnee, K.fels, S), h: H, dunst: st.held ? [.20, .84] : [.40, .90], tiefe: .1 });
     { const hh = Math.ceil(170 * S), c = yield* gebirge(breit, hh, x => HUEGEL[1](x, S, breit), 1, wi ? .55 : 0, K.wald, S * .5); fertig.push({ c, h: hh, dunst: [.36, .82], tiefe: .25 }); }
@@ -219,7 +220,7 @@ function* land() {
     x.globalCompositeOperation = "source-over"; c0?.drawImage(tmp, e.nurX || 0, e.y ?? (e.vorn || e.grund ? hoch : wl + 1) - e.h, e.nurB ?? breit, e.h); };
   const tal = st.tal && window.SzTal?.da(st) ? SzTal.land(c, st, dpr, L, hor) : null; if (!tal && st.ort === "see") window.SzTal?.weg(); yield;
   if (!tal) for (const e of ebenen) { if (e.vorn || e.grund) continue; male(e); if (e.nr === 3) fenster(c); yield; }
-  if (!st.wald && (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12))) { const n = st.feste.includes("halloween") ? .75 : .45, y0 = wl - 70 * st.s, y1 = wl + (tal ? st.wiese ? 46 : 14 : 4) * (tal ? st.s : 1), G = c.createLinearGradient(0, y0, 0, y1), m = (wl - 12 * st.s - y0) / (y1 - y0); G.addColorStop(0, css(hor, 0)); G.addColorStop(m, css(hor, n)); G.addColorStop(1, css(hor, tal ? 0 : .3)); c.fillStyle = G; c.fillRect(0, y0, breit, y1 - y0);
+  if (!st.wald && !st.alpen && (st.feste.includes("halloween") || (st.jahr === "herbst" && h.H < 12))) { const n = st.feste.includes("halloween") ? .75 : .45, y0 = wl - 70 * st.s, y1 = wl + (tal ? st.wiese ? 46 : 14 : 4) * (tal ? st.s : 1), G = c.createLinearGradient(0, y0, 0, y1), m = (wl - 12 * st.s - y0) / (y1 - y0); G.addColorStop(0, css(hor, 0)); G.addColorStop(m, css(hor, n)); G.addColorStop(1, css(hor, tal ? 0 : .3)); c.fillStyle = G; c.fillRect(0, y0, breit, y1 - y0);
     if (tal) c.drawImage(tal.c, 0, tal.y, breit, tal.h); }   // was vorn steht, liegt vor dem Nebel
   st.ton = { L, k: 1 - (wi ? .16 : st.meer ? .20 : st.wald ? .26 : .42) * gegen, hor }; window.SzFeste?.land?.(c, st);
   if (st.meer) { SzKueste.meer(st); for (const e of ebenen) if (e.grund) { if (e.buhne) SzKueste.buhneMalen(e, st); male(e); yield; } const v = ebenen[ebenen.length - 1]; male(v); vornMerken(tmp, v.h); SzKueste.halme(v.halme); SzKueste.fertig(st, st.ton); window.SzFeste?.vorn?.(c, st); return fertig(); }
@@ -227,6 +228,7 @@ function* land() {
     /* Fürs Heranzoomen am Spechtbaum: derselbe Streifen der Landschaft ohne den Baum, dazu das Licht für einen größer gezeichneten Baum (js/nah.js) */
     const v = ebenen.at(-1), o = v.ohne; if (o) { const y = hoch - v.h, k = leinwand(Math.ceil(o.b * dpr), Math.ceil(v.h * dpr)), z = k.getContext("2d"); z.drawImage(c.canvas, -o.x * dpr, -y * dpr); z.setTransform(dpr, 0, 0, dpr, -o.x * dpr, -y * dpr); male({ ...v, c: o.c, nurX: o.x, nurB: o.b }, z); st.ohneBaum = { c: k, x: o.x, y, b: o.b, h: v.h }; st.baumFuss = v.fuss2; st.imLicht = (bild, x, b) => { male({ c: bild, nurX: x, nurB: b, h: 1, tiefe: 1, dunst: [0, 0] }, null); const a = leinwand(tmp.width, tmp.height); a.getContext("2d").drawImage(tmp, 0, 0); return a; }; }
     male(ebenen.at(-1)); vornMerken(tmp, ebenen.at(-1).h); SzWald.fertig(st, c); window.SzFeste?.vorn?.(c, st); return fertig(); }
+  if (st.alpen) { yield* SzAlpen.berge(c, st, dpr); SzAlpen.talnebel(c, st); yield* SzAlpen.matte(c, st, dpr, [hi, ge, wo]); vornMerken(st.matte.vorn, st.matte.vornH); SzAlpen.fertig(st, c); window.SzFeste?.vorn?.(c, st); return fertig(); }
   if (tal && st.wiese) { vornMerken(tal.c, tal.h); window.SzFeste?.vorn?.(c, st); return fertig(); }
   if (st.wiese) { male(ebenen.find(e => e.grund)); yield; male(ebenen[ebenen.length - 1]); vornMerken(tmp, ebenen[ebenen.length - 1].h); window.SzFeste?.vorn?.(c, st); return fertig(); }
   /* See: spiegelt, was darüber liegt, nach vorn dunkler und welliger */
@@ -264,7 +266,7 @@ function neu(oben) {
   if (j === "fruehling") return { art: "bluete", x: r() * breit, y: oben ? -10 : r() * sicht, vx: 12, vy: 11 + r() * 11, r: r() * 6, dr: (r() - .5) * 1.8, s: (.5 + r() * .5) * m, f: FARBEN.fruehling[r() * 3 | 0], p: r() * 6 };
   return { art: "wurm", x: r() * breit, y: st.held ? st.held * (.8 + r() * .5) : hoch * (.72 + r() * .27), p: r() * 6, q: r() * 6, v: 4 + r() * 6 };
 }
-const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; if (st.meer && st.jahr !== "winter") return 0; return { winter: st.meer ? 90 : 150, herbst: 9, fruehling: 13, sommer: st.nacht > .5 ? 20 : 0 }[st.jahr] * m || 0; };
+const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; if ((st.meer || st.alpen) && st.jahr !== "winter") return 0; return { winter: st.meer ? 90 : 150, herbst: 9, fruehling: 13, sommer: st.nacht > .5 ? 20 : 0 }[st.jahr] * m || 0; };
 
 /* ---------- Kappen: Schnee und Laub auf Symbolen, Suchfeld und Widgets ---------- */
 let kappen = [];
@@ -290,7 +292,7 @@ function kappenBauen() {
     const vor = alt.get(ort); if (vor && vor.b === b && vor.jahr === st.jahr) return Object.assign(vor, { el: e, c, x: c.getContext("2d"), q, alt: true });
     const z = wuerfel(100 + nr * 37), sa = z() * 90, maxi = app ? (st.handy ? 8 : 11) : 10, rand = Array.from({ length: n }, (_, i) => { const x = Math.min(i * 2, b - i * 2); return x < r ? r - Math.sqrt(Math.max(0, r * r - (r - x) ** 2)) : 0; });
     const grenze = rand.map((y, i) => y > r * .42 ? 0 : maxi * (1 - y / (r * .42)) ** .7 * (.62 + .62 * fbm(i / 15 + sa, 2, 2))), voll = .55 + z() * .25;
-    return kappeHolen({ name: name(ort, nr), el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app });
+    return kappeHolen({ name: name(ort, nr), el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" || st.alpen ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app });
   });
 }
 const leg = (x, z = Math.random) => ({ x, dreh: (st.jahr === "herbst" ? 1.35 : 1) * (z() > .5 ? 1 : -1) + (z() - .5) * .4, art: st.jahr === "herbst" ? "laub" : "bluete", f: FARBEN[st.jahr]?.[Math.floor(z() * 3)] || "#fff", s: st.jahr === "herbst" ? 1 : .85 });
@@ -371,7 +373,7 @@ function landschaft(c, dt, t, B) {
   /* Sterne funkeln, das Licht glitzert auf dem Wasser */
   if (bereit && st.jahr && st.zeit && !st.dunkel && !st.trocken && !st.meer && !(st.tal && window.SzTal?.da(st))) glitzer(c, t);   // das gerechnete Wasser glitzert selbst
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
-  if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); if (st.tal && !st.wiese) window.SzTal?.bild(t, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
+  if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); if (st.alpen) SzAlpen.bild(c, t, st, B); if (st.tal && !st.wiese) window.SzTal?.bild(t, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
 }
 function bild(t) {
   t -= versatz; lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(true); bilder++; const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;

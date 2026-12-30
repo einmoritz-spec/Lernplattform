@@ -1,12 +1,12 @@
 /* Misst an der fertigen Zeichnung die Farben der ersten Flächen (FARBE in js/szene-grund.js) und schreibt sie dort hinein.
    Nötig, wenn sich eine Landschaft in den Farben ändert oder eine neue dazukommt: Flächen mit nr (Nummer der Ebene in szene.js, -1 = die vorderste) werden gemessen,
-   an der Stelle ihrer Farbe in der Liste (platz). Flächen mit Lücken (Waldrand, lichte Bäume) misst es nicht, dort bleibt der Wert von Hand. Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/flaechen_farben.js */
+   an der Stelle ihrer Farbe in der Liste (platz). Flächen mit Lücken (Waldrand, lichte Bäume) misst es nicht, dort bleibt der Wert von Hand. Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/flaechen_farben.js [see wiese …], ohne Angabe alle */
 const { chromium } = require("playwright"), fs = require("fs"), datei = __dirname + "/../js/szene-grund.js";
 (async () => {
   const b = await chromium.launch(), p = await (await b.newContext({ viewport: { width: 1440, height: 900 }, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE" })).newPage();
   p.on("pageerror", e => console.log("Seite:", e.message));
   await p.goto("http://localhost:8765/grundschule/"); await p.waitForSelector("#szHimmel.da", { state: "attached", timeout: 60000 });
-  const orte = await p.evaluate(() => Szene.ORTE.map(o => o.id)), raus = {};
+  const nur = process.argv.slice(2), orte = (await p.evaluate(() => Szene.ORTE.map(o => o.id))).filter(o => !nur.length || nur.includes(o)), raus = {};
   for (const ort of orte) for (const [jahr, monat] of [["fruehling", 3], ["sommer", 6], ["herbst", 9], ["winter", 0]]) {
     const f = await p.evaluate(async ([ort, monat]) => {
       Szene.E.ort = ort; Szene.stelle(new Date(2027, monat, 15, 13)); document.getElementById("szHimmel").classList.remove("da"); Szene.zeichne();
@@ -31,6 +31,6 @@ const { chromium } = require("playwright"), fs = require("fs"), datei = __dirnam
     (raus[ort] ||= {})[jahr] = f;
   }
   await b.close();
-  const alt = fs.readFileSync(datei, "utf8"), vorher = eval("(" + /\/\*FARBE\*\/([\s\S]*?)\/\*\*\//.exec(alt)[1] + ")"), neu = "/*FARBE*/{\n" + Object.entries(raus).filter(([, j]) => Object.keys(j.winter).length).map(([o, j]) => `  ${o}: {\n` + Object.entries(j).map(([k, f]) => `    ${k}: ${JSON.stringify(Array.from({ length: Math.max(...Object.keys(f)) + 1 }, (_, i) => f[i] || vorher[o]?.[k]?.[i] || 0))},`).join("\n") + "\n  },").join("\n") + "\n}/**/";
+  const alt = fs.readFileSync(datei, "utf8"), vorher = eval("(" + /\/\*FARBE\*\/([\s\S]*?)\/\*\*\//.exec(alt)[1] + ")"), neu = "/*FARBE*/{\n" + Object.entries(raus).map(([o, j]) => [o, Object.keys(j.winter).length ? j : vorher[o] || j]).filter(([, j]) => Object.keys(j.winter).length).map(([o, j]) => `  ${o}: {\n` + Object.entries(j).map(([k, f]) => `    ${k}: ${JSON.stringify(Array.from({ length: Math.max(...Object.keys(f)) + 1 }, (_, i) => f[i] || vorher[o]?.[k]?.[i] || 0))},`).join("\n") + "\n  },").join("\n") + "\n}/**/";
   fs.writeFileSync(datei, alt.replace(/\/\*FARBE\*\/[\s\S]*?\/\*\*\//, () => neu)); console.log(neu);
 })();
