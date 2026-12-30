@@ -1750,7 +1750,26 @@
    "salzwiese": 0,
    "himmel": 2
   },
-  "stufe": 2
+  "stufe": 2,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "luft",
+   "fels"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0
+  ]
  },
  "seeadler": {
   "name": "Seeadler",
@@ -2100,7 +2119,25 @@
    "himmel": 0
   },
   "stufe": 3,
-  "wald": 2
+  "wald": 2,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "wipfel"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
  },
  "eisvogel": {
   "name": "Eisvogel",
@@ -2691,7 +2728,26 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zaunkoenig",
    "https://de.wikipedia.org/wiki/Zaunk%C3%B6nig"
   ],
-  "wald": 3
+  "wald": 3,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "latsche",
+   "fels"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ]
  },
  "feldlerche": {
   "name": "Feldlerche",
@@ -2946,7 +3002,26 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/buchfink",
    "https://www.lbv.de/ratgeber/naturwissen/artenportraits/detail/buchfink/"
   ],
-  "wald": 3
+  "wald": 3,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "matte"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   0
+  ]
  },
  "bergfink": {
   "name": "Bergfink",
@@ -3192,7 +3267,26 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gimpel"
   ],
   "spannweite_ohne_quelle": true,
-  "wald": 2
+  "wald": 2,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "latsche",
+   "wipfel"
+  ],
+  "monate_alpen": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ]
  },
  "haussperling": {
   "name": "Haussperling",
@@ -3457,7 +3551,25 @@
    "salzwiese": 0,
    "himmel": 2
   },
-  "stufe": 2
+  "stufe": 2,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "luft"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   0,
+   0,
+   0
+  ]
  },
  "mauersegler": {
   "name": "Mauersegler",
@@ -3505,7 +3617,25 @@
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mauersegler",
    "https://de.wikipedia.org/wiki/Mauersegler"
   ],
-  "wald": 1
+  "wald": 1,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "luft"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
  },
  "bachstelze": {
   "name": "Bachstelze",
@@ -3608,7 +3738,25 @@
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/gebirgsstelze"
   ],
-  "spannweite_ohne_quelle": true
+  "spannweite_ohne_quelle": true,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "ufer"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0
+  ]
  },
  "hausrotschwanz": {
   "name": "Hausrotschwanz",
@@ -3664,7 +3812,26 @@
    "salzwiese": 0,
    "himmel": 0
   },
-  "stufe": 2
+  "stufe": 2,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "fels",
+   "geroell"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   0,
+   0
+  ]
  },
  "gartenrotschwanz": {
   "name": "Gartenrotschwanz",
@@ -4288,7 +4455,25 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Fichtenkreuzschnabel"
   ],
-  "wald": 2
+  "wald": 2,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "wipfel"
+  ],
+  "monate_alpen": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
  },
  "flussregenpfeifer": {
   "name": "Flussregenpfeifer",
@@ -4567,7 +4752,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Haubenmeise"
   ],
-  "wald": 3
+  "wald": 3,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche"
+  ],
+  "monate_alpen": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
  },
  "heckenbraunelle": {
   "name": "Heckenbraunelle",
@@ -4613,7 +4817,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Heckenbraunelle"
   ],
-  "wald": 2
+  "wald": 2,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "latsche",
+   "wipfel"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0
+  ]
  },
  "kanadagans": {
   "name": "Kanadagans",
@@ -4810,7 +5033,28 @@
    "himmel": 1
   },
   "stufe": 3,
-  "wald": 2
+  "wald": 2,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "luft",
+   "fels",
+   "matte",
+   "schnee"
+  ],
+  "monate_alpen": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ]
  },
  "mandarinente": {
   "name": "Mandarinente",
@@ -4902,7 +5146,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Misteldrossel"
   ],
-  "wald": 2
+  "wald": 2,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "matte"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0
+  ]
  },
  "moenchsgrasmuecke": {
   "name": "Mönchsgrasmücke",
@@ -5882,7 +6145,27 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Steinadler"
   ],
-  "wald": 1
+  "wald": 1,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "luft",
+   "fels"
+  ],
+  "monate_alpen": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "selten_alpen": 1
  },
  "steinkauz": {
   "name": "Steinkauz",
@@ -5977,7 +6260,27 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Tannenhäher"
   ],
-  "wald": 2
+  "wald": 2,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche",
+   "schnee"
+  ],
+  "monate_alpen": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   2,
+   2
+  ]
  },
  "tannenmeise": {
   "name": "Tannenmeise",
@@ -6023,7 +6326,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Tannenmeise"
   ],
-  "wald": 3
+  "wald": 3,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche"
+  ],
+  "monate_alpen": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2
+  ]
  },
  "trauerschnaepper": {
   "name": "Trauerschnäpper",
@@ -6163,7 +6485,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Uhu"
   ],
-  "wald": 1
+  "wald": 1,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "fels"
+  ],
+  "monate_alpen": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "selten_alpen": 2
  },
  "waldohreule": {
   "name": "Waldohreule",
@@ -6257,6 +6598,24 @@
   "satz": "Sie ist ein Singvogel, der tauchen kann.",
   "quelle": [
    "https://de.wikipedia.org/wiki/Wasseramsel"
+  ],
+  "alpen": 1,
+  "plaetze_alpen": [
+   "ufer"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0
   ]
  },
  "wintergoldhaehnchen": {
@@ -6303,7 +6662,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Wintergoldhähnchen"
   ],
-  "wald": 3
+  "wald": 3,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche"
+  ],
+  "monate_alpen": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ]
  },
  "zilpzalp": {
   "name": "Zilpzalp",
@@ -6349,7 +6727,26 @@
   "quelle": [
    "https://de.wikipedia.org/wiki/Zilpzalp"
   ],
-  "wald": 3
+  "wald": 3,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "latsche",
+   "wipfel"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0
+  ]
  },
  "austernfischer": {
   "name": "Austernfischer",
@@ -7856,6 +8253,26 @@
   "satz": "Manche fliegen im Jahr 30.000 Kilometer.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/steinschmaetzer"
+  ],
+  "alpen": 3,
+  "plaetze_alpen": [
+   "fels",
+   "matte",
+   "geroell"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
   ]
  },
  "wiesenpieper": {
@@ -7913,6 +8330,24 @@
   "satz": "Der Kuckuck legt sein Ei gern in das Nest des Wiesenpiepers.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wiesenpieper"
+  ],
+  "alpen": 1,
+  "plaetze_alpen": [
+   "matte"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0,
+   0
   ]
  },
  "bluthaenfling": {
@@ -7970,6 +8405,25 @@
   "satz": "Sein Name kommt daher, dass er gern Hanfsamen frisst.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bluthaenfling"
+  ],
+  "alpen": 1,
+  "plaetze_alpen": [
+   "latsche",
+   "matte"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0
   ]
  },
  "schneeammer": {
@@ -8660,7 +9114,27 @@
   "satz": "Etwa jeder achte Jagdversuch gelingt ihm.",
   "quelle": [
    "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/wanderfalke"
-  ]
+  ],
+  "alpen": 1,
+  "plaetze_alpen": [
+   "luft",
+   "fels"
+  ],
+  "monate_alpen": [
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  "selten_alpen": 1
  },
  "schwarzkehlchen": {
   "name": "Schwarzkehlchen",
@@ -8913,7 +9387,26 @@
    "https://de.wikipedia.org/wiki/Sperlingskauz"
   ],
   "wald": 2,
-  "selten": 2
+  "selten": 2,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "wipfel"
+  ],
+  "monate_alpen": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "selten_alpen": 1
  },
  "raufusskauz": {
   "name": "Raufußkauz",
@@ -8962,7 +9455,26 @@
    "https://de.wikipedia.org/wiki/Raufußkauz"
   ],
   "wald": 2,
-  "selten": 2
+  "selten": 2,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "wipfel"
+  ],
+  "monate_alpen": [
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "selten_alpen": 1
  },
  "waldschnepfe": {
   "name": "Waldschnepfe",
@@ -9347,6 +9859,898 @@
    "https://de.wikipedia.org/wiki/Dreizehenspecht",
    "https://www.oiseaux.net/birds/eurasian.three-toed.woodpecker.html"
   ],
-  "selten": 2
+  "selten": 2,
+  "alpen": 1,
+  "plaetze_alpen": [
+   "wipfel"
+  ],
+  "monate_alpen": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "selten_alpen": 1
+ },
+ "alpendohle": {
+  "name": "Alpendohle",
+  "latein": "Pyrrhocorax graculus",
+  "laenge": 38,
+  "laenge_bereich": [
+   37,
+   41
+  ],
+  "spannweite": 75,
+  "spannweite_bereich": [
+   68,
+   80
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   3,
+   25
+  ],
+  "satz": "Wenn sie im Winter in den Tälern auftaucht, gilt das als Vorbote für Schnee.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/alpendohle",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "luft",
+   "fels",
+   "matte",
+   "schnee",
+   "wand"
+  ]
+ },
+ "alpenschneehuhn": {
+  "name": "Alpenschneehuhn",
+  "latein": "Lagopus muta",
+  "laenge": 35,
+  "laenge_bereich": [
+   34,
+   36
+  ],
+  "spannweite": 57,
+  "spannweite_bereich": [
+   54,
+   60
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 2,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "selten": 1,
+  "satz": "Im Winter buddelt es sich zum Schlafen in den Schnee ein, dort ist es wärmer.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/alpenschneehuhn",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "geroell",
+   "schnee",
+   "matte",
+   "fels"
+  ]
+ },
+ "schneesperling": {
+  "name": "Schneesperling",
+  "latein": "Montifringilla nivalis",
+  "laenge": 18,
+  "laenge_bereich": [
+   16,
+   19
+  ],
+  "spannweite": 36,
+  "spannweite_bereich": [
+   34,
+   38
+  ],
+  "monate": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   2,
+   20
+  ],
+  "satz": "Auch im Winter bleibt er hoch oben in den Felsen und zieht nur selten ins Tal.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/schneesperling",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "schnee",
+   "matte",
+   "geroell",
+   "fels"
+  ]
+ },
+ "mauerlaeufer": {
+  "name": "Mauerläufer",
+  "latein": "Tichodroma muraria",
+  "laenge": 16.5,
+  "laenge_bereich": [
+   15.5,
+   17
+  ],
+  "spannweite": 30,
+  "spannweite_bereich": [
+   27,
+   32
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 1,
+  "satz": "Er klettert senkrechte Felswände hinauf. Erst beim Öffnen der Flügel leuchtet das Rot.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/mauerlaeufer",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "wand"
+  ]
+ },
+ "bartgeier": {
+  "name": "Bartgeier",
+  "latein": "Gypaetus barbatus",
+  "laenge": 110,
+  "laenge_bereich": [
+   100,
+   115
+  ],
+  "spannweite": 265,
+  "spannweite_bereich": [
+   230,
+   290
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 1,
+   "tag": 3,
+   "abend": 1,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "selten": 1,
+  "satz": "Er frisst vor allem Knochen. Seine Magensäure ist fast so stark wie Batteriesäure.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bartgeier",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "luft",
+   "fels"
+  ]
+ },
+ "alpenbraunelle": {
+  "name": "Alpenbraunelle",
+  "latein": "Prunella collaris",
+  "laenge": 17,
+  "laenge_bereich": [
+   15,
+   17.5
+  ],
+  "spannweite": 31,
+  "spannweite_bereich": [
+   30,
+   33
+  ],
+  "monate": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel, ein Teil zieht",
+  "trupp": [
+   1,
+   5
+  ],
+  "satz": "Im Sommer frisst sie Insekten, im Winter Samen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/alpenbraunelle",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "fels",
+   "geroell",
+   "matte"
+  ]
+ },
+ "ringdrossel": {
+  "name": "Ringdrossel",
+  "latein": "Turdus torquatus",
+  "laenge": 25.5,
+  "laenge_bereich": [
+   24,
+   27
+  ],
+  "spannweite": 40,
+  "spannweite_bereich": [
+   38,
+   42
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "satz": "Ihr weißes Brustband sieht aus wie eine Halskette, daher hat sie ihren Namen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/ringdrossel",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "latsche",
+   "matte",
+   "wipfel",
+   "geroell"
+  ]
+ },
+ "bergpieper": {
+  "name": "Bergpieper",
+  "latein": "Anthus spinoletta",
+  "laenge": 16.5,
+  "laenge_bereich": [
+   16,
+   17
+  ],
+  "spannweite": 26,
+  "spannweite_bereich": [
+   23,
+   28
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Brutvogel, im Winter in der Ebene",
+  "trupp": [
+   1,
+   6
+  ],
+  "satz": "Im Frühling färbt sich die Brust der Männchen zart rosa.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/bergpieper",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 3,
+  "plaetze_alpen": [
+   "matte",
+   "ufer",
+   "fels",
+   "schnee"
+  ]
+ },
+ "zitronenzeisig": {
+  "name": "Zitronenzeisig",
+  "latein": "Carduelis citrinella",
+  "laenge": 12.3,
+  "laenge_bereich": [
+   12,
+   13
+  ],
+  "spannweite": 23,
+  "spannweite_bereich": [
+   22,
+   24
+  ],
+  "monate": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 0,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   2,
+   8
+  ],
+  "selten": 1,
+  "satz": "Im Winter zieht er nur ein Stück den Berg hinunter statt in den Süden.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/zitronengirlitz",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche",
+   "matte"
+  ]
+ },
+ "birkhuhn": {
+  "name": "Birkhuhn",
+  "latein": "Lyrurus tetrix",
+  "laenge": 53,
+  "laenge_bereich": [
+   40,
+   55
+  ],
+  "spannweite": 75,
+  "spannweite_bereich": [
+   65,
+   80
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 1,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   4
+  ],
+  "selten": 1,
+  "satz": "Im Frühling treffen sich die Hähne früh am Morgen und führen den Hennen eine Schau vor.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/birkhuhn",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "matte",
+   "latsche",
+   "schnee"
+  ]
+ },
+ "steinhuhn": {
+  "name": "Steinhuhn",
+  "latein": "Alectoris graeca",
+  "laenge": 35,
+  "laenge_bereich": [
+   33,
+   36
+  ],
+  "spannweite": 50,
+  "spannweite_bereich": [
+   46,
+   53
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   1,
+   5
+  ],
+  "selten": 2,
+  "satz": "Bei Gefahr drückt es sich an den Boden und fliegt erst in letzter Sekunde auf.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/steinhuhn",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt",
+   "NABU: in Deutschland ausgestorben, einzelne neuere Nachweise. LBV/DDA: sehr wenige Reviere"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "fels",
+   "geroell",
+   "matte"
+  ]
+ },
+ "felsenschwalbe": {
+  "name": "Felsenschwalbe",
+  "latein": "Ptyonoprogne rupestris",
+  "laenge": 14.5,
+  "laenge_bereich": [
+   14,
+   15
+  ],
+  "spannweite": 33,
+  "spannweite_bereich": [
+   32,
+   35
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   2,
+   10
+  ],
+  "satz": "Ihr Nest klebt sie aus Lehm und Schlamm in geschützte Felsnischen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/felsenschwalbe",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "luft",
+   "wand"
+  ]
+ },
+ "berglaubsaenger": {
+  "name": "Berglaubsänger",
+  "latein": "Phylloscopus bonelli",
+  "laenge": 11,
+  "laenge_bereich": [
+   10.5,
+   11.5
+  ],
+  "spannweite": 18,
+  "spannweite_bereich": [
+   16,
+   19
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Er lebt hoch oben in den Baumkronen, aber sein Nest baut er auf dem Boden.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/berglaubsaenger",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche"
+  ]
+ },
+ "alpensegler": {
+  "name": "Alpensegler",
+  "latein": "Tachymarptis melba",
+  "laenge": 22,
+  "laenge_bereich": [
+   20,
+   23
+  ],
+  "spannweite": 55,
+  "spannweite_bereich": [
+   51,
+   58
+  ],
+  "monate": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 2,
+   "tag": 3,
+   "abend": 3,
+   "nacht": 0
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   2,
+   15
+  ],
+  "satz": "Fast sein ganzes Leben verbringt er in der Luft, sogar das Nistmaterial fängt er im Flug.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/alpensegler",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "luft"
+  ]
+ },
+ "alpenbirkenzeisig": {
+  "name": "Alpenbirkenzeisig",
+  "latein": "Acanthis cabaret",
+  "laenge": 12,
+  "laenge_bereich": [
+   11.5,
+   12.5
+  ],
+  "spannweite": 21,
+  "spannweite_bereich": [
+   20,
+   22
+  ],
+  "monate": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 1,
+   "morgen": 3,
+   "tag": 3,
+   "abend": 2,
+   "nacht": 0
+  },
+  "status": "Jahresvogel",
+  "trupp": [
+   2,
+   12
+  ],
+  "satz": "Bei großer Kälte sammelt er schnell Samen in einer Tasche im Hals und frisst sie im Warmen.",
+  "quelle": [
+   "https://www.nabu.de/natur-und-artenwissen/voegel/vogelportraets/birkenzeisig",
+   "https://www.lbv.de/files/user_upload/Dokumente/LBV_Infoblaetter_kostenfrei/DDA-Monitoring/Vogel-in-Deutschland-Alpenvoegel.pdf"
+  ],
+  "unsicher": [
+   "Häufigkeit je Monat und Tageszeit geschätzt",
+   "Spannweite nach gängigen Angaben, nicht im Porträt"
+  ],
+  "wald": 0,
+  "alpen": 2,
+  "plaetze_alpen": [
+   "wipfel",
+   "latsche",
+   "matte"
+  ]
  }
 }
