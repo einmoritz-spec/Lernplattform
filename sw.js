@@ -99,6 +99,13 @@ async function ersetzen(c, req, r) {
   if (url.search && BILD_ORDNER.test(pfadVon(url))) for (const alt of await c.keys(req, { ignoreSearch: true })) if (alt.url !== req.url) await c.delete(alt);
   await c.put(req, r);
 }
+/* Vogelmodelle (je rund 0,2 MB): Wer in der Sammlung alle 3D-Vögel durchblättert, hätte sonst über 70 MB auf dem Gerät. Die zuletzt geholten bleiben, das Offline-Paket ist nicht betroffen */
+const MODELL = /^grundschule\/bilder\/voegel\/3d\/.+\.v3d$/, MODELLE_HOECHSTENS = 40; let modelleGeholt = 0;
+async function modelleBegrenzen(c) {
+  if (modelleGeholt++ % 5) return; // das Verzeichnis nicht bei jedem Vogel durchgehen
+  const l = (await c.keys()).filter((q) => MODELL.test(pfadVon(new URL(q.url)))); // älteste zuerst
+  await Promise.all(l.slice(0, Math.max(0, l.length - MODELLE_HOECHSTENS)).map((q) => c.delete(q)));
+}
 /* Neue Fassung aus dem Netz dort ablegen, wo die Datei schon liegt (Offline-Paket), sonst im allgemeinen Zwischenspeicher */
 async function ablegen(req, r) {
   if (req.headers.has('range') || r.status !== 200) return;
@@ -109,6 +116,7 @@ async function ablegen(req, r) {
     if (await c.match(adresse) || (url.search && await c.match(url.href))) { await ersetzen(c, req, r); await allgemein.delete(url.href); return; } // sonst läge im allgemeinen Speicher weiter der alte Stand
   }
   await ersetzen(allgemein, req, r);
+  if (MODELL.test(pfadVon(url))) await modelleBegrenzen(allgemein);
 }
 
 async function netzZuerst(e) {

@@ -355,7 +355,7 @@ function bild(c, t, st, B) {
   if (!B || !gl || !werte || ruhig || letzt && t - letzt < takt) return; const dt = t - letzt; letzt = t; uhr = t; dran = true; federn(dt / 1000);
   /* ab und zu steigt ein Fisch */
   if (t > naechster) { if (naechster && st.jahr !== "winter") { const p = ORT.boden(st.breit * (.34 + .34 * Math.random()), P.wl + P.D * (.25 + .5 * Math.random())); ring(p.x, p.z, .5 + .5 * Math.random(), t); } naechster = t + 5000 + Math.random() * 9000; }
-  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 39 && (fein > .5 || last[30] > 90)) { if (fein > .5) { fein *= .78; groesse(); } else { ruhig = true; for (const g in gruppen) delete gruppen[g]; lasten.clear(); dran = true; } } last = []; } }   // steht das Schilf still, zeichnet szene-voegel.js die Vögel selbst darüber
+  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 26; else if (last[30] > 39 && (fein > .5 || last[30] > 90)) { if (fein > .5) { fein *= .78; groesse(); } else { ruhig = true; for (const g in gruppen) delete gruppen[g]; lasten.clear(); dran = true; } } last = []; } }   // steht das Schilf still, zeichnet szene-voegel.js die Vögel selbst darüber
 }
 /* Nach den Tieren: jetzt erst zeichnen, dann stimmen Vogel und Halm im selben Bild überein */
 function zeichne() { if (!dran) return; dran = false; if (st0 && gl && werte && !ruhig) window.SzSchilfKlein?.bild(st0, uhr, Szene.bewegt()); tiereLaden(); male(uhr); }

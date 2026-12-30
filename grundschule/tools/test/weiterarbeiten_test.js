@@ -52,7 +52,7 @@ const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLE
   const ids = () => p.$$eval(".stw", l => l.map(x => x.dataset.id).join());
   ok("mit Widgets: Weiterarbeiten dabei, Reihe weg", (await ids()) === "weiter,schnell" && !(await p.$("#stWeiter")), await ids()); await bild(p, "widgets");
   /* 5. Entfernen bleibt möglich und hält */
-  await p.click("#stAnpassen"); await p.click('.stw[data-id="weiter"] [data-weg]'); await p.click("#stAnpassen"); await p.reload(); await p.waitForSelector(".stw"); ok("entfernt bleibt entfernt", (await ids()) === "schnell", await ids());
+  await p.click("#stAnpassen"); await p.click('.stw[data-id="weiter"] [data-weg]'); await p.click("#stAnpassen"); await p.reload(); await p.waitForSelector(".stw"); await p.waitForFunction(() => !document.body.classList.contains("vb-schemen")); ok("entfernt bleibt entfernt", (await ids()) === "schnell", await ids());
   await p.click("#stAnpassen"); await p.click('.stw[data-id="schnell"] [data-weg]'); await p.click("#stAnpassen"); await p.waitForTimeout(600); ok("ohne Widgets bleibt es aus", !(await p.isVisible("#stWeiter")));
   await p.context().close();
   /* 6. Vorhandene Zusammenstellung bleibt, ungefragt Ergänztes geht einmal weg, vorhandenes Widget bleibt, wo es ist */

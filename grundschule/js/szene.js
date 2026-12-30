@@ -4,7 +4,7 @@
 window.Szene = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, tiere: true, spiel: true, ort: "", aus: [], menge: 3 };          // Einstellungen
+const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, tiere: true, spiel: true, ort: "", stil: "leben", aus: [], menge: 3 };          // Einstellungen
 /* Regler „Wie viele Tiere?“ 1 bis 5, 3 = gewöhnlich. zahl: Faktor für die Höchstzahl zugleich, oft: Faktor für die Wahrscheinlichkeit je Zeitfenster, dauer: Länge eines Fensters in s (bis 3 mindestens 15 Minuten derselbe Besuch, darüber wechselt es schneller), neues: Faktor für Begegnungen */
 const viel = () => { const i = Math.min(5, Math.max(1, E.menge || 3)) - 1; return { menge: i + 1, zahl: [.4, .7, 1, 1.5, 2.1][i], oft: [.45, .75, 1, 1.25, 1.5][i], dauer: [1200, 1200, 1200, 900, 600][i], neues: [.3, .6, 1, 1.4, 2][i] }; };
 let uhr = null;                                                                     // gestellte Zeit (Tests), sonst die echte
@@ -28,16 +28,26 @@ function ebene() {
 function zeichne() {
   if (!aktiv) return; baue(); const d = jetzt(); dpr = Math.min(2, devicePixelRatio || 1);
   st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!(st.wald || st.schilf || st.alpen)); document.body.classList.toggle("sz-fluss", !!st.fluss);
+  if (st.bunt) return buntstift();
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
   if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!st.fluss) window.SzFluss?.weg(); if (!st.schilf) window.SzSchilf?.weg(); if (st.ort !== "see") window.SzTal?.weg(); if (!st.alpen) window.SzAlpen?.weg(); else if (window.SzAlpen && st.jahr) st.tl = SzAlpen.tierlicht(st); if (st.fluss && window.SzFluss && st.jahr) st.tl = SzFluss.ton(st);   // dasselbe Licht wie auf Ufer und Pflanzen
   if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
   window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start(); vorholen();
 }
+/* Stil „Buntstift“ (szene-bunt.js): Es steht nur ein fertiges Bild da. Nichts wird gerechnet, keine Leinwand belegt Speicher, es läuft kein Bild für Bild. Zeichen der Feste bleiben, aber ohne Bewegung */
+async function buntstift() {
+  const nr = ++runde, neu = !el.classList.contains("da"); dran = null; bereit = true; boVon = null; boAb = 0; cancelAnimationFrame(lauf); lauf = 0; leeren(); eisWeg();
+  for (const m of ["SzKueste", "SzWald", "SzFluss", "SzSchilf", "SzTal", "SzAlpen", "SzVoegel", "SzTiere"]) window[m]?.weg?.(); el.classList.remove("flach"); $$("canvas", el).forEach(c => masse(c, 1, 1));
+  document.body.classList.add("sz-ruhe"); document.body.classList.toggle("sz-wartet", neu); SzBunt.grund(el, st); window.SzFeste?.zeichne(st);
+  const da = await SzBunt.lege(el, st); if (nr !== runde || !st) return; if (!da) return zeichne();   // Bild nicht zu laden: Dann gilt für diesen Besuch die lebendige Fassung
+  if (neu) { await window.StartVorab?.bereit(); if (nr !== runde || !st) return; el.classList.add("da", "fertig"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); }
+  SzBunt.tiere(E, viel().menge, bewegt());
+}
 /* Beim Laden: Wer da ist, steht mit der Uhr und der Lage (stell) schon fest, bevor etwas gemalt ist. Auch die Pflanzen stehen fest. Ein Bild ins Leere bestellt die Bilder der Tiere,
    dann laden sie, während die Landschaft entsteht, und nicht erst danach */
 let geholt = null;
 function vorholen() {
-  if (!st || st.schlicht || !verdeckt() || geholt === st) return; if (E.blumen && st.jahr) window.SzPflanzen?.vorab(st); window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st);
+  if (!st || st.schlicht || st.bunt || !verdeckt() || geholt === st) return; if (E.blumen && st.jahr) window.SzPflanzen?.vorab(st); window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st);
   if (!(window.SzTiere?.bereit() ?? true) || !(window.SzVoegel?.bereit() ?? true)) return;
   geholt = st; const c = leinwand(1, 1).getContext("2d"), t = performance.now() - versatz; window.SzTiere?.bild(c, 0, t, st, bewegt()); window.SzVoegel?.bild(c, 0, t, st, bewegt());
 }
@@ -381,19 +391,34 @@ function kornMuster() {
   if (korn) return korn.muster; const k = korn = { muster: null, q: dpr }, i = new Image(); i.onload = () => { const n = Math.round(200 * dpr), c = leinwand(n, n); c.getContext("2d").drawImage(i, 0, 0, n, n); k.muster = bx.createPattern(c, "repeat"); flachLegen(); };
   i.src = getComputedStyle($(".sz-korn", el)).backgroundImage.slice(5, -2).replaceAll('\\"', '"'); return null;
 }
+/* Milchglas ohne Arbeit: Echte Unschärfe (backdrop-filter) rechnet der Browser bei jedem neuen Bild noch einmal, obwohl sich dahinter fast nichts ändert. Steht alles in einer Leinwand, wird die Landschaft einmal klein verwischt
+   und liegt als Bild in Suche, Leiste und Widgets (Klasse „sz-eis“), alle 15 Sekunden frisch. Nur am Computer und nur, wenn die Seite nicht scrollt. Küste und Schilf bewegen sich zu stark, dort bleibt es beim echten Glas */
+const GLAS = ".stw,.st-such,.st-anpassen:not(.an),.st-dock,.st-akt,.st-wk a"; let eis = null, eisNr = 0;
+const eisWeg = () => { eisNr++; document.body.classList.remove("sz-eis"); if (eis?.url) URL.revokeObjectURL(eis.url); eis = null; };
+const eisLage = () => { for (const g of $$(GLAS)) { const r = g.getBoundingClientRect(); if (!r.width) continue; for (const [n, w] of [["--eis-x", r.left + g.clientLeft], ["--eis-y", r.top + g.clientTop]]) if (g.style.getPropertyValue(n) !== -w + "px") g.style.setProperty(n, -w + "px"); } };
+async function glasBild(neu) {
+  if (!st || st.meer || st.schilf || !("filter" in CanvasRenderingContext2D.prototype) || document.documentElement.scrollHeight > innerHeight + 1) return eisWeg(); if (eis && !neu && performance.now() - eis.t < 15000) return eisLage();
+  if (!$$(GLAS).some(g => g.offsetWidth)) return; const nr = ++eisNr, q = .25, k = getComputedStyle(document.body), zahl = n => parseFloat(k.getPropertyValue(n)), staerke = zahl("--g-blur") * (zahl("--hg-blur") || 1), satt = zahl("--g-sat") || 1; if (!(staerke > 2)) return eisWeg();
+  const roh = leinwand(breit * q, sicht * q), x = roh.getContext("2d"); x.scale(q, q); x.imageSmoothingQuality = "high"; x.drawImage(bo, 0, 0, breit, hoch); const lege = c => c?.width && c.isConnected && x.drawImage(c, c.offsetLeft, c.offsetTop, c.offsetWidth, c.offsetHeight), ws = $(".sz-ws", el);
+  if (ws) { SzTal.male(performance.now() - versatz); lege(ws); } lege(vo); lege($(".sz-pf", el));
+  /* erst etwas größer darunter, sonst wird der Rand beim Verwischen durchsichtig */
+  const c = leinwand(roh.width, roh.height), y = c.getContext("2d"), r = Math.ceil(staerke * q * 3); y.filter = `blur(${staerke * q}px) saturate(${satt})`; y.drawImage(roh, -r, -r, c.width + 2 * r, c.height + 2 * r); y.drawImage(roh, 0, 0);
+  const b = await new Promise(f => c.toBlob(f)); if (!b || nr !== eisNr) return; const url = URL.createObjectURL(b), i = new Image(); i.src = url; await i.decode().catch(() => { }); if (nr !== eisNr || !st) return URL.revokeObjectURL(url);
+  const alt = eis?.url, s = document.body.style; eis = { url, t: performance.now() }; eisLage(); s.setProperty("--eis", `url("${url}")`); s.setProperty("--eis-b", `${breit}px ${sicht}px`); document.body.classList.add("sz-eis"); if (alt) setTimeout(() => URL.revokeObjectURL(alt), 1000);
+}
 function flachLegen() {
-  const an = el && st && bereit && !st.held && !st.schlicht && el.classList.contains("da") && el.classList.contains("fertig"); if (!an) { el?.classList.remove("flach"); return; }
+  const an = el && st && bereit && !st.bunt && !st.held && !st.schlicht && el.classList.contains("da") && el.classList.contains("fertig"); if (!an) { el?.classList.remove("flach"); eisWeg(); return; } const frischesLand = boVon !== la;
   if (!bo) { bo = document.createElement("canvas"); bo.className = "sz-bo"; bx = bo.getContext("2d", { alpha: false }); el.prepend(bo); vo = document.createElement("canvas"); vo.className = "sz-vo"; } if (korn && korn.q !== dpr) korn = null;
   const fu = $$(".sz-fu", el), w = $(".sz-ws,.sz-me", el) || fu[1], y = w ? klemm(Math.floor((parseFloat(w.style.top) || 0) * dpr) / dpr, 0, hoch) : hoch, wx = wolkenlage(), K = kornMuster(); masse(bo, breit * dpr, hoch * dpr); boAb = performance.now();
   wo.style.transform = `translateX(${wx}px)`; bx.setTransform(dpr, 0, 0, dpr, 0, 0); bx.drawImage(hi, 0, 0, breit, hoch); bx.drawImage(ge, 0, 0, breit, hoch); bx.drawImage(wo, -.04 * breit + wx, 0, breit * 1.12, hoch * .8); if (fu[0]) bx.drawImage(fu[0], 0, 0, breit, hoch);
   if (y > 0) bx.drawImage(la, 0, 0, la.width, y * dpr, 0, 0, breit, y); if (K) { bx.setTransform(1, 0, 0, 1, 0, 0); bx.globalAlpha = .05; bx.globalCompositeOperation = "overlay"; bx.fillStyle = K; bx.fillRect(0, 0, bo.width, bo.height); bx.globalAlpha = 1; bx.globalCompositeOperation = "source-over"; }
-  if (y >= hoch) vo.remove(); else if (boVon !== la || !vo.isConnected) { masse(vo, la.width, la.height - y * dpr); vo.style.cssText = `top:${y}px;height:${hoch - y}px`; const x = vo.getContext("2d"); x.globalCompositeOperation = "copy"; x.drawImage(la, 0, -y * dpr); la.after(vo); } boVon = la; el.classList.add("flach");
+  if (y >= hoch) vo.remove(); else if (boVon !== la || !vo.isConnected) { masse(vo, la.width, la.height - y * dpr); vo.style.cssText = `top:${y}px;height:${hoch - y}px`; const x = vo.getContext("2d"); x.globalCompositeOperation = "copy"; x.drawImage(la, 0, -y * dpr); la.after(vo); } boVon = la; el.classList.add("flach"); glasBild(frischesLand);
 }
 /* Schafft der Rechner es trotzdem nicht: erst ohne Milchglas (wie auf dem Tablet), dann gleichmäßig 30 statt ungleichmäßig 40 Bilder in der Sekunde. Gezählt wird erst, wenn alles steht, und nur, wenn es zweimal nacheinander zu langsam ist */
 let stufe = 0; const tempo = { n: 0, s: 0, zu: 0, t: 0 };
 function messen(t) {
   const d = t - tempo.t; tempo.t = t; if (stufe > 1 || !el.classList.contains("fertig") || d > 250 || d <= 0) return; tempo.s += d; if (++tempo.n < 90) return;
-  tempo.zu = tempo.s / tempo.n > 24 ? tempo.zu + 1 : 0; tempo.n = tempo.s = 0; if (tempo.zu > 1) { tempo.zu = 0; stufe++; document.body.classList.add("sz-sparsam"); }
+  tempo.zu = tempo.s / tempo.n > 24 ? tempo.zu + 1 : 0; tempo.n = tempo.s = 0; if (tempo.zu > 1) { tempo.zu = 0; stufe = eis ? 2 : stufe + 1; document.body.classList.add("sz-sparsam"); }
 }
 
 /* ---------- Bild für Bild ---------- */
@@ -406,8 +431,14 @@ function landschaft(c, dt, t, B) {
   if (B) for (const [x, y, r, p] of st.funkel || []) { const a = Math.max(0, Math.sin(t / 900 + p)) ** 3 * .8 * st.nacht; if (a > .05) { c.globalAlpha = a; c.fillStyle = "#fff"; c.beginPath(); c.arc(x, y, r * 1.35, 0, 7); c.fill(); } } c.globalAlpha = 1;
   if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); if (st.fluss) SzFluss.bild(t, B); if (st.schilf) SzSchilf.bild(c, t, st, B); if (st.alpen) SzAlpen.bild(c, t, st, B); if (st.tal && !st.wiese) window.SzTal?.bild(t, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); if (st.schilf) SzSchilf.zeichne(); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
 }
+/* Wie oft? 60-mal je Sekunde nur, wenn man es sieht: Ein Vogel fliegt, ein Tier läuft, Schnee rutscht, der Zeiger wischt hinein, ein Fest oder schnelles Wasser läuft. Sonst reichen 30, das halbiert alles, auch das Mischen im Browser */
+let flottBis = 0; const lageAlt = new WeakMap();
+function flott(t) {
+  for (const L of [window.SzVoegel?.sicht(), window.SzTiere?.sicht()]) for (const s of L || []) { const x = s.z?.x ?? (s.x0 + s.x1) / 2, y = s.z?.y ?? (s.y0 + s.y1) / 2, a = lageAlt.get(s.m); if (!a) { lageAlt.set(s.m, { x, y, t }); continue; } const d = t - a.t; if (d > 0 && d < 200 && Math.hypot(x - a.x, y - a.y) > .07 * d) flottBis = t + 600; a.x = x; a.y = y; a.t = t; }
+  if (st.feste.length || zeiger && t - zeiger.t < 600 || window.SzTal?.schnell() || window.SzFluss?.schnell() || teilchen.some(p => p.frei) || kappen.some(k => t - k.wach < 1500)) flottBis = t + 200;
+}
 function bild(t) {
-  t -= versatz; lauf = 0; if (!st || document.hidden) return; messen(t); if (t - vorher < (stufe > 1 ? 30 : 13)) return start(true); bilder++; if (boAb && bewegt() && !dran && performance.now() - boAb > (stufe ? 5000 : 1200) && el.classList.contains("flach")) flachLegen(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
+  t -= versatz; lauf = 0; if (!st || document.hidden) return; messen(t); if (t - vorher < (stufe > 1 || t > flottBis ? 26 : 13)) return start(true); bilder++; if (boAb && bewegt() && !dran && performance.now() - boAb > (stufe ? 5000 : 1200) && el.classList.contains("flach")) flachLegen(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
   c.clearRect(0, 0, breit, sicht); const soll = wieViele(), wi = winde(t), faelle = teilchen.filter(p => !p.frei).length;
   if (faelle < soll) for (let i = faelle; i < soll; i++) teilchen.push(neu(!frisch)); if (soll) frisch = false;
   const B = bewegt();
@@ -432,7 +463,7 @@ function bild(t) {
     else { c.globalAlpha = st.dunkelheit > .5 ? .6 : .94; c.save(); c.translate(p.x, p.y); c.rotate(p.r); c.scale(p.s, p.s * (.3 + .7 * Math.abs(Math.cos(p.p * .9)))); form(c, p); c.restore(); }
     c.globalAlpha = 1; return true;
   });
-  for (let i = 0, n = 0; i < kappen.length; i++) { const k = kappen[(i + reih) % kappen.length]; if (k.alt && (k.neu || n++ < 1)) { maleKappe(k); k.neu = false; } } reih++; if (B || kappen.some(k => k.alt)) start();
+  for (let i = 0, n = 0; i < kappen.length; i++) { const k = kappen[(i + reih) % kappen.length]; if (k.alt && (k.neu || n++ < 1)) { maleKappe(k); k.neu = false; } } reih++; flott(t); if (B || kappen.some(k => k.alt)) start();
 }
 let gl; function glitzer(c, t) {
   const { g, h, wl } = st, D = hoch - wl, kraft = g.sonne ? klemm(.25 * h.tag + h.tief) * weich(-5, 1, h.H) : .55 * hell(st.d) * h.nacht; if (kraft < .04) return; gl ||= Array.from({ length: 90 }, () => [Math.random(), Math.random(), Math.random() * 6]); const f = g.sonne ? css(mix(h.schein, [255, 255, 255], .45)) : "#dfe8ff";
@@ -443,16 +474,16 @@ let pause = false, ab = 0, versatz = 0; const ruht = an => { if (an === pause) r
 /* Solange beim Laden noch das Schemen steht (sz-wartet), läuft keine Bewegung: Jedes Bild wäre unsichtbar und nähme dem Zeichnen der Landschaft am Handy die meiste Zeit.
    Einzelne Bilder für die Tiere bestellt oeffne() */
 const verdeckt = () => document.body.classList.contains("sz-wartet");
-const start = einzeln => { if (!lauf && !document.hidden && !pause && (einzeln === true || !verdeckt())) lauf = requestAnimationFrame(bild); };
+const start = einzeln => { if (!lauf && !st?.bunt && !document.hidden && !pause && (einzeln === true || !verdeckt())) lauf = requestAnimationFrame(bild); };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) zeichne(); });
 
 /* ---------- Überfahren, Antippen ---------- */
-const setze = e => { if (!kappen.length || !bewegt()) return; if (zeiger) { zeiger.x = e.clientX; zeiger.y = e.clientY; } else zeiger = { x: e.clientX, y: e.clientY, ax: e.clientX, ay: e.clientY, finger: e.pointerType !== "mouse" }; };
+const setze = e => { if (!kappen.length || !bewegt()) return; if (zeiger) { zeiger.x = e.clientX; zeiger.y = e.clientY; } else zeiger = { x: e.clientX, y: e.clientY, ax: e.clientX, ay: e.clientY, finger: e.pointerType !== "mouse" }; zeiger.t = performance.now() - versatz; flottBis = zeiger.t + 600; };
 document.addEventListener("pointermove", setze, { passive: true });
 for (const n of ["pointerup", "pointercancel"]) document.addEventListener(n, e => { if (e.pointerType !== "mouse") zeiger = null; });
 document.documentElement.addEventListener("pointerleave", () => { zeiger = null; });
 document.addEventListener("pointerdown", e => {
-  if (!st) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
+  if (!st || st.bunt) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
   if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY + (st.held ? scrollY : 0);
   if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); flachLegen(); return; }
   if (window.SzFeste?.klick(x, y, st)) return; window.SzPflanzen?.klick(x, y);
@@ -461,13 +492,13 @@ let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() 
 /* Alles neu zu malen kostet einen Ruck. Steht die Sonne hoch oder tief unter dem Horizont, ändert sich das Licht kaum, dann reicht es alle fünf Minuten */
 let minute = 0; setInterval(() => { if (!document.hidden && !uhr && (!st?.h || Math.abs(st.h.H) < 12 || ++minute % 5 === 0)) zeichne(); }, 60000);
 /* Seite hat neue Teile (Widgets, „Weiterarbeiten“): Schnee, Zeichen und Schriftfarbe nachziehen */
-function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); ebene(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
+function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); if (st.bunt) { ton(); rand(); window.SzFeste?.zeichne(st); return; } ebene(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
 const leeren = () => { sichern(); teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
 function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true;
   /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
-  if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) el.classList.remove("da", "flach");
+  if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) { el.classList.remove("da", "flach"); eisWeg(); }
   zeichne(); }
-function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); SzGrund.randWeg(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); window.SzSchilf?.weg(); window.SzTal?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
+function aus() { if (!aktiv) return; aktiv = false; eisWeg(); st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); SzGrund.randWeg(); window.SzBunt?.ruhe(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); window.SzSchilf?.weg(); window.SzTal?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
 const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
 SzGrund.geladen();

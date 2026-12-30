@@ -1,6 +1,6 @@
 /* Tempo der Startseite (js/szene.js, flachLegen und messen): Am Computer liegt alles Stehende in einer Leinwand und sieht genauso aus wie die einzelnen Ebenen, am Handy bleibt es bei Ebenen, Wechsel von Größe, Ort und Seite stimmen.
-   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_flach_test.js · nur ein Teil: NUR=see oder NUR=wechsel */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_flach_test.js · nur ein Teil: NUR=see, NUR=wechsel oder NUR=glas */
+const { chromium } = require("./lebendig.js"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const S = "2027-07-12T12:00:00+02:00", W = "2027-01-15T12:00:00+01:00", N = "2027-07-12T23:30:00+02:00", A = "2027-10-10T18:10:00+02:00", FLACH = "#szHimmel.flach";
 (async () => {
   const b = await chromium.launch({ args: ["--enable-unsafe-swiftshader"] }), auf = async (ort, zeit, [width, height, q = 1] = [1440, 900], warte = FLACH) => {
@@ -19,6 +19,16 @@ const S = "2027-07-12T12:00:00+02:00", W = "2027-01-15T12:00:00+01:00", N = "202
     for (const o of ["wiese", "kueste", "see"]) { await p.evaluate(o => { Szene.E.ort = o; Szene.zeichne(); }, o); await p.waitForTimeout(5000); await p.waitForSelector(FLACH, { state: "attached" }); r = await vergleich(p); ok(`Wechsel nach ${o}: gleiches Bild`, r.viele < 2e-4, r); await p.evaluate(() => Szene.ruht(false)); }
     await p.evaluate(() => location.hash = "#/mathe"); await p.waitForFunction(() => !document.body.classList.contains("startseite"), null, { timeout: 15000 }); await p.waitForTimeout(1500); await p.evaluate(() => location.hash = "#/"); await p.waitForSelector(FLACH, { state: "attached", timeout: 30000 }); r = await vergleich(p); ok("weg und zurück: gleiches Bild", r.viele < 2e-4, r); await p.context().close();
     p = await auf("see", S, [390, 844], "#szHimmel.fertig"); await p.waitForTimeout(1500); ok("am Handy bleibt es bei Ebenen", await p.evaluate(() => !document.querySelector("#szHimmel").classList.contains("flach") && getComputedStyle(document.querySelector("#szHimmel .sz-la")).visibility === "visible")); await p.context().close();
+  }
+  /* Milchglas als Bild (glasBild): sieht aus wie das echte Glas, gerechnet wird keine Unschärfe mehr. Tiere und Schnee sind dabei aus dem Bild */
+  if (!process.env.NUR || process.env.NUR === "glas") for (const [o, z] of [["see", W], ["fluss", S], ["wald", N]]) {
+    const p = await auf(o, z); await p.waitForSelector("body.sz-eis", { timeout: 20000 }).catch(() => { }); const n = `${o} ${z.slice(0, 16)}: Milchglas als Bild`; if (!await p.evaluate(() => document.body.classList.contains("sz-eis"))) { ok(n, false, "sz-eis fehlt"); continue; }
+    ok(n + ", keine Unschärfe im Browser", await p.evaluate(() => [".st-such", ".st-akt"].every(k => getComputedStyle(document.querySelector(k)).backdropFilter === "none")));
+    ok(n + ", Ladebalken ruht", await p.evaluate(() => getComputedStyle(document.querySelector("#ladeLinie i")).animationPlayState === "paused"));
+    await p.addStyleTag({ content: "#szHimmel .sz-le,#szVorn,.sz-kappe{visibility:hidden!important}:is(.st-such,.st-akt)>*{opacity:0!important}" }); await p.evaluate(() => { Szene.ruht(true); document.body.classList.remove("sz-sparsam"); }); await p.waitForTimeout(500);
+    const bild = async k => (await p.locator(k).screenshot()).toString("base64"), X = [await bild(".st-such"), await bild(".st-akt")]; await p.evaluate(() => document.body.classList.remove("sz-eis")); await p.waitForTimeout(500); const Y = [await bild(".st-such"), await bild(".st-akt")];
+    const r = await p.evaluate(async L => { const d = await Promise.all(L.map(async s => { const i = new Image(); i.src = "data:image/png;base64," + s; await i.decode(); const c = document.createElement("canvas"); c.width = i.width; c.height = i.height; const x = c.getContext("2d"); x.drawImage(i, 0, 0); return x.getImageData(0, 0, c.width, c.height).data; })); return [0, 1].map(k => { let s = 0; for (let i = 0; i < d[k].length; i++) s += Math.abs(d[k][i] - d[k + 2][i]); return +(s / d[k].length).toFixed(2); }); }, [...X, ...Y]);
+    ok(n + ", sieht aus wie echtes Glas", r.every(v => v < 3), r); await p.context().close();
   }
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();

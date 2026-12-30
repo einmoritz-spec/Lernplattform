@@ -26,7 +26,7 @@ window.StartVorab = (() => {
   /* Einstellungen der Landschaft wie in szene-start.js, null = keine Landschaft */
   function landschaft() {
     const bg = lies("gsp.hg")?.[modus()]?.bg || "ohne"; if (bg !== "ohne") return null;
-    const x = lies("gsp.szene") || {}, E = { ort: x.ort || "" }; for (const k of ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"]) E[k] = x[k] !== false;
+    const x = lies("gsp.szene") || {}, E = { ort: x.ort || "", stil: window.SzBunt?.stil(x) }; for (const k of ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"]) E[k] = x[k] !== false;
     return E.zeit || E.jahr ? E : null;
   }
   const feste = E => { const v = lies(LS)?.fest; return E.feste && v?.tag === heute(new Date()) && Array.isArray(v.liste) ? v.liste : []; };
@@ -34,7 +34,7 @@ window.StartVorab = (() => {
 
   function kopf() {
     if (!zurStartseite()) return; an = true; const E = landschaft(); if (!E || !E.zeit) return;
-    const f = SzGrund.licht(new Date(), E.jahr ? SzGrund.JAHR[new Date().getMonth()] : null).farben.map(c => dunkel() ? SzGrund.mix(c, [24, 32, 48], .7) : c);
+    const f = window.SzBunt?.an(E) ? SzBunt.himmel(new Date(), dunkel()) : SzGrund.licht(new Date(), E.jahr ? SzGrund.JAHR[new Date().getMonth()] : null).farben.map(c => dunkel() ? SzGrund.mix(c, [24, 32, 48], .7) : c);
     document.documentElement.style.backgroundImage = `linear-gradient(${SzGrund.css(f[0])},${SzGrund.css(f[1])} 48vh,${SzGrund.css(f[2])} 88vh)`;
   }
   function anfang() {
@@ -42,7 +42,7 @@ window.StartVorab = (() => {
     try {
       if (E) { st = SzGrund.stell(new Date(), E, feste(E)); SzGrund.flaechen(st, Math.min(2, devicePixelRatio || 1));
         /* am Handy endet der Himmel vor dem ersten Bild schon dort, wo später die ruhige Fläche beginnt */
-        if (st.held && E.zeit) { const f = st.h.farben.map(c => SzGrund.css(c)), g = SzGrund.css(st.grund); document.documentElement.style.backgroundImage = `linear-gradient(${f[0]},${f[1]} ${Math.round(st.held * .5)}px,${f[2]} ${Math.round(st.held * .8)}px,${g} ${st.held}px)`; } }
+        if (st.held && E.zeit) { const f = (st.bunt?.farben || st.h.farben).map(c => SzGrund.css(c)), g = SzGrund.css(st.grund); document.documentElement.style.backgroundImage = `linear-gradient(${f[0]},${f[1]} ${Math.round(st.held * .5)}px,${f[2]} ${Math.round(st.held * .8)}px,${g} ${st.held}px)`; } }
       else if (h) { const e = document.createElement("div"); e.id = "hgEbene"; e.className = h.foto ? "foto" : ""; e.setAttribute("aria-hidden", "true"); e.style.background = h.hinter; e.style.setProperty("--hg-korn", h.korn); b.prepend(e);
         b.classList.add(...h.klassen.filter(k => /^hg(-[a-z]+)*$/.test(k))); b.style.setProperty("--hg-blur", h.blur); b.style.setProperty("--hg-dunkler", h.dunkler); const m = $('meta[name="theme-color"]'); if (m && h.rand) m.content = h.rand; }
     } catch (e) { console.error(e); }
@@ -58,9 +58,12 @@ window.StartVorab = (() => {
     kal: ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'), blatt: ic("M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6"), tafel: ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>') };
   /* Fläche der Kacheln (--k, css/start.css). Die Symbole (bilder/symbol-…-frei.svg) haben selbst keine: so steht die Kachel schon, bevor das Bild da ist, und kann aus Glas sein */
   const KACHEL = { mathe: ["#e0e9fa", "#273650"], deutsch: ["#fbe5e2", "#4b302f"], sachunterricht: ["#deefe6", "#253d35"], schulgarten: ["#ebeedd", "#363d29"], werken: ["#f4e8df", "#41342c"], musik: ["#f7ecd9", "#463a23"], kunst: ["#f7e1ec", "#462c3d"], englisch: ["#dbedf3", "#213b46"], gestalten: ["#ede7f7", "#39324b"], arbeitsblatt: ["#e4e6e8", "#2c3138"] };
-  const adresse = (id, d) => `bilder/symbol-${id}-frei${d ? "-dunkel" : ""}.svg`, LEER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+  const bunt = () => !!window.SzBunt?.an(landschaft()), adresse = (id, d, b) => b && KACHEL[id] ? `${BILDORT}bilder/buntstift/symbol-${id}.webp` : `bilder/symbol-${id}-frei${d ? "-dunkel" : ""}.svg`, LEER = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
   /* helles und dunkles Symbol; css/start.css blendet je nach Modus eines aus */
-  const symbol = (id, vorab) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d)}"` : `src="${adresse(id, d)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="--k:${KACHEL[id][d]}"` : ""}>`).join("");
+  const symbol = (id, vorab, b = bunt()) => [0, 1].map(d => `<img class="sym-${d ? "d" : "h"}" data-fach="${id}" ${vorab ? `src="${LEER}" data-sym="${adresse(id, d, b)}"` : `src="${adresse(id, d, b)}"`} alt=""${d && !vorab ? ' loading="lazy"' : ""}${KACHEL[id] ? ` style="--k:${KACHEL[id][d]}"` : ""}>`).join("");
+  /* Stil gewechselt: Symbole austauschen. Lässt sich ein gemaltes nicht laden, kommt das gewöhnliche */
+  const symbole = () => { const b = bunt(); for (const i of $$(":is(.st-app,.st-dock) img[data-fach]")) { const a = adresse(i.dataset.fach, i.classList.contains("sym-d"), b); if (i.getAttribute("src") !== a) i.src = a; } };
+  document.addEventListener("error", e => { const i = e.target; if (i.matches?.("img[data-fach]") && /buntstift/.test(i.src)) i.src = adresse(i.dataset.fach, i.classList.contains("sym-d")); }, true);
   const WT = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"], MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   /* Schnellzugriffe: volles Wort am Computer, kurzes in der schwebenden Pille am Handy (css/start.css) */
   const kurz = (lang, k) => `<span><i class="lang">${lang}</i><i class="kurz">${k}</i></span>`;
@@ -136,6 +139,6 @@ window.StartVorab = (() => {
   kopf();
   /* danach: erfüllt, wenn die Startseite aufgeblendet ist oder es woandershin geht. Bis dahin lädt nichts, was sie nicht braucht.
      mit("voegel"): Zeigt die Startseite, die gerade lädt, eine Landschaft mit Vögeln? Dann holt szene-voegel.js sein Verzeichnis sofort */
-  const mit = was => an && !!landschaft()?.[was];
-  return { danach, mit, bereit, auf, anfang, seite, fertig, weg, html, symbol, hoehe, merken, laeuft: () => an };
+  const mit = was => an && !bunt() && !!landschaft()?.[was];
+  return { danach, mit, bereit, auf, anfang, seite, fertig, weg, html, symbol, symbole, hoehe, merken, laeuft: () => an };
 })();

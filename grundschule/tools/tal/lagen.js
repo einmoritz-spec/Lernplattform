@@ -1,4 +1,4 @@
-const { chromium } = require("playwright");const fs=require("fs");
+const { chromium } = require("../test/lebendig.js");const fs=require("fs");
 (async()=>{const b=await chromium.launch(), aus={};
 const G={breit:[1440,900,{}],tablet:[820,1180,{}],hoch:[390,844,{}],flach:[390,844,{}]};
 for(const ort of ["see","wiese"])for(const f in G){const c=await b.newContext({viewport:{width:G[f][0],height:G[f][1]},serviceWorkers:"block",timezoneId:"Europe/Berlin",locale:"de-DE"}),p=await c.newPage();p.on("pageerror",e=>console.log(e.message));

@@ -1,0 +1,10 @@
+"""Trägt die gemalten Bilder ein: Farben nach js/szene-bunt.js, Bilder und Plätze der Tiere (tiere.json) nach bilder/buntstift. python3 eintragen.py <ziel von malen.py>"""
+import sys, os, re, json, glob, shutil
+hier = os.path.dirname(os.path.abspath(__file__)); quelle, ziel = sys.argv[1], os.path.join(hier, '../../bilder/buntstift'); F, T = {}, {}
+for f in sorted(glob.glob(quelle + '/_teile/*.json')):
+    n = os.path.basename(f)[:-5]; d = json.load(open(f)); T[n] = d['tiere']
+    if n.endswith('-pc'): F[n[:-3]] = ''.join(c[1:] for c in d['farben'])
+for f in glob.glob(quelle + '/*.webp'): shutil.copy(f, ziel)
+json.dump(T, open(ziel + '/tiere.json', 'w'), separators=(',', ':'))
+js = os.path.join(hier, '../../js/szene-bunt.js'); s = open(js).read()
+s = re.sub(r'const FARBEN = \{.*?\};', lambda m: 'const FARBEN = {' + ', '.join(f'"{k}": "{v}"' for k, v in F.items()) + '};', s, count=1, flags=re.S); open(js, 'w').write(s); print(len(F), 'Farbreihen,', len(T), 'Bilder,', sum(map(len, T.values())), 'Tiere')

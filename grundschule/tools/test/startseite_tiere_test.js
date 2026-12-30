@@ -1,5 +1,5 @@
 /* Säugetiere in See, Wiese und Küste: Auftritte übers Jahr, Höchstzahl mit den Vögeln, Antippen. Aufruf: node startseite_tiere_test.js [http://localhost:8765] */
-const { chromium } = require("playwright"), URL0 = (process.argv[2] || "http://localhost:8765") + "/grundschule/index.html"; let fehler = 0; const ok = (g, t, x) => { if (!g) fehler++; console.log((g ? "ok     " : "FEHLER ") + t, g ? "" : JSON.stringify(x ?? "")); };
+const { chromium } = require("./lebendig.js"), URL0 = (process.argv[2] || "http://localhost:8765") + "/grundschule/index.html"; let fehler = 0; const ok = (g, t, x) => { if (!g) fehler++; console.log((g ? "ok     " : "FEHLER ") + t, g ? "" : JSON.stringify(x ?? "")); };
 (async () => {
   const b = await chromium.launch(), auf = async (ort, zeit, typ = "d", szene = {}) => {
     const h = typ === "h", c = await b.newContext({ viewport: h ? { width: 390, height: 844 } : { width: 1440, height: 900 }, isMobile: h, hasTouch: h, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE" }), p = await c.newPage(); p.fehler = []; p.on("pageerror", e => p.fehler.push(e.message));
