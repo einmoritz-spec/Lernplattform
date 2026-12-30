@@ -347,7 +347,7 @@ function klettert(r, m, p, dauer, ab) {
 function gehe(m, r, zx, zy, grossSchritt, um = 0) {
   const u = um < 3 && st.wald && st.umTeich(m.x, m.y, zx, zy); if (u) { gehe(m, r, ...u, grossSchritt, um + 1); return gehe(m, r, zx, zy, grossSchritt, um + 1); }
   const x0 = m.x, y0 = m.y, W = zx - x0; if (Math.abs(W) < 4) return; wende(m, W > 0, amBoden(m, m.wat)); const re = m.re, s0 = m.s, s1 = tiefe(zy) * m.g;
-  if (grossSchritt) { const [a, b] = hat(m, "x4") ? ["x3", "x4"] : ["x0", "x1"], B = m.b, R = [...gang(B, "s0", a, re), ...gang(B, a, "s0", re).slice(1), ...gang(B, "s0", b, re).slice(1), ...gang(B, b, "s0", re).slice(1)], kl = ART[m.id].cm < 50, T0 = kl ? (.2 + ART[m.id].cm * .009) * (m.eilig || 1.35) : 1.33, weit = kl ? laenge(m.id) * .6 : 20, n = Math.max(1, Math.round(Math.abs(W) / (weit * m.s))), d = n * T0; stueck(m, d, u => ({ x: x0 + W * u / d, y: misch(y0, zy, u / d), ...schau(R, u >= d ? 1 : u / T0 % 1), s: misch(s0, s1, u / d), boden: true })); }
+  if (grossSchritt) { const [a, b] = hat(m, "x4") ? ["x3", "x4"] : ["x0", "x1"], B = m.b, R = [...gang(B, "s0", a, re), ...gang(B, a, "s0", re).slice(1), ...gang(B, "s0", b, re).slice(1), ...gang(B, b, "s0", re).slice(1)], kl = ART[m.id].cm < 50, T0 = kl ? (.2 + ART[m.id].cm * .009) * (m.eilig || 1.35) : 1.33, weit = kl ? laenge(m.id) * .6 : 20, n = Math.max(1, Math.round(Math.abs(W) / (weit * m.s))), d = n * T0; const e = m.familie ? Math.min(.4, .5 / d) : 0, zug = q => { const f = 1 / (1 - e); return !e ? q : q < e ? f * q * q / (2 * e) : q > 1 - e ? 1 - f * (1 - q) ** 2 / (2 * e) : f * (q - e / 2); }; stueck(m, d, u => { const q = zug(klemm(u / d)); return { x: x0 + W * q, y: misch(y0, zy, q), ...schau(R, u >= d ? 1 : q * n % 1), s: misch(s0, s1, q), boden: true }; }); }
   else { const watschelt = ART[m.id].cm > 30, Z = watschelt ? .44 : .3, n = Math.max(1, Math.round(Math.abs(W) / ((watschelt ? laenge(m.id) * .2 : 13) * m.s))), d = n * Z; stueck(m, d, u => { const i = Math.min(n - 1, Math.floor(u / Z)), q = klemm((u / Z - i) / (watschelt ? 1 : .6)), w = (i + (watschelt ? misch(q, weich(0, 1, q), .5) : weich(0, 1, q))) / n; return { x: x0 + W * w, y: misch(y0, zy, w) - Math.sin(q * Math.PI) * (watschelt ? 1.2 : 5) * m.s, rot: watschelt ? Math.sin(q * Math.PI) * (i % 2 ? 1 : -1) * .035 : 0, fr: "s0", re, s: misch(s0, s1, w), boden: true }; }); }
   m.x = zx; m.y = zy; m.s = s1;
 }
@@ -470,15 +470,15 @@ const vorbei = (r, ms, k, n) => { const b = Math.floor(n / k.block), g = wurf(k.
 const NACHT = /waldkauz|waldohreule|uhu|raufusskauz/, nachts = (r, ms) => { const l = ["waldkauz", "waldohreule", "uhu", "raufusskauz", "nachtigall"].map(i => [i, gern(i, ms, "a")]); let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [i, g] of l) if (g && (s -= g) <= 0) return i; return null; };
 const singvogel = (a, n) => (r, ms, k) => { const o = ast && r() < a && phase(ms) % 4 ? "a" : "t", i = waehle(r, ms, o, n); return i && !NACHT.test(i) && sitzbesuch(r, i, o, ms, k.d, k); };
 const WERK = { wurf, laenge, phase, flug, falte, amPlatz, stueck, posen, klettert, da: id => !!IDX?.[id], vogel: neuerVogel, ART, blatt, kleid, tiefe, gang, schau, wende, gehe, stehe };
-/* Watvögel mit Küken (js/szene-kueken.js) haben im Fenster Vorrang */
+/* Am Strand haben Watvögel mit Küken (js/szene-kueken.js) im Fenster Vorrang */
 const familie = (ms, k) => { const K = window.SzKueken, id = K?.wer(WERK, st, ms); if (!id) return null; const r = wurf("familie", k.n, ms); return ausweichen(ms, k.d, () => K.besuch(WERK, st, r, id, ms, k.d)); };
 const KANAL = [
   { n: "h", rang: -1, d: BLEIBT, v: 150, p: [1, 1, 1, 1, 0], bau: (r, ms, k) => st.wald && window.SzHoehle?.besuch(WERK, st, r, ms, k.d) },   // Spechthöhle, js/szene-hoehle.js
   { n: "w1", rang: 1, nah: [.17, .33], d: BLEIBT, p: [1, 1, 1, 1, .9], bau: amSee, zone: [.17, .4] },
   { n: "w2", rang: 7, nah: [.07, .14], d: BLEIBT, v: 420, p: [.5, .72, .62, .6, .15], bau: amSee, zone: [.42, .7], klein: true, handy: .3 },
   { n: "p", rang: 4, handy: .7, d: BLEIBT, v: 800, p: [.4, .6, .55, .55, 0], bau: (r, ms, k) => !st.trocken && (i => i && sitzbesuch(r, i, "p", ms, k.d, k))(waehle(r, ms, "p", 3)) },
-  { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.trocken && !st.meer && (familie(ms, k) || (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1))) },
-  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => (st.meer || st.trocken) && familie(ms, k) || (st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7))) },
+  { n: "u", rang: 6, handy: .7, d: BLEIBT, v: 1000, p: [.5, .5, .4, .5, 0], bau: (r, ms, k) => !st.trocken && !st.meer && (i => i && uferbesuch(r, i, ms, k.d))(waehle(r, ms, "u", 1)) },
+  { n: "b", rang: 0, d: BLEIBT, p: [.8, 1, .95, .95, 0], bau: (r, ms, k) => st.meer && familie(ms, k) || (st.meer ? (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k)))(waehle(r, ms, "s", 6)) : st.trocken && (i => i && wiesenbesuch(r, i, ms, k.d))(waehle(r, ms, "b", 7))) },
   { n: "v", rang: 6, handy: .5, d: BLEIBT, v: 650, p: [.5, .55, .5, .5, 0], bau: (r, ms, k) => st.meer && (i => i && ausweichen(ms, k.d, () => strandbesuch(r, i, ms, k.d, k, true)))(waehle(r, ms, "v", 4)) },
   { n: "z", rang: 5, handy: .7, d: BLEIBT, v: 500, p: [.6, .8, .7, .8, .5], bau: (r, ms, k) => (st.trocken || st.meer) && (i => i && sitzbesuch(r, i, "z", ms, k.d, k))(waehle(r, ms, "z", 6)) },
   { n: "s1", rang: 3, handy: .85, d: BLEIBT, v: 300, p: [.6, .85, .72, .72, 0], bau: singvogel(.5, 5) },
@@ -630,7 +630,7 @@ function bild(c, dt, t, s, B) {
   for (const [m, z, fern] of l) if (fern && z) maleVogel(c, m, z); deko();   // hoch oben hinter dem Ast
   for (const [m, z, fern] of l) if (z?.luft && !fern) maleVogel(c, m, z);
   const unten = l.filter(([, z]) => z && !z.luft && !z.sitzt).sort((a, b) => a[1].y - b[1].y);
-  for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { maleVogel(c, m, z); if ((z.nass || z.wat || z.boden) && !m.vorne) verdecken(c, sicht.at(-1)); }
+  for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { maleVogel(c, m, z); if (z.nass || z.wat || z.boden) verdecken(c, sicht.at(-1)); }
   for (const [m, z] of l) if (z?.sitzt) maleVogel(c, m, z);
   if (blaetter.size > 26) for (const [n, b] of blaetter) if (T - b.zuletzt > 600000) blaetter.delete(n);
 }

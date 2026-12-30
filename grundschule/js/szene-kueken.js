@@ -5,54 +5,43 @@
    Aufbau: Wann und wo · Gelände · Bewegungen · Szenen · Besuch */
 window.SzKueken = (() => {
 "use strict";
-/* von, bis: Tag [Monat, Tag], an dem Altvögel mit kleinen Küken unterwegs sind. n Küken, eltern wie viele führen, fuettert: die Eltern bringen Nahrung (die übrigen Küken picken selbst).
-   Kiebitz, Brachvogel, Bekassine, Flussregenpfeifer nach dem Artenschutz-Portal NRW, Sandregenpfeifer nach NABU, die übrigen geschätzt aus Legezeit und Brutdauer */
+/* von, bis: Tag [Monat, Tag], an dem Altvögel mit kleinen Küken unterwegs sind. n Küken, eltern wie viele führen, fuettert: die Eltern bringen Nahrung (die übrigen Küken picken selbst), los Gewicht im Los.
+   Familien gibt es nur am Strand (Wunsch von Moritz). Sandregenpfeifer nach NABU, die übrigen geschätzt aus Legezeit und Brutdauer */
 const FAMILIE = {
-  kiebitz: { von: [4, 25], bis: [6, 25], n: [3, 4], eltern: 2 }, brachvogel: { von: [5, 1], bis: [6, 25], n: [3, 4], eltern: 2 }, bekassine: { von: [5, 10], bis: [6, 30], n: [2, 4], eltern: 1 },
-  flussregenpfeifer: { von: [5, 15], bis: [7, 15], n: [3, 4], eltern: 2 }, austernfischer: { von: [5, 22], bis: [7, 20], n: [2, 3], eltern: 2, fuettert: true }, rotschenkel: { von: [5, 15], bis: [7, 5], n: [3, 4], eltern: 1 },
-  saebelschnaebler: { von: [5, 20], bis: [7, 15], n: [3, 4], eltern: 2 }, sandregenpfeifer: { von: [5, 10], bis: [7, 31], n: [3, 4], eltern: 2 }, seeregenpfeifer: { von: [5, 15], bis: [7, 31], n: [2, 3], eltern: 1 },
-  waldschnepfe: { von: [4, 25], bis: [6, 30], n: [3, 4], eltern: 1 }, flussuferlaeufer: { von: [5, 25], bis: [7, 15], n: [3, 4], eltern: 1 }
-};
-/* Wer wo führt, mit Gewicht im Los */
-const ORT = {
-  wiese: { kiebitz: 3, brachvogel: 1.3, rotschenkel: .8, austernfischer: .9, bekassine: .8 }, kueste: { austernfischer: 2.2, sandregenpfeifer: 2, saebelschnaebler: 1.8, seeregenpfeifer: 1, rotschenkel: .8 },
-  see: { flussregenpfeifer: 2, flussuferlaeufer: 1.6, bekassine: .6 }, wald: { waldschnepfe: 2, flussuferlaeufer: 1 }
+  austernfischer: { von: [5, 22], bis: [7, 20], n: [2, 3], eltern: 2, fuettert: true, los: 2.2 }, rotschenkel: { von: [5, 15], bis: [7, 5], n: [3, 4], eltern: 1, los: .8 }, saebelschnaebler: { von: [5, 20], bis: [7, 15], n: [3, 4], eltern: 2, los: 1.8 },
+  sandregenpfeifer: { von: [5, 10], bis: [7, 31], n: [3, 4], eltern: 2, los: 2 }, seeregenpfeifer: { von: [5, 15], bis: [7, 31], n: [2, 3], eltern: 1, los: 1 }
 };
 const OFT = .42;   // so oft gehört ein Fenster des Kanals in der Kükenzeit einer Familie
 const jahrtag = (m, t) => m * 31 + t, klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, misch = (a, b, t) => a + (b - a) * t, weich = (a, b, x) => { x = klemm((x - a) / (b - a)); return x * x * (3 - 2 * x); }, zw = (r, a, b) => a + (b - a) * r(), PI = Math.PI;
 /* Wie weit die Kükenzeit ist: 0 frisch geschlüpft bis 1 fast flügge, null = gerade keine Küken */
 function alter(id, d) { const F = FAMILIE[id]; if (!F) return null; const t = jahrtag(d.getMonth() + 1, d.getDate()), a = jahrtag(...F.von), b = jahrtag(...F.bis); return t < a || t > b ? null : (t - a) / (b - a); }
-const landschaft = st => st.meer ? "kueste" : st.wald ? "wald" : st.wiese ? "wiese" : !st.trocken && st.ufer ? "see" : "";
 
 /* ---------- Gelände ---------- */
-/* { x0, x1 Raum der Familie, y(x, t) Höhe am Boden, t 0 hinten bis 1 vorn, ein Punkt außerhalb des Bilds, unten: kommt vom unteren Rand } */
+/* { x0, x1 Raum der Familie, y(x, t) Höhe am Boden, t 0 hinten bis 1 vorn }. Am linken Rand liegt Gras, dort kommt die Familie herein */
 function gelaende(st, r) {
-  const B = st.breit, H = st.hoch, S = st.s, h = st.handy;
-  if (st.meer) {
-    const K = st.kueste; if (!K) return null; const v0 = zw(r, 16, 30) * S, strand = (x, t) => Math.min(K.hochwasser(Math.max(x, B * .2)) + v0 + (t - .5) * 34 * S, H - 9 * S), gras = (x, t) => Math.min(H - 7 * S, st.boden(Math.max(0, x)) + (12 + 14 * t) * S);
-    return { x0: B * (h ? .26 : .27), x1: B * (h ? .56 : .5), y: (x, t) => misch(gras(x, t), strand(x, t), weich(.10, .27, x / B)), ein: -1, sand: true };
-  }
-  if (st.wald) { const D = H - st.wl, T = st.teich, l = Math.max(B * (h ? .56 : .47), T ? T.x + T.rx * 1.35 : 0); return { x0: l, x1: Math.max(l + 60, B * (h ? .75 : .69)), y: (x, t) => st.wl + D * misch(h ? .20 : .42, h ? .42 : .72, t), unten: true }; }
-  if (st.wiese) { const f = zw(r, .42, .62); return { x0: B * (h ? .12 : .16), x1: B * (h ? .56 : .58), y: (x, t) => misch(st.wl, st.boden(klemm(x, 0, B)), f + (t - .5) * .3), ein: -1 }; }
-  if (h) return null; const links = r() < .5, u = x => st.ufer(klemm(x, 0, B)); return { x0: links ? B * .012 : B * .885, x1: links ? B * .115 : B * .985, y: (x, t) => Math.min(H - 6 * S, u(x) + (12 + 26 * t) * S), ein: links ? -1 : 1, vorne: true };   // See: vorn auf der Böschung am Rand
+  const B = st.breit, H = st.hoch, S = st.s, h = st.handy, K = st.kueste; if (!st.meer || !K) return null;
+  const v0 = zw(r, 16, 30) * S, strand = (x, t) => Math.min(K.hochwasser(Math.max(x, B * .2)) + v0 + (t - .5) * 34 * S, H - 9 * S), gras = (x, t) => Math.min(H - 7 * S, st.boden(Math.max(0, x)) + (12 + 14 * t) * S);
+  return { x0: B * (h ? .26 : .27), x1: B * (h ? .56 : .5), y: (x, t) => misch(gras(x, t), strand(x, t), weich(.10, .27, x / B)) };
 }
 
 /* ---------- Bewegungen ---------- */
 /* W: Werkzeug aus szene-voegel.js. L Körperlänge des Kükens in Bildpunkten */
 function werkstatt(W, st, G) {
   const L = m => W.laenge(m.id) * m.s, hier = m => { const { x, y, s } = m; return () => ({ x, y, s, boden: true }); };
-  const halte = (m, d, P, tempo, wo = hier(m)) => { const p = W.posen(m, P, tempo), re = m.re; W.stueck(m, d, u => ({ ...wo(u), ...p(u, re) })); };
+  const halte = (m, d, P, tempo, wo = hier(m)) => { if (P[0][1] !== "s0") P.unshift([0, "s0"]), P[1][0] = .02; P.push([d, P.at(-1)[1]]); const p = W.posen(m, P, tempo), re = m.re; W.stueck(m, d, u => ({ ...wo(u), ...p(u, re) })); };
   const dreh = (m, re) => W.wende(m, re, hier(m));
+  /* Flügelchen schlagen: weich auf und ab, am Anfang und Ende liegen sie an */
+  const flattern = (m, u, d, w = 5) => { const b = m.b, re = m.re, H = W.gang(b, "s0", "j3", re), e = Math.min(.13, d * .3), S = W.gang(b, "j3", "j4", re); return u < e ? W.schau(H, u / e) : u > d - e ? W.schau(H, klemm((d - u) / e)) : W.schau(S, .5 - .5 * Math.cos((u - e) / (d - 2 * e) * Math.max(1, Math.round((d - 2 * e) * w)) * 2 * PI)); };
   /* Küken läuft nach (x, t), y geht vor t. bl Körperlängen je Sekunde, flatter: mit schlagenden Flügelchen */
-  function lauf(m, x, t, { bl = 6, flatter = 0, y, weich: we = .16 } = {}) {
+  function lauf(m, x, t, { bl = 6, flatter = 0, y, weich: we = .3 } = {}) {
     const x0 = m.x, y0 = m.y, y1 = y ?? G.y(x, t), W0 = x - x0, weg = Math.hypot(W0, (y1 - y0) * 1.5); if (weg < 2) return; if (Math.abs(W0) > 2) dreh(m, W0 > 0);
-    const b = m.b, re = m.re, s0 = m.s, s1 = W.tiefe(y1) * m.g, l = L(m), d = Math.max(.22, weg / Math.min(bl * l, 175 * Math.max(.8, st.s))) + we * .5, n = Math.max(1, Math.round(weg / (l * 1.15))), R = [...W.gang(b, "s0", "x0", re), ...W.gang(b, "x0", "s0", re).slice(1), ...W.gang(b, "s0", "x1", re).slice(1), ...W.gang(b, "x1", "s0", re).slice(1)], e = Math.min(.4, we / d);
+    const b = m.b, re = m.re, s0 = m.s, s1 = W.tiefe(y1) * m.g, l = L(m), d = Math.max(.32, weg / Math.min(bl * .8 * l, 130 * Math.max(.8, st.s))) + we * .5, n = Math.max(1, Math.round(weg / (l * 1.35))), R = [...W.gang(b, "s0", "x0", re), ...W.gang(b, "x0", "s0", re).slice(1), ...W.gang(b, "s0", "x1", re).slice(1), ...W.gang(b, "x1", "s0", re).slice(1)], e = Math.min(.45, we / d);
     const zug = q => { const f = 1 / (1 - e); return q < e ? f * q * q / (2 * e) : q > 1 - e ? 1 - f * (1 - q) ** 2 / (2 * e) : f * (q - e / 2); };
-    W.stueck(m, d, u => { const q = zug(klemm(u / d)), c = q * n, auf = flatter && u > .12 && u < d - .14, f = auf ? { fr: Math.sin(u * 34) > 0 ? "j3" : "j4", re, vor: null, mi: 1 } : W.schau(R, u >= d ? 1 : c % 1); return { x: x0 + W0 * q, y: misch(y0, y1, q) - Math.abs(Math.sin(c * 2 * PI)) * l * (auf ? .13 : .035), ...f, rot: auf ? -.1 : 0, s: misch(s0, s1, q), boden: true }; });
+    W.stueck(m, d, u => { const q = zug(klemm(u / d)), c = q * n, f = flatter ? flattern(m, u, d) : W.schau(R, u >= d ? 1 : c % 1), a = flatter ? weich(0, .14, Math.min(u, d - u)) : 0; return { x: x0 + W0 * q, y: misch(y0, y1, q) - (.5 - .5 * Math.cos(c * 4 * PI)) * l * misch(.025, .09, a), ...f, rot: -.09 * a, s: misch(s0, s1, q), boden: true }; });
     m.x = x; m.y = y1; m.s = s1;
   }
   /* Hüpfer auf der Stelle mit flatternden Flügelchen */
-  function huepf(m, n = 2, hoch = .5) { const l = L(m), D = .34, { x, y, s, re } = m; W.stueck(m, n * D, u => { const q = u / D % 1; return { x, y: y - (u >= n * D ? 0 : 4 * q * (1 - q)) * l * hoch, fr: u > n * D - .05 || u < .03 ? "s0" : Math.sin(u * 38) > 0 ? "j3" : "j4", re, s, boden: true }; }); }
+  function huepf(m, n = 2, hoch = .5) { const l = L(m), D = .42, { x, y, s } = m; W.stueck(m, n * D, u => { const q = u / D % 1; return { x, y: y - (u >= n * D ? 0 : 4 * q * (1 - q)) * l * hoch, ...flattern(m, u, n * D), s, boden: true }; }); }
   /* Sich schütteln */
   const schuettel = (m, r, P, t) => { P.push([t, "p1", , 2]); t += .45; for (let i = 0; i < 4; i++) P.push([t, i % 2 ? "p3" : "p2", , .7]), t += .1; P.push([t, "p1", , .8]); t += .25; P.push([t, "s0", , 2]); return t + .5; };
   /* Ruhig beschäftigt: picken, gucken, putzen. d Sekunden auf der Stelle */
@@ -76,13 +65,13 @@ const alle = F => [F.A, ...(F.Z ? [F.Z] : []), ...F.K];
 function gleich(F, t = Math.max(...alle(F).map(m => m.t))) { const { X, r } = F; for (const k of F.K) X.stoebere(k, k.r, t, F.A, F.weit); X.wache(F.A, F.A.r, t); if (F.Z) X.wache(F.Z, F.Z.r, t); return t; }
 const platz = (F, m, x) => klemm(x, F.G.x0 - 14, F.G.x1 + 14), misc = (r, l) => l.map(k => [r(), k]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 /* Der Altvogel geht nach (x, t), die Küken in Sprints hinterher, eines trödelt */
-function ziehe(F, x, t, { y, hinaus } = {}) {
-  const { A, Z, K, X, W, G, r } = F, t0 = A.t, x0 = A.x, y0 = A.y, zy = y ?? G.y(x, t), dir = x > x0 ? 1 : -1, La = W.laenge(A.id) * A.s; W.gehe(A, A.r, x, zy, true); if (A.t === t0) return; const D = A.t - t0, troedler = K.length > 2 && !hinaus ? Math.floor(r() * K.length) : -1;
+function ziehe(F, x, t, { hinaus } = {}) {
+  const { A, Z, K, X, W, G, r } = F, t0 = A.t, x0 = A.x, y0 = A.y, zy = G.y(x, t), dir = x > x0 ? 1 : -1, La = W.laenge(A.id) * A.s; W.gehe(A, A.r, x, zy, true); if (A.t === t0) return; const D = A.t - t0, troedler = K.length > 2 && !hinaus ? Math.floor(r() * K.length) : -1;
   K.forEach((k, i) => {
-    const q = k.r, off = -dir * (La * .55 + (i + .4) * X.L(k) * 1.15), bei = f => ({ x: misch(x0, x, f) + off, y: y !== undefined || F.rein ? misch(y0, zy, f) + (k.spur - .5) * 9 * k.s + (F.G.unten ? i * 5 * k.s : 0) : undefined }); X.kram(k, q, zw(q, .2, 1.4) + (i === troedler ? zw(q, 1.8, 3.2) : 0)); let f = 0;
-    while (f < 1) { const nun = klemm((k.t - t0) / D), z = f > .84 || nun > .95 ? 1 : Math.max(nun, f + .08); const p = bei(z), eilig = i === troedler && f === 0; X.lauf(k, p.x, k.spur, { bl: eilig ? 9.5 : zw(q, 5.5, 8), flatter: eilig || q() < .12 ? 1 : 0, y: p.y }); f = z; if (f < 1) { const warte = t0 + D * Math.min(1, f + zw(q, .10, .2)) - k.t; if (warte > .15) X.kram(k, q, Math.min(warte, 3)); } }
+    const q = k.r, off = -dir * (La * .55 + (i + .4) * X.L(k) * 1.15), bei = f => ({ x: misch(x0, x, f) + off }); X.kram(k, q, zw(q, .2, 1.4) + (i === troedler ? zw(q, 1.8, 3.2) : 0)); let f = 0;
+    while (f < 1) { const nun = klemm((k.t - t0) / D), z = f > .84 || nun > .95 ? 1 : Math.max(nun, f + .08); const p = bei(z), eilig = i === troedler && f === 0; X.lauf(k, p.x, k.spur, { bl: eilig ? 9.5 : zw(q, 5.5, 8), flatter: eilig || q() < .12 ? 1 : 0 }); f = z; if (f < 1) { const warte = t0 + D * Math.min(1, f + zw(q, .10, .2)) - k.t; if (warte > .15) X.kram(k, q, Math.min(warte, 3)); } }
   });
-  if (Z) { X.wache(Z, Z.r, t0 + zw(r, 1.5, 3.5)); const zx = hinaus ? x - dir * La * 2.6 : platz(F, Z, x - dir * La * zw(r, 1.7, 2.3)); W.gehe(Z, Z.r, zx, y !== undefined ? zy : G.y(zx, Z.spur), true); }
+  if (Z) { X.wache(Z, Z.r, t0 + zw(r, 1.5, 3.5)); const zx = hinaus ? x - dir * La * 2.6 : platz(F, Z, x - dir * La * zw(r, 1.7, 2.3)); W.gehe(Z, Z.r, zx, G.y(zx, Z.spur), true); }
 }
 const SZENEN = {
   /* Unter den Bauch: Der Altvogel setzt sich, die Küken schlüpfen unter, ab und zu guckt eines heraus. Die ersten zehn Tage brauchen sie das, bei jungen Küken kommt es öfter vor */
@@ -113,7 +102,7 @@ const SZENEN = {
   /* Kabbelei: Zwei stehen sich gegenüber, hüpfen flatternd hoch, dann nimmt eines Reißaus und das andere jagt hinterher */
   kabbeln: { g: F => F.K.length > 1 ? 1.5 : 0, spiel(F, t0) {
     const { A, K, X, G, r } = F, [a, b] = misc(r, K), l = X.L(a), dir = A.x < (G.x0 + G.x1) / 2 ? 1 : -1, m = platz(F, a, A.x + dir * l * zw(r, 3, 4.5)), t = klemm((a.spur + b.spur) / 2 + .05); X.lauf(a, m - l * .62, t, { bl: 6 }); X.lauf(b, m + l * .62, t, { bl: 6 }); X.dreh(a, true); X.dreh(b, false);
-    let e = Math.max(a.t, b.t) + .3; for (const k of [a, b]) X.kram(k, k.r, e - k.t); X.halte(a, .7, [[0, "s0"], [.05, "s3"], [.45, "s0"]]); X.halte(b, .7, [[0, "s0"], [.2, "s3"], [.55, "s0"]]); X.huepf(a, 2, .6); X.halte(b, .17, [[0, "s0"]]); X.huepf(b, 2, .6); X.halte(a, .4, [[0, "s0"], [.05, "s4", , .6], [.3, "s0", , .6]]); X.huepf(a, 1, .7);
+    let e = Math.max(a.t, b.t) + .3; for (const k of [a, b]) X.kram(k, k.r, e - k.t); X.halte(a, .7, [[0, "s0"], [.05, "s3"], [.45, "s0"]]); X.halte(b, .7, [[0, "s0"], [.2, "s3"], [.55, "s0"]]); X.huepf(a, 2, .6); X.halte(b, .21, [[0, "s0"]]); X.huepf(b, 2, .6); X.halte(a, .4, [[0, "s0"], [.05, "s4", , .6], [.3, "s0", , .6]]); X.huepf(a, 1, .7);
     const flucht = platz(F, b, m + dir * l * zw(r, 7, 10)); X.lauf(b, flucht, klemm(t + .15), { bl: 9.5, flatter: 1 }); X.halte(a, .25, [[0, "s0"]]); X.lauf(a, flucht - dir * l * 1.2, t, { bl: 8.6 }); X.kram(b, b.r, .8); X.lauf(b, platz(F, b, A.x), b.spur, { bl: 7 }); X.kram(a, a.r, 1.6); X.lauf(a, platz(F, a, A.x + dir * l * 2), a.spur, { bl: 6.5 });
   } },
   /* Austernfischer: Der Altvogel findet etwas, alle rennen hin und betteln, der Reihe nach bekommt eines einen Bissen */
@@ -133,27 +122,27 @@ const W2 = (F, bild) => !!F.A.b.F[bild];
 /* ---------- Besuch ---------- */
 /* Wer in diesem Fenster Küken führt, oder null */
 function wer(W, st, ms) {
-  const o = ORT[landschaft(st)], d = new Date(ms), p = W.phase(ms); if (!o || p === 4) return null; const r = W.wurf("kueken", ms), l = Object.entries(o).filter(([id]) => W.da(id + "-jung") && W.ART[id] && alter(id, d) !== null).map(([id, g]) => [id, g * (id === "waldschnepfe" ? [2, .4, .15, .6][p] : +W.ART[id].h[p] > 0 ? 1 : 0)]).filter(x => x[1]); if (!l.length || r() > OFT) return null;
+  const d = new Date(ms), p = W.phase(ms); if (!st.meer || p === 4) return null; const r = W.wurf("kueken", ms), l = Object.entries(FAMILIE).filter(([id]) => W.da(id + "-jung") && W.ART[id] && alter(id, d) !== null && +W.ART[id].h[p] > 0).map(([id, f]) => [id, f.los]); if (!l.length || r() > OFT) return null;
   let s = l.reduce((a, x) => a + x[1], 0) * r(); for (const [id, g] of l) if ((s -= g) <= 0) return id; return null;
 }
 function besuch(W, st, r, id, ms, dauer) {
-  const E = FAMILIE[id], d = new Date(ms), a = alter(id, d) ?? .3, G = gelaende(st, r), jb = W.blatt(id + "-jung"); if (!G || !jb) return null; const X = werkstatt(W, st, G), mitte = (G.x0 + G.x1) / 2, eng = st.handy, n = Math.min(eng ? 3 : 4, E.n[0] + Math.floor(r() * (E.n[1] - E.n[0] + 1))), zwei = E.eltern > 1 && !eng && G.ein !== undefined && st.breit > 900 && G.x1 - G.x0 > 260 && r() < .7;
+  const E = FAMILIE[id], d = new Date(ms), a = alter(id, d) ?? .3, G = gelaende(st, r), jb = W.blatt(id + "-jung"); if (!G || !jb) return null; const X = werkstatt(W, st, G), mitte = (G.x0 + G.x1) / 2, eng = st.handy, n = Math.min(eng ? 3 : 4, E.n[0] + Math.floor(r() * (E.n[1] - E.n[0] + 1))), zwei = E.eltern > 1 && !eng && st.breit > 900 && G.x1 - G.x0 > 260 && r() < .7;
   const alt = (f, i) => { const b = W.blatt(W.kleid(id, f, d, i)); return b && { id, f, b, S: [], fx: [], t: 0, ph: r(), g: f === "w" ? .96 : 1, familie: true, eilig: 1.7, spur: i ? .15 : .5, r: W.wurf("kueken", ms, id, "alt", i) }; }, f = W.ART[id].f, A = alt(f ? "w" : "", 0), Z = zwei ? alt(f ? "m" : "", 1) : null; if (!A) return null;
   /* Größe im echten Verhältnis. Bis zum Flüggewerden wachsen sie */
-  const g = jb.L / A.b.L * .85 * (1 + .25 * a), K = Array.from({ length: n }, (_, i) => ({ id, f: "", kueken: true, familie: true, b: jb, S: [], fx: [], t: 0, ph: r(), g: g * zw(r, .95, 1.06), takt: .024, spur: n > 1 ? misch(.3, 1, i / (n - 1)) : .7, r: W.wurf("kueken", ms, id, i) }));
-  const F = { r, A, Z, K, X, W, G, st, alt: a, fuettert: E.fuettert, ende: dauer * .85, weit: 0 }; for (const m of alle(F)) { if (G.sand) m.nur = "s"; m.vorne = G.vorne; }
-  const t0 = zw(r, 0, 12), ziel = () => ({ x: zw(r, G.x0 + 20, G.x1 - 20), t: zw(r, .3, .6) }), z0 = ziel(), re = G.unten ? r() < .5 : G.ein < 0, dir = re ? 1 : -1;
+  const g = jb.L / A.b.L * .85 * (1 + .25 * a), K = Array.from({ length: n }, (_, i) => ({ id, f: "", kueken: true, familie: true, b: jb, S: [], fx: [], t: 0, ph: r(), g: g * zw(r, .95, 1.06), takt: .045, spur: n > 1 ? misch(.3, 1, i / (n - 1)) : .7, r: W.wurf("kueken", ms, id, i) }));
+  const F = { r, A, Z, K, X, W, G, st, alt: a, fuettert: E.fuettert, ende: dauer * .85, weit: 0 }; for (const m of alle(F)) m.nur = "s";
+  const t0 = zw(r, 0, 12), ziel = () => ({ x: zw(r, G.x0 + 20, G.x1 - 20), t: zw(r, .3, .6) }), z0 = ziel();
   /* Aufstellung außerhalb des Bilds, der Altvogel vorn */
-  const La = W.laenge(id), rand = G.unten ? { x: klemm(z0.x - dir * 70, G.x0, G.x1), y: st.hoch + 40 } : { x: G.ein < 0 ? -70 : st.breit + 70 }; const setz = (m, i) => { m.x = rand.x - (G.unten ? dir * i * 7 : dir * (i ? La * .7 + i * 11 : 0)); m.y = G.unten ? rand.y + (i ? 16 + i * 8 : 0) : G.y(m.x, m.spur); m.s = W.tiefe(m.y) * m.g; m.re = re; m.t = t0; }; setz(A, 0); K.forEach((k, i) => setz(k, i + 1)); if (Z) { setz(Z, 0); Z.x -= dir * La * 2.6; Z.t = t0; }
-  F.weit = La * A.s * 1.35; F.rein = G.unten; ziehe(F, z0.x, z0.t); F.rein = false; let zuletzt = "", seit = 0;
+  const La = W.laenge(id), setz = (m, x) => { m.x = x; m.y = G.y(x, m.spur); m.s = W.tiefe(m.y) * m.g; m.re = true; m.t = t0; }; setz(A, -70); K.forEach((k, i) => setz(k, -70 - La * .7 - (i + 1) * 11)); if (Z) setz(Z, -70 - La * 2.6);
+  F.weit = La * A.s * 1.35; ziehe(F, z0.x, z0.t); let zuletzt = "", seit = 0;
   while (true) {
     let t = gleich(F); if (t > F.ende - 25) break; t = gleich(F, t + zw(r, 10, 26)); F.weit = La * A.s * 1.35;
     if (seit > 1 || r() < .42) { seit = 0; const z = ziel(); if (Math.abs(z.x - A.x) < 40) z.x = klemm(A.x + (A.x < mitte ? 1 : -1) * zw(r, 60, 130), G.x0, G.x1); ziehe(F, z.x, z.t); continue; }
     const l = Object.entries(SZENEN).filter(([k]) => k !== zuletzt).map(([k, s]) => [k, s.g(F)]).filter(x => x[1] > 0); let s = l.reduce((a, x) => a + x[1], 0) * r(), k = l[0][0]; for (const [n, g] of l) if ((s -= g) <= 0) { k = n; break; } seit++; zuletzt = k; (F.folge ||= []).push([k, Math.round(t)]); SZENEN[k].spiel(F, t);
   }
   /* und wieder hinaus, wie sie gekommen sind */
-  if (G.unten) { const x = klemm(A.x + (A.x < mitte ? 1 : -1) * 60, G.x0 - 20, G.x1 + 20); ziehe(F, x, .5, { y: st.hoch + 70, hinaus: true }); } else ziehe(F, G.ein < 0 ? -90 - La * 3 : st.breit + 90 + La * 3, .5, { hinaus: true }); if (G.unten) for (const k of K) if (k.y < st.hoch + 30) X.lauf(k, k.x + 12, k.spur, { y: st.hoch + 45 });
+  ziehe(F, -90 - La * 3, .5, { hinaus: true });
   A.folge = F.folge; return alle(F);
 }
-return { FAMILIE, ORT, SZENEN, alter, wer, besuch };
+return { FAMILIE, SZENEN, alter, wer, besuch };
 })();

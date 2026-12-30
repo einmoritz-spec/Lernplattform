@@ -22,7 +22,7 @@ function bilderliste(a) {
   hudert(a, F); for (const l of F) l.art = bildart(a, l); mitFisch(a, F); return zwischenbilder(a, F);
 }
 /* Watvögel, die Junge führen (js/szene-kueken.js): j2 sitzt aufgeplustert am Boden und wärmt die Küken unter dem Bauch. Der ganze Vogel sinkt, der Hals zieht sich ein */
-const HUDERT = /^(kiebitz|austernfischer|rotschenkel|saebelschnaebler|sandregenpfeifer|flussregenpfeifer|seeregenpfeifer|brachvogel|bekassine|waldschnepfe|flussuferlaeufer)(-w)?$/;
+const HUDERT = /^(austernfischer|rotschenkel|saebelschnaebler|sandregenpfeifer|seeregenpfeifer)(-w)?$/, FEIN = /^(austernfischer|rotschenkel|saebelschnaebler|sandregenpfeifer|seeregenpfeifer)(-w|-jung)?$/;   // FEIN: Familien sieht man oft in Bewegung, sie bekommen so viele Zwischenbilder wie die großen Vögel
 function hudert(a, L) {
   const n = typeof ARTEN === "undefined" ? "" : Object.keys(ARTEN).find(id => ARTEN[id] === a) || "", s0 = L.find(l => l.id === "s0"); if (!HUDERT.test(n) || !s0) return;
   const K = a.kette, tief = Math.min(...K.slice(1, 5).map(k => k[1] - k[2])) - .25, i = 4, h = K[i], kette = K.map(([x, y], j) => j <= i ? [x, y - tief] : [h[0] + (x - h[0]) * .86, h[1] - tief + (y - h[1]) * .8]);
@@ -44,7 +44,7 @@ const WEGE = { p1: ["s0", 3], p2: ["p1", 1], p3: ["p1", 1], w11: ["w0", 3], w12:
 const EIGENE = { kormoran: { x0: ["s0", 7], x1: ["x0", 2], x2: ["x0", 2] }, eisvogel: { x0: ["s0", 3] }, reiher: { x0: ["s0", 3], x1: ["s0", 5], x2: ["x1", 5], x3: ["s0", 3], x4: ["s0", 3] }, schreiter: { x0: ["s0", 3], x1: ["s0", 3], x2: ["s0", 6] }, wiedehopf: { x0: ["s0", 3] } };
 function zwischenbilder(a, L) {
   const n = typeof ARTEN === "undefined" ? "" : Object.keys(ARTEN).find(id => ARTEN[id] === a) || "", g = n.replace(/-.*/, ""), W = { ...WEGE, ...EIGENE[/reiher$/.test(g) ? "reiher" : !EIGENE[g] && L.some(l => l.id === "x2") ? "schreiter" : g] }, M = [], gib = id => L.find(l => l.id === id), klein = a.laenge < 24;
-  for (const z of L) { const [von, k] = W[z.id] || [], l = von && gib(von); if (!l) continue; const N = a.laenge >= 60 ? Math.round(k * 1.8) : klein && k > 2 && !/^[xy]/.test(z.id) ? k - 1 : k; for (let i = 1; i <= N; i++) { const w = wegBild(a, l, z, i / (N + 1)); if (z.id === "j2" && a.offen && l.haltung.beine !== false) delete w.haltung.beine; M.push({ id: z.id + "~" + i, art: z.art, ...w }); } }
+  for (const z of L) { const [von, k] = W[z.id] || [], l = von && gib(von); if (!l) continue; const N = a.laenge >= 60 || FEIN.test(n) ? Math.round(k * 1.8) : klein && k > 2 && !/^[xy]/.test(z.id) ? k - 1 : k; for (let i = 1; i <= N; i++) { const w = wegBild(a, l, z, i / (N + 1)); if (z.id === "j2" && a.offen && l.haltung.beine !== false) delete w.haltung.beine; M.push({ id: z.id + "~" + i, art: z.art, ...w }); } }
   if (a.offen && a.laenge >= 42) for (let i = 0; i < 8; i++) { const f = gib("f" + i); f && M.push({ ...f, id: f.id + "h", haltung: { ...f.haltung, fluegel: schlag((i + .5) / 8, a.schlag) } }); }
   const s = gib("s0"), f = gib("f1"); if (s && f) [.13, .28, .43].forEach((t, i) => { const w = wegBild(a, s, f, t); M.push({ id: "a" + (i + 1), art: "stand", ...w }); if (gib("F0")) M.push({ id: "A" + (i + 1), art: "stand", ...w, haltung: { ...w.haltung, fisch: gib("y0").haltung.fisch } }); });
   return Object.assign([...L, ...M], { wege: Object.fromEntries(L.filter(z => W[z.id] && gib(W[z.id][0])).map(z => [z.id, W[z.id][0]])) });

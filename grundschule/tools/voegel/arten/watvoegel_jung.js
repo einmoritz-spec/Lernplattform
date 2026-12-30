@@ -1,6 +1,7 @@
 /* braucht: kiebitz austernfischer rotschenkel saebelschnaebler sandregenpfeifer flussregenpfeifer seeregenpfeifer brachvogel bekassine waldschnepfe flussuferlaeufer */
 /* Küken der Watvögel, etwa eine Woche alt: Daunenball auf langen Beinen, großer Kopf, kurzer Schnabel, winzige Stummelflügel.
    Nur Arten, die in Deutschland brüten. Nach Fotos freilebender Küken, für den Flussregenpfeifer nach dem Sandregenpfeifer.
+   In der App sind nur Austernfischer, Rotschenkel, Säbelschnäbler, Sand- und Seeregenpfeifer (Familien gibt es nur am Strand).
    Sie treten nicht von selbst auf, js/szene-kueken.js holt sie zu ihren Eltern.
    Alles in Einheiten eines Kükens mit 2,45 Einheiten halber Rumpfhöhe, k.m macht daraus cm. Bilder: x0 x1 Schritte, x2 picken, j1 ducken, j2 sitzen, j3 j4 Flügelchen hoch und runter, j5 betteln */
 {
