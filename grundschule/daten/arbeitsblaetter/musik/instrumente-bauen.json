@@ -1,0 +1,497 @@
+{
+ "thema": "musik/instrumente-bauen",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Meine Rassel: Womit klingt sie wie?",
+   "kurz": "Zwei gleiche Dosen mit Reis und mit Bohnen: erst offen vorrasseln, dann versteckt Bohnen, Reis, Bohnen.",
+   "s": {
+    "titel": "Meine Rassel",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Dose, Deckel, Klebeband und eine Füllung.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Kleine Teile nie an kleine Geschwister geben!",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Baue eine Rassel. Was füllst du ein? Kreuze an.",
+     "loesung": "Zum Beispiel: Reis.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "\n- [Bild 1] Reis\n- [Bild 2] Bohnen\n- [Bild 3] Nudeln",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/ernaehrung/reis.webp",
+       "ratio": 1.316
+      },
+      {
+       "src": "bilder/sachunterricht/ernaehrung/kidneybohnen.webp",
+       "ratio": 0.898
+      },
+      {
+       "src": "bilder/sachunterricht/ernaehrung/nudeln.webp",
+       "ratio": 0.966
+      }
+     ],
+     "bh": 22,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Hör genau hin. Was rasselt? Mache Kreuze.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Rassel",
+       "Reis",
+       "Bohnen"
+      ],
+      [
+       "1",
+       "",
+       "[X]"
+      ],
+      [
+       "2",
+       "[X]",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mache deine Rassel leiser. Was änderst du? Male.",
+     "loesung": "Zum Beispiel: weniger Reis in der Dose.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "n": 1,
+     "h": 32,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Strohhalm-Flöte: lang oder kurz?",
+   "kurz": "Eine Panflöte aus Strohhalmen bauen, lange und kurze Halme vergleichen und erklären, warum sie verschieden hoch klingen.",
+   "s": {
+    "titel": "Meine Strohhalm-Flöte",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** 3 dickere Trinkhalme, Holzspatel, Klebeband, Schere, Knete.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "So baust du",
+     "text": "1. Klebe die Halme nebeneinander auf den Spatel.\n2. Der erste bleibt lang. Kürze die anderen verschieden stark.\n3. Verschließe jeden Halm unten mit Knete.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Blase leicht schräg in den längsten und den kürzesten Halm. Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Der lange Halm klingt\n- höher\n+ tiefer\nDer kurze Halm klingt\n+ höher\n- tiefer",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 20,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Toms drei Halme sind gleich dick und unten zu. Nummeriere: 1 klingt am tiefsten, 3 am höchsten.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Halm",
+       "A: 9 cm",
+       "B: 15 cm",
+       "C: 6 cm"
+      ],
+      [
+       "Nummer",
+       "[2]",
+       "[1]",
+       "[3]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "40,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum klingt ein kurzer Halm höher? Die Wörter helfen: Luft, kurz, schneller.",
+     "loesung": "Die Luft im kurzen Halm ist kurz. Sie schwingt schneller.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Gummigitarre: laut, leise, hoch, tief",
+   "kurz": "Eine Gummigitarre bauen, laut und hoch unterscheiden, Vermutungen prüfen und den Resonanzkörper entdecken.",
+   "s": {
+    "titel": "Die Gummigitarre",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** eine Kunststoffbox ohne Deckel, einen großen und einen kleineren Gummiring, einen Stift. Beide Ringe müssen straff über die Box passen. Halte dein Gesicht beim Spannen weg.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Spanne den großen Ring über die offene Box. Zupfe erst schwach, dann stark. Sieh genau hin. Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Beim starken Zupfen wird der Ton\n+ lauter\n- höher\nDas Gummi schwingt dabei\n+ weiter hin und her\n- genauso weit",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 20,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Was passiert mit dem Ton? Vermute zuerst. Probiere dann aus. Schreibe: höher oder tiefer.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Das änderst du",
+       "Ich vermute",
+       "Ich höre"
+      ],
+      [
+       "Nimm den kleineren Ring.",
+       "",
+       "[höher]"
+      ],
+      [
+       "Nimm wieder den großen Ring.",
+       "",
+       "[tiefer]"
+      ],
+      [
+       "Schiebe den Stift unter das Gummi.",
+       "",
+       "[höher]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "0,38,38",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „Lauter geht nur, wenn man stärker zupft.“ Spanne den großen Ring zwischen zwei Finger. Zupfe. Spanne ihn dann über die Box. Zupfe gleich stark. Hat Ben recht? Begründe.",
+     "loesung": "Nein. Über der Box ist der Ton lauter. Die Box schwingt mit und verstärkt den Klang. Sie ist ein Resonanzkörper.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Flaschenorgel: anschlagen oder anblasen?",
+   "kurz": "Drei gleiche Flaschen mit Wasser anschlagen und anblasen, die Töne ordnen und erklären, was jeweils schwingt.",
+   "s": {
+    "titel": "Die Flaschenorgel",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** drei gleiche Glasflaschen, Wasser, Trichter, Holzschlägel oder Metalllöffel.\nFülle die Flaschen: A wenig Wasser, B halb voll, C fast voll.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schlage jede Flasche vorsichtig an. Nummeriere: 1 klingt am tiefsten, 3 am höchsten.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Anschlagen",
+       "A: wenig",
+       "B: halb",
+       "C: fast voll"
+      ],
+      [
+       "Nummer",
+       "[3]",
+       "[2]",
+       "[1]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bleibt die Reihenfolge beim Anblasen gleich? Trage zuerst deine Vermutung ein. Blase dann über den Rand. Nummeriere wie oben.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Anblasen",
+       "A: wenig",
+       "B: halb",
+       "C: fast voll"
+      ],
+      [
+       "Vermutung",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ich höre",
+       "[1]",
+       "[2]",
+       "[3]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ergänze die Tabelle. Begründe dann darunter beide Ergebnisse.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Was schwingt?",
+       "Viel Wasser klingt …"
+      ],
+      [
+       "Anschlagen",
+       "[das Glas]",
+       "[tiefer]"
+      ],
+      [
+       "Anblasen",
+       "[die Luft]",
+       "[höher]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "Anschlagen: Das Wasser bremst das Glas. Anblasen: Über viel Wasser ist die Luftsäule kurz.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Mias Flasche soll beim Anblasen höher klingen. Was tut sie? Was passiert dann beim Anschlagen?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "loesung": "Sie gießt Wasser dazu. Beim Anschlagen klingt die Flasche dann tiefer.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
