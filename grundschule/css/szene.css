@@ -29,9 +29,16 @@ body.sz-wartet :is(.sz-kappe,.sz-fest,#szVorn){opacity:0!important}
 }
 
 /* dasselbe am Computer, wenn er nicht nachkommt (szene.js, messen) */
-body.sz.sz-sparsam :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a,.st-wk),body.sz.sz-sparsam .knoepfe::before,body.sz.sz-sparsam #kMenue{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-body.sz.sz-sparsam.hg-frost{--g-grund:rgba(255,255,255,.88)}
-body.sz.sz-sparsam.hg-frost.sz-nacht{--g-grund:rgba(30,38,64,.82)}
+body.sz.sz-sparsam:not(.sz-eis) :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a,.st-wk),body.sz.sz-sparsam:not(.sz-eis) .knoepfe::before,body.sz.sz-sparsam:not(.sz-eis) #kMenue{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+body.sz.sz-sparsam:not(.sz-eis).hg-frost{--g-grund:rgba(255,255,255,.88)}
+body.sz.sz-sparsam:not(.sz-eis).hg-frost.sz-nacht{--g-grund:rgba(30,38,64,.82)}
+
+/* Milchglas als fertiges Bild (szene.js, glasBild) */
+body.sz-eis{--g-lage:linear-gradient(var(--g-grund) 0 0)}
+body.sz-eis.hg-klar{--g-lage:var(--g-grund)}
+body.sz-eis .st-such{--g-lage:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.12) 45%,rgba(255,255,255,.24))}   /* dieselbe Tönung wie unten beim Suchfeld */
+body.sz-eis.hg-ton-dunkel .st-such{--g-lage:linear-gradient(160deg,rgba(255,255,255,.17),rgba(255,255,255,.04) 45%,rgba(255,255,255,.09))}
+body.sz.sz-eis :is(.stw,.st-such,.st-anpassen:not(.an),.st-dock,.st-akt,.st-wk a){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--g-lage),var(--eis) var(--eis-x,0) var(--eis-y,0)/var(--eis-b) no-repeat!important}
 
 /* Schnee und Laub auf den Symbolen */
 .st-app,.st-such{position:relative}

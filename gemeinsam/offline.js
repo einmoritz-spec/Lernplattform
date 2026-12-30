@@ -133,10 +133,15 @@
     melde();
     const leise = p.auto && gewollt !== p.id; // läuft ungefragt nebenher: weniger auf einmal, niedriger Rang
     let i = 0, seitSpeichern = 0;
-    const arbeiter = async () => {
+    // Steht die lebendige Startseite offen, holt nur einer und macht nach jeder Datei dreimal so lange Pause, wie sie gedauert hat: Sonst ruckelt die Landschaft und der Lüfter läuft.
+    // Auf jeder anderen Seite und im Hintergrund geht es mit voller Kraft weiter
+    const schonen = () => leise && !document.hidden && !!document.body?.classList.contains('startseite');
+    const arbeiter = async (_, nr) => {
       while (i < offen.length) {
         if (aus.has(p.id)) return; // inzwischen ausgeschaltet
         if (frei) { await frei; continue; }
+        if (nr && schonen()) { await new Promise((ok) => setTimeout(ok, 1500)); continue; }
+        const ab = performance.now();
         const x = offen[i++], halt = stopp.signal;
         try {
           const r = await fetch(url(x.path), { cache: 'no-cache', signal: halt, ...(leise ? { priority: 'low' } : {}), ...(x.sha.length < 40 ? { headers: { 'x-vorrat': '1' } } : {}) }); // kurze Prüfsumme = geschützte Heftdatei
@@ -149,6 +154,7 @@
         lauf[p.id].fertig++;
         melde();
         if (++seitSpeichern >= 25) { seitSpeichern = 0; await schreibeMeta(p.id, m); }
+        if (schonen()) await new Promise((ok) => setTimeout(ok, Math.min(5000, 3 * (performance.now() - ab))));
       }
     };
     await Promise.all(Array.from({ length: leise ? 3 : 6 }, arbeiter));

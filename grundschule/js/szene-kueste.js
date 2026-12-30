@@ -220,7 +220,7 @@ function feuer(c, t, st, B) {
 /* Je Bild: Wasser etwa 30-mal je Sekunde, Gras jedes zweite Mal. Wird es zäh, rechnet das Meer gröber, hilft auch das nicht, steht es still */
 let nr = 0;
 function bild(c, t, st, B) {
-  schiffe(c, st, B); feuer(c, t, st, B); if (!B) return; if (letzt && t - letzt < 30) return; const dt = t - letzt; letzt = t; if (!ruhig) male(t); if (nr++ % 2 === 0) gras(t);
+  schiffe(c, st, B); feuer(c, t, st, B); if (!B) return; if (letzt && t - letzt < 26) return; const dt = t - letzt; letzt = t; if (!ruhig) male(t); if (nr++ % 2 === 0) gras(t);
   if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 39 && fein > .5) { fein *= .78; groesse(); } else if (last[30] > 90) ruhig = true; last = []; } }
 }
 function weg() { el?.remove(); gr?.remove(); werte = null; st0 = null; halme = []; letzt = 0; }

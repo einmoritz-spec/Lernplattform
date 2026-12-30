@@ -111,5 +111,5 @@ function bild(t, B) {
   if (B && werte && TAKT.dran(t)) male(t);
 }
 function weg() { el?.remove(); werte = null; TAKT.neu(); }
-return { bilder, da, land, wasser, bild, weg, geladen: () => geholt };
+return { bilder, da, land, wasser, bild, male, weg, schnell: () => !!werte && TAKT.schnell, geladen: () => geholt };
 })();
