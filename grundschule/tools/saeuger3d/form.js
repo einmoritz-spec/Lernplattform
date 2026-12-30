@@ -24,7 +24,7 @@ function backe(id) {
   const O = A.ohr, qo = q.mal(q.a(1, 0, 0, O.aus * PI / 180), q.mal(q.a(0, 1, 0, -O.dreh * PI / 180), q.a(0, 0, 1, -O.neig * PI / 180))), oi = q.inv(qo), zuO = p => q.dreh(oi, v.p([p[0], p[1], abs(p[2])], O.ort, -1));
   const ohr = p => { const l = zuO(p), b = O.form ? O.form(l) : l, w = O.dick * (1 + .8 * auf(.3, -1, b[1] / O.hoch)); const y = b[1] / O.hoch, sp = O.spitz || 0, br = O.breit * (1 - sp * auf(-.1, 1, y) * .8); let d = ell(b, [0, 0, 0], [w + .95, O.hoch, br], 1, 0); d = max(d, -ell(b, [1.15 + w * .5, .12, 0], [w + .95, O.hoch * .90, br * .86], 1, 0)); return d; };
   /* ---------- Knochen: Anteil je Körpergruppe aus dem Abstand, im Rumpf nach der Lage ---------- */
-  const seite = (n, z) => n + (z >= 0 ? "R" : "L"), istB = k => /^(vorn|hinten)/.test(k), achse = v.e(v.p(g.kopf, g.hals, -1)), KE = v.p(g.kopf, g.hals, -1);
+  const seite = (n, z) => n + (z >= 0 ? "R" : "L"), istB = k => /^(vorn|hinten)/.test(k), achse = v.e(A.kopfachse || v.p(g.kopf, g.hals, -1)), KE = v.p(g.kopf, g.hals, -1);
   const XR = [["becken", mi(g.becken[0], g.lende[0], .1)], ["lende", mi(g.lende[0], g.brust[0], .2)], ["brust", mi(g.brust[0], g.hals[0], .35)], ["hals", mi(g.hals[0], g.kopf[0], .5)]];
   const SW = g.schwanz, SL = SW.slice(1).reduce((a, p, i) => [...a, a[i] + v.l(v.p(p, SW[i], -1))], [0]), laengs = p => { let b = 1e9, r = 0; for (let i = 0; i < SW.length - 1; i++) { const ab = v.p(SW[i + 1], SW[i], -1), s = min(1, max(i ? 0 : -1, v.k(v.p(p, SW[i], -1), ab) / v.k(ab, ab))), d = v.l(v.p(p, v.p(SW[i], ab, s), -1)); if (d < b) { b = d; r = SL[i] + s * (SL[i + 1] - SL[i]); } } return r / SL[5]; };
   function knochen(p0) {
