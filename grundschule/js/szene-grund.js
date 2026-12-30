@@ -420,7 +420,7 @@ function verlauf(e) {
 /* Zeichnet die Flächen in das Bild .sz-fl, mit demselben Licht wie land() in szene.js */
 function flaechen(st, dpr = 1) {
   const c = fl.getContext("2d"), liste = st.jahr && !st.schlicht ? FLAECHEN[st.ort]?.(st) : null, k = dpr; el.classList.remove("fertig"); masse(fl, breit * k, hoch * k); c.setTransform(k, 0, 0, k, 0, 0); c.clearRect(0, 0, breit, hoch); if (!liste) return;
-  const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (g.sonne ? 1 : .4);
+  const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L0 = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, L = st.alpen ? L0.map((v, i) => v * (1 - .23 * klemm(((wi ? 14 : 28) - h.H) / 10) * klemm((h.H + 3) / 4) + [.36, .28, .06][i] * h.nacht)) : L0, /* tief stehende Sonne: die Berge werfen lange Schatten */ hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (g.sonne ? 1 : .4);
   for (const e of liste) {
     if (typeof e === "function") { e(c, { L, hor, gegen }); continue; }
     const { unten, o0, U } = verlauf(e);
