@@ -9835,5 +9835,111 @@
    "rispe",
    "weide"
   ]
+ },
+ "wasserralle": {
+  "id": "wasserralle",
+  "name": "Wasserralle",
+  "latein": "Rallus aquaticus",
+  "laenge": 25.5,
+  "laenge_bereich": [
+   23,
+   28
+  ],
+  "spannweite": 41.5,
+  "spannweite_bereich": [
+   38,
+   45
+  ],
+  "monate": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 1,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Teilzieher",
+  "trupp": [
+   1,
+   1
+  ],
+  "satz": "Sie quiekt wie ein Ferkel und heißt deshalb auch Schilfschwein.",
+  "quelle": [
+   "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/wasserralle/"
+  ],
+  "schilf": 4,
+  "sf": [
+   "kante",
+   "schlamm"
+  ]
+ },
+ "zwergdommel": {
+  "id": "zwergdommel",
+  "name": "Zwergdommel",
+  "latein": "Ixobrychus minutus",
+  "laenge": 35.5,
+  "laenge_bereich": [
+   33,
+   38
+  ],
+  "spannweite": 55,
+  "spannweite_bereich": [
+   52,
+   58
+  ],
+  "monate": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "see": 0,
+  "wiese": 0,
+  "zeit": {
+   "daemmerung": 3,
+   "morgen": 3,
+   "tag": 2,
+   "abend": 3,
+   "nacht": 1
+  },
+  "status": "Zugvogel",
+  "trupp": [
+   1,
+   2
+  ],
+  "satz": "Bei Gefahr streckt sie sich kerzengerade nach oben und sieht zwischen den Halmen aus wie ein Pfahl.",
+  "quelle": [
+   "https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/zwergdommel/"
+  ],
+  "selten": 1,
+  "schilf": 3,
+  "sf": [
+   "halm",
+   "knick",
+   "kante"
+  ]
  }
 }
