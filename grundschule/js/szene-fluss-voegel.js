@@ -1,14 +1,13 @@
 /* Vögel am Fluss der Startseite: wer wohin gehört, wo sie schwimmen, waten und sitzen. Ablauf und Zeichnen stehen in szene-voegel.js, das diese Datei am Fluss
    statt der gewöhnlichen Kanäle fragt. Plätze in Metern: szene-fluss-orte.js. Maß 1 heißt wie überall 127 Bildpunkte je Meter.
-   Platzarten: stein, ansitz (toter Ast), weide (Büsche und Kronen), wurzel, steilwand, kies, flach, hinten, schwimm, luft */
+   Platzarten: stein, ansitz (toter Ast), weide (Büsche und Kronen), wurzel, kies, flach (Reiher, nah in der Bucht), schwimm, luft, grund (Wasseramsel unter Wasser) */
 window.SzFlussVoegel = (() => {
 "use strict";
 const { klemm } = Szene, O = () => window.SzFlussOrte, zw = (r, a, b) => a + (b - a) * r();
-/* Bis die Daten fl tragen: [wie gern 0 bis 3, Platzarten] */
-const ARTEN = Object.fromEntries("eisvogel 3 ansitz|wasseramsel 3 stein|gebirgsstelze 3 stein kies|bachstelze 2 stein kies|flussuferlaeufer 2 kies stein|flussregenpfeifer 2 kies|gaensesaeger 2.4 schwimm|stockente 2.4 schwimm|krickente .8 schwimm|teichhuhn .8 schwimm|zwergtaucher 1.2 schwimm|graureiher 2.4 hinten luft|silberreiher .8 hinten luft|schwarzstorch .8 hinten luft|rabenkraehe .4 kies luft|uferschwalbe 2 luft|rauchschwalbe 1.6 luft|mehlschwalbe 1 luft|rotmilan 1.4 luft|schwarzmilan 1.4 luft|maeusebussard 1.2 luft|fischadler .8 luft|kormoran 1 luft|zaunkoenig 2 ansitz wurzel|rotkehlchen 1.4 ansitz wurzel weide|nachtigall 1.4 weide|pirol 1 weide|blaumeise 1.6 weide|schwanzmeise 1.4 weide|erlenzeisig 1.8 weide|stieglitz 1 weide|zilpzalp 2 weide|moenchsgrasmuecke 1.6 weide|beutelmeise .8 weide|singdrossel 1 weide|kuckuck .8 weide".split("|").map(z => { const [i, g, ...o] = z.split(" "); return [i, [+g, o]]; }));
-const FACH = { z: /stein/, p: /ansitz|wurzel/, q: /weide/, b: /kies/, u: /hinten/, w: /schwimm/, l: /luft/ };
+/* Kanalort → Platzarten aus den Daten (fl). Rohrammer und Sumpfrohrsänger sitzen auf dem Ast zwischen den Halmen */
+const FACH = { z: /stein/, p: /ansitz|wurzel|schilf/, q: /weide/, b: /kies/, u: /flach/, w: /schwimm/, l: /luft/ };
 /* Ob eine Art zu einem Kanalort passt. t: auf den Kacheln der Seite singen dieselben, die sonst in den Büschen sitzen */
-const hier = (id, ort, fl, f) => !!fl && (ort === "t" ? /weide|ansitz/.test(fl) && !!f.s0 && id !== "eisvogel" : !!FACH[ort]?.test(fl)) && (ort === "w" ? !!f.w0 : ort === "l" ? !!f.f0 : !!f.s0);
+const hier = (id, ort, fl, f) => !!fl && (ort === "t" ? /weide/.test(fl) && !!f.s0 && id !== "waldkauz" : ort === "u" ? /reiher|storch/.test(id) : ort === "p" && id === "wasserralle" ? false : !!FACH[ort]?.test(fl)) && (ort === "w" ? !!f.w0 : ort === "l" ? !!f.f0 : !!f.s0);
 
 /* ---------- Maß und Wasser ---------- */
 let grund = 0;   // Höhe des Bodens in Metern, solange ein Weg über Kies geplant wird
@@ -18,10 +17,12 @@ const mit = (z, f) => { grund = z; try { return f(); } finally { grund = 0; } };
 const zone = [.69, .80], gasse = st => [st.fluss.ort(.385, 4).x, st.fluss.ort(.84, 4).x];
 
 /* ---------- Sitzplätze ---------- */
+let amGrund = false;   // die Wasseramsel sitzt oft auf dem Stein ganz vorn und läuft dann vor der Scheibe über den Grund
 const ORT = { z: ["stein"], p: ["ansitz", "wurzel"], q: ["weide"] };
 const zu = st => [...document.querySelectorAll(".st-akt,.st-app,.stw,.st-such")].filter(e => e.offsetWidth).map(e => { const b = e.getBoundingClientRect(), w = st.held ? scrollY : 0; return [b.left - 8, b.right + 8, b.top + w - 4, b.bottom + w + 34]; });
 function plaetze(st, ort) {
   const U = zu(st), frei = s => !U.some(b => s.x > b[0] && s.x < b[1] && s.y > b[2] && s.y < b[3]);
+  if (ort === "z" && amGrund) return O().sitze(st, "grund").map(s => ({ art: "z", grund: true, Y: s.Y, tief: st.wl - s.y, m: () => s.m / 127, p: () => ({ x: s.x, y: s.y }) }));
   const L = (ORT[ort] || []).flatMap(a => O()?.sitze(st, a).filter(s => a !== "weide" || s.y > 40 && s.Y < 16).filter(frei).map(s => ({ ...s, sorte: a })) || []);
   return L.map(s => ({ art: ort === "q" ? "a" : "z", sorte: s.sorte, Y: s.Y, tief: st.fluss.ort(0, s.Y).y - s.y, m: () => s.m / 127, p: () => ({ x: s.x, y: s.y }) }));
 }
@@ -34,7 +35,7 @@ const KANAL = {
 function besuch(W, st, r, ms, k, n) {
   const o = KANAL[k.n]; if (!o || !O()?.sitze) return null; if (o === "l") return W.luft(r, ms, k, n); if (o === "t") return st.held && k.n !== "s1" ? null : W.singvogel(r, ms, k);
   const id = W.waehle(r, ms, o, { w: 5, p: 4, z: 5, q: 6, b: 4, f: 4, u: 3 }[o]); if (!id) return null;
-  if (o === "w") return W.wasser(r, id, ms, k.d - 40, k); if (o === "u") return reiher(W, st, r, id, ms, k.d); if (o === "b" || o === "f") return waten(W, st, r, id, ms, k.d, o === "f"); return W.sitzbesuch(r, id, o, ms, k.d, k);
+  if (o === "w") return W.wasser(r, id, ms, k.d - 40, k); if (o === "u") return reiher(W, st, r, id, ms, k.d); if (o === "b" || o === "f") return waten(W, st, r, id, ms, k.d, o === "f"); amGrund = id === "wasseramsel" && !!W.meta("wasseramsel-nah")?.f.u0 && r() < .6; try { return W.sitzbesuch(r, id, o, ms, k.d, k); } finally { amGrund = false; }
 }
 /* Wer am Wasser entlangläuft: auf der Kiesbank links hinten oder vorn durchs flache Wasser der Bucht */
 const WEGE = { kies: { Y: 10.6, u: [.225, .29] }, flach: { Y: 4.75, u: [.245, .285] } };
@@ -57,6 +58,7 @@ function reiher(W, st, r, id, ms, dauer) {
 }
 /* Wasseramsel: knickst auf dem Stein, taucht daneben ein, sucht am Grund und kommt mit Ringen wieder herauf */
 function wasseramsel(W, st, m, r, ende, P, ms) {
+  if (P.grund) return amBach(W, st, m, r, ende, P, ms);
   const o = P.p(), s = P.m(), y = o.y + P.tief;
   while (m.t < ende) {
     W.sitz(m, r, Math.min(zw(r, 12, 34), Math.max(1, ende - m.t)), P, ms); if (m.t > ende - 20) continue; const re = m.re, dir = re ? 1 : -1, x = o.x + dir * zw(r, 40, 52) * s, H = 16 * s, F = m.b.F, bild = F.f2 ? "f2" : "s0";
@@ -65,7 +67,20 @@ function wasseramsel(W, st, m, r, ende, P, ms) {
     W.spritz(m, m.t, X, y, .5); m.re = !re; W.flug(m, { x: X, y }, P.p, { s0: s, s1: s, an: true, ab: true, zuMitte: true, v: 130 }); W.falte(m, false, W.amPlatz(m, P));
   }
 }
+/* Vorn an der Scheibe sieht man sie unter Wasser: hinein, mit halb offenen Flügeln über den Kies, picken, herauf und zurück auf den Stein */
+function amBach(W, st, m, r, ende, P, ms) {
+  const Y = 3, s = P.m(), F = st.fluss, tiefe = u => O().punkt(st, u, Y).y + .10 * F.scheibe, ein = .205;
+  while (m.t < ende) {
+    W.sitz(m, r, Math.min(zw(r, 10, 26), Math.max(1, ende - m.t)), P, ms); if (m.t > ende - 25) continue; W.wende(m, true, W.amPlatz(m, P)); const o = P.p(), x0 = F.ort(ein, Y).x, y0 = tiefe(ein) - 2;
+    W.falte(m, true, W.amPlatz(m, P)); W.spritz(m, m.t + .4, x0, st.wl, .6); W.stueck(m, .75, u => { const q = u / .75, h = q < .55 ? (st.wl - o.y) * (q / .55) ** 2 - Math.sin(q / .55 * Math.PI) * 8 * s : st.wl - o.y + (y0 - st.wl) * (q - .55) / .45; return { x: o.x + (x0 - o.x) * Math.min(1, q / .7), y: o.y + h, fr: "u1", re: true, rot: .5 * Math.sin(q * Math.PI), s, al: q > .55 ? .8 : 1, unterw: true }; });
+    let u0 = ein; for (let i = 0, n = 2 + Math.floor(r() * 3); i <= n; i++) {
+      const u1 = i === n ? ein : zw(r, ein + .03, .33), a = u0, re = u1 > a, weg = Math.abs(u1 - a) * F.K.W * F.k, d = Math.max(.6, weg / (.24 * F.scheibe)); W.stueck(m, d, t => { const q = t / d, u = a + (u1 - a) * q; return { x: F.ort(u, Y).x, y: tiefe(u) - 1, fr: "u" + Math.floor(t * 15 % 6), re, s, al: .8, unterw: true }; });
+      const X = F.ort(u1, Y).x, YY = tiefe(u1) - 1, p = zw(r, .5, 1.6); if (i < n) W.stueck(m, p, t => ({ x: X, y: YY, fr: "u" + (Math.sin(t * 9) > 0 ? 0 : 5), re, rot: .16 + .08 * Math.sin(t * 9), s, al: .8, unterw: true })); u0 = u1; }
+    const yb = tiefe(ein) - 1; W.stueck(m, .5, t => ({ x: x0, y: yb + (st.wl - yb) * (t / .5), fr: "u2", re: false, rot: -.35, s, al: .8, unterw: true })); W.spritz(m, m.t, x0, st.wl, .6); m.re = false;
+    W.flug(m, { x: x0, y: st.wl }, P.p, { s0: s, s1: s, an: true, ab: true, zuMitte: true, v: 130 }); W.falte(m, false, W.amPlatz(m, P));
+  }
+}
 /* Gras, Steine und Pflanzen, die näher sind als der Vogel, liegen davor */
 function davor(c, st, h, m, z) { if (h) O().davor(c, st, m.Y || st.fluss.K.f * st.fluss.K.auge * st.fluss.k / Math.max(4, z.y - st.fluss.horizont), h.x0 - 2, h.y0 - 2, h.x1 + 2, h.y1 + 2); }
-return { ARTEN, hier, mass, gasse, zone, plaetze, besuch, wasseramsel, davor };
+return { hier, mass, gasse, zone, plaetze, besuch, wasseramsel, davor };
 })();

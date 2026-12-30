@@ -27,8 +27,8 @@ function wendeblatt(n) {
 /* Bald kommt eine Kurve (m.kurven: Zeiten im Ablauf)? Dann das Blatt holen */
 const kurveNah = (m, u) => { if (!m.kurven?.some(a => u > a - 45 && u < a + 30)) return; const b = wendeblatt(m.b.n); if (b?.da && !b.ton && !b.faerbt) { b.faerbt = 1; (window.requestIdleCallback || (f => setTimeout(f, 300)))(() => { if (!st) return; const c = document.createElement("canvas"); c.width = c.height = 2; c.getContext("2d").drawImage(getoent(b), 0, 0, 2, 2); }, { timeout: 1500 }); } };   // schon vor der Kurve ins Licht der Szene tauchen und einmal zeichnen, sonst stockt ihr erstes Bild
 function blatt(n) {
-  let b = blaetter.get(n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]) return null;
-  b = { n, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; const src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : ""), g = IDX[n].g, lade = mal => { b.img.src = src + (mal ? "." + mal : ""); b.img.decode().then(() => {
+  let b = blaetter.get(st?.fluss && IDX?.[n + "-nah"] ? n + "-nah" : n); if (b) { b.zuletzt = T; return b; } if (!IDX?.[n]) return null; const key = n; if (st?.fluss && IDX[n + "-nah"]) n += "-nah";   // am Fluss von Nahem: größere Bilder derselben Haltungen
+  b = { n: key, F: IDX[n].f, V: IDX[n].v || {}, q: IDX[n].q, L: IDX[n].w, img: new Image(), da: 0, ton: null, zuletzt: T }; blaetter.set(n, b); b.img.decoding = "async"; const src = PFAD + n + ".webp" + (IDX[n].s ? "?" + IDX[n].s : ""), g = IDX[n].g, lade = mal => { b.img.src = src + (mal ? "." + mal : ""); b.img.decode().then(() => {
     if (g && (b.img.naturalWidth !== g[0] || b.img.naturalHeight !== g[1])) { if (mal < 3) setTimeout(lade, 4000 * (mal + 1), mal + 1); return; }   // altes Blatt aus dem Speicher des Geräts: nicht zeigen, neu holen
     b.da = performance.now(); Szene.rege?.(); }).catch(() => { }); }; lade(0); return b;
 }
@@ -62,14 +62,14 @@ function gern(id, ms, ort) {
   const A = ART[id], J = st.meer && A.kj || st.alpen && A.aj || A.j, d = new Date(ms), m = d.getMonth(), spaet = Math.floor(wurf(d.getFullYear(), id)() * 12), v = new Date(ms - spaet * 864e5).getMonth(), j = +J[m], jv = +J[v]; if (!j || !jv) return 0;
   if (st.schilf) return (j + jv) / 2 * (imSchilf(id)?.[0] || 0) * [1, .3, .12][A.selten || 0];
   if (st.meer) return A.ku ? (j + jv) / 2 * (KUESTE[ort] || KUESTE.b)(A.ku) * [0, 1, .45, .07][A.ks] : 0;
-  if (st.fluss) return (j + jv) / 2 * (amFluss(id)?.[0] || 0) * [1, .3, .12][A.selten || 0];
+  if (st.fluss) return (j + jv) / 2 * (amFluss(id)?.[0] || 0) * [1, .3, .12][A.fs ?? A.selten ?? 0];
   return (j + jv) / 2 * +(A.r[st.alpen ? 3 : st.wald ? 2 : st.wiese ? 1 : 0] || 0) * [1, .3, .12][(st.alpen ? A.as : null) ?? A.selten ?? 0];
 }
 /* An der Küste zählt je Ort eine andere Stelle von ku (Meer, Spülsaum, Strand, Düne, Salzwiese, Himmel). s Strand und Watt, v Salzwiese vorn links, z Dünenzaun, p Buhne */
 const KUESTE = { w: k => +k[0], s: k => Math.max(k[1], k[2]), v: k => +k[4], z: k => +k[3], t: k => +k[3], a: k => +k[3], p: k => Math.max(k[0], k[1]), l: k => +k[5], b: k => Math.max(...k) };
 const imSchilf = id => ART[id].sf ? [+ART[id].r[5] || 0, ART[id].sf] : SCHILF[id];
-/* Fluss (js/szene-fluss-voegel.js): [wie gern 0 bis 3, Platzarten]. Trägt eine Art fl in den Daten, gilt das, sonst die Liste */
-const amFluss = id => ART[id].fl ? [+ART[id].r[4] || 0, ART[id].fl] : window.SzFlussVoegel?.ARTEN[id];
+/* Fluss: [wie gern 0 bis 3, Platzarten], Plätze in js/szene-fluss-voegel.js */
+const amFluss = id => ART[id].fl && [+ART[id].r[4] || 0, [].concat(ART[id].fl).join(" ")];
 /* Bis die Daten sf tragen: [wie gern 0 bis 3, Platzarten] */
 const SCHILF = Object.fromEntries("blaesshuhn 3 wasser gasse bucht|teichhuhn 3 bucht gasse|stockente 3 wasser gasse bucht|krickente 2 bucht gasse|schnatterente 2 wasser gasse|knaekente 1.4 bucht gasse|loeffelente 1.4 wasser bucht|reiherente 1.2 wasser|tafelente 1.2 wasser|haubentaucher 2 wasser|zwergtaucher 2 bucht gasse|graugans 1.6 wasser|hoeckerschwan 1.4 wasser|blaukehlchen 2.4 halm rispe knick totholz|rohrammer 3 rispe halm knick|bartmeise 2.4 halm rispe knick|teichrohrsaenger 3 halm|schilfrohrsaenger 2 halm rispe|drosselrohrsaenger 1.4 halm rispe|rohrschwirl 1.2 halm rispe|beutelmeise 1.2 rispe halm|eisvogel 1.4 knick totholz|bachstelze 1 totholz|rohrweihe 2.4 luft|rauchschwalbe 1.6 luft|uferschwalbe 1.6 luft|graureiher 1 luft|star 1 luft|graugans 1.6 wasser luft|lachmoewe 1 luft".split("|").map(z => { const [i, g, ...o] = z.split(" "); return [i, [+g * 3, o]]; }));
 const PLATZ = { w: /wasser|gasse|bucht/, h: /halm|rispe|knick/, z: /totholz/, l: /luft/, t: /rispe/ };
@@ -662,7 +662,7 @@ function bild(c, dt, t, s, B) {
   for (const [m, z, fern] of l) if (fern && z) maleVogel(c, m, z); deko();   // hoch oben hinter dem Ast
   for (const [m, z, fern] of l) if (z?.luft && !fern) maleVogel(c, m, z);
   const unten = l.filter(([, z]) => z && !z.luft && !z.sitzt).sort((a, b) => (a[1].vorne ?? a[1].y) - (b[1].vorne ?? b[1].y));
-  for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { maleVogel(c, m, z); if (st.alpen && z.boden && !z.sitzt) hinterFels(c, sicht.at(-1), z.y); if (st.fluss) SzFlussVoegel.davor(c, st, sicht.at(-1), m, z); else if (z.nass || z.wat || z.boden) verdecken(c, sicht.at(-1)); }
+  for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { maleVogel(c, m, z); if (st.alpen && z.boden && !z.sitzt) hinterFels(c, sicht.at(-1), z.y); if (st.fluss) z.unterw || SzFlussVoegel.davor(c, st, sicht.at(-1), m, z); else if (z.nass || z.wat || z.boden) verdecken(c, sicht.at(-1)); }
   for (const [m, z] of l) if (z?.sitzt) maleVogel(c, m, z);
   aufraeumen();
 }
