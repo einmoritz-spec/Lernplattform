@@ -330,7 +330,7 @@ const FARBE = /*FARBE*/{
     fruehling: [["#808f8d","#808f8d"],["#536a4b","#536a4b"],["#497734","#425d2b"],["#688641","#688641"],["#5e812c","#517326"]],
     sommer: [["#708084","#708084"],["#485d4a","#485d4a"],["#274929","#32452b"],["#5f7441","#5f7441"],["#617233","#52642c"]],
     herbst: [["#8e928f","#8e928f"],["#69634f","#69634f"],["#6e5e2e","#61422b"],["#7d7341","#7d7341"],["#7c7237","#685f2c"]],
-    winter: [["#a7bdb9","#a7bdb9"],["#7e8f8b","#7e8f8b"],["#4f6056","#5f665f"],["#a1ada0","#a1ada0"],["#b3bda7","#baccc3"]],
+    winter: [["#a7bdb9","#a7bdb9"],["#7e8f8b","#7e8f8b"],["#4f6056","#5f665f"],["#a0ada0","#a0ada0"],["#b3bda7","#baccc3"]],
   },
   wiese: {
     fruehling: [["#899797","#899797"],["#637b5b","#637b5b"],["#577d4f","#416224"],["#7b9762","#7b9762"],["#658833","#5b7f2e"],["#89aa53","#4e741b"]],
@@ -391,7 +391,7 @@ function spiegeln(c, { L }) {
 }
 /* Feldweg der Wiese als ein ruhiges Band */
 function wegFlaeche(c, { L, gegen }) {
-  const wi = st.jahr === "winter", s = 1 - (wi ? .16 : .42) * gegen, f = wi ? [186, 199, 219] : mix([199, 179, 141], rgb(KLEID[st.jahr].boden), .14), P = []; for (let y = st.weg.von; y <= hoch + 8; y += 4) P.push([st.weg(y), y]);
+  const wi = st.jahr === "winter", s = 1 - (st.tal ? 0 : wi ? .16 : .42) * gegen, f = wi ? [186, 199, 219] : mix([199, 179, 141], rgb(KLEID[st.jahr].boden), .14), P = []; for (let y = st.weg.von; y <= hoch + 8; y += 4) P.push([st.weg(y), y]);
   c.beginPath(); P.forEach(([p, y]) => c.lineTo(p.x - p.b / 2, y)); P.reverse().forEach(([p, y]) => c.lineTo(p.x + p.b / 2, y)); c.closePath(); c.fillStyle = css(f.map((v, i) => v * L[i] * s), wi ? .5 : 1); c.fill();
 }
 /* Meer: hinten dunkler, vorn flach und heller, davor der Strand bis zur Wasserlinie von jetzt */
@@ -434,7 +434,7 @@ function flaechen(st, dpr = 1) {
   for (const e of liste) {
     if (typeof e === "function") { e(c, { L, hor, gegen }); continue; }
     const { unten, o0, U } = verlauf(e);
-    const s = 1 - (wi ? .16 : st.meer ? .20 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], farbe = t => { const f = mix(rgb(e.f?.[0] || "#808080"), rgb(e.f?.[1] || "#808080"), t).map((v, i) => v * L[i] * s); return css(mix(f, hor, da + (db - da) * klemm((t - .1) / .9))); };
+    const s = 1 - (st.tal ? 0 : wi ? .16 : st.meer ? .20 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], farbe = t => { const f = mix(rgb(e.f?.[0] || "#808080"), rgb(e.f?.[1] || "#808080"), t).map((v, i) => v * L[i] * s); return css(mix(f, hor, da + (db - da) * klemm((t - .1) / .9))); };
     const G = c.createLinearGradient(0, o0, 0, o0 + e.hoehe); for (let i = 0; i <= 4; i++) G.addColorStop(i / 4, farbe(i / 4)); c.fillStyle = G;
     const zug = () => { c.beginPath(); if (e.umriss) { U.forEach(p => c.lineTo(...p)); return c.closePath(); } c.moveTo(U[0][0], unten + 1); for (const p of U) c.lineTo(p[0], Math.min(p[1], unten + 1)); c.lineTo(U.at(-1)[0], unten + 1); c.closePath(); };
     if (e.baeume) { c.save(); c.fillStyle = farbe(0); for (const [x, y, hh] of e.baeume) { const m = hh * .19; c.fillStyle = css(rgb(e.baum || BAUM[st.jahr]).map((v, i) => v * L[i] * s)); c.beginPath(); c.moveTo(x, y - hh); c.quadraticCurveTo(x + m * .35, y - hh * .45, x + m, y); c.lineTo(x - m, y); c.quadraticCurveTo(x - m * .35, y - hh * .45, x, y - hh); c.fill(); } c.restore(); }
