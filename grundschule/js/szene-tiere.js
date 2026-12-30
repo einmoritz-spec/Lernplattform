@@ -77,7 +77,7 @@ function blatt(n) { let b = blaetter.get(n); if (b) return b; b = { img: new Ima
 const wurf = (...a) => { let h = 2166136261; for (const c of a.join("|")) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 0x85EBCA6B); h ^= h >>> 13; return wuerfel((h >>> 0) % 2147483646 + 1); };
 const laenge = cm => 70 * (cm / 55) ** (cm < 55 ? .8 : .62), tiefe = y => { if (st.schilf) return SzGrund.schilf.mass(st, y); const f = Math.min(1, Math.max(st.alpen ? st.held ? -.5 : -.33 : 0, (y - st.wl) / (st.hoch - st.wl))); return st.held ? (.38 + .6 * f) * (st.handy ? .74 : 1) : (.28 + .7 * f) * Math.max(1, st.s) ** .6 * (st.handy ? .8 : 1); };
 /* Bildpunkte je Zentimeter dieses Bilds auf der Höhe y. Jungtiere stehen im echten Verhältnis zu den Eltern */
-const proCm = (m, y, z) => z?.mass ? laenge(m.A.cm) / m.A.cm * z.mass : laenge(m.A.cm) / m.A.cm * (m.hang ? hangMass : tiefe)(y);
+const proCm = (m, y, z) => m.fluss ? m.fluss.cm : z?.mass ? laenge(m.A.cm) / m.A.cm * z.mass : laenge(m.A.cm) / m.A.cm * (m.hang ? hangMass : tiefe)(y);
 /* Auf der Böschung vorn am See und auf der Düne ist alles gleich nah */
 const hangMass = y => st.alpen ? tiefe(y) : st.wiese ? tiefe(y) * .76 : .64 * (st.handy ? .8 : 1) * Math.max(1, st.s) ** .6;
 
@@ -90,12 +90,12 @@ function einteilen() { const v = Szene.viel(); if (v.menge === stufe) return; st
 const phase = ms => { const s = Szene.sonne(new Date(ms)); return s.hoehe < -5 ? 0 : s.hoehe < 11 ? s.h < s.mittag ? 1 : 3 : 2; };
 const WALD = Object.entries(ART).filter(([, a]) => a.rang).map(([i, a]) => [i, a.rang, "feld"]), gaeste = () => st.wald ? [...WALD, ...O.GAESTE.wald] : O.GAESTE[st.ort] || [];
 const passt = (k, i, wo) => wo === "feld" || st.alpen || st.fluss ? k.wer(ART[i]) : (wo === "hang") === (k.n !== "gross");
-function waehle(r, ms, k) { const mo = new Date(ms).getMonth(), p = phase(ms), l = gaeste().filter(([i, , wo]) => (passt(k, i, wo) || st.handy && k.n === "gross" && stufe < 4) && !(st.handy && wo === "hang" && ART[i].cm > (st.ort === "see" ? 58 : 90)) && IDX[bildname(i, "", mo)]).map(([i, g, wo]) => [[i, wo], (+ART[i].j[mo]) * (+ART[i].h[p]) ** 1.5 * g]).filter(x => x[1]); const alle = l.reduce((a, x) => a + x[1], 0); let s = (st.wald ? alle : Math.max(alle, 9)) * r(); for (const [i, g] of l) if ((s -= g) <= 0) return i; return null; }
+function waehle(r, ms, k) { const mo = new Date(ms).getMonth(), p = phase(ms), l = gaeste().filter(([i, , wo]) => (passt(k, i, wo) || st.handy && k.n === "gross" && stufe < 4) && !(st.handy && wo === "hang" && ART[i].cm > (st.ort === "see" ? 58 : 90)) && IDX[bildname(i, "", mo)] && (!st.fluss || O.flussSicht(st, wo))).map(([i, g, wo]) => [[i, wo], (+ART[i].j[mo]) * (+ART[i].h[p]) ** 1.5 * g * (st.fluss && st.handy && !/kolk|hinten/.test(wo) ? .4 : 1)]).filter(x => x[1]); const alle = l.reduce((a, x) => a + x[1], 0); let s = (st.wald ? alle : Math.max(alle, 9)) * r(); for (const [i, g] of l) if ((s -= g) <= 0) return i; return null; }
 function auftritt(k, n) {
   const key = k.n + ":" + n; let b = auftritte.get(key); if (b) return b; const ms = (n * DAUER + versatz(k)) * 1000, r = wurf(k.n, n, "tier"); b = { ms, M: [] }; auftritte.set(key, b); for (const [q] of auftritte) if (auftritte.size > 14) auftritte.delete(q); else break;
-  if (r() > Math.min(1, (st.wald ? k.p : O.OFT[st.ort][k.n === "gross" ? 0 : 1]) * Szene.viel().oft)) return b; if (st.fluss && !O.amFluss) return b; const wahl = waehle(r, ms, k); if (!wahl) return b; let [id, wo] = wahl; const ecke = wo; if (st.alpen) wo = /fels|wand/.test(wo) ? "fels" : ART[id].klein ? "hang" : "feld"; if (wo === "strand" && id === "seehund" && SzKueste.flut(new Date(ms + DAUER * 500)) > .6) wo = "wasser";   // bei Flut liegt niemand auf dem Watt
-  const mo = new Date(ms).getMonth(), wer = gruppe(id, r, mo, st.handy ? wo === "feld" ? 2 : 1 + (wo === "strand") : wo === "hang" ? id === "kaninchen" ? 3 : 2 : 3, wo).filter(w => IDX[bildname(id, w, mo)]), S = wo === "feld" ? st.alpen ? O.almplan(st, r, id, DAUER, ecke) : wegplan(r, id, k) : ortsplan(r, id, k, wo, wer);
-  wer.forEach((w, i) => { const name = bildname(id, w, mo), m = { id, wer: w, name, A: ART[id], I: IDX[name], i, S: [], r: wurf(k.n, n, i), wo, hang: wo === "hang" && S.H }; drehbuch(m, S, wer, mo); if (m.S.length) b.M.push(m); }); return b;
+  if (r() > Math.min(1, (st.wald ? k.p : O.OFT[st.ort][k.n === "gross" ? 0 : 1]) * Szene.viel().oft)) return b; const wahl = waehle(r, ms, k); if (!wahl) return b; let [id, wo] = wahl; const ecke = wo; if (st.alpen) wo = /fels|wand/.test(wo) ? "fels" : ART[id].klein ? "hang" : "feld"; if (wo === "strand" && id === "seehund" && SzKueste.flut(new Date(ms + DAUER * 500)) > .6) wo = "wasser";   // bei Flut liegt niemand auf dem Watt
+  const mo = new Date(ms).getMonth(), wer = gruppe(id, r, mo, st.handy ? wo === "feld" ? 2 : 1 + (wo === "strand") : wo === "hang" ? id === "kaninchen" ? 3 : 2 : 3, wo).filter(w => IDX[bildname(id, w, mo)]), S = st.fluss ? O.flussplan(st, r, id, wo, DAUER, ART[id]) : wo === "feld" ? st.alpen ? O.almplan(st, r, id, DAUER, ecke) : wegplan(r, id, k) : ortsplan(r, id, k, wo, wer);
+  wer.forEach((w, i) => { const name = S.scheibe ? id + "-tauch" : bildname(id, w, mo), m = { id, wer: w, name, A: ART[id], I: IDX[name], i, S: [], r: wurf(k.n, n, i), wo, hang: (wo === "hang" || st.fluss) && S.H, fluss: st.fluss && S.fluss }; drehbuch(m, S, wer, mo); if (m.S.length) b.M.push(m); }); return b;
 }
 
 /* ---------- Ablauf ---------- */
@@ -121,7 +121,8 @@ function ortsplan(r, id, k, wo, wer) {
 /* Bilder einer Haltung samt Zwischenbildern, vom Ausgang her */
 const folge = (m, z) => { const L = []; for (let i = 1; m.I.f[z + "~" + i]; i++) L.push(z + "~" + i); return [m.I.v[z] || "ruhe", ...L, z]; };
 function drehbuch(m, W, alle, mo) {
-  if (W.wo === "wasser" || W.wo === "gasse") return O.imWasser(m, st, W.ende, W); const H = W.H, tf = H ? hangMass : tiefe;
+  if (W.schwimmt) return O.flussWasser(m, st, W);
+  if (W.wo === "wasser" || W.wo === "gasse") return O.imWasser(m, st, W.ende, W); const H = W.H, tf = m.fluss ? () => m.fluss.cm * m.A.cm / laenge(m.A.cm) : H ? hangMass : tiefe;
   const { r, S, I, A, id } = m, D = st.hoch - st.wl, kind = m.wer === "k"; let t = 0, x, y, re, hal = "ruhe";
   const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; };
   /* Haltung halten, alle paar Sekunden zuckt das Ohr oder wechselt das zweite Bild */
@@ -170,7 +171,7 @@ function drehbuch(m, W, alle, mo) {
   const L0 = laenge(A.cm), seite = m.i % 2 ? -1 : 1, rang = Math.ceil(m.i / 2), versatz = q => ({ dx: m.i ? seite * L0 * tf(q.y) * (kind ? .62 + .5 * (rang - 1) : 1.25 * rang) * (.9 + .25 * r()) : 0, dy: m.i ? (kind ? D * .05 * (m.i % 3 ? 1 : -.6) : -seite * D * (.05 + .05 * r())) : 0 }), ziel = q => { const v = versatz(q); if (H) { const X = klemm(q.x + v.dx, H.lo, H.hi); return [X, H.b(X) + klemm(q.y - H.b(q.x) + klemm(v.dy, -5, 5), H.tief * .7, H.tief + H.mehr * 1.3)]; } const X = klemm(q.x + v.dx, st.breit * .19, st.breit * .81); let Y = klemm(q.y + v.dy, st.alpen ? st.kante(X) + D * .05 : st.wl + D * .09, st.boden(X) - 9 * st.s); if (st.alpen) Y = O.umSee(st, X, Y); return [trocken(X, Y), Y]; };
   /* niemand bleibt im Bach stehen, kleine Tiere bleiben auf ihrer Seite */
   const trocken = (X, Y) => { if (H || st.alpen) return X; const b = (st.bach || st.weg)(Y), w = b.b * .5 + L0 * tf(Y) * .62; return A.klein ? Math.max(X, b.x + w) : Math.abs(X - b.x) < w ? b.x + (X < b.x ? -w : w) : X; };
-  const rand = links => { const aus = links ? -L0 * 1.1 - m.i * L0 * .6 : st.breit + L0 * 1.1 + m.i * L0 * .6; if (H) return [aus, H.b(aus) + H.tief]; const tr = st.lichtung?.kletterbaum; if (id === "eichhoernchen" && tr) return null; return [links ? -L0 * 1.3 - m.i * L0 * .6 : st.breit + L0 * 1.3 + m.i * L0 * .6, st.alpen ? O.randY(st, links, m.i) : st.wl + D * (.10 + .05 * ((m.i * .37 + .2) % 1))]; };
+  const rand = links => { const lr = m.fluss ? L0 * tf(y) * 1.1 : L0, aus = links ? -lr * 1.1 - m.i * lr * .6 : st.breit + lr * 1.1 + m.i * lr * .6; if (H) return [aus, H.b(aus) + H.tief]; const tr = st.lichtung?.kletterbaum; if (id === "eichhoernchen" && tr) return null; return [links ? -L0 * 1.3 - m.i * L0 * .6 : st.breit + L0 * 1.3 + m.i * L0 * .6, st.alpen ? O.randY(st, links, m.i) : st.wl + D * (.10 + .05 * ((m.i * .37 + .2) % 1))]; };
   const baum = id === "eichhoernchen" && st.lichtung?.kletterbaum;
   /* Am Stamm: das Bild steht senkrecht, die Füße zum Holz. Oben verschwindet es in der Krone */
   const klettere = auf => { const [n, cm] = I.gang.klettern, k = proCm(m, baum.y), h = baum.oben, um = cm * k * 1.6, z = h / um, d = z * .30, X = baum.x, Y = baum.y; re = auf; stueck(d, u => { const q = klemm(u / d), p = auf ? q : 1 - q, f = q * z % 1 * n, i = Math.floor(f); return { x: X, y: Y - 6 * k - p * h, re: auf, b: "klettern" + i, b2: "klettern" + (i + 1) % n, m: f - i, rot: -Math.PI / 2, stamm: Y, krone: klemm((1 - p) / .10) }; }); x = X - 8 * k; y = Y + 1; re = false; hal = "ruhe"; };
@@ -184,11 +185,13 @@ function drehbuch(m, W, alle, mo) {
   /* Trinken: ans Ufer, Schnauze ans Wasser, zwischendurch sichern */
   const saufe = () => { const y0 = klemm(W.P[durst].y + D * .055 * (m.i % 2 ? m.i : -m.i), bach.von + D * .06, st.boden(bach(W.P[durst].y).x) - 12 * st.s), b = bach(y0), v = A.klein || x > b.x ? 1 : -1, z = { reh: "aesen", hirsch: "aesen", wildschwein: "wuehlen", hase: "fressen", waschbaer: "tasten" }[id] || "schnueffeln", f = I.f[z]; if (!f) return; const vor = (f[2] - f[4]) / I.q * proCm(m, y0), X = b.x + v * (b.b * .5 + vor * .86), S0 = b.x + v * (b.b * .5 - vor * .10);
     gehe(X, y0); dreh(v < 0); for (let i = 0, n = 2 + Math.floor(r() * 2); i < n; i++) { zu(z); const d = 5 + r() * 7, a = t; halte(d); const q = S.at(-1), alt = q.z; q.z = u => ({ ...alt(u), trinkt: { x: S0, y: y0, u } }); zu("ruhe"); if (I.f.wachsam && r() < .5) { zu("wachsam"); halte(1.5 + r() * 2.5); zu("ruhe"); } else guck(); } };
+  /* Am Fluss vom anderen Ufer aus: Schnauze über den Rand des Wassers */
+  const trinke = () => { const z = I.f.aesen ? "aesen" : "schnueffeln", f = I.f[z]; if (!f) return; const vor = (f[2] - f[4]) / I.q * proCm(m, y), X = W.rand - vor * .86 - m.i * vor * .5, X0 = X + vor * .95; gehe(X, H.b(X)); dreh(true); for (let i = 0, n = 2 + Math.floor(r() * 3); i < n; i++) { zu(z); const a = S.length; halte(5 + r() * 8); const q = S[a], alt = q.z, y0 = H.b(X0) + 1; q.z = u => ({ ...alt(u), trinkt: { x: X0, y: y0, u } }); zu("ruhe"); if (I.f.wachsam && r() < .6) { zu("wachsam"); halte(1.5 + r() * 3); zu("ruhe"); } else guck(); } };
   /* erst hinter der Gruppe bis ins Freie, dann zum Platz */
   if (!baum && !H) gehe(st.breit * (W.links ? .20 : .80), y, gangart(!m.i && r() < .3));
   for (let i = 0; i < W.P.length; i++) {
     const [zx, zy] = ziel(W.P[i]), los = W.zeiten[i] + m.i * (.6 + r() * 1.6); if (i) while (t < los) TUN[A.tun](); zu("ruhe"); gehe(zx, zy, gangart(Math.abs(zx - x) > st.breit * .3)); if (m.i && r() < .5) dreh(r() < .5);
-    if (i === durst) saufe();
+    if (i === durst) m.fluss ? trinke() : saufe();
     /* lange Ruhe: hinlegen */
     const bis = i + 1 < W.P.length ? W.zeiten[i + 1] : W.ende; if (I.f.liegen && bis - t > 70 && r() < (kind ? .4 : .22)) { zu("liegen"); halte(Math.min(bis - t - 12, 45 + r() * 60)); zu("ruhe"); }
   }
@@ -219,9 +222,10 @@ function raumtier(m, z, p, lang, sink, neig) {
   raumbild.push({ m, c: k, x: z.x, y: z.y, r, z: e, sink, zug: (z.re ? 1 : -1) * (z.fahrt || 0) * .8, lang: m.A.cm / 100 });
 }
 function male(c, m, z) {
+  if (z.scheibe) return anScheibe(c, m, z);
   if (m.bau) O.bau(c, st, m.bau, klemm(m.u / 4) * klemm((m.S.at(-1).a + m.S.at(-1).d - m.u) / 4)); if (z.weg) return;
   m.blatt = blatt(m.name); if (!m.blatt.da) return; const cm = proCm(m, z.stamm ?? z.y, z), k = cm / m.I.q, d = Math.min(2, devicePixelRatio || 1), p = bildchen(m, z, k, d), ein = klemm((performance.now() - m.blatt.da) / 700), s = z.mass || (m.hang ? hangMass : tiefe)(z.y), wi = st.jahr === "winter", X = z.x, Y = z.y - (z.hoch || 0), lang = m.I.w * cm;
-  const neig = schraege(m, z, lang), sink = z.sink || 0, bild = c => { c.save(); c.translate(X, Y); if (z.rot || neig) c.rotate(z.rot || neig); c.translate(0, sink); c.scale(z.re ? 1 : -1, 1); c.drawImage(p.c, -p.l, -p.o, p.b, p.h); c.restore(); };
+  const neig = schraege(m, z, lang), sink = m.fluss && m.hang ? O.watet(st, m, z.x) : z.sink || 0, bild = c => { c.save(); c.translate(X, Y); if (z.rot || neig) c.rotate(z.rot || neig); c.translate(0, sink); c.scale(z.re ? 1 : -1, 1); c.drawImage(p.c, -p.l, -p.o, p.b, p.h); c.restore(); };
   if (st.schilf && z.nass && window.SzSchilf?.raum?.()) { if (p.o - sink > .5) raumtier(m, z, p, lang, sink, neig); }
   else if (z.nass) { if (p.o - sink > .5) O.wasser(c, st, z, lang, p.o - sink, ein, bild); else if (z.ring == null) return; }
   else { c.save(); if (sink) { c.beginPath(); c.rect(X - lang * 2, Y - lang * 4, lang * 4, lang * 4 + 1); c.clip(); }
@@ -229,8 +233,15 @@ function male(c, m, z) {
   c.globalAlpha = ein * (z.krone ?? 1); bild(c); c.restore(); }
   const h = z.rot ? { x0: X - p.o, x1: X + 4, y0: Y - p.b * .6, y1: Y + p.b * .6 } : { x0: X - (z.re ? p.l : p.b - p.l), y0: Y - p.o + sink, y1: sink ? Y + 1 : Y - p.o + p.h }; h.x1 ??= h.x0 + p.b;
   const bach = st.bach?.(z.y), nass = bach && !z.rot && Math.abs(z.x - bach.x) < bach.b * .5 + lang * .3; if (z.trinkt) kreise(c, z.trinkt.x, z.trinkt.y, z.trinkt.u, s * (.5 + m.A.cm / 160)); else if (nass && z.geht) kreise(c, klemm(z.x, bach.x - bach.b * .3, bach.x + bach.b * .3), z.y, z.a || 0, s * .8);
-  if (!z.rot && !z.hoch && !nass && !sink && !z.oben && !/wasser|gasse|strand/.test(m.wo)) halme(c, m, z, lang, s, ein); verdecken(c, h, z.stamm ?? z.y, z.stamm, m.hang, z.oben);
+  if (!z.rot && !z.hoch && !nass && !sink && !z.oben && !/wasser|gasse|strand/.test(m.wo) && !m.fluss) halme(c, m, z, lang, s, ein); if (m.fluss) { const e = 4 + Math.abs(neig) * lang; if (sink > 1 && !z.nass) kreise(c, X, Y + .5, zuletzt / 2600, lang * .018); SzFlussOrte.davor(c, st, m.fluss.Y, h.x0 - e, h.y0 - e, h.x1 + e, h.y1 + e); } else verdecken(c, h, z.stamm ?? z.y, z.stamm, m.hang, z.oben);
   if (h.x1 > 4 && h.x0 < st.breit - 4) sicht.push({ m, z, k, id: m.id, f: /^[dz]$/.test(m.wer) ? "" : m.wer, ...h, bild: F0(m, z) });
+}
+/* Am Fluss vorn an der Scheibe: unter der Wasserlinie grünlich und gedämpft, darüber wie immer */
+function anScheibe(c, m, z) {
+  m.blatt = blatt(m.name); if (!m.blatt.da) return; const cm = m.fluss.cm, k = cm / m.I.q, d = Math.min(2, devicePixelRatio || 1), p = bildchen(m, z, k, d), a = klemm((performance.now() - m.blatt.da) / 700) * (z.da ?? 1), wl = m.fluss.wl, lang = m.I.w * cm; if (a <= 0) return;
+  if (m.trueb?.von !== m.key) { const t = m.trueb ||= leinwand(1, 1), x = t.getContext("2d"), li = (st.tl || st.h.licht); t.width = p.c.width; t.height = p.c.height; t.von = m.key; x.drawImage(p.c, 0, 0); x.globalCompositeOperation = "source-atop"; x.fillStyle = `rgba(${[74, 104, 84].map((v, i) => Math.round(v * li[i]))},.28)`; x.fillRect(0, 0, t.width, t.height); }
+  const lege = (b, y0, h) => { c.save(); c.beginPath(); c.rect(z.x - lang * 2, y0, lang * 4, h); c.clip(); c.translate(z.x, z.y); if (z.neig) c.rotate(z.neig); c.scale(z.re ? 1 : -1, 1); c.drawImage(b, -p.l, -p.o, p.b, p.h); c.restore(); }; c.save(); c.globalAlpha = a; lege(m.trueb, wl, st.hoch); lege(p.c, 0, wl); c.restore(); O.blasen(c, st, m, z, lang, a);
+  const h = { x0: z.x - (z.re ? p.l : p.b - p.l), y0: z.y - p.o, y1: z.y - p.o + p.h }; h.x1 = h.x0 + p.b; if (a > .4 && h.x1 > 4 && h.x0 < st.breit - 4) sicht.push({ m, z, k, id: m.id, f: m.wer, ...h, bild: F0(m, z) });
 }
 const F0 = (m, z) => m.I.f[z.b] || m.I.f.ruhe;
 /* Kreise auf dem Wasser */
@@ -275,7 +286,7 @@ function treffer(x, y, r = 8) {
   for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(5, (s.x1 - s.x0) * .1), d = Math.hypot(Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), Math.max(s.y0 + ein - (y + w), 0, y + w - s.y1)); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f || undefined, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: false, bf: s.bild, k: s.k, bild: s.m.blatt.img, haltung: /^(sitzen|liegen|gucken|lauschen|maennchen|aufrecht|schwimmen|schauen|atmen)$/.test(s.z.b) ? s.z.b : "ruhe", ganz: s.m.I.f[/^(sitzen|liegen|maennchen|aufrecht|schwimmen|schauen)$/.test(s.z.b) ? s.z.b : "ruhe"], z: { x: s.z.x, y: s.z.y, re: s.z.re, rot: s.z.rot || 0, nass: s.z.nass, sink: s.z.nass ? s.z.sink : 0 }, tiefe: klemm((s.z.y - st.wl) / (st.hoch - st.wl)), untergrund: s.z.rot ? "stamm" : "wiese", m: { b: { n: "tier/" + s.m.name, q: s.m.I.q, L: s.m.I.w }, nur: s.z.rot ? "k" : "", salz: s.m.hang } }; }
   return letzter = best;
 }
-const portraet = (ziel, id, f) => Sammlung.bild(ziel, PFAD, bildname(id, f || (id === "reh" || id === "hirsch" || id === "wildschwein" ? "m" : ""), Szene.jetzt().getMonth()));
+const portraet = (ziel, id, f) => Sammlung.bild(ziel, PFAD, (st?.fluss && /^(otter|biber|waschbaer)$/.test(id) ? () => id : bildname)(id, f || (id === "reh" || id === "hirsch" || id === "wildschwein" ? "m" : ""), Szene.jetzt().getMonth()));
 window.Sammlung?.quelle?.("tier", { ART, treffer, portraet });
 /* Vor wem die Vögel am Boden auffliegen: Fuchs, Marder und die Großen im Gehen. Von und bis in ms, siehe SzVoegel.stoerer */
 function stoert(von, bis) {
