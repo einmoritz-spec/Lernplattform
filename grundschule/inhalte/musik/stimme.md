@@ -6,7 +6,7 @@ kurz: Haltung, Atmung, Einsingen, hohe und tiefe Töne, Kinder-, Frauen- und Mä
 lehrplan: th26-mu-4, th26-mu-5, th26-mu-6, th26-mu-24, th10-mu-1, th10-mu-2, th10-mu-3, th10-mu-24
 werkzeug: lieder:auf-der-mauer+froh-zu-sein+summ-summ-summ
 schlagworte: Stimme, Singen, Einsingen, Atmung, Stimmbildung, Sopran, Alt, Tenor, Bass, Chor, Solo, Duett
-buch: mubst1 1 | mubst3 1 | mubst5 4 | mubst2 1 | mubst20 1 | mubst21 1 | mubst8 9, 27 | mubst7 971, 977–978 | mubst9 1 | mubst10 1 | mubst11 1 | mubst12 1 | mubst13 1 | mubst14 1 | mubst16 1 | mubst17 1 | mubst18 1 | mubst19 1 | mubst15 1 | mubst4 1 | mubst24 1 | mubst22 565 | mubst26 169 | mubst23 580 | mubst25 10
+buch: mubst1 1 | mubst3 1 | mubst5 4 | mubst2 1 | mubst20 1 | mubst21 1 | mubst8 9 | mubst7 976, 977 | mubst9 1 | mubst10 1 | mubst11 1 | mubst12 1 | mubst13 1 | mubst14 1 | mubst16 1 | mubst17 1 | mubst18 1 | mubst19 1 | mubst15 1 | mubst4 1 | mubst24 1 | mubst22 565 | mubst26 169 | mubst23 580 | mubst25 10 | mubst27 1
 ---
 ## Sachinfo
 ### Wie die Stimme entsteht
@@ -14,7 +14,7 @@ Die Stimme entsteht im **Kehlkopf** (Larynx), dem Verbindungsstück zwischen Rac
 
 Etwa in der Mitte des Kehlkopfs liegen die beiden **Stimmlippen**, Falten der Schleimhaut. An ihrem Rand verlaufen die Stimmbänder und die Stimmbandmuskeln. Der Spalt zwischen den Stimmlippen heißt **Stimmritze** (Glottis). Zum Sprechen und Singen werden die Stimmlippen nah zusammengeführt. Die ausströmende Atemluft bringt sie zum Schwingen, und so entsteht der Ton. Je nachdem, wie die Stimmlippen gehalten werden, klingen verschiedene Töne. [[mubst1 1]] [[mubst3 1]]
 
-Die Räume über dem Kehlkopf, also Rachen, Mund und Nase, verändern den Ton und geben ihm seine **Klangfarbe**. Sie wirken als **Resonanzräume**. [[mubst5 4]] Erst zusammen mit den Bewegungen von Zunge und Mund formen sich daraus Sprache und Gesang. [[mubst1 1]]
+Rachen, Mundhöhle und Nasenhöhle verändern den Ton, der im Kehlkopf entsteht. So bekommt die Stimme ihre wechselnden **Klangfarben**. [[mubst5 4]] Erst zusammen mit den Bewegungen von Zunge und Mund formen sich daraus Sprache und Gesang. [[mubst1 1]]
 
 ### Atmung und Haltung
 Die Atembewegungen erzeugen vor allem das **Zwerchfell** und die Zwischenrippenmuskeln. Beim Einatmen weitet sich der Brustkorb, die Lunge dehnt sich und Luft strömt ein. Beim Ausatmen zieht sich die Lunge wieder zusammen. [[mubst2 1]]
@@ -23,38 +23,40 @@ Als Grundlage des Singens und Sprechens wird meist die **Bauchatmung** (Zwerchfe
 
 Wer angespannt ist oder immer in die Brust statt in den Bauch atmet, wendet beim Sprechen leicht zu viel Kraft auf und beansprucht die Stimmlippen stark. Auch eine ungünstige Körperhaltung kann zu Stimmproblemen beitragen. [[mubst3 1]] In einer Stimmtherapie wird deshalb geübt, das Zwerchfell stärker einzusetzen, Sprechen und Atmen aufeinander abzustimmen, Verspannungen zu lockern und die Haltung zu verbessern. [[mubst4 1]]
 
+Beim Singen wird eine aufgerichtete, gestreckte Haltung angestrebt. Lockern lässt sich der Körper durch Ausschütteln, wobei man Kopf, Schultern und Kiefer bewusst hängen lässt. Beim Aufrichten hilft die Vorstellung, wie eine Marionette am Hinterkopf aufgehängt zu sein. Die Schultern werden dabei nicht hochgezogen. [[mubst27 1]]
+
 ### Einsingen und Stimmbildung
-Beim **Einsingen** bereitet man die Stimme mit Übungen auf das Singen vor, zum Beispiel vor einer Probe oder einem Auftritt. [[mubst20 1]] **Stimmbildung** meint die Schulung der Stimme und der beteiligten Muskeln, damit man sie beim Singen und beim ausdrucksvollen Sprechen schonend und zweckmäßig gebrauchen kann. [[mubst21 1]]
+Beim **Einsingen** bereitet man die Stimme mit Übungen auf das Singen vor, zum Beispiel vor einer Probe oder einem Auftritt. [[mubst20 1]] Ein Einsingen im Chor lässt sich aus Bausteinen aufbauen: Körperübungen zu Lockerung, Haltung und Atmung und Singübungen, etwa zu Vokalen, Resonanz und Tonumfang. Dabei geht man vom Leichten zum Schweren und vom geringen zum größeren Tonumfang. [[mubst27 1]]
+
+**Stimmbildung** meint die Schulung der Stimme und der beteiligten Muskeln, damit man sie beim Singen und beim ausdrucksvollen Sprechen schonend und zweckmäßig gebrauchen kann. [[mubst21 1]]
 
 Ein Lied braucht außerdem einen gemeinsamen Anfangston: Die singende Gruppe nimmt ihn zum Beispiel summend auf. [[mubst8 9]]
 
 ### Die Kinderstimme
 Im Kindesalter sind die Stimmlippen von Jungen und Mädchen gleich lang. [[mubst1 1]]
 
-Der **Stimmumfang** ist der Abstand zwischen dem tiefsten und dem höchsten Ton, den jemand hervorbringen kann. In einer Messung sangen 1578 meist ungeschulte Kinder und Jugendliche zwischen 7 und 16 Jahren vorgegebene Töne nach. Ihr Umfang lag bei Mädchen wie Jungen in allen Altersstufen im Mittel bei rund 24 Halbtönen, also zwei Oktaven. [[mubst22 565]] Kinder und Jugendliche, die regelmäßig singen, haben einen größeren Stimmumfang als solche, die nicht singen. Vor allem die obere Grenze liegt bei ihnen höher. Untersucht wurde das an 11- bis 16-Jährigen. [[mubst7 971]]
+Der **Stimmumfang** ist der Abstand zwischen dem tiefsten und dem höchsten Ton, den jemand hervorbringen kann. In einer Messung sangen 1578 meist ungeschulte Kinder und Jugendliche zwischen 7 und 16 Jahren vorgegebene Töne nach. Ihr Umfang lag bei Mädchen wie Jungen in allen Altersstufen im Mittel bei rund 24 Halbtönen, also zwei Oktaven. [[mubst22 565]] Kinder und Jugendliche, die regelmäßig singen, haben einen größeren Stimmumfang als solche, die nicht singen. Vor allem die obere Grenze liegt bei ihnen höher. Untersucht wurde das an 11- bis 16-Jährigen. [[mubst7 976]]
 
 Für das Singen im Grundschulalter wird **F-Dur** als günstige Tonart empfohlen, weil dort die „Stimmheimat“ der Kinder liege. [[mubst8 9]]
 
 ### Stimmwechsel
-In der **Pubertät** wächst der Kehlkopf. Die Stimmlippen werden länger und die Stimme wird tiefer. Vor allem bei Jungen ist das als **Stimmbruch** deutlich zu hören. [[mubst1 1]] Fachlich heißt der Stimmwechsel **Mutation**. [[mubst26 169]]
+In der **Pubertät** wächst der Kehlkopf. Die Stimmlippen werden länger und die Stimme wird tiefer. Vor allem bei Jungen ist das als **Stimmbruch** deutlich zu hören. [[mubst1 1]] Fachlich heißt der Stimmwechsel **Mutation**. [[mubst26 169]] Weil der Kehlkopf erwachsener Männer deutlich größer ist als der von Frauen, haben Männer in der Regel die tiefere Stimme. [[mubst1 1]]
 
-Beim Singen verschiebt sich mit dem Alter vor allem bei Jungen der ganze Bereich nach unten. Zwischen 7 und 16 Jahren sank ihr höchster Ton im Mittel von rund 750 auf 400 **Hertz** (Schwingungen je Sekunde) und ihr tiefster von 195 auf 90 Hertz, beides etwa eine Oktave. Bei Mädchen sank der höchste Ton nur von 755 auf 725 und der tiefste von 200 auf 175 Hertz. [[mubst22 565]] Auch die Sprechstimme wird tiefer. Zwischen 6 und 17 Jahren sank ihre Grundfrequenz bei Mädchen von 223 auf 206 Hertz, bei Jungen von 223 auf 102 Hertz. Bei Jungen fiel sie mit 13,5 Jahren am stärksten ab, bei Mädchen ging sie fast gleichmäßig zurück. Wie weit die Stimme gesunken war, hing mit dem körperlichen Reifestand zusammen, nicht mit dem Körpergewicht oder damit, wie viel die Kinder sangen. [[mubst23 580]]
+Bei Jungen sinkt die mittlere Tonhöhe der Sprechstimme zwischen 6 und 17 Jahren von 223 auf 102 **Hertz** (Schwingungen je Sekunde), also um gut eine Oktave, am stärksten mit 13,5 Jahren. Bei Mädchen sinkt sie nur wenig und fast gleichmäßig. Wie weit die Stimme gesunken ist, hängt mit der körperlichen Reife zusammen. [[mubst23 580]] Auch beim Singen rückt der Stimmumfang der Jungen um etwa eine Oktave nach unten, der der Mädchen nur wenig. [[mubst22 565]]
 
-Der Stimmwechsel gilt als empfindliche Phase der Stimme. [[mubst25 10]] Vor allem bei Jungen ist die Stimme beim Singen dann weniger belastbar. [[mubst7 977–978]] Bei 21 Chorknaben ließen sich Veränderungen der Sprechstimme schon sieben und fünf Monate vor Beginn der Mutation messen. Die Stimme ist demnach bereits etwa ein halbes Jahr vorher eingeschränkt. [[mubst26 169]]
-
-Weil der Kehlkopf erwachsener Männer deutlich größer ist als der von Frauen, haben Männer in der Regel die tiefere Stimme. [[mubst1 1]]
+Der Stimmwechsel ist eine empfindliche Phase. [[mubst25 10]] Vor allem bei Jungen ist die Stimme dann beim Singen weniger belastbar. [[mubst7 977]] Bei Chorknaben war die Stimmfunktion schon etwa ein halbes Jahr vor Beginn der Mutation eingeschränkt. [[mubst26 169]]
 
 ### Stimmlagen
-Singstimmen werden nach ihrer Höhe in **Stimmlagen** eingeteilt. Die Tabelle nennt, welchen Umfang die einzelnen Lagen meist haben. [[mubst9 1]]
+Singstimmen werden nach ihrer Höhe in **Stimmlagen** eingeteilt. [[mubst9 1]]
 
-| Stimmlage | Höhe | wer singt sie | Umfang meist |
-|---|---|---|---|
-| **Sopran** | hoch | Frauen, Kinder | c′ bis a″ |
-| **Mezzosopran** | mittel | Frauen, Kinder | g bis f″ |
-| **Alt** | tief | Frauen, Kinder, auch Männer | g bis e″ (Männer: e bis e″) |
-| **Tenor** | hoch | Männer, selten Frauen | c bis a′ |
-| **Bariton** | mittel | Männer | G bis g′ |
-| **Bass** | tief | Männer | E bis e′ |
+| Stimmlage | Höhe | wer singt sie |
+|---|---|---|
+| **Sopran** | hoch | Frauen, Kinder |
+| **Mezzosopran** | mittel | Frauen, Kinder |
+| **Alt** | tief | Frauen, Kinder, auch Männer |
+| **Tenor** | hoch | Männer, selten Frauen |
+| **Bariton** | mittel | Männer |
+| **Bass** | tief | Männer |
 
 [[mubst9 1]] [[mubst10 1]] [[mubst11 1]] [[mubst12 1]] [[mubst13 1]] [[mubst14 1]]
 
@@ -100,7 +102,6 @@ Zum Schonen gehören Pausen zwischen den Belastungen [[mubst3 1]] und eine ruhig
 ## Unterrichtsideen
 - **Anfangston ansummen** (Kl. 1–4): Die Lehrkraft gibt mit Vorspiel oder durch Ansingen den Anfangston, die Kinder nehmen ihn summend auf. F-Dur wird als Tonart bevorzugt. [[mubst8 9]]
 - **Schön statt laut** (Kl. 1–4): Schönes Singen geht vor lautem Singen. Zum Singen wird ermutigt, nicht gezwungen, und allein singt nur, wer möchte. [[mubst8 9]]
-- **Wetter klingt** (Kl. 1): In einer Einheit zum Winter gestalten die Kinder Wetterklänge: Regen mit den Fingern auf Trommel oder Bank, Wind mit der Stimme, Donner auf der Trommel, Schnee mit der Handfläche über die Bank. [[mubst8 27]] → [Klanggeschichten](#/thema/musik/klanggeschichten)
 
 ## Bücher und Medien
 - gesundheitsinformation.de, „Wie funktioniert der Kehlkopf?“: kurze Erklärung mit Abbildung für die eigene Vorbereitung [[mubst1 1]]
