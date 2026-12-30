@@ -41,7 +41,7 @@ const kurve = (P, n) => { const g = i => P[min(P.length - 1, max(0, i))], L = []
 const gleich = (L, h) => { const A = [L[0]]; let rest = h; for (let i = 1; i < L.length; i++) { let a = L[i - 1], d = hypot(L[i][0] - a[0], L[i][1] - a[1], L[i][2] - a[2]); while (d >= rest) { const t = rest / d; a = a.map((x, m) => mi(x, L[i][m], t)); A.push(a); d -= rest; rest = h; } rest -= d; } A.push(L[L.length - 1]); return A; };
 function hoerner(wer, k) {
   const [bx, by] = k(1.35, wer === "m" ? 2.0 : 1.7), P = wer === "m"
-    ? [[-.1, -.9, .85, 1.42], [.1, 1.4, 1.0, 1.34], [.05, 4.8, 1.55, 1.24], [-1.1, 8.7, 2.45, 1.10], [-3.5, 12.2, 3.4, .94], [-6.8, 14.7, 4.2, .75], [-10.4, 15.7, 4.8, .55], [-13.6, 15.5, 5.0, .33], [-15.3, 14.9, 5.0, .10]]
+    ? [[-.5, -2.3, .72, 1.40], [-.15, -.9, .85, 1.42], [.1, 1.4, 1.0, 1.34], [.05, 4.8, 1.55, 1.24], [-1.1, 8.7, 2.45, 1.10], [-3.5, 12.2, 3.4, .94], [-6.8, 14.7, 4.2, .75], [-10.4, 15.7, 4.8, .55], [-13.6, 15.5, 5.0, .33], [-15.3, 14.9, 5.0, .10]]
     : wer === "w" ? [[-.1, -.7, .72, .74], [.3, 1.2, .85, .70], [.45, 3.6, 1.15, .60], [-.2, 6.2, 1.6, .48], [-1.7, 8.4, 2.05, .34], [-3.6, 9.7, 2.4, .10]] : [[0, -.5, .8, .42], [.1, .5, .9, .36], [.05, 1.5, 1.0, .22], [-.1, 2.1, 1.05, .06]];
   const L = gleich(kurve(P.map(([x, y, z, r]) => [bx + x, by + y, z, r]), 10), wer === "m" ? .40 : .30), n = L.length, haupt = { p: L.map(x => x.slice(0, 3)), r: L.map((x, i) => max(.03, x[3] * (wer === "k" ? 1 : 1 + (i % 4 === 0 ? .05 : -.02)))) };
   if (wer === "k") return [{ ...haupt, farbe: [62, 52, 45], spitze: [84, 74, 64] }];
@@ -58,7 +58,7 @@ function steinbock({ wer, winter: W, name }) {
   const B = bau({
     name, latein: "Capra ibex", laenge_cm: F.laenge_cm, massstab: F.massstab, bauart: "huf",
     rumpf: F.rumpf, hals: F.hals, halsweich: 2.8, halsgelenk: F.halsgelenk, kopfgelenk: k(0, -.3), kopfgross: F.gross, kopfachse: [1, -.12, 0],
-    kopf: H.s.map(([t, q, a, b]) => k(t, q, a, b)), backen: [k(...H.backe[0]), H.backe[1], -F.w], nase: [NA, bock ? [.42, .52, .80] : [.42, .47, .68], -F.w + 6], nasenfarbe: [58, 49, 45],
+    kopf: H.s.map(([t, q, a, b]) => k(t, q, a, b)), backen: [k(...H.backe[0]), H.backe[1], -F.w], nase: [NA, bock ? [.54, .60, .94] : [.42, .47, .68], -F.w + 6], nasenfarbe: [58, 49, 45],
     maul: { x: mund[0], y: x => mund[1] + st * .95 * (x - mund[0]), kinn: kinn[0], dick: bock ? .62 : .50, linie: C.stirn[0], zunge: [k(H.mund + .5, H.mq - .25, 0), [.7, .12, .3]] },
     ohr: { ort: k(...H.ohr), hoch: H.hoch, breit: 1.05, dick: .22, neig: 26, aus: bock ? 52 : 40, dreh: 48, spitz: .7, fein: .4 },
     /* Ziegenauge: helle, gelbbraune Iris, Pupille nicht zu klein, damit der Blick ruhig bleibt */

@@ -22,6 +22,9 @@ const ART = {
   hermelin: { n: "Hermelin", l: "Mustela erminea", cm: 28, j: "222223322222", h: "1232", tun: "hermelin", klein: 1, satz: "Im Winter wird das Hermelin weiß, nur die Schwanzspitze bleibt schwarz." },
   murmeltier: { n: "Alpenmurmeltier", l: "Marmota marmota", cm: 50, j: "000133333000", h: "0232", tun: "murmel", klein: 1, bau: 1, satz: "Bei Gefahr stößt das Murmeltier einen schrillen Pfiff aus. Den Winter verschläft es im Bau." },
   gaemse: { n: "Gämse", l: "Rupicapra rupicapra", cm: 110, j: "332211111223", h: "0333", tun: "aesen", satz: "Bei den Gämsen tragen Männchen und Weibchen Hörner. Im Winter wird das Fell fast schwarz." },
+  steinbock: { n: "Alpensteinbock", l: "Capra ibex", cm: 139, j: "222233333322", h: "0323", f: [["m", "Bock"], ["w", "Steingeiß"], ["k", "Kitz"]], tun: "steinbock", satz: "Die Hörner des Bocks werden bis zu einem Meter lang. Mit seinen Hufen klettert der Steinbock sicher über steile Felsen." },
+  schneehase: { n: "Schneehase", l: "Lepus timidus", cm: 52, j: "222233222222", h: "3313", tun: "hase", klein: 1, satz: "Im Winter ist der Schneehase weiß, im Sommer graubraun. Nur die Ohrspitzen bleiben immer schwarz." },
+  schneemaus: { n: "Schneemaus", l: "Chionomys nivalis", cm: 12, j: "000123333210", h: "1232", tun: "hamster", klein: 1, satz: "Die Schneemaus lebt hoch oben zwischen Steinen. Im Herbst trocknet sie Pflanzen in der Sonne als Vorrat." },
   waschbaer: { n: "Waschbär", l: "Procyon lotor", cm: 56, j: "122333333332", h: "3102", tun: "tasten", klein: 1, satz: "Der Waschbär stammt aus Nordamerika. Sein Futter ertastet er mit den Vorderpfoten." },
   kaninchen: { n: "Wildkaninchen", l: "Oryctolagus cuniculus", cm: 40, j: "223333333222", h: "2313", tun: "hase", klein: 1, bau: 1, satz: "Anders als der Feldhase gräbt das Wildkaninchen einen Bau und lebt dort in Gruppen." },
   feldhamster: { n: "Feldhamster", l: "Cricetus cricetus", cm: 25, j: "000233332000", h: "2303", tun: "hamster", klein: 1, bau: 1, satz: "In seinen Backentaschen trägt der Feldhamster Vorräte in den Bau. Er ist sehr selten geworden." },
@@ -41,6 +44,7 @@ function bildname(id, wer, mo) {
   if (id === "wildschwein") return wer === "k" ? "wildschwein-jung" : "wildschwein" + (wer === "w" ? "-w" : "") + (mo > 3 && mo < 9 ? "-sommer" : "");
   if (id === "fuchs") return wer === "k" ? "fuchs-jung" : "fuchs" + (wi ? "-winter" : "");
   if (id === "hermelin") return id + (mo < 3 || mo > 10 ? "-winter" : ""); if (id === "gaemse") return id + (mo < 4 || mo > 9 ? "-winter" : "");
+  if (id === "steinbock") return id + ({ w: "-w", k: "-jung" }[wer] || "") + (mo < 4 || mo > 9 ? "-winter" : ""); if (id === "schneehase") return id + (mo < 3 || mo > 10 ? "-winter" : mo === 3 || mo > 8 ? "-wechsel" : "");
   if (id === "kegelrobbe") return id + ({ w: "-w", k: "-jung" }[wer] || ""); if (id === "biber") return wer === "z" ? "biber-ast" : id;
   if (id === "eichhoernchen") return wer === "d" ? "eichhoernchen-dunkel" : "eichhoernchen" + (wi ? "-winter" : "");
   return id;
@@ -49,6 +53,8 @@ function bildname(id, wer, mo) {
 function gruppe(id, r, mo, n, wo) {
   if (id === "reh" && st.wiese && n > 2 && (mo > 10 || mo < 2)) return ["w", "m", "w", "w"].slice(0, 3 + (r() < .5));   // im Winter stehen Rehe in Sprüngen auf der Wiese
   if (id === "biber") return [wo === "wasser" && r() < .6 ? "z" : ""]; if (id === "gaemse") return r() < .5 && n > 1 ? ["", ""] : [""]; if (id === "murmeltier") return r() < .6 && n > 1 ? ["", ""] : [""];
+  /* Steinböcke: Böcke unter sich, Geißen mit Kitzen (geboren im Juni), zusammen nur zur Brunft im Dezember und Januar */
+  if (id === "steinbock") { const brunft = mo > 10 || mo < 1, x = r(); return (brunft && x < .5 ? ["m", "w", "w"] : x < .5 ? ["m", "m", "m"] : mo > 4 || mo < 3 ? ["w", "k", "w"] : ["w", "w"]).slice(0, Math.min(n, 1 + Math.floor(r() * 2.6))); }
   if (id === "kaninchen") return ["", "", ""].slice(0, Math.min(n, 1 + Math.floor(r() * 3))); if (id === "seehund") return wo === "strand" && n > 1 && r() < .6 ? ["", ""] : [""]; if (id === "schweinswal") return n > 1 && r() < .4 ? ["", ""] : [""];
   if (id === "kegelrobbe") return mo > 9 || mo < 1 ? ["w", "k"] : r() < .4 ? ["m"] : ["w"];
   if (id === "reh") return mo > 4 && mo < 9 && r() < .6 ? ["w", ...(mo > 5 ? r() < .4 && n > 2 ? ["k", "k"] : ["k"] : ["k"])] : mo === 6 || mo === 7 ? r() < .6 ? ["w", "m"] : ["m"] : mo > 9 || mo < 3 ? ["w", "m", "w"].slice(0, Math.min(n, 2 + (r() < .5))) : r() < .5 ? ["m"] : ["w", "m"];
@@ -57,7 +63,7 @@ function gruppe(id, r, mo, n, wo) {
   if (id === "fuchs") return mo > 3 && mo < 7 && r() < .55 ? ["", "k", "k"].slice(0, n) : [""];
   if (id === "eichhoernchen") return [r() < .22 ? "d" : ""]; return [""];
 }
-const TEMPO = { schritt: { reh: 1.15, hirsch: 1.45, wildschwein: .95, fuchs: .85, dachs: .72, igel: .5, biber: .85, otter: .6, murmeltier: .5, gaemse: 1.1, waschbaer: .75, feldhamster: .36, luchs: 1.05, wolf: 1 }, trab: .62, sprung: { hase: .52, eichhoernchen: .36, marder: .46, hermelin: .34, kaninchen: .44 }, klettern: .34 };   // Sekunden je Umlauf
+const TEMPO = { schritt: { reh: 1.15, hirsch: 1.45, wildschwein: .95, fuchs: .85, dachs: .72, igel: .5, biber: .85, otter: .6, murmeltier: .5, gaemse: 1.1, steinbock: 1.25, waschbaer: .75, feldhamster: .36, schneemaus: .24, luchs: 1.05, wolf: 1 }, trab: .62, sprung: { hase: .52, schneehase: .5, eichhoernchen: .36, marder: .46, hermelin: .34, kaninchen: .44 }, klettern: .34 };   // Sekunden je Umlauf
 
 /* ---------- Zustand ---------- */
 let pflanzen = { t: -1e9, l: [] }, IDX = null, holt = null, st = null, T = 0, basis = 0, stand = 0, sicht = [], schluessel = "", letzter = null, zuletzt = 0, fehlt = false; const blaetter = new Map(), auftritte = new Map();
@@ -130,6 +136,8 @@ function drehbuch(m, W, alle, mo) {
   const guck = () => { zu("gucken"); halte(1.2 + r() * 3); zu("ruhe"); }, schritte = s => nah((r() < .75 ? re ? 1 : -1 : re ? -1 : 1) * laenge(A.cm) * tf(y) * (s + r() * s));
   const TUN = {
     aesen: () => w([6, () => { zu("aesen"); for (let i = 0, n = 2 + r() * 5; i < n; i++) { halte(.8 + r() * 2.4); if (I.f.aesen2) { zu("aesen2"); halte(.5 + r() * 1.4); zu("aesen"); } } }], [2, () => { zu("wachsam"); halte(1.5 + r() * 4); zu("ruhe"); }], [1.6, guck], [1.2, () => { zu("ohren"); halte(.25); zu("ruhe"); halte(1 + r() * 2); }], [2.4, () => schritte(.45)], [id === "hirsch" && m.wer === "m" && (mo === 8 || mo === 9) ? 4 : 0, () => { zu("roehren"); for (let i = 0; i < 2; i++) { halte(1.4 + r()); zu("roehren2"); halte(.7 + r() * .6); zu("roehren"); } zu("ruhe"); }]),
+    /* Steinböcke liegen lange und käuen wieder, zwischendurch äsen und sichern sie */
+    steinbock: () => w([4, () => { zu("aesen"); halte(4 + r() * 9); zu("ruhe"); }], [kind ? .6 : 2.2, () => { zu("liegen"); halte(18 + r() * 40); zu("ruhe"); }], [2.4, () => { zu("wachsam"); halte(2 + r() * 6); zu("ruhe"); }], [1.4, guck], [kind ? 3.2 : 1.8, () => schritte(kind ? .9 : .5)]),
     wuehlen: () => w([7, () => { zu("wuehlen"); for (let i = 0, n = 3 + r() * 6; i < n; i++) { halte(.25 + r() * .9); zu("wuehlen2"); halte(.15 + r() * .5); zu("wuehlen"); } }], [1.4, () => { zu("sichern"); halte(1.5 + r() * 3); zu("ruhe"); }], [1.2, guck], [1, () => { zu("ohren"); halte(.25); zu("ruhe"); halte(.6 + r()); }], [2.6, () => schritte(.4)]),
     schnueffeln: () => w([6, () => { zu("schnueffeln"); for (let i = 0, n = 2 + r() * 5; i < n; i++) { halte(.4 + r() * 1.2); if (I.f.schnueffeln2) { zu("schnueffeln2"); halte(.2 + r() * .6); zu("schnueffeln"); } } }], [I.f.sichern ? 1.6 : 0, () => { zu("sichern"); halte(1.5 + r() * 3); zu("ruhe"); }], [1.2, guck], [id === "igel" ? .25 : 0, () => { zu("kugel"); halte(9 + r() * 12); zu("ruhe"); }], [4, () => schritte(.8)]),
     marder: () => w([4, () => { zu("schnueffeln"); halte(1 + r() * 3); zu("ruhe"); }], [2.4, () => { zu("sichern"); halte(2 + r() * 5); zu("ruhe"); }], [1.4, guck], [4, () => schritte(1.4)]),
