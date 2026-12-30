@@ -112,6 +112,8 @@ function lage() {
 function grundTon() {
   const h = st.h, F = h.farben; if (dunkel) return mix([24, 27, 33], F[0], .28);
   if (st.zeit && h.H < -3.2) return mix(mix([20, 27, 52], F[0], .4), h.schein, .10 * (1 - h.nacht));
+  /* Schilf am Handy: Das Wasser läuft unter den Fächern ruhig weiter, hell genug für dunkle Schrift */
+  if (st.schilf && st.jahr) return mix(mix(mix(F[1], F[2], .5), { fruehling: [150, 170, 156], sommer: [142, 166, 150], herbst: [176, 160, 128], winter: [172, 184, 192] }[st.jahr], .42), [249, 248, 245], .34);
   return mix(mix([249, 248, 245], F[2], .22 - .10 * h.tief), h.schein, .10 * h.tief);
 }
 const gdunkel = () => lum(st.grund) < .3;
