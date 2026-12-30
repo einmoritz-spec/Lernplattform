@@ -48,9 +48,9 @@ function lage(st) {
 const geholt = new Map();
 /* true, wenn das Bild da ist oder nicht kommt */
 function bilder(st, dann) {
-  const n = lage(st).baum, k = n + "-" + st.jahr; let e = geholt.get(k); if (e) return e.fertig; const img = new Image(); e = { img: null, fertig: false }; geholt.set(k, e);
-  const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(k), 60000); dann(); }; img.src = `${BILDORT}bilder/wald/specht-${k}.webp?${BAUM[n].b[st.jahr][5]}`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return false;
+  const n = lage(st).baum, k = n + "-" + st.jahr, e = geholt.get(k); if (e) return e.fertig; geholt.set(k, SzGrund.hole(`${BILDORT}bilder/wald/specht-${k}.webp?${BAUM[n].b[st.jahr][5]}`, dann)); return false;
 }
+const da = st => !!geholt.get(lage(st).baum + "-" + st.jahr)?.img;
 /* Feine Bilder für das Heranzoomen: der Stamm um die Höhlen und, wenn es ihn gibt, der Ast. Liefert { fertig, L: [{ img, m }] } */
 function nahBild(st) {
   const n = lage(st).baum, B = BAUM[n].b, wi = st.jahr === "winter", N = [wi && B["nah-winter"] ? "nah-winter" : "nah", "ast-" + st.jahr].filter(k => B[k]), k = n + N.join(); let e = geholt.get(k); if (e) return e; e = { fertig: false, L: [] }; geholt.set(k, e);
@@ -172,5 +172,5 @@ function spaene(c, e, u, st) { const r = wurf(e.a), li = st.h.licht; c.fillStyle
 function nah(st, z, s0) {
   if (!st?.wald) return null; const S = lage(st), h = (S.y - z.y) / S.k, l = S.rand(h), r = S.rand(h, 1); const nahe = 4 + S.k * .05; if (!z.ast && (z.x < l - nahe || z.x > r + nahe)) return null;   /* sonst klettert er an der Kiefer daneben */   return { baum: S.baum, links: (l - z.x) / s0, rechts: (r - z.x) / s0, L: S.L, kante: (d, v) => (S.rand((S.y - z.y - d * s0) / S.k, v) - z.x) / s0, innen: z.loch && { dx: (z.loch.x - z.x) / s0, dy: (z.loch.y - z.y) / s0 } };
 }
-return { ART, plan, stand, lage, bilder, nahBild, male, loch, plaetze, besitzer, besuch, imLoch, oeffnung, dunkel, spaene, nah };
+return { ART, plan, stand, lage, da, bilder, nahBild, male, loch, plaetze, besitzer, besuch, imLoch, oeffnung, dunkel, spaene, nah };
 })();
