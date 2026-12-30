@@ -1,0 +1,13 @@
+/* Herbstzeitlose, Colchicum autumnale: im Herbst blüht sie ohne Blätter, die blass rosalila Blüten stehen auf langen weißlichen Röhren direkt aus dem Boden, sechs schmale Blütenblätter, sechs Staubblätter mit orangegelben Beuteln, drei fadendünne Griffel */
+Pflanze3D.art("herbstzeitlose", { h: 14, nah: 8.5, bau(P, { g, b, v, s, klein }) {
+  const Z = Pflanze3D, { stengel, abgang, schiebe, mi, misch } = Z, z = () => P.z(), F = klein ? 1.25 : 1;
+  const S = [[0, 0, 1.2, 1, 1], [1.1, .3, .15, .86, .85], [-1.0, .2, 2.9, .78, .7], [.2, -.9, 4.4, .92, .15]].slice(0, klein ? 1 : 4);
+  S.forEach(([x, y, a, h, off], i) => {
+    const o = b * off, zu = [Math.cos(a), 0, Math.sin(a)], H = 9.2 * h * mi(.4, 1, g), w = i ? .22 : .06, um = v * (i % 2 ? .9 : .6), B = stengel([x * .7, 0, y * .7], [zu[0] * w, 1, zu[2] * w], H, { bieg: .10 + um, zu, wackel: .012, z });
+    P.stiel(B, { r: u => (.18 - .03 * Math.pow(u, 5)) * (klein ? 1.5 : 1), farbe: ["#f3efe2", "#f1ebec", "#e6d3e6"], seiten: 10, durch: .4, glanz: .3 });
+    const K = B.bei(1), L = 5.0 * F * h ** .4 * mi(.6, 1, b); if (!i) P.merke(schiebe(K, L * .42).p); const vo = Math.atan2(Z.S(K)[2], K.N[2]), alt = v > .6, f = ["#f1e9ee", "#e6cfea", "#d9b8e4", "#d0abdf", "#cba4dc"].map(c => alt ? misch(c, "#cbb08e", .35) : c);
+    for (const e of [1, 0]) P.kranz(schiebe(K, -.6 * F), { n: 3, l: (L + .6) * (e ? .92 : 1), b: L * (e ? .27 : .32) * mi(.8, 1, b), ab: .165 * F * (klein ? 1.3 : 1), versatz: e * Math.PI / 3 + vo + .45, winkel: mi(.14, .24, o), bogen: mi(-.22, e ? .50 : .72, o) + v * .2, bogenab: .6, mulde: mi(.8, .34, o), form: u => .22 + .78 * Math.pow(Math.sin(Math.PI * Math.min(1, Math.pow(u, 1.0) * .56 + .01)), 1.35) * Math.pow(1 - Math.pow(u, 5), .6) - .22 * Math.pow(u, 4), farbe: f, unten: f.map(c => misch(c, "#f8eef8", .45)), ader: "strich", adern: 13, stark: .28, aderfarbe: "#a673b8", glanz: .35, durch: .85, nu: 18, nv: 5, wirr: .14, streu: .15 });
+    if (o < .3) return; for (let j = 0; j < 6; j++) { const q = abgang(K, j * 1.047 + vo + .5, mi(.06, .20, o), .08 * F), l = (j % 2 ? 1.5 : 1.8) * F, E = P.stiel(stengel(q.p, q.T, l, { bieg: .22, zu: Z.v.m(q.N, -1) }), { r: [.045 * F, .02 * F], farbe: ["#f0c05a", "#f3e9ee", "#efe2ee"], seiten: 5, glieder: 5 }).bei(1); P.kugel(Z.ort(E.p, Z.v.p(E.N, E.T, .6), E.T), .075 * F, { hoch: 4.2, farbe: "#eb9f22", seiten: 7, glieder: 5 }); }
+    for (let j = 0; j < 3; j++) { const q = abgang(K, j * 2.094 + a + .5, .12, .05); P.stiel(stengel(q.p, q.T, 2.6 * F, { bieg: .5, zu: Z.v.m(q.N, -1) }), { r: .022 * F, farbe: ["#f3ecf0", "#e6cfe4", "#a5568e"], seiten: 5, glieder: 10 }); }
+  });
+} });
