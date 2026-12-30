@@ -1,0 +1,20 @@
+/* Watvögel mit Küken (js/szene-kueken.js). Aufruf: python3 -m http.server 8765 (im Hauptordner), dann NODE_PATH=… node grundschule/tools/test/startseite_kueken_test.js
+   Küken nur in ihrer Zeit, sie fliegen nie, niemand springt oder taucht mitten im Bild auf, alle Bilder da, die Familie bleibt mindestens 15 Minuten beisammen */
+const { chromium } = require("playwright"); let schlecht = 0; const ok = (b, t, z = "") => { console.log(b ? "ok    " : "FEHLER", t, b ? "" : z); if (!b) schlecht++; };
+const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class extends D { constructor(...a) { a.length ? super(...a) : super(D.now() + o); } static now() { return D.now() + o; } }; };
+(async () => {
+  const b = await chromium.launch(), lauf = async ([typ, ort]) => {
+    const h = typ === "h", c = await b.newContext({ viewport: h ? { width: 390, height: 844 } : { width: 1440, height: 900 }, isMobile: h, hasTouch: h, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE" }), p = await c.newPage(), fehler = []; p.on("pageerror", e => fehler.push(e.message)); p.on("console", m => /Vögel/.test(m.text()) && fehler.push(m.text()));
+    await p.addInitScript(ZEIT, "2027-06-02T10:00"); await p.addInitScript(o => localStorage.setItem("gsp.szene", JSON.stringify({ ort: o, tiere: false })), ort); await p.goto("http://localhost:8765/grundschule/index.html#/"); await p.waitForSelector("#szHimmel.da"); await p.waitForTimeout(1200);
+    const r = await p.evaluate(() => {
+      const V = SzVoegel, F = new Set(), arten = {}, szenen = {}, B = innerWidth, unten = document.querySelector("#szHimmel").getBoundingClientRect().height; let n = 0, fenster = 0; const drin = z => z && z.x > -30 && z.x < B + 30 && z.y < unten + 25;
+      for (const k of V.KANAL.filter(k => /^[bu]$/.test(k.n))) for (let tag = 0; tag < 110; tag += 3) { const t0 = +new Date(2027, 3, 10 + tag, 6) / 1000; for (let i = 0; i < 42 && n < 28 && n <= tag / 4; i += 2) {
+        const nr = Math.floor(t0 / k.d) + i + tag % 2, e = V.besuch(k, nr), A = e.M[0]; fenster++; if (!A?.familie) continue; n++; arten[A.id] = (arten[A.id] || 0) + 1; for (const [s] of A.folge) szenen[s] = (szenen[s] || 0) + 1;
+        if (SzKueken.alter(A.id, new Date(e.ms)) === null) F.add("falsche Zeit " + A.id); if (!e.M.some(m => m.kueken)) F.add("ohne Küken"); if (A.t - A.S[0].a < 900) F.add("zu kurz " + A.id + " " + Math.round(A.t)); if (A.t > k.d + 90) F.add("zu lang " + A.id + " " + Math.round(A.t));
+        for (const m of e.M) { let v = null; m.S.forEach((s, j) => { if (j && Math.abs(s.a - m.S[j - 1].a - m.S[j - 1].d) > .001) F.add("Lücke " + m.id); for (let u = 0; ; u += .07) { const q = Math.min(u, s.d), z = s.z(q), w = `${m.id}${m.kueken ? "-jung" : ""} ${z?.fr} Stück ${j}`; if (!z || !isFinite(z.x + z.y + z.s) || !m.b.F[z.fr]) { F.add("kaputt " + w); break; } if (z.luft) F.add("fliegt " + w); if (!v && drin(z)) F.add("erscheint im Bild " + w); if (v && drin(z)) { const d = Math.hypot(z.x - v.x, z.y - v.y); if (d > 18) F.add(`springt ${Math.round(d)} ${w}`); if (Math.abs(z.s - v.s) > .05) F.add(`Größe springt ${[v.s, z.s, v.x, z.x, v.y, z.y].map(x => +x.toFixed(2))} ${w}`); } v = z; if (q >= s.d) break; } }); if (drin(v)) F.add("endet im Bild " + m.id + (m.kueken ? "-jung " : " ") + [v.x, v.y].map(Math.round)); }
+      } } return { F: [...F].slice(0, 10), nF: F.size, n, fenster, arten, szenen }; });
+    const wo = `${h ? "Handy" : "Computer"}, ${ort}`; if (h && ort === "see") ok(!r.n, `${wo}: keine Familie, die Böschung ist zu schmal`); else ok(r.n > 5 && !r.nF && !fehler.length, `${wo}: ${r.n} Familien in ${r.fenster} Fenstern, ${Object.entries(r.arten).map(x => x.join(" ")).join(", ")} | ${Object.entries(r.szenen).map(x => x.join(" ")).join(", ")}`, JSON.stringify([r, fehler], null, 1)); await c.close();
+  };
+  const L = ["wiese", "kueste", "wald", "see"].flatMap(o => [["d", o], ["h", o]]); await Promise.all([0, 1, 2, 3].map(async i => { for (let j = i; j < L.length; j += 4) await lauf(L[j]); }));
+  await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles in Ordnung"); process.exit(schlecht ? 1 : 0);
+})();
