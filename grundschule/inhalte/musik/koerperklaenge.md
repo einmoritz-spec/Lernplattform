@@ -6,11 +6,11 @@ kurz: Körperklänge und Bodypercussion.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-9, th26-mu-27, th10-mu-4, th10-mu-5
 werkzeug: rhythmus:koerper
 schlagworte: Bodypercussion, Klanggesten, Klatschen, Patschen, Stampfen, Schnipsen, Rhythmus
-buch: mubtalsa 9, 29 | mucmorz 2, 3 | mucdwperk 1 | mucorfkp 1 | muabrun 78–82, 91, 97 | muckowa 35 | mucdwkla 1 | mucdwpat 1 | mucdwsta 1 | mucdwsni 1 | kintsch 11, 12, 21 | mucschli 1 | mucbaehr 432, 433, 436 | muckugl 182, 183–185 | mudflpm 15, 19, 21
+buch: muawege 9, 29 | mucmorz 2, 3 | mucdwperk 1 | mucorfkp 1 | muabrun 78–82, 91, 97 | muckowa 35 | mucdwkla 1 | mucdwpat 1 | mucdwsta 1 | mucdwsni 1 | kintsch 11, 12, 21 | mucschli 1 | mucbaehr 432, 433, 436 | muckugl 182, 183–185 | mudflpm 15, 19, 21
 ---
 ## Sachinfo
 ### Der Körper als Instrument
-Der eigene Körper lässt sich als Instrument verwenden, als **Körperinstrument**. [[mubtalsa 9]] Seine Klänge heißen **Körperklänge**: Man kann klatschen, schnipsen, patschen, die Hände aneinander reiben, auf den Körper klopfen oder stampfen. [[mucmorz 2]]
+Der eigene Körper lässt sich als Instrument verwenden, als **Körperinstrument**. [[muawege 9]] Seine Klänge heißen **Körperklänge**: Man kann klatschen, schnipsen, patschen, die Hände aneinander reiben, auf den Körper klopfen oder stampfen. [[mucmorz 2]]
 
 **Perkussion** meint in der Musik nicht nur das Spiel und die Geräusche von Schlag- und Effektinstrumenten, sondern auch rhythmische Geräuschfolgen, die mit Körper oder Stimme erzeugt werden und solche Instrumente nachahmen. [[mucdwperk 1]] Das rhythmische Spiel mit dem Körper heißt **Körperperkussion** oder **Bodypercussion**. [[mucorfkp 1]] In der Musikdidaktik werden dabei zum Beispiel Sprechverse und rhythmische Muster in Körperklänge umgesetzt. [[muabrun 79, 82]]
 
@@ -51,8 +51,8 @@ Schon die frühen Aufzeichnungen von Liedern der Afroamerikaner in Noten glichen
 - **Sprechvers wird Körperstück** (Kl. 1–4): Sprechverse, Gedichte oder Raps werden in Stücke mit Körperklängen umgewandelt oder damit begleitet; Kleingruppen finden eigene Lösungen. [[muabrun 79]] → [Sprechverse und Rap](#/thema/musik/sprechverse-rap)
 - **Verbotenes Muster** (Kl. 2–4): Die Lehrkraft spricht Rhythmusmuster vor, die Klasse spricht sie nach. Ein vorher vereinbartes Muster darf nur gedacht werden; anschließend kann es nach jeder Liedstrophe geklatscht und später auf Stampfen, Klatschen und Schnipsen verteilt werden. [[mucbaehr 433]]
 - **Wörter mit dem Körper darstellen** (Kl. 1–2): Wörter werden mit Körperinstrumenten rhythmisch dargestellt, dabei werden betonte und unbetonte Silben unterschieden. [[mudflpm 19]]
-- **Erst Körper, dann Instrumente** (Kl. 2–4): Beim Arrangieren wird zuerst mit Sprechen, Klatschen und Stampfen gearbeitet, dann setzen Instrumentengruppen nacheinander ein. Am Ende wird nacheinander ausgeblendet; Beginn und Ende brauchen eindeutige Zeichen. [[mubtalsa 9]] → [Orff-Instrumente](#/thema/musik/orff)
-- **Peitschenknall in der Schlittenfahrt** (Kl. 1–2): Zur „Musikalischen Schlittenfahrt“ spielt eine Gruppe die Peitsche durch Klatschen in die Hände. [[mubtalsa 29]]
+- **Erst Körper, dann Instrumente** (Kl. 2–4): Beim Arrangieren wird zuerst mit Sprechen, Klatschen und Stampfen gearbeitet, dann setzen Instrumentengruppen nacheinander ein. Am Ende wird nacheinander ausgeblendet; Beginn und Ende brauchen eindeutige Zeichen. [[muawege 9]] → [Orff-Instrumente](#/thema/musik/orff)
+- **Peitschenknall in der Schlittenfahrt** (Kl. 1–2): Zur „Musikalischen Schlittenfahrt“ spielt eine Gruppe die Peitsche durch Klatschen in die Hände. [[muawege 29]]
 - **Mitspielsatz mit Zeichen** (Kl. 3–4): Zu einem Stück wie dem Rigaudon aus Händels „Wassermusik“ wird nach Zeichen gepatscht, leise gestampft und geschnipst. So wird auch die Form des Stücks erlebbar. [[muabrun 91]]
 - **Eigene Muster erfinden** (Kl. 3–4): Mit einem Grundvorrat an Mustern erfinden die Kinder Eigenes, zum Beispiel ein Rondo oder eine Choreografie aus Körperklängen. [[muabrun 82]] → [Formen in der Musik](#/thema/musik/formen)
 
@@ -73,6 +73,6 @@ Schon die frühen Aufzeichnungen von Liedern der Afroamerikaner in Noten glichen
 
 ## Bücher und Medien
 - Brunner, „Beispiele für einen Aufbauenden Musikunterricht in der Grundschule“: Rhythmusarbeit mit dem Körper, Rhythmussilben und ein Mitspielsatz, frei lesbar bei peDOCS [[muabrun 78–82, 91]]
-- LISA Sachsen-Anhalt, „Wege zur Musik“: Unterrichtseinheiten für Klasse 1 bis 4 mit methodischen Hinweisen [[mubtalsa 9]]
+- LISA Sachsen-Anhalt, „Wege zur Musik“: Unterrichtseinheiten für Klasse 1 bis 4 mit methodischen Hinweisen [[muawege 9]]
 - Keetman, „Elementaria“ (1970): Lehrbuch, das die Übungen mit Klanggesten aufnimmt [[mucorfkp 1]]
 - Reiter, „Body Percussion 1. Rhythmisches Basistraining & Percussion-Arrangements“ (Helbling, 1998), genannt im Literaturverzeichnis von Brunner [[muabrun 97]]

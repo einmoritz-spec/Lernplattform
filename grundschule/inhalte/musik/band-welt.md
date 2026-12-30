@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Schlagzeug, E-Gitarre, Bass, Keyboard, Folkloreinstrumente.
 lehrplan: th26-mu-13, th26-mu-25, th10-mu-13, th10-mu-25
 schlagworte: Band, Schlagzeug, E-Gitarre, E-Bass, Keyboard, Gesang, Tonabnehmer, Verstärker, Synthesizer, Theremin, Hornbostel-Sachs, Idiophon, Membranophon, Chordophon, Aerophon, Elektrophon, Djembe, Mbira, Oud, Sitar, Didgeridoo, Yidaki, Dudelsack, Weltmusik, Folklore
-buch: muadband 1 | muadfront 1 | muadschlg 1 | muadtrom 1 | muadebass 1 | muadegit 1 | muadlead 1 | muadkeyb 1 | muadreso 1 | muapjrock 76 | muadmsala 11, 12 | muadhamm 1 | muadther 1 | muadtrau 1 | muadsynth 1 | muahsbas 1 | muaisko 1 | muadephon 1 | muaounes 1 | muadsitar 1 | muambira 1 | muagrinn 1 | muaaiats 1 | muaddudel 1 | muadmmus 1 | muadidio 1 | mubtahh 11 | muadtomt 1 | muadbassg 1 | muadrhgit 1 | muadbagl 3, 7, 10 | muadcajon 1 | muadrockb 1 | muadmimin 1 | muadmimfa 1 | mualhdrum 1
+buch: muadband 1 | muadfront 1 | muadschlg 1 | muadtrom 1 | muadebass 1 | muadegit 1 | muadlead 1 | muadkeyb 1 | muadreso 1 | muapjrock 76 | muadmsala 11, 12 | muadhamm 1 | muadther 1 | muadtrau 1 | muadsynth 1 | muahs 1 | muaisko 1 | muadephon 1 | muaounes 1 | muadsitar 1 | muambira 1 | muagrinn 1 | muaaiats 1 | muaddudel 1 | muadmmus 1 | muadidio 1 | mubtahh 11 | muadtomt 1 | muadbassg 1 | muadrhgit 1 | muadbagl 3, 7, 10 | muadcajon 1 | muadrockb 1 | muadmimin 1 | muadmimfa 1 | mualhdrum 1
 ---
 
 ## Sachinfo
@@ -35,7 +35,7 @@ Das erste **elektromechanische** Musikinstrument erfand Thaddeus Cahill. Er bega
 Sobald es elektronische Verstärker gab, entstanden **elektronische** Instrumente. Lev Termen erregte 1921 in Moskau Aufsehen mit dem später **Theremin** genannten Instrument. [[muadmsala 12]] Es hat Antennen, in deren elektrischem Feld man durch Handbewegungen Töne erzeugt. [[muadther 1]] Beim **Trautonium** drückt man statt Tasten gespannte Drähte nieder und schließt so einen Stromkreis. [[muadtrau 1]] Ein **Synthesizer** erzeugt Klänge und Geräusche mit aufeinander abgestimmten elektronischen Bauteilen. [[muadsynth 1]]
 
 ### Alle Instrumente ordnen: Hornbostel und Sachs
-Erich von Hornbostel und Curt Sachs veröffentlichten 1914 eine Systematik der Musikinstrumente. [[muahsbas 1]] Sie fragt vor allem, **wie der Klang entsteht**, und weniger, wie man das Instrument spielt. [[muaisko 1]]
+Erich von Hornbostel und Curt Sachs veröffentlichten 1914 eine Systematik der Musikinstrumente. [[muahs 1]] Sie fragt vor allem, **wie der Klang entsteht**, und weniger, wie man das Instrument spielt. [[muaisko 1]]
 
 | Klasse | Was schwingt? | Beispiele |
 |---|---|---|
@@ -45,7 +45,7 @@ Erich von Hornbostel und Curt Sachs veröffentlichten 1914 eine Systematik der M
 | **Aerophone** | die Luft selbst | Flöte, Trompete, Didgeridoo |
 | **Elektrophone** | der Klang wird elektronisch erzeugt | Theremin, Synthesizer |
 
-[[muahsbas 1]] [[muadidio 1]] [[muadephon 1]] [[muaisko 1]]
+[[muahs 1]] [[muadidio 1]] [[muadephon 1]] [[muaisko 1]]
 
 Hornbostel und Sachs wollten ein Schema, das nicht auf die Instrumente einer einzigen Kultur zugeschnitten ist. Weil es nach der Klangerzeugung fragt, werden die Instrumente der europäischen Kunstmusik weniger bevorzugt. [[muaisko 1]]
 
@@ -89,7 +89,7 @@ Der **Dudelsack** oder die **Sackpfeife** ist ein Blasinstrument mit einem Winds
 - „Eine E-Gitarre ist einfach eine Gitarre, die auch ohne Strom laut klingt.“ Ihr fehlt der Resonanzkörper, unverstärkt hört man sie kaum. [[muapjrock 76]]
 - „Ein Keyboard ist dasselbe wie ein Klavier.“ Das Keyboard ist ein elektronisches Instrument, das viele verschiedene Klänge nachbilden kann. [[muadkeyb 1]]
 - „Didgeridoo ist der ursprüngliche Name.“ Das Wort wurde erst in den 1920er Jahren geprägt, die Yolŋu nennen ihr Instrument Yidaki. [[muaaiats 1]]
-- „Instrumente ordnet man danach, ob man sie bläst, zupft oder schlägt.“ Die Systematik von Hornbostel und Sachs fragt vor allem, wie der Klang entsteht. Auch ein gezupftes Instrument kann ein Idiophon sein. [[muaisko 1]] [[muahsbas 1]]
+- „Instrumente ordnet man danach, ob man sie bläst, zupft oder schlägt.“ Die Systematik von Hornbostel und Sachs fragt vor allem, wie der Klang entsteht. Auch ein gezupftes Instrument kann ein Idiophon sein. [[muaisko 1]] [[muahs 1]]
 
 ## Unterrichtsideen
 - **Rockschlag am eigenen Körper**: Die Bassdrum stampft der rechte Fuß, die Snare ist ein Schlag der linken Handfläche auf den rechten Oberschenkel, die Hi-Hat ein Tippen der rechten Fingerspitzen auf den linken Oberschenkel. Zuerst beginnt die Bassdrum, nach vier Takten kommt die Snare dazu, nach weiteren vier die Hi-Hat. [[muadrockb 1]]

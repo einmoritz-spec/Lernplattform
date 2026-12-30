@@ -6,7 +6,7 @@ kurz: Grundton, Ostinato, Mitspielsatz, Boomwhackers.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-9, th26-mu-27, th10-mu-4, th10-mu-5, th10-mu-6
 werkzeug: lieder:froh-zu-sein+bruder-jakob+hoppe-hoppe-reiter
 schlagworte: Begleitung, Ostinato, Bordun, Mitspielsatz, Boomwhackers, Klangröhren, Grundton
-buch: mucdbegl 1 | mucblbeg 38–39 | mudgrund 1 | mudbrun 79–83 | mucblgs 14–15, 42 | mucdosti 1 | muclpass 1 | mucbordun 1 | mucdquin 1 | mucdbord 1 | musdrei 1 | muddwgrun 1 | mucdtoni 1 | mucdsubd 1 | mucddomi 1 | mucuumh 19 | mucdkano 1 | mucrock 2 | mucmozsp 6 | mucboomco 1 | kintsch 12 | mucboomhe 1–3, 4 | mucddiri 1 | muawege 9, 27 | mucsong 1
+buch: mucdbegl 1 | mucblbeg 38–39 | mudgrund 1 | muabrun 79–83 | mucblgs 14–15, 42 | mucdosti 1 | muclpass 1 | mucbordun 1 | mucdquin 1 | mucdbord 1 | musdrei 1 | muddwgrun 1 | mucdtoni 1 | mucdsubd 1 | mucddomi 1 | mucuumh 19 | mucdkano 1 | mucrock 2 | mucmozsp 6 | mucboomco 1 | kintsch 12 | mucboomhe 1–3, 4 | mucddiri 1 | muawege 9, 27 | mucsong 1
 ---
 ## Sachinfo
 ### Was ist Begleitung?
@@ -15,7 +15,7 @@ buch: mucdbegl 1 | mucblbeg 38–39 | mudgrund 1 | mudbrun 79–83 | mucblgs 14�
 ### Grundschlag und Rhythmus
 Der **Grundschlag** ist der gleichmäßige Puls eines Musikstücks. Er bildet die Grundlage des Metrums. [[mudgrund 1]] → [Grundschlag, Takt und Rhythmus](#/thema/musik/grundschlag-takt)
 
-Eine rhythmische Begleitung lässt sich aus **Patterns** bauen. Das sind kurze, wiederkehrende Muster. Sie können in einer Schleife wiederholt werden, während der Grundschlag, etwa mit den Füßen, ständig weiterläuft. Dafür genügt zum Beispiel Patschen auf die Oberschenkel oder Tippen auf den Handrücken; Noten sind nicht nötig. [[mudbrun 79]] → [Körper als Instrument](#/thema/musik/koerperklaenge)
+Eine rhythmische Begleitung lässt sich aus **Patterns** bauen. Das sind kurze, wiederkehrende Muster. Sie können in einer Schleife wiederholt werden, während der Grundschlag, etwa mit den Füßen, ständig weiterläuft. Dafür genügt zum Beispiel Patschen auf die Oberschenkel oder Tippen auf den Handrücken; Noten sind nicht nötig. [[muabrun 79]] → [Körper als Instrument](#/thema/musik/koerperklaenge)
 
 ### Ostinato
 Ein **Ostinato** ist eine melodische oder rhythmische Figur, die stetig und unverändert wiederholt wird. [[mucblgs 42]] Liegt sie in der tiefsten Stimme, spricht man vom **Basso ostinato**, einem sich wiederholenden Bassmotiv. [[mucdosti 1]] Zu Beginn des 17. Jahrhunderts entstand in Italien die **Passacaglia** als Reihe von Variationen über einen solchen ostinaten Bass. Das Bassmodell wird darin oft nicht streng beibehalten, sondern im Verlauf des Stücks abgewandelt. [[muclpass 1]]
@@ -38,9 +38,9 @@ Der **Grundton** ist der Ton, nach dem eine Tonleiter benannt ist. Bei einem in 
 
 [[mucdtoni 1]] [[mucdsubd 1]] [[mucddomi 1]]
 
-Jeder der drei Namen meint den Ton der Stufe und auch den Dreiklang, der auf ihm steht. [[mucdtoni 1]] [[mucdsubd 1]] [[mucddomi 1]] Die Tonika bildet das harmonische Fundament der Tonart. Die Dominante erzeugt dagegen eine Spannung, die nach Auflösung drängt. [[mucuumh 19]] In der Solmisation heißen die drei Grundtöne in Dur do, fa und so. [[mudbrun 83]]
+Jeder der drei Namen meint den Ton der Stufe und auch den Dreiklang, der auf ihm steht. [[mucdtoni 1]] [[mucdsubd 1]] [[mucddomi 1]] Die Tonika bildet das harmonische Fundament der Tonart. Die Dominante erzeugt dagegen eine Spannung, die nach Auflösung drängt. [[mucuumh 19]] In der Solmisation heißen die drei Grundtöne in Dur do, fa und so. [[muabrun 83]]
 
-Mit den Akkorden der drei Hauptstufen lassen sich viele Lieder begleiten. Als Begleittöne eignen sich die Töne des jeweiligen Akkords. [[mucblbeg 38]] In G-Dur sind das G (g, h, d), C (c, e, g) und D (d, fis, a); zusammen enthalten diese drei Dreiklänge alle sieben Töne der Tonleiter. [[mucblbeg 38]] Die einfachste harmonische Begleitung spielt nur die Grundtöne der Akkorde, je nach Taktart und Akkordfolge einmal oder mehrmals nacheinander. [[mucblbeg 38]] Manche Lieder kommen dabei schon mit den Grundtönen der I. und der V. Stufe aus. [[mudbrun 80]]
+Mit den Akkorden der drei Hauptstufen lassen sich viele Lieder begleiten. Als Begleittöne eignen sich die Töne des jeweiligen Akkords. [[mucblbeg 38]] In G-Dur sind das G (g, h, d), C (c, e, g) und D (d, fis, a); zusammen enthalten diese drei Dreiklänge alle sieben Töne der Tonleiter. [[mucblbeg 38]] Die einfachste harmonische Begleitung spielt nur die Grundtöne der Akkorde, je nach Taktart und Akkordfolge einmal oder mehrmals nacheinander. [[mucblbeg 38]] Manche Lieder kommen dabei schon mit den Grundtönen der I. und der V. Stufe aus. [[muabrun 80]]
 
 Ganze Akkorde können auf mehrere Kinder verteilt werden, sodass jedes Kind oder jede Gruppe nur einen Ton spielt. Erklingen die Akkordtöne nicht gleichzeitig, sondern nacheinander, spricht man von **gebrochenen Akkorden**. [[mucblbeg 39]]
 
@@ -50,7 +50,7 @@ In einem **Kanon** setzen mehrere Stimmen nacheinander in bestimmten Abständen 
 ### Mitspielsatz und Klassenmusizieren
 Ein **Mitspielsatz** (auch Spiel-mit-Satz) zu einem Mozartlied sieht zum Beispiel Bells (einzelne Klangbausteine), Klangstäbe oder Xylophone und Triangel vor, dazu wahlweise Gitarrenakkorde, während die Melodie mitgesungen und mitgespielt werden kann. [[mucmozsp 6]]
 
-Für Liedbegleitungen in der Klasse eignen sich zum Beispiel Orff-Instrumente, Boomwhackers, Blockflöten, Ukulelen, Alltagsgegenstände und selbst gebaute Instrumente. [[mudbrun 81]] → [Orff- und Rhythmusinstrumente](#/thema/musik/orff)
+Für Liedbegleitungen in der Klasse eignen sich zum Beispiel Orff-Instrumente, Boomwhackers, Blockflöten, Ukulelen, Alltagsgegenstände und selbst gebaute Instrumente. [[muabrun 81]] → [Orff- und Rhythmusinstrumente](#/thema/musik/orff)
 
 ### Boomwhackers
 **Boomwhackers** sind farbige Kunststoffröhren verschiedener Länge, die je nach Länge in unterschiedlichen Tonhöhen klingen. [[mucblgs 42]] Entscheidend ist die Länge der Luftsäule in der Röhre: Je länger sie ist, desto tiefer ist der Ton. [[mucboomco 1]] Das gilt auch für andere schwingende Luftsäulen. Eine angeblasene Flasche klingt umso tiefer, je mehr Luft über dem Wasser steht, weil die höhere Luftsäule langsamer schwingt. [[kintsch 12]]
@@ -58,7 +58,7 @@ Für Liedbegleitungen in der Klasse eignen sich zum Beispiel Orff-Instrumente, B
 Eine **Kappe** auf einem Ende macht aus der offenen Röhre eine einseitig geschlossene. Ihr Ton liegt dann eine Oktave tiefer. [[mucboomco 1]] Die Farben kennzeichnen die Töne. [[mucboomco 1]] Der Ton h ist auf ihnen mit dem englischen Namen **b** bezeichnet. [[mucblbeg 39]] Es gibt diatonische und pentatonische Sätze, chromatische Ergänzungssätze, Basssätze und Sätze von Kappen. [[mucboomhe 4]] Angeschlagen werden sie zum Beispiel an der Hand, am Oberschenkel, am Unterarm, am Schuh oder auf dem Boden. [[mucboomhe 1–2]]
 
 ### Dirigieren
-**Dirigieren** heißt, ein Musikstück, ein Orchester oder einen Chor zu leiten, mit den Händen oder mit dem Taktstock. [[mucddiri 1]] Auch in der Klasse lassen sich Einsätze ohne Worte zeigen, etwa wann die Lehrkraft und wann die Kinder an der Reihe sind. [[mudbrun 79]]
+**Dirigieren** heißt, ein Musikstück, ein Orchester oder einen Chor zu leiten, mit den Händen oder mit dem Taktstock. [[mucddiri 1]] Auch in der Klasse lassen sich Einsätze ohne Worte zeigen, etwa wann die Lehrkraft und wann die Kinder an der Reihe sind. [[muabrun 79]]
 
 ## Versuche
 ### Flaschentöne
@@ -77,8 +77,8 @@ Eine **Kappe** auf einem Ende macht aus der offenen Röhre eine einseitig geschl
 **Ergebnis:** Längere Röhren klingen tiefer. Mit Kappe klingt dieselbe Röhre eine Oktave tiefer. [[mucboomco 1]]
 
 ## Unterrichtsideen
-- **Muster in der Schleife**: Die Lehrkraft macht ein kurzes Körperklang-Muster vor, die Kinder machen es nach, während die Füße den Grundschlag halten. Gesten zeigen, wer an der Reihe ist. [[mudbrun 79]]
-- **Stufen mit der Hand zeigen**: Die Kinder begleiten ein Lied mit den Grundtönen und zeigen dabei mit dem Daumen die I. Stufe und mit allen fünf Fingern die V. Stufe. [[mudbrun 80]]
+- **Muster in der Schleife**: Die Lehrkraft macht ein kurzes Körperklang-Muster vor, die Kinder machen es nach, während die Füße den Grundschlag halten. Gesten zeigen, wer an der Reihe ist. [[muabrun 79]]
+- **Stufen mit der Hand zeigen**: Die Kinder begleiten ein Lied mit den Grundtönen und zeigen dabei mit dem Daumen die I. Stufe und mit allen fünf Fingern die V. Stufe. [[muabrun 80]]
 - **Erst Körper, dann Instrumente**: Eine Begleitung zuerst mit Sprechen, Klatschen und Stampfen erarbeiten, dann die Instrumentengruppen nacheinander einsetzen lassen, gemeinsam spielen und nacheinander ausblenden. Für Anfang und Ende gelten eindeutige Zeichen. Beim Erproben wird leise gearbeitet. [[muawege 9]]
 - **Erst den Refrain** (Kl. 1–2): Beim Lied „Winter-ABC“ lernen die Kinder nur den Refrain, die Strophen singt die Lehrkraft. Den Refrain begleiten sie mit den Klangstäben c, d und e. [[muawege 27]]
 - **Bordun zum Kanon** (Kl. 1–2): Zu „Bruder Jakob“ spielen die Kinder einen Bordun aus f und c. Sie wechseln dabei frei zwischen Viertel-, halben und ganzen Noten, sodass verschiedene Rhythmen gleichzeitig erklingen; auf Glockenspiel oder Metallofon ahmt das den Glockenklang nach. [[mucblgs 14–15]]
@@ -101,6 +101,6 @@ Eine **Kappe** auf einem Ende macht aus der offenen Röhre eine einseitig geschl
 ## Bücher und Medien
 - Musik an Grundschulen in den Jahrgangsstufen 1 und 2 (Bayern): Lieder mit Ostinato- und Bordunbegleitungen und kleinem Glossar [[mucblgs 14–15, 42]]
 - Musik an Grundschulen in den Jahrgangsstufen 3 und 4 (Bayern): Überblick über Begleitformen mit Rhythmen, Grundtönen und Akkorden [[mucblbeg 38–39]]
-- Georg Brunner, Beispiele für einen Aufbauenden Musikunterricht in der Grundschule: Rhythmusmuster, Grundtonbegleitung und Formen [[mudbrun 79–83]]
+- Georg Brunner, Beispiele für einen Aufbauenden Musikunterricht in der Grundschule: Rhythmusmuster, Grundtonbegleitung und Formen [[muabrun 79–83]]
 - Wege zur Musik (Landesinstitut Sachsen-Anhalt): erprobte Unterrichtseinheiten mit Liedbegleitungen [[muawege 9, 27]]
 - Mozart-Lieder für Kinder (Universität Mozarteum Salzburg) mit Spiel-mit-Satz [[mucmozsp 6]]

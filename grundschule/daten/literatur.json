@@ -58762,5 +58762,5130 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "muaabsol",
+    "kurz": "DWDS: absolut",
+    "titel": "absolut",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/absolut",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/absolut",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaaiats",
+    "kurz": "AIATSIS: Didjeridu",
+    "titel": "Didjeridu",
+    "autoren": "",
+    "verlag": "AIATSIS",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://aiatsis.gov.au/explore/didjeridu",
+    "apa": {
+      "org": "Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS)",
+      "verlag": "AIATSIS",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://aiatsis.gov.au/explore/didjeridu",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaalles",
+    "kurz": "Allesch 1982: Musikerleben",
+    "titel": "Das Musikerleben als personaler Gestaltungsprozeß",
+    "autoren": "Allesch, C. G.",
+    "verlag": "Laaber-Verlag",
+    "jahr": "1982",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 272,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2016/12280/pdf/AMPF_1982_Band_3.pdf",
+    "apa": {
+      "verlag": "Laaber-Verlag, Laaber",
+      "zusatz": "In K.-E. Behne (Hrsg.), Gefühl als Erlebnis – Ausdruck als Sinn (Musikpädagogische Forschung 3). DOI 10.25656/01:12280; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2016/12280/pdf/AMPF_1982_Band_3.pdf",
+      "autoren": [
+        "Allesch, C. G."
+      ]
+    }
+  },
+  {
+    "id": "muabin",
+    "kurz": "Jarvis: Binary Form (Open Music Theory)",
+    "titel": "Binary Form",
+    "autoren": "Jarvis, B.",
+    "verlag": "Open Music Theory",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/",
+    "apa": {
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/",
+      "autoren": [
+        "Jarvis, B."
+      ],
+      "verlag": "Open Music Theory",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muabklar",
+    "kurz": "DWDS: Bassklarinette",
+    "titel": "Bassklarinette",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Bassklarinette",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Bassklarinette",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muabrat",
+    "kurz": "DWDS: Bratsche",
+    "titel": "Bratsche",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Bratsche",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Bratsche",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muabrun",
+    "kurz": "Brunner: Aufbauender Musikunterricht",
+    "titel": "Beispiele für einen Aufbauenden Musikunterricht in der Grundschule",
+    "autoren": "Brunner, G.",
+    "verlag": "In L. Oravec & A. Weber-Krüger (Hrsg.), Musiklernen in der Grundschule (S. 71–97). Die Blaue Eule, Essen",
+    "jahr": "2016",
+    "isbn": "978-3-89924-405-2",
+    "fach": "musik",
+    "seiten": 37,
+    "versatz": -61,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2019/17135/pdf/Brunner_2016_Beispiele_fuer_einen_Aufbauenden_Musikunterricht.pdf",
+    "apa": {
+      "url": "https://www.pedocs.de/volltexte/2019/17135/pdf/Brunner_2016_Beispiele_fuer_einen_Aufbauenden_Musikunterricht.pdf",
+      "autoren": [
+        "Brunner, G."
+      ],
+      "verlag": "In L. Oravec & A. Weber-Krüger (Hrsg.), Musiklernen in der Grundschule (S. 71–97). Die Blaue Eule, Essen",
+      "zusatz": "abgerufen am 30.12.2026"
+    }
+  },
+  {
+    "id": "muacel",
+    "kurz": "DWDS: Celesta",
+    "titel": "Celesta",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Celesta",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Celesta",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadauer",
+    "kurz": "DWDS: Tondauer",
+    "titel": "Tondauer",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tondauer",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tondauer",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadbagl",
+    "kurz": "Landesmusikrat Berlin 2013: Bağlama",
+    "titel": "Bağlama – Instrument des Jahres 2013",
+    "autoren": "",
+    "verlag": "Landesmusikrat Berlin",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 22,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.landesmusikrat-berlin.de/fileadmin/projekte/Baglama_Broschuere_PW_Small.pdf",
+    "apa": {
+      "verlag": "Landesmusikrat Berlin",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.landesmusikrat-berlin.de/fileadmin/projekte/Baglama_Broschuere_PW_Small.pdf",
+      "org": "Landesmusikrat Berlin"
+    }
+  },
+  {
+    "id": "muadband",
+    "kurz": "DWDS: Band",
+    "titel": "Band",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Band%233",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Band%233",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadbassg",
+    "kurz": "DWDS: Bassgitarre",
+    "titel": "Bassgitarre",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Bassgitarre",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Bassgitarre",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadcajon",
+    "kurz": "Grinnell College: Cajón",
+    "titel": "cajón",
+    "autoren": "",
+    "verlag": "Grinnell College Libraries",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/3327",
+    "apa": {
+      "verlag": "Grinnell College Libraries",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/3327",
+      "org": "Grinnell College Libraries",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadcarie",
+    "kurz": "DWDS: Da-capo-Arie",
+    "titel": "Da-capo-Arie",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Da-capo-Arie",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Da-capo-Arie",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadcoda",
+    "kurz": "DWDS: Coda",
+    "titel": "Coda",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Coda",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Coda",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadcresc",
+    "kurz": "DWDS: Crescendo",
+    "titel": "Crescendo",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Crescendo",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Crescendo",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaddacap",
+    "kurz": "DWDS: Dacapo",
+    "titel": "Dacapo",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dacapo",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Dacapo",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaddudel",
+    "kurz": "DWDS: Dudelsack",
+    "titel": "Dudelsack",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dudelsack",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Dudelsack",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadebass",
+    "kurz": "DWDS: E-Bass",
+    "titel": "E-Bass",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/E-Bass",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/E-Bass",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadegit",
+    "kurz": "DWDS: Elektrogitarre",
+    "titel": "Elektrogitarre",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Elektrogitarre",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Elektrogitarre",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadephon",
+    "kurz": "DWDS: Elektrophon",
+    "titel": "Elektrophon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Elektrophon",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Elektrophon",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadfront",
+    "kurz": "DWDS: Frontsänger",
+    "titel": "Frontsänger",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Frontsänger",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Frontsänger",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadhamm",
+    "kurz": "DWDS: Hammondorgel",
+    "titel": "Hammondorgel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Hammondorgel",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Hammondorgel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadidio",
+    "kurz": "DWDS: Idiophon",
+    "titel": "Idiophon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Idiophon",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Idiophon",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadintro",
+    "kurz": "DWDS: Intro",
+    "titel": "Intro",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Intro",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Intro",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadir",
+    "kurz": "Österr. Musiklexikon: Dirigent",
+    "titel": "Dirigent, Dirigieren",
+    "autoren": "Krones, H.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_D/Dirigent.xml",
+    "apa": {
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_D/Dirigent.xml",
+      "autoren": [
+        "Krones, H."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "muadirw",
+    "kurz": "DWDS: Dirigent",
+    "titel": "Dirigent",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dirigent",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Dirigent",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadkehr",
+    "kurz": "DWDS: Kehrreim",
+    "titel": "Kehrreim",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Kehrreim",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Kehrreim",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadkeyb",
+    "kurz": "DWDS: Keyboard",
+    "titel": "Keyboard",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Keyboard",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Keyboard",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadkont",
+    "kurz": "DWDS: Kontrast",
+    "titel": "Kontrast",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Kontrast",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Kontrast",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadlead",
+    "kurz": "DWDS: Leadgitarre",
+    "titel": "Leadgitarre",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Leadgitarre",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Leadgitarre",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadlied",
+    "kurz": "DWDS: Liedform",
+    "titel": "Liedform",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Liedform",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Liedform",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadmimfa",
+    "kurz": "Musikinstrumenten-Museum Berlin: Familienbande",
+    "titel": "Familienbande – Die Familien der Musikinstrumente, Klassenstufe 1–6",
+    "autoren": "",
+    "verlag": "Musikinstrumenten-Museum, Berlin",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.simpk.de/fileadmin/user_upload_sim/Dokumente/Museum/MIM-Kids/Bildung_und_Vermittlung/Mitmach-Fuehrungen/Klassenstufe_1-6_Familien_der_Musikinstrumente.pdf",
+    "apa": {
+      "verlag": "Musikinstrumenten-Museum, Berlin",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.simpk.de/fileadmin/user_upload_sim/Dokumente/Museum/MIM-Kids/Bildung_und_Vermittlung/Mitmach-Fuehrungen/Klassenstufe_1-6_Familien_der_Musikinstrumente.pdf",
+      "org": "Musikinstrumenten-Museum, Berlin",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadmimin",
+    "kurz": "Musikinstrumenten-Museum Berlin: Was für Instrumente gibt es?",
+    "titel": "Was für Instrumente gibt es? Unterrichtsentwurf zur Museumsführung, Klassenstufe 2",
+    "autoren": "",
+    "verlag": "Musikinstrumenten-Museum, Berlin",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.simpk.de/fileadmin/user_upload_sim/Dokumente/Museum/MIM-Kids/Bildung_und_Vermittlung/Highlight-Fuehrungen/Klassenstufe_2_Welche_Instruments_gibt_es.pdf",
+    "apa": {
+      "verlag": "Musikinstrumenten-Museum, Berlin",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.simpk.de/fileadmin/user_upload_sim/Dokumente/Museum/MIM-Kids/Bildung_und_Vermittlung/Highlight-Fuehrungen/Klassenstufe_2_Welche_Instruments_gibt_es.pdf",
+      "org": "Musikinstrumenten-Museum, Berlin",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadmmus",
+    "kurz": "Deutsches Museum: Musikinstrumente – Klänge im Zeichen der Zeit",
+    "titel": "Musikinstrumente – Klänge im Zeichen der Zeit",
+    "autoren": "",
+    "verlag": "Deutsches Museum, München",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutsches-museum.de/museumsinsel/ausstellung/musikinstrumente",
+    "apa": {
+      "org": "Deutsches Museum",
+      "verlag": "Deutsches Museum, München",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.deutsches-museum.de/museumsinsel/ausstellung/musikinstrumente",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadmotiv",
+    "kurz": "DWDS: Motiv",
+    "titel": "Motiv",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Motiv",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Motiv",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadmsala",
+    "kurz": "Donhauser 2022: Trautonium",
+    "titel": "Oskar Sala als Instrumentenbauer – Ein Leben für das Trautonium",
+    "autoren": "Donhauser, P.",
+    "verlag": "Deutsches Museum Verlag, München",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "https://www.deutsches-museum.de/assets/Verlag/Download/Studies/studies-11-download.pdf",
+    "apa": {
+      "autoren": [
+        "Donhauser, P."
+      ],
+      "verlag": "Deutsches Museum Verlag, München",
+      "zusatz": "Deutsches Museum Studies 11; abgerufen am 30.12.2026",
+      "url": "https://www.deutsches-museum.de/assets/Verlag/Download/Studies/studies-11-download.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "muadnach",
+    "kurz": "DWDS: Nachspiel",
+    "titel": "Nachspiel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Nachspiel",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Nachspiel",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadphra",
+    "kurz": "DWDS: Phrase",
+    "titel": "Phrase",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Phrase",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Phrase",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadref",
+    "kurz": "DWDS: Refrain",
+    "titel": "Refrain",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Refrain",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Refrain",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadreso",
+    "kurz": "DWDS: Resonanzkörper",
+    "titel": "Resonanzkörper",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Resonanzk%C3%B6rper",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Resonanzk%C3%B6rper",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadrhgit",
+    "kurz": "DWDS: Rhythmusgitarre",
+    "titel": "Rhythmusgitarre",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Rhythmusgitarre",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Rhythmusgitarre",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadrito",
+    "kurz": "DWDS: Ritornell",
+    "titel": "Ritornell",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Ritornell",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Ritornell",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadrockb",
+    "kurz": "Sauter: Schlagzeug-Grooves",
+    "titel": "Schlagzeug-Grooves als grundlegende Merkmale von Stilen der Pop- und Rockmusik",
+    "autoren": "Sauter, M.",
+    "verlag": "Landesbildungsserver Baden-Württemberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://lehrerfortbildung-bw.de/u_mks/musik/gym/bp2004/fb1/5_bau2/1/modul_rock-pop_basisgrooves.pdf",
+    "apa": {
+      "verlag": "Landesbildungsserver Baden-Württemberg",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://lehrerfortbildung-bw.de/u_mks/musik/gym/bp2004/fb1/5_bau2/1/modul_rock-pop_basisgrooves.pdf",
+      "autoren": [
+        "Sauter, M."
+      ],
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadrondo",
+    "kurz": "DWDS: Rondo",
+    "titel": "Rondo",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Rondo",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Rondo",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadschlg",
+    "kurz": "DWDS: Schlagzeug",
+    "titel": "Schlagzeug",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schlagzeug",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Schlagzeug",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadsitar",
+    "kurz": "DWDS: Sitar",
+    "titel": "Sitar",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Sitar",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Sitar",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadsteig",
+    "kurz": "DWDS: Steigerung",
+    "titel": "Steigerung",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Steigerung",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Steigerung",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadstro",
+    "kurz": "DWDS: Strophe",
+    "titel": "Strophe",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Strophe",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Strophe",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadstrol",
+    "kurz": "DWDS: Strophenlied",
+    "titel": "Strophenlied",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Strophenlied",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Strophenlied",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadsynth",
+    "kurz": "DWDS: Synthesizer",
+    "titel": "Synthesizer",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Synthesizer",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Synthesizer",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadther",
+    "kurz": "DWDS: Theremin",
+    "titel": "Theremin",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Theremin",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Theremin",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadtomt",
+    "kurz": "DWDS: Tom-Tom",
+    "titel": "Tom-Tom",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tomtom",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tomtom",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadtrau",
+    "kurz": "DWDS: Trautonium",
+    "titel": "Trautonium",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Trautonium",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Trautonium",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadtrio",
+    "kurz": "DWDS: Trio",
+    "titel": "Trio",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Trio",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Trio",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadtrom",
+    "kurz": "DWDS: Trommel",
+    "titel": "Trommel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Trommel",
+    "apa": {
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Trommel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadvaria",
+    "kurz": "DWDS: Variation",
+    "titel": "Variation",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Variation",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Variation",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadvor",
+    "kurz": "DWDS: Vorspiel",
+    "titel": "Vorspiel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Vorspiel",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Vorspiel",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muadzwi",
+    "kurz": "DWDS: Zwischenspiel",
+    "titel": "Zwischenspiel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Zwischenspiel",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Zwischenspiel",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaelbo",
+    "kurz": "Elbphilharmonie: Orchesterinstrumente",
+    "titel": "Klassiko Orchesterinstrumente. Unterrichtsmaterial",
+    "autoren": "",
+    "verlag": "Elbphilharmonie, Hamburg",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 24,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://d3c80vss50ue25.cloudfront.net/media/filer_public/14/48/14486579-e341-4ecf-a915-8218060ed8ca/elbphilharmonie_unterrichtsmaterial_klassiko_orchesterinstrumente_2025.pdf",
+    "apa": {
+      "verlag": "Elbphilharmonie, Hamburg",
+      "zusatz": "Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://d3c80vss50ue25.cloudfront.net/media/filer_public/14/48/14486579-e341-4ecf-a915-8218060ed8ca/elbphilharmonie_unterrichtsmaterial_klassiko_orchesterinstrumente_2025.pdf",
+      "org": "Elbphilharmonie Hamburg"
+    }
+  },
+  {
+    "id": "muafeybl",
+    "kurz": "Eybl: Form, Formenlehre",
+    "titel": "Form, Formenlehre",
+    "autoren": "Eybl, M.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_F/Form.xml",
+    "apa": {
+      "url": "https://www.musiklexikon.ac.at/ml/musik_F/Form.xml",
+      "autoren": [
+        "Eybl, M."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "muafloet",
+    "kurz": "DWDS: Flöte",
+    "titel": "Flöte",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Fl%C3%B6te",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Fl%C3%B6te",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muagrinn",
+    "kurz": "Grinnell College: Jembe",
+    "titel": "jembe",
+    "autoren": "",
+    "verlag": "Grinnell College Libraries",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1525",
+    "apa": {
+      "org": "Grinnell College Musical Instrument Collection",
+      "verlag": "Grinnell College Libraries",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1525",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaharfe",
+    "kurz": "DWDS: Harfe",
+    "titel": "Harfe",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Harfe",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Harfe",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muahogw",
+    "kurz": "Hogwood 2000: Vorwort Vier Jahreszeiten",
+    "titel": "Vorwort zu A. Vivaldi, Le quattro stagioni / Die vier Jahreszeiten (BA 6994)",
+    "autoren": "Hogwood, C.",
+    "verlag": "Bärenreiter",
+    "jahr": "2000",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.barenreiter.co.uk/prefaces/9790006506255_Innenansicht.pdf",
+    "apa": {
+      "verlag": "Bärenreiter",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.barenreiter.co.uk/prefaces/9790006506255_Innenansicht.pdf",
+      "autoren": [
+        "Hogwood, C."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "muaholz",
+    "kurz": "Österr. Musiklexikon: Holzblasinstrumente",
+    "titel": "Holzblasinstrumente",
+    "autoren": "Hubmann, K.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_H/Holzblasinstrumente.xml",
+    "apa": {
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_H/Holzblasinstrumente.xml",
+      "autoren": [
+        "Hubmann, K."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "muahs",
+    "kurz": "Hornbostel/Sachs: Systematik",
+    "titel": "Systematik der Musikinstrumente (nach Hornbostel und Sachs, 1914)",
+    "autoren": "",
+    "verlag": "tales.nmc.unibas.ch",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://tales.nmc.unibas.ch/media/stimmen-der-ahnengeister/Systematik_der_Musikinstrumente_A4cvaai.pdf",
+    "apa": {
+      "verlag": "tales.nmc.unibas.ch",
+      "zusatz": "Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://tales.nmc.unibas.ch/media/stimmen-der-ahnengeister/Systematik_der_Musikinstrumente_A4cvaai.pdf",
+      "org": "Universität Basel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaisko",
+    "kurz": "Lee 2019: Hornbostel-Sachs",
+    "titel": "Hornbostel-Sachs Classification of Musical Instruments",
+    "autoren": "Lee, D.",
+    "verlag": "International Society for Knowledge Organization",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.isko.org/cyclo/hornbostel",
+    "apa": {
+      "autoren": [
+        "Lee, D."
+      ],
+      "verlag": "International Society for Knowledge Organization",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.isko.org/cyclo/hornbostel"
+    },
+    "web": true
+  },
+  {
+    "id": "muakb",
+    "kurz": "DWDS: Kontrabass",
+    "titel": "Kontrabass",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Kontrabass",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Kontrabass",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaklar",
+    "kurz": "DWDS: Klarinette",
+    "titel": "Klarinette",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Klarinette",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Klarinette",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaklav",
+    "kurz": "DWDS: Klavier",
+    "titel": "Klavier",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Klavier",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Klavier",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muakonz",
+    "kurz": "DWDS: Konzertmeister",
+    "titel": "Konzertmeister",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Konzertmeister",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Konzertmeister",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mualeitm",
+    "kurz": "DWDS: Leitmotiv",
+    "titel": "Leitmotiv",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Leitmotiv",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Leitmotiv",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mualhdrum",
+    "kurz": "Lernhelfer: Drumset (Schlagzeug)",
+    "titel": "Drumset (Schlagzeug)",
+    "autoren": "",
+    "verlag": "Duden Learnattack GmbH",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lernhelfer.de/index.php/schuelerlexikon/musik/artikel/drumset-schlagzeug",
+    "apa": {
+      "org": "Lernhelfer, Schülerlexikon Musik",
+      "verlag": "Duden Learnattack GmbH",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/musik/artikel/drumset-schlagzeug",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mualuck",
+    "kurz": "Luckenbach: Orchesteraufstellungen",
+    "titel": "Wieso sitzt ihr heute anders? Über die Entstehung und Verwendung verschiedener Orchesteraufstellungen",
+    "autoren": "Luckenbach, L. K.",
+    "verlag": "AN.klang 1/2023, Österreichische Gesellschaft für Musikwissenschaft",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 52,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://oegmw.at/wp-content/uploads/2024/09/AN.klang-1-2023_47-52_Luckenbach.pdf",
+    "apa": {
+      "verlag": "AN.klang 1/2023, Österreichische Gesellschaft für Musikwissenschaft",
+      "zusatz": "S. 47–52, Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://oegmw.at/wp-content/uploads/2024/09/AN.klang-1-2023_47-52_Luckenbach.pdf",
+      "autoren": [
+        "Luckenbach, L. K."
+      ]
+    }
+  },
+  {
+    "id": "muamads",
+    "kurz": "Madsen u. a.: Music synchronizes brainwaves",
+    "titel": "Music synchronizes brainwaves across listeners with strong effects of repetition, familiarity and training",
+    "autoren": "Madsen, J.; Margulis, E. H.; Simchy-Gross, R.; Parra, L. C.",
+    "verlag": "Scientific Reports, 9, 3576",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1038/s41598-019-40254-w",
+    "apa": {
+      "url": "https://doi.org/10.1038/s41598-019-40254-w",
+      "autoren": [
+        "Madsen, J.",
+        "Margulis, E. H.",
+        "Simchy-Gross, R.",
+        "Parra, L. C."
+      ],
+      "verlag": "Scientific Reports, 9, 3576",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "muamarg",
+    "kurz": "Margulis: Repetition in Music",
+    "titel": "Repetition and emotive communication in music versus speech",
+    "autoren": "Margulis, E. H.",
+    "verlag": "Frontiers in Psychology, 4, 167",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.3389/fpsyg.2013.00167",
+    "apa": {
+      "url": "https://doi.org/10.3389/fpsyg.2013.00167",
+      "autoren": [
+        "Margulis, E. H."
+      ],
+      "verlag": "Frontiers in Psychology, 4, 167",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "muambira",
+    "kurz": "UNESCO: Mbira/Sansi",
+    "titel": "Art of crafting and playing Mbira/Sansi, the finger-plucking traditional musical instrument in Malawi and Zimbabwe",
+    "autoren": "",
+    "verlag": "UNESCO",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+    "apa": {
+      "org": "UNESCO Intangible Cultural Heritage",
+      "verlag": "UNESCO",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muameinel",
+    "kurz": "Meinel 2023: Mälzel-Metronom",
+    "titel": "Das Regensburger Mälzel-Metronom von 1816: Biographie eines Objekts",
+    "autoren": "Meinel, C.",
+    "verlag": "Laaber-Verlag",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 12,
+    "versatz": -292,
+    "drive": "",
+    "pdf": "https://epub.uni-regensburg.de/55488/1/Meinel_Maelzel-Metronom_2023.pdf",
+    "apa": {
+      "verlag": "Laaber-Verlag, Lilienthal",
+      "zusatz": "Musiktheorie, 38(2), 293–304; abgerufen am 30.12.2026",
+      "url": "https://epub.uni-regensburg.de/55488/1/Meinel_Maelzel-Metronom_2023.pdf",
+      "autoren": [
+        "Meinel, C."
+      ]
+    }
+  },
+  {
+    "id": "muametro",
+    "kurz": "Österreichisches Musiklexikon: Metronom",
+    "titel": "Metronom",
+    "autoren": "Kowar, H.",
+    "verlag": "Österreichische Akademie der Wissenschaften",
+    "jahr": "2004",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_M/Metronom.xml",
+    "apa": {
+      "autoren": [
+        "Kowar, H."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_M/Metronom.xml"
+    },
+    "web": true
+  },
+  {
+    "id": "muamlkf",
+    "kurz": "Österreichisches Musiklexikon: Klangfarbe",
+    "titel": "Klangfarbe",
+    "autoren": "Deutsch, W. A.",
+    "verlag": "Österreichische Akademie der Wissenschaften",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_K/Klangfarbe.xml",
+    "apa": {
+      "autoren": [
+        "Deutsch, W. A."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_K/Klangfarbe.xml"
+    },
+    "web": true
+  },
+  {
+    "id": "muamlkl",
+    "kurz": "Österreichisches Musiklexikon: Klang",
+    "titel": "Klang",
+    "autoren": "Flotzinger, R.",
+    "verlag": "Österreichische Akademie der Wissenschaften",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://musiklexikon.ac.at/0xc1aa5576_0x0001d478",
+    "apa": {
+      "autoren": [
+        "Flotzinger, R."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://musiklexikon.ac.at/0xc1aa5576_0x0001d478"
+    },
+    "web": true
+  },
+  {
+    "id": "muamphil",
+    "kurz": "Münchner Philharmoniker: Programmheft 9.3.2024",
+    "titel": "Programmheft zum Konzert am 9. März 2024 (Dirigent: G. Noseda)",
+    "autoren": "",
+    "verlag": "Münchner Philharmoniker",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 30,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.mphil.de/fileadmin/Redaktion-mphil/Saisonordner/Saisonordner_2324/Programmhefte/20240309_Noseda_Programmheft_www.pdf",
+    "apa": {
+      "verlag": "Münchner Philharmoniker",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.mphil.de/fileadmin/Redaktion-mphil/Saisonordner/Saisonordner_2324/Programmhefte/20240309_Noseda_Programmheft_www.pdf",
+      "org": "Münchner Philharmoniker"
+    }
+  },
+  {
+    "id": "muanwd",
+    "kurz": "Nordwestdeutsche Philharmonie: Peter und der Wolf",
+    "titel": "Peter und der Wolf. Lehrermaterial zum Konzert für Kinder 2021",
+    "autoren": "",
+    "verlag": "Nordwestdeutsche Philharmonie",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 35,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nwd-philharmonie.de/wp-content/uploads/Lehrermaterial2021.pdf",
+    "apa": {
+      "verlag": "Nordwestdeutsche Philharmonie",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.nwd-philharmonie.de/wp-content/uploads/Lehrermaterial2021.pdf",
+      "org": "Nordwestdeutsche Philharmonie"
+    }
+  },
+  {
+    "id": "muaobers",
+    "kurz": "Oberschmidt 2021: Musik mit Programm",
+    "titel": "Musik mit Programm",
+    "autoren": "Oberschmidt, J.",
+    "verlag": "musik & bildung (Schott)",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 8,
+    "versatz": -13,
+    "drive": "",
+    "pdf": "https://musik-und-bildung.de/wp-content/uploads/2021/08/MUB321_Musik_mit_Programm.pdf",
+    "apa": {
+      "verlag": "musik & bildung (Schott)",
+      "zusatz": "musik & bildung, 3.21, S. 14–21; abgerufen am 30.12.2026",
+      "url": "https://musik-und-bildung.de/wp-content/uploads/2021/08/MUB321_Musik_mit_Programm.pdf",
+      "autoren": [
+        "Oberschmidt, J."
+      ]
+    }
+  },
+  {
+    "id": "muaoboe",
+    "kurz": "DWDS: Oboe",
+    "titel": "Oboe",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Oboe",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Oboe",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaorch",
+    "kurz": "Österr. Musiklexikon: Orchester",
+    "titel": "Orchester",
+    "autoren": "Glüxam, D.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2004",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_O/Orchester.xml",
+    "apa": {
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_O/Orchester.xml",
+      "autoren": [
+        "Glüxam, D."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "muaorchw",
+    "kurz": "DWDS: Orchester",
+    "titel": "Orchester",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Orchester",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Orchester",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaounes",
+    "kurz": "UNESCO: Oud",
+    "titel": "Crafting and playing the Oud",
+    "autoren": "",
+    "verlag": "UNESCO",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://ich.unesco.org/en/RL/crafting-and-playing-the-oud-01867",
+    "apa": {
+      "org": "UNESCO Intangible Cultural Heritage",
+      "verlag": "UNESCO",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://ich.unesco.org/en/RL/crafting-and-playing-the-oud-01867",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muapauke",
+    "kurz": "DWDS: Pauke",
+    "titel": "Pauke",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Pauke",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Pauke",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muapicc",
+    "kurz": "DWDS: Piccoloflöte",
+    "titel": "Piccoloflöte",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Piccolofl%C3%B6te",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Piccolofl%C3%B6te",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muapjrock",
+    "kurz": "Physik Journal 2020: Induktion von Rock ’n’ Roll",
+    "titel": "Die Induktion von Rock ’n’ Roll",
+    "autoren": "",
+    "verlag": "Wiley-VCH",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 2,
+    "versatz": -75,
+    "drive": "",
+    "pdf": "https://pro-physik.de/zeitschriften/download/19956",
+    "apa": {
+      "org": "Physik Journal",
+      "verlag": "Wiley-VCH",
+      "zusatz": "Physik Journal 19 (8/9), 76–77; abgerufen am 30.12.2026",
+      "url": "https://pro-physik.de/zeitschriften/download/19956"
+    },
+    "web": true
+  },
+  {
+    "id": "muapk",
+    "kurz": "Österr. Musiklexikon: Pauke",
+    "titel": "Pauke",
+    "autoren": "Hubmann, K.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_P/Pauke.xml",
+    "apa": {
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_P/Pauke.xml",
+      "autoren": [
+        "Hubmann, K."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "muapop",
+    "kurz": "Hughes/Lavengood: Form in Popular Music",
+    "titel": "Introduction to Form in Popular Music",
+    "autoren": "Hughes, B.; Lavengood, M.",
+    "verlag": "Open Music Theory",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-form-in-popular-music/",
+    "apa": {
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-form-in-popular-music/",
+      "autoren": [
+        "Hughes, B.",
+        "Lavengood, M."
+      ],
+      "verlag": "Open Music Theory",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muapos",
+    "kurz": "DWDS: Posaune",
+    "titel": "Posaune",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Posaune",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Posaune",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaprim",
+    "kurz": "Pichler u. a. 2023: Hören",
+    "titel": "Hören (PrimarElementar 1)",
+    "autoren": "Pichler, I.; Plattner, I.; Walz, K.",
+    "verlag": "Julius Klinkhardt",
+    "jahr": "2023",
+    "isbn": "978-3-7815-6037-6",
+    "fach": "musik",
+    "seiten": 146,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2023/27982/pdf/PrimEl_2023_1_Hoeren.pdf",
+    "apa": {
+      "autoren": [
+        "Pichler, I.",
+        "Plattner, I.",
+        "Walz, K."
+      ],
+      "herausgeber": true,
+      "verlag": "Julius Klinkhardt, Bad Heilbrunn",
+      "zusatz": "Hrsg.; CC BY-NC-ND 4.0, DOI 10.25656/01:27982; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2023/27982/pdf/PrimEl_2023_1_Hoeren.pdf"
+    }
+  },
+  {
+    "id": "muaprogm",
+    "kurz": "DWDS: Programmmusik",
+    "titel": "Programmmusik",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Programmmusik",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Programmmusik",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaqso",
+    "kurz": "Queensland Symphony Orchestra: In the Hall of the Mountain King",
+    "titel": "Grieg: In the Hall of the Mountain King (Primary)",
+    "autoren": "",
+    "verlag": "Queensland Symphony Orchestra",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://qso.com.au/sites/default/files/attachments/primary_grieg_in_the_hall_of_the_mountain_king.pdf",
+    "apa": {
+      "org": "Queensland Symphony Orchestra",
+      "verlag": "Queensland Symphony Orchestra",
+      "zusatz": "Unterrichtsmaterial; abgerufen am 30.12.2026",
+      "url": "https://qso.com.au/sites/default/files/attachments/primary_grieg_in_the_hall_of_the_mountain_king.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muarausch",
+    "kurz": "Rausch: Variation",
+    "titel": "Variation",
+    "autoren": "Rausch, A.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_V/Variation.xml",
+    "apa": {
+      "url": "https://www.musiklexikon.ac.at/ml/musik_V/Variation.xml",
+      "autoren": [
+        "Rausch, A."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "muarondo",
+    "kurz": "Jarvis: Rondo (Open Music Theory)",
+    "titel": "Rondo",
+    "autoren": "Jarvis, B.",
+    "verlag": "Open Music Theory",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://viva.pressbooks.pub/openmusictheory/chapter/rondo/",
+    "apa": {
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/rondo/",
+      "autoren": [
+        "Jarvis, B."
+      ],
+      "verlag": "Open Music Theory",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muasaite",
+    "kurz": "Stroh: Schwingungserzeugung durch Saiten",
+    "titel": "Schwingungserzeugung durch Saiten",
+    "autoren": "Stroh, W. M.",
+    "verlag": "Universität Oldenburg",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 10,
+    "versatz": -48,
+    "drive": "",
+    "pdf": "https://www.musik-for.uni-oldenburg.de/akustik/einzelkapitel/kapitel5.pdf",
+    "apa": {
+      "verlag": "Universität Oldenburg",
+      "zusatz": "Kapitel 5 aus: Musikalische Akustik, Instrumentenkunde, Neue Musiktechnologien. Ein Scriptum, S. 49–58; abgerufen am 30.12.2026",
+      "url": "https://www.musik-for.uni-oldenburg.de/akustik/einzelkapitel/kapitel5.pdf",
+      "autoren": [
+        "Stroh, W. M."
+      ]
+    }
+  },
+  {
+    "id": "muasax",
+    "kurz": "DWDS: Saxophon",
+    "titel": "Saxophon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Saxophon",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Saxophon",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaschil",
+    "kurz": "Schilling-Sandvoß 2021: Mit Musik die Sinne erfahren",
+    "titel": "Mit Musik die Sinne erfahren. Musikalische Experimente",
+    "autoren": "Schilling-Sandvoß, K.",
+    "verlag": "Cornelsen",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 7,
+    "versatz": -48,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/25526/pdf/Schilling-Sandvoss_2021_Mit_Musik_die_Sinne.pdf",
+    "apa": {
+      "autoren": [
+        "Schilling-Sandvoß, K."
+      ],
+      "verlag": "Cornelsen, Berlin",
+      "zusatz": "In D. M. Eberhard & C. Schmidmeier (Hrsg.), Lernen fördern mit Melodie, Rhythmus und Bewegung. Unterrichtsprinzip Musik in allen Fächern (S. 50–55). DOI 10.25656/01:25526; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2022/25526/pdf/Schilling-Sandvoss_2021_Mit_Musik_die_Sinne.pdf"
+    }
+  },
+  {
+    "id": "muaschl",
+    "kurz": "DWDS: Schlaginstrument",
+    "titel": "Schlaginstrument",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schlaginstrument",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Schlaginstrument",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muasinf",
+    "kurz": "DWDS: Sinfonieorchester",
+    "titel": "Sinfonieorchester",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Sinfonieorchester",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Sinfonieorchester",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muasinfd",
+    "kurz": "DWDS: sinfonisch",
+    "titel": "sinfonisch",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/sinfonisch",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/sinfonisch",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muasitz",
+    "kurz": "Staatsoperette Dresden: Instrumentengruppen",
+    "titel": "Das Orchester 1: Instrumentengruppen",
+    "autoren": "",
+    "verlag": "Staatsoperette Dresden",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.staatsoperette.de/download/4276/das_orchester_1___instrumentgruppen.pdf",
+    "apa": {
+      "verlag": "Staatsoperette Dresden",
+      "zusatz": "Unterrichtsmaterial, Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://www.staatsoperette.de/download/4276/das_orchester_1___instrumentgruppen.pdf",
+      "org": "Staatsoperette Dresden",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "muason",
+    "kurz": "DWDS: Sonett",
+    "titel": "Sonett",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Sonett",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Sonett",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muastrei",
+    "kurz": "DWDS: Streichinstrument",
+    "titel": "Streichinstrument",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Streichinstrument",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Streichinstrument",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muatakt",
+    "kurz": "DWDS: Taktstock",
+    "titel": "Taktstock",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Taktstock",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Taktstock",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muathdo",
+    "kurz": "Dortmunder Philharmoniker: Programmheft Peer Gynt",
+    "titel": "Programmheft 6. Philharmonisches Konzert 2023/24",
+    "autoren": "",
+    "verlag": "Theater Dortmund",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 11,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://theaterdo.de/fileadmin/user_upload/pdf-download/Programmhefte/23_24/tdo_DoPhil_Philko6_Programmheft_WEB.pdf",
+    "apa": {
+      "verlag": "Theater Dortmund",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://theaterdo.de/fileadmin/user_upload/pdf-download/Programmhefte/23_24/tdo_DoPhil_Philko6_Programmheft_WEB.pdf",
+      "org": "Theater Dortmund"
+    }
+  },
+  {
+    "id": "muatonm",
+    "kurz": "DWDS: Tonmalerei",
+    "titel": "Tonmalerei",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tonmalerei",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tonmalerei",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muatria",
+    "kurz": "DWDS: Triangel",
+    "titel": "Triangel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Triangel",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Triangel",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muatuba",
+    "kurz": "DWDS: Tuba",
+    "titel": "Tuba",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tuba",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tuba",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muaubah",
+    "kurz": "UBA 2014: Akustik & Lärm",
+    "titel": "Akustik & Lärm: Eine Mitmachbroschüre für Kinder. Handreichung für Lehrerinnen und Lehrer",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 29,
+    "versatz": -1,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/system/files/medien/378/publikationen/lehrerhandreichung_akustik_und_laerm_web_0.pdf",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "verlag": "Umweltbundesamt, Dessau-Roßlau",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/378/publikationen/lehrerhandreichung_akustik_und_laerm_web_0.pdf"
+    }
+  },
+  {
+    "id": "muaverse",
+    "kurz": "Hughes/Lavengood: Verse-Chorus Form",
+    "titel": "Verse-Chorus Form",
+    "autoren": "Hughes, B.; Lavengood, M.",
+    "verlag": "Open Music Theory",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+    "apa": {
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+      "autoren": [
+        "Hughes, B.",
+        "Lavengood, M."
+      ],
+      "verlag": "Open Music Theory",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muawege",
+    "kurz": "LISA: Wege zur Musik",
+    "titel": "Wege zur Musik. Musikalische Alphabetisierung in der Grundschule",
+    "autoren": "",
+    "verlag": "LISA, Halle (Saale)",
+    "jahr": "2007",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 15,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/files/72aeef5e66bcaf640a73f1ac58a340fe/wege_zur_musik.pdf",
+    "apa": {
+      "url": "https://www.bildung-lsa.de/files/72aeef5e66bcaf640a73f1ac58a340fe/wege_zur_musik.pdf",
+      "org": "Landesinstitut für Lehrerfortbildung, Lehrerweiterbildung und Unterrichtsforschung von Sachsen-Anhalt (LISA)",
+      "verlag": "LISA, Halle (Saale)",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "seitenkarte": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9,
+      "26": 10,
+      "27": 11,
+      "28": 12,
+      "29": 13,
+      "30": 14,
+      "31": 15
+    }
+  },
+  {
+    "id": "muawern",
+    "kurz": "Werner 2025: Klangfarbenwahrnehmung in Klasse 4",
+    "titel": "Klangfarbenwahrnehmung von Orchesterinstrumenten bei Schüler*innen der Klassenstufe 4",
+    "autoren": "Werner, C.",
+    "verlag": "Waxmann",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 14,
+    "versatz": -207,
+    "drive": "",
+    "pdf": "https://www.waxmann.com/fileadmin/media/zusatztexte/200071OpenAccess16.pdf",
+    "apa": {
+      "autoren": [
+        "Werner, C."
+      ],
+      "verlag": "Waxmann, Münster",
+      "zusatz": "In 46. Jahresband des Arbeitskreises Musikpädagogische Forschung (S. 208–221). CC BY-NC-SA 4.0, DOI 10.31244/9783818850715.16; abgerufen am 30.12.2026",
+      "url": "https://www.waxmann.com/fileadmin/media/zusatztexte/200071OpenAccess16.pdf"
+    }
+  },
+  {
+    "id": "muawid",
+    "kurz": "Widholm: Die Orchesterinstrumente",
+    "titel": "Die Orchesterinstrumente",
+    "autoren": "Widholm, G.",
+    "verlag": "widholm.at",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 125,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.widholm.at/wp-content/uploads/2021/01/2014_Die_Orchesterinstrumente.pdf",
+    "apa": {
+      "verlag": "widholm.at",
+      "zusatz": "Kapitel 2.1, S. 89–125, Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://www.widholm.at/wp-content/uploads/2021/01/2014_Die_Orchesterinstrumente.pdf",
+      "autoren": [
+        "Widholm, G."
+      ]
+    }
+  },
+  {
+    "id": "muawskar",
+    "kurz": "Wiener Symphoniker: Karneval der Tiere",
+    "titel": "Unterrichtsmaterial Karneval der Tiere",
+    "autoren": "Dude, H.; Büttner-Krammer, B.",
+    "verlag": "Wiener Symphoniker",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 42,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.wienersymphoniker.at/sites/default/files/2024-04/Unterrichtsmaterial_Karneval_der_Tiere_2021.pdf",
+    "apa": {
+      "verlag": "Wiener Symphoniker",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.wienersymphoniker.at/sites/default/files/2024-04/Unterrichtsmaterial_Karneval_der_Tiere_2021.pdf",
+      "autoren": [
+        "Dude, H.",
+        "Büttner-Krammer, B."
+      ]
+    }
+  },
+  {
+    "id": "muazena",
+    "kurz": "Zenatti 1981: musikalische Entwicklung",
+    "titel": "Psychologische Aspekte der musikalischen Entwicklung des Kindes in Beziehung zu seiner Umgebung",
+    "autoren": "Zenatti, A.",
+    "verlag": "Laaber-Verlag",
+    "jahr": "1981",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 255,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2016/12278/pdf/AMPF_1981_Band_2.pdf",
+    "apa": {
+      "verlag": "Laaber-Verlag, Laaber",
+      "zusatz": "In K.-E. Behne (Hrsg.), Musikalische Sozialisation (Musikpädagogische Forschung 2, S. 64–73). DOI 10.25656/01:12278; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2016/12278/pdf/AMPF_1981_Band_2.pdf",
+      "autoren": [
+        "Zenatti, A."
+      ]
+    }
+  },
+  {
+    "id": "muazumb",
+    "kurz": "Zumbusch-Beisteiner: Couplet",
+    "titel": "Couplet",
+    "autoren": "Zumbusch-Beisteiner, D.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/0xc1aa5576_0x0001cb33",
+    "apa": {
+      "url": "https://www.musiklexikon.ac.at/0xc1aa5576_0x0001cb33",
+      "autoren": [
+        "Zumbusch-Beisteiner, D."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "mubtahh",
+    "kurz": "Hamburg: Fachcurriculum Musik Grundschule",
+    "titel": "Beispiel für ein schulinternes Fachcurriculum Musik Grundschule",
+    "autoren": "",
+    "verlag": "Behörde für Schule und Berufsbildung Hamburg",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 11,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://epub.sub.uni-hamburg.de/epub/volltexte/2021/113939/pdf/sic_musik_g.pdf",
+    "apa": {
+      "org": "Behörde für Schule und Berufsbildung Hamburg",
+      "verlag": "Behörde für Schule und Berufsbildung Hamburg",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2021/113939/pdf/sic_musik_g.pdf"
+    }
+  },
+  {
+    "id": "mucagogik",
+    "kurz": "DWDS: Agogik",
+    "titel": "Agogik",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Agogik",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Agogik",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucauft",
+    "kurz": "DWDS: Auftakt",
+    "titel": "Auftakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Auftakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Auftakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucaxdg",
+    "kurz": "Auditorix: Den Geräuschen auf der Spur",
+    "titel": "Den Geräuschen auf der Spur (Lerneinheit mit Wissens-, Arbeits- und Rezeptblättern)",
+    "autoren": "Marx, E.-M.; Mittelstraß, B.; Kleinen, H.",
+    "verlag": "Initiative Hören e. V. und Landesanstalt für Medien NRW",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.auditorix.de/fileadmin/lerneinheit-den-geraeuschen-auf-der-spur_komplett.pdf",
+    "apa": {
+      "org": "Initiative Hören e. V. und Landesanstalt für Medien NRW",
+      "verlag": "Initiative Hören e. V. und Landesanstalt für Medien NRW",
+      "zusatz": "Seitenangaben sind PDF-Seiten; abgerufen am 30.12.2026",
+      "url": "https://www.auditorix.de/fileadmin/lerneinheit-den-geraeuschen-auf-der-spur_komplett.pdf",
+      "autoren": [
+        "Marx, E.-M.",
+        "Mittelstraß, B.",
+        "Kleinen, H."
+      ]
+    }
+  },
+  {
+    "id": "mucbaehr",
+    "kurz": "Bähr u. a. 2004: Weniger ist mehr",
+    "titel": "Weniger ist mehr. Überlegungen zu einem nachhaltigen Musikunterricht in den Klassen 1-6",
+    "autoren": "Bähr, J., Fuchs, M., Gallus, H.-U. & Jank, W.",
+    "verlag": "In M. Ansohn & J. Terhag (Hrsg.), Musikkulturen – fremd und vertraut (Musikunterricht heute, 5, S. 420–442). Lugert, Oldershausen",
+    "jahr": "2004",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 30,
+    "versatz": -412,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/23754/pdf/Baehr_et_al_2004_Weniger_ist_mehr.pdf",
+    "apa": {
+      "autoren": [
+        "Bähr, J.",
+        "Fuchs, M.",
+        "Gallus, H.-U.",
+        "Jank, W."
+      ],
+      "verlag": "In M. Ansohn & J. Terhag (Hrsg.), Musikkulturen – fremd und vertraut (Musikunterricht heute, 5, S. 420–442). Lugert, Oldershausen",
+      "url": "https://www.pedocs.de/volltexte/2022/23754/pdf/Baehr_et_al_2004_Weniger_ist_mehr.pdf",
+      "zusatz": "abgerufen am 30.12.2026"
+    }
+  },
+  {
+    "id": "mucbeat",
+    "kurz": "DWDS: Beat",
+    "titel": "Beat",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Beat",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Beat",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucbeck",
+    "kurz": "DWDS: Becken",
+    "titel": "Becken",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Becken",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Becken",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucbhnat",
+    "kurz": "Beethoven-Haus: Im Freien",
+    "titel": "Im Freien. Beethoven und die Natur. Kurzführer zur Sonderausstellung",
+    "autoren": "",
+    "verlag": "Beethoven-Haus, Bonn",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://internet.beethoven.de/pdf-sonderausstellung/Im-Freien-Beethoven-und-die-Natur-Kurzfuehrer.pdf",
+    "apa": {
+      "org": "Beethoven-Haus Bonn",
+      "verlag": "Beethoven-Haus, Bonn",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://internet.beethoven.de/pdf-sonderausstellung/Im-Freien-Beethoven-und-die-Natur-Kurzfuehrer.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mucblbeg",
+    "kurz": "Bayern: Liedbegleitung (Kl. 3/4)",
+    "titel": "Liedbegleitung. In: Musik an Grundschulen in den Jahrgangsstufen 3 und 4",
+    "autoren": "",
+    "verlag": "Bayerisches Staatsministerium für Unterricht und Kultus und Bayerische Landeskoordinierungsstelle Musik",
+    "jahr": "2019",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 4,
+    "versatz": -37,
+    "drive": "",
+    "pdf": "https://bayerischer-musikrat.de/blkm/Bilder/MusikanGrundschulen/34/S38-41Liedbegleitung%20GS%2034-2020_HP.pdf",
+    "apa": {
+      "org": "Bayerisches Staatsministerium für Unterricht und Kultus und Bayerische Landeskoordinierungsstelle Musik",
+      "verlag": "München",
+      "url": "https://bayerischer-musikrat.de/blkm/Bilder/MusikanGrundschulen/34/S38-41Liedbegleitung%20GS%2034-2020_HP.pdf",
+      "zusatz": "abgerufen am 30.12.2026"
+    }
+  },
+  {
+    "id": "mucblgs",
+    "kurz": "Bayern: Musik an Grundschulen 1/2",
+    "titel": "Musik an Grundschulen in den Jahrgangsstufen 1 und 2. Lieder und Ideen aus der Praxis",
+    "autoren": "",
+    "verlag": "Bayerisches Staatsministerium für Unterricht und Kultus und Bayerische Landeskoordinierungsstelle Musik",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 44,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bayerischer-musikrat.de/blkm/Bilder/MusikanGrundschulen/broschuere_musik_an_grundschulen_1_2.pdf",
+    "apa": {
+      "org": "Bayerisches Staatsministerium für Bildung und Kultus, Wissenschaft und Kunst & Bayerische Landeskoordinierungsstelle Musik",
+      "verlag": "München",
+      "url": "https://bayerischer-musikrat.de/blkm/Bilder/MusikanGrundschulen/broschuere_musik_an_grundschulen_1_2.pdf",
+      "zusatz": "abgerufen am 30.12.2026"
+    }
+  },
+  {
+    "id": "mucboomco",
+    "kurz": "University of Colorado: Boomwhackers",
+    "titel": "Boomwhackers – Physics Demonstrations",
+    "autoren": "",
+    "verlag": "University of Colorado Boulder",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://physicslabs.colorado.edu/demos/oscillations-and-waves/acoustics/pitch/boomwhackers/",
+    "apa": {
+      "verlag": "University of Colorado Boulder",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://physicslabs.colorado.edu/demos/oscillations-and-waves/acoustics/pitch/boomwhackers/",
+      "org": "University of Colorado Boulder, Department of Physics",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucboomhe",
+    "kurz": "Hessen: Mitmachaktion Boomwhacker",
+    "titel": "Projektbox – Mitmachaktion „Boomwhacker“",
+    "autoren": "",
+    "verlag": "Kultusportal Hessen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://kultur.bildung.hessen.de/musik/profilschulen/mugs/projektbox/pbox/13_baustein_mitmachaktion_boomwhacker.pdf",
+    "apa": {
+      "verlag": "Kultusportal Hessen",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://kultur.bildung.hessen.de/musik/profilschulen/mugs/projektbox/pbox/13_baustein_mitmachaktion_boomwhacker.pdf",
+      "org": "Hessisches Kultusministerium, Musikalische Grundschule",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mucbordun",
+    "kurz": "Haid: Bordun (oeml)",
+    "titel": "Bordun",
+    "autoren": "Haid, G.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_B/Bordun.xml",
+    "apa": {
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_B/Bordun.xml",
+      "autoren": [
+        "Haid, G."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "mucclav",
+    "kurz": "DWDS: Claves",
+    "titel": "Claves",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Claves",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Claves",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdbegl",
+    "kurz": "DWDS: begleiten",
+    "titel": "begleiten",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/begleiten",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/begleiten",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdbord",
+    "kurz": "DWDS: Bordun",
+    "titel": "Bordun",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Bordun",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Bordun",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucddiri",
+    "kurz": "DWDS: dirigieren",
+    "titel": "dirigieren",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/dirigieren",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/dirigieren",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucddomi",
+    "kurz": "DWDS: Dominante",
+    "titel": "Dominante",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dominante",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Dominante",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdguv",
+    "kurz": "DGUV Information 202-093",
+    "titel": "Die Jüngsten in Kindertageseinrichtungen sicher bilden und betreuen (DGUV Information 202-093)",
+    "autoren": "",
+    "verlag": "Deutsche Gesetzliche Unfallversicherung",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 40,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.dguv.de/widgets/pdf/download/article/3100",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung",
+      "verlag": "DGUV, Berlin",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3100"
+    },
+    "web": true
+  },
+  {
+    "id": "mucdhilf",
+    "kurz": "Wiener Hilfswerk: Ideensammlung Instrumente",
+    "titel": "Ideensammlung Instrumente",
+    "autoren": "",
+    "verlag": "Wiener Hilfswerk",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 14,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hilfswerk.at/fileadmin/storage/vie/user_upload/Spielothek_Ideensammlung_Instrumente.pdf",
+    "apa": {
+      "org": "Wiener Hilfswerk, Spielothek",
+      "verlag": "Wiener Hilfswerk",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.hilfswerk.at/fileadmin/storage/vie/user_upload/Spielothek_Ideensammlung_Instrumente.pdf"
+    }
+  },
+  {
+    "id": "mucdkano",
+    "kurz": "DWDS: Kanon",
+    "titel": "Kanon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Kanon",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Kanon",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdosti",
+    "kurz": "DWDS: Basso ostinato",
+    "titel": "Basso ostinato",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Basso%20ostinato",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Basso%20ostinato",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdquin",
+    "kurz": "DWDS: Quinte",
+    "titel": "Quinte",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Quinte",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Quinte",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdrei",
+    "kurz": "DWDS: Dreivierteltakt",
+    "titel": "Dreivierteltakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dreivierteltakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Dreivierteltakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdreier",
+    "kurz": "DWDS: Dreiertakt",
+    "titel": "Dreiertakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dreiertakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Dreiertakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdsubd",
+    "kurz": "DWDS: Subdominante",
+    "titel": "Subdominante",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Subdominante",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Subdominante",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdtoni",
+    "kurz": "DWDS: Tonika",
+    "titel": "Tonika",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tonika",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tonika",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwhsp",
+    "kurz": "DWDS: Hörspiel",
+    "titel": "Hörspiel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/H%C3%B6rspiel",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/H%C3%B6rspiel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwkf",
+    "kurz": "DWDS: Klangfarbe",
+    "titel": "Klangfarbe",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Klangfarbe",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Klangfarbe",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwkla",
+    "kurz": "DWDS: klatschen",
+    "titel": "klatschen",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/klatschen",
+    "apa": {
+      "url": "https://www.dwds.de/wb/klatschen",
+      "zusatz": "abgerufen am 30.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwpat",
+    "kurz": "DWDS: patschen",
+    "titel": "patschen",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/patschen",
+    "apa": {
+      "url": "https://www.dwds.de/wb/patschen",
+      "zusatz": "abgerufen am 30.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwperk",
+    "kurz": "DWDS: Perkussion",
+    "titel": "Perkussion",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Perkussion",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Perkussion",
+      "zusatz": "abgerufen am 30.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwsni",
+    "kurz": "DWDS: schnipsen",
+    "titel": "schnipsen",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/schnipsen",
+    "apa": {
+      "url": "https://www.dwds.de/wb/schnipsen",
+      "zusatz": "abgerufen am 30.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucdwsta",
+    "kurz": "DWDS: stampfen",
+    "titel": "stampfen",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/stampfen",
+    "apa": {
+      "url": "https://www.dwds.de/wb/stampfen",
+      "zusatz": "abgerufen am 30.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucfitch",
+    "kurz": "Fitch 2013: Pulse and meter",
+    "titel": "Rhythmic cognition in humans and animals: distinguishing meter and pulse perception",
+    "autoren": "Fitch, W. T.",
+    "verlag": "Frontiers in Systems Neuroscience",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.3389/fnsys.2013.00068",
+    "apa": {
+      "autoren": [
+        "Fitch, W. T."
+      ],
+      "verlag": "Frontiers in Systems Neuroscience",
+      "zusatz": "7, Artikel 68; Volltext über PubMed Central; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.3389/fnsys.2013.00068"
+    },
+    "web": true
+  },
+  {
+    "id": "mucfloete",
+    "kurz": "Uni Tübingen: Flöten vom Hohle Fels",
+    "titel": "Pressemitteilung zu den Eiszeitflöten vom Hohle Fels",
+    "autoren": "",
+    "verlag": "Universität Tübingen",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uni-tuebingen.de/uploads/media/09-06-24FloeteHohleFels.pdf",
+    "apa": {
+      "org": "Universität Tübingen",
+      "verlag": "Universität Tübingen",
+      "zusatz": "Pressemitteilung; abgerufen am 30.12.2026",
+      "url": "https://uni-tuebingen.de/uploads/media/09-06-24FloeteHohleFels.pdf"
+    }
+  },
+  {
+    "id": "mucgeiss",
+    "kurz": "Uni Tübingen 2012: Geißenklösterle",
+    "titel": "Oldest art even older",
+    "autoren": "",
+    "verlag": "Universität Tübingen",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uni-tuebingen.de/uploads/media/12-05-24Geissenkloesterle_engl.pdf",
+    "apa": {
+      "org": "Universität Tübingen",
+      "verlag": "Universität Tübingen",
+      "zusatz": "Pressemitteilung vom 24.05.2012; abgerufen am 30.12.2026",
+      "url": "https://uni-tuebingen.de/uploads/media/12-05-24Geissenkloesterle_engl.pdf"
+    }
+  },
+  {
+    "id": "mucglock",
+    "kurz": "DWDS: Glockenspiel",
+    "titel": "Glockenspiel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Glockenspiel",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Glockenspiel",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muchandt",
+    "kurz": "DWDS: Handtrommel",
+    "titel": "Handtrommel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Handtrommel",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Handtrommel",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muchannon",
+    "kurz": "Hannon & Trehub 2005",
+    "titel": "Metrical categories in infancy and adulthood",
+    "autoren": "Hannon, E. E.; Trehub, S. E.",
+    "verlag": "Psychological Science",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1111/j.0956-7976.2005.00779.x",
+    "apa": {
+      "autoren": [
+        "Hannon, E. E.",
+        "Trehub, S. E."
+      ],
+      "verlag": "Psychological Science",
+      "zusatz": "16(1), 48–55; gelesen: Zusammenfassung in PubMed; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.1111/j.0956-7976.2005.00779.x"
+    },
+    "web": true
+  },
+  {
+    "id": "mucharl",
+    "kurz": "Harlow u. a.: Basics of Meter",
+    "titel": "Basics of Meter: Tutorial",
+    "autoren": "Harlow, R.; Peyton, H.; Schwabe, J.; Swilley, D.",
+    "verlag": "Iowa State University, Pressbooks",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://iastate.pressbooks.pub/comprehensivemusicianship/chapter/1-2-basics-of-meter-tutorial/",
+    "apa": {
+      "autoren": [
+        "Harlow, R.",
+        "Peyton, H.",
+        "Schwabe, J.",
+        "Swilley, D."
+      ],
+      "verlag": "Iowa State University, Pressbooks",
+      "zusatz": "Kapitel 1.2 in: Comprehensive Musicianship, A Practical Resource; abgerufen am 30.12.2026",
+      "url": "https://iastate.pressbooks.pub/comprehensivemusicianship/chapter/1-2-basics-of-meter-tutorial/"
+    },
+    "web": true
+  },
+  {
+    "id": "muckasta",
+    "kurz": "DWDS: Kastagnette",
+    "titel": "Kastagnette",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Kastagnette",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Kastagnette",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muckirsch",
+    "kurz": "Kirschner & Tomasello 2009",
+    "titel": "Joint drumming: social context facilitates synchronization in preschool children",
+    "autoren": "Kirschner, S.; Tomasello, M.",
+    "verlag": "Journal of Experimental Child Psychology",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1016/j.jecp.2008.07.005",
+    "apa": {
+      "autoren": [
+        "Kirschner, S.",
+        "Tomasello, M."
+      ],
+      "verlag": "Journal of Experimental Child Psychology",
+      "zusatz": "102(3), 299–314; gelesen: Zusammenfassung in PubMed; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.1016/j.jecp.2008.07.005"
+    },
+    "web": true
+  },
+  {
+    "id": "muckowa",
+    "kurz": "Kowal-Summek 2006: Spiel und Musik",
+    "titel": "Spiel und Musik in der musikalischen Früherziehung unter besonderer Berücksichtigung psychoanalytischer Erkenntnisse",
+    "autoren": "Kowal-Summek, L.",
+    "verlag": "Centaurus-Verlag, Herbolzheim",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 543,
+    "versatz": -1,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2011/3586/pdf/Kowal_Summek_2006_Spiel_und_Musik_D_A.pdf",
+    "apa": {
+      "url": "https://www.pedocs.de/volltexte/2011/3586/pdf/Kowal_Summek_2006_Spiel_und_Musik_D_A.pdf",
+      "zusatz": "abgerufen am 30.12.2026",
+      "autoren": [
+        "Kowal-Summek, L."
+      ],
+      "verlag": "Centaurus-Verlag, Herbolzheim"
+    }
+  },
+  {
+    "id": "muckugl",
+    "kurz": "Kugler 1986: Körperverlust",
+    "titel": "Körperverlust und Reinterpretation bei der Aufzeichnung und didaktischen Vermittlung von Negro Spirituals",
+    "autoren": "Kugler, M.",
+    "verlag": "In H. J. Kaiser (Hrsg.), Unterrichtsforschung (Musikpädagogische Forschung, Bd. 7, S. 181–194). Laaber-Verlag, Laaber",
+    "jahr": "1986",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 19,
+    "versatz": -175,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/24950/pdf/AMPF_1986_Band_7_Kugler_Koerperverlust_und_Reinterpretation.pdf",
+    "apa": {
+      "url": "https://www.pedocs.de/volltexte/2022/24950/pdf/AMPF_1986_Band_7_Kugler_Koerperverlust_und_Reinterpretation.pdf",
+      "zusatz": "abgerufen am 30.12.2026",
+      "autoren": [
+        "Kugler, M."
+      ],
+      "verlag": "In H. J. Kaiser (Hrsg.), Unterrichtsforschung (Musikpädagogische Forschung, Bd. 7, S. 181–194). Laaber-Verlag, Laaber"
+    }
+  },
+  {
+    "id": "muclpass",
+    "kurz": "Grassl: Passacaglia (oeml)",
+    "titel": "Passacaglia",
+    "autoren": "Grassl, M.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_P/Passacaglia.xml",
+    "apa": {
+      "autoren": [
+        "Grassl, M."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_P/Passacaglia.xml",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "mucmembr",
+    "kurz": "DWDS: Membranophon",
+    "titel": "Membranophon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Membranophon",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Membranophon",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucmetal",
+    "kurz": "DWDS: Metallophon",
+    "titel": "Metallophon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Metallophon",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Metallophon",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucmetrum",
+    "kurz": "DWDS: Metrum",
+    "titel": "Metrum",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Metrum",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Metrum",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucmorz",
+    "kurz": "Moritz 2003: Bodypercussion",
+    "titel": "Bodypercussion: Überlegungen zu Groove und Timing",
+    "autoren": "Moritz, U.",
+    "verlag": "Referat in der AG 13/24 „Rhythmus lernen und lehren“, Verband deutscher Musikschulen, Bonn",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musikschulen.de/medien/doks/mk03/referat_ag13_24.pdf",
+    "apa": {
+      "autoren": [
+        "Moritz, U."
+      ],
+      "verlag": "Referat in der AG 13/24 „Rhythmus lernen und lehren“, Verband deutscher Musikschulen, Bonn",
+      "url": "https://www.musikschulen.de/medien/doks/mk03/referat_ag13_24.pdf",
+      "zusatz": "abgerufen am 30.12.2026"
+    }
+  },
+  {
+    "id": "mucmozsp",
+    "kurz": "Mozarteum: Mozart-Lieder für Kinder",
+    "titel": "Mozart-Lieder für Kinder von 6 – 12 Jahren. Begleitmaterial für den Unterricht",
+    "autoren": "",
+    "verlag": "Universität Mozarteum Salzburg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.moz.ac.at/moz-art-zone/Mozart_Singalong_Begleitmaterial.pdf",
+    "apa": {
+      "verlag": "Universität Mozarteum Salzburg",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.moz.ac.at/moz-art-zone/Mozart_Singalong_Begleitmaterial.pdf",
+      "org": "Universität Mozarteum Salzburg",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mucnacht",
+    "kurz": "Schilling-Sandvoß 2003: Der Nachtvogel",
+    "titel": "Der Nachtvogel",
+    "autoren": "Schilling-Sandvoß, K.",
+    "verlag": "Musikpraxis",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 7,
+    "versatz": -10,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/25879/pdf/Schilling-Sandvoss_2003_Der_Nachtvogel.pdf",
+    "apa": {
+      "autoren": [
+        "Schilling-Sandvoß, K."
+      ],
+      "verlag": "Musikpraxis",
+      "zusatz": "Musikpraxis, (99), 12–18. DOI 10.25656/01:25879; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2022/25879/pdf/Schilling-Sandvoss_2003_Der_Nachtvogel.pdf"
+    }
+  },
+  {
+    "id": "mucoemlp",
+    "kurz": "Szabó-Knotik: Programmmusik (oeml)",
+    "titel": "Programmmusik",
+    "autoren": "Szabó-Knotik, C.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_P/Programmmusik.xml",
+    "apa": {
+      "autoren": [
+        "Szabó-Knotik, C."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "DOI 10.1553/0x0001dded; abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_P/Programmmusik.xml"
+    },
+    "web": true
+  },
+  {
+    "id": "mucoffb",
+    "kurz": "DWDS: Offbeat",
+    "titel": "Offbeat",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Offbeat",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Offbeat",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucomtc",
+    "kurz": "Open Music Theory: Compound Meters and Time Signatures",
+    "titel": "Compound Meters and Time Signatures",
+    "autoren": "Gotham, M.; Hamm, C.",
+    "verlag": "VIVA Pressbooks",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://viva.pressbooks.pub/openmusictheory/chapter/compound-meters-and-time-signatures/",
+    "apa": {
+      "verlag": "VIVA Pressbooks",
+      "zusatz": "In: Open Music Theory (offenes Lehrbuch); abgerufen am 30.12.2026",
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/compound-meters-and-time-signatures/",
+      "ohneJahr": true,
+      "autoren": [
+        "Gotham, M.",
+        "Hamm, C."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "mucomts",
+    "kurz": "Open Music Theory: Simple Meter and Time Signatures",
+    "titel": "Simple Meter and Time Signatures",
+    "autoren": "",
+    "verlag": "VIVA Pressbooks",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter-and-time-signatures/",
+    "apa": {
+      "org": "Open Music Theory",
+      "verlag": "VIVA Pressbooks",
+      "zusatz": "Offenes Lehrbuch der Musiktheorie; abgerufen am 30.12.2026",
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter-and-time-signatures/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucorff",
+    "kurz": "Kugler: Orff-Instrumente / Orff-Instrumentarium",
+    "titel": "Orff-Instrumente / Orff-Instrumentarium",
+    "autoren": "Kugler, M.",
+    "verlag": "Lexikon der Orff-Schulwerk Gesellschaft Deutschland",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://orff-schulwerk.de/lexikon/orff-instrumente-orff-instrumentarium/",
+    "apa": {
+      "verlag": "Lexikon der Orff-Schulwerk Gesellschaft Deutschland",
+      "zusatz": "Online, veröffentlicht 25.04.2020, bearbeitet 08.03.2023; abgerufen am 30.12.2026",
+      "url": "https://orff-schulwerk.de/lexikon/orff-instrumente-orff-instrumentarium/",
+      "autoren": [
+        "Kugler, M."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "mucorfkp",
+    "kurz": "Kugler: Körperperkussion",
+    "titel": "Körperperkussion (Body Percussion / Klanggesten / Sound Gestures)",
+    "autoren": "Kugler, M.",
+    "verlag": "Lexikon der Orff-Schulwerk Gesellschaft Deutschland",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://orff-schulwerk.de/lexikon/koerperperkussion-body-percussion-klanggesten-sound-gestures/",
+    "apa": {
+      "autoren": [
+        "Kugler, M."
+      ],
+      "verlag": "Lexikon der Orff-Schulwerk Gesellschaft Deutschland",
+      "url": "https://orff-schulwerk.de/lexikon/koerperperkussion-body-percussion-klanggesten-sound-gestures/",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "mucpezz",
+    "kurz": "Jeschonneck 2008: Pezzettino",
+    "titel": "„Sein Name war Pezzettino“. Kinder drehen einen Trickfilm mit eigener Musik",
+    "autoren": "Jeschonneck, B.",
+    "verlag": "Grundschulverband, Frankfurt am Main",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 9,
+    "versatz": -295,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2019/17652/pdf/GSV_2008_Jeschonneck_Sein_Name_war_Pezzettino_Kinder_drehen_einen_Trickfilm_mit_eigener_Musik.pdf",
+    "apa": {
+      "autoren": [
+        "Jeschonneck, B."
+      ],
+      "verlag": "Grundschulverband, Frankfurt am Main",
+      "zusatz": "In K. Burk, M. Rauterberg & G. Schönknecht (Hrsg.), Schule außerhalb der Schule (S. 297–305). DOI 10.25656/01:17652; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2019/17652/pdf/GSV_2008_Jeschonneck_Sein_Name_war_Pezzettino_Kinder_drehen_einen_Trickfilm_mit_eigener_Musik.pdf"
+    }
+  },
+  {
+    "id": "mucrass",
+    "kurz": "DWDS: Rassel",
+    "titel": "Rassel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Rassel",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Rassel",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucrhyth",
+    "kurz": "DWDS: Rhythmus",
+    "titel": "Rhythmus",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Rhythmus",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Rhythmus",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucrlp",
+    "kurz": "Handreichung Musikalisierungsprozess (RLP)",
+    "titel": "Handreichung Musikalisierungsprozess",
+    "autoren": "",
+    "verlag": "Pädagogisches Landesinstitut Rheinland-Pfalz",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildung.rlp.de/fileadmin/user_upload/bbs/Informationen_und_Materialien/Schulformbezogene_Informationen/Fachschule_Sozialwesen/2011_Handreichung_Musik_FS_HBF.pdf",
+    "apa": {
+      "org": "Pädagogisches Landesinstitut Rheinland-Pfalz",
+      "verlag": "Pädagogisches Landesinstitut Rheinland-Pfalz",
+      "zusatz": "Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://bildung.rlp.de/fileadmin/user_upload/bbs/Informationen_und_Materialien/Schulformbezogene_Informationen/Fachschule_Sozialwesen/2011_Handreichung_Musik_FS_HBF.pdf"
+    }
+  },
+  {
+    "id": "mucrock",
+    "kurz": "LISA: Aufgabe „Rock my Soul“",
+    "titel": "Niveaubestimmende Aufgabe zum Fachlehrplan Musik Gymnasium, Schuljahrgänge 7/8",
+    "autoren": "",
+    "verlag": "LISA, Halle (Saale)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/pool/RRL_Lehrplaene/niveaubestimmende_Aufgaben_Gym/Musik/musik_nba_rockbarock_7_8.pdf",
+    "apa": {
+      "verlag": "LISA, Halle (Saale)",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.bildung-lsa.de/pool/RRL_Lehrplaene/niveaubestimmende_Aufgaben_Gym/Musik/musik_nba_rockbarock_7_8.pdf",
+      "org": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt (LISA)",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mucsalz",
+    "kurz": "Göllner: Carl Orff (Stadt Salzburg)",
+    "titel": "Carl Orff (Biografie zum Straßennamenprojekt)",
+    "autoren": "Göllner, S.",
+    "verlag": "Stadt Salzburg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 14,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf",
+    "apa": {
+      "verlag": "Stadt Salzburg",
+      "zusatz": "Online-PDF; abgerufen am 30.12.2026",
+      "url": "https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf",
+      "autoren": [
+        "Göllner, S."
+      ],
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mucschkr",
+    "kurz": "DWDS: Schellenkranz",
+    "titel": "Schellenkranz",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schellenkranz",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Schellenkranz",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucschlg",
+    "kurz": "DWDS: Schlägel",
+    "titel": "Schlägel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schl%C3%A4gel",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Schl%C3%A4gel",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucschli",
+    "kurz": "Schlichting: Händeklatschen physikalisch gesehen",
+    "titel": "Händeklatschen physikalisch gesehen",
+    "autoren": "Schlichting, H. J.",
+    "verlag": "Spektrum der Wissenschaft",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/kolumne/schlichting-haendeklatschen-physikalisch-gesehen/2269609",
+    "apa": {
+      "verlag": "Spektrum der Wissenschaft",
+      "zusatz": "Kolumne vom 10.08.2025, spektrum.de; abgerufen am 30.12.2026",
+      "url": "https://www.spektrum.de/kolumne/schlichting-haendeklatschen-physikalisch-gesehen/2269609",
+      "autoren": [
+        "Schlichting, H. J."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "mucschsw",
+    "kurz": "Schilling-Sandvoß & Schwarz 2020",
+    "titel": "Zwei Beispiele aus der Praxis des Musikunterrichts",
+    "autoren": "Schilling-Sandvoß, K.; Schwarz, U.",
+    "verlag": "Grundschulverband, Frankfurt am Main",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 9,
+    "versatz": -211,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/25475/pdf/Schilling-Sandvoss_Schwarz_2020_Zwei_Beispiele.pdf",
+    "apa": {
+      "autoren": [
+        "Schilling-Sandvoß, K.",
+        "Schwarz, U."
+      ],
+      "verlag": "Grundschulverband, Frankfurt am Main",
+      "zusatz": "In U. Hecker, M. Lassek & J. Ramseger (Hrsg.), Kinder lernen Zukunft I. Anforderungen und tragfähige Grundlagen (S. 217–225). DOI 10.25656/01:25475; abgerufen am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2022/25475/pdf/Schilling-Sandvoss_Schwarz_2020_Zwei_Beispiele.pdf"
+    }
+  },
+  {
+    "id": "mucschtr",
+    "kurz": "DWDS: Schellentrommel",
+    "titel": "Schellentrommel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Schellentrommel",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Schellentrommel",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucsechs",
+    "kurz": "DWDS: Sechsachteltakt",
+    "titel": "Sechsachteltakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Sechsachteltakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Sechsachteltakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucsong",
+    "kurz": "LISA: Neuer Song für alte Sage",
+    "titel": "Neuer Song für alte Sage. Ein „Mittelalter – Popsong“ entsteht",
+    "autoren": "",
+    "verlag": "LISA, Halle (Saale)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/files/83d89c09ed5081c6b9c62de268acfc24/ein_eigener_song.pdf",
+    "apa": {
+      "verlag": "LISA, Halle (Saale)",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.bildung-lsa.de/files/83d89c09ed5081c6b9c62de268acfc24/ein_eigener_song.pdf",
+      "org": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt (LISA)",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mucsowin",
+    "kurz": "Sowiński & Dalla Bella 2013",
+    "titel": "Poor synchronization to the beat may result from deficient auditory-motor mapping",
+    "autoren": "Sowiński, J.; Dalla Bella, S.",
+    "verlag": "Neuropsychologia",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1016/j.neuropsychologia.2013.06.027",
+    "apa": {
+      "autoren": [
+        "Sowiński, J.",
+        "Dalla Bella, S."
+      ],
+      "verlag": "Neuropsychologia",
+      "zusatz": "51(10), 1952–1963; gelesen: Zusammenfassung in PubMed; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2013.06.027"
+    },
+    "web": true
+  },
+  {
+    "id": "mucsting",
+    "kurz": "Stingl 1960: Die Orffschen Instrumente",
+    "titel": "Die Orffschen Instrumente und ihre Verwendung im Kindergarten",
+    "autoren": "Stingl, A.",
+    "verlag": "Jugendwohl. Katholische Zeitschrift für Kinder- und Jugendfürsorge",
+    "jahr": "1960",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.anton-stingl.de/wp-content/uploads/Die-Orffinstrumente.pdf",
+    "apa": {
+      "verlag": "Jugendwohl. Katholische Zeitschrift für Kinder- und Jugendfürsorge",
+      "zusatz": "41. Jg., Heft 5, S. 178–182; Online-Abschrift ohne Seitenumbrüche; abgerufen am 30.12.2026",
+      "url": "https://www.anton-stingl.de/wp-content/uploads/Die-Orffinstrumente.pdf",
+      "autoren": [
+        "Stingl, A."
+      ]
+    }
+  },
+  {
+    "id": "mucsuter",
+    "kurz": "Suter 2013: Orff-Instrumente spielen (Rezension)",
+    "titel": "Orff-Instrumente spielen, nicht schlagen (Rezension zu M. Grüner, Orff-Instrumente spielen – und wie!)",
+    "autoren": "Suter, B.",
+    "verlag": "Schweizer Musikzeitung",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musikzeitung.ch/en/?p=7855",
+    "apa": {
+      "verlag": "Schweizer Musikzeitung",
+      "zusatz": "4. September 2013; englische Fassung gelesen; abgerufen am 30.12.2026",
+      "url": "https://www.musikzeitung.ch/en/?p=7855",
+      "autoren": [
+        "Suter, B."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "mucsynk",
+    "kurz": "DWDS: Synkope",
+    "titel": "Synkope",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Synkope",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Synkope",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muctakt",
+    "kurz": "DWDS: Takt",
+    "titel": "Takt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Takt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Takt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muctart",
+    "kurz": "DWDS: Taktart",
+    "titel": "Taktart",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Taktart",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Taktart",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucthomp",
+    "kurz": "Thompson u. a. 2015",
+    "titel": "Beat synchronization across the lifespan: Intersection of development and musical experience",
+    "autoren": "Thompson, E. C.; White-Schwoch, T.; Tierney, A.; Kraus, N.",
+    "verlag": "PLoS ONE",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1371/journal.pone.0128839",
+    "apa": {
+      "autoren": [
+        "Thompson, E. C.",
+        "White-Schwoch, T.",
+        "Tierney, A.",
+        "Kraus, N."
+      ],
+      "verlag": "PLoS ONE",
+      "zusatz": "10(6), e0128839; gelesen: Zusammenfassung in PubMed; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.1371/journal.pone.0128839"
+    },
+    "web": true
+  },
+  {
+    "id": "muctripel",
+    "kurz": "DWDS: Tripeltakt",
+    "titel": "Tripeltakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tripeltakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tripeltakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muctwechs",
+    "kurz": "DWDS: Taktwechsel",
+    "titel": "Taktwechsel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Taktwechsel",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Taktwechsel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucuumh",
+    "kurz": "üben & musizieren: Crashkurs Harmonielehre",
+    "titel": "Crashkurs Harmonielehre",
+    "autoren": "",
+    "verlag": "üben & musizieren",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 5,
+    "versatz": -18,
+    "drive": "",
+    "pdf": "https://uebenundmusizieren.de/wp-content/uploads/sites/4/2020/01/Crashkurs-Harmonielehre_19-23.pdf",
+    "apa": {
+      "org": "üben & musizieren",
+      "verlag": "üben & musizieren",
+      "ohneJahr": true,
+      "url": "https://uebenundmusizieren.de/wp-content/uploads/sites/4/2020/01/Crashkurs-Harmonielehre_19-23.pdf",
+      "zusatz": "abgerufen am 30.12.2026"
+    }
+  },
+  {
+    "id": "mucvier",
+    "kurz": "DWDS: Viervierteltakt",
+    "titel": "Viervierteltakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Viervierteltakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Viervierteltakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucwhit",
+    "kurz": "Whitall u. a. 2008",
+    "titel": "Auditory-motor coupling of bilateral finger tapping in children with and without DCD compared to adults",
+    "autoren": "Whitall, J.; Chang, T.-Y.; Horn, C. L.; Jung-Potter, J.; McMenamin, S.; Wilms-Floet, A.; Clark, J. E.",
+    "verlag": "Human Movement Science",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1016/j.humov.2007.11.007",
+    "apa": {
+      "autoren": [
+        "Whitall, J.",
+        "Chang, T.-Y.",
+        "Horn, C. L.",
+        "Jung-Potter, J.",
+        "McMenamin, S.",
+        "Wilms-Floet, A.",
+        "Clark, J. E."
+      ],
+      "verlag": "Human Movement Science",
+      "zusatz": "27(6), 914–931; gelesen: Zusammenfassung in PubMed; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.1016/j.humov.2007.11.007"
+    },
+    "web": true
+  },
+  {
+    "id": "mucwink",
+    "kurz": "Winkler u. a. 2009: Newborns",
+    "titel": "Newborn infants detect the beat in music",
+    "autoren": "Winkler, I.; Háden, G. P.; Ladinig, O.; Sziller, I.; Honing, H.",
+    "verlag": "Proceedings of the National Academy of Sciences",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://doi.org/10.1073/pnas.0809035106",
+    "apa": {
+      "autoren": [
+        "Winkler, I.",
+        "Háden, G. P.",
+        "Ladinig, O.",
+        "Sziller, I.",
+        "Honing, H."
+      ],
+      "verlag": "Proceedings of the National Academy of Sciences",
+      "zusatz": "106(7), 2468–2471; gelesen: Zusammenfassung in PubMed; abgerufen am 30.12.2026",
+      "url": "https://doi.org/10.1073/pnas.0809035106"
+    },
+    "web": true
+  },
+  {
+    "id": "mucwuemb",
+    "kurz": "Universität Würzburg: Membranophone",
+    "titel": "Membranophone (Virtuelle Ausstellung MUSICON)",
+    "autoren": "",
+    "verlag": "Universität Würzburg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.phil.uni-wuerzburg.de/fileadmin/04070000/MUSICON/Virtuelle_Ausstellung/Bilder/Membranophone.pdf",
+    "apa": {
+      "verlag": "Universität Würzburg",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.phil.uni-wuerzburg.de/fileadmin/04070000/MUSICON/Virtuelle_Ausstellung/Bilder/Membranophone.pdf",
+      "org": "Universität Würzburg, MUSICON",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mucxylo",
+    "kurz": "DWDS: Xylofon",
+    "titel": "Xylofon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Xylofon",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Online; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Xylofon",
+      "org": "DWDS – Digitales Wörterbuch der deutschen Sprache",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muczaehl",
+    "kurz": "DWDS: Zählzeit",
+    "titel": "Zählzeit",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Z%C3%A4hlzeit",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Z%C3%A4hlzeit",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muczwei",
+    "kurz": "DWDS: Zweivierteltakt",
+    "titel": "Zweivierteltakt",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Zweivierteltakt",
+    "apa": {
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Zweivierteltakt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muczwief",
+    "kurz": "Österreichisches Musiklexikon: Zwiefacher",
+    "titel": "Zwiefacher",
+    "autoren": "Haid, G.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_Z/Zwiefacher.xml",
+    "apa": {
+      "autoren": [
+        "Haid, G."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "Online-Ausgabe, letzte inhaltliche Änderung 16.5.2006; abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_Z/Zwiefacher.xml"
+    },
+    "web": true
+  },
+  {
+    "id": "muddwgrun",
+    "kurz": "DWDS: Grundton",
+    "titel": "Grundton",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Grundton",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "url": "https://www.dwds.de/wb/Grundton",
+      "zusatz": "abgerufen am 30.12.2026",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mudflpm",
+    "kurz": "Fachlehrplan Musik Sachsen-Anhalt 2026",
+    "titel": "Fachlehrplan Grundschule Musik",
+    "autoren": "",
+    "verlag": "Bildungsserver Sachsen-Anhalt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 25,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Musik_LT_01082026.pdf",
+    "apa": {
+      "verlag": "Bildungsserver Sachsen-Anhalt",
+      "zusatz": "Stand 01.08.2026; abgerufen am 30.12.2026",
+      "url": "https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Musik_LT_01082026.pdf",
+      "org": "Landesinstitut für Schulqualität und Lehrerbildung Sachsen-Anhalt (LISA)"
+    }
+  },
+  {
+    "id": "mudgoll",
+    "kurz": "Gollmer: Musik und Programm",
+    "titel": "Musik und Programm. Dokumentation einer Unterrichtseinheit im Fach Musik",
+    "autoren": "Gollmer, B.",
+    "verlag": "Bildungsserver Sachsen-Anhalt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 40,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bildung-lsa.de/archiv/medienbausteine/pdf/gollmer.pdf",
+    "apa": {
+      "verlag": "Bildungsserver Sachsen-Anhalt",
+      "zusatz": "SEMIK-Projekt MedienBausteine; abgerufen am 30.12.2026",
+      "url": "https://www.bildung-lsa.de/archiv/medienbausteine/pdf/gollmer.pdf",
+      "autoren": [
+        "Gollmer, B."
+      ],
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "mudgrund",
+    "kurz": "DWDS: Grundschlag",
+    "titel": "Grundschlag",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Grundschlag",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Grundschlag",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mudlexsol",
+    "kurz": "Österreichisches Musiklexikon: Solmisation",
+    "titel": "Solmisation",
+    "autoren": "Rausch, A.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2006",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_S/Solmisation.xml",
+    "apa": {
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_S/Solmisation.xml",
+      "autoren": [
+        "Rausch, A."
+      ]
+    },
+    "web": true
+  },
+  {
+    "id": "mudmetro",
+    "kurz": "DWDS: Metronom",
+    "titel": "Metronom",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Metronom",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Metronom",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mudmlpent",
+    "kurz": "Suppan: Pentatonik",
+    "titel": "Pentatonik",
+    "autoren": "Suppan, W.",
+    "verlag": "Oesterreichisches Musiklexikon online",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_P/Pentatonik.xml",
+    "apa": {
+      "autoren": [
+        "Suppan, W."
+      ],
+      "org": "Oesterreichisches Musiklexikon online",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_P/Pentatonik.xml",
+      "zusatz": "abgerufen am 30.12.2026"
+    },
+    "web": true
+  },
+  {
+    "id": "mudtempo",
+    "kurz": "DWDS: Tempo",
+    "titel": "Tempo",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Tempo",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Tempo",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "mudtstr",
+    "kurz": "DWDS: Taktstrich",
+    "titel": "Taktstrich",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Taktstrich",
+    "apa": {
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "Digitales Wörterbuch der deutschen Sprache; abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Taktstrich",
+      "org": "DWDS",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "musdrei",
+    "kurz": "DWDS: Dreiklang",
+    "titel": "Dreiklang",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dreiklang",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Dreiklang",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "musjank10",
+    "kurz": "Jank: Musik aufbauend lernen",
+    "titel": "Musik aufbauend lernen",
+    "autoren": "Jank, W.",
+    "verlag": "Shaker",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 14,
+    "versatz": -125,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2019/17880/pdf/Jank_2010_Musik_aufbauend_lernen.pdf",
+    "apa": {
+      "autoren": [
+        "Jank, W."
+      ],
+      "verlag": "Shaker",
+      "zusatz": "In T. Greuel, U. Kranefeld & E. Szczepaniak (Hrsg.), Jedem Kind (s)ein Instrument, S. 133–146; abgerufen auf peDOCS am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2019/17880/pdf/Jank_2010_Musik_aufbauend_lernen.pdf"
+    }
+  },
+  {
+    "id": "musjanso",
+    "kurz": "Jank & Schmidt-Oberländer: Aufbauender Musikunterricht",
+    "titel": "Aufbauender Musikunterricht. Grundlagen - Konzeption - Praxis",
+    "autoren": "Jank, W.; Schmidt-Oberländer, G.",
+    "verlag": "Schott",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 17,
+    "versatz": -326,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2020/18941/pdf/Jank_Schmidt-Oberlaender_2008_Aufbauender_Musikunterricht.pdf",
+    "apa": {
+      "autoren": [
+        "Jank, W.",
+        "Schmidt-Oberländer, G."
+      ],
+      "verlag": "Schott",
+      "zusatz": "In H. Bäßler & O. Nimczik (Hrsg.), Stimme(n), S. 335–351; abgerufen auf peDOCS am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2020/18941/pdf/Jank_Schmidt-Oberlaender_2008_Aufbauender_Musikunterricht.pdf"
+    }
+  },
+  {
+    "id": "musknlied",
+    "kurz": "Haid: Kinderlied (oeml)",
+    "titel": "Kinderlied",
+    "autoren": "Haid, G.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_K/Kinderlied.xml",
+    "apa": {
+      "autoren": [
+        "Haid, G."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_K/Kinderlied.xml"
+    },
+    "web": true
+  },
+  {
+    "id": "musoemimp",
+    "kurz": "Haid: Improvisation (oeml)",
+    "titel": "Improvisation",
+    "autoren": "Haid, G.",
+    "verlag": "Österreichisches Musiklexikon online",
+    "jahr": "2003",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.musiklexikon.ac.at/ml/musik_I/Improvisation.xml",
+    "apa": {
+      "autoren": [
+        "Haid, G."
+      ],
+      "verlag": "Österreichisches Musiklexikon online",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.musiklexikon.ac.at/ml/musik_I/Improvisation.xml"
+    },
+    "web": true
+  },
+  {
+    "id": "musorste",
+    "kurz": "Oravec & Steffens: Solmisation in der Grundschule",
+    "titel": "„Solmisieren?! Manchmal hilft’s, manchmal ist es ein Zeitverschwender.“ Erfolge und Grenzen relativer Solmisation in der Grundschule",
+    "autoren": "Oravec, L.; Steffens, J.",
+    "verlag": "Waxmann",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 19,
+    "versatz": -204,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/24340/pdf/Oravec_Steffens_2021_Solmisieren_Manchmal_hilfts.pdf",
+    "apa": {
+      "autoren": [
+        "Oravec, L.",
+        "Steffens, J."
+      ],
+      "verlag": "Waxmann",
+      "zusatz": "In J. Hasselhorn, O. Kautny & F. Platz (Hrsg.), Musikpädagogik im Spannungsfeld von Reflexion und Intervention (Musikpädagogische Forschung, Bd. 41), S. 213–231; abgerufen auf peDOCS am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2022/24340/pdf/Oravec_Steffens_2021_Solmisieren_Manchmal_hilfts.pdf"
+    }
+  },
+  {
+    "id": "musquart",
+    "kurz": "DWDS: Quarte",
+    "titel": "Quarte",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Quarte",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Quarte",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "musstad",
+    "kurz": "Stadler Elmer: Singen und Kultur",
+    "titel": "Tradierung von Kultur am Beispiel des Singens",
+    "autoren": "Stadler Elmer, S.",
+    "verlag": "Die Blaue Eule",
+    "jahr": "2000",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 31,
+    "versatz": -146,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2022/25093/pdf/AMPF_2000_Band_21_Stadler_Elmer_Tradierung_von_Kultur.pdf",
+    "apa": {
+      "autoren": [
+        "Stadler Elmer, S."
+      ],
+      "verlag": "Die Blaue Eule, Essen",
+      "zusatz": "In N. Knolle (Hrsg.), Kultureller Wandel und Musikpädagogik (Musikpädagogische Forschung, Bd. 21), S. 152–182; abgerufen auf peDOCS am 30.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2022/25093/pdf/AMPF_2000_Band_21_Stadler_Elmer_Tradierung_von_Kultur.pdf"
+    }
+  },
+  {
+    "id": "musterz",
+    "kurz": "DWDS: Terz",
+    "titel": "Terz",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Terz",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 30.12.2026",
+      "url": "https://www.dwds.de/wb/Terz",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "muswess",
+    "kurz": "Wessel: Solmisationsdidaktik",
+    "titel": "Solmisationsgeleitete Streicher/Instrumentaldidaktik",
+    "autoren": "Wessel, H.",
+    "verlag": "Hochschule Osnabrück",
+    "jahr": "",
+    "isbn": "",
+    "fach": "musik",
+    "seiten": 45,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.hs-osnabrueck.de/fileadmin/Personensuche/IfM/Wessel-Hauko/Solmisationsdidaktik_2023-08-28_1234_4cdh_v3.pdf",
+    "apa": {
+      "autoren": [
+        "Wessel, H."
+      ],
+      "verlag": "Hochschule Osnabrück",
+      "zusatz": "Handreichung; abgerufen am 30.12.2026",
+      "url": "https://www.hs-osnabrueck.de/fileadmin/Personensuche/IfM/Wessel-Hauko/Solmisationsdidaktik_2023-08-28_1234_4cdh_v3.pdf",
+      "ohneJahr": true
+    }
   }
 ]

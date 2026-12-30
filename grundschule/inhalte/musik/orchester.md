@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Streicher, Holzbläser, Blechbläser, Schlagwerk.
 lehrplan: th26-mu-13, th26-mu-14, th26-mu-25, th10-mu-13, th10-mu-25
 schlagworte: Orchester, Streicher, Holzbläser, Blechbläser, Schlagwerk, Geige, Trompete, Klarinette, Pauke, Dirigent
-buch: muaorchw 1 | muaorch 1 | muasinf 1 | muaelbo 2, 22, 11, 5, 16, 17 | muastrei 1 | muawid 90, 103, 89, 112–113, 111, 119, 105, 95, 107, 109, 122, 112 | muaschl 1 | muaharfe 1 | muaklav 1 | muacel 1 | muaholz 1 | muaoboe 1 | muapos 1 | muafloet 1 | muabrat 1 | muakb 1 | muatuba 1 | muapicc 1 | muabklar 1 | muasax 1 | muapauke 1 | muatria 1 | muahsbas 1 | muadidio 1 | mualuck 50–52, 48, 49, 48–50 | muadirw 1 | muatakt 1 | muakonz 1 | muadir 1 | muaklar 1 | muasaite 52 | muapk 1 | muasitz 7–8
+buch: muaorchw 1 | muaorch 1 | muasinf 1 | muaelbo 2, 22, 11, 5, 16, 17 | muastrei 1 | muawid 90, 103, 89, 112–113, 111, 119, 105, 95, 107, 109, 122, 112 | muaschl 1 | muaharfe 1 | muaklav 1 | muacel 1 | muaholz 1 | muaoboe 1 | muapos 1 | muafloet 1 | muabrat 1 | muakb 1 | muatuba 1 | muapicc 1 | muabklar 1 | muasax 1 | muapauke 1 | muatria 1 | muahs 1 | muadidio 1 | mualuck 50–52, 48, 49, 48–50 | muadirw 1 | muatakt 1 | muakonz 1 | muadir 1 | muaklar 1 | muasaite 52 | muapk 1 | muasitz 7–8
 ---
 ## Sachinfo
 ### Was ist ein Orchester?
@@ -73,16 +73,16 @@ Bei **Schlaginstrumenten** entsteht der Klang durch Schlagen oder Klopfen. [[mua
 Die **Triangel** ist ein zum Dreieck gebogener Stahlstab, der hell klingt, wenn man ihn mit einem Metallstäbchen anschlägt. [[muatria 1]] Die Instrumente des Orff-Schulwerks sind hier nicht gemeint: [Orff- und Rhythmusinstrumente](#/thema/musik/orff).
 
 ### Zwei Arten, Instrumente zu ordnen
-Im Orchester spricht man von den Gruppen Streicher, Holzbläser, Blechbläser und Schlagwerk. [[muaorch 1]] Die Instrumentenkunde nutzt daneben die **Systematik von Hornbostel und Sachs** (1914). Sie teilt die Instrumente zuerst danach ein, **was schwingt**: [[muahsbas 1]]
+Im Orchester spricht man von den Gruppen Streicher, Holzbläser, Blechbläser und Schlagwerk. [[muaorch 1]] Die Instrumentenkunde nutzt daneben die **Systematik von Hornbostel und Sachs** (1914). Sie teilt die Instrumente zuerst danach ein, **was schwingt**: [[muahs 1]]
 
 | Klasse | Was schwingt? | Beispiele aus dem Orchester |
 |---|---|---|
-| **Aerophone** | die Luft [[muahsbas 1]] | Flöte, Trompete [[muahsbas 1]] |
-| **Chordophone** | gespannte Saiten [[muahsbas 1]] | Streichinstrumente [[muastrei 1]], Klavier [[muaklav 1]] |
-| **Membranophone** | gespannte Häute (Membranen) [[muahsbas 1]] | Pauke [[muapauke 1]] |
-| **Idiophone** | das Material des Instruments selbst [[muahsbas 1]] | Becken [[muadidio 1]] |
+| **Aerophone** | die Luft [[muahs 1]] | Flöte, Trompete [[muahs 1]] |
+| **Chordophone** | gespannte Saiten [[muahs 1]] | Streichinstrumente [[muastrei 1]], Klavier [[muaklav 1]] |
+| **Membranophone** | gespannte Häute (Membranen) [[muahs 1]] | Pauke [[muapauke 1]] |
+| **Idiophone** | das Material des Instruments selbst [[muahs 1]] | Becken [[muadidio 1]] |
 
-Die Unterschiede zeigen sich an zwei Stellen: Holz- und Blechbläser sind bei Hornbostel und Sachs beide Aerophone. [[muahsbas 1]] Das Schlagwerk dagegen verteilt sich auf verschiedene Klassen, weil bei der Pauke ein Fell und beim Becken der Körper selbst schwingt. [[muahsbas 1]] [[muapauke 1]] [[muadidio 1]]
+Die Unterschiede zeigen sich an zwei Stellen: Holz- und Blechbläser sind bei Hornbostel und Sachs beide Aerophone. [[muahs 1]] Das Schlagwerk dagegen verteilt sich auf verschiedene Klassen, weil bei der Pauke ein Fell und beim Becken der Körper selbst schwingt. [[muahs 1]] [[muapauke 1]] [[muadidio 1]]
 
 ### Wo sitzt wer?
 Es gibt keine Sitzordnung, die für jedes Orchester die beste ist. Die Wahl hängt vom Werk, von der Art der Aufführung, vom Raum und von der Gewohnheit des Orchesters ab. Grundsätzlich entscheidet die Dirigentin oder der Dirigent. [[mualuck 50–52]] Einen wirklich festen Platz haben nur die **ersten Violinen** vorne links. [[mualuck 48]] Die Bläser schließen sich hinter den Streichern im Halbkreis an. [[mualuck 47]] Als Grundregel spielen leise Instrumente vorne und laute hinten. Das Schlagwerk als lauteste Gruppe sitzt deshalb ganz hinten, die Blechbläser sitzen direkt davor. [[muasitz 7–8]]

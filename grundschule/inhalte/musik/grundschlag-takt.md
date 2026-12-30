@@ -6,7 +6,7 @@ kurz: Puls spüren und halten, Betonung, Auftakt, 2/4, 3/4, 4/4 und 6/8.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-23, th10-mu-4, th10-mu-5, th10-mu-23
 werkzeug: rhythmus
 schlagworte: Puls, Metrum, Grundschlag, Takt, Taktart, Auftakt, Betonung, Rhythmus
-buch: mudgrund 1 | mucfitch 1 | mucbeat 1 | muctakt 1 | mudtstr 1 | muczaehl 1 | mucomts 1 | mucharl 1 | muctart 1 | muczwei 1 | mucdrei 1 | mucvier 1 | mucsechs 1 | mucomtc 1 | mucdreier 1 | muctripel 1 | muczwief 1 | mucauft 1 | mucrhyth 1 | mucsynk 1 | mucoffb 1 | mudtempo 1 | mudmetro 1 | muckirsch 1 | mucwink 1 | mucthomp 1 | mucsowin 1 | mucagogik 1 | muctwechs 1 | muchannon 1 | mucmetrum 1 | mucwhit 1 | mudbrun 78–83, 90–91
+buch: mudgrund 1 | mucfitch 1 | mucbeat 1 | muctakt 1 | mudtstr 1 | muczaehl 1 | mucomts 1 | mucharl 1 | muctart 1 | muczwei 1 | mucdrei 1 | mucvier 1 | mucsechs 1 | mucomtc 1 | mucdreier 1 | muctripel 1 | muczwief 1 | mucauft 1 | mucrhyth 1 | mucsynk 1 | mucoffb 1 | mudtempo 1 | mudmetro 1 | muckirsch 1 | mucwink 1 | mucthomp 1 | mucsowin 1 | mucagogik 1 | muctwechs 1 | muchannon 1 | mucmetrum 1 | mucwhit 1 | muabrun 78–83, 90–91
 ---
 ## Sachinfo
 ### Grundschlag, Puls, Metrum, Takt
@@ -78,11 +78,11 @@ Einzelne Erwachsene können sich nur schlecht oder gar nicht zum Schlag bewegen.
 - **Große Unterschiede bei motorischen Schwierigkeiten:** Siebenjährige mit einer Entwicklungsstörung der Koordination konnten den Finger nicht beständig mit dem Schlag führen. [[mucwhit 1]]
 
 ## Unterrichtsideen
-- **Die Eins mit den Füßen** (Kl. 1–2): Die Kinder stehen auf den Zehenspitzen und lassen sich auf den schweren Zählzeiten auf den ganzen Fuß fallen. [[mudbrun 78]]
-- **Zweier oder Dreier?** (Kl. 1–4): Stücke im Zweier- und im Dreiermetrum werden gehört und in Bewegung ausgeführt, sodass die Schwerpunkte am Körper spürbar werden. Die Lehrkraft macht den Unterschied anschließend bewusst. [[mudbrun 78, 80–81]]
-- **Füße halten den Grundschlag** (Kl. 2–4): Die Füße halten das Grundmetrum, während die Hände auf Oberschenkeln oder Handrücken kurze Muster vor- und nachmachen. Es wird über längere Zeit und ohne Noten musiziert. [[mudbrun 79]]
-- **Sprechsilben zum Puls** (Kl. 2–4): Im Sitzkreis läuft der Grundpuls durch Wippen mit Fuß oder Fersen weiter. Kurze Muster von zwei Takten werden vor- und nachgesprochen, zum Beispiel mit den Silben du-dei für Zweier- und du-da-di für Dreiergruppen, und später auf Körperklänge oder Instrumente übertragen. [[mudbrun 82]]
-- **Phrasen abschreiten** (Kl. 3–4): Die Länge eines Abschnitts wird mit Schritten erfasst, zum Beispiel 16 Schritte für acht Takte im 2/4-Takt. [[mudbrun 90–91]]
+- **Die Eins mit den Füßen** (Kl. 1–2): Die Kinder stehen auf den Zehenspitzen und lassen sich auf den schweren Zählzeiten auf den ganzen Fuß fallen. [[muabrun 78]]
+- **Zweier oder Dreier?** (Kl. 1–4): Stücke im Zweier- und im Dreiermetrum werden gehört und in Bewegung ausgeführt, sodass die Schwerpunkte am Körper spürbar werden. Die Lehrkraft macht den Unterschied anschließend bewusst. [[muabrun 78, 80–81]]
+- **Füße halten den Grundschlag** (Kl. 2–4): Die Füße halten das Grundmetrum, während die Hände auf Oberschenkeln oder Handrücken kurze Muster vor- und nachmachen. Es wird über längere Zeit und ohne Noten musiziert. [[muabrun 79]]
+- **Sprechsilben zum Puls** (Kl. 2–4): Im Sitzkreis läuft der Grundpuls durch Wippen mit Fuß oder Fersen weiter. Kurze Muster von zwei Takten werden vor- und nachgesprochen, zum Beispiel mit den Silben du-dei für Zweier- und du-da-di für Dreiergruppen, und später auf Körperklänge oder Instrumente übertragen. [[muabrun 82]]
+- **Phrasen abschreiten** (Kl. 3–4): Die Länge eines Abschnitts wird mit Schritten erfasst, zum Beispiel 16 Schritte für acht Takte im 2/4-Takt. [[muabrun 90–91]]
 
 ## Wortschatz
 ### Schlag und Tempo
@@ -98,5 +98,5 @@ Einzelne Erwachsene können sich nur schlecht oder gar nicht zum Schlag bewegen.
 - der Rhythmus: die Folge langer und kurzer, betonter und unbetonter Töne [[mucrhyth 1]]
 
 ## Bücher und Medien
-- Brunner, „Beispiele für einen Aufbauenden Musikunterricht in der Grundschule“ (2016), frei auf peDOCS: Übungen zu Grundschlag, Metrum und Rhythmus [[mudbrun 78–83]]
+- Brunner, „Beispiele für einen Aufbauenden Musikunterricht in der Grundschule“ (2016), frei auf peDOCS: Übungen zu Grundschlag, Metrum und Rhythmus [[muabrun 78–83]]
 - Open Music Theory, offenes Lehrbuch (englisch): Kapitel zu einfachen und zusammengesetzten Taktarten [[mucomts 1]] [[mucomtc 1]]

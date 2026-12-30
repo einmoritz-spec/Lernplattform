@@ -6,7 +6,7 @@ kurz: Namen, Symbole, richtig spielen.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-9, th26-mu-25, th10-mu-4, th10-mu-5, th10-mu-6, th10-mu-25
 werkzeug: rhythmus
 schlagworte: Orff, Orff-Instrumente, Triangel, Klanghölzer, Handtrommel, Xylofon, Glockenspiel, Stabspiele, Rhythmusinstrumente
-buch: mucsalz 1, 2, 3, 5, 6, 9 | mucorff 1 | mucxylo 1 | mucmetal 1 | mucglock 1 | mucschlg 1 | muatria 1 | mucclav 1 | mucsting 178–182 | muawskar 16 | muckasta 1 | mucbeck 1 | mucschkr 1 | mucschtr 1 | muchandt 1 | muapauke 1 | mucrass 1 | kintsch 11, 12, 13, 26 | mucschsw 221, 222 | muaschil 50–51, 52 | muchosa 1 | muaidio 1 | mucmembr 1 | mucrlp 20 | mucsuter 1
+buch: mucsalz 1, 2, 3, 5, 6, 9 | mucorff 1 | mucxylo 1 | mucmetal 1 | mucglock 1 | mucschlg 1 | muatria 1 | mucclav 1 | mucsting 178–182 | muawskar 16 | muckasta 1 | mucbeck 1 | mucschkr 1 | mucschtr 1 | muchandt 1 | muapauke 1 | mucrass 1 | kintsch 11, 12, 13, 26 | mucschsw 221, 222 | muaschil 50–51, 52 | muahs 1 | muadidio 1 | mucmembr 1 | mucrlp 20 | mucsuter 1
 ---
 ## Sachinfo
 ### Was heißt Orff-Instrumentarium?
@@ -74,11 +74,11 @@ Ein Instrument lässt sich meist auf mehrere Arten zum Klingen bringen. Deshalb 
 Klänge lassen sich auch ohne Noten festhalten: Die Kinder malen für den Klang eines Instruments ein eigenes **Klangzeichen** auf eine Karte. [[muaschil 51]]
 
 ### Die wissenschaftliche Einteilung
-Die Systematik von **Erich von Hornbostel und Curt Sachs** aus dem Jahr 1914 ordnet Instrumente danach, was den Ton hervorbringt. [[muchosa 1]]
-- **Idiophone** („Selbstklinger“): Das Material des Instruments selbst gibt durch seine Steifigkeit und Elastizität den Ton, zum Beispiel bei Becken, Triangel, Gong und Glocken. [[muchosa 1]] [[muaidio 1]]
-- **Membranophone**: Der Ton entsteht durch eine straff gespannte Membran, etwa ein Trommelfell. [[muchosa 1]] [[mucmembr 1]]
+Die Systematik von **Erich von Hornbostel und Curt Sachs** aus dem Jahr 1914 ordnet Instrumente danach, was den Ton hervorbringt. [[muahs 1]]
+- **Idiophone** („Selbstklinger“): Das Material des Instruments selbst gibt durch seine Steifigkeit und Elastizität den Ton, zum Beispiel bei Becken, Triangel, Gong und Glocken. [[muahs 1]] [[muadidio 1]]
+- **Membranophone**: Der Ton entsteht durch eine straff gespannte Membran, etwa ein Trommelfell. [[muahs 1]] [[mucmembr 1]]
 
-Die Einteilung nach Holz, Metall und Fell richtet sich also nach dem Material, die wissenschaftliche nach dem schwingenden Teil. Holz- und Metallinstrumente, deren Material selbst klingt, gehören gemeinsam zu den Idiophonen. [[muchosa 1]] Bei der Schellentrommel kommen Trommelfell und Metallschellen in einem Instrument zusammen. [[mucschtr 1]]
+Die Einteilung nach Holz, Metall und Fell richtet sich also nach dem Material, die wissenschaftliche nach dem schwingenden Teil. Holz- und Metallinstrumente, deren Material selbst klingt, gehören gemeinsam zu den Idiophonen. [[muahs 1]] Bei der Schellentrommel kommen Trommelfell und Metallschellen in einem Instrument zusammen. [[mucschtr 1]]
 
 ### Woher das Instrumentarium kommt
 1924 gründete Orff zusammen mit **Dorothee Günther** in München die **Günther-Schule**. [[mucsalz 1]] Dort begann das Instrumentarium mit klassischen Schlaginstrumenten. Die Anregung kam von dem Instrumentenforscher Curt Sachs, Vorbilder waren Schlaginstrumente aus afrikanischen und indonesischen Musikkulturen und aus der europäischen Praxis vor 1600, unmittelbar auch das Perkussionsorchester der Schule von Mary Wigman. [[mucorff 1]]

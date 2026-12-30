@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Geschichten, Bilder und Wetter zum Klingen bringen.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-11, th10-mu-4, th10-mu-5
 schlagworte: Klanggeschichte, Verklanglichen, Geräusche, Gewitter, Partitur
-buch: mudgoll 2–3, 7, 8, 9–10, 13, 18, 24, 25, 35, 36 | mucnacht 12–17 | mucpezz 301–305 | mucaxdg 12–18 | kintsch 11–12, 21 | muatonm 1 | mucbhnat 4 | mucoemlp 1 | mucdwkf 1 | muaschil 51, 52 | mucdwhsp 1 | mudlisa 27 | mucschsw 221–223
+buch: mudgoll 2–3, 7, 8, 9–10, 13, 18, 24, 25, 35, 36 | mucnacht 12–17 | mucpezz 301–305 | mucaxdg 12–18 | kintsch 11–12, 21 | muatonm 1 | mucbhnat 4 | mucoemlp 1 | mucdwkf 1 | muaschil 51, 52 | mucdwhsp 1 | muawege 27 | mucschsw 221–223
 ---
 ## Sachinfo
 ### Was ist eine Klanggeschichte?
@@ -84,7 +84,7 @@ Auch das Hörspiel erzählt für das Ohr. Es ist eine „an die technischen Mög
 ## Unterrichtsideen
 - **Klänge malen** (Kl. 1–2): Ein Becken wird angeschlagen, jedes Kind malt den Klang auf eine Karte, ebenso die Klänge weiterer Instrumente. In Gruppen entsteht aus den Karten ein Stück, die Zuhörenden beschreiben danach, was sie gehört haben. [[muaschil 51]]
 - **Leitmotive zum Bilderbuch** (ab Kl. 2): Zu den Figuren eines Bilderbuchs erfinden die Kinder eigene kurze Motive. Erprobt wurde das in einer 2. Klasse mit Leo Lionnis „Pezzettino“ für einen selbst gedrehten Trickfilm. [[mucpezz 302, 305]]
-- **Winterwetter** (Kl. 1–2): Regen mit den Fingern auf Trommel oder Bank, Wind mit der Stimme, Donner auf Trommel oder Bank, Schnee durch Streichen mit der Handfläche über die Bank oder mit dem Glockenspiel. [[mudlisa 27]]
+- **Winterwetter** (Kl. 1–2): Regen mit den Fingern auf Trommel oder Bank, Wind mit der Stimme, Donner auf Trommel oder Bank, Schnee durch Streichen mit der Handfläche über die Bank oder mit dem Glockenspiel. [[muawege 27]]
 - **Geräuschemacher** (Kl. 2–4): Regen mit getrockneten Erbsen, die im Drahtsieb rollen, Donnergrollen mit Murmeln, die in einem aufgeblasenen Luftballon bewegt werden, Donnerknall mit einem geschüttelten großen, dünnen Blech, Feuer mit knisterndem Zellophan und knackenden Ästchen. [[mucaxdg 16]] Die ganzen Rezeptblätter stehen bei Auditorix, siehe unten.
 - **Morgenstimmung** (Kl. 3–4): Wecker, Gähnen, Schritte zum Fenster, knarrendes Fenster, Kuckuck, Glocken, Windböe und Hagel werden erst gemeinsam geplant und dann aufgeführt. Die Idee stammt aus Klasse 7. [[mudgoll 9–10]]
 - **Gehen, laufen, hüpfen, anschleichen** (Kl. 1–4): Die Kinder suchen für jede Bewegung einen passenden Klang und vergleichen gleichmäßige und ungleichmäßige Bewegung. Die Idee stammt aus Klasse 7. [[mudgoll 8]]
@@ -109,4 +109,4 @@ Auch das Hörspiel erzählt für das Ohr. Es ist eine „an die technischen Mög
 - Katharina Schilling-Sandvoß, „Der Nachtvogel“: Vertonung einer Geschichte von Ursula Wölfel in der Grundschule in drei Schritten (Musikpraxis 99, 2003) [[mucnacht 12–17]]
 - Birgit Jeschonneck, „Sein Name war Pezzettino“: Trickfilm mit eigener Musik in einer 2. Klasse [[mucpezz 301–305]]
 - Gollmer, „Musik und Programm“: Unterrichtseinheit zu Klanggeschichten mit Spielpartituren, für Klasse 7 [[mudgoll 2–3]]
-- LISA Sachsen-Anhalt, „Wege zur Musik“: Einheit zum Winter mit Klanggestaltungen [[mudlisa 27]]
+- LISA Sachsen-Anhalt, „Wege zur Musik“: Einheit zum Winter mit Klanggestaltungen [[muawege 27]]

@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Rassel, Gummizupfer, Flaschenorgel, Kazoo.
 lehrplan: th26-mu-8, th26-mu-g7, th10-mu-4, th10-mu-5
 schlagworte: Instrumentenbau, Rassel, Gummizupfer, Flaschenorgel, Basteln
-buch: kintsch 11–12, 13, 26, 166–169, 170 | boeschl18 126, 127, 131–132, 133–134 | muahs 1 | mucwuemb 1 | muaprim 38, 80 | muawid 107 | muctmw 76 | mucfloete 1, 2 | mucgeiss 1 | muadmmus 1 | mucdhilf 2–14 | mucdguv 26 | muawskar 16
+buch: kintsch 11–12, 13, 26, 166–169, 170 | boeschl18 126, 127, 131–132, 133–134 | muahs 1 | mucwuemb 1 | muaprim 38, 80 | muawid 107 | tmwk 76 | mucfloete 1, 2 | mucgeiss 1 | muadmmus 1 | mucdhilf 2–14 | mucdguv 26 | muawskar 16
 ---
 ## Sachinfo
 ### Was ein Instrument braucht
@@ -40,12 +40,12 @@ Je öfter etwas in der Sekunde schwingt, desto höher ist der Ton. Die Zahl der 
 Die Lautstärke hängt davon ab, wie weit etwas ausschlägt (**Amplitude**). Wer ein Gummi oder eine Saite stärker zupft, erhält einen lauteren Ton, aber keinen höheren. [[kintsch 11–12]] [[boeschl18 126]] Klingt eine Saite aus, wird der Ton leiser, aber nicht tiefer. [[kintsch 12]]
 
 ### Flaschen: anschlagen oder anblasen
-Gleiche Flaschen mit verschieden viel Wasser verhalten sich beim Anschlagen und beim Anblasen genau umgekehrt, weil jeweils etwas anderes schwingt. [[muctmw 76]] [[kintsch 12]]
+Gleiche Flaschen mit verschieden viel Wasser verhalten sich beim Anschlagen und beim Anblasen genau umgekehrt, weil jeweils etwas anderes schwingt. [[tmwk 76]] [[kintsch 12]]
 
 | | Was schwingt? | Viel Wasser klingt … |
 |---|---|---|
-| **anschlagen** | das Glas [[muctmw 76]] | **tiefer**: Das Wasser bremst die Schwingungen des Glases [[muctmw 76]] |
-| **anblasen** | die Luft über dem Wasser [[kintsch 12]] | **höher**: Die Luftsäule ist kürzer [[kintsch 12]] [[muctmw 76]] |
+| **anschlagen** | das Glas [[tmwk 76]] | **tiefer**: Das Wasser bremst die Schwingungen des Glases [[tmwk 76]] |
+| **anblasen** | die Luft über dem Wasser [[kintsch 12]] | **höher**: Die Luftsäule ist kürzer [[kintsch 12]] [[tmwk 76]] |
 
 Die angeschlagene Flasche ist damit ein Selbstklinger, die angeblasene ein Luftklinger. [[muahs 1]]
 
@@ -137,12 +137,12 @@ Manche Arbeitsschritte gehören in die Hand von Erwachsenen oder brauchen deren 
 **Ergebnis:** Die Halme klingen verschieden hoch. [[mucdhilf 14]] In den kurzen Halmen schwingt eine kurze Luftsäule, sie klingen höher als die langen. [[kintsch 12]]
 
 ### Flaschenorgel
-**Material:** mehrere gleiche Glasflaschen, Wasser, Trichter, Holzschlägel oder Metalllöffel [[muctmw 76]]
-1. Die Flaschen in eine Reihe stellen und mit dem Trichter verschieden hoch mit Wasser füllen. [[muctmw 76]]
-2. Nacheinander vorsichtig anschlagen, die Tonhöhen vergleichen und die Flaschen danach ordnen. [[muctmw 76]]
+**Material:** mehrere gleiche Glasflaschen, Wasser, Trichter, Holzschlägel oder Metalllöffel [[tmwk 76]]
+1. Die Flaschen in eine Reihe stellen und mit dem Trichter verschieden hoch mit Wasser füllen. [[tmwk 76]]
+2. Nacheinander vorsichtig anschlagen, die Tonhöhen vergleichen und die Flaschen danach ordnen. [[tmwk 76]]
 3. Vermuten: Bleibt die Reihenfolge beim Anblasen gleich? Dann über den Rand blasen. [[kintsch 12]]
 
-**Ergebnis:** Beim Anschlagen klingt die Flasche mit dem meisten Wasser am tiefsten, weil das Wasser die Schwingungen des Glases bremst. [[muctmw 76]] Beim Anblasen klingt sie am höchsten, weil über dem Wasser nur eine kurze Luftsäule schwingt. [[kintsch 12]] [[muctmw 76]]
+**Ergebnis:** Beim Anschlagen klingt die Flasche mit dem meisten Wasser am tiefsten, weil das Wasser die Schwingungen des Glases bremst. [[tmwk 76]] Beim Anblasen klingt sie am höchsten, weil über dem Wasser nur eine kurze Luftsäule schwingt. [[kintsch 12]] [[tmwk 76]]
 
 ### Summen mit Backpapier
 **Material:** ein Stück Backpapier je Kind [[kintsch 170]]
