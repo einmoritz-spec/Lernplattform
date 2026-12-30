@@ -70,6 +70,11 @@ GRAS=neu('gras',{'sommer':['#4f6a34','#6d8743','#8d9a55','#a8a566'],'fruehling':
 KRAUT=neu('kraut',{'sommer':['#3f5c33','#567541','#6f8850'],'fruehling':['#5a6b3a','#6f7c44','#868c50'],'herbst':['#7a4f36','#946a3e','#a2844a']},.8,4,.6)
 KALK=neu('kalk',{'':['#46463f','#77736a','#938e83','#a59f92','#7d786b']},1.3,14)
 felsstoff(KALK)
+def schneerand(m):   # Schnee auf dem Fels: Menge je Ecke (Merkmal „schnee“), der Rand leicht ausgefranst
+    n=m.node_tree.nodes;l=m.node_tree.links;alt=n['Aus'];alt.name='Fels';at=n.new('ShaderNodeAttribute');at.attribute_name='schnee';g=n.new('ShaderNodeNewGeometry');t=n.new('ShaderNodeTexNoise');t.inputs['Scale'].default_value=9;t.inputs['Detail'].default_value=5;l.new(g.outputs['Position'],t.inputs[0])
+    a=n.new('ShaderNodeMath');a.operation='MULTIPLY_ADD';l.new(t.outputs[0],a.inputs[0]);a.inputs[1].default_value=.34;l.new(at.outputs['Fac'],a.inputs[2]);r=n.new('ShaderNodeMapRange');r.inputs[1].default_value=.40;r.inputs[2].default_value=.56;l.new(a.outputs[0],r.inputs[0])
+    x=n.new('ShaderNodeMixRGB');x.name='Aus';x.inputs[2].default_value=farb('#f3f7fb');l.new(alt.outputs[0],x.inputs[1]);l.new(r.outputs[0],x.inputs[0]);l.new(x.outputs[0],[y for y in n if y.type=='BSDF_DIFFUSE'][0].inputs[0])
+if KLEID=='schnee': schneerand(KALK)
 SCHNEE=neu('schnee',{'':['#eef3f9','#f7f9fc']},.6,3)
 KIES=neu('kies',{'':['#7d796f','#a39e92','#bfb9ab']},3.,8,.7)
 # ---------- Netze ----------
@@ -119,7 +124,6 @@ def fels(name,x,y,z,b,t,h,seed,stufen=5,feinheit=6,kopf=False):
             block(bm,x+dx*b,y+dy*t,z+dz*h,bb*b,tt*t,hh*h,seed*10+i,7 if i in(0,2,3) else 6,1.5 if not H_ else 2.9,ra.normal(0,.25))
     else: block(bm,x,y,z,b,t,h,seed,feinheit,1.9 if not H_ else 3.4,ra.normal(0,.5))
     me=bpy.data.meshes.new(name);bm.to_mesh(me);bm.free();me.materials.append(KALK);me.polygons.foreach_set('use_smooth',[False]*len(me.polygons))
-    if WINTER: me.materials.append(SCHNEE)
     o=bpy.data.objects.new(name,me);sz.collection.objects.link(o)
     if WINTER:   # Schnee auf allem, was flach ist, als aufgesetzte Haube
         v=np.empty(len(me.vertices)*3);me.vertices.foreach_get('co',v);v=v.reshape(-1,3);nn=np.empty_like(v).ravel();me.vertices.foreach_get('normal',nn);nn=nn.reshape(-1,3);an=w(.30,.62,nn[:,2]+.16*(fbm(v[:,0]*2,v[:,1]*2+v[:,2],3)-.45))
@@ -130,7 +134,7 @@ def fels(name,x,y,z,b,t,h,seed,stufen=5,feinheit=6,kopf=False):
             for q in range(3): gl[:,q]=.3*gl[:,q]+.7*(np.bincount(ed[:,0],gl[ed[:,1],q],len(v))+np.bincount(ed[:,1],gl[ed[:,0],q],len(v)))/gr
         v+=(gl-v)*an[:,None]*.85
         v[:,2]+=an**.6*.24*min(1.,h);v[:,:2]+=nn[:,:2]*an[:,None]*.03;me.vertices.foreach_set('co',v.ravel());me.update()
-        ix=np.empty(len(me.polygons)*3,int);me.polygons.foreach_get('vertices',ix);k=an[ix.reshape(-1,3)].mean(1)>.12;me.polygons.foreach_set('material_index',k.astype(int));me.polygons.foreach_set('use_smooth',k)
+        at=me.attributes.new('schnee','FLOAT','POINT');at.data.foreach_set('value',an.astype(np.float32));me.polygons.foreach_set('use_smooth',[True]*len(me.polygons))   # weicher Rand im Stoff statt gezackter Dreiecke
     return o
 bo=lambda x,y:float(hoehe(x,y))
 STEINE=[];STEINOB=[];SKF=.45 if H_ else 1.
@@ -144,7 +148,7 @@ for x,y,g,n in GR:
         LISTE.append((X,Y,q*gz.uniform(.9,1.3),q*gz.uniform(.7,1.),q*gz.uniform(.55,.95),sd,5,False))
 for a,g in ([(.6,.16),(2.5,.13),(3.6,.2),(5.4,.12)] if H_ else [(.5,.42),(.75,.24),(2.7,.40),(3.5,.55),(3.8,.3),(5.0,.26),(5.9,.36)]): sd+=1;LISTE.append((SEE['x']+math.cos(a)*SEE['rx']*1.1,SEE['y']+math.sin(a)*SEE['ry']*1.1,g*1.3,g,g*.8,sd,5,False))
 for i,(x,y,b,t,h,s,st,kopf) in enumerate(LISTE):
-    o=fels(f'fels{i}',x,y,bo(x,y)+h*(.28 if not kopf else .20),b,t,h,s,st,6 if b>.8*SKF else 5 if b>.3*SKF else 4,kopf);o.pass_index=i+1;STEINE.append((x,y,b,t));STEINOB.append(o)
+    o=fels(f'fels{i}',x,y,bo(x,y)+h*(.28 if not kopf else .20),b,t,h,s,st,7 if b>1.15*SKF and not H_ else 6 if b>.8*SKF else 5 if b>.3*SKF else 4,kopf);o.pass_index=i+1;STEINE.append((x,y,b,t));STEINOB.append(o)
 def imfels(X,Y,plus=0.): 
     m=np.zeros(X.shape,bool)
     for x,y,b,t in STEINE: m|=((X-x)/(b*.98+plus))**2+((Y-y)/(t*.98+plus))**2<1
@@ -201,7 +205,7 @@ if not WINTER:
     for i in range(3): kiesel(f'ufer{i}',500,ufer,.04*g,.34*g,i);kiesel(f'schutt{i}',420,schutt,.05*g,.50*g,i+5);kiesel(f'wild{i}',420,wild,.03*g,.28*g,i+9)
 # ---------- Wasser: ausgespart, die Spiegelung zeichnet die App ----------
 if not WINTER:
-    a=np.linspace(0,6.283,97)[:-1];wv=[(SEE['x']+math.cos(t)*SEE['rx']*1.25,SEE['y']+math.sin(t)*SEE['ry']*1.25,SP) for t in a];wo=netz('wasser',wv,[tuple(range(96))],KALK,False);wo.is_holdout=True
+    a=np.linspace(0,6.283,97)[:-1];wv=[(SEE['x']+math.cos(t)*SEE['rx']*(1.25 if H_ else 1.17),SEE['y']+math.sin(t)*SEE['ry']*(1.25 if H_ else 1.13),SP) for t in a];wo=netz('wasser',wv,[tuple(range(96))],KALK,False);wo.is_holdout=True
 if 'plan' in TEILE and not WINTER:   # Maße für die App in Bildpunkten: Kante der Matte, Felsen (x, Fuß, halbe Breite, Höhe), Sitzplätze, See
     import json
     pro=lambda x,y,z:(W/2+F*x/y,HO-F*(z-C)/y);xs=np.linspace(0,W,66);kt=[]

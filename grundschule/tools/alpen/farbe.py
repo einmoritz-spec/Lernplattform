@@ -38,8 +38,10 @@ lat=w(.50,.58,f(46,46,4,21))*w(1500,1580,z)*(1-w(1930,2060,z+160*(n1-.5)))*(1-w(
 krumm=w(.45,.62,n2)
 def schneeMenge(j):
     rinne=w(.50,.30,ao)*.5+(.5-n2)*.9
-    steil=w(*((1.35,2.35) if j=='winter' else (.95,1.55)),st+(n2-.5)*1.3+(n3-.5)*.9+(streif-.5)*.9+(schicht-.5)*(.9 if j=='winter' else 0))
-    if j=='winter': return np.clip(1-steil*.80*w(.30,.62,n3*.5+n2*.3+streif*.2+.12)-(fels*w(.55,.75,streif)*.25),0,1)
+    steil=w(*((1.5,2.7) if j=='winter' else (.95,1.55)),st+(n2-.5)*1.3+(n3-.5)*.9+(streif-.5)*.9+(schicht-.5)*(1.5 if j=='winter' else 0))
+    if j=='winter':   # Schnee auf Bändern und in Rinnen, steile Platten sind abgeweht
+        lei=fb(T,((x+y)/52+z/40).astype(np.float32),(zq/6.5).astype(np.float32),4);lei2=fb(T,((x-y)/150).astype(np.float32),(zq/21).astype(np.float32),3);rin=w(.62,.30,ao)
+        q=(lei-.47)*.95+(lei2-.47)*.75-(streif-.47)*.45+(n1-.47)*.35+w(1.35,.95,st)*.6+rin*.16+np.clip((2.15-st)*.115,-.15,.34);return w(-.05,.11,q)*.97+.03+(1-w(-.05,.11,q))*.10*w(.4,.6,n3)
     if j=='fruehling': return w(-.12,.22,(z-1830)/500+rinne*.9-(steil*1.1)+(n1-.5)*.8)*(1-steil)
     if j=='herbst': return w(2080,2260,z+260*(n2-.5)+120*(n1-.5))*(1-w(.9,1.35,st+(n2-.5)))*.85
     return w(.06,.16,(.62-ao)*1.0+(z-2150)/900-(n2-.35)*.9)*(1-w(.8,1.15,st))*w(1750,1950,z)*(z<2200)
@@ -92,22 +94,24 @@ D=d.copy();baeume(B,Aa,Li,ao,D,FI,LA)
 # ferne Kette hinter den Scharten einsetzen
 g2=np.fromfile('w/g.bin',np.float32).reshape(H,W,8);l2=np.fromfile('w/l.bin',np.float32).reshape(NLI,H,W);m2=(D<0)&(g2[...,3]>0);z2=g2[...,2]/float(sys.argv[2]);s2=np.sqrt(np.maximum(0,1-g2[...,6]**2))/np.maximum(g2[...,6],.05);v2=fb(T,(g2[...,0]/60).astype(np.float32),(g2[...,1]/60).astype(np.float32),4)
 for i,j in enumerate(KL):
-    gr=.92*c(KL[j][0]);b2=mi(gr*np.ones((H,W,3),np.float32),c('#9c9a96'),np.maximum(w(.5,.8,s2+(v2-.48)),w(1500,1800,z2)*.8));grenz={'winter':1000,'fruehling':1900,'sommer':2750,'herbst':2300}[j];b2=mi(b2,c('#f4f7fb'),w(grenz-150,grenz+150,z2+500*(v2-.5))*(1-w(.9,1.6,s2)*(.75)));Aa[i][m2]=b2[m2]
+    gr=.92*c(KL[j][0]);b2=mi(gr*np.ones((H,W,3),np.float32),c('#9c9a96'),np.maximum(w(.5,.8,s2+(v2-.48)),w(1500,1800,z2)*.8));grenz={'winter':1000,'fruehling':1900,'sommer':2750,'herbst':2300}[j];b2=mi(b2,c('#f4f7fb'),w(grenz-150,grenz+150,z2+500*(v2-.5))*(1-w(.9,1.6,s2)*(.75 if j!='winter' else .62*w(.44,.56,fb(T,(g2[...,0]/130).astype(np.float32),(z2/26).astype(np.float32),4)+.02*np.clip(s2-2,-2,3)))));Aa[i][m2]=b2[m2]
 for i in range(NLI): Li[i][m2]=l2[i][m2]
 ao[m2]=g2[...,7][m2];D[m2]=21000
 def klein(a,W2,H2):
     a=np.asarray(a,np.float32);return cv2.resize(a,(W2,H2),interpolation=cv2.INTER_AREA)
 import cv2,os
 W2=2600;H2=round(H*W2/W);da=(D>0).astype(np.float32);A2=klein(da,W2,H2);oben=max(0,int(np.argmax(A2.max(1)>.02))-3);teil=A2[...,None].clip(.02)
+# Farbe und Licht über den Grat hinaus fortsetzen, sonst bekommt er beim Verkleinern einen dunklen Rand
+OB=np.argmax(A2>.7,0)+1;RY=np.maximum(np.arange(H2)[:,None],OB[None,:]).clip(0,H2-1);RX=np.arange(W2)[None,:];uebern=lambda a:a[RY,RX]
 ziel=sys.argv[1];os.makedirs(ziel,exist_ok=True)
 def webp(n,a,q,**k): im=Image.fromarray(np.uint8(np.clip(a+.5,0,255)));im.save(f'{ziel}/{n}.webp',quality=q,method=6,**k);return os.path.getsize(f'{ziel}/{n}.webp')//1024
 def raus(tag,x0,x1,W3,q):
     f=W3/(x1-x0);H3=round((H2-oben)*f);g=[]
     def z(a):
         a=a[oben:,x0:x1];return a if f==1 else cv2.resize(a,(W3,H3),interpolation=cv2.INTER_AREA)
-    for i,j in enumerate(KL): r=klein(Aa[i].astype(np.float32)*da[...,None],W2,H2)/teil;g.append((j,webp(f'berge-{j}{tag}',np.dstack([z(r),z(A2)*255]),q,alpha_quality=90)))
-    for i in range(NLI): g.append((i,webp(f'licht-{i}{tag}',z(klein(np.sqrt(np.clip(Li[i],0,1))*da,W2,H2)/teil[...,0])*255,q)))
-    g.append(('ao',webp('ao'+tag,z(klein(ao*da,W2,H2)/teil[...,0])*255,q)));t=1-np.exp(-np.maximum(0,D-900)/24000);t=np.where(D<0,.2,t)
+    for i,j in enumerate(KL): r=uebern(klein(Aa[i].astype(np.float32)*da[...,None],W2,H2)/teil);g.append((j,webp(f'berge-{j}{tag}',np.dstack([z(r),z(A2)*255]),q,alpha_quality=90)))
+    for i in range(NLI): g.append((i,webp(f'licht-{i}{tag}',z(uebern(klein(np.sqrt(np.clip(Li[i],0,1))*da,W2,H2)/teil[...,0]))*255,q)))
+    g.append(('ao',webp('ao'+tag,z(uebern(klein(ao*da,W2,H2)/teil[...,0]))*255,q)));t=1-np.exp(-np.maximum(0,D-900)/24000);t=np.where(D<0,.2,t)
     a=z(klein(t,W2,H2))*255*2.5;g.append(('dunst',webp('dunst'+tag,cv2.resize(a,(a.shape[1]//4,a.shape[0]//4),interpolation=cv2.INTER_AREA),80)));print(tag,W3,H3,g)
 print('oben',oben,'von',H2)
 raus('',0,2600,2600,80);raus('-k',440,2120,1000,78)
