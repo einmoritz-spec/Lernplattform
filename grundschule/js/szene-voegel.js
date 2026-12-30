@@ -38,9 +38,23 @@ function blatt(n) {
 let roh = false;
 function getoent(b) {
   if (roh) return b.img;
-  const l = (st.tl || st.h.licht).map(v => Math.round((st.dunkel ? v * .6 + .4 : v * .8 + .2) * 25) / 25), k = l.join(); if (b.ton && b.k === k) return b.ton; if (l.every(v => v > .97)) { b.k = k; return b.ton = b.img; }
-  const c = b.lw ||= document.createElement("canvas"); c.width = b.img.naturalWidth; c.height = b.img.naturalHeight; const x = c.getContext("2d"); x.drawImage(b.img, 0, 0); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${l.map(v => Math.round(v * 255))})`; x.fillRect(0, 0, c.width, c.height); x.globalCompositeOperation = "destination-in"; x.drawImage(b.img, 0, 0); b.k = k; return b.ton = c;
+  const l = lichtfarbe(), k = l.join(); if (b.ton && b.k === k) return b.ton; if (l.every(v => v > .97)) { b.k = k; return b.ton = b.img; }
+  const c = b.lw ||= document.createElement("canvas"); c.width = b.img.naturalWidth; c.height = b.img.naturalHeight; const x = c.getContext("2d"); x.drawImage(b.img, 0, 0); faerbe(x, l, () => x.drawImage(b.img, 0, 0)); b.k = k; return b.ton = c;
 }
+const lichtfarbe = () => (st.tl || st.h.licht).map(v => Math.round(klemm(st.fluss ? v * .94 + .05 : st.dunkel ? v * .6 + .4 : v * .8 + .2) * 25) / 25);
+/* Ins Licht tauchen. Halb durchsichtige Randpunkte nähmen beim Malnehmen die Farbe des Lichts an, abends bekäme der Vogel einen hellen Umriss. Deshalb erst mehrmals übereinander, bis der Rand deckt, zum Schluss mit dem Bild selbst ausschneiden */
+function faerbe(x, l, bild) { const { width: b, height: h } = x.canvas; x.globalCompositeOperation = "source-over"; for (let i = 0; i < 5; i++) bild(); x.globalCompositeOperation = "multiply"; x.fillStyle = `rgb(${l.map(v => Math.round(v * 255))})`; x.fillRect(0, 0, b, h); x.globalCompositeOperation = "destination-in"; bild(); x.globalCompositeOperation = "source-over"; }
+/* Am Fluss sind die Bilderblätter groß und viel feiner als der Bildschirm. Direkt daraus verkleinert, werden die Kanten zackig. Deshalb jede Haltung einmal schrittweise auf die nötige Größe bringen, gleich im Licht der Szene.
+   px: Bildschirmpunkte je Punkt im Blatt. Ergebnis: Leinwand mit einem Punkt Rand, r ist ihre Verkleinerung */
+const klein = new WeakMap();
+function flusszelle(img, f, px) {
+  const l = lichtfarbe(), k = l.join(); let Z = klein.get(img); if (!Z || Z.k !== k) { klein.set(img, Z = new Map()); Z.k = k; } const r = Math.min(1, 2 ** (Math.ceil(Math.log2(Math.max(.02, px)) * 3 - .05) / 3)), key = f[0] + "," + f[1] + "," + f[2] + "," + r; let c = Z.get(key); if (c) { Z.delete(key); Z.set(key, c); return c; }
+  const neu = (b, h) => { const c = document.createElement("canvas"); c.width = b; c.height = h; const x = c.getContext("2d"); x.imageSmoothingQuality = "high"; return [c, x]; };
+  let q = img, a = [f[0], f[1], f[2], f[3]], w = f[2], h = f[3]; while (w * .5 > f[2] * r * 1.02) { const [d, y] = neu(Math.ceil(w / 2) + 2, Math.ceil(h / 2) + 2); y.drawImage(q, ...a, 1, 1, w / 2, h / 2); w /= 2; h /= 2; q = d; a = [1, 1, w, h]; }
+  const W = Math.ceil(f[2] * r) + 2, H = Math.ceil(f[3] * r) + 2, [v, y] = neu(W, H); y.drawImage(q, ...a, 1, 1, f[2] * r, f[3] * r); let x; [c, x] = neu(W, H); x.drawImage(v, 0, 0); faerbe(x, l, () => x.drawImage(v, 0, 0)); c.r = r; Z.set(key, c); if (Z.size > 60) Z.delete(Z.keys().next().value); return c;
+}
+/* Teil eines Bilds zeichnen: Zeilen sy bis sy + sh der Haltung f. Am Fluss aus der verkleinerten Haltung */
+function streifenbild(c, img, f, sy, sh, dx, dy, dw, dh, px) { if (!st.fluss) return c.drawImage(img, f[0], f[1] + sy, f[2], sh, dx, dy, dw, dh); const z = flusszelle(img, f, px), a = Math.max(0, sy), n = Math.min(f[3], sy + sh) - a; if (n <= 0) return; c.drawImage(z, 1, 1 + a * z.r, f[2] * z.r, n * z.r, dx, dy + (a - sy) / sh * dh, dw, n / sh * dh); }
 /* Länge in Bildpunkten bei Maß 1. Bis zur Stockente (55 cm = 70) fast im echten Verhältnis: Zaunkönig 18, Eisvogel 29, Amsel 38. Darüber etwas gestaucht: Reiher 103, Schwan 130.
    Spechte stehen oft am selben Baum im Vergleich, deshalb unter sich fast ungestaucht: Kleinspecht 22, Buntspecht 36, Grünspecht 46, Schwarzspecht 73 */
 /* Bei Schreitvögeln sagt die Länge wenig über die Höhe im Stehen. Diese Werte gleichen das aus, damit sie nebeneinander stimmen: Kranich 118 cm hoch, Weißstorch 104, Schwarzstorch 97, Reiher 94 bis 97, Löffler 82.
@@ -591,11 +605,13 @@ function malePfaehle(c) {
 
 /* ---------- Zeichnen ---------- */
 let aktive = [], sicht = [], zuletzt = 0, basis = 0, stand = 0, reaktion = null;
-function bildchen(c, img, f, k, al) { c.globalAlpha = al; if (roh) { const z = SzSchilf.zelle(img, f); if (z) c.drawImage(z, 0, 0, f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); return; } c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
+function bildchen(c, img, f, k, al) { c.globalAlpha = al; if (roh) { const z = SzSchilf.zelle(img, f); if (z) c.drawImage(z, 0, 0, f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); return; }
+  if (st.fluss) { const t = c.getTransform(), z = flusszelle(img, f, k * Math.hypot(t.a, t.b)), q = k / z.r; c.drawImage(z, -f[4] * k - q, -f[5] * k - q, z.width * q, z.height * q); return; }
+  c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
 /* Das passende Wendebild. z.gier: 0 nach rechts (oder gespiegelt nach links), 90 vom Betrachter weg, -90 auf ihn zu. Gewöhnliche Flugbilder schauen bei -14 schon etwas her */
 function wendebild(m, z, fr) {
   const g = z.gier < 0 ? misch(-14, -90, z.gier / -90) : misch(-14, 90, z.gier / 90), p = /^f(\d)/.exec(fr)?.[1]; z.blick = -14; if (p === undefined) return null; const b = Math.abs(g + 14) > 8 && wendeblatt(m.b.n); if (!b?.da) return null;
-  let j = -1, best = Math.abs(g + 14); b.r.forEach((x, i) => { if (Math.abs(x - g) < best) { best = Math.abs(x - g); j = i; } }); const f = b.b[j + "." + p]; if (!f) return null; z.blick = b.r[j]; return { img: getoent(b), f, q: b.f };
+  let j = -1, best = Math.abs(g + 14); b.r.forEach((x, i) => { if (Math.abs(x - g) < best) { best = Math.abs(x - g); j = i; } }); const f = b.b[j + "." + p]; if (!f) return null; z.blick = b.r[j]; return { img: st.fluss ? b.img : getoent(b), f, q: b.f };
 }
 /* Von Nahem hat er den Fisch schon gefressen (vogel3d-fang.js): Dann ist er auch hier für diesen Fang weg */
 function ohneFisch(m, z) {
@@ -605,16 +621,16 @@ function ohneFisch(m, z) {
 function maleVogel(c, m, z) {
   if (z.loch) { const l = z.loch; SzHoehle.imLoch(c, l, () => maleVogel(c, m, { ...z, loch: null }), st); const s = sicht.at(-1); if (s?.m === m) Object.assign(s, { z, x0: l.x - l.w * 1.1, x1: l.x + l.w * .6, y0: l.y - l.h * .8, y1: l.y + l.h * .6 }); return; }
   if (m.satt) z = ohneFisch(m, z);
-  const b = m.b; if (!b.da) return; const ein = klemm((performance.now() - b.da) / 700) * (z.al ?? 1), img = getoent(b), re = reaktion && reaktion.m === m && performance.now() < reaktion.bis && !z.luft; let fr = z.fr, vor = z.vor, mi = z.mi; if (re && /^[ws][0-36](~|$)/.test(fr)) { const x = z.nass ? "w1" : m.nur === "k" ? "s2" : "s1", n = performance.now(); if (b.F[x]) ({ fr, vor, mi } = schau(gang(b, fr, x), sanft(klemm(Math.min(n - reaktion.ab, reaktion.bis - n) / 220)))); }
+  const b = m.b; if (!b.da) return; const ein = klemm((performance.now() - b.da) / 700) * (z.al ?? 1), img = st.fluss ? b.img : getoent(b), re = reaktion && reaktion.m === m && performance.now() < reaktion.bis && !z.luft; let fr = z.fr, vor = z.vor, mi = z.mi; if (re && /^[ws][0-36](~|$)/.test(fr)) { const x = z.nass ? "w1" : m.nur === "k" ? "s2" : "s1", n = performance.now(); if (b.F[x]) ({ fr, vor, mi } = schau(gang(b, fr, x), sanft(klemm(Math.min(n - reaktion.ab, reaktion.bis - n) / 220)))); }
   let f = b.F[fr] || b.F[z.luft ? "f8" : z.nass ? "w0" : "s0"] || Object.values(b.F)[0], wimg = null, k; const km = mass(m, z.s); k = km / (f[6] || 1); const fv = vor && mi < 1 ? b.F[vor] : null, hopp = re ? Math.sin(klemm((performance.now() - reaktion.ab) / 260) * Math.PI) * 4 * z.s : 0, X = z.x, Y = z.y - (z.nass ? 0 : hopp), dir = z.re ? 1 : -1;
-  c.save(); c.translate(X, Y);
+  const dichte = Math.hypot(c.getTransform().a, c.getTransform().b); c.save(); c.translate(X, Y);
   if (z.nass && !z.ganz) {   // Spiegelbild in Streifen, dann der Vogel bis zur Wasserlinie
-    const sink = z.sink || 0, H = Math.max(0, f[5] * k - sink), n = Math.max(3, Math.min(9, Math.round(H / 4))), t = T / 1000; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n, w = Math.sin(t * 2.1 + i * 1.25 + m.ph * 9) * (.35 + i * .3) * z.s; c.globalAlpha = ein * .34 * (1 - i / n * .75); c.save(); c.translate(w, (i + .5) * h * .78); c.scale(1, -1); c.drawImage(img, f[0], Math.max(f[1], f[1] + f[5] - (sink + (i + 1) * h) / k), f[2], h / k, -f[4] * k, -h * .4, f[2] * k, h * .8); c.restore(); } c.restore();
+    const sink = z.sink || 0, H = Math.max(0, f[5] * k - sink), n = Math.max(3, Math.min(9, Math.round(H / 4))), t = T / 1000; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n, w = Math.sin(t * 2.1 + i * 1.25 + m.ph * 9) * (.35 + i * .3) * z.s; c.globalAlpha = ein * .34 * (1 - i / n * .75); c.save(); c.translate(w, (i + .5) * h * .78); c.scale(1, -1); streifenbild(c, img, f, Math.max(0, f[5] - (sink + (i + 1) * h) / k), h / k, -f[4] * k, -h * .4, f[2] * k, h * .8, k * dichte); c.restore(); } c.restore();
     c.save(); if (z.rot) c.rotate(z.rot * dir); c.beginPath(); c.moveTo(-200, .5); c.quadraticCurveTo(0, 1.6 * z.s, 200, .5); c.lineTo(200, -300); c.lineTo(-200, -300); c.clip(); c.scale(dir, 1); c.translate(0, sink); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); c.restore();
     const lw = f[2] * k * .5, mx = (f[2] / 2 - f[4]) * k * dir; if (H > 3) { c.globalAlpha = ein * (.5 - .3 * st.dunkelheit); c.strokeStyle = "#fff"; c.lineWidth = .8; c.beginPath(); c.ellipse(mx * .7, 1.2 * z.s, lw * (.72 + .03 * Math.sin(t * 2 + m.ph * 8)), 1.9 * z.s, 0, .15, Math.PI - .15); c.stroke(); }
     if (z.zug > .05) { c.lineWidth = .9; const g = c.createLinearGradient(0, 0, -dir * 74 * z.s, 0); g.addColorStop(0, `rgba(255,255,255,${.5 * z.zug * (1 - .6 * st.dunkelheit)})`); g.addColorStop(1, "rgba(255,255,255,0)"); c.strokeStyle = g; c.globalAlpha = ein; for (const q of [-1, 1]) { c.beginPath(); c.moveTo(dir * lw * .55, .6); c.quadraticCurveTo(-dir * 22 * z.s, q * 3.4 * z.s + 1, -dir * 76 * z.s, q * 8.5 * z.s + 1.5); c.stroke(); } }
   } else if (z.wat) {   // im flachen Wasser: Beine tauchen ein
-    const H = f[5] * k - z.wat, t = T / 1000, n = 10; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n; c.globalAlpha = ein * .26 * (1 - i / n * .7); c.save(); c.translate(Math.sin(t * 2 + i) * (.3 + i * .14), (i + .5) * h * .62); c.scale(1, -1); c.drawImage(img, f[0], f[1] + f[3] - (f[3] - f[5]) - (z.wat + (i + 1) * h) / k, f[2], h / k, -f[4] * k, -h * .32, f[2] * k, h * .64); c.restore(); } c.restore();
+    const H = f[5] * k - z.wat, t = T / 1000, n = 10; c.save(); c.scale(dir, 1); for (let i = 0; i < n; i++) { const h = H / n; c.globalAlpha = ein * .26 * (1 - i / n * .7); c.save(); c.translate(Math.sin(t * 2 + i) * (.3 + i * .14), (i + .5) * h * .62); c.scale(1, -1); streifenbild(c, img, f, f[5] - (z.wat + (i + 1) * h) / k, h / k, -f[4] * k, -h * .32, f[2] * k, h * .64, k * dichte); c.restore(); } c.restore();
     c.save(); c.beginPath(); c.rect(-300, -400, 600, 400); c.clip(); c.translate(0, z.wat); c.scale(dir, 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); c.restore(); c.globalAlpha = ein * .5; c.strokeStyle = "#fff"; c.lineWidth = .7; c.beginPath(); c.ellipse(0, .4, 9 * z.s + Math.sin(t * 1.6) * .8, 2 * z.s, 0, 0, 7); c.stroke();
   } else {
     if (z.unter !== undefined && z.nass) { c.beginPath(); c.rect(-200, -300, 400, 300 + z.linie - Y); c.clip(); c.translate(0, z.unter); }
@@ -699,7 +715,7 @@ let letzter = null;
 function treffer(x, y, r = 8) {
   if (!st || performance.now() - zuletzt > 1500 && Szene.bewegt()) return null; const w = st.held ? scrollY : 0; let best = null;
   for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(3, (s.x1 - s.x0) * .08), dx = Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), dy = Math.max(s.y0 - (y + w), 0, y + w - s.y1 - (s.vorn ? 9 : 0)), d = Math.hypot(dx, dy); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: s.vorn, m: s.m, z: s.z, k: s.k, bf: s.bf, wimg: s.wimg }; }
-  if (best?.z) best.bild = best.wimg || best.m.b.ton || best.m.b.img; letzter = best; return best;
+  if (best?.z) best.bild = st.fluss && !best.wimg ? getoent(best.m.b) : best.wimg || best.m.b.ton || best.m.b.img; letzter = best; return best;
 }
 function getippt(id) { if (!letzter || letzter.id !== id) return; reaktion = { m: letzter.m, ab: performance.now(), bis: performance.now() + 1700 }; }
 function portraet(ziel, id, f) {   // f: m oder w, dahinter ein Kleid, etwa "m-schlicht" oder "-winter"
