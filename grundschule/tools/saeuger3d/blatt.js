@@ -42,6 +42,7 @@ const BLAETTER = {
   seehund: robbe("seehund", 150, 1.999, [...ROBBE, ["banane", "banane", 2.4, 5]]), kegelrobbe: robbe("kegelrobbe", 210, 1.759), "kegelrobbe-w": robbe("kegelrobbe-w", 180, 1.866), "kegelrobbe-jung": robbe("kegelrobbe-jung", 93, 2.398),
   schweinswal: { modell: "schweinswal", cm: 150, q: 1.999, p, wal: 1 },
   biber: { modell: "biber", cm: 90, q: 2.428, p, schraeg: 12, gang: geht, wege: [gucken(5), ["schnuppern", { kn: .10, hals0: .25 }, 0, 3], ["sitzen", "knabbern", 1.5, 8]], nass: 1, linie: 26 },
+  /* trägt einen Weidenzweig im Maul (Ort des Mauls im Modell, steht auch in js/nah-saeuger3d.js) */ "biber-ast": { modell: "biber", cm: 90, q: 2.428, p, schraeg: 12, gang: geht, wege: [gucken(5), ["schnuppern", { kn: .10, hals0: .25 }, 0, 3], ["sitzen", "maennchen", 1.7, 8]], nass: 1, linie: 26, zweig: [20.4, 9.0, 0] },
   otter: { modell: "fischotter", cm: 70, q: 2.671, p, schraeg: 12, gang: geht, wege: [gucken(5), wach(.45), ["aufrecht", "maennchen", 1.9, 8]], nass: 1, linie: 21 },
   waschbaer: { modell: "waschbaer", cm: 56, q: 2.907, p, schraeg: 12, gang: geht, wege: [guck, ["tasten", "tasten", 1.6, 6], ["aufrecht", "aufrichten", 1.9, 8]] },
   /* Fluss */
@@ -55,7 +56,7 @@ const BLAETTER = {
   "schermaus-tauch": { modell: "schermaus", cm: 19, q: 7.6, zug: 12, tauch: 16 }, "wasserspitzmaus-tauch": { modell: "wasserspitzmaus", cm: 9, q: 8.4, zug: 12, tauch: 16 }
 };
 async function male([id, D, bin]) {
-  const { M, v } = Saeuger3D, art0 = Uint8Array.from(atob(bin), x => x.charCodeAt()).buffer, k = document.createElement("canvas"); k.width = k.height = 64; const gl = k.getContext("webgl2", { antialias: true, alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: true }), B = Saeuger3D.bild(gl, art0, {}), G = B.geruest, art = B.art, mst = (art.massstab || 1) * (art.laenge_cm ? D.cm / art.laenge_cm : 1), q = D.q * mst, warn = [];
+  const { M, v } = Saeuger3D, art0 = Uint8Array.from(atob(bin), x => x.charCodeAt()).buffer, k = document.createElement("canvas"); k.width = k.height = 64; const gl = k.getContext("webgl2", { antialias: true, alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: true }), B = Saeuger3D.bild(gl, art0, D.zweig ? { zweig: D.zweig } : {}), G = B.geruest, art = B.art, mst = (art.massstab || 1) * (art.laenge_cm ? D.cm / art.laenge_cm : 1), q = D.q * mst, warn = [];
   B.sonne = v.e([.30, .86, .52]); const neig = 5 * Math.PI / 180, MITTE = -2, SCHRAEG = (D.schraeg || 0) * Math.PI / 180;
   /* Aufnahme: (x, y) der Punkt, der zum Anker wird, r halbe Breite in Einheiten des Modells */
   const nimm = (h, { x, y = 0, z = 0, gier = SCHRAEG, r = 62, dichte = q, hoch = .32, neig: ne = neig }) => {
