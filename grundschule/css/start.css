@@ -621,6 +621,12 @@ body.st-bearb .st-seite{padding-right:340px}
 }
 @media (min-width:561px) and (max-width:789px){.st-apps{max-width:470px;margin-left:auto;margin-right:auto}}
 
+/* Namen unter den Fächern ausgeblendet (Einstellungen: „Namen der Fächer“). Vorlesen geht weiter, mit Maus oder Tastatur erscheint der Name beim Drauffahren */
+.st-namenlos .st-app b{position:absolute;left:50%;top:calc(100% + 4px);transform:translateX(-50%);white-space:nowrap;opacity:0!important;pointer-events:none;transition:opacity .15s}
+.st-namenlos .st-app:focus-visible b{opacity:1!important}
+@media (hover:hover){.st-namenlos .st-app:hover b{opacity:1!important}}
+.st-namenlos .st-apps .st-trenn{margin-bottom:8px}
+
 /* Antippen: keine blaue Fläche des Browsers (sie umfasst auch den Schnee und ragt in die Landschaft), stattdessen gibt das Angetippte sanft nach */
 .st-seite :is(a,button),.st-schub :is(a,button,label){-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .st-app img,.st-dock img{-webkit-user-drag:none}

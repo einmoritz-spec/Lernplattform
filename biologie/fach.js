@@ -1,6 +1,7 @@
 // Biologie Gymnasium, Themen nach dem Fachlehrplan Sachsen-Anhalt (Stand 01.08.2022). Format: gemeinsam/nawi/ANLEITUNG.md
 const t = (id, stufe, bereich, titel, inhalte, stichworte = '', mehr = {}) => ({ id, stufe, bereich, titel, inhalte, stichworte, ...mehr, laden: () => import(`./themen/${id}.js`) });
 const m = (...namen) => Object.fromEntries(namen.map((n) => [n, () => import(`./module/${n}.js`)]));
+const labor = (id, titel, text, themen) => ({ id, titel, text, themen, bild: `bilder/labor/${id}.webp`, laden: () => import(`./labor/${id}.js`) });
 export default {
   id: 'biologie', name: 'Biologie', farbe: '#15803d', klasse: 7,
   stufen: [{ id: '5-6', titel: '5/6', klassen: [5, 6] }, { id: '7-8', titel: '7/8', klassen: [7, 8] }, { id: '9', titel: '9', klassen: [9] }, { id: '10', titel: '10', klassen: [10] }, { id: '11-12', titel: '11/12', klassen: [11, 12] }],
@@ -118,6 +119,14 @@ export default {
     t('mensch-kultur', '11-12', 'evolution-os', 'Evolution des Menschen und Kultur', 'Hominisation, Out of Africa, kulturelle Evolution, Primaten', 'hominisation out-of-africa-hypothese kulturelle evolution laktasepersistenz hinterhauptsloch tradition bipedie', { bild: 'bilder/karten/mensch-kultur.svg', ea: true }),
     t('erkenntnisse', '11-12', 'abitur', 'Wie Biologie Wissen gewinnt', 'Hypothese, Falsifikation, Kontrolle, Variablen, Modell, Theorie', 'Experiment, Abitur, Wissenschaft, Blindversuch, Korrelation, Kausalität', { bild: 'bilder/karten/erkenntnisse.svg' }),
     t('operatoren', '11-12', 'abitur', 'Abituraufgaben richtig lesen', 'Operatoren, Aufbau von Aufgaben, Basiskonzepte', 'Abitur, Klausur, Prüfung, beurteilen, bewerten, erläutern', { bild: 'bilder/karten/operatoren.svg' }),
+  ],
+  werkzeugeTitel: 'Labor', werkzeugeText: 'Mikroskopieren, züchten, ausprobieren',
+  werkzeuge: [
+    labor('mikroskop', 'Mikroskop', 'Echte Präparate suchen, scharf stellen und vermessen', { mikroskop: 'Zwiebelhaut', zelle: 'Wasserpest', zellteilung: 'Zellteilung', einzeller: 'Pantoffeltierchen', 'herz-kreislauf': 'Blut', wassertransport: 'Blattquerschnitt', 'mitose-meiose': 'Zellteilung', fotosynthese: 'Wasserpest' }),
+    labor('oekosystem', 'Ökosystem-Sandkasten', 'Gras, Hasen und Füchse aussetzen und der Evolution zusehen', { darwin: 'Schneefeld', beziehungen: 'Räuber und Beute', populationswachstum: 'Ohne Füchse', evolutionsfaktoren: 'Flaschenhals' }),
+    labor('fliegen', 'Fliegenlabor', 'Taufliegen kreuzen und Erbgänge herausfinden', { mendel: 'Ein Merkmal', 'vererbung-mensch': 'Augenfarbe und Geschlecht', stammbaumanalyse: 'Rätsel', zellzyklus: 'Gekoppelte Gene' }),
+    labor('genlabor', 'Genlabor', 'DNA umschreiben und sehen, was aus dem Protein wird', { dna: 'Kleines Protein', proteinbiosynthese: 'Kleines Protein', mutation: 'Sichelzellanämie', genexpression: 'Kleines Protein', 'mutation-krebs': 'Rasterschub', 'gentechnik-methoden': 'Genschere', gentechnik: 'Genschere' }),
+    labor('selbstversuch', 'Selbstversuche', 'Reaktionszeit, blinder Fleck, Puls und mehr an dir messen', { 'reiz-reaktion': 'Reaktionszeit', gehirn: 'Farben und Wörter', auge: 'Blinder Fleck', fotorezeptoren: 'Nachbild', 'herz-kreislauf': 'Puls' }),
   ],
   module: m('schluessel-baum', 'bakterienwachstum', 'gaerung', 'herzschlag', 'immunantwort', 'zyklus', 'osmose', 'fotosynthese', 'blutzucker', 'toleranz', 'raeuber-beute', 'nahrungspyramide', 'phasen', 'codesonne', 'kreuzung', 'selektion', 'transport', 'enzym', 'aktionspotenzial', 'erregungsleitung', 'verrechnung', 'translation', 'pcr', 'gel', 'wachstum', 'gendrift', 'artbildung', 'falke-taube', 'verwandt'),
 };

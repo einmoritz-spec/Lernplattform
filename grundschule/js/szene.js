@@ -4,7 +4,7 @@
 window.Szene = (() => {
 "use strict";
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, tiere: true, spiel: true, ort: "", stil: "leben", aus: [], menge: 3 };          // Einstellungen
+const E = { zeit: true, jahr: true, feste: true, blumen: true, voegel: true, tiere: true, spiel: true, ort: "", stil: "leben", aus: [], menge: 3, namen: true };          // Einstellungen
 /* Regler „Wie viele Tiere?“ 1 bis 5, 3 = gewöhnlich. zahl: Faktor für die Höchstzahl zugleich, oft: Faktor für die Wahrscheinlichkeit je Zeitfenster, dauer: Länge eines Fensters in s (bis 3 mindestens 15 Minuten derselbe Besuch, darüber wechselt es schneller), neues: Faktor für Begegnungen */
 const viel = () => { const i = Math.min(5, Math.max(1, E.menge || 3)) - 1; return { menge: i + 1, zahl: [.4, .7, 1, 1.5, 2.1][i], oft: [.45, .75, 1, 1.25, 1.5][i], dauer: [1200, 1200, 1200, 900, 600][i], neues: [.3, .6, 1, 1.4, 2][i] }; };
 let uhr = null;                                                                     // gestellte Zeit (Tests), sonst die echte
