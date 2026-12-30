@@ -46,9 +46,9 @@ function bauen(g, grob, bin, a, { L, nass, haltung }) {
   if (grob) B.dichte = .75;
   /* Platz auch für das aufgerichtete Tier */
   const auf_ = nass || a.bauart === "huf" || a.bauart === "hund" ? 0 : a.bauart === "robbe" ? y1 * 1.4 : v.l(v.p(G.kopf, G.becken, -1)) * 1.3 + 9, hoch = Math.max(y1, auf_), M0 = nass ? [(x0 + x1) / 2, 0, 0] : [(x0 + x1) / 2, hoch * .47, 0], radius = Math.max((x1 - x0) / 2 * 1.16, hoch * .60) + 1, weite = 2 * radius * cm;
-  const gewichte = { ...W.gewichte }; for (const w of WEGE) if (!nass) gewichte[w] = 0; if (wal) gewichte.springen = 0;
-  const leben = Saeuger3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, gewichte } }, geruest: B.geruest, ...(nass ? { nass: true, pegel: 0, raum: { x: [-300, 300], z: [-60, 60] } } : { raum: { x: [-7, 7], z: [-4, 4] } }) });
-  const kann = taten(leben.taten), los = (ANFANG[haltung] || []).find(n => kann.includes(n)); if (los) leben.tu(los); let H = leben.weiter(.1), zeit = null, mitte = null; if (los) for (let i = 0; i < 12; i++) H = leben.weiter(.1);
+  const gewichte = { ...W.gewichte }; for (const w of WEGE) if (!nass) gewichte[w] = 0; if (wal) gewichte.springen = 0; /* Robben halten den Kopf über Wasser */ if (nass && a.bauart === "robbe") Object.assign(gewichte, { schwimmen: 0, spaehen: 3, treiben: 2 });
+  /* Der Wal bleibt nahe der Oberfläche, sonst wäre lange nur Wasser zu sehen */ const flach = wal ? { tief: 3, treibtief: 1.6, pause: [.6, 1.4] } : {}, leben = Saeuger3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, ...flach, gewichte } }, geruest: B.geruest, ...(nass ? { nass: true, pegel: 0, raum: { x: [-300, 300], z: [-60, 60] } } : { raum: { x: [-7, 7], z: [-4, 4] } }) });
+  const kann = taten(leben.taten), los = (nass && a.bauart === "robbe" ? [haltung === "schwimmen" ? "treiben" : "spaehen"] : ANFANG[haltung] || []).find(n => kann.includes(n)); if (los) leben.tu(los); let H = leben.weiter(.1), zeit = null, mitte = null; if (los) for (let i = 0; i < 12; i++) H = leben.weiter(.1);
   return {
     v3d: true, cm: weite, puffer: [], B, leben,
     m: { v3d: true, laenge: L, fuss: [0, 0, 0], mitte: [0, 0, 0] },
