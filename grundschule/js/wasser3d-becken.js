@@ -11,6 +11,8 @@
      himmel, sonne   Licht der Tageszeit, linear, wie himmelL und sonneL in szene-fluss.js
      kipp            Blick von oben in Radiant (.16),  linie: Wasserlinie in Gerätepunkten von oben, darüber wird nichts gezeichnet
      wasser, dunst   Farbe (linear, schon beleuchtet) und Anteil 0 bis 1, mit dem sie die Tiere überzieht
+     deck            Deckkraft 0 bis 1,  aus: [von, bis] läuft nach unten hin aus, in Gerätepunkten von oben
+     lage, ort, D    Bild mit unter Wasser (g) und Entfernung (b, 130 hoch b), sein Ort [x, y, 1 / Breite, 1 / Höhe] in Gerätepunkten, Entfernung des Tiers: Näheres und Land decken es ab
      wellen, zeit, netz   Kachel mit dem Lichtnetz im Blaukanal, Sekunden, Stärke (0 aus) */
 Wasser3D.becken = gl => {
 "use strict";
@@ -18,8 +20,8 @@ const W = Wasser3D, { min, max, ceil, floor, sin, cos, hypot, PI } = Math, E = W
 /* Fertiges Bild auf die Leinwand legen (uArt 0) oder weicher Schatten am Grund (uArt 1) */
 const VQ = `#version 300 es
 uniform vec4 uOrt;uniform vec2 uGr;out vec2 vU,vP;void main(){vec2 e=vec2(gl_VertexID&1,gl_VertexID>>1);vU=e;vP=uOrt.xy+e*uOrt.zw;gl_Position=vec4(vP/uGr*2.-1.,0.,1.);}`, FQ = `#version 300 es
-precision highp float;in vec2 vU,vP;out vec4 o;uniform sampler2D uBild,uWellen;uniform vec2 uTeil,uGr,uNull;uniform int uArt;uniform vec4 uWasser;uniform vec3 uNetz;uniform float uLinie,uMass,uStark;
-void main(){float unter=smoothstep(-1.,2.,uGr.y-vP.y-uLinie);if(uArt==1){vec2 d=vU*2.-1.;float r=dot(d,d);float a=uStark*pow(max(0.,1.-r),1.5)*unter;o=vec4(0.,0.,0.,a);return;}
+precision highp float;in vec2 vU,vP;out vec4 o;uniform sampler2D uBild,uWellen;uniform vec2 uTeil,uGr,uNull;uniform int uArt;uniform vec4 uWasser;uniform vec3 uNetz;uniform float uLinie,uMass,uStark,uDeck,uD;uniform sampler2D uLage;uniform vec4 uOrtL;uniform vec2 uAus;
+void main(){float yo=uGr.y-vP.y,unter=smoothstep(-1.,2.,yo-uLinie)*uDeck;if(uAus.y>0.)unter*=1.-smoothstep(uAus.x,uAus.y,yo);if(uD>0.){vec3 l=texture(uLage,clamp((vec2(vP.x,yo)-uOrtL.xy)*uOrtL.zw,vec2(.002),vec2(.998))).rgb;unter*=smoothstep(.35,.9,l.g)*smoothstep(-.06,.06,pow(130.,l.b)-uD);}if(uArt==1){vec2 d=vU*2.-1.;float r=dot(d,d);float a=uStark*pow(max(0.,1.-r),1.5)*unter;o=vec4(0.,0.,0.,a);return;}
 vec2 w=vec2(sin(vP.y/uMass*42.+uNetz.y*1.1),cos(vP.x/uMass*34.+uNetz.y*.9))*uMass*.0011;vec2 e=1./vec2(textureSize(uBild,0));vec4 c=texture(uBild,clamp(vU*uTeil+w*e,e,uTeil-e));
 if(uNetz.x>0.){vec2 p=(vP-uNull)/uMass*vec2(1.,.5);float t=uNetz.y,n=min(texture(uWellen,p*.9+vec2(-t*.045,t*.018)).b,texture(uWellen,p*.77+vec2(-t*.02,-t*.027)+.41).b)*2.1;c.rgb*=1.+uNetz.x*(n-.30);c.rgb=min(c.rgb,vec3(c.a));}
 vec3 k=mix(uWasser.rgb*12.92,1.055*pow(max(uWasser.rgb,1e-5),vec3(1./2.4))-.055,step(.0031308,uWasser.rgb));o=vec4(mix(c.rgb,k*c.a,uWasser.a),c.a)*unter;}`;
@@ -34,7 +36,7 @@ function zwischen(b, h) {
 }
 /* GL-Zustände merken und zurückgeben. Der Browser kennt sie selbst, die Grafikkarte wird dafür nicht angehalten */
 function merke() {
-  const g = n => gl.getParameter(gl[n]), an = ["BLEND", "DEPTH_TEST", "CULL_FACE", "SCISSOR_TEST"].map(n => [gl[n], gl.isEnabled(gl[n])]), p = g("CURRENT_PROGRAM"), va = g("VERTEX_ARRAY_BINDING"), fz = g("DRAW_FRAMEBUFFER_BINDING"), fl = g("READ_FRAMEBUFFER_BINDING"), vp = g("VIEWPORT"), ak = g("ACTIVE_TEXTURE"), tm = g("DEPTH_WRITEMASK"), tf = g("DEPTH_FUNC"), cl = g("COLOR_CLEAR_VALUE"), bl = ["BLEND_SRC_RGB", "BLEND_DST_RGB", "BLEND_SRC_ALPHA", "BLEND_DST_ALPHA"].map(g), tx = [0, 1].map(i => { gl.activeTexture(gl.TEXTURE0 + i); return g("TEXTURE_BINDING_2D"); });
+  const g = n => gl.getParameter(gl[n]), an = ["BLEND", "DEPTH_TEST", "CULL_FACE", "SCISSOR_TEST"].map(n => [gl[n], gl.isEnabled(gl[n])]), p = g("CURRENT_PROGRAM"), va = g("VERTEX_ARRAY_BINDING"), fz = g("DRAW_FRAMEBUFFER_BINDING"), fl = g("READ_FRAMEBUFFER_BINDING"), vp = g("VIEWPORT"), ak = g("ACTIVE_TEXTURE"), tm = g("DEPTH_WRITEMASK"), tf = g("DEPTH_FUNC"), cl = g("COLOR_CLEAR_VALUE"), bl = ["BLEND_SRC_RGB", "BLEND_DST_RGB", "BLEND_SRC_ALPHA", "BLEND_DST_ALPHA"].map(g), tx = [0, 1, 2].map(i => { gl.activeTexture(gl.TEXTURE0 + i); return g("TEXTURE_BINDING_2D"); });
   return () => { gl.useProgram(p); gl.bindVertexArray(va); gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, fz); gl.bindFramebuffer(gl.READ_FRAMEBUFFER, fl); gl.viewport(...vp); tx.forEach((t, i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); }); gl.activeTexture(ak); gl.depthMask(tm); gl.depthFunc(tf); gl.clearColor(...cl); gl.blendFuncSeparate(...bl); for (const [n, w] of an) w ? gl.enable(n) : gl.disable(n); };
 }
 const lade = (L, pfad) => { quad(); return W.lade(gl, L, pfad); };
@@ -53,7 +55,7 @@ function male(T, s) {
   const zurueck = merke(), hi = s.himmel || [1, 1, 1], so = s.sonne || [1, 1, 1], licht = { sonne: W.v.e([.28, 1, .42]), sf: [.92 * so[0], .94 * so[1], .86 * so[2]], himmel: [.27 * hi[0], .34 * hi[1], .31 * hi[2]], grund: [.13 * hi[0], .14 * hi[1], .10 * hi[2]] }, wasser = { dunst: [0, 0, 0, 0], netz: 0, welle: 1, ab: 0 }, P = quad(), ziel = gl.getParameter(gl.DRAW_FRAMEBUFFER_BINDING);
   const legen = (art, q) => { gl.useProgram(P.p); gl.bindVertexArray(leer); gl.uniform1i(P.u("uArt"), art); gl.uniform4f(P.u("uOrt"), q[0], q[1], q[2] - q[0], q[3] - q[1]); };
   gl.disable(gl.SCISSOR_TEST); gl.disable(gl.CULL_FACE); gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.viewport(0, 0, B, H);
-  gl.useProgram(P.p); gl.uniform2f(P.u("uGr"), B, H); gl.uniform2f(P.u("uNull"), s.null[0], H - s.null[1]); gl.uniform1f(P.u("uLinie"), s.linie ?? -9); gl.uniform1f(P.u("uMass"), m); gl.uniform1i(P.u("uBild"), 0); gl.uniform1i(P.u("uWellen"), 1); gl.uniform4f(P.u("uWasser"), ...(s.wasser || [0, 0, 0]), s.dunst ?? .26); gl.uniform3f(P.u("uNetz"), s.wellen ? s.netz ?? .45 : 0, s.zeit || 0, 0);
+  gl.useProgram(P.p); gl.uniform2f(P.u("uGr"), B, H); gl.uniform2f(P.u("uNull"), s.null[0], H - s.null[1]); gl.uniform1f(P.u("uLinie"), s.linie ?? -9); gl.uniform1f(P.u("uMass"), m); gl.uniform1i(P.u("uBild"), 0); gl.uniform1i(P.u("uWellen"), 1); gl.uniform4f(P.u("uWasser"), ...(s.wasser || [0, 0, 0]), s.dunst ?? .26); gl.uniform1i(P.u("uLage"), 2); gl.uniform1f(P.u("uD"), s.lage ? s.D || 0 : 0); gl.uniform4f(P.u("uOrtL"), ...(s.ort || [0, 0, 1, 1])); gl.uniform1f(P.u("uDeck"), s.deck ?? 1); gl.uniform2f(P.u("uAus"), ...(s.aus || [0, 0])); if (s.lage) { gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, s.lage); gl.activeTexture(gl.TEXTURE0); } gl.uniform3f(P.u("uNetz"), s.wellen ? s.netz ?? .45 : 0, s.zeit || 0, 0);
   /* Schatten am Grund: je höher das Tier schwimmt, desto breiter und schwächer */
   const hell = min(1, (so[0] + so[1] + so[2]) / 3); for (const f of F) for (const { t, M, O } of f.T) { const g = t.boden(O[0], O[2]), d = max(0, O[1] - g); if (g < -50) continue; const st = (.24 + .30 * hell) * Math.exp(-d * 5.5); if (st < .03) continue; const l = hypot(M[0], M[2]) ? Math.abs(M[0]) / hypot(M[0], M[2]) : 1, r = t.laenge * m * (.20 + .28 * l + d * .5), x = s.null[0] + (O[0] - d * .28) * m, y = H - s.null[1] + (g * ck - O[2] * sk) * m, h = t.laenge * m * (.13 + d * .3); gl.uniform1f(P.u("uStark"), st); legen(1, [x - r, y - h, x + r, y + h]); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); }
   for (const f of F) {

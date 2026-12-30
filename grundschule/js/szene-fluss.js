@@ -129,7 +129,7 @@ function vorab(fs, b, h, kachel, werteV, roh) {
 function grafik() {
   if (gl || kaputt) return !!gl; el = document.createElement("canvas"); el.className = "sz-fu"; wa = document.createElement("canvas"); wa.className = "sz-fu"; gl = wa.getContext("webgl2", { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, stencil: false, powerPreference: "low-power" }); if (!gl) { kaputt = true; el = wa = null; return false; }
   pr = programm(FS); if (!pr) { gl = null; kaputt = true; el = wa = null; return false; } U = new Map(); tex = {}; strom = null; weltT = vorab(FW, 512, 512, true, {}); gl.useProgram(pr);
-  wa.addEventListener("webglcontextlost", e => { e.preventDefault(); el.remove(); wa.remove(); el = wa = gl = pr = null; tex = {}; if (werte) setTimeout(() => werte && Szene.zeichne(), 400); }, { once: true }); return true;
+  wa.addEventListener("webglcontextlost", e => { e.preventDefault(); el.remove(); wa.remove(); el = wa = gl = pr = null; tex = {}; fische = null; if (werte) setTimeout(() => werte && Szene.zeichne(), 400); }, { once: true }); return true;
 }
 const setze = (n, v) => { if (!U.has(n)) U.set(n, gl.getUniformLocation(pr, n)); const o = U.get(n); if (o === null) return; Array.isArray(v) ? v.length > 4 ? gl.uniform4fv(o, v) : v.length === 2 ? gl.uniform2f(o, ...v) : gl.uniform3f(o, ...v) : gl.uniform1f(o, v); };
 const lege = (n, i, t) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(gl.getUniformLocation(pr, n), i); };
@@ -158,13 +158,22 @@ function fertig(st) {
   /* Land: einmal in voller Schärfe malen und auf die ruhige Leinwand übertragen */
   const d = Math.min(2, devicePixelRatio || 1); bb = st.breit; bh = st.hoch; el.width = Math.round(bb * d); el.height = Math.round(bh * d); wa.width = el.width; wa.height = el.height; werte.Ecke = [0, 0]; alle(d, 0); setze("T", 33.5); if (!krautT) krautBild(); gl.drawArrays(gl.TRIANGLES, 0, 3); el.getContext("2d").drawImage(wa, 0, 0);
   /* Wasser: nur der Streifen vom Horizont bis unten */
-  oben0 = Math.max(0, Math.floor(P.y0 + K.yh * P.k) - 2); wa.style.cssText = `width:${bb}px;height:${bh - oben0}px;top:${oben0}px;bottom:auto`; werte.Ecke = [0, oben0]; groesse(); krautBild(); male(performance.now()); st.flussBild = el;
+  oben0 = Math.max(0, Math.floor(P.y0 + K.yh * P.k) - 2); wa.style.cssText = `width:${bb}px;height:${bh - oben0}px;top:${oben0}px;bottom:auto`; werte.Ecke = [0, oben0]; groesse(); krautBild(); male(performance.now()); st.flussBild = el; fischeAn(st);
 }
 let bb = 0, bh = 0, oben0 = 0;
 function alle(q, art) { werte.q = q; werte.R = [wa.width, wa.height]; gl.viewport(0, 0, wa.width, wa.height); gl.disable(gl.BLEND); for (const n in werte) setze(n, werte[n]); gl.uniform1i(gl.getUniformLocation(pr, "art"), art); }
 /* Das Wasser ist weich, dafür reichen 1,5 Punkte je CSS-Punkt. Höchstens 1,6 Millionen Punkte je Bild */
 function groesse() { const h = bh - oben0, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(1.6e6 / (bb * h))) * fein; wa.width = Math.round(bb * q); wa.height = Math.round(h * q); alle(wa.width / bb, 1); }
-function male(t) { if (!gl || !werte) return; setze("T", Szene.bewegt() ? (t / 1000) % 3600 + 20 : 33.5); gl.drawArrays(gl.TRIANGLES, 0, 3); }
+function male(t) { if (!gl || !werte) return; const b = Szene.bewegt(), T = b ? (t / 1000) % 3600 + 20 : 33.5; setze("T", T); gl.drawArrays(gl.TRIANGLES, 0, 3); fische?.male(t / 1000, wa.width / bb, oben0, T, b, lahm); }
+/* Fische (szene-fluss-fische.js): Die Skripte kommen erst, wenn der Fluss steht und Tiere eingeschaltet sind */
+let fische = null, skripte = null, fischSt = null;
+const SKRIPTE = ["wasser3d", "wasser3d-arten", "wasser3d-leben", "wasser3d-becken", "fluss-wassertiere", "szene-fluss-fische"];
+const ruhe = () => new Promise(f => (window.requestIdleCallback || setTimeout)(f, { timeout: 3000 }));
+function fischeAn(st) {
+  fischSt = st; if (!Szene.E.tiere) { fische?.weg(); fische = null; return; } if (fische) return fischLage();
+  skripte ||= (async () => { await ruhe(); for (const n of SKRIPTE) await new Promise((ja, nein) => { const s = document.createElement("script"); s.src = `js/${n}.js`; s.onload = ja; s.onerror = () => { s.remove(); nein(); }; document.head.append(s); }); })(); skripte.then(() => { if (!gl || !werte || fische || !Szene.E.tiere) return; fische = SzFlussFische(gl); fischLage(); if (!Szene.bewegt()) { let n = 0; const i = setInterval(() => { if (++n > 40 || !fische || Szene.bewegt()) return clearInterval(i); male(performance.now()); if (fische.orte().length) clearInterval(i); }, 250); } }, () => { skripte = null; });
+}
+const fischLage = () => { const l = werte.himmelL.map((v, i) => v * .75 + werte.sonneL[i] * .35); fische.lage(fischSt, { himmel: werte.himmelL, sonne: werte.sonneL, wasser: werte.wasser.map((v, i) => zuLin(v * 255) * l[i] * 1.1) }, { wellen: weltT, lage: tex.lage.t }); };
 /* Je Bild. Auf langsamen Geräten wird das Wasser erst gröber, dann ruhiger */
 function bild(t, B) {
   if (!B || !werte) return; const d = t - letzt; if (letzt && d < (lahm > 1 ? 95 : 30)) return; letzt = t;
@@ -185,6 +194,6 @@ function tiefe(st) {
 }
 /* Farbe des Lichts für Bilder von Pflanzen und Tieren */
 const ton = st => { const { himmelL, sonneL } = lichter(st); return himmelL.map((v, i) => Math.min(1.08, (v * .55 + sonneL[i] * .5) ** (1 / 2.2))); };
-function weg() { krautL = []; el?.remove(); wa?.remove(); werte = null; letzt = 0; warte = null; }
-return { bilder, fertig, bild, weg, male, kraut, tiefe, ton, da };
+function weg() { fische?.weg(); fische = null; krautL = []; el?.remove(); wa?.remove(); werte = null; letzt = 0; warte = null; }
+return { bilder, fertig, bild, weg, male, kraut, tiefe, ton, da, fische: () => fische };
 })();
