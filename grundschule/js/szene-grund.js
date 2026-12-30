@@ -516,6 +516,24 @@ function hole(url, dann) {
   const los = n => { const img = new Image(); img.src = url; img.decode().then(() => weiter(img), () => { weiter(null); if (n < 6) setTimeout(los, 4000 * 2 ** n, n + 1); }); };
   los(0); setTimeout(() => weiter(null), 15000); return e;
 }
-return { tal, hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, schilf, alpen, bergJahr, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+/* Takt und Schärfe für bewegtes Wasser (Fluss, See). Vor dem Einblenden misst messe(), was ein Bild die Grafikkarte kostet. Danach steht fest, ob es mit dem Bildschirm läuft (60 je Sekunde) oder 30-mal,
+   und wie fein. Unterwegs zählt der Mittelwert: Zu langsam heißt sofort gröber, denn weiches Wasser verträgt das, Ruckeln nicht. Nur wenn auch das gröbste nicht reicht, wird es langsam (10 je Sekunde), sonst stockt die ganze Seite */
+const FEIN = [1, .8, .66, .55, .45];
+function wassertakt(groesse) {
+  let i = 0, ms = 30, letzt = 0, n = 0, s = 0, zu = 0, ab = 0, wofuer = "";
+  const W = {
+    get fein() { return FEIN[i]; }, get lahm() { return ms > 60 ? 3 : i > 2 ? 2 : 0; }, get stand() { return { fein: FEIN[i], ms }; }, neu() { letzt = n = s = zu = 0; ab = 0; },
+    messe(gl, male, st) {
+      const k = [st.breit, st.hoch, devicePixelRatio].join(); W.neu(); if (k === wofuer) return; wofuer = k; i = 0; ms = 30; groesse();
+      const p = new Uint8Array(4), z = () => { const a = performance.now(); male(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, p); return performance.now() - a; }; z(); let k1 = z(); if (k1 < 60) k1 = Math.min(k1, z(), z());
+      if (k1 < 3.5 && !st.held) ms = 13; while (i < 2 && k1 * FEIN[i] ** 2 > 9) i++; if (i) groesse();
+    },
+    /* true: jetzt ist ein Bild dran */
+    dran(t) {
+      const d = t - letzt; if (letzt && d < ms) return false; const erst = !letzt; letzt = t; ab ||= t + 2500; if (erst || d > 400 || t < ab) return true; s += d; if (++n < 40) return true;
+      const m = s / n; n = s = 0; if (ms < 20) { if (m > 21) ms = 30; } else if (ms < 60 && m > 39) { if (i < FEIN.length - 1) { i++; groesse(); } else if (m > 62 && ++zu > 1) ms = 95; } return true;
+    } }; return W;
+}
+return { wassertakt, tal, hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, schilf, alpen, bergJahr, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

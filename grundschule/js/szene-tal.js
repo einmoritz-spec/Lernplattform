@@ -47,7 +47,7 @@ float r2(vec2 u,float n){ vec2 p=u*n,i=floor(p),g=p-i; g=g*g*g*(g*(g*6.-15.)+10.
 float fw(vec2 u,float n){ return .5*r2(u,n)+.26*r2(u+.13,n*2.)+.15*r2(u+.37,n*4.)+.09*r2(u+.71,n*8.); }
 float ho(vec2 u){ vec2 w=vec2(fw(u+.2,3.),fw(u+.6,3.))-.5; return fw(u+w*.22,5.); }
 void main(){ vec2 u=gl_FragCoord.xy/512.; float e=1.5/512.,h=ho(u); vec2 n=vec2(h-ho(u+vec2(e,0.)),h-ho(u+vec2(0.,e)))/e*.16; aus=vec4(clamp(n+.5,0.,1.),0.,fw(u,4.)); }`;
-let el = null, gl = null, PL, PW, kaputt = false, kachel = null, tex = {}, werte = null, letzt = 0, lahm = 0, dt0 = 0, warte = null, mal = null;
+let el = null, gl = null, PL, PW, kaputt = false, kachel = null, tex = {}, werte = null, warte = null, mal = null;
 const geholt = new Map(), name = st => `${st.ort}-${st.tal.id}-${st.jahr}`;
 /* Bilder dieser Jahreszeit und dieses Formats. true: da (oder aufgegeben), false: laden noch */
 function bilder(st, dann) {
@@ -100,16 +100,16 @@ function fenster(c, st, M) {
 function wasser(st, bild, L, hor) {
   const h = st.h, f = v => v.map(x => klemm(x / 255)), hi = document.getElementById("szHimmel"); if (!el.isConnected) hi.insertBefore(el, hi.querySelector(".sz-la"));
   el.style.cssText = `top:${st.wl}px;height:${st.hoch - st.wl}px;width:${st.breit}px;bottom:auto`; textur("spiegel", 2, bild, false, true); lege(PW, "spiegel", 2, tex.spiegel.t); lege(PW, "wellen", 3, kachel);
-  werte = { k: st.s, wl: st.wl, S: [st.breit, st.wl], ...lichter(st, L), mitte: f(h.farben[1]), hor: f(hor), schein: f(h.schein), glanz: !st.zeit || st.dunkel ? 0 : st.g.sonne ? (.12 + .75 * h.tief) * klemm((h.H + 1) / 3) : h.nacht * st.mondhell * .30, glanzX: st.g.x, grund: f({ fruehling: [44, 98, 104], sommer: [30, 92, 104], herbst: [44, 80, 84], winter: [40, 78, 98] }[st.jahr]) }; mal = [st.breit, st.hoch - st.wl]; groesse(); male(performance.now());
+  werte = { k: st.s, wl: st.wl, S: [st.breit, st.wl], ...lichter(st, L), mitte: f(h.farben[1]), hor: f(hor), schein: f(h.schein), glanz: !st.zeit || st.dunkel ? 0 : st.g.sonne ? (.12 + .75 * h.tief) * klemm((h.H + 1) / 3) : h.nacht * st.mondhell * .30, glanzX: st.g.x, grund: f({ fruehling: [44, 98, 104], sommer: [30, 92, 104], herbst: [44, 80, 84], winter: [40, 78, 98] }[st.jahr]) }; mal = [st.breit, st.hoch - st.wl]; groesse(); if (Szene.bewegt()) TAKT.messe(gl, () => male(performance.now()), st); male(performance.now());
 }
 /* Weiches Wasser braucht höchstens 1,5 Punkte je CSS-Punkt */
-function groesse() { const [b, h] = mal, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(9e5 / (b * h))) * [1, .8, .66, .6, 1][lahm]; el.width = Math.round(b * q); el.height = Math.round(h * q); gl.viewport(0, 0, el.width, el.height); setze(PW, { ...werte, q: el.width / b, R: [el.width, el.height] }); }
+function groesse() { const [b, h] = mal, q = Math.min(1.5, devicePixelRatio || 1, Math.sqrt(9e5 / (b * h))) * TAKT.fein; el.width = Math.round(b * q); el.height = Math.round(h * q); gl.viewport(0, 0, el.width, el.height); setze(PW, { ...werte, q: el.width / b, R: [el.width, el.height] }); }
 function male(t) { if (!gl || !werte) return; setze(PW, { T: Szene.bewegt() ? (t / 1000) % 3600 + 20 : 33.5 }); gl.drawArrays(gl.TRIANGLES, 0, 3); }
-/* Je Bild, höchstens 30 in der Sekunde. Auf langsamen Geräten wird das Wasser erst gröber, dann ruhiger, zuletzt steht es still */
+/* Je Bild. Wie oft und wie fein, sagt wassertakt() in szene-grund.js */
+const TAKT = SzGrund.wassertakt(() => groesse());
 function bild(t, B) {
-  if (!B || !werte || lahm > 3) return; const d = t - letzt; if (letzt && d < (lahm > 1 ? 95 : 30)) return; letzt = t;
-  if (d < 2500) { dt0 = dt0 * .92 + Math.min(d, 260) * .08; if (dt0 > (lahm > 1 ? 150 : 62)) { lahm++; dt0 = lahm > 1 ? 95 : 34; groesse(); } } male(t);
+  if (B && werte && TAKT.dran(t)) male(t);
 }
-function weg() { el?.remove(); werte = null; letzt = 0; }
+function weg() { el?.remove(); werte = null; TAKT.neu(); }
 return { bilder, da, land, wasser, bild, weg, geladen: () => geholt };
 })();

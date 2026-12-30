@@ -37,7 +37,7 @@ let R = null, geht; const kann = () => geht ??= !!window.NahBild && !!window.Wor
 function landschaft(st, H, pflanzen, ohneAst, ohneBaum, weiter) {
   const q = Math.min(2, devicePixelRatio || 1, 2560 / st.breit), hoch = st.held ? Math.max(st.hoch, scrollY + H) : H, c = lw(st.breit * q, hoch * q), x = c.getContext("2d"), hi = document.getElementById("szHimmel"), o = hi.getBoundingClientRect(), oben = st.held ? 0 : o.top;
   x.fillStyle = `rgb(${st.grund.map(Math.round)})`; x.fillRect(0, 0, c.width, c.height); x.scale(q, q);
-  for (const e of hi.children) { if (e.tagName !== "CANVAS" || /sz-(ti|le)/.test(e.className) || !pflanzen && e.className === "sz-pf" || !e.width) continue; const b = e.getBoundingClientRect(), s = getComputedStyle(e); if (!b.width || s.display === "none") continue; x.globalAlpha = +s.opacity; const X = b.left - o.left, Y = b.top - o.top + oben, S = ohneBaum && e === Szene.land() && st.ohneBaum; try { if (S) { x.save(); x.beginPath(); x.rect(X, Y, S.x, b.height); x.clip(); } x.drawImage(e, X, Y, b.width, b.height); if (S) { x.restore(); x.drawImage(S.c, X + S.x, Y + S.y, S.b, S.h); } } catch { } } x.globalAlpha = 1;
+  for (const e of hi.children) { if (e.tagName !== "CANVAS" || /sz-(ti|le|bo|vo)/.test(e.className) || !pflanzen && e.className === "sz-pf" || !e.width) continue; const b = e.getBoundingClientRect(), s = getComputedStyle(e); if (!b.width || s.display === "none") continue; x.globalAlpha = +s.opacity; const X = b.left - o.left, Y = b.top - o.top + oben, S = ohneBaum && e === Szene.land() && st.ohneBaum; try { if (S) { x.save(); x.beginPath(); x.rect(X, Y, S.x, b.height); x.clip(); } x.drawImage(e, X, Y, b.width, b.height); if (S) { x.restore(); x.drawImage(S.c, X + S.x, Y + S.y, S.b, S.h); } } catch { } } x.globalAlpha = 1;
   /* Am Handy endet die Landschaft über den Kacheln. Für die Fahrt geht ihr Boden mit den Farben der letzten Zeilen weiter, sonst klafft unten eine leere Fläche, sobald das Menü weg ist */
   if (st.held && weiter) { const v = st.hoch - 3, k = lw(96, 1), y = k.getContext("2d"); y.imageSmoothingQuality = "high"; y.drawImage(c, 0, (v - 7) * q, c.width, 6 * q, 0, 0, 96, 1); x.imageSmoothingQuality = "high"; x.drawImage(k, .5, 0, 95, 1, 0, v, st.breit, hoch - v); const s = lw(c.width, 14 * q), u = s.getContext("2d"), g = u.createLinearGradient(0, 0, 0, s.height); u.drawImage(k, .5, 0, 95, 1, 0, 0, s.width, s.height); u.globalCompositeOperation = "destination-in"; g.addColorStop(0, "transparent"); g.addColorStop(1, "#000"); u.fillStyle = g; u.fillRect(0, 0, s.width, s.height); x.drawImage(s, 0, v - 13.5, st.breit, 14);
     /* nach unten verlaufen die Farben ineinander */ const m = lw(7, 1), M = lw(7, 32), w = M.getContext("2d"), G = w.createLinearGradient(0, 0, 0, 32); m.getContext("2d").drawImage(k, 0, 0, 7, 1); w.drawImage(m, 0, 0, 7, 32); w.globalCompositeOperation = "destination-in"; G.addColorStop(0, "transparent"); G.addColorStop(1, "#000"); w.fillStyle = G; w.fillRect(0, 0, 7, 32); x.drawImage(M, .5, 0, 6, 32, 0, v, st.breit, Math.min(170, hoch - v)); if (hoch - v > 170) x.drawImage(m, .5, 0, 6, 1, 0, v + 169.5, st.breit, hoch - v - 169.5); }
@@ -170,7 +170,7 @@ function kleinVogel(t, s0, st) { const li = st.tl || st.h.licht, hell = li.map(v
 function auf(t, o) {
   const st = window.Szene?.zustand?.(); if (N || !st?.jahr || st.schlicht || !kann() || !(t.z && t.m?.b && t.bf || t.p)) return false;
   try { R ||= NahBild.neu(document.createElement("canvas"), GROB); if (!R || R.g.isContextLost()) { R = null; return false; } } catch (e) { console.error(e); return false; }
-  const W = innerWidth, H = innerHeight, rollt = st.held ? scrollY : 0, pr0 = Math.min(devicePixelRatio || 1, 2), P = t.p, z = t.z, n = N = { t, o, st, W, H, pr: pr0, e: 0, ziel: 1, T0: performance.now(), letzte: performance.now(), zeiten: [], gier: 0, gierZ: 0, neig: 0, neigZ: 0, kopf: [0, 0, 0], kopfZ: [0, 0, 0], kopfAb: 0, modell: 0, dir: P ? 1 : z.re === false ? -1 : 1, ruhig: RUHE.matches || !Szene.bewegt() };
+  const W = innerWidth, H = innerHeight, rollt = st.held ? scrollY : 0, pr0 = Math.min(devicePixelRatio || 1, 2), P = t.p, z = t.z, n = N = { t, o, st, W, H, pr: pr0, pr0, e: 0, ziel: 1, T0: performance.now(), letzte: performance.now(), zeiten: [], gier: 0, gierZ: 0, neig: 0, neigZ: 0, kopf: [0, 0, 0], kopfZ: [0, 0, 0], kopfAb: 0, modell: 0, dir: P ? 1 : z.re === false ? -1 : 1, ruhig: RUHE.matches || !Szene.bewegt() };
   const li0 = st.tl || st.h.licht, li = li0.map(v => klemm(v * .9 + .10)), hell = st.dunkelheit; const L = n.L = P ? Math.max(4, P.t.a.h) : t.m.b.L, s0 = n.s0 = P ? P.hoehe / L : t.k * t.m.b.q * (t.bf[6] || 1);
   if (P) { n.bb = L * Math.max(.7, SzPflanzen.lage3d(P).breit); n.bh = L; n.flach = !!P.fest && n.bb > L * 2.5; } else { const g = t.m.b.q * (t.bf[6] || 1); const F = t.ganz || t.bf; n.bb = Math.max(L * .92, F[2] / g); n.bh = Math.max(F[3] / g, z.luft ? L : 0); }
   /* Spechtbaum im Wald: Der Stamm dahinter ist derselbe mit denselben Löchern. Schaut ein Vogel aus dem Loch, steht das Loch in der Mitte, der Körper bleibt hinter dem Stamm */
@@ -184,7 +184,7 @@ function auf(t, o) {
   n.xE = W * .5; n.yE = P ? H * (n.flach ? .56 : schmal ? .76 : .80) : luft ? H * .45 : Math.min(H * (sitz ? .64 : .72), H * (schmal ? .43 : .445) + n.bh * n.sE * .5); n.hyE = art ? n.yE - H * (P && !wasser ? .20 : wasser ? .30 : .27) : 0;
   if (n.platz) rahmen(n); else if (im) { n.xE -= im.dx * n.sE; n.yE = H * (schmal ? .40 : .42) - im.dy * n.sE; } else if (sitz === "k") { n.xE = W * (W < 700 ? .42 : .56); if (!n.steil) n.yE = H * (schmal ? .36 : .40); else if (t.haltung && z.re) n.yE = H * (schmal ? .33 : .38); /* Kopf oben: Platz für den Schwanz über der Frage */ }   // am Stamm hängt der Körper unter den Füßen
   n.fuss = !st.fluss && (sitz === "p" || sitz === "z" && !st.wald && !st.alpen);
-  document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); if (!P) raum(t).catch(() => { });
+  document.documentElement.classList.add("nah-an"); oberflaeche(n); menueWeg(n); Szene.ruht?.(true); window.LernplattformOffline?.vorrangFuer?.(new Promise(f => n.vorbei = f)); /* der Offline-Vorrat wartet so lange */ if (!P) raum(t).catch(() => { });
   /* Aufbau in kleinen Stücken: Zuerst entsteht das flache Bild der Landschaft, damit fährt die Kamera sofort los (vorfahrt). Das bewegt der Browser neben der Seite, es bleibt also flüssig, während hier Gras, Sitzplatz und Tier entstehen.
      Liegt alles auf der Grafikkarte, übernimmt sie mitten in der Fahrt, an derselben Stelle und mit demselben Tempo (los). Ein Stück darf ein Versprechen liefern, dann wird darauf gewartet */
   n.ab = performance.now(); const g = aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz }), dran = v => requestAnimationFrame(() => setTimeout(stueck, 0, v)), stueck = v => { if (N !== n) return; if (!n.ziel) return umkehren(n); try { const ab = performance.now(); let r; do { r = g.next(v); v = undefined; if (r.done) return los(n); } while (!r.value?.then && performance.now() - ab < 7); r.value?.then ? r.value.then(dran, dran) : dran(); } catch (e) { console.error("Heranzoomen:", e); ende(); } }; dran(); return true;
@@ -211,9 +211,11 @@ function* aufbau(n, { st, W, H, P, z, t, rollt, li0, li, hell, L, s0, art, sitz 
   if (!n.ohne) { yield Promise.race([tier(n), pause(n.ruhig ? 0 : 1000 - seit(n))]); while (n.lade) { lade(n); yield; } }
   if (n.ruhig) return;
   /* Probe: einmal alles zeichnen, bevor es zu sehen ist (die Grafikkarte legt dabei ihre Programme und Zwischenbilder an), dann ein Bild messen. Ist sie zu langsam, von Anfang an etwas gröber statt mitten in der Fahrt */
-  const probe = () => R.zeichne(szenenbild(n, .97, 0, 0)); probe(); yield R.warte(); if (seit(n) < 1500) { probe(); const ms = yield R.warte(); if (ms > 16) { n.pr = Math.max(Math.min(n.pr, .8), n.pr * Math.max(.5, Math.sqrt(11 / ms))); R.groesse(W, H, n.pr); } }
+  const probe = () => R.zeichne(szenenbild(n, .97, 0, 0)); probe(); yield R.warte(); if (seit(n) < 1500) { probe(); const ms = yield R.warte(); if (ms > 11) { const pr = n.pr, stufe = v => Math.max(Math.min(pr, .8), pr * klemm(Math.sqrt(v / ms), .5, 1)); n.pr = stufe(8); n.prSteht = stufe(14); R.groesse(W, H, n.pr); } }
 }
 /* ---------- Fahrt ---------- */
+/* Sobald das Bild der Fahrt deckt, ist die Startseite dahinter unsichtbar geschaltet (nah-dicht, css/nah.css), sonst mischt der Browser sie in jedem Bild mit. Rechtzeitig vor dem Zurückblenden kommt sie wieder */
+const offenlegen = () => document.documentElement.classList.remove("nah-dicht");
 const FAHRT = 1.8, weg2e = u => { const a = u ** 1.6; return a / (a + (1 - u) ** 2.3); };   // weich anfahren, weich ankommen
 /* Solange die Grafikkarte noch nicht bereit ist, wird die Kamera ab hier sanft langsamer, bleibt aber nie stehen. Liefert Weg und Tempo */
 const U1 = .24, U2 = .42, vorUhr = t => { const x = t / FAHRT; if (x <= U1) return [x, 1]; const q = Math.exp(-(x - U1) / (U2 - U1)); return [U1 + (U2 - U1) * (1 - q), q]; };
@@ -231,16 +233,16 @@ function vorfahrt(n, c, hoch, kl, baum) {
   if (baum?.fernVor) dazu(baum.fernVor);   // schaut der Vogel aus dem Loch, liegt der Stamm davor
   /* Der Sitzplatz (Kachel, Suche, Karte, dazu sein Schnee) fährt mit, bis das nahe Bild ihn zeigt */
   if (n.platz) for (const el of [n.platz.el, n.platz.el.nextElementSibling]) if (el === n.platz.el || el?.matches?.(".sz-kappe")) { const b = el.getBoundingClientRect(), mx = b.x + b.width / 2, my = b.y + b.height / 2; n.vorTeile.push([el, l => { const k = l.s / n.s0; return `translate(${l.ax + (mx - n.x0) * k - mx}px,${l.ay + (my - n.y0) * k - my}px) scale(${k})`; }]); }
-  document.getElementById("szHimmel").after(v); bewege(n, t => vorUhr(t)[0], 6, 90); v.animate({ opacity: [0, 1] }, { duration: 200, easing: "linear" });
+  document.getElementById("szHimmel").after(v); bewege(n, t => vorUhr(t)[0], 6, 90); v.animate({ opacity: [0, 1] }, { duration: 200, easing: "linear" }).onfinish = () => { if (N === n && n.ziel) document.documentElement.classList.add("nah-dicht"); };
 }
 function los(n) {
-  const jetzt = performance.now(), [u, r] = n.vorA ? vorUhr(n.vorA[0].currentTime / 1000) : [0, 1]; n.u = u; n.v = r / FAHRT; n.T0 = n.letzte = jetzt; const c = R.c; c.className = "nah-bild"; c.setAttribute("aria-hidden", "true"); bild(jetzt); (n.vor || document.getElementById("szHimmel")).after(c); const D = n.ruhig ? 1 : 240; c.animate({ opacity: [0, 1] }, { duration: D, easing: "linear" });
+  const jetzt = performance.now(), [u, r] = n.vorA ? vorUhr(n.vorA[0].currentTime / 1000) : [0, 1]; n.u = u; n.v = r / FAHRT; n.T0 = n.letzte = jetzt; const c = R.c; c.className = "nah-bild"; c.setAttribute("aria-hidden", "true"); bild(jetzt); (n.vor || document.getElementById("szHimmel")).after(c); const D = n.ruhig ? 1 : 240; c.animate({ opacity: [0, 1] }, { duration: D, easing: "linear" }).onfinish = () => { if (N === n && n.ziel) document.documentElement.classList.add("nah-dicht"); };
   if (!n.vor) return; bewege(n, danachUhr(u, r), .4, 12); for (const [el] of n.vorTeile) if (!n.vor.contains(el)) (n.original ||= []).push(el.animate({ opacity: [1, 0] }, { duration: 120, delay: 200, fill: "both" }));
   setTimeout(() => { if (N === n) vorWeg(n); }, 390);
 }
 function vorWeg(n) { n.vor?.remove(); n.vor = null; for (const a of n.vorA || []) a.cancel(); n.vorA = null; }
 /* Geschlossen, bevor das nahe Bild da war: dieselbe Fahrt zurück */
-function umkehren(n) { if (!n.vorA) return ende(); if (n.kehrt) return; n.kehrt = true; menueDa(n); const bis = n.vorA[0].currentTime / 1000; bewege(n, t => vorUhr(Math.max(0, bis - t * 1.6))[0], Math.max(.05, bis / 1.6), 30); setTimeout(() => N === n && ende(), bis / 1.6 * 1000 + 20); }
+function umkehren(n) { if (!n.vorA) return ende(); if (n.kehrt) return; offenlegen(); n.kehrt = true; menueDa(n); const bis = n.vorA[0].currentTime / 1000; bewege(n, t => vorUhr(Math.max(0, bis - t * 1.6))[0], Math.max(.05, bis / 1.6), 30); setTimeout(() => N === n && ende(), bis / 1.6 * 1000 + 20); }
 
 /* ---------- Menü, Suche, Symbole und Karten gehen und kommen ----------
    Jedes Teil für sich, vom angetippten Punkt weg und kurz nacheinander. Bewegt werden nur Deckkraft, translate und scale: Das rechnet der Browser neben der Seite, es bleibt also flüssig,
@@ -402,10 +404,10 @@ function bild(jetzt) {
   n.nahE = (n.nahE || 0) + ((n.offen ? 1 : 0) - (n.nahE || 0)) * (1 - Math.exp(-dt * 2.6));
   if (n.neuPr) { n.pr = n.neuPr; n.neuPr = 0; R.groesse(n.W, n.H, n.pr); }   // vor dem Zeichnen: Die neue Größe leert die Leinwand
   R.zeichne(szenenbild(n, e, T, dt));
-  /* Stockt es trotz der Probe, wird gröber gezeichnet, am liebsten erst nach der Ankunft */
-  if (n.ziel && u > .05) { n.zeiten.push(echt); if (n.zeiten.length > 24) { const d = n.zeiten.sort((a, b) => a - b)[12]; n.zeiten = []; if (d > (u < 1 ? 50 : 30) && n.pr > .8) n.neuPr = Math.max(.75, n.pr * .8); } }
+  /* Stockt es trotz der Probe, wird gröber gezeichnet, am liebsten erst nach der Ankunft. Der Mittelwert zählt, auch jedes dritte ausgefallene Bild sieht man. Ging es während der Fahrt gröber zu, wird das stehende Bild einmal wieder feiner */
+  if (n.ziel && u > .05) { n.zeiten.push(echt); if (n.zeiten.length > 24) { const d = n.zeiten.reduce((a, b) => a + Math.min(b, 120)) / n.zeiten.length, unten = Math.max(.75, Math.min(1, n.pr0 * .5)); n.zeiten = []; if (d > (u < 1 ? 38 : 24) && n.pr > unten) { n.neuPr = Math.max(unten, n.pr * .8); n.prSteht = 0; } else if (u >= 1 && n.prSteht > n.pr * 1.05) { n.neuPr = n.prSteht; n.prSteht = 0; } } }
   if (n.ziel && u >= (n.ruhig ? .5 : .80) && !n.frag) { n.frag = true; n.el.classList.add("frage"); }
-  if (!n.ziel && u <= .5) menueDa(n); if (!n.ziel && u <= 0) ende();
+  if (!n.ziel && u <= .5) { offenlegen(); menueDa(n); } if (!n.ziel && u <= 0) ende();
 }
 
 /* ---------- Oberfläche ---------- */
@@ -438,7 +440,7 @@ function zeigeName(n) {
 }
 function zu() { const n = N; if (!n || !n.ziel) return; n.ziel = 0; n.kopfZ = [0, 0, 0]; n.zieht = null; n.el.classList.remove("frage"); n.el.classList.add("weg"); }
 function ende() {
-  const n = N; if (!n) return; N = null; setTimeout(() => N || document.documentElement.classList.remove("nah-an"), n.sofort ? 0 : 700); cancelAnimationFrame(n.lauf); Szene.ruht?.(false); n.el.remove(); for (const [c] of n.mit || []) c.remove(); vorWeg(n); n.lade?.return(); for (const a of n.original || []) a.cancel(); if (n.sofort) for (const t of n.teile || []) t.a.cancel(); else menueDa(n);
+  const n = N; if (!n) return; N = null; n.vorbei?.(); offenlegen(); setTimeout(() => N || document.documentElement.classList.remove("nah-an"), n.sofort ? 0 : 700); cancelAnimationFrame(n.lauf); Szene.ruht?.(false); n.el.remove(); for (const [c] of n.mit || []) c.remove(); vorWeg(n); n.lade?.return(); for (const a of n.original || []) a.cancel(); if (n.sofort) for (const t of n.teile || []) t.a.cancel(); else menueDa(n);
   /* Das letzte Bild gleicht der Startseite: kurz überblenden, dann erst wegräumen */
   const c = R.c, fort = () => { if (N) return; c.remove(); R.frei(); }; if (!c.isConnected || n.sofort) fort(); else c.animate({ opacity: [1, 0] }, { duration: 220, fill: "forwards" }).onfinish = e => { fort(); e.target.cancel(); };
   if (n.vorher?.isConnected && n.vorher !== document.body) n.vorher.focus({ preventScroll: true });

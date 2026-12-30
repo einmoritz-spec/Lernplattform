@@ -54,7 +54,7 @@ function* malen() {
   if (st.jahr && st.tal && window.SzTal && !SzTal.bilder(st, zeichne)) return;   // See und Wiese: die Bilder laden noch
   yield* feldBauen(); if (st.jahr && !(st.tal && window.SzTal?.da(st))) yield* landBauen();
   gestirne(); yield; wolken(); yield; yield* land(); bereit = true; window.SzTiere?.bauen(st); window.SzVoegel?.bauen(st); if (window.SzPflanzen) yield* SzPflanzen.bauen(st, E.blumen && !st.schilf);
-  if (!el.classList.contains("da")) oeffne();
+  if (!el.classList.contains("da")) oeffne(); else flachLegen();
 }
 /* Erst wenn auch die Bilder der Tiere und Pflanzen da sind und beim Laden die Seite selbst vollständig ist (start-vorab.js), blendet alles in einem Zug ein. Auf Tiere wartet es höchstens zweieinhalb Sekunden, wer später kommt, blendet für sich ein */
 let runde = 0, bilder = 0;
@@ -63,7 +63,7 @@ async function oeffne() {
   /* je Runde ein Bild: Es sagt, welche Tiere da sind, holt ihre Bilder und taucht sie ins Licht. Fertig ist es, wenn zwei Bilder nacheinander nichts mehr fehlt */
   while (ruhe < 2 && nr === runde && performance.now() < ende) { const n = bilder; start(true); await new Promise(r => { requestAnimationFrame(r); setTimeout(r, 250); }); await warte(ruhe ? 0 : 20); ruhe = bilder > n && (window.SzTiere?.geladen() ?? true) && (window.SzVoegel?.geladen() ?? true) && (window.SzPflanzen?.geladen?.() ?? true) ? ruhe + 1 : 0; }
   await window.StartVorab?.bereit(); if (nr !== runde || !st) return;
-  requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); start(); setTimeout(() => el.classList.contains("da") && el.classList.add("fertig"), 1200); });
+  requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); start(); setTimeout(() => { if (!el.classList.contains("da")) return; el.classList.add("fertig"); flachLegen(); }, 1200); });
 }
 let bereit = false, gemalt = null;
 let rr = 0; addEventListener("scroll", () => { if (st?.held && !rr) rr = requestAnimationFrame(() => { rr = 0; if (st) rand(); }); }, { passive: true });
@@ -369,6 +369,32 @@ document.addEventListener("click", e => {
 /* In Ruhe schneit es ganz langsam wieder zu (rund acht Minuten, vor allem durch die Flocken selbst), Haufen setzen sich */
 function zuschneien(k, t) { if (k.jahr !== "winter" || k.wach === undefined || t - k.wach < 12000) return; const f = Math.min(1500, t - (k.zu || t)) / VOLL; k.zu = t; let d = 0; for (let i = 0; i < k.n; i++) { const z = k.soll[i], a = k.h[i] < z ? Math.min(z - k.h[i], z * f) : Math.max(z - k.h[i], -z * f * 3); k.h[i] += a; d = Math.max(d, Math.abs(z - k.h[i])); } k.alt = true; if (d < .05) k.wach = undefined; }
 
+/* ---------- Alles Stehende in einem Bild ----------
+   Himmel, Gestirne, Wolken, Land und Körnung sind bildschirmgroße, durchsichtige Ebenen. Solange sich darüber etwas bewegt, mischt der Browser sie alle in jedem Bild neu, auf einem Laptop mit
+   feinem Bildschirm sind das über 30 Millionen Punkte. Deshalb liegen sie, sobald alles eingeblendet ist, zusammen in einer undurchsichtigen Leinwand (.sz-bo, Klasse „flach“), die Ebenen selbst sind verborgen.
+   Nur wo Wasser unter dem Land läuft, liegt der untere Streifen vom Land als eigene kleine Leinwand darüber (.sz-vo). Die Wolken ziehen etwa einen halben Punkt in der Sekunde, so oft wird das Bild erneuert. Am Handy (held) bleibt es bei Ebenen */
+let bo = null, bx = null, vo = null, boAb = 0, korn = null; let boVon = null; const ZUG = 240000;
+const wolkenlage = () => { const u = (performance.now() - versatz) / ZUG % 2, e = bewegt() ? .5 - .5 * Math.cos(Math.PI * u) : .5; return (-.03 + .06 * e) * breit * 1.12; };
+/* dieselbe Körnung wie .sz-korn in szene.css */
+function kornMuster() {
+  if (korn) return korn.muster; const k = korn = { muster: null, q: dpr }, i = new Image(); i.onload = () => { const n = Math.round(200 * dpr), c = leinwand(n, n); c.getContext("2d").drawImage(i, 0, 0, n, n); k.muster = bx.createPattern(c, "repeat"); flachLegen(); };
+  i.src = getComputedStyle($(".sz-korn", el)).backgroundImage.slice(5, -2).replaceAll('\\"', '"'); return null;
+}
+function flachLegen() {
+  const an = el && st && bereit && !st.held && !st.schlicht && el.classList.contains("da") && el.classList.contains("fertig"); if (!an) { el?.classList.remove("flach"); return; }
+  if (!bo) { bo = document.createElement("canvas"); bo.className = "sz-bo"; bx = bo.getContext("2d", { alpha: false }); el.prepend(bo); vo = document.createElement("canvas"); vo.className = "sz-vo"; } if (korn && korn.q !== dpr) korn = null;
+  const fu = $$(".sz-fu", el), w = $(".sz-ws,.sz-me", el) || fu[1], y = w ? klemm(Math.floor((parseFloat(w.style.top) || 0) * dpr) / dpr, 0, hoch) : hoch, wx = wolkenlage(), K = kornMuster(); masse(bo, breit * dpr, hoch * dpr); boAb = performance.now();
+  wo.style.transform = `translateX(${wx}px)`; bx.setTransform(dpr, 0, 0, dpr, 0, 0); bx.drawImage(hi, 0, 0, breit, hoch); bx.drawImage(ge, 0, 0, breit, hoch); bx.drawImage(wo, -.04 * breit + wx, 0, breit * 1.12, hoch * .8); if (fu[0]) bx.drawImage(fu[0], 0, 0, breit, hoch);
+  if (y > 0) bx.drawImage(la, 0, 0, la.width, y * dpr, 0, 0, breit, y); if (K) { bx.setTransform(1, 0, 0, 1, 0, 0); bx.globalAlpha = .05; bx.globalCompositeOperation = "overlay"; bx.fillStyle = K; bx.fillRect(0, 0, bo.width, bo.height); bx.globalAlpha = 1; bx.globalCompositeOperation = "source-over"; }
+  if (y >= hoch) vo.remove(); else if (boVon !== la || !vo.isConnected) { masse(vo, la.width, la.height - y * dpr); vo.style.cssText = `top:${y}px;height:${hoch - y}px`; const x = vo.getContext("2d"); x.globalCompositeOperation = "copy"; x.drawImage(la, 0, -y * dpr); la.after(vo); } boVon = la; el.classList.add("flach");
+}
+/* Schafft der Rechner es trotzdem nicht: erst ohne Milchglas (wie auf dem Tablet), dann gleichmäßig 30 statt ungleichmäßig 40 Bilder in der Sekunde. Gezählt wird erst, wenn alles steht, und nur, wenn es zweimal nacheinander zu langsam ist */
+let stufe = 0; const tempo = { n: 0, s: 0, zu: 0, t: 0 };
+function messen(t) {
+  const d = t - tempo.t; tempo.t = t; if (stufe > 1 || !el.classList.contains("fertig") || d > 250 || d <= 0) return; tempo.s += d; if (++tempo.n < 90) return;
+  tempo.zu = tempo.s / tempo.n > 24 ? tempo.zu + 1 : 0; tempo.n = tempo.s = 0; if (tempo.zu > 1) { tempo.zu = 0; stufe++; document.body.classList.add("sz-sparsam"); }
+}
+
 /* ---------- Bild für Bild ---------- */
 const winde = t => Math.sin(t / 6200) * 11 + Math.sin(t / 2700) * 4; let neuschnee = 0, nk = 0, lauf = 0, reih = 0, vorher = 0, frisch = true;
 /* Was in der Landschaft lebt, in Seitenkoordinaten */
@@ -380,7 +406,7 @@ function landschaft(c, dt, t, B) {
   if (bereit) { if (st.meer) SzKueste.bild(c, t, st, B); if (st.wald) SzWald.bild(c, t, st, B); if (st.fluss) SzFluss.bild(t, B); if (st.schilf) SzSchilf.bild(c, t, st, B); if (st.alpen) SzAlpen.bild(c, t, st, B); if (st.tal && !st.wiese) window.SzTal?.bild(t, B); window.SzPflanzen?.bild(c, dt, t, st, B); window.SzTiere?.bild(c, dt, t, st, B); window.SzVoegel?.bild(c, dt, t, st, B); if (st.schilf) SzSchilf.zeichne(); window.SzFeste?.bild(c, dt, t, st, B); } c.restore();
 }
 function bild(t) {
-  t -= versatz; lauf = 0; if (!st || document.hidden) return; if (t - vorher < 13) return start(true); bilder++; const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
+  t -= versatz; lauf = 0; if (!st || document.hidden) return; messen(t); if (t - vorher < (stufe > 1 ? 30 : 13)) return start(true); bilder++; if (boAb && bewegt() && !dran && performance.now() - boAb > (stufe ? 5000 : 1200) && el.classList.contains("flach")) flachLegen(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
   c.clearRect(0, 0, breit, sicht); const soll = wieViele(), wi = winde(t), faelle = teilchen.filter(p => !p.frei).length;
   if (faelle < soll) for (let i = faelle; i < soll; i++) teilchen.push(neu(!frisch)); if (soll) frisch = false;
   const B = bewegt();
@@ -427,17 +453,18 @@ document.documentElement.addEventListener("pointerleave", () => { zeiger = null;
 document.addEventListener("pointerdown", e => {
   if (!st) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
   if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY + (st.held ? scrollY : 0);
-  if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); return; }
+  if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); flachLegen(); return; }
   if (window.SzFeste?.klick(x, y, st)) return; window.SzPflanzen?.klick(x, y);
 });
 let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() => { if (!st) return; const [b, h] = masseSeite(); if (b !== breit || h !== sicht) zeichne(); }, 120); });
-setInterval(() => { if (!document.hidden && !uhr) zeichne(); }, 60000);
+/* Alles neu zu malen kostet einen Ruck. Steht die Sonne hoch oder tief unter dem Horizont, ändert sich das Licht kaum, dann reicht es alle fünf Minuten */
+let minute = 0; setInterval(() => { if (!document.hidden && !uhr && (!st?.h || Math.abs(st.h.H) < 12 || ++minute % 5 === 0)) zeichne(); }, 60000);
 /* Seite hat neue Teile (Widgets, „Weiterarbeiten“): Schnee, Zeichen und Schriftfarbe nachziehen */
 function nachziehen() { if (!st) return; if (st.held && held() !== st.held) return zeichne(); ebene(); ton(); rand(); window.SzFeste?.zeichne(st); kappenBauen(); start(); }
 const leeren = () => { sichern(); teilchen = []; frisch = true; kappen.forEach(k => k.c.remove()); kappen = []; };
 function an() { const dk = document.documentElement.classList.contains("gs-dunkel"); if (!aktiv || dk !== dunkel) leeren(); aktiv = true;
   /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
-  if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) el.classList.remove("da");
+  if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) el.classList.remove("da", "flach");
   zeichne(); }
 function aus() { if (!aktiv) return; aktiv = false; st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); SzGrund.randWeg(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); window.SzSchilf?.weg(); window.SzTal?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */

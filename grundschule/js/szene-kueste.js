@@ -221,7 +221,7 @@ function feuer(c, t, st, B) {
 let nr = 0;
 function bild(c, t, st, B) {
   schiffe(c, st, B); feuer(c, t, st, B); if (!B) return; if (letzt && t - letzt < 30) return; const dt = t - letzt; letzt = t; if (!ruhig) male(t); if (nr++ % 2 === 0) gras(t);
-  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
+  if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 39 && fein > .5) { fein *= .78; groesse(); } else if (last[30] > 90) ruhig = true; last = []; } }
 }
 function weg() { el?.remove(); gr?.remove(); werte = null; st0 = null; halme = []; letzt = 0; }
 return { flut, buhneMalen, ebenen, meer, fertig, bild, weg, KLEID, bueschel, halme: h => { halme = h; } };
