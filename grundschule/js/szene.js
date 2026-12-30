@@ -29,7 +29,7 @@ function zeichne() {
   if (!aktiv) return; baue(); const d = jetzt(); dpr = Math.min(2, devicePixelRatio || 1);
   st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!(st.wald || st.alpen));
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
-  if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!st.alpen) window.SzAlpen?.weg(); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
+  if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!st.alpen) window.SzAlpen?.weg(); else if (window.SzAlpen && st.jahr) st.tl = SzAlpen.tierlicht(st); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
   window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start(); vorholen();
 }
 /* Beim Laden: Wer da ist, steht mit der Uhr und der Lage (stell) schon fest, bevor etwas gemalt ist. Auch die Pflanzen stehen fest. Ein Bild ins Leere bestellt die Bilder der Tiere,
@@ -261,7 +261,7 @@ function neu(oben) {
   if (j === "fruehling") return { art: "bluete", x: r() * breit, y: oben ? -10 : r() * sicht, vx: 12, vy: 11 + r() * 11, r: r() * 6, dr: (r() - .5) * 1.8, s: (.5 + r() * .5) * m, f: FARBEN.fruehling[r() * 3 | 0], p: r() * 6 };
   return { art: "wurm", x: r() * breit, y: st.held ? st.held * (.8 + r() * .5) : hoch * (.72 + r() * .27), p: r() * 6, q: r() * 6, v: 4 + r() * 6 };
 }
-const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; if (st.meer && st.jahr !== "winter") return 0; return { winter: st.meer ? 90 : 150, herbst: 9, fruehling: 13, sommer: st.nacht > .5 ? 20 : 0 }[st.jahr] * m || 0; };
+const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; if ((st.meer || st.alpen) && st.jahr !== "winter") return 0; return { winter: st.meer ? 90 : 150, herbst: 9, fruehling: 13, sommer: st.nacht > .5 ? 20 : 0 }[st.jahr] * m || 0; };
 
 /* ---------- Kappen: Schnee und Laub auf Symbolen, Suchfeld und Widgets ---------- */
 let kappen = [];
@@ -287,7 +287,7 @@ function kappenBauen() {
     const vor = alt.get(ort); if (vor && vor.b === b && vor.jahr === st.jahr) return Object.assign(vor, { el: e, c, x: c.getContext("2d"), q, alt: true });
     const z = wuerfel(100 + nr * 37), sa = z() * 90, maxi = app ? (st.handy ? 8 : 11) : 10, rand = Array.from({ length: n }, (_, i) => { const x = Math.min(i * 2, b - i * 2); return x < r ? r - Math.sqrt(Math.max(0, r * r - (r - x) ** 2)) : 0; });
     const grenze = rand.map((y, i) => y > r * .42 ? 0 : maxi * (1 - y / (r * .42)) ** .7 * (.62 + .62 * fbm(i / 15 + sa, 2, 2))), voll = .55 + z() * .25;
-    return kappeHolen({ name: name(ort, nr), el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app });
+    return kappeHolen({ name: name(ort, nr), el: e, ort, c, x: c.getContext("2d"), q, b, r, n, sa, rand, grenze, soll: grenze.map(g => g * voll), h: grenze.map(g => st.jahr === "winter" ? g * voll : 0), liegt: st.jahr === "winter" || st.alpen ? [] : z() > .62 ? [leg(r + z() * (b - 2 * r), z)] : [], jahr: st.jahr, alt: true, neu: true, app });
   });
 }
 const leg = (x, z = Math.random) => ({ x, dreh: (st.jahr === "herbst" ? 1.35 : 1) * (z() > .5 ? 1 : -1) + (z() - .5) * .4, art: st.jahr === "herbst" ? "laub" : "bluete", f: FARBEN[st.jahr]?.[Math.floor(z() * 3)] || "#fff", s: st.jahr === "herbst" ? 1 : .85 });

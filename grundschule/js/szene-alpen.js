@@ -35,6 +35,10 @@ function stunde(st) {
   const him = lin(mix(h.farben[0], h.farben[1], .5)).map((v, i) => v / Math.max(...lin(mix(h.farben[0], h.farben[1], .5)))), amb = him.map((v, i) => (.46 * v + .04) * (.35 * li[i] + .65 * hell ** 1.9) * (st.dunkel ? .8 : 1) + (tags ? 0 : .012 * [.5, .7, 1.1][i]));
   return { sonne, amb, tags, HH, tief, lin };
 }
+/* Licht auf Vögeln und Säugetieren, passend zur gerechneten Matte: Steht die Sonne tief, liegt der Boden fast im Schatten */
+function tierlicht(st) {
+  const { sonne, amb, tags, HH } = stunde(st), flach = tags ? .25 + .75 * weich(0, 20, HH) : 1; return sonne.map((v, i) => klemm(((.62 * v * flach + 1.7 * amb[i]) / 2.05) ** (1 / 2.2), .05, 1));
+}
 let bild0 = null, schluessel = "";
 function* berge(c, st, dpr) {
   const { berg: P, h, held, breit: B, wl, hoch } = st, k = held ? "-k" : "", D = hoch - wl, [f, ao, du, l0, l1] = namen(st).map(n => geholt.get(n)?.img), { a, b, t } = lage(st); if (!f || !ao || !l0 || !l1) return;
@@ -95,5 +99,5 @@ function* matte(c, st, dpr, himmel) {
   const o = Math.floor(Math.min(...Array.from({ length: 30 }, (_, i) => st.boden(i / 29 * st.breit)))) - 4, h = st.hoch - o, v = leinwand(Math.round(st.breit * dpr), Math.round(h * dpr)), x = v.getContext("2d"); x.setTransform(dpr, 0, 0, dpr, 0, -o * dpr); x.beginPath(); x.moveTo(-5, st.hoch); for (let i = -5; i <= st.breit + 6; i += 3) x.lineTo(i, st.boden(i) - (rausch(i / 2.3, 5) * 5 * st.s)); x.lineTo(st.breit + 6, st.hoch); x.closePath(); x.clip(); if (m) x.drawImage(m.c, m.x, m.y, m.b, m.h); M.vorn = v; M.vornH = h;
 }
 const fertig = () => { }, bild = () => { }, weg = () => { };
-return { bilder, berge, ebenen, matte, fertig, bild, weg };
+return { tierlicht, bilder, berge, ebenen, matte, fertig, bild, weg };
 })();

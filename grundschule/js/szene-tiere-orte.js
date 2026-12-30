@@ -113,7 +113,7 @@ function amStrand(m, st, W, H) {
 /* ---------- Wasser und Bau zeichnen ---------- */
 /* Spiegelbild und Linie am Wasser. bild(c) malt das Tier an seinen Platz, geschnitten an der Wasserlinie y */
 function wasser(c, st, z, lang, h, ein, bild) {
-  const li = st.h.licht, hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, { x, y } = z, g = Math.max(.6, lang * .011), da = klemm(h / (lang * .06));
+  const li = (st.tl || st.h.licht), hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, { x, y } = z, g = Math.max(.6, lang * .011), da = klemm(h / (lang * .06));
   if (!st.meer && h > 1) { c.save(); c.beginPath(); c.rect(x - lang * 1.6, y, lang * 3.2, h * .8); c.clip(); c.translate(0, 2 * y); c.scale(1, -1); c.globalAlpha = ein * .30; c.translate(0, y * .3); c.scale(1, .7); bild(c); c.restore(); }
   c.save(); c.beginPath(); c.rect(x - lang * 1.8, y - h - lang, lang * 3.6, h + lang + .3); c.clip(); c.globalAlpha = ein; bild(c); c.restore();
   c.save(); c.globalAlpha = ein * da; c.lineCap = "round"; const w = lang * (z.b === "schauen" ? .17 : .40);
@@ -124,7 +124,7 @@ function wasser(c, st, z, lang, h, ein, bild) {
 }
 /* Eingang eines Baus: dunkles Loch mit ausgeworfener Erde. Liegt da, solange der Bewohner unterwegs ist */
 function bau(c, st, b, a) {
-  const li = st.h.licht, F = (f, o) => `rgba(${f.map((v, i) => Math.round(v * Math.min(1, li[i] * .92 + .04)))},${o})`, w = b.w, erde = st.meer ? [214, 196, 156] : st.jahr === "winter" ? [196, 200, 208] : [142, 114, 80]; c.save(); c.globalAlpha = a; c.translate(b.x, b.y); c.rotate(b.rot);
+  const li = (st.tl || st.h.licht), F = (f, o) => `rgba(${f.map((v, i) => Math.round(v * Math.min(1, li[i] * .92 + .04)))},${o})`, w = b.w, erde = st.meer ? [214, 196, 156] : st.jahr === "winter" ? [196, 200, 208] : [142, 114, 80]; c.save(); c.globalAlpha = a; c.translate(b.x, b.y); c.rotate(b.rot);
   c.fillStyle = F(erde.map(v => v * .82), .9); c.beginPath(); c.ellipse(0, w * .10, w * 1.02, w * .30, 0, 0, 7); c.fill(); c.fillStyle = F(erde, .95); c.beginPath(); c.ellipse(-w * .06, w * .16, w * .84, w * .21, 0, 0, 7); c.fill();
   const G = c.createLinearGradient(0, -w * .22, 0, w * .14); G.addColorStop(0, F([26, 20, 15], 1)); G.addColorStop(1, F([66, 50, 36], 1)); c.fillStyle = G; c.beginPath(); c.ellipse(0, 0, w * .56, w * .19, 0, 0, 7); c.fill(); c.restore();
 }
