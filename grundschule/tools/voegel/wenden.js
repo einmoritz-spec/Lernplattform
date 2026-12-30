@@ -1,3 +1,4 @@
+/* Altes Modell. Die Bilder der Startseite kommen aus dem 3D-Modell: tools/vogel3d/blatt.js */
 /* Backt die Bilder für das Wenden im Flug: node wenden.js [art …]   (ohne Angabe: alle Arten mit Flügeln, schneller geht es mit vier Aufrufen nebeneinander, je ein Teil der Arten)
    Je Art entsteht ../../bilder/voegel/<id>-d.webp mit dem ganzen Flügelschlag in mehreren Richtungen, dazu <id>-d.json:
    { f, r: [Gier je Richtung], b: { "<Richtung>.<Schlagbild 0–7, 8 = Gleiten>": [x, y, breite, hoehe, ankerX, ankerY] }, s Stempel, g Blattgröße }

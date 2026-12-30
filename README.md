@@ -119,7 +119,7 @@ Beim Heranzoomen liegt der Vogel vor demselben Baum: `st.ohneBaum` ist die Lands
 
 **Wie viele Tiere?** Der Regler in den Einstellungen (`gsp.szene.menge`, 1 bis 5, Mitte ist der Normalfall) wirkt über `Szene.viel()` auf Vögel und Säugetiere: `zahl` streckt die Höchstzahl, `oft` die Wahrscheinlichkeit eines Besuchs, `neues` die Begegnungen, `dauer` die Länge der Fenster. Bis Stufe 3 bleibt jedes Tier mindestens 15 Minuten, ab Stufe 4 kürzer. Kanäle mit `stufe` gibt es erst ab dieser Stufe.
 
-Die Bilder in `bilder/voegel/` sind aus eigenen räumlichen Modellen mit einzelnen Federn gebacken: `tools/voegel/LIES_MICH.md` erklärt, wie eine Art beschrieben, angesehen und mit `node tools/voegel/backen.js <art>` neu gebacken wird. Test: `tools/test/startseite_voegel_test.js` (Port 8765) rechnet ganze Tage durch.
+Die Bilder in `bilder/voegel/` sind aus eigenen räumlichen Modellen mit einzelnen Federn gebacken: `tools/voegel/LIES_MICH.md` erklärt, wie eine Art beschrieben und angesehen wird, `tools/vogel3d/LIES_MICH.md`, wie daraus das 3D-Modell entsteht. Nah- und Fernansicht kommen beide aus dem 3D-Modell, die Einzelbilder rechnet `node tools/vogel3d/blatt.js <art>`. Test: `tools/test/startseite_voegel_test.js` (Port 8765) rechnet ganze Tage durch.
 
 ### Heranzoomen und Raten
 Antippen zeigt nicht mehr gleich den Namen. Die Kamera fährt in knapp zwei Sekunden hin, dann kommt die Frage mit einem Strich je Buchstabe, „Tipp“ (erst der Anfangsbuchstabe, höchstens die Hälfte) und „Auflösen“. In die Sammlung kommt die Art erst beim Auflösen. Schließen, Esc und Zurück fahren wieder hinaus.
