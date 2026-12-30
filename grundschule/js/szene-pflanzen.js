@@ -88,6 +88,7 @@ function setzen(s) {
     for (let i = 0; i < n; i++) {
       const breit = Math.sqrt(n) * PX(Math.min(t.a.h, 60)) * .33 * S * g0, a = w() * TAU, q = Math.sqrt(w()); let x = x0 + cos(a) * q * breit * 1.5, y = y0 + sin(a) * q * breit * (weit ? .3 : .55); const r = Array.from({ length: 40 }, w), kl = .8 + w() * .36, f = w(), nei = (w() - .5) * .42;
       if (s.alpen && weit) for (const f of s.felsen) if (x > f[0] && x < f[1] && y > f[2] && y < f[3]) y = f[3] + 2 * S;   // nie mitten auf einem Felsen
+      if (s.alpen && t.a.ort !== "nass") { const T = s.teich, q = 1 - ((x - T.x) / T.rx / 1.08) ** 2, e = q > 0 ? T.ry * 1.12 * Math.sqrt(q) + 4 * S : 0; if (Math.abs(y - T.y) < e) y = T.y + e; }   // und nicht im Bergsee
       if (x < -6 || x > B + 6) continue; if (weit) { const b = s.weg?.(y); if (b && Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else {
         /* Der ganze Fuß steht auf dem Boden, nicht nur die Mitte: am Seeufer landeinwärts rücken, bis links und rechts Land ist */
         const fuss = FUSS(t.a.h) * S, land = x => Math.max(s.boden(x - fuss), s.boden(x), s.boden(x + fuss)) + (s.meer ? 7 : 5) * S, tief = x => vorn(x) + (s.held ? (wiese ? 0 : -14) : 2);

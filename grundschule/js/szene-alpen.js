@@ -19,9 +19,12 @@ function hole(n, dann) {
 }
 const namen = st => { const k = st.held ? "-k" : "", { a, b } = lage(st); return [`berge-${st.jahr}${k}`, `ao${k}`, `dunst${k}`, `licht-${a}${k}`, `licht-${b}${k}`]; };
 const mattenNamen = st => { const w = st.jahr === "winter" ? "-w" : "", k = st.matte.hk ? "-k" : "", { a, b } = lage(st); return [`matte-${st.jahr}${k}`, `matte-ao${w}${k}`, `matte-licht-${a}${w}${k}`, `matte-licht-${b}${w}${k}`, `matte-fels${w}${k}`]; };
-let bestellt = 0;
-/* true, wenn alle Bilder da sind (oder nicht kommen) */
-function bilder(st, dpr, dann) { const L = [...namen(st), ...mattenNamen(st)], nr = ++bestellt, e = L.map(n => hole(n, () => { if (nr === bestellt && L.every(n => geholt.get(n)?.fertig)) dann(); })); return e.every(x => x.fertig); }
+let wartet = null;
+/* true, wenn alle Bilder da sind (oder nicht kommen). Sonst meldet sich dann(), sobald die zuletzt gewünschten da sind, auch wenn sie schon eine frühere Zeichnung bestellt hat */
+function bilder(st, dpr, dann) {
+  const L = [...namen(st), ...mattenNamen(st)], da = () => L.every(n => geholt.get(n)?.fertig), e = wartet = { da, dann }; for (const n of L) hole(n, () => { const w = wartet; if (w?.da()) { wartet = null; w.dann(); } });
+  if (!da()) return false; if (wartet === e) wartet = null; return true;
+}
 
 /* ---------- Berge im Licht der Uhrzeit ---------- */
 const LIN = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 2.2), QUAD = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 2), HIMMEL = Float32Array.from({ length: 256 }, (_, i) => (i / 255) ** 1.35);
