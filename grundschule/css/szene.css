@@ -10,8 +10,8 @@
 #szHimmel>.sz-pf{opacity:0}
 
 /* Alles Gezeichnete blendet zusammen ein, sobald es vollständig ist (szene.js, oeffne): Landschaft, Himmel, Pflanzen, Tiere, Schnee, Zeichen der Feste */
-#szHimmel:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:0;transition:opacity .9s ease-out}
-#szHimmel.da:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-pf,.sz-ti,.sz-le){opacity:1}
+#szHimmel:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-sf,.sz-pf,.sz-ti,.sz-le){opacity:0;transition:opacity .9s ease-out}
+#szHimmel.da:not(.schlicht)>:is(.sz-ge,.sz-wo,.sz-la,.sz-me,.sz-gr,.sz-sf,.sz-pf,.sz-ti,.sz-le){opacity:1}
 body.sz-wartet :is(.sz-kappe,.sz-fest,#szVorn){opacity:0!important}
 .sz-kappe,.sz-fest,#szVorn{transition:opacity .9s ease-out}
 /* Flächen vom Laden (szene-grund.js): bleiben darunter stehen, bis alles eingeblendet ist */
