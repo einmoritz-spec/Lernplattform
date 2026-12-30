@@ -33,7 +33,7 @@ function sonne(d) {
 const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
 
 /* Landschaften. Neue Landschaft: hier eintragen, dann erscheint sie in den Einstellungen und wird mit ausgelost. da: Datei geladen? */
-const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }];
+const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }, { id: "fluss", n: "Fluss", da: () => vorab || !!window.SzFluss }];
 /* Ohne feste Wahl lost das Datum die Landschaft aus: neu laden ändert nichts, dieselbe darf auch mehrere Tage bleiben */
 const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.imul(Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), 0x9E3779B1); h = Math.imul(h ^ h >>> 15, 0x85EBCA6B); h = Math.imul(h ^ h >>> 13, 0xC2B2AE35); return L[((h ^ h >>> 16) >>> 0) % L.length].id; };
 
@@ -78,8 +78,8 @@ function stell(d, ein, feste = []) {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald";   // meer: szene-kueste.js, wald: szene-wald.js
-  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald", fluss = ort === "fluss";   // meer: szene-kueste.js, wald: szene-wald.js
+  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, fluss, trocken: wiese || wald || fluss, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : fluss ? 40 : 0) : Math.round(hoch * (meer ? .785 : wald || fluss ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02;
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
@@ -95,7 +95,7 @@ function lage() {
   st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
   st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
-  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st);
+  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st); if (st.fluss) fluss.lage(st);
   /* Feldweg: von der Kirchentür in einem Bogen bis zum unteren Bildrand, nach vorn breiter */
   if (st.wiese) { const x0 = st.haus() * B, y0 = wl + 3 - HUEGEL[3](x0, S, B), q = Math.min(B * (handy ? .30 : .27), (H - y0) * 2); st.weg = y => { const t = klemm((y - y0) / (H - y0)), u = t ** .8; return { x: x0 - q * (weich(.04, .95, u) - .08 * Math.sin(u * Math.PI * 2) * u), b: S * (5 + (handy ? 50 : 74) * t ** 1.2), t }; }; st.weg.von = y0; }
 }
@@ -253,6 +253,23 @@ const ferne = (x, S, B) => S * (20 + 46 * Math.abs(x / B - .5) + 30 * fbm(x / S 
 return { lage, meter, ferne, offen, LUECKE };
 })();
 
+/* ---------- Fluss aus der Nähe: Maße der gerechneten Bilder (tools/fluss/szene.py, FORMAT und ST), gezeichnet wird in szene-fluss.js ---------- */
+const fluss = (() => {
+const STAND = 3;
+/* W, H Bildmaße, m Punkte je Meter an der Scheibe (3 m entfernt), wl Wasserlinie, yh Horizont, steine: u, Entfernung, Größe, Schaum */
+const FORMAT = /*FORMAT*/{"breit":{"W":1600,"H":900,"m":380,"wl":720,"yh":585,"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]},"hoch":{"W":430,"H":470,"m":220,"wl":352,"yh":274,"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]}}/**/;
+for (const id in FORMAT) { const K = FORMAT[id]; K.id = id; K.f = K.m * 3; K.auge = (K.wl - K.yh) / K.m; }
+const format = st => FORMAT[st.held ? "hoch" : "breit"] || FORMAT.breit;
+function lage(st) {
+  const K = format(st), k = Math.max(st.breit / K.W, st.held ? 0 : st.hoch / K.H, st.held ? st.breit / K.W : 0), x0 = (st.breit - K.W * k) / 2, y0 = st.wl - K.wl * k;
+  /* k Vergrößerung, x0 und y0 linke obere Ecke des Bilds. ort(u, Y, z): Punkt in Metern → Seite; meter(y): Punkte je Meter auf dem Wasser in Höhe y */
+  st.fluss = { K, k, x0, y0, aus: [22], scheibe: K.m * k, horizont: y0 + K.yh * k, ort: (u, Y, z = 0) => ({ x: x0 + K.W * u * k, y: y0 + (K.yh + K.f * (K.auge - z) / Y) * k, m: K.f / Y * k }) };
+  st.boden = st.ufer = () => st.wl; st.sitze = [];
+}
+const meter = (st, y) => Math.max(1, Math.min(st.fluss.scheibe, (y - st.fluss.horizont) / st.fluss.K.auge));
+return { FORMAT, STAND, format, lage, meter };
+})();
+
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
 const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
 function ton() {
@@ -317,6 +334,8 @@ const FLAECHEN = {
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
       { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
+  fluss: st => { const P = st.fluss, y = P.horizont, W = { fruehling: ["#6f8f5c", "#7f9a70", "#8a8a68"], sommer: ["#4f6f45", "#6f8a66", "#86825f"], herbst: ["#93804a", "#8c8560", "#84795a"], winter: ["#a9b0b4", "#a3b2ba", "#8d9a98"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2;
+    return [{ oben: x => y - 40 * st.s - 330 * st.s * weich(.45, 1, rand(x)) * (.8 + .4 * rausch(x / 60, 3)), f: [W[0], W[0]], hoehe: 300 * st.s, dunst: [.3, .3], tiefe: .6 }, { oben: x => y + 6 - 40 * weich(.7, 1, rand(x)), f: [W[1], W[1]], hoehe: 200, dunst: [.2, .1], tiefe: .9, unten: st.hoch }, { oben: () => st.wl, f: [W[1], W[2]], hoehe: st.hoch - st.wl, tiefe: 1, dunst: [0, 0] }]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
@@ -388,6 +407,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();
