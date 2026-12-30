@@ -14,8 +14,8 @@ async function datei(n) {
   if (da.has(n)) return da.get(n); const p = (async () => { const r = await fetch(ORT + "arten/" + n + ".js").catch(() => null); if (!r?.ok) return false; const m = /braucht: ([a-z0-9_ -]+)/.exec((await r.text()).slice(0, 400)); if (m) for (const b of m[1].trim().split(/\s+/)) await datei(b); return lade("arten/" + n + ".js"); })(); da.set(n, p); return p;
 }
 async function hole(id) {
-  if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } for (const f of ["allgemein", "grundformen", "_kleid"]) await datei(f);
-  const [a, ...r] = id.split("-"); await datei(a); if (r.length && !ARTEN[id]) await datei(id); for (let i = 0; i < r.length && !ARTEN[id]; i++) await datei([a, ...r.slice(0, i + 1)].join("_")); if (!ARTEN[id] && r.length > 1) await datei(a + "_" + r.at(-1)); return ARTEN[id];
+  if (!bereit) { ["motor", "helfer", "schlank"].forEach(f => lade(f + ".js")); bereit = true; } for (const f of ["allgemein", "grundformen", "_kleid"]) await datei(f);
+  const [a, ...r] = id.split("-"); await datei(a); if (r.length && !ARTEN[id]) await datei(id); for (let i = 0; i < r.length && !ARTEN[id]; i++) await datei([a, ...r.slice(0, i + 1)].join("_")); if (!ARTEN[id] && r.length > 1) await datei(a + "_" + r.at(-1)); return schlankeArt(id, ARTEN[id]);
 }
 const flach = P => { const F = new Float32Array(P.length * 6); P.forEach((v, i) => { F.set(v.p, i * 6); F.set(v.n, i * 6 + 3); }); return F; };
 const modelle = new Map(), SCHLAEGE = 12;
@@ -23,7 +23,7 @@ const modelle = new Map(), SCHLAEGE = 12;
 self.TIERE = {}; self.tier = (id, a) => TIERE[id] = a; let tiereDa = null;
 const tiereMotor = () => { if (!tiereDa) { tiereDa = new Set(); ["motor", "bilder"].forEach(f => lade("../tiere/" + f + ".js")); } };
 async function saeugetier(nr, id, haltung) {
-  if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } tiereMotor();
+  if (!bereit) { ["motor", "helfer", "schlank"].forEach(f => lade(f + ".js")); bereit = true; } tiereMotor();
   const art = id.split("-")[0]; for (const f of [art, ...(/-jung/.test(id) && art === "reh" ? ["reh_kitz"] : [])]) if (!tiereDa.has(f)) { tiereDa.add(f); lade("../tiere/arten/" + f + ".js"); }
   const a = TIERE[id]; if (!a) throw new Error("kein Modell für " + id); const v = new Tier(a), H = a.haltungen, h = aufBoden(v, voll(a, H[haltung] || H.ruhe)), { D, I, mitte, T } = v.bauen(h), n = D.length / 24, B = new Float32Array(n);
   /* Mittellinie zum Drehen von Hals und Kopf: 0–9 Rumpf (atmet), 10–14 vom Halsansatz zum Kopfgelenk */
@@ -35,7 +35,7 @@ async function saeugetier(nr, id, haltung) {
 }
 self.onmessage = async ({ data: { nr, id, art, grob } }) => {
   try {
-    if (art === "vorab") { if (!bereit) { ["motor", "helfer"].forEach(f => lade(f + ".js")); bereit = true; } tiereMotor(); return self.postMessage({ nr, FS, FELL: typeof FS_FELL === "string" ? FS_FELL : null }); }
+    if (art === "vorab") { if (!bereit) { ["motor", "helfer", "schlank"].forEach(f => lade(f + ".js")); bereit = true; } tiereMotor(); return self.postMessage({ nr, FS, FELL: typeof FS_FELL === "string" ? FS_FELL : null }); }
     if (id.startsWith("tier/")) return await saeugetier(nr, id.slice(5), art.split(":")[1]);
     const a = await hole(id); if (!a) throw new Error("kein Modell für " + id); let v = modelle.get(id); if (!v) { v = new Vogel(a, grob ? .55 : .85); modelle.set(id, v); if (modelle.size > 3) modelle.delete(modelle.keys().next().value); }
     const imLoch = art.startsWith("loch:") && a.bilder && a.bilder([]).find(b => b.id === art.slice(5)), h0 = a.haltungen, fliegt = art === "flug" && a.offen, gleit = a.gleiten || { arm: 9, hand: -5, pfeil: 2, pfeilHand: 14, biegung: .05 }, h = fliegt ? { ...h0.flug, fluegel: gleit } : { ...(imLoch ? imLoch.haltung : art !== "wasser" && h0.sitz || h0.ruhe) }, tief = art === "sitz" && a.bein && !a.bein.schwimm ? a.bein.lauf * (a.laenge < 30 ? .42 : .2) : 0, gier = h.gier || 0; if (!imLoch) h.gier = 0; delete h.fisch; h.lid = 0; if (tief) { h.greift = true; h.bein = [0, 1].map(i => ({ ...h.bein?.[i], y: (h.bein?.[i]?.y || 0) + tief })); }   // sitzt: Bauch tief über dem Ast, Zehen greifen
