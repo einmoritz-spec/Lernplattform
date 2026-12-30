@@ -16,7 +16,7 @@ const { chromium } = require("playwright"), fs = require("fs"), datei = __dirnam
         const la = Szene.land(), q = la.width / st.breit, D = la.getContext("2d").getImageData(0, 0, la.width, la.height).data, li = SzGrund.liste(st), { L, hor } = st.ton, gegen = st.h.tief, wi = st.jahr === "winter";
         li.forEach((e, nr) => { const lage = SzGrund.verlauf(e), s = 1 - (wi ? .16 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], P = [];
           for (const [x, y0] of lage.U) { if (x < 2 || x > st.breit - 2) continue; const bis = Math.min(lage.unten - 1, ...li.slice(nr + 1).map(z => z.oben(x) - 8 * st.s)); for (let y = Math.max(y0 + 4, 0); y < bis; y += 2) { const i = (Math.floor(y * q) * la.width + Math.floor(x * q)) * 4; if (D[i + 3] < 250) continue; const t = (y - lage.o0) / e.hoehe, d = da + (db - da) * Math.max(0, Math.min(1, (t - .1) / .9)); P.push([t, ...[0, 1, 2].map(k => (D[i + k] - hor[k] * d) / (1 - d) / (L[k] * s))]); } }
-          if (P.length < 40) return; const n = P.length, mt = P.reduce((a, p) => a + p[0], 0) / n, m = [1, 2, 3].map(k => P.reduce((a, p) => a + p[k], 0) / n), v = P.reduce((a, p) => a + (p[0] - mt) ** 2, 0), sp = Math.max(...P.map(p => p[0])) - Math.min(...P.map(p => p[0])), b = [1, 2, 3].map(k => sp < .4 ? 0 : P.reduce((a, p) => a + (p[0] - mt) * p[k], 0) / v); aus[e.platz] = [hex(m.map((c, k) => c - b[k] * mt)), hex(m.map((c, k) => c + b[k] * (1 - mt)))]; });
+          if (P.length < 40) return; const n = P.length, mt = P.reduce((a, p) => a + p[0], 0) / n, m = [1, 2, 3].map(k => P.reduce((a, p) => a + p[k], 0) / n), v = P.reduce((a, p) => a + (p[0] - mt) ** 2, 0), sp = Math.max(...P.map(p => p[0])) - Math.min(...P.map(p => p[0])), b = [1, 2, 3].map(k => sp < .4 || !e.platz ? 0 : P.reduce((a, p) => a + (p[0] - mt) * p[k], 0) / v); aus[e.platz] = [hex(m.map((c, k) => c - b[k] * mt)), hex(m.map((c, k) => c + b[k] * (1 - mt)))]; });
         return aus;
       }
       for (const e of SzGrund.liste(st)) {
@@ -31,6 +31,6 @@ const { chromium } = require("playwright"), fs = require("fs"), datei = __dirnam
     (raus[ort] ||= {})[jahr] = f;
   }
   await b.close();
-  const alt = fs.readFileSync(datei, "utf8"), vorher = eval("(" + /\/\*FARBE\*\/([\s\S]*?)\/\*\*\//.exec(alt)[1] + ")"), neu = "/*FARBE*/{\n" + Object.entries(raus).map(([o, j]) => [o, Object.keys(j.winter).length ? j : vorher[o] || j]).filter(([, j]) => Object.keys(j.winter).length).map(([o, j]) => `  ${o}: {\n` + Object.entries(j).map(([k, f]) => `    ${k}: ${JSON.stringify(Array.from({ length: Math.max(...Object.keys(f)) + 1 }, (_, i) => f[i] || vorher[o]?.[k]?.[i] || 0))},`).join("\n") + "\n  },").join("\n") + "\n}/**/";
+  const alt = fs.readFileSync(datei, "utf8"), vorher = eval("(" + /\/\*FARBE\*\/([\s\S]*?)\/\*\*\//.exec(alt)[1] + ")"), neu = "/*FARBE*/{\n" + Object.entries({ ...vorher, ...raus }).map(([o, j]) => [o, Object.keys(j.winter).length ? j : vorher[o] || j]).filter(([, j]) => Object.keys(j.winter).length).map(([o, j]) => `  ${o}: {\n` + Object.entries(j).map(([k, f]) => `    ${k}: ${JSON.stringify(Array.from({ length: Math.max(...Object.keys(f)) + 1 }, (_, i) => f[i] || vorher[o]?.[k]?.[i] || 0))},`).join("\n") + "\n  },").join("\n") + "\n}/**/";
   fs.writeFileSync(datei, alt.replace(/\/\*FARBE\*\/[\s\S]*?\/\*\*\//, () => neu)); console.log(neu);
 })();
