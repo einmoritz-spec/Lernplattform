@@ -2,27 +2,31 @@
 "use strict";
 const { bau, auf, M, schnurr } = require("../koerper.js");
 const mi = (a, b, t) => a + (b - a) * t, gl = (x, m, b) => Math.exp(-Math.pow((x - m) / b, 2));
-const KX = 11.6, KY = 28.8, k = (u, w, ...r) => [KX + u, KY + w, ...r];
+/* Kopf in eigenen Maßen (u nach vorn, w nach oben), dann um das Kopfgelenk nach unten geneigt */
+const NEIG = -.17, CO = Math.cos(NEIG), SI = Math.sin(NEIG), KX = 11.6, KY = 28.8, k = (u, w, ...r) => [KX + u * CO - w * SI, KY + u * SI + w * CO, ...r];
+/* Mundspalte als Gerade zwischen zwei Punkten am Kopf */
+const gerade = (a, b) => x => a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]);
 /* Tupfen: ein Punkt je Rasterzelle, zufällig verschoben. 1 = mitten im Fleck */
 const zuf = (i, j, m) => { let h = Math.imul(i, 374761393) + Math.imul(j, 668265263) + Math.imul(m, 1274126177) | 0; h = Math.imul(h ^ h >>> 13, 1274126177); return ((h ^ h >>> 16) >>> 0) / 4294967296; };
 const tupfen = (x, y, seite, g, r) => { const X = x / g, Y = y / g, i0 = Math.floor(X), j0 = Math.floor(Y); let b = 9; for (let i = i0 - 1; i <= i0 + 1; i++) for (let j = j0 - 1; j <= j0 + 1; j++) { const a = i + .2 + .6 * zuf(i, j, seite), c = j + .2 + .6 * zuf(i, j, seite + 7), q = .7 + .5 * zuf(i, j, seite + 13); b = Math.min(b, Math.hypot((X - a) * .8, Y - c) / q); } return auf(r * 1.25, r * .8, b); };
 /* Pinsel: jedes Ohr trägt ein lockeres Büschel dünner schwarzer Haare */
-const pinsel = [1, -1].flatMap(s => [-.5, -.32, -.15, 0, .15, .32, .5].map((q, i) => ({ einzeln: 1, k: s > 0 ? "ohrR" : "ohrL", farbe: [34, 28, 26], p: [k(.9 + q * .5, 6.1, (4.15 + q * .1) * s), k(.75 + q * .8, 6.9, (4.45 + q * .2) * s), k(.5 + q * 1.1, 7.6 - Math.abs(q) * .5, (4.6 + q * .3) * s), k(.1 + q * 1.5, 8.5 - Math.abs(q) * 1.5 - i % 2 * .25, (4.6 + q * .4) * s)], r: [.17, .15, .09, .015] })));
+const k0 = (u, w, z) => { const o = k(.35, 4.15); return [o[0] + u - 1, o[1] + w - 4.15, z - Math.sign(z) * .15]; };
+const pinsel = [1, -1].flatMap(s => [-.5, -.32, -.15, 0, .15, .32, .5].map((q, i) => ({ einzeln: 1, k: s > 0 ? "ohrR" : "ohrL", farbe: [34, 28, 26], p: [k0(.9 + q * .5, 6.1, (4.15 + q * .1) * s), k0(.75 + q * .8, 6.9, (4.45 + q * .2) * s), k0(.5 + q * 1.1, 7.6 - Math.abs(q) * .5, (4.6 + q * .3) * s), k0(.1 + q * 1.5, 8.5 - Math.abs(q) * 1.5 - i % 2 * .25, (4.6 + q * .4) * s)], r: [.17, .15, .09, .015] })));
 module.exports = bau({
   name: "Luchs", latein: "Lynx lynx", laenge_cm: 95, massstab: 2.2, bauart: "hund",
-  rumpf: [[-19.2, 26.2, 21.4, 2.1], [-16.8, 28.4, 18.6, 3.7], [-11.5, 28.8, 17.4, 4.1], [-5, 27.7, 15.9, 4.3], [1, 26.8, 14.6, 4.5], [5.5, 26.9, 14.1, 4.4], [9, 25.6, 15.6, 3.6]],
+  rumpf: [[-19.2, 26.2, 21.4, 2.1], [-16.8, 28.4, 18.6, 3.7], [-11.5, 28.8, 17.4, 4.1], [-5, 28.1, 15.9, 4.3], [1, 27.5, 14.6, 4.5], [5.5, 27.4, 14.1, 4.4], [9, 25.6, 15.6, 3.6]],
   hals: [[5, 22.0, 5.0, 3.7], [8.4, 24.6, 5.1, 4.2], [11.5, 27.6, 4.3, 4.0]], kopfgelenk: [KX, KY],
-  kopf: [k(.9, .5, 2.9, 3.5), k(2.9, .7, 3.0, 4.0), k(4.5, .50, 2.75, 3.5), k(5.9, -.10, 2.35, 2.4), k(6.9, -.72, 1.85, 1.9), k(7.7, -1.05, 1.42, 1.55)],
-  backen: [k(2.4, -1.7, 3.3), [2.0, 3.1, 2.0], -8], nase: [k(8.75, -.50), [.42, .40, .80], -28], nasenfarbe: [92, 62, 54],
-  maul: { x: KX + 7.2, y: x => KY - 2.52 + .24 * (x - KX - 7.2), kinn: KX + 7.75, dick: .72, linie: [92, 70, 60], zunge: [k(7.3, -2.75, 0), [.8, .16, .45]] },
-  ohr: { ort: k(1.0, 4.2, 3.35), hoch: 2.55, breit: 2.4, dick: .32, neig: -2, aus: 20, dreh: 46, spitz: 1.05, fein: .62 },
-  auge: { ort: k(5.75, .85, 1.78), r: 1.08, tief: .72, iris: [142, 110, 58], ring: [14, 11, 10], um: [140, 116, 94], richt: [.90, .10, .43], lid: .06, schraeg: .16, weite: 1.1, pupille: .38, ho: [120, 94, 70], hu: [150, 128, 106], braue: 1.0 },
-  vorn: { g: [[6.6, 21.4, 2.3], [4.2, 15.4, 2.7], [5.4, 6.8, 2.7], [6.0, 1.1, 2.95]], r: [3.6, 2.6, 1.85, 1.75], fuss: "pfote", lang: 2.9, breit: 1.8 },
-  hinten: { g: [[-14.2, 23.6, 2.3], [-9.6, 16.0, 3.0], [-17.4, 9.2, 2.9], [-15.0, 1.1, 3.0]], r: [5.1, 3.3, 1.75, 1.7], flach: .62, fuss: "pfote", lang: 2.9, breit: 1.75 },
+  kopf: [k(.9, .5, 2.9, 3.6), k(2.9, .6, 2.95, 4.1), k(4.6, .30, 2.70, 3.7), k(6.2, -.24, 2.25, 2.85), k(7.4, -.80, 1.86, 2.35), k(8.2, -1.05, 1.52, 2.0)],
+  backen: [k(2.2, -1.7, 3.2), [2.0, 3.0, 2.0], -18], nase: [k(9.1, -.24), [.50, .48, .80], -36], nasenfarbe: [94, 65, 57],
+  maul: { x: k(7.7, -2)[0], y: gerade(k(7.7, -2.62), k(9.0, -2.0)), kinn: k(8.25, -2.6)[0], dick: .78, breit: .68, linie: [104, 80, 69], zunge: [k(7.5, -2.75, 0), [.7, .15, .4]] },
+  ohr: { ort: k(.35, 4.15, 3.2), hoch: 2.6, breit: 2.1, dick: .36, neig: -2, aus: 20, dreh: 46, spitz: 1.0, fein: .7 },
+  auge: { ort: k(5.6, .75, 1.82), r: 1.16, tief: .84, iris: [168, 132, 66], ring: [14, 11, 10], um: [140, 116, 94], richt: [.90, .10, .43], lid: .13, schraeg: .20, weite: 1.1, pupille: .36, ho: [138, 117, 95], hu: [158, 141, 120], braue: .15, lidrand: .03 },
+  vorn: { g: [[6.6, 21.4, 2.3], [4.2, 15.4, 2.7], [5.4, 6.8, 2.7], [6.0, 1.1, 2.95]], r: [3.6, 2.6, 1.85, 1.75], fuss: "pfote", lang: 2.05, breit: 1.8 },
+  hinten: { g: [[-14.2, 23.6, 2.3], [-9.6, 16.0, 3.0], [-17.4, 9.2, 2.9], [-15.0, 1.1, 3.0]], r: [5.1, 3.3, 1.75, 1.7], flach: .62, fuss: "pfote", lang: 2.05, breit: 1.75 },
   mittelfuss: [.35, .55],
   schwanz: { g: [[-18.9, 25.2, 0], [-20.4, 24.0, 0], [-21.5, 22.4, 0], [-22.3, 20.8, 0], [-22.8, 19.3, 0], [-23.0, 18.0, 0]], r: [1.2, 1.25, 1.25, 1.25, 1.2, .8] },
-  fein: { pfote: 12, netz: [.52, .34, .22] }, schnurr: schnurr(KX + 8.1, KY - 1.35, 1.55, 20, 4.4), horn: pinsel,
-  teile: [{ k: "kopf", e: [k(7.85, -1.48, .80), [1.0, .86, 1.0], 0], w: .4, s: 1 }, { k: "kopf", e: [k(4.9, 1.75, 1.8), [1.1, .5, 1.0], -24], w: .8, s: 1 }],
+  fein: { pfote: 12, netz: [.52, .34, .22] }, schnurr: schnurr(...k(8.3, -1.4), 1.95, 20, 4.4), horn: pinsel,
+  teile: [{ k: "kopf", e: [k(4.5, -2.15, 0), [2.9, 1.75, 1.9], -12], w: 1 }, { k: "kopf", e: [k(8.2, -1.40, .98), [1.05, .98, 1.12], -12], w: .4, s: 1 }, { k: "kopf", e: [k(1.0, -3.8, 3.1), [.9, 1.5, .75], 14], w: 1.2, s: 1 }, { k: "kopf", e: [k(4.9, 1.75, 1.8), [1.1, .45, 1.0], -36], w: .8, s: 1 }],
   beinstrich: [19, 13], haarab: .6, kopfmitte: k(3.6, 1.6, 0), mitte: [0, 20, 0], radius: 45,
   fell(p, n, g, z) {
     const [x, y] = p, s = Math.abs(p[2]), S = p[2] > 0 ? 1 : 2, r = z.rauschen, f = (r(1) - .5) * .8, o = auf(-.35, .8, n[1]);
@@ -37,7 +41,7 @@ module.exports = bau({
     if (g.pfote > 0) { l = mi(l, .7, g.pfote); d = mi(d, .42, g.pfote); }
     a = M(a, D, fl); b = M(b, E, fl);
     if (g.schwanz > 0) { const t = z.laengs, w = auf(.50, .58, t + f * .06); a = M(a, M([134, 102, 74], [24, 21, 20], w), g.schwanz); b = M(b, M([186, 150, 114], [40, 35, 33], w), g.schwanz); l = mi(l, 1.7, g.schwanz); d = mi(d, .5, g.schwanz); steif = .3; }
-    if (g.kopf > 0) { const U = x - KX, W = y - KY; let c = [120, 96, 76], h = [166, 138, 112];
+    if (g.kopf > 0) { const U = (x - KX) * CO + (y - KY) * SI, W = (y - KY) * CO - (x - KX) * SI; let c = [122, 103, 85], h = [170, 147, 123];
       const stirn = auf(1.8, 3.2, W); c = M(c, [116, 88, 64], stirn); h = M(h, [162, 130, 100], stirn);
       /* Stirnstreifen */ const str = stirn * auf(2.4, 3.4, U) * Math.max(gl(s, .40, .16), gl(s, 1.05, .17), gl(s, 1.75, .17)) * .85; c = M(c, D, str); h = M(h, E, str);
       /* weiß um Maul, Kinn, unter und über dem Auge, Backenbart grau */
@@ -46,9 +50,9 @@ module.exports = bau({
       /* dunkler Rand innen neben der Nase */ const inn = gl(s, .95, .16) * auf(-.9, -.4, W) * auf(.9, .3, W) * auf(6.4, 7.2, U) * .7; c = M(c, [70, 48, 38], inn); h = M(h, [92, 66, 52], inn);
       /* dunkler Strich vom Auge nach hinten und schwarze Ränder im Backenbart */
       const sr = Math.max(.45 * gl(W, .75 - (5.2 - U) * .38, .24) * auf(5.0, 4.4, U) * auf(1.0, 2.2, U), gl(W, -.75 - (4.6 - U) * .55, .26) * auf(4.7, 4.0, U) * auf(1.0, 2.0, U)) * auf(1.8, 2.5, s) * .85; c = M(c, D, sr); h = M(h, E, sr);
-      /* Schnurrhaarreihen als feine dunkle Punkte */ const pu = auf(7.1, 7.5, U) * auf(8.9, 8.5, U) * Math.max(gl(W, -1.5, .10), gl(W, -1.85, .10)) * .55; c = M(c, D, pu); h = M(h, E, pu);
-      /* heller Ring ums Auge, darin dunkler Lidrand mit Strich zur Nase */ const ra = Math.hypot((U - 6.65) * .85, (W - .95) + (U - 6.65) * .15), hof = gl(ra, 1.45, .34) * auf(1.0, 1.4, s) * mi(.15, .7, auf(1.1, .3, W)), lid = Math.max(auf(1.15, .7, ra) * auf(.9, 1.3, s) * .8, gl(W, .45 - (U - 7.2) * .8, .2) * auf(6.9, 7.3, U) * auf(8.3, 7.8, U) * auf(.9, 1.2, s) * .7); c = M(c, [186, 174, 157], hof); h = M(h, [228, 218, 202], hof); c = M(c, [44, 33, 28], lid); h = M(h, [62, 47, 40], lid);
-      const kn = Math.hypot(U - 8.8, W + .50, s); a = M(a, c, g.kopf); b = M(b, h, g.kopf); l = mi(l, .30 + 1.2 * auf(4.5, 9, kn) + 5.0 * bart * auf(5.5, 9, kn), g.kopf); d = mi(d, .32 + .24 * auf(3, 9, kn), g.kopf); dunkel *= 1 - g.kopf; steif = mi(steif, .2, g.kopf); }
+      /* Schnurrhaarreihen als feine dunkle Punkte */ const pu = auf(7.1, 7.5, U) * auf(8.9, 8.6, U) * Math.max(gl(W, -1.2, .09), gl(W, -1.6, .09)) * .8; c = M(c, D, pu); h = M(h, E, pu);
+      /* heller Ring ums Auge, darin dunkler Lidrand mit Strich zur Nase */ const ra = Math.hypot((U - 6.65) * .85, (W - .95) + (U - 6.65) * .15), hof = gl(ra, 1.45, .34) * auf(1.0, 1.4, s) * mi(.15, .7, auf(1.1, .3, W)), lid = Math.max(auf(1.05, .7, ra) * auf(1.2, 1.6, s) * .5, gl(W, .45 - (U - 7.2) * .8, .2) * auf(6.9, 7.3, U) * auf(8.3, 7.8, U) * auf(.9, 1.2, s) * .7); c = M(c, [186, 174, 157], hof); h = M(h, [228, 218, 202], hof); c = M(c, [44, 33, 28], lid); h = M(h, [62, 47, 40], lid);
+      const kn = Math.hypot(U - 9.15, W + .25, s); a = M(a, c, g.kopf); b = M(b, h, g.kopf); l = mi(l, .30 + 1.2 * auf(4.5, 9, kn) + 5.0 * bart * auf(5.5, 9, kn), g.kopf); if (g.kopf > .5 && U > 2.6 && s < 2.4 && W < -1.4) l = mi(l, .3, auf(2.6, 4.4, U)); d = mi(d, .32 + .24 * auf(3, 9, kn), g.kopf); dunkel *= 1 - g.kopf; steif = mi(steif, .2, g.kopf); }
     return { a, b, l, d, dunkel, steif };
   },
   ohrfell: (rand, innen, y) => innen ? M(M([128, 114, 102], [212, 202, 187], auf(.2, .62, rand)), M([128, 106, 86], [44, 36, 33], auf(.1, .7, y)), auf(.72, .86, rand)) : M(M([84, 68, 56], [160, 148, 132], gl(y, .0, .32) * auf(.95, .5, rand)), [32, 27, 25], auf(.25, .75, y)),
