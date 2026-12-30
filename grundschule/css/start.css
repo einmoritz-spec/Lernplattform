@@ -1,5 +1,7 @@
 /* Startseite (js/start.js): ohne Widgets Datum, Suche und Fächer-Symbole mittig; mit Widgets das Raster und die Fächer als schwebende Leiste unten */
 body.startseite .reiter{visibility:hidden}
+/* die Suchleiste steht auf der Startseite selbst, die Lupe im Kopf wäre doppelt (Taste F bleibt) */
+body.startseite #kSuche{display:none}
 .st-seite{max-width:1680px;margin:0 auto;padding:14px 40px 130px}
 .st-seite svg{width:18px;height:18px;flex:none}
 .st-such{display:flex;align-items:center;gap:11px;height:48px;padding:0 14px 0 18px;border-radius:15px;background:var(--karte);box-shadow:0 0 0 1px rgba(30,38,51,.07);color:var(--hell);font-size:15.5px;font-weight:600;text-align:left}

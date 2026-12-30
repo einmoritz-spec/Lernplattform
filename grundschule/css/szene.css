@@ -92,7 +92,7 @@ body.sz.sz-nacht .st-akt>:not(.st-wplus) svg:first-child{color:#93b6ff}
 body.sz #kopf #kSuche:not(:hover){background:none!important;box-shadow:none!important}
 body.sz .st-akt{position:relative;overflow:visible}
 body.sz.hg-oben-hell:not(.hg-scroll){--hg-kt:#101828}
-body.sz .st-akt>.sz-fest{display:block;height:auto;padding:0;border:0;gap:0;background:none}
+body.sz .st-akt>.sz-fest{display:block;padding:0;border:0;gap:0;background:none}
 body.sz.hg-oben-hell:not(.hg-scroll){--hg-kt2:rgba(16,24,40,.8)}
 body.sz .knoepfe::before,body.sz .knoepfe::after{display:none}
 @media(max-width:600px){#szSag{bottom:22px}}
