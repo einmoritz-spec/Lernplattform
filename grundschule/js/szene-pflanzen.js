@@ -120,17 +120,17 @@ function male(p, d) {
 let tisch;
 /* Wird nach dem Zeichnen der Landschaft aufgerufen, in kurzen Stücken */
 /* false, solange die Bilder der gerade wachsenden Arten noch fehlen. Darauf wartet das Aufblenden kurz (js/szene.js) */
-let offenW = null; const geladen = () => !st || !offenW || offenW !== wuchs;
+let fertigW = null; const geladen = () => !st || !el || fertigW === wuchs;   // fertigW: die Pflanzen, die schon alle gemalt sind. Der Aufbau läuft in Stücken, deshalb zählt erst sein Ende
 function* bauen(s, an) {
   st = s; if (!an || !s.jahr) { weg(); return; } const himmel = document.getElementById("szHimmel"); if (!himmel) return;
   if (!el) { el = document.createElement("canvas"); el.className = "sz-pf"; cx = el.getContext("2d"); } if (!el.isConnected) himmel.insertBefore(el, himmel.querySelector(".sz-aus"));
   const dpr = Math.min(2, devicePixelRatio || 1), oben = Math.max(0, Math.floor((s.wiese || s.wald ? s.wl : Math.min(s.wl, s.ufer(0), s.ufer(s.breit))) - 118 * klemm(s.s, .7, 1.25))), hh = s.hoch - oben; if (el.width !== Math.round(s.breit * dpr) || el.height !== Math.round(hh * dpr)) { el.width = Math.round(s.breit * dpr); el.height = Math.round(hh * dpr); } el.style.cssText = `top:${oben}px;height:${hh}px`; el.oben = oben;
   const d = heute(s.d), k = [d, s.breit, s.hoch, s.wiese, s.meer, s.wald].join(); let alt = d;
   if (k !== key) { key = k; wuchs = setzen(s); samen = []; alt = zuletzt(d); }
-  yield; const lebt = Szene.bewegt() && alt < d, tag = lebt ? alt : d, fertig = () => { neuVon = lebt ? { von: alt, bis: d, t0: 0, n: 0 } : null; malen(0); }, arten = [...new Set(wuchs.map(p => p.t.id))];
+  yield; const lebt = Szene.bewegt() && alt < d, tag = lebt ? alt : d, fertig = () => { fertigW = wuchs; neuVon = lebt ? { von: alt, bis: d, t0: 0, n: 0 } : null; malen(0); }, arten = [...new Set(wuchs.map(p => p.t.id))];
   if (arten.every(id => blaetter[id])) { for (const p of wuchs) { male(p, tag); yield; } return fertig(); }
   /* Bilder fehlen noch: Die Landschaft wartet nicht darauf. Sind sie da, blenden die Pflanzen in einem Zug ein */
-  neuVon = null; malen(0); const w = wuchs; offenW = w; Promise.all(arten.map(hole)).then(async () => { let ab = performance.now(); for (const p of w) { if (wuchs !== w || !st) return; male(p, tag); if (performance.now() - ab > 7) { await new Promise(r => setTimeout(r)); ab = performance.now(); } } if (wuchs !== w || !st) return; fertig(); offenW = null; if (el?.isConnected && Szene.bewegt() && document.querySelector("#szHimmel.da")) el.animate({ opacity: [0, getComputedStyle(el).opacity] }, { duration: 700, easing: "ease-out" }); });
+  neuVon = null; malen(0); const w = wuchs; Promise.all(arten.map(hole)).then(async () => { let ab = performance.now(); for (const p of w) { if (wuchs !== w || !st) return; male(p, tag); if (performance.now() - ab > 7) { await new Promise(r => setTimeout(r)); ab = performance.now(); } } if (wuchs !== w || !st) return; fertig(); if (el?.isConnected && Szene.bewegt() && document.querySelector("#szHimmel.da")) el.animate({ opacity: [0, getComputedStyle(el).opacity] }, { duration: 700, easing: "ease-out" }); });
 }
 /* Seit dem letzten Besuch gewachsen? Dann wächst es beim Öffnen einmal sichtbar nach, höchstens sechs Tage */
 function zuletzt(d) { let v = d; try { v = +localStorage.getItem("szene.blumentag") || d; localStorage.setItem("szene.blumentag", d); } catch { } return v >= d || v < d - 400 ? d : Math.max(v, d - 6); }
