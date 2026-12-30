@@ -32,8 +32,11 @@ function sonne(d) {
 }
 const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
 
+/* In den Bergen an der Baumgrenze liegt bis April Schnee, der Frühling ist kurz, im September beginnt der Herbst */
+const bergJahr = d => { const m = d.getMonth() + 1; return m < 5 || m > 10 ? "winter" : m === 5 || m === 6 && d.getDate() < 15 ? "fruehling" : m < 9 ? "sommer" : "herbst"; };
+
 /* Landschaften. Neue Landschaft: hier eintragen, dann erscheint sie in den Einstellungen und wird mit ausgelost. da: Datei geladen? */
-const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }];
+const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }, { id: "alpen", n: "Berge", da: () => vorab || !!window.SzAlpen }];
 /* Ohne feste Wahl lost das Datum die Landschaft aus: neu laden ändert nichts, dieselbe darf auch mehrere Tage bleiben */
 const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.imul(Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), 0x9E3779B1); h = Math.imul(h ^ h >>> 15, 0x85EBCA6B); h = Math.imul(h ^ h >>> 13, 0xC2B2AE35); return L[((h ^ h >>> 16) >>> 0) % L.length].id; };
 
@@ -78,8 +81,8 @@ function stell(d, ein, feste = []) {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald";   // meer: szene-kueste.js, wald: szene-wald.js
-  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald", alpen = ort === "alpen", hier = alpen ? bergJahr(d) : jahr;   // alpen: szene-alpen.js, meer: szene-kueste.js, wald: szene-wald.js
+  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr: hier, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, alpen, trocken: wiese || wald || alpen, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : alpen ? 34 : 0) : Math.round(hoch * (meer ? .785 : wald || alpen ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02;
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
@@ -95,7 +98,7 @@ function lage() {
   st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
   st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
-  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st);
+  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st); if (st.alpen) alpen.lage(st);
   /* Feldweg: von der Kirchentür in einem Bogen bis zum unteren Bildrand, nach vorn breiter */
   if (st.wiese) { const x0 = st.haus() * B, y0 = wl + 3 - HUEGEL[3](x0, S, B), q = Math.min(B * (handy ? .30 : .27), (H - y0) * 2); st.weg = y => { const t = klemm((y - y0) / (H - y0)), u = t ** .8; return { x: x0 - q * (weich(.04, .95, u) - .08 * Math.sin(u * Math.PI * 2) * u), b: S * (5 + (handy ? 50 : 74) * t ** 1.2), t }; }; st.weg.von = y0; }
 }
@@ -253,6 +256,22 @@ const ferne = (x, S, B) => S * (20 + 46 * Math.abs(x / B - .5) + 30 * fbm(x / S 
 return { lage, meter, ferne, offen, LUECKE };
 })();
 
+/* ---------- Alpen: Lage der Berge und der Matte davor (gezeichnet wird in szene-alpen.js) ---------- */
+const alpen = (() => {
+/* Das Bergbild (tools/alpen) ist MB breit und MH hoch, die Scharte liegt bei MITTE. KAMM: Höhe des Grats von oben alle 40 Bildpunkte */
+const MB = 2600, MH = 712, MITTE = 1390, KAMM = [33, 25, 30, 3, 13, 48, 44, 33, 76, 117, 121, 110, 128, 141, 118, 86, 70, 48, 29, 52, 66, 58, 112, 150, 157, 155, 162, 167, 174, 123, 116, 101, 100, 123, 165, 236, 264, 224, 189, 156, 123, 139, 140, 111, 100, 118, 96, 83, 102, 85, 81, 120, 100, 79, 96, 78, 70, 78, 110, 98, 122, 105, 150, 215, 221, 221];
+function lage(st) {
+  const { held, handy, wl, s: S, breit: B, hoch } = st, D = hoch - wl;
+  /* k: Bildpunkte der Seite je Bildpunkt des Bergbilds. Schmale Fenster zeigen die Mitte mit der Scharte */
+  const k = held ? Math.max(B / 1660, wl * .00088) : Math.max(B / MB, hoch * (handy ? .00054 : .00061)), x0 = klemm(B * .5 - MITTE * k, B - (held ? 2240 : MB) * k, held ? -560 * k : 0);
+  st.berg = { k, x0, y0: wl + D * .16 - MH * k, MB, MH, grat: x => { const u = klemm((x - x0) / k, 0, MB - 1) / 40, i = Math.floor(u); return wl + D * .16 - (MH - (KAMM[i] + (KAMM[i + 1] - KAMM[i]) * (u - i))) * k; } };
+  /* Kante der Schulter, auf der man steht: dahinter fällt das Gelände ins Tal ab */
+  st.kante = x => { const u = x / B; return wl + S * (5 * (rausch(x / 120 / S, 41) - .5) + 3 * (rausch(x / 34 / S, 43) - .5)) + D * (.05 - .16 * weich(.30, 0, u) - .13 * weich(.68, 1, u)); };
+  st.boden = x => { const u = x / B; return hoch - D * (held ? .50 : .20) - D * (held ? .15 : .30) * weich(.60, 1.0, u) - D * (held ? .18 : .34) * weich(.36, .0, u) - S * 7 * (rausch(x / 80 / S, 36) - .5); };
+}
+return { lage, meter: wald.meter, MB, MH };
+})();
+
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
 const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
 function ton() {
@@ -304,6 +323,12 @@ const FARBE = /*FARBE*/{
     herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#6e5830","#544a34"],["#af9f69","#a99a5f"],["#847544","#737048"]],
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
+  alpen: {
+    fruehling: [["#b9bcb8","#5d6d52"],["#8a955e","#8f9a62"],["#7c8a52","#66774a"]],
+    sommer: [["#b4b3ac","#4d6147"],["#84935a","#879657"],["#6f8350","#5a6d45"]],
+    herbst: [["#b8b2a6","#6e6545"],["#a8935c","#a58d56"],["#94804c","#776a44"]],
+    winter: [["#d3d8de","#8d98a4"],["#e6ebf2","#e2e8f0"],["#e8edf3","#dbe3ed"]],
+  },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
 const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#456672", "#93a596", "#dfc9a8", "#a08f77"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
@@ -317,6 +342,8 @@ const FLAECHEN = {
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
       { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
+  alpen: st => { const F = farben("alpen", st), B = st.berg, D = st.hoch - st.wl;
+    return [{ oben: B.grat, unten: st.hoch, f: F[0], platz: 0, nr: 0, hoehe: st.wl - B.y0, von0: B.y0, dunst: [.12, .20], tiefe: .1 }, { oben: st.kante, unten: st.hoch, f: F[1], platz: 1, nr: 1, hoehe: D, dunst: [.12, 0], tiefe: .85 }, { oben: st.boden, f: F[2], platz: 2, nr: -1, hoehe: D * .7, tiefe: 1 }]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
@@ -388,6 +415,6 @@ function flaechen(st, dpr = 1) {
 }
 const BAUM = { fruehling: "#4a6852", sommer: "#3b5a4b", herbst: "#435240", winter: "#4c626c" };
 
-return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, alpen, bergJahr, baue, stell, ton, rand, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();
