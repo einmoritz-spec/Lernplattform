@@ -25,6 +25,13 @@ const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, 
     },
     async () => { const p = await auf("2027-07-20T11:00:00+02:00", undefined, { vor: () => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, ...a) { return /webgl/.test(t) ? null : g.call(this, t, ...a); }; } }); ok("ohne WebGL: Seite steht, kein Schilf im Vordergrund", !await p.locator(".sz-sf").count()); await p.screenshot({ path: (process.env.AUS || "/tmp") + "/schilf-ohne-webgl.png" }); await p.context().close(); },
     async () => { const p = await auf("2027-07-20T11:00:00+02:00"); await p.evaluate(() => { Szene.E.ort = "see"; Szene.zeichne(); }); await p.waitForTimeout(1500); ok("anderer Ort gewählt: Schilf ist weg", !await p.locator(".sz-sf").count()); await p.context().close(); },
+    async () => {   // Kein Flackern: Tiere kommen nie direkt aus einem großen Bilderblatt und nie leer auf die Grafikkarte
+      const p = await auf("2026-12-30T16:12:00+01:00", undefined, { szene: { menge: 5 } }), r = await p.evaluate(() => new Promise(f => {
+        const C = CanvasRenderingContext2D.prototype, d = C.drawImage, G = WebGL2RenderingContext.prototype, x = G.texImage2D, r = { blatt: 0, n: 0, leer: 0 };
+        C.drawImage = function (q, ...a) { if (this.canvas.x && q.naturalWidth) r.blatt++; return d.call(this, q, ...a); };
+        G.texImage2D = function (...a) { const c = a.at(-1); if (c?.x) { r.n++; const D = c.x.getImageData(0, 0, c.width, c.height).data; if (!D.some((v, i) => i % 4 === 3 && v > 8)) r.leer++; } return x.apply(this, a); }; setTimeout(() => f(r), 6000); }));
+      ok("Tiere flackern nicht", r.n > 20 && !r.blatt && !r.leer, r); await p.context().close();
+    },
     async () => {   // Libellen und Zwergmaus: nach Monat, immer mit gültiger Lage
       for (const [zeit, da, nie] of [["2027-07-15T13:00:00+02:00", /libelle|jungfer/, null], ["2027-01-15T13:00:00+01:00", null, /./]]) { const p = await auf(zeit, undefined, { szene: { voegel: false, menge: 5 } }); await p.waitForTimeout(2500); const L = await p.evaluate(() => SzSchilfKlein.stand()); if (da) ok("im Juli fliegen Libellen", L.some(l => da.test(l.id)) && L.every(l => isFinite(l.x + l.y + l.z) && l.z > 1), L); if (nie) ok("im Januar keine", !L.length, L); await p.context().close(); }
     }

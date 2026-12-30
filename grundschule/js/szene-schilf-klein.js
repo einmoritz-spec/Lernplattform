@@ -55,8 +55,8 @@ function plan(id, i, n, L) {
 }
 function lage(p, T, t) { const u = (T - p.ms) / 1000; let i = p.S.length - 1; if (u < 0) return null; while (i > 0 && p.S[i].a > u) i--; const s = p.S[i]; return u > s.a + s.d ? null : s.f(u - s.a, t); }
 function male(p, z, t) {
-  const L = p.id !== "zwergmaus", I = daten[p.id], img = blaetter[L ? "libellen" : "zwergmaus"], f = I.f[/^f/.test(z.fr) ? z.fr + Math.floor(t * .06 + p.ph * 6) % 6 : z.fr]; if (!f) return null; const o = seite(z.w), k = o.m / 100 * mal(p.id) / I.q, r = Math.hypot(Math.max(f[4], f[2] - f[4]), Math.max(f[5], f[3] - f[5])) * k + 2, d = Math.min(2, devicePixelRatio || 1), n = Math.max(8, Math.ceil(2 * r * d)), c = p.m.c ||= document.createElement("canvas"); if (c.width !== n) c.width = c.height = n;
-  const x = c.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, n, n); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); x.scale(z.re ? 1 : -1, 1); if (z.rot) x.rotate(z.rot); x.imageSmoothingQuality = "high"; x.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k);
+  const L = p.id !== "zwergmaus", I = daten[p.id], img = blaetter[L ? "libellen" : "zwergmaus"], f = I.f[/^f/.test(z.fr) ? z.fr + Math.floor(t * .06 + p.ph * 6) % 6 : z.fr]; if (!f) return null; const o = seite(z.w), k = o.m / 100 * mal(p.id) / I.q, r = Math.hypot(Math.max(f[4], f[2] - f[4]), Math.max(f[5], f[3] - f[5])) * k + 2, d = Math.min(2, devicePixelRatio || 1), c = p.m.c = SzSchilf.tierblatt(p.m.c, Math.max(8, Math.ceil(2 * r * d))), n = c.width;
+  const x = c.x, b = SzSchilf.zelle(img, f); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); x.scale(z.re ? 1 : -1, 1); if (z.rot) x.rotate(z.rot); x.imageSmoothingQuality = "high"; if (b) x.drawImage(b, 0, 0, f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k);
   return { m: p.m, c, x: o.x, y: o.y, r, z: o.z, sink: 0, zug: 0, lang: .05, sitz: z.halt, kraft: z.halt ? z.kraft || .006 : 0 };
 }
 let zuletzt = [];

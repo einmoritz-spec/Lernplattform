@@ -591,7 +591,7 @@ function malePfaehle(c) {
 
 /* ---------- Zeichnen ---------- */
 let aktive = [], sicht = [], zuletzt = 0, basis = 0, stand = 0, reaktion = null;
-function bildchen(c, img, f, k, al) { c.globalAlpha = al; c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
+function bildchen(c, img, f, k, al) { c.globalAlpha = al; if (roh) { const z = SzSchilf.zelle(img, f); if (z) c.drawImage(z, 0, 0, f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); return; } c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
 /* Das passende Wendebild. z.gier: 0 nach rechts (oder gespiegelt nach links), 90 vom Betrachter weg, -90 auf ihn zu. Gewöhnliche Flugbilder schauen bei -14 schon etwas her */
 function wendebild(m, z, fr) {
   const g = z.gier < 0 ? misch(-14, -90, z.gier / -90) : misch(-14, 90, z.gier / 90), p = /^f(\d)/.exec(fr)?.[1]; z.blick = -14; if (p === undefined) return null; const b = Math.abs(g + 14) > 8 && wendeblatt(m.b.n); if (!b?.da) return null;
@@ -677,7 +677,7 @@ function imRaum(c, l) {
   const zeige = (v, m) => { const s = sicht.at(-1); if (v !== m && s?.m === m) { s.m = v; s.wimg ||= m.b.img; } };   // angetippt wird der Vogel selbst, nicht sein Bilderblatt am Halm
   for (const [v, z] of l) { const m = z?.hm || v; if (!z || !m.b.da) continue; m.b.zuletzt = T; const f = m.b.F[z.fr] || m.b.F.s0 || m.b.F.w0, r = Math.hypot(Math.max(f[4], f[2] - f[4]), Math.max(f[5], f[3] - f[5])) * mass(m, z.s) / (f[6] || 1) * 1.08 + 3;
     if (!R || z.fest || z.y - r < R.oben + 4) { maleVogel(c, m, z.sitzt ? amHalm(m, z) : z); zeige(v, m); continue; }
-    let k = kleinbild.get(v); if (!k) kleinbild.set(v, k = document.createElement("canvas")); const n = Math.max(8, Math.ceil(2 * r * q)); if (k.width !== n) k.width = k.height = n; const x = k.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, n, n); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); x.translate(-z.x, -z.y);
+    const k = SzSchilf.tierblatt(kleinbild.get(v), Math.max(8, Math.ceil(2 * r * q))), n = k.width, x = k.x; kleinbild.set(v, k); x.setTransform(n / 2 / r, 0, 0, n / 2 / r, n / 2, n / 2); x.translate(-z.x, -z.y);
     const y = z.sitzt ? amHalm(m, z) : z; roh = true; try { maleVogel(x, m, { ...y, ganz: true, boden: false, wat: 0 }); } finally { roh = false; } zeige(v, m);
     const lang = ART[m.id].cm / 100, tz = z.vorne ? SzSchilf.tiefeAn(z.vorne) - z.nahe : z.halt?.z ? z.halt.z - (z.halt.sorte === "totholz" ? .04 : z.halt.sorte === "knick" ? .7 : .35) : z.nass || z.wat ? SzSchilf.tiefeAn(z.y) : z.boden && m.id === "rohrdommel" ? SzSchilf.tiefeAn(z.y) - .16 : R.f / (z.s * 127 / SCHILFMASS()); L.push({ m: v, c: k, x: z.x, y: z.y, r, z: Math.max(1.6, tz), sink: (z.sink || 0) + (z.wat || 0), zug: z.nass && z.zug > .05 ? (z.re ? 1 : -1) * z.zug * .5 : 0, lang, sitz: z.halt, kraft: z.halt?.nr === undefined ? 0 : (z.halt.x < st.breit / 2 ? 1 : -1) * klemm(.05 * (ART[m.id].cm / 13) ** 1.6 * z.halt.u, .02, .4) });
   }
