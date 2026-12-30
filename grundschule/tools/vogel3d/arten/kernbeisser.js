@@ -4,7 +4,7 @@ module.exports = {
   id: "kernbeisser", name: "Kernbeißer", laenge_cm: 17.5,
   gestalt: { rumpf: [1.14, .95, 1.0], haltung: 17, kopf: .98, hals: [0.16, 0.18], ruecken: 0.5, kehle: 1.1, nacken: 0.45, scheitel: -.02, stirn: .08, bein: .92, beindicke: 1.1 },
   schwanz: { l: .96, b: 1.02, winkel: -47, kerbe: .18 }, fluegel: { l: 1.11, spitz: .2, g: 1.2, hoch: 0.45, fall: -0.1 },
-  schnabel: { l: 1.02, h: 2.05, b: 1.95, kegel: .95, oben: [188, 174, 158], unten: [208, 194, 176], rand: [128, 104, 96], spitze: [110, 100, 104], spitzeab: .72 },
+  schnabel: { l: 1.02, h: 2.05, b: 1.95, kegel: .95, oben: [104, 124, 142], unten: [124, 144, 160], rand: [78, 90, 104], spitze: [52, 62, 74], spitzeab: .72 },
   auge: { r: .95, iris: [146, 80, 66], ring: [60, 40, 34] }, beinfarbe: [188, 134, 120], krallen: [96, 74, 64],
   farben: { ruecken: RB, schulter: [78, 46, 32], buerzel: [164, 112, 68], oberschwanz: [174, 110, 58], bauch: [200, 164, 142], brust: UN, flanke: [176, 130, 104], steiss: W, hose: UN, halsseite: [178, 138, 116], kopf: KO, kehle: [192, 130, 80], wange: [186, 118, 58], ohr: [170, 104, 52], nacken: [106, 66, 44], scheitel: [164, 92, 42], stirn: [196, 134, 70], zuegel: KO, ueberauge: KO, ring: KO },
   schwinge: { hand: { c: SW, schiller: .45, basis: W, basislang: .34, nach: i => i > 6 ? { basis: null } : {} }, arm: { c: [32, 36, 62], schiller: .6 }, schirm: { c: [88, 56, 40], saum: [112, 74, 50], saumbreit: .2 }, handdecken: { c: SZ }, daumen: { c: SZ }, grosse: { c: [230, 222, 212], nach: i => i < 3 ? { c: [150, 108, 78] } : i > 7 ? { c: SZ } : {} }, mittlere: { c: W }, kleine: { c: [84, 52, 38] }, unter: { c: [210, 200, 190] } },

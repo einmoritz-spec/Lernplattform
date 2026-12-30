@@ -1,6 +1,6 @@
 /* Mönchsgrasmücke: scharf begrenzte Kappe bis zum oberen Augenrand (Männchen schwarz, Weibchen rotbraun), sonst grau, kräftigerer Schnabel, bleigraue Beine */
 const D = [74, 70, 58], S = [110, 102, 84];
-const kappe = (c, lid, bu) => o => { if (o.x < -.6) o.misch(bu, o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x)); /* Seite über der Flügelspitze wie der Bürzel, sonst blitzt der helle Steiß durch */ const { dx, dy, auf } = o;
+const kappe = (c, lid, bu) => o => { if (o.x < -.6) o.misch(bu, o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x) * o.auf(-.9, -.65, o.n[1])); /* Seite über der Flügelspitze wie der Bürzel, sonst blitzt der helle Steiß durch */ const { dx, dy, auf } = o;
   /* Unterkante: über dem Auge gerade, hinten leicht ansteigend bis in den Nacken */
   const kante = .15 - .03 * auf(.2, .7, dx) + .10 * auf(-.5, -1.25, dx), k = auf(kante - .025, kante + .025, dy + .03 * (o.zufall - .5)) * auf(-1.50, -1.30, dx);
   o.misch(c, k);

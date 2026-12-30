@@ -28,7 +28,7 @@
     schnabel: { ...ARTEN.mauersegler.schnabel, laenge: .66, form: ARTEN.mauersegler.schnabel.form.map(([t, ...q]) => [t, ...q.map(x => x * 1.75)]) },
     auge: { ort: [.46, .08], r: .20, farbe: "#2a1b12", lid: { farbe: "#3a2f28", oben: .62, neig: -.12 } },
     schwanz: { ort: [-4.5 * m, 4.55 * m], laengen: [5.2, 5.5, 6.1, 7.1, 8.6], breite: 1.15 },
-    offen: { breite: 1.9 },
+    offen: { arm: 2.2, hand: 4, hs: [22.2, 18.9, 16.4, 14.6, 13.1, 12, 11, 10.2, 9.5, 8.9, 8.4, 8, 7.6, 7.2, 6.9, 6.7, 6.4, 6.2, 6, 5.9, 5.7, 5.6, 5.5, 5.4, 5.3, 5.3, 5.2, 5.2], breite: 1.1, tiefe: 5.2, winkel: [30, 88, 1.25] },
     schlag: { amp: 40, hub: 4, falte: 26, pfeil: 9 },
   }));
 }

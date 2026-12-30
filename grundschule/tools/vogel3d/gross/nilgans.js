@@ -11,4 +11,5 @@ module.exports = (alt, kleid, X) => { const { M } = X, br = (i, a = "#7b5a42", b
     return { c: M("#c3b49e", "#b3a38d", w), muster: ["#96856f", 7, 9], b: .55 }; },
   schwinge(g, i, n, seite) { const hell = "#f5f0e1"; if (seite === "u") return { c: g === "HS" || g === "AS" || g === "ST" ? "#2b2a2c" : "#e2e0da" };
     return g === "HS" || g === "ST" ? { c: "#1d1c1e" } : g === "AS" ? { c: t => t > .3 ? "#28543f" : "#d9d6cf", glanz: .9 } : g === "HD" ? { c: hell } : g === "GD" ? br(i, "#7a4e34", "#86583d") : g === "TF" ? br(i, "#7a4a30", "#8a583c") : g === "MD" && i < 6 || g === "KD" && i % 8 < 4 ? { c: hell } : br(i); },
+  d3: { schlag: 4.5 },
 }); };

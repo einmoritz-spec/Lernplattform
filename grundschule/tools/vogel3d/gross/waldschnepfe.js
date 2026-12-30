@@ -13,4 +13,4 @@ module.exports = (alt, kleid, X) => { const M = X.M, dk = "#22150c", dk2 = "#332
     schwingen: [{ HS: { c: "#3a2718", muster: ["#a4683a", 2, 7] }, HD: { c: "#40291a", muster: ["#a4683a", 2, 4] }, AS: { c: "#4a301c", muster: ["#a96f40", 2, 6] }, ST: { c: t => t > .88 ? "#c4beb0" : "#241710" },
       SF: i => i % 6 < 2 ? { c: "#c0b196", muster: ["#3b2414", 2, 2] } : i % 2 ? { c: "#2c1a0e", muster: ["#b0733a", 2, 2.6], saum: ["#d9ad70", .09] } : { c: "#8f5a30", muster: ["#2a190d", 2, 3], saum: ["#d9ad70", .08] },
       TF: { c: "#80502a", muster: ["#2c1a0e", 2, 6], saum: ["#cfa368", .07] }, x: i => i % 3 ? { c: "#8b5830", muster: ["#321f11", 7, 2.6], saum: ["#cfa56c", .10] } : { c: "#b59a74", muster: ["#4a301c", 2, 2.6], saum: ["#dcc194", .08] } },
-      { HS: { c: "#76665a", muster: ["#c0a98a", 2, 6] }, x: { c: "#cbb08a", muster: ["#6e5540", 2, 3] } }] }); };
+      { HS: { c: "#76665a", muster: ["#c0a98a", 2, 6] }, AS: { c: "#76665a", muster: ["#c0a98a", 2, 5] }, x: { c: "#cbb08a", muster: ["#6e5540", 2, 3] } }] }); };

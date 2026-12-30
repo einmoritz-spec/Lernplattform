@@ -25,5 +25,5 @@ module.exports = {
     o.misch([234, 233, 228], Math.exp(-Math.pow((y - rand) / .048, 4)) * o.auf(-.75, -.45, x) * o.auf(1.0, .75, x) * o.auf(.15, .3, o.z));
     if (o.z > .2 || x > .62) o.misch(SW, o.auf(.03, -.03, feld(MASKE, x, y) + w * .6));
   },
-  wesen: { lied: "schwatz", schlag: 13, gang: "huepfen", wippen: 0, gewichte: { singen: .8, warnen: 1.2 } }
+  wesen: { lied: "schwatz", schlag: 9, gang: "huepfen", wippen: 0, gewichte: { singen: .8, warnen: 1.2 } }
 };

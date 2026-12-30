@@ -1,4 +1,6 @@
 /* Weißstorch. 102 cm, Spannweite 165 cm. Flugkörper 14 cm weiter vorn, damit die Beine hinten ansetzen */
+/* Flügelunterseite kühler: im warmen Licht von unten wird helles Weiß und Grau sonst beige. schwingeRoh: ohne das, für das 3D-Modell mit eigenem Licht */
+Vogel.kuehl ??= (...ids) => { for (const id of ids) { const a = ARTEN[id], f = a.schwingeRoh = a.schwinge, k = c => typeof c === "function" ? (t, q) => k(c(t, q)) : F(c).map((x, i) => Math.min(1, x * [.95, .99, 1.06][i])); a.schwinge = function (...q) { const r = f.apply(this, q); return q[3] === "u" ? { ...r, c: k(r.c), ...(r.saum ? { saum: [k(r.saum[0]), r.saum[1]] } : {}) } : r; }; } };
 art("weissstorch", {
   name: "Weißstorch", latein: "Ciconia ciconia", laenge: 102, groesse: 100, nah: 10, kreist: true, schraeglage: 14,
   kette: [[-20, 37, 2.6, 1.05], [-16, 40, 5.6, 1.05], [-8.5, 45.5, 8.6, 1.02], [0, 50.8, 9.4, 1], [6.6, 56.4, 7.8, .98], [10, 63.4, 5.2, .96], [10.4, 71, 3.6, .96], [9.4, 78, 3.0, .96], [10.4, 84, 2.95, .94], [13.8, 87, 3.2, .84]],
@@ -30,7 +32,7 @@ art("weissstorch", {
   haltungen: {
     ruhe: {},
     picken: { kette: [[-22.4, 44], [-17.8, 45], [-9, 47.2], [0, 49.2], [8.4, 48.8, 7.2], [15.6, 45.6, 4.9], [22, 40, 3.7], [27, 33], [30.4, 26.4], [33.4, 22.6]], kopf: -72 },
-    flug: { kette: [[-17, 48.4], [-12, 48.6, 4.6], [-1, 49, 6.8], [10.6, 50, 7.8], [20.5, 50.8, 6.6], [29, 51.8, 4.7], [37, 52.2, 3.5], [44.6, 52, 2.9], [51, 51.6, 2.8], [55, 52]], kopf: 9, beine: "flug", faecher: 30 },
+    flug: { kette: [[-17, 48.4], [-12, 48.6, 4.6], [-1, 49, 6.8], [10.6, 50, 7.8], [20.5, 51, 6.6], [29, 52, 4.6], [37, 52.8, 3.3], [44.6, 53.2, 2.6], [51, 53.4, 2.5], [54.6, 54.6]], kopf: -3, beine: "flug", faecher: 30 },
   },
   bilder(l) {
     const H = this.haltungen, k = { gier: -20, neig: 6 }, R = H.ruhe;
@@ -38,3 +40,4 @@ art("weissstorch", {
       { id: "x0", haltung: { ...R, bein: [{ x: 7 }, { x: -8 }] }, blick: k }, { id: "x1", haltung: { ...R, bein: [{ x: -3 }, { x: 5, y: 7 }] }, blick: k }, { id: "x2", haltung: H.picken, blick: k }];
   },
 });
+Vogel.kuehl("weissstorch");

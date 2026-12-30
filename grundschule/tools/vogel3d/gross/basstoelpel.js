@@ -65,6 +65,6 @@ module.exports = (alt, kleid, X) => { const { M } = X, weiss = ["#faf9f6", "#f1f
     /* nach unten schauen */ picken: { beine: !nass, kette: K.map((p, i) => i > 4 ? [p[0] + [.8, 3, 5.6, 7.4, 9.4][i - 5], p[1] - [1, 2.6, 4.6, 6.6, 9.4][i - 5]] : []), kopf: -48 },
     /* Schnabel im Rückengefieder */ schlaf: { beine: !nass, kette: K.map((p, i) => i > 5 ? [p[0] - [.2, 1.2, 3, 5.4][i - 6], p[1] - [.6, 1.6, 2.6, 4.4][i - 6]] : []), gier: 160, nick: -16 },
     flug: { beine: false, faecher: 15, kopf: luft ? -12 : -14, kette: FLUG.map((p, i) => luft ? p.slice(0, 3) : [p[0] - [0, .2, .8, 2, 3.4][Math.max(0, i - 5)], p[1] + [0, .8, 2.2, 3.8, 5][Math.max(0, i - 5)], p[2]]) } },
-  d3: { ...alt.d3, bau: nass ? "schwimmer" : "steher", schlag: 2.4, gleiten: .6, wesen: { schlank: .06, flugfaecher: .05, gewichte: nass ? { gruendeln: 0, picken: 0, tauchen: 0, schwimmen: 4, fluegelschlagen: .8, schlafen: .6 } : { picken: 0, lauern: 0, schreiten: 1, schauen: 4, putzen: 1.6, strecken: .5, schlafen: .4 } } },
+  d3: { ...alt.d3, bau: nass ? "schwimmer" : "steher", schlag: 3.2, gleiten: .6, wesen: { schlank: .06, flugfaecher: .05, gewichte: nass ? { gruendeln: 0, picken: 0, tauchen: 0, schwimmen: 4, fluegelschlagen: .8, schlafen: .6 } : { picken: 0, lauern: 0, schreiten: 1, schauen: 4, putzen: 1.6, strecken: .5, schlafen: .4 } } },
 }; };
 module.exports.fassungen = { wasser: "", flug: "" };

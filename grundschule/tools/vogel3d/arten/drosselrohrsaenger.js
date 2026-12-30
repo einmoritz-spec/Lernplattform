@@ -11,7 +11,7 @@ module.exports = {
   schwinge: { hand: { c: D, aussen: S, aussenstark: .55 }, arm: { c: D, aussen: S, aussenstark: .65 }, schirm: { c: [106, 85, 60], saum: [164, 136, 98], saumbreit: .28 }, handdecken: { c: [116, 93, 65] }, daumen: { c: [112, 89, 62] }, grosse: { c: [118, 94, 65], saum: [148, 121, 86], saumbreit: .3 }, mittlere: { c: [132, 105, 72] }, kleine: { c: [138, 109, 74] }, unter: { c: [224, 204, 168] } },
   schwanzfedern: { alle: { c: [112, 90, 64], aussen: [148, 118, 81], aussenstark: .6, spitze: [170, 146, 110], spitzelang: .05 } },
   extra(o) {
-    ROHR.buerzel(o, [158, 122, 77]); ROHR.kehle(o, [242, 238, 228], [226, 210, 180], [200, 178, 143]);
+    if (o.n[1] > -.75) ROHR.buerzel(o, [158, 122, 77]); ROHR.kehle(o, [242, 238, 228], [226, 210, 180], [200, 178, 143]);
     /* feine graue Strichel unter der Kehle */ if (o.y > 3.9 && o.y < 4.7 && o.x > 1.3) o.misch([160, 146, 126], .5 * o.auf(.58, .72, o.rauschen(5)) * o.auf(.9, .6, Math.abs(o.z)));
     const { dx, dy, auf } = o;
     /* Überaugenstreif: breit vor dem Auge, läuft dahinter aus. Zügel und Augenstreif dunkel */

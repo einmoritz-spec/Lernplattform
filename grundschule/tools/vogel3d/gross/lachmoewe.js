@@ -1,6 +1,6 @@
 /* Zierlich; Kapuze mit glatter Kante, darin ein sauberer weißer Lidring, dunkle Flügelspitzen */
 const G = require("./_moewen-schreitvoegel.js");
-module.exports = (alt, kleid, X) => { const g = G.moewe(alt, kleid, X, { hals: .93 }), nahAuge = p => Math.hypot(p.kx - alt.auge.ort[0], p.ky - alt.auge.ort[1]) < alt.auge.r * 2.6;
+module.exports = (alt, kleid, X) => { alt = G.roh(alt); const g = G.moewe(alt, kleid, X, { hals: .93 }), nahAuge = p => Math.hypot(p.kx - alt.auge.ort[0], p.ky - alt.auge.ort[1]) < alt.auge.r * 2.6;
   return { ...g, auge: { ...g.auge, ...(kleid ? {} : { ring: "#eceae6" }) },
     schwinge: G.unten((gr, i, n, seite) => {
       if (gr === "HS" && seite === "u" && i > 2) return { c: t => t > .9 ? "#2b2c2f" : "#a4a9ad" };

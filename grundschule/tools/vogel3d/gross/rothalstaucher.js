@@ -6,4 +6,4 @@ module.exports = (alt, kleid, X) => ({
   fluegel: { schulter: [5.9, 4.0], spitze: [-14.2, 5.2], hoehe: 5.2, flanke: .3, schulterfedern: 1.3, schirm: .84, ende: .16 },
   farbe(p) { p = G.gerade(p, this.kette); const o = alt.farbe.call(this, p); return !kleid && p.s > .82 && p.ky > -.95 && p.ky <= .16 && p.kx > -1.05 ? { ...o, c: X.M("#aeada9", "#bdbcb8", p.w) } : o; },
   schwinge: G.rueckenfluegel(alt, X, "#3f352f", "#4c413a", "#665a50"),
-  d3: { lappen: 1, wesen: { gewichte: G.TAUCHER } } });
+  d3: { lappen: 1, schlag: 6.6, wesen: { gewichte: G.TAUCHER } } });

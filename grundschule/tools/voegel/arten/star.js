@@ -36,7 +36,7 @@
     farbe(p) {
       const { x, y, v, kx, ky, w } = p, g = { glanz: .9 }, c = schiller(p, p.r);
       if (kx > -1.2 && ky > -1.0) return ky > .35 ? flaum(c, { ...g, ...perle(p, .5, "#8f7a58", .80) }) : flaum(M("#3d3833", c, .55), { ...g, ...perle(p, .6, "#b9ae98", .74) });
-      if (v > .1) return flaum(c, { ...g, ...perle(p, .5, "#b2925f", .80) });
-      return flaum(c, { ...g, ...perle(p, .55, "#cfc8b8", .80) });
+      if (v > .1) return flaum(c, { ...g, ...perle(p, .5, "#c4a878", .74) });
+      return flaum(c, { ...g, ...perle(p, .62, "#e2dccd", .70) });
     } });
 }

@@ -9,7 +9,7 @@ module.exports = {
   farben: { ruecken: [122, 111, 82], schulter: [122, 111, 82], buerzel: [134, 120, 86], oberschwanz: [122, 110, 80], bauch: [234, 226, 202], brust: [224, 212, 180], flanke: [208, 190, 152], steiss: [232, 222, 196], hose: [196, 178, 142], halsseite: [168, 153, 118], nacken: [122, 111, 83], kopf: [134, 122, 92], scheitel: [116, 106, 79], stirn: [122, 111, 82], kehle: WEISS, kinn: WEISS, wange: [180, 166, 130], ohr: [146, 133, 101], zuegel: [128, 114, 84] },
   schwinge: { hand: { c: [80, 71, 54], aussen: S, aussenstark: .5, spitze: [178, 164, 132], spitzelang: .04 }, arm: { c: D, aussen: S, aussenstark: .65 }, schirm: { c: [90, 79, 58], saum: [158, 142, 106], saumbreit: .28 }, handdecken: { c: [100, 89, 66] }, daumen: { c: [82, 72, 54] }, grosse: { c: [104, 93, 68], saum: [140, 126, 94], saumbreit: .25 }, mittlere: { c: [116, 104, 77] }, kleine: { c: [120, 109, 80] }, unter: { c: [222, 212, 184] } },
   schwanzfedern: { alle: { c: D, aussen: [120, 108, 80], aussenstark: .5 } },
-  extra(o) { if (o.x < -.6) o.misch([134, 120, 86], o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x));
+  extra(o) { if (o.x < -.6) o.misch([134, 120, 86], o.auf(2.75, 3.05, o.y) * o.auf(-.6, -1.0, o.x) * o.auf(-.9, -.65, o.n[1]));
     const { dx, dy, auf } = o; /* heller Streif nur vom Schnabel bis zum Auge */
     o.misch([226, 214, 178], .65 * auf(.2, .36, o.z) * auf(.12, .05, Math.abs(dy - .26)) * auf(-.35, .05, dx) * auf(.95, .75, dx)); o.misch([104, 91, 66], .6 * auf(.10, .04, Math.abs(dy + .01)) * auf(.15, .3, dx) * auf(.95, .75, dx));
     o.misch(WEISS, .9 * auf(-.50, -.72, dy) * auf(-.5, -.1, dx)); },

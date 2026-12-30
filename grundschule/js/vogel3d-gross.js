@@ -19,14 +19,14 @@ const GEWICHTE = {
 /* So weit rückt das Knie im Flug in den Rumpf. Sitzt es wie bei den Tauchern am Körperende, zusätzlich nach vorn, sonst ragt das ganze Bein hinten heraus */
 Vogel3D.anzug = art => {
   const K = art.KNIE; let b = null, d = 1e9; for (const [c] of art.koerper) { const e = hypot(c[0] - K[0], c[1] - K[1]); if (e < d) { d = e; b = c; } }
-  const w = art.bau === "greif" || art.bau === "eule" ? .85 : art.tarsus > 1.6 ? .45 : .75, x = (b[0] - K[0]) * w; return [art.bau === "schwimmer" ? Math.max(x, art.SCHW[0] + .7 - K[0]) : x, (b[1] - K[1]) * w, 0];
+  const w = art.bau === "greif" || art.bau === "eule" ? .85 : art.tarsus > 1.6 ? art.wesen?.beinzug ?? .45 : .75, x = (b[0] - K[0]) * w; return [art.bau === "schwimmer" ? Math.max(x, art.SCHW[0] + .7 - K[0]) : x, (b[1] - K[1]) * w, 0];
 };
 /* Wohin die Füße im Flug gehören, im Körpermaß ohne Drehung um die Hochachse: lange Beine gestreckt hinter den Schwanz, kurze angelegt unter das Bauchgefieder */
 const flugfuss = art => {
   const n = art.posen.flug ? art.posen.flug.nick : 0, H = art.HUEFTE, dr = p => { const x = p[0] - H[0], y = p[1] - H[1]; return [H[0] + x * cos(n) - y * sin(n), H[1] + x * sin(n) + y * cos(n)]; };
   const zug = Vogel3D.anzug(art), K = dr([art.KNIE[0] + zug[0], art.KNIE[1] + zug[1]]), L = hypot(art.KNIE[0] - art.FERSE[0], art.KNIE[1] - art.FERSE[1]) + art.tarsus, z = art.KNIE[2] * .7, lang = art.tarsus > 1.6;
   const unten = x => { let y = 1e9; for (const [c, r, w] of art.koerper) { const [cx, cy] = dr(c), a = w + n, q = 1 - (z / r[2]) ** 2; if (q <= 0) continue; const A = r[0] * r[0] * q, B = r[1] * r[1] * q, sx = Math.sqrt(A * cos(a) ** 2 + B * sin(a) ** 2), u = (x - cx) / sx; if (abs(u) >= 1) continue; /* tiefster Punkt der gedrehten Ellipse an dieser Stelle */ const s = (A - B) * sin(a) * cos(a) / (sx * sx); y = min(y, cy + s * (x - cx) - Math.sqrt(A * B) / sx * Math.sqrt(1 - u * u)); } return y; };
-  if (lang) { const B = art.flugbein, l = hypot(B[0], B[1]) || 1; return { x: K[0] + B[0] / l * L * .97, y: K[1] + B[1] / l * L * .5, z, ein: .22, hebt: 3.05 }; }
+  if (lang) { const B = art.flugbein, l = hypot(B[0], B[1]) || 1; const yb = B[1] / l * .5; /* immer ganz gestreckt, sonst knickt das Fersengelenk */ return { x: K[0] + Math.sign(B[0]) * Math.sqrt(.941 - yb * yb) * L, y: K[1] + yb * L, z, ein: .22, hebt: 3.05 }; }
   /* sonst nach hinten: Schwimmfüße flach unter den Schwanz, alle anderen dort ins Gefieder. Das Bein selbst liegt im Bauch */
   const S = dr(art.SCHW), ze = art.beine.zehe; let x = min(K[0], S[0] + ze * .45); if (art.bau === "schwimmer") x = min(x, K[0] - L * 1.02); /* hinter dem Rumpf zählt die Höhe seines Endes, das Ziel selbst bleibt hinten, sonst knickt das Bein nach oben */ let xk = x, y = unten(xk); while (y > 1e8 && xk < K[0]) { xk += .05; y = unten(xk); } y = y > 1e8 ? K[1] : Vogel3D.bauch(art, xk, y, 1); if (art.bau !== "schwimmer") x = xk; return { x, y: y + (art.bau === "schwimmer" ? .05 : .14), z, ein: .2, hebt: 3.1 };
 };

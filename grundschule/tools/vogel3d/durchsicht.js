@@ -1,0 +1,32 @@
+/* Durchsicht vieler Vögel: node durchsicht.js bild.png <id[-kleid]> ...   (fertig gebackene aus daten/)
+   Je Vogel eine Zeile: Seite, schräg, von vorn, vier Bilder aus dem Flug, Flug von unten, dann vier Bewegungen. Singvögel und große Vögel gemischt. */
+"use strict";
+const http = require("http"), fs = require("fs"), path = require("path"), { chromium } = require("playwright");
+const [, , aus, ...ids] = process.argv, B0 = 215, T0 = 190, S = 12, W = B0 * S, H = T0 * ids.length;
+const SEITE = `<!doctype html><meta charset=utf8><body style="margin:0"><canvas id=c style="display:block"></canvas><script src="/vogel3d.js"></script><script src="/vogel3d-leben.js"></script><script src="/vogel3d-gross.js"></script><script>
+window.bereit=(async()=>{const bild=await createImageBitmap(await(await fetch('/federn.webp')).blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=document.getElementById('c');c.width=${W};c.height=${H};const g=c.getContext('2d'),Z=Vogel3D,aus=[],gr=[.55,.62,.60],LAND=false;
+const FL={fl:1,fr:1,flug:1,faecher:.5,schwanz:0};
+/* eine Ansicht: Ausschnitt aus dem Rahmen aller Punkte, damit jeder Vogel das Feld füllt */
+function feld(B,cv,x,y,b,t,w,e,h0,was,text){const a=B.art,gl=B.gl0,h=Object.assign(Z.haltung(),h0);if(h.flug&&!h.fuss){const f=Z.flugfuss(a);h.fuss=[1,-1].map(s=>[f.x,f.y,s*f.z,0,f.ein,f.hebt]);}if(a.bau==='schwimmer'&&!LAND&&!h.flug&&was!=='kopf'&&!h0.land)h.wasser=1;w*=Math.PI/180;e*=Math.PI/180;
+const [X,Y]=a.box,f=h.fl||h.fr?a.fluegel&&a.fluegel.spann||0:0;let z=[(X[0]+X[1])/2,(Y[0]+Y[1])/2,0],dx=X[1]-X[0],dy=Y[1]-Y[0],dz=4;if(h.wasser){dy=Y[1]+.6;z[1]=(Y[1]-.6)/2;}if(h0.posen){const u=Math.max(dx,dy);dx=u*1.25;dy=u;z=[z[0]+dx*.1,h.wasser?u*.18:u*.45,0];}if(f){z=[a.mitte[0],a.mitte[1],0];dz=f*2.15;dx=Math.max(dx,dy);dy=dx*.6;}
+let br=Math.hypot(dx*Math.cos(w),dz*Math.sin(w)*.98),ho=Math.abs(dy*Math.cos(e))+Math.abs(Math.sin(e))*Math.hypot(dx*Math.sin(w),dz*Math.cos(w));if(was==='kopf'){z=B.kopfOrt;br=ho=was0(a)*1.25;}
+const v=.26,r=Math.max(ho/(2*Math.tan(v/2)),br/(2*Math.tan(v/2)*b/t))*1.12+ (was==='kopf'?2:Math.max(dx,dz)/2),o=Z.v.p(z,[Math.sin(w)*Math.cos(e),Math.sin(e),Math.cos(w)*Math.cos(e)],r);
+cv.width=b;cv.height=t;gl.viewport(0,0,b,t);gl.clearColor(...gr,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);B.zeichne(h,{V:Z.M.mal(Z.M.linse(v,b/t,Math.max(1,r-60),r+120),Z.M.blick(o,z)),auge:o},{x:0,y:0,w:b,h:t,vorher:()=>{}});g.drawImage(cv,x,y);if(text){g.fillStyle='#fff';g.font='600 15px sans-serif';g.fillText(text,x+8,y+18);}}
+const was0=a=>Math.max(3.2,a.kopfmass||0);
+const lade=async id=>{const cv=document.createElement('canvas');cv.width=cv.height=8;const gl=cv.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true,alpha:false}),B=Z.bild(gl,await(await fetch('/daten/'+id+'.bin')).arrayBuffer(),bild);B.gl0=gl;const a=B.art,K=a.KOPF||a.HALS[a.HALS.length-1],P=a.SPITZE||K;a.kopfmass=Math.hypot(P[0]-K[0],P[1]-K[1])*1.35+1.2;B.kopfOrt=[K[0]*.6+P[0]*.4,K[1]*.6+P[1]*.4,0];return[B,cv,gl];};
+
+/* Singvögel: Kamera wie in pruefen.js */
+function klein(B,cv,x,y,b,t,w,e,h,text){const a=B.art,gl=B.gl0,heb=(a.bein-1)*2.35,l=Math.max(0,a.schwanz.l+a.schwanz.spiess/3-1.4),fl=h.fl>.3||h.fr>.3;w=w*Math.PI/180+(h.dreh||0);e*=Math.PI/180;const z=[(h.x||0)-.3-l*1.7*(fl?.4:1),3.1+heb*.5+(h.y||0),h.z||0],r=(fl?62:40)*(1+l*.16),o=Z.v.p(z,[Math.sin(w)*Math.cos(e),Math.sin(e),Math.cos(w)*Math.cos(e)],r);cv.width=b;cv.height=t;gl.viewport(0,0,b,t);gl.clearColor(...gr,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);B.zeichne(h,{V:Z.M.mal(Z.M.linse(.26,b/t,5,250),Z.M.blick(o,z)),auge:o},{x:0,y:0,w:b,h:t,vorher:()=>{}});g.drawImage(cv,x,y);if(text){g.fillStyle='#fff';g.font='600 13px sans-serif';g.fillText(text,x+6,y+15);}}
+let n=0;for(const id of ${JSON.stringify(ids)}){try{const cv=document.createElement('canvas');cv.width=cv.height=8;const gl=cv.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true,alpha:false}),B=Z.bild(gl,await(await fetch('/daten/'+id+'.bin')).arrayBuffer(),bild),a=B.art,G=!!a.gross;B.gl0=gl;const b=${B0},t=${T0},Y=n*t;
+if(G){const K=a.KOPF||a.HALS[a.HALS.length-1],P=a.SPITZE||K;a.kopfmass=Math.hypot(P[0]-K[0],P[1]-K[1])*1.35+1.2;B.kopfOrt=[K[0]*.6+P[0]*.4,K[1]*.6+P[1]*.4,0];}
+const lauf=(tat,D)=>{const L=Z.leben(5,{art:a,still:true});L.tu(tat);let h;for(let i=0;i<D*60;i++)h=L.weiter(1/60);const an=L.tat===tat;if(!G)return[h,an];const m={...h,x:0,z:0,dreh:0},dr=Z.q.a(0,1,0,-h.dreh);m.y=h.flug?0:h.y;m.fuss=h.fuss.map(f=>{const o=Z.q.dreh(dr,[f[0]-h.x,0,f[2]-h.z]);return[o[0],f[1]-(h.flug?h.y:0),o[2],f[3]-h.dreh,f[4],f[5]];});return[{...m,posen:m.posen},an];};
+const zeig=(i,w,e,h,s)=>G?feld(B,cv,i*b,Y,b,t,w,e,h,'',s):klein(B,cv,i*b,Y,b,t,w,e,Object.assign(Z.haltung(),h),s);
+zeig(0,0,4,{},id);zeig(1,42,8,{},'');zeig(2,90,5,{},'');
+const hz=a.wesen&&a.wesen.schlag||(G?3:15);[0,.25,.5,.75].forEach((p,i)=>zeig(3+i,30,-10,lauf('fliegen',1.6+p/hz)[0],i?'':'Flug, '+hz.toFixed(1)+'/s'));zeig(7,8,-75,lauf('fliegen',1.6+.25/hz)[0],'von unten');
+const GW=a.wesen&&a.wesen.gewichte||{},wahl=(G?['picken','schreiten','lauern','gruendeln','tauchen','trommeln','klopfen','putzen','schlafen','strecken','rufen','trocknen','balz','fluegelschlagen']:['singen','putzen','huepfen','laufen','picken','strecken','schuetteln','knicksen']).filter(x=>GW[x]!==0);let k=0;for(const x of wahl){if(k>3)break;const[h,an]=lauf(x,/trommeln|schuetteln|strecken|huepfen/.test(x)?1.1:2);if(!an)continue;zeig(8+k++,25,8,h,x);}
+aus.push(id+' '+gl.getError());gl.getExtension('WEBGL_lose_context').loseContext();}catch(f){aus.push(id+' FEHLER '+f.message);}n++;}return aus.filter(x=>!/ 0$/.test(x)).join('\\n')||'ohne Fehler';})();</script>`;
+(async () => {
+  const s = http.createServer((q, r) => { const u = q.url.split("?")[0]; if (u === "/") { r.setHeader("content-type", "text/html; charset=utf-8"); return r.end(SEITE); } try { r.end(fs.readFileSync(path.join(__dirname, /^\/vogel3d.*js$/.test(u) ? "../../js" + u : u))); } catch { r.statusCode = 404; r.end(); } }).listen(0);
+  const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }), p = await b.newPage({ viewport: { width: W, height: H } }); p.on("pageerror", e => console.log(e.message));
+  await p.goto(`http://127.0.0.1:${s.address().port}/`); console.log(await p.evaluate(() => window.bereit)); await p.screenshot({ path: aus }); console.log(aus); await b.close(); s.close();
+})().catch(e => { console.error(e.message || e); process.exit(1); });

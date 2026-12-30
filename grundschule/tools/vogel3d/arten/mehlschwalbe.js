@@ -7,7 +7,7 @@ module.exports = {
   schnabel: { l: .5, h: .8, b: 1.8, kegel: .1, haken: .05, oben: [28, 27, 30], unten: [38, 34, 36] },
   auge: { r: .92, iris: [62, 40, 28], ring: [62, 58, 64] }, beinfarbe: [222, 196, 186], beinfedern: [244, 242, 236],
   farben: { ruecken: B, schulter: B, buerzel: B, oberschwanz: [36, 38, 50], brust: W, bauch: W, flanke: [236, 234, 228], steiss: W, hose: W, halsseite: W, nacken: B, kopf: B, scheitel: B },
-  schwinge: { hand: { c: F }, arm: { c: F }, schirm: { c: F }, handdecken: { c: [46, 42, 46] }, daumen: { c: F }, grosse: { c: [48, 45, 50] }, mittlere: { c: B, schiller: .15 }, kleine: { c: B, schiller: .18 }, unter: { c: [150, 142, 134] } },
+  schwinge: { hand: { c: F }, arm: { c: F }, schirm: { c: F }, handdecken: { c: [46, 42, 46] }, daumen: { c: F }, grosse: { c: [48, 45, 50] }, mittlere: { c: B, schiller: .15 }, kleine: { c: B, schiller: .18 }, unter: { c: [214, 208, 200], /* Reihe 0 färbt auch die Schwingen von unten */ nach: i => i ? {} : { c: [184, 179, 174] } } },
   schwanzfedern: { alle: { c: [40, 38, 44] } },
   extra(o) { /* gerade Grenze unter dem Auge, breiter weißer Bürzel */
     const kopf = o.auf(4.15, 4.4, o.y) * o.auf(.2, .6, o.x), weiss = o.auf(-.15, -.21, o.dy + .03 * o.dx - .7 * Math.min(0, o.dx + .55)) * kopf * o.auf(-1.75, -1.3, o.dx);

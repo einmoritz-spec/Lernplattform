@@ -8,7 +8,7 @@ module.exports = {
   schnabel: { l: .52, h: .8, b: 1.75, kegel: .1, haken: .06, oben: [32, 27, 25], unten: [58, 46, 40] },
   auge: { r: .98, iris: [40, 28, 22], ring: [66, 55, 47] }, beinfarbe: [126, 98, 88],
   farben: { ruecken: B, schulter: [118, 104, 91], buerzel: [126, 112, 98], oberschwanz: [104, 91, 79], brust: W, bauch: [176, 164, 150], flanke: [166, 152, 137], steiss: [104, 91, 79], hose: [150, 137, 123], halsseite: [130, 116, 102], nacken: B, kopf: [116, 102, 89], scheitel: [117, 103, 90], stirn: [120, 106, 93], zuegel: [74, 62, 53], ohr: [106, 93, 81], wange: [122, 109, 96] },
-  schwinge: { hand: { c: F, saum: S, saumbreit: .1 }, arm: { c: [88, 77, 67], saum: S, saumbreit: .18 }, schirm: { c: [94, 82, 71], saum: [134, 119, 104], saumbreit: .2 }, handdecken: { c: F }, daumen: { c: F }, grosse: { c: [98, 86, 75], saum: [128, 114, 100], saumbreit: .2 }, mittlere: { c: [112, 99, 86], saum: [134, 119, 104], saumbreit: .16 }, kleine: { c: [118, 104, 91] }, unter: { c: [122, 109, 96] } },
+  schwinge: { hand: { c: F, saum: S, saumbreit: .1 }, arm: { c: [88, 77, 67], saum: S, saumbreit: .18 }, schirm: { c: [94, 82, 71], saum: [134, 119, 104], saumbreit: .2 }, handdecken: { c: F }, daumen: { c: F }, grosse: { c: [98, 86, 75], saum: [128, 114, 100], saumbreit: .2 }, mittlere: { c: [112, 99, 86], saum: [134, 119, 104], saumbreit: .16 }, kleine: { c: [118, 104, 91] }, unter: { c: [112, 98, 86], /* Reihe 0 färbt auch die Schwingen von unten */ nach: i => i ? {} : { c: [172, 160, 148] } } },
   schwanzfedern: { alle: { c: T }, 2: fleck, 3: fleck, 4: fleck },
   extra(o) { /* helle Kehle bis hinter die Wange, fein gestricheltes Kinn, nach hinten fließend dunkler */
     if (o.x > .2 && o.y > 2.9) {
