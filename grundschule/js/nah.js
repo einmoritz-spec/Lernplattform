@@ -304,8 +304,15 @@ async function totholz(n, li) {
   const f = Math.min(1, 2400 / i.naturalWidth), g = lw(i.naturalWidth * f, i.naturalHeight * f), y = g.getContext("2d"); y.imageSmoothingQuality = "high"; y.drawImage(i, 0, 0, g.width, g.height); R.dazu.fern({ c: g, b: g.width, h: g.height, ax: X * f, ay: Y * f, q: k * n.s0 * f, ton: li.map(v => klemm(v)) });   // das ganze Holz für die Fahrt
   n.steht = n.echt = n.holz = true;
 }
+/* Berge: Felsblock, Felswand oder Baumwipfel, von Nahem gerechnet (tools/alpen/nahsitz.py). Je Bild der Punkt unter den Füßen und die Bildpunkte je cm. Fichte und Latsche: der Wipfel der Zirbe passt zur Latsche */
+const BERG = /*BERG*/{ fels: [750, 150, 10], wand: [1000, 750, 8], zirbe: [750, 80, 10], fichte: [750, 80, 10], laerche: [750, 80, 10] }/**/;
+async function bergsitz(n, sitz, li) {
+  const { st, t: { z } } = n, nah = L => L.reduce((a, b) => !a || Math.hypot(b.x - z.x, b.y - z.y) < Math.hypot(a.x - z.x, a.y - z.y) ? b : a, null), w = sitz === "z" ? "fels" : sitz === "k" ? "wand" : (nah([...st.wipfel, ...st.latschen])?.id || "zirbe").replace(/\d+$/, "").replace(/latsche|wetterbaum/, "zirbe"), a = BERG[w], j = st.jahr === "winter" ? "winter" : w === "laerche" && st.jahr === "herbst" ? "herbst" : "sommer";
+  const i = new Image(); i.src = `bilder/alpen/nah-${w}-${j}.webp`; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
+  const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const b = { c, b: c.width, h: c.height, ax: a[0], ay: a[1], q: a[2], ton: li.map(v => klemm(v)) }; R.dazu.sitz({ ...b, fest: true }); R.dazu.fern({ ...b }); n.steht = n.echt = n.holz = true;
+}
 function sitzplatz(n, sitz, li) {
-  const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (sitz === "z" && st.wald) return totholz(n, li);
+  const { st, W, H, sE, L, pr, t } = n, q = Math.min(sE * pr, 60); let s; if (st.alpen && /^[zaqk]$/.test(sitz)) return bergsitz(n, sitz, li); if (sitz === "z" && st.wald) return totholz(n, li);
   if (sitz === "k") return st.lichtung?.kletterbaum && kiefer(n, q, H * pr, li);
   if (sitz === "z" || sitz === "p") { const p = (sitz === "p" ? SzVoegel.pfaehle() : st.sitze || []).sort((a, b) => Math.hypot(a.x - t.z.x, a.y - t.z.y) - Math.hypot(b.x - t.z.x, b.y - t.z.y))[0]; const lang = (H - n.yE + 90) / sE; s = pfosten(L, q, (p?.h ? p.h / n.s0 : lang) * q, (p?.b || 5) / n.s0, st, li, sitz === "p", p?.neig || 0); s.neig = p?.neig || 0; s = amFuss(s, sitz === "p", li); n.steht = true; }
   else { const A = sitz === "a" && echterAst(n); s = ast(L, q, W * 1.5 * q / sE, st, li, A); if (A) { const l = 1.06 * A.lang, q2 = Math.min(q, 2400 / l); R.dazu.fern(ast(L, q2, l * q2 * 2, st, li, A)); n.echt = true; } } R.dazu.sitz(s);

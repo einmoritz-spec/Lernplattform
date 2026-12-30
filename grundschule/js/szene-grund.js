@@ -334,10 +334,10 @@ const FARBE = /*FARBE*/{
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
   alpen: {
-    fruehling: [["#b9bcb8","#5d6d52"],["#8a955e","#8f9a62"],["#7c8a52","#66774a"]],
-    sommer: [["#b4b3ac","#4d6147"],["#84935a","#879657"],["#6f8350","#5a6d45"]],
-    herbst: [["#b8b2a6","#6e6545"],["#a8935c","#a58d56"],["#94804c","#776a44"]],
-    winter: [["#d3d8de","#8d98a4"],["#e6ebf2","#e2e8f0"],["#e8edf3","#dbe3ed"]],
+    fruehling: [["#cbcbc0","#88917b"],["#979972","#b3b171"],["#929581","#aea98f"],["#93a6a6","#879b98"]],
+    sommer: [["#c2c3b8","#808c76"],["#858e63","#97a561"],["#8f9380","#aaa78e"],["#8ba0a0","#7d9490"]],
+    herbst: [["#c8c5b8","#8c8e75"],["#9a9265","#c2aa67"],["#949480","#b2a88e"],["#93a3a0","#869591"]],
+    winter: [["#c2c2c0","#abaeab"],["#bec1bf","#e9ecee"],["#acaeaa","#bcbbb5"]],
   },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
@@ -352,8 +352,10 @@ const FLAECHEN = {
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
       { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
-  alpen: st => { const F = farben("alpen", st), B = st.berg, D = st.hoch - st.wl;
-    return [{ oben: B.grat, unten: st.hoch, f: F[0], platz: 0, nr: 0, hoehe: st.wl - B.y0, von0: B.y0, dunst: [.12, .20], tiefe: .1 }, { oben: st.kante, unten: st.hoch, f: F[1], platz: 1, nr: 1, hoehe: D, dunst: [.12, 0], tiefe: .85 }, { oben: st.boden, f: F[2], platz: 2, nr: -1, hoehe: D * .7, tiefe: 1 }]; },
+  /* Farben von Hand abgelesen: Fels, Wald und Matte sind ein gerechnetes Bild ohne Ebenen, das Werkzeug misst hier nicht */
+  alpen: st => { const F = farben("alpen", st), B = st.berg, D = st.hoch - st.wl, M = st.matte, X = x => M.x0 + x * M.k, Y = y => M.y0 + y * M.k, fels = M.fels.filter(f => f[1] - f[0] > 86).map(([a, b, o, u], nr) => { if (!nr) return { umriss: [[X(a), Y(u)], ...M.sitz.slice(0, 14).map(p => [X(p[0]), Y(p[1])]), [X(b), Y(u - (u - o) * .1)], [X(b - (b - a) * .08), Y(u)]], f: F[2], hoehe: Y(u) - Y(o), von0: Y(o), tiefe: .85 }; const m = (a + b) / 2, r = (b - a) / 2, P = []; for (let i = 0; i <= 16; i++) { const w = Math.PI * (1 - i / 16), q = Math.abs(Math.cos(w)) ** .55 * Math.sign(Math.cos(w)); P.push([X(m + r * q), Y(u - (u - o) * Math.sin(w) ** .5 * (.86 + .14 * rausch(i * .8 + a, 3)))]); } return { umriss: P, f: F[2], hoehe: Y(u) - Y(o), von0: Y(o), tiefe: .85 }; });
+    const see = st.jahr === "winter" ? [] : [{ umriss: Array.from({ length: 40 }, (_, i) => [st.teich.x + Math.cos(i * .157) * st.teich.rx, st.teich.y + Math.sin(i * .157) * st.teich.ry]), f: F[3], hoehe: st.teich.ry * 2, von0: st.teich.y - st.teich.ry, tiefe: .5 }];
+    return [{ oben: B.grat, unten: st.hoch, f: F[0], hoehe: st.wl - B.y0, von0: B.y0, dunst: [.12, .20], tiefe: .1 }, { oben: st.kante, unten: st.hoch, f: F[1], hoehe: D, dunst: [.12, 0], tiefe: .85, baeume: M.baum.filter(b => !/^latsche/.test(b[0])).map(b => [X(b[1]), Y(b[2]), b[3] * M.k]) }, ...see, ...fels]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
