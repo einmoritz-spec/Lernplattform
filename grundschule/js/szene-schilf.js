@@ -141,7 +141,7 @@ void main(){
 const VS_BILD = GEMEINSAM + PROJ + `in vec2 p; uniform vec4 ort,mass; out vec2 uv; out vec3 w; out vec2 sc; void main(){ float u=p.x*.5+.5,v=p.y*.5+.5; uv=vec2(mass.w>0.?u:1.-u,1.-v); w=vec3(ort.x+(u-.5)*mass.x+boe(ort.xy)*W*mass.z*v*v,ort.z+v*mass.y,ort.y); sc=px(w); gl_Position=raum(sc,ort.y); }`;
 const FS_BILD = GEMEINSAM + PROJ + LICHT + `in vec2 uv; in vec3 w; in vec2 sc; uniform sampler2D tex; uniform float nass; out vec4 o; void main(){ if(w.y<0.&&nass>=0.) discard; vec4 c=texture(tex,uv); if(c.a<.02) discard; vec3 f=c.rgb/c.a; if(nass>=0.) f=mix(f*.45,f,smoothstep(.0,.10+nass,w.y)); o=vec4(beleuchte(f,1.,.3,w,sc),1.)*c.a; }`;
 
-let el = null, gl = null, kaputt = false, pr = {}, form = {}, netz = {}, fbo = null, tb = null, dinge = [], st0 = null, werte = null, bauKey = "", halme = [], raender = {}, ringe = [], lasten = new Map(), fein = 1, ruhig = false, last = [], letzt = 0, frei = [];
+let el = null, gl = null, kaputt = false, pr = {}, form = {}, netz = {}, fbo = null, tb = null, dinge = [], st0 = null, uhr = null, werte = null, bauKey = "", halme = [], raender = {}, ringe = [], lasten = new Map(), fein = 1, ruhig = false, last = [], letzt = 0, frei = [];
 const ANZ = 22;
 function programm(name, v, f) {
   const teil = (a, t) => { const s = gl.createShader(a); gl.shaderSource(s, t.replace(/ANZ/g, ANZ + ".")); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error("Schilf:", name, gl.getShaderInfoLog(s)); return s; }, p = gl.createProgram();
@@ -231,7 +231,7 @@ function* fertig(st, himmel, c) {
     schein: !st.zeit ? 0 : g.sonne ? klemm(h.tief * weich(-6, 1, h.H)) * (st.dunkel ? .35 : 1) : .22 * hell * h.nacht, glanz: !st.zeit ? .1 : g.sonne ? (st.dunkel ? .25 : 1) * (.16 * h.tag + .55 * h.tief) * weich(-1.2, 1.5, h.H) : .5 * hell * h.nacht,
     tief: f0(rgb(tf)), flach: f0(rgb(fl)), eis: st.jahr === "winter" ? .35 + .5 * weich(338, 380, J.n < 100 ? J.n + 365 : J.n) * (1 - weich(405, 424, J.n < 100 ? J.n + 365 : J.n)) : 0 };
   gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.bindTexture(gl.TEXTURE_2D, tb); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, himmel); for (const [a, b] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, a, b);
-  yield; groesse(); male(performance.now()); st.schilfland.halme = halme;
+  yield; groesse(); male(uhr ?? performance.now() - Szene.versatz()); st.schilfland.halme = halme;
 }
 function groesse() {
   const st = st0, q = Math.min(st.held ? 2 : 1.5, devicePixelRatio || 1) * fein, b = Math.round(st.breit * q), hc = st.hoch - werte.oben, h = Math.round(hc * q); if (el.width !== b || el.height !== h) { el.width = b; el.height = h; } el.style.cssText = `top:${werte.oben}px;height:${hc}px`;
@@ -250,7 +250,7 @@ function gewaechs(sp, T) {
   gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.disable(gl.BLEND); nutze(pr.wand, sp, T); instanzen("w"); nutze(pr.halm, sp, T); const a = pr.halm.u("art"); gl.uniform1i(a, 0); instanzen("hn"); instanzen("hf"); gl.uniform1i(a, 1); instanzen("bn"); instanzen("bf"); gl.uniform1i(a, 2); instanzen("rn"); instanzen("rf"); gl.uniform1i(a, 3); instanzen("k");
 }
 function male(t) {
-  if (!gl || !werte) return; const T = zeit(t), b = el.width, h = el.height;
+  if (!gl || !werte) return; uhr = t; const T = zeit(t), b = el.width, h = el.height;
   /* Spiegelbild der Halme, kleiner gerechnet */
   gl.bindFramebuffer(gl.FRAMEBUFFER, fbo.f); gl.viewport(0, 0, fbo.b, fbo.h); gl.clearColor(0, 0, 0, 0); gl.depthMask(true); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gewaechs(-1, T); dingeMalen(-1, T); gl.bindFramebuffer(gl.READ_FRAMEBUFFER, fbo.f); gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, fbo.g); gl.blitFramebuffer(0, 0, fbo.b, fbo.h, 0, 0, fbo.b, fbo.h, gl.COLOR_BUFFER_BIT, gl.NEAREST);
   gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, b, h); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.disable(gl.DEPTH_TEST);
@@ -293,16 +293,16 @@ function punkt(nr, u, t) {
 }
 /* Gewicht auf einem Halm: k = zusätzliche Neigung (Rohrsänger etwa .12, Rohrdommel .5), 0 nimmt es weg */
 const belaste = (nr, u, k) => k ? lasten.set(nr, { u, k }) : lasten.delete(nr);
-const ring = (x, z, k = 1, t = performance.now()) => ringe.push({ x, z, k, t: zeit(t) });
+const ring = (x, z, k = 1, t = uhr ?? 0) => ringe.push({ x, z, k, t: zeit(t) });
 
-/* Je Bild: etwa 30-mal je Sekunde. Wird es zäh, rechnet es gröber, hilft auch das nicht, steht es still */
-let naechster = 0;
+/* Je Bild: so oft der Bildschirm zeichnet. Wird es zäh, erst 30-mal je Sekunde, dann gröber, hilft auch das nicht, steht es still */
+let naechster = 0, takt = 0;
 function bild(c, t, st, B) {
-  if (!B || !gl || !werte || ruhig || letzt && t - letzt < 30) return; const dt = t - letzt; letzt = t;
+  if (!B || !gl || !werte || ruhig || letzt && t - letzt < takt) return; const dt = t - letzt; letzt = t;
   /* ab und zu steigt ein Fisch */
   if (t > naechster) { if (naechster && st.jahr !== "winter") { const p = ORT.boden(st.breit * (.34 + .34 * Math.random()), P.wl + P.D * (.25 + .5 * Math.random())); ring(p.x, p.z, .5 + .5 * Math.random(), t); } naechster = t + 5000 + Math.random() * 9000; }
-  male(t); if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
+  male(t); if (dt < 400) { last.push(dt); if (last.length > 60) { last.sort((a, b) => a - b); if (takt < 20 && last[30] > 21) takt = 30; else if (last[30] > 52) { if (fein > .5) { fein *= .78; groesse(); } else ruhig = true; } last = []; } }
 }
-function weg() { el?.remove(); werte = null; st0 = null; letzt = 0; ringe = []; lasten.clear(); }
+function weg() { el?.remove(); werte = null; st0 = null; uhr = null; letzt = 0; ringe = []; lasten.clear(); }
 return { bilder, ebenen, fertig, bild, weg, jahrlauf, punkt, belaste, ring, male, halme: () => halme, zahlen: () => Object.fromEntries(Object.entries(netz).map(([k, n]) => [k, [n.n, n.n * n.f.n]])), wind: v => v === undefined ? wind : (wind = werte.W = v) };
 })();
