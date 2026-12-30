@@ -137,7 +137,7 @@ Neue Reiterleisten außerhalb von `#reiter`, `#unterleiste` und `#leiste`: `Port
 
 ## Sammlung
 
-`grundschule/js/sammlung.js` + `css/sammlung.css`: Vögel, Säugetiere und Pflanzen, die man auf der Startseite antippt, kommen in die Sammlung (`#/sammlung`, Menü). Tippen, Namensschild, Speichern (`gsp.funde`, wird abgeglichen) und die Seite liegen nur hier. Die Szene meldet sich mit `Sammlung.quelle("vogel" | "tier" | "pflanze", { ART, treffer, portraet, getippt })` an, Felder im Kopf der Datei; ohne Quelle bleibt der Menüeintrag verborgen. Kennungen in `ART` nie umbenennen, daran hängt der Fund. Noch nicht Entdecktes steht als Umriss ohne Namen da. Prüfen: `node grundschule/tools/test/sammlung_test.js` (Server auf 8765).
+`grundschule/js/sammlung.js` + `css/sammlung.css`: Vögel, Säugetiere und Pflanzen, die man auf der Startseite antippt, kommen in die Sammlung (`#/sammlung`, Menü). Tippen, Namensschild, Speichern (`gsp.funde`, wird abgeglichen) und die Seite liegen nur hier. Die Szene meldet sich mit `Sammlung.quelle("vogel" | "tier" | "pflanze", { ART, treffer, portraet, getippt })` an, Felder im Kopf der Datei; ohne Quelle bleibt der Menüeintrag verborgen. Kennungen in `ART` nie umbenennen, daran hängt der Fund. Noch nicht Entdecktes steht als Umriss ohne Namen da. Vögel und Säugetiere zeigen Bilder aus ihren 3D-Modellen (`bilder/voegel/portraet/`, `bilder/tiere/portraet/`, `Sammlung.bild()`): `<name>-k.webp` auf den Karten, `<name>.webp` mit 1200 Punkten in der Großansicht. Nach jeder Änderung an einem Modell `node grundschule/tools/portraet/backen.js <name>` laufen lassen; wo eine Art sitzt, steht oder schwimmt, regelt `tools/portraet/arten.js`. Prüfen: `node grundschule/tools/test/sammlung_test.js` (Server auf 8765).
 
 ## Als App installieren
 

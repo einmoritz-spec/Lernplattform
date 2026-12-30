@@ -106,6 +106,15 @@ window.Sammlung = (() => {
     if (schatten !== undefined) { const x = c.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = "source-in"; x.fillStyle = "rgba(122,136,147,.42)"; x.fillRect(0, 0, c.width, c.height); }
     c.classList.add("da");
   }
+  /* Vögel und Säugetiere: fertige Bilder aus den 3D-Modellen (tools/portraet), <name>-k.webp für die Karten, <name>.webp in voller Schärfe für die Großansicht.
+     Dort steht das kleine Bild schon da, bis das große geladen ist. Ohne Bild aus dem Modell kommt das der alten Werkstatt (<name>-p.webp) */
+  const stempel = {}, bilder = new Map(), hole = u => { let p = bilder.get(u); if (!p) { const i = new Image(); i.src = u; p = i.decode().then(() => i); bilder.set(u, p); p.catch(() => bilder.delete(u)); } return p; };
+  async function bild(c, ordner, name) {
+    const nr = c.bildNr = (c.bildNr || 0) + 1, I = await (stempel[ordner] ||= fetch(ordner + "portraet/index.json").then(r => { if (!r.ok) throw new Error("index " + r.status); return r.json(); }).catch(() => { delete stempel[ordner]; return {}; }));
+    const zeig = i => { if (c.bildNr !== nr) return; const x = c.getContext("2d"), k = Math.min(c.width * .92 / i.naturalWidth, c.height * .9 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; x.clearRect(0, 0, c.width, c.height); x.imageSmoothingQuality = "high"; x.drawImage(i, (c.width - w) / 2, (c.height - h) / 2, w, h); c.classList.add("da"); };
+    const alt = () => hole(ordner + name + "-p.webp").then(zeig); if (!I[name]) return alt(); const u = ordner + "portraet/" + name, s = ".webp?" + I[name], klein = hole(u + "-k" + s); if (Math.max(c.width, c.height) <= 620) return klein.then(zeig, alt);
+    let fertig = false; klein.then(i => { if (!fertig) zeig(i); }, () => { }); try { const i = await hole(u + s); fertig = true; zeig(i); } catch { await klein.catch(alt); }
+  }
   const leinwand = (art, id, f, fremd) => `<canvas data-art="${art}" data-id="${esc(id)}" data-f="${esc(f || "")}"${fremd ? " data-schatten" : ""} aria-hidden="true"></canvas>`;
   function maleAlle(el) { const io = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { io.unobserve(x.target); male(x.target); } }), { rootMargin: "300px" }); el.querySelectorAll("canvas[data-art]").forEach(c => io.observe(c)); }
 
@@ -163,5 +172,5 @@ window.Sammlung = (() => {
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); schliessen(); }
     else if (e.key === "Tab") { const l = [...tafel.querySelectorAll("button")], i = l.indexOf(document.activeElement); if (e.shiftKey ? i <= 0 : i === l.length - 1) { e.preventDefault(); l.at(e.shiftKey ? -1 : 0).focus(); } } }, true);
   document.addEventListener("DOMContentLoaded", menue);
-  return { quelle, seite, merke, funde: lies };
+  return { quelle, seite, merke, funde: lies, bild };
 })();
