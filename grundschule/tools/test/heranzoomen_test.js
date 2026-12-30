@@ -1,6 +1,6 @@
 /* Heranzoomen (js/nah.js, nah-bild.js, nah-werkstatt.js): hinfahren, raten, Tipp, aufdecken, zurück, dazu Handy, ruhige Darstellung und Geräte ohne WebGL.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] · TEIL=1 nur der Ablauf, TEIL=2 nur die Sitzplätze, TEIL=3 nur Licht und Losfahren, TEIL=4 nur die 3D-Singvögel, TEIL=5 nur die Fische · PORT für einen anderen Server */
-const { chromium } = require("playwright");
+const { chromium } = require("./lebendig.js");
 const B = `http://localhost:${process.env.PORT || 8765}/grundschule/index.html`, BILDER = process.argv[2], TEIL = process.env.TEIL;   // TEIL=1 Ablauf, TEIL=2 Sitzplätze, TEIL=3 Licht und Losfahren, TEIL=4 3D-Singvögel, sonst alles
  let schlecht = 0;
 const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok    " : "FEHLER", n, b ? "" : JSON.stringify(x)); };

@@ -1,5 +1,5 @@
 /* Fluss auf der Startseite: steht in jeder Jahreszeit und auf jedem Gerät, nur das Wasser bewegt sich, Vögel landen das ganze Jahr an passenden Stellen. Aufruf: node startseite_fluss_test.js [http://localhost:8765] */
-const { chromium } = require("playwright"), URL0 = (process.argv[2] || "http://localhost:8765") + "/grundschule/index.html"; let fehler = 0;
+const { chromium } = require("./lebendig.js"), URL0 = (process.argv[2] || "http://localhost:8765") + "/grundschule/index.html"; let fehler = 0;
 const ok = (g, t, x) => { if (!g) fehler++; console.log((g ? "ok     " : "FEHLER ") + t, g ? "" : JSON.stringify(x ?? "")); }, G = { d: [1440, 900, "breit"], t: [820, 1180, "tablet"], h: [390, 844, "hoch"] };
 (async () => {
   const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });

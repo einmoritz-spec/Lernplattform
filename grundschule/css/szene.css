@@ -169,3 +169,27 @@ body.st-bearb #szRand{height:56px}
   body.sz-held.hg-scroll{--hg-kt:#fff;--hg-kt2:rgba(255,255,255,.8);--hg-khover:rgba(255,255,255,.12)}
   body.sz-held.hg-scroll.hg-oben-hell{--hg-kt:#101828;--hg-kt2:rgba(16,24,40,.8);--hg-khover:rgba(16,24,40,.07)}
 }
+
+/* ---------- Stil „Buntstift“ (szene-bunt.js): ein stehendes Bild, Papierflächen statt Milchglas ---------- */
+#szHimmel.bunt>:not(.sz-bunt-bild){visibility:hidden}
+#szHimmel>.sz-bunt-bild{overflow:hidden}
+.sz-bunt-bild::after{content:"";position:absolute;inset:0;background:var(--schleier,none)}
+.sz-blatt{position:absolute;bottom:0;opacity:0;transition:opacity .9s ease-out}
+#szHimmel.da .sz-blatt{opacity:1}
+.sz-blatt.neu{animation:vb-da 1.2s ease-out}
+.sz-blatt img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.sz-blatt .sz-gast{opacity:0;transition:opacity 2s ease-in-out}
+.sz-blatt .sz-gast.da{opacity:1}
+body.sz.sz-bunt{--papier-f:#fdfbf6;--papier-r:rgba(70,62,48,.10);--papier-s:0 2px 8px rgba(60,70,90,.13)}
+body.sz.sz-bunt.sz-nacht{--papier-f:#232d4d;--papier-r:rgba(255,255,255,.10);--papier-s:0 2px 8px rgba(4,8,24,.32)}
+html.gs-dunkel body.sz.sz-bunt.sz-nacht{--papier-f:#2a303b}
+html body.sz.sz-bunt.hg-frost{--g-grund:var(--papier-f);--g-rand:var(--papier-r);--g-schatten:var(--papier-s);--g-innen:none;--g-blur:0px}
+html body.sz.sz-bunt :is(.stw,.st-such,.st-anpassen,.st-dock,.st-akt,.st-wk a,.st-wk),html body.sz.sz-bunt .knoepfe::before,html body.sz.sz-bunt #kMenue{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html body.startseite.sz.sz-bunt .st-seite :is(.st-such,.st-akt),html body.startseite.sz.sz-bunt .st-dock{background:var(--papier-f)!important;box-shadow:inset 0 0 0 1px var(--papier-r),var(--papier-s)!important}
+html body.startseite.sz.sz-bunt :is(.st-app,.st-dock) img{background-image:none;box-shadow:0 1px 5px rgba(60,70,90,.14)}
+html body.startseite.sz.sz-bunt.sz-nacht :is(.st-app,.st-dock) img,html body.startseite.sz.sz-bunt.sz-nacht .sz-sym{filter:brightness(.8)}
+body.sz.sz-bunt:not(.sz-namen-hell,.sz-held) .st-app b{text-shadow:0 0 3px #fcfaf4,0 0 6px #fcfaf4,0 0 11px #fcfaf4,0 0 14px #fcfaf4}
+body.sz.sz-bunt.sz-namen-hell:not(.sz-held) .st-app b{text-shadow:0 0 4px rgba(12,18,40,.85),0 0 10px rgba(12,18,40,.7)}
+.ew-stil{margin:0 0 14px}
+.ew-knopf:disabled{opacity:.4;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.sz-blatt{transition:none}}

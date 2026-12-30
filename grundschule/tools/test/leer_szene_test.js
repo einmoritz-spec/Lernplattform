@@ -1,6 +1,6 @@
 /* Leere Seiten (js/leer-szene.js): Merkliste, Klassenliste, Gruppen, Namen ziehen, Sitzplan, Tagesplan; Computer, Tablet, Handy hoch und quer, dunkel, geteilte Tafel.
    Aufruf: node grundschule/tools/test/leer_szene_test.js [Ordner für Bilder]   Startet selbst einen Server, dauert unter einer Minute. */
-const { chromium } = require("playwright"), http = require("http"), fs = require("fs"), path = require("path");
+const { chromium } = require("./lebendig.js"), http = require("http"), fs = require("fs"), path = require("path");
 const REPO = path.resolve(__dirname, "../../.."), AUS = process.argv[2]; if (AUS) fs.mkdirSync(AUS, { recursive: true });
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webp": "image/webp", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2" };
 let gut = 0, fehler = 0;

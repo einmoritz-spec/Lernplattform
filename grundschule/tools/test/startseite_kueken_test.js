@@ -1,6 +1,6 @@
 /* Watvögel mit Küken (js/szene-kueken.js). Aufruf: python3 -m http.server 8765 (im Hauptordner), dann NODE_PATH=… node grundschule/tools/test/startseite_kueken_test.js
    Küken nur am Strand und nur in ihrer Zeit, Haltungen gehen ohne harten Schnitt ineinander über, sie fliegen nie, niemand springt oder taucht mitten im Bild auf, alle Bilder da, die Familie bleibt mindestens 15 Minuten beisammen */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (b, t, z = "") => { console.log(b ? "ok    " : "FEHLER", t, b ? "" : z); if (!b) schlecht++; };
+const { chromium } = require("./lebendig.js"); let schlecht = 0; const ok = (b, t, z = "") => { console.log(b ? "ok    " : "FEHLER", t, b ? "" : z); if (!b) schlecht++; };
 const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class extends D { constructor(...a) { a.length ? super(...a) : super(D.now() + o); } static now() { return D.now() + o; } }; };
 (async () => {
   const b = await chromium.launch(), lauf = async ([typ, ort]) => {
