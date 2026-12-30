@@ -6,52 +6,60 @@ kurz: Achtel, Viertel, Halbe, Ganze, punktierte Noten, Pausen.
 lehrplan: th26-mu-16, th26-mu-17, th26-mu-23, th10-mu-19, th10-mu-20, th10-mu-23
 werkzeug: rhythmus
 schlagworte: Ganze, Halbe, Viertel, Achtel, Pausen, punktierte Note
-buch: mudnote 1 | mudnwert 1 | mudgrund 1 | mudjohn 12, 13, 23, 24, 14, 12–24 | mudganze 1 | mudhalbe 1 | mudvier 1 | mudacht 1 | mudsechz 1 | mudpause 1 | mudvpause 1 | mudapause 1 | mudpunkt 1 | mudhalte 1 | mudbrun 81, 82, 83, 81–83 | mudmensur 1 | mudmodal 1 | mudlisa 9
+buch: mudnote 1 | mudomtno 1 | mudomtrh 1 | mudomt 1 | mucomts 1 | mudhalte 1 | mudbrun 81, 82, 81–82, 83, 81–83 | mudoenot 1 | mudmensur 1 | mudlisa 9
 ---
 ## Sachinfo
 ### Was ist ein Notenwert?
-Eine **Note** ist ein grafisches Zeichen für einen Ton. Das Wort geht auf lateinisch *nota* „Kennzeichen, Schriftzeichen, Tonzeichen“ zurück. [[mudnote 1]] Der **Notenwert** ist die Dauer des Tons, den die Note bezeichnet. Diese Dauer hängt vom vorgegebenen Tempo und vom Metrum ab. [[mudnwert 1]] Ein Notenzeichen steht deshalb für keine feste Zahl von Sekunden.
+Eine **Note** ist ein grafisches Zeichen für einen Ton. Das Wort geht auf lateinisch *nota* „Kennzeichen, Schriftzeichen, Tonzeichen“ zurück. [[mudnote 1]] Sie gibt zweierlei an: Ihr Platz im Liniensystem steht für die Tonhöhe, ihre Form für die Dauer. [[mudomtno 1]] [[mudomtrh 1]] → [Noten im Notensystem](#/thema/musik/noten-lesen)
 
-Als Bezugsmaß dient der **Grundschlag**, ein gleichmäßiger Puls, der die Grundlage des Metrums bildet. [[mudgrund 1]] Die Notenlehre spricht auch von der **Zählzeit**, die unserem Pulsschlag entspricht. [[mudjohn 12]] → [Grundschlag und Takt](#/thema/musik/grundschlag-takt)
+Der **Notenwert** ist keine absolute Zeitangabe. Die Werte sind gestuft und nur im Verhältnis zueinander festgelegt. [[mudomtrh 1]] Wie lange ein Ton tatsächlich klingt, hängt vom Tempo ab. Steht über dem Stück zum Beispiel ♩ = 60, kommen 60 Viertelnoten auf eine Minute, eine Viertel dauert dann eine Sekunde. [[mudomt 1]] Bei schnellerem Tempo ist dieselbe Viertel kürzer.
 
-### Ganze, Halbe, Viertel, Achtel
-Die Namen der Notenwerte geben an, welchen Teil einer ganzen Note sie ausmachen:
+### Verhältnis der Werte
+Jeder Wert lässt sich in zwei gleich lange kleinere teilen: Eine ganze Note entspricht zwei halben, vier Vierteln oder acht Achteln. Die Namen folgen diesem Bruchteil, so wie man ein Ganzes in Halbe, Viertel und Achtel zerlegt. [[mudomtrh 1]]
 
-| Name | Dauer |
-|---|---|
-| **ganze Note** | ein ganzer Notenwert |
-| **halbe Note** | die Hälfte davon |
-| **Viertelnote** | der vierte Teil |
-| **Achtelnote** | der achte Teil |
+Gezählt wird in gleichmäßig wiederkehrenden Schlägen, dem **Grundschlag**. Welcher Notenwert einen Schlag bekommt, zeigt die untere Zahl der Taktangabe; eine 4 bedeutet, dass die Viertel der Schlag ist. [[mucomts 1]] Unter dieser Voraussetzung gilt:
 
-[[mudganze 1]] [[mudhalbe 1]] [[mudvier 1]] [[mudacht 1]]
+| Note | Aussehen | Teil der Ganzen | Schläge |
+|---|---|---|---|
+| **ganze Note** | hohler Kopf ohne Hals | 1 | 4 |
+| **halbe Note** | hohler Kopf mit Hals | 1/2 | 2 |
+| **Viertelnote** | ausgefüllter Kopf mit Hals | 1/4 | 1 |
+| **Achtelnote** | ausgefüllter Kopf, Hals, ein Fähnchen | 1/8 | 1/2 |
+| **Sechzehntelnote** | ausgefüllter Kopf, Hals, zwei Fähnchen | 1/16 | 1/4 |
 
-Die Reihe setzt sich fort: Die Sechzehntelnote ist der sechzehnte Teil einer ganzen Note. [[mudsechz 1]] In der Zählung nach Zählzeiten ist die ganze Note das Zeichen, das vier Zählzeiten darstellt. [[mudjohn 13]]
+[[mudomtrh 1]] [[mucomts 1]]
 
-### Teile einer Note
-- Der **Notenkopf** ist der Punkt, mit dem eine Note geschrieben wird; er kann schwarz ausgefüllt sein. [[mudjohn 12]]
-- Der **Notenhals** (auch Stiel) ist der Strich am Kopf. Er führt an der rechten Seite nach oben oder an der linken Seite nach unten. [[mudjohn 12]]
-- Das **Fähnchen** ist ein an die Note angehängtes Zeichen. [[mudjohn 12]]
-- Der **Balken** ist ein dicker Strich, der bei Gruppen kurzer Noten an die Stelle der einzelnen Fähnchen tritt. [[mudjohn 13]]
+Die Zahl der Schläge ändert sich, wenn ein anderer Wert den Schlag trägt, etwa die halbe oder die Achtelnote. Das Verhältnis der Werte untereinander bleibt gleich. [[mucomts 1]] → [Grundschlag und Takt](#/thema/musik/grundschlag-takt)
+
+Beim lauten Zählen erhält im Vierteltakt jeder Schlag eine Zahl. Lange Noten werden über mehrere Zahlen ausgehalten, und das zweite Achtel eines Schlags wird mit „und“ gezählt: „1 und 2 und“. [[mucomts 1]]
+
+### Woraus eine Note besteht
+Die Form einer Note zeigt Schritt für Schritt die Halbierung an: Ein Hals macht aus der ganzen eine halbe Note, das Ausfüllen des Kopfes aus der halben eine Viertelnote, jedes Fähnchen halbiert den Wert noch einmal. [[mudomtrh 1]]
+- Der **Notenkopf** ist oval und leicht schräg nach rechts oben geneigt. Er ist entweder hohl (weiß) oder ausgefüllt (schwarz). [[mudomtno 1]] Ausgefüllt sind die Viertel und alle kürzeren Werte. [[mudomtrh 1]]
+- Der **Notenhals** ist der senkrechte Strich am Kopf. Er führt rechts nach oben oder links nach unten. [[mudomtno 1]] Ausgefüllte Köpfe haben immer einen Hals. [[mudomtrh 1]]
+- Das **Fähnchen** ist eine geschwungene Linie am Ende des Halses. [[mudomtno 1]] Werte unterhalb der Sechzehntel erhalten weitere Fähnchen. [[mudomtrh 1]]
+- Der **Balken** ist ein waagerechter Strich, der mehrere kurze Noten verbindet. [[mudomtno 1]] Er fasst in der Regel die Noten zusammen, die auf einen Schlag fallen, bei der Viertel als Schlag also zwei Achtel oder vier Sechzehntel. So wird die Gliederung des Takts sichtbar. Viertelnoten erhalten keinen Balken. [[mucomts 1]]
 
 ### Pausen
-Eine **Pause** ist in der Musik eine Unterbrechung zwischen Tönen. Ihre Dauer hängt wie die der Noten von Tempo und Metrum ab. [[mudpause 1]] Zu den Notenwerten gibt es entsprechende Pausenwerte: Die Viertelpause dauert so lange wie eine Viertelnote, die Achtelpause so lange wie eine Achtelnote. [[mudvpause 1]] [[mudapause 1]]
+Eine **Pause** ist eine gemessene Stille. Zu jedem Notenwert gibt es einen gleich langen Pausenwert, und auch die Pausen halbieren sich von Stufe zu Stufe. [[mudomtrh 1]] Im Takt mit Viertelschlag dauert die ganze Pause demnach vier Schläge, die halbe zwei, die Viertelpause einen und die Achtelpause einen halben. [[mudomtrh 1]] [[mucomts 1]]
 
-Die ganze und die halbe Pause sehen ähnlich aus und unterscheiden sich durch ihre Lage: Die **ganze Pause** hängt an einer Notenlinie, die **halbe Pause** steht auf einer Linie. [[mudjohn 23]]
+Die ganze und die halbe Pause haben ähnliche Formen und unterscheiden sich durch ihre Lage: Die **ganze Pause** hängt unter einer Notenlinie, die **halbe Pause** sitzt auf einer Linie. Die Viertelpause hat eine eigene, schwer zu zeichnende Form. Von der Achtel- zur Sechzehntelpause kommt ein weiteres Fähnchen hinzu. [[mudomtrh 1]]
 
 ### Punktierung und Haltebogen
-Ein Punkt rechts neben einer Note oder Pause verlängert ihren Wert **um die Hälfte**. Das heißt **Punktierung**. [[mudpunkt 1]] Eine punktierte halbe Note dauert demnach so lange wie drei Viertel. Der Punkt steht meist anstelle einer zweiten Note, die man sonst an die erste anbinden müsste. [[mudjohn 24]]
+Ein Punkt rechts neben einer Note oder Pause verlängert ihren Wert um die Hälfte. Das heißt **Punktierung**. Eine punktierte halbe Note ist so lang wie drei Viertel (drei Schläge), eine punktierte Viertel so lang wie drei Achtel (anderthalb Schläge). Ein zweiter Punkt fügt noch die Hälfte des ersten Zusatzes an. [[mudomtrh 1]]
 
-Der **Haltebogen** verbindet zwei Noten gleicher Tonhöhe und verlängert die erste um den Zeitwert der zweiten. [[mudhalte 1]] [[mudjohn 24]] So lassen sich auch Dauern schreiben, die über einen Taktstrich hinausreichen. [[mudhalte 1]]
+Der **Haltebogen** verbindet Noten gleicher Tonhöhe und zählt ihre Dauern zusammen. Der Ton wird nur einmal angesungen oder angespielt. Eine halbe und eine angebundene Viertel klingen deshalb wie eine punktierte halbe Note. [[mudomtrh 1]] So lassen sich auch Dauern schreiben, die über einen Taktstrich hinausreichen. [[mudhalte 1]] Pausen werden nicht gebunden. Ein gleich aussehender Bogen über verschieden hohen Tönen ist kein Haltebogen, sondern ein Bindebogen, der die Art des Spielens angibt. [[mudomtrh 1]]
 
 ### Rhythmussprache
-In einer **Rhythmussprache** werden Rhythmen mit festen Silben oder Wörtern gesprochen. Verbreitet sind verschiedene Systeme:
+Zum Sprechen von Rhythmen gibt es mehrere Systeme mit festen Silben oder Wörtern: [[mudbrun 81]]
 - Bei **Kodály** führen Silben zur Notenschrift hin, etwa *ta* für die Viertel und *ti* für die Achtel. [[mudbrun 81]]
-- **Edwin Gordon** verwendet Silben wie *du* und *dei* oder *du, da, di*. [[mudbrun 81]] Die Silben richten sich nach dem Metrum: *du-dei* steht für ein Zweiermetrum, *du-da-di* für ein Dreiermetrum. [[mudbrun 82]]
+- **Edwin Gordon** verwendet Silben wie *du* und *dei* oder *du, da, di*. [[mudbrun 81]] Sie richten sich nach dem Metrum: *du-dei* steht für ein Zweiermetrum, *du-da-di* für ein Dreiermetrum. [[mudbrun 82]]
 - **Carl Orff und Gunild Keetman** arbeiten mit Wörtern, zum Beispiel *Bir-nen* oder *Sil-vi-a*. [[mudbrun 81]]
 
+Der Aufbauende Musikunterricht hat sich für Gordons Sprache entschieden, weil sie den Lernweg von der Körperbewegung bis zur Notation begleitet. [[mudbrun 81–82]]
+
 ### Geschichte
-Die **Mensuralnotation** entstand im 13. Jahrhundert. Anders als die ältere Notenschrift gab sie auch die Tondauer an, und zwar mit rhythmisch unterschiedenen Noten- und Pausenzeichen. [[mudmensur 1]] Schon die **Modalnotation** des 12. und 13. Jahrhunderts diente vor allem dazu, verschiedene Rhythmen zu unterscheiden. [[mudmodal 1]] Einzelne Zeichen der mittelalterlichen Mensuralschrift wurden in die heutige Notenschrift übernommen. [[mudjohn 14]] → [Noten im Notensystem](#/thema/musik/noten-lesen)
+Als seit dem 12. Jahrhundert mehrstimmige Werke mit Quadratnoten auf Linien notiert wurden, waren die Tonhöhen eindeutig, die Dauern aber noch nicht. Die Schrift kannte keine eigenen Zeichen für lang und kurz. Der Rhythmus folgte wenigen Mustern aus Längen und Kürzen, den **Modi**, die man nur an der Gruppierung der Zeichen erkannte. [[mudoenot 1]] Die spätere **Mensuralnotation** gab die Tondauer mit unterschiedlichen Noten- und Pausenzeichen an. [[mudmensur 1]] Um 1430 ging man bei den größeren Werten dazu über, nur noch die Umrisse zu schreiben, weil die Tinte beim Ausmalen durch das damalige Papier schlug: Die Noten wurden „weiß“. Die heutige Notenschrift ist eine Weiterentwicklung der Mensuralnotation, aus eckigen Noten wurden runde. [[mudoenot 1]]
 
 ## Unterrichtsideen
 - **Rhythmen sprechen und mit dem Körper spielen:** Beim Arrangieren wird zuerst mit Körperinstrumenten gearbeitet: Rhythmen sprechen, klatschen, stampfen. Instrumente kommen danach nacheinander dazu. [[mudlisa 9]]
@@ -64,18 +72,19 @@ Die **Mensuralnotation** entstand im 13. Jahrhundert. Anders als die ältere Not
 ## Wortschatz
 ### Noten
 - die Note: Zeichen für einen Ton [[mudnote 1]]
-- der Notenwert: wie lang ein Ton im Verhältnis dauert [[mudnwert 1]]
-- die ganze Note: der ganze Notenwert [[mudganze 1]]
-- die halbe Note: halb so lang wie die ganze [[mudhalbe 1]]
-- die Viertelnote: der vierte Teil der ganzen [[mudvier 1]]
-- die Achtelnote: der achte Teil der ganzen [[mudacht 1]]
-- die Pause: Unterbrechung zwischen Tönen [[mudpause 1]]
+- der Notenwert: wie lang ein Ton im Verhältnis zu anderen dauert [[mudomtrh 1]]
+- die ganze Note: die längste der gebräuchlichen Noten [[mudomtrh 1]]
+- die halbe Note: halb so lang wie die ganze [[mudomtrh 1]]
+- die Viertelnote: vier davon sind so lang wie eine ganze [[mudomtrh 1]]
+- die Achtelnote: halb so lang wie die Viertelnote [[mudomtrh 1]]
+- die Pause: eine gemessene Stille [[mudomtrh 1]]
 ### Teile und Zeichen
-- der Notenkopf: der Punkt der Note [[mudjohn 12]]
-- der Notenhals: der Strich am Notenkopf [[mudjohn 12]]
-- der Balken: dicker Strich, der kurze Noten verbindet [[mudjohn 13]]
-- der Haltebogen: verbindet zwei gleich hohe Töne zu einem längeren [[mudhalte 1]]
+- der Notenkopf: der ovale Teil der Note [[mudomtno 1]]
+- der Notenhals: der Strich am Notenkopf [[mudomtno 1]]
+- das Fähnchen: geschwungene Linie am Hals [[mudomtno 1]]
+- der Balken: Strich, der kurze Noten verbindet [[mudomtno 1]]
+- der Haltebogen: verbindet zwei gleich hohe Töne zu einem längeren [[mudomtrh 1]]
 
 ## Bücher und Medien
-- Kurt Johnen, Allgemeine Musiklehre (Reclam): Notenschrift, Notenwerte, Pausen und Takt für die eigene Vorbereitung [[mudjohn 12–24]]
+- Open Music Theory, Kapitel zu Notation und Rhythmus (englisch, frei im Netz), für die eigene Vorbereitung [[mudomtrh 1]]
 - Georg Brunner, Beispiele für einen Aufbauenden Musikunterricht in der Grundschule (frei auf peDOCS): Rhythmussprache und Weg zur Notenschrift [[mudbrun 81–83]]

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Aufnehmen, Hörspiel und Video vertonen, Urheberrecht, Lautstärke und Gehör.
 lehrplan: th26-mu-10, th26-mu-11, th26-mu-12, th10-mu-10, th10-mu-11, th10-mu-12
 schlagworte: Aufnahme, Hörspiel, Urheberrecht, Kopfhörer, Gehör, Vertonen
-buch: mudtonf 1 | mudmikro 1 | muddwdigi 1 | muddwmp3 1 | mudgarage 9, 3 | mudphono 1 | mudfilm 1 | mudlsahs 3, 6 | mudurhg 1 | mudbpbvg 1 | mudiright 71, 24, 21, 2, 117 | mudbpbwer 1 | mudurh53 1 | mudurh60a 1 | mudurh52 1 | muddwstre 1 | mudbpbnut 1 | mudbpboer 1 | mudizpb 60 | mudspiel 11 | ubaohr 1 | mudtenac 5, 7, 11, 3 | mudbpbein 21 | mudlsads 2
+buch: mudmizauf 1 | mudmiznot 1 | mudgema 1 | mudtonf 1 | mudmikro 1 | muddwdigi 1 | muddwmp3 1 | mudgarage 9, 3 | mudphono 1 | mudfilm 1 | mudlsahs 3, 6 | mudurhg 1 | mudbpbvg 1 | mudiright 71, 24, 21, 2, 117 | mudbpbwer 1 | mudurh53 1 | mudurh60a 1 | mudurh52 1 | muddwstre 1 | mudbpbnut 1 | mudbpboer 1 | mudizpb 60 | mudspiel 11 | ubaohr 1 | mudtenac 5, 7, 11, 3 | mudbpbein 21 | mudlsads 2
 ---
 ## Sachinfo
 ### Vom Schall zur Aufnahme
@@ -35,14 +35,23 @@ Der Kauf einer Musik-CD, eines Hörbuchs oder einer MP3-Datei erlaubt nicht jede
 
 Nach § 53 UrhG darf eine natürliche Person einzelne Kopien eines Werks zum privaten Gebrauch herstellen, wenn dies keinem Erwerb dient und die Vorlage nicht offensichtlich rechtswidrig hergestellt oder ins Netz gestellt wurde. [[mudurh53 1]] Diese Kopien dürfen weder verbreitet noch öffentlich wiedergegeben werden. [[mudurh53 1]] Ein Kopierschutz darf auch für private Kopien nicht umgangen werden. [[mudiright 24]]
 
-**Noten** dürfen grundsätzlich nur mit Einwilligung des Berechtigten kopiert werden; Abschreiben mit der Hand gehört zu den Ausnahmen. [[mudurh53 1]] Öffentliche Aufführungen dürfen nur mit Einwilligung auf Bild- oder Tonträger aufgenommen werden. [[mudurh53 1]]
+Öffentliche Aufführungen dürfen nur mit Einwilligung auf Bild- oder Tonträger aufgenommen werden. [[mudurh53 1]] Wer fremde Musik aufnimmt und die Aufnahme verbreitet oder ins Internet stellt, braucht dafür grundsätzlich eine eigene Erlaubnis, auch wenn die Aufführung selbst erlaubt ist. Neben den Rechten der Urheber sind dabei die Rechte der Ausübenden zu beachten. [[mudmizauf 1]]
+
+### Noten und Liedtexte kopieren
+Für jede Kopie geschützter Noten ist grundsätzlich eine Einwilligung nötig, gleich ob fotokopiert, gescannt, mit dem Handy fotografiert oder ausgedruckt wird. [[mudmiznot 1]] Für den Unterricht an staatlichen und den meisten privaten Schulen gibt es einen Pauschalvertrag der Bundesländer mit den Verwertungsgesellschaften und Verlagen. Er erlaubt analoge und digitale Kopien von Noten und Liedtexten in folgendem Umfang: [[mudmiznot 1]]
+- Werke bis höchstens 6 Seiten vollständig, [[mudmiznot 1]]
+- von größeren Werken bis zu 15 Prozent, höchstens 20 Seiten. [[mudmiznot 1]]
+
+Der Vertrag gilt nicht für Kopien für Arbeitsgemeinschaften wie Chor, Orchester oder Big Band. Dafür ist eine gesonderte Lizenz der VG Musikedition nötig. [[mudmiznot 1]] Gemeinfreie Werke dürfen kopiert werden, doch können neuere wissenschaftliche Ausgaben solcher Werke 25 Jahre lang eigens geschützt sein. [[mudmiznot 1]]
 
 ### Unterricht und Schulveranstaltungen
-§ 60a UrhG erlaubt für Unterricht an Bildungseinrichtungen, zu nicht kommerziellen Zwecken bis zu **15 Prozent** eines veröffentlichten Werks zu nutzen, vor allem für die Beteiligten derselben Veranstaltung und die Lehrenden derselben Einrichtung. Abbildungen, kleine Werke, vergriffene Werke und einzelne Beiträge aus Fachzeitschriften dürfen vollständig genutzt werden. [[mudurh60a 1]]
+§ 60a UrhG erlaubt für Unterricht an Bildungseinrichtungen, zu nicht kommerziellen Zwecken bis zu **15 Prozent** eines veröffentlichten Werks zu nutzen, vor allem für die Beteiligten derselben Veranstaltung und die Lehrenden derselben Einrichtung, außerdem für Dritte, wenn Unterrichts- oder Lernergebnisse an der Einrichtung präsentiert werden. [[mudmizauf 1]] Abbildungen, kleine Werke, vergriffene Werke und einzelne Beiträge aus Fachzeitschriften dürfen vollständig genutzt werden. [[mudurh60a 1]]
 
 Ausgenommen sind unter anderem das Mitschneiden öffentlich aufgeführter Werke, als Schulbücher gekennzeichnete Werke und das Kopieren von Noten. Diese Ausnahmen greifen, wenn Lizenzen für die Nutzung leicht verfügbar und auffindbar sind. [[mudurh60a 1]]
 
 Die **öffentliche Wiedergabe** eines veröffentlichten Werks ist nach § 52 UrhG ohne Einwilligung zulässig, wenn der Veranstalter keinen Erwerbszweck verfolgt, der Eintritt frei ist und die Auftretenden keine besondere Vergütung erhalten. Eine angemessene Vergütung an den Urheber ist grundsätzlich trotzdem zu zahlen. Für bestimmte Veranstaltungen mit abgegrenztem Personenkreis, darunter solche der Jugendhilfe und der Altenpflege, entfällt sie. [[mudurh52 1]] Bühnenaufführungen, das Bereitstellen im Internet, Sendungen und Filmvorführungen brauchen stets eine Einwilligung. [[mudurh52 1]]
+
+Unterricht im Klassenverband ist in der Regel nicht öffentlich, Musik darf dort ohne Vergütung aufgeführt und wiedergegeben werden. Bei Streamingdiensten können allerdings deren Nutzungsbedingungen die Wiedergabe einschränken. [[mudmizauf 1]] Anders ist es bei Schulkonzerten und Schulfesten, bunten Abenden, Schultheater, Sportveranstaltungen oder Abschlussfeiern: Musik außerhalb des Unterrichts meldet die Schule bei der GEMA an. [[mudgema 1]] [[mudmizauf 1]] Schulen können mit der GEMA einen Pauschalvertrag schließen. Er deckt Veranstaltungen ab, die in der Schule, auf dem Schulgelände oder in unentgeltlich überlassenen Räumen stattfinden, höchstens 2,56 € Eintritt kosten und Erlöse nur aus eigener Bewirtung erzielen, sowie die Beschallung von Pausen und Schulhof. Angemeldet werden die Veranstaltungen auch dann. [[mudgema 1]]
 
 ### Veröffentlichen und Streaming
 **Streaming** ist die Übertragung digitaler Inhalte als Datenstrom, sodass man sie ohne vorheriges Speichern der ganzen Datei abspielen kann. [[muddwstre 1]] Außerhalb des privaten Bereichs braucht die Nutzung fremder Musik, Filme und Texte in der Regel eine Erlaubnis. Das gilt auch für Musik, die nur im Hintergrund eines ins Netz gestellten Videos läuft. Frei nutzbar sind gemeinfreie Werke und Inhalte, deren freie Lizenz die Nutzung erlaubt. [[mudbpbnut 1]] Freie Lizenzen wie **Creative Commons** nennen Bedingungen, etwa die Namensnennung oder ein Verbot der Bearbeitung. [[mudbpboer 1]]
