@@ -60,7 +60,7 @@ function greif(alt0, H, o = {}) {
         c = { ...c, l: (c.l || 1) * (e < R + .24 ? .5 : .85) * (1 - .5 * stirn), heb: 0 };
         /* Nackte gelbe Haut: bei Falken vom Auge zur Wachshaut, bei den übrigen der Mundwinkel, der bis unter das Auge reicht */
         const haut = T.zuegel && linie([[T.x + .1, T.y + T.oben * .25], [ex + R, ey - R * .35]], p.kx, p.ky, T.zuegel, .4) > .5 || T.winkel && linie([[T.x + .1, T.y + T.mund], [T.winkel, T.y + T.mund - .05]], p.kx, p.ky, .036, .4) > .5;
-        if (haut) return { c: M(T.wachs, T.zuegel ? "#8a6a20" : typeof c.c === "string" ? c.c : "#6a5436", T.zuegel ? p.w * .25 : .25 + p.w * .35), b: .5, l: .3, heb: 0 };
+        if (haut) return { c: M(T.wachs, T.zuegel ? "#8a6a20" : typeof c.c === "string" ? c.c : "#6a5436", T.zuegel ? .42 + p.w * .08 : .25 + p.w * .35), b: .5, l: .3, heb: 0 };
         if (o.braue && linie([[ex + R * 1.7, ey + R * .9], [ex, ey + R * 1.3], [ex - R * 2.2, ey + R * .85]], p.kx, p.ky, .085, .5) > .5) return { c: o.braue, b: .25, l: .6, heb: 0 };
       }
       /* Kehle kurz, sonst steht im Flug ein Zipfel unter dem Kinn */ if (p.s > .62 && p.v < -.35) c = { ...c, l: (c.l || 1) * .6 };
@@ -71,7 +71,7 @@ function greif(alt0, H, o = {}) {
       if (o.schwinge) { const r = o.schwinge.call(this, g, i, n, seite, f, H); if (r !== undefined && r !== f) return r; }
       if (seite === "u" || !D || !/^(GD|MD|KD|SF|TF)$/.test(g)) return f;
       const z = (i * 7 + g.charCodeAt(0)) % 5 / 5, hell = g === "GD" || g === "TF" ? .12 : 0;
-      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [M(D.farben[1], D.saum, (D.stark ?? .7) * (/^[ST]F$/.test(g) ? .35 : 1)), D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
+      return { c: M(M(D.farben[0], D.farben[1], z), "#20160f", hell), ...(D.saum ? { saum: [M(D.farben[1], D.saum, (D.stark ?? .45) * (/^[ST]F$/.test(g) ? .35 : g === "GD" ? .3 : 1)), D.breit ?? .22] } : {}), ...(D.muster ? { muster: typeof D.muster === "function" ? D.muster(g, i) : D.muster } : {}) };
     },
   };
 }
@@ -82,7 +82,7 @@ function neigen(alt, grad, fuss) {
 }
 /* Köpfe der Greife im Maß des Kopfradius, vom Foto genommen. x, y: Ansatz des Schnabels, oben/unten: seine Höhe dort (so hoch wie die Schnauze, damit die Stirn ohne Stufe in die Wachshaut läuft), mund: Mundspalte, lang, haken (wie tief die Spitze reicht), breit, wachs: Farbe und Anteil der Wachshaut, horn: [am Ansatz, Spitze], stirn: über 1 steil und rund, unter 1 flach. auge, ex, ey, wz: Größe und Ort des Auges, Lage des Wulsts */
 const TYP = {
-  falke: { x: .93, y: .02, oben: .30, unten: .36, mund: -.10, lang: .62, haken: .46, breit: .31, wachs: "#e8bd35", wa: .26, horn: ["#6c7985", "#1e2227"], zahn: .06, stirn: 1.35, auge: .228, ex: .50, ey: .20, wulst: .25, wz: .52, zuegel: .08, frei: 1.12 },
+  falke: { x: .93, y: .02, oben: .30, unten: .36, mund: -.10, lang: .62, haken: .46, breit: .31, wachs: "#e8bd35", wa: .26, horn: ["#6c7985", "#1e2227"], zahn: .06, stirn: 1.35, auge: .228, ex: .50, ey: .20, wulst: .25, wz: .52, zuegel: .065, frei: 1.12 },
   griff: { x: .92, y: .0, oben: .30, unten: .34, mund: -.10, lang: .66, haken: .50, breit: .29, wachs: "#e3c04a", wa: .28, horn: ["#4f5a65", "#1a1d21"], stirn: 1.1, auge: .235, ex: .52, ey: .19, wulst: .7, wz: .56, frei: 1.1 },
   bussard: { x: .95, y: -.02, oben: .31, unten: .34, mund: -.11, lang: .72, haken: .52, breit: .30, wachs: "#e6bf3a", wa: .33, horn: ["#4e5760", "#17191c"], stirn: 1.05, auge: .205, ex: .55, ey: .20, wulst: .7, wz: .56, winkel: .70, frei: 1.06 },
   milan: { x: .98, y: -.02, oben: .30, unten: .34, mund: -.11, lang: .86, haken: .52, breit: .28, wachs: "#e6bf3a", wa: .36, horn: ["#5a543f", "#1b1a1a"], stirn: .95, auge: .195, ex: .56, ey: .20, wulst: .5, wz: .54, winkel: .72, frei: 1.06 },
