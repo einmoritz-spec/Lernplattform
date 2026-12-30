@@ -31,8 +31,8 @@ function stunde(st) {
   const { h } = st;
   /* Sonne: tief steht sie rot und trifft nur noch die Höhen (Alpenglühen), nachts scheint der Mond */
   const tags = st.g.sonne || !st.zeit, li = h.licht.map(v => v ** 1.9), hell = Math.max(...h.licht), mond = tags ? 0 : st.mondhell * h.nacht, lin = f => f.map(v => (v / 255) ** 2.2), HH = st.zeit ? h.H : 40;
-  const tief = weich(16, 0, HH), sf = tags ? mix([1, .97, .90], [1.0, .50, .27], tief) : [.55, .70, 1], stark = tags ? 3.3 * weich(-3.2, 5, HH) * (1 - .25 * tief) * (st.dunkel ? .16 : 1) : .10 * mond, sonne = sf.map(v => v * stark);
-  const him = lin(mix(h.farben[0], h.farben[1], .5)).map((v, i) => v / Math.max(...lin(mix(h.farben[0], h.farben[1], .5)))), amb = him.map((v, i) => (.46 * v + .04) * (.35 * li[i] + .65 * hell ** 1.9) * (st.dunkel ? .8 : 1) + (tags ? 0 : .012 * [.5, .7, 1.1][i]));
+  const tief = weich(16, 0, HH), sf = tags ? mix([1, .97, .90], [1.0, .50, .27], tief) : [.55, .70, 1], stark = tags ? 3.3 * weich(-3.2, 5, HH) * (1 - .25 * tief) * (st.dunkel ? .16 : 1) : .20 * mond, sonne = sf.map(v => v * stark);
+  const him = lin(mix(h.farben[0], h.farben[1], .5)).map((v, i) => v / Math.max(...lin(mix(h.farben[0], h.farben[1], .5)))), amb = him.map((v, i) => (.46 * v + .04) * (.35 * li[i] + .65 * hell ** 1.9) * (st.dunkel ? .8 : 1) + (tags ? 0 : (.016 + .012 * mond) * [.5, .7, 1.1][i]));
   return { sonne, amb, tags, HH, tief, lin };
 }
 /* Licht auf Vögeln und Säugetieren, passend zur gerechneten Matte: Steht die Sonne tief, liegt der Boden fast im Schatten */
@@ -61,6 +61,15 @@ function* berge(c, st, dpr) {
     if (y % 12 === 11) yield;
   }
   bild0 = leinwand(W, H); bild0.getContext("2d").putImageData(I, 0, 0); schluessel = key; hin();
+}
+
+/* ---------- Talnebel: liegt morgens zwischen Bergwald und Matte, im Herbst am dichtesten, nicht an jedem Tag ----------
+   Weiche Schwaden, nach allen Seiten auslaufend. Die Matte wird danach darüber gezeichnet, vorn steht er also nie im Weg */
+function talnebel(c, st) {
+  if (!st.zeit) return; const { h, breit: B, hoch, wl } = st, D = hoch - wl, tag = Math.floor((+st.d - st.d.getTimezoneOffset() * 6e4) / 864e5), w = wuerfel(tag), laune = .35 + .65 * w(), morgen = weich(h.auf - 1.4, h.auf + .3, h.h) * weich(h.auf + 4.2, h.auf + 1.6, h.h), nachts = h.nacht * .35, st0 = { fruehling: .55, sommer: .5, herbst: .95, winter: .45 }[st.jahr] * laune * Math.max(morgen, nachts); if (st0 < .04) return;
+  const f = mix(mix(h.farben[2], [255, 255, 255], .45 * (1 - h.nacht)), h.schein, .25 * h.tief), q = .5, W = Math.ceil(B * q), oben = wl - D * .55, H = Math.ceil(D * .95 * q), n = leinwand(W, H), x = n.getContext("2d"), z = wuerfel(tag + 7);
+  for (let i = 0; i < 46; i++) { const r = B * (.07 + .15 * z()) * q, X = z() * W, Y = H * (.44 + .34 * z() * z() - .22 * z()), a = .16 + .20 * z(); x.save(); x.translate(X, Y); x.scale(1, .16 + .12 * z()); const G = x.createRadialGradient(0, 0, 0, 0, 0, r); G.addColorStop(0, css(f, a)); G.addColorStop(.5, css(f, a * .5)); G.addColorStop(1, css(f, 0)); x.fillStyle = G; x.beginPath(); x.arc(0, 0, r, 0, 7); x.fill(); x.restore(); }
+  c.save(); c.globalAlpha = Math.min(1, st0 * 1.15); c.imageSmoothingQuality = "high"; c.drawImage(n, 0, oben, B, H / q); c.restore();
 }
 
 /* ---------- Matte davor: ein räumliches Modell (tools/alpen/matte.py), genauso ins Licht der Uhrzeit gesetzt ----------
@@ -99,5 +108,5 @@ function* matte(c, st, dpr, himmel) {
   const o = Math.floor(Math.min(...Array.from({ length: 30 }, (_, i) => st.boden(i / 29 * st.breit)))) - 4, h = st.hoch - o, v = leinwand(Math.round(st.breit * dpr), Math.round(h * dpr)), x = v.getContext("2d"); x.setTransform(dpr, 0, 0, dpr, 0, -o * dpr); x.beginPath(); x.moveTo(-5, st.hoch); for (let i = -5; i <= st.breit + 6; i += 3) x.lineTo(i, st.boden(i) - (rausch(i / 2.3, 5) * 5 * st.s)); x.lineTo(st.breit + 6, st.hoch); x.closePath(); x.clip(); if (m) x.drawImage(m.c, m.x, m.y, m.b, m.h); M.vorn = v; M.vornH = h;
 }
 const fertig = () => { }, bild = () => { }, weg = () => { };
-return { tierlicht, bilder, berge, ebenen, matte, fertig, bild, weg };
+return { tierlicht, talnebel, bilder, berge, ebenen, matte, fertig, bild, weg };
 })();

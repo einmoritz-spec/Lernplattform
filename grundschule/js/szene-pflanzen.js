@@ -87,6 +87,7 @@ function setzen(s) {
       if (s.alpen) { const wo = p2(PLATZ[lage][t.platz])[0], T = s.teich, F = wo === "fels" && s.felsfuss.reduce((p, q) => !p || Math.abs(q.x - u * B) < Math.abs(p.x - u * B) ? q : p, null); if (wo === "nass") { const a = u * TAU; x0 = T.x + cos(a) * T.rx * 1.06; y0 = T.y + sin(a) * T.ry * 1.15 + 2 * S; } else if (F) { x0 = F.x; y0 = F.y + 3 * S; } g0 = .2 + .72 * klemm((y0 - s.wl) / (H - s.wl), -.1, 1); } } else { x0 = u * B; const o = s.boden(x0); y0 = o + (vorn(x0) - o) * tf; g0 = .82 + .3 * tf; }
     for (let i = 0; i < n; i++) {
       const breit = Math.sqrt(n) * PX(Math.min(t.a.h, 60)) * .33 * S * g0, a = w() * TAU, q = Math.sqrt(w()); let x = x0 + cos(a) * q * breit * 1.5, y = y0 + sin(a) * q * breit * (weit ? .3 : .55); const r = Array.from({ length: 40 }, w), kl = .8 + w() * .36, f = w(), nei = (w() - .5) * .42;
+      if (s.alpen && weit) for (const f of s.felsen) if (x > f[0] && x < f[1] && y > f[2] && y < f[3]) y = f[3] + 2 * S;   // nie mitten auf einem Felsen
       if (x < -6 || x > B + 6) continue; if (weit) { const b = s.weg?.(y); if (b && Math.abs(x - b.x) < b.b * .5 + 3 * S * g0 || y > s.boden(x) + 2) continue; } else {
         /* Der ganze Fuß steht auf dem Boden, nicht nur die Mitte: am Seeufer landeinwärts rücken, bis links und rechts Land ist */
         const fuss = FUSS(t.a.h) * S, land = x => Math.max(s.boden(x - fuss), s.boden(x), s.boden(x + fuss)) + (s.meer ? 7 : 5) * S, tief = x => vorn(x) + (s.held ? (wiese ? 0 : -14) : 2);
