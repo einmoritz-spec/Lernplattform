@@ -26,7 +26,7 @@ window.StartVorab = (() => {
   /* Einstellungen der Landschaft wie in szene-start.js, null = keine Landschaft */
   function landschaft() {
     const bg = lies("gsp.hg")?.[modus()]?.bg || "ohne"; if (bg !== "ohne") return null;
-    const x = lies("gsp.szene") || {}, E = { ort: x.ort || "", stil: x.stil === "bunt" ? "bunt" : "" }; for (const k of ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"]) E[k] = x[k] !== false;
+    const x = lies("gsp.szene") || {}, E = { ort: x.ort || "", stil: window.SzBunt?.stil(x) }; for (const k of ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"]) E[k] = x[k] !== false;
     return E.zeit || E.jahr ? E : null;
   }
   const feste = E => { const v = lies(LS)?.fest; return E.feste && v?.tag === heute(new Date()) && Array.isArray(v.liste) ? v.liste : []; };

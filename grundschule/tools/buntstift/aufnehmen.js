@@ -2,7 +2,7 @@
    node aufnehmen.js <ordner> [filter]   filter: Teil des Namens, etwa „see-winter“ oder „-hy“. Vorhandenes wird übersprungen.
    Voraussetzung: im Hauptordner läuft „python3 -m http.server 8765“ und die Bilderordner sind verknüpft.
    Je Name vier Bilder: -land (ohne Tiere), -himmel (nur der Himmel), -maske (Land vor Magenta, trennt Himmel und Land genau), -tiere (mit vielen Tieren) */
-const { chromium } = require("playwright"), fs = require("fs"), [, , AUS, FILTER = ""] = process.argv;
+const { chromium } = require("../test/lebendig.js"), fs = require("fs"), [, , AUS, FILTER = ""] = process.argv;
 const ORTE = ["see", "wiese", "kueste", "wald", "fluss", "schilf", "alpen"];
 /* Tag, Dämmerung (Sonne knapp über dem Horizont) und Nacht je Jahreszeit. Alpen: eigener Kalender (SzGrund.bergJahr) */
 const ZEIT = { winter: ["2027-01-20", "12:20", "16:40", "21:30"], fruehling: ["2027-05-10", "11:00", "20:45", "23:40"], sommer: ["2027-07-12", "11:00", "21:10", "23:59"], herbst: ["2027-10-12", "11:30", "18:20", "22:00"] };

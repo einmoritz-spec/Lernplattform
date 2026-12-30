@@ -1,7 +1,7 @@
 /* Schneller Start: Vor dem Aufblenden der Startseite lädt nichts, was sie nicht braucht (js/nachher.js), danach ist alles da. sw.js fragt beim erneuten Öffnen
    nicht für jede Datei nach, zeigt nach einer Veröffentlichung aber sofort den neuen Stand. Bringt einen eigenen Server mit (eine gemeinsame Last-Modified-Zeit wie
    GitHub Pages).  Aufruf: node grundschule/tools/test/startseite_schnell_test.js */
-const { chromium } = require("playwright"), http = require("http"), fs = require("fs"), path = require("path"), WURZEL = path.join(__dirname, "../../..");
+const { chromium } = require("./lebendig.js"), http = require("http"), fs = require("fs"), path = require("path"), WURZEL = path.join(__dirname, "../../..");
 let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const ART = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".webp": "image/webp", ".woff2": "font/woff2", ".webmanifest": "application/manifest+json" };
 let stand = Date.parse("2026-12-01T10:00:00Z"), log = []; const neu = {};   // neu: Pfad → angehängter Text, eine geänderte Datei

@@ -1,6 +1,6 @@
 /* Tempo der Startseite (js/szene.js, flachLegen und messen): Am Computer liegt alles Stehende in einer Leinwand und sieht genauso aus wie die einzelnen Ebenen, am Handy bleibt es bei Ebenen, Wechsel von Größe, Ort und Seite stimmen.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_flach_test.js · nur ein Teil: NUR=see oder NUR=wechsel */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+const { chromium } = require("./lebendig.js"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const S = "2027-07-12T12:00:00+02:00", W = "2027-01-15T12:00:00+01:00", N = "2027-07-12T23:30:00+02:00", A = "2027-10-10T18:10:00+02:00", FLACH = "#szHimmel.flach";
 (async () => {
   const b = await chromium.launch({ args: ["--enable-unsafe-swiftshader"] }), auf = async (ort, zeit, [width, height, q = 1] = [1440, 900], warte = FLACH) => {

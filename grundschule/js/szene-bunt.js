@@ -9,6 +9,8 @@ window.SzBunt = (() => {
   const PAPIER = [252, 250, 244], NACHT = [18, 25, 52], DUNKEL = [20, 25, 36], LICHT = ["tag", "abend", "nacht"], HALT = [0, .35, .65, .97];
   const ordner = () => BILDORT + "bilder/buntstift/", { mix, rgb, css, licht, JAHR } = SzGrund;
   let kaputt = false, kiste = null, blatt = null, da = "", wecker = 0, gast = null, liste = null, zuletzt = -1;
+  /* Buntstift ist voreingestellt, auch für alle, die nie einen Stil gewählt haben. „leben“ steht nur da, wenn jemand die lebendige Fassung gewählt hat. SZ_STIL: andere Voreinstellung für Tests und Werkzeuge (tools/test/lebendig.js) */
+  const stil = x => ["leben", "bunt"].includes(x?.stil) ? x.stil : window.SZ_STIL || "bunt";
   const an = E => !kaputt && !!E && E.stil === "bunt" && E.jahr !== false;
   const lichtBei = H => H > 5 ? 0 : H < -7 ? 2 : 1;
   const reihe = (ort, jahr, l) => (FARBEN[`${ort}-${jahr}-${LICHT[l]}`] || ["b5d9f6cfe5f4e4eeeea9b98a", "9db4dcdcc9d2f0c3a5857f78", "1a2547263863334a6e1c2b3c"][l]).match(/.{6}/g).map(h => rgb("#" + h));
@@ -66,5 +68,5 @@ window.SzBunt = (() => {
     plan(zufall(6, 18));
   }
   function weg() { ruhe(); kiste?.remove(); blatt?.remove(); blatt = null; da = ""; bilder.clear(); }
-  return { an, wahl, himmel, grund, lege, tiere, ruhe, weg };
+  return { stil, an, wahl, himmel, grund, lege, tiere, ruhe, weg };
 })();
