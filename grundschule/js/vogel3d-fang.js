@@ -25,7 +25,8 @@ const art = id => FANG[id.replace(/-.*$/, "")], kann = id => !!art(id), fisch = 
 const QUER = v.e([-.42, .72, -.55]), LANG = v.e([-1, .04, 0]), kreuz = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 function neu(g, { B, id, fr, nass, wat, luft, meer, satt }) {
   const a = B.art, D = art(id), vogel = id.replace(/-.*$/, ""), aus = l => l[Math.random() * l.length | 0], KS = v.p(a.SPITZE, a.KIEFER, -1), len = v.l(KS), X = v.e(KS), Y = [-X[1], X[0], 0], eis = vogel === "eisvogel", reiher = /reiher/.test(vogel), da = fisch(fr);
-  let F = null, mass = 0, st = "", u = 0, dauer = 0, erster = false, gefressen = false, getaucht = false, gestossen = false, T = 0, L = null, los = nass && !da ? 4 + Math.random() * 4 : 1e9, zapp = 0;
+  let F = null, mass = 0, st = "", u = 0, dauer = 0, erster = false, gefressen = false, getaucht = false, gestossen = false, T = 0, L = null, los = nass && !da ? 4 + Math.random() * 4 : 1e9, zapp = 0, leer = false;
+  /* Mal geht er leer aus, aber nie zweimal hintereinander. Dann taucht er bald noch einmal */ const glueck = () => { leer = !leer && Math.random() > .75; if (leer && nass) los = T + 9 + Math.random() * 6; return !leer; };
   /* Lage: w 0 quer bis 1 längs, s wie weit er im Schlund ist (0 bis 1), h Wurf */ const P = { w: 0, s: 0, h: 0, auf: 0 };
   const nimm = (l, cm) => { F?.weg(); F = Fisch3D.neu(g, aus(l)); mass = cm * a.mcm; Object.assign(P, { w: 0, s: 0, h: 0 }); }, geh = (n, d) => { st = n; u = 0; dauer = d; }, fertig = () => { F?.weg(); F = null; geh("", 0); if (erster) { erster = false; gefressen = true; satt?.(); } };
   if (da) { nimm(meer && D.meer || D.fern, D.cm); erster = true; if (/^y3/.test(fr)) { P.w = 1; geh("laengs", 1.8); } else if (/^y4/.test(fr)) { P.w = 1; P.s = .45; geh("schluck", 1); u = .45; } else geh("quer", 4 + Math.random() * 1.5); }
@@ -40,8 +41,8 @@ function neu(g, { B, id, fr, nass, wat, luft, meer, satt }) {
       T += dt; u += dt; const tat = leben?.tat;
       if (leben && !F && !heim) {
         if (T > los) { los = 1e9; leben.tu("tauchen"); }
-        if (tat === "tauchen") { los = 1e9; if (H.y < -a.box[1][1] * .8 && !getaucht) { getaucht = true; if (Math.random() < .75) { nimm(meer && D.meer || D.nah, D.cm * (.85 + Math.random() * .25)); geh("unten", 1e9); } } } else getaucht = false;
-        if (wat && (H.posen?.stoss || 0) > .7) { if (!gestossen && Math.random() < .7) { nimm(D.nah, D.cm * (.85 + Math.random() * .25)); geh("unten", 1e9); } gestossen = true; } else if (!H.posen?.stoss) gestossen = false;
+        if (tat === "tauchen") { if (!getaucht) los = 1e9; if (H.y < -a.box[1][1] * .8 && !getaucht) { getaucht = true; if (glueck()) { nimm(meer && D.meer || D.nah, D.cm * (.85 + Math.random() * .25)); geh("unten", 1e9); } } } else getaucht = false;
+        if (wat && (H.posen?.stoss || 0) > .7) { if (!gestossen && glueck()) { nimm(D.nah, D.cm * (.85 + Math.random() * .25)); geh("unten", 1e9); } gestossen = true; } else if (!H.posen?.stoss) gestossen = false;
       }
       if (!F) return;
       if (st === "unten") { if (nass ? H.y > -.25 * a.box[1][1] : !((H.posen?.stoss || 0) > .3)) geh("quer", 2.6 + Math.random() * 1.6); }
