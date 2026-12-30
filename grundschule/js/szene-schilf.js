@@ -55,7 +55,7 @@ float fb(vec2 p){ return .5*n2(p)+.28*n2(p*2.07+7.3)+.15*n2(p*4.1+3.1)+.07*n2(p*
 vec2 px(vec3 p){ return vec2(K.x+p.x/p.z*K.w, K.y+(K.z-p.y*sp)*K.w/p.z); }
 vec4 raum(vec2 s,float z){ return vec4(s.x/R.x*2.-1., 1.-s.y/R.y*2., 1.-2.*zn/z, 1.); }
 /* Nebel: liegt auf dem Wasser und wird mit der Entfernung dichter */
-float dunstig(float z,float y,float x){ float s=.55+.9*fb(vec2(x*.10+T*.022,z*.05-T*.012)+y*.25); return clamp(.13*smoothstep(8.,60.,z)+nebel*(1.-exp(-z*.050))*exp(-max(0.,y)/(.7+.02*z))*s,0.,.94); }
+float dunstig(float z,float y,float x){ float s=.55+.9*fb(vec2(x*.10+T*.022,z*.05-T*.012)+y*.25); return clamp(.13*smoothstep(8.,60.,z)+nebel*(1.-exp(-max(0.,z-2.5)*.042))*exp(-max(0.,y)/(.7+.02*z))*s,0.,.76); }
 /* Halm: Punkt in der Höhe u (0 Wasser, 1 Spitze). a: x z Länge Neigung, b: Phase Zufall Dicke Nummer */
 float boe(vec2 p){ float h=.5+.5*sin(T*.21-p.x*.11+sin(T*.083)*1.7), g=sin(T*.95-p.x*.42-p.y*.23)*.6+sin(T*1.63-p.x*.87+p.y*.31+1.3)*.4; return (.30+.70*h)*(.55+.45*g); }
 float biegung(vec4 a,vec4 b){ return W*(.07+.30*boe(a.xy))+(.010+.020*W)*sin(T*(1.9+.8*fract(b.x))+b.x); }
@@ -107,7 +107,7 @@ in vec2 p; void main(){ gl_Position=vec4(p,0.,1.); }`;
 const FS_WASSER = GEMEINSAM + PROJ + `
 uniform sampler2D bild,halme; uniform vec3 tief,flach; uniform vec4 ring[6]; uniform float eis,glanz,nacht,hoheb; out vec4 o;
 void main(){
-  vec2 s=vec2(gl_FragCoord.x,R.w-gl_FragCoord.y)/q; float t=s.y-K.y; if(t<0.){ /* über dem Horizont nur Nebel */ float ho=-t/K.w; float d=nebel*.92*exp(-ho*46.)*(.62+.6*fb(vec2(s.x/K.w*5.+T*.015,ho*20.-T*.01))); d=clamp(d,0.,.9); float na=exp(-pow((s.x-G.x)/(R.x*.34),2.)); o=vec4(mix(hor,sch,schein*.35*na)*d,d); return; }
+  vec2 s=vec2(gl_FragCoord.x,R.w-gl_FragCoord.y)/q; float t=s.y-K.y; if(t<0.){ /* über dem Horizont nur Nebel */ float ho=-t/K.w; float d=nebel*.80*exp(-ho*46.)*(.62+.6*fb(vec2(s.x/K.w*5.+T*.015,ho*20.-T*.01))); d=clamp(d,0.,.72); float na=exp(-pow((s.x-G.x)/(R.x*.34),2.)); o=vec4(mix(hor,sch,schein*.35*na)*d,d); return; }
   t=max(t,.4); float z=K.z*K.w/t, x=(s.x-K.x)*z/K.w, fz=z/t/q, fx=z/K.w/q; float bw=boe(vec2(x,z));
   /* Böen rauen das Wasser auf, dazwischen liegt es glatt */
   float rau=(.22+.78*W)*(.25+.95*smoothstep(.30,.72,fb(vec2(x*.13-T*.10,z*.055+T*.02)))*(.5+.7*bw));
