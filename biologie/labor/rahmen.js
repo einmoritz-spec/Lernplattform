@@ -10,6 +10,7 @@ const CSS = `
 .lb canvas { display: block; width: 100%; }
 .lb-haupt { display: flex; flex-direction: column; border: 1px solid var(--linie-stark); border-radius: 18px; overflow: clip; background: var(--flaeche); }
 .lb-haupt.lb-voll { position: fixed; inset: 0; z-index: 1500; border: 0; border-radius: 0; overflow: auto; }
+@media (max-width: 760px) { .lb-voll > *, .lb-voll .lb-buehne { flex-shrink: 0; } }
 .lb-buehne { position: relative; overflow: hidden; }
 .lb-voll .lb-buehne { flex: 1; min-height: 240px; }
 .lb-kopf, .lb-leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 10px; }

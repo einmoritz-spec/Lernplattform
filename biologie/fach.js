@@ -122,11 +122,11 @@ export default {
   ],
   werkzeugeTitel: 'Labor', werkzeugeText: 'Mikroskopieren, züchten, ausprobieren',
   werkzeuge: [
-    labor('mikroskop', 'Mikroskop', 'Echte Präparate suchen, scharf stellen und vermessen', {}),
-    labor('oekosystem', 'Ökosystem-Sandkasten', 'Gras, Hasen und Füchse aussetzen und der Evolution zusehen', {}),
-    labor('fliegen', 'Fliegenlabor', 'Taufliegen kreuzen und Erbgänge herausfinden', {}),
-    labor('genlabor', 'Genlabor', 'DNA umschreiben und sehen, was aus dem Protein wird', {}),
-    labor('selbstversuch', 'Selbstversuche', 'Reaktionszeit, blinder Fleck, Puls und mehr an dir messen', {}),
+    labor('mikroskop', 'Mikroskop', 'Echte Präparate suchen, scharf stellen und vermessen', { mikroskop: 'Zwiebelhaut', zelle: 'Wasserpest', zellteilung: 'Zellteilung', einzeller: 'Pantoffeltierchen', 'herz-kreislauf': 'Blut', wassertransport: 'Blattquerschnitt', 'mitose-meiose': 'Zellteilung', fotosynthese: 'Wasserpest' }),
+    labor('oekosystem', 'Ökosystem-Sandkasten', 'Gras, Hasen und Füchse aussetzen und der Evolution zusehen', { darwin: 'Schneefeld', beziehungen: 'Räuber und Beute', populationswachstum: 'Ohne Füchse', evolutionsfaktoren: 'Flaschenhals' }),
+    labor('fliegen', 'Fliegenlabor', 'Taufliegen kreuzen und Erbgänge herausfinden', { mendel: 'Ein Merkmal', 'vererbung-mensch': 'Augenfarbe und Geschlecht', stammbaumanalyse: 'Rätsel', zellzyklus: 'Gekoppelte Gene' }),
+    labor('genlabor', 'Genlabor', 'DNA umschreiben und sehen, was aus dem Protein wird', { dna: 'Kleines Protein', proteinbiosynthese: 'Kleines Protein', mutation: 'Sichelzellanämie', genexpression: 'Kleines Protein', 'mutation-krebs': 'Rasterschub', 'gentechnik-methoden': 'Genschere', gentechnik: 'Genschere' }),
+    labor('selbstversuch', 'Selbstversuche', 'Reaktionszeit, blinder Fleck, Puls und mehr an dir messen', { 'reiz-reaktion': 'Reaktionszeit', gehirn: 'Farben und Wörter', auge: 'Blinder Fleck', fotorezeptoren: 'Nachbild', 'herz-kreislauf': 'Puls' }),
   ],
   module: m('schluessel-baum', 'bakterienwachstum', 'gaerung', 'herzschlag', 'immunantwort', 'zyklus', 'osmose', 'fotosynthese', 'blutzucker', 'toleranz', 'raeuber-beute', 'nahrungspyramide', 'phasen', 'codesonne', 'kreuzung', 'selektion', 'transport', 'enzym', 'aktionspotenzial', 'erregungsleitung', 'verrechnung', 'translation', 'pcr', 'gel', 'wachstum', 'gendrift', 'artbildung', 'falke-taube', 'verwandt'),
 };
