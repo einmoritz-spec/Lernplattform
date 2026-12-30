@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Rassel, Gummizupfer, Flaschenorgel, Kazoo.
 lehrplan: th26-mu-8, th26-mu-g7, th10-mu-4, th10-mu-5
 schlagworte: Instrumentenbau, Rassel, Gummizupfer, Flaschenorgel, Basteln
-buch: kintsch 11–13, 26, 166–170 | boeschl18 126–127, 131–134 | muahs 1 | muaprim 38, 80 | muawid 107 | muctmw 76 | mucfloete 1–2 | mucgeiss 1 | muadmmus 1 | mucdhilf 2–14 | mucdguv 26
+buch: kintsch 11–12, 13, 26, 166–169, 170 | boeschl18 126, 127, 131–132, 133–134 | muahs 1 | mucwuemb 1 | muaprim 38, 80 | muawid 107 | muctmw 76 | mucfloete 1, 2 | mucgeiss 1 | muadmmus 1 | mucdhilf 2–14 | mucdguv 26 | muawskar 16
 ---
 ## Sachinfo
 ### Was ein Instrument braucht
@@ -25,7 +25,7 @@ Die Systematik von Hornbostel und Sachs aus dem Jahr 1914 ordnet Instrumente dan
 | Saitenklinger | Chordofon | gespannte Saiten [[muahs 1]] | Gummizupfer |
 | Luftklinger | Aerofon | die Luft [[muahs 1]] | Strohhalm-Panflöte, angeblasene Flasche |
 
-Eine Sonderform der Fellklinger sind die **Ansingtrommeln** (Mirlitons): Ihr Fell gibt keinen eigenen Ton, sondern färbt nur die Stimme, die hineinsingt oder -summt. [[muahs 1]]
+Eine Sonderform der Fellklinger sind die **Ansingtrommeln** (Mirlitons): Ihr Fell gibt keinen eigenen Ton, sondern färbt nur die Stimme, die hineinsingt oder -summt. [[muahs 1]] Auch beim **Kazoo** wird eine Membran in Schwingung versetzt. [[mucwuemb 1]]
 
 Die Klanggruppen im Klassenraum stehen bei den [Orff- und Rhythmusinstrumenten](#/thema/musik/orff).
 
@@ -96,11 +96,20 @@ Manche Arbeitsschritte gehören in die Hand von Erwachsenen oder brauchen deren 
 ### Kronkorken-Rassel
 **Material:** Kronkorken, Stecken, Draht, Zange, Perlen, Schraube oder Hammer und Nagel [[mucdhilf 6]]
 1. Ein Erwachsener locht die Kronkorken, größere Kinder tun es unter Anleitung. [[mucdhilf 7]]
-2. Kronkorken und Perlen abwechselnd auf den Draht fädeln. [[mucdhilf 7]]
+2. Abwechselnd Perlen und je zwei aneinanderliegende Kronkorken auf den Draht fädeln. [[mucdhilf 7]]
 3. Die Drahtenden um den Stecken wickeln und den überstehenden Draht abzwicken. [[mucdhilf 7]]
 4. Schütteln und lauschen.
 
 **Ergebnis:** Die Rassel ist ein Selbstklinger: Es klingt das Material selbst, hier vor allem das Metall, ohne Fell, Saite oder Luftsäule. [[muahs 1]]
+
+### Rassel-Guiro aus der Dose
+**Material:** runde, gerippte Konservendose, fester Karton, Schere, Kleber, Reis, Bohnen oder Nudeln zum Füllen, ein Holzstäbchen oder Stift [[muawskar 16]]
+1. Die Dose auf den Karton stellen, die Öffnung nachzeichnen und einen passenden Deckel ausschneiden. [[muawskar 16]]
+2. Die Dose füllen, den Deckel aufkleben und gut trocknen lassen. [[muawskar 16]]
+3. Die Dose verzieren. Ein Teil der gerippten Wand bleibt frei. [[muawskar 16]]
+4. Mit dem Stäbchen über die Rippen schrappen, danach schütteln.
+
+**Ergebnis:** Ein Instrument, zwei Klänge: Über die Rippen gestrichen klingt es wie ein Guiro, geschüttelt rasselt es. [[muawskar 16]]
 
 ### Regenmacher
 **Material:** dicke Papprolle, fester Karton, Gewebeklebeband, Schere, Bleistift, Reis, Bohnen oder Linsen, Alufolie, für größere Kinder statt der Folie Nägel und Hammer [[mucdhilf 4]]

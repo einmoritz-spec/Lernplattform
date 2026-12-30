@@ -6,7 +6,7 @@ kurz: Grundton, Ostinato, Mitspielsatz, Boomwhackers.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-9, th26-mu-27, th10-mu-4, th10-mu-5, th10-mu-6
 werkzeug: lieder:froh-zu-sein+bruder-jakob+hoppe-hoppe-reiter
 schlagworte: Begleitung, Ostinato, Bordun, Mitspielsatz, Boomwhackers, Klangröhren, Grundton
-buch: mucdbegl 1 | mucblbeg 38, 39, 38–39 | mudgrund 1 | mudbrun 79, 83, 80, 81, 79–83 | mucblgs 42, 14–15 | mucdosti 1 | muclpass 1 | mucbordun 1 | mucdquin 1 | mucdbord 1 | musdrei 1 | muddwgrun 1 | mucdtoni 1 | mucdsubd 1 | mucddomi 1 | mucuumh 19 | mucdkano 1 | mucrock 2 | mucmozsp 6 | mucboomco 1 | kintsch 12 | mucboomhe 4, 1–2, 1–3 | mucddiri 1 | muawege 9, 27 | mucsong 1
+buch: mucdbegl 1 | mucblbeg 38–39 | mudgrund 1 | mudbrun 79–83 | mucblgs 14–15, 42 | mucdosti 1 | muclpass 1 | mucbordun 1 | mucdquin 1 | mucdbord 1 | musdrei 1 | muddwgrun 1 | mucdtoni 1 | mucdsubd 1 | mucddomi 1 | mucuumh 19 | mucdkano 1 | mucrock 2 | mucmozsp 6 | mucboomco 1 | kintsch 12 | mucboomhe 1–3, 4 | mucddiri 1 | muawege 9, 27 | mucsong 1
 ---
 ## Sachinfo
 ### Was ist Begleitung?

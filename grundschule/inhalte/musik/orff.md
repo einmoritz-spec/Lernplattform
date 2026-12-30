@@ -6,7 +6,7 @@ kurz: Namen, Symbole, richtig spielen.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-9, th26-mu-25, th10-mu-4, th10-mu-5, th10-mu-6, th10-mu-25
 werkzeug: rhythmus
 schlagworte: Orff, Orff-Instrumente, Triangel, Klanghölzer, Handtrommel, Xylofon, Glockenspiel, Stabspiele, Rhythmusinstrumente
-buch: mucsalz 1, 2, 3, 6, 5, 9 | mucorff 1 | mucxylo 1 | mucmetal 1 | mucglock 1 | mucschlg 1 | muatria 1 | mucbeck 1 | mucschkr 1 | mucschtr 1 | muchandt 1 | muapauke 1 | mucrass 1 | kintsch 12, 13, 11, 26 | mucschsw 221, 222 | muchosa 1 | muaidio 1 | mucmembr 1 | muaschil 50–51, 51, 52 | mucclav 1 | muckasta 1 | mucrlp 20
+buch: mucsalz 1, 2, 3, 5, 6, 9 | mucorff 1 | mucxylo 1 | mucmetal 1 | mucglock 1 | mucschlg 1 | muatria 1 | mucclav 1 | mucsting 178–182 | muawskar 16 | muckasta 1 | mucbeck 1 | mucschkr 1 | mucschtr 1 | muchandt 1 | muapauke 1 | mucrass 1 | kintsch 11, 12, 13, 26 | mucschsw 221, 222 | muaschil 50–51, 52 | muchosa 1 | muaidio 1 | mucmembr 1 | mucrlp 20 | mucsuter 1
 ---
 ## Sachinfo
 ### Was heißt Orff-Instrumentarium?
@@ -35,6 +35,8 @@ Ein **Schlägel** ist ein Stab mit rundem Kopf, zum Beispiel aus Holz, Metall od
 |---|---|
 | **Triangel** | runder Stahlstab, zum Dreieck gebogen, an einer Schnur aufgehängt und mit einem Metallstäbchen angeschlagen; klingt hell [[muatria 1]] |
 | **Klanghölzer** (Claves) | Stäbchen aus Hartholz, die als Rhythmusinstrument dienen [[mucclav 1]] |
+| **Holzblocktrommel** | Holzblock, der an der langen Schmalseite tief ausgehöhlt ist; klingt hell und laut, fast wie ein Peitschenknall. Mit zwei Hohlräumen gibt sie zwei Tonhöhen [[mucsting 178–182]] |
+| **Guiro** | hat eine geriffelte Oberfläche, über die man mit einem Stäbchen schrappt [[muawskar 16]] |
 | **Kastagnetten** | zwei beweglich verbundene, flache Holzschälchen, die an einem Band in der Hand gehalten und mit den Fingern gegeneinandergeschlagen werden [[muckasta 1]] |
 | **Becken** | Schlaginstrument aus zwei tellerförmigen Metallscheiben [[mucbeck 1]] |
 | **Schellenkranz** | Holzreifen mit Schlitzen, in denen lose Metallscheibchen sitzen; er wird geschlagen oder geschüttelt [[mucschkr 1]] |
@@ -56,7 +58,18 @@ Je schneller etwas schwingt, desto höher ist der Ton. Je größer der Ausschlag
 Wie die Länge wirkt, zeigt ein Lineal, das über die Tischkante ragt: Ein kürzeres freies Ende schwingt mit einem höheren Ton als ein langes. [[kintsch 11]]
 
 ### Richtig spielen
-Die Spielbewegungen sollen aus einer entspannten Körperhaltung kommen und durch Bewegungsübungen vorbereitet werden. Die Spieltechnik wird von einfachen Formen aus schrittweise verfeinert. [[mucorff 1]] Ein Instrument lässt sich meist auf mehrere Arten zum Klingen bringen. Deshalb lohnt es sich, vor dem gemeinsamen Spiel verschiedene Klänge darauf zu erkunden. [[mucschsw 221]]
+Die Spielbewegungen sollen aus einer entspannten Körperhaltung kommen und durch Bewegungsübungen vorbereitet werden. Die Spieltechnik wird von einfachen Formen aus schrittweise verfeinert. [[mucorff 1]]
+
+Der Musiker Anton Stingl beschrieb das Spiel 1960 so:
+- **Schlägel halten:** Der Stiel liegt zwischen Daumen und vorderem Gelenk des Zeigefingers und reicht bis in die Mitte der Hand. Die übrigen Finger umschließen ihn locker, der Handrücken zeigt nach oben. [[mucsting 178–182]]
+- **Stabspiele anschlagen:** Der Schlag kommt aus dem Handgelenk, die Hand steht etwas höher als die Stäbe. Der Schlägel federt sofort wieder hoch. Er darf weder liegen bleiben noch ein zweites Mal aufspringen. [[mucsting 178–182]]
+- **Nicht zu fest:** Ein Glockenspiel klingt bei hartem Anschlag nicht mehr nach Musik. Vor allem die tiefen Töne brauchen einen sanften Schlag. Auf dem Xylophon ist das Anschlagen leichter; meist nimmt man dort Filzschlägel, Holzschlägel nur für laute Stellen. [[mucsting 178–182]]
+- **Triangel:** sanft aus dem Handgelenk anschlagen und den Metallstab sofort zurückfedern lassen. Sie wird sparsam eingesetzt, etwa für einen Akzent oder in einer Pause. [[mucsting 178–182]]
+- **Zwei Becken:** nur an den Lederriemen halten, damit das Metall schwingen kann. Leise klingt es, wenn sich die oberen Ränder leicht berühren, laut mit der ganzen Fläche. Nach jedem Schlag sofort trennen. [[mucsting 178–182]]
+- **Einzelnes Becken:** am Riemen hängen lassen und mit einem Filzschlägel am Rand anschlagen. [[mucsting 178–182]]
+- **Rahmentrommel:** mit den Fingern spielen, sonst mit einem Paukenschlägel. [[mucsting 178–182]]
+
+Ein Instrument lässt sich meist auf mehrere Arten zum Klingen bringen. Deshalb lohnt es sich, vor dem gemeinsamen Spiel verschiedene Klänge darauf zu erkunden. [[mucschsw 221]]
 
 Klänge lassen sich auch ohne Noten festhalten: Die Kinder malen für den Klang eines Instruments ein eigenes **Klangzeichen** auf eine Karte. [[muaschil 51]]
 
@@ -134,5 +147,7 @@ Orff wurde nie Mitglied der NSDAP, gehörte aber berufsbedingt der Reichsmusikka
 - dämpfen: die Schwingung stoppen, zum Beispiel durch Festhalten [[kintsch 11]]
 
 ## Bücher und Medien
+- Micaela Grüner, „Orff-Instrumente spielen – und wie!“ (Schott, 2011): Handhabung und Spieltechniken mit Abbildungen, besprochen in der Schweizer Musikzeitung [[mucsuter 1]]
+- Anton Stingl, „Die Orffschen Instrumente und ihre Verwendung im Kindergarten“ (1960): Bau, Klang und Anschlag, in einzelnen Ansichten zeitgebunden [[mucsting 178–182]]
 - Michael Kugler, „Orff-Instrumente / Orff-Instrumentarium“, Lexikon der Orff-Schulwerk Gesellschaft: Geschichte des Instrumentariums, mit Literaturliste [[mucorff 1]]
 - Siegfried Göllner, Biografie zu Carl Orff für die Stadt Salzburg: vor allem zur NS-Zeit [[mucsalz 1]]

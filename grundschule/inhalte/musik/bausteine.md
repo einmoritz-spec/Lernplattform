@@ -6,7 +6,7 @@ kurz: Kurze Rhythmen und Tonfolgen nachmachen, verändern, erfinden, Rhythmussil
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-16, th26-mu-27, th10-mu-4, th10-mu-5, th10-mu-23
 werkzeug: rhythmus
 schlagworte: Pattern, Patterns, Rhythmusbausteine, Rhythmussilben, Kodály, Rufterz, Kuckucksterz, Pentatonik
-buch: mudbrun 72, 76–77, 79–83, 93–94 | muswess 6, 26–29, 36 | mudlexsol 1 | musorste 213, 215, 218, 225–227 | musknlied 1 | musstad 155–156, 158 | mudmlpent 1 | musjanso 343, 346, 348 | musjank10 140 | muarausch 1 | musoemimp 1 | muadmotiv 1 | musterz 1 | musquart 1 | musdrei 1 | mucbordun 1 | mucblgs 14–15, 33, 42 | mudlisa 9, 31 | mudflpm 14, 19
+buch: mudbrun 72, 76–77, 79–83, 93–94 | muadmotiv 1 | muarausch 1 | musjanso 343, 346, 348 | musjank10 140 | musoemimp 1 | muswess 6, 26–29, 36 | mudlexsol 1 | musorste 213, 215, 218, 225–227 | musknlied 1 | musstad 155, 156, 158 | musterz 1 | musquart 1 | musdrei 1 | mudmlpent 1 | mucblgs 14–15, 33, 42 | mucbordun 1 | mudlisa 9, 31 | mudflpm 14, 19
 ---
 ## Sachinfo
 ### Was ist ein Baustein?

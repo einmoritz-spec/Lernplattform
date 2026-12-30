@@ -6,7 +6,7 @@ kurz: Körperklänge und Bodypercussion.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-9, th26-mu-27, th10-mu-4, th10-mu-5
 werkzeug: rhythmus:koerper
 schlagworte: Bodypercussion, Klanggesten, Klatschen, Patschen, Stampfen, Schnipsen, Rhythmus
-buch: kintsch 11–12, 21 | muabrun 78–82, 91, 97 | muckugl 182–185 | muckowa 35 | mucbaehr 432–433, 436 | mucorfkp 1 | mucmorz 2–3 | mucdwperk 1 | mucdwkla 1 | mucdwpat 1 | mucdwsta 1 | mucdwsni 1 | mudflpm 15, 19, 21 | mubtalsa 9, 29
+buch: mubtalsa 9, 29 | mucmorz 2, 3 | mucdwperk 1 | mucorfkp 1 | muabrun 78–82, 91, 97 | muckowa 35 | mucdwkla 1 | mucdwpat 1 | mucdwsta 1 | mucdwsni 1 | kintsch 11, 12, 21 | mucschli 1 | mucbaehr 432, 433, 436 | muckugl 182, 183–185 | mudflpm 15, 19, 21
 ---
 ## Sachinfo
 ### Der Körper als Instrument
@@ -27,7 +27,7 @@ Alles, was man hört, beruht auf Schwingungen. Je schneller etwas schwingt, dest
 
 Nach der Art der Schwingung unterscheidet die Physik verschiedene Schallereignisse. Ein **Klang** besteht aus einer Grundschwingung und weiteren Teilschwingungen, den **Obertönen**. Bei einem **Geräusch** mischen sich viele Frequenzen ungeordnet, und ein **Knall** entsteht, wenn etwas nur einmal stark angestoßen wird und rasch wieder zur Ruhe kommt. [[kintsch 21]] In der Musik beschreibt man Klangfarben mit Gegensätzen wie hell und dunkel oder hart und weich. [[muabrun 81]] → [Schall und Hören](#/thema/sachunterricht/schall)
 
-Auch die Ausführung beeinflusst den Klang: Beim Klatschen unterscheidet man, ob die Hände flach oder hohl aufeinandertreffen, und beim Stampfen, ob Ferse oder Ballen aufschlagen und ob ein Fuß oder beide beteiligt sind. [[mucorfkp 1]]
+Auch die Ausführung beeinflusst den Klang: Beim Klatschen unterscheidet man, ob die Hände flach oder hohl aufeinandertreffen, und beim Stampfen, ob Ferse oder Ballen aufschlagen und ob ein Fuß oder beide beteiligt sind. [[mucorfkp 1]] Beim Klatschen lässt sich der Unterschied physikalisch erklären: Zwischen den Händen bleibt ein Hohlraum mit einer Öffnung, in dem die Luft wie in einem Resonator schwingt. Wie hoch es klingt, hängt vor allem von der Größe des Hohlraums und von der Öffnung ab. Flache Hände klingen höher, leicht gewölbte dumpfer. Besonders laut wird es, wenn die Hände leicht gekreuzt und gewölbt aufeinandertreffen. [[mucschli 1]]
 
 ### Rhythmen mit dem Körper
 Rhythmisches Spiel mit Körperklängen baut häufig auf **Patterns** auf, wiederkehrenden Mustern oder Bausteinen. Sie werden durch Vormachen und Nachmachen gelernt, auch ohne Worte und ohne Noten. Läuft ein Grundmetrum weiter, etwa mit den Füßen, und führen die Hände darüber ein Muster aus, entsteht eine Schleife (**Loop**), in der lange musiziert werden kann. [[muabrun 79]] Muster lassen sich zuerst mit Rhythmussilben sprechen und dann auf Körperklänge oder Instrumente übertragen. [[muabrun 82]]

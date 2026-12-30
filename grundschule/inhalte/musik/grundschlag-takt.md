@@ -6,7 +6,7 @@ kurz: Puls spüren und halten, Betonung, Auftakt, 2/4, 3/4, 4/4 und 6/8.
 lehrplan: th26-mu-7, th26-mu-8, th26-mu-23, th10-mu-4, th10-mu-5, th10-mu-23
 werkzeug: rhythmus
 schlagworte: Puls, Metrum, Grundschlag, Takt, Taktart, Auftakt, Betonung, Rhythmus
-buch: mudgrund 1 | mucfitch 1 | mucbeat 1 | muctakt 1 | mudtstr 1 | muczaehl 1 | mucomts 1 | muctart 1 | muczwei 1 | mucdrei 1 | mucvier 1 | mucsechs 1 | mucomtc 1 | mucdreier 1 | muctripel 1 | mucauft 1 | mucrhyth 1 | mucsynk 1 | mudtempo 1 | mudmetro 1 | muckirsch 1 | mucwink 1 | mucthomp 1 | mucsowin 1 | mucagogik 1 | muctwechs 1 | muchannon 1 | mucmetrum 1 | mucwhit 1 | mucoffb 1 | mucharl 1 | muczwief 1 | mudbrun 78, 80–81, 79, 82, 90–91, 78–83
+buch: mudgrund 1 | mucfitch 1 | mucbeat 1 | muctakt 1 | mudtstr 1 | muczaehl 1 | mucomts 1 | mucharl 1 | muctart 1 | muczwei 1 | mucdrei 1 | mucvier 1 | mucsechs 1 | mucomtc 1 | mucdreier 1 | muctripel 1 | muczwief 1 | mucauft 1 | mucrhyth 1 | mucsynk 1 | mucoffb 1 | mudtempo 1 | mudmetro 1 | muckirsch 1 | mucwink 1 | mucthomp 1 | mucsowin 1 | mucagogik 1 | muctwechs 1 | muchannon 1 | mucmetrum 1 | mucwhit 1 | mudbrun 78–83, 90–91
 ---
 ## Sachinfo
 ### Grundschlag, Puls, Metrum, Takt
