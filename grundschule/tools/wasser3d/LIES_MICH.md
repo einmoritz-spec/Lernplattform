@@ -32,6 +32,6 @@ node packen.js /tmp/vorschau.html
 - Fotos dienten nur zum Vergleich und liegen nicht im Repo.
 
 ## Quellen
-- Arten der Forellenregion: Regierungspräsidium Gießen, „Forellenregion und Äschenregion“
+- Arten der Forellenregion: https://rp-giessen.hessen.de/sites/rp-giessen.hessen.de/files/2022-02/forellenregion_und_aeschenregion.pdf
 - Edelkrebs: https://publikationen.sachsen.de/bdb/artikel/35402/documents/60538
 - Schwimmbewegung: https://cob.silverchair.com/jeb/article/109/1/77/4184/The-Effect-of-Size-and-Swimming-Speed-on-Locomotor
