@@ -22,11 +22,11 @@ const hinten = o => {
 module.exports = {
   id: "gebirgsstelze", name: "Gebirgsstelze", laenge_cm: 19, sparen: 1.35,
   gestalt: { rumpf: [1.20, .72, .75], haltung: 6, kopf: .74, hals: [0.3, 0.28], ruecken: 0.4, nacken: 0.85, kehle: .15, scheitel: .02, stirn: .03, bein: 1.05, beindicke: .62 },
-  schwanz: { l: 2.75, b: .56, winkel: -32 }, fluegel: { l: .92, spitz: 0, neig: .05, hoch: .45, fall: -.12, g: 1.15 },
+  schwanz: { l: 2.75, b: 1.05, winkel: -32 }, fluegel: { l: .92, spitz: 0, neig: .05, hoch: .45, fall: -.12, g: 1.15 },
   schnabel: { l: .98, h: .66, b: .7, oben: [44, 42, 44], unten: [72, 66, 64] }, auge: { r: 1.0, iris: [30, 20, 16], ring: [120, 118, 116] }, beinfarbe: [146, 114, 100], krallen: [70, 56, 50],
   farben: { ruecken: GR, schulter: GR, buerzel: [146, 148, 44], oberschwanz: [150, 150, 40], bauch: [234, 206, 8], brust: GELB, flanke: [218, 208, 150], steiss: [236, 210, 0], hose: [196, 188, 132], nacken: GR, halsseite: [116, 122, 130], kopf: GR, scheitel: GR, stirn: GR, ring: [110, 114, 120] },
   schwinge: { hand: { c: [46, 43, 44] }, arm: { c: D, saum: [130, 128, 122], saumbreit: .12, basis: [216, 214, 206], basislang: .22 }, schirm: { c: [36, 35, 38], saum: WE, saumbreit: .28 }, handdecken: { c: D }, daumen: { c: D }, grosse: { c: D, spitze: [150, 148, 140], spitzelang: .16 }, mittlere: { c: D, spitze: [140, 138, 134], spitzelang: .2 }, kleine: { c: GR }, unter: { c: [214, 208, 176] } },
-  schwanzfedern: { alle: { c: [30, 30, 32] }, innen: { c: [40, 40, 40], aussen: [150, 148, 60], aussenstark: .4 }, 3: { c: WE, aussen: [40, 40, 40], aussenstark: .7 }, 4: { c: WE }, aussen: { c: WE } },
+  schwanzfedern: { alle: { c: [30, 30, 32] }, innen: { c: [34, 34, 35], aussen: [96, 96, 56], aussenstark: .25 }, 3: { c: [34, 34, 36] }, 4: { c: WE, aussen: [32, 32, 34], aussenstark: 1 }, aussen: { c: WE } },
   extra(o) { kopf(o, false); hinten(o); },
   wesen: { gang: "laufen", schlag: 16, wippen: 2.2, gewichte: { singen: 1.2 } },
   kleider: { winter: { extra(o) { kopf(o, true); hinten(o); }, farben: { ruecken: [120, 122, 124], schulter: [120, 122, 124], nacken: [120, 120, 120], kopf: [120, 120, 120], bauch: [224, 214, 170], brust: [216, 196, 154], flanke: [214, 206, 180], hose: [190, 180, 150] } } }

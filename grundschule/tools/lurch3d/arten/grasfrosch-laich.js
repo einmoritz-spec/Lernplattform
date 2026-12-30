@@ -1,0 +1,6 @@
+/* Laichballen des Grasfroschs, frisch: dunkle Keime in klarer Gallerte. Maße in cm: Hülle rund 9 mm, Keim 2 bis 3 mm */
+"use strict";
+const { zu } = require("../teile.js"), E = []; const d = .74;
+for (let j = 0; j < 6; j++) for (let k = -8; k <= 8; k++) for (let i = -8; i <= 8; i++) { const n = i * 31 + k * 57 + j * 91, x = (i + (k & 1) / 2 + (j & 1) * .5) * d + (zu(n, 1) - .5) * .30, z = (k + (j & 1) * .33) * d * .87 + (zu(n, 2) - .5) * .30, y = .40 + j * .60 + (zu(n, 3) - .5) * .24, r = Math.hypot(x / 4.6, z / 3.7), oben = 3.3 * Math.sqrt(Math.max(0, 1 - r * r)) * (.86 + .28 * zu(Math.round(x * .7) + 9, Math.round(z * .7) + 5)); if (r > 1 || y > oben || (y < oben - 1.5 && r < .72)) continue; const g = .43 + .05 * zu(n, 4), q = .125 + .02 * zu(n, 5); E.push({ m: [x, y, z], r: [g, g * .96, g], keim: [q, q * .95, q], farbe: [24, 20, 17], hell: [120, 112, 96] }); }
+module.exports = { name: "Laichballen des Grasfroschs", zusatz: "Ein Ballen kann aus tausenden Eiern bestehen.", bauart: "still", wasser: true, laenge: 10, massstab: 1, netz: .2, bildweite: .44, wiegt: .012, feinei: 9,
+  gelenke: { achse: [...Array.from({ length: 9 }, (_, i) => [-5 + i * .3, 1.2]), [-1.4, 1.2], [.2, 1.2], [1.6, 1.2], [3, 1.2], [5, 1.2]] }, teile: [{ k: "A", e: [[0, -1.2, 0], [.6, .3, .6]] }], gallert: E, auge: { r: 0 }, farbe: () => ({ c1: [60, 55, 40] }) };

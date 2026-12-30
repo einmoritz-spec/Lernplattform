@@ -36,8 +36,11 @@ function sonne(d) {
 }
 const JAHR = ["winter", "winter", "fruehling", "fruehling", "fruehling", "sommer", "sommer", "sommer", "herbst", "herbst", "herbst", "winter"];
 
+/* In den Bergen an der Baumgrenze liegt bis April Schnee, der Frühling ist kurz, im September beginnt der Herbst */
+const bergJahr = d => { const m = d.getMonth() + 1; return m < 5 || m > 10 ? "winter" : m === 5 || m === 6 && d.getDate() < 15 ? "fruehling" : m < 9 ? "sommer" : "herbst"; };
+
 /* Landschaften. Neue Landschaft: hier eintragen, dann erscheint sie in den Einstellungen und wird mit ausgelost. da: Datei geladen? */
-const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }];
+const ORTE = [{ id: "see", n: "See" }, { id: "wiese", n: "Wiese" }, { id: "kueste", n: "Meer", da: () => vorab || !!window.SzKueste }, { id: "wald", n: "Wald", da: () => vorab || !!window.SzWald }, { id: "fluss", n: "Fluss", da: () => vorab || !!window.SzFluss }, { id: "schilf", n: "Schilf", da: () => vorab || !!window.SzSchilf }, { id: "alpen", n: "Berge", da: () => vorab || !!window.SzAlpen }];
 /* Ohne feste Wahl lost das Datum die Landschaft aus: neu laden ändert nichts, dieselbe darf auch mehrere Tage bleiben */
 const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.imul(Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), 0x9E3779B1); h = Math.imul(h ^ h >>> 15, 0x85EBCA6B); h = Math.imul(h ^ h >>> 13, 0xC2B2AE35); return L[((h ^ h >>> 16) >>> 0) % L.length].id; };
 
@@ -87,24 +90,29 @@ function stell(d, ein, feste = []) {
   const m = new Date(d); if (!E.zeit) { const s = sonne(d); m.setHours(0, 0, 0, 0); m.setMinutes(s.mittag * 60); }
   const h = licht(m, jahr), handy = breit < 600;
   if (dunkel) { const t = .8 * (1 - h.nacht) + .2 * h.tag, w = h.tief * (1 - h.tag); h.farben = h.farben.map((c, i) => mix(c, mix([[17, 24, 38], [27, 37, 54], [52, 64, 82]][i], [[20, 26, 50], [44, 38, 62], [112, 66, 58]][i], w), klemm(t))); h.schein = mix(h.schein, [96, 104, 116], t); h.licht = h.licht.map((v, i) => Math.min(v, [.30, .33, .40][i])); }
-  const s = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald";   // meer: szene-kueste.js, wald: szene-wald.js
-  st = { d, ort, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, trocken: wiese || wald, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : 0) : Math.round(hoch * (meer ? .785 : wald ? .80 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
-  if (!jahr) st.wl = hoch * 1.02;
+  const s0 = H0 ? H0 / 470 : (handy ? .74 : 1) * klemm(hoch / 900, .6, 1.5), wahl = ORTE.find(o => o.id === E.ort && (!o.da || o.da())), ort = !jahr ? "" : wahl ? wahl.id : feste.includes("ferien") && (vorab || window.SzKueste) ? "kueste" : ortAm(d), meer = ort === "kueste", wiese = ort === "wiese", wald = ort === "wald", fluss = ort === "fluss", schilf = ort === "schilf", alpen = ort === "alpen", hier = alpen ? bergJahr(d) : jahr, K = ort && !meer && !wald && !fluss && !schilf && !alpen ? tal.format(H0) : null, s = K ? breit / K.W : s0;   // tal: Maßstab der Bilder von See und Wiese. alpen: szene-alpen.js, meer: szene-kueste.js, wald: szene-wald.js, schilf: szene-schilf.js
+  if (K && H0) hoch = H0 + Math.round((K.H - K.wl) * s);
+  st = { d, ort, tal: K, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr: hier, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, fluss, schilf, alpen, trocken: wiese || wald || fluss || alpen, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : fluss ? 40 : schilf ? 62 : alpen ? 34 : 0) : Math.round(hoch * (meer ? .785 : wald || fluss || alpen ? .80 : schilf ? .757 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
+  if (!jahr) st.wl = hoch * 1.02; else if (K && !H0) st.wl = hoch - Math.round((K.H - K[ort]) * s);
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
   lage(); bahn(); if (!st.schlicht) himmel(); auslauf(); ton(); rand();
   return st;
 }
+/* See und Wiese sind räumlich gerechnete Bilder (js/szene-tal.js, tools/tal). Jedes Format ist so breit wie das Fenster, der Maßstab st.s ist also Fensterbreite durch W.
+   Alles, was lage() nennt, hängt nur an st.s und der Breite, deshalb passt es in jeder Größe genau aufs Bild. H Höhe, see und wiese Wasserlinie oder Horizont, held: Handy */
+const tal = { STAND: 1, FORMAT: { breit: { W: 1440, H: 900, see: 788, wiese: 752 }, tablet: { W: 625, H: 900, see: 788, wiese: 752 }, hoch: { W: 430, H: 595, wl: 470, held: true }, flach: { W: 700, H: 660, wl: 470, held: true } },
+  format(H0) { const F = this.FORMAT, k = H0 ? (breit * 470 / H0 < 550 ? "hoch" : "flach") : breit < hoch ? "tablet" : "breit"; return { id: k, ...F[k] }; } };
 /* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
 function lage() {
-  if (!st.jahr) return; const { handy, wl, s: S } = st, B = breit, D = hoch - wl, H = hoch;
+  if (!st.jahr) return; const { wl, s: S } = st, handy = st.tal ? !!st.tal.held : st.handy, B = breit, D = hoch - wl, H = hoch;
   st.haus = () => handy ? .63 : .69; st.huegel = (nr, x) => wl - HUEGEL[nr](x, S, B);
-  st.ufer = u => { const q = Math.abs(u / B - .5) * 2; return H - D * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70, 4) - .3) * weich(.45, .7, q) + S * 5; };
+  st.ufer = u => { const q = Math.abs(u / B - .5) * 2; return H - D * (.02 + 1.02 * weich(handy ? .5 : .56, 1.02, q)) - S * 5 * (rausch(u / 70 / S, 4) - .3) * weich(.45, .7, q) + S * 5; };
   /* Oberkante des vorderen Bodens: am See das Ufer, an Wiesentagen der vordere Hang */
   st.boden = !st.wiese ? st.ufer : u => { const q = u / B; return H - D * (st.held ? .55 : .26) - D * (st.held ? .13 : .30) * weich(.55, 1.02, q) - D * (st.held ? .16 : .34) * weich(.32, -.02, q) - S * 6 * (rausch(u / 90 / S, 6) - .5); };
   /* Weidezaun: Köpfe der Pfosten sind Sitzplätze */
   st.sitze = []; if (st.wiese) { const n = handy ? 4 : 6, w = wuerfel(23); for (let i = 0; i < n; i++) { const x = B * (handy ? .67 + .1 * i : .70 + .062 * i), h = S * (handy ? 34 : 50) * (.94 + w() * .12); st.sitze.push({ art: "pfosten", x, y: st.boden(x) - h, h, b: S * (handy ? 3.4 : 4.6), neig: (w() - .5) * .07 }); } }
-  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st);
+  if (st.meer) kueste.lage(st); if (st.wald) wald.lage(st); if (st.fluss) fluss.lage(st); if (st.schilf) schilf.lage(st); if (st.alpen) alpen.lage(st);
   /* Feldweg: von der Kirchentür in einem Bogen bis zum unteren Bildrand, nach vorn breiter */
   if (st.wiese) { const x0 = st.haus() * B, y0 = wl + 3 - HUEGEL[3](x0, S, B), q = Math.min(B * (handy ? .30 : .27), (H - y0) * 2); st.weg = y => { const t = klemm((y - y0) / (H - y0)), u = t ** .8; return { x: x0 - q * (weich(.04, .95, u) - .08 * Math.sin(u * Math.PI * 2) * u), b: S * (5 + (handy ? 50 : 74) * t ** 1.2), t }; }; st.weg.von = y0; }
 }
@@ -112,13 +120,15 @@ function lage() {
 function grundTon() {
   const h = st.h, F = h.farben; if (dunkel) return mix([24, 27, 33], F[0], .28);
   if (st.zeit && h.H < -3.2) return mix(mix([20, 27, 52], F[0], .4), h.schein, .10 * (1 - h.nacht));
+  /* Schilf am Handy: Das Wasser läuft unter den Fächern ruhig weiter, hell genug für dunkle Schrift */
+  if (st.schilf && st.jahr) return mix(mix(mix(F[1], F[2], .5), { fruehling: [150, 170, 156], sommer: [142, 166, 150], herbst: [176, 160, 128], winter: [172, 184, 192] }[st.jahr], .42), [249, 248, 245], .34);
   return mix(mix([249, 248, 245], F[2], .22 - .10 * h.tief), h.schein, .10 * h.tief);
 }
 const gdunkel = () => lum(st.grund) < .3;
 /* Landschaft nach unten in die Fläche auslaufen lassen */
 function auslauf() {
   const a = $(".sz-aus", el); if (!st.held) { a.style.background = ""; return; }
-  const von = st.jahr ? st.held + (st.meer ? 24 : 14) : hoch * .5; a.style.background = `linear-gradient(${Array.from({ length: 9 }, (_, i) => `${css(st.grund, +weich(0, 1, i / 8).toFixed(3))} ${Math.round(von + (hoch - 6 - von) * i / 8)}px`).join(",")})`;
+  const von = st.jahr ? st.held + (st.meer ? 24 : st.schilf ? 46 : 14) : hoch * .5; a.style.background = `linear-gradient(${Array.from({ length: 9 }, (_, i) => `${css(st.grund, +weich(0, 1, i / 8).toFixed(3))} ${Math.round(von + (hoch - 6 - von) * i / 8)}px`).join(",")})`;
 }
 /* Oberer Rand am Handy: Statusleiste und Kopfzeile in der Farbe, die gerade darunter liegt, ohne Kante */
 let kopfFarbe = "";
@@ -264,6 +274,78 @@ const ferne = (x, S, B) => S * (20 + 46 * Math.abs(x / B - .5) + 30 * fbm(x / S 
 return { lage, meter, ferne, offen, LUECKE };
 })();
 
+/* ---------- Fluss aus der Nähe: Maße der gerechneten Bilder (tools/fluss/szene.py, FORMAT und ST), gezeichnet wird in szene-fluss.js ---------- */
+const fluss = (() => {
+const STAND = 17;
+/* W, H Bildmaße, m Punkte je Meter an der Scheibe (3 m entfernt), wl Wasserlinie, yh Horizont, steine: u, Entfernung, Größe, Schaum */
+const FORMAT = /*FORMAT*/{"breit":{"W":1600,"H":900,"m":380,"wl":720,"yh":585,"L":[[1.2,0.07],[2,0.1],[3,0.165],[4,0.17],[5.2,0.185],[7,0.175],[9,0.22],[11.5,0.335],[15,0.395],[20,0.36],[27,0.27],[40,0.1]],"R":[[1.2,0.955],[2,0.93],[3,0.885],[4,0.905],[5.5,0.915],[7.5,0.87],[9.5,0.8],[12,0.715],[15,0.62],[20,0.515],[27,0.485],[34,0.4],[42,0.2]],"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]},"hoch":{"W":430,"H":510,"m":220,"wl":352,"yh":274,"L":[[1.2,0.06],[2,0.1],[3,0.17],[4,0.19],[5.2,0.22],[7,0.2],[9,0.25],[11.5,0.36],[15,0.41],[20,0.37],[27,0.27],[40,0.1]],"R":[[1.2,0.97],[2,0.94],[3,0.88],[4,0.9],[5.5,0.9],[7.5,0.84],[9.5,0.77],[12,0.69],[15,0.6],[20,0.52],[27,0.49],[34,0.4],[42,0.2]],"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]},"tablet":{"W":860,"H":1240,"m":300,"wl":992,"yh":885,"L":[[1.2,0.065],[2,0.1],[3,0.1675],[4,0.18],[5.2,0.2025],[7,0.1875],[9,0.235],[11.5,0.3475],[15,0.4025],[20,0.365],[27,0.27],[40,0.1]],"R":[[1.2,0.9625],[2,0.935],[3,0.8825],[4,0.9025],[5.5,0.9075],[7.5,0.855],[9.5,0.785],[12,0.7025],[15,0.61],[20,0.5175],[27,0.4875],[34,0.4],[42,0.2]],"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]}}/**/;
+for (const id in FORMAT) { const K = FORMAT[id]; K.id = id; K.f = K.m * 3; K.auge = (K.wl - K.yh) / K.m; }
+const format = st => FORMAT[st.held ? "hoch" : st.breit < st.hoch * .95 ? "tablet" : "breit"] || FORMAT.breit;
+function lage(st) {
+  const K = format(st), k = Math.max(st.breit / K.W, st.held ? 0 : st.hoch / K.H, st.held ? st.breit / K.W : 0), x0 = (st.breit - K.W * k) / 2, y0 = st.wl - K.wl * k;
+  /* k Vergrößerung, x0 und y0 linke obere Ecke des Bilds. ort(u, Y, z): Punkt in Metern → Seite; meter(y): Punkte je Meter auf dem Wasser in Höhe y */
+  st.fluss = { K, k, x0, y0, aus: [22], scheibe: K.m * k, horizont: y0 + K.yh * k, ort: (u, Y, z = 0) => ({ x: x0 + K.W * u * k, y: y0 + (K.yh + K.f * (K.auge - z) / Y) * k, m: K.f / Y * k }) };
+  st.boden = st.ufer = () => st.wl; st.sitze = [];
+}
+const meter = (st, y) => Math.max(1, Math.min(st.fluss.scheibe, (y - st.fluss.horizont) / st.fluss.K.auge));
+return { FORMAT, STAND, format, lage, meter };
+})();
+
+/* ---------- Schilf: stiller Flachsee aus Kajakhöhe (gezeichnet wird in szene-schilf.js) ----------
+   Echte Perspektive: Auge H Meter über dem Wasser, Horizont bei st.wl. x quer und z in die Tiefe in Metern, y Höhe über dem Wasser */
+const schilf = (() => {
+const P = {};
+const ort = (x, z, y = 0) => ({ x: P.xc + x / z * P.f, y: P.wl + (P.h - y) * P.f / z, m: P.f / z });
+/* Bildpunkt auf dem Wasser → Meter */
+const boden = (x, y) => { const z = P.h * P.f / Math.max(.5, y - P.wl); return { x: (x - P.xc) * z / P.f, z }; };
+const meter = (st, y) => Math.max(0, y - st.wl) / P.h;
+/* Inseln: von, bis (Anteil der Breite), t = Vorderkante (0 Horizont, 1 unterer Rand), tief = Ausdehnung nach hinten (Anteil der Entfernung), h = Höhe in Metern, n = Dichte */
+const INSELN = {
+  breit: [{ id: "vornL", von: -.06, bis: .125, t: .86, tief: .55, h: 2.75 }, { id: "vornR", von: .905, bis: 1.06, t: .80, tief: .6, h: 2.65 }, { id: "linksM", von: .06, bis: .285, t: .37, tief: .55, h: 2.6 }, { id: "rechtsM", von: .735, bis: .97, t: .385, tief: .5, h: 2.55 },
+    { id: "mitteL", von: .335, bis: .455, t: .185, tief: .5, h: 2.4 }, { id: "mitteR", von: .565, bis: .69, t: .215, tief: .4, h: 2.45 }],
+  schmal: [{ id: "vornL", von: -.10, bis: .125, t: .55, tief: .5, h: 2.35 }, { id: "vornR", von: .90, bis: 1.10, t: .53, tief: .5, h: 2.35 }, { id: "linksM", von: .02, bis: .29, t: .29, tief: .5, h: 2.5 }, { id: "rechtsM", von: .69, bis: .99, t: .30, tief: .5, h: 2.5 }, { id: "mitteL", von: .385, bis: .50, t: .155, tief: .4, h: 2.3 }],
+};
+function lage(st) {
+  const { wl, breit: B, hoch, held } = st, D = hoch - wl, h = 1.25; Object.assign(P, { wl, h, f: B * (held ? 1.6 : B < 1000 ? 1.25 : .9), xc: B / 2, D });
+  const tief = !held && (hoch > B || B < 1300),   /* dort reichen die Kacheln bis an den Rand, das Schilf vorn bleibt darunter */
+     L = INSELN[held ? "schmal" : "breit"].map(i => ({ ...i, t: tief && /vorn/.test(i.id) ? i.t * .74 : i.t }));
+  st.sitze = []; st.boden = () => hoch + 40; st.ufer = () => hoch + 40; const o = i => L.find(l => l.id === i);
+  st.schilfland = { inseln: L, ort, boden, /* Platz der Rohrdommel: niedergetretenes Altschilf vor der rechten Insel */ horst: { u: held ? .765 : .79, t: o("rechtsM").t * 1.34 } };
+}
+/* Freies Wasser in der Höhe y: von der Mitte bis zur nächsten Insel, die auf dieser Entfernung steht */
+const gasse = (st, y) => { const B = st.breit, f = (y - st.wl) / (st.hoch - st.wl), m = st.held ? .56 : .51; let a = .02, b = .98; for (const i of st.schilfland.inseln) if (f > i.t / (1 + i.tief) * .92 && f < i.t * 1.12) { if (i.bis < m) a = Math.max(a, i.bis + .012); else if (i.von > m) b = Math.min(b, i.von - .012); } return [a * B, b * B]; };
+/* Maß der Tiere bei y: Meter dahinter (127 Bildpunkte je Meter = 1), alle etwas größer als echt */
+const GROSS = st => st.handy ? 1.45 : 1.15, mass = (st, y) => Math.max(st.handy ? .30 : .22, meter(st, y) / 127 * GROSS(st));
+return { P, ort, boden, meter, lage, gasse, mass, GROSS, hoehe: 2.6 };
+})();
+
+/* ---------- Alpen: Lage der Berge und der Matte davor (gezeichnet wird in szene-alpen.js) ---------- */
+const alpen = (() => {
+/* Das Bergbild (tools/alpen) ist MB breit und MH hoch, die Scharte liegt bei MITTE. KAMM: Höhe des Grats von oben alle 40 Bildpunkte */
+const MB = 2600, MH = 873, MITTE = 1300, KAMM = [378, 332, 294, 249, 255, 293, 298, 296, 329, 351, 337, 304, 297, 283, 228, 160, 108, 52, 7, 41, 81, 103, 207, 293, 342, 369, 392, 406, 368, 343, 297, 259, 265, 293, 328, 322, 287, 259, 301, 302, 285, 244, 233, 265, 313, 316, 314, 297, 272, 307, 289, 301, 259, 215, 211, 172, 162, 193, 262, 261, 272, 262, 274, 336, 356, 356];
+/* Matte vor den Bergen (tools/alpen/matte.py): Maße in Bildpunkten des Modells. kante: Horizont, fels: [links, rechts, oben, Fuß], sitz: [x, y, Bildpunkte je Meter], baum: [Kennung, x, Fuß, Höhe, gespiegelt, hinter der Kante] */
+const MATTE = /*MATTE*/{"breit":{"baum":[["zirbe1",211,443,340,39.5],["fichte2",406,497,285,36.5],["laerche1",462,494,323,38.4],["fichte1",423,533,299,34.0],["fichte3",596,558,164,35.6],["zirbe2",670,562,226,36.5],["laerche3",780,673,177,34.0],["fichte3",793,574,110,36.5],["latsche1",842,485,65,38.4],["laerche2",487,384,312,47.3],["fichte3",421,393,151,45.8],["zirbe3",654,412,150,44.2],["latsche1",442,544,84,67.0],["latsche2",848,505,69,50.8],["latsche1",767,482,73,48.9],["latsche2",1078,456,51,42.8],["fichte3",1442,517,108,34.8],["laerche3",1495,561,146,33.2],["latsche2",1379,449,57,40.6],["latsche2",1667,529,75,60.2],["latsche1",1543,489,58,52.8],["latsche1",2402,539,85,70.7],["zirbe3",2117,438,233,53.1],["wetterbaum",2218,415,275,51.0],["latsche1",2378,411,79,52.8],["fichte1",2161,486,324,39.5],["zirbe1",2275,457,338,38.4],["laerche1",2299,481,306,35.6],["fichte2",2383,488,278,34.8],["laerche3",2002,509,190,36.5],["fichte3",1940,504,135,37.5],["zirbe2",2510,441,276,40.6]],"W":2600,"H":737,"HO":380,"F":1300,"C":2.7,"kante":[420,423,432,434,420,406,395,390,384,377,380,377,381,388,392,395,402,410,426,434,436,432,424,422,419,421,426,437,447,455,459,459,456,454,446,431,422,412,406,407,412,414,427,423,429,428,425,432,435,438,434,429,424,423,417,411,409,410,410,408,414,421,427,417,418,419],"fels":[[1789,2353,267,558],[272,514,451,534],[501,597,546,591],[86,168,554,583],[552,606,542,567],[502,581,537,576],[524,591,532,561],[293,376,493,524],[551,595,552,565],[406,519,499,557],[420,589,363,424],[531,623,401,448],[361,458,418,455],[307,399,406,440],[556,652,494,524],[372,426,455,475],[586,682,487,521],[550,610,508,527],[873,1020,446,491],[1036,1084,449,469],[816,862,437,457],[1034,1107,472,500],[995,1046,469,498],[872,924,413,439],[1030,1108,477,500],[2299,2542,499,597],[2433,2561,559,604],[2302,2386,542,568],[2303,2407,466,510],[2404,2482,594,621],[2463,2555,521,555],[2489,2605,582,613],[2517,2630,504,541],[1804,1945,499,561],[1704,1739,543,556],[1719,1791,555,582],[1907,1971,549,572],[1721,1749,547,567],[1787,1843,536,556],[1751,1793,535,552],[1976,2006,549,560],[1426,1565,383,422],[1533,1554,402,410],[1383,1413,435,455],[1381,1443,409,441],[1397,1434,414,429],[1400,1455,425,454],[1433,1447,414,422],[854,984,562,621],[954,1021,600,622],[874,910,610,631],[758,839,605,640],[773,824,619,645],[949,1004,591,623],[940,973,600,619],[1485,1591,539,585],[1483,1537,569,592],[1486,1543,573,601],[1540,1581,572,588],[1571,1593,563,574],[1566,1592,540,551],[2138,2383,322,414],[2337,2461,391,435],[2330,2413,408,431],[2353,2429,406,434],[1999,2065,438,473],[2011,2086,452,485],[1310,1366,501,527],[1346,1381,506,522],[1629,1725,634,673],[1585,1624,652,671],[1591,1619,654,669],[1653,1676,651,664],[1607,1632,656,666],[2309,2407,610,670],[2468,2499,672,686],[2450,2513,664,682],[2416,2494,650,681],[2275,2318,649,665],[2242,2295,627,643],[1247,1298,438,473],[1269,1311,462,476],[1325,1342,451,458],[1259,1286,448,462],[1321,1372,509,537],[1281,1316,513,527],[699,758,513,538],[576,670,532,571],[622,679,559,583],[1064,1110,567,589],[1339,1399,537,562]],"sitz":[[1825,482,67.3],[1869,361,63.5],[1894,274,63.3],[1948,269,65.9],[1981,268,65.2],[1991,267,65.8],[2031,321,66.1],[2111,366,68.0],[2130,366,68.4],[2152,382,69.8],[2193,435,65.6],[2233,439,66.8],[2278,482,67.3],[2316,491,69.2],[459,451,85.5],[570,546,89.5],[449,499,81.1],[498,363,52.7],[585,401,52.2],[408,418,53.6],[372,406,52.5],[608,494,55.0],[632,487,54.9],[588,508,55.7],[945,446,44.3],[1056,449,43.7],[839,437,45.7],[1056,472,45.3],[1032,469,45.9],[904,413,43.3],[1092,477,45.2],[2453,499,76.0],[2490,559,79.6],[2346,542,71.6],[2380,466,66.9],[2546,582,81.5],[2565,504,74.4],[1836,499,79.2],[1475,383,45.0],[1402,409,45.1],[1417,414,42.8],[1437,425,45.8],[941,562,104.5],[1506,539,72.4],[2292,322,54.3],[2391,391,57.7],[2355,408,49.9],[2369,406,55.4],[2043,438,55.9],[2057,452,57.0],[1334,501,52.4],[1294,438,43.2],[1331,509,55.4],[733,513,54.9],[628,532,64.0],[1365,537,64.6]],"see":[1022,555,339,32],"stufen":[[1981,268,65.2,1.86],[2130,366,68.4,0.95],[2233,439,66.8,0.96],[2316,491,69.2,0.9]],"fuss":[[1901,555],[2014,544],[2127,532],[2240,550],[320,542],[368,561],[417,558],[465,546],[534,588],[563,593],[114,574],[139,573],[579,590],[529,587],[553,590],[557,591],[322,538],[346,560],[573,594],[445,553],[479,546],[479,454],[529,451],[563,462],[590,471],[394,566],[424,562],[339,448],[366,448],[589,525],[618,519],[399,567],[619,520],[648,516],[580,523],[924,500],[968,505],[1060,495],[839,510],[1059,495],[1081,497],[1020,503],[898,503],[1057,495],[1080,497],[2347,578],[2396,587],[2444,610],[2493,596],[2477,606],[2516,602],[2331,568],[2356,577],[2339,571],[2370,583],[2454,611],[2495,596],[2522,602],[2529,607],[2564,605],[2556,544],[2590,545],[1853,562],[1895,558],[1744,576],[1765,574],[1735,572],[1815,572],[1474,438],[1516,486],[1398,455],[1412,466],[1415,467],[1427,466],[899,615],[938,602],[987,624],[786,632],[810,634],[798,648],[976,628],[956,627],[1522,599],[1553,583],[1510,596],[1514,598],[1560,586],[2187,536],[2236,549],[2285,450],[2334,437],[2380,432],[2417,434],[2359,430],[2383,433],[2379,432],[2402,433],[2032,543],[2037,542],[2059,542],[1338,538],[1363,517],[2343,663],[2372,671],[1272,469],[1272,469],[1346,551],[1298,523],[728,539],[1087,581]]},"handy":{"baum":[["zirbe1",111,523,274,56.0],["fichte2",66,544,277,51.3],["laerche1",201,559,246,52.3],["fichte3",251,538,131,54.5],["laerche3",316,562,144,49.7],["latsche1",306,539,51,53.8],["latsche2",226,547,50,80.5],["latsche1",332,499,50,67.3],["latsche2",553,533,39,70.7],["latsche1",802,607,54,86.4],["zirbe3",758,505,152,66.0],["wetterbaum",825,515,187,62.5],["fichte1",831,529,258,53.7],["laerche2",872,547,265,51.0],["zirbe2",960,518,251,54.5],["fichte3",762,524,122,55.2],["laerche3",592,554,109,47.3]],"W":1000,"H":800,"HO":300,"F":700,"C":3.6,"kante":[481,485,489,492,497,501,503,506,506,505,509,512,515,517,516,510,504,496,493,492,490,491,496,501,509,517,519,520,518,513,502,496,491,487,484,488,492,494,492,491,490,487,482,479,481,485,488,492,496,502,504,506,509,512,513,510,509,507,506,504,501,499,501,499,495,492],"fels":[[542,787,444,625],[153,271,679,757],[282,322,718,753],[75,111,775,801],[106,135,706,728],[162,207,750,786],[714,811,649,708],[752,779,664,679],[847,872,682,698],[725,753,691,708],[702,728,697,707],[679,696,665,676],[172,286,447,519],[212,263,492,517],[203,282,493,525],[178,244,499,527],[213,287,480,515],[296,376,511,545],[555,605,665,696],[577,586,699,705],[559,580,692,704],[538,545,692,698],[578,605,664,682],[454,508,544,569],[496,518,558,570],[454,472,557,565],[506,528,549,563],[259,313,545,585],[240,256,582,589],[259,294,501,517],[256,273,538,550],[728,833,485,538],[791,835,546,562],[829,863,512,532],[489,530,599,619],[206,236,591,608],[111,171,659,693],[451,483,690,713]],"sitz":[[559,569,81.5],[576,538,81.3],[594,444,77.2],[595,444,77.2],[629,449,80.0],[637,448,79.8],[648,450,79.7],[666,495,79.1],[683,506,79.6],[700,523,83.8],[718,532,77.8],[737,542,80.5],[753,563,83.3],[770,572,80.9],[237,679,117.7],[764,649,106.5],[238,447,68.8],[246,492,66.6],[211,493,75.3],[207,499,63.2],[258,480,73.8],[333,511,75.2],[571,665,104.5],[475,544,71.3],[291,545,80.4],[279,501,75.7],[766,485,67.9],[814,546,74.5],[836,512,69.5],[517,599,84.3],[154,659,100.6]],"see":[349,660,180,61],"stufen":[[629,449,80.0,0.81],[718,532,77.8,1.47]],"fuss":[[591,611],[640,628],[689,610],[738,602],[194,736],[229,742],[184,774],[747,690],[777,690],[765,697],[211,548],[246,550],[237,555],[230,558],[254,551],[211,548],[238,555],[261,552],[324,557],[348,562],[591,681],[481,561],[286,589],[276,521],[764,541],[796,543],[813,612],[846,525],[509,622],[221,610],[141,688]]}}/**/;
+function lage(st) {
+  const { held, handy, wl, s: S, breit: B, hoch } = st, D = hoch - wl, hochkant = !held && B < 1000 && hoch > B * 1.15;
+  /* k: Bildpunkte der Seite je Bildpunkt des Bergbilds. Schmale Fenster zeigen die Mitte mit der Scharte */
+  const k = held ? Math.max(B / 1660, wl * .00088) : hochkant ? Math.max(B / 1600, hoch * .00045) : Math.max(B / MB, hoch * (handy ? .00054 : .00061)), x0 = klemm(B * .5 - (held || hochkant ? 1190 : MITTE) * k, B - (held ? 2120 : MB) * k, held ? -440 * k : 0);
+  st.berg = { k, x0, y0: wl + D * .16 - MH * k, MB, MH, grat: x => { const u = klemm((x - x0) / k, 0, MB - 1) / 40, i = Math.floor(u); return wl + D * .16 - (MH - (KAMM[i] + (KAMM[i + 1] - KAMM[i]) * (u - i))) * k; } };
+  const hk = held || hochkant, m = MATTE[hk ? "handy" : "breit"], mk = Math.max(D / (hk ? 306 : 255), B / m.W), mx = klemm(B * .5 - m.W / 2 * mk, B - m.W * mk, 0), my = wl - D * (hk ? .633 : .4) - m.HO * mk;
+  st.matte = { ...m, k: mk, hk, x0: mx, y0: my };
+  /* Bergsee, Absätze am Felskopf (niedrigste Stufe zuerst) und Baumspitzen: Plätze für die Tiere. Maß 1 = 96 Bildpunkte je Meter, wie tiefe() in szene-tiere.js */
+  const X = x => mx + x * mk, Y = y => my + y * mk, [sx, sy, srx, sry] = m.see, T = st.teich = { x: X(sx), y: Y(sy), rx: srx * mk * 1.08, ry: Math.max(3, sry * mk) * 1.15 }, sichtbar = p => p.x > 14 && p.x < B - 14;
+  st.umTeich = (x, y, zx, zy) => { const u = v => (v - T.x) / T.rx, w = v => (v - T.y) / T.ry; let quer = false; for (let i = 1; i < 24 && !quer; i++) quer = Math.hypot(u(x + (zx - x) * i / 24), w(y + (zy - y) * i / 24)) < .96; if (!quer) return null; const v = Math.abs(w(y)) < 1.5 ? u(x) : u(zx), p = [T.x + (v < 0 ? -1 : 1) * T.rx * 1.14, T.y + (w(zy) > 0 ? 1.5 : -1.6) * T.ry]; return Math.hypot(p[0] - x, p[1] - y) < 3 ? null : p; };
+  const fuss = Y(m.fels[0][3]), kopf = m.stufen.map(([x, y, k, breite]) => ({ x: X(x), y: Y(y), m: k * mk / 96, breite, fuss, re: true })).filter(sichtbar); st.absaetze = kopf.sort((p, q) => q.y - p.y);
+  st.felsen = m.fels.filter(f => f[1] - f[0] > 40).map(f => { const L = m.fuss.filter(p => p[0] >= f[0] && p[0] <= f[1] && p[1] > f[2]); return [X(f[0]), X(f[1]), Y(f[2]), Math.max(Y(f[3]), ...(L.length ? [Y(Math.max(...L.filter(p => p[1] < f[3] + 50).map(p => p[1]), f[3]))] : []))]; });
+  st.felsfuss = m.fuss.map(f => ({ x: X(f[0]), y: Y(f[1]) })).filter(p => sichtbar(p) && p.y < hoch - D * (held ? .5 : .1));
+  st.steine = m.sitz.map(([x, y, k]) => ({ x: X(x), y: Y(y), m: k * mk / 96 })).filter(sichtbar); st.wipfel = m.baum.filter(b => !/^latsche/.test(b[0])).map(([id, x, y, h, k]) => ({ id, x: X(x), y: Y(y - h * .985), m: k * mk / 96 })).filter(p => sichtbar(p) && p.y > 40); st.latschen = m.baum.filter(b => /^latsche/.test(b[0])).map(([id, x, y, h, k]) => ({ id, x: X(x), y: Y(y - h * .8), fuss: Y(y), m: k * mk / 96 })).filter(sichtbar);
+  /* Kante der Schulter, auf der man steht: dahinter fällt das Gelände ins Tal ab */
+  st.kante = x => { const u = klemm((x - mx) / mk / m.W, 0, .9999) * (m.kante.length - 1), i = Math.floor(u); return my + mk * (m.kante[i] + (m.kante[i + 1] - m.kante[i]) * (u - i)); };
+  st.boden = x => { const u = x / B; return hoch - D * (held ? .50 : .14) - D * (held ? .10 : .14) * weich(.60, 1.0, u) - D * (held ? .12 : .16) * weich(.36, .0, u) - S * 7 * (rausch(x / 80 / S, 36) - .5); };
+}
+return { lage, meter: wald.meter, MB, MH, MATTE };
+})();
+
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
 const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
 function ton() {
@@ -276,7 +358,7 @@ function ton() {
 }
 /* ---------- Bäume am Rand des Vordergrunds: Lage, für die Flächen und die Zeichnung ---------- */
 function randbaeume(st, w) {
-  const { breit, handy, s: S } = st, tr = []; for (const [von, bis, n] of st.wiese ? (handy ? [[-.04, .12, 4]] : [[-.02, .13, 8]]) : handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
+  const { breit, s: S } = st, handy = st.tal ? !!st.tal.held : st.handy, tr = []; for (const [von, bis, n] of st.wiese ? (handy ? [[-.04, .12, 4]] : [[-.02, .13, 8]]) : handy ? [[-.04, .14, 4], [.87, 1.04, 5]] : [[-.02, .17, 10], [.85, 1.02, 9]]) for (let i = 0; i < n; i++) { const p = von + (bis - von) * (i + w() * .8) / n, rand = von < .3 ? 1 - (p - von) / (bis - von) : (p - von) / (bis - von); tr.push([p * breit, (58 + 128 * rand ** 1.1) * (.78 + w() * .4) * S * (handy ? .9 : 1), w()]); }
   return tr;
 }
 
@@ -292,16 +374,16 @@ function randbaeume(st, w) {
    Oder eine Funktion (c, licht) für etwas Besonderes, etwa Wasser. Die Farben sind an der fertigen Zeichnung gemessen: tools/flaechen_farben.js */
 const FARBE = /*FARBE*/{
   see: {
-    fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#90af67","#627c50"]],
-    sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#7c9d59","#577348"]],
-    herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#a89659","#706e48"]],
-    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#dce0d8","#d8ddd6"]],
+    fruehling: [["#808f8d","#808f8d"],["#536a4b","#536a4b"],["#497734","#425d2b"],["#688641","#688641"],["#5e812c","#517326"]],
+    sommer: [["#708084","#708084"],["#485d4a","#485d4a"],["#274929","#32452b"],["#5f7441","#5f7441"],["#617233","#52642c"]],
+    herbst: [["#8e928f","#8e928f"],["#69634f","#69634f"],["#6e5e2e","#61422b"],["#7d7341","#7d7341"],["#7c7237","#685f2c"]],
+    winter: [["#a7bdb9","#a7bdb9"],["#7e8f8b","#7e8f8b"],["#4f6056","#5f665f"],["#a0ada0","#a0ada0"],["#b3bda7","#baccc3"]],
   },
   wiese: {
-    fruehling: [["#a2aeac","#88958b"],["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#7b9762","#7b9762"],["#7f9c5d","#61784f"],["#b1c289","#95ae6d"]],
-    sommer: [["#83928e","#83928e"],["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#628352","#628352"],["#769155","#587049"],["#a9ba82","#8fa465"]],
-    herbst: [["#999c9b","#8b8d89"],["#9c896b","#9c896b"],["#b27643","#6a6c4c"],["#928251","#928251"],["#9b8b53","#6c6b49"],["#bdb682","#b29e63"]],
-    winter: [["#ffffff","#718092"],["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#a3afb7","#a3afb7"],["#e4eaf1","#d3deec"],["#e4ebee","#e1e8ee"]],
+    fruehling: [["#899797","#899797"],["#637b5b","#637b5b"],["#577d4f","#416224"],["#7b9762","#7b9762"],["#658833","#5b7f2e"],["#89aa53","#4e741b"]],
+    sommer: [["#78888c","#78888c"],["#586d5a","#586d5a"],["#446149","#263d1f"],["#628352","#628352"],["#65763a","#5f7035"],["#849953","#5b642e"]],
+    herbst: [["#959a98","#959a98"],["#7c7460","#7c7460"],["#777c4d","#633b21"],["#928251","#928251"],["#7e743a","#786f38"],["#9a9053","#70632b"]],
+    winter: [["#acc1be","#acc1be"],["#8c9d99","#8c9d99"],["#57695e","#5f675e"],["#a3afb7","#a3afb7"],["#a0a790","#c2d3ca"],["#d6edea","#a0a282"]],
   },
   kueste: {
     fruehling: [["#c7ba98","#c7ba98"],["#889567","#889567"],["#b5b287","#e6d2b6"]],
@@ -315,6 +397,12 @@ const FARBE = /*FARBE*/{
     herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#6e5830","#544a34"],["#af9f69","#a99a5f"],["#847544","#737048"]],
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
+  alpen: {
+    fruehling: [["#cbcbc0","#88917b"],["#979972","#b3b171"],["#929581","#aea98f"],["#93a6a6","#879b98"]],
+    sommer: [["#c2c3b8","#808c76"],["#858e63","#97a561"],["#8f9380","#aaa78e"],["#8ba0a0","#7d9490"]],
+    herbst: [["#c8c5b8","#8c8e75"],["#9a9265","#c2aa67"],["#949480","#b2a88e"],["#93a3a0","#869591"]],
+    winter: [["#c2c2c0","#abaeab"],["#bec1bf","#e9ecee"],["#acaeaa","#bcbbb5"]],
+  },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
 const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#456672", "#93a596", "#dfc9a8", "#a08f77"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
@@ -322,21 +410,39 @@ const farben = (ort, st) => FARBE[ort]?.[st.jahr] || [];
 const FLAECHEN = {
   see: st => { const F = farben("see", st); return [...huegel(st, F), spiegeln, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: st.hoch - st.wl, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
   wiese: st => { const F = farben("wiese", st), D = st.hoch - st.wl; return [...huegel(st, F),
-    { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.42, .01], tiefe: .85 },
+    { oben: x => st.wl - 5 * st.s - 2 * st.s * Math.sin(x / st.s / 170), unten: st.hoch, f: F[5], platz: 5, nr: 4, hoehe: D, dunst: [.03, 0], tiefe: .85 },
     { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .8, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }, wegFlaeche]; },
   wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
       { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
+  /* Fluss, Farben von Hand abgelesen (gerechnetes Bild ohne Ebenen): ferne Bäume, Wasser, Blick unter Wasser, zuletzt die dunklen Ufer an beiden Rändern */
+  fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#726a4c", "#867e62", "#80775f", "#423f34", "#74672d", "#443e31"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
+    const A = y * { breit: .75, tablet: .32, hoch: .42 }[st.fluss.K.id];   // Höhe der Bäume am Rand
+    return [{ oben: x => y - A * (.18 + .5 * weich(.2, .75, rand(x))) * wild(x), f: [W[0], W[0]], hoehe: A * .7, dunst: [.08, .02], tiefe: .5, unten: st.hoch }, { oben: () => y + 4 * S, f: [W[1], W[1]], hoehe: st.wl - y, dunst: [0, 0], tiefe: .9, unten: st.hoch }, { oben: () => st.wl, f: [W[2], W[3]], hoehe: D, tiefe: 1, dunst: [0, 0] },
+      ...[-1, 1].map(r => { const X = q => r < 0 ? q * st.breit : (1 - q) * st.breit, L = [[X(-.01), st.hoch]]; for (let i = 0; i <= 24; i++) { const q = -.01 + i / 24 * .26; L.push([X(q), y - A * (1 - weich(.03, .25, q)) * wild(X(q)) + (st.wl - y) * weich(.12, .25, q)]); } for (let i = 1; i <= 8; i++) L.push([X(.25 - .17 * Math.sin(i / 8 * 1.57)), st.wl + D * (1 - Math.cos(i / 8 * 1.57))]); return { umriss: L, f: [W[4], W[5]], hoehe: st.hoch - y + A, von0: y - A, dunst: [0, 0], tiefe: 1 }; })]; },
+  /* Farben von Hand abgelesen: Fels, Wald und Matte sind ein gerechnetes Bild ohne Ebenen, das Werkzeug misst hier nicht */
+  alpen: st => { const F = farben("alpen", st), B = st.berg, D = st.hoch - st.wl, M = st.matte, X = x => M.x0 + x * M.k, Y = y => M.y0 + y * M.k, fels = M.fels.filter(f => f[1] - f[0] > 86).map(([a, b, o, u], nr) => { if (!nr) return { umriss: [[X(a), Y(u)], ...M.sitz.slice(0, 14).map(p => [X(p[0]), Y(p[1])]), [X(b), Y(u - (u - o) * .1)], [X(b - (b - a) * .08), Y(u)]], f: F[2], hoehe: Y(u) - Y(o), von0: Y(o), tiefe: .85 }; const m = (a + b) / 2, r = (b - a) / 2, P = []; for (let i = 0; i <= 16; i++) { const w = Math.PI * (1 - i / 16), q = Math.abs(Math.cos(w)) ** .55 * Math.sign(Math.cos(w)); P.push([X(m + r * q), Y(u - (u - o) * Math.sin(w) ** .5 * (.86 + .14 * rausch(i * .8 + a, 3)))]); } return { umriss: P, f: F[2], hoehe: Y(u) - Y(o), von0: Y(o), tiefe: .85 }; });
+    const see = st.jahr === "winter" ? [] : [{ umriss: Array.from({ length: 40 }, (_, i) => [st.teich.x + Math.cos(i * .157) * st.teich.rx, st.teich.y + Math.sin(i * .157) * st.teich.ry]), f: F[3], hoehe: st.teich.ry * 2, von0: st.teich.y - st.teich.ry, tiefe: .5 }];
+    return [{ oben: B.grat, unten: st.hoch, f: F[0], hoehe: st.wl - B.y0, von0: B.y0, dunst: st.held ? [.12, .20] : [.55, .05], tiefe: .1 }, { oben: st.kante, unten: st.hoch, f: F[1], hoehe: D, dunst: [.12, 0], tiefe: .85, baeume: M.baum.filter(b => !/^latsche/.test(b[0])).map(b => [X(b[1]), Y(b[2]), b[3] * M.k]) }, ...see, ...fels]; },
   kueste: st => { const F = farben("kueste", st), D = st.hoch - st.wl; return [meerFlaeche,
     { umriss: duenenZug(), f: F[0], platz: 0, nr: 1, hoehe: D, dunst: [.30, 0], tiefe: .55 },
     { oben: st.boden, bis: .5, f: F[1], platz: 1, nr: -1, hoehe: D, tiefe: 1 }, { oben: st.boden, von: .5, f: F[2], platz: 2, nr: -1, hoehe: D, tiefe: 1 }]; },
+  /* Schilf: Farben von Hand, denn das Schilf rechnet die Grafikkarte, flaechen_farben.js misst dort nichts */
+  schilf: st => { const S = st.s, B = st.breit, D = st.hoch - st.wl, n = monatstag(st.d), K = KLEID[st.jahr], [a, b] = schilffarbe(n), hoch = n > 98 && n < 335 ? .10 + .90 * weich(96, 186, n) ** .85 : .84, alt = n < 98 || n >= 335 ? 1 : 1 - .86 * weich(130, 200, n);
+    const insel = i => { const m = schilf.meter(st, st.wl + D * i.t), h = i.h * m * (st.held ? .90 : .76) * Math.max(hoch, alt * .84), rand = i.von <= 0 || i.bis >= 1 ? .045 : st.held ? .03 : .012, x0 = (i.von - (i.von > 0 ? rand : 0)) * B, x1 = (i.bis + (i.bis < 1 ? rand : 0)) * B, y = st.wl + D * i.t, L = []; for (let j = 0; j <= 30; j++) { const u = j / 30, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r)) - h * (.25 * weich(0, .06, r) + .75 * weich(0, .55, r)) * (1 + .14 * rausch(u * 6, i.t * 40))]); } for (let j = 10; j >= 0; j--) { const u = j / 10, r = Math.min(i.von <= 0 ? 1 : u, i.bis >= 1 ? 1 : 1 - u) * 2; L.push([x0 + (x1 - x0) * u, y - D * i.t * .10 * (1 - weich(0, .7, r))]); } return { umriss: L, f: [a, b], hoehe: h * 1.1, dunst: i.t < .3 ? [.14, .10] : [.03, 0], tiefe: .85 }; };
+    const I = [...st.schilfland.inseln].sort((p, q) => p.t - q.t).map(insel);
+    return [{ oben: x => st.wl - HUEGEL[1](x + 300 * S, S, B) * (st.held ? .72 : .62), f: [K.wald, K.wald], hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.55, .80], tiefe: .15 },
+      { oben: x => st.wl - S * (14 + 40 * fbm(x / B * 5.5 + 2.1, 3.3, 3)), f: [K.wald, K.wald], hoehe: 60 * S, von0: st.wl - 60 * S, dunst: [.34, .46], tiefe: .5 }, { oben: x => st.wl - S * 9, f: [a, a], hoehe: 12 * S, dunst: [.18, .20], tiefe: .6 }, spiegeln, (c, { L }) => schilfspiegel(c, I, b, L), ...I]; },
 };
+/* Tag im Jahr und mittlere Farbe des Schilfs oben und unten */
+const monatstag = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 1)) / 864e5) + 1;
+const schilffarbe = n => { const P = [[0, [178, 158, 118], [104, 86, 58]], [100, [178, 158, 118], [104, 86, 58]], [150, [150, 146, 96], [82, 88, 54]], [195, [96, 134, 78], [52, 76, 46]], [265, [106, 132, 80], [58, 76, 46]], [300, [164, 138, 74], [96, 78, 44]], [335, [178, 158, 118], [104, 86, 58]], [367, [178, 158, 118], [104, 86, 58]]], i = Math.max(1, P.findIndex(p => p[0] >= n)), q = (n - P[i - 1][0]) / (P[i][0] - P[i - 1][0]); const x = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join(""); return [x(mix(P[i - 1][1], P[i][1], q)), x(mix(P[i - 1][2], P[i][2], q))]; };
 /* Gebirge, Waldhang, Hügel und Ufer hinter Wasser und Wiese */
 function huegel(st, F) {
   const S = st.s, o = (nr, d = 0) => x => st.wl - HUEGEL[nr](x, S, st.breit) - d * S;
-  return [{ oben: o(0), f: F[0], platz: 0, nr: 0, hoehe: 290 * S, von0: st.wl - 290 * S, dunst: st.held ? [.20, .84] : [.40, .90], tiefe: .1 }, { oben: o(1), f: F[1], platz: 1, nr: 1, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 },
-    { oben: x => o(2, 6 + 7 * rausch(x / S / 9, 2))(x), f: F[2], platz: 2, nr: 2, hoehe: 122 * S, von0: st.wl - 122 * S, dunst: [.2, .62], tiefe: .5 }, { oben: x => o(3, 9 * weich(.40, .52, fbm(x / S / 130 + 21, 3.3, 3)) * (.6 + .8 * rausch(x / S / 11, 5)))(x), f: F[3], platz: 3, nr: 3, hoehe: 74 * S, von0: st.wl - 74 * S, dunst: [.07, .16], tiefe: .8 }];
+  return [{ oben: o(0), f: F[0], platz: 0, nr: 0, hoehe: 290 * S, von0: st.wl - 290 * S, dunst: [.55, .55], tiefe: .1 }, { oben: o(1), f: F[1], platz: 1, nr: 1, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.16, .16], tiefe: .25 },
+    { oben: x => o(2, 6 + 7 * rausch(x / S / 9, 2))(x), f: F[2], platz: 2, nr: 2, hoehe: 122 * S, von0: st.wl - 122 * S, dunst: [.06, .06], tiefe: .5 }, { oben: x => o(3, 9 * weich(.40, .52, fbm(x / S / 130 + 21, 3.3, 3)) * (.6 + .8 * rausch(x / S / 11, 5)))(x), f: F[3], platz: 3, nr: 3, hoehe: 74 * S, von0: st.wl - 74 * S, dunst: [.03, .03], tiefe: .8 }];
 }
 /* Wasser: das Bild darüber gespiegelt, nach vorn dunkler */
 function spiegeln(c, { L }) {
@@ -344,9 +450,14 @@ function spiegeln(c, { L }) {
   c.drawImage(hi, 0, 0, hi.width, hi.height * wl / hoch, 0, -wl, breit, wl); c.drawImage(c.canvas, 0, 0, c.canvas.width, wl * k, 0, -wl, breit, wl); c.restore();
   const t = mix([24, 52, 74], [8, 14, 30], st.dunkelheit).map((v, i) => v * (.35 + .65 * L[i])), G = c.createLinearGradient(0, wl, 0, hoch); G.addColorStop(0, css(t, .06)); G.addColorStop(1, css(t, st.jahr === "winter" ? .30 : .38)); c.fillStyle = G; c.fillRect(0, wl, breit, D + 1);
 }
+/* Im Schilf ist das Wasser dunkler und grünlich, und die Schilfinseln I spiegeln sich darin */
+function schilfspiegel(c, I, farbe, L) {
+  const { wl } = st, wi = st.jahr === "winter", ot = st.jahr === "herbst", W = { fruehling: "#55685a", sommer: "#4f6a4c", herbst: "#86683a", winter: "#66717a" }[st.jahr], G = c.createLinearGradient(0, wl, 0, hoch), t = rgb(W).map((v, i) => v * L[i]); G.addColorStop(0, css(t, wi ? .20 : ot ? .5 : .36)); G.addColorStop(1, css(t, wi ? .06 : ot ? .5 : .16)); c.fillStyle = G; c.fillRect(0, wl, breit, hoch - wl + 1);
+  c.fillStyle = css(rgb(farbe).map((v, i) => v * L[i]), wi ? .20 : .46); for (const { umriss: U } of I) { const y = Math.max(...U.map(p => p[1])); c.beginPath(); U.forEach(([x, v]) => c.lineTo(x, y + (y - v) * .8)); c.closePath(); c.fill(); }
+}
 /* Feldweg der Wiese als ein ruhiges Band */
 function wegFlaeche(c, { L, gegen }) {
-  const wi = st.jahr === "winter", s = 1 - (wi ? .16 : .42) * gegen, f = wi ? [186, 199, 219] : mix([199, 179, 141], rgb(KLEID[st.jahr].boden), .14), P = []; for (let y = st.weg.von; y <= hoch + 8; y += 4) P.push([st.weg(y), y]);
+  const wi = st.jahr === "winter", s = 1 - (st.tal ? 0 : wi ? .16 : .42) * gegen, f = wi ? [186, 199, 219] : mix([199, 179, 141], rgb(KLEID[st.jahr].boden), .14), P = []; for (let y = st.weg.von; y <= hoch + 8; y += 4) P.push([st.weg(y), y]);
   c.beginPath(); P.forEach(([p, y]) => c.lineTo(p.x - p.b / 2, y)); P.reverse().forEach(([p, y]) => c.lineTo(p.x + p.b / 2, y)); c.closePath(); c.fillStyle = css(f.map((v, i) => v * L[i] * s), wi ? .5 : 1); c.fill();
 }
 /* Meer: hinten dunkler, vorn flach und heller, davor der Strand bis zur Wasserlinie von jetzt */
@@ -385,11 +496,11 @@ function verlauf(e) {
 /* Zeichnet die Flächen in das Bild .sz-fl, mit demselben Licht wie land() in szene.js */
 function flaechen(st, dpr = 1) {
   const c = fl.getContext("2d"), liste = st.jahr && !st.schlicht ? FLAECHEN[st.ort]?.(st) : null, k = dpr; el.classList.remove("fertig"); masse(fl, breit * k, hoch * k); c.setTransform(k, 0, 0, k, 0, 0); c.clearRect(0, 0, breit, hoch); if (!liste) return;
-  const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (g.sonne ? 1 : .4);
+  const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L0 = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, L = st.alpen ? L0.map((v, i) => v * (1 - [.24, .22, .20][i] * klemm(((wi ? 14 : 28) - h.H) / 10) * klemm((h.H + 3) / 4) + [.36, .28, .06][i] * h.nacht)) : L0, /* tief stehende Sonne: die Berge werfen lange Schatten */ hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (g.sonne ? 1 : .4);
   for (const e of liste) {
     if (typeof e === "function") { e(c, { L, hor, gegen }); continue; }
     const { unten, o0, U } = verlauf(e);
-    const s = 1 - (wi ? .16 : st.meer ? .20 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], farbe = t => { const f = mix(rgb(e.f?.[0] || "#808080"), rgb(e.f?.[1] || "#808080"), t).map((v, i) => v * L[i] * s); return css(mix(f, hor, da + (db - da) * klemm((t - .1) / .9))); };
+    const s = 1 - (st.tal ? 0 : wi ? .16 : st.meer ? .20 : .42) * gegen * e.tiefe, [da, db] = e.dunst || [0, 0], farbe = t => { const f = mix(rgb(e.f?.[0] || "#808080"), rgb(e.f?.[1] || "#808080"), t).map((v, i) => v * L[i] * s); return css(mix(f, hor, da + (db - da) * klemm((t - .1) / .9))); };
     const G = c.createLinearGradient(0, o0, 0, o0 + e.hoehe); for (let i = 0; i <= 4; i++) G.addColorStop(i / 4, farbe(i / 4)); c.fillStyle = G;
     const zug = () => { c.beginPath(); if (e.umriss) { U.forEach(p => c.lineTo(...p)); return c.closePath(); } c.moveTo(U[0][0], unten + 1); for (const p of U) c.lineTo(p[0], Math.min(p[1], unten + 1)); c.lineTo(U.at(-1)[0], unten + 1); c.closePath(); };
     if (e.baeume) { c.save(); c.fillStyle = farbe(0); for (const [x, y, hh] of e.baeume) { const m = hh * .19; c.fillStyle = css(rgb(e.baum || BAUM[st.jahr]).map((v, i) => v * L[i] * s)); c.beginPath(); c.moveTo(x, y - hh); c.quadraticCurveTo(x + m * .35, y - hh * .45, x + m, y); c.lineTo(x - m, y); c.quadraticCurveTo(x - m * .35, y - hh * .45, x, y - hh); c.fill(); } c.restore(); }
@@ -405,6 +516,6 @@ function hole(url, dann) {
   const los = n => { const img = new Image(); img.src = url; img.decode().then(() => weiter(img), () => { weiter(null); if (n < 6) setTimeout(los, 4000 * 2 ** n, n + 1); }); };
   los(0); setTimeout(() => weiter(null), 15000); return e;
 }
-return { hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { tal, hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, schilf, alpen, bergJahr, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();

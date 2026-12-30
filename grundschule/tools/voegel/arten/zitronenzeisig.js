@@ -1,0 +1,9 @@
+/* braucht: erlenzeisig */
+/* Zitronenzeisig (Zitronengirlitz). 12 cm, Spannweite 23 cm. Zitronengelbe Unterseite und Stirn, blaugrauer Nacken, zwei gelbgrüne Flügelbinden; an der Baumgrenze */
+{
+  const N = (e, f) => abart(ARTEN.erlenzeisig, { latein: "Carduelis citrinella", laenge: 12.3, bein: { farbe: "#7b5f52", hoseFarbe: "#cfca8c" }, schnabel: { farbe: (t, h) => M("#8d8078", "#5b514c", Math.max(h * .5, weich(.6, 1, t))) },
+    farbe: zonen([[p => p.kx > .55 && Math.abs(p.ky + .02) < .17, f.zg, f.zg], [p => p.kx > -.12 + .5 * (p.r - .5) + .22 * (p.w - .5) - .35 * p.ky * (p.ky < 0 ? 0 : 1) + .28 * Math.max(0, -p.ky) && p.ky > -1.1, f.ge, f.ge2], [p => p.kx > -1.6 && p.ky > -1.7 && p.y > 4.0 + .3 * p.r && p.x < 2.1 - .3 * p.r, f.gr, f.gr2], [p => p.x < -1.7 && p.v > .2, "#b5b03a", "#c3be48"], [p => p.v > .22, f.ru, f.ru2, { muster: ["#4a4b2c", 1, .15] }], [p => p.x < -1.2, "#dcd9a4", "#e8e5bb"], [immer, f.un, f.un2]], .56),
+    schwinge: schwingen({ HS: { c: (t, q) => q > .5 && t < .86 ? "#a3a04c" : "#25241f" }, AS: { c: (t, q) => q > .4 ? "#8f8e48" : "#25241f" }, TF: { c: "#282720", saum: ["#a9a878", .2] }, HD: "#25241f", GD: { c: t => t > .62 ? f.bi : "#24231d" }, MD: { c: t => t > .5 ? f.bi : "#33331f" }, ST: { c: "#25241f", saum: ["#8f9058", .1] }, SF: [f.ru, f.ru2, { muster: ["#4a4b2c", 1, .14] }], x: ["#7d8040", "#8b8e4a"] }, { x: "#d3cf8e" }), ...e });
+  art("zitronenzeisig", N({ name: "Zitronenzeisig" }, { zg: "#8f8a4e", ge: "#d2bd2e", ge2: "#dfcb42", gr: "#8f949c", gr2: "#9ea3aa", ru: "#7a7c40", ru2: "#888a4c", un: "#cfbc34", un2: "#dcca48", bi: "#c2c04a" }));
+  art("zitronenzeisig-w", N({ name: "Zitronenzeisig, Weibchen" }, { zg: "#86835c", ge: "#aca64e", ge2: "#b9b35c", gr: "#91938f", gr2: "#9fa19c", ru: "#77775a", ru2: "#858566", un: "#bdb566", un2: "#cbc47c", bi: "#b2b060" }));
+}
