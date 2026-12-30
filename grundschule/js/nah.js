@@ -125,7 +125,7 @@ function stamm(borke, q, H, breit, li) {
 }
 /* Der Stamm kommt nach, sobald die Borke geladen ist. Bis dahin zeigt ihn die Landschaft */
 async function kiefer(n, q, H, li) {
-  n.steht = n.echt = n.baum = true; const i = new Image(), d = n.st.lichtung.kletterbaum.dick / n.s0; i.src = "bilder/wald/borke-kiefer.webp"; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
+  n.steht = n.echt = n.baum = true; const i = new Image(), d = n.st.lichtung.kletterbaum.dick / n.s0; i.src = BILDORT + "bilder/wald/borke-kiefer.webp"; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
   R.dazu.fern(stamm(i, q / 5, H, d, li)); await new Promise(r => setTimeout(r, 0)); if (N === n) R.dazu.sitz(stamm(i, q, H, d, li));
 }
 
@@ -297,7 +297,7 @@ function* platte(n) {
 /* Baumstumpf und liegender Stamm im Wald: dieselben Modelle wie auf der Lichtung, groß gebacken (tools/baeume/nah.js). Der Hintergrund zeigt sie schon, das scharfe Bild kommt genau darüber */
 async function totholz(n, li) {
   const { st, t: { z } } = n, o = st.lichtung.vorn.filter(b => b.id === "stubben" || b.id === "liegend").sort((a, b) => Math.abs(a.x - z.x) - Math.abs(b.x - z.x))[0], art = o && `${o.id}-${st.jahr === "winter" ? "winter" : "sommer"}`, a = window.SzWald?.NAH[art], klein = SzWald.anker(o?.id); if (!a || !klein) return;
-  const i = new Image(); i.src = `bilder/wald/nah-${art}.webp`; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
+  const i = new Image(); i.src = `${BILDORT}bilder/wald/nah-${art}.webp`; await i.decode().catch(() => { }); if (N !== n || !i.naturalWidth) return;
   /* Nur der Ausschnitt um den Vogel, damit das Bild auf jede Grafikkarte passt. Das Tageslicht rechnet der Shader, sonst bekommen die Kanten einen hellen Saum */
   const k = a[2] / (o.h / klein), X = a[0] + (o.um ? -1 : 1) * (z.x - o.x) * k, Y = a[1] + (z.y - o.y) * k, von = Math.max(0, Math.round(X - 1800)), bis = Math.min(i.naturalWidth, Math.round(X + 1800)), c = lw(bis - von, i.naturalHeight); c.getContext("2d").drawImage(i, -von, 0);
   R.dazu.sitz({ c, b: c.width, h: c.height, ax: X - von, ay: Y, q: k * n.s0, fest: true, ton: li.map(v => klemm(v)) });
@@ -326,7 +326,7 @@ function lade(n) {
 async function tier(n) {
   if (n.t.p) try { const p = NahPflanze3d.hole(n.t, R.g), m = await Promise.race([p, new Promise((_, nein) => setTimeout(nein, 3500, new Error("3D-Pflanze lädt zu lange")))]); if (N === n) { n.lade = R.modell(m); n.laden = m; } return; } catch (e) { console.warn("Heranzoomen:", e.message); if (N === n) n.ohne = true; return; }
   try { const m = await raum(n.t, 3500); if (N !== n) return; fertig.delete(n.t.m.b.n + "|" + artVon(n.t)); n.lade = R.modell(m); n.laden = m; }
-  catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
+  catch (e) { console.warn("Heranzoomen:", e.message); /* kein räumliches Modell: großes Bild aus der Sammlung */ if (N !== n) return; n.ohne = true; if (n.im) return; const i = new Image(); i.src = n.t.haltung ? `${BILDORT}bilder/tiere/${n.t.m.b.n.slice(5)}-p.webp` : `${BILDORT}bilder/voegel/${n.t.m.b.n}-nah.webp`; await i.decode().catch(() => { }); if (N === n && i.naturalWidth) { const c = lw(i.naturalWidth, i.naturalHeight); c.getContext("2d").drawImage(i, 0, 0); const q = i.naturalWidth / n.bb; R.dazu.klein(n.klein = { c, b: c.width, h: c.height, ax: c.width / 2, ay: c.height, q, licht: [1, 1, 1] }); } }
 }
 /* Eigenleben aus der Nähe: blinzeln, sich aufplustern und schütteln, singen, Wind im Gefieder. Alles beginnt und endet bei null, damit das erste und das letzte Bild der Startseite gleichen */
 function regung(n, T) {

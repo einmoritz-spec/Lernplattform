@@ -4,7 +4,7 @@
    Aufbau: Orte (Sitzplätze) · Bausteine einer Bewegung · Besuche (Wasser, Ufer, Wiese, Sitz, Luft) · Kanäle (Zeitfenster) · Zeichnen · Sammlung */
 window.SzVoegel = (() => {
 "use strict";
-const ART = window.SzVogelArten, PFAD = "bilder/voegel/", TAU = Math.PI * 2;
+const ART = window.SzVogelArten, PFAD = BILDORT + "bilder/voegel/", TAU = Math.PI * 2;
 const klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, weich = (a, b, x) => { x = klemm((x - a) / (b - a)); return x * x * (3 - 2 * x); }, misch = (a, b, t) => a + (b - a) * t;
 const $$ = s => [...document.querySelectorAll(s)];
 /* Würfel aus Schlüsseln: gleicher Schlüssel, gleiche Folge */

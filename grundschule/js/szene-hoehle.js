@@ -49,12 +49,12 @@ const geholt = new Map();
 /* true, wenn das Bild da ist oder nicht kommt */
 function bilder(st, dann) {
   const n = lage(st).baum, k = n + "-" + st.jahr; let e = geholt.get(k); if (e) return e.fertig; const img = new Image(); e = { img: null, fertig: false }; geholt.set(k, e);
-  const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(k), 60000); dann(); }; img.src = `bilder/wald/specht-${k}.webp?${BAUM[n].b[st.jahr][5]}`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return false;
+  const zu = ok => { if (e.fertig) return; e.fertig = true; e.img = ok ? img : null; if (!ok) setTimeout(() => geholt.delete(k), 60000); dann(); }; img.src = `${BILDORT}bilder/wald/specht-${k}.webp?${BAUM[n].b[st.jahr][5]}`; img.decode().then(() => zu(true), () => zu(false)); setTimeout(() => zu(false), 15000); return false;
 }
 /* Feine Bilder für das Heranzoomen: der Stamm um die Höhlen und, wenn es ihn gibt, der Ast. Liefert { fertig, L: [{ img, m }] } */
 function nahBild(st) {
   const n = lage(st).baum, B = BAUM[n].b, wi = st.jahr === "winter", N = [wi && B["nah-winter"] ? "nah-winter" : "nah", "ast-" + st.jahr].filter(k => B[k]), k = n + N.join(); let e = geholt.get(k); if (e) return e; e = { fertig: false, L: [] }; geholt.set(k, e);
-  Promise.all(N.map(async a => { const img = new Image(); img.src = `bilder/wald/specht-${n}-${a}.webp?${B[a][5]}`; try { await img.decode(); e.L.push({ img, m: B[a] }); } catch { setTimeout(() => geholt.delete(k), 60000); } })).then(() => { e.fertig = true; }); return e;
+  Promise.all(N.map(async a => { const img = new Image(); img.src = `${BILDORT}bilder/wald/specht-${n}-${a}.webp?${B[a][5]}`; try { await img.decode(); e.L.push({ img, m: B[a] }); } catch { setTimeout(() => geholt.delete(k), 60000); } })).then(() => { e.fertig = true; }); return e;
 }
 const FARBE = { buche: { rinde: [128, 128, 118], frisch: [226, 194, 146], alt: [112, 100, 82] }, fichte: { rinde: [134, 110, 86], frisch: [230, 196, 146], alt: [104, 82, 62] } };
 const css = (f, a = 1) => `rgba(${f.map(v => Math.round(klemm(v, 0, 255))).join()},${a})`, mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);

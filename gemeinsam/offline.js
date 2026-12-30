@@ -17,6 +17,10 @@
   const DATEI_BAUM = `https://api.github.com/repos/${DATEI_REPO}/git/trees/main?recursive=1`;
   const DATEI_ROH = `https://raw.githubusercontent.com/${DATEI_REPO}/main/`;
   const DATEI_PFAD = /^grundschule\/literatur\//;
+  // Große Bilder der Startseite: im selben Repo unter docs/, veröffentlicht als eigene GitHub-Seite daneben (grundschule/js/szene-grund.js, BILDORT).
+  // In der Liste behalten sie ihr „docs/“ vor dem Pfad, für die Pakete zählt der Pfad ohne.
+  const BILD_PFAD = /^docs\/grundschule\/bilder\//, BILD_SEITE = (window.BILDORT ?? /\.github\.io$/.test(location.hostname)) ? new URL('/Lernplattform-Dateien/', location.origin).href : BASIS.href;
+  const ohneDocs = (p) => p.replace(/^docs\//, '');
   // Zeitschrifteninhalte: nur auf freigeschalteten Geräten (gemeinsam/hefte.js), Liste aus dem Speicher; geladen wird über sw.js
   const hefteListe = async () => { try { const r = await (await caches.open('lp-hefte-meta')).match(new URL('__hefte/liste', BASIS).href); return r ? (await r.json()).dateien.map(([path, sha, size]) => ({ path, sha, size, type: 'blob' })) : []; } catch { return []; } };
   const gleich = (a, b) => !!a && !!b && (a.startsWith(b) || b.startsWith(a));
@@ -45,7 +49,7 @@
     { id: 'hefte', name: 'Zeitschriften', info: 'Friedrich-Hefte als PDF', passt: (p) => HEFT_PDF.test(p) },
   ];
   const cacheName = (id) => 'lp-off-' + id;
-  const url = (p) => DATEI_PFAD.test(p) ? DATEI_ROH + p : new URL(p, BASIS).href;
+  const url = (p) => BILD_PFAD.test(p) ? BILD_SEITE + ohneDocs(p) : DATEI_PFAD.test(p) ? DATEI_ROH + p : new URL(p, BASIS).href;
 
   /* Zustand je Paket: { an, shas: {pfad: sha}, anzahl, bytes } – liegt im Cache-Speicher, nicht im localStorage */
   const metaKey = (id) => url('__offline/' + id + '.json');
@@ -78,13 +82,13 @@
     if (!r.ok) throw new Error('Repo nicht erreichbar');
     const d = await r.json();
     try { localStorage.setItem('lernplattform:offline-zeit', String(Date.now())); } catch { /* privat */ }
-    let extra = [];
-    try {
-      const r2 = await fetch(DATEI_BAUM, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
-      if (r2.ok) extra = (await r2.json()).tree.filter((x) => x.type === 'blob' && DATEI_PFAD.test(x.path));
-    } catch { /* Dateien-Repo gerade nicht erreichbar */ }
+    // ohne diese Liste lieber gar nicht abgleichen, sonst gälten Bücher und Bilder als gelöscht und flögen aus dem Vorrat
+    const r2 = await fetch(DATEI_BAUM, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
+    if (!r2.ok) throw new Error('Dateien-Repo nicht erreichbar');
+    const extra = (await r2.json()).tree.filter((x) => x.type === 'blob' && (DATEI_PFAD.test(x.path) || BILD_PFAD.test(x.path)));
+    const draussen = new Set(extra.map((x) => ohneDocs(x.path)));
     const h = await hefteListe(), hp = new Set(h.map((x) => x.path));
-    return baum = d.tree.filter((x) => x.type === 'blob' && !DATEI_PFAD.test(x.path) && !hp.has(x.path)).concat(extra, h);
+    return baum = d.tree.filter((x) => x.type === 'blob' && !DATEI_PFAD.test(x.path) && !hp.has(x.path) && !draussen.has(x.path)).concat(extra, h);
   }
 
   /* Fortschritt für die Anzeige */
@@ -109,11 +113,17 @@
 
   async function abgleich(p, liste, gewollt) {
     const m = await leseMeta(p.id);
-    const dateien = liste.filter((x) => p.passt(x.path));
+    const dateien = liste.filter((x) => p.passt(ohneDocs(x.path)));
     m.anzahl = dateien.length; m.bytes = dateien.reduce((s, x) => s + (x.size || 0), 0);
     if (!m.an || (p.auto && gewollt !== p.id && sparen())) { await schreibeMeta(p.id, m); return; }
     const cache = await caches.open(cacheName(p.id));
     const da = new Set(dateien.map((x) => x.path));
+    // Bilder, die in die Schwesterseite umgezogen sind: im Vorrat umhängen statt neu laden
+    for (const x of dateien) {
+      const alt = ohneDocs(x.path);
+      if (alt === x.path || m.shas[x.path] || !gleich(m.shas[alt], x.sha)) continue;
+      const r = await cache.match(url(alt)); if (r) { await cache.put(url(x.path), r); m.shas[x.path] = x.sha; }
+    }
     for (const pf of Object.keys(m.shas)) if (!da.has(pf)) { await cache.delete(url(pf)); delete m.shas[pf]; }
     // Programm und Schriften zuerst, dann Inhalte, Bilder zuletzt: So öffnet der Editor schon bald aus dem Speicher
     const rang = (pf) => /\/(js|css|fonts)\//.test(pf) || pf.startsWith('gemeinsam/') ? 0 : /\/bilder\//.test(pf) ? 2 : 1;
@@ -157,7 +167,7 @@
       if (!liste) return;
       // zuerst nur die Größen eintragen, damit die Anzeige sie sofort kennt
       for (const p of PAKETE) {
-        const m = await leseMeta(p.id), d = liste.filter((x) => p.passt(x.path));
+        const m = await leseMeta(p.id), d = liste.filter((x) => p.passt(ohneDocs(x.path)));
         m.anzahl = d.length; m.bytes = d.reduce((s, x) => s + (x.size || 0), 0);
         await schreibeMeta(p.id, m);
       }
