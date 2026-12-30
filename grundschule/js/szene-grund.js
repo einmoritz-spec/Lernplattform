@@ -94,6 +94,7 @@ function stell(d, ein, feste = []) {
   if (K && H0) hoch = H0 + Math.round((K.H - K.wl) * s);
   st = { d, ort, tal: K, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr: hier, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, fluss, schilf, alpen, trocken: wiese || wald || fluss || alpen, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : fluss ? 40 : schilf ? 62 : alpen ? 34 : 0) : Math.round(hoch * (meer ? .785 : wald || fluss || alpen ? .80 : schilf ? .757 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02; else if (K && !H0) st.wl = hoch - Math.round((K.H - K[ort]) * s);
+  st.bunt = jahr && window.SzBunt?.an(E) ? SzBunt.wahl(st) : null; el.classList.toggle("bunt", !!st.bunt); if (!st.bunt) window.SzBunt?.weg();   // Buntstift: ein fertiges Bild statt der gerechneten Landschaft (szene-bunt.js)
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
   lage(); bahn(); if (!st.schlicht) himmel(); auslauf(); ton(); rand();
@@ -118,7 +119,7 @@ function lage() {
 }
 /* Ruhige Fläche unter der Landschaft: hell wie Papier oder tief wie der Nachthimmel, dazwischen nichts (Lesbarkeit) */
 function grundTon() {
-  const h = st.h, F = h.farben; if (dunkel) return mix([24, 27, 33], F[0], .28);
+  const h = st.h, F = h.farben; if (st.bunt) return st.bunt.grund; if (dunkel) return mix([24, 27, 33], F[0], .28);
   if (st.zeit && h.H < -3.2) return mix(mix([20, 27, 52], F[0], .4), h.schein, .10 * (1 - h.nacht));
   /* Schilf am Handy: Das Wasser läuft unter den Fächern ruhig weiter, hell genug für dunkle Schrift */
   if (st.schilf && st.jahr) return mix(mix(mix(F[1], F[2], .5), { fruehling: [150, 170, 156], sommer: [142, 166, 150], herbst: [176, 160, 128], winter: [172, 184, 192] }[st.jahr], .42), [249, 248, 245], .34);
@@ -127,7 +128,7 @@ function grundTon() {
 const gdunkel = () => lum(st.grund) < .3;
 /* Landschaft nach unten in die Fläche auslaufen lassen */
 function auslauf() {
-  const a = $(".sz-aus", el); if (!st.held) { a.style.background = ""; return; }
+  const a = $(".sz-aus", el); if (!st.held || st.bunt) { a.style.background = ""; return; }
   const von = st.jahr ? st.held + (st.meer ? 24 : st.schilf ? 46 : 14) : hoch * .5; a.style.background = `linear-gradient(${Array.from({ length: 9 }, (_, i) => `${css(st.grund, +weich(0, 1, i / 8).toFixed(3))} ${Math.round(von + (hoch - 6 - von) * i / 8)}px`).join(",")})`;
 }
 /* Oberer Rand am Handy: Statusleiste und Kopfzeile in der Farbe, die gerade darunter liegt, ohne Kante */
@@ -156,6 +157,7 @@ function bahn() {
 let puffer, HB = 0, HH = 0;
 function himmel() {
   HB = st.handy ? 120 : 288; HH = Math.round(HB * hoch / breit); if (masse(hi, HB, HH) || !puffer) puffer = hi.getContext("2d").createImageData(HB, HH);
+  if (st.bunt) { for (let y = 0, p = 0; y < HH; y++) { const f = st.bunt.farbe(y / HH); for (let x = 0; x < HB; x++, p += 4) { puffer.data[p] = f[0]; puffer.data[p + 1] = f[1]; puffer.data[p + 2] = f[2]; puffer.data[p + 3] = 255; } } return; }   // nur für die Schriftfarben
   const { farben: [a, b, c], schein: G, tag, tief, nacht } = st.h, D = puffer.data, w = st.wl / hoch * HH, sx = st.g.x / breit * HB, sy = Math.min(st.g.y / hoch * HH, w * 1.02), on = st.zeit && st.g.sonne, sk = 1 / HH;
   const nah = on ? .5 + .4 * tief : 0, weit = on ? .10 * tag + .62 * tief : 0, ms = st.zeit ? nacht ** 2 * (st.dunkel ? .5 : 1) * (1 - .55 * hell(st.d)) : 0, mo = st.zeit && !st.g.sonne ? .16 * hell(st.d) * nacht : 0; let p = 0;
   for (let y = 0; y < HH; y++) {
@@ -347,14 +349,14 @@ return { lage, meter: wald.meter, MB, MH, MATTE };
 })();
 
 /* ---------- Schrift: je Höhe hell oder dunkel, was besser zu lesen ist ---------- */
-const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held"];
+const KLASSEN = ["hg", "hg-frost", "hg-ton-hell", "hg-ton-dunkel", "hg-oben-hell", "hg-glas-hell", "hg-glas-dunkel", "sz", "sz-nacht", "sz-namen-hell", "sz-held", "sz-bunt"];
 function ton() {
   if (st.schlicht) { document.body.classList.remove(...KLASSEN); const m = $('meta[name="theme-color"]'); if (m) m.content = dunkel ? "#1b1d20" : "#faf8f4"; return; }
   const b = document.body, H = document.documentElement.classList, feld = (y0, y1, a, e) => { let mi = 1, ma = 0; for (let i = 0; i <= 3; i++) for (let k = 0; k <= 8; k++) { const l = lum(himmelBei((a + (e - a) * k / 8) * breit, y0 + (y1 - y0) * i / 3)); mi = Math.min(mi, l); ma = Math.max(ma, l); } return 1.05 / (ma + .05) > (mi + .05) / .058; }, lage = (q, a, e) => { const k = $(q)?.getBoundingClientRect(); const o = st.held ? scrollY : 0; return k && k.height && k.bottom + o > 0 && k.top + o < hoch ? [k.top + o, k.bottom + o] : [hoch * a, hoch * e]; };
   const dkl = (r, a = .32, e = .68) => feld(r[0], r[1], a, e); let mitte = dkl(lage(".st-ohne h1", .25, .3)), glas = dkl(lage(".st-such", .33, .4)), namen = dkl(lage(".st-app b", .6, .63), .1, .9), oben = dkl([10, 46], .02, st.handy ? .98 : .14), R = document.documentElement.style;
   if (st.held) glas = namen = gdunkel(); b.classList.toggle("sz-held", !!st.held); R.setProperty("--sz-wl", st.held + "px"); R.backgroundColor = st.held ? css(st.grund) : "";
-  b.classList.add("hg", "hg-frost", "sz"); b.classList.toggle("hg-ton-hell", !mitte); b.classList.toggle("hg-ton-dunkel", mitte); b.classList.toggle("hg-oben-hell", !oben); b.classList.toggle("hg-glas-hell", !glas); b.classList.toggle("hg-glas-dunkel", glas); b.classList.toggle("sz-nacht", glas); b.classList.toggle("sz-namen-hell", namen);
-  const meta = $('meta[name="theme-color"]'); if (meta && !st.held) meta.content = css(st.h.farben[0]); kopfFarbe = "";
+  b.classList.add("hg", "hg-frost", "sz"); b.classList.toggle("sz-bunt", !!st.bunt); b.classList.toggle("hg-ton-hell", !mitte); b.classList.toggle("hg-ton-dunkel", mitte); b.classList.toggle("hg-oben-hell", !oben); b.classList.toggle("hg-glas-hell", !glas); b.classList.toggle("hg-glas-dunkel", glas); b.classList.toggle("sz-nacht", glas); b.classList.toggle("sz-namen-hell", namen);
+  const meta = $('meta[name="theme-color"]'); if (meta && !st.held) meta.content = css(st.bunt ? st.bunt.farbe(0) : st.h.farben[0]); kopfFarbe = "";
 }
 /* ---------- Bäume am Rand des Vordergrunds: Lage, für die Flächen und die Zeichnung ---------- */
 function randbaeume(st, w) {
@@ -495,6 +497,7 @@ function verlauf(e) {
 }
 /* Zeichnet die Flächen in das Bild .sz-fl, mit demselben Licht wie land() in szene.js */
 function flaechen(st, dpr = 1) {
+  if (st.bunt) return SzBunt.grund(el, st);
   const c = fl.getContext("2d"), liste = st.jahr && !st.schlicht ? FLAECHEN[st.ort]?.(st) : null, k = dpr; el.classList.remove("fertig"); masse(fl, breit * k, hoch * k); c.setTransform(k, 0, 0, k, 0, 0); c.clearRect(0, 0, breit, hoch); if (!liste) return;
   const { h, wl, g } = st, wi = st.jahr === "winter", mi = (h.licht[0] + h.licht[1] + h.licht[2]) / 3, L0 = wi ? mix(h.licht, mix([mi * .98 + .03, mi * .96 + .03, mi * 1.1 + .05], [mi * .82, mi * 1.02, mi * 1.75], h.nacht), .75) : h.licht, L = st.alpen ? L0.map((v, i) => v * (1 - [.24, .22, .20][i] * klemm(((wi ? 14 : 28) - h.H) / 10) * klemm((h.H + 3) / 4) + [.36, .28, .06][i] * h.nacht)) : L0, /* tief stehende Sonne: die Berge werfen lange Schatten */ hor = mix(h.farben[2], h.farben[1], .35), gegen = h.tief * (g.sonne ? 1 : .4);
   for (const e of liste) {
@@ -534,6 +537,6 @@ function wassertakt(groesse) {
       const m = s / n; n = s = 0; if (ms < 20) { if (m > 21) ms = 30; } else if (ms < 60 && m > 39) { if (i < FEIN.length - 1) { i++; groesse(); } else if (m > 62 && ++zu > 1) ms = 95; } return true;
     } }; return W;
 }
-return { wassertakt, tal, hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, schilf, alpen, bergJahr, baue, stell, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
+return { wassertakt, tal, hole, wuerfel, klemm, weich, TAB, rausch, fbm, grat, rgb, mix, css, lum, leinwand, masse, sonne, JAHR, ORTE, ortAm, KLEID, HUEGEL, KLASSEN, mondAlter, hell, licht, himmelBei, masseSeite, held, randbaeume, kueste, wald, fluss, schilf, alpen, bergJahr, baue, stell, lageJetzt: () => st, ton, rand, randWeg, flaechen, verlauf, spechtOrt, liste: st => FLAECHEN[st.ort]?.(st).filter(e => typeof e === "object") || [],
   /* szene.js ist da: ab jetzt zählt, was wirklich geladen ist */ geladen: () => { vorab = false; } };
 })();
