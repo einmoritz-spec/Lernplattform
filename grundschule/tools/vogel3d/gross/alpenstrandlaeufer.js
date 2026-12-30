@@ -1,0 +1,11 @@
+/* Alpenstrandläufer: stochert hastig im Schlick. Schnabel leicht abwärts gebogen, im Sommer rostroter Rücken und schwarzer Bauchfleck */
+const wat = require("./_watvoegel");
+module.exports = (alt, kleid, X) => { const winter = kleid === "winter", a = winter ? "#8b8175" : "#8d5530", b = winter ? "#9a9084" : "#a3683d", rand = winter ? { muster: ["#6a6157", 1, .09], saum: ["#b7aea2", .09] } : { muster: ["#20160f", 4, .32], saum: ["#dcb98c", .10] }, ws = "#efece6", ws2 = "#f7f5f0";
+  return wat(alt, X, "alpenstrandlaeufer", { art: "laeufer", schnabel: () => "#1c1b1c", bein: "#2a2a2c", auge: "#1c110b", augeR: .16, schnabelDick: .20, schlag: 5.8, pick: -62, wesen: { picktempo: 3.2 },
+    zonen: ({ feld, strich }) => [
+      [strich([[690, 286], [660, 254], [615, 258]], 5), winter ? "#d6d0c6" : "#ddd0bc", "#e4ddd1"], [p => p.s > .74 && p.ky > .38, winter ? "#8b8175" : "#7d5434", winter ? "#9a9084" : "#94683f", { muster: ["#3a2a1c", 1, winter ? .1 : .3] }], [p => p.s > .8 && p.kx > -.05 && p.ky > -1.2 && p.ky < -.55, ws, ws2],
+      [p => p.s > .74, winter ? "#b8aea1" : "#cdbda6", "#d6cab8", { muster: ["#7a6a58", 1, .18] }],
+      ...(winter ? [] : [[feld([[345, 405], [430, 412], [545, 408], [560, 440], [480, 500], [380, 500], [330, 460]]), "#1d1a18", "#2c2724"]]),
+      [feld([[590, 230], [585, 300], [545, 340], [440, 385], [300, 385], [90, 372], [90, 280], [350, 220]]), a, b, rand],
+      [feld([[570, 250], [690, 290], [640, 390], [560, 420], [500, 400], [540, 330]]), winter ? "#cbc3b7" : "#ddd3c2", winter ? "#d7d0c5" : "#e8dfd0", { muster: [winter ? "#998e80" : "#54443a", 1, winter ? .12 : .24] }], [1, ws, ws2]],
+    schwingen: [{ HS: "#3d352d", HD: "#4a4037", AS: { c: t => t > .9 ? "#e6e4de" : winter ? "#73695e" : "#6b5a4a" }, ST: i => ({ c: i < 2 ? "#38322d" : "#b3ada5" }), SF: [a, b, rand], TF: [winter ? a : "#6d4a30", winter ? b : "#7d573a", rand], KD: [winter ? "#8b8175" : "#7d6148", "#8d7259", { saum: ["#c5bbab", .1] }], x: winter ? [a, b, { muster: ["#4a3a2c", 1, .10], saum: ["#cdbfa9", .11] }] : wat.bunt([a, b, rand], { c: "#86684c", muster: ["#3d2c1f", 1, .3], saum: ["#cdbfa9", .11] }, { c: "#8d7259", saum: ["#cdbfa9", .11] }) }, { HS: "#a5a09a", x: "#e4e2dd" }] }); };

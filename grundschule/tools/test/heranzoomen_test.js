@@ -1,7 +1,7 @@
 /* Heranzoomen (js/nah.js, nah-bild.js, nah-werkstatt.js): hinfahren, raten, Tipp, aufdecken, zurück, dazu Handy, ruhige Darstellung und Geräte ohne WebGL.
-   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] · TEIL=1 nur der Ablauf, TEIL=2 nur die Sitzplätze, TEIL=3 nur Licht und Losfahren · PORT für einen anderen Server */
+   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/heranzoomen_test.js [Ordner für Bilder] · TEIL=1 nur der Ablauf, TEIL=2 nur die Sitzplätze, TEIL=3 nur Licht und Losfahren, TEIL=4 nur die 3D-Singvögel · PORT für einen anderen Server */
 const { chromium } = require("playwright");
-const B = `http://localhost:${process.env.PORT || 8765}/grundschule/index.html`, BILDER = process.argv[2], TEIL = process.env.TEIL;   // TEIL=1 Ablauf, TEIL=2 Sitzplätze, TEIL=3 Licht und Losfahren, sonst alles
+const B = `http://localhost:${process.env.PORT || 8765}/grundschule/index.html`, BILDER = process.argv[2], TEIL = process.env.TEIL;   // TEIL=1 Ablauf, TEIL=2 Sitzplätze, TEIL=3 Licht und Losfahren, TEIL=4 3D-Singvögel, sonst alles
  let schlecht = 0;
 const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok    " : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class extends D { constructor(...a) { a.length ? super(...a) : super(D.now() + o); } static now() { return D.now() + o; } }; };
@@ -49,5 +49,14 @@ const ZEIT = t => { const D = Date, o = new D(t) - D.now(); window.Date = class 
       await p.keyboard.press("Escape"); await p.waitForSelector("#nah", { state: "detached" }); await p.waitForTimeout(700); t("Symbole und Suche stehen wieder wie vorher", await p.evaluate(() => [...document.querySelectorAll(".st-such,.st-app img")].every(e => { const c = getComputedStyle(e); return +c.opacity === 1 && c.translate === "none" && c.scale === "none"; }))); };
   /* Höchstens zwei Seiten zugleich, sonst wird es ohne Grafikchip zu langsam */
   if (!TEIL || TEIL === "2") for (const i of [0, 2, 4, 6]) await Promise.all(plaetze.slice(i, i + 2).map(sitzt));
+  /* Singvögel kommen als 3D-Modell (js/nah-vogel3d.js). Fehlt es oder kann der Browser es nicht lesen, zeigt sich ohne Meldung das Modell der Werkstatt */
+  if (!TEIL || TEIL === "4") {
+    const { index, fehlt } = await (async () => { const fs = require("fs"), path = require("path"), D = path.join(__dirname, "../../bilder/voegel/3d"), index = JSON.parse(fs.readFileSync(D + "/index.json")); return { index, fehlt: Object.keys(index.voegel).filter(id => !fs.existsSync(`${D}/${id}.v3d`)) }; })(); ok("3D-Vögel: zu jedem Eintrag gibt es ein Modell", Object.keys(index.voegel).length > 100 && !fehlt.length, fehlt);
+    const vogel = async (n, vorab, soll) => { const p = await auf(n, false, "see", "2027-02-20T09:07", {}, vorab), t = (a, j, x) => ok(n + ": " + a, j, x); let da = false;
+      for (let i = 0; i < 12 && !da; i++) { const z = await p.evaluate(() => SzVoegel.sicht().filter(s => s.z?.sitzt && s.m.nur === "t").map(s => [(s.x0 + s.x1) / 2, (s.y0 + s.y1) / 2])[0]); if (z) { await p.mouse.click(...z); await p.waitForTimeout(300); da = await p.locator("#nah").count() > 0; } else await p.waitForTimeout(1200); }
+      t("Fahrt beginnt", da); if (!da) return; await nah(p); await p.waitForFunction(() => Nah.stand().modell === 1); const s = await p.evaluate(() => Nah.stand()); t(soll ? "3D-Modell steht im Bild" : "Modell der Werkstatt springt ein", s.v3d === soll && !s.ohne, s); t("Bild ist gemalt", await bunt(p) > 12); if (BILDER) await p.screenshot({ path: `${BILDER}/singvogel-${soll ? "3d" : "werkstatt"}.png` });
+      await p.keyboard.press("Escape"); await p.waitForSelector("#nah", { state: "detached" }); t("zurück zur Startseite", true); await p.close(); };
+    await Promise.all([vogel("Singvogel in 3D", undefined, true), vogel("Singvogel ohne DecompressionStream", () => { delete window.DecompressionStream; }, false)]);
+  }
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();
