@@ -27,7 +27,7 @@ function ebene() {
 }
 function zeichne() {
   if (!aktiv) return; baue(); const d = jetzt(); dpr = Math.min(2, devicePixelRatio || 1);
-  st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!st.wald);
+  st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!st.wald); document.body.classList.toggle("sz-fluss", !!st.fluss);
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
   if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!st.fluss) window.SzFluss?.weg(); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
   window.SzFeste?.zeichne(st); masse(le, breit * dpr, sicht * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); ebene(); kappenBauen(); arbeit(malen()); start(); vorholen();

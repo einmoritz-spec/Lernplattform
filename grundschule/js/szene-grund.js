@@ -255,7 +255,7 @@ return { lage, meter, ferne, offen, LUECKE };
 
 /* ---------- Fluss aus der Nähe: Maße der gerechneten Bilder (tools/fluss/szene.py, FORMAT und ST), gezeichnet wird in szene-fluss.js ---------- */
 const fluss = (() => {
-const STAND = 3;
+const STAND = 7;
 /* W, H Bildmaße, m Punkte je Meter an der Scheibe (3 m entfernt), wl Wasserlinie, yh Horizont, steine: u, Entfernung, Größe, Schaum */
 const FORMAT = /*FORMAT*/{"breit":{"W":1600,"H":900,"m":380,"wl":720,"yh":585,"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]},"hoch":{"W":430,"H":470,"m":220,"wl":352,"yh":274,"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]}}/**/;
 for (const id in FORMAT) { const K = FORMAT[id]; K.id = id; K.f = K.m * 3; K.auge = (K.wl - K.yh) / K.m; }

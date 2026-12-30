@@ -141,23 +141,24 @@ def m_blatt(name, schnee=0., durch=.45, rau=.5, streu=.35):
     n.v(n.r("ADD", .488, n.r("MULTIPLY", z, .024)), hv.inputs["Hue"]); n.v(n.r("ADD", 1 - streu / 2, n.r("MULTIPLY", z, streu)), hv.inputs["Value"])
     d = n.misch(1., hv.outputs[0], (1.25, 1.3, .7), 'MULTIPLY'); return n.fertig(n.flaeche(hv.outputs[0], rau, None, .35, durch, d), schnee, .25, .75)
 
-def m_rinde(name, a, b, moos=.0, schnee=0., gr=14):
-    n = Netzwerk(name); m = n.k("ShaderNodeMapping"); m.inputs["Scale"].default_value = (1, 1, .22); tc = n.k("ShaderNodeTexCoord"); n.v(tc.outputs["Object"], m.inputs[0]); h = n.rausch(gr, 6, .65, m.outputs[0])
+def m_rinde(name, a, b, moos=.0, schnee=0., gr=14, zug=(1, 1, .22)):
+    n = Netzwerk(name); m = n.k("ShaderNodeMapping"); m.inputs["Scale"].default_value = zug; tc = n.k("ShaderNodeTexCoord"); n.v(tc.outputs["Object"], m.inputs[0]); h = n.rausch(gr, 6, .65, m.outputs[0])
     f = n.misch(n.weich(h, .34, .66), hexf(a), hexf(b)); f = n.misch(n.weich(n.rausch(2.2, 4), .52, .7), f, hexf("#8d9384"))
     if moos: f = n.misch(n.r("MULTIPLY", n.weich(n.r("ADD", n.r("MULTIPLY", n.nz(), .55), n.rausch(5, 5)), .55, .85), moos), f, n.misch(n.rausch(40, 3), hexf("#3d5420"), hexf("#7f9440")))
     f = n.misch(n.weich(n.z(), .05, .0), f, hexf("#2c241b")); return n.fertig(n.flaeche(f, .85, n.buckel(h, .9, .03), .15), schnee, .3, .7)
 
-def m_stein(name, moos=.0, schnee=0., algen=1.):
+def m_stein(name, moos=.0, schnee=0., algen=1., hell=1.):
     n = Netzwerk(name); z = n.zufall(); r = n.k("ShaderNodeValToRGB"); n.v(z, r.inputs[0]); L = ["#8b8578", "#a3937a", "#6f6c66", "#b3a68e", "#8a6f58", "#9a9a94", "#77694f", "#c2b8a6", "#7d8078"]
     e = r.color_ramp.elements
     for i, h in enumerate(L):
         x = e[i] if i < 2 else e.new(i / len(L)); x.position = i / len(L); x.color = (*hexf(h), 1)
     r.color_ramp.interpolation = 'CONSTANT'; tc = n.k("ShaderNodeTexCoord").outputs["Object"]; h = n.rausch(3.2, 8, .62, tc); fein = n.rausch(26, 5, .7, tc)
-    f = n.misch(.55, r.outputs[0], n.misch(h, (.35, .34, .32), (1.5, 1.45, 1.35)), 'MULTIPLY'); f = n.misch(n.weich(fein, .58, .74), f, n.misch(.5, f, (.02, .02, .02))); f = n.misch(.45, f, n.misch(fein, (.4, .4, .4), (1.5, 1.5, 1.5)), 'MULTIPLY')
-    if moos: f = n.misch(n.r("MULTIPLY", n.weich(n.r("ADD", n.r("MULTIPLY", n.nz(), .5), n.rausch(6, 6, .7)), .66, .86), moos), f, n.misch(n.rausch(70, 3), hexf("#34481a"), hexf("#8a9c42")))
+    f = n.misch(.45, r.outputs[0], n.misch(h, (.45, .44, .42), (1.35, 1.32, 1.26)), 'MULTIPLY'); korn = n.rausch(95, 3, .6, tc); f = n.misch(.5, f, n.misch(korn, (.55, .55, .55), (1.4, 1.4, 1.38)), 'MULTIPLY'); f = n.misch(n.r("MULTIPLY", n.weich(fein, .60, .74), .55), f, (.045, .042, .038)); f = n.misch(n.r("MULTIPLY", n.weich(n.rausch(5.5, 6, .72, tc), .60, .66), .45), f, hexf("#a9aa98"))
+    if hell != 1: f = n.misch(1., f, (hell, hell, hell * .97), 'MULTIPLY')
+    if moos: f = n.misch(n.r("MULTIPLY", n.weich(n.r("ADD", n.r("MULTIPLY", n.nz(), .42), n.rausch(7, 7, .75)), .80, .95), moos), f, n.misch(n.rausch(70, 3), hexf("#34481a"), hexf("#8a9c42")))
     nass = n.weich(n.r("ADD", n.z(), n.r("MULTIPLY", n.rausch(12, 3), .03)), .055, .02); f = n.misch(n.r("MULTIPLY", nass, .55), f, n.misch(1., f, hexf("#8a7a5c"), 'MULTIPLY'))
     unter = n.weich(n.z(), -.01, -.05); f = n.misch(n.r("MULTIPLY", unter, n.r("MULTIPLY", n.weich(n.r("ADD", n.r("MULTIPLY", n.nz(), .35), n.rausch(4, 6, .7)), .60, .95), .55 * algen)), f, hexf("#6d6a34"))
-    return n.fertig(n.flaeche(f, n.misch(nass, (.8,) * 3, (.28,) * 3), n.buckel(n.r("ADD", h, n.r("MULTIPLY", fein, .35)), .5, .02), .4), schnee, .3, .62)
+    return n.fertig(n.flaeche(f, n.misch(nass, (.8,) * 3, (.28,) * 3), n.buckel(n.r("ADD", n.r("MULTIPLY", h, .5), n.r("ADD", n.r("MULTIPLY", fein, .35), n.r("MULTIPLY", korn, .10))), .55, .02), .4), schnee, .3, .62)
 
 # ---------------------------------------------------------------- Modelle
 def stein(name, mat, saat, flach=.62, fein=4, eckig=.0):
@@ -225,7 +226,7 @@ def flut(name, mat, n, L, c, breit=.004, fein=5, wedel=.10):
     """flutender Schopf (Wasserhahnenfuß, Quellmoos): Stränge treiben mit der Strömung nach +x"""
     S = Sammler()
     for i in range(n):
-        l = L * (.55 + .55 * rng.random()); k = 26; t = np.linspace(0, 1, k); p, q = rng.random(2) * TAU; heb = .16 + .22 * rng.random(); y = rng.normal(0, L * .05) + np.sin(t * 5 + p) * wedel * L * t + rng.normal(0, .08) * l * t; z = heb * L * np.sin(np.minimum(t * 2.4, 1.4)) * (1 - .35 * t) + np.sin(t * 7 + q) * L * .025 * t
+        l = L * (.55 + .55 * rng.random()); k = 26; t = np.linspace(0, 1, k); p, q = rng.random(2) * TAU; heb = .05 + .13 * rng.random(); y = rng.normal(0, L * .05) + np.sin(t * 5 + p) * wedel * L * t + rng.normal(0, .08) * l * t; z = heb * L * np.sin(np.minimum(t * 2.4, 1.4)) * (1 - .35 * t) + np.sin(t * 7 + q) * L * .025 * t
         P = np.stack([l * t, y, z], 1); V, F = rohr(P, breit * .22, 4); S.dazu(V, F, farben(1, c)[0] * .8); T = np.gradient(P, axis=0); m = np.repeat(np.arange(2, k), fein * 2); Q = P[m] + T[m] * rng.random((len(m), 1)); D = T[m] / np.linalg.norm(T[m], axis=1)[:, None] * 1.6 + rng.normal(0, .5, (len(m), 3)); S.dazu(*blaetter(Q, D, rng.normal(0, 1, (len(m), 3)), L * .10 * (.6 + .6 * rng.random(len(m))), np.full(len(m), breit), farben(len(m), c, .2), "lanze", .1, 0))
     return S.netz(name, mat, szene=False)
 
@@ -247,9 +248,74 @@ def baum(name, m_r, m_b, h=11., dick=.16, ast_ab=.2, kegel=.55, winkel=1.05, dic
                 v = .18 + .82 * (b + r.random()) / m; j2 = v * (len(A) - 1); q2 = np.array([np.interp(j2, np.arange(len(A)), A[:, c]) for c in range(3)]); da = A[min(int(j2) + 1, len(A) - 1)] - A[int(min(j2, len(A) - 2))]; da /= np.linalg.norm(da); d2 = da * .7 + r.normal(0, .62, 3) + np.array([0, 0, .12]); l2 = l * (.38 - .2 * v) * (.7 + .6 * r.random()) + .12
                 Z, _ = zweig(q2, d2, l2, .003 + l2 * .006, 2, 0); mm = max(2, int(l2 * 5))
                 for c in range(mm):
-                    j3 = (.2 + .8 * (c + r.random()) / mm) * (len(Z) - 1); q3 = np.array([np.interp(j3, np.arange(len(Z)), Z[:, x]) for x in range(3)]); d3 = (Z[-1] - Z[0]) / l2 * .6 + r.normal(0, .6, 3); l3 = .10 + .26 * r.random(); Y, _ = zweig(q3, d3, l3 * (1 + haengt * 1.6), .0028, 3, 0); kk = je; f = r.random(kk) * (len(Y) - 1); BP.append(np.stack([np.interp(f, np.arange(len(Y)), Y[:, x]) for x in range(3)], 1)); BD.append(np.tile(Y[-1] - Y[0], (kk, 1)) / l3)
+                    j3 = (.2 + .8 * (c + r.random()) / mm) * (len(Z) - 1); q3 = np.array([np.interp(j3, np.arange(len(Z)), Z[:, x]) for x in range(3)]); d3 = (Z[-1] - Z[0]) / l2 * .6 + r.normal(0, .6, 3); l3 = .12 + .34 * r.random(); Y, _ = zweig(q3, d3, l3 * (1 + haengt * 1.6), .0028, 3, 0); kk = je; f = r.random(kk) * (len(Y) - 1); BP.append(np.stack([np.interp(f, np.arange(len(Y)), Y[:, x]) for x in range(3)], 1)); BD.append(np.tile(Y[-1] - Y[0], (kk, 1)) / l3)
     o = H.netz(name, m_r, True, False); V = None
     BP = np.vstack(BP); BD = np.vstack(BD)
     if laub > 0:
         w = r.random(len(BP)) < laub; BP, BD = BP[w], BD[w]; n = len(BP); fo, l, b = blatt; g = .7 + .55 * r.random(n); D = BD * (.55 + haengt) + r.normal(0, .55, (n, 3)) + np.array([0, 0, -.15 - haengt * .5]); N = r.normal(0, .5, (n, 3)) + np.array([0, 0, 1.]); S = Sammler(); S.dazu(*blaetter(BP, D, N, l * g, b * g, farben(n, farb, .16), fo, .2, .2)); L = S.netz(name + "_l", m_b, szene=False); return [o, L]
     return [o]
+
+# ---------------------------------------------------------------- Feinere Fassung: gewachsene Bäume, gebrochene Steine, Moos aus Halmen
+def rausch3(V, f, n=5, r=.55, art="fbm", v0=(0, 0, 0)):
+    from mathutils import noise, Vector
+    H = noise.fractal if art == "fbm" else noise.ridged_multi_fractal
+    o = np.array(v0); h = -math.log2(r)
+    if art == "fbm": return np.array([noise.fractal(Vector(p), h, 2.1, n) for p in V * f + o])
+    return np.array([noise.ridged_multi_fractal(Vector(p), h, 2.1, n, 1., 2.) for p in V * f + o])
+
+def fels(name, mat, saat, flach=.7, fein=6, kanten=16, rund=.05, grob=.05):
+    """Bachstein: Körper aus vielen Schnittflächen, Kanten vom Wasser gerundet, Oberfläche mit feiner Körnung und Rissen"""
+    r = np.random.default_rng(saat); bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=fein, radius=1); o = bpy.context.object; me = o.data; V = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get("co", V); N = V.reshape(-1, 3).astype(float); N /= np.linalg.norm(N, axis=1)[:, None]
+    K = r.normal(size=(kanten, 3)); K /= np.linalg.norm(K, axis=1)[:, None]; h = .66 + .30 * r.random(kanten); q = h[None] / np.maximum(N @ K.T, .05); q = np.concatenate([q, np.full((len(N), 1), 1.02)], 1)
+    d = -rund * np.log(np.exp(-(q - q.min(1)[:, None]) / rund).sum(1)) + q.min(1)      # weiches Minimum: gerundete Kanten
+    P = N * d[:, None]; o0 = r.random(3) * 50; d = d + grob * rausch3(P, 1.7, 4, .5, v0=o0) + .016 * rausch3(P, 7, 5, .6, v0=o0) - .010 * np.clip(rausch3(P, 2.6, 5, .5, "grat", o0) - 1.2, 0, 1.5)
+    P = N * d[:, None] * .5 * np.array([1, .72 + .22 * r.random(), flach * (.9 + .2 * r.random())]); me.vertices.foreach_set("co", P.astype(np.float32).ravel()); me.polygons.foreach_set("use_smooth", np.ones(len(me.polygons), bool)); me.update(); me.materials.append(mat); o.name = name; bpy.context.scene.collection.objects.unlink(o); return o
+
+def oberseite(o, ort, g, gier, neig, n, ab=.45, saat=0, dichte=.52):
+    """Punkte und Normalen auf der Oberseite eines gesetzten Steins, für Moos in Polstern"""
+    from mathutils import noise, Vector
+    r = np.random.default_rng(saat); me = o.data; V = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get("co", V); V = V.reshape(-1, 3); M = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get("normal", M); M = M.reshape(-1, 3)
+    N = np.array([neig[0], neig[1], 1.]); N /= np.linalg.norm(N); X = np.array([math.cos(gier), math.sin(gier), 0]); X -= N * (X @ N); X /= np.linalg.norm(X); A = np.stack([X, np.cross(N, X), N]); P = ort + g * V @ A; M = M @ A
+    k = r.integers(0, len(P), n); w = np.array([noise.fractal(Vector(p), 1., 2., 4) for p in P[k] * 6. + saat]) * .5 + .5; ja = (w * .7 + M[k, 2] * .30 > dichte + .22) & (M[k, 2] > ab) & (P[k, 2] > .05); return P[k][ja] + r.normal(0, .003, (ja.sum(), 3)), M[k][ja]
+
+def baum2(name, m_r, m_b, h=6., breit=2.2, ansatz=.25, stamm=.09, blatt=("rund", .07, .06), farb=("#3f6a2a",), laub=1., saat=1, staemme=1, klumpen=18, dichte=1., je=7, haengt=0., zweige=3, schritt=.16, spitz=.8):
+    """Baum aus Wachstum in einen Kronenraum aus Klumpen (Space Colonization): Äste teilen sich dorthin, wo noch Platz und Licht ist"""
+    from scipy.spatial import cKDTree
+    r = np.random.default_rng(saat); mz = h * (ansatz + 1) / 2; rz = h * (1 - ansatz) / 2; s = schritt * h / 6
+    C, R = [], []
+    for i in range(klumpen):
+        e = i * 2.4 + r.normal(0, .4); w = -0.85 + 1.8 * (i + .5) / klumpen; q = math.sqrt(max(0, 1 - abs(w) ** 2.2)) * (.45 + .5 * math.sqrt(r.random())); b = breit * .5 * (1 - (.5 * max(0, w)) * (1 - spitz)); C.append([math.cos(e) * q * b, math.sin(e) * q * b, mz + w * rz * .9]); R.append(breit * (.13 + .11 * r.random()))
+    C, R = np.array(C), np.array(R); n = int(2600 * dichte); k = r.choice(len(C), n, p=R ** 2 / (R ** 2).sum()); d = r.normal(size=(n, 3)); d /= np.linalg.norm(d, axis=1)[:, None]; A = C[k] + d * (R[k] * r.random(n) ** .4)[:, None] * [1, 1, .72]; A = A[A[:, 2] > h * .04]
+    P, E = [], []
+    for i in range(staemme):
+        a = i * 2.4 + r.random(); q = stamm * 1.3 * (staemme > 1); p = np.array([math.cos(a) * q, math.sin(a) * q, -.2]); dr = np.array([math.cos(a) * .28 * (staemme > 1), math.sin(a) * .28 * (staemme > 1), 1.]); v = -1; top = max(h * ansatz * (.9 + .5 * r.random()), .15)
+        while p[2] < top: P.append(p.copy()); E.append(v); v = len(P) - 1; dr = dr + r.normal(0, .07, 3) * [1, 1, 0]; dr[2] = 1; p = p + dr / np.linalg.norm(dr) * s
+    P = np.array(P); E = list(E); kd, di = s * 1.7, s * 12
+    for lauf in range(260):
+        if len(A) < 8: break
+        dd, j = cKDTree(P).query(A); w = dd < (di if lauf > 14 else 1e9)
+        if not w.any(): break
+        v = A[w] - P[j[w]]; v /= np.linalg.norm(v, axis=1)[:, None] + 1e-9; S = np.zeros_like(P); np.add.at(S, j[w], v); u = np.unique(j[w]); g = S[u]; g = g / (np.linalg.norm(g, axis=1)[:, None] + 1e-9) + r.normal(0, .16, (len(u), 3)) + np.array([0, 0, .06 - haengt * .25]); neu_ = P[u] + g / np.linalg.norm(g, axis=1)[:, None] * s
+        d2, _ = cKDTree(P).query(neu_); ok = d2 > s * .45
+        if not ok.any(): break
+        P = np.vstack([P, neu_[ok]]); E += list(u[ok]); dd, _ = cKDTree(neu_[ok]).query(A); A = A[dd > kd]
+    E = np.array(E); m = len(P); G = np.zeros(m); kind = [[] for _ in range(m)]
+    for i in range(m - 1, -1, -1):
+        G[i] = max(G[i], .0035 ** 2.25); 
+        if E[i] >= 0: G[E[i]] += G[i]; kind[E[i]].append(i)
+    Ra = G ** (1 / 2.25); Ra *= min(1.6, stamm / Ra[:3].max()) if Ra[:3].max() < stamm else stamm / Ra[:3].max(); Ra = np.maximum(Ra, .003); H = Sammler(); offen = [(int(i), -1) for i in np.where(E < 0)[0]]
+    while offen:
+        i, v = offen.pop(); K = [v] if v >= 0 else []; K.append(i)
+        while kind[i]:
+            q = sorted(kind[i], key=lambda c: -G[c]); offen += [(c, i) for c in q[1:]]; i = q[0]; K.append(i)
+        if len(K) < 2: continue
+        Q = P[K].copy(); rr = Ra[K].copy()
+        if v >= 0: rr[0] = rr[1]
+        else: rr[0] *= 1.7; rr[1] *= 1.2
+        if len(Q) > 3: Q[1:-1] = Q[1:-1] * .5 + (Q[:-2] + Q[2:]) * .25
+        dicker = rr.max(); H.dazu(*rohr(Q, rr, 12 if dicker > .04 else 6 if dicker > .012 else 4), (.5,) * 3)
+    fein = np.where(Ra < max(.011, np.quantile(Ra, .72)))[0]; fein = fein[P[fein, 2] > h * .05]; Z0 = np.repeat(fein, zweige); nz = len(Z0); dz = P[Z0] - P[np.maximum(E[Z0], 0)]; dz /= np.linalg.norm(dz, axis=1)[:, None] + 1e-9; dz = dz * .8 + r.normal(0, .6, (nz, 3)) + np.array([0, 0, .12 - haengt * 1.3]); dz /= np.linalg.norm(dz, axis=1)[:, None]; lz = (.10 + .26 * r.random(nz)) * (1 + haengt); H.dazu(*blaetter(P[Z0], dz, r.normal(0, 1, (nz, 3)), lz, np.full(nz, .005), np.full((nz, 3), .5), "lanze", .6, .12 + haengt * .4))
+    o = [H.netz(name, m_r, True, False)]
+    if laub > 0:
+        i = np.repeat(np.arange(nz), je); t = .15 + .9 * r.random(len(i)); w = r.random(len(i)) < laub; i, t = i[w], t[w]; q = P[Z0[i]] + dz[i] * (lz[i] * t)[:, None] - np.array([0, 0, 1.]) * (lz[i] * t * t * (.10 + haengt * .4))[:, None] ; n = len(i); D = dz[i] * .7 + r.normal(0, .6, (n, 3)) + np.array([0, 0, -.2 - haengt]); mitte = np.array([0, 0, mz]); aus = q - mitte; aus /= np.linalg.norm(aus, axis=1)[:, None] + 1e-9; N = aus * .55 + np.array([0, 0, .8]) + r.normal(0, .42, (n, 3)); fo, l, b = blatt; g = .65 + .6 * r.random(n); S = Sammler(); S.dazu(*blaetter(q, D, N, l * g, b * g, farben(n, farb, .15), fo, .22, .2)); o.append(S.netz(name + "_l", m_b, True, False))
+    print("Baum", name, m, "Knoten", nz * je if laub else 0, "Blätter", flush=True); return o
