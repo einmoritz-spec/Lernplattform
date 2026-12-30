@@ -92,6 +92,51 @@ function imWasser(m, st, ende, W) {
     treibe(1 + r() * 4); fahre(draussen(!re), 1); fort(12 + r() * 40); }
 }
 
+/* ---------- Am Fluss ---------- */
+/* Alles im echten Maß: SzFlussOrte liefert Bildpunkte je Meter für die Entfernung Y. Plätze: [Y von, bis, Streifen als Bildanteil [von, bis, kommt von links]] */
+const AMFLUSS = { ufer: [2.42, 2.6, [[.01, .115, 1], [.90, .955, 0]]], wurzel: [2.75, 2.8, [[.885, .925, 0]]], kies: [10.5, 11.5, [[.17, .33, 1]]], flach: [4.6, 4.9, [[.18, .27, 1]]], hinten: [12.2, 13, [[.22, .36, 1]]], schwimm: [4.5, 4.7, [[.55, .78]]], kolk: [3, 3, [[.50, .90]]], bucht: [3, 3, [[.16, .32]]] };
+/* In fast quadratischen Fenstern sind links und rechts Teile des Flusses abgeschnitten: Streifen auf das Sichtbare kürzen, zu kleine Reste fallen weg */
+const streifen = (st, wo) => { const F = window.SzFlussOrte, a = F.u(st, 0) + .015, b = F.u(st, st.breit) - .015; return AMFLUSS[wo][2].map(([x, y, l]) => [Math.max(x, a), Math.min(y, b), l, y - x]).filter(([x, y, , w]) => y - x >= w * .45); };
+const flussSicht = (st, wo) => streifen(st, wo).length > 0;
+function flussplan(st, r, id, wo, DAUER, A) {
+  const F = window.SzFlussOrte, [Y0, Y1] = AMFLUSS[wo], L = streifen(st, wo), Y = misch(Y0, Y1, r()), s = L[Math.floor(r() * L.length)], X = u => st.fluss.ort(u, Y).x, O = st.fluss.ort(.5, Y, 0), W = { wo, ende: DAUER - 60, trink: -1, P: [], links: r() < .5, fluss: { Y, cm: O.m / 100, wl: O.y } }; let lo = X(s[0]), hi = X(s[1]);
+  if (/schwimm|kolk|bucht/.test(wo)) return Object.assign(W, { schwimmt: 1, scheibe: wo !== "schwimm", lo, hi });
+  if (wo === "hinten") { W.rand = X(F.ufer(st, Y)[0]); hi = Math.min(hi, W.rand - A.cm * W.fluss.cm * .5); lo = Math.min(lo, hi - 20); }
+  /* Boden an der Stelle x. Im flachen Wasser gilt die Wasserlinie, wie tief die Füße darin stehen, sagt watet() */
+  const n = Math.max(3, Math.round((4 + Math.floor(r() * 4)) * DAUER / 1200)), b = x => { const p = F.punkt(st, F.u(st, x), Y); return p.nass ?? p.y; }; W.H = { b, lo, hi, links: !!s[2], tief: 0, mehr: 0 }; W.links = W.raus = !!s[2]; for (let i = 0; i < n; i++) { const x = misch(lo, hi, r()); W.P.push({ x, y: b(x) }); }
+  let t = 30 + r() * 20; W.zeiten = W.P.map(() => { const q = t; t += (W.ende - 60) / n * (.75 + .5 * r()); return q; }).map(z => z * Math.min(1, (W.ende - 50) / t)); if (wo === "hinten" && r() < .8) W.trink = 1 + Math.floor(r() * (n - 1)); return W;
+}
+const watet = (st, m, x) => { const F = window.SzFlussOrte, p = F.punkt(st, F.u(st, x), m.fluss.Y); return p.nass == null ? 0 : Math.min(p.y - p.nass, m.A.cm * m.fluss.cm * .16); };
+/* Schwimmen in der Mitte (taucht auf und wieder ab) und vorn an der Scheibe (kommt aus dem Trüben, taucht durch, holt oft Luft) */
+const SCHNELL = { otter: 55, biber: 42, nutria: 40, schermaus: 24, wasserspitzmaus: 20 };   // cm je Sekunde
+function flussWasser(m, st, W) {
+  const { r, S, I, id } = m, { cm, wl, Y } = m.fluss, { ende } = W, lang = I.w * cm, mitte = (W.lo + W.hi) / 2, halb = Math.max(W.hi - W.lo, W.scheibe ? lang * 2.4 : 0) / 2, lo = mitte - halb, hi = mitte + halb, v0 = SCHNELL[id] * cm, linie = I.l * cm; let t = 5 + r() * 25; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, pause = d => stueck(d, () => null);
+  if (!W.scheibe) {
+    const voll = I.f.schwimmen[5] / I.q * cm + 3, bild = "schwimmen"; let x, re;
+    const auf = (d, runter) => { const X = x, R = re, v = R ? 1 : -1; stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d), e = weich(0, 1, q); return { x: X + v * (runter ? 1 : -1) * e * lang * .22, y: wl, re: R, b: bild, nass: 1, sink: misch(linie, voll + 2, e), neig: v * .42 * Math.sin(q * Math.PI * .8) * (runter ? 1 : -.7), ring: u }; }); if (runter) x += v * lang * .22; };
+    while (t < ende - 40) { x = misch(lo, hi, .1 + .8 * r()); re = x < (lo + hi) / 2 ? r() < .85 : r() < .15; auf(1.5, false);
+      for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) { const X = x, ziel = re ? misch(x, hi, .5 + .5 * r()) : misch(x, lo, .5 + .5 * r()), dx = ziel - X, d = Math.abs(dx) / (v0 * .7) + .8, R = re, p = r() * 6; if (Math.abs(dx) > lang * .6) { stueck(d, u => { const q = klemm(u / d), a = Math.min(.45, 1.4 / d), f = q < a ? q * q / (2 * a) : q > 1 - a ? 1 - a - (1 - q) ** 2 / (2 * a) : q - a / 2; return { x: X + dx * f / (1 - a), y: wl, re: R, b: bild, nass: 1, sink: linie + Math.sin(u * 1.9 + p) * .7 * cm * Math.min(1, u, d - u), fahrt: klemm(Math.min(u, d - u) / 1.4), a: u }; }); x = ziel; }
+        const X2 = x, e = 2 + r() * 6; stueck(e, u => ({ x: X2, y: wl, re: R, b: bild, nass: 1, sink: linie + Math.sin(u * 1.5) * .9 * cm * Math.min(1, u, e - u), ruht: 1 })); }
+      auf(1.5, true); pause(9 + r() * 26); }
+    return;
+  }
+  const F = window.SzFlussOrte, [nz, , tz] = I.gang.zug, [nt, , tt] = I.gang.tauchen, hoch = I.f.tauchen0[3] / I.q * cm, oben = wl + linie, grund = x => Math.min(F.punkt(st, F.u(st, x), Y).y, st.hoch - 4) - hoch * .5, tiefe = x => Math.max(oben + 1, grund(x)), lauf = (n, um, u, w) => { const f = u / um % 1 * n, i = Math.floor(f); return { b: w + i, b2: w + (i + 1) % n, m: f - i }; };
+  /* Ein Durchgang: tief herein, vielleicht herauf zum Atmen, wieder hinab und im Trüben verschwinden */
+  while (t < ende - 40) {
+    const re = r() < .5, v = re ? 1 : -1, x0 = re ? lo : hi, weg = hi - lo, d = weg / ((.75 + .5 * r()) * v0), atmet = d > 2.2 && r() < .6, h0 = .55 + .45 * r(), h1 = .55 + .45 * r(), p = r() * 6;
+    const hoehe = q => { const e = atmet ? weich(.18, .40, q) * (1 - weich(.66, .86, q)) : 0; return [misch(misch(oben + hoch * .35, tiefe(x0 + v * weg * q), misch(h0, h1, q)) + Math.sin(q * 7 + p) * hoch * .05, oben, e), e]; };
+    stueck(d, u => { const q = klemm(u / d), [y, e] = hoehe(q), [y2] = hoehe(q + .01), da = Math.min(weich(0, .16, q), weich(0, .16, 1 - q)), neig = klemm(Math.atan2(y2 - y, weg * .01) * .7, -.30, .30) * v, tief = lauf(nt, tt, u, "tauchen"), an = lauf(nz, tz, u, "zug"), B = e < .4 ? tief : e > .6 ? an : { b: tief.b, b2: an.b, m: (e - .4) / .2 }; return { x: x0 + v * weg * q, y, re, ...B, neig, scheibe: 1, nass: 1, sink: linie, da, a: u, fahrt: e > .85 ? 1 : 0 }; });
+    pause(14 + r() * 45);
+  }
+}
+/* Luftblasen aus dem Fell, an der Oberfläche eine Bugwelle */
+function blasen(c, st, m, z, lang, a) {
+  const { wl, cm } = m.fluss, v = z.re ? 1 : -1, li = (st.tl || st.h.licht), hell = o => `rgba(${[232, 246, 240].map((q, i) => Math.round(q * Math.min(1, li[i] * .9 + .08)))},${o})`; c.save(); c.globalAlpha = a;
+  if (!z.fahrt) for (let i = 0; i < 11; i++) { const n = z.a * .9 + i / 11, q = n % 1, w = Math.sin(Math.floor(n) * 12.9 + i * 78.2) * .5 + .5, x = z.x + v * lang * (.28 - .55 * w) - v * q * lang * .35 + Math.sin(q * 9 + i) * 1.5, y = z.y - lang * .06 - q * lang * (.12 + .22 * w), g = Math.max(.5, (.25 + .55 * w) * Math.min(1.4, lang / 150)) * (1.5 + q * .7); if (y < wl + 3) continue; c.fillStyle = hell(.22 * (1 - q)); c.strokeStyle = hell(.6 * (1 - q)); c.lineWidth = .7; c.beginPath(); c.arc(x, y, g, 0, 7); c.fill(); c.stroke(); }
+  else { c.strokeStyle = hell(.6); c.lineCap = "round"; for (const [s, l, o] of [[.38, .75, 0], [.30, 1.05, 1.6]]) { c.lineWidth = Math.max(.7, cm * .22) * (o ? .7 : 1); c.beginPath(); for (let i = 0; i <= 14; i++) { const q = i / 14; c.lineTo(z.x + v * lang * (s - q * l), wl + o + Math.sin(q * 11 - z.a * 5) * cm * .35 * (.3 + q)); } c.stroke(); } }
+  c.restore();
+}
+
 /* ---------- Robben am Strand ---------- */
 /* Seehunde kommen aus dem Wasser, Kegelrobben mit weißem Jungen hinter der Salzwiese hervor (die Jungen schwimmen noch nicht).
    Gerechnet wird an der festen Hochwasserlinie, beim Zeichnen rückt alles mit der Tide mit (flut) */
@@ -117,7 +162,7 @@ function amStrand(m, st, W, H) {
 /* ---------- Wasser und Bau zeichnen ---------- */
 /* Spiegelbild und Linie am Wasser. bild(c) malt das Tier an seinen Platz, geschnitten an der Wasserlinie y */
 function wasser(c, st, z, lang, h, ein, bild) {
-  const li = (st.tl || st.h.licht), hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, { x, y } = z, g = Math.max(.6, lang * .011), da = klemm(h / (lang * .06));
+  const li = (st.tl || st.h.licht), hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, { x, y } = z, g = st.fluss ? Math.min(1, lang * .008) : Math.max(.6, lang * .011), da = klemm(h / (lang * .06)) * (st.fluss ? .6 : 1);
   if (!st.meer && h > 1) { c.save(); c.beginPath(); c.rect(x - lang * 1.6, y, lang * 3.2, h * .8); c.clip(); c.translate(0, 2 * y); c.scale(1, -1); c.globalAlpha = ein * .30; c.translate(0, y * .3); c.scale(1, .7); bild(c); c.restore(); }
   c.save(); c.beginPath(); c.rect(x - lang * 1.8, y - h - lang, lang * 3.6, h + lang + .3); c.clip(); c.globalAlpha = ein; bild(c); c.restore();
   c.save(); c.globalAlpha = ein * da; c.lineCap = "round"; const w = lang * (z.b === "schauen" ? .17 : .40);
@@ -136,5 +181,5 @@ function bau(c, st, b, a) {
   const G = c.createLinearGradient(0, -w * .24, 0, w * .14); G.addColorStop(0, F([18, 14, 10], 1)); G.addColorStop(.6, F([34, 26, 19], 1)); G.addColorStop(1, F([84, 65, 46], 1)); c.fillStyle = G; c.beginPath(); for (let i = 0; i < 26; i++) { const u = i / 26 * 6.283, q = .90 + .16 * zu(); c.lineTo(Math.cos(u) * w * .50 * q, Math.sin(u) * w * (Math.sin(u) < 0 ? .23 : .15) * q); } c.closePath(); c.fill();
   if (gras) { c.lineCap = "round"; for (let i = 0; i < 34; i++) { const u = Math.PI * (1.03 + .94 * zu()), x = Math.cos(u) * w * .56, y = Math.sin(u) * w * .25, h = w * (.07 + .14 * zu()); c.strokeStyle = F(gras.map(v => v * (.75 + .5 * zu())), .95); c.lineWidth = Math.max(.6, w * .018); c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + (zu() - .5) * h, y - h * .5, x + (zu() - .5) * h * 1.6, y + h * (zu() - .7)); c.stroke(); } } c.restore();
 }
-return { almplan, randY, umSee, amFels, GAESTE, OFT, hang, imWasser, amStrand, wasser, bau, frei };
+return { flussSicht, flussplan, flussWasser, watet, blasen, almplan, randY, umSee, amFels, GAESTE, OFT, hang, imWasser, amStrand, wasser, bau, frei };
 })();

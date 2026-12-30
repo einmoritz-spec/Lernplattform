@@ -6,7 +6,7 @@ window.NahSaeuger3d = (() => {
 "use strict";
 const ORT = (window.BILDORT || "") + "bilder/tiere/3d/", geladen = new Map(), PROGS = new WeakMap(), klemm = (x, a, b) => Math.max(a, Math.min(b, x));
 /* Namen der Startseite, die auf dem Datenblatt anders heißen. Was hier und dort fehlt, bleibt beim alten Modell */
-const NAMEN = { "biber-fluss": "biber", "otter-fluss": "fischotter", "waschbaer-fluss": "waschbaer", fuchs: "rotfuchs", "fuchs-winter": "rotfuchs-winter", "fuchs-jung": "rotfuchs-jung", hase: "feldhase", hirsch: "rothirsch", marder: "baummarder", otter: "fischotter", reh: "rehbock" };
+const NAMEN = { fuchs: "rotfuchs", "fuchs-winter": "rotfuchs-winter", "fuchs-jung": "rotfuchs-jung", hase: "feldhase", hirsch: "rothirsch", marder: "baummarder", otter: "fischotter", reh: "rehbock" };
 /* Womit das Tier anfängt, damit es zur Haltung auf der Startseite passt. Die erste Tätigkeit, die es kann, gilt */
 const ANFANG = { sitzen: ["knabbern", "sitzen"], liegen: ["wiederkaeuen", "ruhen"], maennchen: ["maennchen", "aufrichten"], aufrecht: ["maennchen", "aufrichten"], lauschen: ["lauschen", "sichern"], schauen: ["spaehen"], atmen: ["atmen"] };
 /* Es bleibt auf seinem Platz, also ohne Wege, Sprünge und Baumstamm */
@@ -21,7 +21,7 @@ function daten(id, I) {
 }
 const kopfVon = bin => JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true))));
 async function hole(t) {
-  const I = await bereit(), name = t.m.b.n.slice(5), id = NAMEN[name] || name, bin = await daten(id, I), a = kopfVon(bin), nass = !!t.z.nass || /^(schwimmen|schauen|atmen)$/.test(t.haltung);
+  const I = await bereit(), name = t.m.b.n.slice(5).replace(/-(fluss|tauch)$/, ""), id = NAMEN[name] || name, bin = await daten(id, I), a = kopfVon(bin), nass = !!t.z.nass || /^(schwimmen|schauen|atmen)$/.test(t.haltung);
   if (nass && a.bauart !== "wal" && a.bauart !== "robbe" && !(a.wesen?.kann || []).includes("schwimmen")) throw new Error("kein Schwimmer: " + id);
   const stamm = t.z.rot ? t.z.re ? 1 : -1 : 0; if (stamm && !(a.wesen?.kann || []).includes("klettern")) throw new Error("kein Kletterer: " + id);
   return { v3d: true, laenge: t.m.b.L, fuss: [0, 0, 0], mitte: [0, 0, 0], bauen: (g, grob) => bauen(g, grob, bin, a, { L: t.m.b.L, nass, stamm, haltung: t.haltung }) };
