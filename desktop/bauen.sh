@@ -29,6 +29,11 @@ tar -C "$REPO" -cf - \
 # Zeitschrifteninhalte aus dem privaten Repo „lernplattform-privat“ (neben diesem Repo oder LP_HEFTE) – die exe damit nicht weitergeben
 HEFTE="${LP_HEFTE:-$REPO/../lernplattform-privat}/dateien"
 if [ -d "$HEFTE/grundschule" ]; then cp -r "$HEFTE/grundschule" web/; else echo "Ohne Zeitschriften (lernplattform-privat fehlt)"; fi
+# Große Bilder der Startseite aus dem Repo „Lernplattform-Dateien“ (Ordner docs/, neben diesem Repo oder LP_DATEIEN)
+find web -type l -delete
+DATEIEN="${LP_DATEIEN:-$REPO/../Lernplattform-Dateien}/docs/grundschule"
+[ -d "$DATEIEN" ] || { echo "Fehlt: $DATEIEN (Repo Lernplattform-Dateien daneben klonen)"; exit 1; }
+cp -r "$DATEIEN" web/
 echo "Inhalte: $(du -sh web | cut -f1)"
 
 # 3) Programm packen (Electron, ohne Installer)
