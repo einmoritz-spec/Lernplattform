@@ -158,7 +158,7 @@ const messe = (h, dt) => { const G = B.letzte && B.letzte.P ? B.letzte : null, c
   for (let i = 0; i < 5; i++) wirbel.set(G ? G.P[i] : [h.x + cd * (i * 8 - 4), 17 + i * 1.2 + (h.y || 0), h.z + sd * (i * 8 - 4)], i * 3); };
 const zeichne = dt => {
   const h = L.weiter(dt * tempo), W = c.width, H = c.height, a = W / H; messe(h, dt * tempo); const f = 1 - Math.exp(-dt * 6), nah = K.ziel === "kopf", fm = 1 - Math.exp(-dt * (nah ? 6 : 3)); K.w += (K.zw - K.w) * f; K.e += (K.ze - K.e) * f; K.r += (K.zr * (nah ? 1 : 1 + Math.max(0, wirbel[13] - 30) * .012) - K.r) * f;
-  const P = i => [wirbel[i * 3], wirbel[i * 3 + 1], wirbel[i * 3 + 2]], mitte = v.mi(P(0), P(4), .42), kopf = P(4), kd = (h.dreh || 0) + (h.kd || 0); const zi = nah ? v.p(kopf, [Math.cos(kd) * 3.5, -.3, -Math.sin(kd) * 3.5]) : [mitte[0], Math.max(mi(13.5, mitte[1], .35) + Math.max(0, 262 - K.zr) * .012, kopf[1] * .56), mitte[2]]; K.m = v.mi(K.m, zi, fm);
+  const P = i => [wirbel[i * 3], wirbel[i * 3 + 1], wirbel[i * 3 + 2]], mitte = v.mi(P(0), P(4), .42), kopf = P(4), kd = (h.dreh || 0) + (h.kd || 0); const zi = nah ? v.p(kopf, [Math.cos(kd) * 3.5, -.3, -Math.sin(kd) * 3.5]) : [mitte[0], Math.max(mi(13.5, mitte[1], .35) + Math.max(0, 262 - K.zr) * .012, kopf[1] * .56, (KOPF.hoch || 0) > 52 ? kopf[1] + (KOPF.hoch - KOPF.gelenke.kopf[1]) - KOPF.hoch * .52 : 0), mitte[2]]; K.m = v.mi(K.m, zi, fm);
   const fov = K.fov * (a < 1.35 ? Math.min(2.4, 1.35 / a) : 1), t = Math.tan(fov / 2); const o = v.p(K.m, [Math.sin(K.w) * Math.cos(K.e), Math.sin(K.e), Math.cos(K.w) * Math.cos(K.e)], K.r); /* nie unter Boden oder Wasser */ o[1] = Math.max(o[1], Math.max(boden(o[0], o[2]), PEGEL) + 7);
   const V = M.blick(o, K.m), VP = M.mal(M.linse(fov, a, 8, 1500), V), sf = B.sf || [1.75, 1.66, 1.52]; const an = (p, uL) => { gl.useProgram(p.p); const u = p.u, m3 = (n, x) => u[n] && gl.uniform3fv(u[n], x); if (u.V) gl.uniformMatrix4fv(u.V, false, VP); if (u.uL) gl.uniformMatrix4fv(u.uL, false, uL); if (u.uS) gl.uniform1i(u.uS, 1); if (u.uB) gl.uniform1i(u.uB, 2); m3("uSonne", B.sonne); m3("uSF", sf); m3("A", o); m3("Z", K.m); m3("Kp[0]", wirbel); if (u.T) gl.uniform1f(u.T, h.zeit || 0); if (u["F[0]"]) gl.uniform4fv(u["F[0]"], fuss); if (u["R[0]"]) gl.uniform4fv(u["R[0]"], ringe); };
   const netz = (ob, n, i) => { gl.bindVertexArray(ob); i ? gl.drawElementsInstanced(gl.TRIANGLES, n, gl.UNSIGNED_SHORT, 0, i) : gl.drawElements(gl.TRIANGLES, n, gl.UNSIGNED_SHORT, 0); }; let licht, tS;
@@ -176,8 +176,9 @@ let guete = 1; const mass = () => { const p = film ? 1 : Math.min(2, devicePixel
 
 /* ---------- Bedienung ---------- */
 const kreis = z => { K.zw = K.w + Math.atan2(Math.sin(z - K.w), Math.cos(z - K.w)); };
+/* hohe Geweihe sollen ganz ins Bild */ const GROSS = Math.max(1, (KOPF.hoch || 0) / 52);
 const SICHT = { seite: ["Von der Seite", .12, .11, 262], vorn: ["Von vorn", Math.PI / 2 - .30, .12, 230], hinten: ["Von hinten", -Math.PI / 2 - .35, .20, 262], oben: ["Von oben", .10, 1.25, 280], gesicht: ["Gesicht ganz nah", Math.PI / 2 - .60, .06, 92] };
-const sicht = Buehne.sicht = n => { const [, w, e, r] = SICHT[n]; K.ziel = n === "gesicht" ? "kopf" : "tier"; kreis((L.H.dreh || 0) + (n === "gesicht" ? L.H.kd || 0 : 0) + w); K.ze = e; K.zr = r; };
+const sicht = Buehne.sicht = n => { const [, w, e, r] = SICHT[n]; K.ziel = n === "gesicht" ? "kopf" : "tier"; kreis((L.H.dreh || 0) + (n === "gesicht" ? L.H.kd || 0 : 0) + w); K.ze = e; K.zr = n === "gesicht" ? r : r * GROSS; };
 if (film) { Buehne.fertig = true; return; }
 const knopf = (w, t, f) => { const b = document.createElement("button"); b.textContent = t; b.onclick = () => f(b); $(w).append(b); return b; };
 for (const [n, t] of L.taten) knopf("taten", t, () => L.tu(n));

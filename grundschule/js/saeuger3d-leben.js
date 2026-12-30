@@ -93,7 +93,7 @@ function bauplan(art, G) {
     robben: { takt: 1.05, schwung: .5, versatz: [0, 0, 0, 0], tempo: 8.5, wiege: 0, federn: 0, dreh: .5 } };
   for (const n in GANG) GANG[n] = { ...grund, art: n, ...(n === W.gang.art ? { ...W.gang, art: undefined } : {}), ...GANG[n], ...(n === W.gang.art ? D.gang : {}), ...D[n], ...w[n], ...(n === W.gang.art ? w.gang : {}), art: n === "huschen" || n === "klettern" ? "hoppeln" : n };
   return { bau, W, NASE, FORM: F, GANG, probe, suche, senke, nase, kopf, hh, bl, griff: g.vorn[3][0] + 7, finger: W.finger || 1.3, stand: max(8, g.vorn[3][0] - g.hinten[3][0]), hinten: -g.schwanz[0][0] + 4, schwanzdick: W.schwanzdick, beinig: bau === "robbe" ? 1 : klemm(hh / 13, .45, 1.2), anMaul: nah(an(NASE, -1.2 * kopf, -2.7 * kopf - .4, S[2] * .42, .15, 1.35 - aV, .9, .4), putz, 13, LV * .8), anBacke: nah(an(NASE, -2.2 * kopf, -1.1 * kopf, max(2.2, 3.6 * kopf), .35, 1.95 - aV, 1.2, .25), putz, 13, LV * .84),
-    hinterOhr: nah(an(g.hals, .5, .5, max(3, g.ohr[2] + 1.6), .5, 1.5 - aH, .2, .2), F.stuetz, 21, (BH.a + BH.b + sl(BH)) * .85), vorBrust: an(S, 0, -.7 * LV, S[2] * .4, .15, -1.15, 1, .3), taten: [...D.taten, ...mehr] };
+    hinterOhr: nah(an(g.hals, .5, .5, max(3, g.ohr[2] + 1.6), .5, 1.5 - aH, .2, .2), F.stuetz, 21, (BH.a + BH.b + sl(BH)) * .85), vorBrust: an(S, 0, -.7 * LV, S[2] * .4, .15, -1.15, 1, .3), taten: [...D.taten, ...mehr].filter(x => W.gewichte[x[0]] !== 0 || (w.gewichte || {})[x[0]] !== 0) };
 }
 /* ---------- Schweinswal: schwimmt, statt zu gehen. Der Körper folgt mit jedem Wirbel derselben Bahn unter und über den Wasserspiegel,
    so rollt er beim Auftauchen wie ein Rad vorüber: erst Blasloch, dann Rücken und Finne. Der Schwanz schlägt auf und ab, die Welle wächst zur Fluke hin.

@@ -55,6 +55,8 @@ Vorlage ist der Waschbär. Anders als die Vögel aus Federn: ein geschlossener K
 - Rot und Orange leuchten stark, deshalb rund 20 % dunkler und grauer angeben.
 - Zahlen im Rahmen: höchstens etwa 90 000 Dreiecke und 7000 Büschel, Datei unter 2,5 MB.
 
+`strich: [Feinheit, Stärke]` stellt die kurzen Haarstriche auf glatten Stellen ein (Vorgabe [1, .8], Huftiere [1, .6]).
+
 `maul.bogen` legt den Bogen der Mundspalte von vorn fest (Vorgabe .035, negativ: fällt zu den Seiten ab wie bei Katzen).
 
 ## Augen, Schnurrhaare, Haut, Futter, Wasser
