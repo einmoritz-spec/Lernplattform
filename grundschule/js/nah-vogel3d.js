@@ -14,7 +14,7 @@ const bereit = () => grund ||= (async () => {
   const I = await (await hol(ORT + "index.json")).json(), [b] = await Promise.all([hol(ORT + "federn.webp?" + I.federn).then(r => r.blob()).then(b => createImageBitmap(b, { colorSpaceConversion: "none", premultiplyAlpha: "none" })), skript("js/vogel3d.js").then(() => skript("js/vogel3d-leben.js")).then(() => skript("js/vogel3d-gross.js"))]); I.bild = b; return I;
 })().catch(e => { setTimeout(() => grund = null, 20000); throw e; });
 /* Fischfresser: Fische und Fang erst laden, wenn so ein Vogel angetippt wird. Klappt das nicht, kommt der Vogel ohne Fisch */
-const FISCHER = /^(kormoran|eisvogel|sterntaucher|(hauben|rothals|zwerg)taucher|(gaense|mittel|zwerg)saeger|(grau|silber)reiher)/; let fang = null;
+const FISCHER = /^(kormoran|eisvogel|sterntaucher|(hauben|rothals|zwerg)taucher|(gaense|mittel|zwerg)saeger|(grau|silber)reiher|rohrdommel)/; let fang = null;
 const fangBereit = () => fang ||= skript("js/fisch3d.js").then(() => skript("js/vogel3d-fang.js")).catch(() => { fang = null; });
 const passt = t => !!(t?.m?.b && t.z && !t.haltung && !t.z.loch && window.DecompressionStream);
 function daten(id, I) {
@@ -68,9 +68,9 @@ function bauen(g, grob, bin, federn, { L, luft, ast, stamm }) {
 /* ab: Schwimmvögel an Land stehen um die Beinlänge höher. grund: Grundhaltung auf dem Ast oder an Land.
    Große Vögel: Enten, Reiher, Greife, Spechte ... Sie bleiben auf ihrem Platz. Schwimmer liegen mit y = 0 auf dem Wasserspiegel, watende stehen bis zur Wasserlinie darin */
 function bauenGross(g, grob, bin, federn, { L, luft, ast, stamm, nass, wat, fang }) {
-  const { B, weg } = anlegen(g, grob, bin, federn), a = B.art, W = a.wesen || {}, cm = 1 / a.mcm, [[x0, x1], [y0, y1]] = a.box, unten = nass ? 0 : y0, spann = a.fluegel?.spann || 0, ab = !nass && !luft && a.bau === "schwimmer" ? -a.stand[1] : 0, grund = [ast && "sitz", !nass && !luft && "land"].find(n => n && a.posen?.[n]), ruhe = Vogel3D.haltung();
+  const { B, weg } = anlegen(g, grob, bin, federn), a = B.art, W = a.wesen || {}, cm = 1 / a.mcm, [[x0, x1], [y0, yk]] = a.box, y1 = luft ? yk : Math.max(yk, (W.hoch || 0) * a.mcm) /* Pfahlstellung der Rohrdommel ragt über das Ruhebild */, unten = nass ? 0 : y0, spann = a.fluegel?.spann || 0, ab = !nass && !luft && a.bau === "schwimmer" ? -a.stand[1] : 0, grund = [ast && "sitz", !nass && !luft && "land"].find(n => n && a.posen?.[n]), ruhe = Vogel3D.haltung();
   const M0 = luft ? [a.mitte[0], a.mitte[1], 0] : [(x0 + x1) / 2, (unten + y1) / 2 + ab, 0], radius = luft ? Math.max(spann * 1.1, (x1 - x0) / 2) * 1.12 + .5 : Math.hypot(x1 - x0, y1 - unten) / 2 * (fang ? 1.24 : 1.16) + .6, weite = 2 * radius * cm;
-  const still = { ...W.gewichte, schreiten: 0, klettern: 0, schwimmen: 0, strecken: 0, fluegelschlagen: 0, trocknen: 0, fliegen: 0, ruetteln: 0, ...(W.radschlag ? { balz: 0 } : {}), ...(a.taucht && W.gewichte?.tauchen !== 0 ? { tauchen: .5 } : {}) }, leben = Vogel3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, gewichte: still } }, wasser: nass }); leben.tu("schauen"); leben.weiter(.1);
+  const still = { ...W.gewichte, schreiten: 0, schleichen: 0, klettern: 0, schwimmen: 0, strecken: 0, fluegelschlagen: 0, trocknen: 0, fliegen: 0, ruetteln: 0, ...(W.radschlag ? { balz: 0 } : {}), ...(a.taucht && W.gewichte?.tauchen !== 0 ? { tauchen: .5 } : {}) }, leben = Vogel3D.leben(1 + Math.random() * 9999 | 0, { art: { ...a, wesen: { ...W, gewichte: still } }, wasser: nass }); leben.tu("schauen"); leben.weiter(.1);
   let fisch = null; if (fang && window.VogelFang) try { fisch = VogelFang.neu(g, { B, ...fang }); } catch (e) { console.warn(e); } /* Ein Fehler beim Fisch darf den Vogel nicht mitreißen */ const fischig = f => { if (fisch) try { f(fisch); } catch (e) { console.warn(e); try { fisch.weg(); } catch { } fisch = null; } };
   if (nass) ruhe.wasser = 1; if (grund) ruhe.posen = { [grund]: 1 }; ruhe.y = ab; if (stamm) B.sonne = Vogel3D.v.e([.55, .75, .5]); let zeit = null, phase = 0, H = ruhe;
   const flug = (T, dt) => {
