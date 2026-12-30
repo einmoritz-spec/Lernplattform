@@ -79,9 +79,9 @@ const ohneWidgets = () => { if ($(".st-seite")) return !!$(".st-ohne"); try { re
 /* Im Advent stehen Kerzen auf der Pille (szene-feste.js), sie brauchen Platz */
 let kerzen = 0;
 /* Ohne Widgets reicht das Bild so weit hinunter, dass die Fächer (zwei Reihen 338 px, jede weitere 104 px) knapp über der Pille (64 px) enden, gerechnet ohne den Platz der Adressleiste (knapp).
-   Bevor die Seite steht, zählt die Zahl der Fächer vom letzten Mal */
+   Ohne Namen unter den Fächern (E.namen) ist jede Reihe 21 px niedriger. Bevor die Seite steht, zählt die Zahl der Fächer vom letzten Mal */
 const reihen = () => { let n = $$(".st-app").length; if (!n) try { n = +JSON.parse(localStorage.getItem("lernplattform:vorab"))?.faecher; } catch { } return Math.max(2, Math.ceil((n || 7) / 4)); };
-const held = () => breit <= 560 ? Math.round(klemm(!ohneWidgets() || kurz() ? sicht * .305 : Math.min(sicht * .5, knapp - 416 - kerzen - 104 * (reihen() - 2)), 228, 460)) : 0;
+const held = () => breit <= 560 ? Math.round(klemm(!ohneWidgets() || kurz() ? sicht * .305 : Math.min(sicht * .5, knapp - 416 - kerzen - 104 * (reihen() - 2) + (E.namen === false ? 21 * reihen() : 0)), 228, 460)) : 0;
 /* Rechnet Licht und Lage für die Zeit d aus und stellt Himmel, ruhige Fläche und Schriftfarben hin. ein: Einstellungen (Szene.E), feste: heutige Feste */
 function stell(d, ein, feste = []) {
   E = ein; baue(); if (!el.isConnected) document.body.prepend(el); const jahr = E.jahr ? JAHR[d.getMonth()] : null;

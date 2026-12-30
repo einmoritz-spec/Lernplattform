@@ -26,7 +26,7 @@ window.StartVorab = (() => {
   /* Einstellungen der Landschaft wie in szene-start.js, null = keine Landschaft */
   function landschaft() {
     const bg = lies("gsp.hg")?.[modus()]?.bg || "ohne"; if (bg !== "ohne") return null;
-    const x = lies("gsp.szene") || {}, E = { ort: x.ort || "", stil: window.SzBunt?.stil(x) }; for (const k of ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel"]) E[k] = x[k] !== false;
+    const x = lies("gsp.szene") || {}, E = { ort: x.ort || "", stil: window.SzBunt?.stil(x) }; for (const k of ["zeit", "jahr", "blumen", "voegel", "tiere", "feste", "spiel", "namen"]) E[k] = x[k] !== false;
     return E.zeit || E.jahr ? E : null;
   }
   const feste = E => { const v = lies(LS)?.fest; return E.feste && v?.tag === heute(new Date()) && Array.isArray(v.liste) ? v.liste : []; };
@@ -71,7 +71,7 @@ window.StartVorab = (() => {
   function html({ faecher, leer, bearbeiten, vorab, fest = "" }) {
     const d = new Date(), tag = `${WT[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`, woche = `<span class="st-fest">${esc(fest)}</span>`;   // Name des Festes, sonst leer
     const such = `<button class="st-such" id="suchStart" aria-label="Suchen" title="Suchen (Taste F)">${IC.such}</button>`;
-    if (leer) return `<div class="st-seite st-ohne"><div class="st-mitte"><span class="st-kw">${woche}</span><h1>${tag}</h1>${such}
+    if (leer) return `<div class="st-seite st-ohne${lies("gsp.szene")?.namen === false ? " st-namenlos" : ""}"><div class="st-mitte"><span class="st-kw">${woche}</span><h1>${tag}</h1>${such}
         <section class="st-weiter" id="stWeiter" aria-label="Weiterarbeiten"${weiterAnzahl() ? "" : " hidden"}>${weiterAnzahl() ? `<h2>Weiterarbeiten</h2><div class="st-wk vb-leer">${"<a><span></span></a>".repeat(weiterAnzahl())}</div>` : ""}</section>
         <nav class="st-apps">${faecher.map(f => `${f.id === "gestalten" ? `<i class="st-trenn"></i>` : ""}<a href="#/${f.ziel || f.id}" class="st-app">${symbol(f.id, vorab)}<b>${esc(f.name)}</b></a>`).join("")}</nav>
         <div class="st-akt"><a href="#/arbeitsblatt/neu/leer">${IC.blatt}${kurz("Neues Arbeitsblatt", "Neues Blatt")}${IC.rechts}</a><button data-tafel-auf>${IC.tafel}${kurz("Tafel öffnen", "Tafel")}${IC.rechts}</button><a href="#/gestalten/planung">${IC.kal}${kurz("Stunde planen", "Planen")}${IC.rechts}</a><button class="st-wplus" id="stAnpassen">${IC.plus}${kurz("Widgets hinzufügen", "Widgets")}</button></div>
