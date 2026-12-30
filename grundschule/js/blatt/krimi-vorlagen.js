@@ -87,6 +87,10 @@ const ORTE = {
     Baumhaus|im Baumhaus|dielen|#7d5a3c|#d9a878|kissen kiste teppich`) },
 };
 for (const k in Kr.ORTE) ORTE[k] ||= Kr.ORTE[k];   // weitere Orte aus krimi/js/vorrat-*.js
+/* Der Ort steht vor der Frage: „In der Schule: Wer hat zu früh geläutet?“ (Wunsch von Moritz). baumhaus und nacht gibt es nur bei den von Hand gebauten Fällen */
+const WO = { haus: "Zu Hause", schule: "In der Schule", zelt: "Auf dem Zeltplatz", museum: "Im Museum", zirkus: "Im Zirkus", bad: "Im Schwimmbad", schiff: "Auf dem Schiff", hof: "Auf dem Bauernhof", spielplatz: "Auf dem Spielplatz", familie: "Auf dem Familienhof", antarktis: "In der Antarktis", theater: "Im Theater", rummel: "Auf dem Rummel", burg: "Auf der Burg", zauber: "Im Zauberhaus", kairo: "In Kairo", nairobi: "In Nairobi", paris: "In Paris", stadt: "In der Kleinstadt", praxis: "In der Tierpraxis", tokio: "In Tokio", weltraum: "In der Raumstation", unterwasser: "In der Unterwasserwelt", winter: "Im Winterdorf", bahn: "Am Bahnhof", zoo: "Im Zoo", dschungel: "Im Dschungel", baumhaus: "Im Garten", nacht: "In der Schule" };
+const mitOrt = (ort, titel) => Object.prototype.hasOwnProperty.call(WO, ort || "") ? `${WO[ort]}: ${titel}` : titel;
+const ohneOrt = titel => { const w = Object.values(WO).find(q => titel.startsWith(q + ": ")); return w ? titel.slice(w.length + 2) : titel; };
 const RAUM = {}; for (const o of Object.values(ORTE)) for (const q of o.raeume) RAUM[q.name.toLowerCase()] ||= q;
 const TOENE = ["#e8a24e", "#b5652f", "#7a62b0", "#4f9fb3", "#a86f7c", "#4f8c4a", "#4468a8", "#c97f86", "#8c3f45", "#7f8a78", "#c79a4a", "#2f6f98"], TAPETEN = ["#ffb59e", "#ffd98a", "#b7a0f2", "#8fd6e6", "#f7a7c0", "#a9d6a0", "#8fb0ef", "#d9a878"];
 const BODEN = { holz: "Parkett", dielen: "Dielen", kacheln: "Kacheln", bad: "Kleine Fliesen", teppichboden: "Teppichboden", flur: "Rauten", halle: "Hallenboden", zelt: "Zeltstoff", hof: "Pflaster", gras: "Gras", sand: "Sand", wasser: "Wasser" };
@@ -181,7 +185,7 @@ function sauber(f) {
   const loesung = {}; for (const id of [...personen, "?"]) { const p = f.loesung?.[id]; if (Array.isArray(p) && zahl(p[0], 0, n - 1) && zahl(p[1], 0, n - 1)) loesung[id] = [p[0], p[1]]; }
   const hin = l => arr(l).filter(e => e && typeof e === "object").slice(0, 8).map(e => { const h = Array.isArray(e.h) && e.h.length < 5 && e.h.every(v => typeof v === "string" || Number.isInteger(v)) && (eigen(P.GRUPPE, e.h[0]) || e.h[0] === "zahl" || e.h[0] === "kinder") ? e.h.slice() : null, t = wort(e.t, 200); return { h, ...(t ? { t } : {}), ...(e.nur ? { nur: true } : {}) }; }).filter(e => e.h || e.t);
   const o = OPFER.find(q => q.ding === f.ding) || OPFER[0], woerter = woerterSauber(f.woerter);
-  return { titel: wort(f.titel, 70, o.titel), ein: wort(f.ein, 240, o.ein), welt: eigen(WELT, f.welt) ? f.welt : "kuchen", ding: eigen(Kr.SACHE, f.ding) ? f.ding : "kuchen", der: wort(f.der, 40, o.der), dem: wort(f.dem, 40, o.dem), tat: wort(f.tat, 60, o.tat), spruch: wort(f.spruch, 120, o.spruch),
+  return { titel: wort(f.titel, 90, o.titel), ein: wort(f.ein, 240, o.ein), welt: eigen(WELT, f.welt) ? f.welt : "kuchen", ding: eigen(Kr.SACHE, f.ding) ? f.ding : "kuchen", der: wort(f.der, 40, o.der), dem: wort(f.dem, 40, o.dem), tat: wort(f.tat, 60, o.tat), spruch: wort(f.spruch, 120, o.spruch),
     karte, raeume: R, tueren, fenster, dinge, personen, wer, loesung, hinweise: Object.fromEntries(personen.map(id => [id, hin(f.hinweise?.[id])])), spuren: hin(f.spuren), schilder: !!f.schilder, ...(woerter ? { woerter } : {}) };
 }
 
@@ -196,7 +200,7 @@ function ausFertig(f) {
 let flunker = null; const KENN = ["karte", "dinge", "personen", "loesung", "hinweise", "der", "tat"], gleich = (a, b) => KENN.every(k => JSON.stringify(a[k]) === JSON.stringify(b[k]));
 const geflunkert = f => (flunker ||= FERTIG().filter(q => q.luege).map(ausFertig)).some(q => gleich(q, f));
 const leute = (n, ort, zufall = Math.random) => { const p = [], wer = {}; for (const b of BUCHSTABEN.slice(0, n)) { const hier = passend(ort).filter(q => Le.L[q].n[0] === b), dort = hier.filter(q => !Le.REISENDE.includes(q)), l = ORTE[ort]?.reise && dort.length && zufall() < .6 ? dort : hier.length ? hier : alleMit(b), id = l[Math.floor(zufall() * l.length)]; p.push(id); wer[id] = figur(id); } return { personen: p, wer }; };
-function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1, "haus"), ...OPFER[0], welt: "kuchen" }); }
+function leer(n = 6) { const h = Math.ceil(n / 2), q = ORTE.haus.raeume; return sauber({ karte: Array.from({ length: n }, () => "A".repeat(h) + "B".repeat(n - h)), raeume: { A: q[0], B: q[1] }, tueren: [[h - 1, Math.floor(n / 2), "r"]], ...leute(n - 1, "haus"), ...OPFER[0], titel: mitOrt("haus", OPFER[0].titel), welt: "kuchen" }); }
 
 /* ---------- Ort würfeln: zusammenhängende Räume mit passenden Gegenständen ---------- */
 function wuerfeln(ort, n) {
@@ -222,7 +226,7 @@ function wuerfeln(ort, n) {
         if (!top) continue; const o = d === "teppich" ? { c: TEPPICH[z(TEPPICH.length)] } : null, pl = [top.x, top.y]; dinge.push(o ? [d, ...pl, o] : [d, ...pl]); for (let b = 0; b < h; b++) for (let a = 0; a < w; a++) { voll[(pl[0] + a) + "," + (pl[1] + b)] = 1; wo[(pl[0] + a) + "," + (pl[1] + b)] = d; } hat[d] = (hat[d] || 0) + 1; imPlan[d] = (imPlan[d] || 0) + 1; if (!frei) zu += w * h; i++; } }
     const tueren = tuerenSetzen(karte), fenster = []; for (const k of gr) if (!raeume[k].aussen) { const q = misch(feld(k)).find(([x, y]) => y === 0); if (q) fenster.push(q); }
     const { hier, sonst } = sachenFuer(ort);   // was nur an diesen Ort gehört, kommt öfter dran
-    const f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1, ort), ...misch(hier.length && Math.random() < .7 ? hier : sonst)[0], welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
+    const was = misch(hier.length && Math.random() < .7 ? hier : sonst)[0], f = sauber({ karte, raeume, tueren, fenster, dinge, ...leute(n - 1, ort), ...was, titel: mitOrt(ort, was.titel), welt: O.welt }); const l2 = P.aufstellen(f); if (l2 || versuch > 40) { return f; }
   }
 }
 /* Raumnamen, die sich im Plan nicht überdecken (Maße wie in krimi/js/zeichnen.js) */
@@ -248,6 +252,6 @@ function tuerenSetzen(karte) {
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) for (const [a, b, r] of [[1, 0, "r"], [0, 1, "u"]]) { const p = karte[y][x], q = karte[y + b]?.[x + a]; if (q && p !== "." && q !== "." && p !== q) (w[[p, q].sort().join("")] ||= []).push([x, y, r]); }
   const t = []; for (const [k, l] of Object.entries(w).sort((a, b) => b[1].length - a[1].length)) { const a = find(k[0]), b = find(k[1]); if (a === b) continue; grp[a] = b; t.push(l[Math.floor(l.length / 2)]); } return t;
 }
-const V = { ORTE, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, sachenFuer, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, passend, figur, NAMEN, BUCHSTABEN, sauber, woerterSauber, fertige, ausFertig, geflunkert, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
+const V = { ORTE, WO, mitOrt, ohneOrt, RAUM, TOENE, TAPETEN, BODEN, wortlaut, DINGE, DEHNBAR, TEPPICH, OPFER, sachenFuer, WELT, HAUT, HAARE, KLEIDUNG, FRISUR, OBERTEIL, BART, aussehen, kopf, BESETZUNG, nachBuchstabe, passend, figur, NAMEN, BUCHSTABEN, sauber, woerterSauber, fertige, ausFertig, geflunkert, leer, leute, wuerfeln, raetsel, teile, tuerenSetzen };
 if (typeof window !== "undefined") window.KrimiVorlagen = V; if (typeof module !== "undefined") module.exports = V;
 })();

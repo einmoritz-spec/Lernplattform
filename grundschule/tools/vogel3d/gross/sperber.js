@@ -1,0 +1,6 @@
+"use strict";
+const { greif, klemm } = require("./_greife-eulen.js");
+/* Sperber: schlank, lange dünne Beine, stechend gelbe Augen; Männchen schiefergrau mit rostroten Wangen und Bändern, Weibchen braungrau mit weißer Braue. Ein paar schnelle Schläge, dann gleiten */
+module.exports = (alt, kleid, H) => { const { M, oval } = H, w = kleid === "w"; return greif(alt, H, { spreite: { knick: [.06, 10] }, ton: .4, gross: .98, hals: .90, iris: w ? "#f0c832" : "#e2ae58", pupille: .38, wulst: .6, lid: .54, neig: -.24, decken: w ? { farben: ["#6e6054", "#85766a"], saum: "#a89886", breit: .16 } : { farben: ["#62707e", "#76858f"], saum: "#93a2ad", breit: .14 }, wesen: { gleiten: .45, vform: .08, gewichte: { kopfwippen: 1.2, schreiten: .1, picken: 0 } },
+  ...(w ? {} : { kopfkleid(p) { const { kx, ky, w: z } = p; if (oval(-.02, -.44, .80, .42, kx, ky + (z - .5) * .1) > .5) return { c: M("#ba8c6b", "#c79c7c", z), b: .34 }; if (ky < -.45 && kx > 0) return { c: M("#eeddc6", "#e6cdaf", z), b: .34 }; return { c: M("#66727f", "#788590", z), b: .34 }; } }),
+  unten(p) { if (p.s < .2) return { c: "#f0ebe0" }; const t = H.weich(-.1, .45, Math.sin(p.y * 6.6 + Math.abs(p.z) * .6) + (p.w - .5) * .3); return { c: M(M("#f3ebdc", "#eaddc8", p.w), w ? "#85705c" : "#bb7a50", t * .92), b: .40, l: .75 }; } }); };

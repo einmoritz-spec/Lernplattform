@@ -18,7 +18,7 @@ const rost = (o, kappe, ohr, brust, dunkel) => {
 };
 module.exports = {
   id: "schneeammer", name: "Schneeammer", laenge_cm: 16.5,
-  gestalt: { rumpf: [1.18, .86, .9], haltung: 17, kopf: .78, hals: [.34, .34], ruecken: .55, kehle: .5, scheitel: .03, stirn: .07, bein: .86, beindicke: 1.0 },
+  gestalt: { rumpf: [1.18, .86, .9], haltung: 13, kopf: 0.82, hals: [0.24, 0.28], ruecken: .55, kehle: 1.1, scheitel: .03, stirn: .07, bein: .86, beindicke: 1.0, nacken: 0.3 },
   schwanz: { l: 1.46, b: 1.05, winkel: -46, kerbe: .22 }, fluegel: { l: 1.17, spitz: .28, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .70, h: 1.14, b: 1.04, kegel: .72, oben: [212, 134, 36], unten: [232, 172, 66], spitze: [58, 46, 40], spitzeab: .72 },
   auge: { r: 1.0, iris: [30, 20, 14], ring: [80, 60, 46] }, beinfarbe: [46, 40, 38], krallen: [26, 22, 22],

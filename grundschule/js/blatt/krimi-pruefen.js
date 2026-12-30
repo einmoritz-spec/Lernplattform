@@ -1,9 +1,9 @@
 /* Arbeitsblatt – eigene Krimi-Rätsel: alles, was rechnet (kein Zugriff auf die Seite, läuft auch in Node: tools/test/krimi_test.js).
    Pläne, Hinweisarten und Sätze kommen aus krimi/js/kern.js, damit eigene und fertige Rätsel dieselben Regeln haben.
 
-   Fall: { titel, ein, karte: ["KKW.", …], raeume: { K: { name, in, boden, ton, tapete, aussen } }, tueren, fenster, dinge: [[Name, Spalte, Reihe, {w, h, c, spiegel}]],
+   Fall: { titel, ein, karte: ["KKW.", …], raeume: { K: { name, in, boden, ton, tapete, aussen } }, tueren, fenster, dinge: [[Name, Spalte, Zeile, {w, h, c, spiegel}]],
            personen: [id …], wer: { id: { n, r, f, … } }, hinweise: { id: [{ h: [Art, …] | null, t: "eigener Text", nur: true }] }, spuren: [{ h, t }], schilder: true|false,
-           loesung: { id: [Spalte, Reihe], "?": … }, … }
+           loesung: { id: [Spalte, Zeile], "?": … }, … }
    h ist die Bedeutung, mit der gerechnet wird. t ist der Text auf dem Blatt; ohne t entsteht der Satz aus h. nur: Der Satz gehört zur Geschichte und ist kein Hinweis. */
 (() => {
 "use strict";
@@ -26,7 +26,7 @@ const raeumeDa = f => [...new Set(f.karte.join("").replace(/\./g, ""))].sort();
 function satz(f, id, h, maske = t => t) {
   const wer = id ? maske(f.wer[id].n) : "", nm = q => maske(f.wer[q]?.n || "?"), r = {}; for (const k in f.raeume) r[k] = { ...f.raeume[k], in: maske(f.raeume[k].in) };
   const d = K.DING[h[1]];
-  if (h[0] === "reihemit") { const e = d[3].endsWith("einer"), n = d[4] === "n" || SAECHLICH.test(d[2]); return `In der <b>Reihe</b> von ${wer} gab es ${e || d[3].endsWith("der") ? "eine" : n ? "ein" : "einen"} <b>${d[2]}</b>.`; }
+  if (h[0] === "reihemit") { const e = d[3].endsWith("einer"), n = d[4] === "n" || SAECHLICH.test(d[2]); return `In der <b>Zeile</b> von ${wer} gab es ${e || d[3].endsWith("der") ? "eine" : n ? "ein" : "einen"} <b>${d[2]}</b>.`; }
   const w = f.woerter?.text; return K.satz({ ...f, raeume: r, ...(w ? { woerter: { ...f.woerter, text: Object.fromEntries(Object.entries(w).map(([k, t]) => [k, maske(t)])) } } : {}) }, wer, h, nm);
 }
 /* Was auf dem Blatt steht */
@@ -73,10 +73,10 @@ const ZAHLWORT = { ein: 1, eine: 1, einen: 1, zwei: 2, drei: 3, vier: 4, fünf: 
 const WEG = new Set("war waren saß sass sitzt lag liegt stand steht ist sind befand befanden hat haben sich der die das dem den ein eine einem einer einen genau direkt gerade dort da es gab zusammen gemeinsam von".split(" "));
 /* namen: alle Figuren, denn „über Ben“ heißt „weiter oben als“, „über dem Tisch“ aber direkt darüber */
 function normal(t, name, n, namen = []) {
-  let s = " " + String(t).replace(/<\/?b>|\*\*|__|==/g, "").toLowerCase().replace(/(\d+)\.\s/g, (m, z) => ORDNUNG[z - 1] + "n ").replace(/[.,;:!?„“”"»«()]/g, " ").replace(/\s+/g, " ") + " ";
+  let s = " " + String(t).replace(/<\/?b>|\*\*|__|==/g, "").toLowerCase().replace(/(\d+)\.\s/g, (m, z) => ORDNUNG[z - 1] + "n ").replace(/[.,;:!?„“”"»«()]/g, " ").replace(/\s+/g, " ").replace(/\breihe(n?)\b(?! nach)/g, "zeile$1") + " ";   // „Reihe“ aus älteren Rätseln heißt dasselbe
   const nm = " " + String(name || "").toLowerCase() + " "; if (nm.trim()) s = s.split(nm).join(" § ");
   s = s.replace(/^ (ich|er|sie|es) /, " § ").replace(/ (bin|habe) /g, " war ").replace(/ im /g, " in ").replace(/ am /g, " an ").replace(/ beim /g, " bei ").replace(/ (gleichen|selben|demselben|derselben) /g, " selb ")
-    .replace(/ (reihe|spalte) (\d) /g, (m, w, z) => ` ${ORDNUNG[z - 1]}n ${w} `).replace(/ (\d|eine|zwei|drei|vier) (reihen?|spalten?|personen|person|figuren|figur|kinder|kind) /g, (m, z, w) => ` ${ZAHLWORT[z] || z}x${w.replace(/^person.*/, "figur").replace(/^figuren/, "figur").replace(/^kinder/, "kind").replace(/n$/, "")} `)
+    .replace(/ (zeile|spalte) (\d) /g, (m, w, z) => ` ${ORDNUNG[z - 1]}n ${w} `).replace(/ (\d|eine|zwei|drei|vier) (zeilen?|spalten?|personen|person|figuren|figur|kinder|kind) /g, (m, z, w) => ` ${ZAHLWORT[z] || z}x${w.replace(/^person.*/, "figur").replace(/^figuren/, "figur").replace(/^kinder/, "kind").replace(/n$/, "")} `)
     .replace(/ (oberhalb|höher|über|hinter) (von |vom |als )?/g, " weiter oben als ").replace(/ (unterhalb|tiefer|unter|vor) (von |vom |als )?/g, " weiter unten als ").replace(/ links (von|vom|neben) /g, " weiter links als ").replace(/ rechts (von|vom|neben) /g, " weiter rechts als ").replace(/ weiter (direkt )?weiter /g, " weiter ")
     .replace(/ weiter (oben|unten|links|rechts) als (?=(\S+ )(\S*))/g, (m, w, a, b) => [a.trim(), b, a + b].some(q => namen.includes(q)) || a.trim() === "§" ? m : ` direkt${w} `).replace(/ am rand | an rand | an dem rand /g, " außen ")
     .replace(/ (niemand sonst|sonst keiner|kein anderer) /g, " sonst niemand ").replace(/ letzten /g, ` ${ORDNUNG[n - 1]}n `);
@@ -92,11 +92,11 @@ function andere(f, id, h) {   // übliche andere Wendungen für dieselbe Bedeutu
     case "nur": return [`Nur ${w} war ${d[1]} ${d[2]}`];
     case "neben": return f.woerter?.neben === "seite" ? [`${w} war links oder rechts neben ${d[2]}`, `${w} war rechts oder links neben ${d[2]}`] : [];
     case "zwischen": { const e = K.DING[h[2]]; return [`${w} war zwischen ${e[2]} und ${d[2]}`]; }
-    case "ganz": return [`${w} war ${h[1] === "links" || h[1] === "rechts" ? "ganz am " + h[1] + "en Rand" : h[1] === "oben" ? "in der obersten Reihe" : "in der untersten Reihe"}`];
+    case "ganz": return [`${w} war ${h[1] === "links" || h[1] === "rechts" ? "ganz am " + h[1] + "en Rand" : h[1] === "oben" ? "in der obersten Zeile" : "in der untersten Zeile"}`];
     case "innen": return [`${w} war nicht am Rand`];
     case "in": return [`${w} war ${r.in}`, `${w} war im Raum ${r.name}`];
     case "in2": return [`${w} war ${f.raeume[h[2]].in} oder ${r.in}`, `${w} war entweder ${r.in} oder ${f.raeume[h[2]].in}`, `${w} war entweder ${f.raeume[h[2]].in} oder ${r.in}`];
-    case "reihe": return [`${w} war in Reihe ${h[1] + 1}`, ];
+    case "reihe": return [`${w} war in Zeile ${h[1] + 1}`, ];
     case "spalte": return [`${w} war in Spalte ${h[1] + 1}`];
     case "ohnewand": return [`${w} war an keiner Wand`, `${w} stand nicht an einer Wand`];
     case "zahl": return h[2] ? [`${r.in} waren ${h[2]} Personen`] : [`${r.in} war keiner`, `${r.in} war niemand`];
@@ -160,7 +160,7 @@ function suche(f, { H, grenze = 2, regel = true, knoten = 60000 } = {}) {
 }
 
 /* ---------- Lösungsweg: immer das leichteste Vorgehen, wie ein Mensch mit Stift ----------
-   1 Nur noch ein Feld passt · 2 Alle Felder einer Figur liegen in einer Reihe oder Spalte, oder dort kommt nur noch jemand infrage · 3 zwei Hinweise verbinden, Zahlen in Räumen · 4 zwei oder drei Figuren teilen sich Reihen · 5 die Regel „allein“ oder ausprobieren */
+   1 Nur noch ein Feld passt · 2 Alle Felder einer Figur liegen in einer Zeile oder Spalte, oder dort kommt nur noch jemand infrage · 3 zwei Hinweise verbinden, Zahlen in Räumen · 4 zwei oder drei Figuren teilen sich Zeilen · 5 die Regel „allein“ oder ausprobieren */
 const STUFEN = ["", "Sehr leicht", "Leicht", "Mittel", "Schwer", "Knifflig"], FEIN = ["", "zum Einstieg", "zum Üben", "für Schnelle"];
 /* Welche feinen Stufen es bei n × n Feldern gibt */
 const feinFuer = (stufe, n) => stufe === 1 ? n < 5 ? [1, 2] : n < 6 ? [1, 2, 3] : n < 7 ? [2, 3] : [3] : stufe === 2 ? n < 8 ? [1, 2, 3] : [3] : [];
@@ -168,7 +168,7 @@ const feinFuer = (stufe, n) => stufe === 1 ? n < 5 ? [1, 2] : n < 6 ? [1, 2, 3] 
 const EINFACH = new Set(["in", "auf", "neben", "reihe", "spalte", "ganzlinks", ...K.LAGE]);
 /* Feine Stufe 1 bis 3 innerhalb von „Sehr leicht“ und „Leicht“.
    Sehr leicht: nur einfache Hinweise, und immer hat jemand nur noch ein Feld. Je mehr Figuren von Anfang an feststehen, desto leichter (die anderen brauchen schon eingetragene).
-   Leicht: Dazu kommen ein oder zwei Hinweise mit „oder“ oder über andere Figuren (1), dann bis zu vier davon oder ein Schluss über eine ganze Reihe oder Spalte (2), dann höchstens drei solche Schlüsse oder ein ganz großer Plan (3). Was darüber hinausgeht, ist „Mittel“. */
+   Leicht: Dazu kommen ein oder zwei Hinweise mit „oder“ oder über andere Figuren (1), dann bis zu vier davon oder ein Schluss über eine ganze Zeile oder Spalte (2), dann höchstens drei solche Schlüsse oder ein ganz großer Plan (3). Was darüber hinausgeht, ist „Mittel“. */
 function einstufen(f, H, stufe, S, anfang) {
   if (stufe > 2) return { stufe, fein: 0 };
   const n = f.karte.length, linien = S.filter(s => s.st === 2).length, spaeter = anfang.filter(z => z > 1);
@@ -177,7 +177,7 @@ function einstufen(f, H, stufe, S, anfang) {
 }
 function weg(f, H = alleHinweise(f)) {
   const m = modell(f, H), anfang = m.kand.slice(0, -1).map(zaehl), PA = paare(m), { E, q, L, n } = m, C = m.kand.map(c => [...c]), da = E.map(() => false), S = []; let stufe = 1;
-  const name = i => i === q ? "?" : f.wer[E[i]].n, linie = l => l < n ? `Reihe ${l + 1}` : `Spalte ${l - n + 1}`;
+  const name = i => i === q ? "?" : f.wer[E[i]].n, linie = l => l < n ? `Zeile ${l + 1}` : `Spalte ${l - n + 1}`;
   const enger = (e, neu, st, t) => { if (gleich(neu, C[e])) return false; const raus = liste(ohne(C[e], neu)).map(m.feld); C[e] = neu; S.push({ st, wer: E[e], raus, text: t }); return true; };
   const eins = () => { for (let e = 0; e <= q; e++) if (!da[e] && zaehl(C[e]) === 1) { const i = liste(C[e])[0]; da[e] = true; for (let o = 0; o <= q; o++) if (o !== e) C[o] = und(C[o], PA[e][o][i]); S.push({ st: 1, wer: E[e], feld: m.feld(i), text: `Für ${name(e)} bleibt nur noch ein Feld.` }); return true; } };
   const zweit = () => { for (let l = 0; l < L.length; l++) for (let e = 0; e <= q; e++) if (!da[e] && leer(ohne(C[e], L[l]))) for (let o = 0; o <= q; o++) if (o !== e && enger(o, ohne(C[o], L[l]), 2, `${name(e)} ist sicher in ${linie(l)}. Für ${name(o)} fällt sie weg.`)) { for (let u = 0; u <= q; u++) if (u !== e) C[u] = ohne(C[u], L[l]); return true; }
@@ -190,7 +190,7 @@ function weg(f, H = alleHinweise(f)) {
   };
   const viert = () => { const U = E.map((_, i) => i).filter(e => !da[e]);
     for (const k of [2, 3]) { if (U.length <= k) continue; const wahl = (s, ab) => { if (s.length === k) { for (const o of [0, n]) { const l = []; for (let i = 0; i < n; i++) if (s.some(e => !leer(und(C[e], L[o + i])))) l.push(o + i); if (l.length !== k) continue; const z = l.reduce((a, i) => oder(a, L[i]), NULL());
-        for (const e of U) if (!s.includes(e) && enger(e, ohne(C[e], z), 4, `${s.map(name).join(", ").replace(/, ([^,]*)$/, " und $1")} brauchen ${o ? "die Spalten" : "die Reihen"} ${l.map(i => i - o + 1).join(", ").replace(/, ([^,]*)$/, " und $1")}. Für ${name(e)} fallen sie weg.`)) return true; } return false; }
+        for (const e of U) if (!s.includes(e) && enger(e, ohne(C[e], z), 4, `${s.map(name).join(", ").replace(/, ([^,]*)$/, " und $1")} brauchen ${o ? "die Spalten" : "die Zeilen"} ${l.map(i => i - o + 1).join(", ").replace(/, ([^,]*)$/, " und $1")}. Für ${name(e)} fallen sie weg.`)) return true; } return false; }
         for (let i = ab; i < U.length; i++) if (wahl([...s, U[i]], i + 1)) return true; return false; }; if (wahl([], 0)) return true; } };
   const regel = () => { const raeume = Object.values(m.R), ok = raeume.filter(r => { let s = 0, v = 0; for (let e = 0; e < q; e++) { if (leer(ohne(C[e], r))) s++; if (!leer(und(C[e], r))) v++; } return s <= 1 && v >= 1; });
     if (!da[q] && enger(q, und(C[q], ok.reduce(oder, NULL())), 5, "Das ? kann nur in einem Raum sein, in dem genau eine Figur war.")) return true;
@@ -199,7 +199,7 @@ function weg(f, H = alleHinweise(f)) {
   const probe = () => { const U = E.map((_, i) => i).filter(e => !da[e]).sort((a, b) => zaehl(C[a]) - zaehl(C[b]));
     for (const e of U) for (const i of liste(C[e])) { const N = C.map(c => c), w = da.slice(); N[e] = aus([i]); let bruch = false, los = true;
       while (los && !bruch) { los = false; for (let a = 0; a <= q && !bruch; a++) if (!w[a] && zaehl(N[a]) === 1) { const j = liste(N[a])[0]; w[a] = true; los = true; for (let o = 0; o <= q; o++) if (o !== a && leer(N[o] = und(N[o], PA[a][o][j]))) bruch = true; } if (!bruch) { const u = N.reduce(oder, NULL()); if (L.some(l => leer(und(u, l)))) bruch = true; } }
-      if (bruch) { const [x, y] = xy(m.feld(i)); return enger(e, ohne(C[e], aus([i])), 5, `Ausprobieren: Wäre ${name(e)} in Reihe ${y + 1}, Spalte ${x + 1}, bliebe für jemanden kein Feld.`); } } };
+      if (bruch) { const [x, y] = xy(m.feld(i)); return enger(e, ohne(C[e], aus([i])), 5, `Ausprobieren: Wäre ${name(e)} in Zeile ${y + 1}, Spalte ${x + 1}, bliebe für jemanden kein Feld.`); } } };
   while (!da.every(Boolean)) {
     if (C.some(leer)) return { stufe: 0, schritte: S, fertig: false };
     const ok = eins() || zweit() || dritt() || viert() || regel() || probe(); if (!ok || S.length > 400) return { stufe: 5, schritte: S, fertig: false }; stufe = Math.max(stufe, S[S.length - 1].st);
@@ -218,7 +218,7 @@ function befund(f) {
   const B = [], n = f.karte.length, p = K.plan(fuerKern(f)), dazu = (art, wo, text, o = {}) => B.push({ art, wo, text, ...o }), R = raeumeDa(f), was = f.der ? klein(f.der) : "das Gesuchte", nm = id => id === "?" ? was : f.wer[id].n;
   /* Räume */
   if (R.length < 2) dazu("fehler", 0, "Das Rätsel braucht mindestens zwei Räume.");
-  for (let i = 0; i < n; i++) for (const [w, a] of [["Reihe", 1], ["Spalte", 0]]) if (!p.frei.some(k => xy(k)[a] === i)) dazu("fehler", 0, `In ${w} ${i + 1} ist kein Platz für eine Figur.`, { felder: Array.from({ length: n }, (_, j) => a ? j + "," + i : i + "," + j) });
+  for (let i = 0; i < n; i++) for (const [w, a] of [["Zeile", 1], ["Spalte", 0]]) if (!p.frei.some(k => xy(k)[a] === i)) dazu("fehler", 0, `In ${w} ${i + 1} ist kein Platz für eine Figur.`, { felder: Array.from({ length: n }, (_, j) => a ? j + "," + i : i + "," + j) });
   const namen = {}; for (const r of R) (namen[f.raeume[r].name.trim().toLowerCase()] ||= []).push(r);
   for (const l of Object.values(namen)) if (l.length > 1) dazu("fehler", 0, `Zwei Räume heißen „${f.raeume[l[0]].name}“. Gib einem einen anderen Namen.`);
   for (const r of R) { if (!f.raeume[r].name.trim()) dazu("fehler", 0, "Ein Raum hat noch keinen Namen."); if (teileVon(f, r) > 1) dazu("achtung", 0, `„${f.raeume[r].name}“ besteht aus getrennten Teilen. Das verwirrt beim Lösen.`, { felder: Object.keys(p.raum).filter(k => p.raum[k] === r) }); }
@@ -229,7 +229,7 @@ function befund(f) {
   if (f.personen.length !== n - 1) { steht = false; dazu("fehler", 2, `Ein Plan mit ${n} × ${n} Feldern braucht ${n - 1} Figuren, es sind ${f.personen.length}.`); }
   if (offen.length) dazu("fehler", 2, offen.length === P.length ? "Es ist noch niemand aufgestellt." : `Noch nicht aufgestellt: ${und_(offen.map(nm))}.`);
   for (const id of P) if (f.loesung[id]) { const k = key(f.loesung[id]); ort[id] = k; if (!p.raum[k]) { steht = false; dazu("fehler", 2, `${gross(nm(id))} steht außerhalb des Plans.`, { felder: [k], wer: id }); } else if (!p.frei.includes(k)) { steht = false; dazu("fehler", 2, `${gross(nm(id))} steht auf einem belegten Feld (${M[p.ding[k].name].n}).`, { felder: [k], wer: id }); } }
-  P.forEach((a, i) => { for (const b of P.slice(i + 1)) if (ort[a] && ort[b]) { const [x, y] = xy(ort[a]), [u, v] = xy(ort[b]); if (x === u || y === v) { steht = false; dazu("fehler", 2, `${gross(nm(a))} und ${nm(b)} stehen in derselben ${y === v ? "Reihe" : "Spalte"}.`, { felder: [ort[a], ort[b]] }); } } });
+  P.forEach((a, i) => { for (const b of P.slice(i + 1)) if (ort[a] && ort[b]) { const [x, y] = xy(ort[a]), [u, v] = xy(ort[b]); if (x === u || y === v) { steht = false; dazu("fehler", 2, `${gross(nm(a))} und ${nm(b)} stehen in derselben ${y === v ? "Zeile" : "Spalte"}.`, { felder: [ort[a], ort[b]] }); } } });
   const bu = {}; for (const id of f.personen) (bu[buchstabe(f, id)] ||= []).push(f.wer[id].n);
   for (const [b, l] of Object.entries(bu)) if (!b.trim()) dazu("fehler", 2, "Eine Figur hat noch keinen Namen."); else if (l.length > 1) dazu("fehler", 2, `${und_(l)} beginnen beide mit ${b}. Jede Figur braucht einen eigenen Buchstaben.`);
   if (f.personen.length && !Object.keys(bu).sort().every((b, i) => b === "ABCDEFGHIJ"[i])) dazu("tipp", 2, "Wie im Original wäre es, wenn die Namen der Reihe nach mit A, B, C und so weiter beginnen.", { tun: ["Namen anpassen", "namenAbA"] });
@@ -291,7 +291,7 @@ const flachDing = f => new Set(f.dinge.filter(d => M[d[0]].flach).map(d => art(d
 const DARUNTER = /tisch|stuhl|hocker|bank|bett|liege|koje|matte$|baum|tanne|palme|staude|farn|pilz|schirm|lampe|laterne|scheinwerfer|dusche|schaukel|geruest|trampolin|rutsche|bruecke|tunnel|leiter|wolke|mond|stern|korb$|tor$|stand$|waeschestaender|vogelhaus|zooturm|decke$|deckenhoehle|haengesessel|sessellift/;
 const klingt = (f, h, flach) => !(h[0] === "unter" && DARUNTER.test(h[1]) && /^unter\b/.test(K.wort(f, "unter"))) && !((h[0] === "ueber" || h[0] === "unter") && flach.has(h[1]) && !/^(hinter|vor|oberhalb|unterhalb)\b/.test(K.wort(f, h[0])));
 const NEBEN = /^(neben|linksneben|rechtsneben)$/, schonGesagt = (l, id, h) => l.some(x => x[0] === id && NEBEN.test(h[0]) && NEBEN.test(x[1][0]) && x[1][1] === h[1] && (h[0] === "neben" || x[1][0] === "neben"));   // „links neben dem Stuhl“ und „neben dem Stuhl“ ist zweimal dasselbe
-const ABSTAND = /^(reihen|spalten)$/, LINIE = /^(reihen?|spalten?|ganz|aussen|innen)$/, erstOrt = l => l.sort((a, b) => LINIE.test(a.h[0]) - LINIE.test(b.h[0]));   // Reihe und Spalte zusammen wäre nur Abzählen
+const ABSTAND = /^(reihen|spalten)$/, LINIE = /^(reihen?|spalten?|ganz|aussen|innen)$/, erstOrt = l => l.sort((a, b) => LINIE.test(a.h[0]) - LINIE.test(b.h[0]));   // Zeile und Spalte zusammen wäre nur Abzählen
 const sitztNicht = (f, id, h) => (h[0] === "auf" || h[0] === "ganzlinks") && (f.wer[id].wie || KL[f.wer[id].b] || {}).kl === "rolli2" && K.DING[h[1]][0] !== "war";   // im Rollstuhl sitzt man nicht auf Stühlen
 function leicht(f, stufe, fein, { behalten = true, zeit = 1500 } = {}) {
   const t0 = Date.now(), n = f.karte.length, p = K.plan(fuerKern(f)), gew = gewichte(f, LEICHT[stufe]), flach = flachDing(f), ort = Object.fromEntries([...f.personen, "?"].map(id => [id, key(f.loesung[id])])), gleichH = (a, b) => JSON.stringify(a) === JSON.stringify(b), alt = {}, eins = {}, zwei = {};
@@ -350,7 +350,7 @@ function ergaenze(f, stufe = 2, { behalten = true, zeit = 1500, fein = 2 } = {})
   }
   if (!best) return null; const e = {}; for (const id of f.personen) e[id] = [...alt[id], ...best.neu.filter(x => x[0] === id).map(x => ({ h: x[1] }))]; return { hinweise: e, stufe: best.stufe, fein: best.fein, genau: best.stufe === stufe && (stufe > 2 || best.fein === fein) };
 }
-/* Figuren zufällig aufstellen: jede Reihe und Spalte einmal, eine Figur allein mit dem Gesuchten, nach Möglichkeit noch jemand anders allein. fest: Figuren, die stehen bleiben */
+/* Figuren zufällig aufstellen: jede Zeile und Spalte einmal, eine Figur allein mit dem Gesuchten, nach Möglichkeit noch jemand anders allein. fest: Figuren, die stehen bleiben */
 function aufstellen(f, wunsch = null) {
   const p = K.plan(fuerKern(f)), n = p.n, P = [...f.personen, "?"]; if (P.length !== n) return null; let ersatz = null;
   for (let t = 0; t < 6000; t++) { const s = wuerfeln([...Array(n).keys()]), felder = s.map((x, y) => x + "," + y); if (!felder.every(k => p.frei.includes(k))) continue; const w = wuerfeln(P), l = Object.fromEntries(w.map((id, i) => [id, xy(felder[i])])), g = { ...f, loesung: l }, T = taeter(g); if (T.length !== 1 || (wunsch && T[0] !== wunsch)) continue; ersatz ||= l; if (Object.values(zahlen(g)).filter(v => v === 1).length > 1) return l; }

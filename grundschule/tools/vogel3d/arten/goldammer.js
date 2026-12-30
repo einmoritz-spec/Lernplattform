@@ -15,8 +15,8 @@ const kopf = (o, s, farbe) => {
 };
 module.exports = {
   id: "goldammer", name: "Goldammer", laenge_cm: 16.5,
-  gestalt: { rumpf: [1.18, .84, .87], haltung: 20, kopf: .77, hals: [.35, .38], ruecken: .55, kehle: .5, scheitel: .05, stirn: .06, bein: .95, beindicke: .9 },
-  schwanz: { l: 1.68, b: 1.0, winkel: -52, kerbe: .24 }, fluegel: { l: 1.09, spitz: .12, g: 1.22, hoch: 0.5, fall: -0.12 },
+  gestalt: { rumpf: [1.18, .84, .87], haltung: 14, kopf: 0.82, hals: [0.24, 0.3], ruecken: 0.5, kehle: 1.1, scheitel: .05, stirn: .06, bein: .95, beindicke: .9, nacken: 0.4 },
+  schwanz: { l: 1.68, b: 1.0, winkel: -48, kerbe: .24 }, fluegel: { l: 1.09, spitz: .12, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .84, h: 1.22, b: 1.08, kegel: .68, oben: [98, 94, 98], unten: [156, 150, 148], spitze: [66, 60, 60], spitzeab: .72 },
   auge: { r: .98, iris: [34, 22, 14], ring: [150, 122, 50] }, beinfarbe: [168, 122, 94],
   farben: { ruecken: BR, schulter: [132, 94, 52], buerzel: ROST, oberschwanz: [150, 82, 40], bauch: [234, 196, 8], brust: [190, 142, 14], flanke: [200, 152, 24], steiss: [236, 222, 128], hose: [188, 164, 90], nacken: [142, 130, 56], halsseite: [164, 140, 30], kopf: GE, kehle: [232, 188, 0], wange: [200, 166, 14], ohr: [172, 154, 54], scheitel: [220, 180, 4], stirn: [226, 186, 6], zuegel: [216, 180, 20], ueberauge: [234, 192, 0], augenstrich: [170, 148, 46], kinn: [234, 190, 0], ring: [222, 186, 20] },

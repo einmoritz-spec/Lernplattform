@@ -5,7 +5,7 @@ const feld = (P, x, y) => { let d = 9, innen = false; for (let i = 0, j = P.leng
 const GR = [120, 128, 140], SW = [28, 28, 31], WS = [230, 229, 224], UN = [220, 219, 214];
 module.exports = {
   id: "raubwuerger", name: "Raubwürger", laenge_cm: 24,
-  gestalt: { rumpf: [1.18, .84, .86], haltung: 20, kopf: .86, hals: [.32, .36], ruecken: .55, kehle: .15, scheitel: .02, stirn: .06, bein: .75, beindicke: 1.05 },
+  gestalt: { nacken: .4, rumpf: [1.18, .84, .86], haltung: 12, kopf: .86, hals: [.30, .26], ruecken: .45, kehle: .15, scheitel: .02, stirn: .06, bein: .75, beindicke: 1.05 },
   schwanz: { l: 1.9, b: 1.1, winkel: -40, stufe: .5 }, fluegel: { l: 1.18, spitz: .1, hoch: .55, fall: -.12, g: 1.25 },
   schnabel: { l: .68, h: 1.9, b: 1.15, kegel: .1, bogen: .3, haken: 1, oben: [40, 40, 45], unten: [84, 82, 88], spitze: [26, 25, 28], spitzeab: .55 },
   auge: { r: 1.0, y: AY, iris: [40, 24, 16], ring: [30, 28, 28] }, beinfarbe: [52, 50, 52], krallen: [32, 30, 30],

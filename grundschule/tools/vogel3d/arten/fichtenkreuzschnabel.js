@@ -11,7 +11,7 @@ const gesicht = (farbe, a, hell, braun) => o => { const { dx, dy, auf } = o;
 };
 module.exports = {
   id: "fichtenkreuzschnabel", name: "Fichtenkreuzschnabel", laenge_cm: 16.5,
-  gestalt: { rumpf: [1.16, .88, .92], haltung: 22, kopf: .9, hals: [.24, .24], ruecken: .55, kehle: .5, scheitel: .02, stirn: .02, nacken: .5, bein: .84, beindicke: 1.15, kralle: 1.15 },
+  gestalt: { rumpf: [1.16, .88, .92], haltung: 15, kopf: .9, hals: [0.18, 0.18], ruecken: .55, kehle: 1.1, scheitel: .02, stirn: .02, nacken: 0.45, bein: .84, beindicke: 1.15, kralle: 1.15 },
   schwanz: { l: 1.05, b: 1.0, winkel: -44, kerbe: .48 }, fluegel: { l: 1.26, spitz: .35, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: 1.08, h: 1.8, b: 1.45, kegel: .80, bogen: .34, haken: .7, kreuz: 1.0, oben: [72, 62, 62], unten: [138, 118, 104], rand: [126, 110, 100], spitze: [44, 36, 36], spitzeab: .55 },
   auge: { r: .92, iris: [32, 20, 14], ring: [92, 58, 46] }, beinfarbe: [112, 84, 76],
