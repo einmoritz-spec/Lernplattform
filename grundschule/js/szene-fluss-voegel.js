@@ -14,7 +14,10 @@ let grund = 0;   // Höhe des Bodens in Metern, solange ein Weg über Kies gepla
 const mass = (st, y) => { const F = st.fluss; return klemm((y - F.horizont) / Math.max(.05, F.K.auge - grund), 24, F.scheibe) / 127; };
 const mit = (z, f) => { grund = z; try { return f(); } finally { grund = 0; } };
 /* Schwimmen: Streifen zwischen Horizont (0) und Wasserlinie (1), etwa 3,7 bis 4,4 m weg. Dort liegt kein Stein, und die Leiste mit den Schnellzugriffen steht darüber */
-const zone = [.69, .80], gasse = st => [st.fluss.ort(.385, 4).x, st.fluss.ort(.84, 4).x];
+const zone = [.69, .80], breite = st => [st.fluss.ort(.385, 4).x, st.fluss.ort(.84, 4).x];
+/* Verdeckt die Leiste mit den Schnellzugriffen die Köpfe der Schwimmer (kleine Computerbildschirme), schwimmen sie rechts daneben, dann nur einer */
+const eng = st => { if (st.held) return null; const e = document.querySelector(".st-akt"), b = e?.offsetWidth && e.getBoundingClientRect(), [l, r] = breite(st), x = b && b.right + 26; return b && b.bottom + scrollY > st.wl - 105 && b.top + scrollY < st.wl && r - x > 84 ? [x, r] : null; };
+const gasse = st => eng(st) || breite(st);
 
 /* ---------- Sitzplätze ---------- */
 let amGrund = false;   // die Wasseramsel sitzt oft auf dem Stein ganz vorn und läuft dann vor der Scheibe über den Grund
@@ -84,5 +87,5 @@ function amBach(W, st, m, r, ende, P, ms) {
 }
 /* Gras, Steine und Pflanzen, die näher sind als der Vogel, liegen davor */
 function davor(c, st, h, m, z) { if (h) O().davor(c, st, m.Y || st.fluss.K.f * st.fluss.K.auge * st.fluss.k / Math.max(4, z.y - st.fluss.horizont), h.x0 - 2, h.y0 - 2, h.x1 + 2, h.y1 + 2); }
-return { hier, mass, gasse, zone, plaetze, besuch, wasseramsel, davor };
+return { hier, mass, gasse, eng, zone, plaetze, besuch, wasseramsel, davor };
 })();
