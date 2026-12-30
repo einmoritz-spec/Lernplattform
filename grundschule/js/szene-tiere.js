@@ -258,11 +258,7 @@ function treffer(x, y, r = 8) {
   for (let i = sicht.length - 1; i >= 0; i--) { const s = sicht[i], ein = Math.min(5, (s.x1 - s.x0) * .1), d = Math.hypot(Math.max(s.x0 + ein - x, 0, x - s.x1 + ein), Math.max(s.y0 + ein - (y + w), 0, y + w - s.y1)); if (d <= r && (!best || d < best.d)) best = { id: s.id, f: s.f || undefined, x: (s.x0 + s.x1) / 2, y: s.y0 - w, u: s.y1 - w, d, vorn: false, bf: s.bild, k: s.k, bild: s.m.blatt.img, haltung: /^(sitzen|liegen|gucken|lauschen|maennchen|aufrecht|schwimmen|schauen|atmen)$/.test(s.z.b) ? s.z.b : "ruhe", ganz: s.m.I.f[/^(sitzen|liegen|maennchen|aufrecht|schwimmen|schauen)$/.test(s.z.b) ? s.z.b : "ruhe"], z: { x: s.z.x, y: s.z.y, re: s.z.re, rot: s.z.rot || 0, nass: s.z.nass, sink: s.z.nass ? s.z.sink : 0 }, tiefe: klemm((s.z.y - st.wl) / (st.hoch - st.wl)), untergrund: s.z.rot ? "stamm" : "wiese", m: { b: { n: "tier/" + s.m.name, q: s.m.I.q, L: s.m.I.w }, nur: s.z.rot ? "k" : "", salz: s.m.hang } }; }
   return letzter = best;
 }
-const gross = new Map();
-async function portraet(ziel, id, f) {
-  const mo = Szene.jetzt().getMonth(), n = bildname(id, f || (id === "reh" || id === "hirsch" || id === "wildschwein" ? "m" : ""), mo); let i = gross.get(n); if (!i) { i = new Image(); i.src = PFAD + n + "-p.webp"; gross.set(n, i); } await i.decode();
-  const c = ziel.getContext("2d"), B = ziel.width, H = ziel.height, k = Math.min(B * .88 / i.naturalWidth, H * .88 / i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k; c.imageSmoothingQuality = "high"; c.drawImage(i, (B - w) / 2, (H - h) / 2, w, h);
-}
+const portraet = (ziel, id, f) => Sammlung.bild(ziel, PFAD, bildname(id, f || (id === "reh" || id === "hirsch" || id === "wildschwein" ? "m" : ""), Szene.jetzt().getMonth()));
 window.Sammlung?.quelle?.("tier", { ART, treffer, portraet });
 /* Vor wem die Vögel am Boden auffliegen: Fuchs, Marder und die Großen im Gehen. Von und bis in ms, siehe SzVoegel.stoerer */
 function stoert(von, bis) {
