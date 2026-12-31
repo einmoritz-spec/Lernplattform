@@ -107,7 +107,7 @@ void main(){float f=a.y,L=iA.w,B=iD.w;vec3 d=iD.xyz,n=iN.xyz,q=cross(n,d);float 
   vec3 r=iA.xyz+d*L*f+n*iN.w*L*f*f+q*se*(x+iF.x*L*f*f)-n*(a.x*a.x*B*.16+.0*f);vec3 t=normalize(d+n*2.*iN.w*f+q*se*2.*iF.x*f);vN=normalize(cross(t,q*se)*se*-1.+0.*n);vN=normalize(n-d*2.*iN.w*f+q*se*a.x*.30);vD=t;vP=r;u=a;vE=iE;vF=iF;vL=L;vec4 s=uL*vec4(r,1.);vS=s.xyz*.5+.5;gl_Position=uTief>.5?s:uV*vec4(r,1.);}`;
 const F_BAND = `#version 300 es
 precision highp float;in vec2 u;in vec3 vN,vD,vP,vS;flat in vec4 vE,vF;in float vL;out vec4 o;uniform float uTief;${FARBE}${LICHT}
-const vec3 DU=vec3(0.044,0.031,0.023),BR=vec3(0.086,0.062,0.048),HE=vec3(0.304,0.213,0.149),SW=vec3(.012,.010,.009),WE=vec3(.80,.74,.64),CR=vec3(.60,.47,.32);
+const vec3 DU=vec3(.047,.031,.021),BR=vec3(.094,.062,.043),HE=vec3(0.304,0.213,0.149),SW=vec3(.012,.010,.009),WE=vec3(.80,.74,.64),CR=vec3(.60,.47,.32);
 float band(float y,float n,float b,float z){float s=y*n+z*.15,w=fwidth(s)+.06,k=abs(fract(s)-.5);return smoothstep(b*.5+w,b*.5-w,k);}
 void main(){float g=vE.x,x=u.x,ax=abs(x),y=u.y,z=vE.w,i=vE.y,ar=vE.z,falt=vF.y;
   /* Umriss */float rd=g<.5?.30:g<1.5?.24:g<2.5?.42:g<3.5?.45:g<4.5?.13:.35,pr=(.30+.70*smoothstep(0.,.16,y))*sqrt(max(0.,1.-pow(max(0.,(y-1.+rd)/rd),2.4)));

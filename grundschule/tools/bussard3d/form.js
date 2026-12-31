@@ -6,6 +6,8 @@
 "use strict";
 const fs = require("fs"), path = require("path"), { V, klemm, mi, auf, zufall } = require("./rechnen.js"), K = require("./koerper.js"), Kopf = require("./kopf.js"), GF = require("./gefieder.js");
 const zz = zufall(20261231);
+/* Was die App von jedem großen Vogel wissen will (js/nah-vogel3d.js, js/vogelschau-buehne.js), im Maß der App: mcm Einheiten je cm */
+const mcm = .2207, e = x => +(x * mcm).toFixed(4), APP = { gross: 1, bau: "greif", mcm, box: [[e(-25.6), e(12.6)], [e(-2.4), e(36.9)]], mitte: [0, e(20.7), 0], stand: [e(-.4), 0, e(3.5)], fluegel: { spann: e(61) }, schwanz: { l: e(21), spiess: 0 }, wesen: { gleiten: .8, gewichte: { ruetteln: 1 } } };
 /* ---------- Haut: Netz aus dem Abstandsfeld ---------- */
 function netz(f, kiste, h) {
   const N = kiste.map(k => Math.ceil((k[1] - k[0]) / h) + 1), O = kiste.map(k => k[0]), I = (i, j, k) => (k * (N[1] + 1) + j) * (N[0] + 1) + i, W = new Float32Array((N[0] + 1) * (N[1] + 1) * (N[2] + 1));
@@ -39,7 +41,7 @@ function backe() {
   }
   const hB = Buffer.alloc(haut.P.length * 16), dB = Buffer.alloc(Math.ceil(haut.D.length / 2) * 4); haut.P.forEach((p, i) => { const n = normal(p), q = V.p(p, n, -.16), c = p[0] > 9 && Math.abs(p[1] - K.spalt(p[0])) < .22 ? [150, 66, 58] : GF.farbe(p, n, auge, () => .5).c, [a, b, w] = K.knochen(p), o = i * 16; q.forEach((x, k) => hB.writeInt16LE(i16(x * 800), o + k * 2)); hB.writeUInt8(a, o + 6); hB.writeUInt8(u8(w * 255), o + 7); n.forEach((x, k) => hB.writeInt8(i8(x), o + 8 + k)); hB.writeUInt8(b, o + 11); c.forEach((x, k) => hB.writeUInt8(u8(x * .8), o + 12 + k)); hB.writeUInt8(u8(schatten(p, n) * 255), o + 15); }); haut.D.forEach((x, i) => dB.writeUInt16LE(x, i * 2));
   const fB = Buffer.alloc(fest.P.length * 40); fest.P.forEach((p, i) => [...p, ...fest.N[i], ...fest.C[i].map(x => x / 255), fest.K[i]].forEach((x, k) => fB.writeFloatLE(x, i * 40 + k * 4))); const eB = Buffer.alloc(Math.ceil(fest.D.length / 2) * 4); fest.D.forEach((x, i) => eB.writeUInt16LE(x, i * 2));
-  const kopf = { bussard: 1, id: "maeusebussard", name: "Mäusebussard", laenge_cm: 54, mcm: 1, nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: K.SK };
+  const kopf = { bussard: 1, id: "maeusebussard", name: "Mäusebussard", laenge_cm: 54, spannweite_cm: 122, ...APP, nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: K.SK };
   let kt = Buffer.from(JSON.stringify(kopf, (k, x) => typeof x === "number" ? Math.round(x * 1e4) / 1e4 : x)); while (kt.length % 4) kt = Buffer.concat([kt, Buffer.from(" ")]); const l = Buffer.alloc(4); l.writeUInt32LE(kt.length); const aus = Buffer.concat([l, kt, ...puffer, hB, dB, fB, eB]);
   const ziel = process.env.DATEN || path.join(__dirname, "daten"); fs.mkdirSync(ziel, { recursive: true }); fs.writeFileSync(path.join(ziel, "bussard.bin"), aus); console.log("Federn", puffer.length, "Haut", haut.P.length, "Schnabel", fest.P.length, "KB", Math.round(aus.length / 1024));
 }

@@ -10,7 +10,7 @@ function strich(p, n, A) {
   /* Bauchfedern fallen etwas nach unten */ if (w.v < 0 && w.u > 1.5) d = V.p(d, [0, -.25, 0]); if (w.bein > 0) d = V.mi(d, V.e(V.p(K.SK.FERSE.map((x, i) => i === 2 ? x * Math.sign(p[2] || 1) : x), [K.SK.KNIE[0], K.SK.KNIE[1], K.SK.KNIE[2] * Math.sign(p[2] || 1)], -1)), w.bein); if (w.bein > 0) d = V.p(d, [-.1, -.7, 0], w.bein * auf(.1, .8, w.t));
   const e = [p[0] - A.ort[0], p[1] - A.ort[1], p[2] - Math.sign(p[2] || 1) * A.ort[2]], l = V.l(e); d = V.p(V.e(d), V.e(e), .8 * auf(1.9, .8, l) * auf(.75, .1, e[1] / l)); return V.e(V.p(d, n, -V.k(d, n)));
 }
-const DUNKEL = [62, 51, 44], BRAUN = [94, 77, 65], HELL = [142, 116, 90], CREME = [222, 206, 180], WEISS = [238, 232, 218], ROST = [120, 101, 84];
+const DUNKEL = [65, 50, 41], BRAUN = [100, 77, 61], HELL = [142, 116, 90], CREME = [222, 206, 180], WEISS = [238, 232, 218], ROST = [120, 101, 84];
 /* Weg entlang der Achse in cm, damit die Bauchbänder benachbarter Federn aneinander anschließen */
 const BAND = 1 / .82, weg = p => { const { s } = wo0(p), x = (p[0] - s.c[0]) * s.t[0] + (p[1] - s.c[1]) * s.t[1]; return tafel([[0, 0], [1, 2.8], [2, 6.4], [3, 10.5], [4, 15.2], [5, 19.6], [6, 23.4], [8, 28.7]], s.u) + x; }, wo0 = p => ({ s: K.lage(p) });
 const quer = p => { const s = -weg(p) * BAND + (rausch(p[0] * .5, p[1] * .5 + 7, p[2] * .5 + 20) - .5) * 1.3; return 2 + (s - Math.floor(s) - .5) * .8; };

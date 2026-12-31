@@ -14,7 +14,7 @@ function kopffarbe(p, n, A, z, r) {
   const hof = auf(1.45, 1.0, a) * (1 - strich); c = V.mi(c, [120, 110, 102], hof * .7); if (hof > .3) { typ = 0; randb = 0; }
   const hell = Math.max(zuegel, wange * .5); c = V.mi(c, V.mi([92, 83, 77], V.mi([134, 126, 119], [174, 166, 157], auf(1.4, 3, x)), z * (.6 + .4 * auf(.6, -.4, y))), hell * .85); if (hell > .35) { typ = 0; randb = 0; franse = .95; breit = .17; heb = .15; }
   /* Stirn: helle Ansätze an der Wachshaut */ const stirn = auf(2.5, 3.1, x) * auf(.3, .8, y); c = V.mi(c, [176, 160, 146], stirn * (z > .5 ? .7 : .15));
-  /* Fotos kühler: Rot herausnehmen */ const kuehl = c => { const k = klemm((c[0] - c[2]) / c[0] * 3.2); return [c[0] * (1 - .05 * k), c[1] * (1 + .035 * k), c[2] * (1 + .07 * k)]; }; c = kuehl(c); rand = kuehl(rand); mc = kuehl(mc);
+  /* Fotos kühler: Rot herausnehmen */ const kuehl = c => { const k = klemm((c[0] - c[2]) / c[0] * 3.2); return [c[0] * (1 - .02 * k), c[1] * (1 + .012 * k), c[2] * (1 + .02 * k)]; }; c = kuehl(c); rand = kuehl(rand); mc = kuehl(mc);
   return { c, rand, randb, typ, mc, w, franse, breit, heb, kehle: kinn };
 }
 module.exports = { kopffarbe };
