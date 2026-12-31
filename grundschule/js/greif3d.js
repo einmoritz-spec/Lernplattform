@@ -91,7 +91,7 @@ void main(){if(vP.y<uWasser)discard;float x=u.x,ax=abs(x),y=u.y,z=vE.x,fr=vE.z;
   else if(t>1.5&&t<2.5){/* Querbänder, leicht gebogen */float s=(y-.55)*vE.y-ax*ax*.55+(vM.w-t)*1.25+(ra1(x*3.,z*40.)-.5)*.22;m=smoothstep(-.25,.65,sin(s*6.2832))*(.72+.28*hs(vec2(z,4.)));}
   else if(t>2.5&&t<3.5){m=smoothstep(1.,.7,length(vec2(x*1.8,(y-.72)/.16)));}
   c=mix(c,vM.rgb,m);float ra=max(smoothstep(1.-vR.a*2.1,1.-vR.a*.7,r),smoothstep(1.-vR.a*1.2,1.-vR.a*.35,y));/* Brustfeder: heller Strich an den Kanten, eine Seite stärker */if(tr>.5)ra=smoothstep(vR.a*1.5,vR.a*.7,(pr-ax)*(x*(z-.5)>0.?1.:2.2))*smoothstep(.3,.65,y);c=mix(c,vR.rgb,ra*step(.01,vR.a));
-  c*=mix(1.,.55,smoothstep(.07,.02,ax)*smoothstep(.95,.3,y)*(1.-fr)*lod);c*=st*mix(.50,1.06,smoothstep(.12,.72,y));
+  c*=mix(1.,${(Q.ansatz?.1+.9*Q.ansatz:.55).toFixed(2)},smoothstep(.07,.02,ax)*smoothstep(.95,.3,y)*(1.-fr)*lod);c*=st*mix(${(Q.ansatz||.5).toFixed(2)},1.06,smoothstep(.12,.72,y));/* ansatz: Helligkeit am Federgrund, bei weißen Vögeln höher, sonst wirken sie gesprenkelt */
   vec3 V=normalize(uAuge-vP),N=normalize(mix(normalize(vN),normalize(vG),.35+.3*fr));if(dot(N,V)<-.3)N=-N;vec3 T=normalize(vD+cross(vG,vD)*x*.7);float nl=dot(N,uSonne),th=dot(T,uSonne),s=schat(vS,.0045),di=mix(clamp((nl+.25)/1.25,0.,1.),clamp(nl+.3,0.,1.)*sqrt(max(0.,1.-th*th)),.35*fr);
   vec3 li=(uSF*di*s+(mix(uBoden,uHimmel,N.y*.5+.5)*1.45+fuell(N,V)))*mix(.35,1.,vC.a);float ri=pow(1.-abs(dot(normalize(vG),V)),3.);li+=uHimmel*ri*.35*vC.a;vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),36.)*max(0.,nl)*s;
   o=vec4(ton(c*li+uSF*${v3(GLZ)}*gl*.022*(1.-fr*.6)*st),al);}`;

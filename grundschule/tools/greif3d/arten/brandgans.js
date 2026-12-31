@@ -28,7 +28,7 @@ return gans({
   /* kurzer Schnabel mit eingesattelter Firste und leicht aufgeworfener Spitze */
   schnabelform: { x: 9.0, lang: 6.4, ab: 9.6, kante: [[0, -.05], [.4, -.65], [.75, -.95], [1, -.85]], oben: [[0, 2.2], [.2, 1.55], [.45, .72], [.7, .48], [.9, .55], [1, .4]], unten: [[0, 1.05], [.35, .7], [.7, .42], [1, .25]], breit: [[0, 1.35], [.35, 1.15], [.7, 1.3], [1, 1.2]] },
   schnabelfarbe: ({ t, h, w }) => t > .93 && w < .4 && h > .4 ? S : V.mi(ROT, [170, 34, 44], auf(.6, 1, h) * .25 + (schl ? auf(.6, 1, t) * .3 : 0)),
-  kuppeln: schl ? [] : [{ m: [10.35, 33.7, 0], r: [1.55, .72, .62], w: .66, farbe: ROT }],
+  kuppeln: schl ? [] : [{ m: [9.75, 33.75, 0], r: [1.25, .95, .75], w: .1, farbe: ROT }],
   fluegel: { hand: [28, 28, 30], spiegel: [26, 92, 66], deck: WEISS, klein: WEISS, schulter: WEISS, marke: [26, 25, 27], art1: WEISS, schirm: [106, 56, 32], buerzel: WEISS, schwanz: WEISS, ende: [30, 28, 28] }
 }, kleid);
 };

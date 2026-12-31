@@ -35,7 +35,7 @@ const glsl = (T, o = {}) => ({
   else c=K_DE*.9;
   ${o.schuppe ? "if(g>1.5&&g<2.5)c=mix(c,K_HS*.6,smoothstep(.80,.93,kr));" : ""}
 `,
-  schaft: [.22, .20, .18], bauch: o.bauch || [.62, .57, .48], lid: o.lid || [[.008, .012, .012], [.012, .030, .026]], glanz: o.glanz || [1, 1, 1], hornglanz: .6,
+  schaft: [.22, .20, .18], bauch: o.bauch || [.62, .57, .48], lid: o.lid || [[.008, .012, .012], [.012, .030, .026]], glanz: o.glanz || [1, 1, 1], hornglanz: .6, ansatz: .7,
   rund: [.26, .30, .40, .42, .34, .40], kerbe: [1, 1, .5, .7, 1], atem: [18, 11]
 });
 module.exports = (kleid, a) => {

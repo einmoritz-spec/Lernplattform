@@ -41,7 +41,8 @@ const kopf0 = S.schaedel ? p => S.schaedel(p, { kugel, kegel, weich, KB, gB }) :
   d = weich(d, kegel(p, [8.6, 32.35, 0], [SB.ab + .1, 32.25, 0], 1.75, Math.max(.7, gB(.1) * .98))[0], .9);
   for (const k of S.kopfkugeln || []) d = weich(d, kugel(k.m[2] ? q : p, k.m, k.r, k.w || 0), k.k || 1.2);
   return -weich(-d, kugel(q, [AO[0] + .25, AO[1] - .05, 3.05 * b], [1.2, .75, .75], 0), .6); };
-const kopf = p => KK * kopf0(L(p));
+/* der Schädel endet kurz hinter dem Schnabelansatz, weiter vorn wüchsen keine Federn und die nackte Haut schaute heraus */
+const kopf = p => { const l = L(p), d = kopf0(l), v = AB + .55 - l[0]; return KK * (v > 3 ? d : -weich(-d, v, .5)); };
 const KU = (S.kuppeln || []).map(k => ({ w: 0, ...k })), inKuppel = (l, r = 1) => KU.some(k => kugel(l, k.m, k.r.map(x => x * r), k.w) < 0);
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - .6, SK.KNIE[1] + .4, SK.KNIE[2] * s * .92], [SK.FERSE[0] + .3, SK.FERSE[1] + .5, SK.FERSE[2] * s], (S.schenkel || 2.0), .72 * (S.lauf || 1));
 const HY = KM[1] - 6.2 * KK, genau = p => { let d = rumpf(p); if (p[1] > HY && p[0] > KM[0] - 8 * KK) d = weich(d, kopf(p), 1.6); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.3); return d; };

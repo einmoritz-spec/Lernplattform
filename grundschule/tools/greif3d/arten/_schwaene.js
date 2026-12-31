@@ -25,7 +25,7 @@ const achse = [[-19, 17.6, 1.0, 1.3, 1.7], [-15.6, 16.4, 3.0, 3.4, 3.9], [-10.6,
 const sc = schwimmer({
   farbe, saat: A.saat, gruendelt: true, achse, kopfmitte: KM, kopf: KK, kopfneig: kn, halsdick: A.halsdick || .8, federn: .9, kopfbreit: A.kopfbreit || .88,
   /* Kopf, Hals, Brust und Flanken: winzige Federn, so bleibt die Haut samtig glatt (längere zeigen ihre dunklen Ansätze als Sprenkel) */
-  laenge: ({ u, v, L, kopf }) => kopf > .5 ? Math.min(L, .42) : u > 1.6 || v < .2 && u > 1 ? .46 : L,
+  laenge: ({ u, v, L, kopf }) => kopf > .5 ? Math.min(L, .55) : u > 5.6 ? .8 : u > 1.6 || v < .2 && u > 1 ? 1.25 : L,
   schwanzrichtung: [-.90, .44], schwanz: 8.0, federzahl: 18, schwanzbreit: 1.3, stufe: .10,
   flanke: { m: [-2.5, 12.6, 3.8], r: [12.5, 6.2, 5.6] },
   sk: { HALS_LANG: true, HALS_A: HA, HALS_TA: TA, HALS_TH: TH, HALS_GRIFF: GR, HALS_H: HH },
@@ -55,12 +55,12 @@ const glsl = {
   else if(g<2.5){c=mix(WE,WS,h1*.45);c=mix(c,WW,smoothstep(.7,1.,h1)*.18);c=mix(c,WE*1.06,smoothstep(.7,.96,kr)*.6);}
   else c=mix(WE,WS,hs(vec2(z,5.))*.6);
 `,
-  schaft: [.62, .58, .50], bauch: [.62, .58, .50], lid: [[.25, .22, .18], [.5, .46, .4]], glanz: [.5, .5, .5], hornglanz: .5,
+  schaft: [.62, .58, .50], bauch: [.62, .58, .50], lid: [[.25, .22, .18], [.5, .46, .4]], ansatz: .84, glanz: [.5, .5, .5], hornglanz: .5,
   rund: [.26, .30, .40, .42, .34, .40], kerbe: [1, 1, .5, .7, 1], atem: [18, 11]
 };
 sc.ansichten.halsfuss = [0, 8, [HA[0] + 1, HA[1] + 1, 0], 9, sc.ansichten.flugs[4]];
 sc.ansichten.flugs = [0, 4, [5, sc.ansichten.flugs[2][1], 0], 33, sc.ansichten.flugs[4]];
 /* die winzigen Federn brauchen keinen dichten Stand, die Haut dazwischen hat dieselbe Farbe: hält die Federzahl im üblichen Rahmen */
-{ const ab = sc.GF.abstand; sc.GF.abstand = (p, ...x) => ab(p, ...x) * 2.3; }
+{ const ab = sc.GF.abstand; sc.GF.abstand = (p, ...x) => ab(p, ...x) * 1.7; }
 return { name: A.name, laenge_cm: 150, spannweite_cm: A.spannweite_cm, mcm: .0846, fein: 550, ...sc, glsl };
 };

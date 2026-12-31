@@ -43,7 +43,7 @@ return { name: "Eiderente", laenge_cm: erpel ? 63 : 60, spannweite_cm: 100, mcm:
     achse: [[-14.5, 14.4, 1.7, 2.3, 2.7], [-11.2, 13.9, 3.6, 4.4, 5.0], [-6.6, 13.5, 5.8, 6.8, 7.2], [-1, 13.6, 7.2, 8.0, 8.2], [4.6, 14.6, 7.4, 8.2, 8.0], [9.2, 17.4, 6.4, 7.0, 6.6], [12.1, 21.4, 4.7, 4.7, 4.7], [13.2, 25.0, 3.7, 3.7, 3.7]],
     laenge: ({ p, kopf, L }) => !kleid && kopf < .5 && (Math.abs(p[1] - linie(p[0])) < .7 || Math.abs(fleck(p) - 1) < .3) ? Math.min(L, .85) : L,
     /* Stirnlappen: der Schnabel läuft beiderseits weit in die Stirn hinauf */
-    kuppeln: [1, -1].map(s => ({ m: [9.7, 34.28, s * 1.0], r: [2.0, .48, .5], w: -.45, farbe: erpel ? [160, 162, 130] : [80, 78, 66] })),
+    kuppeln: [1, -1].map(s => ({ m: [9.5, 34.05, s * .95], r: [1.9, .5, .42], w: -.62, farbe: erpel ? [160, 162, 130] : [80, 78, 66] })),
     /* Keil: flacher Scheitel hinten hoch, von dort gerade zur Schnabelspitze */
     schaedel: (p, { kugel, kegel, weich, KB }) => { const q = [p[0], p[1], Math.abs(p[2])];
       let d = kugel(p, [5.2, 33.55, 0], [3.7, 2.7, 2.6], -.06); d = weich(d, kugel(p, [6.0, 31.9, 0], [3.5, 2.8, 2.75], -.05), 1.4);
