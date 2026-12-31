@@ -33,7 +33,7 @@ function backe() {
   const i8 = x => Math.max(-127, Math.min(127, Math.round(x * 127))), u8 = x => Math.max(0, Math.min(255, Math.round(x))), i16 = x => Math.max(-32767, Math.min(32767, Math.round(x))), FB = 36, puffer = [];
   for (const [p, L0] of [...FE, ...GF.reihen(feld, normal)]) {
     const eigen = L0 && L0.d, n = eigen ? L0.n : normal(p); let d = eigen ? L0.d : GF.strich(p, n, auge); if (!eigen) d = V.e(V.p(d, V.x(n, d), (zz() - .5) * .28)); const L = eigen ? L0.L : L0 * (.88 + zz() * .26), sicht = eigen ? V.p(p, d, L * .6) : (q => V.p(q, normal(q), -feld(q)))(V.p(p, d, L * .55)), f = { ...GF.farbe(sicht, normal(sicht), auge, zz), ...(eigen ? L0.f : {}) }, [a, b, w] = K.knochen(p);
-    const fall = eigen ? L0.fall || 0 : klemm(feld(V.p(p, d, L * .85)) / L, -.35, .8), h = 1 + (zz() - .5) * .16, B = Buffer.alloc(FB); let o = 0;
+    const fall = eigen ? L0.fall || 0 : f.fall ?? klemm(feld(V.p(p, d, L * .85)) / L, -.35, .8), h = 1 + (zz() - .5) * .16, B = Buffer.alloc(FB); let o = 0;
     for (const x of [p[0] * 800, p[1] * 800, p[2] * 800, L * 2500]) { B.writeInt16LE(i16(x), o); o += 2; } for (const x of [...n, fall, ...d, zz() * 2 - 1]) B.writeInt8(i8(x), o++);
     for (const x of [...f.c.map(x => x * h), schatten(p, n) * 255, ...(f.rand || f.c), (f.randb || 0) * 255, ...(f.mc || f.c), (f.typ || 0) * 25, (f.w || 0) * 25, a, b, w * 255, (f.breit ?? .42) * 255, (f.franse ?? .4) * 255, (f.kehle || 0) * 255, (f.heb ?? .3) * 255]) B.writeUInt8(u8(x), o++); puffer.push(B);
   }

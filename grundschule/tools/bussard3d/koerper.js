@@ -2,7 +2,7 @@
 "use strict";
 const { klemm, mi, auf, V, kurve } = require("./rechnen.js");
 /* Achse vom Schwanzansatz bis zum Hinterkopf: [x, y, Halbmesser oben (Rücken), unten (Bauch), seitlich] */
-const ACHSE = [[-12.4, 11.9, 1.5, 1.7, 2.1], [-10, 13.4, 2.8, 3.0, 3.5], [-7, 15.3, 4.3, 4.3, 5.0], [-3.6, 17.7, 5.6, 5.5, 6.2], [0, 20.7, 6.2, 6.4, 6.9], [2.9, 24, 5.6, 6.2, 6.6], [4.7, 27.4, 4.5, 4.9, 5.2], [5.6, 30.2, 3.8, 3.9, 4.1], [6.2, 32.4, 3.4, 3.4, 3.6]];
+const ACHSE = [[-12.4, 11.9, 1.5, 2.8, 2.2], [-10, 13.4, 2.8, 4.5, 3.6], [-7, 15.3, 4.3, 6.0, 4.9], [-3.6, 17.7, 5.6, 6.8, 6.0], [0, 20.7, 6.8, 6.9, 6.7], [2.9, 24, 7.0, 6.5, 6.5], [4.7, 27.4, 6.1, 4.9, 5.4], [5.6, 30.2, 5.0, 3.9, 4.4], [6.2, 32.4, 3.8, 3.4, 3.6]];
 const N = 90, S = [...Array(N + 1)].map((_, i) => { const u = i / N * (ACHSE.length - 1), a = kurve(ACHSE, u), b = kurve(ACHSE, Math.min(ACHSE.length - 1, u + .01)), c = kurve(ACHSE, Math.max(0, u - .01)), t = V.e([b[0] - c[0], b[1] - c[1], 0]); return { u, c: a, t, n: [-t[1], t[0], 0] }; });
 /* Gelenke. HALS: Hals von A (Rumpf) bis H (Schädel), in js/bussard3d.js als Bogen nachgerechnet */
 const SK = { HUEFTE: [-2.2, 15.4], KNIE: [-.6, 13.6, 4.5], FERSE: [-4.1, 6.7, 3.9], FUSS: [-.4, .75, 3.5], HALS_A: [2.9, 24], HALS_TA: [.50, .866], HALS_H: [6, 31.6], HALS_TH: [.28, .96], SCHWANZ: [-11.6, 12.3], KIEFER: [9.6, 32.2], SCHNABEL: [12.6, 30.2] };
@@ -11,7 +11,7 @@ const kegel = (p, a, b, r0, r1) => { const ab = V.p(b, a, -1), q = V.p(p, a, -1)
 const weich = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 const rumpf = p => { let d = 1e9; for (const s of S) { const x = p[0] - s.c[0], y = p[1] - s.c[1], a = x * s.t[0] + y * s.t[1]; if (Math.abs(a) > 7 && d < 3) continue; const b = x * s.n[0] + y * s.n[1], rb = b > 0 ? s.c[2] : s.c[3], rz = s.c[4], ra = Math.min(rb, rz) * .8, k0 = Math.hypot(a / ra, b / rb, p[2] / rz), k1 = Math.hypot(a / ra ** 2, b / rb ** 2, p[2] / rz ** 2), e = k1 < 1e-6 ? -ra : k0 * (k0 - 1) / k1; if (e < d) d = e; } return d; };
 const kopf = require("./kopfform.js")({ kugel, kegel, weich });
-const bein = (p, s) => kegel(p, [SK.KNIE[0] - .2, SK.KNIE[1] + .6, SK.KNIE[2] * s * .92], [SK.FERSE[0] + .35, SK.FERSE[1] + .15, SK.FERSE[2] * s], 3.1, 1.15);
+const bein = (p, s) => kegel(p, [SK.KNIE[0] - 1.2, SK.KNIE[1] + .6, SK.KNIE[2] * s * .90], [SK.FERSE[0] - .5, SK.FERSE[1] + .2, SK.FERSE[2] * s], 3.3, 1.75);
 const genau = p => { let d = rumpf(p); if (p[1] > 26) d = weich(d, kopf(p), 1.6); if (p[1] < 20) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.5); return d; };
 /* Das Feld einmal auf ein Raster gerechnet (halber Vogel genügt), danach wird nur noch abgelesen */
 const KISTE = [[-15, 13], [3.5, 38.5], [-9.5, 9.5]], RH = .3, RN = [Math.ceil(30 / RH) + 2, Math.ceil(37 / RH) + 2, Math.ceil(10.5 / RH) + 2], RO = [-16, 2.5, 0]; let R = null;
