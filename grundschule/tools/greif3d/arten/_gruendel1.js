@@ -13,11 +13,12 @@ const braun = P => o => {
   }
   /* heller Keil seitlich am Schwanz (Krickenten-Weibchen) */
   if (P.keil && u < 2 && teil !== "ruecken" && teil !== "buerzel" && (u < .5 ? teil === "steiss" && q > .5 : v > -.5 + .1 * u && v < .08 - .1 * u)) return { c: P.keil, typ: 0, franse: .35, breit: .4, heb: .06 };
-  if (teil === "steiss" || teil === "buerzel") return { c: V.mi(teil === "steiss" && P.heck && q > .75 ? P.heck : HE, P.mittel, z * .5), typ: 1, mc: DU, w: 1.1, rand: SA, randb: .1, franse: .3, breit: .42, heb: .06 };
-  if (teil === "ruecken") return { c: V.mi(DU, P.mittel, z * .5), typ: 0, rand: V.mi(SA, P.mittel, z), randb: .2, franse: .3, breit: .44, heb: .1 };
-  if (teil === "hose") return { c: V.mi(HE, SA, z), typ: 1, mc: DU, w: 1, franse: .7, breit: .34, heb: .16 };
-  const bauch = auf(-.45, -.85, v), c = V.mi(V.mi(P.mittel, HE, .25 + .75 * z), P.bauch || SA, bauch * .75);
-  return { c, typ: z > .12 + .35 * bauch ? 1 : 0, mc: V.mi(DU, P.mittel, z * .5), w: 1 + .3 * auf(3.5, 6, u), rand: SA, randb: .14, franse: .35, breit: .46, heb: .12 };
+  /* dunkle Federmitte mit hellem Saum: Schuppen, zum Bauch hin heller und glatter */
+  const feder = (mitte, saum, randb, breit) => ({ c: mitte, typ: 0, rand: saum, randb, franse: .3, breit, heb: .08 });
+  if (teil === "steiss" || teil === "buerzel") return feder(V.mi(teil === "steiss" && P.heck && q > .75 ? P.heck : DU, P.mittel, z * .6), V.mi(SA, P.mittel, .3), .24, .4);
+  if (teil === "ruecken") return feder(V.mi(DU, P.mittel, z * .25), V.mi(SA, P.mittel, .45), .2, .44);
+  const bauch = auf(-.5, -.9, v);
+  return feder(V.mi(V.mi(DU, P.mittel, .2 + .4 * z), P.bauch || SA, bauch * .8), V.mi(SA, HE, .4 + .4 * z), .34, .36);
 };
 
 /* Flügel, Schultern, Schwanz. F: hs Handschwingen, deck, spiegel [zwei Farben], vorn/hinten Binden (Farbe), schulter (GLSL), schirm, schwanz, buerzel, unter */
@@ -32,22 +33,28 @@ const glsl = (F, mehr) => ({
     else if(ar>9.5){c=${F.buerzel};}
     else if(ar<1.5)c=mix(HS*1.1,HS*.85,y);
     else if(ar<2.5){c=DE;c=mix(c,VB,smoothstep(.58,.64,y));}
-    else{c=mix(DE,BD,.4+.6*h1);c=mix(c,RA,smoothstep(.82,.97,kr)*.2);}}
+    else{c=mix(DE,BD,.4+.6*h1);c=mix(c,RA,smoothstep(.82,.97,kr)*.2);${F.vorderfl || ""}}}
   else if(g<3.5)c=mix(WE*.86,WE*.72,hs(vec2(z,5.)));
   else if(g<4.5){${F.schwanz}}
   else c=mix(HS,DE,.4);
 `,
   schaft: [.30, .26, .20], rund: [.26, .30, .40, .42, .34, .40], kerbe: [1, 1, .5, .7, 1], atem: [18, 11], ...mehr
 });
-const SCHULTER_BRAUN = "c=mix(RU,DU,h1*.6);float s1=abs(ax/max(pr,.05)-.45)+abs(y-.55)*.6;c=mix(c,RA*.9,smoothstep(.22,.10,s1)*.7);c=mix(c,RA,smoothstep(.76,.92,kr));";
+const SCHULTER_BRAUN = "c=mix(DU,RU,h1*.6);c=mix(c,mix(RU,RA,.6),smoothstep(.84,.95,kr));";
 const SCHWANZ_BRAUN = "c=mix(RU*1.1,RA,smoothstep(.55,.85,r));c=mix(c,RA,smoothstep(.2,.0,abs(fract(y*3.)-.5)-.18)*.4);";
 /* Abstand eines Kopfpunkts (vom Auge aus) zu einem Linienzug [[x, y], …], dazu die Lage 0 bis 1 daran */
 function zug(x, y, P) {
   let d = 1e9, t = 0; for (let i = 1; i < P.length; i++) { const [ax, ay] = P[i - 1], bx = P[i][0] - ax, by = P[i][1] - ay, s = Math.max(0, Math.min(1, ((x - ax) * bx + (y - ay) * by) / (bx * bx + by * by))), e = Math.hypot(x - ax - s * bx, y - ay - s * by); if (e < d) { d = e; t = (i - 1 + s) / (P.length - 1); } }
   return [d, t];
 }
-/* Längsstrich über dem angelegten Flügel: eigene schmale Federn obenauf, abgeleitet von der Schulterfederspalte `spalte`, im Muster an i == kennung erkennbar */
-function strich(Sc, ...paare) {
-  for (let k = 0; k < paare.length; k += 2) for (const f of Sc.filter(f => f.i === paare[k + 1] && (f.r === 3 || f.r === 5))) Sc.push({ ...f, i: paare[k], h: f.h + .4 - .06 * k, B: f.B * (k ? .55 : .48) });
+/* Schulterfedern nach ihrer Lage färben statt nach Zufall: i = wahl(u Mitte der Feder, Höhe als Winkel, 0 seitlich, 1.5 oben). Und eigene lange Federn auf der Hülle: [u, Winkel] Anfang und Ende */
+const huelle = art => globalThis.Greif3d.huellen(art.fl).quer;
+function lagen(art, wahl) {
+  const quer = huelle(art);
+  for (const f of art.fl.SCHULTER) { const u = (f.a[0] + f.b[0]) / 2, w = (f.a[1] + f.b[1]) / 2; let best = 0, d = 1e9; for (let a = -.8; a <= 1.6; a += .02) { const e = Math.abs(quer(Math.max(0, u), a) - w); if (e < d) { d = e; best = a; } } f.i = wahl(u, best); }
 }
-module.exports = { braun, glsl, zug, strich, L3, SCHULTER_BRAUN, SCHWANZ_BRAUN };
+function feder(art, i, [u0, a0], [u1, a1], B, h) {
+  const quer = huelle(art);
+  art.fl.SCHULTER.push({ a: [u0, quer(Math.max(0, u0), a0)], b: [u1, quer(Math.max(0, u1), a1)], h, B, r: 4, i });
+}
+module.exports = { braun, glsl, zug, lagen, feder, L3, SCHULTER_BRAUN, SCHWANZ_BRAUN };

@@ -28,18 +28,20 @@ const farbeW = G.weibchen({ HE, SA, DU: [66, 50, 38], BAUCH: [228, 220, 204], ko
 const schnabelfarbe = erpel || schl ? ({ t, h, w }) => t > .9 || h > .62 && w < .42 ? [30, 30, 34] : V.mi([142, 164, 186], [160, 180, 200], h) : ({ t, h }) => V.mi([66, 70, 80], [108, 114, 124], auf(.7, .3, h) * .6);
 const glsl = G.glsl({ HS: [92, 82, 74], RU: erpel ? [132, 130, 128] : [92, 74, 58], RA: erpel ? [222, 214, 194] : [204, 178, 140], DU: [26, 24, 26], DE: erpel ? [134, 130, 128] : [122, 104, 88], SP: erpel ? [30, 74, 58] : [80, 60, 44], ZI: [172, 100, 56] }, {
   arm: `float sp=smoothstep(1.5,2.5,i);c=mix(HS,SP,sp);c=mix(c,SZ,smoothstep(.76,.8,y)*sp);c=mix(c,WE,smoothstep(.88,.92,y)*sp);`,
-  schirm: erpel ? `c=mix(SZ,mix(RA,RU,.3),smoothstep(.3,.42,ax));` : `c=mix(RU,RA,smoothstep(.55,.95,r));c=mix(c,DU,smoothstep(.4,.1,ax)*.5);`,
-  schulter: erpel ? `c=mix(SZ,mix(RA,RU,.65),smoothstep(.4,.55,ax));c=mix(RU,c,smoothstep(.6,1.8,i));` : `c=mix(RU,DU*1.6,h1*.6);c=mix(c,RA,smoothstep(.72,.9,kr));`,
+  schirm: erpel ? `c=mix(SZ,RA,smoothstep(.42,.55,r));` : `c=mix(RU,RA,smoothstep(.55,.95,r));c=mix(c,DU,smoothstep(.4,.1,ax)*.5);`,
+  schulter: erpel ? `c=mix(SZ,mix(RA,RU,.3),smoothstep(.45,.6,r));c=mix(RU,c,smoothstep(.6,1.4,i));` : `c=mix(RU,DU*1.6,h1*.6);c=mix(c,RA,smoothstep(.72,.9,kr));`,
   buerzel: erpel ? `c=mix(RU,SZ,.35);` : `c=mix(RU,RA,smoothstep(.7,.9,kr));`,
   gross: erpel ? `c=mix(DE,ZI,smoothstep(.72,.78,y));` : `c=mix(DE,WE,smoothstep(.82,.88,y)*.8);`,
   decken: `c=mix(DE,DE*1.16,h1);c=mix(c,RA,smoothstep(.75,.95,kr)*${erpel ? ".2" : ".5"});`,
   schwanz: erpel ? `c=i<.5?SZ:mix(DE,WE,smoothstep(.55,.9,r)*.6);` : `c=mix(RU*1.1,RA,smoothstep(.55,.85,r));`
 });
+/* die Spieße am Ansatz breiter */
+const spiesse = a => { if (erpel) for (const f of a.sw.federn) if (f.k === 0) f.B *= 1.6; return a; };
 const len = erpel ? { laenge_cm: 66, bezug_cm: BEZUG } : { laenge_cm: 56 };
 return { name: "Spießente", ...len, spannweite_cm: 88, mcm: 0.1823,
-  ...schwimmer({ farbe: erpel ? farbeE : farbeW, schnabelfarbe, lippe: [30, 30, 34], schwanzrichtung: erpel ? [-.95, .31] : [-.985, .17], gruendelt: true, saat: 13, beinfarbe: [100, 98, 98], spann: erpel ? 42.4 : 42.4, arm: .80, iris: [52, 30, 20],
+  ...spiesse(schwimmer({ farbe: erpel ? farbeE : farbeW, schnabelfarbe, lippe: [30, 30, 34], schwanzrichtung: erpel ? [-.95, .31] : [-.985, .17], gruendelt: true, saat: 13, ...(erpel ? { schulter: 1.1, laenge: ({ l, u, v, kopf, L }) => u > 5.6 && l[1] < 34 && l[0] < 8 && (Math.abs(v - .48) < .28 || Math.abs(v + .05) < .25) ? Math.min(L, .65) : G.kanten(1.2, 2.2, 5)({ u, v, kopf, L }) } : {}), beinfarbe: [100, 98, 98], spann: erpel ? 42.4 : 42.4, arm: .80, iris: [52, 30, 20],
     kopfmitte: [15.4, 33.0], halsdick: .84, sk: { HALS_LANG: true }, kopf: erpel ? .9 : .87, schwanz: 10.5, stufe: .22, spiess: erpel ? 9.5 : 1.8, ...(erpel ? {} : { breit: .95 }),
     achse: [[-14.5, 14.4, 1.7, 2.3, 2.7], [-11.2, 13.9, 3.5, 4.2, 4.8], [-6.6, 13.5, 5.6, 6.5, 6.9], [-1, 13.6, 6.8, 7.6, 7.9], [4.6, 14.6, 6.8, 7.7, 7.6], [9.4, 17.4, 5.3, 6.2, 6.0], [12.4, 22.2, 2.9, 3.2, 3.2], [14.1, 27.6, 1.95, 2.05, 2.05]],
-    schnabelform: { lang: 6.6, breit: [[0, 1.2], [.3, 1.1], [.6, 1.2], [.82, 1.3], [1, 1.15]] }, gewichte: { tauchen: 0 } }, kleid),
+    schnabelform: { lang: 6.6, breit: [[0, 1.2], [.3, 1.1], [.6, 1.2], [.82, 1.3], [1, 1.15]] }, gewichte: { tauchen: 0 } }, kleid)),
   glsl };
 };

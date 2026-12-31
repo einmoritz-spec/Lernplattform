@@ -4,16 +4,16 @@
 const { mi, auf, V } = require("../rechnen.js"), saeger = require("./_saeger.js");
 module.exports = kleid => {
   const erpel = !kleid;
-  const KOPF = [14, 34, 30], KOPFD = [8, 16, 16], WEISS = [236, 234, 228], ZIMT = [160, 98, 60], ZIMTD = [108, 66, 44];
+  const KOPF = [14, 34, 30], KOPFD = [8, 16, 16], WEISS = [236, 234, 228], ZIMT = [128, 90, 68], ZIMTD = [88, 62, 48];
   function farbeE({ teil, p, x, y, u, v, z, r, zz }) {
     if (teil === "kopf" || teil === "hals") {
-      const h = p[1] - .20 * (p[0] - 13) + (z - .5) * .2;
-      if (h > 24.2) return { c: V.mi(KOPFD, KOPF, .2 + .7 * z * auf(-2, 2, y)), rand: [24, 70, 58], randb: z > .55 ? .12 : 0, typ: 0, franse: .8, breit: .22, heb: .08 };
-      if (h > 20.6 && !(p[0] < 12.5 && Math.abs(p[2]) < 1.3)) return { c: WEISS, typ: 0, franse: .5, breit: .3, heb: .06 };
+      const h = p[1] - .20 * (p[0] - 13);
+      if (h > 22.9) return { c: V.mi(KOPFD, KOPF, .2 + .7 * z * auf(-2, 2, y)), rand: [24, 70, 58], randb: z > .55 ? .12 : 0, typ: 0, franse: .8, breit: .22, heb: .08 };
+      if (h > 19.4 && !(p[0] < 11.3 && Math.abs(p[2]) < 1.0)) return { c: WEISS, typ: 0, franse: .5, breit: .3, heb: .06 };
     }
-    if (teil === "ruecken" && u > 1.6 || teil === "hals" && p[0] < 11) return { c: V.mi([18, 18, 21], [34, 32, 34], z), typ: 0, franse: .4, breit: .42, heb: .08 };
+    if (teil === "ruecken" && u > 1.6 || teil === "hals" && p[0] < 9.8) return { c: V.mi([18, 18, 21], [34, 32, 34], z), typ: 0, franse: .4, breit: .42, heb: .08 };
     /* rostbraune, dunkel gestrichelte Brust */
-    if (u > 5.0 + (z - .5) * .3 && p[1] > 13) return { c: V.mi([176, 122, 86], [196, 152, 114], r), typ: 1, mc: [50, 32, 26], w: 2.2, rand: [208, 176, 144], randb: .12, franse: .5, breit: .4, heb: .1 };
+    if (u > 4.9 && p[1] > 12) return { c: V.mi([132, 92, 70], [154, 116, 92], r), typ: 1, mc: [46, 30, 26], w: 2.2, rand: [168, 140, 118], randb: .12, franse: .5, breit: .4, heb: .1 };
     if (u > 4.2 && v > -.45) { const fleck = z > .64 && r > .35; return { c: fleck ? WEISS : [24, 24, 26], typ: 0, franse: .25, breit: .5, heb: .06 }; }
     if (teil === "steiss" && v < -.5 || v < -.62) return { c: V.mi(WEISS, [206, 204, 198], z), typ: 0, franse: .4, breit: .42, heb: .06 };
     return { c: V.mi([142, 144, 144], [168, 168, 166], z), typ: 2, mc: [96, 98, 102], w: 6, franse: .5, breit: .4, heb: .06 };
@@ -36,10 +36,11 @@ module.exports = kleid => {
   return saeger(kleid, { name: "Mittelsäger", laenge_cm: erpel ? 55 : 52, spannweite_cm: erpel ? 77 : 74, mcm: .2077, spann: erpel ? 37.5 : 38, saat: 31, kopf: 1.02, halsdick: .84,
     farbe: erpel ? farbeE : farbeW, T, glsl: erpel ? { sa: 2.2, teSaum: "0." } : { sa: 2.5, bauch: [.52, .48, .44], lid: [[.09, .045, .025], [.2, .10, .05]] },
     iris: erpel ? [186, 30, 18] : [130, 52, 30], pupille: .5, ring: erpel ? [120, 30, 24] : [70, 40, 30],
-    /* Stirn flacher */ kopfkugeln: [{ m: [4.2, 33.8, 0], r: [2.4, 2.2, 1.9], k: 1.4 }],
+    /* Stirn flacher */ kopfkugeln: [{ m: [4.6, 33.8, 0], r: [2.1, 1.9, 1.7], k: 1.4 }],
+    /* zwei Büschel aus vielen feinen Strähnen: oben hinten und am Nacken */
     schopf: erpel
-      ? [[3.8, 35.6, 162, 3.8, 60, [10, 22, 22], 22, -.5, .14], [2.8, 33.3, 190, 3.6, 55, [12, 26, 26], 24, -.8, .14], [5.2, 36.2, 150, 2.0, 20, [10, 22, 22], 30, -.3, .13]]
-      : [[3.8, 35.4, 164, 3.0, 45, ZIMT, 24, -.5, .14], [2.8, 33.4, 190, 2.8, 40, ZIMTD, 24, -.8, .14], [5.2, 36.0, 152, 1.6, 20, ZIMT, 30, -.3, .13]],
+      ? [[4.2, 35.5, 166, 4.0, 110, [10, 22, 22], 26, -.5, .065], [5.2, 36.0, 152, 2.6, 40, [10, 22, 22], 24, -.3, .065], [3.0, 33.0, 200, 3.8, 110, [12, 26, 26], 26, -.7, .065]]
+      : [[4.2, 35.3, 168, 3.2, 90, ZIMT, 26, -.5, .065], [5.2, 35.8, 154, 2.2, 30, ZIMT, 24, -.3, .065], [3.0, 33.0, 200, 3.0, 90, ZIMTD, 26, -.7, .065]],
     schnabelform: saeger.saegeschnabel(8.8, .9),
-    schnabelfarbe: ({ t, h, w }) => t > .93 ? [70, 36, 28] : V.mi(erpel ? [204, 56, 36] : [204, 92, 52], [104, 34, 28], auf(.55, .95, h) * (1 - w) * .9), lippe: [112, 42, 30] });
+    schnabelfarbe: ({ t, h, w }) => t > .93 ? [70, 36, 28] : V.mi(erpel ? [204, 56, 36] : [176, 86, 56], [104, 34, 28], auf(.55, .95, h) * (1 - w) * .9), lippe: [112, 42, 30] });
 };

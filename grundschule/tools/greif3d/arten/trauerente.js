@@ -11,7 +11,7 @@ function farbeE({ teil, y, z, r, u }) {
   return { c, rand: [42, 42, 52], randb: teil === "ruecken" ? .14 : .07, typ: 0, franse: .4, breit: .44, heb: .08 };
 }
 function farbeW({ teil, p, x, y, u, v, z, r }) {
-  const DU = [44, 31, 24], BR = [80, 60, 46], HE = [112, 90, 72];
+  const DU = [44, 31, 24], BR = [74, 60, 48], HE = [104, 88, 74];
   if (teil === "kopf" || teil === "hals" && p[1] > 22.5 - .25 * (p[0] - 13)) {
     const grenze = .35 - (x < -2 ? .25 * (-2 - x) : 0) + (r - .5) * .35, hell = auf(grenze + .25, grenze - .25, y) * auf(-5.8, -4.4, x + .25 * y) * auf(3.2, 2.0, x);
     const c = V.mi(V.mi([48, 33, 25], DU, z), V.mi([196, 180, 158], [214, 200, 178], z), hell);
@@ -27,10 +27,9 @@ return { name: "Trauerente", laenge_cm: erpel ? 48 : 45, spannweite_cm: 84, mcm:
   ...schwimmer({ farbe: erpel ? farbeE : farbeW, schnabelfarbe, taucht: true, saat: 44, wl: 11.8,
     kopfmitte: [13.8, 28.6], kopf: 1.05, halsdick: 1.12,
     kopfkugeln: [{ m: [6.2, 34.6, 0], r: [3.2, 2.7, 2.5], k: 1.5 }],
-    /* Höcker */ ...(erpel ? { kuppeln: [{ m: [10.2, 33.62, 0], r: [1.4, .86, .95], w: -.38, farbe: [20, 18, 21] }] } : {}),
     auge: .52, augenort: [7.4, 34.35], iris: [52, 30, 18], pupille: .65, ...(erpel ? { ring: [214, 150, 30], ringbreit: .75 } : {}),
-    schnabelform: { x: 9.0, lang: 6.4, ab: 9.8, kante: [[0, 0], [.45, -.5], [1, -.95]], oben: [[0, 2.0], [.2, 1.6], [.5, .95], [.8, .65], [1, .42]], unten: [[0, 1.0], [.4, .65], [1, .25]], breit: [[0, 1.35], [.35, 1.2], [.7, 1.18], [1, 1.0]] }, winkel: 9.1, lippe: [30, 26, 26],
-    spann: 46, arm: .86, hand: 1.03, tief: .6, schwanz: 11.5, schwanzrichtung: [-.93, .37], schwanzbreit: .95, stufe: .3, faecher: 34,
+    schnabelform: { x: 9.0, lang: 6.4, ab: 9.8, kante: [[0, 0], [.45, -.5], [1, -.95]], oben: erpel ? [[0, 2.1], [.17, 3.05], [.27, 2.6], [.4, 1.5], [.55, .95], [.8, .65], [1, .42]] : [[0, 2.0], [.2, 1.6], [.5, .95], [.8, .65], [1, .42]], unten: [[0, 1.0], [.4, .65], [1, .25]], breit: [[0, 1.35], [.35, 1.2], [.7, 1.18], [1, 1.0]] }, winkel: 9.1, lippe: [30, 26, 26],
+    spann: 46, arm: .86, hand: 1.03, tief: .6, schwanz: 12, schwanzrichtung: [-.89, .46], schwanzbreit: .95, stufe: .3, faecher: 34,
     beinfarbe: erpel ? [52, 44, 40] : [96, 80, 56], gewichte: { gruendeln: 0, picken: 0, tauchen: 4, fluegelschlagen: .7 } }, kleid),
   glsl: glsl(F) };
 };

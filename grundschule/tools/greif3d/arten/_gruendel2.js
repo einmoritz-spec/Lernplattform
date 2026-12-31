@@ -32,4 +32,6 @@ const weibchen = ({ HE, SA, DU, BAUCH, kopf }, { V, auf, mi }) => o => {
   const bauch = auf(-.35, -.75, v) * auf(5.2, 4.4, u), c = V.mi(V.mi(HE, SA, z * .7), BAUCH || SA, bauch);
   return { c, typ: z > .15 + .7 * bauch ? 1 : 0, mc: V.mi(DU, HE, z * .4), w: mi(.8, 1.3, auf(3.5, 6, u)), rand: V.mi(SA, BAUCH || SA, bauch), randb: .12, franse: .35, breit: .46, heb: .12 };
 };
-module.exports = { L3, glsl, weibchen };
+/* kürzere Federn an den Farbgrenzen des Rumpfes (Lage u), damit die Kante klar bleibt */
+const kanten = (...K) => ({ u, v, kopf, L }) => kopf < .5 && K.some(k => Math.abs(u - .25 * v - k) < .32) ? L * .62 : L;
+module.exports = { L3, glsl, weibchen, kanten };

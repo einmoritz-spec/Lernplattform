@@ -4,7 +4,7 @@
 const { auf, V } = require("../rechnen.js"), taucher = require("./_taucher.js"), { bueschel } = taucher;
 module.exports = kleid => {
 const w = kleid === "winter";
-const SCHWARZ = [21, 19, 20], WEISS = [232, 231, 226], RUE = w ? [54, 52, 52] : [30, 27, 27], ROST = [150, 66, 28];
+const SCHWARZ = [21, 19, 20], WEISS = [232, 231, 226], RUE = w ? [54, 52, 52] : [30, 27, 27], ROST = [110, 56, 32];
 function farbe({ teil, p, x, y, u, v, z, r }) {
   const g = (r - .5) * .4;
   if (teil === "kopf" || teil === "hals" && p[1] > 24.6) {
@@ -21,14 +21,15 @@ function farbe({ teil, p, x, y, u, v, z, r }) {
   if (teil === "ruecken" && u < 5.4) return { c: V.mi(RUE, [46, 42, 42], z), rand: [74, 68, 66], randb: .08, typ: 0, franse: .7, breit: .3, heb: .1 };
   const brust = auf(4.4, 5.6, u + g - .4 * v), bauch = auf(-.5, -.8, v), strich = auf(.3, .75, r);
   if (w) { let c = V.mi([216, 214, 208], [96, 92, 90], Math.min(1, auf(-.15, .4, v) + strich * .45)); c = V.mi(c, V.mi([150, 146, 140], [120, 116, 112], z), brust * auf(-.2, .3, v)); c = V.mi(c, WEISS, Math.max(bauch, auf(5.2, 6, u) * auf(.2, -.3, v))); return { c, typ: 0, franse: .9, breit: .24, heb: .15 }; }
-  let c = V.mi([162, 72, 30], [104, 42, 22], z); c = V.mi(c, [34, 24, 22], Math.min(1, strich * .7 + auf(0, .45, v) + auf(.8, 1, z) * .3)); c = V.mi(c, SCHWARZ, brust); c = V.mi(c, [196, 188, 178], bauch);
+  let c = V.mi([112, 54, 30], [76, 36, 24], z); c = V.mi(c, [34, 24, 22], Math.min(1, strich * .7 + auf(0, .45, v) + auf(.8, 1, z) * .3)); c = V.mi(c, SCHWARZ, brust); c = V.mi(c, [196, 188, 178], bauch);
   return { c, typ: 0, franse: .9, breit: .24, heb: .16 };
 }
 /* goldene Ohrfedern: vom Auge aus nach hinten und unten gefächert, dicht am Kopf */
 const zusatz = a => {
   if (w) return [];
-  const l = [];
-  for (let i = 0; i < 9; i++) { const f = i / 8, wi = .28 - 1.0 * f + .06 * ((i * 7) % 3 - 1); l.push([8.0 - .9 * Math.sin(f * 3), 33.3 - .8 * f, 2.6, -Math.cos(wi), Math.sin(wi), .05 - .06 * f, 3.4 - 1.0 * Math.abs(f - .35), i % 3 === 1 ? [240, 196, 80] : i % 3 ? [218, 156, 42] : [176, 104, 30], { breit: .13, franse: .8, heb: .04, ab: .18 }]); }
+  const l = [], GOLD = [[198, 148, 56], [164, 110, 36], [216, 176, 84], [134, 84, 30]];
+  /* viele feine Strähnen, alle entspringen dicht hinter dem Auge */
+  for (let i = 0; i < 38; i++) { const f = ((i * 17) % 38) / 37, wi = .3 - .95 * f + .07 * ((i * 7) % 5 - 2) / 2, ab = (i * 5) % 4; l.push([7.35 - .28 * ab, 33.45 - .12 * ab - .45 * f, 2.7, -Math.cos(wi), Math.sin(wi), .03, 1.9 + .4 * ab - .7 * Math.abs(f - .35), GOLD[(i * 3) % 4], { breit: .022, franse: .2, heb: 0, ab: .1 + .004 * i }]); }
   return bueschel(l)(a);
 };
 const schnabelfarbe = ({ t }) => w ? V.mi([110, 112, 118], [36, 34, 36], auf(.1, .55, t)) : [24, 22, 24];

@@ -13,19 +13,23 @@ const sc = schwimmer({
   sk: { HUEFTE: [-1.5, 12.5 + h], KNIE: [.8, 9.8 + h, 3.6], FERSE: [-1.8, 5.3 + h * .72, 3.2], FUSS: [.4, .45, 3.3] },
   schnabelform: A.schnabelform, schnabelfarbe: A.schnabelfarbe, kuppeln: A.kuppeln, lippe: A.lippe, winkel: A.winkel,
   iris: A.iris, pupille: A.pupille, ring: A.ring, ringaussen: A.ringaussen, ringbreit: A.ringbreit, auge: A.auge,
-  spann: A.spann, arm: A.spann / 45 * .84, hand: A.spann / 45, tief: .68, fbreit: .84, flz: .77, flhoch: 1.2, schwanz: 8.6,
-  schulterbreit: 1.2, fuss: 1.05, lauf: 1.15, beinfarbe: A.beinfarbe, haut: .9,
+  laenge: A.kante ? ({ p, L }) => A.kante(p, p[1] - h) ? Math.min(L, .85) : L : undefined,
+  spann: A.spann, arm: A.spann / 45 * .84, hand: A.spann / 45, tief: .68, fbreit: .84, bug: [8.6, 17.5 + h], flhoch: 1.08, flbreit: 1.04, schwanz: 9.0,
+  schulterbreit: 1.12, fuss: 1.05, lauf: 1.15, beinfarbe: A.beinfarbe, haut: .9,
   gewichte: { tauchen: 0, gruendeln: 2, picken: A.picken, schwimmen: 5 }, vh: { schlag: 4.6, schlagAbflug: 5.4, bremsschlag: 5.2 }
 }, kleid);
+/* einzelne Schulterfedern markieren (i + 10): eigenes Farbfeld, das im Muster an der Feder hängt */
+if (A.marke) sc.fl.SCHULTER = sc.fl.SCHULTER.map(f => A.marke(f) ? { ...f, i: f.i + 10, B: f.B * (A.markeBreit || 1), h: f.h + (A.markeHoch || 0) } : f);
 const glsl = {
-  konst: `const vec3 WE=${L3([236, 233, 224])},HS=${L3(F.hand)},SP=${L3(F.spiegel)},DE=${L3(F.deck)},KL=${L3(F.klein || F.deck)},SU=${L3(F.schulter)},TE=${L3(F.schirm)},SW=${L3(F.schwanz)},EN=${L3(F.ende)},UD=${L3(F.unterdeck || [232, 230, 224])};`,
+  konst: `const vec3 WE=${L3([236, 233, 224])},HS=${L3(F.hand)},SP=${L3(F.spiegel)},DE=${L3(F.deck)},KL=${L3(F.klein || F.deck)},SU=${L3(F.schulter)},TE=${L3(F.schirm)},SW=${L3(F.schwanz)},EN=${L3(F.ende)},UD=${L3(F.unterdeck || [232, 230, 224])},MK=${L3(F.marke || F.schulter)},A1=${L3(F.art1 || F.schulter)};`,
   muster: `
   float h1=hs(vec2(z,3.)),offen=smoothstep(.15,.6,falt);
   vec3 kl=mix(KL,${F.flugdeck ? "DE" : "KL"},offen);
   if(g<.5){c=un?HS*1.8:mix(HS,HS*1.25,h1);}
   else if(g<1.5){if(un)c=HS*1.8;else{c=mix(HS,SP,smoothstep(.5,1.5,i));c=mix(c,HS,smoothstep(.86,.92,y));glz=2.;}}
-  else if(g>5.5&&g<7.5){c=mix(TE,TE*1.2,h1);}
-  else if(g<2.5){if(ar>4.5&&ar<5.5)c=${F.streif ? "i<.5||i>3.5?KL*(.93+.1*h1):" : ""}mix(SU,SU*1.18,h1*.7);${F.binde ? "if(ar>4.5&&ar<5.5&&i>3.5)c=mix(c,DE,smoothstep(.5,.65,ax)*smoothstep(.3,.45,y)*(1.-offen));" : ""}else if(ar>9.5)c=${F.buerzel ? L3(F.buerzel) : "SU"};else if(ar<1.5)c=mix(SU,HS*1.2,offen);else if(ar<2.5)c=DE*(.93+.1*h1);else{c=kl*(.93+.1*h1);}}
+  else if(g>5.5&&g<7.5){c=mix(TE,TE*1.1,h1);}
+  else if(g<2.5){if(ar>4.5&&ar<5.5)c=i>9.5?MK:SU*(.97+.08*h1);
+    else if(ar>9.5)c=${F.buerzel ? L3(F.buerzel) : "SU"};else if(ar<1.5)c=mix(A1,HS*1.2,offen);else if(ar<2.5)c=DE*(.93+.1*h1);else{c=kl*(.93+.1*h1);}}
   else if(g<3.5)c=un?UD*(.9+.1*hs(vec2(z,5.))):kl;
   else if(g<4.5){c=mix(SW,EN,smoothstep(.62,.72,y));}
   else c=kl;

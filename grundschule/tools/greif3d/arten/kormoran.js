@@ -5,17 +5,18 @@
 const { mi, auf, V } = require("../rechnen.js"), schwimmer = require("./_schwimmer.js"), { glsl } = require("./_saeger.js");
 module.exports = kleid => {
   const nass = /wasser/.test(kleid), schl = /schlicht/.test(kleid);
-  const SCHW = schl ? [27, 24, 22] : [16, 19, 22], GLANZ = schl ? [52, 46, 36] : [26, 54, 60], WEISS = [224, 220, 208], BRONZE = schl ? [56, 46, 36] : [56, 46, 34];
+  const SCHW = schl ? [27, 24, 22] : [16, 19, 22], GLANZ = schl ? [52, 46, 36] : [26, 54, 60], WEISS = [224, 220, 208], BRONZE = schl ? [68, 56, 44] : [72, 58, 42];
   function farbe({ teil, p, x, y, u, v, z, r }) {
     const c = V.mi(SCHW, [34, 36, 38], z * .5);
     if (teil === "kopf" || teil === "hals" && p[1] > (nass ? 29 : 27)) {
       /* weiße Wange und Kehle hinter der gelben Haut */
       const w = Math.hypot((x + .6) / 2.5, (y + 2.0 + .25 * x) / 1.45) + (z - .5) * .25;
-      if (w < 1 && x < 1.6) return { c: V.mi(WEISS, [188, 178, 156], schl ? .35 : z * .3), typ: 0, franse: .6, breit: .2, heb: .05 };
+      /* weich in das Schwarz auslaufend */
+      const hell = auf(1.35, .7, w) * auf(2.0, 1.2, x); if (hell > .03) return { c: V.mi(c, V.mi(WEISS, [188, 178, 156], schl ? .35 : .2), hell), typ: 0, franse: .7, breit: .2, heb: .03 };
       if (!schl && x < -3 && y > -.6 && z > .9 && r > .45) return { c: WEISS, typ: 0, franse: .7, breit: .12, heb: .25 };
     }
-    if (!schl && !nass && v < .45 && v > -.55 && Math.hypot((p[0] + .2) / 3.2, (p[1] - 9.0) / 2.6) + (z - .5) * .2 < 1) return { c: WEISS, typ: 0, franse: .5, breit: .36, heb: .06 };
-    if (teil === "ruecken" && u < 5.6 && u > 1.4) return { c: V.mi(BRONZE, [44, 38, 30], z), typ: 0, rand: [12, 14, 16], randb: .28, franse: .25, breit: .46, heb: .06 };
+    if (!schl && !nass && Math.abs(p[2]) > 1.5 && Math.hypot((p[0] - .4) / 2.4, (p[1] - 10.3) / 1.9) + (z - .5) * .15 < 1) return { c: WEISS, typ: 0, franse: .5, breit: .36, heb: .06 };
+    if (teil === "ruecken" && u < 5.6 && u > 1.4) return { c: V.mi(BRONZE, [44, 38, 30], z), typ: 0, rand: [12, 14, 16], randb: .3, franse: .25, breit: .46, heb: .06 };
     return { c, typ: 0, rand: GLANZ, randb: z > .55 ? .12 : 0, franse: .5, breit: teil === "kopf" || teil === "hals" ? .24 : .4, heb: .05 };
   }
   const T = { HS: [20, 20, 22], AS: BRONZE, ASk: [22, 22, 24], TE: BRONZE, SI: BRONZE, SA: BRONZE, GD: BRONZE, DE: BRONZE, SW: [24, 25, 28], RU: SCHW, UN: [40, 38, 36] };
@@ -38,9 +39,9 @@ module.exports = kleid => {
     vh: { segeln: .5, schlag: 4.6, schlagAbflug: 5.4 }, gewichte: { tauchen: 4.5, schwimmen: 5, picken: 0, trocknen: 0, putzen: 1.4, schlafen: .4 }
   };
   const M = schwimmer({ ...(nass ? WASSER : STAND), kopf: .94, halsdick: .8, schaedel, taucht: true, saat: 51,
-    schwanz: 13, stufe: .22, schwanzbreit: 1.2, faecher: 34, zu: 10, federzahl: 14, arm: .84, hand: .98, tief: .66, spann: 45.5, finger: 3,
+    schwanz: 13, stufe: .22, schwanzbreit: 1.2, schulter: .82, schulterbreit: 1.25, fbreit: .9, faecher: 34, zu: 10, federzahl: 14, arm: .84, hand: .98, tief: .66, spann: 45.5, finger: 3,
     augenort: [8.2, 34.0], auge: .52, iris: [34, 150, 104], pupille: .42, ring: [46, 70, 56], winkel: 8.0,
-    schnabelform: { lang: 8.0, rund: .94, eck: .86,
+    schnabelform: { lang: 6.8, rund: .94, eck: .86,
       kante: [[0, 0], [.45, -.25], [.82, -.28], [.93, -.5], [1, -1.75]],
       oben: [[0, 1.75], [.18, 1.25], [.45, .86], [.78, .72], [.91, .98], [1, .72]],
       unten: [[0, 1.15], [.35, .74], [.75, .55], [.92, .45], [1, .2]],

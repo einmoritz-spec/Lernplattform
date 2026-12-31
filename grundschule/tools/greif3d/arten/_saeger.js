@@ -4,7 +4,7 @@
 const { mi, auf, V } = require("../rechnen.js"), schwimmer = require("./_schwimmer.js");
 const L3 = c => `vec3(${c.map(x => ((x / 255) ** 2.2).toFixed(4)).join(",")})`;
 /* lang gestreckte Säger-Figur */
-const ACHSE = [[-16, 13.4, 1.4, 2.0, 2.4], [-12.4, 13.1, 3.0, 3.8, 4.4], [-7.4, 12.8, 4.9, 6.0, 6.4], [-1.4, 12.9, 6.1, 7.4, 7.5], [4.6, 13.7, 6.3, 7.6, 7.4], [9.4, 16.4, 5.2, 6.2, 5.9], [12.4, 21.0, 3.4, 3.7, 3.6], [13.6, 25.6, 2.5, 2.7, 2.7]];
+const ACHSE = [[-17.4, 13.2, 1.2, 1.7, 2.3], [-13.6, 12.9, 2.6, 3.4, 4.3], [-8.4, 12.6, 4.2, 5.4, 6.3], [-2, 12.6, 5.3, 6.8, 7.4], [4.4, 13.3, 5.5, 7.0, 7.2], [9.4, 15.8, 4.5, 5.6, 5.6], [12.4, 20.4, 2.8, 3.1, 3.1], [13.6, 25.0, 2.0, 2.2, 2.2]];
 /* schmaler Schnabel mit Haken: lang Länge, hoch Höhe am Ansatz */
 const saegeschnabel = (lang, hoch = 1) => ({ lang, rund: .93, eck: .9,
   kante: [[0, 0], [.3, -.45], [.6, -.72], [.86, -.76], [.94, -.86], [1, -1.35]],
@@ -25,7 +25,7 @@ const glsl = (T, o = {}) => ({
   else if(g<1.5){c=un?K_UN:mix(K_AS,K_ASk,smoothstep(.86,.92,y));glz=.6;}
   else if(g>5.5&&g<7.5){c=K_TE*(.93+.14*h1);c=mix(c,K_HS,smoothstep(.55,.95,r)*${o.teSaum ?? ".25"});}
   else if(g<2.5){
-    if(ar>4.5&&ar<5.5){c=mix(K_SI,K_SA,smoothstep(${(o.sa ?? 2.6).toFixed(2)},${((o.sa ?? 2.6) + .5).toFixed(2)},i));c*=.93+.14*h1;c=mix(c,K_SI*1.6+.01,smoothstep(.85,.98,kr)*.15);}
+    if(ar>4.5&&ar<5.5){c=mix(K_SI,K_SA,smoothstep(${(o.sa ?? 2.6).toFixed(2)},${((o.sa ?? 2.6) + .5).toFixed(2)},i));c*=.93+.14*h1;c=mix(c,K_SI*1.6+.01,smoothstep(.85,.98,kr)*.15*step(i,${(o.sa ?? 2.6).toFixed(2)}));}
     else if(ar>9.5)c=K_RU*(.92+.14*h1);
     else if(ar<1.5)c=K_DE*.9;
     else if(ar<2.5){c=K_GD;c=mix(c,K_HS,smoothstep(.91,.94,y)*${o.binde ?? "0."});}
@@ -33,14 +33,14 @@ const glsl = (T, o = {}) => ({
   else if(g<3.5)c=K_UN*(.9+.15*hs(vec2(z,5.)));
   else if(g<4.5)c=K_SW*(.9+.2*h1);
   else c=K_DE*.9;
-  ${o.schuppe ? "if(g>1.5&&g<2.5)c=mix(c,K_HS*.6,smoothstep(.62,.86,kr));" : ""}
+  ${o.schuppe ? "if(g>1.5&&g<2.5)c=mix(c,K_HS*.6,smoothstep(.80,.93,kr));" : ""}
 `,
   schaft: [.22, .20, .18], bauch: o.bauch || [.62, .57, .48], lid: o.lid || [[.008, .012, .012], [.012, .030, .026]], glanz: o.glanz || [1, 1, 1], hornglanz: .6,
   rund: [.26, .30, .40, .42, .34, .40], kerbe: [1, 1, .5, .7, 1], atem: [18, 11]
 });
 module.exports = (kleid, a) => {
-  const KM = a.kopfmitte || [15.6, 30.6], KK = a.kopf || 1.08;
-  const S = { achse: ACHSE, wl: 10.4, kopfmitte: KM, kopf: KK, halsdick: a.halsdick || .92, kopfbreit: .92, flz: .77, flugs: 0, flanke: { m: [.5, 11.8, 3.2], r: [11.5, 5.6, 5.4] },
+  const KM = a.kopfmitte || [14.6, 29.2], KK = a.kopf || .98;
+  const S = { achse: ACHSE, wl: 11.4, lehne: [-1.2, -1.0], flhoch: .62, kopfmitte: KM, kopf: KK, halsdick: a.halsdick || .80, kopfbreit: .92, flugs: 0, flanke: { m: [.2, 11.6, 3.1], r: [12.2, 4.8, 5.4] },
     schwanzrichtung: [-.99, .10], schwanz: 9.5, schwanzbreit: 1.2, schwanzdecken: .95, auge: .5, augenort: a.augenort || [8.0, 34.4], winkel: 9.0, iris: a.iris || [60, 26, 18], pupille: a.pupille ?? .55, ring: a.ring || [30, 22, 20], ringbreit: .5,
     arm: .76, hand: .88, tief: .53, spann: a.spann, finger: 0, taucht: true, gewichte: { gruendeln: 0, picken: 0, tauchen: 4.5, schwimmen: 6, schlafen: .5 },
     schnabelform: a.schnabelform || saegeschnabel(8.4), schnabelfarbe: a.schnabelfarbe, lippe: a.lippe, beinfarbe: a.beinfarbe || [220, 66, 34], fuss: 1.08,
@@ -49,4 +49,5 @@ module.exports = (kleid, a) => {
   return { name: a.name, laenge_cm: a.laenge_cm, spannweite_cm: a.spannweite_cm, mcm: a.mcm, ...M, glsl: glsl(a.T, a.glsl) };
 };
 module.exports.saegeschnabel = saegeschnabel;
+module.exports.schopf = schopf;
 module.exports.glsl = glsl;
