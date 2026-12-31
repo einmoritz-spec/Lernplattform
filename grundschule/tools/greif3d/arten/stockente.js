@@ -10,7 +10,7 @@ const GRUEN = [14, 66, 44], GRUEND = [8, 34, 28], BLAU = [22, 48, 84], KAST = [7
 function farbeE({ teil, p, x, y, u, v, z, r, l, zz }) {
   if (teil === "kopf" || teil === "hals") {
     /* Halsring in Höhe über dem Boden, schräg: vorn tiefer */
-    const h = p[1] - .30 * (p[0] - 13) + (z - .5) * .15, ring = 23.6;
+    const h = p[1] - .30 * (p[0] - 13) + (z - .5) * .15, ring = 22.6;
     if (h > ring + .75) { let c = V.mi(GRUEND, GRUEN, .35 + .65 * z); c = V.mi(c, BLAU, auf(-1.5, -4, y) * .35 * r + auf(1.2, 2.4, y) * .35 * z); c = V.mi(c, [14, 26, 24], auf(.6, 1.6, x) * auf(1.4, .4, Math.abs(y)) * .7); return { c, rand: V.mi([26, 104, 64], [26, 78, 84], r), randb: z > .35 ? .20 : 0, typ: 0, franse: .75, breit: .24, heb: .1, kehle: auf(-1.2, -2.2, y) }; }
     if (h > ring - .15 && !(v > .62)) return { c: [232, 230, 224], typ: 0, franse: .5, breit: .34, heb: .08, fall: 0 };
   }
