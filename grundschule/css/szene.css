@@ -173,6 +173,8 @@ body.st-bearb #szRand{height:56px}
 /* ---------- Stil „Buntstift“ (szene-bunt.js): ein stehendes Bild, Papierflächen statt Milchglas ---------- */
 #szHimmel.bunt>:not(.sz-bunt-bild){visibility:hidden}
 #szHimmel>.sz-bunt-bild{overflow:hidden}
+/* Silvesterraketen (szene-raketen.js), je Rakete eine kleine Leinwand */
+#szHimmel .sz-ra{position:absolute;pointer-events:none}
 .sz-bunt-bild::after{content:"";position:absolute;inset:0;background:var(--schleier,none)}
 .sz-blatt{position:absolute;bottom:0;opacity:0;transition:opacity .9s ease-out}
 #szHimmel.da .sz-blatt{opacity:1}
