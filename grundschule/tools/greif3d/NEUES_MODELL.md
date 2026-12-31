@@ -10,6 +10,7 @@ Stand 31.12.2026, seit dem Umbau auf `tools/greif3d` mit einer Datei je Art. Der
 - **Anderer großer Vogel** (Reiher, Gans): dasselbe Gerüst, aber Achse, Gelenke, Kopf, Flügeltafeln und Verhalten neu.
 - **Meise, Goldhähnchen, Kletterer, Fink, Ammer, Sperling:** eine Datei `arten/<id>.js`, als Kopie von `arten/blaumeise.js` (rundlich) oder `arten/buchfink.js` (gestreckt). Alles andere kommt aus `arten/_singvogel.js`: Liste der Maße im Kopf der Datei, Farben der großen Federn als Tabelle `vogel.fluegel({ … })`, Verhalten als Satz „singvogel“.
 - **Säugetier**: `tools/saeuger3d`. Von hier gelten nur Vorgehen und Fehlerliste.
+- **Schwimmvogel** (Ente, Gans, Taucher, Ralle): eine Datei `arten/<id>.js`, als Kopie von `arten/stockente.js`. Alles Gemeinsame kommt aus `arten/_schwimmer.js`, siehe Abschnitt „Schwimmvögel“ unten.
 
 ## Maßstab
 
@@ -141,6 +142,8 @@ Gerüst `arten/_ufer.js`, je Art eine kleine Datei. Es liest das alte Blatt aus 
 - **Möwen** stehen an Land auf 0 und sinken im Wasser um `wl` ein. `bau` ist dann `schwimmer`.
 - **Tätigkeiten streichen** (`null` im Satz) nur, wenn sie sonst niemand aufruft. Der Test spielt alle samt Landung durch: `node ../test/ufervoegel_test.js [art … | alle]`, mit `BILDER=<ordner>` je Art ein Bogen.
 - **Fernbilder:** Schritte, Lauern, Zustoßen, Schwimmen, Hudern und Fisch im Schnabel macht `blatt-ufer.js`. Zweite Blätter: `node blatt.js graureiher --eintrag graureiher-nah`. `ZIEL=<ordner>` je Art ein eigener Ordner, dort sperrt niemand die `index.json`.
+- Augen von vorn nicht zu sehen (Schnepfen): Der Kopf war eine Kugel, das Auge lag hinter der Mitte. Lösung in `_ufer.js`: `kopfform` (lang, schmal, Stirn und Kinn flacher), dazu `augvor` und `augheb` für die Lage des Auges. Immer `kopfv` neben ein Foto von vorn legen.
+- Buckel im Flug kommt von einem dünnen, steil stehenden Hals. Kette kurz und schräg nach vorn bauen, Neigung des Schnabels im Flug mit `kopfheben`. `flugs` prüfen.
 ## Singvögel, Form und Farbe
 
 - Farben am Foto ablesen (weiches Licht) und so eintragen, `_singvogel.js` gleicht Helligkeit und Sättigung des Zeichners aus.
@@ -211,3 +214,20 @@ Es malt genau die Bilder, die der vorhandene Eintrag in `bilder/voegel/index.jso
 | `u0` bis `u5` | Rudern unter Wasser (Wasseramsel) |
 
 Zweite Blätter einer Art: `node blatt.js bachstelze --eintrag bachstelze-nah`, ebenso `-halm`. Nach einer Änderung am Modell alle Blätter der Art neu backen.
+
+## Schwimmvögel
+
+- Vorbild ist `arten/stockente.js`, Maße und Farben als Abweichung von `arten/_schwimmer.js` (Liste im Kopf der Datei). Gebaut wird der **stehende** Vogel, `wl` ist die Höhe der Wasserlinie an ihm. Im Wasser sinkt er um `wl`, alles darunter wird abgeschnitten.
+- Kleider: `node form.js stockente-w`, `stockente-schlicht`, `haubentaucher-winter` laden dieselbe Datei mit `kleid` = Rest der Kennung.
+- Eine Funktion `farbe(o)` färbt jede kleine Feder nach Ort (`o.teil`, `o.u`, `o.v`, `o.p`, am Kopf `o.x`, `o.y` vom Auge aus). Grenzen an der Körperstelle festmachen, mit wenig Zufall (`z`, `r`), sonst fransen sie aus.
+- Schnabel ganz aus Tabellen (`schnabelform`): flach und breit (Ente), hoher Keil (Gans), Dolch (Taucher), schmal mit Haken (Säger, Kormoran).
+- Ansichten: `nass`, `nassl`, `nass3`, `nassv`, `nassh`, `nasso`. `zeigen.js` spielt Tätigkeiten im Wasser, mit Punkt davor an Land: `.picken:3:0:5:26`, `.schreiten:.6:0:5:26`.
+- Verhalten: Satz `schwimmer` in `js/greif3d-leben.js` (schwimmen, picken, gründeln, tauchen, schlafen, Flügel schlagen, `vh.trocknen`, `vh.balz`). Ohne `ast` landet jeder Vogel von oben.
+- Ruhender Hals möglichst wenig gebogen bauen, sonst gibt es im Flug Büschel. Lange Hälse: `sk: { HALS_LANG: true }`. Immer `flugs`, `fkopfs`, `gruendeln` oder `tauchen` ansehen.
+- Haltung des Halses: `lehne` (Voreinstellung `[-1.5, -1.3]`) nimmt den Kopf zurück, damit Enten entspannt liegen. Bei langem Hals und stehenden Vögeln 0.
+- Flügelspitzen im Sitzen: `spitzenlage` (Voreinstellung -1.1, Drehung `k` der Handschwingen). Ohne sie stehen die Spitzen wie Paddel ab.
+- Weiße Vögel: `ansatz` höher (Schwäne .84, Säger .7) und längere Rumpffedern, sonst wirken sie gesprenkelt.
+- Im `muster` trennt `falt` die offene von der gefalteten Feder. Eigene Schulterfedern brauchen `h` um 1.3 bis 1.5, sonst verschwinden sie unter dem Rumpfgefieder.
+- Der Schädel endet am Schnabelansatz. Zusätzliche Federn dort nur auf die Haut setzen (`feld(p)` nahe 0), sonst schweben sie als Ring davor.
+- Fernbilder: `blatt.js <id>`, dazu `blatt.js <id> --eintrag <id>-nah` für den Fluss. Hat die Art eine Fassung `-wasser` (Kormoran), kommen Schwimm-, Tauch- und Fischbilder von dort mit auf das Blatt.
+- Prüfen: `node tools/test/schwimmvoegel_test.js alle` spielt je Art jede Tätigkeit samt Flug, Landung und Fisch durch.
