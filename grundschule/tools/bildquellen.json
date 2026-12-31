@@ -2328,6 +2328,50 @@
   "met-schellentrommel": [
    "Tambourine, 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 919103, gemeinfrei (CC0)",
    "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "commons-inst-djembe": [
+   "Djembe, Niranjan Arminius, CC BY-SA 4.0, commons.wikimedia.org",
+   "Niranjan Arminius, CC BY-SA 4.0"
+  ],
+  "commons-inst-schlagzeug": [
+   "Schlagzeug, Stephan Czuratis (Jazz-face), CC BY-SA 2.5, commons.wikimedia.org",
+   "Stephan Czuratis (Jazz-face), CC BY-SA 2.5"
+  ],
+  "commons-inst-keyboard": [
+   "Keyboard Yamaha PSR-220, Cjp24, CC BY-SA 4.0, commons.wikimedia.org",
+   "Cjp24, CC BY-SA 4.0"
+  ],
+  "commons-inst-ebass": [
+   "Fender Precision Bass, unbekannt, gemeinfrei, commons.wikimedia.org",
+   "unbekannt, gemeinfrei"
+  ],
+  "met-becken": [
+   "Becken (Cymbals), Objekt 501931, The Metropolitan Museum of Art, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-grosse-trommel": [
+   "Große Trommel (Bass Drum), Objekt 504262, The Metropolitan Museum of Art, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-kleine-trommel": [
+   "Kleine Trommel (Snare Drum), Objekt 501206, The Metropolitan Museum of Art, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-holzblock": [
+   "Holzblocktrommel (Nanbanzi), Objekt 500613, The Metropolitan Museum of Art, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-tabla": [
+   "Tabla, Objekt 500712, The Metropolitan Museum of Art, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-marimba": [
+   "Marimba, Objekt 505369, The Metropolitan Museum of Art, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "commons-inst-egitarre": [
+   "Fender Stratocaster, Stra2caster, bearbeitet von Atlantictire, gemeinfrei, commons.wikimedia.org",
+   "Stra2caster, bearbeitet von Atlantictire, gemeinfrei"
   ]
  },
  "ordner": {
@@ -3904,7 +3948,18 @@
   "musik/instrumente/sitar.webp": "met-sitar",
   "musik/instrumente/dudelsack.webp": "met-dudelsack",
   "musik/instrumente/nyonganyonga.webp": "met-nyonganyonga",
-  "musik/instrumente/schellentrommel.webp": "met-schellentrommel"
+  "musik/instrumente/schellentrommel.webp": "met-schellentrommel",
+  "musik/instrumente/djembe.webp": "commons-inst-djembe",
+  "musik/instrumente/schlagzeug.webp": "commons-inst-schlagzeug",
+  "musik/instrumente/keyboard.webp": "commons-inst-keyboard",
+  "musik/instrumente/ebass.webp": "commons-inst-ebass",
+  "musik/instrumente/becken.webp": "met-becken",
+  "musik/instrumente/grosse-trommel.webp": "met-grosse-trommel",
+  "musik/instrumente/kleine-trommel.webp": "met-kleine-trommel",
+  "musik/instrumente/holzblock.webp": "met-holzblock",
+  "musik/instrumente/tabla.webp": "met-tabla",
+  "musik/instrumente/marimba.webp": "met-marimba",
+  "musik/instrumente/egitarre.webp": "commons-inst-egitarre"
  },
  "offen": {}
 }
