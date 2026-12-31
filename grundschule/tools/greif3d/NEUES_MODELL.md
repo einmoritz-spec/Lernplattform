@@ -6,6 +6,7 @@ Stand 31.12.2026, seit dem Umbau auf `tools/greif3d` mit einer Datei je Art. Der
 
 - **Greif:** eine Datei `arten/<id>.js`, als Kopie von `arten/maeusebussard.js`. Sonst wird nichts geändert: nicht `js/greif3d*.js`, nicht die Werkzeuge, nicht die Datei einer anderen Art.
 - **Krähenvogel:** eine Datei `arten/<id>.js`, als Kopie von `arten/rabenkraehe.js`. Körper, Kopf, Schnabel, Flügel und Schwanz kommen aus `arten/_kraehen.js`, die Art nennt nur ihre Abweichungen (Liste im Kopf der Datei).
+- **Schwimmvogel** (Ente, Gans, Taucher, Ralle): eine Datei `arten/<id>.js`, als Kopie von `arten/stockente.js`. Alles Gemeinsame kommt aus `arten/_schwimmer.js`, siehe Abschnitt „Schwimmvögel“ unten.
 - **Anderer großer Vogel** (Reiher, Gans): dasselbe Gerüst, aber Achse, Gelenke, Kopf, Flügeltafeln und Verhalten neu.
 - **Singvogel oder viele Arten auf einmal**: der Baukasten in `tools/vogel3d` ist schneller, siehe dort `LIES_MICH.md`.
 - **Säugetier**: `tools/saeuger3d`. Von hier gelten nur Vorgehen und Fehlerliste.
@@ -120,3 +121,13 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - Zusammenhängende Felder (Schulterfleck der Elster) als eigene dichte Federlage bauen.
 - Verhalten: `vh.satz: "kraehe"` (Rufen mit Verbeugung, Picken nur am Boden, Schnabelwetzen nur auf dem Ast), `vh.schwanzwippen` (Häufigkeit) für Elster und Häher.
 - Ob eine Art in der Vogelschau am Boden steht, sagt `BODEN` in `js/vogelschau.js`, für die Sammlung `BODEN` in `tools/portraet/arten.js`.
+
+## Schwimmvögel
+
+- Vorbild ist `arten/stockente.js`, Maße und Farben als Abweichung von `arten/_schwimmer.js` (Liste im Kopf der Datei). Gebaut wird der **stehende** Vogel, `wl` ist die Höhe der Wasserlinie an ihm. Im Wasser sinkt er um `wl`, alles darunter wird abgeschnitten.
+- Kleider: `node form.js stockente-w`, `stockente-schlicht`, `haubentaucher-winter` laden dieselbe Datei mit `kleid` = Rest der Kennung.
+- Eine Funktion `farbe(o)` färbt jede kleine Feder nach Ort (`o.teil`, `o.u`, `o.v`, `o.p`, am Kopf `o.x`, `o.y` vom Auge aus). Grenzen an der Körperstelle festmachen, mit wenig Zufall (`z`, `r`), sonst fransen sie aus.
+- Schnabel ganz aus Tabellen (`schnabelform`): flach und breit (Ente), hoher Keil (Gans), Dolch (Taucher), schmal mit Haken (Säger, Kormoran).
+- Ansichten: `nass`, `nassl`, `nass3`, `nassv`, `nassh`, `nasso`. `zeigen.js` spielt Tätigkeiten im Wasser, mit Punkt davor an Land: `.picken:3:0:5:26`, `.schreiten:.6:0:5:26`.
+- Verhalten: Satz `schwimmer` in `js/greif3d-leben.js` (schwimmen, picken, gründeln, tauchen, schlafen, Flügel schlagen, `vh.trocknen`, `vh.balz`). Ohne `ast` landet jeder Vogel von oben.
+- Ruhender Hals möglichst wenig gebogen bauen, sonst gibt es im Flug Büschel. Lange Hälse: `sk: { HALS_LANG: true }`. Immer `flugs`, `fkopfs`, `gruendeln` oder `tauchen` ansehen.
