@@ -6,6 +6,7 @@ Stand 31.12.2026, seit dem Umbau auf `tools/greif3d` mit einer Datei je Art. Der
 
 - **Greif:** eine Datei `arten/<id>.js`, als Kopie von `arten/maeusebussard.js`. Sonst wird nichts geändert: nicht `js/greif3d*.js`, nicht die Werkzeuge, nicht die Datei einer anderen Art.
 - **Krähenvogel:** eine Datei `arten/<id>.js`, als Kopie von `arten/rabenkraehe.js`. Körper, Kopf, Schnabel, Flügel und Schwanz kommen aus `arten/_kraehen.js`, die Art nennt nur ihre Abweichungen (Liste im Kopf der Datei).
+- **Eule, Specht, Taube, Hühnervogel, Segler:** genauso, Gerüst und Vorbild sind `_eulen.js` (`waldkauz.js`), `_spechte.js` (`buntspecht.js`, sitzt liegend auf dem Stamm), `_tauben.js` (`ringeltaube.js`), `_huehner.js` (`rebhuhn.js`), `_segler.js` (`mauersegler.js`, zeigt sich nur fliegend). Eisvogel, Wiedehopf, Kuckuck und Bienenfresser bauen auf `_kraehen.js` auf.
 - **Anderer großer Vogel** (Reiher, Gans): dasselbe Gerüst, aber Achse, Gelenke, Kopf, Flügeltafeln und Verhalten neu.
 - **Singvogel oder viele Arten auf einmal**: der Baukasten in `tools/vogel3d` ist schneller, siehe dort `LIES_MICH.md`.
 - **Säugetier**: `tools/saeuger3d`. Von hier gelten nur Vorgehen und Fehlerliste.
@@ -120,3 +121,10 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - Zusammenhängende Felder (Schulterfleck der Elster) als eigene dichte Federlage bauen.
 - Verhalten: `vh.satz: "kraehe"` (Rufen mit Verbeugung, Picken nur am Boden, Schnabelwetzen nur auf dem Ast), `vh.schwanzwippen` (Häufigkeit) für Elster und Häher.
 - Ob eine Art in der Vogelschau am Boden steht, sagt `BODEN` in `js/vogelschau.js`, für die Sammlung `BODEN` in `tools/portraet/arten.js`.
+
+## Landvögel, was dabei auffiel
+- **Eigene Kopfform messen.** Der Eisvogel mit dem runden Krähenkopf sah „ganz komisch“ aus (Moritz). Weicht der Umriss vom Grundkopf ab, Scheitel, Stirn und Kinn am Foto ausmessen und als `schaedel(p, bau)` angeben, dazu `achsekopf` (Übergang vom Hals in den Kopf). Beispiel `eisvogel.js`.
+- **Aufstellbare Haube:** Federn bekommen einen Wert `haube` (0 bis 1, von vorn nach hinten), die Art `haube: { von, bis, winkel }`. Bewegt wird sie mit `haube` in der Haltung. Beispiel `wiedehopf.js`.
+- **Sonderbilder** (Schritte, Balz, Fisch im Schnabel, Sturzflug) stehen in `blatt-land.js`, die der Wasser- und Watvögel in `blatt-ufer.js`. Gerechnet wird nur, was der Eintrag in `bilder/voegel/index.json` schon hat, fehlt eins, bricht `blatt.js` ab.
+- **Spechte:** `blatt.js` nennt am Ende die Kopfmitte. Diese Werte gehören in `js/szene-hoehle.js` (`kopf`), sonst schaut der Vogel neben dem Loch heraus.
+- **Bodenvögel** in `js/vogelschau.js` bei `BODEN` eintragen, sonst sitzen sie auf dem Ast.

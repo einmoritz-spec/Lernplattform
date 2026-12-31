@@ -18,7 +18,7 @@ window.BlattLand = ({ Z, P, art, F_, T, neu, gib, AF, gl, G, luft }) => {
     [[.42, -.46], [-.18, .26]].forEach(([a, b], i) => setze("x" + i, steh(S, { fuss: fuesse(S, [a * s, b * s], [0, i ? h * .8 : 0]), duck: i ? 0 : s * s * .05 / Math.max(6, SK.KNIE[1]), kx: i ? 0 : .4 }))); const b = tat("balz", 4); if (b) setze("x3", b); }
   if (satz === "wiedehopf") setze("x0", steh(S, { haube: 1, hh: .5, nick: .05 }));
   if (satz === "eisvogel") {
-    setze("x0", { ...steh(S), nick: -1.25, kn: -1.25, schlank: .6, hv: 1.2, hh: -.4, bodenlos: true, fuss: [1, -1].map(s => { const o = q.dreh(q.a(0, 1, 0, S * G), [SK.HUEFTE[0] - 2.2, SK.HUEFTE[1] + 1.4, .9 * s]); return [...o, S * G, .8, 2.6]; }) });
+    setze("x0", { ...steh(S), nick: -2.35, kn: -1.4, schlank: .8, hv: .6, hh: .3, bodenlos: true, fuss: [1, -1].map(s => { const o = q.dreh(q.a(0, 1, 0, S * G), [SK.HUEFTE[0] - .6, SK.HUEFTE[1] + 2.6, .9 * s]); return [...o, S * G, .8, 2.6]; }) });
     const f = (w, s) => ({ fisch: fisch("ukelei", 5.6, w, s) }), quer = { schnabel: .14 };
     setze("y0", steh(S, quer), 6, f(0, 0)); setze("y1", steh(S, { ...quer, kd: -.75 }), 6, f(0, 0)); setze("y2", steh(S, { ...quer, kd: .5, kn: -.7, hv: 1, hh: -.8 }), 6, f(0, 0)); setze("y3", steh(S, { schnabel: .2, kn: .6, hh: 1 }), 6, f(1, 0)); setze("y4", steh(S, { schnabel: .14, kn: .66, hh: 1, kehle: .5 }), 6, f(1, .45));
     for (let i = 0; i < 8; i++) setze("F" + i, { ...luft(i, -14), ...quer }, -5, f(0, 0), 1);
