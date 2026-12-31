@@ -6,7 +6,7 @@
 if (Vogel3D.eigen) return; Vogel3D.eigen = true;
 const { bild, leben } = Vogel3D, PROGS = new WeakMap(), kopf = bin => JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true))));
 /* Haltung zwischen beiden Maßen, k Faktor */
-const mass = (h, k) => ({ ...h, x: h.x * k, y: h.y * k, z: h.z * k, fuss: h.fuss && h.fuss.map(f => [f[0] * k, f[1] * k, f[2] * k, ...f.slice(3)]) });
+const mass = (h, k) => ({ ...h, x: h.x * k, y: h.y * k, z: h.z * k, fuss: h.fuss && h.fuss.map(f => { const r = [f[0] * k, f[1] * k, f[2] * k, ...f.slice(3)], a = f.halm; if (a) r.halm = { ...a, m: a.m.map(x => x * k), r: a.r * k }; return r; }) }); Vogel3D.mass = mass; /* auch für js/greif3d-halm.js */
 const strecke = (V, k) => { const r = new Float32Array(V); for (let i = 0; i < 12; i++) r[i] *= k; return r; };
 Vogel3D.bild = (gl, bin, federn, wahl = {}) => {
   const a = kopf(bin); if (!a.greif3d) return bild(gl, bin, federn, wahl);
