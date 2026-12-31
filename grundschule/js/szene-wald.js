@@ -203,7 +203,7 @@ function hindernisse(st) {
   for (const p of window.SzPflanzen?.hohe?.(st) || []) dazu(p, p.h * .32); feldvon = { st: W, H, K: new Map() }; return H;
 }
 /* Abstand zum Hindernis: unter 1 stünde ein Tier der Länge l darin */
-const drin = (h, x, y, l) => Math.hypot((x - h.x) / (h.b + l * .30), (y - h.y) / (h.t + l * .045 + 1));
+const drin = (h, x, y, l) => { const a = (x - h.x) / (h.b + l * .30), b = (y - h.y) / (h.t + l * .045 + 1); return Math.sqrt(a * a + b * b); };
 /* Der nächste freie Platz neben Farn, Stein und Wasser */
 function frei(st, x, y, l) { for (let n = 0; n < 6; n++) { const h = hindernisse(st).find(h => drin(h, x, y, l) < 1); if (!h) break; const q = Math.max(.05, drin(h, x, y, l)), dx = (x - h.x) || 1, dy = y - h.y; /* lieber nach vorn oder zur Seite heraus als dahinter */ x = h.x + dx / q * 1.04; y = h.y + dy / q * 1.04; }
   const gut = (x, y) => y > st.lichtung.kante(x) + 2 && y < st.boden(x) - 5 * st.s && !hindernisse(st).some(h => drin(h, x, y, l) < 1); if (gut(x, y)) return [x, y];
@@ -225,7 +225,7 @@ function pfad(st, a, b, l, saat, blick) {
   }
   /* gleichmäßig teilen, weich ziehen, aus den Hindernissen schieben */
   const teile = (P, h) => { const O = [P[0]]; let rest = h; for (let i = 1; i < P.length; i++) { let [x, y] = P[i - 1]; const [u, v] = P[i]; let d = Math.hypot(u - x, (v - y) * TIEF); while (d >= rest) { const q = rest / d; x += (u - x) * q; y += (v - y) * q; O.push([x, y]); d -= rest; rest = h; } rest -= d; } const e = P.at(-1), z = O.at(-1); if (O.length > 1 && Math.hypot(e[0] - z[0], (e[1] - z[1]) * TIEF) < h * .5) O.pop(); O.push(e); return O; };
-  const h0 = Math.max(3, lm * .07), h = Math.max(1.4, lm * .07); P = teile(P, h0); const zieh = n => { for (let k = 0; k < n; k++) { let v = P[0]; for (let i = 1; i < P.length - 1; i++) { const p = P[i], q = [(v[0] + 2 * p[0] + P[i + 1][0]) / 4, (v[1] + 2 * p[1] + P[i + 1][1]) / 4]; v = p; P[i] = q; } } }, schieb = (v = 1) => { for (let i = 1; i < P.length - 1; i++) { const [x, y] = P[i], L = l(y) * v; for (const o of Z) { const q = drin(o, x, y, L) / o.k; if (q < 1) P[i] = [o.x + (P[i][0] - o.x) / Math.max(q, .1), o.y + (P[i][1] - o.y) / Math.max(q, .1)]; } } };
+  const h0 = Math.max(3, lm * .07), h = Math.max(1.4, lm * .07); P = teile(P, h0); const zieh = n => { for (let k = 0; k < n; k++) { let v = P[0]; for (let i = 1; i < P.length - 1; i++) { const p = P[i], q = [(v[0] + 2 * p[0] + P[i + 1][0]) / 4, (v[1] + 2 * p[1] + P[i + 1][1]) / 4]; v = p; P[i] = q; } } }, schieb = (v = 1) => { for (let i = 1; i < P.length - 1; i++) { const [x, y] = P[i], L = l(y) * v; for (const o of Z) { if (Math.abs(x - o.x) > o.b + L * .3 || Math.abs(y - o.y) > o.t + L * .045 + 1) continue; const q = drin(o, x, y, L) / o.k; if (q < 1) P[i] = [o.x + (P[i][0] - o.x) / Math.max(q, .1), o.y + (P[i][1] - o.y) / Math.max(q, .1)]; } } };
   if (alt) P = alt; else { zieh(90); for (let i = 0; i < 4; i++) { schieb(); zieh(8); } P = teile(P, h); zuletztWeg = { k: kennung, P }; }
   /* Das Tier folgt dem Weg wie an einer kurzen Leine und dreht sich dabei nur so schnell, wie es ein Körper seiner Länge kann */
   const O = [], n = P.length, vor = Math.max(2, Math.round(lm * .55 / h)); let [x, y] = a, phi = blick ?? Math.atan2((P[Math.min(n - 1, vor)][1] - y) * TIEF, P[Math.min(n - 1, vor)][0] - x), i = 0, dr = 0; O.push({ x, y, phi });
