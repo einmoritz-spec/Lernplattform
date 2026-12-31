@@ -1,7 +1,7 @@
 /* Wasserralle: geduckt, schmal, langer roter Schnabel, blaugraues Gesicht, Flanken schwarzweiß gebändert, Schwanz gestelzt und zuckend */
 const wat = require("./_watvoegel");
 module.exports = (alt, kleid, X) => { const a = "#8f6536", b = "#a37543", streif = { muster: ["#1d150e", 3, .30] };
-  const R = wat(alt, X, "wasserralle", { art: "steher", breit: .86, schnabel: t => X.M("#dc4a2c", "#7a3a30", X.weich(.55, 1, t)), bein: "#b07a66", auge: "#c23a20", augeR: .17, augenring: "#3a2a26", pupille: .45, schnabelDick: .25, beinDick: .085, zehe: .95, schlag: 7, flanke: .02, schwanzLang: 1.5, fussX: .2,
+  const R = wat(alt, X, "wasserralle", { art: "steher", breit: .80, schnabel: t => X.M("#dc4a2c", "#7a3a30", X.weich(.55, 1, t)), bein: "#b07a66", auge: "#c23a20", augeR: .17, augenring: "#3a2a26", pupille: .45, schnabelDick: .25, beinDick: .085, zehe: .95, schlag: 7, flanke: 0, schwanzLang: 1.5, fussX: .2,
     wesen: { baumelt: 1, schlank: .5, schrittdauer: .2, kopfruck: .14, gewichte: { schreiten: 5, picken: 3, lauern: 1.5, schwanzwackeln: 3, schauen: 2, strecken: .3 } },
     zonen: ({ feld, strich }) => [
       [strich([[950, 255], [925, 232]], 12), "#463a34", "#54463e"], [p => p.s > .74 && p.ky > .50 - p.kx * .1 && p.kz < .8, "#4d3923", "#5f4629", { muster: ["#1f1710", 1, .3] }],

@@ -2,7 +2,7 @@
 const K = [160, 130, 114], SW = [28, 26, 28], W = [230, 226, 216], GE = [230, 194, 44], RO = [186, 46, 36], GRAU = [126, 122, 124], ROST = [158, 78, 46];
 module.exports = {
   id: "seidenschwanz", name: "Seidenschwanz", laenge_cm: 19, unruhe: .3, sparen: 1.5,
-  gestalt: { nacken: .45, rumpf: [1.18, .89, .94], haltung: 22, kopf: .80, hals: [.28, .24], ruecken: .45, kehle: .15, stirn: .02, haube: .95, haubeauf: .08, bein: .72, beindicke: 1.1 },
+  gestalt: { woelbung: -.22, nacken: .2, rumpf: [1.2, .75, .82], haltung: 20, kopf: .83, hals: [.40, .36], ruecken: .45, kehle: .15, stirn: .02, haube: .95, haubeauf: .08, bein: .72, beindicke: 1.1 },
   schwanz: { l: 1.08, b: 1.12, winkel: -45 }, fluegel: { l: .96, neig: -.055, spitz: .35, hoch: .6, fall: -.12, g: 1.3 },
   schnabel: { l: .62, h: 1.1, b: 1.3, kegel: .25, haken: .12, oben: [34, 30, 32], unten: [70, 62, 62], spitze: [28, 26, 28], spitzeab: .7 },
   auge: { r: .95, iris: [56, 24, 16], ring: [30, 27, 28] }, beinfarbe: [62, 54, 52], krallen: [36, 32, 32],

@@ -26,9 +26,9 @@ function zeichnung(o, F) {
 }
 module.exports = {
   id: "braunkehlchen", name: "Braunkehlchen", laenge_cm: 13.5,
-  gestalt: { rumpf: [.91, .85, .87], haltung: 28, kopf: .96, hals: [.44, .24], ruecken: .5, kehle: 1.3, scheitel: -.04, bein: 1.1, beindicke: .78 },
+  gestalt: { rumpf: [.91, .85, .87], haltung: 28, kopf: .96, hals: [.49, .33], ruecken: .5, kehle: -.15, woelbung: -.26, scheitel: -.04, bein: 1.1, beindicke: .78 },
   schwanz: { l: 1.1, b: .92, winkel: -46 },
-  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: -.12 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .42, fall: -.12 },
   schnabel: { l: .85, h: .95, b: 1.0, oben: [28, 26, 26], unten: [34, 31, 31] },
   auge: { r: .98, iris: [30, 20, 14], ring: [44, 36, 31] }, beinfarbe: [32, 29, 29],
   farben: { kopf: [70, 54, 42], ruecken: [150, 120, 86], schulter: [148, 118, 85], buerzel: [172, 138, 98], oberschwanz: [170, 138, 100], brust: [226, 152, 92], bauch: [242, 226, 200], flanke: [232, 188, 140], steiss: [241, 222, 192], kehle: [230, 162, 104], kinn: [243, 236, 222], halsseite: [214, 156, 104], nacken: [138, 109, 78], scheitel: [98, 76, 56], stirn: [108, 85, 62], zuegel: [60, 47, 38], ueberauge: [245, 240, 228], augenstrich: [54, 42, 34], ohr: [70, 54, 42], wange: [66, 51, 40], bart: [243, 237, 224] },

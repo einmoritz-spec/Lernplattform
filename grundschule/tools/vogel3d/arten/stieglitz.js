@@ -2,7 +2,7 @@
 const RO = [188, 34, 26], WE = [234, 230, 222], SW = [28, 25, 26], GE = [255, 202, 0], BR = [146, 102, 64];
 module.exports = {
   id: "stieglitz", name: "Stieglitz", laenge_cm: 12.5,
-  gestalt: { rumpf: [1.1, .85, .88], haltung: 13, kopf: 0.86, hals: [0.2, 0.24], ruecken: .55, kehle: 1.1, scheitel: .04, stirn: .08, bein: .82, beindicke: .85, nacken: 0.25 },
+  gestalt: { rumpf: [1.1, .75, .80], woelbung: -.22, haltung: 13, kopf: 0.84, hals: [0.38, 0.27], ruecken: .55, kehle: 0, scheitel: .04, stirn: .08, bein: .82, beindicke: .85, nacken: 0.2 },
   schwanz: { l: 1.18, b: .95, winkel: -46, kerbe: .28 }, fluegel: { l: 1.18, spitz: .3, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: 1.14, h: 1.28, b: 1.14, kegel: .8, oben: [216, 190, 176], unten: [234, 216, 200], rand: [190, 160, 144], spitze: [58, 46, 42], spitzeab: .72 }, auge: { r: .93, iris: [36, 22, 16], ring: [40, 28, 26] }, beinfarbe: [164, 122, 106],
   farben: { ruecken: BR, schulter: [142, 100, 64], buerzel: [186, 166, 142], oberschwanz: [60, 50, 44], bauch: [232, 228, 218], brust: [230, 224, 212], flanke: [178, 130, 84], steiss: [234, 230, 222], hose: [200, 176, 148], halsseite: [172, 134, 100], kopf: WE, kehle: WE, wange: WE, ohr: WE, nacken: [150, 112, 78], scheitel: SW, stirn: RO, ring: [44, 28, 26] },

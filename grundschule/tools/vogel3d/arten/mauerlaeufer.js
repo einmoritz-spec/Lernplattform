@@ -5,7 +5,7 @@ const kehle = (c, tief) => o => { const { dx, dy, auf } = o, r = (o.zufall - .5)
   o.misch(c, Math.max(k, b)); };
 module.exports = {
   id: "mauerlaeufer", name: "Mauerläufer", laenge_cm: 16.5,
-  gestalt: { rumpf: [1.06, .78, .84], haltung: -2, kopf: .78, hals: [1.5, -.6], ruecken: .5, kehle: .6, nacken: .1, scheitel: -.05, stirn: -.06, bein: .7, beindicke: .95, zehe: 1.3, kralle: 1.7 },
+  gestalt: { rumpf: [1.06, .80, .84], haltung: -2, kopf: .86, hals: [.85, -.34], ruecken: .5, kehle: .6, nacken: .1, scheitel: -.05, stirn: -.06, bein: .7, beindicke: .95, zehe: 1.3, kralle: 1.7 },
   schwanz: { l: .92, b: 1.15, winkel: -58, stufe: .1 }, fluegel: { hoch: -.1, fall: -.14, g: 1.32, l: 1.12, spitz: 0, breit: 1.1 },
   schnabel: { l: 2.9, h: .74, b: .7, bogen: .8, oben: [30, 29, 32], unten: [38, 36, 40] },
   auge: { r: .86, iris: [34, 22, 16], ring: [104, 106, 112] }, beinfarbe: [40, 38, 42], krallen: [26, 24, 28],

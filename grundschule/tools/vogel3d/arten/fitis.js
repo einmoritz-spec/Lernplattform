@@ -1,7 +1,7 @@
 /* Fitis: wie der Zilpzalp, aber gestreckter, gelblicher, deutlicher heller Überaugenstreif, helle fleischbraune Beine, längere Handschwingen */
 const Z = require("./zilpzalp"), D = [84, 78, 54], S = [134, 130, 78];
 module.exports = { ...Z, id: "fitis", name: "Fitis", laenge_cm: 12,
-  gestalt: { ...Z.gestalt, rumpf: [1.12, .80, .82], kopf: .85, scheitel: -.02, stirn: -.02 },
+  gestalt: { woelbung: -.2, ...Z.gestalt, rumpf: [1.17, .73, .77], kopf: .86, scheitel: -.02, stirn: -.02, haltung: 5 },
   fluegel: { ...Z.fluegel, l: 1.14, spitz: .28 }, schnabel: { ...Z.schnabel, l: .78, oben: [92, 74, 54], unten: [186, 140, 92], spitze: [70, 56, 44] },
   beinfarbe: [168, 124, 88], krallen: [110, 84, 60],
   farben: { ...Z.farben, ruecken: [112, 109, 74], buerzel: [124, 122, 78], nacken: [112, 108, 74], scheitel: [106, 101, 68], kopf: [124, 117, 80], bauch: [230, 226, 200], brust: [216, 208, 158], flanke: [196, 186, 142], steiss: [232, 226, 186], kehle: [228, 220, 168], kinn: [232, 226, 182], wange: [186, 176, 124], ohr: [150, 140, 96], halsseite: [160, 150, 104] },

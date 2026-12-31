@@ -6,7 +6,7 @@ const gesicht = (o, zug, braue, wange) => { if (o.Z.kopf <= .3) return; const { 
   o.misch(zug, Math.exp(-Math.pow(Math.hypot((dx - .34) / .44, (dy - .01 - .06 * dx) / (.13 + .07 * a(.0, .6, dx))), 4)) * .9); };
 module.exports = {
   id: "gruenfink", name: "Grünfink", laenge_cm: 15,
-  gestalt: { rumpf: [1.14, .89, .92], haltung: 14, kopf: 0.92, hals: [0.18, 0.18], ruecken: .55, kehle: 1.1, nacken: 0.55, scheitel: .0, stirn: .08, bein: .92 },
+  gestalt: { rumpf: [1.17, .77, .81], woelbung: -.22, haltung: 14, kopf: 0.85, hals: [0.4, 0.3], ruecken: .55, kehle: 0, nacken: 0.3, scheitel: .0, stirn: .08, bein: .92 },
   schwanz: { l: 1.14, b: 1.0, winkel: -50, kerbe: .42 }, fluegel: { l: 1.17, spitz: .22, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .90, h: 1.85, b: 1.7, kegel: .95, oben: [196, 168, 146], unten: [218, 194, 170], rand: [128, 98, 88], spitze: [110, 92, 88], spitzeab: .75 },
   auge: { r: .94, iris: [36, 24, 18], ring: [62, 52, 36] }, beinfarbe: [184, 134, 118], krallen: [86, 68, 58],

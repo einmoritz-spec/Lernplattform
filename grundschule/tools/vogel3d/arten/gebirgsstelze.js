@@ -21,7 +21,7 @@ const hinten = o => {
 };
 module.exports = {
   id: "gebirgsstelze", name: "Gebirgsstelze", laenge_cm: 19, sparen: 1.35,
-  gestalt: { rumpf: [1.20, .72, .75], haltung: 6, kopf: .74, hals: [0.3, 0.28], ruecken: 0.4, nacken: 0.85, kehle: .15, scheitel: .02, stirn: .03, bein: 1.05, beindicke: .62 },
+  gestalt: { rumpf: [1.22, .67, .71], haltung: 4, kopf: .77, hals: [.4, .32], ruecken: 0.4, nacken: .2, kehle: 0, scheitel: .02, stirn: .03, bein: 1.05, beindicke: .62, woelbung: -.2 },
   schwanz: { l: 2.75, b: 1.05, winkel: -32 }, fluegel: { l: .92, spitz: 0, neig: .05, hoch: .45, fall: -.12, g: 1.15 },
   schnabel: { l: .98, h: .66, b: .7, oben: [44, 42, 44], unten: [72, 66, 64] }, auge: { r: 1.0, iris: [30, 20, 16], ring: [120, 118, 116] }, beinfarbe: [146, 114, 100], krallen: [70, 56, 50],
   farben: { ruecken: GR, schulter: GR, buerzel: [146, 148, 44], oberschwanz: [150, 150, 40], bauch: [234, 206, 8], brust: GELB, flanke: [218, 208, 150], steiss: [236, 210, 0], hose: [196, 188, 132], nacken: GR, halsseite: [116, 122, 130], kopf: GR, scheitel: GR, stirn: GR, ring: [110, 114, 120] },

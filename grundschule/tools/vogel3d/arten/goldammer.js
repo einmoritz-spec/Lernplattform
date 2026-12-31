@@ -15,7 +15,7 @@ const kopf = (o, s, farbe) => {
 };
 module.exports = {
   id: "goldammer", name: "Goldammer", laenge_cm: 16.5,
-  gestalt: { rumpf: [1.18, .84, .87], haltung: 14, kopf: 0.82, hals: [0.24, 0.3], ruecken: 0.5, kehle: 1.1, scheitel: .05, stirn: .06, bein: .95, beindicke: .9, nacken: 0.4 },
+  gestalt: { rumpf: [1.18, .75, .80], woelbung: -.3, haltung: 14, kopf: 0.8, hals: [0.42, 0.32], ruecken: 0.5, kehle: 0, scheitel: .05, stirn: .06, bein: .95, beindicke: .9, nacken: 0.25 },
   schwanz: { l: 1.68, b: 1.0, winkel: -48, kerbe: .24 }, fluegel: { l: 1.09, spitz: .12, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .84, h: 1.22, b: 1.08, kegel: .68, oben: [98, 94, 98], unten: [156, 150, 148], spitze: [66, 60, 60], spitzeab: .72 },
   auge: { r: .98, iris: [34, 22, 14], ring: [150, 122, 50] }, beinfarbe: [168, 122, 94],

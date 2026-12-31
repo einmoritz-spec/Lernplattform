@@ -1,9 +1,9 @@
 /* Singdrossel: warmbraun, Brust rahmgelb mit dunklen Pfeilflecken, Unterflügel ockergelb */
 module.exports = {
   id: "singdrossel", name: "Singdrossel", laenge_cm: 21,
-  gestalt: { rumpf: [1.07, .84, .84], haltung: 25, kopf: .75, hals: [.52, .60], ruecken: .42, kehle: 1.3, scheitel: 0, stirn: 0, bein: 1.1, beindicke: .85 },
+  gestalt: { rumpf: [1.07, .78, .79], haltung: 25, kopf: .75, hals: [.62, .74], ruecken: .42, kehle: -.45, woelbung: -.34, scheitel: 0, stirn: 0, bein: 1.1, beindicke: .85 },
   schwanz: { l: 1.3, b: 1.12, winkel: -48 },
-  fluegel: { l: .93, spitz: .4, g: 1.33, hoch: .6, fall: -.12 },
+  fluegel: { l: .93, spitz: .4, g: 1.33, hoch: .44, fall: -.12 },
   schnabel: { l: 1.08, h: 1.3, b: 1.15, bogen: .10, oben: [74, 60, 48], unten: [182, 142, 92] },
   auge: { r: .92, iris: [38, 24, 16], ring: [206, 184, 150] }, beinfarbe: [206, 160, 132],
   farben: { kopf: [150, 122, 88], ruecken: [124, 98, 70], schulter: [124, 98, 70], buerzel: [128, 104, 74], oberschwanz: [124, 98, 70], brust: [226, 198, 150], bauch: [240, 235, 222], flanke: [228, 208, 172], steiss: [240, 235, 224], kehle: [240, 230, 210], kinn: [240, 232, 214], halsseite: [130, 104, 75], nacken: [124, 98, 70], scheitel: [122, 95, 67], stirn: [128, 101, 72], zuegel: [176, 150, 116], ueberauge: [168, 140, 104], augenstrich: [122, 98, 74], ohr: [160, 130, 95], wange: [196, 168, 128], bart: [84, 62, 44] },

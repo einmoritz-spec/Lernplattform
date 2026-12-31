@@ -1,6 +1,6 @@
 const { fluegel } = require("./_sth");
 /* Sitzwartenjäger. Flügel: rotbraune Deckenfläche, grüne Armschwingen, blaugrüne Hand, ohne Kästchen */
-const TIEF = .75, ab = P => P.map(p => [p[0], p[1] - TIEF, ...p.slice(2)]), um = o => o && ({ ...o, ort: [o.ort[0], o.ort[1] - TIEF, ...o.ort.slice(2)] });
+const TIEF = 1.2, ab = P => P.map(p => [p[0], p[1] - TIEF, ...p.slice(2)]), um = o => o && ({ ...o, ort: [o.ort[0], o.ort[1] - TIEF, ...o.ort.slice(2)] });
 module.exports = (alt, kleid, X) => ({
   /* winzige Füße: der ganze Vogel sitzt tiefer, die Hose verschwindet fast im Bauch */
   kette: ab(alt.kette), plus: ab(alt.plus || []), schwanz: um(alt.schwanz), offen: um(alt.offen),

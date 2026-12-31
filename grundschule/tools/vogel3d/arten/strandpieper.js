@@ -4,7 +4,7 @@ const OL = [100, 90, 66], HELL = [190, 178, 140], DU = [58, 48, 34];
 const m = (art, staerke, abstand, gross) => ({ art, farbe: DU, staerke, abstand, gross });
 module.exports = {
   id: "strandpieper", name: "Strandpieper", laenge_cm: 16.5, unruhe: 1,
-  gestalt: { rumpf: [1.17, .80, .82], haltung: 14, kopf: .76, hals: [.26, .30], ruecken: .4, nacken: .85, kehle: .15, scheitel: -.02, bein: 1.12, beindicke: .80, zehe: 1.12, kralle: 1.6 },
+  gestalt: { rumpf: [1.19, .73, .77], haltung: 9, kopf: .8, hals: [.36, .34], ruecken: .4, nacken: .2, kehle: 0, scheitel: -.02, bein: 1.12, beindicke: .80, zehe: 1.12, kralle: 1.6, woelbung: -.2 },
   schwanz: { l: 1.5, b: .9, winkel: -41, kerbe: .14 }, fluegel: { l: 1.08, spitz: .02, hoch: .6, fall: -.12, neig: -.075, g: 1.2 },
   schnabel: { l: 1.0, h: .84, b: .84, oben: [50, 40, 34], unten: [150, 118, 82], spitze: [40, 34, 30], spitzeab: .55 },
   auge: { r: .95, iris: [36, 24, 16], ring: [150, 140, 110] }, beinfarbe: [74, 58, 50], krallen: [56, 44, 36],

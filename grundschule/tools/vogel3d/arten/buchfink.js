@@ -4,7 +4,7 @@ const W = [240, 236, 226], S = [48, 42, 38];
 const nacken = (c, r) => o => { if (o.oben > .1 && o.y > 3.6) o.misch(r, o.oben * o.auf(.55, .10, o.x + (o.y - 4.5) * .35) * o.auf(-1.1, -.6, o.x)); if (o.Z.kopf > .15) o.misch(c, o.auf(-.55, -.95, o.dx + .25 * o.dy) * o.auf(.10, .50, o.x + (o.y - 4.5) * .35) * o.auf(.15, .5, o.Z.kopf)); };
 module.exports = {
   id: "buchfink", name: "Buchfink", laenge_cm: 15.5,
-  gestalt: { rumpf: [1.16, .83, .86], haltung: 14, kopf: 0.82, hals: [0.24, 0.3], ruecken: 0.5, kehle: 1.1, scheitel: .08, stirn: .12, bein: .95, beindicke: .9, nacken: 0.45 },
+  gestalt: { rumpf: [1.16, .74, .79], woelbung: -.22, haltung: 14, kopf: 0.8, hals: [0.42, 0.32], ruecken: 0.5, kehle: 0, scheitel: .08, stirn: .12, bein: .95, beindicke: .9, nacken: 0.3 },
   schwanz: { l: 1.45, b: 1.05, winkel: -48, kerbe: .22 }, fluegel: { l: 1.15, spitz: .2, g: 1.25, hoch: .5, fall: -.12 },
   schnabel: { l: .74, h: 1.15, b: 1.08, kegel: .9, oben: [92, 108, 128], unten: [128, 142, 156], spitze: [50, 54, 62], spitzeab: .7 }, auge: { r: .98, iris: [40, 26, 18], ring: [70, 52, 44] }, beinfarbe: [130, 98, 84],
   farben: { ruecken: [126, 84, 62], schulter: [124, 84, 64], buerzel: [120, 130, 74], oberschwanz: [100, 108, 98], bauch: [222, 202, 190], brust: [194, 128, 108], flanke: [196, 146, 128], steiss: [232, 226, 214], hose: [200, 180, 165], nacken: [104, 122, 142], halsseite: [160, 116, 100], kopf: [190, 118, 92], scheitel: [106, 126, 148], stirn: [44, 42, 44], kehle: [194, 124, 102], wange: [190, 116, 86], ohr: [186, 114, 86], zuegel: [170, 104, 80], ueberauge: [150, 114, 100], ring: [200, 134, 106] },

@@ -2,7 +2,7 @@
 const B = [34, 44, 72], D = [30, 36, 56], R = [170, 76, 36], W = [236, 232, 222], S = [42, 42, 50];
 module.exports = {
   id: "rauchschwalbe", name: "Rauchschwalbe", laenge_cm: 18, feder: .85,
-  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.26, .7, .76], haltung: 14, kopf: .76, hals: [.26, .34], scheitel: -.30, stirn: -.22, bein: .42, beindicke: .65, nacken: 0 },
+  gestalt: { ruecken: .3, kehle: 0, rumpf: [1.28, .66, .72], haltung: 7, kopf: .73, hals: [.55, .2], scheitel: -.05, stirn: -.05, bein: .42, beindicke: .65, nacken: 0 },
   schwanz: { l: 1.02, b: .85, winkel: -51, kerbe: .9, spiess: 1.5 }, fluegel: { breit: .72, l: 1.18, spitz: .55, hoch: .4, fall: -.13, g: 1.36 },
   schnabel: { l: .52, h: .8, b: 1.8, kegel: .1, haken: .05, oben: [30, 28, 30], unten: [40, 36, 36] },
   auge: { r: .92, iris: [34, 24, 20], ring: [28, 28, 38] }, beinfarbe: [70, 54, 50],

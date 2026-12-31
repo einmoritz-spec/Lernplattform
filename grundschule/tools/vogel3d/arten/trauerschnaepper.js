@@ -18,9 +18,9 @@ function teilung(o, F) {
 }
 module.exports = {
   id: "trauerschnaepper", name: "Trauerschnäpper", laenge_cm: 13,
-  gestalt: { rumpf: [.92, .83, .85], haltung: 31, kopf: .95, hals: [.44, .24], ruecken: .5, kehle: 1.3, scheitel: .02, stirn: .05, bein: .82, beindicke: .75 },
+  gestalt: { rumpf: [.92, .83, .85], haltung: 31, kopf: .95, hals: [.50, .34], ruecken: .5, kehle: -.20, woelbung: -.28, scheitel: .02, stirn: .05, bein: .82, beindicke: .75 },
   schwanz: { l: 1.22, b: .95, winkel: -47 },
-  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: -.12 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .41, fall: -.12 },
   schnabel: { l: .80, h: .92, b: 1.15, oben: [26, 25, 27], unten: [30, 29, 31] },
   auge: { r: 1.05, iris: [30, 20, 14], ring: [28, 26, 28] }, beinfarbe: [28, 27, 28],
   farben: { kopf: [32, 31, 34], ruecken: [34, 32, 35], schulter: [34, 32, 35], buerzel: [74, 72, 76], oberschwanz: [32, 31, 34], brust: [244, 243, 239], bauch: [245, 244, 240], flanke: [236, 234, 229], steiss: [246, 245, 241], kehle: [245, 244, 240], kinn: [245, 244, 240], halsseite: [240, 239, 235], nacken: [34, 32, 35], scheitel: [31, 30, 33], stirn: [244, 243, 239], zuegel: [30, 29, 32], ueberauge: [31, 30, 33], augenstrich: [30, 29, 32], ohr: [32, 31, 34], wange: [36, 34, 37], bart: [240, 239, 235] },

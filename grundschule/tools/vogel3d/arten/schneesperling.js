@@ -7,7 +7,7 @@ const kopf = (latz, kalt) => o => { const { dx, dy, auf } = o, r = (o.zufall - .
   const l = auf(1.1, .75, Math.hypot((dx - .52) / .44, (dy + .62) / .42) + r) * auf(.66, .4, Math.abs(o.z)) * latz; o.misch([42, 40, 43], l); };
 module.exports = {
   id: "schneesperling", name: "Schneesperling", laenge_cm: 18,
-  gestalt: { rumpf: [1.2, .84, .88], haltung: 14, kopf: .79, hals: [.32, .34], ruecken: .55, kehle: 1.15, scheitel: -.02, stirn: .0, bein: .95, beindicke: 1.05, nacken: .3 },
+  gestalt: { rumpf: [1.2, .76, .81], woelbung: -.28, haltung: 14, kopf: 0.79, hals: [0.44, 0.35], ruecken: .55, kehle: 0.1, scheitel: -.02, stirn: .0, bein: .95, beindicke: 1.05, nacken: 0.2 },
   schwanz: { l: 1.48, b: 1.05, winkel: -46, kerbe: .1 }, fluegel: { l: 1.24, spitz: .3, g: 1.26, hoch: .5, fall: -.12 },
   schnabel: { l: .92, h: 1.16, b: 1.02, kegel: .74, oben: [38, 36, 38], unten: [54, 50, 50] },
   auge: { r: .94, iris: [40, 26, 18], ring: [96, 96, 96] }, beinfarbe: [44, 39, 38], krallen: [26, 22, 22],

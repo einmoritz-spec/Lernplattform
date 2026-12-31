@@ -6,7 +6,7 @@ const kappe = (o, c) => { if (!(o.Z.kopf > .3 || (o.x > 1.6 && o.y > 4.5))) retu
 const rumpfzeichnung = (o, gr) => { const a = o.auf; if (o.unten < .5) { o.misch(gr, a(-1.05, -1.30, o.dx) * a(-1.25, -.8, o.dy) * a(.45, .15, o.dy)); o.misch(W, a(-1.40, -1.62, o.x) * a(-2.35, -2.15, o.x) * a(3.0, 3.3, o.y)); } };
 module.exports = {
   id: "gimpel", name: "Gimpel", laenge_cm: 16,
-  gestalt: { rumpf: [1.1, 1.0, 1.02], haltung: 15, kopf: .93, hals: [0.12, 0.1], ruecken: 0.6, kehle: 1.2, nacken: 0.7, scheitel: -.03, stirn: .04, bein: .82, beindicke: .95 },
+  gestalt: { rumpf: [1.16, 0.9, 0.93], haltung: 15, kopf: 0.85, hals: [0.38, 0.24], ruecken: 0.6, kehle: 0.1, nacken: 0.3, scheitel: -.03, stirn: .04, bein: .82, beindicke: .95 },
   schwanz: { l: 1.34, b: 1.05, winkel: -46, kerbe: .2 }, fluegel: { l: 1.07, spitz: .1, g: 1.2, hoch: 0.4, fall: -0.12 },
   schnabel: { l: .50, h: 1.75, b: 1.75, kegel: .9, bogen: .25, oben: [34, 32, 36], unten: [46, 42, 46], rand: [70, 62, 62] },
   auge: { r: .92, iris: [34, 22, 18], ring: [40, 32, 32] }, beinfarbe: [86, 66, 62], krallen: [44, 36, 34],

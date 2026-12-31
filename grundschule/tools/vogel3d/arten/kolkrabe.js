@@ -2,7 +2,7 @@
 const R = require("./rabenkraehe.js");
 module.exports = {
   ...R, id: "kolkrabe", name: "Kolkrabe", laenge_cm: 62,
-  gestalt: { ruecken: .3, kehle: .7, ...R.gestalt, rumpf: [1.3, .84, .86], kopf: .76, hals: [.65, .62], scheitel: -.22, stirn: -.18, nacken: 0, beindicke: 1.9, borsten: 0, haltung: 12 },
+  gestalt: { woelbung: -.3, ruecken: .3, ...R.gestalt, kehle: .25, rumpf: [1.3, .8, .84], kopf: .77, hals: [.88, .68], scheitel: -.05, stirn: -.05, nacken: 0, beindicke: 1.9, borsten: 0, haltung: 9 },
   schwanz: { l: 1.7, b: 1.25, winkel: -55, stufe: 1.15 }, fluegel: { l: 1.36, spitz: .34, g: 1.48, hoch: .47, fall: -.13, breit: .72 },
   schnabel: { l: 2.25, h: 3.6, b: 2, kegel: .22, bogen: .3, haken: .22, oben: [10, 10, 12], unten: [20, 20, 23] },
   auge: { ...R.auge, r: .8 },

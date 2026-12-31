@@ -7,9 +7,9 @@ const maske = k => function (o) {
   o.misch([242, 241, 238], weiss * (.45 + .55 * k)); };
 module.exports = {
   id: "gartenrotschwanz", name: "Gartenrotschwanz", laenge_cm: 14,
-  gestalt: { rumpf: [.92, .84, .86], haltung: 29, kopf: .88, hals: [.4, .2], ruecken: .5, kehle: 1.3, stirn: .05, bein: 1.08, beindicke: .72 },
+  gestalt: { rumpf: [.92, .84, .86], haltung: 29, kopf: .88, hals: [.49, .34], ruecken: .5, kehle: -.40, woelbung: -.33, stirn: .05, bein: 1.08, beindicke: .72 },
   schwanz: { l: 1.3, b: .95, winkel: -44 },
-  fluegel: { l: 1.09, spitz: .5, g: 1.2, hoch: .5, fall: -.1 },
+  fluegel: { l: 1.09, spitz: .5, g: 1.2, hoch: .38, fall: -.1 },
   schnabel: { l: .88, h: .92, b: .95, oben: [30, 28, 29], unten: [38, 35, 35] },
   auge: { r: 1.0, iris: [30, 20, 14], ring: [34, 32, 34] }, beinfarbe: [40, 36, 37],
   farben: { kopf: [124, 130, 140], ruecken: [122, 128, 138], schulter: [120, 126, 136], buerzel: [192, 92, 48], oberschwanz: [194, 92, 46], brust: [214, 112, 54], bauch: [238, 228, 214], flanke: [220, 142, 90], steiss: [232, 198, 164], kehle: [214, 112, 54], kinn: [214, 112, 54], halsseite: [124, 130, 140], nacken: [126, 132, 142], scheitel: [134, 140, 149] },

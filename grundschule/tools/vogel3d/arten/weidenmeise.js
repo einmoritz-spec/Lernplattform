@@ -1,7 +1,7 @@
 /* Weidenmeise: mattschwarze Kappe bis in den Nacken, weiße Wange, kleiner Kinnfleck, graubrauner Rücken, helles Feld auf den Armschwingen, dicker Nacken */
 const T = require("./tannenmeise"), W = [240, 238, 232], S = [32, 30, 31], GR = [134, 124, 110], F = [186, 179, 165];
 module.exports = { ...T, id: "weidenmeise", name: "Weidenmeise", laenge_cm: 12,
-  gestalt: { ...T.gestalt, rumpf: [.98, .93, .95], kopf: 1.02, nacken: .3, scheitel: .04 }, schwanz: { l: 1.18, b: .95, winkel: -46, stufe: .12 },
+  gestalt: { woelbung: -.2, ...T.gestalt, rumpf: [1.02, .79, .84], haltung: 11, kopf: 1.02, nacken: .1, scheitel: .04, hals: [.18, .14], kehle: .1 }, schwanz: { l: 1.18, b: .95, winkel: -46, stufe: .12 },
   schnabel: { l: .5, h: 1.0, b: .95, kegel: .42, oben: [34, 33, 36], unten: [58, 57, 60] }, auge: { r: .92, iris: [38, 24, 18], ring: [40, 38, 40] }, beinfarbe: [92, 100, 112],
   farben: { ruecken: GR, schulter: GR, buerzel: [142, 130, 112], oberschwanz: [116, 108, 98], bauch: [232, 226, 214], brust: [236, 231, 220], flanke: [208, 190, 164], steiss: [222, 208, 186], hose: [190, 176, 154], halsseite: [204, 192, 174], nacken: GR, kopf: S, kehle: W, ring: S },
   schiller: {},

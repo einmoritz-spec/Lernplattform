@@ -2,7 +2,7 @@
 const ROHR = require("../rohr.js"), D = [102, 77, 55], S = [130, 98, 68];
 module.exports = {
   id: "rohrschwirl", name: "Rohrschwirl", laenge_cm: 14,
-  gestalt: { nacken: .5, rumpf: [1.15, .80, .82], haltung: 11, kopf: .82, hals: [.26, .22], ruecken: .5, kehle: .5, scheitel: -.08, stirn: -.16, bein: 1.18, beindicke: .95, zehe: 1.15, kralle: 1.15 },
+  gestalt: { nacken: .1, rumpf: [1.2, .73, .77], haltung: 6, kopf: .84, hals: [.4, .28], ruecken: .4, kehle: .15, scheitel: -.08, stirn: -.16, bein: 1.18, beindicke: .95, zehe: 1.15, kralle: 1.15, woelbung: -.2 },
   schwanz: { l: 1.45, b: 1.16, winkel: -48, stufe: .85 }, fluegel: { l: 1.05, hoch: .42, fall: -.12, g: 1.16, spitz: .04 },
   schnabel: { l: 1.05, h: .88, b: .88, oben: [62, 50, 44], unten: [172, 138, 112], rand: [146, 114, 92], spitze: [56, 44, 38], spitzeab: .6 },
   auge: { r: .94, iris: [58, 40, 26], ring: [156, 134, 106], lid: [160, 136, 106] }, beinfarbe: [160, 122, 106], krallen: [112, 84, 74],

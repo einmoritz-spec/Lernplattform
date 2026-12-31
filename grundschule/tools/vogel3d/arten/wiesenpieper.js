@@ -3,7 +3,7 @@ const OL = [134, 116, 76], HELL = [222, 208, 170], DU = [66, 50, 32];
 const m = (art, staerke, abstand, gross) => ({ art, farbe: DU, staerke, abstand, gross });
 module.exports = {
   id: "wiesenpieper", name: "Wiesenpieper", laenge_cm: 15, unruhe: 1,
-  gestalt: { rumpf: [1.16, .78, .80], haltung: 14, kopf: .77, hals: [0.26, 0.3], ruecken: 0.4, nacken: 0.85, kehle: .15, scheitel: -.02, bein: 1.24, beindicke: .78, zehe: 1.1, kralle: 1.9 },
+  gestalt: { rumpf: [1.18, .72, .76], haltung: 9, kopf: .81, hals: [.36, .34], ruecken: 0.4, nacken: .2, kehle: 0, scheitel: -.02, bein: 1.24, beindicke: .78, zehe: 1.1, kralle: 1.9, woelbung: -.2 },
   schwanz: { l: 1.5, b: .9, winkel: -34, kerbe: .14 }, fluegel: { l: 1.2, spitz: .08, hoch: .5, fall: -.12, g: 1.2 },
   schnabel: { l: .88, h: .82, b: .84, oben: [74, 60, 48], unten: [206, 156, 112], spitze: [62, 50, 42], spitzeab: .65 },
   auge: { r: .95, iris: [40, 26, 18], ring: [200, 186, 150] }, beinfarbe: [164, 126, 106], krallen: [130, 100, 82],

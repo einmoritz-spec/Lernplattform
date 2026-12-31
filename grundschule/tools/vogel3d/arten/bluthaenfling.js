@@ -12,7 +12,7 @@ const zeichnung = (o, k = 1) => { const { dx, dy, auf } = o;
 };
 module.exports = {
   id: "bluthaenfling", name: "Bluthänfling", laenge_cm: 13.5,
-  gestalt: { rumpf: [1.14, .83, .85], haltung: 14, kopf: 0.83, hals: [0.22, 0.27], ruecken: 0.5, kehle: 1.1, scheitel: .04, stirn: .08, bein: .86, beindicke: .82, nacken: 0.45 },
+  gestalt: { rumpf: [1.14, .74, .78], woelbung: -.22, haltung: 14, kopf: 0.81, hals: [0.4, 0.29], ruecken: 0.5, kehle: 0, scheitel: .04, stirn: .08, bein: .86, beindicke: .82, nacken: 0.3 },
   schwanz: { l: 1.32, b: .95, winkel: -45, kerbe: .40 }, fluegel: { l: 1.19, spitz: .3, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .70, h: 1.14, b: 1.02, kegel: .86, oben: [112, 110, 116], unten: [154, 148, 148], spitze: [66, 60, 62], spitzeab: .68 },
   auge: { r: .98, iris: [44, 26, 16], ring: [96, 78, 64] }, beinfarbe: [124, 88, 74],
