@@ -31,7 +31,7 @@ const name = d => { const m = d.getMonth() + 1, t = d.getDate(), h = Szene.E.fes
   if (h.includes("ostern")) return n < -2 ? "Bald ist Ostern" : ["Karfreitag", "Karsamstag", "Ostersonntag", "Ostermontag"][n + 2]; if (h.includes("fasching")) return n === -48 ? "Rosenmontag" : n === -47 ? "Fastnacht" : "Fasching";
   if (h.includes("martin")) return t === 11 ? "Martinstag" : "Sankt Martin"; if (h.includes("halloween")) return "Halloween"; if (h.includes("zuckerfest")) return "Zuckerfest"; if (h.includes("ferien")) return "Sommerferien"; if (h.includes("schulanfang")) return "Schulanfang"; return ""; };
 
-let st, eier = new Set(), kerzenAus = new Set(), funken = [], raketen = [], naechste = 0, zugX = 0, flug = null;
+let st, eier = new Set(), kerzenAus = new Set(), zugX = 0, flug = null;
 const hat = f => st.feste.includes(f), { css, mix, klemm, weich, wuerfel } = Szene;
 const scheinC = (c, x, y, r, f, a) => { const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, css(f, a)); g.addColorStop(.3, css(f, a * .38)); g.addColorStop(1, css(f, 0)); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2); };
 
@@ -102,18 +102,6 @@ function kuerbis(c, x, y, r, an, sp) { c.save(); c.translate(x, y - r * .7); con
   c.globalCompositeOperation = "lighter"; scheinC(c, 0, r * .1, r * 3.4, [255, 150, 50], .34 * an); c.restore(); }
 
 /* ---------- Bewegtes ---------- */
-const PRACHT = [[255, 214, 140], [255, 240, 214], [246, 170, 160], [166, 200, 255], [255, 196, 96]];
-function platze(x, y, g = 1) { const f = PRACHT[Math.random() * 5 | 0], weide = Math.random() > .62, n = Math.round((weide ? 90 : 120) * (st.handy ? .6 : 1)), v = (weide ? 175 : 230) * g * (st.handy ? .62 : 1), L = []; for (let i = 0; i < n; i++) { const a = Math.random() * 6.283, z = Math.random() * 2 - 1, q = Math.sqrt(1 - z * z), k = v * (.92 + Math.random() * .16); L.push([Math.cos(a) * q * k, Math.sin(a) * q * k, Math.random()]); } funken.push({ x, y, t: 0, L, f: weide ? PRACHT[0] : f, kern: Math.random() > .5 ? PRACHT[1] : f, weide, dauer: weide ? 3.4 : 2.300, r: v }); }
-function feuerwerk(c, dt, t) {
-  if (t > naechste && raketen.length + funken.length < 5) { naechste = t + 700 + Math.random() * 1900; const x = st.breit * (Math.random() < .5 ? .08 + Math.random() * .22 : .7 + Math.random() * .22); raketen.push({ x, y: st.wl - 8, zx: x + (Math.random() - .5) * 60, zy: st.hoch * (.12 + Math.random() * .26), t: 0 }); }
-  c.save(); c.globalCompositeOperation = "lighter"; c.lineCap = "round";
-  raketen = raketen.filter(r => { r.t = Math.min(1, r.t + dt / 1.15); const k = 1 - (1 - r.t) ** 2.200, x = r.x + (r.zx - r.x) * k, y = r.y + (r.zy - r.y) * k, y2 = r.y + (r.zy - r.y) * Math.max(0, 1 - Math.min(1, 1 - r.t + .07) ** 2.200); const g = c.createLinearGradient(x, y, x, y2); g.addColorStop(0, "rgba(255,226,170,.9)"); g.addColorStop(1, "rgba(255,190,110,0)"); c.strokeStyle = g; c.lineWidth = 1.400; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y2); c.stroke(); if (r.t >= 1) { platze(r.zx, r.zy, .75 + Math.random() * .5); return false; } return true; });
-  funken = funken.filter(b => { b.t += dt; const u = b.t / b.dauer; if (u >= 1) return false; const k = b.weide ? 1.500 : 2.100, fall = b.weide ? 26 : 20, ort = (v, t, a) => a ? v[1] * (1 - Math.exp(-k * t)) / k + fall * t * t : v[0] * (1 - Math.exp(-k * t)) / k, a = (1 - weich(.45, 1, u)) * .95, f = mix(b.kern, b.f, weich(.05, .4, u)), sp = b.weide ? .42 : .15;
-    scheinC(c, b.x, b.y, b.r * 1.500, b.f, .30 * (1 - weich(0, .35, u)) + .06 * (1 - u)); const D = st.hoch - st.wl;
-    for (const v of b.L) { const flack = u > .5 ? (Math.sin(b.t * 40 + v[2] * 40) > -.2 ? 1 : .15) : 1, al = a * flack * (.55 + .45 * v[2]), t1 = Math.max(0, b.t - sp), x = b.x + ort(v, b.t), y = b.y + ort(v, b.t, 1), xm = b.x + ort(v, (b.t + t1) / 2), ym = b.y + ort(v, (b.t + t1) / 2, 1), x1 = b.x + ort(v, t1), y1 = b.y + ort(v, t1, 1); c.strokeStyle = css(b.f, al * .28); c.lineWidth = .8; c.beginPath(); c.moveTo(x1, y1); c.lineTo(xm, ym); c.stroke(); c.strokeStyle = css(f, al); c.lineWidth = 1.150; c.beginPath(); c.moveTo(xm, ym); c.lineTo(x, y); c.stroke(); }
-    if (D > 20 && st.jahr && !st.trocken) { const y = st.wl + (st.wl - b.y) * .34 * D / st.wl * 2.6; c.save(); c.beginPath(); c.moveTo(0, st.wl); c.lineTo(st.breit, st.wl); for (let i = st.breit; i >= 0; i -= 24) c.lineTo(i, Math.max(st.wl, st.ufer(i) - 1)); c.clip(); c.translate(b.x, Math.min(y, st.wl + D * .7)); c.scale(1, .55); scheinC(c, 0, 0, b.r * .9, b.f, .26 * a); c.restore(); }
-    return true; }); c.restore();
-}
 /* Martinszug: Laternen am anderen Ufer, am Meer kommt der Zug den Strand entlang */
 let zugM = 0;
 function martinszug(c, dt, t, b) { const n = st.handy ? 8 : 15, von = st.breit * .2, bis = st.breit * .83, lang = bis - von; if (b) { zugX = (zugX + dt * 7) % (lang * 1.25); zugM = (zugM + dt * .7) % 130; } c.save(); const w = wuerfel(8), H = st.h.licht;
@@ -129,7 +117,6 @@ function flieger(c, t, b) { const u = b ? (t / 21000) % 1.25 : .17, bahn = u => 
   c.translate(x, y); c.rotate(Math.atan2(y - y1, x - x1)); c.shadowColor = "rgba(30,50,90,.18)"; c.shadowBlur = 12; c.shadowOffsetY = 7; const p = (f, ...q) => { c.fillStyle = f; c.beginPath(); q.forEach(([a, e], i) => i ? c.lineTo(a * g, e * g) : c.moveTo(a * g, e * g)); c.fill(); }; p("#eef3f9", [1.15, 0], [-1, -.62], [-.62, -.04]); c.shadowColor = "transparent"; p("#b9c8dc", [1.15, 0], [-.62, -.04], [-.52, .34]); p("#ffffff", [1.15, 0], [-.52, .02], [-1.050, .30]); c.restore(); }
 let schnuppe = 0; function sternschnuppe(c, t) { const p = (t % 17000) / 900; if (p > 1) return; const k = Math.floor(t / 17000), w = wuerfel(k + 3); w(); const x = st.breit * (.15 + .6 * w()), y = st.hoch * (.05 + .14 * w()), l = st.breit * .16, a = Math.sin(p * Math.PI), X = x + l * p, Y = y + l * p * .34, g = c.createLinearGradient(X, Y, X - 90, Y - 31); g.addColorStop(0, `rgba(255,255,255,${a})`); g.addColorStop(1, "rgba(255,255,255,0)"); c.strokeStyle = g; c.lineWidth = 1.300; c.beginPath(); c.moveTo(X, Y); c.lineTo(X - 90, Y - 31); c.stroke(); }
 function bild(c, dt, t, z, b) { st = z;
-  if (hat("silvester") && b && st.dunkelheit > .35) feuerwerk(c, dt, t); else { raketen = []; if (funken.length) feuerwerk(c, dt, -1); }
   if (st.jahr && !st.alpen && hat("martin")) martinszug(c, dt, t, b); if (hat("halloween") && b) fledermaeuse(c, t); if (hat("schulanfang")) flieger(c, t, b); if (hat("weihnachten") && b && st.nacht > .5) sternschnuppe(c, t);
   if (st.jahr === "winter" && b && baumLichter.length && (hat("weihnachten") || hat("advent"))) { c.save(); c.globalCompositeOperation = "lighter"; for (const [x, y, p] of baumLichter) { const a = Math.max(0, Math.sin(t / 800 + p * 3)) ** 6; if (a > .1) scheinC(c, x, y, 5 * st.s, [255, 220, 160], a * .8); } c.restore(); } }
 
@@ -142,7 +129,6 @@ function treffer(was, x, y) {
   else if (was.startsWith("kerze")) { const n = Math.min(4, Math.floor((plus(st.d, 0) - advent1(st.d.getFullYear())) / TAG / 7 + .05) + 1); if (i >= n) return sage(`Die ${i + 1}. Kerze ist erst am ${i + 1}. Advent dran`); kerzenAus.has(i) ? kerzenAus.delete(i) : kerzenAus.add(i); zeichne(st); }
 }
 document.addEventListener("click", e => { const f = e.target.closest?.("[data-sz]"); if (!f) return; e.preventDefault(); e.stopPropagation(); treffer(f.dataset.sz, e.clientX, e.clientY); }, true);
-function klick(x, y) { if (!st || !Szene.bewegt()) return; if (hat("silvester")) st.dunkelheit > .35 ? raketen.push({ x: x + (Math.random() - .5) * 40, y: st.wl, zx: x, zy: y, t: 0 }) : konfetti(x, y - (st.held ? scrollY : 0), 50, 1, GOLD); else if (hat("fasching")) konfetti(x, y - (st.held ? scrollY : 0), 60); }
-const weg = () => { $$(".sz-fest").forEach(e => e.remove()); document.getElementById("szVorn")?.remove(); zettel?.classList.remove("an"); funken = []; raketen = []; };
-return { LISTE, heute, name, zeichne, weg, land, vorn, klick, bild, ostern, advent1, kalender: s => { sommer = s; }, zurueck: () => { eier.clear(); kerzenAus.clear(); funken = []; raketen = []; }, treffer, platze };
+const weg = () => { $$(".sz-fest").forEach(e => e.remove()); document.getElementById("szVorn")?.remove(); zettel?.classList.remove("an"); };
+return { LISTE, heute, name, zeichne, weg, land, vorn, bild, ostern, advent1, kalender: s => { sommer = s; }, zurueck: () => { eier.clear(); kerzenAus.clear(); }, treffer };
 })();

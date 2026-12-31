@@ -28,7 +28,7 @@ function ebene() {
 function zeichne() {
   if (!aktiv) return; baue(); const d = jetzt(); dpr = Math.min(2, devicePixelRatio || 1);
   st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!(st.wald || st.schilf || st.alpen)); document.body.classList.toggle("sz-fluss", !!st.fluss);
-  if (st.bunt) return buntstift();
+  window.SzRaketen?.stell(st); if (st.bunt) return buntstift();
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
   if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!st.fluss) window.SzFluss?.weg(); if (!st.schilf) window.SzSchilf?.weg(); if (st.ort !== "see") window.SzTal?.weg(); if (!st.alpen) window.SzAlpen?.weg(); else if (window.SzAlpen && st.jahr) st.tl = SzAlpen.tierlicht(st); if (st.fluss && window.SzFluss && st.jahr) st.tl = SzFluss.ton(st);   // dasselbe Licht wie auf Ufer und Pflanzen
   if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
@@ -37,7 +37,7 @@ function zeichne() {
 /* Stil „Buntstift“ (szene-bunt.js): Es steht nur ein fertiges Bild da. Nichts wird gerechnet, keine Leinwand belegt Speicher, es läuft kein Bild für Bild. Zeichen der Feste bleiben, aber ohne Bewegung */
 async function buntstift() {
   const nr = ++runde, neu = !el.classList.contains("da"); dran = null; bereit = true; boVon = null; boAb = 0; cancelAnimationFrame(lauf); lauf = 0; leeren(); eisWeg();
-  for (const m of ["SzKueste", "SzWald", "SzFluss", "SzSchilf", "SzTal", "SzAlpen", "SzVoegel", "SzTiere"]) window[m]?.weg?.(); el.classList.remove("flach"); $$("canvas", el).forEach(c => masse(c, 1, 1));
+  for (const m of ["SzKueste", "SzWald", "SzFluss", "SzSchilf", "SzTal", "SzAlpen", "SzVoegel", "SzTiere"]) window[m]?.weg?.(); el.classList.remove("flach"); $$("canvas:not(.sz-ra)", el).forEach(c => masse(c, 1, 1));
   document.body.classList.add("sz-ruhe"); document.body.classList.toggle("sz-wartet", neu); SzBunt.grund(el, st); window.SzFeste?.zeichne(st);
   const da = await SzBunt.lege(el, st); if (nr !== runde || !st) return; if (!da) return zeichne();   // Bild nicht zu laden: Dann gilt für diesen Besuch die lebendige Fassung
   if (neu) { await window.StartVorab?.bereit(); if (nr !== runde || !st) return; el.classList.add("da", "fertig"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); }
@@ -435,7 +435,7 @@ function landschaft(c, dt, t, B) {
 let flottBis = 0; const lageAlt = new WeakMap();
 function flott(t) {
   for (const L of [window.SzVoegel?.sicht(), window.SzTiere?.sicht()]) for (const s of L || []) { const x = s.z?.x ?? (s.x0 + s.x1) / 2, y = s.z?.y ?? (s.y0 + s.y1) / 2, a = lageAlt.get(s.m); if (!a) { lageAlt.set(s.m, { x, y, t }); continue; } const d = t - a.t; if (d > 0 && d < 200 && Math.hypot(x - a.x, y - a.y) > .07 * d) flottBis = t + 600; a.x = x; a.y = y; a.t = t; }
-  if (st.feste.length || zeiger && t - zeiger.t < 600 || window.SzTal?.schnell() || window.SzFluss?.schnell() || teilchen.some(p => p.frei) || kappen.some(k => t - k.wach < 1500)) flottBis = t + 200;
+  if (st.feste.some(f => f !== "silvester") || zeiger && t - zeiger.t < 600 || window.SzTal?.schnell() || window.SzFluss?.schnell() || teilchen.some(p => p.frei) || kappen.some(k => t - k.wach < 1500)) flottBis = t + 200;
 }
 function bild(t) {
   t -= versatz; lauf = 0; if (!st || document.hidden) return; messen(t); if (t - vorher < (stufe > 1 || t > flottBis ? 26 : 13)) return start(true); bilder++; if (boAb && bewegt() && !dran && performance.now() - boAb > (stufe ? 5000 : 1200) && el.classList.contains("flach")) flachLegen(); const dt = Math.min(.05, (t - vorher) / 1000 || .016); vorher = t; const c = cx;
@@ -486,7 +486,7 @@ document.addEventListener("pointerdown", e => {
   if (!st || st.bunt) return; if (e.pointerType !== "mouse") { zeiger = null; setze(e); }
   if (e.target.closest?.("a,button,.stw,.st-such,.overlay,.hg-panel,.st-schub,#kopf,input,label,.sz-fest")) return; const x = e.clientX, y = e.clientY + (st.held ? scrollY : 0);
   if (st.wagen && st.nacht > .3 && Math.hypot(x - st.wagen.x, y - st.wagen.y) < st.wagen.r) { wagenAn ^= 1; gestirne(); flachLegen(); return; }
-  if (window.SzFeste?.klick(x, y, st)) return; window.SzPflanzen?.klick(x, y);
+  window.SzPflanzen?.klick(x, y);
 });
 let r2; addEventListener("resize", () => { clearTimeout(r2); r2 = setTimeout(() => { if (!st) return; const [b, h] = masseSeite(); if (b !== breit || h !== sicht) zeichne(); }, 120); });
 /* Alles neu zu malen kostet einen Ruck. Steht die Sonne hoch oder tief unter dem Horizont, ändert sich das Licht kaum, dann reicht es alle fünf Minuten */
@@ -498,7 +498,7 @@ function an() { const dk = document.documentElement.classList.contains("gs-dunke
   /* Kurz weg gewesen: Die Landschaft ist noch gemalt und steht sofort da, sonst blendet sie ein */
   if (el && !(gemalt && Date.now() - gemalt.t < 6e5 && gemalt.breit === innerWidth && gemalt.dunkel === dk && gemalt.stand === JSON.stringify(E))) { el.classList.remove("da", "flach"); eisWeg(); }
   zeichne(); }
-function aus() { if (!aktiv) return; aktiv = false; eisWeg(); st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); SzGrund.randWeg(); window.SzBunt?.ruhe(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); window.SzSchilf?.weg(); window.SzTal?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
+function aus() { if (!aktiv) return; aktiv = false; eisWeg(); st = null; dran = null; gemalt = bereit ? { t: Date.now(), breit, sicht, dunkel, stand: JSON.stringify(E) } : null; bereit = false; leeren(); el?.remove(); SzGrund.randWeg(); window.SzBunt?.ruhe(); document.documentElement.style.backgroundColor = ""; window.SzFeste?.weg(); window.SzRaketen?.weg(); window.SzVoegel?.weg(); window.SzTiere?.weg(); window.SzKueste?.weg(); window.SzWald?.weg(); window.SzSchilf?.weg(); window.SzTal?.weg(); document.body.classList.remove(...KLASSEN, "sz-ruhe", "sz-wartet"); runde++; }
 /* Oberkante eines Elements samt Schnee, für Vögel, die darauf landen (0 = Kante, negativ = darüber) */
 const kante = (e, x) => { const k = kappen.find(k => k.el === e); if (!k) return 0; const i = klemm(Math.round(x / 2), 0, k.n - 1); return k.rand[i] - (k.jahr === "winter" ? k.h[i] * .8 : 0); };
 SzGrund.geladen();
