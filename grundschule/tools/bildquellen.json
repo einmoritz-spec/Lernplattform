@@ -2232,6 +2232,102 @@
   "hokusai": [
    "Katsushika Hokusai: Unter der Welle bei Kanagawa, um 1830–32, The Metropolitan Museum of Art, gemeinfrei",
    "Hokusai, Unter der Welle bei Kanagawa, The Met, gemeinfrei"
+  ],
+  "met-geige": [
+   "Violin, François-Louis Pique, 1803, The Metropolitan Museum of Art, Objekt 504515, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-bratsche": [
+   "Viola, August Martin Gemünder, 1893, The Metropolitan Museum of Art, Objekt 504403, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-cello": [
+   "Violoncello, August Martin Gemünder, 1893, The Metropolitan Museum of Art, Objekt 504404, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-kontrabass": [
+   "Double Bass, Bartolomeo Cristofori, 18. Jahrhundert, The Metropolitan Museum of Art, Objekt 503176, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-harfe": [
+   "Pedal Harp, Lyon & Healy, 1891–95, The Metropolitan Museum of Art, Objekt 503991, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-querfloete": [
+   "Flute, Alfred G. Badger, 1860–65, The Metropolitan Museum of Art, Objekt 505093, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-oboe": [
+   "Oboe, Triebert, 1870–75, The Metropolitan Museum of Art, Objekt 506049, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-klarinette": [
+   "Clarinet in B-flat, Gautrot aîné, um 1900–15, The Metropolitan Museum of Art, Objekt 504725, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-fagott": [
+   "Bassoon, Giosue Esposito, 1881, The Metropolitan Museum of Art, Objekt 503615, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-saxophon": [
+   "Alto Saxophone, Arsene-Zoe Lecomte & Cie, nach 1887, The Metropolitan Museum of Art, Objekt 504626, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-horn": [
+   "Double Horn in F / B-flat, Eduard Kruspe, 1904–19, The Metropolitan Museum of Art, Objekt 503607, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-trompete": [
+   "Valve Trumpet in C, Leopold Uhlmann, 1870–80, The Metropolitan Museum of Art, Objekt 503814, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-posaune": [
+   "Trombone, Mitte 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 504686, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-tuba": [
+   "Tuba, C.W. Moritz, um 1855, The Metropolitan Museum of Art, Objekt 631124, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-pauken": [
+   "Kettle Drums, Franz Peter Bundsen, 1780, The Metropolitan Museum of Art, Objekt 506174, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-triangel": [
+   "Triangle, Anfang 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 501603, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-fluegel": [
+   "Grand Piano, John Broadwood & Sons, 1827, The Metropolitan Museum of Art, Objekt 503056, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-gitarre": [
+   "Guitar, Johann Anton Stauffer, um 1835–40, The Metropolitan Museum of Art, Objekt 503928, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-oud": [
+   "Ūd, Manol (Emmanuel Venios), 1916, The Metropolitan Museum of Art, Objekt 656846, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-saz": [
+   "Saz, Ende 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 500968, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-sitar": [
+   "Sitar, Ende 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 502150, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-dudelsack": [
+   "Binioù kozh (bagpipe), 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 503854, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-nyonganyonga": [
+   "Nyonganyonga, um 1900, The Metropolitan Museum of Art, Objekt 503679, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
+  ],
+  "met-schellentrommel": [
+   "Tambourine, 19. Jahrhundert, The Metropolitan Museum of Art, Objekt 919103, gemeinfrei (CC0)",
+   "The Metropolitan Museum of Art, gemeinfrei"
   ]
  },
  "ordner": {
@@ -3784,7 +3880,31 @@
   "sachunterricht/obst-gemuese/steck-rote-bete.webp": "wm-28bb661f",
   "sachunterricht/obst-gemuese/steck-pastinake.webp": "wm-536efd0b",
   "sachunterricht/haustiere/steck-frettchen.webp": "wm-1d745d23",
-  "kunst/welle.webp": "hokusai"
+  "kunst/welle.webp": "hokusai",
+  "musik/instrumente/geige.webp": "met-geige",
+  "musik/instrumente/bratsche.webp": "met-bratsche",
+  "musik/instrumente/cello.webp": "met-cello",
+  "musik/instrumente/kontrabass.webp": "met-kontrabass",
+  "musik/instrumente/harfe.webp": "met-harfe",
+  "musik/instrumente/querfloete.webp": "met-querfloete",
+  "musik/instrumente/oboe.webp": "met-oboe",
+  "musik/instrumente/klarinette.webp": "met-klarinette",
+  "musik/instrumente/fagott.webp": "met-fagott",
+  "musik/instrumente/saxophon.webp": "met-saxophon",
+  "musik/instrumente/horn.webp": "met-horn",
+  "musik/instrumente/trompete.webp": "met-trompete",
+  "musik/instrumente/posaune.webp": "met-posaune",
+  "musik/instrumente/tuba.webp": "met-tuba",
+  "musik/instrumente/pauken.webp": "met-pauken",
+  "musik/instrumente/triangel.webp": "met-triangel",
+  "musik/instrumente/fluegel.webp": "met-fluegel",
+  "musik/instrumente/gitarre.webp": "met-gitarre",
+  "musik/instrumente/oud.webp": "met-oud",
+  "musik/instrumente/saz.webp": "met-saz",
+  "musik/instrumente/sitar.webp": "met-sitar",
+  "musik/instrumente/dudelsack.webp": "met-dudelsack",
+  "musik/instrumente/nyonganyonga.webp": "met-nyonganyonga",
+  "musik/instrumente/schellentrommel.webp": "met-schellentrommel"
  },
  "offen": {}
 }

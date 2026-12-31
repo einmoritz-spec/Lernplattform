@@ -135,3 +135,22 @@ Einen eigenen Dirigenten brauchte man nicht immer. Lange leitete ein Mitspieler 
 - Elbphilharmonie Hamburg, Unterrichtsmaterial „Klassiko Orchesterinstrumente“ (2025): Spiele, Arbeitsblätter und Quiz [[muaelbo 2, 11, 16]]
 - Gregor Widholm, „Die Orchesterinstrumente“: wie die Instrumente physikalisch klingen, für die eigene Vorbereitung [[muawid 89]]
 - Österreichisches Musiklexikon online, Artikel „Orchester“ [[muaorch 1]]
+
+## Bilder
+![Violine (Geige), 1803](musik/instrumente/geige.webp)
+![Viola (Bratsche), 1893](musik/instrumente/bratsche.webp)
+![Violoncello (Cello), 1893](musik/instrumente/cello.webp)
+![Kontrabass, 18. Jahrhundert](musik/instrumente/kontrabass.webp)
+![Pedalharfe, 1891–95](musik/instrumente/harfe.webp)
+![Querflöte aus Silber, 1860–65](musik/instrumente/querfloete.webp)
+![Oboe, 1870–75](musik/instrumente/oboe.webp)
+![Klarinette, um 1900–15](musik/instrumente/klarinette.webp)
+![Fagott, 1881](musik/instrumente/fagott.webp)
+![Altsaxophon, nach 1887](musik/instrumente/saxophon.webp)
+![Horn, 1904–19](musik/instrumente/horn.webp)
+![Trompete mit Drehventilen, 1870–80](musik/instrumente/trompete.webp)
+![Posaune, Mitte 19. Jahrhundert](musik/instrumente/posaune.webp)
+![Tuba, um 1855](musik/instrumente/tuba.webp)
+![Zwei Pauken, 1780](musik/instrumente/pauken.webp)
+![Triangel, Anfang 19. Jahrhundert](musik/instrumente/triangel.webp)
+![Flügel, 1827](musik/instrumente/fluegel.webp)
