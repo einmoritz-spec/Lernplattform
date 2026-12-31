@@ -6,7 +6,7 @@ if (ids[0] === "alle") { const g = fs.readdirSync(ARTEN).filter(f => !f.startsWi
 const KUEKEN = /^kueken/, FISCH = /saeger(?!-w)|haubentaucher$|rothalstaucher|zwergtaucher|sterntaucher|^kormoran$/; let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; if (!b || ids.length < 10) console.log(b ? "ok    " : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 (async () => {
   const b = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] }), c = await b.newContext({ viewport: { width: 420, height: 560 }, serviceWorkers: "block" }), offen = [...ids];
-  await Promise.all([0, 1, 2].map(async () => { let id; while (id = offen.shift()) {
+  await Promise.all([0].map(async () => { let id; while (id = offen.shift()) {
     const p = await c.newPage(), fehler = []; p.on("pageerror", e => fehler.push(e.message)); p.on("console", m => /Vogelschau|Heranzoomen|WebGL.*error/i.test(m.text()) && fehler.push(m.text()));
     /* Kleider haben keine eigene Adresse: Seite der Art öffnen, dann das Kleid wählen */ const grund = id.replace(/-(w|schlicht|winter|w-schlicht)$/, ""), fertig = () => p.waitForFunction(() => window.Vogelschau?.stand && document.querySelector(".vs-bild.da") && !document.querySelector(".vs.laedt"), null, { timeout: 90000 }).catch(() => {});
     if (!KUEKEN.test(id)) { await p.goto(ORT + "#/sammlung/schau/" + grund); await fertig(); if (grund !== id) { if (!await p.evaluate(id => { const k = document.querySelector(`[data-kleid="${id}"]`); k?.click(); return !!k; }, id)) fehler.push("Kleid nicht wählbar"); await p.waitForFunction(id => window.Vogelschau?.stand?.b?.B.art.id === id, id, { timeout: 60000 }).catch(() => {}); await fertig(); } } else await p.goto(ORT + "#/");
@@ -19,6 +19,6 @@ const KUEKEN = /^kueken/, FISCH = /saeger(?!-w)|haubentaucher$|rothalstaucher|zw
     for (const n in nah.aus) { const a = nah.aus[n]; ok(`${id} nah ${n}`, a.eigen && !a.gl && a.voll > .012 && !a.rand && a.ort, a); }
     ok(id + " ohne Skriptfehler", !fehler.length, fehler);
     if (BILDER && s) { const q = await c.newPage(); await q.setContent(`<body style="margin:0;background:#345;display:flex;flex-wrap:wrap;width:1680px">${s.B.map((u, i) => `<img src="${u}" title="${i}" style="width:210px">`).join("")}${nah.B.map(u => `<img src="${u}" style="width:210px;height:210px">`).join("")}</body>`); await q.setViewportSize({ width: 1680, height: 400 }); await q.screenshot({ path: `${BILDER}/${id}.jpg`, type: "jpeg", fullPage: true }); await q.close(); console.log(id, s.aus.taten.join(" ")); }
-    await p.close(); } }));
+    await p.close(); if (ids.length >= 10) console.log(`${ids.length - offen.length}/${ids.length}`, id); } }));
   await b.close(); console.log(ids.length, "Arten,", schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();
