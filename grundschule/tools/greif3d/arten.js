@@ -1,9 +1,9 @@
-/* Art laden: die Kennung ist der Dateiname in arten/, „<art>-w“ das Weibchen aus derselben Datei (außer es gibt eine eigene). */
+/* Art laden: die Kennung ist der Dateiname in arten/, „<art>-<kleid>“ ein anderes Kleid aus derselben Datei (außer es gibt eine eigene): w Weibchen, jung, winter, herbst, w-winter, w-herbst. */
 "use strict";
 const fs = require("fs"), path = require("path"), ORT = path.join(__dirname, "arten"), DATEN = process.env.DATEN || path.join(__dirname, "daten");
 function lade(id) {
   let datei = path.join(ORT, id + ".js"), kleid = "";
-  if (!fs.existsSync(datei) && id.endsWith("-w")) { datei = path.join(ORT, id.slice(0, -2) + ".js"); kleid = "w"; }
+  const m = /^(.+?)-(w-winter|w-herbst|w|jung|winter|herbst)$/.exec(id); if (!fs.existsSync(datei) && m) { datei = path.join(ORT, m[1] + ".js"); kleid = m[2]; }
   if (!fs.existsSync(datei)) throw Error("keine Art-Datei für „" + id + "“, vorhanden: " + alle().join(" "));
   return { id, kleid, ...require(datei)(kleid) };
 }
