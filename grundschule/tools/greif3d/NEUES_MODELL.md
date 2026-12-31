@@ -130,6 +130,17 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - **Bodenvögel** in `js/vogelschau.js` bei `BODEN` eintragen, sonst sitzen sie auf dem Ast.
 - **Augen der Eulen:** immer `rund: 1` angeben (`_eulen.js`). Ohne das ist die Iris 0,77 cm groß, egal wie groß das Auge ist, und um sie bleibt ein breiter dunkler Ring („echt off“, Moritz). Die Augen schauen fast nach vorn (`augenrichtung` z um .17), `augevor` hebt sie so weit heraus, dass der Rand rundum frei liegt. Die Pupille am Foto messen: bei Tag gut die Hälfte der Iris, also `pupille` .66 bis .70 (im Bild rund 0,9-mal so groß), .46 wirkte „zu klein“ (Moritz). Von vorn (`kopfv`) und ganz nah (`augnah3`, `augnahz`) prüfen.
 
+
+## Ufervögel (Watvögel, Möwen, Seeschwalben, Reiher, Störche), was dabei auffiel
+
+Gerüst `arten/_ufer.js`, je Art eine kleine Datei. Es liest das alte Blatt aus `tools/vogel3d/gross` (Umriss, Farben, Maße) und macht daraus Körper, Kopf, Flügel und lange Beine. Alle Stellschrauben stehen im Kopf der Datei. Verhalten: Satz `ufer` in `js/greif3d-leben.js` (picken, stochern, säbeln, lauern und zustoßen, klappern, Pfahlstellung, dommeln, wippen, knicksen, einbeinig schlafen), auf dem Wasser Satz `schwimmer`.
+
+- **Hals im Flug:** Reiher ziehen ihn ein, Störche, Kraniche und Löffler strecken ihn (`hals`, `hebung`). `vh.halslang` begrenzt die Kopfbewegung, sonst reißt der Hals.
+- **Kopf zum Boden:** den Abstand rechnen lassen (`hin()` im Satz `ufer`), feste Werte passen nur zu einer Beinlänge. Der Rumpf neigt sich, bis der Hals reicht (`vh.pick.nick`), dann gehen die Beine in die Knie.
+- **Farbtafel:** große Federn bekommen ihre Farbe aus einer kleinen Bildtafel im Modell (`tafel`), so lassen sich Muster je Feder mit `feder()` beschreiben, ohne Schattierer zu schreiben. Weiß leicht warm halten, sonst wirkt es bläulich.
+- **Möwen** stehen an Land auf 0 und sinken im Wasser um `wl` ein. `bau` ist dann `schwimmer`.
+- **Tätigkeiten streichen** (`null` im Satz) nur, wenn sie sonst niemand aufruft. Der Test spielt alle samt Landung durch: `node ../test/ufervoegel_test.js [art … | alle]`, mit `BILDER=<ordner>` je Art ein Bogen.
+- **Fernbilder:** Schritte, Lauern, Zustoßen, Schwimmen, Hudern und Fisch im Schnabel macht `blatt-ufer.js`. Zweite Blätter: `node blatt.js graureiher --eintrag graureiher-nah`. `ZIEL=<ordner>` je Art ein eigener Ordner, dort sperrt niemand die `index.json`.
 ## Singvögel, Form und Farbe
 
 - Farben am Foto ablesen (weiches Licht) und so eintragen, `_singvogel.js` gleicht Helligkeit und Sättigung des Zeichners aus.
