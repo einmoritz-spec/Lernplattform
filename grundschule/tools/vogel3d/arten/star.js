@@ -4,7 +4,8 @@ const S = (c, saum, br) => ({ c, saum, saumbreit: br || .13, schiller: .12 });
 const T = (farbe, abstand, gross, staerke) => ({ art: "tropfen", farbe, abstand, gross, staerke: staerke || 1 });
 module.exports = {
   id: "star", name: "Star", laenge_cm: 21,
-  gestalt: { rumpf: [1.10, .80, .84], haltung: 26, kopf: .70, hals: [.55, .50], ruecken: .45, kehle: 1.3, scheitel: -.24, stirn: -.38, bein: 1.08, beindicke: 1.0 },
+  /* nach Fotos: gestreckt und schlank, Hals sichtbar. Mehr Höhe, Breite oder Kehle macht aus Kopf und Brust eine Kugel */
+  gestalt: { rumpf: [1.18, .66, .67], haltung: 30, kopf: .66, hals: [1.10, .80], ruecken: .30, kehle: 0, scheitel: -.24, stirn: -.38, bein: .88, beindicke: 1.0 },
   schwanz: { l: 1.04, b: .95, winkel: -44, kerbe: .05 },
   fluegel: { l: .98, spitz: .65, g: 1.3, hoch: .84, fall: -.1 },
   schnabel: { l: 1.65, h: 1.22, b: 1.12, bogen: -.03, oben: [226, 188, 66], unten: [232, 196, 80] },
