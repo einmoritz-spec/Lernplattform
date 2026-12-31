@@ -104,10 +104,12 @@ const frei = () => { for (const [s, x] of belegt) gl["delete" + s](x); belegt = 
 function setze(bin, ort) {
   const art = JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true)))), neuB = [], boden = ort.platz === "stamm" ? aufStamm : () => 0; for (const s of SORTEN) gl["create" + s] = () => { const x = WebGL2RenderingContext.prototype["create" + s].call(gl); neuB.push([s, x]); return x; };
   let B1; try { B1 = Vogel3D.bild(gl, bin, federn, { boden, progs: PROGS, schatten: 1024 }); } catch (e) { for (const [s, x] of neuB) gl["delete" + s](x); throw e; } finally { for (const s of SORTEN) delete gl["create" + s]; }
-  frei(); belegt = neuB; B = B1; wo = ort; sandig = ort.kulisse === "kueste"; const a = B.art, saat = Date.now() % 9999 + 1;
-  if (ort.flug) a.wesen = { ...a.wesen, gewichte: { ...Object.fromEntries(Vogel3D.leben(1, { art: a, boden }).taten.map(t => [t, 0])), fliegen: 1 } };
-  L = Vogel3D.leben(saat, { art: a, boden, ...(art.gross ? { wasser: ort.platz === "wasser", ...(art.greif3d ? { ast: ort.platz === "stamm" } : {}) } : { raum: ort.platz === "stamm" ? { x: [-3, 3], z: [-.35, .35] } : { x: [-3.4, 3.4], z: [-2, 2] } }) });
-  const kl = ort.platz === "stamm" && a.wesen?.klettern || 0; oben = kl ? [kl, 0, 0] : [0, 1, 0]; if (kl) B.sonne = v.e([kl * .55, .75, .62]); neu = true; panorama(ort.kulisse); if (ort.platz === "stamm") holeStamm(); else if (ort.platz === "boden" && !sandig) holeWiese(); return L;
+  frei(); belegt = neuB; B = B1; wo = ort; sandig = ort.kulisse === "kueste"; const a = B.art, saat = Date.now() % 9999 + 1, kl = ort.platz === "stamm" && a.wesen?.klettern || 0;
+  /* Singvögel mit eigenem Modell hüpfen, laufen und klettern auch, ihr Platz wächst mit ihrem Maß (die kleinen Modelle des Baukastens sind rund 7 lang) */
+  const eigen = art.greif3d && art.vh?.satz === "singvogel", k = eigen ? (art.box[0][1] - art.box[0][0]) / 7 : 1, spielraum = eigen ? { ast: ort.platz === "stamm", klettern: kl, raum: ort.platz === "stamm" ? { x: [-3 * k, 3 * k], z: [-.6, .6] } : { x: [-3.4 * k, 3.4 * k], z: [-2 * k, 2 * k] } } : {};
+  if (ort.flug) a.wesen = { ...a.wesen, gewichte: { ...Object.fromEntries(Vogel3D.leben(1, { art: a, boden, ...spielraum }).taten.map(t => [t, 0])), fliegen: 1 } };
+  L = Vogel3D.leben(saat, { art: a, boden, ...(art.gross ? { wasser: ort.platz === "wasser", ...(art.greif3d ? { ast: ort.platz === "stamm", ...spielraum } : {}) } : { raum: ort.platz === "stamm" ? { x: [-3, 3], z: [-.35, .35] } : { x: [-3.4, 3.4], z: [-2, 2] } }) });
+  oben = kl ? [kl, 0, 0] : [0, 1, 0]; if (kl) B.sonne = v.e([kl * .55, .75, .62]); neu = true; panorama(ort.kulisse); if (ort.platz === "stamm") holeStamm(); else if (ort.platz === "boden" && !sandig) holeWiese(); return L;
 }
 
 /* ---------- Ein Bild ---------- */
