@@ -150,9 +150,9 @@ function fertig(st) {
   st.ton = { L: ton(st), k: 1, hor: st.h.farben[2] };
   const b = geholt.get(F.format(st).id + "-" + st.jahr); if (!b?.ok || !grafik()) { werte = null; el?.remove(); wa?.remove(); return; }
   const hi = document.getElementById("szHimmel"); if (!el.isConnected || !wa.isConnected) { const la = hi.querySelector(".sz-la"); hi.insertBefore(el, la); hi.insertBefore(wa, la); } el.style.width = st.breit + "px"; el.style.height = st.hoch + "px";
-  const P = st.fluss, K = P.K, h = st.h, { himmelL, sonneL } = lichter(st), c = v => v.map(x => klemm(x / 255)), W = { fruehling: [104, 134, 112], sommer: [92, 126, 98], herbst: [118, 120, 82], winter: [98, 128, 134] }[st.jahr];
+  const P = st.fluss, K = P.K, h = st.h, { himmelL, sonneL } = lichter(st), c = v => v.map(x => klemm(x / 255)), W = { fruehling: [104, 134, 112], sommer: [92, 126, 98], herbst: [102, 124, 98], winter: [98, 128, 134] }[st.jahr];
   gl.useProgram(pr); textur("farbe", 0, b.farbe); textur("lage", 1, b.lage); textur("spiegel", 2, b.spiegel);
-  werte = { Bild: [K.W, K.H], Los: [P.x0, P.y0], mass: P.k, f: K.f, yh: K.yh, wl: K.wl, auge: K.auge, tief: h.tief, nacht: h.nacht, winter: +(st.jahr === "winter"), sonneAn: !st.zeit ? 0 : st.g.sonne ? klemm((h.H + 1) / 4) : h.nacht * st.mondhell * .3, held: st.held ? st.held + P.aus[0] : 0, ende: st.held ? st.hoch - 6 : 1, trueb: { fruehling: 1.1, sommer: .95, herbst: 1.05, winter: .85 }[st.jahr],
+  werte = { Bild: [K.W, K.H], Los: [P.x0, P.y0], mass: P.k, f: K.f, yh: K.yh, wl: K.wl, auge: K.auge, tief: h.tief, nacht: h.nacht, winter: +(st.jahr === "winter"), sonneAn: !st.zeit ? 0 : st.g.sonne ? klemm((h.H + 1) / 4) : h.nacht * st.mondhell * .3, held: st.held ? st.held + P.aus[0] : 0, ende: st.held ? st.hoch - 6 : 1, trueb: { fruehling: 1.1, sommer: .95, herbst: .95, winter: .85 }[st.jahr],
     himmelL, sonneL, oben: c(h.farben[0]), mitte: c(h.farben[1]), hor: c(h.farben[2]), schein: st.zeit && !st.g.sonne ? [.80, .87, 1] : c(h.schein), wasser: c(W), grund: c(st.grund), sonneXY: [(st.g.x - P.x0) / P.k, 0] };
   { const k = K.id || F.format(st).id; if (strom?.k !== k) { if (strom) gl.deleteTexture(strom.t); strom = { k, t: stromBild(K) }; } } lege("wellen", 3, weltT); lege("strom", 4, strom.t);
   /* Land: einmal in voller Schärfe malen und auf die ruhige Leinwand übertragen */
