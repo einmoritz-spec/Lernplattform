@@ -5,7 +5,7 @@ const zlib = require("zlib"), fs = require("fs"), path = require("path"), W = s 
 /* Säugetiere: Name des Modells → Name auf der Startseite, wo er abweicht (Gegenstück zu NAMEN in js/nah-saeuger3d.js) */
 const NAMEN = { rotfuchs: "fuchs", "rotfuchs-winter": "fuchs-winter", "rotfuchs-jung": "fuchs-jung", feldhase: "hase", rothirsch: "hirsch", baummarder: "marder", fischotter: "otter", rehbock: "reh" };
 /* Kleine Vögel, die lieber am Boden stehen, und große, die auf Ästen sitzen */
-const BODEN = W("bachstelze gebirgsstelze schafstelze feldlerche ohrenlerche wiesenpieper strandpieper steinschmaetzer schneeammer wasseramsel dohle saatkraehe rabenkraehe nebelkraehe kolkrabe"), AST = W("eisvogel bienenfresser kuckuck hohltaube ringeltaube tuerkentaube sperber");
+const BODEN = W("bachstelze gebirgsstelze schafstelze feldlerche ohrenlerche wiesenpieper strandpieper steinschmaetzer schneeammer schneesperling wasseramsel dohle saatkraehe rabenkraehe nebelkraehe kolkrabe"), AST = W("eisvogel bienenfresser kuckuck hohltaube ringeltaube tuerkentaube sperber");
 const kopf = d => { const b = zlib.gunzipSync(fs.readFileSync(d)); return JSON.parse(b.subarray(4, 4 + b.readUInt32LE(0)).toString()); };
 function wahl(g, id) {
   const art = id.split("-")[0];

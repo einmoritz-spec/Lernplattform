@@ -126,6 +126,7 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - Farben am Foto ablesen (weiches Licht) und so eintragen, `_singvogel.js` gleicht Helligkeit und Sättigung des Zeichners aus.
 - Zuerst `achse` (Umriss), `kopfmitte` und `kopf`, dann `aufrecht` für die Haltung. Kleine Vögel sind Kugeln: Rumpfhöhe bei der Blaumeise 19, beim Buchfink 15 von 54 Einheiten. Vom Bein ist nur wenig zu sehen.
 - `kopffarbe` gilt bis auf die obere Brust hinunter und muss dort Brust-, Rücken- und Nackenfarbe selbst zurückgeben, sonst franst ein Kragen aus.
+- Kopfform vor den Farben prüfen, von der Seite, schräg und genau von vorn: Schädel rund und breit, Stirn fällt schräg zum Schnabel ab, Kehle voll. Ein eckiger oder schmaler Kopf fällt sofort auf (Blaumeise, erste Fassung). Dafür in `_singvogel.js`: `kopfbreit`, `kopfhoch`, `winkel` (Mundwinkel), `kehle` (0 bis 1, volle Kehle, die fest am Schädel sitzt), `kopfweit` (wie weit Kopffedern dem Schädel folgen, bei Latz und Kragen größer).
 - Linien am Kopf (Augenstreif, Bartstreif) als Linienzug mit Abstand, siehe `zug` in `blaumeise.js`.
 - Flügelbinden: Es ist nur das hintere Drittel jeder Deckenreihe zu sehen, `spitzelang` also .12 bis .18. Reihen im Muster: ar 2 große, 3 mittlere, 4, 6, 7 kleine Decken, 5 Schulterfedern, 10 Bürzel.
 
@@ -159,3 +160,8 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 Immer an die Art anpassen: `nick` (Rumpf waagerecht im Flug), `flugfuss`, `beinMax`, `bein`, `putz`, `flug.kopf`, wie bei Greifen und Krähen. Kletterer: `app.wesen.klettern: 1` (Kleiber -1: +x zeigt am Stamm nach unten). Läufer nur über `vh.laufen`.
 Ort: Ohne `raum` (Heranzoomen, Werkzeuge) bleibt der Vogel auf der Stelle, hüpft selten und klettert nicht. Die Vogelschau gibt Raum mit. Knopfnamen stehen in `TATEN` in `js/vogelschau.js`.
 Ansehen: `node film.js <id> --bogen <ordner>` nimmt die Szenen der Singvögel von selbst, einzeln `huepfen huepfast laufen picken pickast klettern auf bogenflug ab abboden singen wetzen knicksen wippen`.
+
+## Bilder für die Startseite
+
+- `blatt.js` malt Kletterer mit `wesen.klettern: 1` (Baumläufer, Mauerläufer) von selbst senkrecht am Stamm, der Kleiber sitzt normal. `kohlmeise-w` und `sommergoldhaehnchen-w` haben kein eigenes Fernblatt.
+- Arten am Halm haben ein zweites Blatt: `node blatt.js bartmeise --eintrag bartmeise-halm`.
