@@ -4,7 +4,7 @@
      Greif3dLeben.flug(T, { art })                 Flug auf der Stelle, reine Funktion der Zeit
      Greif3dLeben.phasen(art).ruder(T) …           einzelne Flugphasen, reine Funktionen
    Optionen: saat, boden(x, z), ort [x, z], dreh, ast (Zehen greifen), gewichte { putzen: 0, … }, fliegen (true: fliegt von selbst),
-     still (nur ruhig sitzen), runden (Kreise je Flug), ruetteln (Anteil der Flüge, 0 bis 1).
+     still (nur ruhig sitzen), raum { x: [von, bis], z: [von, bis] } und klettern (1: Stamm, +x ist oben, -1: +x ist unten) nur für Singvögel, runden (Kreise je Flug), ruetteln (Anteil der Flüge, 0 bis 1).
    Aufbau: Im Sitzen setzt jede Tätigkeit nur Ziele, weiche Federn ziehen die Werte dorthin. Im Flug folgt der Vogel einer glatten Bahn,
    Neigung und Kurvenlage ergeben sich aus der Beschleunigung. Dazwischen wird überblendet.
    Zahlen, die sich je Art unterscheiden, stehen in VH (unten) und werden von art.vh überschrieben, immer nur die Werte, die dort stehen. */
@@ -36,7 +36,7 @@ const hin = (p, d, n, r) => um.y(um.z(um.x(p, r), n), d), her = (p, d, n, r) => 
    stark  tiefe Schläge beim Abflug              brems  Bremsen vor der Landung
    ruettel auf der Stelle stehen                 T      Zeit für kleine Steuerbewegungen
    kurve  Kurvenlage, damit der innere Flügel und der Schwanz mitsteuern */
-function flugform(C, { ph = 0, kraft: k = 0, stark = 0, brems = 0, ruettel = 0, T = 0, kurve = 0 } = {}) {
+function flugform(C, { ph = 0, kraft: k = 0, stark = 0, brems = 0, ruettel = 0, T = 0, kurve = 0, falten = 0 } = {}) {
   const Q = C.flug, W = C.haken.flugform;
   const st1 = .5 * sin(T * 1.13) + .3 * sin(T * 1.93 + 1) + .2 * sin(T * 3.1 + 2.2), st2 = .5 * sin(T * .83 + 2) + .35 * sin(T * 1.61) + .15 * sin(T * 3.7), g = 1 - .7 * k;
   /* Abschlag etwas kürzer als der Aufschlag */
@@ -51,7 +51,7 @@ function flugform(C, { ph = 0, kraft: k = 0, stark = 0, brems = 0, ruettel = 0, 
     faecher: klemm(mi(Q.faecher[0], Q.faecher[1], k) + .10 * st2 * g + Q.faecher[2] * ruh + .15 * abs(kurve), 0, 1), schwanz: -.02 - .34 * ruettel - .50 * brems + .03 * st1 * g + .03 * k * s, schwanzs: g * (.05 * st2 - .16 * kurve),
     steig: C.nick + .05 * k + .10 * stark + .98 * brems + .42 * ruettel + .025 * k * s, bob: -Q.bob * k * s * (1 - .4 * ruh), hv: Q.kopf[0] * (1 - .7 * brems) * (1 - .5 * ruettel), hh: Q.kopf[1] * (1 - brems) * (1 - .5 * ruettel), kn: Q.kopf[2] * (1 - ruettel) - .20 * brems - .45 * ruettel
   };
-  if (W) W(A, { ph, kraft: k, stark, brems, ruettel, T, kurve });
+  if (W) W(A, { ph, kraft: k, stark, brems, ruettel, T, kurve, falten }, C);
   return A;
 }
 /* ---------- Landung ----------
@@ -73,8 +73,8 @@ function kurve(K, t) {
   const st = k => k > 0 && k < n ? (K[k][1] - K[k - 1][1]) / (K[k][0] - K[k - 1][0]) : 0, m = k => { if (K[k][2] !== undefined) return K[k][2]; if (!k || k === n - 1) return 0; const a = st(k), b = st(k + 1); return a * b <= 0 ? 0 : 2 * a * b / (a + b); };
   const h = K[i + 1][0] - K[i][0], u = (t - K[i][0]) / h, u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * K[i][1] + (u3 - 2 * u2 + u) * h * m(i) + (3 * u2 - 2 * u3) * K[i + 1][1] + (u3 - u2) * h * m(i + 1);
 }
-function landeform(C, r, T = 0) {
-  const k = n => kurve(C.land[n], r), ph = (r - .10) * C.bremsschlag * ZP, p = ph + .22 * (cos(ph) - 1) * .5, c = cos(p), s = sin(p), ch = cos(p - .6), ab = max(0, s) * s, hoch = max(0, -s) * -s, amp = k("amp"), kr = klemm(amp / .6), hub = k("hub");
+function landeform(C, r, T = 0) { /* r im Zeitmaß der Tafel, vh.landtempo mal so schnell wie die Uhr */
+  const k = n => kurve(C.land[n], r), ph = (r / C.landtempo - .10) * C.bremsschlag * ZP, p = ph + .22 * (cos(ph) - 1) * .5, c = cos(p), s = sin(p), ch = cos(p - .6), ab = max(0, s) * s, hoch = max(0, -s) * -s, amp = k("amp"), kr = klemm(amp / .6), hub = k("hub");
   const seite = z => ({ a: hub + amp * c, h: hub * .8 + amp * 1.15 * ch - .12 * hoch * kr, v: k("v") + kr * (.16 * hoch - .10 * ab), p: k("pf") + kr * .42 * hoch + z * .02 * sin(T * 5), f: 1 - .13 * hoch * kr }), L = seite(1), R = seite(-1);
   return { fl: L.f, fr: R.f, al: L.a, ar: R.a, hl: L.h, hr: R.h, vl: L.v, vr: R.v, pl: L.p, pr: R.p, last: .13 + kr * (.24 * ab - .08 * hoch), faecher: k("faecher"), schwanz: k("schwanz"), schwanzs: 0, steig: k("steig") + .035 * kr * s, bob: -.9 * kr * s * auf(.1, -.15, r), hv: mi(C.flug.kopf[0], .6, auf(-1.3, -.6, r)), hh: mi(C.flug.kopf[1], 0, auf(-1.3, -.6, r)), kn: k("kn") };
 }
@@ -84,7 +84,7 @@ function flugfuss(C, s, vor, nick) { const e = vor, w = mi(C.nick, .42, e), [a, 
 /* Eine Haltung im Flug zusammensetzen. P Ort, g Gier, bank Kurvenlage, vor Fänge vor */
 function stelle(C, h, F, { P = [0, 0, 0], g = 0, bank = 0, vor = 0, gier = 0 } = {}, SK = C.SK) {
   const [d, n, r, a] = lage(g, F.steig, bank), HX = SK.HUEFTE[0], H0 = um.y([HX, 0, 0], g), H1 = um.y([HX, 0, 0], d);
-  Object.assign(h, { fl: F.fl, fr: F.fr, al: F.al, ar: F.ar, hl: F.hl, hr: F.hr, vl: F.vl, vr: F.vr, pl: F.pl, pr: F.pr, last: F.last, faecher: F.faecher, schwanz: F.schwanz, schwanzs: F.schwanzs });
+  Object.assign(h, { fl: F.fl, fr: F.fr, al: F.al, ar: F.ar, hl: F.hl, hr: F.hr, vl: F.vl, vr: F.vr, pl: F.pl, pr: F.pr, last: F.last, faecher: F.faecher, schwanz: F.schwanz + (C.flugschwanz || 0) /* gestelzter Schwanz legt sich im Flug (Zaunkönig) */, schwanzs: F.schwanzs });
   h.dreh = d; h.nick = n; h.roll = r; h.x = P[0] + H0[0] - H1[0]; h.y = P[1] + F.bob; h.z = P[2] + H0[2] - H1[2]; h.kd = gier - a; h.kn = F.kn; h.kr = -.12 * bank; h.flug = 1 - vor; h.schlank = 1; h.bodenlos = true;
   const halt = her([0, -F.bob, 0], 0, n, r); h.hv = F.hv + halt[0]; h.hh = F.hh + halt[1]; h.hs = halt[2];
   const hueft = [h.x + H1[0], h.y + SK.HUEFTE[1], h.z + H1[2]];
@@ -106,8 +106,15 @@ function phasen(art) {
 }
 /* Dauerflug auf der Stelle: rudern, segeln, rudern, kreisen, bei Rüttlern (vh.dauerRuettel) auch stehen. Wiederholt sich alle 28 Sekunden ohne Sprung */
 function flug(T, { art, nurSegeln = false } = {}) {
-  const C = werte(art), u = ((T % 28) + 28) % 28, rt = C.dauerRuettel ? puls(u, ...C.dauerRuettel) : 0, k = nurSegeln ? 0 : max(1 - auf(3.4, 4.6, u), puls(u, 11.5, 12.6, 14.4, 15.6), auf(26.6, 27.8, u), rt), kr = puls(u, 15.5, 18, 24, 26.5), rechts = floor(T / 28) % 2 ? -1 : 1, bank = (.40 * kr + .04 * sin(T * ZP / 7) * (1 - k)) * rechts;
+  const C = werte(art); if (C.haken.dauerflug) return C.haken.dauerflug(C, T, nurSegeln); const u = ((T % 28) + 28) % 28, rt = C.dauerRuettel ? puls(u, ...C.dauerRuettel) : 0, k = nurSegeln ? 0 : max(1 - auf(3.4, 4.6, u), puls(u, 11.5, 12.6, 14.4, 15.6), auf(26.6, 27.8, u), rt), kr = puls(u, 15.5, 18, 24, 26.5), rechts = floor(T / 28) % 2 ? -1 : 1, bank = (.40 * kr + .04 * sin(T * ZP / 7) * (1 - k)) * rechts;
   return luftig(stelle(C, leer(), flugform(C, { ph: T * C.schlag * ZP, kraft: k, ruettel: rt, T, kurve: bank }), { bank, P: [0, .8 * sin(T * ZP / 5.6) * (1 - k), 0], gier: -.5 * bank + .18 * sin(T * ZP / 9.3) * (1 - k) }), T);
+}
+
+/* Bogenflug kleiner Vögel: rasch schlagen und steigen, Flügel anlegen und im Wurfbogen durchsacken. vh.bogenflug 0 bis 1, vh.gleitflug: in der Pause offene Flügel (Star, Drossel) */
+function bogen(C, T) {
+  const b = C.bogenflug || 0, g = C.gleitflug || 0, m = max(b, g); if (!m) return null;
+  const u = ((T / C.bogentakt) % 1 + 1) % 1, p = (u + .17) % 1, w = mi(.34, .54, m), z = auf(0, .11, p) * (1 - auf(w - .11, w, p)), h = C.bogenhub * max(b, .4 * g), o = ZP / C.bogentakt;
+  return { falten: b >= g ? z : 0, kraft: b >= g ? 1 : 1 - z, y: h * cos(u * ZP), vy: -h * o * sin(u * ZP) };
 }
 
 /* ---------- Bahnstücke ---------- */
@@ -136,6 +143,8 @@ const VH = {
   bein: { rast: [1.6, 8.6, 1.1, .95, .55], streck: [-9.5, 3.4, -1.2, .55, 1.15] },   // Fuß angehoben: [x, y, z, Griff, Fänge vor], z für das linke Bein
   rufen: { offen: .54, takt: 1.75, n: 3, kehle: .1, kn: .06 },   // Schnabel offen, Sekunden je Ruf, höchstens so viele
   putz: PUTZ, land: LAND,
+  landtempo: 1, abtempo: 1,                    // Zeitmaß von Landung und Abheben: größer ist rascher
+  zittertakt: 5.2, atemtakt: .42,              // Schütteln und Atmen je Sekunde
   haken: {}                                    // Funktionen der Art: flugform(A, regler), taten(werkzeug)
 };
 const misch = (a, b) => { if (!b || typeof b !== "object" || Array.isArray(b)) return b === undefined ? a : b; const r = { ...a }; for (const n in b) r[n] = misch(a?.[n], b[n]); return r; };
@@ -153,26 +162,143 @@ const SAETZE = { falke: {
     /* nur mit vh.schwanzwippen (Elster, Häher): zwei bis vier schnelle Schläge des Schwanzes nach oben */
     ...(w.C.schwanzwippen ? { schwanzwippen: { g: w.C.schwanzwippen, d: function () { return .4 + this.n * .42 + .5; }, los: function () { this.n = 2 + Math.floor(w.zz() * 3); }, tu: function (t) { const x = (t - .2) / .42, f = x - Math.floor(x), s = x > 0 && x < this.n ? w.puls(f, 0, .3, .4, 1) : 0; w.Z.schwanz = .34 * s; w.Z.nick = -.07 * s; w.Z.faecher = .08 * s; } } } : {})
   }; }
-} };
+}, singvogel: null };
+/* ---------- Singvögel (vh.satz "singvogel") ----------
+   Kleine Vögel: Der Kopf springt, statt zu wandern, sie hüpfen oder laufen, singen Strophen, picken, schwirren mit raschen Schlägen und fliegen in Bögen.
+   grund: was alle teilen, art.vh nennt nur Abweichungen. Schalter der Arten stehen in tools/greif3d/NEUES_MODELL.md, ohne Angabe sind sie aus. */
+/* Strophen: Abschnitte [bis Sekunde, Töne je Sekunde, wie weit der Schnabel zwischen den Tönen offen bleibt], 0 Töne: Pause. Dieselben wie in js/vogel3d-leben.js */
+const LIEDER = { triller: [[1.2, 5.5, .10], [2.6, 14, .24], [3.6, 7, .10], [4.9, 16, .26], [5.4, 6, .10]], strophe: [[1.6, 5, .12], [2.4, 0, 0], [4.2, 7, .12]], floete: [[1.3, 2.6, .16], [2.3, 0, 0], [3.7, 3.4, .14], [4.7, 0, 0], [5.7, 5, .1]], meise: [[2.6, 4.4, .06], [3.6, 0, 0], [5.8, 4.4, .06]], zilpzalp: [[4.8, 2.7, .04]], fink: [[.9, 6, .1], [1.7, 9, .12], [2.3, 13, .16], [2.7, 5, .1]], ammer: [[1.6, 7, .1], [2.6, 2, .2]], schwatz: [[1.4, 8, .1], [2.6, 13, .16], [3.8, 6, .08], [5.4, 11, .14]], rohrsaenger: [[1.2, 6, .1], [2.2, 9, .12], [3.0, 5, .1], [4.4, 10, .14], [5.2, 6, .1]], knarren: [[.9, 4, .22], [1.8, 4.6, .24], [2.1, 0, 0], [3.0, 3.4, .30], [3.9, 5, .22], [4.2, 0, 0], [5.4, 3.4, .30]], schwirren: [[.8, 5, .1], [7.5, 21, .30]], fein: [[1, 9, .03], [2.2, 14, .05], [2.8, 6, .03]] };
+SAETZE.singvogel = {
+  grund: {
+    wandert: 1, flink: 2.4, zittertakt: 11, atemtakt: 1.5,
+    schlag: 11, schlagAbflug: 12, schlagRuettel: 12, bremsschlag: 12, nick: -.55,
+    V: 660, V2: 620, R: 235, kurvenlage: 1.8, hoehe: 105, duck: .20, abtempo: 3, landtempo: 2.3, ruettel: { anteil: 0 }, ruettelzeit: 0,
+    bogenflug: 0, gleitflug: 0, bogentakt: .62, bogenhub: 26, faltauf: .34,
+    flug: { hub: [.10, .12, .20], amp: [.80, .98, .62], hand: .10, dreh: [.02, .22], pfeil: [.10, .06], last: [.12, .08], faecher: [.36, .20, .8], bob: .45, kopf: [1.2, -1.4, -.04] },
+    flugfuss: [[-10.5, 1.6, 1.4], [6.0, -9.6, 2.4]], beinMax: 13.0, bein: { rast: [1.0, 6.6, .7, .95, .55], streck: [-7.6, 2.8, -.8, .55, 1.15] },
+    huepf: { weit: [11, 24], hoch: [5, 9.5], luft: [.13, .17], pause: .34, vor: .05, duck: 2.8, schwanz: 2.4 },   // Hüpfer: Weite, Höhe, Sekunden in der Luft, Abstand, Ducken davor, Ruck des Schwanzes danach
+    schritt: { weit: 5.6, takt: .13, hoch: 1.6, nick: 2.4, neig: .05 },   // Laufen: Schrittlänge, Sekunden, Fuß gehoben, Kopfnicken, Rumpf vor
+    kletter: { nick: -.25, duck: 3, kn: .1, weit: [7, 13], hoch: 1.8, luft: .10, pause: .26, frei: .5 },   // am Stamm: Haltung, Rucke aufwärts, Abstand der Schwanzspitze vom Holz
+    rufen: { offen: .30, takt: .34, n: 3, kehle: .25, kn: .05 }, lied: "strophe", singen: { offen: .34, auf: .18, kn: .26, schwanz: 0, plust: .16 },   // Singen: Schnabel, Aufrichten, Kopf hoch, Schwanz gestelzt, Kehle und Gefieder
+    pick: { kn: -1.2, duck: 3.4, tief: 0 },   // Picken: Neigung des Kopfs, Ducken, Höhe der Schnabelspitze über dem Boden
+    wippweit: .30, wipptakt: 2.1,
+    putz: { brust: { kd: .3, kn: -1.45, kr: .10, hv: 1.7, hh: -1.9, hs: .4, plust: .25, nick: .05 }, schulter: { kd: 1.7, kn: -.75, kr: .15, hv: -1.0, hh: -1.2, hs: 1.8, plust: .15, nick: .03 }, ruecken: { kd: 2.6, kn: -.45, kr: 0, hv: -1.8, hh: -.8, hs: 1.1, plust: .18, nick: .02 }, fluegel: { kd: 1.65, kn: -.9, kr: .26, hv: -1.0, hh: -1.7, hs: 2.4, plust: .15, nick: 0, roll: .03, fl: .34 } },
+    /* rascher und flacher als beim Bussard: von oben heran, kurz aufrichten, schwirren, fassen, einmal federn. Zeit im Maß der Tafel (vh.landtempo) */
+    land: {
+      steig: [[-1.35, "NICK"], [-1.05, -.45], [-.75, -.05], [-.45, .22], [-.18, .30], [0, .22], [.14, 0], [.30, -.22], [.52, -.12], [.85, -.02], [1.15, 0]],
+      hub: [[-1.35, .12], [-.6, .18], [0, .26], [.14, .40], [.34, .42], [.55, .26], [.9, .06], [1.2, 0]], amp: [[-1.35, .80], [-.9, .72], [-.2, .70], [.05, .50], [.28, .18], [.5, .03], [.7, 0]],
+      faecher: [[-1.35, .2], [-.95, .55], [-.7, .85], [.12, .85], [.42, .45], [1.0, .05], [1.3, 0]], schwanz: [[-1.35, -.02], [-1.0, -.12], [-.7, -.38], [-.05, -.42], [.12, -.10], [.28, .22], [.55, .10], [1, 0]],
+      kn: [[-1.35, -.04], [-.8, -.12], [-.1, -.20], [.2, -.10], [.7, 0]],
+      x: [[0, -4.0, 40], [.12, -.4], [.26, 1.4], [.45, .7], [.75, .05], [1.0, 0]], y: [[0, -2.6, -20], [.11, -4.2], [.24, -3.4], [.42, -1.2], [.65, -.2], [.95, 0]]
+    }
+  },
+  /* Federn je nach vh.flink (1 bis 3): Name, Hertz, Dämpfung */
+  federn: f => [["kd kn kr", 3 * f, .95], ["kx ky kz hv hh hs", 2.5 * f], ["nick", 2.0 * f, .9], ["duck", 3.2 * f, .75], ["roll sx sz gier", 1.2 * f], ["schnabel", 14, .9], ["kehle", 10, .9], ["beben", 8], ["lid", 2.4 * f], ["halt", 2.6 * f], ["plust", 2.2], ["schwanz", 2.7 * f, .48], ["schwanzs", 2.7 * f, .5], ["faecher", 5, .8], ["fl fr al ar hl hr vl vr pl pr last h0 h1", 2.6 * f, .95], ["b0 b1", 1.3 * f], ["kraft stark ruettel", 3], ["px py pz", 1.8 * f, .75]],
+  flugform(A, { ph, kraft, falten }, C) {
+    const h = max(0, -sin(ph)) ** 2 * kraft * C.faltauf; A.fl -= h; A.fr -= h; if (!falten) return; const o = 1 - falten;   /* im Aufschlag halb gefaltet */
+    for (const n of ["fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "bob"]) A[n] *= o; A.faecher = mi(A.faecher, 0, falten); A.steig = mi(A.steig, C.nick, falten);
+  },
+  /* auf der Stelle: rudern oder in Bögen, dazwischen eine Kurve */
+  dauerflug(C, T, segeln) { const u = ((T % 14) + 14) % 14, bo = bogen(C, T), rechts = floor(T / 14) % 2 ? -1 : 1, bank = (.45 * puls(u, 5, 6.4, 9.6, 11) + .04 * sin(T * ZP / 7)) * rechts, F = flugform(C, { ph: T * C.schlag * ZP, kraft: segeln ? 0 : bo ? bo.kraft : 1, T, kurve: bank, falten: segeln || !bo ? 0 : bo.falten }); if (bo && !segeln) F.steig += .5 * atan2(bo.vy, C.V); return luftig(stelle(C, leer(), F, { bank, P: [0, bo && !segeln ? .3 * bo.y : 0, 0], gier: -.5 * bank + .10 * sin(T * ZP / 5) }), T); },
+  /* Flug: niedrige Schleife um den Platz, links oder rechts herum. Er kommt von schräg oben zurück, damit es am Boden ebenso stimmt wie auf dem Ast. b0, b1: Bögen am Anfang und Ende des Stücks */
+  plan(C, o, zw, wurf) { const r = o.ruetteln && C.ruettelzeit; return { r1: C.R * zw(.85, 1.25), hoch: C.hoehe * zw(.85, 1.3), n: o.runden ?? 0, links: wurf() > 0, plan: ["absprung", "steigen", "ein", ...(r ? ["bremsen", "stehen", "weiter"] : ["kreisen"]), "aus", "gerade", "ein2", "kreis2", "aus2", "gleiten", "landung"].filter(n => !r || n !== "ein" && n !== "aus") }; },
+  bahn(C, LA, F) { const { V, V2 } = C, AN = [-215, 46]; return {
+    absprung: () => ({ k: 1, s: 1, ...bahn({ p: [0, 0, 0], v: [0, 0, 0], a: [1500, 2300, 0] }, [.20 * V, F().hoch * .52, 0], [V * .92, 1.4 * F().hoch, 0], [0, 0, 0], .42) }),
+    steigen: A => ({ k: 1, b0: 0, b1: 1, ...bahn(A, [A.p[0] + .40 * V, F().hoch, 0], [V, 0, 0], [0, 0, 0], .42) }),
+    ein: A => ({ k: 1, b0: 1, b1: 1, ...rampe(A, F().r1, V, 0, true) }),
+    kreisen: (A, n) => ({ kreis: 1, k: 1, b0: 1, b1: 1, ...kreis(A, F().r1, V, 0, ((n + .5) * ZP - 2 * W) * F().r1 / V) }),
+    aus: A => ({ k: 1, b0: 1, b1: 1, ...rampe(A, F().r1, V, 0, false) }),
+    /* Rüttler unter den Kleinen (vh.ruettelzeit in Sekunden): stehen, dann auf der Stelle wenden und zurück */
+    bremsen: A => ({ k: 1, r: .5, ...bahn(A, [A.p[0] + .45 * V, A.p[1], A.p[2]], [0, 0, 0], [0, 0, 0], .9) }), stehen: A => ({ k: 1, r: 1, ...bahn(A, A.p, [0, 0, 0], [0, 0, 0], C.ruettelzeit) }), weiter: A => ({ k: 1, ...bahn(A, [A.p[0] - .45 * V, A.p[1], A.p[2] - 2 * F().r1], [-V, 0, 0], [0, 0, 0], 1.3) }),
+    gerade: A => { const l = max(200, A.p[0] - AN[0] + 70), t = 2 * l / (V + V2); return { k: 1, b0: 1, b1: 1, ...bahn(A, [A.p[0] - l, A.p[1], A.p[2]], [-V2, 0, 0], [0, 0, 0], t) }; },
+    ein2: A => { const f = F(), r = f.r2 = -A.p[2] / (4 * W * W / 3 + 2 * cos(W)); f.vy = (AN[1] + 16 - A.p[1]) / ((PI + 2 * W) * r / V2); return { k: 1, b0: 1, b1: 1, ...rampe(A, r, V2, f.vy, true) }; },
+    kreis2: A => ({ k: 1, b0: 1, b1: .6, ...kreis(A, F().r2, V2, F().vy, (PI - 2 * W) * F().r2 / V2) }),
+    aus2: A => ({ k: 1, b0: .6, b1: 0, ...rampe(A, F().r2, V2, F().vy, false) }),
+    gleiten: A => { const l = max(30, AN[0] - A.p[0]); return { k: 1, ...bahn(A, [AN[0], AN[1], 0], [V2 * .80, -60, 0], [-500, 0, 0], l / (V2 * .9)) }; },
+    landung: A => ({ k: 0, land: 1, ...bahn(A, [LA.x[0][1], LA.y[0][1], 0], [LA.x[0][2] * C.landtempo, LA.y[0][2] * C.landtempo, 0], [-500, 300, 0], 1.75 / C.landtempo) })
+  }; },
+  taten(w) {
+    const { C, Z, F, WO, blick, zw, zz, wurf, raum, ast, klettern: STAMM, SK, art, TATEN: ALT } = w, HU = SK.HUEFTE, aus = null, OBEN = STAMM < 0 ? PI : 0;
+    /* Neigung des Rumpfs, bei der die Schnabelspitze die Höhe y erreicht. SK.SCHNABEL liegt oft vor der Spitze, die Kiste (box) endet kurz davor */
+    const SP = [min(SK.SCHNABEL[0], art.box ? art.box[0][1] / art.mcm / (art.g || 1) - .5 : 1e9), SK.SCHNABEL[1]], neige = (y, kn, duck, hv, hh) => { const a = [SK.HALS_H[0] + hv - HU[0], SK.HALS_H[1] + hh - HU[1]], b = (SP[0] - SK.HALS_H[0]) * sin(kn) + (SP[1] - SK.HALS_H[1]) * cos(kn); let u = -1.15, o = .1; for (let i = 0; i < 24; i++) { const m = (u + o) / 2; if (HU[1] - duck + a[0] * sin(m) + a[1] * cos(m) + b > y) o = m; else u = m; } return o; };
+    const HV = 1.4, HH = -1.4, P0 = neige(C.pick.tief, C.pick.kn, C.pick.duck, HV, HH), P1 = neige(C.pick.tief + 3.2, C.pick.kn + .2, C.pick.duck, HV - .8, HH + .4);
+    /* Kopf: springt, steht, springt */
+    const ruck = (d, n, r = 0) => { blick.kd = d; blick.kn = n; blick.kr = r; }, umsehen = (k = 1) => ruck(zz() < .22 ? zw(-.25, .25) : wurf() * zw(.35, 1.25) * k, zw(-.18, .24), zz() < .35 ? zw(-.34, .34) : 0);
+    const spaehe = (o, t, k = 1, lang = 1) => { if (t < .001 || o.n === undefined) o.n = 0; if (t >= o.n) { umsehen(k); o.ky = zw(-.3, 1.1); o.n = t + zw(.25, .95) * lang * 2.4 / C.flink; } Z.ky = o.ky; };
+    /* wohin der nächste Hüpfer oder Lauf geht: am liebsten geradeaus, nie aus dem Raum */
+    const ziel = (a, b, frei = .7) => { for (let i = 0; i < 36; i++) { const d = i < 14 ? WO.d + zw(-frei, frei) : zw(-PI, PI), l = zw(a, b) * (i < 24 ? 1 : .6), x = WO.x + cos(d) * l, z = WO.z - sin(d) * l; if (x > raum.x[0] && x < raum.x[1] && z > raum.z[0] && z < raum.z[1]) return [x, z, d]; } const m = [(raum.x[0] + raum.x[1]) / 2, (raum.z[0] + raum.z[1]) / 2]; return [mi(WO.x, m[0], .5), mi(WO.z, m[1], .5), atan2(WO.z - m[1], m[0] - WO.x)]; };
+    const lauf = raum && !ast && !STAMM ? C.laufen || 0 : 0, H = C.huepf, K = C.kletter, LIED = LIEDER[C.lied] || LIEDER.strophe, ENDE = LIED[LIED.length - 1][0];
+    /* Vorhandenes, nur rascher */ const rasch = (x, k, g) => ({ ...x, g, d() { return (this.alt = x.d.call(this)) / k; }, tu(t) { x.tu.call(this, t * k, this.alt); } });
+    const picken = g => ({ g, d: () => 2.5, los() { this.n = .16; this.r = wurf(); this.k = 0; this.zu = false; ruck(0, 0); }, tu(t) {
+      const e = puls(t, 0, .18, 2.1, 2.36); if (t < 2.1 && t > this.n) { this.k++; this.zu = this.k % 3 > 0; this.p = t; if (this.zu) { this.a = zw(0, .22); this.n = t + .23; } else { this.a = zw(.3, .8); this.q = zw(-.3, .3); this.n = t + zw(.25, .5); if (zz() < .4) this.r *= -1; } }
+      /* zustoßen und wieder hoch, jedes dritte Mal ein Blick zur Seite */ const s = this.zu ? 1 - auf(.10, .17, t - this.p) : 0, hoch = this.k && !this.zu ? 1 : 0, seit = ast ? .45 : 0; Z.halt = 1 - e; Z.nick = e * mi(mi(P1, P0, s), P1 * .82, hoch); Z.duck = e * C.pick.duck; Z.kn = e * mi(C.pick.kn + .2 * (1 - s), -.35, hoch); Z.kd = e * this.r * ((this.a || 0) + seit * (1 - hoch)); Z.kr = e * hoch * (this.q || 0); Z.hv = e * (HV - .8 * (1 - s)); Z.hh = e * (HH + .4 * (1 - s)); Z.schnabel = .16 * e * (this.zu && t - this.p < .07 ? 1 : 0); Z.schwanz = -.06 * e; } });
+    return {
+      suchen: aus, peilen: aus, haengen: aus, schwanz: aus,
+      schauen: { g: 5, d: () => zw(1.6, 3.6), tu(t) { spaehe(this, t); } },
+      /* Ruhen: kugelrund, Kopf eingezogen, Lider schwer */
+      ruhen: { g: .7, d: () => zw(5, 9), los() { ruck(zw(-.35, .35), 0); this.n = 1.2; this.zu = 0; }, tu(t, d) { const e = puls(t, 0, 1, d - .9, d - .2); if (t > this.n) { this.zu = this.zu ? 0 : 1; this.n = t + (this.zu ? zw(.6, 1.8) : zw(.3, .9)); if (zz() < .3) ruck(zw(-.4, .4), .02); } Z.plust = .6 * e; Z.duck = 3.4 * e; Z.halt = 1 - .7 * e; Z.hh = -1.9 * e; Z.hv = -1.1 * e; Z.schwanz = -.10 * e; Z.lid = e > .9 && t < d - 1.2 ? this.zu : 0; } },
+      singen: { g: 1.4, d: () => ENDE + .9, los() { this.r = wurf(); this.n = 0; this.ph = 0; this.t = 0; ruck(this.r * zw(.05, .4), C.singen.kn); }, tu(t) {
+        const S = LIED.find(x => t - .3 < x[0]) || LIED[LIED.length - 1], da = auf(0, .3, t) * (1 - auf(ENDE + .35, ENDE + .75, t)), an = auf(.12, .34, t) * (1 - auf(ENDE + .3, ENDE + .42, t)) * (S[1] ? 1 : 0), f = min(15, S[1] || 1), Q = C.singen; this.ph += f * (t - this.t); this.t = t; const v = .5 - .5 * cos(this.ph * ZP), tr = auf(8, 14, f);
+        Z.nick = Q.auf * da; Z.halt = 1 - .75 * da; Z.hh = .5 * da + .25 * an * v; Z.hv = .3 * da; Z.schnabel = an * mi(S[2] * Q.offen / .44, Q.offen, v); Z.kehle = an * (.22 + .34 * v); Z.plust = Q.plust * da; Z.beben = .16 * an * tr; Z.schwanz = Q.schwanz * da - .06 * da * (1 - Q.schwanz) + an * .05 * sin(this.ph * ZP) * (1 - .5 * tr); Z.fl = Z.fr = .04 * an;
+        if (t > this.n) { ruck(this.r * zw(.05, .5), Q.kn + zw(-.05, .10)); if (zz() < .3) this.r *= -1; this.n = t + zw(.9, 2); } if (t > ENDE + .5) blick.kn = .02; } },
+      rufen: { g: .8, d() { return .3 + this.m * C.rufen.takt + .3; }, los() { const R = C.rufen; this.m = 1 + floor(zz() * R.n); umsehen(.6); blick.kn = R.kn; }, tu(t) { const R = C.rufen, x = (t - .2) / R.takt, i = floor(x), e = x > 0 && i < this.m ? puls(x - i, 0, .22, .4, .75) : 0; Z.schnabel = R.offen * e; Z.kehle = R.kehle * e; Z.ky = .8 * puls(t, 0, .2, this.m * R.takt + .2, this.m * R.takt + .5); Z.kx = .5 * e; Z.nick = -.03 * e; Z.schwanz = .10 * e; } },
+      huepfen: STAMM || lauf ? aus : { g: raum ? ast ? 2.4 : 4 : .7, d() { return this.m * H.pause + .25; }, los(wo) { this.m = raum ? 1 + floor(zz() * (ast ? 3 : 4)) : 1; this.i = 0; this.heim = wo === "heim"; ruck(zw(-.2, .2), .02); }, tu(t) {
+        Z.nick = -.05; if (WO.halt || this.i >= this.m || t < this.i * H.pause || WO.sprung) return; this.i++; ruck(zw(-.25, .25), zw(-.05, .1));
+        /* ohne Raum bleibt er auf der Stelle und dreht sich nur ein wenig */ if (!raum) { const d = this.heim ? 0 : klemm(WO.d + wurf() * zw(.18, .4), -.45, .45); return w.huepf(0, 0, d, zw(2.6, 4), H.luft[0]); }
+        const [x, z, d] = ast ? ziel(6, 13) : ziel(...H.weit), um = abs(sin((d - WO.d) / 2)); w.huepf(x, z, d + (ast ? 0 : zw(-.2, .2)), zw(...H.hoch) * (ast ? .7 : 1) + 3 * um, zw(...H.luft) + .06 * um); } },
+      laufen: lauf ? { g: 5 * lauf, d: () => .2, los() { const l = zw(30, 75); w.geh(...ziel(l * .7, l, 1.1)); ruck(0, .02); }, tu() { } } : aus,
+      picken: ast || STAMM ? C.picken_ast ? picken(2.2 * C.picken_ast) : aus : picken(2.4),
+      /* Schnabel am Zweig abstreifen, abwechselnd links und rechts */
+      wetzen: ast && !STAMM ? { g: .7, d: () => 1.9, los() { this.r = wurf(); ruck(0, 0); }, tu(t) { const e = puls(t, 0, .22, 1.5, 1.75), s = sin(t * ZP * 2.6), q = this.r * (s > 0 ? 1 : -1), b = abs(s) ** .5; Z.halt = 1 - e; Z.nick = P1 * .95 * e; Z.duck = C.pick.duck * e; Z.kd = e * q * .75 * b; Z.kr = -e * q * .45 * b; Z.kn = (C.pick.kn + .25) * e; Z.hv = 1.2 * e; Z.hh = (-1.2 + .5 * s) * e; Z.hs = -q * .9 * b * e; Z.schwanz = .05 * e; } } : aus,
+      /* Knicksen: der Rumpf taucht zwei- bis viermal, der Kopf bleibt stehen, der Schwanz schnellt hoch */
+      knicksen: C.knicksen ? { g: C.knicksen, d() { return .24 * this.m + .3; }, los() { this.m = 2 + floor(zz() * 3); umsehen(.6); }, tu(t) { const x = t / .24, i = floor(x), tief = i < this.m && x - i < .5 ? 1 : 0; Z.duck = 4.2 * tief; Z.nick = -.12 * tief; Z.schwanz = .34 * tief; if (tief && zz() < .004) F.fl.t += 1; } } : aus,
+      schwanzwippen: C.schwanzwippen ? { g: C.schwanzwippen, d() { return .2 + this.m * .30 + .25; }, los() { this.m = 2 + floor(zz() * 4); }, tu(t) { spaehe(this, t, .7, 1.4); const x = (t - .1) / .30, f = x - floor(x), s = x > 0 && x < this.m ? puls(f, 0, .28, .4, 1) : 0; Z.schwanz = C.wippweit * s; Z.nick = -.05 * s; } } : aus,
+      putzen: { g: 1, d() { return this.m * 1.5 + .3; }, los(wo) { const l = Object.keys(C.putz), a = floor(zz() * l.length), b = (a + 1 + floor(zz() * (l.length - 1))) % l.length; this.r = wo === 1 || wo === -1 ? wo : wurf(); this.um = zz() < .4 ? -1 : 1; this.m = 2 + floor(zz() * 2); this.l = [a, b, a].map(i => C.putz[wo] || C.putz[l[i]]); this.q = [0, 1, 2].map(() => [zw(-1, 1), zw(-1, 1)]); ruck(0, 0); }, tu(t) {
+        const i = min(this.m - 1, floor(t / 1.5)), u = t - i * 1.5, e = puls(u, .02, .26, 1.24, 1.48), P = this.l[i], r = this.r * (i ? this.um : 1), [a, b] = this.q[i], k = sin(T1() * ZP * 6.5) * e; Z.halt = 1 - .5 * e; Z.kd = -r * e * (P.kd + .22 * a + .05 * k); Z.kn = e * (P.kn + .12 * b) + .06 * k; Z.kr = -r * e * P.kr; Z.hv = e * (P.hv + .3 * b); Z.hh = e * (P.hh + .5 * a) + .28 * k; Z.hs = r * e * P.hs; Z.schnabel = .09 * max(0, k); Z.plust = .08 + P.plust * e; Z.nick = P.nick * e; Z.roll = -r * e * (P.roll || .02); Z.lid = .1 * e; if (P.fl) w.flg(r > 0, P.fl * e, .5 * e, .3 * e); if (P === C.putz.ruecken) Z.schwanzs = r * .14 * e; } },
+      schuetteln: { g: .7, d: () => 1.8, tu(t) { const p = puls(t, 0, .45, 1.0, 1.5), k = puls(t, .42, .55, 1.0, 1.2); Z.plust = .9 * p; Z.halt = 1 - .6 * k; Z.beben = 1.3 * k; Z.fl = Z.fr = .10 * k; Z.al = Z.ar = .08 * k; Z.lid = .9 * k; Z.nick = -.05 * p; Z.duck = 1.2 * p; Z.faecher = .4 * k; } },
+      strecken: rasch(ALT.strecken, 1.9, .5), bein: rasch(ALT.bein, 2, .3), lockern: rasch(ALT.lockern, 4, .5),
+      /* am Stamm: ruckweise aufwärts, Kopf voran. Oben rutscht der Baumläufer ein Stück rückwärts, der Kleiber (vh.kopfunter) dreht um und läuft auch kopfunter und schräg */
+      klettern: STAMM && raum ? { g: 5, d() { return this.m * K.pause + .2; }, los() { const lang = raum.x[1] - raum.x[0], oben = OBEN ? WO.x - raum.x[0] : raum.x[1] - WO.x; this.m = 2 + floor(zz() * 4); this.i = 0; this.ab = !C.kopfunter && oben < lang * .15; this.w = C.kopfunter && zz() < (oben < lang * .2 || oben > lang * .8 ? .95 : .3) ? (oben < lang * .5 ? OBEN + PI : OBEN) + zw(-.7, .7) : null; ruck(zw(-.3, .3), .04); }, tu(t) {
+        if (WO.halt || this.i >= this.m || t < this.i * K.pause || WO.sprung) return; const l = zw(...K.weit) * (this.ab ? -.8 : 1), d = this.w !== null ? this.i ? WO.d : this.w : C.kopfunter ? WO.d + zw(-.3, .3) : OBEN + zw(-.14, .14); this.i++; if (zz() < .4) ruck(zw(-.7, .7), zw(0, .12));
+        const x = klemm(WO.x + cos(d) * l, ...raum.x), z = klemm(WO.z - sin(d) * l, ...raum.z), dreh = this.ab ? 0 : abs(sin((d - WO.d) / 2)); if (hypot(x - WO.x, z - WO.z) < 2 && dreh < .2) { this.m = 0; return; } w.huepf(x, z, d, K.hoch + 2 * dreh, K.luft + .1 * dreh); } } : aus
+    };
+    function T1() { return w.T; }
+  },
+  /* Nebenbei, während er etwas anderes tut: Schwanz, Flügel, Haltung am Stamm */
+  nebenbei(w) {
+    const { C, Z, F, zz, zw, WO, klettern, SK, art } = w, K = C.kletter, B = K.nick, L = art.sw?.federn ? max(...art.sw.federn.map(f => f.L)) : 18, SR = atan2(art.sw?.richtung?.[1] ?? -.4, art.sw?.richtung?.[0] ?? -.9), HU = SK.HUEFTE;
+    let zuck = zw(1, 4), schw = zw(1, 5), wipp = 0; const jede = C.schwanzzucken ? 10 / C.schwanzzucken : 0; if (klettern < 0) WO.d = C.kopfunter ? 0 : PI;
+    return dt => {
+      /* kurzer Ruck des Schwanzes nach oben, vh.schwanzzucken mal in zehn Sekunden */ if (jede && (schw -= dt) < 0) { schw = zz() < .3 ? .22 : zw(.4, 1.6) * jede; F.schwanz.t += 7 * C.wippweit / .3; }
+      /* Flügelzucken: 1 ein Flügel, 2 beide */ if (C.fluegelzucken && !WO.sprung && (zuck -= dt) < 0) { const s = zz() < .5; if (C.fluegelzucken > 1 || s) F.fl.t += 6; if (C.fluegelzucken > 1 || !s) F.fr.t += 6; zuck = zz() < .5 ? .24 : zw(1.4, 4); }
+      /* Stelzen wippen fast ohne Pause, der Rumpf geht ein wenig mit */ if (C.wippdauernd) { wipp += dt * C.wipptakt * (1 + .12 * sin(w.T * .9)); const s = sin(wipp * ZP), e = C.wippdauernd * (.55 + .45 * auf(-.6, .4, sin(w.T * .8) + .5 * sin(w.T * 1.9))); Z.schwanz += .62 * C.wippweit * e * s; Z.nick -= .025 * e * s; }
+      /* Rotschwänze: feines rasches Zittern in Schüben */ if (C.schwanzzittern) { const u = (w.T + 1) % 3.4; Z.schwanz += C.schwanzzittern * .16 * sin(w.T * ZP * 9) * puls(u, 0, .1, .55, 1); }
+      if (klettern) { /* flach am Holz, nur der Kopf hebt sich. Der Schwanz stützt: seine Spitze liegt knapp über der Rinde */ Z.halt *= .2; Z.duck = K.duck + .5 * Z.duck; Z.kn += K.kn + .4 * max(0, Z.nick); Z.nick = Z.nick < 0 ? min(Z.nick, B) : B; Z.faecher = min(Z.faecher, .1); const n = F.nick.w, S = [SK.SCHWANZ[0] - HU[0], SK.SCHWANZ[1] - HU[1]], y = HU[1] - F.duck.w + S[0] * sin(n) + S[1] * cos(n) - K.frei, q = asin(klemm(y / L)); /* Winkel unter der Waagerechten, bei dem die Spitze aufliegt */ const frei = -atan2(sin(SR), -cos(SR)) + n; Z.schwanz = klemm(frei - q, -.5, .9) + max(0, Z.schwanz) * .3; }
+    };
+  }
+};
 const MERKER = new WeakMap();
 function werte(art) {
   if (art && MERKER.has(art)) return MERKER.get(art);
-  const C = misch(VH, art?.vh || {}); C.SK = art.SK;
+  const satz = SAETZE[art?.vh?.satz], C = misch(satz?.grund ? misch(VH, satz.grund) : VH, art?.vh || {}); C.SK = art.SK;
   C.land = Object.fromEntries(Object.entries(C.land).map(([n, K]) => [n, K.map(e => e.map(x => x === "NICK" ? C.nick : x))]));
-  C.haken = { ...C.haken, ...SAETZE[C.satz] };
+  C.haken = { ...C.haken, ...satz };
   MERKER.set(art, C); return C;
 }
 
 /* ---------- Verhalten ---------- */
 function leben(art, wahl = {}) {
   if (typeof art === "number") { wahl = { saat: art, ...wahl }; art = wahl.art; }
-  const C = werte(art), LA = C.land, SK = C.SK, HU = SK.HUEFTE, boden = wahl.boden || (() => 0), platz = wahl.ort || [0, 0], dreh0 = wahl.dreh || 0;
+  const C = werte(art), LA = C.land, SK = C.SK, HU = SK.HUEFTE, boden = wahl.boden || (() => 0), platz = wahl.ort || [0, 0], dreh0 = wahl.dreh || 0, QL = C.landtempo, QA = 1 / C.abtempo;
+  /* Standort, der sich ändern darf (vh.wandert): x, z, d vom Ursprung aus, h Höhe im Hüpfer. Alles Übrige rechnet im Maß des Standorts, erst ausgeben() setzt es an seinen Platz */
+  const WO = C.wandert ? { x: 0, z: 0, d: 0, h: 0, zehen: 0, sprung: null, gang: null, halt: false } : null;
   let s = ((wahl.saat || 1 + Math.random() * 1e6 | 0) * 7919 + 13) % 2147483647 || 1; const zz = () => (s = s * 16807 % 2147483647) / 2147483647, zw = (a, b) => a + (b - a) * zz(), wurf = () => zz() < .5 ? 1 : -1;
   for (let i = 0; i < 5; i++) zz();
   const H = leer(), F = {}, neu = (f, d, ...n) => n.forEach(x => F[x] = new Feder(f, d));
   neu(3.0, 1, "kd", "kn", "kr"); neu(2.6, 1, "kx", "ky", "kz", "hv", "hh", "hs"); neu(1.5, .9, "nick", "duck"); neu(1.1, 1, "roll", "sx", "sz", "gier"); neu(5, 1, "schnabel", "kehle", "beben", "wedeln"); neu(1.8, 1, "plust", "lid", "halt");
   neu(2.2, .8, "schwanz", "faecher"); neu(5, .8, "schwanzs"); neu(1.25, 1, "fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "h0", "h1"); neu(1.0, 1, "b0", "b1");
   neu(1.0, 1, "kraft", "stark", "ruettel"); neu(1.7, .72, "px", "py", "pz"); F.halt.setz(1);
+  if (C.flink) for (const [l, f, d] of C.haken.federn(C.flink)) for (const n of l.split(" ")) { F[n].f = f; if (d) F[n].d = d; }
   const Z = {}, blick = { kd: 0, kn: 0, kr: 0 }, bein = [[2, 8.4, -.7, 1, .5], [2, 8.4, -.7, 1, .5]];
   let T = 0, tat = null, t0 = 0, letzte = "", schlange = [], lidAb = zw(1, 4), lidT = 9, naechst = 0, F1 = null, still = !!wahl.still;
 
@@ -201,7 +327,9 @@ function leben(art, wahl = {}) {
     schwanz: { g: 1.1, d: () => 2.4, tu(t) { const k = puls(t, .1, .35, .8, 1.5); Z.wedeln = k; Z.faecher = .45 * k; Z.plust = .15 * k; } }
   };
   /* eigene Tätigkeiten der Art: haken.taten bekommt das Werkzeug und gibt { name: { g, d, los, tu } } zurück */
-  if (C.haken.taten) Object.assign(TATEN, C.haken.taten({ C, ast: !!wahl.ast, Z, blick, puls, auf, klemm, mi, zw, zz, wurf, schau, flg, hebe, get T() { return T; }, set naechst(x) { naechst = x; } }));
+  if (C.haken.taten) Object.assign(TATEN, C.haken.taten({ C, ast: !!wahl.ast, Z, blick, puls, auf, klemm, mi, zw, zz, wurf, schau, flg, hebe, get T() { return T; }, set naechst(x) { naechst = x; }, TATEN, F, WO, huepf, geh, raum: wahl.raum || null, klettern: wahl.klettern || 0, SK, art }));
+  for (const n in TATEN) if (!TATEN[n]) delete TATEN[n];
+  const nebenbei = C.haken.nebenbei?.({ C, Z, F, zz, zw, WO, klettern: wahl.klettern || 0, SK, art, get T() { return T; }, get tat() { return tat?.name; } });
   const GEW = { ...Object.fromEntries(Object.entries(TATEN).map(([n, x]) => [n, x.g])), fliegen: wahl.fliegen ? .5 : 0 }; for (const [n, g] of Object.entries({ ...art?.wesen?.gewichte, ...wahl.gewichte })) if (n in GEW) GEW[n] = g;
 
   /* ---------- Flug: Bahn vom Ansitz im Bogen zurück zum Ansitz, im Maß des Ansitzes (er sitzt bei 0, Blick +x) ---------- */
@@ -222,14 +350,35 @@ function leben(art, wahl = {}) {
     gleiten: A => { const x = -690, l = max(60, x - A.p[0]), t = l / 660; return { k: .35, ...bahn(A, [x, -88, 0], [610, 4, 0], [0, 40, 0], t) }; },
     landung: A => ({ k: 0, land: 1, ...bahn(A, [LA.x[0][1], LA.y[0][1], 0], [LA.x[0][2], LA.y[0][2], 0], [-560, -170, 0], 1.86) })
   };
-  function starten(o = {}) { const r = o.ruetteln ?? zz() < (wahl.ruetteln ?? C.ruettel.anteil), n = o.runden ?? wahl.runden ?? 1; F1 = { t: -DUCK, i: 0, g: 0, ph: 0, n, plan: ["absprung", "steigen", "ein", "kreisen", "aus", ...(r ? ["bremsen", "stehen", "weiter"] : []), "gerade", "ein2", "kreis2", "aus2", "gleiten", "landung"], S: null, land: -1 }; tat = null; letzte = "fliegen"; }
+  if (C.haken.bahn) Object.assign(fort, C.haken.bahn(C, LA, () => F1));
+  function starten(o = {}) { if (C.haken.plan) { F1 = { t: -DUCK, i: 0, g: 0, ph: 0, n: 0, S: null, land: -1, ...C.haken.plan(C, o || {}, zw, wurf) }; tat = null; letzte = "fliegen"; return; } const r = o.ruetteln ?? zz() < (wahl.ruetteln ?? C.ruettel.anteil), n = o.runden ?? wahl.runden ?? 1; F1 = { t: -DUCK, i: 0, g: 0, ph: 0, n, plan: ["absprung", "steigen", "ein", "kreisen", "aus", ...(r ? ["bremsen", "stehen", "weiter"] : []), "gerade", "ein2", "kreis2", "aus2", "gleiten", "landung"], S: null, land: -1 }; tat = null; letzte = "fliegen"; }
   function stueck(A) { const f = F1, n = f.plan[f.i++]; f.S = fort[n](A, f.n); f.S.name = n; f.t = max(0, f.t); }
   const ende = S => S.bei(S.T);
   /* mitten in den Flug setzen, für Film und Vorschau: "flug" im Steigen, "anflug" kurz vor der Landung */
   function versetze(wo) { starten({ ruetteln: false }); const f = F1; for (let i = 0, A = null; i < (wo === "anflug" ? f.plan.length - 1 : 3); i++) { stueck(A); A = ende(f.S); } f.t = 0; stueck(ende(f.S)); for (const n in F) if (!/^(p[xyz]|halt)$/.test(n)) F[n].setz(0); F.kraft.setz(f.S.k); f.g = atan2(-f.S.bei(0).v[2], f.S.bei(0).v[0]); }
 
+  /* ---------- Hüpfen und Laufen: der Standort wandert ---------- */
+  const wink = a => atan2(sin(a), cos(a)), tritt = ([x, z, d], i) => { const s = i ? -1 : 1, p = um.y([SK.FUSS[0] - .5 * s, 0, SK.FUSS[2] * s], d); return [x + p[0], z + p[2], d]; };
+  /* Hüpfer mit beiden Beinen: ducken, abstoßen, flacher Bogen, federn. In der Luft wandert alles zusammen, so rutscht kein Fuß */
+  function huepf(x, z, d, hoch, luft) { WO.sprung = { t: 0, von: [WO.x, WO.z, WO.d], nach: [x, z, WO.d + wink(d - WO.d)], hoch, luft, vor: C.huepf.vor }; }
+  /* Laufen bis x, z: Der Standfuß bleibt in der Welt, wo er ist, der andere schwingt eine halbe Schrittlänge voraus. Erster und letzter Schritt dauern doppelt so lang, damit er weich an- und ausläuft */
+  function geh(x, z) { const a = [WO.x, WO.z, WO.d], l = hypot(x - a[0], z - a[1]), w = wink(atan2(-(z - a[1]), x - a[0]) - a[2]), m = max(3, Math.round(l / C.schritt.weit)), P = Array.from({ length: m + 1 }, (_, k) => { const u = k / m; return [mi(a[0], x, u), mi(a[1], z, u), a[2] + w * auf(0, min(1, .25 + abs(w) * .3), u)]; }); WO.gang = { k: 0, t: 0, m, P, r: zz() < .5 ? 0 : 1, f: [tritt(a, 0), tritt(a, 1)], von: null, schwung: -1, hoch: 0 }; }
+  function wandern(dt) {
+    const S = WO.sprung, G = WO.gang; WO.h = WO.zehen = 0;
+    if (S) { S.t += dt; if (S.t < S.vor) { Z.duck = max(Z.duck, C.huepf.duck); Z.schwanz -= .06; } else {
+      const u = min(1, (S.t - S.vor) / S.luft); Z.duck = -.4 * C.huepf.duck; WO.h = 4 * S.hoch * u * (1 - u); WO.zehen = auf(0, .3, u) * (1 - auf(.55, .95, u)); WO.x = mi(S.von[0], S.nach[0], u); WO.z = mi(S.von[1], S.nach[1], u); WO.d = mi(S.von[2], S.nach[2], auf(0, 1, u));
+      if (u >= 1) { WO.sprung = null; WO.d = wink(WO.d); F.duck.t += 14 * C.huepf.duck; F.schwanz.t += C.huepf.schwanz; } } }
+    if (G) { const { P, m } = G, k = G.k, i = (k + G.r) % 2, lang = C.schritt.takt * (k === 0 || k === m - 1 ? 2 : 1), Q = j => P[min(m, j)]; G.t += dt; if (!G.von) G.von = G.f[i].slice();
+      const u = min(1, G.t / lang), v = k === 0 ? u * u : k === m - 1 ? 1 - (1 - u) * (1 - u) : u, a = Q(k), b = Q(k + 1), c = Q(k + 2), z = tritt(b.map((x, j) => mi(x, c[j], .5)), i), w = auf(.04, .96, u), weg = hypot(z[0] - G.von[0], z[1] - G.von[1]);
+      WO.x = mi(a[0], b[0], v); WO.z = mi(a[1], b[1], v); WO.d = mi(a[2], b[2], v); G.f[i] = G.von.map((x, j) => mi(x, z[j], w)); G.schwung = i; G.hoch = sin(PI * u) ** 2 * min(C.schritt.hoch, weg * .4);
+      /* der Kopf bleibt im Raum stehen und holt dann rasch auf */ if (k < m) Z.kx += C.schritt.nick * (.5 - (u < .7 ? u / .7 : 1 - (u - .7) / .3)); Z.nick -= C.schritt.neig;
+      if (u >= 1) { G.f[i] = z; G.von = null; G.t = 0; G.k++; if (WO.halt && G.k < m - 2) { G.P = P.slice(0, G.k + 2); G.m = G.k + 1; } if (G.k > G.m) { WO.gang = null; WO.d = wink(WO.d); } } }
+  }
+  const unterwegs = () => !!WO && !!(WO.sprung || WO.gang);
+
   function starte(n, wo) { const x = TATEN[n]; tat = x; tat.name = n; x.los?.(wo); x.dauer = x.d(); t0 = T; letzte = n; }
   function waehle() {
+    if (WO) { WO.halt = false; if (still && !schlange.length) { /* ruhig sitzen: zurück zum Anfang, dann nur schauen */ if (!wahl.raum && abs(WO.d) > .04 && TATEN.huepfen) return starte("huepfen", "heim"); return starte("schauen"); } }
     if (schlange.length) { const [n, wo] = schlange.shift(); return n === "fliegen" ? starten(wo) : starte(n, wo); }
     if (still) return starte("ruhen"); const l = Object.entries(GEW).filter(([n, g]) => g > 0 && (n !== letzte || n === "schauen")); let g = l.reduce((a, x) => a + x[1], 0) * zz();
     for (const [n, w] of l) if ((g -= w) <= 0) return n === "fliegen" ? starten() : starte(n); starte("schauen");
@@ -238,21 +387,22 @@ function leben(art, wahl = {}) {
   const NULL = ["kx", "ky", "kz", "hv", "hh", "hs", "nick", "duck", "roll", "sx", "sz", "schnabel", "kehle", "plust", "lid", "schwanz", "schwanzs", "faecher", "fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "h0", "h1", "b0", "b1", "px", "py", "pz", "gier", "kraft", "stark", "ruettel", "beben", "wedeln"], sitz = {};
   function schritt(dt) {
     T += dt; for (const n of NULL) Z[n] = 0; Z.halt = 1;
-    if (F1) fliege(dt); else { if (!tat || T - t0 > tat.dauer) waehle(); if (F1) fliege(0); }
+    if (F1) fliege(dt); else { if (!tat || !unterwegs() && (T - t0 > tat.dauer || WO?.halt)) waehle(); if (F1) fliege(0); }
     const x = tat && !F1 ? tat : null; if (x) { Z.kd = Z.kn = Z.kr = null; x.tu(T - t0, x.dauer); }
     if (Z.kd == null) Z.kd = blick.kd; if (Z.kn == null) Z.kn = blick.kn; if (Z.kr == null) Z.kr = blick.kr;
     /* der Rumpf folgt dem Blick ein wenig und ganz langsam, die Füße bleiben stehen */
     if (!F1) { Z.gier += klemm(Z.kd, -1, 1) * .07; Z.nick += .010 * sin(T * .61) + .006 * sin(T * 1.13); Z.sz += .10 * sin(T * .47); }
+    if (WO && !F1) { nebenbei?.(dt); wandern(dt); }
     for (const n in F) { F[n].z = Z[n] ?? 0; sitz[n] = F[n].los(dt); }
     /* Zittern beim Schütteln: Die Stärke läuft über Federn, der Takt läuft durch */
-    const be = sitz.beben, w = T * ZP * 5.2; sitz.roll += .085 * be * sin(w); sitz.kr -= .20 * be * sin(w - .7); sitz.schwanzs += .16 * be * sin(w - 1.2) + .20 * sitz.wedeln * sin(T * ZP * 4.6);
+    const be = sitz.beben, w = T * ZP * C.zittertakt; sitz.roll += .085 * be * sin(w); sitz.kr -= .20 * be * sin(w - .7); sitz.schwanzs += .16 * be * sin(w - 1.2) + .20 * sitz.wedeln * sin(T * ZP * 4.6);
     if ((lidAb -= dt) < 0) { lidAb = zz() < .15 ? .35 : zw(2.5, 8); lidT = 0; } lidT += dt;
     ausgeben();
   }
   function fliege(dt) {
     const f = F1; f.t += dt; blick.kd = 0; blick.kn = 0; blick.kr = 0; naechst = T + 1.2;
-    if (f.t < 0 && !f.S) { const e = auf(-DUCK, -.34, f.t); Z.duck = 4.2 * e; Z.nick = -.46 * e; Z.sx = 1.6 * e; Z.halt = 1 - e; Z.kn = .04; Z.kd = 0; Z.schwanz = .06 * e; return; }
-    if (f.land >= 0) { f.land += dt; if (f.land > 2.3) { F1 = null; letzte = "fliegen"; blick.kd = 0; starte(zz() < .5 ? "lockern" : "schauen"); t0 = T; } return; }
+    if (f.t < 0 && !f.S) { const e = auf(-DUCK, -.34 * QA, f.t); Z.duck = 4.2 * e; Z.nick = -.46 * e; Z.sx = 1.6 * e; Z.halt = 1 - e; Z.kn = .04; Z.kd = 0; Z.schwanz = .06 * e; return; }
+    if (f.land >= 0) { f.land += dt; if (f.land * QL > 2.3) { F1 = null; letzte = "fliegen"; blick.kd = 0; starte(zz() < .5 ? "lockern" : "schauen"); t0 = T; } return; }
     if (!f.S) stueck(null);
     while (f.t >= f.S.T) { const A = ende(f.S), l = f.S.land; f.t -= f.S.T; if (l) { f.land = 0; f.g = 0; F.px.setz(A.p[0], A.v[0]); F.py.setz(A.p[1], A.v[1]); F.pz.setz(A.p[2], A.v[2]); for (const n of ["px", "py", "pz"]) F[n].setz(0); F.kraft.setz(0); return; } stueck(A); }
     const S = f.S; let k = S.k; if (S.kreis && S.T > 9) k = .9 * puls(f.t, S.T * .52, S.T * .52 + .3, S.T * .52 + 1.6, S.T * .52 + 2.2); if (S.kurz) k = puls(f.t, .1, .5, S.T - 1.2, S.T - .6); if (S.land) k = 0; Z.kraft = k; Z.stark = S.s ? 1 : 0; Z.ruettel = S.r === 1 ? 1 : 0;
@@ -260,24 +410,26 @@ function leben(art, wahl = {}) {
   }
   const FL = ["fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last"];
   function ausgeben() {
-    const f = F1, x = sitz, h = H; let w = 0, wf = 0, fest = 1, P = [x.px + x.sx, x.py, x.pz + x.sz], bank = 0, st = 0, brems = 0, vor = 0, lr = null, kr = x.kraft, g = 0;
+    const f = F1, x = sitz, h = H; let w = 0, wf = 0, fest = 1, P = [x.px + x.sx, x.py, x.pz + x.sz], bank = 0, st = 0, brems = 0, vor = 0, lr = null, kr = x.kraft, g = 0, fa = 0;
     if (f) {
       if (f.S && f.land < 0) {
-        const A = f.S.bei(min(f.t, f.S.T)), v = hypot(A.v[0], A.v[2]); P = [A.p[0] + x.sx + x.px, A.p[1] + x.py, A.p[2] + x.sz + x.pz];
-        if (v > 25) { const z = atan2(-A.v[2], A.v[0]); f.g += atan2(sin(z - f.g), cos(z - f.g)) * auf(20, 90, v); } g = f.g; bank = atan((A.a[0] * sin(g) + A.a[2] * cos(g)) / (981 / (art.g || 1))) * auf(80, 400, v); st = atan2(A.v[1], max(v, 250)) * auf(0, 300, v);
-        w = wf = 1; fest = 0; if (f.S.name === "absprung") { fest = 1 - auf(.14, .62, f.t); }
-        if (f.S.land) { f.g -= ZP * Math.round(f.g / ZP); g = f.g; const r = f.t - f.S.T; lr = r; vor = kurve(LA.vor, r); fest = auf(-.07, 0, r); st *= 1 - auf(-1.3, -.8, r); }
-      } else if (f.land >= 0) { lr = f.land; vor = 1; w = 1 - auf(.50, 1.15, f.land); wf = 1 - auf(.40, 1.22, f.land); kr = 0; g = 0; P[0] += kurve(LA.x, f.land); P[1] += kurve(LA.y, f.land); }
-      wf = f.land >= 0 ? wf : f.S && f.S.name !== "absprung" ? 1 : auf(-.40, .06, f.t);
-      if (!f.S || f.S.name === "absprung") w = auf(0, .42, f.t);
+        const A = f.S.bei(min(f.t, f.S.T)); if (f.links) for (const q of [A.p, A.v, A.a]) q[2] = -q[2]; /* gespiegelte Runde */
+        const bo = C.haken.bahn && bogen(C, T); if (bo) { const e = mi(f.S.b0 || 0, f.S.b1 || 0, auf(0, 1, f.t / f.S.T)); A.p[1] += e * bo.y; A.v[1] += e * bo.vy; fa = bo.falten * auf(.3, .6, e); kr *= mi(1, bo.kraft, auf(.3, .6, e)); }
+        const v = hypot(A.v[0], A.v[2]); P = [A.p[0] + x.sx + x.px, A.p[1] + x.py, A.p[2] + x.sz + x.pz];
+        if (v > 25) { const z = atan2(-A.v[2], A.v[0]); f.g += atan2(sin(z - f.g), cos(z - f.g)) * auf(20, 90, v); } g = f.g; bank = atan((A.a[0] * sin(g) + A.a[2] * cos(g)) / (981 / (art.g || 1))) * auf(80, 400, v); if (C.kurvenlage) bank = klemm(bank * C.kurvenlage, -.9, .9); st = atan2(A.v[1], max(v, 250)) * auf(0, 300, v);
+        w = wf = 1; fest = 0; if (f.S.name === "absprung") { fest = 1 - auf(.14 * QA, .62 * QA, f.t); }
+        if (f.S.land) { f.g -= ZP * Math.round(f.g / ZP); g = f.g; const r = (f.t - f.S.T) * QL; lr = r; vor = kurve(LA.vor, r); fest = auf(-.07, 0, r); st *= 1 - auf(-1.3, -.8, r); }
+      } else if (f.land >= 0) { lr = f.land * QL; vor = 1; w = 1 - auf(.50, 1.15, lr); wf = 1 - auf(.40, 1.22, lr); kr = 0; g = 0; P[0] += kurve(LA.x, lr); P[1] += kurve(LA.y, lr); }
+      wf = f.land >= 0 ? wf : f.S && f.S.name !== "absprung" ? 1 : auf(-.40 * QA, .06 * QA, f.t);
+      if (!f.S || f.S.name === "absprung") w = auf(0, .42 * QA, f.t);
       f.ph += dtJetzt * ZP * mi(mi(C.schlag, C.schlagAbflug, x.stark), C.schlagRuettel, max(x.ruettel, brems)) * (f.S ? 1 : 0) * auf(-.05, .1, f.S?.name === "absprung" ? f.t : 1);
       g = f.S && f.land < 0 ? f.g : 0;
     }
     if (f) { /* fliegen, abheben oder aufsetzen */
-      const starr = !f.S || f.S.name === "absprung" ? 1 - auf(.3, 1.2, f.t) : 0, A = flugform(C, { ph: f.ph, kraft: max(kr, starr), stark: max(x.stark, starr), brems, ruettel: x.ruettel, T, kurve: bank });
+      const starr = !f.S || f.S.name === "absprung" ? 1 - auf(.3 * QA, 1.2 * QA, f.t) : 0, A = flugform(C, { ph: f.ph, kraft: max(kr, starr), stark: max(x.stark, starr), brems, ruettel: x.ruettel, T, kurve: bank, falten: fa });
       if (lr !== null) { const b = auf(-1.35, -.92, lr), N = landeform(C, lr, T); for (const n in A) A[n] = mi(A[n], N[n], b); }
       A.steig = mi(x.nick, A.steig + .55 * st, w); A.bob *= w; A.kn = mi(x.kn, A.kn + .35 * st, w); A.faecher = mi(x.faecher, A.faecher, w); A.schwanz = mi(x.schwanz, A.schwanz, w); A.schwanzs = mi(x.schwanzs, A.schwanzs, w);
-      for (const n of FL) A[n] = mi(x[n], A[n], n[0] === "f" ? wf : auf(0, .45, wf)); if (f.land >= 0 && wf < 1) { const u = puls(f.land, 1.55, 1.75, 1.8, 2.05); A.fl = max(A.fl, 0) + .10 * u; A.fr = max(A.fr, 0) + .10 * puls(f.land, 1.7, 1.9, 1.95, 2.2); }
+      for (const n of FL) A[n] = mi(x[n], A[n], n[0] === "f" ? wf : auf(0, .45, wf)); if (f.land >= 0 && wf < 1) { const u = puls(lr, 1.55, 1.75, 1.8, 2.05); A.fl = max(A.fl, 0) + .10 * u; A.fr = max(A.fr, 0) + .10 * puls(lr, 1.7, 1.9, 1.95, 2.2); }
       stelle(C, h, A, { P: [P[0], P[1] - x.duck, P[2]], g: g + x.gier, bank: bank * w + x.roll * (1 - w), vor, gier: x.kd - x.gier + klemm(-bank * .5, -.3, .3) * w }, SK); h.flug = w * (1 - vor); h.schlank = w; h.duck = 0; h.kr = mi(x.kr, h.kr, w); { const e = kopfort(h); h.hv = mi(e[0], h.hv, w); h.hh = mi(e[1], h.hh, w); h.hs = mi(e[2], h.hs, w); }
       if (fest > 0 || f.land >= 0) { const ho = um.y([HU[0], 0, 0], h.dreh), hu = [h.x + ho[0], h.y + HU[1], h.z + ho[2]]; h.fuss = h.fuss.map((a, i) => { const s = i ? -1 : 1, b = stand(i), c = [0, 1, 2].map(j => mi(a[j], b[j], fest)), o = hin([SK.KNIE[0] - HU[0], SK.KNIE[1] - HU[1], SK.KNIE[2] * s], h.dreh, h.nick, h.roll), kn = [0, 1, 2].map(j => hu[j] + o[j]), e = [c[0] - kn[0], c[1] + SK.FUSS[1] - kn[1], c[2] - kn[2]], l = hypot(...e), M = C.beinMax, q = l > M ? M / l : 1; return [kn[0] + e[0] * q, kn[1] + e[1] * q - SK.FUSS[1], kn[2] + e[2] * q, mi(h.dreh, 0, fest), mi(a[4], b[4], fest), a[5] * (1 - fest)]; }); }
     } else { /* sitzen: Kopf bleibt an seinem Ort, auch wenn der Rumpf sich neigt */
@@ -285,18 +437,24 @@ function leben(art, wahl = {}) {
       [h.hv, h.hh, h.hs] = kopfort(h); h.fuss = [0, 1].map(stand);
     }
     h.fl = klemm(h.fl); h.fr = klemm(h.fr); h.faecher = klemm(h.faecher); h.plust = max(0, x.plust); h.kehle = max(0, x.kehle); h.schnabel = max(0, x.schnabel); h.haengt = [klemm(x.h0), klemm(x.h1)];
-    h.lid = klemm(max(x.lid, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; const at = sin(T * ZP * .42); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
+    h.lid = klemm(max(x.lid, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; const at = sin(T * ZP * C.atemtakt); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
     const lu = .35 + .65 * w; h.wind = [lu * (.010 * sin(T * 1.3) + .005 * sin(T * 3.1)) + w * .008 * sin(T * 11), 0, lu * .008 * cos(T * 1.7)];
-    if (h.bodenlos) { const b = boden(platz[0], platz[1]); h.y += b; for (const a of h.fuss) a[1] += b * (1 - fest); }
-    if (dreh0 || platz[0] || platz[1]) { const p = um.y([h.x, 0, h.z], dreh0); h.x = p[0] + platz[0]; h.z = p[2] + platz[1]; h.dreh += dreh0; for (const a of h.fuss) { const o = um.y([a[0], 0, a[2]], dreh0); a[0] = o[0] + platz[0]; a[2] = o[2] + platz[1]; a[3] += dreh0; } }
+    if (WO?.h) { h.y += WO.h; for (const a of h.fuss) { a[1] += WO.h * .94 + .9 * WO.zehen; a[4] = max(a[4], .6 * WO.zehen); } }
+    if (h.bodenlos) { const b = WO ? boden(...hier(0, 0)) : boden(platz[0], platz[1]); h.y += b; for (const a of h.fuss) a[1] += b * (1 - fest); }
+    if (WO && (WO.x || WO.z || WO.d)) versetzt(h, WO.d, WO.x, WO.z); if (dreh0 || platz[0] || platz[1]) versetzt(h, dreh0, platz[0], platz[1]);
   }
+  function versetzt(h, d, x, z) { const p = um.y([h.x, 0, h.z], d); h.x = p[0] + x; h.z = p[2] + z; h.dreh += d; for (const a of h.fuss) { const o = um.y([a[0], 0, a[2]], d); a[0] = o[0] + x; a[2] = o[2] + z; a[3] += d; } }
+  /* Punkt neben dem Standort in der Welt, nur mit WO */
+  function hier(x, z) { const p = um.y([x, 0, z], WO.d), o = um.y([p[0] + WO.x, 0, p[2] + WO.z], dreh0); return [o[0] + platz[0], o[2] + platz[1]]; }
   /* Kopf im Sitzen: wo er im Rumpfmaß hin muss, damit er im Raum an seinem Ort bleibt */
   function kopfort(h) {
     const x = sitz, S = SK.HALS_H, ho = um.y([HU[0], 0, 0], h.dreh), /* beim Verlagern des Gewichts geht er mit */ z = [S[0] + x.kx + .9 * x.sx - h.x - ho[0], S[1] + x.ky - HU[1] - h.y + h.duck, x.kz + .9 * x.sz - h.z - ho[2]], d = her(z, h.dreh, h.nick, h.roll);
     return [d[0] + HU[0] - S[0], d[1] + HU[1] - S[1], d[2]].map((q, i) => mi([x.kx, x.ky, x.kz][i], 5 * tanh(q / 5), klemm(x.halt)) + [x.hv, x.hh, x.hs][i]);
   }
   /* Standfuß i (0 rechts, 1 links), gehoben um b */
-  function stand(i) { const s = i ? -1 : 1, e = klemm(sitz["b" + i] || 0, 0, 1.05), b = bein[i], X = SK.FUSS[0] - .5 * s, Zz = SK.FUSS[2] * s, w = um.y([X, 0, Zz], dreh0), q = e < .003 ? 0 : e; return [X + b[0] * q * q, boden(w[0] + platz[0], w[2] + platz[1]) + b[1] * q, Zz + b[2] * q * q, 0, mi(wahl.ast ? .45 : 0, b[3], q), b[4] * q]; }
+  function stand(i) {
+    if (WO?.gang) { const G = WO.gang, f = G.f[i], p = um.y([f[0] - WO.x, 0, f[1] - WO.z], -WO.d), l = G.schwung === i ? G.hoch : 0; return [p[0], boden(...hier(p[0], p[2])) + l, p[2], f[2] - WO.d, .25 * min(1, l), 0]; }
+    const s = i ? -1 : 1, e = klemm(sitz["b" + i] || 0, 0, 1.05), b = bein[i], X = SK.FUSS[0] - .5 * s, Zz = SK.FUSS[2] * s, w = WO ? null : um.y([X, 0, Zz], dreh0), q = e < .003 ? 0 : e; return [X + b[0] * q * q, (WO ? boden(...hier(X, Zz)) : boden(w[0] + platz[0], w[2] + platz[1])) + b[1] * q, Zz + b[2] * q * q, 0, mi(wahl.ast && !wahl.klettern ? .45 : 0, b[3], q), b[4] * q]; }
 
   let dtJetzt = 0; for (const n in F) sitz[n] = F[n].w; starte("ruhen");
   const ALIAS = { abflug: "fliegen", ruderflug: "fliegen", segeln: "fliegen", kreisen: "fliegen", ruetteln: "fliegen", fluegelstrecken: "strecken", einbein: "bein" };
@@ -307,9 +465,9 @@ function leben(art, wahl = {}) {
     tu(n, wo) {
       if (n === "landung" || n === "landen") { if (F1?.S?.kreis) { const S = F1.S, U = ZP / S.o; while (S.T - U > F1.t) S.T -= U; } else if (F1 && F1.i < 4) F1.n = 0; return; }
       const m = ALIAS[n] || (TATEN[n] || n === "fliegen" ? n : "schauen"), o = m === "fliegen" ? { ...(n === "ruetteln" ? { ruetteln: true } : n === "kreisen" ? { runden: 2 } : {}), ...(wo || {}) } : wo;
-      if (F1) schlange = [[m, o]]; else if (m === "fliegen") { starten(o); } else starte(m, o);
+      if (F1) schlange = [[m, o]]; else if (unterwegs()) { schlange = [[m, o]]; WO.halt = true; } else if (m === "fliegen") { starten(o); } else starte(m, o);
     },
-    versetze, get tat() { return F1 ? (F1.land >= 0 ? "landen" : F1.S?.name || "ducken") : tat?.name; }, get fliegt() { return !!F1; }, get stillstand() { return still; }, set stillstand(x) { if (x && !still && !F1 && !/^(ruhen|schauen)$/.test(tat?.name)) starte("ruhen"); still = !!x; }
+    versetze, get tat() { return F1 ? (F1.land >= 0 ? "landen" : F1.S?.name || "ducken") : tat?.name; }, get fliegt() { return !!F1; }, get stillstand() { return still; }, set stillstand(x) { if (WO) { if (x && !still && !F1) { if (unterwegs()) WO.halt = true; else if (tat?.name !== "schauen") starte("schauen"); } } else if (x && !still && !F1 && !/^(ruhen|schauen)$/.test(tat?.name)) starte("ruhen"); still = !!x; }
   };
 }
 return { leben, flug, phasen, werte, flugform, stelle, lage };
