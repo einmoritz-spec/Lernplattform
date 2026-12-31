@@ -128,7 +128,8 @@ function plaetze(ort) {
 
 /* ---------- Bausteine einer Bewegung ----------
    Ein Vogel (m) hat eine Kette aus Stücken { d Dauer, z(u) → Lage, fx: Ringe und Spritzer }. Lage: x, y, fr Bild, vor/mi Überblendung, re Blick nach rechts, rot, s Maß, nass, sink, weg */
-const stueck = (m, d, z, fx) => { m.S.push({ a: m.t, d, z, fx }); m.t += d; };
+let seit = 0;   // Beginn des Stücks, das gerade gerechnet wird: So läuft das Schaukeln über alle Stücke hinweg weiter
+const stueck = (m, d, z, fx) => { const a = m.t; m.S.push({ a, d, z: u => { seit = a; return z(u); }, fx }); m.t += d; };
 const hat = (m, f) => !!m.b.F[f];
 /* Körpermitte über dem Fuß oder der Wasserlinie, damit Flug und Sitzen ineinandergehen */
 const mitte = (m, s) => { const f = m.b.F[m.nass ? "w0" : "s0"] || m.b.F.f8; return (f[5] - f[3] * (m.nass ? .62 : .5)) * mass(m, s); };
@@ -209,12 +210,12 @@ const rand = (r, re, y0, y1) => ({ x: re ? -70 : st.breit + 70, y: zw(r, y0, y1)
 /* ---------- Wasser ---------- */
 function ringe(m, a, x, y, g, n = 1) { for (let i = 0; i < n; i++) m.fx.push({ a: a + i * .28, x, y, g, d: 2.4 }); }
 function spritz(m, a, x, y, g) { m.fx.push({ a, x, y, g, d: .7, tr: 1 }); ringe(m, a, x, y, g, 2); }
-const SCHWIMM = (m, u) => Math.sin(u * 1.7 + m.ph * 9) * .5;
+const SCHWIMM = (m, u) => Math.sin((seit + u) * 1.7 + m.ph * 9) * .5;
 function ruheBild(m, r, d, nachts) {
-  const L = [[0, "w0"]]; let t = zw(r, .4, 2.2); if (nachts || m.muede && d > 9) { L.push([t, "w4"]); if (d - t > 14) L.push([d - 1.4, "w0"]); return posen(m, L, 2.6); }
+  const L = [[0, "w0"]]; let t = zw(r, .4, 2.2); if (nachts || m.muede && d > 9) { if (d - t > 4) L.push([t, "w4"], [d - 1.4, "w0"]); return posen(m, L, 2.6); }   // immer erst aufwachen, das nächste Stück beginnt mit w0
   while (t < d - .7) { const z = r(), f = z < .26 ? "w1" : z < .46 ? "w2" : z < .6 ? "w3" : z < .74 ? "w5" : z < .78 && hat(m, "w10") ? "w10" : z < .84 && d - t > 6 && hat(m, "w11") ? "w11" : "w0"; if (f === "w11") { t += plustere(m, r, L, t, undefined, "w0"); continue; } if (f === "w10") { L.push([t, "w3"]); const z = SCHRITT(m) * 5; t += .3; L.push([t, "w10", , .8]); for (let i = 0; i < 4; i++) t += i ? z * .55 : z * 1.1, L.push([t, i % 2 ? "w10" : "w10~2", , .8]); t += z * .7; L.push([t, "w0"]); t += .4; } else L.push([t, f]); t += f === "w5" ? zw(r, 2.4, 5) : zw(r, .8, 3.4); } L.push([Math.max(t, d - .4), "w0"]); return posen(m, L.sort((a, b) => a[0] - b[0]));
 }
-function ruhe(m, r, d, nachts) { const p = ruheBild(m, r, d, nachts), { x, y, re } = m, s = m.s; stueck(m, d, u => ({ x: x + Math.sin(u * .23 + m.ph * 5) * 1.5 * s, y: y + SCHWIMM(m, u), ...p(u, re), s, nass: true })); }
+function ruhe(m, r, d, nachts) { const p = ruheBild(m, r, d, nachts), { x, y, re } = m, s = m.s, a = m.t, treibt = u => (Math.sin((a + u) * .23 + m.ph * 5) - Math.sin(a * .23 + m.ph * 5)) * 1.5 * s; m.x += treibt(d); stueck(m, d, u => ({ x: x + treibt(u), y: y + SCHWIMM(m, u), ...p(u, re), s, nass: true })); }
 function drehe(m, re) {
   if (m.re === re) return; const { x, y, s } = m, W = gang(m.b, "w0", "w0", m.re, re), d = 1.05; ringe(m, m.t + .3, x, y, .5);
   stueck(m, d, u => ({ x: x + (re ? 1 : -1) * u * u * 2 * s, y: y + SCHWIMM(m, u), ...schau(W, u / d), s, nass: true })); m.x = x + (re ? 1 : -1) * d * d * 2 * s; m.re = re;
