@@ -11,7 +11,7 @@ const kegel = (p, a, b, r0, r1) => { const ab = V.p(b, a, -1), q = V.p(p, a, -1)
 const weich = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 const rumpf = p => { let d = 1e9; for (const s of S) { const x = p[0] - s.c[0], y = p[1] - s.c[1], a = x * s.t[0] + y * s.t[1]; if (Math.abs(a) > 7 && d < 3) continue; const b = x * s.n[0] + y * s.n[1], rb = b > 0 ? s.c[2] : s.c[3], rz = s.c[4], ra = Math.min(rb, rz) * .8, k0 = Math.hypot(a / ra, b / rb, p[2] / rz), k1 = Math.hypot(a / ra ** 2, b / rb ** 2, p[2] / rz ** 2), e = k1 < 1e-6 ? -ra : k0 * (k0 - 1) / k1; if (e < d) d = e; } return d; };
 /* unter dem Auge läuft das Gesicht zum Schnabel hin schmal zu, Kopf und Kehle gemeinsam */
-const schmal = p => [p[0], p[1], p[2] * (1 + .32 * auf(6.8, 8.9, p[0]) * auf(33.3, 32.1, p[1]) * auf(27.6, 30.6, p[1]))];
+const schmal = p => [p[0], p[1], p[2] * (1 + 1.1 * auf(7.1, 9.1, p[0]) * auf(32.9, 31.95, p[1]) * auf(27.4, 30.6, p[1]))];
 const kopf0 = require("./kopfform.js")({ kugel, kegel, weich }), kopf = p => kopf0(schmal(p));
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - 1.2, SK.KNIE[1] + .6, SK.KNIE[2] * s * .90], [SK.FERSE[0] - .5, SK.FERSE[1] + .2, SK.FERSE[2] * s], 3.3, 1.75);
 const genau = p => { let d = rumpf(schmal(p)); if (p[1] > 26) d = weich(d, kopf(p), 1.6); if (p[1] < 20) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.5); return d; };
