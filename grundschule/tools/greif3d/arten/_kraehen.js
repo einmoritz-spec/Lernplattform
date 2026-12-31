@@ -3,6 +3,7 @@
    Was eine Art angeben kann (S, Grundwert in Klammern):
      Körper   achse (8 Punkte), breit (1, Faktor auf den Rumpfumfang), sk (einzelne Gelenke), schwanzrichtung ([-.95, -.312])
      Kopf     kopf (1.03 Größe), kopfmitte ([11.9, 28.6] Welt), kopfbreit (1), auge (.74 Halbmesser), augenort (Kopfmaß), iris, pupille (.62), ring, ringaussen, ringbreit (.8), augeextra {glanz}
+              schaedel (eigene Schädelform (p, bau) → Abstand im Kopfmaß), achsekopf ([x, y, oben, unten, seitlich] letzter Achsenpunkt im Hinterkopf)
      Schnabel schnabelform { lang 7.2, hoch 1.5, tief 1.05, dick .98, first 2.2 (kleiner = gleichmäßig spitz, größer = lange hoch, dann rund herab), kinn 1.35, haken .3 }, horn, spitz oder schnabelfarbe(t, hoch, oben) → RGB, lippe, rachen, zunge, borsten (2.7 Länge der Nasenborsten, 0 keine)
      Flügel   flz (.88 Länge angelegt), hand (1 Länge der Handschwingen offen), hand10 / zu10 (zehn Längen offen / angelegt), finger (5), tief (1 Flügeltiefe offen), flrichtung, bug, spann (56 halbe Spannweite)
      Schwanz  schwanz (19.5 Länge), schwanzbreit (1.6 halbe Federbreite), stufe (.17, äußere Federn kürzer: stufe * k², k 0 bis 5), faecher (48 Grad)
@@ -21,7 +22,7 @@ const W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4), KK * l[2]
 /* ==================== 1. Körper ==================== */
 const SR = S.schwanzrichtung || [-.95, -.312];
 /* S.achse: neun Punkte [x, y, oben, unten, seitlich] vom Schwanzansatz zum Hinterkopf, der letzte folgt dem Kopf */
-const ACHSE = [...(S.achse || [[-9.6, 11.2, 1.4, 2.0, 1.9], [-7.0, 12.4, 2.7, 3.3, 3.1], [-4.0, 13.9, 3.9, 4.7, 4.3], [-.8, 15.6, 4.9, 5.8, 5.3], [2.4, 17.7, 5.4, 6.3, 5.8], [5.2, 20.3, 5.3, 6.1, 5.7], [7.7, 23.1, 4.8, 5.3, 5.1], [9.6, 25.8, 4.1, 4.3, 4.3]]), [KM[0] - .7, KM[1] - 1.0, 3.0 * KK, 3.0 * KK, 3.1 * KK]].map((a, i) => [a[0], a[1], a[2] * mi(1, BR, i < 8 ? 1 : 0), a[3] * mi(1, BR, i < 8 ? 1 : 0), a[4] * mi(1, BR, i < 8 ? 1 : 0)]);
+const ACHSE = [...(S.achse || [[-9.6, 11.2, 1.4, 2.0, 1.9], [-7.0, 12.4, 2.7, 3.3, 3.1], [-4.0, 13.9, 3.9, 4.7, 4.3], [-.8, 15.6, 4.9, 5.8, 5.3], [2.4, 17.7, 5.4, 6.3, 5.8], [5.2, 20.3, 5.3, 6.1, 5.7], [7.7, 23.1, 4.8, 5.3, 5.1], [9.6, 25.8, 4.1, 4.3, 4.3]]), S.achsekopf || [KM[0] - .7, KM[1] - 1.0, 3.0 * KK, 3.0 * KK, 3.1 * KK]].map((a, i) => [a[0], a[1], a[2] * mi(1, BR, i < 8 ? 1 : 0), a[3] * mi(1, BR, i < 8 ? 1 : 0), a[4] * mi(1, BR, i < 8 ? 1 : 0)]);
 const SK = { HUEFTE: [.2, 14.2], KNIE: [1.9, 12.2, 3.0], FERSE: [-2.0, 6.9, 2.5], FUSS: [1.0, .5, 2.5], HALS_A: [5.3, 20.2], HALS_TA: [.69, .72], HALS_H: [KM[0] - .9, KM[1] - 1.4], HALS_TH: [.45, .89], SCHWANZ: [-9.0, 11.4], KIEFER: W([6.7, 32.1, 0]).slice(0, 2), SCHNABEL: W([15, 31.6, 0]).slice(0, 2), ACHSE: ACHSE.map(a => a.slice(0, 2)), ...S.sk };
 const { lage, rumpf } = B.achse(ACHSE);
 /* Schnabel im Kopfmaß als Formel, t 0 am Ansatz (unter den Federn) bis 1 an der Spitze. lang, hoch (Ober-), tief (Unterschnabel), dick (halbe Breite), first (groß: lange gerade, dann rund gebogen), haken (Spitze senkt sich) */
@@ -30,7 +31,7 @@ const SX = t => SB.x + SB.lang * t, tvon = x => klemm((x - SB.x) / SB.lang), kan
 /* unter dem Auge zum Schnabel hin schmal (Kopfmaß) */
 const schmal = l => [l[0], l[1], l[2] * (1 + .75 * auf(7.0, 9.0, l[0]) * auf(33.0, 31.9, l[1]) * auf(27.4, 30.6, l[1]))];
 /* Kopf: runder Schädel, flache Stirn, dicker Schnabelansatz */
-function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])], b = KB;
+function kopf0(p) { if (S.schaedel) return S.schaedel(p, B); const q = [p[0], p[1], Math.abs(p[2])], b = KB;
   let d = kugel(p, [6.2, 33.45, 0], [3.7, 3.1, 3.3 * b], -.04); d = weich(d, kugel(p, [6.1, 32.0, 0], [3.3, 2.75, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.95, 33.3, 0], [2.05, 2.1, 1.85 * b], -.3), 1.0);
   d = weich(d, kegel(p, [8.2, 32.65, 0], [9.9, 32.35, 0], 1.55, 1.0 * SB.dick)[0], .9);
   d = -weich(-d, kugel(q, [8.35, 33.55, 3.3 * b], [1.5, .8, 1.15], 0), .7); return d; }
