@@ -7,9 +7,9 @@
      alt(A)     ändert das alte Datenblatt vor dem Bauen: A.kette[i] = [x, y, Halbmesser, Breite], A.schnabel { ort, winkel, laenge, form [[t, oben, unten, halbe Breite, Mundlinie]], bogen },
                 A.auge { ort, r, farbe, ring, pupille }, A.bein { ort, lauf, dicke, zehe }, A.fluegel { schulter, spitze, hoehe, ende, bogen, schirm }, A.offen { arm, hand, hs, tiefe, winkel }, A.schwanz { ort, laengen, breite }. Alles in echten cm
      dick (5.9), fein (800, bei großen etwa 550), auge (Faktor 1), iris, pupille, ring, ringaussen, ringbreit
-     beinfarbe, kralle, beindick (1), hose (.35: so weit reicht das Gefieder am Schenkel zur Ferse), schwimmhaut
+     beinfarbe, kralle, beindick (1), tiefe (1.4) und tiefe2 (1.12): mittlere Töne der großen Federn und des Kleingefieders dunkler, mundwinkel (-.32), hose (.35: so weit reicht das Gefieder am Schenkel zur Ferse), schwimmhaut
      farbe(w, f)      Kleingefieder: w { x, y, z in echten cm des alten Blatts, kx, ky, kz vom Kopfmittelpunkt in Kopfhalbmessern, u 0 Schwanz bis 5 Halsansatz bis 8 Kopf, v 1 Rücken bis -1 Bauch, kopf 0–1, bein 0–1, zz(), r } , f Vorschlag aus dem alten Blatt
-                      → { c [r,g,b], rand, randb, typ, mc, w, breit, franse, heb, kehle, fall }. Typ 1 Tropfen am Schaft, 2 Querbänder (w Anzahl), 3 Fleck an der Spitze, 4 spitz mit hellen Kanten, 5 spitz mit Tropfen
+                      → { c [r,g,b], rand, randb, typ, mc, w, breit, franse, heb, kehle, fall }. Typ 1 Tropfen am Schaft (w groß = schmal, 1 bis 7), 2 Querbänder (w Anzahl), 3 Fleck an der Spitze, 4 spitz mit hellen Kanten, 5 spitz mit Tropfen
      feder(gr, i, n, seite)   große Federn wie im alten Blatt schwinge(): gr HS Handschwinge (0 ganz außen), AS Armschwinge (0 außen), TF Schirmfeder, GD MD KD große, mittlere, kleine Decken, SF Schulterfedern, ST Schwanz (0 Mitte), UG UM UK Unterflügel; seite "o" oben, "u" unten
                       → { c: "#rrggbb" | (t, x) => Farbe, saum: [Farbe, Breite], muster: [Farbe, Art, Zahl] } oder null für den Vorschlag. t Ansatz 0 bis Spitze 1, x -1 Innenfahne bis 1 Außenfahne
      schmuck    lange Zierfedern [{ x, y vom Kopfmittelpunkt in Kopfhalbmessern, z (halber Abstand), winkel Grad (180 = nach hinten), auf (Biegung nach oben), lang echte cm, breit, c }]
@@ -20,7 +20,7 @@ require("../../../js/greif3d.js");
 const G = Math.PI / 180, hyp = Math.hypot, dreh2 = (p, w) => [p[0] * Math.cos(w) - p[1] * Math.sin(w), p[0] * Math.sin(w) + p[1] * Math.cos(w)];
 const vhm = (a, b) => { const r = { ...a }; for (const n in b) r[n] = b[n] && typeof b[n] === "object" && !Array.isArray(b[n]) ? vhm(a?.[n] || {}, b[n]) : b[n]; return r; };
 const TYP = {
-  wat: { hose: .3, hals: 1.02, hebung: .04, vh: { schlag: 5.2, schlagAbflug: 6, bremsschlag: 6, V: 900, V2: 800, R: 1100, segeln: 0, flink: 1.35, gang: { schritt: 6.5, dauer: .30, hub: 2.2, ruck: .35, max: 12 } } },
+  wat: { hose: .3, hals: 1.0, hebung: .17, vh: { schlag: 5.2, schlagAbflug: 6, bremsschlag: 6, V: 900, V2: 800, R: 1100, segeln: 0, flink: 1.35, gang: { schritt: 6.5, dauer: .30, hub: 2.2, ruck: .35, max: 12 } } },
   moewe: { hose: .72, hals: 1.0, hebung: .06, flanke: .85, schwimmhaut: 1, vh: { schlag: 2.9, schlagAbflug: 3.6, bremsschlag: 4, V: 800, V2: 740, R: 1300, segeln: .8, gang: { schritt: 5.5, dauer: .42, hub: 1.3, ruck: .15, max: 9, wiegen: 2 } } },
   seeschwalbe: { hose: .6, hals: 1.0, hebung: .02, flanke: .85, schwimmhaut: .7, vh: { schlag: 3.1, schlagAbflug: 4, bremsschlag: 4.4, V: 850, V2: 760, R: 1150, segeln: .4, flink: 1.2, gang: { schritt: 2.6, dauer: .26, hub: .7, max: 8, g: .6 } } },
   reiher: { hose: .3, hals: .42, hebung: .55, finger: 5, vh: { schlag: 1.9, schlagAbflug: 2.4, bremsschlag: 2.8, V: 700, V2: 640, R: 1500, segeln: .35, gang: { schritt: 13, dauer: 1.05, hub: 4.5, ruck: .3, max: 5, g: 2 } } },
@@ -119,13 +119,13 @@ function strich(p, n, a) {
 /* Vorschlag aus dem alten Blatt: Farbe, Saum und Muster an derselben Stelle. Gerechnet am alten Umriss, deshalb erst zurückrücken, falls S.alt etwas verschoben hat */
 const ZURUECK = A.kette.some((k, i) => k.some((x, j) => Math.abs(x - (A0.kette[i]?.[j] ?? 1)) > 1e-6)) && A.kette.length === A0.kette.length;
 const altort = p => { const q = [p[0] / s, p[1] / s, p[2] / s]; if (!ZURUECK) return q; const l = lage(p), a = l.u, k = kurve(A0.kette.map(x => [x[0], x[1], x[2], x[3] ?? 1]), a), b = kurve(A0.kette.map(x => [x[0], x[1], x[2], x[3] ?? 1]), Math.min(uK, a + .02)), c = kurve(A0.kette.map(x => [x[0], x[1], x[2], x[3] ?? 1]), Math.max(0, a - .02)), t = V.e([b[0] - c[0], b[1] - c[1], 0]), x = p[0] - l.c[0], y = p[1] - l.c[1], e = (x * l.t[0] + y * l.t[1]) / s, h = (x * l.n[0] + y * l.n[1]) / l.c[2] * k[2]; return [k[0] + t[0] * e - t[1] * h, k[1] + t[1] * e + t[0] * h, p[2] / l.c[4] * k[2] * k[3]]; };
-function altfarbe(p, n) { const q = altort(p), f = VA.farbeBei(q[0], q[1], q[2], n, VA.nah(q[0], q[1], q[2])), c = rgb(typeof f.c === "function" ? f.c(.75, 0) : f.c), mu = f.muster, sa = f.saum, r = { c }; if (sa) { r.rand = rgb(sa[0]); r.randb = klemm(sa[1] * 2.2, .05, .4); } if (mu) { r.mc = rgb(mu[0]); const a = mu[1]; r.typ = a === 2 || a === 7 || a === 9 ? 2 : a === 3 || a === 4 ? 3 : 1; r.w = r.typ === 2 ? klemm(mu[2] * .6, 1.2, 4) : klemm(mu[2] * 2.4, .5, 2); } return r; }
+function altfarbe(p, n) { const q = altort(p), f = VA.farbeBei(q[0], q[1], q[2], n, VA.nah(q[0], q[1], q[2])), c = rgb(typeof f.c === "function" ? f.c(.75, 0) : f.c), mu = f.muster, sa = f.saum, r = { c }; if (sa) { r.rand = rgb(sa[0]); r.randb = klemm(sa[1] * 2.2, .05, .4); } if (mu) { r.mc = rgb(mu[0]); const a = mu[1]; r.typ = a === 2 || a === 7 || a === 9 ? 2 : a === 3 || a === 4 ? 3 : 1; r.w = r.typ === 2 ? klemm(mu[2] * .6, 1.2, 4) : klemm(.62 / Math.max(.05, mu[2]), 1, 7); } return r; }
 /* Unter dem angelegten Flügel setzt sich die Flanke fort (S.flanke: bis zu dieser Höhe, v), der Mantel liegt nur oben auf */
 const flankenort = (p, w) => { if (w.kopf > .1 || w.bein > .3 || w.u < .9 || w.u > 4.9 || w.v < -.38 || w.v > (S.flanke ?? TY.flanke ?? .62) + .16 * (rausch(p[0] * 1.6, p[1] * 1.6, 3) - .5)) return null; const q = w.s, h = -.42 * w.r, z = .9 * w.r; return [q.c[0] + q.n[0] * h, q.c[1] + q.n[1] * h, z * Math.sign(p[2] || 1)]; };
 function farbe(p, n, a, zz) {
   const w = wo(p), z = zz(), fo = flankenort(p, w), f = fo ? altfarbe(fo, normal(fo)) : altfarbe(p, n), r = rausch(p[0] * .8 + 9, p[1] * .8, p[2] * .8 + 40), g = { typ: 0, randb: 0, franse: mi(.62, .85, Math.max(w.kopf, w.bein)), breit: w.kopf > .5 ? .29 : w.bein > .4 ? .28 : mi(.42, .37, auf(4.5, 6, w.u)), heb: w.kopf > .5 ? .10 : .14, kehle: w.kopf > .5 ? auf(.1, -.6, lokal(p).ky) : auf(5.4, 6.4, w.u) * auf(.3, -.3, w.v), ...f };
   /* Lichter und Schatten: nie ganz weiß, sonst brennt es aus; leichte Unruhe von Feder zu Feder */
-  const e = S.farbe ? { ...g, ...S.farbe({ ...lokal(p), u: w.u, v: w.v, kopf: w.kopf, bein: w.bein, t: w.t, zz, z, r }, g) } : g; e.c = e.c.map(x => Math.min(238, x * (1 + (z - .5) * (S.streu ?? .10)))); return e;
+  const e = S.farbe ? { ...g, ...S.farbe({ ...lokal(p), u: w.u, v: w.v, kopf: w.kopf, bein: w.bein, t: w.t, zz, z, r }, g) } : g; const warm = S.warm || [1.02, 1.01, .965]; /* das Himmelslicht macht Weiß bläulich */ e.c = tief(e.c, S.tiefe2 ?? 1.12).map((x, i) => Math.min(238, x * warm[i] * (1 + (z - .5) * (S.streu ?? .10)))); return e;
 }
 /* Unterschwanz- und Bürzelfedern, Zierfedern am Kopf */
 const TL = Math.max(...A.schwanz.laengen) * s, TK = Math.min(...A.schwanz.laengen) * s, TB = klemm(am(.6)[2] / 3.2, .35, 1);
@@ -151,13 +151,14 @@ const tafel = Greif3d.tafel, hoehe = u => H0 * mi(mi(.55, 1, auf(-.02, .2, u)), 
 const Q = (u, v) => { const U = u * FL, w = (v - .5) * hoehe(u) + biegF * FL * Math.sin(Math.PI * klemm(u)) * (AN[1] > 0 ? 1 : -1), h = (tafel(HH, U) + tafel(HB, U)) / 2, m = tafel(HM, U); return [U, klemm(w, m - .95 * h, m + 1.12 * h)]; };
 const kF = FL / 37, armL = OF.arm * s, handL = OF.hand * s, kA = armL / 19.1, HANDG = [-2, armL], SPI = [.1, armL + handL * .92], TF = OF.tiefe * s, tf = TF / 18.6, hsL = (OF.hs.length > 10 ? OF.hs.slice(OF.hs.length - 10) : OF.hs).map(x => x * s), FI = S.finger ?? OF.finger ?? TY.finger ?? 0, WI = OF.winkel || [6, 86, 1.1];
 /* Farbtafel */
+/* Große Federn bekommen mehr Licht als das Kleingefieder, mittlere Töne deshalb etwas dunkler (S.tiefe 1 = unverändert) */ const tief = (c, g = S.tiefe ?? 1.4) => { const y = Math.max(1, .3 * c[0] + .59 * c[1] + .11 * c[2]), k = (y / 255) ** (g - 1); return c.map(e => y * k + (e - y) * k * .96); };
 const ZEILEN = [], tk = new Map(), rx = 4, rt = 32;
 function zeile(gr, i, n) { const key = gr + i + "/" + n; if (tk.has(key)) return tk.get(key); const nr = ZEILEN.length / 2; tk.set(key, nr); for (const seite of ["o", "u"]) ZEILEN.push(streifen(gr, i, n, seite)); return nr; }
 function streifen(gr, i, n, seite) {
   let g = gr; if (seite === "u" && !/^(HS|AS|ST|U)/.test(gr)) g = { GD: "UG", TF: "AS", MD: "UM" }[gr] || "UK"; let f = S.feder?.(g, i, n, seite); if (!f) { try { f = A0.schwinge(g, i, n, seite); } catch { f = A0.schwinge(gr, i, n, "o"); } } if (!f.c) f = { c: f };
   const Z = [], sa = f.saum, mu = f.muster, sc = sa && rgb(sa[0]), mc = mu && rgb(mu[0]); for (let x = 0; x < rx; x++) for (let k = 0; k < rt; k++) { const t = (k + .5) / rt, q = (x / (rx - 1) * 2 - 1) * .96; let c = rgb(typeof f.c === "function" ? f.c(t, q) : f.c);
     if (mu) { const a = mu[1], sp = a === 2 || a === 7 || a === 9 ? auf(.05, .35, Math.sin((t * (mu[2] || 5) * (a === 2 ? 1 : .8) - Math.abs(q) * .35) * 2 * Math.PI)) : a === 3 || a === 4 ? auf(1, .5, hyp(q * .9, (t - .84) / .13)) : auf(.7, .3, Math.abs(q) * 1.6) * auf(.2, .4, t) * auf(1, .8, t); c = V.mi(c, mc, sp * .92); }
-    if (sa) { const b = Math.max(.05, sa[1]) * 1.6; c = V.mi(c, sc, Math.max(auf(1 - b * .8, 1 - b * .25, t), auf(1 - b * 2.2, 1 - b, Math.abs(q)) * auf(.3, .6, t))); } Z.push(...c.map(e => Math.round(klemm(e, 0, 240)))); }
+    if (sa) { const b = Math.max(.05, sa[1]) * .62; c = V.mi(c, sc, Math.max(auf(1 - b * .8, 1 - b * .25, t), auf(1 - b * 2.2, 1 - b, Math.abs(q)) * auf(.3, .6, t))); } Z.push(...tief(c).map(e => Math.round(klemm(e, 0, 240)))); }
   return Z;
 }
 const einfarbig = c => { const nr = ZEILEN.length / 2; for (let q = 0; q < 2; q++) { const Z = []; for (let i = 0; i < rx * rt; i++) Z.push(...c.map(e => Math.round(klemm(e, 0, 240)))); ZEILEN.push(Z); } return nr; };
@@ -191,7 +192,7 @@ const GLSL = { konst: "", muster: `c=taf(i+(un?1.:0.),y,x/max(pr,.3));float hz=h
 const tafelbild = { zeilen: ZEILEN.length, d: Buffer.from(ZEILEN.flat()).toString("base64") };
 
 /* ==================== 5. Beine, Form im Flug, Verhalten ==================== */
-const bd = BE.dicke * s * .62 * (S.beindick || 1), BF = S.beinfarbe || rgb(typeof BE.farbe === "function" ? BE.farbe(.5) : BE.farbe), ZW = S.zehenwinkel || .46, hin = S.hinterzehe ?? ({ wat: .22, moewe: .2, seeschwalbe: .3, reiher: .75, storch: .32 }[S.typ || "wat"]), haut = S.schwimmhaut ?? TY.schwimmhaut;
+const bd = BE.dicke * s * .74 * (S.beindick || 1), BF = S.beinfarbe || rgb(typeof BE.farbe === "function" ? BE.farbe(.5) : BE.farbe), ZW = S.zehenwinkel || .46, hin = S.hinterzehe ?? ({ wat: .22, moewe: .2, seeschwalbe: .3, reiher: .75, storch: .32 }[S.typ || "wat"]), haut = S.schwimmhaut ?? TY.schwimmhaut;
 const BEIN = { farbe: BF, kralle: S.kralle || V.m(BF, .35), knie: bd * 1.05, lauf: [bd, bd * .38, bd * .30], sohle: .30 * bf ** .5, zehen: [[ZW, 2.9 * bf], [0, 3.5 * bf], [-ZW, 2.75 * bf]], zehR: [bd * .80, bd * .46, bd * .16], hinten: [3.5 * bf * hin, .5 * bf], krallen: [.55 * bf, .65 * bf, .55 * bf], krallR: [bd * .42, .012], schiene: 1 - hose * .8, befiedert: null, ...(haut ? { schwimmhaut: haut, hautfarbe: S.hautfarbe || V.m(BF, .92) } : {}) };
 const dA = am(1), dB = am(uA - .6), steigung = Math.atan2(dB[1] - dA[1], dB[0] - dA[0]), nick = S.nick ?? -(steigung - .05), HU = SK.HUEFTE;
 /* Kopf im Flug: vom Halsansatz aus nach vorn, TY.hals Anteil der Halslänge, TY.hebung Richtung nach oben */
@@ -209,8 +210,10 @@ const hs9 = hsL[0], WT = 3.5 + armL + handL + Math.max(...hsL) * .93, MY = HU[1]
 /* ==================== 6. Ansichten ==================== */
 const oben = Math.max(KM[1] + R * 1.15, ...CH.map(c => c[1] + c[2])) + (S.haube || 0) * s, hinten = Math.min(SO[0] + SR[0] * TL, SP[0]) - .4, vornX = Math.max(SPITZE[0], KM[0] + R, SX(0)) + .4, MX = (hinten + vornX) / 2, MYs = oben / 2, WS = Math.max(oben / 2, (vornX - hinten) / 2) * 1.1, SV = [MX, MYs, 0], EY = [KM[0] + AU.ort[0] * R * .5 + LANG * KK * .12, KM[1] - .1 * R, 0], KW = R * 1.7 + LANG * KK * .22;
 const pose = e => ({ kd: -e.kd, kn: e.kn, hv: e.hv, hh: e.hh, hs: e.hs, lid: .1 }), kf = [HU[0] + dreh2([KH[0] + fk[0] - HU[0], KH[1] + fk[1] - HU[1]], nick)[0], HU[1] + dreh2([KH[0] + fk[0] - HU[0], KH[1] + fk[1] - HU[1]], nick)[1], 0];
+/* Größe in der App (mcm) wie beim alten Modell, damit Szenen und Nahansicht gleich bleiben */
+const MCM = (() => { const r = VA.R, n = Math.round(VA.hals * (r.length - 1)); return ((A0.D3 || A0.d3 || {}).mass ?? 1.52) / Math.max(...r.slice(0, n + 1).map(k => k.r * Math.sqrt(k.zs))); })();
 return {
-  bezug_cm: 54 / s, fein: S.fein ?? (Math.max(oben, vornX, -hinten) > 40 ? Math.floor(32767 / (Math.max(oben, vornX, -hinten) + 1.5)) : undefined), saat: 20261231 + (S.saat || 0),
+  mcm: Math.round(MCM * 1e5) / 1e5, bezug_cm: 54 / s, fein: S.fein ?? (Math.max(oben, vornX, -hinten) > 40 ? Math.floor(32767 / (Math.max(oben, vornX, -hinten) + 1.5)) : undefined), saat: 20261231 + (S.saat || 0),
   app: { bau: "steher", box: [[hinten, vornX], [-.6, oben]], mitte: [MX, MYs, 0], stand: [SK.FUSS[0], 0, SK.FUSS[2]], spann: WT, schwanz: TL, wesen: { gleiten: S.gleiten ?? ({ wat: 0, moewe: .6, seeschwalbe: .3, reiher: .2, storch: .7 }[S.typ || "wat"]), gewichte: S.gewichte || {} }, ...S.app },
   K, auge, schnabel, kahl, GF: { laenge, abstand, strich, farbe, reihen }, tafel: tafelbild,
   haut: { h: S.netz || Math.min(.36, R * .16), tief: p => -.12 - .3 * auf(bauch + 2, bauch + 6, p[1]) * auf(uA - .2, uA - 1.2, lage(p).u) },
