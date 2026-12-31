@@ -231,3 +231,5 @@ Zweite Blätter einer Art: `node blatt.js bachstelze --eintrag bachstelze-nah`, 
 - Der Schädel endet am Schnabelansatz. Zusätzliche Federn dort nur auf die Haut setzen (`feld(p)` nahe 0), sonst schweben sie als Ring davor.
 - Fernbilder: `blatt.js <id>`, dazu `blatt.js <id> --eintrag <id>-nah` für den Fluss. Hat die Art eine Fassung `-wasser` (Kormoran), kommen Schwimm-, Tauch- und Fischbilder von dort mit auf das Blatt.
 - Prüfen: `node tools/test/schwimmvoegel_test.js alle` spielt je Art jede Tätigkeit samt Flug, Landung und Fisch durch.
+
+Weicher drehen, tauchen und gründeln: `node zwischen.js <id>` trägt mehr Zwischenbilder in den Eintrag ein, danach `node blatt.js <id>` (und `--eintrag <id>-nah`).

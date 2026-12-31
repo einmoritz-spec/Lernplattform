@@ -259,13 +259,22 @@ function lage(st) {
   st.lichtung = { kante, hoehe, fern, hinten, mitte, nah, vorn, luecke: LUECKE, fuss: wl + D * (held ? .135 : .17), fussNah: wl + D * (held ? .315 : .385), offen };
   /* Kiefer, an der das Eichhörnchen hinauf- und hinunterläuft: linke Kante des Stamms, Höhe bis in die Krone */
   { const k = nah.find(b => b.id === "kiefer"); st.lichtung.kletterbaum = { x: k.x - k.h * .0118, y: k.y, oben: k.h * .70, dick: k.h * .0236 }; }
-  /* Kleiner Bach: kommt links aus dem Wald, schlängelt sich über die Lichtung und endet vorn in einem Wasserloch (st.teich: Mitte, halbe Breite rx, halbe Tiefe ry), ganz zu sehen vor dem Hang. st.weg heißt: Pflanzen und Vögel stehen nicht darin */
-  const lauf = t => B * (.395 - .10 * t + (held ? .03 + .06 * t : .018 + .062 * t) * Math.sin((t + .04) ** .72 * 11.5 + 2.2) + .006 * Math.sin(t * 31 + 2)), flach = held ? .34 : .24;   // flach: so stark ist der Boden verkürzt, quer laufende Strecken werden dadurch breit und niedrig
-  const quelle = y => { const t = klemm((y - wl) / D), n = (lauf(t + .012) - lauf(t - .012)) / (D * .024); return { x: lauf(t) + S * 5 * (rausch(t * 23, 43) - .5), b: meter(st, y) * (.42 + .72 * weich(.02, .6, t)) * (1 + .62 * (rausch(t * 11, 41) - .5)) * Math.min(2.6, Math.hypot(1, n * flach)), t }; };
-  const tx = B * (held ? .345 : .335), ty0 = Math.min(st.boden(tx), hoch) - 9 * S, rx = meter(st, ty0) * (held ? 1.25 : 1.75), ry = Math.min(D * .095, rx * .24), TE = st.teich = { x: tx, y: Math.min(st.boden(tx - rx * .8), st.boden(tx), st.boden(tx + rx * .8)) - 5 * S - ry, rx, ry };
-  st.bach = st.weg = y => { const q = quelle(y); if (y <= TE.y - TE.ry * 3.2) return q; const n = (y - TE.y) / TE.ry, w = 2 * TE.rx * Math.sqrt(Math.max(0, 1 - n * n)); return { x: q.x + (TE.x - q.x) * weich(-3.2, -.75, n) + TE.rx * .17 * Math.sin(n * 1.7) * weich(-2.4, -.9, n), b: n < 0 ? Math.max(q.b, w) : w, t: q.t }; }; st.bach.von = wl + D * .035; st.bach.bis = TE.y + TE.ry;
-  /* Führt ein gerader Weg durch das Wasserloch, liefert das den nächsten Punkt außen herum, sonst nichts */
-  st.umTeich = (x, y, zx, zy) => { const X = v => (v - TE.x) / TE.rx, Y = v => (v - TE.y) / TE.ry; let quer = false; for (let i = 1; i < 24 && !quer; i++) quer = Math.hypot(X(x + (zx - x) * i / 24), Y(y + (zy - y) * i / 24)) < .96; if (!quer) return null; const v = Y(y) > -1.5 ? X(x) : X(zx), p = [TE.x + (v < 0 ? -1 : 1) * TE.rx * 1.12, TE.y - TE.ry * 1.75]; return Math.hypot(p[0] - x, p[1] - y) < 3 ? null : p; };
+  /* Tümpel: eine Mulde, in der Wasser steht, ohne Zulauf. st.teich: Mitte, halbe Breite rx, halbe Tiefe ry, m Bildpunkte je Meter, flach Verkürzung des Bodens.
+     tiefe(x, y): Meter bis zum Ufer, im Wasser positiv. rand: Uferpunkte { x, y, a }, a = 0 rechts, π/2 vorn, -π/2 hinten. st.tuempel(y): Mitte und Breite des Wassers in dieser Höhe, darüber und darunter null */
+  const tx = B * (held ? .37 : .378), ty0 = Math.min(st.boden(tx), hoch) - 9 * S, tm = meter(st, ty0), rx = tm * (held ? 1.75 : 2.55), ry = Math.min(D * .155, rx * (held ? .205 : .152)), TE = st.teich = { x: tx, y: Math.min(st.boden(tx - rx * .85), st.boden(tx), st.boden(tx + rx * .85)) - 6 * S - ry, rx, ry, m: tm, flach: held ? .34 : .24 };
+  const form = a => .88 - .065 * Math.cos(4 * a) + .075 * Math.sin(2 * a + .5) + .06 * Math.sin(3 * a + 2.3) + .03 * Math.sin(5 * a + .9) - .15 * Math.exp(-(((a + 1.12) / .34) ** 2));
+  TE.tiefe = (x, y) => { const X = (x - TE.x) / tm, Y = (y - TE.y) / tm / TE.flach, u = (x - TE.x) / rx, v = (y - TE.y) / ry, r = Math.hypot(u, v), a = Math.atan2(v, u); return (form(a) - r) * (r > .02 ? Math.hypot(X, Y) / r : rx / tm) + .46 * (fbm(X * 1.5 + 4, Y * 1.5 + 9, 2) - .5) + .07 * (fbm(X * 8 + 1, Y * 8 + 3, 2) - .5); };
+  TE.rand = Array.from({ length: 361 }, (_, i) => { const a = -Math.PI + i / 360 * 2 * Math.PI, p = r => [TE.x + Math.cos(a) * r * rx, TE.y + Math.sin(a) * r * ry]; let lo = .3, hi = 1.4; for (let k = 0; k < 14; k++) { const r = (lo + hi) / 2; TE.tiefe(...p(r)) > 0 ? lo = r : hi = r; } const [x, y] = p(lo); return { x, y, a }; });
+  { const Y = TE.rand.map(p => p.y), von = Math.min(...Y), bis = Math.max(...Y), n = 80, L = Array.from({ length: n + 1 }, (_, i) => { const y = von + (bis - von) * klemm(i / n, .012, .988); let l = 1e9, r = -1e9; for (let k = 1; k < TE.rand.length; k++) { const p = TE.rand[k - 1], q = TE.rand[k]; if ((p.y - y) * (q.y - y) > 0 || p.y === q.y) continue; const x = p.x + (q.x - p.x) * (y - p.y) / (q.y - p.y); l = Math.min(l, x); r = Math.max(r, x); } return { x: (l + r) / 2, b: Math.max(0, r - l) }; });
+    st.tuempel = st.weg = y => y < von || y > bis ? null : L[Math.round((y - von) / (bis - von) * n)]; Object.assign(st.tuempel, { von, bis }); }
+  /* Führt ein gerader Weg durch den Tümpel, liefert das den nächsten Punkt außen herum, sonst nichts */
+  /* Nächster Punkt auf dem kürzesten Weg außen herum, null heißt: geradeaus geht es. Vier Ecken: links und rechts neben dem Tümpel und dahinter. weit: So viele Bildpunkte weiter außen, damit eine Gruppe nebeneinander bleibt */
+  st.umTeich = (x, y, zx, zy, weit = 0) => {
+    const r = p => Math.hypot((p[0] - TE.x) / TE.rx, (p[1] - TE.y) / TE.ry), quer = (a, b) => { const g = Math.min(.98, r(a) * .985, r(b) * .985); for (let i = 1; i < 24; i++) if (r([a[0] + (b[0] - a[0]) * i / 24, a[1] + (b[1] - a[1]) * i / 24]) < g) return true; return false; }, S = [x, y], Z = [zx, zy]; if (!quer(S, Z)) return null;
+    const E = [[-1.28, 0], [1.28, 0], [-1.1, -1.8], [1.1, -1.8]].map(([u, v]) => [TE.x + u * TE.rx + Math.sign(u) * weit, TE.y + v * TE.ry]).filter(p => Math.hypot(p[0] - x, p[1] - y) > 6), L = (a, b) => Math.hypot(a[0] - b[0], 3 * (a[1] - b[1])); let best = null, B = 1e9;
+    const geh = (p, erster, l, rest) => { if (l > B) return; if (!quer(p, Z)) { const s = l + L(p, Z); if (s < B) { B = s; best = erster; } } for (const q of rest) if (!quer(p, q)) geh(q, erster, l + L(p, q), rest.filter(k => k !== q)); };
+    for (const q of E) if (!quer(S, q)) geh(q, q, L(S, q), E.filter(k => k !== q)); return best;
+  };
   /* Sitzplätze: Stubben, liegender Stamm */
   const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id), moos = st.jahr === "winter" ? 0 : .028; st.sitze = [sitz(o("stubben"), -.30, .84), sitz(o("liegend"), -1.9, .625 + moos), sitz(o("liegend"), -.6, .576 + moos), sitz(o("liegend"), 1.5, .440 + moos)];   // Höhen an den gebackenen Bildern gemessen, sonst schwebt der Vogel aus der Nähe
 }
@@ -394,9 +403,9 @@ const FARBE = /*FARBE*/{
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
   wald: {
-    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#5a7046","#4c5e43"],["#9fa771","#8ea967"],["#778c4f","#617850"]],
-    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#374c2f","#2d3f2f"],["#98a16b","#89a061"],["#657f47","#597048"]],
-    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#5d4d2c","#4d4133"],["#b19f64","#af9d56"],["#867641","#7a7342"]],
+    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#50623c","#4a5c42"],["#9ba36d","#89a362"],["#768b4d","#5f7750"]],
+    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#3a4e33","#36493a"],["#969e68","#889c5d"],["#667f46","#586f48"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#5d4d2c","#4d4133"],["#af9e63","#ac9b54"],["#867641","#7a7342"]],
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
   alpen: {
@@ -417,7 +426,7 @@ const FLAECHEN = {
   wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
-      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
+      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { umriss: st.teich.rand.filter((_, i) => i % 9 === 0).map(p => [p.x, p.y]), f: { fruehling: ["#5f684f", "#788968"], sommer: ["#565e49", "#6f8266"], herbst: ["#676248", "#828366"], winter: ["#999ea1", "#a9aead"] }[st.jahr], hoehe: st.teich.ry * 2, von0: st.teich.y - st.teich.ry, tiefe: .9 }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
   /* Fluss, Farben von Hand abgelesen (gerechnetes Bild ohne Ebenen): ferne Bäume, Wasser, Blick unter Wasser, zuletzt die dunklen Ufer an beiden Rändern */
   fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#7a6b4c", "#887f66", "#80775f", "#3f4037", "#92692d", "#4c4031"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
     const A = y * { breit: .75, tablet: .32, hoch: .42 }[st.fluss.K.id];   // Höhe der Bäume am Rand

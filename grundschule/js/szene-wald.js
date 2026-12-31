@@ -44,6 +44,7 @@ function* ebenen(st, neu, gebirge) {
   L.push(yield* boden(st, neu, K, wi)); yield;
   /* Baumgruppen links und rechts in zwei Reihen. Zwischen den Stämmen der Reihen liegt Schatten */
   for (const [G, fuss, d, tiefe] of [[W.mitte, W.fuss, [.07, .09], .85], [W.nah, W.fussNah, [.02, .03], .94]]) { const oben = Math.max(0, Math.floor(Math.min(...G.map(b => b.y - b.h * 1.06)))), un = Math.ceil(fuss + 14 * S), hh = un - oben, [c, x] = neu(hh), w = wuerfel(37); x.translate(0, -oben); for (const b of G) { const breit = b.ding ? b.h * .55 : b.h * .13 + 8 * S; schatten(x, b.x + breit * .25, b.y, breit * 1.3, Math.max(3 * S, breit * .16), wi ? .28 : .42, wi ? "70,92,128" : "20,34,26"); baum(x, b, w); saum(x, b.x, b.y, breit * (b.ding ? 1.2 : 1), S, K, w, wi ? 3 : 12); yield; } L.push({ c, h: hh, y: oben, dunst: d, tiefe, grund: true, fuss }); }
+  L.push(uferband(st, neu, K, true)); yield; L.push(uferband(st, neu, K, false)); yield;
   /* vorn: Hang mit Gras, Laub, Stubben, Stamm und Farn */
   { const vh = Math.ceil(Math.max(D + 120 * S, window.SzHoehle ? hoch : 0)), [c, x] = neu(vh), w = wuerfel(91), o = hoch - vh; x.translate(0, -o); const u = st.boden; x.beginPath(); x.moveTo(-5, hoch); for (let i = -5; i <= B + 6; i += 5) x.lineTo(i, u(i)); x.lineTo(B + 5, hoch); x.closePath(); const G = x.createLinearGradient(0, hoch - D * .85, 0, hoch); G.addColorStop(0, css(mix(bo, wi ? [255, 255, 255] : [110, 122, 66], .16))); G.addColorStop(1, css(mix(bo, wi ? [196, 210, 228] : [38, 54, 42], wi ? .5 : .5))); x.fillStyle = G; x.fill();
     x.save(); x.clip(); streu(x, st, w, K, i => [w() * B, y => y, 0], B * 1.1, true); x.restore(); yield; const Y = (a, t) => u(a) + 3 * S + (hoch - u(a)) * t;
@@ -64,6 +65,7 @@ function streu(x, st, w, K, ort, n, vorn) {
 }
 /* Die Lichtung: Gras in der Mitte, zum Waldrand hin Laubstreu und Schatten, ein heller Fleck, wo die Sonne hinkommt */
 function* boden(st, neu, K, wi) {
+  const TE = st.teich, nass = (a, y, r = 0) => Math.abs(a - TE.x) < TE.rx * 1.3 && Math.abs(y - TE.y) < TE.ry * 1.6 && TE.tiefe(a, y) > -r;   // steht dort Wasser?
   const { breit: B, hoch, wl, s: S, jahr } = st, W = st.lichtung, D = hoch - wl, o = Math.floor(wl - 2), hh = hoch - o, [c, x] = neu(hh), w = wuerfel(133), bo = rgb(K.boden), fern = mix(bo, wi ? [214, 226, 240] : [200, 206, 146], .38), nah = mix(bo, wi ? [205, 218, 234] : rgb(K.halm), .3), N = 7; x.translate(0, -o);
   x.beginPath(); x.moveTo(-5, hoch); for (let i = -5; i <= B + 6; i += 5) x.lineTo(i, W.kante(i) - 1); x.lineTo(B + 6, hoch); x.closePath(); x.save(); x.clip(); x.fillStyle = css(fern); x.fillRect(0, o, B, hh);
   for (let i = 1; i < N; i++) { const t = i / (N - 1), y0 = wl + D * t ** 1.6 * .92, f = mix(mix(fern, nah, t), i % 2 ? [255, 246, 205] : [52, 76, 54], wi ? .03 : .07), a = S * (2.5 + 9 * t), G = x.createLinearGradient(0, y0 - a, 0, y0 + D * .3); G.addColorStop(0, css(mix(f, [255, 250, 215], .14))); G.addColorStop(1, css(f)); x.fillStyle = G; x.beginPath(); x.moveTo(-5, hoch); for (let u = -5; u <= B + 8; u += 8) x.lineTo(u, y0 - a * (fbm(u / S / (90 + 240 * t) + i * 5.3, i * 3.1, 3) * 2 - .9)); x.lineTo(B + 8, hoch); x.fill(); } yield;
@@ -73,13 +75,12 @@ function* boden(st, neu, K, wi) {
   const erde = wi ? [206, 218, 234] : jahr === "herbst" ? [158, 110, 58] : [122, 108, 68]; for (const [u, a, k] of [[-.03, .27, .75], [1.03, .27, .75], [.12, .14, .35], [.88, .14, .35]]) schatten(x, B * u, wl + D * .16, B * a, D * .46, k * (wi ? .5 : 1), erde.join()); for (let i = 0; i < B; i += 14 * S) schatten(x, i, W.kante(i), 26 * S, (4 + 5 * W.offen(i / B)) * S, wi ? .12 : .30, wi ? "90,112,148" : "28,42,30");
   yield; const n = Math.min(9000, B * 5) * (wi ? .10 : 1); x.lineCap = "round"; for (let i = 0; i < n; i++) { const t = i / n, a = w() * B, y = wl + 4 * S + D * t ** 1.5, l = S * (1.4 + 10 * t ** 1.3) * (.6 + w() * .8), rand = W.offen(a / B); if (y < W.kante(a) + 2 || fbm(a / S / 46, y / S / 9 + 4, 2) < .28 + w() * .25 + .2 * rand ** 2 * (1 - t)) continue; x.strokeStyle = css(mix(rgb(K.halm), w() > .52 ? [246, 240, 196] : [46, 72, 48], w() * .55), .32 + .4 * t); x.lineWidth = .5 + t * .8; x.beginPath(); x.moveTo(a, y); x.quadraticCurveTo(a + l * .05, y - l * .6, a + (w() - .45) * l * .7, y - l); x.stroke(); if (i % 260 === 0) yield; }
   /* Hohe Grasinseln und Blüten: Hier mäht niemand. Die Halme stehen in Horsten, dazwischen bleibt es niedrig */
-  if (!wi) for (let i = 0; i < B * .85; i++) { const t = w() ** .9, a = w() * B, y = wl + D * (.05 + .95 * t ** 1.2); if (y < W.kante(a) + 3 || Math.abs(a - st.bach(y).x) < st.bach(y).b * .8 || fbm(a / S / 95 + 2, y / S / 22 + 7, 3) < .47) continue; const l = S * (6 + 27 * t); for (let k = 0; k < 9; k++) { const u = (w() - .5) * l * 1.3, h = l * (.55 + w() * .7), b = (w() - .42) * h * .55; x.strokeStyle = css(mix(rgb(K.halm), w() > .45 ? [232, 220, 164] : [58, 84, 46], w() * .6), .75); x.lineWidth = .5 + t * .7; x.beginPath(); x.moveTo(a + u, y); x.quadraticCurveTo(a + u + b * .15, y - h * .6, a + u + b, y - h); x.stroke(); if (k % 3 === 0) { x.lineWidth *= 1.9; x.strokeStyle = css(mix([206, 186, 128], [150, 118, 92], w()), .7); x.beginPath(); x.moveTo(a + u + b * .8, y - h * .86); x.lineTo(a + u + b, y - h); x.stroke(); } } if (i % 30 === 0) yield; }
-  { const BL = { fruehling: [[250, 248, 240], [246, 214, 74], [236, 206, 226]], sommer: [[250, 248, 240], [240, 200, 66], [150, 122, 200], [206, 110, 130]], herbst: [[240, 234, 214], [178, 150, 196]], winter: [] }[jahr]; if (BL.length) for (let i = 0; i < B * (jahr === "herbst" ? .16 : .75); i++) { const t = w(), a = w() * B, y = wl + D * (.05 + .95 * t ** 1.2), q = fbm(a / S / 60 + 11, y / S / 14 + 3, 2); if (y < W.kante(a) + 3 || q < .5 || Math.abs(a - st.bach(y).x) < st.bach(y).b * .7) continue; const g = S * (.45 + 1.15 * t); x.fillStyle = css(BL[Math.floor(fbm(a / S / 130, y / S / 40, 2) * 97) % BL.length], .85); x.beginPath(); x.ellipse(a, y - S * (2 + 9 * t) * (.5 + w() * .5), g, g * .8, 0, 0, 7); x.fill(); } }
+  if (!wi) for (let i = 0; i < B * .85; i++) { const t = w() ** .9, a = w() * B, y = wl + D * (.05 + .95 * t ** 1.2); if (y < W.kante(a) + 3 || nass(a, y, .12) || fbm(a / S / 95 + 2, y / S / 22 + 7, 3) < .47) continue; const l = S * (6 + 27 * t); for (let k = 0; k < 9; k++) { const u = (w() - .5) * l * 1.3, h = l * (.55 + w() * .7), b = (w() - .42) * h * .55; x.strokeStyle = css(mix(rgb(K.halm), w() > .45 ? [232, 220, 164] : [58, 84, 46], w() * .6), .75); x.lineWidth = .5 + t * .7; x.beginPath(); x.moveTo(a + u, y); x.quadraticCurveTo(a + u + b * .15, y - h * .6, a + u + b, y - h); x.stroke(); if (k % 3 === 0) { x.lineWidth *= 1.9; x.strokeStyle = css(mix([206, 186, 128], [150, 118, 92], w()), .7); x.beginPath(); x.moveTo(a + u + b * .8, y - h * .86); x.lineTo(a + u + b, y - h); x.stroke(); } } if (i % 30 === 0) yield; }
+  { const BL = { fruehling: [[250, 248, 240], [246, 214, 74], [236, 206, 226]], sommer: [[250, 248, 240], [240, 200, 66], [150, 122, 200], [206, 110, 130]], herbst: [[240, 234, 214], [178, 150, 196]], winter: [] }[jahr]; if (BL.length) for (let i = 0; i < B * (jahr === "herbst" ? .16 : .75); i++) { const t = w(), a = w() * B, y = wl + D * (.05 + .95 * t ** 1.2), q = fbm(a / S / 60 + 11, y / S / 14 + 3, 2); if (y < W.kante(a) + 3 || q < .5 || nass(a, y, .12)) continue; const g = S * (.45 + 1.15 * t); x.fillStyle = css(BL[Math.floor(fbm(a / S / 130, y / S / 40, 2) * 97) % BL.length], .85); x.beginPath(); x.ellipse(a, y - S * (2 + 9 * t) * (.5 + w() * .5), g, g * .8, 0, 0, 7); x.fill(); } }
   yield;
   /* Grasbüschel */
-  if (!wi) for (let i = 0; i < B * .16; i++) { const t = w(), a = w() * B, y = wl + D * (.06 + .94 * t ** 1.2); if (y < W.kante(a) + 3 || fbm(a / S / 70 + 5, y / S / 16, 2) < .46) continue; saum(x, a, y, S * (3 + 9 * t), S * (.45 + 1.15 * t), K, w, 7); if (i % 40 === 0) yield; }
-  /* Bett des Bachs: feuchtes, ausgewaschenes Ufer. Wasser, Steine und Ufergras kommen in wasser() dazu */
-  { const e = wi ? [186, 200, 222] : jahr === "herbst" ? [104, 84, 54] : [92, 90, 56]; for (const [q, z, a] of [[.34, 2, .10], [.20, 1.6, .16], [.09, 1.2, .34], [.035, 1, .6]]) { x.fillStyle = css(mix(e, bo, a > .3 ? .05 : .35), wi ? a * .7 : a); pfad(x, uferlinie(st, q * ORT.meter(st, wl + D * .5), z)); x.fill(); } }
+  if (!wi) for (let i = 0; i < B * .16; i++) { const t = w(), a = w() * B, y = wl + D * (.06 + .94 * t ** 1.2); if (y < W.kante(a) + 3 || fbm(a / S / 70 + 5, y / S / 16, 2) < .46 || nass(a, y)) continue; saum(x, a, y, S * (3 + 9 * t), S * (.45 + 1.15 * t), K, w, 7); if (i % 40 === 0) yield; }
+  mulde(x, st, bo, wi);
   yield;
   /* Laub, das hinausgeweht ist */
   const F = LAUB[jahr].map(rgb), m = B * { fruehling: .5, sommer: .25, herbst: 3.2, winter: .02 }[jahr]; for (let i = 0; i < m; i++) { const a = w() * B, t = w() ** 1.3, y = wl + 5 * S + D * t; if (w() > .12 + W.offen(a / B) ** 1.5) continue; const g = S * (.6 + 1.9 * t); x.fillStyle = css(mix(F[Math.floor(w() * F.length)], [70, 54, 34], w() * .35), .8); x.beginPath(); x.ellipse(a, y, g, g * .45, w() - .5, 0, 7); x.fill(); } yield;
@@ -88,51 +89,79 @@ function* boden(st, neu, K, wi) {
   x.globalCompositeOperation = "soft-light"; schatten(x, B * .50, wl + D * .34, B * .30, D * .36, wi ? .4 : .75, "255,244,190"); x.globalCompositeOperation = "source-over"; x.restore(); return { c, h: hh, y: o, dunst: [.16, 0], tiefe: .85, grund: true };
 }
 
-/* ---------- Bach ---------- */
-/* Umriss, rand Bildpunkte breiter als das Wasser, z wie unruhig: grobe Buchten, darauf feine Zacken der Grasnarbe. seite -1 oder 1 liefert nur dieses Ufer */
-const bucht = (st, y, v) => { const m = ORT.meter(st, y), q = y / m; return m * (.20 * (rausch(q * 2.1 * 1.7 + 9, 61 + v * 6) - .5) + .11 * (rausch(q * 9, 67 + v * 6) - .5) + .05 * (rausch(q * 26, 73 + v * 6) - .5)); };
-const uferlinie = (st, rand, z = 1, seite) => { const P = [], R = [], { von } = st.bach, T = st.teich, v0 = von - rand * .3, sch = Math.max(.6, st.s * .8); for (let y = v0; y < T.y; y += sch) { const b = st.bach(Math.max(y, von)), e = klemm((y - v0) / (6 * st.s)) ** .5, w = b.b / 2 + rand; P.push([b.x - (w + z * bucht(st, y, -1)) * e, y]); R.push([b.x + (w + z * bucht(st, y, 1)) * e, y]); }
-  /* vorderes Ufer des Wasserlochs: im Bogen, damit es rund schließt */
-  for (let i = 0; i <= 60; i++) { const a = i / 60 * Math.PI / 2, y = T.y + (T.ry + rand * .35) * Math.sin(a), e = Math.cos(a), w = T.rx + rand; const x = st.bach(Math.min(y, T.y + T.ry)).x; P.push([x - (w + z * bucht(st, y, -1)) * e, y]); R.push([x + (w + z * bucht(st, y, 1)) * e, y]); } return seite ? seite < 0 ? P : R : [...P, ...R.reverse()]; };
-const pfad = (c, P, offen) => { c.beginPath(); P.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); if (!offen) c.closePath(); };
-/* Wasser: hinten flach gesehen, dort spiegelt es den Waldrand und den Himmel. Vorn schaut man hinein: Kiesgrund, darüber ein Schimmer Himmel. Dazu Kiesbänke in den Innenbögen, Steine und Seggen */
-function wasser(c, st) {
-  const { h, jahr, s: S } = st, K = KLEID[jahr], wi = jahr === "winter", li = st.ton.L, w = wuerfel(211), L = f => f.map((v, i) => v * Math.min(1, li[i] * .95 + .02)), himmel = mix(h.farben[0], h.farben[1], .45), baum = L(mix(rgb(TIEFE[jahr]), rgb(K.nadel[0]), .4)), { von, bis } = st.bach, H = bis - von, grund = L(wi ? [104, 110, 116] : [128, 116, 84]), m = y => ORT.meter(st, y);
-  const kiesel = (x, y, g, a = 1) => { const k = 104 + w() * 78, F = L([k, k * (.94 + w() * .05), k * (.80 + w() * .12)]); c.globalAlpha = a; c.fillStyle = css(mix(F, [18, 22, 20], .55)); c.beginPath(); c.ellipse(x + g * .12, y + g * .16, g, g * .5, 0, 0, 7); c.fill(); c.fillStyle = css(F); c.beginPath(); c.ellipse(x, y, g, g * .52, (w() - .5) * .3, 0, 7); c.fill(); c.globalAlpha = 1; };
-  /* Kiesbänke: innen im Bogen fällt das Ufer flach ab */
-  const bank = []; for (let y = von + H * .12; y < bis; y += Math.max(.5, m(y) * .008)) { const e = m(y) * .4, b = st.bach(y), k = (st.bach(Math.max(von, y - e)).x + st.bach(Math.min(bis, y + e)).x) / 2 - b.x, v = Math.sign(k), q = klemm(Math.abs(k) / (m(y) * .10)); if (q > .25 && w() < q) bank.push([y, b.x + v * (b.b * .5 + bucht(st, y, v) + (w() ** 1.5 * .30 - .10) * m(y) * q), m(y) * (.012 + .03 * w() ** 2)]); }
-  if (!wi) for (const [y, x, g] of bank) kiesel(x, y, g, .9);
-  c.save(); pfad(c, uferlinie(st, 0)); c.clip();
-  { const G = c.createLinearGradient(0, von, 0, bis); G.addColorStop(0, css(mix(baum, himmel, .62))); G.addColorStop(.35, css(mix(mix(baum, himmel, .70), grund, .16))); G.addColorStop(1, css(mix(mix(baum, himmel, .62), grund, .42))); c.fillStyle = G; c.fillRect(0, von - 6, st.breit, H + 14); }
-  /* Grund: Kiesel, nach hinten verschwinden sie unter der Spiegelung */
-  for (let i = 0; i < 420; i++) { const q = .22 + .78 * w(), y = von + H * q, b = st.bach(y); kiesel(b.x + (w() - .5) * b.b * 1.1, y, m(y) * (.012 + .034 * w() ** 2), .34 * weich(.2, .7, q)); }
-  /* Spiegelung: Himmel in der Mitte, dunkler Wald zum Rand, beides in liegenden Flecken */
-  for (let i = 0; i < 150; i++) { const q = w(), y = von + H * q, b = st.bach(y), d = w() < .34, l = b.b * (.08 + .26 * w()), o = d ? (w() < .5 ? -1 : 1) * (.25 + .3 * w()) : (w() - .5) * .62, g = Math.max(.5, m(y) * (.010 + .022 * w())), G = c.createRadialGradient(0, 0, 0, 0, 0, l); c.save(); c.translate(b.x + o * b.b, y); c.scale(1, g / l); const f = d ? baum : mix(himmel, [255, 255, 255], .38 * (1 - h.nacht)), a = d ? .26 : .60 - .16 * q; G.addColorStop(0, css(f, a)); G.addColorStop(.6, css(f, a * .7)); G.addColorStop(1, css(f, 0)); c.fillStyle = G; c.fillRect(-l, -l, l * 2, l * 2); c.restore(); }
-  /* Schatten der Böschung: links (zur Sonne hin) breit, rechts schmal */
-  c.lineJoin = "round"; for (const [v, liste] of [[-1, [[.30, .12], [.17, .16], [.06, .34]]], [1, [[.12, .10], [.04, .26]]]]) { const U = uferlinie(st, 0, 1, v); for (const [b, a] of liste) { c.strokeStyle = css(L(wi ? [84, 104, 136] : [30, 34, 20]), a); c.lineCap = "butt"; for (let i = 0; i < U.length - 4; i += 4) { const E = U[Math.min(U.length - 1, i + 4)], fl = Math.abs(E[0] - U[i][0]) / (Math.abs(E[1] - U[i][1]) + .01); c.lineWidth = b * m(U[i][1]) * 1.3 * (.22 + .78 / (1 + (fl / 3) ** 2)); c.beginPath(); c.moveTo(...U[i]); for (let k = 1; k < 5 && U[i + k]; k++) c.lineTo(...U[i + k]); c.stroke(); } } }
-  c.restore();
-  if (wi) { c.save(); c.strokeStyle = css(L([240, 246, 253]), .95); c.lineJoin = "round"; for (const v of [-1, 1]) { const U = uferlinie(st, .4 * S, 1, v); for (let i = 0; i < U.length - 4; i += 3) { c.lineWidth = m(U[i][1]) * .055; c.beginPath(); c.moveTo(...U[i]); for (let k = 1; k < 5 && U[i + k]; k++) c.lineTo(...U[i + k]); c.stroke(); } } c.restore(); }
-  /* Steine, im Wasser mit heller Bugwelle */
-  const stein = (x, y, g, nass) => { const k = 96 + w() * 62, F = L([k, k * .98, k * .92]); c.fillStyle = css(L([24, 30, 24]), .35); c.beginPath(); c.ellipse(x + g * .15, y + g * .18, g * 1.15, g * .45, 0, 0, 7); c.fill(); const V = c.createLinearGradient(x - g * .5, y - g * .7, x + g * .5, y + g * .3); V.addColorStop(0, css(mix(F, [255, 252, 240], .28 * (1 - h.nacht)))); V.addColorStop(1, css(mix(F, [20, 26, 24], .5))); c.fillStyle = V; c.beginPath(); c.moveTo(x - g, y + g * .12); c.bezierCurveTo(x - g * .95, y - g * .5, x - g * .3, y - g * .72, x + g * .15, y - g * .62); c.bezierCurveTo(x + g * .8, y - g * .5, x + g, y - g * .1, x + g * .95, y + g * .14); c.quadraticCurveTo(x, y + g * .42, x - g, y + g * .12); c.fill();
-    if (wi || w() < .6) { c.fillStyle = css(L(wi ? [246, 250, 255] : [98, 122, 66]), wi ? .95 : .6); c.beginPath(); c.ellipse(x - g * .05, y - g * .5, g * .6, g * .17, -.05, 0, 7); c.fill(); }
-    if (nass) { c.strokeStyle = css(L([232, 240, 242]), .55); c.lineWidth = Math.max(.5, g * .08); c.beginPath(); c.moveTo(x - g * 1.3, y + g * .42); c.quadraticCurveTo(x - g * 1.1, y + g * .1, x - g * .95, y + g * .12); c.quadraticCurveTo(x, y + g * .48, x + g, y + g * .14); c.quadraticCurveTo(x + g * 1.2, y + g * .16, x + g * 1.45, y + g * .5); c.stroke(); } };
-  const halm = (x, y, l, neig = (w() - .5) * .9, breit = .07) => { const f = L(mix(mix(rgb(K.boden), rgb(K.halm), w()), w() > .55 ? [226, 232, 170] : [38, 64, 40], .12 + w() * .42)); c.strokeStyle = css(f, .95); c.lineWidth = Math.max(.55, l * breit); c.beginPath(); c.moveTo(x, y + 1); c.quadraticCurveTo(x + neig * l * .15, y - l * .75, x + neig * l, y - l * (1 - Math.abs(neig) * .45)); c.stroke(); };
-  /* Segge: Horst aus langen, überhängenden Halmen */
-  const segge = (x, y, l) => { schatten(c, x, y, l * .6, l * .16, .3, "16,26,16"); for (let i = 0; i < 26; i++) halm(x + (w() - .5) * l * .34, y + (w() - .5) * l * .08, l * (.55 + w() * .5), (w() - .5) * 1.7, .035); };
-  c.save(); c.lineCap = "round"; const Z = [];
-  for (let y = von + 1; y < bis; y += Math.max(.35, m(y) * .009)) for (const v of [-1, 1]) { const b = st.bach(y), M = m(y), n = rausch(y / M * 2.3 + v * 7, 71), x = b.x + v * (b.b * .5 + bucht(st, y, v)); if (w() < (wi ? .06 : .9) * weich(.22, .6, n)) Z.push([y, () => halm(x + v * (w() * 1.7 - .3) * M * .07, y + 1, M * (.07 + w() * .17) * (.5 + n * .8))]); if (n > .66 && w() < .016 && !wi) Z.push([y, () => segge(x + v * M * .06, y, M * (.34 + .2 * w()))]); if (w() < .018 && n < .5) Z.push([y, () => stein(x + v * M * .02, y, M * (.05 + .09 * w() ** 2))]); }
-  for (const [q, u, g] of [[.34, .12, .08], [.52, -.2, .10], [.55, .06, .06], [.70, .22, .13], [.735, .06, .07], [.88, -.26, .11]]) { const y = von + H * q, b = st.bach(y); Z.push([y, () => stein(b.x + u * b.b, y, m(y) * g, true)]); }
-  /* Rand des Wasserlochs: feuchte Erde mit Steinen und Seggen, vorn hängt Gras über die Kante. Die Seiten bleiben offen, dort trinken die Tiere */
-  { const T = st.teich, M = m(T.y), X = a => st.bach(T.y + Math.sin(a) * T.ry).x; for (let i = 0; i < T.rx * 1.5; i++) { const a = Math.PI * w(), n = rausch(a * 4.2 + 3, 83), x = X(a) + Math.cos(a) * T.rx * (1.01 + .03 * w()), y = T.y + Math.sin(a) * T.ry * (1.04 + .16 * w()); if (Math.sin(a) > .42 && w() < (wi ? .10 : .95) * weich(.25, .65, n)) Z.push([y + 1, () => halm(x, y + 1, M * (.10 + w() * .20) * (.6 + n * .7))]); }
-    if (!wi) for (const [a, l] of [[1.02, .26], [1.95, .26], [2.40, .34]]) Z.push([T.y + Math.sin(a) * T.ry * 1.1, () => segge(X(a) + Math.cos(a) * T.rx * 1.04, T.y + Math.sin(a) * T.ry * 1.14, M * l)]);
-    for (const [a, g] of [[.95, .11], [1.12, .06], [2.18, .09], [2.75, .07], [-.75, .10], [-.62, .06]]) Z.push([T.y + Math.sin(a) * T.ry * 1.05, () => stein(X(a) + Math.cos(a) * T.rx * 1.02, T.y + Math.sin(a) * T.ry * 1.06, M * g)]); }
-  Z.sort((a, b) => a[0] - b[0]).forEach(z => z[1]()); c.restore();
+/* ---------- Tümpel ---------- */
+/* Eine Mulde mit stehendem Wasser (Form und Lage: SzGrund.wald, st.teich). Von hinten nach vorn: mulde() feuchter Boden und Moos, uferband(hinten) Grassaum mit Farn, Steinen und Seggen,
+   wasser() Spiegelung und Grund, uferband(vorn) Seggen und Steine am vorderen Rand */
+/* Rechnet ein Feld um den Tümpel Punkt für Punkt: f(x, y, Meter quer, Meter tief, Meter bis zum Ufer) → [r, g, b, Deckung] */
+function feld(st, q, f) {
+  const T = st.teich, x0 = Math.floor(T.x - T.rx * 1.45), y0 = Math.floor(T.y - T.ry * 1.9), w = Math.ceil(T.rx * 2.9 * q), h = Math.ceil(T.ry * 3.7 * q), c = leinwand(w, h), z = c.getContext("2d"), bild = z.createImageData(w, h), P = bild.data;
+  for (let j = 0, k = 0; j < h; j++) for (let i = 0; i < w; i++, k += 4) { const x = x0 + (i + .5) / q, y = y0 + (j + .5) / q, F = f(x, y, (x - T.x) / T.m, (y - T.y) / T.m / T.flach, T.tiefe(x, y)); if (!F) continue; P[k] = F[0]; P[k + 1] = F[1]; P[k + 2] = F[2]; P[k + 3] = 255 * F[3]; }
+  z.putImageData(bild, 0, 0); return { c, x: x0, y: y0, b: w / q, h: h / q };
 }
-/* Strömung: feine helle Streifen ziehen mit */
-let zug = null;
-function stroemen(c, t, st) {
-  const { von } = st.bach, H = st.teich.y - st.teich.ry * .4 - von, n = st.handy ? 16 : 34, F = mix(mix(st.h.farben[1], st.h.schein, .35), [255, 255, 255], .5 * (1 - st.h.nacht)); if (!zug) { const w = wuerfel(77); zug = Array.from({ length: 34 }, (_, i) => [i / 34, w(), w(), w()]); } c.save(); c.lineCap = "round"; c.strokeStyle = css(F);
-  for (const [p, a, b, d] of zug.slice(0, n)) { const q = (p + t / (26000 + 12000 * a)) % 1, y = von + H * (.03 + .93 * q), l = H * (.012 + .022 * d), o = (b - .5) * .72; c.globalAlpha = Math.sin(q * Math.PI) ** .5 * (.10 + .26 * a) * (.55 + .45 * Math.sin(t / 520 + p * 40)); c.lineWidth = Math.max(.5, (.5 + .9 * q) * st.s); c.beginPath(); for (let i = 0; i <= 5; i++) { const Y = y + l * i / 5, B = st.bach(Y), X = B.x + o * B.b; i ? c.lineTo(X, Y) : c.moveTo(X, Y); } c.stroke(); }
+/* Feuchter Boden rings ums Wasser: erst Moos, dann dunkle Erde. Die Grenzen fransen aus */
+function mulde(x, st, bo, wi) {
+  const herbst = st.jahr === "herbst", moos = wi ? [206, 218, 232] : herbst ? [116, 112, 48] : [92, 122, 48], erde = wi ? [172, 180, 188] : herbst ? [104, 88, 52] : [98, 92, 58], F = feld(st, 1.5, (X, Y, u, v, d) => {
+    if (d < -1.5 || d > .6) return null; const n = fbm(u * 2.3 + 7, v * 2.3 + 2, 3) - .5, k = fbm(u * 13, v * 13 + 5, 2) - .5, a = weich(-.95, -.18, d + n * .9 + k * .25), e = weich(-.30, .06, d + n * .55 + k * .25 + .06 * weich(1.2, 2.4, Math.abs(u))), h = 1 + k * .5;
+    return [...mix(moos, erde, e).map(q => klemm(q * h, 0, 255)), Math.max(a * (wi ? .5 : .74), e * .96)]; });
+  schatten(x, st.teich.x, st.teich.y, st.teich.rx * 1.35, st.teich.ry * 1.7, wi ? .12 : .30, wi ? "90,112,148" : "30,44,24"); x.drawImage(F.c, F.x, F.y, F.b, F.h);
+}
+/* Halm als schmales Blatt mit heller und dunkler Hälfte: Fuß x, y, Länge l, Neigung n, Überhang u */
+function blattHalm(c, x, y, l, n, u, b, f) {
+  const sx = x + n * l * .45, sy = y - l * (.80 - .10 * Math.abs(n)), ex = x + n * l * (.8 + .5 * u), ey = y - l * (1 - .55 * u * Math.abs(n) - .2 * Math.abs(n)), h = (d, k) => { c.fillStyle = css(k); c.beginPath(); c.moveTo(x - b * d, y); c.quadraticCurveTo(sx - b * d, sy, ex, ey); c.quadraticCurveTo(sx, sy + b * .4, x, y); c.fill(); };
+  h(.5, mix(f, [246, 246, 190], .20)); h(-.5, mix(f, [22, 36, 24], .26));
+}
+/* Seggenhorst: außen überhängend und dunkel, innen aufrecht und hell, unten welke Blätter */
+function horst(c, x, y, l, K, w, jahr) {
+  const wi = jahr === "winter", G = rgb(K.halm), gruen = wi ? [176, 160, 120] : jahr === "herbst" ? [172, 146, 70] : jahr === "sommer" ? [84, 122, 50] : [104, 146, 60], N = wi ? 26 : 46; schatten(c, x, y, l * .62, l * .15, wi ? .22 : .42, wi ? "80,98,130" : "18,28,14");
+  for (let i = 0; i < N; i++) { const t = i / N, n = (w() - .5) * 2 * (1.25 - .6 * t), f = mix(mix(gruen, G, w() * .5), w() < .5 ? [44, 70, 34] : [206, 208, 120], w() * .45), welk = i < N * .22 && !wi; blattHalm(c, x + (w() - .5) * l * .30, y + (w() - .5) * l * .07, l * (welk ? .5 : .62 + .45 * w()), n * (welk ? 1.3 : 1), .3 + w() * .9, Math.max(.7, l * .034), welk ? mix([164, 134, 82], f, w() * .4) : f); }
+}
+/* Uferpunkt bei Winkel a, um r Meter nach außen */
+const amUfer = (st, a, r = 0) => { const T = st.teich, p = T.rand[Math.round((a + Math.PI) / 2 / Math.PI * 360)]; return [p.x + Math.cos(a) * r * T.m, p.y + Math.sin(a) * r * T.m * T.flach]; };
+/* Was am Ufer steht: [Bild, Winkel, Meter nach außen, Höhe in Metern, gespiegelt]. Links und rechts bleibt es offen, dort trinken die Tiere */
+const DINGE = { hinten: [["hasel", -2.02, .75, 1.25], ["farn", -2.42, .42, .72], ["farn2", -1.72, .30, .52], ["stein1", -1.16, .02, .40], ["stein2", -.90, -.02, .22, true], ["farn", -.86, .60, .62, true], ["stein2", -2.62, 0, .20]], vorn: [["stein2", 2.28, .02, .27], ["stein1", 2.02, .10, .15, true], ["stein2", .62, .04, .19, true]] };
+const HORSTE = { hinten: [[-2.80, .12, .34], [-2.22, .06, .52], [-1.95, .03, .40], [-1.50, .05, .56], [-1.36, .10, .42], [-.66, .05, .50], [-.52, .10, .36]], vorn: [[2.62, .05, .34], [2.46, .02, .42], [1.80, .06, .26], [1.20, .05, .24], [.98, .03, .36], [.80, .05, .44]] };
+function uferband(st, neu, K, hinten) {
+  const { s: S, jahr } = st, T = st.teich, wi = jahr === "winter", M = T.m, w = wuerfel(hinten ? 211 : 223), Y = T.rand.map(p => p.y), von = Math.min(...Y), bis = Math.max(...Y), oben = Math.floor((hinten ? von - 1.5 * M : T.y - .7 * M)), un = Math.ceil(hinten ? T.y + .15 * M : bis + .25 * M), hh = un - oben, [c, x] = neu(hh), Z = []; x.translate(0, -oben);
+  /* Grassaum: Die Halme wachsen bis ans Wasser und ein Stück hinein, mal dicht und hoch, mal licht. Keine harte Uferkante */
+  for (const p of T.rand) { if (hinten ? p.a > .22 && p.a < 2.92 : p.a < .22 || p.a > 2.92) continue; const seicht = Math.abs(Math.cos(p.a)) ** 6, dicht = fbm(p.x / M * 1.5 + (hinten ? 2 : 6), p.y / M * 3 + 8, 2); for (let i = 0; i < (wi ? 1 : hinten ? 7 : 5); i++) { if (dicht < .30 + .32 * w() + .22 * seicht) continue; const r = -.10 + .34 * w() ** 1.3, X = p.x + Math.cos(p.a) * r * M + (w() - .5) * 5 * S, y = p.y + Math.sin(p.a) * r * M * T.flach, l = M * (.05 + (hinten ? .26 : .17) * w() ** 1.6 * (.4 + 1.1 * dicht)), f = wi ? mix([176, 160, 120], [228, 232, 238], w() * .6) : mix(mix(rgb(K.halm), [84, 116, 44], jahr === "herbst" ? .15 : .5), w() < .5 ? [44, 64, 30] : [214, 212, 140], w() * .5); Z.push([y, () => blattHalm(x, X, y, l, (w() - .5) * 1.3, .3 + .6 * w(), Math.max(.6, M * .012), f)]); } }
+  const seite = hinten ? "hinten" : "vorn", lage = [];
+  for (const [id, a, r, h, um] of DINGE[seite]) { if (st.held && id === "hasel") continue; const [X, y] = amUfer(st, a, r); Z.push([y, () => { const b = h * M * (/farn/.test(id) ? .9 : id === "hasel" ? .5 : 1.3); schatten(x, X, y, b, b * .16, wi ? .22 : .42, wi ? "80,98,130" : "18,28,14"); baum(x, { x: X, y: y + (/stein/.test(id) ? h * M * .10 : 0), h: h * M, id, um, ding: true }, w); saum(x, X, y, b * 1.3, S * .8, K, w, wi ? 2 : 9); }]); }
+  for (const [a, r, l] of HORSTE[seite]) { const [X, y] = amUfer(st, a, r); Z.push([y, () => horst(x, X, y, l * M, K, w, jahr)]); }
+  Z.sort((a, b) => a[0] - b[0]).forEach(z => z[1]());
+  return { c, h: hh, y: oben, dunst: [.03, .02], tiefe: .92, grund: true, fuss: hinten ? von : bis, ufer: hinten };
+}
+/* Wasser: spiegelt, was dahinter schon gemalt ist (Waldrand, Himmel), und das hintere Ufer. Am Rand und vorn sieht man auf den Grund */
+function* wasser(c, st) {
+  const { h, jahr, s: S, breit: B, wl } = st, T = st.teich, wi = jahr === "winter", q = c.canvas.width / B, L = st.ton.L, li = f => f.map((v, i) => v * Math.min(1, L[i] * .95 + .02)), M = T.m, bis = st.tuempel.bis, lesen = (bild, x, y, b, hh, sx = x * q, sy = y * q) => { const k = leinwand(Math.ceil(b * q), Math.ceil(hh * q)), z = k.getContext("2d", { willReadFrequently: true }); z.drawImage(bild, -sx, -sy); return z.getImageData(0, 0, k.width, k.height); };
+  /* so weit nach oben schauen, dass vorn der Himmel über den Wipfeln liegt */
+  const hoch = Math.min(wl, st.lichtung.hoehe(T.x) * 1.35), k = Math.max(1, hoch / (bis - wl)), x0 = Math.floor(T.x - T.rx * 1.6), bb = Math.ceil(T.rx * 3.2), y0 = Math.floor(wl - (bis - wl) * k - 30 * S), wald = lesen(c.canvas, x0, y0, bb, wl + 6 * S - y0); yield;
+  const e = st.schichten.at(-1), ufer = lesen(e.c, x0, 0, bb, e.h, x0 * q, 0), kante = new Float32Array(bb + 2).fill(T.y); for (const p of T.rand) if (p.a < 0) for (let d = -2; d < 3; d++) { const i = Math.round(p.x - x0) + d; if (i >= 0 && i < kante.length) kante[i] = Math.min(kante[i], p.y); }
+  const punkt = (D, x, y) => { const i = klemm(Math.round((x - x0) * q), 0, D.width - 1), j = Math.round(y); return j < 0 || j >= D.height ? null : (j * D.width + i) * 4; }, oben = h.farben[0], mitte = h.farben[1], unten = h.farben[2];
+  const tief = li(wi ? [40, 50, 54] : [34, 38, 24]), flach = li(wi ? [120, 118, 108] : [112, 92, 56]), eis = li([222, 232, 242]), linse = li(jahr === "herbst" ? [150, 146, 58] : [124, 156, 56]), viel = { fruehling: .5, sommer: 1, herbst: .45, winter: 0 }[jahr];
+  const F = feld(st, q, (x, y, u, v, d0) => {
+    const a = weich(-.02, .20, d0 + .05 * (fbm(u * 9, v * 9, 2) - .5)); if (a <= 0) return null; /* läuft flach aus */ const d = Math.max(0, d0), n = fbm(u * 1.5 + 2, v * 4.2, 2) - .5, f = fbm(u * 5 + 1, v * 17 + 3, 2) - .5, wind = weich(.42, .72, fbm(u * .55 + 3.3, v * 1.2 + 1.7, 2)), g = .35 + wind;
+    const X = x + (n * 5 + f * 5) * S * g, H = (y - wl) * k + (n * 16 + f * 15) * S * g; let R = mix(unten, mix(mitte, oben, .45), klemm(H / hoch)), s = [0, 0, 0, 0];
+    for (const t of [-2.5, 0, 2.5]) { const i = punkt(wald, X, (wl - H + t * S * (.5 + g) - y0) * q); if (i != null) { const A = wald.data[i + 3] / 255; s[0] += wald.data[i] * A; s[1] += wald.data[i + 1] * A; s[2] += wald.data[i + 2] * A; s[3] += A; } } R = R.map((v, i) => v * (1 - s[3] / 3) + s[i] / 3 * .86);
+    const K = kante[klemm(Math.round(X - x0), 0, bb)], i = punkt(ufer, X, (K - (y - K) * 1.05 - f * 5 * S - e.y) * q); if (i != null && ufer.data[i + 3] > 8) { const A = ufer.data[i + 3] / 255 * .92; R = R.map((v, j) => v * (1 - A) + ufer.data[i + j] * .74 * A); }
+    /* Grund mit versunkenem Laub, zum Rand hin heller */
+    const lb = fbm(u * 11 + 4, v * 11 + 8, 2), G = mix(mix(flach, tief, weich(0, .62, d)), flach, lb > .60 ? .45 : 0), durch = weich(0, .5, d + n * .1), sicht = .30 + .56 * durch - .10 * weich(-.2, 1.2, v); let C = mix(G, R, sicht);
+    C = mix(C, mix(R, [255, 255, 255], .35 * (1 - h.nacht)), .22 * wind * weich(.08, .3, f) * durch);
+    /* Unter dem hinteren Gras liegt ein weicher Schatten */
+    C = C.map(z => z * (1 - .26 * (1 - weich(.05, .42, d)) * weich(.35, -.35, v)));
+    if (viel) { const m = weich(.50, .66, fbm(u * 1.15 + 8.4, v * 1.5 + 2.2, 2) + .16 * (1 - weich(.1, .6, d)) - .10) * viel, t = fbm(u * 34, v * 34, 1); if (t < m * .72) C = mix(C, linse.map(z => z * (.82 + .5 * t)), .9); }
+    if (wi) { const m = 1 - weich(.34, .62, d + n * .7 + f * .12); C = mix(C, eis.map(z => z * (.90 + .16 * lb)), m * (.62 + .3 * (1 - weich(0, .3, d)))); C = mix(C, eis, .5 * weich(.05, 0, Math.abs(m - .5) - .1) * .6); }
+    return [...C, a]; }); yield;
+  c.drawImage(F.c, F.x, F.y, F.b, F.h);
+  /* Laub auf dem Wasser */
+  const w = wuerfel(77), LB = LAUB[jahr].map(rgb), n = { fruehling: 7, sommer: 5, herbst: 64, winter: 0 }[jahr]; for (let i = 0; i < n; i++) { const x = T.x + (w() - .5) * 2 * T.rx, y = T.y + (w() - .5) * 2 * T.ry, d = T.tiefe(x, y), g = M * (.022 + .02 * w()); if (d < .06 || w() < weich(.2, 1.1, d) * .7) continue; c.save(); c.translate(x, y); c.fillStyle = css(li([20, 24, 16]), .4); c.beginPath(); c.ellipse(g * .15, g * .35, g, g * .4, 0, 0, 7); c.fill(); c.scale(1, .42); c.rotate(w() * 6); c.fillStyle = css(li(mix(LB[Math.floor(w() * LB.length)], [250, 220, 150], w() * .25))); c.beginPath(); c.moveTo(-g, 0); c.quadraticCurveTo(0, -g * .95, g, 0); c.quadraticCurveTo(0, g * .95, -g, 0); c.fill(); c.restore(); }
+}
+/* Stehendes Wasser lebt nur leise: Lichtstreifen kommen und gehen, ab und zu läuft ein kleiner Ring auseinander */
+let glanz = null;
+function glitzern(c, t, st) {
+  if (st.jahr === "winter") return; const T = st.teich; if (glanz?.T !== T) { const w = wuerfel(77), L = []; for (let i = 0; i < 400 && L.length < (st.handy ? 9 : 18); i++) { const x = T.x + (w() - .5) * 1.7 * T.rx, y = T.y + (w() - .35) * 1.2 * T.ry, l = T.m * (.05 + .11 * w()); if (Math.min(T.tiefe(x - l, y), T.tiefe(x + l, y)) > .16) L.push([x, y, l, w()]); } glanz = { T, L }; } if (!glanz.L.length) return;
+  c.save(); c.lineCap = "round"; c.strokeStyle = css(mix(mix(st.h.farben[1], st.h.schein, .35), [255, 255, 255], .5 * (1 - st.h.nacht))); c.lineWidth = Math.max(.5, .7 * st.s);
+  for (const [x, y, l, p] of glanz.L) { const a = Math.sin(t / (2600 + 1500 * p) + p * 40); if (a < .1) continue; const X = x + Math.sin(t / 7000 + p * 9) * l * .4; c.globalAlpha = a * .22; c.beginPath(); c.moveTo(X - l * a, y); c.quadraticCurveTo(X, y + .8 * st.s, X + l * a, y); c.stroke(); }
+  { const D = 9000, n = Math.floor(t / D), u = t % D / 2600, [x, y] = glanz.L[n * 7 % glanz.L.length]; if (u < 1) for (const v of [0, .28]) { const r = (u - v) * T.m * .30; if (r <= 0) continue; c.globalAlpha = .34 * (1 - u); c.beginPath(); c.ellipse(x, y, r, r * T.flach * 1.2, 0, 0, 7); c.stroke(); } }
   c.restore();
 }
 
@@ -155,12 +184,75 @@ const tagNr = d => Math.floor(d / 864e5) % 1000;
 function weichzeichnen(c, n) { for (let i = 0; i < n; i++) { const k = leinwand(c.width / 2, c.height / 2), x = k.getContext("2d"); x.imageSmoothingQuality = "high"; x.drawImage(c, 0, 0, k.width, k.height); c = k; } return c; }
 /* Je Bild: Strahlen atmen, Nebel zieht. Beides liegt hinter den Tieren vorn und bleibt am Handy in der Landschaft */
 function bild(c, t, st, B) {
-  const { breit: W, hoch, wl, s: S } = st, D = hoch - wl; if (!B) t = 4000; stroemen(c, t, st);
+  const { breit: W, hoch, wl, s: S } = st, D = hoch - wl; if (!B) t = 4000; glitzern(c, t, st);
   if (nebel) { const x = nebel.l.getContext("2d"); x.globalCompositeOperation = "source-over"; x.clearRect(0, 0, 512, 128); for (const [v, k, r] of [[90000, .8, 1], [61000, .6, -1]]) { const u = (t / v % 1) * 512, X = r > 0 ? -u : u - 512; x.globalAlpha = k; x.drawImage(nebel.c, X, 0); x.drawImage(nebel.c, X + 512, 0); } x.globalAlpha = 1; x.globalCompositeOperation = "destination-in"; x.drawImage(nebel.maske, 0, 0); c.save(); c.globalAlpha = Math.min(1, nebel.k * .95); c.imageSmoothingQuality = "high"; c.drawImage(nebel.l, 0, wl - 78 * S, W, 78 * S + D * .36); c.restore(); }
   if (strahl) { c.save(); c.globalCompositeOperation = "screen"; c.globalAlpha = .78 + .22 * Math.sin(t / 5200); c.drawImage(strahl, 0, 0, W, hoch); c.restore(); }
 }
 const weg = () => { strahl = nebel = null; };
 /* Höhe eines Dings in Metern über seinem Fuß, so wie es auf dem Blatt steht */
 const anker = id => { const f = blatt?.f[id]; return f && f[5] / f[6]; };
-return { NAH, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
+
+/* ---------- Wege der Tiere ---------- */
+/* Gerechnet wird in der Bodenebene: quer in Bildpunkten, in die Tiefe TIEF je Bildpunkt */
+const TIEF = 4, BREIT = { farn: .75, farn2: .9, busch: .8, hasel: .5, fichte3: .3, stein1: .85, stein2: .9, stubben: .9, liegend: 2.6 };
+let feldvon = null, zuletztWeg = {};
+/* Alles, was auf der Lichtung im Weg steht: Farne, Büsche, Steine, Stämme, der Tümpel. b: halbe Breite am Boden, t: halbe Tiefe in Bildpunkten */
+function hindernisse(st) {
+  if (feldvon?.st === st.lichtung) return feldvon.H; const W = st.lichtung, T = st.teich, H = [{ x: T.x, y: T.y, b: T.rx * 1.03, t: T.ry * 1.05, teich: 1 }], dazu = (o, b, k = .28) => H.push({ x: o.x, y: o.y, b, t: Math.max(2 * st.s, b * k) });
+  for (const b of [...W.mitte, ...W.nah]) dazu(b, b.h * (BREIT[b.id] || .035)); for (const s of ["hinten", "vorn"]) for (const [id, a, r, h] of DINGE[s]) { if (st.held && id === "hasel") continue; const [x, y] = amUfer(st, a, r); dazu({ x, y }, h * T.m * BREIT[id]); }
+  for (const p of window.SzPflanzen?.hohe?.(st) || []) dazu(p, p.h * .32); feldvon = { st: W, H, K: new Map() }; return H;
+}
+/* Abstand zum Hindernis: unter 1 stünde ein Tier der Länge l darin */
+const drin = (h, x, y, l) => { const a = (x - h.x) / (h.b + l * .30), b = (y - h.y) / (h.t + l * .045 + 1); return Math.sqrt(a * a + b * b); };
+/* Der nächste freie Platz neben Farn, Stein und Wasser */
+function frei(st, x, y, l) { for (let n = 0; n < 6; n++) { const h = hindernisse(st).find(h => drin(h, x, y, l) < 1); if (!h) break; const q = Math.max(.05, drin(h, x, y, l)), dx = (x - h.x) || 1, dy = y - h.y; /* lieber nach vorn oder zur Seite heraus als dahinter */ x = h.x + dx / q * 1.04; y = h.y + dy / q * 1.04; }
+  const gut = (x, y) => y > st.lichtung.kante(x) + 2 && y < st.boden(x) - 5 * st.s && !hindernisse(st).some(h => drin(h, x, y, l) < 1); if (gut(x, y)) return [x, y];
+  /* zwischen zwei Farnen eingeklemmt oder aus der Lichtung geschoben: in wachsenden Ringen suchen */
+  for (let d = 8; d < st.breit * .5; d += 8) for (let i = 0; i < 16; i++) { const a = (i & 1 ? -1 : 1) * (i + 1 >> 1) * Math.PI / 8 + (x < st.breit / 2 ? 0 : Math.PI), u = klemm(x + Math.cos(a) * d, st.breit * .1, st.breit * .9), v = y + Math.sin(a) * d / TIEF; if (gut(u, v)) return [u, v]; } return [x, y]; }
+/* Weg von a nach b: sucht sich einen Bogen um alles herum und schlendert dabei, saat bestimmt, wo entlang. l(y): Länge des Tiers in Bildpunkten, blick: Richtung am Anfang (Bogenmaß, 0 rechts, π/2 zu uns).
+   Liefert Punkte { x, y, phi } in gleichen Abständen der Bodenebene, eng: engster Bogen in Tierlängen */
+function pfad(st, a, b, l, saat, blick) {
+  const B = st.breit, D = st.hoch - st.wl, w = wuerfel(saat), lm = l((a[1] + b[1]) / 2), H = hindernisse(st).map(h => ({ ...h, k: Math.min(1, drin(h, ...a, l(a[1])) * .96, drin(h, ...b, l(b[1])) * .96) })), Z = H.filter(h => h.k > .05), innen = (x, y) => { const L = l(y); let d = 9; for (const h of Z) { if (Math.abs(x - h.x) > (h.b + L * .3) * 1.4 || Math.abs(y - h.y) > (h.t + L * .045 + 1) * 1.4) continue; const q = drin(h, x, y, L) / h.k; if (q < d) d = q; } return d; };
+  const weit = Math.hypot(b[0] - a[0], (b[1] - a[1]) * TIEF), gerade = () => { const n = Math.ceil(weit / 10); for (let i = 1; i < n; i++) if (innen(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n) < 1) return false; return true; }; let P = [a, b]; const kennung = [a, b, saat].join(), alt = zuletztWeg.k === kennung ? zuletztWeg.P : null;
+  if (!alt && (weit > lm * 2.2 || !gerade())) {
+    /* Raster über der Lichtung, billigster Weg. Hügel im Preis machen jeden Weg anders */
+    const c = Math.max(11, B / 72), x0 = Math.min(-c, a[0], b[0]) - c, nx = Math.ceil((Math.max(B + c, a[0], b[0]) + c - x0) / c) + 1, y0 = st.wl, ny = Math.ceil(D * .92 * TIEF / c) + 1, X = i => x0 + i * c, Y = j => y0 + j * c / TIEF, zu = p => [klemm(Math.round((p[0] - x0) / c), 0, nx - 1), klemm(Math.round((p[1] - y0) * TIEF / c), 0, ny - 1)];
+    const ph = Array.from({ length: 9 }, () => w() * 6.28), f = .7 + .5 * w(), preis = new Float32Array(nx * ny), berg = (x, z) => { x *= f / lm; z *= f / lm; return .5 + .5 * Math.sin(x * .9 + ph[0] + Math.sin(z * .5 + ph[1])) * Math.sin(z * .8 + ph[2] + Math.sin(x * .6 + ph[3])); };
+    const kosten = k => { if (preis[k]) return preis[k]; const x = X(k % nx), y = Y(Math.floor(k / nx)), q = innen(x, y), ka = st.lichtung.kante(x) + D * .015, bo = st.boden(x) - 9 * st.s; return preis[k] = 1 + 2.6 * berg(x, y * TIEF) + (q < 1 ? 40 + 160 * (1 - q) : q < 1.35 ? 2.5 : 0) + (y < ka ? 14 : 0) + (y > bo ? 40 : 0); };
+    const [ax, ay] = zu(a), [bx, by] = zu(b), S = ay * nx + ax, E = by * nx + bx, G = new Float32Array(nx * ny).fill(1e9), von = new Int32Array(nx * ny).fill(-1), Q = [[0, S]], rein = (p, k) => { let i = Q.length; Q.push(null); while (i) { const o = i - 1 >> 1; if (Q[o][0] <= p) break; Q[i] = Q[o]; i = o; } Q[i] = [p, k]; }, raus = () => { const t = Q[0], e = Q.pop(); if (Q.length) { let i = 0; for (;;) { let k = 2 * i + 1; if (k >= Q.length) break; if (k + 1 < Q.length && Q[k + 1][0] < Q[k][0]) k++; if (Q[k][0] >= e[0]) break; Q[i] = Q[k]; i = k; } Q[i] = e; } return t; };
+    G[S] = 0; while (Q.length) { const [p, k] = raus(); if (k === E) break; const i = k % nx, j = (k - i) / nx, g = G[k]; if (p > g + Math.hypot(i - bx, j - by) * 1.001 + .01) continue; for (let u = -1; u < 2; u++) for (let v = -1; v < 2; v++) { const I = i + u, J = j + v; if (!u && !v || I < 0 || J < 0 || I >= nx || J >= ny) continue; const n = J * nx + I, s = g + (u && v ? 1.414 : 1) * (kosten(n) + kosten(k)) / 2; if (s < G[n]) { G[n] = s; von[n] = k; rein(s + Math.hypot(I - bx, J - by), n); } } }
+    const L = []; for (let k = von[E]; k >= 0 && k !== S; k = von[k]) L.push([X(k % nx), Y(Math.floor(k / nx))]); P = [a, ...L.reverse(), b];
+  }
+  /* gleichmäßig teilen, weich ziehen, aus den Hindernissen schieben */
+  const teile = (P, h) => { const O = [P[0]]; let rest = h; for (let i = 1; i < P.length; i++) { let [x, y] = P[i - 1]; const [u, v] = P[i]; let d = Math.hypot(u - x, (v - y) * TIEF); while (d >= rest) { const q = rest / d; x += (u - x) * q; y += (v - y) * q; O.push([x, y]); d -= rest; rest = h; } rest -= d; } const e = P.at(-1), z = O.at(-1); if (O.length > 1 && Math.hypot(e[0] - z[0], (e[1] - z[1]) * TIEF) < h * .5) O.pop(); O.push(e); return O; };
+  const h0 = Math.max(3, lm * .07), h = Math.max(1.4, lm * .07); P = teile(P, h0); const zieh = n => { for (let k = 0; k < n; k++) { let v = P[0]; for (let i = 1; i < P.length - 1; i++) { const p = P[i], q = [(v[0] + 2 * p[0] + P[i + 1][0]) / 4, (v[1] + 2 * p[1] + P[i + 1][1]) / 4]; v = p; P[i] = q; } } }, schieb = (v = 1) => { for (let i = 1; i < P.length - 1; i++) { const [x, y] = P[i], L = l(y) * v; for (const o of Z) { if (Math.abs(x - o.x) > o.b + L * .3 || Math.abs(y - o.y) > o.t + L * .045 + 1) continue; const q = drin(o, x, y, L) / o.k; if (q < 1) P[i] = [o.x + (P[i][0] - o.x) / Math.max(q, .1), o.y + (P[i][1] - o.y) / Math.max(q, .1)]; } } };
+  if (alt) P = alt; else { zieh(90); for (let i = 0; i < 4; i++) { schieb(); zieh(8); } P = teile(P, h); zuletztWeg = { k: kennung, P }; }
+  /* Das Tier folgt dem Weg wie an einer kurzen Leine und dreht sich dabei nur so schnell, wie es ein Körper seiner Länge kann */
+  const O = [], n = P.length, vor = Math.max(2, Math.round(lm * .55 / h)); let [x, y] = a, phi = blick ?? Math.atan2((P[Math.min(n - 1, vor)][1] - y) * TIEF, P[Math.min(n - 1, vor)][0] - x), i = 0, dr = 0; O.push({ x, y, phi });
+  for (let k = 0; k < n * 2 + 60; k++) { while (i < n - 1 && Math.hypot(P[i][0] - x, (P[i][1] - y) * TIEF) < vor * h) i++; const [u, v] = P[i], d = Math.hypot(b[0] - x, (b[1] - y) * TIEF); if (i === n - 1 && d < h * 1.2) break; const rund = z => z - 6.28318 * Math.round(z / 6.28318), e = rund(Math.atan2((v - y) * TIEF, u - x) - phi), max = h / l(y) / .42; if (i === n - 1 && d < lm * .8 && Math.abs(e) > 1.3) break; dr += (klemm(e * .30, -max, max) - dr) * .35; phi += dr; x += Math.cos(phi) * h; y += Math.sin(phi) * h / TIEF; O.push({ x, y, phi }); }
+  /* genau ankommen: Der kleine Rest verteilt sich über das letzte Stück */
+  const z = O.at(-1), ex = b[0] - z.x, ey = b[1] - z.y, m = Math.min(O.length - 1, Math.ceil(lm * 2.5 / h)); for (let k = 0; k < m; k++) { const q = 1 - k / m, g = q * q * (3 - 2 * q), p = O[O.length - 1 - k]; p.x += ex * g; p.y += ey * g; }
+  /* Hat es in der Kurve doch etwas gestreift, rückt der Weg dort noch einmal heraus. Danach stimmen die Richtungen neu */
+  P = O.map(p => [p.x, p.y]); if (O.some(p => innen(p.x, p.y) < .97)) { for (let i = 0; i < 6; i++) { schieb(); zieh(3); } schieb(); for (let i = 0; i < 3; i++) { schieb(.1); zieh(1); } schieb(.1);
+    /* Spitzkehren, die beim Schieben entstanden sind, fallen weg */
+    for (let k = 0; k < 4; k++) P = P.filter((p, i) => !i || i === P.length - 1 || (p[0] - P[i - 1][0]) * (P[i + 1][0] - p[0]) + (p[1] - P[i - 1][1]) * (P[i + 1][1] - p[1]) * TIEF * TIEF > 0); P = teile(P, h); }
+  { const N = P.length, p0 = O[0].phi; O.length = N; O[0] = { phi: p0 }; const W = P.map((p, i) => { const u = P[Math.max(0, i - 3)], v = P[Math.min(N - 1, i + 3)]; return Math.atan2((v[1] - u[1]) * TIEF, v[0] - u[0]); }); let ph = O[0].phi; for (let i = 0; i < N; i++) { const e = W[i] - ph, d = e - 6.28318 * Math.round(e / 6.28318); ph += i < 5 ? d * i / 5 : klemm(d, -.7, .7); O[i] = { x: P[i][0], y: P[i][1], phi: ph }; } }
+  return { P: O, h };
+}
+/* So groß steht ein Ding auf dem Blatt: links, rechts, hoch als Vielfache seiner Höhe */
+const umriss = b => { const f = blatt?.f[b.id]; if (!f) return [.5, .5, 1]; const l = f[4] / f[5], r = (f[2] - f[4]) / f[5]; return b.um ? [r, l, 1] : [l, r, 1]; };
+/* Auf einer Ebene stehen Dinge in verschiedener Tiefe. Über das Tier (Kasten x, o, w breit bis u, Fuß y) legt sich nur, was näher ist: Hinter einem Farn läuft es vorbei, vor ihm auch.
+   Liefert false für Ebenen ohne einzelne Dinge, dann liegt die ganze Ebene davor */
+function vorTier(c, st, e, x, o, w, u, y) {
+  const W = st.lichtung, L = e.fuss === W.fuss ? W.mitte : e.fuss === W.fussNah ? W.nah : null; if (!L) return false; let n = 0; c.save(); c.beginPath();
+  for (const b of L) { if (b.y <= y) continue; const [l, r] = umriss(b), h = b.h, a = b.x - l * h, z = b.x + r * h, f = b.y + 8 * st.s; if (z < x || a > x + w || b.y - h > u || f < o) continue; n++;
+    if (b.ding && b.id !== "fichte3") c.rect(a, b.y - h * 1.02, z - a, f - b.y + h * 1.02); else if (/^fichte/.test(b.id)) { c.moveTo(b.x, b.y - h * 1.05); c.lineTo(z + 3, b.y - h * .06); c.lineTo(b.x + h * .08, f); c.lineTo(b.x - h * .08, f); c.lineTo(a - 3, b.y - h * .06); c.closePath(); } else { c.rect(a, b.y - h * 1.02, z - a, h * .80); c.rect(b.x - h * .055, b.y - h * .3, h * .11, f - b.y + h * .3); } }
+  if (n) { c.clip(); const q = e.c.width / st.breit, a = Math.max(o, e.y), b = Math.min(u, e.y + e.h); if (b > a) c.drawImage(e.c, x * q, (a - e.y) * q, w * q, (b - a) * q, x, a, w, b - a); } c.restore(); return true;
+}
+/* Für Vögel zu Fuß: die Ecken eines Wegs außen herum, null heißt, geradeaus ist frei. Kleine Vögel dürfen unter die Wedel, nur nicht mitten hindurch */
+function ecken(st, a, b, l) {
+  const H = hindernisse(st), klar = (p, q) => { const n = Math.ceil(Math.hypot(q[0] - p[0], (q[1] - p[1]) * TIEF) / 9), k = H.map(h => Math.min(.97, drin(h, ...a, l) * .96, drin(h, ...b, l) * .96)); for (let i = 1; i < n; i++) for (let j = 0; j < H.length; j++) if (drin(H[j], p[0] + (q[0] - p[0]) * i / n, p[1] + (q[1] - p[1]) * i / n, l) < k[j]) return false; return true; }; if (klar(a, b)) return null;
+  const P = pfad(st, a, b, () => l, 1 + Math.abs(Math.round(a[0] * 31 + b[0] * 17 + b[1]))).P.map(p => [p.x, p.y]), L = []; let i = 0; while (i < P.length - 1) { let k = Math.min(P.length - 1, i + 1); for (let j = P.length - 1; j > i + 1; j -= Math.max(1, Math.floor(P.length / 40))) if (klar(P[i], P[j])) { k = j; break; } L.push(P[k]); i = k; } return L.filter((p, i) => i === L.length - 1 || Math.abs(p[0] - (L[i - 1] || a)[0]) > 5);
+}
+return { NAH, TIEF, pfad, ecken, vorTier, drin, frei, hindernisse, umriss, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
 })();

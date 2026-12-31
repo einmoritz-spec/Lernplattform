@@ -106,7 +106,7 @@ function setzen(s) {
         const fuss = FUSS(t.a.h) * S, land = x => Math.max(s.boden(x - fuss), s.boden(x), s.boden(x + fuss)) + (s.meer ? 7 : 5) * S, tief = x => vorn(x) + (s.held ? (wiese ? 0 : -14) : 2);
         if (!wiese) for (let k = 0; k < 90 && land(x) > Math.min(y, tief(x)); k++) x += x < B / 2 ? -2 : 2; if (x < 2 || x > B - 2) continue; y = klemm(y, land(x), Math.max(land(x), tief(x)));
       }
-      if (!weit && wiese && s.weg) { const p = s.weg(y); if (Math.abs(x - p.x) < p.b * .5 + 5 * S) continue; }
+      if (!weit && wiese && s.weg) { const p = s.weg(y); if (p && Math.abs(x - p.x) < p.b * .5 + 5 * S) continue; }
       if (!weit && wiese && t.a.h > 45 && s.sitze?.some(z => Math.abs(z.x - x) < 12 * S)) continue;
       const g = weit ? .2 + .72 * klemm((y - s.wl) / (H - s.wl)) : .82 + .3 * klemm((y - s.boden(x)) / Math.max(20, H - s.boden(x))), p = { t, x, y, r, nei, h: PX(t.a.h) * S * g * kl, von: t.von + f * (t.a.staffel ?? D * .42), weit, ph: w() * 6, v: 0, aus: 0, leer: 0 }; p.bis = t.a.staffel != null ? t.bis - (1 - f) * t.a.staffel : p.von + D * .58; if (zustand(t, p, d)) aus.push(p);
     }
@@ -212,5 +212,7 @@ async function portraet(ziel, id, stufe = "bluete") {
 }
 window.Sammlung?.quelle?.("pflanze", { ART, treffer, portraet });
 if (window.StartVorab?.mit?.("blumen")) verzeichnis().catch(() => { });
-return { ART, geladen, vorab, hole, einzeln, stufe, gross, lage3d, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.filter(p => p.bild).map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
+/* Hohe Stauden und Farne auf der Fläche, um die Tiere herumlaufen. Steht schon vor dem Malen fest */
+const hohe = s => setzen(s).filter(p => p.weit && p.h > 26 * klemm(s.s, .7, 1.25) && p.t.a.h > 60).map(p => ({ x: p.x, y: p.y, h: p.h }));
+return { ART, hohe, geladen, vorab, hole, einzeln, stufe, gross, lage3d, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.filter(p => p.bild).map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
 })();
