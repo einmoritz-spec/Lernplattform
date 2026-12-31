@@ -307,7 +307,7 @@ function leben(art, wahl = {}) {
   function schritt(dt) {
     T += dt; fahrt = 0; for (const n of NULL) Z[n] = 0; Z.halt = 1;
     if (F1) fliege(dt); else { if (!tat || T - t0 > tat.dauer) waehle(); if (F1) fliege(0); }
-    const x = tat && !F1 ? tat : null; if (x) { Z.kd = Z.kn = Z.kr = null; x.tu(T - t0, x.dauer); }
+    if (H.posen) H.posen = null; /* Zustoßen meldet nur die laufende Tätigkeit */ const x = tat && !F1 ? tat : null; if (x) { Z.kd = Z.kn = Z.kr = null; x.tu(T - t0, x.dauer); }
     if (Z.kd == null) Z.kd = blick.kd; if (Z.kn == null) Z.kn = blick.kn; if (Z.kr == null) Z.kr = blick.kr;
     /* der Rumpf folgt dem Blick ein wenig und ganz langsam, die Füße bleiben stehen */
     if (!F1) { Z.gier += klemm(Z.kd, -1, 1) * .07; Z.nick += .010 * sin(T * .61) + .006 * sin(T * 1.13); Z.sz += .10 * sin(T * .47); }
