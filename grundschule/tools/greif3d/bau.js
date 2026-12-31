@@ -6,8 +6,8 @@ const kugel = (p, m, r, w = 0) => { const x = p[0] - m[0], y = p[1] - m[1], c = 
 const kegel = (p, a, b, r0, r1) => { const ab = V.p(b, a, -1), q = V.p(p, a, -1), t = klemm(V.k(q, ab) / V.k(ab, ab)); return [V.l(V.p(q, ab, -t)) - mi(r0, r1, t), t]; };
 const weich = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 /* Rumpf aus Ellipsenscheiben entlang der Achse. ACHSE: [x, y, oben, unten, seitlich]. lage(p): nächste Stelle, u 0 Schwanzansatz bis Ende Hinterkopf */
-function achse(ACHSE) {
-  const N = 90, S = [...Array(N + 1)].map((_, i) => { const u = i / N * (ACHSE.length - 1), a = kurve(ACHSE, u), b = kurve(ACHSE, Math.min(ACHSE.length - 1, u + .01)), c = kurve(ACHSE, Math.max(0, u - .01)), t = V.e([b[0] - c[0], b[1] - c[1], 0]); return { u, c: a, t, n: [-t[1], t[0], 0] }; });
+function achse(ACHSE, N = 90) {
+  const S = [...Array(N + 1)].map((_, i) => { const u = i / N * (ACHSE.length - 1), a = kurve(ACHSE, u), b = kurve(ACHSE, Math.min(ACHSE.length - 1, u + .01)), c = kurve(ACHSE, Math.max(0, u - .01)), t = V.e([b[0] - c[0], b[1] - c[1], 0]); return { u, c: a, t, n: [-t[1], t[0], 0] }; });
   const rumpf = p => { let d = 1e9; for (const s of S) { const x = p[0] - s.c[0], y = p[1] - s.c[1], a = x * s.t[0] + y * s.t[1]; if (Math.abs(a) > 7 && d < 3) continue; const b = x * s.n[0] + y * s.n[1], rb = b > 0 ? s.c[2] : s.c[3], rz = s.c[4], ra = Math.min(rb, rz) * .8, k0 = Math.hypot(a / ra, b / rb, p[2] / rz), k1 = Math.hypot(a / ra ** 2, b / rb ** 2, p[2] / rz ** 2), e = k1 < 1e-6 ? -ra : k0 * (k0 - 1) / k1; if (e < d) d = e; } return d; };
   const lage = p => { let b = null, d = 1e9; for (const s of S) { const e = (p[0] - s.c[0]) ** 2 + (p[1] - s.c[1]) ** 2 - .5 * s.c[2]; if (e < d) { d = e; b = s; } } return b; };
   return { rumpf, lage };
@@ -21,7 +21,7 @@ function feld(genau, KISTE, RH = .3) {
   return { feld: f, normal };
 }
 /* Halsbogen in Ruhe, t 0 am Rumpf, 1 am Schädel, aus SK.HALS_A, HALS_TA, HALS_H, HALS_TH */
-const bogen = SK => t => { const A = SK.HALS_A, H = SK.HALS_H, l = Math.hypot(H[0] - A[0], H[1] - A[1]) / 3, P = [A, [A[0] + SK.HALS_TA[0] * l, A[1] + SK.HALS_TA[1] * l], [H[0] - SK.HALS_TH[0] * l, H[1] - SK.HALS_TH[1] * l], H], a = 1 - t; return [0, 1].map(i => a * a * a * P[0][i] + 3 * a * a * t * P[1][i] + 3 * a * t * t * P[2][i] + t * t * t * P[3][i]); };
+const bogen = SK => t => { const A = SK.HALS_A, H = SK.HALS_H, l = Math.hypot(H[0] - A[0], H[1] - A[1]) * (SK.HALS_GRIFF || 1 / 3), P = [A, [A[0] + SK.HALS_TA[0] * l, A[1] + SK.HALS_TA[1] * l], [H[0] - SK.HALS_TH[0] * l, H[1] - SK.HALS_TH[1] * l], H], a = 1 - t; return [0, 1].map(i => a * a * a * P[0][i] + 3 * a * a * t * P[1][i] + 3 * a * t * t * P[2][i] + t * t * t * P[3][i]); };
 /* Netze für Schnabel, Lippen, Lider: M { P, N, C, K, D } wird gefüllt. K Knochen (ganz plus Anteil am nächsten), zu(i) Punkt, von dem die Normale wegzeigt */
 const gitter = M => (P, w, farbe, kn, zu) => { const o = M.P.length, h = P.length / w, N = P.map(() => [0, 0, 0]), D = []; for (let i = 0; i < h - 1; i++) for (let j = 0; j < w - 1; j++) { const a = i * w + j; D.push(a, a + 1, a + w, a + 1, a + w + 1, a + w); } for (let i = 0; i < D.length; i += 3) { const [a, b, c] = [D[i], D[i + 1], D[i + 2]], n = V.x(V.p(P[b], P[a], -1), V.p(P[c], P[a], -1)); for (const q of [a, b, c]) N[q] = V.p(N[q], n); } P.forEach((p, i) => { let n = V.e(N[i]); if (V.k(n, V.p(p, zu(i), -1)) < 0) n = V.m(n, -1); M.P.push(p); M.N.push(n); M.C.push(farbe(p, i)); M.K.push(Array.isArray(kn) ? kn[i] : kn); }); D.forEach(x => M.D.push(x + o)); };
 /* fester Zufall je Nummer, -1 bis 1 */
