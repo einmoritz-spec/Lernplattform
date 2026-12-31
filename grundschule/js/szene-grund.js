@@ -378,31 +378,31 @@ const FARBE = /*FARBE*/{
   see: {
     fruehling: [["#808f8d","#808f8d"],["#536a4b","#536a4b"],["#497734","#425d2b"],["#688641","#688641"],["#5e812c","#517326"]],
     sommer: [["#708084","#708084"],["#485d4a","#485d4a"],["#274929","#32452b"],["#5f7441","#5f7441"],["#617233","#52642c"]],
-    herbst: [["#8e928f","#8e928f"],["#69634f","#69634f"],["#6e5e2e","#61422b"],["#7d7341","#7d7341"],["#7c7237","#685f2c"]],
+    herbst: [["#87919a","#87919a"],["#786650","#786650"],["#876b2f","#693f2b"],["#83793f","#83793f"],["#7d7137","#685e2c"]],
     winter: [["#a7bdb9","#a7bdb9"],["#7e8f8b","#7e8f8b"],["#4f6056","#5f665f"],["#a0ada0","#a0ada0"],["#b3bda7","#baccc3"]],
   },
   wiese: {
     fruehling: [["#899797","#899797"],["#637b5b","#637b5b"],["#577d4f","#416224"],["#7b9762","#7b9762"],["#658833","#5b7f2e"],["#89aa53","#4e741b"]],
     sommer: [["#78888c","#78888c"],["#586d5a","#586d5a"],["#446149","#263d1f"],["#628352","#628352"],["#65763a","#5f7035"],["#849953","#5b642e"]],
-    herbst: [["#959a98","#959a98"],["#7c7460","#7c7460"],["#777c4d","#633b21"],["#928251","#928251"],["#7e743a","#786f38"],["#9a9053","#70632b"]],
+    herbst: [["#8d98a3","#8d98a3"],["#8e7762","#8e7762"],["#8d8d4f","#713a21"],["#928251","#928251"],["#7e733a","#7e6d37"],["#9c954e","#705e2d"]],
     winter: [["#acc1be","#acc1be"],["#8c9d99","#8c9d99"],["#57695e","#5f675e"],["#a3afb7","#a3afb7"],["#a0a790","#c2d3ca"],["#d6edea","#a0a282"]],
   },
   kueste: {
     fruehling: [["#c7ba98","#c7ba98"],["#889567","#889567"],["#b5b287","#e6d2b6"]],
     sommer: [["#cabb93","#cabb93"],["#839166","#839166"],["#b3b184","#ecd5b1"]],
-    herbst: [["#beaa89","#beaa89"],["#988961","#988961"],["#bea980","#d5c0a3"]],
+    herbst: [["#cdb485","#cdb485"],["#a38353","#a38353"],["#cbb37b","#e3caa2"]],
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
   wald: {
     fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#5a7046","#4c5e43"],["#9fa771","#8ea967"],["#778c4f","#617850"]],
     sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#374c2f","#2d3f2f"],["#98a16b","#89a061"],["#657f47","#597048"]],
-    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#6e5830","#544a34"],["#af9f69","#a99a5f"],["#847544","#737048"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#5d4d2c","#4d4133"],["#b19f64","#af9d56"],["#867641","#7a7342"]],
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
   alpen: {
     fruehling: [["#cbcbc0","#88917b"],["#979972","#b3b171"],["#929581","#aea98f"],["#93a6a6","#879b98"]],
     sommer: [["#c2c3b8","#808c76"],["#858e63","#97a561"],["#8f9380","#aaa78e"],["#8ba0a0","#7d9490"]],
-    herbst: [["#c8c5b8","#8c8e75"],["#9a9265","#c2aa67"],["#949480","#b2a88e"],["#93a3a0","#869591"]],
+    herbst: [["#c8c5b8","#9b9775"],["#9f905e","#c7a85e"],["#949480","#b2a88e"],["#93a3a0","#869591"]],
     winter: [["#c2c2c0","#abaeab"],["#bec1bf","#e9ecee"],["#acaeaa","#bcbbb5"]],
   },
 }/**/;
@@ -419,7 +419,7 @@ const FLAECHEN = {
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
       { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
   /* Fluss, Farben von Hand abgelesen (gerechnetes Bild ohne Ebenen): ferne Bäume, Wasser, Blick unter Wasser, zuletzt die dunklen Ufer an beiden Rändern */
-  fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#726a4c", "#867e62", "#80775f", "#423f34", "#74672d", "#443e31"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
+  fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#7a6b4c", "#887f66", "#80775f", "#3f4037", "#92692d", "#4c4031"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
     const A = y * { breit: .75, tablet: .32, hoch: .42 }[st.fluss.K.id];   // Höhe der Bäume am Rand
     return [{ oben: x => y - A * (.18 + .5 * weich(.2, .75, rand(x))) * wild(x), f: [W[0], W[0]], hoehe: A * .7, dunst: [.08, .02], tiefe: .5, unten: st.hoch }, { oben: () => y + 4 * S, f: [W[1], W[1]], hoehe: st.wl - y, dunst: [0, 0], tiefe: .9, unten: st.hoch }, { oben: () => st.wl, f: [W[2], W[3]], hoehe: D, tiefe: 1, dunst: [0, 0] },
       ...[-1, 1].map(r => { const X = q => r < 0 ? q * st.breit : (1 - q) * st.breit, L = [[X(-.01), st.hoch]]; for (let i = 0; i <= 24; i++) { const q = -.01 + i / 24 * .26; L.push([X(q), y - A * (1 - weich(.03, .25, q)) * wild(X(q)) + (st.wl - y) * weich(.12, .25, q)]); } for (let i = 1; i <= 8; i++) L.push([X(.25 - .17 * Math.sin(i / 8 * 1.57)), st.wl + D * (1 - Math.cos(i / 8 * 1.57))]); return { umriss: L, f: [W[4], W[5]], hoehe: st.hoch - y + A, von0: y - A, dunst: [0, 0], tiefe: 1 }; })]; },
