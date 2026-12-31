@@ -19,7 +19,7 @@ Vogel3D.bild = (gl, bin, federn, wahl = {}) => {
 };
 Vogel3D.leben = (saat, o = {}) => {
   const a = o.art; if (!a?.greif3d) return leben(saat, o);
-  const m = a.mcm * (a.g || 1), g = o.boden, L = Greif3dLeben.leben(a, { saat, ast: o.ast, boden: g && ((x, z) => g(x * m, z * m) / m) }), W = L.weiter; let zeit = 0;
+  const m = a.mcm * (a.g || 1), g = o.boden, r = o.raum, L = Greif3dLeben.leben(a, { saat, ast: o.ast, klettern: o.klettern, raum: r && { x: r.x.map(x => x / m), z: r.z.map(z => z / m) }, boden: g && ((x, z) => g(x * m, z * m) / m) }), W = L.weiter; let zeit = 0;
   L.weiter = dt => { zeit += dt; const h = W(dt); return { ...mass(h, m), greif3d: 1, zeit }; }; return L;
 };
 })();
