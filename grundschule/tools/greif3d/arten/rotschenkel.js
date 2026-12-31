@@ -31,5 +31,5 @@ module.exports = kleid => {
     const c = W ? "#7b7165" : gr === "TF" || gr === "SF" ? "#76614a" : "#715e49";
     return W ? { c, saum: ["#a39a8c", .08] } : { c, muster: ["#2c231b", gr === "KD" ? 3 : 2, gr === "TF" ? 5 : 3], saum: ["#958067", .08] };
   };
-  return { name: "Rotschenkel", laenge_cm: 27, spannweite_cm: 62, ...ufer({ id: "rotschenkel", kleid, typ: "wat", saat: 1, alt: A => { /* angelegt enden die Armschwingen unter den Decken */ A.fluegel.armEnde = .4; A.fluegel.gd = .34; }, alt: A => { A.fluegel.armEnde = .40; }, farbe, feder, tiefe: 1.25, ring: [214, 208, 196], ringbreit: .6, iris: [74, 40, 24], vh: { wippen: { knicks: 1, takt: 1.1, g: 1.6 }, pick: { tief: .8 } } }) };
+  return { name: "Rotschenkel", laenge_cm: 27, spannweite_cm: 62, ...ufer({ id: "rotschenkel", kleid, typ: "wat", armruhe: "#2b241d", oberschwanz: "#54483a", saat: 1, alt: A => { /* angelegt enden die Armschwingen unter den Decken */ A.fluegel.armEnde = .4; A.fluegel.gd = .34; }, alt: A => { A.fluegel.armEnde = .40; }, farbe, feder, tiefe: 1.25, ring: [214, 208, 196], ringbreit: .6, iris: [74, 40, 24], vh: { wippen: { knicks: 1, takt: 1.1, g: 1.6 }, pick: { tief: .8 } } }) };
 };

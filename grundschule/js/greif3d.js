@@ -210,7 +210,7 @@ function bild(gl, bin, _, wahl = {}) {
     }
     /* Schwanz: die Art gibt je Feder Lage zu und gefächert an (art.sw) */
     const X = art.sw.richtung, ob = art.sw.oben, sr = E.schwanz, fa = h.faecher; for (const f of ST) { const w = mi(f.w[0], f.w[1], fa) * G, d = v.p(v.m(X, cos(w)), [0, 0, 1], sin(w)), n = orth(v.p(ob, [0, 0, 1], mi(f.dach[0], f.dach[1], fa)), d), R = v.p([SK.SCHWANZ[0], SK.SCHWANZ[1], f.z], ob, mi(f.hoch[0], f.hoch[1], fa)); setz(L.pkt(sr, R), f.L, q.dreh(sr.r, d), f.B, q.dreh(sr.r, n), f.bi, 4, f.k, 0, f.zz, f.sw, 1, 0, f.s); }
-    for (const S of BUERZEL) { const P = S.P.map((p, i) => { const q = h.schlank ? form(p) : p; return v.mi(q, L.pkt(sr, q), S.w[i]); }), g = bogenlage(P[0], P[1], P[2], [AN[0] * cos(S.a), AN[1] * cos(S.a), sin(S.a)], 0); setz(g.R, g.L, g.D, S.B, g.N, g.bi, 2, S.i, S.ar ?? art.fl.buerzelAr ?? 4, (S.r * .31 + S.i * .43) % 1, 0, 0, 0, S.a > 0 ? 1 : -1); }
+    for (const S of BUERZEL) { const P = S.P.map((p, i) => { const q = h.schlank ? form(p) : p; return v.mi(q, L.pkt(sr, q), S.w[i]); }), g = bogenlage(P[0], P[1], P[2], [AN[0] * cos(S.a), AN[1] * cos(S.a), sin(S.a)], 0); setz(g.R, g.L, g.D, S.B, g.N, g.bi, 2, S.i, S.ar ?? art.fl.buerzelAr ?? 4, (S.r * .31 + S.i * .43) % 1, 0, art.fl.buerzelRuhe ? h.schlank || 0 : 0, 0, S.a > 0 ? 1 : -1); }
     if (LF) laufFedern(E, j);
   }
   /* befiederte Läufe (Adler, Bartgeier): kurze Federn rund um den Lauf, von der Ferse nach unten bis zum Anteil LF.bis. Stehen schon in Weltmaßen.
