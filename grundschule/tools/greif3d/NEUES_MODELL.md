@@ -142,6 +142,8 @@ Gerüst `arten/_ufer.js`, je Art eine kleine Datei. Es liest das alte Blatt aus 
 - **Möwen** stehen an Land auf 0 und sinken im Wasser um `wl` ein. `bau` ist dann `schwimmer`.
 - **Tätigkeiten streichen** (`null` im Satz) nur, wenn sie sonst niemand aufruft. Der Test spielt alle samt Landung durch: `node ../test/ufervoegel_test.js [art … | alle]`, mit `BILDER=<ordner>` je Art ein Bogen.
 - **Fernbilder:** Schritte, Lauern, Zustoßen, Schwimmen, Hudern und Fisch im Schnabel macht `blatt-ufer.js`. Zweite Blätter: `node blatt.js graureiher --eintrag graureiher-nah`. `ZIEL=<ordner>` je Art ein eigener Ordner, dort sperrt niemand die `index.json`.
+- Augen von vorn nicht zu sehen (Schnepfen): Der Kopf war eine Kugel, das Auge lag hinter der Mitte. Lösung in `_ufer.js`: `kopfform` (lang, schmal, Stirn und Kinn flacher), dazu `augvor` und `augheb` für die Lage des Auges. Immer `kopfv` neben ein Foto von vorn legen.
+- Buckel im Flug kommt von einem dünnen, steil stehenden Hals. Kette kurz und schräg nach vorn bauen, Neigung des Schnabels im Flug mit `kopfheben`. `flugs` prüfen.
 ## Singvögel, Form und Farbe
 
 - Farben am Foto ablesen (weiches Licht) und so eintragen, `_singvogel.js` gleicht Helligkeit und Sättigung des Zeichners aus.
