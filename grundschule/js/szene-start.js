@@ -79,6 +79,14 @@ window.SzeneStart = (() => {
     if ("szo" in t.dataset) { E.ort = t.dataset.szo; speichern(); neu(); einstellungen(); $(`#ewStart [data-szo="${E.ort}"]`)?.focus({ preventScroll: true }); return; }
     speichern(); neu(); einstellungen(); $(k ? `[data-szk="${k}"]` : f ? `[data-szf="${f}"]` : "[data-szk]", $("#ewStart"))?.focus({ preventScroll: true });
   });
+  /* Pfeiltasten links und rechts: vorige oder nächste Landschaft, in der Reihenfolge der Einstellungen. Gilt wie die Wahl dort und bleibt gespeichert */
+  document.addEventListener("keydown", e => {
+    const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key], hier = Szene.zustand()?.ort, k = document.body.classList;
+    if (!d || !hier || e.defaultPrevented || e.repeat || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || !k.contains("startseite") || k.contains("hg-offen") || k.contains("st-bearb")) return;
+    if (window.Nah?.offen() || $(".overlay:not([hidden])") || e.target.isContentEditable || e.target.matches?.("input, textarea, select")) return;
+    const L = Szene.ORTE.filter(o => !o.da || o.da()), i = L.findIndex(o => o.id === hier); e.preventDefault();
+    E.ort = L[(i + d + L.length) % L.length].id; speichern(); neu();
+  });
   /* Kachel „Landschaft“ in der Hintergrundwahl */
   const landschaft = () => E.zeit || E.jahr;
   const landschaftAn = () => { if (!landschaft()) { E.zeit = E.jahr = true; speichern(); } };
