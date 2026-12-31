@@ -151,3 +151,29 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 Immer an die Art anpassen: `nick` (Rumpf waagerecht im Flug), `flugfuss`, `beinMax`, `bein`, `putz`, `flug.kopf`, wie bei Greifen und Krähen. Kletterer: `app.wesen.klettern: 1` (Kleiber -1: +x zeigt am Stamm nach unten). Läufer nur über `vh.laufen`.
 Ort: Ohne `raum` (Heranzoomen, Werkzeuge) bleibt der Vogel auf der Stelle, hüpft selten und klettert nicht. Die Vogelschau gibt Raum mit. Knopfnamen stehen in `TATEN` in `js/vogelschau.js`.
 Ansehen: `node film.js <id> --bogen <ordner>` nimmt die Szenen der Singvögel von selbst, einzeln `huepfen huepfast laufen picken pickast klettern auf bogenflug ab abboden singen wetzen knicksen wippen`.
+
+## Drosseln, Schmätzer, Laubsänger, Stelzen, Würger, Schwalben und Verwandte
+
+49 Arten mit 70 Kleidern auf einem Gerüst: `arten/_drosseln.js` (alle Werte stehen im Kopf der Datei), Vorbild `arten/rotkehlchen.js`. Schwalben und Segler rufen es über `arten/_schwalben.js`.
+
+- **Form zuerst:** `achse` sind acht Punkte vom Schwanzansatz zum Hals mit Halbmessern nach oben, unten und zur Seite. Wird die Haltung steiler, gehen `bug`, `flrichtung`, `schwanzrichtung`, `sk.SCHWANZ` und `sk.HALS_A` mit.
+- **`nacken`** füllt die Kerbe zwischen Hinterkopf und Rücken (1 voll, 0 aus).
+- **Kopf:** Schädel, Wangen und Stirn sind drei Kugeln, die weich ineinanderlaufen. Kein Höcker über dem Schnabel, Auge flach in einer Mulde, Mundwinkel nicht hinter dem Auge.
+- **`vh.flugschwanz`** legt einen gestelzten Schwanz im Flug flach (Zaunkönig).
+- Arten, die nur fliegen (Segler), haben in `index.json` keine Sitzbilder, `blatt.js` nimmt dann ein Flugbild für die große Fassung.
+
+### Am Schilfhalm (`js/greif3d-halm.js`)
+
+Rohrsänger, Blaukehlchen und andere sitzen seitlich am senkrechten Halm: landen, klettern, die Seite wechseln, singen, auffliegen. Die Nahansicht lädt die Datei nur, wenn der Vogel wirklich am Halm sitzt. Haltung je Art: `vh.halm` = { `neig` Schräge des Körpers (.52), `vor`, `seit` Lage der Hüfte zum Halm (5, 6.6), `oben`, `unten` Griffhöhen unter der Hüfte (-4.5, -10.5), `sing` zusätzliche Schräge beim Singen }.
+
+### Fernbilder mit `blatt.js`
+
+Es malt genau die Bilder, die der vorhandene Eintrag in `bilder/voegel/index.json` nennt. Der Eintrag muss also vollständig sein, bevor es läuft.
+
+| Bilder | Bedeutung |
+|---|---|
+| `ha…`, `hb…`, `h0` bis `h7` | am Halm von vorn und von der Seite, Kurznamen |
+| `x0`, `x1` | Schwanz ab und auf, bei Arten mit `vh.knicksen` ohne Wippen geduckt und aufrecht |
+| `u0` bis `u5` | Rudern unter Wasser (Wasseramsel) |
+
+Zweite Blätter einer Art: `node blatt.js bachstelze --eintrag bachstelze-nah`, ebenso `-halm`. Nach einer Änderung am Modell alle Blätter der Art neu backen.
