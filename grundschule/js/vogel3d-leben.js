@@ -96,7 +96,7 @@ function leben(saat = 1, wahl = {}) {
       else if (!sprung && (rueck -= dt) < 0) { rueck = zw(4, 10); if (/^(schauen|picken|ruhen|huepfen|laufen)$/.test(tat.name) && !(H.fl > .05 || H.fr > .05)) rueckT = .55; } }
     for (const k in F) H[k] = F[k].los(dt);
     /* Am Stamm hebt sich nur der Kopf, der Körper bleibt anliegen. Sonst steckt der Schwanz beim Singen im Holz */ if (W.klettern && !flug) { H.hals += .4 * max(0, H.nick); H.kn += .5 * max(0, H.nick); H.nick = klemm(H.nick * .4, -.22, 0); }
-    if (!flug) { H.schwanz = .05 + (H.schwanz - .05) * (W.schwanz ?? 1) + F.wipp.w; H.hang *= W.hang ?? 1; if (W.klettern > 0) H.schwanz = max(H.schwanz, .03); }
+    if (!flug) { H.schwanz = .05 + (H.schwanz - .05) * (W.schwanz ?? 1) + F.wipp.w; H.hang *= W.hang ?? 1; if (W.klettern > 0) H.schwanz = max(H.schwanz, .03); H.faecher = min(H.faecher, W.faecher ?? 9); /* Stützschwanz bleibt schmal */ }
     /* Flügelzucken: kurz und nur ein wenig, 1 ein Flügel, 2 beide */
     if (W.zucken && !flug && !sprung) { zuck -= dt; if (zuck < 0) { const s = zz() < .5; if (W.zucken > 1 || s) F.fl.t += 7; if (W.zucken > 1 || !s) F.fr.t += 7; zuck = zz() < .5 ? .22 : zw(1.4, 4); } }
     H.lid = klemm(H.lid, 0, 1); H.schnabel = max(0, H.schnabel); H.fl = max(0, H.fl); H.fr = max(0, H.fr); H.plust = max(0, H.plust); H.faecher = klemm(H.faecher, 0, 1);
