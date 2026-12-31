@@ -106,7 +106,7 @@ function setze(bin, ort) {
   let B1; try { B1 = Vogel3D.bild(gl, bin, federn, { boden, progs: PROGS, schatten: 1024 }); } catch (e) { for (const [s, x] of neuB) gl["delete" + s](x); throw e; } finally { for (const s of SORTEN) delete gl["create" + s]; }
   frei(); belegt = neuB; B = B1; wo = ort; sandig = ort.kulisse === "kueste"; const a = B.art, saat = Date.now() % 9999 + 1;
   if (ort.flug) a.wesen = { ...a.wesen, gewichte: { ...Object.fromEntries(Vogel3D.leben(1, { art: a, boden }).taten.map(t => [t, 0])), fliegen: 1 } };
-  L = Vogel3D.leben(saat, { art: a, boden, ...(art.gross ? { wasser: ort.platz === "wasser" } : { raum: ort.platz === "stamm" ? { x: [-3, 3], z: [-.35, .35] } : { x: [-3.4, 3.4], z: [-2, 2] } }) });
+  L = Vogel3D.leben(saat, { art: a, boden, ...(art.gross ? { wasser: ort.platz === "wasser", ...(art.greif3d ? { ast: ort.platz === "stamm" } : {}) } : { raum: ort.platz === "stamm" ? { x: [-3, 3], z: [-.35, .35] } : { x: [-3.4, 3.4], z: [-2, 2] } }) });
   const kl = ort.platz === "stamm" && a.wesen?.klettern || 0; oben = kl ? [kl, 0, 0] : [0, 1, 0]; if (kl) B.sonne = v.e([kl * .55, .75, .62]); neu = true; panorama(ort.kulisse); if (ort.platz === "stamm") holeStamm(); else if (ort.platz === "boden" && !sandig) holeWiese(); return L;
 }
 

@@ -57,7 +57,7 @@ const FARBE = `vec3 lin(vec3 c){return c*c*(c*.305306+.682171)+c*.0125229;}float
 const zahl = x => { const t = String(+(+x).toFixed(5)); return /[.e]/.test(t) ? t : t + "."; }, v3 = a => `vec3(${a.map(zahl).join(",")})`;
 /* Die Programme entstehen je Art: Farben, Muster und ein paar Maße stehen als Zahlen im Quelltext */
 function programme(art) {
-const Q = art.glsl, SK = art.SK, BK = [SK.KNIE[0] - 1.2, SK.KNIE[1] + .6, SK.KNIE[2] * .9], BF = [SK.FERSE[0] - .5, SK.FERSE[1] + .2, SK.FERSE[2]], R = Q.rund, KE = Q.kerbe;
+const Q = art.glsl, SK = art.SK, BK = [SK.KNIE[0] - 1.2, SK.KNIE[1] + .6, SK.KNIE[2] * .9], BF = [SK.FERSE[0] - .5, SK.FERSE[1] + .2, SK.FERSE[2]], R = Q.rund, KE = Q.kerbe, HG = Q.hornglanz ?? 1 /* Glanz des Schnabels */, GLZ = Q.glanz || [1, 1, 1] /* Farbe und Stärke des Federglanzes, Rabenvögel bläulich */;
 const KNOCHEN = `uniform vec4 uQ[11],uT[11],uAx[9],uF[9];uniform float uBe;vec3 dr(vec4 q,vec3 p){return p+2.*cross(q.xyz,cross(q.xyz,p)+q.w*p);}
 vec3 form(vec3 p,int a,int b,float w){if(a>5)return p;float d0=dot(p.xy-uAx[0].xy,uAx[0].zw),fr=0.;int i=d0<0.?0:7;if(d0>=0.){fr=1.;for(int k=1;k<9;k++){float d=dot(p.xy-uAx[k].xy,uAx[k].zw);if(d<0.){i=k-1;fr=d0/(d0-d);break;}d0=d;}}
   vec4 A=mix(uAx[i],uAx[i+1],fr),f=mix(uF[i],uF[i+1],fr);vec2 n=normalize(vec2(-A.w,A.z));float y=dot(p.xy-A.xy,n);vec3 r=vec3(p.xy+n*y*(mix(f.y,f.x,smoothstep(-2.,2.,y))-1.),p.z*f.z);
@@ -93,7 +93,7 @@ void main(){if(vP.y<uWasser)discard;float x=u.x,ax=abs(x),y=u.y,z=vE.x,fr=vE.z;
   c*=mix(1.,.55,smoothstep(.07,.02,ax)*smoothstep(.95,.3,y)*(1.-fr)*lod);c*=st*mix(.50,1.06,smoothstep(.12,.72,y));
   vec3 V=normalize(uAuge-vP),N=normalize(mix(normalize(vN),normalize(vG),.35+.3*fr));if(dot(N,V)<-.3)N=-N;vec3 T=normalize(vD+cross(vG,vD)*x*.7);float nl=dot(N,uSonne),th=dot(T,uSonne),s=schat(vS,.0045),di=mix(clamp((nl+.25)/1.25,0.,1.),clamp(nl+.3,0.,1.)*sqrt(max(0.,1.-th*th)),.35*fr);
   vec3 li=(uSF*di*s+(mix(uBoden,uHimmel,N.y*.5+.5)*1.45+fuell(N,V)))*mix(.35,1.,vC.a);float ri=pow(1.-abs(dot(normalize(vG),V)),3.);li+=uHimmel*ri*.35*vC.a;vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),36.)*max(0.,nl)*s;
-  o=vec4(ton(c*li+uSF*gl*.022*(1.-fr*.6)*st),al);}`;
+  o=vec4(ton(c*li+uSF*${v3(GLZ)}*gl*.022*(1.-fr*.6)*st),al);}`;
 /* Große Federn: gebogenes Band. iA Ansatz und Länge, iD Richtung und halbe Breite, iN Fläche und Biegung, iE Gruppe, Nummer, Art, Zufall, iF seitlicher Schwung, Falt, Finger, Seite */
 const V_BAND = `#version 300 es
 precision highp float;layout(location=0)in vec2 a;layout(location=1)in vec4 iA;layout(location=2)in vec4 iD;layout(location=3)in vec4 iN;layout(location=4)in vec4 iE;layout(location=5)in vec4 iF;uniform mat4 uV,uL;uniform float uTief;out vec2 u;out vec3 vN,vD,vP,vS;flat out vec4 vE,vF;out float vL;
@@ -115,7 +115,7 @@ void main(){float g=vE.x,x=u.x,ax=abs(x),y=u.y,z=vE.w,i=vE.y,ar=vE.z,falt=vF.y;
   c*=mix(1.,.45,smoothstep(.055,.02,ax)*smoothstep(1.,.5,y)*(g<2.5||g>5.5?.9:.5));if(un)c=mix(c,mix(c,${v3(Q.schaft)},.6),smoothstep(.04,.015,ax)*step(g,1.5)*smoothstep(.65,.45,y));c*=st*mix(.55,1.05,smoothstep(.10,.60,y))*mix(1.,.86,smoothstep(.2,1.,-x)*(un?0.:1.));
   vec3 T=normalize(vD+cross(N,vD)*x*.7);float nl=dot(N,uSonne),s=schat(vS+vec3(0,0,-.0022),.0032),di=clamp((nl+.15)/1.15,0.,1.);
   /* Gegenlicht scheint durch die offene Schwinge */float durch=max(0.,-nl)*.55*falt*step(.5,1.-step(1.5,g)*(1.-step(3.5,g)));vec3 li=uSF*(di*s+durch*mix(.5,1.,s))+mix(uBoden,uHimmel,N.y*.5+.5)*1.4+fuell(N,V);float ri=pow(1.-abs(dot(N,V)),4.);li+=uHimmel*ri*.4;
-  vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),48.)*max(0.,nl)*s;o=vec4(ton(c*li+uSF*gl*.035*st*glz+uHimmel*ri*.02),al);}`;
+  vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),48.)*max(0.,nl)*s;o=vec4(ton(c*li+uSF*${v3(GLZ)}*gl*.035*st*glz+uHimmel*ri*.02),al);}`;
 /* Haut, Schnabel, Beine, Augen */
 const V_HAUT = `#version 300 es
 precision highp float;layout(location=0)in vec3 iP;layout(location=1)in vec3 iN;layout(location=2)in vec4 iC;layout(location=3)in vec3 iB;${KNOCHEN}${FARBE}uniform mat4 uV,uL;uniform float uTief,uFest;out vec3 vN,vP,vC,vS,vO;out float vA;
@@ -124,7 +124,7 @@ const F_HAUT = `#version 300 es
 precision highp float;in vec3 vN,vP,vC,vS,vO;in float vA;out vec4 o;uniform float uArt,uLid,uGlanz;uniform vec3 uX,uY,uZ,uAM,uIris,uXw,uYw;uniform vec4 uRing;uniform float uRingAb;uniform vec2 uAR;${FARBE}${LICHT}
 void main(){if(vP.y<uWasser)discard;vec3 N=normalize(vN),V=normalize(uAuge-vP);if(dot(N,V)<0.)N=-N;float s=schat(vS,.004);vec3 c=vC,H=normalize(uSonne+V);float sp=0.,gl=0.,ao=1.;
   if(uArt<.5){ao=vA*.7;}
-  else if(uArt<1.5){/* Horn und Haut */if(vA<.95){float y=vA*22.,r=abs(fract(y)-.5)*2.;c*=mix(.58,1.06,smoothstep(.0,.34,r))*(.86+.24*ra1(y*1.7+vN.x*2.5,vN.z*0.+3.));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.5);sp=pow(max(0.,dot(N,H)),22.)*.12;}else{float dk=(1.-smoothstep(.03,.25,dot(c,vec3(.33))))*step(c.r,c.b*1.6);sp=pow(max(0.,dot(N,H)),mix(24.,60.,dk))*mix(.16,.38,dk);}gl=.10;}
+  else if(uArt<1.5){/* Horn und Haut */if(vA<.95){float y=vA*22.,r=abs(fract(y)-.5)*2.;c*=mix(.58,1.06,smoothstep(.0,.34,r))*(.86+.24*ra1(y*1.7+vN.x*2.5,vN.z*0.+3.));N=normalize(N+vec3(0,1,0)*(fract(y)-.5)*.5);sp=pow(max(0.,dot(N,H)),22.)*.12;}else{float dk=(1.-smoothstep(.03,.25,dot(c,vec3(.33))))*step(c.r,c.b*1.6);sp=pow(max(0.,dot(N,H)),mix(24.,60.,dk))*mix(.16,.38,dk)*${zahl(HG)};}gl=.10;}
   else{/* Auge */vec3 e=vO-uAM,l=vec3(dot(e,uX),dot(e,uY),dot(e,uZ))/.92;float ir=length(l.xy),pu=uAR.y*.78,wi=atan(l.y,l.x);vec3 i=uIris*mix(.75,1.35,ra1(wi*14.,3.))*mix(1.35,.45,smoothstep(.50,.84,ir))*mix(.75,1.25,smoothstep(.5,-.6,l.y));c=mix(vec3(.004),i,smoothstep(pu-.02,pu+.02,ir));c*=mix(.35,1.,smoothstep(.84,.72,ir));/* farbiger Lederhautring um die Iris (Bartgeier) */c=mix(c,uRing.rgb,uRing.a*smoothstep(uRingAb-.02,uRingAb+.02,ir));
     vec3 R=reflect(-V,N);float fr=.05+.7*pow(1.-max(0.,dot(N,V)),5.);vec3 um=mix(uBoden*.4,uHimmel*1.6,smoothstep(-.3,.5,R.y));vec3 li=uSF*(max(0.,dot(N,uSonne))*.8*s+.15)+uHimmel*.8;
     /* Lichtpunkte: in der Ebene des Auges festgelegt und nur ein wenig mit dem Blick wandernd, so liegen sie aus jeder Richtung auf der Iris statt unter dem Lid */

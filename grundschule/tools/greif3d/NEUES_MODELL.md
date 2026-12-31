@@ -5,6 +5,7 @@ Stand 31.12.2026, seit dem Umbau auf `tools/greif3d` mit einer Datei je Art. Der
 ## Welcher Weg
 
 - **Greif:** eine Datei `arten/<id>.js`, als Kopie von `arten/maeusebussard.js`. Sonst wird nichts geändert: nicht `js/greif3d*.js`, nicht die Werkzeuge, nicht die Datei einer anderen Art.
+- **Krähenvogel:** eine Datei `arten/<id>.js`, als Kopie von `arten/rabenkraehe.js`. Körper, Kopf, Schnabel, Flügel und Schwanz kommen aus `arten/_kraehen.js`, die Art nennt nur ihre Abweichungen (Liste im Kopf der Datei).
 - **Anderer großer Vogel** (Reiher, Gans): dasselbe Gerüst, aber Achse, Gelenke, Kopf, Flügeltafeln und Verhalten neu.
 - **Singvogel oder viele Arten auf einmal**: der Baukasten in `tools/vogel3d` ist schneller, siehe dort `LIES_MICH.md`.
 - **Säugetier**: `tools/saeuger3d`. Von hier gelten nur Vorgehen und Fehlerliste.
@@ -22,7 +23,8 @@ Blick +x, oben +y, rechte Seite +z, Boden y = 0. In der Modelldatei haben Orte h
 |---|---|
 | `name` | deutscher Name |
 | `laenge_cm`, `spannweite_cm` | echte Maße. Daraus `g`, Blattgröße, Flugansichten |
-| `mcm` | Einheiten der App je echtem cm. Aus dem Kopf der `<id>.v3d` übernehmen (`mcm`), sonst sitzt die Art in der App zu groß oder klein |
+| `mcm` | Einheiten der App je echtem cm. Aus dem Kopf der `<id>.v3d` übernehmen (`mcm`), sonst sitzt die Art in der App zu groß oder klein. Fehlt es dort (Art war vorher ein kleiner Vogel des Baukastens): 16 / `laenge_cm` |
+| `bezug_cm` | nur bei sehr langem Schwanz (Elster): Länge, die 54 Einheiten entspricht, statt `laenge_cm`. Der Rumpf bleibt im Bauplan, der Schwanz ragt darüber hinaus. Halbe Spannweite dann `spannweite_cm * 27 / bezug_cm` |
 | `saat` | Zufall für die Federn |
 | `app` | `bau` („greif“); `box` [[x hinten, x vorn], [y unten, y oben]], `mitte`, `stand` (Ort des rechten Fußes), `spann` (halbe Spannweite), `schwanz` (Länge), alles in Einheiten; `wesen` { `gleiten` 0 bis 1, `gewichte` je Tätigkeit }. `box` rahmt Nahansicht und Sammlungsbild: bei langem Schwanz nach hinten erweitern (Spitze etwa `SCHWANZ.x - .7 * L`) |
 | `K` | Körper: `SK` (Gelenke, mit `ACHSE` genau 9 Punkte), `feld`, `normal` (aus `B.feld(genau, KISTE)`), `KISTE`, `knochen(p, seite)`, `spalt(x)`, `WINKEL` |
@@ -33,11 +35,11 @@ Blick +x, oben +y, rechte Seite +z, Boden y = 0. In der Modelldatei haben Orte h
 | `GF.reihen(feld, normal)` | von Hand gesetzte Reihen (Schultern, Unterschwanzdecken) |
 | `haut` | `h` Maschenweite, `tief(p)` wie weit die Haut unter den Federn liegt (negativ) |
 | `mund` | `yMin` darunter nie Spalt, `innen(x, y, z)` hier keine Haut (im Schnabel), `kehlAb` x, ab dem die Kehle am Spalt nicht bläht |
-| `fl` | Flügel: `ACHSE0`, `AD`, `AN` (angelegte Achse), `HM`, `HH`, `HB` (Hülle: Mitte, Höhe, Breite entlang der Achse), `FEDERN`, `SCHULTER`, `BUERZEL`, `p` . `BUERZEL`: eigene Farbgruppe für die Oberschwanzdecken (z. B. weißer Bürzel der Weihen): `fl.buerzelAr` oder je Eintrag `ar`, etwa 8 (ohne Angabe 4); im Muster dann `g<2.5 && ar>7.5` |
+| `fl` | Flügel: `ACHSE0`, `AD`, `AN` (angelegte Achse), `HM`, `HH`, `HB` (Hülle: Mitte, Höhe, Breite entlang der Achse), `FEDERN`, `SCHULTER`, `BUERZEL`, `p` . `BUERZEL`: eigene Farbgruppe für die Oberschwanzdecken (z. B. weißer Bürzel der Weihen): `fl.buerzelAr` oder je Eintrag `ar`, am besten 10, weil die Deckenreihen bis 8 zählen (ohne Angabe 4); im Muster dann `g<2.5 && ar>9.5` |
 | `fl.FEDERN` | je Feder `g` Gruppe, `i`, `f`, `z` gefaltet {a, b: [u, w], h}, `o` offen {p: [x, y], w Winkel, L, h}, `B` halbe Breite, `finger` 1 = gefingert (**Zahl der Finger**), `weit`, `art`, `unter` |
 | `fl.p` | nur bei anderem Flügelmaß: `hand` [x, y] Handgelenk (Bussard [-2, 19.5]), `knick`, `hd`, `wink`, `wende`, `twist`, `NY`, `schulter`, `faltX`, Grundwerte `FP` in `js/greif3d.js`. Lange Flügel wie in `arten/rotmilan.js` |
 | `sw` | Schwanz: `richtung`, `oben`, `federn` [{ s Seite, k, w [zu, offen] Grad, z, dach [zu, offen], hoch [zu, offen], L, B, bi, zz, sw }]. Gabel: äußere L länger. Keil: mittlere länger. Stufen ebenso |
-| `glsl` | `muster` (GLSL: setzt `c` der großen Federn je Gruppe `g`; Bänder, Endbinde, Bugfleck, Unterflügel) und `konst` (eigene Farben, eigene GLSL-Funktionen). Farben hier linear, nicht sRGB. `rund`, `kerbe` (Umriss), `schaft`, `bauch`, `lid`, `atem`, `lauf` |
+| `glsl` | `muster` (GLSL: setzt `c` der großen Federn je Gruppe `g`; Bänder, Endbinde, Bugfleck, Unterflügel) und `konst` (eigene Farben, eigene GLSL-Funktionen). Farben hier linear, nicht sRGB. `glanz` [r, g, b] (Farbe und Stärke des Federglanzes, ohne Angabe 1), `hornglanz` (Glanz des Schnabels, schwarze Schnäbel etwa .28), `rund`, `kerbe` (Umriss), `schaft`, `bauch`, `lid`, `atem`, `lauf` |
 | `bein` | `farbe`, `kralle`, `knie`, `lauf` (Dicke), `sohle`, `zehen` [[Winkel, Länge]], `zehR`, `hinten`, `krallen`, `krallR`; `befiedert` null oder { bis Anteil des Laufs, reihen, rund, L, B, dick }, Farbe in `glsl.lauf` . Wahlweise in `befiedert`: `lang` (Längenfaktor), `hebt` (stärker abstehend, etwa 0 bis .4), beide Zahl oder Liste je Reihe, und `streu` (zufällige Längenstreuung, etwa .2) |
 | `form` | Rumpf im Flug: `schmal` (9 × [oben, unten, seitlich]), `beuge` (9), `knieFlug`, `laufFlug` |
 | `vh` | Verhalten, nur Abweichungen. Alle Schlüssel mit Grundwerten: `VH` in `js/greif3d-leben.js`, etwa `schlag`, `V`, `R`, `nick`, `flug.hub` (V-Haltung beim Segeln: erste Werte von `hub` und `hand`), `ruettel.anteil` (Turmfalke hoch), `dauerRuettel`, `rufen`, `putz`, `land` |
@@ -110,3 +112,11 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - **Ursache suchen:** In `js/greif3d.js` (nur zur Probe) die Federzahl (`zahl`) kurz auf 0 setzen, dann sieht man die nackte Haut. Einzelne Bewegungen auf 0 setzen zeigt, welche den Fehler macht.
 - **Zufall im Schattierer** ganzzahlig rechnen. `sin` gibt auf Handys sichtbare Kanten.
 - **Ungeprüft** sind Safari und das Tempo auf echten Handys.
+
+## Krähenvögel, was dabei auffiel
+
+- Schwarz ist nicht Marineblau: Grundton fast neutral, Blau nur im Glanz. Auf Foto und Modell denselben Fleck vergleichen.
+- Farbgrenzen (Brust und Bauch der Elster, Mantel der Nebelkrähe) nach dem Ort der Feder entscheiden und die Federn dort kürzen, sonst fransen sie aus.
+- Zusammenhängende Felder (Schulterfleck der Elster) als eigene dichte Federlage bauen.
+- Verhalten: `vh.satz: "kraehe"` (Rufen mit Verbeugung, Picken nur am Boden, Schnabelwetzen nur auf dem Ast), `vh.schwanzwippen` (Häufigkeit) für Elster und Häher.
+- Ob eine Art in der Vogelschau am Boden steht, sagt `BODEN` in `js/vogelschau.js`, für die Sammlung `BODEN` in `tools/portraet/arten.js`.
