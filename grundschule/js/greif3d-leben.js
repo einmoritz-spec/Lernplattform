@@ -193,7 +193,9 @@ const SAETZE = { /* Segler: Folge schneller flacher Schläge, dann lange Gleitst
     blinzeln: { g: 2.4, d: function () { return 3.6; }, los: function () { this.zwei = w.zz() < .4; }, tu: function (t) { w.naechst = w.T + 1; Z.lid = Math.max(w.puls(t, .3, .8, 1.1, 1.8), this.zwei ? w.puls(t, 2.0, 2.3, 2.45, 2.9) : 0); Z.plust = .12; Z.kn = w.blick.kn - .04 * w.puls(t, .3, .9, 1.2, 2); } },
     rufen: { g: 1.1, d: function () { return ENDE + 1.6; }, los: function () { w.blick.kd = w.zw(-.5, .5); w.blick.kn = R.kn; w.blick.kr = 0; }, tu: function (t) { const x = t - .7, an = w.puls(t, .05, .7, ENDE + .7, ENDE + 1.4); let e = 0; for (const [a, l] of REIHE) e = Math.max(e, w.puls(x, a, a + Math.min(.16, l * .4), a + l * .75, a + l + .10)); w.naechst = w.T + .8; Z.schnabel = R.offen * e; Z.kehle = R.kehle * (.35 * an + .65 * e); Z.nick = -.10 * an - .03 * e; Z.kx = .8 * an + .3 * e; Z.kn = w.blick.kn - .05 * e; Z.plust = .18 * an; Z.schwanz = -.06 * an; Z.lid = .30 * an; } },
     /* aufgeplustert, Kopf eingezogen, Augen zu, zwischendurch ein müder Blick */
-    schlafen: { g: 1.2, d: function () { return w.zw(14, 24); }, los: function () { w.blick.kd = w.zw(-.35, .35); w.blick.kn = -.10; w.blick.kr = w.zw(-.06, .06); this.b = w.zw(6, 10); }, tu: function (t, d) { const e = w.puls(t, .3, 3, d - 2.2, d - .4), wach = w.puls(t, this.b, this.b + .7, this.b + 1.4, this.b + 2.4); w.naechst = w.T + 1.5; Z.lid = e * (1 - .55 * wach); Z.plust = .34 * e; Z.duck = .8 * e; Z.kn = w.blick.kn * e; Z.ky = -.6 * e; } }
+    schlafen: { g: 1.2, d: function () { return w.zw(14, 24); }, los: function () { w.blick.kd = w.zw(-.35, .35); w.blick.kn = -.10; w.blick.kr = w.zw(-.06, .06); this.b = w.zw(6, 10); }, tu: function (t, d) { const e = w.puls(t, .3, 3, d - 2.2, d - .4), wach = w.puls(t, this.b, this.b + .7, this.b + 1.4, this.b + 2.4); w.naechst = w.T + 1.5; Z.lid = e * (1 - .55 * wach); Z.plust = .34 * e; Z.duck = .8 * e; Z.kn = w.blick.kn * e; Z.ky = -.6 * e; } },
+    /* nur mit vh.schwanzschlag (Sperlingskauz): der Schwanz ruckt hoch und zur Seite, fällt langsamer zurück, dazwischen kleine Pausen; die Zahl ist das Gewicht, 1 = oft */
+    ...(w.C.schwanzschlag ? { schwanzwippen: { g: 3 * w.C.schwanzschlag, d: function () { return .3 + this.n * .62 + .5; }, los: function () { this.n = 2 + Math.floor(w.zz() * 4); this.r = w.wurf(); }, tu: function (t) { const x = (t - .2) / .62, i = Math.floor(x), f = x - i, drin = x > 0 && i < this.n, s = drin ? w.puls(f, 0, .20, .32, .95) : 0, q = this.r * (i % 2 ? -1 : 1); Z.schwanz = (i % 3 === 2 ? .30 : .52) * s; Z.schwanzs = .24 * q * s; Z.faecher = .16 * s; Z.nick = -.05 * s; } } } : {})
   }; }
 }, /* Tauben: gurren mit geblähtem Hals und geschlossenem Schnabel, je Strophe fünf Silben mit kleinem Nicken; picken nur am Boden */ taube: {
   taten: function (w) { const R = w.C.rufen; return {
@@ -362,7 +364,7 @@ function leben(art, wahl = {}) {
 
   const NULL = ["kx", "ky", "kz", "hv", "hh", "hs", "nick", "duck", "roll", "sx", "sz", "schnabel", "kehle", "plust", "lid", "schwanz", "schwanzs", "faecher", "fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "h0", "h1", "b0", "b1", "px", "py", "pz", "gier", "kraft", "stark", "ruettel", "beben", "wedeln", "flattern", "schwirr", "hals", "strampel"], sitz = {};
   function schritt(dt) {
-    T += dt; fahrt = 0; for (const n of NULL) Z[n] = 0; Z.halt = 1; if (LIEGT) Z.stk = Z.stf = Z.sth = Z.hieb = undefined;
+    T += dt; fahrt = 0; Z.stoss = 0; for (const n of NULL) Z[n] = 0; Z.halt = 1; if (LIEGT) Z.stk = Z.stf = Z.sth = Z.hieb = undefined;
     if (F1) fliege(dt); else { if (!tat || T - t0 > tat.dauer) waehle(); if (F1) fliege(0); }
     const x = tat && !F1 ? tat : null; if (x) { Z.kd = Z.kn = Z.kr = null; x.tu(T - t0, x.dauer); }
     if (Z.kd == null) Z.kd = blick.kd; if (Z.kn == null) Z.kn = blick.kn; if (Z.kr == null) Z.kr = blick.kr;
@@ -417,7 +419,7 @@ function leben(art, wahl = {}) {
       [h.hv, h.hh, h.hs] = kopfort(h); h.fuss = [0, 1].map(stand); if (LIEGT && abs(x.hieb) > .001) hieb(C, h, x.hieb, boden, platz);
     }
     h.fl = klemm(h.fl); h.fr = klemm(h.fr); h.faecher = klemm(h.faecher); h.plust = max(0, x.plust); h.kehle = max(0, x.kehle); h.schnabel = max(0, x.schnabel); h.haengt = [klemm(x.h0), klemm(x.h1)];
-    const hl = LIEGT && !f ? .55 * auf(.8, 1, klemm(x.hieb)) : 0; h.lid = klemm(max(x.lid, hl, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; const at = sin(T * ZP * .42); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
+    const hl = LIEGT && !f ? .55 * auf(.8, 1, klemm(x.hieb)) : 0; h.lid = klemm(max(x.lid, hl, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; h.stoss = Z.stoss || 0 /* „jetzt zugestoßen“, 0 bis 1: eine Tätigkeit setzt Z.stoss, js/vogel3d-fang.js liest es */; const at = sin(T * ZP * .42); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
     const lu = .35 + .65 * w; h.wind = [lu * (.010 * sin(T * 1.3) + .005 * sin(T * 3.1)) + w * .008 * sin(T * 11), 0, lu * .008 * cos(T * 1.7)];
     if (nass) h.linie = 0; if (h.bodenlos) { const b = boden(platz[0], platz[1]); h.y += b; for (const a of h.fuss) a[1] += b * (1 - fest); }
     if (dreh0 || platz[0] || platz[1]) { const p = um.y([h.x, 0, h.z], dreh0); h.x = p[0] + platz[0]; h.z = p[2] + platz[1]; h.dreh += dreh0; for (const a of h.fuss) { const o = um.y([a[0], 0, a[2]], dreh0); a[0] = o[0] + platz[0]; a[2] = o[2] + platz[1]; a[3] += dreh0; } }

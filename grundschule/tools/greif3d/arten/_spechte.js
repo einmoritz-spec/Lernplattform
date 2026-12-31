@@ -8,7 +8,7 @@
      Schnabel schnabelform { lang 6.4, hoch 1.4, tief 1.0, dick 1.0, first 1.25 (1 = gerade spitz), kinn 1.2, meissel .22 (Breite der Schneide), x 10.2 (Ansatz unter den Federn) }, horn, spitz oder schnabelfarbe(t, hoch, oben) → RGB, lippe, rachen, zunge, borsten (1.5 Länge der Nasenfedern, 0 keine), sperren (junge: heller Schnabelwinkel)
      Flügel   flz (.85 Länge angelegt), hand10 (zehn Längen offen), finger (5), tief (.98 Flügeltiefe offen), stauch ([.68, .72] Spannweite und Handlänge der offenen Lage), flrichtung, bug, spann (43 halbe Spannweite)
      Schwanz  schwanz (18.2 Länge), schwanzbreit (1.25 halbe Federbreite), stufe (.27, äußere Federn kürzer: stufe * k²), faecher (34 Grad)
-     Beine    zehen (4, beim Dreizehenspecht 3), fuss (1 Größe), beinfarbe       Verhalten vh, gewichte, stimme
+     Beine    zehen (4, beim Dreizehenspecht 3), fuss (1 Größe), beinfarbe, bauchab (.75 Abstand der Bauchhaut zur Rinde, danach richtet sich die Höhe des ganzen Vogels)       Verhalten vh, gewichte, stimme
      Farben   kopffarbe({x, y, z, q, r, p, u, v}) x, y vom Auge aus im Kopfmaß (x zum Schnabel, y zum Scheitel), q Abstand von der Mitte; ruecken, unten({p, u, v, z, r, zz, q, x, y}), hose, steiss, buerzel, borste: je { c, rand, randb, typ, mc, w, franse, breit, heb, kehle }
               schulterfeld { von, bis, mitte, halb } weißer Schulterfleck: eigene Lage, im Muster g 2, ar 5, i ab 10
      u Lage auf der Achse: 0 Schwanzansatz, 3 bis 5 Brust und Rücken, 6 bis 8 Hals, v 1 Rücken bis -1 Bauch
@@ -18,15 +18,18 @@
 const { klemm, mi, auf, V, kurve, tafel: linear, rausch } = require("../rechnen.js"), B = require("../bau.js"), { kugel, kegel, weich, wuerfel } = B;
 require("../../../js/greif3d.js");
 const spechte = (S, kleid) => {
-const BR = S.breit || 1, KK = S.kopf || 1, KM = S.kopfmitte || [18.1, 14.6], KB = S.kopfbreit || 1, KW = (S.kopfneig ?? -67) * Math.PI / 180, KC = Math.cos(KW), KS = Math.sin(KW), VOR = [KC, KS, 0], HOCH = [-KS, KC, 0];
+/* Sitzhöhe: Der ganze Vogel rückt so weit an den Stamm, dass der Bauch (Haut ohne Federn) an der engsten Stelle S.bauchab über der Rinde liegt. Alle Höhen S gelten vor dem Rücken */
+const ACHSE1 = S.achse || [[-10.6, 5.9, 1.4, 1.5, 2.1], [-7.6, 6.9, 2.5, 3.5, 3.4], [-4.4, 8.0, 3.6, 5.8, 5.0], [-.8, 9.0, 4.9, 7.3, 6.0], [2.8, 10.0, 5.9, 8.3, 6.5], [6.2, 11.1, 6.1, 8.9, 6.4], [9.4, 12.4, 5.5, 8.2, 5.8], [12.2, 13.6, 4.7, 5.9, 4.6]];
+const NAH = Math.max(0, Math.min(...ACHSE1.slice(2, 7).map((a, i) => { const b = ACHSE1[i + 3] || a, v = ACHSE1[i + 1], l = Math.hypot(b[0] - v[0], b[1] - v[1]); return a[1] - a[3] * (S.breit || 1) * (b[0] - v[0]) / l; })) - (S.bauchab ?? .75));
+const BR = S.breit || 1, KK = S.kopf || 1, KM = (S.kopfmitte || [18.1, 14.6]).map((x, i) => x - i * NAH), KB = S.kopfbreit || 1, KW = (S.kopfneig ?? -67) * Math.PI / 180, KC = Math.cos(KW), KS = Math.sin(KW), VOR = [KC, KS, 0], HOCH = [-KS, KC, 0];
 const W = l => { const a = KK * (l[0] - 6.2), b = KK * (l[1] - 33.4); return [KM[0] + a * KC - b * KS, KM[1] + a * KS + b * KC, KK * (l[2] || 0)]; };
 const L = p => { const a = (p[0] - KM[0]) / KK, b = (p[1] - KM[1]) / KK; return [6.2 + a * KC + b * KS, 33.4 - a * KS + b * KC, p[2] / KK]; };
 
 /* ==================== 1. Körper ==================== */
-const SR = S.schwanzrichtung || [-.918, -.397];
-const ACHSE = [...(S.achse || [[-10.6, 5.9, 1.4, 1.5, 2.1], [-7.6, 6.9, 2.5, 3.5, 3.4], [-4.4, 8.0, 3.6, 5.8, 5.0], [-.8, 9.0, 4.9, 7.3, 6.0], [2.8, 10.0, 5.9, 8.3, 6.5], [6.2, 11.1, 6.1, 8.9, 6.4], [9.4, 12.4, 5.5, 8.2, 5.8], [12.2, 13.6, 4.7, 5.9, 4.6]]), [...W([5.4, 32.4]).slice(0, 2), 3.2 * KK, 3.3 * KK, 3.3 * KK]].map((a, i) => { const k = mi(1, BR, i < 8 ? 1 : 0); return [a[0], a[1], a[2] * k, a[3] * k, a[4] * k]; });
+const SR = (([x, y]) => { const b = y + NAH / (S.schwanz || 18.2); return [-Math.sqrt(1 - b * b), b]; })(S.schwanzrichtung || [-.918, -.397]);
+const ACHSE = [...ACHSE1.map(a => [a[0], a[1] - NAH, ...a.slice(2)]), [...W([5.4, 32.4]).slice(0, 2), 3.2 * KK, 3.3 * KK, 3.3 * KK]].map((a, i) => { const k = mi(1, BR, i < 8 ? 1 : 0); return [a[0], a[1], a[2] * k, a[3] * k, a[4] * k]; });
 const SB = { x: 10.2, lang: 6.4, hoch: 1.4, tief: 1.0, dick: 1.0, first: 1.25, kinn: 1.2, meissel: .22, senk: 0, ...S.schnabelform }, X0 = SB.x - 9;
-const SK = { LIEGT: 1, HUEFTE: [0, 8.0], KNIE: [3.4, 5.6, 3.6], FERSE: [-.2, 2.3, 3.7], FUSS: [5.0, .55, 3.3], HALS_A: [6.6, 11.3], HALS_TA: [.93, .37], HALS_H: W([5.3, 31.9]).slice(0, 2), HALS_TH: [.96, .28], SCHWANZ: [-9.8, 6.5], KIEFER: W([6.9 + X0, 32.0]).slice(0, 2), SCHNABEL: W([SB.x + SB.lang, 32]).slice(0, 2), KOPF: KM, ACHSE: ACHSE.map(a => a.slice(0, 2)), ...S.sk };
+const SK = { LIEGT: 1, HUEFTE: [0, 8.0 - NAH], KNIE: [3.6, 5.2 - NAH * .6, 3.5], FERSE: [1.1, 1.75, 3.9], FUSS: [4.9, .55, 3.7], HALS_A: [6.6, 11.3 - NAH], HALS_TA: [.93, .37], HALS_H: W([5.3, 31.9]).slice(0, 2), HALS_TH: [.96, .28], SCHWANZ: [-9.8, 6.5 - NAH], KIEFER: W([6.9 + X0, 32.0]).slice(0, 2), SCHNABEL: W([SB.x + SB.lang, 32]).slice(0, 2), KOPF: KM, ACHSE: ACHSE.map(a => a.slice(0, 2)), ...S.sk };
 const { lage, rumpf } = B.achse(ACHSE);
 /* Schnabel im Kopfmaß, t 0 am Ansatz (unter den Federn) bis 1 an der Spitze: gerade Kanten, die Spitze ein schmaler Meißel */
 const SX = t => SB.x + SB.lang * t, tvon = x => klemm((x - SB.x) / SB.lang), kante = t => 32.0 - SB.senk * t * t, first = t => kante(t) + SB.hoch * Math.pow(1 - t ** SB.first, .92) + .03, kinn = t => { const q = Math.min(1, t / .985); return kante(t) - .015 - SB.tief * Math.pow(1 - q ** SB.kinn, .95); }, halb = t => SB.dick * mi(1, SB.meissel, Math.pow(t, .8)) * Math.sqrt(klemm((1 - t) * 22)) + .02;
@@ -38,7 +41,7 @@ function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])], b = KB;
   d = weich(d, kegel(p, [8.0 + X0 * .8, 32.7, 0], [9.9 + X0, 32.15, 0], 1.6, 1.08 * SB.dick)[0], .9);
   d = -weich(-d, kugel(q, [EX + .2, EY + .1, 3.45 * b], [1.5, 1.0, 1.15], 0), .7); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
-const bein = (p, s) => kegel(p, [SK.KNIE[0] - .6, SK.KNIE[1] + .6, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .4, SK.FERSE[1] + .5, SK.FERSE[2] * s], 1.9 * BR, .75);
+const bein = (p, s) => kegel(p, [SK.KNIE[0] - .6, SK.KNIE[1] + .6, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .4, SK.FERSE[1] + .5, SK.FERSE[2] * s], 2.0 * BR, .85);
 const amKopf = p => Math.hypot(p[0] - KM[0], p[1] - KM[1]) < 9;
 const genau = p => { let d = rumpf(p); if (amKopf(p)) d = weich(d, kopf(p), 1.4); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.0); return d; };
 const TIP = W([SB.x + SB.lang, 32]), KISTE = [[-14, Math.max(KM[0] + 6, TIP[0] + 1)], [Math.min(-1, TIP[1] - 1), 22], [-9, 9]], { feld, normal } = B.feld(genau, KISTE);
@@ -87,7 +90,7 @@ const kahl = (p, A) => { const l = L(p); return Math.hypot(p[0] - A.ort[0], p[1]
 /* ==================== 3. Kleingefieder ==================== */
 function wo(p) { const s = lage(p), x = p[0] - s.c[0], y = p[1] - s.c[1], b = x * s.n[0] + y * s.n[1], r = Math.hypot(b, p[2]) || 1, se = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, se), amBein = p[1] < SK.KNIE[1] + 1.4 && p[0] < 7 ? auf(.6, .1, d) * auf(-.4, .4, rumpf(p)) : 0, l = L(p); return { u: s.u, v: b / r, bein: amBein, t, kopf: auf(1.1, .2, kopf(p)) * auf(29.5, 31, l[1] + .3 * (l[0] - 6)), s, l }; }
 const SCHN = W([9.8 + X0, 32.6, 0]), HAUBE = S.haube || 0;
-const laenge = (p, n, A) => { const w = wo(p), l = w.l, schn = Math.hypot(p[0] - SCHN[0], p[1] - SCHN[1], p[2]); let Le = linear([[0, 2.9], [1.5, 2.9], [3, 2.7], [4.5, 2.4], [5.5, 2.1], [6.4, 1.7], [7.2, 1.35], [8, 1.1]], w.u) * (1 - .35 * auf(5.0, 5.6, w.u)); Le = mi(Le, linear([[0, .34], [1.6, .46], [3, .68], [4.4, .92], [8, 1.3]], schn), w.kopf); Le = mi(Le, mi(2.2, 1.2, w.t), w.bein); if (HAUBE) Le *= 1 + HAUBE * w.kopf * auf(5.2, 3.0, l[0]) * auf(32.6, 34, l[1]); Le = mi(Le, Math.min(Le, .5), auf(8.1 + X0, 8.9 + X0, l[0]) * auf(.1, .4, spaltL(l[0]) - l[1]) * auf(27.5, 28.5, l[1])); const a = Math.hypot(p[0] - A.ort[0], p[1] - A.ort[1], Math.abs(p[2]) - A.ort[2]); return mi(Math.min(Le, .34), Le, auf(1, 2.1, a)); };
+const laenge = (p, n, A) => { const w = wo(p), l = w.l, schn = Math.hypot(p[0] - SCHN[0], p[1] - SCHN[1], p[2]); let Le = linear([[0, 2.9], [1.5, 2.9], [3, 2.7], [4.5, 2.4], [5.5, 2.1], [6.4, 1.7], [7.2, 1.35], [8, 1.1]], w.u) * (1 - .35 * auf(5.0, 5.6, w.u)); /* Endkappe am Schwanzansatz: kurz, sonst stehen Federn quer ab */ if (w.u < 1) Le *= 1 - .7 * auf(.55, .85, -V.k(n, w.s.t)); Le = mi(Le, linear([[0, .34], [1.6, .46], [3, .68], [4.4, .92], [8, 1.3]], schn), w.kopf); Le = mi(Le, mi(2.2, 1.2, w.t), w.bein); if (HAUBE) Le *= 1 + HAUBE * w.kopf * auf(5.2, 3.0, l[0]) * auf(32.6, 34, l[1]); Le = mi(Le, Math.min(Le, .5), auf(8.1 + X0, 8.9 + X0, l[0]) * auf(.1, .4, spaltL(l[0]) - l[1]) * auf(27.5, 28.5, l[1])); const a = Math.hypot(p[0] - A.ort[0], p[1] - A.ort[1], Math.abs(p[2]) - A.ort[2]); return mi(Math.min(Le, .34), Le, auf(1, 2.1, a)); };
 const abstand = p => p[1] < SK.KNIE[1] - 1 && p[0] > -4 && p[0] < 7 && bein(p, p[2] < 0 ? -1 : 1)[0] < .4 ? .21 : mi(.262, .165, auf(.9, .2, kopf(p)) * auf(29.5, 31, L(p)[1]));
 function strich(p, n, A) {
   const w = wo(p), s = w.s, l = w.l; let d = V.m(s.t, -1); if (w.kopf > 0) { const q = W([10.6 + X0, 32.7, 0]), x = V.e([p[0] - q[0], p[1] - q[1], p[2]]); d = V.e(V.mi(d, V.p(V.p(x, VOR, -.1), HOCH, -.25), w.kopf)); }
@@ -109,7 +112,10 @@ function reihen(feld, normal) {
   const R = [], T = V.e([...SR, 0]), O = [-T[1], T[0], 0], haft = p => { for (let i = 0; i < 6; i++) p = V.p(p, normal(p), -feld(p) * .8); return p; };
   const lege = (x, y, z, Le, unten, spreiz, f) => { let p = [x, y, z]; if (unten === false) p = haft(p); else for (let i = 0; i < 8; i++) p = V.p(p, V.e([0, 1, 2].map(k => rumpf(p.map((x, j) => x + (j === k ? .1 : 0))) - rumpf(p.map((x, j) => x - (j === k ? .1 : 0))))), -rumpf(p) * .8); const n0 = V.e(V.p(V.m(O, unten === false ? -1 : 1), [0, 0, z * .28])), d = V.e(V.p(V.p(T, O, unten || 0), [0, 0, z * spreiz])), n = V.e(V.p(n0, d, -V.k(n0, d))); R.push([p, { d, n, L: Le, fall: 0, f }]); };
   let k = 0; const z1 = () => (++k * .6180339) % 1, F = (f, u, v) => f({ z: z1(), r: z1(), u, v, zz: z1, x: -20, y: 0, q: 0, p: [-10, 5, 0], l: [0, 0, 0] });
-  for (let r = 0; r < 8; r++) for (let i = 0; i < 8; i++) { const z = (i - 3.75 + (r % 2) * .5) * .55; lege(SK.SCHWANZ[0] - .6 + r * .72, SK.SCHWANZ[1] - 1.5 - r * .02, z * .8 * BR, 6.4 - r * .24 - .5 * z * z, -.10 + r * .012, .01, F(S.steiss, .4, -1)); }
+  /* Unterschwanzdecken: dicht an der Haut, versetzt, ungleich lang und mit weichen Enden */
+  for (let r = 0; r < 10; r++) for (let i = 0; i < 9; i++) { const z = (i - 4.25 + (r % 2) * .5) * .5, f = F(S.steiss, .4, -1), n0 = R.length; lege(SK.SCHWANZ[0] - .6 + r * .62, SK.SCHWANZ[1] - 1.5 - r * .02, z * .8 * BR, (5.4 - r * .22 - .30 * z * z) * (.82 + .36 * z1()), -.10, .01, { ...f, anliegend: 0, franse: .85, breit: .34, heb: .03 });
+    let [p, e] = R[n0]; for (let q = 0; q < 5; q++) p = V.p(p, normal(p), -feld(p) * .8); const m = normal(p), d = V.e(V.p(V.p(e.d, [0, 0, 1], (z1() - .5) * .16), m, -V.k(e.d, m) - .05)); if (r > 4) R[n0] = [p, { ...e, d, n: V.e(V.p(m, d, -V.k(m, d))) }]; else { /* die letzten Reihen laufen von der Haut auf die Unterseite der Steuerfedern zu */
+      p = [SK.SCHWANZ[0] + .1 + r * .5, SK.SCHWANZ[1] - 1.5, z * .8 * BR]; for (let q = 0; q < 6; q++) p = V.p(p, normal(p), -feld(p) * .8); const zi = V.p(V.p([...SK.SCHWANZ, z * 1.12], T, 5.6 - r * .95 - .35 * z * z + .8 * z1()), O, .92 - .06 * z * z + r * .06), g = V.p(zi, p, -1), D = V.e(g), M = V.e(V.p(normal(p), O, .5)); R[n0] = [p, { ...e, L: V.l(g), d: D, n: V.e(V.p(M, D, -V.k(M, D))) }]; } }
   for (let r = 0; r < 4; r++) for (let i = 0; i < 7; i++) { const z = (i - 3 + (r % 2) * .5) * .52; lege(SK.SCHWANZ[0] - .3 + r * 1.05, SK.SCHWANZ[1] + 1.4 + r * .62, z * BR, 4.6 - r * .4, false, .06, F(S.buerzel, .3, 1)); }
   /* Nasenfedern: nach vorn gerichtet, bedecken Schnabelansatz und Nasenlöcher */
   const nb = S.borsten ?? 1.5; if (nb) for (let r = 0; r < 6; r++) for (let i = 0; i < 13; i++) { const a = mi(.08, .92, (i + (r % 2) * .5) / 12.5) * Math.PI, x = 9.0 + X0 + r * .17, t = tvon(x), h = kante(t) + .25, q = [x, h + (first(t) - h) * Math.sin(a) ** .95, halb(t) * Math.sign(Math.cos(a)) * Math.abs(Math.cos(a)) ** .82], n0 = V.e([.0, Math.sin(a), Math.cos(a) * 1.1]), d = V.e([1, -.08 * Math.sin(a) + .06 * (1 - Math.sin(a)), -.10 * Math.cos(a) + (z1() - .5) * .12]), n = V.e(V.p(n0, d, -V.k(n0, d))), um = e => V.p(V.p(V.m(VOR, e[0]), HOCH, e[1]), [0, 0, 1], e[2]); R.push([W([q[0], q[1] + .05 * n[1], q[2] + .05 * n[2]]), { d: um(d), n: um(n), L: nb * KK * (.75 + .4 * z1()) * mi(1, .72, r / 5) * mi(.8, 1, Math.sin(a)), fall: .05, f: S.borste({ z: z1(), a: Math.sin(a) }) }]); }
@@ -117,7 +123,7 @@ function reihen(feld, normal) {
 }
 
 /* ==================== 4. Flügel und Schwanz ==================== */
-const ACHSE0 = S.bug || [11.3, 12.3], AD = V.e([...(S.flrichtung || [-.985, -.172]), 0]).slice(0, 2), AN = [AD[1], -AD[0]], FZ = S.flz || .85, FT = S.fluegeltief ?? .62;
+const ACHSE0 = S.bug ? [S.bug[0], S.bug[1] - NAH] : [11.3, 12.3 - NAH], AD = V.e([...(S.flrichtung || [-.985, -.172]), 0]).slice(0, 2), AN = [AD[1], -AD[0]], FZ = S.flz || .85, FT = S.fluegeltief ?? .62;
 const HM = [[-4, .2], [2, .2], [8, 0], [14, -.1], [19, -.1], [24, -.1], [32, -.7], [40, -1.6]], HH = (S.huelleh || [[-5, 2.2], [-3, 3.4], [-1, 4.7], [1, 5.5], [3, 5.85], [6, 5.7], [9, 5.1], [14, 3.9], [20, 2.3], [26, 1.4], [32, 1.0], [40, .8]]).map(a => [a[0], a[1] * BR]), HB = (S.huelleb || [[-5, 2.1], [-3.5, 3.2], [-2, 4.4], [0, 5.7], [2, 6.4], [5, 6.7], [9, 6.3], [14, 5.3], [19, 4.0], [24, 2.9], [30, 2.0], [40, 1.5]]).map(a => [a[0], a[1] * BR]);
 const { quer, huelle } = Greif3d.huellen({ ACHSE0, AD, AN, HM, HH, HB }), tafel = Greif3d.tafel;
 const HANDG = [-2, 19], SPITZE = [.2, 27], TF = S.tief || .98, [KY, KL] = S.stauch || [.68, .72];
@@ -141,7 +147,7 @@ const FEDERN = (() => {
 })();
 const SCHULTER = (() => { const Sc = []; for (let r = 0; r < 7; r++) for (let i = 0; i < 4; i++) { const k = r * 11 + i, f = (i + (r % 2) * .5) / 3.5, zt = [3.1, 5.2, 7.5, 9.9, 12.4, 15.1, 17.8][r] * FZ - f * [.2, .4, .65, 1.0, 1.5, 2.0, 2.4][r] + .45 * wuerfel(k, 11), Le = [4.0, 4.5, 5.0, 5.7, 6.5, 7.3, 8.0][r] * (1 + .06 * wuerfel(k, 12)), a = mi(1.50, .56, f) + .04 * wuerfel(k, 13); Sc.push({ a: [zt - Le, quer(Math.max(0, zt - Le), a + .03)], b: [zt, quer(Math.max(0, zt), a - .02)], h: [.42, .62, .72, .76, .76, .74, .7][r], B: [.9, 1.0, 1.1, 1.18, 1.25, 1.28, 1.25][r] * (1 + .08 * wuerfel(k, 14)), r, i }); }
   /* helles Schulterfeld: eigene dichte Lage kurzer Federn, längliches Feld entlang des Flügels (i ab 10, das Muster färbt es) */
-  const SF = S.schulterfeld; if (SF) { const NL = SF.lang || 12, NQ = 7; for (let n = 0; n < NL; n++) for (let q = 0; q < NQ; q++) { const t = (n + (q % 2) * .5) / (NL - .5), u = mi(SF.von, SF.bis, t), h = SF.halb * Math.pow(Math.max(0, Math.sin(Math.PI * mi(.12, .95, t))), .55), a = mi(SF.mitte[0], SF.mitte[1], t) + (q / (NQ - 1) * 2 - 1) * h, Le = 3.2 - .5 * auf(.6, 1, t); Sc.push({ a: [u - Le * .5, quer(Math.max(0, u - Le * .5), a + .02)], b: [u + Le * .5, quer(Math.max(0, u + Le * .5), a - .02)], h: 1.12 - .02 * q + .08 * t, B: .95 * (1 - .3 * auf(.75, 1, t)), r: n, i: 10 + q }); } }
+  const SF = S.schulterfeld; if (SF) { const NL = SF.lang || 8, NQ = 5; for (let n = 0; n < NL; n++) for (let q = 0; q < NQ; q++) { const k = n * 13 + q * 5, t = klemm((n + (q % 2) * .5 + .30 * wuerfel(k, 21)) / (NL - .5)), u = mi(SF.von, SF.bis, t), h = SF.halb * Math.pow(Math.max(0, Math.sin(Math.PI * mi(.14, .93, t))), .55), a = mi(SF.mitte[0], SF.mitte[1], t) + (q / (NQ - 1) * 2 - 1) * h * (1 + .16 * wuerfel(k, 22)), Le = (4.3 - .8 * auf(.6, 1, t)) * (1 + .14 * wuerfel(k, 23)), sch = .05 * wuerfel(k, 24); Sc.push({ a: [u - Le * .5, quer(Math.max(0, u - Le * .5), a + .02 - sch)], b: [u + Le * .5, quer(Math.max(0, u + Le * .5), a - .02 + sch)], h: 1.06 + .035 * ((q * 2 + n) % 5) + .06 * t, B: 1.12 * (1 - .3 * auf(.75, 1, t)), r: n, i: 10 + q }); } }
   return Sc; })();
 const BUERZEL = (() => { const Sc = [], Y = [[7, 5.6], [10, 5.0], [14, 3.9], [17, 2.9], [21, 1.6], [26, .3]], Z = [[7, 5.4], [12, 4.4], [15, 3.4], [19, 2.6], [26, 2.0]], C = [[7, 0], [16, .3], [26, -1.3]], pt = (u, a) => { const c = tafel(C, u), y = c + (tafel(Y, u) * BR - c) * Math.cos(a), z = tafel(Z, u) * BR * Math.sin(a); return [ACHSE0[0] + AD[0] * u + AN[0] * y, ACHSE0[1] + AD[1] * u + AN[1] * y, z]; }; [[15, 23.5, 5], [12, 20, 5], [9.4, 16, 4]].forEach(([u0, u1, n], r) => { for (let i = 0; i < n; i++) { const a = ((i + .5) / n * 2 - 1) * 1.05, e = u1 - 1.4 * a * a + .3 * wuerfel(i, r + 20); Sc.push({ P: [pt(u0, a), pt((u0 + e) / 2, a * .97), pt(e, a * .9)], w: [[.4, 1, 1], [0, .4, .9], [0, 0, .35]][r], a, r, i, B: 1.4 }); } }); return Sc; })();
 /* Stützschwanz: die mittleren Federn am längsten, steif und spitz, dachförmig geschichtet, die Spitze liegt am Stamm auf */
@@ -150,8 +156,9 @@ const SL = S.schwanz || 18.2, SCHWANZ = { richtung: [...SR, 0], oben: [SR[1], -S
 /* ==================== 6. Beine, Rumpfform im Flug, Verhalten ==================== */
 const bf = S.fuss || 1, drei = S.zehen === 3;
 /* Kletterfuß: zwei Zehen nach oben, die äußere (4.) zur Seite und nach unten, die kleine erste nach innen unten. Winkel nach außen gezählt */
-const BEIN = { farbe: S.beinfarbe || [104, 100, 92], kralle: S.krallenfarbe || [44, 42, 42], knie: .40 * bf, lauf: [.40 * bf, .08, .10], sohle: .34, spiegel: 1,
-  zehen: [[-.22, 2.7 * bf], [.30, 3.3 * bf], [drei ? 2.5 : 1.75, 3.3 * bf]], zehR: [.34 * bf, .23 * bf, .06], hinten: drei ? [0, 1.2 * bf] : [1.5 * bf, 1.3 * bf, -2.75], krallen: [1.6 * bf, 1.75 * bf, 1.6 * bf], krallR: [.23 * bf, .015], befiedert: null };
+const BEIN = { farbe: S.beinfarbe || [104, 100, 92], kralle: S.krallenfarbe || [44, 42, 42], knie: .50 * bf, lauf: [.50 * bf, .08, .12], sohle: .36, spiegel: 1,
+  zehen: [[-.32, 2.5 * bf], [.34, 3.0 * bf], [drei ? 2.4 : 1.65, 3.1 * bf]], zehR: [.44 * bf, .29 * bf, .08], hinten: drei ? [0, 1.2 * bf] : [1.6 * bf, 1.3 * bf, -2.45], krallen: [1.6 * bf, 1.75 * bf, 1.6 * bf], krallR: [.27 * bf, .015],
+  /* Schenkelfedern hängen über den oberen Lauf */ befiedert: { bis: .52, reihen: 7, rund: 15, L: 2.2, B: .25, dick: .66, hebt: .05, streu: .4, farbe: S.hose({ p: [2, 3, 3], u: 3, v: 0, z: .5, r: .5, t: .5, zz: () => .5, x: -20, y: 0, q: 3, l: [0, 0, 0] }).c.map(x => (x / 255) ** 2.2 * .86) } };
 const FORM = { schmal: [[.92, .92, .9], [.86, .84, .86], [.82, .76, .82], [.80, .70, .80], [.80, .70, .82], [.82, .74, .84], [.86, .80, .86], [.94, .92, .90], [1, 1, .97]], beuge: [0, 0, 0, 0, .05, .10, .15, .15, 0], knieFlug: [3.0, .6, .42], laufFlug: .35, schulterfest: 1 };
 const vhm = (a, b) => { const r = { ...a }; for (const n in b) r[n] = b[n] && typeof b[n] === "object" && !Array.isArray(b[n]) ? vhm(a[n] || {}, b[n]) : b[n]; return r; };
 const VH = vhm({
@@ -176,7 +183,7 @@ return {
   fl: { ACHSE0, AD, AN, HM, HH, HB, FEDERN, SCHULTER, BUERZEL, p: { schulter: [2.6, 2.4, 4.0 * BR], hand: [HANDG[0], HANDG[1] * KY], knick: [17 * KY, 20 * KY], hd: 19.3 * KY, wink: [12 * KY, 25 * KY], wende: [10 * KY, 22 * KY], twist: 26 * KY, ...S.flp } },
   sw: SCHWANZ, bein: BEIN, form: FORM, vh: VH, haken: {},
   schatten: { r: [32, 52], mitte: [[-1, 9], [0, 10]] }, kopfExtra: {},
-  ansichten: { ...FLUGBILDER, seite: [0, 3, SV, 27, {}], links: [180, 3, SV, 27, {}], schraeg: [38, 6, SV, 27, {}], vorn: [90, 4, [0, 9, 0], 27, {}], hinten: [-90, 6, SV, 27, {}], schulter: [-45, 6, SV, 27, {}], brust: [40, 3, [8, 8, 0], 12, {}], beine: [15, 5, [4, 3, 0], 8, {}], beinevorn: [65, 5, [4, 3, 0], 8, {}], ruecken: [-60, 25, SV, 27, {}],
+  ansichten: { ...FLUGBILDER, seite: [0, 3, SV, 27, {}], links: [180, 3, SV, 27, {}], schraeg: [38, 6, SV, 27, {}], vorn: [90, 4, [0, 9, 0], 27, {}], hinten: [-90, 6, SV, 27, {}], schulter: [-45, 6, SV, 27, {}], brust: [40, 3, [8, 8, 0], 12, {}], beine: [15, 5, [4, 3, 0], 8, {}], beinevorn: [65, 5, [4, 3, 0], 8, {}], steiss: [35, 0, [-9, 4, 0], 9, {}], ruecken: [-60, 25, SV, 27, {}],
     kopf: [0, 2, [KV[0], KV[1], 0], 8, {}], kopf3: [40, 3, [KV[0], KV[1], 0], 8, {}], kopfv: [82, 2, [KV[0], KV[1], 0], 8, {}], kopfh: [-70, 10, [KV[0], KV[1], 0], 9, {}], kopfo: [30, 45, [KV[0], KV[1], 0], 9, {}], kinn: [75, -40, [KV[0], KV[1], 0], 8, {}], offen: [30, 3, [KV[0], KV[1], 0], 8, { schnabel: .5, kehle: .3 }],
     seitlich: [-20, 3, [KV[0], KV[1], 0], 9, { kw: -.9 }], augnah: [12, 3, W([EX, EY, 0]), 1.9, {}],
     fkopfs: [0, 0, [16, 12, 0], 10, FLUG], fkopfo: [70, 40, [16, 12, 0], 10, FLUG], fkopfu: [80, -25, [16, 12, 0], 10, FLUG], ...S.ansichten }
@@ -209,7 +216,7 @@ spechte.bunt = (o = {}) => {
   const unten = Q => { const { x, y, u, v, z, zz, r, q } = Q;
     if (u > 5.6) { if (v > .7 && q < 1.8) return klar(S(z)); const k = kopf(Q); if (y > -5.6 || band(AST, x, y) < 0 || band(BART, x, y) < 0) return k; }
     if (u > 4.2 && v > .34 + .1 * (u - 4.2)) return klar(S(z));
-    const g = u + (r - .5) * P.rotweich * 6; if (g < P.rotab && v < .5) return klar(paar(P.rot, z), { franse: .8, breit: .36, heb: .1 });
+    const g = u + (r - .5) * P.rotweich * 6; if (g < P.rotab && v < .5) return klar(paar(P.rot, z), { franse: 1, breit: .26, heb: .12 });
     const strich = P.striche && v > -.75 && zz() < P.striche; return klar(V.mi(paar(P.bauch, z), paar(P.kehle, z), auf(4, 6, u)), { franse: 1, breit: .27, heb: .14, kehle: auf(5.6, 6.6, u), ...(strich ? { typ: 1, mc: [52, 44, 40], w: 1.3 } : {}) }); };
   return { kopffarbe: kopf, unten,
     ruecken: Q => { const c = P.rueckenmitte && P.rueckenmitte(Q); return klar(c || S(Q.z), { rand: [44, 45, 52], randb: c ? 0 : .08, franse: .4, breit: .44, heb: .1 }); },
@@ -231,10 +238,10 @@ spechte.muster = (o = {}) => {
   if(g<.5){c=mix(SW,GL,.5*hs(vec2(z,2.)));float n=${f1(P.reihen)},a=fleck(y+.02*i,x,n,${f1(P.fleck)}+.14*(1.-falt),.16,.99),rand=x>0.?smoothstep(.12+.18*falt,.24+.18*falt,ax):smoothstep(.22,.34,ax)*(1.-smoothstep(.70,.82,ax));a*=rand;if(un){c=mix(UN,UN*.55,smoothstep(.3,1.,y));c=mix(c,HE*.85,a*step(x,0.)+a*.7*step(0.,x));}else c=mix(c,HE,a);c=mix(c,HE,smoothstep(.972,.985,y)*.6*step(i,6.5));}
   else if(g<1.5||g>5.5){c=mix(SW,GL,.6*hs(vec2(z,2.)));float n=${f1(P.armreihen)},a=fleck(y+.012*mod(i,2.),x,n,${f1(P.fleck)}+.12*(1.-falt),.12,.95);a*=smoothstep(.12+.18*falt,.24+.18*falt,ax)*(1.-smoothstep(.80,.92,r)*step(x,0.));if(g>5.5)a*=step(x,0.);if(un){c=mix(UN,UN*.6,smoothstep(.3,1.,y));c=mix(c,HE*.85,a);}else c=mix(c,HE,a);}
   else if(g<2.5){
-    if(ar>4.5&&ar<5.5&&i>9.5)c=${f3(P.feld)}*(.94+.10*hs(vec2(z,4.)));
+    if(ar>4.5&&ar<5.5&&i>9.5){/* Schulterfeld: ausgefranste Ränder, jede Feder für sich schattiert */float fz=hs(vec2(floor(ba*.8),z*57.));if(ax>pr*(1.-.42*fz*smoothstep(.25,.8,y)))discard;c=${f3(P.feld)}*(.84+.18*hs(vec2(z,4.)))*mix(.80,1.04,smoothstep(.15,.6,y))*mix(1.,.86,smoothstep(.55,.95,r));}
     ${P.ruecken ? `else if(ar>4.5&&ar<5.5&&i<${f1(P.ruecken.bis ?? 1.5)}||ar>3.5&&ar<4.5&&falt<.5&&vL>5.5&&${P.ruecken.buerzel ? "true" : "false"})c=mix(SW,${f3(P.ruecken.farbe || P.hell)}*(.92+.12*hs(vec2(z,4.))),${P.ruecken.leiter ? "smoothstep(.60,.66,y)*(1.-smoothstep(.84,.90,y))" : "smoothstep(.05,.3,y)"});/* heller Rücken: ganzes Feld oder Leiter */` : ""}
     else if(ar>3.5&&ar<4.5&&falt<.5&&vL>5.5)c=${f3(P.buerzel)};
-    else if(falt>.02&&!un&&ar>3.5&&ar<8.5&&i>${f1(P.feldab)}+.25*(ar-4.))c=mix(SW,${f3(P.feld)}*(.94+.10*hs(vec2(z,4.))),smoothstep(.1,.45,falt));/* offen liegt das helle Schulterfeld auf den inneren Decken */
+    else if(falt>.02&&!un&&ar>3.5&&ar<7.6+hs(vec2(z,6.))&&i>${f1(P.feldab)}+.3*(ar-4.))c=mix(SW,${f3(P.feld)}*(.94+.10*hs(vec2(z,4.))),smoothstep(.1,.45,falt));/* offen liegt das helle Schulterfeld auf den inneren Decken */
     else{c=mix(SW*1.05,GL,(.2+.6*hs(vec2(z,3.)))*(1.-r));c=mix(c,GL*1.7,smoothstep(.80,.96,kr)*.35);${P.decken ? `if(ar>1.5&&!(ar>4.5&&ar<5.5)){float t=smoothstep(.55,.35,length(vec2(x*1.5,(y-.80)/.17)));c=mix(c,HE,t*${f1(P.decken)});}` : ""}}}
   else if(g<3.5){c=mix(HE*.62,HE*.8,hs(vec2(z,5.)));if(ar>4.5)c=mix(c,UN,.6);}
   else if(g<4.5){c=mix(SW*1.2,GL,.35*hs(vec2(z,2.)));if(un)c=c*1.6+.01;float a=step(${f1(P.schwanzab)},i);float s=y*${f1(P.schwanzband)}+.3*x,k=abs(fract(s)-.5),w=fwidth(s)+.05;float d=smoothstep(.20+w,.20-w,k)*step(.12,y);float hell=a*smoothstep(.86-.09*i,.90-.09*i,y);c=mix(c,mix(${f3(P.schwanzhell)},SW*1.6,d),hell);}

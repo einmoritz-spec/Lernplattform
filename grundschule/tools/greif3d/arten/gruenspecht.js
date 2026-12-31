@@ -7,7 +7,7 @@ module.exports = kleid => {
 const mann = !kleid;
 const k = (c, extra) => ({ c, typ: 0, randb: 0, franse: .35, breit: .42, heb: .06, kehle: 0, ...extra });
 const paar = (a, z) => V.mi(a[0], a[1], z);
-const OLIV = [[90, 102, 42], [104, 116, 50]], BUERZ = [[154, 160, 48], [172, 174, 60]], HELL = [[178, 188, 146], [192, 200, 160]], WANGE = [[192, 200, 168], [206, 212, 182]], SCHWARZ = [[17, 17, 19], [30, 29, 31]], ROT = [[166, 16, 24], [198, 30, 32]];
+const OLIV = [[90, 102, 42], [104, 116, 50]], BUERZ = [[154, 160, 48], [172, 174, 60]], HELL = [[166, 181, 164], [180, 194, 178]], WANGE = [[184, 196, 184], [198, 208, 198]], SCHWARZ = [[17, 17, 19], [30, 29, 31]], ROT = [[166, 16, 24], [198, 30, 32]];
 /* Abstand zu einem Streifen [x, y, halbe Breite], unter 0 liegt darin */
 const band = (B, x, y) => { let d = 9; for (let i = 1; i < B.length; i++) { const a = B[i - 1], b = B[i], ux = b[0] - a[0], uy = b[1] - a[1], t = klemm(((x - a[0]) * ux + (y - a[1]) * uy) / (ux * ux + uy * uy)); d = Math.min(d, Math.hypot(x - a[0] - ux * t, y - a[1] - uy * t) - mi(a[2], b[2], t)); } return d; };
 const MASKE = [[3.6, -.20, .95], [1.6, -.05, 1.45], [.2, -.05, 1.40], [-1.0, -.20, .75]], BART = [[2.9, -1.35, .55], [1.3, -2.15, .80], [-.2, -2.95, .80], [-1.5, -3.45, .30]], KERN = [[2.0, -1.8, .22], [1.1, -2.25, .46], [-.2, -2.9, .46], [-.8, -3.15, .16]];
@@ -21,10 +21,10 @@ const kopffarbe = Q => { const { x, y, z, r } = Q, rn = (r - .5) * .16, glatt = 
 const unten = Q => { const { x, u, v, z, y } = Q;
   if (u > 5.8 && v > .1) return kopffarbe(Q).c && u > 7.6 ? kopffarbe(Q) : k(V.mi(paar(HELL, z), paar(OLIV, z), auf(.1, .5, v)), { franse: .6 });
   if (u > 6.6) return kopffarbe(Q);
-  return k(V.mi(paar(HELL, z), [164, 176, 118], auf(0, .45, v)), { franse: .9, breit: .30, heb: .11, kehle: auf(5.6, 6.6, u) }); };
+  return k(V.mi(paar(HELL, z), [142, 162, 120], auf(0, .45, v)), { franse: .9, breit: .30, heb: .11, kehle: auf(5.6, 6.6, u) }); };
 const ruecken = Q => k(paar(Q.u < 1.6 ? BUERZ : OLIV, Q.z), { franse: .6, breit: .40, heb: .08, rand: Q.u < 1.6 ? [186, 186, 80] : [118, 128, 58], randb: .08 });
 const farben = { kopffarbe, unten, ruecken, hose: Q => k(paar(HELL, Q.z), { franse: 1, breit: .26, heb: .14 }),
-  /* Steiß mit feinen dunklen Winkeln */ steiss: Q => k(paar([[160, 170, 128], [176, 184, 142]], Q.z), { franse: .7, breit: .34, ...(Q.zz() < .22 ? { typ: 1, mc: [92, 98, 62], w: 1.2 } : {}) }),
+  /* Steiß mit feinen dunklen Winkeln */ steiss: Q => k(paar([[150, 164, 142], [166, 178, 156]], Q.z), { franse: .7, breit: .34, ...(Q.zz() < .22 ? { typ: 1, mc: [92, 98, 62], w: 1.2 } : {}) }),
   buerzel: Q => k(paar(BUERZ, Q.z), { franse: .7 }), borste: ({ z }) => k(paar(SCHWARZ, z), { franse: .8, breit: .15, heb: .04 }) };
 const basis = spechte.muster({ schwarz: [.024, .019, .010], glanz: [.040, .033, .017], hell: [.66, .66, .52], unten: [.17, .17, .11] });
 return { name: "Grünspecht", laenge_cm: 32, spannweite_cm: 51, mcm: 0.4839,
@@ -39,7 +39,7 @@ return { name: "Grünspecht", laenge_cm: 32, spannweite_cm: 51, mcm: 0.4839,
     vh: { schlag: 5.4, wellen: { takt: 1.7, zu: [.45, .60, .82, .96], hoch: 4.4, nick: .13 }, rufen: { offen: .34, takt: .22, laut: .15, n: 16, kehle: .25, kn: .18, wirbel: .8, schlaege: 14 } }, gewichte: { rufen: 1.7, trommeln: .15 } }, kleid),
   glsl: { ...basis, konst: basis.konst + `
     const vec3 OL=vec3(.112,.138,.026),OD=vec3(.055,.064,.016),BZ=vec3(.36,.36,.045);`, muster: `
-  if(g<.5){c=mix(SW,GL,.5*hs(vec2(z,2.)));float a=fleck(y+.02*i,x,7.5,.28+.10*(1.-falt),.10,.99)*smoothstep(.02+.24*falt,.14+.24*falt,ax)*(x<0.?1.-.25*falt:.6*(1.-falt))*(1.-falt*(.3+.7*smoothstep(.55,.75,ax)));
+  if(g<.5){c=mix(SW,GL,.5*hs(vec2(z,2.)));float zu=1.-falt,a=fleck(y+.004*i,x,11.,.26,.10,.99)*smoothstep(.02,.14,ax)*mix(1.,step(x,0.)*smoothstep(.40,.52,ax),zu);
     if(un){c=mix(UN,UN*.6,smoothstep(.3,1.,y));c=mix(c,HE*.8,a);}else{if(x<0.)c=mix(c,OD,smoothstep(.45,.2,y));c=mix(c,HE,a);}}
   else if(g<1.5||g>5.5){c=mix(SW,OL*.8,(x<0.?.9:.7)*(1.-.5*smoothstep(.7,1.,y)));c*=.95+.10*hs(vec2(z,2.));if(un)c=mix(UN,UN*.6,smoothstep(.3,1.,y));}
   else if(g<2.5){

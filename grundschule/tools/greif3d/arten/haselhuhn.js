@@ -3,9 +3,17 @@
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), huhn = require("./_huehner.js");
 module.exports = kleid => {
-/* geduckt wie auf den Fotos: Rumpf, Kopf und Gelenke 2.7 Einheiten tiefer als das Rebhuhn */
-const D = 2.7, ACHSE = [[-9.5, 16.8, 2.0, 2.6, 2.6], [-6.8, 16.5, 4.4, 5.6, 4.5], [-3.6, 16.5, 6.6, 8.2, 6.3], [0, 17.1, 7.7, 9.6, 7.3], [3.7, 18.5, 7.9, 10.0, 7.4], [7.0, 21.2, 7.0, 8.9, 6.6], [9.2, 25.2, 5.4, 6.3, 5.2], [10.2, 30.0, 3.7, 3.9, 3.6]].map(a => [a[0], a[1] - D, ...a.slice(2)]);
-const TIEF = { breit: 1.05, fuelle: .93, achse: ACHSE, kopfmitte: [12.0, 34.8 - D], bug: [7.6, 23.2 - D], sk: { HUEFTE: [.2, 13.4 - D], KNIE: [2.6, 10.6 - D, 3.1], FERSE: [-.9, 5.6 - D * .55, 2.8], HALS_A: [7.4, 23.5 - D], SCHWANZ: [-9.0, 17.4 - D] } };
+/* Umriss vom Foto abgenommen: Achse (Rumpf schlank und fast waagerecht, Hals abgesetzt), kleiner Kopf, Gelenke */
+const ACHSE = [[-10.18, 11.36, 2.0, 2.4, 1.8], [-7.08, 11.84, 3.94, 4.67, 3.53], [-3.02, 12.75, 5.38, 7.07, 5.11], [1.52, 14.52, 6.3, 7.23, 5.54], [5.51, 17.03, 6.44, 6.79, 5.42], [8.84, 20.63, 5.25, 5.99, 4.61], [11.42, 24.37, 3.52, 4.52, 3.82], [13.66, 28.03, 2.6, 2.6, 2.4699999999999998]];
+const FORM_A = { achse: ACHSE, kopfmitte: [14.41, 29.75], kopf: 0.73, auge: .66, bug: [9.14, 22.63], flrichtung: [-0.853, -0.522], flz: 0.746,
+  sk: { HUEFTE: [0.5, 11.92], KNIE: [2.9, 7.7, 2.6], FERSE: [-0.6000000000000001, 4.3, 2.4], FUSS: [1.5, .5, 2.5], HALS_A: [9.24, 22.83], HALS_TA: [.6, .8], SCHWANZ: [-9.78, 11.66] } };
+/* Gefiederfelder sind am Rumpf des Rebhuhns beschrieben: ref(u, v) Ort dort zur Lage auf der Achse, um(x, y) von dort auf diesen Rumpf */
+const ALT = [[-9.5, 16.8, 2.0, 2.6], [-6.8, 16.5, 4.4, 5.6], [-3.6, 16.5, 6.6, 8.2], [0, 17.1, 7.7, 9.6], [3.7, 18.5, 7.9, 10.0], [7.0, 21.2, 7.0, 8.9], [9.2, 25.2, 5.4, 6.3], [10.2, 30.0, 3.7, 3.9], [10.9, 34.8, 2.8, 2.8]];
+const stelle = (T, i) => { const a = T[Math.max(0, i - 1)], b = T[Math.min(T.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]); return [-(b[1] - a[1]) / l, (b[0] - a[0]) / l]; };
+const zwischen = (T, u) => { const i = Math.max(0, Math.min(T.length - 2, Math.floor(u))), t = Math.max(0, Math.min(1, u - i)), n0 = stelle(T, i), n1 = stelle(T, i + 1), m = k => T[i][k] + (T[i + 1][k] - T[i][k]) * t; return { c: [m(0), m(1)], n: [n0[0] + (n1[0] - n0[0]) * t, n0[1] + (n1[1] - n0[1]) * t], o: m(2), u: m(3) }; };
+const ref = (u, v) => { const s = zwischen(ALT, u), r = v * (v > 0 ? s.o : s.u); return [s.c[0] + s.n[0] * r, s.c[1] + s.n[1] * r]; };
+const NEU = [...ACHSE, [13.71, 28.75, 2.2, 2.2]];
+const um = (x, y) => { let best = 0, d = 1e9; for (let u = 0; u <= 8; u += .05) { const s = zwischen(ALT, u), e = Math.hypot(x - s.c[0], y - s.c[1]); if (e < d) { d = e; best = u; } } const a = zwischen(ALT, best), b = zwischen(NEU, best), q = (x - a.c[0]) * a.n[0] + (y - a.c[1]) * a.n[1], r = q / (q > 0 ? a.o : a.u) * (q > 0 ? b.o : b.u); return [b.c[0] + b.n[0] * r, b.c[1] + b.n[1] * r]; };
 const GRAU = [132, 133, 134], GRAU_D = [88, 84, 80], BRAUN = [110, 96, 82], BRAUN_D = [58, 44, 34], ROST = [160, 82, 38], WEISS = [206, 202, 192], SCHW = [22, 19, 19];
 const flach = (c, extra) => ({ c, typ: 0, randb: 0, franse: .35, breit: .3, heb: .08, kehle: 0, ...extra });
 /* Abstand zu einem Linienzug im Kopfmaß, x, y vom Auge aus */
@@ -30,7 +38,7 @@ const ruecken = ({ u, z, r }) => {
 /* geschuppt: jede Feder weiß mit großem dunklem Spitzenfleck und weißem Saum */
 const schuppe = (grund, fleck, w, breit = .46) => ({ c: grund, typ: 3, w, mc: fleck, randb: .2, rand: WEISS, franse: .2, breit, heb: .16 });
 function unten({ p, u, v, z, r }) {
-  const x = p[0] + (r - .5), y = p[1] + D + (r - .5);
+  const q = ref(u, v), x = q[0] + (r - .5), y = q[1] + (r - .5);
   if (y < 10.2 || (x < -7 && v < -.1)) return { c: V.mi([196, 188, 172], WEISS, z), typ: z > .7 ? 3 : 0, w: .5, mc: [110, 88, 70], franse: .8, breit: .34, heb: .12, randb: 0 };
   if (y < 12.6 && x < 5) return schuppe(V.mi(WEISS, [210, 202, 188], z), [92, 74, 60], .55);
   if (u > 6.0) return schuppe(V.mi([200, 190, 174], [176, 164, 146], z), [46, 36, 30], .8, .38);
@@ -44,7 +52,7 @@ function lagen({ lege, seite, z }) {
   for (const s of [1, -1]) for (let r = 0; r < 7; r++) for (let i = 0; i < 13; i++) {
     const y = 12.2 + r * 1.15 + (i % 2) * .5, x = -5.2 + i * .95 + (y - 15) * .3 + (z() - .5) * .5; if (x > 6.4 || y > 19.5 - Math.max(0, -x) * .3 || y < 12.6 + .15 * x) continue;
     const a = z(), rost = a > .12;
-    lege(seite(x, y - D, s), [-1, -.36, 0], 3.3, { c: rost ? V.mi(ROST, [138, 66, 32], z()) : [110, 88, 70], typ: rost ? 0 : 3, w: .8, mc: [36, 28, 24], franse: .2, breit: .42, heb: .18, randb: .3, rand: WEISS });
+    const a2 = um(x, y), b2 = um(x - 1, y - .36); lege(seite(a2[0], a2[1], s), [b2[0] - a2[0], b2[1] - a2[1], 0], 2.7, { c: rost ? V.mi(ROST, [138, 66, 32], z()) : [110, 88, 70], typ: rost ? 0 : 3, w: .8, mc: [36, 28, 24], franse: .2, breit: .42, heb: .18, randb: .3, rand: WEISS });
   }
 }
 const GLSL = {
@@ -68,12 +76,11 @@ const GLSL = {
   schaft: [.30, .24, .16], bauch: [.40, .37, .32], lid: [[.45, .030, .012], [.30, .05, .02]], glanz: [.55, .52, .48], hornglanz: .5,
   rund: [.40, .45, .55, .50, .85, .50], kerbe: [.70, .66, .60, .75, .85], atem: [12, 8]
 };
-const art = huhn({ ...TIEF, kopffarbe, ruecken, unten, hose, steiss, buerzel, lagen, saat: 11,
+const art = huhn({ ...FORM_A, vh: { nick: -.2, flug: { kopf: [1.6, -4.2, -.1] } }, kopffarbe, ruecken, unten, hose, steiss, buerzel, lagen, saat: 11,
     rose: { farbe: [196, 44, 26], dick: .3, lang: 1.15, hoch: .92 },
-    /* kurze spitze Haube: der Schädel läuft hinten oben aus, darauf aufgestellte Scheitelfedern */
-    kopfplus: [[5.7, 36.1, 0, 1.5, .95, .9], [4.9, 36.75, 0, .85, .65, .5]],
-    schopf: { beide: false, x: 5.0, y: 37.3, z: .5, L: 1.9, n: 90, richtung: [-.75, .66, 0], farbe: ({ z }) => ({ c: V.mi([52, 38, 30], [90, 70, 54], z), typ: z > .75 ? 1 : 0, w: .4, mc: [130, 110, 90], franse: .8, breit: .22, heb: .25, randb: 0, kehle: 0 }) }, haube: 1.2,
-    schwanzform: "kurz", schwanz: 13.2, faecher: 52, schwanzbreit: 2.25, schwanzrichtung: [-.99, -.14],
+    /* kurze anliegende Haube: setzt den Scheitel nach hinten fort */
+    schopf: { beide: false, x: 5.3, y: 35.6, z: 1.3, L: 1.4, n: 90, richtung: [-1, .08, 0], farbe: ({ z }) => ({ c: V.mi([70, 52, 40], [92, 72, 54], z), typ: z > .75 ? 1 : 0, w: .4, mc: [122, 104, 86], franse: .8, breit: .26, heb: .1, randb: 0, kehle: 0 }) }, haube: .3,
+    schwanzform: "kurz", schwanz: 11.89, faecher: 52, schwanzbreit: 2.25, schwanzrichtung: [-0.994, 0.111],
     schnabelform: { lang: 3.3, hoch: 1.2, tief: .85, dick: .95, haken: .55 },
     horn: [62, 56, 54], spitz: [30, 27, 27], iris: [78, 42, 22], ring: [150, 60, 40], beinfarbe: [146, 134, 118],
     befiedert: { bis: .55, reihen: 5, rund: 11, L: 1.6, B: .3, dick: .25 },
@@ -84,7 +91,7 @@ const spitzeX = art.app.box[0][1] - .9, s0 = art.schnabel;
 art.schnabel = (f, n) => { const M = s0(f, n); M.P.forEach((p, i) => { if (M.K[i] === 7 && p[0] > spitzeX) p[0] = spitzeX; }); return M; };
 /* die Schuppen der Unterseite sind groß: dort längere Federn */
 const { laenge: l0 } = art.GF;
-art.GF.laenge = (p, n, A) => l0(p, n, A) * (1 + .4 * auf(26 - D, 23 - D, p[1]) * auf(10 - D, 12 - D, p[1]) * auf(-7, -4, p[0]));
+art.GF.laenge = (p, n, A) => { const w = art.K.lage(p); return l0(p, n, A) * (1 + .35 * auf(6.6, 5.6, w.u) * auf(.5, 1.5, w.u) * (p[1] < w.c[1] ? 1 : 0)); };
 return { name: "Haselhuhn", laenge_cm: 36, spannweite_cm: 51, bezug_cm: 41, mcm: 0.3064,
   ...art,
   glsl: { ...GLSL, lauf: [.50, .44, .35] } };

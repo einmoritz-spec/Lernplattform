@@ -4,7 +4,7 @@
 const { mi, auf, V } = require("../rechnen.js"), taube = require("./_tauben.js");
 require("../../../js/greif3d.js");
 module.exports = kleid => {
-const KOPF0 = [96, 103, 118], KOPF1 = [103, 111, 125], GRUEN = [68, 112, 101], VIOLETT = [117, 103, 132], BRUST = [125, 118, 127];
+const KOPF0 = [112, 123, 143], KOPF1 = [120, 131, 151], GRUEN = [68, 112, 101], VIOLETT = [117, 103, 132], BRUST = [143, 138, 152];
 const glatt = (c, extra = {}) => ({ c, typ: 0, randb: 0, franse: .45, breit: .4, heb: .08, ...extra });
 const kopffarbe = ({ y, z }) => glatt(V.mi(KOPF0, KOPF1, z), { franse: .75, breit: .28, heb: .05, kehle: auf(-.5, -1.8, y) });
 /* nur ein grün-violett glänzender Fleck an der Halsseite */
@@ -15,18 +15,18 @@ function hals(p, z, r) {
   if (d < 1.9 && r > .5) return glatt(V.mi(VIOLETT, KOPF0, .5), { breit: .36, kehle: .8 });
   return null;
 }
-const ruecken = ({ z }) => glatt(V.mi([108, 114, 128], [116, 122, 135], z), { franse: .25, breit: .46, heb: .03 });
+const ruecken = ({ z }) => glatt(V.mi([128, 139, 159], [136, 147, 167], z), { franse: .25, breit: .46, heb: .03 });
 /* Brust weinrötlich grau überhaucht, sonst hell blaugrau */
 const unten = ({ u, z, v, r }) => {
   const brust = auf(2.8, 4.8, u + (r - .5) * .8 - .5 * v) * auf(6.8, 5.8, u);
-  let c = V.mi(V.mi([130, 136, 150], [139, 145, 158], z), V.mi(BRUST, [132, 124, 133], z), brust); c = V.mi(c, KOPF0, auf(5.8, 7.0, u));
+  let c = V.mi(V.mi([154, 166, 188], [162, 174, 195], z), V.mi(BRUST, [149, 144, 157], z), brust); c = V.mi(c, KOPF0, auf(5.8, 7.0, u));
   return glatt(c, { franse: .65, breit: .34, kehle: auf(5.0, 6.8, u) });
 };
-const hose = ({ z }) => glatt(V.mi([132, 141, 156], [141, 150, 165], z), { franse: 1, breit: .26, heb: .15 });
-const steiss = ({ z }) => glatt(V.mi([125, 134, 152], [134, 143, 161], z), { franse: .7, breit: .34 });
-const buerzel = ({ z }) => glatt(V.mi([130, 143, 163], [139, 152, 172], z), { franse: .4, breit: .34, heb: .05 });
+const hose = ({ z }) => glatt(V.mi([154, 167, 188], [162, 175, 196], z), { franse: 1, breit: .26, heb: .15 });
+const steiss = ({ z }) => glatt(V.mi([145, 158, 181], [151, 164, 187], z), { franse: .3, breit: .48, heb: .02 });
+const buerzel = ({ z }) => glatt(V.mi([149, 165, 190], [156, 172, 197], z), { franse: .4, breit: .34, heb: .05 });
 const GLSL = {
-  konst: `const vec3 DG=vec3(0.150,0.173,0.212),HL=vec3(0.200,0.217,0.254),HS_=vec3(0.052,0.059,0.081),AS_=vec3(0.117,0.133,0.170),SW=vec3(.010,.012,.018),UG=vec3(0.210,0.234,0.290),SG=vec3(0.185,0.210,0.259);`,
+  konst: `const vec3 DG=vec3(0.198,0.236,0.305),HL=vec3(0.268,0.306,0.378),HS_=vec3(0.052,0.059,0.081),AS_=vec3(0.148,0.175,0.232),SW=vec3(.010,.012,.018),UG=vec3(0.285,0.330,0.420),SG=vec3(0.245,0.290,0.375);`,
   muster: `
   if(g<.5){/* Handschwingen dunkel, außen am Ansatz blaugrau */
     c=mix(HS_,HS_*1.3,hs(vec2(z,2.)));c=mix(c,AS_,(1.-smoothstep(.2,.55,y))*.7);if(un)c=mix(UG*.9,HS_*1.4,smoothstep(.45,.8,y));}
@@ -41,11 +41,11 @@ const GLSL = {
     float t=y;c=mix(DG,DG*.75,smoothstep(.3,.66,t));if(un){c=mix(HS_*1.6,UG,smoothstep(.34,.46,t));}c=mix(c,SW,smoothstep(.67,.71,t));}
   else if(g<5.5)c=un?UG:HS_*1.4;
 `,
-  schaft: [.09, .10, .12], bauch: [.22, .25, .32], lid: [[.20, .21, .24], [.30, .31, .34]], glanz: [.55, .65, .85], hornglanz: .2,
+  schaft: [.09, .10, .12], bauch: [.30, .35, .46], lid: [[.20, .21, .24], [.30, .31, .34]], glanz: [.55, .65, .85], hornglanz: .2,
   rund: [.45, .50, .60, .55, .50, .60], kerbe: [.10, .10, .05, .15, .10], atem: [20, 13]
 };
 return Object.assign(taube({ kopffarbe, hals, ruecken, unten, hose, steiss, buerzel, saat: 2,
-  kopf: .98, breit: .96, schwanz: 15.5, spann: 52,
+  kopf: .91, breit: .96, schwanz: 15.5, spann: 52,
   auge: .64, iris: [52, 30, 24], pupille: .66, ring: [132, 138, 152], augeextra: { glanz: 1 },
   rosa: [184, 126, 130], spitz: [206, 180, 130], wachs: [192, 180, 182], beinfarbe: [168, 108, 114],
   /* zwei kurze Binden hinten auf dem Flügel, quer zum Flügel */

@@ -26,7 +26,7 @@ const unten = ({ u, z, v, r }) => {
   return glatt(c, { franse: .65, breit: .34, kehle: auf(5.0, 6.8, u) });
 };
 const hose = ({ z }) => glatt(V.mi(BRUST, HELL, z), { franse: 1, breit: .26, heb: .15 });
-const steiss = ({ z }) => glatt(V.mi([168, 164, 164], [182, 178, 178], z), { franse: .7, breit: .34 });
+const steiss = ({ z }) => glatt(V.mi([168, 164, 164], [180, 176, 176], z), { franse: .3, breit: .48, heb: .02 });
 const buerzel = ({ z }) => glatt(V.mi([136, 124, 112], [146, 133, 120], z), { franse: .4, breit: .34, heb: .05 });
 const GLSL = {
   konst: `const vec3 SA=vec3(.198,.162,.132),SD=vec3(.155,.126,.104),HS_=vec3(.050,.040,.034),GB=vec3(.158,.155,.165),SW=vec3(.010,.009,.011),WS=vec3(.82,.80,.76),UG=vec3(.55,.52,.50);`,
@@ -50,7 +50,7 @@ const GLSL = {
 /* schlanker Rumpf, dünner aufgerichteter Hals */
 const achse = [[-14.2, 6.2, 1.7, 1.8, 1.9], [-10.8, 7.2, 3.0, 3.0, 3.1], [-6.8, 8.6, 4.3, 4.2, 4.4], [-2.4, 10.1, 5.2, 5.2, 5.6], [2.4, 11.8, 5.5, 5.9, 5.9], [6.4, 14.4, 4.6, 5.7, 5.0], [9.0, 17.6, 3.3, 4.5, 3.4], [10.6, 20.8, 2.7, 3.1, 2.7]];
 return Object.assign(taube({ kopffarbe, hals, kurz, ruecken, unten, hose, steiss, buerzel, saat: 3,
-  achse, kopfmitte: [11.8, 22.3], kopf: .88, schwanz: 21, stufe: .08, faecher: 36, schwanzbreit: 2.0, schwanzrichtung: [-.93, -.368], spann: 45, flz: .9,
+  achse, kopfmitte: [11.8, 22.3], kopf: .84, schwanz: 21, stufe: .08, faecher: 36, schwanzbreit: 2.0, schwanzrichtung: [-.93, -.368], spann: 45, flz: .9,
   auge: .72, iris: [128, 34, 34], pupille: .52, ring: [222, 214, 208], ringbreit: .75,
   schnabelfarbe: (t, h, oben) => oben && t < .48 && h > .35 ? [96, 86, 88] : [50, 44, 46], lippe: [86, 64, 66], schnabelform: { lang: 4.1, hoch: .86, tief: .86, dick: .86 },
   beinfarbe: [164, 90, 98], ansichten: { seite: [0, 3, [-8, 14, 0], 27, {}], links: [180, 3, [-8, 14, 0], 27, {}], schraeg: [38, 6, [-7, 14, 0], 26, { kd: -.2 }] }, gewichte: { rufen: 2, lauern: 1 },

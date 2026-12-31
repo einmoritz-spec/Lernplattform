@@ -17,7 +17,7 @@ const muster = `float kz=krizel(x,y,z),h2=hs(vec2(z,8.));vec3 GO=${v3(GOLD)},HG=
   if(un){c=UN*(1.-.12*ax);if(g<1.5||(g>3.5&&g<4.5))c=mix(c,GR*.8,band(y,4.,.3,z*.2)*.3*smoothstep(.3,.6,y));}
   else{c=mix(GO,HG,.2+.5*kz);
     if(g<1.5||(g>3.5&&g<4.5)){c=mix(c,GR,smoothstep(.55,.9,y)*.55+step(x,0.)*.25);c=mix(c,DU*1.3,band(g>3.5&&g<4.5?y*vL/17.:y,4.5,.26,z*.2)*.55);if(g<.5)c=mix(c,GR*.8,smoothstep(.82,.98,y)*.6);}
-    else{c=mix(c,GR,smoothstep(.15,.65,kz+h2*.5-.2)*.8);float p=length(vec2(x*3.2,(y-.80)/.06));c=mix(c,DU,smoothstep(1.7,1.0,p)*step(.45,h2)*.8);c=mix(c,WE,smoothstep(.9,.6,p)*step(.45,h2));}}
+    else{c=mix(c,GR,smoothstep(.15,.65,kz+h2*.5-.2)*.8);float p=length(vec2(x*5.,(y-.82)/.035));c=mix(c,DU,smoothstep(1.7,1.0,p)*step(.45,h2)*.7);c=mix(c,WE,smoothstep(.95,.55,p)*step(.45,h2)*.9);}}
 `;
 return { name: "Schleiereule", laenge_cm: 35, spannweite_cm: 92, mcm: .2799,
   ...eulen({ scheitel: oben, ruecken: oben, unten, hose, steiss, buerzel, saat: 31,

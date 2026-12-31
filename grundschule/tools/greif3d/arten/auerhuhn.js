@@ -7,17 +7,19 @@ module.exports = kleid => {
 const W = kleid === "w", BEZUG = W ? 66 : 90;
 /* Hennen stumpfer und dunkler: Federfarben zum Grau ziehen */
 const matt = f => !W ? f : (...a) => { const o = f(...a), T = c => { const g = .3 * c[0] + .6 * c[1] + .1 * c[2]; return c.map(x => (x + (g - x) * .22) * .84); }; return { ...o, c: T(o.c), ...(o.mc ? { mc: T(o.mc) } : {}), ...(o.rand ? { rand: T(o.rand) } : {}) }; };
+/* Querbänderung der Hennen nach dem Ort der Feder (Ruhelage), so laufen klare Binden um den Körper */
+const bindig = f => !W ? f : a => { const o = f(a); if (o.typ !== 2) return o; const q = a.p, ph = (q[1] + .28 * q[0] + .2 * Math.sin(q[0] * 1.9 + Math.abs(q[2])) + (a.r - .5) * .12) / (a.u > 6 ? 1.0 : 1.6), dunkel = ph - Math.floor(ph) < .42; return { ...o, c: dunkel ? V.mi(o.mc, o.c, .2) : V.mi(o.c, HELL, .15), typ: 0, randb: 0, franse: .3 }; };
 /* ---------- Hahn ---------- */
 const SCHIEF = [50, 54, 62], SCHIEF_H = [72, 76, 84], NACHT = [22, 23, 28], BRAUN = [72, 48, 36], GRUEN = [8, 44, 46], BLAUGL = [18, 84, 92], WEISS = [226, 224, 216];
 /* ---------- Henne ---------- */
-const ROST = [152, 86, 42], ORANGE = [162, 94, 50], BRAUNH = [128, 92, 62], HELL = [204, 184, 152], DUNKEL = [44, 30, 22];
+const ROST = [132, 52, 24], ORANGE = [164, 74, 32], BRAUNH = [128, 92, 62], HELL = [224, 208, 178], DUNKEL = [22, 14, 10];
 function kopffarbe({ x, y, z, r }) {
   if (W) { const scheitel = y > .9 + (r - .5) * 1.2;
     return { c: scheitel ? V.mi([120, 88, 60], [96, 70, 50], z) : V.mi([168, 130, 90], [146, 110, 76], z), typ: 2, w: 2.2, mc: DUNKEL, franse: .7, breit: .25, heb: .14, kehle: auf(-1.2, -2.4, y) }; }
   const kehl = auf(-.9, -2.2, y);
   return { c: V.mi(V.mi(SCHIEF, [34, 36, 42], z * .7), NACHT, Math.max(kehl, auf(-.3, 1.2, y) * .45)), typ: kehl > .5 || y > .6 ? 0 : 2, w: 2.6, mc: SCHIEF_H, franse: .8, breit: .24, heb: .16 + .2 * kehl, randb: 0, kehle: kehl };
 }
-const ruecken = W ? ({ u, z, r }) => ({ c: V.mi(BRAUNH, u > 5.5 ? [160, 112, 74] : [98, 68, 46], z * .8), typ: 2, w: u > 6 ? 2.4 : 1.6 + r * .6, mc: DUNKEL, randb: z > .72 ? .16 : 0, rand: HELL, franse: .45, breit: u > 6 ? .28 : .42, heb: .12 })
+const ruecken = W ? ({ u, z, r }) => ({ c: V.mi(BRAUNH, u > 5.5 ? [160, 112, 74] : [98, 68, 46], z * .8), typ: 2, w: u > 6 ? 1.7 : 1.2 + r * .3, mc: DUNKEL, randb: z > .72 ? .16 : 0, rand: HELL, franse: .45, breit: u > 6 ? .34 : .48, heb: .12 })
   : ({ u, z, r }) => {
     if (u > 5.2 + (r - .5)) return { c: V.mi(SCHIEF, [60, 66, 76], z), typ: 2, w: 3, mc: [30, 32, 38], franse: .65, breit: .28, heb: .1 };
     if (u < 2.4 + (r - .5)) return { c: V.mi([38, 38, 44], [52, 52, 58], z), typ: 2, w: 3.2, mc: [76, 76, 80], franse: .7, breit: .3, heb: .1 };
@@ -28,8 +30,8 @@ function unten({ p, u, v, z, r }) {
   if (W) {
     if (u > 4.4 + (r - .5) * .8 && u < 6.6 + (r - .5) && x > 7) return { c: V.mi(ORANGE, ROST, z), typ: 0, randb: z > .8 ? .12 : 0, rand: HELL, franse: .6, breit: .36, heb: .1, kehle: auf(5.8, 6.8, u) };
     if (u >= 6.2) return { c: V.mi([164, 116, 76], [180, 134, 90], z), typ: 2, w: 2.2, mc: DUNKEL, franse: .7, breit: .27, heb: .12, kehle: auf(5.6, 6.8, u) };
-    if (v < -.55 || y < 13) return { c: V.mi(HELL, [224, 210, 186], z), typ: 2, w: 1.5, mc: [96, 66, 46], randb: .14, rand: [232, 224, 206], franse: .7, breit: .38, heb: .12 };
-    return { c: V.mi([158, 106, 66], [182, 142, 104], z), typ: 2, w: 1.7, mc: DUNKEL, randb: .2, rand: [222, 210, 188], franse: .45, breit: .42, heb: .12 };
+    if (v < -.55 || y < 13) return { c: V.mi(HELL, [224, 210, 186], z), typ: 2, w: 1.2, mc: [56, 36, 24], randb: 0, rand: [232, 224, 206], franse: .45, breit: .46, heb: .12 };
+    return { c: V.mi([158, 106, 66], [200, 162, 122], z), typ: 2, w: 1.3, mc: DUNKEL, randb: .08, rand: [222, 210, 188], franse: .35, breit: .48, heb: .12 };
   }
   /* grün glänzender Brustschild, darunter schwarz mit wenigen weißen Spitzen, Hals schiefergrau */
   if (x > 9.5 && y > 17.6 && u < 6.7 + (r - .5) * .6) return { c: V.mi(GRUEN, [6, 32, 40], z), typ: 0, randb: .26, rand: V.mi(BLAUGL, [20, 70, 62], z), franse: .35, breit: .4, heb: .08, kehle: auf(5.8, 7, u) };
@@ -69,8 +71,9 @@ const GLSL = W ? {
 };
 const S = W ? { achse: [[-11.5, 15.4, 2.1, 2.5, 2.6], [-8.6, 16.0, 4.2, 5.0, 4.5], [-5.0, 16.8, 6.4, 7.4, 6.3], [-.6, 17.8, 7.5, 8.6, 7.4], [3.8, 19.4, 7.6, 8.8, 7.4], [7.8, 22.0, 6.6, 7.6, 6.4], [11.0, 25.6, 4.6, 5.4, 4.6], [13.4, 30.0, 3.1, 3.4, 3.1]], kopfmitte: [17.0, 35.0] }
   : { achse: [[-12.5, 14.8, 2.2, 2.8, 3.0], [-9.5, 15.8, 4.4, 5.2, 4.9], [-5.6, 17.0, 6.6, 7.6, 6.8], [-1.0, 18.4, 7.8, 9.0, 7.8], [4.0, 20.2, 8.0, 9.2, 7.8], [8.6, 22.8, 7.0, 8.0, 6.8], [12.6, 26.8, 4.9, 5.8, 4.9], [15.8, 31.4, 3.4, 3.7, 3.4]], kopfmitte: [19.8, 36.0] };
-return { name: "Auerhuhn", laenge_cm: W ? 63 : 86, spannweite_cm: W ? 90 : 112, bezug_cm: BEZUG, mcm: W ? .1583 : .1064,
-  ...huhn({ kopffarbe: matt(kopffarbe), ruecken: matt(ruecken), unten: matt(unten), hose: matt(hose), steiss: matt(steiss), buerzel: matt(buerzel), lagen, saat: W ? 5 : 4, ...S,
+if (W) S.achse = S.achse.map((a, i) => i > 5 ? [a[0], a[1], a[2] * .86, a[3] * .84, a[4] * .86] : i ? [a[0], a[1], a[2], a[3] * .9, a[4] * .95] : a);
+const fertig = { name: "Auerhuhn", laenge_cm: W ? 63 : 86, spannweite_cm: W ? 90 : 112, bezug_cm: BEZUG, mcm: W ? .1583 : .1064,
+  ...huhn({ kopffarbe: matt(kopffarbe), ruecken: matt(bindig(ruecken)), unten: (a) => { const o = bindig(unten)(a); return W && a.u > 4 && a.u < 6.8 && unten(a).typ === 0 ? o : matt(() => o)(); }, hose: matt(hose), steiss: matt(steiss), buerzel: matt(buerzel), lagen, saat: W ? 5 : 4, ...S,
     kopf: W ? .84 : .94, auge: .66, kopfbreit: 1.02,
     sk: { HUEFTE: [0, 14.6], KNIE: [2.5, 11.6, 3.1], FERSE: [-1.0, 6.4, 3.0], FUSS: [1.2, .5, 3.1], HALS_A: W ? [9.4, 23.6] : [10.6, 24.6], HALS_TA: [.6, .8], HALS_TH: [.45, .893], SCHWANZ: [W ? -11.0 : -12.0, W ? 15.8 : 15.4] },
     schenkel: [3.2, 1.3],
@@ -89,4 +92,7 @@ return { name: "Auerhuhn", laenge_cm: W ? 63 : 86, spannweite_cm: W ? 90 : 112, 
     ansichten: { seite: [0, 3, [-1, 19, 0], 29, {}], links: [180, 3, [-1, 19, 0], 29, {}], schraeg: [38, 6, [-2, 19, 0], 29, { kd: -.2 }], nah: [0, 3, [10, 28, 0], 15, {}] }
   }, kleid),
   glsl: GLSL };
+/* Hennen: am Rumpf kürzere Federn, sonst zerreißen die Binden in Striche */
+if (W) { const l0 = fertig.GF.laenge; fertig.GF.laenge = (p, n, A) => { const L = l0(p, n, A); return L > .9 && p[1] < 27 ? .9 + (L - .9) * .15 : L; }; }
+return fertig;
 };

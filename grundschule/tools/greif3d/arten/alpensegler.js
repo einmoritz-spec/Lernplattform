@@ -3,7 +3,7 @@
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), segler = require("./_segler.js");
 module.exports = kleid => {
-const DU = [70, 60, 52], HE = [91, 79, 68], WEISS = [240, 236, 227];
+const DU = [70, 60, 52], HE = [91, 79, 68], WEISS = [250, 249, 245];
 const kleingefieder = ({ d, v, z, q, auge }) => {
   /* Kehle: ovaler Fleck unter dem Schnabel. Bauch: breit, reicht bis an die Flügelwurzel. Von der Seite liegt die Grenze unter der Körpermitte */
   const kehle = auf(-.22, -.38, v + q * q * .35) * auf(1.6, 2.6, d) * auf(10.4, 9.2, d + q * q * 3) * auf(1.0, 1.6, auge);
@@ -12,8 +12,8 @@ const kleingefieder = ({ d, v, z, q, auge }) => {
   let c = V.mi(DU, HE, z);
   if (auge < 2.4 && d < 6) c = V.mi([42, 33, 28], c, auf(1.3, 2.4, auge));
   if (v < -.1 && d > 8.5 && d < 15) c = V.mi([62, 48, 39], [78, 62, 50], z);             /* Brustband */
-  if (weiss) c = V.mi(WEISS, [248, 245, 238], z);
-  return { c, typ: 0, randb: weiss ? 0 : .05, rand: weiss ? c : [132, 112, 92], franse: weiss ? .15 : .35, breit: weiss ? .55 : .36, heb: weiss ? .02 : .06 };
+  if (weiss) c = V.mi(WEISS, [254, 253, 250], z);
+  return { c, typ: 0, randb: weiss ? 0 : .05, rand: weiss ? c : [132, 112, 92], franse: weiss ? .8 : .35, breit: weiss ? .75 : .36, heb: weiss ? .03 : .06 };
 };
 const decke = ({ z, oben }) => ({ c: V.mi(oben ? DU : [62, 50, 41], oben ? HE : [84, 68, 56], z * .8), typ: 0, randb: .05, rand: [122, 104, 86], franse: .35, breit: .3, heb: .05 });
 const GLSL = {
@@ -27,10 +27,11 @@ const GLSL = {
   else if(g<4.5){c=un?mix(SW,DU,.5+.5*zf):mix(DU,BR,.3+.5*zf);}
   else c=DU;
 `,
-  schaft: [.16, .12, .08], bauch: [.55, .52, .46], lid: [[.030, .022, .016], [.080, .060, .044]], glanz: [.8, .74, .66],
+  schaft: [.16, .12, .08], bauch: [.80, .80, .78], lid: [[.030, .022, .016], [.080, .060, .044]], glanz: [.8, .74, .66],
   rund: [.35, .2, .75, .6, .3, .45], kerbe: [1, 1, .8, .9, 1], atem: [12, 6]
 };
-return { name: "Alpensegler", laenge_cm: 22, spannweite_cm: 55, mcm: .6714,
-  ...segler({ halb: 60, sichel: .8, breit: 1.08, tief: 1.02, gabel: 5.5, schwanz: 14.5, auge: 1.0, schnabel: 1.12, kleingefieder, decke, saat: 11, vh: { schlag: 6.2, schlagAbflug: 7.2, V: 1350, R: 760 } }, kleid),
-  glsl: GLSL };
+const S = segler({ halb: 60, sichel: .8, breit: 1.08, tief: 1.02, gabel: 5.5, schwanz: 14.5, auge: 1.0, schnabel: 1.12, kleingefieder, decke, saat: 11, vh: { schlag: 6.2, schlagAbflug: 7.2, V: 1350, R: 760 } }, kleid);
+/* unten längere und dichtere Federn: die Spitzen decken die dunkleren Ansätze der nächsten zu, das Weiß bleibt ruhig */
+const { laenge, abstand } = S.GF; S.GF = { ...S.GF, laenge: (p, n, A) => laenge(p, n, A) * (n[1] < -.6 && p[0] > -4 ? 1.45 : 1), abstand: p => abstand(p) * (p[1] < 5 && p[0] > -6 ? .52 : 1) };
+return { name: "Alpensegler", laenge_cm: 22, spannweite_cm: 55, mcm: .6714, ...S, glsl: GLSL };
 };

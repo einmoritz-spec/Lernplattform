@@ -21,10 +21,10 @@ const basis = spechte.muster({}), B = jung ? "vec3(.0115,.0100,.0092)" : "vec3(.
 return { name: "Schwarzspecht", laenge_cm: 46, spannweite_cm: 70, mcm: 0.3417,
   ...spechte({ ...farben, saat: 41, spann: 41, stauch: [.65, .69], schwanz: 19.2, schwanzbreit: 1.3,
     /* Rumpf schlanker als beim Buntspecht, Hals lang und dünn */
-    achse: [[-10.6, 5.9, 1.4, 1.5, 2.0], [-7.6, 6.8, 2.4, 3.2, 3.2], [-4.4, 7.8, 3.4, 5.0, 4.5], [-.8, 8.8, 4.5, 6.3, 5.3], [2.8, 9.8, 5.3, 7.1, 5.7], [6.4, 11.0, 5.3, 7.0, 5.3], [9.8, 12.7, 4.0, 4.8, 3.9], [13.3, 14.6, 2.75, 3.0, 2.7]],
-    kopf: 1.0, kopfmitte: [19.8, 16.6], kopfneig: -66, kopfbreit: .94, haube: 1.3,
-    auge: .82, iris: jung ? [128, 134, 140] : [228, 222, 196], pupille: jung ? .55 : .42, ring: [44, 42, 44],
-    schnabelform: { lang: jung ? 7.0 : 8.4, hoch: 1.5, tief: 1.12, dick: 1.05, first: 1.5, meissel: .28, kinn: 1.35 },
+    achse: [[-10.6, 5.9, 1.4, 1.5, 2.0], [-7.6, 6.8, 2.4, 3.2, 3.2], [-4.4, 7.8, 3.4, 5.0, 4.5], [-.8, 8.8, 4.5, 6.3, 5.3], [2.8, 9.8, 5.0, 6.6, 5.5], [6.4, 11.0, 4.9, 6.3, 5.0], [9.9, 12.8, 3.5, 4.1, 3.3], [13.4, 14.8, 2.0, 2.1, 1.9]],
+    kopf: .84, kopfmitte: [20.0, 17.0], kopfneig: -66, kopfbreit: .90, haube: 1.3,
+    auge: .92, iris: jung ? [128, 134, 140] : [228, 222, 196], pupille: jung ? .55 : .42, ring: [44, 42, 44],
+    schnabelform: { lang: jung ? 7.3 : 8.7, hoch: 1.2, tief: .9, dick: .86, first: 1.5, meissel: .28, kinn: 1.35 },
     /* elfenbein, First und Spitze dunkel */
     schnabelfarbe: (t, h) => V.m(V.mi(V.mi(HORN, [128, 130, 130], auf(.72, .98, h) * auf(.05, .4, t)), DUNKEL, auf(.70, .90, t)), mi(1.06, .9, h)),
     horn: HORN, spitz: DUNKEL, lippe: jung ? [214, 190, 150] : [150, 144, 126], sperren: jung ? 1 : 0, borsten: .9, fuss: 1.08, beinfarbe: [96, 100, 108],

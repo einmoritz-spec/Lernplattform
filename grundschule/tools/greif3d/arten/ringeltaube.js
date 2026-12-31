@@ -24,7 +24,7 @@ const ruecken = ({ z, u }) => glatt(V.mi([97, 101, 110], [105, 109, 118], z), { 
 const unten = ({ u, z, v, r }) => { const brust = auf(1.8, 4.2, u + (r - .5) * .6 + 1.3 * v);
   let c = V.mi(V.mi(BLASS, [210, 206, 204], z), V.mi(WEIN, [126, 112, 120], z), brust); c = V.mi(c, KOPF0, auf(5.9, 7.2, u)); return glatt(c, { franse: .65, breit: .34, kehle: auf(5.0, 6.8, u) }); };
 const hose = ({ z }) => glatt(V.mi([174, 170, 172], [187, 183, 185], z), { franse: 1, breit: .26, heb: .15 });
-const steiss = ({ z }) => glatt(V.mi([185, 187, 194], [201, 202, 207], z), { franse: .7, breit: .34 });
+const steiss = ({ z }) => glatt(V.mi([185, 187, 194], [197, 198, 204], z), { franse: .3, breit: .48, heb: .02 });
 const buerzel = ({ z }) => glatt(V.mi([118, 126, 140], [126, 135, 148], z), { franse: .4, breit: .34, heb: .05 });
 const GLSL = {
   konst: `const vec3 SG=vec3(0.172,0.181,0.203),DG=vec3(0.109,0.116,0.135),HS_=vec3(0.053,0.057,0.070),AS_=vec3(0.082,0.085,0.094),WS=vec3(.80,.80,.76),SR=vec3(.45,.45,.43),SE=vec3(.012,.012,.016),HB=vec3(0.363,0.399,0.447),UG=vec3(0.230,0.254,0.302);`,
@@ -44,7 +44,7 @@ const GLSL = {
   schaft: [.07, .072, .08], bauch: [.20, .19, .20], lid: [[.20, .20, .22], [.30, .30, .32]], glanz: [.55, .65, .8], hornglanz: .2,
   rund: [.45, .50, .60, .55, .50, .60], kerbe: [.10, .10, .05, .15, .10], atem: [20, 13]
 };
-return Object.assign(taube({ kopffarbe, hals, ruecken, unten, hose, steiss, buerzel, saat: 1, kurz, wachs: [196, 182, 182], beinfarbe: [168, 112, 116],
+return Object.assign(taube({ kopffarbe, hals, ruecken, unten, hose, steiss, buerzel, saat: 1, kurz, kopf: .85, wachs: [196, 182, 182], beinfarbe: [168, 112, 116],
   marken: [{ n: 16, von: [1.6, -.34], bis: [14.5, -.68], L: 4.4, B: .8, h: .86, art: 9, OL: 6.4, offen: [[.02, .18], [.66, .66]], weit: 2.5 }],
   gewichte: { rufen: 1.6, lauern: 1 },
 }, kleid), { name: "Ringeltaube", laenge_cm: 41, spannweite_cm: 75, mcm: .2729, glsl: GLSL });

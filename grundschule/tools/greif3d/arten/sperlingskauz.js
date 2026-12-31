@@ -15,16 +15,16 @@ const art = { name: "Sperlingskauz", laenge_cm: 17, spannweite_cm: 36, mcm: .423
   ...eulen({ scheitel, ruecken, unten, hose, steiss, buerzel, saat: 71,
     schlank: .95, kopf: .80, kopfmitte: [2.9, 22.0], fluegel: .84, flz: .82, schwanz: 18, schwanzbreit: 1.9, stufe: .12, fuss: 1.0,
     kopfform: { breit: 8.0, hoch: 6.8, scheitel: 6.0, wange: .35, rand: .08, grat: .35, mulde: .35 },
-    schleier: { mitte: .6, umriss: [[0, 3.6], [40, 4.8], [95, 5.6], [140, 5.0], [180, 4.2]], farben: [[120, 100, 82], [170, 152, 130]], ringe: .5, auge: [84, 66, 50], augeweit: .2, augestark: .6, rand: [104, 82, 62], randbreit: .0, saum: [170, 150, 128], saumstark: 0, bart: [230, 224, 210], borste: [[228, 222, 208], [160, 142, 118]] },
-    striche: [ /* kurze weiße Brauen */ [[[.35, .9, .22], [1.0, 2.2, .42], [2.4, 2.85, .45], [3.8, 2.7, .25]], WEISS, 1], [[[.6, -1.0, .35], [1.9, -1.6, .45], [3.2, -1.3, .25]], [224, 216, 198], .7] ],
-    auge: 1.25, augenort: [.9, 2.45], augenrichtung: [.88, .05, .46], iris: [232, 196, 40], pupille: .46, ring: [44, 30, 20], lid: [[112, 90, 70], [150, 128, 104]],
+    schleier: { mitte: .6, umriss: [[0, 4.0], [40, 5.5], [95, 6.4], [140, 5.6], [180, 4.6]], farben: [[152, 134, 114], [206, 192, 170]], ringe: .5, auge: [84, 66, 50], augeweit: .12, augestark: .4, rand: [104, 82, 62], randbreit: .0, saum: [170, 150, 128], saumstark: 0, bart: [230, 224, 210], borste: [[228, 222, 208], [160, 142, 118]] },
+    striche: [ /* kurze weiße Brauen */ [[[.3, .9, .28], [1.0, 2.35, .55], [2.5, 3.1, .58], [4.0, 2.9, .3]], [248, 246, 238], 1], [[[.6, -1.0, .35], [1.9, -1.6, .45], [3.2, -1.3, .25]], [224, 216, 198], .7] ],
+    auge: 1.45, augenort: [.9, 2.55], augenrichtung: [.88, .05, .46], iris: [232, 196, 40], pupille: .46, ring: [44, 30, 20], lid: [[112, 90, 70], [150, 128, 104]],
     horn: [180, 168, 98], spitz: [212, 200, 136], schnabelform: { gross: .85, laenge: .85 }, borsten: 1.6,
     lauffarbe: [222, 214, 196], beinfarbe: [190, 168, 96],
     befiedert: { bis: .95, reihen: 6, L: 1.8, B: .34, dick: .52 },
     bauch: CREME, tarn: { dunkel: [50, 37, 29], braun: [92, 70, 53], hell: [128, 104, 82], weiss: WEISS, unten: [220, 212, 196], baender: [5, 4.5, 4.5], flecken: .55 },
     gewichte: { schwanz: 4, peilen: 1.6, schauen: 7, kopfdrehen: 1.4, schlafen: .7, rufen: 1.4 },
     /* gleichmäßige weiche Pfiffe „djü … djü“, dazwischen Schwanzschlagen (Tätigkeit schwanz) */
-    vh: { flink: 1.6, schlag: 4.4, schlagAbflug: 5.0, bremsschlag: 5.4, rufen: { offen: .2, kehle: .6, kn: .06, reihe: [[0, .25], [1.6, .25], [3.2, .25], [4.8, .25], [6.4, .25]] } }
+    vh: { schwanzschlag: 1, flink: 1.6, schlag: 4.4, schlagAbflug: 5.0, bremsschlag: 5.4, rufen: { offen: .2, kehle: .6, kn: .06, reihe: [[0, .25], [1.6, .25], [3.2, .25], [4.8, .25], [6.4, .25]] } }
   }, kleid) };
   /* Schwanz dunkel mit schmalen weißen Binden, oben und unten */
   art.glsl.muster += `if(g>3.5&&g<4.5){float b=band(y*vL/17.,5.,.20,0.);c=mix(un?BR*.9:DU*1.15,WE*.92,b*smoothstep(.18,.3,y));}`;

@@ -203,7 +203,7 @@ const VH = vhm({
   flugfuss: [[-9.0, 2.6, 2.0], [6.0, -8.4, 2.8]], beinMax: 10.5, bein: { rast: [1.0, 5.5, .8, .95, .55], streck: [-7.4, 2.4, -.9, .55, 1.15] },
   rufen: { offen: .46, takt: .7, n: 3, kehle: .5, kn: .12 }, schwirr: 1,
   /* Gehen: Schrittlänge in Bauplan-cm, Sekunden je Schritt, Fußhub, Kopfrucken 0 bis 1, größte Strecke */
-  gang: { schritt: 7, dauer: .34, hub: 2.2, ruck: .8, max: 60 },
+  gang: { schritt: 7, dauer: .34, hub: 2.2, ruck: .8, max: 5 },
   putz: { brust: { kd: .25, kn: -1.6, kr: .10, hv: 2.2, hh: -4.0, hs: .4, plust: .24, nick: .02 }, schulter: { kd: 1.75, kn: -.9, kr: .10, hv: -1.2, hh: -3.4, hs: 2.2, plust: .15, nick: .02 }, ruecken: { kd: 2.65, kn: -.65, kr: 0, hv: -2.2, hh: -3.0, hs: 1.4, plust: .2, nick: 0 }, fluegel: { kd: 1.68, kn: -1.05, kr: .26, hv: -1.1, hh: -4.2, hs: 3.0, plust: .15, nick: 0, roll: .03, fl: .34 } },
   satz: "huhn"
 }, S.vh || {});

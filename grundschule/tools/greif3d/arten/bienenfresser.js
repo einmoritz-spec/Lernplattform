@@ -6,7 +6,7 @@ require("../../../js/greif3d.js");
 module.exports = kleid => {
 const KK = 1.12, KM = [5.8, 17.6], SPANN = 46 * 27 / 27;
 /* sRGB */
-const KASTANIE = [116, 44, 14], KASTANIE2 = [134, 54, 18], GOLD = [214, 150, 48], GOLD2 = [224, 166, 62], TUERKIS = [58, 148, 130], TUERKIS2 = [86, 168, 144], GELB = [248, 202, 36], GELB2 = [252, 218, 62], SCHWARZ = [20, 20, 22], GRUEN = [112, 128, 46], BLASS = [206, 232, 204];
+const KASTANIE = [104, 50, 30], KASTANIE2 = [118, 60, 36], GOLD = [190, 142, 68], GOLD2 = [200, 156, 82], TUERKIS = [66, 136, 132], TUERKIS2 = [90, 156, 148], GELB = [228, 192, 66], GELB2 = [236, 206, 90], SCHWARZ = [20, 20, 22], GRUEN = [106, 118, 64], BLASS = [206, 232, 204];
 const feder = (c, extra) => ({ c, typ: 0, randb: 0, franse: .65, breit: .3, heb: .07, kehle: 0, ...extra });
 /* Kopf, x und y vom Auge aus im Kopfmaß, q Abstand von der Mitte */
 function kopf({ x, y, z }) {
@@ -30,7 +30,7 @@ const buerzel = ({ z }) => feder(V.mi(GRUEN, TUERKIS, z), { franse: .7 });
 const borste = ({ z }) => feder(V.mi(SCHWARZ, [44, 40, 36], z), { franse: .9, breit: .13, heb: .03 });
 const lin = c => "vec3(" + c.map(x => Math.pow(x / 255, 2.2).toFixed(4)).join(",") + ")";
 const GLSL = {
-  konst: `const vec3 SW=${lin([32, 32, 24])},KA=${lin([122, 48, 14])},RO=${lin([176, 90, 34])},GO=${lin([224, 162, 52])},GN=${lin([112, 128, 44])},OL=${lin([100, 106, 36])},TK=${lin([52, 122, 102])},UN=${lin([206, 138, 84])};`,
+  konst: `const vec3 SW=${lin([32, 32, 24])},KA=${lin([108, 56, 34])},RO=${lin([150, 92, 56])},GO=${lin([198, 152, 76])},GN=${lin([104, 118, 62])},OL=${lin([94, 100, 54])},TK=${lin([56, 114, 108])},UN=${lin([188, 140, 102])};`,
   muster: `
   /* ar = (Reihe+1)*100+20+Lage (Decken und Armschwingen) oder i = 120+Lage (Schultern) */
   float U=ar>50.?mod(ar,100.)-20.+y*(i-300.):i>50.?i-120.+y*vL:-1.,h1=hs(vec2(z,3.));bool zu=falt<.5&&(ar>50.||i>50.&&g>1.5&&g<2.5&&ar>4.5);
@@ -49,7 +49,7 @@ const GLSL = {
     else{float reihe=floor(ar/100.)-1.;c=ar>50.&&ar<1000.?mix(GN,RO,smoothstep(2.5,4.5,reihe)*(1.-smoothstep(7.,8.5,reihe))):GN;}}
   if(g>4.5&&g<5.5&&!un)c=mix(GN,OL,h1);
 `,
-  schaft: [.03, .025, .02], bauch: [.05, .25, .24], lid: [[.012, .012, .013], [.04, .04, .045]], glanz: [.7, .9, .7], hornglanz: .3,
+  schaft: [.03, .025, .02], bauch: [.05, .25, .24], lid: [[.012, .012, .013], [.04, .04, .045]], glanz: [.55, .65, .6], hornglanz: .3,
   rund: [.30, .34, .46, .45, .30, .40], kerbe: [.66, .64, .55, .70, .82], atem: [20, 13]
 };
 const art = kraehe({

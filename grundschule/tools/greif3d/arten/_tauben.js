@@ -27,9 +27,9 @@ const kinn = t => kante(t) - .02 - SB.tief * linear([[0, 1.0], [.3, .74], [.55, 
 const halb = t => SB.dick * linear([[0, 1.05], [.3, .78], [.5, .48], [.66, .32], [.82, .32], [.93, .2], [1, .03]], t);
 /* unter dem Auge zum Schnabel hin schmal (Kopfmaß) */
 const schmal = l => [l[0], l[1], l[2] * (1 + .5 * auf(7.2, 9.0, l[0]) * auf(33.2, 32.0, l[1]) * auf(27.4, 30.6, l[1]))];
-/* Kopf: klein und rund, hohe steile Stirn, weiches Kinn */
+/* Kopf: klein und länglich, flache Stirn, weiches Kinn */
 function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])];
-  let d = kugel(p, [5.9, 33.55, 0], [3.6, 2.95, 3.0], -.08); d = weich(d, kugel(p, [6.2, 32.3, 0], [3.0, 2.5, 2.9], -.1), 1.2); d = weich(d, kugel(p, [7.8, 33.35, 0], [2.0, 1.85, 1.85], -.22), 1.1);
+  let d = kugel(p, [5.9, 33.35, 0], [3.7, 2.6, 2.75], -.06); d = weich(d, kugel(p, [6.2, 32.3, 0], [3.1, 2.35, 2.7], -.1), 1.2); d = weich(d, kugel(p, [8.0, 33.0, 0], [2.15, 1.55, 1.7], -.26), 1.2);
   d = weich(d, kegel(p, [8.0, 32.9, 0], [9.2, 32.4, 0], 1.35, .72)[0], .8);
   d = -weich(-d, kugel(q, [8.2, 34.05, 3.15], [1.3, .9, .8], 0), .6); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
@@ -109,7 +109,7 @@ function reihen(feld, normal) {
   const R = [], T = V.e([...SR, 0]), O = [-T[1], T[0], 0], haft = p => { for (let i = 0; i < 6; i++) p = V.p(p, normal(p), -feld(p) * .8); return p; };
   const lege = (x, y, z, Le, unten, spreiz, f) => { let p = [x, y, z]; if (unten === false) p = haft(p); else for (let i = 0; i < 8; i++) p = V.p(p, V.e([0, 1, 2].map(k => rumpf(p.map((x, j) => x + (j === k ? .1 : 0))) - rumpf(p.map((x, j) => x - (j === k ? .1 : 0))))), -rumpf(p) * .8); const n0 = V.e(V.p(V.m(O, unten === false ? -1 : 1), [0, 0, z * .28])), d = V.e(V.p(V.p(T, O, unten || 0), [0, 0, z * spreiz])), n = V.e(V.p(n0, d, -V.k(n0, d))); R.push([p, { d, n, L: Le, fall: 0, f }]); };
   let k = 0; const z1 = () => (++k * .6180339) % 1;
-  for (let r = 0; r < 7; r++) for (let i = 0; i < 7; i++) { const z = (i - 3.25 + (r % 2) * .5) * .55; lege(SK.SCHWANZ[0] - .4 + r * .8, SK.SCHWANZ[1] - 2.0 + r * .06, z * .9 * BR, 5.6 - r * .28, Math.min(r * .06, .24), .05, S.steiss({ z: z1(), r: z1() })); }
+  for (let r = 0; r < 7; r++) for (let i = 0; i < 7; i++) { const z = (i - 3.25 + (r % 2) * .5) * .55; lege(SK.SCHWANZ[0] - .4 + r * .8, SK.SCHWANZ[1] - 2.0 + r * .06, z * .9 * BR, 5.0 - r * .26, -.07 - r * .004, .02, S.steiss({ z: z1(), r: z1() })); }
   for (let r = 0; r < 4; r++) for (let i = 0; i < 7; i++) { const z = (i - 3 + (r % 2) * .5) * .52; lege(SK.SCHWANZ[0] - .2 + r * 1.2, SK.SCHWANZ[1] + 1.6 + r * .75, z * 1.2 * BR, 4.8 - r * .4, false, .06, S.buerzel({ z: z1() })); }
   /* Nasenborsten: nach vorn gerichtete Federn, die den Schnabelansatz bedecken (S.borsten Länge, 0 keine) */
   const nb = 0; if (nb) for (let r = 0; r < 7; r++) for (let i = 0; i < 13; i++) { const a = mi(.10, .90, (i + (r % 2) * .5) / 12.5) * Math.PI, x = 9.0 + r * .2, t = tvon(x), h = kante(t) + .1, q = [x, h + (first(t) - h) * Math.sin(a) ** .95, halb(t) * Math.sign(Math.cos(a)) * Math.abs(Math.cos(a)) ** .82], n0 = V.e([.0, Math.sin(a), Math.cos(a) * 1.1]), d = V.e([1, -.10 * Math.sin(a) + .10 * (1 - Math.sin(a)), -.10 * Math.cos(a) + (z1() - .5) * .12]), n = V.e(V.p(n0, d, -V.k(n0, d))); R.push([W([q[0], q[1] + .05 * n[1], q[2] + .05 * n[2]]), { d, n, L: nb * KK * (.75 + .4 * z1()) * mi(1, .72, r / 6) * mi(.72, 1, Math.sin(a)), fall: .05, f: S.borste({ z: z1() }) }]); }

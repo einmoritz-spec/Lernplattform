@@ -7,7 +7,7 @@ require("../../../js/greif3d.js");
 module.exports = kleid => {
 const DY = -1.9, KK = .94, KM = [10.0, 18.6 + DY], BEZUG = 33, SPANN = 58 * 27 / BEZUG;
 /* sRGB */
-const GRAU = [118, 127, 142], HELL = [146, 154, 166], DUNKEL = [88, 96, 112], WEISS = [232, 231, 226], BINDE = [66, 70, 82], SCHWARZ = [38, 40, 48];
+const GRAU = [124, 127, 133], HELL = [152, 155, 160], DUNKEL = [95, 98, 105], WEISS = [232, 231, 226], BINDE = [68, 69, 75], SCHWARZ = [40, 41, 46];
 const feder = (c, extra) => ({ c, typ: 0, randb: 0, franse: .55, breit: .32, heb: .06, kehle: 0, ...extra });
 /* Querbänder in gleichem Abstand über alle Federn hinweg: Lage der Federwurzel längs der Körperachse, P Abstand der Bänder */
 const bande = (p, L, extra) => { const P = 1.7, w = L / P, f = .55 * w - (p[0] * .81 + p[1] * .59) / P; return { ...feder(V.mi(WEISS, [220, 221, 222], extra.z), { franse: .35, breit: .42, heb: .04 }), typ: 2 + (f - Math.floor(f) - .5) * .8, mc: BINDE, w }; };
@@ -20,7 +20,7 @@ const buerzel = ({ z }) => feder(V.mi(GRAU, DUNKEL, z * .6), { franse: .5 });
 const borste = ({ z }) => feder(V.mi(DUNKEL, BINDE, z), { franse: .9, breit: .13, heb: .04 });
 const lin = c => "vec3(" + c.map(x => Math.pow(x / 255, 2.2).toFixed(4)).join(",") + ")";
 const GLSL = {
-  konst: `const vec3 SW=${lin([42, 44, 52])},DK=${lin([72, 80, 94])},GR=${lin([106, 115, 130])},WS=${lin([232, 231, 226])},UN=${lin([136, 138, 142])};`,
+  konst: `const vec3 SW=${lin([44, 44, 49])},DK=${lin([79, 81, 87])},GR=${lin([113, 115, 121])},WS=${lin([232, 231, 226])},UN=${lin([136, 138, 142])};`,
   muster: `
   if(g<.5){/* Handschwingen dunkel, Innenfahne und Unterseite hell gebändert */float b=step(.55,fract(y*7.))*step(y,.8);if(un){c=mix(UN*.8,WS*.75,b);c=mix(c,SW*1.6,smoothstep(.72,.95,y));}else{c=mix(SW,DK*.8,step(0.,x)*(1.-y));c=mix(c,WS*.6,b*step(x,0.)*smoothstep(.35,.8,r)*.6);}}
   else if(g<1.5||g>5.5){if(un){c=mix(UN*.8,WS*.7,step(.55,fract(y*5.))*step(y,.75));c=mix(c,DK,smoothstep(.7,.95,y));}else{c=mix(DK*.85,GR*.85,.2+.6*hs(vec2(z,2.)));c=mix(c,SW,smoothstep(.8,1.,kr)*.5);}}
@@ -31,7 +31,7 @@ const GLSL = {
     c=mix(c,WS*.9,tupf);c=mix(c,WS,smoothstep(.935,.955,y));}
   else if(g<5.5)c=un?UN*.7:mix(DK,GR*.8,hs(vec2(z,9.)));
 `,
-  schaft: [.03, .032, .04], bauch: [.45, .45, .44], lid: [[.55, .31, .02], [.72, .46, .04]], glanz: [.55, .65, .8], hornglanz: .3,
+  schaft: [.03, .032, .04], bauch: [.45, .45, .44], lid: [[.55, .31, .02], [.72, .46, .04]], glanz: [.55, .6, .66], hornglanz: .3,
   rund: [.34, .36, .46, .45, .48, .42], kerbe: [.66, .64, .55, .70, .82], atem: [20, 13]
 };
 const art = kraehe({
@@ -67,6 +67,9 @@ for (const f of art.fl.FEDERN) { const o = f.o; o.p = [o.p[0], o.p[1] * KY]; o.L
 const fp = art.fl.p; fp.hand = [fp.hand[0], fp.hand[1] * KY]; fp.knick = fp.knick.map(y => y * KY); fp.hd *= KY; fp.wink = [14 * KY, 28 * KY]; fp.wende = [10 * KY, 22 * KY]; fp.twist = 26 * KY;
 /* Schwanz dachförmig geschichtet, damit er von der Seite Höhe hat und die Tupfen der äußeren Federn zu sehen sind */
 for (const f of art.sw.federn) { f.dach = [f.dach[0] * 2.6, f.dach[1]]; f.hoch = [1.3 - f.k * .66 - (f.s > 0 ? .05 : 0), f.hoch[1]]; }
+/* Unterschwanzdecken (die ersten 49 Federn der Reihen) kürzer und an den Schwanz angelegt, sonst hängen sie als Büschel darunter */
+{ const r0 = art.GF.reihen, T = V.e([-.945, -.327, 0]), O = [-T[1], T[0], 0];
+  art.GF.reihen = (feld, normal) => r0(feld, normal).map(([p, e], i) => i < 49 ? [V.p(p, O, -.45), { ...e, d: V.e(V.p(e.d, O, -V.k(e.d, O) - .06)), L: e.L * .72 }] : [p, e]); }
 /* sehr kurzer Lauf */
 Object.assign(art.bein, { knie: .34, lauf: [.36, .09, .1], zehen: [[.3, 2.6], [-.3, 2.6]] });
 return { name: "Kuckuck", laenge_cm: 33, spannweite_cm: 58, mcm: 0.4859, ...art, glsl: GLSL };

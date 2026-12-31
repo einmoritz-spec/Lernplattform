@@ -7,7 +7,7 @@
      Striche  striche [[Punkte [z, y, halbe Breite], Farbe, Stärke, Vorrang im Schleier], …]: helle Bögen, Brauen, Stirnstreif, in der Ansicht von vorn, auch über den Schleier hinaus
      Auge     auge (1.42 Halbmesser), augenort ([1.0, 2.75] y, z), augenrichtung ([.87, .02, .46]), iris, pupille (.8), ring (Lidrand), augeextra
      Schnabel schnabelform { gross 1, laenge 1 }, horn, spitz, borsten (2.0 Länge, 0 keine)
-     Ohren    ohren { laenge 6, ort [1.5, 5.6, 3.6], richtung [-.1, .93, .35], breit 1, zahl 9, farben [Mitte, Rand] }, ohne Angabe keine
+     Ohren    ohren { laenge 6, ort [1.5, 5.6, 3.6], richtung [-.1, .93, .35], breit 1 (Wurzel), tiefe .62 (Dicke von vorn nach hinten zur Breite), quer [-.5, 0, .87] (Verlauf der Wurzel), zahl 9 und dichte 1 (neun Federn je Zahl), spitz .55 (0 stumpf, 1 spitz), saum .2, farben [Mitte, Rand] }, ohne Angabe keine
      Flügel   flz (.90 Länge angelegt), fluegel (1 Länge offen; halbe Spannweite rund 67 * fluegel), tief (1 Flügeltiefe), hand10 (zehn Längen offen), finger (4)
      Schwanz  schwanz (15 Länge), schwanzbreit (1.75), stufe (.10), faecher (52 Grad)
      Beine    fuss (1 Größe), beinfarbe (Zehen), laufhoch (0, hebt den ganzen Körper für langbeinige Arten), befiedert { … } oder null (nackte Läufe)
@@ -51,6 +51,8 @@ const bein = (p, s) => kegel(p, [SK.KNIE[0] - .8, SK.KNIE[1] + .6, SK.KNIE[2] * 
 const genau = p => { let d = rumpf(p); if (p[1] > KM[1] - 9 * KK) d = weich(d, kopf(p), 1.5); if (p[1] < SK.KNIE[1] + 5) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.5); return d; };
 const KISTE = [[-11, 12.5], [-1.2, KM[1] + 8.6 * KK], [-10.4, 10.4]], { feld, normal } = B.feld(genau, KISTE, .26);
 { const vorn = (y, z) => { let x = 9.5; while (x > 3 && feld(W([x, y, z])) > 0) x -= .01; return x; }; FX = .6 * (vorn(-1.4, 0) - 6.76) + .4 * (vorn(-1.7, 1.5) - 6.27); if (Math.abs(FX) < .02) FX = 0; for (const [n, x, y] of [["KIEFER", 5.4, -1.6], ["SCHNABEL", 7.2, -2.4]]) if (!(S.sk && S.sk[n])) SK[n] = W([x + FX, y, 0]).slice(0, 2); }
+/* Der Hals dreht um die gemessene Mitte des Umrisses, unten weiter hinten als oben: sonst schiebt sich beim weiten Drehen der breite Nacken als Kante über die Brust */
+if (S.drehachse === undefined) for (const [n, l] of [["HALS_A", -9.6], ["HALS_H", -4.4]]) if (!(S.sk && S.sk[n])) { const y = KM[1] + l * KK, rand = r => { let d = 14; while (d > 0 && feld([DX + r * d, y, 0]) > 0) d -= .02; return DX + r * d; }; SK[n] = [(rand(1) + rand(-1)) / 2, y]; }
 const bogen = B.bogen(SK);
 /* Mundspalt im Kopfmaß: nur kurz, der Schnabel steckt in den Borsten */
 const SG = { gross: 1, laenge: 1, ...S.schnabelform }, WK = 6.18 + FX, sy = y => -1.0 + (y + 1.0) * SG.laenge;
@@ -59,7 +61,7 @@ const spaltL = x => { if (x >= SPALT[0][0]) return SPALT[0][1]; for (let i = 1; 
 const WINKEL = W([WK, 0, 0])[0], spalt = x => W([0, spaltL((x - KM[0]) / KK), 0])[1];
 const kiefer = (x, unten, dy = 0) => { const g = auf(WK - .7, WK, x), t = klemm((x - WK) / .4), r = .5 * Math.sqrt(1 - (1 - t) ** 2), n = auf(.9, 0, dy); return unten ? g * mi(1, .5 + r, n) : g * (.5 - r) * n; };
 /* Der ganze Kopf ist starr. Gedreht wird nur in einem schmalen Ring unter ihm, den die Kopffedern verdecken: so geht er 130 Grad herum, ohne dass etwas reißt */
-const HALSRING = [-8.6, -4.6];
+const HALSRING = S.halsring || [-9.3, -4.4];
 function knochen(p, seite) {
   if (p[1] < SK.KNIE[1] + 2.2 && p[0] > -5) { const s = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, s); if (d < .4 && (t > .25 || rumpf(p) > .2)) return [0, s > 0 ? 8 : 9, auf(.05, .6, t)]; }
   const l = L(p), b = klemm((l[1] - HALSRING[0]) / (HALSRING[1] - HALSRING[0])); if (b <= 0) return p[1] < SK.SCHWANZ[1] + 1 && p[0] < SK.SCHWANZ[0] + 1 ? [0, 10, auf(SK.SCHWANZ[1] + 1, SK.SCHWANZ[1] - 1.2, p[1])] : [0, 0, 0];
@@ -138,8 +140,14 @@ function reihen(feld, normal) {
   for (let r = 0; r < 4; r++) for (let i = 0; i < 7; i++) { const z = (i - 3 + (r % 2) * .5) * .62; lege(SK.SCHWANZ[0] - 1.2 + r * .5, SK.SCHWANZ[1] + 1.2 + r * 1.1, z * BR, 5.0 - r * .4, false, .05, S.buerzel({ z: z1(), zz: z1 })); }
   const nb = S.borsten ?? 2.0; if (nb) for (const s of [1, -1]) for (let r = 0; r < 6; r++) for (let i = 0; i < 13; i++) { /* vom Steg aus nach vorn, unten und außen: bedecken den Ansatz des Schnabels */
     const t = i / 12, vorn = r === 5, y = vorn ? mi(1.3, -.45, t) * SG.laenge : mi(1.6, -1.9, t) + (z1() - .5) * .25, z = vorn ? (i * .618 % 1) * .5 : .12 + r * .24 + .08 * z1(), l0 = [0, y, z]; l0[0] = 9; while (feld(W(l0)) > 0 && l0[0] > 2) l0[0] -= .02; if (vorn) l0[0] = Math.max(l0[0], linear([...FIRST].slice(0, 4).map(a => [a[1], a[0]]).reverse(), y) * auf(1.2, .1, y) - z * z * .9); if (vorn) l0[0] += .10; const fuer = vorn ? .25 * z : Math.max(0, r - .6) * .28, d0 = V.e([vorn ? .42 : mi(.50, .15, t) - .10 * r, -1, fuer + .10 + .15 * t]), n0 = vorn ? V.e([1, .35, z * .8]) : normal(W(l0)), d = V.e(V.p(d0, n0, -V.k(d0, n0) * .8)), n = V.e(V.p(n0, d, -V.k(n0, d))), g = p => [p[0], p[1], p[2] * s], c = V.mi(SL.borste[0], SL.borste[1], z1()); const Le = nb * (vorn ? .55 : 1) * (.6 + .45 * z1()) * mi(.8, 1, r / 4) * mi(1, .62, auf(.75, 1, t)); R.push([g(W(V.p(l0, n0, .04))), { d: g(d), n: g(n), L: Le * KK, fall: .04, f: { ...D0, c, franse: 1, breit: .11, heb: .05 } }]); }
-  const OH = S.ohren && { laenge: 6, ort: [1.5, 5.6, 3.6], richtung: [-.1, .93, .35], breit: 1, zahl: 9, farben: [[70, 48, 34], [190, 150, 104]], ...S.ohren };
-  if (OH) for (const s of [1, -1]) for (let r = 0; r < 4; r++) for (let i = 0; i < OH.zahl; i++) { const t = i / (OH.zahl - 1) * 2 - 1, d = V.e(V.p(V.e(OH.richtung), [-.10 * r, 0, -t * .15 * OH.breit])), n0 = r < 2 ? [1, .1, .25] : [-1, .1, .3], n = V.e(V.p(n0, d, -V.k(n0, d))), o = haft(W([OH.ort[0] - r * .28, OH.ort[1] - Math.abs(t) * .3, OH.ort[2] + t * .85 * OH.breit])), g = p => [p[0], p[1], p[2] * s], rand = auf(.45, .95, Math.abs(t)); R.push([g(o), { d: g(d), n: g(n), L: Math.min(13, OH.laenge * KK * (1 - .55 * Math.abs(t) ** 1.4) * (1 - .1 * r) * (.86 + .24 * z1())), fall: 0, f: { ...D0, c: V.mi(OH.farben[0], OH.farben[1], rand), typ: 0, rand: OH.farben[1], randb: .10, franse: .9, breit: .095 * OH.breit * 6 / OH.laenge, heb: .02 } }]); }
+  /* Federohr: ein Büschel wie ein Pinsel. Federn rundum auf einer länglichen Wurzel, die von der Braue schräg nach hinten außen läuft, außen kürzer, zur Spitze zusammenlaufend, am Fuß ein Kranz kurzer Deckfedern */
+  const OH = S.ohren && { laenge: 6, ort: [1.5, 5.6, 3.6], richtung: [-.1, .93, .35], breit: 1, tiefe: .62, zahl: 9, dichte: 1, spitz: .55, saum: .2, quer: [-.5, 0, .87], farben: [[70, 48, 34], [190, 150, 104]], ...S.ohren };
+  if (OH) { const N = Math.round(OH.zahl * 9 * OH.dichte), D = V.e(OH.richtung), Q0 = V.e(V.p(OH.quer, D, -V.k(OH.quer, D))), T0 = V.x(Q0, D), a = .95 * OH.breit, b = a * OH.tiefe, FU = Math.round(N * .8);
+    for (const s of [1, -1]) for (let i = 0; i < N + FU; i++) { const fuss = i >= N, t = fuss ? 1 : Math.sqrt((i + .5) / N), w = i * 2.39996, u = Math.cos(w) * t, v = Math.sin(w) * t, m = fuss ? mi(.80, 1.08, z1()) : 1, z = z1(), g = p => [p[0], p[1], p[2] * s];
+      const o = haft(W(V.p(V.p(OH.ort, Q0, u * a * m), T0, v * b * m))), aus = V.p(V.m(Q0, u), T0, v * 1.3), Le = OH.laenge * (fuss ? mi(.16, .58, z) : (1 - OH.spitz * t ** 1.6) * mi(.70, 1.06, z)), zu = fuss ? mi(-.08, .16, z1()) : -OH.spitz * 1.15 * a / OH.laenge, d = V.e(V.p(V.p(D, Q0, u * zu + (z1() - .5) * .13), T0, v * zu * OH.tiefe + (z1() - .5) * .13 + (fuss ? 0 : -.03)));
+      /* Fahnen schauen rundum nach außen, die innersten nach vorn und hinten */ let n = V.p(V.p(aus, T0, (v > 0 ? 1 : -1) * .55), Q0, (z - .5) * .3); n = V.e(V.p(n, d, -V.k(n, d)));
+      const hell = fuss ? mi(.25, .7, z) : auf(.5, 1, t) * mi(.15, .95, z), c = V.mi(OH.farben[0], OH.farben[1], hell);
+      R.push([g(o), { d: g(d), n: g(n), L: Math.min(13, Le * KK), fall: fuss ? .08 : mi(.0, .07, t), f: { ...D0, c, typ: fuss && z > .5 ? 1 : 0, mc: OH.farben[0], w: 1.2, rand: OH.farben[1], randb: OH.saum * mi(.5, 1, t), franse: 1, breit: klemm(mi(.40, .60, z1()) * OH.breit ** .5 / Le, .055, .26), heb: .05 } }]); } }
   return R;
 }
 

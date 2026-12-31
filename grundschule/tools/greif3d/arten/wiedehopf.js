@@ -1,7 +1,7 @@
 /* Wiedehopf. Gerüst aus _kraehen.js: sandrosa mit schlankem Hals, lange angelegte Federhaube mit weißem Feld und schwarzen Spitzen, sehr langer dünner gebogener Schnabel,
    breite runde Flügel und Schultern schwarzweiß gebändert, weißer Bürzel, schwarzer Schwanz mit weißem Band. Stochert am Boden (Satz „wiedehopf“, Gehen über vh.gang). */
 "use strict";
-const { mi, auf, V } = require("../rechnen.js"), kraehe = require("./_kraehen.js");
+const { mi, auf, V, klemm, tafel: linear } = require("../rechnen.js"), kraehe = require("./_kraehen.js");
 require("../../../js/greif3d.js");
 module.exports = kleid => {
 const DY = -.8, KK = .96, KM = [6.6, 21.2 + DY], BEZUG = 28, SPANN = 46 * 27 / BEZUG;
@@ -24,23 +24,25 @@ const borste = ({ z }) => feder(V.mi(ORANGE, SAND, z), { franse: .9, breit: .14 
 const lin = c => "vec3(" + c.map(x => Math.pow(x / 255, 2.2).toFixed(4)).join(",") + ")";
 const GLSL = {
   konst: `const vec3 SW=${lin(SCHWARZ)},WS=${lin(WEISS)},CR=${lin([232, 220, 200])},SD=${lin([180, 140, 116])},UN=${lin([208, 172, 150])};
-  /* Querbinden des angelegten Flügels laufen über alle Federn durch: U Lage auf der Flügelachse, P Abstand, b Anteil hell */
-  float binde(float U){float s=fract(U/5.0),w=fwidth(U/5.0)+.015;return smoothstep(.0,w,s)*(1.-smoothstep(.38,.38+w,s));}`,
+  float binde(float U){float s=fract((U-2.2)/5.6),w=fwidth(U/5.6)*.8+.008;return smoothstep(.5-w,.5+w,s)*(1.-smoothstep(.93-w,.93+w,s));}
+  /* eine saubere Binde quer über die Feder, a bis b der Federlänge */
+  float streif(float y,float a,float b){float w=fwidth(y)*.7+.008;return smoothstep(a-w,a+w,y)*(1.-smoothstep(b-w,b+w,y));}`,
   muster: `
   if(g<.5){/* Handschwingen schwarz mit einem breiten weißen Band */c=SW;float b=smoothstep(.56,.585,y-ax*.05)*(1.-smoothstep(.72,.745,y-ax*.05));c=mix(c,WS,b*step(1.5,i));}
   else if(g<1.5||g>5.5||g>1.5&&g<2.5){
-    /* Armschwingen, Decken und Schulterfedern: angelegt nach dem Ort (ar oder i tragen ihn), offen nach der Stelle auf der Feder */
-    /* ar = (Reihe+1)*100+20+Lage */float U=ar>50.?mod(ar,100.)-20.+y*(i-300.):i>50.?i-120.+y*vL:-1.,reihe=ar>50.?floor(ar/100.)-1.:ar;bool zu=falt<.5&&(ar>50.||i>50.);
+    /* Armschwingen, Decken und Schulterfedern: die Farbe hängt an Federreihe (ar) und Schulterreihe (i-120), nicht am Ort. So bleiben die Binden angelegt glatt */
+    /* angelegt: U = Lage längs der Flügelachse, für die Federn in art und i hinterlegt. Die Federn liegen längs der Achse, so laufen die Binden gerade durch */
+    float U=ar>50.?mod(ar,100.)-20.+y*(i-300.):i>50.?i-120.+y*vL:-1.;bool zu=falt<.5&&(ar>50.||i>50.);
     if(un){c=g<2.5&&g>1.5?UN:mix(SW,WS,step(.5,fract(y*3.2))*step(y,.85));}
-    else if(zu){c=mix(SW,mix(WS,CR,smoothstep(12.,5.,U)),binde(U));c=mix(c,SD,smoothstep(3.6,2.2,U));c=mix(c,SW,smoothstep(28.,29.5,U));}
-    else if(g>1.5&&g<2.5){if(ar>9.5&&ar<11.)c=WS;else if(ar<50.&&i>50.)c=mix(SW,CR,binde(U));else if(reihe<6.5)c=mix(SW,CR,step(.55,y)*step(y,.82));else c=SD;}
+    else if(g>1.5&&g<2.5&&ar>9.5&&ar<11.)c=WS;
+    else if(zu){c=mix(SW,mix(WS,CR,smoothstep(13.,6.,U)),binde(U));c=mix(c,SD,1.-smoothstep(3.0,3.3,U));c=mix(c,SW,smoothstep(26.,26.5,U));}
     else c=mix(SW,WS,step(.45,fract(y*3.1-.05))*step(y,.86)*step(.12,y));}
   else if(g<3.5){c=mix(UN,SD,hs(vec2(z,5.)));}
   else if(g<4.5){/* Schwanz schwarz mit weißem Band, außen weiter zur Spitze */float t=y-ax*ax*.05-i*.012,b=smoothstep(.40,.42,t)*(1.-smoothstep(.56,.58,t));c=mix(SW,WS,b);}
-  else if(g<5.5){c=mix(SD,SW,binde(y*9.));}
+  else if(g<5.5){c=SW;}
 `,
   schaft: [.06, .04, .03], bauch: [.6, .5, .4], lid: [[.12, .07, .045], [.45, .27, .16]], glanz: [.5, .45, .4], hornglanz: .25,
-  rund: [.45, .42, .46, .45, .30, .42], kerbe: [.66, .64, .55, .70, .82], atem: [20, 13]
+  rund: [.45, .42, .30, .45, .30, .42], kerbe: [.66, .64, .55, .70, .82], atem: [20, 13]
 };
 const art = kraehe({
   kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 44,
@@ -64,32 +66,43 @@ const art = kraehe({
 }, kleid);
 const { laenge: l0, farbe: f0 } = art.GF;
 art.GF.laenge = (p, n, A) => l0(p, n, A) * .9;
-/* Haube: lange Federn vom Vorderscheitel nach hinten, angelegt, als Spitze über den Nacken hinaus; weißes Feld, dann schwarze Spitze */
+/* Angelegte Haube: Federreihen von der Stirn an, die den Scheitel nach hinten fortsetzen. Jede Feder wurzelt auf dem Kopf, ihre Spitze liegt auf der Oberlinie der Haube,
+   so staffeln sich die schwarzen Spitzen bis zum Ende hinter dem Nacken. Darunter ein helles Band vor dem Schwarz */
 const W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4), KK * l[2]];
 const r0 = art.GF.reihen;
 art.GF.reihen = (feld, normal) => {
-  const R = r0(feld, normal);
-  /* alle Federn laufen vom Scheitel auf einen Punkt hinter dem Kopf zu, so entsteht eine glatte Spitze. Schwarz nur ganz am Ende */
-  const spitze = W([-2.7, 36.5, 0]);
-  for (let i = 0; i < 12; i++) for (let q = -3; q <= 3; q++) {
-    const t = (i + (q & 1) * .5) / 11.5, lx = mi(8.9, 4.6, t), l = [lx, 35.75 - .10 * (lx - 6.6) ** 2 - .07 * q * q, q * .36 * (1 - .3 * Math.abs(t - .5))];
-    const a = W(l), e = V.p(spitze, [0, -.10 * Math.abs(q) + ((i + q + 9) % 3) * .14, q * .10]), v = V.p(e, a, -1), voll = V.l(v), d = V.e(v), n = V.e(V.p([0, 1, q * .35], d, -V.k([0, 1, q * .35], d)));
-    const L = voll * mi(.80, 1.0, t), c = V.mi(ORANGE, SAND2, ((i + q + 9) % 2) * .35 + auf(.4, 1, t) * .1);
-    R.push([a, { d, n, L, fall: -.015, f: feder(c, { franse: .08, breit: .24, heb: .01 }) }]);
-    if (i % 2 === 1 && Math.abs(q) < 3) { const ende = V.p(a, d, L * .76); R.push([V.p(ende, n, .34), { d, n, L: L * .30, fall: -.015, f: feder(SCHWARZ, { franse: .15, breit: .3, heb: .01 }) }]); }
+  const R = r0(feld, normal), haft = p => { for (let i = 0; i < 8; i++) p = V.p(p, normal(p), -feld(p) * .8); return p; };
+  const oben = x => linear([[-3.6, 35.6], [-1.8, 36.1], [0, 36.6], [1.6, 37.0], [3.2, 37.2], [5, 37.1], [6.6, 37.0], [8, 36.3]], x);
+  for (let i = 0; i < 9; i++) for (let q = -3; q <= 3; q++) {
+    const t = klemm((i + (q & 1) * .5) / 8.5), wx = mi(9.0, 4.4, t), wz = q * .46 * mi(.6, 1, auf(0, .4, t));
+    const a = haft(W([wx, mi(35.4, 36.3, auf(0, .5, t)) - .07 * q * q, wz])), ex = mi(6.6, -3.6, Math.pow(t, 1.2)), e = W([ex, oben(ex) - .16 * q * q * mi(1, .4, t), q * mi(.40, .10, t)]);
+    const v = V.p(e, a, -1), L = V.l(v), d = V.e(v), aus = V.e([0, 1, q * .5]), n = V.e(V.p(aus, d, -V.k(aus, d))), c = V.mi(ORANGE, SAND2, ((i + q + 9) % 2) * .3);
+    R.push([a, { d, n, L, fall: -.02, f: feder(c, { franse: .08, breit: .3, heb: 0 }) }]);
+    /* untere Lage, damit die Spitze hinter dem Nacken geschlossen ist */
+    if (t > .4 && Math.abs(q) < 3) { const e2 = V.p(e, [0, -(.55 + .5 * (1 - t)) * (1 - .7 * auf(.6, 1, t)), 0]), v2 = V.p(e2, a, -1), d2 = V.e(v2); R.push([a, { d: d2, n: V.e(V.p(aus, d2, -V.k(aus, d2))), L: V.l(v2) * .94, fall: -.02, f: feder(c, { franse: .08, breit: .3, heb: 0 }) }]); }
+    if (t > .12) { const z = mi(.2, .3, (i % 2)); R.push([V.p(V.p(V.p(a, d, L * (.96 - z)), n, .10), [0, 0, Math.sign(q)], .14), { d, n, L: L * z, fall: -.02, f: feder(SCHWARZ, { franse: .1, breit: .4, heb: 0 }) }]);
+      if (t > .45 && q % 2 === 0) R.push([V.p(V.p(a, d, L * (.80 - z)), n, .08), { d, n, L: L * .18, fall: -.02, f: feder(WEISS, { franse: .1, breit: .34, heb: 0 }) }]); }
+  }
+  /* seitlich sichtbare Staffel schwarzer Spitzen und die lange Spitze am Ende */
+  for (const s of [1, -1]) for (let k = 0; k < 5; k++) {
+    const x0 = 3.6 - 1.5 * k, x1 = x0 - 1.9 - .15 * k, y = mi(35.9, 35.55, k / 4) + (k % 2) * .25, z = s * mi(1.75, .34, k / 4);
+    const a = W([x0, y + .15, z]), v = V.p(W([x1, y - .1, z * .8]), a, -1), L = V.l(v), d = V.e(v), n = V.e(V.p([0, .35, s], d, -V.k([0, .35, s], d)));
+    R.push([a, { d, n, L, fall: -.02, f: feder(ORANGE, { franse: .08, breit: .26, heb: 0 }) }]);
+    R.push([V.p(V.p(a, d, L * .50), n, .07), { d, n, L: L * .18, fall: -.02, f: feder(WEISS, { franse: .08, breit: .4, heb: 0 }) }]);
+    R.push([V.p(V.p(a, d, L * .66), n, .10), { d, n, L: L * .40, fall: -.02, f: feder(SCHWARZ, { franse: .08, breit: .34, heb: 0 }) }]);
   }
   return R;
 };
 /* die Haube gehört ganz zum Schädel, auch ihre Spitzen in der Luft */
 const kn0 = art.K.knochen;
-art.K.knochen = (p, seite) => p[1] > KM[1] + 1.6 && p[0] < KM[0] + 1 && p[0] > KM[0] - 11 ? [6, 7, 0] : kn0(p, seite);
+art.K.knochen = (p, seite) => p[1] > KM[1] + .9 && p[0] < KM[0] + 1 && p[0] > KM[0] - 11 ? [6, 7, 0] : kn0(p, seite);
 /* breite runde Flügel: offene Lage auf die halbe Spannweite gestaucht */
 const KY = .8, KL = .82;
 for (const f of art.fl.FEDERN) { const o = f.o; o.p = [o.p[0], o.p[1] * KY]; o.L *= f.g === 0 || o.p[1] > 19.8 * KY ? KL : .95; if (f.g === 0) f.B *= 1.15; }
 const fp = art.fl.p; fp.hand = [fp.hand[0], fp.hand[1] * KY]; fp.knick = fp.knick.map(y => y * KY); fp.hd *= KY; fp.wink = [12 * KY, 25 * KY]; fp.wende = [10 * KY, 22 * KY]; fp.twist = 26 * KY;
-/* Lage auf dem angelegten Flügel für die durchlaufenden Binden: längs der Flügelachse, mit der Höhe schräg gestellt. Bei Schwingen und Decken in art, bei Schulterfedern in i */
-for (const f of art.fl.FEDERN) if (f.g === 1 || f.g === 2 || f.g === 6) { const U = q => q[0] - q[1] * .5 + .07 * q[1] * q[1]; f.art = ((f.art || 0) + 1) * 100 + 20 + U(f.z.a); f.i = 300 + U(f.z.b) - U(f.z.a); }
-for (const s of art.fl.SCHULTER) { s.i = 120 + s.a[0] - s.a[1] * .5 + .07 * s.a[1] * s.a[1]; s.B *= .9; }
+/* Lage längs der Flügelachse für die Binden: bei Schwingen und Decken in art (Anfang) und i (Länge), bei Schulterfedern in i */
+for (const f of art.fl.FEDERN) if (f.g === 1 || f.g === 2 || f.g === 6) { f.art = ((f.art || 0) + 1) * 100 + 20 + f.z.a[0]; f.i = 300 + f.z.b[0] - f.z.a[0]; f.B *= 1.1; }
+for (const s of art.fl.SCHULTER) { s.i = 120 + s.a[0]; s.B *= .95; }
 Object.assign(art.bein, { knie: .34, lauf: [.34, .09, .1] });
 return { name: "Wiedehopf", laenge_cm: 28, spannweite_cm: 46, mcm: 0.59, ...art, glsl: GLSL };
 };

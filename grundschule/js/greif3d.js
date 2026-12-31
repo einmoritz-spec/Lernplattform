@@ -112,7 +112,7 @@ void main(){float g=vE.x,x=u.x,ax=abs(x),y=u.y,z=vE.w,i=vE.y,ar=vE.z,falt=vF.y;
   float ba=(y*vL-ax*vD.x*0.-ax*.9)*3.2+z*40.,w=max(fwidth(ax),.012),kerb=step(.988,hs(vec2(floor(ba*.35),z*77.)))*smoothstep(.55,.9,ax/max(pr,.05)),al=clamp((pr-ax)/w+.5,0.,1.)*(1.-kerb*.9);if(al<.1)discard;if(uTief>.5){if(al<.5)discard;o=vec4(1);return;}
   if(vP.y<uWasser)discard;vec3 V=normalize(uAuge-vP),N=normalize(vN);bool un=dot(N,V)<0.;if(vF.y<.35)un=vE.x>2.5&&vE.x<3.5;if(vE.x>3.5&&vE.x<4.5)un=dot(N,V)<0.;if(dot(N,V)<0.)N=-N;
   float r=ax/max(pr,.05),lod=1.-smoothstep(.35,1.2,fwidth(ba)),st=mix(1.,.88+.24*ra1(ba,z*9.),lod),en=1.-y,kr=max(r,smoothstep(.72,1.,y)*.98);vec3 c;float glz=1.;
-  if(g>7.5){/* Federn am Lauf (befiederte Beine) */c=${v3(Q.lauf || [0, 0, 0])}*mix(.8,1.15,hs(vec2(z,2.)))*mix(.85,1.1,y);}
+  if(g>7.5){/* Federn am Lauf (befiederte Beine) */c=${v3(Q.lauf || art.bein.befiedert?.farbe || [0, 0, 0])}*mix(.8,1.15,hs(vec2(z,2.)))*mix(.85,1.1,y);${art.bein.befiedert?.farbe ? `if(ax>pr*(1.-smoothstep(.2,1.,y)*(.35+.6*hs(vec2(floor(ba*.7),z*57.)))))discard;c*=mix(.72,1.1,smoothstep(0.,.7,y));/* Schenkelfedern der Spechte, fransig */` : ""}}
   else{${Q.muster}}
   c*=mix(1.,.45,smoothstep(.055,.02,ax)*smoothstep(1.,.5,y)*(g<2.5||g>5.5?.9:.5));if(un)c=mix(c,mix(c,${v3(Q.schaft)},.6),smoothstep(.04,.015,ax)*step(g,1.5)*smoothstep(.65,.45,y));c*=st*mix(.55,1.05,smoothstep(.10,.60,y))*mix(1.,.86,smoothstep(.2,1.,-x)*(un?0.:1.));
   vec3 T=normalize(vD+cross(N,vD)*x*.7);float nl=dot(N,uSonne),s=schat(vS+vec3(0,0,-.0022),.0032),di=clamp((nl+.15)/1.15,0.,1.);
