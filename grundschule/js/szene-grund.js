@@ -268,7 +268,13 @@ function lage(st) {
   { const Y = TE.rand.map(p => p.y), von = Math.min(...Y), bis = Math.max(...Y), n = 80, L = Array.from({ length: n + 1 }, (_, i) => { const y = von + (bis - von) * klemm(i / n, .012, .988); let l = 1e9, r = -1e9; for (let k = 1; k < TE.rand.length; k++) { const p = TE.rand[k - 1], q = TE.rand[k]; if ((p.y - y) * (q.y - y) > 0 || p.y === q.y) continue; const x = p.x + (q.x - p.x) * (y - p.y) / (q.y - p.y); l = Math.min(l, x); r = Math.max(r, x); } return { x: (l + r) / 2, b: Math.max(0, r - l) }; });
     st.tuempel = st.weg = y => y < von || y > bis ? null : L[Math.round((y - von) / (bis - von) * n)]; Object.assign(st.tuempel, { von, bis }); }
   /* Führt ein gerader Weg durch den Tümpel, liefert das den nächsten Punkt außen herum, sonst nichts */
-  st.umTeich = (x, y, zx, zy) => { const X = v => (v - TE.x) / TE.rx, Y = v => (v - TE.y) / TE.ry; let quer = false; for (let i = 1; i < 24 && !quer; i++) quer = Math.hypot(X(x + (zx - x) * i / 24), Y(y + (zy - y) * i / 24)) < .96; if (!quer) return null; const v = Y(y) > -1.5 ? X(x) : X(zx), p = [TE.x + (v < 0 ? -1 : 1) * TE.rx * 1.12, TE.y - TE.ry * 1.75]; return Math.hypot(p[0] - x, p[1] - y) < 3 ? null : p; };
+  /* Nächster Punkt auf dem kürzesten Weg außen herum, null heißt: geradeaus geht es. Vier Ecken: links und rechts neben dem Tümpel und dahinter. weit: So viele Bildpunkte weiter außen, damit eine Gruppe nebeneinander bleibt */
+  st.umTeich = (x, y, zx, zy, weit = 0) => {
+    const r = p => Math.hypot((p[0] - TE.x) / TE.rx, (p[1] - TE.y) / TE.ry), quer = (a, b) => { const g = Math.min(.98, r(a) * .985, r(b) * .985); for (let i = 1; i < 24; i++) if (r([a[0] + (b[0] - a[0]) * i / 24, a[1] + (b[1] - a[1]) * i / 24]) < g) return true; return false; }, S = [x, y], Z = [zx, zy]; if (!quer(S, Z)) return null;
+    const E = [[-1.28, 0], [1.28, 0], [-1.1, -1.8], [1.1, -1.8]].map(([u, v]) => [TE.x + u * TE.rx + Math.sign(u) * weit, TE.y + v * TE.ry]).filter(p => Math.hypot(p[0] - x, p[1] - y) > 6), L = (a, b) => Math.hypot(a[0] - b[0], 3 * (a[1] - b[1])); let best = null, B = 1e9;
+    const geh = (p, erster, l, rest) => { if (l > B) return; if (!quer(p, Z)) { const s = l + L(p, Z); if (s < B) { B = s; best = erster; } } for (const q of rest) if (!quer(p, q)) geh(q, erster, l + L(p, q), rest.filter(k => k !== q)); };
+    for (const q of E) if (!quer(S, q)) geh(q, q, L(S, q), E.filter(k => k !== q)); return best;
+  };
   /* Sitzplätze: Stubben, liegender Stamm */
   const sitz = (o, dx, hoch) => ({ art: "holz", x: o.x + dx * o.h, y: o.y - o.h * hoch, h: 0, b: 2, neig: 0 }), o = id => vorn.find(v => v.id === id), moos = st.jahr === "winter" ? 0 : .028; st.sitze = [sitz(o("stubben"), -.30, .84), sitz(o("liegend"), -1.9, .625 + moos), sitz(o("liegend"), -.6, .576 + moos), sitz(o("liegend"), 1.5, .440 + moos)];   // Höhen an den gebackenen Bildern gemessen, sonst schwebt der Vogel aus der Nähe
 }

@@ -90,7 +90,7 @@ function* boden(st, neu, K, wi) {
 }
 
 /* ---------- Tümpel ---------- */
-/* Eine Mulde mit stehendem Wasser (Form und Lage: SzGrund.wald, st.teich). Von hinten nach vorn: mulde() feuchter Boden und Moos, uferband(hinten) Böschung mit Farn, Steinen und Seggen,
+/* Eine Mulde mit stehendem Wasser (Form und Lage: SzGrund.wald, st.teich). Von hinten nach vorn: mulde() feuchter Boden und Moos, uferband(hinten) Grassaum mit Farn, Steinen und Seggen,
    wasser() Spiegelung und Grund, uferband(vorn) Seggen und Steine am vorderen Rand */
 /* Rechnet ein Feld um den Tümpel Punkt für Punkt: f(x, y, Meter quer, Meter tief, Meter bis zum Ufer) → [r, g, b, Deckung] */
 function feld(st, q, f) {
@@ -100,8 +100,8 @@ function feld(st, q, f) {
 }
 /* Feuchter Boden rings ums Wasser: erst Moos, dann dunkle Erde. Die Grenzen fransen aus */
 function mulde(x, st, bo, wi) {
-  const herbst = st.jahr === "herbst", moos = wi ? [206, 218, 232] : herbst ? [116, 112, 48] : [92, 122, 48], erde = wi ? [150, 156, 160] : [78, 66, 44], F = feld(st, 1.5, (X, Y, u, v, d) => {
-    if (d < -1.5 || d > .3) return null; const n = fbm(u * 2.3 + 7, v * 2.3 + 2, 3) - .5, k = fbm(u * 13, v * 13 + 5, 2) - .5, a = weich(-.95, -.18, d + n * .9 + k * .25), e = weich(-.34, -.04, d + n * .42 + k * .22), h = 1 + k * .5;
+  const herbst = st.jahr === "herbst", moos = wi ? [206, 218, 232] : herbst ? [116, 112, 48] : [92, 122, 48], erde = wi ? [172, 180, 188] : herbst ? [104, 88, 52] : [98, 92, 58], F = feld(st, 1.5, (X, Y, u, v, d) => {
+    if (d < -1.5 || d > .6) return null; const n = fbm(u * 2.3 + 7, v * 2.3 + 2, 3) - .5, k = fbm(u * 13, v * 13 + 5, 2) - .5, a = weich(-.95, -.18, d + n * .9 + k * .25), e = weich(-.30, .06, d + n * .55 + k * .25 + .06 * weich(1.2, 2.4, Math.abs(u))), h = 1 + k * .5;
     return [...mix(moos, erde, e).map(q => klemm(q * h, 0, 255)), Math.max(a * (wi ? .5 : .74), e * .96)]; });
   schatten(x, st.teich.x, st.teich.y, st.teich.rx * 1.35, st.teich.ry * 1.7, wi ? .12 : .30, wi ? "90,112,148" : "30,44,24"); x.drawImage(F.c, F.x, F.y, F.b, F.h);
 }
@@ -122,15 +122,11 @@ const DINGE = { hinten: [["hasel", -2.02, .75, 1.25], ["farn", -2.42, .42, .72],
 const HORSTE = { hinten: [[-2.80, .12, .34], [-2.22, .06, .52], [-1.95, .03, .40], [-1.50, .05, .56], [-1.36, .10, .42], [-.66, .05, .50], [-.52, .10, .36]], vorn: [[2.62, .05, .34], [2.46, .02, .42], [1.80, .06, .26], [1.20, .05, .24], [.98, .03, .36], [.80, .05, .44]] };
 function uferband(st, neu, K, hinten) {
   const { s: S, jahr } = st, T = st.teich, wi = jahr === "winter", M = T.m, w = wuerfel(hinten ? 211 : 223), Y = T.rand.map(p => p.y), von = Math.min(...Y), bis = Math.max(...Y), oben = Math.floor((hinten ? von - 1.5 * M : T.y - .7 * M)), un = Math.ceil(hinten ? T.y + .15 * M : bis + .25 * M), hh = un - oben, [c, x] = neu(hh), Z = []; x.translate(0, -oben);
-  if (hinten) { /* Böschung: Die Grasnarbe bricht zum Wasser hin ab, darunter schaut dunkle Erde heraus */
-    const P = T.rand.filter(p => p.a < -.12 && p.a > -3.02), h = P.map(p => M * .10 * Math.sin(klemm(-p.a / Math.PI) * Math.PI) ** .6 * (.15 + 1.7 * weich(.25, .75, fbm(p.x / M * 2.1, 3, 2)))), linie = () => { x.beginPath(); P.forEach((p, i) => i ? x.lineTo(p.x, p.y + 1) : x.moveTo(p.x, p.y + 1)); for (let i = P.length - 1; i >= 0; i--) x.lineTo(P[i].x, P[i].y - h[i]); x.closePath(); };
-    linie(); x.fillStyle = wi ? "#6d6a66" : "#4b3d29"; x.fill(); x.save(); linie(); x.clip(); for (let i = 0; i < 260; i++) { const k = Math.floor(w() * P.length), p = P[k], t = w(), g = M * (.008 + .022 * w()); x.fillStyle = css(mix(wi ? [120, 116, 110] : [112, 90, 60], [24, 20, 14], w()), .5); x.beginPath(); x.ellipse(p.x, p.y - h[k] * t, g * 1.8, g * .7, 0, 0, 7); x.fill(); } x.restore();
-    for (let i = 0; i < P.length; i++) for (let k = 0; k < (wi ? 1 : 5); k++) { const p = P[i], X = p.x + (w() - .5) * 3 * S, y = p.y - h[i]; if (wi) { x.fillStyle = "#eef3fa"; x.beginPath(); x.ellipse(X, y, M * .05, M * .022, 0, 0, 7); x.fill(); } else { const f = mix(mix(rgb(K.boden), [84, 116, 44], .5), w() < .5 ? [46, 66, 30] : [186, 190, 104], w() * .5); x.fillStyle = css(f); x.beginPath(); x.ellipse(X, y + M * .006 * w(), M * (.02 + .03 * w()), M * (.012 + .014 * w()), 0, 0, 7); x.fill(); if (w() < .7) blattHalm(x, X, y + M * (.02 + .05 * w()), M * (.05 + .15 * w() ** 2), (w() - .5) * 1.8, 1, Math.max(.6, M * .010), f); } } }
+  /* Grassaum: Die Halme wachsen bis ans Wasser und ein Stück hinein, mal dicht und hoch, mal licht. Keine harte Uferkante */
+  for (const p of T.rand) { if (hinten ? p.a > .22 && p.a < 2.92 : p.a < .22 || p.a > 2.92) continue; const seicht = Math.abs(Math.cos(p.a)) ** 6, dicht = fbm(p.x / M * 1.5 + (hinten ? 2 : 6), p.y / M * 3 + 8, 2); for (let i = 0; i < (wi ? 1 : hinten ? 7 : 5); i++) { if (dicht < .30 + .32 * w() + .22 * seicht) continue; const r = -.10 + .34 * w() ** 1.3, X = p.x + Math.cos(p.a) * r * M + (w() - .5) * 5 * S, y = p.y + Math.sin(p.a) * r * M * T.flach, l = M * (.05 + (hinten ? .26 : .17) * w() ** 1.6 * (.4 + 1.1 * dicht)), f = wi ? mix([176, 160, 120], [228, 232, 238], w() * .6) : mix(mix(rgb(K.halm), [84, 116, 44], jahr === "herbst" ? .15 : .5), w() < .5 ? [44, 64, 30] : [214, 212, 140], w() * .5); Z.push([y, () => blattHalm(x, X, y, l, (w() - .5) * 1.3, .3 + .6 * w(), Math.max(.6, M * .012), f)]); } }
   const seite = hinten ? "hinten" : "vorn", lage = [];
   for (const [id, a, r, h, um] of DINGE[seite]) { if (st.held && id === "hasel") continue; const [X, y] = amUfer(st, a, r); Z.push([y, () => { const b = h * M * (/farn/.test(id) ? .9 : id === "hasel" ? .5 : 1.3); schatten(x, X, y, b, b * .16, wi ? .22 : .42, wi ? "80,98,130" : "18,28,14"); baum(x, { x: X, y: y + (/stein/.test(id) ? h * M * .10 : 0), h: h * M, id, um, ding: true }, w); saum(x, X, y, b * 1.3, S * .8, K, w, wi ? 2 : 9); }]); }
   for (const [a, r, l] of HORSTE[seite]) { const [X, y] = amUfer(st, a, r); Z.push([y, () => horst(x, X, y, l * M, K, w, jahr)]); }
-  /* dazwischen kurze Halme am Rand, vorn hängen sie über das Wasser */
-  if (!hinten) for (const p of T.rand) if (p.a > .25 && p.a < 2.9) for (let i = 0; i < (wi ? 1 : 4); i++) { if (fbm(p.x / M * 1.8 + 6, 8, 2) < .36 + .3 * w()) continue; const X = p.x + (w() - .5) * 4 * S, y = p.y + M * (.01 + .07 * w()); Z.push([y, () => blattHalm(x, X, y, M * (.06 + .15 * w()), (w() - .5) * 1.4, .6, Math.max(.6, M * .012), mix(mix(rgb(K.halm), [84, 116, 44], .5), w() < .5 ? [44, 64, 30] : [214, 212, 140], w() * .5))]); }
   Z.sort((a, b) => a[0] - b[0]).forEach(z => z[1]());
   return { c, h: hh, y: oben, dunst: [.03, .02], tiefe: .92, grund: true, fuss: hinten ? von : bis, ufer: hinten };
 }
@@ -143,15 +139,15 @@ function* wasser(c, st) {
   const punkt = (D, x, y) => { const i = klemm(Math.round((x - x0) * q), 0, D.width - 1), j = Math.round(y); return j < 0 || j >= D.height ? null : (j * D.width + i) * 4; }, oben = h.farben[0], mitte = h.farben[1], unten = h.farben[2];
   const tief = li(wi ? [40, 50, 54] : [34, 38, 24]), flach = li(wi ? [120, 118, 108] : [112, 92, 56]), eis = li([222, 232, 242]), linse = li(jahr === "herbst" ? [150, 146, 58] : [124, 156, 56]), viel = { fruehling: .5, sommer: 1, herbst: .45, winter: 0 }[jahr];
   const F = feld(st, q, (x, y, u, v, d0) => {
-    const a = klemm(d0 * M * T.flach * q * 1.4 + .5); if (a <= 0) return null; const d = Math.max(0, d0), n = fbm(u * 1.5 + 2, v * 4.2, 2) - .5, f = fbm(u * 5 + 1, v * 17 + 3, 2) - .5, wind = weich(.42, .72, fbm(u * .55 + 3.3, v * 1.2 + 1.7, 2)), g = .35 + wind;
+    const a = weich(-.02, .20, d0 + .05 * (fbm(u * 9, v * 9, 2) - .5)); if (a <= 0) return null; /* läuft flach aus */ const d = Math.max(0, d0), n = fbm(u * 1.5 + 2, v * 4.2, 2) - .5, f = fbm(u * 5 + 1, v * 17 + 3, 2) - .5, wind = weich(.42, .72, fbm(u * .55 + 3.3, v * 1.2 + 1.7, 2)), g = .35 + wind;
     const X = x + (n * 5 + f * 5) * S * g, H = (y - wl) * k + (n * 16 + f * 15) * S * g; let R = mix(unten, mix(mitte, oben, .45), klemm(H / hoch)), s = [0, 0, 0, 0];
     for (const t of [-2.5, 0, 2.5]) { const i = punkt(wald, X, (wl - H + t * S * (.5 + g) - y0) * q); if (i != null) { const A = wald.data[i + 3] / 255; s[0] += wald.data[i] * A; s[1] += wald.data[i + 1] * A; s[2] += wald.data[i + 2] * A; s[3] += A; } } R = R.map((v, i) => v * (1 - s[3] / 3) + s[i] / 3 * .86);
     const K = kante[klemm(Math.round(X - x0), 0, bb)], i = punkt(ufer, X, (K - (y - K) * 1.05 - f * 5 * S - e.y) * q); if (i != null && ufer.data[i + 3] > 8) { const A = ufer.data[i + 3] / 255 * .92; R = R.map((v, j) => v * (1 - A) + ufer.data[i + j] * .74 * A); }
     /* Grund mit versunkenem Laub, zum Rand hin heller */
     const lb = fbm(u * 11 + 4, v * 11 + 8, 2), G = mix(mix(flach, tief, weich(0, .62, d)), flach, lb > .60 ? .45 : 0), durch = weich(0, .5, d + n * .1), sicht = .30 + .56 * durch - .10 * weich(-.2, 1.2, v); let C = mix(G, R, sicht);
     C = mix(C, mix(R, [255, 255, 255], .35 * (1 - h.nacht)), .22 * wind * weich(.08, .3, f) * durch);
-    /* Schatten der Böschung, dunkler Saum am Wasserrand */
-    C = C.map(z => z * (1 - .50 * (1 - weich(0, .30, d)) * weich(.35, -.35, v) - .22 * (1 - weich(0, .07, d))));
+    /* Unter dem hinteren Gras liegt ein weicher Schatten */
+    C = C.map(z => z * (1 - .26 * (1 - weich(.05, .42, d)) * weich(.35, -.35, v)));
     if (viel) { const m = weich(.50, .66, fbm(u * 1.15 + 8.4, v * 1.5 + 2.2, 2) + .16 * (1 - weich(.1, .6, d)) - .10) * viel, t = fbm(u * 34, v * 34, 1); if (t < m * .72) C = mix(C, linse.map(z => z * (.82 + .5 * t)), .9); }
     if (wi) { const m = 1 - weich(.34, .62, d + n * .7 + f * .12); C = mix(C, eis.map(z => z * (.90 + .16 * lb)), m * (.62 + .3 * (1 - weich(0, .3, d)))); C = mix(C, eis, .5 * weich(.05, 0, Math.abs(m - .5) - .1) * .6); }
     return [...C, a]; }); yield;
