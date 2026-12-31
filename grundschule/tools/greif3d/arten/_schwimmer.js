@@ -34,6 +34,7 @@ const rumpf = p => { let d = rumpf0(p); if (FLA) d = weich(d, kugel([p[0], p[1],
 const SB = { x: 9.0, lang: 7.0, ab: 9.7, rund: .86, eck: .82, kante: [[0, 0], [.35, -.62], [.75, -1.05], [1, -1.35]], oben: [[0, 2.15], [.15, 1.8], [.38, 1.05], [.62, .60], [.85, .46], [1, .34]], unten: [[0, .95], [.3, .62], [.7, .36], [1, .22]], breit: [[0, 1.3], [.3, 1.2], [.6, 1.32], [.82, 1.42], [1, 1.3]], ...S.schnabelform };
 const zu = t => t <= SB.rund ? 1 : Math.sqrt(Math.max(0, 1 - ((t - SB.rund) / (1 - SB.rund)) ** 2)), [gK, gO, gU, gB] = [SB.kante, SB.oben, SB.unten, SB.breit].map(glatt);
 const SX = t => SB.x + SB.lang * t, tvon = x => klemm((x - SB.x) / SB.lang), kante = t => 32 + gK(t), first = t => kante(t) + gO(t) * (.12 + .88 * zu(t)), kinn = t => kante(t) - .012 - gU(t) * zu(Math.min(1, t / .97)), halb = t => gB(t) * zu(t) + .015;
+SK.SPITZE ||= W([SX(1), kante(1), 0]).slice(0, 2); /* Schnabelspitze, für Fische im Schnabel */
 const AB = SB.ab, WK = S.winkel || 9.2, VORN = AB + .85, AO = S.augenort || [7.5, 34.1];
 /* Kopf: runder Schädel, volle Wangen, Übergang zum Schnabel in dessen Breite */
 const kopf0 = S.schaedel ? p => S.schaedel(p, { kugel, kegel, weich, KB, gB }) : p => { const q = [p[0], p[1], Math.abs(p[2])], b = KB;

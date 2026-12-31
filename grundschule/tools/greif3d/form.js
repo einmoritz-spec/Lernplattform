@@ -48,7 +48,7 @@ function backe(id) {
   const g = (art.bezug_cm || art.laenge_cm) / 54, mcm = art.mcm, e = x => +(x * mcm * g).toFixed(4), P = art.app;
   if (Object.keys(art.haken || {}).length) throw Error("haken: Funktionen gehören als Satz in SAETZE in js/greif3d-leben.js (vh.satz), die Seite erlaubt kein eval");
   const kopf = { greif3d: 1, ...art.kopfExtra, id, kleid: art.kleid, name: art.name, laenge_cm: art.laenge_cm, spannweite_cm: art.spannweite_cm, g, gross: 1, bau: P.bau || "greif", mcm, box: P.box.map(k => k.map(e)), mitte: P.mitte.map(e), stand: P.stand.map(e), ...(P.wl ? { wl: e(P.wl) } : {}), fluegel: { spann: e(P.spann) }, schwanz: { l: e(P.schwanz), spiess: 0 }, wesen: P.wesen,
-    nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: { ...K.SK, ACHSE: K.SK.ACHSE }, fl: art.fl, sw: art.sw, glsl: art.glsl, bein: art.bein, form: art.form, vh: art.vh, ...(art.fein ? { fein: art.fein } : {}),
+    nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: { ...K.SK, ACHSE: K.SK.ACHSE }, fl: art.fl, sw: art.sw, glsl: art.glsl, bein: art.bein, form: art.form, vh: art.vh, ...(art.fein ? { fein: art.fein } : {}), ...(art.tafel ? { tafel: art.tafel } : {}),
     /* der Schatten muss den offenen Flügel ganz fassen */ schatten: { ...art.schatten, r: [art.schatten.r[0], Math.max(art.schatten.r[1], P.spann + 3)] },
     ansichten: art.ansichten };
   let kt = Buffer.from(JSON.stringify(kopf, (k, x) => typeof x === "number" ? Math.round(x * 1e5) / 1e5 : x)); while (kt.length % 4) kt = Buffer.concat([kt, Buffer.from(" ")]); const l = Buffer.alloc(4); l.writeUInt32LE(kt.length); const aus = Buffer.concat([l, kt, ...puffer, hB, dB, fB, eB]);
