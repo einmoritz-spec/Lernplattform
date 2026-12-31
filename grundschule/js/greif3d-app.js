@@ -13,7 +13,7 @@ Vogel3D.bild = (gl, bin, federn, wahl = {}) => {
   if (!PROGS.has(gl)) PROGS.set(gl, Greif3d.vorab(gl));
   const m = a.mcm * (a.g || 1), g = wahl.boden, B = Greif3d.bild(gl, bin, null, { progs: PROGS.get(gl), schatten: wahl.schatten, boden: g && ((x, z) => g(x * m, z * m) / m) }), { zeichne } = B;
   /* einfache Haltung aus Vogel3D.haltung(): nur was das eigene Modell auch kennt */
-  const innen = h => { if (h.greif3d) return mass(h, 1 / m); const r = Greif3d.haltung(); for (const n of ["x", "y", "z", "dreh", "kd", "kn", "kr", "lid", "linie"]) if (typeof h[n] === "number") r[n] = h[n]; r.fuss = h.fuss; return mass(r, 1 / m); };
+  const innen = h => { if (h.greif3d) return mass(h, 1 / m); const r = Greif3d.haltung(); for (const n of ["x", "y", "z", "dreh", "kd", "kn", "kr", "lid", "linie"]) if (typeof h[n] === "number") r[n] = h[n]; r.fuss = h.fuss; /* Schwimmer im Ruhebild auf dem Wasser: um die Wasserlinie tiefer */ if (h.wasser && a.wl) { r.bodenlos = true; r.y -= a.wl; r.linie = 0; r.fuss = r.fuss || [1, -1].map(s => [a.stand[0], -a.wl + .1 * a.wl, s * a.stand[2], r.dreh, .2, .8]); } return mass(r, 1 / m); };
   B.zeichne = (h, kam, ziel = {}) => { const H = innen(h); if (H.linie !== undefined) H.linie /= m; const r = zeichne(H, { V: strecke(kam.V, m), auge: kam.auge.map(x => x / m) }, { ...ziel, vorher: ziel.vorher && ((uL, t) => ziel.vorher(B.uL = strecke(uL, 1 / m), t)) }); B.uL = strecke(B.uL, ziel.vorher ? 1 : 1 / m); return r; };
   B.flug = T => ({ ...mass(Greif3dLeben.flug(T, { art: B.art }), m), greif3d: 1, zeit: T }); return B;
 };
