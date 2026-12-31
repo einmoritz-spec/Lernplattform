@@ -46,7 +46,7 @@ const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 89,
   sk: { HALS_A: [5.0, 17.7], SCHWANZ: [-9.4, 10.6], HUEFTE: [.2, 10.5], KNIE: [2.4, 9.1, 2.9], FERSE: [-2.1, 5.3, 2.5] }, schenkel: 1.0,
   kopf: 1.09, kopfmitte: [11.3, 23.9], kopfbreit: .94,
   auge: .94, augenort: [6.75, 33.75], hoehle: [7.6, 33.4], kralle: [92, 78, 64], iris: [62, 38, 22], pupille: .62, ring: [166, 138, 108], ringbreit: .42, augeextra: { glanz: .8 },
-  schnabelform: { lang: 5.0, hoch: 0.6, tief: 0.42, dick: 0.5, first: 1.35, kinn: 1.1, haken: .07 }, mundwinkel: 8.7, schnabelwurzel: 1.35,
+  schnabelform: { lang: 5.0, hoch: 0.6, tief: 0.42, dick: 0.5, first: 1.35, kinn: 1.1, haken: .07 }, mundwinkel: 8.7, nacken: .8, schnabelwurzel: 1.35,
   schnabelfarbe: (t, hoch, oben) => V.mi(oben ? V.mi([76, 58, 48], [44, 36, 32], auf(.3, .85, hoch)) : [190, 140, 112], [60, 48, 42], auf(oben ? .6 : .75, 1, t)), horn: [92, 70, 54], lippe: [190, 120, 76], rachen: [212, 120, 60], zunge: [210, 130, 76],
   bug: [5.4, 18.3], flrichtung: [-.91, -.415], flz: .70, hand: .62, flbreit: .78, flschulter: [1.8, 2.5, 2.3], spann: 38.6, finger: 3,
   schwanz: 20.5, schwanzbreit: 2.3, stufe: .26, faecher: 50, schwanzrichtung: [-.90, -.436],
@@ -54,8 +54,8 @@ const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 89,
   vh: { lied: "schwirren", flink: 2.0, laufen: 1, schlag: 11, schlagAbflug: 12.5, bremsschlag: 13, singen: { offen: .45, plust: .2, kn: .35 } } }, kleid);
 /* flaches, spitz zulaufendes Profil: Stirn und Scheitel als Ebene vom Schnabelansatz nach hinten oben abgeschnitten (wie beim Star) */
 const KM = [11.3, 23.9], KK = 1.09, W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4)];
-const a = W([10.45, 32.95]), b = W([6.7, 36.45]), e = [a[1] - b[1], b[0] - a[0]], le = Math.hypot(...e), nn = e[1] < 0 ? [-e[0] / le, -e[1] / le] : [e[0] / le, e[1] / le];
-const alt = G.K.feld, neu = B.feld(p => { const d = alt(p), h = (p[0] - a[0]) * nn[0] + (p[1] - a[1]) * nn[1]; const nase = ((p[0] - W([10.3, 0])[0]) * .62 + (p[1] - W([0, 32.65])[1]) * .78), kinn = (p[0] - W([10.0, 0])[0]) * .66 + (W([0, 31.95])[1] - p[1]) * .75; /* Stirn und Zügel laufen schräg in den Schnabel aus, keine Kante */ return p[0] > KM[0] - 6 && p[1] > KM[1] - 1.5 ? -B.weich(B.weich(B.weich(-d, -nase, .9), -kinn, .9), -h, 1.6) : d; }, G.K.KISTE);
+const a = W([10.45, 32.95]), b = W([8.3, 36.3]), e = [a[1] - b[1], b[0] - a[0]], le = Math.hypot(...e), nn = e[1] < 0 ? [-e[0] / le, -e[1] / le] : [e[0] / le, e[1] / le];
+const alt = G.K.feld, neu = B.feld(p => { const d = alt(p), h = (p[0] - a[0]) * nn[0] + (p[1] - a[1]) * nn[1]; const nase = ((p[0] - W([10.3, 0])[0]) * .74 + (p[1] - W([0, 32.65])[1]) * .67), kinn = (p[0] - W([10.0, 0])[0]) * .66 + (W([0, 31.95])[1] - p[1]) * .75; /* Stirn und Zügel laufen schräg in den Schnabel aus, keine Kante */ return p[0] > KM[0] - 6 && p[1] > KM[1] - 1.5 ? -B.weich(B.weich(B.weich(-d, -nase, .9), -kinn, .9), -h, 1.6) : d; }, G.K.KISTE);
 G.K.feld = neu.feld; G.K.normal = neu.normal;
 G.fl.buerzelAr = 10;
 /* die Unterschwanzdecken (die ersten 49 Federn der Reihen) reichen weit über den Schwanz */
