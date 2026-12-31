@@ -25,7 +25,7 @@ module.exports = kleid => {
     if (/^U/.test(gr)) return { c: "#39342e" };
     if (gr === "HS" || gr === "AS") return { c: "#29231d" };
     const c = gr === "SF" || gr === "TF" ? "#463b2f" : "#3f362b";
-    return gr === "SF" || gr === "MD" ? { c, muster: ["#8f8771", 3, 3] } : { c, saum: ["#564b3d", .06] };
+    return gr === "SF" ? { c, muster: ["#7d7560", 3, 3] } : { c, saum: ["#564b3d", .06] };
   };
-  return { name: "Waldwasserläufer", laenge_cm: 22, spannweite_cm: 44, ...ufer({ id: "waldwasserlaeufer", kleid, typ: "wat", farbe, feder, tiefe: 1.2, ring: [226, 223, 212], ringbreit: .75, iris: [70, 38, 22], vh: { wippen: { takt: 1.7, weit: .09, g: 3 }, gang: { schritt: 5, dauer: .24 } } }) };
+  return { name: "Waldwasserläufer", laenge_cm: 22, spannweite_cm: 44, ...ufer({ id: "waldwasserlaeufer", kleid, typ: "wat", armruhe: "#29231d", oberschwanz: "#3f362b", farbe, feder, tiefe: 1.2, ring: [226, 223, 212], ringbreit: .75, iris: [70, 38, 22], vh: { wippen: { takt: 1.7, weit: .09, g: 3 }, gang: { schritt: 5, dauer: .24 } } }) };
 };

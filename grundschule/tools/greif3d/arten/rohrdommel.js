@@ -18,4 +18,4 @@ const farbe = (w, f) => {
   if (w.kopf < .2 && w.bein < .3 && w.v > .25 && w.u < 5.5 && w.zz() < .55) return { ...r, typ: 1, mc: [44, 32, 22], w: 1.6, randb: 0 };
   return r;
 };
-module.exports = kleid => ({ name: "Rohrdommel", laenge_cm: 75, spannweite_cm: 130, ...ufer({ id: "rohrdommel", kleid, typ: "reiher", feder, farbe, vh: { schlag: 2.4, kopfweit: 19, lauern: { g: 2, vor: .55, hoch: .18 }, pfahl: { g: 3 }, dommeln: { g: 1 }, gang: { schritt: 9, dauer: 1.2 } } }) });
+module.exports = kleid => ({ name: "Rohrdommel", laenge_cm: 75, spannweite_cm: 130, ...ufer({ id: "rohrdommel", kleid, typ: "reiher", sk: { HALS_LANG: false }, feder, farbe, vh: { schlag: 2.4, kopfweit: 19, lauern: { g: 2, vor: .55, hoch: .18 }, pfahl: { g: 3 }, dommeln: { g: 1 }, gang: { schritt: 9, dauer: 1.2 } } }) });

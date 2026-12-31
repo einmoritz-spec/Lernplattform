@@ -17,4 +17,4 @@ function farbe(w, f) {
   const misch = c => c && (w.kopf > .5 || w.v < -.05 || w.u > 5 ? [c[0] * .78, c[1] * .76, c[2] * .83] : [c[0] * .76, c[1] * .66, c[2] * .70]);
   return { c: misch(f.c), mc: misch(f.mc), rand: misch(f.rand) };
 }
-module.exports = kleid => ({ name: "Waldschnepfe", laenge_cm: 35, spannweite_cm: 58, ...ufer({ id: "waldschnepfe", kleid, typ: "wat", alt, feder, farbe, gewichte: { picken: 2, schreiten: 1.6, schlafen: 2, rufen: .1, wippen: 1.2 }, ring: [172, 152, 122], vh: { schlag: 4, flink: 1, wippen: { takt: 1.1, weit: .05, g: 2 }, pick: { winkel: -1.35, takt: .8, n: 5, tief: 1.6, stiche: 2, nick: .55, steil: .55 }, gang: { schritt: 4, dauer: .5, g: 1.2 } } }) });
+module.exports = kleid => ({ name: "Waldschnepfe", laenge_cm: 35, spannweite_cm: 58, ...ufer({ id: "waldschnepfe", kleid, typ: "wat", alt, feder, farbe, gewichte: { picken: 2, schreiten: 1.6, schlafen: 2, rufen: .1, wippen: 1.2 }, ring: [172, 152, 122], vh: { schlag: 4, flink: 1, wippen: { takt: 1.1, weit: .05, g: 2 }, pick: { winkel: -1.1, takt: .8, n: 5, tief: 1.2, stiche: 2, nick: .45, steil: .25 }, gang: { schritt: 4, dauer: .5, g: 1.2 } } }) });

@@ -17,4 +17,4 @@ function reihen({ feld, am, s }) {
 }
 /* Hals vorn hell, die Streifen kommen aus reihen() */
 const farbe = (w, f) => w.u > 4.6 && w.u < 7.4 && w.v < -.2 && w.kopf < .3 ? { c: [222, 222, 216], mc: [222, 222, 216], rand: null, randb: 0, typ: 0 } : {};
-module.exports = kleid => ({ name: "Graureiher", laenge_cm: 94, spannweite_cm: 185, ...ufer({ id: "graureiher", kleid, typ: "reiher", schmuck, reihen, farbe, halsflug: .3, hebung: .8, vh: { schlaf: { hh: -2.6 }, lauern: { g: 2.8, vor: .74, hoch: .28 } } }) });
+module.exports = kleid => ({ name: "Graureiher", laenge_cm: 94, spannweite_cm: 185, ...ufer({ id: "graureiher", kleid, typ: "reiher", sk: { HALS_LANG: false }, schmuck, reihen, farbe, halsflug: .3, hebung: .8, vh: { schlaf: { hh: -2.6 }, lauern: { g: 2.8, vor: .74, hoch: .28 } } }) });

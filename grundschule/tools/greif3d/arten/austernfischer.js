@@ -14,10 +14,9 @@ module.exports = kleid => {
   const feder = (gr, i, n, seite) => {
     if (gr === "HS") return { c: i < 4 ? SCHWARZ : t => t > .12 && t < .28 + Math.min(4, i - 4) * .06 ? WEISS : SCHWARZ };
     if (gr === "AS") return { c: t => t < .58 ? WEISS : SCHWARZ };
-    if (gr === "GD") return { c: t => t > .86 ? WEISS : SCHWARZ };
     if (gr === "ST") return { c: t => t > .55 ? SCHWARZ : WEISS };
     if (/^U/.test(gr)) return { c: WEISS };
     return { c: SCHWARZ };
   };
-  return { name: "Austernfischer", laenge_cm: 43, spannweite_cm: 83, ...ufer({ id: "austernfischer", kleid, typ: "wat", alt: A => { /* angelegt enden die Armschwingen unter den Decken */ A.fluegel.armEnde = .4; }, farbe, feder, tiefe: 1.1, vh: { schlag: 4.2, pick: { tief: 1.2, n: 5 } } }) };
+  return { name: "Austernfischer", laenge_cm: 43, spannweite_cm: 83, ...ufer({ id: "austernfischer", kleid, typ: "wat", armruhe: SCHWARZ, oberschwanz: SCHWARZ, alt: A => { /* angelegt enden die Armschwingen unter den Decken */ A.fluegel.armEnde = .4; }, farbe, feder, tiefe: 1.1, vh: { schlag: 4.2, pick: { tief: 1.2, n: 5 } } }) };
 };
