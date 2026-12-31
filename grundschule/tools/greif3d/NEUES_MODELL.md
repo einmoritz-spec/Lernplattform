@@ -7,7 +7,7 @@ Stand 31.12.2026, seit dem Umbau auf `tools/greif3d` mit einer Datei je Art. Der
 - **Greif:** eine Datei `arten/<id>.js`, als Kopie von `arten/maeusebussard.js`. Sonst wird nichts geändert: nicht `js/greif3d*.js`, nicht die Werkzeuge, nicht die Datei einer anderen Art.
 - **Krähenvogel:** eine Datei `arten/<id>.js`, als Kopie von `arten/rabenkraehe.js`. Körper, Kopf, Schnabel, Flügel und Schwanz kommen aus `arten/_kraehen.js`, die Art nennt nur ihre Abweichungen (Liste im Kopf der Datei).
 - **Anderer großer Vogel** (Reiher, Gans): dasselbe Gerüst, aber Achse, Gelenke, Kopf, Flügeltafeln und Verhalten neu.
-- **Singvogel oder viele Arten auf einmal**: der Baukasten in `tools/vogel3d` ist schneller, siehe dort `LIES_MICH.md`.
+- **Meise, Goldhähnchen, Kletterer, Fink, Ammer, Sperling:** eine Datei `arten/<id>.js`, als Kopie von `arten/blaumeise.js` (rundlich) oder `arten/buchfink.js` (gestreckt). Alles andere kommt aus `arten/_singvogel.js`: Liste der Maße im Kopf der Datei, Farben der großen Federn als Tabelle `vogel.fluegel({ … })`, Verhalten als Satz „singvogel“.
 - **Säugetier**: `tools/saeuger3d`. Von hier gelten nur Vorgehen und Fehlerliste.
 
 ## Maßstab
@@ -120,6 +120,14 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - Zusammenhängende Felder (Schulterfleck der Elster) als eigene dichte Federlage bauen.
 - Verhalten: `vh.satz: "kraehe"` (Rufen mit Verbeugung, Picken nur am Boden, Schnabelwetzen nur auf dem Ast), `vh.schwanzwippen` (Häufigkeit) für Elster und Häher.
 - Ob eine Art in der Vogelschau am Boden steht, sagt `BODEN` in `js/vogelschau.js`, für die Sammlung `BODEN` in `tools/portraet/arten.js`.
+
+## Singvögel, Form und Farbe
+
+- Farben am Foto ablesen (weiches Licht) und so eintragen, `_singvogel.js` gleicht Helligkeit und Sättigung des Zeichners aus.
+- Zuerst `achse` (Umriss), `kopfmitte` und `kopf`, dann `aufrecht` für die Haltung. Kleine Vögel sind Kugeln: Rumpfhöhe bei der Blaumeise 19, beim Buchfink 15 von 54 Einheiten. Vom Bein ist nur wenig zu sehen.
+- `kopffarbe` gilt bis auf die obere Brust hinunter und muss dort Brust-, Rücken- und Nackenfarbe selbst zurückgeben, sonst franst ein Kragen aus.
+- Linien am Kopf (Augenstreif, Bartstreif) als Linienzug mit Abstand, siehe `zug` in `blaumeise.js`.
+- Flügelbinden: Es ist nur das hintere Drittel jeder Deckenreihe zu sehen, `spitzelang` also .12 bis .18. Reihen im Muster: ar 2 große, 3 mittlere, 4, 6, 7 kleine Decken, 5 Schulterfedern, 10 Bürzel.
 
 ## Singvögel, Verhalten
 
