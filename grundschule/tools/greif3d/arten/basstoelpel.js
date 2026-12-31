@@ -10,7 +10,7 @@ const gesicht = (w, f) => { if (w.kopf > .3 && w.kz > .2) { const dx = w.kx - 1.
   const c = f.c; return c[0] - c[2] > 30 ? { c: [c[0] * .96, c[1] * 1.03, c[2] + (c[0] - c[2]) * .1] } : {}; };
 /* Schnabel: dunkle Schnabelspalte, Längsfurche an jeder Seite und eine feine Linie am Ansatz. hoch .5 ist die Schneide */
 const schnabelfarbe = (t, h) => Math.abs(h - .5) < .04 || t < .055 || t < .86 && Math.abs(h - .645) < .025 ? LINIE : t > .9 ? [176, 188, 196] : HORN;
-module.exports = kleid => ({ name: "Basstölpel", laenge_cm: 92, spannweite_cm: 175, ...ufer({ id: "basstoelpel", kleid, typ: "moewe", vh: { schlag: 2.4, segeln: 1, pick: { g: .1, hoch: .8, winkel: -1.35 } }, schnabelfarbe, faecher: 22, iris: [178, 218, 232], pupille: .4,
+module.exports = kleid => ({ name: "Basstölpel", laenge_cm: 92, spannweite_cm: 175, ...ufer({ id: "basstoelpel", kleid, typ: "moewe", schwimmer: kleid === "wasser", gleiten: .6, vh: { schlag: 2.4, segeln: 1, pick: { g: .1, hoch: .8, winkel: -1.35 } }, schnabelfarbe, faecher: 22, iris: [178, 218, 232], pupille: .4,
   /* Schnabelansatz etwas tiefer in die Stirn, sonst klafft dort eine dunkle Kerbe; Schwanz spitz */
   alt: A => { A.schnabel.ort = [A.schnabel.ort[0] + .08, A.schnabel.ort[1]]; A.schnabel.laenge += .2; const F = A.schnabel.form; A.schnabel.form = F.map((z, i) => i < 2 ? [z[0], z[1] * (i ? 1 : 1.12), z[2], z[3], z[4]] : z); A.schwanz.laengen[0] = 21; A.plus[1][4] *= .88; A.plus[1][3] *= .95; A.plus[2][0] -= .7; A.plus[2][3] *= .72; },
   farbe: gesicht, armruhe: "#f1f1ee", oberschwanz: "#f1f1ee",

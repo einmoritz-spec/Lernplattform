@@ -14,6 +14,7 @@
                       → { c: "#rrggbb" | (t, x) => Farbe, saum: [Farbe, Breite], muster: [Farbe, Art, Zahl] } oder null für den Vorschlag. t Ansatz 0 bis Spitze 1, x -1 Innenfahne bis 1 Außenfahne
      armruhe    Farbe der Armschwingen am angelegten Flügel ("#rrggbb"), wenn sonst ihre hellen Spitzen durchblitzen; buerzelruhe Farbe der Bürzelfedern im Stehen (sonst Rückenfarbe); oberschwanz Farbe der kleinen Federn über dem Schwanz, falls sie als helle Zacken über dem Flügel stehen
      schmuck    lange Zierfedern [{ x, y vom Kopfmittelpunkt in Kopfhalbmessern, z (halber Abstand), winkel Grad (180 = nach hinten), auf (Biegung nach oben), lang echte cm, breit, c }]
+     schwimmer (Möwen: ja; liegt auch auf dem Wasser), wl Wasserlinie am stehenden Vogel
      vh, gewichte, gleiten, ansichten, schnabelfarbe(t, hoch, oben) → [r,g,b] */
 "use strict";
 const { klemm, mi, auf, V, kurve, tafel: linear, rausch } = require("../rechnen.js"), B = require("../bau.js"), { kugel, kegel, weich, wuerfel } = B, ALT = require("../../vogel3d/gross.js");
@@ -22,7 +23,7 @@ const G = Math.PI / 180, hyp = Math.hypot, dreh2 = (p, w) => [p[0] * Math.cos(w)
 const vhm = (a, b) => { const r = { ...a }; for (const n in b) r[n] = b[n] && typeof b[n] === "object" && !Array.isArray(b[n]) ? vhm(a?.[n] || {}, b[n]) : b[n]; return r; };
 const TYP = {
   wat: { hose: .3, hals: 1.0, hebung: .17, vh: { schlag: 5.2, schlagAbflug: 6, bremsschlag: 6, V: 900, V2: 800, R: 1100, segeln: 0, flink: 1.35, gang: { schritt: 6.5, dauer: .30, hub: 2.2, ruck: .35, max: 12 } } },
-  moewe: { hose: .72, hals: 1.0, hebung: .06, flanke: .85, schwimmhaut: 1, vh: { schlag: 2.9, schlagAbflug: 3.6, bremsschlag: 4, V: 800, V2: 740, R: 1300, segeln: .8, gang: { schritt: 5.5, dauer: .42, hub: 1.3, ruck: .15, max: 9, wiegen: 2 } } },
+  moewe: { hose: .72, hals: 1.0, hebung: .06, flanke: .85, schwimmhaut: 1, vh: { pick: { nick: .5 }, schlag: 2.9, schlagAbflug: 3.6, bremsschlag: 4, V: 800, V2: 740, R: 1300, segeln: .8, gang: { schritt: 5.5, dauer: .42, hub: 1.3, ruck: .15, max: 9, wiegen: 2 } } },
   seeschwalbe: { hose: .6, hals: 1.0, hebung: .02, flanke: .85, schwimmhaut: .7, vh: { schlag: 3.1, schlagAbflug: 4, bremsschlag: 4.4, V: 850, V2: 760, R: 1150, segeln: .4, flink: 1.2, gang: { schritt: 2.6, dauer: .26, hub: .7, max: 8, g: .6 } } },
   reiher: { hose: .3, hals: .42, hebung: .55, finger: 5, vh: { schlag: 1.9, schlagAbflug: 2.4, bremsschlag: 2.8, V: 700, V2: 640, R: 1500, segeln: .35, gang: { schritt: 13, dauer: 1.05, hub: 4.5, ruck: .3, max: 5, g: 2 } } },
   storch: { hose: .3, hals: 1.02, hebung: .02, finger: 6, vh: { schlag: 1.9, schlagAbflug: 2.4, bremsschlag: 2.8, V: 760, V2: 680, R: 1500, segeln: 1, gang: { schritt: 13, dauer: .85, hub: 4, ruck: .3, max: 6 } } }
@@ -207,6 +208,9 @@ const VH = vhm(vhm({ nick, ruettel: { anteil: 0 }, kopfweit: Math.max(8.1, halsw
   flug: { hub: [.12, .10, .26], amp: [.50, .66, .40], hand: .06, dreh: [.02, .22], pfeil: [.10, .14], last: [.10, .06], faecher: [.35, .18, .9], bob: .8, kopf: fk },
   flugzehen: [.15, 2.95], halslang: halsweg, flugfuss: [(() => { const k = dreh2([SK.KNIE[0] - FORM.knieFlug[0] - HU[0], SK.KNIE[1] + FORM.knieFlug[1] - HU[1]], nick); return [k[0] - beinl * (S.beinflug ?? .985), k[1] + beinl * .05 - .4, bz * .55]; })(), [SK.KNIE[0] - HU[0] + beinl * .52, SK.KNIE[1] - HU[1] - beinl * .72, bz]], bein: { rast: [1.2, Math.max(3, (bauch - .5) * .62), .5, .95, .55], streck: [-beinl * .7, beinl * .28, -.9, .55, 1.15] },
   rufen: { offen: .34, takt: .5, n: 4, kehle: .3, kn: .04 }, putz: PU, schlaf: /^(reiher|storch)$/.test(S.typ) ? (() => { const kn = -.85 - SW; return { kd: .25, kn, hv: SK.HALS_A[0] + halsweg * .10 - KH[0], hh: SK.HALS_A[1] + halsweg * .60 - KH[1], hs: 0, plust: .3 }; })() : kb(amRumpf(uA * .52, .35), [2.75, -.12], { plust: .3 }), pick: { winkel: -1.15, hoch: 2.4, takt: .55, n: 4, tief: 0 }, satz: "ufer" }, TY.vh), S.vh || {});
+/* Möwen (und schwimmer: true) liegen auch auf dem Wasser: wl Höhe der Wasserlinie am stehenden Vogel, seihe Kopf an der Wasserlinie wie in _schwimmer.js */
+const NASS = S.schwimmer ?? S.typ === "moewe", WL = NASS ? S.wl ?? bauch + 2.1 : 0;
+if (NASS) { const X = SK.HALS_A[0] + halsweg * .74, Y = WL + 1.6 + (KH[1] - SPITZE[1]) + (SPITZE[0] - KH[0]) * .34, n = -.05, x = X - HU[0], y = Y - HU[1]; VH.seihe ||= [HU[0] + x * Math.cos(n) + y * Math.sin(n) - KH[0], HU[1] - x * Math.sin(n) + y * Math.cos(n) - KH[1], n, -.36]; VH.schwimmer = { schlaf: VH.schlaf, tempo: 11, ...VH.schwimmer }; }
 const FF = VH.flugfuss[0], FLUG = { flug: 1, nick: VH.nick, schlank: 1, fl: 1, fr: 1, al: .12, ar: .12, hl: .06, hr: .06, pl: .10, pr: .10, last: .06, faecher: .4, kn: fk[2], hv: VH.flug.kopf[0], hh: VH.flug.kopf[1], fuss: [1, -1].map(q => [HU[0] + FF[0], HU[1] + FF[1], FF[2] * q, 0, VH.flugzehen[0], VH.flugzehen[1]]), bodenlos: true };
 const hs9 = hsL[0], WT = 3.5 + armL + handL + Math.max(...hsL) * .93, MY = HU[1];
 /* ==================== 6. Ansichten ==================== */
@@ -216,7 +220,7 @@ const pose = e => ({ kd: -e.kd, kn: e.kn, hv: e.hv, hh: e.hh, hs: e.hs, lid: .1 
 const MCM = (() => { const r = VA.R, n = Math.round(VA.hals * (r.length - 1)); return ((A0.D3 || A0.d3 || {}).mass ?? 1.52) / Math.max(...r.slice(0, n + 1).map(k => k.r * Math.sqrt(k.zs))); })();
 return {
   mcm: Math.round(MCM * 1e5) / 1e5, bezug_cm: 54 / s, fein: S.fein ?? (Math.max(oben, vornX, -hinten) > 40 ? Math.floor(32767 / (Math.max(oben, vornX, -hinten) + 1.5)) : undefined), saat: 20261231 + (S.saat || 0),
-  app: { bau: "steher", box: [[hinten, vornX], [-.6, oben]], mitte: [MX, MYs, 0], stand: [SK.FUSS[0], 0, SK.FUSS[2]], spann: WT, schwanz: TL, wesen: { gleiten: S.gleiten ?? ({ wat: 0, moewe: .6, seeschwalbe: .3, reiher: .2, storch: .7 }[S.typ || "wat"]), gewichte: S.gewichte || {} }, ...S.app },
+  app: { bau: NASS ? "schwimmer" : "steher", ...(NASS ? { wl: WL } : {}), box: [[hinten, vornX], [-.6, oben]], mitte: [MX, MYs, 0], stand: [SK.FUSS[0], 0, SK.FUSS[2]], spann: WT, schwanz: TL, wesen: { gleiten: S.gleiten ?? ({ wat: 0, moewe: .45, seeschwalbe: .3, reiher: .2, storch: .7 }[S.typ || "wat"]), gewichte: S.gewichte || {} }, ...S.app },
   K, auge, schnabel, kahl, GF: { laenge, abstand, strich, farbe, reihen }, tafel: tafelbild,
   haut: { h: S.netz || Math.min(.36, R * .16), tief: p => -.12 - .3 * auf(bauch + 2, bauch + 6, p[1]) * auf(uA - .2, uA - 1.2, lage(p).u) },
   mund: { yMin: W([WK, kante(0) - 2.8, 0])[1], innen: (x, y, z) => { const l = L([x, y, z]), t = tvon(l[0]); return l[0] >= .6 && (l[0] > 1.0 && l[0] < LANG + 1 && l[1] < first(t) + .12 && l[1] > kinn(t) - .12 && Math.abs(l[2]) < halb(t) + .12 || l[1] < first(t) - .06 && l[1] > kinn(t) + .06 && Math.abs(l[2]) < halb(t)); }, kehlAb: W([WK - 1.2, 0, 0])[0] },
