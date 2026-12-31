@@ -37,12 +37,19 @@ window.BlattUfer = ({ Z, P, art, F_, T, neu, gib, AF, gl, G }) => {
     /* hudern: der ganze Vogel sinkt auf den Boden, Hals kurz, Beine verschwinden im Gefieder */
     if (hat("j2")) { const tief = Math.max(2, F_.beinMax ? SK.HUEFTE[1] - 6.2 : 4), H = steh(S, { y: -tief, plust: .6, hv: -1.2, hh: -1.6, bodenlos: true, linie: 0 /* darunter ist nichts mehr zu sehen */ }); H.fuss = H.fuss.map(f => [f[0], -tief + 3.4, f[2], f[3], .8, 0]); setze("j2", H); }
   }
+  /* Kormoran trocknet die Flügel: x0 offen, x1 Fächeln, x2 schaut zur Seite */
+  if (F_.trocknen && hat("x0")) { const o = (d, mehr) => steh(-46, { fl: .92, fr: .92, al: .40 + d, ar: .40 + d, hl: -.12, hr: -.12, vl: .10, vr: .10, pl: .12, pr: .12, faecher: .5, schwanz: -.1, nick: .05, kn: .1, ...mehr }); neu("x0", o(0), 6); neu("x1", o(.16), 6); neu("x2", o(-.04, { kd: .7 }), 6); }
   if (WL && hat("w0")) {
     const W0 = -10, R = q.a(0, 1, 0, 0), nass = (gier, o = {}) => ({ ...Z.haltung(), plust: .04, ...o, dreh: gier * G, bodenlos: true, y: -WL + (o.y || 0), linie: 0, fuss: [1, -1].map((s, i) => { const p = q.dreh(q.a(0, 1, 0, gier * G), [SK.FUSS[0] + (i ? 1 : -2), -WL + 1, SK.FUSS[2] * .8 * s]); return [...p, gier * G, .2, .9]; }) }), pu = F_.putz.ruecken, sl = F_.schwimmer?.schlaf || F_.schlaf || pu;
     neu("w0", nass(W0), 9); neu("w1", nass(W0, { kd: -.85 }), 9); neu("w2", nass(W0, { kd: .72 }), 9); neu("w3", nass(W0, { kd: -.2, kn: .28, hv: .5 }), 9);
     neu("w4", nass(W0, { kd: sl.kd || 0, kn: sl.kn, hv: sl.hv, hh: sl.hh, hs: sl.hs || 0, plust: .25, lid: .92 }), 9); neu("w5", nass(W0, { kd: -pu.kd, kn: pu.kn, hv: pu.hv, hh: pu.hh, hs: -pu.hs, plust: .2 }), 9);
     [[6, -38], [7, -66], [8, -90], [9, 36]].forEach(([i, g]) => neu("w" + i, nass(g), 9));
     const n = .62, HU = SK.HUEFTE; neu("w10", nass(W0, { nick: n, fl: .96, fr: .96, al: .55, ar: .55, hl: .3, hr: .3, vl: .1, vr: .1, faecher: .6, kn: -.25, y: 1.4 }), 9);
+    /* g0, g1 gründelt: Kopf im Wasser, dann kopfüber. t0, t1 taucht ab: Kopf voran, dann halb weg. Aus dem echten Verhalten, die Hüfte bleibt am Platz */
+    const tief = (n, name, t) => { if (!hat(n)) return; const H = tat(name, t, W0, { wasser: true, o: { linie: 0, bodenlos: true, plust: .04 } }); if (!H) return; const dx = H.x, dz = H.z; H.x = H.z = 0; H.fuss = H.fuss?.map(f => [f[0] - dx, f[1], f[2] - dz, ...f.slice(3)]); neu(n, H, 9); };
+    tief("g0", "gruendeln", .85); tief("g1", "gruendeln", 2.6); tief("t0", "tauchen", .62); tief("t1", "tauchen", 1.0);
+    /* mit Fisch */ const FF = { kormoran: 15, haubentaucher: 10, rothalstaucher: 8, zwergtaucher: 4.5, sterntaucher: 12, gaensesaeger: 11, mittelsaeger: 11, zwergsaeger: 7 }[id.replace(/-.*/, "")] || 8, SO = /^kormoran/.test(id) ? "rotauge" : /^(sterntaucher|mittelsaeger)/.test(id) ? "hering" : /^zwergtaucher/.test(id) ? "stichling" : "ukelei";
+    [["y0", {}, 0, 0], ["y3", { kn: .5, hv: .4, hh: 1 }, 1, 0], ["y4", { kn: .56, hv: .4, hh: 1, kehle: .5 }, 1, .45]].forEach(([n, o, w, s]) => hat(n) && setze(n, nass(W0, { schnabel: w ? .2 : .16, ...o }), 9, { fisch: fisch(SO, FF, w, s) }));
     neu("w11", nass(W0, { plust: .8 }), 9); neu("w12", nass(W0, { plust: .8, kd: .28, kr: .4, roll: .06 }), 9); neu("w13", nass(W0, { plust: .8, kd: -.28, kr: -.4, roll: -.06 }), 9);
   }
   /* Fisch im Schnabel wie in js/vogel3d-fang.js: w 0 quer bis 1 längs, s wie weit er im Schlund steckt */
