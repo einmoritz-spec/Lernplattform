@@ -17,7 +17,7 @@ const art = { name: "Sperlingskauz", laenge_cm: 17, spannweite_cm: 36, mcm: .423
     kopfform: { breit: 8.0, hoch: 6.8, scheitel: 6.0, wange: .35, rand: .08, grat: .35, mulde: .35 },
     schleier: { mitte: .6, umriss: [[0, 4.0], [40, 5.5], [95, 6.4], [140, 5.6], [180, 4.6]], farben: [[152, 134, 114], [206, 192, 170]], ringe: .5, auge: [84, 66, 50], augeweit: .12, augestark: .4, rand: [104, 82, 62], randbreit: .0, saum: [170, 150, 128], saumstark: 0, bart: [230, 224, 210], borste: [[228, 222, 208], [160, 142, 118]] },
     striche: [ /* kurze weiße Brauen */ [[[.3, .9, .28], [1.0, 2.35, .55], [2.5, 3.1, .58], [4.0, 2.9, .3]], [248, 246, 238], 1], [[[.6, -1.0, .35], [1.9, -1.6, .45], [3.2, -1.3, .25]], [224, 216, 198], .7] ],
-    rund: 1, augevor: .52, auge: 1.45, augenort: [.9, 2.55], augenrichtung: [.95, .04, .17], iris: [232, 196, 40], pupille: .46, ring: [44, 30, 20], lid: [[112, 90, 70], [150, 128, 104]],
+    rund: 1, augevor: .52, auge: 1.45, augenort: [.9, 2.55], augenrichtung: [.95, .04, .17], iris: [232, 196, 40], pupille: .7, ring: [44, 30, 20], lid: [[112, 90, 70], [150, 128, 104]],
     horn: [180, 168, 98], spitz: [212, 200, 136], schnabelform: { gross: .85, laenge: .85 }, borsten: 1.6,
     lauffarbe: [222, 214, 196], beinfarbe: [190, 168, 96],
     befiedert: { bis: .95, reihen: 6, L: 1.8, B: .34, dick: .52 },

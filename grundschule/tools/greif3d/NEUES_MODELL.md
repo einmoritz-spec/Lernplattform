@@ -128,7 +128,7 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - **Sonderbilder** (Schritte, Balz, Fisch im Schnabel, Sturzflug) stehen in `blatt-land.js`, die der Wasser- und Watvögel in `blatt-ufer.js`. Gerechnet wird nur, was der Eintrag in `bilder/voegel/index.json` schon hat, fehlt eins, bricht `blatt.js` ab.
 - **Spechte:** `blatt.js` nennt am Ende die Kopfmitte. Diese Werte gehören in `js/szene-hoehle.js` (`kopf`), sonst schaut der Vogel neben dem Loch heraus.
 - **Bodenvögel** in `js/vogelschau.js` bei `BODEN` eintragen, sonst sitzen sie auf dem Ast.
-- **Augen der Eulen:** immer `rund: 1` angeben (`_eulen.js`). Ohne das ist die Iris 0,77 cm groß, egal wie groß das Auge ist, und um sie bleibt ein breiter dunkler Ring („echt off“, Moritz). Die Augen schauen fast nach vorn (`augenrichtung` z um .17), `augevor` hebt sie so weit heraus, dass der Rand rundum frei liegt. Von vorn (`kopfv`) und ganz nah (`augnah3`, `augnahz`) prüfen.
+- **Augen der Eulen:** immer `rund: 1` angeben (`_eulen.js`). Ohne das ist die Iris 0,77 cm groß, egal wie groß das Auge ist, und um sie bleibt ein breiter dunkler Ring („echt off“, Moritz). Die Augen schauen fast nach vorn (`augenrichtung` z um .17), `augevor` hebt sie so weit heraus, dass der Rand rundum frei liegt. Die Pupille am Foto messen: bei Tag gut die Hälfte der Iris, also `pupille` .68 bis .76 (im Bild 0,78-mal so groß), .46 wirkte „zu klein“ (Moritz). Von vorn (`kopfv`) und ganz nah (`augnah3`, `augnahz`) prüfen.
 
 ## Singvögel, Form und Farbe
 
