@@ -1,0 +1,572 @@
+{
+ "thema": "musik/komponisten",
+ "titel": "Clara und Fanny: Warum kennt sie kaum jemand?",
+ "kurz": "Die Kinder erfinden Rhythmen, lesen über Clara Schumann und Fanny Hensel und widerlegen den Satz, früher habe es keine Komponistinnen gegeben.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zwei Komponistinnen in ihren geschichtlichen Zusammenhang einordnen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "Musik in Beziehung zu kulturellen, historischen, regionalen und funktionalen Kontexten setzen (BNE) (BO)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Clara und Fanny beim Komponieren im Weg stand.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von drei Klassenrhythmen",
+     "mass": "mit einem Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Name der Erfinderin oder des Erfinders wichtig ist"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Name ist wichtig, weil …“",
+     "erw": "mit einem Vergleich zu einem eigenen Bild oder Text"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mithilfe des Sachtextes",
+     "mass": "mit je einem Grund",
+     "inhalt": "die Hindernisse für Clara Schumann und Fanny Hensel",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den unterstrichenen Textstellen und in Stichwörtern",
+     "erw": "in ganzen Sätzen mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in Partnerarbeit",
+     "mass": "im gleichmäßigen Grundschlag",
+     "inhalt": "einen erfundenen Rhythmus aus vier Schlägen",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nur mit Klatschen und ganzen Schlägen",
+     "erw": "mit zwei Klängen und mit halben Schlägen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Beispielen Clara und Fanny",
+     "mass": "sachlich richtig",
+     "inhalt": "die Behauptung über fehlende Komponistinnen",
+     "op": "widerlegen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Beispiel und einem Satzanfang",
+     "erw": "mit beiden Beispielen und einer Erklärung, warum Tom das glaubt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Da fehlt ein Name",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Patscht einen ruhigen Grundschlag auf die Oberschenkel. Drei Kinder klatschen nacheinander einen eigenen Rhythmus über vier Schläge, alle klatschen jeden zweimal nach.\nSchreibt an die Tafel: „Rhythmus 1 von …“ und „Rhythmus 2 von …“ mit den Namen. Bei Rhythmus 3 steht nur ein Strich. Wartet still.\nFragt: „Was macht das mit einem Menschen, wenn sein Name fehlt?“ Ergänzt danach den Namen.\nSagt: „Heute geht es um zwei Frauen, die Musik erfunden haben. Wer das tut, ist eine Komponistin oder ein Komponist. Was stand den beiden im Weg?“",
+    "kinder": "Patschen mit und klatschen jeden Rhythmus zweimal nach.\nBemerken: „Da fehlt ein Name!“\nSagen zum Beispiel: „Das ist unfair, der Name ist wichtig, weil sonst keiner weiß, wer es war.“\nVermuten, was im Weg gestanden haben könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel, Kreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Das fehlende Namensschild macht das Vergessenwerden am eigenen Rhythmus spürbar, bevor es um Clara geht. Das dritte Kind ist eingeweiht, damit niemand gekränkt wird."
+   },
+   {
+    "phase": "Erarbeitung: Was stand im Weg?",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus und liest den Kasten einmal laut vor.\nSagt: „Lest noch einmal zu zweit. Eine liest Clara, einer liest Fanny. Dann löst ihr Aufgabe 1 und 2.“\nFragt am Tisch nach: „Wo steht das im Text? Lege den Finger darauf.“\nLiest zur Kontrolle die drei Sätze aus Aufgabe 1 vor: „Passt er zu Clara, patscht zweimal. Passt er zu Fanny, klatscht zweimal. Passt er zu beiden, macht beides.“",
+    "kinder": "Hören zu und lesen mit.\nLesen sich die Abschnitte vor, kreuzen an und schreiben die Gründe in die Tabelle.\nZeigen die Textstelle, zum Beispiel „Ihr Klavierspiel störte ihn beim Komponieren“.\nAntworten mit Patschen, Klatschen oder beidem und verbessern ihre Kreuze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Clara und Fanny: zwei Komponistinnen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Zwei kurze Lebensbilder nebeneinander zeigen, dass es verschiedene Hindernisse gab. Der Finger im Text trennt Gelesenes von Vermutetem.",
+    "auftrag": [
+     "10 Minuten",
+     "Lest den Kasten zu zweit und löst Aufgabe 1 und 2.",
+     "Mit dem Nachbarkind",
+     "Finger im Text, Satzanfänge",
+     "Fertig, wenn alle Kreuze gesetzt sind und bei Clara und Fanny ein Grund steht.",
+     "Vergleicht mit dem Paar hinter euch.",
+     "Blatt „Clara und Fanny komponieren“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Textstellen „störte ihn beim Komponieren“ und „wollten nicht, dass sie ihre Stücke veröffentlicht“ sind auf dem Blatt schon unterstrichen. Stichwörter genügen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gründe in ganzen Sätzen mit „weil“. Danach mündlich: Worin unterscheiden sich die beiden Hindernisse?"
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Sonntagsmusik",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Fanny durfte eigene Musik in den Sonntagsmusiken im Haus der Familie aufführen. Wir machen heute unsere eigene Sonntagsmusik.“\nSagt: „Erfindet zu zweit einen Rhythmus über vier Schläge. Ihr habt drei Minuten.“\nHält den Grundschlag leise auf der Handtrommel oder dem Tisch und zeigt reihum auf die Paare.\nAchtet darauf, dass vor jedem Rhythmus die Namen genannt werden.",
+    "kinder": "Hören zu.\nProbieren leise mit Händen, Knien und Füßen, bis der Rhythmus zweimal gleich gelingt.\nSagen „Von Lea und Tim“ und tragen vor. Alle wiederholen den Rhythmus einmal.\nHören den anderen Paaren zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handtrommel, ersatzweise Tischplatte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beispielrhythmen"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Bereich Musik) zum Anhören und Nachprüfen"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal Erfinderin oder Erfinder und wird mit Namen gehört. Fanny dagegen sollte nur im privaten Kreis spielen.",
+    "auftrag": [
+     "3 Minuten zum Erfinden",
+     "Erfindet einen Rhythmus über vier Schläge, den ihr zweimal gleich spielen könnt.",
+     "Mit dem Nachbarkind",
+     "Beispielrhythmen, Lehrkraft",
+     "Fertig, wenn er zweimal gleich klingt.",
+     "Ein Kind zählt leise bis vier mit.",
+     "Rhythmus für die Sonntagsmusik"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier ganze Schläge mit Klatschen, davon darf einer eine Pause sein. Ein Beispielrhythmus darf verändert werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Klänge, zum Beispiel Klatschen und Stampfen, und mindestens ein Schlag mit zwei kurzen Tönen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Eine Antwort für Tom",
+    "min": 6,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest Aufgabe 3 vor: „Tom sagt: Früher gab es keine Komponistinnen.“\nFragt: „Welche zwei Namen helfen euch? Und warum kennt Tom sie nicht?“\nLässt zwei Antworten vorlesen.",
+    "kinder": "Schreiben eine Antwort in die Zeilen.\nBegründen zum Beispiel: „Clara wurde vergessen. Fanny sollte ihre Stücke nicht veröffentlichen.“\nLesen die Antwort dem Nachbarkind vor und ergänzen einen Namen, wenn er fehlt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Clara und Fanny: zwei Komponistinnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Eine falsche Behauptung zu widerlegen verlangt mehr als Nacherzählen: Die Kinder müssen Beispiel und Grund verbinden.",
+    "auftrag": [
+     "5 Minuten",
+     "Antworte Tom und erkläre, warum er das glaubt.",
+     "Allein, dann mit dem Nachbarkind",
+     "Satzanfänge, Text im Kasten",
+     "Fertig, wenn ein Name und ein Grund dastehen.",
+     "Das Nachbarkind sucht Name und Grund.",
+     "Aufgabe 3 auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion: Namen sichtbar machen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt auf die Tafel: „Am Anfang fehlte ein Name. Was hat das mit Clara und Fanny zu tun?“\nSchreibt den Merksatz an und lässt ihn gemeinsam sprechen. Klatscht dann mit allen die Namen im Grundschlag: „Cla-ra Schu-mann, Fan-ny Hen-sel“, je Silbe ein halber Schlag.\nFragt: „Was stand Clara im Weg, was Fanny?“ und lässt mit dem Daumen einschätzen: „Ich kann es erklären.“\nSpielt zum Schluss mit allen Rhythmus 3 und nennt den Namen.",
+    "kinder": "Vergleichen: „Clara wurde als Komponistin auch vergessen.“\nSprechen den Merksatz: „Clara Schumann und Fanny Hensel waren Komponistinnen.“ Klatschen und sprechen die Namen zweimal.\nNennen je ein Hindernis und zeigen den Daumen.\nKlatschen und rufen den Namen des Kindes.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückweg zum leeren Namensschild schließt den Bogen. Das zuerst vergessene Kind hat das letzte Wort."
+   }
+  ],
+  "material": "Je Kind: Blatt „Clara und Fanny: zwei Komponistinnen“, Stift\nLehrkraft: Handtrommel (ersatzweise Tischplatte), Tafel\nFür die Reserve: Streifen Papier, je Paar einer",
+  "notizen": "Plan B\n– Ohne Rhythmusbaukasten: Beispielrhythmen von der Karte vorklatschen.\n– Zeit knapp: In der Sonntagsmusik spielt nur jedes zweite Paar vor, die anderen in der Reflexion.\n– Mag ein Paar nicht vortragen, klatscht die Tischgruppe mit.\nErwartete Ergebnisse\n– Clara: Ihr Mann Robert, ihr Klavierspiel störte ihn beim Komponieren.\n– Fanny: Vater und Bruder, sie wollten nicht, dass sie ihre Stücke veröffentlicht.\n– Tom: Es gab Komponistinnen, zum Beispiel Clara und Fanny. Man kennt sie wenig, weil Clara vergessen wurde und Fanny nicht veröffentlichen sollte.\nOrganisation\n– Das dritte Kind beim Einstieg vorher fragen und einweihen.",
+  "sachanalyse": "Clara Schumann\n– Clara Schumann, geborene Wieck, kam am 13. September 1819 in Leipzig zur Welt und starb am 20. Mai 1896 in Frankfurt [[mudndschu 1]]\n– Sie war die bedeutendste Pianistin ihrer Zeit [[mudndschu 1]]\n– Als Komponistin schrieb sie vor allem Klaviermusik, Lieder und Kammermusik [[mudndschu 1]]\n– 1840 heiratete sie den Komponisten Robert Schumann [[mudndschu 1]]\nWas Clara Schumann im Weg stand\n– Trotz hoher Begabung konnte sie das Komponieren nur am Rande betreiben [[mudoesch 1]]\n– Weil ihr Klavierspiel ihren Mann beim Komponieren störte, war ihre künstlerische Arbeit in der Ehe deutlich eingeschränkt [[mudndschu 1]]\n– Sie zweifelte wiederholt an ihren Werken und gab 1856 das Komponieren auf [[mudndschu 1]]\n– Nach ihrem Tod wurde sie als Komponistin rasch vergessen und erst in den 1970er Jahren von der Frauenmusikforschung wiederentdeckt [[mudndschu 1]]\nFanny Hensel\n– Fanny Hensel, die Schwester von Felix Mendelssohn Bartholdy, war Komponistin und Pianistin [[mudfanny 1]]\n– Ihr Vater untersagte ihr eine musikalische Laufbahn [[mudfanny 1]]\n– Vater und Bruder drängten sie, nur im privaten Kreis zu spielen und ihre Kompositionen nicht zu veröffentlichen [[mudfanny 1]]\n– Eigene Werke konnte sie in den halböffentlichen Sonntagsmusiken im Haus der Familie aufführen [[mudfanny 1]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte und finden darin Angaben. Einen gleichmäßigen Grundschlag können sie halten. Komponistinnen und Komponisten müssen sie noch nicht kennen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext mit bekannten Wörtern lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Grundschlag halten und einen kurzen Rhythmus nachklatschen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit einem Grund sagen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mögliche Schwierigkeit: Die Kinder verwechseln, welches Hindernis zu Clara und welches zu Fanny gehört."
+    },
+    {
+     "t": "Mögliche Schwierigkeit: Aus „kaum bekannt“ wird „nicht gut genug“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Unterstrichene Textstellen und Satzanfänge für Kinder, die langsam lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung mit beiden Beispielen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Komponistin, Pianistin und veröffentlichen vor dem Lesen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Ein Kind für den Einstieg einweihen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ein Kind fragen, ob beim Einstieg sein Name zuerst fehlen darf",
+    "tage": 0
+   },
+   {
+    "t": "Auf den Blättern für Basis die zwei Textstellen unterstreichen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Satzanfänge drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Rhythmus 1 von ____________\nRhythmus 2 von ____________\nRhythmus 3 von ____________   (Name kommt später)\n\nWas stand im Weg?\nClara Schumann:   Ihr Mann fühlte sich durch ihr Klavierspiel gestört.\nFanny Hensel:   Vater und Bruder wollten keine Veröffentlichung.\n\nMerksatz\nClara Schumann und Fanny Hensel waren Komponistinnen."
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Clara hatte es schwer, weil …"
+     },
+     {
+      "v": "Fanny hatte es schwer, weil …"
+     },
+     {
+      "v": "Es gab Komponistinnen, zum Beispiel …"
+     },
+     {
+      "v": "Tom kennt sie nicht, weil …"
+     },
+     {
+      "v": "Der Name ist wichtig, weil …"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Beispielrhythmen",
+    "art": "text",
+    "text": "Jeder Rhythmus hat vier Schläge. „ta“ ist ein ganzer Schlag, „ti-ti“ sind zwei kurze Töne auf einem Schlag.\n\nA:   ta   ta   ta   Pause\nB:   ta   ti-ti   ta   ta\nC:   ti-ti   ti-ti   ta   ta\nD:   ta   Pause   ti-ti   ta"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Programmzettel für Fanny",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Eine Schule will Musik von Fanny Hensel aufführen. Schreibt zwei Sätze für den Programmzettel: Wer war sie? Was sollen die Leute über sie wissen?“\nLässt zwei Paare vorlesen.",
+   "kinder": "Schreiben zum Beispiel: „Fanny Hensel war Komponistin und Pianistin. Ihr Vater verbot ihr, Musik zum Beruf zu machen.“\nPrüfen am Text, ob alles stimmt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar ein Papierstreifen"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Clara und Fanny: zwei Komponistinnen"
+    }
+   ],
+   "kommentar": "Die Kinder machen einen Namen öffentlich und wenden ihr Wissen an. Lohnt sich, wenn die Antworten an Tom früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Clara Schumann und Fanny Hensel stehen für Frauen, deren Musik wenig bekannt wurde, obwohl es sie gab. Zwei Lebensläufe genügen, um zu zeigen, dass ihnen andere Menschen das Komponieren oder das Bekanntwerden schwer machten.",
+   "gegenwart": "Drittklässler achten genau darauf, wer etwas erfunden, gemalt oder geschafft hat. Ein fehlender Name am eigenen Bild ist für sie sofort ein Unrecht. An dieses Gefühl knüpft die Stunde mit dem leeren Strich an der Tafel an.",
+   "zukunft": "Wer hier fragt, warum ein Name fehlt, kann diese Frage später auch an andere Listen berühmter Leute stellen. In Klasse 4 folgen weitere Lebenswege von Komponistinnen und Komponisten und ihre Wirkungsstätten.",
+   "struktur": "Damit Musik bekannt wird, muss sie erfunden, gespielt, veröffentlicht und erinnert werden. Bei Fanny brach die Kette beim Veröffentlichen ab, bei Clara schon beim Komponieren und noch einmal beim Erinnern.",
+   "zugang": "Der Weg führt über den eigenen Rhythmus. Alle erleben sich zuerst als Erfinder mit Namen und treffen dann auf zwei Frauen, denen genau das schwer gemacht wurde. Toms falscher Satz fordert zum Widerspruch heraus.",
+   "reduktion": "Ausgewählt ist je ein Hindernis. Claras Selbstzweifel, der Streit mit ihrem Vater und die Reisen bleiben weg. „Schwer gemacht“ ist eine Vereinfachung, sie bleibt richtig, weil der Text sagt, wer was wollte. Eine Aufnahme ist nicht nötig und wird deshalb nicht verlangt.",
+   "methodik": "Der Text steht zwischen zwei Musizierphasen, damit die Stunde Musikunterricht bleibt. Die Sonntagsmusik kommt nach dem Lesen, weil die Kinder dann wissen, wofür sie steht. Geschrieben wird nur einmal länger, bei der Antwort an Tom.",
+   "diff": "Alle lesen denselben Text und beantworten Toms Satz. Basis hat unterstrichene Stellen, Satzanfänge und Beispielrhythmen. Erweitert begründet mit beiden Frauen und spielt mit zwei Klängen. Wer nach zwei Minuten noch keine Textstelle gefunden hat, bekommt den Satzanfang.",
+   "schwierig": "Kinder sagen „Die Männer waren böse“: zurück zum Text führen und fragen, was genau dort steht. Ein Rhythmus hat fünf Schläge: gemeinsam mitzählen und einen Schlag weglassen. Jemand meint, die Musik sei wohl nicht gut gewesen: auf „berühmte Pianistin“ und auf den Grund im Text zeigen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Beispiel von drei Klassenrhythmen mit einem Satz begründen, warum der Name der Erfinderin oder des Erfinders wichtig ist.",
+   "Die Schülerinnen und Schüler können mithilfe des Sachtextes mit je einem Grund die Hindernisse für Clara Schumann und Fanny Hensel aufschreiben.",
+   "Die Schülerinnen und Schüler können in Partnerarbeit im gleichmäßigen Grundschlag einen erfundenen Rhythmus aus vier Schlägen vortragen.",
+   "Die Schülerinnen und Schüler können mit den Beispielen Clara und Fanny sachlich richtig die Behauptung über fehlende Komponistinnen widerlegen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Clara und Fanny: zwei Komponistinnen",
+   "s": {
+    "titel": "Clara und Fanny komponieren",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Clara Schumann** (1819 bis 1896) war eine berühmte Pianistin: Sie spielte Klavier in Konzerten. Sie schrieb auch eigene Musik. Ihr Mann Robert war Komponist. Ihr Klavierspiel störte ihn beim Komponieren, also musste sie sich einschränken. Nach ihrem Tod wurde sie als Komponistin bald vergessen.\n**Fanny Hensel** war auch Pianistin und Komponistin. Ihr Vater verbot ihr, Musik zum Beruf zu machen. Vater und Bruder wollten nicht, dass sie ihre Stücke veröffentlicht. Im Haus der Familie führte sie eigene Musik auf.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Zu wem passt der Satz? Kreuze an. Manchmal passt er zu beiden.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Clara",
+       "Fanny"
+      ],
+      [
+       "Sie spielte eigene Musik im Haus der Familie.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Ihr Mann komponierte auch.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Sie spielte Klavier und komponierte.",
+       "☐[x]",
+       "☐[x]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,28,28",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wer machte es den beiden schwer? Schreibe auch, warum.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Clara",
+       "[Ihr Mann Robert. Ihr Klavierspiel störte ihn beim Komponieren.]"
+      ],
+      [
+       "Fanny",
+       "[Vater und Bruder. Sie wollten nicht, dass sie ihre Stücke veröffentlicht.]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 15,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Tom sagt: „Früher gab es keine Komponistinnen.“ Was antwortest du ihm? Erkläre auch, warum er das glaubt.",
+     "loesung": "Doch, zum Beispiel Clara und Fanny. Clara wurde vergessen. Fanny sollte ihre Stücke nicht veröffentlichen. Darum kennt Tom sie nicht.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/komponisten#k3"
+  }
+ ]
+}

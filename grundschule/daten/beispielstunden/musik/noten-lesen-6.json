@@ -1,0 +1,588 @@
+{
+ "thema": "musik/noten-lesen",
+ "quellenThemen": [
+  "musik/bausteine"
+ ],
+ "titel": "Backe, backe rückwärts? So liest man Töne",
+ "kurz": "Die Kinder lesen Tonpunkte von links nach rechts, singen drei Töne nach ihrem Platz an einer Linie und tauschen Musikpostkarten.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine kurze Melodie aus Punkten an einer Linie ablesen und singen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-5",
+    "t": "verschiedene Notationen zur Orientierung im Melodieverlauf nutzen (BO)."
+   }
+  },
+  "kinderziel": "Heute lerne ich, eine Melodie aus Punkten zu lesen und zu singen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Punktbild von „Backe, backe Kuchen“",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum es auf die Leserichtung ankommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Man muss links anfangen, weil …“",
+     "erw": "mit einem Vergleich zum Lesen eines Satzes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von drei verschieden hohen Tönen",
+     "mass": "mit einer festen Bewegung",
+     "inhalt": "den Platz über, auf oder unter der Linie",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Klasse",
+     "erw": "als Vormacherin oder Vormacher für die Klasse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kartenspiel mit dem Partnerkind",
+     "mass": "nach dem Klang",
+     "inhalt": "das passende Punktbild",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "aus vier Karten mit drei Punkten",
+     "erw": "aus vier Karten mit vier Punkten an drei Plätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer Musikpostkarte",
+     "mass": "gut lesbar für andere Kinder",
+     "inhalt": "eine eigene Melodie aus vier Punkten",
+     "op": "notieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Tönen auf und unter der Linie",
+     "erw": "mit allen drei Tönen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hier stimmt etwas nicht",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Punktbild auf und sagt: „Das ist der Anfang von einem Lied, das ihr kennt.“\nZeigt die Punkte von rechts nach links und singt dazu auf „la“: e, g, a, a, g, g.\nWartet. Fragt: „Kennt ihr das? Was habe ich falsch gemacht?“\nLässt ein Kind richtig zeigen und singt dazu. Nennt das Ziel.",
+    "kinder": "Hören zu und rätseln: „Das kenne ich nicht.“\nVermuten: „Du musst auf der anderen Seite anfangen.“\nErkennen „Backe, backe Kuchen“ und singen den Anfang mit.\nSagen: „Das geht wie beim Lesen, von links nach rechts.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Punktbild für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Töne und Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Lehrkraft macht den Fehler, nicht ein Kind. So wird die Leserichtung zur Entdeckung und muss nicht verkündet werden."
+   },
+   {
+    "phase": "Drei Töne, drei Plätze",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt das Lied mit allen, ruhig und einmal ganz.\nZeigt auf die Punkte: „Wie viele verschiedene Plätze seht ihr?“ Klärt: über, auf und unter der Linie.\nFührt drei Bewegungen ein: Hände über den Kopf, Hände auf die Schultern, Hände auf die Knie.\nSingt den Anfang langsam mit den Bewegungen. Zeigt dann stumm eine Bewegung, die Klasse singt den Ton auf „la“.",
+    "kinder": "Singen und zeigen auf die drei Plätze.\nOrdnen zu: über der Linie Hände hoch, auf der Linie Schultern, unter der Linie Knie.\nSingen „Ba-cke, ba-cke Ku-chen“ mit Schultern, Schultern, Kopf, Kopf, Schultern, Knie.\nSingen, was gezeigt wird. Einzelne Kinder übernehmen das Zeigen.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Backe, backe Kuchen“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Punktbild für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Töne und Liedtext für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Glockenspiel mit e’, g’ und a’, wenn vorhanden"
+     }
+    ],
+    "kommentar": "Jeder Platz bekommt einen Klang und eine Bewegung. Damit haben auch Kinder einen Halt, die den Ton noch nicht sicher treffen."
+   },
+   {
+    "phase": "Wir sind das Punktbild",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt zwei Kinder ein Seil in Brusthöhe halten: „Das ist unsere Linie.“\nStellt vier Kinder mit je einer runden Pappscheibe dahinter: „Haltet sie über, auf oder unter das Seil.“\nGeht vor dem Seil von links nach rechts. Bei jeder Scheibe singt die Klasse den Ton.\nGeht einmal von rechts nach links zurück. Wechselt nach zwei Bildern die Kinder.",
+    "kinder": "Halten die Scheiben und bleiben still wie ein Bild.\nSingen den Ton, an dem die Lehrkraft gerade steht.\nVergleichen hin und zurück: „Das ist eine andere Melodie.“\nEin Kind übernimmt das Gehen und bestimmt das Tempo.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil, 4 runde Pappscheiben"
+     }
+    ],
+    "kommentar": "Das große Bild lässt sich mit einem Handgriff ändern. Hin- und Rückweg zeigen noch einmal, dass dieselben Punkte zwei Melodien ergeben können.",
+    "teile": [
+     {
+      "n": "Punktkinder",
+      "t": "Vier Kinder halten die Scheiben und dürfen vor jeder Runde einen neuen Platz wählen."
+     },
+     {
+      "n": "Singkinder",
+      "t": "Alle anderen singen auf „la“ und zeigen die Bewegung dazu. Nach zwei Bildern wird getauscht."
+     }
+    ]
+   },
+   {
+    "phase": "Welche Karte klingt so?",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht eine Runde mit einem Kind vor: vier Karten offen hinlegen, eine heimlich aussuchen, zweimal auf „la“ singen.\nSagt: „Wer nicht singen mag, zeigt die Bewegungen oder spielt auf dem Glockenspiel.“\nWeist hin: „Zwei Karten sehen sich ähnlich wie im Spiegel. Achtet auf den Anfang.“\nGibt an jedem Tisch leise den Ton g, wenn ein Paar ihn braucht.",
+    "kinder": "Legen die vier Karten in die Mitte, alle richtig herum.\nEin Kind singt oder zeigt, das andere tippt auf eine Karte.\nFahren zur Kontrolle gemeinsam mit dem Finger über die Karte und singen.\nTauschen nach jeder Karte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Hörkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hörkarten Erweitert"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zu jeder Karte liegt ihr Spiegelbild dabei. Wer nur auf die Form achtet, liegt daneben. Wer vorn anfängt, findet die richtige Karte.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Karten mit drei Punkten auf und unter der Linie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Karten mit vier Punkten über, auf und unter der Linie."
+     }
+    ],
+    "auftrag": [
+     "9 Minuten",
+     "Einer singt eine Karte. Einer findet sie.",
+     "Zu zweit, nach jeder Karte wird getauscht",
+     "Bewegungen, Ton g von der Lehrkraft",
+     "Fertig, wenn jede Karte einmal dran war.",
+     "Zeigt mit dem Finger und singt gemeinsam.",
+     "Spiel „Welche Karte klingt so?“"
+    ]
+   },
+   {
+    "phase": "Musikpost für ein anderes Paar",
+    "min": 8,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die leere Postkarte: „Schreibt vier dicke Punkte. Dann geht die Post an ein anderes Paar.“\nSagt: „Singt eure Melodie selbst, bevor ihr sie abschickt.“\nGibt nach 4 Minuten das Zeichen zum Tauschen.\nFragt an den Tischen: „Konnten die anderen es lesen? Was war unklar?“",
+    "kinder": "Probieren mit der Stimme und malen vier Punkte.\nSingen die Melodie zur Probe und zeigen dabei mit dem Finger.\nTauschen die Karte und singen die fremde Melodie.\nHören, ob es so klingt, wie sie es gemeint haben, und machen unklare Punkte deutlicher.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Musikpostkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 dicker Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ein anderes Paar muss die Karte ohne Erklärung lesen. Dadurch achten die Kinder von selbst auf klare Plätze und Abstände.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Töne genügen: auf der Linie und unter der Linie. Eine Hörkarte darf als Vorbild daneben liegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Töne kommen vor. Anfang und Schluss sind verschieden, damit man die Leserichtung hört."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten",
+     "Schreibt eine Melodie aus vier Punkten. Tauscht sie.",
+     "Zu zweit schreiben, zu viert lesen",
+     "Hörkarte als Vorbild, Bewegungen",
+     "Fertig, wenn das andere Paar gesungen hat.",
+     "Klingt es so, wie ihr es wolltet?",
+     "Musikpostkarte"
+    ]
+   },
+   {
+    "phase": "Reflexion: Die Post wird gesungen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hängt fünf Postkarten in eine Reihe. Zeigt von links nach rechts, die Klasse singt sie ohne Pause.\nFragt: „Welche Karte war leicht zu lesen? Warum?“\nZeigt noch einmal auf das Punktbild vom Anfang: „Was sagst du jemandem, der es zum ersten Mal sieht?“ Schreibt den Merksatz an.\nDaumenprobe zum Ziel. Zum Schluss singen alle das Lied.",
+    "kinder": "Singen fünf Melodien von Karten, die andere geschrieben haben.\nSagen: „Die Punkte waren groß“ oder „Man hat gesehen, dass der Punkt auf der Linie ist.“\nAntworten: „Fang links an. Je höher der Punkt, desto höher der Ton.“\nZeigen den Daumen und singen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 Postkarten der Kinder, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Punktbild für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage nach der gut lesbaren Karte lobt die Schrift und nicht die Stimme. Der Merksatz beantwortet das Rätsel vom Anfang."
+   }
+  ],
+  "material": "1 Seil oder dicke Schnur (etwa 3 Meter)\n4 runde Pappscheiben oder Pappteller (etwa 20 cm)\nMagnete\nJe Paar: 1 dicker Stift\nWenn vorhanden: Glockenspiele mit den Tönen e’, g’ und a’, sonst die eigene Stimme",
+  "notizen": "Plan B\n– Kein Gerät für das Liederbuch: Die Lehrkraft singt das Lied vor, die Klasse singt mit.\n– Zu laut beim Kartenspiel: Alle summen oder zeigen die Bewegungen.\n– Zeit knapp: Beim Punktbild mit dem Seil nur zwei Bilder stellen.\nErwartete Ergebnisse\n– Anfang des Liedes: auf, auf, über, über, auf, unter der Linie.\n– Falsch herum gelesen klingt es wie eine fremde Melodie: unter, auf, über, über, auf, auf.\nOrganisation\n– Niemand muss allein vorsingen. Im Kartenspiel darf man die Bewegung zeigen, vorgetragen wird immer zusammen.\n– Im Liederbuch bei „Tonart“ zweimal auf Minus tippen. Dann steht „Backe, backe Kuchen“ in C-Dur und beginnt mit g’.\n– Das Seil halten zwei Personen locker in der Hand, es wird nirgends festgebunden.",
+  "sachanalyse": "Wie Musik gelesen wird\n– Notenschrift wird gelesen wie ein Buch, Zeile für Zeile. Der zeitliche Ablauf geht von links nach rechts [[mudomtno 1]]\n– Die Tonhöhe ist von unten nach oben dargestellt [[mudomtno 1]]\n– Ein Notenkopf auf einer Linie reicht oben und unten bis zur Mitte des Zwischenraums, ein Kopf im Zwischenraum berührt die beiden Linien [[mudomtno 1]]\nWozu Linien gut sind\n– Die ältesten Neumen konnte nur lesen, wer die Melodie bereits kannte [[mudlexneu 1]]\n– Bei Guido von Arezzo lagen die Linien im Terzabstand und trugen Schlüssel. So ließen sich Tonhöhen erstmals eindeutig darstellen [[mudnolte 36]]\n– An die Stelle des reinen Auswendiglernens sollte das Singen nach Noten treten [[mudnolte 40]]\n– Im Aufbauenden Musikunterricht ist die Notenschrift ein Mittel, das Musizieren zu erleichtern, und kein Selbstzweck [[muabrun 83]]\nDrei Töne zum Singen\n– Die Rufterz so–mi ist eine kleine Terz [[muswess 36]] [[musstad 155]]\n– Die Leiermelodie so–la–so–mi nimmt den Ton la hinzu [[musstad 155]]\n– In der relativen Solmisation steht do für den Grundton in Dur und la für den Grundton in Moll, unabhängig von der absoluten Tonhöhe [[muabrun 83]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und kennen die Leserichtung. Sie können hohe und tiefe Töne unterscheiden und haben „Backe, backe Kuchen“ schon gesungen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "„Backe, backe Kuchen“ mitsingen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "höhere und tiefere Töne unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "ein Spiel mit klaren Regeln zu zweit abwechselnd spielen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Lesen von Tönen achten Kinder auf die Tonhöhe, die zeitliche Genauigkeit leidet darunter.",
+     "b": [
+      "mudgudm",
+      "335"
+     ]
+    },
+    {
+     "t": "Eigene Planung: Kinder könnten ein Punktbild als Ganzes ansehen und nicht darauf achten, wo es anfängt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hörkarten mit drei Punkten an zwei Plätzen",
+     "art": "diff"
+    },
+    {
+     "t": "Hörkarten mit vier Punkten an drei Plätzen und eigene Melodie mit allen drei Tönen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter über, auf und unter beim Singen und Bewegen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Töne gleich lang singen, damit nur die Tonhöhe zu lesen ist",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Backe, backe Kuchen“ mit der Klasse singen, falls es nicht alle kennen",
+    "tage": 4
+   },
+   {
+    "t": "Punktbild, Hörkarten und Postkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "4 runde Pappscheiben ausschneiden oder Pappteller bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Liederbuch mit „Backe, backe Kuchen“ öffnen und auf C-Dur stellen",
+    "tage": 0
+   },
+   {
+    "t": "Den Liedanfang einmal rückwärts üben: e, g, a, a, g, g",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Punktbild für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='20' cy='36' r='8' fill='black'/><circle cx='46' cy='36' r='8' fill='black'/><circle cx='72' cy='18' r='8' fill='black'/><circle cx='98' cy='18' r='8' fill='black'/><circle cx='124' cy='36' r='8' fill='black'/><circle cx='150' cy='70' r='8' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Töne und Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Drei Töne\nüber der Linie     a’     Hände über den Kopf\nauf der Linie     g’     Hände auf die Schultern\nunter der Linie     e’     Hände auf die Knie\n\nAnfang des Liedes\nBa-  cke,  ba-  cke  Ku-  chen\ng     g     a     a     g     e\n\nRückwärts gelesen\ne     g     a     a     g     g\n\nText\nBacke, backe Kuchen,\nder Bäcker hat gerufen!\nWer will guten Kuchen backen,\nder muss haben sieben Sachen:\nEier und Schmalz, Butter und Salz,\nMilch und Mehl,\nSafran macht den Kuchen gehl.\nSchieb, schieb in’n Ofen rein."
+   },
+   {
+    "id": "k3",
+    "name": "Hörkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='59' cy='36' r='8' fill='black'/><circle cx='85' cy='36' r='8' fill='black'/><circle cx='111' cy='70' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='59' cy='70' r='8' fill='black'/><circle cx='85' cy='36' r='8' fill='black'/><circle cx='111' cy='36' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='59' cy='36' r='8' fill='black'/><circle cx='85' cy='70' r='8' fill='black'/><circle cx='111' cy='70' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='59' cy='70' r='8' fill='black'/><circle cx='85' cy='70' r='8' fill='black'/><circle cx='111' cy='36' r='8' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Hörkarten Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='46' cy='36' r='8' fill='black'/><circle cx='72' cy='18' r='8' fill='black'/><circle cx='98' cy='36' r='8' fill='black'/><circle cx='124' cy='70' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='46' cy='70' r='8' fill='black'/><circle cx='72' cy='36' r='8' fill='black'/><circle cx='98' cy='18' r='8' fill='black'/><circle cx='124' cy='36' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='46' cy='36' r='8' fill='black'/><circle cx='72' cy='36' r='8' fill='black'/><circle cx='98' cy='18' r='8' fill='black'/><circle cx='124' cy='70' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 36h162'/><circle cx='46' cy='70' r='8' fill='black'/><circle cx='72' cy='18' r='8' fill='black'/><circle cx='98' cy='36' r='8' fill='black'/><circle cx='124' cy='36' r='8' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Musikpostkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 84' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 44h162'/><rect x='148' y='4' width='17' height='21' stroke-width='2' stroke-dasharray='1 4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So lese ich eine Melodie\n\nIch fange links an.\nJe höher der Punkt, desto höher der Ton.\n\nüber der Linie     Hände über den Kopf\nauf der Linie     Hände auf die Schultern\nunter der Linie     Hände auf die Knie"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Post kommt zurück",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Singt eure Postkarte einmal von links und einmal von rechts. Klingt es gleich?“\nFragt: „Könnt ihr vier Punkte finden, die von beiden Seiten gleich klingen?“",
+   "kinder": "Singen in beide Richtungen und vergleichen.\nProbieren auf einem Stück Papier und finden zum Beispiel: auf, unter, unter, auf.\nZeigen ihre Lösung einem anderen Paar.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Musikpostkarte"
+    },
+    {
+     "typ": "frei",
+     "name": "Schmierpapier"
+    }
+   ],
+   "kommentar": "Das Rätsel vom Anfang wird umgekehrt: Gesucht ist eine Melodie, bei der die Richtung keine Rolle spielt. Das lohnt sich für Klassen, die die Hörkarten schnell unterschieden haben."
+  },
+  "dida": {
+   "exemplar": "Der Anfang von „Backe, backe Kuchen“ steht für viele Kinderlieder, die mit wenigen Tönen auskommen. Sechs Silben, drei Tonhöhen und ein bekannter Text genügen, um an einem Bild beides zu prüfen: Richtung und Höhe. Ob richtig gelesen wurde, sagt das Lied selbst.",
+   "gegenwart": "Im zweiten Schuljahr wird Lesen für die Kinder zum Werkzeug. Dass man immer links beginnt, ist beim Text gerade selbstverständlich geworden. Punkte über einem Liedtext haben viele im Liederbuch schon gesehen, ohne sie zu benutzen.",
+   "zukunft": "Später kommen weitere Linien dazu, die Plätze bekommen Namen, und die Form der Punkte wird wichtig. Dann hilft die Gewohnheit, vorn anzufangen, jeden Punkt nach seinem Platz zu befragen und ihn gleich zu singen.",
+   "struktur": "Ein Punkt sagt zweierlei: Wie weit links er steht, bestimmt, wann der Ton kommt. Ob er über, auf oder unter der Linie steht, bestimmt, wie hoch er ist. Dreht man die Richtung um, bleiben die Höhen gleich, aber die Melodie wird eine andere. Deshalb gehört zu jeder Hörkarte ihr Spiegelbild.",
+   "zugang": "Eine erwachsene Person liest falsch, und das bekannte Lied ist verschwunden. Dieses Rätsel lösen die Kinder mit ihrem Wissen vom Lesen. Danach stellen sie selbst ein Punktbild mit Seil und Scheiben und hören, was ein anderer Platz verändert.",
+   "reduktion": "Drei Töne an einer Linie sind ausgewählt. Notennamen, Schlüssel und das volle Liniensystem bleiben für die Kinder weg, die Tonnamen stehen nur auf dem Blatt der Lehrkraft. Auch die Tonlängen fehlen, alle Punkte werden gleich lang gesungen. Der Satz „je höher der Punkt, desto höher der Ton“ bleibt später ohne Änderung gültig.",
+   "methodik": "Der falsche Anfang kommt vor jeder Erklärung, damit es etwas zu berichtigen gibt. Danach wechseln Singen mit der Klasse, Stellen am Seil und Hören zu zweit. Naheliegend wäre, gleich eigene Melodien zu erfinden. Das kommt erst zum Schluss, weil ein lesbares Bild voraussetzt, dass man selbst schon fremde Bilder gelesen hat.",
+   "diff": "Alle singen, lesen und schreiben eine Postkarte. Basis hat Karten mit drei Punkten an zwei Plätzen und schreibt mit zwei Tönen. Erweitert liest vier Punkte an drei Plätzen und benutzt alle Töne. Beim Punktbild am Seil sieht die Lehrkraft, wer die Bewegung ohne Blick auf andere findet. Diese Kinder beginnen mit Erweitert.",
+   "schwierig": "Das Singen einer Karte misslingt, obwohl das Kind richtig liest: die Bewegung zeigen lassen oder den Ton vorsingen, bewertet wird das Lesen. Ein Punkt sitzt halb auf der Linie: das Partnerpaar fragen, wie es ihn singen würde, und den Punkt dicker malen. Eine Karte liegt auf dem Kopf: Der tiefste Punkt hat immer den größten Abstand zur Linie."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Punktbild von „Backe, backe Kuchen“ mit eigenen Worten begründen, warum es auf die Leserichtung ankommt.",
+   "Die Schülerinnen und Schüler können beim Singen von drei verschieden hohen Tönen mit einer festen Bewegung den Platz über, auf oder unter der Linie zeigen.",
+   "Die Schülerinnen und Schüler können beim Kartenspiel mit dem Partnerkind nach dem Klang das passende Punktbild auswählen.",
+   "Die Schülerinnen und Schüler können auf einer Musikpostkarte gut lesbar für andere Kinder eine eigene Melodie aus vier Punkten notieren."
+  ]
+ },
+ "blaetter": []
+}

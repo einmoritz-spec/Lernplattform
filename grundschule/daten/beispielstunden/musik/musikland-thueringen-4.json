@@ -1,0 +1,511 @@
+{
+ "thema": "musik/musikland-thueringen",
+ "titel": "Erst allein, dann alle: Proben wie die Meininger Hofkapelle",
+ "kurz": "Die Kinder üben ein dreistimmiges Rhythmusstück in Einzel-, Gruppen- und Gesamtprobe und hören, was gründliches Proben verändert.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Ein dreistimmiges Rhythmusstück gemeinsam proben und dabei die eigene Spielweise an andere anpassen",
+  "grobMeta": {
+   "th": [
+    "sozial",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-9",
+    "t": "beim Gruppenmusizieren auf andere hören und ihre Spielweise anpassen (DB) (BNE)"
+   }
+  },
+  "kinderziel": "Heute probe ich mit euch wie in einem Orchester und höre, was dadurch besser wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit eigenen Worten",
+     "mass": "sachlich richtig",
+     "inhalt": "die Meininger Hofkapelle als Orchester an einem Hof",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „Hof“, „Musiker“ und „Dirigent“",
+     "erw": "mit einem Vergleich zum Orchester von heute"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Partitur",
+     "mass": "im gemeinsamen Grundschlag",
+     "inhalt": "eine Stimme eines Rhythmusstücks",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Stimme 1 oder 3 und lautem Mitzählen",
+     "erw": "mit Stimme 2 und den Lautstärken leise und laut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Vergleich von erstem und letztem Durchgang",
+     "mass": "an einem hörbaren Merkmal",
+     "inhalt": "die Wirkung der Proben",
+     "op": "begründen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Vorher …, jetzt …“",
+     "erw": "mit der Probenart, die dafür wichtig war"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sofort alle zusammen!",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt, weist drei Tischbereichen je eine Stimme zu und sagt: „Kurz ansehen. Wir spielen sofort, ohne Probe.“\nZählt vor: „Eins, zwei, drei, vier.“ und lässt die zwei Takte viermal spielen.\nFragt: „Was habt ihr gehört? Ein Satz genügt.“\nLässt mit den Fingern bewerten, eins bis fünf: „Wie gut waren wir zusammen?“ und schreibt die häufigste Zahl an.",
+    "kinder": "Suchen ihre Stimme auf dem Blatt.\nSpielen los, so gut es geht.\nSagen zum Beispiel: „Manche waren schneller“ oder „Ich habe die Pause vergessen“.\nZeigen eins bis fünf Finger.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Füße, Oberschenkel und Hände als Instrumente"
+     }
+    ],
+    "kommentar": "Der erste Durchgang darf misslingen. Er liefert den hörbaren Vergleich für später und einen echten Grund zu proben."
+   },
+   {
+    "phase": "Ein Orchester wird berühmt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Text über die Meininger Hofkapelle vor und schreibt drei Wörter an: Hof, Musiker, Dirigent.\nFragt: „Was ist eine Hofkapelle? Und worauf legte Hans von Bülow besonderen Wert?“\nSchreibt die Antwort als Plan an die Tafel: Einzelprobe, Gruppenprobe, Gesamtprobe.\nNennt das Ziel: „Wir proben jetzt nach diesem Plan und hören am Ende, ob es hilft.“",
+    "kinder": "Hören zu und achten auf die drei Wörter.\nErklären: „Das sind die Musiker am Hof eines Fürsten.“\nNennen gründliche Proben, einzeln und in Gruppen.\nVermuten, welche Probe ihnen am meisten nützt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text: Die Meininger Hofkapelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Probenplan"
+     }
+    ],
+    "kommentar": "Der Sachtext kommt nach dem misslungenen Versuch. So klingt Bülows Weg wie eine Antwort auf ein Problem, das die Klasse gerade selbst hatte."
+   },
+   {
+    "phase": "Einzelprobe und Gruppenprobe",
+    "min": 14,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Startet die Einzelprobe (4 Minuten): „Erst die Silben sprechen, dann leise spielen. Jedes Kind in seinem Tempo.“\nStartet die Gruppenprobe (10 Minuten): Alle Kinder einer Stimme stehen im Kreis, ein Kind zählt vor.\nZeigt Stimme und Grundschlag bei Bedarf im Rhythmusbaukasten, langsam bei 60, später bei 80 Schlägen.\nFragt jede Gruppe: „Welche Stelle probt ihr noch einmal allein?“",
+    "kinder": "Sprechen „ta“ und „ti-ti“ und spielen ihre Stimme für sich.\nStehen im Kreis und spielen acht Schläge ohne Halt, dann dreimal hintereinander.\nKreisen die schwierige Stelle ein und üben nur sie.\nHaken auf dem Blatt ab, was geschafft ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Musik, Rhythmusbaukasten): 4/4, 2 Takte, 3 Stimmen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder üben die schwierige Stelle und nicht immer das Ganze. Darin liegt der Unterschied zwischen Proben und Wiederholen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stimme 1 (stampfen) oder Stimme 3 (klatschen). Ein Kind zählt laut mit, die Pausen werden mit offenen Händen gezeigt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stimme 2 (patschen) mit den Achteln. Zusätzlich den ersten Takt leise und den zweiten laut spielen."
+     }
+    ],
+    "auftrag": [
+     "4 Minuten Einzelprobe, 10 Minuten Gruppenprobe",
+     "Übt eure Stimme, bis sie dreimal ohne Halt gelingt.",
+     "Erst allein, dann mit allen Kindern derselben Stimme",
+     "Rhythmussilben, lautes Zählen, Rhythmusbaukasten",
+     "Fertig, wenn ihr dreimal hintereinander zusammenbleibt.",
+     "Ein Kind hört zu und zeigt mit dem Daumen, ob alle zusammen sind.",
+     "Blatt „Unsere Partitur“, eure Stimme und der Probenplan"
+    ]
+   },
+   {
+    "phase": "Gesamtprobe und Konzert",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Setzt die Stimmen nacheinander zusammen: erst Stimme 1, dann kommt Stimme 2 dazu, dann Stimme 3.\nVerabredet Zeichen: flache Hand tief heißt leise, Hand hoch heißt laut, Faust heißt Schluss. Lässt zwei Kinder dirigieren.\nKündigt das Konzert an: „Ein Durchgang ohne Unterbrechung, wie vor Publikum.“\nLässt wieder mit den Fingern bewerten und schreibt die Zahl neben die erste.",
+    "kinder": "Setzen auf das Zeichen ein und hören auf Stimme 1 als Grundschlag.\nFolgen den Zeichen für leise, laut und Schluss.\nSpielen das Konzert: ein Durchgang Stimme 1, dann zwei Stimmen, dann zwei Durchgänge mit allen dreien.\nVergleichen beide Zahlen an der Tafel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Probenplan"
+     }
+    ],
+    "kommentar": "Stimme 1 trägt die anderen. Wer sie hört, passt sein Tempo an. Die zweite Bewertung nach demselben Maß macht den Fortschritt sichtbar."
+   },
+   {
+    "phase": "Reflexion: Was hat geholfen?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt Aufgabe 3 auf dem Blatt schreiben: „Welche Probe hat am meisten geholfen? Begründe.“\nLässt drei Antworten vorlesen und fragt: „Woran habt ihr das gehört?“\nFragt: „Was sagt ihr jemandem, der nicht weiß, was die Meininger Hofkapelle ist?“\nErgänzt: „Seit 2006 heißt das Orchester des Meininger Theaters wieder so.“",
+    "kinder": "Schreiben zwei Sätze, zum Beispiel: „Die Gruppenprobe, weil wir danach die Pausen zusammen hatten.“\nNennen etwas Hörbares: Einsatz, Pause, Tempo oder Lautstärke.\nBeschreiben die Hofkapelle in ein bis zwei Sätzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Probenplan"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich schriftlich fest, bevor andere sprechen. Die Frage nach dem Hörbaren verhindert ein bloßes „Es war besser“."
+   }
+  ],
+  "material": "Je Kind: 1 Blatt, Stift\nKörperinstrumente: Füße, Oberschenkel, Hände\nWenn vorhanden: 2 Handtrommeln für Stimme 1, 2 Paar Klanghölzer für Stimme 3, sonst Stampfen und Klatschen\nEin Gerät für den Rhythmusbaukasten, wenn vorhanden",
+  "notizen": "Plan B\n– Kein Gerät: Die Lehrkraft klopft den Grundschlag auf dem Tisch.\n– Drei Stimmen sind zu viel: Stimme 3 weglassen und das Konzert zweistimmig spielen.\n– Der erste Durchgang klingt schon gut: Tempo erhöhen, dann wird das Proben wieder nötig.\nErwartete Ergebnisse\n– Hörbar besser werden vor allem gemeinsame Einsätze, Pausen und Schluss.\n– Jede Antwort in Aufgabe 3 ist richtig, wenn sie mit etwas Gehörtem begründet ist.\nSicherheit und Organisation\n– Sanft patschen und stampfen, Schuhe bleiben an. Nachbarklassen vorwarnen.\n– Gruppen proben in verschiedenen Ecken oder im Flur, damit sie sich selbst hören.\n– Ein Probenbesuch bei einem Orchester gehört nicht zur Stunde. Ob und wann Klassen zuhören dürfen, vorher dort anfragen.",
+  "sachanalyse": "Hofkapellen\n– Eine Hofkapelle ist das Musikerensemble an einem regierenden Hof [[mudoehofk 1]]\n– Solche Höfe gaben Musikern Anstellungen und Aufträge, in Weimar war Bach Hoforganist und Konzertmeister [[mudbmag 26]]\n– Die heutige Staatskapelle Weimar hat eine über 400-jährige Tradition [[mudweimar 1]]\nMeiningen und seine Proben\n– Die Meininger Hofkapelle geht auf das Jahr 1690 zurück [[mudmeinhk 1]]\n– 1880 kam der Pianist und Dirigent Hans von Bülow nach Meiningen [[mudmeinth 1]]\n– Bülow legte besonderen Wert auf gründliche Einzel- und Gruppenproben [[mudmeinth 1]]\n– Auf Konzertreisen wurde die Kapelle gefeiert [[mudmeinth 1]]\n– Die Reisen dienten vor allem der Verbreitung der Musik von Johannes Brahms [[mudndbue 734]]\n– Brahms kam häufig nach Meiningen und dirigierte dort selbst die Uraufführung seiner 4. Sinfonie [[mudmeinth 1]]\nOrchester heute\n– Seit 2006 heißt das Orchester des Meininger Theaters wieder Meininger Hofkapelle [[mudmeinhk 1]]\n– Das Deutsche Musikinformationszentrum verzeichnet neun öffentlich finanzierte Sinfonie- und Theaterorchester in Thüringen, darunter die Meininger Hofkapelle (Stand: Dezember 2026) [[mudmizorc 1]]\n– Theaterorchester spielen vor allem Oper, Operette und Musical, geben daneben aber auch Konzerte [[mudmizthe 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Viertelnote, zwei Achtel und Viertelpause mit Rhythmussilben. Sie haben schon mit dem Körper begleitet und können auf ein Vorzählen einsetzen. Wer die Noten noch nicht sicher liest, nutzt die Silben darunter.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Viertel, Achtel und Viertelpause mit Rhythmussilben lesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Vorzählen gemeinsam beginnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine ehrliche Einschätzung geben, ohne andere bloßzustellen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu erwarten ist, dass manche Kinder in den Pausen hineinspielen oder beim Zusammenspiel schneller werden."
+    },
+    {
+     "t": "Das Wort „Kapelle“ kann an eine kleine Kirche denken lassen. Es wird im Gespräch als Gruppe von Musikern geklärt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stimme 1 oder 3, lautes Zählen und sichtbare Pausen",
+     "art": "diff"
+    },
+    {
+     "t": "Stimme 2 mit Achteln, Lautstärken und Dirigieren",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Probenplätze festlegen, damit die Gruppen sich nicht stören",
+     "art": "orga"
+    },
+    {
+     "t": "Silben „ta“ und „ti-ti“ immer vor dem Spielen sprechen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Nur bei geplantem Besuch: bei einem Orchester in der Nähe anfragen, ob Klassen bei einer Probe zuhören dürfen, dazu Termin und Kosten klären",
+    "tage": 42
+   },
+   {
+    "t": "Alle drei Stimmen selbst üben und das Zusammenspiel im Rhythmusbaukasten anhören",
+    "tage": 2
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Nachbarklassen Bescheid geben, drei Plätze zum Proben festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Text: Die Meininger Hofkapelle",
+    "art": "text",
+    "text": "Früher lebten Fürsten an einem Hof. Die Musiker am Hof hießen zusammen Hofkapelle.\nAuch in Meiningen gab es eine Hofkapelle. Ihre Geschichte beginnt im Jahr 1690.\nIm Jahr 1880 kam ein neuer Dirigent: Hans von Bülow. Ihm waren gründliche Proben besonders wichtig. Er ließ einzeln und in Gruppen proben.\nAuf seinen Konzertreisen wurde das Orchester gefeiert.\nDer Komponist Johannes Brahms kam oft nach Meiningen. Dort dirigierte er selbst die allererste Aufführung seiner 4. Sinfonie."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild: Probenplan",
+    "art": "text",
+    "text": "Proben wie die Meininger Hofkapelle\n\nHofkapelle: die Musiker am Hof eines Fürsten\n\n1. Einzelprobe\n2. Gruppenprobe\n3. Gesamtprobe\n4. Konzert\n\nWie gut waren wir zusammen? (1 bis 5 Finger)\nvor der Probe: ___          nach der Probe: ___\n\nVorher …, jetzt …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine vierte Stimme",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Erfindet im Heft eine vierte Stimme mit einem neuen Klang. Zwei Takte, jeder Takt hat vier Schläge.“\nFragt: „Wo ist in den anderen Stimmen noch Platz?“\nLässt zwei Erfindungen zu den drei Stimmen spielen und die Klasse die passende Probe dazu vorschlagen.",
+   "kinder": "Schreiben Viertel, Achtel und Pausen oder die Silben auf und zählen jeden Takt nach.\nWählen einen Klang, zum Beispiel Schnipsen oder Reiben.\nSpielen zu den anderen Stimmen und sagen, was sie noch einzeln proben würden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft und Stift"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "Rhythmusbaukasten der App zum Nachprüfen, wenn ein Gerät da ist"
+    }
+   ],
+   "kommentar": "Wer eine Stimme erfindet, muss die anderen drei genau lesen und hören. Lohnt sich, wenn das Konzert auf Anhieb gelingt. Die Wirkung des Probens ist auch ohne sie hörbar geworden."
+  },
+  "dida": {
+   "gegenwart": "Proben kennen die Kinder vom Schulfest, aus dem Sportverein oder vom Instrument. Häufig heißt das, alles noch einmal von vorn zu machen. Die Stunde zeigt an acht Schlägen Musik, dass man auch anders proben kann.",
+   "zukunft": "Ein Ganzes zu zerlegen, die schwierige Stelle allein zu üben und dann wieder zusammenzusetzen, hilft bei jedem Musikstück, bei Vorträgen und beim Theaterspiel. Das Hören auf andere Stimmen ist die Grundlage für mehrstimmiges Musizieren in den nächsten Schuljahren.",
+   "struktur": "Das Ergebnis eines Orchesters hängt von zwei Dingen ab: Jede Person kann ihre Stimme, und alle passen sich aneinander an. Einzelprobe und Gruppenprobe sichern das erste, die Gesamtprobe das zweite. Stimme 1 spielt auf Schlag 1 und 3, Stimme 3 füllt die Schläge dazwischen. Darum fällt jede Ungenauigkeit sofort auf.",
+   "exemplar": "Die Meininger Hofkapelle steht für die Hofkapellen, die Musikern an Höfen Arbeit gaben. Zugleich steht sie für ein Orchester, bei dem die Art zu proben überliefert ist. Von hier führt ein Weg zu den Orchestern, die heute in Thüringen spielen.",
+   "zugang": "Die Klasse stolpert zuerst selbst über ein kurzes Stück. Erst danach hört sie von Hans von Bülow. Alle haben mit Füßen, Oberschenkeln und Händen sofort ein Instrument, und die Zahl an der Tafel macht den Fortschritt für jeden greifbar.",
+   "reduktion": "Von der langen Geschichte der Kapelle bleiben Hof, Bülow, Reisen, Brahms und der heutige Name. Richard Strauss, Max Reger und die Werke fehlen, weil sie zum Proben nichts beitragen. Der Plan mit vier Schritten ist eine Vereinfachung für die Klasse. Belegt sind Bülows Einzel- und Gruppenproben, die Gesamtprobe ergänzt unser eigenes Stück.",
+   "methodik": "Der Vergleich braucht zwei gleiche Messungen, darum wird vor und nach der Probe dasselbe Stück gespielt und auf dieselbe Weise bewertet. Das naheliegende Einüben im Gleichschritt mit der ganzen Klasse würde den Kern verdecken. Nach Stimmen getrennte Gruppen bilden die Register eines Orchesters nach. Der Rhythmusbaukasten dient als geduldiges Vorbild, ersetzt aber kein Zuhören.",
+   "diff": "Alle lernen eine Stimme und spielen im Konzert mit. Basis übernimmt Stimme 1 nur mit Vierteln oder Stimme 3, in der ein einziges Mal zwei Achtel vorkommen, und zählt laut. Erweitert spielt Stimme 2 mit Achteln, gestaltet leise und laut oder dirigiert. Nach der Einzelprobe entscheidet das Ohr: Wer die Achtel noch nicht gleichmäßig spricht, wechselt ohne Aufhebens zu Stimme 1.",
+   "schwierig": "Das Tempo zieht an: Stimme 1 allein weiterlaufen lassen, bis alle sie wieder hören. In die Pausen wird hineingespielt: Pausen mit offenen Händen zeigen oder leise „sch“ sprechen. Gruppen stören sich gegenseitig: zuerst nur sprechen, dann abwechselnd spielen. Eine schlechte erste Zahl entmutigt: ansagen, dass dieser Durchgang mit Absicht ohne Probe war."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit eigenen Worten sachlich richtig die Meininger Hofkapelle als Orchester an einem Hof beschreiben.",
+   "Die Schülerinnen und Schüler können nach der Partitur im gemeinsamen Grundschlag eine Stimme eines Rhythmusstücks spielen.",
+   "Die Schülerinnen und Schüler können im Vergleich von erstem und letztem Durchgang an einem hörbaren Merkmal die Wirkung der Proben begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Partitur mit Probenplan",
+   "s": {
+    "titel": "Unsere Partitur",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Suche deine Stimme. Sprich zuerst die Silben, dann spiele sie. Eine Pause bleibt still.\nZeile 1: stampfen, Zeile 2: patschen, Zeile 3: klatschen",
+     "sym": [],
+     "modus": "lesen",
+     "takt": 4,
+     "takte": 2,
+     "n": 3,
+     "vorrat": "vier",
+     "pause": true,
+     "silben": true,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "pv",
+       "v",
+       "pv",
+       "v",
+       "pv",
+       "v",
+       "pv"
+      ],
+      [
+       "aa",
+       "v",
+       "aa",
+       "v",
+       "aa",
+       "aa",
+       "v",
+       "pv"
+      ],
+      [
+       "pv",
+       "v",
+       "pv",
+       "v",
+       "pv",
+       "aa",
+       "pv",
+       "v"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      [],
+      [],
+      []
+     ],
+     "niveau": 1
+    },
+    {
+     "anw": "Probt nach Plan. Hakt ab und schreibt auf, was ihr noch üben müsst.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Probe",
+       "geschafft",
+       "Das üben wir noch"
+      ],
+      [
+       "Einzelprobe",
+       "☐",
+       "[zum Beispiel: die Pausen]"
+      ],
+      [
+       "Gruppenprobe",
+       "☐",
+       "[zum Beispiel: gemeinsam anfangen]"
+      ],
+      [
+       "Gesamtprobe",
+       "☐",
+       "[zum Beispiel: das Tempo halten]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "36,26,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Probe hat am meisten geholfen? Begründe mit etwas, das du gehört hast.",
+     "loesung": "Zum Beispiel: Die Gruppenprobe, weil danach alle gleichzeitig angefangen haben.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

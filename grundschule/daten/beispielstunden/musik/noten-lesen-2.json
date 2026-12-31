@@ -1,0 +1,628 @@
+{
+ "thema": "musik/noten-lesen",
+ "titel": "Ohne Schlüssel kein g: Welches Lied steht hier?",
+ "kurz": "Die Kinder merken, dass Noten ohne Violinschlüssel nur höher und tiefer zeigen, zählen von der g-Linie aus und lesen drei Liedanfänge.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Tonhöhen im Violinschlüssel vom g’ aus erschließen, lesen und singen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-17",
+    "t": "Tonhöhen im Violinschlüssel in Verbindung mit der eigenen Musikpraxis lesen und notieren (BO)."
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie mir der Violinschlüssel verrät, welches Lied in den Noten steht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Notenbild ohne Schlüssel",
+     "mass": "durch Vergleichen zweier gesungener Fassungen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Töne noch keinen Namen haben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir wissen nicht, wo …“",
+     "erw": "mit einem eigenen Satz über höher, tiefer und den Anfangston"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Notensystem",
+     "mass": "an der richtigen Linie",
+     "inhalt": "den Violinschlüssel",
+     "op": "nachzeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf der gedruckten Spur",
+     "erw": "mit einem eigenen Schlüssel ohne Spur daneben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "von der g-Linie aus",
+     "mass": "durch Zählen nach oben und nach unten",
+     "inhalt": "die Namen der Noten in einem Liedanfang",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Namensleiter und zwei Liedanfängen",
+     "erw": "ohne Namensleiter und mit allen drei Liedanfängen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Singen",
+     "mass": "nach dem Notenbild",
+     "inhalt": "drei Liedanfänge ihren Liedern",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Liedtiteln zur Auswahl",
+     "erw": "mit einer Begründung an einer Stelle im Notenbild"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Gruppen, ein Bild",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Bild ohne Schlüssel auf und wartet: fünf Linien, vier Noten.\nSingt der ersten Gruppe c’’ und a’ vor und zeigt dann auf die vier Noten. Singt der zweiten Gruppe g’ und e’ vor und zeigt noch einmal.\nFragt: „Beide Gruppen haben nach demselben Bild gesungen. Warum klang es verschieden?“\nSchreibt die Frage an: „Woher wissen wir, wie die Noten heißen?“",
+    "kinder": "Singen auf „la“: hoch, tief, hoch, tief. Die erste Gruppe singt c’’ und a’, die zweite g’ und e’.\nVermuten: „Wir wissen nicht, wo wir anfangen sollen“, „Da fehlt vorn etwas“.\nVielleicht sagt jemand schon: „Das klingt wie ein Kuckuck.“ Die Vermutung bleibt stehen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Notenbild ohne und mit Schlüssel"
+     },
+     {
+      "typ": "frei",
+      "name": "Glockenspiel oder Instrument für die Anfangstöne"
+     }
+    ],
+    "kommentar": "Zwei richtige Lösungen für ein Bild sind ein echter Widerspruch. Er macht den Schlüssel nötig, bevor er gezeigt wird."
+   },
+   {
+    "phase": "Erarbeitung: Der Schlüssel macht das g fest",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet den Violinschlüssel groß an die Tafel. Beginnt auf der zweiten Linie von unten und sagt: „Er windet sich um diese Linie. Hier wohnt das g.“\nZeichnet ihn mit allen in die Luft, zweimal langsam. Dazu summen alle ein g.\nHängt das Bild mit Schlüssel daneben: „Und jetzt?“\nGibt Aufgabe 1 auf dem Blatt frei.",
+    "kinder": "Zeichnen mit dem ganzen Arm mit und summen g.\nSagen: „Jetzt ist klar, die erste Note ist ein g.“\nSpuren auf dem Blatt die Schlüssel nach und malen die Linie des g rot an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Notenbild ohne und mit Schlüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "roter Stift"
+     }
+    ],
+    "kommentar": "Die Bewegung beginnt dort, wo es auf den Schlüssel ankommt, an der g-Linie. Das Summen verbindet Zeichen und Ton."
+   },
+   {
+    "phase": "Übung: Vom g aus zählen und singen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt einen runden Magneten als Note auf die g-Linie. Alle singen „g“.\nRückt ihn einen Platz weiter und zeigt: Linie, Zwischenraum, Linie. Zuerst nur Nachbarn: g, a, g, f, e, d, c.\nSpringt dann: g, e, a, f, c. Fragt: „Wie hast du das herausgefunden?“\nÜbergibt den Magneten an Kinder.",
+    "kinder": "Singen den Namen auf dem passenden Ton, stehen bei höheren Tönen auf und gehen bei tieferen in die Hocke.\nErklären: „Ich zähle vom g herunter: g, f, e.“\nSetzen den Magneten für die anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "runder Magnet als Note"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Namensleiter"
+     }
+    ],
+    "kommentar": "Vom g aus sind alle Töne der drei Lieder in wenigen Schritten erreicht. Das Aufstehen und Hocken hält Tonhöhe und Notenplatz zusammen."
+   },
+   {
+    "phase": "Erarbeitung: Drei Liedanfänge entschlüsseln",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Alle drei Lieder beginnen mit g. Schreibt die Namen unter die Noten, dann findet das Lied.“\nWeist hin: „Hier stehen nur die Tonhöhen. Ob ein Ton lang oder kurz ist, seht ihr nicht.“\nHört bei den Paaren zu und lässt sie leise auf Notennamen singen.",
+    "kinder": "Wechseln sich ab: Ein Kind zählt vom g aus, das andere schreibt.\nSummen den Anfang und probieren den Text der drei Lieder dazu.\nSchreiben auf, welches Lied zu A, B und C gehört.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Namensleiter"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Lesen hat ein Ziel: Die Kinder wollen wissen, welches Lied es ist. Beim Summen merken sie selbst, wenn ein Ton nicht passt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liedanfang A und B mit der Namensleiter. Das Kind legt den Finger auf das g und zählt von dort. Zu C genügt die Vermutung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Anfänge ohne Namensleiter. Dazu eine Stelle im Notenbild zeigen, die das Lied verrät."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt die Namen unter die Noten. Findet heraus, welches Lied es ist.",
+     "Zu zweit, ihr wechselt nach jeder Zeile",
+     "Namensleiter, leises Summen",
+     "Fertig, wenn zu A, B und C ein Lied steht.",
+     "Singt den Anfang auf Notennamen. Passt es?",
+     "Blatt „Vom g aus“, Aufgabe 2 und 3"
+    ]
+   },
+   {
+    "phase": "Sicherung: Singen, was dasteht",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zu jedem Liedanfang zwei Paare, die mögen, zusammen auf Notennamen vorsingen. Die Klasse nennt das Lied.\nSpielt jeden Anfang im Liederbuch in C-Dur und zeigt dabei die Notennamen.\nFragt: „Welche Stelle hat das Lied verraten?“\nSingt das Lied, das die Klasse auswählt, ganz.",
+    "kinder": "Singen A „g g a a g e“, B „g e g e d c d c“ und C „g g g a g f e e e“.\nVergleichen mit dem Liederbuch und verbessern auf dem Blatt.\nZeigen: „Bei C bleibt es am Anfang dreimal gleich.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Backe, backe Kuchen · Kuckuck, Kuckuck · Lasst uns froh und munter sein"
+     }
+    ],
+    "kommentar": "Das Klangbild prüft die Lösung. Wer sich verzählt hat, hört es und findet die Stelle auf dem Blatt."
+   },
+   {
+    "phase": "Reflexion: Wozu ist der Schlüssel gut?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Deckt am Bild mit Schlüssel den Schlüssel ab: „Was weißt du jetzt noch? Was nicht mehr?“\nLiest die Frage vom Anfang vor und sammelt Antworten.\nSchreibt den Merksatz ins Tafelbild.\nDaumenprobe: „Ich finde vom g aus einen anderen Ton.“",
+    "kinder": "Sagen: „Ohne Schlüssel sehe ich nur, ob es höher oder tiefer wird.“\nErgänzen den Merksatz: „Der Violinschlüssel zeigt, wo das g wohnt.“\nZeigen mit dem Daumen und nennen einen Ton, den sie noch üben wollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Notenbild ohne und mit Schlüssel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Abdecken führt zum Widerspruch vom Anfang zurück. Jetzt können die Kinder ihn mit dem Schlüssel auflösen."
+   }
+  ],
+  "material": "1 runder Magnet, groß\nJe Kind: Stift, roter Stift\nWenn vorhanden: Glockenspiel für die Anfangstöne c’’ und g’, sonst die eigene Stimme oder das Liederbuch",
+  "notizen": "Plan B\n– Kein Instrument: Zwei Kinder oder die Lehrkraft geben mit der Stimme einen hohen und einen tieferen Anfangston vor. Es muss nur deutlich verschieden klingen.\n– Kein Gerät für das Liederbuch: Die Lehrkraft singt die drei Anfänge mit Text, die Klasse vergleicht mit den Notennamen.\n– Zeit knapp: Jede Tischreihe entschlüsselt nur einen Anfang.\nErwartete Ergebnisse\n– A: Backe, backe Kuchen. B: Kuckuck, Kuckuck, ruft’s aus dem Wald. C: Lasst uns froh und munter sein.\nOrganisation\n– Tonart im Liederbuch auf C-Dur stellen: bei „Kuckuck“ fünfmal, bei „Backe, backe Kuchen“ zweimal auf Minus tippen. „Lasst uns froh und munter sein“ steht schon in C-Dur. „Notennamen“ einschalten.\n– Alle Lieder stehen im Liederbuch unter Musik, Lieder.",
+  "sachanalyse": "Was der Notenschlüssel leistet\n– Linien und Zwischenräume allein zeigen nur höher und tiefer. Welcher Ton wo liegt, legt erst der Notenschlüssel am Anfang des Systems fest [[mudomtno 1]]\n– Der Violinschlüssel oder G-Schlüssel umschlingt die zweite Linie von unten und macht sie zur Linie des g’ [[mudomtcl 1]] [[mudvschl 1]]\n– Er dient höheren Stimmen und Instrumenten wie Sopran, Flöte, Violine und Trompete [[mudomtcl 1]] [[mudvschl 1]]\n– Der Bassschlüssel legt mit seinen beiden Punkten die vierte Linie von unten als Linie des kleinen f fest und dient tieferen Stimmen und Instrumenten [[mudomtcl 1]] [[mudbschl 1]]\n– Verschiedene Schlüssel erleichtern das Lesen unterschiedlicher Tonlagen [[mudomtcl 1]]\n– Der hochgestellte Strich bei g’ kennzeichnet die eingestrichene Oktave in mittlerer Höhenlage [[mudeinge 1]]\nNoten lesen lernen\n– Beim Spiel auf Flöte oder Glockenspiel verfolgen Kinder einfache Melodiebewegungen in einem bekannten Tonraum mit den Noten [[muawege 27]]\n– Notiert wird, was die Kinder schon musikalisch erfahren haben [[muabrun 83]]\n– Kinder richten ihre Aufmerksamkeit beim Notenlesen auf die Tonhöhe, auf Kosten der zeitlichen Genauigkeit [[mudgudm 335]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Notensystem mit fünf Linien und die Reihenfolge der Notennamen. Die drei Lieder haben sie schon gesungen oder gehört.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Notennamen c, d, e, f, g, a, h vorwärts und rückwärts aufsagen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass Noten auf Linien und in Zwischenräumen sitzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einen Liedanfang nach einem Anfangston singen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Notenlesen gilt die Aufmerksamkeit der Tonhöhe, die Dauer der Töne tritt zurück.",
+     "b": [
+      "mudgudm",
+      "335"
+     ]
+    },
+    {
+     "t": "Eigene Planung: Rückwärts vom g aus zu zählen fällt vermutlich schwerer als vorwärts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Namensleiter mit hervorgehobenem g für das Zählen in beide Richtungen",
+     "art": "diff"
+    },
+    {
+     "t": "Alle drei Anfänge ohne Leiter und mit Begründung am Notenbild",
+     "art": "diff"
+    },
+    {
+     "t": "Deutlich sagen, dass hier nur die Tonhöhen stehen, und mit dem Rhythmus der bekannten Lieder singen",
+     "art": "methode"
+    },
+    {
+     "t": "Den Satz „Der Violinschlüssel zeigt, wo das g wohnt“ gemeinsam sprechen",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Prüfen, ob die Klasse die drei Lieder kennt. Unbekannte Lieder in den Tagen davor im Morgenkreis singen.",
+    "tage": 7
+   },
+   {
+    "t": "Notenbilder und Namensleitern drucken und schneiden, Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Leeres Notensystem ohne Schlüssel groß an die Tafel zeichnen und die drei Lieder im Liederbuch auf C-Dur ausprobieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Notenbild ohne und mit Schlüssel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 146 117' stroke='black' stroke-width='1.3' fill='none'><path d='M4 34H142M4 44H142M4 54H142M4 64H142M4 74H142'/><ellipse cx='29' cy='64' rx='6' ry='4.2' transform='rotate(-20 29 64)' fill='black'/><path d='M34.4 63V30'/><ellipse cx='59' cy='74' rx='6' ry='4.2' transform='rotate(-20 59 74)' fill='black'/><path d='M64.4 73V40'/><ellipse cx='89' cy='64' rx='6' ry='4.2' transform='rotate(-20 89 64)' fill='black'/><path d='M94.4 63V30'/><ellipse cx='119' cy='74' rx='6' ry='4.2' transform='rotate(-20 119 74)' fill='black'/><path d='M124.4 73V40'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 174 117' stroke='black' stroke-width='1.3' fill='none'><path d='M4 34H170M4 44H170M4 54H170M4 64H170M4 74H170'/><path transform='translate(8 64) scale(1.61)' d='M9.7 -37.4c.1 -.1 .2 -.1 .4 0c.1 .1 .6 .6 1 1.1c1.8 2.3 3.2 5.9 3.6 8.7c.2 1.6 0 3.3 -.4 4.9c-.7 2.3 -1.9 4.5 -4.2 7.4c-.3 .4 -.6 .7 -.6 .8c0 .1 0 .2 .2 .8c.5 1.7 1.4 4.4 1.7 5.5l.1 .4l.4 0c1.5 .1 2.8 .5 4 1.3c1.8 1.2 3.1 3.2 3.4 5.5c.1 .5 .1 1.3 .1 1.7c-.1 1 -.3 1.8 -.7 2.7c-.8 1.7 -2.3 3.1 -4 3.7l-.3 .1l0 1.3c0 1.7 -.1 3.6 -.2 4.6c-.4 3.1 -2.2 5.5 -4.5 6.2c-.6 .2 -.9 .2 -1.6 .2c-.7 0 -1 0 -1.6 -.2c-1.1 -.3 -2.1 -.8 -2.9 -1.6c-1 -1 -1.6 -2.2 -1.7 -3.5c-.1 -.8 .1 -1.5 .5 -2.1c.6 -1 1.8 -1.6 3 -1.5c1.5 .1 2.6 1.3 2.7 2.9c.1 1.5 -.9 2.7 -2.4 3c-.4 .1 -.8 0 -1.3 -.1l-.2 -.1l.1 .1c.4 .5 .8 .9 1.3 1.3c1.4 .9 3.1 1 4.4 .4c1.4 -.7 2.5 -2.3 3 -4.3c.2 -.7 .2 -1.5 .3 -3c0 -.8 0 -2.9 0 -3c0 0 -.2 0 -.4 0c-.7 .1 -1 .1 -1.8 .1c-1 0 -1.7 -.1 -2.6 -.3c-4 -1 -7.1 -4.3 -7.8 -8.5c-.1 -.7 -.1 -1 -.1 -1.8c0 -.8 0 -1.1 .2 -1.9c.4 -2.3 1.4 -4.6 3.3 -7.3l2.8 -3.6c.5 -.7 1 -1.2 1 -1.2c0 0 -.1 -.3 -.2 -.7c-1 -3.2 -1.4 -5.3 -1.6 -7.7c-.1 -1.4 -.1 -3.1 -.1 -4c.3 -2.7 1.4 -5.1 3.1 -7.1c.4 -.4 1 -1 1.2 -1.1zm2 4.7c-.1 -.3 -.3 -.5 -.3 -.5c0 0 -.2 .1 -.3 .2c-2.4 1.7 -3.9 4.2 -4.3 7.1c-.1 .5 -.1 1.4 0 1.9c.1 1.3 .5 3.1 1.1 5.2c.2 .4 .2 .8 .2 .8c0 0 .8 -1.1 1.2 -1.7c1.9 -2.7 2.9 -5.1 3.2 -7.5c.1 -.6 .1 -1.7 .1 -2.4c-.1 -1.2 -.3 -1.9 -.9 -3.1zm-2.9 20.7c-.2 -.7 -.4 -1.3 -.4 -1.3c0 0 -1.2 1.5 -1.9 2.4c-2.8 3.6 -4 6.3 -4.3 9.3c0 .2 0 .7 0 1.1c0 .7 0 .8 .1 1.1c.1 .5 .3 1 .5 1.5c.7 1.4 1.8 2.6 3.4 3.4c1 .5 2.1 .9 3.2 1.1c.8 .1 2 .1 2.9 0c.5 -.1 .5 0 .4 -.3c-.2 -3.3 -.7 -6.3 -1.6 -10.1c-.1 -.4 -.2 -.7 -.2 -.8c0 0 -.4 0 -.8 .1c-.9 .2 -1.6 .6 -2.2 1.1c-.7 .7 -1.1 1.7 -1 2.6c.1 1 .5 1.8 1.2 2.6c.4 .4 .7 .6 1.2 .9c.3 .2 .4 .2 .4 .3c.2 .4 -.2 .9 -.6 .9c-.2 0 -.8 -.4 -1.3 -.6c-.8 -.5 -1.4 -1.1 -1.9 -1.8c-1.8 -2.7 -1 -6.4 1.7 -8.2c.3 -.2 .8 -.5 1.2 -.6c.3 -.1 1 -.3 1.1 -.3c.1 0 .1 0 .1 0c0 0 -.5 -1.9 -1.2 -4.3zm3.8 7.4c-.2 0 -.4 -.1 -.4 -.1c0 0 0 .2 .2 1c.8 3.2 1.3 6.3 1.5 9.1c.1 .7 0 .7 .5 .4c.8 -.4 1.4 -1 2 -1.8c1.1 -1.6 1.2 -3.7 .3 -5.5c-.8 -1.6 -2.3 -2.8 -4.1 -3.1z' fill='black' stroke='none'/><ellipse cx='57' cy='64' rx='6' ry='4.2' transform='rotate(-20 57 64)' fill='black'/><path d='M62.4 63V30'/><ellipse cx='87' cy='74' rx='6' ry='4.2' transform='rotate(-20 87 74)' fill='black'/><path d='M92.4 73V40'/><ellipse cx='117' cy='64' rx='6' ry='4.2' transform='rotate(-20 117 64)' fill='black'/><path d='M122.4 63V30'/><ellipse cx='147' cy='74' rx='6' ry='4.2' transform='rotate(-20 147 74)' fill='black'/><path d='M152.4 73V40'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Namensleiter",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "c    d    e    f    [ g ]    a    h",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Woher wissen wir, wie die Noten heißen?\n\n(Notensystem ohne Schlüssel)\nIch sehe nur: höher oder tiefer.\n\n(Notensystem mit Violinschlüssel, zweite Linie rot)\nDer Violinschlüssel zeigt, wo das g wohnt.\nVom g aus zähle ich weiter:\n\nhinauf       g   a   h\nhinunter    g   f   e   d   c"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Tipp eine Note, sing eine Note",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Tippt mit der Stiftspitze rechts auf die Notenzeile mit den vielen Schlüsseln, auf eine Linie oder in einen Zwischenraum. Das andere Kind zählt vom g aus und singt den Namen.“\nErhöht nach zwei Minuten: „Tippt jetzt zwei Noten nacheinander an.“",
+   "kinder": "Tippen auf einen Platz und warten.\nZählen vom g aus, singen den Namen und tauschen nach drei Noten.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Die Kinder stellen sich die Aufgaben selbst und treffen auch Töne, die in den drei Liedern nicht vorkommen, zum Beispiel h. Lohnt sich, wenn die Paare vor der Zeit fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Violinschlüssel steht dafür, dass eine Schrift Vereinbarungen braucht. Ein Zeichen am Anfang legt fest, wie alles Folgende zu lesen ist. Drei bekannte Liedanfänge zeigen das an einem gemeinsamen Punkt, denn alle drei beginnen auf g.",
+   "gegenwart": "Den geschwungenen Schlüssel haben die Kinder auf Liedblättern und in Liederbüchern schon gesehen, oft als Schmuck. Hier bekommt er eine Aufgabe. Die drei Lieder gehören zum Singen in der Klasse, vom Frühling bis zum Nikolaustag.",
+   "zukunft": "Mit dem g als Ausgangspunkt können die Kinder jede weitere Note selbst herausfinden, ohne eine Tabelle zu brauchen. Das hilft beim Spielen auf Glockenspiel oder Flöte. In Klasse 4 schreiben sie Noten auch selbst auf.",
+   "struktur": "Das Notensystem ordnet Töne nur zueinander, höher oder tiefer. Erst der Schlüssel verankert einen Ton, das g’. Von diesem einen festen Punkt hängen alle anderen Namen ab. Entfernt man den Schlüssel, bleibt der Verlauf erhalten, aber die Namen sind weg.",
+   "zugang": "Zwei Gruppen singen dasselbe Bild und klingen verschieden. Diesen Widerspruch hört jedes Kind. Danach lockt das Rätsel: Drei Lieder stecken in den Noten, und nur wer liest, findet sie.",
+   "reduktion": "Behandelt wird allein der Violinschlüssel mit den Tönen c’ bis a’. Bassschlüssel und C-Schlüssel bleiben Hintergrundwissen der Lehrkraft. Die Notenzeilen zeigen gleich lange Noten, weil es um die Tonhöhe geht. Das wird den Kindern gesagt, damit kein falsches Bild des Liedes entsteht.",
+   "methodik": "Der Schlüssel wird nicht am Anfang vorgestellt, sondern erst, wenn er fehlt. Gezählt wird vom g und nicht vom c, weil der Schlüssel genau diese Linie zeigt und die Lieder dort beginnen. Das Singen mit dem Magneten geht der Partnerarbeit voraus, damit alle das Zählen in beide Richtungen gehört haben. Zu zweit kann ein Kind zählen, während das andere schreibt.",
+   "diff": "Alle spuren den Schlüssel nach, bestimmen Notennamen und singen. Basis arbeitet mit der Namensleiter an den Anfängen A und B, Erweitert ohne Leiter an allen dreien und belegt die Lösung am Notenbild. Entschieden wird beim Magnetspiel: Wer beim Zählen nach unten stockt, bekommt die Leiter.",
+   "schwierig": "Kinder erkennen das Lied sofort und raten die Namen: ein Paar bitten, eine einzelne Note aus der Mitte zu benennen. Kinder zählen vom g aus in die falsche Richtung: den Finger auf die Note legen und fragen, ob sie höher oder tiefer sitzt. Der gemeinsame Ton im Einstieg gerät durcheinander: Gruppen nacheinander singen lassen, nie gleichzeitig."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Notenbild ohne Schlüssel durch Vergleichen zweier gesungener Fassungen begründen, warum die Töne noch keinen Namen haben.",
+   "Die Schülerinnen und Schüler können an einem Notensystem an der richtigen Linie den Violinschlüssel nachzeichnen.",
+   "Die Schülerinnen und Schüler können von der g-Linie aus durch Zählen nach oben und nach unten die Namen der Noten in einem Liedanfang bestimmen.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Singen nach dem Notenbild drei Liedanfänge ihren Liedern zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vom g aus",
+   "s": {
+    "titel": "Vom g aus",
+    "groesse": 14,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Spure die Schlüssel nach. Male die Linie des g rot an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "gr": "mittel",
+     "schl": "spur",
+     "takte": 0,
+     "typ": "notenlinien"
+    },
+    {
+     "anw": "Zähle vom g aus. Schreibe die Namen unter die Noten.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Lied A**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "benennen",
+     "bis": "7",
+     "n": 6,
+     "wn": 4,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      4,
+      4,
+      5,
+      5,
+      4,
+      2
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "text": "**Lied B**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "benennen",
+     "bis": "7",
+     "n": 8,
+     "wn": 4,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      4,
+      2,
+      4,
+      2,
+      1,
+      0,
+      1,
+      0
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "text": "**Lied C**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "benennen",
+     "bis": "7",
+     "n": 9,
+     "wn": 4,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      4,
+      4,
+      4,
+      5,
+      4,
+      3,
+      2,
+      2,
+      2
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "anw": "Singe leise. Schreibe A, B oder C unter den Liedanfang.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kuckuck, Kuckuck",
+       "Lasst uns froh und munter sein",
+       "Backe, backe Kuchen"
+      ],
+      [
+       "[B]",
+       "[C]",
+       "[A]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "52,0,58",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

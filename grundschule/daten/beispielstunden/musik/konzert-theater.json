@@ -1,0 +1,616 @@
+{
+ "thema": "musik/konzert-theater",
+ "titel": "Hänsel und Gretel viermal: Konzert, Ballett, Oper oder Musical?",
+ "kurz": "Gruppen gestalten dieselbe Liedstrophe in vier Arten, die Klasse errät sie am Kennzeichen und liest danach einen Spielplan.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Musikalische Aufführungen mit passenden Fachwörtern beschreiben und unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "musikalische Sachverhalte unter Verwendung der Fachsprache beschreiben (DS)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, woran ich Konzert, Ballett, Oper und Musical unterscheide.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "gemeinsam mit der Klasse",
+     "mass": "im gleichen Tempo",
+     "inhalt": "die erste Strophe von „Hänsel und Gretel“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Textkarte in der Hand",
+     "erw": "auswendig und mit deutlicher Aussprache"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einer Auftragskarte in der Gruppe",
+     "mass": "erkennbar für das Publikum",
+     "inhalt": "die Strophe als Konzert, Ballett, Oper oder Musical",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Schritten der Karte",
+     "erw": "mit einem selbst erfundenen Anfang oder Schluss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach jeder Vorführung",
+     "mass": "an einem Kennzeichen",
+     "inhalt": "die Art der Aufführung",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es war …, denn …“",
+     "erw": "mit einem Vergleich zu einer zweiten Art"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Spielplan auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "die vier Arten den Aufführungen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Infokasten und den Eckenkarten",
+     "erw": "mit einer Antwort an Ben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zweimal dasselbe Lied",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sich gerade hin und singt die erste Strophe von „Hänsel und Gretel“. Verbeugt sich.\nSummt dieselbe Melodie und spielt dabei ohne Worte, wie sich zwei Kinder im Wald verirren. Wartet.\nFragt: „Was war gleich? Was war anders?“\nSingt die vier Zeilen einzeln vor und gibt dann den Anfangston für die ganze Strophe.\nNennt das Ziel: „Auf einer Bühne kann aus einem Lied ganz Verschiedenes werden. Ihr probiert heute vier Arten aus.“",
+    "kinder": "Schauen und hören zu.\nVergleichen: „Die Melodie war gleich.“ „Einmal hast du gesungen, einmal hast du dich bewegt.“\nSingen jede Zeile nach und danach die ganze Strophe zweimal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Hänsel und Gretel"
+     }
+    ],
+    "kommentar": "Der Unterschied ist zu sehen und zu hören, bevor ein Fachwort fällt. Das sichere Lied trägt später alle vier Fassungen."
+   },
+   {
+    "phase": "Vier Arten in vier Ecken",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt in jede Ecke eine Eckenkarte und liest sie vor.\nProbiert mit allen nur die Zeile „Hänsel und Gretel verirrten sich im Wald“ in vier Arten: still stehend singen, summen und tanzen, die Zeile als Gespräch singen, die Zeile sprechen und danach singend tanzen.\nFragt jedes Mal: „In welche Ecke gehört das?“",
+    "kinder": "Machen jede Art mit.\nZeigen auf die Ecke und nennen das Wort: „Das ist Ballett, da spricht keiner.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Eckenkarten"
+     }
+    ],
+    "kommentar": "Jede Art geht einmal durch Stimme und Körper. So hat jedes Wort eine Handlung, an die sich die Kinder in der Gruppe erinnern."
+   },
+   {
+    "phase": "Geheimauftrag: Unsere Fassung",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet sechs Gruppen und gibt jeder verdeckt eine Auftragskarte. Musical und Oper gehen an je zwei Gruppen.\nSagt: „Verratet den anderen Gruppen nichts. Zeigt nur eine Strophe.“\nGeht herum und fragt: „Woran merkt das Publikum, welche Art es ist?“\nKündigt die letzte Minute an.",
+    "kinder": "Lesen ihre Karte, verteilen, wer singt, spielt oder tanzt, und proben zweimal von Anfang bis Ende.\nEinigen sich auf ein Zeichen für den gemeinsamen Beginn.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der geheime Auftrag zwingt dazu, das Kennzeichen deutlich zu zeigen. Was unklar bleibt, können die anderen nicht erraten.",
+    "auftrag": [
+     "9 Minuten",
+     "Probt die Strophe so, wie es auf eurer Karte steht.",
+     "In der Gruppe zu viert oder fünft",
+     "Auftragskarte, Liedtext, Lehrkraft",
+     "Fertig, wenn ihr zweimal ohne Pause durchgekommen seid.",
+     "Prüft mit der letzten Zeile der Karte.",
+     "Geheimauftrag „Unsere Fassung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe folgt den drei Schritten der Karte und behält den Liedtext in der Hand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe erfindet zusätzlich einen eigenen Anfang oder Schluss, der zur Art passt, zum Beispiel ein Schlussbild."
+     }
+    ]
+   },
+   {
+    "phase": "Vorhang auf: Welche Art war das?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Vier Ecken"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander auf die freie Fläche.\nSagt nach jeder Strophe: „Zeigt auf eure Ecke. Eins, zwei, drei!“\nFragt zwei Kinder: „Woran hast du es gemerkt?“\nHeftet den genannten Grund als Stichwort neben die Eckenkarte.",
+    "kinder": "Führen ihre Strophe vor und verbeugen sich.\nZeigen gleichzeitig auf eine Ecke und begründen: „Es war Oper, denn sie haben auch das Gespräch gesungen.“\nDie Gruppe löst auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Eckenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Alle legen sich zur gleichen Zeit fest. Die Lehrkraft sieht mit einem Blick, welche zwei Arten noch verwechselt werden."
+   },
+   {
+    "phase": "Sicherung: Was läuft im Theater?",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt das Blatt „Was läuft im Theater?“ aus und liest die erste Zeile des Spielplans mit allen.\nSagt: „Diesen Spielplan habe ich nicht aus der Zeitung. Er ist erfunden. Findet heraus, was gespielt wird.“\nHilft mit der Frage: „Wird gesungen, getanzt, gesprochen oder alles?“",
+    "kinder": "Lesen die Beschreibungen und tragen Konzert, Oper und Musical ein.\nSuchen Aufführungen für Ali und Mia aus und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Im Spielplan fehlen Klang und Bild. Die Kinder müssen das Kennzeichen nun aus einem Satz herauslesen, das ist die Übertragung.",
+    "auftrag": [
+     "8 Minuten",
+     "Lies den Spielplan. Trage die Art ein und wähle für Ali und Mia aus.",
+     "Allein, dann mit dem Nachbarkind vergleichen",
+     "Infokasten auf dem Blatt, Eckenkarten",
+     "Fertig, wenn beide Tabellen gefüllt sind.",
+     "Partnerkontrolle, danach Lösungsblatt",
+     "Arbeitsblatt „Was läuft im Theater?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit dem Infokasten. Bei Aufgabe 2 sucht das Kind eine Aufführung für Ali oder für Mia."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben. In Aufgabe 3 antwortet das Kind Ben schriftlich."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagst du zu Ben?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest vor: „In der Oper und im Musical wird gesungen. Das ist doch das Gleiche!“\nFragt: „Was antwortet ihr Ben? Denkt an unsere Gruppen.“\nZeigt das Kinderziel: „Daumenprobe: Woran unterscheide ich die vier Arten?“\nSingt mit allen zum Schluss die Strophe in der Art, die sich die Klasse wünscht.",
+    "kinder": "Antworten: „In der Oper wird fast alles gesungen. Im Musical wird auch gesprochen und getanzt.“\nSchätzen sich mit dem Daumen ein.\nWählen eine Art und singen, spielen oder tanzen gemeinsam.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Eckenkarten"
+     }
+    ],
+    "kommentar": "Bens Satz bündelt die schwierigste Unterscheidung. Der gemeinsame Schluss führt zur Musik zurück."
+   }
+  ],
+  "material": "Freie Fläche von etwa 3 mal 3 Metern als Bühne\nMagnete oder Klebeband für die Ecken\nJe Kind ein Stift\nWenn vorhanden ein Klangstab oder Klavier für den Anfangston, sonst wird er angesungen",
+  "notizen": "Plan B\n– Zeit knapp: Nur vier Gruppen führen vor, die anderen zeigen ihre Fassung am nächsten Tag. Aufgabe 3 auf dem Blatt läuft mündlich in der Reflexion.\n– Lied unbekannt: Die Lehrkraft singt vor, die Klasse summt mit und singt nur die erste und letzte Zeile.\n– Kein Gerät: Alles gelingt mit der Stimme, das Liederbuch ist nur eine Hilfe.\nErwartete Ergebnisse\n– Spielplan: Musik am Morgen ist ein Konzert, Der gestohlene Mond eine Oper, Radau im Schulhaus ein Musical.\n– Ali geht zu Radau im Schulhaus, Mia zu Der gestohlene Mond.\nOrganisation\n– Jede der sechs Gruppen hat einen eigenen Probenplatz, die Ballettgruppe braucht am meisten Platz.\n– Eine Strophe dauert im Tempo des Liederbuchs etwa 20 Sekunden (16 Takte mit je zwei Schlägen).",
+  "sachanalyse": "Vier Arten, eine Aufführung zu gestalten\n– Ein Konzert ist eine öffentliche Aufführung von Musikwerken [[mudkonz 1]]\n– Die Oper ist ein musikalisch-dramatisches Bühnenwerk, ihr Text wird meist durchgehend gesungen [[mudoper 1]]\n– Das Musical ist Musiktheater mit Gesang, Tanz und Schauspiel [[mudoemusi 1]]\n– Ballett ist Tanz auf einer Bühne zu Musik [[mudball 1]]\nFormen dazwischen\n– Das Singspiel ist ein Schauspiel mit Gesang oder eine Oper mit gesprochenen Zwischentexten, in deutscher Sprache und oft komisch [[mudoesing 1]]\n– Zur Operette gehören gesprochene Dialoge, Gesang und Tanz, der Inhalt ist vorwiegend heiter [[mudoeopte 1]]\n– „Die Zauberflöte“ von Mozart ist ein Singspiel auf einen Text von Emanuel Schikaneder [[mudndmoz 1]]\n– Für das Musical gibt es kein verbindliches Schema und keinen festen Stil, vom Volkslied bis zum Techno ist vieles möglich [[mudoemusi 1]]\nWo man nachliest, was gespielt wird\n– Der Spielplan legt fest, welche Stücke eine Bühne in einer Spielzeit zeigen will [[mudplan 1]]",
+  "lernvoraussetzungen": "Die Kinder singen gemeinsam und kennen das Märchen von Hänsel und Gretel. Sie arbeiten in Gruppen nach einer Karte und lesen kurze Sätze. Ein Besuch im Theater wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Strophe nach Vorsingen mitsingen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf einen Ablauf einigen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze in einer Tabelle lesen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eingeplante Schwierigkeit: Oper und Musical werden gleichgesetzt, weil in beiden gesungen wird."
+    },
+    {
+     "t": "Eingeplante Schwierigkeit: Ein Kind urteilt nach der Handlung statt nach der Art der Darstellung."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Auftragskarten mit drei Schritten für alle Gruppen, freie Zusätze für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Rollen ohne Solo, etwa summen, tanzen oder den Grundschlag spielen",
+     "art": "diff"
+    },
+    {
+     "t": "Konzert, Ballett, Oper, Musical an den Ecken sichtbar halten und im Satz verwenden",
+     "art": "sprache"
+    },
+    {
+     "t": "Sechs Probenplätze vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eckenkarten, Auftragskarten und Liedtexte drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die Strophe in der eigenen Stimmlage üben und den Anfangston festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Tische so rücken, dass vorn eine Bühne frei ist",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Liedtext",
+    "art": "text",
+    "text": "Hänsel und Gretel (1. Strophe)\nText und Melodie: Volksweise\n\nHänsel und Gretel verirrten sich im Wald.\nEs war so finster und auch so bitter kalt.\nSie kamen an ein Häuschen aus Pfefferkuchen fein.\nWer mag der Herr wohl von diesem Häuschen sein?"
+   },
+   {
+    "id": "k2",
+    "name": "Eckenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Konzert: Musik wird vor Publikum gespielt oder gesungen.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Ballett: Auf der Bühne wird zu Musik getanzt.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Oper: Fast der ganze Text wird gesungen.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Musical: Es wird gespielt, gesungen und getanzt.",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Konzert\n1. Stellt euch in eine Reihe.\n2. Ein Kind spielt leise den Grundschlag.\n3. Die anderen singen die Strophe.\nPrüft: Spielt niemand Theater?",
+      "r": "",
+      "bild": "",
+      "n": 1
+     },
+     {
+      "v": "Ballett\n1. Zwei Kinder tanzen Hänsel und Gretel.\n2. Eines tanzt das Häuschen.\n3. Die anderen summen die Melodie.\nPrüft: Sagt niemand ein Wort?",
+      "r": "",
+      "bild": "",
+      "n": 1
+     },
+     {
+      "v": "Oper\n1. Singt die Strophe und spielt sie.\n2. Hänsel singt: „Hast du Angst?“\n3. Gretel singt: „Ja, es ist so finster!“\nPrüft: Wird jedes Wort gesungen?",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Musical\n1. Hänsel sagt: „Hast du Angst?“\n2. Gretel sagt: „Ja, es ist so finster!“\n3. Alle singen die Strophe und tanzen.\nPrüft: Sprecht, singt und tanzt ihr?",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ein Lied, vier Arten\n\nKonzert: Musik vor Publikum\nBallett: Tanz zu Musik, ohne Worte\nOper: fast alles gesungen\nMusical: spielen, singen, tanzen\n\nEs war …, denn …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Zeile für den Spielplan",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Unsere Klasse kommt in den Spielplan. Erfindet einen Titel und beschreibt die Aufführung in einem Satz. Das Wort Konzert, Ballett, Oper oder Musical darf nicht vorkommen.“\nLässt einige Sätze vorlesen und raten.",
+   "kinder": "Schreiben zu zweit eine Zeile, zum Beispiel: „Der singende Ranzen. Alle singen von Anfang bis Ende.“\nRaten bei anderen die Art und nennen das Wort, das sie verraten hat.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar ein Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Zuordnung auf dem Blatt leicht gelingt. Wer das Kennzeichen umschreiben kann, ohne die Art zu nennen, hat es wirklich verfügbar. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Eine einzige Strophe steht für alle Stoffe, die auf eine Bühne kommen können. Weil Lied und Geschichte gleich bleiben, fällt nur auf, was sich ändert: singen, tanzen, sprechen oder still stehen. An „Hänsel und Gretel“ lässt sich das gut zeigen, denn die Strophe erzählt eine kleine Handlung.",
+   "gegenwart": "Plakate, Schulkonzerte oder ein Theaterausflug bringen die Wörter Musical und Oper in den Alltag der Kinder. In der Stunde bekommen diese Wörter eine Bedeutung, die auch Kinder nutzen können, die noch nie in einem Theater waren.",
+   "zukunft": "Mit den vier Arten können die Kinder später einen Spielplan lesen, einen Besuch auswählen und hinterher genau darüber sprechen. In Klasse 4 kommen die Menschen hinter der Bühne und die Geschichte des Publikums hinzu.",
+   "struktur": "Unterschieden wird danach, welche Mittel eine Aufführung benutzt. Im Konzert steht die Musik für sich, im Ballett trägt der Tanz, in der Oper der Gesang die Handlung. Das Musical verbindet Gesang, Tanz und Schauspiel. Entscheidend ist also nicht der Stoff, sondern die Art der Darstellung.",
+   "zugang": "Zweimal dieselbe Strophe, einmal gesungen und einmal getanzt, wirft die Frage von allein auf. Danach wird jede Art mit einer Zeile am eigenen Körper ausprobiert. Der Geheimauftrag macht aus der Einteilung ein Rätsel für das Publikum.",
+   "reduktion": "Ausgewählt sind vier Arten mit je einem hörbaren oder sichtbaren Kennzeichen. Singspiel und Operette bleiben weg, weil sie Zwischenformen sind und die erste Ordnung stören würden. „Fast der ganze Text wird gesungen“ lässt bewusst Raum für Ausnahmen. Dass im Ballett kein Wort fällt, ist eine Spielregel dieser Stunde, damit der Tanz als Kennzeichen auffällt. Dass Konzert auch ein Musikstück für Soloinstrument und Orchester heißen kann, wird nur auf Nachfrage gesagt.",
+   "methodik": "Gespielt wird vor dem Lesen, damit der Spielplan auf eigene Erfahrung trifft. Hörbeispiele aus dem Internet wären naheliegend, zeigen aber nur fertige Ergebnisse und lassen das Ballett unsichtbar. Oper und Musical sind doppelt besetzt, weil ihr Unterschied am feinsten ist und zwei Fassungen den Vergleich erlauben. Das gleichzeitige Zeigen auf die Ecken beteiligt auch stille Kinder.",
+   "diff": "Alle singen, gestalten, raten und lesen den Spielplan. Basis hat drei Schritte auf der Auftragskarte, den Liedtext und den Infokasten. Erweitert erfindet einen Anfang oder Schluss und antwortet Ben schriftlich. Beim Raten entscheidet die Lehrkraft: Wer die Ecke richtig zeigt, aber keinen Grund nennt, beginnt das Blatt neben den Eckenkarten.",
+   "schwierig": "Eine Operngruppe spricht das Gespräch, statt es zu singen: Die Lehrkraft singt ihr eine Frage vor und lässt singend antworten, jede Melodie ist richtig. Beim Ballett wird mitgesungen: Die Kinder summen mit geschlossenem Mund. Ein Kind traut sich kein Solo zu: Gretel und Hänsel werden von zwei Kindern zusammen gesungen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können gemeinsam mit der Klasse im gleichen Tempo die erste Strophe von „Hänsel und Gretel“ singen.",
+   "Die Schülerinnen und Schüler können mit einer Auftragskarte in der Gruppe erkennbar für das Publikum die Strophe als Konzert, Ballett, Oper oder Musical gestalten.",
+   "Die Schülerinnen und Schüler können nach jeder Vorführung an einem Kennzeichen die Art der Aufführung bestimmen.",
+   "Die Schülerinnen und Schüler können mit dem Spielplan auf dem Arbeitsblatt richtig die vier Arten den Aufführungen zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Einen Spielplan lesen: Oper, Ballett, Musical, Konzert",
+   "s": {
+    "titel": "Was läuft im Theater?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Konzert:** Musik wird vor Publikum gespielt oder gesungen.\n**Ballett:** Auf der Bühne wird zu Musik getanzt.\n**Oper:** Fast der ganze Text wird gesungen.\n**Musical:** Es wird gespielt, gesungen und getanzt.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Lies den Spielplan. Welche Art von Aufführung ist es? Trage ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wann?",
+       "Was?",
+       "Art"
+      ],
+      [
+       "Samstag\n16 Uhr",
+       "**Die Schneekönigin.** Tänzer zeigen das Märchen ohne Worte.",
+       "Ballett"
+      ],
+      [
+       "Sonntag\n11 Uhr",
+       "**Musik am Morgen.** Unser Orchester spielt.",
+       "[Konzert]"
+      ],
+      [
+       "Sonntag\n15 Uhr",
+       "**Der gestohlene Mond.** Vom ersten bis zum letzten Satz singen alle.",
+       "[Oper]"
+      ],
+      [
+       "Sonntag\n18 Uhr",
+       "**Radau im Schulhaus.** Lustige Szenen, Lieder und wilde Tänze.",
+       "[Musical]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "24,0,34",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wer geht wohin? Schreibe den Titel auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ali mag Tanz. Er hat nur am Sonntag Zeit.",
+       "[Radau im Schulhaus]"
+      ],
+      [
+       "Mia mag Gesang. Um 18 Uhr muss sie zu Hause sein.",
+       "[Der gestohlene Mond]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,62",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „In der Oper und im Musical wird gesungen. Das ist doch das Gleiche!“ Was antwortest du?",
+     "loesung": "In der Oper wird fast alles gesungen. Im Musical wird auch gespielt und getanzt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/konzert-theater#k3"
+  }
+ ]
+}

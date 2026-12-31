@@ -1,0 +1,585 @@
+{
+ "thema": "musik/musik-medien",
+ "titel": "Ton aus! Singt das Lied in deinem Kopf weiter?",
+ "kurz": "Die Klasse wird zum Musikspieler: Paare planen, welche Liedzeile leise, laut oder stumm erklingt, und finden eine Lautstärke, die den Ohren guttut.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "musik/genau-hoeren"
+ ],
+ "plan": {
+  "grobziel": "Ein Lied in bewusst gewählter Lautstärke singen, innerlich weiterführen und eine Hörregel aufstellen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-12",
+    "t": "im Umgang mit digitalen Medien achtsam handeln, die eigene Gesundheit schützen und über Lautstärke, Inhalt, Dauer und Häufigkeit der Nutzung reflektieren"
+   }
+  },
+  "kinderziel": "Heute singe ich ein Lied leise, laut und sogar ohne Ton.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einer stummen Liedzeile",
+     "mass": "gemeinsam mit der Klasse",
+     "inhalt": "an der richtigen Stelle wieder hörbar",
+     "op": "weitersingen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit stummen Lippenbewegungen und Patschen auf die Knie",
+     "erw": "nur mit dem Lied im Kopf, ohne Lippenbewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit mit drei Zeichen",
+     "mass": "passend zu jeder Liedzeile",
+     "inhalt": "einen Abspielplan",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen von Zeichenkarten, die danach abgemalt werden",
+     "erw": "mit einem zweiten Plan, in dem zwei Zeilen stumm sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Flüstertest",
+     "mass": "mit einem Grund",
+     "inhalt": "eine angenehme Lautstärke für Musik",
+     "op": "auswählen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen mit den Händen und den Satzanfang „So ist es gut, weil …“",
+     "erw": "mit einem Vergleich von zwei Lautstärken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "in einem Satz",
+     "inhalt": "eine eigene Hörregel",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Abschreiben des Satzes von der Tafel",
+     "erw": "mit einer eigenen Regel für das Hören mit Kopfhörern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Musikspieler spinnt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt „Kuckuck, Kuckuck, ruft’s aus dem Wald“ aus dem Liederbuch ab. Dreht den Ton am Gerät in der zweiten Zeile ganz ab und in der dritten wieder auf.\nFragt: „Wo war das Lied, als wir nichts gehört haben?“\nSingt den Anfang selbst, hört nach „Kuckuck, Kuckuck“ auf, wartet und singt genau dort weiter: „Das war Pause. Was ist bei Ton aus anders?“\nNennt das Ziel: „Heute sind wir der Musikspieler.“",
+    "kinder": "Hören zu und wundern sich über die Lücke.\nVermuten: „Es ist heimlich weitergelaufen.“\nVergleichen: „Bei Pause wartet das Lied. Bei Ton aus läuft es weiter.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Kuckuck, Kuckuck, ruft’s aus dem Wald“"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Gerät mit Lautsprecher und Lautstärkeregler"
+     }
+    ],
+    "kommentar": "Der Unterschied zwischen Pause und Ton aus wirft eine echte Frage auf. Die Antwort lässt sich gleich mit der eigenen Stimme prüfen."
+   },
+   {
+    "phase": "Drei Zeichen für unser Lied",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt das Lied zeilenweise vor und singt es dann zweimal mit allen.\nPatscht dazu ruhig auf jede Eins: „Jede Zeile hat vier Patscher.“\nZeigt drei Zeichenkarten: „Ein Bogen heißt leise. Drei Bögen heißen laut. Das Kreuz heißt Ton aus.“\nHält je Zeile eine Karte hoch. Bei „Ton aus“ patscht sie lautlos in die Luft weiter.\nFragt nach jedem Durchgang: „Waren wir bei ‚Frühling‘ alle zusammen?“",
+    "kinder": "Singen nach und patschen viermal in jeder Zeile.\nSingen auf das Zeichen leise, laut, ohne zu schreien, oder stumm im Kopf.\nZeigen bei „Ton aus“ die vier Schläge lautlos mit und setzen bei „Frühling“ gemeinsam ein.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Kuckuck, Kuckuck, ruft’s aus dem Wald“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die vier Patscher halten das Lied zusammen, wenn niemand singt. Der gemeinsame Einsatz danach zeigt, ob es im Kopf weitergelaufen ist."
+   },
+   {
+    "phase": "Unser Abspielplan",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Teilt das Blatt „Unser Abspielplan“ aus und liest Aufgabe 1 vor.\nMacht mit einem Kind einen Durchgang vor: Einer zeigt auf das Zeichen, der andere singt ganz leise die Zeile. Dann wird getauscht.\nSagt: „Wählt für jede Zeile ein Zeichen. Einmal soll der Ton aus sein.“\nFragt beim Herumgehen: „Warum ist gerade diese Zeile laut?“",
+    "kinder": "Beraten zu zweit und malen in jedes Feld ein Zeichen.\nErproben den Plan: Ein Kind zeigt, das andere singt oder summt in Zimmerlautstärke.\nTauschen und ändern den Plan, wenn eine Stelle nicht klappt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten für Paare"
+     }
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichenkarten auf das Blatt legen, singen, verschieben und erst danach abmalen. Beide Kinder singen zusammen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach Aufgabe 1 gleich Aufgabe 3: ein zweiter Plan, in dem zwei Zeilen ohne Ton sind."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten",
+     "Wählt für jede Zeile ein Zeichen und singt euren Plan.",
+     "Zu zweit, einmal tauschen",
+     "Zeichenkarten, vier Patscher je Zeile",
+     "Fertig, wenn drei Zeichen gemalt sind und beide einmal gezeigt haben.",
+     "Prüft: Seid ihr nach der stummen Zeile zusammen?",
+     "Blatt „Unser Abspielplan“, Aufgabe 1, dann Aufgabe 3"
+    ],
+    "kommentar": "Der Plan zwingt zu einer Entscheidung für jede Zeile. Gemalt wird nur ein Zeichen, die meiste Zeit gehört dem Singen."
+   },
+   {
+    "phase": "Ihr drückt die Knöpfe",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bittet nacheinander vier bis fünf Paare nach vorn. Das Paar hält zu jeder Zeile die passende Zeichenkarte hoch.\nZählt ruhig ein: „Eins, zwei, drei.“\nFragt danach: „Welche Zeile war stumm? Hat euer Kopf weitergesungen?“\nLässt eine unsichere Stelle sofort noch einmal singen.",
+    "kinder": "Ein Paar bedient, die Klasse singt den Plan.\nAchten auf Karte und Patscher und setzen gemeinsam wieder ein.\nGeben Rückmeldung: „Bei der dritten Zeile waren wir genau zusammen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten für die Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Klasse singt fremde Pläne vom Zeichen ab. Ein Paar, das vorn steht, muss dabei nicht selbst singen."
+   },
+   {
+    "phase": "Flüstertest: Wie laut tut gut?",
+    "min": 7,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt Zeile 1 dreimal singen: laut, mittel, leise. Immer ein Kind im Paar singt mit, das andere sagt ihm dabei leise einen Vogelnamen.\nFragt nach jeder Runde: „Hast du den Vogel verstanden? War es angenehm?“\nHält die Hörregel an der Tafel fest: „So laut, dass ich mein Nachbarkind noch verstehe.“\nErgänzt: „Bei Kopfhörern gilt: nie in voller Lautstärke.“\nLässt Aufgabe 2 schreiben.",
+    "kinder": "Singen oder flüstern und tauschen nach der dritten Runde für einen zweiten Durchgang.\nZeigen mit den Händen, welche Lautstärke angenehm war.\nBegründen: „Mittel ist gut, weil ich dich noch hören konnte.“\nSchreiben ihre Hörregel in einem Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Regel kommt aus dem eigenen Versuch. Darum lässt sie sich zu Hause ohne Messgerät anwenden."
+   },
+   {
+    "phase": "Reflexion: Das Lied im Kopf",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Was hat dir geholfen, als der Ton aus war?“\nLässt zwei bis drei Hörregeln vorlesen: „Wo kannst du deine Regel heute noch brauchen?“\nSagt: „Zum Schluss: Zeile 1 leise, Zeile 2 Ton aus, Zeile 3 so laut, wie es euch guttut.“\nFragt zum Ziel: „Wer hat das Lied im Kopf gehört?“",
+    "kinder": "Antworten: „Ich habe die Schläge gezählt“, „Ich habe die Wörter gedacht.“\nLesen ihre Regel vor, wenn sie möchten, und nennen Radio, Tablet oder Kopfhörer.\nSingen den Schlussplan und melden sich zum Ziel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Der letzte Durchgang ist zugleich die Probe auf das Stundenziel. Alle erleben den gemeinsamen Einsatz noch einmal ohne Hilfe."
+   }
+  ],
+  "material": "Lehrkraft: 1 Gerät mit Lautsprecher, um das Lied aus dem Liederbuch abzuspielen, Tafel\nJe Kind: Blatt „Unser Abspielplan“, Stift\nJe Paar, das legen möchte: 1 Satz Zeichenkarten",
+  "notizen": "Beteiligung\n– Niemand muss allein vorsingen. Im Paar darf gesummt oder zusammen gesungen werden, vor der Klasse zeigt das Paar nur die Karten.\n– Es wird niemand aufgenommen. Das Gerät spielt nur ab, eine Einwilligung ist nicht nötig.\nPlan B ohne Gerät\n– Die Lehrkraft singt vor und bewegt in der zweiten Zeile nur stumm die Lippen. Für die Pause hält sie Mund und Hände still.\nErwartete Ergebnisse\n– Zeile 3 beginnt nach vier stummen Schlägen gemeinsam. Setzen viele zu früh ein, leise mitpatschen.\n– Flüstertest: Bei lautem Singen versteht man das Nachbarkind schlechter. Hört man es trotzdem gut, einen Schritt auseinandergehen.\nSicherheit\n– Laut heißt kräftig singen, nicht schreien. Nie direkt ins Ohr sprechen oder singen.\n– Das Gerät vor dem Einschalten leise stellen. Kopfhörer werden in der Stunde nicht benutzt.",
+  "sachanalyse": "Musik wiedergeben\n– Beim Streaming kommen digitale Inhalte als Datenstrom an und lassen sich abspielen, ohne dass vorher die ganze Datei gespeichert wird [[muddwstre 1]]\n– Damit man etwas elektronisch speichern kann, wird es in eine Folge einzelner Zeichen umgewandelt. Das heißt Digitalisieren [[muddwdigi 1]]\n– Unterricht im Klassenverband ist in der Regel nicht öffentlich, darum darf Musik dort ohne Vergütung abgespielt werden [[mudmizauf 1]]\n– Bei Streamingdiensten können die Nutzungsbedingungen die Wiedergabe einschränken [[mudmizauf 1]]\nStille gehört dazu\n– Auch mit Stille wird gestaltet, nicht nur mit Musik und Geräusch [[mudtonf 1]]\n– Stille bewusst wahrzunehmen gehört zum Hören im Musikunterricht [[muaprim 106]]\nLautstärke und Gehör\n– Beim Hören mit Kopfhörern sollte die Lautstärke nicht voll aufgedreht sein [[ubaohr 1]]\n– Ab etwa 80 bis 85 dB ist das Risiko für Schwerhörigkeit erhöht, abhängig von der Dauer [[iqlae 1]]\n– Fachleute sehen ein erhöhtes Risiko, wenn jemand über Jahre mehr als eine Stunde am Tag mit mehr als der halben Lautstärke des Geräts hört [[iqlae 1]]\n– Es schützt, leiser zu machen, Abstand zu halten und den Ohren Pausen zu gönnen [[kintsch 24]]",
+  "lernvoraussetzungen": "Die Kinder singen einfache Lieder gemeinsam, lesen kurze Sätze und schreiben einen Satz auf. Wie man Musik lauter und leiser stellt, haben viele schon gesehen, nötig ist es nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein kurzes Lied nach Gehör mitsingen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen gleichmäßigen Schlag mitpatschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich zu zweit auf etwas einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: „Ton aus“ wird wie „Pause“ behandelt, das Lied bleibt im Kopf stehen."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: In der stummen Zeile werden die Kinder schneller und setzen zu früh ein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichenkarten zum Legen und Verschieben, bevor gemalt wird",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Plan mit zwei stummen Zeilen für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „So ist es gut, weil …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Lautes Singen auf wenige kurze Durchgänge begrenzen, dazwischen leise Zeilen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Lied im Liederbuch der App auf dem Gerät abspielen und mit dem Regler üben: Ton am Beginn von „Lasset uns singen“ ab, bei „Frühling“ wieder auf",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Drei Zeilen des Liedes und die Zeichen an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h8l12-10v36l-12-10h-8z'/><path d='M33 24q4.8 8 0 16'/></svg>"
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h8l12-10v36l-12-10h-8z'/><path d='M33 24q4.8 8 0 16'/><path d='M41 18q8.4 14 0 28'/><path d='M49 12q12 20 0 40'/></svg>"
+     },
+     {
+      "v": "Ton aus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h8l12-10v36l-12-10h-8z'/><path d='M36 23l18 18M54 23l-18 18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten für Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h8l12-10v36l-12-10h-8z'/><path d='M33 24q4.8 8 0 16'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h8l12-10v36l-12-10h-8z'/><path d='M33 24q4.8 8 0 16'/><path d='M41 18q8.4 14 0 28'/><path d='M49 12q12 20 0 40'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Ton aus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 24h8l12-10v36l-12-10h-8z'/><path d='M36 23l18 18M54 23l-18 18'/></svg>",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wir sind der Musikspieler\n\n1. Kuckuck, Kuckuck, ruft’s aus dem Wald.          (Zeichenkarte)\n2. Lasset uns singen, tanzen und springen.          (Zeichenkarte)\n3. Frühling, Frühling wird es nun bald.          (Zeichenkarte)\n\nPause: Das Lied wartet.\nTon aus: Das Lied läuft im Kopf weiter.\n\nUnsere Hörregel\nSo laut, dass ich mein Nachbarkind noch verstehe.\nMit Kopfhörern höre ich nie in voller Lautstärke.\n\nText: Hoffmann von Fallersleben, Melodie: Volksweise"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Pause oder Ton aus?",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Singt mit allen das Lied und gibt überraschend eines von zwei Zeichen: Faust heißt Pause, Hand auf dem Mund heißt Ton aus. Patscht nur bei „Ton aus“ lautlos weiter.\nZeigt mit offener Hand, wann es weitergeht.\nFragt: „An welchem Wort seid ihr wieder da? Warum?“",
+   "kinder": "Halten bei Pause das Lied an und singen beim nächsten Wort weiter.\nSingen bei „Ton aus“ im Kopf weiter und steigen später im Lied ein.\nErklären den Unterschied an der Stelle, an der sie wieder eingesetzt haben.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn der Einsatz nach der stummen Zeile sicher gelingt. Der direkte Wechsel macht deutlich, dass Musik in der Zeit läuft."
+  },
+  "dida": {
+   "exemplar": "Der stumm geschaltete Ton steht für jedes Abspielgerät, vom Radio bis zum Tablet. An einem kurzen Lied mit drei Zeilen lässt sich gut prüfen, ob die Musik im Kopf weiterläuft, denn der nächste Einsatz ist für alle hörbar richtig oder falsch.",
+   "gegenwart": "Kinder erleben, wie ein Film stumm geschaltet oder ein Lied angehalten wird. Manche hören auch schon mit Kopfhörern. In der Stunde entscheiden sie selbst, wie laut es klingt, und sagen, warum das für die Ohren gut ist.",
+   "zukunft": "Das Singen im Kopf hilft später beim Kanon, beim Zählen von Pausen und beim Lesen von Noten. Wer Lautstärke bewusst wählt, kann Aufnahmen beurteilen und Musik zu Bildern gestalten. Die Hörregel bleibt gültig, wenn eigene Geräte dazukommen.",
+   "struktur": "Musik verläuft in der Zeit. Pause hält diese Zeit an, Ton aus nimmt nur den Klang weg. Der gleichmäßige Schlag verbindet beides, denn an ihm merken alle, wie viel vom Lied schon vergangen ist. Die Lautstärke lässt sich unabhängig davon verändern, das Tempo bleibt gleich.",
+   "zugang": "Ein Gerät, das mitten im Lied verstummt, irritiert und belustigt. Die Frage nach dem verschwundenen Lied können alle sofort mit der eigenen Stimme untersuchen. Zeichenkarten und Patscher machen das Unhörbare sichtbar und fühlbar.",
+   "reduktion": "Es gibt nur drei Zeichen und drei Liedzeilen. Dezibel, der Bau des Ohres und die Technik des Abspielens bleiben weg. Der Flüstertest misst nichts, er liefert eine einfache Orientierung für den Alltag. Als Regel für das gemeinsame Hören im Raum genügt das, für Kopfhörer kommt ein eigener Satz hinzu.",
+   "methodik": "Zuerst singt die ganze Klasse nach Karten, dann plant jedes Paar selbst. Das naheliegende Gespräch über zu laute Musik stünde ohne eigene Erfahrung da, deshalb kommt der Flüstertest vor der Regel. Das Gerät wird nur im Einstieg gebraucht, danach ist die Klasse selbst der Musikspieler.",
+   "diff": "Alle planen drei Zeilen und schreiben eine Hörregel. Basis legt Karten, singt gemeinsam und darf die Regel abschreiben. Erweitert schreibt einen Plan mit zwei stummen Zeilen und eine eigene Regel. Entschieden wird am Einsatz bei „Frühling“: Wer dort sicher ist, geht zu Aufgabe 3.",
+   "schwierig": "Ton aus wird zur Pause: die vier Schläge lautlos zeigen und bei „Frühling“ deutlich einatmen. Laut wird zum Schreien: die Zeile einmal so singen, dass sie schön klingt, und erst dann kräftiger. Ein Paar einigt sich nicht: Jedes Kind bestimmt eine Zeile, die dritte wird ausgezählt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach einer stummen Liedzeile gemeinsam mit der Klasse an der richtigen Stelle wieder hörbar weitersingen.",
+   "Die Schülerinnen und Schüler können zu zweit mit drei Zeichen passend zu jeder Liedzeile einen Abspielplan gestalten.",
+   "Die Schülerinnen und Schüler können nach dem Flüstertest mit einem Grund eine angenehme Lautstärke für Musik auswählen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt in einem Satz eine eigene Hörregel aufschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Abspielplan",
+   "kurz": "Zu jeder Liedzeile ein Lautstärkezeichen wählen, den Plan singen und eine Hörregel aufschreiben.",
+   "s": {
+    "titel": "Unser Abspielplan",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTUwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwIDEyKSBzY2FsZSgyKScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxwYXRoIGQ9J002IDI0aDhsMTItMTB2MzZsLTEyLTEwaC04eicvPjxwYXRoIGQ9J00zMyAyNHE0LjggOCAwIDE2Jy8+PC9nPjx0ZXh0IHg9JzE0NicgeT0nODgnIGZvbnQtc2l6ZT0nMzQnPmxlaXNlPC90ZXh0PjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDMxMCAxMikgc2NhbGUoMiknIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJz48cGF0aCBkPSdNNiAyNGg4bDEyLTEwdjM2bC0xMi0xMGgtOHonLz48cGF0aCBkPSdNMzMgMjRxNC44IDggMCAxNicvPjxwYXRoIGQ9J000MSAxOHE4LjQgMTQgMCAyOCcvPjxwYXRoIGQ9J000OSAxMnExMiAyMCAwIDQwJy8+PC9nPjx0ZXh0IHg9JzQ0NicgeT0nODgnIGZvbnQtc2l6ZT0nMzQnPmxhdXQ8L3RleHQ+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoNjEwIDEyKSBzY2FsZSgyKScgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxwYXRoIGQ9J002IDI0aDhsMTItMTB2MzZsLTEyLTEwaC04eicvPjxwYXRoIGQ9J00zNiAyM2wxOCAxOE01NCAyM2wtMTggMTgnLz48L2c+PHRleHQgeD0nNzQ2JyB5PSc4OCcgZm9udC1zaXplPSczNCc+VG9uIGF1czwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.1667,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Malt in jedes Feld ein Zeichen. Einmal ist der Ton aus. Singt euren Plan.",
+     "loesung": "Zum Beispiel: leise, Ton aus, laut.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zeile im Lied",
+       "Zeichen"
+      ],
+      [
+       "1. Kuckuck, Kuckuck, ruft’s aus dem Wald.",
+       ""
+      ],
+      [
+       "2. Lasset uns singen, tanzen und springen.",
+       ""
+      ],
+      [
+       "3. Frühling, Frühling wird es nun bald.",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 15,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,48",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wie laut ist gut für deine Ohren? Schreibe deine Hörregel auf.",
+     "loesung": "Zum Beispiel: So laut, dass ich andere noch verstehe.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Macht einen zweiten Plan. Zwei Zeilen sind ohne Ton. Singt ihn.",
+     "loesung": "Zum Beispiel: laut, Ton aus, Ton aus.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zeile 1",
+       "Zeile 2",
+       "Zeile 3"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "kh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

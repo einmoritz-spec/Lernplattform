@@ -1,0 +1,665 @@
+{
+ "thema": "musik/tonleiter-dur-moll",
+ "titel": "Taler, du musst wandern: zum Nachbarn oder weiter?",
+ "kurz": "Ein Taler wandert von Ton zu Ton. Die Kinder hören, ob er zum Nachbarn geht oder einen Ton überspringt, und erfinden zu zweit einen Talerweg.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Nahe und weite Töne in einem Lied und in kurzen Tonfolgen unterscheiden und nachsingen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "Tonschritte und Tonsprünge in Melodieverläufen erkennen und imitieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob zwei Töne nah oder weit auseinander liegen, und erfinde einen Talerweg.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "nach dem Hören",
+     "inhalt": "den Abstand zweier Töne",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den genannten Stufenzahlen",
+     "erw": "nur nach Gehör, ohne Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Zahlentreppe",
+     "mass": "Stufe für Stufe",
+     "inhalt": "den Ton zwischen zwei weiten Tönen",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Klasse auf Zahlen",
+     "erw": "auch wenn zwei Töne dazwischen passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von „Taler, Taler“",
+     "mass": "mit Handzeichen",
+     "inhalt": "nahe und weite Töne",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei „Taler, Taler“ und bei „Niemand darf den“",
+     "erw": "auch bei „von der einen“ und „o wie schön“ in der Mitte des Liedes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit",
+     "mass": "mit einer nahen und einer weiten Stelle",
+     "inhalt": "einen Talerweg aus drei Tönen",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Wegkarte als Vorlage",
+     "erw": "mit einem zweiten Weg, in dem einmal zwei Stufen frei bleiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Taler geht um",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt einen Taler aus Pappe: „So hießen früher Münzen.“ Ein Kind geht in die Mitte. Alle singen „Taler, Taler, du musst wandern“, der Taler wandert hinter den Rücken von Hand zu Hand.\nLässt am Ende des Liedes raten, wer ihn hat, und spielt noch eine Runde.\nSagt: „Der Taler kann auch durch Töne wandern.“ Singt auf „la“ zweimal f, g und danach zweimal f, a: „Beide Male geht es hinauf. Was ist anders?“\nSingt es noch einmal und gibt dabei den Taler erst dem Nachbarkind, dann über ein Kind hinweg. Nennt das Ziel.",
+    "kinder": "Singen das Lied und geben den Taler heimlich weiter.\nDas Kind in der Mitte darf dreimal raten, dann wird gewechselt.\nLauschen und beschreiben mit eigenen Worten: „Das zweite Mal geht es höher.“, „Da ist mehr Platz.“\nSehen: „Jetzt hat er ein Kind übersprungen!“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Taler, Taler, du musst wandern“"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taler aus Pappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Beide Tonpaare beginnen gleich und steigen beide. Anders ist nur der Abstand, darum muss das Ohr genau dort suchen. Der Taler zeigt hinterher, was zu hören war."
+   },
+   {
+    "phase": "Wen überspringt der Taler?",
+    "min": 11,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die Zahlen 1 bis 5 in einer Reihe auf den Boden. Auf jeder Zahl steht ein Kind. Alle singen die fünf Töne auf die Zahlen, hinauf und hinunter.\nLässt den Taler von Kind 1 zu Kind 3 wandern, alle singen „eins, drei“. „Wer wurde übersprungen?“ Danach wandert er von Kind 2 zu Kind 1.\nFührt die Wörter ein: „Nachbarn sind nah. Passt jemand dazwischen, sind sie weit.“\nBildet Dreiergruppen mit je einem Taler und singt sechs Wege auf „la“, jeden zweimal. Nach jedem Weg nennt sie die Zahlen, und alle singen Stufe für Stufe nach.",
+    "kinder": "Singen „eins, zwei, drei, vier, fünf“ und zurück.\nSehen: „Zwischen 1 und 3 steht die 2.“, „Zwischen 2 und 1 steht keiner.“\nZwei Kinder sind die Töne, das dritte ist der Zwischenton. Bei „nah“ stehen die zwei dicht nebeneinander. Bei „weit“ stellt sich das dritte dazwischen, und der Taler wandert an ihm vorbei.\nPrüfen beim Nachsingen, zum Beispiel „fünf, vier, drei“, und tauschen nach zwei Wegen die Rollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlen für den Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten nah und weit"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "je Dreiergruppe 1 Taler"
+     }
+    ],
+    "kommentar": "Der Abstand wird zu einem Platz, auf dem ein Kind stehen kann oder nicht. Das Nachsingen macht den fehlenden Ton hörbar und bestätigt die Aufstellung.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bei den ersten zwei Wegen nennt die Lehrkraft die Zahlen schon vor dem Aufstellen. Die Gruppe schaut auf die Reihe am Boden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe stellt sich mit dem Rücken zur Zahlenreihe auf und entscheidet nur nach Gehör."
+     }
+    ]
+   },
+   {
+    "phase": "Nah und weit im Talerlied",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verabredet Zeichen: nah heißt Handflächen dicht übereinander, weit heißt eine Hand hoch, eine tief.\nSingt „Taler, Taler“ langsam vor, danach „Niemand darf den“. „Wo wandert er nah? Wo wandert er weit?“\nSingt mit allen das ganze Lied, das Liederbuch spielt mit. An den beiden Stellen zeigen alle das Zeichen.\nVerteilt das Blatt, klärt an Bild A die Stufen und lässt B bis D singen und ankreuzen.",
+    "kinder": "Probieren beide Zeichen aus.\nZeigen bei „Taler, Taler“ weite Hände, bei „Niemand darf den“ nahe Hände.\nSingen das Lied im Stehen mit den Zeichen.\nSingen die Wege A bis D auf Zahlen und kreuzen nah oder weit an.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Taler, Taler, du musst wandern“"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten nah und weit"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Im Lied wird jedes Wort zuerst auf demselben Ton wiederholt, dann geht es weiter. Dadurch bleibt Zeit, auf den Wechsel zu achten und das Zeichen zu zeigen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Zeichen nur bei „Taler, Taler“ und „Niemand darf den“ zeigen. Auf dem Blatt mit dem Finger prüfen, ob eine Stufe zwischen den Punkten frei ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auch in der Mitte des Liedes auf „von der einen“ und „o wie schön“ achten und das passende Zeichen finden."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Talerweg",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Macht mit einem Kind vor: auf dem Bild nacheinander drei Stufen antippen, dazu singen, dann drei Punkte malen. „Eine Stelle ist nah, eine ist weit. Erst singen, dann malen.“\nSingt zwischendurch die fünf Töne auf Zahlen, damit alle Paare sie wieder im Ohr haben.\nLässt nach 6 Minuten je zwei Paare zusammenkommen: „Singt euren Weg zweimal auf ‚la‘. Die anderen zeigen, ob zuerst nah oder zuerst weit kommt, und singen nach.“\nFragt beim Umhergehen: „Welche Stufe hat der Taler übersprungen?“",
+    "kinder": "Tippen auf dem Bild „unser Weg“ von Stufe zu Stufe und singen dazu.\nEinigen sich, malen drei Punkte und schreiben, was zuerst kommt.\nSingen einem anderen Paar den Weg vor. Dieses zeigt die Handzeichen, singt nach und vergleicht mit dem Bild.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wegkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne für die Lehrkraft"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Vorgabe „einmal nah, einmal weit“ macht aus dem Erfinden ein Rätsel mit vielen Lösungen. Weil das andere Paar nur hört, muss der Abstand in der Stimme stimmen und nicht nur auf dem Papier.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Wegkarte ziehen, den Weg darauf mit dem Finger gehen, singen und abmalen. Wer mag, ändert den letzten Ton so, dass wieder eine nahe und eine weite Stelle da sind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Dazu Aufgabe 3: einen Weg finden, in dem einmal zwei Stufen frei bleiben, und singen, was dazwischen passt."
+     }
+    ],
+    "auftrag": [
+     "11 Minuten, die letzten 5 mit einem anderen Paar",
+     "Erfindet einen Talerweg aus drei Tönen: einmal nah, einmal weit. Singt ihn und malt ihn auf.",
+     "Zu zweit, danach zwei Paare zusammen",
+     "Zahlen am Boden, Wegkarten",
+     "Fertig, wenn drei Punkte auf dem Blatt sind und ihr den Weg zweimal gleich singen könnt.",
+     "Das andere Paar zeigt nah und weit, singt nach und vergleicht mit dem Bild",
+     "Talerweg auf dem Arbeitsblatt, Aufgabe 2 und 3"
+    ]
+   },
+   {
+    "phase": "Reflexion: Der Taler besucht alle Wege",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Beginnt mit dem Lied. Danach wandert der Taler von Paar zu Paar: Wer ihn hat, singt seinen Weg einmal, die Klasse singt ihn nach.\nHält bei drei Wegen an: „Wo war es nah, wo weit? Woran habt ihr es gehört?“\nSingt zum Schluss noch einmal f, g und f, a wie am Anfang: „Erklärt mir jetzt den Unterschied.“\nLässt den Daumen zeigen: „Ich höre, ob zwei Töne nah oder weit auseinander liegen.“",
+    "kinder": "Singen zu zweit ihren Weg und antworten auf die anderen.\nZeigen die Handzeichen und begründen: „Weit, da passt noch ein Ton dazwischen.“\nErklären: „Die ersten zwei sind Nachbarn. Beim zweiten Mal wird einer übersprungen.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Taler, Taler, du musst wandern“"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taler aus Pappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten nah und weit"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Am Anfang klang das zweite Tonpaar nur irgendwie höher. Jetzt können die Kinder sagen, was dazwischen fehlt."
+   }
+  ],
+  "material": "Klasse: Klebeband für die Zahlen am Boden, Gerät mit Lautsprecher für das Liederbuch\n10 Taler aus Pappe (etwa 4 cm), ersatzweise große Knöpfe: einer für den Kreis, je Dreiergruppe einer\nJe Kind: Bleistift, Arbeitsblatt\nWenn vorhanden: Klavier oder Stabspiel mit den Tönen f, g, a, b, c, sonst die Stimme",
+  "notizen": "Plan B\n– Kein Gerät: Das Lied anstimmen, der erste Ton ist f, die Stufe 1.\n– Der Taler fällt beim Weitergeben oft herunter: Er wandert offen vor dem Körper, das Raten entfällt.\n– Klasse nicht durch drei teilbar: Eine Vierergruppe wechselt das vierte Kind nach jedem Weg ein.\n– Zeit knapp: Am Ende singt die Klasse nur jeden zweiten Weg nach.\nErwartete Ergebnisse\n– Dreierspiel: weit, nah, weit, nah, weit, nah.\n– Blatt: A und D weit, B und C nah.\n– Im Lied weit: „Taler, Taler“, „von der einen“. Nah: „Niemand darf den“, „o wie herrlich“, „o wie schön“.\n– Aufgabe 2: zum Beispiel 1, 3, 2 oder 5, 4, 2.\n– Aufgabe 3: Die weite Stelle liegt zwischen 1 und 4 oder zwischen 2 und 5, in beiden Richtungen.\nOrganisation\n– Niemand singt allein vor. Paare singen zusammen, auf Wunsch singt die Lehrkraft mit. Wer nicht singen mag, zeigt das Bild und das Handzeichen.\n– Zahlen rundum festkleben, damit niemand ausrutscht.",
+  "sachanalyse": "Von einem Ton zum nächsten\n– Beim Tonschritt folgt der benachbarte Ton der Tonleiter [[mudomtspk 1]]\n– Beim Tonsprung bleibt mindestens ein Ton dazwischen ausgelassen, das ist eine Terz oder mehr [[mudomtspk 1]]\n– Erklingt derselbe Ton mehrmals nacheinander, ist das eine Tonwiederholung [[mudomtspk 1]]\n– In Melodien der westlichen Musik sind Schritte häufiger als Sprünge und kleine Sprünge häufiger als große [[mudomtspk 1]]\nAbstände zählen\n– Die Töne einer Tonleiter werden nach ihrer Stufe gezählt [[mudomtdur 1]]\n– In der Musiklehre nennt man den Abstand zweier Töne Intervall [[mudomtint 1]]\n– Beim Abzählen gilt der Ausgangston als eins, darum heißt der Schritt Sekunde und der kleinste Sprung Terz [[mudomtint 1]]\n– Die große Terz umfasst zwei Ganztöne wie c–e, die kleine Terz einen Ganzton und einen Halbton wie a–c [[mudomtint 1]] [[mudomtdur 1]] [[mudomtmol 1]]",
+  "lernvoraussetzungen": "Hinauf und hinunter werden beim Singen unterschieden. Das Lied „Taler, Taler, du musst wandern“ ist aus den Tagen davor bekannt. Kurze Sätze werden gelesen, einzelne Wörter geschrieben. Noten und Tonnamen sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei vorgesungene Töne nachsingen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "hören, ob Töne hinauf- oder hinuntergehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich zu zweit auf eine Idee einigen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für diese Stunde eingeplant: „Weit“ könnte mit „hinunter“ verwechselt werden. Darum kommen beide Abstände in beiden Richtungen vor."
+    },
+    {
+     "t": "Für diese Stunde eingeplant: Beim Zählen könnten die beiden Töne selbst mitgezählt werden statt der freien Stufen dazwischen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wegkarten als Vorlage für Paare, denen der Anfang schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Weg mit zwei freien Stufen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satz „Da passt noch ein Ton dazwischen“ gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz im Halbkreis für die Dreiergruppen freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Taler, Taler, du musst wandern“ mit der Klasse singen, bis es alle können",
+    "tage": 3
+   },
+   {
+    "t": "10 Taler aus Pappe ausschneiden oder Knöpfe bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Zahlen, Wortkarten und Wegkarten drucken und schneiden, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Die fünf Töne und die sechs Wege aus dem Text für die Lehrkraft einmal selbst singen oder spielen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlen für den Boden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten nah und weit",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "nah",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='1.5'><path d='M14 4h46'/><text x='7' y='13' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>5</text><path d='M14 15h46'/><text x='7' y='24' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>4</text><path d='M14 26h46'/><text x='7' y='35' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>3</text><path d='M14 37h46'/><text x='7' y='46' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>2</text><path d='M14 48h46'/><text x='7' y='57' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>1</text><path d='M14 4h46v55H14zM37 4v55'/><circle cx='25.5' cy='42.5' r='4' fill='black'/><circle cx='48.5' cy='53.5' r='4' fill='black'/></g></svg>"
+     },
+     {
+      "v": "weit",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='1.5'><path d='M14 4h46'/><text x='7' y='13' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>5</text><path d='M14 15h46'/><text x='7' y='24' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>4</text><path d='M14 26h46'/><text x='7' y='35' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>3</text><path d='M14 37h46'/><text x='7' y='46' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>2</text><path d='M14 48h46'/><text x='7' y='57' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>1</text><path d='M14 4h46v55H14zM37 4v55'/><circle cx='25.5' cy='9.5' r='4' fill='black'/><circle cx='48.5' cy='31.5' r='4' fill='black'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Töne für die Lehrkraft",
+    "art": "text",
+    "text": "Die fünf Stufen, passend zum Liederbuch (F-Dur)\n1 = f     2 = g     3 = a     4 = b     5 = c\n(b liegt einen Halbton über a.)\n\nEinstieg, auf „la“, jeweils zweimal\nf, g  (1 – 2)   nah          f, a  (1 – 3)   weit\nImmer zwei gleich lange Töne und danach eine gleich lange Pause.\n\nSechs Wege für das Dreierspiel, auf „la“, jeder zweimal\n1:  5 – 3   (c, a)   weit, nachsingen: 5, 4, 3\n2:  2 – 1   (g, f)   nah\n3:  1 – 3   (f, a)   weit, nachsingen: 1, 2, 3\n4:  3 – 4   (a, b)   nah\n5:  4 – 2   (b, g)   weit, nachsingen: 4, 3, 2\n6:  5 – 4   (c, b)   nah\n\nIm Lied\nTaler, Taler:  1 1  3 3   weit\nvon der einen:  3 3  5 5   weit\no wie herrlich:  5 5  und zweimal d, der Ton über der 5   nah\no wie schön:  4 4  5   nah\nNiemand darf den:  3 3  4 4   nah\nTaler seh’n:  2 2  1   nah\n\nText\nTaler, Taler, du musst wandern\nvon der einen Hand zur ander’n.\nO wie herrlich, o wie schön.\nNiemand darf den Taler seh’n."
+   },
+   {
+    "id": "k4",
+    "name": "Wegkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4h49'/><text x='6' y='13' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>5</text><path d='M12 15h49'/><text x='6' y='24' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>4</text><path d='M12 26h49'/><text x='6' y='35' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>3</text><path d='M12 37h49'/><text x='6' y='46' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>2</text><path d='M12 48h49'/><text x='6' y='57' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>1</text><path d='M12 4h49.5v55H12zM28.5 4v55M45 4v55'/><circle cx='20.25' cy='53.5' r='4' fill='black'/><circle cx='36.75' cy='31.5' r='4' fill='black'/><circle cx='53.25' cy='42.5' r='4' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4h49'/><text x='6' y='13' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>5</text><path d='M12 15h49'/><text x='6' y='24' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>4</text><path d='M12 26h49'/><text x='6' y='35' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>3</text><path d='M12 37h49'/><text x='6' y='46' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>2</text><path d='M12 48h49'/><text x='6' y='57' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>1</text><path d='M12 4h49.5v55H12zM28.5 4v55M45 4v55'/><circle cx='20.25' cy='9.5' r='4' fill='black'/><circle cx='36.75' cy='20.5' r='4' fill='black'/><circle cx='53.25' cy='42.5' r='4' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4h49'/><text x='6' y='13' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>5</text><path d='M12 15h49'/><text x='6' y='24' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>4</text><path d='M12 26h49'/><text x='6' y='35' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>3</text><path d='M12 37h49'/><text x='6' y='46' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>2</text><path d='M12 48h49'/><text x='6' y='57' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>1</text><path d='M12 4h49.5v55H12zM28.5 4v55M45 4v55'/><circle cx='20.25' cy='31.5' r='4' fill='black'/><circle cx='36.75' cy='9.5' r='4' fill='black'/><circle cx='53.25' cy='20.5' r='4' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M12 4h49'/><text x='6' y='13' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>5</text><path d='M12 15h49'/><text x='6' y='24' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>4</text><path d='M12 26h49'/><text x='6' y='35' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>3</text><path d='M12 37h49'/><text x='6' y='46' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>2</text><path d='M12 48h49'/><text x='6' y='57' font-size='9' text-anchor='middle' fill='black' stroke='none' font-family='sans-serif'>1</text><path d='M12 4h49.5v55H12zM28.5 4v55M45 4v55'/><circle cx='20.25' cy='42.5' r='4' fill='black'/><circle cx='36.75' cy='53.5' r='4' fill='black'/><circle cx='53.25' cy='31.5' r='4' fill='black'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei passen dazwischen",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Bildet Vierergruppen und singt den Weg 5 – 2 (c, g) auf „la“ zweimal: „Wie viele überspringt der Taler diesmal?“\nSingt danach 1 – 4 (f, b), 3 – 1 (a, f) und 2 – 5 (g, c). Lässt jeden Weg auf Zahlen nachsingen.",
+   "kinder": "Zwei Kinder sind die Töne, die anderen stellen sich dazwischen, so viele, wie passen.\nSingen zur Kontrolle: „fünf, vier, drei, zwei“, und merken beim dritten Weg, dass nur eines passt.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Zahlen für den Boden"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Töne für die Lehrkraft"
+    }
+   ],
+   "kommentar": "Aus „nah oder weit“ wird „wie weit“. Lohnt sich, wenn das Dreierspiel leicht fiel. Das Ziel der Stunde ist auch ohne diesen Schritt erreicht."
+  },
+  "dida": {
+   "exemplar": "„Taler, Taler“ steht für alle Melodiestellen, an denen ein Ton ausgelassen wird, „Niemand darf den“ für die vielen, an denen es zum Nachbarn geht. Beide Stellen haben vier Silben und denselben Rhythmus. So ist der Gegensatz in einem einzigen Lied zu hören.",
+   "gegenwart": "Etwas heimlich von Hand zu Hand weiterzugeben, kennen die Kinder seit den Tagen davor aus dem Lied. Dass man jemanden dabei auslassen kann, sehen sie sofort. Neu ist, dass auch eine Melodie Töne auslässt und dass man das hören kann.",
+   "zukunft": "In Klasse 3 gehen die Kinder ganze Melodien ab und bekommen dafür die Fachwörter Schritt und Sprung. Dann hilft ihnen die Frage aus dieser Stunde, ob noch einer dazwischen passt. In Klasse 4 kommt hinzu, dass selbst Nachbartöne verschieden weit auseinander liegen können.",
+   "struktur": "Ein Abstand gehört immer zu zwei Tönen. Ob er nah oder weit ist, hängt nur davon ab, ob in der Reihe der fünf Stufen eine frei bleibt. Die Richtung und die Lautstärke ändern daran nichts, darum ist 1 – 3 ebenso weit wie 3 – 1. Ein Weg aus drei Tönen hat zwei solche Abstände.",
+   "zugang": "Der Taler macht aus einem Tonabstand eine Handlung: weitergeben oder jemanden überspringen. Zuerst ist er im Spiel versteckt, dann wandert er offen von Kind zu Kind. Die Frage, wer übersprungen wurde, lässt sich mit dem Körper beantworten: Entweder steht dort ein Kind oder nicht.",
+   "reduktion": "Unterschieden werden nur zwei Fälle, Nachbarn oder nicht. Die Wörter Tonschritt, Tonsprung und Terz fehlen, ebenso Noten und Tonnamen. Tonwiederholungen singen die Kinder im Lied mit, besprochen werden sie nicht. Dass die Stufen 3 und 4 enger beieinander liegen als die übrigen Nachbarn, bleibt weg. Die Einteilung ist trotzdem richtig, weil es nur auf ausgelassene Stufen ankommt.",
+   "methodik": "Zuerst spielen und stutzen, dann aufstellen, dann im Lied wiederfinden, zuletzt selbst erfinden. Den Abstand gleich auf dem Papier abzuzählen ginge schneller, käme aber ohne Hören aus. Dreiergruppen sind nötig, weil erst das dritte Kind den fehlenden Ton verkörpert. Für den eigenen Weg genügen zwei Kinder, so singt jedes viel.",
+   "diff": "Alle spielen das Dreierspiel, zeigen die Zeichen im Lied und haben am Ende einen Talerweg. Basis hört die Stufenzahlen vorher und wählt eine Wegkarte. Erweitert entscheidet nur nach Gehör und erfindet einen zweiten Weg mit zwei freien Stufen. Entschieden wird nach dem vierten Weg im Dreierspiel: Wer sich ohne Blick auf andere richtig aufstellt, braucht keine Wegkarte.",
+   "schwierig": "Eine Gruppe stellt sich bei Nachbartönen weit auf: den Weg auf Zahlen singen und fragen, welche Zahl dazwischen vorkam. Der gesungene Weg passt nicht zum Bild: von Stufe 1 an gemeinsam hochsingen und auf den gemalten Stufen stehen bleiben. Ein Weg hat zwei nahe Stellen und keine weite: den letzten Ton so ändern, dass eine Stufe frei bleibt, und neu singen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Dreiergruppe nach dem Hören den Abstand zweier Töne darstellen.",
+   "Die Schülerinnen und Schüler können an der Zahlentreppe Stufe für Stufe den Ton zwischen zwei weiten Tönen singen.",
+   "Die Schülerinnen und Schüler können beim Singen von „Taler, Taler“ mit Handzeichen nahe und weite Töne zeigen.",
+   "Die Schülerinnen und Schüler können zu zweit mit einer nahen und einer weiten Stelle einen Talerweg aus drei Tönen erfinden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Der Taler wandert: nah oder weit?",
+   "s": {
+    "titel": "Der Taler wandert: nah oder weit?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**nah:** Die zwei Töne sind Nachbarn.\n**weit:** Dazwischen ist Platz für einen Ton oder mehr.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Singt die Wege auf Zahlen. Nah oder weit? Kreuzt an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMTc0JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzE3NCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzIyOCcgeT0nMjgnIGZvbnQtc2l6ZT0nMzAnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5BPC90ZXh0PjxyZWN0IHg9JzE3MCcgeT0nMzgnIHdpZHRoPScxMTYnIGhlaWdodD0nMjYnIGZpbGw9JyNmMWYxZjEnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PScxNTMnIHk9JzU3Ljc2MDAwMDAwMDAwMDAwNScgZm9udC1zaXplPScyMC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz41PC90ZXh0PjxyZWN0IHg9JzE3MCcgeT0nNjQnIHdpZHRoPScxMTYnIGhlaWdodD0nMjYnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMTUzJyB5PSc4My43NicgZm9udC1zaXplPScyMC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz40PC90ZXh0PjxyZWN0IHg9JzE3MCcgeT0nOTAnIHdpZHRoPScxMTYnIGhlaWdodD0nMjYnIGZpbGw9JyNmMWYxZjEnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PScxNTMnIHk9JzEwOS43NicgZm9udC1zaXplPScyMC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz4zPC90ZXh0PjxyZWN0IHg9JzE3MCcgeT0nMTE2JyB3aWR0aD0nMTE2JyBoZWlnaHQ9JzI2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzE1MycgeT0nMTM1Ljc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjI8L3RleHQ+PHJlY3QgeD0nMTcwJyB5PScxNDInIHdpZHRoPScxMTYnIGhlaWdodD0nMjYnIGZpbGw9JyNmMWYxZjEnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PScxNTMnIHk9JzE2MS43NicgZm9udC1zaXplPScyMC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz4xPC90ZXh0PjxwYXRoIGQ9J00yMjguMCAzOHYxMzAnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48cmVjdCB4PScxNzAnIHk9JzM4JyB3aWR0aD0nMTE2JyBoZWlnaHQ9JzEzMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nMTk5LjAnIGN5PSc1MS4wJyByPSc5LjM2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzI1Ny4wJyBjeT0nMTAzLjAnIHI9JzkuMzYnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNDE4JyB5PScyOCcgZm9udC1zaXplPSczMCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkI8L3RleHQ+PHJlY3QgeD0nMzYwJyB5PSczOCcgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzM0MycgeT0nNTcuNzYwMDAwMDAwMDAwMDA1JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjU8L3RleHQ+PHJlY3QgeD0nMzYwJyB5PSc2NCcgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSczNDMnIHk9JzgzLjc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjQ8L3RleHQ+PHJlY3QgeD0nMzYwJyB5PSc5MCcgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzM0MycgeT0nMTA5Ljc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjM8L3RleHQ+PHJlY3QgeD0nMzYwJyB5PScxMTYnIHdpZHRoPScxMTYnIGhlaWdodD0nMjYnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMzQzJyB5PScxMzUuNzYnIGZvbnQtc2l6ZT0nMjAuOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MjwvdGV4dD48cmVjdCB4PSczNjAnIHk9JzE0Micgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzM0MycgeT0nMTYxLjc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjE8L3RleHQ+PHBhdGggZD0nTTQxOC4wIDM4djEzMCcgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjxyZWN0IHg9JzM2MCcgeT0nMzgnIHdpZHRoPScxMTYnIGhlaWdodD0nMTMwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSczODkuMCcgY3k9JzEyOS4wJyByPSc5LjM2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQ0Ny4wJyBjeT0nMTU1LjAnIHI9JzkuMzYnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNjA4JyB5PScyOCcgZm9udC1zaXplPSczMCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkM8L3RleHQ+PHJlY3QgeD0nNTUwJyB5PSczOCcgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzUzMycgeT0nNTcuNzYwMDAwMDAwMDAwMDA1JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjU8L3RleHQ+PHJlY3QgeD0nNTUwJyB5PSc2NCcgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1MzMnIHk9JzgzLjc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjQ8L3RleHQ+PHJlY3QgeD0nNTUwJyB5PSc5MCcgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzUzMycgeT0nMTA5Ljc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjM8L3RleHQ+PHJlY3QgeD0nNTUwJyB5PScxMTYnIHdpZHRoPScxMTYnIGhlaWdodD0nMjYnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNTMzJyB5PScxMzUuNzYnIGZvbnQtc2l6ZT0nMjAuOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MjwvdGV4dD48cmVjdCB4PSc1NTAnIHk9JzE0Micgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzUzMycgeT0nMTYxLjc2JyBmb250LXNpemU9JzIwLjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjE8L3RleHQ+PHBhdGggZD0nTTYwOC4wIDM4djEzMCcgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjxyZWN0IHg9JzU1MCcgeT0nMzgnIHdpZHRoPScxMTYnIGhlaWdodD0nMTMwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSc1NzkuMCcgY3k9JzEwMy4wJyByPSc5LjM2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYzNy4wJyBjeT0nNzcuMCcgcj0nOS4zNicgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc3OTgnIHk9JzI4JyBmb250LXNpemU9JzMwJyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+RDwvdGV4dD48cmVjdCB4PSc3NDAnIHk9JzM4JyB3aWR0aD0nMTE2JyBoZWlnaHQ9JzI2JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNzIzJyB5PSc1Ny43NjAwMDAwMDAwMDAwMDUnIGZvbnQtc2l6ZT0nMjAuOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+NTwvdGV4dD48cmVjdCB4PSc3NDAnIHk9JzY0JyB3aWR0aD0nMTE2JyBoZWlnaHQ9JzI2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzcyMycgeT0nODMuNzYnIGZvbnQtc2l6ZT0nMjAuOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+NDwvdGV4dD48cmVjdCB4PSc3NDAnIHk9JzkwJyB3aWR0aD0nMTE2JyBoZWlnaHQ9JzI2JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNzIzJyB5PScxMDkuNzYnIGZvbnQtc2l6ZT0nMjAuOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MzwvdGV4dD48cmVjdCB4PSc3NDAnIHk9JzExNicgd2lkdGg9JzExNicgaGVpZ2h0PScyNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc3MjMnIHk9JzEzNS43NicgZm9udC1zaXplPScyMC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz4yPC90ZXh0PjxyZWN0IHg9Jzc0MCcgeT0nMTQyJyB3aWR0aD0nMTE2JyBoZWlnaHQ9JzI2JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNzIzJyB5PScxNjEuNzYnIGZvbnQtc2l6ZT0nMjAuOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MTwvdGV4dD48cGF0aCBkPSdNNzk4LjAgMzh2MTMwJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHJlY3QgeD0nNzQwJyB5PSczOCcgd2lkdGg9JzExNicgaGVpZ2h0PScxMzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9Jzc2OS4wJyBjeT0nMTU1LjAnIHI9JzkuMzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODI3LjAnIGN5PScxMDMuMCcgcj0nOS4zNicgZmlsbD0nYmxhY2snLz48L3N2Zz4=",
+     "ratio": 0.1955,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "zellen": [
+      [
+       "nah",
+       "☐",
+       "☐[x]",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "weit",
+       "☐[x]",
+       "☐",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "27,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Erfindet einen Talerweg aus drei Tönen: einmal nah, einmal weit. Singt ihn und malt ihn bei „unser Weg“. Schreibt: Was kommt zuerst, was dann?",
+     "loesung": "Zum Beispiel: zuerst weit, dann nah",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Findet noch einen Weg. Einmal bleiben genau zwei Stufen frei. Malt ihn bei „noch ein Weg“.",
+     "loesung": "Weit zwischen 1 und 4 oder 2 und 5.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMjM2JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzIzNicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzI2NC41JyB5PScyOCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+dW5zZXIgV2VnPC90ZXh0PjxyZWN0IHg9JzE0MCcgeT0nNDAnIHdpZHRoPScyNDknIGhlaWdodD0nMzgnIGZpbGw9JyNmMWYxZjEnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PScxMjAnIHk9JzY4JyBmb250LXNpemU9JzI4LjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjU8L3RleHQ+PHJlY3QgeD0nMTQwJyB5PSc3OCcgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PScxMjAnIHk9JzEwNicgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz40PC90ZXh0PjxyZWN0IHg9JzE0MCcgeT0nMTE2JyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMTIwJyB5PScxNDQnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MzwvdGV4dD48cmVjdCB4PScxNDAnIHk9JzE1NCcgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PScxMjAnIHk9JzE4MicgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz4yPC90ZXh0PjxyZWN0IHg9JzE0MCcgeT0nMTkyJyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMTIwJyB5PScyMjAnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MTwvdGV4dD48cGF0aCBkPSdNMjIzIDQwdjE5ME0zMDYgNDB2MTkwJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHJlY3QgeD0nMTQwJyB5PSc0MCcgd2lkdGg9JzI0OScgaGVpZ2h0PScxOTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzY4NC41JyB5PScyOCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+bm9jaCBlaW4gV2VnPC90ZXh0PjxyZWN0IHg9JzU2MCcgeT0nNDAnIHdpZHRoPScyNDknIGhlaWdodD0nMzgnIGZpbGw9JyNmMWYxZjEnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1NDAnIHk9JzY4JyBmb250LXNpemU9JzI4LjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjU8L3RleHQ+PHJlY3QgeD0nNTYwJyB5PSc3OCcgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1NDAnIHk9JzEwNicgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz40PC90ZXh0PjxyZWN0IHg9JzU2MCcgeT0nMTE2JyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNTQwJyB5PScxNDQnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MzwvdGV4dD48cmVjdCB4PSc1NjAnIHk9JzE1NCcgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1NDAnIHk9JzE4MicgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz4yPC90ZXh0PjxyZWN0IHg9JzU2MCcgeT0nMTkyJyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNTQwJyB5PScyMjAnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MTwvdGV4dD48cGF0aCBkPSdNNjQzIDQwdjE5ME03MjYgNDB2MTkwJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHJlY3QgeD0nNTYwJyB5PSc0MCcgd2lkdGg9JzI0OScgaGVpZ2h0PScxOTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjwvc3ZnPg==",
+     "ratio": 0.2652,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMjM2JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzIzNicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzI2NC41JyB5PScyOCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZSc+enVtIEJlaXNwaWVsIHdlaXQsIG5haDwvdGV4dD48cmVjdCB4PScxNDAnIHk9JzQwJyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMTIwJyB5PSc2OCcgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz41PC90ZXh0PjxyZWN0IHg9JzE0MCcgeT0nNzgnIHdpZHRoPScyNDknIGhlaWdodD0nMzgnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMTIwJyB5PScxMDYnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+NDwvdGV4dD48cmVjdCB4PScxNDAnIHk9JzExNicgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzEyMCcgeT0nMTQ0JyBmb250LXNpemU9JzI4LjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjM8L3RleHQ+PHJlY3QgeD0nMTQwJyB5PScxNTQnIHdpZHRoPScyNDknIGhlaWdodD0nMzgnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nMTIwJyB5PScxODInIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MjwvdGV4dD48cmVjdCB4PScxNDAnIHk9JzE5Micgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nI2YxZjFmMScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjx0ZXh0IHg9JzEyMCcgeT0nMjIwJyBmb250LXNpemU9JzI4LjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjE8L3RleHQ+PHBhdGggZD0nTTIyMyA0MHYxOTBNMzA2IDQwdjE5MCcgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzEuNicvPjxyZWN0IHg9JzE0MCcgeT0nNDAnIHdpZHRoPScyNDknIGhlaWdodD0nMTkwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PScxODEuNScgY3k9JzIxMScgcj0nMTMnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjY0LjUnIGN5PScxMzUnIHI9JzEzJyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM0Ny41JyBjeT0nMTczJyByPScxMycgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc2ODQuNScgeT0nMjgnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnPnp1bSBCZWlzcGllbCAxLCA0LCA1PC90ZXh0PjxyZWN0IHg9JzU2MCcgeT0nNDAnIHdpZHRoPScyNDknIGhlaWdodD0nMzgnIGZpbGw9JyNmMWYxZjEnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1NDAnIHk9JzY4JyBmb250LXNpemU9JzI4LjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMzMzMnPjU8L3RleHQ+PHJlY3QgeD0nNTYwJyB5PSc3OCcgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1NDAnIHk9JzEwNicgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz40PC90ZXh0PjxyZWN0IHg9JzU2MCcgeT0nMTE2JyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNTQwJyB5PScxNDQnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MzwvdGV4dD48cmVjdCB4PSc1NjAnIHk9JzE1NCcgd2lkdGg9JzI0OScgaGVpZ2h0PSczOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScxLjYnLz48dGV4dCB4PSc1NDAnIHk9JzE4MicgZm9udC1zaXplPScyOC44JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMzMzJz4yPC90ZXh0PjxyZWN0IHg9JzU2MCcgeT0nMTkyJyB3aWR0aD0nMjQ5JyBoZWlnaHQ9JzM4JyBmaWxsPScjZjFmMWYxJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHRleHQgeD0nNTQwJyB5PScyMjAnIGZvbnQtc2l6ZT0nMjguOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzMzMyc+MTwvdGV4dD48cGF0aCBkPSdNNjQzIDQwdjE5ME03MjYgNDB2MTkwJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHJlY3QgeD0nNTYwJyB5PSc0MCcgd2lkdGg9JzI0OScgaGVpZ2h0PScxOTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzYwMS41JyBjeT0nMjExJyByPScxMycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2ODQuNScgY3k9Jzk3JyByPScxMycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3NjcuNScgY3k9JzU5JyByPScxMycgZmlsbD0nYmxhY2snLz48L3N2Zz4="
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

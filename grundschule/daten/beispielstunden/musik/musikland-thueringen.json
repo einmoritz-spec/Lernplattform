@@ -1,0 +1,664 @@
+{
+ "thema": "musik/musikland-thueringen",
+ "titel": "Geboren oder gearbeitet? Vier Musiker auf Klangreise",
+ "kurz": "Die Kinder ordnen Schütz, Bach, Liszt und Reger ihren Orten zu und reisen singend von Ort zu Ort, an jedem Halt wartet ein Klang.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Vier Komponisten ihren Orten in Thüringen zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "ausgewählte Komponistinnen und Komponisten ihren Wirkungsstätten zuordnen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welcher Musiker zu welchem Ort gehört und ob er dort geboren wurde oder gearbeitet hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Infotextes",
+     "mass": "richtig",
+     "inhalt": "vier Musiker ihren Orten in Thüringen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit unterstrichenen Ortsnamen im Text",
+     "erw": "mit einem Grund für den passenden Museumsort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei Bewegungen",
+     "mass": "eindeutig",
+     "inhalt": "Geburtsort und Arbeitsort",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach einem Blick auf das ausgefüllte Blatt",
+     "erw": "ohne Blatt und mit einem ganzen Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "aufeinander abgestimmt",
+     "inhalt": "einen Klang zu ihrem Musiker",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Klangkarte Schritt für Schritt",
+     "erw": "mit einer eigenen Steigerung von leise zu laut"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vier Rätsel ohne Worte",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht ohne Worte vier Szenen vor: einen langen Ton auf „a“ singen, einen kurzen Rhythmus an ein Kind weitergeben, mit den Fingern auf der Tischkante Klavier spielen, ein unsichtbares Orchester dirigieren.\nLässt jede Szene nachmachen und fragt: „Was tut dieser Musiker?“\nSagt: „Hinter jeder Szene steckt ein Mann, der wirklich gelebt hat. Alle vier haben mit Thüringen zu tun. Aber was genau haben sie hier gemacht?“\nZeigt die vier Ortsschilder und nennt das Ziel.",
+    "kinder": "Schauen zu und raten noch nicht laut.\nMachen die Szene nach und sagen: „Er singt“, „Er spielt Klavier“, „Er gibt etwas weiter“, „Er dirigiert“.\nVermuten: „Vielleicht haben sie hier gewohnt.“\nLesen die Ortsnamen: Bad Köstritz, Eisenach, Weimar, Meiningen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortsschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Tischkante als Klavier"
+     }
+    ],
+    "kommentar": "Die Bewegung kommt vor den Namen. So haben die Kinder zu jedem Musiker schon ein Bild im Körper, wenn sie von ihm lesen."
+   },
+   {
+    "phase": "Wer gehört wohin?",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest den Kasten einmal vor.\nKlärt an der ersten Zeile: „Schütz wurde in Köstritz geboren. Heute heißt der Ort auf dem Schild Bad Köstritz.“\nSagt: „Achte auf zwei Wörter: geboren und arbeitete.“\nFragt beim Herumgehen: „Welches Wort im Text verrät es dir?“",
+    "kinder": "Lesen mit und zeigen auf die Namen.\nFüllen die Tabelle in Aufgabe 1 aus.\nVergleichen zu zweit und zeigen im Text die Stelle, die es beweist.\nFinden in Aufgabe 2 zu jedem Kind den passenden Ort.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Tabelle trennt geboren und gearbeitet in zwei Spalten. Damit wird aus einer Namensliste eine Frage, die man am Text entscheiden kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1. Die vier Ortsnamen im Kasten zuerst farbig unterstreichen, dann eintragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 1 bis 3. Bei Aufgabe 3 für beide Städte einen Grund aufschreiben."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten für das Blatt, 3 Minuten zum Vergleichen",
+     "Lies, trage ein und kreuze an.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Infokasten, Ortsschilder an der Tafel",
+     "Fertig, wenn Aufgabe 1 vollständig ist.",
+     "Vergleicht zu zweit und zeigt die Stelle im Text.",
+     "Blatt „Vier Musiker und ihre Orte“"
+    ]
+   },
+   {
+    "phase": "Klänge für die Reise proben",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet vier Gruppen und gibt jeder ein Ortsschild und eine Klangkarte.\nSagt: „Euer Klang soll an euren Musiker erinnern. Ihr beginnt gemeinsam und hört gemeinsam auf.“\nHebt nach vier Minuten die Hand als Schlusszeichen und lässt jede Gruppe ihr Schild in einer Ecke aufstellen.",
+    "kinder": "Lesen die Karte und verteilen die Aufgaben.\nProben den Klang dreimal, jedes Kind macht mit.\nVerabreden, wer das Zeichen für Anfang und Ende gibt.\nStellen ihr Schild auf und kommen zurück in die Mitte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klangkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "wenn vorhanden 1 Handtrommel, sonst die Tischplatte"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für einen Musiker zuständig. Der gemeinsame Anfang und Schluss machen aus dem Geräusch eine kleine Musik.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Klang genau nach der Karte spielen, ein Kind gibt das Zeichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Klang dreimal spielen und dabei von leise nach laut steigern."
+     }
+    ]
+   },
+   {
+    "phase": "Klangreise durch Thüringen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Übt zwei Zeichen: Arme wiegen heißt „hier geboren“, Fäuste aufeinander klopfen heißt „hier gearbeitet“.\nStimmt „Das Wandern ist des Müllers Lust“ an, gesungen wird nur der Anfang, bis vor „Das muss ein schlechter Müller sein“.\nFührt die ganze Klasse singend von Schild zu Schild. Dort tritt die zuständige Gruppe vor und spielt ihren Klang.\nFragt an jedem Halt: „Wer ist das? Geboren oder gearbeitet?“ und zählt vor: „Eins, zwei, jetzt!“",
+    "kinder": "Machen die Zeichen mit und nennen die Bedeutung.\nSingen und gehen im Grundschlag von Halt zu Halt.\nHören still zu, bis der Klang zu Ende ist.\nNennen den Musiker und zeigen alle gleichzeitig wiegende Arme oder klopfende Fäuste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder, Unterwegs): „Das Wandern ist des Müllers Lust“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortsschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Reiseplan mit Lösung"
+     }
+    ],
+    "kommentar": "Alle antworten gleichzeitig mit dem Körper. So sieht die Lehrkraft auf einen Blick, wer Geburtsort und Arbeitsort noch vertauscht."
+   },
+   {
+    "phase": "Sicherung: Ein Satz für unser Schild",
+    "min": 5,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Hefteintrag"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt die vier Schilder an die Tafel.\nSagt: „Jedes Kind schreibt einen Satz über seinen Musiker auf die Rückseite des Blatts. Im Satz steht der Ort und entweder geboren oder gearbeitet.“\nLässt je Ort einen Satz vorlesen, die Klasse prüft mit dem Zeichen.",
+    "kinder": "Schreiben zum Beispiel: „Franz Liszt hat viele Jahre in Weimar gearbeitet.“\nLesen vor. Die anderen wiegen die Arme oder klopfen mit den Fäusten.\nBerichtigen, wenn Zeichen und Satz nicht zusammenpassen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzhilfen"
+     }
+    ],
+    "kommentar": "Der eigene Satz bindet Name, Ort und Verb zusammen. Er zeigt genauer als die Tabelle, ob der Unterschied angekommen ist.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Einen Satzstreifen nehmen, ergänzen und abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Sätze ohne Streifen schreiben, einen davon zu einem anderen Ort."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wohin würdest du reisen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welcher Klang hat dir geholfen, dir einen Musiker zu merken?“\nFragt: „An allen vier Orten gibt es ein Museum oder eine Sammlung. Wohin würdest du fahren und was würdest du dort fragen?“\nSpielt zum Schluss zwei Szenen vom Anfang noch einmal stumm vor.\nLässt mit dem Daumen einschätzen: „Ich kann zu jedem Ort einen Musiker nennen.“",
+    "kinder": "Nennen einen Klang und den Musiker dazu.\nAntworten zum Beispiel: „Nach Weimar. Ich würde fragen, wie Liszt unterrichtet hat.“\nRufen jetzt Namen und Ort dazu.\nZeigen mit dem Daumen, wie sicher sie sind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortsschilder"
+     }
+    ],
+    "kommentar": "Die stummen Szenen vom Anfang kommen wieder. Jetzt können die Kinder sie benennen und merken selbst, was sie dazugelernt haben."
+   }
+  ],
+  "material": "4 Ortsschilder, 4 Klangkarten, Satzhilfen (gedruckt)\nJe Kind: 1 Blatt, Stift, Buntstift\nFreier Weg durch den Raum oder Flur mit vier Ecken\nWenn vorhanden: 1 Handtrommel, sonst Tischplatte und Hände\nEine Karte von Thüringen, wenn sie im Raum hängt",
+  "notizen": "Plan B\n– Kein Gerät für das Liederbuch: Die Lehrkraft singt den Liedanfang vor, die Klasse singt nach.\n– Kein Platz zum Gehen: Die Klasse bleibt stehen, singt auf der Stelle gehend, die Gruppen spielen von ihren Tischen aus.\n– Zeit knapp: Aufgabe 2 mündlich, geschrieben wird nur ein Satz je Gruppe.\nErwartete Ergebnisse\n– Bad Köstritz, Schütz, geboren. Eisenach, Bach, geboren. Weimar, Liszt, gearbeitet. Meiningen, Reger, gearbeitet.\n– Sagt ein Kind „Bach passt auch zu Weimar“, hat es recht. Er hat dort gearbeitet. Das steht nicht auf dem Blatt und wird gelobt.\nOrganisation\n– Das Schild Weimar steht an einem Tisch, den die Gruppe zum Klavierspielen braucht.\n– Auf der Klangreise gilt: Wer ankommt, bleibt still, bis der Klang vorbei ist.\n– Ein Museumsbesuch gehört nicht zur Stunde. Wer ihn plant, fragt Öffnungszeiten, Führungen und Kosten vorher selbst an.",
+  "sachanalyse": "Geboren in Thüringen\n– Heinrich Schütz wurde 1585 in Köstritz geboren und starb 1672 in Dresden [[mudsaebsz 1]]\n– Schütz fiel als Junge durch seine Stimme auf und kam als Chorknabe an den Hof des Landgrafen Moritz von Hessen-Kassel [[mudndbsz 662–664]]\n– Seit 1615 wirkte er am Hof des Kurfürsten von Sachsen in Dresden und wurde dort Hofkapellmeister [[mudndbsz 662–664]]\n– Johann Sebastian Bach wurde 1685 in Eisenach geboren und arbeitete in Arnstadt, Mühlhausen und Weimar [[mudndbach 485–488]]\n– Veit Bach, der Stammvater der Familie, ließ sich wahrscheinlich um 1600 in Wechmar nieder [[mudbmag 6]]\nGearbeitet in Thüringen\n– Franz Liszt lebte von 1848 bis 1861 als Hofkapellmeister in Weimar [[mudkls 1]]\n– Von 1869 bis zu seinem Tod kam Liszt wieder nach Weimar und unterrichtete dort junge Pianisten [[mudkls 1]]\n– Max Reger leitete die Meininger Hofkapelle von 1911 bis 1914 [[mudndreg 261–263]]\n– In Meiningen leitete Johann Ludwig Bach, ein Verwandter Johann Sebastian Bachs, von 1711 bis 1731 die Hofkapelle [[mudmeinhk 1]]\nOrte zum Besuchen\n– Mehrere Museen in Thüringen bewahren den Nachlass bedeutender Musikerpersönlichkeiten (Stand: Dezember 2026) [[mudmizmus 1]]\n– Dazu gehören das Heinrich-Schütz-Haus in Bad Köstritz, das Bachhaus in Eisenach, das Liszt-Haus in Weimar und die Sammlung Musikgeschichte mit Max-Reger-Archiv in Meiningen [[mudmizmus 1]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte und füllen einfache Tabellen aus. Sie können einen Grundschlag gehen und auf ein Zeichen gemeinsam beginnen. Die vier Musiker müssen nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem kurzen Text eine Angabe entnehmen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Thüringen als das eigene Bundesland nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe auf ein Zeichen gemeinsam beginnen und aufhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geplant wird mit der Schwierigkeit, dass Kinder einem Musiker nur einen Ort zutrauen und Geburtsort und Arbeitsort gleichsetzen."
+    },
+    {
+     "t": "Vier fremde Namen auf einmal können zu viel sein. Darum ist jeder Name an eine Bewegung geknüpft."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ortsnamen im Text unterstreichen, Satzstreifen und Klangkarte mit festen Schritten",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Städte zu Schütz abwägen, Klang steigern und zweiter Satz ohne Streifen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter „geboren“ und „gearbeitet“ immer zusammen mit dem Zeichen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ortsschilder vor der Stunde bereitlegen, Laufweg frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Nur bei einem geplanten Museumsbesuch: im gewählten Haus Öffnungszeiten, Angebote für Klasse 3, Kosten und freie Termine anfragen",
+    "tage": 28
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Ortsschilder, Klangkarten und Satzhilfen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Den Anfang von „Das Wandern ist des Müllers Lust“ im Liederbuch anhören und eine bequeme Tonart einstellen",
+    "tage": 1
+   },
+   {
+    "t": "Laufweg mit vier Ecken frei räumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ortsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bad Köstritz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eisenach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weimar",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meiningen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Klangkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Heinrich Schütz\nEr sang als Junge im Chor. Singt alle einen langen Ton auf „a“. Ein Kind zeigt Anfang und Schluss.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Johann Sebastian Bach\nAuch Verwandte waren Musiker. Klatscht „ta ta ti-ti ta“ einzeln nacheinander, dann alle zusammen.",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Franz Liszt\nEr gab Klavierstunden. Ein Kind trippelt mit den Fingern auf den Tisch, die anderen machen es nach.",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Max Reger\nEr leitete ein Orchester. Ein Kind dirigiert. Die anderen patschen leise bei kleinen, laut bei großen Bewegungen.",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Reiseplan mit Lösung",
+    "art": "text",
+    "text": "Halt 1: Bad Köstritz\nKlang: langer Ton auf „a“\nHeinrich Schütz, hier geboren (Arme wiegen)\n\nHalt 2: Eisenach\nKlang: „ta ta ti-ti ta“ geht durch die Gruppe\nJohann Sebastian Bach, hier geboren (Arme wiegen)\n\nHalt 3: Weimar\nKlang: Finger auf dem Tisch\nFranz Liszt, hier gearbeitet (Fäuste klopfen)\n\nHalt 4: Meiningen\nKlang: dirigiertes Patschen, leise und laut\nMax Reger, hier gearbeitet (Fäuste klopfen)\n\nZwischen den Halten: Liedanfang singen und im Grundschlag gehen"
+   },
+   {
+    "id": "k4",
+    "name": "Satzhilfen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "… wurde in … geboren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "… hat in … gearbeitet.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rätsel: Noch ein Bach",
+    "art": "text",
+    "text": "Es gab noch einen Musiker mit dem Namen Bach.\nEr hieß Johann Ludwig Bach und war mit Johann Sebastian Bach verwandt.\nVon 1711 bis 1731 leitete er die Hofkapelle in Meiningen.\nEine Hofkapelle sind die Musiker an einem Hof.\n\nLösung: Er gehört auf die Klangreise nach Meiningen, zu „gearbeitet“. Er leitete die Hofkapelle 20 Jahre lang. Er stand vor Musikern wie später Max Reger."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Noch ein Bach",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Vorlesen",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Liest das Rätsel ohne die Lösung vor und fragt: „An welchem Halt steigt dieser Bach ein? Welches Zeichen passt?“\nBittet jedes Paar, einen Klang zu erfinden, der seinen Verwandten und seinen Beruf hörbar macht.",
+   "kinder": "Antworten: „In Meiningen, er hat dort gearbeitet.“\nVerbinden zum Beispiel den Rhythmus der Bach-Gruppe mit dem Dirigieren der Reger-Gruppe.\nSpielen zwei oder drei Klänge vor.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Rätsel: Noch ein Bach"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Unterscheidung auf einen neuen Musiker an und verbinden zwei bekannte Klänge. Lohnt sich, wenn auf der Klangreise fast alle Zeichen richtig waren."
+  },
+  "dida": {
+   "gegenwart": "Orte wie Weimar oder Eisenach hören die Kinder in Nachrichten, auf Ausflügen oder von Verwandten. Dass dort Menschen gelebt haben, deren Beruf Musik war, ist für viele neu. Eigene Erfahrungen mit Chor, Klavierstunde oder Orchester liefern die Brücke, die Aufgabe 2 auf dem Blatt aufgreift.",
+   "zukunft": "Wer vier Namen mit Orten verbindet, hat Anker für spätere Begegnungen mit Komponisten und ihrer Musik. Die Frage „geboren oder gearbeitet?“ hilft bei jedem weiteren Lebenslauf, auch bei Dichtern oder Erfindern.",
+   "struktur": "Zwischen Mensch und Ort gibt es hier zwei Beziehungen: Jemand kommt dort zur Welt oder jemand übt dort seinen Beruf aus. Bei Schütz fallen beide auseinander, er wurde in Köstritz geboren und wirkte in Dresden. Liszt und Reger stehen auf dem Blatt für die Arbeit an einem Ort.",
+   "exemplar": "Die vier Musiker stehen für die vielen, die mit Thüringen verbunden sind. Schütz und Bach vertreten den Geburtsort, Liszt und Reger den Arbeitsort. Mit Chor, Musikerfamilie, Klavierunterricht und Orchesterleitung kommen außerdem vier Arten vor, mit Musik zu leben.",
+   "zugang": "Stumme Szenen machen neugierig, bevor ein Name fällt. Jeder Musiker bekommt einen Klang, jede der zwei Beziehungen eine Bewegung. So kommen auch Kinder zum Zug, denen Lesen schwerfällt, und das Blatt wird zur Auflösung eines Rätsels.",
+   "reduktion": "Weggelassen sind Jahreszahlen, Werke und weitere Stationen, etwa Bachs Arbeit in Arnstadt, Mühlhausen und Weimar. Das Blatt nennt je Musiker nur, was für die Zuordnung nötig ist. Richtig bleibt das, weil nirgends behauptet wird, ein Musiker gehöre nur zu einem Ort. Die Klänge sind Merkhilfen und keine Musik der vier Komponisten.",
+   "methodik": "Erst kommt das Blatt, dann die Reise, damit die Bewegung an den Halten eine überlegte Antwort ist und kein Raten. Ein Vortrag zu vier Lebensläufen läge nahe, ließe die Klasse aber nur zuhören. Jede Gruppe übernimmt einen Musiker und tritt nur an ihrem Halt vor, so reisen alle mit. Eine Aufnahme ist nicht nötig, alles klingt live.",
+   "diff": "Alle füllen Aufgabe 1 aus, spielen einen Klang und schreiben einen Satz. Basis hat unterstrichene Ortsnamen, die Klangkarte und Satzstreifen in der Hand. Erweitert bearbeitet Aufgabe 3, steigert den Klang und schreibt zwei Sätze frei. Ausschlaggebend ist die zweite Tabellenzeile: Wer dort den Ort im Text nicht findet, beginnt mit dem Unterstreichen.",
+   "schwierig": "Ein Kind zeigt bei Schütz die klopfenden Fäuste, weil er laut Text in Dresden arbeitete: auf das Schild zeigen und fragen, was in Bad Köstritz geschah. Die Klangreise wird laut: weitergesungen wird erst, wenn alle stehen und die Gruppe das Schlusszeichen gegeben hat. Der Klang wird mit dem Ort verwechselt, etwa Chor und Köstritz: klären, dass der Klang zum Menschen gehört und das Zeichen zum Ort."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe des Infotextes richtig vier Musiker ihren Orten in Thüringen zuordnen.",
+   "Die Schülerinnen und Schüler können mit zwei Bewegungen eindeutig Geburtsort und Arbeitsort unterscheiden.",
+   "Die Schülerinnen und Schüler können in der Gruppe aufeinander abgestimmt einen Klang zu ihrem Musiker gestalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "von": "ab:musik/musikland-thueringen#k3",
+   "name": "Vier Musiker und ihre Orte in Thüringen",
+   "s": {
+    "titel": "Vier Musiker und ihre Orte",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Heinrich Schütz** wurde in Köstritz geboren. Als Junge sang er im Chor an einem Hof. Später arbeitete er viele Jahre in Dresden.\n**Johann Sebastian Bach** wurde in Eisenach geboren. Auch Verwandte waren Musiker.\n**Franz Liszt** arbeitete viele Jahre in Weimar. Er gab Klavierstunden.\n**Max Reger** leitete drei Jahre lang das Orchester in Meiningen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wer passt zum Ort? Was geschah dort? Trage ein und kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "Musiker",
+       "hier geboren",
+       "hier gearbeitet"
+      ],
+      [
+       "Bad Köstritz",
+       "Heinrich Schütz",
+       "☒",
+       "☐"
+      ],
+      [
+       "Eisenach",
+       "[Johann Sebastian Bach]",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Meiningen",
+       "[Max Reger]",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Weimar",
+       "[Franz Liszt]",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32,0,34,38",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "An jedem Ort gibt es ein Museum oder eine Sammlung. Wohin fährt das Kind?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Mila: „Ich habe Klavierstunden. Wer gab früher welche?“",
+       "[Weimar]"
+      ],
+      [
+       "Emil: „Ich singe im Chor. Welcher Junge tat das auch?“",
+       "[Bad Köstritz]"
+      ],
+      [
+       "Ida: „Meine Verwandten sind Musiker. Bei wem war das so?“",
+       "[Eisenach]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,40",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zu welcher Stadt passt Schütz besser? Finde Gründe.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Für Dresden:",
+       "[Dort arbeitete er viele Jahre.]"
+      ],
+      [
+       "Für Bad Köstritz:",
+       "[Dort wurde er geboren.]"
+      ],
+      [
+       "Ich meine:",
+       "[Zum Beispiel: Er gehört zu beiden Städten.]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "42,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

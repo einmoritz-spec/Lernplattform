@@ -1,0 +1,435 @@
+{
+ "thema": "musik/musikland-thueringen",
+ "titel": "Häschen, Kuchen, Rennsteig: Welche Lieder kommen von hier?",
+ "kurz": "Die Kinder singen zwei alte Kinderlieder, verfolgen die Spuren von vier Liedern nach Thüringen und gestalten ein Programm mit Ansagen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kinder- und Volkslieder aus Thüringen singen und ihre Herkunft beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "Kinder- und Volkslieder als Teil des musikalischen Kulturguts erkennen, z. B. das Rennsteiglied, die Nationalhymne (BNE) (BO) (DB)"
+   }
+  },
+  "kinderziel": "Heute singe ich alte Lieder und kann ansagen, was sie mit Thüringen zu tun haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit passenden Bewegungen",
+     "mass": "sicher im Text",
+     "inhalt": "zwei Kinderlieder",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Patschen im Grundschlag",
+     "erw": "mit einer Begleitung aus Patschen und zweimal Klatschen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe einer Spurenkarte",
+     "mass": "vollständig in drei Zeilen",
+     "inhalt": "die Herkunft eines Liedes im Liedpass",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit unterstrichenen Namen und Orten auf der Karte",
+     "erw": "mit einer Frage, die auf der Karte offen bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer kurzen Ansage",
+     "mass": "laut und deutlich",
+     "inhalt": "die Verbindung eines Liedes zu Thüringen",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen der Ansagekarte",
+     "erw": "frei gesprochen und mit einem Vergleich zu einem zweiten Lied"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Summrätsel",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Summt den Anfang von „Backe, backe Kuchen“, danach den Anfang von „Häschen in der Grube“.\nSagt: „Nicht reinrufen. Wer das Lied kennt, macht die Bewegung dazu.“\nLässt auflösen und fragt: „Von wem habt ihr diese Lieder gelernt?“\nStellt die Frage der Stunde: „Beide Lieder haben eine Spur nach Thüringen. Welche?“",
+    "kinder": "Hören genau hin und machen leise mit: Teig klatschen oder sich klein machen.\nNennen die Lieder.\nErzählen von Kindergarten, Eltern oder Großeltern.\nVermuten: „Vielleicht hat sie jemand von hier erfunden.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Backe, backe Kuchen“ und „Häschen in der Grube“"
+     }
+    ],
+    "kommentar": "Beim Summen fehlt der Text, die Kinder müssen auf die Melodie achten. Bekannte Lieder geben Sicherheit, die Frage nach der Herkunft macht sie wieder neu."
+   },
+   {
+    "phase": "Wir singen für die Kleinen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Stellt euch vor, Klasse 1 hört zu. Die Kleinen singen mit, wenn ihr deutlich singt.“\nGibt den Anfangston aus dem Liederbuch und singt mit der Klasse „Häschen in der Grube“ mit Hocken und Hüpfen.\nÜbt „Backe, backe Kuchen“ Zeile für Zeile.\nMacht zwei Begleitungen vor: auf jeden Schlag patschen oder „patsch, klatsch-klatsch“ in jedem 2/4-Takt.",
+    "kinder": "Singen aufrecht im Stehen.\nHocken beim Schlafen und hüpfen bei „Häschen hüpf!“ dreimal.\nSingen nach und zeigen beim Text die Zutaten an den Fingern.\nSuchen sich eine der zwei Begleitungen aus und halten sie durch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Backe, backe Kuchen“ und „Häschen in der Grube“"
+     },
+     {
+      "typ": "frei",
+      "name": "Hände und Oberschenkel, wenn vorhanden 2 Handtrommeln"
+     }
+    ],
+    "kommentar": "Die gedachten jüngeren Zuhörer geben Drittklässlern einen Grund, einfache Lieder ernsthaft gut zu singen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Singen und auf jeden Schlag patschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Singen und „patsch, klatsch-klatsch“ spielen: ein Schlag lang patschen, im nächsten Schlag zweimal klatschen."
+     }
+    ]
+   },
+   {
+    "phase": "Liedspuren lesen",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Recherche",
+     "Hefteintrag"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar eine von vier Spurenkarten, jedes Lied kommt mehrmals vor.\nZeichnet den Liedpass mit drei Zeilen an die Tafel: Wer? Wo oder woher? Was sagt die Karte nicht?\nErklärt: „Volksweise heißt hier: Im Liederbuch steht kein Name.“\nSagt zum Rennsteiglied: „Dieses Lied nennen wir heute nur. Gesungen wird es in dieser Stunde nicht.“",
+    "kinder": "Lesen die Karte zu zweit und unterstreichen Namen und Orte.\nÜbertragen den Liedpass in das Heft und füllen ihn aus.\nFragen nach, wenn etwas auf der Karte fehlt.\nVergleichen mit einem Paar, das dasselbe Lied hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spurenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Liedpass mit Lösung"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier Lieder haben vier verschiedene Spuren. Die Zeile „Was sagt die Karte nicht?“ macht offene Stellen sichtbar, statt sie zu überdecken.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karte zu „Häschen in der Grube“ oder „Backe, backe Kuchen“. Beide Lieder wurden gerade gesungen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karte zu „O du fröhliche“ oder zum Rennsteiglied, dazu eine eigene Frage in die dritte Zeile."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten, dann 3 Minuten vergleichen",
+     "Lest die Karte und füllt den Liedpass aus.",
+     "Mit dem Nachbarkind, dann mit einem zweiten Paar",
+     "Unterstreichen, Tafelbild",
+     "Fertig, wenn alle drei Zeilen gefüllt sind.",
+     "Vergleicht mit einem Paar mit demselben Lied.",
+     "Liedpass im Heft"
+    ]
+   },
+   {
+    "phase": "Unser Programm: Lieder von hier",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Setzt alle Paare mit demselben Lied zusammen und gibt drei Minuten für eine Ansage aus zwei bis drei Sätzen.\nRuft die vier Gruppen auf: „O du fröhliche“, Rennsteiglied, „Häschen in der Grube“, „Backe, backe Kuchen“.\nLässt die beiden letzten Lieder nach der Ansage von allen singen.\nFragt nach jeder Ansage: „Welche Spur führt nach Thüringen?“",
+    "kinder": "Einigen sich auf zwei Sprechkinder und üben die Ansage halblaut.\nSagen an: „Das nächste Lied …“\nSingen nach der Ansage mit Bewegungen und Begleitung.\nNennen die Spur: ein Mensch, ein Ort oder eine Angabe im Liederbuch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ansagekarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Backe, backe Kuchen“ und „Häschen in der Grube“"
+     }
+    ],
+    "kommentar": "Die Ansage bindet das Gelesene an das Singen. Wer ansagt, muss auswählen, was Zuhörende wirklich wissen sollen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Ansagekarte sprechen, ein Kind hält den Liedpass."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Frei sprechen und sagen, worin sich die Spur von einem anderen Lied unterscheidet."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann gehört ein Lied zu uns?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Vier Lieder, vier Spuren: Was macht ein Lied zu einem Lied aus Thüringen?“\nFragt weiter: „Darf man es auch anderswo singen?“\nLässt einen Merksatz unter den Liedpass schreiben: „… hat eine Spur nach Thüringen, weil …“\nDaumenprobe: „Ich kann zu einem Lied sagen, was es mit Thüringen zu tun hat.“",
+    "kinder": "Antworten: „Jemand hat es hier geschrieben“, „Es wurde hier zuerst gespielt“, „Im Liederbuch steht Thüringen“.\nMeinen: „Ja, Lieder kann man mitnehmen.“\nSchreiben den Satz zu ihrem Lied.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Liedpass mit Lösung"
+     },
+     {
+      "typ": "frei",
+      "name": "Heft"
+     }
+    ],
+    "kommentar": "Die Antworten zeigen, dass Herkunft Verschiedenes bedeuten kann. Der Merksatz sichert für jedes Kind ein Beispiel."
+   }
+  ],
+  "material": "Je Paar: 1 Spurenkarte\nJe Kind: Heft und Stift\nWenn vorhanden: 2 Handtrommeln, sonst Oberschenkel und Hände\nEin Gerät für das Liederbuch, wenn vorhanden",
+  "notizen": "Plan B\n– Kein Gerät: Beide Lieder summt und singt die Lehrkraft vor. Die Anfänge vorher mit dem Liederbuch oder einem Instrument üben.\n– Viele kennen die Lieder nicht: „Backe, backe Kuchen“ nur bis zu den sieben Sachen singen, den Rest spricht die Lehrkraft.\n– Zeit knapp: Je Lied nur eine Ansage aus einem Satz.\nErwartete Ergebnisse\n– Verschiedene Spuren: ein Mensch, der hier wirkte (Fröbel, Falk), ein Ort der ersten Aufführung (Hirschbach), eine Angabe im Liederbuch (Volksweise aus Sachsen und Thüringen).\n– Offen bleiben darf: Wer hat sich „Backe, backe Kuchen“ ausgedacht?\nOrganisation\n– Vom Rennsteiglied werden weder Text noch Noten ausgeteilt. Kennt ein Kind das Lied, erzählt es davon.\n– Soll das Programm wirklich vor Klasse 1 klingen, den Termin vorher absprechen.",
+  "sachanalyse": "Lieder und ihre Spuren\n– Johannes Daniel Falk schrieb in Weimar die erste Strophe des Liedes „O du fröhliche“ [[mudweiwei 1]]\n– Ein reines Weihnachtslied wurde es erst später mit weiteren Strophen, die ein Gehilfe Falks aufschrieb [[mudweiwei 1]]\n– Das Rennsteiglied stammt von Herbert Roth und Karl Müller [[mudrenn 1]]\n– Es wurde am 15. April 1951 in Hirschbach bei Suhl uraufgeführt, beim ersten öffentlichen Auftritt der Instrumentalgruppe von Herbert Roth [[mudrenn 1]]\n– Den Text des Rennsteiglieds schrieb Karl Müller, ein Freund von Herbert Roth [[mudroth 1]]\nMenschen dahinter\n– Falk (1768–1826) lebte seit 1797 in Weimar und führte dort ein Rettungshaus für obdachlose und elternlose Kinder [[mudfalk 1]]\n– Friedrich Fröbel gründete 1816 in Griesheim bei Arnstadt eine Schule und verlegte sie ein Jahr später nach Keilhau [[mudndfroe 643–644]]\n– Er sammelte volkstümliche Reime und deutete sie pädagogisch, seine „Mutter- und Koselieder“ erschienen 1844 [[mudndfroe 643–644]]\n– Aus Fröbels Bemühungen um die frühe Kindheit ging der Kindergarten hervor [[mudndfroe 643–644]]\n– Herbert Roth wurde 1926 in Suhl geboren und starb 1983 [[mudroth 1]]",
+  "lernvoraussetzungen": "Die Kinder singen gern gemeinsam und halten einen Grundschlag. Sie lesen kurze Texte zu zweit und übertragen eine kleine Tabelle in das Heft. Die beiden Kinderlieder werden in der Stunde aufgefrischt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Grundschlag beim Singen durchhalten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Namen und Orte in einem kurzen Text finden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vor der Klasse zwei Sätze sprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Einzelne Kinder könnten die Lieder als zu klein für Klasse 3 empfinden. Die Aufgabe, für Jüngere zu singen, fängt das auf."
+    },
+    {
+     "t": "Geplant wird mit der Annahme, dass nicht alle bei einem Lied an einen Menschen denken, der es geschrieben hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten zu den gesungenen Liedern, Unterstreichen und Ansagekarte",
+     "art": "diff"
+    },
+    {
+     "t": "Karten zu den nur genannten Liedern, eigene Frage und freie Ansage",
+     "art": "diff"
+    },
+    {
+     "t": "Das Wort „Volksweise“ gemeinsam klären und an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Paare mit gleichem Lied sitzen nah beieinander, damit die Gruppen schnell entstehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bei einem echten Auftritt: mit der Lehrkraft einer ersten Klasse Termin und Raum absprechen",
+    "tage": 7
+   },
+   {
+    "t": "Beide Lieder im Liederbuch anhören, Tonart einstellen und die Anfänge summen üben",
+    "tage": 1
+   },
+   {
+    "t": "Spurenkarten viermal (bis 32 Kinder), Ansagekarten viermal drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spurenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Häschen in der Grube\nIm Liederbuch steht: Text von Friedrich Fröbel, Melodie von Karl Enslin. Fröbel gründete 1816 in Griesheim bei Arnstadt eine Schule. Er sammelte Reime.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Backe, backe Kuchen\nIm Liederbuch steht: Volksweise aus Sachsen und Thüringen, 19. Jahrhundert. Das sind die Jahre von 1801 bis 1900. Ein Name steht dort nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "O du fröhliche\nJohannes Falk lebte in Weimar. Er half dort Kindern ohne Eltern. In Weimar schrieb er die erste Strophe. Weitere Strophen kamen später dazu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Rennsteiglied\nEs ist von Herbert Roth und Karl Müller. Müller schrieb den Text. Am 15. April 1951 erklang es zum ersten Mal vor Publikum, in Hirschbach bei Suhl.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild: Liedpass mit Lösung",
+    "art": "text",
+    "text": "Liedpass\nWer?     Wo oder woher?     Was sagt die Karte nicht?\n\nLösung für die Lehrkraft\nHäschen in der Grube: Fröbel (Text), Enslin (Melodie). Fröbels Schule in Griesheim bei Arnstadt. Offen: Wo schrieb er den Text?\nBacke, backe Kuchen: kein Name. Aus Sachsen und Thüringen. Offen: Wer hat es sich ausgedacht?\nO du fröhliche: Falk (erste Strophe). Weimar. Offen: Von wem ist die Melodie?\nRennsteiglied: Roth und Müller. Hirschbach bei Suhl. Offen: Wie viele Menschen hörten zu?\n\nMerksatz\n… hat eine Spur nach Thüringen, weil …"
+   },
+   {
+    "id": "k3",
+    "name": "Ansagekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Liebe Gäste, das nächste Lied heißt …\nSeine Spur führt nach Thüringen, weil …\nAuf unserer Karte steht nicht, …",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sammeln wie Fröbel",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Partnerinterview",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Erzählt: „Fröbel hat Reime gesammelt. Heute sammelt ihr.“\nStellt die drei Interviewfragen: „Welchen Reim oder welches Lied kannst du auswendig? Von wem hast du es? In welcher Sprache ist es?“\nLässt zwei oder drei Fundstücke vorsprechen oder vorsingen.",
+   "kinder": "Befragen sich gegenseitig und notieren Titel und Person im Heft.\nStellen das Fundstück des Partnerkindes vor: „Amira kann einen Reim von ihrer Oma.“\nSprechen oder singen mit, wenn sie es kennen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft und Stift"
+    }
+   ],
+   "kommentar": "Die Kinder fragen nach der Herkunft eigener Lieder und übertragen den Liedpass auf ihre Familie. Auch Lieder in anderen Sprachen bekommen Platz. Lohnt sich, wenn die Ansagen rasch sitzen."
+  },
+  "dida": {
+   "gegenwart": "„Backe, backe Kuchen“ und „Häschen in der Grube“ gehören für viele zur Zeit im Kindergarten oder zu Hause. In Klasse 3 sind die Kinder alt genug, solche Lieder an Jüngere weiterzugeben. Woher sie stammen, hat dabei meist noch niemand gefragt.",
+   "zukunft": "Angaben wie „Text“, „Melodie“ und „Volksweise“ stehen bei fast jedem Lied. Wer sie lesen kann, findet sich in Liederbüchern zurecht und versteht später leichter, dass Musik jemandem gehören kann.",
+   "struktur": "Ein Lied besteht aus Text und Melodie, und beide können von verschiedenen Menschen stammen. Die Verbindung zu einem Land entsteht auf verschiedene Weise: durch einen Menschen, der dort wirkte, durch den Ort der ersten Aufführung oder durch eine überlieferte Angabe ohne Namen.",
+   "exemplar": "Die vier Lieder sind so gewählt, dass jedes eine andere Art von Spur zeigt. Sie stehen damit für die Frage, wie Lieder überhaupt zu einem Ort kommen. Dieselben drei Zeilen des Liedpasses passen auf jedes andere Lied.",
+   "zugang": "Am Anfang steht nur eine gesummte Melodie, die im Körper Bewegungen weckt. Danach bekommen die Kinder die Rolle der Großen, die für Kleine singen. Die Spurenkarten sind kurz genug, um sie zu zweit in wenigen Minuten auszuwerten.",
+   "reduktion": "Fröbels Kindergarten, Falks Rettungshaus und die Lebensdaten kommen höchstens in einem Satz vor. Dass spätere Strophen „O du fröhliche“ zum Weihnachtslied machten, bleibt bei der Lehrkraft. „Volksweise“ wird vereinfacht als „im Liederbuch steht kein Name“ erklärt. Das stimmt für dieses Lied und reicht für den Liedpass. Das Rennsteiglied wird genannt und nicht gesungen.",
+   "methodik": "Gesungen wird vor dem Lesen, damit die Karten von etwas handeln, das gerade geklungen hat. Naheliegend wäre, alle vier Karten von allen lesen zu lassen. Das kostet Singzeit, darum hat jedes Paar ein Lied und hört die übrigen als Ansage. Das Liederbuch hilft mit Anfangston und Begleitung, die Stimme genügt aber.",
+   "diff": "Alle singen, füllen einen Liedpass aus und wirken an einer Ansage mit. Basis arbeitet mit einem gesungenen Lied, Grundschlag und Ansagekarte. Erweitert übernimmt ein nur genanntes Lied, eine eigene Frage und die freie Ansage. Beim Begleiten zeigt sich, wer wechselt: Wer den Text verliert, geht zum einfachen Patschen zurück.",
+   "schwierig": "Kinder albern bei „Häschen hüpf!“: das Hüpfen auf drei leise Sprünge am Platz begrenzen. In der Zeile „Was sagt die Karte nicht?“ steht nichts: fragen, was Klasse 1 wohl wissen will. Ein Kind sagt, das Lied gehöre dann nur Thüringen: an Lieder erinnern, die es selbst aus anderen Orten oder Sprachen kennt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit passenden Bewegungen sicher im Text zwei Kinderlieder singen.",
+   "Die Schülerinnen und Schüler können mit Hilfe einer Spurenkarte vollständig in drei Zeilen die Herkunft eines Liedes im Liedpass festhalten.",
+   "Die Schülerinnen und Schüler können in einer kurzen Ansage laut und deutlich die Verbindung eines Liedes zu Thüringen erklären."
+  ]
+ },
+ "blaetter": []
+}

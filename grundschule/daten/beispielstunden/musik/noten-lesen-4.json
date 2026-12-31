@@ -1,0 +1,734 @@
+{
+ "thema": "musik/noten-lesen",
+ "titel": "Singen, was wir nie gehört haben: Wozu Noten Linien brauchen",
+ "kurz": "Die Kinder halten eine Melodie mit eigenen Zeichen fest, erleben deren Grenzen und singen dann eine unbekannte Melodie nach Noten auf Linien.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Zeichen für eine Melodie erfinden, anwenden und mit der Notenschrift auf Linien vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-16",
+    "t": "einfache grafische Zeichen zur Notation von Musik und Bewegung erfinden und anwenden."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie man eine Melodie so aufschreibt, dass auch Fremde sie singen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einer gehörten Melodie",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "eigene Zeichen für hoch und tief",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zeichen für jeden der acht Töne",
+     "erw": "mit Zeichen, die auch große und kleine Schritte unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Probesingen",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was Zeichen ohne Linien offenlassen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „höher“ und „tiefer“",
+     "erw": "mit einer zweiten Melodie, die zu denselben Zeichen passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus dem Lesetext",
+     "mass": "mit Zeitangaben",
+     "inhalt": "drei Schritte auf dem Weg zur Notenschrift",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei unterstrichenen Sätzen",
+     "erw": "mit einem eigenen Satz zu Guido von Arezzo"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Violinschlüssel",
+     "mass": "auf den richtigen Linien und Zwischenräumen",
+     "inhalt": "eine Melodie aus acht Tönen",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Namen unter dem Notensystem",
+     "erw": "mit Taktstrich und einem Blick auf gleiche Töne"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "nur nach dem Notenbild",
+     "inhalt": "eine unbekannte Melodie",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Melodien A oder B, die meist in Nachbartönen gehen",
+     "erw": "mit den Melodien C oder D, in denen Sprünge vorkommen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Lied soll auf die Reise",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt die Ausgangslage vom Kärtchen.\nSingt die Reisemelodie dreimal auf „la“, ohne Notennamen zu nennen. Lässt sie nachsingen, bis alle sie sicher können.\nFragt: „Wie schicken wir diese Melodie in ein fernes Kloster? Niemand dort kennt sie, und aufnehmen kann man noch nichts.“\nNennt das Ziel der Stunde.",
+    "kinder": "Hören zu und singen nach, erst alle, dann reihenweise.\nZeigen beim Singen mit der Hand, wohin die Melodie geht.\nHaben Ideen: „Aufmalen“, „Jemanden hinschicken“, „Zeichen machen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "frei",
+      "name": "Glockenspiel oder Liederbuch für den Anfangston c’"
+     }
+    ],
+    "kommentar": "Die Melodie ist für diese Stunde erfunden. Darum kann sie niemand am Text erkennen, und Aufschreiben wird wirklich nötig."
+   },
+   {
+    "phase": "Erarbeitung: Zeichen ohne Linien",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt das umgeknickte Blatt, zu sehen ist nur Aufgabe 1: „Erfindet Zeichen für die acht Töne. Notenlinien, Buchstaben und Zahlen sind verboten.“\nSingt die Melodie nach vier Minuten noch einmal vor.\nFragt am Tisch: „Woran sieht man, dass es hier hinuntergeht?“\nBittet vier Paare, ihre Zeichen groß an die Tafel zu malen.",
+    "kinder": "Überlegen kurz allein, einigen sich dann und malen beide dieselben Zeichen auf.\nSingen leise und fahren die Zeichen mit dem Finger ab.\nVerändern Zeichen, wenn der Finger etwas anderes zeigt als die Stimme.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreide für vier Paare"
+     }
+    ],
+    "kommentar": "Die Kinder lösen das Problem zuerst selbst. So kennen sie die Schwierigkeit, bevor sie von einer Lösung lesen.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfindet Zeichen für die acht Töne der Melodie. Ohne Linien, Buchstaben und Zahlen.",
+     "Zu zweit, jedes Kind malt auf sein Blatt",
+     "Nachsingen, Handbewegung",
+     "Fertig, wenn ihr die Melodie von euren Zeichen absingen könnt.",
+     "Mit dem Finger mitfahren und singen",
+     "Blatt „Eine Melodie geht auf die Reise“, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Für jeden der acht Töne ein Zeichen malen, höher oder tiefer gesetzt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich sichtbar machen, ob der Weg zum nächsten Ton groß oder klein ist."
+     }
+    ]
+   },
+   {
+    "phase": "Probe: Die fremde Stimme singt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spielt eine Sängerin oder einen Sänger aus dem fernen Kloster: „Ich kenne euer Lied nicht. Ich singe nur, was ich sehe.“\nSingt nach den Zeichen an der Tafel absichtlich eine andere Melodie mit demselben Verlauf (Tonfolgen auf der Karte „Tonfolgen und Lösungen“).\nFragt: „Habe ich etwas falsch gemacht? Was zeigen eure Zeichen? Was zeigen sie nicht?“\nHält zwei Spalten fest: „Das sieht man“ und „Das fehlt“.",
+    "kinder": "Rufen: „Das ist nicht unser Lied!“\nPrüfen und stellen fest: „Hoch und runter stimmt. Aber es sind andere Töne.“\nNennen für die Tafel: Man sieht hinauf und hinunter. Es fehlt, wie hoch genau und mit welchem Ton es anfängt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tonfolgen und Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeichen der vier Paare an der Tafel"
+     }
+    ],
+    "kommentar": "Die Lehrkraft hält sich genau an die Zeichen. Der Fehler liegt also nicht beim Singen, sondern in dem, was die Zeichen offenlassen."
+   },
+   {
+    "phase": "Erarbeitung: Wer hatte die Idee mit den Linien?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt den Lesetext: „Vor mehr als tausend Jahren hatten Menschen genau euer Problem.“\nSchreibt die Leitfragen an: „Was zeigten die ersten Zeichen? Was kam dazu? Was machte Guido?“\nVergleicht mit den beiden Spalten an der Tafel: „Was ist jetzt gelöst?“",
+    "kinder": "Lesen und unterstreichen je Frage einen Satz.\nErzählen sich zu zweit die drei Schritte.\nEntdecken: „Die ersten Neumen waren wie unsere Zeichen. Man musste das Lied schon kennen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lesetext"
+     }
+    ],
+    "kommentar": "Der Text beantwortet eine Frage, die sich die Kinder gerade selbst gestellt haben. Ihr eigener Versuch bekommt dadurch einen Platz in der Geschichte.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zu jeder Leitfrage einen Satz unterstreichen und dem Partnerkind vorlesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich in einem eigenen Satz sagen, was die Sänger durch die Linien nicht mehr mussten."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Lies den Text und unterstreiche zu jeder Leitfrage einen Satz.",
+     "Erst allein, dann zu zweit erzählen",
+     "Leitfragen an der Tafel",
+     "Fertig, wenn ihr die drei Schritte ohne Text erzählen könnt.",
+     "Partnerkind hört mit dem Text in der Hand zu",
+     "Lesetext „Zeichen für den Gesang“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Die Silbenleiter",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Singt die Silben aus dem Text von unten nach oben: ut, re, mi, fa, sol, la (auf c’ d’ e’ f’ g’ a’).\nZeigt dazu Körperhöhen: Füße, Knie, Hüfte, Bauch, Schultern, Kopf.\nNennt Silben durcheinander, zuerst Nachbarn, dann ut und sol, mi und la.",
+    "kinder": "Singen und tippen die Körperstellen an, hinauf und hinunter.\nSpringen mit Stimme und Händen zur genannten Silbe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lesetext"
+     }
+    ],
+    "kommentar": "Die Stimme übt genau die sechs Töne, die später in den geheimen Melodien vorkommen. Nach dem Lesen tut Bewegung gut."
+   },
+   {
+    "phase": "Übung: Dieselbe Melodie auf Linien",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt das Blatt aufklappen: „Hier stehen die Notennamen der Reisemelodie.“\nErinnert an die g-Linie und an die Hilfslinie beim c.\nZeigt nach sieben Minuten die Lösung und singt sie mit allen auf Notennamen.",
+    "kinder": "Schreiben die acht Noten über die Namen.\nVergleichen gleiche Töne: „Das erste und das letzte c sitzen gleich.“\nKontrollieren mit der Lösung und singen c d f e g e d c.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tonfolgen und Lösungen"
+     }
+    ],
+    "kommentar": "Beide Fassungen derselben Melodie stehen nun untereinander auf einem Blatt. Der Vergleich ist mit einem Blick möglich.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibe die Reisemelodie auf die Linien. Die Namen stehen darunter.",
+     "Allein",
+     "Violinschlüssel zeigt das g, von dort zählen",
+     "Fertig, wenn acht Noten auf ihrem Platz sitzen.",
+     "Lösung an der Tafel, danach singen",
+     "Blatt, Aufgabe 2"
+    ]
+   },
+   {
+    "phase": "Anwendung: Geheime Melodien entschlüsseln",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Bildet acht Gruppen und teilt die Karten verdeckt aus. Je zwei Gruppen haben dieselbe Melodie und sitzen weit auseinander.\nSagt: „Niemand hat diese Melodie je gehört. Findet sie heraus und verratet den anderen nichts.“\nGibt den Anfangston, wenn eine Gruppe ihn braucht, und singt die Melodie selbst nicht vor.",
+    "kinder": "Bestimmen die Namen, spielen oder singen leise Ton für Ton und setzen die Melodie zusammen.\nHalten den letzten Ton doppelt so lang.\nÜben, bis alle sie zusammen singen können.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geheime Melodien A und B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Geheime Melodien C und D"
+     },
+     {
+      "typ": "frei",
+      "name": "Glockenspiele mit c’ bis a’, wenn vorhanden"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Jetzt sind die Kinder selbst die Fremden. Nur das Notenbild hilft ihnen, darum ist es ein echter Test für die Linien.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Melodie A oder B: Die Töne liegen meist nebeneinander. Die Namen dürfen auf die Karte geschrieben werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Melodie C oder D mit Sprüngen. Die Gruppe singt direkt vom Notenbild, ohne Namen aufzuschreiben."
+     }
+    ],
+    "auftrag": [
+     "15 Minuten",
+     "Findet eure geheime Melodie heraus und übt sie zum Vorsingen.",
+     "In der Gruppe zu dritt oder viert",
+     "Erster Name auf der Karte, Glockenspiel oder Anfangston der Lehrkraft",
+     "Fertig, wenn ihr sie zweimal ohne Stocken gesungen habt.",
+     "Ein Kind fährt mit dem Finger auf den Noten mit",
+     "Karte „Geheime Melodie“"
+    ]
+   },
+   {
+    "phase": "Sicherung: Doppelkonzert",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Ruft die beiden A-Gruppen nacheinander auf, dann B, C und D. Gibt den Anfangston.\nFragt nach jedem Paar: „War das dieselbe Melodie? Wie ist das möglich?“\nZeigt auf die eigenen Zeichen an der Tafel: „Was hatten diese Zeichen nicht?“",
+    "kinder": "Singen ihre Melodie vor.\nHören genau hin und fahren den Verlauf mit der Hand in der Luft mit.\nFolgern: „Beide haben dasselbe gesungen, obwohl keiner es vorher gehört hat. Das liegt an den Linien und am Schlüssel.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geheime Melodien A und B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Geheime Melodien C und D"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tonfolgen und Lösungen"
+     }
+    ],
+    "kommentar": "Zwei Gruppen, die nichts voneinander wissen, singen dasselbe. Dieses Ergebnis erklärt den Nutzen der Linien besser als ein Merksatz."
+   },
+   {
+    "phase": "Reflexion: Was können Linien?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt Aufgabe 3 auf dem Blatt beantworten: „Was zeigen die Linien, was deine Zeichen nicht zeigen?“\nHört drei bis vier Antworten und vergleicht sie mit der Tafel.\nFragt zum Schluss: „Wann würdest du trotzdem eigene Zeichen nehmen?“",
+    "kinder": "Schreiben zwei Sätze.\nSagen zum Beispiel: „Auf Linien weiß jeder den genauen Ton.“\nÜberlegen: „Eigene Zeichen reichen, wenn ich das Lied schon kenne.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Alle halten die Erkenntnis schriftlich fest. Die letzte Frage würdigt die eigenen Zeichen, denn als Gedächtnishilfe waren sie brauchbar."
+   }
+  ],
+  "material": "Glockenspiel oder Liederbuch für den Anfangston\nWenn vorhanden: je Gruppe ein Glockenspiel oder Klangbausteine c’ bis a’, sonst singen die Gruppen auf Notennamen\nJe Kind: Bleistift, Buntstift zum Unterstreichen\nKreide für vier Paare",
+  "notizen": "Plan B\n– Keine Instrumente: Jede Gruppe holt sich den Anfangston bei der Lehrkraft und singt auf den Silben der Silbenleiter.\n– Kein Instrument für den Anfangston: Im Liederbuch „Alle meine Entchen“ auf C-Dur stellen, zweimal Minus, dann „Anfangston“ antippen. Das ist c’.\n– Weniger als 24 Kinder: sechs Gruppen, dann entfällt Melodie D. Bei mehr Kindern Vierergruppen, die Karten reichen für 32.\n– Zeit knapp: Im Doppelkonzert nur zwei Melodien vorsingen.\n– Zwei Stunden an zwei Tagen: nach der Textarbeit trennen.\nErwartete Ergebnisse\n– Eigene Zeichen zeigen hinauf und hinunter, nicht den genauen Ton.\n– Alle Tonfolgen stehen auf der Karte „Tonfolgen und Lösungen“.\nOrganisation\n– Zwei Gruppen im Flur oder Nebenraum üben lassen, damit gleiche Melodien sich nicht hören.",
+  "sachanalyse": "Zeichen vor den Linien\n– Die lateinische Kirche entwickelte im 9. Jahrhundert die Neumen für den liturgischen Gesang [[mudoenot 1]]\n– Die ältesten Neumen zeigen nur den ungefähren Verlauf der Melodie, weder Tonhöhen noch Intervalle. Lesen konnte sie nur, wer die Melodie schon kannte [[mudlexneu 1]]\nDie Linien kommen dazu\n– Gegen Ende des 10. Jahrhunderts wurden Notenlinien eingeführt [[mudoenot 1]]\n– Guido von Arezzo wurde kurz vor 1000 geboren und starb um 1050 [[mudnolte 36–37]]\n– Er entwickelte zu Beginn des 11. Jahrhunderts die Notation auf Linien weiter [[mudlexneu 1]]\n– Seine Linien lagen im Terzabstand und trugen vorangestellte Schlüssel. Erstmals konnten Tonhöhen eindeutig dargestellt werden [[mudnolte 36]]\n– Die c-Linie und die f-Linie oder deren Zwischenräume färbte er ein, um die Halbtonschritte kenntlich zu machen [[mudnolte 40]]\n– An die Stelle des reinen Auswendiglernens sollte das Singen nach Noten treten [[mudnolte 40]]\nSilben zum Singen\n– Aus dem Johannes-Hymnus „Ut queant laxis“ stammen die Silben ut, re, mi, fa, sol, la. Er diente zum Lernen der Tonstufen [[mudlexsol 1]]\n– Das Blattsingen mit Silben, die den Tonstufen zugeordnet sind, heißt Solmisation [[mudlexsol 1]]\nNotenschrift\n– Die Notenschrift besteht aus Schriftzeichen, mit denen Musik aufgezeichnet wird [[mudnschr 1]]",
+  "lernvoraussetzungen": "Die Kinder können Töne im Violinschlüssel von c’ bis a’ durch Abzählen bestimmen und Viertelnoten und halbe Noten unterscheiden. Die Geschichte der Notenschrift ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Melodie nach mehrmaligem Hören nachsingen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Notennamen von c’ bis a’ im Violinschlüssel bestimmen",
+     "kb": "sach",
+     "tz": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "in einem Sachtext zu Fragen passende Sätze finden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in einer kleinen Gruppe leise üben",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder achten beim Notenlesen vor allem auf die Tonhöhe, weniger auf die Dauer. Der lange Schlusston kann deshalb zu kurz werden.",
+     "b": [
+      "mudgudm",
+      "335"
+     ]
+    },
+    {
+     "t": "Eigene Planung: Manche werden ihre Zeichen für eindeutig halten, weil sie die Melodie im Kopf haben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Melodien A und B überwiegend in Nachbartönen, C und D mit Sprüngen",
+     "art": "diff"
+    },
+    {
+     "t": "Beim Erfinden zusätzlich große und kleine Tonschritte sichtbar machen",
+     "art": "diff"
+    },
+    {
+     "t": "Das Wort Neumen vorsprechen und an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen mit gleicher Melodie weit auseinander setzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Reisemelodie und die beiden Täuschmelodien (Karte „Tonfolgen und Lösungen“) selbst sicher singen üben",
+    "tage": 2
+   },
+   {
+    "t": "Melodiekarten und Lesetext drucken, Karten schneiden und nach Gruppen bündeln: je Kind eine Karte, in der Gruppe alle gleich",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für jedes Kind kopieren und unter dem Kasten von Aufgabe 1 nach hinten knicken. Sonst verraten die Notennamen in Aufgabe 2 die Melodie.",
+    "tage": 1
+   },
+   {
+    "t": "Raum oder Flur für zwei bis vier Gruppen absprechen",
+    "tage": 1
+   },
+   {
+    "t": "Leitfragen und zwei leere Spalten („Das sieht man“, „Das fehlt“) an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Stellt euch vor, wir leben vor mehr als tausend Jahren in einem Kloster.\nJeden Tag wird gesungen. Heute haben wir eine neue Melodie.\nSie ist so schön, dass sie auch in einem fernen Kloster gesungen werden soll.\nAber niemand dort hat sie je gehört.\nEs gibt kein Telefon und kein Gerät, das Töne aufnehmen kann.\nWir dürfen nur ein Blatt schicken.\nWas schreiben wir darauf?"
+   },
+   {
+    "id": "k2",
+    "name": "Lesetext: Zeichen für den Gesang",
+    "art": "text",
+    "text": "Im 9. Jahrhundert entstanden in der lateinischen Kirche Zeichen für den Gesang. Sie heißen Neumen. Die ältesten Neumen zeigten nur ungefähr, wie eine Melodie verläuft. Wie hoch ein Ton war, zeigten sie nicht. Lesen konnte sie nur, wer die Melodie schon kannte.\n\nGegen Ende des 10. Jahrhunderts kamen Notenlinien dazu.\n\nZu Beginn des 11. Jahrhunderts entwickelte Guido von Arezzo die Schrift auf Linien weiter. Vor den Linien standen nun Schlüssel. So war zum ersten Mal eindeutig, welcher Ton gemeint ist. Zwei Linien oder ihre Zwischenräume färbte Guido ein, die für c und die für f. Die Sänger sollten nicht mehr alles auswendig lernen. Sie sollten nach Noten singen.\n\nZum Lernen der Töne diente ein lateinisches Lied. Aus ihm stammen die Silben ut, re, mi, fa, sol, la."
+   },
+   {
+    "id": "k3",
+    "name": "Geheime Melodien A und B",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 214 117' stroke='black' stroke-width='1.3' fill='none'><path d='M4 34H210M4 44H210M4 54H210M4 64H210M4 74H210'/><path transform='translate(8 64) scale(1.61)' d='M9.7 -37.4c.1 -.1 .2 -.1 .4 0c.1 .1 .6 .6 1 1.1c1.8 2.3 3.2 5.9 3.6 8.7c.2 1.6 0 3.3 -.4 4.9c-.7 2.3 -1.9 4.5 -4.2 7.4c-.3 .4 -.6 .7 -.6 .8c0 .1 0 .2 .2 .8c.5 1.7 1.4 4.4 1.7 5.5l.1 .4l.4 0c1.5 .1 2.8 .5 4 1.3c1.8 1.2 3.1 3.2 3.4 5.5c.1 .5 .1 1.3 .1 1.7c-.1 1 -.3 1.8 -.7 2.7c-.8 1.7 -2.3 3.1 -4 3.7l-.3 .1l0 1.3c0 1.7 -.1 3.6 -.2 4.6c-.4 3.1 -2.2 5.5 -4.5 6.2c-.6 .2 -.9 .2 -1.6 .2c-.7 0 -1 0 -1.6 -.2c-1.1 -.3 -2.1 -.8 -2.9 -1.6c-1 -1 -1.6 -2.2 -1.7 -3.5c-.1 -.8 .1 -1.5 .5 -2.1c.6 -1 1.8 -1.6 3 -1.5c1.5 .1 2.6 1.3 2.7 2.9c.1 1.5 -.9 2.7 -2.4 3c-.4 .1 -.8 0 -1.3 -.1l-.2 -.1l.1 .1c.4 .5 .8 .9 1.3 1.3c1.4 .9 3.1 1 4.4 .4c1.4 -.7 2.5 -2.3 3 -4.3c.2 -.7 .2 -1.5 .3 -3c0 -.8 0 -2.9 0 -3c0 0 -.2 0 -.4 0c-.7 .1 -1 .1 -1.8 .1c-1 0 -1.7 -.1 -2.6 -.3c-4 -1 -7.1 -4.3 -7.8 -8.5c-.1 -.7 -.1 -1 -.1 -1.8c0 -.8 0 -1.1 .2 -1.9c.4 -2.3 1.4 -4.6 3.3 -7.3l2.8 -3.6c.5 -.7 1 -1.2 1 -1.2c0 0 -.1 -.3 -.2 -.7c-1 -3.2 -1.4 -5.3 -1.6 -7.7c-.1 -1.4 -.1 -3.1 -.1 -4c.3 -2.7 1.4 -5.1 3.1 -7.1c.4 -.4 1 -1 1.2 -1.1zm2 4.7c-.1 -.3 -.3 -.5 -.3 -.5c0 0 -.2 .1 -.3 .2c-2.4 1.7 -3.9 4.2 -4.3 7.1c-.1 .5 -.1 1.4 0 1.9c.1 1.3 .5 3.1 1.1 5.2c.2 .4 .2 .8 .2 .8c0 0 .8 -1.1 1.2 -1.7c1.9 -2.7 2.9 -5.1 3.2 -7.5c.1 -.6 .1 -1.7 .1 -2.4c-.1 -1.2 -.3 -1.9 -.9 -3.1zm-2.9 20.7c-.2 -.7 -.4 -1.3 -.4 -1.3c0 0 -1.2 1.5 -1.9 2.4c-2.8 3.6 -4 6.3 -4.3 9.3c0 .2 0 .7 0 1.1c0 .7 0 .8 .1 1.1c.1 .5 .3 1 .5 1.5c.7 1.4 1.8 2.6 3.4 3.4c1 .5 2.1 .9 3.2 1.1c.8 .1 2 .1 2.9 0c.5 -.1 .5 0 .4 -.3c-.2 -3.3 -.7 -6.3 -1.6 -10.1c-.1 -.4 -.2 -.7 -.2 -.8c0 0 -.4 0 -.8 .1c-.9 .2 -1.6 .6 -2.2 1.1c-.7 .7 -1.1 1.7 -1 2.6c.1 1 .5 1.8 1.2 2.6c.4 .4 .7 .6 1.2 .9c.3 .2 .4 .2 .4 .3c.2 .4 -.2 .9 -.6 .9c-.2 0 -.8 -.4 -1.3 -.6c-.8 -.5 -1.4 -1.1 -1.9 -1.8c-1.8 -2.7 -1 -6.4 1.7 -8.2c.3 -.2 .8 -.5 1.2 -.6c.3 -.1 1 -.3 1.1 -.3c.1 0 .1 0 .1 0c0 0 -.5 -1.9 -1.2 -4.3zm3.8 7.4c-.2 0 -.4 -.1 -.4 -.1c0 0 0 .2 .2 1c.8 3.2 1.3 6.3 1.5 9.1c.1 .7 0 .7 .5 .4c.8 -.4 1.4 -1 2 -1.8c1.1 -1.6 1.2 -3.7 .3 -5.5c-.8 -1.6 -2.3 -2.8 -4.1 -3.1z' fill='black' stroke='none'/><ellipse cx='52.5' cy='84' rx='6' ry='4.2' transform='rotate(-20 52.5 84)' fill='black'/><path d='M57.9 83V50'/><path d='M41.5 84h22'/><text x='52.5' y='111' text-anchor='middle' font-size='17' font-family='sans-serif' fill='black' stroke='none'>c</text><ellipse cx='73.5' cy='79' rx='6' ry='4.2' transform='rotate(-20 73.5 79)' fill='black'/><path d='M78.9 78V45'/><ellipse cx='94.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 94.5 74)' fill='black'/><path d='M99.9 73V40'/><ellipse cx='115.5' cy='79' rx='6' ry='4.2' transform='rotate(-20 115.5 79)' fill='black'/><path d='M120.9 78V45'/><path d='M129 34v40'/><ellipse cx='142.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 142.5 74)' fill='black'/><path d='M147.9 73V40'/><ellipse cx='163.5' cy='69' rx='6' ry='4.2' transform='rotate(-20 163.5 69)' fill='black'/><path d='M168.9 68V35'/><ellipse cx='184.5' cy='64' rx='6' ry='4.2' transform='rotate(-20 184.5 64)' fill='white' stroke-width='1.8'/><path d='M189.9 63V30'/><path d='M205 34v40' stroke-width='1.2'/><path d='M208.5 34v40' stroke-width='3'/><text x='210' y='111' text-anchor='end' font-size='15' font-weight='bold' font-family='sans-serif' fill='black' stroke='none'>Melodie A</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 214 117' stroke='black' stroke-width='1.3' fill='none'><path d='M4 34H210M4 44H210M4 54H210M4 64H210M4 74H210'/><path transform='translate(8 64) scale(1.61)' d='M9.7 -37.4c.1 -.1 .2 -.1 .4 0c.1 .1 .6 .6 1 1.1c1.8 2.3 3.2 5.9 3.6 8.7c.2 1.6 0 3.3 -.4 4.9c-.7 2.3 -1.9 4.5 -4.2 7.4c-.3 .4 -.6 .7 -.6 .8c0 .1 0 .2 .2 .8c.5 1.7 1.4 4.4 1.7 5.5l.1 .4l.4 0c1.5 .1 2.8 .5 4 1.3c1.8 1.2 3.1 3.2 3.4 5.5c.1 .5 .1 1.3 .1 1.7c-.1 1 -.3 1.8 -.7 2.7c-.8 1.7 -2.3 3.1 -4 3.7l-.3 .1l0 1.3c0 1.7 -.1 3.6 -.2 4.6c-.4 3.1 -2.2 5.5 -4.5 6.2c-.6 .2 -.9 .2 -1.6 .2c-.7 0 -1 0 -1.6 -.2c-1.1 -.3 -2.1 -.8 -2.9 -1.6c-1 -1 -1.6 -2.2 -1.7 -3.5c-.1 -.8 .1 -1.5 .5 -2.1c.6 -1 1.8 -1.6 3 -1.5c1.5 .1 2.6 1.3 2.7 2.9c.1 1.5 -.9 2.7 -2.4 3c-.4 .1 -.8 0 -1.3 -.1l-.2 -.1l.1 .1c.4 .5 .8 .9 1.3 1.3c1.4 .9 3.1 1 4.4 .4c1.4 -.7 2.5 -2.3 3 -4.3c.2 -.7 .2 -1.5 .3 -3c0 -.8 0 -2.9 0 -3c0 0 -.2 0 -.4 0c-.7 .1 -1 .1 -1.8 .1c-1 0 -1.7 -.1 -2.6 -.3c-4 -1 -7.1 -4.3 -7.8 -8.5c-.1 -.7 -.1 -1 -.1 -1.8c0 -.8 0 -1.1 .2 -1.9c.4 -2.3 1.4 -4.6 3.3 -7.3l2.8 -3.6c.5 -.7 1 -1.2 1 -1.2c0 0 -.1 -.3 -.2 -.7c-1 -3.2 -1.4 -5.3 -1.6 -7.7c-.1 -1.4 -.1 -3.1 -.1 -4c.3 -2.7 1.4 -5.1 3.1 -7.1c.4 -.4 1 -1 1.2 -1.1zm2 4.7c-.1 -.3 -.3 -.5 -.3 -.5c0 0 -.2 .1 -.3 .2c-2.4 1.7 -3.9 4.2 -4.3 7.1c-.1 .5 -.1 1.4 0 1.9c.1 1.3 .5 3.1 1.1 5.2c.2 .4 .2 .8 .2 .8c0 0 .8 -1.1 1.2 -1.7c1.9 -2.7 2.9 -5.1 3.2 -7.5c.1 -.6 .1 -1.7 .1 -2.4c-.1 -1.2 -.3 -1.9 -.9 -3.1zm-2.9 20.7c-.2 -.7 -.4 -1.3 -.4 -1.3c0 0 -1.2 1.5 -1.9 2.4c-2.8 3.6 -4 6.3 -4.3 9.3c0 .2 0 .7 0 1.1c0 .7 0 .8 .1 1.1c.1 .5 .3 1 .5 1.5c.7 1.4 1.8 2.6 3.4 3.4c1 .5 2.1 .9 3.2 1.1c.8 .1 2 .1 2.9 0c.5 -.1 .5 0 .4 -.3c-.2 -3.3 -.7 -6.3 -1.6 -10.1c-.1 -.4 -.2 -.7 -.2 -.8c0 0 -.4 0 -.8 .1c-.9 .2 -1.6 .6 -2.2 1.1c-.7 .7 -1.1 1.7 -1 2.6c.1 1 .5 1.8 1.2 2.6c.4 .4 .7 .6 1.2 .9c.3 .2 .4 .2 .4 .3c.2 .4 -.2 .9 -.6 .9c-.2 0 -.8 -.4 -1.3 -.6c-.8 -.5 -1.4 -1.1 -1.9 -1.8c-1.8 -2.7 -1 -6.4 1.7 -8.2c.3 -.2 .8 -.5 1.2 -.6c.3 -.1 1 -.3 1.1 -.3c.1 0 .1 0 .1 0c0 0 -.5 -1.9 -1.2 -4.3zm3.8 7.4c-.2 0 -.4 -.1 -.4 -.1c0 0 0 .2 .2 1c.8 3.2 1.3 6.3 1.5 9.1c.1 .7 0 .7 .5 .4c.8 -.4 1.4 -1 2 -1.8c1.1 -1.6 1.2 -3.7 .3 -5.5c-.8 -1.6 -2.3 -2.8 -4.1 -3.1z' fill='black' stroke='none'/><ellipse cx='52.5' cy='64' rx='6' ry='4.2' transform='rotate(-20 52.5 64)' fill='black'/><path d='M57.9 63V30'/><text x='52.5' y='111' text-anchor='middle' font-size='17' font-family='sans-serif' fill='black' stroke='none'>g</text><ellipse cx='73.5' cy='69' rx='6' ry='4.2' transform='rotate(-20 73.5 69)' fill='black'/><path d='M78.9 68V35'/><ellipse cx='94.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 94.5 74)' fill='black'/><path d='M99.9 73V40'/><ellipse cx='115.5' cy='69' rx='6' ry='4.2' transform='rotate(-20 115.5 69)' fill='black'/><path d='M120.9 68V35'/><path d='M129 34v40'/><ellipse cx='142.5' cy='79' rx='6' ry='4.2' transform='rotate(-20 142.5 79)' fill='black'/><path d='M147.9 78V45'/><ellipse cx='163.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 163.5 74)' fill='black'/><path d='M168.9 73V40'/><ellipse cx='184.5' cy='84' rx='6' ry='4.2' transform='rotate(-20 184.5 84)' fill='white' stroke-width='1.8'/><path d='M189.9 83V50'/><path d='M173.5 84h22'/><path d='M205 34v40' stroke-width='1.2'/><path d='M208.5 34v40' stroke-width='3'/><text x='210' y='111' text-anchor='end' font-size='15' font-weight='bold' font-family='sans-serif' fill='black' stroke='none'>Melodie B</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Geheime Melodien C und D",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 214 117' stroke='black' stroke-width='1.3' fill='none'><path d='M4 34H210M4 44H210M4 54H210M4 64H210M4 74H210'/><path transform='translate(8 64) scale(1.61)' d='M9.7 -37.4c.1 -.1 .2 -.1 .4 0c.1 .1 .6 .6 1 1.1c1.8 2.3 3.2 5.9 3.6 8.7c.2 1.6 0 3.3 -.4 4.9c-.7 2.3 -1.9 4.5 -4.2 7.4c-.3 .4 -.6 .7 -.6 .8c0 .1 0 .2 .2 .8c.5 1.7 1.4 4.4 1.7 5.5l.1 .4l.4 0c1.5 .1 2.8 .5 4 1.3c1.8 1.2 3.1 3.2 3.4 5.5c.1 .5 .1 1.3 .1 1.7c-.1 1 -.3 1.8 -.7 2.7c-.8 1.7 -2.3 3.1 -4 3.7l-.3 .1l0 1.3c0 1.7 -.1 3.6 -.2 4.6c-.4 3.1 -2.2 5.5 -4.5 6.2c-.6 .2 -.9 .2 -1.6 .2c-.7 0 -1 0 -1.6 -.2c-1.1 -.3 -2.1 -.8 -2.9 -1.6c-1 -1 -1.6 -2.2 -1.7 -3.5c-.1 -.8 .1 -1.5 .5 -2.1c.6 -1 1.8 -1.6 3 -1.5c1.5 .1 2.6 1.3 2.7 2.9c.1 1.5 -.9 2.7 -2.4 3c-.4 .1 -.8 0 -1.3 -.1l-.2 -.1l.1 .1c.4 .5 .8 .9 1.3 1.3c1.4 .9 3.1 1 4.4 .4c1.4 -.7 2.5 -2.3 3 -4.3c.2 -.7 .2 -1.5 .3 -3c0 -.8 0 -2.9 0 -3c0 0 -.2 0 -.4 0c-.7 .1 -1 .1 -1.8 .1c-1 0 -1.7 -.1 -2.6 -.3c-4 -1 -7.1 -4.3 -7.8 -8.5c-.1 -.7 -.1 -1 -.1 -1.8c0 -.8 0 -1.1 .2 -1.9c.4 -2.3 1.4 -4.6 3.3 -7.3l2.8 -3.6c.5 -.7 1 -1.2 1 -1.2c0 0 -.1 -.3 -.2 -.7c-1 -3.2 -1.4 -5.3 -1.6 -7.7c-.1 -1.4 -.1 -3.1 -.1 -4c.3 -2.7 1.4 -5.1 3.1 -7.1c.4 -.4 1 -1 1.2 -1.1zm2 4.7c-.1 -.3 -.3 -.5 -.3 -.5c0 0 -.2 .1 -.3 .2c-2.4 1.7 -3.9 4.2 -4.3 7.1c-.1 .5 -.1 1.4 0 1.9c.1 1.3 .5 3.1 1.1 5.2c.2 .4 .2 .8 .2 .8c0 0 .8 -1.1 1.2 -1.7c1.9 -2.7 2.9 -5.1 3.2 -7.5c.1 -.6 .1 -1.7 .1 -2.4c-.1 -1.2 -.3 -1.9 -.9 -3.1zm-2.9 20.7c-.2 -.7 -.4 -1.3 -.4 -1.3c0 0 -1.2 1.5 -1.9 2.4c-2.8 3.6 -4 6.3 -4.3 9.3c0 .2 0 .7 0 1.1c0 .7 0 .8 .1 1.1c.1 .5 .3 1 .5 1.5c.7 1.4 1.8 2.6 3.4 3.4c1 .5 2.1 .9 3.2 1.1c.8 .1 2 .1 2.9 0c.5 -.1 .5 0 .4 -.3c-.2 -3.3 -.7 -6.3 -1.6 -10.1c-.1 -.4 -.2 -.7 -.2 -.8c0 0 -.4 0 -.8 .1c-.9 .2 -1.6 .6 -2.2 1.1c-.7 .7 -1.1 1.7 -1 2.6c.1 1 .5 1.8 1.2 2.6c.4 .4 .7 .6 1.2 .9c.3 .2 .4 .2 .4 .3c.2 .4 -.2 .9 -.6 .9c-.2 0 -.8 -.4 -1.3 -.6c-.8 -.5 -1.4 -1.1 -1.9 -1.8c-1.8 -2.7 -1 -6.4 1.7 -8.2c.3 -.2 .8 -.5 1.2 -.6c.3 -.1 1 -.3 1.1 -.3c.1 0 .1 0 .1 0c0 0 -.5 -1.9 -1.2 -4.3zm3.8 7.4c-.2 0 -.4 -.1 -.4 -.1c0 0 0 .2 .2 1c.8 3.2 1.3 6.3 1.5 9.1c.1 .7 0 .7 .5 .4c.8 -.4 1.4 -1 2 -1.8c1.1 -1.6 1.2 -3.7 .3 -5.5c-.8 -1.6 -2.3 -2.8 -4.1 -3.1z' fill='black' stroke='none'/><ellipse cx='52.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 52.5 74)' fill='black'/><path d='M57.9 73V40'/><text x='52.5' y='111' text-anchor='middle' font-size='17' font-family='sans-serif' fill='black' stroke='none'>e</text><ellipse cx='73.5' cy='64' rx='6' ry='4.2' transform='rotate(-20 73.5 64)' fill='black'/><path d='M78.9 63V30'/><ellipse cx='94.5' cy='69' rx='6' ry='4.2' transform='rotate(-20 94.5 69)' fill='black'/><path d='M99.9 68V35'/><ellipse cx='115.5' cy='59' rx='6' ry='4.2' transform='rotate(-20 115.5 59)' fill='black'/><path d='M120.9 58V25'/><path d='M129 34v40'/><ellipse cx='142.5' cy='64' rx='6' ry='4.2' transform='rotate(-20 142.5 64)' fill='black'/><path d='M147.9 63V30'/><ellipse cx='163.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 163.5 74)' fill='black'/><path d='M168.9 73V40'/><ellipse cx='184.5' cy='84' rx='6' ry='4.2' transform='rotate(-20 184.5 84)' fill='white' stroke-width='1.8'/><path d='M189.9 83V50'/><path d='M173.5 84h22'/><path d='M205 34v40' stroke-width='1.2'/><path d='M208.5 34v40' stroke-width='3'/><text x='210' y='111' text-anchor='end' font-size='15' font-weight='bold' font-family='sans-serif' fill='black' stroke='none'>Melodie C</text></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 214 117' stroke='black' stroke-width='1.3' fill='none'><path d='M4 34H210M4 44H210M4 54H210M4 64H210M4 74H210'/><path transform='translate(8 64) scale(1.61)' d='M9.7 -37.4c.1 -.1 .2 -.1 .4 0c.1 .1 .6 .6 1 1.1c1.8 2.3 3.2 5.9 3.6 8.7c.2 1.6 0 3.3 -.4 4.9c-.7 2.3 -1.9 4.5 -4.2 7.4c-.3 .4 -.6 .7 -.6 .8c0 .1 0 .2 .2 .8c.5 1.7 1.4 4.4 1.7 5.5l.1 .4l.4 0c1.5 .1 2.8 .5 4 1.3c1.8 1.2 3.1 3.2 3.4 5.5c.1 .5 .1 1.3 .1 1.7c-.1 1 -.3 1.8 -.7 2.7c-.8 1.7 -2.3 3.1 -4 3.7l-.3 .1l0 1.3c0 1.7 -.1 3.6 -.2 4.6c-.4 3.1 -2.2 5.5 -4.5 6.2c-.6 .2 -.9 .2 -1.6 .2c-.7 0 -1 0 -1.6 -.2c-1.1 -.3 -2.1 -.8 -2.9 -1.6c-1 -1 -1.6 -2.2 -1.7 -3.5c-.1 -.8 .1 -1.5 .5 -2.1c.6 -1 1.8 -1.6 3 -1.5c1.5 .1 2.6 1.3 2.7 2.9c.1 1.5 -.9 2.7 -2.4 3c-.4 .1 -.8 0 -1.3 -.1l-.2 -.1l.1 .1c.4 .5 .8 .9 1.3 1.3c1.4 .9 3.1 1 4.4 .4c1.4 -.7 2.5 -2.3 3 -4.3c.2 -.7 .2 -1.5 .3 -3c0 -.8 0 -2.9 0 -3c0 0 -.2 0 -.4 0c-.7 .1 -1 .1 -1.8 .1c-1 0 -1.7 -.1 -2.6 -.3c-4 -1 -7.1 -4.3 -7.8 -8.5c-.1 -.7 -.1 -1 -.1 -1.8c0 -.8 0 -1.1 .2 -1.9c.4 -2.3 1.4 -4.6 3.3 -7.3l2.8 -3.6c.5 -.7 1 -1.2 1 -1.2c0 0 -.1 -.3 -.2 -.7c-1 -3.2 -1.4 -5.3 -1.6 -7.7c-.1 -1.4 -.1 -3.1 -.1 -4c.3 -2.7 1.4 -5.1 3.1 -7.1c.4 -.4 1 -1 1.2 -1.1zm2 4.7c-.1 -.3 -.3 -.5 -.3 -.5c0 0 -.2 .1 -.3 .2c-2.4 1.7 -3.9 4.2 -4.3 7.1c-.1 .5 -.1 1.4 0 1.9c.1 1.3 .5 3.1 1.1 5.2c.2 .4 .2 .8 .2 .8c0 0 .8 -1.1 1.2 -1.7c1.9 -2.7 2.9 -5.1 3.2 -7.5c.1 -.6 .1 -1.7 .1 -2.4c-.1 -1.2 -.3 -1.9 -.9 -3.1zm-2.9 20.7c-.2 -.7 -.4 -1.3 -.4 -1.3c0 0 -1.2 1.5 -1.9 2.4c-2.8 3.6 -4 6.3 -4.3 9.3c0 .2 0 .7 0 1.1c0 .7 0 .8 .1 1.1c.1 .5 .3 1 .5 1.5c.7 1.4 1.8 2.6 3.4 3.4c1 .5 2.1 .9 3.2 1.1c.8 .1 2 .1 2.9 0c.5 -.1 .5 0 .4 -.3c-.2 -3.3 -.7 -6.3 -1.6 -10.1c-.1 -.4 -.2 -.7 -.2 -.8c0 0 -.4 0 -.8 .1c-.9 .2 -1.6 .6 -2.2 1.1c-.7 .7 -1.1 1.7 -1 2.6c.1 1 .5 1.8 1.2 2.6c.4 .4 .7 .6 1.2 .9c.3 .2 .4 .2 .4 .3c.2 .4 -.2 .9 -.6 .9c-.2 0 -.8 -.4 -1.3 -.6c-.8 -.5 -1.4 -1.1 -1.9 -1.8c-1.8 -2.7 -1 -6.4 1.7 -8.2c.3 -.2 .8 -.5 1.2 -.6c.3 -.1 1 -.3 1.1 -.3c.1 0 .1 0 .1 0c0 0 -.5 -1.9 -1.2 -4.3zm3.8 7.4c-.2 0 -.4 -.1 -.4 -.1c0 0 0 .2 .2 1c.8 3.2 1.3 6.3 1.5 9.1c.1 .7 0 .7 .5 .4c.8 -.4 1.4 -1 2 -1.8c1.1 -1.6 1.2 -3.7 .3 -5.5c-.8 -1.6 -2.3 -2.8 -4.1 -3.1z' fill='black' stroke='none'/><ellipse cx='52.5' cy='84' rx='6' ry='4.2' transform='rotate(-20 52.5 84)' fill='black'/><path d='M57.9 83V50'/><path d='M41.5 84h22'/><text x='52.5' y='111' text-anchor='middle' font-size='17' font-family='sans-serif' fill='black' stroke='none'>c</text><ellipse cx='73.5' cy='74' rx='6' ry='4.2' transform='rotate(-20 73.5 74)' fill='black'/><path d='M78.9 73V40'/><ellipse cx='94.5' cy='79' rx='6' ry='4.2' transform='rotate(-20 94.5 79)' fill='black'/><path d='M99.9 78V45'/><ellipse cx='115.5' cy='69' rx='6' ry='4.2' transform='rotate(-20 115.5 69)' fill='black'/><path d='M120.9 68V35'/><path d='M129 34v40'/><ellipse cx='142.5' cy='59' rx='6' ry='4.2' transform='rotate(-20 142.5 59)' fill='black'/><path d='M147.9 58V25'/><ellipse cx='163.5' cy='64' rx='6' ry='4.2' transform='rotate(-20 163.5 64)' fill='black'/><path d='M168.9 63V30'/><ellipse cx='184.5' cy='84' rx='6' ry='4.2' transform='rotate(-20 184.5 84)' fill='white' stroke-width='1.8'/><path d='M189.9 83V50'/><path d='M173.5 84h22'/><path d='M205 34v40' stroke-width='1.2'/><path d='M208.5 34v40' stroke-width='3'/><text x='210' y='111' text-anchor='end' font-size='15' font-weight='bold' font-family='sans-serif' fill='black' stroke='none'>Melodie D</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tonfolgen und Lösungen",
+    "art": "text",
+    "text": "Reisemelodie, acht gleich lange Töne\nc  d  f  e  |  g  e  d  c\n\nVerlauf\nhinauf, hinauf, hinunter, hinauf, hinunter, hinunter, hinunter\n\nTäuschmelodien mit demselben Verlauf\n1.   d  e  a  g  |  a  f  e  d\n2.   c  e  g  f  |  a  g  e  d\n\nGeheime Melodien, der letzte Ton dauert zwei Schläge\nA    c  d  e  d  |  e  f  g\nB    g  f  e  f  |  d  e  c\nC    e  g  f  a  |  g  e  c\nD    c  e  d  f  |  a  g  c\n\nTafelbild\nDas sieht man                              Das fehlt\nhinauf und hinunter                    der genaue Ton\ndie Reihenfolge der Töne           der Anfangston\n\nAuf Linien mit einem Schlüssel hat jeder Ton seinen festen Platz."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unsere eigene geheime Melodie",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Sagt: „Erfindet eine Melodie mit den Tönen c bis a. Zwei Takte, in jedem vier Schläge. Schreibt sie auf die leere Notenzeile unten auf dem Blatt.“\nHilft beim Zählen der Schläge und lässt die Blätter mit einem Nachbarpaar tauschen.",
+   "kinder": "Probieren mit Stimme oder Glockenspiel und schreiben ihre Töne auf.\nZählen in jedem Takt vier Schläge ab.\nSingen die Melodie des Nachbarpaares, das nur zuhört und prüft.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "Glockenspiel, wenn vorhanden"
+    }
+   ],
+   "kommentar": "Die Kinder wechseln noch einmal die Seite und schreiben für Fremde. Ob es gelungen ist, zeigt das Singen des Nachbarpaares. Lohnt sich, wenn das Doppelkonzert weniger Zeit braucht, oder als Beginn der nächsten Stunde."
+  },
+  "dida": {
+   "exemplar": "Die Reisemelodie steht für die Aufgabe jeder Schrift: etwas so festzuhalten, dass es auch Menschen verstehen, die nicht dabei waren. An acht Tönen erleben die Kinder im Kleinen, was in der Geschichte der Notenschrift lange gedauert hat.",
+   "gegenwart": "Viertklässler können jede Musik mit einem Tippen abspielen und verschicken. Dass man eine Melodie auch ohne Gerät weitergeben kann, ist für viele überraschend. Eigene Zeichen für Klänge haben manche schon beim Malen von Musik benutzt.",
+   "zukunft": "Wer den Sinn der Linien kennt, versteht Notenschrift als Erfindung, die ein Problem löst, und nicht als willkürliche Regel. Das hilft beim Lesen in Chor, Instrumentalunterricht und weiterführender Schule. Auch das Mittelalter begegnet den Kindern später wieder.",
+   "struktur": "Zeichen ohne Linien geben nur Beziehungen an: höher oder tiefer als der Ton davor. Linien und Schlüssel geben jedem Ton einen festen Platz. Darum hängt es von den Linien ab, ob jemand eine Melodie nur wiedererkennt oder ob er sie neu lesen kann.",
+   "zugang": "Eine Lehrkraft, die streng nach den Zeichen der Kinder singt und trotzdem das falsche Lied trifft, macht das Problem hörbar. Danach lockt die Herausforderung, selbst etwas nie Gehörtes zu singen.",
+   "reduktion": "Die Geschichte ist auf drei Schritte gekürzt: Neumen, Linien, Guidos Schlüssel und Farben. Dass Guidos Linien in Terzen lagen und wie Neumen aussahen, bleibt weg. Die Kinder schreiben im heutigen System mit fünf Linien. Der Text behauptet nicht, Guido habe die Linien erfunden, denn es gab sie schon vorher.",
+   "methodik": "Die eigene Erfindung kommt vor dem Text, weil der Text sonst eine Antwort ohne Frage wäre. Die Lehrkraft singt die Probe selbst, denn die Kinder kennen die Melodie und würden sie unbewusst ergänzen. Zwei Gruppen mit derselben Melodie ersetzen die Kontrolle durch die Lehrkraft: Stimmen beide überein, haben die Noten gewirkt. Nach 42 Minuten Hören, Malen und Lesen folgt die Bewegungspause.",
+   "diff": "Alle erfinden Zeichen, schreiben die Reisemelodie auf Linien und singen eine geheime Melodie. Basis bekommt die Karten A und B mit vielen Nachbartönen und darf Namen dazuschreiben. Erweitert bekommt C und D mit Sprüngen. Die Gruppen werden nach Aufgabe 2 gebildet: Wer die acht Noten ohne Hilfe gesetzt hat, kann mit Sprüngen arbeiten.",
+   "schwierig": "Kinder schreiben doch Buchstaben oder Linien: an die Regel erinnern und das Verbot begründen, denn die Linien kommen später. Beim Probesingen fühlen sich Kinder vorgeführt: zeigen, dass die Zeichen den Verlauf richtig wiedergeben. Eine Gruppe findet die Melodie nicht: mit einem Finger auf der Note nur den ersten Takt singen, dann den zweiten anhängen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu einer gehörten Melodie in der richtigen Reihenfolge eigene Zeichen für hoch und tief erfinden.",
+   "Die Schülerinnen und Schüler können nach dem Probesingen an einem Beispiel erklären, was Zeichen ohne Linien offenlassen.",
+   "Die Schülerinnen und Schüler können aus dem Lesetext mit Zeitangaben drei Schritte auf dem Weg zur Notenschrift wiedergeben.",
+   "Die Schülerinnen und Schüler können im Violinschlüssel auf den richtigen Linien und Zwischenräumen eine Melodie aus acht Tönen notieren.",
+   "Die Schülerinnen und Schüler können in der Gruppe nur nach dem Notenbild eine unbekannte Melodie singen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Eine Melodie geht auf die Reise",
+   "s": {
+    "titel": "Eine Melodie geht auf die Reise",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Male die Melodie mit eigenen Zeichen. Benutze keine Linien, Buchstaben oder Zahlen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 42,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "anw": "Schreibe dieselbe Melodie jetzt auf die Linien. Zeichne ganze Noten.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "malen",
+     "bis": "7",
+     "n": 8,
+     "wn": 4,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      2,
+      1,
+      0
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "anw": "Was zeigen die Linien, was deine Zeichen nicht zeigen?",
+     "loesung": "Auf den Linien sieht man genau, welcher Ton gemeint ist.\nMeine Zeichen zeigen nur, ob es hinauf oder hinunter geht.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Hier ist Platz für deine eigene geheime Melodie.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "gr": "mittel",
+     "schl": "an",
+     "takte": 2,
+     "typ": "notenlinien"
+    }
+   ]
+  }
+ ]
+}

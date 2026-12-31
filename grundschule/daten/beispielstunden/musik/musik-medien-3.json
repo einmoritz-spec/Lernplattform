@@ -1,0 +1,659 @@
+{
+ "thema": "musik/musik-medien",
+ "titel": "Drei Schlösser vor dem Internet: Darf unser Kanon online?",
+ "kurz": "Die Kinder singen einen Kanon, lernen Regeln für Lied, Aufnahme und Kinderstimmen und entscheiden sechs Fälle.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Regeln zum Urheberrecht auf Lieder, Aufnahmen und eigene Vorhaben anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-12",
+    "t": "Regeln der Mediennutzung wie Urheberrecht, Altersfreigabe beachten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wen wir fragen müssen, bevor ein Lied ins Internet darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Infokasten des Arbeitsblatts",
+     "mass": "richtig",
+     "inhalt": "erlaubte Fälle von Fällen mit nötiger Erlaubnis",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Unterstreichen der Wörter „im Unterricht“ und „ins Internet“",
+     "erw": "mit einer mündlichen Begründung zu jedem Kreuz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Regel von den 70 Jahren",
+     "mass": "rechnerisch richtig",
+     "inhalt": "den 1. Januar, ab dem ein Lied frei ist,",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechenstreifen „Todesjahr + 70 + 1“",
+     "erw": "auch bei zwei Erfindern mit verschiedenen Todesjahren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Fall der Gruppe",
+     "mass": "mit einer Begründung je Schloss",
+     "inhalt": "über eine Veröffentlichung",
+     "op": "entscheiden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen auf den Schlosskarten",
+     "erw": "und einen erlaubten anderen Weg vorschlagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kanon in zwei Gruppen",
+     "mass": "sicher in der eigenen Stimme",
+     "inhalt": "„Froh zu sein bedarf es wenig“",
+     "op": "singen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "in der Gruppe, die beginnt",
+     "erw": "und den Einsatz der zweiten Gruppe anzeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Kanon will ins Netz",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vier Ecken"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Singt mit allen „Froh zu sein bedarf es wenig“, erst einstimmig, dann als Kanon in zwei Gruppen. Die zweite Gruppe setzt ein, wenn die erste „und wer froh ist“ beginnt.\nSagt: „Stellt euch vor, wir nehmen das auf und stellen es auf die Schulseite. Dürfen wir das?“\nZeigt die vier Ecken: ja, nein, nur mit Erlaubnis, kommt darauf an. Lässt aus jeder Ecke ein Kind begründen, ohne zu bewerten.",
+    "kinder": "Singen einstimmig und im Kanon und hören auf die andere Gruppe.\nGehen in ihre Ecke.\nBegründen zum Beispiel: „Ja, wir haben selbst gesungen“, „Nein, das Lied hat jemand anderes erfunden.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): Froh zu sein bedarf es wenig"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenkarten"
+     }
+    ],
+    "kommentar": "Das Lied ist gesungen, bevor es um Rechte geht. Die Frage betrifft damit etwas Eigenes, und die Ecken machen alle Meinungen sichtbar."
+   },
+   {
+    "phase": "Drei Schlösser an der Tafel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lehrervortrag",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Malt ein Tor zum Internet und hängt drei Schlosskarten davor: Lied, Aufnahme, Kinder.\nErklärt je einen Satz: „Schloss 1: Wer ein Lied erfunden hat, bestimmt darüber. Schloss 2: Auch eine Aufnahme ist geschützt, zum Beispiel von einer Band. Schloss 3: Sind Kinder zu hören oder zu sehen, müssen ihre Eltern zustimmen.“\nSagt: „Im Unterricht dürfen wir ein Lied in der Regel einfach singen. Die Schlösser hängen am Tor nach draußen.“\nÜbt die Zeichen ein: „Arme verschränkt heißt zu, Arme weit heißt offen, Hände auf dem Rücken heißt nicht da.“\nNennt das Ziel der Stunde.",
+    "kinder": "Ordnen ihre Gründe aus den Ecken einem Schloss zu.\nWiederholen in eigenen Worten: „Wir müssen drei Sachen prüfen.“\nStellen sich hin und machen die Zeichen für zu, offen und nicht da mit.\nFragen nach, zum Beispiel: „Und wenn der Erfinder schon tot ist?“ Die Frage bleibt für das Blatt stehen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schlosskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Drei Schlösser trennen, was leicht vermischt wird. Die kurze Erklärung kommt von der Lehrkraft, weil man Regeln nicht durch Ausprobieren finden kann."
+   },
+   {
+    "phase": "Regeln anwenden und rechnen",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest den Infokasten mit der Klasse und klärt „Veröffentlichung“: „Zum ersten Mal für alle zu haben.“\nRechnet die erste Zeile von Aufgabe 2 vor: „1940 + 70 = 2010. Am 1. Januar danach ist es frei: 2011.“\nGeht herum und legt bei Bedarf den Rechenstreifen dazu.",
+    "kinder": "Kreuzen in Aufgabe 1 an und rechnen Aufgabe 2.\nVergleichen mit dem Nachbarkind und zeigen im Kasten auf die passende Regel.\nSchnelle Kinder begründen in Aufgabe 3, warum Jonas nicht recht hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rechenstreifen"
+     }
+    ],
+    "kommentar": "Das Rechnen mit Jahreszahlen macht die Schutzfrist greifbar. Beim Vergleichen wird immer wieder im Kasten nachgelesen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit Unterstreichen von „im Unterricht“ und „ins Internet“, dann Aufgabe 2 mit dem Rechenstreifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 1 und 2 ohne Hilfe, danach Aufgabe 3 schriftlich begründen."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Kreuzt an, rechnet und begründet.",
+     "Erst allein, dann mit dem Nachbarkind vergleichen",
+     "Infokasten, Rechenstreifen",
+     "Fertig, wenn Aufgabe 1 und 2 verglichen sind.",
+     "Partnerkontrolle, Lösung liegt am Pult",
+     "Blatt „Darf das Lied ins Internet?“, Aufgabe 1 und 2, dann 3"
+    ]
+   },
+   {
+    "phase": "Sechs Fälle am Tor",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Fallkarte: „Prüft jedes Schloss: offen, zu oder nicht da? Einigt euch in vier Minuten.“\nRuft die Gruppen nacheinander nach vorn: „Drei von euch sind die Schlösser, ein Kind liest den Fall vor.“ Hängt jeden Fall an die Tafel.\nErgänzt fehlende Schlösser mit einer Frage: „Und wer ist auf dem Film zu sehen?“",
+    "kinder": "Lesen ihren Fall und sprechen die drei Schlösser durch.\nStellen sich als drei Schlösser vor das Tor und zeigen mit den Armen zu, offen oder nicht da.\nBegründen in ein bis zwei Sätzen: „Das Lied ist frei, aber die Aufnahme von der CD ist geschützt. Darum brauchen wir eine Erlaubnis.“\nPrüfen beim Zuhören, ob alle drei Schlösser vorkamen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fallkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schlosskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen zu den Fällen"
+     }
+    ],
+    "kommentar": "Jede Gruppe muss alle drei Schlösser ansprechen, auch wenn nur eines zu ist. So entsteht eine Prüfreihe statt eines Bauchgefühls.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fall 1, 4 oder 5: Die Fragen auf den Schlosskarten nacheinander vorlesen und beantworten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fall 2, 3 oder 6: Zusätzlich einen Weg vorschlagen, wie es ohne fremde Erlaubnis gehen könnte."
+     }
+    ],
+    "auftrag": [
+     "4 Minuten",
+     "Prüft euren Fall an allen drei Schlössern.",
+     "In der Vierergruppe",
+     "Schlosskarten mit Fragen, Infokasten",
+     "Fertig, wenn ihr zu jedem Schloss offen, zu oder nicht da sagen könnt.",
+     "Die Klasse prüft beim Vorstellen mit.",
+     "Fallkarte der Gruppe"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Liedpass",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kehrt zur ersten Frage zurück und füllt mit den Kindern den Liedpass an der Tafel aus. Liest die Lebensdaten aus dem Liederbuch vor: August Mühling, 1776 bis 1847.\nFragt: „In welcher Ecke würdet ihr jetzt stehen? Wer hat seine Meinung geändert und warum?“\nLässt den Kanon zum Abschluss noch einmal singen: „Hier drinnen brauchen wir dafür keinen Schlüssel.“",
+    "kinder": "Rechnen: „1847 + 70 = 1917, also nach unserer Regel frei ab dem 1. Januar 1918.“\nStellen fest: „Schloss 1 ist offen, die Aufnahme wäre unsere eigene. Nur Schloss 3 ist zu, wir müssen unsere Eltern fragen.“\nBegründen ihre neue Ecke und singen im Kanon.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): Froh zu sein bedarf es wenig"
+     }
+    ],
+    "kommentar": "Die Anfangsfrage wird mit denselben drei Schlössern beantwortet. Der Liedpass bleibt als Vorlage im Musikheft oder an der Wand."
+   }
+  ],
+  "material": "Je Kind: Blatt „Darf das Lied ins Internet?“, Stift\nLehrkraft: Tafel mit gemaltem Tor, Magnete, Lösungsblatt am Pult, Liederbuch der App\nJe Gruppe (6 Gruppen): 1 Fallkarte, 3 Schlosskarten\nFür die Reserve: Zettel zum Rechnen",
+  "notizen": "Ohne Aufnahme\n– In dieser Stunde wird nichts aufgenommen und nichts hochgeladen, die Frage bleibt ein Gedankenspiel. Soll daraus Ernst werden: Bei Kindern bis 14 Jahre müssen nach einer Handreichung für Schulen in Sachsen-Anhalt die Erziehungsberechtigten in die Veröffentlichung einwilligen. Regeln im eigenen Land bei der Schulleitung erfragen.\nPlan B\n– Zeit knapp: nur drei Fälle vorstellen, die anderen hängen mit Schlössern am Tor.\n– Unruhe bei Vier Ecken: mit Fingern 1 bis 4 vom Platz abstimmen.\n– Kanon mit der App: Dort setzt die zweite Stimme schon nach einem Takt ein („bedarf“). Beide Einsätze klingen zusammen.\nErwartete Ergebnisse\n– Blatt: nein, ja, nein, ja. 2029 und 2031.\n– Lösungen zu den Fällen liegen als Text bei.\nOrganisation\n– Die Regeln sind für Kinder vereinfacht und ersetzen keine Rechtsauskunft. Nachfragen zu Einzelfällen sammeln und nicht aus dem Bauch beantworten.\n– Erzählt ein Kind von eigenen Uploads zu Hause, nicht vor der Klasse bewerten.",
+  "sachanalyse": "Das Lied\n– Wer ein Lied komponiert, hat als Urheber das Recht zu entscheiden, was mit dem Werk geschieht [[mudbpbvg 1]]\n– Das Urheberrecht erlischt 70 Jahre nach dem Tod des Urhebers. Die Frist beginnt mit dem Ablauf des Todesjahres [[mudmizurh 1]]\n– Bei Musikstücken mit Text zählt der Beteiligte, der am längsten gelebt hat [[mudmizurh 1]]\nDie Aufnahme\n– Auch ausübende Künstler wie Sängerinnen, Sänger und Bands sind mit ihrer Darbietung geschützt [[mudbpbwer 1]]\n– Musikaufnahmen sind seit der Gesetzesänderung von 2013 bis 70 Jahre nach der Veröffentlichung geschützt [[mudbpbwer 1]]\n– Ein altes, frei gewordenes Werk kann in einer noch geschützten Aufnahme vorliegen [[mudbpbwer 1]]\nDrinnen und draußen\n– Unterricht im Klassenverband ist in der Regel nicht öffentlich, Musik darf dort ohne Vergütung aufgeführt und wiedergegeben werden [[mudmizauf 1]]\n– Wer fremde Musik aufnimmt und ins Internet stellt, braucht dafür grundsätzlich eine eigene Erlaubnis, auch wenn die Aufführung selbst erlaubt ist [[mudmizauf 1]]\n– Außerhalb des privaten Bereichs braucht die Nutzung fremder Musik in der Regel eine Erlaubnis, auch wenn sie nur im Hintergrund eines ins Netz gestellten Videos läuft [[mudbpbnut 1]]\n– Frei nutzbar sind gemeinfreie Werke und Inhalte, deren freie Lizenz die Nutzung erlaubt [[mudbpbnut 1]]\nDie Kinder\n– Bildnisse dürfen nur mit Einwilligung der abgebildeten Person verbreitet oder öffentlich zur Schau gestellt werden [[mudiright 117]]\n– Nach einer Handreichung für Schulen in Sachsen-Anhalt müssen bei Kindern bis 14 Jahre die Erziehungsberechtigten in die Veröffentlichung von Fotos, Filmen und Tonaufnahmen einwilligen [[mudlsads 2]]",
+  "lernvoraussetzungen": "Die Kinder addieren im Zahlenraum bis zur Million sicher und lesen kurze Sachtexte. Kanonsingen in zwei Gruppen ist bekannt oder wird im Einstieg kurz geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Jahreszahlen addieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die eigene Stimme halten, während andere etwas anderes singen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "eine Meinung begründen und eine andere stehen lassen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Lied und Aufnahme werden für dasselbe gehalten."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: „Selbst gesungen“ wird mit „selbst erfunden“ gleichgesetzt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rechenstreifen und Fragen auf den Schlosskarten geben eine feste Reihenfolge",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 und Fälle mit zwei geschlossenen Schlössern für Kinder, die weiterdenken",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Erlaubnis, geschützt, frei, veröffentlichen an die Tafel schreiben und benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Ecken nur zur Meinung, nicht als Test, damit sich niemand bloßgestellt fühlt",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ecken-, Schloss- und Fallkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Im Liederbuch der App die Angaben zu „Froh zu sein bedarf es wenig“ aufrufen und den Kanoneinsatz selbst probieren",
+    "tage": 1
+   },
+   {
+    "t": "Tor an die Tafel malen, vier Ecken freiräumen, Lösungsblatt ans Pult legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eckenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ja",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nur mit Erlaubnis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kommt darauf an",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schlosskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Schloss 1: Lied\nWer hat es erfunden? Ist es schon frei?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schloss 2: Aufnahme\nWer singt und spielt darauf? Wir selbst oder andere?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schloss 3: Kinder\nHört oder sieht man Kinder? Haben die Eltern zugestimmt?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fall 1: Wir singen „Froh zu sein“ selbst und nehmen es auf. Die Aufnahme soll auf die Schulseite.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 2: „Froh zu sein“ kommt von einer CD aus dem Jahr 2019. Es läuft in einem Film ohne Kinder. Der Film soll ins Internet.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 3: Wir singen ein neues Lied aus dem Radio und nehmen es auf. Die Aufnahme soll auf die Schulseite.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 4: Wir singen ein neues Lied aus dem Radio im Musikunterricht. Niemand nimmt etwas auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 5: Wir erfinden selbst ein Lied, singen es und nehmen es auf. Die Aufnahme soll auf die Schulseite.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 6: Wir filmen unseren Tanz. Dazu läuft das neue Lied einer Band. Der Film soll ins Internet.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rechenstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Todesjahr + 70 = ____\n____ + 1 = ____ (frei ab 1. Januar)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Drei Schlösser vor dem Internet\n\n1 Lied          2 Aufnahme          3 Kinder\n\nLiedpass\nLied: Froh zu sein bedarf es wenig\nText und Melodie: August Mühling (1776 bis 1847)\nLied frei ab: 1847 + 70 = 1917, also 1. Januar 1918\nAufnahme: unsere eigene\nKinder zu hören: ja, die Eltern müssen zustimmen"
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen zu den Fällen",
+    "art": "text",
+    "text": "Fall 1: Lied offen (frei). Aufnahme offen (unsere eigene). Kinder zu: Eltern fragen.\n\nFall 2: Lied offen (frei). Aufnahme zu (2019, noch geschützt): Erlaubnis nötig. Kinder: nicht da. Anderer Weg: selbst singen und die Eltern fragen.\n\nFall 3: Lied zu: Erlaubnis nötig. Aufnahme offen (unsere eigene). Kinder zu: Eltern fragen. Anderer Weg: ein altes, freies Lied singen und die Eltern fragen.\n\nFall 4: Nichts verlässt den Unterricht. Singen ist in der Regel ohne Erlaubnis möglich.\n\nFall 5: Lied offen: Wir sind die Erfinder und entscheiden gemeinsam. Aufnahme offen (unsere eigene). Kinder zu: Eltern fragen.\n\nFall 6: Lied zu und Aufnahme zu: Erlaubnis nötig. Kinder zu: Sie sind zu sehen, Eltern fragen. Anderer Weg: zu selbst erfundener Musik tanzen und die Eltern fragen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Liedforscher im Liederbuch",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Recherche",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Zeigt im Liederbuch „Alle meine Entchen“ und liest die Angabe unter dem Lied vor: „Text: Ernst Anschütz (1780 bis 1861).“\nFragt: „Ab welchem 1. Januar wäre der Text nach unserer Regel frei?“\nLässt danach ein Lied suchen, bei dem kein Todesjahr steht: „Was müsste man noch herausfinden?“",
+   "kinder": "Rechnen 1861 + 70 = 1931, also frei ab dem 1. Januar 1932.\nFinden zum Beispiel „Leise rieselt der Schnee“ und sagen: „Hier fehlt das Todesjahr, das müssten wir nachschlagen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App (Musik, Lieder)"
+    },
+    {
+     "typ": "frei",
+     "name": "Zettel zum Rechnen"
+    }
+   ],
+   "kommentar": "Lohnt sich für eine Klasse, die beim Rechnen schnell fertig ist. Die Kinder merken, dass die Regel nur hilft, wenn man die Lebensdaten kennt."
+  },
+  "dida": {
+   "exemplar": "Der Kanon auf der Schulseite steht für alles, was Kinder später selbst hochladen: Tanzvideos, Musik unter Spielszenen, eigene Lieder. Er ist ein gutes Beispiel, weil Lied, Aufnahme und Kinder dabei verschiedene Antworten ergeben.",
+   "gegenwart": "Kinder in Klasse 4 kennen vielleicht Videos mit Musik und möchten selbst welche zeigen. Zugleich singen sie in der Schule fremde Lieder, ohne dass jemand um Erlaubnis bittet. Dieser Gegensatz ist die Frage der Stunde.",
+   "zukunft": "In den weiterführenden Schulen entstehen Referate, Filme und Seiten mit fremden Inhalten. Dort hilft die Gewohnheit, erst zu fragen, wem etwas gehört. Die Trennung von Werk und Aufnahme trägt auch bei Bildern, Texten und Filmen.",
+   "struktur": "An einer veröffentlichten Musik hängen mehrere Rechte gleichzeitig: das des Erfinders am Lied, das der Ausübenden an der Aufnahme und das der Personen, die zu hören oder zu sehen sind. Ein offenes Schloss öffnet die anderen nicht. Dazu kommt der Ort: Im Unterricht gelten andere Regeln als im Internet.",
+   "zugang": "Zuerst wird gesungen, dann kommt die scheinbar einfache Frage nach der Schulseite. Die vier Ecken zeigen, dass kluge Kinder verschieden antworten. Drei Schlösser an einem Tor geben der unsichtbaren Regel eine Gestalt.",
+   "reduktion": "Ausgewählt sind Schutzdauer, Aufnahme und Einwilligung. Verwertungsgesellschaften, Privatkopie und die Regeln für Schulfeste bleiben weg. „Wer ein Lied erfindet, bestimmt darüber“ steht für das Urheberrecht. Das ist vereinfacht, weil Nutzungsrechte auch vergeben werden können, für die Frage „Wen fragen wir?“ bleibt es richtig.",
+   "methodik": "Regeln werden hier kurz erklärt und nicht entdeckt, denn sie sind von Menschen gesetzt. Das Nachdenken beginnt bei den Fällen. Die Gruppen bekommen verschiedene Fälle, damit das Vorstellen für die anderen neu ist. Der Kanon rahmt die Stunde und hält sie im Fach Musik.",
+   "diff": "Alle entscheiden Fälle mit denselben drei Schlössern. Basis hat den Rechenstreifen und einen Fall, bei dem die Fragen auf den Karten direkt zur Antwort führen. Erweitert bearbeitet Aufgabe 3 und sucht einen erlaubten anderen Weg. Entschieden wird bei Aufgabe 2: Wer das „+ 1“ vergisst, bekommt den Streifen.",
+   "schwierig": "Kinder rechnen nur 70 Jahre dazu: das Jahr mit dem Finger zu Ende laufen lassen und fragen, wann der nächste 1. Januar ist. Ein Fall wird mit „Ist doch egal“ abgetan: fragen, wie es wäre, wenn es das eigene Lied wäre. Die Klasse streitet über einen Sonderfall: notieren, nachschlagen und in der nächsten Stunde klären."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Infokasten des Arbeitsblatts richtig erlaubte Fälle von Fällen mit nötiger Erlaubnis unterscheiden.",
+   "Die Schülerinnen und Schüler können mit der Regel von den 70 Jahren rechnerisch richtig den 1. Januar, ab dem ein Lied frei ist, berechnen.",
+   "Die Schülerinnen und Schüler können an einem Fall der Gruppe mit einer Begründung je Schloss über eine Veröffentlichung entscheiden.",
+   "Die Schülerinnen und Schüler können beim Kanon in zwei Gruppen sicher in der eigenen Stimme „Froh zu sein bedarf es wenig“ singen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Darf das Lied ins Internet?",
+   "kurz": "Regeln zum Urheberrecht an Fällen anwenden, ausrechnen, ab wann ein Lied frei ist, und Lied und Aufnahme unterscheiden.",
+   "von": "ab:musik/musik-medien#k4",
+   "s": {
+    "titel": "Darf das Lied ins Internet?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Wem gehört ein Lied?",
+     "text": "Wer ein Lied erfindet, bestimmt darüber. Wer ein fremdes Lied ins Internet stellt, braucht eine Erlaubnis. Im Unterricht darf man es meist einfach singen.\n**Freie Lieder:** Nach dem Tod bleibt ein Lied 70 Jahre geschützt. Am 1. Januar danach ist es frei. Bei zwei Erfindern zählt, wer länger gelebt hat.\n**Aufnahmen** sind auch geschützt, bis 70 Jahre nach der Veröffentlichung.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Braucht man hier eine Erlaubnis? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "ja",
+       "nein"
+      ],
+      [
+       "Die Klasse singt im Unterricht ein neues Lied aus dem Radio.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Tom stellt einen Film ins Internet. Hinten läuft leise ein neues Lied.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Eine Frau stellt ein Lied ins Internet, das sie erfunden hat.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Eine Band stellt das neue Lied einer anderen Band ins Internet.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "0,20,20",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ab wann ist das Lied frei? Rechne.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wer hat das Lied gemacht?",
+       "frei ab dem 1. Januar"
+      ],
+      [
+       "Eine Frau hat Melodie und Text erfunden. Sie starb 1940.",
+       "2011"
+      ],
+      [
+       "Ein Mann hat Melodie und Text erfunden. Er starb 1958.",
+       "[2029]"
+      ],
+      [
+       "Melodie: Anna, gestorben 1930. Text: Karl, gestorben 1960.",
+       "[2031]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "0,48",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein altes Lied ist frei. Jonas nimmt es von einer CD aus dem Jahr 2020 für seinen Film. Er sagt: „Der Film darf ohne Erlaubnis ins Internet.“ Hat er recht? Begründe. Was könnte er sonst tun?",
+     "loesung": "Nein. Das Lied ist frei, aber die Aufnahme von 2020 ist noch geschützt. Er kann das Lied selbst singen und aufnehmen oder um Erlaubnis fragen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

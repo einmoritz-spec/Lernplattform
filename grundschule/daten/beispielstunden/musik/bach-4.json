@@ -1,0 +1,638 @@
+{
+ "thema": "musik/bach",
+ "titel": "Wie kommt ein Rhythmus durch 79 Jahre? Post in die Zukunft",
+ "kurz": "Die Kinder prüfen im Versuch, ob Tasten oder Noten einen Rhythmus besser bewahren, und schreiben einen Rhythmusbrief mit Namen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen eigenen Rhythmus lesen, notieren und für andere spielbar weitergeben",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-17",
+    "t": "Noten- und Pausenwerte in Verbindung mit der eigenen Musikpraxis lesen und notieren (BO),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie Musik lange erhalten bleibt, und schreibe einen Rhythmus für später auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Versuch",
+     "mass": "an Anfang und Ende der Kette",
+     "inhalt": "das Weitergeben durch Tasten und durch Noten",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „gleich geblieben“ und „verändert“",
+     "erw": "mit einer Vermutung, an welcher Stelle sich etwas verändert hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Menuetts in G-Dur",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum zu Noten auch der Name gehört"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne Namen weiß später niemand, …“",
+     "erw": "mit den Namen Petzold und Bach"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit genau vier Schlägen in jedem Takt",
+     "inhalt": "einen eigenen Rhythmus",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Viertelnoten, Achtelpaaren und Viertelpausen von den Bausteinkarten",
+     "erw": "mit einer halben Note oder einer Spielanweisung für zwei Klänge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus einem fremden Rhythmusbrief",
+     "mass": "im gleichmäßigen Grundschlag",
+     "inhalt": "den notierten Rhythmus",
+     "op": "klatschen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Rhythmussilben und einem Partnerkind",
+     "erw": "allein nach einmaligem Anschauen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Klatschen bis 1829",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lehrervortrag",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „1750“ und „1829“ an die Tafel und klatscht einmal einen kurzen Rhythmus vor.\nSagt: „1750 starb Johann Sebastian Bach. 1829 wurde ein großes Werk von ihm in Berlin aufgeführt. Rechnet: Wie viele Jahre liegen dazwischen?“\nFragt: „Stellt euch vor, mein Rhythmus soll so lange unterwegs sein. Ein Aufnahmegerät haben wir nicht. Wie kommt er heil an?“\nHält die Ideen in Stichwörtern fest.",
+    "kinder": "Rechnen: „79 Jahre.“\nSchlagen vor: „Weitersagen“, „auswendig lernen“, „aufschreiben“.\nKlatschen den Rhythmus aus dem Kopf nach und merken, dass manche ihn schon anders klatschen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rhythmen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Zeitspanne macht aus dem Notieren ein echtes Problem. Die eigenen Vorschläge werden gleich danach überprüft."
+   },
+   {
+    "phase": "Versuch: Tast-Post gegen Noten-Post",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet vier Ketten aus je etwa sechs Kindern, die hintereinander sitzen. Zwei Ketten sind Tast-Post, zwei sind Noten-Post.\nTippt dem ersten Kind der Tast-Post Rhythmus A auf die Schulter, ohne dass andere zusehen. Gibt der Noten-Post die Karte mit Rhythmus B.\nLässt am Ende jeweils das letzte Kind klatschen und zeigt dann die Karte.\nWechselt die Rollen: Jetzt bekommt jede Kette die andere Post, dazu Rhythmus C zum Tasten und D als Noten.",
+    "kinder": "Tast-Post: Tippen den Rhythmus dem nächsten Kind auf die Schulter, einmal und stumm.\nNoten-Post: Lesen die Karte, tippen den Rhythmus auf das eigene Knie und geben die Karte weiter.\nHören das letzte Kind, vergleichen mit der Karte und sagen: „gleich geblieben“ oder „verändert“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rhythmuskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rhythmen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Beide Wege laufen durch gleich viele Kinder, das macht den Vergleich fair. Der Rollenwechsel zeigt, dass es am Weg liegt und nicht an der Gruppe.",
+    "auftrag": [
+     "11 Minuten",
+     "Gebt den Rhythmus bis zum letzten Kind weiter und vergleicht.",
+     "In Ketten zu etwa sechs Kindern",
+     "Rhythmussilben auf der Noten-Post",
+     "Fertig, wenn jede Kette beide Wege ausprobiert hat.",
+     "Vergleich mit der Rhythmuskarte",
+     "Versuch „Tast-Post und Noten-Post“"
+    ],
+    "teile": [
+     {
+      "n": "Tast-Post",
+      "t": "Den Rhythmus einmal auf die Schulter getippt bekommen und ebenso weitergeben. Wer nicht berührt werden möchte, lässt ihn sich auf die Tischplatte tippen."
+     },
+     {
+      "n": "Noten-Post",
+      "t": "Die Karte lesen, den Rhythmus auf das eigene Knie tippen, die Karte weitergeben."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Geschichten aus Noten",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Geschichte von 1829 vor und fragt: „Was brauchten die Menschen in Berlin, um Bachs Musik aufzuführen?“\nLiest die Geschichte vom Menuett vor und fragt: „Was fehlte hier?“\nSchreibt an die Tafel, was in einen guten Rhythmusbrief gehört.",
+    "kinder": "Verbinden den Versuch mit der Geschichte: „Sie brauchten Noten.“\nFolgern: „Der richtige Name hat gefehlt. Darum dachten alle, es ist von Bach.“\nNennen für den Brief: Noten, Name, Datum und wie man spielt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zwei Geschichten zum Vorlesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Versuch zeigt, was Noten leisten, das Menuett zeigt, was ihnen fehlen kann. Aus beidem leiten die Kinder die Regeln für den eigenen Brief ab."
+   },
+   {
+    "phase": "Mein Rhythmusbrief",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Klatscht mit allen Aufgabe 1 und zeigt am ersten Takt, wie man die Schläge zählt.\nSagt: „Erfindet zwei Takte. Jeder Takt hat vier Schläge. Klatscht leise, was ihr schreibt.“\nPrüft beim Herumgehen die Taktsummen: „Zeig mir mit dem Finger Schlag 1, 2, 3 und 4.“",
+    "kinder": "Klatschen Aufgabe 1 mit Rhythmussilben.\nNotieren zwei Takte und zählen jeden Takt nach.\nFüllen Name, Datum und Spielweise aus. Schnelle Kinder lösen Aufgabe 4.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bausteinkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App zum Anhören und Nachprüfen"
+     }
+    ],
+    "kommentar": "Leises Klatschen beim Schreiben hält Zeichen und Klang zusammen. Der Rhythmus bleibt kurz, damit Zeit zum Nachzählen ist.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfinde zwei Takte, schreibe sie auf und fülle den Absender aus.",
+     "Allein",
+     "Bausteinkarten, Aufgabe 1 als Muster",
+     "Fertig, wenn jeder Takt vier Schläge hat und dein Name auf dem Brief steht.",
+     "Mit dem Finger mitzählen und leise klatschen",
+     "Arbeitsblatt „Post in die Zukunft“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Bausteinkarten für einen Takt legen, klatschen und dann abschreiben. Danach den zweiten Takt ebenso."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Karten arbeiten, eine halbe Note verwenden oder zwei Klänge vorschreiben, zum Beispiel klatschen und stampfen. Dann Aufgabe 4."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Die Post ist da",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Partnerkontrolle",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt die Briefe mit dem Nachbarkind tauschen: „Klatsche, was da steht, nicht was du vermutest.“\nBittet zwei Paare, einen Brief vor allen zu klatschen.\nFragt zum Ziel: „Was muss auf dem Papier stehen, damit euer Rhythmus auch nach 79 Jahren stimmt?“\nSammelt die Briefe ein und vereinbart, wann oder von wem sie geöffnet werden.",
+    "kinder": "Klatschen den fremden Rhythmus und fragen nach, wenn etwas nicht lesbar ist.\nDer Absender hört zu und sagt: „Ja, so war er gemeint“ oder verbessert die Noten.\nAntworten: „Die Noten, damit er gleich bleibt. Der Name, damit man weiß, von wem er ist.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer Umschlag für alle Briefe"
+     }
+    ],
+    "kommentar": "Erst wenn ein anderes Kind den Rhythmus richtig klatscht, hat die Notation ihre Aufgabe erfüllt. Diese Rückmeldung kommt nicht von der Lehrkraft, sondern aus der Sache."
+   }
+  ],
+  "material": "1 großer Umschlag für alle Rhythmusbriefe\nWenn vorhanden: ein Gerät mit dem Rhythmusbaukasten der App\nStühle für vier Ketten hintereinander\nFür die Reserve: 4 Rhythmusbriefe der Kinder",
+  "notizen": "Plan B\n– Die Tast-Post kommt unverändert an: loben und die Kette um einige Kinder verlängern oder den Rhythmus schneller tippen.\n– Die Noten-Post verändert sich: auf der Karte zeigen, wo falsch gelesen wurde. Die Karte selbst ist gleich geblieben.\n– Kein Gerät: Zu zweit klatschen und mitzählen statt anhören.\n– Zeit knapp: ein Takt statt zwei.\nErwartete Ergebnisse\n– 1829 minus 1750 sind 79 Jahre.\n– Erwartet wird, dass sich eher die Tast-Post verändert. Geht der Versuch anders aus, wird das Ergebnis so festgehalten.\n– Jeder Takt hat vier Schläge.\nOrganisation\n– Versuch auf dem Flur, in der Aula oder im freigeräumten Klassenraum. Antippen nur an der Schulter und nur, wenn das Kind einverstanden ist.\n– Den Umschlag mit Datum beschriften und an eine andere Klasse geben oder bis zum Ende des Schuljahres aufheben.",
+  "sachanalyse": "Nach Bachs Tod\n– Bach wurde an der Johanniskirche in Leipzig beigesetzt, und das Grab geriet bald in Vergessenheit [[mudndbach 485–488]]\n– Am 11. März 1829 leitete Felix Mendelssohn Bartholdy in der Berliner Singakademie eine Aufführung der Matthäus-Passion, mit der eine Bach-Renaissance begann [[mudndmend 53–58]]\n– Von 1850 bis 1900 gab die Bach-Gesellschaft eine kritische Gesamtausgabe der Werke in 46 Bänden heraus [[mudndbach 485–488]]\n– Heute erinnern unter anderem das Bachhaus in Eisenach, das Bach-Stammhaus in Wechmar und eine Ausstellung im Schlossmuseum Arnstadt an ihn [[mudmizmus 1]]\nWerk und Name\n– Das berühmte Menuett in G-Dur komponierte der Dresdner Organist Christian Petzold (1677–1733) [[mudsaepez 2]]\n– Bach übertrug es in das zweite Klavierbüchlein für Anna Magdalena, darum wurde es lange ihm zugeschrieben [[mudsaepez 2]]\n– Eine Passion ist die Vertonung eines Berichts der Evangelien über das Leiden und Sterben Jesu [[mudoepass 1]]\n– Von Bachs Passionen sind die Johannes- und die Matthäus-Passion erhalten [[mudndbach 485–488]]",
+  "lernvoraussetzungen": "Hilfreich ist, wenn die Kinder Viertelnote, Achtelpaar und Viertelpause kennen und den 4/4-Takt zählen können. Die Rhythmussilben ta und ti-ti stehen auf den Karten. Über Bach müssen sie noch nichts wissen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Viertelnoten, Achtelpaare und Viertelpausen lesen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einen Grundschlag halten",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "behutsam mit anderen umgehen und ein Nein achten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das berühmte Menuett in G-Dur ist von Bach.",
+     "b": [
+      "mudsaepez",
+      "2"
+     ]
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Ein Achtelpaar wird als zwei Schläge gezählt, der Takt wird dann zu kurz."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bausteinkarten zum Legen eines Takts vor dem Schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Halbe Note, zweiter Klang und Aufgabe 4 für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Rhythmussilben unter den Noten mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tast-Post auf der Tischplatte als Wahl anbieten",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Rhythmuskarten, Bausteinkarten und Arbeitsblätter drucken, Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Rhythmen einmal selbst klatschen und tippen",
+    "tage": 1
+   },
+   {
+    "t": "Platz für vier Ketten schaffen, Flur oder Aula absprechen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rhythmuskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "A\nta ti-ti ta ti-ti\nti-ti ta ta (Pause)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 704 125'><g font-family='sans-serif' font-size='44' font-weight='bold' text-anchor='middle'><text x='28' y='78'>4</text><text x='28' y='118'>4</text></g><ellipse cx='96' cy='100' rx='11' ry='8' transform='rotate(-20 96 100)' fill='black'/><path d='M106 97V40' stroke='black' stroke-width='3'/><ellipse cx='154' cy='100' rx='11' ry='8' transform='rotate(-20 154 100)' fill='black'/><path d='M164 97V40' stroke='black' stroke-width='3'/><ellipse cx='188' cy='100' rx='11' ry='8' transform='rotate(-20 188 100)' fill='black'/><path d='M198 97V40' stroke='black' stroke-width='3'/><path d='M162.5 44H199.5' stroke='black' stroke-width='9'/><ellipse cx='236' cy='100' rx='11' ry='8' transform='rotate(-20 236 100)' fill='black'/><path d='M246 97V40' stroke='black' stroke-width='3'/><ellipse cx='294' cy='100' rx='11' ry='8' transform='rotate(-20 294 100)' fill='black'/><path d='M304 97V40' stroke='black' stroke-width='3'/><ellipse cx='328' cy='100' rx='11' ry='8' transform='rotate(-20 328 100)' fill='black'/><path d='M338 97V40' stroke='black' stroke-width='3'/><path d='M302.5 44H339.5' stroke='black' stroke-width='9'/><path d='M362 40V120' stroke='black' stroke-width='3'/><ellipse cx='396' cy='100' rx='11' ry='8' transform='rotate(-20 396 100)' fill='black'/><path d='M406 97V40' stroke='black' stroke-width='3'/><ellipse cx='430' cy='100' rx='11' ry='8' transform='rotate(-20 430 100)' fill='black'/><path d='M440 97V40' stroke='black' stroke-width='3'/><path d='M404.5 44H441.5' stroke='black' stroke-width='9'/><ellipse cx='478' cy='100' rx='11' ry='8' transform='rotate(-20 478 100)' fill='black'/><path d='M488 97V40' stroke='black' stroke-width='3'/><ellipse cx='548' cy='100' rx='11' ry='8' transform='rotate(-20 548 100)' fill='black'/><path d='M558 97V40' stroke='black' stroke-width='3'/><path transform='translate(610 80) scale(2.6)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z'/><path d='M668 40V120' stroke='black' stroke-width='3'/><path d='M677 40V120' stroke='black' stroke-width='7'/></svg>"
+     },
+     {
+      "v": "B\nta ta ti-ti ta\nti-ti ti-ti ta (Pause)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 704 125'><g font-family='sans-serif' font-size='44' font-weight='bold' text-anchor='middle'><text x='28' y='78'>4</text><text x='28' y='118'>4</text></g><ellipse cx='96' cy='100' rx='11' ry='8' transform='rotate(-20 96 100)' fill='black'/><path d='M106 97V40' stroke='black' stroke-width='3'/><ellipse cx='166' cy='100' rx='11' ry='8' transform='rotate(-20 166 100)' fill='black'/><path d='M176 97V40' stroke='black' stroke-width='3'/><ellipse cx='224' cy='100' rx='11' ry='8' transform='rotate(-20 224 100)' fill='black'/><path d='M234 97V40' stroke='black' stroke-width='3'/><ellipse cx='258' cy='100' rx='11' ry='8' transform='rotate(-20 258 100)' fill='black'/><path d='M268 97V40' stroke='black' stroke-width='3'/><path d='M232.5 44H269.5' stroke='black' stroke-width='9'/><ellipse cx='306' cy='100' rx='11' ry='8' transform='rotate(-20 306 100)' fill='black'/><path d='M316 97V40' stroke='black' stroke-width='3'/><path d='M362 40V120' stroke='black' stroke-width='3'/><ellipse cx='396' cy='100' rx='11' ry='8' transform='rotate(-20 396 100)' fill='black'/><path d='M406 97V40' stroke='black' stroke-width='3'/><ellipse cx='430' cy='100' rx='11' ry='8' transform='rotate(-20 430 100)' fill='black'/><path d='M440 97V40' stroke='black' stroke-width='3'/><path d='M404.5 44H441.5' stroke='black' stroke-width='9'/><ellipse cx='466' cy='100' rx='11' ry='8' transform='rotate(-20 466 100)' fill='black'/><path d='M476 97V40' stroke='black' stroke-width='3'/><ellipse cx='500' cy='100' rx='11' ry='8' transform='rotate(-20 500 100)' fill='black'/><path d='M510 97V40' stroke='black' stroke-width='3'/><path d='M474.5 44H511.5' stroke='black' stroke-width='9'/><ellipse cx='548' cy='100' rx='11' ry='8' transform='rotate(-20 548 100)' fill='black'/><path d='M558 97V40' stroke='black' stroke-width='3'/><path transform='translate(610 80) scale(2.6)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z'/><path d='M668 40V120' stroke='black' stroke-width='3'/><path d='M677 40V120' stroke='black' stroke-width='7'/></svg>"
+     },
+     {
+      "v": "C\nti-ti ta ti-ti ta\nta ta ti-ti (Pause)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 704 125'><g font-family='sans-serif' font-size='44' font-weight='bold' text-anchor='middle'><text x='28' y='78'>4</text><text x='28' y='118'>4</text></g><ellipse cx='84' cy='100' rx='11' ry='8' transform='rotate(-20 84 100)' fill='black'/><path d='M94 97V40' stroke='black' stroke-width='3'/><ellipse cx='118' cy='100' rx='11' ry='8' transform='rotate(-20 118 100)' fill='black'/><path d='M128 97V40' stroke='black' stroke-width='3'/><path d='M92.5 44H129.5' stroke='black' stroke-width='9'/><ellipse cx='166' cy='100' rx='11' ry='8' transform='rotate(-20 166 100)' fill='black'/><path d='M176 97V40' stroke='black' stroke-width='3'/><ellipse cx='224' cy='100' rx='11' ry='8' transform='rotate(-20 224 100)' fill='black'/><path d='M234 97V40' stroke='black' stroke-width='3'/><ellipse cx='258' cy='100' rx='11' ry='8' transform='rotate(-20 258 100)' fill='black'/><path d='M268 97V40' stroke='black' stroke-width='3'/><path d='M232.5 44H269.5' stroke='black' stroke-width='9'/><ellipse cx='306' cy='100' rx='11' ry='8' transform='rotate(-20 306 100)' fill='black'/><path d='M316 97V40' stroke='black' stroke-width='3'/><path d='M362 40V120' stroke='black' stroke-width='3'/><ellipse cx='408' cy='100' rx='11' ry='8' transform='rotate(-20 408 100)' fill='black'/><path d='M418 97V40' stroke='black' stroke-width='3'/><ellipse cx='478' cy='100' rx='11' ry='8' transform='rotate(-20 478 100)' fill='black'/><path d='M488 97V40' stroke='black' stroke-width='3'/><ellipse cx='536' cy='100' rx='11' ry='8' transform='rotate(-20 536 100)' fill='black'/><path d='M546 97V40' stroke='black' stroke-width='3'/><ellipse cx='570' cy='100' rx='11' ry='8' transform='rotate(-20 570 100)' fill='black'/><path d='M580 97V40' stroke='black' stroke-width='3'/><path d='M544.5 44H581.5' stroke='black' stroke-width='9'/><path transform='translate(610 80) scale(2.6)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z'/><path d='M668 40V120' stroke='black' stroke-width='3'/><path d='M677 40V120' stroke='black' stroke-width='7'/></svg>"
+     },
+     {
+      "v": "D\nti-ti ti-ti ta ta\nta ti-ti ta (Pause)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 704 125'><g font-family='sans-serif' font-size='44' font-weight='bold' text-anchor='middle'><text x='28' y='78'>4</text><text x='28' y='118'>4</text></g><ellipse cx='84' cy='100' rx='11' ry='8' transform='rotate(-20 84 100)' fill='black'/><path d='M94 97V40' stroke='black' stroke-width='3'/><ellipse cx='118' cy='100' rx='11' ry='8' transform='rotate(-20 118 100)' fill='black'/><path d='M128 97V40' stroke='black' stroke-width='3'/><path d='M92.5 44H129.5' stroke='black' stroke-width='9'/><ellipse cx='154' cy='100' rx='11' ry='8' transform='rotate(-20 154 100)' fill='black'/><path d='M164 97V40' stroke='black' stroke-width='3'/><ellipse cx='188' cy='100' rx='11' ry='8' transform='rotate(-20 188 100)' fill='black'/><path d='M198 97V40' stroke='black' stroke-width='3'/><path d='M162.5 44H199.5' stroke='black' stroke-width='9'/><ellipse cx='236' cy='100' rx='11' ry='8' transform='rotate(-20 236 100)' fill='black'/><path d='M246 97V40' stroke='black' stroke-width='3'/><ellipse cx='306' cy='100' rx='11' ry='8' transform='rotate(-20 306 100)' fill='black'/><path d='M316 97V40' stroke='black' stroke-width='3'/><path d='M362 40V120' stroke='black' stroke-width='3'/><ellipse cx='408' cy='100' rx='11' ry='8' transform='rotate(-20 408 100)' fill='black'/><path d='M418 97V40' stroke='black' stroke-width='3'/><ellipse cx='466' cy='100' rx='11' ry='8' transform='rotate(-20 466 100)' fill='black'/><path d='M476 97V40' stroke='black' stroke-width='3'/><ellipse cx='500' cy='100' rx='11' ry='8' transform='rotate(-20 500 100)' fill='black'/><path d='M510 97V40' stroke='black' stroke-width='3'/><path d='M474.5 44H511.5' stroke='black' stroke-width='9'/><ellipse cx='548' cy='100' rx='11' ry='8' transform='rotate(-20 548 100)' fill='black'/><path d='M558 97V40' stroke='black' stroke-width='3'/><path transform='translate(610 80) scale(2.6)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z'/><path d='M668 40V120' stroke='black' stroke-width='3'/><path d='M677 40V120' stroke='black' stroke-width='7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zwei Geschichten zum Vorlesen",
+    "art": "text",
+    "text": "Die Geschichte von 1829\n1750 starb Johann Sebastian Bach in Leipzig. Sein Grab wurde bald vergessen.\nAm 11. März 1829 leitete Felix Mendelssohn Bartholdy in Berlin die Matthäus-Passion von Bach.\nDanach begann eine Zeit, in der viele Menschen Bachs Musik neu entdeckten.\n\nDie Geschichte vom Menuett\nEin berühmtes Menuett in G-Dur steht in einem Notenbüchlein für Bachs Frau Anna Magdalena. Bach hatte es dort hineingeschrieben.\nLange dachte man deshalb: Das Stück ist von Bach.\nAber komponiert hat es ein anderer. Er hieß Christian Petzold und war Organist in Dresden."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "1750: Bach stirbt in Leipzig.\n1829: Aufführung der Matthäus-Passion in Berlin\nDazwischen liegen 79 Jahre.\n\nWas gehört in einen Rhythmusbrief?\nNoten: Der Rhythmus bleibt gleich.\nName und Datum: Man weiß, von wem und von wann er ist.\nSpielweise: Man weiß, wie er klingen soll."
+   },
+   {
+    "id": "k4",
+    "name": "Rhythmen für die Lehrkraft",
+    "art": "text",
+    "text": "Alle vier Rhythmen haben zwei Takte im 4/4-Takt. Jede Silbe ta und jedes ti-ti dauert einen Schlag, die Pause auch.\n\nRhythmus A:  ta ti-ti ta ti-ti | ti-ti ta ta (Pause)\nRhythmus B:  ta ta ti-ti ta | ti-ti ti-ti ta (Pause)\nRhythmus C:  ti-ti ta ti-ti ta | ta ta ti-ti (Pause)\nRhythmus D:  ti-ti ti-ti ta ta | ta ti-ti ta (Pause)\n\nRunde 1:  Tast-Post mit A, Noten-Post mit B\nRunde 2:  Die Ketten tauschen. Tast-Post mit C, Noten-Post mit D\n\nDie Karten A und C erst zeigen, wenn die Kette fertig ist.\nFür den Einstieg:  ti-ti ta ta ta"
+   },
+   {
+    "id": "k5",
+    "name": "Bausteinkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "ta",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 100 100'><ellipse cx='48' cy='100' rx='11' ry='8' transform='rotate(-20 48 100)' fill='black'/><path d='M58 97V40' stroke='black' stroke-width='3'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "ti-ti",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 100 100'><ellipse cx='30' cy='100' rx='11' ry='8' transform='rotate(-20 30 100)' fill='black'/><path d='M40 97V40' stroke='black' stroke-width='3'/><ellipse cx='64' cy='100' rx='11' ry='8' transform='rotate(-20 64 100)' fill='black'/><path d='M74 97V40' stroke='black' stroke-width='3'/><path d='M38.5 44H75.5' stroke='black' stroke-width='9'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 20 100 100'><path transform='translate(36 76) scale(2.8)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z'/></svg>",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vier Briefe, ein Stück",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Präsentation"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt vier Rhythmusbriefe nebeneinander: „Das wird unser Klassenstück. Wer hat es komponiert?“\nZählt vier Schläge vor und lässt jede Gruppe ihren Brief klatschen, ohne Lücke dazwischen.\nFragt: „Welche Namen müssen nun auf das Programm?“",
+   "kinder": "Üben in vier Gruppen je einen Brief und klatschen sie nacheinander, zusammen acht Takte.\nNennen alle vier Namen: „Sonst denkt später jemand, es war nur einer.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "4 Rhythmusbriefe der Kinder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Briefe früh fertig sind. Die Kinder lesen fremde Noten im Zusammenhang und wenden die Einsicht zum Namen auf ein gemeinsames Stück an. Für das Stundenziel fehlt ohne sie nichts."
+  },
+  "dida": {
+   "exemplar": "Die Aufführung von 1829 steht dafür, dass Musik ihren Komponisten überdauern kann. Das Menuett von Petzold steht für die Gegenseite: Das Stück ist geblieben, der richtige Name war lange nicht damit verbunden.",
+   "gegenwart": "Heute speichern Kinder Musik mit einem Fingertipp. Dass etwas beim Weitersagen anders ankommt, lässt sich mit jedem Flüsterspiel ausprobieren. Auch auf eigene Bilder schreiben sie ihren Namen.",
+   "zukunft": "Noten als Speicher zu begreifen, gibt dem Lesen und Schreiben von Rhythmen einen Sinn. Die Frage nach dem Namen führt weiter zum Urheberrecht und zum Umgang mit fremden Bildern, Texten und Liedern.",
+   "struktur": "Musik verklingt, das Zeichen bleibt. Damit ein Rhythmus gleich ankommt, müssen Schreibende und Lesende dieselben Zeichen kennen. Noten sagen aber nur, was gespielt wird. Von wem es stammt, muss eigens dazugeschrieben werden.",
+   "zugang": "Zwei Ketten mit verschiedenem Weg liefern in wenigen Minuten einen hörbaren Unterschied. Die 79 Jahre machen die Frage groß genug, dass Weitersagen allein nicht mehr überzeugt.",
+   "reduktion": "Ausgewählt ist der Rhythmus, Tonhöhen bleiben weg. Zwei Takte mit Viertelnoten, Achtelpaaren und Pausen genügen, um das Bewahren zu zeigen. Von Bachs Nachwirkung kommen nur die Aufführung von 1829 und das Menuett vor. Der Versuch zeigt das Prinzip und behauptet nicht, wie Bachs Noten im Einzelnen überliefert wurden.",
+   "methodik": "Der Versuch steht vor den Geschichten, damit die Kinder selbst auf die Noten kommen. Danach schreibt jedes Kind allein, denn nur so merkt es, ob seine Zeichen lesbar sind. Geprüft wird durch Tausch und nicht durch die Lehrkraft, weil ein Brief für andere bestimmt ist.",
+   "diff": "Alle notieren zwei Takte und setzen ihren Namen darunter. Basis legt jeden Takt zuerst mit Bausteinkarten. Erweitert verwendet eine halbe Note oder zwei Klänge und löst Aufgabe 4. Stimmt nach dem ersten Takt die Zahl der Schläge nicht, kommen die Karten auf den Tisch.",
+   "schwierig": "Ein Achtelpaar wird als zwei Schläge gezählt: beim Klatschen mit dem Fuß tippen, ein Tipp ist ein Schlag. In der Kette wird gelacht und geredet: Die Tast-Post läuft stumm, das letzte Kind hebt die Hand. Beim Tausch klatscht das Kind aus dem Gedächtnis: mit dem Finger unter den Noten mitgehen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Versuch an Anfang und Ende der Kette das Weitergeben durch Tasten und durch Noten vergleichen.",
+   "Die Schülerinnen und Schüler können am Beispiel des Menuetts in G-Dur mit eigenen Worten erklären, warum zu Noten auch der Name gehört.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit genau vier Schlägen in jedem Takt einen eigenen Rhythmus notieren.",
+   "Die Schülerinnen und Schüler können aus einem fremden Rhythmusbrief im gleichmäßigen Grundschlag den notierten Rhythmus klatschen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Post in die Zukunft",
+   "s": {
+    "titel": "Post in die Zukunft",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Sprich den Rhythmus. Klatsche ihn dann. Zähle in jedem Takt vier Schläge.",
+     "sym": [
+      "sprechen"
+     ],
+     "modus": "lesen",
+     "takt": 4,
+     "takte": 2,
+     "n": 1,
+     "vorrat": "zwei",
+     "pause": true,
+     "silben": true,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "aa",
+       "aa",
+       "v",
+       "v",
+       "v",
+       "v",
+       "pv"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "niveau": 1,
+     "weg": [
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "anw": "Erfinde einen Rhythmus mit zwei Takten. Übe in Zeile 1. Schreibe ihn sauber in Zeile 2.",
+     "sym": [
+      "schreiben"
+     ],
+     "modus": "erfinden",
+     "takt": 4,
+     "takte": 2,
+     "n": 2,
+     "vorrat": "vier",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "aa",
+       "v",
+       "v",
+       "aa",
+       "h",
+       "h"
+      ],
+      [
+       "aa",
+       "v",
+       "v",
+       "aa",
+       "aa",
+       "aa",
+       "v",
+       "v"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "niveau": 2,
+     "weg": [
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       5
+      ]
+     ]
+    },
+    {
+     "anw": "Fülle den Absender aus. Schreibe oben das Datum dazu.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Komponiert von",
+       ""
+      ],
+      [
+       "So spielt man es",
+       ""
+      ],
+      [
+       "Diese Post ist für",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "48,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "",
+     "text": "Das berühmte Menuett in G-Dur komponierte **Christian Petzold**. Bach schrieb es in ein Notenbüchlein. Lange dachte man, es sei von Bach.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was hätte geholfen, damit niemand den Komponisten verwechselt? Begründe.",
+     "loesung": "Petzolds Name hätte bei den Noten stehen müssen. Dann wäre klar gewesen, wer das Stück komponiert hat.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

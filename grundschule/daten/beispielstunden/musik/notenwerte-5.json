@@ -1,0 +1,521 @@
+{
+ "thema": "musik/notenwerte",
+ "quellenThemen": [
+  "musik/genau-hoeren"
+ ],
+ "titel": "Kann man lang klatschen? Kurze und lange Klänge",
+ "kurz": "Die Kinder lauschen, hüpfen und klatschen kurze und lange Klänge und kleben daraus eine Klangzeile, die alle spielen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Kurze und lange Klänge unterscheiden, mit Streifen darstellen und als Klangzeile spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "grafische Notationen in Klänge umsetzen,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie ich kurze und lange Klänge spiele und lege.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lauschen mit geschlossenen Augen",
+     "mass": "bis zum letzten hörbaren Rest",
+     "inhalt": "die Dauer eines Klangs mit der Hand",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei einem sehr kurzen und einem sehr langen Klang",
+     "erw": "auch bei einem leise angeschlagenen Klang"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lied „Häschen in der Grube“",
+     "mass": "passend zum gesungenen Text",
+     "inhalt": "kurze und lange Klänge in Bewegung",
+     "op": "umsetzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Gruppe",
+     "erw": "auch beim letzten „Häschen hüpf“, das anders klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit kurzen und langen Papierstreifen",
+     "mass": "in der gehörten Reihenfolge",
+     "inhalt": "eine Klangzeile",
+     "op": "anordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach einer Vorbildkarte",
+     "erw": "nach dem Gehör und als eigene Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einer gelegten Klangzeile",
+     "mass": "gleichmäßig mit der Klasse",
+     "inhalt": "kurze und lange Klänge mit Händen und Stimme",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf den Finger der Lehrkraft",
+     "erw": "als Kind, das mit dem Finger zeigt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wann ist der Klang weg?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt den Finger auf die Lippen und wartet, bis es still ist.\nSagt: „Augen zu. Eine Hand geht hoch, wenn der Klang beginnt, und erst herunter, wenn er ganz weg ist.“\nSchlägt die Triangel an und lässt sie ausklingen. Klopft danach einmal auf den Tisch. Schlägt die Triangel dann noch einmal ganz leise an.\nKlatscht einmal: „Kurz oder lang? Kann man denn auch lang klatschen?“ Lässt die Frage offen und nennt das Ziel.",
+    "kinder": "Lauschen und halten die Hand oben, solange sie die Triangel hören.\nHeben die Hand beim Klopfen und lassen sie sofort wieder fallen. Lauschen dem leisen Klang nach.\nSagen: „Das eine war lang, das andere kurz.“\nProbieren aus und lachen: „Das geht gar nicht!“ oder „Ich reibe die Hände.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Triangel, sonst Topfdeckel oder Glas mit Löffel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tisch zum Klopfen"
+     }
+    ],
+    "kommentar": "Die Hand macht sichtbar, wie lange jedes Kind etwas hört. Die offene Frage zum Klatschen trägt durch die ganze Stunde."
+   },
+   {
+    "phase": "Kurz und lang mit Stimme und Händen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sammelt Ideen für langes Klatschen und einigt sich auf eine: klatschen und die Hände langsam auseinanderziehen, dazu singen alle „suuu“.\nZeigt kurz: kleiner Klatscher, dazu „su“.\nMacht Echo-Runden: „Ich vor, ihr nach.“ Nimmt Muster 1 bis 4, jedes zweimal, ohne Pause dazwischen.\nLässt am Ende nur noch flüstern und klatschen.",
+    "kinder": "Zeigen ihre Ideen und probieren sie gemeinsam aus.\nKlatschen und singen kurze und lange Klänge.\nAntworten im Echo. Beim langen Klang bleiben die Hände in Bewegung, bis „suuu“ zu Ende ist.\nSagen: „Meine Hände sind kurz, aber die Stimme bleibt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Muster und Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der Klatscher selbst bleibt kurz, die Stimme und die Bewegung füllen die Länge. So ist ein langer Klang mehr als ein kurzer mit Pause dahinter."
+   },
+   {
+    "phase": "Häschen hüpf!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt mit allen „Häschen in der Grube“. Alle hocken und schlafen, bis das Häschen hüpft.\nWiederholt nur „Häschen hüpf!“: „Welche Klänge sind kurz? Welcher ist lang?“\nZeigt die Bewegung: zwei kleine Hüpfer am Platz, dann ein großer Hüpfer mit weiten Armen.\nTeilt die Klasse: Eine Hälfte singt, die andere hüpft. Danach wird getauscht.",
+    "kinder": "Singen und spielen das schlafende Häschen.\nFinden heraus: „Häs“ und „chen“ sind kurz, „hüpf“ ist lang.\nHüpfen klein, klein, groß und singen dazu.\nTauschen und achten darauf, dass Füße und Lied zusammenpassen.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Häschen in der Grube“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Muster und Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Kinder hören die Längen nun in einem Lied heraus und spüren sie in den Beinen. Der weite Hüpfer braucht mehr Zeit, das passt zum langen Klang.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit einer Gruppe hüpfen und dabei „kurz, kurz, lang“ sprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auf das letzte „Häschen hüpf!“ achten: Es klingt lang, lang, lang. Dafür eine passende Bewegung finden."
+     }
+    ]
+   },
+   {
+    "phase": "Aus Klängen werden Streifen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält einen kurzen und einen langen Streifen hoch: „Welcher klingt wie ‚Häs‘? Welcher wie ‚hüpf‘?“\nLässt Kinder „Häs-chen hüpf“ an die Tafel heften, von links nach rechts.\nLegt zwei kurze Streifen genau über einen langen: „Was fällt euch auf?“\nHeftet Muster 3 an, fährt mit dem Finger darüber, alle spielen.",
+    "kinder": "Ordnen zu: „Der kleine ist kurz. Der große ist lang.“\nHeften kurz, kurz, lang und singen dazu.\nEntdecken: „Zwei kurze sind so lang wie ein langer.“\nSpielen lang, kurz, kurz mit Händen und Stimme nach dem Finger.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 lange und 6 kurze Streifen für die Tafel, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Länge auf dem Papier entspricht der Länge des Klangs. Das Übereinanderlegen macht das Verhältnis sichtbar, ohne dass jemand rechnen muss."
+   },
+   {
+    "phase": "Unsere Klangzeile",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt an jedes Paar einen weißen Grundstreifen, 2 lange und 4 kurze Streifen.\nZeigt die Auftragskarten: hören, legen, spielen, kleben.\nKlatscht und singt Muster 1, danach Muster 3. Die Paare legen, was sie hören.\nSagt: „Jetzt erfindet ihr eine eigene Zeile. Der weiße Streifen muss ganz voll sein.“ Geht herum und spielt die Zeilen mit.",
+    "kinder": "Lauschen, spielen das Muster nach und legen es auf den Grundstreifen.\nLegen eigene Zeilen, spielen sie und tauschen Streifen aus.\nPrüfen: Der Grundstreifen ist voll, nichts steht über.\nKleben ihre liebste Zeile auf und üben sie zweimal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Grundstreifen, 2 lange und 4 kurze Streifen, 1 Klebestift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorbildkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Grundstreifen sorgt dafür, dass alle Zeilen gleich lang sind. Darum lassen sie sich später ohne Lücke hintereinander spielen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Vorbildkarte aussuchen, nachlegen, spielen und aufkleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei verschiedene volle Zeilen finden, beide spielen und die schönere aufkleben."
+     }
+    ],
+    "auftrag": [
+     "9 Minuten",
+     "Legt eine Klangzeile, spielt sie und klebt sie auf.",
+     "Zu zweit, ein Kind zeigt, beide spielen",
+     "Vorbildkarten",
+     "Fertig, wenn der Streifen voll ist und ihr zweimal gespielt habt.",
+     "Passt jeder Klang zu seinem Streifen?",
+     "Aufgeklebte Klangzeile"
+    ]
+   },
+   {
+    "phase": "Reflexion: Die lange Klangschlange",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Heftet sechs Klangzeilen in eine Reihe. Fährt langsam mit dem Finger darüber, alle spielen ohne Pause.\nSpielt eine Zeile vor: „Welche war das? Woran habt ihr es gehört?“\nFragt noch einmal: „Kann man lang klatschen?“\nDaumenprobe: „Ich kann kurze und lange Klänge spielen und legen.“ Zum Abschied klingt die Triangel, bis alle Hände unten sind.",
+    "kinder": "Spielen die ganze Schlange mit Händen und Stimme.\nZeigen auf die Zeile: „Am Anfang waren zwei kurze.“\nAntworten: „Der Klatscher ist immer kurz. Mit der Stimme wird es lang.“\nZeigen den Daumen und lauschen dem letzten Klang nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Klangzeilen der Kinder, Magnete"
+     },
+     {
+      "typ": "frei",
+      "name": "Triangel"
+     }
+    ],
+    "kommentar": "In der Schlange spielt die Klasse Zeilen, die andere gelegt haben. Die Frage vom Anfang bekommt eine Antwort, die alle selbst erprobt haben."
+   }
+  ],
+  "material": "1 Triangel (Ersatz: Topfdeckel oder Glas mit Löffel)\nMagnete\nJe Paar: 1 weißer Grundstreifen (20 × 4 cm), 2 lange Streifen (10 × 4 cm, blau), 4 kurze Streifen (5 × 4 cm, gelb), 1 Klebestift\nFür die Tafel aus Tonpapier: 3 lange Streifen (40 × 10 cm), 6 kurze Streifen (20 × 10 cm)",
+  "notizen": "Plan B\n– Kein Gerät für das Liederbuch: Die Lehrkraft singt das Lied, die Klasse steigt bei „Häschen hüpf!“ ein.\n– Hüpfen ist zu laut oder zu eng: kleine Hüpfer mit zwei Fingern in der Hand, der lange Klang als weiter Bogen mit dem Arm.\n– Zeit knapp: Beim Legen nur Muster 1 vorgeben und dann gleich erfinden lassen.\nErwartete Ergebnisse\n– Volle Zeilen sind zum Beispiel lang, lang oder kurz, kurz, lang oder lang, kurz, kurz oder viermal kurz. Auch kurz, lang, kurz ist richtig, es spielt sich schwerer.\nSicherheit\n– Beim Hüpfen am eigenen Platz bleiben und eine Armlänge Abstand halten.\nOrganisation\n– Niemand muss allein vorsingen oder vorspielen. Jede Zeile spielt die ganze Klasse.\n– Manchen Kindern ist es unangenehm, die Augen zu schließen. Sie schauen auf den Boden.",
+  "sachanalyse": "Lange und kurze Töne in der Musik\n– Notenwerte sind keine absolute Zeitangabe. Sie sind gestuft und nur im Verhältnis zueinander festgelegt [[mudomtrh 1]]\n– Jeder Wert lässt sich in zwei gleich lange kleinere teilen [[mudomtrh 1]]\n– Wie lange ein Ton tatsächlich klingt, hängt vom Tempo ab [[mudomt 1]]\n– Eine Pause ist eine gemessene Stille [[mudomtrh 1]]\n– Mehrstimmige Werke wurden seit dem 12. Jahrhundert mit Quadratnoten notiert, die noch keine eigenen Zeichen für lang und kurz kannten [[mudoenot 1]]\n– Erst die spätere Mensuralnotation gab die Tondauer mit unterschiedlichen Zeichen an [[mudmensur 1]]\nVom Tun zum Zeichen\n– Aufgeschrieben wird, was die Kinder vorher musikalisch erfahren haben [[muabrun 83]]\n– Beim Arrangieren werden Rhythmen zuerst gesprochen, geklatscht und gestampft, Instrumente kommen danach nacheinander dazu [[muawege 9]]\nWie lange ein Klang zu hören ist\n– Die Tondauer ist die Zeit, in der ein Ton gehalten wird [[muadauer 1]]\n– Ein Klang dauert so lange, wie die Schallquelle schwingt. Hält man die Triangel fest, ist nichts mehr zu hören [[kintsch 11]]\n– Manche Schwingungen klingen rasch ab: Ein Klopfen auf den Tisch ist nur kurz zu hören [[muaprim 34]]",
+  "lernvoraussetzungen": "Die Kinder machen Bewegungen und kurze Klatschmuster nach. „Häschen in der Grube“ haben sie schon gesungen. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "„Häschen in der Grube“ mitsingen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Klatschmuster als Echo nachmachen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "zwei Dinge nach ihrer Länge vergleichen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "still werden und kurze Zeit lauschen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eigene Planung: „Lang“ könnte mit „laut“ oder „langsam“ verwechselt werden."
+    },
+    {
+     "t": "Eigene Planung: Kinder könnten den langen Klang zu früh beenden und schon den nächsten beginnen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorbildkarten zum Nachlegen und gemeinsames Hüpfen in der Gruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei verschiedene volle Zeilen finden und auf das letzte „Häschen hüpf!“ achten",
+     "art": "diff"
+    },
+    {
+     "t": "„Kurz“ kurz sprechen und „lang“ lang ziehen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei kurze Streifen sind genau so lang wie ein langer",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Häschen in der Grube“ mit der Klasse singen",
+    "tage": 4
+   },
+   {
+    "t": "Streifen für 12 Paare schneiden: 12 Grundstreifen, 24 lange, 48 kurze, dazu die großen Streifen für die Tafel",
+    "tage": 1
+   },
+   {
+    "t": "Auftragskarten und Vorbildkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Triangel ausprobieren: Wie lange hört man sie im Klassenraum?",
+    "tage": 0
+   },
+   {
+    "t": "Die vier Muster in ruhigem Tempo üben, zwei kurze Klänge dauern so lange wie ein langer",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Muster und Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Vier Muster, alle gleich lang\n1.  su  su  suuu     (kurz, kurz, lang)\n2.  suuu  suuu     (lang, lang)\n3.  suuu  su  su     (lang, kurz, kurz)\n4.  su  su  su  su     (viermal kurz)\n\nEin langer Klang dauert ungefähr eine Sekunde, zwei kurze zusammen ebenso.\n\nHäschen in der Grube saß und schlief, saß und schlief.\nArmes Häschen bist du krank,\ndass du nicht mehr hüpfen kannst?\nHäschen hüpf! Häschen hüpf! Häschen hüpf!\n\nDie ersten beiden „Häschen hüpf!“ klingen kurz, kurz, lang.\nDas letzte klingt lang, lang, lang."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kurz und lang\n\nHäs     chen     hüpf\nkurz     kurz     lang     (Streifen darüber heften)\n\nZwei kurze sind so lang wie ein langer.\n\nUnsere Klangschlange     (Zeilen der Kinder nebeneinander)"
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "legen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "spielen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "kleben",
+      "r": "",
+      "bild": "zeichen:kleben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorbildkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 54' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6.5' y='12' width='37' height='30' rx='3' fill='lightgray'/><rect x='46.5' y='12' width='37' height='30' rx='3' fill='lightgray'/><rect x='86.5' y='12' width='77' height='30' rx='3'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 54' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6.5' y='12' width='77' height='30' rx='3'/><rect x='86.5' y='12' width='77' height='30' rx='3'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 54' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6.5' y='12' width='77' height='30' rx='3'/><rect x='86.5' y='12' width='37' height='30' rx='3' fill='lightgray'/><rect x='126.5' y='12' width='37' height='30' rx='3' fill='lightgray'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 54' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6.5' y='12' width='37' height='30' rx='3' fill='lightgray'/><rect x='46.5' y='12' width='37' height='30' rx='3' fill='lightgray'/><rect x='86.5' y='12' width='37' height='30' rx='3' fill='lightgray'/><rect x='126.5' y='12' width='37' height='30' rx='3' fill='lightgray'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klänge im Klassenraum",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Kreisgespräch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Sucht an eurem Platz einen kurzen und einen langen Klang. Es darf nichts kaputtgehen.“\nLässt nach zwei Minuten einige Paare vorspielen. Die Klasse zeigt die Dauer mit der Hand.\nHeftet zu jedem Klang einen kurzen oder langen Streifen an.",
+   "kinder": "Tippen, reiben, rollen einen Stift über den Tisch oder summen.\nSpielen zu zweit vor. Die anderen halten die Hand oben, solange sie etwas hören.\nSagen: „Rollen ist lang, Tippen ist kurz.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Gegenstände auf dem Tisch"
+    },
+    {
+     "typ": "frei",
+     "name": "Streifen für die Tafel"
+    }
+   ],
+   "kommentar": "Kurz und lang werden auf Alltagsgeräusche übertragen. Das lohnt sich, wenn die Klangzeilen früh kleben und die Klasse noch gut zuhört."
+  },
+  "dida": {
+   "exemplar": "„Häschen hüpf!“ steht für die vielen Rhythmen, in denen sich längere und kürzere Klänge abwechseln. Der Ruf hat nur drei Silben, und der Unterschied ist beim Hüpfen deutlich zu spüren. An so einem kleinen Baustein lässt sich das Zuordnen von Klang und Zeichen vollständig zeigen.",
+   "gegenwart": "Kurze und lange Signale umgeben die Kinder: der Schulgong, das Hupen auf der Straße, die Klingel am Fahrrad. Beim Schreibenlernen sprechen sie Wörter gedehnt, um Laute zu finden. Auf die Dauer eines Klangs zu achten, knüpft daran an.",
+   "zukunft": "Bald bekommen kurze und lange Klänge eigene Silben und danach eigene Zeichen. Dann hilft die Erfahrung, dass zwei kurze zusammen genau so lange dauern wie ein langer. Auf ihr bauen später alle genauen Längen in der Musik auf.",
+   "struktur": "Die Dauer des Klangs entspricht der Länge des Streifens, die Reihenfolge der Klänge der Reihenfolge von links nach rechts. Kurz und lang gelten nur im Vergleich: Ohne einen kurzen Klang daneben ist keiner lang. Der volle Grundstreifen hält das Verhältnis fest, zwei kurze ersetzen immer einen langen.",
+   "zugang": "„Kann man lang klatschen?“ klingt nach Quatsch und lässt sich sofort ausprobieren. Die Hände geben eine andere Antwort als die Stimme. Dieser Widerspruch lenkt das Hören auf die Dauer, ohne dass das Wort erklärt werden muss.",
+   "reduktion": "Es gibt nur zwei Längen im Verhältnis eins zu zwei. Noten, Rhythmussilben, Takt und Pausen kommen nicht vor. „Lang“ meint hier einen Schlag und „kurz“ einen halben, das bleibt der Lehrkraft überlassen. Richtig ist die Vereinfachung, weil Längen in der Musik ohnehin nur im Verhältnis zueinander festgelegt sind.",
+   "methodik": "Zuerst wird gelauscht, dann geklatscht und gehüpft und erst nach der Hälfte der Stunde gelegt. Naheliegend wäre, mit Wörtern und Silben zu beginnen. Dabei ginge es aber leicht um die Zahl der Silben statt um ihre Dauer. Streifen passen besser als Punkte, weil ihre Länge das zeigt, worum es geht.",
+   "diff": "Alle spielen, legen und kleben eine Zeile. Basis hat Vorbildkarten in der Hand und hüpft in der Gruppe mit. Erweitert legt nach Gehör und sucht zwei verschiedene volle Zeilen. Entschieden wird beim Legen von Muster 1: Wer die Reihenfolge nach dem zweiten Hören noch nicht findet, bekommt eine Vorbildkarte.",
+   "schwierig": "Lange Klänge werden laut statt lang: denselben Klang flüstern lassen, die Hände ziehen trotzdem weit auseinander. Der nächste Klang kommt zu früh: mit dem Finger langsam über den Streifen fahren und erst am Rand weitergehen. Eine Zeile wird nicht voll oder steht über: zwei kurze Streifen auf einen langen legen und tauschen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lauschen mit geschlossenen Augen bis zum letzten hörbaren Rest die Dauer eines Klangs mit der Hand zeigen.",
+   "Die Schülerinnen und Schüler können beim Lied „Häschen in der Grube“ passend zum gesungenen Text kurze und lange Klänge in Bewegung umsetzen.",
+   "Die Schülerinnen und Schüler können mit kurzen und langen Papierstreifen in der gehörten Reihenfolge eine Klangzeile anordnen.",
+   "Die Schülerinnen und Schüler können nach einer gelegten Klangzeile gleichmäßig mit der Klasse kurze und lange Klänge mit Händen und Stimme spielen."
+  ]
+ },
+ "blaetter": []
+}

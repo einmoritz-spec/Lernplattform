@@ -1,0 +1,689 @@
+{
+ "thema": "musik/musik-medien",
+ "titel": "Ihr seid das Mikrofon: So gelingt unsere Liedaufnahme",
+ "kurz": "Die Kinder machen drei Testaufnahmen, lesen Lautstärkebilder und verbessern damit die Aufnahme eines gemeinsam gesungenen Liedes.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ein Lied unter Anleitung aufnehmen, die Aufnahme anhören und verbessern",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-11",
+    "t": "einfache musikalische Beiträge unter Anleitung aufnehmen und wiedergeben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie unser Lied auf einer Aufnahme gut klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Testaufnahmen",
+     "mass": "mit den Wörtern „gut“, „zu leise“ oder „gestört“",
+     "inhalt": "den Klang der Aufnahmen",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen direkt nach jedem Anhören",
+     "erw": "mit einem Satz dazu, woher der Unterschied kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe von drei Lautstärkebildern",
+     "mass": "richtig",
+     "inhalt": "den Fehlern einer Aufnahme die passenden Bilder",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bewegungen aus der Bewegungspause als Hilfe",
+     "erw": "und erklären, wann man einen Knall herausschneiden kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Testaufnahmen",
+     "mass": "in kurzen Sätzen",
+     "inhalt": "zwei Tipps für eine gute Aufnahme",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Abschreiben von der passenden Tippkarte",
+     "erw": "ohne Karte in eigenen Worten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Aufnehmen des Liedes",
+     "mass": "verlässlich",
+     "inhalt": "die vereinbarten Aufnahmeregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer einzigen Aufgabe aus der Rollenkarte",
+     "erw": "und den anderen mit Handzeichen helfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ihr seid das Mikrofon",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das Aufnahmegerät ausgeschaltet in die Mitte und wartet.\nSagt: „Stellt euch vor, das Gerät ist kaputt. Ihr seid das Mikrofon. Augen zu, nur hören.“\nSingt die erste Zeile von „Auf der Mauer, auf der Lauer“ dreimal: nah am Kreis, dann im Weggehen bis zur Wand, dann wieder nah, während sie eine Mappe auf den Tisch fallen lässt.\nFragt: „Was hat das Mikrofon beim ersten, zweiten und dritten Mal gehört?“\nNennt das Ziel: „Am Ende gibt es eine Aufnahme von unserem Lied, auf der man jedes Wort versteht.“",
+    "kinder": "Vermuten, was es mit dem Gerät auf sich hat.\nSchließen die Augen und hören zu.\nSagen zum Beispiel: „Du bist weggegangen“, „Am Ende war es ganz leise“, „Es hat geknallt, da habe ich ein Wort nicht verstanden.“\nLesen das Ziel an der Tafel mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Aufnahmegerät der Schule, 1 Mappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Störungen werden zuerst mit den eigenen Ohren erlebt. So wissen die Kinder schon, worauf sie bei der Technik achten, bevor ein Gerät läuft."
+   },
+   {
+    "phase": "Unser Lied: mit Lücken singen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Singt die erste Strophe vor, spielt sie danach im Liederbuch ab und singt mit.\nErklärt die sechste Strophe: „Statt Wanze und tanzen ist es ganz still. In der Lücke tippen wir nur mit dem Finger auf das Knie.“\nGibt Einsatz und Schluss mit der Hand und übt beide Strophen zweimal.\nFragt: „Was würde das Mikrofon in den Lücken hören?“",
+    "kinder": "Hören zu und singen mit.\nLassen in der sechsten Strophe die Wörter weg und tippen dabei lautlos.\nAchten auf Einsatz und Schluss.\nAntworten: „Jedes Rascheln“, „Wenn einer lacht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): Auf der Mauer, auf der Lauer"
+     }
+    ],
+    "kommentar": "Die stillen Stellen der sechsten Strophe machen das Lied zum guten Prüfstück: In der Lücke fällt jede Störung auf."
+   },
+   {
+    "phase": "Drei Testaufnahmen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt Dreiergruppen mit je einem Gerät und einer Rollenkarte je Kind ein. Kinder ohne Einwilligung bekommen „Technik“ oder „Geräusch“.\nMacht Starten, Stoppen und Abspielen einmal vor.\nGibt den Satz vor: „Auf der Mauer sitzt ’ne kleine Wanze.“\nGeht herum und fragt: „Was war bei Aufnahme 2 anders als bei Aufnahme 1? Was blieb gleich?“",
+    "kinder": "Suchen ihren Platz im Flur oder Raum und starten nacheinander die drei Aufnahmen aus Aufgabe 1.\nHören jede Aufnahme sofort an und kreuzen auf dem Blatt an.\nErzählen: „Der Satz war gleich, nur der Abstand war anders.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Aufnahmegerät der Schule und 1 Blatt Papier zum Rascheln"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Satz bleibt gleich, nur eine Sache ändert sich. So lässt sich der Unterschied auf Abstand oder Störung zurückführen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nach jeder Aufnahme sofort anhören und nur eine Zeile der Tabelle ankreuzen, dann erst die nächste Aufnahme."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich eine vierte Aufnahme planen: Was passiert bei zwei Schritten Abstand? Das Ergebnis mündlich melden."
+     }
+    ],
+    "auftrag": [
+     "15 Minuten",
+     "Macht drei Testaufnahmen, hört sie an und kreuzt an.",
+     "Zu dritt, jedes Kind mit einer Rolle",
+     "Rollenkarte, Vorführung am Gerät",
+     "Fertig, wenn in jeder Zeile von Aufgabe 1 ein Kreuz steht.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Blatt „Die Testaufnahme“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir sind das Lautstärkebild",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt die Kinder in einer Reihe auf. Jedes Kind ist ein Strich: Arme hoch heißt laut, Arme tief heißt leise.\nSingt „la“ gleich laut und geht an der Reihe entlang, dann immer leiser. Klatscht beim dritten Mal in einer Pause einmal kräftig.\nFragt: „Wie sieht unser Bild jetzt aus?“",
+    "kinder": "Heben die Arme so hoch, wie laut es bei ihnen klingt.\nSehen die Reihe entlang: gleich hoch, abfallend, oder ein einzelner hoher Strich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Platz für eine Reihe"
+     }
+    ],
+    "kommentar": "Der Körper wird zum Schaubild. Damit ist die Darstellung auf dem Blatt schon einmal selbst gebaut, bevor sie gelesen wird."
+   },
+   {
+    "phase": "Bilder lesen und Tipps schreiben",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt Bild A auf dem Blatt: „So sah unsere Reihe beim ersten Mal aus.“\nLässt Aufgabe 2 zu zweit bearbeiten und legt Tippkarten bereit.\nSammelt zwei Tipps an der Tafel als Regeln 1 und 2.\nFragt zu Bild B: „Wo genau knallt es?“",
+    "kinder": "Ordnen den Fehlern die Bilder B und C zu.\nSchreiben Tipps, zum Beispiel „immer gleich weit weg bleiben“ und „einen ruhigen Ort suchen“.\nZeigen in Bild B auf die Pause zwischen den Sätzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Tipps entstehen aus den eigenen Aufnahmen und werden gleich gebraucht. Darum stehen sie als Regeln an der Tafel.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2. Die passende Tippkarte aussuchen und den Tipp abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 2 ohne Karten, danach Aufgabe 3 zum Herausschneiden."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Findet zu jedem Fehler das Bild und schreibt einen Tipp.",
+     "Zu zweit",
+     "Tippkarten, unsere Reihe aus der Bewegungspause",
+     "Fertig, wenn beide Zeilen der Tabelle gefüllt sind.",
+     "Vergleicht mit einem anderen Paar.",
+     "Blatt „Die Testaufnahme“, Aufgabe 2, dann Aufgabe 3"
+    ]
+   },
+   {
+    "phase": "Aufnehmen, hören, noch einmal aufnehmen",
+    "min": 22,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Legt das Gerät in die Mitte des Halbkreises und verteilt die Aufgaben: Einsatz geben, Gerät bedienen, Tür bewachen, auf die Lücken achten. Diese Aufgaben übernehmen zuerst die Kinder, die nicht aufgenommen werden.\nLässt Strophe 1 und Strophe 6 aufnehmen und spielt die Aufnahme vor.\nTeilt drei Höraufträge aus: „Versteht man jedes Wort? Ist es überall gleich laut? Hört man etwas, das nicht zum Lied gehört?“\nFragt: „Welche eine Sache ändern wir?“ und lässt ein zweites Mal aufnehmen.",
+    "kinder": "Stellen sich im gleichen Abstand zum Gerät auf und warten auf das Zeichen.\nSingen beide Strophen und sind in den Lücken still.\nHören mit ihrem Auftrag zu und melden: „In der zweiten Lücke hat ein Stuhl geknarrt.“\nEinigen sich auf eine Änderung, ergänzen Regel 3 und singen noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Aufnahmegerät und 1 Lautsprecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Höraufträge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Nur eine Änderung zwischen den beiden Fassungen: So hören die Kinder, was ihre Entscheidung bewirkt hat."
+   },
+   {
+    "phase": "Reflexion: Ist unser Mikrofon zufrieden?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Spielt die Lücken der ersten und der zweiten Aufnahme nacheinander vor.\nFragt: „Was klingt anders? Welche Regel hat am meisten geholfen?“\nWeist auf das Ziel an der Tafel: „Daumen: Versteht man jedes Wort?“\nSagt, was mit der Aufnahme geschieht: „Sie bleibt in unserer Klasse und wird am Ende des Vorhabens gelöscht.“",
+    "kinder": "Vergleichen beide Aufnahmen und nennen einen Unterschied.\nBegründen: „Beim zweiten Mal standen wir alle gleich weit weg.“\nZeigen mit dem Daumen, wie gut das Ziel erreicht ist.\nLesen zum Schluss die drei Regeln gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "beide Aufnahmen des Liedes"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich der eigenen Fassungen macht den Lernweg hörbar. Alle erfahren, dass die Aufnahme nicht einfach weitergegeben wird."
+   }
+  ],
+  "material": "Je Dreiergruppe: 1 Aufnahmegerät der Schule (Tablet oder Handy), 1 Blatt Papier zum Rascheln\nJe Kind: Blatt „Die Testaufnahme“, Stift\nLehrkraft: 1 Aufnahmegerät, 1 Lautsprecher, 1 Mappe, Tafel\nFür die Reserve: dasselbe Gerät mit einem Programm, das die Tonspur zeigt",
+  "notizen": "Aufnahmen und Einwilligung\n– Ohne Einwilligung keine Aufnahme. Nach einer Handreichung für Schulen in Sachsen-Anhalt ist sie ausdrücklich, gilt nur für diesen Zweck und die Dauer des Projekts und kann jederzeit für die Zukunft widerrufen werden. Regeln im eigenen Land bei der Schulleitung erfragen.\n– Nur Ton, nur in der Klasse anhören, danach löschen. In eine Veröffentlichung müssen nach derselben Handreichung bei Kindern bis 14 Jahre die Erziehungsberechtigten einwilligen.\n– Kinder ohne Einwilligung singen beim Üben mit. Bei jeder Aufnahme geben sie den Einsatz, bedienen das Gerät, rascheln oder bewachen die Tür.\nPlan B ohne Aufnahme\n– Eine Hälfte singt, die andere ist das Mikrofon: Augen zu, drei Höraufträge, dann Wechsel. Aufgabe 1 genauso mit den Ohren lösen.\n– Zu wenige Geräte: zwei Dreiergruppen teilen sich eines.\nErwartetes Ergebnis\n– Zeile 1 gut, Zeile 2 zu leise, Zeile 3 gestört. Bei empfindlichen Geräten kann Zeile 2 auch gut klingen: Abstand vergrößern.\nSicherheit\n– Im Flur nicht rennen, Kabel nicht über Laufwege.",
+  "sachanalyse": "Vom Schall zur Aufnahme\n– In der Luft besteht Schall aus schwingenden Teilchen, die ihre Nachbarn ebenfalls zum Schwingen bringen [[mudtonf 1]]\n– Ein Mikrofon wandelt Schallwellen in elektrische Schwingungen um [[mudmikro 1]]\n– Das Mikrofon steht am Beginn der Aufnahme-, Übertragungs- und Speichertechnik [[mudmikro 1]]\n– Digitalisieren heißt, eine meist analoge Größe in eine Folge einzelner Zeichen umzuwandeln, damit man sie elektronisch speichern oder verarbeiten kann [[muddwdigi 1]]\nGut aufnehmen\n– Vor dem eigentlichen Vorhaben eine Testaufnahme machen [[mudtenac 5]]\n– Das Smartphone in gleichem Abstand zur sprechenden Person ruhig halten, weil sich sonst die Lautstärke stark ändert [[mudtenac 5]]\n– Ein ruhiger Aufnahmeort, der möglichst nicht wechselt, sorgt für gleichmäßige Aufnahmen [[mudlsahs 6]]\n– Versprecher und Störgeräusche lassen sich aus der Tonspur entfernen [[mudtenac 7, 11]]\nEinwilligung\n– Nach einer Handreichung für Schulen in Sachsen-Anhalt braucht ein Medienprojekt mit Tonaufnahmen eine ausdrückliche, auf diesen Zweck bezogene Einwilligung, die nur für die Dauer des Projekts gilt [[mudlsads 2]]\n– Eine Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden [[mudlsads 2]]",
+  "lernvoraussetzungen": "Die Kinder singen gemeinsam auf Einsatz, lesen kurze Arbeitsaufträge und schreiben einfache Sätze. Erfahrung mit Aufnahmegeräten ist nicht nötig, Starten und Stoppen wird gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein Zeichen gemeinsam beginnen und aufhören",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "laut und leise beim Hören unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Dreiergruppe eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Die Höhe der Striche im Lautstärkebild wird als Tonhöhe gelesen."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Um laut genug zu sein, schreien Kinder ins Gerät, statt den Abstand zu ändern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tippkarten zum Abschreiben für Kinder, denen das Formulieren schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 und eine selbst geplante vierte Testaufnahme für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Mikrofon, Aufnahme, Störung beim Tun verwenden und an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Vor der Gruppenbildung wissen, wer nicht aufgenommen wird, und die Rollen danach verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern um die ausdrückliche Einwilligung für genau dieses Vorhaben bitten: Tonaufnahmen beim Sprechen und Singen, nur in der Klasse angehört. Im Brief steht, dass die Einwilligung nur für die Dauer des Vorhabens gilt und jederzeit für die Zukunft widerrufen werden kann.",
+    "tage": 14
+   },
+   {
+    "t": "Rückläufe prüfen und die Rollen für Kinder ohne Einwilligung festlegen",
+    "tage": 2
+   },
+   {
+    "t": "Mit genau diesen Geräten testen: Klingt der Satz aus fünf Schritten deutlich leiser? Sonst größeren Abstand wählen.",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten, Tippkarten und Höraufträge drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Geräte laden, Speicherplatz prüfen, ruhige Plätze im Schulhaus absprechen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Stimme: Sprich jedes Mal gleich laut.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Technik: Starte, stoppe und spiele ab.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Geräusch: Raschle nur bei Aufnahme 3.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "immer gleich weit weg bleiben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "einen ruhigen Ort suchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lauter ins Gerät rufen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Liedaufnahme\n\nZiel: Man versteht jedes Wort.\n\nUnsere Regeln\n1. Wir bleiben immer gleich weit weg.\n2. Wir suchen einen ruhigen Ort.\n3. (Regel aus der ersten Liedaufnahme, zum Beispiel: Wir warten still auf das Zeichen.)"
+   },
+   {
+    "id": "k4",
+    "name": "Höraufträge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Versteht man jedes Wort?",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ist es überall gleich laut?",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Hört man etwas, das nicht zum Lied gehört?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Störung suchen und schneiden",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Kinositz",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Zeigt die Tonspur der ersten Liedaufnahme groß an.\nFragt: „Wo im Bild ist eine Lücke? Wo ist eine Störung? Dürfen wir sie herausschneiden?“\nMarkiert die Stelle nach Ansage der Kinder, schneidet und spielt das Ergebnis ab.",
+   "kinder": "Zeigen auf die flachen Stellen und auf einen Ausschlag in der Lücke.\nBegründen: „Hier singt niemand, da fehlt kein Wort. Aber die Lücke wird kürzer.“\nHören, ob der Takt noch stimmt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Gerät mit Tonspur-Anzeige, Beamer oder großer Bildschirm"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn in der ersten Aufnahme eine Störung in einer Lücke liegt. Die Kinder wenden das Lautstärkebild auf ihr eigenes Lied an und merken, dass beim Schneiden Zeit verloren geht."
+  },
+  "dida": {
+   "exemplar": "Die Aufnahme eines kurzen Liedes steht für jede Tonaufnahme, vom Interview bis zum Hörspiel. Abstand, Ruhe und eine Probe vorweg sind überall die gleichen Stellschrauben. An einem Lied mit stillen Lücken lassen sie sich besonders gut hören.",
+   "gegenwart": "Handys und Tablets nehmen auf Knopfdruck auf, zum Beispiel eine Sprachnachricht. Gelingt sie nicht, drückt man einfach noch einmal. In dieser Stunde bekommt das Noch-einmal einen Plan.",
+   "zukunft": "Wer Fehler auf einer Aufnahme benennen kann, ist vorbereitet auf Hörspiele, vertonte Bilder und eigene kleine Musikstücke. Das Lautstärkebild begegnet den Kindern in jedem Schnittprogramm wieder. Auch der Schritt „erst testen, dann aufnehmen“ bleibt gültig.",
+   "struktur": "Was auf der Aufnahme zu hören ist, hängt davon ab, was am Mikrofon ankommt. Der Abstand bestimmt, wie laut die Stimme ankommt, der Ort bestimmt, was außerdem ankommt. Das Lautstärkebild macht beides sichtbar, und erst daraus folgt, was man vermeiden und was man später schneiden kann.",
+   "zugang": "Die Kinder sind zuerst selbst das Mikrofon und hören mit geschlossenen Augen. Danach stellen sie mit den Armen ein Lautstärkebild. Fragwürdig wird die Sache in den Lücken der sechsten Strophe, denn dort hört man plötzlich alles, was sonst untergeht.",
+   "reduktion": "Ausgewählt sind Abstand, Ruhe und das Lautstärkebild. Wie ein Mikrofon innen arbeitet und wie Klang zu Daten wird, bleibt weg. Das Bild mit Strichen zeigt nur, wie laut es zu welcher Zeit ist, und nichts über Tonhöhe oder Klangfarbe. Für die Suche nach Störungen genügt das.",
+   "methodik": "Der gesprochene Satz kommt vor dem Lied, weil er kurz ist und sich in kleinen Gruppen prüfen lässt. Das naheliegende sofortige Aufnehmen des ganzen Liedes hätte viele Fehler auf einmal gebracht. Erst mit zwei Regeln in der Hand nimmt die Klasse auf, hört und ändert genau eine Sache.",
+   "diff": "Alle testen, kreuzen an, ordnen Bilder zu und wirken an der Liedaufnahme mit. Basis hat Tippkarten zum Abschreiben, darunter einen falschen Tipp zum Aussortieren. Erweitert arbeitet ohne Karten und löst Aufgabe 3. Entschieden wird an der Tabelle: Wer Bild B und C sicher zeigt, aber nicht schreibt, bekommt die Karten.",
+   "schwierig": "Gruppen stören sich gegenseitig: Plätze im Schulhaus verteilen und nacheinander starten lassen. In den Lücken wird gelacht: die Stelle vorspielen und fragen, ob man das auf der Aufnahme haben möchte. Ein Kind will plötzlich nicht aufgenommen werden: Es wechselt ohne Begründung zu Technik oder Einsatz."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Testaufnahmen mit den Wörtern „gut“, „zu leise“ oder „gestört“ den Klang der Aufnahmen beurteilen.",
+   "Die Schülerinnen und Schüler können mit Hilfe von drei Lautstärkebildern richtig den Fehlern einer Aufnahme die passenden Bilder zuordnen.",
+   "Die Schülerinnen und Schüler können nach den Testaufnahmen in kurzen Sätzen zwei Tipps für eine gute Aufnahme aufschreiben.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Aufnehmen des Liedes verlässlich die vereinbarten Aufnahmeregeln einhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Testaufnahme: Was macht eine Aufnahme gut?",
+   "kurz": "Mit Tablet oder Handy der Schule drei Testaufnahmen machen, Lautstärkebilder lesen, Störungen erklären und herausschneiden.",
+   "von": "ab:musik/musik-medien#k3",
+   "s": {
+    "titel": "Die Testaufnahme",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: ein Gerät zum Aufnehmen, Papier und zwei andere Kinder.\nNehmt nur Kinder auf, die das möchten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Sprecht dreimal den gleichen Satz ins Gerät. Wie klingt er? Kreuzt an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufnahme",
+       "gut",
+       "zu leise",
+       "gestört"
+      ],
+      [
+       "1. nah am Gerät",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "2. fünf Schritte weit weg",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "3. nah, ein Kind raschelt laut",
+       "☐",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "76,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Je höher der Strich, desto lauter ist die Aufnahme. A ist gut gelungen. Finde die Bilder zu den Fehlern und schreibe Tipps.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMnIHk9JzMnIHdpZHRoPScyODInIGhlaWdodD0nMTM0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHRleHQgeD0nMTcnIHk9JzM1JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QTwvdGV4dD48cGF0aCBkPSdNMjggNTAuOVYxMDEuMScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTM2IDUyLjhWOTkuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQ0IDQ4LjZWMTAzLjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001MiA1Mi4wVjEwMC4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjAgNTMuM1Y5OC43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjggNDguNVYxMDMuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc2IDQxLjBWMTExLjAnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004NCA0Mi43VjEwOS4zJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNOTIgNDMuMlYxMDguOCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTEwMCA1MS4xVjEwMC45JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTA4IDQ2LjVWMTA1LjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xMTYgNTAuM1YxMDEuNycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTEyNCA1MS44VjEwMC4yJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTMyIDUyLjhWOTkuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTE0MCA1MS4yVjEwMC44JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTQ4IDQwLjlWMTExLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xNTYgNDIuM1YxMDkuNycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTE2NCA0Mi42VjEwOS40JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTcyIDQyLjdWMTA5LjMnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xODAgNTEuNVYxMDAuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTE4OCA0OS44VjEwMi4yJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTk2IDQ1LjJWMTA2LjgnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yMDQgNDMuN1YxMDguMycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTIxMiA0MS45VjExMC4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMjIwIDQxLjZWMTEwLjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yMjggNTMuMFY5OS4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMjM2IDQ1LjVWMTA2LjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yNDQgNDQuNlYxMDcuNCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTI1MiA0Ny4wVjEwNS4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSczMDknIHk9JzMnIHdpZHRoPScyODInIGhlaWdodD0nMTM0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHRleHQgeD0nMzIzJyB5PSczNScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkI8L3RleHQ+PHBhdGggZD0nTTMzNCA1MS43VjEwMC4zJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzQyIDQ3LjRWMTA0LjYnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zNTAgNTMuMFY5OS4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzU4IDQwLjhWMTExLjInIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zNjYgNDEuOFYxMTAuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTM3NCA0Ni40VjEwNS42JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzgyIDQ5LjlWMTAyLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zOTAgNDEuMVYxMTAuOScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTM5OCA0Ni4wVjEwNi4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDA2IDQxLjVWMTEwLjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000MTQgNDIuMFYxMTAuMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQyMiA0Ni45VjEwNS4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDMwIDc0LjVWNzcuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQzOCA3NC41Vjc3LjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000NDYgMjEuMVYxMzAuOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDU0IDIxLjFWMTMwLjknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQ2MiAyMS4xVjEzMC45JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000NzAgNzQuNVY3Ny41JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDc4IDUzLjdWOTguMycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQ4NiA1My42Vjk4LjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000OTQgNDUuMlYxMDYuOCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTUwMiA1MC4yVjEwMS44JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNTEwIDQ2LjZWMTA1LjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001MTggNDcuNVYxMDQuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTUyNiA0OS4zVjEwMi43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNTM0IDM5LjlWMTEyLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001NDIgNTEuNVYxMDAuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTU1MCA0OC4zVjEwMy43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNTU4IDUxLjRWMTAwLjYnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzQ3MC42NCcgeT0nMzMnIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snID5LbmFsbDwvdGV4dD48cmVjdCB4PSc2MTUnIHk9JzMnIHdpZHRoPScyODInIGhlaWdodD0nMTM0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHRleHQgeD0nNjI5JyB5PSczNScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkM8L3RleHQ+PHBhdGggZD0nTTY0MCA0NS4xVjEwNi45JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjQ4IDUxLjFWMTAwLjknIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J002NTYgNTAuOFYxMDEuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTY2NCA0Ni41VjEwNS41JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjcyIDUzLjBWOTkuMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTY4MCA1MC45VjEwMS4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjg4IDQ3LjhWMTA0LjInIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J002OTYgNTcuOVY5NC4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzA0IDU5LjFWOTIuOScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTcxMiA1OC4xVjkzLjknIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003MjAgNTMuNVY5OC41JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzI4IDU2LjBWOTYuMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTczNiA2MC4zVjkxLjcnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003NDQgNjAuM1Y5MS43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzUyIDYyLjRWODkuNicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc2MCA2MS4wVjkxLjAnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003NjggNjQuOVY4Ny4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzc2IDYxLjJWOTAuOCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc4NCA2MC45VjkxLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003OTIgNjEuN1Y5MC4zJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODAwIDY0LjBWODguMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTgwOCA2My45Vjg4LjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004MTYgNjkuMlY4Mi44JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODI0IDY4LjhWODMuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTgzMiA2Ny4yVjg0LjgnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004NDAgNjguOVY4My4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODQ4IDcwLjlWODEuMScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTg1NiA3MC42VjgxLjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004NjQgNzIuM1Y3OS43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSczODAuNCcgeT0nMTY2JyBmb250LXNpemU9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPlNhdHogMTwvdGV4dD48dGV4dCB4PSc1MjYuNTYnIHk9JzE2NicgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5TYXR6IDI8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "zellen": [
+      [
+       "Das ist passiert",
+       "Bild",
+       "Tipp für die nächste Aufnahme"
+      ],
+      [
+       "Ida läuft langsam weg.",
+       "[C]",
+       "[immer gleich weit weg bleiben]"
+      ],
+      [
+       "Eine Tür knallt.",
+       "[B]",
+       "[einen ruhigen Ort suchen]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "66,18,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schaut Bild B an. Hier könnt ihr den Knall herausschneiden, ohne dass ein Wort fehlt. Warum? Wann geht das nicht?",
+     "loesung": "Es knallt in der Pause zwischen den Sätzen. Es geht nicht, wenn es knallt, während jemand spricht. Dann fehlt ein Wort.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

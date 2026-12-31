@@ -1,0 +1,622 @@
+{
+ "thema": "musik/notenwerte",
+ "titel": "Ein kleiner Punkt, der alles verschiebt: Froh zu sein",
+ "kurz": "Die Kinder hören zwei Fassungen eines Liedanfangs, beweisen mit einem Faltstreifen, was der Punkt an der Note bewirkt, und prüfen damit Takte.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Punktierte Noten und Pausen im Takt lesen und ihre Länge bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-23",
+    "t": "Achtel-, Viertel-, Halbe-, Ganze Note, Pausenwerte und punktierte Noten"
+   }
+  },
+  "kinderziel": "Heute beweise ich, was ein kleiner Punkt hinter einer Note bewirkt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von zwei Liedfassungen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied zwischen gleich langen und punktierten Tönen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „lang“, „kurz“ und „gleich“",
+     "erw": "mit der Stelle im Takt, an der sich etwas verschiebt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Faltstreifen aus acht Achtelfeldern",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Länge einer punktierten Viertelnote",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Punkt macht die Note länger, weil …“",
+     "erw": "auch für die punktierte halbe Note"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Grundschlag eines Partnerkindes",
+     "mass": "rhythmisch genau",
+     "inhalt": "den punktierten Anfang von „Froh zu sein“",
+     "op": "singen und klatschen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zuerst gesprochen mit „eins und zwei und“",
+     "erw": "gesungen, während die eigenen Hände den Grundschlag patschen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit der passenden Zahl der Schläge",
+     "inhalt": "Takte mit Punkten und Pausen",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Eintragen der Schläge und Setzen der Taktstriche",
+     "erw": "durch Berichtigen von zwei falschen Takten mit Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zweimal fast dasselbe",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Patscht den Grundschlag und singt „Froh zu sein bedarf es wenig“ zuerst mit vier gleich langen Tönen auf „Froh zu sein be-“, dann so, wie das Lied geht.\nFragt: „Was hat sich verändert? Wo genau?“\nHängt beide Fassungen auf: „Welche habe ich zuletzt gesungen? Sucht die Spur.“\nNennt das Ziel: „Heute beweist ihr, was dieser Punkt bewirkt.“",
+    "kinder": "Hören zu und patschen mit.\nBeschreiben: „Froh ist länger, zu ist ganz kurz.“\nFinden in Fassung B den Punkt und das Fähnchen.\nVermuten: „Der Punkt macht die Note länger.“ Offen bleibt, um wie viel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Fassungen"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Froh zu sein bedarf es wenig"
+     }
+    ],
+    "kommentar": "Beide Fassungen füllen denselben Takt, nur zwei Töne sind anders. Dadurch fällt der Blick auf den Punkt, und die Frage nach dem Wieviel liegt nahe."
+   },
+   {
+    "phase": "Der Streifenbeweis",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Kind einen Papierstreifen von 24 Zentimetern: „Der ganze Streifen ist ein Takt mit vier Schlägen. Faltet ihn dreimal zur Hälfte.“\nFragt: „Wie viele Felder habt ihr? Welche Note passt in ein Feld?“\nStellt die Aufgabe: „Färbt Fassung B ein. Die Felder müssen genau reichen. Wie viele Felder bekommt die Note mit Punkt?“\nSammelt den Beweis an der Tafel und zeigt das Tafelbild.",
+    "kinder": "Falten und öffnen den Streifen.\nZählen acht Felder: „Ein Feld ist eine Achtelnote, zwei Felder sind eine Viertelnote.“\nÜberlegen erst allein, vergleichen dann zu zweit und färben drei, ein, zwei und zwei Felder.\nErklären: „Zwei Felder und noch die Hälfte davon, also drei.“ Kleben den Streifen nur an der linken Kante ins Heft, damit die Rückseite sichtbar bleibt, und schreiben den Merksatz darunter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen, 24 cm mal 4 cm, 4 Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Fassungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Weil acht Felder genau aufgehen müssen, bleibt für die punktierte Note nur eine Länge übrig. Die Kinder rechnen also nicht nach, was gesagt wurde, sie schließen es selbst.",
+    "auftrag": [
+     "10 Minuten",
+     "Falte, färbe Fassung B ein und beweise die Länge der Note mit Punkt.",
+     "Erst allein, dann zu zweit",
+     "Fassung B an der Tafel, Satzanfang",
+     "Fertig, wenn der Streifen voll ist und der Merksatz darunter steht.",
+     "Alle Felder zusammen ergeben 8.",
+     "Streifenbeweis im Heft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zuerst die beiden Viertelnoten am Ende und die einzelne Achtelnote einfärben. Die übrigen Felder gehören der Note mit Punkt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auf der Rückseite des Streifens den Takt aus punktierter halber Note und Viertelnote einfärben: sechs und zwei Felder."
+     }
+    ]
+   },
+   {
+    "phase": "Froh zu sein: singen und spielen",
+    "min": 7,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spricht vor: „eins und zwei und drei und vier und“ und klatscht Fassung B dazu.\nLässt im Rhythmusbaukasten zwei Stimmen laufen: vier Viertel und darüber Fassung B.\nTeilt Paare ein: „Ein Kind patscht den Grundschlag, das andere klatscht. Dann tauschen.“\nSingt das ganze Lied mit allen: „Wie oft hört ihr den Punkt?“",
+    "kinder": "Sprechen und klatschen mit. Merken: Die kurze Note kommt auf das „und“ nach der Zwei.\nVergleichen ihr Klatschen mit dem Baukasten.\nSpielen und tauschen.\nSingen und antworten: „Nur einmal in jedem Durchgang, ganz am Anfang.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Froh zu sein bedarf es wenig"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/notenwerte",
+      "name": "Rhythmusbaukasten: zwei Stimmen, 4/4, „Mehr Bausteine“ an"
+     }
+    ],
+    "kommentar": "Der Beweis auf Papier wird hörbar geprüft. Das patschende Kind hält den Schlag, in den die punktierte Note hineinragt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "„eins und zwei und“ laut sprechen und nur auf „eins“, das zweite „und“, „drei“ und „vier“ klatschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die erste Zeile singen und selbst den Grundschlag dazu patschen."
+     }
+    ]
+   },
+   {
+    "phase": "Takte prüfen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lerntempoduett"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das Blatt „Punkte und Pausen im Takt“ und lässt den Kasten lesen: „Welcher Satz passt zu eurem Streifen?“\nWeist auf die Pausen hin: „Auch Stille zählt mit.“\nFragt bei Aufgabe 4: „Wie viele Schläge zählst du? Was wäre die kleinste Änderung?“\nLässt fertige Kinder einander die Takte vorklatschen.",
+    "kinder": "Nennen den Satz vom Punkt.\nSchreiben die Schläge auf und setzen Taktstriche.\nRechnen zum Beispiel: „Eineinhalb und ein halber und drei, das sind fünf. Der Punkt muss weg.“\nTreffen sich nach Tempo zu zweit, vergleichen und klatschen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Hier wird die Regel gebraucht: Ohne den Punkt mitzurechnen, stimmt kein Taktstrich. Die falschen Takte verlangen eine Begründung und nicht nur eine Zahl.",
+    "auftrag": [
+     "12 Minuten",
+     "Bestimme die Schläge, setze Taktstriche und finde die falschen Takte.",
+     "Allein, danach mit einem gleich schnellen Kind",
+     "Kasten auf dem Blatt, eigener Streifen",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Zu zweit nachzählen und klatschen",
+     "Blatt „Punkte und Pausen im Takt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2. Bei jeder Note darf der Streifen zum Nachzählen daneben liegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 3 und 4 dazu. Zu jedem falschen Takt einen Satz mit der Zahl der Schläge schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was kann der Punkt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest eine Behauptung vor: „Ein Punkt macht jede Note um einen Schlag länger.“ Fragt: „Stimmt das? Womit könnt ihr es widerlegen?“\nLässt die Antwort an einem Streifen zeigen.\nBittet um einen Satz auf einem Zettel: „Eine punktierte Viertel dauert …, weil …“\nSchließt mit dem Lied.",
+    "kinder": "Widersprechen: „Bei der halben Note stimmt es, bei der Viertelnote ist es nur ein halber Schlag.“\nZeigen drei Felder am Streifen.\nSchreiben ihren Satz und geben ihn ab.\nSingen „Froh zu sein bedarf es wenig“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 kleiner Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Die falsche Behauptung klingt richtig, weil sie für die halbe Note zutrifft. Wer sie widerlegt, hat verstanden, dass der Punkt immer die Hälfte des eigenen Werts hinzufügt."
+   }
+  ],
+  "material": "Je Kind: 1 Papierstreifen 24 cm mal 4 cm, Buntstifte in 4 Farben, Klebestift, Heft, 1 kleiner Zettel\nHände und Stimme",
+  "notizen": "Plan B\n– Keine Tafel mit Internet: Beide Fassungen selbst singen, die Lehrkraft patscht den Grundschlag, ein Kind klatscht Fassung B.\n– Der Anfang liegt zu hoch: das Lied einen Ton tiefer anstimmen oder die Zeile nur sprechen und klatschen.\n– Zeit knapp: Aufgabe 3 und 4 des Blatts in die nächste Stunde nehmen.\nErwartete Ergebnisse\n– Fassung B: 3 + 1 + 2 + 2 = 8 Achtelfelder, das sind 4 Schläge.\n– Blatt, Aufgabe 4: B hat 5 Schläge, C hat dreieinhalb Schläge.\nOrganisation\n– Im Rhythmusbaukasten einen Takt in 4/4 wählen. Die Rhythmussilben ausschalten, weil hier mit „und“ gezählt wird.",
+  "sachanalyse": "Der Punkt\n– Ein Punkt rechts neben einer Note oder Pause verlängert ihren Wert um die Hälfte, das heißt Punktierung [[mudomtrh 1]]\n– Eine punktierte halbe Note ist so lang wie drei Viertel, eine punktierte Viertel so lang wie drei Achtel, also anderthalb Schläge [[mudomtrh 1]]\n– Das zweite Achtel eines Schlags wird beim lauten Zählen mit „und“ gezählt: „1 und 2 und“ [[mucomts 1]]\n– Trägt ein anderer Wert den Schlag, ändert sich die Zahl der Schläge, das Verhältnis der Werte untereinander bleibt gleich [[mucomts 1]]\nVerwandt: der Haltebogen\n– Der Haltebogen verbindet Noten gleicher Tonhöhe und zählt ihre Dauern zusammen, der Ton wird nur einmal angesungen oder angespielt [[mudomtrh 1]]\n– Eine halbe und eine angebundene Viertel klingen deshalb wie eine punktierte halbe Note [[mudomtrh 1]]\n– Pausen werden nicht gebunden [[mudomtrh 1]]\nBlick in die Geschichte\n– Als seit dem 12. Jahrhundert mehrstimmige Werke mit Quadratnoten auf Linien notiert wurden, waren die Tonhöhen eindeutig, die Dauern aber noch nicht [[mudoenot 1]]\n– Die spätere Mensuralnotation gab die Tondauer mit unterschiedlichen Noten- und Pausenzeichen an [[mudmensur 1]]",
+  "lernvoraussetzungen": "Ganze, halbe, Viertel- und Achtelnote sowie die Pausenzeichen sind mit ihrer Länge bekannt. Die Kinder wissen, dass ein Viervierteltakt vier Viertelschläge füllt, und können „die Hälfte“ bestimmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Länge von Viertelnote, Achtelnote und halber Note nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "die Hälfte einer Länge bestimmen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Grundschlag halten, während ein anderes Kind klatscht",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine eigene Lösung mit einem Partnerkind vergleichen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Lesen von Noten achten Kinder eher auf die Tonhöhe, die zeitliche Genauigkeit leidet darunter.",
+     "b": [
+      "mudgudm",
+      "335"
+     ]
+    },
+    {
+     "t": "Für diese Stunde eingeplant: Der Punkt könnte immer als ein ganzer Schlag mehr gezählt werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Streifen als Hilfe zum Nachzählen bei allen Aufgaben",
+     "art": "diff"
+    },
+    {
+     "t": "Falsche Takte berichtigen und begründen als höherer Anspruch",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang mit „weil“ für den Beweis",
+     "art": "sprache"
+    },
+    {
+     "t": "Beide Fassungen stehen ohne Notenlinien an der Tafel, damit nur die Dauer zählt",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Für jedes Kind einen Papierstreifen von 24 cm mal 4 cm schneiden, dazu zwei zum Zeigen",
+    "tage": 1
+   },
+   {
+    "t": "Karten mit den zwei Fassungen drucken, Blatt „Punkte und Pausen im Takt“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Beide Fassungen des Liedanfangs zum gleichmäßigen Patschen üben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Fassungen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fassung A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(44.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='53.564' y1='30.884' x2='53.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(74.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='83.564' y1='30.884' x2='83.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(104.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='113.564' y1='30.884' x2='113.564' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     },
+     {
+      "v": "Fassung B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/><circle cx='26.695' cy='30.45' r='1.054' fill='black'/></g><g><path transform='translate(51.595 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='61.064' y1='30.884' x2='61.064' y2='10.3' stroke='black' stroke-width='0.806'/><path transform='translate(60.754 10.3) scale(1)' d='M-0.42 3.75l0 -3.75l0.21 0l0.21 0l0 0.18c0 0.3 0.06 0.84 0.12 1.23c0.24 1.53 0.9 3.12 2.13 5.16l0.99 1.59c0.87 1.44 1.38 2.34 1.77 3.09c0.81 1.68 1.2 3.06 1.26 4.53c0.03 1.53 -0.21 3.27 -0.75 5.01c-0.21 0.69 -0.51 1.5 -0.6 1.59c-0.09 0.12 -0.27 0.21 -0.42 0.21c-0.15 0 -0.42 -0.12 -0.51 -0.21c-0.15 -0.18 -0.18 -0.42 -0.09 -0.66c0.15 -0.33 0.45 -1.2 0.57 -1.62c0.42 -1.38 0.6 -2.58 0.6 -3.9c0 -0.66 0 -0.81 -0.06 -1.11c-0.39 -2.07 -1.8 -4.26 -4.59 -7.14l-0.42 -0.45l-0.21 0l-0.21 0l0 -3.75z' fill='black'/></g><g><path transform='translate(74.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='83.564' y1='30.884' x2='83.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(104.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='113.564' y1='30.884' x2='113.564' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Der Streifenbeweis\n1 Takt = 4 Schläge = 8 Achtelfelder\n\nFassung A:  2 + 2 + 2 + 2 = 8\nFassung B:  3 + 1 + 2 + 2 = 8\n\nEin Punkt macht die Note um die Hälfte länger.\nViertelnote mit Punkt:  2 Felder + 1 Feld = 3 Felder\nHalbe Note mit Punkt:  4 Felder + 2 Felder = 6 Felder\n\nSo zählen wir Fassung B\n„Froh“ auf eins, „zu“ auf das „und“ nach zwei,\n„sein“ auf drei, „be-“ auf vier\n\nRückseite (Erweitert)\nHalbe Note mit Punkt und Viertelnote:  6 + 2 = 8"
+   },
+   {
+    "id": "k3",
+    "name": "Punkt oder Haltebogen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "mit Punkt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(12 31) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='22.029' y1='29.884' x2='22.029' y2='9.3' stroke='black' stroke-width='0.806'/><circle cx='25.16' cy='29.45' r='1.054' fill='black'/></svg>"
+     },
+     {
+      "v": "mit Haltebogen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 80 46'><path transform='translate(14 30) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='24.029' y1='28.884' x2='24.029' y2='8.3' stroke='black' stroke-width='0.806'/><path transform='translate(54 30) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='63.469' y1='28.884' x2='63.469' y2='8.3' stroke='black' stroke-width='0.806'/><path d='M19 37Q39 46 59 37Q39 43.5 19 37z' fill='black' stroke='black' stroke-width='.6'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Punkt oder Haltebogen?",
+   "min": 5,
+   "soz": [
+    "kl",
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Zeigt die Karten „mit Punkt“ und „mit Haltebogen“ und erklärt: „Der Bogen bindet zwei gleich hohe Töne. Gesungen wird nur einmal.“\nPatscht vier Schläge und lässt jede Karte auf „nu“ singen, den vierten Schlag als Viertelnote.\nFragt: „Hört ihr einen Unterschied? Beweist es mit Feldern.“",
+   "kinder": "Singen beide Karten zum Grundschlag.\nStellen fest: „Es klingt gleich.“\nRechnen: „Vier und zwei Felder sind sechs. Die Note mit Punkt hat auch sechs.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Punkt oder Haltebogen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Streifenbeweis schnell gelang. Zwei Schreibweisen für dieselbe Länge festigen, dass der Punkt eine Abkürzung für eine Summe ist."
+  },
+  "dida": {
+   "exemplar": "Der erste Takt von „Froh zu sein“ steht für jede punktierte Note: Was der eine Ton gewinnt, fehlt dem nächsten, wenn der Takt gleich lang bleiben soll. Am Vergleich zweier Fassungen ist diese Wirkung zu hören, zu sehen und nachzuzählen.",
+   "gegenwart": "Den punktierten Liedanfang können die Kinder nach Gehör singen. Auf Liedblättern steht dazu ein kleiner Punkt, dessen Bedeutung noch offen ist. In dieser Stunde genügt „das klingt so“ nicht, gesucht ist ein Beweis.",
+   "zukunft": "Wer punktierte Werte berechnen kann, liest neue Lieder und Begleitstimmen selbstständiger. Das Prinzip, dass ein Zeichen den Wert um die Hälfte erweitert, trägt bei jeder Note und jeder Pause. Der Haltebogen lässt sich daran anschließen.",
+   "struktur": "Der Punkt gibt keine feste Zeit an, er bezieht sich immer auf die Note, an der er steht. Bei der halben Note kommt eine Viertel dazu, bei der Viertelnote eine Achtel. Der Takt setzt die Grenze: Alle Werte zusammen müssen vier Schläge ergeben.",
+   "zugang": "Zwei fast gleiche Liedanfänge laden zum genauen Hören ein. Der gefaltete Streifen verwandelt Zeit in Länge, die man anfassen, einfärben und abzählen kann. So ist auch für Kinder, die den Unterschied nur undeutlich hören, ein Beweis möglich.",
+   "reduktion": "Im Mittelpunkt stehen punktierte Viertelnote und punktierte halbe Note, die Pausen kommen auf dem Blatt als bekannte Werte dazu. Doppelte Punkte und punktierte Pausen bleiben weg. Die Rechnung in Schlägen gilt für Takte mit Viertelschlag, die Regel „um die Hälfte länger“ gilt immer.",
+   "methodik": "Der Merksatz wird nicht vorgegeben. Zuerst entsteht am Lied die Frage, dann zwingt der volle Streifen zur Antwort, danach wird sie gesungen und auf neue Takte angewandt. Der Streifen kommt vor dem Rhythmusbaukasten, weil das Gerät die Lösung zeigen würde, bevor sie jemand gefunden hat.",
+   "diff": "Alle falten und färben Fassung B und schreiben den Merksatz. Basis beginnt mit den bekannten Noten und erschließt die punktierte aus dem Rest. Erweitert untersucht auf der Rückseite die punktierte halbe Note und berichtigt falsche Takte. Die Lehrkraft schaut auf den Streifen: Stimmen die drei Felder, folgt die Rückseite.",
+   "schwierig": "Der Punkt wird als ganzer Schlag gezählt: den Streifen nehmen und zeigen, dass dann ein Feld fehlt. Die Achtelnote kommt beim Klatschen zu früh: langsam „eins und zwei und“ sprechen und erst auf das zweite „und“ klatschen. In Aufgabe 4 wird die Pause übergangen: über jedes Zeichen die Zahl der Schläge schreiben."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von zwei Liedfassungen mit eigenen Worten den Unterschied zwischen gleich langen und punktierten Tönen beschreiben.",
+   "Die Schülerinnen und Schüler können mit einem Faltstreifen aus acht Achtelfeldern nachvollziehbar die Länge einer punktierten Viertelnote begründen.",
+   "Die Schülerinnen und Schüler können zum Grundschlag eines Partnerkindes rhythmisch genau den punktierten Anfang von „Froh zu sein“ singen und klatschen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit der passenden Zahl der Schläge Takte mit Punkten und Pausen überprüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Punkte und Pausen im Takt",
+   "von": "ab:musik/notenwerte#k4",
+   "s": {
+    "titel": "Punkte und Pausen im Takt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "Ein **Punkt** macht die Note um die Hälfte länger.\nHalbe Note mit Punkt: 2 Schläge + 1 Schlag = 3 Schläge.\nEine **Pause** dauert so lange wie die Note mit dem gleichen Namen.\nDie halbe Pause sitzt auf der Linie. Die ganze Pause hängt darunter.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wie viele Schläge dauert jedes Zeichen? Schreibe die Zahl auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgNDYuNCIgd2lkdGg9IjE3MjAiIGhlaWdodD0iNDY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+PHJlY3QgeD0iMC4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCA5LjU1KSBzY2FsZSgwLjQwMykiIGQ9Ik0xLjg5IC0xMS44MmMwLjEyIC0wLjA2IDAuMjQgLTAuMDYgMC4zNiAtMC4wM2MwLjA5IDAuMDYgNC43NCA1LjU4IDQuODYgNS44MmMwLjIxIDAuMzkgMC4xNSAwLjc4IC0wLjE1IDEuMjZjLTAuMjQgMC4zMyAtMC43MiAwLjgxIC0xLjYyIDEuNTZjLTAuNDUgMC4zNiAtMC44NyAwLjc1IC0wLjk2IDAuODRjLTAuOTMgMC45OSAtMS4xNCAyLjQ5IC0wLjYgMy42M2MwLjE4IDAuMzkgMC4yNyAwLjQ4IDEuMzIgMS42OGMxLjkyIDIuMjUgMS44MyAyLjE2IDEuODMgMi4zNGMwIDAuMTggLTAuMTggMC4zNiAtMC4zNiAwLjM5Yy0wLjE1IDAgLTAuMjcgLTAuMDYgLTAuNDggLTAuMjdjLTAuNzUgLTAuNzUgLTIuNDYgLTEuMjkgLTMuMzkgLTEuMDhjLTAuNDUgMC4wOSAtMC42OSAwLjI3IC0wLjkgMC42OWMtMC4xMiAwLjMgLTAuMjEgMC42NiAtMC4yNCAxLjE0Yy0wLjAzIDAuNjYgMC4wOSAxLjM1IDAuMyAyLjAxYzAuMTUgMC40MiAwLjI0IDAuNjYgMC40NSAwLjk2YzAuMTggMC4yNCAwLjE4IDAuMzMgMC4wMyAwLjQyYy0wLjEyIDAuMDYgLTAuMTggMC4wMyAtMC40NSAtMC4zYy0xLjA4IC0xLjM4IC0yLjA3IC0zLjM2IC0yLjQgLTQuODNjLTAuMjcgLTEuMDUgLTAuMTUgLTEuNzcgMC4yNyAtMi4wN2MwLjIxIC0wLjEyIDAuNDIgLTAuMTUgMC44NyAtMC4xNWMwLjg3IDAuMDYgMi4xIDAuMzkgMy4zIDAuOWwwLjM5IDAuMThsLTEuNjUgLTEuOTVjLTIuNTIgLTIuOTcgLTIuNjEgLTMuMDkgLTIuNyAtMy4yN2MtMC4wOSAtMC4yNCAtMC4xMiAtMC40OCAtMC4wMyAtMC43NWMwLjE1IC0wLjQ4IDAuNTcgLTAuOTYgMS44MyAtMi4wMWMwLjQ1IC0wLjM2IDAuODQgLTAuNzIgMC45MyAtMC43OGMwLjY5IC0wLjc1IDEuMDIgLTEuOCAwLjkgLTIuNzljLTAuMDYgLTAuMzMgLTAuMjEgLTAuODQgLTAuMzkgLTEuMTFjLTAuMDkgLTAuMTUgLTAuNDUgLTAuNiAtMC44MSAtMS4wNWMtMC4zNiAtMC40MiAtMC42OSAtMC44MSAtMC43MiAtMC44N2MtMC4wOSAtMC4xOCAwIC0wLjQyIDAuMjEgLTAuNTF6IiBmaWxsPSIjMWExYTFhIi8+PC9nPjxsaW5lIHgxPSI1IiB5MT0iMjAuNSIgeDI9IjE3IiB5Mj0iMjAuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjE4LjUiIHk9IjIwIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsYWc8L3RleHQ+PHRleHQgeD0iMTEiIHk9IjE5LjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MTwvdGV4dD48cmVjdCB4PSI0My4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2Mi41MjIgMTIuMykgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNjYuMzQiIHkxPSIxMS44NSIgeDI9IjY2LjM0IiB5Mj0iMy41NSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PC9nPjxsaW5lIHgxPSI0OCIgeTE9IjIwLjUiIHgyPSI2MCIgeTI9IjIwLjUiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSI2MS41IiB5PSIyMCIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+U2NobGFnPC90ZXh0PjxyZWN0IHg9Ijg2LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMyIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNS41IDEyLjMpIHNjYWxlKDAuNDAzKSIgZD0iTTcuNDQgLTQuMDVjMC4wNiAtMC4wMyAwLjI3IC0wLjAzIDAuNDggLTAuMDNjMS4wNSAwIDEuNzEgMC4yNCAyLjEgMC44MWMwLjQyIDAuNiAwLjQ1IDEuMzUgMC4xOCAyLjRjLTAuNDIgMS41OSAtMS4xNCAyLjczIC0yLjE2IDMuMzljLTEuNDEgMC45MyAtMy4xOCAxLjQ0IC01LjQgMS41M2MtMS4xNyAwLjAzIC0xLjg5IC0wLjIxIC0yLjI4IC0wLjgxYy0wLjQyIC0wLjYgLTAuNDUgLTEuMzUgLTAuMTggLTIuNGMwLjQyIC0xLjU5IDEuMTQgLTIuNzMgMi4xNiAtMy4zOWMwLjYzIC0wLjQyIDEuMjMgLTAuNzIgMS45OCAtMC45NmMwLjkgLTAuMyAxLjY1IC0wLjQyIDMuMTIgLTAuNTR6bTEuMjkgMC44N2MtMC4yNyAtMC4wOSAtMC42MyAtMC4xMiAtMC45IC0wLjAzYy0wLjcyIDAuMjQgLTEuNTMgMC42OSAtMy4yNyAxLjhjLTIuMzQgMS41IC0zLjMgMi4yNSAtMy41NyAyLjc5Yy0wLjM2IDAuNzIgLTAuMDYgMS41IDAuNjYgMS43N2MwLjI0IDAuMTIgMC42OSAwLjA5IDAuOTkgMGMwLjg0IC0wLjMgMS45MiAtMC45MyA0LjE0IC0yLjM3YzEuNjIgLTEuMDggMi4zNyAtMS43MSAyLjYxIC0yLjE5YzAuMzYgLTAuNzIgMC4wNiAtMS41IC0wLjY2IC0xLjc3eiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxMDkuNTQ0IiB5MT0iMTEuODUiIHgyPSIxMDkuNTQ0IiB5Mj0iMy41NSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PGxpbmUgeDE9IjkxIiB5MT0iMjAuNSIgeDI9IjEwMyIgeTI9IjIwLjUiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIxMDQuNSIgeT0iMjAiIGZvbnQtc2l6ZT0iNC40IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPlNjaGzDpGdlPC90ZXh0PjxyZWN0IHg9IjEyOS4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cmVjdCB4PSIxNDkiIHk9IjguNTUiIHdpZHRoPSIzIiBoZWlnaHQ9IjEuMjUiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTQ4IiB5MT0iOS44IiB4Mj0iMTUzIiB5Mj0iOS44IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4yMjUiLz48bGluZSB4MT0iMTM0IiB5MT0iMjAuNSIgeDI9IjE0NiIgeTI9IjIwLjUiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIxNDcuNSIgeT0iMjAiIGZvbnQtc2l6ZT0iNC40IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPlNjaGzDpGdlPC90ZXh0PjxyZWN0IHg9IjAuMyIgeT0iMjMuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMyIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5LjUgMzUuMykgc2NhbGUoMC40MDMpIiBkPSJNNy40NCAtNC4wNWMwLjA2IC0wLjAzIDAuMjcgLTAuMDMgMC40OCAtMC4wM2MxLjA1IDAgMS43MSAwLjI0IDIuMSAwLjgxYzAuNDIgMC42IDAuNDUgMS4zNSAwLjE4IDIuNGMtMC40MiAxLjU5IC0xLjE0IDIuNzMgLTIuMTYgMy4zOWMtMS40MSAwLjkzIC0zLjE4IDEuNDQgLTUuNCAxLjUzYy0xLjE3IDAuMDMgLTEuODkgLTAuMjEgLTIuMjggLTAuODFjLTAuNDIgLTAuNiAtMC40NSAtMS4zNSAtMC4xOCAtMi40YzAuNDIgLTEuNTkgMS4xNCAtMi43MyAyLjE2IC0zLjM5YzAuNjMgLTAuNDIgMS4yMyAtMC43MiAxLjk4IC0wLjk2YzAuOSAtMC4zIDEuNjUgLTAuNDIgMy4xMiAtMC41NHptMS4yOSAwLjg3Yy0wLjI3IC0wLjA5IC0wLjYzIC0wLjEyIC0wLjkgLTAuMDNjLTAuNzIgMC4yNCAtMS41MyAwLjY5IC0zLjI3IDEuOGMtMi4zNCAxLjUgLTMuMyAyLjI1IC0zLjU3IDIuNzljLTAuMzYgMC43MiAtMC4wNiAxLjUgMC42NiAxLjc3YzAuMjQgMC4xMiAwLjY5IDAuMDkgMC45OSAwYzAuODQgLTAuMyAxLjkyIC0wLjkzIDQuMTQgLTIuMzdjMS42MiAtMS4wOCAyLjM3IC0xLjcxIDIuNjEgLTIuMTljMC4zNiAtMC43MiAwLjA2IC0xLjUgLTAuNjYgLTEuNzd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjIzLjU0NCIgeTE9IjM0Ljg1IiB4Mj0iMjMuNTQ0IiB5Mj0iMjYuNTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjxjaXJjbGUgY3g9IjI0LjgwNiIgY3k9IjM0LjY3NSIgcj0iMC40MjUiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNSIgeTE9IjQzLjUiIHgyPSIxNyIgeTI9IjQzLjUiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIxOC41IiB5PSI0MyIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+U2NobMOkZ2U8L3RleHQ+PHJlY3QgeD0iNDMuMyIgeT0iMjMuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMyIvPjxyZWN0IHg9IjYzIiB5PSIzMi44IiB3aWR0aD0iMyIgaGVpZ2h0PSIxLjI1IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjYyIiB5MT0iMzIuOCIgeDI9IjY3IiB5Mj0iMzIuOCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMjI1Ii8+PGxpbmUgeDE9IjQ4IiB5MT0iNDMuNSIgeDI9IjYwIiB5Mj0iNDMuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjYxLjUiIHk9IjQzIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsw6RnZTwvdGV4dD48cmVjdCB4PSI4Ni4zIiB5PSIyMy4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMi42IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LjUgMzUuMykgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTA5LjMxOCIgeTE9IjM0Ljg1IiB4Mj0iMTA5LjMxOCIgeTI9IjI2LjU1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDkuMTkzIDI2LjU1KSBzY2FsZSgwLjQwMykiIGQ9Ik0tMC40MiAzLjc1bDAgLTMuNzVsMC4yMSAwbDAuMjEgMGwwIDAuMThjMCAwLjMgMC4wNiAwLjg0IDAuMTIgMS4yM2MwLjI0IDEuNTMgMC45IDMuMTIgMi4xMyA1LjE2bDAuOTkgMS41OWMwLjg3IDEuNDQgMS4zOCAyLjM0IDEuNzcgMy4wOWMwLjgxIDEuNjggMS4yIDMuMDYgMS4yNiA0LjUzYzAuMDMgMS41MyAtMC4yMSAzLjI3IC0wLjc1IDUuMDFjLTAuMjEgMC42OSAtMC41MSAxLjUgLTAuNiAxLjU5Yy0wLjA5IDAuMTIgLTAuMjcgMC4yMSAtMC40MiAwLjIxYy0wLjE1IDAgLTAuNDIgLTAuMTIgLTAuNTEgLTAuMjFjLTAuMTUgLTAuMTggLTAuMTggLTAuNDIgLTAuMDkgLTAuNjZjMC4xNSAtMC4zMyAwLjQ1IC0xLjIgMC41NyAtMS42MmMwLjQyIC0xLjM4IDAuNiAtMi41OCAwLjYgLTMuOWMwIC0wLjY2IDAgLTAuODEgLTAuMDYgLTEuMTFjLTAuMzkgLTIuMDcgLTEuOCAtNC4yNiAtNC41OSAtNy4xNGwtMC40MiAtMC40NWwtMC4yMSAwbC0wLjIxIDBsMCAtMy43NXoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iOTEiIHkxPSI0My41IiB4Mj0iMTAzIiB5Mj0iNDMuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjEwNC41IiB5PSI0MyIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+U2NobGFnPC90ZXh0PjxyZWN0IHg9IjEyOS4zIiB5PSIyMy4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMi42IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ4LjUgMzUuMykgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTUyLjMxOCIgeTE9IjM0Ljg1IiB4Mj0iMTUyLjMxOCIgeTI9IjI2LjU1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48Y2lyY2xlIGN4PSIxNTMuNTgxIiBjeT0iMzQuNjc1IiByPSIwLjQyNSIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxMzQiIHkxPSI0My41IiB4Mj0iMTQ2IiB5Mj0iNDMuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjE0Ny41IiB5PSI0MyIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+U2NobMOkZ2U8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2698,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgNDYuNCIgd2lkdGg9IjE3MjAiIGhlaWdodD0iNDY0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+PHJlY3QgeD0iMC4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCA5LjU1KSBzY2FsZSgwLjQwMykiIGQ9Ik0xLjg5IC0xMS44MmMwLjEyIC0wLjA2IDAuMjQgLTAuMDYgMC4zNiAtMC4wM2MwLjA5IDAuMDYgNC43NCA1LjU4IDQuODYgNS44MmMwLjIxIDAuMzkgMC4xNSAwLjc4IC0wLjE1IDEuMjZjLTAuMjQgMC4zMyAtMC43MiAwLjgxIC0xLjYyIDEuNTZjLTAuNDUgMC4zNiAtMC44NyAwLjc1IC0wLjk2IDAuODRjLTAuOTMgMC45OSAtMS4xNCAyLjQ5IC0wLjYgMy42M2MwLjE4IDAuMzkgMC4yNyAwLjQ4IDEuMzIgMS42OGMxLjkyIDIuMjUgMS44MyAyLjE2IDEuODMgMi4zNGMwIDAuMTggLTAuMTggMC4zNiAtMC4zNiAwLjM5Yy0wLjE1IDAgLTAuMjcgLTAuMDYgLTAuNDggLTAuMjdjLTAuNzUgLTAuNzUgLTIuNDYgLTEuMjkgLTMuMzkgLTEuMDhjLTAuNDUgMC4wOSAtMC42OSAwLjI3IC0wLjkgMC42OWMtMC4xMiAwLjMgLTAuMjEgMC42NiAtMC4yNCAxLjE0Yy0wLjAzIDAuNjYgMC4wOSAxLjM1IDAuMyAyLjAxYzAuMTUgMC40MiAwLjI0IDAuNjYgMC40NSAwLjk2YzAuMTggMC4yNCAwLjE4IDAuMzMgMC4wMyAwLjQyYy0wLjEyIDAuMDYgLTAuMTggMC4wMyAtMC40NSAtMC4zYy0xLjA4IC0xLjM4IC0yLjA3IC0zLjM2IC0yLjQgLTQuODNjLTAuMjcgLTEuMDUgLTAuMTUgLTEuNzcgMC4yNyAtMi4wN2MwLjIxIC0wLjEyIDAuNDIgLTAuMTUgMC44NyAtMC4xNWMwLjg3IDAuMDYgMi4xIDAuMzkgMy4zIDAuOWwwLjM5IDAuMThsLTEuNjUgLTEuOTVjLTIuNTIgLTIuOTcgLTIuNjEgLTMuMDkgLTIuNyAtMy4yN2MtMC4wOSAtMC4yNCAtMC4xMiAtMC40OCAtMC4wMyAtMC43NWMwLjE1IC0wLjQ4IDAuNTcgLTAuOTYgMS44MyAtMi4wMWMwLjQ1IC0wLjM2IDAuODQgLTAuNzIgMC45MyAtMC43OGMwLjY5IC0wLjc1IDEuMDIgLTEuOCAwLjkgLTIuNzljLTAuMDYgLTAuMzMgLTAuMjEgLTAuODQgLTAuMzkgLTEuMTFjLTAuMDkgLTAuMTUgLTAuNDUgLTAuNiAtMC44MSAtMS4wNWMtMC4zNiAtMC40MiAtMC42OSAtMC44MSAtMC43MiAtMC44N2MtMC4wOSAtMC4xOCAwIC0wLjQyIDAuMjEgLTAuNTF6IiBmaWxsPSIjMWExYTFhIi8+PC9nPjxsaW5lIHgxPSI1IiB5MT0iMjAuNSIgeDI9IjE3IiB5Mj0iMjAuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjE4LjUiIHk9IjIwIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsYWc8L3RleHQ+PHRleHQgeD0iMTEiIHk9IjE5LjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MTwvdGV4dD48cmVjdCB4PSI0My4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2Mi41MjIgMTIuMykgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNjYuMzQiIHkxPSIxMS44NSIgeDI9IjY2LjM0IiB5Mj0iMy41NSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PC9nPjxsaW5lIHgxPSI0OCIgeTE9IjIwLjUiIHgyPSI2MCIgeTI9IjIwLjUiIHN0cm9rZT0iIzY2NiIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSI2MS41IiB5PSIyMCIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+U2NobGFnPC90ZXh0Pjx0ZXh0IHg9IjU0IiB5PSIxOS41IiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPjE8L3RleHQ+PHJlY3QgeD0iODYuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMi42IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LjUgMTIuMykgc2NhbGUoMC40MDMpIiBkPSJNNy40NCAtNC4wNWMwLjA2IC0wLjAzIDAuMjcgLTAuMDMgMC40OCAtMC4wM2MxLjA1IDAgMS43MSAwLjI0IDIuMSAwLjgxYzAuNDIgMC42IDAuNDUgMS4zNSAwLjE4IDIuNGMtMC40MiAxLjU5IC0xLjE0IDIuNzMgLTIuMTYgMy4zOWMtMS40MSAwLjkzIC0zLjE4IDEuNDQgLTUuNCAxLjUzYy0xLjE3IDAuMDMgLTEuODkgLTAuMjEgLTIuMjggLTAuODFjLTAuNDIgLTAuNiAtMC40NSAtMS4zNSAtMC4xOCAtMi40YzAuNDIgLTEuNTkgMS4xNCAtMi43MyAyLjE2IC0zLjM5YzAuNjMgLTAuNDIgMS4yMyAtMC43MiAxLjk4IC0wLjk2YzAuOSAtMC4zIDEuNjUgLTAuNDIgMy4xMiAtMC41NHptMS4yOSAwLjg3Yy0wLjI3IC0wLjA5IC0wLjYzIC0wLjEyIC0wLjkgLTAuMDNjLTAuNzIgMC4yNCAtMS41MyAwLjY5IC0zLjI3IDEuOGMtMi4zNCAxLjUgLTMuMyAyLjI1IC0zLjU3IDIuNzljLTAuMzYgMC43MiAtMC4wNiAxLjUgMC42NiAxLjc3YzAuMjQgMC4xMiAwLjY5IDAuMDkgMC45OSAwYzAuODQgLTAuMyAxLjkyIC0wLjkzIDQuMTQgLTIuMzdjMS42MiAtMS4wOCAyLjM3IC0xLjcxIDIuNjEgLTIuMTljMC4zNiAtMC43MiAwLjA2IC0xLjUgLTAuNjYgLTEuNzd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjEwOS41NDQiIHkxPSIxMS44NSIgeDI9IjEwOS41NDQiIHkyPSIzLjU1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48bGluZSB4MT0iOTEiIHkxPSIyMC41IiB4Mj0iMTAzIiB5Mj0iMjAuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjEwNC41IiB5PSIyMCIgZm9udC1zaXplPSI0LjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+U2NobMOkZ2U8L3RleHQ+PHRleHQgeD0iOTciIHk9IjE5LjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+MjwvdGV4dD48cmVjdCB4PSIxMjkuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMi42IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHJlY3QgeD0iMTQ5IiB5PSI4LjU1IiB3aWR0aD0iMyIgaGVpZ2h0PSIxLjI1IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjE0OCIgeTE9IjkuOCIgeDI9IjE1MyIgeTI9IjkuOCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMjI1Ii8+PGxpbmUgeDE9IjEzNCIgeTE9IjIwLjUiIHgyPSIxNDYiIHkyPSIyMC41IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHRleHQgeD0iMTQ3LjUiIHk9IjIwIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsw6RnZTwvdGV4dD48dGV4dCB4PSIxNDAiIHk9IjE5LjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+MjwvdGV4dD48cmVjdCB4PSIwLjMiIHk9IjIzLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOS41IDM1LjMpIHNjYWxlKDAuNDAzKSIgZD0iTTcuNDQgLTQuMDVjMC4wNiAtMC4wMyAwLjI3IC0wLjAzIDAuNDggLTAuMDNjMS4wNSAwIDEuNzEgMC4yNCAyLjEgMC44MWMwLjQyIDAuNiAwLjQ1IDEuMzUgMC4xOCAyLjRjLTAuNDIgMS41OSAtMS4xNCAyLjczIC0yLjE2IDMuMzljLTEuNDEgMC45MyAtMy4xOCAxLjQ0IC01LjQgMS41M2MtMS4xNyAwLjAzIC0xLjg5IC0wLjIxIC0yLjI4IC0wLjgxYy0wLjQyIC0wLjYgLTAuNDUgLTEuMzUgLTAuMTggLTIuNGMwLjQyIC0xLjU5IDEuMTQgLTIuNzMgMi4xNiAtMy4zOWMwLjYzIC0wLjQyIDEuMjMgLTAuNzIgMS45OCAtMC45NmMwLjkgLTAuMyAxLjY1IC0wLjQyIDMuMTIgLTAuNTR6bTEuMjkgMC44N2MtMC4yNyAtMC4wOSAtMC42MyAtMC4xMiAtMC45IC0wLjAzYy0wLjcyIDAuMjQgLTEuNTMgMC42OSAtMy4yNyAxLjhjLTIuMzQgMS41IC0zLjMgMi4yNSAtMy41NyAyLjc5Yy0wLjM2IDAuNzIgLTAuMDYgMS41IDAuNjYgMS43N2MwLjI0IDAuMTIgMC42OSAwLjA5IDAuOTkgMGMwLjg0IC0wLjMgMS45MiAtMC45MyA0LjE0IC0yLjM3YzEuNjIgLTEuMDggMi4zNyAtMS43MSAyLjYxIC0yLjE5YzAuMzYgLTAuNzIgMC4wNiAtMS41IC0wLjY2IC0xLjc3eiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIyMy41NDQiIHkxPSIzNC44NSIgeDI9IjIzLjU0NCIgeTI9IjI2LjU1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48Y2lyY2xlIGN4PSIyNC44MDYiIGN5PSIzNC42NzUiIHI9IjAuNDI1IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjUiIHkxPSI0My41IiB4Mj0iMTciIHkyPSI0My41IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHRleHQgeD0iMTguNSIgeT0iNDMiIGZvbnQtc2l6ZT0iNC40IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPlNjaGzDpGdlPC90ZXh0Pjx0ZXh0IHg9IjExIiB5PSI0Mi41IiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPjM8L3RleHQ+PHJlY3QgeD0iNDMuMyIgeT0iMjMuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMyIvPjxyZWN0IHg9IjYzIiB5PSIzMi44IiB3aWR0aD0iMyIgaGVpZ2h0PSIxLjI1IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjYyIiB5MT0iMzIuOCIgeDI9IjY3IiB5Mj0iMzIuOCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMjI1Ii8+PGxpbmUgeDE9IjQ4IiB5MT0iNDMuNSIgeDI9IjYwIiB5Mj0iNDMuNSIgc3Ryb2tlPSIjNjY2IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjYxLjUiIHk9IjQzIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsw6RnZTwvdGV4dD48dGV4dCB4PSI1NCIgeT0iNDIuNSIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij40PC90ZXh0PjxyZWN0IHg9Ijg2LjMiIHk9IjIzLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUuNSAzNS4zKSBzY2FsZSgwLjQwMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxMDkuMzE4IiB5MT0iMzQuODUiIHgyPSIxMDkuMzE4IiB5Mj0iMjYuNTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwOS4xOTMgMjYuNTUpIHNjYWxlKDAuNDAzKSIgZD0iTS0wLjQyIDMuNzVsMCAtMy43NWwwLjIxIDBsMC4yMSAwbDAgMC4xOGMwIDAuMyAwLjA2IDAuODQgMC4xMiAxLjIzYzAuMjQgMS41MyAwLjkgMy4xMiAyLjEzIDUuMTZsMC45OSAxLjU5YzAuODcgMS40NCAxLjM4IDIuMzQgMS43NyAzLjA5YzAuODEgMS42OCAxLjIgMy4wNiAxLjI2IDQuNTNjMC4wMyAxLjUzIC0wLjIxIDMuMjcgLTAuNzUgNS4wMWMtMC4yMSAwLjY5IC0wLjUxIDEuNSAtMC42IDEuNTljLTAuMDkgMC4xMiAtMC4yNyAwLjIxIC0wLjQyIDAuMjFjLTAuMTUgMCAtMC40MiAtMC4xMiAtMC41MSAtMC4yMWMtMC4xNSAtMC4xOCAtMC4xOCAtMC40MiAtMC4wOSAtMC42NmMwLjE1IC0wLjMzIDAuNDUgLTEuMiAwLjU3IC0xLjYyYzAuNDIgLTEuMzggMC42IC0yLjU4IDAuNiAtMy45YzAgLTAuNjYgMCAtMC44MSAtMC4wNiAtMS4xMWMtMC4zOSAtMi4wNyAtMS44IC00LjI2IC00LjU5IC03LjE0bC0wLjQyIC0wLjQ1bC0wLjIxIDBsLTAuMjEgMGwwIC0zLjc1eiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSI5MSIgeTE9IjQzLjUiIHgyPSIxMDMiIHkyPSI0My41IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHRleHQgeD0iMTA0LjUiIHk9IjQzIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsYWc8L3RleHQ+PHRleHQgeD0iOTciIHk9IjQyLjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+wr08L3RleHQ+PHJlY3QgeD0iMTI5LjMiIHk9IjIzLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIyLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDguNSAzNS4zKSBzY2FsZSgwLjQwMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxNTIuMzE4IiB5MT0iMzQuODUiIHgyPSIxNTIuMzE4IiB5Mj0iMjYuNTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjxjaXJjbGUgY3g9IjE1My41ODEiIGN5PSIzNC42NzUiIHI9IjAuNDI1IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjEzNCIgeTE9IjQzLjUiIHgyPSIxNDYiIHkyPSI0My41IiBzdHJva2U9IiM2NjYiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHRleHQgeD0iMTQ3LjUiIHk9IjQzIiBmb250LXNpemU9IjQuNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5TY2hsw6RnZTwvdGV4dD48dGV4dCB4PSIxNDAiIHk9IjQyLjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+MSDCvTwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Jeder Takt hat **4** Schläge. Zähle und setze die Taktstriche.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "striche",
+     "takt": 4,
+     "takte": 3,
+     "n": 1,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "aa",
+       "pv",
+       "v",
+       "hp",
+       "v",
+       "pva",
+       "ph"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "anw": "Hier hat jeder Takt nur **3** Schläge. Setze die Taktstriche.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "striche",
+     "takt": 3,
+     "takte": 4,
+     "n": 1,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "hp",
+       "v",
+       "aa",
+       "v",
+       "pva",
+       "v",
+       "h",
+       "pv"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "anw": "Jeder Takt soll 4 Schläge haben. Zwei Takte sind falsch. Welche? Mache sie mit einer einzigen Änderung richtig und begründe.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgMTgiIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjE4MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNTUiIGhlaWdodD0iMTcuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjUiIHk9IjciIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOCAxNCkgc2NhbGUoMC40MDMpIiBkPSJNNy40NCAtNC4wNWMwLjA2IC0wLjAzIDAuMjcgLTAuMDMgMC40OCAtMC4wM2MxLjA1IDAgMS43MSAwLjI0IDIuMSAwLjgxYzAuNDIgMC42IDAuNDUgMS4zNSAwLjE4IDIuNGMtMC40MiAxLjU5IC0xLjE0IDIuNzMgLTIuMTYgMy4zOWMtMS40MSAwLjkzIC0zLjE4IDEuNDQgLTUuNCAxLjUzYy0xLjE3IDAuMDMgLTEuODkgLTAuMjEgLTIuMjggLTAuODFjLTAuNDIgLTAuNiAtMC40NSAtMS4zNSAtMC4xOCAtMi40YzAuNDIgLTEuNTkgMS4xNCAtMi43MyAyLjE2IC0zLjM5YzAuNjMgLTAuNDIgMS4yMyAtMC43MiAxLjk4IC0wLjk2YzAuOSAtMC4zIDEuNjUgLTAuNDIgMy4xMiAtMC41NHptMS4yOSAwLjg3Yy0wLjI3IC0wLjA5IC0wLjYzIC0wLjEyIC0wLjkgLTAuMDNjLTAuNzIgMC4yNCAtMS41MyAwLjY5IC0zLjI3IDEuOGMtMi4zNCAxLjUgLTMuMyAyLjI1IC0zLjU3IDIuNzljLTAuMzYgMC43MiAtMC4wNiAxLjUgMC42NiAxLjc3YzAuMjQgMC4xMiAwLjY5IDAuMDkgMC45OSAwYzAuODQgLTAuMyAxLjkyIC0wLjkzIDQuMTQgLTIuMzdjMS42MiAtMS4wOCAyLjM3IC0xLjcxIDIuNjEgLTIuMTljMC4zNiAtMC43MiAwLjA2IC0xLjUgLTAuNjYgLTEuNzd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjIyLjA0NCIgeTE9IjEzLjU1IiB4Mj0iMjIuMDQ0IiB5Mj0iNS4yNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PGNpcmNsZSBjeD0iMjMuMzA2IiBjeT0iMTMuMzc1IiByPSIwLjQyNSIgZmlsbD0iIzFhMWExYSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1LjY5NyAxNCkgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMzkuNTE1IiB5MT0iMTMuNTUiIHgyPSIzOS41MTUiIHkyPSI1LjI1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48L2c+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDQuMTk3IDE0KSBzY2FsZSgwLjQwMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSI0OC4wMTUiIHkxPSIxMy41NSIgeDI9IjQ4LjAxNSIgeTI9IjUuMjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjwvZz48cGF0aCBkPSJNMzkuMzUzIDUuMjVMNDguMTc4IDUuMjVWNi41TDM5LjM1MyA2LjV6IiBmaWxsPSIjMWExYTFhIi8+PHJlY3QgeD0iNTguMyIgeT0iMC4zIiB3aWR0aD0iNTUiIGhlaWdodD0iMTcuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjYzIiB5PSI3IiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzIuMzMzIDE0KSBzY2FsZSgwLjQwMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSI3Ni4xNTEiIHkxPSIxMy41NSIgeDI9Ijc2LjE1MSIgeTI9IjUuMjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjxjaXJjbGUgY3g9Ijc3LjQxNCIgY3k9IjEzLjM3NSIgcj0iMC40MjUiIGZpbGw9IiMxYTFhMWEiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4NyAxNCkgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iOTAuODE4IiB5MT0iMTMuNTUiIHgyPSI5MC44MTgiIHkyPSI1LjI1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5MC42OTMgNS4yNSkgc2NhbGUoMC40MDMpIiBkPSJNLTAuNDIgMy43NWwwIC0zLjc1bDAuMjEgMGwwLjIxIDBsMCAwLjE4YzAgMC4zIDAuMDYgMC44NCAwLjEyIDEuMjNjMC4yNCAxLjUzIDAuOSAzLjEyIDIuMTMgNS4xNmwwLjk5IDEuNTljMC44NyAxLjQ0IDEuMzggMi4zNCAxLjc3IDMuMDljMC44MSAxLjY4IDEuMiAzLjA2IDEuMjYgNC41M2MwLjAzIDEuNTMgLTAuMjEgMy4yNyAtMC43NSA1LjAxYy0wLjIxIDAuNjkgLTAuNTEgMS41IC0wLjYgMS41OWMtMC4wOSAwLjEyIC0wLjI3IDAuMjEgLTAuNDIgMC4yMWMtMC4xNSAwIC0wLjQyIC0wLjEyIC0wLjUxIC0wLjIxYy0wLjE1IC0wLjE4IC0wLjE4IC0wLjQyIC0wLjA5IC0wLjY2YzAuMTUgLTAuMzMgMC40NSAtMS4yIDAuNTcgLTEuNjJjMC40MiAtMS4zOCAwLjYgLTIuNTggMC42IC0zLjljMCAtMC42NiAwIC0wLjgxIC0wLjA2IC0xLjExYy0wLjM5IC0yLjA3IC0xLjggLTQuMjYgLTQuNTkgLTcuMTRsLTAuNDIgLTAuNDVsLTAuMjEgMGwtMC4yMSAwbDAgLTMuNzV6IiBmaWxsPSIjMWExYTFhIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAxLjY2NyAxNCkgc2NhbGUoMC40MDMpIiBkPSJNNy40NCAtNC4wNWMwLjA2IC0wLjAzIDAuMjcgLTAuMDMgMC40OCAtMC4wM2MxLjA1IDAgMS43MSAwLjI0IDIuMSAwLjgxYzAuNDIgMC42IDAuNDUgMS4zNSAwLjE4IDIuNGMtMC40MiAxLjU5IC0xLjE0IDIuNzMgLTIuMTYgMy4zOWMtMS40MSAwLjkzIC0zLjE4IDEuNDQgLTUuNCAxLjUzYy0xLjE3IDAuMDMgLTEuODkgLTAuMjEgLTIuMjggLTAuODFjLTAuNDIgLTAuNiAtMC40NSAtMS4zNSAtMC4xOCAtMi40YzAuNDIgLTEuNTkgMS4xNCAtMi43MyAyLjE2IC0zLjM5YzAuNjMgLTAuNDIgMS4yMyAtMC43MiAxLjk4IC0wLjk2YzAuOSAtMC4zIDEuNjUgLTAuNDIgMy4xMiAtMC41NHptMS4yOSAwLjg3Yy0wLjI3IC0wLjA5IC0wLjYzIC0wLjEyIC0wLjkgLTAuMDNjLTAuNzIgMC4yNCAtMS41MyAwLjY5IC0zLjI3IDEuOGMtMi4zNCAxLjUgLTMuMyAyLjI1IC0zLjU3IDIuNzljLTAuMzYgMC43MiAtMC4wNiAxLjUgMC42NiAxLjc3YzAuMjQgMC4xMiAwLjY5IDAuMDkgMC45OSAwYzAuODQgLTAuMyAxLjkyIC0wLjkzIDQuMTQgLTIuMzdjMS42MiAtMS4wOCAyLjM3IC0xLjcxIDIuNjEgLTIuMTljMC4zNiAtMC43MiAwLjA2IC0xLjUgLTAuNjYgLTEuNzd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjEwNS43MTEiIHkxPSIxMy41NSIgeDI9IjEwNS43MTEiIHkyPSI1LjI1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48Y2lyY2xlIGN4PSIxMDYuOTczIiBjeT0iMTMuMzc1IiByPSIwLjQyNSIgZmlsbD0iIzFhMWExYSIvPjxyZWN0IHg9IjExNi4zIiB5PSIwLjMiIHdpZHRoPSI1NSIgaGVpZ2h0PSIxNy40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zIi8+PHRleHQgeD0iMTIxIiB5PSI3IiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkM8L3RleHQ+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMwLjM1NiAxNCkgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTM0LjE3NCIgeTE9IjEzLjU1IiB4Mj0iMTM0LjE3NCIgeTI9IjUuMjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDUuNSAxMS4yNSkgc2NhbGUoMC40MDMpIiBkPSJNMS44OSAtMTEuODJjMC4xMiAtMC4wNiAwLjI0IC0wLjA2IDAuMzYgLTAuMDNjMC4wOSAwLjA2IDQuNzQgNS41OCA0Ljg2IDUuODJjMC4yMSAwLjM5IDAuMTUgMC43OCAtMC4xNSAxLjI2Yy0wLjI0IDAuMzMgLTAuNzIgMC44MSAtMS42MiAxLjU2Yy0wLjQ1IDAuMzYgLTAuODcgMC43NSAtMC45NiAwLjg0Yy0wLjkzIDAuOTkgLTEuMTQgMi40OSAtMC42IDMuNjNjMC4xOCAwLjM5IDAuMjcgMC40OCAxLjMyIDEuNjhjMS45MiAyLjI1IDEuODMgMi4xNiAxLjgzIDIuMzRjMCAwLjE4IC0wLjE4IDAuMzYgLTAuMzYgMC4zOWMtMC4xNSAwIC0wLjI3IC0wLjA2IC0wLjQ4IC0wLjI3Yy0wLjc1IC0wLjc1IC0yLjQ2IC0xLjI5IC0zLjM5IC0xLjA4Yy0wLjQ1IDAuMDkgLTAuNjkgMC4yNyAtMC45IDAuNjljLTAuMTIgMC4zIC0wLjIxIDAuNjYgLTAuMjQgMS4xNGMtMC4wMyAwLjY2IDAuMDkgMS4zNSAwLjMgMi4wMWMwLjE1IDAuNDIgMC4yNCAwLjY2IDAuNDUgMC45NmMwLjE4IDAuMjQgMC4xOCAwLjMzIDAuMDMgMC40MmMtMC4xMiAwLjA2IC0wLjE4IDAuMDMgLTAuNDUgLTAuM2MtMS4wOCAtMS4zOCAtMi4wNyAtMy4zNiAtMi40IC00LjgzYy0wLjI3IC0xLjA1IC0wLjE1IC0xLjc3IDAuMjcgLTIuMDdjMC4yMSAtMC4xMiAwLjQyIC0wLjE1IDAuODcgLTAuMTVjMC44NyAwLjA2IDIuMSAwLjM5IDMuMyAwLjlsMC4zOSAwLjE4bC0xLjY1IC0xLjk1Yy0yLjUyIC0yLjk3IC0yLjYxIC0zLjA5IC0yLjcgLTMuMjdjLTAuMDkgLTAuMjQgLTAuMTIgLTAuNDggLTAuMDMgLTAuNzVjMC4xNSAtMC40OCAwLjU3IC0wLjk2IDEuODMgLTIuMDFjMC40NSAtMC4zNiAwLjg0IC0wLjcyIDAuOTMgLTAuNzhjMC42OSAtMC43NSAxLjAyIC0xLjggMC45IC0yLjc5Yy0wLjA2IC0wLjMzIC0wLjIxIC0wLjg0IC0wLjM5IC0xLjExYy0wLjA5IC0wLjE1IC0wLjQ1IC0wLjYgLTAuODEgLTEuMDVjLTAuMzYgLTAuNDIgLTAuNjkgLTAuODEgLTAuNzIgLTAuODdjLTAuMDkgLTAuMTggMCAtMC40MiAwLjIxIC0wLjUxeiIgZmlsbD0iIzFhMWExYSIvPjwvZz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTkuNjY3IDE0KSBzY2FsZSgwLjQwMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxNjMuNDg1IiB5MT0iMTMuNTUiIHgyPSIxNjMuNDg1IiB5Mj0iNS4yNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PGNpcmNsZSBjeD0iMTY0Ljc0NyIgY3k9IjEzLjM3NSIgcj0iMC40MjUiIGZpbGw9IiMxYTFhMWEiLz48L3N2Zz4=",
+     "ratio": 0.1047,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: B hat 5 Schläge. Der Punkt an der Halben muss weg.\nC hat 3 ½ Schläge. Es fehlt eine Achtelnote.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

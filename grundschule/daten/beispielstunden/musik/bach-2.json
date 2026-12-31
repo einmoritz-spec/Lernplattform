@@ -1,0 +1,665 @@
+{
+ "thema": "musik/bach",
+ "quellenThemen": [
+  "musik/kanon"
+ ],
+ "titel": "Einer fängt an, zwei kommen nach: Wir bauen eine Fuge",
+ "kurz": "Die Kinder finden das Thema einer Fuge im Klangbild und führen zu dritt den Anfang einer eigenen Fuge aus Körperklängen auf.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Aufbau eines Fugenanfangs an Klangbild und eigener Musik erkennen und benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "einfache musikalische Formen erkennen und benennen (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie eine Fuge anfängt, und baue mit zwei anderen Kindern selbst eine.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Klangbild des Arbeitsblatts",
+     "mass": "vollständig und mit nummerierten Einsätzen",
+     "inhalt": "die vier Stellen mit dem Thema",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der ausgeschnittenen Themenkarte zum Danebenhalten",
+     "erw": "mit einem Satz zu den Teilen ohne Thema"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Plänen",
+     "mass": "mit einem Merkmal je Plan",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "welcher Plan einen Fugenanfang zeigt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Stimmen beginnen …“",
+     "erw": "mit den Wörtern „Thema“, „Stimme“ und „nacheinander“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu dritt mit vier Körperklängen",
+     "mass": "in einem Plan mit drei Einsätzen",
+     "inhalt": "den Anfang einer Fuge",
+     "op": "notieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Themenvorschlag auf der Hilfekarte",
+     "erw": "mit einem vierten Kasten, in dem das Thema wiederkommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem eigenen Plan",
+     "mass": "im gemeinsamen Grundschlag",
+     "inhalt": "die geplante Fuge",
+     "op": "vorspielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind, das die Kästen anzeigt",
+     "erw": "ohne Anzeigen und mit leiser Begleitung nach dem Thema"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alle dasselbe, nur später",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt „Bruder Jakob“ mit allen gemeinsam, danach in drei Gruppen als Kanon. Die nächste Gruppe setzt jeweils nach zwei Takten ein.\nFragt: „Was singt Gruppe 2? Was singt Gruppe 3?“\nSagt: „Im Kanon machen alle das Gleiche bis zum Schluss. Johann Sebastian Bach schrieb auch Fugen. Da fangen die Stimmen ähnlich an. Aber dann geht es anders weiter.“\nSchreibt die Frage an: „Wie fängt eine Fuge an, und was passiert danach?“",
+    "kinder": "Singen einstimmig, dann im Kanon, und halten ihre Stimme.\nAntworten: „Alle singen dasselbe, nur später.“\nVermuten, was in einer Fuge anders sein könnte: „Vielleicht singt dann jeder etwas anderes.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Bruder Jakob"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Nacheinander kennen die Kinder nach dem Singen aus eigener Erfahrung. Neu ist nur, was nach dem Einsatz geschieht."
+   },
+   {
+    "phase": "Bearbeitungsphase: Dem Thema auf der Spur",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest den Kasten auf dem Blatt vor und zeichnet den Umriss des Themas mit der Hand in die Luft: „tief, höher, höher, ganz oben, etwas tiefer, wieder tief“.\nZeigt: „Weiter oben heißt höherer Ton. Ein längerer Balken heißt längerer Ton.“\nSchreibt den Satzanfang „Die Stimmen beginnen …“ an die Tafel. Lässt Aufgabe 1 allein lösen, Aufgabe 2 zu zweit.\nKlärt am Ende: „Welcher Plan ist der Anfang einer Fuge? Was stört bei den anderen?“",
+    "kinder": "Zeichnen das Thema mit und summen seinen Verlauf.\nUmranden das Thema viermal und nummerieren die Einsätze: Stimme 2, Stimme 1, Stimme 3.\nKreuzen Plan C an und schreiben, was bei Plan A und Plan B nicht passt.\nBegründen: „Bei A fangen alle gleichzeitig an. Bei B haben Stimme 2 und 3 ein anderes Thema.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Themenkarte zum Danebenhalten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Klangbild steht still, Musik nicht. Am Bild können die Kinder das Wiederkehrende in Ruhe suchen und ihre Begründung zeigen.",
+    "auftrag": [
+     "20 Minuten",
+     "Umrande das Thema und finde den Plan, der eine Fuge beginnt.",
+     "Aufgabe 1 allein, Aufgabe 2 zu zweit",
+     "Kasten oben, Themenkarte",
+     "Fertig, wenn vier Stellen umrandet und zwei Pläne begründet sind.",
+     "Vergleich mit dem Partnerkind",
+     "Arbeitsblatt „Die Fuge“, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Themenkarte das Klangbild abfahren und gleiche Stellen umranden. Bei Aufgabe 2 hilft der Satzanfang „Die Stimmen beginnen …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Themenkarte. Nach Aufgabe 2 einem Kind erklären, was die Stimmen in den Kästen ohne Thema tun."
+     }
+    ]
+   },
+   {
+    "phase": "Plan A gegen Plan C: Wir spielen die Pläne",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt drei Stimmen ein und übt mit allen das Probethema: klatschen, klatschen, patschen, stampfen. Jeder Klang ist ein Schlag.\nDirigiert Plan C: Jeder Kasten dauert vier Schläge. Nach dem Thema schnipst die Stimme leise weiter.\nDirigiert danach Plan A: Alle drei Stimmen beginnen gleichzeitig.\nFragt: „In welchem Plan hört ihr das Thema dreimal? Warum?“",
+    "kinder": "Üben das Probethema im gemeinsamen Grundschlag.\nSpielen Plan C: Stimme 1 beginnt, Stimme 2 folgt nach vier Schlägen, Stimme 3 nach acht.\nSpielen Plan A und vergleichen.\nAntworten: „Bei C kommt das Thema dreimal, weil wir nacheinander anfangen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielplan für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommel, ersatzweise ein Tisch"
+     }
+    ],
+    "kommentar": "Beide Pläne mit demselben Thema zu spielen lenkt das Ohr allein auf den Einsatz. Leises Schnipsen lässt Platz, damit die neue Stimme zu hören ist.",
+    "teile": [
+     {
+      "n": "Stimme 1",
+      "t": "Beginnt mit dem Thema und schnipst danach zwei Kästen lang leise."
+     },
+     {
+      "n": "Stimme 2",
+      "t": "Wartet vier Schläge, spielt das Thema und schnipst danach einen Kasten lang."
+     },
+     {
+      "n": "Stimme 3",
+      "t": "Wartet acht Schläge und spielt das Thema im letzten Kasten."
+     }
+    ]
+   },
+   {
+    "phase": "Bearbeitungsphase: Unsere eigene Fuge",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bildet Dreiergruppen und erklärt den Auftrag: „Erst erfindet jedes Kind ein Thema aus vier Körperklängen. Dann probiert ihr alle drei und wählt eines.“\nSagt: „Schreibt zuerst den Plan, dann übt langsam. Schneller wird es von allein.“\nGibt nach 12 Minuten das Zeichen zum Üben.\nHört bei jeder Gruppe einmal zu: „Woran merkt Stimme 3, dass sie dran ist?“",
+    "kinder": "Erfinden allein ein Thema, stellen es vor und einigen sich auf eines.\nTragen Thema und Einsätze in die Tabelle ein.\nÜben im Grundschlag. Ein Kind zählt leise bis vier.\nÄndern den Plan, wenn das Thema nicht zu hören ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hilfekarten für die Gruppen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil jedes Kind zuerst ein eigenes Thema hat, bringt jedes etwas in die Gruppe ein. Der Plan vor dem Üben verhindert, dass alle einfach gemeinsam losklatschen.",
+    "auftrag": [
+     "26 Minuten, davon 12 zum Planen",
+     "Erfindet ein Thema und plant drei Einsätze. Übt eure Fuge.",
+     "Zu dritt, jedes Kind ist eine Stimme",
+     "Hilfekarten, Plan C auf dem Blatt",
+     "Fertig, wenn ihr zweimal ohne Halt durchkommt.",
+     "Ihr hört das Thema dreimal nacheinander.",
+     "Arbeitsblatt „Die Fuge“, Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Hilfekarte „Thema“ beginnen und nur einen Klang ändern. Der Plan hat drei Kästen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen vierten Kasten an die Tabelle zeichnen, in dem das Thema in einer Stimme wiederkommt."
+     }
+    ]
+   },
+   {
+    "phase": "Präsentationsphase: Fugenkonzert",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt den Hörauftrag: „Hebt bei jedem Einsatz des Themas die Hand.“\nLässt jede Gruppe ihr Thema einmal zusammen zeigen und dann die Fuge spielen.\nFragt nach jeder Aufführung eine Sache: „Wer fing an?“ oder „Was tat Stimme 1 nach dem Thema?“",
+    "kinder": "Spielen ihr Thema vor, danach die Fuge.\nHeben beim Zuhören dreimal die Hand.\nGeben eine Rückmeldung: „Euer Stampfen war gut zu hören, da wusste ich, dass das Thema zu Ende ist.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Mit dem vorher gezeigten Thema wissen alle, wonach sie lauschen. Die gehobenen Hände zeigen sofort, ob die Einsätze zu hören waren."
+   },
+   {
+    "phase": "Reflexion: Kanon oder Fuge?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt auf die Frage vom Anfang: „Wie fängt eine Fuge an, und was passiert danach?“\nErgänzt das Tafelbild mit den Antworten der Kinder.\nGibt den Satzanfang für den Zettel: „Eine Fuge beginnt so: …“",
+    "kinder": "Erklären: „Die Stimmen kommen nacheinander mit demselben Thema. Danach spielen sie auch etwas anderes.“\nVergleichen: „Im Kanon bleibt es immer dieselbe Melodie.“\nSchreiben ihren Satz auf den Zettel und geben ihn ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein kleiner Zettel"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den Kanon sichert, was beide verbindet und was sie trennt. Die Zettel zeigen, wer das Nacheinander und das Thema nennt."
+   }
+  ],
+  "material": "Handtrommel, ersatzweise ein Tisch für den Grundschlag\nLiederbuch der App oder eigenes Liederbuch mit „Bruder Jakob“\nJe Kind 1 kleiner Zettel für den Schlusssatz\nFür die Reserve: Plan C auf dem Arbeitsblatt, auf Wunsch eine eigene Aufnahme einer Fuge aus dem Wohltemperierten Klavier",
+  "notizen": "Plan B\n– Kanon zerfällt: in zwei statt drei Gruppen singen.\n– Schnipsen gelingt nicht: mit zwei Fingern leise auf den Handrücken tippen.\n– Zeit knapp: Je zwei Gruppen spielen sich gegenseitig vor statt vor der ganzen Klasse.\n– Eine Aufnahme ist für keine Phase nötig.\nErwartete Ergebnisse\n– Aufgabe 1: Das Thema steht viermal im Bild, Einsätze in der Folge Stimme 2, 1, 3.\n– Aufgabe 2: Plan C.\n– Aufgabe 3: ein Thema aus vier Klängen, drei Einsätze nacheinander. Drei Kästen zu vier Schlägen sind 12 Schläge.\nOrganisation\n– Gruppen von vier Kindern: Zwei Kinder spielen Stimme 1 gemeinsam. Beim Üben leise bleiben, alle Gruppen proben gleichzeitig.",
+  "sachanalyse": "Was eine Fuge ausmacht\n– Die Fuge ist eine streng mehrstimmige Komposition, in der die Stimmen zu Beginn nacheinander mit demselben Thema einsetzen [[mudoefug 1]]\n– Danach wechseln Abschnitte, die das Thema aufgreifen, mit themenfreien Teilen [[mudoefug 1]]\n– Im Kanon wird die führende Stimme durchgängig nachgeahmt [[mubkaraus 1]]\nBach und die Fuge\n– Bachs Fugen gelten seit dem späten 18. Jahrhundert als Muster der Gattung, vor allem die aus dem Wohltemperierten Klavier [[mudoefug 1]]\n– Der erste Teil des Wohltemperierten Klaviers (1722) entstand in der Köthener Zeit [[mudndbach 485–488]]\n– In späten Jahren schrieb Bach Werke, die ganz auf dem Kontrapunkt beruhen, der Führung selbstständiger Stimmen [[mudndbach 485–488]]\n– Zu den späten Werken gehören das Musikalische Opfer und die Kunst der Fuge [[mudndbach 485–488]]\nZeit\n– Bachs Leben fällt in die Zeit des Barock, die in der Musikgeschichte von etwa 1570/1600 bis um 1740/50 reicht [[mudoebar 1]]",
+  "lernvoraussetzungen": "Hilfreich ist, wenn die Kinder einen Kanon gesungen haben und einen Grundschlag gemeinsam halten können. Klangbilder mit Balken werden in der Stunde erklärt. Noten müssen nicht gelesen werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "„Bruder Jakob“ auswendig singen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Grundschlag in der Gruppe halten",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "sich zu dritt auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Fuge und Kanon werden gleichgesetzt, weil beide nacheinander beginnen."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Die Stimmen beginnen in der eigenen Fuge gleichzeitig, weil das Warten schwerfällt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Themenkarte und Hilfekarten für Gruppen, die einen Anfang brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vierter Kasten mit wiederkehrendem Thema für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Thema, Stimme und Einsatz als Wörter an der Tafel stehen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben auf Flur oder Nebenraum verteilen, wenn möglich",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Arbeitsblätter drucken, Themenkarten und Hilfekarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Das Probethema und Plan C einmal selbst klatschen und mitzählen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Themenkarte zum Danebenhalten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Das Thema:\ntief, höher, höher, ganz oben, etwas tiefer, wieder tief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='262 6 312 112'><rect x='268' y='12' width='300' height='100' fill='white' stroke='black' stroke-width='3'/><rect x='271' y='89.5' width='31.5' height='13' rx='4' fill='black'/><rect x='308.5' y='72.8' width='31.5' height='13' rx='4' fill='black'/><rect x='346' y='56.2' width='69' height='13' rx='4' fill='black'/><rect x='421' y='22.8' width='31.5' height='13' rx='4' fill='black'/><rect x='458.5' y='39.5' width='31.5' height='13' rx='4' fill='black'/><rect x='496' y='89.5' width='69' height='13' rx='4' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Spielplan für die Lehrkraft",
+    "art": "text",
+    "text": "Probethema: klatschen, klatschen, patschen, stampfen\nJeder Klang ist ein Schlag. Ein Kasten hat vier Schläge.\n\nPlan C (Fugenanfang)\nStimme 1: Thema, dann schnipsen, dann schnipsen\nStimme 2: Pause, dann Thema, dann schnipsen\nStimme 3: Pause, dann Pause, dann Thema\nSchläge 1 bis 4, 5 bis 8 und 9 bis 12\n\nPlan A (kein Fugenanfang)\nStimme 1, 2 und 3: Thema, dann schnipsen, dann schnipsen"
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie fängt eine Fuge an, und was passiert danach?\n\nKanon\nDie Stimmen beginnen nacheinander mit derselben Melodie.\nAlle singen die ganze Melodie.\n\nFuge\nDie Stimmen beginnen nacheinander mit demselben Thema.\nDanach kommen auch Teile ohne Thema.\n\nJohann Sebastian Bach schrieb Fugen, die bis heute als Vorbild gelten."
+   },
+   {
+    "id": "k4",
+    "name": "Hilfekarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Thema: patschen, patschen, klatschen, stampfen. Ändert einen Klang.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einsatz: Zählt leise bis vier. Dann beginnt die nächste Stimme.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Danach: Spielt leise weiter, zum Beispiel mit Schnipsen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Thema kehrt zurück",
+   "min": 10,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Lässt zwei Gruppen ihre Fuge um zwei Kästen verlängern: „Erst ein Kasten, in dem niemand das Thema spielt. Dann kommt es in einer Stimme zurück.“\nWer eine Aufnahme einer Fuge aus dem Wohltemperierten Klavier besitzt, spielt den Anfang vor: „Hebt die Hand, wenn eine neue Stimme beginnt.“ Ohne Aufnahme übernehmen die beiden Gruppen das Vorspiel.",
+   "kinder": "Planen den Kasten ohne Thema und entscheiden, welche Stimme das Thema zurückbringt.\nHören zu und heben die Hand, wenn sie das Thema hören.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "auf Wunsch eine eigene Aufnahme einer Fuge aus dem Wohltemperierten Klavier"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Einsätze sicher gelingen. Die Kinder erweitern den Anfang um den Wechsel von Teilen mit und ohne Thema. Den Aufbau des Anfangs haben sie auch ohne die Reserve gelernt."
+  },
+  "dida": {
+   "exemplar": "Der Fugenanfang steht für ein Bauprinzip mehrstimmiger Musik: Ein Gedanke wandert durch mehrere Stimmen. An Bach lässt sich das gut zeigen, weil seine Fugen als Muster dieser Gattung gelten.",
+   "gegenwart": "Einen Kanon wie „Bruder Jakob“ können Kinder sofort singen, und das Nacheinander erleben sie dabei am eigenen Leib. Muster und Wiederholungen begegnen ihnen auch in Liedern, die sie gern hören.",
+   "zukunft": "Wer ein Thema wiederfindet, kann später auch andere Formen über wiederkehrende Teile beschreiben. Das Arbeiten mit einem Plan für mehrere Stimmen bereitet das Lesen von Partituren vor.",
+   "struktur": "Thema, Stimme und Einsatz gehören zusammen. Das Thema macht die Stimmen ähnlich, der spätere Einsatz macht sie unterscheidbar. Was eine Stimme nach dem Thema tut, muss Platz lassen, sonst geht der nächste Einsatz unter.",
+   "zugang": "Das Klangbild zeigt Tonhöhe und Dauer als Lage und Länge von Balken, dafür sind keine Noten nötig. Fragwürdig wird die Sache durch den Vergleich: Kanon und Fuge beginnen ähnlich und gehen verschieden weiter.",
+   "reduktion": "Ausgewählt ist nur der Anfang mit drei Einsätzen. Dass eine Fuge danach zwischen Teilen mit und ohne Thema wechselt, wird benannt, aber nicht ausgearbeitet. Körperklänge haben keine feste Tonhöhe. Das Prinzip bleibt richtig, denn entscheidend ist, dass die Stimmen nacheinander mit demselben Thema beginnen.",
+   "methodik": "Auf das Singen folgt das stehende Bild und erst dann das eigene Erfinden. Ein Hörbeispiel am Anfang läge nahe, ist aber flüchtig und schwer zu verfolgen. Dreiergruppen sind nötig, weil drei Stimmen gebraucht werden und so jedes Kind allein für einen Einsatz sorgt.",
+   "diff": "Alle umranden das Thema, begründen einen Plan und spielen mit. Basis hat die Themenkarte und die Hilfekarten. Erweitert plant einen vierten Kasten, in dem das Thema wiederkommt. Hat eine Gruppe nach fünf Minuten noch kein Thema, bekommt sie die Hilfekarte „Thema“.",
+   "schwierig": "Alle beginnen gleichzeitig: Die wartenden Stimmen zählen vier Schläge an den Fingern ab. Das Thema ist nicht zu hören, weil die anderen zu laut sind: nach dem Thema nur noch tippen. Aufgabe 1 wird mit ähnlichen Balken verwechselt: Themenkarte danebenhalten und Höhe für Höhe vergleichen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Klangbild des Arbeitsblatts vollständig und mit nummerierten Einsätzen die vier Stellen mit dem Thema markieren.",
+   "Die Schülerinnen und Schüler können an drei Plänen mit einem Merkmal je Plan begründen, welcher Plan einen Fugenanfang zeigt.",
+   "Die Schülerinnen und Schüler können zu dritt mit vier Körperklängen in einem Plan mit drei Einsätzen den Anfang einer Fuge notieren.",
+   "Die Schülerinnen und Schüler können nach dem eigenen Plan im gemeinsamen Grundschlag die geplante Fuge vorspielen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Fuge: ein Thema, viele Stimmen",
+   "von": "ab:musik/bach#k4",
+   "s": {
+    "titel": "Die Fuge: ein Thema, viele Stimmen",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "In einer **Fuge** beginnen mehrere Stimmen **nacheinander** mit demselben **Thema**. Später kommt das Thema wieder vor. Bachs Fugen gelten bis heute als Vorbild.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Umrande das Thema (4-mal). Welche Stimme beginnt zuerst? Nummeriere.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDQzNCcgd2lkdGg9JzE3NzAnIGhlaWdodD0nNDM0JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHRleHQgeD0nNScgeT0nODUnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5EYXMgVGhlbWE6PC90ZXh0PjxyZWN0IHg9JzI2OCcgeT0nMTInIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzI3MScgeT0nODkuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMDguNScgeT0nNzIuODMzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMzQ2JyB5PSc1Ni4xNjY2NjY2NjY2NjY2NjQnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQyMScgeT0nMjIuODMzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDU4LjUnIHk9JzM5LjUnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDk2JyB5PSc4OS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48dGV4dCB4PSc2MDAnIHk9JzU1JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz53ZWl0ZXIgb2JlbiA9IGjDtmhlcmVyIFRvbjwvdGV4dD48dGV4dCB4PSc2MDAnIHk9JzExMCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+bMOkbmdlcmVyIEJhbGtlbiA9IGzDpG5nZXJlciBUb248L3RleHQ+PHRleHQgeD0nNScgeT0nMTk0JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz5TdGltbWUgMTwvdGV4dD48cmVjdCB4PScxOTYnIHk9JzE0OCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNScgeT0nMjk0JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz5TdGltbWUgMjwvdGV4dD48cmVjdCB4PScxOTYnIHk9JzI0OCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNScgeT0nMzk0JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz5TdGltbWUgMzwvdGV4dD48cmVjdCB4PScxOTYnIHk9JzM0OCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nMjY4JyB5PScxMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzU2OCcgeT0nMTI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc1NzEnIHk9JzIwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzYwOC41JyB5PScxODguODMzMzMzMzMzMzMzMzEnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNjQ2JyB5PScxNzIuMTY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzcyMScgeT0nMTM4LjgzMzMzMzMzMzMzMzMxJyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzc1OC41JyB5PScxNTUuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3OTYnIHk9JzIwNS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc4NjgnIHk9JzEyOCcgd2lkdGg9JzMwMCcgaGVpZ2h0PScxMDAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nODcxJyB5PScxMzguODMzMzMzMzMzMzMzMzEnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzk0NicgeT0nMTU1LjUnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwMjEnIHk9JzE3Mi4xNjY2NjY2NjY2NjY2Nicgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTA5NicgeT0nMTg4LjgzMzMzMzMzMzMzMzMxJyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMTY4JyB5PScxMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzExNzEnIHk9JzE4OC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzEwNi41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTI4My41JyB5PScxNzIuMTY2NjY2NjY2NjY2NjYnIHdpZHRoPScxMDYuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEzOTYnIHk9JzE4OC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTQ2OCcgeT0nMTI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNDcxJyB5PScxNTUuNScgd2lkdGg9JzE0NCcgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2MjEnIHk9JzE4OC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzE0NCcgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI2OCcgeT0nMjI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScyNzEnIHk9JzMwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzMwOC41JyB5PScyODguODMzMzMzMzMzMzMzMycgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczNDYnIHk9JzI3Mi4xNjY2NjY2NjY2NjY3JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc0MjEnIHk9JzIzOC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc0NTguNScgeT0nMjU1LjUnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDk2JyB5PSczMDUuNScgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNTY4JyB5PScyMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzU3MScgeT0nMjU1LjUnIHdpZHRoPScxNDQnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3MjEnIHk9JzI4OC44MzMzMzMzMzMzMzMzJyB3aWR0aD0nMTQ0JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nODY4JyB5PScyMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9Jzg3MScgeT0nMjcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPScyMTknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDk2JyB5PScyODguODMzMzMzMzMzMzMzMycgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTE2OCcgeT0nMjI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxMTcxJyB5PScyNTUuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMjA4LjUnIHk9JzI3Mi4xNjY2NjY2NjY2NjY3JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyNDYnIHk9JzI1NS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyODMuNScgeT0nMjcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTMyMScgeT0nMjU1LjUnIHdpZHRoPScxNDQnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDY4JyB5PScyMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE0NzEnIHk9JzMwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE1MDguNScgeT0nMjg4LjgzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTU0NicgeT0nMjcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2MjEnIHk9JzIzOC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjU4LjUnIHk9JzI1NS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2OTYnIHk9JzMwNS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScyNjgnIHk9JzMyOCcgd2lkdGg9JzMwMCcgaGVpZ2h0PScxMDAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nNTY4JyB5PSczMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9Jzg2OCcgeT0nMzI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc4NzEnIHk9JzQwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzkwOC41JyB5PSczODguODMzMzMzMzMzMzMzMycgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc5NDYnIHk9JzM3Mi4xNjY2NjY2NjY2NjY3JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDIxJyB5PSczMzguODMzMzMzMzMzMzMzMycgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDU4LjUnIHk9JzM1NS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwOTYnIHk9JzQwNS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMTY4JyB5PSczMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzExNzEnIHk9JzQwNS41JyB3aWR0aD0nMTQ0JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTMyMScgeT0nMzcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPScxNDQnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDY4JyB5PSczMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE0NzEnIHk9JzM1NS41JyB3aWR0aD0nMjk0JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PC9zdmc+",
+     "ratio": 0.2452,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDQzNCcgd2lkdGg9JzE3NzAnIGhlaWdodD0nNDM0JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHRleHQgeD0nNScgeT0nODUnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5EYXMgVGhlbWE6PC90ZXh0PjxyZWN0IHg9JzI2OCcgeT0nMTInIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzI3MScgeT0nODkuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMDguNScgeT0nNzIuODMzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMzQ2JyB5PSc1Ni4xNjY2NjY2NjY2NjY2NjQnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQyMScgeT0nMjIuODMzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDU4LjUnIHk9JzM5LjUnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDk2JyB5PSc4OS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48dGV4dCB4PSc2MDAnIHk9JzU1JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz53ZWl0ZXIgb2JlbiA9IGjDtmhlcmVyIFRvbjwvdGV4dD48dGV4dCB4PSc2MDAnIHk9JzExMCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+bMOkbmdlcmVyIEJhbGtlbiA9IGzDpG5nZXJlciBUb248L3RleHQ+PHRleHQgeD0nNScgeT0nMTk0JyBmb250LXNpemU9JzQyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz5TdGltbWUgMTwvdGV4dD48cmVjdCB4PScxOTYnIHk9JzE0OCcgd2lkdGg9JzYwJyBoZWlnaHQ9JzYwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMjI2JyB5PScxOTQnIGZvbnQtc2l6ZT0nNDgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJz4yPC90ZXh0Pjx0ZXh0IHg9JzUnIHk9JzI5NCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+U3RpbW1lIDI8L3RleHQ+PHJlY3QgeD0nMTk2JyB5PScyNDgnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzIyNicgeT0nMjk0JyBmb250LXNpemU9JzQ4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KSc+MTwvdGV4dD48dGV4dCB4PSc1JyB5PSczOTQnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPlN0aW1tZSAzPC90ZXh0PjxyZWN0IHg9JzE5NicgeT0nMzQ4JyB3aWR0aD0nNjAnIGhlaWdodD0nNjAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PScyMjYnIHk9JzM5NCcgZm9udC1zaXplPSc0OCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDIxMCw0NywzOSknPjM8L3RleHQ+PHJlY3QgeD0nMjY4JyB5PScxMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzU2OCcgeT0nMTI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc1NzEnIHk9JzIwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzYwOC41JyB5PScxODguODMzMzMzMzMzMzMzMzEnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNjQ2JyB5PScxNzIuMTY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzcyMScgeT0nMTM4LjgzMzMzMzMzMzMzMzMxJyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzc1OC41JyB5PScxNTUuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3OTYnIHk9JzIwNS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1NzUnIHk9JzEzNCcgd2lkdGg9JzI4NicgaGVpZ2h0PSc4OCcgcng9JzEyJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzgnLz48cmVjdCB4PSc4NjgnIHk9JzEyOCcgd2lkdGg9JzMwMCcgaGVpZ2h0PScxMDAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nODcxJyB5PScxMzguODMzMzMzMzMzMzMzMzEnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzk0NicgeT0nMTU1LjUnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwMjEnIHk9JzE3Mi4xNjY2NjY2NjY2NjY2Nicgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTA5NicgeT0nMTg4LjgzMzMzMzMzMzMzMzMxJyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMTY4JyB5PScxMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzExNzEnIHk9JzE4OC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzEwNi41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTI4My41JyB5PScxNzIuMTY2NjY2NjY2NjY2NjYnIHdpZHRoPScxMDYuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEzOTYnIHk9JzE4OC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTQ2OCcgeT0nMTI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNDcxJyB5PScxNTUuNScgd2lkdGg9JzE0NCcgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2MjEnIHk9JzE4OC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzE0NCcgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI2OCcgeT0nMjI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScyNzEnIHk9JzMwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzMwOC41JyB5PScyODguODMzMzMzMzMzMzMzMycgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczNDYnIHk9JzI3Mi4xNjY2NjY2NjY2NjY3JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc0MjEnIHk9JzIzOC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc0NTguNScgeT0nMjU1LjUnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDk2JyB5PSczMDUuNScgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMjc1JyB5PScyMzQnIHdpZHRoPScyODYnIGhlaWdodD0nODgnIHJ4PScxMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPSc4Jy8+PHJlY3QgeD0nNTY4JyB5PScyMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzU3MScgeT0nMjU1LjUnIHdpZHRoPScxNDQnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3MjEnIHk9JzI4OC44MzMzMzMzMzMzMzMzJyB3aWR0aD0nMTQ0JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nODY4JyB5PScyMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9Jzg3MScgeT0nMjcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPScyMTknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDk2JyB5PScyODguODMzMzMzMzMzMzMzMycgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTE2OCcgeT0nMjI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxMTcxJyB5PScyNTUuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMjA4LjUnIHk9JzI3Mi4xNjY2NjY2NjY2NjY3JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyNDYnIHk9JzI1NS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyODMuNScgeT0nMjcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTMyMScgeT0nMjU1LjUnIHdpZHRoPScxNDQnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDY4JyB5PScyMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE0NzEnIHk9JzMwNS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE1MDguNScgeT0nMjg4LjgzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTU0NicgeT0nMjcyLjE2NjY2NjY2NjY2NjcnIHdpZHRoPSc2OScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2MjEnIHk9JzIzOC44MzMzMzMzMzMzMzMzMScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjU4LjUnIHk9JzI1NS41JyB3aWR0aD0nMzEuNScgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2OTYnIHk9JzMwNS41JyB3aWR0aD0nNjknIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDc1JyB5PScyMzQnIHdpZHRoPScyODYnIGhlaWdodD0nODgnIHJ4PScxMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPSc4Jy8+PHJlY3QgeD0nMjY4JyB5PSczMjgnIHdpZHRoPSczMDAnIGhlaWdodD0nMTAwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzU2OCcgeT0nMzI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc4NjgnIHk9JzMyOCcgd2lkdGg9JzMwMCcgaGVpZ2h0PScxMDAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nODcxJyB5PSc0MDUuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc5MDguNScgeT0nMzg4LjgzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTQ2JyB5PSczNzIuMTY2NjY2NjY2NjY2Nycgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTAyMScgeT0nMzM4LjgzMzMzMzMzMzMzMzMnIHdpZHRoPSczMS41JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTA1OC41JyB5PSczNTUuNScgd2lkdGg9JzMxLjUnIGhlaWdodD0nMTMuMzMzMzMzMzMzMzMzMzM2JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDk2JyB5PSc0MDUuNScgd2lkdGg9JzY5JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nODc1JyB5PSczMzQnIHdpZHRoPScyODYnIGhlaWdodD0nODgnIHJ4PScxMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPSc4Jy8+PHJlY3QgeD0nMTE2OCcgeT0nMzI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxMTcxJyB5PSc0MDUuNScgd2lkdGg9JzE0NCcgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEzMjEnIHk9JzM3Mi4xNjY2NjY2NjY2NjY3JyB3aWR0aD0nMTQ0JyBoZWlnaHQ9JzEzLjMzMzMzMzMzMzMzMzMzNicgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTQ2OCcgeT0nMzI4JyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzEwMCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNDcxJyB5PSczNTUuNScgd2lkdGg9JzI5NCcgaGVpZ2h0PScxMy4zMzMzMzMzMzMzMzMzMzYnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjwvc3ZnPg==",
+       "ratio": 0.2452
+      }
+     ]
+    },
+    {
+     "anw": "Wo beginnt eine Fuge? Kreuze an. Was passt bei den anderen Plänen nicht?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDMwNicgd2lkdGg9JzE3NzAnIGhlaWdodD0nMzA2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nOCcgeT0nOCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjcnIHk9JzQ0JyBmb250LXNpemU9JzQ2JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UGxhbiBBPC90ZXh0PjxyZWN0IHg9JzUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzgnIHk9JzEyNCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMC41JyB5PScxMTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNTMnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc5OCcgeT0nNzAuNjY2NjY2NjY2NjY2NjcnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTIwLjUnIHk9Jzg0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0MycgeT0nMTI0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxODUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE4OCcgeT0nODQnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI3OCcgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nODQnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczNjUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzM2OCcgeT0nOTcuMzMzMzMzMzMzMzMzMzMnIHdpZHRoPScxMjknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1MDMnIHk9JzExMC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNScgeT0nMTQyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzgnIHk9JzIwNCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMC41JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNTMnIHk9JzE3Ny4zMzMzMzMzMzMzMzMzMScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMjAuNScgeT0nMTY0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0MycgeT0nMjA0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxODUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxODgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMjMzJyB5PScxNjQnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI3OCcgeT0nMTc3LjMzMzMzMzMzMzMzMzMxJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMjMnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMzY1JyB5PScxNDInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMzY4JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDM1LjUnIHk9JzE3Ny4zMzMzMzMzMzMzMzMzMScgd2lkdGg9JzYxLjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1MDMnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNScgeT0nMjIyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzgnIHk9JzI4NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMC41JyB5PScyNzAuNjY2NjY2NjY2NjY2Nycgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1MycgeT0nMjU3LjMzMzMzMzMzMzMzMzMnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzk4JyB5PScyMzAuNjY2NjY2NjY2NjY2NjknIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTIwLjUnIHk9JzI0NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDMnIHk9JzI4NCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTg1JyB5PScyMjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTg4JyB5PScyODQnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI3OCcgeT0nMjU3LjMzMzMzMzMzMzMzMzMnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzM2NScgeT0nMjIyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzM2OCcgeT0nMjQ0JyB3aWR0aD0nMTc0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNjE4JyB5PSc4JyB3aWR0aD0nNDAnIGhlaWdodD0nNDAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NzcnIHk9JzQ0JyBmb250LXNpemU9JzQ2JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UGxhbiBCPC90ZXh0PjxyZWN0IHg9JzYxNScgeT0nNjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nNjE4JyB5PScxMjQnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNjQwLjUnIHk9JzExMC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2NjMnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3MDgnIHk9JzcwLjY2NjY2NjY2NjY2NjY3JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzczMC41JyB5PSc4NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3NTMnIHk9JzEyNCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNzk1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTgnIHk9Jzg0JyB3aWR0aD0nODQnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc4ODgnIHk9JzExMC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9Jzg0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTc1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc5NzgnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMTI5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTExMycgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2MTUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nODQzJyB5PScxNjQnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzg4OCcgeT0nMTc3LjMzMzMzMzMzMzMzMzMxJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc5MzMnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTc1JyB5PScxNDInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nOTc4JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTA0NS41JyB5PScxNzcuMzMzMzMzMzMzMzMzMzEnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTExMycgeT0nMTkwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2MTUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc5NzUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc5NzgnIHk9JzI0NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDAwLjUnIHk9JzI1Ny4zMzMzMzMzMzMzMzMzJyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwMjMnIHk9JzI0NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDQ1LjUnIHk9JzI1Ny4zMzMzMzMzMzMzMzMzJyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwNjgnIHk9JzI0NCcgd2lkdGg9Jzg0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTIyOCcgeT0nOCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTI4NycgeT0nNDQnIGZvbnQtc2l6ZT0nNDYnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5QbGFuIEM8L3RleHQ+PHJlY3QgeD0nMTIyNScgeT0nNjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTIyOCcgeT0nMTI0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyNTAuNScgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyNzMnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMzE4JyB5PSc3MC42NjY2NjY2NjY2NjY2Nycgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMzQwLjUnIHk9Jzg0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEzNjMnIHk9JzEyNCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTQwNScgeT0nNjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTQwOCcgeT0nNzAuNjY2NjY2NjY2NjY2NjcnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0NTMnIHk9Jzg0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDk4JyB5PSc5Ny4zMzMzMzMzMzMzMzMzMycgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTU0MycgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNTg1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNTg4JyB5PSc4NCcgd2lkdGg9Jzg0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTY3OCcgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nODQnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMjI1JyB5PScxNDInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTQwNScgeT0nMTQyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE0MDgnIHk9JzIwNCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDMwLjUnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDUzJyB5PScxNzcuMzMzMzMzMzMzMzMzMzEnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0OTgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNTIwLjUnIHk9JzE2NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNTQzJyB5PScyMDQnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE1ODUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNTg4JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTY1NS41JyB5PScxNzcuMzMzMzMzMzMzMzMzMzEnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTcyMycgeT0nMTkwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMjI1JyB5PScyMjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTQwNScgeT0nMjIyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE1ODUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNTg4JyB5PScyODQnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTYxMC41JyB5PScyNzAuNjY2NjY2NjY2NjY2Nycgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjMzJyB5PScyNTcuMzMzMzMzMzMzMzMzMycgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTY3OCcgeT0nMjMwLjY2NjY2NjY2NjY2NjY5JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE3MDAuNScgeT0nMjQ0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE3MjMnIHk9JzI4NCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PC9zdmc+",
+     "ratio": 0.1729,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDMwNicgd2lkdGg9JzE3NzAnIGhlaWdodD0nMzA2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nOCcgeT0nOCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjcnIHk9JzQ0JyBmb250LXNpemU9JzQ2JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UGxhbiBBPC90ZXh0PjxyZWN0IHg9JzUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzgnIHk9JzEyNCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMC41JyB5PScxMTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNTMnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc5OCcgeT0nNzAuNjY2NjY2NjY2NjY2NjcnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTIwLjUnIHk9Jzg0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0MycgeT0nMTI0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxODUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE4OCcgeT0nODQnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI3OCcgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nODQnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczNjUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzM2OCcgeT0nOTcuMzMzMzMzMzMzMzMzMzMnIHdpZHRoPScxMjknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1MDMnIHk9JzExMC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNScgeT0nMTQyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzgnIHk9JzIwNCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMC41JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNTMnIHk9JzE3Ny4zMzMzMzMzMzMzMzMzMScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMjAuNScgeT0nMTY0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0MycgeT0nMjA0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxODUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxODgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMjMzJyB5PScxNjQnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI3OCcgeT0nMTc3LjMzMzMzMzMzMzMzMzMxJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMjMnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMzY1JyB5PScxNDInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMzY4JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDM1LjUnIHk9JzE3Ny4zMzMzMzMzMzMzMzMzMScgd2lkdGg9JzYxLjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1MDMnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNScgeT0nMjIyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzgnIHk9JzI4NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSczMC41JyB5PScyNzAuNjY2NjY2NjY2NjY2Nycgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc1MycgeT0nMjU3LjMzMzMzMzMzMzMzMzMnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzk4JyB5PScyMzAuNjY2NjY2NjY2NjY2NjknIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTIwLjUnIHk9JzI0NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDMnIHk9JzI4NCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTg1JyB5PScyMjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTg4JyB5PScyODQnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzI3OCcgeT0nMjU3LjMzMzMzMzMzMzMzMzMnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzM2NScgeT0nMjIyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzM2OCcgeT0nMjQ0JyB3aWR0aD0nMTc0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNjE4JyB5PSc4JyB3aWR0aD0nNDAnIGhlaWdodD0nNDAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NzcnIHk9JzQ0JyBmb250LXNpemU9JzQ2JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+UGxhbiBCPC90ZXh0PjxyZWN0IHg9JzYxNScgeT0nNjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nNjE4JyB5PScxMjQnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNjQwLjUnIHk9JzExMC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2NjMnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3MDgnIHk9JzcwLjY2NjY2NjY2NjY2NjY3JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzczMC41JyB5PSc4NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc3NTMnIHk9JzEyNCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNzk1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTgnIHk9Jzg0JyB3aWR0aD0nODQnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc4ODgnIHk9JzExMC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9Jzg0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTc1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc5NzgnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMTI5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTExMycgeT0nMTEwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2MTUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTgnIHk9JzE1MC42NjY2NjY2NjY2NjY2OScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nODQzJyB5PScxNjQnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9Jzg4OCcgeT0nMTc3LjMzMzMzMzMzMzMzMzMxJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc5MzMnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nOTc1JyB5PScxNDInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nOTc4JyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTA0NS41JyB5PScxNzcuMzMzMzMzMzMzMzMzMzEnIHdpZHRoPSc2MS41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTExMycgeT0nMTkwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2MTUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc3OTUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc5NzUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PSc5NzgnIHk9JzI0NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDAwLjUnIHk9JzI1Ny4zMzMzMzMzMzMzMzMzJyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwMjMnIHk9JzI0NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxMDQ1LjUnIHk9JzI1Ny4zMzMzMzMzMzMzMzMzJyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEwNjgnIHk9JzI0NCcgd2lkdGg9Jzg0JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTIyOCcgeT0nOCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTI0OCcgeT0nNDQnIGZvbnQtc2l6ZT0nNDgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+WDwvdGV4dD48dGV4dCB4PScxMjg3JyB5PSc0NCcgZm9udC1zaXplPSc0NicgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPlBsYW4gQzwvdGV4dD48cmVjdCB4PScxMjI1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxMjI4JyB5PScxMjQnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTI1MC41JyB5PScxMTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTI3MycgeT0nOTcuMzMzMzMzMzMzMzMzMzMnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEzMTgnIHk9JzcwLjY2NjY2NjY2NjY2NjY3JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEzNDAuNScgeT0nODQnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTM2MycgeT0nMTI0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNDA1JyB5PSc2Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNDA4JyB5PSc3MC42NjY2NjY2NjY2NjY2Nycgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTQ1MycgeT0nODQnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0OTgnIHk9Jzk3LjMzMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNTQzJyB5PScxMTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE1ODUnIHk9JzYyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE1ODgnIHk9Jzg0JyB3aWR0aD0nODQnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjc4JyB5PScxMTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSc4NCcgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyMjUnIHk9JzE0Micgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNDA1JyB5PScxNDInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTQwOCcgeT0nMjA0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0MzAuNScgeT0nMTkwLjY2NjY2NjY2NjY2NjY2JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE0NTMnIHk9JzE3Ny4zMzMzMzMzMzMzMzMzMScgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTQ5OCcgeT0nMTUwLjY2NjY2NjY2NjY2NjY5JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE1MjAuNScgeT0nMTY0JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE1NDMnIHk9JzIwNCcgd2lkdGg9JzM5JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTU4NScgeT0nMTQyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE1ODgnIHk9JzE5MC42NjY2NjY2NjY2NjY2Nicgd2lkdGg9JzYxLjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjU1LjUnIHk9JzE3Ny4zMzMzMzMzMzMzMzMzMScgd2lkdGg9JzYxLjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNzIzJyB5PScxOTAuNjY2NjY2NjY2NjY2NjYnIHdpZHRoPSczOScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzEyMjUnIHk9JzIyMicgd2lkdGg9JzE4MCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDE0MCwxNDYsMTUzKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48cmVjdCB4PScxNDA1JyB5PScyMjInIHdpZHRoPScxODAnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigxNDAsMTQ2LDE1MyknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHJlY3QgeD0nMTU4NScgeT0nMjIyJyB3aWR0aD0nMTgwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMTQwLDE0NiwxNTMpJyBzdHJva2Utd2lkdGg9JzIuNScvPjxyZWN0IHg9JzE1ODgnIHk9JzI4NCcgd2lkdGg9JzE2LjUnIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjEwLjUnIHk9JzI3MC42NjY2NjY2NjY2NjY3JyB3aWR0aD0nMTYuNScgaGVpZ2h0PScxMC42NjY2NjY2NjY2NjY2NjgnIHJ4PSc0JyBmaWxsPSdyZ2IoNjAsNzAsODApJyBzdHJva2U9J25vbmUnIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzE2MzMnIHk9JzI1Ny4zMzMzMzMzMzMzMzMzJyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScxNjc4JyB5PScyMzAuNjY2NjY2NjY2NjY2NjknIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTcwMC41JyB5PScyNDQnIHdpZHRoPScxNi41JyBoZWlnaHQ9JzEwLjY2NjY2NjY2NjY2NjY2OCcgcng9JzQnIGZpbGw9J3JnYig2MCw3MCw4MCknIHN0cm9rZT0nbm9uZScgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMTcyMycgeT0nMjg0JyB3aWR0aD0nMzknIGhlaWdodD0nMTAuNjY2NjY2NjY2NjY2NjY4JyByeD0nNCcgZmlsbD0ncmdiKDYwLDcwLDgwKScgc3Ryb2tlPSdub25lJyBzdHJva2Utd2lkdGg9JzAnLz48L3N2Zz4=",
+       "ratio": 0.1729
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "loesung": "Plan A: Alle Stimmen beginnen gleichzeitig. Plan B: Stimme 2 und 3 haben nicht dasselbe Thema.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfindet zu dritt ein Thema (T) aus vier Körperklängen. Plant den Anfang einer Fuge: Wer spielt wann T? Was spielt jede Stimme danach? Führt vor.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Unser Thema",
+       "[klatschen, klatschen, patschen, stampfen]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "1",
+       "2",
+       "3"
+      ],
+      [
+       "Stimme 1",
+       "[T]",
+       "[leise schnipsen]",
+       "[leise schnipsen]"
+      ],
+      [
+       "Stimme 2",
+       "[Pause]",
+       "[T]",
+       "[leise schnipsen]"
+      ],
+      [
+       "Stimme 3",
+       "[Pause]",
+       "[Pause]",
+       "[T]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 6,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "34,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}

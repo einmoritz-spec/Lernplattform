@@ -1,0 +1,516 @@
+{
+ "thema": "musik/tonleiter-dur-moll",
+ "titel": "Hänsel und Gretel im neuen Kleid: Dur und Moll hören",
+ "kurz": "Die Kinder hören ein bekanntes Lied in Dur und in Moll, finden den veränderten Ton und singen eine eigene Liedfassung.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Lied in Dur und in Moll nach dem Gehör unterscheiden und in beiden Tongeschlechtern singen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "ein altersgerechtes Repertoire an Sprechstücken, Kinder- und Volksliedern (DS) sowie Liedern verschiedener Stilrichtungen, Herkunft, Sprachen und Tongeschlechter (BNE) imitieren und auswendig vortragen"
+   }
+  },
+  "kinderziel": "Heute höre ich, ob ein Lied in Dur oder in Moll klingt, und singe es in beiden Fassungen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören mit geschlossenen Augen",
+     "mass": "mit Hilfe von Karten",
+     "inhalt": "Dur und Moll",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "im direkten Vergleich zweier Fassungen",
+     "erw": "auch bei einer einzelnen Fassung ohne Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Liedtext",
+     "mass": "genau an den drei Silben",
+     "inhalt": "die veränderten Töne",
+     "op": "markieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Handzeichen beim Mitsingen und dem ersten Fund als Hilfe",
+     "erw": "allein nach zweimaligem Hören"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Tonnamen f und fis",
+     "mass": "in einem Satz",
+     "inhalt": "den Unterschied zwischen beiden Fassungen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In Moll ist der dritte Ton …“",
+     "erw": "mit den Wörtern Halbton und Grundton"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "im gemeinsamen Tempo",
+     "inhalt": "eine Strophe in Dur oder in Moll",
+     "op": "vortragen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Stimme der Lehrkraft als Stütze",
+     "erw": "mit einem Kind, das den Einsatz gibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Etwas ist anders",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt mit allen die erste Strophe von „Hänsel und Gretel“ zum Liederbuch, Tonart D-Dur wie gedruckt.\nSagt: „Jetzt singe ich allein. Hört genau hin.“ Singt die erste Zeile in Moll, gleich schnell und gleich laut.\nFragt: „Was ist gleich geblieben? Was ist anders?“\nNennt das Ziel: „Es gibt zwei Fassungen. Sie heißen Dur und Moll. Ihr werdet sie am Klang unterscheiden.“",
+    "kinder": "Singen die Strophe.\nHören zu und nennen Gleiches: Text, Tempo, Rhythmus.\nSuchen eigene Wörter für das Andere, zum Beispiel „dunkler“ oder „komisch“. Alle Wörter gelten.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Hänsel und Gretel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beide Fassungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Alles Bekannte bleibt gleich, nur der Klang verschiebt sich. So richtet sich das Ohr auf das eine, was neu ist. Die Wörter der Kinder werden gesammelt und nicht bewertet."
+   },
+   {
+    "phase": "Hörrätsel: Dur oder Moll?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Kind zwei Karten. Singt die erste Zeile zuerst in Dur, dann in Moll und nennt dabei die Namen.\nSagt: „Augen zu, hören, Karte vor den Bauch halten. Erst beim Gong öffnet ihr die Augen.“\nSingt sechsmal die erste Zeile auf „no“: Dur, Moll, Moll, Dur, Moll, Dur.\nLöst jede Runde auf und wiederholt sie einmal, damit alle das Ergebnis am Klang prüfen.",
+    "kinder": "Hören mit geschlossenen Augen und entscheiden allein.\nHalten beim Gong die Karte hoch und vergleichen mit dem Nachbarkind.\nHören die Zeile noch einmal und prüfen: „Ja, das war Moll.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hörkarten Dur und Moll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beide Fassungen für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong oder Triangel, ersatzweise ein Glas"
+     }
+    ],
+    "kommentar": "Geschlossene Augen verhindern, dass Kinder sich nach den Karten anderer richten. Ohne Text fällt auch die Geschichte als Hinweis weg, und es zählt nur der Klang.",
+    "auftrag": [
+     "10 Minuten",
+     "Höre und entscheide: Dur oder Moll?",
+     "Jedes Kind für sich, dann Vergleich mit dem Nachbarkind",
+     "Der Vergleich beider Fassungen wird vor jeder Runde wiederholt, wenn es nötig ist",
+     "Fertig, wenn sechs Zeilen gehört sind.",
+     "Auflösung und zweites Hören",
+     "Hörrätsel mit zwei Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "In den ersten drei Runden singt die Lehrkraft vorher noch einmal die Dur-Zeile zum Vergleich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "In den letzten drei Runden ohne Vergleich entscheiden. Wer sicher ist, singt selbst eine Rätselzeile vor."
+     }
+    ]
+   },
+   {
+    "phase": "Tondetektive: Wo steckt der Unterschied?",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar einen Silbenstreifen mit der ersten Zeile.\nSingt die Zeile langsam in Dur, dann in Moll, zweimal im Wechsel: „Kreist jede Silbe ein, die anders klingt.“\nEnthüllt an der Tafel die Tonnamen beider Fassungen.\nErklärt an den Tönen: „Vom Grundton d aus gezählt ist es der dritte Ton. In Moll liegt er einen Halbton tiefer: f statt fis.“",
+    "kinder": "Hören, singen leise mit und kreisen Silben ein.\nVergleichen und finden drei Stellen: „-sel“, „-tel“ und „im“.\nSagen: „Es ist immer derselbe Ton.“\nBilden den Satz: „In Moll ist der dritte Ton einen Halbton tiefer.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Silbenstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beide Fassungen für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Silben geben dem Ohr einen Halt, denn auf ein Wort lässt sich leichter zeigen als auf einen Klang. Dass elf Töne gehört und nur drei verändert sind, überrascht und lenkt auf die dritte Stufe.",
+    "auftrag": [
+     "5 Minuten, dann gemeinsam an der Tafel",
+     "Findet die Silben, die in Moll anders klingen.",
+     "Zu zweit mit einem Streifen",
+     "Handzeichen beim Mitsingen, zweites Hören",
+     "Fertig, wenn drei Silben eingekreist sind.",
+     "Tafelbild mit den Tonnamen",
+     "Silbenstreifen „Hänsel und Gretel“"
+    ]
+   },
+   {
+    "phase": "Unsere Liedfassung",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Singt mit allen einmal die ganze erste Strophe in Moll.\nTeilt sechs Gruppen ein, je zwei erhalten dieselbe Strophe.\nSagt: „Entscheidet: Singt ihr eure Strophe in Dur oder in Moll? Es gibt kein Falsch. Sagt am Ende, warum ihr so gewählt habt.“\nGeht von Gruppe zu Gruppe, gibt den Anfangston a und stützt beim Üben.\nLässt die Gruppen in der Reihenfolge der Strophen vorsingen, je zwei Gruppen Strophe 1, 2 und 3. Die Klasse zeigt nach jeder Strophe Dur oder Moll.",
+    "kinder": "Singen die erste Strophe in Moll mit.\nLesen ihre Strophe, wählen eine Fassung und üben sie zweimal leise.\nSingen ohne Pause nacheinander vor.\nZeigen beim Zuhören ihre Hörkarte.\nBegründen ihre Wahl: „Wir fanden Moll passend, weil die Hexe kommt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Strophen für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hörkarten Dur und Moll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beide Fassungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Kinder benutzen die beiden Klänge jetzt selbst zum Gestalten. Weil zwei Gruppen dieselbe Strophe haben, können zwei verschiedene Lösungen nebeneinander bestehen.",
+    "auftrag": [
+     "6 Minuten singen und üben, 5 Minuten vorsingen",
+     "Wählt Dur oder Moll und singt eure Strophe vor.",
+     "In der Gruppe",
+     "Strophenkarte, Lehrkraft singt mit",
+     "Fertig, wenn ihr die Strophe einmal ohne Halt gesungen habt.",
+     "Die Klasse zeigt, welche Fassung sie hört",
+     "Liedfassung aus drei Strophen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe singt mit der Lehrkraft zusammen. Ein Kind hält die Karte Dur oder Moll sichtbar hoch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe wechselt mitten in der Strophe von einer Fassung in die andere und zeigt den Wechsel mit der Karte an."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht Moll zu Moll?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Tafelbild mit den Wörtern vom Anfang: „Was wisst ihr jetzt genauer?“\nFragt: „Wie viele Töne musste ich verändern? Welche?“\nMacht eine letzte Hörprobe mit der letzten Zeile des Liedes in Moll.\nDaumenprobe: „Ich höre, ob es Dur oder Moll ist.“\nKlebt den Merksatz auf das Klassenplakat, alle singen die erste Zeile in Dur und in Moll.",
+    "kinder": "Ergänzen den Satz: „In Moll ist der dritte Ton einen Halbton tiefer.“\nEntscheiden bei der Hörprobe mit der Karte.\nSchätzen sich mit dem Daumen ein.\nSingen beide Fassungen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hörkarten Dur und Moll"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat für den Merksatz"
+     }
+    ],
+    "kommentar": "Vom freien Wort zum genauen Satz: Die Kinder sehen, dass ihr erster Eindruck eine Ursache hat, die man benennen kann."
+   }
+  ],
+  "material": "Je Kind: 2 Hörkarten\nJe Paar: 1 Silbenstreifen, 1 Buntstift\nKlasse: Plakat, dicker Stift, Gong oder Triangel, ersatzweise Glas und Löffel, Gerät mit Lautsprecher für das Liederbuch\nWenn vorhanden: Klavier oder Stabspiel mit den Tönen f und fis, sonst die Stimme",
+  "notizen": "Plan B\n– Ohne Gerät: Die Lehrkraft singt alles vor. Die Moll-Fassung gibt es im Liederbuch nicht, sie wird immer gesungen oder gespielt.\n– Moll ist unsicher zu singen: Die Zeile vorher mit Klavier oder Stabspiel üben oder nur spielen.\n– Zeit knapp: Nur drei Gruppen singen vor.\nErwartete Ergebnisse\n– Verändert sind die Silben „-sel“, „-tel“ und „im“. In Dur steht dort fis, in Moll f.\n– Lösung der Hörrunde: Dur, Moll, Moll, Dur, Moll, Dur.\nOrganisation\n– Beide Fassungen beginnen mit a und haben gleiches Tempo und gleiche Lautstärke, sonst hören die Kinder einen anderen Unterschied.\n– Die Begleitung im Liederbuch passt nur zu Dur.",
+  "sachanalyse": "Der dritte Ton\n– Von der Durtonleiter mit demselben Grundton unterscheidet sich eine Molltonleiter vor allem im dritten Ton, er liegt einen Halbton tiefer [[mudomtmol 1]]\n– Der Halbton ist in der westlichen Notenschrift der kleinste Abstand zwischen zwei Tönen [[mudomtac 1]]\n– Zwei Ganztöne ergeben die große Terz, die kleine Terz ist einen Halbton kleiner [[mudomtint 1]] [[mudomtdur 1]] [[mudomtmol 1]]\n– Beim Durdreiklang ist die Terz groß, beim Molldreiklang klein, die Quinte ist in beiden Fällen rein [[mudomttri 1]]\nZwei Tongeschlechter\n– Dur und Moll heißen zusammen Tongeschlechter [[muddwgesc 1]]\n– Die Wörter kommen aus dem Lateinischen: durus heißt hart, mollis heißt weich [[muddwdur 1]] [[muddwmoll 1]]\n– Beim Grundton beginnt und endet eine Tonleiter [[mudomtdur 1]] [[muddwgrun 1]]\nVorsicht bei der Wirkung\n– Moll drückt in westlicher Musik oft, aber nicht immer, Trauer und andere gedrückte Stimmungen aus [[mudomtmol 1]]",
+  "lernvoraussetzungen": "Die Kinder können „Hänsel und Gretel“ auswendig oder mit Textblatt singen. Notenkenntnisse sind nicht nötig, die Tonnamen f und fis werden nur als Namen benutzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die erste Strophe des Liedes sicher singen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einige Sekunden still mit geschlossenen Augen zuhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Silben in einem Liedtext mitlesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eigene Planung: Der Unterschied ist klein. Einige Kinder werden ihn zuerst nur im direkten Vergleich hören."
+    },
+    {
+     "t": "Eigene Planung: Beim Singen in Moll kann die Gruppe in die vertraute Dur-Fassung zurückrutschen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vergleichszeile vor jeder Runde für unsichere Hörerinnen und Hörer",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Rätselzeile und Wechsel innerhalb der Strophe für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „In Moll ist der dritte Ton …“ steht an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Kurze Hörbeispiele mit Pausen, jede Zeile zweimal",
+     "art": "methode"
+    },
+    {
+     "t": "Zeichen für Stille vor jedem Hörbeispiel vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Moll-Fassung selbst üben, bis sie sicher in derselben Tonhöhe beginnt wie die Dur-Fassung",
+    "tage": 5
+   },
+   {
+    "t": "Mit der Klasse die Strophen 1 bis 3 von „Hänsel und Gretel“ singen",
+    "tage": 3
+   },
+   {
+    "t": "Hörkarten, Silbenstreifen und Strophenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Liederbuch öffnen, Tonart D-Dur stehen lassen, Tafelbild mit verdeckten Tonnamen vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hörkarten Dur und Moll",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Dur",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Moll",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Silbenstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Hän-sel und Gre-tel ver-irr-ten sich im Wald.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Beide Fassungen für die Lehrkraft",
+    "art": "text",
+    "text": "Gleiches Tempo, gleiche Lautstärke, gleicher Rhythmus.\nNur der dritte Ton wechselt: Dur mit fis, Moll mit f.\n\nZeile 1 (Hänsel und Gretel verirrten sich im Wald.)\nDur:  a  fis  g  a  fis  d  e  e  e  fis  d\nMoll: a  f  g  a  f  d  e  e  e  f  d\n\nZeile 2 hat dieselben Töne wie Zeile 1.\n\nZeile 3 (Sie kamen an ein Häuschen aus Pfefferkuchen fein.)\nDur:  d  e  e  e  fis  g  e  e  fis  e  fis  g  a\nMoll: d  e  e  e  f  g  e  e  f  e  f  g  a\n\nZeile 4 hat dieselben Töne wie Zeile 1.\n\nHörrätsel, sechs Runden: Dur, Moll, Moll, Dur, Moll, Dur"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ein Lied, zwei Fassungen\n\nUnsere Wörter für Dur: …\nUnsere Wörter für Moll: …\n\nHän-sel und Gre-tel ver-irr-ten sich im Wald\nDur:  a, fis, g, a, fis, d, e, e, e, fis, d\nMoll: a, f, g, a, f, d, e, e, e, f, d\n\nMerksatz: In Moll ist der dritte Ton einen Halbton tiefer als in Dur."
+   },
+   {
+    "id": "k5",
+    "name": "Strophen für die Gruppen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Hänsel und Gretel verirrten sich im Wald.\nEs war so finster und auch so bitter kalt.\nSie kamen an ein Häuschen aus Pfefferkuchen fein.\nWer mag der Herr wohl von diesem Häuschen sein?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hänsel war hungrig, stibitzt ein Stück vom Dach.\nUnd auch die Gretel macht es dem Bruder nach.\nEs schmeckte gar so lecker, sie aßen immer mehr.\nPlötzlich da knackt es und sie erschraken sehr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Huhu, da schaut eine alte Hexe raus.\nSie lockt die Kinder ins Pfefferkuchenhaus.\nSie stellte sich gar freundlich, o Hänsel, welche Not,\nIhn wollt sie braten, im Ofen braun wie Brot.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur drei Töne",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Singt nur drei Töne nacheinander auf „no“: d, fis, a. Danach d, f, a.\nFragt: „Reicht das schon, um Dur und Moll zu hören?“\nSingt vier Rätsel: Moll, Dur, Dur, Moll. Lässt die Kinder jedes Rätsel nachsingen.",
+   "kinder": "Zeigen ihre Hörkarte und singen die drei Töne nach.\nSagen, dass nur der mittlere Ton gewechselt hat.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Hörkarten Dur und Moll"
+    }
+   ],
+   "kommentar": "Das Lied wird auf seinen Kern verkürzt: Grundton, dritter Ton, fünfter Ton. Lohnt sich, wenn das Hörrätsel mit der ganzen Zeile leichtgefallen ist. Fällt die Runde aus, bleibt das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Melodie von „Hänsel und Gretel“ kommt mit fünf Tönen aus. Zwischen beiden Fassungen ändert sich deshalb nur einer davon, der dritte. Daran lässt sich beispielhaft hören, worin sich Dur und Moll vor allem unterscheiden.",
+   "gegenwart": "Die Lieder, die die Klasse aus dem Liederbuch der App singt, stehen in Dur. Ein vertrautes Lied plötzlich in Moll zu hören ist daher eine neue Erfahrung mit etwas Bekanntem. Sie weckt die Frage, was da eigentlich verändert wurde.",
+   "zukunft": "Wer Dur und Moll hören kann, kann später untersuchen, wie sie auf verschiedene Menschen wirken. In Klasse 4 kommt der Aufbau der Tonleitern hinzu. Dann bekommt der tiefere dritte Ton seinen Platz im Bauplan aus Ganz- und Halbtonschritten.",
+   "struktur": "Eine Melodie behält ihren Rhythmus, ihren Text und ihren Verlauf und klingt trotzdem anders. Ursache ist der Abstand zwischen Grundton und drittem Ton. Er ist in Moll einen Halbton kleiner. Klangeindruck und Tonabstand hängen also zusammen und können aufeinander bezogen werden.",
+   "zugang": "Das Ohr arbeitet vor dem Auge. Die Kinder raten, zeigen und singen, bevor ein Tonname an der Tafel steht. Der Detektivauftrag macht aus einem kleinen Unterschied eine Spur, die an genau drei Silben zu finden ist.",
+   "reduktion": "Betrachtet wird nur der dritte Ton. Die drei Formen der Molltonleiter und die weiteren abweichenden Stufen bleiben weg. Für dieses Lied ist das genau richtig, weil es höher als bis zum fünften Ton gar nicht steigt. Ein Merksatz, Moll sei traurig, wird bewusst nicht eingeführt.",
+   "methodik": "Hören, orten, benennen, gestalten: Diese Reihenfolge führt vom Eindruck zur Ursache. Eine Erklärung am Anfang würde das Hören überflüssig machen. Die Einzelentscheidung im Hörrätsel zeigt, was jedes Kind schon hört. Die Liedfassung in der Gruppe folgt zum Schluss, weil zum Singen in Moll das Ohr zuerst eingestimmt sein muss.",
+   "diff": "Alle hören dieselben Zeilen und singen eine Strophe. Basis bekommt vor den Runden die Dur-Zeile zum Vergleich und singt mit der Lehrkraft. Erweitert entscheidet ohne Vergleich, singt selbst Rätsel vor und wechselt innerhalb der Strophe. Nach der dritten Runde sieht die Lehrkraft an den Karten, wer den Vergleich noch braucht.",
+   "schwierig": "Viele Karten sind verschieden: beide Fassungen direkt nacheinander singen und nur die ersten beiden Töne vergleichen, a und fis gegen a und f. Eine Gruppe rutscht von Moll nach Dur: „Hän-sel“ einzeln vorsingen und nachsingen lassen. Kinder sagen, Moll sei falsch gesungen: aufgreifen und zeigen, dass die Veränderung jedes Mal gleich und mit Absicht geschieht."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören mit geschlossenen Augen mit Hilfe von Karten Dur und Moll unterscheiden.",
+   "Die Schülerinnen und Schüler können im Liedtext genau an den drei Silben die veränderten Töne markieren.",
+   "Die Schülerinnen und Schüler können mit den Tonnamen f und fis in einem Satz den Unterschied zwischen beiden Fassungen beschreiben.",
+   "Die Schülerinnen und Schüler können in der Gruppe im gemeinsamen Tempo eine Strophe in Dur oder in Moll vortragen."
+  ]
+ },
+ "blaetter": []
+}

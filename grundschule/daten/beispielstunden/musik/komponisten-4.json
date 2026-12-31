@@ -1,0 +1,640 @@
+{
+ "thema": "musik/komponisten",
+ "titel": "Auf nach Wien? Fünf Lebenswege von Stadt zu Stadt",
+ "kurz": "Fünf Gruppen legen Lebenswege auf einem Städteplan am Boden, gehen sie zu eigenen Sprechrhythmen ab und entdecken Wien als Treffpunkt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Fünf Komponistinnen und Komponisten ihren Wirkungsstätten zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "ausgewählte Komponistinnen und Komponisten ihren Wirkungsstätten zuordnen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, in welchen Städten fünf berühmte Musikmenschen lebten und wo sich ihre Wege kreuzten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mithilfe der Lebenskarten",
+     "mass": "in zeitlich richtiger Reihenfolge",
+     "inhalt": "die Stationen einer Person",
+     "op": "anordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Karten und kurzer Jahresliste",
+     "erw": "mit dem ungefähren Alter an einer Station"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Name und Stadt",
+     "mass": "passend auf vier Schläge",
+     "inhalt": "einen Sprechrhythmus",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach einem Beispiel von der Hilfekarte",
+     "erw": "mit Klängen des Körpers und einer zweiten Stimme im Grundschlag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Bodenplan",
+     "mass": "mit mindestens zwei Jahreszahlen",
+     "inhalt": "den Lebensweg der eigenen Person",
+     "op": "vorstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Lebenskarte in der Hand",
+     "erw": "frei und mit einem Grund für einen Ortswechsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der gemeinsamen Tabelle",
+     "mass": "vollständig",
+     "inhalt": "fünf Personen ihren Wirkungsstätten",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Tabelle an der Tafel",
+     "erw": "aus dem Gedächtnis und danach mit Kontrolle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Belegen von den Lebenskarten",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Wien für mehrere Personen ein wichtiges Ziel war"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Beispiel und dem Satzanfang „… ging nach Wien, weil …“",
+     "erw": "mit zwei Beispielen, die sich unterscheiden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zehn Städte am Boden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Singt mit der Klasse die erste Strophe von „Das Wandern ist des Müllers Lust“ aus dem Liederbuch der App.\nLegt zehn Städtekarten in den Kreis. Erklärt: „Das ist ein Spielplan, keine richtige Landkarte.“\nNennt die fünf Namen: Vivaldi, Haydn, Mozart, Beethoven, Clara Schumann. „In welcher Stadt treffen wir wohl die meisten?“\nSagt: „Jede Gruppe erforscht einen Weg. Danach gehen wir alle Wege ab.“",
+    "kinder": "Singen und gehen dabei am Platz.\nLesen die Städtenamen vor und sagen, was sie davon schon kennen.\nGeben reihum einen Tipp ab, jeder nur ein Wort.\nWiederholen den Auftrag.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Das Wandern ist des Müllers Lust“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Städtekarten"
+     }
+    ],
+    "kommentar": "Das Wanderlied stimmt auf Wege ein. Der Tipp legt jedes Kind fest und macht die Zählung in der Sicherung spannend."
+   },
+   {
+    "phase": "Gruppenarbeit: Ein Leben in Stationen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Recherche"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe die gemischten Lebenskarten einer Person.\nSagt: „Ordnet nach Jahren. Schreibt den Weg als Liste von Städten auf. Überlegt, warum eure Person den Ort wechselte.“\nFragt am Tisch: „Welcher Satz sagt euch den Grund? Steht er da oder vermutet ihr?“\nVerteilt die Rollen: Vorlesen, Ordnen, Schreiben, Zeit im Blick, Sprechen.",
+    "kinder": "Lesen die Karten reihum vor.\nLegen die Karten in eine Reihe und schreiben den Weg auf, zum Beispiel „Bonn, Wien“.\nZeigen den Grund auf der Karte oder sagen: „Das steht hier nicht.“\nÜbernehmen eine Rolle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lebenskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Blatt A4 für den Weg"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für eine Person zuständig, darum wird sie später gebraucht. Die Frage nach dem Beleg trennt Wissen und Vermutung.",
+    "auftrag": [
+     "16 Minuten",
+     "Ordnet die Karten nach Jahren und schreibt den Weg von Stadt zu Stadt auf.",
+     "In der Gruppe mit etwa fünf Kindern",
+     "Lebenskarten, Rollen",
+     "Fertig, wenn der Weg mit Jahreszahlen aufgeschrieben ist.",
+     "Jahreszahlen gemeinsam von klein nach groß vorlesen",
+     "Lebensweg eurer Person"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vivaldi hat nur drei Karten, Beethoven und Clara Schumann haben nur zwei Städte. Diese Gruppen bekommen die Jahre zusätzlich als Liste zum Abhaken."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Haydn oder Mozart mit mehreren Reisen. Zusatz: Wie alt war die Person ungefähr an einer Station?"
+     }
+    ]
+   },
+   {
+    "phase": "Ein Rhythmus für unsere Person",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Klatscht und spricht vor: „Wolf-gang Mo-zart Salz-burg Wien“ auf vier Schläge.\nSagt: „Erfindet einen Sprechrhythmus mit Name und Stadt. Er passt genau auf vier Schläge und wird zweimal gesprochen.“\nHält den Grundschlag leise und hört an jedem Tisch zu.\nLässt zwei Gruppen zur Probe vorsprechen, alle machen mit.",
+    "kinder": "Sprechen und klatschen nach.\nProbieren aus, welche Silbe auf den Schlag fällt, und wählen einen Klang.\nÜben, bis der Rhythmus zweimal gleich gelingt.\nSprechen die Rhythmen der anderen nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Hilfekarte Sprechrhythmen"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommel, ersatzweise Tischplatte"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Bereich Musik) zum Anhören und Nachprüfen"
+     }
+    ],
+    "kommentar": "Name und Stadt werden durch das Sprechen im Takt gemeinsam behalten. Der Rhythmus trägt in der nächsten Phase das Gehen.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfindet einen Sprechrhythmus mit Name und Stadt auf vier Schläge.",
+     "In der Gruppe",
+     "Hilfekarte, Klatschen",
+     "Fertig, wenn ihr ihn zweimal gleich sprechen könnt.",
+     "Ein Kind geht dazu vier Schritte.",
+     "Sprechrhythmus für eure Person"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Beispiel zur eigenen Person von der Hilfekarte übernehmen und einen Klang dazu wählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine Hälfte spricht, die andere stampft den Grundschlag oder spricht dazu leise den Stadtnamen."
+     }
+    ]
+   },
+   {
+    "phase": "Wir gehen die Wege ab",
+    "min": 22,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt den Ablauf: Eine Gruppe steht an der ersten Stadt, erzählt einen Satz mit Jahreszahl und geht acht kleine Schritte zur nächsten. Das ist zweimal der Sprechrhythmus.\nHält den Grundschlag, während alle den Sprechrhythmus der Gruppe zweimal sprechen.\nTrägt nach jeder Gruppe die Städte in die Tabelle an der Tafel ein.\nFragt das Publikum: „Warum ging die Person dorthin?“",
+    "kinder": "Gehen im Grundschlag von Stadt zu Stadt.\nSprechen zum Gehen, zum Beispiel „Cla-ra Schu-mann Leip-zig“.\nErzählen: „1792 ging Beethoven auf Haydns Rat nach Wien.“\nHören zu, sagen die Städte für die Tabelle an und antworten auf die Frage.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Städtekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lebenskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Weg mit den Füßen macht Ortswechsel sichtbar und ersetzt die Bewegungspause. Weil alle mitsprechen, bleibt auch das Publikum beteiligt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "An jeder Stadt den Satz von der Lebenskarte vorlesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Frei erzählen und einen Grund für den Ortswechsel nennen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Wo trafen sich die Wege?",
+    "min": 15,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Hefteintrag"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „Welche Stadt steht am häufigsten in der Tabelle? Wer fehlt dort?“\nSagt: „Überlegt zu zweit: Warum war Wien für mehrere ein wichtiges Ziel? Sucht zwei Belege.“\nWeist hin: „Auf Claras Karten kommt Wien nicht vor. Ob sie einmal dort war, sagen die Karten nicht.“\nLässt Tabelle und eigenen Satz ins Heft schreiben.",
+    "kinder": "Zählen: „Wien steht bei vier von fünf Personen.“\nFinden Belege: „Mozart wollte als freier Pianist arbeiten.“ „Beethoven kam auf Haydns Rat.“ „Vivaldi fand dort keine Anstellung.“\nUnterscheiden, was belegt und was vermutet ist.\nSchreiben die Tabelle ab und ergänzen einen Satz mit „weil“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lebenskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Heft, Lineal"
+     }
+    ],
+    "kommentar": "Aus einzelnen Wegen wird ein gemeinsamer Befund. Vivaldi verhindert den Kurzschluss, dass in Wien allen alles gelang.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt die Tabelle ab und erklärt in einem Satz, warum Wien wichtig war.",
+     "Erst zu zweit sprechen, dann allein schreiben",
+     "Tabelle an der Tafel, Lebenskarten",
+     "Fertig, wenn fünf Zeilen und ein Satz mit „weil“ im Heft stehen.",
+     "Mit dem Nachbarkind Zeile für Zeile vergleichen",
+     "Hefteintrag „Wege nach Wien“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tabelle abschreiben und den Satzanfang „Mozart ging nach Wien, weil …“ beenden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei verschiedene Gründe nennen und erklären, warum Vivaldis Weg anders endete."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer bin ich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Klatscht nur einen der fünf Sprechrhythmen, ohne Worte: „Wessen Weg ist das?“\nDreht das Spiel um: Nennt eine Stadt, die Klasse nennt die Person.\nFragt: „Wie war dein Tipp vom Anfang? Was hat dich überrascht?“\nSingt zum Schluss noch einmal das Wanderlied.",
+    "kinder": "Raten Namen und Städte.\nAntworten zum Beispiel: „London, das war Haydn.“\nVergleichen mit ihrem Tipp und nennen eine Überraschung.\nSingen mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Städtekarten"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Das Wandern ist des Müllers Lust“"
+     }
+    ],
+    "kommentar": "Das Rätsel prüft die Zuordnung ohne Heft und verbindet noch einmal Klang und Ort. Der Tipp vom Anfang zeigt den Zuwachs."
+   }
+  ],
+  "material": "Je Gruppe (5 Gruppen zu etwa 5 Kindern): Lebenskarten einer Person, 1 Blatt A4, Stifte\nIn der Kreismitte: 10 Städtekarten mit etwa 1 m Abstand, freie Fläche\nJe Kind: Heft, Lineal\nLehrkraft: Handtrommel (ersatzweise Tischplatte), Liederbuch der App\nWenn vorhanden: Europakarte aus dem Klassenraum",
+  "notizen": "Plan B\n– Kein Platz im Raum: Städtekarten an die Wände hängen oder im Flur auslegen.\n– Ohne digitale Tafel: Das Wanderlied auswendig singen, eine Strophe genügt.\n– Zeit knapp: Beim Abgehen nennt jede Gruppe nur Anfang und Ende des Weges mit Jahr.\n– Mehr als 25 Kinder: Zwei Gruppen teilen sich Haydn, eine nimmt die Karten bis 1761, die andere die ab 1791.\nErwartete Ergebnisse\n– Wien steht bei Vivaldi, Haydn, Mozart und Beethoven, also bei vier von fünf.\n– Gründe von den Karten: freie Arbeit (Mozart), Haydns Rat (Beethoven), Sängerknabe am Stephansdom (Haydn).\nOrganisation\n– Städtekarten mit Klebeband sichern, damit niemand ausrutscht.\n– Es wird gegangen, nicht gerannt.\n– Eine Europakarte erst nach dem Abgehen dazuhängen und die Städte gemeinsam suchen.",
+  "sachanalyse": "Wege, die nach Wien führten\n– Wolfgang Amadeus Mozart wurde 1756 in Salzburg geboren. 1781 verließ er den Dienst des Fürsterzbischofs, um in Wien als freier Pianist, Komponist und Klavierlehrer zu arbeiten [[mudndmoz 1]]\n– 1787 reiste Mozart nach Prag und erhielt dort den Auftrag für „Don Giovanni“. Er starb am 5. Dezember 1791 in Wien [[mudndmoz 1]]\n– Ludwig van Beethoven wurde im Dezember 1770 in Bonn geboren [[mudoebee 1]]\n– Im November 1792 ging Beethoven auf Haydns Rat nach Wien und blieb in der Stadt [[mudndbeet 1]]\n– Joseph Haydn, 1732 in Rohrau geboren, kam 1740 als Sängerknabe an den Stephansdom in Wien [[mudndhay 1]]\n– Ab 1761 stand Haydn im Dienst der Fürsten Esterházy, er arbeitete in Eisenstadt und vor allem im Schloss Eszterháza [[mudndhay 1]]\n– 1791/92 und 1794/95 hatte Haydn in London große Erfolge, danach lebte er wieder in Wien, wo er 1809 starb [[mudndhay 1]]\n– Antonio Vivaldi, 1678 in Venedig geboren, wurde dort 1715 Chormeister am Ospedale della Pietà. Er starb 1741 in Wien, wo er keine Anstellung gefunden hatte [[mudvival 1]]\n– „Wiener Klassik“ bezieht sich vor allem auf Haydn, Mozart und Beethoven. Der Begriff ist umstritten, weil er andere Zeitgenossen ausblendet [[mudklass 1]]\nEin Weg zwischen Leipzig und Frankfurt\n– 1830 trat Clara Schumann als Solistin im Leipziger Gewandhaus auf, 1831 begannen ihre Konzertreisen [[mudndschu 1]]\n– 1878 wurde sie Erste Klavierlehrerin am Hoch’schen Konservatorium in Frankfurt, wo sie 1896 starb [[mudndschu 1]]\nLeben und Musik\n– Um 1819 war Beethoven ertaubt und verständigte sich mit Konversationsheften. Danach folgten noch bedeutende Werke wie die 9. Sinfonie [[mudoebee 1]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte selbstständig, ordnen Jahreszahlen und halten einen Grundschlag beim Gehen. Die fünf Personen müssen nicht bekannt sein, einzelne Namen kennen manche vom Hören.",
+  "lv": {
+   "vw": [
+    {
+     "t": "vierstellige Jahreszahlen der Größe nach ordnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "im Grundschlag gehen und dabei sprechen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einem Text eine Begründung entnehmen",
+     "kb": "sach",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mögliche Schwierigkeit: Geburtsort und Wirkungsstätte werden gleichgesetzt."
+    },
+    {
+     "t": "Mögliche Schwierigkeit: Aus fehlenden Angaben auf den Karten wird geschlossen, jemand sei nie in einer Stadt gewesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Wege mit Jahresliste für Gruppen, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Lange Wege, Altersangaben und Gründe für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Anstellung, Hof, Sängerknabe und Konservatorium vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen nach Lesesicherheit auf die Personen verteilen, Fläche freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lebenskarten und Städtekarten drucken, schneiden und nach Personen mischen",
+    "tage": 2
+   },
+   {
+    "t": "Das Wanderlied im Liederbuch anhören und etwas höher stellen, wenn der tiefste Ton den Kindern schwerfällt",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen einteilen und Personen zuordnen",
+    "tage": 1
+   },
+   {
+    "t": "Fläche für den Bodenplan freiräumen, Klebeband für die Städtekarten bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Städtekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wien"
+     },
+     {
+      "v": "Venedig"
+     },
+     {
+      "v": "Rohrau"
+     },
+     {
+      "v": "Eisenstadt"
+     },
+     {
+      "v": "London"
+     },
+     {
+      "v": "Salzburg"
+     },
+     {
+      "v": "Prag"
+     },
+     {
+      "v": "Bonn"
+     },
+     {
+      "v": "Leipzig"
+     },
+     {
+      "v": "Frankfurt"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lebenskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vivaldi\n1678: Venedig\nAntonio Vivaldi wird geboren."
+     },
+     {
+      "v": "Vivaldi\n1715: Venedig\nEr wird Chormeister an einem Waisenhaus. Vorher war er dort Geiger."
+     },
+     {
+      "v": "Vivaldi\n1741: Wien\nEr findet hier keine Anstellung und stirbt."
+     },
+     {
+      "v": "Haydn\n1732: Rohrau\nJoseph Haydn wird geboren."
+     },
+     {
+      "v": "Haydn\n1740: Wien\nEr kommt als Sängerknabe an den Stephansdom."
+     },
+     {
+      "v": "Haydn\n1761: Eisenstadt\nEr tritt in den Dienst der Fürsten Esterházy. Er arbeitet auch in dieser Stadt."
+     },
+     {
+      "v": "Haydn\n1791: London\nEr reist hierher und hat große Erfolge. 1794 reist er noch einmal."
+     },
+     {
+      "v": "Haydn\n1809: Wien\nHier lebte er nach den Reisen wieder. Nun stirbt er."
+     },
+     {
+      "v": "Mozart\n1756: Salzburg\nWolfgang Amadeus Mozart wird geboren."
+     },
+     {
+      "v": "Mozart\n1781: Wien\nEr will als freier Pianist, Komponist und Klavierlehrer arbeiten."
+     },
+     {
+      "v": "Mozart\n1787: Prag\nEr wird gefeiert und bekommt den Auftrag für eine neue Oper."
+     },
+     {
+      "v": "Mozart\n1791: Wien\nIm Dezember stirbt er hier. Aus diesem Jahr ist seine Oper „Die Zauberflöte“."
+     },
+     {
+      "v": "Beethoven\n1770: Bonn\nLudwig van Beethoven wird im Dezember geboren."
+     },
+     {
+      "v": "Beethoven\n1792: Wien\nEr kommt auf Haydns Rat hierher und bleibt."
+     },
+     {
+      "v": "Beethoven\n1819: Wien\nUm diese Zeit ist er taub. Andere schreiben ihm in Hefte."
+     },
+     {
+      "v": "Beethoven\n1824: ohne Ort\nSeine 9. Sinfonie erklingt zum ersten Mal. Wo, sagt diese Karte nicht."
+     },
+     {
+      "v": "Clara Schumann\n1819: Leipzig\nClara wird als Clara Wieck geboren."
+     },
+     {
+      "v": "Clara Schumann\n1830: Leipzig\nSie spielt als Solistin im Gewandhaus. Bald beginnen ihre Konzertreisen."
+     },
+     {
+      "v": "Clara Schumann\n1878: Frankfurt\nSie wird Erste Klavierlehrerin an einem Konservatorium."
+     },
+     {
+      "v": "Clara Schumann\n1896: Frankfurt\nSie stirbt in dieser Stadt."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Hilfekarte Sprechrhythmen",
+    "art": "text",
+    "text": "Jeder senkrechte Strich trennt einen Schlag. Vier Schläge gehören zusammen.\n\nHerr Vi | val-di | aus Ve | ne-dig\nJo-seph | Hay-dn | Lon-don | Wien\nWolf-gang | Mo-zart | Salz-burg | Wien\nBeet | ho-ven | Bonn und | Wien\nCla-ra | Schu-mann | Leip | zig"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wege von Stadt zu Stadt\n\nAntonio Vivaldi:   Venedig, Wien\nJoseph Haydn:   Rohrau, Wien, Eisenstadt, London, Wien\nWolfgang Amadeus Mozart:   Salzburg, Wien, Prag, Wien\nLudwig van Beethoven:   Bonn, Wien\nClara Schumann:   Leipzig, Frankfurt\n\nMerksatz\nVier von fünf Wegen führten nach Wien.\nMein Satz:   … ging nach Wien, weil …"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Reihenfolge der Jahre\nVivaldi:   1678, 1715, 1741\nHaydn:   1732, 1740, 1761, 1791, 1809\nMozart:   1756, 1781, 1787, 1791\nBeethoven:   1770, 1792, 1819, 1824 (Karte 1824 ohne Ort, der Weg bleibt Bonn, Wien)\nClara Schumann:   1819, 1830, 1878, 1896\n\nUngefähres Alter (Jahr der Station minus Geburtsjahr)\nVivaldi 1715:   etwa 37 Jahre\nHaydn 1761:   etwa 29 Jahre\nMozart 1781:   etwa 25 Jahre\nBeethoven 1792:   etwa 22 Jahre. Er kam im November und hatte erst im Dezember Geburtstag, war also noch 21.\nClara Schumann 1878:   etwa 59 Jahre"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer lebte zur selben Zeit?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Schreibt an: Vivaldi 1678 bis 1741, Haydn 1732 bis 1809, Mozart 1756 bis 1791, Beethoven 1770 bis 1827, Clara Schumann 1819 bis 1896.\nFragt: „Wer konnte wem begegnen? Wer war ein Kind, als ein anderer alt war?“",
+   "kinder": "Vergleichen die Jahre und finden zum Beispiel: „Haydn und Mozart lebten 35 Jahre lang zur selben Zeit.“\nStellen fest: „Als Beethoven starb, war Clara höchstens 8 Jahre alt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Heft"
+    }
+   ],
+   "kommentar": "Zu den Orten kommt die Zeit als zweite Ordnung. Lohnt sich, wenn die Tabelle früh im Heft steht, und fordert sicheres Rechnen mit Jahreszahlen."
+  },
+  "dida": {
+   "exemplar": "Fünf Lebenswege zeigen, dass Musik an Orte gebunden ist: an einen Hof, ein Waisenhaus, einen Konzertsaal oder ein Publikum. In Wien laufen vier der fünf Wege zusammen.",
+   "gegenwart": "Manche Viertklässler sind selbst umgezogen oder kennen Menschen, die wegen der Arbeit in eine andere Stadt gingen. Auch der eigene Wechsel an eine neue Schule steht bald an. Diese Erfahrung hilft beim Fragen nach Gründen.",
+   "zukunft": "Wer Personen mit Orten und Jahren verbindet, kann später Epochen und Musikgeschichte einordnen. Auch die Musikorte in Thüringen lassen sich mit derselben Frage erschließen: Wer wirkte hier und warum?",
+   "struktur": "Jede Station verbindet Person, Zeit, Ort und Anlass. Der Anlass wechselt: Rat, Auftrag, Anstellung oder Hoffnung darauf. Erst die Übersicht über alle fünf Wege zeigt den gemeinsamen Punkt Wien und die Ausnahme Clara Schumann.",
+   "zugang": "Der Plan am Boden macht aus Jahreszahlen Schritte. Jede Gruppe wird für einen Menschen zuständig und trägt einen eigenen Rhythmus bei. Der Tipp am Anfang weckt die Neugier auf das Ergebnis.",
+   "reduktion": "Von jedem Leben bleiben drei bis fünf Stationen. Schloss Eszterháza, Claras Reisen und die meisten Werke fehlen auf den Karten. Der Bodenplan ist kein Abbild der Entfernungen, das wird gesagt. Der Begriff Wiener Klassik bleibt Hintergrundwissen für die Lehrkraft.",
+   "methodik": "Statt fünf Referaten hintereinander gehen und sprechen alle mit. Die Rhythmen entstehen vor dem Abgehen, damit die Wege Musik haben. Die Tabelle wächst während der Vorstellung, so entsteht die Sicherung aus den Beiträgen und nicht aus einer Vorlage.",
+   "diff": "Alle ordnen einen Weg, gehen ihn ab und schreiben die Tabelle. Basis bekommt kurze Wege, eine Jahresliste und die Hilfekarte. Erweitert übernimmt Haydn oder Mozart und berechnet das Alter. Entschieden wird vorab nach Lesesicherheit, beim Rhythmus nach dem ersten Probieren.",
+   "schwierig": "Eine Gruppe ordnet nach Städten statt nach Jahren: Jahreszahlen laut vorlesen lassen. Beim Gehen wird gerannt: langsamer Grundschlag, acht Schritte zählen. Jemand sagt „Clara war nie in Wien“: zurück zur Karte, sie sagt nur, was darauf steht."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mithilfe der Lebenskarten in zeitlich richtiger Reihenfolge die Stationen einer Person anordnen.",
+   "Die Schülerinnen und Schüler können mit Name und Stadt passend auf vier Schläge einen Sprechrhythmus gestalten.",
+   "Die Schülerinnen und Schüler können auf dem Bodenplan mit mindestens zwei Jahreszahlen den Lebensweg der eigenen Person vorstellen.",
+   "Die Schülerinnen und Schüler können anhand der gemeinsamen Tabelle vollständig fünf Personen ihren Wirkungsstätten zuordnen.",
+   "Die Schülerinnen und Schüler können mit Belegen von den Lebenskarten in ganzen Sätzen begründen, warum Wien für mehrere Personen ein wichtiges Ziel war."
+  ]
+ },
+ "blaetter": []
+}

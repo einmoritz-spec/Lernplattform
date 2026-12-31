@@ -1,0 +1,510 @@
+{
+ "thema": "musik/konzert-theater",
+ "titel": "Vorhang auf! In acht Schritten zur Vogelhochzeit",
+ "kurz": "Vier Vogelgruppen kommen im Takt auf die Bühne, spielen ihre Liedstrophe und gehen wieder ab. Alle singen, niemand steht allein vorn.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "musik/lieder-lernen"
+ ],
+ "plan": {
+  "grobziel": "Ein Lied gemeinsam singen und mit Auftritt, Bewegung und Verbeugung aufführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-3",
+    "t": "sich synchron zur Musik bewegen"
+   }
+  },
+  "kinderziel": "Heute trete ich mit meiner Vogelgruppe im richtigen Moment auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zur Auftrittsmusik",
+     "mass": "mit einem Schritt auf jeden Schlag",
+     "inhalt": "acht Schritte zur Bühne",
+     "op": "gehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "neben einem sicheren Kind und mit lautem Mitzählen",
+     "erw": "mit leisen Füßen und nur innerlich gezählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Vogelbild in der Gruppe",
+     "mass": "passend zum Text",
+     "inhalt": "eine Bewegung zur eigenen Strophe",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bewegung, die im Kreis gezeigt wurde",
+     "erw": "mit einer eigenen Idee, die alle in der Gruppe gleich ausführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Chor der Klasse",
+     "mass": "auswendig",
+     "inhalt": "den wiederkehrenden Teil „Fiderallala“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Klatschen als Stütze",
+     "erw": "und dazu die eigene Vogelstrophe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Aufführung",
+     "mass": "ohne Aufforderung",
+     "inhalt": "den Auftritt der eigenen Gruppe",
+     "op": "beginnen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf das Vogelbild, das hochgehalten wird",
+     "erw": "nur nach dem Ende der vorigen Strophe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Einladung liegt da",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hat zwei Stühle mit Tüchern geschmückt, darauf liegt ein Umschlag. Öffnet ihn und liest die Einladung vor.\nSingt die erste Strophe der „Vogelhochzeit“ mit dem Teil „Fiderallala“.\nFragt: „Welcher Teil klingt wie ein Zauberspruch? Den singen wir nach jeder Strophe.“\nNennt das Ziel: „Heute werden wir Hochzeitsgäste und kommen auf die Bühne. Jeder Vogel im richtigen Moment.“",
+    "kinder": "Vermuten, wer auf den Stühlen sitzt: „Das Brautpaar.“\nHören zu und singen „Fiderallala“ nach.\nKlatschen dazu und singen beim zweiten Mal alles mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Einladung zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 geschmückte Stühle als Bühne, 1 Umschlag"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Die Vogelhochzeit“"
+     }
+    ],
+    "kommentar": "Die Einladung stellt die Aufgabe: Gäste sollen nacheinander kommen. Die leeren Stühle ersparen es, ein Brautpaar auszuwählen."
+   },
+   {
+    "phase": "Vier Gäste und ihre Strophen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Zeigt nacheinander die Bilder von Uhu, Sperling, Finken und Gänsen mit Enten und singt die Strophe vor.\nErklärt „Anten“: „So sagt das Lied zu den Enten.“\nFragt zu jedem Bild: „Was bringt dieser Gast? Wie zeigen wir das ohne Worte?“\nSingt jede Strophe noch einmal mit allen und mit einer vorgeschlagenen Bewegung.",
+    "kinder": "Singen jede Strophe nach und nach jeder Strophe „Fiderallala“.\nSchlagen Bewegungen vor: Schuhe tragen, einen Ring hochhalten, Becher reichen, Musik spielen.\nFühren die Bewegung im Sitzen oder Stehen aus.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vogelbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Liedtext für die Lehrkraft"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Die Vogelhochzeit“"
+     }
+    ],
+    "kommentar": "Bild und Bewegung tragen den Text, Lesen ist nicht nötig. Weil alle jede Strophe probieren, kann später der Chor die Gruppen stützen."
+   },
+   {
+    "phase": "Auftritt in acht Schritten",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Patscht acht gleichmäßige Schläge auf die Knie und zählt mit: „Das ist unsere Auftrittsmusik.“\nGeht dazu acht Schritte bis vor die Stühle und steht beim achten still.\nLässt eine Hälfte patschen, die andere gehen. Danach Wechsel.\nZeigt die Verbeugung und acht Schritte zurück.\nSingt nach dem achten Schlag sofort die Strophe an, damit keine Lücke entsteht.",
+    "kinder": "Patschen acht Schläge und zählen mit.\nGehen je Schlag einen Schritt und stehen beim achten Schlag wie ein Bild.\nVerbeugen sich gemeinsam und gehen mit acht Schlägen zurück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche mit 8 Schritten Abstand zur Bühne, Klebeband für die Startlinie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ablaufkarten"
+     }
+    ],
+    "kommentar": "Der gezählte Weg verbindet Auftritt und Musik. Der Stillstand auf dem achten Schlag macht hörbar und sichtbar, wer im Schlag war."
+   },
+   {
+    "phase": "Proben in den Vogelgruppen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Teilt vier Vogelgruppen ein und schickt jede mit ihrem Bild in eine Ecke.\nZeigt an den Ablaufkarten: gehen, singen und spielen, verbeugen, zurückgehen.\nBesucht jede Gruppe, singt ihre Strophe einmal mit und fragt: „Sieht man, was ihr bringt?“\nGibt den Gänsen und Enten kleine Schlaginstrumente. Sie spielen nur bei „Fiderallala“.",
+    "kinder": "Einigen sich auf eine Bewegung, die alle gleich machen.\nPatschen oder zählen acht Schläge, treten auf, singen die Strophe und verbeugen sich.\nProben den ganzen Ablauf zweimal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vogelbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ablaufkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "für die Gänse und Enten je Kind 1 kleines Schlaginstrument, Ersatz: Klatschen, 2 Stifte"
+     }
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Bewegung aus dem Kreis übernehmen. Ein Kind zählt laut die acht Schritte, die Lehrkraft singt die Strophe mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine eigene Bewegung für „Fiderallala“ erfinden, zum Beispiel drehen oder mit den Flügeln schlagen, und alle gleichzeitig damit aufhören."
+     }
+    ],
+    "auftrag": [
+     "6 Minuten",
+     "Tretet auf, spielt eure Strophe, verbeugt euch und geht zurück.",
+     "In der Vogelgruppe",
+     "Ablaufkarten mit Bildzeichen, Lehrkraft singt mit",
+     "Fertig, wenn ihr alles zweimal geprobt habt.",
+     "Prüft: Stehen alle beim achten Schlag still?",
+     "Vogelbild und Ablaufkarten in eurer Ecke"
+    ],
+    "kommentar": "In der kleinen Runde darf alles schiefgehen. Die immer gleiche Folge entlastet, sodass Platz für die eigene Bewegung bleibt."
+   },
+   {
+    "phase": "Vorhang auf!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4,
+     1,
+     3
+    ],
+    "lehrer": "Lässt zwei Vorhangkinder ein Tuch öffnen und singt mit allen die erste Strophe.\nHält vor jeder Auftrittsmusik das Vogelbild hoch: Uhu, Sperling, Finken, Gänse und Enten.\nSingt jede Strophe mit und zeigt dem Chor den Einsatz.\nLobt nach dem ersten Durchgang eine Stelle genau und fragt: „Was machen wir beim zweiten Mal noch besser?“\nLässt beim zweiten Durchgang die Bilder liegen.",
+    "kinder": "Singen alle Strophen im Chor und patschen die Auftrittsmusik.\nTreten mit ihrer Gruppe auf, spielen, verbeugen sich und gehen zurück.\nSchlagen vor: „Wir warten, bis das Fiderallala zu Ende ist.“\nFliegen in der Schlussstrophe alle auf ihren Platz und klatschen füreinander.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vogelbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Liedtext für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großes Tuch als Vorhang"
+     }
+    ],
+    "kommentar": "Wer gerade nicht spielt, macht die Musik. So wartet niemand, und die Gruppe auf der Bühne muss nicht allein singen."
+   },
+   {
+    "phase": "Reflexion: Woher wusstest du, dass du dran bist?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Legt die Ablaufkarten in falscher Reihe in die Mitte: „So gehen wir auf die Bühne. Stimmt das?“\nFragt: „Woher wusstest du beim zweiten Mal, dass deine Gruppe dran ist?“\nFragt: „Was hat der Chor für euch getan?“\nLässt den Daumen zeigen: „Ich bin im richtigen Moment aufgetreten.“\nSingt mit allen zum Abschluss noch einmal „Fiderallala“ und verbeugt sich mit der Klasse.",
+    "kinder": "Ordnen die Karten: gehen, singen, verbeugen, zurückgehen.\nAntworten: „Ich habe auf die Strophe davor gehört“, „Die Schläge haben es gesagt.“\nSagen: „Der Chor hat mitgesungen.“\nZeigen den Daumen, singen und verbeugen sich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ablaufkarten"
+     }
+    ],
+    "kommentar": "Das Ordnen der Karten sichert den Ablauf ohne Schreiben. Die Frage lenkt den Blick vom Gelingen auf das Zuhören, das dazu nötig war."
+   }
+  ],
+  "material": "Lehrkraft: 2 Stühle mit Tüchern, 1 Umschlag für die Einladung, 1 großes Tuch als Vorhang, Klebeband für die Startlinie\nFür die Gruppe der Gänse und Enten: je Kind 1 kleines Schlaginstrument, Ersatz: Klatschen oder 2 Stifte\nFreie Fläche mit acht Kinderschritten bis zur Bühne",
+  "notizen": "Beteiligung\n– Niemand singt oder spielt allein. Jede Strophe singt der ganze Chor mit.\n– Wer nicht auf die Bühne möchte, öffnet den Vorhang, hält das Vogelbild hoch oder patscht die Auftrittsmusik.\n– Statt Schritten geht auch Rollen oder Schieben im gleichen Schlag. Den Weg vorher so legen, dass alle zur Bühne kommen.\nPlan B\n– Wenig Platz: am Platz acht Schritte treten, die Bühne ist vor der Tafel.\n– Zeit knapp: nur ein Durchgang mit hochgehaltenen Bildern.\nErwartetes Ergebnis\n– Je Gast: acht Schläge gehen, Strophe und „Fiderallala“, verbeugen, acht Schläge zurück, zusammen etwa eine halbe Minute.\n– Das Lied hat noch viele andere Strophen. Für die Stunde genügen vier Gäste.\nSicherheit\n– Startlinie und Weg frei halten, Klebeband flach festdrücken. Auf der Bühne nicht rennen.",
+  "sachanalyse": "Ein Lied wird gespielt\n– Lieder oder Tänze lassen sich in Szene setzen und als eigene kleine Aufführung vor Publikum zeigen [[mudflpm 19]]\n– Gesang, Tanz und Schauspiel kommen im Musical zusammen [[mudoemusi 1]]\n– Als Singspiel bezeichnet man ein Schauspiel mit Gesang oder eine Oper mit gesprochenen Zwischentexten, oft mit komischem Inhalt [[mudoesing 1]]\n– Wie die Bühne ausgestattet ist, nennt man Bühnenbild [[mudbuehn 1]]\nDamit alles zusammenpasst\n– Hinter der Bühne achtet am Theater eine eigene Person darauf, dass Proben und Aufführungen reibungslos ablaufen [[mudinsp 1]]\n– Die musikalische Aufführung leitet eine Dirigentin oder ein Dirigent [[muadirw 1]]\n– Ein Konzert ist eine öffentliche Aufführung von Musikwerken [[mudkonz 1]]\nBau des Liedes\n– In einem Strophenlied haben alle Strophen die gleiche Melodie [[muadstrol 1]]\n– Ein Kehrreim wiederholt Worte oder Laute am Schluss der Strophen [[muadkehr 1]]\n– Musik ohne Gesang, die zwei Strophen verbindet, heißt Zwischenspiel [[muadzwi 1]]\n– Manche Stücke beginnen mit einem unvollständigen Takt, dem Auftakt [[mucauft 1]]",
+  "lernvoraussetzungen": "Die Kinder singen kurze Lieder nach, zählen bis acht und bewegen sich in der Gruppe, ohne zu drängeln. Lesen ist nicht nötig, Bilder und Bildzeichen zeigen den Ablauf.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis acht zählen und dazu gleichmäßig patschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ein kurzes Stück Melodie nachsingen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "warten, bis die eigene Gruppe an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Die Kinder rennen auf die Bühne und sind vor dem achten Schlag da."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Während die eigene Gruppe spielt, verstummt das Singen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vogelbild als Zeichen und lautes Mitzählen für Kinder, die Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Bewegung für den Schlussteil und Auftritt ohne Bild für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Alte Wörter wie „Anten“ und „Braut“ am Bild klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vor der Stunde einteilen und Aufgaben neben der Bühne bereithalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vier Vogelgruppen einteilen und überlegen, wer lieber den Vorhang oder die Bilder übernimmt",
+    "tage": 1
+   },
+   {
+    "t": "Vogelbilder und Ablaufkarten drucken und schneiden, Einladung in den Umschlag stecken",
+    "tage": 1
+   },
+   {
+    "t": "Die Strophen einmal mit acht Schlägen davor singen: Das erste kleine Wort („Der“, „Die“) kommt gleich nach dem achten Schlag",
+    "tage": 1
+   },
+   {
+    "t": "Bühne mit zwei Stühlen aufbauen und Startlinie acht Kinderschritte davor kleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Einladung zum Vorlesen",
+    "art": "text",
+    "text": "Liebe Vögel!\n\nHeute ist Hochzeit im grünen Wald.\nWir wünschen uns Gäste, die singen.\nAber bitte kommt nicht alle auf einmal!\nKommt nacheinander, immer in acht Schritten.\nUnd bringt etwas mit.\n\nEuer Brautpaar"
+   },
+   {
+    "id": "k2",
+    "name": "Vogelbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Uhu",
+      "r": "",
+      "bild": "bilder/sachunterricht/voegel/steck-uhu.webp"
+     },
+     {
+      "v": "Sperling",
+      "r": "",
+      "bild": "bilder/sachunterricht/voegel/steck-haussperling.webp"
+     },
+     {
+      "v": "Fink",
+      "r": "",
+      "bild": "bilder/sachunterricht/voegel/steck-buchfink.webp"
+     },
+     {
+      "v": "Gans",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hausgans.webp"
+     },
+     {
+      "v": "Ente",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hausente.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Die Vogelhochzeit (Auswahl)\nVolkslied\n\nAlle: Ein Vogel wollte Hochzeit machen in dem grünen Walde.\nNach jeder Strophe: Fiderallala, fiderallala, fiderallalalala!\n\nUhu: Der Uhu, der Uhu, der bringt der Braut die Hochzeitsschuh’.\nSperling: Der Sperling, der Sperling, der bringt der Braut den Fingerring.\nFinken: Die Finken, die Finken, die gaben der Braut zu trinken.\nGänse und Enten: Die Gänse und die Anten, die war’n die Musikanten.\n\nAlle: Die Vogelhochzeit ist nun aus, die Vögel fliegen all’ nach Haus.\n\nVor und nach jedem Auftritt: 8 Schläge patschen"
+   },
+   {
+    "id": "k4",
+    "name": "Ablaufkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "8 Schritte hin",
+      "r": "",
+      "bild": "punkte:8"
+     },
+     {
+      "v": "singen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "verbeugen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='27' r='6'/><path d='M21 25q14-6 21 7v26M42 58h-7M30 24l-4 18'/></svg>"
+     },
+     {
+      "v": "8 Schritte zurück",
+      "r": "",
+      "bild": "punkte:8"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Storch schreitet",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Kündigt einen neuen Gast an: „Der Storch hat lange Beine. Er macht nur auf jeden zweiten Schlag einen Schritt.“\nPatscht acht Schläge: „Wie viele Schritte schafft er?“\nSingt mit allen: „Der Storch mit seinem langen Schnabel, bracht’ das Messer und die Gabel.“",
+   "kinder": "Vermuten und probieren aus: Es sind vier Schritte.\nSchreiten langsam zur Bühne, während die anderen acht Schläge patschen.\nErfinden eine Bewegung für Messer und Gabel.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die acht Schritte sicher sitzen. Die Kinder erleben, dass man zur gleichen Musik auch halb so schnell gehen kann."
+  },
+  "dida": {
+   "exemplar": "Ein Lied, in dem ein Gast nach dem anderen kommt, steht für jede Aufführung mit Auftritten. Was hier acht Schläge regeln, regelt auf großen Bühnen auch die Musik: Sie sagt, wer kommt und wann. Die „Vogelhochzeit“ eignet sich, weil jede Strophe genau einen Gast und eine Handlung hat.",
+   "gegenwart": "Kinder dieser Klasse zeigen gern etwas vor, bei Geburtstagen, beim Schulfest oder im Spiel zu Hause. Dabei kommen oft alle zugleich oder niemand traut sich zuerst. Die Stunde gibt ihnen eine Form, in der man gemeinsam und zur rechten Zeit auftritt.",
+   "zukunft": "Wer auf Musik hin auftreten und abgehen kann, hat die Grundlage für kleine Stücke mit Liedern, für Tänze mit festen Wegen und für den Besuch einer Vorstellung. Die verschiedenen Arten von Bühnenstücken lernen die Kinder erst später zu unterscheiden.",
+   "struktur": "Drei Teile kehren immer wieder: acht Schläge zum Gehen, die Strophe mit neuem Gast, das gleiche „Fiderallala“. Das Neue steckt in der Strophe, die Sicherheit im Gleichbleibenden. Bühne und Chor brauchen einander, denn ohne Auftrittsmusik weiß die Gruppe nicht, wann sie kommt.",
+   "zugang": "Die Einladung auf dem leeren Brautstuhl macht die Kinder zu erwarteten Gästen. Jeder Vogel bringt etwas mit, das sich ohne Worte zeigen lässt. So finden auch Kinder hinein, die noch wenig Deutsch sprechen oder den Text erst nach und nach mitsingen.",
+   "reduktion": "Von den vielen Strophen bleiben vier Gäste, Anfang und Schluss. Fachwörter für Bühnenstücke, Berufe am Theater und Regeln für das Publikum bleiben weg. Es heißt einfach Bühne, Auftritt und Verbeugung. Gehen und Stehen im Schlag kommen ohne Noten aus, gezählt wird nur bis acht.",
+   "methodik": "Lied, Weg und Bewegung werden erst einzeln geübt und dann in den Gruppen zusammengesetzt. Naheliegend wäre, Rollen an einzelne Kinder zu vergeben. Das würde wenige ins Licht stellen und viele warten lassen. Mit Gruppen und einem Chor sind alle die ganze Zeit beteiligt.",
+   "diff": "Alle treten auf oder machen die Musik dazu. Basis übernimmt die gezeigte Bewegung und zählt laut, Erweitert erfindet eine eigene für „Fiderallala“ und tritt ohne Vogelbild auf. Entschieden wird bei den acht Schritten: Wer beim achten Schlag sicher steht, zählt nur noch innerlich.",
+   "schwierig": "Die Gruppe rennt los: kleine Vogelschritte vormachen und die Zahl acht erst beim Stehen rufen lassen. Der Chor verstummt, weil alle schauen: das „Fiderallala“ mit Klatschen deutlich ansingen. Eine Gruppe streitet über die Bewegung: Zwei Vorschläge ausprobieren, dann mit dem Daumen entscheiden."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zur Auftrittsmusik mit einem Schritt auf jeden Schlag acht Schritte zur Bühne gehen.",
+   "Die Schülerinnen und Schüler können mit einem Vogelbild in der Gruppe passend zum Text eine Bewegung zur eigenen Strophe gestalten.",
+   "Die Schülerinnen und Schüler können im Chor der Klasse auswendig den wiederkehrenden Teil „Fiderallala“ singen.",
+   "Die Schülerinnen und Schüler können bei der Aufführung ohne Aufforderung den Auftritt der eigenen Gruppe beginnen."
+  ]
+ },
+ "blaetter": []
+}
