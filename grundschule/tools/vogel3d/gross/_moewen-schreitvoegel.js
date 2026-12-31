@@ -14,8 +14,8 @@ const spitzig = (alt, f, breit) => ({ breite: alt.offen.breite * breit, hs: alt.
 /* Weiß und Grau des Rumpfs kühler: im warmen Licht wirkt es sonst cremefarben und der Flügel daneben wie aufgeklebt. Nimmt auch Farbverläufe */
 const zahl = c => typeof c === "string" ? [1, 3, 5].map(i => parseInt(c.length < 7 ? c[(i + 1) / 2].repeat(2) : c.slice(i, i + 2), 16) / 255) : c;
 const kuehl = c => { if (typeof c === "function") return (t, q) => kuehl(c(t, q)); const f = zahl(c), w = auf(.72, .84, Math.min(...f)), g = Math.max(...f) - Math.min(...f) < .1 ? auf(.2, .4, Math.min(...f)) * (1 - w) : 0; return f.map((x, i) => Math.min(1, x * (1 + ([.985, 1.0, 1.045][i] - 1) * w + ([.982, .987, 1.034][i] - 1) * g))); };
-/* glatt: kurze, anliegende Federn am Halsansatz, sonst stehen sie beim gesenkten Hals wie ein Kamm hoch */
-const weiss = (f, glatt) => function (p) { let r = f.call(this, p); if (glatt && p.s > .40 && p.s < .68 && p.v > -.35) r = { ...(r.c ? r : { c: r }), l: Math.min(r.l ?? 1, .6), b: Math.max(r.b ?? .36, .4), heb: 0 };
+/* glatt: kurze, anliegende Federn am Halsansatz, sonst stehen sie beim gesenkten Hals wie ein Kamm hoch. 2: Möwen und Seeschwalben, noch kürzer und weiter in Rücken und Hals */
+const weiss = (f, glatt) => function (p) { let r = f.call(this, p); if (glatt && p.s > (glatt > 1 ? .30 : .40) && p.s < (glatt > 1 ? .82 : .68) && p.v > -.35) r = { ...(r.c ? r : { c: r }), l: Math.min(r.l ?? 1, glatt > 1 ? .32 : .6), b: Math.max(r.b ?? .36, glatt > 1 ? .42 : .4), heb: 0 };
   /* am Auge kurz und flach, damit Lidring und Iris sauber rund bleiben */ const E = this.auge; if (E && !E.vorn && p.s > .7 && Math.hypot(p.kx - E.ort[0], p.ky - E.ort[1]) < E.r * 2.3) r = { ...(r.c ? r : { c: r }), l: .32, b: .3, heb: 0 };
   return r.c ? { ...r, c: kuehl(r.c), ...(r.saum ? { saum: [kuehl(r.saum[0]), r.saum[1] * .6] } : {}) } : { c: kuehl(r) }; };
 /* Rücken, Schultern und alles unter dem angelegten Flügel in der Mantelfarbe, Rand aus kurzen Federn. ab, bis: Anfang vorn und Ende hinten in u */
@@ -33,7 +33,7 @@ function moewe(alt, kleid, X, k = {}) {
   const M1 = k.mantel || ["#a6aeb4", "#afb7bc"];
   return { kette: mal([[-11, 12.9, 1.2, 1.2], [-8, 12.4, 2.7, 1.15], [-3.5, 11.9, 4.1, 1.1], [1.5, 12.1, 4.8, 1.05], [5.7, 13.8, 4.35, 1.0], [7.5, 16.5, 3.45 * hals, .98], [8.5, 18.8, 2.8 * hals, .97], [10.1, 20.6, 2.5 * kopf, .92]]),
     plus: mal([[11.6, 20.4 - flach * .2, 0, 1.9 + flach * .3, 1.65 - flach * .2, 1.4, 1]]).map(p => [p[0], p[1], 0, p[3] * 1, 1.65 * m, 1.4 * m, 1 * m]),
-    farbe: weiss(mantel(alt, W, M1), true),
+    farbe: weiss(mantel(alt, W, M1), 2),
     auge: { r: alt.auge.r * (alt.kapuze && alt.auge.pupille === undefined ? 1.05 : k.auge ?? 1.08) },
     fluegel: { schulter: W.schulter, spitze: W.spitze, hoehe: W.hoehe, ende: W.ende, bogen: W.bogen },
     schwanz: { ort: [S.ort[0], S.ort[1] + h * .09], winkel: 1, breite: S.breite * 1.2 },
@@ -57,7 +57,7 @@ function seeschwalbe(alt, kleid, X, k = {}) {
   const gefieder = { farbe(p) { return alt.farbe.call(this, { ...p, x: p.x + .3 * m * auf(.62, .9, p.s), y: p.y + d + 2.1 * m * auf(.6, .86, p.s) }); } };
   /* kurze Beine, schlanker Rumpf, flacher Kopf; Nacken läuft in den Rücken; Flügel lang über den Gabelschwanz hinaus */
   return { kette: alt.kette.map((p, i) => [p[0] - (i === 5 ? .5 * m : i === 6 ? .3 * m : 0), p[1] - d - (i >= 7 ? 2.1 : i === 6 ? 1.5 : i === 5 ? .7 : 0) * m, p[2] * (i > 0 && i < 5 ? .92 : i === 5 ? 1.02 : i === 6 ? .95 : .95), /* Hals schmaler als der Rumpf, sonst wirken sie von vorn wie Pinguine */ (p[3] ?? 1) * (i === 5 ? .9 : i === 6 ? .84 : i >= 7 ? .92 : 1)]), plus: alt.plus && alt.plus.map(p => { const q = runter(p); q[1] -= 2.1 * m; return q; }), haltungen: H,
-    farbe: weiss(mantel(gefieder, W, M1, -.01, .75), true),
+    farbe: weiss(mantel(gefieder, W, M1, -.01, .75), 2),
     fluegel: { schulter: W.schulter, spitze: W.spitze, hoehe: W.hoehe, ende: W.ende, bogen: W.bogen },
     schwanz: { ort: [S.ort[0], S.ort[1] - d - h * .01], winkel: 0, breite: S.breite * 1.2 },
     offen: { ...spitzig(alt, [1.14, 1.02, 1, .96, .95], 1.3), ort: [alt.offen.ort[0], alt.offen.ort[1] - d, alt.offen.ort[2]] },

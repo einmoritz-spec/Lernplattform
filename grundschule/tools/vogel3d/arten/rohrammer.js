@@ -17,7 +17,7 @@ const kopfW = o => {
 };
 module.exports = {
   id: "rohrammer", name: "Rohrammer", laenge_cm: 15,
-  gestalt: { rumpf: [1.16, .83, .86], haltung: 14, kopf: 0.82, hals: [0.24, 0.34], ruecken: 0.5, kehle: 1.1, scheitel: .03, stirn: .07, bein: 1.02, beindicke: .82, nacken: 0.25 },
+  gestalt: { rumpf: [1.16, .74, .79], woelbung: -.3, haltung: 14, kopf: 0.8, hals: [0.4, 0.35], ruecken: 0.5, kehle: 0, scheitel: .03, stirn: .07, bein: 1.02, beindicke: .82, nacken: 0.2 },
   schwanz: { l: 1.62, b: .95, winkel: -48, kerbe: .22 }, fluegel: { l: 1.03, spitz: .08, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .68, h: .95, b: .9, kegel: .62, oben: [52, 48, 48], unten: [96, 88, 86], spitze: [36, 32, 32], spitzeab: .72 },
   auge: { r: 1.0, iris: [44, 26, 14], ring: [60, 46, 36] }, beinfarbe: [104, 74, 58],

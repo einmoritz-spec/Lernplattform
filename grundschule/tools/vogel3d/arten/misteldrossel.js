@@ -1,9 +1,9 @@
 /* Misteldrossel: größte heimische Drossel, graubraun, sehr aufrecht, runde schwarze Flecken auf hellem Bauch, helle Schwanzecken */
 module.exports = {
   id: "misteldrossel", name: "Misteldrossel", laenge_cm: 27.5,
-  gestalt: { rumpf: [1.14, .86, .86], haltung: 28, kopf: .68, hals: [.52, .68], ruecken: .42, kehle: 1.3, scheitel: -.03, stirn: 0, bein: 1.05, beindicke: .85 },
+  gestalt: { rumpf: [1.14, .80, .81], haltung: 28, kopf: .68, hals: [.61, .80], ruecken: .42, kehle: -.45, woelbung: -.33, scheitel: -.03, stirn: 0, bein: 1.05, beindicke: .85 },
   schwanz: { l: 1.5, b: 1.12, winkel: -48 },
-  fluegel: { l: .93, spitz: .4, g: 1.33, hoch: .6, fall: -.12 },
+  fluegel: { l: .93, spitz: .4, g: 1.33, hoch: .45, fall: -.12 },
   schnabel: { l: 1.05, h: 1.35, b: 1.15, bogen: .10, oben: [72, 62, 52], unten: [176, 150, 106] },
   auge: { r: .92, iris: [36, 24, 16], ring: [214, 204, 180] }, beinfarbe: [198, 164, 126],
   farben: { kopf: [162, 152, 130], ruecken: [134, 121, 99], schulter: [132, 119, 97], buerzel: [142, 130, 106], oberschwanz: [132, 121, 101], brust: [232, 219, 192], bauch: [240, 236, 224], flanke: [228, 216, 190], steiss: [238, 234, 222], kehle: [240, 236, 224], kinn: [240, 236, 224], halsseite: [134, 124, 105], nacken: [128, 119, 102], scheitel: [122, 113, 97], stirn: [130, 121, 104], zuegel: [204, 196, 176], ueberauge: [186, 176, 154], augenstrich: [138, 128, 110], ohr: [176, 166, 144], wange: [212, 204, 184], bart: [150, 138, 118] },

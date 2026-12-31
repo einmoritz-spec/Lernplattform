@@ -2,7 +2,7 @@
 const ROHR = require("../rohr.js"), D = [94, 76, 54], S = [170, 140, 92], K = [58, 46, 34];
 module.exports = {
   id: "schilfrohrsaenger", name: "Schilfrohrsänger", laenge_cm: 12.5,
-  gestalt: { nacken: .45, rumpf: [1.08, .80, .83], haltung: 12, kopf: .86, hals: [.22, .20], ruecken: .5, kehle: .5, scheitel: -.06, stirn: -.12, bein: 1.18, beindicke: .9, zehe: 1.15, kralle: 1.2 },
+  gestalt: { nacken: .1, rumpf: [1.14, .73, .77], haltung: 7, kopf: .88, hals: [.36, .26], ruecken: .4, kehle: .15, scheitel: -.06, stirn: -.12, bein: 1.18, beindicke: .9, zehe: 1.15, kralle: 1.2, woelbung: -.2 },
   schwanz: { l: 1.28, b: .92, winkel: -46, stufe: .4 }, fluegel: { l: 1.06, hoch: .45, fall: -.12, g: 1.16, spitz: .08 },
   schnabel: { l: .98, h: .9, b: .9, oben: [54, 46, 42], unten: [176, 136, 106], rand: [150, 116, 92], spitze: [52, 42, 36], spitzeab: .62 },
   auge: { r: 1.0, iris: [54, 36, 22], ring: [120, 98, 68], lid: [184, 164, 126] }, beinfarbe: [126, 108, 90], krallen: [80, 66, 54],

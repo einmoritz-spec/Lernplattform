@@ -4,7 +4,7 @@ const GR = [132, 131, 128], BR = [140, 118, 94], DU = [54, 43, 36], RO = [134, 9
 const strich = (farbe, staerke, abstand, gross) => ({ art: "strich", farbe, staerke, abstand, gross });
 module.exports = {
   id: "alpenbraunelle", name: "Alpenbraunelle", laenge_cm: 17, unruhe: 1.1,
-  gestalt: { rumpf: [1.15, .84, .87], haltung: 17, kopf: .75, hals: [.34, .26], ruecken: .45, kehle: .35, nacken: .7, scheitel: -.04, stirn: -.02, bein: 1.0, beindicke: .95 },
+  gestalt: { woelbung: -.28, rumpf: [1.15, .78, .82], haltung: 17, kopf: .82, hals: [.38, .30], ruecken: .45, kehle: .25, nacken: .35, scheitel: -.04, stirn: -.02, bein: 1.0, beindicke: .95 },
   schwanz: { l: 1.28, b: 1.1, winkel: -42, kerbe: .14 }, fluegel: { l: 1.2, spitz: .25, hoch: .55, fall: -.12, g: 1.25 },
   schnabel: { l: .94, h: 1.0, b: .95, bogen: .05, oben: [58, 50, 46], unten: [226, 184, 52], rand: [222, 182, 56], spitze: [46, 40, 38], spitzeab: .58 },
   auge: { r: .92, iris: [96, 44, 28], ring: [96, 90, 84] }, beinfarbe: [128, 94, 80], krallen: [84, 62, 50],

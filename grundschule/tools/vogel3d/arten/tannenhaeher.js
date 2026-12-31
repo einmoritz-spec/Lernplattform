@@ -4,7 +4,7 @@ const tr = (abstand, gross, staerke = 1) => ({ art: "tropfen", farbe: W, staerke
 const fein = { art: "strich", farbe: W, staerke: .9, abstand: .15, gross: .95 };
 module.exports = {
   id: "tannenhaeher", name: "Tannenhäher", laenge_cm: 33,
-  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.14, .86, .87], haltung: 12, kopf: .78, hals: [.5, .55], nacken: 0, scheitel: -.08, stirn: -.08, bein: 1.05, beindicke: 1.25, borsten: 0 },
+  gestalt: { woelbung: -.28, ruecken: .3, kehle: 0, rumpf: [1.17, .74, .78], haltung: 9, kopf: .77, hals: [.7, .58], nacken: 0, scheitel: -.08, stirn: -.08, bein: 1.05, beindicke: 1.25, borsten: 0 },
   schwanz: { l: 1.25, b: 1.3, winkel: -53, stufe: .16 },
   fluegel: { l: 1.3, spitz: .2, hoch: .47, fall: -.12, g: 1.42, breit: .76 },
   schnabel: { l: 1.6, h: 1.85, b: 1.2, kegel: .15, bogen: .08, oben: [40, 40, 44], unten: [48, 46, 50] },

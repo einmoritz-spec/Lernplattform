@@ -3,7 +3,7 @@
 const D = [82, 80, 62], S = [150, 154, 58], GR = [130, 126, 100], W = [234, 235, 230], BU = [170, 172, 62];
 module.exports = {
   id: "berglaubsaenger", name: "Berglaubsänger", laenge_cm: 11,
-  gestalt: { nacken: .45, rumpf: [1.08, .84, .86], haltung: 15, kopf: .86, hals: [.24, .20], ruecken: .5, kehle: .2, scheitel: .03, stirn: .03, bein: 1.04, beindicke: .7 },
+  gestalt: { nacken: .05, rumpf: [1.13, .75, .8], haltung: 8, kopf: .87, hals: [.38, .28], ruecken: .4, kehle: 0, scheitel: .03, stirn: .03, bein: 1.04, beindicke: .7, woelbung: -.2 },
   schwanz: { l: 1.12, b: .88, winkel: -44, kerbe: .18 }, fluegel: { l: 1.12, spitz: .22, hoch: .42, fall: -.12, g: 1.14 },
   schnabel: { l: .74, h: .78, b: .84, oben: [116, 92, 72], unten: [214, 162, 118], spitze: [98, 78, 62], spitzeab: .75 },
   auge: { r: 1.08, iris: [34, 22, 14], ring: [222, 218, 200], lid: [186, 180, 150] }, beinfarbe: [104, 84, 68], krallen: [100, 80, 64],

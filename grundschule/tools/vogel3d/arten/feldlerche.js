@@ -3,7 +3,7 @@ const W = [238, 232, 218], B = [226, 208, 176], S = [72, 52, 37];
 const strich = (farbe, staerke, abstand, gross) => ({ art: "strich", farbe, staerke, abstand, gross });
 module.exports = {
   id: "feldlerche", name: "Feldlerche", laenge_cm: 17,
-  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.16, .84, .86], haltung: 12, kopf: .76, hals: [.42, .6], nacken: 0, scheitel: .03, stirn: 0, haube: .34, haubeauf: .75, bein: 1.08, beindicke: .9, kralle: 2.3 },
+  gestalt: { ruecken: .3, kehle: 0, rumpf: [1.2, .72, .76], haltung: 12, kopf: .77, hals: [.42, .6], nacken: 0, scheitel: .03, stirn: 0, haube: .34, haubeauf: .75, bein: 1.08, beindicke: .9, kralle: 2.3, woelbung: -.28 },
   schwanz: { l: 1.48, b: 1.08, winkel: -53, kerbe: .15 }, fluegel: { l: 1.26, spitz: .05, hoch: .42, fall: -.08, g: 1.42, breit: .86 },
   schnabel: { l: .92, h: 1.3, b: 1.1, kegel: .42, bogen: .12, oben: [98, 80, 66], unten: [196, 166, 130] },
   auge: { r: .95, iris: [42, 26, 16], ring: [212, 194, 164] }, beinfarbe: [176, 146, 124],

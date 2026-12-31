@@ -3,7 +3,7 @@ const W = [238, 236, 230], S = [40, 38, 42], BL = { c: [62, 152, 222], quer: 1, 
 const strich = { art: "strich", farbe: [34, 28, 28], staerke: .95, abstand: .15, gross: 1.15 };
 module.exports = {
   id: "eichelhaeher", name: "Eichelhäher", laenge_cm: 34,
-  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.14, .86, .87], haltung: 13, kopf: .8, hals: [.42, .5], nacken: 0, scheitel: .08, stirn: .04, haube: .06, bein: 1.05, beindicke: 1.15, borsten: 0 },
+  gestalt: { woelbung: -.28, ruecken: .3, kehle: 0, rumpf: [1.17, .74, .78], haltung: 10, kopf: .8, hals: [.65, .55], nacken: 0, scheitel: .08, stirn: .04, haube: .06, bein: 1.05, beindicke: 1.15, borsten: 0 },
   schwanz: { l: 1.65, b: 1.25, winkel: -52, stufe: .16 },
   fluegel: { l: 1.2, g: 1.44, hoch: .47, fall: -.12, breit: .92 },
   schnabel: { l: 1, h: 1.75, b: 1.25, kegel: .2, bogen: .2, haken: .12, oben: [50, 46, 46], unten: [66, 58, 56] },

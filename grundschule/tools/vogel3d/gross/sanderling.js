@@ -1,7 +1,7 @@
 /* Sanderling: rennt vor den Wellen her. Im Winter fast weiß mit schwarzem Flügelbug, im Sommer rostbraun gescheckt mit weißem Bauch */
 const wat = require("./_watvoegel");
 module.exports = (alt, kleid, X) => { const winter = kleid === "winter", ws = "#f3f1ee", ws2 = "#faf8f6", g = winter ? "#b9bbbc" : "#4a2f1d", g2 = winter ? "#c6c8c8" : "#5e3d25", rand = winter ? { muster: ["#8d9092", 1, .08], saum: ["#ecebe8", .10] } : { muster: ["#1d140e", 4, .32], saum: ["#c98a50", .14] };
-  return wat(alt, X, "sanderling", { art: "laeufer", schnabel: () => "#19191a", bein: "#1f1f21", auge: "#120c09", augeR: .17, schnabelDick: .22, schlag: 5.6, pickZiel: 0, wesen: { schrittdauer: .085, schritt: .85, picktempo: 3, gewichte: { schreiten: 7, picken: 4, lauern: 0, schauen: 2 } },
+  return wat(alt, X, "sanderling", { art: "laeufer", flanke: .03, schnabel: () => "#19191a", bein: "#1f1f21", auge: "#120c09", augeR: .17, schnabelDick: .22, schlag: 5.6, pickZiel: 0, wesen: { schrittdauer: .085, schritt: .85, picktempo: 3, gewichte: { schreiten: 7, picken: 4, lauern: 0, schauen: 2 } },
     zonen: ({ feld }) => [
       ...(winter ? [[p => p.s > .74 && p.ky > .55 && p.kx < .6, "#d3d3d1", "#dededc", { muster: ["#a7a9aa", 1, .12] }]] : [[p => p.s > .8 && p.kx > -.05 && p.ky > -1.2 && p.ky < -.62 && p.kx > .1, "#e6d8c6", "#efe4d5"], [p => p.s > .56 || p.X > 560 && p.Y < 370, "#b5703d", "#c98a58", p => ({ l: .62, ...(p.w > .45 ? { muster: ["#3a2416", 4, .13] } : {}), saum: ["#dfb78f", .07] })]]),
       [feld([[600, 215], [598, 262], [560, 300], [500, 370], [400, 378], [250, 335], [120, 330], [120, 200], [400, 180]]), g, g2, rand], [1, ws, ws2]],

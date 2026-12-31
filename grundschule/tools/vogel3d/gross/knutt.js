@@ -1,7 +1,7 @@
 /* Knutt im Schlichtkleid: plump, kurzer Hals, grau mit feinen hellen Säumen, stochert im Trupp */
 const wat = require("./_watvoegel");
 module.exports = (alt, kleid, X) => { const m = kleid === "pracht", a = m ? "#3a2c23" : "#85837d", b = m ? "#4d3828" : "#94928b", ro = "#ad5a34", ro2 = "#bd6a40", rand = m ? { saum: ["#cdbfa8", .10] } : { muster: ["#5c5a56", 5, .72], saum: ["#d0cdc6", .10] }, ws = "#ebe9e4", ws2 = "#f4f2ee";
-  return wat(alt, X, "knutt", { art: "laeufer", breit: 1.08, schnabel: () => "#232323", bein: "#74755c", auge: "#1c110b", augeR: .16, schnabelDick: .17, schlag: 5, wesen: { schrittdauer: .2 },
+  return wat(alt, X, "knutt", { art: "laeufer", flanke: .02, fluegelbogen: .03, schnabel: () => "#232323", bein: "#74755c", auge: "#1c110b", augeR: .16, schnabelDick: .17, schlag: 5, wesen: { schrittdauer: .2 },
     zonen: ({ feld, strich }) => m ? [
       [strich([[655, 220], [625, 208], [575, 214]], 5), "#7a4a30", "#8a5638"], [p => p.s > .74 && p.ky > .42, "#8a6242", "#9c7350", { muster: ["#33251b", 1, .28] }], [p => p.s > .74, ro, ro2],
       [feld([[555, 170], [560, 240], [545, 300], [470, 370], [340, 392], [180, 396], [180, 330], [400, 190]]), a, b, p => p.w > .55 ? { c: "#a5572f", ...rand } : { ...rand }],

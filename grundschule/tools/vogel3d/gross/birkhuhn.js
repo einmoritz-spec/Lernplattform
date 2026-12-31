@@ -7,3 +7,6 @@ module.exports = (alt, kleid, X) => nackenKurz(alt, mitMulde(alt, {
   ...(kleid === "w" ? { schwinge: fluegel(alt, (u, v, g, i, t) => g === "HS" ? "#75604c" : g === "AS" && t > .5 && t < .6 ? "#e0d8c6" : X.M("#7b583a", "#8f6b47", X.weich(.3, .9, v)), { saum: ["#b99f78", .08], muster: ["#523a29", 2, 3.4] }) } : {}),
   d3: { schlag: 6, gleiten: .45, wesen: { kopfruck: .15, radschlag: .85, flugfaecher: .1, gewichte: { lauern: 0, schreiten: 4, picken: 3, ...(kleid === "w" ? { balz: 0 } : { balz: 1.2, rufen: .6 }) } } },
 }));
+/* Nacken beim Picken: sehr kurze, ganz anliegende Federn, sonst stehen sie dort als Buckel aus Stacheln hoch */
+const rund = module.exports;
+module.exports = (alt, kleid, X) => { const o = rund(alt, kleid, X), f = o.farbe; return { ...o, farbe(p) { const r = f.call(this, p); if (!r || p.v < .1 || p.s < .42 || p.s > .86) return r; const c = r.c ? r : { c: r }; return { ...c, l: (c.l ?? 1) * .18, heb: 0 }; } }; };

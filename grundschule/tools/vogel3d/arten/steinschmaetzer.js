@@ -25,9 +25,9 @@ function kopfzeichnung(o, F) {
 }
 module.exports = {
   id: "steinschmaetzer", name: "Steinschmätzer", laenge_cm: 15.5,
-  gestalt: { rumpf: [.92, .84, .86], haltung: 30, kopf: .92, hals: [.46, .30], ruecken: .5, kehle: 1.3, bein: 1.35, beindicke: .85 },
+  gestalt: { rumpf: [.92, .84, .86], haltung: 30, kopf: .92, hals: [.53, .42], ruecken: .5, kehle: -.35, woelbung: -.32, bein: 1.35, beindicke: .85 },
   schwanz: { l: 1.12, b: 1.0, winkel: -46 },
-  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: -.12 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .40, fall: -.12 },
   schnabel: { l: 1.0, h: .95, b: .95, oben: [27, 26, 27], unten: [32, 30, 31] },
   auge: { r: .95, iris: [30, 20, 14], ring: [30, 28, 28] }, beinfarbe: [28, 27, 28],
   farben: { kopf: [222, 206, 180], ruecken: [150, 154, 160], schulter: [150, 154, 160], buerzel: [246, 245, 241], oberschwanz: [246, 245, 241], brust: [238, 212, 174], bauch: [244, 239, 229], flanke: [241, 224, 198], steiss: [245, 240, 231], kehle: [239, 218, 184], kinn: [241, 226, 199], halsseite: [226, 200, 164], nacken: [150, 154, 160], scheitel: [154, 158, 164], stirn: [226, 224, 218], zuegel: [28, 27, 28], ueberauge: [244, 243, 239], augenstrich: [28, 27, 28], ohr: [30, 28, 29], wange: [232, 210, 178], bart: [240, 220, 188] },

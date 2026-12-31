@@ -2,7 +2,7 @@
 const D = [86, 78, 56], S = [126, 118, 74];
 module.exports = {
   id: "zilpzalp", name: "Zilpzalp", laenge_cm: 11,
-  gestalt: { nacken: .35, rumpf: [1.06, .80, .82], haltung: 11, kopf: .86, hals: [.24, .22], ruecken: .55, kehle: .15, scheitel: .03, stirn: .03, bein: 1.18, beindicke: .66 },
+  gestalt: { nacken: 0, rumpf: [1.12, .73, .77], haltung: 5, kopf: .87, hals: [.38, .3], ruecken: .4, kehle: 0, scheitel: .03, stirn: .03, bein: 1.18, beindicke: .66, woelbung: -.2 },
   schwanz: { l: 1.32, b: .9, winkel: -46, kerbe: .12 }, fluegel: { l: 1.08, hoch: .4, fall: -.12, g: 1.12 },
   schnabel: { l: .7, h: .74, b: .74, oben: [46, 38, 32], unten: [88, 68, 52], spitze: [40, 34, 30], spitzeab: .6 },
   auge: { r: 1.0, iris: [34, 22, 14], ring: [96, 84, 60], lid: [160, 148, 112] }, beinfarbe: [66, 54, 46], krallen: [48, 40, 34],

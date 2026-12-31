@@ -3,7 +3,7 @@ const B = [124, 110, 96], W = [222, 215, 203], F = [90, 79, 69], S = [112, 99, 8
 const fleck = { c: [240, 236, 226], aussen: T, aussenstark: .55, basis: T, basislang: .64, spitze: T, spitzelang: .27 };
 module.exports = {
   id: "felsenschwalbe", name: "Felsenschwalbe", laenge_cm: 14.5, feder: .82,
-  gestalt: { ruecken: .3, kehle: .7, rumpf: [1.24, .77, .83], haltung: 12, kopf: .78, hals: [.26, .32], scheitel: -.26, stirn: -.24, bein: .5, beindicke: .75, nacken: 0 },
+  gestalt: { ruecken: .3, kehle: .1, rumpf: [1.27, .7, .78], haltung: 8, kopf: .74, hals: [.55, .22], scheitel: -.07, stirn: -.07, bein: .5, beindicke: .75, nacken: 0 },
   schwanz: { l: .98, b: 1.0, winkel: -50, kerbe: .14 }, fluegel: { breit: .78, l: .9, spitz: .8, hoch: .5, fall: -.2, g: 1.36 },
   schnabel: { l: .52, h: .8, b: 1.75, kegel: .1, haken: .06, oben: [32, 27, 25], unten: [58, 46, 40] },
   auge: { r: .98, iris: [40, 28, 22], ring: [66, 55, 47] }, beinfarbe: [126, 98, 88],

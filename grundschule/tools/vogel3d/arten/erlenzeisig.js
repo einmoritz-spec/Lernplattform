@@ -13,7 +13,7 @@ const gesicht = o => { if (o.Z.kopf < .3) return; const { dx, dy, auf } = o;
 };
 module.exports = {
   id: "erlenzeisig", name: "Erlenzeisig", laenge_cm: 12,
-  gestalt: { rumpf: [1.1, .84, .87], haltung: 15, kopf: 0.86, hals: [0.18, 0.24], ruecken: .55, kehle: 1.1, scheitel: .03, stirn: .06, bein: .82, beindicke: .8, nacken: 0.45 },
+  gestalt: { rumpf: [1.1, .77, .81], woelbung: -.22, haltung: 15, kopf: 0.84, hals: [0.36, 0.27], ruecken: .55, kehle: 0.1, scheitel: .03, stirn: .06, bein: .82, beindicke: .8, nacken: 0.3 },
   schwanz: { l: 1.12, b: .9, winkel: -44, kerbe: .42 }, fluegel: { l: 1.17, spitz: .25, g: 1.22, hoch: 0.5, fall: -0.12 },
   schnabel: { l: .74, h: .98, b: .88, kegel: .82, oben: [140, 116, 104], unten: [196, 168, 148], spitze: [62, 52, 48], spitzeab: .62 },
   auge: { r: .94, iris: [26, 18, 12], ring: [66, 58, 36] }, beinfarbe: [128, 98, 82],

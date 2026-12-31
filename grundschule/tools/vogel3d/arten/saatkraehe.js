@@ -2,7 +2,7 @@
 const R = require("./rabenkraehe.js"), H = [142, 132, 126], violett = o => ({ ...o, saum: o.saum && [62, 58, 84], schiller: .14 });
 module.exports = {
   ...R, id: "saatkraehe", name: "Saatkrähe", laenge_cm: 45,
-  gestalt: { ruecken: .3, kehle: .7, ...R.gestalt, rumpf: [1.25, .82, .83], kopf: .73, scheitel: .3, stirn: .2, borsten: 0 },
+  gestalt: { woelbung: -.3, ruecken: .3, ...R.gestalt, kehle: 0, rumpf: [1.25, .78, .81], kopf: .75, scheitel: .3, stirn: .25, borsten: 0, haltung: 9, hals: [.75, .72] },
   schwanz: { ...R.schwanz, stufe: .45 },
   schnabel: { l: 2.05, h: 2.2, b: 1.45, kegel: .2, bogen: .06, haken: 0, oben: [102, 97, 98], unten: [118, 110, 106], spitze: [46, 44, 50], spitzeab: .62 },
   kahl: { r: .43, c: [172, 160, 152] },

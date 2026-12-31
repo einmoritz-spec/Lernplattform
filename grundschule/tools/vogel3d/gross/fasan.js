@@ -14,3 +14,6 @@ module.exports = (alt, kleid, X) => nackenKurz(alt, mitMulde(alt, {
     }, { saum: ["#6a4128", .15] }),
   d3: { schlag: 5.5, gleiten: .3, wesen: { kopfruck: .18, gewichte: { lauern: 0, schreiten: 4, picken: 3.5 } } },
 }));
+/* Nacken beim Picken: sehr kurze, ganz anliegende Federn, sonst stehen sie dort als Buckel aus Stacheln hoch */
+const rund = module.exports;
+module.exports = (alt, kleid, X) => { const o = rund(alt, kleid, X), f = o.farbe; return { ...o, farbe(p) { const r = f.call(this, p); if (!r || p.v < .1 || p.s < .42 || p.s > .86) return r; const c = r.c ? r : { c: r }; return { ...c, l: (c.l ?? 1) * .18, heb: 0 }; } }; };

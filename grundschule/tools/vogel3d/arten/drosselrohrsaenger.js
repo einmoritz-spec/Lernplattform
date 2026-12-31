@@ -3,7 +3,7 @@ const ROHR = require("../rohr.js"), D = [106, 85, 61], S = [154, 123, 85];
 module.exports = {
   id: "drosselrohrsaenger", name: "Drosselrohrsänger", laenge_cm: 19,
   sparen: 1.35, feder: .92,
-  gestalt: { nacken: .5, rumpf: [1.16, .79, .82], haltung: 14, kopf: .79, hals: [.32, .32], ruecken: .5, kehle: .8, scheitel: -.02, stirn: -.12, haube: .05, haubeauf: .35, bein: 1.12, beindicke: 1.0, zehe: 1.1, kralle: 1.15 },
+  gestalt: { nacken: .15, rumpf: [1.22, .73, .77], haltung: 9, kopf: .83, hals: [.46, .38], ruecken: .4, kehle: .25, scheitel: -.02, stirn: -.12, haube: .05, haubeauf: .35, bein: 1.12, beindicke: 1.0, zehe: 1.1, kralle: 1.15, woelbung: -.2 },
   schwanz: { l: 1.55, b: .98, winkel: -46, stufe: .45 }, fluegel: { l: 1.08, hoch: .5, fall: -.12, g: 1.24, spitz: .16 },
   schnabel: { l: 1.24, h: 1.65, b: 1.35, bogen: .12, oben: [72, 60, 52], unten: [204, 158, 124], rand: [190, 142, 110], spitze: [64, 52, 44], spitzeab: .68 },
   auge: { r: .92, iris: [84, 58, 32], ring: [120, 98, 70], lid: [170, 150, 120] }, beinfarbe: [132, 116, 102], krallen: [88, 74, 62],

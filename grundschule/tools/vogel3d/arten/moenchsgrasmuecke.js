@@ -7,7 +7,7 @@ const kappe = (c, lid, bu) => o => { if (o.x < -.6) o.misch(bu, o.auf(2.75, 3.05
   const r = Math.hypot(dx, dy); o.misch(lid, .9 * auf(.33, .28, r) * auf(.19, .23, r) * auf(-.06, -.14, dy)); };
 module.exports = {
   id: "moenchsgrasmuecke", name: "Mönchsgrasmücke", laenge_cm: 14,
-  gestalt: { nacken: .35, rumpf: [1.12, .84, .86], haltung: 13, kopf: .83, hals: [.28, .24], ruecken: .55, kehle: .15, scheitel: .04, stirn: .03, bein: 1.04, beindicke: .85 },
+  gestalt: { nacken: 0, rumpf: [1.18, .76, .8], haltung: 7, kopf: .85, hals: [.42, .3], ruecken: .4, kehle: 0, scheitel: .04, stirn: .03, bein: 1.04, beindicke: .85, woelbung: -.2 },
   schwanz: { l: 1.35, b: .95, winkel: -48, kerbe: .05 }, fluegel: { l: 1.18, spitz: .15, hoch: .45, fall: -.12, g: 1.2 },
   schnabel: { l: .82, h: 1.08, b: 1.05, kegel: .08, oben: [70, 68, 68], unten: [134, 134, 136], spitze: [52, 50, 52], spitzeab: .65 },
   auge: { r: 1.05, iris: [52, 24, 16], ring: [86, 80, 76], lid: [150, 150, 146] }, beinfarbe: [96, 102, 110], krallen: [62, 62, 66],

@@ -17,9 +17,9 @@ function mann(o) {
 }
 module.exports = {
   id: "schwarzkehlchen", name: "Schwarzkehlchen", laenge_cm: 12.5,
-  gestalt: { rumpf: [.89, .90, .92], haltung: 29, kopf: 1.0, hals: [.42, .24], ruecken: .5, kehle: 1.3, scheitel: .04, stirn: .05, bein: 1.1, beindicke: .78 },
+  gestalt: { rumpf: [.89, .90, .92], haltung: 29, kopf: 1.0, hals: [.47, .33], ruecken: .5, kehle: -.15, woelbung: -.26, scheitel: .04, stirn: .05, bein: 1.1, beindicke: .78 },
   schwanz: { l: 1.12, b: .92, winkel: -46 },
-  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .5, fall: -.12 },
+  fluegel: { l: 1.02, spitz: .5, g: 1.24, hoch: .42, fall: -.12 },
   schnabel: { l: .82, h: .95, b: 1.0, oben: [27, 26, 27], unten: [32, 30, 31] },
   auge: { r: 1.0, iris: [30, 20, 14], ring: [28, 26, 27] }, beinfarbe: [28, 27, 28],
   farben: { kopf: [28, 27, 27], ruecken: [54, 45, 39], schulter: [54, 45, 39], buerzel: [214, 196, 172], oberschwanz: [150, 126, 102], brust: [206, 104, 54], bauch: [238, 222, 200], flanke: [220, 152, 102], steiss: [238, 224, 203], kehle: [27, 26, 27], kinn: [26, 25, 26], halsseite: [246, 245, 241], nacken: [36, 32, 30], scheitel: [30, 28, 28], stirn: [28, 27, 27], zuegel: [26, 25, 26], ueberauge: [28, 27, 27], augenstrich: [26, 25, 26], ohr: [28, 27, 27], wange: [27, 26, 27], bart: [27, 26, 27] },

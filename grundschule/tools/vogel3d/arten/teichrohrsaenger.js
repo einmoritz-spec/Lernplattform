@@ -2,7 +2,7 @@
 const ROHR = require("../rohr.js"), D = [112, 88, 60], S = [160, 126, 84];
 module.exports = {
   id: "teichrohrsaenger", name: "Teichrohrsänger", laenge_cm: 13,
-  gestalt: { nacken: .5, rumpf: [1.12, .77, .80], haltung: 12, kopf: .82, hals: [.26, .24], ruecken: .5, kehle: .5, scheitel: -.08, stirn: -.16, bein: 1.2, beindicke: .92, zehe: 1.15, kralle: 1.2 },
+  gestalt: { nacken: .1, rumpf: [1.18, .71, .75], haltung: 7, kopf: .84, hals: [.4, .3], ruecken: .4, kehle: .15, scheitel: -.08, stirn: -.16, bein: 1.2, beindicke: .92, zehe: 1.15, kralle: 1.2, woelbung: -.2 },
   schwanz: { l: 1.42, b: .92, winkel: -46, stufe: .42 }, fluegel: { l: 1.06, hoch: .45, fall: -.12, g: 1.16, spitz: .06 },
   schnabel: { l: 1.18, h: .92, b: .95, oben: [74, 60, 50], unten: [206, 150, 112], rand: [196, 140, 104], spitze: [70, 54, 44], spitzeab: .72 },
   auge: { r: .98, iris: [70, 48, 26], ring: [206, 190, 158], lid: [176, 154, 120] }, beinfarbe: [122, 104, 84], krallen: [84, 70, 56],

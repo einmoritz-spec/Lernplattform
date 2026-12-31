@@ -14,9 +14,9 @@ const halbmond = (o, w, tief, rein) => {
 const schuppen = (o, farbe, st) => { if (o.unten > .12 && o.Z.kopf < .3 && o.y < 4.1) o.m = { ...o.m, art: "saum", farbe, staerke: st * o.auf(.12, .4, o.unten) }; };
 module.exports = {
   id: "ringdrossel", name: "Ringdrossel", laenge_cm: 25.5,
-  gestalt: { rumpf: [1.15, .78, .81], haltung: 21, kopf: .70, hals: [.60, .54], ruecken: .5, kehle: 1.2, scheitel: -.04, stirn: -.05, bein: 1.18, beindicke: .92 },
+  gestalt: { rumpf: [1.15, .73, .76], haltung: 21, kopf: .70, hals: [.71, .67], ruecken: .5, kehle: -.50, woelbung: -.34, scheitel: -.04, stirn: -.05, bein: 1.18, beindicke: .92 },
   schwanz: { l: 1.6, b: 1.02, winkel: -45, stufe: .06 },
-  fluegel: { l: 1.02, spitz: .4, g: 1.35, hoch: .80, fall: -.15 },
+  fluegel: { l: 1.02, spitz: .4, g: 1.35, hoch: .62, fall: -.15 },
   schnabel: { l: 1.28, h: 1.42, b: 1.3, bogen: .12, oben: [222, 164, 48], unten: [234, 180, 60], spitze: [74, 60, 44], spitzeab: .72 },
   auge: { r: .95, iris: [40, 26, 18], ring: [74, 68, 62] }, beinfarbe: [92, 72, 58],
   farben: { kopf: [36, 34, 35], ruecken: [43, 41, 42], schulter: [43, 41, 42], buerzel: [43, 41, 42], oberschwanz: [36, 34, 35], brust: [38, 36, 37], bauch: [48, 45, 45], flanke: [43, 41, 41], steiss: [52, 49, 49], hose: [58, 54, 53], kehle: [38, 36, 37], halsseite: [38, 36, 37], nacken: [38, 36, 37], scheitel: [35, 33, 34], zuegel: [24, 23, 24], ohr: [40, 38, 38], wange: [38, 36, 37] },

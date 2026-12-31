@@ -9,7 +9,7 @@ const gesicht = rosa => o => { let kinn = 0; const { dx, dy, auf } = o, r = (o.z
   const b = Math.hypot((o.x - 2.15) / 1.0, (o.y - 3.95) / .95) + (o.rauschen(3.4) - .5) * .5, w = auf(1.25, .7, b) * auf(.2, .55, o.unten) * rosa; o.misch([204 + 30 * (o.zufall - .5), 112, 114], w * .8); o.misch([38, 32, 30], kinn); weg(Math.max(w, kinn)); };
 module.exports = {
   ...E, id: "alpenbirkenzeisig", name: "Alpenbirkenzeisig", laenge_cm: 12, kleider: undefined,
-  gestalt: { ...E.gestalt, rumpf: [1.1, .87, .9], kopf: .85, stirn: .08 }, schwanz: { l: 1.24, b: .92, winkel: -45, kerbe: .45 },
+  gestalt: { ...E.gestalt, rumpf: [1.1, .77, .82], kopf: 0.83, stirn: .08, hals: [0.36, 0.27], kehle: 0.1, nacken: 0.3 }, schwanz: { l: 1.24, b: .92, winkel: -45, kerbe: .45 },
   schnabel: { l: .62, h: .92, b: .86, kegel: .85, oben: [206, 172, 84], unten: [226, 194, 104], spitze: [74, 60, 50], spitzeab: .62 }, beinfarbe: [62, 50, 46],
   farben: { ruecken: BR, schulter: BR, buerzel: [168, 136, 104], oberschwanz: [112, 88, 68], bauch: W, brust: [214, 188, 160], flanke: [206, 180, 148], steiss: W, hose: [196, 178, 154], nacken: [146, 114, 84], halsseite: [172, 140, 108], kopf: [154, 122, 92], scheitel: [136, 106, 78], stirn: [140, 108, 80], kehle: [200, 172, 142], wange: [164, 132, 102], ohr: [148, 116, 86], zuegel: [96, 74, 58], ring: [176, 148, 118] },
   muster: { ruecken: st([58, 42, 30], .9, .22), schulter: st([58, 42, 30], .85, .22), buerzel: st([92, 66, 46], .5, .26), flanke: st([74, 54, 40], .85, .24, 1.1), nacken: st([70, 52, 38], .7, .2), scheitel: st([64, 46, 34], .7, .16, .9), halsseite: st([92, 68, 50], .5, .22), wange: st([100, 76, 56], .35, .2, .85), brust: false, bauch: false, kopf: false, kehle: false, steiss: false },

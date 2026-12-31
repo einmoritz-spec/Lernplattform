@@ -8,7 +8,7 @@ const gesicht = (gelb, grau, k) => o => { const { dx, dy, auf } = o, r = (o.raus
   const s = auf(1.2, .75, Math.hypot((o.x - 1.35) / .9, (o.y - 4.25) / .75) + r) * auf(.75, 1.25, Math.abs(o.z)); o.misch(grau, s * .85); };
 module.exports = {
   ...E, id: "zitronenzeisig", name: "Zitronenzeisig", laenge_cm: 12.3, kleider: undefined,
-  gestalt: { ...E.gestalt, rumpf: [1.1, .85, .88], kopf: .85 }, schwanz: { l: 1.24, b: .9, winkel: -45, kerbe: .4 },
+  gestalt: { ...E.gestalt, rumpf: [1.1, .75, .80], kopf: 0.83, hals: [0.36, 0.27], kehle: 0.1, nacken: 0.3 }, schwanz: { l: 1.24, b: .9, winkel: -45, kerbe: .4 },
   schnabel: { ...E.schnabel, l: .70, h: 1.02, oben: [116, 104, 98], unten: [170, 150, 136], spitze: [58, 50, 46] },
   farben: { ruecken: [140, 142, 74], schulter: [138, 142, 70], buerzel: [204, 200, 72], oberschwanz: [150, 152, 78], bauch: [230, 214, 92], brust: Y, flanke: [208, 194, 74], steiss: [236, 230, 168], hose: [200, 190, 110], nacken: GR, halsseite: GR, kopf: [196, 188, 88], scheitel: [172, 170, 108], stirn: [222, 200, 48], kehle: [230, 210, 48], wange: [214, 198, 62], ohr: GR, zuegel: [168, 158, 74], ring: [222, 206, 80] },
   muster: { ruecken: st([84, 84, 48], .45, .26), schulter: st([84, 84, 48], .35, .28), flanke: false, bauch: false, brust: false, kopf: false, kehle: false, nacken: false, halsseite: false, steiss: false },

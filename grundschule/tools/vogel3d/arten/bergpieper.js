@@ -15,7 +15,7 @@ const gesicht = (o, streif, ohr, bart) => {
 };
 module.exports = {
   id: "bergpieper", name: "Bergpieper", laenge_cm: 16.5, unruhe: 1,
-  gestalt: { rumpf: [1.17, .79, .81], haltung: 18, kopf: .75, hals: [.30, .34], ruecken: .4, nacken: .85, kehle: .2, scheitel: -.02, bein: 1.12, beindicke: .78, zehe: 1.12, kralle: 1.7 },
+  gestalt: { rumpf: [1.2, .72, .76], haltung: 12, kopf: .79, hals: [.4, .38], ruecken: .4, nacken: .2, kehle: 0, scheitel: -.02, bein: 1.12, beindicke: .78, zehe: 1.12, kralle: 1.7, woelbung: -.2 },
   schwanz: { l: 1.5, b: .88, winkel: -39, kerbe: .14 }, fluegel: { l: 1.2, spitz: .08, hoch: .55, fall: -.12, g: 1.2 },
   schnabel: { l: 1.0, h: .82, b: .82, oben: [44, 38, 36], unten: [92, 74, 60], spitze: [36, 32, 30], spitzeab: .45 },
   auge: { r: .95, iris: [36, 24, 16], ring: [190, 182, 168] }, beinfarbe: [66, 52, 46], krallen: [48, 40, 36],

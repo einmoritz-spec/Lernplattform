@@ -81,7 +81,8 @@ Größere Singvögel brauchen einen kleinen, abgesetzten Kopf, sonst wirken sie 
 ## Rückenlinie
 
 - Hängt der Schwanz (`winkel` unter 0), legt `form.js` den Rücken als feste Linie an: gerade vom Hinterkopf bis zum Schwanzansatz. Bis zu ihr wird aufgefüllt, darüber abgeschnitten. Buckel, Kerbe oder Bürzelstufe können so nicht entstehen. Unten läuft der Bauch ebenso flach in den Schwanz.
-- `gestalt.woelbung` (Vorgabe -.05, in cm der Vorlage) wölbt die Linie nach außen (+) oder innen (-). `ruecken` und `nacken` wirken dadurch kaum noch.
+- `gestalt.woelbung` (Vorgabe -.05, in cm der Vorlage) wölbt die Linie nach außen (+) oder innen (-). `ruecken` und `nacken` wirken dadurch kaum noch. Der Hals wird sichtbar mit -.2 bis -.34 und `kehle` um 0. Ohne das wirkt der Vogel dick und halslos.
+- Putzen der Singvögel: Stellen in `PUTZ` (`js/vogel3d-leben.js`), je Mal zwei oder drei verschiedene. `plust` dabei klein halten (um .1), sonst stellt sich bei allen derselbe Federbuckel auf.
 - `haltung` über 12 wird gestaucht (30 wird zu 20), sonst steht der Rücken fast senkrecht.
 - Zaunkönig (Schwanz gestelzt) bleibt unberührt, die Wasseramsel fast.
 - Mit `umriss.js` und einem Profilfoto prüfen.

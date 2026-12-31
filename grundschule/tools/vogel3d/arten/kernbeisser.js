@@ -2,7 +2,7 @@
 const KO = [178, 108, 50], GR = [166, 158, 154], UN = [190, 144, 124], RB = [80, 46, 32], SW = [28, 30, 44], W = [238, 234, 226], SZ = [24, 20, 20];
 module.exports = {
   id: "kernbeisser", name: "Kernbeißer", laenge_cm: 17.5,
-  gestalt: { rumpf: [1.14, .95, 1.0], haltung: 17, kopf: .98, hals: [0.16, 0.18], ruecken: 0.5, kehle: 1.1, nacken: 0.45, scheitel: -.02, stirn: .08, bein: .92, beindicke: 1.1 },
+  gestalt: { rumpf: [1.18, 0.88, 0.93], haltung: 17, kopf: 0.93, hals: [0.37, 0.28], ruecken: 0.5, kehle: 0.1, nacken: 0.25, scheitel: -.02, stirn: .08, bein: .92, beindicke: 1.1 },
   schwanz: { l: .96, b: 1.02, winkel: -47, kerbe: .18 }, fluegel: { l: 1.11, spitz: .2, g: 1.2, hoch: 0.45, fall: -0.1 },
   schnabel: { l: 1.02, h: 2.05, b: 1.95, kegel: .95, oben: [104, 124, 142], unten: [124, 144, 160], rand: [78, 90, 104], spitze: [52, 62, 74], spitzeab: .72 },
   auge: { r: .95, iris: [146, 80, 66], ring: [60, 40, 34] }, beinfarbe: [188, 134, 120], krallen: [96, 74, 64],

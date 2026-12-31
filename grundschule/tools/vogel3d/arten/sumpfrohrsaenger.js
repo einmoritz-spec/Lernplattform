@@ -2,7 +2,7 @@
 const D = [88, 78, 58], S = [128, 116, 86], WEISS = [238, 232, 214];
 module.exports = {
   id: "sumpfrohrsaenger", name: "Sumpfrohrsänger", laenge_cm: 14,
-  gestalt: { nacken: .5, rumpf: [1.14, .82, .82], haltung: 15, kopf: .82, hals: [.28, .22], ruecken: .5, kehle: .2, scheitel: .0, stirn: -.12, bein: 1.1, beindicke: .85 },
+  gestalt: { nacken: .1, rumpf: [1.18, .75, .77], haltung: 9, kopf: .84, hals: [.4, .28], ruecken: .4, kehle: 0, scheitel: .0, stirn: -.12, bein: 1.1, beindicke: .85, woelbung: -.2 },
   schwanz: { l: 1.36, b: 1.0, winkel: -48, stufe: .35 }, fluegel: { l: 1.16, spitz: .28, hoch: .45, fall: -.12, g: 1.16 },
   schnabel: { l: 1.08, h: .96, b: 1.05, oben: [88, 74, 58], unten: [206, 158, 112], spitze: [84, 68, 54], spitzeab: .8, rand: [220, 160, 100] },
   auge: { r: 1.02, iris: [70, 50, 32], ring: [212, 202, 176], lid: [170, 158, 128] }, beinfarbe: [186, 146, 108], krallen: [150, 118, 86],
