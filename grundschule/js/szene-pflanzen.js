@@ -212,5 +212,7 @@ async function portraet(ziel, id, stufe = "bluete") {
 }
 window.Sammlung?.quelle?.("pflanze", { ART, treffer, portraet });
 if (window.StartVorab?.mit?.("blumen")) verzeichnis().catch(() => { });
-return { ART, geladen, vorab, hole, einzeln, stufe, gross, lage3d, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.filter(p => p.bild).map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
+/* Hohe Stauden und Farne auf der Fläche, um die Tiere herumlaufen. Steht schon vor dem Malen fest */
+const hohe = s => setzen(s).filter(p => p.weit && p.h > 26 * klemm(s.s, .7, 1.25) && p.t.a.h > 60).map(p => ({ x: p.x, y: p.y, h: p.h }));
+return { ART, hohe, geladen, vorab, hole, einzeln, stufe, gross, lage3d, bauen, bild, klick, treffer, weg, portraet, plan, PLATZ, stand: () => key, liste: () => wuchs.filter(p => p.bild).map(p => ({ id: p.t.id, x: Math.round(p.x), y: Math.round(p.y), h: Math.round(p.hoehe), ...p.z, auf: p.auf })) };
 })();

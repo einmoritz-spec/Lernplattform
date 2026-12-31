@@ -191,5 +191,65 @@ function bild(c, t, st, B) {
 const weg = () => { strahl = nebel = null; };
 /* Höhe eines Dings in Metern über seinem Fuß, so wie es auf dem Blatt steht */
 const anker = id => { const f = blatt?.f[id]; return f && f[5] / f[6]; };
-return { NAH, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
+
+/* ---------- Wege der Tiere ---------- */
+/* Gerechnet wird in der Bodenebene: quer in Bildpunkten, in die Tiefe TIEF je Bildpunkt */
+const TIEF = 4, BREIT = { farn: .75, farn2: .9, busch: .8, hasel: .5, fichte3: .3, stein1: .85, stein2: .9, stubben: .9, liegend: 2.6 };
+let feldvon = null, zuletztWeg = {};
+/* Alles, was auf der Lichtung im Weg steht: Farne, Büsche, Steine, Stämme, der Tümpel. b: halbe Breite am Boden, t: halbe Tiefe in Bildpunkten */
+function hindernisse(st) {
+  if (feldvon?.st === st.lichtung) return feldvon.H; const W = st.lichtung, T = st.teich, H = [{ x: T.x, y: T.y, b: T.rx * 1.03, t: T.ry * 1.05, teich: 1 }], dazu = (o, b, k = .28) => H.push({ x: o.x, y: o.y, b, t: Math.max(2 * st.s, b * k) });
+  for (const b of [...W.mitte, ...W.nah]) dazu(b, b.h * (BREIT[b.id] || .035)); for (const s of ["hinten", "vorn"]) for (const [id, a, r, h] of DINGE[s]) { if (st.held && id === "hasel") continue; const [x, y] = amUfer(st, a, r); dazu({ x, y }, h * T.m * BREIT[id]); }
+  for (const p of window.SzPflanzen?.hohe?.(st) || []) dazu(p, p.h * .32); feldvon = { st: W, H, K: new Map() }; return H;
+}
+/* Abstand zum Hindernis: unter 1 stünde ein Tier der Länge l darin */
+const drin = (h, x, y, l) => Math.hypot((x - h.x) / (h.b + l * .30), (y - h.y) / (h.t + l * .045 + 1));
+/* Der nächste freie Platz neben Farn, Stein und Wasser */
+function frei(st, x, y, l) { for (let n = 0; n < 6; n++) { const h = hindernisse(st).find(h => drin(h, x, y, l) < 1); if (!h) break; const q = Math.max(.05, drin(h, x, y, l)), dx = (x - h.x) || 1, dy = y - h.y; /* lieber nach vorn oder zur Seite heraus als dahinter */ x = h.x + dx / q * 1.04; y = h.y + dy / q * 1.04; }
+  const gut = (x, y) => y > st.lichtung.kante(x) + 2 && y < st.boden(x) - 5 * st.s && !hindernisse(st).some(h => drin(h, x, y, l) < 1); if (gut(x, y)) return [x, y];
+  /* zwischen zwei Farnen eingeklemmt oder aus der Lichtung geschoben: in wachsenden Ringen suchen */
+  for (let d = 8; d < st.breit * .5; d += 8) for (let i = 0; i < 16; i++) { const a = (i & 1 ? -1 : 1) * (i + 1 >> 1) * Math.PI / 8 + (x < st.breit / 2 ? 0 : Math.PI), u = klemm(x + Math.cos(a) * d, st.breit * .1, st.breit * .9), v = y + Math.sin(a) * d / TIEF; if (gut(u, v)) return [u, v]; } return [x, y]; }
+/* Weg von a nach b: sucht sich einen Bogen um alles herum und schlendert dabei, saat bestimmt, wo entlang. l(y): Länge des Tiers in Bildpunkten, blick: Richtung am Anfang (Bogenmaß, 0 rechts, π/2 zu uns).
+   Liefert Punkte { x, y, phi } in gleichen Abständen der Bodenebene, eng: engster Bogen in Tierlängen */
+function pfad(st, a, b, l, saat, blick) {
+  const B = st.breit, D = st.hoch - st.wl, w = wuerfel(saat), lm = l((a[1] + b[1]) / 2), H = hindernisse(st).map(h => ({ ...h, k: Math.min(1, drin(h, ...a, l(a[1])) * .96, drin(h, ...b, l(b[1])) * .96) })), Z = H.filter(h => h.k > .05), innen = (x, y) => { const L = l(y); let d = 9; for (const h of Z) { if (Math.abs(x - h.x) > (h.b + L * .3) * 1.4 || Math.abs(y - h.y) > (h.t + L * .045 + 1) * 1.4) continue; const q = drin(h, x, y, L) / h.k; if (q < d) d = q; } return d; };
+  const weit = Math.hypot(b[0] - a[0], (b[1] - a[1]) * TIEF), gerade = () => { const n = Math.ceil(weit / 10); for (let i = 1; i < n; i++) if (innen(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n) < 1) return false; return true; }; let P = [a, b]; const kennung = [a, b, saat].join(), alt = zuletztWeg.k === kennung ? zuletztWeg.P : null;
+  if (!alt && (weit > lm * 2.2 || !gerade())) {
+    /* Raster über der Lichtung, billigster Weg. Hügel im Preis machen jeden Weg anders */
+    const c = Math.max(11, B / 72), x0 = Math.min(-c, a[0], b[0]) - c, nx = Math.ceil((Math.max(B + c, a[0], b[0]) + c - x0) / c) + 1, y0 = st.wl, ny = Math.ceil(D * .92 * TIEF / c) + 1, X = i => x0 + i * c, Y = j => y0 + j * c / TIEF, zu = p => [klemm(Math.round((p[0] - x0) / c), 0, nx - 1), klemm(Math.round((p[1] - y0) * TIEF / c), 0, ny - 1)];
+    const ph = Array.from({ length: 9 }, () => w() * 6.28), f = .7 + .5 * w(), preis = new Float32Array(nx * ny), berg = (x, z) => { x *= f / lm; z *= f / lm; return .5 + .5 * Math.sin(x * .9 + ph[0] + Math.sin(z * .5 + ph[1])) * Math.sin(z * .8 + ph[2] + Math.sin(x * .6 + ph[3])); };
+    const kosten = k => { if (preis[k]) return preis[k]; const x = X(k % nx), y = Y(Math.floor(k / nx)), q = innen(x, y), ka = st.lichtung.kante(x) + D * .015, bo = st.boden(x) - 9 * st.s; return preis[k] = 1 + 2.6 * berg(x, y * TIEF) + (q < 1 ? 40 + 160 * (1 - q) : q < 1.35 ? 2.5 : 0) + (y < ka ? 14 : 0) + (y > bo ? 40 : 0); };
+    const [ax, ay] = zu(a), [bx, by] = zu(b), S = ay * nx + ax, E = by * nx + bx, G = new Float32Array(nx * ny).fill(1e9), von = new Int32Array(nx * ny).fill(-1), Q = [[0, S]], rein = (p, k) => { let i = Q.length; Q.push(null); while (i) { const o = i - 1 >> 1; if (Q[o][0] <= p) break; Q[i] = Q[o]; i = o; } Q[i] = [p, k]; }, raus = () => { const t = Q[0], e = Q.pop(); if (Q.length) { let i = 0; for (;;) { let k = 2 * i + 1; if (k >= Q.length) break; if (k + 1 < Q.length && Q[k + 1][0] < Q[k][0]) k++; if (Q[k][0] >= e[0]) break; Q[i] = Q[k]; i = k; } Q[i] = e; } return t; };
+    G[S] = 0; while (Q.length) { const [p, k] = raus(); if (k === E) break; const i = k % nx, j = (k - i) / nx, g = G[k]; if (p > g + Math.hypot(i - bx, j - by) * 1.001 + .01) continue; for (let u = -1; u < 2; u++) for (let v = -1; v < 2; v++) { const I = i + u, J = j + v; if (!u && !v || I < 0 || J < 0 || I >= nx || J >= ny) continue; const n = J * nx + I, s = g + (u && v ? 1.414 : 1) * (kosten(n) + kosten(k)) / 2; if (s < G[n]) { G[n] = s; von[n] = k; rein(s + Math.hypot(I - bx, J - by), n); } } }
+    const L = []; for (let k = von[E]; k >= 0 && k !== S; k = von[k]) L.push([X(k % nx), Y(Math.floor(k / nx))]); P = [a, ...L.reverse(), b];
+  }
+  /* gleichmäßig teilen, weich ziehen, aus den Hindernissen schieben */
+  const teile = (P, h) => { const O = [P[0]]; let rest = h; for (let i = 1; i < P.length; i++) { let [x, y] = P[i - 1]; const [u, v] = P[i]; let d = Math.hypot(u - x, (v - y) * TIEF); while (d >= rest) { const q = rest / d; x += (u - x) * q; y += (v - y) * q; O.push([x, y]); d -= rest; rest = h; } rest -= d; } const e = P.at(-1), z = O.at(-1); if (O.length > 1 && Math.hypot(e[0] - z[0], (e[1] - z[1]) * TIEF) < h * .5) O.pop(); O.push(e); return O; };
+  const h = Math.max(3, lm * .07); P = teile(P, h); const zieh = n => { for (let k = 0; k < n; k++) { let v = P[0]; for (let i = 1; i < P.length - 1; i++) { const p = P[i], q = [(v[0] + 2 * p[0] + P[i + 1][0]) / 4, (v[1] + 2 * p[1] + P[i + 1][1]) / 4]; v = p; P[i] = q; } } }, schieb = (v = 1) => { for (let i = 1; i < P.length - 1; i++) { const [x, y] = P[i], L = l(y) * v; for (const o of Z) { const q = drin(o, x, y, L) / o.k; if (q < 1) P[i] = [o.x + (P[i][0] - o.x) / Math.max(q, .1), o.y + (P[i][1] - o.y) / Math.max(q, .1)]; } } };
+  if (alt) P = alt; else { zieh(90); for (let i = 0; i < 4; i++) { schieb(); zieh(8); } P = teile(P, h); zuletztWeg = { k: kennung, P }; }
+  /* Das Tier folgt dem Weg wie an einer kurzen Leine und dreht sich dabei nur so schnell, wie es ein Körper seiner Länge kann */
+  const O = [], n = P.length, vor = Math.max(2, Math.round(lm * .55 / h)); let [x, y] = a, phi = blick ?? Math.atan2((P[Math.min(n - 1, vor)][1] - y) * TIEF, P[Math.min(n - 1, vor)][0] - x), i = 0, dr = 0; O.push({ x, y, phi });
+  for (let k = 0; k < n * 2 + 60; k++) { while (i < n - 1 && Math.hypot(P[i][0] - x, (P[i][1] - y) * TIEF) < vor * h) i++; const [u, v] = P[i], d = Math.hypot(b[0] - x, (b[1] - y) * TIEF); if (i === n - 1 && d < h * 1.2) break; const rund = z => z - 6.28318 * Math.round(z / 6.28318), e = rund(Math.atan2((v - y) * TIEF, u - x) - phi), max = h / l(y) / .42; if (i === n - 1 && d < lm * .8 && Math.abs(e) > 1.3) break; dr += (klemm(e * .30, -max, max) - dr) * .35; phi += dr; x += Math.cos(phi) * h; y += Math.sin(phi) * h / TIEF; O.push({ x, y, phi }); }
+  /* genau ankommen: Der kleine Rest verteilt sich über das letzte Stück */
+  const z = O.at(-1), ex = b[0] - z.x, ey = b[1] - z.y, m = Math.min(O.length - 1, Math.ceil(lm * 2.5 / h)); for (let k = 0; k < m; k++) { const q = 1 - k / m, g = q * q * (3 - 2 * q), p = O[O.length - 1 - k]; p.x += ex * g; p.y += ey * g; }
+  /* Hat es in der Kurve doch etwas gestreift, rückt der Weg dort noch einmal heraus. Danach stimmen die Richtungen neu */
+  P = O.map(p => [p.x, p.y]); if (O.some(p => innen(p.x, p.y) < .97)) { for (let i = 0; i < 6; i++) { schieb(); zieh(3); } schieb(); for (let i = 0; i < 3; i++) { schieb(.1); zieh(1); } schieb(.1); } { const N = O.length, W = P.map((p, i) => { const u = P[Math.max(0, i - 3)], v = P[Math.min(N - 1, i + 3)]; return Math.atan2((v[1] - u[1]) * TIEF, v[0] - u[0]); }); let ph = O[0].phi; for (let i = 0; i < N; i++) { const e = W[i] - ph, d = e - 6.28318 * Math.round(e / 6.28318); ph += i < 5 ? d * i / 5 : klemm(d, -.35, .35); O[i] = { x: P[i][0], y: P[i][1], phi: ph }; } }
+  return { P: O, h };
+}
+/* So groß steht ein Ding auf dem Blatt: links, rechts, hoch als Vielfache seiner Höhe */
+const umriss = b => { const f = blatt?.f[b.id]; if (!f) return [.5, .5, 1]; const l = f[4] / f[5], r = (f[2] - f[4]) / f[5]; return b.um ? [r, l, 1] : [l, r, 1]; };
+/* Auf einer Ebene stehen Dinge in verschiedener Tiefe. Über das Tier (Kasten x, o, w breit bis u, Fuß y) legt sich nur, was näher ist: Hinter einem Farn läuft es vorbei, vor ihm auch.
+   Liefert false für Ebenen ohne einzelne Dinge, dann liegt die ganze Ebene davor */
+function vorTier(c, st, e, x, o, w, u, y) {
+  const W = st.lichtung, L = e.fuss === W.fuss ? W.mitte : e.fuss === W.fussNah ? W.nah : null; if (!L) return false; let n = 0; c.save(); c.beginPath();
+  for (const b of L) { if (b.y <= y) continue; const [l, r] = umriss(b), h = b.h, a = b.x - l * h, z = b.x + r * h, f = b.y + 8 * st.s; if (z < x || a > x + w || b.y - h > u || f < o) continue; n++;
+    if (b.ding && b.id !== "fichte3") c.rect(a, b.y - h * 1.02, z - a, f - b.y + h * 1.02); else if (/^fichte/.test(b.id)) { c.moveTo(b.x, b.y - h * 1.05); c.lineTo(z + 3, b.y - h * .06); c.lineTo(b.x + h * .08, f); c.lineTo(b.x - h * .08, f); c.lineTo(a - 3, b.y - h * .06); c.closePath(); } else { c.rect(a, b.y - h * 1.02, z - a, h * .80); c.rect(b.x - h * .055, b.y - h * .3, h * .11, f - b.y + h * .3); } }
+  if (n) { c.clip(); const q = e.c.width / st.breit, a = Math.max(o, e.y), b = Math.min(u, e.y + e.h); if (b > a) c.drawImage(e.c, x * q, (a - e.y) * q, w * q, (b - a) * q, x, a, w, b - a); } c.restore(); return true;
+}
+/* Für Vögel zu Fuß: die Ecken eines Wegs außen herum, null heißt, geradeaus ist frei. Kleine Vögel dürfen unter die Wedel, nur nicht mitten hindurch */
+function ecken(st, a, b, l) {
+  const H = hindernisse(st), klar = (p, q) => { const n = Math.ceil(Math.hypot(q[0] - p[0], (q[1] - p[1]) * TIEF) / 9), k = H.map(h => Math.min(.97, drin(h, ...a, l) * .96, drin(h, ...b, l) * .96)); for (let i = 1; i < n; i++) for (let j = 0; j < H.length; j++) if (drin(H[j], p[0] + (q[0] - p[0]) * i / n, p[1] + (q[1] - p[1]) * i / n, l) < k[j]) return false; return true; }; if (klar(a, b)) return null;
+  const P = pfad(st, a, b, () => l, 1 + Math.abs(Math.round(a[0] * 31 + b[0] * 17 + b[1]))).P.map(p => [p.x, p.y]), L = []; let i = 0; while (i < P.length - 1) { let k = Math.min(P.length - 1, i + 1); for (let j = P.length - 1; j > i + 1; j -= Math.max(1, Math.floor(P.length / 40))) if (klar(P[i], P[j])) { k = j; break; } L.push(P[k]); i = k; } return L.filter((p, i) => i === L.length - 1 || Math.abs(p[0] - (L[i - 1] || a)[0]) > 5);
+}
+return { NAH, TIEF, pfad, ecken, vorTier, drin, frei, hindernisse, umriss, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
 })();
