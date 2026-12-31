@@ -10,7 +10,7 @@
 const { klemm, mi, auf, V, tafel: linear, rausch } = require("../rechnen.js"), B = require("../bau.js"), { kugel, kegel, weich, wuerfel } = B;
 require("../../../js/greif3d.js");
 module.exports = (S, kleid) => {
-const BR = S.breit || 1, KK = S.kopf || .95, KM = S.kopfmitte || [12.0, 21.6], KB = S.kopfbreit || 1;
+const BR = S.breit || 1, KK = S.kopf || .9, KM = S.kopfmitte || [11.6, 21.45], KB = S.kopfbreit || 1;
 const W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4), KK * l[2]], L = p => [6.2 + (p[0] - KM[0]) / KK, 33.4 + (p[1] - KM[1]) / KK, p[2] / KK];
 
 /* ==================== 1. Körper ==================== */
@@ -29,13 +29,13 @@ const halb = t => SB.dick * linear([[0, 1.05], [.3, .78], [.5, .48], [.66, .32],
 const schmal = l => [l[0], l[1], l[2] * (1 + .5 * auf(7.2, 9.0, l[0]) * auf(33.2, 32.0, l[1]) * auf(27.4, 30.6, l[1]))];
 /* Kopf: klein und rund, hohe steile Stirn, weiches Kinn */
 function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])];
-  let d = kugel(p, [5.9, 33.7, 0], [3.5, 3.15, 3.0], -.05); d = weich(d, kugel(p, [6.2, 32.3, 0], [3.0, 2.5, 2.9], -.1), 1.2); d = weich(d, kugel(p, [7.7, 33.7, 0], [2.0, 2.15, 1.9], 0), .9);
+  let d = kugel(p, [5.9, 33.55, 0], [3.6, 2.95, 3.0], -.08); d = weich(d, kugel(p, [6.2, 32.3, 0], [3.0, 2.5, 2.9], -.1), 1.2); d = weich(d, kugel(p, [7.8, 33.35, 0], [2.0, 1.85, 1.85], -.22), 1.1);
   d = weich(d, kegel(p, [8.0, 32.9, 0], [9.2, 32.4, 0], 1.35, .72)[0], .8);
   d = -weich(-d, kugel(q, [8.2, 34.05, 3.15], [1.3, .9, .8], 0), .6); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
 const kopfW = p => { const l = schmal(L(p)); return KK * kopf0(l); };
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - .9, SK.KNIE[1] + .9, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .35, SK.FERSE[1] + .6, SK.FERSE[2] * s], 2.4 * BR, .75);
-const genau = p => { let d = rumpf(p); if (p[1] > KM[1] - 5.5) d = weich(d, kopf(p), 1.4); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.3); return d; };
+const genau = p => { let d = rumpf(p); if (p[1] > KM[1] - 5.5) d = weich(d, kopf(p), 2.3); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.3); return d; };
 const KISTE = [[-18, KM[0] + 8], [2, KM[1] + 5.5], [-10, 10]], { feld, normal } = B.feld(genau, KISTE);
 const bogen = B.bogen(SK);
 /* Mundspalt im Kopfmaß: vom Zahn am Schnabel zum Winkel unter dem vorderen Augenrand */
@@ -54,8 +54,8 @@ function knochen(p, seite) {
 const K = { SK, WINKEL, spalt, kiefer, feld, normal, rumpf, kopf, bein, lage, knochen, bogen, KISTE };
 
 /* ==================== 2. Kopf: Auge, Schnabel, Mund, Lidring (alles im Kopfmaß, gitter setzt um) ==================== */
-const LIPPE = S.lippe || [132, 100, 108], HAUT = S.wachs || [220, 214, 212], ROSA = S.rosa || [186, 110, 112], GELB = S.spitz || [232, 168, 58], HORN = ROSA;
-function auge(feld, normal) { const [x, y] = W([...(S.augenort || [8.0, 34.05]), 0]); let z = 6; while (feld([x, y, z]) > 0 && z > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .62 + .36, n[1] * .35 - .02, n[2]]), r = S.auge || .68; return { ort: [x, y, z + .12], n: N, m: V.p([x, y, z + .12], N, -.80 * r), r, iris: S.iris || [226, 206, 128], pupille: S.pupille || .44, ...S.augeextra }; }
+const LIPPE = S.lippe || [132, 100, 108], HAUT = S.wachs || [194, 182, 182], ROSA = S.rosa || [186, 110, 112], GELB = S.spitz || [232, 168, 58], HORN = ROSA;
+function auge(feld, normal) { const [x, y] = W([...(S.augenort || [8.0, 33.95]), 0]); let z = 6; while (feld([x, y, z]) > 0 && z > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .62 + .36, n[1] * .35 - .02, n[2]]), r = S.auge || .68; return { ort: [x, y, z + .12], n: N, m: V.p([x, y, z + .12], N, -.80 * r), r, iris: S.iris || [226, 206, 128], pupille: S.pupille || .44, ...S.augeextra }; }
 const obB = x => halb(tvon(x)), unB = x => halb(tvon(x)) * .93;
 function schnabel(feld, normal) {
   const M = { P: [], N: [], C: [], K: [], D: [] }, G = B.gitter(M);
@@ -136,6 +136,8 @@ const FEDERN = (() => {
   reihe(8, 4, 9.4, 12.9, .65, 4.8, 1.02, .46, .66); reihe(8, 5, 7.1, 9.9, .55, 4.2, .98, .585, .61); reihe(8, 6, 5.1, 7.3, .45, 3.7, .92, .71, .56); reihe(8, 7, 3.5, 5.0, .4, 3.2, .87, .835, .51); reihe(8, 8, 2.0, 2.9, .3, 2.8, .82, .96, .46);
   for (let r = 0; r < 5; r++) for (let i = 0; i < 14; i++) { const f = i / 13, a = arm(f), x = mi(a[0], vorn(a[1]), [.05, .28, .48, .68, .88][r]); neu(3, i, f, { a: [mi(5, 9, f), mi(-2.6, 3.4, f)], b: [mi(10, 14, f), mi(-2.6, 3.4, f)], h: .06 }, { p: [x, a[1]], w: mi(10, -6, f), L: [6.6, 5, 4.2, 3.8, 3.1][r] * TF, h: -.24 - .07 * r }, 1.25 - .07 * r, { art: r, unter: 1 }); }
   for (let r = 0; r < 3; r++) for (let i = 0; i < 10; i++) { const f = i / 9; neu(3, i, f, { a: [mi(5, 4, f), mi(-2.6, -3.5, f)], b: [mi(12, 10, f), -3.1], h: .05 }, { p: [mi(HANDG[0] + .3 - r * .6, SPITZE[0] - .3 - r * .2, f), mi(HANDG[1] + .5, SPITZE[1] - .3, f)], w: mi(14, 78, Math.pow(f, 1.1)), L: mi([6.6, 4.6, 3.0][r], [5.4, 3.7, 2.6][r], f) * TF, h: -.42 - .07 * r }, 1.1, { art: 5 + r, unter: 1 }); }
+  /* Marken (S.marken): eigene kleine Decken für klare Zeichnung, Flügelrand oder Binden. Angelegt von [u, a] nach [u, a] auf der Hülle (a -1 unten, 1 oben), offen von [arm f, Tiefe] nach [arm f, Tiefe] */
+  for (const M of S.marken || []) for (let i = 0; i < M.n; i++) { const f = M.n > 1 ? i / (M.n - 1) : 0, u = mi(M.von[0], M.bis[0], f) * FZ, a = mi(M.von[1], M.bis[1], f), r = arm(mi(M.offen[0][0], M.offen[1][0], f)), t = mi(M.offen[0][1], M.offen[1][1], f); neu(2, 40 + i, f, { a: [u - M.L * .5, quer(Math.max(.4, u - M.L * .5), a)], b: [u + M.L * .5, quer(u + M.L * .5, a)], h: M.h }, { p: [mi(vorn(r[1]), r[0], t), r[1]], w: mi(10, -6, f), L: M.OL * (.6 + .4 * Math.sin(Math.PI * (.12 + .76 * f))), h: M.oh || .86 }, M.B, { art: M.art, weit: M.weit || 1.9 }); }
   return F;
 })();
 const SCHULTER = (() => { const Sc = []; for (let r = 0; r < 7; r++) for (let i = 0; i < 4; i++) { const k = r * 11 + i, f = (i + (r % 2) * .5) / 3.5, zt = [3.1, 5.2, 7.5, 9.9, 12.4, 15.1, 17.8][r] * FZ - f * [.2, .4, .65, 1.0, 1.5, 2.0, 2.4][r] + .45 * wuerfel(k, 11), Le = [4.0, 4.5, 5.0, 5.7, 6.5, 7.3, 8.0][r] * (1 + .06 * wuerfel(k, 12)), a = mi(1.50, .56, f) + .04 * wuerfel(k, 13); Sc.push({ a: [zt - Le, quer(Math.max(0, zt - Le), a + .03)], b: [zt, quer(Math.max(0, zt), a - .02)], h: [.42, .62, .72, .76, .76, .74, .7][r], B: [.9, 1.0, 1.1, 1.18, 1.25, 1.28, 1.25][r] * (1 + .08 * wuerfel(k, 14)), r, i }); } return Sc; })();

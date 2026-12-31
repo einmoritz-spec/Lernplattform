@@ -4,9 +4,9 @@
 const { mi, auf, V } = require("../rechnen.js"), taube = require("./_tauben.js");
 require("../../../js/greif3d.js");
 module.exports = kleid => {
-const KOPF0 = [170, 157, 153], KOPF1 = [180, 167, 162], SAND = [152, 137, 124], BRUST = [170, 151, 146], HELL = [190, 183, 178], SW = [30, 27, 30], WS = [232, 228, 222];
+const KOPF0 = [150, 139, 136], KOPF1 = [159, 148, 144], SAND = [136, 123, 112], BRUST = [154, 140, 135], HELL = [190, 183, 178], SW = [30, 27, 30], WS = [232, 228, 222];
 const glatt = (c, extra = {}) => ({ c, typ: 0, randb: 0, franse: .45, breit: .4, heb: .08, ...extra });
-const kopffarbe = ({ y, z, x }) => glatt(V.mi(V.mi(KOPF0, KOPF1, z), [190, 182, 178], auf(.6, 1.8, x) * .6), { franse: .7, breit: .28, heb: .05, kehle: auf(-.5, -1.8, y) });
+const kopffarbe = ({ y, z, x }) => glatt(V.mi(V.mi(KOPF0, KOPF1, z), [168, 161, 158], auf(.6, 1.8, x) * .6), { franse: .7, breit: .28, heb: .05, kehle: auf(-.5, -1.8, y) });
 /* Nackenring: schräges Band um Nacken und Halsseiten, vorn offen. a längs, b quer zum Band */
 const band = p => { const dx = p[0] - 8.7, dy = p[1] - 18.9; return [dx * .88 - dy * .47, dx * .47 + dy * .88]; };
 function hals(p, z, r) {
@@ -19,17 +19,17 @@ function hals(p, z, r) {
   return null;
 }
 const kurz = p => { if (p[0] < 3 || p[1] < 12) return 1; const [a, b] = band(p); return 1 - .7 * auf(1.9, 1.0, Math.abs(b + .06 * a * a)) * auf(3.2, 2.2, a); };
-const ruecken = ({ z }) => glatt(V.mi(SAND, [162, 147, 133], z), { franse: .35, randb: .05, rand: [140, 122, 104] });
+const ruecken = ({ z }) => glatt(V.mi(SAND, [146, 133, 121], z), { franse: .35, randb: .05, rand: [140, 122, 104] });
 const unten = ({ u, z, v, r }) => {
   const brust = auf(2.0, 4.4, u + (r - .5) * .8 - .5 * v);
-  let c = V.mi(V.mi(HELL, [197, 190, 185], z), V.mi(BRUST, [178, 159, 153], z), brust); c = V.mi(c, KOPF0, auf(6.2, 7.4, u));
+  let c = V.mi(V.mi(HELL, [197, 190, 185], z), V.mi(BRUST, [161, 147, 142], z), brust); c = V.mi(c, KOPF0, auf(6.2, 7.4, u));
   return glatt(c, { franse: .65, breit: .34, kehle: auf(5.0, 6.8, u) });
 };
 const hose = ({ z }) => glatt(V.mi(BRUST, HELL, z), { franse: 1, breit: .26, heb: .15 });
 const steiss = ({ z }) => glatt(V.mi([168, 164, 164], [182, 178, 178], z), { franse: .7, breit: .34 });
-const buerzel = ({ z }) => glatt(V.mi([152, 136, 120], [162, 146, 130], z), { franse: .4, breit: .34, heb: .05 });
+const buerzel = ({ z }) => glatt(V.mi([136, 124, 112], [146, 133, 120], z), { franse: .4, breit: .34, heb: .05 });
 const GLSL = {
-  konst: `const vec3 SA=vec3(.265,.213,.172),SD=vec3(.205,.165,.133),HS_=vec3(.040,.030,.026),GB=vec3(.190,.195,.215),SW=vec3(.010,.009,.011),WS=vec3(.82,.80,.76),UG=vec3(.55,.52,.50);`,
+  konst: `const vec3 SA=vec3(.198,.162,.132),SD=vec3(.155,.126,.104),HS_=vec3(.050,.040,.034),GB=vec3(.158,.155,.165),SW=vec3(.010,.009,.011),WS=vec3(.82,.80,.76),UG=vec3(.55,.52,.50);`,
   muster: `
   if(g<.5){/* Handschwingen dunkelbraun mit feinem hellem Saum */
     c=mix(HS_,HS_*1.4,hs(vec2(z,2.)));c=mix(c,SA,step(.8,x)*step(y,.85)*(un?0.:.5));if(un)c=mix(UG*.8,HS_*3.,smoothstep(.55,.9,y));}

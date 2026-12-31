@@ -5,12 +5,12 @@
 const { mi, auf, V } = require("../rechnen.js"), kraehe = require("./_kraehen.js");
 require("../../../js/greif3d.js");
 module.exports = kleid => {
-const DY = -1.0, KK = .94, KM = [10.0, 18.6 + DY], BEZUG = 33, SPANN = 58 * 27 / BEZUG;
+const DY = -1.9, KK = .94, KM = [10.0, 18.6 + DY], BEZUG = 33, SPANN = 58 * 27 / BEZUG;
 /* sRGB */
 const GRAU = [118, 127, 142], HELL = [146, 154, 166], DUNKEL = [88, 96, 112], WEISS = [232, 231, 226], BINDE = [66, 70, 82], SCHWARZ = [38, 40, 48];
 const feder = (c, extra) => ({ c, typ: 0, randb: 0, franse: .55, breit: .32, heb: .06, kehle: 0, ...extra });
 /* Querbänder in gleichem Abstand über alle Federn hinweg: Lage der Federwurzel längs der Körperachse, P Abstand der Bänder */
-const bande = (p, L, extra) => { const P = 1.55, w = L / P, f = .55 * w - (p[0] * .81 + p[1] * .59) / P; return { ...feder(V.mi(WEISS, [220, 221, 222], extra.z), { franse: .35, breit: .42, heb: .04 }), typ: 2 + (f - Math.floor(f) - .5) * .8, mc: BINDE, w }; };
+const bande = (p, L, extra) => { const P = 1.7, w = L / P, f = .55 * w - (p[0] * .81 + p[1] * .59) / P; return { ...feder(V.mi(WEISS, [220, 221, 222], extra.z), { franse: .35, breit: .42, heb: .04 }), typ: 2 + (f - Math.floor(f) - .5) * .8, mc: BINDE, w }; };
 const kopffarbe = ({ x, y, z }) => { const kehle = auf(-.6, -1.6, y); return feder(V.mi(V.mi(GRAU, DUNKEL, z * .25), HELL, kehle), { franse: .7, breit: .24, kehle }); };
 const ruecken = ({ z, u }) => feder(V.mi(DUNKEL, GRAU, .2 + .7 * z), { franse: .35, breit: .4, randb: .1, rand: HELL });
 const unten = ({ p, u, z, r, v, L }) => u + (r - .5) * .25 > 5.65 - .5 * auf(-.2, .4, v) ? feder(V.mi(HELL, GRAU, z * .4), { franse: .7, breit: .34 }) : bande(p, L, { z });
@@ -37,12 +37,12 @@ const GLSL = {
 const art = kraehe({
   kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 43,
   achse: [[-11.2, 2.4, 1.2, 1.5, 1.7], [-8.8, 3.5, 2.2, 2.5, 2.6], [-6.0, 5.0, 3.1, 3.5, 3.5], [-3.0, 6.8, 3.9, 4.6, 4.4], [0, 8.9, 4.5, 5.4, 5.0], [3.0, 11.2, 4.5, 5.6, 4.9], [5.6, 13.6, 4.2, 5.1, 4.5], [7.8, 16.2, 3.5, 4.0, 3.8]].map(a => [a[0], a[1] + DY, a[2], a[3], a[4]]),
-  sk: { HUEFTE: [-.2, 5.8], KNIE: [1.5, 4.0, 2.4], FERSE: [.3, 1.8, 2.0], FUSS: [1.0, .4, 2.0], HALS_A: [3.2, 10.4], HALS_TA: [.75, .66], SCHWANZ: [-10.2, 1.9] },
+  sk: { HUEFTE: [-.2, 5.0], KNIE: [1.5, 4.6, 2.4], FERSE: [.7, 3.0, 2.0], FUSS: [1.0, .4, 2.0], HALS_A: [3.2, 9.5], HALS_TA: [.75, .66], SCHWANZ: [-9.4, 2.2] },
   schwanzrichtung: [-.945, -.327], schwanz: 24, schwanzbreit: 2.3, stufe: .34, faecher: 40,
   kopf: KK, kopfmitte: KM, kopfbreit: .94, auge: .82, augenort: [8.05, 33.5], iris: [226, 152, 22], pupille: .48, ring: [222, 170, 30], ringaussen: [232, 186, 48], ringbreit: 1.15,
   schnabelform: { x: 9.2, lang: 5.0, hoch: 1.05, tief: .85, dick: .82, first: 1.9, kinn: 1.2, haken: .55 }, borsten: .7, lippe: [176, 120, 30], rachen: [196, 92, 40], zunge: [204, 120, 70], horn: [120, 100, 50], spitz: [34, 34, 38],
   schnabelfarbe: (t, h, oben) => V.mi(oben ? [150, 124, 52] : [212, 164, 44], [36, 36, 40], oben ? auf(.08, .55, t + .25 * (h - .5)) : auf(.4, .8, t)),
-  bug: [4.6, 12.0], flrichtung: [-.85, -.53], flz: .63, finger: 0, tief: .84, spann: SPANN,
+  bug: [4.6, 11.6], flrichtung: [-.85, -.53], flz: .63, finger: 0, tief: .84, spann: SPANN,
   hand10: [16, 17.5, 19.5, 22, 25, 28, 31, 33, 31, 22],
   beinfarbe: [222, 164, 34], fuss: .85,
   gleiten: .35, gewichte: { haengen: 0, lockern: 1.6, schwanz: 1.6, peilen: 2, suchen: 2 },
@@ -57,6 +57,8 @@ art.GF.laenge = (p, n, A) => l0(p, n, A) * .92;
 /* schmale spitze Falkenflügel: Hand in der Tiefe schlank, äußere Schwingen schmal */
 for (const f of art.fl.FEDERN) if (f.g === 0) f.B *= .9;
 for (const s of art.fl.SCHULTER) { s.B *= .85; }
+/* angelegter Flügel etwas höher, damit die gebänderte Flanke darunter zu sehen ist */
+for (const f of art.fl.FEDERN) if (f.g === 1 || f.g === 2 || f.g === 6 || f.g === 5) for (const q of [f.z.a, f.z.b]) if (q[1] < 0) q[1] *= .45;
 /* Hand wie beim Falken: nach außen länger werdend bis zur vorletzten Schwinge, wenig gespreizt */
 for (const f of art.fl.FEDERN) if (f.g === 0) { f.o.L = [13.6, 14.4, 15.8, 17.8, 20.6, 24, 28, 32.5, 35.5, 27][f.i]; f.o.w = [8, 16, 24, 32, 40, 47, 54, 60, 65, 71][f.i]; f.B = [1.8, 1.9, 2.0, 2.1, 2.2, 2.25, 2.2, 2.0, 1.65, 1.15][f.i]; f.finger = 0; f.weit = 1.4; }
 const KY = .84, KL = .85;
