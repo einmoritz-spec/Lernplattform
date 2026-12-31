@@ -19,9 +19,11 @@ const fangBereit = () => fang ||= skript("js/fisch3d.js").then(() => skript("js/
 /* Singvögel am senkrechten Halm (Schilf): t.z.halm gesetzt, wahr oder { farbe, dunkel, neig }. Verhalten und Halm kommen aus js/vogel3d-halm.js */
 let halmCode = null; const halmBereit = () => halmCode ||= skript("js/vogel3d-halm.js").catch(e => { halmCode = null; throw e; });
 const passt = t => !!(t?.m?.b && t.z && !t.haltung && !t.z.loch && window.DecompressionStream);
-/* Arten mit ganz eigenem Modell (I.eigen, bisher der Mäusebussard): Zeichner und Verhalten erst laden, wenn eine angetippt wird */
-let eigenCode = null; const eigenBereit = () => eigenCode ||= skript("js/bussard3d.js").then(() => skript("js/bussard3d-leben.js")).then(() => skript("js/bussard3d-app.js")).catch(e => { eigenCode = null; throw e; });
+/* Arten mit ganz eigenem Modell (I.eigen, gebaut in tools/greif3d): Zeichner und Verhalten erst laden, wenn eine angetippt wird */
+let eigenCode = null; const eigenBereit = () => eigenCode ||= skript("js/greif3d.js").then(() => skript("js/greif3d-leben.js")).then(() => skript("js/greif3d-app.js")).catch(e => { eigenCode = null; throw e; });
 function daten(id, I) {
+  /* das eigene Modell fliegt selbst, das Flugbild des Baukastens (name-flug) braucht es nicht */
+  if (id.endsWith("-flug") && I.eigen?.[id.slice(0, -5)]) id = id.slice(0, -5);
   if (!I.voegel[id]) return Promise.reject(new Error("kein 3D-Vogel: " + id)); if (geladen.has(id)) return geladen.get(id); const eigen = I.eigen?.[id];
   const p = Promise.all([hol(ORT + id + (eigen ? ".b3d?" + eigen : ".v3d?" + I.voegel[id])), eigen && eigenBereit()]).then(([r]) => r).then(r => new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()); geladen.set(id, p); p.catch(() => geladen.delete(id)); while (geladen.size > 4) geladen.delete(geladen.keys().next().value); return p;
 }
@@ -89,7 +91,7 @@ function bauenGross(g, grob, bin, federn, { L, luft, ast, stamm, nass, wat, fang
     malen(z, fb, px) {
       const T = z.T || 0, dt = zeit === null ? 0 : klemm(T - zeit, 0, .1); zeit = T; const linie = wat ? (z.linie || 0) * a.mcm : 0;
       if (luft) H = flug(z.ruhig ? .3 : T, z.ruhig ? 0 : dt); else if (z.ruhig) H = { ...ruhe }; else {
-        leben.stillstand = !!z.heim || !!fisch?.fisch; H = { ...leben.weiter(dt) }; if (!H.bussard /* bleibt von selbst stehen, x und z sind nur die Verlagerung über den Füßen */) { H.fuss = H.fuss.map(f => [f[0] - H.x, f[1], f[2] - H.z, ...f.slice(3)]); H.x = H.z = 0; }
+        leben.stillstand = !!z.heim || !!fisch?.fisch; H = { ...leben.weiter(dt) }; if (!H.greif3d /* bleibt von selbst stehen, x und z sind nur die Verlagerung über den Füßen */) { H.fuss = H.fuss.map(f => [f[0] - H.x, f[1], f[2] - H.z, ...f.slice(3)]); H.x = H.z = 0; }
         if (grund) H.posen = { ...H.posen, [grund]: Math.max(0, 1 - Object.values(H.posen || {}).reduce((s, x) => s + x, 0)) };
       }
       if (wat) H.linie = linie;

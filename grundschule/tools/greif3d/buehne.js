@@ -1,6 +1,6 @@
-/* Bühne für Film und Vorschau: Bussard auf einem Ast vor weichem Hintergrund, läuft im Browser */
+/* Bühne für Film und Vorschau: ein Greif auf einem Ast vor weichem Hintergrund, läuft im Browser */
 function seite(W, H) { /* läuft im Browser */
-  const Z = Bussard3D, { M, v } = Z, c = document.createElement("canvas"); c.width = W; c.height = H; document.body.append(c); const gl = c.getContext("webgl2", { antialias: true, preserveDrawingBuffer: true, alpha: false });
+  const Z = Greif3d, { M, v } = Z, c = document.createElement("canvas"); c.width = W; c.height = H; document.body.append(c); const gl = c.getContext("webgl2", { antialias: true, preserveDrawingBuffer: true, alpha: false });
   const prog = (a, b) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, a], [gl.FRAGMENT_SHADER, b]]) { const x = gl.createShader(t); gl.shaderSource(x, "#version 300 es\nprecision highp float;precision highp sampler2DShadow;\n" + s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(x)); gl.attachShader(p, x); } gl.linkProgram(p); return Object.assign(p, { u: n => gl.getUniformLocation(p, n) }); };
   const RAUSCH = "float h(vec2 p){uvec2 q=uvec2(ivec2(p))*uvec2(1597334673u,3812015801u);uint n=(q.x^q.y)*1597334673u;return float(n>>8)/16777215.;}/* ganzzahlig: gleich auf jeder Grafikkarte, sonst Kanten im Hintergrund */float r(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}";
   const pH = prog("out vec2 a;void main(){a=vec2(gl_VertexID&1,gl_VertexID>>1)*4.-1.;gl_Position=vec4(a,0,1);}", RAUSCH + `in vec2 a;uniform vec3 V,S,O;uniform vec2 F;uniform vec3 P;out vec4 o;void main(){vec3 d=normalize(V+S*a.x*F.x+O*a.y*F.y);vec2 w=d.xz/max(.2,length(d.xz));float y=d.y+.04*(r(w*4.)-.5);
@@ -13,8 +13,8 @@ function seite(W, H) { /* läuft im Browser */
   const vA = gl.createVertexArray(); gl.bindVertexArray(vA); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(P), gl.STATIC_DRAW); [[0, 3, 0], [1, 3, 12], [2, 2, 24]].forEach(([i, n, o]) => { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, gl.FLOAT, false, 32, o); }); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(D), gl.STATIC_DRAW); const leerV = gl.createVertexArray(); gl.bindVertexArray(null);
   let B = null, L = null, S = null, t = 0;
   return {
-    async laden(bin) { B = Z.bild(gl, bin || await (await fetch(window.BUSSARD || "/daten/bussard.bin")).arrayBuffer()); },
-    szene(s) { S = s; t = 0; L = BussardLeben.leben(B.art, { saat: s.saat || 11, ast: true }); if (!s.versetzt) L.weiter(.1); if (s.versetzt) L.versetze(s.versetzt); else if (s.tu) L.tu(...s.tu); for (let i = 0; i < (s.ab || 0) * 60; i++) L.weiter(1 / 60); },
+    async laden(bin) { B = Z.bild(gl, bin || await (await fetch("/modell.bin")).arrayBuffer()); },
+    szene(s) { S = s; t = 0; L = Greif3dLeben.leben(B.art, { saat: s.saat || 11, ast: true }); if (!s.versetzt) L.weiter(.1); if (s.versetzt) L.versetze(s.versetzt); else if (s.tu) L.tu(...s.tu); for (let i = 0; i < (s.ab || 0) * 60; i++) L.weiter(1 / 60); },
     groesse(w, h) { W = c.width = w; H = c.height = h; }, get L() { return L; }, get S() { return S; },
     bis(z) { while (t < z - 1e-6) { const d = Math.min(1 / 60, z - t); L.weiter(d); t += d; } },
     bild() {
