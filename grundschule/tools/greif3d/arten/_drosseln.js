@@ -4,8 +4,8 @@
      Körper   achse (8 Punkte [x, y, oben, unten, seitlich] vom Schwanzansatz zum Hals: oben / unten / seitlich = Halbmesser quer zur Achse; das ist der wichtigste Wert für Form und Haltung),
               breit (1, Faktor auf alle Halbmesser), sk (einzelne Gelenke, etwa KNIE, FERSE, HALS_A), schwanzrichtung ([-.900, -.436]), schenkel (1.55 Dicke)
               Liegt die Achse steiler oder tiefer, müssen bug, flrichtung, schwanzrichtung, sk.SCHWANZ und sk.HALS_A (Punkt auf der Achse etwa bei Punkt 6) mitgehen
-     Kopf     kopf (1.32 Größe), kopfmitte ([9.0, 29.8] Welt), kopfbreit (1), auge (1.22 Halbmesser), augenort ([7.5, 33.4] Kopfmaß), iris, pupille (.62), ring, ringaussen, ringbreit (.36), augeextra {glanz}, mundwinkel (8.75 Kopfmaß x, kleiner = weiter hinten)
-     Schnabel schnabelform { lang 4.0, hoch .74, tief .56, dick .64, first 1.6 (kleiner = gleichmäßig spitz, größer = lange hoch, dann rund herab), kinn 1.2, haken .12 }, horn, spitz oder schnabelfarbe(t, hoch, oben) → RGB, lippe, rachen, zunge, borsten (0 keine, sonst Länge)
+     Kopf     kopf (1.32 Größe), kopfmitte ([9.0, 29.8] Welt), kopfbreit (1), auge (1.22 Halbmesser), augenort ([7.5, 33.4] Kopfmaß), iris, pupille (.62), ring, ringaussen, ringbreit (.36), augeextra {glanz}, mundwinkel (8.75 Kopfmaß x, kleiner = weiter hinten), nacken (1 füllt die Kerbe zwischen Hinterkopf und Rücken, 0 aus)
+     Schnabel schnabelform { lang 4.0, hoch .74, tief .56, dick .64, first 1.6 (kleiner = gleichmäßig spitz, größer = lange hoch, dann rund herab), kinn 1.2, haken .12 }, horn, spitz oder schnabelfarbe(t, hoch, oben) → RGB, lippe, rachen, zunge, borsten (0 keine, sonst Länge), schnabelform.x (9.0 Ansatz, größer = Schnabel schaut weiter heraus), schnabelwurzel (1.55 Dicke des Gesichts am Schnabelansatz)
      Flügel   flz (.76 Länge angelegt), hand (.66 Länge der Handschwingen offen), hand10 / zu10 (zehn Längen offen / angelegt), finger (4), tief (1 Flügeltiefe offen), flrichtung ([-.896, -.443]), bug ([5.4, 22.4] Flügelbug), flbreit (1.2 Hülle, muss zum Körper passen, sonst schwebt der Flügel oder steckt im Körper), huellkurz (.5), spann (40.5 halbe Spannweite = spannweite_cm * 27 / laenge_cm)
      Schwanz  schwanz (16 Länge), schwanzbreit (1.45 halbe Federbreite), stufe (.06, äußere Federn kürzer: stufe * k², k 0 bis 5, negativ = gegabelt), faecher (40 Grad)
      Beine    fuss (.92 Zehen), lauf (.74 Dicke), beinfarbe       Verhalten vh, gewichte, gleiten
@@ -34,12 +34,14 @@ const schmal = l => [l[0], l[1], l[2] * (1 + .75 * auf(7.0, 9.0, l[0]) * auf(33.
 /* Kopf: runder Schädel, flache Stirn, dicker Schnabelansatz */
 function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])], b = KB;
   let d = kugel(p, [6.2, 33.45, 0], [3.7, 3.1, 3.3 * b], -.04); d = weich(d, kugel(p, [6.1, 32.0, 0], [3.3, 2.75, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.75, 33.2, 0], [1.95, 1.95, 1.8 * b], -.3), 1.0);
-  d = weich(d, kegel(p, [8.2, 32.65, 0], [9.9, 32.35, 0], 1.55, 1.0 * SB.dick)[0], .9);
+  d = weich(d, kegel(p, [8.2, 32.65, 0], [Math.min(9.9, SB.x + .28 * SB.lang), 32.35, 0], S.schnabelwurzel || 1.55, 1.0 * SB.dick)[0], .9);
   d = -weich(-d, kugel(q, [8.35, 33.55, 3.3 * b], [1.5, .8, 1.15], 0), .7); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
 const kopfW = p => { const l = schmal(L(p)); return KK * kopf0(l); };
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - .9, SK.KNIE[1] + .5, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .25, SK.FERSE[1] + .7, SK.FERSE[2] * s], (S.schenkel || 1.55) * BR, .62);
-const genau = p => { let d = rumpf(p); if (p[1] > KM[1] - 5 * KK - 1.6) d = weich(d, kopf(p), 1.4); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.3); return d; };
+/* Nacken: Kegel vom oberen Rücken zum Hinterkopf, damit dort keine Kerbe bleibt (S.nacken 0 aus, größer als 1 voller) */
+const NK = S.nacken ?? 1, NA = (() => { const i = 4, a = ACHSE[i], t = V.e([ACHSE[i + 1][0] - ACHSE[i - 1][0], ACHSE[i + 1][1] - ACHSE[i - 1][1], 0]), r = a[2] * .72, h = a[2] - r - .15; return [[a[0] - t[1] * h, a[1] + t[0] * h, 0], W([5.7, 33.2, 0]), r, 3.05 * KK * NK]; })();
+const genau = p => { let d = rumpf(p); if (NK) d = weich(d, kegel(p, ...NA)[0], 1.2); if (p[1] > KM[1] - 5 * KK - 1.6) d = weich(d, kopf(p), 1.4); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.3); return d; };
 const KISTE = [[-15, KM[0] + 7], [4.5, KM[1] + 7], [-10.5, 10.5]], { feld, normal } = B.feld(genau, KISTE);
 const bogen = B.bogen(SK);
 /* Mundspalt im Kopfmaß: vom Zahn am Schnabel zum Winkel unter dem vorderen Augenrand */
@@ -81,7 +83,7 @@ function schnabel(feld, normal) {
   const A = auge(feld, normal), f0 = A.r / 1.06; for (const s of [1, -1]) { const n = [A.n[0], A.n[1], s * A.n[2]], X = V.e(V.x([0, 1, 0], n)), Y = V.x(n, X), vs = Math.sign(X[0]), w = 12, H = 57, P = [], m = [], f = []; for (let i = 0; i < H; i++) { const a = 2 * Math.PI * i / (H - 1), si = Math.sin(a), co = Math.cos(a), o1 = auf(-.05, .6, si), d = V.m(V.p(V.m(X, co * .78), Y, si * mi(.74, .62, auf(-.2, .4, si)) - co * vs * .05), f0), rho = V.l(d), h = Math.sqrt(Math.max(.01, A.r ** 2 - rho ** 2)), c = [A.m[0], A.m[1], s * A.m[2]], e = V.e(d); for (let j = 0; j < w; j++) { const t = j / (w - 1), br = mi(.24, .20, o1) * f0 * (S.ringbreit || .36), k = klemm(t / .5), aus = t < .55 ? br * k / 1.1 : br * (1 + (t - .55) * 2.2), hoch = Math.max(h - .06, t < .1 ? 0 : .80 * A.r - .07) + .11 * Math.sin(Math.PI * .5 * Math.min(1, k * 1.6)); let p = V.p(V.p(c, e, rho + aus), n, hoch); if (t > .6) { let g = [p[0], p[1], Math.abs(p[2])]; for (let q = 0; q < 3; q++) g = V.p(g, normal(g), -feld(g) + .05); g[2] *= s; p = V.mi(p, g, auf(.7, 1.0, t)); } if (t > .1 && t < .7) { const g = [p[0], p[1], Math.abs(p[2])], d = .03 - feld(g); if (d > 0) { const q = V.p(g, normal(g), d); q[2] *= s; p = q; } } P.push(p); m.push(c); const ring = S.ring || [24, 24, 28]; f.push(t > .72 ? V.mi(ring, S.ringaussen || V.m(ring, .8), auf(.72, 1, t)) : t < .12 ? [18, 17, 19] : V.mi(ring, V.m(ring, .8), o1 * .6)); } } G(P, w, (p, i) => f[i], 6, i => m[i]); }
   return M;
 }
-const imSchnabel = l => { if (l[0] < 9.75) return false; const t = tvon(l[0]); return l[0] > 10.6 || l[1] < first(t) - .02 && l[1] > kinn(t) + .02 && Math.abs(l[2]) < halb(t) + .04; };
+const imSchnabel = l => { if (l[0] < 9.75) return false; const t = tvon(l[0]); return l[1] < first(t) - .02 && l[1] > kinn(t) + .02 && Math.abs(l[2]) < halb(t) + .04; };
 const kahl = (p, A) => { const l = L(p); return Math.hypot(p[0] - A.ort[0], p[1] - A.ort[1], Math.abs(p[2]) - A.ort[2]) < A.r * .98 || imSchnabel(l) || l[0] > WK - .1 && Math.abs(l[1] - spaltL(l[0])) < .11; };
 
 /* ==================== 3. Kleingefieder ==================== */
@@ -150,15 +152,13 @@ const bf = S.fuss || .92, ld = S.lauf || .74;
 const BEIN = { farbe: S.beinfarbe || [112, 76, 58], kralle: [18, 18, 21], knie: .40 * ld, lauf: [.41 * ld, .08, .10], sohle: .36,
   zehen: [[.42, 2.7 * bf], [0, 3.5 * bf], [-.42, 2.6 * bf]], zehR: [.34 * ld * 1.05, .22 * ld * 1.05, .06], hinten: [1.7 * bf, 1.5 * bf], krallen: [1.0 * bf, 1.15 * bf, 1.0 * bf], krallR: [.19 * bf, .015], befiedert: null };
 const FORM = { schmal: [[.94, .88, .86], [.90, .80, .84], [.88, .76, .82], [.86, .76, .82], [.86, .78, .84], [.86, .82, .84], [.90, .86, .84], [.96, .94, .88], [1, 1, .96]], beuge: [0, 0, 0, .06, .20, .40, .50, .40, 0], knieFlug: [3.4, 1.6, .42], laufFlug: .42 };
-/* Krähen: gleichmäßiger, ruhiger Ruderschlag, wenig Segeln, kein Rütteln; am Boden picken sie, rufen mit Verbeugung und wetzen den Schnabel (Satz „kraehe“) */
+/* Verhalten: Satz „singvogel“ in js/greif3d-leben.js mit eigenen Grundwerten, hier nur, was am Körperbau hängt */
 const vhm = (a, b) => { const r = { ...a }; for (const n in b) r[n] = b[n] && typeof b[n] === "object" && !Array.isArray(b[n]) ? vhm(a[n] || {}, b[n]) : b[n]; return r; };
 const VH = vhm({
-  schlag: 3.9, schlagAbflug: 4.6, schlagRuettel: 4.8, bremsschlag: 5.0, nick: -.47, V: 850, V2: 780, R: 1150, ruettel: { anteil: 0 },
-  flug: { hub: [.12, .10, .26], amp: [.50, .66, .40], hand: .10, dreh: [.02, .22], pfeil: [.10, .10], last: [.13, .08], faecher: [.42, .22, .9], bob: .9, kopf: [2.2, -1.0, -.05] },
+  nick: -.47, ruettel: { anteil: 0 }, flug: { kopf: [2.8, .8, -.16] },
   flugfuss: [[-10.5, 1.6, 1.4], [6.6, -9.4, 2.5]], beinMax: 13.0, bein: { rast: [1.2, 7.0, .8, .95, .55], streck: [-8.4, 2.8, -.9, .55, 1.15] },
-  rufen: { offen: .40, takt: .62, n: 4, kehle: .45, kn: .02 },
   putz: { brust: { kd: .25, kn: -1.55, kr: .10, hv: 1.9, hh: -2.2, hs: .4, plust: .28, nick: .05 }, schulter: { kd: 1.75, kn: -.8, kr: .10, hv: -1.2, hh: -1.4, hs: 2.0, plust: .15, nick: .03 }, ruecken: { kd: 2.65, kn: -.55, kr: 0, hv: -2.0, hh: -1.0, hs: 1.2, plust: .2, nick: 0 }, fluegel: { kd: 1.68, kn: -.95, kr: .26, hv: -1.1, hh: -2.0, hs: 2.7, plust: .15, nick: 0, roll: .03, fl: .38 } },
-  satz: "kraehe"
+  satz: "singvogel"
 }, S.vh || {});
 const FF = VH.flugfuss[0], HU = SK.HUEFTE, FLUG = { flug: 1, nick: VH.nick, schlank: 1, fl: 1, fr: 1, al: .12, ar: .12, hl: .10, hr: .10, pl: .06, pr: .06, last: .08, faecher: .42, hv: VH.flug.kopf[0], hh: VH.flug.kopf[1], fuss: [1, -1].map(q => [HU[0] + FF[0], HU[1] + FF[1], FF[2] * q, 0, .8, 2.6]), bodenlos: true };
 const WT = S.spann || 40.5, MY = 16, FLUGBILDER = { unten: [90, -78, [-2, MY, 0], WT * .98, FLUG], oben: [90, 78, [-2, MY, 0], WT * .98, FLUG], flug: [35, -16, [-2, MY, 0], WT * .98, FLUG], flugs: [0, 4, [-3, MY, 0], 29, FLUG], flugv: [90, 2, [0, MY + 2, 0], WT * .98, FLUG], foben: [85, 50, [4, MY, 0], 24, FLUG] };
