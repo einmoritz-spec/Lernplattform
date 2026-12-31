@@ -56,6 +56,6 @@ const GLSL = {
   rund: [.34, .30, .46, .5, .2, .45], kerbe: [1, 1, .8, .9, 1], atem: [19, 12]
 };
 return { name: "Turmfalke", laenge_cm: w ? 36 : 34, spannweite_cm: w ? 76 : 73, mcm: .4904,
-  ...falke({ breit: w ? 1.02 : .98, kopf: 1.1, schwanz: w ? 25 : 25.5, spann: 61, hand: .99, kopffarbe, ruecken, unten, hose, steiss, buerzel, gewichte: { ruetteln: 3, wippen: 2.5 }, vh: { ruettel: { anteil: .75, dauer: [3, 6] }, dauerRuettel: [8, 9.5, 12, 13.5], schlagRuettel: 7 } }, kleid),
+  ...falke({ breit: w ? 1.02 : .98, kopf: 1.1, iris: [80, 43, 21], pupille: .55, schwanz: w ? 25 : 25.5, spann: 61, hand: .99, kopffarbe, ruecken, unten, hose, steiss, buerzel, gewichte: { ruetteln: 3, wippen: 2.5 }, vh: { ruettel: { anteil: .75, dauer: [3, 6] }, dauerRuettel: [8, 9.5, 12, 13.5], schlagRuettel: 7 } }, kleid),
   glsl: GLSL };
 };

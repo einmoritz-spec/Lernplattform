@@ -41,10 +41,12 @@ Blick +x, oben +y, rechte Seite +z, Boden y = 0. In der Modelldatei haben Orte h
 | `bein` | `farbe`, `kralle`, `knie`, `lauf` (Dicke), `sohle`, `zehen` [[Winkel, Länge]], `zehR`, `hinten`, `krallen`, `krallR`; `befiedert` null oder { bis Anteil des Laufs, reihen, rund, L, B, dick }, Farbe in `glsl.lauf` . Wahlweise in `befiedert`: `lang` (Längenfaktor), `hebt` (stärker abstehend, etwa 0 bis .4), beide Zahl oder Liste je Reihe, und `streu` (zufällige Längenstreuung, etwa .2) |
 | `form` | Rumpf im Flug: `schmal` (9 × [oben, unten, seitlich]), `beuge` (9), `knieFlug`, `laufFlug` |
 | `vh` | Verhalten, nur Abweichungen. Alle Schlüssel mit Grundwerten: `VH` in `js/greif3d-leben.js`, etwa `schlag`, `V`, `R`, `nick`, `flug.hub` (V-Haltung beim Segeln: erste Werte von `hub` und `hand`), `ruettel.anteil` (Turmfalke hoch), `dauerRuettel`, `rufen`, `putz`, `land` |
-| `haken` | Funktionen, wenn Zahlen nicht reichen: `flugform(A, regler)` ändert die Flughaltung, `taten(werkzeug)` gibt eigene Tätigkeiten { name: { g, d, los, tu } } zurück. Sie reisen als Quelltext mit: als `function` oder Pfeilfunktion schreiben, keine Namen von außen benutzen |
+| `haken` | bleibt `{}`. Eigene Funktionen (`flugform(A, regler)`, `taten(werkzeug)`) stehen als Satz in `SAETZE` in `js/greif3d-leben.js`, die Art wählt ihn mit `vh.satz` (bisher `falke`). Als Text im Modellkopf geht nicht, die Seite erlaubt kein `eval` |
 | `schatten` | `r`, `mitte` des Schattenausschnitts; die Spannweite berücksichtigt `form.js` selbst |
 | `kopfExtra` | weitere Felder im Modellkopf, sonst `{}` (nur der Bussard braucht `bussard: 1`) |
 | `ansichten` | eigene oder geänderte Ansichten für `zeigen.js`: { name: [Blick um, von oben, Mitte, halbe Höhe, Haltung] }, etwa `fkopfs`, wenn der Kopf im Flug woanders sitzt . Die Flughaltung der Standbilder folgt sonst `vh.nick`, `vh.flug.kopf` und `vh.flugfuss` |
+
+Auge (`auge` der Art): `r`, `iris`, `pupille` (Anteil); wahlweise `glanz` (Stärke der Lichtpunkte, ohne Angabe 1, Bussard .72) und `ring` [Farbe] mit `ringab` (Lederhautring um die Iris, ab welchem Radius, Bartgeier). Die Lichtpunkte rechnet der Motor in der Augenebene, sie bleiben aus jeder Richtung auf der Iris und verschwinden unter dem Lid. Lidfarbe: `lid` neben `schaft` und `bauch`. Prüfen mit `zeigen.js <id> bild.png augnah augnah3 augnahh augnahz`.
 
 Sammlungsbild: Arten mit eigenem Modell sitzen auf einem dünneren Ast, dessen Schwanzende nach hinten wegläuft, damit der Schwanz frei hängt. Je Art änderbar: `vh.ast` = { `dick` (Faktor, ohne Angabe .72), `winkel` (Grad zur Bildebene, ohne Angabe -14) }.
 
@@ -59,7 +61,7 @@ Federfarben und Gefiederfakten der Art stehen als Gedächtnisstütze in `tools/v
 4. **Kopf.** Schnabel, Mundspalt, Auge, Lider in Abschnitt 2. Hier schaut jeder zuerst hin.
 5. **Gefieder.** Länge, Strich, Farbe und Kopffarben in Abschnitt 3. Farben am Foto ablesen.
 6. **Flügel und Schwanz.** Abschnitt 4 (Tafeln, jede Feder mit gefalteter und offener Lage) und 5 (Muster).
-7. **Bewegungen** über `vh` und `haken` (Abschnitt 6). Im Sitzen setzt eine Tätigkeit nur Ziele, Federn ziehen weich dorthin. Im Flug folgt der Vogel einer glatten Bahn, Neigung und Kurvenlage ergeben sich daraus. Verhalten der Art nachlesen, nicht vom Bussard übernehmen.
+7. **Bewegungen** über `vh`, bei Bedarf mit eigenem Satz (`vh.satz`, Abschnitt 6). Im Sitzen setzt eine Tätigkeit nur Ziele, Federn ziehen weich dorthin. Im Flug folgt der Vogel einer glatten Bahn, Neigung und Kurvenlage ergeben sich daraus. Verhalten der Art nachlesen, nicht vom Bussard übernehmen.
 8. **Rundum prüfen:** `node zeigen.js <id> /tmp/rund.png rundum` (20 Ansichten, etwa 10 Sekunden). Danach erst zeigen.
 9. **Neben die Fotos stellen:** `python3 fotos.py neben ziel.jpg fotos… -- modellbilder…`, gleicher Blickwinkel, gleicher Ausschnitt. Dieses Bild bekommt Moritz mit der Vorschau zum Drehen.
 10. **Einbauen:** `node form.js <id>`, `node einbauen.js <id>`, `node blatt.js <id>`, `node ../portraet/backen.js <id>` (Weibchen ebenso mit `<id>-w`), dann die Tests `bussard_test.js` und `heranzoomen_test.js` (mit `TEIL=4`).

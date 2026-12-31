@@ -5,7 +5,7 @@ const { klemm, mi, auf, V, kurve, tafel: linear, rausch } = require("../rechnen.
 require("../../../js/greif3d.js"); /* Greif3d: Hüllentafeln wie im Browser */
 module.exports = kleid => {
 const KOPFWERTE = { S: .97, KX: 1.34, KY: 1.36, KZ: 1.24, VOR: .25, HOCH: 1.0, auge: [7.8, 33.72], augeR: .86, winkel: 8.25, hose: 5.4, schenkel: 3.4 };
-const IRIS = [70, 42, 22], PUPILLE = .55, NACKT = () => false;
+const IRIS = [100, 62, 27], PUPILLE = .52, NACKT = () => false;
 const FW = { lang: 1.13, tief: 1.13, finger: 6 };
 const KD = { dreh: 7, spur: .9, fluegelH: 1.14, fluegelB: 1.2, fluegelM: 0, spitze: 1.2,
   oben: [1, 1.08, 1.17, 1.23, 1.25, 1.24, 1.22, 1.14, 1.04], unten: [1, 1.1, 1.18, 1.22, 1.22, 1.2, 1.22, 1.14, 1.04], seite: [1, 1.08, 1.15, 1.2, 1.22, 1.2, 1.22, 1.15, 1.05] };

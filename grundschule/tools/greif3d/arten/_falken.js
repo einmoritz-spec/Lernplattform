@@ -42,7 +42,7 @@ const K = { SK, WINKEL, spalt, kiefer, feld, normal, rumpf, kopf, bein, lage, kn
 
 /* ==================== 2. Kopf: Auge, Schnabel, Mund, Lidring (alles im Kopfmaß, gitter setzt um) ==================== */
 const GELB = S.wachs || [240, 192, 34], HORN = S.horn || [112, 124, 140], SPITZ = [26, 27, 32];
-function auge(feld, normal) { const [x, y] = W([7.85, 33.75, 0]); let z = 6; while (feld([x, y, z]) > 0 && z > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .62 + .36, n[1] * .35 - .02, n[2]]), r = S.auge || 1.02; return { ort: [x, y, z + .12], n: N, m: V.p([x, y, z + .12], N, -.80 * r), r, iris: [40, 24, 15], pupille: .62 }; }
+function auge(feld, normal) { const [x, y] = W([7.85, 33.75, 0]); let z = 6; while (feld([x, y, z]) > 0 && z > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .62 + .36, n[1] * .35 - .02, n[2]]), r = S.auge || 1.02; return { ort: [x, y, z + .12], n: N, m: V.p([x, y, z + .12], N, -.80 * r), r, iris: S.iris || [62, 36, 22], pupille: S.pupille || .59 }; }
 /* Oberschnabel: kurz und stark gebogen, Zahn an der Schneide. FIRST und KANTE von der Seite, BREIT halbe Breite */
 const FIRST = [[9.15, 33.25], [9.75, 33.38], [10.3, 33.2], [10.72, 32.8], [10.98, 32.2], [10.99, 31.62], [10.8, 31.1]], KANTE = [[9.1, 31.98], [9.65, 31.9], [10.05, 31.8], [10.3, 31.45], [10.45, 31.55], [10.66, 31.4], [10.76, 31.1]], BREIT = [[.78], [.72], [.60], [.47], [.34], [.19], [.025]];
 const UNTEN_O = [[9.0, 31.96], [9.55, 31.86], [10.0, 31.72], [10.3, 31.55]], UNTEN_U = [[9.0, 31.3], [9.55, 31.2], [10.0, 31.2], [10.3, 31.4]], UNTEN_B = [[.60], [.50], [.34], [.10]];
@@ -141,16 +141,9 @@ const VH = {
   flugfuss: [[-8.4, -.5, 1.3], [6.2, -6.6, 2.5]], beinMax: 8.6, bein: { rast: [1.2, 5.6, .8, .95, .55], streck: [-6.8, 2.4, -.9, .55, 1.15] },
   rufen: { offen: .34, takt: 1.2, n: 3, kehle: .12, kn: .06 },
   putz: { brust: { kd: .25, kn: -1.7, kr: .10, hv: 1.8, hh: -2.3, hs: .4, plust: .28, nick: .05 }, schulter: { kd: 1.75, kn: -.8, kr: .10, hv: -1.2, hh: -1.4, hs: 1.7, plust: .15, nick: .03 }, ruecken: { kd: 2.65, kn: -.55, kr: 0, hv: -2.0, hh: -1.0, hs: 1.1, plust: .2, nick: 0 }, fluegel: { kd: 1.68, kn: -.95, kr: .26, hv: -1.1, hh: -2.0, hs: 2.4, plust: .15, nick: 0, roll: .03, fl: .38 } },
+  satz: "falke",                                  // zusätzliche Sitz-Tätigkeiten, siehe SAETZE in js/greif3d-leben.js
   ...(S.vh || {})
 };
-const haken = {
-  /* Wippen: der Kopf schnellt hoch und nieder, um die Entfernung zu schätzen. Rufen: viele kurze Rufe in Folge */
-  taten: function (w) { return {
-    wippen: { g: 2.5, d: function () { return 3.2; }, los: function () { w.blick.kd = w.zw(-.5, .5); w.blick.kn = -.12; w.blick.kr = 0; }, tu: function (t) { const e = w.puls(t, .2, .5, 2.2, 2.8), s = Math.sin(t * 2 * Math.PI * 1.9); w.naechst = w.T + .8; w.Z.ky = 1.2 * e * s; w.Z.kx = .5 * e * Math.max(0, s); w.Z.kn = w.blick.kn - .1 * e * s; w.Z.nick = -.05 * e * Math.max(0, -s); } },
-    rufen: { g: 1.1, d: function () { return .5 + this.n * .2 + .5; }, los: function () { this.n = 4 + Math.floor(w.zz() * 7); w.blick.kd = w.zw(-.6, .6); w.blick.kn = .06; w.blick.kr = 0; }, tu: function (t) { const x = (t - .35) / .2, i = Math.floor(x), f = x - i, an = w.puls(t, .1, .35, .35 + this.n * .2, .6 + this.n * .2), e = t > .35 && i < this.n ? w.puls(f, 0, .3, .5, .95) : 0; w.naechst = w.T + .8; w.Z.schnabel = an * (.13 + .2 * e); w.Z.kehle = .12 * e; w.Z.kx = .7 * an; w.Z.kn = w.blick.kn + .05 * an; w.Z.nick = -.06 * an; w.Z.plust = .1 * an; w.Z.schwanz = -.06 * e; } }
-  }; }
-};
-
 const FLUG = { flug: 1, nick: -.83, schlank: 1, fl: 1, fr: 1, al: .10, ar: .10, hl: .06, hr: .06, pl: .12, pr: .12, last: .06, faecher: .4, hv: 2.2, hh: -1.2, fuss: [[-9.4, 7, 1.3, 0, .8, 2.6], [-9.4, 7, -1.3, 0, .8, 2.6]], bodenlos: true };
 const WT = S.spann || 61, FLUGBILDER = { unten: [90, -78, [-2, 10, 0], WT * .98, FLUG], oben: [90, 78, [-2, 10, 0], WT * .98, FLUG], flug: [35, -16, [-2, 10, 0], WT * .98, FLUG], flugs: [0, 4, [-5, 10, 0], 26, FLUG], flugv: [90, 2, [0, 12, 0], WT * .98, FLUG], foben: [85, 50, [2, 11, 0], 24, FLUG] };
 const KV = W([7.2, 32.6, 0]), SV = [-7, 9.5, 0];
@@ -161,7 +154,7 @@ return {
   haut: { h: .34, tief: p => -.14 - .4 * auf(9, 13, p[1]) * auf(21, 18.5, p[1]) },
   mund: { yMin: W([0, 29.2, 0])[1], innen: (x, y) => { const l = L([x, y, 0]); return l[0] >= 9.55 && l[1] <= 32.6 && l[1] >= 30; }, kehlAb: W([7, 0, 0])[0] },
   fl: { ACHSE0, AD, AN, HM, HH, HB, FEDERN, SCHULTER, BUERZEL, p: { schulter: [1.8, 2.7, 3.3 * BR], hand: HANDG, knick: [17, 20], hd: 19.3 } },
-  sw: SCHWANZ, bein: BEIN, form: FORM, vh: VH, haken,
+  sw: SCHWANZ, bein: BEIN, form: FORM, vh: VH, haken: {},
   schatten: { r: [32, 66], mitte: [[-7, 8], [0, 14]] }, kopfExtra: {},
   ansichten: { ...FLUGBILDER, seite: [0, 3, SV, 25, {}], links: [180, 3, SV, 25, {}], schraeg: [38, 6, [-5, 10, 0], 25, { kd: -.2 }], vorn: [90, 4, [0, 9, 0], 25, {}], hinten: [-90, 10, [-6, 9, 0], 25, {}], schulter: [-38, 12, [-7, 10, 0], 25, { kd: .9 }], brust: [50, 3, [2, 14, 0], 9, {}], beine: [35, 5, [-2, 5, 0], 8, {}],
     kopf: [0, 2, [KV[0], KV[1], 0], 5.6, {}], kopf3: [40, 3, [KV[0], KV[1], 0], 5.6, {}], kopfv: [82, 2, [KV[0], KV[1], 0], 5.6, {}], kopfo: [30, 45, [KV[0], KV[1], 0], 6.4, {}], kinn: [75, -40, [KV[0], KV[1], 0], 5.6, {}],

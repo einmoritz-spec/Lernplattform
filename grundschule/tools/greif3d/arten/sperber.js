@@ -9,12 +9,12 @@ require("../../../js/greif3d.js"); /* Greif3d: Hüllentafeln wie im Browser */
    bk, bh: Schnabel Länge und Höhe. auge: Halbmesser, iris, Pupille. Farben sRGB */
 const ARTEN = {
   sperber: { name: "Sperber", laenge_cm: 32, spannweite_cm: 62, mcm: .5857, saat: 20261301, dick: [.80, .74, .77], kurz: .73, weit: .80, sl: 25, rund: -.5, bk: .80, bh: .90, steil: .24, tief: 1.5, kopf: .95,
-    auge: { r: 1.26, iris: [238, 176, 24], pupille: .44 }, bein: { lauf: [.37, .05, .08], knie: [.1, 12.3, 3.4], ferse: [-4.5, 7.3, 2.6], fussz: 2.3, zehen: 1.15, zehR: [.34, .22, .06], krall: .8, dicke: .72 }, schlag: 4.6, band: 1.15 },
+    auge: { r: 1.10, iris: [234, 118, 18], pupille: .44 }, bein: { lauf: [.37, .05, .08], knie: [.1, 12.3, 3.4], ferse: [-4.5, 7.3, 2.6], fussz: 2.3, zehen: 1.15, zehR: [.34, .22, .06], krall: .8, dicke: .72 }, schlag: 4.6, band: 1.15 },
   habicht: { name: "Habicht", laenge_cm: 55, spannweite_cm: 105, mcm: .3324, saat: 20261302, dick: [.87, .82, .84], kurz: .74, weit: .84, sl: 25.5, rund: 3.2, bk: .97, bh: 1.05, steil: .17, tief: 1.3, kopf: 1,
     auge: { r: 1.08, iris: [236, 112, 14], pupille: .46 }, bein: { lauf: [.64, .10, .18], knie: [.1, 12.1, 3.8], ferse: [-4.8, 6.4, 3.2], fussz: 2.7, zehen: 1.12, zehR: [.55, .37, .09], krall: 1.12, dicke: .9 }, schlag: 3.6, band: 1.0 }
 };
 const bauen = (art, kleid) => {
-const A_ = ARTEN[art], w_ = art === "sperber" && kleid === "w", E = w_ ? { ...A_, name: "Sperber", laenge_cm: 38, spannweite_cm: 74, saat: 20261303 } : A_, HAB = art === "habicht";
+const A_ = ARTEN[art], w_ = art === "sperber" && kleid === "w", E = w_ ? { ...A_, name: "Sperber", laenge_cm: 38, spannweite_cm: 74, saat: 20261303, auge: { ...A_.auge, iris: [240, 176, 24] } } : A_, HAB = art === "habicht";
 
 /* ==================== 1. Körper: Form als Abstandsfeld (unter 0 ist innen), Gelenke, Knochenbindung ==================== */
 /* Maße vom Seitenfoto (27 Bildpunkte je cm, Vogel 54 cm). Achse vom Schwanzansatz bis zum Hinterkopf: [x, y, Halbmesser oben (Rücken), unten (Bauch), seitlich]. Immer 9 Punkte */
@@ -200,7 +200,7 @@ const F = FARBEN, GLSL = {
   else if(g<4.5){/* Schwanz: wenige breite dunkle Binden */float t=y*vL/${E.sl.toFixed(1)};float b=max(band(t,${HAB ? '4.4' : '5.0'},.32,z*.08),smoothstep(.80,.83,t));if(un){c=mix(WE*.82,GR,.3);c=mix(c,DK*1.4,b*.85*smoothstep(.12,.25,t));}else{c=RU*mix(.95,1.2,ax);c=mix(c,DK*.75,b*.9*smoothstep(.1,.2,t));}c=mix(c,WE*.85,smoothstep(${HAB ? '.955,.98' : '.972,.99'},y));}
   else if(g<5.5)c=un?DK*1.6:mix(DK,RU*.8,r);
 `,
-  schaft: [.45, .42, .38], bauch: F.grund.map(x => Math.pow(x / 255, 2.2) * .7), lid: [[.040, .036, .030], [.30, .24, .06]],
+  schaft: [.45, .42, .38], bauch: F.grund.map(x => Math.pow(x / 255, 2.2) * .7), lid: [[.060, .058, .062], [.20, .19, .18]],
   rund: [.34, .28, .44, .45, .16, .35] /* wie rund die Spitze je Gruppe 0 bis 5 */, kerbe: [.60, .56, .58, .74, .82], atem: [28, 20]
 };
 

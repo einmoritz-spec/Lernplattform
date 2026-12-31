@@ -54,9 +54,9 @@ const alsDatei = async (c, seite, g) => { const k = Math.min(1, seite / Math.max
 function mitAufraeumen(tu) { const weg = [], S = ["Buffer", "VertexArray", "Texture", "Framebuffer"]; for (const s of S) gl["create" + s] = function () { const x = WebGL2RenderingContext.prototype["create" + s].call(gl); weg.push([s, x]); return x; }; const alt = holz; holz = null; try { return tu(); } finally { holz = alt; for (const s of S) delete gl["create" + s]; for (const [s, x] of weg) gl["delete" + s](x); } }
 
 function vogel(bin, W) {
-  const { M, v } = Vogel3D, art = JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true)))), gross = !!art.gross, wo = W.wo, gier = W.gier, neig = W.neig ?? 5, kl = wo === "stamm" ? W.kopf || 1 : 0;
-  /* Arten mit eigenem Modell (tools/greif3d) haben lange Schwänze: dünnerer Ast, dessen Schwanzende nach hinten wegläuft, sonst verdeckt er den Schwanz. Je Art: vh.ast = { dick (Faktor), winkel (Grad zur Bildebene) } */
-  const eigen = wo === "ast" && !!art.greif3d, astw = eigen ? { dick: .72, winkel: -14, ...art.vh?.ast } : null;
+  const { M, v } = Vogel3D, art = JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true)))), gross = !!art.gross, wo = W.wo, eigen = wo === "ast" && !!art.greif3d, gier = eigen ? 42 : W.gier, neig = eigen ? 8 : W.neig ?? 5, kl = wo === "stamm" ? W.kopf || 1 : 0;
+  /* Arten mit eigenem Modell (tools/greif3d) haben lange Schwänze: Ast, dessen Schwanzende nach hinten wegläuft, sonst verdeckt er den Schwanz. Je Art: vh.ast = { dick (Faktor), winkel (Grad zur Bildebene) } */
+  const astw = eigen ? { dick: 1.05, winkel: -9, ...art.vh?.ast } : null;
   const breit = gross ? art.box[0][1] - art.box[0][0] : 7, fz = gross ? Math.abs(art.stand?.[2] ?? .5) : .58, r = wo === "stamm" ? (gross ? breit * .17 : 1.5) : (W.dick || (gross ? Math.max(fz * 1.1, breit * .06) : .78)) * (astw ? astw.dick : 1), w = astw ? astw.winkel * G : gier * G;
   /* Ast quer zum Blick, der Vogel sitzt schräg darauf. Stamm: liegt für das Modell waagerecht, Kamera und Sonne kippen */
   const X = wo === "ast" ? [Math.cos(w), 0, -Math.sin(w)] : [1, 0, 0], Q = [-X[2], 0, X[0]], fx = gross ? art.stand?.[0] ?? 0 : .30, O = [fx, 0, 0], ab = (x, z) => (x - O[0]) * Q[0] + z * Q[2], H = wo === "ast" || kl ? { r, x: X, q: Q, o: O } : null;
@@ -67,9 +67,9 @@ function vogel(bin, W) {
   /* schräg nach hinten laufender Ast erscheint verkürzt: entsprechend länger */
   const lang = eigen ? 1 / Math.max(.55, Math.cos(gier * G - w)) : 1; if (H) { H.l = radius * 1.6 * lang; H.ende = [0, 1]; }
   /* Füße entlang des Astes, sonst hängt der vordere herunter */
-  /* eigene Modelle: Füße auf den dünnen Ast gerückt und so versetzt, dass beide zu sehen sind */
-  if (wo === "ast") h.fuss = [1, -1].map(s => { const z = s * (eigen ? Math.min(fz, r * .8) : fz), x = O[0] - z * (eigen ? -.65 : klemm(.8 / Math.tan(w), 0, .7)); return [x, boden(x, z), z, 0, 0]; });
-  const fuss = [1, -1].flatMap(s => { const z = s * fz; const f = h.fuss?.[s > 0 ? 0 : 1]; return [f ? f[0] : O[0], f ? f[1] : boden ? boden(O[0], z) : 0, z, fz * 1.2]; });
+  /* eigene Modelle: Beine fast wie in der Ruhehaltung, die Füße nur leicht zusammen und versetzt. Weiter verschoben verzerren die Schenkel und die Läufe kreuzen sich */
+  if (wo === "ast") h.fuss = [1, -1].map(s => { let z = s * fz, x = O[0] - z * klemm(.8 / Math.tan(w), 0, .7); if (eigen) { x = O[0] - s * fz * .3; z = s * fz * .75; } return [x, boden(x, z), z, 0, 0]; });
+  const fuss = [1, -1].flatMap(s => { const z = s * fz; const f = h.fuss?.[s > 0 ? 0 : 1]; return [f ? f[0] : O[0], f ? f[1] : boden ? boden(O[0], z) : 0, eigen && f ? f[2] : z, fz * 1.2]; });
   let grenze = null; const zeig = (V, b, t, mitHolz) => B.zeichne(h, { V, auge: K.auge }, { fb: null, x: 0, y: 0, w: b, h: t, klar: true, vorher(uL) { leer(); if (H && mitHolz) { if (!grenze) grenze = 1; maleHolz(H, V, K.auge, B.sonne, uL, fuss); } } });
   /* Holz reicht etwas über den Vogel hinaus und läuft weich aus */
   const rand = wo === "ast" ? [.10, 0, .10, 0] : kl ? [0, .06, .0, .06] : [0, 0, 0, 0]; if (H) { cv.width = cv.height = 600; zeig(K.V, 600, 600, false); const u = umriss(cv), px = 2 * radius / 600, mitte = P => { const N = K.V, q = N[3] * P[0] + N[7] * P[1] + N[11] * P[2] + N[15]; return [(1 + (N[0] * P[0] + N[4] * P[1] + N[8] * P[2] + N[12]) / q) * 300, (1 - (N[1] * P[0] + N[5] * P[1] + N[9] * P[2] + N[13]) / q) * 300]; }, o = mitte(O), L = Math.max(u[2] - u[0], u[3] - u[1]);

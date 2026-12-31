@@ -46,10 +46,11 @@ function backe(id) {
   const fB = Buffer.alloc(fest.P.length * 40); fest.P.forEach((p, i) => [...p, ...fest.N[i], ...fest.C[i].map(x => x / 255), fest.K[i]].forEach((x, k) => fB.writeFloatLE(x, i * 40 + k * 4))); const eB = Buffer.alloc(Math.ceil(fest.D.length / 2) * 4); fest.D.forEach((x, i) => eB.writeUInt16LE(x, i * 2));
   /* Kopf: was die App von jedem großen Vogel wissen will, im Maß der App (mcm je echtem cm, g echte cm je Bauplan-cm), dazu alles, was js/greif3d*.js von der Art braucht */
   const g = art.laenge_cm / 54, mcm = art.mcm, e = x => +(x * mcm * g).toFixed(4), P = art.app;
+  if (Object.keys(art.haken || {}).length) throw Error("haken: Funktionen gehören als Satz in SAETZE in js/greif3d-leben.js (vh.satz), die Seite erlaubt kein eval");
   const kopf = { greif3d: 1, ...art.kopfExtra, id, kleid: art.kleid, name: art.name, laenge_cm: art.laenge_cm, spannweite_cm: art.spannweite_cm, g, gross: 1, bau: P.bau || "greif", mcm, box: P.box.map(k => k.map(e)), mitte: P.mitte.map(e), stand: P.stand.map(e), fluegel: { spann: e(P.spann) }, schwanz: { l: e(P.schwanz), spiess: 0 }, wesen: P.wesen,
     nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: { ...K.SK, ACHSE: K.SK.ACHSE }, fl: art.fl, sw: art.sw, glsl: art.glsl, bein: art.bein, form: art.form, vh: art.vh,
     /* der Schatten muss den offenen Flügel ganz fassen */ schatten: { ...art.schatten, r: [art.schatten.r[0], Math.max(art.schatten.r[1], P.spann + 3)] },
-    haken: Object.fromEntries(Object.entries(art.haken || {}).map(([n, f]) => { const q = String(f); try { new Function("return (" + q + ")"); } catch { throw Error("haken." + n + ": als function (…) {…} oder Pfeilfunktion schreiben, nicht in Kurzform"); } return [n, q]; })), ansichten: art.ansichten };
+    ansichten: art.ansichten };
   let kt = Buffer.from(JSON.stringify(kopf, (k, x) => typeof x === "number" ? Math.round(x * 1e5) / 1e5 : x)); while (kt.length % 4) kt = Buffer.concat([kt, Buffer.from(" ")]); const l = Buffer.alloc(4); l.writeUInt32LE(kt.length); const aus = Buffer.concat([l, kt, ...puffer, hB, dB, fB, eB]);
   fs.mkdirSync(A.DATEN, { recursive: true }); fs.writeFileSync(A.datei(id), aus); console.log(id, "Federn", puffer.length, "Haut", haut.P.length, "Schnabel", fest.P.length, "KB", Math.round(aus.length / 1024), zuweit ? "ACHTUNG " + zuweit + " Werte über 40,9 abgeschnitten" : "");
 }

@@ -139,13 +139,19 @@ const VH = {
   haken: {}                                    // Funktionen der Art: flugform(A, regler), taten(werkzeug)
 };
 const misch = (a, b) => { if (!b || typeof b !== "object" || Array.isArray(b)) return b === undefined ? a : b; const r = { ...a }; for (const n in b) r[n] = misch(a?.[n], b[n]); return r; };
+/* Eigene Funktionen von Artengruppen (vh.satz). Sie stehen hier als Code, weil die Seite kein eval erlaubt (CSP) */
+const SAETZE = { falke: {
+  taten: function (w) { return {
+    wippen: { g: 2.5, d: function () { return 3.2; }, los: function () { w.blick.kd = w.zw(-.5, .5); w.blick.kn = -.12; w.blick.kr = 0; }, tu: function (t) { const e = w.puls(t, .2, .5, 2.2, 2.8), s = Math.sin(t * 2 * Math.PI * 1.9); w.naechst = w.T + .8; w.Z.ky = 1.2 * e * s; w.Z.kx = .5 * e * Math.max(0, s); w.Z.kn = w.blick.kn - .1 * e * s; w.Z.nick = -.05 * e * Math.max(0, -s); } },
+    rufen: { g: 1.1, d: function () { return .5 + this.n * .2 + .5; }, los: function () { this.n = 4 + Math.floor(w.zz() * 7); w.blick.kd = w.zw(-.6, .6); w.blick.kn = .06; w.blick.kr = 0; }, tu: function (t) { const x = (t - .35) / .2, i = Math.floor(x), f = x - i, an = w.puls(t, .1, .35, .35 + this.n * .2, .6 + this.n * .2), e = t > .35 && i < this.n ? w.puls(f, 0, .3, .5, .95) : 0; w.naechst = w.T + .8; w.Z.schnabel = an * (.13 + .2 * e); w.Z.kehle = .12 * e; w.Z.kx = .7 * an; w.Z.kn = w.blick.kn + .05 * an; w.Z.nick = -.06 * an; w.Z.plust = .1 * an; w.Z.schwanz = -.06 * e; } }
+  }; }
+} };
 const MERKER = new WeakMap();
 function werte(art) {
   if (art && MERKER.has(art)) return MERKER.get(art);
   const C = misch(VH, art?.vh || {}); C.SK = art.SK;
   C.land = Object.fromEntries(Object.entries(C.land).map(([n, K]) => [n, K.map(e => e.map(x => x === "NICK" ? C.nick : x))]));
-  /* Funktionen kommen als Quelltext im Modellkopf */
-  C.haken = Object.fromEntries(Object.entries(art?.haken || {}).map(([n, q]) => [n, new Function("return (" + q + ")")()]));
+  C.haken = { ...C.haken, ...SAETZE[C.satz] };
   MERKER.set(art, C); return C;
 }
 

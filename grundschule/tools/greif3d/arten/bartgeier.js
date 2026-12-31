@@ -48,7 +48,7 @@ const GELB = [62, 58, 56] /* Wachshaut unter den schwarzen Borsten */, HORN = [1
 /* Auge: sitzt unter dem Wulst, schaut seitlich nach vorn */
 const feldB = feld0 => p => feld0(kw(p)) / KL.s, normalB = n0 => p => n0(kw(p));
 function auge(feld, normal) { const A = augeB(feldB(feld), normalB(normal)); return { ...A, ort: kw(A.ort), m: kw(A.m), r: A.r * KL.s }; }
-function augeB(feld, normal) { const x = 7.8, y = 33.75; let z = 5; while (feld([x, y, z]) > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .6 + .33, n[1] * .4 - .02, n[2]]), r = .84; return { ort: [x, y, z], n: N, m: V.p([x, y, z], N, -.80), r, iris: [238, 224, 190], pupille: .40 }; }
+function augeB(feld, normal) { const x = 7.8, y = 33.75; let z = 5; while (feld([x, y, z]) > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .6 + .33, n[1] * .4 - .02, n[2]]), r = .84; return { ort: [x, y, z], n: N, m: V.p([x, y, z], N, -.80), r, iris: [238, 224, 190], pupille: .40, ring: [176, 24, 14], ringab: .43 }; }
 /* Oberschnabel: Firstlinie und Schneide von der Seite, halbe Breite. Bis t = .45 gelbe Wachshaut */
 const FIRST = [[9.9, 32.9], [10.8, 33.25], [11.75, 33.15], [12.5, 32.75], [13.05, 31.95], [13.15, 30.85], [12.75, 29.75]], KANTE = [[10.2, 31.9], [10.85, 31.75], [11.45, 31.55], [12.0, 31.3], [12.4, 31.05], [12.65, 30.6], [12.7, 29.8]], BREIT = [[.66], [.70], [.68], [.58], [.45], [.27], [.03]];
 const UNTEN_O = [[10.2, 32.02], [10.85, 31.87], [11.45, 31.68], [12.0, 31.43]], UNTEN_U = [[10.2, 31.15], [10.85, 30.92], [11.45, 30.8], [11.95, 30.95]], UNTEN_B = [[.62], [.54], [.42], [.14]];
@@ -181,7 +181,7 @@ const GLSL = {
   else if(g<4.5){/* Schwanz: dunkel schiefergrau mit hellem Schaft */if(un){c=mix(GR*1.6,DU*1.3,smoothstep(.55,.95,y));}else{c=mix(GR*.85,DU,.3+.5*z);}c=mix(c,WE*.55,(1.-smoothstep(.015,.04,ax))*.55*(1.-smoothstep(.7,.92,y)));}
   else if(g<5.5)c=un?DU*1.4:mix(SW,BR*.8,r);
 `,
-  schaft: [.10, .08, .07], bauch: [.62, .36, .15], lid: [[.020, .016, .016], [.45, .03, .02]],
+  schaft: [.10, .08, .07], bauch: [.62, .36, .15], lid: [[.10, .09, .085], [.34, .30, .27]],
   rund: [.30, .24, .42, .45, .13, .35], kerbe: [.60, .56, .56, .72, .80], atem: [28, 20],
   lauf: [.62, .40, .20]
 };

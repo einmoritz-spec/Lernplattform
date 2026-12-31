@@ -43,7 +43,7 @@ const K = { SK, WINKEL, spalt, kiefer, feld, normal, rumpf, kopf, bein, lage, kn
 /* ==================== 2. Kopf: Auge, Schnabel mit Wachshaut, Mundwinkel, Rachen, Zunge, Lidring ==================== */
 const GELB = [238, 190, 30], HORN = [66, 74, 88], SPITZ = [22, 23, 27];
 /* Auge: sitzt unter dem Wulst, schaut seitlich nach vorn */
-function auge(feld, normal) { const x = 7.75, y = 33.8; let z = 5; while (feld([x, y, z]) > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .6 + .33, n[1] * .4 - .02, n[2]]), r = 1.06; return { ort: [x, y, z], n: N, m: V.p([x, y, z], N, -.80), r, iris: [64, 41, 27], pupille: .56 }; }
+function auge(feld, normal) { const x = 7.75, y = 33.8; let z = 5; while (feld([x, y, z]) > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .6 + .33, n[1] * .4 - .02, n[2]]), r = 1.06; return { ort: [x, y, z], n: N, m: V.p([x, y, z], N, -.80), r, iris: [72, 46, 28], pupille: .55, glanz: .72 }; }
 /* Oberschnabel: Firstlinie und Schneide von der Seite, halbe Breite. Bis t = .45 gelbe Wachshaut */
 const FIRST = [[10.4, 33.38], [11.05, 33.46], [11.5, 33.27], [11.97, 32.85], [12.32, 32.18], [12.44, 31.45], [12.2, 30.6]], KANTE = [[10.3, 31.98], [10.85, 31.86], [11.25, 31.7], [11.65, 31.5], [11.93, 31.27], [12.12, 31.05], [12.16, 30.58]], BREIT = [[.74], [.70], [.61], [.49], [.35], [.20], [.025]];
 const UNTEN_O = [[10.2, 31.96], [10.8, 31.82], [11.3, 31.64], [11.7, 31.48]], UNTEN_U = [[10.2, 31.5], [10.8, 31.38], [11.3, 31.33], [11.65, 31.4]], UNTEN_B = [[.58], [.47], [.32], [.10]];
