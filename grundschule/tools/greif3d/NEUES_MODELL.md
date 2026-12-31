@@ -33,18 +33,20 @@ Blick +x, oben +y, rechte Seite +z, Boden y = 0. In der Modelldatei haben Orte h
 | `GF.reihen(feld, normal)` | von Hand gesetzte Reihen (Schultern, Unterschwanzdecken) |
 | `haut` | `h` Maschenweite, `tief(p)` wie weit die Haut unter den Federn liegt (negativ) |
 | `mund` | `yMin` darunter nie Spalt, `innen(x, y, z)` hier keine Haut (im Schnabel), `kehlAb` x, ab dem die Kehle am Spalt nicht bläht |
-| `fl` | Flügel: `ACHSE0`, `AD`, `AN` (angelegte Achse), `HM`, `HH`, `HB` (Hülle: Mitte, Höhe, Breite entlang der Achse), `FEDERN`, `SCHULTER`, `BUERZEL`, `p` |
+| `fl` | Flügel: `ACHSE0`, `AD`, `AN` (angelegte Achse), `HM`, `HH`, `HB` (Hülle: Mitte, Höhe, Breite entlang der Achse), `FEDERN`, `SCHULTER`, `BUERZEL`, `p` . `BUERZEL`: eigene Farbgruppe für die Oberschwanzdecken (z. B. weißer Bürzel der Weihen): `fl.buerzelAr` oder je Eintrag `ar`, etwa 8 (ohne Angabe 4); im Muster dann `g<2.5 && ar>7.5` |
 | `fl.FEDERN` | je Feder `g` Gruppe, `i`, `f`, `z` gefaltet {a, b: [u, w], h}, `o` offen {p: [x, y], w Winkel, L, h}, `B` halbe Breite, `finger` 1 = gefingert (**Zahl der Finger**), `weit`, `art`, `unter` |
 | `fl.p` | nur bei anderem Flügelmaß: `hand` [x, y] Handgelenk (Bussard [-2, 19.5]), `knick`, `hd`, `wink`, `wende`, `twist`, `NY`, `schulter`, `faltX`, Grundwerte `FP` in `js/greif3d.js`. Lange Flügel wie in `arten/rotmilan.js` |
 | `sw` | Schwanz: `richtung`, `oben`, `federn` [{ s Seite, k, w [zu, offen] Grad, z, dach [zu, offen], hoch [zu, offen], L, B, bi, zz, sw }]. Gabel: äußere L länger. Keil: mittlere länger. Stufen ebenso |
 | `glsl` | `muster` (GLSL: setzt `c` der großen Federn je Gruppe `g`; Bänder, Endbinde, Bugfleck, Unterflügel) und `konst` (eigene Farben, eigene GLSL-Funktionen). Farben hier linear, nicht sRGB. `rund`, `kerbe` (Umriss), `schaft`, `bauch`, `lid`, `atem`, `lauf` |
-| `bein` | `farbe`, `kralle`, `knie`, `lauf` (Dicke), `sohle`, `zehen` [[Winkel, Länge]], `zehR`, `hinten`, `krallen`, `krallR`; `befiedert` null oder { bis Anteil des Laufs, reihen, rund, L, B, dick }, Farbe in `glsl.lauf` |
+| `bein` | `farbe`, `kralle`, `knie`, `lauf` (Dicke), `sohle`, `zehen` [[Winkel, Länge]], `zehR`, `hinten`, `krallen`, `krallR`; `befiedert` null oder { bis Anteil des Laufs, reihen, rund, L, B, dick }, Farbe in `glsl.lauf` . Wahlweise in `befiedert`: `lang` (Längenfaktor), `hebt` (stärker abstehend, etwa 0 bis .4), beide Zahl oder Liste je Reihe, und `streu` (zufällige Längenstreuung, etwa .2) |
 | `form` | Rumpf im Flug: `schmal` (9 × [oben, unten, seitlich]), `beuge` (9), `knieFlug`, `laufFlug` |
 | `vh` | Verhalten, nur Abweichungen. Alle Schlüssel mit Grundwerten: `VH` in `js/greif3d-leben.js`, etwa `schlag`, `V`, `R`, `nick`, `flug.hub` (V-Haltung beim Segeln: erste Werte von `hub` und `hand`), `ruettel.anteil` (Turmfalke hoch), `dauerRuettel`, `rufen`, `putz`, `land` |
 | `haken` | Funktionen, wenn Zahlen nicht reichen: `flugform(A, regler)` ändert die Flughaltung, `taten(werkzeug)` gibt eigene Tätigkeiten { name: { g, d, los, tu } } zurück. Sie reisen als Quelltext mit: als `function` oder Pfeilfunktion schreiben, keine Namen von außen benutzen |
 | `schatten` | `r`, `mitte` des Schattenausschnitts; die Spannweite berücksichtigt `form.js` selbst |
 | `kopfExtra` | weitere Felder im Modellkopf, sonst `{}` (nur der Bussard braucht `bussard: 1`) |
-| `ansichten` | eigene oder geänderte Ansichten für `zeigen.js`: { name: [Blick um, von oben, Mitte, halbe Höhe, Haltung] }, etwa `fkopfs`, wenn der Kopf im Flug woanders sitzt |
+| `ansichten` | eigene oder geänderte Ansichten für `zeigen.js`: { name: [Blick um, von oben, Mitte, halbe Höhe, Haltung] }, etwa `fkopfs`, wenn der Kopf im Flug woanders sitzt . Die Flughaltung der Standbilder folgt sonst `vh.nick`, `vh.flug.kopf` und `vh.flugfuss` |
+
+Sammlungsbild: Arten mit eigenem Modell sitzen auf einem dünneren Ast, dessen Schwanzende nach hinten wegläuft, damit der Schwanz frei hängt. Je Art änderbar: `vh.ast` = { `dick` (Faktor, ohne Angabe .72), `winkel` (Grad zur Bildebene, ohne Angabe -14) }.
 
 Federfarben und Gefiederfakten der Art stehen als Gedächtnisstütze in `tools/vogel3d/gross/<id>.js` und `_greife-eulen.js`.
 

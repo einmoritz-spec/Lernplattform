@@ -31,7 +31,7 @@ let d = kugel(p, [6.2, 33.4, 0], [3.8, 3.15, 3.4], -.06); d = weich(d, kugel(p, 
   /* Mulde vor und um das Auge */ d = -weich(-d, kugel(q, [8.9, 33.35, 3.5], [2.2, 1.05, 1.5], 0), .8); return d; }
 const kopf = p => kopf0(schmal(p));
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - 1.2, SK.KNIE[1] + .6, SK.KNIE[2] * s * .90], [SK.FERSE[0] - .5, SK.FERSE[1] + .2, SK.FERSE[2] * s], P.bein.hose[0], P.bein.hose[1]);
-const genau = p => { let d = rumpf(schmal(p)); if (p[1] > 26) d = weich(d, kopf(p), 1.6); if (p[1] < 20) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.5); return d; };
+const genau = p => { let d = rumpf(schmal(p)); if (p[1] > 26) d = weich(d, kopf(p), 1.6); if (p[1] < 22) { for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 2.6); /* Bauchschürze: hockend hängt der Bauch zwischen und vor den Schenkeln herab, so gehen sie in ihn über */ d = weich(d, kegel(p, [SK.KNIE[0] - .2, SK.KNIE[1] + 2.2, 0], [SK.FERSE[0] + .2, SK.FERSE[1] + 2.0, 0], 4.3, 2.0)[0], 2.8); } return d; };
 const KISTE = [[-15, 13], [3.5, 38.5], [-9.5, 9.5]], { feld, normal } = B.feld(genau, KISTE);
 const bogen = B.bogen(SK);
 /* Knochen: 0 Rumpf, 1 bis 5 Hals, 6 Kopf, 7 Unterschnabel, 8 und 9 Bein rechts und links, 10 Schwanz → [a, b, Anteil von b] */
@@ -148,7 +148,8 @@ const SCHULTER0 = (() => { const S = []; for (let r = 0; r < 7; r++) for (let i 
 const BUERZEL0 = (() => { const S = [], Y = [[8, 6.3], [12, 5.9], [16, 5.0], [20, 3.6], [24, 2.1], [30, .4]], Z = [[8, 6.2], [14, 5.0], [18, 3.7], [22, 2.9], [30, 2.6]], C = [[8, 0], [19, .4], [30, -1.6]], pt = (u, a) => { const c = tafel(C, u), y = c + (tafel(Y, u) - c) * Math.cos(a), z = tafel(Z, u) * Math.sin(a); return [ACHSE0[0] + AD[0] * u + AN[0] * y, ACHSE0[1] + AD[1] * u + AN[1] * y, z]; }; [[18, 27.6, 5], [14.6, 23.4, 5], [11.4, 19, 4]].forEach(([u0, u1, n], r) => { for (let i = 0; i < n; i++) { const a = ((i + .5) / n * 2 - 1) * 1.05, e = u1 - 1.6 * a * a + .3 * wuerfel(i, r + 20); S.push({ P: [pt(u0, a), pt((u0 + e) / 2, a * .97), pt(e, a * .9)], w: [[.4, 1, 1], [0, .4, .9], [0, 0, .35]][r], a, r, i, B: 1.75 }); } }); return S; })();
 const streck = q => [q[0] * LU, q[1]];
 const SCHULTER = SCHULTER0.map(f => ({ ...f, a: streck(f.a), b: streck(f.b) }));
-const BUERZEL = BUERZEL0;
+/* die Bürzeldecken liegen als Punkte im Raum, sie wandern mit dem Rumpf mit, sonst stehen sie beim flacher gedrehten Körper als Zipfel hoch */
+const BUERZEL = BUERZEL0.map(f => ({ ...f, P: f.P.map(q => { const o = [q[0], q[1], q[2] * .85]; return rumpfW(o); }) }));
 /* Schwanz: je Feder Winkel w (Grad), Wölbung dach und Höhe hoch, jeweils [zu, gefächert], Ansatz z, Länge L, halbe Breite B. s Seite, k Nummer von der Mitte */
 const ST = P.schwanz, SCHWANZ = { richtung: [-.70, -.714, 0], oben: [-.714, .70, 0], federn: [...Array(12)].map((_, i) => { const s = i % 2 ? 1 : -1, k = Math.floor(i / 2), f = (k + .5) / 6; return { s, k, w: [s * f * ST.zu, s * f * ST.auf], z: s * f * 1.3, dach: [s * f * .95, s * f * .12], hoch: [.55 - k * .10 - f * f * .9 - (s > 0 ? .04 : 0), .55 - k * .10 - (s > 0 ? .04 : 0)], L: ST.mitte + (ST.aussen - ST.mitte) * (k / 5) ** 1.5, B: ST.B, bi: -.03, zz: (i * .37 + .2) % 1, sw: .012 }; }) };
 
@@ -208,8 +209,8 @@ module.exports.bau = bau;
 function ROTMILAN() {
   return {
     name: "Rotmilan", laenge_cm: 63, spannweite_cm: 160, mcm: .2609, saat: 20261231,
-    beta: 1, hoch: -3.0, kopf: { gross: .88, ort: [.0, -1.0] }, dick: [.86, .82, .80],
-    bein: { knie: [-.3, 10.4, 3.8], ferse: [-3.2, 4.4, 3.3], fuss: [-.3, .75, 3.0], hose: [3.0, 1.5], farbe: [226, 176, 46], lauf: [.50, .08, .14], zehen: [[.56, 2.8], [0, 3.6], [-.60, 2.7]] },
+    beta: 1, hoch: -5.6, kopf: { gross: .88, ort: [.0, -1.0] }, dick: [.86, .82, .80],
+    bein: { knie: [.8, 8.0, 3.6], ferse: [-2.2, 2.9, 3.1], fuss: [-.3, .75, 3.0], hose: [3.6, 1.6], farbe: [226, 176, 46], lauf: [.50, .08, .14], zehen: [[.56, 2.8], [0, 3.6], [-.60, 2.7]] },
     auge: { r: .98, iris: [184, 154, 96], pupille: .46 },
     schnabel: { GELB: [236, 192, 52], HORN: [134, 122, 100], SPITZ: [34, 30, 30], gross: .96 },
     nacken: 26.5,
@@ -234,7 +235,7 @@ function ROTMILAN() {
     steiss: z => ({ c: V.mi([204, 150, 106], [222, 182, 140], z), typ: 0, randb: 0, franse: .8, breit: .25, heb: .16 }),
     buerzelfarbe: z => ({ c: V.mi([142, 72, 38], [176, 96, 50], z), typ: 0, rand: [200, 130, 80], randb: .12, franse: .35, breit: .24, heb: .08 }),
     fl: { LU: 1.09, LANG: 1.15, CH: .83, hand: 1.0, bug: -3.4, huelle: [.82, .80], finger: 4 },
-    schwanz: { mitte: 22.5, aussen: 31.5, B: 1.7, zu: 4.5, auf: 46, richtung: [-.67, -.74], flugfaecher: .55 },
+    schwanz: { mitte: 22.0, aussen: 33.0, B: 1.7, zu: 4.5, auf: 42, richtung: [-.67, -.74], flugfaecher: .45 },
     glsl: {
       konst: `const vec3 DU=vec3(.040,.026,.019),BR=vec3(.11,.055,.030),HE=vec3(.46,.30,.17),RO=vec3(.42,.115,.028),RU=vec3(.28,.085,.028),SW=vec3(.012,.010,.009),WE=vec3(.80,.76,.68),GR=vec3(.20,.16,.13);`,
       muster: `
@@ -247,7 +248,7 @@ function ROTMILAN() {
 `,
       schaft: [.34, .24, .16], bauch: [.28, .10, .035], lid: [[.20, .15, .08], [.16, .12, .08]]
     },
-    box: [[-35, 14], [-5, 34]], wesen: { gleiten: .85, gewichte: { ruetteln: 0 } },
+    box: [[-39, 14], [-12, 34]], wesen: { gleiten: .85, gewichte: { ruetteln: 0 } },
     vh: { schlag: 2.4, ruettel: { anteil: 0, dauer: [3, 5] }, flug: { hub: [.12, .08, .25], amp: [.52, .72, .36], hand: .02, faecher: [.55, .2, .9], pfeil: [.10, .14] } },
     ansichten: { seite: [0, 3, [-11, 17, 0], 29, {}], schraeg: [38, 6, [-5, 17, 0], 26, {}], links: [180, 3, [-11, 17, 0], 29, {}] }
   };

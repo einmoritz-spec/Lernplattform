@@ -7,8 +7,8 @@ const { mi, auf, V } = require("../rechnen.js"), { bau } = require("./rotmilan.j
 /* was beide Weihen teilen: Bau und Verhalten */
 function WEIHE() {
   return {
-    beta: 3, hoch: -.6, kopf: { gross: .90, ort: [-.3, -.5] }, dick: [.84, .80, .78], schleier: true, nacken: 26.5,
-    bein: { knie: [-.3, 12.1, 3.5], ferse: [-2.9, 5.8, 3.0], fuss: [-.1, .75, 2.8], hose: [2.7, 1.25], farbe: [232, 188, 40], lauf: [.42, .07, .12], zehen: [[.56, 2.6], [0, 3.3], [-.60, 2.5]] },
+    beta: 3, hoch: -3.4, kopf: { gross: .90, ort: [-.3, -.5] }, dick: [.84, .80, .78], schleier: true, nacken: 26.5,
+    bein: { knie: [.7, 9.6, 3.3], ferse: [-2.1, 4.0, 2.8], fuss: [-.1, .75, 2.8], hose: [3.3, 1.4], farbe: [232, 188, 40], lauf: [.42, .07, .12], zehen: [[.56, 2.6], [0, 3.3], [-.60, 2.5]] },
     fl: { LU: 1.08, LANG: 1.06, CH: .84, hand: .98, bug: -2.8, huelle: [.82, .80], finger: 5 },
     wesen: { gleiten: .65, gewichte: { ruetteln: 0 } },
     vh: { schlag: 2.8, ruettel: { anteil: 0, dauer: [3, 5] }, V: 620, flug: { hub: [.38, .12, .30], amp: [.52, .72, .36], hand: .26, faecher: [.35, .15, .9], pfeil: [.05, .12] } },

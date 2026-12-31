@@ -198,13 +198,14 @@ function bild(gl, bin, _, wahl = {}) {
     }
     /* Schwanz: die Art gibt je Feder Lage zu und gefächert an (art.sw) */
     const X = art.sw.richtung, ob = art.sw.oben, sr = E.schwanz, fa = h.faecher; for (const f of ST) { const w = mi(f.w[0], f.w[1], fa) * G, d = v.p(v.m(X, cos(w)), [0, 0, 1], sin(w)), n = orth(v.p(ob, [0, 0, 1], mi(f.dach[0], f.dach[1], fa)), d), R = v.p([SK.SCHWANZ[0], SK.SCHWANZ[1], f.z], ob, mi(f.hoch[0], f.hoch[1], fa)); setz(L.pkt(sr, R), f.L, q.dreh(sr.r, d), f.B, q.dreh(sr.r, n), f.bi, 4, f.k, 0, f.zz, f.sw, 1, 0, f.s); }
-    for (const S of BUERZEL) { const P = S.P.map((p, i) => { const q = h.schlank ? form(p) : p; return v.mi(q, L.pkt(sr, q), S.w[i]); }), g = bogenlage(P[0], P[1], P[2], [AN[0] * cos(S.a), AN[1] * cos(S.a), sin(S.a)], 0); setz(g.R, g.L, g.D, S.B, g.N, g.bi, 2, S.i, 4, (S.r * .31 + S.i * .43) % 1, 0, 0, 0, S.a > 0 ? 1 : -1); }
+    for (const S of BUERZEL) { const P = S.P.map((p, i) => { const q = h.schlank ? form(p) : p; return v.mi(q, L.pkt(sr, q), S.w[i]); }), g = bogenlage(P[0], P[1], P[2], [AN[0] * cos(S.a), AN[1] * cos(S.a), sin(S.a)], 0); setz(g.R, g.L, g.D, S.B, g.N, g.bi, 2, S.i, S.ar ?? art.fl.buerzelAr ?? 4, (S.r * .31 + S.i * .43) % 1, 0, 0, 0, S.a > 0 ? 1 : -1); }
     if (LF) laufFedern(E, j);
   }
-  /* befiederte Läufe (Adler, Bartgeier): kurze Federn rund um den Lauf, von der Ferse nach unten bis zum Anteil LF.bis. Stehen schon in Weltmaßen */
+  /* befiederte Läufe (Adler, Bartgeier): kurze Federn rund um den Lauf, von der Ferse nach unten bis zum Anteil LF.bis. Stehen schon in Weltmaßen.
+     Wahlweise je Reihe oder für alle: LF.lang (Längenfaktor), LF.hebt (stärker vom Lauf abstehend), dazu LF.streu (zufällige Längenstreuung, Anteil) */
   function laufFedern(E, j) {
     for (const [nr, { ferse, fuss }] of E.bein.entries()) { const ab = v.p(fuss, ferse, -1), ri = v.e(ab), A = v.e(v.x(ri, abs(ri[1]) > .85 ? [1, 0, 0] : [0, 1, 0])), Bn = v.x(ri, A);
-      for (let r = 0; r < LF.reihen; r++) for (let i = 0; i < LF.rund; i++) { const t = r / LF.reihen * LF.bis, w = 2 * PI * (i + (r % 2) * .5) / LF.rund, aus = v.p(v.m(A, cos(w)), Bn, sin(w)), d = v.e(v.p(ri, aus, .22)), n = v.e(v.p(aus, d, -v.k(aus, d))), R = v.p(v.p(ferse, ab, t), aus, LF.dick * (1 - .4 * t)); FA.set([...R, LF.L * (1 - .25 * t), ...d, LF.B, ...n, -.04, 8, i, 0, ((r * 13 + i + nr * 5) * .618) % 1, 0, 0, 0, i % 2 ? 1 : -1], j++ * FW); } }
+      for (let r = 0; r < LF.reihen; r++) for (let i = 0; i < LF.rund; i++) { const t = r / LF.reihen * LF.bis, w = 2 * PI * (i + (r % 2) * .5) / LF.rund, aus = v.p(v.m(A, cos(w)), Bn, sin(w)), zuf = ((r * 29 + i * 7 + nr * 3) * .7548) % 1, je = (x, sonst) => Array.isArray(x) ? x[r] ?? sonst : x ?? sonst, lang = je(LF.lang, 1) * (1 + (LF.streu || 0) * (2 * zuf - 1)), d = v.e(v.p(ri, aus, .22 + je(LF.hebt, 0))), n = v.e(v.p(aus, d, -v.k(aus, d))), R = v.p(v.p(ferse, ab, t), aus, LF.dick * (1 - .4 * t)); FA.set([...R, LF.L * (1 - .25 * t) * lang, ...d, LF.B, ...n, -.04, 8, i, 0, ((r * 13 + i + nr * 5) * .618) % 1, 0, 0, 0, i % 2 ? 1 : -1], j++ * FW); } }
   }
   /* ---------- Beine ---------- */
   const GELB = BEIN.farbe, KRALLE = BEIN.kralle;

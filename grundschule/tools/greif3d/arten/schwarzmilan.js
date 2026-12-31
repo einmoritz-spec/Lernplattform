@@ -5,8 +5,8 @@ const { mi, auf, V } = require("../rechnen.js"), { bau } = require("./rotmilan.j
 function SCHWARZMILAN() {
   return {
     name: "Schwarzmilan", laenge_cm: 56, spannweite_cm: 145, mcm: .2572, saat: 20261232,
-    beta: 2, hoch: -2.9, kopf: { gross: .90, ort: [0, -1.0] }, dick: [.88, .84, .82],
-    bein: { knie: [-.3, 10.5, 3.8], ferse: [-3.2, 4.5, 3.3], fuss: [-.3, .75, 3.0], hose: [3.1, 1.55], farbe: [212, 164, 46], lauf: [.52, .08, .14], zehen: [[.56, 2.8], [0, 3.6], [-.60, 2.7]] },
+    beta: 2, hoch: -5.5, kopf: { gross: .90, ort: [0, -1.0] }, dick: [.88, .84, .82],
+    bein: { knie: [.8, 8.1, 3.6], ferse: [-2.2, 2.9, 3.1], fuss: [-.3, .75, 3.0], hose: [3.6, 1.6], farbe: [212, 164, 46], lauf: [.52, .08, .14], zehen: [[.56, 2.8], [0, 3.6], [-.60, 2.7]] },
     auge: { r: .98, iris: [128, 102, 66], pupille: .52 },
     schnabel: { GELB: [228, 180, 44], HORN: [62, 62, 68], SPITZ: [18, 18, 22], gross: .96 },
     nacken: 26.5,

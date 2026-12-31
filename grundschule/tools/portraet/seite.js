@@ -55,22 +55,26 @@ function mitAufraeumen(tu) { const weg = [], S = ["Buffer", "VertexArray", "Text
 
 function vogel(bin, W) {
   const { M, v } = Vogel3D, art = JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true)))), gross = !!art.gross, wo = W.wo, gier = W.gier, neig = W.neig ?? 5, kl = wo === "stamm" ? W.kopf || 1 : 0;
-  const breit = gross ? art.box[0][1] - art.box[0][0] : 7, fz = gross ? Math.abs(art.stand?.[2] ?? .5) : .58, r = wo === "stamm" ? (gross ? breit * .17 : 1.5) : W.dick || (gross ? Math.max(fz * 1.1, breit * .06) : .78), w = gier * G;
+  /* Arten mit eigenem Modell (tools/greif3d) haben lange Schwänze: dünnerer Ast, dessen Schwanzende nach hinten wegläuft, sonst verdeckt er den Schwanz. Je Art: vh.ast = { dick (Faktor), winkel (Grad zur Bildebene) } */
+  const eigen = wo === "ast" && !!art.greif3d, astw = eigen ? { dick: .72, winkel: -14, ...art.vh?.ast } : null;
+  const breit = gross ? art.box[0][1] - art.box[0][0] : 7, fz = gross ? Math.abs(art.stand?.[2] ?? .5) : .58, r = wo === "stamm" ? (gross ? breit * .17 : 1.5) : (W.dick || (gross ? Math.max(fz * 1.1, breit * .06) : .78)) * (astw ? astw.dick : 1), w = astw ? astw.winkel * G : gier * G;
   /* Ast quer zum Blick, der Vogel sitzt schräg darauf. Stamm: liegt für das Modell waagerecht, Kamera und Sonne kippen */
   const X = wo === "ast" ? [Math.cos(w), 0, -Math.sin(w)] : [1, 0, 0], Q = [-X[2], 0, X[0]], fx = gross ? art.stand?.[0] ?? 0 : .30, O = [fx, 0, 0], ab = (x, z) => (x - O[0]) * Q[0] + z * Q[2], H = wo === "ast" || kl ? { r, x: X, q: Q, o: O } : null;
   const boden = H ? (x, z) => { const d = klemm(ab(x, z), -r * .97, r * .97); return Math.sqrt(r * r - d * d) - r; } : undefined, B = Vogel3D.bild(gl, bin, federn, { boden, progs: progV, schatten: 2048 }), h = Vogel3D.haltung(), a = B.art, posen = a.posen || {};
   if (kl) B.sonne = v.e([.55 * kl, .75, .5]); if (wo === "wasser") h.wasser = 1; const pose = [wo === "ast" && "sitz", wo !== "wasser" && wo !== "flug" && "land"].find(n => n && posen[n]); if (gross && pose) h.posen = { [pose]: 1 };
   if (gross && a.bau === "schwimmer" && wo === "boden") h.y = -a.stand[1]; if (W.kd) h.kd = W.kd; if (wo === "flug") { Object.assign(h, { fl: 1, fr: 1, flug: 1, faecher: .5, schwanz: 0, sl: .25, sr: .25 }); const f = Vogel3D.flugfuss(a); h.fuss = [1, -1].map(s => [f.x, f.y, s * f.z, 0, f.ein, f.hebt]); } Object.assign(h, W.haltung);
   const [[x0, x1], [y0, y1]] = gross ? a.box : [[-5, 5], [-3, 7]], sp = wo === "flug" ? a.fluegel.spann : 0, m = sp ? [...a.mitte.slice(0, 2), 0] : [(x0 + x1) / 2, (y0 + y1) / 2 + (h.y || 0), 0], radius = Math.max(Math.hypot(x1 - x0, y1 - y0) / 2, sp) * 1.35 + 1, K = kamera(M, v, m, radius, gier, neig, kl);
-  if (H) { H.l = radius * 1.6; H.ende = [0, 1]; }
+  /* schräg nach hinten laufender Ast erscheint verkürzt: entsprechend länger */
+  const lang = eigen ? 1 / Math.max(.55, Math.cos(gier * G - w)) : 1; if (H) { H.l = radius * 1.6 * lang; H.ende = [0, 1]; }
   /* Füße entlang des Astes, sonst hängt der vordere herunter */
-  if (wo === "ast") h.fuss = [1, -1].map(s => { const z = s * fz, x = O[0] - z * klemm(.8 / Math.tan(w), 0, .7); return [x, boden(x, z), z, 0, 0]; });
+  /* eigene Modelle: Füße auf den dünnen Ast gerückt und so versetzt, dass beide zu sehen sind */
+  if (wo === "ast") h.fuss = [1, -1].map(s => { const z = s * (eigen ? Math.min(fz, r * .8) : fz), x = O[0] - z * (eigen ? -.65 : klemm(.8 / Math.tan(w), 0, .7)); return [x, boden(x, z), z, 0, 0]; });
   const fuss = [1, -1].flatMap(s => { const z = s * fz; const f = h.fuss?.[s > 0 ? 0 : 1]; return [f ? f[0] : O[0], f ? f[1] : boden ? boden(O[0], z) : 0, z, fz * 1.2]; });
   let grenze = null; const zeig = (V, b, t, mitHolz) => B.zeichne(h, { V, auge: K.auge }, { fb: null, x: 0, y: 0, w: b, h: t, klar: true, vorher(uL) { leer(); if (H && mitHolz) { if (!grenze) grenze = 1; maleHolz(H, V, K.auge, B.sonne, uL, fuss); } } });
   /* Holz reicht etwas über den Vogel hinaus und läuft weich aus */
   const rand = wo === "ast" ? [.10, 0, .10, 0] : kl ? [0, .06, .0, .06] : [0, 0, 0, 0]; if (H) { cv.width = cv.height = 600; zeig(K.V, 600, 600, false); const u = umriss(cv), px = 2 * radius / 600, mitte = P => { const N = K.V, q = N[3] * P[0] + N[7] * P[1] + N[11] * P[2] + N[15]; return [(1 + (N[0] * P[0] + N[4] * P[1] + N[8] * P[2] + N[12]) / q) * 300, (1 - (N[1] * P[0] + N[5] * P[1] + N[9] * P[2] + N[13]) / q) * 300]; }, o = mitte(O), L = Math.max(u[2] - u[0], u[3] - u[1]);
     if (kl) { const e = Math.min(o[1] - u[1], u[3] - o[1]) + L * .05, f = Math.max(o[1] - u[1], u[3] - o[1]) + L * .05; H.o = v.p(O, [kl * ((o[1] - (u[1] + u[3]) / 2) * px), 0, 0]); const g = ((u[3] - u[1]) / 2 + L * .06) * px / r; H.ende = [g * .62, g]; const s = kl > 0 ? 2 : 0, kante = o[0] + kl * r * 2.12 / px; rand[s] = Math.max(0, kl > 0 ? kante - u[2] : u[0] - kante) / L; }
-    else { const g = Math.min(Math.max(o[0] - u[0], u[2] - o[0]) + L * .10, L * .62) * px / r; H.ende = [g * .60, g]; rand[0] = Math.max(0, (g * r / px - (o[0] - u[0])) / L); rand[2] = Math.max(0, (g * r / px - (u[2] - o[0])) / L); rand[3] = Math.max(0, (o[1] + 2 * r / px - u[3]) / L); } }
+    else { const g = Math.min(Math.max(o[0] - u[0], u[2] - o[0]) + L * .10, L * .62) * px / r; H.ende = [g * .60 * lang, g * lang]; rand[0] = Math.max(0, (g * r / px - (o[0] - u[0])) / L); rand[2] = Math.max(0, (g * r / px - (u[2] - o[0])) / L); rand[3] = Math.max(0, (o[1] + 2 * r / px - u[3]) / L); } }
   const A = aufnahme(M, K.V, zeig, rand); if (wo === "wasser") return spiegeln(A, A.ort([m[0], 0, 0])[1]); if (wo === "boden") { const y = A.ort([fx, 0, 0])[1], q = A.ort([m[0], 0, 0])[0], b = A.B * (gross && (y1 - y0) > (x1 - x0) * 1.2 ? .30 : .27), xf = A.ort([fx, 0, 0])[0]; return schatten(A, (xf + q) / 2 - b, (xf + q) / 2 + b, y); } return A.c;
 }
 
