@@ -1,4 +1,4 @@
-/* Art laden: die Kennung ist der Dateiname in arten/, „<art>-w“ das Weibchen aus derselben Datei (außer es gibt eine eigene). */
+/* Art laden: die Kennung ist der Dateiname in arten/, „<art>-<kleid>“ ein anderes Kleid aus derselben Datei (außer es gibt eine eigene): w Weibchen, jung, winter, herbst, w-winter, w-herbst. */
 "use strict";
 const fs = require("fs"), path = require("path"), ORT = path.join(__dirname, "arten"), DATEN = process.env.DATEN || path.join(__dirname, "daten");
 function lade(id) {

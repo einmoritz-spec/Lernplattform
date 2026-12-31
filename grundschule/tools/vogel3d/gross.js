@@ -177,5 +177,5 @@ function backe(id, kleid = "") {
 }
 /* Alle Arten der Startseite ohne eigenes Datenblatt in arten/ */
 const uebrige = () => Object.keys(JSON.parse(fs.readFileSync(path.join(WERK, "daten.json"), "utf8"))).filter(id => !fs.existsSync(path.join(__dirname, "arten", id + ".js")));
-module.exports = { backe, blatt, kleider, uebrige, ist: id => !fs.existsSync(path.join(__dirname, "arten", id + ".js")) && !!werkstatt().ARTEN[id] };
+module.exports = { backe, blatt, werkstatt, kleider, uebrige, ist: id => !fs.existsSync(path.join(__dirname, "arten", id + ".js")) && !!werkstatt().ARTEN[id] };
 if (require.main === module) { const [, , id, kleid] = process.argv; if (id === "liste") console.log(uebrige().map(i => [i, ...kleider(i)].join(" ")).join("\n")); else if (id === "alle") for (const i of uebrige()) for (const k of ["", ...kleider(i)]) try { backe(i, k); } catch (e) { console.log("FEHLER", i, k, e.message); } else backe(id, kleid); }
