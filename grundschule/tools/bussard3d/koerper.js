@@ -23,10 +23,13 @@ const lage = p => { let b = null, d = 1e9; for (const s of S) { const e = (p[0] 
 /* Halsbogen in Ruhe, t 0 am Rumpf, 1 am Schädel */
 const bogen = t => { const A = SK.HALS_A, H = SK.HALS_H, l = Math.hypot(H[0] - A[0], H[1] - A[1]) / 3, P = [A, [A[0] + SK.HALS_TA[0] * l, A[1] + SK.HALS_TA[1] * l], [H[0] - SK.HALS_TH[0] * l, H[1] - SK.HALS_TH[1] * l], H], a = 1 - t; return [0, 1].map(i => a * a * a * P[0][i] + 3 * a * a * t * P[1][i] + 3 * a * t * t * P[2][i] + t * t * t * P[3][i]); };
 /* Knochen: 0 Rumpf, 1 bis 5 Hals, 6 Kopf, 7 Unterschnabel, 8 und 9 Bein rechts und links, 10 Schwanz → [a, b, Anteil von b] */
+const spalt = x => 32.2 - .1 * Math.max(0, x - 8.5) - .12 * Math.max(0, x - 10);
 function knochen(p) {
   if (p[1] < 17 && p[0] > -9) { const s = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, s); if (d < .5 && (t > .25 || rumpf(p) > .2)) return [0, s > 0 ? 8 : 9, auf(.05, .6, t)]; }
   if (p[1] < 21 || p[0] < -5) return p[0] < -10.5 ? [0, 10, auf(-10.5, -12.6, p[0])] : [0, 0, 0];
   let b = 0, d = 1e9; for (let i = -12; i <= 60; i++) { const t = i / 48, c = t < 0 ? V.p([...SK.HALS_A, 0], [...SK.HALS_TA, 0], t * 9) : t > 1 ? V.p([...SK.HALS_H, 0], [...SK.HALS_TH, 0], (t - 1) * 8) : bogen(t), e = Math.hypot(p[0] - c[0], p[1] - c[1]); if (e < d) { d = e; b = t; } }
-  /* der Schädel selbst ist starr */ const starr = auf(.5, -.6, kopf(p)) * auf(30.2, 32.2, p[1] + .35 * (p[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k)); return [i, i + 1, k - i];
+  /* der Schädel selbst ist starr */ const starr = auf(.5, -.6, kopf(p)) * auf(30.2, 32.2, p[1] + .35 * (p[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k));
+  /* Kinn geht mit dem Unterschnabel auf */ if (k > 5.7 && p[0] > 8.2 && p[1] < spalt(p[0])) return [6, 7, auf(8.2, 10.4, p[0]) * auf(5.7, 6, k) * auf(29.6, 30.9, p[1]) * auf(0, .12, spalt(p[0]) - p[1])];
+  return [i, i + 1, k - i];
 }
-module.exports = { SK, feld, normal, rumpf, kopf, bein, lage, knochen, bogen, KISTE };
+module.exports = { SK, spalt, feld, normal, rumpf, kopf, bein, lage, knochen, bogen, KISTE };

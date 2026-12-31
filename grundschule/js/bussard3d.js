@@ -37,7 +37,7 @@ const haltung = () => ({
 const ACHSE0 = [3.4, 24.5], AD = [-.750, -.661], AN = [-.661, .750], G = PI / 180;
 const tafel = (T, x) => { if (x <= T[0][0]) return T[0][1]; for (let i = 1; i < T.length; i++) if (x <= T[i][0]) return mi(T[i - 1][1], T[i][1], auf(0, 1, (x - T[i - 1][0]) / (T[i][0] - T[i - 1][0])) * .35 + .65 * (x - T[i - 1][0]) / (T[i][0] - T[i - 1][0])); return T[T.length - 1][1]; };
 /* Hülle des angelegten Flügels: Mitte, halbe Höhe und halbe Breite entlang der Achse */
-const HM = [[-4, .2], [6, .0], [12, .2], [18, .5], [24, .2], [32, -.8], [40, -2.0]], HH = [[-5, 2.6], [-3, 3.7], [-1, 4.7], [1, 5.5], [3, 6.1], [6, 6.6], [9, 6.8], [14, 6.2], [20, 4.7], [26, 3.4], [32, 2.75], [40, 2.4]], HB = [[-5, 2.6], [-3.5, 3.6], [-2, 4.8], [0, 6.5], [2, 7.4], [5, 7.8], [9, 7.5], [14, 6.5], [19, 5.2], [24, 4.1], [30, 3.2], [40, 2.5]];
+const HM = [[-4, .1], [2, -.3], [8, -.55], [14, -.3], [19, .1], [24, .2], [32, -.8], [40, -2.0]], HH = [[-5, 2.6], [-3, 3.7], [-1, 4.7], [1, 5.4], [3, 5.9], [6, 6.2], [9, 6.3], [14, 5.7], [20, 4.5], [26, 3.4], [32, 2.75], [40, 2.4]], HB = [[-5, 2.6], [-3.5, 3.6], [-2, 4.8], [0, 6.5], [2, 7.4], [5, 7.8], [9, 7.5], [14, 6.5], [19, 5.2], [24, 4.1], [30, 3.2], [40, 2.5]];
 /* Vorn (u unter 0) taucht die Hülle in den Rumpf: die Decken wachsen aus dem Brustgefieder, der Bug wird rund */
 function huelle(u, w, h) { const m = tafel(HM, u), H = tafel(HH, u), B = tafel(HB, u), a = klemm((w - m) / ((H + B) * .5), -.95, 1.5), s = sin(a), c = cos(a), y = m + s * (H + h), z = c * (B + h); return [ACHSE0[0] + AD[0] * u + AN[0] * y, ACHSE0[1] + AD[1] * u + AN[1] * y, z]; }
 const quer = (u, a) => tafel(HM, u) + a * (tafel(HH, u) + tafel(HB, u)) * .5, wuerfel = (k, s) => { const x = sin(k * 127.1 + s * 311.7) * 43758.5453; return (x - floor(x)) * 2 - 1; };
@@ -77,7 +77,7 @@ const V_KLEIN = `#version 300 es
 precision highp float;layout(location=0)in vec2 a;layout(location=1)in vec4 iP;layout(location=2)in vec4 iN;layout(location=3)in vec4 iD;layout(location=4)in vec4 iC;layout(location=5)in vec4 iR;layout(location=6)in vec4 iM;layout(location=7)in vec4 iB;layout(location=8)in vec4 iX;
 ${KNOCHEN}${FARBE}uniform mat4 uV,uL;uniform vec3 uAuge,uWind;uniform float uPlust,uAtem,uKehle,uBreit;out vec2 u;out vec3 vN,vG,vD,vP,vS;flat out vec4 vC,vR,vM;flat out vec4 vE;out float vL;
 void main(){vec3 p=iP.xyz*40.95875,n=normalize(iN.xyz),d=normalize(iD.xyz);float L=iP.w*13.1068,fall=iN.w,se=iD.w,f=a.y;
-  vec3 q=cross(n,d);float pl=uPlust*(.55+.45*se),heb=iX.w*.30+.55*pl+uKehle*iX.z*.8,B=L*iX.x*uBreit;
+  vec3 q=cross(n,d);float pl=uPlust*(.55+.45*se),heb=iX.w*.30+.55*pl+uKehle*iX.z*.28,B=L*iX.x*uBreit;
   vec3 r=p+n*(.05+.05*abs(se)+pl*L*.10)+d*L*f*(1.-.10*pl)+n*(L*heb*f*(1.-.55*f)-fall*L*f*f*.85)+q*(a.x*B+se*.05*L*f*f)-n*a.x*a.x*B*.30;r+=n*uAtem*.10*smoothstep(28.,20.,p.y);
   vec3 t=normalize(d+n*(heb*(1.-1.1*f)-fall*1.7*f)),nn=normalize(n-d*(heb*(1.-1.1*f)-fall*1.7*f)+q*a.x*.45),g=n,t2=t,o=p;int A=int(iB.y*255.+.5),Z=int(iB.z*255.+.5);
   gelenk(A,Z,iB.w,r,nn,t);gelenk(A,Z,iB.w,o,g,t2);r+=uWind*L*f*f*(.6+.4*se);
@@ -92,7 +92,7 @@ void main(){if(vP.y<uWasser)discard;float x=u.x,ax=abs(x),y=u.y,z=vE.x,fr=vE.z;
   float r=ax/max(pr,.05),lod=1.-smoothstep(.35,1.1,fwidth(ba)),st=mix(1.,.86+.28*ra1(ba,z*9.),lod);
   vec3 c=vC.rgb;float t=floor(vM.w+.5),m=0.;
   if(t>.5&&t<1.5||t>4.5){/* Strichfeder: dunkler Tropfen am Schaft */m=smoothstep(.62,.30,ax/max(.1,pr)*vE.y*.62+.25*smoothstep(.75,1.,y));}
-  else if(t>1.5&&t<2.5){/* Querbänder, leicht gebogen */float s=(y-.55)*vE.y-ax*ax*.45+(vM.w-t)*1.25;m=smoothstep(-.05,.35,sin(s*6.2832));}
+  else if(t>1.5&&t<2.5){/* Querbänder, leicht gebogen */float s=(y-.55)*vE.y-ax*ax*.55+(vM.w-t)*1.25+(ra1(x*3.,z*40.)-.5)*.22;m=smoothstep(-.25,.65,sin(s*6.2832))*(.72+.28*hs(vec2(z,4.)));}
   else if(t>2.5&&t<3.5){m=smoothstep(1.,.7,length(vec2(x*1.8,(y-.72)/.16)));}
   c=mix(c,vM.rgb,m);float ra=max(smoothstep(1.-vR.a*2.1,1.-vR.a*.7,r),smoothstep(1.-vR.a*1.2,1.-vR.a*.35,y));/* Brustfeder: heller Strich an den Kanten, eine Seite stärker */if(tr>.5)ra=smoothstep(vR.a*1.5,vR.a*.7,(pr-ax)*(x*(z-.5)>0.?1.:2.2))*smoothstep(.3,.65,y);c=mix(c,vR.rgb,ra*step(.01,vR.a));
   c*=mix(1.,.55,smoothstep(.07,.02,ax)*smoothstep(.95,.3,y)*(1.-fr)*lod);c*=st*mix(.50,1.06,smoothstep(.12,.72,y));
@@ -171,7 +171,7 @@ function bild(gl, bin, _, wahl = {}) {
     const B = [{ r: [0, 0, 0, 1], t: [0, 0, 0] }]; for (let i = 1; i <= 5; i++) { const t = i / 6, [p0, d0] = HR[i - 1], [p, d] = bogen(H, tH, t), dw = q.a(d[0], d[1], d[2], h.kd * auf(.02, 1.05, t)), r = q.mal(dw, q.von(d0, d)); B.push({ r, t: v.p(p, q.dreh(r, p0), -1) }); } B.push(kopf);
     const KI = [...SK.KIEFER, 0], uk = q.mal(lokal, q.a(0, 0, 1, -h.schnabel)); B.push({ r: uk, t: v.p(L.pkt(kopf, KI), q.dreh(uk, KI), -1) });
     /* Beine: Fuß steht, Knie sitzt im Rumpf, die Ferse ergibt sich aus zwei Längen */
-    E.bein = []; const inv = q.inv(rk); for (const s of [1, -1]) { const F = h.fuss ? h.fuss[s > 0 ? 0 : 1] : (() => { const o = q.dreh(rd, [SK.FUSS[0] - .5 * s, 0, SK.FUSS[2] * s]); return [h.x + o[0], boden(h.x + o[0], h.z + o[2]), h.z + o[2], h.dreh, 0, 0]; })(), kl = [SK.KNIE[0] - 3 * h.flug, SK.KNIE[1] + 4.2 * h.flug, SK.KNIE[2] * s * (1 - .35 * h.flug)], knie = L.pkt(K, kl), fuss = [F[0], F[1] + SK.FUSS[1], F[2]], ab = v.p(fuss, knie, -1); let l = v.l(ab), a = T0, b = LAUF; const r = v.m(ab, 1 / (l || 1)); if (l > (a + b) * .995) { const k = l / ((a + b) * .995); a *= k; b *= k; } if (l < abs(a - b) * 1.02 + .05) l = abs(a - b) * 1.02 + .05;
+    E.bein = []; const inv = q.inv(rk); for (const s of [1, -1]) { const F = h.fuss ? h.fuss[s > 0 ? 0 : 1] : (() => { const o = q.dreh(rd, [SK.FUSS[0] - .5 * s, 0, SK.FUSS[2] * s]); return [h.x + o[0], boden(h.x + o[0], h.z + o[2]), h.z + o[2], h.dreh, 0, 0]; })(), kl = [SK.KNIE[0] - 4.6 * h.flug, SK.KNIE[1] + 6.9 * h.flug, SK.KNIE[2] * s * (1 - .42 * h.flug)], knie = L.pkt(K, kl), fuss = [F[0], F[1] + SK.FUSS[1], F[2]], ab = v.p(fuss, knie, -1); let l = v.l(ab), a = T0, b = LAUF; const r = v.m(ab, 1 / (l || 1)); if (l > (a + b) * .995) { const k = l / ((a + b) * .995); a *= k; b *= k; } if (l < abs(a - b) * 1.02 + .05) l = abs(a - b) * 1.02 + .05;
       const c = klemm((a * a + l * l - b * b) / (2 * a * l), -1, 1), ho = a * sqrt(max(0, 1 - c * c)); let hin = q.dreh(rk, [-1, .1, 0]); hin = v.e(v.p(hin, r, -v.k(hin, r))); const ferse = v.p(v.p(knie, r, a * c), hin, ho), D0 = v.e(v.p([SK.FERSE[0], SK.FERSE[1], SK.FERSE[2] * s], [SK.KNIE[0], SK.KNIE[1], SK.KNIE[2] * s], -1)), D1 = v.e(q.dreh(inv, v.p(ferse, knie, -1))), br = q.von(D0, D1); B.push({ r: br, t: v.p(kl, q.dreh(br, [SK.KNIE[0], SK.KNIE[1], SK.KNIE[2] * s]), -1) }); E.bein.push({ ferse, fuss, F, knie }); }
     const SCH = [...SK.SCHWANZ, 0], qs = q.mal(q.a(0, 1, 0, h.schwanzs), q.a(0, 0, 1, -h.schwanz)); E.schwanz = { r: qs, t: v.p(SCH, q.dreh(qs, SCH), -1) }; B.push(E.schwanz); E.lokal = B; E.B = B.map(b => L.mal(K, b)); E.kopf = E.B[6]; return E;
   }

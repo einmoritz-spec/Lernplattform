@@ -10,7 +10,7 @@ function strich(p, n, A) {
   /* Bauchfedern fallen etwas nach unten */ if (w.v < 0 && w.u > 1.5) d = V.p(d, [0, -.25, 0]); if (w.bein > 0) d = V.mi(d, V.e(V.p(K.SK.FERSE.map((x, i) => i === 2 ? x * Math.sign(p[2] || 1) : x), [K.SK.KNIE[0], K.SK.KNIE[1], K.SK.KNIE[2] * Math.sign(p[2] || 1)], -1)), w.bein); if (w.bein > 0) d = V.p(d, [-.1, -.7, 0], w.bein * auf(.1, .8, w.t));
   const e = [p[0] - A.ort[0], p[1] - A.ort[1], p[2] - Math.sign(p[2] || 1) * A.ort[2]], l = V.l(e); d = V.p(V.e(d), V.e(e), .8 * auf(1.9, .8, l) * auf(.75, .1, e[1] / l)); return V.e(V.p(d, n, -V.k(d, n)));
 }
-const DUNKEL = [55, 46, 40], BRAUN = [82, 68, 58], HELL = [142, 116, 90], CREME = [220, 202, 170], WEISS = [238, 232, 218], ROST = [120, 101, 84];
+const DUNKEL = [55, 46, 40], BRAUN = [82, 68, 58], HELL = [142, 116, 90], CREME = [222, 206, 180], WEISS = [238, 232, 218], ROST = [120, 101, 84];
 /* Weg entlang der Achse in cm, damit die Bauchbänder benachbarter Federn aneinander anschließen */
 const BAND = 1 / .82, weg = p => { const { s } = wo0(p), x = (p[0] - s.c[0]) * s.t[0] + (p[1] - s.c[1]) * s.t[1]; return tafel([[0, 0], [1, 2.8], [2, 6.4], [3, 10.5], [4, 15.2], [5, 19.6], [6, 23.4], [8, 28.7]], s.u) + x; }, wo0 = p => ({ s: K.lage(p) });
 const quer = p => { const s = -weg(p) * BAND + (rausch(p[0] * .5, p[1] * .5 + 7, p[2] * .5 + 20) - .5) * 1.3; return 2 + (s - Math.floor(s) - .5) * .8; };
@@ -23,7 +23,7 @@ function farbe(p, n, A, zz) {
   if (w.v > .30 - .12 * auf(5, 7, w.u)) { /* Oberseite */ const nack = auf(5.2, 6.8, w.u); return { c: V.mi(V.mi(DUNKEL, BRAUN, .35 + z * .5), BRAUN, nack * .5), rand: V.mi([128, 106, 86], ROST, nack), randb: mi(.16, .26, nack), franse: mi(.18, .5, nack), breit: .46, heb: .25 }; }
   /* Unterseite von oben nach unten: gestreifter Hals, dunkle Brust mit hellen Rändern, helles gebändertes Feld */
   const h = w.u + (r - .5) * 1.1 - .35 * w.v, band = auf(4.75, 4.15, h), hals = auf(5.4, 6.6, w.u), mitte = auf(.2, -.55, w.v);
-  if (band > .5) { /* gebändert: Mitte hell, Flanken dunkler */ const fl = auf(-.55, .05, w.v) * .8; return { c: V.mi(V.mi(CREME, [204, 180, 142], z), HELL, fl * .7), typ: quer(p), mc: V.mi(V.mi([72, 56, 46], CREME, .3 * auf(3.9, 4.5, h)), DUNKEL, fl), w: laenge(p, n, A) * BAND, franse: .72, breit: .40, heb: .16, kehle: 0 }; }
+  if (band > .5) { /* gebändert: Mitte hell, Flanken dunkler */ const fl = auf(-.75, -.15, w.v) * .85; return { c: V.mi(V.mi(CREME, [204, 180, 142], z), HELL, fl * .7), typ: quer(p), mc: V.mi(V.mi([88, 70, 57], CREME, .35 * auf(3.9, 4.5, h)), DUNKEL, fl), w: laenge(p, n, A) * BAND, franse: .6, breit: .50, heb: .14, kehle: 0 }; }
   const saum = auf(5.3, 4.7, h), hell = z < mi(.14 + .4 * saum, .22, hals) * (.3 + mitte); return { c: hell ? CREME : V.mi(DUNKEL, BRAUN, .3 + z * .8), typ: hell ? 5 : 4, mc: DUNKEL, w: hell ? 1.15 : 1, rand: V.mi(HELL, CREME, .15 + mitte * .8), randb: .08 + (.18 + .26 * saum) * mitte * zz() ** 1.7 * 1.25, franse: mi(.68, .8, hals), breit: mi(.36, .32, hals), heb: .14, kehle: hals };
 }
 /* Von Hand gesetzte Reihen, am Körper fest: Schulterfedern über dem Flügel, Unterschwanzdecken */
