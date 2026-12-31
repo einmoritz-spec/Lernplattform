@@ -3,14 +3,14 @@
 const { mi, auf, V } = require("../rechnen.js"), schwalbe = require("./_schwalben.js"), { feder } = schwalbe;
 module.exports = kleid => {
 const jung = kleid === "jung", w = kleid.startsWith("w");
-const BLAU = jung ? [32, 36, 48] : [18, 28, 58], BLAU2 = jung ? [42, 46, 58] : [28, 44, 86], BAND = [28, 32, 54], ROT = jung ? [160, 108, 80] : [132, 52, 28], ROT2 = jung ? [178, 124, 92] : [156, 68, 36], CREME = [238, 228, 208], BAUCH = jung ? [232, 224, 212] : [240, 222, 196];
-const blau = (z, x = {}) => feder(V.mi(BLAU, BLAU2, z * z), { rand: [34, 54, 100], randb: jung ? 0 : .08, ...x });
+const BLAU = jung ? [28, 31, 40] : [14, 19, 36], BLAU2 = jung ? [36, 40, 50] : [23, 31, 56], BAND = [28, 32, 54], ROT = jung ? [160, 108, 80] : [132, 52, 28], ROT2 = jung ? [178, 124, 92] : [156, 68, 36], CREME = [238, 228, 208], BAUCH = jung ? [232, 224, 212] : [240, 222, 196];
+const blau = (z, x = {}) => feder(V.mi(BLAU, BLAU2, z * z), { rand: [30, 42, 70], randb: jung ? 0 : .08, ...x });
 const rot = (z, x = {}) => feder(V.mi(ROT, ROT2, z), { franse: .7, breit: .2, ...x });
 const kopffarbe = ({ x, y, z, r }) => {
   const n = (r - .5) * .25;
   /* rote Stirn über dem Schnabel, rote Kehle bis unter das Auge; schwarzer Zügel dazwischen */
-  if (x > 1.2 + n && y > .15 && y < 1.6) return rot(z);
-  if (y < -.65 + n - .1 * Math.max(0, -x) && x > -2.0 - .08 * y + n) { if (y < -3.5 + .2 * x) return blau(z * .5); return rot(z, { kehle: 1 }); }
+  if (x > 1.65 + n && y > .2 && y < 1.4) return rot(z);
+  if (y < -.7 + n && x > -.25 - .08 * y + n) { if (y < -2.8 + .2 * x) return feder([14, 17, 30]); return rot(z, { kehle: 1 }); }
   if (x > .3 && y < .45 && y > -.62) return feder([14, 14, 20]);
   return blau(z);
 };
@@ -21,7 +21,7 @@ const ruecken = ({ z }) => blau(z, { breit: .3 });
 const hose = ({ z }) => feder(V.mi([196, 176, 156], [214, 196, 176], z));
 const steiss = ({ z }) => feder(V.mi(BAUCH, [222, 200, 172], z));
 const buerzel = ({ z }) => blau(z, { franse: .5 });
-const GLSL = schwalbe.glsl({ schwinge: [20, 22, 32], deck: [20, 30, 60], deckhell: [32, 52, 96], unter: [176, 150, 120], grau: [82, 76, 74], schwanz: [22, 30, 50], fleck: true, saum: .15, glanz: [.12, .20, .42] });
+const GLSL = schwalbe.glsl({ schwinge: [20, 22, 32], deck: [16, 21, 38], deckhell: [27, 37, 62], unter: [176, 150, 120], grau: [82, 76, 74], schwanz: [18, 23, 38], fleck: true, saum: .15, glanz: [.09, .13, .24] });
 const G = schwalbe({ saat: 41, schwanzL: [13.5, 14.5, 16.5, 19, 22.5, 27], spiess: { L: w ? 37 : jung ? 30 : 47, B: .34 }, schwanzB: 1.3, spann: 64, flz: 1.04, vh: { schlag: 7, lied: "schwatz", gleitflug: .7 },
   farben: { kopffarbe, ruecken, unten, hose, steiss, buerzel } }, kleid);
 G.fl.buerzelAr = 10;

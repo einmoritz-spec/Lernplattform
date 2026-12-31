@@ -4,7 +4,7 @@
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js");
 module.exports = kleid => {
-const ROSA = [150, 132, 126], BRAUN = [124, 108, 102], BAUCH = [172, 170, 172], GRAU = [134, 132, 138], ROST = [166, 76, 38], GESICHT = [138, 82, 58], SW = [22, 20, 22], WS = [240, 236, 228];
+const ROSA = [152, 123, 110], BRAUN = [124, 99, 87], BAUCH = [164, 164, 170], GRAU = [134, 132, 138], ROST = [166, 76, 38], GESICHT = [138, 82, 58], SW = [22, 20, 22], WS = [240, 236, 228];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .3, breit: .25, heb: .03, ...extra });
 const vieleck = (P, x, y) => { let d = 9, innen = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [a, b] = P[i], [c, e] = P[j], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))); d = Math.min(d, Math.hypot(x - a - u * t, y - b - v * t)); if ((b > y) !== (e > y) && x < a + u * (y - b) / v) innen = !innen; } return innen ? -d : d; };
 /* x, y vom Auge aus im Kopfmaß. Maske: vom Schnabel durchs Auge, hinten spitz aufwärts unter die Haube; Kehlfleck unter dem Schnabel */
@@ -23,15 +23,15 @@ function kopffarbe({ x, y, z, r }) {
 const ruecken = ({ u, z, r }) => { const uu = u + (r - .5) * .5; return uu < 2.8 ? feder(V.mi(GRAU, [120, 118, 124], z), { breit: .28 }) : feder(V.mi(V.mi(BRAUN, [138, 110, 98], z), ROSA, auf(5.5, 7, uu) * .7), { breit: .28 }); };
 const unten = ({ u, z, r, v }) => {
   if (u + (r - .5) * .6 < 2.3 && v < -.1) return feder(V.mi(ROST, [146, 64, 30], z), { breit: .28 });
-  const bauch = auf(5.4, 3.6, u + (r - .5)) * auf(.0, -.6, v), flanke = auf(4.5, 2.5, u);
-  let c = V.mi(ROSA, [152, 134, 128], z); c = V.mi(c, V.mi(BAUCH, [176, 168, 168], z), bauch); c = V.mi(c, [162, 150, 148], flanke * (1 - bauch) * .7);
+  const bauch = auf(5.8, 3.8, u + (r - .5)) * auf(.2, -.45, v), flanke = auf(4.5, 2.5, u);
+  let c = V.mi(ROSA, [142, 116, 104], z); c = V.mi(c, V.mi(BAUCH, [152, 153, 160], z), bauch); c = V.mi(c, [142, 138, 142], flanke * (1 - bauch) * .7);
   return feder(c, { kehle: auf(5.6, 6.6, u) });
 };
 const hose = ({ z }) => feder(V.mi([164, 144, 134], BRAUN, z), { franse: .8 });
 const steiss = ({ z }) => feder(V.mi(ROST, [142, 62, 30], z), { franse: .5 });
 const buerzel = ({ z }) => feder(V.mi(GRAU, [120, 118, 124], z), { franse: .35 });
 const GLSL = {
-  konst: `const vec3 SW=vec3(.0062,.0058,.0070),GS=vec3(.165,.150,.150),BR=vec3(.180,.135,.115),GR=vec3(.200,.195,.212),WS=vec3(.86,.84,.80),GE=vec3(.90,.60,.008),RO=vec3(.62,.018,.008),GB=vec3(.21,.19,.19);`,
+  konst: `const vec3 SW=vec3(.0062,.0058,.0070),GS=vec3(.165,.150,.150),BR=vec3(.180,.122,.096),GR=vec3(.200,.195,.212),WS=vec3(.86,.84,.80),GE=vec3(.90,.60,.008),RO=vec3(.62,.018,.008),GB=vec3(.21,.19,.19);`,
   muster: `
   float h1=hs(vec2(z,3.));
   if(g<.5){/* Handschwingen: schwarz, an der Spitze außen gelber Strich und weißer Haken */c=un?mix(GB,GB*.35,smoothstep(.55,.85,y)):SW*(1.+.5*h1);float au=step(0.,x)*step(2.5,i);c=mix(c,GE,au*smoothstep(.73,.76,y)*(1.-smoothstep(.93,.95,y))*smoothstep(.45,.6,r));c=mix(c,WS,step(2.5,i)*smoothstep(.935,.95,y));}
@@ -61,22 +61,22 @@ const G = drossel({ achse: ACHSE, sk: { HUEFTE: [.2, 11.2], KNIE: [2.1, 9.8, 3.1
 const alt0 = G.GF.reihen;
 G.GF = { ...G.GF, reihen: (feld, normal) => { const R = alt0(feld, normal); for (let i = 0; i < 49; i++) R[i][1].L *= i < 28 ? .75 : .88; return R; } };
 G.fl.buerzelAr = 10;
-/* Haube: lange weiche Federn, die auf dem ganzen Scheitel wurzeln und auf eine gemeinsame Spitze hinter und über dem Kopf zulaufen, so wächst sie aus dem Kopf.
+/* Haube: viele weiche Federn, breit auf dem ganzen Scheitel verwurzelt, flach nach hinten gelegt und auf eine gemeinsame Spitze zulaufend (etwa 25 Grad über der Rückenlinie).
    Darunter werden die Scheitelfedern nach hinten hin länger (Übergang) */
 const KK = 1.28, KM = [9.3, 29.3 - tief], W = (x, y, z) => [KM[0] + KK * (x - 6.2), KM[1] + KK * (y - 33.4), KK * z];
 const laenge = G.GF.laenge, alt = G.GF.reihen;
 G.GF = { ...G.GF, laenge: (p, n, A) => laenge(p, n, A) * (1 + .9 * auf(.9, 2.0, p[1] - A.ort[1]) * auf(-.3, -3.0, p[0] - A.ort[0]) * auf(-8, -5.5, p[0] - A.ort[0])), reihen: (feld, normal) => {
   const R = alt(feld, normal); let k = 0; const zz = () => (++k * .6180339) % 1;
-  for (let r = 0; r < 14; r++) { const t = r / 13, x = 8.2 - 4.4 * t, n = 11; for (let i = 0; i < n; i++) {
+  for (let r = 0; r < 17; r++) { const t = r / 16, x = 8.3 - 4.5 * t, n = 15; for (let i = 0; i < n; i++) {
     const a = ((i + (r % 2) * .5) / (n - .5) - .5) * 2;
-    let p = W(x + (zz() - .5) * .3, 36.8, a * 2.2); for (let q = 0; q < 12; q++) p = V.p(p, normal(p), -feld(p) * .8);
-    const nn = normal(p); p = V.p(p, nn, -.1);
+    let p = W(x + (zz() - .5) * .3, 36.8 - .5 * a * a, a * 2.7); for (let q = 0; q < 12; q++) p = V.p(p, normal(p), -feld(p) * .8);
+    const nn = normal(p); p = V.p(p, nn, -.12);
     /* vorn kurz und dem Schädel folgend, hinten lang zur Spitze */
-    const spitze = W(.2 + (zz() - .5) * .9, 38.1 + 1.4 * t * (1 - .6 * Math.abs(a)) + (zz() - .5) * .5 - 1.3 * Math.abs(a), a * .35), weg = V.p(spitze, p, -1);
-    const d = V.e(V.p(V.e(weg), nn, .12 * (1 - t))), fn = V.e(V.p(nn, d, -V.k(nn, d)));
-    const L = V.l(weg) * mi(.42, 1.04, auf(0, .8, t)) * (1 - .25 * Math.abs(a)) * (.82 + .24 * zz());
+    const spitze = W(-1.3 + (zz() - .5) * .8, 37.1 + .4 * t + (zz() - .5) * .35 - .6 * a * a, a * .25), weg = V.p(spitze, p, -1);
+    const d = V.e(V.p(V.e(weg), nn, .10 + .08 * (1 - t))), fn = V.e(V.p(nn, d, -V.k(nn, d)));
+    const L = V.l(weg) * mi(.36, 1.02, auf(0, .85, t)) * (1 - .22 * Math.abs(a)) * (.84 + .22 * zz());
     const c = V.mi(V.mi([140, 84, 58], [122, 68, 46], zz()), V.mi(ROSA, BRAUN, zz()), auf(.1, .55, t + .2 * Math.abs(a)));
-    R.push([p, { d, n: fn, L, fall: .03, f: feder(c, { franse: .55, breit: .17, heb: .02 }) }]);
+    R.push([p, { d, n: fn, L, fall: .0, f: feder(c, { franse: .6, breit: .19, heb: .015 }) }]);
   } }
   return R;
 } };

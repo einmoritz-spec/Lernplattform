@@ -4,7 +4,7 @@
 const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { koerper, feld, AUGE, stutz, VHSTELZE } = require("./bachstelze.js");
 module.exports = kleid => {
 const winter = kleid === "winter";
-const GRAU = [100, 108, 120], GRAU2 = [118, 126, 136], WEISS = [238, 236, 228], SW = [22, 22, 26], GELB = [240, 204, 18], GELB2 = [248, 214, 30];
+const GRAU = [108, 110, 113], GRAU2 = [125, 127, 129], WEISS = [238, 236, 228], SW = [22, 22, 26], GELB = [240, 204, 18], GELB2 = [248, 214, 30];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .7, breit: .22, heb: .06, ...extra });
 const UEBER = [[1.5, .95], [.5, 1.3], [-.9, 1.34], [-2.4, .9], [-3.1, .4], [-2.3, .5], [-.9, .92], [.5, .86], [1.5, .62]];
 const BART = [[3, -.85], [1.0, -1.12], [-.4, -1.8], [-1.8, -2.8], [-2.6, -3.4], [-1.9, -3.5], [-.8, -2.8], [.4, -2.05], [1.4, -1.65], [3, -1.55]];
@@ -21,7 +21,7 @@ const kopffarbe = ({ p, z, r }) => { const m = zeichnung(p, z, r); if (m) return
   if (x > -4.5 && y < -2.4 + .25 * Math.max(0, -x - 1) + j && p[0] > 9) return feder(V.mi(GELB, GELB2, z), { kehle: 1 });
   /* Zügel und Ohrdecken dunkler */
   const d = auf(1.2, .6, Math.hypot((x + .7) / 2.6, (y + .1) / 1.0));
-  return feder(V.mi(V.mi(GRAU, GRAU2, z * .6), [62, 66, 76], d), { franse: .5 }); };
+  return feder(V.mi(V.mi(GRAU, GRAU2, z * .6), [68, 69, 72], d), { franse: .5 }); };
 const ruecken = ({ p, u, z, r }) => zeichnung(p, z, r) || feder(u < 2.0 + (r - .5) ? V.mi([128, 134, 48], [150, 152, 54], z) : V.mi(V.mi(GRAU, GRAU2, z * .7), [108, 112, 92], auf(4.5, 2.6, u) * .5), { breit: .20 });
 const unten = ({ p, u, z, r, v }) => { const m = zeichnung(p, z, r); if (m) return m;
   const s = v + (r - .5) * .25, brust = V.mi(winter ? [232, 208, 120] : GELB, winter ? [240, 216, 132] : GELB2, z);
@@ -36,7 +36,7 @@ const steiss = ({ z }) => feder(V.mi([240, 204, 8], [250, 214, 26], z), { franse
 /* die losen Bürzelfedern standen als Büschel über dem Flügel: weg, die Farbe kommt aus dem Rumpfgefieder */
 const buerzel = ({ z }) => feder(V.mi([120, 126, 56], [138, 142, 60], z), { weg: 1 });
 const GLSL = {
-  konst: `const vec3 SW=vec3(.0085,.0082,.0095),DK=vec3(.020,.019,.022),GR=vec3(.150,.172,.212),WS=vec3(.78,.77,.70),HG=vec3(.22,.22,.20),OG=vec3(.11,.12,.020);`,
+  konst: `const vec3 SW=vec3(.0085,.0082,.0095),DK=vec3(.020,.019,.022),GR=vec3(.158,.166,.178),WS=vec3(.78,.77,.70),HG=vec3(.22,.22,.20),OG=vec3(.11,.12,.020);`,
   muster: `
   float h1=hs(vec2(z,3.));
   if(g<.5){if(un)c=mix(HG*1.4,DK*2.,smoothstep(.4,1.,y));else c=mix(SW,DK,h1);}

@@ -19,7 +19,7 @@ const DEF = {
   oben: [[72, 56, 44], [48, 38, 32]], unten: [[222, 160, 108], [70, 52, 40]], schnabel: { lang: 3.8, hoch: .62, tief: .5, dick: .54, first: 1.45, haken: .09 },
   bein: [178, 128, 100], kralle: [2.0, 2.0], schwanz: 17,
   /* linear: Schwungfeder dunkel, Saum, Armsaum, Binde, Deckgefieder, Außenfeder */
-  SW: ".022,.016,.009", DK: ".048,.034,.018", SAUM: ".23,.175,.060", SCHIRM: ".36,.28,.12", BINDE: ".56,.49,.29", RU: ".165,.135,.052", AUSSEN: ".80,.79,.72"
+  SW: ".022,.016,.009", DK: ".048,.034,.018", SAUM: ".23,.175,.060", SCHIRM: ".36,.28,.12", BINDE: ".36,.31,.17", RU: ".165,.135,.052", AUSSEN: ".80,.79,.72"
 };
 const pieper = (P, kleid) => {
   P = { ...DEF, ...P };
@@ -68,7 +68,7 @@ const pieper = (P, kleid) => {
   if(g<.5){if(un)c=mix(HG*1.2,DK*2.,smoothstep(.4,1.,y));else{c=mix(SW,DK,h1);c=mix(c,SAUM,step(0.,x)*smoothstep(.65,.88,r)*(1.-smoothstep(.7,.9,y)));}}
   else if(g<1.5){if(un)c=mix(HG*1.2,DK*2.,smoothstep(.5,1.,y));else{c=mix(SW,DK,h1);c=mix(c,SAUM,smoothstep(.62,.85,r)*step(0.,x));}}
   else if(g>5.5){if(un)c=HG;else{c=mix(SW,DK,h1);c=mix(c,SCHIRM,smoothstep(.55,.75,r));}}
-  else if(g<2.5){if(un)c=HG*1.3;else if(ar>9.5){c=mix(SW,RU*.95,smoothstep(.18,.42,ax+.06*(h1-.5)));}else if(ar<1.5)c=DK;else if(ar<3.5){c=mix(SW,DK,h1);c=mix(c,SAUM,smoothstep(.6,.85,r));c=mix(c,WS,smoothstep(.77,.81,y));}else{c=mix(DK,RU,smoothstep(.2,.7,r));}}
+  else if(g<2.5){if(un)c=HG*1.3;else if(ar>9.5){c=mix(SW,RU*.95,smoothstep(.18,.42,ax+.06*(h1-.5)));}else if(ar<1.5)c=DK;else if(ar<3.5){c=mix(SW,DK,h1);c=mix(c,SAUM,smoothstep(.6,.85,r));c=mix(c,WS,smoothstep(.83,.86,y));}else{c=mix(DK,RU,smoothstep(.2,.7,r));}}
   else if(g<3.5)c=mix(WS*.6,HG,hs(vec2(z,5.))*.6);
   else if(g<4.5){if(i>4.5){c=AU*(un?.95:1.);if(!un)c=mix(c,SW,step(x,0.)*smoothstep(.15,.4,r)*(1.-smoothstep(.55,.75,y)));}else{c=un?DK*1.8:mix(SW,DK,h1);if(!un)c=mix(c,SAUM,smoothstep(.7,.92,r)*.7);if(i>3.5)c=mix(c,AU,smoothstep(.72,.85,y));}}
   else if(g<5.5)c=un?HG:DK;

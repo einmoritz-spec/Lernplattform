@@ -29,7 +29,8 @@ const GLSL = {
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 11,
-  iris: [40, 26, 18], pupille: .7, lippe: [120, 62, 30], ring: [150, 84, 38], horn: [58, 48, 42], spitz: [34, 29, 27], beinfarbe: [118, 82, 64] }, kleid);
+  iris: [40, 26, 18], pupille: .7, lippe: [120, 62, 30], ring: [150, 84, 38], horn: [58, 48, 42], spitz: [34, 29, 27], beinfarbe: [118, 82, 64],
+  vh: { lied: "strophe", knicksen: 2, fluegelzucken: 1, flink: 2, bogenflug: .2 } }, kleid);
 G.fl.buerzelAr = 10;
 return { name: "Rotkehlchen", laenge_cm: 14, spannweite_cm: 21, mcm: 1.1429, ...G, glsl: GLSL };
 };

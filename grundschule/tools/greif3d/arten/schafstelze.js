@@ -4,7 +4,7 @@
 const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { koerper, feld, AUGE, stutz, binden, VHSTELZE } = require("./bachstelze.js");
 module.exports = kleid => {
 const w = kleid === "w";
-const KOPF = w ? [124, 114, 90] : [82, 94, 110], KOPF2 = w ? [138, 128, 100] : [96, 108, 124], MASKE = w ? [92, 82, 64] : [48, 56, 70];
+const KOPF = w ? [124, 114, 90] : [96, 100, 106], KOPF2 = w ? [138, 128, 100] : [111, 115, 120], MASKE = w ? [92, 82, 64] : [58, 61, 66];
 const RU = w ? [128, 114, 78] : [102, 100, 36], RU2 = w ? [142, 128, 90] : [120, 116, 42];
 const GELB = w ? [232, 208, 100] : [244, 200, 4], GELB2 = w ? [240, 218, 118] : [250, 214, 12];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .7, breit: .22, heb: .06, ...extra });
@@ -32,13 +32,13 @@ const hose = ({ z }) => feder(V.mi(w ? [190, 172, 118] : [196, 170, 46], [160, 1
 const steiss = ({ z }) => feder(V.mi(GELB, GELB2, z), { franse: .35 });
 const buerzel = ({ z }) => feder(V.mi(RU, RU2, z), { franse: .6 });
 const GLSL = {
-  konst: `const vec3 SW=vec3(.016,.012,.008),DK=vec3(.036,.028,.016),RU=vec3(${w ? ".205,.170,.072" : ".130,.130,.020"}),WS=vec3(${w ? ".66,.58,.34" : ".74,.71,.36"}),SAUM=vec3(${w ? ".24,.19,.085" : ".25,.23,.050"}),HG=vec3(.28,.26,.19);`,
+  konst: `const vec3 SW=vec3(.016,.012,.008),DK=vec3(.036,.028,.016),RU=vec3(${w ? ".205,.170,.072" : ".130,.130,.020"}),WS=vec3(${w ? ".44,.39,.22" : ".48,.46,.22"}),SAUM=vec3(${w ? ".24,.19,.085" : ".25,.23,.050"}),HG=vec3(.28,.26,.19);`,
   muster: `
   float h1=hs(vec2(z,3.));
   if(g<.5){if(un)c=mix(HG*1.3,DK*2.,smoothstep(.4,1.,y));else c=mix(SW,DK,h1);}
   else if(g<1.5){if(un)c=mix(HG*1.3,DK*2.,smoothstep(.5,1.,y));else{c=mix(SW,DK,h1);c=mix(c,SAUM*.8,step(0.,x)*smoothstep(.85,.96,r));}}
   else if(g>5.5){if(un)c=HG;else{c=mix(SW,DK,h1);c=mix(c,WS*.9,step(0.,x)*smoothstep(.76,.88,r));}}
-  else if(g<2.5){if(un)c=HG*1.4;else if(ar>9.5)c=RU*(.9+.18*h1);else if(ar<1.5)c=DK;else if(ar<3.5){c=mix(SW,DK,h1);c=mix(c,WS,smoothstep(.74,.77,y));}else c=RU*(.72+.25*h1);}
+  else if(g<2.5){if(un)c=HG*1.4;else if(ar>9.5)c=RU*(.9+.18*h1);else if(ar<1.5)c=DK;else if(ar<3.5){c=mix(SW,DK,h1);c=mix(c,WS,smoothstep(.81,.84,y));}else c=RU*(.72+.25*h1);}
   else if(g<3.5)c=mix(WS*.7,vec3(.72,.56,.08),hs(vec2(z,5.))*.6);
   else if(g<4.5){if(i>3.5){c=vec3(.80,.79,.72)*(un?.95:1.);if(!un&&i<4.5)c=mix(c,SW,step(x,0.)*smoothstep(.15,.45,r));}else{c=un?DK*1.8:mix(SW,DK,h1);if(!un)c=mix(c,SAUM,smoothstep(.72,.92,r)*.6*(1.-smoothstep(.6,.9,y)));}}
   else if(g<5.5)c=un?HG:DK;
@@ -47,7 +47,7 @@ const GLSL = {
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 const G = drossel({ ...koerper, kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 33,
-  iris: [34, 22, 18], pupille: .72, lippe: [56, 46, 42], ring: w ? [150, 136, 104] : [70, 80, 96], horn: w ? [78, 66, 54] : [46, 42, 42], spitz: [28, 24, 22], beinfarbe: [50, 40, 34], lauf: .56,
+  iris: [34, 22, 18], pupille: .72, lippe: [56, 46, 42], ring: w ? [150, 136, 104] : [80, 83, 90], horn: w ? [78, 66, 54] : [46, 42, 42], spitz: [28, 24, 22], beinfarbe: [50, 40, 34], lauf: .56,
   schwanz: 21.5, schwanzbreit: 1.12, stufe: .05, faecher: 28, spann: 39.7, vh: { ...VHSTELZE, lied: "strophe" },
   ansichten: { seite: [0, 3, [-3.5, 14, 0], 27, {}], links: [180, 3, [-3.5, 14, 0], 27, {}], schraeg: [38, 6, [-3, 14, 0], 27, { kd: -.2 }], schulter: [-38, 12, [-3, 14, 0], 27, { kd: .9 }] } }, kleid);
 G.fl.buerzelAr = 10; stutz(G); binden(G);

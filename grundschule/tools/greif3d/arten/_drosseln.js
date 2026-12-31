@@ -33,9 +33,9 @@ const SX = t => SB.x + SB.lang * t, tvon = x => klemm((x - SB.x) / SB.lang), kan
 const schmal = l => [l[0], l[1], l[2] * (1 + .75 * auf(7.0, 9.0, l[0]) * auf(33.0, 31.9, l[1]) * auf(27.4, 30.6, l[1]))];
 /* Kopf: runder Schädel, flache Stirn, dicker Schnabelansatz */
 function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])], b = KB;
-  let d = kugel(p, [6.2, 33.45, 0], [3.7, 3.1, 3.3 * b], -.04); d = weich(d, kugel(p, [6.1, 32.0, 0], [3.3, 2.75, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.75, 33.2, 0], [1.95, 1.95, 1.8 * b], -.3), 1.0);
+  let d = kugel(p, [6.0, 33.45, 0], [3.6, 3.1, 3.42 * b], -.04); d = weich(d, kugel(p, [6.0, 32.0, 0], [3.3, 2.85, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.8, 32.8, 0], [2.05, 2.0, 1.95 * b], -.3), 1.2);
   d = weich(d, kegel(p, [8.2, 32.65, 0], [Math.min(9.9, SB.x + .28 * SB.lang), 32.35, 0], S.schnabelwurzel || 1.55, 1.0 * SB.dick)[0], .9);
-  d = -weich(-d, kugel(q, [8.35, 33.55, 3.3 * b], [1.5, .8, 1.15], 0), .7); return d; }
+  d = -weich(-d, kugel(q, [8.35, 33.3, 3.5 * b], [1.5, .8, 1.15], 0), .7); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
 const kopfW = p => { const l = schmal(L(p)); return KK * kopf0(l); };
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - .9, SK.KNIE[1] + .5, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .25, SK.FERSE[1] + .7, SK.FERSE[2] * s], (S.schenkel || 1.55) * BR, .62);
@@ -45,7 +45,7 @@ const genau = p => { let d = rumpf(p); if (NK) d = weich(d, kegel(p, ...NA)[0], 
 const KISTE = [[-15, KM[0] + 7], [1.5, KM[1] + 7], [-10.5, 10.5]], { feld, normal } = B.feld(genau, KISTE);
 const bogen = B.bogen(SK);
 /* Mundspalt im Kopfmaß: vom Zahn am Schnabel zum Winkel unter dem vorderen Augenrand */
-const WK = S.mundwinkel || 8.75, SPALT = [...[.35, .3, .25, .2, .15, .1, .05, 0].map(t => [SX(t), kante(t)]), [WK, 31.93], [6.8, 31.65]];
+const WK = S.mundwinkel || 9.15, SPALT = [...[.35, .3, .25, .2, .15, .1, .05, 0].map(t => [SX(t), kante(t)]), [WK, 31.93], [WK - 1.55, 31.72]];
 const spaltL = x => { if (x >= SPALT[0][0]) return SPALT[0][1]; for (let i = 1; i < SPALT.length; i++) if (x >= SPALT[i][0]) { const a = SPALT[i], b = SPALT[i - 1]; return mi(a[1], b[1], (x - a[0]) / (b[0] - a[0])); } return SPALT[SPALT.length - 1][1]; };
 const WINKEL = W([WK, 0, 0])[0], spalt = x => W([0, spaltL(6.2 + (x - KM[0]) / KK), 0])[1];
 const WEICH = .8, kiefer = (x, unten, dy = 0) => { const g = auf(6.9, WK, x), t = klemm((x - WK) / WEICH), r = .5 * Math.sqrt(1 - (1 - t) ** 2), n = auf(1.0, 0, dy); return unten ? g * mi(1, .5 + r, n) : g * (.5 - r) * n; };
@@ -61,7 +61,7 @@ const K = { SK, WINKEL, spalt, kiefer, feld, normal, rumpf, kopf, bein, lage, kn
 
 /* ==================== 2. Kopf: Auge, Schnabel, Mund, Lidring (alles im Kopfmaß, gitter setzt um) ==================== */
 const HORN = S.horn || [36, 37, 42], SPITZ = S.spitz || [24, 24, 28], LIPPE = S.lippe || [48, 38, 38];
-function auge(feld, normal) { const [x, y] = W([...(S.augenort || [7.5, 33.4]), 0]); let z = 6; while (feld([x, y, z]) > 0 && z > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .62 + .36, n[1] * .35 - .02, n[2]]), r = S.auge || 1.22; return { ort: [x, y, z + .12], n: N, m: V.p([x, y, z + .12], N, -.80 * r), r, iris: S.iris || [62, 38, 24], pupille: S.pupille || .62, ...S.augeextra }; }
+function auge(feld, normal) { const O = S.augenort || [7.5, 33.4], [x, y] = W([O[0] + .35 /* Auge weiter vorn als beim Raben */, O[1] - .05, 0]); let z = 7; while (feld([x, y, z]) > 0 && z > 0) z -= .01; const n = normal([x, y, z]), N = V.e([n[0] * .62 + .36, n[1] * .35 - .02, n[2]]), r = S.auge || 1.22; return { ort: [x, y, z + .12], n: N, m: V.p([x, y, z + .12], N, -.80 * r), r, iris: S.iris || [62, 38, 24], pupille: S.pupille || .62, ...S.augeextra }; }
 const obB = x => halb(tvon(x)), unB = x => halb(tvon(x)) * .93;
 function schnabel(feld, normal) {
   const M = { P: [], N: [], C: [], K: [], D: [] }, G = B.gitter(M);

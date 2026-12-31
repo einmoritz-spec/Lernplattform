@@ -5,23 +5,27 @@
 const { mi, auf, V } = require("../rechnen.js"), B = require("../bau.js"), drossel = require("./_drosseln.js");
 /* Körper flach: seitlich breiter als hoch. Gebaut mit 27 Grad Achswinkel und dann um die Hüfte auf 16 Grad gelegt, damit Flügel und Schwanz beim Sitzen über dem Boden bleiben.
    Im Flug waagerecht über vh.nick. Die Farbfunktionen der Arten bekommen den Ort p in der ungedrehten Lage (alt), ihre Grenzen hängen so nicht an der Haltung */
-const DREH = .19, DC = Math.cos(DREH), DS = Math.sin(DREH), HX = .4, HY = 6.6, TIEFER = 1.0;
-const neu = p => { const x = p[0] - HX, y = p[1] - TIEFER - HY; return [HX + x * DC + y * DS, HY - x * DS + y * DC, ...p.slice(2)]; };
-const alt = p => { const x = p[0] - HX, y = p[1] - HY; return [HX + x * DC - y * DS, HY + x * DS + y * DC + TIEFER, p[2]]; };
-const richt = d => [d[0] * DC + d[1] * DS, -d[0] * DS + d[1] * DC];
-const ACHSE = [[-10.0, 4.8, 1.2, 1.3, 1.8], [-7.8, 5.7, 2.2, 2.3, 3.0], [-5.0, 6.8, 3.3, 3.5, 4.4], [-2.0, 7.9, 4.3, 4.8, 5.5], [1.2, 9.2, 5.0, 5.7, 6.2], [4.2, 10.7, 5.2, 5.8, 6.2], [6.6, 12.3, 4.8, 5.2, 5.6], [8.4, 13.8, 4.2, 4.3, 4.8]].map(a => [...neu(a.slice(0, 2)), ...a.slice(2)]);
+/* Die Haltung je Gruppe: Schwalben sitzen aufgerichtet wie auf dem Draht (Flügel und Schwanz hängen dann unter die Sitzstange), Segler flacher. auf = Bogenmaß gegenüber der flachen Lage */
+const HX = .4, HY = 6.6;
+const haltung = auf => { const DREH = .19 - auf, TIEFER = 1.0 - 4.8 * auf, DC = Math.cos(DREH), DS = Math.sin(DREH);
+  const neu = p => { const x = p[0] - HX, y = p[1] - TIEFER - HY; return [HX + x * DC + y * DS, HY - x * DS + y * DC, ...p.slice(2)]; };
+  const alt = p => { const x = p[0] - HX, y = p[1] - HY; return [HX + x * DC - y * DS, HY + x * DS + y * DC + TIEFER, p[2]]; };
+  const richt = d => [d[0] * DC + d[1] * DS, -d[0] * DS + d[1] * DC];
+  return { neu, alt, richt }; };
+const ACHSE0 = [[-10.0, 4.8, 1.2, 1.3, 1.8], [-7.8, 5.7, 2.2, 2.3, 3.0], [-5.0, 6.8, 3.3, 3.5, 4.4], [-2.0, 7.9, 4.3, 4.8, 5.5], [1.2, 9.2, 5.0, 5.7, 6.2], [4.2, 10.7, 5.2, 5.8, 6.2], [6.6, 12.3, 4.8, 5.2, 5.6], [8.4, 13.8, 4.2, 4.3, 4.8]];
 const DY = -8.5;
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .6, breit: .24, heb: .05, ...extra });
 /* Handschwingen offen: jede so lang, dass ihre Spitze auf der glatten, leicht hohlen Hinterkante liegt (keine Zacken), die äußerste ist die Flügelspitze */
 const PW = [10, 20, 29, 37, 45, 52, 58, 63, 67.5, 71];
 const HAND10 = PW.map((w, i) => { if (i === 9) return 40; const f = i / 9, bx = mi(-1, .2, f), by = mi(19.9, 27, Math.pow(f, .85)), c = Math.cos(w * Math.PI / 180), s = Math.sin(w * Math.PI / 180), k = .0748, x0 = 10 - 1.3 * Math.sin(Math.PI * f); return (x0 - bx + k * (by - 22)) / (c - k * s) * 1.03; });
 const schwalbe = (A, kleid) => {
-  const seg = !!A.segler, FL = A.flz || 1.1, LANG = seg ? 2.0 : 2.3, SBX = seg ? 9.65 : 9.5, SR = [-.99, -.14], FR = [-.982, -.19];
+  const seg = !!A.segler, FL = A.flz || 1.1, LANG = seg ? 2.0 : 2.3, SBX = seg ? 9.65 : 9.5, AUF = seg ? .17 : .46, SR = [-Math.cos(.14 + AUF), -Math.sin(.14 + AUF)], FR = [-Math.cos(.19 + AUF), -Math.sin(.19 + AUF)];
+  const { neu, alt, richt } = haltung(AUF), ACHSE = ACHSE0.map(a => [...neu(a.slice(0, 2)), ...a.slice(2)]);
   const F = A.farben, KM = neu([10.8, 15.8]);
   const farben = { ...F, ruecken: a => F.ruecken(a.p ? { ...a, p: alt(a.p) } : a), unten: a => F.unten({ ...a, p: alt(a.p) }) };
   const G = drossel({
     achse: ACHSE, kopf: 1.11, kopfmitte: KM, nacken: 1.15, schnabelwurzel: seg ? .8 : .85, kopfbreit: 1.12, auge: seg ? 1.08 : 1.0, augenort: [7.55, 33.55], mundwinkel: 7.9,
-    sk: { HUEFTE: neu([.4, 7.6]), KNIE: [1.6, 4.9, 3.0], FERSE: [.3, 2.4, 2.6], FUSS: [1.5, .5, 2.5], HALS_A: neu([5.6, 11.5]), HALS_TA: richt([.83, .56]), HALS_TH: richt([.75, .66]), SCHWANZ: neu([-9.4, 5.1]) },
+    sk: { HUEFTE: neu([.4, 7.6]), KNIE: [1.6, 4.9 + 4.0 * AUF, 3.0], FERSE: [.3, 2.4 + 2.4 * AUF, 2.6], FUSS: [1.5, .5, 2.5], HALS_A: neu([5.6, 11.5]), HALS_TA: richt([.83, .56]), HALS_TH: richt([.75, .66]), SCHWANZ: neu([-9.4, 5.1]) },
     schenkel: 1.2, schwanzrichtung: SR, flrichtung: FR, bug: neu([6.2, 13.0]), flz: FL, huellkurz: .75, flbreit: .80, flschulter: [1.8, 1.9, 2.5],
     schnabelform: { x: SBX, lang: LANG, hoch: .55, tief: .38, dick: seg ? 1.3 : 1.2, first: 1.15, haken: .1, kinn: 1.1 },
     hand: A.hand || 1.12, hand10: A.hand10 || HAND10, zu10: A.zu10 || [22, 24, 26.5, 29, 32, 35, 38.5, 41.5, 44.5, 45.5],
@@ -29,9 +33,8 @@ const schwalbe = (A, kleid) => {
     schwanz: A.schwanzL[0], schwanzbreit: A.schwanzB || 1.25, faecher: A.faecher || 42, fuss: seg ? .55 : .72, lauf: seg ? .55 : .52,
     iris: [30, 20, 18], pupille: .72, ring: [30, 28, 34], ringbreit: .24, horn: [30, 27, 30], spitz: [18, 17, 20], lippe: [50, 36, 36], beinfarbe: [96, 74, 70],
     ...farben,
-    vh: { schlag: seg ? 8 : 7, schlagAbflug: seg ? 9 : 9, bremsschlag: 9, nick: -.27, V: seg ? 1300 : 1000, V2: seg ? 1150 : 900, R: 1300,
-      gleitflug: seg ? .9 : .7, bogentakt: seg ? 1.3 : .95, bogenhub: seg ? 8 : 12, flink: seg ? 1.6 : 2.2, ...(seg ? {} : { laufen: 1, schritt: { weit: 2.6, takt: .16, hoch: .7, nick: .8, neig: .02 } }),
-      flug: { hub: [.05, .08, .22], amp: [.55, .72, .45], hand: .06, dreh: [.02, .2], pfeil: seg ? [.95, .35] : [.66, .2], last: [.11, .06], faecher: [seg ? .18 : .30, .12, .9], bob: .5 },
+    vh: { schlag: seg ? 8 : 7, schlagAbflug: seg ? 9 : 9, bremsschlag: 9, nick: -.27 - AUF, V: seg ? 1300 : 1000, V2: seg ? 1150 : 900, R: 1300,
+      gleitflug: seg ? .9 : .7, bogentakt: seg ? 1.3 : .95, bogenhub: seg ? 8 : 12, flink: seg ? 1.6 : 2.2, flug: { hub: [.05, .08, .22], amp: [.55, .72, .45], hand: .06, dreh: [.02, .2], pfeil: seg ? [.95, .35] : [.66, .2], last: [.11, .06], faecher: [seg ? .18 : .30, .12, .9], bob: .5 },
       flugfuss: [[-5.5, .6, 1.0], [5.0, -6.6, 2.2]], beinMax: 6.0, bein: { rast: [1.0, 4.2, .8, .95, .55], streck: [-4.6, 1.8, -.9, .55, 1.15] }, ruettel: { anteil: 0 }, ...A.vh },
     gleiten: A.gleiten ?? (seg ? .8 : .65), saat: A.saat || 0, ...A.S
   }, kleid);
@@ -51,15 +54,17 @@ const schwalbe = (A, kleid) => {
   /* Unterschwanzdecken kurz und anliegend */
   const rh = G.GF.reihen;
   G.GF.reihen = (f, n) => rh(f, n).map((r, i) => i < 49 ? [r[0], { ...r[1], L: r[1].L * .65 }] : r);
-  G.fl.p = { ...G.fl.p, knick: seg ? [6, 40] : [14, 32], ...A.flp };
+  G.fl.p = { ...G.fl.p, knick: seg ? [0, 44] : [14, 32], ...A.flp };
   G.schnabel = (f, n) => { const M = sn(f, n); M.P.forEach((p, i) => { const c = M.C[i], zunge = c[0] > 55 && c[0] > c[2] * 1.2; const g = zunge ? spitzeX - .9 : spitzeX; if (p[0] > g) p[0] = g; }); return M; };
   /* Schwanz: Längen einzeln, Gabel; Spieße als zusätzliche dünne Feder an den äußersten */
   const ST = G.sw.federn;
   for (const f of ST) { f.L = A.schwanzL[f.k]; }
   if (A.spiess) for (const f of ST.filter(f => f.k === 5)) ST.push({ ...f, L: A.spiess.L, B: A.spiess.B, hoch: [f.hoch[0] - .05, f.hoch[1] - .05] });
   G.sw.federn = ST;
-  const lang = Math.max(...A.schwanzL, A.spiess ? A.spiess.L : 0);
-  G.app.box = [[Math.min(-9.7 - .99 * lang, 7 - .98 * 45.5 * FL) - .6, G.app.box[0][1]], [Math.min(-.8, 10.8 - .19 * 45.5 * FL), G.app.box[1][1]]];
+  const lang = Math.max(...A.schwanzL, A.spiess ? A.spiess.L : 0), BUG = neu([6.2, 13.0]), SE = neu([-9.4, 5.1]);
+  G.app.box = [[Math.min(SE[0] + SR[0] * lang, BUG[0] + FR[0] * 45.5 * FL) - .6, G.app.box[0][1]], [Math.min(-.8, BUG[1] + FR[1] * 45.5 * FL, SE[1] + SR[1] * lang), G.app.box[1][1]]];
+  /* die Flügel hängen unter die Sitzstange: nichts am Boden tun */
+  G.app.wesen.gewichte = { huepfen: 0, laufen: 0, picken: 0, ...G.app.wesen.gewichte };
   G.app.mitte = [-4, 9, 0]; G.app.schwanz = lang;
   G.bein.zehen = [[.42, 2.0], [0, 2.4], [-.42, 1.9]]; G.bein.hinten = [1.3, 1.2]; G.bein.krallen = [.8, .9, .8];
   G.haut.tief = () => -.14;
@@ -67,7 +72,7 @@ const schwalbe = (A, kleid) => {
   /* Flugansichten und Sitzansichten an die tiefere Lage angepasst; Flügel im Standbild sichelförmig */
   const A0 = G.ansichten, gesehen = new Set();
   for (const n in A0) { const a = A0[n]; if (!Array.isArray(a)) continue; const flug = a[4] && a[4].flug; a[2] = [a[2][0], a[2][1] + (n.startsWith("kopf") || n === "kinn" || n === "offen" ? 0 : DY), a[2][2]]; if (flug && !gesehen.has(a[4])) { gesehen.add(a[4]); Object.assign(a[4], { pl: seg ? .84 : .64, pr: seg ? .84 : .64, al: .08, ar: .08, hl: .04, hr: .04, faecher: A.flugfaecher ?? .55 }); } }
-  for (const n of ["seite", "links", "schraeg"]) { A0[n][2] = [-11, 9, 0]; A0[n][3] = 36; }
+  for (const n of ["seite", "links", "schraeg"]) { A0[n][2] = [-9, seg ? 6 : 1, 0]; A0[n][3] = seg ? 36 : 38; }
   A0.hinten[3] = 30; A0.schulter[2] = [-9, 9, 0]; A0.schulter[3] = 31; A0.flugs[2] = [-6, 9, 0]; A0.flugs[3] = 34; A0.beine[2] = [0, 4, 0];
   return G;
 };

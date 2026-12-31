@@ -8,4 +8,4 @@ module.exports = kleid => pieper({ name: "Strandpieper", laenge: 16.5, spann: 25
   dunkel: [60, 54, 40], strich: .7, breite: .21, ueber: [186, 176, 142], uebers: .8, ring: [190, 182, 152], bart: .7, hautfarbe: [.22, .19, .11],
   oben: [[52, 42, 36], [34, 30, 28]], unten: [[150, 112, 76], [46, 38, 32]], schnabel: { lang: 4.7, hoch: .66, tief: .52, dick: .56, first: 1.5, haken: .11 },
   bein: [92, 62, 48], krallfarbe: [52, 40, 32], kralle: [1.9, 1.6],
-  SW: ".018,.014,.009", DK: ".036,.028,.018", SAUM: ".095,.085,.050", SCHIRM: ".19,.16,.095", BINDE: ".30,.27,.17", RU: ".070,.064,.038", AUSSEN: ".25,.24,.20" }, kleid);
+  SW: ".018,.014,.009", DK: ".036,.028,.018", SAUM: ".095,.085,.050", SCHIRM: ".19,.16,.095", BINDE: ".21,.19,.12", RU: ".070,.064,.038", AUSSEN: ".25,.24,.20" }, kleid);
