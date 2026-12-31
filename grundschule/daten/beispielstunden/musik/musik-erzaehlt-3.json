@@ -1,0 +1,602 @@
+{
+ "thema": "musik/musik-erzaehlt",
+ "titel": "Die Trolle kommen: Wie Musik immer spannender wird",
+ "kurz": "Die Kinder steigern ein Lied, hören „In der Halle des Bergkönigs“, zeichnen Verlaufskurven und spielen die Steigerung rückwärts.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Ablauf eines Musikstücks mit seiner Steigerung beschreiben und in ein eigenes Spiel umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-14",
+    "t": "Stimmungen und Handlungsabläufe in der Musik erkennen und beschreiben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, womit Musik immer spannender wird, und probiere es selbst aus.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von Griegs Stück",
+     "mass": "mit je einem Kreuz für Anfang, Mitte und Ende",
+     "inhalt": "den Verlauf von Lautstärke und Tempo",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen der Hand während des Hörens",
+     "erw": "mit Kurven für beide Merkmale und einem Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am gehörten Stück",
+     "mass": "mit mindestens zwei musikalischen Mitteln",
+     "inhalt": "die Steigerung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern an der Tafel",
+     "erw": "mit dem Zusammenwirken von Instrumenten, Tempo und Lautstärke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit Körper- und Klasseninstrumenten",
+     "mass": "mit hörbarem Weg von laut zu leise",
+     "inhalt": "eine Musik zum Einschlafen der Trolle",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Muster, bei dem nacheinander Kinder aussetzen",
+     "erw": "mit gleichzeitig sinkendem Tempo und eigenem Schlussklang"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Vorführungen",
+     "mass": "an einem gehörten Beispiel",
+     "inhalt": "die Wirkung einer Gruppe",
+     "op": "begründen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich höre, dass die Trolle schlafen, weil …“",
+     "erw": "mit einem Vorschlag, was noch deutlicher werden kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bruder Jakob wacht auf",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt mit der Klasse „Bruder Jakob“ viermal ohne Pause.\nBeim ersten Mal sehr leise und langsam, dann steigert sie: erst nur zwei Reihen, dann alle, dazu Patschen, dann Klatschen, immer schneller.\nFragt: „Was hat sich verändert?“\nSammelt an der Tafel: lauter, schneller, mehr.",
+    "kinder": "Singen oder sprechen mit und setzen bei ihrem Zeichen ein.\nAntworten: „Es wurde lauter.“, „Am Ende haben alle mitgemacht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied in der App: Musik, Lieder, „Bruder Jakob“"
+     },
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder erleben die Steigerung zuerst am eigenen Körper und haben danach Wörter dafür."
+   },
+   {
+    "phase": "Hören in der Halle des Bergkönigs",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erzählt: „Edvard Grieg hat Musik zu einem Theaterstück geschrieben. Diese Szene spielt unter der Erde bei den Trollen.“\nSagt: „Hockt euch als Trolle hin. Je spannender die Musik, desto größer werdet ihr. Die Füße bleiben am Platz.“\nSpielt das ganze Stück ohne Unterbrechung.",
+    "kinder": "Hören und wachsen mit der Musik vom Hocken bis zum Stampfen im Stand.\nSagen danach: „Am Schluss war es ganz wild.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme „In der Halle des Bergkönigs“ von Edvard Grieg"
+     }
+    ],
+    "kommentar": "Die Bewegung zeigt ohne Worte, ob ein Kind den Anstieg hört, und hält die Aufmerksamkeit über das ganze Stück."
+   },
+   {
+    "phase": "Kurven: Wie laut? Wie schnell?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Erklärt die Tabellen: Anfang, Mitte, Ende.\nSpielt das Stück noch einmal und zeigt beim Wechsel der Abschnitte „Mitte“ und „Ende“ an der Tafel.\nSpielt Anfang und Ende für die zweite Tabelle kurz an.\nLässt zu zweit vergleichen.",
+    "kinder": "Setzen in jeder Spalte ein Kreuz und verbinden die Kreuze.\nVergleichen: „Bei uns geht beides nach oben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "In der Halle des Bergkönigs"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahme des Stücks"
+     }
+    ],
+    "kommentar": "Die Kurve macht einen flüchtigen Verlauf sichtbar und vergleichbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Höre und zeichne die Kurven.",
+     "Jedes Kind für sich, dann zu zweit",
+     "Zeichen der Lehrkraft für Mitte und Ende",
+     "Fertig, wenn zwei Kurven gezeichnet sind.",
+     "Mit dem Nachbarkind vergleichen",
+     "Aufgaben 1 und 2"
+    ]
+   },
+   {
+    "phase": "Die Trolle schlafen ein",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Aufgabe: „Die Trolle unter der Erde schlafen ein. Spielt das.“\nSagt: „Erst die Kurve aus Aufgabe 3 zeichnen, dann ein kurzes Muster erfinden, dann proben.“\nFragt an den Gruppen: „Was hört man zuerst weniger: Menschen, Lautstärke oder Tempo?“",
+    "kinder": "Zeichnen die Kurve, einigen sich auf ein Muster mit vier Schlägen und üben, wie es leiser und langsamer wird und Spieler aufhören.\nSchreiben zu Aufgabe 3 die Erklärung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Aufgabe 3"
+     },
+     {
+      "typ": "frei",
+      "name": "Klanghölzer, Handtrommeln, Stabspiele"
+     },
+     {
+      "typ": "karten",
+      "ref": "c2",
+      "name": "Probenschritte"
+     }
+    ],
+    "kommentar": "Das Umkehren verlangt, die Mittel der Steigerung bewusst einzusetzen, und nicht nur nachzumachen.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfindet und übt die Musik zum Einschlafen.",
+     "In der Gruppe mit vier oder fünf Kindern",
+     "Probenschritte, eigene Kurven",
+     "Fertig, wenn ihr euer Stück zweimal gleich spielen könnt.",
+     "Eine Nachbargruppe hört kurz zu",
+     "Aufgabe 3 und Gruppenstück"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Muster mit Körperinstrumenten. Ein Kind nach dem anderen hört auf, die Übrigen spielen leiser."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Dazu wird das Tempo gleichmäßig langsamer, mit Instrumentenwechsel und eigenem Schlussklang."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Schlafen die Trolle?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt zwei oder drei Gruppen spielen, die wollen.\nFragt: „Woran hast du gehört, dass die Trolle einschlafen?“\nStreicht an der Tafel „lauter, schneller, mehr“ durch und lässt die Gegenwörter nennen.\nSpielt zum Schluss den Anfang des Stücks noch einmal.",
+    "kinder": "Spielen vor und hören zu.\nBegründen: „Am Ende hat nur noch eine Trommel ganz langsam geschlagen.“\nNennen: leiser, langsamer, weniger.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Gegenwörter sichern, dass dieselben Mittel in beide Richtungen wirken."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer dirigiert die Trolle?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Lässt ein Kind mit der Hand die Höhe zeigen: tief heißt leise, hoch heißt laut. Die Klasse patscht dazu.\nDie anderen beschreiben danach die Kurve mit dem Finger in der Luft.",
+   "kinder": "Ein Kind dirigiert, die Klasse folgt und zeichnet den gehörten Verlauf in die Luft.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "keine Gegenstände nötig"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind: Kurve und Klang werden noch einmal direkt verbunden."
+  },
+  "material": "Gerät mit Lautsprecher und Aufnahme von „In der Halle des Bergkönigs“\nje Gruppe Klanghölzer, 1 Handtrommel oder Stabspiel\nArbeitsblatt je Kind, Bleistift",
+  "notizen": "Plan B\n– Keine Aufnahme: Ein kurzes Muster mit vier Schlägen dreimal von der Klasse spielen lassen: leise und langsam mit wenigen, mittel mit der Hälfte, sehr laut und schnell mit allen. Die Kurven werden zu diesem eigenen Spiel gezeichnet. Von Grieg wird dann nur erzählt.\n– Wenig Zeit: Aufgabe 3 nur als Kurve, die Erklärung mündlich.\nErwartetes Ergebnis\n– Lautstärke: leise, laut, sehr laut. Tempo: langsam, schnell, sehr schnell. Aufgabe 3: sehr laut, laut, leise.\nSicherheit und Organisation\n– Sehr laute Stellen nur kurz, Gerät nicht voll aufdrehen. Wem es zu laut wird, der darf die Ohren zuhalten.\n– Niemand muss allein singen oder vorspielen.",
+  "sachanalyse": "Das Stück\n– Die Musik beginnt leise und langsam, die Melodie wird ständig wiederholt, immer mehr Instrumente kommen dazu, und sie endet sehr laut und sehr schnell [[muaqso 1]]\n– Die Szene spielt unter der Erde im Reich der Trolle [[muathdo 4]]\n– „In der Halle des Bergkönigs“ ist das vierte Stück der ersten Peer-Gynt-Suite [[muathdo 3]]\nGrieg und Peer Gynt\n– „Peer Gynt“ ist ein Drama von Henrik Ibsen, Grieg schrieb dazu die Schauspielmusik [[muathdo 4]]\n– Das Stück mit seiner Musik wurde 1876 in Christiania, dem heutigen Oslo, erstmals aufgeführt [[muathdo 7]]\n– Grieg komponierte dafür 22 Stücke [[muathdo 9]]\n– Für den Konzertsaal wählte er die Stücke der Suiten nach der Musik aus und nicht nach dem Gang der Handlung [[muathdo 9]]\n– Grieg war vom Wert der norwegischen Volksmusik überzeugt [[muathdo 7]]",
+  "lernvoraussetzungen": "Die Kinder können einen Kanon oder ein kurzes Lied mitsingen, ein gleichbleibendes Muster wenige Male wiederholen und in der Gruppe eine Reihenfolge absprechen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise, schnell und langsam unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Tabelle Kreuze in Spalten setzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ein Muster aus vier Schlägen gemeinsam durchhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lauter und schneller werden für dasselbe gehalten."
+    },
+    {
+     "t": "Beim Leiserwerden wird unbemerkt auch langsamer oder gar nicht mehr gleichmäßig gespielt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Handzeichen beim Hören und Wörter an der Tafel für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Gleichzeitiges Verändern von zwei Merkmalen für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Lautstärke und Tempo mit Gesten sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Probenplätze mit Abstand einrichten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Aufnahme von Griegs „In der Halle des Bergkönigs“ besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Das Stück anhören und merken, wo Mitte und Ende beginnen",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt kopieren, Instrumente je Gruppe bereitstellen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "c1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie wird Musik spannender?\n\nlauter          leiser\nschneller       langsamer\nmehr Spieler    weniger Spieler\n\n(Rechte Spalte erst am Ende zeigen)"
+   },
+   {
+    "id": "c2",
+    "name": "Probenschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Zeichnet die Kurve.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "2. Erfindet ein Muster mit vier Schlägen.",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "3. Übt: Wer hört wann auf?",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "4. Spielt es zweimal ganz durch.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Griegs Stück zeigt eine Steigerung so deutlich, dass Kinder ihre Mittel einzeln heraushören können. Wiederholung derselben Melodie bei wachsender Lautstärke, Geschwindigkeit und Besetzung steht für viele Spannungsbögen in Liedern, Filmmusik und eigenen Gestaltungen.",
+   "gegenwart": "Anfeuerungsrufe, die immer schneller werden, oder Musik, die vor einer spannenden Stelle anschwillt, kennen die Kinder. Hier untersuchen sie, was genau sich dabei ändert, und merken, dass sie es selbst steuern können.",
+   "zukunft": "Aus lauter und schneller werden später die Fachwörter für Dynamik und Tempo mit ihren Zeichen. Die Verlaufskurve bereitet das Lesen grafischer Notationen und das Beschreiben von Formverläufen in längeren Werken vor.",
+   "struktur": "Die Melodie bleibt gleich, andere Größen ändern sich: Lautstärke, Tempo und die Zahl der Spielenden. Weil das Gleiche wiederkehrt, fällt die Veränderung auf. Beim Einschlafen der Trolle laufen dieselben Größen in die Gegenrichtung.",
+   "zugang": "Ein bekanntes Lied, das beim Wiederholen wächst, macht das Prinzip erfahrbar, ohne etwas zu erklären. Die Trolle geben dem Hören danach ein Bild, das sich in Bewegung umsetzen lässt und zur Frage führt, wie man sie wieder beruhigt.",
+   "reduktion": "Betrachtet werden nur Lautstärke, Tempo und Besetzung. Die Handlung des Dramas, die Tonart und die einzelnen Instrumentennamen bleiben weg. Die Einteilung in Anfang, Mitte und Ende ist grob, weil der Anstieg allmählich verläuft. Als Stufen reicht sie, um die Richtung zu zeigen.",
+   "methodik": "Selbst steigern, dann hören, dann aufzeichnen, dann umkehren: Jeder Schritt benutzt den vorigen. Die Kurven entstehen allein, damit jedes Kind selbst hört, und werden erst danach verglichen. Die Gruppenarbeit kommt zuletzt, weil sie die gehörten Mittel als Werkzeug braucht.",
+   "diff": "Alle singen, hören mit Bewegung und zeichnen mindestens die Lautstärkekurve. Basis: Muster mit Körperinstrumenten, Kinder setzen nacheinander aus. Erweitert: zusätzlich langsameres Tempo, Instrumente und Schlussklang. Entschieden wird an der Kurve: Wer beide Verläufe sicher trägt, bekommt die erweiterte Probe.",
+   "schwierig": "Beim Leiserwerden wird auch das Tempo schleppend oder unruhig: ein Kind als Taktgeber bestimmen. Alle wollen bis zum Schluss spielen: Reihenfolge des Aufhörens vorher festlegen. Bewegungen werden zu wild: Füße bleiben am Platz, sonst stoppt die Musik."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von Griegs Stück mit je einem Kreuz für Anfang, Mitte und Ende den Verlauf von Lautstärke und Tempo zeichnen.",
+   "Die Schülerinnen und Schüler können am gehörten Stück mit mindestens zwei musikalischen Mitteln die Steigerung beschreiben.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit Körper- und Klasseninstrumenten mit hörbarem Weg von laut zu leise eine Musik zum Einschlafen der Trolle gestalten.",
+   "Die Schülerinnen und Schüler können nach den Vorführungen an einem gehörten Beispiel die Wirkung einer Gruppe begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "In der Halle des Bergkönigs: Die Musik steigert sich",
+   "kurz": "Griegs „In der Halle des Bergkönigs“ vorspielen: Lautstärke und Tempo als Kurve zeichnen und die Steigerung umkehren.",
+   "s": {
+    "titel": "In der Halle des Bergkönigs",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: „In der Halle des Bergkönigs“ von Edvard Grieg zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre: Wie **laut** ist die Musik? Setze in jeder Spalte ein Kreuz. Verbinde die Kreuze zu einer Kurve.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ],
+      [
+       "sehr laut",
+       "",
+       "",
+       "[X]"
+      ],
+      [
+       "laut",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "leise",
+       "X",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7.5,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Höre noch einmal: Wie **schnell** ist die Musik? Zeichne die Kurve genauso.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ],
+      [
+       "sehr schnell",
+       "",
+       "",
+       "[X]"
+      ],
+      [
+       "schnell",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "langsam",
+       "[X]",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7.5,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Die Trolle unter der Erde schlafen ein. Zeichne eine Kurve für die Lautstärke. Erkläre: Was machen Tempo und Instrumente?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ],
+      [
+       "sehr laut",
+       "[X]",
+       "",
+       ""
+      ],
+      [
+       "laut",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "leise",
+       "",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7.5,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: Sie wird langsamer. Weniger Instrumente spielen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/musik-erzaehlt#k3"
+  }
+ ]
+}

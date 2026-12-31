@@ -1,0 +1,522 @@
+{
+ "thema": "musik/musik-erzaehlt",
+ "titel": "I-ah und Kuckuck: Welches Tier steckt in der Musik?",
+ "kurz": "Die Kinder singen vom Kuckuck und vom Esel, bewegen sich zu Stücken aus dem „Karneval der Tiere“ und erkennen die Tiere am Klang.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Tempo und Klangfarbe in Tiermusik durch Bewegungen darstellen und mit eigenen Worten beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "musikalische Unterscheidungsmerkmale (Dynamik, Tempo, Klangfarbe) erkennen, körperlich und grafisch darstellen und mit eigenen Worten beschreiben"
+   }
+  },
+  "kinderziel": "Heute höre ich, welches Tier in der Musik steckt, und bewege mich wie dieses Tier.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören kurzer Stücke",
+     "mass": "passend langsam oder schnell",
+     "inhalt": "ihre Bewegungen zur Musik",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vorbild eines anderen Kindes",
+     "erw": "mit eigenen Einfällen für schwere und leichte Schritte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "durch Ankreuzen",
+     "inhalt": "den gehörten Stücken die passenden Tiere",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei Musik 1 und 2 mit den Tierrufen",
+     "erw": "auch bei Musik 3 und 4 mit zweimaligem Hören"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören",
+     "mass": "mit den Wörtern langsam, schnell, hoch oder tief",
+     "inhalt": "den Klang eines Tieres",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Wortkarte",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die Klasse",
+     "mass": "ohne Worte",
+     "inhalt": "ein selbst gewähltes Tier in Bewegung",
+     "op": "darstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Tier von den Bildkarten und gemeinsam zu zweit",
+     "erw": "mit einem eigenen Tier und passenden Klängen mit dem Mund"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Streit im Wald",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erzählen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Zwei Tiere streiten, wer am besten singt. Hört genau, wer es ist.“\nSingt die erste Strophe von „Der Kuckuck und der Esel“ vor oder spielt sie in der App ab.\nFragt: „Wer streitet? Wie ruft der eine, wie der andere?“\nSingt die Zeile „wer wohl am besten sänge“ zum Nachsingen vor.\nLässt „Kuckuck“ und „I-ah“ rufen: „Wer nicht allein rufen will, ruft mit allen.“",
+    "kinder": "Hören zu.\nAntworten: „Der Kuckuck und der Esel.“\nRufen „Kuckuck“ und „I-ah“ und singen die Zeile nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied in der App: Musik, Lieder, „Der Kuckuck und der Esel“"
+     }
+    ],
+    "kommentar": "Die zwei Rufe sind leicht nachzumachen. Sie bereiten das Ohr auf die Instrumente vor, die später so klingen."
+   },
+   {
+    "phase": "Tiere gehen durch den Raum",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Jetzt spielt ein Orchester Tiere. Ihr geht so, wie die Musik klingt. Bei Stille bleibt ihr stehen.“\nSpielt je etwa 40 Sekunden in dieser Reihenfolge: Schildkröten, Aquarium, Wesen mit langen Ohren, Kuckuck. Nennt keine Namen.\nFragt nach jedem Stück: „War das langsam oder schnell? Schwer oder leicht?“ und zeigt dabei die passende Hörwortkarte.\nSpielt zum Schluss alle vier noch einmal in neuer Reihenfolge: Kuckuck, Schildkröten, Wesen mit langen Ohren, Aquarium.",
+    "kinder": "Gehen, schleichen, schwimmen oder stampfen zur Musik und erstarren bei Stille.\nBewegen sich in der zweiten Runde noch einmal.\nSagen: „Das war ganz langsam.“, „Das hat gefunkelt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme „Der Karneval der Tiere“ von Camille Saint-Saëns, Nr. 4, 7, 8 und 9"
+     },
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Hörwörter"
+     }
+    ],
+    "kommentar": "Erst bewegen, dann benennen: Der Körper merkt Tempo und Klang, bevor Wörter nötig sind.",
+    "auftrag": [
+     "12 Minuten",
+     "Bewege dich so, wie die Musik klingt.",
+     "Alle für sich im freien Raum",
+     "Vorbild der Lehrkraft, Stopp bei Stille",
+     "Fertig, wenn alle vier Stücke zweimal erklungen sind.",
+     "Die Lehrkraft schaut, ob die Kinder bei Stille stehen",
+     "Tiere gehen zur Musik"
+    ]
+   },
+   {
+    "phase": "Wer war das? Ich höre und kreuze an",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Blatt und benennt jedes Bild mit den Kindern: Huhn, Esel, Kuckuck, Schildkröte, Fisch.\nSpielt Musik 1 (Nr. 8), Musik 2 (Nr. 9), Musik 3 (Nr. 4) und Musik 4 (Nr. 7), jede zweimal.\nFragt nach jeder: „Woran hast du das Tier erkannt?“\nLöst auf.",
+    "kinder": "Hören, kreuzen ein Bild an und sagen zum Beispiel: „Die Geigen rufen I-ah.“, „Die Schildkröte ist langsam.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "Welches Tier hörst du?"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahme Nr. 8, 9, 4 und 7"
+     }
+    ],
+    "kommentar": "Das Ankreuzen lässt jedes Kind für sich entscheiden. Die Frage nach dem Woran lenkt vom Raten zum Hören.",
+    "auftrag": [
+     "10 Minuten",
+     "Höre und kreuze das Tier an.",
+     "Jedes Kind für sich",
+     "Bilder auf dem Blatt, Hörwörter",
+     "Fertig, wenn vier Kreuze gesetzt sind.",
+     "Gemeinsames Auflösen nach jedem Stück",
+     "Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt bei Musik 1 und 2 an, hört bei 3 und 4 mit und zeigt die Bewegung der Schildkröte oder des Fischs."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Kreuzt alle vier an und sagt zu einem Stück, woran das Tier zu erkennen war."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Tier: Die anderen raten",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt Aufgabe 3: „Male ein neues Tier. Dann spiele, wie es geht.“\nSchlägt zum Vorspielen eine passende Trommel: langsam oder schnell, so wie das Kind geht.\nFragt die Gruppe: „Langsam oder schnell?“",
+    "kinder": "Malen schnell ein Tier.\nZeigen zu zweit oder allein ihre Bewegung. Die anderen raten.\nWer nicht vorspielen will, spielt die Trommel oder rät.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "Zeichenfeld"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     }
+    ],
+    "kommentar": "Jetzt drehen die Kinder die Frage um: Sie entscheiden selbst, wie ein Tier klingt und geht.",
+    "auftrag": [
+     "8 Minuten",
+     "Male ein Tier und spiele, wie es geht.",
+     "Zu zweit",
+     "Trommel zur Begleitung",
+     "Fertig, wenn euer Tier geraten ist.",
+     "Die anderen sagen langsam oder schnell",
+     "Aufgabe 3"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hat die Musik verraten?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spielt noch einmal ein Stück an und fragt: „Welches Tier? Was hat es verraten?“\nFasst zusammen: „Die Stücke stammen aus dem ‚Karneval der Tiere‘. Musik kann von Tieren erzählen: langsam, schnell, hoch, tief, mit verschiedenen Instrumenten.“\nDaumenprobe: „Ich kann ein Tier in der Musik hören.“\nSingt zum Abschluss die erste Strophe.",
+    "kinder": "Nennen Tier und Grund.\nZeigen mit dem Daumen.\nSingen oder summen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme eines Stücks"
+     },
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Hörwörter"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den Anfang zeigt, was neu dazugekommen ist: Auch Instrumente können rufen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Tierlaute mit der Stimme",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Wir rufen wie der Esel, einmal leise, einmal laut.“\nZeigt mit der Hand unten leise, oben laut. Ein Kind darf die Hand führen.",
+   "kinder": "Rufen „I-ah“ und „Kuckuck“ so laut, wie die Hand zeigt, und hören bei der Faust auf.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "keine Gegenstände nötig"
+    }
+   ],
+   "kommentar": "Lohnt sich bei Zeitrest: Lautstärke kommt als zweites Merkmal dazu, und die Kinder führen selbst."
+  },
+  "material": "1 Gerät mit Lautsprecher und Aufnahme von „Der Karneval der Tiere“\n1 Handtrommel\n1 Glockenspiel (nur für Plan B)\nArbeitsblatt je Kind, Buntstifte\nfreier Platz zum Gehen",
+  "notizen": "Plan B\n– Keine Aufnahme: Die Lehrkraft macht die vier Tiere selbst. Musik 1: hoch und tief „I-ah“ mit der Stimme. Musik 2: am Glockenspiel g und darunter e, mit Pausen. Musik 3: sehr langsame Schläge auf der Trommel. Musik 4: leises, schnelles Glockenspiel. Die Reihenfolge auf dem Blatt bleibt, beim Bewegen wird gemischt.\n– Kein Glockenspiel: Kuckuck mit der Stimme rufen.\nErwartetes Ergebnis\n– Musik 1 Esel, Musik 2 Kuckuck, Musik 3 Schildkröte, Musik 4 Fisch.\nSicherheit und Organisation\n– Vor dem Gehen Ranzen zur Seite. Gegangen wird, nicht gerannt.\n– Niemand muss allein singen oder vorspielen.",
+  "sachanalyse": "Tiere in der Musik\n– Im „Karneval der Tiere“ rufen bei den „Wesen mit langen Ohren“, den Hauseseln, die Violinen „I-ah“ [[muawskar 6–7]]\n– Den Kuckucksruf im stillen Wald spielt die Klarinette zu ruhiger Musik [[muawskar 7]]\n– Bei den Schildkröten spielen Streicher den Cancan von Jacques Offenbach dreimal langsamer [[muawskar 6]]\n– Das Aquarium klingt glitzernd nach Glasharmonika, heute oft nach Glockenspiel oder Celesta [[muawskar 6]]\nWie Musik erzählt\n– Tonmalerei gibt Vorgänge der Umwelt durch Tonfolgen, Klänge und Klangfiguren wieder [[muatonm 1]]\n– Bei Programmmusik wählt der Komponist ein Thema außerhalb der Musik und setzt es musikalisch um [[muawskar 20]]\n– Das Werk hat 14 Sätze [[muawskar 5–8]]\n– Saint-Saëns schrieb das Werk für ein Faschingskonzert [[muawskar 9]]\n– Verschiedene Menschen sehen beim Hören verschiedene Bilder, auch wenn die Musik ähnliche Grundvorstellungen wecken kann [[muaobers 18]]",
+  "lernvoraussetzungen": "Die Kinder können zuhören, sich im Raum bewegen, ohne einander anzustoßen, und kennen die Tiere auf den Bildern. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein Stoppzeichen stehen bleiben",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Bilder von Huhn, Esel, Kuckuck, Schildkröte und Fisch benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "langsam und schnell beim Gehen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tier erkennt man in der Musik nur, wenn man es sieht."
+    },
+    {
+     "t": "Laut und schnell werden verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bei Musik 3 und 4 Bewegung statt Kreuz für Kinder, die länger brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung mit „weil“ für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Hörwörter beim Bewegen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stellen der vier Stücke vorher suchen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Aufnahme von „Der Karneval der Tiere“ besorgen (Nr. 4, 7, 8 und 9)",
+    "tage": 7
+   },
+   {
+    "t": "Die vier Stücke anspielen und die Startstellen notieren",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt kopieren und Hörwörter schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "c1",
+    "name": "Hörwörter",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "tief",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Esel, Kuckuck, Schildkröte und Fisch stehen für vier Wege, wie Musik ein Tier zeigt: durch einen nachgeahmten Ruf, durch ein besonderes Instrument und durch das Tempo. Wer das an Tieren hört, kann später auch Wetter, Wege oder Figuren in der Musik suchen.",
+   "gegenwart": "Die Kinder machen Tierstimmen im Spiel nach und kennen Musik, die in Filmen zu einer Figur gehört. In der Stunde merken sie, dass auch ein Orchester ohne ein einziges Wort an einen Esel oder an eine Schildkröte denken lässt.",
+   "zukunft": "Auf dem Hören von langsam, schnell, hoch und tief bauen später die Fachwörter Tempo und Tonhöhe auf. Das Beschreiben mit eigenen Wörtern ist der erste Schritt zum begründeten Urteil über ein ganzes Musikstück.",
+   "struktur": "Ein Merkmal des Tieres wird zu einem Merkmal des Klangs: Der langsame Gang wird zu langsamem Tempo, der Ruf zu einer Tonfolge, das Glitzern im Wasser zu hellen Klängen. Die Kinder suchen diese Verbindung in beide Richtungen.",
+   "zugang": "Das Lied vom Streit zwischen Kuckuck und Esel gibt zwei Rufe, die jedes Kind sofort nachahmen kann. Danach führt das Gehen zur Musik ins Hören, ohne dass jemand vorher ein Fachwort oder eine Information über den Komponisten braucht.",
+   "reduktion": "Ausgewählt sind vier von vierzehn Sätzen und nur die Merkmale langsam, schnell, hoch und tief. Der Name des Werkes wird genannt, die Entstehung bleibt weg. Dass es zu einer Musik nur ein richtiges Tier gibt, gilt hier nur, weil die Titel der Stücke das Tier nennen.",
+   "methodik": "Zuerst singen, dann bewegen, erst danach ankreuzen: So hat jedes Kind die vier Stücke schon einmal erlebt, bevor es entscheidet. Beim Bewegen ist die Reihenfolge gemischt, damit das Blatt nicht aus der Erinnerung an Namen gelöst wird. Am Schluss erfinden die Kinder selbst.",
+   "diff": "Alle singen oder summen, bewegen sich und hören. Basis: Kreuze bei den zwei Tierrufen, bei den anderen Stücken Bewegung zeigen. Erweitert: alle vier Kreuze und ein Grund. Entschieden wird beim ersten Stück: Wer sucht statt hört, bekommt die Hörwörter gezeigt.",
+   "schwierig": "Die Kinder rennen: Musik stoppen und erst weiterspielen, wenn alle stehen. Ein Kind kreuzt beim Nachbarn ab: Augen schließen lassen und mit dem Finger auf das eigene Bild zeigen. Ein Kind hört ein anderes Tier: nachfragen, was danach klingt, und dann den Titel des Stücks nennen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören kurzer Stücke passend langsam oder schnell ihre Bewegungen zur Musik gestalten.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt durch Ankreuzen den gehörten Stücken die passenden Tiere zuordnen.",
+   "Die Schülerinnen und Schüler können nach dem Hören mit den Wörtern langsam, schnell, hoch oder tief den Klang eines Tieres beschreiben.",
+   "Die Schülerinnen und Schüler können für die Klasse ohne Worte ein selbst gewähltes Tier in Bewegung darstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Welches Tier hörst du?",
+   "kurz": "Karneval der Tiere vorspielen (Nr. 8, 9, 4, 7): Tiere an der Musik erkennen und ein Tier in Bewegung zeigen.",
+   "s": {
+    "titel": "Welches Tier hörst du?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Musik zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre. Welches Tier ist es? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Musik 1\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]\nMusik 2\n- [Bild 1]\n- [Bild 2]\n+ [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/haushuhn.webp",
+       "ratio": 1.173
+      },
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/esel.webp",
+       "ratio": 0.927
+      },
+      {
+       "src": "bilder/sachunterricht/voegel/steck-kuckuck.webp",
+       "ratio": 0.75
+      }
+     ],
+     "bh": 17,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Höre. Wer bewegt sich so? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Musik 3\n+ [Bild 1]\n- [Bild 2]\nMusik 4\n- [Bild 1]\n+ [Bild 2]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/haustiere/landschildkroete.webp",
+       "ratio": 0.651
+      },
+      {
+       "src": "bilder/sachunterricht/haustiere/goldfisch.webp",
+       "ratio": 0.595
+      }
+     ],
+     "bh": 17,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Male ein neues Tier. Spiele, wie es geht. Die anderen raten: langsam oder schnell?",
+     "loesung": "Zum Beispiel: Schnecke, langsam.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 20,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ],
+   "von": "ab:musik/musik-erzaehlt#k1"
+  }
+ ]
+}

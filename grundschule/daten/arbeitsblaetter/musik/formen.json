@@ -227,7 +227,7 @@
     },
     {
      "anw": "Dichte eine neue Strophe. Sie soll sich reimen. Singt sie mit dem Refrain.",
-     "loesung": "Zum Beispiel: Die kleine Maus,\ndie tanzt im ganzen Haus.",
+     "loesung": "Zum Beispiel: Die kleine Maus, die kleine Maus,\ndie tanzte durch das ganze Haus.",
      "niveau": 3,
      "z": 2,
      "lin": "",
@@ -376,7 +376,7 @@
    "bs": [
     {
      "titel": "Rondo",
-     "text": "Ein Hauptteil A kommt immer wieder. Dazwischen stehen Zwischenteile. Sie klingen anders als A.",
+     "text": "Ein Hauptteil A kommt immer wieder. Dazwischen stehen Zwischenteile. Sie klingen anders als A. Am Ende darf ein Schluss folgen. Er heißt Coda.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -457,12 +457,12 @@
      "anw": "",
      "loesung": "Kein Teil kommt wieder. Es fehlt der Hauptteil, der immer zurückkehrt.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Plant zu viert ein eigenes Rondo. A spielen alle. Jeden Zwischenteil spielt ein Kind allein. Führt es vor.",
+     "anw": "Plant zu viert ein eigenes Rondo. A spielen alle. Jeden Zwischenteil spielt ein Kind oder ein Paar. Führt es vor.",
      "loesung": "",
      "niveau": 3,
      "z": 0,
@@ -504,12 +504,17 @@
        "[A]",
        "[alle]",
        "[wie oben]"
+      ],
+      [
+       "Schluss",
+       "[alle]",
+       "[einmal stampfen]"
       ]
      ],
-     "zl": 6,
+     "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 9.5,
      "kh": 0,
      "align": "mitte",
      "breiten": "eigen",

@@ -1,0 +1,522 @@
+{
+ "thema": "musik/genau-hoeren",
+ "titel": "Hoch hinauf oder nur laut? Die Sache mit den zwei Reglern",
+ "kurz": "Mit Lied, Körper und Lineal prüfen die Kinder, ob leise dasselbe ist wie tief, und trennen Tonhöhe von Lautstärke.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Tonhöhe und Lautstärke beim Hören, Singen und Experimentieren unterscheiden und durch passende Bewegungen darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "die musikalischen Gestaltungselemente Lautstärke, Tempo und Tonhöhe durch entsprechende Bewegungen darstellen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, dass hoch etwas anderes ist als laut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lied „Bruder Jakob“",
+     "mass": "mit den Händen",
+     "inhalt": "hohe und tiefe Stellen der Melodie",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "beim Mitmachen nach dem Vorbild",
+     "erw": "ohne Vorbild und mit dem Namen der höchsten und der tiefsten Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu vorgespielten Klängen",
+     "mass": "mit zwei verschiedenen Bewegungen",
+     "inhalt": "Tonhöhe und Lautstärke",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zuerst nur hoch oder tief, dann nur laut oder leise",
+     "erw": "beides gleichzeitig und mit eigenen Klängen für die anderen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Lineal an der Tischkante",
+     "mass": "zu zweit nacheinander",
+     "inhalt": "die Wirkung von festerem Zupfen und kürzerem Überstand",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern auf dem Blatt und zum Ankreuzen",
+     "erw": "und dazu einen hohen leisen und einen tiefen lauten Ton erzeugen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Versuchen",
+     "mass": "mit den Wörtern hoch, tief, laut und leise",
+     "inhalt": "den Unterschied zwischen Tonhöhe und Lautstärke",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich fester zupfe, …“",
+     "erw": "mit einem Gegenbeispiel: Ein leiser Ton kann trotzdem hoch sein"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Hände singen mit",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt „Bruder Jakob“ vor und führt dabei die flache Hand mit der Melodie auf und ab. Wer noch nicht mitsingen will, bewegt nur die Hand.\nSingt mit allen zweimal und fragt: „Wo war die Hand ganz oben? Wo ganz unten?“\nSingt nur die letzte Zeile sehr leise: „Sind die Töne jetzt tiefer geworden?“ Lässt die Kinder vermuten und noch nicht entscheiden.\nSagt das Ziel: „Heute prüfen wir, ob leise und tief dasselbe sind.“",
+    "kinder": "Singen oder summen mit und bewegen die Hand.\nAntworten: „Oben bei ‚Hörst du‘.“ „Ganz unten bei Ding dang dong.“\nVermuten: „Ja, leiser ist tiefer.“ oder „Nein, es ist nur leiser.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Bruder Jakob“ aus der App (Musik, Lieder), abspielbar mit Noten"
+     }
+    ],
+    "kommentar": "Die Melodie hat eine deutlich höchste und tiefste Stelle. Die offene Frage am Ende gibt den Versuchen einen Anlass."
+   },
+   {
+    "phase": "Zwei Regler für den Körper",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt fest: „Hoch oder tief zeigt ihr mit der Höhe: Zehenspitzen oder Hocke. Laut oder leise zeigt ihr mit der Größe: weite oder kleine Arme.“\nSpielt am Xylofon erst nur hoch und tief, dann nur laut und leise.\nSpielt dann gemischt: hoch und leise, tief und laut, hoch und laut, tief und leise.\nLässt danach einzelne Kinder spielen und fragt: „Was habt ihr gehört? Wie viele Regler haben sich bewegt?“",
+    "kinder": "Machen die Bewegungen zu jedem Klang.\nSagen: „Das war hoch, aber leise.“\nSpielen selbst einen Klang und prüfen, ob die anderen ihn richtig zeigen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Xylofon oder Glockenspiel mit Schlägeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten hoch, tief, laut, leise"
+     }
+    ],
+    "kommentar": "Zwei verschiedene Bewegungsrichtungen trennen die beiden Eigenschaften im Körper, bevor sie in Worten getrennt werden.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeigt zu jedem Klang Höhe und Größe.",
+     "Alle, dann einzelne Kinder am Xylofon",
+     "Zeichenkarten an der Tafel",
+     "Fertig, wenn alle vier Mischungen dran waren.",
+     "Zuruf und Blick auf die anderen",
+     "Spiel „Zwei Regler“"
+    ]
+   },
+   {
+    "phase": "Lineal-Forscher",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt am Lehrertisch, wie das Lineal mit der flachen Hand fest auf die Kante gedrückt wird.\nSchreibt die Wörter lauter, leiser, höher und tiefer an die Tafel.\nVerteilt Blatt und Lineale: „Erst zupft einer, der andere hört. Dann wird getauscht.“\nGeht herum und fragt: „Was hast du verändert? Was hat sich im Klang verändert?“\nHilft bei klappernden Linealen: fester aufdrücken.",
+    "kinder": "Halten das Lineal, zupfen erst sanft, dann fest, und hören.\nVerändern den Überstand und vergleichen.\nKreuzen an und füllen die Tabelle aus.\nSagen zum Beispiel: „Wenn wenig übersteht, ist es höher.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Lineal aus Edelstahl, etwa 15 cm"
+     }
+    ],
+    "kommentar": "Beim Lineal kann man Kraft und Überstand einzeln verändern. Wer immer nur eines ändert, kann die Ursache zuordnen.",
+    "auftrag": [
+     "12 Minuten",
+     "Mache beide Versuche und halte fest, was sich ändert.",
+     "Zu zweit mit Rollentausch",
+     "Zeichnung auf dem Blatt, Vormachen der Lehrkraft",
+     "Fertig, wenn beide Versuche angekreuzt sind und die Tabelle ausgefüllt ist.",
+     "Vergleich mit dem Nachbarpaar",
+     "Blatt „Hoch oder laut?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führt beide Versuche durch, kreuzt an und füllt die Tabelle mit den vier Wörtern von der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzeugt zusätzlich die beiden Töne aus der letzten Aufgabe und spielt sie dem Nachbarpaar als Rätsel vor."
+     }
+    ]
+   },
+   {
+    "phase": "Was bewirkt was?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Paare ihren Versuch am Lineal vorführen.\nFragt: „Was hast du anders gemacht? Was klang anders? Was ist gleich geblieben?“\nSchreibt das Tafelbild mit zwei Spalten.\nSingt noch einmal die leise letzte Zeile vom Anfang: „Ist sie tiefer geworden?“\nSpannt ein Gummiband über die Dose, zupft, spannt es straffer und zupft wieder: „Was passiert mit dem Ton?“\nGleicht die Tabelle mit allen ab. Satzanfang für alle, die ihn brauchen: „Wenn ich fester zupfe, …“",
+    "kinder": "Führen vor und erklären: „Fester gezupft ist lauter, aber nicht höher.“\nAntworten: „Wenn weniger übersteht, ist es höher.“\nEntscheiden zur Liedzeile: „Sie ist leiser, aber gleich hoch.“\nHören am Gummiband: „Straffer klingt es höher.“\nVerbessern ihr Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang wird mit dem Versuch beantwortet. Das Tafelbild legt Ursache und Wirkung nebeneinander."
+   },
+   {
+    "phase": "Reflexion: Stimmen mit zwei Reglern",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zieht je eine Karte aus zwei Stapeln, hoch oder tief und laut oder leise, etwa „tief“ und „laut“. Alle summen oder sprechen „mm“ so: „Kräftig, aber ohne zu schreien.“\nLässt ein Kind, das möchte, die Karten ziehen und den Einsatz geben.\nBlitzlicht: „Sag einen Satz: Laut ist nicht dasselbe wie hoch, weil …“",
+    "kinder": "Summen oder sprechen passend zu den Karten.\nGeben den Einsatz, wenn sie möchten.\nSagen zum Beispiel: „… ich auch ganz leise hoch singen kann.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten hoch, tief, laut, leise"
+     }
+    ],
+    "kommentar": "Mit der eigenen Stimme zeigen die Kinder, ob sie beide Regler getrennt bedienen können. Niemand muss allein singen."
+   }
+  ],
+  "material": "1 Xylofon oder Glockenspiel mit 2 Schlägeln\nJe Paar: 1 Lineal aus Edelstahl (etwa 15 cm)\nJe Kind: Arbeitsblatt\nLehrkraft: 1 stabile Kunststoffdose mit 1 Gummiband\nTafel\nFür die Reserve: je Gruppe 1 stabile Kunststoffdose ohne Deckel und 3 verschieden dicke Gummibänder",
+  "notizen": "Plan B\n– Keine Metalllineale: ein Holzlineal nur wenig biegen, die Lehrkraft zeigt den Versuch für alle.\n– Kein Xylofon: mit der Stimme vorsingen.\n– App nicht verfügbar: Das Lied auswendig vorsingen.\nErwartete Ergebnisse\n– Versuch 1: Fester zupfen macht lauter. Versuch 2: Weniger Überstand macht höher.\n– Tabelle: lauter, höher, leiser, tiefer.\nSicherheit\n– Lineal nur wenig biegen, nicht ins Gesicht halten, nicht damit schlagen.\n– Niemand muss allein singen oder vorspielen.\n– Nicht schreien. Niemandem ins Ohr spielen.\nOrganisation\n– Paare vorher festlegen. Lineale erst nach der Erklärung austeilen und danach wieder einsammeln.",
+  "sachanalyse": "Zwei Eigenschaften, zwei Ursachen\n– Wie hoch etwas klingt, hängt davon ab, wie oft die Schallquelle in einer Sekunde hin- und herschwingt [[kintsch 12]]\n– Wie laut etwas klingt, hängt davon ab, wie weit die Schallquelle ausschlägt [[kintsch 12]]\n– Stärker gezupft schwingt eine Gitarrensaite weiter, aber nicht häufiger: Sie klingt lauter und gleich hoch [[boeschl18 126]]\n– Eine ausklingende Saite wird leiser, aber nicht tiefer [[kintsch 12]]\nAm Lineal und am Gummiband\n– Ein kurzer Überstand schwingt schnell und klingt höher, ein langer langsamer und tiefer [[muaprim 80]]\n– Der weite Ausschlag beim langen Überstand macht den tiefen Ton hier nicht lauter, weil das Ohr so tiefe Töne schlecht wahrnimmt [[muaprim 81]]\n– Zum Vergleich von laut und leise zupft man deshalb denselben Überstand verschieden stark [[kintsch 11]]\n– Ein straffer gespanntes Gummiband klingt höher [[kintsch 11]]\nWas Kinder dabei denken\n– Manche Kinder sagen, das lang überstehende Lineal klinge „hoch“ [[muaprim 35]]\n– Ein Siebenjähriger bemerkte zwischen zwei Lineal-Klängen vor allem einen Unterschied in der Lautstärke [[muaprim 35]]\n– Grundschulkinder verbinden Lautstärke mehrheitlich mit der aufgewendeten Kraft [[boeschl18 133–134]]\n– Höhere Klänge nennen Kinder oft „heller“, tiefere „dunkler“ oder „dumpfer“ [[kintsch 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter laut und leise aus dem Alltag. Kurze Sätze lesen und zu zweit nach Schritten arbeiten gelingt. Das Lied muss nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise beim Hören unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "eine Melodie mit der Stimme oder der Hand mitverfolgen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln und beobachten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hoch und laut werden gleichgesetzt.",
+     "b": [
+      "muaprim",
+      "35"
+     ]
+    },
+    {
+     "t": "Das lange Linealstück klingt „hoch“.",
+     "b": [
+      "muaprim",
+      "35"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bewegungen erst einzeln, dann gemischt, Wörter an der Tafel als Schreibhilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Klangrätsel für Kinder, die beide Eigenschaften sicher trennen",
+     "art": "diff"
+    },
+    {
+     "t": "hoch, tief, laut, leise immer zusammen mit Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Metalllineale verwenden, weil Kunststoff brechen kann",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Metalllineale besorgen und den Versuch an einem Schultisch selbst ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Blatt kopieren, Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lied „Bruder Jakob“ in der App anhören und mit der Handbewegung üben",
+    "tage": 1
+   },
+   {
+    "t": "Xylofon und Schlägel bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M32 56V12M18 26l14-14 14 14'/></svg>"
+     },
+     {
+      "v": "tief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8v44M18 38l14 14 14-14'/></svg>"
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='26' fill='black'/></svg>"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='8' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Hoch oder laut?\n\nIch zupfe fester.          Ich lasse weniger überstehen.\nEs wird lauter.            Es wird höher.\nWie weit es schwingt.      Wie schnell es schwingt.\n\nWörter: lauter, leiser, höher, tiefer"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gummiband-Gitarre",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe eine Dose mit drei Bändern: „Welches Band klingt am höchsten? Kann es auch leise klingen?“\nLässt die Gruppe vorher vermuten und dann zupfen.",
+   "kinder": "Spannen die Bänder über die Dose, zupfen sanft und kräftig und vergleichen.\nSagen: „Das hier klingt höher, auch wenn ich leise zupfe.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 stabile Kunststoffdose und 3 Gummibänder"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Unterscheidung auf ein zweites Gerät. Lohnt sich, wenn die Lineal-Versuche früh fertig sind. Auf Abstand zu den Augen achten."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler hören im Alltag Sätze wie „Mach leiser“, seltener wird nach hoch und tief gefragt. Beim Singen in der Klasse sollen sie bald auf beides achten und die Wörter auseinanderhalten.",
+   "zukunft": "Die saubere Trennung trägt das Lesen von Noten, die Tonhöhe steht dort in der Lage der Note, die Lautstärke in eigenen Zeichen. Auch der Schall im Sachunterricht baut auf diesem Vergleich auf.",
+   "struktur": "Es gibt zwei unabhängige Größen. Wie weit etwas schwingt, bestimmt die Lautstärke, wie oft es schwingt, die Höhe. Jede kann sich ändern, während die andere gleich bleibt, also sind vier Mischungen möglich.",
+   "exemplar": "Lineal und Lied stehen für jeden Klangerzeuger, auch für Stimme, Saite und Klangstab. Wer hier eine Eigenschaft gezielt ändert und die andere festhält, kann denselben Vergleich an jedem Instrument anstellen.",
+   "zugang": "Die Frage, ob eine leise gesungene Zeile tiefer geworden ist, kann jedes Kind vermuten und niemand aus dem Bauch sicher begründen. Handbewegung, Körperspiel und Lineal machen die Antwort hör- und sichtbar.",
+   "reduktion": "Frequenz, Hertz und Schwingungsweite als Messgrößen bleiben weg. Die Kinder sagen „weiter“ und „schneller“ schwingen. Beim Lineal gilt die Zuordnung nur für die gewählten Überstände, sehr lange Stücke klingen kaum noch.",
+   "methodik": "Erst singen und bewegen, dann hören und zeigen, zuletzt selbst verändern: So ist die Unterscheidung schon erlebt, wenn die Hände am Lineal arbeiten. Paare statt Gruppen, weil jeder Ton leise ist und nah am Ohr gehört werden muss. Die Sicherung kommt zur Anfangsfrage zurück.",
+   "diff": "Alle singen, zeigen und machen beide Versuche. Basis kreuzt an und nutzt die Wörter an der Tafel. Erweitert erzeugt gezielt tief und leise sowie hoch und laut und stellt Rätsel. Entschieden wird beim Körperspiel: Wer beide Bewegungen sicher mischt, bekommt die Zusatzaufgabe.",
+   "schwierig": "Ein Kind nennt den langen Überstand „hoch“, weil viel übersteht: beide Klänge nacheinander anhören und dazu in die Hocke oder auf die Zehen gehen. Das Lineal klappert: mit der ganzen Hand aufdrücken. Die Klasse wird sehr laut: Lineale auf den Tisch legen und erst weitermachen, wenn es still ist."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lied „Bruder Jakob“ mit den Händen hohe und tiefe Stellen der Melodie zeigen.",
+   "Die Schülerinnen und Schüler können zu vorgespielten Klängen mit zwei verschiedenen Bewegungen Tonhöhe und Lautstärke darstellen.",
+   "Die Schülerinnen und Schüler können mit dem Lineal an der Tischkante zu zweit nacheinander die Wirkung von festerem Zupfen und kürzerem Überstand untersuchen.",
+   "Die Schülerinnen und Schüler können nach den Versuchen mit den Wörtern hoch, tief, laut und leise den Unterschied zwischen Tonhöhe und Lautstärke erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Hoch und tief ist nicht laut und leise",
+   "kurz": "Mit Klängen vom Lineal an der Tischkante zwei Versuche machen und Tonhöhe und Lautstärke sauber trennen.",
+   "s": {
+    "titel": "Hoch oder laut?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Lineal und Tisch. Biege das Lineal nur wenig.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3NjAgMjAwJyB3aWR0aD0nNzYwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzEwJyB5PSc5Micgd2lkdGg9JzE2MCcgaGVpZ2h0PScyMCcgZmlsbD0nIzk5OScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nMzAnIHk9JzExMicgd2lkdGg9JzE2JyBoZWlnaHQ9JzQ4JyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc4MCcgeT0nNzgnIHdpZHRoPScyNjAnIGhlaWdodD0nMTQnIGZpbGw9JyNlZWUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzEwMCcgeT0nNTAnIHdpZHRoPSc2MicgaGVpZ2h0PScyOCcgcng9JzEyJyBmaWxsPScjY2NjJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNMzMyIDM2IFY3MCBNMzIzIDYwIEwzMzIgNzIgTDM0MSA2MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTAwJyB5PSczOCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPmRyw7xja2VuPC90ZXh0Pjx0ZXh0IHg9JzE4MCcgeT0nMTkyJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+dmllbCBzdGVodCDDvGJlcjwvdGV4dD48cmVjdCB4PSc0MTAnIHk9JzkyJyB3aWR0aD0nMTYwJyBoZWlnaHQ9JzIwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0MzAnIHk9JzExMicgd2lkdGg9JzE2JyBoZWlnaHQ9JzQ4JyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0ODAnIHk9Jzc4JyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzE0JyBmaWxsPScjZWVlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc1MDAnIHk9JzUwJyB3aWR0aD0nNjInIGhlaWdodD0nMjgnIHJ4PScxMicgZmlsbD0nI2NjYycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTYyMiAzNiBWNzAgTTYxMyA2MCBMNjIyIDcyIEw2MzEgNjAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUwMCcgeT0nMzgnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5kcsO8Y2tlbjwvdGV4dD48dGV4dCB4PSc1ODAnIHk9JzE5MicgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPndlbmlnIHN0ZWh0IMO8YmVyPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2632,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Mache beide Versuche. Was ändert sich? Kreuze an.",
+     "text": "Versuch 1: Gleich viel steht über. Zupfe sanft, dann fest.\n+ laut und leise\n- hoch und tief\nVersuch 2: Zupfe gleich fest. Erst viel überstehen, dann wenig.\n- laut und leise\n+ hoch und tief",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Wie wird der Ton? Schreibe: lauter, leiser, höher oder tiefer.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "Der Ton wird"
+      ],
+      [
+       "Du zupfst ein Gummiband fester.",
+       "[lauter]"
+      ],
+      [
+       "Du spannst das Gummiband straffer.",
+       "[höher]"
+      ],
+      [
+       "Eine Saite klingt langsam aus.",
+       "[leiser]"
+      ],
+      [
+       "Du lässt mehr vom Lineal überstehen.",
+       "[tiefer]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "120,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mache einen tiefen, leisen Ton. Dann einen hohen, lauten. Wie geht das?",
+     "loesung": "Tief, leise: viel überstehen, sanft zupfen. Hoch, laut: wenig überstehen, fest zupfen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/genau-hoeren#k2"
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "thema": "musik/formen",
+ "titel": "Gleich oder anders? Das Laternenlied bekommt Formen",
+ "kurz": "Die Kinder hören gleiche und neue Liedteile, zeigen sie mit Bewegungen und legen und malen dafür Kreise und Vierecke.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gleiche und verschiedene Teile eines Liedes hören und mit Bewegungen und Formen zeigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "gleiche, ähnliche und verschiedene Teile in Musikstücken und Liedern erkennen und mit entsprechenden Begriffen benennen (DS),"
+   }
+  },
+  "kinderziel": "Heute höre ich, ob etwas in einem Lied gleich oder anders klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei zwei vorgeklatschten oder vorgesungenen Stücken",
+     "mass": "durch ein vereinbartes Handzeichen",
+     "inhalt": "gleich und anders",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei deutlich verschiedenen Klatschmustern",
+     "erw": "bei zwei Mustern, die sich nur am Ende unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen des Laternenliedes",
+     "mass": "passend zum Liedteil",
+     "inhalt": "zwei Bewegungen",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitmachen neben einem Partnerkind",
+     "erw": "indem sie den Wechsel zum neuen Teil ohne Vorbild beginnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Kreis und Viereck",
+     "mass": "in der gehörten Reihenfolge",
+     "inhalt": "die Teile eines Liedes",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ausmalen der vorgezeichneten Formen",
+     "erw": "durch eine eigene Reihe aus vier Formen, die sie klatschen und stampfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der gelegten Formenreihe",
+     "mass": "mit den Wörtern „gleich“ oder „anders“",
+     "inhalt": "ihre Wahl",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf zwei gleiche Formen",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gleich oder anders?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht ein kurzes Muster zweimal gleich und fragt: „War das gleich oder anders?“\nZeigt die Zeichen: gleich heißt zwei Zeigefinger nebeneinander, anders heißt Arme kreuzen.\nSpielt vier Paare: zweimal klatschen, klatschen und patschen, zweimal summen, hoch und tief summen.\nLädt ein, das zweite Muster selbst zu klatschen. Niemand muss es allein vormachen.",
+    "kinder": "Hören mit geschlossenen Augen und zeigen dann das Zeichen.\nKlatschen das zweite Muster nach.\nSagen zum Beispiel: „Das zweite war anders, da habt ihr auf die Beine geschlagen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eigene Stimme und Körperinstrumente"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten gleich und anders"
+     }
+    ],
+    "kommentar": "Vor dem Lied wird die Höraufgabe an sehr kurzen Mustern geklärt. Das stumme Zeichen lässt jedes Kind für sich entscheiden."
+   },
+   {
+    "phase": "Unser Laternenlied",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Singt „Ich geh’ mit meiner Laterne“ einmal ganz vor oder spielt es aus der App.\nÜbt Zeile für Zeile im Echo.\nFragt nach den ersten zwei Zeilen: „Klang die zweite Zeile gleich oder anders als die erste?“\nSingt „Ein Lichtermeer …“ und fragt wieder.\nSagt: „Summen ist auch Mitsingen.“",
+    "kinder": "Singen oder summen Zeile für Zeile nach.\nZeigen das Zeichen: Zeile zwei klingt gleich, „Ein Lichtermeer“ klingt anders.\nSingen das ganze Lied zusammen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Ich geh’ mit meiner Laterne“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten gleich und anders"
+     }
+    ],
+    "kommentar": "Der neue Text liegt auf einer bekannten oder schnell gelernten Melodie. So können die Kinder auf die Melodie achten, auch wenn die Wörter wechseln."
+   },
+   {
+    "phase": "Jeder Teil bekommt eine Bewegung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Gleiche Melodie, gleiche Bewegung. Neue Melodie, neue Bewegung.“\nSammelt je eine Bewegung für Teil eins und Teil drei, zum Beispiel wiegen und auf die Schenkel patschen.\nSingt mit allen, dann in zwei Gruppen: Eine singt und bewegt, eine schaut auf den Wechsel.\nLegt nach jedem Teil eine große Karte auf den Boden: Kreis, Kreis, Viereck, Viereck.\nFragt: „Warum liegt hier zweimal dieselbe Form?“",
+    "kinder": "Schlagen Bewegungen vor und probieren sie aus.\nSingen und wiegen zweimal, dann zweimal patschen.\nZeigen auf die Karten und antworten: „Weil es gleich klingt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Ich geh’ mit meiner Laterne“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Formenkarten"
+     }
+    ],
+    "kommentar": "Die Bewegung macht den Wechsel sichtbar, während er klingt. Die Karten bleiben liegen, wenn der Klang vorbei ist, und lassen sich vergleichen.",
+    "auftrag": [
+     "12 Minuten",
+     "Bewege dich bei gleicher Melodie gleich und bei neuer Melodie anders.",
+     "Alle zusammen, dann halbe Klasse",
+     "Vormachen, Partnerkind",
+     "Fertig, wenn vier Karten liegen.",
+     "Gemeinsam auf die Karten zeigen und dazu singen",
+     "Lied mit Bewegungen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht die beiden Bewegungen neben einem Partnerkind mit und zeigt auf die Karte, die gerade klingt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnt den Wechsel ohne Vorbild und erklärt mit „weil“, warum die neue Karte ein Viereck ist."
+     }
+    ]
+   },
+   {
+    "phase": "Formen auf meinem Blatt",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest jeden Auftrag vor und zeigt auf dem Blatt, wo er steht.\nSpielt „Hänsel und Gretel“ zweimal und zeigt bei jedem Teil mit den Fingern 1, 2, 3, 4.\nSpielt danach das Laternenlied noch einmal.\nWer fertig ist, malt eigene Formen und klatscht sie leise.\nLässt zur Kontrolle das Lied singen, die Kinder tippen auf ihre Formen.",
+    "kinder": "Hören zu und malen gleiche Formen in derselben Farbe.\nMalen für das Laternenlied zum Beispiel Kreis, Kreis, Viereck, Viereck.\nTippen beim Singen mit und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Hänsel und Gretel“"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Ich geh’ mit meiner Laterne“"
+     }
+    ],
+    "kommentar": "Das Blatt überträgt das Hören auf ein zweites Lied. Beim Antippen während des Singens prüft jedes Kind seine Reihe selbst.",
+    "auftrag": [
+     "10 Minuten",
+     "Höre zu und male gleiche Teile gleich.",
+     "Jedes Kind für sich",
+     "Fingerzahl der Lehrkraft, Bodenkarten",
+     "Fertig, wenn jede Form eine Farbe hat.",
+     "Beim Singen mittippen",
+     "Blatt „Gleich oder anders?“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Lied mit Formen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die vier Karten in die Mitte und lässt das Lied mit Bewegungen singen.\nLässt alle die Augen schließen, vertauscht die zweite und die dritte Karte und fragt: „Stimmt die Reihe noch?“\nFragt: „Woran habt ihr gehört, dass etwas anders wird?“\nDaumenprobe: „Ich höre, ob etwas gleich oder anders ist.“",
+    "kinder": "Singen und bewegen sich.\nFinden den Fehler und legen die beiden Karten zurück.\nSagen: „Die Töne gehen anders.“ oder „Bei Lichtermeer ist es neu.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Formenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Ich geh’ mit meiner Laterne“"
+     }
+    ],
+    "kommentar": "Der eingebaute Fehler verlangt, Klang und Zeichen noch einmal zu vergleichen. Die Daumenprobe zeigt, wer in der nächsten Stunde mehr Hörpaare braucht."
+   }
+  ],
+  "material": "4 große Formenkarten (2 Kreise, 2 Vierecke)\nJe Kind: 1 Blatt und 2 Buntstifte in verschiedenen Farben\nLautsprecher für die App, falls nicht selbst gesungen wird",
+  "notizen": "Plan B\n– Ohne Ton aus der App: beide Lieder auf „la“ vorsingen.\n– Kinder kennen das Laternenlied nicht: nur Zeile 1 und „Ein Lichtermeer“ im Echo üben, den Rest singt die Lehrkraft.\nErwartete Ergebnisse\n– Laternenlied: zwei gleiche Teile, dann ein neuer Teil, der wiederholt wird.\n– „Hänsel und Gretel“: gleich, gleich, anders, gleich.\nOrganisation\n– Wer nicht singen will, summt oder bewegt nur mit. Niemand singt oder klatscht allein vor, der nicht möchte.",
+  "sachanalyse": "Wie ein Lied Teile bildet\n– Mehrteilige Formen leben davon, dass etwas wiederkehrt und sich etwas abhebt [[muafeybl 1]]\n– Wie stark Wiederkehr oder Abheben wiegt, entscheidet, wie ähnlich die Teile einander sind [[muafeybl 1]]\n– Eine Phrase ist eine Gruppe von Tönen, die rhythmisch und melodisch eine sinnvolle Einheit bilden [[muadphra 1]]\n– Das Motiv ist die kleinste melodische Einheit mit eigener Ausdrucksbedeutung innerhalb einer Komposition [[muadmotiv 1]]\nWiederholen und Unterscheiden\n– Wiederholung ist in der Musik viel häufiger als beim Sprechen [[muamarg 1]]\n– Sollten Versuchspersonen beim vierfachen Hören Wiederholungen anzeigen, fanden sie zuerst meist kleine und später zunehmend größere Einheiten [[muamarg 1]]\n– Ein Kontrast ist ein deutlich erkennbarer Gegensatz [[muadkont 1]]\nBewegung als Weg\n– Eine Idee für Klasse 1 und 2: zu vier Motiven eines Hörstücks je eine eigene Bewegung finden und mit Tüchern umsetzen [[muawege 27]]",
+  "lernvoraussetzungen": "Die Kinder können im Echo nachsingen und nachklatschen und kennen einfache Formen wie Kreis und Viereck. Lesen ist nicht nötig, alle Aufträge werden vorgelesen und gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Klatschmuster nachmachen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter gleich und anders im Alltag gebrauchen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe still zuhören, während andere singen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Neuer Text bedeutet auch eine neue Melodie."
+    },
+    {
+     "t": "Anders heißt für manche Kinder nur lauter oder schneller."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Partnerkind und nur zwei Bewegungen für Kinder, die Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Formenreihe zum Klatschen und Stampfen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„gleich“ und „anders“ immer mit dem Handzeichen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Beide Lieder vorher anhören oder selbst singen üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Ich geh’ mit meiner Laterne“ und „Hänsel und Gretel“ in der App anhören oder selbst singen üben",
+    "tage": 1
+   },
+   {
+    "t": "Große Formenkarten und Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lautsprecher prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten gleich und anders",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gleich",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "anders",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Formenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4'><circle cx='32' cy='32' r='24'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4'><rect x='10' y='10' width='44' height='44'/></svg>",
+      "n": 2
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Formen-Echo zu zweit",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind legt mit zwei Stiften und zwei Radiergummis eine Reihe aus vier Dingen. Das andere macht sie hörbar: Stift heißt klatschen, Radiergummi heißt patschen. Dann tauscht ihr.“",
+   "kinder": "Legen eine Reihe, klatschen und patschen sie und prüfen gemeinsam, ob gleiche Dinge gleich geklungen haben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Stifte und 2 Radiergummis"
+    }
+   ],
+   "kommentar": "Die Kinder drehen den Weg um und machen aus Zeichen Klang. Lohnt sich, wenn das Blatt früh fertig ist. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Laternenlied mit zweimal A und zweimal B steht für jede Musik, in der etwas wiederkommt und etwas Neues folgt. Wer hier den Wechsel hört, kann später auch bei anderen Liedern und kurzen Hörstücken auf Wiederkehr achten.",
+   "gegenwart": "Kinder dieser Klasse singen Laternenlieder, Kinderlieder und Abzählverse, in denen sich Zeilen wiederholen. Dass man beim zweiten Mal oft schon mitkann, können sie dabei selbst erleben. Die Stunde fragt, woran das liegt.",
+   "zukunft": "Aus gleich und anders werden in Klasse 2 Strophe und Refrain, in Klasse 3 Buchstaben für Teile und in Klasse 4 das Rondo. Auch das genaue Hinhören vor dem Urteilen wird in jeder weiteren Musikstunde gebraucht.",
+   "struktur": "Ein Teil ist erst im Vergleich mit einem anderen gleich oder verschieden. Entscheidend ist hier die Melodie, nicht der Text: Die ersten beiden Zeilen haben verschiedene Wörter und dieselbe Melodie, „Ein Lichtermeer“ bringt eine neue.",
+   "zugang": "Kurze Klatschpaare machen die Frage sofort spürbar. Beim Lied wird dieselbe Frage mit dem ganzen Körper beantwortet, weil sich die Bewegung nur ändern darf, wenn sich die Melodie ändert. Danach zeigen Formen, was geklungen hat.",
+   "reduktion": "Ausgewählt sind nur gleich und anders. Buchstaben, Fachwörter wie Refrain oder zweiteilige Form und ähnliche, leicht veränderte Teile bleiben weg. Gleich meint hier gleiche Melodie, auch wenn der Text wechselt. Das ist für dieses Lied richtig.",
+   "methodik": "Erst klingt es, dann wird bewegt, zuletzt gemalt. Ein Arbeitsblatt am Anfang würde das Hören durch Raten ersetzen. Das Laternenlied wird gemeinsam gegliedert, „Hänsel und Gretel“ danach allein, damit das Gelernte einmal ohne Vormachen gebraucht wird.",
+   "diff": "Alle hören, singen oder summen, bewegen und malen. Basis: Partnerkind, Bodenkarten im Blick, vorgezeichnete Formen nur ausmalen. Erweitert: Wechsel ohne Vorbild beginnen, Begründung mit „weil“, eigene Reihe. Entschieden wird beim Bewegen: Wer den Wechsel nachahmt, bekommt das Partnerkind.",
+   "schwierig": "Kinder halten neue Wörter für eine neue Melodie: beide Zeilen auf „la“ singen und noch einmal fragen. Beim Bewegen geht das Singen verloren: die Lehrkraft singt weiter, die Kinder dürfen nur bewegen. Beim Malen fehlt der Platz im Lied: Teilnummer mit den Fingern zeigen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können bei zwei vorgeklatschten oder vorgesungenen Stücken durch ein vereinbartes Handzeichen gleich und anders unterscheiden.",
+   "Die Schülerinnen und Schüler können beim Singen des Laternenliedes passend zum Liedteil zwei Bewegungen ausführen.",
+   "Die Schülerinnen und Schüler können mit Kreis und Viereck in der gehörten Reihenfolge die Teile eines Liedes darstellen.",
+   "Die Schülerinnen und Schüler können an der gelegten Formenreihe mit den Wörtern „gleich“ oder „anders“ ihre Wahl erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gleich oder anders?",
+   "s": {
+    "titel": "Gleich oder anders?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Buntstifte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre „Hänsel und Gretel“. Male gleiche Formen gleich an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyMicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjE8L3RleHQ+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSczMzQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nMjQ3JyB5PSc0MicgZm9udC1zaXplPSczNCc+MjwvdGV4dD48cmVjdCB4PSc0NTQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxyZWN0IHg9JzQ5MycgeT0nNTcnIHdpZHRoPScxMzInIGhlaWdodD0nMTMyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNDcyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MzwvdGV4dD48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9Jzc4NCcgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PSc2OTcnIHk9JzQyJyBmb250LXNpemU9JzM0Jz40PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2435754189944134,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Kreise in einer Farbe, das Viereck in einer anderen.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3JnYigyNTUsMjEzLDc5KScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nMjInIHk9JzQyJyBmb250LXNpemU9JzM0Jz4xPC90ZXh0PjxyZWN0IHg9JzIyOScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PGNpcmNsZSBjeD0nMzM0JyBjeT0nMTIzJyByPSc2OCcgZmlsbD0ncmdiKDI1NSwyMTMsNzkpJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyNDcnIHk9JzQyJyBmb250LXNpemU9JzM0Jz4yPC90ZXh0PjxyZWN0IHg9JzQ1NCcgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHJlY3QgeD0nNDkzJyB5PSc1Nycgd2lkdGg9JzEzMicgaGVpZ2h0PScxMzInIGZpbGw9J3JnYigxMDAsMTgxLDI0NiknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzQ3MicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjM8L3RleHQ+PHJlY3QgeD0nNjc5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSc3ODQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSdyZ2IoMjU1LDIxMyw3OSknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzY5NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjQ8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Höre das Laternenlied. Male für jeden Teil eine Form. Klingt er gleich, male die gleiche Form.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzIyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MTwvdGV4dD48cmVjdCB4PScyMjknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjI8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PSc0NzInIHk9JzQyJyBmb250LXNpemU9JzM0Jz4zPC90ZXh0PjxyZWN0IHg9JzY3OScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2435754189944134,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: Kreis, Kreis, Viereck, Viereck.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyMicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjE8L3RleHQ+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSczMzQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nMjQ3JyB5PSc0MicgZm9udC1zaXplPSczNCc+MjwvdGV4dD48cmVjdCB4PSc0NTQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxyZWN0IHg9JzQ5MycgeT0nNTcnIHdpZHRoPScxMzInIGhlaWdodD0nMTMyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNDcyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MzwvdGV4dD48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxyZWN0IHg9JzcxOCcgeT0nNTcnIHdpZHRoPScxMzInIGhlaWdodD0nMTMyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Male selbst vier Formen. Klatsche beim Kreis. Stampfe beim Viereck.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzIyJyB5PSc0MicgZm9udC1zaXplPSczNCc+MTwvdGV4dD48cmVjdCB4PScyMjknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjI8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PSc0NzInIHk9JzQyJyBmb250LXNpemU9JzM0Jz4zPC90ZXh0PjxyZWN0IHg9JzY3OScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScyMTAnIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.2435754189944134,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: klatschen, stampfen, stampfen, klatschen.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTUgMjE4JyB3aWR0aD0nODk1JyBoZWlnaHQ9JzIxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMjEwJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjxjaXJjbGUgY3g9JzEwOScgY3k9JzEyMycgcj0nNjgnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnLz48dGV4dCB4PScyMicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjE8L3RleHQ+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48cmVjdCB4PScyNjgnIHk9JzU3JyB3aWR0aD0nMTMyJyBoZWlnaHQ9JzEzMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjI8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48cmVjdCB4PSc0OTMnIHk9JzU3JyB3aWR0aD0nMTMyJyBoZWlnaHQ9JzEzMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScvPjx0ZXh0IHg9JzQ3MicgeT0nNDInIGZvbnQtc2l6ZT0nMzQnPjM8L3RleHQ+PHJlY3QgeD0nNjc5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzIxMCcgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48Y2lyY2xlIGN4PSc3ODQnIGN5PScxMjMnIHI9JzY4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCc+NDwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    }
+   ],
+   "von": "ab:musik/formen#k1"
+  }
+ ]
+}
