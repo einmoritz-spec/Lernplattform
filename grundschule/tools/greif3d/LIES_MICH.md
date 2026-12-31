@@ -1,7 +1,7 @@
 # Vögel mit eigenem 3D-Modell
 
 Eigenständig gebaut, ohne den Baukasten in `tools/vogel3d`. Ein Zeichner für alle Arten, **eine Datei je Art** in `arten/`.
-Fertig sind 13 Greifvögel und neun Krähenvögel (Raben-, Nebel- und Saatkrähe, Kolkrabe, Dohle, Alpendohle, Elster, Eichelhäher, Tannenhäher). Arten ohne Eintrag zeigt die App weiter mit dem Baukasten-Modell (`.v3d`).
+Fertig sind 13 Greifvögel, neun Krähenvögel (Raben-, Nebel- und Saatkrähe, Kolkrabe, Dohle, Alpendohle, Elster, Eichelhäher, Tannenhäher), dazu Meisen, Goldhähnchen, Kleiber, Baumläufer, Mauerläufer, Finken, Ammern und Sperlinge (29 Arten, 56 Modelle, Gerüst `arten/_singvogel.js`) und Drosseln, Schmätzer, Laubsänger, Rohrsänger, Stelzen, Würger, Schwalben, Segler und Verwandte (48 Arten, 69 Modelle, Gerüst `arten/_drosseln.js`). Arten ohne Eintrag zeigt die App weiter mit dem Baukasten-Modell (`.v3d`).
 
 ## Befehle
 
