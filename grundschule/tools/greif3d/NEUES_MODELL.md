@@ -165,3 +165,29 @@ Ansehen: `node film.js <id> --bogen <ordner>` nimmt die Szenen der Singvögel vo
 
 - `blatt.js` malt Kletterer mit `wesen.klettern: 1` (Baumläufer, Mauerläufer) von selbst senkrecht am Stamm, der Kleiber sitzt normal. `kohlmeise-w` und `sommergoldhaehnchen-w` haben kein eigenes Fernblatt.
 - Arten am Halm haben ein zweites Blatt: `node blatt.js bartmeise --eintrag bartmeise-halm`.
+
+## Drosseln, Schmätzer, Laubsänger, Stelzen, Würger, Schwalben und Verwandte
+
+48 Arten mit 69 Kleidern auf einem Gerüst (der Zaunkönig bleibt auf Wunsch beim Baukasten): `arten/_drosseln.js` (alle Werte stehen im Kopf der Datei), Vorbild `arten/rotkehlchen.js`. Schwalben und Segler rufen es über `arten/_schwalben.js`.
+
+- **Form zuerst:** `achse` sind acht Punkte vom Schwanzansatz zum Hals mit Halbmessern nach oben, unten und zur Seite. Wird die Haltung steiler, gehen `bug`, `flrichtung`, `schwanzrichtung`, `sk.SCHWANZ` und `sk.HALS_A` mit.
+- **`nacken`** füllt die Kerbe zwischen Hinterkopf und Rücken (1 voll, 0 aus).
+- **Kopf:** Schädel, Wangen und Stirn sind drei Kugeln, die weich ineinanderlaufen. Kein Höcker über dem Schnabel, Auge flach in einer Mulde, Mundwinkel nicht hinter dem Auge.
+- **`vh.flugschwanz`** legt einen gestelzten Schwanz im Flug flach.
+- Arten, die nur fliegen (Segler), haben in `index.json` keine Sitzbilder, `blatt.js` nimmt dann ein Flugbild für die große Fassung.
+
+### Am Schilfhalm (`js/greif3d-halm.js`)
+
+Rohrsänger, Blaukehlchen und andere sitzen seitlich am senkrechten Halm: landen, klettern, die Seite wechseln, singen, auffliegen. Die Nahansicht lädt die Datei nur, wenn der Vogel wirklich am Halm sitzt. Haltung je Art: `vh.halm` = { `neig` Schräge des Körpers (.52), `vor`, `seit` Lage der Hüfte zum Halm (5, 6.6), `oben`, `unten` Griffhöhen unter der Hüfte (-4.5, -10.5), `sing` zusätzliche Schräge beim Singen, `blick` Kopfdrehung vom Halm weg (.25) }.
+
+### Fernbilder mit `blatt.js`
+
+Es malt genau die Bilder, die der vorhandene Eintrag in `bilder/voegel/index.json` nennt. Der Eintrag muss also vollständig sein, bevor es läuft.
+
+| Bilder | Bedeutung |
+|---|---|
+| `ha…`, `hb…`, `h0` bis `h7` | am Halm von vorn und von der Seite, Kurznamen |
+| `x0`, `x1` | Schwanz ab und auf, bei Arten mit `vh.knicksen` ohne Wippen geduckt und aufrecht |
+| `u0` bis `u5` | Rudern unter Wasser (Wasseramsel) |
+
+Zweite Blätter einer Art: `node blatt.js bachstelze --eintrag bachstelze-nah`, ebenso `-halm`. Nach einer Änderung am Modell alle Blätter der Art neu backen.

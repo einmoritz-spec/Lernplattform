@@ -3,7 +3,7 @@
    Das Bein auf der Halmseite greift oben, das andere ist gestreckt und greift tiefer.
      const L = Greif3dHalm.amHalm(art, saat, { r, neig, von, bis, landen, treu, still, seite, dreh, wind })   alle Längen in Bauplan-cm
      L.weiter(s) → Haltung für B.zeichne · L.tu(name, { d, n }) · L.punkt(y) → Mitte des Halms · L.greif Griffhöhe · L.seite, L.da, L.halm, L.tat wie dort
-   Eigene Werte der Art unter vh.halm: { neig Schräge des Körpers, vor, seit Lage der Hüfte zum Halm, oben, unten Griffhöhen unter der Hüfte, sing zusätzliche Schräge beim Singen }
+   Eigene Werte der Art unter vh.halm: { neig Schräge des Körpers, vor, seit Lage der Hüfte zum Halm, oben, unten Griffhöhen unter der Hüfte, sing zusätzliche Schräge beim Singen, blick Kopfdrehung vom Halm weg }
    Zusammen mit vogel3d-halm.js geladen, liefert Vogel3D.amHalm für Arten mit art.greif3d dieses Verhalten im Maß der App. Braucht greif3d.js, greif3d-leben.js. */
 (() => {
 "use strict";
@@ -12,7 +12,7 @@ class Feder { constructor(w, f, d) { this.w = this.z = w; this.t = 0; this.f = f
 const EIGEN = { singen: .10, putzen: .12, ruhen: -.10 }, BLEIBT = /^(ruhen|schauen|singen|rufen|putzen|schuetteln|schwanz)$/;
 function amHalm(art, saat = 1, wahl = {}) {
   let s = saat * 6151 + 29; const zz = () => (s = s * 16807 % 2147483647) / 2147483647, zw = (a, b) => a + (b - a) * zz();
-  const C = Greif3dLeben.werte(art), SK = art.SK, HU = SK.HUEFTE, HA = { neig: .52, vor: 5.0, seit: 6.6, oben: -4.5, unten: -10.5, sing: 0, ...art.vh?.halm }, R = wahl.r ?? .35 / (art.g || 1), FUSS = wahl.fuss ?? 70 * E, NEIG = wahl.neig || [0, 0], VON = wahl.von ?? -5 * E, BIS = wahl.bis ?? 5 * E;
+  const C = Greif3dLeben.werte(art), SK = art.SK, HU = SK.HUEFTE, HA = { neig: .52, vor: 5.0, seit: 6.6, oben: -4.5, unten: -10.5, sing: 0, blick: .25, ...art.vh?.halm }, R = wahl.r ?? .35 / (art.g || 1), FUSS = wahl.fuss ?? 70 * E, NEIG = wahl.neig || [0, 0], VON = wahl.von ?? -5 * E, BIS = wahl.bis ?? 5 * E;
   /* ohne alles, was sonst den Standort ändert oder ein Bein hebt */
   const G0 = Object.fromEntries(Greif3dLeben.leben(art, { saat, ast: true }).taten.map(n => [n, BLEIBT.test(n) ? undefined : 0]).filter(x => x[1] === 0)), L = Greif3dLeben.leben({ ...art, wesen: { ...art.wesen, gewichte: { ...art.wesen?.gewichte, ...G0, ruhen: .5 } } }, { saat, ast: true });
   const schwer = klemm((art.laenge_cm / 13) ** 3, .5, 3), HX = new Feder(0, 1.25 / schwer ** .25, .13), HZ = new Feder(0, 1.25 / schwer ** .25, .13); let T = 0;
@@ -64,7 +64,7 @@ function amHalm(art, saat = 1, wahl = {}) {
     /* Flügel und Schwanz */
     if (A) { for (const n of ["fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "faecher", "schwanz"]) h[n] = mi(l[n] || 0, A[n], k); h.fl = klemm(h.fl); h.fr = klemm(h.fr); h.schwanz += (C.flugschwanz || 0) * k; }
     else if (FW.w > .02) { const o = FW.w; for (const n of ["l", "r"]) { h["f" + n] = max(l["f" + n], .7 * klemm(o)); h["a" + n] = max(l["a" + n], .5 * o); h["h" + n] = max(l["h" + n], .45 * o); h["p" + n] = .5 * klemm(1 - o); } h.faecher = klemm(max(l.faecher, .5 * o)); }
-    h.weg = !!(flug && flug.weg); return h;
+    h.kd += HA.blick * FS.w * (1 - frei); /* schaut etwas vom Halm weg, so sieht man das Gesicht */ h.weg = !!(flug && flug.weg); return h;
   }
   return { weiter, tu: los, punkt, get tat() { return flug ? flug.rein ? "landen" : "auffliegen" : schritt || plan.length ? "klettern" : wendung ? "wechseln" : L.tat; }, get da() { return !flug || !!flug.sitzt; }, get fliegt() { return !!flug; }, get weg() { return !!flug?.weg; }, get greif() { return (g[0] + g[1]) / 2; }, get seite() { return seite; }, get halm() { return [HX.w, HZ.w]; }, get stillstand() { return fest; }, set stillstand(x) { fest = !!x; L.stillstand = x; }, get H() { return H; }, taten: ["klettern", "hinunter", "wechseln", "landen", "auffliegen", "singen", "schauen", "putzen", "schuetteln", "ruhen"] };
 }
