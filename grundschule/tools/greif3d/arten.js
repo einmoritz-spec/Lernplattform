@@ -3,7 +3,7 @@
 const fs = require("fs"), path = require("path"), ORT = path.join(__dirname, "arten"), DATEN = process.env.DATEN || path.join(__dirname, "daten");
 function lade(id) {
   let datei = path.join(ORT, id + ".js"), kleid = "";
-  if (!fs.existsSync(datei) && id.endsWith("-w")) { datei = path.join(ORT, id.slice(0, -2) + ".js"); kleid = "w"; }
+  /* „<art>-<kleid>“ (w, winter, w-winter, jung …) aus der Datei der Art */ if (!fs.existsSync(datei) && id.includes("-")) { const i = id.indexOf("-"); datei = path.join(ORT, id.slice(0, i) + ".js"); kleid = id.slice(i + 1); }
   if (!fs.existsSync(datei)) throw Error("keine Art-Datei für „" + id + "“, vorhanden: " + alle().join(" "));
   return { id, kleid, ...require(datei)(kleid) };
 }
