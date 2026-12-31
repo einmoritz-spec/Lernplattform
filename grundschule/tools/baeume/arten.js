@@ -1,11 +1,13 @@
 /* Die Arten: jede Funktion bekommt die Jahreszeit und gibt einen fertigen Baum zurück. px = Bildpunkte je Meter im Bild */
 "use strict";
 const LAUB = {
-  buche: { fruehling: ["#9abf5c", "#aecb6c", "#86aa50"], sommer: ["#5f8a45", "#739a50", "#4e763d"], herbst: ["#c8722a", "#dd9a3c", "#a8501f", "#d9ae4a"] },
-  eiche: { fruehling: ["#a8b956", "#b9c566", "#94a94a"], sommer: ["#657f42", "#7a914f", "#536a38"], herbst: ["#a8752f", "#c0923f", "#87562a", "#8f8a3a"] },
-  birke: { fruehling: ["#a5cc5c", "#b9d86e", "#8fba4c"], sommer: ["#7a9c52", "#8fad60", "#678646"], herbst: ["#e0b53a", "#efcb58", "#c9962c"] },
-  hasel: { fruehling: ["#9cc455", "#b0d068", "#86b048"], sommer: ["#6a9048", "#7fa256", "#577a3d"], herbst: ["#d0a83c", "#b98b34", "#9c9a3e"] },
+  buche: { fruehling: ["#9abf5c", "#aecb6c", "#86aa50"], sommer: ["#5f8a45", "#739a50", "#4e763d"], herbst: ["#dc8428", "#eda63a", "#c45c20", "#f0c04a"] },
+  eiche: { fruehling: ["#a8b956", "#b9c566", "#94a94a"], sommer: ["#657f42", "#7a914f", "#536a38"], herbst: ["#cc8a2e", "#dca83c", "#a8602a", "#b89c3a"] },
+  birke: { fruehling: ["#a5cc5c", "#b9d86e", "#8fba4c"], sommer: ["#7a9c52", "#8fad60", "#678646"], herbst: ["#ecbe36", "#f6d458", "#d8a22c"] },
+  hasel: { fruehling: ["#9cc455", "#b0d068", "#86b048"], sommer: ["#6a9048", "#7fa256", "#577a3d"], herbst: ["#e2b43a", "#cc9430", "#aca63e"] },
 };
+/* Einzelne Bäume und Büsche färben sich rot, sonst wäre der Herbstwald nur orange */
+const ROT = ["#c8462a", "#dc6c2c", "#a83622", "#e48c36"], laubfarben = (jahr, o) => (jahr === "herbst" && o.rot ? ROT : LAUB[o.laub][jahr])?.map(F);
 const NADEL = { fruehling: ["#42654a", "#527650", "#365542"], sommer: ["#3d6047", "#4c6f4e", "#31503e"], herbst: ["#3c5a46", "#49684a", "#304b3d"], winter: ["#35564a", "#42645a", "#2b483f"] }, TRIEB = { fruehling: "#7fa850", sommer: "#54804a", herbst: "#4a7044", winter: "#4c7060" };
 const SCHNEE = F("#f3f6fb");
 const rinde = (f1, f2, moos = 0, wi = false, fein = 1) => (u, v, n, p) => { const r = rausch(v * 9 * fein + p[0], p[1] * 1.6) * .6 + rausch(v * 26 * fein, p[1] * 5) * .4; let c = M(f1, f2, r); if (moos) c = M(c, "#5f7a35", weich(.1, .7, moos * (1.1 - p[1] / 2.4) + (r - .5) * .6 - n[0] * .15)); if (wi) c = M(c, SCHNEE, weich(.42, .62, n[1] + (r - .5) * .5)); return c; };
@@ -19,7 +21,7 @@ function ast(B, p, d, l, r, stufe, o, farbe) {
 }
 /* Laubbaum: Stamm, dann Äste, deren Länge der Umriss der Krone bestimmt */
 function laubbaum(jahr, o) {
-  const B = new Baum(o.saat), w = B.w, wi = jahr === "winter", K = LAUB[o.laub][jahr]?.map(F), fr = jahr === "fruehling", H = o.hoehe, R = o.breite / 2, farbe = o.rinde(wi), stamm = [];
+  const B = new Baum(o.saat), w = B.w, wi = jahr === "winter", K = laubfarben(jahr, o), fr = jahr === "fruehling", H = o.hoehe, R = o.breite / 2, farbe = o.rinde(wi), stamm = [];
   const sx = o.schief ?? 0, n = 14; for (let i = 0; i <= n; i++) { const t = i / n; stamm.push([sx * t * t * H * .2 + Math.sin(t * 5 + o.saat) * H * (o.krumm ?? .006) * t, H * .93 * t, Math.cos(t * 4 + o.saat) * H * .006 * t, o.dick * ((1 - t) ** .75 * .92 + .05) * (1 + .55 * Math.exp(-t * 34))]); }
   B.rohr(stamm, farbe, 14); const bei = t => { const f = klemm(t) * n, a = Math.min(n - 1, Math.floor(f)); return [0, 1, 2, 3].map(k => misch(stamm[a][k], stamm[a + 1][k], f - a)); };
   const L = o.blatt ?? .3, ende = (P, re, stufe, l) => { if (!K) return; const z = Math.round((o.dichte ?? 26) * (fr ? .8 : 1) * (.5 + l * .35)); for (let i = 0; i < z; i++) { const t = .15 + .85 * w(), f = t * (P.length - 1), a = Math.min(P.length - 2, Math.floor(f)), p = [0, 1, 2].map(k => misch(P[a][k], P[a + 1][k], f - a) + (w() - .5) * L * (o.streu ?? 1.5)), g = rausch(p[0] * .8 + 5, p[1] * .8 + p[2]), c = M(K[Math.floor(w() * 97) % K.length], K[Math.floor(g * 97) % K.length], .55), d = [re[a][0] + (w() - .5) * 1.5, re[a][1] * .5 + (w() - .6) * 1.1 + (o.haengt ?? 0), re[a][2] + (w() - .5) * 1.5]; B.laub(p, d, [(w() - .5) * .9, .85, (w() - .2) * .9], L * (.65 + w() * .7) * (fr ? .85 : 1), L * (.42 + w() * .25) * (fr ? .85 : 1), mal(c, .86 + w() * .3)); } };
@@ -47,7 +49,7 @@ function kiefer(jahr, o) {
 }
 /* Strauch: viele Stämmchen aus dem Boden */
 function strauch(jahr, o) {
-  const B = new Baum(o.saat), w = B.w, wi = jahr === "winter", K = LAUB[o.laub][jahr]?.map(F), farbe = rinde("#6b5a48", "#8d7a63", 0, wi), L = o.blatt ?? .2;
+  const B = new Baum(o.saat), w = B.w, wi = jahr === "winter", K = laubfarben(jahr, o), farbe = rinde("#6b5a48", "#8d7a63", 0, wi), L = o.blatt ?? .2;
   const ende = (P, re, stufe, l) => { if (!K) return; for (let i = 0; i < (o.dichte ?? 14); i++) { const f = (.2 + .8 * w()) * (P.length - 1), a = Math.min(P.length - 2, Math.floor(f)), p = [0, 1, 2].map(k => misch(P[a][k], P[a + 1][k], f - a) + (w() - .5) * L * 1.5); if (p[1] < .04) continue; const c = M(K[Math.floor(w() * 97) % K.length], K[Math.floor(rausch(p[0] * 2, p[1] * 2) * 97) % K.length], .5); B.laub(p, [re[a][0] + (w() - .5) * 1.4, (w() - .6), re[a][2] + (w() - .5) * 1.4], [(w() - .5) * .9, .85, w() * .8], L * (.7 + w() * .6), L * (.5 + w() * .25), mal(c, .85 + w() * .32)); } };
   for (let i = 0; i < o.triebe; i++) { const a = i * 2.4 + w(), s = (o.steil ?? 62) * (.75 + w() * .45) * Math.PI / 180; ast(B, [Math.cos(a) * .18 * o.breite * w(), 0, Math.sin(a) * .18 * o.breite * w()], [Math.cos(a) * Math.cos(s), Math.sin(s), Math.sin(a) * Math.cos(s)], o.hoehe * (.65 + w() * .5), .022 * o.hoehe ** .5, 0, { knick: .4, zug: [o.zug ?? -.35, -.1], teile: wi ? [7, 4] : [6, 3], lang: .42, winkel: 46, ab: .2, ende }, farbe); }
   return B;
@@ -92,7 +94,7 @@ function stein(jahr, o) {
 function moos(B, n, wo) { const w = B.w; for (let i = 0; i < n; i++) { const q = wo(w); if (!q) continue; const [p, nn, k] = q; if (nn[1] * .8 + (rausch(p[0] * 2.6 + 7, p[2] * 2.6 + p[1] * 2) - .5) * 1.5 < (k ?? .45)) continue; const d = norm([nn[0] + (w() - .5) * 1.4, nn[1] + (w() - .5) * 1.2, nn[2] + (w() - .5) * 1.4]); B.laub(p, d, [nn[0], nn[1] + .6, nn[2] + .3], .035 + w() * .03, .013 + w() * .01, mal(M(M("#6f8a44", "#8fa85a", w()), "#a9b96c", rausch(p[0] * 9, p[2] * 9) * .6), .8 + w() * .35), 1.5); } return B; }
 const ARTEN = {
   buche1: [40, j => laubbaum(j, { saat: 21, laub: "buche", hoehe: 24, breite: 13.5, dick: .42, ab: .16, aeste: 46, rinde: wi => rinde("#77756c", "#9d9b8f", .55, wi, .6), dichte: 44, teile: [9, 5] })],
-  buche2: [38, j => laubbaum(j, { saat: 58, laub: "buche", hoehe: 19, breite: 11, dick: .32, ab: .2, aeste: 38, rinde: wi => rinde("#77756c", "#9d9b8f", .45, wi, .6), dichte: 44, teile: [9, 5], schief: .12 })],
+  buche2: [38, j => laubbaum(j, { saat: 58, laub: "buche", rot: true, hoehe: 19, breite: 11, dick: .32, ab: .2, aeste: 38, rinde: wi => rinde("#77756c", "#9d9b8f", .45, wi, .6), dichte: 44, teile: [9, 5], schief: .12 })],
   eiche: [40, j => laubbaum(j, { saat: 33, laub: "eiche", hoehe: 18, breite: 16, dick: .55, ab: .2, aeste: 34, rinde: wi => rinde("#544a40", "#857668", .6, wi, 1.4), knick: .62, astdick: .5, krumm: .015, steil: [18, 66], dichte: 46, blatt: .27, teile: [9, 5] })],
   birke: [40, j => laubbaum(j, { saat: 72, laub: "birke", hoehe: 18, breite: 7.6, dick: .19, ab: .26, aeste: 40, rinde: wi => (u, v, n, p) => { const q = rausch(v * 4 + p[0] * 2, p[1] * 5.5), t = weich(.66, .74, q) * weich(.02, .1, 1); let c = M("#e9e6de", "#cfcac0", rausch(v * 9, p[1] * 2)); c = M(c, "#3b3733", t * .85 + weich(.9, .1, p[1]) * .6); if (p[1] > 6 && Math.hypot(p[0], p[2]) > .9) c = M("#6d5a50", "#8d7a6d", q); return wi && n[1] > .6 ? SCHNEE : c; }, steil: [48, 74], zug: [-.15, -1.1, -1.4], teile: [9, 4], lang: .42, dichte: 27, blatt: .2, haengt: -.5, streu: 1.1 })],
   fichte1: [40, j => fichte(j, { saat: 13, hoehe: 25, breite: 8, dick: .32, zweige: 13, quirl: .5 })],
@@ -100,7 +102,7 @@ const ARTEN = {
   fichte3: [56, j => fichte(j, { saat: 88, hoehe: 5.2, breite: 3, dick: .09, zweige: 22, quirl: .27, nadel: .62, ab: .02 })],
   kiefer: [38, j => kiefer(j, { saat: 29, hoehe: 23, breite: 9, dick: .34, aeste: 20 })],
   hasel: [70, j => strauch(j, { saat: 17, laub: "hasel", hoehe: 3.4, breite: 3, triebe: 15, blatt: .19, dichte: 13 })],
-  busch: [90, j => strauch(j, { saat: 65, laub: "buche", hoehe: 1.5, breite: 2.6, triebe: 17, blatt: .12, dichte: 11, steil: 48 })],
+  busch: [90, j => strauch(j, { saat: 65, laub: "buche", rot: true, hoehe: 1.5, breite: 2.6, triebe: 17, blatt: .12, dichte: 11, steil: 48 })],
   farn: [130, j => j === "winter" ? null : farn(j, { saat: 9, hoehe: 1.05, wedel: 13 })],
   farn2: [130, j => j === "winter" ? null : farn(j, { saat: 31, hoehe: .8, wedel: 9, bogen: 1.35 })],
   stubben: [170, j => stubben(j, { saat: 4, hoehe: .55, r: .38 })],

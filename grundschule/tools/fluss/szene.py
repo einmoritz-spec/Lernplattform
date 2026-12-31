@@ -44,11 +44,11 @@ def uhr(s): print(f"[{time.time() - t0:6.1f}s] {s}", flush=True)
 S1 = 1. if WI else 0.
 GRAS0 = ["#3f4f22", "#4b5a28"] if not WI else ["#6b6040", "#7a6c48"]
 GRAS1 = {"fruehling": ["#86ad3e", "#9cc04a", "#76a03a"], "sommer": ["#7c9d3e", "#93ab4c", "#a9b160"], "herbst": ["#a69a4a", "#b59a52", "#8c8c40", "#c0a868"], "winter": ["#b3a27a", "#a08d64", "#c2b48f"]}[JA]
-KRAUT = {"fruehling": ["#6f9c36", "#83ac42", "#5e8a30"], "sommer": ["#4f7c2e", "#64903a", "#456f2a"], "herbst": ["#8d8a3a", "#a87f36", "#6f7a34", "#b5652f"], "winter": ["#7a6242", "#8b7350", "#64503a"]}[JA]
-ERLE = {"fruehling": ["#7fae3c", "#94bd48", "#6c9c34"], "sommer": ["#3f6b2b", "#527f35", "#355c26"], "herbst": ["#6f7f34", "#8f8638", "#a8893a", "#5c6d2e"], "winter": ["#6b5636"]}[JA]
-WEIDE = {"fruehling": ["#a5bf56", "#b7cb68", "#93b04a"], "sommer": ["#7d9a55", "#93ab6a", "#6b8a48"], "herbst": ["#c9a93f", "#d8bb52", "#a8963e"], "winter": ["#8a7a50"]}[JA]
-BUNT = {"fruehling": ["#8fbb46", "#a3c955", "#7aa93e"], "sommer": ["#4a7a30", "#5f8d3c", "#3e6a2a"], "herbst": ["#c9792c", "#d99a3a", "#b4552a", "#dcae46"], "winter": ["#7a5f3e"]}[JA]
-LAUB = 0. if WI else .55 if FR else .8 if HE else 1.
+KRAUT = {"fruehling": ["#6f9c36", "#83ac42", "#5e8a30"], "sommer": ["#4f7c2e", "#64903a", "#456f2a"], "herbst": ["#a39a38", "#c48c32", "#7f8a36", "#c8602a"], "winter": ["#7a6242", "#8b7350", "#64503a"]}[JA]
+ERLE = {"fruehling": ["#7fae3c", "#94bd48", "#6c9c34"], "sommer": ["#3f6b2b", "#527f35", "#355c26"], "herbst": ["#cf9c2c", "#d87c2a", "#c65a28", "#a89c36"], "winter": ["#6b5636"]}[JA]
+WEIDE = {"fruehling": ["#a5bf56", "#b7cb68", "#93b04a"], "sommer": ["#7d9a55", "#93ab6a", "#6b8a48"], "herbst": ["#e2b836", "#eecb4c", "#cca034"], "winter": ["#8a7a50"]}[JA]
+BUNT = {"fruehling": ["#8fbb46", "#a3c955", "#7aa93e"], "sommer": ["#4a7a30", "#5f8d3c", "#3e6a2a"], "herbst": ["#dc7626", "#e9a02f", "#c44824", "#f0bc3e"], "winter": ["#7a5f3e"]}[JA]
+LAUB = 0. if WI else .55 if FR else .92 if HE else 1.
 # ---------------------------------------------------------------- Material
 blatt = m_blatt("blatt", .55 * S1); gras = m_blatt("gras", .30 * S1, .35, .55); wasserblatt = m_blatt("unterwasser", 0, .5, .4)
 rinde_e = m_rinde("erle", "#3b342b", "#7a6d5c", .75, .8 * S1); rinde_w = m_rinde("weide", "#4a3f30", "#94866c", .45, .8 * S1); totholz = m_rinde("totholz", "#3b2d20", "#7d6a50", .95, .9 * S1, 14, (.2, .8, 1)); ast_m = m_rinde("ast", "#54493c", "#9a8d7a", .25, .9 * S1, 26, (.16, .8, 1))
@@ -183,9 +183,9 @@ saat(103)
 knorren([xp(.845, 2.9, -.10), xp(.79, 2.75, -.27), xp(.735, 2.6, -.38), xp(.68, 2.5, -.40)], [.030, .026, .020, .010], "sunken", ast_m, [(.4, (-.4, -.2, .75), .20, .009), (.65, (-.7, .2, .45), .16, .007)])
 # Falllaub
 if not SO:
-    lm = m_blatt("falllaub", .4 * S1, .2, .7); S = Sammler(); e = np.zeros(1); S.dazu(*blaetter(np.array([[-.5, 0, 0.]]), np.array([[1., 0, .1]]), np.array([[0, 0, 1.]]), np.ones(1), np.full(1, .8), farben(1, ["#a56a2e"], 0), "rund", .3, .1)); L1 = [S.netz("laub1", lm, szene=False)]
-    for c in ["#b98436", "#7a4f28", "#c99a44"]: S = Sammler(); S.dazu(*blaetter(np.array([[-.5, 0, 0.]]), np.array([[1., 0, .1]]), np.array([[0, 0, 1.]]), np.ones(1), np.full(1, .7), farben(1, [c], 0), "oval", .35, .15)); L1.append(S.netz("laub" + c, lm, szene=False))
-    n = int({"herbst": 26000, "winter": 5000, "fruehling": 6000}[JA] * q); P = punkte(n, 1.05, 11, lambda X, Y, z, dl, dr: (z > .03) * .8 + (z < -.02) * (.16 if HE else .05)); P[:, 2] += .012 + (P[:, 2] > 0) * .03 * rng.random(len(P)); verteile("laub", L1, P, .035 + .035 * rng.random(len(P)), neig=fl(len(P), .35))
+    lm = m_blatt("falllaub", .4 * S1, .2, .7); S = Sammler(); e = np.zeros(1); S.dazu(*blaetter(np.array([[-.5, 0, 0.]]), np.array([[1., 0, .1]]), np.array([[0, 0, 1.]]), np.ones(1), np.full(1, .8), farben(1, ["#c8662a" if HE else "#a56a2e"], 0), "rund", .3, .1)); L1 = [S.netz("laub1", lm, szene=False)]
+    for c in (["#dc9a2e", "#b8482a", "#ecc040"] if HE else ["#b98436", "#7a4f28", "#c99a44"]): S = Sammler(); S.dazu(*blaetter(np.array([[-.5, 0, 0.]]), np.array([[1., 0, .1]]), np.array([[0, 0, 1.]]), np.ones(1), np.full(1, .7), farben(1, [c], 0), "oval", .35, .15)); L1.append(S.netz("laub" + c, lm, szene=False))
+    n = int({"herbst": 42000, "winter": 5000, "fruehling": 6000}[JA] * q); P = punkte(n, 1.05, 11, lambda X, Y, z, dl, dr: (z > .03) * .8 + (z < -.02) * (.16 if HE else .05)); P[:, 2] += .012 + (P[:, 2] > 0) * .03 * rng.random(len(P)); verteile("laub", L1, P, .035 + .035 * rng.random(len(P)), neig=fl(len(P), .35))
 uhr("Wasser und Totholz")
 saat(104)
 # ---------------------------------------------------------------- Bäume

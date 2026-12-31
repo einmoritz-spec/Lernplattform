@@ -48,7 +48,7 @@ const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.i
 const NACHT = ["#060b1e", "#0d1836", "#22365f", "#2c4170", [.13, .18, .33]], TAG = ["#9cc3e6", "#cfe2f1", "#f1f1ec", "#fffaf0", [1, 1, 1]];
 const MORGEN = [[-15, ...NACHT], [-9, "#0f1a40", "#2b3a72", "#7f6f98", "#a98699", [.21, .25, .42]], [-4, "#4d6aa6", "#a6a5cb", "#f3b9a8", "#ffc0a0", [.46, .44, .56]], [.5, "#86aad6", "#dccfd8", "#ffd0a2", "#ffd49a", [.82, .70, .64]], [6, "#97bee4", "#d8e2ea", "#fbe9cf", "#fff0cf", [1, .93, .85]], [14, ...TAG]];
 const ABEND = [[-15, ...NACHT], [-9, "#0d1638", "#2a2f66", "#7d5578", "#a86a70", [.19, .20, .37]], [-4, "#2f3f7c", "#8b6b98", "#f0896a", "#ff9a62", [.40, .34, .44]], [.5, "#6f8fc4", "#dcaeb4", "#ffad70", "#ffb866", [.84, .60, .48]], [6, "#92b8df", "#e9dcd6", "#ffdaa2", "#ffe2a4", [1, .88, .74]], [14, ...TAG]];
-const HAUCH = { fruehling: ["#a4cbe8", "#d6e8ee", "#f3f4e8"], sommer: ["#83b8e8", "#c3def3", "#f3f1e6"], herbst: ["#adc4d8", "#dfe2df", "#f5eadb"], winter: ["#adc3da", "#d5e0eb", "#eef0f3"] };
+const HAUCH = { fruehling: ["#a4cbe8", "#d6e8ee", "#f3f4e8"], sommer: ["#83b8e8", "#c3def3", "#f3f1e6"], herbst: ["#79aee2", "#bcdaf0", "#fbeccd"], winter: ["#adc3da", "#d5e0eb", "#eef0f3"] };
 function licht(d, jahr) {
   const s = sonne(d), reihe = s.h < s.mittag ? MORGEN : ABEND, f = Math.min(1, s.max * .8 / 14), H = s.hoehe > 0 ? s.hoehe / f : s.hoehe;   // im Winter steigt die Sonne nur 15°
   let i = 0; while (i < reihe.length - 2 && H > reihe[i + 1][0]) i++;
@@ -102,7 +102,7 @@ function stell(d, ein, feste = []) {
 }
 /* See und Wiese sind räumlich gerechnete Bilder (js/szene-tal.js, tools/tal). Jedes Format ist so breit wie das Fenster, der Maßstab st.s ist also Fensterbreite durch W.
    Alles, was lage() nennt, hängt nur an st.s und der Breite, deshalb passt es in jeder Größe genau aufs Bild. H Höhe, see und wiese Wasserlinie oder Horizont, held: Handy */
-const tal = { STAND: 1, FORMAT: { breit: { W: 1440, H: 900, see: 788, wiese: 752 }, tablet: { W: 625, H: 900, see: 788, wiese: 752 }, hoch: { W: 430, H: 595, wl: 470, held: true }, flach: { W: 700, H: 660, wl: 470, held: true } },
+const tal = { STAND: 2, FORMAT: { breit: { W: 1440, H: 900, see: 788, wiese: 752 }, tablet: { W: 625, H: 900, see: 788, wiese: 752 }, hoch: { W: 430, H: 595, wl: 470, held: true }, flach: { W: 700, H: 660, wl: 470, held: true } },
   format(H0) { const F = this.FORMAT, k = H0 ? (breit * 470 / H0 < 550 ? "hoch" : "flach") : breit < hoch ? "tablet" : "breit"; return { id: k, ...F[k] }; } };
 /* Lage von Haus, Hügeln und Ufer, für Landschaft und Feste */
 function lage() {
@@ -179,7 +179,7 @@ const mondAlter = d => (((d - Date.UTC(2000, 0, 6, 18, 14)) / 864e5) % 29.530588
 const KLEID = {
   fruehling: { fels: "#93a193", schnee: .42, wald: "#7c9a72", nadel: ["#4c6e54", "#5a7b5c", "#42634d"], laub: ["#a4bf78", "#b8cd8c", "#8fb06c", "#e6d3cf"], boden: "#8fae67", halm: "#7f9c55" },
   sommer: { fels: "#87988f", schnee: 0, wald: "#5f8765", nadel: ["#38594a", "#456853", "#2f4f43"], laub: ["#5f8d53", "#73a061", "#4d7b4b"], boden: "#7a9c58", halm: "#8d9a55" },
-  herbst: { fels: "#94948d", schnee: .30, wald: "#a68c62", nadel: ["#3f5a4a", "#4b6652"], laub: ["#c98f42", "#b8683a", "#d9b05c", "#a3533a", "#c07a38"], boden: "#a59458", halm: "#b8974f" },
+  herbst: { fels: "#94948d", schnee: .30, wald: "#a68c62", nadel: ["#3f5a4a", "#4b6652"], laub: ["#dc9630", "#c95a2c", "#ecbc44", "#b04428", "#d87e2e"], boden: "#ab9a50", halm: "#c4a04a" },
   winter: { fels: "#8494a8", schnee: .95, wald: "#a9b9ca", nadel: ["#4f6670", "#5b727c", "#465c67"], laub: null, boden: "#eef3f9", halm: "#b9b3a5" },
 };
 const HUEGEL = [
@@ -278,7 +278,7 @@ return { lage, meter, ferne, offen, LUECKE };
 
 /* ---------- Fluss aus der Nähe: Maße der gerechneten Bilder (tools/fluss/szene.py, FORMAT und ST), gezeichnet wird in szene-fluss.js ---------- */
 const fluss = (() => {
-const STAND = 17;
+const STAND = 18;
 /* W, H Bildmaße, m Punkte je Meter an der Scheibe (3 m entfernt), wl Wasserlinie, yh Horizont, steine: u, Entfernung, Größe, Schaum */
 const FORMAT = /*FORMAT*/{"breit":{"W":1600,"H":900,"m":380,"wl":720,"yh":585,"L":[[1.2,0.07],[2,0.1],[3,0.165],[4,0.17],[5.2,0.185],[7,0.175],[9,0.22],[11.5,0.335],[15,0.395],[20,0.36],[27,0.27],[40,0.1]],"R":[[1.2,0.955],[2,0.93],[3,0.885],[4,0.905],[5.5,0.915],[7.5,0.87],[9.5,0.8],[12,0.715],[15,0.62],[20,0.515],[27,0.485],[34,0.4],[42,0.2]],"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]},"hoch":{"W":430,"H":510,"m":220,"wl":352,"yh":274,"L":[[1.2,0.06],[2,0.1],[3,0.17],[4,0.19],[5.2,0.22],[7,0.2],[9,0.25],[11.5,0.36],[15,0.41],[20,0.37],[27,0.27],[40,0.1]],"R":[[1.2,0.97],[2,0.94],[3,0.88],[4,0.9],[5.5,0.9],[7.5,0.84],[9.5,0.77],[12,0.69],[15,0.6],[20,0.52],[27,0.49],[34,0.4],[42,0.2]],"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]},"tablet":{"W":860,"H":1240,"m":300,"wl":992,"yh":885,"L":[[1.2,0.065],[2,0.1],[3,0.1675],[4,0.18],[5.2,0.2025],[7,0.1875],[9,0.235],[11.5,0.3475],[15,0.4025],[20,0.365],[27,0.27],[40,0.1]],"R":[[1.2,0.9625],[2,0.935],[3,0.8825],[4,0.9025],[5.5,0.9075],[7.5,0.855],[9.5,0.785],[12,0.7025],[15,0.61],[20,0.5175],[27,0.4875],[34,0.4],[42,0.2]],"steine":[[0.335,4.4,0.46,0.9],[0.385,5.3,0.34,0.8],[0.3,5.9,0.4,0.5],[0.455,7.0,0.5,1.0],[0.52,8.6,0.42,1.0],[0.44,9.6,0.5,0.8],[0.66,7.6,0.4,0.7],[0.7,9.8,0.6,0.8],[0.6,12.5,0.7,0.7],[0.5,15,0.7,0.6],[0.135,3.15,0.4,0],[0.09,2.6,0.34,0],[0.925,3.6,0.42,0],[0.955,2.6,0.3,0],[0.8,6.6,0.36,0.6]]}}/**/;
 for (const id in FORMAT) { const K = FORMAT[id]; K.id = id; K.f = K.m * 3; K.auge = (K.wl - K.yh) / K.m; }
@@ -378,36 +378,36 @@ const FARBE = /*FARBE*/{
   see: {
     fruehling: [["#808f8d","#808f8d"],["#536a4b","#536a4b"],["#497734","#425d2b"],["#688641","#688641"],["#5e812c","#517326"]],
     sommer: [["#708084","#708084"],["#485d4a","#485d4a"],["#274929","#32452b"],["#5f7441","#5f7441"],["#617233","#52642c"]],
-    herbst: [["#8e928f","#8e928f"],["#69634f","#69634f"],["#6e5e2e","#61422b"],["#7d7341","#7d7341"],["#7c7237","#685f2c"]],
+    herbst: [["#87919a","#87919a"],["#786650","#786650"],["#876b2f","#693f2b"],["#83793f","#83793f"],["#7d7137","#685e2c"]],
     winter: [["#a7bdb9","#a7bdb9"],["#7e8f8b","#7e8f8b"],["#4f6056","#5f665f"],["#a0ada0","#a0ada0"],["#b3bda7","#baccc3"]],
   },
   wiese: {
     fruehling: [["#899797","#899797"],["#637b5b","#637b5b"],["#577d4f","#416224"],["#7b9762","#7b9762"],["#658833","#5b7f2e"],["#89aa53","#4e741b"]],
     sommer: [["#78888c","#78888c"],["#586d5a","#586d5a"],["#446149","#263d1f"],["#628352","#628352"],["#65763a","#5f7035"],["#849953","#5b642e"]],
-    herbst: [["#959a98","#959a98"],["#7c7460","#7c7460"],["#777c4d","#633b21"],["#928251","#928251"],["#7e743a","#786f38"],["#9a9053","#70632b"]],
+    herbst: [["#8d98a3","#8d98a3"],["#8e7762","#8e7762"],["#8d8d4f","#713a21"],["#928251","#928251"],["#7e733a","#7e6d37"],["#9c954e","#705e2d"]],
     winter: [["#acc1be","#acc1be"],["#8c9d99","#8c9d99"],["#57695e","#5f675e"],["#a3afb7","#a3afb7"],["#a0a790","#c2d3ca"],["#d6edea","#a0a282"]],
   },
   kueste: {
     fruehling: [["#c7ba98","#c7ba98"],["#889567","#889567"],["#b5b287","#e6d2b6"]],
     sommer: [["#cabb93","#cabb93"],["#839166","#839166"],["#b3b184","#ecd5b1"]],
-    herbst: [["#beaa89","#beaa89"],["#988961","#988961"],["#bea980","#d5c0a3"]],
+    herbst: [["#cdb485","#cdb485"],["#a38353","#a38353"],["#cbb37b","#e3caa2"]],
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
   wald: {
     fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#5a7046","#4c5e43"],["#9fa771","#8ea967"],["#778c4f","#617850"]],
     sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#374c2f","#2d3f2f"],["#98a16b","#89a061"],["#657f47","#597048"]],
-    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#6e5830","#544a34"],["#af9f69","#a99a5f"],["#847544","#737048"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#5d4d2c","#4d4133"],["#b19f64","#af9d56"],["#867641","#7a7342"]],
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
   alpen: {
     fruehling: [["#cbcbc0","#88917b"],["#979972","#b3b171"],["#929581","#aea98f"],["#93a6a6","#879b98"]],
     sommer: [["#c2c3b8","#808c76"],["#858e63","#97a561"],["#8f9380","#aaa78e"],["#8ba0a0","#7d9490"]],
-    herbst: [["#c8c5b8","#8c8e75"],["#9a9265","#c2aa67"],["#949480","#b2a88e"],["#93a3a0","#869591"]],
+    herbst: [["#c5c1b5","#898c70"],["#a29163","#e6c070"],["#949480","#b2a88e"],["#93a3a0","#869591"]],
     winter: [["#c2c2c0","#abaeab"],["#bec1bf","#e9ecee"],["#acaeaa","#bcbbb5"]],
   },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
-const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#456672", "#93a596", "#dfc9a8", "#a08f77"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
+const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#34728f", "#8ac2bb", "#ecd3a6", "#a8957a"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
 const farben = (ort, st) => FARBE[ort]?.[st.jahr] || [];
 const FLAECHEN = {
   see: st => { const F = farben("see", st); return [...huegel(st, F), spiegeln, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: st.hoch - st.wl, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },
@@ -419,7 +419,7 @@ const FLAECHEN = {
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
       { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
   /* Fluss, Farben von Hand abgelesen (gerechnetes Bild ohne Ebenen): ferne Bäume, Wasser, Blick unter Wasser, zuletzt die dunklen Ufer an beiden Rändern */
-  fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#726a4c", "#867e62", "#80775f", "#423f34", "#74672d", "#443e31"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
+  fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#7a6b4c", "#887f66", "#80775f", "#3f4037", "#92692d", "#4c4031"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
     const A = y * { breit: .75, tablet: .32, hoch: .42 }[st.fluss.K.id];   // Höhe der Bäume am Rand
     return [{ oben: x => y - A * (.18 + .5 * weich(.2, .75, rand(x))) * wild(x), f: [W[0], W[0]], hoehe: A * .7, dunst: [.08, .02], tiefe: .5, unten: st.hoch }, { oben: () => y + 4 * S, f: [W[1], W[1]], hoehe: st.wl - y, dunst: [0, 0], tiefe: .9, unten: st.hoch }, { oben: () => st.wl, f: [W[2], W[3]], hoehe: D, tiefe: 1, dunst: [0, 0] },
       ...[-1, 1].map(r => { const X = q => r < 0 ? q * st.breit : (1 - q) * st.breit, L = [[X(-.01), st.hoch]]; for (let i = 0; i <= 24; i++) { const q = -.01 + i / 24 * .26; L.push([X(q), y - A * (1 - weich(.03, .25, q)) * wild(X(q)) + (st.wl - y) * weich(.12, .25, q)]); } for (let i = 1; i <= 8; i++) L.push([X(.25 - .17 * Math.sin(i / 8 * 1.57)), st.wl + D * (1 - Math.cos(i / 8 * 1.57))]); return { umriss: L, f: [W[4], W[5]], hoehe: st.hoch - y + A, von0: y - A, dunst: [0, 0], tiefe: 1 }; })]; },
@@ -439,7 +439,7 @@ const FLAECHEN = {
 };
 /* Tag im Jahr und mittlere Farbe des Schilfs oben und unten */
 const monatstag = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 1)) / 864e5) + 1;
-const schilffarbe = n => { const P = [[0, [178, 158, 118], [104, 86, 58]], [100, [178, 158, 118], [104, 86, 58]], [150, [150, 146, 96], [82, 88, 54]], [195, [96, 134, 78], [52, 76, 46]], [265, [106, 132, 80], [58, 76, 46]], [300, [164, 138, 74], [96, 78, 44]], [335, [178, 158, 118], [104, 86, 58]], [367, [178, 158, 118], [104, 86, 58]]], i = Math.max(1, P.findIndex(p => p[0] >= n)), q = (n - P[i - 1][0]) / (P[i][0] - P[i - 1][0]); const x = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join(""); return [x(mix(P[i - 1][1], P[i][1], q)), x(mix(P[i - 1][2], P[i][2], q))]; };
+const schilffarbe = n => { const P = [[0, [178, 158, 118], [104, 86, 58]], [100, [178, 158, 118], [104, 86, 58]], [150, [150, 146, 96], [82, 88, 54]], [195, [96, 134, 78], [52, 76, 46]], [242, [106, 132, 80], [58, 76, 46]], [288, [186, 154, 74], [66, 54, 30]], [306, [176, 146, 80], [102, 82, 44]], [335, [178, 158, 118], [104, 86, 58]], [367, [178, 158, 118], [104, 86, 58]]], i = Math.max(1, P.findIndex(p => p[0] >= n)), q = (n - P[i - 1][0]) / (P[i][0] - P[i - 1][0]); const x = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join(""); return [x(mix(P[i - 1][1], P[i][1], q)), x(mix(P[i - 1][2], P[i][2], q))]; };
 /* Gebirge, Waldhang, Hügel und Ufer hinter Wasser und Wiese */
 function huegel(st, F) {
   const S = st.s, o = (nr, d = 0) => x => st.wl - HUEGEL[nr](x, S, st.breit) - d * S;
