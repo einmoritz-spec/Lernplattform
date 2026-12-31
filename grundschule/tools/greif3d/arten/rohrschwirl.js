@@ -1,7 +1,7 @@
 /* Rohrschwirl. Gerüst in _drosseln.js, Bau wie der Teichrohrsänger: oben ungestreift dunkel rötlichbraun, breiter gerundeter Schwanz mit sehr langen Unterschwanzdecken
    (blasse Spitzen), weißliche Kehle, verwaschen braune Brust mit angedeuteten Stricheln, braune Flanken, kaum Überaugenstreif, rosa Beine */
 "use strict";
-const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js");
+const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), B = require("../bau.js");
 module.exports = kleid => {
 const jung = kleid === "jung";
 const OL = jung ? [152, 108, 64] : [105, 82, 57], OLD = jung ? [122, 82, 48] : [91, 70, 49], ROST = [112, 76, 50], WEISS = [232, 224, 208], CREME = [208, 188, 158], BEIGE = jung ? [168, 118, 74] : [148, 114, 80];
@@ -41,19 +41,24 @@ const GLSL = {
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 89,
-  achse: [[-10, 11.6, 1.5, 1.7, 1.7], [-7.8, 12.4, 2.7, 2.9, 2.8], [-5.2, 13.3, 4.0, 4.4, 4.1], [-2.2, 14.5, 5.1, 5.7, 5.2], [1.1, 16.1, 5.7, 6.5, 5.8], [4.1, 18.1, 5.8, 6.4, 5.7], [6.7, 20.4, 5.2, 5.4, 5.0], [8.6, 22.8, 4.2, 4.1, 4.0]],
-  sk: { HALS_A: [5.0, 18.8], SCHWANZ: [-9.4, 11.7], HUEFTE: [.2, 11.6], KNIE: [2.2, 10.2, 2.9], FERSE: [-1.4, 6.4, 2.5] }, schenkel: 1.25,
-  kopf: 1.09, kopfmitte: [11.3, 25.0], kopfbreit: .94,
-  auge: .94, augenort: [7.65, 33.75], iris: [62, 38, 22], pupille: .62, ring: [166, 138, 108], ringbreit: .42, augeextra: { glanz: .8 },
-  schnabelform: { lang: 5.6, hoch: .74, tief: .48, dick: .62, first: 1.35, kinn: 1.1, haken: .07 }, mundwinkel: 8.7,
+  achse: [[-10, 10.5, 1.5, 1.7, 1.7], [-7.8, 11.3, 2.7, 3.1, 2.8], [-5.2, 12.2, 4.0, 4.6, 4.1], [-2.2, 13.4, 5.1, 5.9, 5.2], [1.1, 15.0, 5.7, 6.7, 5.8], [4.1, 17.0, 5.8, 6.6, 5.7], [6.7, 19.3, 5.2, 5.4, 5.0], [8.6, 21.7, 4.2, 4.1, 4.0]],
+  sk: { HALS_A: [5.0, 17.7], SCHWANZ: [-9.4, 10.6], HUEFTE: [.2, 10.5], KNIE: [2.4, 9.1, 2.9], FERSE: [-2.1, 5.3, 2.5] }, schenkel: 1.25,
+  kopf: 1.09, kopfmitte: [11.3, 23.9], kopfbreit: .94,
+  auge: .94, augenort: [7.65, 33.55], iris: [62, 38, 22], pupille: .62, ring: [166, 138, 108], ringbreit: .42, augeextra: { glanz: .8 },
+  schnabelform: { lang: 5.6, hoch: .74, tief: .48, dick: .62, first: 1.35, kinn: 1.1, haken: .07 }, mundwinkel: 8.7, schnabelwurzel: 1.15,
   schnabelfarbe: (t, hoch, oben) => V.mi(oben ? V.mi([76, 58, 48], [44, 36, 32], auf(.3, .85, hoch)) : [190, 140, 112], [60, 48, 42], auf(oben ? .6 : .75, 1, t)), horn: [92, 70, 54], lippe: [190, 120, 76], rachen: [212, 120, 60], zunge: [210, 130, 76],
-  bug: [5.4, 19.4], flrichtung: [-.91, -.415], flz: .70, hand: .62, flbreit: .84, flschulter: [1.8, 2.5, 2.3], spann: 38.6, finger: 3,
+  bug: [5.4, 18.3], flrichtung: [-.91, -.415], flz: .70, hand: .62, flbreit: .84, flschulter: [1.8, 2.5, 2.3], spann: 38.6, finger: 3,
   schwanz: 20.5, schwanzbreit: 2.3, stufe: .26, faecher: 50, schwanzrichtung: [-.90, -.436],
   beinfarbe: [162, 116, 104], fuss: 1.0, lauf: .70,
-  vh: { schlag: 6.0, schlagAbflug: 6.6, bremsschlag: 7.0 } }, kleid);
+  vh: { lied: "schwirren", flink: 2.0, laufen: 1, schlag: 11, schlagAbflug: 12.5, bremsschlag: 13, singen: { offen: .45, plust: .2, kn: .35 } } }, kleid);
+/* flaches, spitz zulaufendes Profil: Stirn und Scheitel als Ebene vom Schnabelansatz nach hinten oben abgeschnitten (wie beim Star) */
+const KM = [11.3, 23.9], KK = 1.09, W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4)];
+const a = W([10.6, 32.7]), b = W([5.4, 36.15]), e = [a[1] - b[1], b[0] - a[0]], le = Math.hypot(...e), nn = e[1] < 0 ? [-e[0] / le, -e[1] / le] : [e[0] / le, e[1] / le];
+const alt = G.K.feld, neu = B.feld(p => { const d = alt(p), h = (p[0] - a[0]) * nn[0] + (p[1] - a[1]) * nn[1]; const nase = Math.min(p[0] - W([10.15, 0])[0], p[1] - W([0, 32.8])[1]); /* kein Federhöcker über dem Schnabelansatz */ return p[0] > KM[0] - 6 && p[1] > KM[1] - 1.5 ? -B.weich(-Math.max(d, nase), -h, 1.6) : d; }, G.K.KISTE);
+G.K.feld = neu.feld; G.K.normal = neu.normal;
 G.fl.buerzelAr = 10;
 /* die Unterschwanzdecken (die ersten 49 Federn der Reihen) reichen weit über den Schwanz */
 const reihen = G.GF.reihen;
-G.GF.reihen = (feld, normal) => reihen(feld, normal).map((f, i) => i < 49 ? [f[0], { ...f[1], L: f[1].L * 1.45 }] : f);
+G.GF.reihen = (feld, normal) => reihen(feld, normal).map((f, i) => i < 49 ? [f[0], { ...f[1], L: f[1].L * 1.12 }] : f);
 return { name: "Rohrschwirl", laenge_cm: 14, spannweite_cm: 20, mcm: 1.1429, ...G, glsl: GLSL };
 };

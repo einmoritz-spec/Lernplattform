@@ -42,7 +42,7 @@ const bein = (p, s) => kegel(p, [SK.KNIE[0] - .9, SK.KNIE[1] + .5, SK.KNIE[2] * 
 /* Nacken: Kegel vom oberen Rücken zum Hinterkopf, damit dort keine Kerbe bleibt (S.nacken 0 aus, größer als 1 voller) */
 const NK = S.nacken ?? 1, NA = (() => { const i = 4, a = ACHSE[i], t = V.e([ACHSE[i + 1][0] - ACHSE[i - 1][0], ACHSE[i + 1][1] - ACHSE[i - 1][1], 0]), r = a[2] * .72, h = a[2] - r - .15; return [[a[0] - t[1] * h, a[1] + t[0] * h, 0], W([5.7, 33.2, 0]), r, 3.05 * KK * NK]; })();
 const genau = p => { let d = rumpf(p); if (NK) d = weich(d, kegel(p, ...NA)[0], 1.2); if (p[1] > KM[1] - 5 * KK - 1.6) d = weich(d, kopf(p), 1.4); if (p[1] < SK.KNIE[1] + 4) for (const s of [1, -1]) d = weich(d, bein(p, s)[0], 1.3); return d; };
-const KISTE = [[-15, KM[0] + 7], [4.5, KM[1] + 7], [-10.5, 10.5]], { feld, normal } = B.feld(genau, KISTE);
+const KISTE = [[-15, KM[0] + 7], [1.5, KM[1] + 7], [-10.5, 10.5]], { feld, normal } = B.feld(genau, KISTE);
 const bogen = B.bogen(SK);
 /* Mundspalt im Kopfmaß: vom Zahn am Schnabel zum Winkel unter dem vorderen Augenrand */
 const WK = S.mundwinkel || 8.75, SPALT = [...[.35, .3, .25, .2, .15, .1, .05, 0].map(t => [SX(t), kante(t)]), [WK, 31.93], [6.8, 31.65]];

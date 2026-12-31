@@ -39,11 +39,11 @@ const gefieder = F => ({
   schaft: [.04, .03, .02], bauch: [.50, .40, .30], lid: [[.06, .035, .02], [.20, .13, .08]], glanz: [.4, .4, .4], hornglanz: .3,
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 });
-/* Bei steiler Haltung ragt die Brust im Kopfmaß bis hinter die Schnabelwurzel vor; das Gerüst hält sie dort für Schnabel und lässt ein Loch. Unter dem Schnabel nie kahl */
-const befiedert = (G, H) => { for (const S of G.fl.SCHULTER) if (S.i < 100) S.i += 100; /* im Shader erkennbar: i > 99 sind Schulterfedern */ const k = G.kahl; G.kahl = (p, A) => p[1] > H.KM[1] - 2.2 * H.KK && k(p, A); };
+/* Schulterfedern für den Shader kennzeichnen (i > 99) und die Unterschwanzdecken (die ersten 49 Federn der Reihen) kürzer halten, sonst stehen seitlich helle Fransen ab */
+const zurichten = (G, kurz = .72) => { for (const S of G.fl.SCHULTER) if (S.i < 100) S.i += 100; const R = G.GF.reihen; G.GF = { ...G.GF, reihen: (f, n) => R(f, n).map((e, i) => i < 49 ? [e[0], { ...e[1], L: e[1].L * kurz }] : e) }; };
 module.exports = kleid => {
 const w = kleid === "w";
-const H = haltung({ dreh: 9, kopf: 1.38, kopfmitte: [9.2, 29.7] }), E = amkopf(H);
+const H = haltung({ dreh: 9, heb: -1.2, kopf: 1.38, kopfmitte: [9.2, 29.7] }), E = amkopf(H);
 const C = w ? { scheitel: [104, 80, 56], maske: [110, 82, 58], streif: [236, 214, 176], bart: [236, 218, 188], brust: [226, 168, 108], kehle: [234, 196, 146], bauch: [240, 228, 204], flanke: [224, 188, 140], ruecken: [170, 132, 88], fleck: [62, 46, 32] }
   : { scheitel: [76, 54, 38], maske: [44, 32, 26], streif: [250, 248, 240], bart: [248, 244, 232], brust: [232, 156, 94], kehle: [234, 160, 98], bauch: [244, 234, 212], flanke: [232, 182, 126], ruecken: [164, 122, 78], fleck: [44, 32, 24] };
 const streifig = (z, r, extra = {}) => feder(V.mi(C.ruecken, V.m(C.ruecken, .8), z), { typ: 1, mc: C.fleck, w: 1.1 + 1.2 * ((z * 7) % 1), breit: .26, franse: .75, randb: .05, rand: [204, 170, 122], ...extra });
@@ -74,8 +74,8 @@ const F = { hand: [62, 48, 38], handsaum: [142, 112, 80], arm: [66, 50, 38], arm
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 12,
   ...H, breit: .88, auge: 1.08, augenort: [7.5, 33.4], iris: [42, 26, 16], pupille: .72, ring: w ? [170, 134, 96] : [66, 46, 34],
   schnabelform: { lang: 3.7, hoch: .74, tief: .56, dick: .66, first: 1.6 }, lippe: [62, 46, 40], horn: [34, 30, 30], spitz: [22, 20, 22], beinfarbe: [50, 42, 40], lauf: .66,
-  schwanz: 13.5, schwanzbreit: 1.4, stufe: .02, flz: .83, hand: .72, spann: 23 * 27 / 13.5, vh: { nick: H.nick } }, kleid);
-G.fl.buerzelAr = 10; befiedert(G, H);
+  schwanz: 13.5, schwanzbreit: 1.4, stufe: .02, flz: .83, hand: .72, spann: 23 * 27 / 13.5, vh: { nick: H.nick, lied: "schwatz", flink: 2.2, knicksen: 1, schwanzwippen: 1.2, fluegelzucken: 1, bogenflug: .4 } }, kleid);
+G.fl.buerzelAr = 10; zurichten(G);
 return { name: "Braunkehlchen", laenge_cm: 13.5, spannweite_cm: 23, mcm: 1.1852, ...G, glsl: gefieder(F) };
 };
-Object.assign(module.exports, { haltung, amkopf, weg, feder, gefieder, befiedert });
+Object.assign(module.exports, { haltung, amkopf, weg, feder, gefieder, zurichten });

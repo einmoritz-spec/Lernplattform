@@ -1,7 +1,7 @@
 /* Drosselrohrsänger. Gerüst in _drosseln.js, Bau wie der Teichrohrsänger, aber groß und kräftig: dicker langer Schnabel mit leicht gebogener Spitze, deutlicher rahmweißer
    Überaugenstreif, dunkler Zügel, weiße Kehle mit feinen grauen Stricheln, oben warm olivbraun, unten rahmfarben mit ockerbeigen Flanken, lange Flügel und Schwanz, graue Beine */
 "use strict";
-const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js");
+const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), B = require("../bau.js");
 module.exports = kleid => {
 const jung = kleid === "jung";
 const OL = jung ? [152, 108, 64] : [136, 108, 75], OLD = jung ? [138, 96, 56] : [119, 93, 64], ROST = [156, 116, 72], WEISS = [238, 233, 220], CREME = [228, 214, 182], BEIGE = jung ? [214, 164, 100] : [206, 168, 116];
@@ -40,17 +40,25 @@ const GLSL = {
   schaft: [.06, .045, .03], bauch: [.52, .45, .34], lid: [[.14, .09, .05], [.52, .42, .27]], glanz: [.35, .35, .35], hornglanz: .3,
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
-const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 71,
-  achse: [[-10, 11.6, 1.5, 1.7, 1.7], [-7.8, 12.4, 2.7, 2.9, 2.8], [-5.2, 13.3, 4.0, 4.4, 4.1], [-2.2, 14.5, 5.1, 5.7, 5.2], [1.1, 16.1, 5.7, 6.5, 5.8], [4.1, 18.1, 5.8, 6.4, 5.7], [6.7, 20.4, 5.2, 5.4, 5.0], [8.6, 22.8, 4.2, 4.1, 4.0]],
-  sk: { HALS_A: [5.0, 18.8], SCHWANZ: [-9.4, 11.7], HUEFTE: [.2, 11.6], KNIE: [2.2, 10.2, 2.9], FERSE: [-1.4, 6.4, 2.5] }, schenkel: 1.25,
-  kopf: 1.14, kopfmitte: [11.6, 25.2], kopfbreit: .94,
-  auge: .92, augenort: [7.65, 33.75], iris: [84, 52, 26], pupille: .62, ring: [200, 176, 136], ringbreit: .42, augeextra: { glanz: .8 },
-  schnabelform: { lang: 6.9, hoch: 1.15, tief: .82, dick: .92, first: 1.7, kinn: 1.15, haken: .2 }, mundwinkel: 8.7,
+const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 71, breit: 1.07,
+  achse: [[-10, 10.5, 1.5, 1.7, 1.7], [-7.8, 11.3, 2.7, 3.1, 2.8], [-5.2, 12.2, 4.0, 4.6, 4.1], [-2.2, 13.4, 5.1, 5.9, 5.2], [1.1, 15.0, 5.7, 6.7, 5.8], [4.1, 17.0, 5.8, 6.6, 5.7], [6.7, 19.3, 5.2, 5.4, 5.0], [8.6, 21.7, 4.2, 4.1, 4.0]],
+  sk: { HALS_A: [5.0, 17.7], SCHWANZ: [-9.4, 10.6], HUEFTE: [.2, 10.5], KNIE: [2.4, 9.1, 2.9], FERSE: [-2.1, 5.3, 2.5] }, schenkel: 1.25,
+  kopf: 1.14, kopfmitte: [11.6, 24.1], kopfbreit: .94,
+  auge: .88, augenort: [7.65, 33.55], iris: [84, 52, 26], pupille: .62, ring: [200, 176, 136], ringbreit: .42, augeextra: { glanz: .8 },
+  schnabelform: { lang: 7.1, hoch: 1.2, tief: .96, dick: 1.04, first: 1.7, kinn: 1.15, haken: .2 }, mundwinkel: 8.5, schnabelwurzel: 1.4,
   schnabelfarbe: (t, hoch, oben) => V.mi(oben ? V.mi([98, 82, 74], [60, 52, 48], auf(.3, .85, hoch)) : [206, 150, 128], [70, 58, 52], auf(oben ? .6 : .75, 1, t)), horn: [80, 68, 60], lippe: [190, 120, 76], rachen: [212, 120, 60], zunge: [210, 130, 76],
-  bug: [5.4, 19.4], flrichtung: [-.91, -.415], flz: .78, hand: .68, flbreit: .84, flschulter: [1.8, 2.5, 2.3], spann: 38.4, finger: 3,
+  bug: [5.4, 18.3], flrichtung: [-.91, -.415], flz: .78, hand: .68, flbreit: .84, flschulter: [1.8, 2.5, 2.3], spann: 38.4, finger: 3,
   schwanz: 20.5, schwanzbreit: 1.55, stufe: .15, faecher: 38, schwanzrichtung: [-.90, -.436],
-  beinfarbe: [132, 122, 114], fuss: 1.04, lauf: .80,
-  vh: { schlag: 4.8, schlagAbflug: 5.4, bremsschlag: 5.8 } }, kleid);
+  beinfarbe: [132, 122, 114], fuss: 1.04, lauf: .90,
+  vh: { lied: "knarren", flink: 1.8, picken_ast: .5, schlag: 9.5, schlagAbflug: 11, bremsschlag: 11.5, singen: { offen: .65, plust: .35, kn: .3 } } }, kleid);
+/* flaches, spitz zulaufendes Profil: Stirn und Scheitel als Ebene vom Schnabelansatz nach hinten oben abgeschnitten (wie beim Star) */
+const KM = [11.6, 24.1], KK = 1.14, W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4)];
+const a = W([10.6, 32.7]), b = W([5.4, 36.15]), e = [a[1] - b[1], b[0] - a[0]], le = Math.hypot(...e), nn = e[1] < 0 ? [-e[0] / le, -e[1] / le] : [e[0] / le, e[1] / le];
+const alt = G.K.feld, neu = B.feld(p => { const d = alt(p), h = (p[0] - a[0]) * nn[0] + (p[1] - a[1]) * nn[1]; const nase = Math.min(p[0] - W([10.15, 0])[0], p[1] - W([0, 32.8])[1]); /* kein Federhöcker über dem Schnabelansatz */ return p[0] > KM[0] - 6 && p[1] > KM[1] - 1.5 ? -B.weich(-Math.max(d, nase), -h, 1.6) : d; }, G.K.KISTE);
+G.K.feld = neu.feld; G.K.normal = neu.normal;
 G.fl.buerzelAr = 10;
+/* Unterschwanzdecken (die ersten 49 Federn der Reihen) kurz und anliegend */
+const reihen = G.GF.reihen;
+G.GF.reihen = (feld, normal) => reihen(feld, normal).map((f, i) => i < 49 ? [f[0], { ...f[1], L: f[1].L * .72 }] : f);
 return { name: "Drosselrohrsänger", laenge_cm: 19, spannweite_cm: 27, mcm: 0.8421, ...G, glsl: GLSL };
 };

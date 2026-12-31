@@ -1,10 +1,10 @@
 /* Schwarzkehlchen. Gerüst in _drosseln.js, Helfer in braunkehlchen.js: rundlich, großköpfig, kurzschwänzig, sehr aufrecht; Männchen mit schwarzem Kopf,
    weißem Halsseitenfleck, orangeroter Brust und dunklem gesäumtem Rücken, Weibchen braun und gestrichelt */
 "use strict";
-const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { haltung, amkopf, weg, feder, gefieder, befiedert } = require("./braunkehlchen.js");
+const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { haltung, amkopf, weg, feder, gefieder, zurichten } = require("./braunkehlchen.js");
 module.exports = kleid => {
 const w = kleid === "w";
-const H = haltung({ dreh: 12, kopf: 1.40, kopfmitte: [9.0, 29.7] }), E = amkopf(H);
+const H = haltung({ dreh: 11, heb: -1.2, kopf: 1.40, kopfmitte: [9.0, 29.7] }), E = amkopf(H);
 const C = w ? { kopf: [106, 80, 58], maske: [80, 60, 46], kehle: [150, 120, 94], brust: [214, 134, 76], bauch: [236, 214, 184], flanke: [218, 160, 108], ruecken: [130, 98, 70], fleck: [48, 36, 27], saum: [178, 140, 100], hals: [222, 196, 162] }
   : { kopf: [24, 22, 23], maske: [16, 15, 17], kehle: [20, 18, 19], brust: [206, 92, 36], bauch: [242, 228, 206], flanke: [224, 140, 80], ruecken: [42, 33, 28], fleck: [22, 18, 16], saum: [134, 100, 70], hals: [250, 248, 242] };
 const dunkel = (z, r, extra = {}) => feder(V.mi(C.ruecken, V.m(C.ruecken, .8), z), { typ: w ? 1 : 0, mc: C.fleck, w: 1.3 + (z * 7) % 1, breit: .28, franse: .75, randb: w ? .06 : .14 * auf(.35, .65, r + (z - .5) * .6), rand: C.saum, ...extra });
@@ -39,7 +39,7 @@ F.extra = `if(!un&&g>1.5&&g<2.5&&ar>2.5&&ar<4.5&&i>${w ? "5.5" : "3.5"})c=mix(c,
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 13,
   ...H, breit: .90, auge: 1.08, iris: [44, 26, 16], pupille: .72, ring: w ? [156, 124, 96] : [70, 54, 46],
   schnabelform: { lang: 3.6, hoch: .72, tief: .54, dick: .66, first: 1.6 }, lippe: [52, 42, 40], horn: [30, 28, 29], spitz: [20, 19, 21], beinfarbe: [44, 38, 38], lauf: .66,
-  schwanz: 14, schwanzbreit: 1.4, stufe: .02, flz: .79, hand: .68, spann: 21 * 27 / 12.5, vh: { nick: H.nick } }, kleid);
-G.fl.buerzelAr = 10; befiedert(G, H);
+  schwanz: 14, schwanzbreit: 1.4, stufe: .02, flz: .79, hand: .68, spann: 21 * 27 / 12.5, vh: { nick: H.nick, lied: "schwatz", flink: 2.3, knicksen: 1.2, schwanzwippen: 1.6, fluegelzucken: 1, bogenflug: .4 } }, kleid);
+G.fl.buerzelAr = 10; zurichten(G);
 return { name: "Schwarzkehlchen", laenge_cm: 12.5, spannweite_cm: 21, mcm: 1.28, ...G, glsl: gefieder(F) };
 };

@@ -10,7 +10,7 @@ const lin = c => "vec3(" + c.map(x => Math.pow(x / 255, 2.2).toFixed(4)).join(",
 function laub(P) {
   const C = P.farben;
   const w = P.kipp * Math.PI / 180, c = Math.cos(w), s = Math.sin(w);
-  const T = P.tief ?? 2.2;
+  const T = P.tief ?? 3.3;
   const dreh = (x, y) => [x * c + (y - 17) * s, 17 - T - x * s + (y - 17) * c], richt = (x, y) => [x * c + y * s, -x * s + y * c];
   const br = P.breit, achse = [[-11, 11.8, 1.8, 2.0, 2.1], [-8.8, 13.0, 3.5, 3.6, 3.8], [-6.0, 14.6, 5.3, 5.7, 5.7], [-2.6, 16.4, 6.9, 7.4, 7.2], [1.2, 18.3, 7.9, 8.6, 8.0], [4.4, 20.6, 8.1, 8.9, 8.1], [6.6, 23.4, 7.6, 8.0, 7.4], [7.5, 26.4, 6.5, 6.1, 5.9]].map(a => [...dreh(a[0], a[1]), ...a.slice(2)]);
   const km = dreh(9.0, 29.8), kopfmitte = [km[0] + (P.kopfvor || 0), km[1] + (P.kopfhoch || 0)];
@@ -37,6 +37,9 @@ function laub(P) {
     /* Lidring oben und unten */
     const d = Math.hypot(x, y), rg = auf(1.62, 1.38, d) * auf(.9, 1.1, d) * auf(.35, .65, Math.abs(y)) * (y < 0 ? 1 : .6);
     col = V.mi(col, C.lidring || C.streif, klemm(rg * (P.lidring ?? .8)));
+    /* hinter den Ohrdecken gehört alles zu Rücken und Scheitel, nie zur Kehle: sonst sieht man im Flug einen hellen Ring */
+    const nk = auf(-2.3, -3.5, x + .35 * y + n * .5);
+    if (nk > 0) { col = V.mi(col, V.mi(C.ruecken, C.ruecken2, z), klemm(nk)); if (nk > .5) extra = { franse: .7, breit: .19 }; }
     let f = feder(col, extra);
     return P.zeichne ? P.zeichne(f, { x, y, z, r, p }) : f;
   };
@@ -44,7 +47,8 @@ function laub(P) {
   const unten = ({ u, z, r, v, h }) => {
     /* längs: Kehle → Brust → Bauch, seitlich: Flanke */
     let col = V.mi(C.bauch, C.brust, auf(3.6, 5.2, u + (r - .5) * .5));
-    col = V.mi(col, C.kehle, auf(5.9, 6.8, h));
+    col = V.mi(col, C.kehle, auf(5.9, 6.8, h) * auf(.15, -.3, v));
+    col = V.mi(col, V.mi(C.ruecken, C.flanke, .35), auf(-.1, .25, v) * auf(5.2, 6.4, u));
     const fl = auf(-.75, -.2, v + (r - .5) * .25);
     col = V.mi(col, V.mi(C.flanke, C.flanke2 || C.flanke, z), fl * auf(6.6, 5.4, u));
     col = V.m(col, .965 + .07 * z);
@@ -73,12 +77,15 @@ function laub(P) {
     rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
   };
   const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: P.saat,
-    breit: br, achse, kopf: P.kopf, kopfmitte, sk: { HALS_A: dreh(5.0, 21.6), SCHWANZ: dreh(-10.4, 11.9), HUEFTE: [.2, 13.4 - T], KNIE: [2.2, 12.0 - T, 3.2 * br], FERSE: [-1.4, 7.7 - .65 * T, 2.7 * br] }, schwanzrichtung: richt(-.900, -.436), flrichtung: richt(-.896, -.443),
-    bug: dreh(5.4, 22.4), flbreit: 1.2 * br * (P.flweit || 1), schenkel: P.schenkel || 1.05,
+    breit: br, achse, kopf: P.kopf, kopfmitte, sk: { HALS_A: dreh(5.0, 21.6), SCHWANZ: dreh(-10.4, 11.9), HUEFTE: [.2, 13.4 - T], KNIE: [2.2, 12.0 - T, 3.2 * br], FERSE: [-2.1, 7.7 - .7 * T, 2.7 * br] }, schwanzrichtung: richt(-.900, -.436), flrichtung: richt(-.896, -.443),
+    bug: dreh(5.4, 22.4), flbreit: 1.2 * br * (P.flweit || 1), schenkel: P.schenkel || .95, nacken: P.nacken,
     auge: P.auge || 1.08, augenort: P.augenort, iris: [44, 26, 16], pupille: .75, ring: P.ring, ringaussen: P.ringaussen, ringbreit: .28,
     schnabelform: P.schnabel, horn: P.horn, spitz: P.spitz, schnabelfarbe: P.schnabelfarbe, lippe: P.lippe,
     flz: P.flz, hand: P.hand, spann: +(P.spannweite_cm * 27 / P.laenge_cm).toFixed(1), schwanz: P.schwanz, schwanzbreit: P.schwanzbreit, stufe: P.stufe,
-    beinfarbe: P.beine, fuss: P.fuss || .80, lauf: P.lauf || .52, vh: P.vh || { schwanzwippen: .5, schlag: 9, schlagAbflug: 10, bremsschlag: 9.5 } }, "");
+    beinfarbe: P.beine, fuss: P.fuss || .80, lauf: P.lauf || .52, vh: { flink: 3, picken_ast: 1, bogenflug: .3, ...P.vh } }, "");
+  /* Unterschwanzdecken (die ersten 49 Reihenfedern) kürzer, sonst stehen sie als weiße Fransen ab */
+  const reihen = G.GF.reihen;
+  G.GF = { ...G.GF, reihen: (f, n) => reihen(f, n).map(([p, o], i) => [p, i < 49 ? { ...o, L: o.L * .65 } : o]) };
   G.fl.buerzelAr = 10;
   return { name: P.name, laenge_cm: P.laenge_cm, spannweite_cm: P.spannweite_cm, mcm: +(16 / P.laenge_cm).toFixed(4), ...G, glsl: GLSL };
 }
@@ -90,9 +97,11 @@ module.exports = kleid => laub({
   schnabelfarbe: (t, q, oben) => oben ? V.mi([66, 50, 38], [30, 26, 26], auf(.25, .7, t)) : V.mi([180, 128, 80], [48, 38, 32], auf(.4, .9, t)),
   lippe: [150, 108, 62], ring: [120, 98, 62], ringaussen: [150, 130, 90],
   flz: .72, hand: .62, schwanz: 16.5, schwanzbreit: 1.15, stufe: -.045, beine: [62, 48, 40],
-  farben: { ruecken: [102, 91, 62], ruecken2: [92, 83, 57], buerzel: [114, 105, 62], scheitel: [90, 80, 54], wange: [150, 134, 96], ohr: [120, 106, 74],
-    kehle: [218, 208, 174], kinn: [228, 222, 196], brust: [176, 164, 122], bauch: [212, 207, 184], flanke: [150, 134, 94], flanke2: [138, 124, 88], steiss: [212, 202, 160], hose: [124, 108, 72],
-    strich: [74, 62, 40], streif: [178, 160, 106], lidring: [218, 206, 164] },
-  feder: { dunkel: [70, 60, 42], deck: [100, 89, 60], saum: [128, 120, 68], unter: [190, 180, 148], schirm: [120, 107, 74], schwanz: [92, 84, 56], kante: .58 }
+  farben: { ruecken: [98, 86, 62], ruecken2: [88, 78, 56], buerzel: [108, 98, 64], scheitel: [86, 74, 52], wange: [142, 126, 96], ohr: [112, 98, 72],
+    kehle: [208, 200, 174], kinn: [218, 213, 194], brust: [164, 150, 118], bauch: [204, 198, 178], flanke: [138, 122, 92], flanke2: [128, 112, 84], steiss: [200, 188, 152], hose: [118, 102, 74],
+    strich: [70, 58, 40], streif: [170, 154, 108], lidring: [208, 198, 164] },
+  feder: { dunkel: [68, 58, 42], deck: [94, 83, 60], saum: [116, 106, 68], unter: [184, 174, 148], schirm: [112, 100, 74], schwanz: [86, 76, 54], kante: .66 },
+  /* Zilpzalp: wippt den Schwanz fast ununterbrochen abwärts, zuckt mit den Flügeln */
+  vh: { lied: "zilpzalp", schwanzwippen: 2.5, wippweit: -.22, schwanzzucken: 3, fluegelzucken: 1 }
 });
 module.exports.laub = laub;

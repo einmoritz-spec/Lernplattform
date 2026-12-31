@@ -8,11 +8,11 @@ const BR = [140, 114, 96], BRH = [170, 146, 128], BRD = [118, 92, 74], DU = [66,
 const GE = w ? [222, 204, 142] : [240, 214, 96], GEH = w ? [232, 218, 168] : [246, 228, 128], SW = w ? [82, 68, 56] : [30, 27, 28], SWH = w ? [112, 94, 76] : [46, 40, 38];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .9, breit: .21, heb: .08, ...extra });
 /* Längsstreifen nach dem Ort (Winkel um die Längsachse) */
-const streif = (p, r, abstand = 2.5, breit = .2) => { const q = Math.atan2(Math.abs(p[2]), p[1] - 14 - .2 * p[0]) * 8.2 + (r - .5) * 1.6; return auf(breit - .2, breit + .2, Math.cos(2 * Math.PI * q / abstand)); };
+const streif = (p, r, abstand = 2.5, breit = .2) => { const q = Math.atan2(Math.abs(p[2]), p[1] - 12.4 - .2 * p[0]) * 8.2 + (r - .5) * 1.6; return auf(breit - .2, breit + .2, Math.cos(2 * Math.PI * q / abstand)); };
 const schwarz = (z, extra = {}) => feder(V.mi(SW, SWH, z * z), { breit: .17, franse: .7, heb: .05, ...extra });
 const gelb = (z, extra = {}) => feder(V.mi(GE, GEH, z), { breit: .17, franse: .75, heb: .05, ...extra });
 /* Brustband nach dem Ort: Halbmond quer über die Vorderbrust, an den Seiten höher gezogen */
-const brustband = (p, r) => { const z = Math.abs(p[2]); if (p[0] < 11.6 - .1 * z || z > (w ? 4.4 : 5.4)) return null; const d = p[1] - (17.2 + .085 * z * z) + (r - .5) * .7; return d < (w ? .7 : 1.1) && d > (w ? -.8 : -1.3) ? 0 : d >= 0 ? 1 : -1; };
+const brustband = (p, r) => { const z = Math.abs(p[2]); if (p[0] < 11.6 - .1 * z || z > (w ? 4.4 : 5.4)) return null; const d = p[1] - (15.6 + .085 * z * z) + (r - .5) * .7; return d < (w ? .7 : 1.1) && d > (w ? -.8 : -1.3) ? 0 : d >= 0 ? 1 : -1; };
 /* Abstand zur Strecke a-b mit Halbmessern ra, rb, < 0 innen */
 const strecke = (x, y, a, b) => { const vx = b[0] - a[0], vy = b[1] - a[1], t = Math.min(1, Math.max(0, ((x - a[0]) * vx + (y - a[1]) * vy) / (vx * vx + vy * vy))); return Math.hypot(x - a[0] - vx * t, y - a[1] - vy * t) - mi(a[2], b[2], t); };
 /* x, y vom Auge aus im Kopfmaß */
@@ -67,22 +67,24 @@ const GLSL = {
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 17, haube: 1.4,
-  kopf: 1.16, kopfmitte: [12.4, 22.6],
-  achse: [[-12.0, 12.2, 1.7, 1.9, 2.1], [-9.6, 12.4, 3.2, 3.7, 3.5], [-6.6, 12.8, 4.9, 5.7, 5.3], [-3.0, 13.4, 6.4, 7.5, 6.9], [.8, 14.3, 7.3, 8.5, 7.8], [4.6, 15.6, 7.3, 8.6, 7.7], [7.6, 17.5, 6.5, 7.6, 6.8], [9.8, 20.2, 5.3, 5.6, 5.2]],
-  sk: { HALS_A: [6.0, 17.0], SCHWANZ: [-11.2, 12.4], KNIE: [2.2, 9.6, 3.2], FERSE: [-1.4, 5.9, 2.8] }, schwanzrichtung: [-.97, -.243], bug: [7.0, 17.8], flrichtung: [-.965, -.262],
+  kopf: 1.16, kopfmitte: [12.4, 21.00],
+  achse: [[-12, 10.60, 1.55, 1.68, 1.91], [-9.6, 10.80, 2.91, 3.27, 3.19], [-6.6, 11.20, 4.46, 5.03, 4.82], [-3, 11.80, 5.82, 6.62, 6.28], [0.8, 12.70, 6.64, 7.50, 7.10], [4.6, 14.00, 6.64, 7.59, 7.01], [7.6, 15.90, 5.92, 6.71, 6.19], [9.8, 18.60, 4.82, 4.94, 4.73]],
+  sk: { HUEFTE: [.2, 11.80], HALS_A: [6.0, 15.40], SCHWANZ: [-11.2, 10.80], KNIE: [2.2, 8.00, 3.2], FERSE: [-1.4, 5.26, 2.8] }, schwanzrichtung: [-.97, -.243], bug: [7.0, 16.20], flrichtung: [-.965, -.262],
   auge: 1.0, iris: [52, 32, 20], pupille: .7, ring: w ? [150, 128, 96] : [62, 52, 44], augeextra: { glanz: .85 },
   schnabelform: { lang: 3.8, hoch: .88, tief: .70, dick: .68, first: 1.6, kinn: 1.15, haken: .22 }, horn: [72, 70, 76], spitz: [36, 34, 38], lippe: [96, 88, 92],
   schnabelfarbe: (t, h, oben) => oben ? V.mi([78, 74, 80], [32, 30, 34], auf(.25, .7, t)) : V.mi([160, 156, 164], [52, 50, 56], auf(.45, .85, t)),
-  flz: .80, hand: .74, finger: 3, tief: 1.02, flbreit: 1.20, spann: 52.4, schwanz: 17, schwanzbreit: 1.5, stufe: -.10, faecher: 42,
+  flz: .80, hand: .74, finger: 3, tief: 1.02, flbreit: 1.12, spann: 52.4, schwanz: 17, schwanzbreit: 1.5, stufe: -.10, faecher: 42,
   beinfarbe: [52, 46, 46], fuss: 1.0,
-  vh: { schlag: 3.9, gewichte: {} } }, kleid);
-delete G.vh.gewichte;
+  vh: { lied: "triller", laufen: 1, flink: 1.8 } }, kleid);
 /* lange Hinterkralle */
 G.bein = { ...G.bein, hinten: [1.9, 3.1] };
 /* Federohren: je ein schmales Büschel eigener Federn am hinteren Ende der schwarzen Streifen, nach hinten oben abstehend */
 const reihen = G.GF.reihen, gross = w ? .34 : .66;
-G.GF = { ...G.GF, reihen: (feld, normal) => { const R = reihen(feld, normal); for (const s of [1, -1]) for (let i = 0; i < 9; i++) { const k = i / 8, j = (i * .618) % 1; let p = [12.3 - 1.5 * k, 25.0 + .35 * j, s * (2.3 + .25 * Math.sin(i * 2.4))]; for (let q = 0; q < 6; q++) p = V.p(p, normal(p), -feld(p) * .8);
-  const d = V.e([-.82, .48 + .14 * j, s * .16]), n0 = normal(p); R.push([V.p(p, n0, .1), { d, n: V.e(V.p(n0, d, -V.k(n0, d))), L: gross * (2.4 + 2.2 * Math.sin(Math.PI * (.2 + .7 * k)) + .5 * j), fall: 0, f: schwarz(j, { breit: .11, franse: .5, heb: .1 }) }]); } return R; } };
+G.GF = { ...G.GF, reihen: (feld, normal) => { const R = reihen(feld, normal); for (const s of [1, -1]) for (let i = 0; i < 4; i++) { const k = i / 3, j = (i * .618) % 1; let p = [12.3 - 1.5 * k, 23.4 + .35 * j, s * (2.1 + .1 * Math.sin(i * 2.4))]; for (let q = 0; q < 6; q++) p = V.p(p, normal(p), -feld(p) * .8);
+  const d = V.e([-.82, .48 + .14 * j, s * .12]), n0 = normal(p); R.push([V.p(p, n0, .1), { d, n: V.e(V.p(n0, d, -V.k(n0, d))), L: gross * (2.4 + 2.2 * Math.sin(Math.PI * (.2 + .7 * k)) + .5 * j), fall: 0, f: schwarz(j, { breit: .065, franse: .5, heb: .1 }) }]); } return R; } };
+/* Unterschwanzdecken kürzer und anliegend */
+const kurz = G.GF.reihen;
+G.GF = { ...G.GF, reihen: (f, n) => kurz(f, n).map(([p, o], i) => [p, i < 49 ? { ...o, L: o.L * .68 } : o]) };
 G.fl.buerzelAr = 10;
 return { name: "Ohrenlerche", laenge_cm: w ? 16 : 17, spannweite_cm: w ? 31 : 33, mcm: w ? 1 : 0.9412, ...G, glsl: GLSL };
 };

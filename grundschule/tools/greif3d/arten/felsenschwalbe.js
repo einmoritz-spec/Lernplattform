@@ -18,7 +18,7 @@ const ruecken = ({ z }) => braun(z, { breit: .3 });
 const hose = ({ z }) => feder(V.mi([146, 130, 114], [164, 148, 130], z));
 const steiss = ({ z }) => feder(V.mi([104, 90, 78], [122, 106, 92], z), { rand: [180, 166, 148], randb: .2 });
 const buerzel = ({ z }) => braun(z);
-const G = schwalbe({ saat: 44, schwanzL: [16, 16.2, 16.5, 16.8, 17, 17.2], schwanzB: 1.6, faecher: 48, spann: 62, flz: 1.06, tief: .84, flugfaecher: .85, gleiten: .75,
+const G = schwalbe({ saat: 44, schwanzL: [16, 16.2, 16.5, 16.8, 17, 17.2], schwanzB: 1.6, faecher: 48, spann: 62, flz: 1.06, tief: .84, flugfaecher: .85, gleiten: .75, vh: { schlag: 5.5, lied: "fein", gleitflug: .9 },
   farben: { kopffarbe, ruecken, unten, hose, steiss, buerzel }, S: { beinfarbe: [146, 112, 100], iris: [40, 28, 22], ring: [70, 58, 50], breit: 1.05 } }, kleid);
 G.fl.buerzelAr = 10;
 return { name: "Felsenschwalbe", laenge_cm: 14.5, spannweite_cm: 33, mcm: 1.1034, ...G, glsl: schwalbe.glsl({ schwinge: [78, 68, 60], deck: [104, 90, 78], deckhell: [138, 122, 104], unter: [74, 62, 52], grau: [112, 101, 91], schwanz: [90, 78, 68], fleck: true, saum: .3, lid: [[.05, .037, .026], [.13, .1, .07]], glanz: [.25, .23, .2] }) };

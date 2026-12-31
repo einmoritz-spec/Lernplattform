@@ -19,7 +19,7 @@ const ruecken = ({ z }) => braun(z, { breit: .3 });
 const hose = ({ z }) => feder(V.mi([170, 156, 140], [190, 178, 162], z));
 const steiss = ({ z }) => weiss(z);
 const buerzel = ({ z }) => braun(z);
-const G = schwalbe({ saat: 43, schwanzL: [14, 14.5, 15.3, 16.2, 17.2, 18.2], schwanzB: 1.35, spann: 59, flz: 1.1,
+const G = schwalbe({ saat: 43, schwanzL: [14, 14.5, 15.3, 16.2, 17.2, 18.2], schwanzB: 1.35, spann: 59, flz: 1.1, vh: { schlag: 8.5, lied: "knarren", gleitflug: .5 },
   farben: { kopffarbe, ruecken, unten, hose, steiss, buerzel }, S: { beinfarbe: [86, 66, 58], iris: [34, 24, 20], ring: [66, 52, 44] } }, kleid);
 G.fl.buerzelAr = 10;
 return { name: "Uferschwalbe", laenge_cm: 12.5, spannweite_cm: 27.5, mcm: 1.28, ...G, glsl: schwalbe.glsl({ schwinge: [72, 60, 52], deck: [92, 76, 63], deckhell: SAUM, unter: [118, 102, 88], grau: [112, 100, 92], schwanz: [82, 70, 60], saum: jung ? .7 : .3, lid: [[.05, .035, .024], [.13, .095, .065]], glanz: [.25, .23, .2] }) };

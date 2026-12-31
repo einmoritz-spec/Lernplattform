@@ -3,7 +3,7 @@
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), { bauen, feder } = require("./amsel.js");
 module.exports = kleid => {
-const BR = [96, 74, 54], BRD = [78, 60, 45], WS = [242, 238, 228], CREME = [236, 222, 188], ROST = [192, 88, 38], ROSTD = [166, 68, 30], FL = [60, 44, 32];
+const BR = [96, 74, 54], BRD = [78, 60, 45], WS = [242, 238, 228], CREME = [236, 222, 188], ROST = [156, 68, 34], ROSTD = [132, 54, 28], FL = [60, 44, 32];
 const br = z => V.mi(BR, BRD, z), cr = z => V.mi([240, 230, 200], [224, 208, 170], z), f = (c, ex = {}) => feder(c, { randb: .05, rand: V.mi(c, [160, 130, 94], .35), franse: .8, ...ex });
 const tr = (c, z, p, ex = {}) => feder(c, { typ: z < p ? 3 : 0, mc: V.mi(FL, c, z * .15), breit: .34, franse: .55, w: 2.0, ...ex });
 const kopffarbe = ({ x, y, z, r }) => {
@@ -25,7 +25,7 @@ const kopffarbe = ({ x, y, z, r }) => {
 const unten = ({ u, v, z, r }) => {
   const uu = u + (r - .5), bauch = 1 - auf(1.2, 3.0, uu), seite = auf(-.75, -.2, v), brust = auf(3.0, 4.6, uu);
   /* rostrote Flanke unter dem Flügel */
-  const rost = auf(-.8, -.45, v + (r - .5) * .4 + (z - .5) * .15) * auf(1.3, 2.4, uu) * auf(5.7, 4.6, uu);
+  const rost = auf(-.7, -.45, v + (r - .5) * .35 + (z - .5) * .12) * auf(.05, -.2, v) * auf(1.5, 2.4, uu) * auf(4.9, 4.0, uu);
   if (rost > .5) return tr(V.mi(ROST, ROSTD, z), z, .08, { breit: .3, franse: .85 });
   const c = V.mi(V.mi(WS, [232, 226, 212], z), CREME, brust * .6 * z);
   const p = mi(mi(.45, .62, brust), .04, bauch * (1 - seite * .5));
@@ -33,7 +33,7 @@ const unten = ({ u, v, z, r }) => {
   return tr(c, z, p, { typ: z < p * .65 ? 3 : z < p * 1.15 ? 1 : 0, breit: mi(.34, .4, brust), w: 2.6, kehle: auf(5.6, 6.6, u) });
 };
 const S = {
-  kopffarbe, unten,
+  kopffarbe, unten, vh: { lied: "strophe", flink: 2.2, schlag: 11.5, bogenflug: .25, fluegelzucken: 2, schwanzzucken: 1 },
   ruecken: ({ z }) => f(br(z)), hose: ({ z }) => f(V.mi([206, 180, 148], [176, 150, 120], z), { franse: 1 }), steiss: ({ z, r }) => tr(V.mi(WS, [224, 216, 200], z), r, .12, { franse: .8 }), buerzel: ({ z }) => f(V.mi([98, 78, 56], br(z), z), { franse: .6 }),
   iris: [48, 30, 18], pupille: .68, ring: [190, 162, 122], ringbreit: .34, auge: .98, augeextra: { glanz: .8 },
   schnabelfarbe: (t, h, oben) => V.mi(oben ? [190, 138, 56] : [232, 178, 72], [44, 36, 30], auf(oben ? .08 : .45, oben ? .45 : .85, t) + (oben ? auf(.55, 1, h) * .7 : 0)),
@@ -41,6 +41,6 @@ const S = {
   kopf: 1.2, kopfmitte: [11.0, 28.2], breit: 1.02, schnabelform: { lang: 3.9, hoch: .76, tief: .6, dick: .68, first: 1.7, kinn: 1.2, haken: .13 },
   schwanz: 16.2, schwanzbreit: 1.65, stufe: .0, flz: .75, lauf: .86
 };
-const F = { hand: [72, 55, 41], handS: [132, 106, 76], arm: [80, 61, 45], armS: [130, 102, 72], schirm: [88, 68, 50], schirmS: [164, 136, 100], deck: [86, 66, 49], deckS: [118, 92, 66], deckT: [186, 160, 120], klein: [94, 73, 53], unter: [198, 82, 34], schwinge: [150, 128, 104], schwanz: [82, 62, 46], schwanzS: [106, 82, 58] };
+const F = { hand: [72, 55, 41], handS: [132, 106, 76], arm: [80, 61, 45], armS: [130, 102, 72], schirm: [88, 68, 50], schirmS: [164, 136, 100], deck: [86, 66, 49], deckS: [118, 92, 66], deckT: [186, 160, 120], klein: [94, 73, 53], unter: [164, 68, 32], schwinge: [150, 128, 104], schwanz: [82, 62, 46], schwanzS: [106, 82, 58] };
 return bauen({ name: "Rotdrossel", laenge_cm: 21, spannweite_cm: 34, saat: 26, S, F }, kleid);
 };

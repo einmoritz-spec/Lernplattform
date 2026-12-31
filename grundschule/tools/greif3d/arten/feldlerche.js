@@ -3,10 +3,10 @@
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js");
 module.exports = kleid => {
-const BR = [146, 116, 84], BRH = [184, 158, 122], BRD = [116, 92, 68], DU = [52, 37, 26], CREME = [230, 214, 180], BRUST = [204, 180, 142], FL = [180, 154, 118], WEISS = [234, 230, 218], OHR = [150, 106, 70];
+const BR = [128, 96, 66], BRH = [162, 132, 98], BRD = [100, 76, 54], DU = [52, 37, 26], CREME = [218, 200, 166], BRUST = [186, 158, 120], FL = [162, 134, 100], WEISS = [234, 230, 218], OHR = [150, 106, 70];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .9, breit: .21, heb: .08, ...extra });
 /* Längsstreifen nach dem Ort (Winkel um die Längsachse) */
-const streif = (p, r, abstand = 2.5, breit = .2) => { const q = Math.atan2(Math.abs(p[2]), p[1] - 14 - .2 * p[0]) * 8.2 + (r - .5) * 1.6; return auf(breit - .2, breit + .2, Math.cos(2 * Math.PI * q / abstand)); };
+const streif = (p, r, abstand = 2.5, breit = .2) => { const q = Math.atan2(Math.abs(p[2]), p[1] - 12.4 - .2 * p[0]) * 8.2 + (r - .5) * 1.6; return auf(breit - .2, breit + .2, Math.cos(2 * Math.PI * q / abstand)); };
 /* x, y vom Auge aus im Kopfmaß */
 function kopffarbe({ x, y, z, r }) {
   const rr = r - .5, ring = Math.hypot(x, y * 1.1);
@@ -35,7 +35,7 @@ const hose = ({ z }) => feder(V.mi(FL, WEISS, z * .5), { franse: 1 });
 const steiss = ({ z }) => feder(V.mi(WEISS, CREME, z), { franse: .9 });
 const buerzel = ({ z }) => feder(V.mi([154, 126, 90], [126, 98, 70], z), { franse: .75, typ: z < .4 ? 1 : 0, mc: DU, w: 1.8 });
 const GLSL = {
-  konst: `const vec3 BR=vec3(.130,.078,.040),DK=vec3(.022,.014,.009),SA=vec3(.40,.28,.15),HE=vec3(.56,.46,.29),GB=vec3(.30,.24,.17),SW=vec3(.040,.026,.016),WS=vec3(.84,.82,.74);`,
+  konst: `const vec3 BR=vec3(.095,.055,.028),DK=vec3(.022,.014,.009),SA=vec3(.30,.19,.095),HE=vec3(.46,.35,.21),GB=vec3(.30,.24,.17),SW=vec3(.040,.026,.016),WS=vec3(.84,.82,.74);`,
   muster: `
   float h1=hs(vec2(z,3.));
   if(g<.5){if(un)c=mix(GB,GB*.6,smoothstep(.5,1.,y));else{c=BR*(.75+.25*h1);c=mix(c,SA,step(0.,x)*smoothstep(.62,.9,r)*(1.-smoothstep(.8,.97,y)));}}
@@ -50,22 +50,24 @@ const GLSL = {
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 13, haube: 1.2,
-  kopf: 1.16, kopfmitte: [12.4, 22.6],
-  achse: [[-12.0, 12.2, 1.7, 1.9, 2.1], [-9.6, 12.4, 3.2, 3.7, 3.5], [-6.6, 12.8, 4.9, 5.7, 5.3], [-3.0, 13.4, 6.4, 7.5, 6.9], [.8, 14.3, 7.3, 8.5, 7.8], [4.6, 15.6, 7.3, 8.6, 7.7], [7.6, 17.5, 6.5, 7.6, 6.8], [9.8, 20.2, 5.3, 5.6, 5.2]],
-  sk: { HALS_A: [6.0, 17.0], SCHWANZ: [-11.2, 12.4], KNIE: [2.2, 9.6, 3.2], FERSE: [-1.4, 5.9, 2.8] }, schwanzrichtung: [-.97, -.243], bug: [7.0, 17.8], flrichtung: [-.965, -.262],
+  kopf: 1.16, kopfmitte: [12.4, 21.00],
+  achse: [[-12, 10.60, 1.55, 1.68, 1.91], [-9.6, 10.80, 2.91, 3.27, 3.19], [-6.6, 11.20, 4.46, 5.03, 4.82], [-3, 11.80, 5.82, 6.62, 6.28], [0.8, 12.70, 6.64, 7.50, 7.10], [4.6, 14.00, 6.64, 7.59, 7.01], [7.6, 15.90, 5.92, 6.71, 6.19], [9.8, 18.60, 4.82, 4.94, 4.73]],
+  sk: { HUEFTE: [.2, 11.80], HALS_A: [6.0, 15.40], SCHWANZ: [-11.2, 10.80], KNIE: [2.2, 8.00, 3.2], FERSE: [-1.4, 5.26, 2.8] }, schwanzrichtung: [-.97, -.243], bug: [7.0, 16.20], flrichtung: [-.965, -.262],
   auge: 1.0, iris: [50, 30, 18], pupille: .7, ring: [196, 172, 134], augeextra: { glanz: .85 },
   schnabelform: { lang: 4.2, hoch: .96, tief: .74, dick: .72, first: 1.6, kinn: 1.15, haken: .22 }, horn: [112, 92, 76], spitz: [66, 52, 44], lippe: [176, 134, 92],
   schnabelfarbe: (t, h, oben) => oben ? V.mi([140, 112, 90], [66, 52, 44], auf(.15, .7, t)) : V.mi([214, 180, 138], [110, 88, 72], auf(.55, .95, t)),
-  flz: .80, hand: .74, finger: 3, tief: 1.02, flbreit: 1.20, spann: 52.4, schwanz: 17, schwanzbreit: 1.5, stufe: -.10, faecher: 42,
+  flz: .80, hand: .74, finger: 3, tief: 1.02, flbreit: 1.12, spann: 52.4, schwanz: 17, schwanzbreit: 1.5, stufe: -.10, faecher: 42,
   beinfarbe: [176, 128, 98], fuss: 1.0,
-  vh: { schlag: 3.9, gewichte: {} } }, kleid);
-delete G.vh.gewichte;
+  vh: { lied: "triller", laufen: 1, flink: 1.8 } }, kleid);
 /* lange Hinterkralle */
 G.bein = { ...G.bein, hinten: [1.9, 3.1] };
 /* aufstellbare Haube: längere Scheitelfedern hinter dem Auge */
 const laenge = G.GF.laenge, strich = G.GF.strich;
 const haube = (p, A) => auf(1.6, 2.5, p[1] - A.ort[1]) * auf(1.6, 0, p[0] - A.ort[0]) * auf(-7, -4.5, p[0] - A.ort[0]);
-G.GF = { ...G.GF, laenge: (p, n, A) => laenge(p, n, A) * (1 + 2.8 * haube(p, A)), strich: (p, n, A) => { const h = haube(p, A), d = strich(p, n, A); return h > 0 ? V.e(V.mi(d, [-.6, .8, 0], h * .75)) : d; } };
+G.GF = { ...G.GF, laenge: (p, n, A) => laenge(p, n, A) * (1 + 1.1 * haube(p, A)), strich: (p, n, A) => { const h = haube(p, A), d = strich(p, n, A); return h > 0 ? V.e(V.mi(d, [-.6, .8, 0], h * .55)) : d; } };
+/* Unterschwanzdecken kürzer und anliegend */
+const kurz = G.GF.reihen;
+G.GF = { ...G.GF, reihen: (f, n) => kurz(f, n).map(([p, o], i) => [p, i < 49 ? { ...o, L: o.L * .68 } : o]) };
 G.fl.buerzelAr = 10;
 return { name: "Feldlerche", laenge_cm: 17, spannweite_cm: 33, mcm: 0.9412, ...G, glsl: GLSL };
 };

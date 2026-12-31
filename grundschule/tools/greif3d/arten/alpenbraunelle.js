@@ -6,7 +6,7 @@ module.exports = kleid => {
 const GR = [114, 115, 118], GRH = [136, 136, 136], BR = [142, 120, 98], BRD = [118, 100, 82], DU = [48, 38, 32], RO = [160, 90, 56], FL = [190, 174, 154], BAUCH = [190, 186, 178], STEISS = [208, 198, 180], WS = [228, 224, 214];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .9, breit: .21, heb: .08, ...extra });
 /* Längsstreifen nach dem Ort: quer zum Vogel gemessen (Winkel um die Längsachse), 0 Grund bis 1 Strich */
-const streif = (p, r, abstand = 2.7, breit = .25) => { const q = Math.atan2(Math.abs(p[2]), p[1] - 16.4 - .3 * p[0]) * 8.2 + (r - .5) * 1.5; return auf(breit - .2, breit + .2, Math.cos(2 * Math.PI * q / abstand)); };
+const streif = (p, r, abstand = 2.7, breit = .25) => { const q = Math.atan2(Math.abs(p[2]), p[1] - 15.1 - .3 * p[0]) * 8.2 + (r - .5) * 1.5; return auf(breit - .2, breit + .2, Math.cos(2 * Math.PI * q / abstand)); };
 /* x, y vom Auge aus im Kopfmaß */
 function kopffarbe({ x, y, z, r, p }) {
   const rr = r - .5, grau = V.mi(GR, GRH, z * .7);
@@ -18,7 +18,7 @@ function kopffarbe({ x, y, z, r, p }) {
   return feder(grau, { breit: .18, typ: z > .84 ? 1 : 0, mc: y < -.5 ? [176, 176, 176] : [92, 90, 90], w: 2.2, kehle: auf(-1.8, -2.6, y) });
 }
 const ruecken = ({ p, u, z, r }) => {
-  if (u + (r - .5) > 6.4) return feder(V.mi(GR, [130, 122, 112], z), { typ: z < .45 ? 1 : 0, mc: DU, w: 2 });
+  if (u + (r - .5) > 6.4) return feder(V.mi(GR, [126, 106, 86], z), { typ: z < .45 ? 1 : 0, mc: DU, w: 2 });
   const s = streif(p, r) * auf(1.2, 2.8, u), g = V.mi(V.mi(BR, BRD, z), [168, 148, 124], z > .72 ? .8 : 0);
   return feder(V.mi(V.mi(g, [130, 114, 96], auf(2.6, 1.0, u)), DU, s), { franse: .85, typ: s < .4 && z < .35 ? 1 : 0, mc: DU, w: 1.6 });
 };
@@ -48,14 +48,18 @@ const GLSL = {
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 9,
-  kopf: 1.2, kopfmitte: [11.6, 25.6], breit: 1.09,
-  achse: [[-11.6, 13.0, 1.7, 1.8, 2.0], [-9.4, 13.4, 3.1, 3.5, 3.3], [-6.6, 14.1, 4.7, 5.5, 4.9], [-3.2, 15.2, 6.3, 7.4, 6.5], [.4, 16.6, 7.3, 8.6, 7.4], [3.9, 18.4, 7.4, 8.7, 7.4], [6.7, 20.8, 6.8, 7.7, 6.6], [8.8, 23.8, 5.6, 5.7, 5.3]],
-  sk: { SCHWANZ: [-10.8, 13.0], HALS_A: [5.6, 19.4], KNIE: [2.2, 10.9, 3.2], FERSE: [-1.4, 6.8, 2.7] }, schwanzrichtung: [-.94, -.34], bug: [6.6, 20.4], flrichtung: [-.92, -.39],
+  kopf: 1.2, kopfmitte: [11.6, 24.30], breit: 1.09,
+  achse: [[-11.6, 11.70, 1.70, 1.80, 2.00], [-9.4, 12.10, 3.10, 3.50, 3.30], [-6.6, 12.80, 4.70, 5.50, 4.90], [-3.2, 13.90, 6.30, 7.40, 6.50], [0.4, 15.30, 7.30, 8.60, 7.40], [3.9, 17.10, 7.40, 8.70, 7.40], [6.7, 19.50, 6.80, 7.70, 6.60], [8.8, 22.50, 5.60, 5.70, 5.30]],
+  sk: { HUEFTE: [.2, 12.10], SCHWANZ: [-10.8, 11.70], HALS_A: [5.6, 18.10], KNIE: [2.2, 9.60, 3.2], FERSE: [-1.4, 6.28, 2.7] }, schwanzrichtung: [-.94, -.34], bug: [6.6, 19.10], flrichtung: [-.92, -.39],
   auge: 1.0, iris: [104, 40, 24], pupille: .6, ring: [168, 164, 156], augeextra: { glanz: .85 },
   schnabelform: { lang: 4.6, hoch: .72, tief: .58, dick: .62, first: 1.4, kinn: 1.15, haken: .10 }, horn: [54, 46, 44], spitz: [34, 29, 28], lippe: [216, 176, 60],
   schnabelfarbe: (t, h, oben) => oben ? V.mi(V.mi([214, 176, 62], [46, 40, 38], auf(.12, .42, t)), [42, 36, 34], auf(.4, .8, h) * auf(.02, .12, t)) : V.mi([232, 190, 56], [48, 40, 36], auf(.52, .78, t)),
   flz: .76, hand: .68, tief: 1.0, flbreit: 1.30, spann: 49.2, schwanz: 15, schwanzbreit: 1.5, stufe: -.14, faecher: 40,
-  beinfarbe: [164, 100, 76], fuss: 1.0, lauf: .8 }, kleid);
+  beinfarbe: [164, 100, 76], fuss: 1.0, lauf: .8,
+  vh: { lied: "schwatz", flink: 1.8, fluegelzucken: 2 } }, kleid);
+/* Unterschwanzdecken kürzer und anliegend */
+const kurz = G.GF.reihen;
+G.GF = { ...G.GF, reihen: (f, n) => kurz(f, n).map(([p, o], i) => [p, i < 49 ? { ...o, L: o.L * .68 } : o]) };
 G.fl.buerzelAr = 10;
 return { name: "Alpenbraunelle", laenge_cm: 17, spannweite_cm: 31, mcm: 0.9412, ...G, glsl: GLSL };
 };

@@ -27,12 +27,12 @@ const glsl = (F, extra = {}) => ({
 
 /* Körperform der Amsel; Werte in S überschreiben sie */
 const FORM = {
-  breit: 1, senk: 1.5, kopf: 1.13, kopfmitte: [11.2, 28.3],
-  achse: [[-11, 12.8, 1.6, 1.8, 1.9], [-8.7, 13.5, 3.0, 3.2, 3.2], [-5.8, 14.4, 4.5, 5.0, 4.6], [-2.4, 15.6, 5.8, 6.5, 5.8], [1.2, 17.2, 6.6, 7.4, 6.5], [4.6, 19.4, 6.6, 7.4, 6.5], [7.4, 22.0, 5.9, 6.3, 5.7], [9.2, 24.8, 4.9, 4.8, 4.6]],
+  breit: 1, senk: 2.4, kopf: 1.13, kopfmitte: [11.2, 28.3],
+  achse: [[-11, 12.8, 1.6, 1.8, 1.9], [-8.7, 13.5, 3.0, 3.2, 3.2], [-5.8, 14.4, 4.5, 5.3, 4.6], [-2.4, 15.6, 5.8, 7.0, 5.8], [1.2, 17.2, 6.6, 8.0, 6.5], [4.6, 19.4, 6.6, 7.9, 6.5], [7.4, 22.0, 5.9, 6.6, 5.7], [9.2, 24.8, 4.9, 4.8, 4.6]],
   sk: { HALS_A: [5.8, 19.6], SCHWANZ: [-10.4, 12.9] }, bug: [6.4, 20.9], flrichtung: [-.925, -.38], schwanzrichtung: [-.962, -.272], flbreit: 1.0, flschulter: [2.4, 2.2, 3.2],
   auge: .92, augenort: [7.55, 33.55], ringbreit: .36, mundwinkel: 8.5,
   schnabelform: { lang: 4.7, hoch: .86, tief: .66, dick: .76, first: 1.8, kinn: 1.2, haken: .16 },
-  flz: .75, hand: .72, spann: 38.9, schwanz: 20.5, schwanzbreit: 1.75, stufe: .12, faecher: 44, lauf: .98, fuss: 1.06, schenkel: 1.7
+  flz: .75, hand: .72, spann: 38.9, vh: { lied: "floete", flink: 2, schlag: 9, bogenflug: .3, schwanzwippen: .8, schwanzzucken: 1, fluegelzucken: 2 }, schwanz: 20.5, schwanzbreit: 1.75, stufe: .12, faecher: 44, lauf: .98, fuss: 1.06, schenkel: 1.7
 };
 /* den ganzen Rumpf um S.senk tiefer setzen (kürzere sichtbare Beine) */
 function senken(S0) {
@@ -41,7 +41,7 @@ function senken(S0) {
   const R = q => { const r = um([q[0] - H[0], q[1] - H[1]]); return [H[0] + r[0], H[1] + r[1], ...q.slice(2)]; };
   const S = !a ? S0 : { ...S0, achse: S0.achse.map(R), kopfmitte: R(S0.kopfmitte), bug: R(S0.bug), flrichtung: um(S0.flrichtung), schwanzrichtung: um(S0.schwanzrichtung), sk: { ...S0.sk, HALS_A: R(S0.sk.HALS_A), SCHWANZ: R(S0.sk.SCHWANZ) } };
   const d = S.senk || 0, p = a => [a[0], a[1] - d, ...a.slice(2)];
-  return { ...S, achse: S.achse.map(p), kopfmitte: p(S.kopfmitte), bug: p(S.bug), sk: { ...S.sk, HUEFTE: p([.2, 13.4]), KNIE: p([2.2, 12.0, 3.2]), FERSE: [-1.6, 7.7 - .6 * d, 2.7], HALS_A: p(S.sk.HALS_A), SCHWANZ: p(S.sk.SCHWANZ) } };
+  return { ...S, achse: S.achse.map(p), kopfmitte: p(S.kopfmitte), bug: p(S.bug), sk: { ...S.sk, HUEFTE: p([.2, 13.4]), KNIE: p([2.2, 12.0, 3.2]), FERSE: [-2.0, 7.7 - .6 * d, 2.7], HALS_A: p(S.sk.HALS_A), SCHWANZ: p(S.sk.SCHWANZ) } };
 }
 const GRUND = { name: "", laenge_cm: 25, spannweite_cm: 36, saat: 21 };
 /* art: { name, laenge_cm, spannweite_cm, saat, S (Maße und Farbfunktionen), F (Flügelfarben, sRGB), extra (GLSL-Werte) } */
@@ -49,6 +49,9 @@ function bauen(art, kleid) {
   const A = { ...GRUND, ...art }, S = senken({ ...FORM, ...A.S, spann: +(A.spannweite_cm * 27 / A.laenge_cm).toFixed(1), saat: A.saat });
   const G = drossel(S, kleid);
   G.fl.buerzelAr = 10;
+  /* Unterschwanzdecken (die ersten vier Reihen zu je sieben) kürzer, damit nichts seitlich hinausfranst */
+  const reihen = G.GF.reihen;
+  G.GF = { ...G.GF, reihen: (f, n) => reihen(f, n).map((e, i) => i < 28 ? [e[0], { ...e[1], L: e[1].L * .7 }] : e) };
   return { name: A.name, laenge_cm: A.laenge_cm, spannweite_cm: A.spannweite_cm, mcm: +(16 / A.laenge_cm).toFixed(4), ...G, glsl: glsl(A.F, A.extra) };
 }
 

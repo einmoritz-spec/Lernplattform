@@ -11,8 +11,9 @@ module.exports = kleid => {
     : { ruecken: [102, 99, 91], ruecken2: [92, 90, 83], buerzel: [108, 107, 100], scheitel: [108, 110, 112], wange: [120, 124, 130], ohr: [112, 116, 122],
       kehle: [160, 163, 168], kinn: [174, 177, 180], brust: [138, 141, 144], bauch: [196, 197, 195], flanke: [142, 140, 130], flanke2: [132, 130, 122], steiss: [218, 218, 212], hose: [128, 126, 118] };
   return laub({
-    name: "Mönchsgrasmücke", laenge_cm: 14, spannweite_cm: 22, saat: 47,
-    kipp: 10, breit: .87, kopf: 1.2, kopfvor: -.3, tief: 1.8, lauf: .66, schenkel: 1.25, fuss: .88,
+    name: "Mönchsgrasmücke", laenge_cm: 14,
+    vh: { lied: "schwatz", flink: 2.4, picken_ast: .6 }, spannweite_cm: 22, saat: 47,
+    kipp: 10, breit: .87, kopf: 1.2, kopfvor: -.3, tief: 2.9, lauf: .66, schenkel: 1.25, fuss: .88,
     schnabel: { lang: 3.9, hoch: .76, tief: .60, dick: .64, first: 1.7, haken: .2 }, horn: [72, 70, 74], spitz: [42, 40, 44],
     schnabelfarbe: (t, q, oben) => oben ? V.mi([92, 90, 94], [40, 38, 42], auf(.2, .7, t)) : V.mi([160, 158, 162], [76, 74, 78], auf(.55, .95, t)),
     lippe: [128, 110, 104], ring: w ? [110, 82, 62] : [84, 74, 72], ringaussen: w ? [150, 120, 94] : [110, 104, 102], lid: w ? [[.14, .07, .04], [.45, .35, .25]] : [[.06, .045, .045], [.40, .40, .40]],

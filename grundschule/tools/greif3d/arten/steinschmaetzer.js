@@ -2,10 +2,10 @@
    Männchen oben aschgrau mit weißem Überaugenstreif, schwarzer Maske und schwarzen Flügeln, unten rahmweiß mit ockerfarbener Kehle,
    weißer Bürzel, weißer Schwanz mit schwarzem umgedrehtem T. Weibchen graubraun mit dunkelbraunen Flügeln */
 "use strict";
-const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { haltung, amkopf, weg, feder, gefieder, befiedert } = require("./braunkehlchen.js");
+const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { haltung, amkopf, weg, feder, gefieder, zurichten } = require("./braunkehlchen.js");
 module.exports = kleid => {
 const w = kleid === "w";
-const H = haltung({ dreh: 7, heb: 3.4, kopf: 1.27, kopfmitte: [9.6, 30.4] }), E = amkopf(H);
+const H = haltung({ dreh: 7, heb: 2.8, kopf: 1.27, kopfmitte: [9.6, 30.4] }), E = amkopf(H);
 const C = w ? { grau: [158, 134, 108], stirn: [176, 154, 128], maske: [92, 70, 54], streif: [236, 222, 196], kehle: [230, 182, 122], brust: [228, 180, 122], bauch: [243, 232, 210] }
   : { grau: [128, 139, 154], stirn: [236, 236, 232], maske: [20, 19, 21], streif: [248, 247, 243], kehle: [238, 196, 138], brust: [240, 208, 158], bauch: [246, 243, 235] };
 const weiss = z => feder(V.mi([248, 246, 240], [232, 228, 218], z), { franse: .75 });
@@ -34,7 +34,7 @@ F.extra = `if(!un&&g>1.5&&g<2.5&&ar>9.5)c=WS;if(g>3.5&&g<4.5){float grenze=i<.5?
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 14,
   ...H, breit: .83, auge: 1.08, iris: [40, 26, 16], pupille: .72, ring: w ? [190, 166, 134] : [60, 54, 52],
   schnabelform: { lang: 4.7, hoch: .70, tief: .52, dick: .60, first: 1.6 }, lippe: [50, 42, 42], horn: [30, 29, 31], spitz: [20, 19, 21], beinfarbe: [42, 38, 38], lauf: .70, fuss: 1.0, schenkel: 1.45,
-  schwanz: 13.5, schwanzbreit: 1.5, stufe: 0, flz: .87, hand: .76, spann: 29 * 27 / 15.5, vh: { nick: H.nick } }, kleid);
-G.fl.buerzelAr = 10; befiedert(G, H);
+  schwanz: 13.5, schwanzbreit: 1.5, stufe: 0, flz: .87, hand: .76, spann: 29 * 27 / 15.5, vh: { nick: H.nick, lied: "schwatz", flink: 2.3, laufen: 1, schritt: { takt: .09, nick: 0 }, knicksen: 2, schwanzwippen: 1, bogenflug: .25 } }, kleid);
+G.fl.buerzelAr = 10; zurichten(G);
 return { name: "Steinschmätzer", laenge_cm: 15.5, spannweite_cm: 29, mcm: 1.0323, ...G, glsl: gefieder(F) };
 };

@@ -1,20 +1,23 @@
 /* Blaukehlchen (weißsternig). Gerüst in _drosseln.js: schlank auf langen dunklen Beinen, dunkel graubraune Oberseite, heller Überaugenstreif,
-   Männchen mit leuchtend blauer Kehle und weißem Stern, darunter schwarzes, weißes und rostrotes Band; Schwanzwurzel und Bürzel rostrot, Schwanzende dunkel.
+   Männchen mit leuchtend blauer Kehle und kleinem weißen Fleck ("Stern"), darunter schwarzes, weißes und rostrotes Band; Schwanzwurzel und Bürzel rostrot, Schwanzende dunkel.
    Weibchen: weißliche Kehle, dunkler Bartstreif, Band aus dunklen Flecken */
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js");
 module.exports = kleid => {
+/* so tief sitzt der Körper; die Muster nach der Höhe p rechnen ohne diesen Versatz */
+const TIEF = 1.2;
 const W_ = String(kleid).split("-").includes("w");
 const OB = [112, 92, 72], OBD = [96, 78, 61], ROST = [188, 92, 40], ROSTD = [162, 76, 32], BAUCH = [226, 219, 204], FLANKE = [176, 148, 116], STEISS = [228, 182, 128], BRAUEN = [236, 222, 196];
 const BLAU = [30, 98, 206], BLAUH = [52, 130, 224], SCHW = [30, 30, 40], WEISS = [240, 237, 228], RBAND = [164, 72, 30];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .9, breit: .19, heb: .06, ...extra });
 const oben = (z, u) => V.mi(V.mi(OB, OBD, z), V.mi(ROST, ROSTD, z), auf(2.4, 1.2, u));
 /* Vorderseite von Kehle und Brust: > 0 davor. r macht den Rand leicht ausgefranst */
-const vorn = (p, r) => p[0] - (p[1] > 24 ? mi(8.6, 10.6, (p[1] - 24) / 5) : mi(6.0, 8.6, (p[1] - 18) / 6)) + Math.abs(p[2]) * .12 + (r - .5) * .8;
+const vorn = (p0, r, p = [p0[0], p0[1] + TIEF, p0[2]]) => p[0] - (p[1] > 24 ? mi(8.6, 10.6, (p[1] - 24) / 5) : mi(6.0, 8.6, (p[1] - 18) / 6)) + Math.abs(p[2]) * .12 + (r - .5) * .8;
 /* Band und Kehle nach der Höhe der Feder; an den Seiten steigen die Bänder an. grund = Farbe außerhalb */
-const latz = (p, r, z, grund, extra = {}) => {
+const latz = (p0, r, z, grund, extra = {}) => {
+  const p = [p0[0], p0[1] + TIEF, p0[2]];
   const az = Math.abs(p[2]), h = p[1] - .07 * az * az + (r - .5) * .35;
-  if (vorn(p, r) < 0 || h > 29.3 || h < 16.8 + (r - .5) * 1.2) return null;
+  if (vorn(p0, r) < 0 || h > 29.3 || h < 16.8 + (r - .5) * 1.2) return null;
   if (W_) {
     const bart = Math.abs(az - (1.15 + (28.6 - p[1]) * .42)) + (r - .5) * .35;
     if (h > 23.9) return feder(bart < .45 && h < 28.4 ? [66, 52, 42] : V.mi(WEISS, [226, 214, 192], z), extra);
@@ -26,8 +29,8 @@ const latz = (p, r, z, grund, extra = {}) => {
   if (h < 21.9) return feder(V.mi(RBAND, [140, 56, 24], z), extra);
   if (h < 22.7) return feder(V.mi(WEISS, [220, 214, 204], z), extra);
   if (h < 23.8) return feder(V.mi(SCHW, [34, 46, 92], z * auf(23.3, 23.8, h)), extra);
-  const a = Math.atan2(p[2], p[1] - 26.1), st = Math.hypot(p[2], (p[1] - 26.1) * 1.05) * (1 - .28 * Math.cos(5 * a));
-  if (st < 1.15 + (r - .5) * .2) return feder(WEISS, { ...extra, franse: .7 });
+  /* kleiner ovaler weißer Fleck */
+  if (Math.hypot(p[2] / .95, (p[1] - 25.9) / 1.25) < 1 + (r - .5) * .35) return feder(WEISS, { ...extra, franse: .85 });
   return feder(V.mi(V.mi(BLAU, BLAUH, z), [20, 66, 150], auf(24.8, 23.8, h)), extra);
 };
 /* x, y vom Auge aus im Kopfmaß */
@@ -70,15 +73,19 @@ const GLSL = {
   schaft: [.05, .035, .025], bauch: [.50, .42, .32], lid: [[.07, .045, .03], [.28, .20, .13]], glanz: [.35, .35, .35], hornglanz: .3,
   rund: [.34, .34, .42, .45, .28, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
-const H = .9;
+const H = .9 - TIEF;
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 14,
   achse: [[-11, 11.8 + H, 1.7, 1.8, 1.9], [-8.8, 13.0 + H, 3.3, 3.4, 3.4], [-6.0, 14.5 + H, 4.8, 5.1, 5.0], [-2.6, 16.3 + H, 6.0, 6.6, 6.2], [1.2, 18.4 + H, 6.6, 7.6, 6.9], [4.4, 20.8 + H, 6.5, 7.7, 6.8], [6.5, 23.6 + H, 5.9, 6.6, 6.0], [7.5, 26.6 + H, 5.0, 4.9, 4.8]],
-  kopf: 1.19, kopfmitte: [9.2, 29.9], flbreit: 1.04, bug: [5.2, 22.1], flz: .76, spann: 42.4, flschulter: [1.8, 2.7, 3.4],
-  sk: { HUEFTE: [.2, 14.0], KNIE: [2.0, 12.5, 2.8], FERSE: [-1.5, 8.0, 2.4], FUSS: [1.0, .5, 2.3], HALS_A: [5.0, 21.6 + H], SCHWANZ: [-10.4, 11.9 + H] },
+  kopf: 1.19, kopfmitte: [9.2, 29.9 - TIEF], flbreit: 1.04, bug: [5.2, 22.1 - TIEF], flz: .76, spann: 42.4, flschulter: [1.8, 2.7, 3.4],
+  sk: { HUEFTE: [.2, 14.0 - TIEF], KNIE: [2.0, 11.7, 2.8], FERSE: [-2.2, 7.4, 2.4], FUSS: [1.0, .5, 2.3], HALS_A: [5.0, 21.6 + H], SCHWANZ: [-10.4, 11.9 + H] },
   schenkel: 1.2, lauf: .56, fuss: .96, schwanz: 18, schwanzbreit: 2.0, stufe: .06, faecher: 46,
   auge: 1.08, augenort: [7.5, 33.4], iris: [40, 24, 16], pupille: .75, ring: [150, 126, 100], ringaussen: [112, 90, 72], ringbreit: .40,
   schnabelform: { lang: 4.2, hoch: .70, tief: .55, dick: .62, first: 1.6 }, horn: [36, 32, 34], spitz: [24, 22, 24], lippe: W_ ? [170, 130, 80] : [96, 72, 52],
-  beinfarbe: [78, 58, 48] }, kleid);
+  beinfarbe: [78, 58, 48],
+  vh: { lied: "schwatz", schwanzwippen: 1, wippweit: .22 } }, kleid);
+/* Unterschwanzdecken kürzer und anliegend */
+const reihen = G.GF.reihen;
+G.GF = { ...G.GF, reihen: (f, n) => reihen(f, n).map((e, i) => i < 49 ? [e[0], { ...e[1], L: e[1].L * .72 }] : e) };
 G.fl.buerzelAr = 10;
 return { name: "Blaukehlchen", laenge_cm: 14, spannweite_cm: 22, mcm: 1.1429, ...G, glsl: GLSL };
 };

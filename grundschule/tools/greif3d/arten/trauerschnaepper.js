@@ -1,10 +1,10 @@
 /* Trauerschnäpper. Gerüst in _drosseln.js, Helfer in braunkehlchen.js: aufrechter Ansitzjäger mit runder Stirn, kurzem breitem Schnabel, langen Flügeln
    und kurzen schwarzen Beinen. Männchen oben schwarz, unten rein weiß, weißer Stirnfleck, großes weißes Flügelfeld, weiße Schwanzkanten; Weibchen graubraun */
 "use strict";
-const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { haltung, amkopf, weg, feder, gefieder, befiedert } = require("./braunkehlchen.js");
+const { mi, auf, V } = require("../rechnen.js"), drossel = require("./_drosseln.js"), { haltung, amkopf, weg, feder, gefieder, zurichten } = require("./braunkehlchen.js");
 module.exports = kleid => {
 const w = kleid === "w";
-const H = haltung({ dreh: 9, heb: -0.6, kopf: 1.34, kopfmitte: [9.0, 29.6] }), E = amkopf(H);
+const H = haltung({ dreh: 9, heb: -1.1, kopf: 1.34, kopfmitte: [9.0, 29.6] }), E = amkopf(H);
 const C = w ? { oben: [112, 93, 74], wange: [134, 114, 92], kehle: [238, 228, 208], bauch: [242, 237, 224], flanke: [208, 190, 162] }
   : { oben: [24, 23, 27], wange: [24, 23, 27], kehle: [250, 249, 244], bauch: [250, 249, 244], flanke: [236, 233, 226] };
 const oben = (z, extra = {}) => feder(V.mi(C.oben, V.m(C.oben, .85), z), { breit: .2, franse: .8, ...extra });
@@ -31,12 +31,12 @@ const F = w ? { hand: [74, 60, 48], handsaum: [132, 112, 90], arm: [78, 64, 50],
 F.glatt = 1;
 /* Flügelfeld: die inneren großen Armdecken und breite Außensäume der Schirmfedern, dazu die Wurzel der Armschwingen; Schwanz außen weiß gekantet */
 F.extra = (w ? `if(!un&&g>1.5&&g<2.5&&ar>1.5&&ar<2.5&&i>4.5&&y>.62)c=WS;if(!un&&g>5.5&&au>0.&&r>.45&&y<.85)c=mix(c,WS,.85);`
-  : `if(!un&&g>1.5&&g<2.5&&ar>1.5&&ar<2.5&&i>2.5&&i<99.)c=WS;if(!un&&g>1.5&&g<2.5&&ar>2.5&&ar<3.5&&i>4.5&&i<99.)c=WS;if(!un&&g>5.5&&i<12.5&&(au>0.||i<11.5)&&y<.85)c=WS;if(!un&&g>.5&&g<1.5&&y<.36&&i>2.5)c=WS;`)
+  : `if(!un&&g>1.5&&g<2.5&&i<99.&&((ar>1.5&&ar<2.5&&i>2.5)||(ar>2.5&&ar<3.5&&i>3.5)))c=WS;if(!un&&g>5.5&&i<11.5&&y<.74)c=WS;if(!un&&g>.5&&g<1.5&&i>4.5&&y<.5)c=WS;if(!un&&c.r>.5&&g<5.9)c*=1.+1.1*smoothstep(.06,.02,ax);`)
   + `if(g>3.5&&g<4.5&&i>3.5&&au>0.&&y<${w ? ".75" : ".82"}&&r>.2)c=WS;`;
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 15,
   ...H, breit: .83, auge: 1.18, iris: [42, 26, 16], pupille: .74, ring: w ? [150, 130, 108] : [52, 46, 48],
   schnabelform: { lang: 3.7, hoch: .66, tief: .48, dick: .84, first: 1.6 }, lippe: [50, 40, 40], horn: [28, 27, 29], spitz: [19, 18, 20], beinfarbe: [36, 32, 33], lauf: .64, fuss: .82,
-  schwanz: 15.5, schwanzbreit: 1.35, stufe: -.03, flz: .90, hand: .76, spann: 23 * 27 / 13, vh: { nick: H.nick } }, kleid);
-G.fl.buerzelAr = 10; befiedert(G, H);
+  schwanz: 15.5, schwanzbreit: 1.35, stufe: -.03, flz: .90, hand: .76, spann: 23 * 27 / 13, vh: { nick: H.nick, lied: "strophe", flink: 2.3, fluegelzucken: 1, schwanzwippen: 1, bogenflug: .3 }, gewichte: { schauen: 6, huepfen: .3, picken: .2 } }, kleid);
+G.fl.buerzelAr = 10; zurichten(G);
 return { name: "Trauerschnäpper", laenge_cm: 13, spannweite_cm: 23, mcm: 1.2308, ...G, glsl: gefieder(F) };
 };

@@ -12,7 +12,7 @@ const glanz = (ton, z, r, k = 1) => V.mi(SCHW, ton, auf(.22, .72, r + (z - .5) *
 const perle = (c, z, winter, pracht, farbe, extra = {}) => { const h = (z * 7.31) % 1; return feder(c, h < (W_ ? winter : pracht) ? { typ: 3, mc: V.mi(farbe, c, W_ ? .12 + .25 * z : .25), ...extra } : extra); };
 const kopffarbe = ({ x, y, z, r }) => {
   const zuegel = x > .2 && Math.abs(y + .12 * x) < .45;
-  if (zuegel) return feder([17, 16, 19], { franse: .6 });
+  if (zuegel) return W_ ? perle([42, 34, 34], z, .45, 0, BEIGE, { franse: .8, breit: .13 }) : feder([17, 16, 19], { franse: .6 });
   const oben = auf(.5, 1.1, y), kehle = auf(-1.0, -2.2, y);
   const c = glanz(V.mi(VIOL, GRUEN, Math.max(oben, auf(-2.5, -4, x) * auf(-1, 0, y))), z, r, 1 - .4 * oben);
   return perle(c, z, mi(.85, .6, oben), 0, oben > .5 ? BEIGE : HELL, { franse: .9, breit: kehle > .5 ? .13 : .14, kehle: kehle * .5, ...(W_ ? {} : {}) });
@@ -46,12 +46,12 @@ const GLSL = {
   rund: [.28, .28, .40, .45, .24, .40], kerbe: [.70, .68, .60, .76, .86], atem: [20, 13]
 };
 /* Haltung: Rumpf, Kopf, Flügel und Schwanz zusammen um die Hüfte gedreht und etwas gesenkt */
-const WI = .10, CW = Math.cos(WI), SW_ = Math.sin(WI), ri = ([x, y]) => [x * CW - y * SW_, x * SW_ + y * CW], dr = ([x, y]) => { const q = ri([x, y - 13]); return [q[0], q[1] + 12.3]; };
+const WI = .14, CW = Math.cos(WI), SW_ = Math.sin(WI), ri = ([x, y]) => [x * CW - y * SW_, x * SW_ + y * CW], dr = ([x, y]) => { const q = ri([x, y - 13]); return [q[0], q[1] + 10.9]; };
 const KM = dr([10.9, 28.4]), KK = 1.13;
 const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 7,
   kopf: KK, kopfmitte: KM, kopfbreit: .93,
-  achse: [[-10.0, 11.3, 1.5, 1.8, 1.9], [-7.8, 12.4, 2.8, 3.2, 3.1], [-4.9, 13.8, 4.1, 4.8, 4.6], [-1.6, 15.4, 5.0, 6.0, 5.5], [1.9, 17.3, 5.5, 6.6, 6.0], [5.0, 19.7, 5.3, 6.4, 5.7], [7.5, 22.6, 4.6, 5.1, 4.8], [9.3, 25.5, 3.7, 3.9, 3.8]].map(a => [...dr(a), a[2], a[3], a[4]]),
-  sk: { HALS_A: dr([5.9, 20.4]), SCHWANZ: dr([-9.7, 11.6]) }, bug: dr([6.4, 20.8]), flrichtung: ri([-.915, -.404]), schwanzrichtung: ri([-.925, -.38]), flbreit: .92,
+  achse: [[-10.0, 11.3, 1.5, 1.8, 1.9], [-7.8, 12.4, 2.8, 3.2, 3.1], [-4.9, 13.8, 4.1, 4.6, 4.4], [-1.6, 15.4, 5.0, 5.7, 5.2], [1.9, 17.3, 5.5, 6.2, 5.7], [5.0, 19.7, 5.3, 6.0, 5.5], [7.5, 22.6, 4.6, 5.1, 4.8], [9.3, 25.5, 3.7, 3.9, 3.8]].map(a => [...dr(a), a[2], a[3], a[4]]),
+  sk: { HALS_A: dr([5.9, 20.4]), SCHWANZ: dr([-9.7, 11.6]), HUEFTE: [.2, 12.0], KNIE: [2.0, 10.7, 3.0], FERSE: [-1.5, 7.0, 2.7] }, bug: dr([6.4, 20.8]), flrichtung: ri([-.915, -.404]), schwanzrichtung: ri([-.925, -.38]), flbreit: .92,
   auge: .92, augenort: [7.55, 33.45], iris: [52, 34, 24], pupille: .68, ring: [34, 28, 30], mundwinkel: 8.3,
   schnabelform: { x: 9.1, lang: 6.0, hoch: 1.0, tief: .74, dick: .66, first: 1.05, kinn: 1.1, haken: .02 },
   schnabelfarbe: (t, hoch) => W_ ? V.mi([66, 54, 46], [30, 26, 26], auf(.3, .8, t)) : V.mi(V.mi([150, 140, 110], [240, 196, 56], auf(.08, .3, t)), [190, 140, 50], auf(.85, 1, t)),
@@ -59,12 +59,12 @@ const G = drossel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, saat: 7,
   flz: .80, hand: .74, hand10: [20, 22.5, 25.5, 28.5, 30, 29, 26, 23, 19.5, 15], finger: 2, tief: .92, spann: 50, huellkurz: .6,
   schwanz: 13.2, schwanzbreit: 1.55, stufe: -.05, faecher: 38,
   beinfarbe: [156, 90, 72], fuss: 1.12, lauf: .92, schenkel: 1.3,
-  vh: { schlag: 5.2, schlagAbflug: 6.0, bremsschlag: 6.2 } }, kleid);
-/* flacher Scheitel: die Stirn läuft in einer Linie vom Schnabel nach hinten (Ebene durch den Vorderkopf abgeschnitten) */
-const W = l => [KM[0] + KK * (l[0] - 6.2), KM[1] + KK * (l[1] - 33.4)];
-const a = W([9.9, 33.5]), b = W([5.6, 36.35]), e = [a[1] - b[1], b[0] - a[0]], le = -Math.hypot(...e), n = [e[0] / le, e[1] / le], nn = n[1] < 0 ? [-n[0], -n[1]] : n;
-const alt = G.K.feld, neu = B.feld(p => { const d = alt(p), h = (p[0] - a[0]) * nn[0] + (p[1] - a[1]) * nn[1]; return p[0] > KM[0] - 6 && p[1] > KM[1] ? -B.weich(-d, -h, 1.6) : d; }, G.K.KISTE);
+  vh: { lied: "schwatz", laufen: 1, gleitflug: .8, flink: 2, schlag: 9, schlagAbflug: 11, bremsschlag: 11 } }, kleid);
+/* flacher Scheitel: der Kopf oberhalb der Mitte wird gestaucht, vorn stärker als hinten, so bleibt der Hinterkopf rund */
+const alt = G.K.feld, neu = B.feld(p => { const h = p[1] - KM[1], w = auf(KM[0] - 7, KM[0] - 3, p[0]); return h > 0 && w > 0 ? alt([p[0], KM[1] + h * (1 + w * mi(.07, .20, auf(KM[0] - 3, KM[0] + 2.5, p[0]))), p[2]]) : alt(p); }, G.K.KISTE);
 G.K.feld = neu.feld; G.K.normal = neu.normal;
+/* Unterschwanzdecken kürzer und anliegend (die ersten sieben mal sieben Federn der Reihen) */
+const reihen = G.GF.reihen; G.GF = { ...G.GF, reihen: (f, n) => reihen(f, n).map((e, i) => i < 49 ? [e[0], { ...e[1], L: e[1].L * .7 }] : e) };
 G.fl.buerzelAr = 10;
 return { name: "Star", laenge_cm: 21, spannweite_cm: 39, mcm: 0.7619, ...G, glsl: GLSL };
 };

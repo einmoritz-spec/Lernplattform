@@ -3,19 +3,19 @@
 const { mi, auf, V } = require("../rechnen.js"), schwalbe = require("./_schwalben.js"), { feder } = schwalbe;
 module.exports = kleid => {
 const jung = kleid === "jung";
-const BLAU = jung ? [42, 42, 52] : [24, 34, 66], BLAU2 = jung ? [54, 52, 60] : [38, 56, 104], WEISS = jung ? [222, 214, 202] : [240, 239, 234];
+const BLAU = jung ? [36, 36, 46] : [20, 28, 54], BLAU2 = jung ? [46, 44, 54] : [30, 44, 82], WEISS = jung ? [222, 214, 202] : [240, 239, 234];
 const blau = (z, x = {}) => feder(V.mi(BLAU, BLAU2, z * z), { rand: [44, 68, 124], randb: jung ? 0 : .08, ...x });
 const weiss = (z, x = {}) => feder(V.mi(WEISS, V.m(WEISS, .95), z), { franse: .9, breit: .2, ...x });
 /* gerade Grenze unter dem Auge: oben die dunkle Kappe, darunter alles weiß */
 const kopffarbe = ({ x, y, z, r }) => { const n = (r - .5) * .22; if (y < -.62 + n + .06 * x && x > -3.4) return weiss(z, { kehle: 1 }); if (x > .3 && y < .3) return feder([16, 17, 24]); return blau(z); };
 const unten = ({ p, z, r, v }) => (v > .06 + (r - .5) * .1 && p[1] > 7) ? blau(z) : weiss(z);
 /* breiter weißer Bürzel */
-const bz = (p, r) => p[0] < .5 + (r - .5) * 1.4 && p[0] > -8.8;
+const bz = (p, r) => p[0] < -.6 + (r - .5) * .6 && p[0] > -8.8;
 const ruecken = ({ p, z, r }) => bz(p, r) ? weiss(z) : blau(z, { breit: .3 });
 const hose = ({ z }) => weiss(z, { breit: .22, heb: .2 });
 const steiss = ({ z }) => weiss(z);
 const buerzel = ({ z }) => weiss(z);
-const G = schwalbe({ saat: 42, schwanzL: [13.5, 14.5, 16, 17.5, 19.5, 21.5], schwanzB: 1.35, spann: 58, flz: 1.08,
+const G = schwalbe({ saat: 42, schwanzL: [13.5, 14.5, 16, 17.5, 19.5, 21.5], schwanzB: 1.35, spann: 58, flz: 1.08, vh: { schlag: 7.5, lied: "schwatz", gleitflug: .75 },
   farben: { kopffarbe, ruecken, unten, hose, steiss, buerzel }, S: { beinfarbe: [226, 202, 194], lauf: .6, fuss: .72 } }, kleid);
 G.fl.buerzelAr = 10;
 /* die hinteren Schulterfedern lassen den Bürzel frei */
