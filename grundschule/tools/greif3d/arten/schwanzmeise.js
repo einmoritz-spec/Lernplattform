@@ -11,7 +11,8 @@ const weiss = (z, extra) => feder(V.mi(WEISS, SCHATTEN, z * z * z), extra);
 function kopffarbe({ x, y, z, r, q }) {
   const n = (r - .5) * .7;
   /* schwarzer Nackenstreif: hinter der weißen Haube, läuft breiter auf den Rücken */
-  if (x + n * .6 < -3.5 + .12 * y && y > -2.2 + n && q < 2.3 + n) return feder(V.mi(SCHW, [46, 40, 46], z), { breit: .3 });
+  const nacken = auf(-3.0, -4.6, x - .12 * y + n * 1.6) * auf(-2.8, -1.6, y + n * 1.5) * auf(3.0, 1.8, q + n * 1.5);
+  if (nacken > .5 + (z - .5) * .7) return feder(V.mi([46, 40, 44], [92, 82, 82], (1 - nacken) * 1.6), { breit: .2, heb: .2 });
   return weiss(z, { breit: .2, heb: .18, kehle: auf(-2.4, -3.2, y) });
 }
 const ruecken = ({ u, v, z, r, p }) => { const q = Math.abs(p[2]) + (r - .5) * 1.4;
@@ -31,11 +32,11 @@ const GLSL = vogel.fluegel({
   schwanz: { alle: { c: [30, 29, 34] }, innen: { c: [28, 27, 32] }, 3: { ...AF, spitzelang: .16 }, 4: { ...AF, spitzelang: .22 }, aussen: { ...AF, spitzelang: .28 } }, schwanzunter: { c: [70, 68, 74] }
 }, { bauch: [.55, .50, .48] });
 const art = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 3,
-    kopf: 1.8, kopfmitte: [10.0, 25.0], kopfhoch: 1.08, aufrecht: 10, augenort: [7.95, 33.3], auge: 1.15, iris: [30, 18, 14], pupille: .8, ring: [226, 170, 40], ringaussen: [236, 196, 90], ringbreit: .6,
+    kopf: 1.82, kopfmitte: [8.6, 24.6], kopfhoch: 1.0, kopfbreit: 1.08, kehle: .8, kopfweit: [6, 4], winkel: 9.55, aufrecht: 10, augenort: [8.0, 33.0], auge: 1.12, iris: [30, 18, 14], pupille: .8, ring: [184, 142, 56], ringaussen: [206, 180, 124], ringbreit: .28,
     feder: 1.5, kopffeder: .9,
-    achse: [[-10.0, 10.6, 2.0, 2.6, 2.4], [-8.0, 11.6, 4.4, 5.2, 4.9], [-5.2, 12.6, 7.0, 7.8, 7.4], [-1.8, 13.9, 8.9, 9.4, 9.2], [1.6, 15.5, 9.8, 10.2, 9.8], [4.6, 17.5, 9.4, 9.8, 9.6], [6.8, 19.8, 8.2, 8.6, 8.6], [8.6, 22.3, 6.8, 7.2, 7.2]], bug: [6.4, 18.6],
+    achse: [[-10.0, 10.6, 2.0, 2.6, 2.4], [-8.0, 11.6, 4.4, 5.2, 4.9], [-5.2, 12.6, 7.0, 7.8, 7.4], [-1.8, 13.9, 8.9, 9.4, 9.2], [1.6, 15.5, 9.8, 10.2, 9.8], [4.3, 17.5, 9.6, 10.0, 9.7], [6.0, 19.7, 9.0, 8.8, 8.8], [7.0, 22.0, 8.0, 7.2, 7.6]], bug: [6.4, 18.6],
     sk: { HUEFTE: [.4, 11.4], KNIE: [2.4, 8.0, 3.6], FERSE: [-1.6, 5.4, 3.0] },
-    schnabelform: { x: 9.3, lang: 1.8, hoch: .72, tief: .5, dick: .55, first: 1.5, kinn: 1.3, haken: .2 }, horn: [32, 30, 36], spitz: [22, 20, 24], lippe: [204, 188, 184], rachen: [150, 100, 100], borsten: .6,
+    schnabelform: { x: 9.3, lang: 1.85, hoch: .86, tief: .62, dick: .62, first: 1.5, kinn: 1.3, haken: .2 }, horn: [32, 30, 36], spitz: [22, 20, 24], lippe: [204, 188, 184], rachen: [150, 100, 100], borsten: .6,
     flbreit: 1.6, spann: 42, hand: .8, schwanz: 43, schwanzbreit: 1.35, stufe: .55, faecher: 30, sdeck: 7.5, beinfarbe: [60, 50, 50], lauf: .34,
     ansichten: { seite: [0, 3, [-12, 15, 0], 40, {}], links: [180, 3, [-12, 15, 0], 40, {}], schraeg: [38, 6, [-10, 15, 0], 36, { kd: -.2 }] },
     vh: { lied: "fein", singen: { offen: .22 }, rufen: { offen: .18 }, flink: 3, picken_ast: 1.2, bogenflug: .7, schwanzzucken: 2, fluegelzucken: .5 } }, kleid);

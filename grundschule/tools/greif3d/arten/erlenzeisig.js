@@ -58,9 +58,9 @@ const GLSL = vogel.fluegel({
 }, { bauch: w ? [.5, .48, .34] : [.55, .50, .16] });
 return { name: "Erlenzeisig", laenge_cm: 12, spannweite_cm: 22, mcm: 1.3333,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 41,
-    kopf: 1.44, kopfmitte: [12.4, 24.6], aufrecht: 4, auge: .96, augenort: [7.8, 33.3], iris: [38, 24, 18], pupille: .78, ring: w ? [150, 140, 90] : [120, 110, 40],
-    achse: [[-9.6, 9.7, 1.6, 2.1, 1.9], [-7.3, 10.7, 3.7, 4.4, 4.1], [-4.4, 11.9, 5.7, 6.6, 6.1], [-1.1, 13.2, 7.3, 8.0, 7.5], [2.2, 14.7, 8.0, 8.5, 8.1], [5.2, 16.7, 7.7, 8.0, 7.8], [7.8, 19.0, 6.7, 6.8, 6.7], [10.1, 21.6, 5.6, 5.6, 5.7]], bug: [7.2, 17.7], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
-    schnabelform: { lang: 3.5, hoch: 1.0, tief: .8, dick: .82, first: 3, kinn: 1.1, haken: .05 }, horn: [164, 138, 126], spitz: [66, 56, 54], lippe: [110, 92, 84], borsten: .6,
+    kopf: 1.52, kopfmitte: [11.4, 24.5], kehle: .65, kopfweit: [6, 4], kopfhoch: .96, kopfbreit: 1.13, ringbreit: .4, aufrecht: 4, auge: .96, augenort: [7.75, 32.95], iris: [38, 24, 18], pupille: .78, ring: w ? [150, 140, 90] : [120, 110, 40],
+    achse: [[-9.6, 9.7, 1.6, 2.1, 1.9], [-7.3, 10.7, 3.7, 4.4, 4.1], [-4.4, 11.9, 5.7, 6.6, 6.1], [-1.1, 13.2, 7.3, 8.0, 7.5], [2.2, 14.7, 8.0, 8.5, 8.1], [5.2, 16.7, 7.7, 8.0, 7.8], [7.8, 19.0, 7.2, 6.8, 6.8], [9.6, 21.6, 6.4, 5.6, 5.9]], bug: [7.2, 17.7], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
+    schnabelform: { lang: 3.75, hoch: .92, tief: .74, dick: .66, first: 4, kinn: 1.05, haken: 0 }, horn: [164, 138, 126], spitz: [66, 56, 54], lippe: [110, 92, 84], borsten: .6,
     flbreit: 1.32, spann: 46, hand: .92, schwanz: 19, schwanzbreit: 1.45, stufe: -.15, beinfarbe: [120, 90, 78], lauf: .29,
     vh: { lied: "schwatz", bogenflug: 1, flink: 2.8, picken_ast: .8 } }, kleid),
   glsl: GLSL };

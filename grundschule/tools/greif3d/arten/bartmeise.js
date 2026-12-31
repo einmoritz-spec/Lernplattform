@@ -47,10 +47,10 @@ const GLSL = vogel.fluegel({
   schwanzunter: { c: w ? [170, 116, 70] : [92, 64, 44] }
 }, { bauch: [.45, .34, .22] });
 const art = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: w ? 5 : 4,
-    kopf: 1.62, kopfmitte: [11.0, 24.6], kopfhoch: 1.02, aufrecht: 9, augenort: [7.9, 33.25], auge: 1.05, iris: w ? [206, 150, 70] : [238, 172, 44], pupille: .52, ring: w ? [128, 96, 74] : [40, 34, 34], feder: 1.3,
-    achse: [[-10.2, 10.3, 1.9, 2.4, 2.3], [-8.0, 11.4, 4.1, 4.9, 4.5], [-5.1, 12.5, 6.4, 7.2, 6.8], [-1.8, 13.8, 8.1, 8.6, 8.3], [1.6, 15.3, 8.7, 9.1, 8.8], [4.8, 17.2, 8.4, 8.7, 8.5], [7.4, 19.5, 7.3, 7.5, 7.5], [9.4, 21.8, 6.0, 6.2, 6.2]], bug: [7.0, 18.2],
+    kopf: 1.66, kopfmitte: [9.8, 24.4], kopfhoch: 1.0, kopfbreit: 1.05, kehle: .8, kopfweit: [6, 4], winkel: 9.5, aufrecht: 9, augenort: [7.85, 33.05], auge: 1.05, ringbreit: .34, iris: w ? [206, 150, 70] : [238, 172, 44], pupille: .52, ring: w ? [150, 116, 92] : [150, 134, 128], feder: 1.3,
+    achse: [[-10.2, 10.3, 1.9, 2.4, 2.3], [-8.0, 11.4, 4.1, 4.9, 4.5], [-5.1, 12.5, 6.4, 7.2, 6.8], [-1.8, 13.8, 8.1, 8.6, 8.3], [1.6, 15.3, 8.7, 9.1, 8.8], [4.5, 17.2, 8.5, 8.9, 8.5], [6.6, 19.4, 7.9, 7.9, 7.7], [8.2, 21.8, 6.9, 6.2, 6.6]], bug: [7.0, 18.2],
     sk: { HUEFTE: [.4, 11.4], KNIE: [2.4, 8.0, 3.4], FERSE: [-1.8, 5.2, 2.9], FUSS: [1.2, .5, 3.0] },
-    schnabelform: { lang: 2.6, hoch: .8, tief: .55, dick: .6, first: 1.6, kinn: 1.4, haken: .3 }, horn: w ? [208, 140, 56] : [240, 160, 38], spitz: w ? [150, 100, 56] : [236, 176, 60], lippe: w ? [178, 138, 104] : [70, 46, 30], borsten: .45,
+    schnabelform: { lang: 2.9, hoch: .9, tief: .6, dick: .62, first: 1.6, kinn: 1.4, haken: .3 }, horn: w ? [208, 140, 56] : [240, 160, 38], spitz: w ? [150, 100, 56] : [236, 176, 60], lippe: w ? [178, 138, 104] : [70, 46, 30], borsten: .45,
     flbreit: 1.45, spann: 38, hand: .82, schwanz: 33, schwanzbreit: 1.6, stufe: .62, faecher: 40, beinfarbe: [42, 38, 40], lauf: .38, fuss: 1.1,
     ansichten: { seite: [0, 3, [-9, 15, 0], 34, {}], links: [180, 3, [-9, 15, 0], 34, {}], schraeg: [38, 6, [-8, 15, 0], 32, { kd: -.2 }] },
     vh: { lied: "fein", singen: { offen: .25 }, flink: 3, picken_ast: 1, bogenflug: .6, schwanzzucken: 2, fluegelzucken: .5 } }, kleid);

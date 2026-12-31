@@ -23,7 +23,7 @@ function kopffarbe({ x, y, z, r }) {
   return feder(c, kurz);
 }
 const ruecken = ({ u, z, r }) => { const g = u + (r - .5) * 1.2;
-  let c = V.mi(RUECK, V.mi(ROST, ROST2, z), auf(2.6, 4.0, g)); c = V.mi(c, KOPF2, auf(6.6, 7.4, g)); return feder(c, { breit: .32 }); };
+  let c = V.mi(RUECK, z > .86 ? [204, 146, 96] : z < .16 ? [104, 48, 28] : V.mi(ROST, ROST2, z), auf(2.6, 4.0, g)); c = V.mi(c, KOPF2, auf(6.6, 7.4, g)); return feder(c, { breit: .32 }); };
 const unten = ({ u, z, r, v, p }) => {
   let c = V.mi(BEIGE, HELL, auf(3.0, 1.2, u + v)); c = V.mi(c, [232, 220, 200], auf(4.8, 6.2, u)); c = V.mi(c, [206, 168, 124], auf(-.45, .15, v) * auf(6, 4.5, u));
   if (!w && u > 3.6 && u < 6.2 && z < .7 && rausch(p[0] * 1.1, p[1] * 1.1, p[2] * 1.1) > .6) c = V.mi(c, ROST2, .6);
@@ -37,14 +37,14 @@ const DK = [52, 40, 36], SAUM = [226, 214, 192], AF = { c: [54, 45, 42], kante: 
 const GLSL = vogel.fluegel({
   hand: { c: [52, 44, 42], kante: [206, 196, 178], kantebreit: .28 }, arm: { c: [56, 44, 38], aussen: [206, 184, 150], aussenstark: .7, mitte: [56, 42, 36], mittebreit: .2 },
   schirm: { c: [58, 42, 34], saum: [224, 198, 156], saumbreit: .34 }, handdecken: { c: DK, saum: [176, 146, 110], saumbreit: .16 }, daumen: { c: DK },
-  grosse: { c: [w ? 128 : 106, 58, 32], spitze: [222, 188, 140], spitzelang: .17 }, mittlere: { c: ROST }, kleine: { c: ROST2 }, schulter: { c: ROST2, streu: .08 }, buerzel: { c: [192, 160, 118] }, unter: { c: [232, 220, 198] },
+  grosse: { c: [w ? 128 : 106, 58, 32], spitze: [222, 188, 140], spitzelang: .17 }, mittlere: { c: ROST, streu: .14, mitte: [96, 46, 28], mittebreit: .18, spitze: [196, 134, 84], spitzelang: .14 }, kleine: { c: ROST2, streu: .16, saum: [196, 138, 90], saumbreit: .16 }, schulter: { c: ROST2, streu: .16, mitte: ROST, mittebreit: .2, saum: [206, 150, 100], saumbreit: .16 }, buerzel: { c: [192, 160, 118] }, unter: { c: [232, 220, 198] },
   schwanz: { alle: AF, innen: { c: [78, 66, 58] }, aussen: { c: [66, 56, 52], aussen: [210, 196, 172], aussenstark: .7 } }, schwanzunter: { c: [130, 118, 102] }
 }, { bauch: [.48, .40, .28] });
 const art = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: w ? 7 : 6,
-    kopf: 1.7, kopfmitte: [11.0, 24.6], kopfhoch: 1.04, aufrecht: 10, augenort: [7.85, 33.25], auge: 1.08, iris: [46, 28, 20], pupille: .72, ring: [72, 56, 50], feder: 1.22,
-    achse: [[-10.4, 10.2, 2.0, 2.5, 2.3], [-8.0, 11.3, 4.2, 5.0, 4.6], [-5.1, 12.5, 6.6, 7.4, 7.0], [-1.8, 13.8, 8.3, 8.8, 8.5], [1.6, 15.4, 9.0, 9.3, 9.0], [4.7, 17.3, 8.6, 8.9, 8.7], [7.2, 19.6, 7.5, 7.8, 7.8], [9.2, 21.9, 6.3, 6.5, 6.5]], bug: [6.8, 18.5],
+    kopf: 1.62, kopfmitte: [9.9, 24.2], kopfhoch: .92, kopfbreit: 1.05, kehle: .8, kopfweit: [6, 4], winkel: 9.5, aufrecht: 10, augenort: [7.8, 32.95], auge: 1.08, ringbreit: .34, iris: [46, 28, 20], pupille: .72, ring: [72, 56, 50], feder: 1.22,
+    achse: [[-10.4, 10.2, 2.0, 2.5, 2.3], [-8.0, 11.3, 4.2, 5.0, 4.6], [-5.1, 12.5, 6.6, 7.4, 7.0], [-1.8, 13.8, 8.3, 8.8, 8.5], [1.6, 15.4, 9.0, 9.3, 9.0], [4.4, 17.3, 8.7, 9.1, 8.7], [6.4, 19.5, 8.0, 8.0, 7.9], [8.0, 21.8, 7.0, 6.5, 6.8]], bug: [6.8, 18.5],
     sk: { HUEFTE: [.4, 11.6], KNIE: [2.4, 8.2, 3.4], FERSE: [-1.8, 5.4, 2.9], FUSS: [1.2, .5, 3.0] },
-    schnabelform: { lang: 3.2, hoch: .72, tief: .55, dick: .55, first: 3.0, kinn: 1.1, haken: .02 }, horn: [72, 72, 80], spitz: [44, 42, 48], lippe: [66, 56, 58], borsten: .6,
+    schnabelform: { lang: 3.5, hoch: .6, tief: .46, dick: .44, first: 3.5, kinn: 1.05, haken: .02 }, horn: [72, 72, 80], spitz: [44, 42, 48], lippe: [66, 56, 58], borsten: .6,
     flbreit: 1.55, spann: 44, hand: .84, schwanz: 22, schwanzbreit: 1.5, stufe: -.09, beinfarbe: [86, 94, 110], lauf: .4, fuss: 1.12,
     vh: { lied: "fein", singen: { offen: .25 }, flink: 3, picken_ast: 1.4, bogenflug: .7, fluegelzucken: .5 } }, kleid);
 return { name: "Beutelmeise", laenge_cm: 11, spannweite_cm: 18, mcm: 1.4545,

@@ -19,10 +19,12 @@ function kopffarbe({ x, y, z, r, q, w, F }) {
   /* weißer Halbmond unter dem Auge */
   if (Math.hypot(x / 1.9, (y + 1.02) / .42) < 1 + n) return feder(WEISS);
   { const t = Math.max(0, Math.min(1, (2.2 - x) / 2.6)), b = y - (-.75 - 1.25 * t); if (x > -.4 && x < 2.5 && Math.abs(b) + n * .4 < .26) return feder([52, 50, 40]); }
-  if (x < -1.6 + n * 2 && y > -3.6) return feder(V.mi(BRONZE, F.ruecken2, auf(-2.8, -4.4, x)), { breit: .28 });
+  const hals = auf(-1.3, -3.0, x + n * 3) * auf(-3.8, -2.2, y + n * 3) * auf(-5.0, -3.2, x);
   let c = V.mi(F.kopf, F.gesicht, auf(-.3, -1.8, y + n));
   c = V.mi(c, F.brust, auf(-2.0, -3.3, y + n));
+  c = V.mi(c, F.ruecken2, auf(-3.2, -4.6, x + n) * auf(-2.6, -1.4, y));
+  c = V.mi(c, BRONZE, hals * (.55 + .5 * z));
   return feder(c, { kehle: auf(-2.2, -3, y) });
 }
 module.exports = kleid => WG.bau(kleid, { name: "Sommergoldhähnchen", saat: 10, ring: [34, 30, 24], kopffarbe,
-  F: { gesicht: [204, 198, 174], kopf: [158, 156, 122], ruecken: [122, 136, 34], ruecken2: [140, 152, 42], brust: [216, 212, 196], bauch: [230, 230, 220], flanke: [186, 184, 156], steiss: [228, 228, 216], buerzel: [146, 160, 44], saum: [178, 186, 56], schulterfleck: BRONZE } });
+  F: { gesicht: [204, 198, 174], kopf: [158, 156, 122], ruecken: [122, 136, 34], ruecken2: [140, 152, 42], brust: [216, 212, 196], bauch: [230, 230, 220], flanke: [186, 184, 156], steiss: [228, 228, 216], buerzel: [146, 160, 44], saum: [178, 186, 56], schulterfleck: [172, 158, 36] } });

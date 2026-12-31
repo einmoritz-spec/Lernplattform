@@ -9,17 +9,17 @@ const KEHLE = wi ? WEISS : w ? [198, 197, 194] : SCHW, BRUST = wi ? [210, 210, 2
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .98, breit: .26, heb: .14, ...extra });
 /* x, y vom Auge aus im Kopfmaß */
 function kopffarbe({ x, y, z, r }) {
-  const n = (r - .5) * .5, kurz = { breit: .22, heb: .08 };
+  const n = (r - .5) * .8, kurz = { breit: .22, heb: .08 };
   if (y > .5 + n * .6 || x < -2.4 + n && y > -1.8 + n) return feder(V.mi(SCHEITEL, wi ? [140, 134, 128] : GRAU2, z), kurz);
   const latz = y < -.55 + n * .6 - (x < -.6 ? .22 * (-.6 - x) : 0) && x > (wi ? -4.4 : -3.0) + n - .35 * (y + 2);
-  if (latz) { const tief = auf(-3.2, -4.6, y + n); const c = w ? (y < -2.4 + n && z < .45 ? V.mi(SCHW, BRUST, z) : V.mi(KEHLE, BRUST, tief)) : V.mi(KEHLE, BRUST, tief); return feder(V.m(c, .94 + .12 * z), { ...kurz, breit: .24, kehle: auf(-1.8, -2.6, y) }); }
+  if (latz) { const tief = auf(-2.4, -4.8, y + n * 2.2); const c = w ? (y < -2.4 + n && z < .45 ? V.mi(SCHW, BRUST, z) : V.mi(KEHLE, BRUST, tief)) : V.mi(KEHLE, BRUST, tief); return feder(V.m(c, .94 + .12 * z), { ...kurz, breit: .24, kehle: auf(-1.8, -2.6, y) }); }
   if (x > -.6 && y > -.5 && y < .3) return feder(V.mi([98, 100, 108], GRAU, z), kurz);
   return feder(V.mi(y < -1.6 ? (wi ? [176, 177, 178] : DUNKEL2) : [108, 112, 122], GRAU, z * auf(-2.6, -1.0, y)), kurz);
 }
 const ruecken = ({ u, z, r }) => feder(V.mi(V.mi(wi ? [146, 144, 142] : GRAU, GRAU2, z), [112, 114, 122], auf(3.6, 1.6, u)), { breit: .32 });
 const unten = ({ u, z, r, v }) => {
   let c = V.mi(DUNKEL, DUNKEL2, z);
-  c = V.mi(c, BRUST, auf(wi ? 3.6 : 4.9, wi ? 4.6 : 5.8, u + (r - .5) * 1.2));
+  c = V.mi(c, BRUST, auf(wi ? 3.2 : 3.8, wi ? 5.0 : 6.6, u + (r - .5) * 2.2));
   c = V.mi(c, [112, 116, 126], auf(-.15, .25, v) * auf(6.2, 4.6, u));
   return feder(c, { franse: 1, breit: .26, heb: .18, kehle: auf(5.8, 6.8, u) });
 };
@@ -31,15 +31,15 @@ const PUNKT = `if(g<.5&&i>4.5&&i<8.5){float d=length(vec2((x-.3)*.8,(y-.68)*6.))
 const GLSL = vogel.fluegel({
   hand: { c: SCHW, spitze: [128, 124, 122], spitzelang: .045, nach: i => i < 8 ? { basis: ROT, basislang: .50, aussen: i < 5 ? ROT : SCHW, aussenab: .0, aussenbis: .66, aussenstark: i < 5 ? .95 : 0 } : {} },
   arm: { c: SCHW, basis: ROT, basislang: .52, aussen: [170, 36, 56], aussenab: .2, aussenbis: .7, aussenstark: .7, spitze: [146, 144, 146], spitzelang: .05 }, schirm: { c: [58, 56, 62], saum: [128, 130, 138], saumbreit: .18 },
-  handdecken: { c: ROT, spitze: SCHW, spitzelang: .2 }, daumen: { c: SCHW }, grosse: { c: ROT, innenfahne: [86, 40, 52], spitze: [64, 36, 46], spitzelang: .13 }, mittlere: { c: ROT2, streu: .06 }, kleine: { c: ROT, streu: .14 },
+  handdecken: { c: [146, 28, 48], spitze: SCHW, spitzelang: .2 }, daumen: { c: SCHW }, grosse: { c: [150, 28, 50], innenfahne: [70, 32, 44], spitze: [56, 34, 44], spitzelang: .32 }, mittlere: { c: [104, 104, 114], streu: .08, nach: i => i > 1 && i < 8 ? { c: [138, 32, 52] } : {} }, kleine: { c: [114, 118, 128], streu: .08 },
   schulter: { c: GRAU, streu: .06 }, buerzel: { c: [126, 130, 138] }, unter: { c: [88, 74, 82] },
   schwanz: { alle: { c: SCHW, spitze: [150, 150, 154], spitzelang: .12 }, 4: { c: SCHW, spitze: WEISS, spitzelang: .2 }, aussen: { c: SCHW, spitze: WEISS, spitzelang: .3 } }, schwanzunter: { c: [70, 70, 76] },
   zusatz: PUNKT
 }, { bauch: [.16, .16, .19] });
-const KM = [10.8, 18.2], KK = 1.22, form = { lang: 9.2, hoch: .58, tief: .42, dick: .48, first: 1.5, kinn: 1.2, haken: .06 };
+const KM = [10.0, 17.8], KK = 1.16, form = { lang: 9.0, hoch: .46, tief: .34, dick: .38, first: 1.5, kinn: 1.2, haken: .06 };
 const o = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: w ? 45 : wi ? 46 : 44, klettern: 1,
-    kopf: KK, kopfmitte: KM, kopfhoch: .94, kopfbreit: .92, augenort: [7.9, 33.4], auge: .82, iris: [42, 26, 18], pupille: .7, ring: [96, 96, 104], feder: 1.15,
-    achse: [[-9.4, 10.2, 1.5, 1.8, 1.8], [-7.0, 10.6, 3.0, 3.4, 3.4], [-4.0, 11.1, 4.5, 4.9, 4.8], [-1.0, 11.8, 5.5, 6.0, 5.9], [2.0, 12.6, 6.0, 6.4, 6.4], [4.6, 13.8, 5.8, 6.0, 6.2], [6.8, 15.2, 5.2, 5.2, 5.4], [8.6, 16.6, 4.6, 4.5, 4.6]],
+    kopf: KK, kopfmitte: KM, kopfhoch: .87, kopfbreit: .95, augenort: [7.8, 33.0], kehle: .9, ringbreit: .45, kopfweit: [6, 4], auge: .82, iris: [42, 26, 18], pupille: .7, ring: [96, 96, 104], feder: 1.15,
+    achse: [[-9.4, 10.2, 1.5, 1.8, 1.8], [-7.0, 10.6, 3.0, 3.4, 3.4], [-4.0, 11.1, 4.5, 4.9, 4.8], [-1.0, 11.8, 5.5, 6.0, 5.9], [2.0, 12.6, 6.0, 6.4, 6.4], [4.6, 13.8, 5.8, 6.0, 6.2], [6.6, 15.2, 5.5, 5.5, 5.6], [8.0, 16.6, 5.0, 4.9, 4.9]],
     bug: [6.2, 15.8], sk: { HUEFTE: [.4, 8.8], KNIE: [2.4, 6.2, 3.0], FERSE: [-1.6, 4.0, 2.5], FUSS: [1.2, .5, 2.8] },
     schnabelform: form, horn: [40, 40, 46], spitz: [28, 28, 32], lippe: [52, 46, 50], borsten: 0,
     flrichtung: [-.92, -.39], flbreit: 1.2, flz: .88, flhoch: 1.08, hand: 1.18, tief: 1.2, spann: 54, schwanzrichtung: [-.93, -.37], schwanz: 16, schwanzbreit: 1.8, stufe: -.02, sdeck: 6.4,

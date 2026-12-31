@@ -18,11 +18,11 @@ function kopffarbe({ x, y, z, r }) {
     /* Scheitel mit zwei dunklen Seitenstreifen, graue Halsseite */
     const streif = auf(.22, .1, Math.abs(y - (1.0 - .16 * Math.min(0, x) - .22 * Math.max(0, -x - 1.6)) + n * .3)) * auf(.9, .2, x);
     if (streif > .5) return feder(V.mi([64, 52, 44], [88, 72, 56], z), kurz);
-    if (x < -1.1 + n && y < .7) return feder(V.mi([138, 130, 124], [156, 148, 140], z), kurz);
+    if (x < -1.1 + n && y < .7) return feder(V.mi([126, 116, 106], [142, 130, 116], z), kurz);
     if (y > 1.1 + n) return feder(z > .66 ? [92, 76, 60] : V.mi([140, 122, 100], [156, 138, 114], z), kurz);
     return feder(V.mi([150, 134, 116], [168, 152, 132], z), kurz);
   }
-  const maske = auf(1.5, 1.0, Math.hypot((x - .2) / 1.3, (y + .05) / .72) + n);
+  const maske = auf(1.5, 1.0, Math.hypot((x - .35) / 1.15, (y + .02) / .6) + n);
   if (maske > .5) return feder(V.mi([28, 25, 27], [46, 40, 38], z), kurz);
   /* grau geschuppte Halsseite */
   if (x < -1.0 + n && y < .5 + n && y > -2.0 + n + .3 * (x + 2)) return feder(z > .62 ? [78, 72, 68] : V.mi([148, 140, 130], [166, 154, 138], z), kurz);
@@ -50,16 +50,16 @@ const buerzel = ({ z }) => feder(V.mi(WEISS, [222, 216, 206], z), { breit: .34, 
 const borste = ({ z }) => feder(w ? [150, 132, 108] : V.mi([26, 24, 26], [50, 42, 38], z), { breit: .13, heb: .05 });
 const FL = w ? [62, 52, 46] : SCHW, BINDE = w ? [206, 164, 120] : [220, 142, 70], KANTE = [198, 176, 128];
 const GLSL = vogel.fluegel({
-  hand: { c: [42, 37, 37], kante: KANTE, kantebreit: .26, kanteab: .36, nach: i => i < 7 ? { basis: WEISS, basislang: .24 } : {} }, arm: { c: [38, 33, 34], kante: [206, 156, 100], kantebreit: .32, kanteab: .4, basis: [228, 214, 190], basislang: .24 },
-  schirm: { c: [42, 35, 34], saum: w ? [184, 140, 98] : [208, 140, 76], saumbreit: .2 }, handdecken: { c: FL }, daumen: { c: FL }, grosse: { c: FL, spitze: BINDE, spitzelang: .15 }, mittlere: { c: w ? [216, 190, 158] : [236, 214, 180], streu: .05 },
+  hand: { c: [42, 37, 37], kante: KANTE, kantebreit: .18, kanteab: .4, nach: i => i < 7 ? { basis: WEISS, basislang: .24 } : {} }, arm: { c: [38, 33, 34], kante: [186, 138, 90], kantebreit: .2, kanteab: .4, basis: [228, 214, 190], basislang: .24 },
+  schirm: { c: [42, 35, 34], saum: w ? [160, 122, 88] : [188, 128, 74], saumbreit: .14 }, handdecken: { c: FL }, daumen: { c: FL }, grosse: { c: FL, spitze: BINDE, spitzelang: .15 }, mittlere: { c: w ? [204, 166, 126] : [224, 164, 104], streu: .02 },
   kleine: { c: OR }, schulter: { c: p ? [30, 29, 37] : w ? [104, 82, 62] : [74, 56, 44], streu: .3 }, buerzel: { c: WEISS }, unter: { c: [224, 210, 178] },
   schwanz: { alle: { c: [36, 33, 36], kante: [130, 122, 108], kantebreit: .18 }, innen: { c: [44, 40, 42], saum: [120, 108, 94], saumbreit: .16 }, aussen: { c: [38, 35, 38], aussen: WEISS, aussenstark: .8, aussenbis: .7 } }
 }, { bauch: [.45, .36, .28] });
 const GELB = [214, 172, 76], SF = p ? undefined : t => V.mi(w ? [186, 148, 110] : GELB, [58, 50, 48], auf(.66, .9, t));
 return { name: "Bergfink", laenge_cm: 15, spannweite_cm: 26, mcm: 1.0667,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 31,
-    kopf: 1.4, kopfmitte: [13.0, 24.5], aufrecht: 6, auge: 1.0, augenort: [7.8, 33.3], iris: [44, 28, 20], pupille: .72, ring: p ? [50, 46, 52] : w ? [160, 144, 122] : [84, 66, 52],
-    achse: [[-10.0, 9.8, 1.6, 2.0, 1.9], [-7.6, 10.8, 3.6, 4.3, 4.0], [-4.6, 12.0, 5.7, 6.5, 6.0], [-1.2, 13.3, 7.2, 7.9, 7.4], [2.2, 14.8, 7.8, 8.4, 8.0], [5.4, 16.7, 7.5, 7.9, 7.7], [8.1, 19.0, 6.5, 6.7, 6.6], [10.5, 21.6, 5.4, 5.5, 5.5]], bug: [7.4, 17.7], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
+    kopf: 1.52, kopfmitte: [11.8, 24.5], kehle: .75, kopfweit: [6, 4], kopfhoch: .97, kopfbreit: 1.1, ringbreit: .4, aufrecht: 6, auge: 1.0, augenort: [7.75, 32.95], iris: [44, 28, 20], pupille: .72, ring: p ? [50, 46, 52] : w ? [160, 144, 122] : [84, 66, 52],
+    achse: [[-10.0, 9.8, 1.6, 2.0, 1.9], [-7.6, 10.8, 3.6, 4.3, 4.0], [-4.6, 12.0, 5.7, 6.5, 6.0], [-1.2, 13.3, 7.2, 7.9, 7.4], [2.2, 14.8, 7.8, 8.4, 8.0], [5.4, 16.7, 7.5, 7.9, 7.7], [8.1, 19.0, 7.0, 6.7, 6.6], [10.0, 21.6, 6.2, 5.5, 5.5]], bug: [7.4, 17.7], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
     schnabelform: { lang: 3.6, hoch: 1.2, tief: 1.05, dick: 1.0, first: 1.6, kinn: 1.35, haken: .05 }, ...(p ? { horn: [92, 100, 118], spitz: [40, 42, 52] } : { schnabelfarbe: SF }), lippe: p ? [70, 62, 66] : [150, 118, 76], borsten: .7,
     flbreit: 1.32, spann: 47, hand: .9, schwanz: 21.5, schwanzbreit: 1.55, stufe: -.12, beinfarbe: [142, 106, 90], lauf: .32,
     vh: { lied: "schwatz", laufen: .5, bogenflug: 1, flink: 2.4 } }, kleid),

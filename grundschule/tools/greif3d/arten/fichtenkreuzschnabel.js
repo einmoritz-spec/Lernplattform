@@ -11,6 +11,7 @@ const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .95, b
 const fleck = (p, f = 1) => auf(.58, .72, rausch(p[0] * .7 * f + 3, p[1] * 1.3 * f, p[2] * 1.3 * f + 7));
 /* x, y vom Auge aus im Kopfmaß */
 function kopffarbe({ x, y, z, r, q }) {
+  y -= .4;
   const n = (r - .5) * .4, kurz = { breit: .23, heb: .1 };
   let c = V.mi(KOPF, KOPF2, z * z);
   if (w && y > .9 + n) c = V.mi(c, [160, 150, 60], .55 * z);
@@ -36,20 +37,20 @@ const GLSL = vogel.fluegel({
 }, { bauch: w ? [.36, .34, .17] : [.45, .14, .08] });
 const O = { name: "Fichtenkreuzschnabel", laenge_cm: 16.5, spannweite_cm: 29, mcm: .9697,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: w ? 8 : 7,
-    kopf: 1.62, kopfmitte: [11.4, 25.0], aufrecht: 5, auge: .98, augenort: [7.75, 33.55], iris: [42, 26, 18], pupille: .72, ring: w ? [128, 122, 88] : [140, 70, 50],
-    achse: [[-10.4, 10.2, 1.8, 2.3, 2.1], [-8.0, 11.1, 3.9, 4.6, 4.3], [-5.0, 12.3, 6.1, 6.9, 6.5], [-1.6, 13.7, 7.8, 8.4, 8.0], [1.8, 15.4, 8.5, 8.9, 8.6], [4.9, 17.5, 8.3, 8.4, 8.4], [7.4, 20.0, 7.4, 7.4, 7.5], [9.5, 22.4, 6.3, 6.3, 6.5]], bug: [7.0, 19.0],
+    kopf: 1.62, kopfmitte: [10.3, 24.7], kopfhoch: .94, kopfbreit: 1.05, kehle: .9, kopfweit: [6, 4], ringbreit: .4, aufrecht: 5, auge: .98, augenort: [7.8, 33.05], iris: [42, 26, 18], pupille: .72, ring: w ? [128, 122, 88] : [140, 70, 50],
+    achse: [[-10.4, 10.2, 1.8, 2.3, 2.1], [-8.0, 11.1, 3.9, 4.6, 4.3], [-5.0, 12.3, 6.1, 6.9, 6.5], [-1.6, 13.7, 7.8, 8.4, 8.0], [1.8, 15.4, 8.5, 8.9, 8.6], [4.9, 17.5, 8.3, 8.4, 8.4], [7.2, 20.0, 8.0, 7.4, 7.5], [8.9, 22.4, 7.2, 6.1, 6.5]], bug: [7.0, 19.0],
     sk: { HUEFTE: [.4, 11.3], KNIE: [2.3, 8.0, 3.5], FERSE: [-1.8, 5.4, 2.9], FUSS: [1.2, .5, 2.9] },
-    schnabelform: { x: 9.25, lang: 3.65, hoch: 1.8, tief: 1.4, dick: 1.3, first: 1.7, kinn: 1.35, haken: .22 }, schnabelfarbe: (t, h, oben) => V.mi(V.mi(oben ? [112, 100, 100] : w ? [112, 102, 94] : [132, 114, 106], [58, 48, 48], auf(.35, .9, t)), [46, 40, 42], oben ? auf(.55, 1, h) * .7 : 0), horn: [110, 96, 92], lippe: w ? [96, 86, 70] : [112, 66, 54], borsten: .85,
+    schnabelform: { x: 9.25, lang: 3.4, hoch: 1.9, tief: 1.5, dick: 1.35, first: 1.6, kinn: 1.4, haken: .3 }, schnabelfarbe: (t, h, oben) => V.mi(V.mi(oben ? [112, 100, 100] : w ? [112, 102, 94] : [132, 114, 106], [58, 48, 48], auf(.35, .9, t)), [46, 40, 42], oben ? auf(.55, 1, h) * .7 : 0), horn: [110, 96, 92], lippe: w ? [96, 86, 70] : [112, 66, 54], borsten: 0,
     flbreit: 1.45, spann: 52, hand: 1.0, flz: .9, schwanz: 17, schwanzbreit: 1.55, stufe: -.16, faecher: 52, beinfarbe: [108, 80, 72], lauf: .4, fuss: 1.12,
     vh: { lied: "fink", bogenflug: 1, flink: 2.2, picken_ast: 1 } }, kleid),
   glsl: GLSL };
 /* Kreuzschnabel: die fertigen Netze im Kopfmaß verbiegen. K 6 Ober-, 7 Unterschnabel, dazwischen Mund und Lippen. Ab AB wachsen Biegung und seitlicher Versatz bis zur Spitze:
    oben lang nach unten und zur einen Seite, unten nach oben zur anderen. Weil vor dem Kieferdrehen gebogen wird, stimmt auch der offene Schnabel */
-const KK = 1.62, SB0 = 9.25, LANG = 3.65, AB = 10.1, ENDE = SB0 + LANG;
+const KK = 1.62, SB0 = 9.25, LANG = 3.4, AB = 10.2, ENDE = SB0 + LANG;
 const X0 = O.K.SK.SCHNABEL[0] - KK * (15 - 6.2); /* x der Kopfmitte */
 const biege = (p, k) => {
   const x = 6.2 + (p[0] - X0) / KK, u = Math.max(0, Math.min(1.08, (x - AB) / (ENDE - AB))), m = Math.max(0, Math.min(1, k - 6)), a = u * u;
-  return [p[0] - KK * .15 * a * u * (1 - m), p[1] + KK * mi(-.85 * a * u - .1 * a, 1.15 * a, m), p[2] + KK * mi(-.34, .52, m) * a];
+  return [p[0], p[1] + KK * mi(-.5 * a * u - .05 * a, .6 * a, m), p[2] + KK * mi(-.22, .3, m) * a];
 };
 const roh = O.schnabel;
 O.schnabel = (feld, normal) => { const M = roh(feld, normal), e = 1e-3;

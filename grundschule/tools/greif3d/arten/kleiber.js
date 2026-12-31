@@ -10,7 +10,7 @@ const zug = (P, x, y) => { let d = 9, s = 0; for (let i = 1; i < P.length; i++) 
 const STRICH = [[2.8, -.25], [1.2, -.02], [-.4, .06], [-2.0, -.08], [-3.4, -.6], [-5.2, -1.7]];
 /* x, y vom Auge aus im Kopfmaß */
 function kopffarbe({ x, y, z, r, q }) {
-  const n = (r - .5) * .16, kurz = { breit: .22, heb: .08 }, [d, s] = zug(STRICH, x, y + n * .3), breit = .34 + .11 * s - .14 * auf(1.0, 2.4, x);
+  const n = (r - .5) * .16, kurz = { breit: .22, heb: .08 }, [d, s] = zug(STRICH, x, y + n * .3), breit = .19 + .17 * s - .08 * auf(1.0, 2.4, x);
   if (d < breit) return feder(V.mi(SCHW, [40, 42, 50], z * z), kurz);
   const ueber = y > (x > 0 ? -.02 - .1 * x : x > -2 ? .03 * x : -.06 + .42 * (x + 2));
   if (ueber) return d < breit + .2 && x > -2.6 && x < 2.2 && z > .35 ? feder([168, 184, 198], { ...kurz, breit: .18 }) : feder(V.mi(BG, BG2, z), kurz);
@@ -36,10 +36,10 @@ const GLSL = vogel.fluegel({
   schwanz: { alle: { c: [32, 34, 40], spitze: [128, 144, 160], spitzelang: .16 }, innen: { c: [108, 132, 154] }, 4: { c: [32, 34, 40], innenfahne: [228, 228, 224], spitze: [128, 144, 160], spitzelang: .15 }, aussen: { c: [32, 34, 40], spitze: [200, 204, 206], spitzelang: .34 } }, schwanzunter: { c: [70, 70, 76] }
 }, { bauch: [.45, .30, .18] });
 const o = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 43, klettern: -1,
-    kopf: 1.55, kopfmitte: [11.6, 18.4], kopfhoch: .92, aufrecht: 4, augenort: [8.0, 33.3], auge: .9, iris: [44, 26, 18], pupille: .72, ring: [70, 62, 60], feder: 1.15, kopfzone: [26.6, 27.8],
-    achse: [[-11.0, 10.2, 1.8, 2.0, 2.2], [-8.6, 10.8, 3.8, 4.2, 4.4], [-5.6, 11.6, 5.6, 6.2, 6.4], [-2.2, 12.4, 6.9, 7.4, 7.7], [1.4, 13.2, 7.5, 7.9, 8.3], [4.6, 14.2, 7.3, 7.5, 8.0], [7.0, 15.4, 6.6, 6.6, 7.2], [9.2, 16.8, 5.9, 5.8, 6.4]],
+    kopf: 1.48, kopfmitte: [10.6, 18.4], kopfhoch: .9, aufrecht: 4, kehle: 1, ringbreit: .45, kopfweit: [6, 4], augenort: [7.85, 33.0], auge: .9, iris: [44, 26, 18], pupille: .72, ring: [70, 62, 60], feder: 1.15, kopfzone: [26.6, 27.8],
+    achse: [[-11.0, 10.2, 1.8, 2.0, 2.2], [-8.6, 10.8, 3.8, 4.2, 4.4], [-5.6, 11.6, 5.6, 6.2, 6.4], [-2.2, 12.4, 6.9, 7.4, 7.7], [1.4, 13.2, 7.5, 7.9, 8.3], [4.6, 14.2, 7.3, 7.5, 8.0], [6.8, 15.4, 6.9, 7.0, 7.3], [8.6, 16.8, 6.4, 6.3, 6.5]],
     bug: [6.6, 16.2], sk: { HUEFTE: [.4, 9.2], KNIE: [2.4, 6.4, 3.4], FERSE: [-1.8, 4.2, 2.8], FUSS: [1.2, .5, 3.0] },
-    schnabelform: { lang: 5.6, hoch: .76, tief: .74, dick: .72, first: 2.6, kinn: 1.0, haken: -.06 }, schnabelfarbe: (t, h, oben) => oben ? V.mi([66, 76, 92], [34, 36, 44], auf(.3, .8, t)) : V.mi([168, 178, 190], [44, 48, 58], auf(.45, .9, t)), lippe: [70, 70, 80], borsten: .5,
+    schnabelform: { lang: 4.9, hoch: .66, tief: .62, dick: .6, first: 2.6, kinn: 1.0, haken: -.06 }, schnabelfarbe: (t, h, oben) => oben ? V.mi([66, 76, 92], [34, 36, 44], auf(.3, .8, t)) : V.mi([168, 178, 190], [44, 48, 58], auf(.45, .9, t)), lippe: [70, 70, 80], borsten: .5,
     flrichtung: [-.94, -.34], flbreit: 1.4, flz: .76, hand: .9, spann: 46, schwanz: 16.5, schwanzbreit: 1.7, stufe: -.02, sdeck: 7.0, beinfarbe: [150, 118, 86], lauf: .36, fuss: 1.2,
     vh: { lied: "meise", flink: 3, picken_ast: 1.6, bogenflug: .7, kopfunter: 1, kletter: { nick: -.04, duck: 3.4, kn: .22, weit: [5, 10], hoch: 1.6, luft: .09, pause: .22, frei: 1.6 } },
     ansichten: { seite: [0, 3, [0, 15, 0], 27, {}], schraeg: [38, 6, [0, 15, 0], 27, { kd: -.2 }] }, gewichte: { singen: 1.3, picken: 2.4 } }, kleid);

@@ -12,7 +12,7 @@ function kopffarbe({ x, y, z, r, q }) {
   const kante = x > -2.6 ? -.45 + .04 * x : -.55 + .55 * (-2.6 - x);
   if (y > kante + n && x > -6.2 + n * 2 + .9 * Math.max(0, q - .8) - .3 * Math.max(0, y - .5)) return matt();
   /* Kinnfleck */
-  if (y < -1.5 && y > -3.4 + 1.1 * Math.max(0, q - .25) + (r - .5) * 1.2 && x > -.5 - .2 * Math.max(0, -y - 2) + n && q < 1.05 + (r - .5) * .5) return feder(V.mi(S, [50, 44, 42], z), { breit: .2, franse: 1 });
+  if (y < -1.5 && y > -3.9 + 1.1 * Math.max(0, q - .4) + (r - .5) * 1.2 && x > -1.1 - .25 * Math.max(0, -y - 2) + n && q < 1.55 + (r - .5) * .5) return feder(V.mi(S, [50, 44, 42], z), { breit: .2, franse: 1 });
   if (x < -5.2 + n * 2 && y > -3) return feder(V.mi(GRAU, GRAU2, z));
   if (y < -3.3 + n * 2) return feder(V.mi(HELL, WEISS, z), { breit: .3, kehle: .8 });
   /* weiße Wange, hinten rahmfarben */
@@ -35,10 +35,10 @@ const GLSL = vogel.fluegel({
 }, { bauch: [.42, .38, .34], lid: [[.012, .012, .014], [.06, .055, .055]] });
 return { name: "Weidenmeise", laenge_cm: 12, spannweite_cm: 19, mcm: 1.3333,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 6,
-    kopf: 1.84, kopfmitte: [10.8, 24.3], kopfhoch: 1.05, aufrecht: 8, augenort: [7.75, 33.05], feder: 1.28, lippe: [34, 32, 36], auge: 1.14, iris: [44, 28, 20], pupille: .74, ring: [32, 28, 30],
-    achse: [[-10.4, 10.0, 2.0, 2.6, 2.4], [-8.1, 11.2, 4.4, 5.2, 4.9], [-5.1, 12.5, 6.9, 7.7, 7.3], [-1.8, 13.9, 8.7, 9.2, 8.8], [1.6, 15.5, 9.4, 9.7, 9.4], [4.6, 17.4, 9.2, 9.2, 9.1], [7.0, 19.6, 8.4, 8.2, 8.3], [8.9, 21.9, 7.3, 7.0, 7.2]], bug: [6.6, 18.6],
+    kopf: 1.9, kopfmitte: [9.3, 24.2], kopfhoch: 0.99, kopfbreit: 1.07, ringbreit: .32, kopfweit: [6, 4], kehle: 1, aufrecht: 8, augenort: [7.6, 32.85], feder: 1.28, lippe: [34, 32, 36], auge: 1.14, iris: [44, 28, 20], pupille: .74, ring: [32, 28, 30],
+    achse: [[-10.4, 10.0, 2.0, 2.6, 2.4], [-8.1, 11.2, 4.4, 5.2, 4.9], [-5.1, 12.5, 6.9, 7.7, 7.3], [-1.8, 13.9, 8.7, 9.2, 8.8], [1.6, 15.5, 9.4, 9.8, 9.4], [4.3, 17.4, 9.6, 9.9, 9.3], [6.2, 19.6, 9.2, 9.0, 8.8], [7.6, 21.9, 8.4, 7.4, 7.8]], bug: [6.6, 18.6],
     sk: { HUEFTE: [.4, 11.6], KNIE: [2.4, 8.2, 3.6], FERSE: [-1.8, 5.6, 3.0] },
-    schnabelform: { lang: 2.4, hoch: .66, tief: .5, dick: .52, first: 1.9, kinn: 1.5, haken: .05 }, horn: [32, 32, 36], spitz: [56, 56, 64], borsten: .55,
+    schnabelform: { lang: 2.65, hoch: .76, tief: .56, dick: .58, first: 1.9, kinn: 1.5, haken: .05 }, horn: [32, 32, 36], spitz: [56, 56, 64], borsten: .55,
     flbreit: 1.62, spann: 43, hand: .82, schwanz: 21.5, schwanzbreit: 1.5, stufe: .1, beinfarbe: [92, 102, 118], lauf: .34,
     vh: { lied: "zilpzalp", flink: 3, picken_ast: 1, bogenflug: .7, fluegelzucken: .5 } }, kleid),
   glsl: GLSL };

@@ -12,7 +12,7 @@ function biege(o, KM, KK, form, bogen) {
 const zug = (P, x, y) => { let d = 9, s = 0; for (let i = 1; i < P.length; i++) { const [a, b] = P[i - 1], [c, e] = P[i], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))), h = Math.hypot(x - a - u * t, y - b - v * t); if (h < d) { d = h; s = i - 1 + t; } } return [d, s]; };
 
 function bau(T, kleid) {
-  const { BR, BR2, DU, HE, BI, WEISS, FL, BUERZEL } = T, KM = [11.2, 17.2], KK = 1.22;
+  const { BR, BR2, DU, HE, BI, WEISS, FL, BUERZEL } = T, KM = [10.4, 16.2], KK = 1.22;
   const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .95, breit: .26, heb: .12, ...extra });
   /* heller Schaftstrich auf dunkler Feder */
   const strich = (grund, w, extra) => feder(grund, { typ: 1, mc: HE, w, ...extra });
@@ -49,13 +49,13 @@ function bau(T, kleid) {
   }, { bauch: [.40, .36, .30] });
   const form = { lang: 6.8, hoch: .52, tief: .36, dick: .46, first: 1.4, kinn: 1.2, haken: .2 };
   const o = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: T.saat, klettern: 1,
-    kopf: KK, kopfmitte: KM, kopfhoch: .96, kopfbreit: .92, augenort: [7.9, 33.4], auge: .82, iris: [52, 30, 18], pupille: .72, ring: T.ring, feder: 1.05, kopffeder: .95,
-    achse: [[-9.0, 9.4, 1.3, 1.6, 1.5], [-6.8, 9.9, 2.7, 3.1, 2.9], [-4.0, 10.5, 4.1, 4.5, 4.2], [-1.0, 11.2, 5.1, 5.6, 5.3], [2.0, 12.0, 5.6, 6.0, 5.8], [4.8, 13.1, 5.5, 5.7, 5.7], [7.0, 14.4, 5.0, 5.0, 5.1], [8.8, 15.8, 4.4, 4.3, 4.4]],
-    bug: [6.0, 15.0], sk: { HUEFTE: [.4, 8.4], KNIE: [2.4, 6.0, 2.8], FERSE: [-1.6, 3.9, 2.3], FUSS: [1.2, .5, 2.6] },
+    kopf: KK, kopfmitte: KM, kopfhoch: .9, kopfbreit: .95, augenort: [7.8, 33.0], kehle: .7, ringbreit: .45, kopfweit: [5, 3], auge: .82, iris: [52, 30, 18], pupille: .72, ring: T.ring, feder: 1.05, kopffeder: .95,
+    achse: [[-9.0, 8.3, 1.3, 1.6, 1.5], [-6.8, 8.8, 2.7, 3.1, 2.9], [-4.0, 9.4, 4.1, 4.5, 4.2], [-1.0, 10.1, 5.1, 5.6, 5.3], [2.0, 10.9, 5.6, 6.0, 5.8], [4.6, 12.0, 5.6, 5.8, 5.7], [6.6, 13.3, 5.3, 5.3, 5.2], [8.2, 14.8, 4.8, 4.7, 4.6]],
+    bug: [6.0, 13.9], sk: { HUEFTE: [.4, 7.2], KNIE: [2.4, 5.1, 2.8], FERSE: [-1.4, 3.2, 2.3], FUSS: [1.2, .5, 2.6] },
     schnabelform: form, horn: [66, 52, 44], spitz: [74, 60, 50], schnabelfarbe: (t, h, oben) => oben ? V.mi([62, 48, 40], [84, 66, 52], t) : V.mi([196, 168, 140], [92, 72, 58], auf(.55, .95, t)), lippe: [120, 92, 76], borsten: 0,
     flrichtung: [-.92, -.39], flbreit: 1.13, flz: .83, flhoch: 1.0, hand: 1.0, tief: 1.05, spann: 42,
     schwanzrichtung: [-.955, -.296], schwanz: 29, schwanzbreit: 1.3, stufe: .22, sdeck: 6.4, beinfarbe: [160, 128, 104], lauf: .28, fuss: 1.2, schenkel: 1.6,
-    vh: { lied: "fein", flink: 3, picken_ast: 1.4, bogenflug: .8, kletter: { nick: -.06, duck: 3.9, kn: .10, weit: [4, 8], hoch: 1.2, luft: .08, pause: .2, frei: .4 } },
+    vh: { lied: "fein", flink: 3, picken_ast: 1.4, bogenflug: .8, kletter: { nick: -.06, duck: 2.8, kn: .10, weit: [4, 8], hoch: 1.2, luft: .08, pause: .2, frei: .4 } },
     ansichten: { seite: [0, 3, [-6, 14, 0], 30, {}], schraeg: [38, 6, [-6, 14, 0], 29, { kd: -.2 }] }, gewichte: { singen: 1.2, picken: 2.4, putzen: 0 } }, kleid);
   o.bein.krallen = [1.5, 1.7, 1.5]; o.bein.hinten = [2.2, 2.1]; o.bein.krallR = [.17, .012];
   biege(o, KM, KK, form, 1.25);
@@ -63,5 +63,5 @@ function bau(T, kleid) {
 }
 module.exports = kleid => ({ name: "Gartenbaumläufer", laenge_cm: 12.5, spannweite_cm: 19, mcm: 1.28,
   ...bau({ saat: 41, BR: [112, 92, 70], BR2: [140, 112, 82], DU: [62, 50, 40], HE: [208, 198, 178], BI: [192, 166, 126], binde: [178, 152, 114], WEISS: [204, 198, 186], weiss2: [190, 182, 168], FL: [152, 134, 110], BUERZEL: [134, 102, 70],
-    steiss: [178, 156, 124], schwanz: [100, 80, 62], saum: [128, 102, 78], ohr: [112, 92, 72], ring: [112, 90, 70], streif: [[.95, .42], [.2, .72], [-.8, .74], [-2.2, .30]], streiff: [196, 188, 170], breit: .22, vorn: .55, fleck: .42, strichw: 1.3, kopfhell: .22 }, kleid) });
+    steiss: [178, 156, 124], schwanz: [100, 80, 62], saum: [128, 102, 78], ohr: [112, 92, 72], ring: [92, 72, 56], streif: [[.95, .42], [.2, .72], [-.8, .74], [-2.2, .30]], streiff: [196, 188, 170], breit: .22, vorn: .55, fleck: .42, strichw: 1.3, kopfhell: .22 }, kleid) });
 Object.assign(module.exports, { bau, biege });

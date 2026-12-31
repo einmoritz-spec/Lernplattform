@@ -21,9 +21,10 @@ function kopffarbe({ x, y, z, r, q }) {
   c = V.mi(c, [212, 200, 182], auf(1.2, .7, Math.hypot((x + 2.0) / .85, (y + 1.45) / .6) + n) * .75);
   /* Kehle hell, fein gestrichelt */
   const kehle = auf(-1.5, -2.3, y + n) * auf(-3.0, -1.8, x); c = V.mi(c, [220, 210, 192], kehle);
-  if (!w) { const f = Math.hypot((x - .9) / 1.9, (y - 2.45) / 1.15) + n * .7; if (f < 1) return feder(V.mi(ROT, ROT2, z), { ...kurz, breit: .24 }); }
-  if (streif(y * 3 + x * .7, q * 2.4 + x * .2, w ? .52 : .60) > .5 && (y > 1.3 || kehle > .5 || w && y < -1.6)) c = V.mi(c, DUNKEL, w ? .8 : .55);
-  if (!w && y < -3.0) c = V.mi(c, BRUST, auf(-3.0, -4.2, y));
+    if (streif(y * 3 + x * .7, q * 2.4 + x * .2, w ? .52 : .60) > .5 && (y > 1.3 || kehle > .5 || w && y < -1.6)) c = V.mi(c, DUNKEL, w ? .8 : .55);
+  if (!w && y < -3.0) { c = V.mi(c, BRUST, auf(-3.0, -4.2, y)); c = V.mi(c, V.mi(ROT, ROT2, z), auf(-3.9, -4.9, y + (r - .5) * 1.4) * auf(.4, 1.5, q) * auf(-2.6, -1.2, x) * .55); }
+  /* Stirnrot mit weichem, gesprenkeltem Rand */
+  if (!w) c = V.mi(c, V.mi(ROT, ROT2, z), auf(1.3, .65, Math.hypot((x - .9) / 1.9, (y - 2.45) / 1.15) + (r - .5) * .8 + (z - .5) * .5) * .95);
   return feder(c, { ...kurz, breit: .26, kehle: auf(-2.2, -3, y) });
 }
 const ruecken = ({ p, u, v, z, r }) => {
@@ -36,7 +37,8 @@ const unten = ({ p, u, z, r, v }) => {
   let c = V.mi(BRUST, BAUCH, auf(3.8, 2.0, u + 1.6 * v + (r - .5)));
   const seite = auf(.55, .75, Math.abs(Math.acos(v) / Math.PI)); c = V.mi(c, FLANKE, auf(-.75, -.35, v) * auf(6.2, 4.6, u) * .9);
   if (w) { if (streif(u * 1.25, um(v, p), .50) > .5 && u > 1.6 && v > -.93) c = V.mi(c, DUNKEL, .8 * auf(1.6, 3.4, u)); }
-  else { const rot = Math.max(auf(1.45, .8, Math.hypot((u - 5.6) / 1.45, (v + .28) / .50) + (r - .5) * .7), auf(1.3, .7, Math.hypot((u - 6.2) / 1.0, (v + .6) / .5) + (r - .5) * .7) * .8) * auf(-.94, -.70, v);
+  else { /* zwei Flecken auf der Vorderbrust, in der Mitte fast zusammen, weich auslaufend */
+    const rot = auf(1.35, .5, Math.hypot((u - 5.9) / 1.15, (v + .76) / .30) + (r - .5) * .7 + (z - .5) * .5) * mi(.12, 1, auf(.5, 2.4, Math.abs(p[2]))) * .9;
     c = V.mi(c, V.mi(ROT, ROT2, z), rot); }
   return feder(V.m(c, .96 + .08 * z), { franse: 1, breit: .26, heb: .18, kehle: auf(5.6, 6.6, u) });
 };
@@ -54,9 +56,9 @@ const GLSL = vogel.fluegel({
 }, { bauch: [.48, .40, .30] });
 return { name: "Bluthänfling", laenge_cm: 13.5, spannweite_cm: 23, mcm: 1.1852,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 12,
-    kopf: 1.42, kopfmitte: [12.4, 24.8], aufrecht: 11, auge: .98, augenort: [7.8, 33.3], iris: [50, 30, 18], pupille: .72, ring: w ? [150, 128, 104] : [136, 116, 98],
-    achse: [[-10.0, 9.7, 1.6, 2.0, 1.9], [-7.6, 10.7, 3.4, 4.0, 3.8], [-4.6, 11.9, 5.4, 6.1, 5.7], [-1.2, 13.2, 6.9, 7.6, 7.1], [2.2, 14.7, 7.5, 8.1, 7.7], [5.2, 16.6, 7.2, 7.7, 7.4], [7.9, 18.9, 6.3, 6.4, 6.4], [10.1, 21.6, 5.2, 5.3, 5.3]], bug: [7.0, 17.8], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
-    schnabelform: { lang: 2.9, hoch: 1.15, tief: .95, dick: .9, first: 1.8, kinn: 1.3, haken: .08 }, horn: w ? [112, 102, 98] : [110, 110, 118], spitz: [62, 56, 58], lippe: [102, 86, 80], borsten: .6,
+    kopf: 1.46, kopfmitte: [11.3, 24.6], kopfhoch: .93, kopfbreit: 1.06, kehle: .85, kopfweit: [6, 4], ringbreit: .55, aufrecht: 11, auge: .98, augenort: [7.75, 32.95], iris: [50, 30, 18], pupille: .72, ring: w ? [150, 128, 104] : [136, 116, 98],
+    achse: [[-10.0, 9.7, 1.6, 2.0, 1.9], [-7.6, 10.7, 3.4, 4.0, 3.8], [-4.6, 11.9, 5.4, 6.1, 5.7], [-1.2, 13.2, 6.9, 7.6, 7.1], [2.2, 14.7, 7.5, 8.1, 7.7], [5.2, 16.6, 7.2, 7.7, 7.4], [7.7, 18.9, 7.0, 6.4, 6.4], [9.3, 21.6, 6.3, 5.3, 5.4]], bug: [7.0, 17.8], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
+    schnabelform: { lang: 3.1, hoch: 1.12, tief: .92, dick: .86, first: 2.2, kinn: 1.3, haken: .08 }, horn: w ? [112, 102, 98] : [110, 110, 118], spitz: [62, 56, 58], lippe: [102, 86, 80], borsten: .6,
     flbreit: 1.3, spann: 46, hand: .92, schwanz: 19.5, schwanzbreit: 1.4, stufe: -.24, beinfarbe: [128, 92, 76], lauf: .3,
     vh: { lied: "schwatz", bogenflug: 1, flink: 2.5, schlag: 12 } }, kleid),
   glsl: GLSL };

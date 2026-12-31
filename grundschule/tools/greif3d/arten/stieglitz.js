@@ -9,7 +9,8 @@ const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .95, b
 function kopffarbe({ x, y, z, r, q }) {
   const n = (r - .5) * .3, kurz = { breit: .24, heb: .1 }, weiss = () => feder(V.mi(WEISS, [222, 218, 210], z * z), { ...kurz, breit: .26 });
   /* schwarzer Zügel vom Schnabel ums Auge */
-  if (x > -.5 && x < 2.6 && Math.hypot(Math.max(0, x - 1.6) * .5, (y + .05 - .1 * x) / (.56 - .02 * x), Math.max(0, -x) / .8) < 1 + n * .4) return feder(V.mi(SCHW, [44, 36, 36], z), kurz);
+  const mitte = q < .75 && y > -.25 + n;
+  if (x > -.6 && x < 3.2 && !mitte && Math.hypot((y + .1 - .06 * x) / (x > 1.7 ? .75 : .46), Math.max(0, -x) / .8) < 1 + n * .4) return feder(V.mi(SCHW, [44, 36, 36], z), kurz);
   /* rote Maske: Stirn, rund ums Auge nach vorn und unters Kinn */
   if (x > -1.0 + n + .5 * auf(1.0, 2.0, y) && y < 2.75 - .35 * auf(.8, 0, x) + n && y > -3.1 + n + .35 * auf(1.2, -.6, x)) return feder(V.mi(ROT, ROT2, z), kurz);
   /* schwarzer Scheitel, dahinter der Haken an der Halsseite hinab */
@@ -40,9 +41,9 @@ const GLSL = vogel.fluegel({
 }, { bauch: [.50, .46, .40] });
 return { name: "Stieglitz", laenge_cm: 12.5, spannweite_cm: 23, mcm: 1.28,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 11,
-    kopf: 1.46, kopfmitte: [12.6, 24.6], aufrecht: 8, auge: .98, augenort: [7.8, 33.3], iris: [52, 30, 18], pupille: .7, ring: [44, 28, 26],
-    achse: [[-10.0, 9.7, 1.6, 2.0, 1.9], [-7.6, 10.7, 3.5, 4.2, 3.9], [-4.6, 11.9, 5.6, 6.4, 5.9], [-1.2, 13.2, 7.2, 7.9, 7.4], [2.2, 14.7, 7.9, 8.4, 8.1], [5.2, 16.6, 7.6, 8.0, 7.8], [7.9, 18.9, 6.6, 6.7, 6.7], [10.1, 21.6, 5.4, 5.5, 5.5]], bug: [7.0, 17.8], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
-    schnabelform: { lang: 3.9, hoch: 1.0, tief: .85, dick: .8, first: 2.8, kinn: 1.2, haken: .06 }, schnabelfarbe: (t, h, oben) => V.mi(V.mi([222, 192, 176], [236, 218, 202], oben ? 1 - h : .6), [78, 62, 60], auf(.74, .97, t)), lippe: [168, 130, 122], borsten: .5,
+    kopf: 1.5, kopfmitte: [11.5, 24.5], kopfhoch: .96, kopfbreit: 1.04, kehle: .9, kopfweit: [6, 4], ringbreit: .55, aufrecht: 8, auge: .98, augenort: [7.75, 32.95], iris: [52, 30, 18], pupille: .7, ring: [44, 28, 26],
+    achse: [[-10.0, 9.7, 1.6, 2.0, 1.9], [-7.6, 10.7, 3.5, 4.2, 3.9], [-4.6, 11.9, 5.6, 6.4, 5.9], [-1.2, 13.2, 7.2, 7.9, 7.4], [2.2, 14.7, 7.9, 8.4, 8.1], [5.2, 16.6, 7.6, 8.0, 7.8], [7.7, 18.9, 7.3, 6.7, 6.7], [9.3, 21.6, 6.6, 5.5, 5.7]], bug: [7.0, 17.8], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
+    schnabelform: { lang: 4.2, hoch: 1.05, tief: .9, dick: .72, first: 4.5, kinn: 1.05, haken: .02 }, schnabelfarbe: (t, h, oben) => V.mi(V.mi([222, 192, 176], [236, 218, 202], oben ? 1 - h : .6), [78, 62, 60], auf(.74, .97, t)), lippe: [168, 130, 122], borsten: .5,
     flbreit: 1.34, spann: 46, hand: .9, schwanz: 19, schwanzbreit: 1.45, stufe: -.2, beinfarbe: [166, 126, 110], lauf: .3,
     vh: { lied: "schwatz", bogenflug: 1, flink: 2.6, picken_ast: .6, schlag: 12 } }, kleid),
   glsl: GLSL };

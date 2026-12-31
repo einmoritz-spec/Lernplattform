@@ -7,16 +7,16 @@ const WEISS = [236, 237, 232], S = [21, 22, 28], S2 = [32, 36, 56], GRAU = [94, 
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .95, breit: .32, heb: .14, ...extra });
 const zug = (P, x, y) => { let d = 9; for (let i = 1; i < P.length; i++) { const [a, b] = P[i - 1], [c, e] = P[i], u = c - a, v = e - b, t = Math.max(0, Math.min(1, ((x - a) * u + (y - b) * v) / (u * u + v * v))); d = Math.min(d, Math.hypot(x - a - u * t, y - b - v * t)); } return d; };
 const flaeche = (P, x, y) => { let d = 9, in_ = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [a, b] = P[j], [c, e] = P[i]; d = Math.min(d, zug([P[j], P[i]], x, y)); if ((e > y) !== (b > y) && x < a + (c - a) * (y - b) / (e - b)) in_ = !in_; } return in_ ? -d : d; };
-const WANGE = [[1.8, -1.15], [1.0, -.72], [-.3, -.55], [-1.7, -.25], [-2.9, -.2], [-3.7, -.9], [-3.6, -2.2], [-2.6, -3.0], [-1.2, -2.8], [.3, -2.3], [1.45, -1.7]];
+const WANGE = [[1.95, -1.0], [1.0, -.62], [-.3, -.48], [-1.9, -.2], [-3.4, -.2], [-4.4, -1.1], [-4.2, -2.6], [-3.0, -3.45], [-1.4, -3.3], [.3, -2.7], [1.55, -1.85]];
 function kopffarbe({ x, y, z, r, q }) {
   const n = (r - .5) * .26, kurz = { breit: .24, heb: .1 };
   if (flaeche(WANGE, x, y) + n < 0) return feder(V.mi(WEISS, [222, 226, 226], z * z), kurz);
   /* weißer Nackenfleck: breiter Streif hinten in der Mitte, von der Kappe bis zum Mantel */
-  if (x < -3.5 + .25 * y + n * 1.5 && y < 1.2 + n && y > -2.1 && q < 1.4 + .6 * n) return feder(V.mi(WEISS, [214, 218, 214], z), kurz);
+  if (x < -3.9 + .3 * y + n * 1.5 && y < 1.2 + n && y > -2.1 && q < 1.4 + .6 * n) return feder(V.mi(WEISS, [214, 218, 214], z), kurz);
   /* Latz: unter dem Kinn breit, unten ausgefranst */
-  const latz = y < -.6 && x > -1.6 + .2 * (y + 3) && y > -5.3 + 1.1 * Math.max(0, q - .5) + (r - .5) * 1.6 && q < 2.3;
-  const haube = y > -1.1 || (x < -3.4 && y > -3.6 + n) || (x > -3.6 && y > -3.5 + n);
-  if (haube && !(x < -4.6 + n && y < -.6) || latz) return feder(V.mi(S, S2, z * auf(.4, 2.2, y)), { ...kurz, kehle: auf(-2.2, -3.2, y), ...(latz && y < -3.6 ? { franse: 1, breit: .2 } : {}) });
+  const latz = y < -.6 && x > -2.0 + .2 * (y + 3) && y > -5.7 + 1.1 * Math.max(0, q - .5) + (r - .5) * 1.6 && q < 2.3;
+  const haube = y > -1.1 || (x < -4.1 && y > -3.9 + n) || (x > -4.3 && y > -3.8 + n);
+  if (haube && !(x < -5.2 + n && y < -.6) || latz) return feder(V.mi(S, S2, z * auf(.4, 2.2, y)), { ...kurz, kehle: auf(-2.2, -3.2, y), ...(latz && y < -3.6 ? { franse: 1, breit: .2 } : {}) });
   if (x < -3.0 && y > -3.2) return feder(V.mi(GRAU, GRAU2, z));
   return feder(V.mi(HELL, WEISS, auf(-1, 1, x) + z * .3), { breit: .3, kehle: .8 });
 }
@@ -37,10 +37,10 @@ const GLSL = vogel.fluegel({
 }, { bauch: [.42, .38, .34], lid: [[.012, .013, .018], [.06, .06, .08]] });
 return { name: "Tannenmeise", laenge_cm: 11, spannweite_cm: 19, mcm: 1.4545,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 4,
-    kopf: 1.86, kopfmitte: [10.9, 24.8], kopfhoch: 1.1, aufrecht: 8, augenort: [7.75, 33.05], feder: 1.2, lippe: [30, 30, 36], auge: 1.18, iris: [46, 28, 20], pupille: .74, ring: [24, 24, 30],
-    achse: [[-9.8, 10.0, 2.0, 2.6, 2.4], [-7.7, 11.1, 4.4, 5.1, 4.8], [-4.9, 12.4, 6.8, 7.5, 7.1], [-1.7, 13.9, 8.6, 9.0, 8.7], [1.6, 15.5, 9.3, 9.6, 9.3], [4.6, 17.4, 9.0, 9.2, 9.1], [7.0, 19.7, 8.0, 8.3, 8.3], [9.0, 22.0, 6.8, 7.1, 7.1]], bug: [6.6, 18.6],
+    kopf: 1.9, kopfmitte: [9.4, 24.6], kopfhoch: 1.02, kopfbreit: 1.05, ringbreit: .32, kopfweit: [6, 4], kehle: 1, aufrecht: 8, augenort: [7.6, 32.85], feder: 1.2, lippe: [30, 30, 36], auge: 1.18, iris: [46, 28, 20], pupille: .74, ring: [24, 24, 30],
+    achse: [[-9.8, 10.0, 2.0, 2.6, 2.4], [-7.7, 11.1, 4.4, 5.1, 4.8], [-4.9, 12.4, 6.8, 7.5, 7.1], [-1.7, 13.9, 8.6, 9.0, 8.7], [1.6, 15.5, 9.3, 9.6, 9.3], [4.3, 17.4, 9.1, 9.7, 9.1], [6.2, 19.7, 8.5, 8.8, 8.4], [7.7, 22.0, 7.6, 7.0, 7.2]], bug: [6.6, 18.6],
     sk: { HUEFTE: [.4, 11.6], KNIE: [2.4, 8.2, 3.6], FERSE: [-1.8, 5.6, 3.0] },
-    schnabelform: { lang: 2.5, hoch: .6, tief: .46, dick: .48, first: 1.9, kinn: 1.5, haken: .05 }, horn: [32, 33, 40], spitz: [58, 60, 70], borsten: .55,
+    schnabelform: { lang: 2.6, hoch: .66, tief: .46, dick: .48, first: 1.9, kinn: 1.5, haken: .05 }, horn: [32, 33, 40], spitz: [58, 60, 70], borsten: .55,
     flbreit: 1.6, spann: 42, hand: .8, schwanz: 18.5, schwanzbreit: 1.55, stufe: -.09, beinfarbe: [86, 100, 122], lauf: .34,
     vh: { lied: "meise", flink: 3, picken_ast: 1, bogenflug: .7, fluegelzucken: .5 } }, kleid),
   glsl: GLSL };

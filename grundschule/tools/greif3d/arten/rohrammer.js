@@ -12,28 +12,30 @@ const zug = (P, x, y) => { let d = 9; for (let i = 1; i < P.length; i++) { const
 const lauf = (P, x) => { if (x >= P[0][0]) return P[0][1]; for (let i = 1; i < P.length; i++) if (x >= P[i][0]) return mi(P[i][1], P[i - 1][1], (x - P[i][0]) / (P[i - 1][0] - P[i][0])); return P[P.length - 1][1]; };
 /* x, y vom Auge aus im Kopfmaß, q Abstand von der Mitte */
 function maennchen({ x, y, z, r, q }) {
+  y = y < -.95 ? y - .4 : y < 0 ? y * 1.42 : y; /* Auge sitzt tief: die Zeichnung unter dem Auge bleibt am Schnabel */
   const n = (r - .5) * .3, kurz = { breit: .23, heb: .1 }, schwarz = () => feder(V.mi(SCHW, [46, 40, 36], z * z), kurz);
+  /* Latz von vorn ein Dreieck, nach unten breiter */
+  const latz = lauf([[-1.8, .7], [-3.0, 1.0], [-4.2, 1.7], [-5.4, 2.5], [-6.2, 2.7]], y);
+  if (y < -1.7 && y > -6.3 + (r - .5) * 1.4 && x > -2.6 && q < latz + (r - .5) * .35) return feder(V.mi(SCHW, [52, 46, 42], z * z), { breit: .25, kehle: auf(-2.2, -3, y), heb: .12 });
   /* Bartstreif vom Schnabelwinkel nach hinten unten, läuft ins Halsband */
-  const bart = zug([[1.2, -1.6], [-.4, -2.25], [-2.2, -2.85], [-3.7, -2.9]], x, y) + n * .4, halsband = x > -5.3 + n + .15 * y && x < -3.6 + n - .35 * Math.min(0, y + 1) && y < 1.2 && y > -3.9;
-  if (bart < auf(1.0, -2.5, x) * .28 + .24 || halsband) return feder(V.mi(WEISS, [222, 220, 214], z), { ...kurz, breit: .26 });
-  /* Latz: vom Kinn breiter auf die Brust, unten fleckig */
-  const latz = lauf([[-2.0, 2.4], [-3.4, 1.5], [-4.6, 1.8], [-5.8, 1.3], [-6.6, .2]], y);
-  if (y < -1.4 && x > -2.6 && q < latz + (r - .5) * (y < -4.6 ? 1.6 : .5)) return feder(V.mi(SCHW, [52, 46, 42], z * z), { breit: .25, kehle: auf(-2.2, -3, y), heb: .12 });
-  if (y > lauf([[1.5, -1.25], [-.4, -1.9], [-2.4, -2.5], [-3.8, -2.3]], x) + n * .4 && x > -4.6 + n) return schwarz();
+  const bart = zug([[.5, -1.95], [-.4, -2.3], [-2.2, -2.85], [-3.7, -2.9]], x, y) + n * .4, halsband = x > -5.3 + n + .15 * y && x < -3.6 + n - .35 * Math.min(0, y + 1) && y < 1.2 && y > -3.9;
+  if (bart < auf(1.0, -2.5, x) * .28 + .24 && x < .6 || halsband) return feder(V.mi(WEISS, [222, 220, 214], z), { ...kurz, breit: .26 });
+  if (y > lauf([[1.5, -2.15], [-.4, -2.1], [-2.4, -2.5], [-3.8, -2.3]], x) + n * .4 && x > -4.6 + n) return schwarz();
   if (x < -5.0 + n && y > -3.6) return strich(V.mi(BRAUN2, GRAU, .3), DUNKEL, .9, { breit: .28 });
   const c = V.mi(WEISS, [214, 212, 206], auf(-3.5, -6, y) * .5 + z * .4);
   if (y < -3.8 && q > 2.3 && rausch(q * 2.3 + 4, y * .6, 7) > .6) return strich(c, [92, 74, 60], 1.4, { breit: .26 });
   return feder(c, { ...kurz, breit: .26, kehle: auf(-2.2, -3, y) });
 }
 function weibchen({ x, y, z, r, q }) {
+  y = y < -.95 ? y - .4 : y < 0 ? y * 1.42 : y; /* Auge sitzt tief: die Zeichnung unter dem Auge bleibt am Schnabel */
   const n = (r - .5) * .34, kurz = { breit: .23, heb: .1 };
   if (x < -4.3 + n + .2 * y && (y > -2.6 || q < 2.6)) return strich(V.mi(BRAUN2, GRAU, .4), DUNKEL, 1.0, { breit: .28 });
   if (y < -3.6 - .1 * x) { const c = V.mi(CREME, [232, 222, 200], auf(-4, -7, y)); return rausch(q * 2.3 + 4, y * .6, 7) > .52 && q > .9 ? strich(c, [106, 74, 46], 1.3, { breit: .26, kehle: auf(-2.6, -3.6, y) }) : feder(c, { ...kurz, breit: .26, kehle: auf(-2.2, -3, y) }); }
   /* Überaugenstreif, Bartstreif und Bartstrich */
   const ueber = zug([[1.3, .55], [0, .95], [-1.6, .95], [-3.8, .35]], x, y) + n * .4, unter = zug([[1.1, -1.75], [-.6, -2.3], [-2.4, -2.55], [-3.8, -1.9]], x, y) + n * .4, bart = zug([[.9, -2.35], [-.3, -3.2], [-1.6, -3.85]], x, y) + n * .5;
-  if (bart < .42) return feder(V.mi([62, 42, 28], BRAUN, .15), kurz);
+  if (bart < .42) return feder([54, 36, 24], kurz);
   if (ueber < .42 || unter < .36) return feder(V.mi(CREME, [236, 220, 186], z), kurz);
-  if (y > 1.1 && x < 1.6) { const mitte = q < .5; return strich(mitte ? V.mi(BRAUN2, CREME, .35) : V.mi([160, 100, 54], [178, 122, 72], z), DUNKEL, mitte ? 2.0 : 1.5, { breit: .22, heb: .1 }); }
+  if (y > 1.1 && x < 1.6) { const bahn = Math.abs(q * 1.2 - Math.round(q * 1.2)) < .24; return strich(V.mi([164, 106, 60], [186, 132, 80], z), DUNKEL, bahn ? 1.0 : 2.6, { breit: .22, heb: .1 }); }
   if (y < -1.45) return feder(V.mi([232, 218, 190], CREME, z), { ...kurz, kehle: auf(-2.2, -3, y) });
   const rahmen = Math.min(zug([[-.6, -.05], [-2.2, -.25], [-3.9, -.15]], x, y), zug([[-3.9, -.15], [-3.3, -1.55], [-1.6, -1.85], [.4, -1.35]], x, y)) + n * .4;
   if (rahmen < .28) return feder([76, 52, 32], kurz);
@@ -69,10 +71,11 @@ const GLSL = vogel.fluegel({
 }, { bauch: art([.55, .53, .48], [.55, .45, .3]) });
 return { name: "Rohrammer", laenge_cm: 15, spannweite_cm: 23, mcm: 1.0667,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 43,
-    kopf: 1.32, kopfmitte: [13.0, 23.9], kopfhoch: .92, aufrecht: 6, auge: .96, augenort: [7.85, 33.35], iris: [48, 28, 16], pupille: .7, ring: art([92, 72, 58], [190, 158, 112]),
-    achse: [[-10.0, 9.8, 1.6, 2.0, 1.9], [-7.6, 10.8, 3.5, 4.1, 3.9], [-4.6, 11.9, 5.5, 6.2, 5.8], [-1.2, 13.2, 6.9, 7.6, 7.1], [2.2, 14.7, 7.5, 8.1, 7.7], [5.4, 16.5, 7.2, 7.6, 7.4], [8.1, 18.7, 6.2, 6.4, 6.3], [10.4, 21.2, 5.0, 5.2, 5.1]], bug: [7.3, 17.5], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.1], FERSE: [-1.8, 5.5, 2.5], FUSS: [1.2, .5, 2.5] },
+    kopf: 1.34, kopfmitte: [12.0, 24.0], kopfhoch: .96, kopfbreit: 1.1, kehle: 1, kopfweit: [6, 4], ringbreit: .4, aufrecht: 6, auge: .96, augenort: [7.85, 33.0], iris: [48, 28, 16], pupille: .7, ring: art([92, 72, 58], [190, 158, 112]),
+    achse: [[-10.0, 9.8, 1.6, 2.0, 1.9], [-7.6, 10.8, 3.5, 4.1, 3.9], [-4.6, 11.9, 5.5, 6.2, 5.8], [-1.2, 13.2, 6.9, 7.6, 7.1], [2.2, 14.7, 7.5, 8.1, 7.7], [5.4, 16.5, 7.2, 7.6, 7.4], [8.1, 18.7, 6.6, 6.2, 6.3], [10.2, 21.2, 5.6, 4.9, 5.1]], bug: [7.3, 17.5], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.1], FERSE: [-1.8, 5.5, 2.5], FUSS: [1.2, .5, 2.5] },
     schnabelform: { lang: 2.8, hoch: .9, tief: .9, dick: .8, first: 1.7, kinn: 1.3, haken: .0 }, horn: art([66, 60, 60], [112, 98, 92]), spitz: art([34, 30, 30], [62, 52, 48]), lippe: art([60, 50, 48], [110, 88, 76]), borsten: .5,
     flbreit: 1.27, spann: 43, hand: .84, schwanz: 25, schwanzbreit: 1.42, stufe: -.12, beinfarbe: [112, 80, 62], lauf: .3,
+    ansichten: { seite: [0, 3, [-5, 17, 0], 30, {}], links: [180, 3, [-5, 17, 0], 30, {}], schraeg: [38, 6, [-4.5, 17, 0], 29, { kd: -.2 }] },
     vh: { lied: "ammer", bogenflug: .7, flink: 2.5 }, gewichte: { singen: 1.8 } }, kleid),
   glsl: GLSL };
 };

@@ -8,9 +8,9 @@ const w = kleid === "w", wi = kleid === "winter", WEISS = [236, 233, 226], SCHW 
 const KAPPE = w ? [112, 104, 86] : wi ? [112, 108, 104] : [96, 110, 126], KAPPE2 = w ? [124, 114, 94] : wi ? [132, 122, 108] : [112, 126, 142], GESICHT = w ? [146, 132, 110] : wi ? [162, 112, 80] : [168, 98, 68], GESICHT2 = w ? [158, 144, 122] : wi ? [174, 126, 92] : [180, 112, 82], BRUST = w ? [166, 152, 132] : wi ? [176, 132, 108] : [178, 118, 96], BRUST2 = w ? [178, 166, 148] : wi ? [188, 148, 124] : [190, 134, 112], BAUCH = w ? [222, 218, 208] : wi ? [218, 204, 188] : [214, 192, 178], RUECK = w ? [116, 100, 76] : wi ? [122, 92, 64] : [116, 80, 58], RUECK2 = w ? [126, 110, 86] : wi ? [138, 108, 76] : [128, 90, 66];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .95, breit: .28, heb: .14, ...extra });
 /* x, y vom Auge aus im Kopfmaß */
-function kopffarbe({ x, y, z, r }) {
+function kopffarbe({ x, y, z, r, q }) {
   const n = (r - .5) * .4, kurz = { breit: .24, heb: .1 };
-  if (!w && x > 1.6 + n * .4 && y > -.4 && y < 1.25) return feder(wi ? V.mi([66, 52, 42], [96, 78, 60], z) : V.mi([30, 28, 30], [44, 40, 40], z), kurz);
+  if (!w && x > 2.0 + n * .4 - .3 * auf(.4, 1.1, y) && y > -.1 && y < 1.3 && q < 1.35 + n) return feder(wi ? V.mi([66, 52, 42], [96, 78, 60], z) : V.mi([30, 28, 30], [44, 40, 40], z), kurz);
   /* Weibchen: heller Überaugenstreif, dunkler Streif darüber und hinter dem Auge, heller Nackenfleck */
   if (w) { if (x < 1.4 && Math.hypot((x + .7) / 2.6, (y - 1.05 + .06 * x * x) / .42) + n < 1) return feder(V.mi([180, 166, 140], [190, 178, 154], z), kurz);
     if (x < 1.8 && x > -4.6 && Math.abs(y - 2.15 + .07 * (x + .5) ** 2) < .5 + n) return feder(V.mi([84, 72, 56], [98, 84, 66], z), kurz);
@@ -38,9 +38,9 @@ const GLSL = vogel.fluegel({
 }, { bauch: w ? [.42, .38, .32] : [.45, .33, .27] });
 return { name: "Buchfink", laenge_cm: 15.5, spannweite_cm: 27, mcm: 1.0323,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 2,
-    kopf: 1.38, kopfmitte: [13.2, 24.4], aufrecht: 6, auge: 1.0, augenort: [7.8, 33.3], iris: [46, 30, 22], pupille: .7, ring: w ? [150, 136, 116] : wi ? [140, 108, 82] : [88, 58, 44],
-    achse: [[-10.0, 9.7, 1.6, 2.0, 1.9], [-7.6, 10.7, 3.5, 4.2, 3.9], [-4.6, 11.9, 5.5, 6.3, 5.8], [-1.2, 13.2, 7.0, 7.6, 7.2], [2.2, 14.7, 7.6, 8.1, 7.8], [5.4, 16.6, 7.3, 7.6, 7.5], [8.2, 18.9, 6.3, 6.4, 6.4], [10.6, 21.5, 5.2, 5.3, 5.3]], bug: [7.4, 17.6], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
-    schnabelform: { lang: 3.7, hoch: 1.15, tief: .95, dick: .95, first: 1.5, kinn: 1.35, haken: .05 }, horn: w ? [160, 134, 120] : wi ? [178, 146, 128] : [104, 118, 136], spitz: w ? [92, 78, 70] : wi ? [90, 72, 64] : [52, 58, 70], lippe: w ? [128, 104, 92] : wi ? [132, 104, 92] : [84, 72, 74], borsten: .7,
+    kopf: 1.44, kopfmitte: [12.0, 24.3], kopfhoch: .92, kopfbreit: 1.07, kehle: .85, kopfweit: [6, 4], ringbreit: .58, aufrecht: 6, auge: 1.0, augenort: [7.75, 32.95], iris: [46, 30, 22], pupille: .7, ring: w ? [150, 136, 116] : wi ? [140, 108, 82] : [88, 58, 44],
+    achse: [[-10.0, 9.7, 1.6, 2.0, 1.9], [-7.6, 10.7, 3.5, 4.2, 3.9], [-4.6, 11.9, 5.5, 6.3, 5.8], [-1.2, 13.2, 7.0, 7.6, 7.2], [2.2, 14.7, 7.6, 8.1, 7.8], [5.4, 16.6, 7.3, 7.6, 7.5], [8.0, 18.9, 7.0, 6.4, 6.4], [9.8, 21.5, 6.3, 5.3, 5.4]], bug: [7.4, 17.6], sk: { HUEFTE: [.4, 11.0], KNIE: [2.2, 8.0, 3.2], FERSE: [-1.8, 5.5, 2.6], FUSS: [1.2, .5, 2.6] },
+    schnabelform: { lang: 3.8, hoch: 1.22, tief: 1.02, dick: .93, first: 1.9, kinn: 1.3, haken: .05 }, horn: w ? [160, 134, 120] : wi ? [178, 146, 128] : [104, 118, 136], spitz: w ? [92, 78, 70] : wi ? [90, 72, 64] : [52, 58, 70], lippe: w ? [128, 104, 92] : wi ? [132, 104, 92] : [84, 72, 74], borsten: .7,
     flbreit: 1.28, spann: 47, hand: .9, schwanz: 23, schwanzbreit: 1.5, stufe: -.10, beinfarbe: [126, 96, 86], lauf: .32,
     vh: { lied: "fink", laufen: .5, bogenflug: 1, flink: 2.4 } }, kleid),
   glsl: GLSL };

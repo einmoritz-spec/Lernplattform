@@ -23,10 +23,10 @@ const GLSL = vogel.fluegel({
   schwanz: { alle: { c: [76, 70, 48], kante: [138, 138, 66], kantebreit: .26 } }, schwanzunter: { c: [150, 146, 116] }
 }, { bauch: [.44, .40, .28] });
 const art = vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: abw.saat + (w ? 1 : 0),
-    kopf: 1.82, kopfmitte: [10.4, 24.2], kopfhoch: 1.02, aufrecht: 6, augenort: [7.85, 33.15], auge: 1.28, iris: [34, 22, 16], pupille: .82, ring: abw.ring, feder: 1.3,
-    achse: [[-10.2, 10.3, 1.9, 2.4, 2.3], [-8.0, 11.3, 4.2, 5.0, 4.6], [-5.1, 12.5, 6.7, 7.5, 7.1], [-1.8, 13.8, 8.5, 9.1, 8.7], [1.6, 15.4, 9.3, 9.7, 9.4], [4.5, 17.2, 9.0, 9.3, 9.1], [6.8, 19.3, 7.9, 8.2, 8.2], [8.6, 21.6, 6.6, 6.9, 6.9]], bug: [6.5, 18.4],
+    kopf: 1.8, kopfmitte: [9.0, 23.8], kopfhoch: .9, kopfbreit: 1.08, kehle: .8, kopfweit: [6, 4], winkel: 9.5, ringbreit: .34, aufrecht: 6, augenort: [7.8, 33.0], auge: 1.2, iris: [34, 22, 16], pupille: .82, ring: abw.ring, feder: 1.3,
+    achse: [[-10.2, 10.3, 1.9, 2.4, 2.3], [-8.0, 11.3, 4.2, 5.0, 4.6], [-5.1, 12.5, 6.7, 7.5, 7.1], [-1.8, 13.8, 8.5, 9.1, 8.7], [1.6, 15.4, 9.3, 9.7, 9.4], [4.2, 17.2, 9.3, 9.6, 9.2], [6.0, 19.3, 8.7, 8.4, 8.4], [7.2, 21.5, 7.7, 6.9, 7.3]], bug: [6.5, 18.4],
     sk: { HUEFTE: [.4, 11.4], KNIE: [2.4, 8.0, 3.2], FERSE: [-1.6, 5.2, 2.7], FUSS: [1.2, .5, 2.8] },
-    schnabelform: { lang: 2.7, hoch: .5, tief: .38, dick: .4, first: 2.2, kinn: 1.3, haken: .08 }, horn: [34, 32, 30], spitz: [24, 22, 22], lippe: [92, 78, 58], borsten: .7,
+    schnabelform: { lang: 3.0, hoch: .46, tief: .36, dick: .38, first: 2.2, kinn: 1.3, haken: .08 }, horn: [34, 32, 30], spitz: [24, 22, 22], lippe: [92, 78, 58], borsten: .7,
     flbreit: 1.6, spann: 42, hand: .82, schwanz: 17.5, schwanzbreit: 1.45, stufe: -.14, beinfarbe: [134, 100, 66], lauf: .27, fuss: 1.05,
     vh: { lied: "fein", singen: { offen: .25 }, flink: 3, picken_ast: 1.6, bogenflug: .6, fluegelzucken: 1.5, schlag: 14 } }, kleid);
 return { name: abw.name, laenge_cm: 9, spannweite_cm: 14, mcm: 1.7778,
@@ -37,7 +37,7 @@ return { name: abw.name, laenge_cm: 9, spannweite_cm: 14, mcm: 1.7778,
 function kopffarbe({ x, y, z, r, q, w, F }) {
   const n = (r - .5) * .3, kurz = { breit: .22, heb: .1 };
   const h = y - .08 * x + n * .6;
-  if (h > 1.55 && x > -3.6 + n && x < 2.3) {
+  if (h > 1.65 && x > -3.6 + n && x < 2.3 && (q < 1.45 + n * .6 || h > 1.95)) {
     if (q < 1.45 + n * .6) return feder(!w && q < .6 + n * .4 && x < .6 ? V.mi([244, 118, 20], [250, 140, 24], z) : V.mi([250, 204, 22], [252, 222, 50], z), { ...kurz, heb: .3 });
     return feder(V.mi(SCHW, [44, 42, 28], z), { ...kurz, breit: .25 });
   }

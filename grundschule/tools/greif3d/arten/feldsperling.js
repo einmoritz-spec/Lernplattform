@@ -3,7 +3,7 @@
 "use strict";
 const { mi, auf, V } = require("../rechnen.js"), vogel = require("./_singvogel.js");
 module.exports = kleid => {
-const SCHW = [32, 28, 29], KA = [112, 54, 36], KA2 = [128, 66, 44], WANGE = [214, 212, 204], BRUST = [178, 162, 138], BAUCH = [198, 184, 162], FLANKE = [162, 128, 94];
+const SCHW = [32, 28, 29], KA = [112, 54, 36], KA2 = [128, 66, 44], WANGE = [214, 212, 204], BRUST = [182, 158, 128], BAUCH = [200, 178, 148], FLANKE = [166, 124, 84];
 const RUECK = [146, 98, 58], RUECK2 = [164, 118, 74], SAUM = [190, 150, 102], MITTE = [36, 27, 24];
 const feder = (c, extra = {}) => ({ c, typ: 0, randb: 0, rand: c, franse: .95, breit: .28, heb: .14, ...extra });
 /* x, y vom Auge aus im Kopfmaß, q Abstand von der Mitte */
@@ -13,12 +13,14 @@ function kopffarbe({ x, y, z, r, q }) {
   /* kleiner Latz: am Kinn schmal, endet auf der Kehle */
   const bx = x - (.95 + .24 * y); if (y < -.55 && y > -3.9 + n * 3 && bx > -.85 + n && q < 1.35 + n) return feder(y < -3.1 && z > .5 ? BRUST : V.mi(SCHW, [52, 44, 42], z), { ...kurz, kehle });
   /* Zügel und schmaler Streif durchs Auge */
-  if (x > -.55 && y > -.65 - .12 * x + n * .3 && y < .68 - .02 * x + n * .3) return feder(SCHW, kurz);
+  if (x > -.35 && y > -.65 - .12 * x + n * .3 && y < (x > .7 ? .66 : .4) + n * .3) return feder(SCHW, kurz);
   /* schwarzer Wangenfleck */
-  if (Math.hypot((x + 1.85) / 1.05, (y + 1.45) / .85) < 1 + n) return feder(V.mi(SCHW, [54, 46, 44], z), kurz);
+  if (Math.hypot((x + 1.9) / 1.2, (y + 1.6) / .8) < 1 + n) return feder(V.mi(SCHW, [54, 46, 44], z), kurz);
   /* Kappe bis knapp über das Auge, hinten tief in den Nacken */
-  const kante = .48 + .12 * auf(.2, 1.4, x) - 1.9 * auf(-3.0, -4.8, x);
+  const kante = .42 + .2 * auf(.2, 1.4, x) - 1.9 * auf(-3.0, -4.8, x);
   if (y > kante + n) return feder(V.mi(KA, KA2, z), kurz);
+  /* Halsband zieht in den Nacken */
+  if (x < -3.6 && x > -5.8 && y < -.5 + n * 2 && y > -2.3 + n * 2 && q > .9) return weiss();
   if (x < -4.1 + n * 2 && y < -1.6 && y > -5 && q < 3.4 || x < -5.2 && y > -5) return feder(V.mi(RUECK, RUECK2, z), { typ: 1, mc: MITTE, w: 1.3, rand: SAUM, randb: .1, franse: .7, breit: .34 });
   /* weiße Wange und Halsband */
   if (y > -3.5 + .25 * x + n * 2 || x < -2.9 && y > -3.4 + n) return weiss();
@@ -44,9 +46,9 @@ const GLSL = vogel.fluegel({
 }, { bauch: [.40, .36, .32] });
 return { name: "Feldsperling", laenge_cm: 13.5, spannweite_cm: 21, mcm: 1.1852,
   ...vogel({ kopffarbe, ruecken, unten, hose, steiss, buerzel, borste, saat: 12,
-    kopf: 1.5, kopfmitte: [12.2, 25.3], aufrecht: 7, auge: .98, augenort: [7.8, 33.3], iris: [58, 34, 22], pupille: .68, ring: [58, 44, 38],
-    achse: [[-9.8, 10.0, 1.8, 2.2, 2.1], [-7.4, 11.0, 3.9, 4.6, 4.3], [-4.4, 12.2, 6.0, 6.8, 6.3], [-1.0, 13.5, 7.6, 8.2, 7.8], [2.4, 15.1, 8.3, 8.6, 8.4], [5.5, 17.0, 8.0, 8.1, 8.1], [8.0, 19.4, 7.1, 7.0, 7.1], [10.1, 22.2, 6.0, 5.9, 6.0]], bug: [7.0, 18.2], sk: { HUEFTE: [.4, 11.2], KNIE: [2.2, 8.0, 3.4], FERSE: [-1.8, 5.4, 2.8], FUSS: [1.2, .5, 2.8] },
-    schnabelform: { lang: 3.1, hoch: 1.25, tief: 1.05, dick: 1.05, first: 1.45, kinn: 1.3, haken: .12 }, horn: [40, 37, 40], spitz: [22, 21, 24], lippe: [66, 54, 50], borsten: .6,
+    kopf: 1.52, kopfmitte: [11.1, 25.3], kehle: 1, kopfbreit: 1.14, kopfhoch: .97, aufrecht: 7, auge: .98, augenort: [7.8, 33.0], ringbreit: .42, iris: [100, 52, 28], pupille: .62, ring: [126, 100, 84],
+    achse: [[-9.8, 10.0, 1.8, 2.2, 2.1], [-7.4, 11.0, 3.9, 4.6, 4.3], [-4.4, 12.2, 6.0, 6.8, 6.3], [-1.0, 13.5, 7.6, 8.2, 7.8], [2.4, 15.1, 8.3, 8.6, 8.4], [5.5, 17.0, 8.0, 8.1, 8.1], [8.0, 19.4, 7.8, 7.0, 7.4], [10.1, 22.2, 6.9, 5.9, 6.5]], bug: [7.0, 18.2], sk: { HUEFTE: [.4, 11.2], KNIE: [2.2, 8.0, 3.4], FERSE: [-1.8, 5.4, 2.8], FUSS: [1.2, .5, 2.8] },
+    schnabelform: { lang: 3.4, hoch: 1.45, tief: 1.22, dick: 1.18, first: 1.45, kinn: 1.3, haken: .12 }, horn: [40, 37, 40], spitz: [22, 21, 24], lippe: [66, 54, 50], borsten: .6,
     flbreit: 1.36, spann: 44, hand: .86, schwanz: 20.5, schwanzbreit: 1.55, stufe: -.09, beinfarbe: [146, 110, 94], lauf: .33,
     vh: { lied: "schwatz", bogenflug: .5, flink: 2.6, picken_ast: .3 } }, kleid),
   glsl: GLSL };
