@@ -10,4 +10,6 @@ Eigenständig gebaut, ohne den Baukasten in `tools/vogel3d`. Maße in cm.
 - Zeichnen: `js/bussard3d.js`, Verhalten: `js/bussard3d-leben.js`, Anschluss an Nahansicht, Vogelschau und Sammlung: `js/bussard3d-app.js`.
 - Ansehen: `node zeigen.js bild.png [Ansichten]`, Film: `node film.js film.mp4 [Szenen]`, zum Drehen: `vorschau.html`.
 - `maeusebussard.v3d` bleibt für ältere Fassungen der App liegen.
+- Vergleich mit Fotos: `python3 fotos.py`, Prüftafel: `node zeigen.js bild.png rundum`.
+- **Neues Modell bauen:** Vorgehen, Maße und Fehlerliste in `NEUES_MODELL.md`.
 - Test: `node grundschule/tools/test/bussard_test.js`.
