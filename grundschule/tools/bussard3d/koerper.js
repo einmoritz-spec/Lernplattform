@@ -5,7 +5,7 @@ const { klemm, mi, auf, V, kurve } = require("./rechnen.js");
 const ACHSE = [[-12.4, 11.9, 1.5, 2.8, 2.2], [-10, 13.4, 2.8, 4.5, 3.6], [-7, 15.3, 4.3, 6.0, 4.9], [-3.6, 17.7, 5.6, 6.8, 6.0], [0, 20.7, 6.8, 6.9, 6.7], [2.9, 24, 7.0, 6.5, 6.5], [4.7, 27.4, 6.1, 4.9, 5.4], [5.6, 30.2, 5.0, 3.9, 4.4], [6.2, 32.4, 3.8, 3.4, 3.6]];
 const N = 90, S = [...Array(N + 1)].map((_, i) => { const u = i / N * (ACHSE.length - 1), a = kurve(ACHSE, u), b = kurve(ACHSE, Math.min(ACHSE.length - 1, u + .01)), c = kurve(ACHSE, Math.max(0, u - .01)), t = V.e([b[0] - c[0], b[1] - c[1], 0]); return { u, c: a, t, n: [-t[1], t[0], 0] }; });
 /* Gelenke. HALS: Hals von A (Rumpf) bis H (Schädel), in js/bussard3d.js als Bogen nachgerechnet */
-const SK = { HUEFTE: [-2.2, 15.4], KNIE: [-.6, 13.6, 4.5], FERSE: [-4.1, 6.7, 3.9], FUSS: [-.4, .75, 3.5], HALS_A: [2.9, 24], HALS_TA: [.50, .866], HALS_H: [6, 31.6], HALS_TH: [.28, .96], SCHWANZ: [-11.6, 12.3], KIEFER: [9.6, 32.2], SCHNABEL: [12.6, 30.2] };
+const SK = { HUEFTE: [-2.2, 15.4], KNIE: [-.6, 13.6, 4.5], FERSE: [-4.1, 6.7, 3.9], FUSS: [-.4, .75, 3.5], HALS_A: [2.9, 24], HALS_TA: [.50, .866], HALS_H: [6, 31.6], HALS_TH: [.28, .96], SCHWANZ: [-11.6, 12.3], KIEFER: [8.1, 32.15], SCHNABEL: [12.6, 30.2], ACHSE: ACHSE.map(a => a.slice(0, 2)) };
 const kugel = (p, m, r, w = 0) => { const x = p[0] - m[0], y = p[1] - m[1], c = Math.cos(w), s = Math.sin(w), q = [x * c + y * s, -x * s + y * c, p[2] - m[2]], a = Math.hypot(q[0] / r[0], q[1] / r[1], q[2] / r[2]), b = Math.hypot(q[0] / r[0] ** 2, q[1] / r[1] ** 2, q[2] / r[2] ** 2); return b < 1e-6 ? -Math.min(...r) : a * (a - 1) / b; };
 const kegel = (p, a, b, r0, r1) => { const ab = V.p(b, a, -1), q = V.p(p, a, -1), t = klemm(V.k(q, ab) / V.k(ab, ab)); return [V.l(V.p(q, ab, -t)) - mi(r0, r1, t), t]; };
 const weich = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
@@ -29,7 +29,7 @@ function knochen(p) {
   if (p[1] < 21 || p[0] < -5) return p[0] < -10.5 ? [0, 10, auf(-10.5, -12.6, p[0])] : [0, 0, 0];
   let b = 0, d = 1e9; for (let i = -12; i <= 60; i++) { const t = i / 48, c = t < 0 ? V.p([...SK.HALS_A, 0], [...SK.HALS_TA, 0], t * 9) : t > 1 ? V.p([...SK.HALS_H, 0], [...SK.HALS_TH, 0], (t - 1) * 8) : bogen(t), e = Math.hypot(p[0] - c[0], p[1] - c[1]); if (e < d) { d = e; b = t; } }
   /* der Schädel selbst ist starr */ const starr = auf(.5, -.6, kopf(p)) * auf(30.2, 32.2, p[1] + .35 * (p[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k));
-  /* Kinn geht mit dem Unterschnabel auf */ if (k > 5.7 && p[0] > 8.2 && p[1] < spalt(p[0])) return [6, 7, auf(8.2, 10.4, p[0]) * auf(5.7, 6, k) * auf(29.6, 30.9, p[1]) * auf(0, .12, spalt(p[0]) - p[1])];
+  /* Kinn geht mit dem Unterschnabel auf */ if (k > 5.7 && p[0] > 8.0 && p[1] < spalt(p[0])) return [6, 7, auf(8.0, 8.9, p[0]) * auf(5.7, 6, k) * auf(29.6, 30.9, p[1]) * auf(0, .12, spalt(p[0]) - p[1])];
   return [i, i + 1, k - i];
 }
 module.exports = { SK, spalt, feld, normal, rumpf, kopf, bein, lage, knochen, bogen, KISTE };

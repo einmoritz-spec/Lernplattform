@@ -16,7 +16,7 @@ button[aria-pressed=true]{background:#4b3426;color:#fffaf0}button:focus-visible{
 <nav id="n"></nav>
 <script src="bussard3d.js"></script><script src="bussard3d-leben.js"></script><script src="buehne.js"></script>
 <script>{
-const T = [["Von selbst"], ["Umschauen", "schauen"], ["Peilen", "peilen"], ["Brust putzen", "putzen", "brust"], ["Schulter putzen", "putzen", "schulter"], ["Schütteln", "schuetteln"], ["Flügel strecken", "strecken", 1], ["Flügel öffnen", "haengen"], ["Rufen", "rufen"], ["Fliegen und landen", "fliegen"], ["Rütteln", "ruetteln"]];
+const T = [["Von selbst"], ["Umschauen", "schauen"], ["Peilen", "peilen"], ["Brust putzen", "putzen", "brust"], ["Schulter putzen", "putzen", "schulter"], ["Schütteln", "schuetteln"], ["Flügel strecken", "strecken", 1], ["Flügel öffnen", "haengen"], ["Rufen", "rufen"], ["Landen", "landen"], ["Fliegen und landen", "fliegen"], ["Rütteln", "ruetteln"]];
 const n = document.getElementById("n"), t = document.getElementById("t"), b = document.getElementById("b"), klemm = (x, a, z) => Math.min(z, Math.max(a, x));
 T.forEach(([name], i) => { const k = document.createElement("button"); k.textContent = name; k.id = "k" + i; k.setAttribute("aria-pressed", i === 0); n.append(k); });
 (async () => {
@@ -27,7 +27,7 @@ T.forEach(([name], i) => { const k = document.createElement("button"); k.textCon
   b.onpointerdown = e => { b.setPointerCapture(e.pointerId); F.set(e.pointerId, [e.clientX, e.clientY]); ab0 = 0; };
   b.onpointermove = e => { const p = F.get(e.pointerId); if (!p) return; const q = [e.clientX, e.clientY]; F.set(e.pointerId, q); if (F.size === 1) { S.blick[0] -= (q[0] - p[0]) * .45; S.blick[1] = klemm(S.blick[1] + (q[1] - p[1]) * .3, -50, 70); } else { const [x, y] = [...F.values()], l = Math.hypot(x[0] - y[0], x[1] - y[1]); if (ab0) nah = klemm(nah * ab0 / l, .28, 2.2); ab0 = l; } };
   b.onpointerup = b.onpointercancel = e => { F.delete(e.pointerId); ab0 = 0; }; b.onwheel = e => { e.preventDefault(); nah = klemm(nah * Math.exp(e.deltaY * .001), .28, 2.2); };
-  const druecke = i => { [...n.children].forEach((k, j) => k.setAttribute("aria-pressed", i === j)); if (i) { if (i > 4 && i !== 8) nah = Math.max(nah, i === 7 ? 1.4 : 1.1); A.L.tu(T[i][1], T[i][2]); } }; n.onclick = e => { const i = [...n.children].indexOf(e.target.closest("button")); if (i >= 0) druecke(i); };
+  const druecke = i => { [...n.children].forEach((k, j) => k.setAttribute("aria-pressed", i === j)); if (i) { if (i > 4 && i !== 8) nah = Math.max(nah, i === 7 ? 1.4 : 1.1); T[i][1] === "landen" ? A.L.versetze("anflug") : A.L.tu(T[i][1], T[i][2]); } }; n.onclick = e => { const i = [...n.children].indexOf(e.target.closest("button")); if (i >= 0) druecke(i); };
   t.textContent = "Drehen mit dem Finger, zum Zoomen zwei Finger"; let zuletzt = performance.now(), z = 0, schnitt = 16, k = 0;
   const lauf = jetzt => { const dt = klemm((jetzt - zuletzt) / 1000, 0, .1); zuletzt = jetzt; z += dt; A.bis(z);
     /* im Flug weiter weg, im Hochformat breiter; beim Heranzoomen wandert der Blick zum Kopf */
