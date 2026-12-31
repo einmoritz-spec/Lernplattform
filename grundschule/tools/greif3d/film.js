@@ -1,12 +1,12 @@
 /* Filme und Kontaktbögen einer Art mit Ast, Schatten und weichem Hintergrund.
      node film.js <id> --bogen <ordner> [szene ...] [--bilder 12] [--px 320] [--von s] [--bis s]   je Szene ein Kontaktbogen
      node film.js <id> <film.mp4> [szene ...] [--breite 1280] [--hoehe 720] [--behalten]            Bilder rechnen, dann mit ffmpeg zu H.264, 30 je Sekunde
-   Ohne Szenen: alle beim Bogen, die Liste FOLGE beim Film. DATEN=/ordner nimmt die Modelldatei von dort. NODE_PATH=$(npm root -g) für playwright. */
+   Ohne Szenen: alle beim Bogen (bei Singvögeln die Liste SING), die Liste FOLGE beim Film. DATEN=/ordner nimmt die Modelldatei von dort. NODE_PATH=$(npm root -g) für playwright. */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path"), os = require("os"), { spawnSync } = require("child_process"), { chromium } = require("playwright"), Art = require("./arten.js");
 const arg = process.argv.slice(2), nimm = (n, s) => { const i = arg.indexOf(n); return i < 0 ? s : arg.splice(i, 2)[1]; }, da = n => { const i = arg.indexOf(n); return i >= 0 && !!arg.splice(i, 1); };
 const bogen = nimm("--bogen"), N = +nimm("--bilder", 12), px = +nimm("--px", 320), von = nimm("--von"), bis = nimm("--bis"), breite = +nimm("--breite", 1280), hoehe = +nimm("--hoehe", 720), behalten = da("--behalten"), id = Art.kennung(arg), ziel = bogen ? null : arg.shift();
-/* tu: Tätigkeit und Zusatz · versetzt: mitten in den Flug · ab: Sekunden Vorlauf · d: Dauer · blick: Grad um, Grad von oben, Mitte zum Vogel, halbe Höhe · mit: Kamera folgt */
+/* platz: "boden", "laengs" oder "stamm" statt des Asts quer · wahl: weitere Optionen für Greif3dLeben.leben, etwa raum · tu: Tätigkeit und Zusatz · versetzt: mitten in den Flug · ab: Sekunden Vorlauf · d: Dauer · blick: Grad um, Grad von oben, Mitte zum Vogel, halbe Höhe · mit: Kamera folgt */
 const SITZ = [-3, 16.5, 0], SZENEN = {
   ruhen: { tu: ["ruhen"], d: 6, blick: [30, 4, SITZ, 24] }, schauen: { tu: ["schauen"], d: 9, blick: [40, 4, SITZ, 24] }, suchen: { tu: ["suchen"], d: 7, blick: [35, 2, SITZ, 24] }, peilen: { tu: ["peilen"], d: 4, blick: [25, 2, SITZ, 24] },
   putzbrust: { tu: ["putzen", "brust"], d: 7, blick: [40, 4, SITZ, 24] }, putzschulter: { tu: ["putzen", "schulter"], saat: 5, d: 7, blick: [70, 6, SITZ, 24] }, putzruecken: { tu: ["putzen", "ruecken"], saat: 5, d: 7, blick: [-20, 14, SITZ, 24] }, putzfluegel: { tu: ["putzen", "fluegel"], saat: 5, d: 7, blick: [115, 2, [0, 16.5, 0], 27] },
@@ -14,13 +14,20 @@ const SITZ = [-3, 16.5, 0], SZENEN = {
   haengen: { tu: ["haengen"], d: 8.5, blick: [80, 3, [0, 15, 0], 34] }, lockern: { tu: ["lockern"], d: 6, blick: [-35, 8, SITZ, 24] }, rufen: { tu: ["rufen"], d: 3.4, blick: [25, 0, [2, 26, 0], 12] }, schwanz: { tu: ["schwanz"], d: 2.6, blick: [-50, 10, SITZ, 26] },
   abflug: { tu: ["fliegen"], d: 1.9, blick: [28, 4, [0, 20, 0], 48], mit: 1 }, steigen: { tu: ["fliegen"], ab: 2.36, d: .72, blick: [35, -4, [0, 18, 0], 46], mit: 1 }, ruderseite: { tu: ["fliegen"], ab: 2.36, d: .37, blick: [4, 4, [0, 18, 0], 46], mit: 1 }, rudervorn: { tu: ["fliegen"], ab: 2.36, d: .37, blick: [84, 0, [0, 18, 0], 50], mit: 1 },
   segeln: { tu: ["kreisen"], ab: 14, d: 6, blick: [-125, -28, [0, 18, 0], 50], mit: 1 }, kreisen: { tu: ["kreisen"], ab: 4.8, d: 9, blick: [60, -30, [0, 18, 0], 52], mit: 1 }, ruetteln: { tu: ["ruetteln", { runden: 0 }], ab: 13.8, d: 1.3, blick: [215, 0, [0, 17, 0], 48], mit: 1 },
-  anflug: { versetzt: "anflug", d: 3.2, blick: [62, 2, [0, 16, 0], 52], mit: 1 }, landung: { versetzt: "anflug", ab: .75, d: 2.3, blick: [50, 5, [0, 17, 0], 50], mit: 1 }, landseite: { versetzt: "anflug", ab: .75, d: 2.3, blick: [8, 4, [0, 17, 0], 44], mit: 1 }
+  anflug: { versetzt: "anflug", d: 3.2, blick: [62, 2, [0, 16, 0], 52], mit: 1 }, landung: { versetzt: "anflug", ab: .75, d: 2.3, blick: [50, 5, [0, 17, 0], 50], mit: 1 }, landseite: { versetzt: "anflug", ab: .75, d: 2.3, blick: [8, 4, [0, 17, 0], 44], mit: 1 },
+  /* Singvögel (vh.satz "singvogel") */
+  singen: { tu: ["singen"], d: 3, blick: [35, 4, SITZ, 24] }, wetzen: { tu: ["wetzen"], d: 1.9, blick: [40, 4, SITZ, 26] }, knicksen: { tu: ["knicksen"], d: 1.2, blick: [15, 3, SITZ, 26] }, wippen: { tu: ["schwanzwippen"], d: 1.6, blick: [10, 3, SITZ, 26] }, pickast: { tu: ["picken"], d: 1.5, platz: "laengs", blick: [20, 6, SITZ, 28] },
+  huepfen: { tu: ["huepfen"], d: 1, platz: "boden", wahl: { raum: { x: [-26, 26], z: [-15, 15] } }, blick: [15, 8, [0, 14, 0], 34] }, huepfast: { tu: ["huepfen"], d: .8, platz: "laengs", wahl: { raum: { x: [-23, 23], z: [-2.7, 2.7] } }, blick: [15, 8, [0, 14, 0], 34] }, laufen: { tu: ["laufen"], d: 1.2, platz: "boden", wahl: { raum: { x: [-90, 90], z: [-20, 20] } }, blick: [10, 6, [0, 14, 0], 34], mit: 1 },
+  picken: { tu: ["picken"], d: 1.5, platz: "boden", blick: [20, 6, SITZ, 28] }, klettern: { tu: ["klettern"], d: 1.2, platz: "stamm", wahl: { raum: { x: [-23, 23], z: [-2.7, 2.7] } }, blick: [-15, 0, [0, 8, 0], 38], mit: 1 },
+  auf: { tu: ["fliegen"], d: .75, blick: [15, 4, [0, 17, 0], 46], mit: 1 }, bogenflug: { tu: ["fliegen"], ab: 1.1, d: .66, blick: [10, 4, [0, 17, 0], 46], mit: 1 }, ab: { versetzt: "anflug", ab: .1, d: 1.4, blick: [30, 4, [0, 17, 0], 46], mit: 1 }, abboden: { versetzt: "anflug", ab: .1, d: 1.2, platz: "boden", blick: [10, 6, [0, 17, 0], 46], mit: 1 }
 };
 const FOLGE = ["schauen", "peilen", "rufen", "putzschulter", "strecken", "schuetteln", "haengen", "abflug", "steigen", "kreisen", "ruetteln", "landung", "schauen"];
-const namen = arg.length ? arg : bogen ? Object.keys(SZENEN) : FOLGE; for (const n of namen) if (!SZENEN[n]) { console.error("Szene fehlt: " + n + "\nEs gibt: " + Object.keys(SZENEN).join(" ")); process.exit(1); }
+const KLEIN = ["singen", "wetzen", "knicksen", "wippen", "pickast", "huepfen", "huepfast", "laufen", "picken", "klettern", "auf", "bogenflug", "ab", "abboden"], SING = ["schauen", "singen", "rufen", "putzbrust", "putzruecken", "putzfluegel", "schuetteln", "strecken", "ruhen", ...KLEIN];
+let namen = arg.length ? arg : bogen ? Object.keys(SZENEN) : FOLGE; for (const n of namen) if (!SZENEN[n]) { console.error("Szene fehlt: " + n + "\nEs gibt: " + Object.keys(SZENEN).join(" ")); process.exit(1); }
 if (!bogen && !ziel) { console.error("Ziel fehlt: node film.js film.mp4"); process.exit(1); }
 
-const BIN = fs.readFileSync(Art.datei(id)), KOPF = JSON.parse(BIN.subarray(4, 4 + BIN.readUInt32LE(0))), weit = Math.max(1, KOPF.spannweite_cm / KOPF.g / 122); /* große Spannweite: Flugszenen weiter weg */ for (const S of Object.values(SZENEN)) if (S.mit) S.blick[3] *= weit;
+const BIN = fs.readFileSync(Art.datei(id)), KOPF = JSON.parse(BIN.subarray(4, 4 + BIN.readUInt32LE(0))), klein = KOPF.vh?.satz === "singvogel", weit = Math.max(1, KOPF.spannweite_cm / KOPF.g / 122); /* große Spannweite: Flugszenen weiter weg */ for (const S of Object.values(SZENEN)) if (S.mit) S.blick[3] *= weit;
+if (!arg.length) namen = klein ? [...new Set(SING)] : namen.filter(n => !KLEIN.includes(n));
 const { seite } = require("./buehne.js"); /* läuft im Browser */
 (async () => {
   const t0 = Date.now(), W = bogen ? px : breite, H = bogen ? px : hoehe, HTML = `<!doctype html><meta charset=utf8><body style="margin:0"><script src="/js/greif3d.js"></script><script src="/js/greif3d-leben.js"></script><script>${seite};window.bereit=(async()=>{const A=window.A=seite(${W},${H});await A.laden();return "ok"})()</script>`;

@@ -43,7 +43,7 @@ Blick +x, oben +y, rechte Seite +z, Boden y = 0. In der Modelldatei haben Orte h
 | `bein` | `farbe`, `kralle`, `knie`, `lauf` (Dicke), `sohle`, `zehen` [[Winkel, Länge]], `zehR`, `hinten`, `krallen`, `krallR`; `befiedert` null oder { bis Anteil des Laufs, reihen, rund, L, B, dick }, Farbe in `glsl.lauf` . Wahlweise in `befiedert`: `lang` (Längenfaktor), `hebt` (stärker abstehend, etwa 0 bis .4), beide Zahl oder Liste je Reihe, und `streu` (zufällige Längenstreuung, etwa .2) |
 | `form` | Rumpf im Flug: `schmal` (9 × [oben, unten, seitlich]), `beuge` (9), `knieFlug`, `laufFlug` |
 | `vh` | Verhalten, nur Abweichungen. Alle Schlüssel mit Grundwerten: `VH` in `js/greif3d-leben.js`, etwa `schlag`, `V`, `R`, `nick`, `flug.hub` (V-Haltung beim Segeln: erste Werte von `hub` und `hand`), `ruettel.anteil` (Turmfalke hoch), `dauerRuettel`, `rufen`, `putz`, `land` |
-| `haken` | bleibt `{}`. Eigene Funktionen (`flugform(A, regler)`, `taten(werkzeug)`) stehen als Satz in `SAETZE` in `js/greif3d-leben.js`, die Art wählt ihn mit `vh.satz` (bisher `falke`). Als Text im Modellkopf geht nicht, die Seite erlaubt kein `eval` |
+| `haken` | bleibt `{}`. Eigene Funktionen (`flugform(A, regler)`, `taten(werkzeug)`) stehen als Satz in `SAETZE` in `js/greif3d-leben.js`, die Art wählt ihn mit `vh.satz` (`falke`, `kraehe`, `singvogel`). Als Text im Modellkopf geht nicht, die Seite erlaubt kein `eval` |
 | `schatten` | `r`, `mitte` des Schattenausschnitts; die Spannweite berücksichtigt `form.js` selbst |
 | `kopfExtra` | weitere Felder im Modellkopf, sonst `{}` (nur der Bussard braucht `bussard: 1`) |
 | `ansichten` | eigene oder geänderte Ansichten für `zeigen.js`: { name: [Blick um, von oben, Mitte, halbe Höhe, Haltung] }, etwa `fkopfs`, wenn der Kopf im Flug woanders sitzt . Die Flughaltung der Standbilder folgt sonst `vh.nick`, `vh.flug.kopf` und `vh.flugfuss` |
@@ -120,3 +120,34 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - Zusammenhängende Felder (Schulterfleck der Elster) als eigene dichte Federlage bauen.
 - Verhalten: `vh.satz: "kraehe"` (Rufen mit Verbeugung, Picken nur am Boden, Schnabelwetzen nur auf dem Ast), `vh.schwanzwippen` (Häufigkeit) für Elster und Häher.
 - Ob eine Art in der Vogelschau am Boden steht, sagt `BODEN` in `js/vogelschau.js`, für die Sammlung `BODEN` in `tools/portraet/arten.js`.
+
+## Singvögel, Verhalten
+
+`vh.satz: "singvogel"` in der Art-Datei, mehr braucht es nicht. Der Satz bringt eigene Grundwerte mit (`SAETZE.singvogel.grund` in `js/greif3d-leben.js`), `vh` der Art nennt nur Abweichungen und hat Vorrang. Tätigkeiten: schauen, ruhen, singen, rufen, huepfen oder laufen, picken (Boden), wetzen (Ast), putzen, schuetteln, strecken, bein, lockern, dazu nach Schalter picken auf dem Ast, knicksen, schwanzwippen, klettern. Häufigkeit und Abschalten über `app.wesen.gewichte`.
+
+| Schalter in `vh` | Wirkung |
+|---|---|
+| `lied` | Strophe: `triller strophe floete meise zilpzalp fink ammer schwatz rohrsaenger knarren schwirren fein`, ohne Angabe `strophe` |
+| `singen` { `offen`, `auf`, `kn`, `schwanz`, `plust` } | Schnabelöffnung, Aufrichten, Kopf hoch, Schwanz gestelzt (Zaunkönig .4), Gefieder |
+| `rufen` { `offen`, `takt`, `n`, `kehle` } | 1 bis `n` kurze Rufe |
+| `flink` 1 bis 3 (2.4) | Tempo aller Bewegungen, der Kopf springt bei 2.4 in 0,1 s. Drossel etwa 2, Meise und Goldhähnchen 3 |
+| `laufen` (0) | größer 0: läuft am Boden Fuß vor Fuß, statt zu hüpfen (Stelzen, Pieper, Lerchen, Star 1). `schritt` { `weit`, `takt`, `hoch`, `nick` Kopfnicken, `neig` } |
+| `huepf` { `weit`, `hoch`, `luft`, `pause`, `duck`, `schwanz` } | Hüpfer am Boden, auf dem Ast immer kleiner |
+| `picken_ast` (0) | Häufigkeit des Hämmerns und Stocherns am Zweig (Meisen 1), auch für Kletterer am Stamm |
+| `pick` { `kn`, `duck`, `tief` } | Kopfneigung, Ducken, Höhe der Schnabelspitze. Die Rumpfneigung rechnet sich aus den Gelenken, `tief` nur ändern, wenn der Schnabel den Boden verfehlt |
+| `knicksen` (0) | Häufigkeit (Rotkehlchen, Zaunkönig, Steinschmätzer 2) |
+| `schwanzwippen` (0), `wippweit` (.30) | Häufigkeit als eigene Tätigkeit, Ausschlag |
+| `wippdauernd` (0), `wipptakt` (2.1) | dauerndes Wippen nebenbei, Stärke 0 bis 1 (Stelzen 1), Schläge je Sekunde |
+| `schwanzzucken` (0) | kurze Rucke nebenbei, so viele in zehn Sekunden |
+| `schwanzzittern` (0) | feines Zittern in Schüben, 0 bis 1 (Rotschwänze) |
+| `fluegelzucken` (0) | 1 ein Flügel, 2 beide |
+| `kopfunter` (0) | klettert auch mit dem Kopf nach unten (Kleiber) |
+| `kletter` { `nick`, `duck`, `kn`, `weit`, `hoch`, `luft`, `pause`, `frei` } | Haltung und Rucke am Stamm. Der Schwanz legt sich von selbst an die Rinde |
+| `bogenflug` 0 bis 1 (0), `bogentakt` (.62 s), `bogenhub` (26) | schlagen, Flügel anlegen, durchsacken: Finken, Stelzen 1, Meisen .7, Drosseln .3 |
+| `gleitflug` 0 bis 1 (0) | in der Pause offene Flügel (Star). Der größere der beiden Werte gilt |
+| `schlag` (11), `schlagAbflug`, `bremsschlag` | Schläge je Sekunde, höchstens 14, sonst flimmert es |
+| `V`, `V2`, `R`, `hoehe` | Tempo, Kreis und Höhe der Runde, `duck` und `abtempo` Abheben, `landtempo` Landung (Bussard 1, hier 2.3), `land` Tafel der Landung |
+
+Immer an die Art anpassen: `nick` (Rumpf waagerecht im Flug), `flugfuss`, `beinMax`, `bein`, `putz`, `flug.kopf`, wie bei Greifen und Krähen. Kletterer: `app.wesen.klettern: 1` (Kleiber -1: +x zeigt am Stamm nach unten). Läufer nur über `vh.laufen`.
+Ort: Ohne `raum` (Heranzoomen, Werkzeuge) bleibt der Vogel auf der Stelle, hüpft selten und klettert nicht. Die Vogelschau gibt Raum mit. Knopfnamen stehen in `TATEN` in `js/vogelschau.js`.
+Ansehen: `node film.js <id> --bogen <ordner>` nimmt die Szenen der Singvögel von selbst, einzeln `huepfen huepfast laufen picken pickast klettern auf bogenflug ab abboden singen wetzen knicksen wippen`.

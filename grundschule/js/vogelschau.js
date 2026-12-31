@@ -23,7 +23,7 @@ function wo(id, art, A, name) {
 }
 const TATEN = { singen: "Singen", rufen: "Rufen", fliegen: "Fliegen", schwimmen: "Schwimmen", tauchen: "Tauchen", gruendeln: "Gründeln", klettern: "Klettern", klopfen: "Klopfen", trommeln: "Trommeln", huepfen: "Hüpfen", laufen: "Laufen", schreiten: "Laufen", picken: "Picken", wetzen: "Schnabel wetzen", schwanzwippen: "Schwanz wippen", lauern: "Lauern", ruetteln: "Rütteln", klappern: "Klappern", balz: "Balzen", kopfdrehen: "Kopf drehen", trocknen: "Flügel trocknen", putzen: "Putzen", strecken: "Strecken", schuetteln: "Schütteln", schlafen: "Schlafen", ruhen: "Ruhen" };
 /* Nur was der Art eigen ist: Manche Bewegungen kann jedes Modell, gezeigt werden sie nur, wenn die Art sie auch von sich aus macht */
-function taten(L, art) { const g = art.wesen?.gewichte || {}; return Object.entries(TATEN).filter(([n]) => L.taten.includes(n) && g[n] !== 0 && (!(n === "ruetteln" || n === "schreiten" && /^(greif|eule)$/.test(art.bau)) || g[n] > 0) && (n !== "laufen" || art.wesen?.gang === "laufen") && (n !== "huepfen" || art.wesen?.gang !== "laufen")); }
+function taten(L, art) { const g = art.wesen?.gewichte || {}; return Object.entries(TATEN).filter(([n]) => L.taten.includes(n) && g[n] !== 0 && (!(n === "ruetteln" || n === "schreiten" && /^(greif|eule)$/.test(art.bau)) || g[n] > 0) && (n !== "laufen" || art.wesen?.gang === "laufen" || art.vh?.laufen) && (n !== "huepfen" || art.wesen?.gang !== "laufen")); }
 
 /* ---------- Kleine Bilder ---------- */
 /* In kleine Leinwände gezeichnet, das geladene Bild wird gleich wieder frei: Alle Arten zusammen brauchen so nur wenige Megabyte */
