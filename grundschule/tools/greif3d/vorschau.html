@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><title>Mäusebussard in 3D</title>
-<meta name="claude:search" content="Interaktive 3D-Vorschau eines Mäusebussards auf einem Ast. Man dreht ihn mit dem Finger oder der Maus, zoomt heran und startet Bewegungen wie Putzen, Rufen, Abfliegen und Landen.">
+<html lang="de"><head><meta charset="utf-8"><title>Greif in 3D</title>
+<meta name="claude:search" content="Interaktive 3D-Vorschau eines Greifvogels auf einem Ast. Man dreht ihn mit dem Finger oder der Maus, zoomt heran und startet Bewegungen wie Putzen, Rufen, Abfliegen und Landen.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light}*{box-sizing:border-box;min-width:0}
@@ -12,15 +12,18 @@ nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;overflow-x:auto;
 button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:#fffaf0;color:#2b2420;font:inherit;cursor:pointer;box-shadow:0 1px 4px #0003}
 button[aria-pressed=true]{background:#4b3426;color:#fffaf0}button:focus-visible{outline:3px solid #f2b62c;outline-offset:2px}
 </style></head><body>
-<div id="b" aria-label="Mäusebussard, mit dem Finger drehen"></div><h1>Mäusebussard</h1><div id="t">Wird geladen …</div>
+<div id="b" aria-label="Greifvogel, mit dem Finger drehen"></div><h1 id="h"></h1><div id="t">Wird geladen …</div>
 <nav id="n"></nav>
-<script src="bussard3d.js"></script><script src="bussard3d-leben.js"></script><script src="buehne.js"></script>
+<!-- Zum Ansehen: Server im Ordner des Repos, dann …/grundschule/tools/greif3d/vorschau.html?art=<id> (vorher node form.js <id>). Zum Weitergeben packt vorschau.js alles in einen Ordner. -->
+<script src="../../js/greif3d.js"></script><script src="../../js/greif3d-leben.js"></script><script src="buehne.js"></script>
 <script>{
 const T = [["Von selbst"], ["Umschauen", "schauen"], ["Peilen", "peilen"], ["Brust putzen", "putzen", "brust"], ["Schulter putzen", "putzen", "schulter"], ["Schütteln", "schuetteln"], ["Flügel strecken", "strecken", 1], ["Flügel öffnen", "haengen"], ["Rufen", "rufen"], ["Landen", "landen"], ["Fliegen und landen", "fliegen"], ["Rütteln", "ruetteln"]];
 const n = document.getElementById("n"), t = document.getElementById("t"), b = document.getElementById("b"), klemm = (x, a, z) => Math.min(z, Math.max(a, x));
 T.forEach(([name], i) => { const k = document.createElement("button"); k.textContent = name; k.id = "k" + i; k.setAttribute("aria-pressed", i === 0); n.append(k); });
 (async () => {
-  const roh = await (await fetch("bussard.json")).json(), bin = Uint8Array.from(atob(roh[0]), c => c.charCodeAt(0)).buffer;
+  const art = window.ART || new URLSearchParams(location.search).get("art") || "maeusebussard"; let bin;
+  if (window.ART) { const roh = await (await fetch(art + ".json")).json(); bin = Uint8Array.from(atob(roh[0]), c => c.charCodeAt(0)).buffer; } else { const r = await fetch("daten/" + art + ".bin"); if (!r.ok) throw Error("daten/" + art + ".bin fehlt, erst node form.js " + art); bin = await r.arrayBuffer(); }
+  const name = JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true)))).name; document.title = name + " in 3D"; document.getElementById("h").textContent = name;
   const A = seite(300, 300); b.append(A.c); await A.laden(bin); const S = { blick: [32, 5, [-3, 16.5, 0], 27], mit: 1 }; A.szene(S); A.L.tu("schauen");
   let dichte = Math.min(2, devicePixelRatio || 1), auto = null, weit = 0; const passe = () => A.groesse(Math.round(innerWidth * dichte), Math.round(innerHeight * dichte)); passe(); addEventListener("resize", passe);
   let nah = 1; const F = new Map(); let ab0 = 0;
