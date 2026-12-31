@@ -1,0 +1,542 @@
+{
+ "thema": "musik/koerperklaenge",
+ "titel": "Hell oder dumpf? Die Klanghöhle zwischen deinen Händen",
+ "kurz": "Die Kinder untersuchen, warum Klatschen verschieden klingt, und ordnen eigene Körperklänge zu einer Klangpalette von dumpf nach hell.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Experimentelle Klänge mit Körperinstrumenten erzeugen, nach ihrer Klangfarbe ordnen und gezielt anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "experimentelle Klänge mit Musik- und Körperinstrumenten, Naturmaterialien und Gebrauchsgegenständen erzeugen (BO) sowie handlungs- und situationsgerecht anwenden,"
+   }
+  },
+  "kinderziel": "Heute erforsche ich, warum mein Körper hell oder dumpf klingen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim verdeckten Klatschen",
+     "mass": "nach dem Gehör",
+     "inhalt": "flaches und hohles Klatschen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Vormachen beider Arten direkt davor",
+     "erw": "bei sechs Klängen ohne Vormachen dazwischen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der eigenen Hände",
+     "mass": "mit den Wörtern „hell“ und „dumpf“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum flaches und hohles Klatschen verschieden klingt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf den Raum zwischen den Händen und einem Satzanfang",
+     "erw": "mit dem Unterschied zwischen lauter und höher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "durch Ausprobieren und genaues Hinhören",
+     "inhalt": "neue Körperklänge",
+     "op": "erzeugen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Vorschlägen der Forscherkarten",
+     "erw": "mit eigenen Spielweisen ohne Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einem Plakat",
+     "mass": "nach gemeinsamem Hörvergleich",
+     "inhalt": "die gefundenen Körperklänge von dumpf nach hell",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei drei deutlich verschiedenen Klängen",
+     "erw": "bei fünf Klängen mit einer Begründung für die Reihenfolge"
+    }
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim verdeckten Klatschen nach dem Gehör flaches und hohles Klatschen unterscheiden.",
+   "Die Schülerinnen und Schüler können am Beispiel der eigenen Hände mit den Wörtern „hell“ und „dumpf“ erklären, warum flaches und hohles Klatschen verschieden klingt.",
+   "Die Schülerinnen und Schüler können in der Gruppe durch Ausprobieren und genaues Hinhören neue Körperklänge erzeugen.",
+   "Die Schülerinnen und Schüler können auf einem Plakat nach gemeinsamem Hörvergleich die gefundenen Körperklänge von dumpf nach hell ordnen."
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zweimal Klatschen, zweimal gleich?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dreht sich um und klatscht viermal flach, dann viermal hohl. Sagt nichts dazu.\nFragt: „War das beide Male dasselbe? Was war anders?“\nWiederholt beides und bittet: „Macht es nach. Wer hört zuerst den Unterschied an den eigenen Händen?“\nSchreibt an die Tafel: „Warum klingt es anders?“ Zeigt das Stopp-Zeichen, die erhobene Hand.",
+    "kinder": "Hören zu, ohne die Hände zu sehen.\nVermuten: „Einmal war es heller“, „Die Hände waren anders“.\nKlatschen nach und probieren beide Arten.\nHeben zur Probe die Hand und werden still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Vorklatschen"
+     }
+    ],
+    "kommentar": "Verdeckt gespielt zwingt der Unterschied zum Hinhören. Die Frage an der Tafel gibt der Stunde ihr Ziel."
+   },
+   {
+    "phase": "Untersuchen: hell oder dumpf",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus. Sagt: „Erst forscht ihr zu zweit: Eines klatscht, eines hört mit geschlossenen Augen. Dann kreuzt ihr Aufgabe 1 an.“\nGeht herum und hilft bei der hohlen Hand: „Macht eine kleine Höhle zwischen den Händen.“\nHolt die Klasse zurück. Klatscht für Aufgabe 2 verdeckt, mit Pausen: flach, hohl, hohl, flach, hohl, flach.\nLöst auf und spielt jede Stelle offen noch einmal.",
+    "kinder": "Klatschen abwechselnd flach und hohl, vergleichen und kreuzen an.\nVerändern die Handhaltung, bis der Unterschied deutlich ist.\nSchreiben f oder h in die sechs Felder.\nVergleichen und zeigen an den Händen, was sie gehört haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Hell oder dumpf?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Vorklatschen"
+     }
+    ],
+    "kommentar": "Die Kinder erzeugen den Unterschied zuerst selbst und prüfen ihr Ohr danach an einer fremden Reihe.",
+    "auftrag": [
+     "12 Minuten",
+     "Klatscht flach und hohl, vergleicht den Klang und löst Aufgabe 1 und 2.",
+     "Zu zweit, Aufgabe 2 jedes Kind für sich",
+     "Kasten auf dem Blatt, Vormachen der Lehrkraft",
+     "Fertig, wenn alle sechs Felder ausgefüllt sind.",
+     "Die Lehrkraft klatscht offen nach",
+     "Blatt „Hell oder dumpf?“, Aufgabe 1 und 2"
+    ]
+   },
+   {
+    "phase": "Erklären: die Höhle zwischen den Händen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Klatscht hohl und schaut: Was ist zwischen euren Händen?“\nErklärt: „Dort bleibt Luft in einer kleinen Höhle mit einer Öffnung. Die Luft schwingt darin. Wie groß die Höhle und die Öffnung sind, ändert, wie hoch es klingt.“\nZeichnet zwei Handpaare als zwei Bögen an: flach mit kleiner Höhle, hohl mit großer Höhle. Schreibt „heller, höher“ und „dumpfer, tiefer“ darunter.\nFragt: „Macht die Höhle größer und dann kleiner. Was hört ihr?“\nSchreibt als Hilfe den Satzanfang an: „Hohl klingt dumpfer, weil …“",
+    "kinder": "Halten die Hände hohl und beschreiben den Raum dazwischen.\nHören zu und zeigen an den eigenen Händen die Höhle und die Öffnung.\nÜbertragen die Wörter auf ihre Hände und sprechen sie nach.\nVerändern die Wölbung, klatschen und beschreiben, was sie hören.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Vorklatschen"
+     }
+    ],
+    "kommentar": "Die Erklärung kommt erst nach dem Hören und knüpft an das an, was die Hände gerade spüren. Die Schlussfrage lässt die Kinder die Erklärung sofort an der eigenen Hand prüfen."
+   },
+   {
+    "phase": "Unsere Klangpalette",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe Forscherkarten, Zettel und ein Plakat mit einer langen Linie, links „dumpf“, rechts „hell“.\nSagt: „Findet Klänge an eurem Körper. Spielt zwei nacheinander und vergleicht. Dann legt den Zettel auf die Linie.“\nGeht herum: „Warum liegt dieser Klang rechts von jenem?“ Erinnert an leises Proben.\nGibt nach 10 Minuten das Stopp-Zeichen: „Klebt eure Zettel fest und wählt drei Klänge zum Vorspielen.“",
+    "kinder": "Verteilen die Aufgaben: Spielen, Zuhören, Schreiben, Zeit im Blick.\nProbieren Stampfen, Patschen, Reiben und Klopfen in verschiedenen Spielweisen und vergleichen.\nBegründen, wenn sie können, und tauschen Zettel um.\nKleben fest und üben ihre drei Klänge.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Aufgabe 3 für schnelle Gruppen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Plakat, 8 kleine Zettel, Klebestift, Stift"
+     }
+    ],
+    "kommentar": "Jeder Klang muss gegen einen anderen gehört werden, um einen Platz zu bekommen. Die Linie erlaubt auch knappe Unterschiede.",
+    "auftrag": [
+     "13 Minuten",
+     "Erzeugt Körperklänge und ordnet sie von dumpf nach hell.",
+     "In Vierergruppen mit verteilten Aufgaben",
+     "Forscherkarten, Nachbargruppe, die Lehrkraft",
+     "Fertig, wenn mindestens drei Klänge auf der Linie kleben.",
+     "Spielt die Reihe von links nach rechts und hört nach",
+     "Plakat mit eurer Klangpalette"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert die Spielweisen von drei Forscherkarten aus und ordnet drei Klänge, die deutlich verschieden sind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eigene Spielweisen, ordnet fünf Klänge und bearbeitet danach Aufgabe 3 auf dem Blatt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Palettenkonzert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt zwei bis drei Gruppen ihre Palette von dumpf nach hell vorspielen. Die anderen hören mit geschlossenen Augen.\nFragt: „Ging der Klang wirklich nach oben? Wo würdet ihr tauschen?“\nKehrt zur Tafelfrage zurück: „Warum klingt flach anders als hohl? Erklär es mit deinen Händen.“\nFragt: „Wird ein Klang höher, wenn man fester klatscht?“ Lässt alle leise und kräftig hohl klatschen und ergänzt das Tafelbild.\nKündigt an, dass die Plakate als Klangpalette für eigene Stücke aufbewahrt werden.",
+    "kinder": "Spielen vor oder hören zu.\nSchlagen Tausche vor und begründen: „Das Reiben klingt für mich heller.“\nErklären: „Hohl hat eine größere Höhle mit Luft, darum klingt es dumpfer.“\nProbieren beides und stellen fest: „Nein, er wird nur lauter.“\nSchreiben die Namen der Gruppe auf das Plakat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Plakate der Gruppen"
+     }
+    ],
+    "kommentar": "Der Hörvergleich der anderen prüft die eigene Ordnung. Die Erklärung mit den Händen zeigt, ob der Zusammenhang verstanden ist."
+   }
+  ],
+  "material": "Je Kind: 1 Blatt „Hell oder dumpf?“, 1 Stift\nJe Gruppe (6): 1 Satz Forscherkarten, 1 Plakat mit Linie „dumpf“ bis „hell“, 8 Zettel, 1 Klebestift\nTafel und Kreide",
+  "notizen": "Plan B\n– Zu laut in der Gruppenarbeit: Nur eine Gruppe spielt, wenn die Lehrkraft auf sie zeigt, die anderen planen.\n– Zeit knapp: Die Palette entsteht gemeinsam an der Tafel mit je einem Klang pro Gruppe.\nErwartete Ergebnisse\n– Blatt: flach ist heller, hohl ist dumpfer. Aufgabe 2: f h h f h f. Aufgabe 3: lauter, nicht höher.\n– Plakate dürfen sich unterscheiden. Entscheidend ist der Hörvergleich.\nOrganisation\n– Stopp-Zeichen ist die erhobene Hand. In den Gruppen wird leise geprobt.\nSicherheit\n– Nie neben einem Ohr klatschen. Nur sanft auf Brust und Bauch klopfen, niemand klopft bei anderen.",
+  "lernvoraussetzungen": "Die Kinder können klatschen, patschen und stampfen, kurze Aufträge lesen und in Vierergruppen arbeiten. Die Wörter hoch und tief für Klänge sind nicht allen geläufig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurz die Augen schließen und genau hinhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Körperklänge wie Klatschen und Patschen ausführen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern und am Versuch prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer fester klatscht, bekommt einen höheren Klang."
+    },
+    {
+     "t": "Höhere Klänge nennen Kinder oft heller, tiefere dunkler oder dumpfer.",
+     "b": [
+      "kintsch",
+      "11"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Forscherkarten mit Vorschlägen und drei Klänge für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Spielweisen, fünf Klänge und Aufgabe 3 für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortpaare hell und dumpf, höher und tiefer sichtbar an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Plakate mit Linie vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Hell oder dumpf?“ für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Plakate mit einer langen Linie, links „dumpf“, rechts „hell“, vorbereiten und Forscherkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Flaches und hohles Klatschen selbst üben, bis der Unterschied deutlich ist",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stampfen: erst mit der Ferse, dann mit dem Ballen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stampfen: erst mit einem Fuß, dann mit beiden",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Patschen: auf die Oberschenkel und auf den Bauch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reiben: die Hände langsam und dann schnell",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klopfen: mit den Fingern auf den Handrücken und sanft auf die Brust",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schnipsen oder mit zwei Fingern in die Handfläche tippen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Vorklatschen",
+    "art": "text",
+    "text": "Vorklatschen Aufgabe 2, verdeckt, mit zwei Sekunden Pause:\nflach, hohl, hohl, flach, hohl, flach\n\nTafelbild\nWarum klingt es anders?\nflach: kleine Höhle      heller, höher\nhohl: große Höhle      dumpfer, tiefer\nDie Luft in der Höhle schwingt.\nFester klatschen: lauter, nicht höher.\nSatzanfang: Hohl klingt dumpfer, weil …"
+   }
+  ],
+  "sachanalyse": "Schwingung und Höhe\n– Alles Hörbare beruht auf Schwingungen; je schneller etwas schwingt, desto höher ist der Klang [[kintsch 12]]\n– Die Lautstärke hängt davon ab, wie weit etwas ausschlägt, nicht davon, wie oft [[kintsch 12]]\n– Kinder nennen höhere Geräusche oft heller, tiefere dunkler oder dumpfer [[kintsch 11]]\nDer Hohlraum beim Klatschen\n– Zwischen den Händen bleibt ein Hohlraum mit Öffnung, in dem die Luft wie in einem Resonator schwingt [[mucschli 1]]\n– Die Tonhöhe hängt vor allem von der Größe des Hohlraums und von der Öffnung ab; flache Hände klingen höher, leicht gewölbte dumpfer [[mucschli 1]]\n– Besonders laut wird es, wenn die Hände leicht gekreuzt und gewölbt aufeinandertreffen [[mucschli 1]]\nSpielweisen und Klangfarbe\n– Beim Klatschen unterscheidet man flach oder hohl, beim Stampfen Ferse oder Ballen und einen oder beide Füße [[mucorfkp 1]]\n– In der Musik beschreibt man Klangfarben mit Gegensätzen wie hell und dunkel oder hart und weich [[muabrun 81]]\n– In Klasse 3 und 4 kommen Klänge wie Schnipsen, Wischen und das Klatschen mit dem Handrücken hinzu [[mudflpm 21]]",
+  "reserve": {
+   "phase": "Didaktische Reserve: Klänge raten",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind spielt hinter dem Plakat einen Klang von eurer Linie. Die anderen zeigen, wo er liegt.“",
+   "kinder": "Spielen abwechselnd verdeckt und zeigen auf der Linie auf den gehörten Klang.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Plakate der Gruppen"
+    }
+   ],
+   "kommentar": "Die eigene Ordnung wird zum Hörtraining. Lohnt sich, wenn die Gruppe schon alle Klänge aufgeklebt hat."
+  },
+  "dida": {
+   "gegenwart": "Mit den Händen klatschen die Kinder beim Applaus, in Klatschspielen und zu Liedern. Die Stunde nimmt diese vertraute Bewegung und fragt, warum sie einmal hell und einmal dumpf klingt.",
+   "zukunft": "Klangfarben bewusst zu wählen braucht man, wenn Geschichten verklanglicht oder Begleitungen erfunden werden. Die Beziehung zwischen Hohlraum und Klang begegnet bei Instrumenten mit Klangkörper wieder.",
+   "struktur": "Die Handhaltung bestimmt Größe und Öffnung des Hohlraums, davon hängt vor allem die Höhe des Klangs ab. Wie kräftig man schlägt, verändert die Lautstärke. Diese zwei Zusammenhänge dürfen nicht vermischt werden.",
+   "exemplar": "Am Klatschen lässt sich beispielhaft untersuchen, wie eine kleine Änderung der Spielweise den Klang verändert. Dasselbe Vorgehen, eines ändern und genau vergleichen, trägt bei allen Körperklängen und später bei Instrumenten.",
+   "zugang": "Zwei Klatschen, die verschieden klingen, obwohl niemand etwas sieht, werfen von selbst die Frage nach dem Warum auf. Die Höhle zwischen den Händen kann jedes Kind fühlen.",
+   "reduktion": "Erklärt wird nur der Hohlraum beim Klatschen. Obertöne, Frequenzen in Hertz und die Einteilung in Ton, Klang und Geräusch bleiben weg. „Die Luft in der Höhle schwingt“ ist eine vereinfachte, aber zutreffende Beschreibung.",
+   "methodik": "Hören, selbst erzeugen, erklären und dann auf neue Klänge übertragen: So bleibt die Erklärung an Erfahrung gebunden. Die Partnerarbeit erlaubt leises Vergleichen nah am Ohr des Hörenden, die Gruppenlinie macht Urteile sichtbar und veränderbar.",
+   "diff": "Alle untersuchen, erklären und ordnen. Basis: Vorschläge von den Forscherkarten, drei deutlich verschiedene Klänge, Satzanfang „Hohl klingt dumpfer, weil …“. Erweitert: eigene Spielweisen, fünf Klänge, Aufgabe 3. Die Lehrkraft entscheidet nach Aufgabe 2: Wer alle sechs Klänge trifft, sucht ohne Karten.",
+   "schwierig": "Die hohle Hand klingt nicht anders: Daumen über Kreuz legen und die Handflächen wölben, sodass Luft dazwischen bleibt. Kinder verwechseln hoch mit laut: denselben Klang leise und laut spielen lassen. Die Gruppe wird sich nicht einig: beide Plätze markieren und im Konzert die Klasse hören lassen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "3",
+   "name": "Hell oder dumpf klatschen",
+   "kurz": "Lehrkraft klatscht verdeckt: flach, hohl, hohl, flach, hohl, flach. Die Kinder untersuchen, wie Körperklänge klingen.",
+   "s": {
+    "titel": "Hell oder dumpf?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** jemanden, der vorklatscht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "Zwei Arten zu klatschen",
+     "text": "**Flach:** Die Hände sind gerade.\n**Hohl:** Die Hände sind gewölbt wie eine Schale.\nEin heller Klang ist höher. Ein dumpfer Klang ist tiefer.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Klatsche flach und dann hohl. Höre genau. Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Welcher Klang ist heller?\n+ flach geklatscht\n- hohl geklatscht\nWelcher Klang ist dumpfer?\n- flach geklatscht\n+ hohl geklatscht",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Augen zu. Du hörst sechsmal Klatschen. Schreibe jedes Mal f für flach oder h für hohl.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "[f]",
+       "[h]",
+       "[h]",
+       "[f]",
+       "[h]",
+       "[f]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Tom sagt: „Wenn ich fester klatsche, wird der Klang höher.“ Prüfe: Klatsche hohl, erst leise, dann laut. Hat Tom recht? Begründe.",
+     "loesung": "Nein. Er wird nur lauter, nicht höher. Die Hände bleiben gleich hohl.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/koerperklaenge#k3"
+  }
+ ]
+}

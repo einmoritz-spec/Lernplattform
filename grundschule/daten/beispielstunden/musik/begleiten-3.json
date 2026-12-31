@@ -1,0 +1,561 @@
+{
+ "thema": "musik/begleiten",
+ "titel": "Ein Ton reicht nicht: Zwei Grundtöne für „Hänsel und Gretel“",
+ "kurz": "Die Kinder hören, wo ein einziger Ton stört, lesen die Akkordbuchstaben und begleiten „Hänsel und Gretel“ mit den Grundtönen d und a nach eigenem Plan.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Lied mit zwei Grundtönen nach einem eigenen Plan auf Melodieinstrumenten begleiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "zu rhythmischen und melodischen Begleitungen musizieren,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welcher Ton wann zum Lied passt, und begleite es damit.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören des Liedes mit nur einem Begleitton",
+     "mass": "durch ein Handzeichen",
+     "inhalt": "die Stelle, an der der Ton d nicht passt,",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Heben der Hand, sobald es sich reibt",
+     "erw": "mit einem Satz dazu, bei welchem Wort es geschieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Liedblatt und Akkordbuchstaben",
+     "mass": "Takt für Takt",
+     "inhalt": "die Grundtöne d und a",
+     "op": "eintragen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in den ersten beiden Zeilen mit dem vorgegebenen ersten Ton",
+     "erw": "in allen vier Zeilen ohne Hilfe durch das Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem eigenen Plan auf Klangbausteinen",
+     "mass": "gleichmäßig und leise",
+     "inhalt": "den passenden Grundton zum Lied",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem der beiden Töne und Blick auf das Handzeichen",
+     "erw": "mit dem eigenen Ton nur nach dem Plan, ohne auf ein Handzeichen zu schauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von Tom, der nur d spielt,",
+     "mass": "mit Blick auf die Akkordbuchstaben",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Ton allein nicht zum ganzen Lied passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wo A steht, …“",
+     "erw": "mit den Tönen der Akkorde D (d, fis, a) und A (a, cis, e)"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Da stimmt etwas nicht",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Ich begleite das Lied mit nur einem Ton. Hebt die Hand, wenn es sich reibt.“\nSingt die erste Zeile „Hänsel und Gretel verirrten sich im Wald“ (D-Dur, 2/4) und schlägt in jedem Takt auf die Eins den Klangbaustein d an.\nSingt die Zeile noch einmal und schlägt im 3. Takt a statt d an.\nFragt: „Was war anders? Wo?“ und nennt das Ziel: „Wir finden heraus, wann welcher Ton passt.“",
+    "kinder": "Hören zu und heben die Hand, die meisten im 3. Takt bei „irrten sich im“.\nVergleichen die beiden Fassungen.\nSagen: „Beim zweiten Mal hat es besser gepasst.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangbausteine d und a, 1 Schlägel"
+     },
+     {
+      "typ": "frei",
+      "name": "App: Musik, Lieder, „Hänsel und Gretel“ (#/musik/lieder/haensel-und-gretel), Begleitung ausgeschaltet"
+     }
+    ],
+    "kommentar": "Die Kinder stoßen selbst auf die Stelle, an der ein Ton nicht genügt. Der direkte Vergleich mit a stützt das Ohr, bevor Buchstaben auftauchen."
+   },
+   {
+    "phase": "Zwei Töne, zwei Handzeichen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt das Liedblatt: „Über den Noten stehen Akkordbuchstaben. D hat den Grundton d, A und A7 haben den Grundton a.“\nMacht vor: Daumen für d, alle fünf Finger für a.\nSingt das ganze Lied und zeigt die Handzeichen, die Kinder machen mit.\nFragt: „In welcher Zeile beginnt es mit a?“",
+    "kinder": "Schauen auf die Buchstaben über den Noten.\nZeigen Daumen und fünf Finger beim Singen mit.\nAntworten: „In der dritten Zeile.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Zwei Grundtöne für Hänsel und Gretel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Handzeichen für d und a"
+     }
+    ],
+    "kommentar": "Das Handzeichen verbindet Hören, Lesen und Bewegen. Alle Kinder zeigen gleichzeitig, so sieht die Lehrkraft, wer schon mitwechselt."
+   },
+   {
+    "phase": "Unser Begleitplan",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt, soweit noch nicht geschehen: „Jeder Takt bekommt einen Ton. Schreibt zuerst Zeile 1, dann Zeile 2 bis 4.“\nSagt: „Lest euren Plan leise vor: d, d, a, d. Das Partnerkind zeigt auf die Noten.“\nBei Takt 7 fragt sie: „Hier stehen A und A7. Was spielt ihr?“",
+    "kinder": "Suchen die Buchstaben Takt für Takt.\nTragen d oder a in die Kästchen ein.\nLesen den Plan leise vor und prüfen zu zweit.\nAntworten: „a, weil beide Akkorde den Grundton a haben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Zwei Grundtöne für Hänsel und Gretel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielplan und Lösung"
+     }
+    ],
+    "kommentar": "Aus den Buchstaben wird ein Plan, den man ohne Notenkenntnis spielen kann. Das Vorlesen im Rhythmus prüft ihn schon vor dem ersten Klang.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibt zu jedem Takt den Grundton d oder a.",
+     "Zu zweit",
+     "Liedblatt mit Buchstaben, erster Ton vorgegeben",
+     "Fertig, wenn euer Teil ausgefüllt ist: Zeile 1 und 2 oder alle vier Zeilen.",
+     "Partnerkontrolle durch Vorlesen",
+     "Der Begleitplan auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen Zeile 1 und 2 aus. Die Lehrkraft legt ihnen das Handzeichen als Hilfe daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllen alle vier Zeilen aus und kreisen danach jedes a im Plan ein."
+     }
+    ]
+   },
+   {
+    "phase": "Die Grundtonband spielt",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Gruppentausch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest zuerst den ganzen Plan vor: „d d a d, d d a d, a a d d, d d a d“. Wer noch leere Kästchen hat, trägt die Töne jetzt ein.\nBildet drei Gruppen: d-Gruppe, a-Gruppe, Singgruppe. Die Bausteine liegen bereit, erst beim Zeichen „Schlägel hoch“ wird gespielt.\nZählt gleichmäßig „eins, zwei, eins, und“, auf der nächsten Eins beginnen alle. In jedem Takt ein Schlag auf die Eins.\nZeigt beim ersten Durchgang die Handzeichen, beim zweiten nicht mehr.\nZeigt zum Schluss die Faust, alle legen die Schlägel hin.\nLässt zweimal weiterwechseln.",
+    "kinder": "Ergänzen und vergleichen ihren Plan.\nSpielen ihren Ton nach dem Plan.\nSingen in der Singgruppe und hören auf die Töne.\nWechseln die Aufgabe.\nSagen: „Beim dritten Zeilenanfang kommt a.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Klangbausteine d und 4 a oder Glockenspiele"
+     },
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Zwei Grundtöne für Hänsel und Gretel"
+     }
+    ],
+    "kommentar": "Jedes Kind muss genau dann spielen, wenn sein Ton dran ist, und sonst schweigen. So wird der Akkordwechsel körperlich erlebt.",
+    "auftrag": [
+     "12 Minuten",
+     "Spiele nur, wenn dein Ton im Plan steht.",
+     "Drei Gruppen, zweimal Wechsel",
+     "Handzeichen und der Plan vor dir",
+     "Fertig, wenn das ganze Lied ohne Halt klappt.",
+     "Alle prüfen: Passte jeder Ton?",
+     "Hänsel und Gretel mit zwei Grundtönen"
+    ],
+    "teile": [
+     {
+      "n": "d-Gruppe",
+      "t": "Spielt d in 11 Takten auf die Eins. Zwei Kinder teilen sich einen Baustein und wechseln nach jeder Zeile."
+     },
+     {
+      "n": "a-Gruppe",
+      "t": "Spielt a in 5 Takten auf die Eins, ebenfalls zu zweit an einem Baustein. Basis schaut auf das Handzeichen."
+     },
+     {
+      "n": "Singgruppe",
+      "t": "Singt das Lied leise und zeigt die Handzeichen mit."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum zwei Töne?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest Aufgabe 3: „Tom spielt nur d. Wo stört das? Warum?“\nJedes Kind schreibt einen Satz, dann werden drei vorgelesen.\nSchlägt zur Probe noch einmal d in Takt 3 an.\nDaumenprobe: „Ich finde zu einem Lied mit zwei Akkorden den richtigen Ton.“",
+    "kinder": "Schreiben den Satz.\nSagen: „Wo A steht, passt d nicht, weil es nicht im Akkord ist.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Zwei Grundtöne für Hänsel und Gretel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Klangbaustein d"
+     }
+    ],
+    "kommentar": "Die Begründung stützt sich auf den Buchstaben und auf das Gehörte. Damit ist der Unterschied zu einem Ton, der immer klingt, ausgesprochen."
+   }
+  ],
+  "material": "4 Klangbausteine d und 4 a (oder Glockenspiele), 9 Schlägel\nJe Kind: Blatt „Zwei Töne begleiten ein Lied“, Stift\nTablet oder Rechner mit Lautsprecher (nicht nötig, wenn die Lehrkraft selbst singt)",
+  "notizen": "Plan B\n– Zu wenige Bausteine: Die Gruppen singen ihren Ton auf „dum“, je ein Kind spielt ihn als Stütze.\n– Lied unbekannt: Zeile für Zeile vorsingen, die Akkorde kommen erst danach dazu.\nErwartetes Ergebnis\n– Zeile 1, 2 und 4: d d a d. Zeile 3: a a d d. d in 11 Takten, a in 5 Takten.\nOrganisation\n– Bis zum Spielzeichen liegen die Schlägel auf dem Boden. Die Faust ist das Schlusszeichen.\n– Leise spielen: Die Singgruppe muss hörbar bleiben.\n– Wer nicht singen will, spielt d oder a.",
+  "sachanalyse": "Grundton und Stufen\n– Der Grundton ist der Ton, nach dem eine Tonleiter benannt ist, bei einem in Terzen aufgebauten Akkord ist es der tiefste Ton [[muddwgrun 1]]\n– In D-Dur liegt die Tonika auf D, die Dominante auf A, der fünften Stufe [[mucdtoni 1]] [[mucddomi 1]]\n– Die Tonika ist das harmonische Fundament, die Dominante erzeugt eine Spannung, die nach Auflösung drängt [[mucuumh 19]]\nBegleiten mit Grundtönen\n– Am einfachsten werden nur die Grundtöne der Akkorde gespielt, je nach Taktart und Akkordfolge einmal oder mehrmals [[mucblbeg 38]]\n– Manche Lieder kommen schon mit den Grundtönen der ersten und fünften Stufe aus [[muabrun 80]]\n– Als Begleittöne eignen sich die Töne des jeweiligen Akkords [[mucblbeg 38]]\n– Kinder können dabei mit dem Daumen die erste Stufe und mit allen fünf Fingern die fünfte Stufe zeigen [[muabrun 80]]\n– Die Töne eines Bordun bleiben liegen und machen keinen Akkordwechsel mit, darum passt er nicht während des ganzen Liedes zu jedem Akkord [[mucblbeg 38]]",
+  "lernvoraussetzungen": "Die Kinder können ein Lied mitsingen, Buchstaben in Kästchen eintragen und in der Gruppe auf ein Zeichen beginnen. Notenlesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Takte am Taktstrich erkennen oder zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen gemeinsam beginnen und enden",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Klangbaustein auf den Schlag anschlagen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Kinder wechseln den Ton mit jeder Silbe statt je Takt."
+    },
+    {
+     "t": "Sie halten den Akkordbuchstaben für den Ton der Melodie."
+    },
+    {
+     "t": "Die a-Gruppe spielt bei A7 nicht, weil die Zahl sie irritiert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Zeilen und Handzeichen als Hilfe für Kinder, die den Wechsel noch suchen",
+     "art": "diff"
+    },
+    {
+     "t": "Ganzer Plan und Spiel ohne Handzeichen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Akkord und Grundton am Liedblatt zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Bausteine d und a vor der Stunde nach Gruppen sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied singen und die Probe mit nur d selbst anhören",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Handzeichenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Klangbausteine d und a bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Handzeichen für d und a",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "d: Daumen",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "a: fünf Finger",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Spielplan und Lösung",
+    "art": "text",
+    "text": "Hänsel und Gretel (D-Dur, 2/4, ein Schlag je Takt auf die Eins)\n\n1. Zeile   d   d   a   d\n2. Zeile   d   d   a   d\n3. Zeile   a   a   d   d\n4. Zeile   d   d   a   d\n\nAnfang: „eins, zwei, eins, und“. Schluss: Faust, Schlägel hinlegen.\nAufgabe 3: Wo a steht, stört d, weil d nicht zu den Akkorden A und A7 gehört."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dieselben Töne, anderes Lied",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Öffnet in der App „Jetzt fahr’n wir über’n See“ (D-Dur, Akkorde D und A7) und singt „Jetzt fahr’n wir über’n See, über’n See“.\nZeigt nach den Buchstaben über den Noten Daumen oder fünf Finger.",
+   "kinder": "Spielen d oder a nach dem Handzeichen.\nSagen: „Auch hier reichen zwei Töne.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "App: Musik, Lieder, „Jetzt fahr’n wir über’n See“ (#/musik/lieder/jetzt-fahrn-wir), Begleitung ausgeschaltet; Bausteine d und a"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das erste Lied sicher klappt. Die Kinder übertragen die Regel auf ein neues Lied mit denselben Grundtönen. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "„Hänsel und Gretel“ braucht nur die Akkorde D, A und A7 und damit zwei Grundtöne. An diesem Lied lässt sich zeigen, wie man Begleittöne aus den Akkordbuchstaben eines Liederbuchs gewinnt.",
+   "gegenwart": "Viele Drittklässler kennen das Märchen, manche auch das Lied. In Liederbüchern stehen oft Buchstaben über den Noten. Heute nutzen die Kinder diese Buchstaben selbst.",
+   "zukunft": "Später kommen ein dritter Grundton und ganze Akkorde dazu. Wer gelernt hat, dass der Ton mit dem Akkord wechselt, kann auch mit Boomwhackers oder einer Gitarre begleiten.",
+   "struktur": "Der Akkord bestimmt den Grundton, der Grundton gilt, bis ein neuer Buchstabe kommt. Zwischen d und a entsteht Spannung und Lösung, und der Wechsel folgt den Takten, nicht den Silben.",
+   "zugang": "Ein Ton, der an einer Stelle nicht mehr passt, macht neugierig und fordert eine Erklärung. Der Vergleich mit a lässt die Kinder hören, was die Buchstaben bedeuten.",
+   "reduktion": "Aus dem Akkord wird nur der Grundton gespielt, A7 zählt wie A. Stufennamen und Kadenz bleiben weg. Ein Schlag je Takt ist bewusst wenig, damit die Aufmerksamkeit beim Wechsel liegt.",
+   "methodik": "Zuerst hören, dann zeigen, dann schreiben, dann spielen. Die Handzeichen lassen alle gleichzeitig mitdenken, während nur wenige Bausteine klingen können. Der Wechsel der Gruppen sorgt dafür, dass jedes Kind beide Töne und das Singen erlebt.",
+   "diff": "Alle begleiten dasselbe Lied. Basis: zwei Zeilen im Plan, ein Ton mit Handzeichen. Erweitert: alle Zeilen, Spiel nur nach dem Plan ohne Handzeichen, Begründung mit den Akkordtönen. Die Lehrkraft entscheidet im Partnerplan: Wer Zeile 1 fehlerfrei hat, geht weiter.",
+   "schwierig": "Kinder wechseln mit den Silben: je Takt einmal auf die Eins klopfen lassen. Am Zeilenende, wo kaum gesungen wird, lassen manche den Schlag aus: zeigen, dass auch dort ein Ton im Plan steht. Die Singgruppe hört sich nicht: Bausteine leiser anschlagen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören des Liedes mit nur einem Begleitton durch ein Handzeichen die Stelle, an der der Ton d nicht passt, anzeigen.",
+   "Die Schülerinnen und Schüler können mit Liedblatt und Akkordbuchstaben Takt für Takt die Grundtöne d und a eintragen.",
+   "Die Schülerinnen und Schüler können nach dem eigenen Plan auf Klangbausteinen gleichmäßig und leise den passenden Grundton zum Lied spielen.",
+   "Die Schülerinnen und Schüler können am Beispiel von Tom, der nur d spielt, mit Blick auf die Akkordbuchstaben begründen, warum ein Ton allein nicht zum ganzen Lied passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k3",
+   "name": "Zwei Grundtöne für Hänsel und Gretel",
+   "s": {
+    "titel": "Zwei Töne begleiten ein Lied",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Klangbausteine d und a.\n**Akkord** D hat den **Grundton** d, A und A7 haben a. Er gilt bis zum nächsten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "lied": "haensel-und-gretel",
+     "titel": false,
+     "text": true,
+     "akk": true,
+     "str": false,
+     "quelle": true,
+     "gr": "klein",
+     "tr": 0,
+     "typ": "liedblatt"
+    },
+    {
+     "anw": "Schreibe die Grundtöne zur 1. Zeile. Spielt und singt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1. Zeile",
+       "d",
+       "[d]",
+       "[a]",
+       "[d]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nun Zeile 2 bis 4. „Sie“ ist noch kein Takt. Spielt das ganze Lied.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "2. Zeile",
+       "[d]",
+       "[d]",
+       "[a]",
+       "[d]"
+      ],
+      [
+       "3. Zeile",
+       "[a]",
+       "[a]",
+       "[d]",
+       "[d]"
+      ],
+      [
+       "4. Zeile",
+       "[d]",
+       "[d]",
+       "[a]",
+       "[d]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Tom spielt nur d. Wo stört das? Warum?",
+     "loesung": "Wo a steht. d passt nicht zu A und A7.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/begleiten#k3"
+  }
+ ]
+}

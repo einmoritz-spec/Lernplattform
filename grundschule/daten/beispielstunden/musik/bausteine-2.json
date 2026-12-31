@@ -1,0 +1,517 @@
+{
+ "thema": "musik/bausteine",
+ "titel": "Kuckuck, wo bist du? Rufen und antworten mit so und mi",
+ "kurz": "Die Kinder werden singend gerufen, lernen am Kuckuckslied so und mi, spielen Ruf und Antwort auf zwei Stäben und schreiben eigene Rufe mit Kreisen auf.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit der Rufterz so und mi rufen und auf einen Ruf singend antworten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-27",
+    "t": "5-3 Rufterz (So-Mi)"
+   }
+  },
+  "kinderziel": "Heute rufe ich mit zwei Tönen und antworte, wenn mich jemand ruft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von zwei Tönen",
+     "mass": "mit der Hand hoch oder tief",
+     "inhalt": "den höheren Ton so und den tieferen Ton mi",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an zwei Tönen, die mit deutlich verschiedener Handhöhe gezeigt und wiederholt werden",
+     "erw": "an vier Tönen hintereinander ohne Mitzeigen der Lehrkraft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Stimme oder durch Mitzeigen",
+     "mass": "möglichst genau",
+     "inhalt": "den Ruf mit so und mi",
+     "op": "nachsingen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitsingen im Chor oder durch Handzeichen",
+     "erw": "allein oder zu zweit mit Handzeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf zwei Klangstäben",
+     "mass": "abwechselnd mit dem Partnerkind",
+     "inhalt": "einen Ruf und eine Antwort",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ruf „so mi“ und derselben Antwort",
+     "erw": "mit einem eigenen Ruf aus vier Tönen und einer anderen Antwort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Kreisen auf dem Blatt",
+     "mass": "für das Partnerkind singbar",
+     "inhalt": "eigene Rufe aus so und mi",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Tönen für den Namen",
+     "erw": "mit vier Tönen und Wörtern darunter"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer ruft mich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt sich in die Mitte, hält eine Hand hoch, die andere tief. Singt ohne Ansage einen Namen auf zwei Tönen: erste Silbe hoch (so), zweite tief (mi), zum Beispiel „Le-na“. Die Hand geht mit.\nRuft so drei bis vier Kinder. Wer gerufen wird, antwortet singend „Ja, hier!“ auf denselben zwei Tönen: „Ja“ hoch, „hier“ tief.\nLädt alle ein, die Rufe gemeinsam mit der Hand zu begleiten.\nEin Name mit nur einer Silbe wird auf beide Töne gezogen, zum Beispiel „To-om“.",
+    "kinder": "Hören und schauen der Hand zu.\nWer gerufen wird, singt, spricht oder winkt zurück. Niemand muss allein singen.\nZeigen beim Mitmachen hoch und tief mit der Hand.\nSagen: „Das klingt, wie wenn man jemanden ruft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stimme und Hände"
+     }
+    ],
+    "kommentar": "Der eigene Name ist ein Grund, genau hinzuhören. Die Hand macht die Höhe sichtbar, bevor ein Silbenname fällt."
+   },
+   {
+    "phase": "Der Kuckuck ruft: so und mi",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Singt den Anfang von „Kuckuck, Kuckuck, ruft’s aus dem Wald“ (F-Dur, Dreiertakt, ruhig): „Kuckuck, Kuckuck, ruft’s aus dem Wald.“\nSagt: „Ihr singt nur den Kuckuck. Ich singe den Rest.“\nFragt: „Welcher Ton ist höher, Kuck oder uck?“\nErklärt: „Der höhere Ton heißt so, der tiefere mi.“ Zeigt so mit der Hand in Stirnhöhe, mi in Brusthöhe. Lässt „so mi“ zweimal nachsingen.",
+    "kinder": "Singen „Ku-ckuck“ mit: Die erste Silbe hoch, die zweite tief.\nAntworten: „Kuck ist höher.“\nSingen „so mi“ und zeigen die Höhe mit der Hand.\nWer nicht singen mag, zeigt nur mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Kuckuck, Kuckuck, ruft’s aus dem Wald“ im Liederbuch der App"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild so und mi"
+     }
+    ],
+    "kommentar": "Ein bekanntes Lied gibt den zwei Tönen einen festen Klang. Der Name kommt erst, nachdem die Höhe gehört und gezeigt wurde."
+   },
+   {
+    "phase": "Rufen und antworten auf zwei Stäben",
+    "min": 12,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Auf jedem Tisch liegen ein Stabspiel oder zwei Klangbausteine mit den Tönen c oben (so) und a (mi), andere Stäbe sind abgenommen.\nMacht vor: Ruf „so so mi“ spielen und dazu singen, Antwort „so mi mi“. Der Schlägel prallt vom Stab zurück.\nSagt: „Ein Paar ruft, das andere antwortet. Die Antwort endet immer auf mi. Nach vier Runden tauscht ihr.“\nStopp-Zeichen: Hand hoch, Schlägel liegen auf dem Tisch. Es wird leise gespielt.\nGeht herum und fragt: „Welcher Ton war zuletzt?“",
+    "kinder": "Zwei Kinder rufen, zwei hören zu und zeigen die Höhe mit der Hand.\nDie anderen antworten und enden auf mi.\nTauschen nach vier Runden die Rollen.\nLegen beim Stopp-Zeichen die Schlägel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stabspiel oder 2 Klangbausteine (a und hohes c), 2 Schlägel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Das Spielen macht so und mi zu zwei Orten: hoch ist rechts, tief ist links. Frage und Antwort gibt jedem Kind einen Grund, auf das andere Paar zu warten.",
+    "auftrag": [
+     "10 Minuten",
+     "Ruft und antwortet mit zwei Tönen.",
+     "In der Vierergruppe, Paar gegen Paar",
+     "Handzeichen, Tafelbild so und mi",
+     "Fertig, wenn jedes Paar zweimal gerufen und zweimal geantwortet hat.",
+     "Das hörende Paar zeigt mit der Hand",
+     "Ruf und Antwort auf den Stäben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ruf „so mi“, Antwort „so mi“. Ein Kind spielt, das andere singt oder zeigt dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eigener Ruf aus vier Tönen, die Antwort ist anders und endet auf mi."
+     }
+    ]
+   },
+   {
+    "phase": "Rufe aufschreiben",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus.\nAufgabe 1: liest den ersten Ruf mit den Kindern.\nAufgabe 2: singt für jede Nummer vier Töne auf „lu“, zweimal hintereinander. Singt vor jeder Nummer zuerst „so, mi“ mit den Silben.\nNummer 1: so mi so mi. Nummer 2: so so mi so. Nummer 3: mi mi so mi.\nAufgabe 3: „Überlegt, wen ihr ruft. Schreibt die Wörter darunter.“",
+    "kinder": "Schreiben so oder mi unter die Kreise und singen leise.\nMalen bei Aufgabe 2 zu jedem Ton einen Kreis aus.\nErfinden Ruf und Antwort, malen und schreiben sie auf.\nDas Partnerkind singt den Ruf vom Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Rufen mit so und mi"
+     },
+     {
+      "typ": "frei",
+      "name": "rote oder andere bunte Stifte"
+     }
+    ],
+    "kommentar": "Was die Kinder gerade gesungen und gespielt haben, bekommt jetzt Zeichen. Ob der Zettel klingt wie gemeint, prüft das Partnerkind sofort.",
+    "auftrag": [
+     "10 Minuten",
+     "Höre, male Kreise und erfinde einen Ruf.",
+     "Allein, Aufgabe 3 zu zweit",
+     "Tafelbild, Stabspiel auf dem Tisch",
+     "Fertig, wenn unter jedem Ton deines Rufs ein Wort oder eine Silbe steht.",
+     "Partnerkind singt deinen Ruf",
+     "Blatt „Rufen mit so und mi“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2. Bei Aufgabe 3 nur den Namen des Partnerkindes mit so und mi malen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben. Ruf und Antwort mit vier Tönen, auf den Stäben vorspielen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Rufe im Kreis",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Lässt Paare ihren Ruf und ihre Antwort singen oder spielen. Die Klasse singt den Ruf als Echo.\nFragt nach jedem Paar: „Welcher Ton kam zuletzt?“\nFragt: „Wann ruft ihr draußen jemanden so?“\nLässt Smileys zeigen: „Ich höre, ob ein Ton so oder mi ist.“",
+    "kinder": "Paare zeigen ihren Ruf, die anderen singen ihn nach und zeigen die Höhe.\nAntworten: „mi“ oder „so“.\nNennen Beispiele, zum Beispiel beim Abholen oder Verstecken.\nZeigen ihren Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Blätter, 2 Klangbausteine a und c vorn"
+     }
+    ],
+    "kommentar": "Das Echo der Klasse gibt dem Paar eine Rückmeldung ohne Bewertung. Die Frage nach dem letzten Ton richtet das Ohr auf das Ziel der Stunde."
+   }
+  ],
+  "material": "Je Vierergruppe (6 Gruppen): 1 Stabspiel oder 2 Klangbausteine (a und hohes c), 2 Schlägel\nLehrkraft: 2 Klangbausteine a und c, Liederbuch der App oder gedrucktes Lied\nJe Kind: Blatt „Rufen mit so und mi“, 1 bunter Stift, Bleistift",
+  "notizen": "Plan B\n– Zu wenige Stabspiele: so mit den Händen auf dem Kopf, mi auf den Schultern. Dazu singen.\n– Die Lehrkraft singt ungern: „so“ und „mi“ auf den Klangbausteinen c und a anschlagen, die Kinder summen nach.\nErwartete Ergebnisse\n– Blatt Aufgabe 1: so mi so so mi so mi mi.\n– Aufgabe 2: Nummer 1 so mi so mi, Nummer 2 so so mi so, Nummer 3 mi mi so mi.\nOrganisation\n– Stopp-Zeichen: Hand hoch, Schlägel auf den Tisch.\n– Schlägel erst nach dem Vormachen austeilen.\n– Niemand muss allein singen.",
+  "sachanalyse": "Die Rufterz\n– Die Rufterz heißt in Tonsilben so–mi und ist eine kleine Terz [[muswess 36]] [[musstad 155]]\n– Sie bewegt sich zwischen einem höheren Rufton und der tieferen Ruhelage und ist Ausgangspunkt der Melodik in Liedern, die Kinder selbst weitergeben und erfinden [[musknlied]]\n– Eine kleine Terz besteht aus einem Ganzton und einem Halbton [[musterz]]\n– Die Leiermelodie so–la–so–mi nimmt den Ton la hinzu [[musstad 155]]\nFrage und Antwort\n– Bei Frage und Antwort wird ein vorgegebenes Muster nicht nur wiederholt, sondern ergänzt [[muabrun 83]]\n– Beim Improvisieren wird Musik zugleich erfunden und ausgeführt, ohne offenkundige unmittelbare Vorbereitung [[musoemimp]]\nSilben und Handzeichen\n– Die relative Solmisation nennt den Grundton in Dur do und in Moll la, unabhängig von der absoluten Tonhöhe [[muabrun 83]]\n– Die heute üblichen Handzeichen gehen auf Curwen zurück und werden meist in der Form Kodálys verwendet [[musorste 215]]\nUrmelodie oder Gewohnheit\n– Ob alle Kinder Intervalle in derselben angeborenen Reihenfolge erwerben, ist umstritten: Stadler Elmer sieht dafür in genauen Analysen keine Bestätigung [[musstad 156]]\n– Die Fertigkeiten und Konventionen des Liedersingens erwerben Kinder nach ihrer Darstellung meist nebenbei durch den Umgang mit kindgerechtem Liedgut [[musstad 158]]",
+  "lernvoraussetzungen": "Die Kinder singen einfache Rufe und Lieder mit, halten einen Schlägel und spielen abwechselnd mit anderen. Sie schreiben kurze Wörter. Tonsilben müssen noch nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "höher und tiefer mit der Hand zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Schlägel locker führen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "warten, bis das andere Paar fertig ist",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hoch und tief wird mit laut und leise verwechselt."
+    },
+    {
+     "t": "Der Schlägel bleibt auf dem Stab liegen und der Ton klingt stumpf."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fester Ruf „so mi“ und Mitzeigen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Rufe mit vier Tönen und andere Antworten für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "so und mi immer zusammen mit der Handhöhe sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stabspiele vorher bis auf a und hohes c abbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Lied „Kuckuck, Kuckuck“ anhören und den Ruf selbst singen oder auf c und a spielen",
+    "tage": 2
+   },
+   {
+    "t": "Je Tisch Klangbausteine a und hohes c bereitstellen, andere Stäbe abnehmen",
+    "tage": 0
+   },
+   {
+    "t": "Blätter kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild so und mi",
+    "art": "text",
+    "text": "Rufen mit zwei Tönen\n\nso          (hoch, Hand an der Stirn)\n\n\nmi          (tief, Hand vor der Brust)\n\nRuf:  Le     na        Antwort:  Ja     hier\n      so     mi                  so     mi"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ruf mit la",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Vormachen",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Singt „so la so mi“ auf „na“ und zeigt die vier Höhen mit der Hand, la ein Stück über so. Fragt: „Welcher Ton ist neu?“",
+   "kinder": "Singen nach und zeigen mit.\nMelden sich beim neuen Ton: „Der zweite ist noch höher.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stimme und Hände"
+    }
+   ],
+   "kommentar": "Die Leiermelodie zeigt, dass zum Rufen ein dritter Ton passt, und schärft das Unterscheiden. Lohnt sich, wenn die Klasse so und mi sicher trifft."
+  },
+  "dida": {
+   "exemplar": "Die Rufterz zeigt an zwei Tönen, was eine Melodie ausmacht: Töne sind höher oder tiefer, sie folgen in einer Reihenfolge, und man kann sie wiederholen oder beantworten. An so und mi lässt sich dieses Verhältnis hören, zeigen, spielen und aufschreiben.",
+   "gegenwart": "Wer auf dem Pausenhof oder beim Versteckspiel einen Namen ruft, kann dafür zwei Töne benutzen. Die Kinder können den Ruf dort sofort ausprobieren, und das Kuckuckslied der Stunde bringt denselben Tonfall als Tierruf mit.",
+   "zukunft": "Mit so und mi beginnt der Weg zu weiteren Tönen: la für die Leiermelodie, später die Fünftonreihe und das Notensystem. Das Hören von oben und unten wird beim Spielen und beim Lesen von Noten gebraucht.",
+   "struktur": "Zwei Töne stehen in einem festen Abstand. So liegt höher als mi, unabhängig davon, auf welchem Ton man beginnt. Ein Ruf stellt eine Folge vor, die Antwort nimmt sie auf oder verändert sie und endet auf dem tiefen Ton.",
+   "zugang": "Der eigene Name, gesungen auf zwei Tönen, macht neugierig und fordert eine Antwort. Die Hand zeigt die Höhe mit, deshalb ist der Unterschied sichtbar. Beim Spielen liegt so rechts und mi links, das Gehörte bekommt einen Ort.",
+   "reduktion": "Es geht nur um zwei Töne und um kurze Rufe. Notenlinien, Taktarten und die Intervallbezeichnung Terz bleiben weg. Gespielt wird auf a und hohem c, damit die Stäbe zum Lied in F passen. Die Silben benennen die Stellung eines Tons in der Tonart, nicht einen festen Stab.",
+   "methodik": "Erst werden Kinder gerufen und antworten, dann bekommt das Gehörte Namen, erst danach kommen Stäbe und Blatt. Würde man mit den Stäben beginnen, hörten viele nur ihr eigenes Anschlagen. Die Vierergruppe mit zwei Rollen sorgt dafür, dass ein Paar immer zuhört.",
+   "diff": "Alle rufen, antworten und malen. Basis bleibt bei „so mi“ und zeigt mit, auf dem Blatt nur der Name. Erweitert erfindet vier Töne und eine andere Antwort. Entschieden wird am Tisch: Wer den Ruf zweimal richtig spielt, darf ihn verändern.",
+   "schwierig": "Kinder hören laut statt hoch: beide Töne gleich leise anschlagen und nur die Hand bewegen. Ein Kind singt nicht: es zeigt und spielt. In der Gruppe spielen alle zugleich: Stopp-Zeichen, dann ruft erst wieder ein Paar."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von zwei Tönen mit der Hand hoch oder tief den höheren Ton so und den tieferen Ton mi unterscheiden.",
+   "Die Schülerinnen und Schüler können mit der Stimme oder durch Mitzeigen möglichst genau den Ruf mit so und mi nachsingen.",
+   "Die Schülerinnen und Schüler können auf zwei Klangstäben abwechselnd mit dem Partnerkind einen Ruf und eine Antwort spielen.",
+   "Die Schülerinnen und Schüler können mit den Kreisen auf dem Blatt für das Partnerkind singbar eigene Rufe aus so und mi aufschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Rufterz: rufen mit so und mi",
+   "s": {
+    "titel": "Rufen mit so und mi",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Die Rufterz",
+     "text": "Mit zwei Tönen kannst du rufen: **so** klingt höher, **mi** klingt tiefer.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe **so** oder **mi** darunter. Singe den Ruf. Zeige hoch und tief mit der Hand.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODQgMzYnIHdpZHRoPScxNDcyJyBoZWlnaHQ9JzI4OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSI2IiB5MT0iNiIgeDI9IjE3OCIgeTI9IjYiIHN0cm9rZT0iI2I5YzBjOCIgc3Ryb2tlLXdpZHRoPSIwLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjEuMiAxLjIiLz48bGluZSB4MT0iNiIgeTE9IjE4IiB4Mj0iMTc4IiB5Mj0iMTgiIHN0cm9rZT0iI2I5YzBjOCIgc3Ryb2tlLXdpZHRoPSIwLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjEuMiAxLjIiLz48Y2lyY2xlIGN4PSIxNi43NSIgY3k9IjYiIHI9IjQuNCIgZmlsbD0iI2NmZDZkZSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI5LjI1IiB5MT0iMzQiIHgyPSIyNC4yNSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjE2Ljc1IiB5PSIzMi42IiBmb250LXNpemU9IjYuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSI+c288L3RleHQ+PGNpcmNsZSBjeD0iMzguMjUiIGN5PSIxOCIgcj0iNC40IiBmaWxsPSIjY2ZkNmRlIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjMwLjc1IiB5MT0iMzQiIHgyPSI0NS43NSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjM4LjI1IiB5PSIzMi42IiBmb250LXNpemU9IjYuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSI+bWk8L3RleHQ+PGNpcmNsZSBjeD0iNTkuNzUiIGN5PSI2IiByPSI0LjQiIGZpbGw9IiNjZmQ2ZGUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNTIuMjUiIHkxPSIzNCIgeDI9IjY3LjI1IiB5Mj0iMzQiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iODEuMjUiIGN5PSI2IiByPSI0LjQiIGZpbGw9IiNjZmQ2ZGUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNzMuNzUiIHkxPSIzNCIgeDI9Ijg4Ljc1IiB5Mj0iMzQiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTAyLjc1IiBjeT0iMTgiIHI9IjQuNCIgZmlsbD0iI2NmZDZkZSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI5NS4yNSIgeTE9IjM0IiB4Mj0iMTEwLjI1IiB5Mj0iMzQiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTI0LjI1IiBjeT0iNiIgcj0iNC40IiBmaWxsPSIjY2ZkNmRlIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjExNi43NSIgeTE9IjM0IiB4Mj0iMTMxLjc1IiB5Mj0iMzQiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iMTQ1Ljc1IiBjeT0iMTgiIHI9IjQuNCIgZmlsbD0iI2NmZDZkZSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIxMzguMjUiIHkxPSIzNCIgeDI9IjE1My4yNSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjE2Ny4yNSIgY3k9IjE4IiByPSI0LjQiIGZpbGw9IiNjZmQ2ZGUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTU5Ljc1IiB5MT0iMzQiIHgyPSIxNzQuNzUiIHkyPSIzNCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48L3N2Zz4=",
+     "ratio": 0.1956521739130435,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODQgMzYnIHdpZHRoPScxNDcyJyBoZWlnaHQ9JzI4OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSI2IiB5MT0iNiIgeDI9IjE3OCIgeTI9IjYiIHN0cm9rZT0iI2I5YzBjOCIgc3Ryb2tlLXdpZHRoPSIwLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjEuMiAxLjIiLz48bGluZSB4MT0iNiIgeTE9IjE4IiB4Mj0iMTc4IiB5Mj0iMTgiIHN0cm9rZT0iI2I5YzBjOCIgc3Ryb2tlLXdpZHRoPSIwLjMiIHN0cm9rZS1kYXNoYXJyYXk9IjEuMiAxLjIiLz48Y2lyY2xlIGN4PSIxNi43NSIgY3k9IjYiIHI9IjQuNCIgZmlsbD0iI2NmZDZkZSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI5LjI1IiB5MT0iMzQiIHgyPSIyNC4yNSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjE2Ljc1IiB5PSIzMi42IiBmb250LXNpemU9IjYuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSI+c288L3RleHQ+PGNpcmNsZSBjeD0iMzguMjUiIGN5PSIxOCIgcj0iNC40IiBmaWxsPSIjY2ZkNmRlIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjMwLjc1IiB5MT0iMzQiIHgyPSI0NS43NSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjM4LjI1IiB5PSIzMi42IiBmb250LXNpemU9IjYuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSI+bWk8L3RleHQ+PGNpcmNsZSBjeD0iNTkuNzUiIGN5PSI2IiByPSI0LjQiIGZpbGw9IiNjZmQ2ZGUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNTIuMjUiIHkxPSIzNCIgeDI9IjY3LjI1IiB5Mj0iMzQiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iNTkuNzUiIHk9IjMyLjYiIGZvbnQtc2l6ZT0iNi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij5zbzwvdGV4dD48Y2lyY2xlIGN4PSI4MS4yNSIgY3k9IjYiIHI9IjQuNCIgZmlsbD0iI2NmZDZkZSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI3My43NSIgeTE9IjM0IiB4Mj0iODguNzUiIHkyPSIzNCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSI4MS4yNSIgeT0iMzIuNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPnNvPC90ZXh0PjxjaXJjbGUgY3g9IjEwMi43NSIgY3k9IjE4IiByPSI0LjQiIGZpbGw9IiNjZmQ2ZGUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iOTUuMjUiIHkxPSIzNCIgeDI9IjExMC4yNSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjEwMi43NSIgeT0iMzIuNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPm1pPC90ZXh0PjxjaXJjbGUgY3g9IjEyNC4yNSIgY3k9IjYiIHI9IjQuNCIgZmlsbD0iI2NmZDZkZSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIxMTYuNzUiIHkxPSIzNCIgeDI9IjEzMS43NSIgeTI9IjM0IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjEyNC4yNSIgeT0iMzIuNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPnNvPC90ZXh0PjxjaXJjbGUgY3g9IjE0NS43NSIgY3k9IjE4IiByPSI0LjQiIGZpbGw9IiNjZmQ2ZGUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTM4LjI1IiB5MT0iMzQiIHgyPSIxNTMuMjUiIHkyPSIzNCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSIxNDUuNzUiIHk9IjMyLjYiIGZvbnQtc2l6ZT0iNi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij5taTwvdGV4dD48Y2lyY2xlIGN4PSIxNjcuMjUiIGN5PSIxOCIgcj0iNC40IiBmaWxsPSIjY2ZkNmRlIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE1OS43NSIgeTE9IjM0IiB4Mj0iMTc0Ljc1IiB5Mj0iMzQiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMTY3LjI1IiB5PSIzMi42IiBmb250LXNpemU9IjYuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+bWk8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Du hörst vier Töne. Male für jeden Ton einen Kreis aus.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODQgMzInIHdpZHRoPScxNDcyJyBoZWlnaHQ9JzI1NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9IjUiIHk9IjE0LjYiIGZvbnQtc2l6ZT0iNi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+c288L3RleHQ+PHRleHQgeD0iNSIgeT0iMjYuNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5taTwvdGV4dD48cmVjdCB4PSIxMiIgeT0iMC40IiB3aWR0aD0iNTMiIGhlaWdodD0iMzEiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTkzOWUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iMzguNSIgeT0iNi4zIiBmb250LXNpemU9IjUuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMjAiIGN5PSIyNSIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMzIuMyIgY3k9IjEzIiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIzMi4zIiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjQ0LjYiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iNDQuNiIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSI1Ni45IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjU2LjkiIGN5PSIyNSIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iNjkiIHk9IjAuNCIgd2lkdGg9IjUzIiBoZWlnaHQ9IjMxIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MzllIiBzdHJva2Utd2lkdGg9IjAuNCIvPjx0ZXh0IHg9Ijk1LjUiIHk9IjYuMyIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxjaXJjbGUgY3g9Ijc3IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9Ijg5LjMiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iODkuMyIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMDEuNiIgY3k9IjEzIiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMDEuNiIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMTMuOSIgY3k9IjEzIiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMTMuOSIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSIxMjYiIHk9IjAuNCIgd2lkdGg9IjUzIiBoZWlnaHQ9IjMxIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MzllIiBzdHJva2Utd2lkdGg9IjAuNCIvPjx0ZXh0IHg9IjE1Mi41IiB5PSI2LjMiIGZvbnQtc2l6ZT0iNS41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48Y2lyY2xlIGN4PSIxMzQiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMTM0IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE0Ni4zIiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE0Ni4zIiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE1OC42IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE1OC42IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE3MC45IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE3MC45IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjwvc3ZnPg==",
+     "ratio": 0.17391304347826086,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODQgMzInIHdpZHRoPScxNDcyJyBoZWlnaHQ9JzI1NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9IjUiIHk9IjE0LjYiIGZvbnQtc2l6ZT0iNi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+c288L3RleHQ+PHRleHQgeD0iNSIgeT0iMjYuNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5taTwvdGV4dD48cmVjdCB4PSIxMiIgeT0iMC40IiB3aWR0aD0iNTMiIGhlaWdodD0iMzEiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTkzOWUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iMzguNSIgeT0iNi4zIiBmb250LXNpemU9IjUuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PGNpcmNsZSBjeD0iMjAiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZDIyZjI3IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMjAiIGN5PSIyNSIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMzIuMyIgY3k9IjEzIiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIzMi4zIiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjQ0LjYiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZDIyZjI3IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iNDQuNiIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSI1Ni45IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjU2LjkiIGN5PSIyNSIgcj0iNC40IiBmaWxsPSIjZDIyZjI3IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHJlY3QgeD0iNjkiIHk9IjAuNCIgd2lkdGg9IjUzIiBoZWlnaHQ9IjMxIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MzllIiBzdHJva2Utd2lkdGg9IjAuNCIvPjx0ZXh0IHg9Ijk1LjUiIHk9IjYuMyIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0PjxjaXJjbGUgY3g9Ijc3IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9Ijg5LjMiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZDIyZjI3IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iODkuMyIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMDEuNiIgY3k9IjEzIiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMDEuNiIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMTMuOSIgY3k9IjEzIiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMTMuOSIgY3k9IjI1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48cmVjdCB4PSIxMjYiIHk9IjAuNCIgd2lkdGg9IjUzIiBoZWlnaHQ9IjMxIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MzllIiBzdHJva2Utd2lkdGg9IjAuNCIvPjx0ZXh0IHg9IjE1Mi41IiB5PSI2LjMiIGZvbnQtc2l6ZT0iNS41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48Y2lyY2xlIGN4PSIxMzQiIGN5PSIxMyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMTM0IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE0Ni4zIiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE0Ni4zIiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE1OC42IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE1OC42IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE3MC45IiBjeT0iMTMiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjE3MC45IiBjeT0iMjUiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "Erfinde einen Ruf und eine Antwort. Male Kreise aus und schreibe Wörter darunter. Singt zu zweit.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "partner"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODQgNDQnIHdpZHRoPScxNDcyJyBoZWlnaHQ9JzM1MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9IjUiIHk9IjE2LjYiIGZvbnQtc2l6ZT0iNi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+c288L3RleHQ+PHRleHQgeD0iNSIgeT0iMjguNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5taTwvdGV4dD48cmVjdCB4PSIxMiIgeT0iMC40IiB3aWR0aD0iODIiIGhlaWdodD0iNDMiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTkzOWUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iNTMiIHk9IjYuOCIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5EZWluIFJ1ZjwvdGV4dD48Y2lyY2xlIGN4PSIyMyIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIyMyIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTQuNSIgeTE9IjQwIiB4Mj0iMzEuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjQzIiBjeT0iMTUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjQzIiBjeT0iMjciIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIzNC41IiB5MT0iNDAiIHgyPSI1MS41IiB5Mj0iNDAiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGNpcmNsZSBjeD0iNjMiIGN5PSIxNSIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iNjMiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjU0LjUiIHkxPSI0MCIgeDI9IjcxLjUiIHkyPSI0MCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Y2lyY2xlIGN4PSI4MyIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSI4MyIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNzQuNSIgeTE9IjQwIiB4Mj0iOTEuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxyZWN0IHg9Ijk3IiB5PSIwLjQiIHdpZHRoPSI4MiIgaGVpZ2h0PSI0MyIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhhOTM5ZSIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48dGV4dCB4PSIxMzgiIHk9IjYuOCIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5EaWUgQW50d29ydDwvdGV4dD48Y2lyY2xlIGN4PSIxMDgiIGN5PSIxNSIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iMTA4IiBjeT0iMjciIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI5OS41IiB5MT0iNDAiIHgyPSIxMTYuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjEyOCIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxMjgiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjExOS41IiB5MT0iNDAiIHgyPSIxMzYuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjE0OCIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxNDgiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjEzOS41IiB5MT0iNDAiIHgyPSIxNTYuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxjaXJjbGUgY3g9IjE2OCIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxNjgiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE1OS41IiB5MT0iNDAiIHgyPSIxNzYuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjwvc3ZnPg==",
+     "ratio": 0.2391304347826087,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: „Lena, komm her!“ „Ich komme gleich!“",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODQgNDQnIHdpZHRoPScxNDcyJyBoZWlnaHQ9JzM1MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9IjUiIHk9IjE2LjYiIGZvbnQtc2l6ZT0iNi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+c288L3RleHQ+PHRleHQgeD0iNSIgeT0iMjguNiIgZm9udC1zaXplPSI2LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5taTwvdGV4dD48cmVjdCB4PSIxMiIgeT0iMC40IiB3aWR0aD0iODIiIGhlaWdodD0iNDMiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTkzOWUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iNTMiIHk9IjYuOCIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj5EZWluIFJ1ZjwvdGV4dD48Y2lyY2xlIGN4PSIyMyIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIyMyIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTQuNSIgeTE9IjQwIiB4Mj0iMzEuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjIzIiB5PSIzOC42IiBmb250LXNpemU9IjUuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+TGU8L3RleHQ+PGNpcmNsZSBjeD0iNDMiIGN5PSIxNSIgcj0iNC40IiBmaWxsPSIjZDIyZjI3IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGNpcmNsZSBjeD0iNDMiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjM0LjUiIHkxPSI0MCIgeDI9IjUxLjUiIHkyPSI0MCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSI0MyIgeT0iMzguNiIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPm5hLDwvdGV4dD48Y2lyY2xlIGN4PSI2MyIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSI2MyIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNTQuNSIgeTE9IjQwIiB4Mj0iNzEuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjYzIiB5PSIzOC42IiBmb250LXNpemU9IjUuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+a29tbTwvdGV4dD48Y2lyY2xlIGN4PSI4MyIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSI4MyIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iNzQuNSIgeTE9IjQwIiB4Mj0iOTEuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjgzIiB5PSIzOC42IiBmb250LXNpemU9IjUuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+aGVyITwvdGV4dD48cmVjdCB4PSI5NyIgeT0iMC40IiB3aWR0aD0iODIiIGhlaWdodD0iNDMiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTkzOWUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iMTM4IiB5PSI2LjgiIGZvbnQtc2l6ZT0iNS41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+RGllIEFudHdvcnQ8L3RleHQ+PGNpcmNsZSBjeD0iMTA4IiBjeT0iMTUiIHI9IjQuNCIgZmlsbD0iI2QyMmYyNyIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjEwOCIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iOTkuNSIgeTE9IjQwIiB4Mj0iMTE2LjUiIHkyPSI0MCIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSIxMDgiIHk9IjM4LjYiIGZvbnQtc2l6ZT0iNS41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij5JY2g8L3RleHQ+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMTUiIHI9IjQuNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNSIvPjxjaXJjbGUgY3g9IjEyOCIgY3k9IjI3IiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTE5LjUiIHkxPSI0MCIgeDI9IjEzNi41IiB5Mj0iNDAiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMTI4IiB5PSIzOC42IiBmb250LXNpemU9IjUuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+a29tPC90ZXh0PjxjaXJjbGUgY3g9IjE0OCIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNkMjJmMjciIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxNDgiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjEzOS41IiB5MT0iNDAiIHgyPSIxNTYuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjE0OCIgeT0iMzguNiIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPm1lPC90ZXh0PjxjaXJjbGUgY3g9IjE2OCIgY3k9IjE1IiByPSI0LjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48Y2lyY2xlIGN4PSIxNjgiIGN5PSIyNyIgcj0iNC40IiBmaWxsPSIjZDIyZjI3IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjE1OS41IiB5MT0iNDAiIHgyPSIxNzYuNSIgeTI9IjQwIiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjE2OCIgeT0iMzguNiIgZm9udC1zaXplPSI1LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPmdsZWljaCE8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    }
+   ],
+   "von": "ab:musik/bausteine#k2"
+  }
+ ]
+}

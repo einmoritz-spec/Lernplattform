@@ -1,0 +1,466 @@
+{
+ "thema": "musik/orff",
+ "titel": "Die Tontreppe: Wir bauen Tonwege am Stabspiel",
+ "kurz": "Die Kinder lernen den federnden Anschlag, vergleichen Stablänge und Tonhöhe und erfinden in Gruppen einen Tonweg aus vier Karten.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Spieltechnik am Stabspiel für hohe und tiefe Töne anwenden",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "die dem Instrument entsprechende Spieltechnik anwenden,"
+   }
+  },
+  "kinderziel": "Heute spiele ich am Stabspiel locker hoch und tief und baue einen Tonweg.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Stabspiel",
+     "mass": "mit federndem Schlag aus dem Handgelenk",
+     "inhalt": "kurze Rhythmen",
+     "op": "nachspielen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Schlägel auf einem einzigen Stab",
+     "erw": "mit zwei Schlägeln im Wechsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Stäben des Stabspiels",
+     "mass": "mit dem Vergleich von Länge und Klang",
+     "inhalt": "den Zusammenhang zwischen Stablänge und Tonhöhe",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Der lange Stab klingt …“",
+     "erw": "mit einer Vorhersage für einen noch nicht gespielten Stab"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit vier Karten in selbst gewählter Reihenfolge",
+     "inhalt": "einen Tonweg",
+     "op": "erfinden und vorspielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten „hoch“ und „tief“",
+     "erw": "mit allen vier Karten und einem eigenen Anfangs- und Schlusszeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorspiel der anderen",
+     "mass": "leise bis zum letzten Ton",
+     "inhalt": "die Tonwege",
+     "op": "verfolgen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitzeigen mit der Hand in der Höhe",
+     "erw": "durch Legen der gehörten Karten in der richtigen Reihenfolge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Töne steigen die Treppe",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt ein dünnes Buch unter das Ende eines Xylophons mit den kurzen Stäben, sodass der längste Stab am tiefsten liegt. Sagt nichts.\nSingt „Alle meine Entchen“ bis „Entchen“ (4/4-Takt, hier von c aus: c d e f g g) und schlägt die Töne auf dem Stabspiel an.\nSingt noch einmal und zeigt jede Tonhöhe mit der Hand. Alle machen mit.\nFragt: „Wo liegt auf dem Stabspiel der tiefe Ton, wo der hohe? Was fällt euch an den Stäben auf?“",
+    "kinder": "Schauen auf die Stäbe und hören.\nHeben beim Singen die Hand immer höher.\nVermuten: „Unten sind die langen Stäbe.“ „Die kurzen klingen hoch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Xylophon, 1 Schlägel, 1 dünnes Buch"
+     }
+    ],
+    "kommentar": "Die schräg liegende Treppe macht die Höhe sichtbar. Die Vermutung zu den Stäben wird später an jedem Instrument geprüft."
+   },
+   {
+    "phase": "Richtig anschlagen: erst in der Luft, dann am Stab",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Halten: Stiel zwischen Daumen und Zeigefinger, die anderen Finger locker darum, Handrücken nach oben.\nÜbt ohne Instrument: Schlag aus dem Handgelenk, Hand sofort wieder hoch.\nDann am längsten Stab, erst ein Kind je Gruppe, die anderen spielen auf dem Oberschenkel. Echo, langsam: „ta ta ta (Pause)“, „ta ta ti-ti ta“, „ti-ti ta ta-o“.\nZählt vor jedem Echo „eins zwei drei vier“. Wiederholt die drei Rhythmen der Reihe nach und gibt nach je zwei Echos den Schlägel weiter.\nStoppzeichen: flache Hand, Schlägel auf den Tisch.",
+    "kinder": "Halten den Schlägel und wippen aus dem Handgelenk.\nSpielen das Echo nach und federn zurück.\nPrüfen: „Ist der Schlägel gleich wieder oben?“\nGeben den Schlägel weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Echo-Rhythmen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stabspiel mit Schlägel, 6 Stück"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärkeampel"
+     }
+    ],
+    "kommentar": "Die Bewegung ist ohne Klang leichter zu lernen. Das Echo lässt die Kinder sofort hören, ob der Schlägel federt.",
+    "auftrag": [
+     "10 Minuten",
+     "Spiele das Echo mit federndem Schlägel.",
+     "In der Vierergruppe reihum",
+     "Vormachen, Trockenübung auf dem Oberschenkel",
+     "Fertig, wenn jedes Kind zwei Echos gespielt hat.",
+     "Federt der Schlägel gleich zurück?",
+     "Echo-Spiel am längsten Stab"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Schlägel, ein Stab, das Echo im langsamen Tempo."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Schlägel im Wechsel rechts, links, zuerst auf dem längsten, dann auch auf dem kürzesten Stab."
+     }
+    ]
+   },
+   {
+    "phase": "Forschen: Lang oder kurz, tief oder hoch?",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Papierstreifen: „Messt am längsten und am kürzesten Stab, reißt oder knickt die Länge ab. Spielt beide.“\nFragt: „Was sagt die Länge über den Ton?“\nSpielt verdeckt hinter einem Tuch zwei Töne und lässt raten: höher oder tiefer. Fragt jedes Mal: „Ist der zweite Ton höher oder tiefer?“ Vier Paare: c und das hohe c (höher), das hohe c und e (tiefer), d und a (höher), g und c (tiefer).\nFragt: „Wird der Ton tiefer, wenn er leiser wird?“ Lässt jede Gruppe denselben Stab einmal laut und einmal leise anschlagen und beim Ausklingen zuhören.",
+    "kinder": "Messen, spielen und vergleichen.\nSagen: „Je kürzer der Stab, desto höher der Ton.“\nZeigen beim Tonpaar mit dem Daumen nach oben oder unten.\nLassen einen Ton ausklingen: „Er bleibt gleich hoch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen der Tonpaare"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stabspiel, 2 Papierstreifen; 1 Tuch"
+     }
+    ],
+    "kommentar": "Messen und Hören werden an demselben Stab verbunden. Die Frage nach dem Ausklingen trennt Lautstärke und Tonhöhe.",
+    "auftrag": [
+     "8 Minuten",
+     "Miss zwei Stäbe und vergleiche ihren Klang.",
+     "In der Vierergruppe",
+     "Papierstreifen, Satzmuster an der Tafel",
+     "Fertig, wenn ihr den Satz mit „Je … desto“ sagen könnt.",
+     "Zwei Gruppen sagen ihren Satz",
+     "Vergleich der Stablängen"
+    ]
+   },
+   {
+    "phase": "Tonweg bauen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Verteilt je Gruppe die Tonweg-Karten und erklärt jede einmal mit dem Stabspiel: Jede Karte dauert vier Schläge. Bei „rauf“ und „runter“ sind es acht Stäbe, gezählt „1 und 2 und 3 und 4 und“.\n„Jedes Kind wählt eine Karte. Legt sie in eine Reihenfolge und spielt nacheinander. Übt zweimal.“\nZählt für alle Gruppen nacheinander ein: „eins zwei drei vier“.\nLässt die vier Kinder dicht um das Stabspiel sitzen, nur der Schlägel wandert. Erinnert: federn, nicht drücken.",
+    "kinder": "Wählen Karten und legen sie nebeneinander.\nSpielen der Reihe nach, das nächste Kind beginnt, sobald es den Schlägel ruhig hält.\nProben Anfang und Schluss.\nSchreiben den Namen ihres Tonwegs auf einen Zettel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonweg-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Stabspiel, 1 Schlägel, Zettel"
+     }
+    ],
+    "kommentar": "Vier gleich lange Karten geben eine Form, in der die Kinder dennoch wählen. So wird aus Technik und Höhe ein eigenes kurzes Stück.",
+    "auftrag": [
+     "11 Minuten",
+     "Legt und spielt euren Tonweg.",
+     "In der Vierergruppe, jedes Kind eine Karte",
+     "Karten mit Zeichen, Zählen der Lehrkraft",
+     "Fertig, wenn ihr ihn zweimal ganz spielt.",
+     "Probevorspiel für die Nachbargruppe",
+     "Tonweg aus vier Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur die Karten „hoch“ und „tief“ in eigener Reihenfolge spielen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle vier Kartenarten nutzen, ein Anfangs- und Schlusszeichen erfinden."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Vorspiel und Rätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei oder drei Gruppen vorspielen, die wollen; die anderen schließen die Augen und zeigen mit der Hand mit, ob es hoch oder tief klingt. Sichere Kinder legen die gehörten Karten.\nFragt nach jedem Vorspiel: „Welche Karte kam zuerst? Ging der Weg rauf oder runter?“\nZeigt zum Schluss die Karten der Gruppe zur Kontrolle.\nBlitzlicht: „Beim Anschlagen achte ich jetzt auf …“",
+    "kinder": "Spielen vor oder hören zu.\nBeschreiben: „Erst hoch, dann eine Treppe runter.“\nSagen: „dass der Schlägel gleich wieder hochspringt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonweg-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stabspiele"
+     }
+    ],
+    "kommentar": "Die Zuhörenden müssen Höhe und Verlauf allein am Klang erkennen. Das Blitzlicht bindet das Vorspiel an die Spieltechnik zurück."
+   }
+  ],
+  "material": "Mindestens 6 Stabspiele (Xylophon, Metallophon, Glockenspiel) mit Schlägeln, lange Stäbe links\nFür die Lehrkraft 1 Xylophon mit Schlägel und 1 dünnes Buch\n12 Papierstreifen\n1 Tuch\n6 kleine Zettel und Stifte",
+  "notizen": "Plan B\n– Weniger als 6 Stabspiele: Zwei Gruppen teilen sich eines, die wartende Gruppe legt die Karten und singt ihren Tonweg.\n– Ohne Stabspiel: Stimme statt Stab, „hoch“ als helles, „tief“ als brummendes „da“, Treppe als Singen mit steigender Hand.\nErwartetes Ergebnis\n– Am Klasseninstrument klingt der längste Stab tiefer als der kürzeste. Vorher am eigenen Instrument prüfen. Leiser werden ändert die Tonhöhe nicht.\nSicherheit\n– Schlägel nur am Instrument benutzen, nie zum Zeigen auf Kinder.\nOrganisation\n– Stoppzeichen: flache Hand, Schlägel auf den Tisch.\n– Glockenspiele sanft anschlagen. Gruppen mit Abstand setzen.",
+  "sachanalyse": "Die Stabspiele\n– Das Xylophon hat Stäbe aus Holz, sein Name setzt sich aus den griechischen Wörtern für Holz und Stimme zusammen [[mucxylo]]\n– Das Metallophon besteht aus abgestimmten Metallplatten, die mit einem Hammer geschlagen werden [[mucmetal]]\n– Als Stabspiel ist das Glockenspiel eine Reihe abgestimmter Stäbe, Platten oder Röhren aus Stahl [[mucglock]]\n– Ein Schlägel ist ein Stab mit rundem Kopf, etwa aus Holz, Metall oder Filz [[mucschlg]]\nRichtig anschlagen\n– Der Stiel liegt zwischen Daumen und vorderem Zeigefingergelenk, die übrigen Finger umschließen ihn locker (Stingl 1960) [[mucsting 178–182]]\n– Der Schlag kommt aus dem Handgelenk, der Schlägel federt sofort wieder hoch und bleibt nicht liegen (Stingl 1960) [[mucsting 178–182]]\n– Ein Glockenspiel klingt bei hartem Anschlag nicht mehr musikalisch, besonders tiefe Töne brauchen einen sanften Schlag (Stingl 1960) [[mucsting 178–182]]\n– Spielbewegungen sollen aus entspannter Haltung kommen und durch Bewegungsübungen vorbereitet werden [[mucorff]]\nHoch und tief\n– Je schneller etwas schwingt, desto höher ist der Ton [[kintsch 12]]\n– Am Lineal gibt ein kurzes freies Ende einen höheren Ton als ein langes [[kintsch 11]]",
+  "lernvoraussetzungen": "Die Kinder haben Stabspiele schon einmal angeschlagen, können in der Gruppe abwechseln und ein Echo nachmachen. Längen können sie mit einem Streifen vergleichen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter höher und tiefer für Töne benutzen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein kurzes Rhythmus-Echo nachklatschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe ein Instrument abgeben und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn der Ton leiser wird, wird er auch tiefer.",
+     "b": [
+      "kintsch",
+      "12"
+     ]
+    },
+    {
+     "t": "Fester schlagen macht den Ton schöner oder höher."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Schlägel und ein Stab für Kinder mit wenig Übung",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Schlägel und alle Karten für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Je kürzer der Stab, desto …“ anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Stabspiele vorher auf die Tische stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Stabspiele und Schlägel aus der Musiksammlung holen und prüfen, ob alle Stäbe fest liegen",
+    "tage": 2
+   },
+   {
+    "t": "Tonweg-Karten drucken und schneiden, je Gruppe ein Satz",
+    "tage": 1
+   },
+   {
+    "t": "Echo-Rhythmen und Tonpaare einmal selbst spielen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tonweg-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "hoch: kürzester Stab, 4 Schläge",
+      "r": "",
+      "bild": "zeichen:oben",
+      "n": 2
+     },
+     {
+      "v": "tief: längster Stab, 4 Schläge",
+      "r": "",
+      "bild": "zeichen:unten",
+      "n": 2
+     },
+     {
+      "v": "rauf: 8 Stäbe vom längsten aus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 56h13V44h13V32h13V20h13V8'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "runter: 8 Stäbe vom kürzesten aus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M58 56H45V44H32V32H19V20H6V8'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Echo-Rhythmen",
+    "art": "text",
+    "text": "4/4-Takt, langsam, jeweils vorzählen „eins zwei drei vier“.\n1. ta ta ta (Pause)\n2. ta ta ti-ti ta\n3. ti-ti ta ta-o\nta = ein Schlag auf eine Zählzeit, ti-ti = zwei schnelle Schläge in einer Zählzeit, ta-o = ein Schlag, der zwei Zählzeiten lang gezählt wird."
+   },
+   {
+    "id": "k3",
+    "name": "Tonpaare und Treppe",
+    "art": "text",
+    "text": "Tonpaare (verdeckt):\n1. c, dann das hohe c: höher\n2. hohes c, dann e: tiefer\n3. d, dann a: höher\n4. g, dann c: tiefer\n\nKarte „rauf“ und „runter“: acht Stäbe in 4 Schlägen, zählen „1 und 2 und 3 und 4 und“."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Tonweg mit dem Körper",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Spielt eine Karte auf dem Xylophon. Die Kinder stehen: hoch auf die Zehenspitzen, tief in die Hocke, rauf langsam aufrichten, runter langsam sinken.\nLässt ein Kind spielen.",
+   "kinder": "Bewegen sich nach dem Gehörten und spielen selbst vor.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Xylophon"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Tonweg-Karten"
+    }
+   ],
+   "kommentar": "Die Höhe wird ohne Sicht auf die Stäbe mit dem ganzen Körper gezeigt. Lohnt sich, wenn alle Gruppen schon vorgespielt haben."
+  },
+  "dida": {
+   "exemplar": "Am Stabspiel liegen Höhe, Länge und Anschlag sichtbar nebeneinander. Was die Kinder hier über den federnden Schlag und die Stablänge erfahren, gilt für Xylophon, Metallophon und Glockenspiel gleichermaßen und steht für den bewussten Umgang mit jedem Instrument.",
+   "gegenwart": "Manche Kinder kennen ein Glockenspiel schon aus dem Kindergarten oder von zu Hause. Hier sollen sie hören, was der lockere Schlag am Klang ändert, und das Gehörte in eigene Worte fassen.",
+   "zukunft": "Aus dem Tonweg kann später eine Melodie nach Noten oder eine Begleitung werden. Wer sicher anschlägt und hoch von tief unterscheidet, kann dann auf das Lesen der Tonhöhen und das Zusammenspiel achten.",
+   "struktur": "Die Stäbe sind verschieden lang und klingen verschieden hoch. Ob beides zusammenhängt, prüfen die Kinder am eigenen Instrument. Leiser werden ändert die Tonhöhe nicht. Ein Tonweg ordnet hohe und tiefe Töne in gleichen Zeitabschnitten.",
+   "zugang": "Die leicht schräg liegende Stabreihe wirkt wie eine Treppe und lässt vermuten, bevor gefragt wird. Gesang und Handbewegung bringen die Höhe in den Körper. Der Papierstreifen macht die Länge greifbar.",
+   "reduktion": "Tonnamen werden nicht eingeführt, die Karten nennen nur Stäbe und Richtungen. Die Tonleiter wird als Treppe gespielt, ohne Halb- und Ganztonschritte. Der Vergleich von Länge und Klang wird nur am eigenen Stabspiel gezogen und nicht auf alle Instrumente übertragen.",
+   "methodik": "Erst die Bewegung ohne Klang, dann der einzelne Stab, dann das Erforschen und erst zum Schluss das Erfinden. Die Karten ersetzen Noten, damit die Kinder ihren Ablauf selbst legen und ändern können. Vorgespielt wird freiwillig.",
+   "diff": "Alle spielen Echo, messen und legen einen Tonweg. Basis spielt mit einem Schlägel auf einem Stab und nutzt zwei Kartenarten. Erweitert spielt wechselnd mit zwei Schlägeln, nutzt alle vier Karten und erfindet Anfang und Schluss. Entschieden wird nach dem Echo: Wer den Schlägel federn lässt, bekommt den zweiten.",
+   "schwierig": "Der Schlägel bleibt liegen: noch einmal in der Luft üben und das Bild vom heißen Stab anbieten. Die Treppe gerät zu schnell: mit „1 und 2 und“ mitzählen und notfalls nur jeden zweiten Stab nehmen lassen. Alle Gruppen üben gleichzeitig und hören nichts: nacheinander kurze Probezeiten geben."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Stabspiel mit federndem Schlag aus dem Handgelenk kurze Rhythmen nachspielen.",
+   "Die Schülerinnen und Schüler können an den Stäben des Stabspiels mit dem Vergleich von Länge und Klang den Zusammenhang zwischen Stablänge und Tonhöhe beschreiben.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit vier Karten in selbst gewählter Reihenfolge einen Tonweg erfinden und vorspielen.",
+   "Die Schülerinnen und Schüler können beim Vorspiel der anderen leise bis zum letzten Ton die Tonwege verfolgen."
+  ]
+ },
+ "blaetter": []
+}
