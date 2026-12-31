@@ -10,7 +10,7 @@ function strich(p, n, A) {
   /* Bauchfedern fallen etwas nach unten */ if (w.v < 0 && w.u > 1.5) d = V.p(d, [0, -.25, 0]); if (w.bein > 0) d = V.mi(d, V.e(V.p(K.SK.FERSE.map((x, i) => i === 2 ? x * Math.sign(p[2] || 1) : x), [K.SK.KNIE[0], K.SK.KNIE[1], K.SK.KNIE[2] * Math.sign(p[2] || 1)], -1)), w.bein); if (w.bein > 0) d = V.p(d, [-.1, -.7, 0], w.bein * auf(.1, .8, w.t));
   const e = [p[0] - A.ort[0], p[1] - A.ort[1], p[2] - Math.sign(p[2] || 1) * A.ort[2]], l = V.l(e); d = V.p(V.e(d), V.e(e), .8 * auf(1.9, .8, l) * auf(.75, .1, e[1] / l)); return V.e(V.p(d, n, -V.k(d, n)));
 }
-const DUNKEL = [55, 46, 40], BRAUN = [82, 68, 58], HELL = [142, 116, 90], CREME = [222, 206, 180], WEISS = [238, 232, 218], ROST = [120, 101, 84];
+const DUNKEL = [62, 51, 44], BRAUN = [94, 77, 65], HELL = [142, 116, 90], CREME = [222, 206, 180], WEISS = [238, 232, 218], ROST = [120, 101, 84];
 /* Weg entlang der Achse in cm, damit die Bauchbänder benachbarter Federn aneinander anschließen */
 const BAND = 1 / .82, weg = p => { const { s } = wo0(p), x = (p[0] - s.c[0]) * s.t[0] + (p[1] - s.c[1]) * s.t[1]; return tafel([[0, 0], [1, 2.8], [2, 6.4], [3, 10.5], [4, 15.2], [5, 19.6], [6, 23.4], [8, 28.7]], s.u) + x; }, wo0 = p => ({ s: K.lage(p) });
 const quer = p => { const s = -weg(p) * BAND + (rausch(p[0] * .5, p[1] * .5 + 7, p[2] * .5 + 20) - .5) * 1.3; return 2 + (s - Math.floor(s) - .5) * .8; };
@@ -31,7 +31,7 @@ function reihen(feld, normal) {
   const R = [], T = V.e([-.727, -.694, 0]), O = [-T[1], T[0], 0], haft = p => { for (let i = 0; i < 6; i++) p = V.p(p, normal(p), -feld(p) * .8); return p; };
   const lege = (x, y, z, L, unten, spreiz, f) => { let p = [x, y, z]; if (unten === false) p = haft(p); else for (let i = 0; i < 8; i++) p = V.p(p, V.e([0, 1, 2].map(k => K.rumpf(p.map((x, j) => x + (j === k ? .1 : 0))) - K.rumpf(p.map((x, j) => x - (j === k ? .1 : 0))))), -K.rumpf(p) * .8); const n0 = V.e(V.p(V.m(O, unten === false ? -1 : 1), [0, 0, z * .28])), d = V.e(V.p(V.p(T, O, unten || 0), [0, 0, z * spreiz])), n = V.e(V.p(n0, d, -V.k(n0, d))); R.push([p, { d, n, L, fall: 0, f }]); };
   let k = 0; const z1 = () => (++k * .6180339) % 1;
-  for (let r = 0; r < 8; r++) for (let i = 0; i < 7; i++) { const z = (i - 3.25 + (r % 2) * .5) * .72, w = 3.4 - r * .2, ph = 1.25 - .38 * w + (z1() - .5) * .2; lege(-12.9 + r * .75, 9.2 - r * .3, z, 8.6 - r * .3, Math.min(r * .06, .24), .05, { c: V.mi(WEISS, CREME, z1() * .7), typ: 2 + (ph - Math.floor(ph) - .5) * .8, mc: [146, 124, 102], w, randb: 0, franse: .8, breit: .25, heb: .16 }); }
+  for (let r = 0; r < 8; r++) for (let i = 0; i < 7; i++) { const z = (i - 3.25 + (r % 2) * .5) * .72, w = 3.4 - r * .2, ph = 1.25 - .38 * w + (z1() - .5) * .2; lege(-12.9 + r * .85, 8.7 - r * .36, z * 1.12, 9.2 - r * .3, Math.min(r * .06, .24), .05, { c: V.mi(WEISS, CREME, z1() * .7), typ: 2 + (ph - Math.floor(ph) - .5) * .8, mc: [146, 124, 102], w, randb: 0, franse: .8, breit: .25, heb: .16 }); }
   for (let r = 0; r < 4; r++) for (let i = 0; i < 7; i++) { const z = (i - 3 + (r % 2) * .5) * .66; lege(-12.4 + r * 1.1, 14 + r * 1.2, z, 6 - r * .5, false, .06, { c: V.mi(DUNKEL, BRAUN, z1()), typ: 0, rand: ROST, randb: .13, franse: .35, breit: .26, heb: .08 }); }
   return R;
 }

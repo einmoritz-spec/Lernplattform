@@ -97,7 +97,7 @@ void main(){if(vP.y<uWasser)discard;float x=u.x,ax=abs(x),y=u.y,z=vE.x,fr=vE.z;
   c=mix(c,vM.rgb,m);float ra=max(smoothstep(1.-vR.a*2.1,1.-vR.a*.7,r),smoothstep(1.-vR.a*1.2,1.-vR.a*.35,y));/* Brustfeder: heller Strich an den Kanten, eine Seite stärker */if(tr>.5)ra=smoothstep(vR.a*1.5,vR.a*.7,(pr-ax)*(x*(z-.5)>0.?1.:2.2))*smoothstep(.3,.65,y);c=mix(c,vR.rgb,ra*step(.01,vR.a));
   c*=mix(1.,.55,smoothstep(.07,.02,ax)*smoothstep(.95,.3,y)*(1.-fr)*lod);c*=st*mix(.50,1.06,smoothstep(.12,.72,y));
   vec3 V=normalize(uAuge-vP),N=normalize(mix(normalize(vN),normalize(vG),.35+.3*fr));if(dot(N,V)<-.3)N=-N;vec3 T=normalize(vD+cross(vG,vD)*x*.7);float nl=dot(N,uSonne),th=dot(T,uSonne),s=schat(vS,.0045),di=mix(clamp((nl+.25)/1.25,0.,1.),clamp(nl+.3,0.,1.)*sqrt(max(0.,1.-th*th)),.35*fr);
-  vec3 li=(uSF*di*s+(mix(uBoden,uHimmel,N.y*.5+.5)*1.15+fuell(N,V)))*mix(.35,1.,vC.a);float ri=pow(1.-abs(dot(normalize(vG),V)),3.);li+=uHimmel*ri*.35*vC.a;vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),36.)*max(0.,nl)*s;
+  vec3 li=(uSF*di*s+(mix(uBoden,uHimmel,N.y*.5+.5)*1.45+fuell(N,V)))*mix(.35,1.,vC.a);float ri=pow(1.-abs(dot(normalize(vG),V)),3.);li+=uHimmel*ri*.35*vC.a;vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),36.)*max(0.,nl)*s;
   o=vec4(ton(c*li+uSF*gl*.022*(1.-fr*.6)*st),al);}`;
 /* Große Federn: gebogenes Band. iA Ansatz und Länge, iD Richtung und halbe Breite, iN Fläche und Biegung, iE Gruppe, Nummer, Art, Zufall, iF seitlicher Schwung, Falt, Finger, Seite */
 const V_BAND = `#version 300 es
@@ -107,7 +107,7 @@ void main(){float f=a.y,L=iA.w,B=iD.w;vec3 d=iD.xyz,n=iN.xyz,q=cross(n,d);float 
   vec3 r=iA.xyz+d*L*f+n*iN.w*L*f*f+q*se*(x+iF.x*L*f*f)-n*(a.x*a.x*B*.16+.0*f);vec3 t=normalize(d+n*2.*iN.w*f+q*se*2.*iF.x*f);vN=normalize(cross(t,q*se)*se*-1.+0.*n);vN=normalize(n-d*2.*iN.w*f+q*se*a.x*.30);vD=t;vP=r;u=a;vE=iE;vF=iF;vL=L;vec4 s=uL*vec4(r,1.);vS=s.xyz*.5+.5;gl_Position=uTief>.5?s:uV*vec4(r,1.);}`;
 const F_BAND = `#version 300 es
 precision highp float;in vec2 u;in vec3 vN,vD,vP,vS;flat in vec4 vE,vF;in float vL;out vec4 o;uniform float uTief;${FARBE}${LICHT}
-const vec3 DU=vec3(.034,.024,.018),BR=vec3(.066,.048,.037),HE=vec3(.225,.158,.110),SW=vec3(.012,.010,.009),WE=vec3(.80,.74,.64),CR=vec3(.60,.47,.32);
+const vec3 DU=vec3(0.044,0.031,0.023),BR=vec3(0.086,0.062,0.048),HE=vec3(0.304,0.213,0.149),SW=vec3(.012,.010,.009),WE=vec3(.80,.74,.64),CR=vec3(.60,.47,.32);
 float band(float y,float n,float b,float z){float s=y*n+z*.15,w=fwidth(s)+.06,k=abs(fract(s)-.5);return smoothstep(b*.5+w,b*.5-w,k);}
 void main(){float g=vE.x,x=u.x,ax=abs(x),y=u.y,z=vE.w,i=vE.y,ar=vE.z,falt=vF.y;
   /* Umriss */float rd=g<.5?.30:g<1.5?.24:g<2.5?.42:g<3.5?.45:g<4.5?.13:.35,pr=(.30+.70*smoothstep(0.,.16,y))*sqrt(max(0.,1.-pow(max(0.,(y-1.+rd)/rd),2.4)));
@@ -123,7 +123,7 @@ void main(){float g=vE.x,x=u.x,ax=abs(x),y=u.y,z=vE.w,i=vE.y,ar=vE.z,falt=vF.y;
   else if(g<5.5)c=un?DU*1.6:mix(DU*.9,BR*.8,r);
   c*=mix(1.,.45,smoothstep(.055,.02,ax)*smoothstep(1.,.5,y)*(g<2.5||g>5.5?.9:.5));if(un)c=mix(c,mix(c,vec3(.55,.48,.38),.6),smoothstep(.04,.015,ax)*step(g,1.5)*smoothstep(.65,.45,y));c*=st*mix(.55,1.05,smoothstep(.10,.60,y))*mix(1.,.86,smoothstep(.2,1.,-x)*(un?0.:1.));
   vec3 T=normalize(vD+cross(N,vD)*x*.7);float nl=dot(N,uSonne),s=schat(vS+vec3(0,0,-.0022),.0032),di=clamp((nl+.15)/1.15,0.,1.);
-  /* Gegenlicht scheint durch die offene Schwinge */float durch=max(0.,-nl)*.55*falt*step(.5,1.-step(1.5,g)*(1.-step(3.5,g)));vec3 li=uSF*(di*s+durch*mix(.5,1.,s))+mix(uBoden,uHimmel,N.y*.5+.5)*1.1+fuell(N,V);float ri=pow(1.-abs(dot(N,V)),4.);li+=uHimmel*ri*.4;
+  /* Gegenlicht scheint durch die offene Schwinge */float durch=max(0.,-nl)*.55*falt*step(.5,1.-step(1.5,g)*(1.-step(3.5,g)));vec3 li=uSF*(di*s+durch*mix(.5,1.,s))+mix(uBoden,uHimmel,N.y*.5+.5)*1.4+fuell(N,V);float ri=pow(1.-abs(dot(N,V)),4.);li+=uHimmel*ri*.4;
   vec3 H=normalize(uSonne+V);float tv=dot(T,H),gl=pow(sqrt(max(0.,1.-tv*tv)),48.)*max(0.,nl)*s;o=vec4(ton(c*li+uSF*gl*.035*st*glz+uHimmel*ri*.02),al);}`;
 /* Haut, Schnabel, Beine, Augen */
 const V_HAUT = `#version 300 es
