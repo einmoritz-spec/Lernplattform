@@ -1,0 +1,466 @@
+{
+ "thema": "musik/lieder-jahr",
+ "titel": "Liedpost: Was wird aus einem Lied, das weiterwandert?",
+ "kurz": "Die Klasse singt Zeilen aus „Widele, wedele“ von Ohr zu Ohr, vergleicht die Fassungen mit dem Original und erklärt, warum Lieder sich ändern.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An einer eigenen Liedpost untersuchen, wie sich Lieder beim Weitersingen verändern, und dies mit der Weitergabe von Volksliedern verbinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "Musik in Beziehung zu kulturellen, historischen, regionalen und funktionalen Kontexten setzen (BNE) (BO)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was mit einem Lied passiert, wenn es von Mund zu Ohr weitergesungen wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Liedpost",
+     "mass": "nur nach dem Gehör",
+     "inhalt": "eine gehörte Liedzeile",
+     "op": "weitersingen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit leisem Sprechsingen der Worte",
+     "erw": "mit Melodie und Worten so genau wie möglich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Ergebnissen der Gruppen",
+     "mass": "an mindestens einem Beispiel",
+     "inhalt": "Veränderungen bei Wörtern, Melodie oder Tempo",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Wortkarten als Hilfe",
+     "erw": "mit der Vermutung, ob verhört, vergessen oder angepasst wurde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorsingen",
+     "mass": "deutlich und gemeinsam",
+     "inhalt": "die erste Zeile von „Widele wedele“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Mitsprechen der Wörter",
+     "erw": "mit der zusätzlichen Zeile „Pfeift das Mäusele …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "mit einem Beispiel aus der Stunde",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum von einem alt überlieferten Lied mehrere Fassungen entstehen können"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Lieder ändern sich, weil …“",
+     "erw": "mit dem Unterschied zwischen Weitersingen und Aufschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was hast du gehört?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Singt einmal, etwas schnell und ohne Erklärung (Anfangston G): „Pfeift das Mäusele, tanzt das Läusele, schlägt das Igele Trommel.“\nSagt: „Singt nach, was ihr gehört habt.“\nFragt drei Kinder einzeln nach den Wörtern und schreibt die Fassungen untereinander an die Tafel.\nFragt: „Alle haben dasselbe gehört. Warum steht hier Verschiedenes?“\nSind alle drei Fassungen gleich, fragt: „Welches Wort war schwer zu verstehen?“",
+    "kinder": "Singen nach, so gut sie können.\nNennen ihre Wörter, zum Beispiel „Mäuslein“, „Läusle“, „Eichele“.\nVermuten: „Zu schnell gesungen.“ „Die Wörter kenne ich nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedzeilen für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Schon beim ersten Nachsingen entstehen Unterschiede. Die Kinder erleben das Problem, bevor es benannt wird."
+   },
+   {
+    "phase": "Liedpost: Von Ohr zu Ohr",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet vier Reihen zu sechs Kindern, mit Abstand zwischen den Reihen.\nErklärt die Regeln und die zwei Aufgaben beim Warten: Wer noch nicht dran war, dreht sich von der Reihe weg nach vorn und dirigiert lautlos im Dreiertakt (unten, außen, oben). Wer weitergegeben hat, setzt sich und merkt sich, was er gesungen hat, indem er es lautlos mit den Lippen wiederholt.\nRuft die vier ersten Kinder an die offene Tür, sodass die Klasse im Blick bleibt, und singt ihnen Zeile 2 zweimal leise vor: „Wind’ mir ein Kränzele, tun wir ein Tänzele, lasset die Bassgeigen brummen.“\nStartet die Post. Erst wenn alle vier Reihen fertig sind, singt jedes letzte Kind laut vor. Fragt die Reihe rückwärts: „Was hattest du gesungen?“, bis die Stelle gefunden ist, an der sich etwas geändert hat. Die Reihe schreibt die angekommenen Wörter auf.\nZweite Runde: Die Post läuft rückwärts. Die bisher letzten Kinder kommen an die Tür und hören Zeile 3 („Alle Tiere, die Wedele haben, sind zur Hochzeit gekommen“, Anfangston hohes D).",
+    "kinder": "Stellen sich in Reihen auf. Wer wartet, dirigiert lautlos.\nSingen die Zeile leise ins nächste Ohr, setzen sich und behalten ihre Fassung.\nDie letzten Kinder singen laut vor, die anderen sagen rückwärts, was sie gesungen hatten. Gelacht wird über Wörter, nicht über Kinder.\nSchreiben gemeinsam auf, was angekommen ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedzeilen für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regeln der Liedpost"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Zettel A4, Stifte"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal Sänger und Hörer. Das lautlose Dirigieren füllt das Warten, ohne die Zeile zu verraten, und das Zurückfragen zeigt, wo sie sich verändert hat.",
+    "auftrag": [
+     "12 Minuten",
+     "Singt die Zeile von Ohr zu Ohr weiter und schreibt am Ende auf, was angekommen ist.",
+     "In der Reihe zu sechst",
+     "Regelkarten",
+     "Fertig, wenn zwei Zettelzeilen geschrieben sind.",
+     "Das letzte Kind singt laut vor.",
+     "Zwei Fassungen je Reihe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wer nicht singen möchte, spricht die Zeile im Rhythmus ins Ohr oder schreibt am Ende für die Reihe mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Steht am Ende der Reihe, singt die angekommene Fassung laut und sagt, welche Wörter unsicher waren."
+     }
+    ]
+   },
+   {
+    "phase": "Vergleichen: Was ist anders geworden?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die Zettel unter das Original an die Tafel.\nLegt die Wortkarten „verhört“, „vergessen“, „angepasst“ dazu.\nFragt: „Welche Wörter fehlen? Welche sind neu? War die Melodie gleich, war das Tempo gleich?“\nLässt jede Reihe ihre Fassung der zweiten Runde einmal singen und fragt nach Melodie und Tempo.",
+    "kinder": "Unterstreichen Unterschiede zum Original.\nOrdnen Beispiele den Karten zu: „Bassgeigen wurde zu Bassgaben, das ist verhört.“\nVergleichen Melodie und Tempo beim Hören.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten zum Vergleich"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel der Reihen, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das sichtbare Nebeneinander macht die Veränderungen zählbar. Die drei Karten geben den Beobachtungen Wörter."
+   },
+   {
+    "phase": "Das Lied lernen und das Rätsel lösen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren",
+     "Erzählen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt „Widele wedele“ im Liederbuch der App, sodass alle den Text sehen.\nErklärt: „Städtele“ ist ein Städtchen, „Bettelmann“ ein armer Mann, der um Essen oder Geld bittet, „Wedele“ sind Schwänzchen, mit denen Tiere wedeln.\nGibt den Anfangston (hohes D) und singt langsam Zeile für Zeile vor, die Klasse wiederholt: „Widele, wedele, hinterm Städtele hält der Bettelmann Hochzeit.“ Dann „Pfeift das Mäusele, tanzt das Läusele, schlägt das Igele Trommel.“\nSagt: „Dieses Lied aus Schwaben ist ein Volkslied. Viele solche Lieder wurden vor allem mündlich weitergegeben.“\nFragt: „Was ist bei uns in wenigen Minuten passiert? Was könnte in vielen Jahren mit einem Lied passieren?“",
+    "kinder": "Lesen mit und singen jede Zeile nach, die erste zweimal hintereinander.\nAntworten: „Jeder hat ein bisschen anders gesungen.“ „Man hat sich verhört.“ „Vielleicht vergisst man Wörter.“",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-jahr",
+      "name": "Liederbuch: „Widele wedele“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst jetzt wird das Original sorgfältig gelernt, so bekommen die Kinder ein Gefühl dafür, was verloren ging. Der Vergleich mit dem Volkslied überträgt die Erfahrung."
+   },
+   {
+    "phase": "Reflexion: Eine richtige Fassung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Ist unsere Fassung falsch oder anders?“\nErzählt: „Auch ‚Stille Nacht‘ wurde weitergegeben und dabei leicht verändert. Gruber, von dem die Melodie stammt, hat später aufgeschrieben, wie das Lied entstanden ist.“\nLässt auf einen Zettel einen Satz schreiben oder sagen: „Lieder ändern sich, weil …“",
+    "kinder": "Sagen ihre Meinung mit Grund: „Sie ist anders, aber wir können sie singen.“\nSchreiben oder sagen den Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Der Satz hält den Kern fest. Die Meinungsfrage lässt Zweifel zu und vermeidet ein einfaches richtig oder falsch."
+   }
+  ],
+  "material": "4 Blätter A4 für die Reihen, Stifte, Buntstifte, Tafel und Magnete\n24 kleine Zettel\nFlur oder freie Fläche für vier Reihen",
+  "notizen": "Plan B\n– Keine freie Tür: Die vier ersten Kinder kommen in eine Ecke, die anderen dirigieren lautlos und drehen sich weg, gesungen wird sehr leise.\n– Lehrkraft singt ungern: Zeilen aus dem Liederbuch der App vorspielen.\n\nErwartetes Ergebnis\n– Fassungen weichen bei unbekannten Wörtern ab, manchmal auch bei Tempo und Melodie. Bleibt eine Reihe genau, fragt man, was geholfen hat.\n\nOrganisation\n– Stopp-Zeichen: Hand hoch. Niemand wird wegen einer Fassung ausgelacht.\n– Nicht ins Ohr rufen, leise singen.\n– Wer keine Nähe am Ohr mag, hört mit etwas Abstand.\n– Bei anderer Klassengröße Reihen zu fünf bis sieben Kindern bilden.",
+  "sachanalyse": "Weitergeben und Verändern\n– Wer ein Lied nach dem Gehör lernt und ohne gedruckte Vorlage oft singt, wandelt Text und Melodie leicht ab, das heißt Zersingen [[mubljzs]]\n– Beim Volkslied ändern sich beim Singen Melodie, Text und auch die Vortragsart, etwa Tempo oder Begleitung [[mubljvlk]]\n– Varianten entstehen durch Verhören und Vergessen oder durch Anpassung an einen anderen Singstil [[mubljvlk]]\nVolkslied\n– Volkslieder werden vor allem mündlich weitergegeben und verändern sich mit der Zeit [[mubljvlk]]\n– Viele hatten ursprünglich einen Urheber, der aber oft unbekannt ist [[mubljvlk]]\n– Auch der Begriff Volkslied wird uneinheitlich verwendet [[mubljvlk]]\nEin bekanntes Beispiel\n– „Stille Nacht“ wurde von Musiker zu Musiker weitergegeben und leicht verändert, die Urheber gerieten in Vergessenheit [[mubljsn]]\n– Als 1854 aus Berlin nach dem Urheber gefragt wurde, hielt Gruber die Ereignisse schriftlich fest [[mubljsn]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Spiel Stille Post oder lernen es in der Stunde. Sie können kurze Zeilen nachsingen und einzelne Wörter aufschreiben. Die Mundartwörter des Liedes sind ihnen vermutlich neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze gesungene Zeile im Kopf behalten",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "leise und nacheinander arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zwei Texte Wort für Wort vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Lied hat immer genau eine richtige Fassung."
+    },
+    {
+     "t": "Wer etwas anders singt, hat nicht aufgepasst."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sprechsingen oder Mitschreiben für Kinder, die nicht singen möchten",
+     "art": "diff"
+    },
+    {
+     "t": "Deutung der Veränderungen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Bettelmann, Wedele und Städtele nach der Post erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Reihen mit Abstand und Flur vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Widele wedele“ im Liederbuch der App anhören und die drei Zeilen üben",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken, Tafelbild mit dem Original auf ein Plakat schreiben und verdeckt aufhängen",
+    "tage": 1
+   },
+   {
+    "t": "Flur oder Fläche für vier Reihen klären",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Liedzeilen für die Lehrkraft",
+    "art": "text",
+    "text": "Widele wedele (Volkslied aus Schwaben, G-Dur, 3/4-Takt)\nAnfangstöne: Zeile 1 und 2 beginnen auf G, Zeile 3 und „Widele“ auf dem hohen D.\n\nZeile 1 (Einstieg):\nPfeift das Mäusele, tanzt das Läusele, schlägt das Igele Trommel.\n\nZeile 2 (erste Runde):\nWind’ mir ein Kränzele, tun wir ein Tänzele, lasset die Bassgeigen brummen.\n\nZeile 3 (zweite Runde):\nAlle Tiere, die Wedele haben, sind zur Hochzeit gekommen.\n\nZum Lernen am Ende:\nWidele, wedele, hinterm Städtele hält der Bettelmann Hochzeit."
+   },
+   {
+    "id": "k2",
+    "name": "Regeln der Liedpost",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Sing leise in ein Ohr.",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Nur einmal, kein Nachfragen.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Warten: lautlos dirigieren.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Fertig: deine Zeile merken.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Lach nie über ein Kind.",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten zum Vergleich",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "verhört",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "vergessen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "angepasst",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Liedpost\n\nOriginal:   Wind’ mir ein Kränzele, tun wir ein Tänzele, lasset die Bassgeigen brummen.\n            Alle Tiere, die Wedele haben, sind zur Hochzeit gekommen.\n\nReihe 1:   (Zettel)\nReihe 2:   (Zettel)\nReihe 3:   (Zettel)\nReihe 4:   (Zettel)\n\nverhört        vergessen        angepasst\n\nMerksatz: Wird ein Lied ohne Blatt weitergesungen, entstehen leicht neue Fassungen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Klassenfassung",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Lässt die Klasse aus den Zetteln eine Lieblingsfassung wählen und singt sie mit ihr.\nFragt: „Wie bekommen wir sie so, dass die Parallelklasse sie morgen noch genauso singt?“",
+   "kinder": "Wählen mit Handzeichen, singen die Fassung und schlagen vor: aufschreiben, aufnehmen, oft singen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel der Reihen"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass Aufschreiben oder Aufnehmen eine Fassung festhält. Lohnt sich, wenn der Vergleich schnell gelingt."
+  },
+  "dida": {
+   "exemplar": "„Widele, wedele“ steht für alle Lieder, die lange von Mund zu Ohr gegangen sind. Die ungewohnten Mundartwörter verändern sich schon nach wenigen Weitergaben, sodass der Vorgang in zwölf Minuten erlebbar wird.",
+   "gegenwart": "Viele Kinder kennen aus der Pause Lieder, Reime und Klatschspiele, die in jeder Klasse ein wenig anders gehen, und streiten darüber, was richtig ist. Die Stunde gibt diesem Streit eine Erklärung.",
+   "zukunft": "Die Erfahrung trägt das spätere Untersuchen von Volksliedern, das Unterscheiden von Fassungen und das Nachfragen, wer ein Lied gemacht hat. Auch der Wert des Aufschreibens wird hier angebahnt.",
+   "struktur": "Zwischen Hören, Merken und Weitersingen besteht eine Kette: Was nicht verstanden wird, wird beim nächsten Singen ersetzt oder weggelassen. Je länger die Kette, desto mehr Gelegenheit zur Veränderung. Ein aufgeschriebener Text hält eine Fassung fest.",
+   "zugang": "Die Frage, warum drei Kinder Verschiedenes gehört haben, steht am Anfang. Die Liedpost macht das Weitergeben körperlich erfahrbar, erst danach werden die Unterschiede an der Tafel betrachtet.",
+   "reduktion": "Die Geschichte des Volksliedes und Begriffe wie Variante oder Kontrafaktur bleiben weg. Verhört, vergessen und angepasst reichen, um das Zersingen zu beschreiben. Dass dieses Lied genau so zersungen wurde, wird nicht behauptet.",
+   "methodik": "Gespielt wird vor dem Lernen des Liedes: Wäre das Lied bekannt, würde sich kaum etwas ändern. Vier kurze Reihen halten die Wartezeit klein und ergeben vier vergleichbare Ergebnisse. Schriftlich festgehalten wird nur, was für den Vergleich nötig ist.",
+   "diff": "Alle geben weiter, hören und vergleichen. Basis: sprechsingen oder mitschreiben, Wortkarten als Hilfe, Satzanfang im Abschluss. Erweitert: am Ende der Reihe vorsingen und die Ursache einer Veränderung begründet vermuten. Entschieden wird nach dem ersten Nachsingen.",
+   "schwierig": "Eine Reihe singt absichtlich Unsinn: daran erinnern, dass so genau wie möglich weitergegeben wird, und den Fall als „angepasst“ besprechen. Es wird gekichert und laut: Stopp-Zeichen, Reihen weiter auseinander. Ein Kind wird beschuldigt: die Fassung besprechen, nicht die Person."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Liedpost nur nach dem Gehör eine gehörte Liedzeile weitersingen.",
+   "Die Schülerinnen und Schüler können an den Ergebnissen der Gruppen an mindestens einem Beispiel Veränderungen bei Wörtern, Melodie oder Tempo vergleichen.",
+   "Die Schülerinnen und Schüler können nach dem Vorsingen deutlich und gemeinsam die erste Zeile von „Widele wedele“ singen.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch mit einem Beispiel aus der Stunde erklären, warum von einem alt überlieferten Lied mehrere Fassungen entstehen können."
+  ]
+ },
+ "blaetter": []
+}

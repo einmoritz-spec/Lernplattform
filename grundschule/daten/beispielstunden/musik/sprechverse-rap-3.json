@@ -1,0 +1,548 @@
+{
+ "thema": "musik/sprechverse-rap",
+ "titel": "Pausenhof-Musik: Ein Vers wird zum Körperstück",
+ "kurz": "Gruppen setzen zu einem Vers Körperklänge, erfinden ein Ostinat, notieren beides als Partitur und spielen vor.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Vers in der Gruppe mit Körperklängen und einem Ostinat arrangieren und geschlossen vorspielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "Rhythmuspatterns mit zunehmendem Schwierigkeitsgrad imitieren, variieren und erfinden"
+   }
+  },
+  "kinderziel": "Heute bauen wir aus einem Vers ein eigenes Musikstück mit Körperklängen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gleichmäßigen Schlag",
+     "mass": "gleichzeitig mit Patschen",
+     "inhalt": "den Pausenvers",
+     "op": "sprechen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zeilenweise als Echo",
+     "erw": "auswendig, auch wenn der Körper eine Pause hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Körperpartitur",
+     "mass": "mit einem Zeichen für jeden Schlag",
+     "inhalt": "ein Klangmuster zu den Verszeilen",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Klängen im Wechsel",
+     "erw": "mit drei Klängen und einer Pause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit vier immer gleichen Schlägen",
+     "inhalt": "ein Ostinat",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "als Stampfen und Klatschen im Wechsel",
+     "erw": "mit eigenem Wort und anderem Muster als im Vers"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorspielen",
+     "mass": "mit gemeinsamem Beginn und Schluss",
+     "inhalt": "das Arrangement der Gruppe",
+     "op": "aufführen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "indem sie nur das Ostinat spielen",
+     "erw": "indem sie das Einsatzzeichen geben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Pausenhof fängt an zu klingen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Beginnt ohne ein Wort mit „stampf, klatsch, stampf, klatsch“ und lädt mit den Augen zum Mitmachen ein.\nSpricht nach vier Durchgängen den ganzen Vers darüber, während alle weiterspielen.\nStoppt mit der offenen Hand und fragt: „Was blieb immer gleich? Was war neu?“\nNennt das Gleichbleibende Ostinat.",
+    "kinder": "Steigen in Stampfen und Klatschen ein.\nAntworten: „Das Stampfen war immer gleich.“, „Die Wörter waren neu.“\nSprechen das Wort Ostinat nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vers und Zeichen an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "keine Instrumente nötig"
+     }
+    ],
+    "kommentar": "Die Kinder erleben das Ostinat, bevor sie den Namen hören. So hat das neue Wort sofort einen Klang."
+   },
+   {
+    "phase": "Vers lernen und Klänge erkunden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt den Vers zeilenweise als Echo sprechen und dabei vier Schläge patschen.\nSagt: „Jetzt bekommt jeder Schlag einen Klang.“ Führt vor: S stampfen, P patschen, K klatschen, R Hände reiben, Strich für Pause.\nZeigt an der Tafel nacheinander K K S Pause und lässt es spielen.\nFragt: „Welcher Klang passt zu ‚springt‘, welcher zu ‚Haus‘?“",
+    "kinder": "Sprechen als Echo und patschen.\nSpielen die gezeigten Muster.\nProbieren eigene Vorschläge: „Bei springt stampfen wir.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vers und Zeichen an der Tafel"
+     }
+    ],
+    "kommentar": "Vers und Klänge werden getrennt gesichert, bevor die Gruppe beides verbinden muss. Die Pause wird als eigenes Zeichen gleich mitgeübt."
+   },
+   {
+    "phase": "Arrangieren in Gruppen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet Gruppen mit vier bis fünf Kindern und verteilt je Kind ein Blatt.\nSagt: „Erst Zeile für Zeile Zeichen wählen, dann euer Ostinat, dann ausmachen, wer wann beginnt.“\nErklärt den Aufbau: Ein oder zwei Kinder spielen das Ostinat, die anderen sprechen den Vers mit ihren Klängen. Erst zweimal Ostinat allein, dann der Vers, am Ende noch einmal Ostinat und Stopp.\nVereinbart eine Lautstärke: Nach der offenen Hand wird nur noch leise geprobt.\nGeht herum, lässt jede Gruppe ein Muster vorspielen und fragt: „Wer gibt den Anfang?“\nSagt nach 9 Minuten: „Noch 5 Minuten, probt das ganze Stück.“",
+    "kinder": "Sprechen, probieren Klänge und tragen Zeichen ein.\nErfinden ein Ostinat mit eigenem Wort.\nVerteilen Aufgaben: Wer beginnt mit dem Ostinat, wer spricht.\nProben vom Anfang bis zum Schluss.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Körperpartitur"
+     },
+     {
+      "typ": "frei",
+      "name": "Bleistifte"
+     }
+    ],
+    "kommentar": "Die Partitur macht Entscheidungen sichtbar und lässt sich nachspielen. Die feste Reihenfolge der Schritte verhindert, dass die Gruppe beim Plan stecken bleibt.",
+    "auftrag": [
+     "14 Minuten",
+     "Macht aus dem Vers ein Stück mit Körperklängen und einem Ostinat.",
+     "In Gruppen mit vier bis fünf Kindern",
+     "Zeichenkasten, Tafelbild, Lehrkraft",
+     "Fertig, wenn Zeichen und Ostinat notiert sind und das Stück einmal durchgespielt wurde.",
+     "Probevorspiel für die Lehrkraft",
+     "Körperpartitur"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Klänge im Wechsel (S und K). Das Ostinat übernehmen sie aus dem Einstieg. Ein Kind zählt laut bis vier."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eigenes Ostinat mit Wort, Pause in Zeile 3 und 4, Einsatzfolge mit nacheinander beginnenden Kindern."
+     }
+    ]
+   },
+   {
+    "phase": "Vorspielen und Rückmeldung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Gruppen nacheinander vorspielen. Jede Gruppe zählt selbst an.\nFragt nach jedem Vorspiel: „Ein Lob: Was klang deutlich? Ein Tipp: Was könnte klarer sein?“\nAchtet darauf, dass höchstens zwei Kinder antworten.",
+    "kinder": "Spielen ihr Arrangement vom Anfang bis zum Schluss.\nHören zu und nennen ein Lob und einen Tipp, etwa: „Ihr habt zusammen aufgehört.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Körperpartitur"
+     }
+    ],
+    "kommentar": "Ein Lob und ein Tipp geben jedem Vorspiel eine Antwort und halten die Zeit. Die Zuhörenden haben so einen Grund, genau hinzuhören."
+   },
+   {
+    "phase": "Reflexion: Was hält uns zusammen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Wozu war das Ostinat gut?“\nMalt eine Zielscheibe an die Tafel: „Wie gut haben wir zusammen angefangen und aufgehört?“\nSpielt zum Schluss mit allen das Ostinat und lässt nacheinander Gruppen verstummen.",
+    "kinder": "Antworten: „Es zeigt das Tempo.“, „Man hört, wann man dran ist.“\nSetzen einen Punkt auf die Zielscheibe.\nSpielen mit und werden nacheinander still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreide, Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Das gemeinsame Ausblenden übt noch einmal das Hören aufeinander. Die Kinder verbinden das Ostinat mit seiner Aufgabe im Stück."
+   }
+  ],
+  "material": "Je Kind: Blatt „Unsere Körperpartitur“, Bleistift\nTafel oder Plakat mit Vers und Klangzeichen\nKreide für die Zielscheibe\nKeine Instrumente nötig, wer Schlaghölzer hat, kann eine Gruppe damit den Schlag geben lassen (4 Paar)",
+  "notizen": "Plan B\n– Stampfen stört unten liegende Räume: stattdessen auf den Tisch klopfen (Zeichen S bleibt).\n– Gruppen kommen nicht zum Plan: nur Ostinat und Vers, ohne Einsatzfolge.\nOrganisation\n– Stopp-Zeichen: offene Hand, danach Stille. Proben in Zimmerlautstärke.\n– Wer nicht vorspielen will, gibt das Zeichen zum Anfang.\nErwartetes Ergebnis\n– Jede Gruppe hat 16 Zeichen zum Vers, ein Ostinat mit vier Schlägen und einen Plan.",
+  "sachanalyse": "Ostinat und Arrangement\n– Ostinat heißt in der Musik ständig wiederholt, immer wiederkehrend [[mubsrost]]\n– Beim Arrangieren beginnt man mit dem Körper: Rhythmen sprechen, klatschen, stampfen. Dann kommen Gruppen nacheinander dazu und blenden sich nacheinander wieder aus [[muawege 9]]\n– Der Grundschlag ist die Zählzeit im Takt und wird oft hörbar gespielt [[mucbeat]]\n– Ein Kanon entsteht, wenn Stimmen in Abständen nacheinander mit derselben Melodie einsetzen [[mucdkano]]\nVers und Reim\n– Im Paarreim reimen sich je zwei aufeinander folgende Verse [[mubsrpaar]]\n– Der Reim am Versende heißt Endreim [[mubsrend]]\n– Betonte Silben auf schwache Taktzeiten zu setzen, gilt in Dichtung und Vokalmusik traditionell als Verstoß [[mubsrwak]]\n– Im Satz kann sich die Betonung durch Gewichtung, Rhythmus oder Metrum verschieben [[mubsrwak]]",
+  "lernvoraussetzungen": "Die Kinder kennen Klatschen, Patschen und Stampfen als Körperklänge, können kurze Verse behalten und in Gruppen Schritte nacheinander abarbeiten. Ein Notensystem ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen gleichmäßigen Schlag mitpatschen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Zeichen für Klänge lesen und eintragen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen und entscheiden",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Ostinat wird nach dem Vers weiter verändert."
+    },
+    {
+     "t": "Beim Klatschen wird der Schlag schneller, je lauter gespielt wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Klänge und übernommenes Ostinat für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenes Ostinat und Einsatzplan für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Partitur mit vorgedrucktem Vers",
+     "art": "material"
+    },
+    {
+     "t": "Gruppen und Probeplätze vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Vers und Klangzeichen an die Tafel schreiben",
+    "tage": 0
+   },
+   {
+    "t": "Das Ostinat „stampf, klatsch“ zum Vers selbst ausprobieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Pausenhof\nVier Schläge je Zeile\n\nGong und Pause, alle raus,\nRanzen bleiben brav im Haus.\nEiner rennt und einer springt,\neiner lacht und einer singt.\n\nS stampfen   P patschen   K klatschen\nR Hände reiben   – Pause\n\nOstinat: stampf, klatsch, stampf, klatsch"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Vers im Kanon",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Teilt die Klasse in zwei Hälften. Hälfte 1 spricht den Vers mit Patschen, Hälfte 2 beginnt eine Zeile später.\nZeigt mit je einer Hand die Einsätze und den Schluss.",
+   "kinder": "Sprechen ihren Teil und hören die andere Hälfte.\nBeschreiben: „Die Reime kommen nacheinander.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "keine weiteren Dinge"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind. Der versetzte Einsatz fordert, das eigene Tempo gegen eine zweite Stimme zu halten."
+  },
+  "dida": {
+   "gegenwart": "Die Pause erleben die Kinder jeden Tag mit Rennen, Lachen und Rufen, manche kennen auch Klatschspiele vom Hof. Der Vers greift diese Erfahrung auf und lässt sie ordnen.",
+   "zukunft": "Ostinat und Partitur bilden die Grundlage für Begleitungen mit Instrumenten und für das Komponieren in Klasse 4. Wer ein Muster festhalten kann, kann später auch Notenwerte dafür einsetzen.",
+   "struktur": "Drei Schichten liegen übereinander: der gleichmäßige Schlag, die Wörter mit ihren Betonungen und das Klangmuster. Das Ostinat bleibt gleich, während der Vers weitergeht. Ein guter Einsatz- und Schlussplan macht aus den Schichten ein Stück.",
+   "exemplar": "Am Pausenvers lernen die Kinder ein Verfahren, das für jeden Vers gilt: Schlag finden, Klänge wählen, eine Wiederholung darunterlegen, Anfang und Ende festlegen. Damit lassen sich auch Gedichte oder Liedtexte vertonen.",
+   "zugang": "Der wortlose Beginn macht die Kinder neugierig, ob sie mitmachen können. Erst wenn alle spielen, kommt der Vers, und die Frage nach dem Gleichbleibenden ergibt sich von selbst.",
+   "reduktion": "Ausgewählt sind vier Körperklänge und eine Zeile je vier Schläge. Notenwerte, Achtel und Taktstriche bleiben weg. Jedes Kästchen steht für einen Schlag, auch wenn darin zwei Silben gesprochen werden, das entspricht der Zählzeit.",
+   "methodik": "Alle üben zuerst im Halbkreis, damit niemand in der Gruppe den Vers erst lernen muss. Danach arbeiten Gruppen, weil ein Arrangement Absprachen braucht. Instrumente sind verzichtbar, der eigene Körper ist immer zur Hand und jedes Kind hat eines.",
+   "diff": "Alle sprechen den Vers, tragen Zeichen ein und spielen mit. Basis: S und K im Wechsel und das Ostinat aus dem Einstieg. Erweitert: eigenes Ostinat, Pause, Einsatzplan. Entschieden wird beim Erkunden: Wer den Schlag beim Patschen nicht hält, arbeitet mit der Basis.",
+   "schwierig": "Die Gruppe verliert das Tempo: Ein Kind patscht leise den Schlag und zählt. Alle wollen dasselbe Zeichen: je Zeile entscheidet ein anderes Kind. Zu viele Klänge für den Körper: auf zwei Klänge zurückgehen und erst danach erweitern."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gleichmäßigen Schlag gleichzeitig mit Patschen den Pausenvers sprechen.",
+   "Die Schülerinnen und Schüler können auf der Körperpartitur mit einem Zeichen für jeden Schlag ein Klangmuster zu den Verszeilen notieren.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit vier immer gleichen Schlägen ein Ostinat erfinden.",
+   "Die Schülerinnen und Schüler können beim Vorspielen mit gemeinsamem Beginn und Schluss das Arrangement der Gruppe aufführen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Körperpartitur zum Pausenhof",
+   "s": {
+    "titel": "Unsere Körperpartitur",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Klänge und Zeichen",
+     "text": "**S** stampfen · **P** patschen · **K** klatschen · **R** Hände reiben · **–** Pause\nEin Kasten ist **ein Schlag**.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Sprecht die Zeilen 1 und 2. Schreibt unter jeden Kasten ein Zeichen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Gong und",
+       "Pause,",
+       "alle",
+       "raus,"
+      ],
+      [
+       "[S]",
+       "[K]",
+       "[S]",
+       "[K]"
+      ],
+      [
+       "Ranzen",
+       "bleiben",
+       "brav im",
+       "Haus."
+      ],
+      [
+       "[S]",
+       "[K]",
+       "[S]",
+       "[K]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Zeile 3 und 4 sollen anders klingen. Baut eine Pause ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Einer",
+       "rennt und",
+       "einer",
+       "springt,"
+      ],
+      [
+       "[P]",
+       "[P]",
+       "[K]",
+       "[–]"
+      ],
+      [
+       "einer",
+       "lacht und",
+       "einer",
+       "singt."
+      ],
+      [
+       "[P]",
+       "[P]",
+       "[K]",
+       "[–]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Erfindet ein Ostinat. Es wiederholt sich immer. Schreibt Zeichen und ein Wort dazu.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Schlag 1",
+       "Schlag 2",
+       "Schlag 3",
+       "Schlag 4"
+      ],
+      [
+       "[S]",
+       "[K]",
+       "[S]",
+       "[K]"
+      ],
+      [
+       "[Pau-]",
+       "[se,]",
+       "[Pau-]",
+       "[se!]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    }
+   ]
+  }
+ ]
+}

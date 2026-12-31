@@ -1,0 +1,718 @@
+{
+ "thema": "musik/tanz-erfinden",
+ "titel": "Alle gleich oder nacheinander? Wir gestalten einen Gruppentanz",
+ "kurz": "Die Kinder vergleichen vier Gestaltungsmittel, tanzen sie, planen in Gruppen einen Tanz mit Kontrast und synchronem Schluss und geben sich Rückmeldung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Gestaltungsmitteln einen Gruppentanz erfinden, aufführen und die Wirkung einschätzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "Choreografien erfinden"
+   }
+  },
+  "kinderziel": "Heute planen wir einen Gruppentanz und sagen, warum er so wirkt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an gezeigten und aufgeschriebenen Beispielen",
+     "mass": "mit dem passenden Begriff",
+     "inhalt": "synchron, nacheinander, Spiegeln und Kontrast",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Erklärungen oben auf dem Blatt",
+     "erw": "mit einem eigenen Beispiel zu jedem Begriff"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zählen bis acht",
+     "mass": "mit richtigen Einsätzen",
+     "inhalt": "eine Bewegungsfolge in drei Reihen nacheinander",
+     "op": "tanzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in der ersten Reihe oder mit einem zählenden Kind neben sich",
+     "erw": "in der dritten Reihe ohne Zählhilfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in Gruppenarbeit",
+     "mass": "mit einem deutlichen Kontrast und einem synchronen Schluss",
+     "inhalt": "einen Gruppentanz über viermal acht Zählzeiten",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bewegungen aus dem Reihentanz",
+     "erw": "mit zusätzlichem Spiegeln oder einem Wechsel der Aufstellung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach jeder Aufführung",
+     "mass": "mit einem Lob und einem Wunsch am Gesehenen",
+     "inhalt": "eine Rückmeldung",
+     "op": "formulieren"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf der Karte",
+     "erw": "mit einer Begründung, welche Wirkung das Gestaltungsmittel hatte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Derselbe Tanz, zwei Wirkungen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet drei Freiwillige nach vorn und übt kurz mit ihnen: acht Schläge klatschen, acht stampfen, acht drehen, acht stehen.\nLässt alle drei gleichzeitig tanzen und zählt laut.\nLässt danach nacheinander tanzen: Das zweite Kind beginnt, wenn das erste stampft, das dritte, wenn das erste dreht.\nFragt: „Gleiche Bewegungen. Was ist anders?“\nSchreibt „synchron“ und „nacheinander“ an und stellt die Frage der Stunde: „Wie bringt eine Gruppe die Zuschauer zum Hinsehen?“",
+    "kinder": "Drei Kinder tanzen, die anderen beobachten.\nBeschreiben: „Beim ersten Mal alle gleich.“ „Dann wie eine Welle.“\nNennen weitere Ideen: gegengleich, einer groß und einer klein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich derselben Folge lenkt den Blick auf das Zusammenspiel statt auf einzelne Bewegungen. Die Begriffe benennen, was die Kinder schon gesehen haben."
+   },
+   {
+    "phase": "Spiegeln und Gegensätze erproben",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt zuerst das Stopp-Zeichen: zwei laute Schläge auf die Trommel, dann die Trommel über den Kopf.\nLässt Paare gegenüberstehen: Ein Kind führt langsam, das andere spiegelt. Ruft „Tausch!“.\nDanach Gegensatzpaare: Ein Kind tanzt groß und hoch, das andere klein und tief, dann schnell gegen langsam.\nTrommelt je nach Ansage.\nFragt: „Welchen Gegensatz hat man von weitem gesehen?“\nSchreibt „Spiegeln“ und „Kontrast“ an.",
+    "kinder": "Spiegeln und wechseln die Führung.\nProbieren Gegensätze aus.\nZeigen ein Beispiel vor.\nSagen: „Groß gegen klein sieht man sofort.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am eigenen Körper wird klar, dass Spiegeln genaues Folgen verlangt und ein Kontrast nur wirkt, wenn er deutlich ist. Das Erproben wärmt zugleich auf."
+   },
+   {
+    "phase": "Vier Mittel lesen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus: „Aufgabe 1 erst allein, dann vergleicht ihr zu zweit.“\nFragt: „Woran erkennst du Beispiel C? Zeigt es vor.“\nKlärt Verwechslungen zwischen Spiegeln und synchron an zwei Kindern: einmal gegenüber, einmal nebeneinander.",
+    "kinder": "Lesen die vier Beispiele und schreiben das passende Wort darunter.\nBegründen: „A ist nacheinander, weil Ben erst wartet.“\nZeigen Spiegeln und synchron vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Wir planen einen Gruppentanz"
+     }
+    ],
+    "kommentar": "Die Tabellenbilder zeigen die vier Mittel in der Schreibweise, mit der die Gruppen später selbst planen.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordne jedem Beispiel das passende Wort zu.",
+     "Erst allein, dann zu zweit",
+     "Erklärungen oben auf dem Blatt",
+     "Fertig, wenn unter A bis D ein Wort steht.",
+     "Vergleich zu zweit, dann in der Klasse",
+     "Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Erklärungen oben zu Hilfe nehmen und jedes Beispiel zu zweit nachtanzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu jedem Wort ein eigenes Beispiel an den Rand schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Drei Reihen, ein Tanz",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet Dreiergruppen und zeigt an Zeile 1, wie man den Plan liest: je Kästchen acht Schläge.\nSagt: „Füllt Zeile 2 und 3 aus. Dann ist jedes Kind eine Reihe.“\nTrommelt und zählt laut 40 Schläge, zweimal hintereinander. Lässt die Klasse dann in drei großen Reihen tanzen.\nFragt: „Wie weiß Reihe 3, wann sie anfängt?“",
+    "kinder": "Tragen die Einsätze ein: Reihe 2 beginnt bei 9, Reihe 3 bei 17.\nTanzen zu dritt nach dem Plan.\nTanzen mit der ganzen Klasse in drei Reihen.\nAntworten: „Sie wartet zweimal acht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Wir planen einen Gruppentanz"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     }
+    ],
+    "kommentar": "Das Versetzen um acht Schläge wird erst geschrieben und dann getanzt. Im großen Bild mit drei Reihen ist die Wirkung sichtbar.",
+    "auftrag": [
+     "13 Minuten",
+     "Ergänzt den Plan und tanzt ihn versetzt.",
+     "In Dreiergruppen",
+     "Zeile 1 als Muster, die Lehrkraft zählt",
+     "Fertig, wenn euer Durchgang ohne Stocken läuft.",
+     "Vergleich mit dem Lösungsplan an der Tafel",
+     "Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Reihe 1 tanzen oder neben einem Kind stehen, das laut mitzählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Reihe 3 übernehmen und die Einsätze allein zählen."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Choreografie",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt Sechsergruppen fest, je drei Kinder sind A und B, und gibt jeder Gruppe eine Ecke.\nNennt die Regeln: viermal acht Zählzeiten, ein Kontrast, am Ende alle synchron. „Lieber kurz und sicher als lang und wackelig.“\nGeht herum: „Wo sieht man euren Kontrast? Warum habt ihr ihn gewählt?“\nKündigt nach zwölf Minuten die Generalprobe an: mit Auftritt, Schlussbild und Abgang.",
+    "kinder": "Probieren Bewegungen aus, entscheiden und tragen A und B in den Plan ein.\nÜben in Teilen, dann am Stück mit Zählen.\nLegen Aufstellung, Auftritt und Schlussbild fest.\nBegründen: „A schleicht, weil B so laut stampft.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Wir planen einen Gruppentanz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Der Plan zwingt zu Entscheidungen für jede Achtereinheit. Kontrast und synchroner Schluss sind enge Vorgaben mit viel Freiheit in den Bewegungen.",
+    "auftrag": [
+     "18 Minuten",
+     "Plant für A und B mit Kontrast, endet synchron und übt.",
+     "Sechsergruppe, geteilt in A und B",
+     "Rollenkarten, Reihentanz als Ideenkiste",
+     "Fertig, wenn ihr den Tanz zweimal ohne Plan schafft.",
+     "Generalprobe mit Schlussbild",
+     "Aufgabe 3, Plan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bewegungen aus dem Reihentanz verwenden, Kontrast über hoch und tief."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spiegeln zwischen A und B oder einen Wechsel der Aufstellung einbauen."
+     }
+    ]
+   },
+   {
+    "phase": "Bühne frei: aufführen und rückmelden",
+    "min": 17,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Markiert die Bühne und erinnert: „Wir schauen freundlich. Niemand wird ausgelacht.“\nSagt: „Wer nicht auftreten möchte, zählt oder führt Regie. Eine Gruppe darf auch nur vor einer anderen Gruppe tanzen.“\nJede Gruppe tanzt zweimal: beim ersten Mal genießen, beim zweiten Mal auf Kontrast und Schluss achten.\nSammelt je Gruppe zwei Rückmeldungen: erst ein Lob, dann ein Wunsch.\nLässt ein Kind der Gruppe unten in den Plan schreiben, was gut war.",
+    "kinder": "Führen ihren Tanz auf und beginnen und enden mit einer ruhigen Haltung.\nGeben Rückmeldung: „Gut war, dass der Schluss genau gleich war. Ich wünsche mir den Kontrast noch größer.“\nEin Kind notiert in der Zeile „Gut war“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Wir planen einen Gruppentanz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rückmeldekarten"
+     }
+    ],
+    "kommentar": "Zweimaliges Zeigen gibt Sicherheit und Zeit zum genauen Hinsehen. Die feste Form der Rückmeldung schützt die Tanzenden."
+   },
+   {
+    "phase": "Reflexion: Was wirkt wie?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt auf die vier Begriffe: „Wann habt ihr besonders hingeschaut?“\nFragt: „Was wäre passiert, wenn alles synchron gewesen wäre? Und wenn alles durcheinander?“\nZeichnet eine Zielscheibe: „Unser Tanz hat so gewirkt, wie wir wollten.“ Jedes Kind setzt einen Punkt.\nGibt Ausblick: „Beim nächsten Mal könnte Musik dazukommen.“",
+    "kinder": "Nennen Stellen und Mittel: „Bei Gruppe 2, als sie nacheinander aufstanden.“\nVermuten: „Alles gleich wird langweilig, alles durcheinander sieht man nicht.“\nSetzen ihren Punkt und begründen, wenn sie möchten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Gegenteil zwingt zu einer Begründung der Wirkung und geht über das Benennen hinaus."
+   }
+  ],
+  "material": "Je Kind: 1 Arbeitsblatt, Stift\nJe Gruppe (4): 1 Satz Rollenkarten, 1 Klemmbrett\n1 Handtrommel, Tafel, freie Fläche oder Bewegungsraum, Kreppband für die Bühne",
+  "notizen": "Plan B\n– Zu laut in den Ecken: nur zwei Gruppen proben, die anderen planen, nach fünf Minuten Wechsel.\n– Zeit knapp: Jede Gruppe zeigt nur einmal, eine Rückmeldung.\n– Ohne Trommel: klatschen, Stopp mit erhobener Hand.\nErwartetes Ergebnis\n– Aufgabe 1: A nacheinander, B Kontrast, C Spiegeln, D synchron. Aufgabe 2: Reihe 2 beginnt bei 9, Reihe 3 bei 17.\nSicherheit\n– Freie Fläche, feste Schuhe oder barfuß, Abstand beim Drehen, keine Hebefiguren.\nOrganisation\n– Stopp-Zeichen: zwei laute Schläge, dann die Trommel hoch über den Kopf. Alle stehen still.\n– Wer nicht mittanzen kann oder will, ist Zählmeister, Planschreiber oder Regie und gibt Rückmeldung.\n– Gruppen vorher so bilden, dass niemand übrig bleibt.",
+  "sachanalyse": "Aufeinander beziehen\n– Synchron bedeutet, sich gleichzeitig und übereinstimmend zu bewegen [[mubtesyn 1]]\n– Reihen können nacheinander einsetzen, zum Beispiel jeweils um acht Schläge versetzt [[mubtemos 12]]\n– Tanzgruppen können kanonisch, abwechselnd oder verschieden tanzen [[mubteham 8]]\n– Kontrast ist ein einfaches Gestaltungsprinzip und meint einen deutlich erkennbaren Gegensatz [[muadkont 1]] [[mudflpm 18]]\n– Spiegelbildliches Mitmachen gegenüber einer führenden Person heißt Spiegeln, dabei wechselt die Führung [[mubteham 10]]\nErarbeiten und aufführen\n– Während der Erarbeitung braucht es immer wieder das Gespräch in der Klasse [[mubteham 20]]\n– Zu einer Aufführung gehören Proben auf der Aufführungsfläche, Auftritt, Abgang und ein gemeinsamer Schluss [[mubteham 9]]\n– Besser kurz und sicher tanzen als lang mit vielen Fehlern [[mubteham 9]]\n– Ein Platzwechsel lässt sich genau auf acht Schläge legen [[mubtemos 11]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Bewegungen zu einer Folge verbunden und kennen Weg, Richtung und Ebene. Sie können bis acht zählen und dabei gehen und in Gruppen Absprachen treffen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bewegungen über acht Zählzeiten durchhalten",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Ablaufplan als Tabelle lesen und ausfüllen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge anhören und gemeinsam entscheiden",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Spiegeln und synchron sind dasselbe, weil beide gleichzeitig geschehen."
+    },
+    {
+     "t": "Je mehr verschiedene Bewegungen, desto besser der Tanz."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zählende Hilfe und Bewegungen aus dem Reihentanz für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Spiegeln, Aufstellungswechsel und dritte Reihe für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für die Rückmeldung auf Karten",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen und Ecken vor der Stunde festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an gezeigten und aufgeschriebenen Beispielen mit dem passenden Begriff synchron, nacheinander, Spiegeln und Kontrast unterscheiden.",
+   "Die Schülerinnen und Schüler können beim Zählen bis acht mit richtigen Einsätzen eine Bewegungsfolge in drei Reihen nacheinander tanzen.",
+   "Die Schülerinnen und Schüler können in Gruppenarbeit mit einem deutlichen Kontrast und einem synchronen Schluss einen Gruppentanz über viermal acht Zählzeiten gestalten.",
+   "Die Schülerinnen und Schüler können nach jeder Aufführung mit einem Lob und einem Wunsch am Gesehenen eine Rückmeldung formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Bewegungsraum oder Aula für die Doppelstunde reservieren",
+    "tage": 7
+   },
+   {
+    "t": "Arbeitsblatt für jedes Kind, Rollen- und Rückmeldekarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechsergruppen und ihre Ecken festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Bühne mit Kreppband markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere vier Mittel\n\nsynchron            alle gleichzeitig dasselbe\nnacheinander     eins fängt später an\nSpiegeln             gegenüber wie im Spiegel\nKontrast              deutlicher Gegensatz\n\nUnser Tanz: 4 mal 8 Zählzeiten,\nein Kontrast, Schluss synchron."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Zählmeister: zählt laut bis acht und gibt das Zeichen zum Anfang.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Planschreiber: trägt ein, was die Gruppe beschlossen hat.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Regie: schaut von vorn zu und sagt, was man gut sieht.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Platzchef: achtet auf Abstand, Auftritt und Abgang.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rückmeldekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Gut war, dass …",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Ich wünsche mir …",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Den Kontrast habe ich gesehen, als …",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Zeichen wandert",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Vormachen"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Lässt alle im Kreis stehen: „Ein Arm geht hoch und wandert als Welle herum. Jedes Kind kommt einen Schlag später.“\nFragt danach: „Wie sähe dieselbe Bewegung synchron aus?“",
+   "kinder": "Geben die Bewegung im Schlag weiter, dann machen alle sie gleichzeitig und vergleichen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Handtrommel"
+    }
+   ],
+   "kommentar": "Das Nacheinander wird von acht Schlägen auf einen verkürzt und in seiner Wirkung noch einmal gegen synchron gestellt. Lohnt sich, wenn die Aufführungen früher enden."
+  },
+  "dida": {
+   "gegenwart": "Gruppentänze begegnen Viertklässlern in Videos, beim Schulfest oder in der Ferienfreizeit, und manche üben sie in der Pause nach. Warum eine Welle oder ein gemeinsamer Schluss beeindruckt, bleibt dabei leicht unbesprochen. Genau das wird hier untersucht und selbst ausprobiert.",
+   "zukunft": "Gestaltungsmittel wie Gleichzeitigkeit, Versetzen und Gegensatz tragen auch Musik mit mehreren Stimmen, Theaterszenen und Sportvorführungen. Wer einen Ablauf planen, proben und eine Rückmeldung annehmen kann, braucht das bei jeder gemeinsamen Präsentation.",
+   "struktur": "Die Mittel beschreiben Beziehungen zwischen Tanzenden: gleiche Zeit und gleiche Bewegung, gleiche Bewegung zu versetzter Zeit, seitenverkehrte Entsprechung oder deutlicher Gegensatz. Die Achtereinheit ist das gemeinsame Maß, an dem Einsätze abgelesen werden.",
+   "exemplar": "Ein kurzer Tanz für zwei Teilgruppen enthält die Grundfrage jeder Choreografie: Wer tut was, wann und im Verhältnis zu wem. An vier Achtereinheiten lässt sich das vollständig planen, aufführen und beurteilen.",
+   "zugang": "Dieselbe Folge wird einmal gleichzeitig und einmal nacheinander gezeigt. Der sichtbare Unterschied wirft die Frage nach der Wirkung auf. Die Tabellen übersetzen das Gesehene in eine Form, mit der die Gruppen selbst planen können.",
+   "reduktion": "Behandelt werden vier Mittel. Rhythmisieren, Abwandeln, Raumwege und Musikauswahl bleiben Zusatz. Nacheinander wird mit festen acht Schlägen geübt und nicht vom Kanon abgegrenzt, weil für den eigenen Plan nur der versetzte Einsatz zählt. Gezählt statt zu Aufnahmen getanzt wird, damit das Tempo anpassbar bleibt.",
+   "methodik": "Die Mittel werden erst gesehen und getanzt, dann gelesen, dann in einem vorgegebenen Reihentanz angewandt und zuletzt frei genutzt. Sechsergruppen mit zwei Hälften erlauben Kontrast innerhalb der Gruppe. Rollenkarten verteilen Verantwortung auch auf Kinder, die ungern tanzen.",
+   "diff": "Alle unterscheiden, tanzen, planen und melden zurück. Basis: Erklärungen auf dem Blatt, Zählhilfe, bekannte Bewegungen, Satzanfänge. Erweitert: eigene Beispiele, dritte Reihe, Spiegeln oder Aufstellungswechsel, Begründung der Wirkung. Entschieden wird im Reihentanz: Wer den Einsatz verpasst, bekommt ein zählendes Kind an die Seite.",
+   "schwierig": "Gruppen reden lange und tanzen nicht: nach fünf Minuten einen ersten Achter vortanzen lassen. Der Kontrast ist kaum zu sehen: von der anderen Raumseite schauen und eine Seite übertreiben lassen. Scheu vor der Aufführung: Rolle Regie anbieten oder zuerst vor nur einer anderen Gruppe tanzen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Gruppentanz planen: vier Gestaltungsmittel",
+   "kurz": "Ohne Aufnahme: Alle zählen bis acht. Mittel erkennen, Ablaufplan ausfüllen, eigenen Tanz planen und Rückmeldung geben.",
+   "s": {
+    "titel": "Wir planen einen Gruppentanz",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Platz und zwei Kinder. Zählt beim Tanzen bis acht.\n**synchron:** gleichzeitig dasselbe · **nacheinander:** eins fängt später an\n**Spiegeln:** gegenüber, wie im Spiegel · **Kontrast:** deutlicher Gegensatz",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Lies die vier Beispiele. Schreibe unter jedes das passende Wort.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "lesen",
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzgyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzM4MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPSc0NDEnIGhlaWdodD0nMTg0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScxNicgeT0nMzInIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0PjxsaW5lIHgxPSc4JyB5MT0nNDAnIHgyPSc4JyB5Mj0nMTM4JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzY2JyB5MT0nNDAnIHgyPSc2NicgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScyODInIHkxPSc0MCcgeDI9JzI4MicgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0MzgnIHkxPSc0MCcgeDI9JzQzOCcgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nNDAnIHgyPSc0MzgnIHkyPSc0MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nNjgnIHgyPSc0MzgnIHkyPSc2OCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nMTAzJyB4Mj0nNDM4JyB5Mj0nMTAzJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzgnIHkxPScxMzgnIHgyPSc0MzgnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxNzQuMCcgeT0nNjInIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+MSBiaXMgODwvdGV4dD48dGV4dCB4PSczNjAuMCcgeT0nNjInIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+OSBiaXMgMTY8L3RleHQ+PHRleHQgeD0nMzgnIHk9Jzk0JyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkxlYTwvdGV4dD48dGV4dCB4PScxNzQuMCcgeT0nOTQnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+a2xhdHNjaGVuPC90ZXh0Pjx0ZXh0IHg9JzM2MC4wJyB5PSc5NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5kcmVoZW48L3RleHQ+PHRleHQgeD0nMzgnIHk9JzEyOScgZm9udC1zaXplPScyNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5CZW48L3RleHQ+PHRleHQgeD0nMTc0LjAnIHk9JzEyOScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID53YXJ0ZW48L3RleHQ+PHRleHQgeD0nMzYwLjAnIHk9JzEyOScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5rbGF0c2NoZW48L3RleHQ+PGxpbmUgeDE9JzkwJyB5MT0nMTc4JyB4Mj0nMzU1JyB5Mj0nMTc4JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ1NycgeT0nMycgd2lkdGg9JzQ0MScgaGVpZ2h0PScxODQnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ3MScgeT0nMzInIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5CPC90ZXh0PjxsaW5lIHgxPSc0NjMnIHkxPSc0MCcgeDI9JzQ2MycgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc1MjEnIHkxPSc0MCcgeDI9JzUyMScgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc3MzcnIHkxPSc0MCcgeDI9JzczNycgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4OTMnIHkxPSc0MCcgeDI9Jzg5MycgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0NjMnIHkxPSc0MCcgeDI9Jzg5MycgeTI9JzQwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQ2MycgeTE9JzY4JyB4Mj0nODkzJyB5Mj0nNjgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNDYzJyB5MT0nMTAzJyB4Mj0nODkzJyB5Mj0nMTAzJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQ2MycgeTE9JzEzOCcgeDI9Jzg5MycgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzYyOS4wJyB5PSc2MicgZm9udC1zaXplPScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID4xIGJpcyA4PC90ZXh0Pjx0ZXh0IHg9JzgxNS4wJyB5PSc2MicgZm9udC1zaXplPScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID45IGJpcyAxNjwvdGV4dD48dGV4dCB4PSc0OTMnIHk9Jzk0JyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkxlYTwvdGV4dD48dGV4dCB4PSc2MjkuMCcgeT0nOTQnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+Z3Jvw58gdW5kIGhvY2g8L3RleHQ+PHRleHQgeD0nODE1LjAnIHk9Jzk0JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPnNjaG5lbGw8L3RleHQ+PHRleHQgeD0nNDkzJyB5PScxMjknIGZvbnQtc2l6ZT0nMjcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+QmVuPC90ZXh0Pjx0ZXh0IHg9JzYyOS4wJyB5PScxMjknIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+a2xlaW4gdW5kIHRpZWY8L3RleHQ+PHRleHQgeD0nODE1LjAnIHk9JzEyOScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5sYW5nc2FtPC90ZXh0PjxsaW5lIHgxPSc1NDUnIHkxPScxNzgnIHgyPSc4MTAnIHkyPScxNzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMicgeT0nMTk1JyB3aWR0aD0nNDQxJyBoZWlnaHQ9JzE4NCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMTYnIHk9JzIyNCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkM8L3RleHQ+PHRleHQgeD0nNDgnIHk9JzIyMycgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgPlNpZSBzdGVoZW4gc2ljaCBnZWdlbsO8YmVyLjwvdGV4dD48bGluZSB4MT0nOCcgeTE9JzIzMicgeDI9JzgnIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNjYnIHkxPScyMzInIHgyPSc2NicgeTI9JzMzMCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScyODInIHkxPScyMzInIHgyPScyODInIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNDM4JyB5MT0nMjMyJyB4Mj0nNDM4JyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzgnIHkxPScyMzInIHgyPSc0MzgnIHkyPScyMzInIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nOCcgeTE9JzI2MCcgeDI9JzQzOCcgeTI9JzI2MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nMjk1JyB4Mj0nNDM4JyB5Mj0nMjk1JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzgnIHkxPSczMzAnIHgyPSc0MzgnIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxNzQuMCcgeT0nMjU0JyBmb250LXNpemU9JzI1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPjEgYmlzIDg8L3RleHQ+PHRleHQgeD0nMzYwLjAnIHk9JzI1NCcgZm9udC1zaXplPScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID45IGJpcyAxNjwvdGV4dD48dGV4dCB4PSczOCcgeT0nMjg2JyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkxlYTwvdGV4dD48dGV4dCB4PScxNzQuMCcgeT0nMjg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPnJlY2h0ZXIgQXJtIGhvY2g8L3RleHQ+PHRleHQgeD0nMzYwLjAnIHk9JzI4NicgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5uYWNoIHJlY2h0czwvdGV4dD48dGV4dCB4PSczOCcgeT0nMzIxJyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkJlbjwvdGV4dD48dGV4dCB4PScxNzQuMCcgeT0nMzIxJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmxpbmtlciBBcm0gaG9jaDwvdGV4dD48dGV4dCB4PSczNjAuMCcgeT0nMzIxJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPm5hY2ggbGlua3M8L3RleHQ+PGxpbmUgeDE9JzkwJyB5MT0nMzcwJyB4Mj0nMzU1JyB5Mj0nMzcwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ1NycgeT0nMTk1JyB3aWR0aD0nNDQxJyBoZWlnaHQ9JzE4NCcgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDcxJyB5PScyMjQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5EPC90ZXh0PjxsaW5lIHgxPSc0NjMnIHkxPScyMzInIHgyPSc0NjMnIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNTIxJyB5MT0nMjMyJyB4Mj0nNTIxJyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzczNycgeTE9JzIzMicgeDI9JzczNycgeTI9JzMzMCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4OTMnIHkxPScyMzInIHgyPSc4OTMnIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNDYzJyB5MT0nMjMyJyB4Mj0nODkzJyB5Mj0nMjMyJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQ2MycgeTE9JzI2MCcgeDI9Jzg5MycgeTI9JzI2MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0NjMnIHkxPScyOTUnIHgyPSc4OTMnIHkyPScyOTUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNDYzJyB5MT0nMzMwJyB4Mj0nODkzJyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nNjI5LjAnIHk9JzI1NCcgZm9udC1zaXplPScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID4xIGJpcyA4PC90ZXh0Pjx0ZXh0IHg9JzgxNS4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+OSBiaXMgMTY8L3RleHQ+PHRleHQgeD0nNDkzJyB5PScyODYnIGZvbnQtc2l6ZT0nMjcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+TGVhPC90ZXh0Pjx0ZXh0IHg9JzYyOS4wJyB5PScyODYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+a2xhdHNjaGVuPC90ZXh0Pjx0ZXh0IHg9JzgxNS4wJyB5PScyODYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+ZHJlaGVuPC90ZXh0Pjx0ZXh0IHg9JzQ5MycgeT0nMzIxJyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkJlbjwvdGV4dD48dGV4dCB4PSc2MjkuMCcgeT0nMzIxJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmtsYXRzY2hlbjwvdGV4dD48dGV4dCB4PSc4MTUuMCcgeT0nMzIxJyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmRyZWhlbjwvdGV4dD48bGluZSB4MT0nNTQ1JyB5MT0nMzcwJyB4Mj0nODEwJyB5Mj0nMzcwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjwvc3ZnPg==",
+     "ratio": 0.42444444444444446,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzgyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzM4MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPSc0NDEnIGhlaWdodD0nMTg0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScxNicgeT0nMzInIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5BPC90ZXh0PjxsaW5lIHgxPSc4JyB5MT0nNDAnIHgyPSc4JyB5Mj0nMTM4JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzY2JyB5MT0nNDAnIHgyPSc2NicgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScyODInIHkxPSc0MCcgeDI9JzI4MicgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0MzgnIHkxPSc0MCcgeDI9JzQzOCcgeTI9JzEzOCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nNDAnIHgyPSc0MzgnIHkyPSc0MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nNjgnIHgyPSc0MzgnIHkyPSc2OCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nMTAzJyB4Mj0nNDM4JyB5Mj0nMTAzJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzgnIHkxPScxMzgnIHgyPSc0MzgnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScxNzQuMCcgeT0nNjInIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+MSBiaXMgODwvdGV4dD48dGV4dCB4PSczNjAuMCcgeT0nNjInIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+OSBiaXMgMTY8L3RleHQ+PHRleHQgeD0nMzgnIHk9Jzk0JyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkxlYTwvdGV4dD48dGV4dCB4PScxNzQuMCcgeT0nOTQnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+a2xhdHNjaGVuPC90ZXh0Pjx0ZXh0IHg9JzM2MC4wJyB5PSc5NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5kcmVoZW48L3RleHQ+PHRleHQgeD0nMzgnIHk9JzEyOScgZm9udC1zaXplPScyNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5CZW48L3RleHQ+PHRleHQgeD0nMTc0LjAnIHk9JzEyOScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID53YXJ0ZW48L3RleHQ+PHRleHQgeD0nMzYwLjAnIHk9JzEyOScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5rbGF0c2NoZW48L3RleHQ+PGxpbmUgeDE9JzkwJyB5MT0nMTc4JyB4Mj0nMzU1JyB5Mj0nMTc4JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzIyMicgeT0nMTcyJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoMjAwLDMwLDQ1KScgPm5hY2hlaW5hbmRlcjwvdGV4dD48cmVjdCB4PSc0NTcnIHk9JzMnIHdpZHRoPSc0NDEnIGhlaWdodD0nMTg0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NzEnIHk9JzMyJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QjwvdGV4dD48bGluZSB4MT0nNDYzJyB5MT0nNDAnIHgyPSc0NjMnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNTIxJyB5MT0nNDAnIHgyPSc1MjEnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNzM3JyB5MT0nNDAnIHgyPSc3MzcnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nODkzJyB5MT0nNDAnIHgyPSc4OTMnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNDYzJyB5MT0nNDAnIHgyPSc4OTMnIHkyPSc0MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0NjMnIHkxPSc2OCcgeDI9Jzg5MycgeTI9JzY4JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQ2MycgeTE9JzEwMycgeDI9Jzg5MycgeTI9JzEwMycgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0NjMnIHkxPScxMzgnIHgyPSc4OTMnIHkyPScxMzgnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSc2MjkuMCcgeT0nNjInIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+MSBiaXMgODwvdGV4dD48dGV4dCB4PSc4MTUuMCcgeT0nNjInIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+OSBiaXMgMTY8L3RleHQ+PHRleHQgeD0nNDkzJyB5PSc5NCcgZm9udC1zaXplPScyNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5MZWE8L3RleHQ+PHRleHQgeD0nNjI5LjAnIHk9Jzk0JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmdyb8OfIHVuZCBob2NoPC90ZXh0Pjx0ZXh0IHg9JzgxNS4wJyB5PSc5NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5zY2huZWxsPC90ZXh0Pjx0ZXh0IHg9JzQ5MycgeT0nMTI5JyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkJlbjwvdGV4dD48dGV4dCB4PSc2MjkuMCcgeT0nMTI5JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmtsZWluIHVuZCB0aWVmPC90ZXh0Pjx0ZXh0IHg9JzgxNS4wJyB5PScxMjknIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+bGFuZ3NhbTwvdGV4dD48bGluZSB4MT0nNTQ1JyB5MT0nMTc4JyB4Mj0nODEwJyB5Mj0nMTc4JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzY3NycgeT0nMTcyJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoMjAwLDMwLDQ1KScgPktvbnRyYXN0PC90ZXh0PjxyZWN0IHg9JzInIHk9JzE5NScgd2lkdGg9JzQ0MScgaGVpZ2h0PScxODQnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzE2JyB5PScyMjQnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5DPC90ZXh0Pjx0ZXh0IHg9JzQ4JyB5PScyMjMnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snID5TaWUgc3RlaGVuIHNpY2ggZ2VnZW7DvGJlci48L3RleHQ+PGxpbmUgeDE9JzgnIHkxPScyMzInIHgyPSc4JyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzY2JyB5MT0nMjMyJyB4Mj0nNjYnIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nMjgyJyB5MT0nMjMyJyB4Mj0nMjgyJyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQzOCcgeTE9JzIzMicgeDI9JzQzOCcgeTI9JzMzMCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nMjMyJyB4Mj0nNDM4JyB5Mj0nMjMyJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzgnIHkxPScyNjAnIHgyPSc0MzgnIHkyPScyNjAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nOCcgeTE9JzI5NScgeDI9JzQzOCcgeTI9JzI5NScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc4JyB5MT0nMzMwJyB4Mj0nNDM4JyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMTc0LjAnIHk9JzI1NCcgZm9udC1zaXplPScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID4xIGJpcyA4PC90ZXh0Pjx0ZXh0IHg9JzM2MC4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+OSBiaXMgMTY8L3RleHQ+PHRleHQgeD0nMzgnIHk9JzI4NicgZm9udC1zaXplPScyNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5MZWE8L3RleHQ+PHRleHQgeD0nMTc0LjAnIHk9JzI4NicgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5yZWNodGVyIEFybSBob2NoPC90ZXh0Pjx0ZXh0IHg9JzM2MC4wJyB5PScyODYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+bmFjaCByZWNodHM8L3RleHQ+PHRleHQgeD0nMzgnIHk9JzMyMScgZm9udC1zaXplPScyNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5CZW48L3RleHQ+PHRleHQgeD0nMTc0LjAnIHk9JzMyMScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5saW5rZXIgQXJtIGhvY2g8L3RleHQ+PHRleHQgeD0nMzYwLjAnIHk9JzMyMScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5uYWNoIGxpbmtzPC90ZXh0PjxsaW5lIHgxPSc5MCcgeTE9JzM3MCcgeDI9JzM1NScgeTI9JzM3MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PScyMjInIHk9JzM2NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDIwMCwzMCw0NSknID5TcGllZ2VsbjwvdGV4dD48cmVjdCB4PSc0NTcnIHk9JzE5NScgd2lkdGg9JzQ0MScgaGVpZ2h0PScxODQnIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzQ3MScgeT0nMjI0JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+RDwvdGV4dD48bGluZSB4MT0nNDYzJyB5MT0nMjMyJyB4Mj0nNDYzJyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzUyMScgeTE9JzIzMicgeDI9JzUyMScgeTI9JzMzMCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc3MzcnIHkxPScyMzInIHgyPSc3MzcnIHkyPSczMzAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nODkzJyB5MT0nMjMyJyB4Mj0nODkzJyB5Mj0nMzMwJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQ2MycgeTE9JzIzMicgeDI9Jzg5MycgeTI9JzIzMicgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc0NjMnIHkxPScyNjAnIHgyPSc4OTMnIHkyPScyNjAnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nNDYzJyB5MT0nMjk1JyB4Mj0nODkzJyB5Mj0nMjk1JyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzQ2MycgeTE9JzMzMCcgeDI9Jzg5MycgeTI9JzMzMCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzYyOS4wJyB5PScyNTQnIGZvbnQtc2l6ZT0nMjUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyA+MSBiaXMgODwvdGV4dD48dGV4dCB4PSc4MTUuMCcgeT0nMjU0JyBmb250LXNpemU9JzI1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPjkgYmlzIDE2PC90ZXh0Pjx0ZXh0IHg9JzQ5MycgeT0nMjg2JyBmb250LXNpemU9JzI3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPkxlYTwvdGV4dD48dGV4dCB4PSc2MjkuMCcgeT0nMjg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmtsYXRzY2hlbjwvdGV4dD48dGV4dCB4PSc4MTUuMCcgeT0nMjg2JyBmb250LXNpemU9JzI2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPmRyZWhlbjwvdGV4dD48dGV4dCB4PSc0OTMnIHk9JzMyMScgZm9udC1zaXplPScyNycgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5CZW48L3RleHQ+PHRleHQgeD0nNjI5LjAnIHk9JzMyMScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5rbGF0c2NoZW48L3RleHQ+PHRleHQgeD0nODE1LjAnIHk9JzMyMScgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5kcmVoZW48L3RleHQ+PGxpbmUgeDE9JzU0NScgeTE9JzM3MCcgeDI9JzgxMCcgeTI9JzM3MCcgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc2NzcnIHk9JzM2NCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDIwMCwzMCw0NSknID5zeW5jaHJvbjwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.42444444444444446
+      }
+     ]
+    },
+    {
+     "anw": "Jede Reihe beginnt 8 Schläge nach der davor. Füllt aus. Tanzt zu dritt.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "gruppe"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Reihe",
+       "1 bis 8",
+       "9 bis 16",
+       "17 bis 24",
+       "25 bis 32",
+       "33 bis 40"
+      ],
+      [
+       "1",
+       "klatschen",
+       "stampfen",
+       "drehen",
+       "warten",
+       "warten"
+      ],
+      [
+       "2",
+       "[warten]",
+       "[klatschen]",
+       "[stampfen]",
+       "[drehen]",
+       "[warten]"
+      ],
+      [
+       "3",
+       "[warten]",
+       "[warten]",
+       "[klatschen]",
+       "[stampfen]",
+       "[drehen]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Plant für A und B mit Kontrast. Endet synchron. Führt es vor. Ein Kind schreibt unten, was gut war.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "gruppe"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Gruppe",
+       "1 bis 8",
+       "9 bis 16",
+       "17 bis 24",
+       "25 bis 32"
+      ],
+      [
+       "A",
+       "[klatschen]",
+       "[hoch hüpfen]",
+       "[warten]",
+       "[drehen]"
+      ],
+      [
+       "B",
+       "[klatschen]",
+       "[tief schleichen]",
+       "[stampfen]",
+       "[drehen]"
+      ],
+      [
+       "Gut war:",
+       "",
+       "",
+       "",
+       "[der Schluss]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ],
+   "von": "ab:musik/tanz-erfinden#k4"
+  }
+ ]
+}

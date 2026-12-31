@@ -1,0 +1,481 @@
+{
+ "thema": "musik/tanz-erfinden",
+ "titel": "Eins, zwei, drei: unsere Bewegungskette zum Lied „Auf der Mauer“",
+ "kurz": "Die Kinder sammeln Bewegungen im Kofferspiel, wählen zu zweit drei aus, legen die Reihenfolge mit Karten und tanzen ihre Kette zum Lied.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Drei Bewegungen zu einer festen Folge verbinden und sie zu zweit zu einem Lied gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-3",
+    "t": "Bewegungsabläufe allein oder in der Gruppe interaktiv gestalten"
+   }
+  },
+  "kinderziel": "Heute baue ich mit meinem Partnerkind einen kleinen Tanz aus drei Bewegungen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bewegungskarten",
+     "mass": "nach gemeinsamem Ausprobieren",
+     "inhalt": "drei Bewegungen in eine feste Reihenfolge",
+     "op": "bringen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Wahl aus vier Karten",
+     "erw": "mit einer selbst erfundenen Bewegung in der Folge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Lied „Auf der Mauer, auf der Lauer“",
+     "mass": "in der gelegten Reihenfolge und mit dem Wechsel zu jeder neuen Liedzeile",
+     "inhalt": "die Bewegungsfolge zu zweit",
+     "op": "tanzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten sichtbar vor den Füßen",
+     "erw": "auswendig und mit einem eigenen Schlussbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Heft",
+     "mass": "mit den Nummern 1 bis 3",
+     "inhalt": "die Reihenfolge der Bewegungen",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Abschreiben der Wörter von den Karten",
+     "erw": "mit einem Satz zum Schlussbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuschauen mit den gelegten Karten",
+     "mass": "genau und freundlich",
+     "inhalt": "die Reihenfolge eines anderen Paares",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitzeigen auf die Karten",
+     "erw": "mit einem Lob und einem Tipp"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Bewegungskoffer",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Beginnt: „Ich packe meinen Koffer und nehme mit: klatschen.“ Macht es vier Schläge lang vor.\nDas nächste Kind wiederholt und packt eine zweite Bewegung dazu, das dritte eine dritte. Wer nichts dazupacken möchte, sagt „weiter“. Zählt jeweils „eins, zwei, drei, vier“.\nLeert nach drei Bewegungen den Koffer und beginnt neu, etwa fünf Runden.\nFragt: „Was musstet ihr euch merken?“\nZeigt das Stopp-Zeichen und probiert es einmal: zwei laute Schläge auf die Trommel, dann die Trommel über den Kopf.\nNennt das Ziel: „Ihr packt zu zweit einen Koffer und macht daraus einen Tanz.“",
+    "kinder": "Machen alle Bewegungen mit, die schon im Koffer sind.\nPacken eine neue Bewegung dazu, zum Beispiel stampfen, winken, drehen.\nAntworten: „Was kommt und in welcher Reihenfolge.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche für den Stehkreis"
+     }
+    ],
+    "kommentar": "Das bekannte Kofferspiel macht die Reihenfolge zur eigentlichen Aufgabe. Weil alle mitmachen, hilft das Tun beim Merken."
+   },
+   {
+    "phase": "Das Lied bekommt vier Plätze",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeichnet vier Kästchen an die Tafel und schreibt 1, 2, 3 und „Statue“ hinein.\nSingt „Auf der Mauer, auf der Lauer“ und lässt dazu auf die Oberschenkel patschen, ein zweites Mal mitsingen.\nMacht vor: erste Zeile klatschen, zweite stampfen, dritte drehen, vierte als Statue stehen. Zeigt beim Singen auf die Kästchen.\nSingt es noch einmal mit allen.\nFragt: „Woran merkt ihr, dass die nächste Bewegung dran ist?“",
+    "kinder": "Patschen und singen mit.\nSehen zu, wie zu jeder Zeile eine Bewegung gehört.\nTanzen mit und erstarren in der letzten Zeile.\nAntworten: „Eine neue Zeile fängt an.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Auf der Mauer, auf der Lauer“ (Liederbuch der App, C-Dur, 4/4-Takt)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Jede der vier Liedzeilen dauert acht Schläge. Die Zeile sagt den Kindern, wann gewechselt wird, ohne dass sie zählen müssen."
+   },
+   {
+    "phase": "Ausprobieren und auswählen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar die Bewegungskarten.\nSagt: „Probiert mehrere Karten aus. Erst dann wählt ihr drei und legt sie von links nach rechts.“\nGeht herum und fragt: „Welche Bewegung geht gut auf eurem Platz? Welche sieht zu dieser Zeile lustig aus?“\nGibt nach sechs Minuten das Stopp-Zeichen (zwei laute Schläge, Trommel hoch): „Jetzt liegt eure Reihenfolge fest.“",
+    "kinder": "Lesen die Karten und probieren die Bewegungen aus.\nEinigen sich auf drei und legen sie in eine Reihe.\nSagen zum Beispiel: „Erst winken, dann drehen, dann hüpfen.“\nSchieben die übrigen Karten zur Seite.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bewegungskarten"
+     }
+    ],
+    "kommentar": "Erst wird probiert, dann entschieden. Die liegenden Karten halten die Entscheidung fest und lassen sich noch tauschen.",
+    "auftrag": [
+     "8 Minuten",
+     "Probiert aus, wählt drei Bewegungen und legt sie der Reihe nach.",
+     "Zu zweit, jedes Paar an seinem Platz",
+     "Wörter und Bilder auf den Karten",
+     "Fertig, wenn drei Karten in einer Reihe liegen.",
+     "Zeigt die Reihe einmal ohne Lied.",
+     "Unsere Bewegungskette"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aus den vier Karten klatschen, patschen, stampfen und winken wählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Karten nutzen und eine eigene Bewegung erfinden, die auf die leere Karte gemalt wird."
+     }
+    ]
+   },
+   {
+    "phase": "Üben und ins Heft schreiben",
+    "min": 8,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Hefteintrag"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Singt das Lied dreimal in ruhigem Tempo, alle Paare tanzen gleichzeitig. Zeigt vor jeder Zeile mit den Fingern 1, 2, 3 oder die flache Hand für die Statue.\nFragt nach dem ersten Mal: „Wo habt ihr gewackelt?“\nLässt danach jedes Kind die drei Bewegungen mit Nummern ins Heft schreiben.",
+    "kinder": "Legen die Karten vor die Füße und tanzen ihre Kette.\nÜben die schwierige Stelle.\nSchreiben: „1 winken, 2 drehen, 3 hüpfen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Auf der Mauer, auf der Lauer“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bewegungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Hefte, Stifte"
+     }
+    ],
+    "kommentar": "Dreimal hintereinander macht die Folge sicher. Das Aufschreiben sichert, was sonst bis zur nächsten Stunde vergessen wäre.",
+    "auftrag": [
+     "8 Minuten",
+     "Tanzt eure Kette dreimal und schreibt sie auf.",
+     "Erst zu zweit, dann jedes Kind im Heft",
+     "Karten vor den Füßen",
+     "Fertig, wenn drei Nummern mit Wörtern im Heft stehen.",
+     "Vergleiche dein Heft mit den Karten.",
+     "Hefteintrag „Unser Tanz“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Wörter von den gelegten Karten abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich aufschreiben, wie die Statue aussieht."
+     }
+    ]
+   },
+   {
+    "phase": "Ein Paar tanzt, ein Paar prüft",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen. Erklärt: „Ein Paar tanzt. Das andere legt dessen Karten zwischen euch und zeigt beim Zuschauen mit.“\nSagt: „Wer nicht vortanzen möchte, legt nur die Karten und zeigt mit.“\nSingt das Lied zweimal, beim zweiten Mal sind die anderen dran.\nSagt: „Erst ein Lob, dann ein Tipp.“",
+    "kinder": "Ein Paar tanzt, das andere zeigt auf die passende Karte.\nTauschen beim zweiten Lied.\nSagen zum Beispiel: „Die Statue war ganz still. Dreh dich beim nächsten Mal langsamer.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bewegungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Lied „Auf der Mauer, auf der Lauer“"
+     }
+    ],
+    "kommentar": "Wer prüft, liest die Folge des anderen Paares mit. Nur zwei Kinder sehen zu, das nimmt die Scheu vor dem Vorführen."
+   },
+   {
+    "phase": "Reflexion: Was macht eine Kette aus?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt zwei Paare, die möchten, vor allen tanzen und singt dazu.\nFragt: „Beide Paare hatten auch gleiche Bewegungen. Warum sah es trotzdem anders aus?“\nTauscht an der Tafel zwei Nummern und fragt: „Ist es noch derselbe Tanz?“\nBlitzlicht: „Am Tanzen zu zweit war für mich leicht oder schwer …“",
+    "kinder": "Schauen zu und klatschen.\nAntworten: „Sie hatten eine andere Reihenfolge.“\nSagen: „Nein, dann kommt etwas anderes zuerst.“\nSagen reihum einen Satz oder geben weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Tausch zweier Nummern macht sichtbar, dass nicht nur die Bewegungen, sondern ihre Ordnung den Tanz ausmachen."
+   }
+  ],
+  "material": "Je Paar: 1 Satz Bewegungskarten, 1 leere Karte\nJe Kind: Heft, Stift\nLied „Auf der Mauer, auf der Lauer“ aus dem Liederbuch der App (selbst singen)\n1 Handtrommel für das Stopp-Zeichen, Tafel",
+  "notizen": "Plan B\n– Wer nicht singen möchte, patscht den Puls. Singt die Lehrkraft nicht, spielt sie das Lied aus dem Liederbuch der App ab.\n– Wenig Platz: Alle Bewegungen an der Stelle, ohne Schritte.\nErwartetes Ergebnis\n– Viele verschiedene Dreierketten. Richtig ist eine Kette, die bei jedem Durchgang gleich bleibt.\nSicherheit\n– Eine Armlänge Abstand. Karten liegen so, dass niemand darauf springt und ausrutscht.\nOrganisation\n– Stopp-Zeichen: zwei laute Schläge, dann die Trommel hoch über den Kopf. Alle stehen still.\n– Die leere Karte je Paar ist für die eigene Idee.\n– Kinder, die nicht mittanzen können oder nicht vortanzen möchten, zeigen die Karten im Takt an oder spielen den Puls auf der Trommel.",
+  "sachanalyse": "Vom Probieren zur festen Folge\n– Improvisieren heißt, etwas ohne Vorbereitung, aus dem Stegreif, zu tun [[mubteimp 1]]\n– Am Anfang des Choreografierens steht das Ausprobieren, so gelingt es am besten [[mubteham 7]]\n– Auf das Erproben folgt, den Ablauf wenigstens grob festzulegen [[mubteham 21]]\n– Bewegungen kann man beim Gestalten rhythmisieren, wiederholen, abwandeln oder synchronisieren [[mubteczy 1]]\nMusik gibt die Ordnung\n– Beim Tanzen fasst man oft zwei Takte zu einer Einheit von acht Zählzeiten zusammen [[mubteham 7]]\n– Es hilft, den Aufbau eines Stücks herauszuhören und ihn als Folge von Blöcken zu notieren [[mubteham 7]]\n– Eine möglichst hohe Gleichzeitigkeit kann ein Ziel der Gruppe sein [[mubtemos 7]]",
+  "lernvoraussetzungen": "Die Kinder können Bewegungen nachmachen und kurze Wörter lesen. Zu zweit einigen wird angeleitet. Das Lied muss nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Bewegungswörter lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich zu zweit auf eine Auswahl einigen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter mit Nummern ins Heft schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tanz ist, sich irgendwie zur Musik zu bewegen, die Reihenfolge ist egal."
+    },
+    {
+     "t": "Wer als Erstes fertig sein will, wählt ohne auszuprobieren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Karten zur Wahl für Paare, die sich schwer entscheiden",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Bewegung und Schlussbild für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter erst, dann, zuletzt beim Legen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher in Umschläge sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Bewegungskarten nach gemeinsamem Ausprobieren drei Bewegungen in eine feste Reihenfolge bringen.",
+   "Die Schülerinnen und Schüler können zum Lied „Auf der Mauer, auf der Lauer“ in der gelegten Reihenfolge und mit dem Wechsel zu jeder neuen Liedzeile die Bewegungsfolge zu zweit tanzen.",
+   "Die Schülerinnen und Schüler können im Heft mit den Nummern 1 bis 3 die Reihenfolge der Bewegungen aufschreiben.",
+   "Die Schülerinnen und Schüler können beim Zuschauen mit den gelegten Karten genau und freundlich die Reihenfolge eines anderen Paares prüfen."
+  ],
+  "vorher": [
+   {
+    "t": "Lied „Auf der Mauer, auf der Lauer“ anhören und selbst singen üben",
+    "tage": 2
+   },
+   {
+    "t": "Bewegungskarten drucken, schneiden und je Paar mit einer leeren Karte in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Tafelbild mit vier Kästchen anzeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bewegungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "patschen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 8v26l-10 8v8h32v-8H34V8z'/><path d='M8 58h10M28 58h10M48 58h8'/></svg>"
+     },
+     {
+      "v": "winken",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 32a18 18 0 1 1-6-13'/><path d='M46 8v12H34'/></svg>"
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "strecken",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "ducken",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Tanz zu „Auf der Mauer“\n\nZeile 1        Bewegung 1\nZeile 2        Bewegung 2\nZeile 3        Bewegung 3\nZeile 4        Statue\n\nIns Heft:\n1 ______\n2 ______\n3 ______"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die lange Kette",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt zu zwei Paaren: „Hängt eure Ketten aneinander. Was tanzt ihr zuerst?“\nSingt das Lied zweimal hintereinander.",
+   "kinder": "Legen sechs Karten in eine Reihe und tanzen beim ersten Lied die eine, beim zweiten die andere Kette zu viert.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Bewegungskarten"
+    }
+   ],
+   "kommentar": "Sechs Bewegungen fordern das Gedächtnis und zeigen, dass aus kleinen Teilen ein längerer Tanz wird. Lohnt sich für Gruppen, deren Dreierkette sicher ist."
+  },
+  "dida": {
+   "gegenwart": "Reihenfolgen zum Mittanzen begegnen den Kindern in Klatschspielen, in Spielliedern und in Tänzen aus Videos. Dort übernehmen sie oft fertige Folgen. Hier erleben sie, dass sie selbst bestimmen können, was zuerst und was danach kommt.",
+   "zukunft": "Aus der Dreierkette wird später ein Tanz mit mehreren Teilen, die zu Strophe und Refrain passen. Auch das Aufschreiben mit Nummern ist ein erster Schritt zum Ablaufplan, den Klasse 3 und 4 mit Raumwegen und Gruppen führen.",
+   "struktur": "Eine Bewegungsfolge besteht aus einzelnen Bewegungen, ihrer Reihenfolge und dem Zeitpunkt des Wechsels. Die Liedzeile bestimmt den Wechsel, die Kartenreihe die Ordnung. Ändert man eines davon, entsteht ein anderer Tanz.",
+   "exemplar": "Die kleine Kette steht für jede Choreografie: Aus vielen ausprobierten Möglichkeiten wird ausgewählt, geordnet, an die Musik gebunden und wiederholbar gemacht. Drei Teile reichen, um alle diese Schritte zu durchlaufen.",
+   "zugang": "Das Kofferspiel stellt die Frage nach der Reihenfolge spielerisch. Die Wanze, die tanzen kann, gibt einen heiteren Anlass, sich zu bewegen. Karten mit Wort und Bild machen die Auswahl greifbar, auch für Kinder, die noch langsam lesen.",
+   "reduktion": "Festgelegt sind drei Bewegungen und ein Schlussbild, damit sich die Folge auf die vier Liedzeilen verteilt. Wege durch den Raum, Aufstellungen und Begriffe wie Choreografie bleiben weg. Acht Schläge je Zeile müssen die Kinder nicht zählen, sie hören den Zeilenwechsel.",
+   "methodik": "Die ganze Klasse lernt zuerst an einem Beispiel, wie Zeile und Bewegung zusammengehören, erst dann wählen die Paare. Karten statt Aufschreiben erlauben, die Ordnung beim Probieren zu ändern. Ins Heft kommt die Folge erst, wenn sie getanzt und für gut befunden ist.",
+   "diff": "Alle wählen, tanzen und notieren eine Dreierkette. Basis: Wahl aus vier Karten, Karten bleiben vor den Füßen, Wörter abschreiben. Erweitert: eigene Bewegung, auswendig tanzen, Schlussbild beschreiben. Entschieden wird nach drei Minuten: Wer noch nichts ausprobiert hat, bekommt nur die vier Karten.",
+   "schwierig": "Ein Paar streitet um die Auswahl: Jedes Kind wählt eine Karte, die dritte bestimmen beide. Die Bewegung wird beim Singen zu schnell: langsamer singen und vor dem Zeilenwechsel die Nummer mit den Fingern zeigen. Paare ändern bei jedem Durchgang: auf die liegenden Karten zeigen und einmal ohne Lied sprechen."
+  }
+ },
+ "blaetter": []
+}

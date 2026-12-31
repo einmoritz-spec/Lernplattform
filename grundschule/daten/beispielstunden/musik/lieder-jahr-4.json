@@ -1,0 +1,575 @@
+{
+ "thema": "musik/lieder-jahr",
+ "titel": "Grün, grün, grün: Unsere eigene Fassung eines Volkslieds",
+ "kurz": "Die Kinder hören, wie ein Volkslied gebaut ist, dichten eine eigene Strophe, gestalten den Vortrag und prüfen, ob es noch dasselbe Lied ist.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Volkslied auf Bau und Veränderbares untersuchen und eine eigene Fassung mit verändertem Text und Vortrag gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-5",
+    "t": "Texte von Sprechstücken und Liedern variieren und erfinden (DS),"
+   }
+  },
+  "kinderziel": "Heute schaue ich, wie ein Volkslied gebaut ist, und mache mit meiner Gruppe unsere eigene Fassung.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Liedblatt und nach Gehör",
+     "mass": "sicher",
+     "inhalt": "gleiche und verschiedene Zeilen der Melodie",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Mitzeigen beim Vorsingen",
+     "erw": "mit dem Hinweis, wo sich die gleichen Zeilen am Ende unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "passend zum Takt des Liedes",
+     "inhalt": "eine eigene Strophe zu „Grün, grün, grün“",
+     "op": "dichten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebener Farbe und Wortvorrat an der Tafel",
+     "erw": "mit einer eigenen letzten Zeile, die sich singen lässt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vortrag",
+     "mass": "nach der gemeinsamen Wahl",
+     "inhalt": "die eigene Fassung mit Tempo, Begleitung und Stimmen",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit allen zusammen und gleichmäßigem Klatschen",
+     "erw": "mit Grundton oder abwechselnden Stimmen und eigenem Einsatzzeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "an einem Beispiel aus der eigenen Fassung",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob die neue Fassung noch dasselbe Lied ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es ist noch dasselbe Lied, weil …“",
+     "erw": "mit dem Hinweis auf mündliche Weitergabe und Varianten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Lied, das wartet",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt den Anfangston G und singt „Grün, grün, grün sind alle meine Kleider“, Strophe 1, und dann „Rot, rot, rot …“.\nLässt die Klasse ab der zweiten Zeile mitsingen.\nFragt: „Was habt ihr schon gekannt, bevor ich fertig war? Was war neu?“\nKlärt: „Schatz heißt hier ein lieber Mensch.“\nSagt: „Das ist ein Volkslied aus Pommern. Heute macht ihr eine eigene Fassung.“",
+    "kinder": "Singen mit, so weit sie können.\nAntworten: „Die Melodie war gleich.“ „Nur die Farbe und der Beruf haben gewechselt.“",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-jahr",
+      "name": "Liederbuch: „Grün, grün, grün sind alle meine Kleider“"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die zweite Strophe zeigt das Muster, ohne dass es erklärt werden muss. Damit ist der Auftrag am Anfang klar."
+   },
+   {
+    "phase": "Untersuchen: Wie ist das Lied gebaut?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt das Blatt.\nSingt oder spielt die Zeilen einzeln: erst 1 und 2, dann 3, dann 4.\nFragt: „Welche Zeilen klingen gleich? Hört auf das Ende.“\nLässt die Paare A oder B eintragen und Strophe 1 und 2 vergleichen.\nSichert an der Tafel: A A B A.",
+    "kinder": "Hören, zeigen mit dem Finger auf die Zeile und tragen A oder B ein.\nBemerken: „Zeile 1 endet tiefer als Zeile 2.“\nMarkieren die ausgetauschten Wörter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Fassung, Aufgaben 1 und 2"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-jahr",
+      "name": "Liederbuch: Vor- und nachsingen, Zeile für Zeile"
+     }
+    ],
+    "kommentar": "Der Bau wird gehört und dann notiert. Wer die festen Stellen kennt, weiß, wo er frei dichten darf.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet gleiche Zeilen und die ausgetauschten Wörter.",
+     "Zu zweit",
+     "Lied noch einmal hören, Lehrkraft",
+     "Fertig, wenn die Tabelle und Aufgabe 2 ausgefüllt sind.",
+     "Vergleich an der Tafel",
+     "Blatt, Seite 1"
+    ]
+   },
+   {
+    "phase": "Werkstatt: Unsere Fassung",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet Gruppen zu viert.\nSagt: „Erst sprechen und klatschen, dann schreiben. Jede Silbe soll unter einen Ton passen.“\nMacht an der Tafel vor: „Gelb, gelb, gelb“ drei Klatscher, „alle meine Kleider“.\nStellt Instrumente bereit und vereinbart das Stopp-Zeichen.\nZeigt den Grundton G: Er wird in jeder Zeile im ersten und im letzten Takt einmal angeschlagen oder gesummt, dazwischen ist Pause.\nGeht herum und hört jede Gruppe einmal an.",
+    "kinder": "Wählen Farbe und letzte Zeile.\nSprechen im Takt, ändern, schreiben auf.\nEntscheiden Tempo, Begleitung und Stimmen und üben leise.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Fassung, Aufgaben 3 und 4"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Instrument, Klanghölzer oder ein Glockenspiel-Ton G"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortvorrat"
+     }
+    ],
+    "kommentar": "Sprechen vor dem Schreiben verhindert Zeilen, die nicht singbar sind. Die Wahl beim Vortrag zeigt, dass auch das Wie eine Fassung ändert.",
+    "auftrag": [
+     "13 Minuten",
+     "Dichtet eine Strophe und übt sie mit eurem Vortrag.",
+     "In der Vierergruppe",
+     "Wortvorrat, Liedblatt, Lehrkraft",
+     "Fertig, wenn die Strophe gesungen und die Kreuze gesetzt sind.",
+     "Probesingen vor der Lehrkraft",
+     "Eigene Fassung auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Farbe aus dem Wortvorrat wählen, die ersten drei Zeilen übertragen und in der letzten ein Wort austauschen. Alle singen zusammen und klatschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die letzte Zeile frei dichten und zwei Stimmen wählen: abwechselnd singen oder zum ersten und letzten Takt jeder Zeile den Grundton G spielen."
+     }
+    ]
+   },
+   {
+    "phase": "Vorsingen: Die Fassungen erklingen",
+    "min": 7,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander auf. Jede zeigt ihr Einsatzzeichen und singt ihre Strophe einmal.\nGibt den Zuhörenden eine Hörfrage: „Was habt ihr verändert gehört: Wörter, Tempo, Begleitung oder Stimmen?“\nFragt nach jeder Gruppe nur ein Kind.",
+    "kinder": "Singen ihre Fassung. Wer nicht singen mag, spielt die Begleitung oder spricht.\nNennen eine gehörte Veränderung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Fassung"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente der Gruppen"
+     }
+    ],
+    "kommentar": "Kurze Vorträge mit Hörfrage halten alle beim Zuhören. Das Einsatzzeichen übt, eine Gruppe zu leiten."
+   },
+   {
+    "phase": "Reflexion: Noch dasselbe Lied?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Frage: „Ist das noch dasselbe Lied?“\nLässt jedes Kind erst für sich schreiben (Aufgabe 5), dann mit dem Nachbarn vergleichen.\nErgänzt: „Volkslieder wurden vor allem mündlich weitergegeben, dabei entstehen Varianten.“",
+    "kinder": "Schreiben ihre Begründung, tauschen sich aus und sagen sie im Plenum: „Die Melodie ist gleich, darum ja.“ „Die Wörter sind anders, darum ist es ein neues Lied.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Fassung, Aufgabe 5"
+     }
+    ],
+    "kommentar": "Beide Meinungen sind begründbar. So müssen die Kinder sagen, woran sie ein Lied wiedererkennen."
+   }
+  ],
+  "material": "Für 6 Gruppen: je 1 Paar Klanghölzer oder ein anderes Rhythmusinstrument, dazu 2 Klangstäbe oder Glockenspiele mit dem Ton G\nTafel\nGerät zum Abspielen des Liederbuchs",
+  "notizen": "Plan B\n– Ohne Instrumente: Klatschen, Patschen oder ein gesummter Grundton.\n– Zeit knapp: Nur zwei bis drei Gruppen singen vor, die anderen in der nächsten Stunde.\n\nErwartetes Ergebnis\n– Zeilenfolge A A B A, ausgetauscht werden Farbe und Beruf, je Gruppe eine singbare Strophe.\n\nOrganisation\n– Stopp-Zeichen: Hand hoch. Übt leise, sonst hört sich keine Gruppe. Wenn möglich, probt ein Teil der Gruppen im Flur oder Nebenraum.\n– „Schatz“ meint im Lied einen lieben Menschen. Niemand wird damit geneckt, die Zeile darf anders weitergehen.",
+  "sachanalyse": "Volkslied und Kunstlied\n– Volkslied ist eine Sammelbezeichnung für Lieder außerhalb der Kunstmusik, die unter den Menschen umlaufen, häufig bei Bräuchen und Anlässen [[mubljvlk]]\n– Ein Kunstlied ist formal strenger gestaltet als ein Volkslied, und sein Komponist ist bekannt [[mubljkl]]\n– Das deutsche Wort Volkslied prägte Herder 1773 als Wiedergabe des englischen „popular song“ [[mubljdvl]]\n– Auch der Begriff Volkslied wird uneinheitlich verwendet [[mubljvlk]]\nFassungen\n– Beim Volkslied ändern sich beim Singen Melodie, Text und auch die Vortragsart, etwa Mehrstimmigkeit, Tempo oder Begleitung [[mubljvlk]]\n– Volkslieder werden vor allem mündlich weitergegeben und verändern sich mit der Zeit [[mubljvlk]]\n– Bei einer Kontrafaktur bleibt die Melodie, und ein weltlicher Text wird durch einen geistlichen ersetzt [[mubljkf]]\n– Parodie nennt man unter anderem einen neuen, spöttischen Text zu vorhandener Musik [[mubljpar]]\nStrophen\n– Ein Lied ist ein vertontes Gedicht aus einfachen, gleichmäßig gebauten Strophen, die auf dieselbe Melodie gesungen werden [[mubljlied]]",
+  "lernvoraussetzungen": "Die Kinder kennen Strophen aus Liedern und können zu zweit und in Gruppen schreiben. Silben klatschen und im gleichmäßigen Schlag sprechen ist ihnen aus früheren Stunden vertraut oder wird kurz vorgemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Melodiezeilen beim Hören vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter in Silben gliedern und klatschen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf eine Fassung einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Lied darf man nicht verändern."
+    },
+    {
+     "t": "Wenn sich die Wörter ändern, ist es auch eine andere Melodie."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortvorrat und Austausch eines einzigen Wortes als Einstieg",
+     "art": "diff"
+    },
+    {
+     "t": "Freie letzte Zeile und zweite Stimme für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Das Wort „Schatz“ und Berufswörter vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Blatt und Instrumente vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied im Liederbuch der App anhören und die vier Zeilen einzeln singen üben",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Instrumente und den Ton G am Glockenspiel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortvorrat",
+    "art": "text",
+    "text": "Farben: gelb, braun, grau, pink, gold\n\nLetzte Zeile, zum Beispiel:\nweil mein Freund ein Blumengärtner ist.\nweil mein Freund ein Bäckermeister ist.\nweil mein Freund ein Zimmermeister ist.\nweil der Sommer endlich draußen ist.\n\nTipp: Klatscht jede Silbe. „weil mein Schatz ein Jä-ger-mei-ster ist“ hat 9 Silben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fassungen aneinanderreihen",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Lässt zwei Gruppen ihre Strophen direkt nacheinander singen, dazwischen ein Vorspiel aus vier Schlägen.\nFragt: „Wer zeigt den Einsatz, wer den Schluss?“",
+   "kinder": "Vereinbaren ein Zeichen für Einsatz und Schluss und singen als Kette.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Instrumente der Gruppen"
+    }
+   ],
+   "kommentar": "Aus den Einzelfassungen wird ein gemeinsames Stück, und ein Kind übernimmt die Leitung. Lohnt sich, wenn alle Gruppen früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Das Farbenlied zeigt an wenigen Zeilen, wie Volkslieder gebaut sind: eine feste Melodie mit Wiederholungen und Stellen, die sich austauschen lassen. Was hier gilt, lässt sich an vielen Liedern mit Strophen wiederfinden.",
+   "gegenwart": "Manche Kinder dieser Klasse ändern Liedtexte von sich aus, um Witze zu machen oder sich einen Text zu merken. Die Stunde macht daraus eine bewusste Entscheidung mit Gründen und lässt Spott auf andere außen vor.",
+   "zukunft": "Wer Melodiezeilen als gleich oder verschieden hört, kann später Liedformen wie AABA benennen. Das Gestalten von Tempo, Begleitung und Stimmen bereitet mehrstimmiges Singen und das Leiten einer Gruppe vor.",
+   "struktur": "Melodie und Text sind verschieden fest: Die Melodie A kehrt dreimal wieder, B setzt in der dritten Zeile den Kontrast. Die neue Strophe muss in Silbenzahl und Betonung zu den Tönen passen, sonst lässt sie sich nicht singen.",
+   "zugang": "Die zweite Strophe überrascht nur an zwei Stellen, das weckt die Frage, was man noch austauschen könnte. Gehört wird vor dem Lesen der Tabelle, probiert wird beim Sprechen und Singen in der Gruppe.",
+   "reduktion": "Ausgewählt sind zwei von sechs Strophen und der Bau A A B A, ohne Fachwort Liedform. Tonhöhen und Noten werden nicht gelesen. Die Herkunft wird nur mit Volkslied aus Pommern genannt, die Geschichte des Begriffs bleibt bei der Lehrkraft.",
+   "methodik": "Untersucht wird vor dem Dichten, damit die Gruppen wissen, was fest bleiben muss. Eine Werkstatt in Vierergruppen lässt Sprechen, Schreiben und Erproben nebeneinander zu. Die Begründung am Ende schreibt jedes Kind zuerst allein, damit nicht die lauteste Stimme entscheidet.",
+   "diff": "Alle untersuchen, dichten, singen oder begleiten und begründen. Basis: Wortvorrat, ein Wort in der letzten Zeile austauschen, gemeinsam singen. Erweitert: freie letzte Zeile, abwechselnde Stimmen oder Grundton, eigenes Einsatzzeichen. Entschieden wird beim ersten Sprechen der Zeile im Takt.",
+   "schwierig": "Die eigene Zeile ist zu lang: Silben klatschen und kürzen. Gruppen streiten um Farbe oder Beruf: jede Person schlägt eines vor, dann wird gelost. Die Melodie rutscht beim Vorsingen ab: Anfangston geben und die Liederbuchbegleitung mitlaufen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Liedblatt und nach Gehör sicher gleiche und verschiedene Zeilen der Melodie bestimmen.",
+   "Die Schülerinnen und Schüler können in der Gruppe passend zum Takt des Liedes eine eigene Strophe zu „Grün, grün, grün“ dichten.",
+   "Die Schülerinnen und Schüler können beim Vortrag nach der gemeinsamen Wahl die eigene Fassung mit Tempo, Begleitung und Stimmen singen.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch an einem Beispiel aus der eigenen Fassung begründen, ob die neue Fassung noch dasselbe Lied ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "4",
+   "name": "Unsere Fassung",
+   "s": {
+    "titel": "Ein Volkslied wird unsere Fassung",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "lied": "gruen-gruen-gruen",
+     "titel": true,
+     "text": true,
+     "akk": false,
+     "str": false,
+     "quelle": true,
+     "gr": "klein",
+     "tr": 0,
+     "typ": "liedblatt"
+    },
+    {
+     "anw": "Vier Zeilen, wie klingen sie? Schreibe A zu Zeile 1. Klingt eine Zeile fast genauso, schreibe wieder A, sonst B.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Zeile",
+       "Anfang der Zeile",
+       "A oder B"
+      ],
+      [
+       "1",
+       "Grün, grün, grün sind …",
+       "[A]"
+      ],
+      [
+       "2",
+       "grün, grün, grün ist …",
+       "[A]"
+      ],
+      [
+       "3",
+       "Darum lieb ich …",
+       "[B]"
+      ],
+      [
+       "4",
+       "Weil mein Schatz …",
+       "[A]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "18,0,26",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Strophe 2",
+     "text": "Rot, rot, rot sind alle meine Kleider, rot, rot, rot ist alles, was ich hab.\nDarum lieb ich alles, was so rot ist, weil mein Schatz ein Feuerwehrmann ist.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Vergleiche Strophe 1 und 2. Was wird ausgetauscht?",
+     "loesung": "Zum Beispiel: die Farbe und der Beruf in der letzten Zeile. Der Rest bleibt gleich.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Dichtet eure eigene Strophe. Sprecht sie im Takt, bevor ihr sie schreibt. Die letzte Zeile darf auch anders weitergehen.",
+     "loesung": "Zum Beispiel: Gelb, gelb, gelb sind alle meine Kleider, gelb, gelb, gelb ist alles, was ich hab. Darum lieb ich alles, was so gelb ist, weil mein Schatz ein Blumengärtner ist.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "So singen wir unsere Fassung. Kreuzt in jeder Zeile eines an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Vortrag",
+       "Wahl 1",
+       "Wahl 2",
+       "Wahl 3"
+      ],
+      [
+       "Tempo",
+       "○ langsam",
+       "○ mittel",
+       "○ schnell"
+      ],
+      [
+       "Begleitung",
+       "○ keine",
+       "○ klatschen",
+       "○ Instrument"
+      ],
+      [
+       "Stimmen",
+       "○ alle zusammen",
+       "○ abwechselnd",
+       "○ mit Grundton G"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "34,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ist das noch dasselbe Lied? Begründe. Denke daran, was sich geändert hat und was geblieben ist.",
+     "loesung": "Zum Beispiel: Ja, Melodie und Bau sind gleich, nur Wörter und Vortrag sind anders. Volkslieder haben oft mehrere Fassungen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

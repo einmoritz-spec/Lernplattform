@@ -1,0 +1,516 @@
+{
+ "thema": "musik/tanz-erfinden",
+ "titel": "Ich mach vor, du machst nach: unsere Bewegungen zur Trommel",
+ "kurz": "Ohne Vorwissen: Die Kinder machen Bewegungen zum Klatschen und Singen nach, erfinden selbst eine, spiegeln sich zu zweit und malen ihre Bewegung.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eigene Bewegungen vormachen und gezeigte Bewegungen gemeinsam zur Musik nachmachen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-3",
+    "t": "sich synchron zur Musik bewegen"
+   }
+  },
+  "kinderziel": "Heute zeige ich eine Bewegung, und alle machen sie mit.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gleichmäßigen Klatschen oder Trommeln",
+     "mass": "möglichst gleichzeitig",
+     "inhalt": "die gezeigten Bewegungen",
+     "op": "nachmachen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bewegungen der Hände und Arme",
+     "erw": "mit einem Wechsel von zwei Bewegungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Kreis und zu zweit",
+     "mass": "langsam und gut sichtbar",
+     "inhalt": "eine eigene Bewegung",
+     "op": "vormachen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen einer Bewegungskarte",
+     "erw": "mit einer selbst erfundenen Folge aus zwei Bewegungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "für andere gut erkennbar",
+     "inhalt": "die eigene Bewegung",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Bewegung in einem großen Feld",
+     "erw": "mit zwei Bewegungen in der richtigen Reihenfolge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Mitmachen ohne Worte",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sich in den Kreis und beginnt ohne ein Wort: patscht gleichmäßig auf die Oberschenkel, so schnell wie ruhiges Gehen. Wartet, bis alle mitmachen.\nWechselt nach je acht Schlägen: klatschen, auf die Schultern tippen, wieder patschen.\nHört auf und fragt: „Woher wusstet ihr, was ihr tun sollt?“\nZeigt das Stopp-Zeichen: zwei laute Schläge auf die Trommel, dann die Trommel über den Kopf. Probiert es zweimal.\nNennt das Ziel: „Heute macht ihr vor, und alle machen mit.“",
+    "kinder": "Stehen im Kreis, schauen und steigen nacheinander ein.\nWechseln mit, sobald sich die Bewegung ändert.\nAntworten: „Ich habe geschaut.“ „Ich habe es gehört.“\nBleiben beim Stopp-Zeichen wie Statuen stehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     }
+    ],
+    "kommentar": "Die Kinder sind sofort in Bewegung und merken selbst, dass Hinschauen und Hinhören genügen. Das Stopp-Zeichen wird geübt, bevor es gebraucht wird."
+   },
+   {
+    "phase": "Echo im Kreis",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht vier Schläge lang vor und zählt dabei „eins, zwei, drei, vier“, sagt „jetzt ihr“ und lässt ohne Pause vier Schläge nachmachen.\nMacht nacheinander vor: viermal klatschen. Patschen, patschen, klatschen, klatschen. Arme hoch, hoch, tief, tief. Einmal langsam um sich selbst drehen.\nSagt: „Jetzt bist du dran.“ Geht den Kreis entlang, jedes Kind zeigt vier Schläge lang etwas.\nWer nicht möchte, zeigt auf eine Bewegungskarte oder sagt „weiter“.\nLobt, was zu sehen war: „Dein Winken war riesengroß.“",
+    "kinder": "Warten vier Schläge, dann machen alle die Bewegung nach.\nZählen leise mit.\nZeigen nacheinander eine eigene Bewegung im Stehen oder Sitzen, alle geben das Echo.\nWählen bei Bedarf eine Karte, die alle nachmachen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bewegungskarten"
+     }
+    ],
+    "kommentar": "Vier Schläge sind kurz genug, um sie zu behalten. Jedes Kind erlebt, dass die ganze Klasse seine Idee übernimmt. Die Karten helfen, wenn gerade nichts einfällt."
+   },
+   {
+    "phase": "Spiegelpaare",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt mit einem Kind das Spiel: Beide stehen sich gegenüber. Eines bewegt sich sehr langsam, das andere ist der Spiegel.\nTrommelt leise und langsam weiter. Ruft etwa jede Minute „Tausch!“.\nSagt: „Macht es so langsam, dass euer Spiegel mitkommt. Die Füße bleiben an ihrem Platz.“\nSagt: „Wer nicht vormachen möchte, darf Spiegel bleiben.“\nSchaut zu und fragt einzelne Paare: „Wie hilfst du deinem Spiegel?“\nBeendet mit dem Stopp-Zeichen.",
+    "kinder": "Stellen sich mit einer Armlänge Abstand gegenüber auf.\nEin Kind führt, das andere macht spiegelbildlich mit.\nTauschen beim Ruf „Tausch!“.\nAntworten: „Ich mache langsam.“ „Ich warte, bis du fertig bist.“\nBleiben beim Stopp-Zeichen stehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bewegungskarten"
+     }
+    ],
+    "kommentar": "Zu zweit kommen alle gleichzeitig zum Vormachen, auch Kinder, die sich vor dem ganzen Kreis nicht trauen.",
+    "auftrag": [
+     "8 Minuten",
+     "Ein Kind macht langsam vor, das andere macht wie ein Spiegel mit.",
+     "Zu zweit, gegenüber",
+     "Bewegungskarten auf dem Boden",
+     "Fertig, wenn das Stopp-Zeichen kommt. Bis dahin immer wieder tauschen.",
+     "Daumen zeigen: War mein Spiegel dabei?",
+     "Spiegelpaare"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Bewegung wählen, mit der Karte als Stütze, und sie oft wiederholen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Bewegungen im Wechsel vormachen, auch mit hoch und tief."
+     }
+    ]
+   },
+   {
+    "phase": "Lied: Der Butzemann macht vor",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Singt „Es tanzt ein Bi-ba-butzemann in unser’m Haus herum, dideldum“. Ein Kind geht als Butzemann in die Mitte und bewegt sich, wie es will.\nSagt vorher: „Alle am Platz machen nach, was der Butzemann macht.“\nBei „Er rüttelt sich, er schüttelt sich, er wirft sein Säckchen hinter sich“ rütteln alle, schütteln sich und werfen ein Säckchen aus Luft.\nAm Ende stellt sich der Butzemann vor ein Kind, das als Nächstes dran ist.\nSingt fünf bis sechs Runden.",
+    "kinder": "Hören die erste Runde und singen dann mit, so gut sie können.\nMachen nach, was das Kind in der Mitte zeigt.\nRütteln, schütteln und werfen an den passenden Stellen.\nGeben die Rolle weiter. Wer nicht in die Mitte möchte, bestimmt ein anderes Kind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Es tanzt ein Bi-Ba-Butzemann“ (Liederbuch der App, G-Dur, 4/4-Takt)"
+     }
+    ],
+    "kommentar": "Das Lied gibt den Puls vor und hat eine Stelle, die alle gleichzeitig tanzen. So wechseln freies Vormachen und gemeinsame Bewegung ab."
+   },
+   {
+    "phase": "Meine Bewegung als Bild",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die erste Aufgabe vor: „Male: Das mache ich vor.“\nSagt: „Strichmännchen genügen. Mit Pfeilen darfst du zeigen, wohin es geht.“\nWer fertig ist, bekommt Aufgabe 2 mit den drei Sternen und den zwei Feldern vorgelesen.\nFragt einzelne Kinder: „Zeig mir, was du gemalt hast.“",
+    "kinder": "Überlegen, welche Bewegung ihnen gefallen hat.\nMalen sich selbst bei dieser Bewegung.\nSchnelle Kinder malen zwei Bewegungen nebeneinander.\nMachen ihre Bewegung kurz am Platz vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Das mache ich vor"
+     }
+    ],
+    "kommentar": "Das Bild hält die eigene Idee fest, ohne dass Schreiben nötig ist. Beim Zeigen wird geprüft, ob Bild und Bewegung zusammenpassen.",
+    "auftrag": [
+     "5 Minuten",
+     "Male dich bei deiner Bewegung.",
+     "Jedes Kind für sich",
+     "Bewegungskarten zum Anschauen",
+     "Fertig, wenn man deine Arme und Beine sieht.",
+     "Zeig deinem Nachbarkind die Bewegung.",
+     "Blatt „Das mache ich vor“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur das erste Feld, eine Bewegung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auch Aufgabe 2 mit den drei Sternen: zwei Bewegungen, erst und dann."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kannst du mein Bild tanzen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sammelt die Kinder mit ihren Blättern im Kreis. Lässt drei oder vier Kinder, die möchten, ihr Bild hochhalten.\nFragt: „Wer kann nach diesem Bild die Bewegung machen?“\nLässt das malende Kind sagen, ob es so gemeint war, und alle machen acht Schläge lang mit.\nFragt: „Was hat geholfen, damit alle mitmachen konnten?“\nLässt alle die Augen schließen für die Daumenprobe: „Vormachen hat mir heute Freude gemacht.“",
+    "kinder": "Zeigen ihre Bilder.\nEin Kind tanzt nach dem Bild, das malende Kind sagt „ja“ oder macht es noch einmal vor.\nAlle tanzen mit.\nAntworten: „Langsam machen.“ „Groß machen.“ „Hinschauen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Das mache ich vor"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     }
+    ],
+    "kommentar": "Das Bild wird wieder zur Bewegung. So merken die Kinder, was man sehen muss, um nachmachen zu können."
+   }
+  ],
+  "material": "1 Handtrommel, freie Fläche für einen großen Stehkreis\n13 Sätze Bewegungskarten: je Paar 1 Satz und 1 Satz für den Kreis\nJe Kind: 1 Blatt, Stifte\nLied „Es tanzt ein Bi-Ba-Butzemann“ aus dem Liederbuch der App (selbst singen)\nFür die Reserve: 1 leichtes Tuch",
+  "notizen": "Plan B\n– Ohne Trommel: Die Lehrkraft klatscht. Stopp ist dann die erhobene Hand.\n– Wenig Platz: Echo und Spiegel im Stehen am Platz, der Butzemann geht zwischen den Tischen.\n– Wer nicht allein singen will, summt oder tanzt nur.\nErwartetes Ergebnis\n– Klatschen, Winken, Hüpfen, Drehen und viele eigene Ideen. Richtig ist, was andere nachmachen können.\nSicherheit\n– Stühle und Ranzen an den Rand. Feste Schuhe oder barfuß, nicht in Socken.\n– Niemand fasst ein anderes Kind an.\nOrganisation\n– Stopp-Zeichen: zwei laute Schläge, dann die Trommel hoch über den Kopf. Alle stehen still.\n– Kinder, die nicht stehen oder springen können, bewegen Hände, Kopf oder Schultern oder sind Trommelkind.",
+  "sachanalyse": "Vormachen und Nachmachen\n– Beim Spiegeln stehen sich zwei gegenüber, eine Person führt, die andere macht spiegelbildlich mit, und die Führung wechselt [[mubteham 10]]\n– Beim Schattenlaufen folgt das zweite Kind dem vormachenden Kind hinterher [[mubteham 10]]\n– Ein Ablauf lässt sich ohne besondere Tanzschrift durch Vormachen oder durch Zeichnungen verdeutlichen [[muawege 9]]\n– Zu Gehen, Hüpfen und Drehen kann man improvisieren, auch mit Tüchern oder anderen Requisiten [[muawege 9]]\nDamit sich alle trauen\n– Beim Tanzen ist man stärker den Blicken anderer ausgesetzt als in anderen Sportarten, deshalb sind positive Rückmeldungen wichtig [[mubtemos 14]]\n– Eine große Sorge ist es, sich zu blamieren [[mubtemos 6]]\n– Einfache Bewegungen helfen, niemanden zu überfordern [[mubtemos 5]]",
+  "lernvoraussetzungen": "Die Kinder kennen Klatschen, Winken, Hüpfen und Drehen aus Spiel und Liedern. Lesen ist nicht nötig. Im Kreis stehen und abwarten wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine gezeigte Bewegung ansehen und wiederholen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "im Kreis abwarten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich selbst mit Armen und Beinen zeichnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man muss richtig tanzen können, um etwas vorzumachen."
+    },
+    {
+     "t": "Schnelle Bewegungen sind die besseren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bewegungskarten für Kinder, denen keine eigene Bewegung einfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Zweierfolgen und zweites Zeichenfeld für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter hoch, tief, langsam, drehen beim Tun sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fläche vor der Stunde frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gleichmäßigen Klatschen oder Trommeln möglichst gleichzeitig die gezeigten Bewegungen nachmachen.",
+   "Die Schülerinnen und Schüler können im Kreis und zu zweit langsam und gut sichtbar eine eigene Bewegung vormachen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt für andere gut erkennbar die eigene Bewegung zeichnen."
+  ],
+  "vorher": [
+   {
+    "t": "Lied „Es tanzt ein Bi-Ba-Butzemann“ im Liederbuch der App anhören und mitsingen üben",
+    "tage": 2
+   },
+   {
+    "t": "Freie Fläche klären (Klassenraum umräumen oder Bewegungsraum)",
+    "tage": 1
+   },
+   {
+    "t": "Bewegungskarten drucken und schneiden, Blatt für jedes Kind drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bewegungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "patschen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "tief",
+      "r": "",
+      "bild": "zeichen:unten"
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 32a18 18 0 1 1-6-13'/><path d='M46 8v12H34'/></svg>"
+     },
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 8v26l-10 8v8h32v-8H34V8z'/><path d='M8 58h10M28 58h10M48 58h8'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Tuch tanzt vor",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Vormachen",
+    "Beobachten"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Nimmt ein leichtes Tuch und bewegt es langsam hoch, tief und im Kreis: „Ihr seid das Tuch.“\nGibt das Tuch dann an ein Kind weiter.",
+   "kinder": "Bewegen sich so wie das Tuch: hoch, tief, rund.\nEin Kind führt das Tuch, die anderen folgen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 leichtes Tuch"
+    }
+   ],
+   "kommentar": "Hier macht ein Ding vor statt eines Körpers, die Kinder müssen selbst eine passende Bewegung finden. Lohnt sich, wenn die Blätter schnell fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Vormachen und Nachmachen kennen Erstklässler aus Fingerspielen, Spielliedern und vom Pausenhof, wo ein Kind einen Sprung zeigt und andere ihn probieren. In dieser Stunde bekommt jedes Kind einmal ausdrücklich die Rolle, nach der sich alle richten.",
+   "zukunft": "Wer eine Bewegung so zeigen kann, dass andere sie übernehmen, hat die Grundlage für jeden späteren eigenen Tanz. In Klasse 2 werden daraus Folgen mit fester Reihenfolge, in Klasse 3 und 4 kommen Raum und Gestaltungsmittel dazu.",
+   "struktur": "Nachmachen hängt davon ab, was das vormachende Kind tut: Je langsamer, größer und regelmäßiger die Bewegung ist, desto eher gelingt das gemeinsame Tun. Der gleichmäßige Schlag verbindet beide und sagt, wann gewechselt wird.",
+   "exemplar": "Am Echo über vier Schläge und am Spiegelpaar zeigt sich, wie ein Tanz von einem Menschen zum nächsten weitergegeben wird, ohne Schrift und ohne Erklärung. Dasselbe geschieht beim Lernen jedes Kreis- oder Spieltanzes.",
+   "zugang": "Die Stunde beginnt wortlos mit Patschen, dem alle sofort folgen können. Der Butzemann ist eine Spielfigur, hinter der sich auch zurückhaltende Kinder bewegen dürfen. Die Frage, ob jemand nach meinem Bild tanzen kann, macht das Malen am Ende spannend.",
+   "reduktion": "Ausgewählt ist nur das Vor- und Nachmachen einzelner Bewegungen. Reihenfolgen, Raumwege und Aufstellungen bleiben weg, ebenso alle Fachwörter. Dass Spiegeln genau genommen seitenverkehrt ist, wird nicht besprochen: Es genügt, dass sich beide ansehen und gleich bewegen.",
+   "methodik": "Zuerst folgen alle einer Person, dann geben viele Kinder nacheinander vor, dann alle gleichzeitig zu zweit. So wächst die eigene Verantwortung schrittweise, ohne dass jemand früh allein im Mittelpunkt steht. Gemalt wird erst, wenn jedes Kind mehrere Bewegungen am eigenen Körper erlebt hat.",
+   "diff": "Alle machen nach, führen zu zweit und malen. Basis: Karte auswählen, eine Bewegung wiederholen, ein Zeichenfeld. Erweitert: zwei Bewegungen im Wechsel, Aufgabe 2 mit erst und dann. Entschieden wird beim Echo: Wer beim eigenen Zug zögert, bekommt die Karten hingehalten.",
+   "schwierig": "Das Vormachen wird zum wilden Herumspringen: Stopp-Zeichen geben und „in Zeitlupe“ verlangen. Ein Kind möchte nicht vormachen: „weiter“ gilt, es kommt später noch einmal ohne Druck an die Reihe. Kinder lachen über eine Idee: sofort mit allen nachmachen und etwas Gelungenes benennen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Das mache ich vor",
+   "kurz": "Die eigene Bewegung malen.",
+   "klasse": "1",
+   "s": {
+    "titel": "Das mache ich vor",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Male: Das mache ich vor.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 80,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male zwei Bewegungen.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "erst",
+       "dann"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 70,
+     "kh": 10,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

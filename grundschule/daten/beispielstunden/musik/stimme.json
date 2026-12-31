@@ -1,0 +1,577 @@
+{
+ "thema": "musik/stimme",
+ "titel": "Spielplatz Stimme: flüstern, sprechen, singen, rufen",
+ "kurz": "Die Kinder machen Stimmklänge als Echo nach, hören vier Arten der Stimme heraus und führen eine eigene Reihe aus Klangbildern auf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit der Stimme Klänge nachahmen und nach Zeichen gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-5",
+    "t": "mit ihrer Stimme Stimmungen und Schallereignisse imitieren,"
+   }
+  },
+  "kinderziel": "Heute spiele ich mit meiner Stimme: Ich flüstere, spreche, singe und rufe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Echo-Spiel",
+     "mass": "genau in Klang und Lautstärke",
+     "inhalt": "vorgemachte Stimmklänge",
+     "op": "nachahmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit kurzen Klängen und einer Handbewegung dazu",
+     "erw": "mit zwei Klängen hintereinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei verdeckt vorgesprochenem „Hallo“",
+     "mass": "durch Zeigen oder Einkreisen",
+     "inhalt": "Flüstern, Sprechen, Singen und Rufen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Zeichenkarten vor sich",
+     "erw": "mit zwei Arten hintereinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit vier Klangbildern",
+     "mass": "in vereinbarter Reihenfolge",
+     "inhalt": "eine eigene Stimmreihe",
+     "op": "aufführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Hallo“ zu jedem Zeichen",
+     "erw": "mit einem selbst gewählten Klang und als Leitung der Gruppe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Echo auf dem Spielplatz",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt den Finger ans Ohr und macht vor, ohne etwas zu erklären: „Uuu“ von hoch nach tief (Rutsche), dazu gleitet die Hand nach unten. Zeigt dann mit offener Hand auf die Kinder: jetzt ihr.\nSpielt weiter als Echo: „brrr“ mit den Lippen (Motor), „sch sch sch“ (Sandsieb), „wipp, wapp“ tief und hoch (Wippe).\nHängt für sichere Kinder zwei Klänge aneinander, zum Beispiel „uuu, brrr“: Wer mag, macht beide nach.\nZeigt das Stopp-Zeichen, die erhobene flache Hand, und übt es zweimal.\nSingt den Ruf „Ku-ckuck“ (Anfangston in der App, die Töne c und a) und lässt ihn dreimal zurücksingen.\nFragt: „Was kann deine Stimme alles?“",
+    "kinder": "Machen jeden Klang als Echo nach und bewegen die Hand mit.\nVerstummen beim Stopp-Zeichen.\nSingen „Ku-ckuck“ zurück, erst laut, dann leise.\nSagen zum Beispiel: „Brummen“, „Quietschen“, „Singen“, „Leise sein“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Kuckuck, Kuckuck, ruft’s aus dem Wald“ in der App unter Musik, Lieder (Knopf Anfangston)"
+     }
+    ],
+    "kommentar": "Ohne Erklärung klingt es in der ersten Minute. Die mitgehende Hand macht hoch und tief sichtbar, das Stopp-Zeichen wird im Spiel gelernt."
+   },
+   {
+    "phase": "Vier Zeichen, vier Stimmen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt nacheinander die vier großen Karten auf. Sagt zu jeder „Hallo“ in dieser Art: Punkte flüstern, Strich sprechen, Welle singen, Ausrufezeichen rufen.\nTippt auf eine Karte: Alle machen „Hallo“ so.\nRuft einmal selbst, kurz und klar, nicht schrill: „Rufen ist nicht schreien.“\nDreht sich weg, sagt „Hallo“ in einer Art und fragt: „Welche Karte war das?“\nLässt ein Kind, das möchte, mit dem Finger die Karten leiten.",
+    "kinder": "Sprechen, flüstern, singen und rufen „Hallo“ nach Zeichen.\nHören verdeckt und zeigen auf die passende Karte.\nEin Kind tippt Karten an, alle folgen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "große Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hinweise für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Vier deutlich verschiedene Arten werden erst gehört und gemacht, dann mit einem Zeichen verbunden. So braucht niemand das Wort zu lesen."
+   },
+   {
+    "phase": "Unser Stimmenweg",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe einen Satz kleiner Zeichenkarten.\nSagt: „Legt vier Karten in eine Reihe. Das ist euer Stimmenweg. Probt ihn leise.“\nMacht eine Reihe mit zwei Kindern vor: Eins tippt, alle klingen.\nGeht herum und fragt: „Womit fängt euer Weg an? Wie hört er auf?“\nGibt nach 8 Minuten das Stopp-Zeichen. Jede Gruppe führt ihren Weg einmal vor.",
+    "kinder": "Wählen vier Karten und legen sie von links nach rechts.\nEin Kind tippt der Reihe nach an, die anderen klingen mit „Hallo“ oder mit einem eigenen Klang.\nWechseln das Kind am Finger.\nFühren vor, die anderen hören zu und zeigen danach auf die erste Karte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "kleine Zeichenkarten je Gruppe"
+     }
+    ],
+    "kommentar": "Die Reihe ist eine erste eigene Komposition. Weil die Karten liegen bleiben, kann die Gruppe sie genau wiederholen.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt vier Karten und macht den Weg mit der Stimme.",
+     "In der Vierergruppe",
+     "Karten an der Tafel, Lehrkraft",
+     "Fertig, wenn euer Weg zweimal gleich klingt.",
+     "Vorführen vor der Klasse",
+     "Stimmenweg aus vier Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zu jeder Karte „Hallo“ in der passenden Art machen und in der Gruppe mitklingen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Statt „Hallo“ einen eigenen Klang wählen, zum Beispiel „brrr“ oder „uuu“, und die Gruppe mit dem Finger leiten."
+     }
+    ]
+   },
+   {
+    "phase": "Ohren auf",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt. Liest jeden Auftrag vor und zeigt das Bild dazu.\nSagt verdeckt „Hallo“ zu Aufgabe 1: singen, flüstern, rufen, sprechen.\nSpricht für schnelle Kinder Aufgabe 2 vor: erst rufen und singen, dann flüstern und sprechen, zuletzt singen und flüstern.\nLässt nach jeder Zeile die richtige große Karte heben.",
+    "kinder": "Schließen die Augen, hören und kreisen das Zeichen ein.\nMalen bei Aufgabe 2 zwei Zeichen.\nVergleichen mit der gehobenen Karte.\nWer fertig ist, malt bei Aufgabe 3 vier Zeichen, ein Partnerkind macht sie nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "Flüstern, sprechen, singen, rufen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hinweise für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Jedes Kind prüft allein, was vorher alle gemeinsam getan haben. Die sofortige Kontrolle verhindert, dass sich Verwechslungen halten.",
+    "auftrag": [
+     "8 Minuten",
+     "Höre und kreise ein.",
+     "Jedes Kind für sich",
+     "Große Karten an der Tafel",
+     "Fertig, wenn vier Zeilen einen Kreis haben.",
+     "Lehrkraft hebt nach jeder Zeile die Karte",
+     "Blatt „Was kann deine Stimme?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1: nach jedem verdeckten „Hallo“ ein Zeichen einkreisen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 2 und 3: zwei Arten nacheinander malen, dann eine eigene Folge für das Partnerkind."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Meine Lieblingsstimme",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die vier großen Karten in die Mitte. „Stell dich in Gedanken zu einer Karte. Wann brauchst du diese Stimme?“\nLässt vier Kinder erzählen.\nFragt: „Deine Stimme ist müde. Was tut ihr gut?“\nSchließt mit einer Klassenreihe aus vier Karten, die letzte ist „flüstern“.\nDaumenprobe: „Ich höre, ob jemand flüstert, spricht, singt oder ruft.“",
+    "kinder": "Sagen zum Beispiel: „Rufen auf dem Hof“, „Flüstern, wenn das Baby schläft“, „Singen im Auto“.\nSagen: „Still sein“, „Nicht so viel reden“.\nFühren gemeinsam die Klassenreihe auf.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "große Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die vier Arten werden an den Alltag geknüpft. Die Frage nach der müden Stimme bahnt das Schonen an, ohne zu belehren."
+   }
+  ],
+  "material": "Stimmen der Kinder, keine Instrumente\n1 Magnettafel oder freie Wand mit 4 Magneten oder Klebeband\nApp mit Lautsprecher für den Anfangston (ohne Gerät: selbst singen)\nJe Kind 1 Bleistift und 1 Buntstift",
+  "notizen": "Plan B\n– Ist die Klasse sehr laut: Stimmenweg nur leise und summend proben, bei der Rufkarte nur den Mund öffnen. Gerufen wird erst beim Vorführen.\n– Ohne Gerät: „Ku-ckuck“ selbst vorsingen, der zweite Ton liegt tiefer.\nErwartetes Ergebnis\n– Sechs Stimmenwege, je vier Karten, und ein Blatt mit vier Kreisen.\nOrganisation\n– Stopp-Zeichen: erhobene flache Hand, alle sind still.\n– Gerufen wird nie einem anderen Kind ins Ohr.\n– Niemand muss allein singen oder leiten.",
+  "sachanalyse": "Wo der Ton entsteht\n– Die Stimme entsteht im Kehlkopf in der Mitte des Halses [[mubst1]]\n– Beim Sprechen und Singen liegen die Stimmlippen nah beieinander, die ausströmende Atemluft bringt sie zum Schwingen [[mubst1]] [[mubst3]]\n– Je nach Haltung der Stimmlippen klingen verschiedene Töne [[mubst1]] [[mubst3]]\n– Rachen, Mund und Nase verändern den Ton und geben der Stimme Klangfarben [[mubst5 4]]\n– Erst mit den Bewegungen von Zunge und Mund werden daraus Sprache und Gesang [[mubst1]]\nMit der Stimme umgehen\n– Flüstern strengt die Stimmbänder stark an, weniger zu sprechen schont besser [[mubst4]]\n– Häufiges oder lautes Sprechen und Reden gegen Lärm können die Stimme überlasten [[mubst3]]\n– Schönes Singen geht vor lautem Singen [[muawege 9]]\n– Zum Singen wird ermutigt, nicht gezwungen, allein singt nur, wer möchte [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Laute nachmachen und auf ein vereinbartes Zeichen hin still werden. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen vorgemachten Laut nachahmen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein Zeichen still werden und zuhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Gruppe nacheinander handeln",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Rufen und Schreien sind dasselbe."
+    },
+    {
+     "t": "Singen geht nur, wenn man laut ist."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Handbewegung und Zeichenkarten für Kinder, die Unterstützung brauchen"
+    },
+    {
+     "art": "diff",
+     "t": "Eigene Klänge und Leitungsrolle für sichere Kinder"
+    },
+    {
+     "art": "sprache",
+     "t": "Die Wörter flüstern, sprechen, singen, rufen immer mit Klang und Zeichen zusammen sagen"
+    },
+    {
+     "art": "orga",
+     "t": "Karten vorher schneiden und je Gruppe bündeln"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Echo-Spiel genau in Klang und Lautstärke vorgemachte Stimmklänge nachahmen.",
+   "Die Schülerinnen und Schüler können bei verdeckt vorgesprochenem „Hallo“ durch Zeigen oder Einkreisen Flüstern, Sprechen, Singen und Rufen unterscheiden.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit vier Klangbildern in vereinbarter Reihenfolge eine eigene Stimmreihe aufführen."
+  ],
+  "vorher": [
+   {
+    "t": "Große und kleine Zeichenkarten drucken, die kleinen schneiden und je Gruppe bündeln",
+    "tage": 1
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Den Ruf „Ku-ckuck“ mit dem Anfangston der App ausprobieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "große Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "flüstern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 32h.1M25 32h.1M39 32h.1M54 32h.1'/></svg>"
+     },
+     {
+      "v": "sprechen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h48'/></svg>"
+     },
+     {
+      "v": "singen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q6.5-18 13 0t13 0t13 0t13 0'/></svg>"
+     },
+     {
+      "v": "rufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10v28M32 52h.1' stroke-width='9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "kleine Zeichenkarten je Gruppe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "flüstern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 32h.1M25 32h.1M39 32h.1M54 32h.1'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "sprechen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h48'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "singen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q6.5-18 13 0t13 0t13 0t13 0'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "rufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10v28M32 52h.1' stroke-width='9'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Hinweise für die Lehrkraft",
+    "art": "text",
+    "text": "Blatt, Aufgabe 1 (verdeckt „Hallo“ sagen)\n1 singen     2 flüstern     3 rufen     4 sprechen\n\nBlatt, Aufgabe 2 (zwei Arten nacheinander)\n1 rufen, singen\n2 flüstern, sprechen\n3 singen, flüstern\n\nEcho-Klänge zum Einstieg\n„uuu“ von hoch nach tief (Rutsche)\n„brrr“ mit den Lippen (Motor)\n„sch sch sch“ (Sandsieb)\n„wipp, wapp“ tief und hoch (Wippe)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmen-Stille-Post",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt leise einen Klang an das Nachbarkind weiter, zum Beispiel „mmm“ von tief nach hoch: „Gib ihn genau so weiter.“\nFragt am Ende: „Ist der Klang gleich geblieben?“",
+   "kinder": "Hören und geben den Klang reihum weiter.\nVergleichen den ersten und den letzten Klang.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "nur die Stimme"
+    }
+   ],
+   "kommentar": "Genaues Hören und Nachahmen wird noch einmal gebraucht, jetzt ohne die Lehrkraft als ständiges Vorbild. Lohnt sich, wenn die Blätter früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Am kleinen Wort „Hallo“ zeigt sich, dass eine Stimme auf sehr verschiedene Weise klingen kann, ohne dass sich das Wort ändert. Flüstern, Sprechen, Singen und Rufen stehen für die Entscheidung, die bei jedem Vortrag getroffen wird: Wie soll es klingen?",
+   "gegenwart": "Erstklässler wechseln täglich zwischen Rufen auf dem Hof, Flüstern mit dem Nachbarkind und Singen im Morgenkreis. Sie tun das meist, ohne darauf zu achten. Die Stunde macht diesen Wechsel zum Spiel.",
+   "zukunft": "Wer Stimmarten bewusst wählt, kann später Sprechverse gestalten, Lieder laut und leise singen und nach Zeichen einer Leitung reagieren. Die vier Karten sind eine erste Notation.",
+   "struktur": "Ein Zeichen steht für eine Klangart, eine Reihe von Zeichen für einen Ablauf in der Zeit. Was die Stimme tut, hängt davon ab, welches Zeichen gerade angetippt wird, und von der Reihenfolge von links nach rechts.",
+   "zugang": "Das Echo braucht keine Erklärung und keine Vorkenntnis. Die Klänge kommen aus der Vorstellung eines Spielplatzes, die Hand zeigt hoch und tief mit. Erst danach kommen Zeichen dazu.",
+   "reduktion": "Ausgewählt sind vier Stimmarten. Tonhöhe wird nur im Spiel erlebt und nicht benannt, der Kehlkopf kommt nicht vor. Dass Flüstern anstrengen kann, wird im Gespräch nur mit der Frage nach der müden Stimme angebahnt.",
+   "methodik": "Zuerst ahmen alle nach, dann ordnen sie Zeichen zu, dann erfinden sie selbst eine Reihe und erst zuletzt hören sie allein. So hat jedes Kind vor dem Blatt jede Art oft gehört und selbst gemacht. Die Gruppenarbeit mit Karten ersetzt das Aufschreiben.",
+   "diff": "Alle spielen das Echo und führen in der Gruppe einen Weg auf. Basis: „Hallo“ nach Zeichen und Aufgabe 1 des Blatts. Erweitert: eigene Klänge, Leitung der Gruppe und Aufgaben 2 und 3. Entschieden wird beim Hören: Wer alle vier Karten sicher zeigt, bekommt Aufgabe 2.",
+   "schwierig": "Rufen kippt leicht in Schreien: noch einmal kurz vormachen und das Stopp-Zeichen nutzen. Ein Kind singt statt zu sprechen: beide Arten direkt nacheinander vormachen. Ein Kind will nicht allein klingen: Es darf die Karten antippen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "k1",
+   "name": "Flüstern, sprechen, singen, rufen",
+   "von": "ab:musik/stimme#k1",
+   "s": {
+    "titel": "Was kann deine Stimme?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** jemanden, der vorspricht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDggMTIwJyB3aWR0aD0nOTA4JyBoZWlnaHQ9JzEyMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzcxJyBjeT0nNDQnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nOTgnIGN5PSc0NCcgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxMjUnIGN5PSc0NCcgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNTInIGN5PSc0NCcgcj0nNicgZmlsbD0nYmxhY2snLz48dGV4dCB4PScxMTEnIHk9JzEwNicgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPmZsw7xzdGVybjwvdGV4dD48cmVjdCB4PScyMzAnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00yODkgNDRIMzg1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzMzNycgeT0nMTA2JyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+c3ByZWNoZW48L3RleHQ+PHJlY3QgeD0nNDU2JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzExMicgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTEzIDQ0cTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHRleHQgeD0nNTYzJyB5PScxMDYnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5zaW5nZW48L3RleHQ+PHJlY3QgeD0nNjgyJyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzExMicgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg3ODkgNDQpIHNjYWxlKC43KSB0cmFuc2xhdGUoLTc4OSAtNDQpJz48cGF0aCBkPSdNNzg5IDEyVjU0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3ODknIGN5PSc3OCcgcj0nOScgZmlsbD0nYmxhY2snLz48L2c+PHRleHQgeD0nNzg5JyB5PScxMDYnIGZvbnQtc2l6ZT0nMzAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5ydWZlbjwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.13215859030837004,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Augen zu. Höre die Stimme. Kreise das Zeichen ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "einkreisen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDIgNDE0JyB3aWR0aD0nOTAyJyBoZWlnaHQ9JzQxNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzI2JyB5PSc2NCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjE8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzQnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTcyJyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTk5JyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMjcwJyB5PSc0JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00zMjAgNTFINDE2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzQ4MCcgeT0nNCcgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTI4IDUxcTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHJlY3QgeD0nNjkwJyB5PSc0JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J003ODggMTlWNjEnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMTcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9Jzc4OCcgY3k9Jzg1JyByPSc5JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzI2JyB5PScxNjgnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4yPC90ZXh0PjxyZWN0IHg9JzYwJyB5PScxMDgnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nMTU1JyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE0NScgY3k9JzE1NScgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNzInIGN5PScxNTUnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTk5JyBjeT0nMTU1JyByPSc2JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzI3MCcgeT0nMTA4JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00zMjAgMTU1SDQxNicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cmVjdCB4PSc0ODAnIHk9JzEwOCcgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTI4IDE1NXExMi41IC0zMiAyNSAwdDI1IDB0MjUgMHQyNSAwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzY5MCcgeT0nMTA4JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J003ODggMTIzVjE2NScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNzg4JyBjeT0nMTg5JyByPSc5JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzI2JyB5PScyNzInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4zPC90ZXh0PjxyZWN0IHg9JzYwJyB5PScyMTInIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nMjU5JyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE0NScgY3k9JzI1OScgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNzInIGN5PScyNTknIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTk5JyBjeT0nMjU5JyByPSc2JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzI3MCcgeT0nMjEyJyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00zMjAgMjU5SDQxNicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cmVjdCB4PSc0ODAnIHk9JzIxMicgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTI4IDI1OXExMi41IC0zMiAyNSAwdDI1IDB0MjUgMHQyNSAwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzY5MCcgeT0nMjEyJyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J003ODggMjI3VjI2OScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNzg4JyBjeT0nMjkzJyByPSc5JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzI2JyB5PSczNzYnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz40PC90ZXh0PjxyZWN0IHg9JzYwJyB5PSczMTYnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nMzYzJyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE0NScgY3k9JzM2Mycgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNzInIGN5PSczNjMnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTk5JyBjeT0nMzYzJyByPSc2JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzI3MCcgeT0nMzE2JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00zMjAgMzYzSDQxNicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cmVjdCB4PSc0ODAnIHk9JzMxNicgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTI4IDM2M3ExMi41IC0zMiAyNSAwdDI1IDB0MjUgMHQyNSAwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzY5MCcgeT0nMzE2JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J003ODggMzMxVjM3Mycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNzg4JyBjeT0nMzk3JyByPSc5JyBmaWxsPSdibGFjaycvPjwvc3ZnPg==",
+     "ratio": 0.458980044345898,
+     "breite": 64,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDIgNDE0JyB3aWR0aD0nOTAyJyBoZWlnaHQ9JzQxNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzI2JyB5PSc2NCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjE8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzQnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTcyJyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTk5JyBjeT0nNTEnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMjcwJyB5PSc0JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00zMjAgNTFINDE2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzQ4MCcgeT0nNCcgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTI4IDUxcTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PGVsbGlwc2UgY3g9JzU3OCcgY3k9JzUxJyByeD0nOTInIHJ5PSc0NScgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzYnLz48cmVjdCB4PSc2OTAnIHk9JzQnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTc4OCAxOVY2MScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNzg4JyBjeT0nODUnIHI9JzknIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nMjYnIHk9JzE2OCcgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjI8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzEwOCcgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScxMTgnIGN5PScxNTUnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nMTU1JyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE3MicgY3k9JzE1NScgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxOTknIGN5PScxNTUnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGVsbGlwc2UgY3g9JzE1OCcgY3k9JzE1NScgcng9JzkyJyByeT0nNDUnIGZpbGw9J25vbmUnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSc2Jy8+PHJlY3QgeD0nMjcwJyB5PScxMDgnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTMyMCAxNTVINDE2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzQ4MCcgeT0nMTA4JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J001MjggMTU1cTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHJlY3QgeD0nNjkwJyB5PScxMDgnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTc4OCAxMjNWMTY1JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3ODgnIGN5PScxODknIHI9JzknIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nMjYnIHk9JzI3MicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjM8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzIxMicgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScxMTgnIGN5PScyNTknIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nMjU5JyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE3MicgY3k9JzI1OScgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxOTknIGN5PScyNTknIHI9JzYnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMjcwJyB5PScyMTInIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTMyMCAyNTlINDE2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzQ4MCcgeT0nMjEyJyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J001MjggMjU5cTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHJlY3QgeD0nNjkwJyB5PScyMTInIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTc4OCAyMjdWMjY5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3ODgnIGN5PScyOTMnIHI9JzknIGZpbGw9J2JsYWNrJy8+PGVsbGlwc2UgY3g9Jzc4OCcgY3k9JzI1OScgcng9JzkyJyByeT0nNDUnIGZpbGw9J25vbmUnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSc2Jy8+PHRleHQgeD0nMjYnIHk9JzM3NicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjQ8L3RleHQ+PHJlY3QgeD0nNjAnIHk9JzMxNicgd2lkdGg9JzE5NicgaGVpZ2h0PSc5NCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScxMTgnIGN5PSczNjMnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nMzYzJyByPSc2JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE3MicgY3k9JzM2Mycgcj0nNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxOTknIGN5PSczNjMnIHI9JzYnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMjcwJyB5PSczMTYnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTMyMCAzNjNINDE2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxlbGxpcHNlIGN4PSczNjgnIGN5PSczNjMnIHJ4PSc5Micgcnk9JzQ1JyBmaWxsPSdub25lJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nNicvPjxyZWN0IHg9JzQ4MCcgeT0nMzE2JyB3aWR0aD0nMTk2JyBoZWlnaHQ9Jzk0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J001MjggMzYzcTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHJlY3QgeD0nNjkwJyB5PSczMTYnIHdpZHRoPScxOTYnIGhlaWdodD0nOTQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTc4OCAzMzFWMzczJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzE3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3ODgnIGN5PSczOTcnIHI9JzknIGZpbGw9J2JsYWNrJy8+PC9zdmc+",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Höre zwei Arten nacheinander. Male beide Zeichen.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDIgMzQ0JyB3aWR0aD0nOTAyJyBoZWlnaHQ9JzM0NCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzExMCcgeT0nNzAnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xPC90ZXh0PjxyZWN0IHg9JzE1MCcgeT0nNCcgd2lkdGg9JzMxMCcgaGVpZ2h0PScxMDQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48cmVjdCB4PSc0ODAnIHk9JzQnIHdpZHRoPSczMTAnIGhlaWdodD0nMTA0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PHRleHQgeD0nMTEwJyB5PScxODYnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4yPC90ZXh0PjxyZWN0IHg9JzE1MCcgeT0nMTIwJyB3aWR0aD0nMzEwJyBoZWlnaHQ9JzEwNCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNicvPjxyZWN0IHg9JzQ4MCcgeT0nMTIwJyB3aWR0aD0nMzEwJyBoZWlnaHQ9JzEwNCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNicvPjx0ZXh0IHg9JzExMCcgeT0nMzAyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MzwvdGV4dD48cmVjdCB4PScxNTAnIHk9JzIzNicgd2lkdGg9JzMxMCcgaGVpZ2h0PScxMDQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48cmVjdCB4PSc0ODAnIHk9JzIzNicgd2lkdGg9JzMxMCcgaGVpZ2h0PScxMDQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48L3N2Zz4=",
+     "ratio": 0.38137472283813745,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDIgMzQ0JyB3aWR0aD0nOTAyJyBoZWlnaHQ9JzM0NCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzExMCcgeT0nNzAnIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz4xPC90ZXh0PjxyZWN0IHg9JzE1MCcgeT0nNCcgd2lkdGg9JzMxMCcgaGVpZ2h0PScxMDQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48cGF0aCBkPSdNMzA1IDI0VjY2JyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMTcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzMwNScgY3k9JzkwJyByPSc5JyBmaWxsPScjYzAzOTJiJy8+PHJlY3QgeD0nNDgwJyB5PSc0JyB3aWR0aD0nMzEwJyBoZWlnaHQ9JzEwNCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNicvPjxwYXRoIGQ9J001ODUgNTZxMTIuNSAtMzIgMjUgMHQyNSAwdDI1IDB0MjUgMCcgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzExMCcgeT0nMTg2JyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+MjwvdGV4dD48cmVjdCB4PScxNTAnIHk9JzEyMCcgd2lkdGg9JzMxMCcgaGVpZ2h0PScxMDQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48Y2lyY2xlIGN4PScyNjUnIGN5PScxNzInIHI9JzYnIGZpbGw9JyNjMDM5MmInLz48Y2lyY2xlIGN4PScyOTInIGN5PScxNzInIHI9JzYnIGZpbGw9JyNjMDM5MmInLz48Y2lyY2xlIGN4PSczMTknIGN5PScxNzInIHI9JzYnIGZpbGw9JyNjMDM5MmInLz48Y2lyY2xlIGN4PSczNDYnIGN5PScxNzInIHI9JzYnIGZpbGw9JyNjMDM5MmInLz48cmVjdCB4PSc0ODAnIHk9JzEyMCcgd2lkdGg9JzMxMCcgaGVpZ2h0PScxMDQnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48cGF0aCBkPSdNNTg3IDE3Mkg2ODMnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxMTAnIHk9JzMwMicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPjM8L3RleHQ+PHJlY3QgeD0nMTUwJyB5PScyMzYnIHdpZHRoPSczMTAnIGhlaWdodD0nMTA0JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PHBhdGggZD0nTTI1NSAyODhxMTIuNSAtMzIgMjUgMHQyNSAwdDI1IDB0MjUgMCcgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzQ4MCcgeT0nMjM2JyB3aWR0aD0nMzEwJyBoZWlnaHQ9JzEwNCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNicvPjxjaXJjbGUgY3g9JzU5NScgY3k9JzI4OCcgcj0nNicgZmlsbD0nI2MwMzkyYicvPjxjaXJjbGUgY3g9JzYyMicgY3k9JzI4OCcgcj0nNicgZmlsbD0nI2MwMzkyYicvPjxjaXJjbGUgY3g9JzY0OScgY3k9JzI4OCcgcj0nNicgZmlsbD0nI2MwMzkyYicvPjxjaXJjbGUgY3g9JzY3NicgY3k9JzI4OCcgcj0nNicgZmlsbD0nI2MwMzkyYicvPjwvc3ZnPg==",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Male vier Zeichen. Ein Kind macht sie mit „Hallo“ nach.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "partner"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDggMTM4JyB3aWR0aD0nOTA4JyBoZWlnaHQ9JzEzOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTMwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PHJlY3QgeD0nMjMwJyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzEzMCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNicvPjxyZWN0IHg9JzQ1NicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxMzAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48cmVjdCB4PSc2ODInIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTMwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PC9zdmc+",
+     "ratio": 0.15198237885462554,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel:",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDggMTM4JyB3aWR0aD0nOTA4JyBoZWlnaHQ9JzEzOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTMwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PHBhdGggZD0nTTYzIDY5SDE1OScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzIzMCcgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxMzAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDYnLz48cGF0aCBkPSdNMjg3IDY5cTEyLjUgLTMyIDI1IDB0MjUgMHQyNSAwdDI1IDAnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cmVjdCB4PSc0NTYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTMwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PGNpcmNsZSBjeD0nNTIzJyBjeT0nNjknIHI9JzYnIGZpbGw9JyNjMDM5MmInLz48Y2lyY2xlIGN4PSc1NTAnIGN5PSc2OScgcj0nNicgZmlsbD0nI2MwMzkyYicvPjxjaXJjbGUgY3g9JzU3NycgY3k9JzY5JyByPSc2JyBmaWxsPScjYzAzOTJiJy8+PGNpcmNsZSBjeD0nNjA0JyBjeT0nNjknIHI9JzYnIGZpbGw9JyNjMDM5MmInLz48cmVjdCB4PSc2ODInIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTMwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA2Jy8+PHBhdGggZD0nTTc4OSAzN1Y3OScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzE3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3ODknIGN5PScxMDMnIHI9JzknIGZpbGw9JyNjMDM5MmInLz48L3N2Zz4=",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

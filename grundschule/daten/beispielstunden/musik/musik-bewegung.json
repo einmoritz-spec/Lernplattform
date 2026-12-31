@@ -1,0 +1,557 @@
+{
+ "thema": "musik/musik-bewegung",
+ "titel": "Leise Füße, laute Füße: Was erzählt die Trommel?",
+ "kurz": "Die Kinder hören, ob es laut oder leise klingt, zeigen es mit Stampfen und Schleichen und halten auf dem Blatt große und kleine Kreise fest.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Lautstärke durch passende Bewegungen darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "die musikalischen Gestaltungselemente Lautstärke, Tempo und Tonhöhe durch entsprechende Bewegungen darstellen."
+   }
+  },
+  "kinderziel": "Heute zeige ich mit meinem Körper, ob es laut oder leise klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu den Schlägen der Handtrommel",
+     "mass": "durch Stampfen und Schleichen",
+     "inhalt": "laut und leise",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blick auf das vormachende Kind",
+     "erw": "mit eigenen großen und kleinen Bewegungen der Arme"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zeichen für Stopp",
+     "mass": "sofort und ohne andere zu berühren",
+     "inhalt": "die eigene Bewegung",
+     "op": "anhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "neben einem Partnerkind, das mit anhält",
+     "erw": "mit einer Statue, die noch zur letzten Lautstärke passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit",
+     "mass": "so deutlich, dass das Partnerkind es hört,",
+     "inhalt": "laute und leise Klopfzeichen",
+     "op": "spielen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Zeichen: laut und leise",
+     "erw": "mit lauter werdendem und leiser werdendem Klopfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "mit großen und kleinen Zeichen",
+     "inhalt": "gehörte Lautstärken",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Einkreisen des passenden Fußes",
+     "erw": "durch eine eigene Folge mit Stopp, die ein Kind nachgeht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer geht da?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sitzt hinter der Handtrommel und sagt nichts. Schlägt viermal kräftig: „bum, bum, bum, bum“. Tippt dann viermal ganz leicht mit den Fingerspitzen: „tipp, tipp, tipp, tipp“.\nFragt: „Wer könnte da gegangen sein?“\nLässt die Kinder dieselben Klänge noch einmal hören: „Zeigt es im Sitzen mit den Händen auf den Knien.“\nSagt das Ziel: „Heute zeigen wir mit dem Körper, ob es laut oder leise ist.“",
+    "kinder": "Hören zu und vermuten: „ein Riese“, „eine Maus“, „jemand, der schleicht“.\nPatschen kräftig auf die Knie und tippen ganz leicht.\nSagen: „Das Erste war laut, das Zweite war leise.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handtrommel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trommelplan"
+     }
+    ],
+    "kommentar": "Vor jedem Wort kommt das Hören. Die Kinder haben in der ersten Minute schon eine Vorstellung von laut und leise und müssen nichts lesen."
+   },
+   {
+    "phase": "Füße hören mit",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Übt zuerst das Stopp-Zeichen: Trommel hoch halten heißt stehen bleiben und still sein. Probiert es zweimal aus.\nMacht vor: Bei lautem Schlagen stampfen, bei leisem auf Zehenspitzen schleichen.\nSpielt die drei Zeilen vom Trommelplan mehrmals: ruhige, gleichmäßige Schläge, nach acht Schlägen laut oder leise, am Ende jeder Zeile die Trommel hoch.\nFragt in einer Pause: „Was können die Arme dazu tun?“",
+    "kinder": "Stellen sich mit Abstand in den freien Raum.\nBleiben beim Zeichen wie Statuen stehen.\nStampfen bei laut, schleichen bei leise.\nProbieren Arme aus: weit und groß bei laut, klein und nah am Körper bei leise.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handtrommel"
+     },
+     {
+      "typ": "frei",
+      "name": "freier Platz im Raum"
+     }
+    ],
+    "kommentar": "Das Stopp-Zeichen wird geübt, bevor es gebraucht wird. So bleibt das Bewegen für alle sicher und überschaubar. Die eigene Armbewegung öffnet Raum für Ideen über das Stampfen hinaus.",
+    "auftrag": [
+     "10 Minuten",
+     "Bewege dich so laut oder leise wie die Trommel.",
+     "Jedes Kind für sich im Raum",
+     "Lehrkraft macht vor",
+     "Fertig, wenn die Lehrkraft die Trommel weglegt.",
+     "Beim Stopp steht jedes Kind still.",
+     "Trommelspiel mit Stampfen und Schleichen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stampfen und Schleichen und auf ein Kind schauen, das es gut vormacht. Wer nicht mitlaufen kann, sitzt am Rand und zeigt laut und leise mit den Händen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu den Füßen eigene Armbewegungen erfinden und beim Stopp in der passenden Haltung stehen bleiben."
+     }
+    ]
+   },
+   {
+    "phase": "Du klopfst, ich bewege mich",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Das Kind klopft mit den Fingern auf den Stuhlsitz, die Lehrkraft bewegt sich dazu. Dann tauschen beide.\nZeigt das Zeichen: flache Hand hoch heißt Stopp für alle Paare.\nSchickt die Paare an ihre Plätze mit Abstand. Das bewegte Kind bleibt dicht beim Stuhl und stampft nur so fest, dass es das Klopfen noch hört.\nHebt nach vier Minuten die Hand, wartet auf Ruhe und sagt: „Tauschen.“\nFragt einzelne Paare: „Woran hast du gemerkt, dass es leise wurde?“",
+    "kinder": "Schauen beim Vormachen zu.\nDas erste Kind klopft laut oder leise auf den Stuhlsitz, das zweite bewegt sich dazu.\nTauschen beim Zeichen die Rollen.\nSagen: „Du hast ganz sanft geklopft, da bin ich geschlichen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar ein Stuhl zum Klopfen"
+     }
+    ],
+    "kommentar": "Wer selbst klopft, muss laut und leise bewusst herstellen. Das Partnerkind zeigt sofort, ob der Unterschied zu hören war. Der Stuhlsitz hält die Lautstärke in Grenzen.",
+    "auftrag": [
+     "12 Minuten, jede Rolle etwa 4 Minuten",
+     "Ein Kind klopft, ein Kind bewegt sich.",
+     "Zu zweit",
+     "Vormachen der Lehrkraft",
+     "Fertig, wenn jedes Kind beide Rollen hatte.",
+     "Das Partnerkind sagt, ob es laut oder leise gehört hat.",
+     "Partnerspiel Klopfen und Bewegen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur zwischen laut und leise wechseln und lange dabei bleiben, bevor gewechselt wird."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Langsam lauter und wieder leiser werden. Das bewegte Kind macht sich dabei langsam größer und kleiner."
+     }
+    ]
+   },
+   {
+    "phase": "Kreise für die Ohren",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das Blatt und zeigt die beiden Füße: „Der große ist laut, der kleine ist leise.“\nKlopft zu Aufgabe 1 auf den Tisch: laut, leise, leise, laut. Jede Zahl wird vorher angesagt und zweimal geklopft.\nKlopft zu Aufgabe 2: leise, leise, laut, leise, laut, laut.\nWer fertig ist, macht Aufgabe 3 mit einem Partnerkind. Beide gehen dafür in eine freie Ecke. Auch das laute Klatschen bleibt gedämpft, damit die anderen weiter hören können.",
+    "kinder": "Hören, gehen am Platz leise oder kräftig mit und kreisen den Fuß ein.\nMalen große und kleine Kreise in die Felder.\nMalen eine eigene Folge mit einem Kreuz für Stopp und klatschen sie dem Nachbarkind vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Laut oder leise?"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Erst nach dem Spielen kommt das Zeichen. Die Größe der Kreise bildet die Lautstärke ab und braucht keine Wörter.",
+    "auftrag": [
+     "9 Minuten",
+     "Höre und zeichne, ob es laut oder leise ist.",
+     "Jedes Kind für sich, Aufgabe 3 zu zweit",
+     "Die beiden Füße oben auf dem Blatt",
+     "Fertig, wenn Aufgabe 1 und 2 gefüllt sind.",
+     "Die Lehrkraft klopft noch einmal, die Kinder zeigen mit.",
+     "Arbeitsblatt „Laut oder leise?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit den Füßen, die Lehrkraft klopft jeden Schlag zweimal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 2 und 3 mit eigener Folge und Stopp."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Die Biene kommt näher",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Singt „Summ, summ, summ“ einmal leise und einmal kräftig. Fragt: „Wie fliegt die Biene jetzt?“\nSingt mit den Kindern. Die Hand ist die Biene: leise ein kleiner Flug, laut ein großer Flug.\nHält bei einem Stopp die offene Hand hoch.\nFragt: „Womit hast du heute am besten laut und leise gezeigt?“\nDaumenprobe: „Ich kann hören, ob es laut oder leise ist.“",
+    "kinder": "Singen mit, wer mag, oder summen.\nLassen die Hand als Biene fliegen.\nSagen: „Mit den Füßen“, „mit den Armen“, „beim Klopfen“.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Summ, summ, summ“, F-Dur, 4/4-Takt"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen das Zeigen auf ein Lied und hören, dass auch Singen laut und leise sein kann. Die Hand beruhigt die Gruppe nach der Bewegung."
+   }
+  ],
+  "material": "1 Handtrommel, ersatzweise ein Tisch zum Klopfen\nJe Kind: das Blatt, 1 Buntstift\nFreier Platz im Klassenraum oder im Bewegungsraum, Stühle am Rand",
+  "notizen": "Plan B\n– Ohne Trommel: auf einen Tisch klopfen, leise mit den Fingerkuppen, laut mit der flachen Hand.\n– Ohne freien Platz: am Platz neben dem Stuhl stampfen und schleichen.\n– Ohne Gerät für das Lied: selbst singen.\nErwartetes Ergebnis\n– Stampfen und große Bewegungen bei laut, Schleichen und kleine bei leise. Auch andere passende Ideen gelten.\nSicherheit\n– Schuhe oder Stoppersocken, Taschen aus dem Weg, Arme so halten, dass niemand getroffen wird.\nOrganisation\n– Stopp: Trommel oder flache Hand hoch. Wird es zu laut, leise weiterklopfen.\n– Wer nicht mittanzen kann oder mag, ist Klopfkind oder zeigt im Sitzen mit den Händen.",
+  "sachanalyse": "Hören und bewegen\n– Musik und Bewegung laufen in der Zeit ab und gliedern sie, darum lassen sie sich aufeinander beziehen [[mubeweis]]\n– In einer Untersuchung zeigten Erwachsene lauter werdende Töne durch häufigeres Schütteln der Hand an, leiser werdende durch selteneres [[mubekues]]\n– Einfache Zuordnungen wie laut gleich viel Kraft passen nicht zu jeder Stelle einer Musik [[mubeweis]]\n– Eine Unterrichtsidee für die Klassen 1 und 2: Ein Kind macht verschieden laute Geräusche, ein Partnerkind stellt sie durch Bewegungen dar [[sddguvw 32]]\nStopp und Raum\n– Gemeinsam zu beginnen und zu enden und Regeln einzuhalten gehört zum Bewegen der ganzen Klasse [[mubtahh 8]]\n– Ein Signal gibt an, wann sich etwas ändert, es kann auch sichtbar sein [[sddguvw 12–13]]\n– Beim freien Bewegen ist auf genügend Abstand zu achten [[sddguvw 32]]\nWas Kindern leicht und schwer fällt\n– Genau im Takt zu bleiben ist schwer zu lernen und gelingt Kindern oft noch nicht gut [[mubekrag]]",
+  "lernvoraussetzungen": "Die Kinder unterscheiden im Alltag laute und leise Geräusche und kennen Stampfen und Schleichen. Lesen ist nicht nötig, das Blatt wird gemeinsam erklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein vereinbartes Zeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "stampfen und auf Zehenspitzen gehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind die Rolle tauschen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Laut heißt auch schnell, leise heißt auch langsam."
+    },
+    {
+     "t": "Beim Stampfen wird immer weiter gestampft, auch wenn die Trommel schon leise ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sitzende Rolle mit Handzeichen für Kinder, die nicht mitlaufen",
+     "art": "diff"
+    },
+    {
+     "t": "Lauter und leiser werden für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter laut, leise, Stopp immer mit der Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz schaffen und Stopp-Zeichen vorher üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu den Schlägen der Handtrommel durch Stampfen und Schleichen laut und leise darstellen.",
+   "Die Schülerinnen und Schüler können beim Zeichen für Stopp sofort und ohne andere zu berühren die eigene Bewegung anhalten.",
+   "Die Schülerinnen und Schüler können zu zweit so deutlich, dass das Partnerkind es hört, laute und leise Klopfzeichen spielen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt mit großen und kleinen Zeichen gehörte Lautstärken festhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Tische und Stühle an den Rand stellen oder den Bewegungsraum buchen",
+    "tage": 1
+   },
+   {
+    "t": "Trommelplan durchlesen und laut und leise einmal selbst auf der Trommel probieren",
+    "tage": 1
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Trommelplan",
+    "art": "text",
+    "text": "Zeichen für Stopp: Trommel hoch halten.\n\nRätsel:\n4 kräftige Schläge: bum, bum, bum, bum\n4 sanfte Schläge mit den Fingerspitzen: tipp, tipp, tipp, tipp\n\nSpiel (ruhiges Gehtempo):\n8 laut, 8 leise, Stopp\n8 leise, 8 laut, Stopp\n8 laut, 8 laut, 8 leise, Stopp"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Echo der Füße",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Vormachen"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Klopft eine kurze Folge, zum Beispiel laut, laut, leise, Pause. Sagt: „Erst hören, dann mit den Füßen antworten.“\nLässt danach ein Kind die Folge vorklopfen.",
+   "kinder": "Warten, bis die Folge zu Ende ist, und antworten im Sitzen mit den Füßen.\nKlopfen selbst eine kurze Folge vor.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Handtrommel"
+    }
+   ],
+   "kommentar": "Die Kinder müssen sich eine Folge merken, statt nur mitzugehen. Lohnt sich, wenn das Blatt schnell fertig ist."
+  },
+  "dida": {
+   "exemplar": "Laut und leise ist das Merkmal von Musik, das Kinder am unmittelbarsten hören. An ihm lernen sie, dass man eine Eigenschaft eines Klangs mit dem Körper zeigen kann, was später auch für Tempo und Tonhöhe gilt.",
+   "gegenwart": "Die Kinder kennen den Wunsch „Sei bitte leise“ und wissen, wie sich Schleichen und Trampeln anhören. In der Stunde wird aus diesem Alltag ein Hören, bei dem sie selbst über die passende Bewegung entscheiden.",
+   "zukunft": "Aus laut und leise werden später Fachzeichen wie piano und forte und das allmähliche Lauter- und Leiserwerden. Das Stopp-Zeichen und der Abstand bleiben Grundlage für jede Stunde, in der die Klasse sich zur Musik bewegt.",
+   "struktur": "Ein Klang hat eine Lautstärke, die Bewegung hat eine Größe und eine Kraft. Beide werden in Beziehung gesetzt. Die Zuordnung ist eine Verabredung, die oft passt, aber nicht die einzig mögliche ist, deshalb bleiben eigene Ideen erlaubt.",
+   "zugang": "Das Rätsel „Wer geht da?“ weckt Bilder im Kopf, bevor die Begriffe laut und leise fallen. Alle können sofort mittun, weil Stampfen und Schleichen keine Übung und keine Sprache verlangen.",
+   "reduktion": "Ausgewählt ist allein die Lautstärke mit zwei Stufen, für schnelle Kinder auch das allmähliche Ändern. Tempo und Tonhöhe bleiben weg, die Trommel schlägt möglichst im gleichen ruhigen Tempo. Die Gleichung laut gleich kräftig ist vereinfacht, sie trifft bei Trommelschlägen aber zu.",
+   "methodik": "Zuerst bewegen alle gemeinsam, dann steuert jedes Kind im Paar selbst die Lautstärke, erst danach wird gezeichnet. Geklopft wird auf Stühle, damit zwölf Paare sich noch hören. Ein Lied am Ende bringt das Gelernte vom Geräusch zur Musik.",
+   "diff": "Alle hören und zeigen laut und leise. Basis orientiert sich an einem Kind, wechselt selten und kreist Füße ein. Erweitert erfindet Armbewegungen, spielt lauter und leiser werdend und schreibt eine eigene Folge. Entschieden wird im Partnerspiel: Wer sicher reagiert, bekommt den allmählichen Wechsel.",
+   "schwierig": "Manche Kinder werden beim lauten Teil auch schneller: Die Trommel im Gehtempo halten und dazu „stark, aber nicht schnell“ sagen. Stampfen wird zum Toben: Trommel hoch, warten, leise weitermachen. Beim Klopfen hört man im Raum nichts: Paare weiter auseinandersetzen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Laut oder leise? Deine Füße zeigen es",
+   "s": {
+    "titel": "Laut oder leise?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "von": "ab:musik/musik-bewegung#k1",
+   "bs": [
+    {
+     "text": "Du brauchst: jemanden, der klopft.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTA4IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDk1IDU4KSBzY2FsZSgxLjE1KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTMzIiBzdHJva2Utd2lkdGg9IjIuMDg2OTU2NTIxNzM5MTMwNCI+PHBhdGggZD0iTS0xMyAtMTIgQy0xMyAtMzAgMTUgLTMwIDE1IC0xMCBDMTUgNiA3IDEwIDggMjQgQzkgMzggLTExIDM4IC0xMSAyNCBDLTExIDEyIC0xMyAyIC0xMyAtMTIgWiIvPjxjaXJjbGUgY3g9Ii0xMCIgY3k9Ii0zMyIgcj0iNiIvPjxjaXJjbGUgY3g9IjEiIGN5PSItMzYiIHI9IjQuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItMzQiIHI9IjMuOCIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iLTI5IiByPSIzLjIiLz48L2c+PHRleHQgeD0iMTM1IiB5PSI2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMWYyOTMzIj5sYXV0OiBzdGFtcGZlbjwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzODUgNjIpIHNjYWxlKDAuNjUpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMy42OTIzMDc2OTIzMDc2OTIiPjxwYXRoIGQ9Ik0tMTMgLTEyIEMtMTMgLTMwIDE1IC0zMCAxNSAtMTAgQzE1IDYgNyAxMCA4IDI0IEM5IDM4IC0xMSAzOCAtMTEgMjQgQy0xMSAxMiAtMTMgMiAtMTMgLTEyIFoiLz48Y2lyY2xlIGN4PSItMTAiIGN5PSItMzMiIHI9IjYiLz48Y2lyY2xlIGN4PSIxIiBjeT0iLTM2IiByPSI0LjYiLz48Y2lyY2xlIGN4PSI5IiBjeT0iLTM0IiByPSIzLjgiLz48Y2lyY2xlIGN4PSIxNSIgY3k9Ii0yOSIgcj0iMy4yIi8+PC9nPjx0ZXh0IHg9IjQyMCIgeT0iNjYiIGZvbnQtc2l6ZT0iMjQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzFmMjkzMyI+bGVpc2U6IHNjaGxlaWNoZW48L3RleHQ+PC9zdmc+",
+     "ratio": 0.18,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Höre und gehe mit. Kreise den Fuß ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTM0IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEzNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjQiIHk9IjIiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTMwIiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxNyIgeT0iMjQiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZjI5MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyIDgwKSBzY2FsZSgxLjEpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMi4xODE4MTgxODE4MTgxODE3Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTIgODYpIHNjYWxlKDAuNjIpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMy44NzA5Njc3NDE5MzU0ODM1Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48cmVjdCB4PSIxNTQiIHk9IjIiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTMwIiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxNjciIHk9IjI0IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWYyOTMzIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDIgODApIHNjYWxlKDEuMSkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyLjE4MTgxODE4MTgxODE4MTciPjxwYXRoIGQ9Ik0tMTMgLTEyIEMtMTMgLTMwIDE1IC0zMCAxNSAtMTAgQzE1IDYgNyAxMCA4IDI0IEM5IDM4IC0xMSAzOCAtMTEgMjQgQy0xMSAxMiAtMTMgMiAtMTMgLTEyIFoiLz48Y2lyY2xlIGN4PSItMTAiIGN5PSItMzMiIHI9IjYiLz48Y2lyY2xlIGN4PSIxIiBjeT0iLTM2IiByPSI0LjYiLz48Y2lyY2xlIGN4PSI5IiBjeT0iLTM0IiByPSIzLjgiLz48Y2lyY2xlIGN4PSIxNSIgY3k9Ii0yOSIgcj0iMy4yIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MiA4Nikgc2NhbGUoMC42MikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzLjg3MDk2Nzc0MTkzNTQ4MzUiPjxwYXRoIGQ9Ik0tMTMgLTEyIEMtMTMgLTMwIDE1IC0zMCAxNSAtMTAgQzE1IDYgNyAxMCA4IDI0IEM5IDM4IC0xMSAzOCAtMTEgMjQgQy0xMSAxMiAtMTMgMiAtMTMgLTEyIFoiLz48Y2lyY2xlIGN4PSItMTAiIGN5PSItMzMiIHI9IjYiLz48Y2lyY2xlIGN4PSIxIiBjeT0iLTM2IiByPSI0LjYiLz48Y2lyY2xlIGN4PSI5IiBjeT0iLTM0IiByPSIzLjgiLz48Y2lyY2xlIGN4PSIxNSIgY3k9Ii0yOSIgcj0iMy4yIi8+PC9nPjxyZWN0IHg9IjMwNCIgeT0iMiIgd2lkdGg9IjE0MiIgaGVpZ2h0PSIxMzAiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YWE1YjEiIHN0cm9rZS13aWR0aD0iMS41IiAvPjx0ZXh0IHg9IjMxNyIgeT0iMjQiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZjI5MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1MiA4MCkgc2NhbGUoMS4xKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTMzIiBzdHJva2Utd2lkdGg9IjIuMTgxODE4MTgxODE4MTgxNyI+PHBhdGggZD0iTS0xMyAtMTIgQy0xMyAtMzAgMTUgLTMwIDE1IC0xMCBDMTUgNiA3IDEwIDggMjQgQzkgMzggLTExIDM4IC0xMSAyNCBDLTExIDEyIC0xMyAyIC0xMyAtMTIgWiIvPjxjaXJjbGUgY3g9Ii0xMCIgY3k9Ii0zMyIgcj0iNiIvPjxjaXJjbGUgY3g9IjEiIGN5PSItMzYiIHI9IjQuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItMzQiIHI9IjMuOCIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iLTI5IiByPSIzLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDEyIDg2KSBzY2FsZSgwLjYyKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTMzIiBzdHJva2Utd2lkdGg9IjMuODcwOTY3NzQxOTM1NDgzNSI+PHBhdGggZD0iTS0xMyAtMTIgQy0xMyAtMzAgMTUgLTMwIDE1IC0xMCBDMTUgNiA3IDEwIDggMjQgQzkgMzggLTExIDM4IC0xMSAyNCBDLTExIDEyIC0xMyAyIC0xMyAtMTIgWiIvPjxjaXJjbGUgY3g9Ii0xMCIgY3k9Ii0zMyIgcj0iNiIvPjxjaXJjbGUgY3g9IjEiIGN5PSItMzYiIHI9IjQuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItMzQiIHI9IjMuOCIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iLTI5IiByPSIzLjIiLz48L2c+PHJlY3QgeD0iNDU0IiB5PSIyIiB3aWR0aD0iMTQyIiBoZWlnaHQ9IjEzMCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iNDY3IiB5PSIyNCIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFmMjkzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAyIDgwKSBzY2FsZSgxLjEpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMi4xODE4MTgxODE4MTgxODE3Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjIgODYpIHNjYWxlKDAuNjIpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMy44NzA5Njc3NDE5MzU0ODM1Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48L3N2Zz4=",
+     "ratio": 0.22333333333333333,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTM0IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEzNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjQiIHk9IjIiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTMwIiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxNyIgeT0iMjQiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZjI5MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyIDgwKSBzY2FsZSgxLjEpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMi4xODE4MTgxODE4MTgxODE3Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTIgODYpIHNjYWxlKDAuNjIpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMy44NzA5Njc3NDE5MzU0ODM1Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48cmVjdCB4PSIxNTQiIHk9IjIiIHdpZHRoPSIxNDIiIGhlaWdodD0iMTMwIiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxNjciIHk9IjI0IiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWYyOTMzIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDIgODApIHNjYWxlKDEuMSkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyLjE4MTgxODE4MTgxODE4MTciPjxwYXRoIGQ9Ik0tMTMgLTEyIEMtMTMgLTMwIDE1IC0zMCAxNSAtMTAgQzE1IDYgNyAxMCA4IDI0IEM5IDM4IC0xMSAzOCAtMTEgMjQgQy0xMSAxMiAtMTMgMiAtMTMgLTEyIFoiLz48Y2lyY2xlIGN4PSItMTAiIGN5PSItMzMiIHI9IjYiLz48Y2lyY2xlIGN4PSIxIiBjeT0iLTM2IiByPSI0LjYiLz48Y2lyY2xlIGN4PSI5IiBjeT0iLTM0IiByPSIzLjgiLz48Y2lyY2xlIGN4PSIxNSIgY3k9Ii0yOSIgcj0iMy4yIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MiA4Nikgc2NhbGUoMC42MikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzLjg3MDk2Nzc0MTkzNTQ4MzUiPjxwYXRoIGQ9Ik0tMTMgLTEyIEMtMTMgLTMwIDE1IC0zMCAxNSAtMTAgQzE1IDYgNyAxMCA4IDI0IEM5IDM4IC0xMSAzOCAtMTEgMjQgQy0xMSAxMiAtMTMgMiAtMTMgLTEyIFoiLz48Y2lyY2xlIGN4PSItMTAiIGN5PSItMzMiIHI9IjYiLz48Y2lyY2xlIGN4PSIxIiBjeT0iLTM2IiByPSI0LjYiLz48Y2lyY2xlIGN4PSI5IiBjeT0iLTM0IiByPSIzLjgiLz48Y2lyY2xlIGN4PSIxNSIgY3k9Ii0yOSIgcj0iMy4yIi8+PC9nPjxyZWN0IHg9IjMwNCIgeT0iMiIgd2lkdGg9IjE0MiIgaGVpZ2h0PSIxMzAiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YWE1YjEiIHN0cm9rZS13aWR0aD0iMS41IiAvPjx0ZXh0IHg9IjMxNyIgeT0iMjQiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxZjI5MzMiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1MiA4MCkgc2NhbGUoMS4xKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTMzIiBzdHJva2Utd2lkdGg9IjIuMTgxODE4MTgxODE4MTgxNyI+PHBhdGggZD0iTS0xMyAtMTIgQy0xMyAtMzAgMTUgLTMwIDE1IC0xMCBDMTUgNiA3IDEwIDggMjQgQzkgMzggLTExIDM4IC0xMSAyNCBDLTExIDEyIC0xMyAyIC0xMyAtMTIgWiIvPjxjaXJjbGUgY3g9Ii0xMCIgY3k9Ii0zMyIgcj0iNiIvPjxjaXJjbGUgY3g9IjEiIGN5PSItMzYiIHI9IjQuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItMzQiIHI9IjMuOCIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iLTI5IiByPSIzLjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDEyIDg2KSBzY2FsZSgwLjYyKSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYyOTMzIiBzdHJva2Utd2lkdGg9IjMuODcwOTY3NzQxOTM1NDgzNSI+PHBhdGggZD0iTS0xMyAtMTIgQy0xMyAtMzAgMTUgLTMwIDE1IC0xMCBDMTUgNiA3IDEwIDggMjQgQzkgMzggLTExIDM4IC0xMSAyNCBDLTExIDEyIC0xMyAyIC0xMyAtMTIgWiIvPjxjaXJjbGUgY3g9Ii0xMCIgY3k9Ii0zMyIgcj0iNiIvPjxjaXJjbGUgY3g9IjEiIGN5PSItMzYiIHI9IjQuNiIvPjxjaXJjbGUgY3g9IjkiIGN5PSItMzQiIHI9IjMuOCIvPjxjaXJjbGUgY3g9IjE1IiBjeT0iLTI5IiByPSIzLjIiLz48L2c+PHJlY3QgeD0iNDU0IiB5PSIyIiB3aWR0aD0iMTQyIiBoZWlnaHQ9IjEzMCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iNDY3IiB5PSIyNCIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFmMjkzMyIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAyIDgwKSBzY2FsZSgxLjEpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMi4xODE4MTgxODE4MTgxODE3Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NjIgODYpIHNjYWxlKDAuNjIpIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMy44NzA5Njc3NDE5MzU0ODM1Ij48cGF0aCBkPSJNLTEzIC0xMiBDLTEzIC0zMCAxNSAtMzAgMTUgLTEwIEMxNSA2IDcgMTAgOCAyNCBDOSAzOCAtMTEgMzggLTExIDI0IEMtMTEgMTIgLTEzIDIgLTEzIC0xMiBaIi8+PGNpcmNsZSBjeD0iLTEwIiBjeT0iLTMzIiByPSI2Ii8+PGNpcmNsZSBjeD0iMSIgY3k9Ii0zNiIgcj0iNC42Ii8+PGNpcmNsZSBjeD0iOSIgY3k9Ii0zNCIgcj0iMy44Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSItMjkiIHI9IjMuMiIvPjwvZz48ZWxsaXBzZSBjeD0iNTIiIGN5PSI3OCIgcng9IjQyIiByeT0iNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGVsbGlwc2UgY3g9IjI2MiIgY3k9Ijg0IiByeD0iMjciIHJ5PSIzMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjUiLz48ZWxsaXBzZSBjeD0iNDEyIiBjeT0iODQiIHJ4PSIyNyIgcnk9IjMzIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iNSIvPjxlbGxpcHNlIGN4PSI1MDIiIGN5PSI3OCIgcng9IjQyIiByeT0iNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9zdmc+",
+       "ratio": 0.22333333333333333,
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Male für laut einen großen Kreis. Male für leise einen kleinen Kreis.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTA4IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjMuMCIgeT0iMiIgd2lkdGg9Ijk0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxNS4wIiB5PSIyMiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzlhYTViMSI+MTwvdGV4dD48cmVjdCB4PSIxMDMuMCIgeT0iMiIgd2lkdGg9Ijk0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxMTUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjI8L3RleHQ+PHJlY3QgeD0iMjAzLjAiIHk9IjIiIHdpZHRoPSI5NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iMjE1LjAiIHk9IjIyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWFhNWIxIj4zPC90ZXh0PjxyZWN0IHg9IjMwMy4wIiB5PSIyIiB3aWR0aD0iOTQuMCIgaGVpZ2h0PSIxMDQiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YWE1YjEiIHN0cm9rZS13aWR0aD0iMS41IiAvPjx0ZXh0IHg9IjMxNS4wIiB5PSIyMiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzlhYTViMSI+NDwvdGV4dD48cmVjdCB4PSI0MDMuMCIgeT0iMiIgd2lkdGg9Ijk0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSI0MTUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjU8L3RleHQ+PHJlY3QgeD0iNTAzLjAiIHk9IjIiIHdpZHRoPSI5NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iNTE1LjAiIHk9IjIyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWFhNWIxIj42PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.18,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTA4IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjMuMCIgeT0iMiIgd2lkdGg9Ijk0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxNS4wIiB5PSIyMiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzlhYTViMSI+MTwvdGV4dD48cmVjdCB4PSIxMDMuMCIgeT0iMiIgd2lkdGg9Ijk0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSIxMTUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjI8L3RleHQ+PHJlY3QgeD0iMjAzLjAiIHk9IjIiIHdpZHRoPSI5NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iMjE1LjAiIHk9IjIyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWFhNWIxIj4zPC90ZXh0PjxyZWN0IHg9IjMwMy4wIiB5PSIyIiB3aWR0aD0iOTQuMCIgaGVpZ2h0PSIxMDQiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YWE1YjEiIHN0cm9rZS13aWR0aD0iMS41IiAvPjx0ZXh0IHg9IjMxNS4wIiB5PSIyMiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzlhYTViMSI+NDwvdGV4dD48cmVjdCB4PSI0MDMuMCIgeT0iMiIgd2lkdGg9Ijk0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSI0MTUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjU8L3RleHQ+PHJlY3QgeD0iNTAzLjAiIHk9IjIiIHdpZHRoPSI5NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iNTE1LjAiIHk9IjIyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWFhNWIxIj42PC90ZXh0PjxjaXJjbGUgY3g9IjUwIiBjeT0iNTgiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iNSIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjU4IiByPSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjUiLz48Y2lyY2xlIGN4PSIyNTAiIGN5PSI1OCIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iMzUwIiBjeT0iNTgiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iNSIvPjxjaXJjbGUgY3g9IjQ1MCIgY3k9IjU4IiByPSIzNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzAzOTJiIiBzdHJva2Utd2lkdGg9IjUiLz48Y2lyY2xlIGN4PSI1NTAiIGN5PSI1OCIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9zdmc+",
+       "ratio": 0.18,
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Male große und kleine Kreise. Male in ein Feld ein Kreuz für **Stopp**. Klatsche. Ein Kind geht mit.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "partner"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTA4IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjMuMCIgeT0iMiIgd2lkdGg9IjE0NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iMTUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjE8L3RleHQ+PHJlY3QgeD0iMTUzLjAiIHk9IjIiIHdpZHRoPSIxNDQuMCIgaGVpZ2h0PSIxMDQiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YWE1YjEiIHN0cm9rZS13aWR0aD0iMS41IiAvPjx0ZXh0IHg9IjE2NS4wIiB5PSIyMiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzlhYTViMSI+MjwvdGV4dD48cmVjdCB4PSIzMDMuMCIgeT0iMiIgd2lkdGg9IjE0NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iMzE1LjAiIHk9IjIyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWFhNWIxIj4zPC90ZXh0PjxyZWN0IHg9IjQ1My4wIiB5PSIyIiB3aWR0aD0iMTQ0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSI0NjUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjQ8L3RleHQ+PC9zdmc+",
+     "ratio": 0.18,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTA4IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjEwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjMuMCIgeT0iMiIgd2lkdGg9IjE0NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iMTUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjE8L3RleHQ+PHJlY3QgeD0iMTUzLjAiIHk9IjIiIHdpZHRoPSIxNDQuMCIgaGVpZ2h0PSIxMDQiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YWE1YjEiIHN0cm9rZS13aWR0aD0iMS41IiAvPjx0ZXh0IHg9IjE2NS4wIiB5PSIyMiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzlhYTViMSI+MjwvdGV4dD48cmVjdCB4PSIzMDMuMCIgeT0iMiIgd2lkdGg9IjE0NC4wIiBoZWlnaHQ9IjEwNCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iMzE1LjAiIHk9IjIyIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWFhNWIxIj4zPC90ZXh0PjxyZWN0IHg9IjQ1My4wIiB5PSIyIiB3aWR0aD0iMTQ0LjAiIGhlaWdodD0iMTA0IiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWFhNWIxIiBzdHJva2Utd2lkdGg9IjEuNSIgLz48dGV4dCB4PSI0NjUuMCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5YWE1YjEiPjQ8L3RleHQ+PGNpcmNsZSBjeD0iNzUiIGN5PSI1OCIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iMjI1IiBjeT0iNTgiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iNSIvPjxwYXRoIGQ9Ik0zNTEgMzRMMzk5IDgyTTM5OSAzNEwzNTEgODIiIHN0cm9rZT0iI2MwMzkyYiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iNTI1IiBjeT0iNTgiIHI9IjM0IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iNSIvPjwvc3ZnPg==",
+       "ratio": 0.18,
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

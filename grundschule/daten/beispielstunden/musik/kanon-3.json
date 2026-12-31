@@ -1,0 +1,602 @@
+{
+ "thema": "musik/kanon",
+ "titel": "Die Bewegungswelle: „Froh zu sein“ als Kanon, den man sehen kann",
+ "kurz": "Vier Gruppen erfinden je eine Bewegung, dann wandert die Folge dreistimmig durch die Klasse und wird im Fahrplan festgehalten.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Einen dreistimmigen Kanon mit eigenen Bewegungen ausführen und seinen Ablauf beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "Formen des mehrstimmigen Singens (Kanon, Quodlibet, Lieder mit Grundtonbegleitung und einer zweiten Stimme) ausführen und benennen."
+   }
+  },
+  "kinderziel": "Heute machen wir einen Kanon sichtbar und erklären, warum eine Bewegung durch die Klasse wandert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Gehör",
+     "mass": "auswendig und deutlich",
+     "inhalt": "das Lied „Froh zu sein bedarf es wenig“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Teilkarten A bis D",
+     "erw": "ohne Karten und mit sicherem Beginn eines Teils"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "passend zu vier Schlägen",
+     "inhalt": "eine Bewegung für einen Liedteil",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "eine Bewegung aus dem Angebot der Lehrkraft abwandeln",
+     "erw": "eine Bewegung mit Wechsel in der Höhe und klarem Ende erfinden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im dreistimmigen Kanon",
+     "mass": "mit Bewegung bis zum eigenen Schluss",
+     "inhalt": "die eigene Stimme",
+     "op": "durchhalten"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in Gruppe 1 singen und bewegen",
+     "erw": "in Gruppe 3 den eigenen Einsatz selbst geben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Bewegungswelle und am Fahrplan",
+     "mass": "mit den Wörtern Einsatz und Takt",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welche Teile gleichzeitig erklingen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ablesen einer Spalte im Fahrplan",
+     "erw": "mit dem Ausblick auf eine vierte Stimme"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Lied, vier Stücke",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die vier Teilkarten verdeckt in die Mitte: „In vier Stücken steckt ein Rat, wie man froh wird. Hört.“\nSingt das Lied vor (G-Dur, Anfangston d oben) und deckt danach Karte für Karte auf. Lässt jeden Teil im Echo singen, dann das ganze Lied zweimal.\nFragt: „Was braucht man laut Lied, um froh zu sein?“",
+    "kinder": "Hören, singen die vier Teile nach und dann das ganze Lied.\nAntworten: „Nicht viel“, „Wer froh ist, ist wie ein König“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teilkarten A bis D"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/kanon",
+      "name": "Liederbuch: Froh zu sein, Vor- und nachsingen"
+     }
+    ],
+    "kommentar": "Vier gleich lange Stücke mit Buchstaben geben später eine Sprache, um zu sagen, wer gerade wo ist."
+   },
+   {
+    "phase": "Jeder Teil bekommt eine Bewegung",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Teil (bei mehr als vier Gruppen doppelt): „Erfindet eine Bewegung, die genau vier Schläge dauert. Man muss sie von der anderen Seite des Raums erkennen.“\nZählt „1, 2, 3, 4“ vor. Angebot für Stockende: patschen, klatschen, Arme wiegen, Krone aufsetzen.\nJede Gruppe zeigt, alle singen ihren Teil dazu. Die Klasse wählt bei Dopplungen.",
+    "kinder": "Probieren mit leiser Stimme, einigen sich und zeigen ihre Bewegung.\nÜbernehmen alle vier Bewegungen und singen das Lied einstimmig damit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teilkarten A bis D"
+     }
+    ],
+    "kommentar": "Weil jede Gruppe eine Bewegung selbst baut, behalten die Kinder den Teil dazu und erkennen ihn in der Welle wieder.",
+    "auftrag": [
+     "7 Minuten erfinden, 2 Minuten zeigen",
+     "Erfindet eine Bewegung zu eurem Teil.",
+     "In Vierergruppen",
+     "Vier Schläge vorzählen, Ideenangebot",
+     "Fertig, wenn alle vier Kinder die Bewegung dreimal gleich machen.",
+     "Vormachen vor der Klasse",
+     "Bewegung zu Teil A, B, C oder D"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen eine Bewegung aus dem Angebot und verändern sie an einer Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfinden eine Bewegung, die oben beginnt und unten endet."
+     }
+    ]
+   },
+   {
+    "phase": "Die Welle: den Kanon sehen",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt drei Stimmgruppen nebeneinander und eine kleine Zuschaugruppe (4 Kinder) gegenüber.\nErste Runde zweistimmig, dann dreistimmig: Jede neue Gruppe beginnt, wenn die vorige bei Teil B ist. Jede Gruppe singt das Lied zweimal und bleibt dann still stehen.\nFragt die Zuschauenden: „Was habt ihr gesehen? Wer war wann dran?“ Wechselt die Zuschaugruppe und wiederholt. Stopp-Zeichen: Faust hoch.",
+    "kinder": "Singen und bewegen in der eigenen Gruppe.\nZuschauende berichten: „Die Bewegung wandert wie eine Welle“, „Wenn Gruppe 2 klatscht, ist Gruppe 1 schon weiter“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablauf der Welle"
+     }
+    ],
+    "kommentar": "Was im Klang verschwimmt, lässt sich sehen: dieselbe Folge, um einen Takt verschoben. Die Zuschaurolle gibt Abstand zum eigenen Mitmachen.",
+    "auftrag": [
+     "12 Minuten",
+     "Singt und bewegt euch, schaut als Zuschauende auf die Reihenfolge.",
+     "In drei Stimmgruppen und einer Zuschaugruppe",
+     "Eigene Bewegungen, Lehrkraft gibt Einsätze",
+     "Fertig, wenn jede Zuschaugruppe berichtet hat.",
+     "Zuschauende nennen, was zur gleichen Zeit zu sehen war",
+     "Dreistimmige Bewegungswelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stehen in Gruppe 1 oder beobachten nur, wann Gruppe 2 beginnt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stehen in Gruppe 3 und geben den eigenen Einsatz ohne Zeichen der Lehrkraft."
+     }
+    ]
+   },
+   {
+    "phase": "Der Fahrplan zum Gesehenen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt an der ersten Spalte: „Takt heißt hier ein Liedteil. Stimme ist eine Gruppe.“\nLässt Paare den Fahrplan füllen. Fragt einzelne Paare: „Zeigt mir im Fahrplan die Welle.“",
+    "kinder": "Tragen Stimme 2 und 3 ein, lesen eine Spalte senkrecht und schreiben auf, was zugleich klingt.\nSchnelle Paare überlegen, was mit Stimme 4 passiert.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Wer singt gerade was?"
+     }
+    ],
+    "kommentar": "Die Tabelle übersetzt die Welle in Zeilen und Spalten. Senkrecht lesen heißt gleichzeitig hören.",
+    "auftrag": [
+     "10 Minuten",
+     "Tragt ein, welche Stimme wann welchen Teil singt.",
+     "Zu zweit",
+     "Zeile von Stimme 1, Teilkarten an der Tafel",
+     "Fertig, wenn zwei Zeilen und die Antwort zu Takt 6 stehen.",
+     "Mit dem Nachbarpaar Spalte für Spalte vergleichen",
+     "Arbeitsblatt „Wer singt gerade was?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2, die Teilkarten werden dazu verschoben ausgelegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auch Aufgabe 3 zur vierten Stimme."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Aufführung mit Erklärung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Welle ein letztes Mal dreistimmig aufführen.\nFragt: „Zeigt im Fahrplan den Augenblick, in dem alle drei zum ersten Mal singen.“ Und: „Warum hört Gruppe 3 zuletzt auf?“\nNennt das Gesehene: „Alle dieselbe Melodie, nacheinander begonnen: Das ist ein Kanon.“",
+    "kinder": "Führen auf, zeigen Takt 3 im Fahrplan und erklären: „Sie hat zwei Takte später angefangen.“\nSprechen den Satz zum Kanon in eigenen Worten nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Wer singt gerade was?"
+     }
+    ],
+    "kommentar": "Der Begriff kommt nach der Erfahrung und lässt sich an dem festmachen, was gerade zu sehen war."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aufeinander zugehen",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Bewegungspause"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Räumt die Mitte frei. Stellt die drei Gruppen in drei Ecken: „Singt das Lied immer wieder und geht dabei langsam aufeinander zu, bis ihr euch in der Mitte trefft.“ Gehen, nicht rennen.",
+   "kinder": "Singen dreistimmig, gehen im Schritt aufeinander zu und halten ihre Stimme, obwohl die anderen immer näher kommen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "freie Fläche in der Raummitte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Stimmen sicher sind. Je näher die Gruppen kommen, desto schwerer wird das Durchhalten, das ist eine Steigerung ohne neuen Stoff."
+  },
+  "material": "Gerät für das Liederbuch\nJe Kind 1 Arbeitsblatt, Stifte\nTeilkarten A bis D, Magnete\nFreie Fläche für vier Gruppen",
+  "notizen": "Plan B\n– Zu eng für vier Gruppen: alle bleiben am Platz, die Bewegungen gehen mit den Armen im Sitzen.\n– Dreistimmig wackelt: zweistimmig bleiben, Stimme 3 singt die Lehrkraft.\nOrganisation\n– Stopp-Zeichen: Faust hoch, alle sofort still. Beim Gehen Taschen vorher an die Seite.\n– Wer nicht vormachen oder singen mag, ist Zuschaukind oder hält die Teilkarten hoch.\nErwartetes Ergebnis\n– Takt 6: Stimme 1 B, Stimme 2 A, Stimme 3 D. Mit vier Stimmen erklingen ab Takt 4 alle Teile zugleich.",
+  "sachanalyse": "Ein Kanon als Satztechnik\n– Im Kanon ahmen nachfolgende Stimmen eine führende Stimme durchgängig nach; diese Imitation gilt als strengste polyphone Satztechnik [[mubkaraus]]\n– Polyphonie meint Mehrstimmigkeit, bei der jede Stimme in Melodie und Rhythmus selbstständig ist [[mubkapoly]]\n– Versetzt gesungen, treffen verschiedene Stellen derselben Melodie aufeinander [[mucdkano]]\n– Wie viele Stimmen ein Kanon hat, hängt vom Stück ab, es gibt zum Beispiel drei-, sechs- und siebenstimmige [[mubkaraus]]\nKanon und Bewegung\n– Beim Kanon „Hejo“ kann jeder Abschnitt eine eigene Bewegung bekommen [[mubkahejo]]\n– Gruppen können in den Ecken beginnen und singend aufeinander zugehen [[mubkaquo 3]]\n– Zieht eine Klasse beim Kanon „Bona nox“ als Schlange zur Schnecke ein und wieder hinaus, hören die Kinder im Vorbeigehen die anderen Stimmen und Einsätze [[mucmozsp 3]]\n– Mozarts „Bona nox“ (KV 561) ist ein Beispiel für einen vierstimmigen Kanon [[mucmozsp 3]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Lieder in zwei Gruppen versetzt gesungen oder kennen das Echo. Sie können in Vierergruppen etwas absprechen und eine Tabelle mit Zeilen und Spalten lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein kurzes Lied nach dem Gehör lernen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf einen Vorschlag einigen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die eigene Stimme neben einer anderen halten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Kanon singt jede Gruppe ein anderes Lied."
+    },
+    {
+     "t": "Alle hören gleichzeitig auf, auch wenn sie nacheinander angefangen haben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bewegungsangebot für Gruppen, die keinen Anfang finden",
+     "art": "diff"
+    },
+    {
+     "t": "Zuschaurolle für Kinder, die erst schauen möchten",
+     "art": "diff"
+    },
+    {
+     "t": "Takt, Stimme, Einsatz an der Tafel festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Fläche für Stimmgruppen und Zuschauende planen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Lied „Froh zu sein“ im Liederbuch anhören und selbst singen",
+    "tage": 1
+   },
+   {
+    "t": "Teilkarten drucken, Arbeitsblätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Mitte oder eine Raumseite für die Stimmgruppen freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Teilkarten A bis D",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A  Froh zu sein be-",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B  -darf es wenig,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C  und wer froh ist,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D  ist ein König!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablauf der Welle",
+    "art": "text",
+    "text": "„Froh zu sein bedarf es wenig“, G-Dur, vier Takte, jeder Takt ein Teil (A, B, C, D), ruhig vier Schläge zählen.\n\nGruppe 1 beginnt.\nGruppe 2 beginnt, wenn Gruppe 1 bei B ist.\nGruppe 3 beginnt, wenn Gruppe 2 bei B ist.\nJede Gruppe singt das Lied zweimal und steht dann still.\nGruppe 1 ist zuerst fertig, Gruppe 3 zuletzt."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Bewegungswelle steht für jede Form, in der sich dasselbe zeitlich versetzt wiederholt. Am kurzen viertaktigen Kanon lässt sich der Bau vollständig überblicken und auf längere Kanons übertragen.",
+   "gegenwart": "La-Ola-Wellen im Stadion oder nacheinander startende Tanzschritte kennen viele Kinder. Sie haben versetzte Bewegung gesehen, aber selten selbst eine Folge aus vier Teilen gegen eine andere Gruppe durchgehalten.",
+   "zukunft": "Wer die Welle erklären kann, liest später Ablaufpläne und Noten mit mehreren Stimmen. Die eigene Bewegungserfindung bereitet das Gestalten in Gruppen vor, das Dirigieren in Klasse 4 baut auf den Einsätzen auf.",
+   "struktur": "Vier Teile folgen immer gleich aufeinander. Jede Stimme beginnt einen Takt nach der vorigen. Daraus ergibt sich für jeden Augenblick, welche Teile zusammen klingen, und dass das Ende so versetzt ist wie der Anfang.",
+   "zugang": "Die eigene Bewegung macht jeden Teil unterscheidbar. Die Zuschaugruppe sieht die Folge wandern und hat so eine Frage, die der Fahrplan beantwortet: Warum machen nicht alle dasselbe, obwohl alle dasselbe Lied singen?",
+   "reduktion": "Gesungen wird dreistimmig, die vierte Stimme bleibt Denkaufgabe. „Takt“ steht für den gleich langen Liedteil. Warum die Töne harmonieren, bleibt hier weg. Noten werden nicht gelesen, das Lied wird nach dem Gehör gelernt.",
+   "methodik": "Die Kinder erfinden erst die Bewegungen, dann wird versetzt gesungen, zuletzt notiert. Ein Fahrplan vor dem Singen wäre eine bloße Buchstabenfolge. Die wechselnde Zuschaugruppe bringt das Sehen, das beim Mitsingen fehlt.",
+   "diff": "Alle singen, bewegen sich und füllen den Fahrplan. Basis: Bewegung aus dem Angebot, Gruppe 1, Aufgaben 1 und 2 mit verschobenen Karten. Erweitert: Bewegung mit Höhenwechsel, Gruppe 3, Aufgabe 3. Entschieden wird beim ersten zweistimmigen Durchgang an Sicherheit und eigenem Wunsch.",
+   "schwierig": "Bewegungen sind zu lang oder zu kompliziert: auf vier Schläge und eine Sache kürzen. Gruppe 2 wartet nicht: die Lehrkraft gibt das Zeichen bei B. Im Fahrplan wird jede Zeile ab Takt 1 gefüllt: an die Welle erinnern, leere Felder als Stillstehen benennen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Gehör auswendig und deutlich das Lied „Froh zu sein bedarf es wenig“ singen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe passend zu vier Schlägen eine Bewegung für einen Liedteil erfinden.",
+   "Die Schülerinnen und Schüler können im dreistimmigen Kanon mit Bewegung bis zum eigenen Schluss die eigene Stimme durchhalten.",
+   "Die Schülerinnen und Schüler können an der Bewegungswelle und am Fahrplan mit den Wörtern Einsatz und Takt beschreiben, welche Teile gleichzeitig erklingen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Kanon-Fahrplan: Wer singt gerade was?",
+   "von": "ab:musik/kanon#k3",
+   "s": {
+    "titel": "Wer singt gerade was?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Singt „Froh zu sein bedarf es wenig“. Das Lied hat vier Takte. Wir nennen sie A, B, C und D.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "Froh zu sein be…",
+       "…darf es wenig,",
+       "und wer froh ist,",
+       "ist ein König!"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Stimmen singen das Lied immer wieder. Stimme 2 setzt in Takt 2 ein. Trage **Stimme 2** ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Takt",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "Stimme 1",
+       "A",
+       "B",
+       "C",
+       "D",
+       "A",
+       "B"
+      ],
+      [
+       "Stimme 2",
+       "",
+       "A",
+       "[B]",
+       "[C]",
+       "[D]",
+       "[A]"
+      ],
+      [
+       "Stimme 3",
+       "",
+       "",
+       "[A]",
+       "[B]",
+       "[C]",
+       "[D]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "**Stimme 3** setzt in Takt 3 ein. Trage sie oben ein. Was erklingt in Takt 6 gleichzeitig? Schreibe die Buchstaben auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Stimme 1",
+       "Stimme 2",
+       "Stimme 3"
+      ],
+      [
+       "[B]",
+       "[A]",
+       "[D]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nun kommt **Stimme 4** dazu, wieder einen Takt später. In welchem Takt setzt sie ein? Welche Stimme singt dort welchen Teil? Was fällt dir auf?",
+     "loesung": "Takt 4. Stimme 1: D, Stimme 2: C, Stimme 3: B, Stimme 4: A.\nAlle vier Teile des Liedes erklingen gleichzeitig.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

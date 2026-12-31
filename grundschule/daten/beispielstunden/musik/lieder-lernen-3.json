@@ -1,0 +1,461 @@
+{
+ "thema": "musik/lieder-lernen",
+ "titel": "Klipp klapp: Unsere Strophen bringen die Mühle in Gang",
+ "kurz": "Gruppen gestalten je eine Strophe von „Es klappert die Mühle“ mit Bewegung und Körperklang und führen sie mit gemeinsamem Kehrreim auf.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Strophen eines Liedes in Gruppen ausdrucksvoll gestalten und gemeinsam aufführen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-6",
+    "t": "allein und in der Gruppe ausdrucksvoll singen (DB),"
+   }
+  },
+  "kinderziel": "Heute gestalte ich mit meiner Gruppe eine Strophe so, dass man hört und sieht, was passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach wiederholtem Vor- und Nachsingen",
+     "mass": "an der richtigen Stelle",
+     "inhalt": "den Kehrreim „Klipp klapp“",
+     "op": "mitsingen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeichen der Lehrkraft vor jedem Einsatz",
+     "erw": "auch die erste Zeile der eigenen Strophe auswendig"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit mindestens zwei zum Text passenden Bewegungen oder Körperklängen",
+     "inhalt": "eine Strophe",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Ideenkarten",
+     "erw": "mit eigenen Ideen und einem Wechsel zwischen laut und leise"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Aufführung",
+     "mass": "verlässlich",
+     "inhalt": "den verabredeten Einsatz der eigenen Gruppe",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind der Gruppe als Einsatzhilfe",
+     "erw": "als Kind, das der Gruppe den Einsatz zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Zuschauen",
+     "mass": "mit einem Grund aus dem Strophentext",
+     "inhalt": "die Gestaltung einer anderen Gruppe",
+     "op": "einschätzen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Gut gepasst hat …, weil …“",
+     "erw": "mit einem Vergleich der zwei Gruppen derselben Strophe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Mühlrad läuft",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klopft ohne Erklärung ein gleichmäßiges Rad: auf „1“ patschen, auf „4“ klatschen, dazu leise zählen 1, 2, 3, 4, 5, 6, ruhig im Tempo eines gemütlichen Schritts (etwa 66 Schläge in der Minute, Patschen und Klatschen zählen beide).\nLässt alle einsteigen.\nAchtet beim Singen darauf: „Es“ kommt kurz vor dem Patschen, auf „klap“ wird gepatscht.\nSingt dann über das laufende Rad Strophe 1 von „Es klappert die Mühle“ (F-Dur), Anfangston tiefes c.\nFragt: „Was dreht sich hier? Welche Wörter habt ihr mehrmals gehört?“",
+    "kinder": "Steigen in Patschen und Klatschen ein.\nHören die Strophe.\nAntworten: „Eine Mühle“, „klipp klapp“.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-lernen",
+      "name": "Liederbuch: „Es klappert die Mühle“ (über „Alle 47 Lieder“)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenkarten"
+     }
+    ],
+    "kommentar": "Die Kinder spüren den Sechsachteltakt als zwei ruhige Schläge, ohne den Namen zu brauchen. Die Frage führt zum Kehrreim."
+   },
+   {
+    "phase": "Lied und Kehrreim",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt den Schluss „Klipp klapp, klipp klapp, klipp klapp!“ vor (er beginnt auf dem hohen c), alle nach.\nSingt Strophe 1 ganz, die Kinder singen jedes „klipp klapp“ mit.\nSingt dann Zeile für Zeile vor und nach.\nHängt die drei Strophenkarten auf und singt Strophe 2 und 3, alle stimmen beim Kehrreim ein.\nFragt: „Was bleibt gleich? Wovon erzählt jede Strophe?“",
+    "kinder": "Singen Kehrreim und Strophe 1 nach.\nSingen bei Strophe 2 und 3 den Kehrreim mit.\nSagen: „1 die Mühle, 2 die Räder und der Bäcker, 3 das Feld und das Brot.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenkarten"
+     }
+    ],
+    "kommentar": "Der Kehrreim ist sofort singbar und trägt durch die neuen Strophen. Der Inhaltsvergleich liefert die Ideen für die Gestaltung."
+   },
+   {
+    "phase": "Werkstatt: Unsere Strophe",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet sechs Gruppen, je zwei gestalten dieselbe Strophe. Teilt Strophenkarte und Auftrag aus, weist jeder Gruppe einen Platz zu.\nMacht vor: eine Zeile singen, eine Bewegung dazu.\nSagt nach 7 Minuten: „Jetzt alles einmal am Stück, mit Kehrreim.“\nGeht herum und fragt: „Woran sieht man, was in der Zeile passiert?“\nStopp-Zeichen: Arm hoch, alle frieren ein.",
+    "kinder": "Lesen die Strophe und verteilen die Zeilen.\nProbieren Bewegungen und Körperklänge aus und entscheiden sich.\nBestimmen ein Kind, das den Einsatz zeigt.\nSingen die Strophe mit Kehrreim zweimal durch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gestaltungsauftrag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ideenkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zwei Gruppen je Strophe machen sichtbar, dass es mehrere gute Lösungen gibt. Der gemeinsame Kehrreim begrenzt das Neue auf wenige Zeilen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Bewegungen aus den Ideenkarten wählen und an zwei Stellen der Strophe setzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eigene Ideen, dazu laut und leise oder schnell und langsam passend zum Text festlegen und begründen."
+     },
+     {
+      "n": "Einsatzkind",
+      "t": "Schaut alle an, atmet sichtbar ein und gibt das Zeichen zum Anfangen."
+     }
+    ],
+    "auftrag": [
+     "15 Minuten",
+     "Gestaltet eure Strophe mit Bewegung und Körperklang.",
+     "In Gruppen zu vier Kindern",
+     "Ideenkarten, Strophenkarte, Lehrkraft",
+     "Fertig, wenn ihr die Strophe mit Kehrreim zweimal gleich zeigt.",
+     "Generalprobe vor der Nachbargruppe",
+     "Regie für eine Strophe"
+    ]
+   },
+   {
+    "phase": "Aufführung: Die ganze Mühle",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ordnet den Ablauf an der Tafel: Vorspiel Mühlrad, Strophe 1, Mühlrad, Strophe 2, Mühlrad, Strophe 3, Mühlrad leiser bis still.\nErster Durchgang mit den Gruppen 1 bis 3, zweiter mit 4 bis 6.\nSingt selbst mit und gibt den Anfangston, das tiefe c.\nDie anderen Gruppen singen den Kehrreim mit.",
+    "kinder": "Spielen das Mühlrad als Vorspiel und Zwischenspiel.\nZeigen ihre Strophe, die anderen singen den Kehrreim und schauen zu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ablauf an der Tafel"
+     }
+    ],
+    "kommentar": "Erst im Ganzen wird aus sechs Ideen ein Lied mit Vorspiel, Zwischenspiel und Schluss. Wer zuschaut, hat beim Kehrreim selbst zu tun."
+   },
+   {
+    "phase": "Reflexion: Was hat man gesehen?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welche Bewegung hat den Text besonders gut gezeigt? Warum?“\nFragt: „Was haben die zwei Gruppen derselben Strophe verschieden gemacht?“\nBlitzlicht: „Beim nächsten Mal würde ich …“\nSchließt mit dem Kehrreim, ganz leise.",
+    "kinder": "Nennen eine Bewegung und die Textstelle.\nVergleichen zwei Gruppen.\nSagen einen Satz und singen den Kehrreim.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ablauf an der Tafel"
+     }
+    ],
+    "kommentar": "Die Begründung am Text macht aus „schön“ eine prüfbare Aussage. Der leise Schluss sammelt die Gruppe."
+   }
+  ],
+  "material": "Je Gruppe (6): Strophenkarte (dazu 1 Satz für die Tafel), Gestaltungsauftrag, 1 Satz Ideenkarten\nLehrkraft: Ton für den Anfang: tiefes c (Stabspiel oder Liederbuch), Tafel\nPlatz für sechs Gruppen, möglichst ein zweiter Raum oder Flur zum Proben",
+  "notizen": "Plan B\n– Zu laut: Gruppen proben mit Flüsterstimme und Fingerklopfen, erst die Aufführung klingt voll.\n– Zeit knapp: nur ein Aufführungsdurchgang, die anderen Gruppen zeigen in der nächsten Stunde.\n– Der Takt wackelt: Mühlrad leise weiterlaufen lassen.\nErwartete Ergebnisse\n– Zum Beispiel drehende Arme für die Räder, Klatschen bei „klipp klapp“, wiegende Ähren für das Ackerfeld.\nSicherheit und Organisation\n– Vor der Werkstatt Stühle und Ranzen aus dem Weg.\n– Stopp-Zeichen: Arm hoch, alle stehen still und sind leise.\n– Wer nicht vorsingen oder sich nicht viel bewegen möchte, gibt den Einsatz oder spielt sitzend das Mühlrad.",
+  "sachanalyse": "Strophe und Kehrreim\n– Eine Strophe ist eine in sich geschlossene Einheit aus mehreren Verszeilen, die oft regelmäßig wiederkehrt [[muadstro 1]]\n– Der Refrain oder Kehrreim ist eine Wiederholung von Worten oder Lauten am Schluss der Strophen [[muadkehr 1]] [[muadref 1]]\n– Teile ohne Gesang sind Vorspiel [[muadvor 1]], Zwischenspiel [[muadzwi 1]] und Nachspiel [[muadnach 1]]\nGestalten\n– Gruppen gestalten je eine Strophe mit Gesten, Bewegungen, Pantomime oder Requisiten und zeigen sie einander [[mubllbl34 25]]\n– Kinder können zu den Abschnitten eines Liedes eigene Bewegungen erfinden [[mubkahejo 1]]\n– Ein Lied kann in einer passenden Stimmung wie traurig oder lustig gesungen werden [[mucblgs 19]]\n– Schön zu singen geht vor laut zu singen [[muawege 9]]\nTempo\n– Das Tempo ist das Zeitmaß, das zu einem Stück gehört und seinem Vortrag angemessen ist [[mudtempo 1]]",
+  "lernvoraussetzungen": "Die Kinder haben Erfahrung mit Klatschen und Patschen zum Lied und arbeiten in kleinen Gruppen, brauchen beim Einigen aber eine klare Frist. Kurze Liedtexte lesen sie. Die alten Wörter wie „stets“ oder „mahlet“ sind manchen fremd.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Liedtext lesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf eine Idee einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Zeile nach Gehör nachsingen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "beim Zuschauen still sein und genau hinsehen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gestalten wird als wildes Bewegen verstanden, der Text spielt keine Rolle."
+    },
+    {
+     "t": "Die Gruppe singt beim Bewegen nicht mehr mit."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ideenkarten als Starthilfe für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Lautstärke und Tempo als Zusatz für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Mahlen, Korn, Acker, „stets wach“ vor der Werkstatt kurz erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen und Probeplätze vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied im Liederbuch der App anhören und Mühlrad im Takt dazu üben",
+    "tage": 2
+   },
+   {
+    "t": "Strophenkarten, Aufträge und Ideenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Gruppen und ihre Probeplätze festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Strophenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "1. Es klappert die Mühle am rauschenden Bach, klipp klapp!\nBei Tag und bei Nacht ist der Müller stets wach, klipp klapp!\nEr mahlet das Korn zu dem kräftigen Brot,\nund haben wir dieses, so hat’s keine Not.\nKlipp klapp, klipp klapp, klipp klapp!"
+     },
+     {
+      "v": "2. Flink laufen die Räder und drehen den Stein, klipp klapp!\nUnd mahlen den Weizen zu Mehl uns so fein, klipp klapp!\nDer Bäcker dann Zwieback und Kuchen draus bäckt,\nder immer den Kindern besonders gut schmeckt.\nKlipp klapp, klipp klapp, klipp klapp!"
+     },
+     {
+      "v": "3. Wenn reichliche Körner das Ackerfeld trägt, klipp klapp!\nDie Mühle dann flink ihre Räder bewegt, klipp klapp!\nUnd schenkt uns der Himmel nur immerdar Brot,\nso sind wir geborgen und leiden nicht Not.\nKlipp klapp, klipp klapp, klipp klapp!"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gestaltungsauftrag",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Lest eure Strophe.\n2. Sucht zwei Stellen, die man zeigen kann.\n3. Probiert Bewegungen und Klänge.\n4. Wählt ein Einsatzkind.\n5. Singt zweimal mit Kehrreim.",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ideenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Räder drehen: Unterarme umeinander",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 32a18 18 0 1 1-6-13'/><path d='M46 8v12H34'/></svg>"
+     },
+     {
+      "v": "Klipp klapp: zweimal klatschen",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Wasser rauscht: Handflächen reiben",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Müller wacht: Hand über die Augen",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ablauf an der Tafel",
+    "art": "text",
+    "text": "Die ganze Mühle\n\nVorspiel: Mühlrad (patsch auf 1, klatsch auf 4), viermal\nStrophe 1, Gruppe 1 (oder 4)\nMühlrad, zweimal\nStrophe 2, Gruppe 2 (oder 5)\nMühlrad, zweimal\nStrophe 3, Gruppe 3 (oder 6)\nNachspiel: Mühlrad wird leiser und bleibt stehen\n\nKehrreim „Klipp klapp“: immer alle"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Mühle wird langsam",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Fragt: „Wie klingt der Kehrreim, wenn der Bach wenig Wasser hat?“\nGibt mit der Hand ein langsames Tempo, dann ein schnelleres.\nLässt ein Kind das Tempo mit dem Mühlrad angeben.",
+   "kinder": "Singen den Kehrreim in verschiedenen Tempi und folgen dem Mühlrad.\nSagen, welches Tempo zum Text passt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Mühlrad mit Körperklängen"
+    }
+   ],
+   "kommentar": "Das Tempo wird als zweites Gestaltungsmittel hörbar. Lohnt sich, wenn die Aufführung in einem Durchgang gelingt."
+  },
+  "dida": {
+   "gegenwart": "Kinder dieser Klasse denken sich in Pausen Klatschspiele und Tanzschritte zu Liedern aus. Eine Wassermühle kennen manche nur aus Büchern oder von Ausflügen, das Brot am Ende der Kette kennen alle.",
+   "zukunft": "Wer eine Strophe gezielt gestaltet und einen Einsatz abstimmt, hat Bausteine für spätere Liedaufführungen, für Formen mit mehreren Teilen und für das Anleiten einer Gruppe in Klasse 4.",
+   "exemplar": "Das Lied steht für erzählende Strophenlieder mit Kehrreim: Jede Strophe bringt ein neues Bild, der Kehrreim hält alles zusammen. Dieses Verhältnis von Wechsel und Wiederkehr ordnet die ganze Gestaltung.",
+   "struktur": "Die Melodie bleibt gleich, der Text erzählt in drei Schritten von Mühle, Bäcker und Feld, das „klipp klapp“ kehrt wieder. Gestaltung ist dort stimmig, wo sie Wechsel im Text zeigt und Wiederholung als Wiederholung behandelt.",
+   "zugang": "Das laufende Mühlrad aus Patschen und Klatschen ist da, bevor jemand etwas erklärt. Es macht das Lied zum Geräusch einer Maschine und weckt die Frage, wie man die anderen Bilder hörbar und sichtbar machen kann.",
+   "reduktion": "Ausgewählt sind Bewegung, Körperklang und Einsatz. Instrumente, Zweistimmigkeit, Noten und die Begriffe zur Taktart bleiben weg. Der Sechsachteltakt wird als zwei ruhige Schläge mitgemacht, das trifft seinen Puls.",
+   "methodik": "Vor der Gruppenarbeit muss das Lied im Ohr sein, sonst wird nur noch geredet. Sechs Gruppen halten die Beteiligung hoch, und die doppelte Besetzung jeder Strophe ergibt beim Zuschauen echten Vergleichsstoff. Die Aufführung mit Zwischenspiel ersetzt ein bloßes Nacheinandervorzeigen.",
+   "diff": "Alle singen den Kehrreim, gestalten und zeigen. Basis: zwei Bewegungen von den Ideenkarten. Erweitert: eigene Ideen und begründeter Wechsel von Lautstärke oder Tempo. Das Einsatzkind braucht Sicherheit, nicht die schönste Stimme. Entschieden wird nach vier Minuten: Gruppen ohne erste Idee bekommen die Karten.",
+   "schwierig": "Die Gruppe streitet über Ideen: jedes Kind darf eine Stelle bestimmen. Beim Bewegen verstummt der Gesang: erst zwei Kinder singen lassen, die anderen zeigen, dann wechseln. Die Zuschauenden werden unruhig: den Kehrreim als ihre Aufgabe benennen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach wiederholtem Vor- und Nachsingen an der richtigen Stelle den Kehrreim „Klipp klapp“ mitsingen.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit mindestens zwei zum Text passenden Bewegungen oder Körperklängen eine Strophe gestalten.",
+   "Die Schülerinnen und Schüler können bei der Aufführung verlässlich den verabredeten Einsatz der eigenen Gruppe einhalten.",
+   "Die Schülerinnen und Schüler können nach dem Zuschauen mit einem Grund aus dem Strophentext die Gestaltung einer anderen Gruppe einschätzen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,535 @@
+{
+ "thema": "musik/taenze",
+ "titel": "Zwei oder drei? Polka und Walzer mit den Füßen unterscheiden",
+ "kurz": "Die Kinder hören Zweier- und Dreiertakt heraus, probieren Polka- und Walzerschritt und begründen, welcher Schritt zu welchem Lied passt.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache Schritte von Polka und Walzer passend zum Takt ausführen und unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-2",
+    "t": "einfache Tänze verschiedener Stilrichtungen und Kulturkreise ausführen (DB) (BNE)."
+   }
+  },
+  "kinderziel": "Heute höre ich, ob ein Lied auf zwei oder drei geht, und tanze den passenden Schritt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören zweier Lieder",
+     "mass": "mit Körperklängen auf der betonten Eins",
+     "inhalt": "Zweiertakt und Dreiertakt",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Muster der Lehrkraft",
+     "erw": "und den Takt selbst benennen und dirigieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem Lied im passenden Takt",
+     "mass": "über acht Takte",
+     "inhalt": "Polkaschritt und Walzerschritt",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "am Platz und langsam mit Sprechsilben",
+     "erw": "durch den Raum und beim Walzer mit Drehung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuschauen ohne Musik",
+     "mass": "anhand von Schrittzahl und Hopser",
+     "inhalt": "den getanzten Tanz",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Wahl zwischen zwei Karten",
+     "erw": "und eine Vermutung mit zwei Merkmalen begründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit Bezug auf die Schläge je Takt",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Schritt nicht zu jedem Takt passt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das passt nicht, weil …“",
+     "erw": "und mit der betonten Eins argumentieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Geheime Zahlen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht hinter dem Rücken Reihe A, viermal „eins, zwei, drei“, dann Reihe B, viermal „eins, zwei“, jede Eins laut.\nFragt: „Welche Zahl steckt in A, welche in B?“\nSchreibt „Polka“ und „Walzer“ an: „Zwei Tänze. Woran hört ihr, welche Füße zu welcher Musik passen?“",
+    "kinder": "Klatschen leise nach und zählen.\nNennen 3 und 2 und zeigen die Zahl mit den Fingern.\nBerichten, was sie von beiden Tänzen wissen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Zahl wird gehört, bevor das Wort Takt fällt. Das Rätsel gibt dem Zählen einen Zweck."
+   },
+   {
+    "phase": "Zwei Lieder, zwei Takte",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt „O du lieber Augustin“ und „Hänsel und Gretel“ aus dem Liederbuch.\nGibt die Muster vor: zum Augustin „patsch, klatsch, klatsch“, zu Hänsel „patsch, klatsch“; der Patscher ist die Eins.\nVertauscht einmal die Muster und fragt: „Was passiert?“\nHält an der Tafel fest: 3/4-Takt zählt bis drei, 2/4-Takt bis zwei.",
+    "kinder": "Patschen und klatschen mit, dann dirigieren sie mit dem Arm.\nMerken beim Vertauschen: „Der Patscher kommt an die falsche Stelle.“\nBenennen: Augustin geht auf drei, Hänsel auf zwei.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „O du lieber Augustin“, „Hänsel und Gretel“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarte"
+     }
+    ],
+    "kommentar": "Der absichtlich falsche Versuch macht die betonte Eins hörbar. Erst danach steht die Taktangabe an der Tafel."
+   },
+   {
+    "phase": "Die Füße probieren beide Tänze",
+    "min": 13,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht den Walzerschritt vor (für die Stunde vereinfacht): Eins rechts ein großer Schritt vor, zwei den linken Fuß daneben, drei rechts auf der Stelle treten. Dann links beginnen. Spielt den Augustin mit Tempo 80 %.\nMacht den Polkaschritt vor: rechts Schritt vor, linken Fuß heran, rechts Schritt vor, auf rechts klein hüpfen. Dann alles mit links. Spielt Hänsel mit Tempo 70 %, später 90 %.\nLässt Paare wählen: allein nebeneinander oder in Zweihandfassung. Zu zweit tanzt das Gegenüber spiegelbildlich: beim Walzer geht eins mit rechts vor, das andere mit links zurück, bei der Polka gehen beide seitwärts in dieselbe Richtung.\nZeigt Fortgeschrittenen: beim Walzer den großen Schritt etwas nach rechts gedreht aufsetzen, je Takt eine Vierteldrehung.",
+    "kinder": "Sprechen die Silben beim Tanzen mit.\nTanzen erst am Platz (beim Walzer abwechselnd vor und zurück), dann im großen Kreis durch den Raum, alle gegen den Uhrzeigersinn.\nPaare entscheiden selbst, ob sie sich fassen.\nSichere Kinder drehen sich in vier Takten einmal herum.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App mit Tempo-Regler"
+     }
+    ],
+    "kommentar": "Sprechsilben verbinden Zahl und Fuß. Das langsame Tempo lässt Zeit für den Hopser, ohne dass der Takt verloren geht.",
+    "auftrag": [
+     "13 Minuten",
+     "Probiert Walzerschritt und Polkaschritt zum Lied.",
+     "Allein oder zu zweit",
+     "Schrittkarte und Sprechsilben",
+     "Fertig, wenn ihr acht Takte ohne Stocken schafft.",
+     "Ein Partner zählt acht Takte mit",
+     "Walzer- und Polkaschritt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Am Platz, ohne Drehung, mit lauten Sprechsilben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Durch den Raum, in Zweihandfassung, beim Walzer mit Drehung."
+     },
+     {
+      "n": "Taktgeber",
+      "t": "Wer nicht mittanzen kann, dirigiert den Takt und sagt die Silben an."
+     }
+    ]
+   },
+   {
+    "phase": "Rätseltanz und Protokoll",
+    "min": 13,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Erklärt: „Eins tanzt acht Takte stumm, das andere rät und nennt Merkmale. Dann Tausch.“\nGibt jedem Paar die beiden Wahlkarten. Wer mag, zeigt beim Raten auf eine Karte.\nVerteilt das Blatt nach 3 Minuten.\nSpielt vor Aufgabe 3 den Augustin noch einmal, alle probieren am Platz Polkaschritte dazu. Danach wird geschrieben.",
+    "kinder": "Tanzen stumm und raten.\nFüllen die Tabelle aus und schreiben zwei Merkmale.\nProbieren Polkaschritte zum Augustin und beschreiben, was nicht zusammenpasst.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Polka oder Walzer?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wahlkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App"
+     }
+    ],
+    "kommentar": "Ohne Musik muss das Auge auf Schrittzahl und Bewegung achten. Die dritte Aufgabe führt von der Erfahrung zum Begründen.",
+    "auftrag": [
+     "13 Minuten",
+     "Ratet den Tanz und füllt das Blatt aus.",
+     "Zu zweit raten, allein schreiben",
+     "Kasten auf dem Blatt und Schrittkarte",
+     "Fertig, wenn Aufgabe 1 und 2 gefüllt sind.",
+     "Vergleich mit dem Partner",
+     "Arbeitsblatt „Polka oder Walzer?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2 schreiben. Aufgabe 3 mit dem Satzanfang „Das passt nicht, weil …“ dem Partner sagen oder aufschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben schreiben, bei Aufgabe 3 mit der betonten Eins begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verrät das Ohr?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Klatscht ein neues Muster auf zwei oder drei: „Welcher Schritt passt?“\nSammelt zu Aufgabe 3: „Warum passt Polka nicht zum Augustin?“\nLässt jedes Kind auf einen Zettel schreiben: „Ich höre den Takt an …“",
+    "kinder": "Zeigen mit den Füßen den passenden Schritt an.\nErklären: „Die Polka braucht zwei Schläge, das Lied hat drei.“\nSchreiben: „… an der betonten Eins.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Polka oder Walzer?"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     }
+    ],
+    "kommentar": "Ein unbekanntes Muster zeigt, ob das Gelernte übertragen wird. Der Zettel gibt der Lehrkraft ein Bild jedes Kindes."
+   }
+  ],
+  "material": "Turnhalle oder freigeräumter Raum\nGerät mit Lautsprecher für das Liederbuch der App\nSchrittkarte (einmal groß oder je Paar), Wahlkarten je Paar, Blatt für jedes Kind, je Kind 1 Zettel",
+  "notizen": "Plan B\n– Ohne Gerät: die Lieder selbst singen oder die Muster klatschen oder auf dem Tisch klopfen.\n– Wenig Platz: Schritte am Platz, halbe Klasse tanzt, die andere dirigiert.\nErwartetes Ergebnis\n– Augustin geht auf drei, Hänsel auf zwei; Schrittzahl und Hopser unterscheiden die Tänze.\nSicherheit\n– Alle drehen in dieselbe Richtung, Abstand eine Armlänge, feste Schuhe.\nOrganisation\n– Stopp-Zeichen: Musik aus und Hand hoch, alle stehen.\n– Paare frei bilden, niemand muss sich anfassen oder allein vortanzen.",
+  "sachanalyse": "Walzer\n– Walzer ist ein Drehtanz im 3/4-Takt, den man paarweise tanzt [[mubtawal]]\n– Das Wort gehört zu „walzen“, das früher „sich drehend hin und her bewegen“ meinte [[mubtawal]]\n– Anders als bei älteren Tänzen mit Hopsern und Stampfschritten führen beim Walzer die Füße Drehbewegungen aus [[mubtawal]]\nPolka\n– Die Polka ist ein lebhafter Rundtanz im 2/4-Takt und um 1830 in Böhmen entstanden [[mubtapka]]\n– Bei der Polka folgt auf drei Schritte ein Hopser [[mubtapka]]\n– Ihr Name kommt vom tschechischen Wort für „Polin“ [[mubtapka]]\nVerwandte Tänze\n– Mazurka, polnischer Herkunft, ist ein lebhafter Tanz im Dreiertakt [[mubtamaz]]\n– Der Schottisch, ein Paartanz in geradem Takt mit Wechselschritt, gilt als Vorläufer der Polka [[mubtasch]]\nHeutiges Tanzen\n– Gesellschaftstänze sind Paartänze mit typischem Rhythmus und typischer Schrittfolge [[mubtagt]]\n– Polka und Formen des Walzers kamen um die Mitte des 19. Jahrhunderts in Österreich auch auf das Land [[mubtamlv]]",
+  "lernvoraussetzungen": "Die Kinder können den Grundschlag halten, ein kurzes Klatschmuster nachmachen und Beobachtungen in Sätzen aufschreiben. Die Begriffe Takt und betonte Eins sind nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Grundschlag eines Lieds klatschen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine vorgemachte Schrittfolge nachmachen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich auch bei ungewohnten Bewegungen auf das Probieren einlassen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche halten jedes schnelle Lied für eine Polka und jedes langsame für einen Walzer."
+    },
+    {
+     "t": "Beim Walzerschritt könnten alle drei Schritte gleich schwer werden, sodass die betonte Eins verloren geht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sprechsilben, langsames Tempo und Tanzen am Platz als Einstiegsstufe",
+     "art": "diff"
+    },
+    {
+     "t": "Drehung und Raumweg für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Takt, betonte Eins und Hopser an der Bewegung erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Beide Schritte vorher selbst zum Lied üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Walzer- und Polkaschritt zu beiden Liedern mit dem Tempo-Regler selbst ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren und Schrittkarte drucken",
+    "tage": 1
+   },
+   {
+    "t": "Raum freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarte",
+    "art": "text",
+    "text": "Vereinfachte Schritte für diese Stunde. Die Tanzschule kennt genauere Formen.\n\nWalzerschritt (3/4-Takt, ein Takt): groß, klein, klein\nEins: rechts ein großer Schritt vor\nZwei: den linken Fuß daneben stellen\nDrei: rechts auf der Stelle treten\nIm nächsten Takt dasselbe, links beginnen.\nAm Platz: abwechselnd vor und zurück.\nZu zweit: Eins geht mit rechts vor, das andere gleichzeitig mit links zurück.\nDrehung für Sichere: in jedem Takt eine Vierteldrehung nach rechts.\nLied: „O du lieber Augustin“, 16 Takte, Muster: patsch, klatsch, klatsch\n\nPolkaschritt (2/4-Takt, ein Takt): Schritt, ran, Schritt, hopp\nrechts vor, links heran, rechts vor, auf rechts klein hüpfen\nIm nächsten Takt dasselbe, links beginnen.\nZu zweit: beide seitwärts in dieselbe Richtung, spiegelbildlich.\nLied: „Hänsel und Gretel“, 16 Takte, Muster: patsch, klatsch"
+   },
+   {
+    "id": "k2",
+    "name": "Wahlkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Walzer",
+      "r": ""
+     },
+     {
+      "v": "Polka",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein drittes Lied prüfen",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Spielt „Grün, grün, grün“, ohne den Takt zu nennen: „Welcher Schritt passt? Beweist es.“",
+   "kinder": "Patschen die betonte Eins, entscheiden sich für den Zweiertakt und probieren Polkaschritte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App: „Grün, grün, grün“"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen das Verfahren auf ein neues Lied und merken, dass ein passender Schritt ein Lied noch nicht zur Polka macht. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Polka und Walzer zeigen an zwei Gegensätzen, dass der Takt die Schritte eines Tanzes ordnet. Das Vorgehen, die betonte Eins zu suchen und Bewegungen darauf zu verteilen, gilt für jeden Tanz mit festem Takt.",
+   "gegenwart": "Viele Viertklässler haben Walzer oder Polka bei Familienfesten oder im Fernsehen gesehen, manche auch nie. Beide Zugänge sind willkommen, denn geübt wird erst hier.",
+   "zukunft": "Taktarten werden in den weiterführenden Schulen mit Noten benannt. Wer Zweier und Dreier am Körper unterscheiden kann, hat dafür eine Erfahrung, und auch für das Erfinden eigener Schrittfolgen.",
+   "struktur": "Taktart, betonte Eins und Schrittfolge bedingen sich: Drei Schläge tragen die drei Walzerschritte, zwei Schläge die vier Polkabewegungen mit Hopser. Ein vertauschter Takt verschiebt die Betonung, und der Schritt geht nicht mehr auf.",
+   "zugang": "Verdecktes Klatschen macht aus der Taktfrage ein Rätsel, das alle mit den Händen prüfen können. Das anschließende Tanzen beantwortet die Frage mit den Füßen.",
+   "reduktion": "Walzer und Polka werden auf einen Grundschritt ohne Figuren und Haltungsregeln verkürzt; diese Schrittfassung ist eine eigene Vereinfachung für die Stunde. Die beiden Lieder sind nur Übungsmusik im passenden Takt und werden nicht als Walzer oder Polka ausgegeben. Für die Frage der Stunde reicht das, weil es nur darum geht, ob Schritt und Takt zusammenpassen.",
+   "methodik": "Zuerst wird der Takt im Sitzen geklärt, weil Füße und Ohr gleichzeitig zu viel verlangen. Dann folgt der Walzer als ruhiger Schritt und danach die Polka mit Hopser. Das stumme Rätsel zwingt zum genauen Hinsehen, und das Blatt kommt erst, wenn beide Schritte erlebt sind.",
+   "diff": "Alle probieren beide Schritte und füllen Aufgabe 1 und 2 aus. Basis: am Platz, langsam, mit Silben und Wahlkarte beim Rätsel. Erweitert: durch den Raum, mit Drehung, Aufgabe 3 mit der betonten Eins. Nach dem Walzer entscheidet die Lehrkraft, wer Raum bekommt: acht Takte ohne Stocken.",
+   "schwierig": "Der Hopser kommt zu spät: Tempo auf 60 Prozent, nur „Schritt, ran, Schritt“ und dann den Hopser dazunehmen. Beim Walzer wird aus drei Schritten ein Marsch: die Eins mit tiefem Knie betonen. Kinder lachen über das Paartanzen: allein nebeneinander tanzen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören zweier Lieder mit Körperklängen auf der betonten Eins Zweiertakt und Dreiertakt unterscheiden.",
+   "Die Schülerinnen und Schüler können zu einem Lied im passenden Takt über acht Takte Polkaschritt und Walzerschritt ausführen.",
+   "Die Schülerinnen und Schüler können beim Zuschauen ohne Musik anhand von Schrittzahl und Hopser den getanzten Tanz bestimmen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit Bezug auf die Schläge je Takt begründen, warum ein Schritt nicht zu jedem Takt passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Polka oder Walzer?",
+   "s": {
+    "titel": "Polka oder Walzer?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Zwei Tänze",
+     "text": "**Walzer:** Drehtanz zu zweit im 3/4-Takt. Der Name gehört zu „walzen“.\n**Polka:** lebhafter Rundtanz im 2/4-Takt, um 1830 in Böhmen entstanden. Auf drei Schritte folgt ein Hopser.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Höre, zähle und probiere. Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Walzer",
+       "Polka"
+      ],
+      [
+       "Takt",
+       "[3/4]",
+       "[2/4]"
+      ],
+      [
+       "Ich zähle",
+       "[eins, zwei, drei]",
+       "[eins und zwei und]"
+      ],
+      [
+       "Füße in einem Takt",
+       "[drei Schritte]",
+       "[Schritt, ran, Schritt, Hopser]"
+      ],
+      [
+       "Unser Probierlied",
+       "[O du lieber Augustin]",
+       "[Hänsel und Gretel]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "44,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein Paar tanzt ohne Musik. Woran siehst du, welcher Tanz es ist? Schreibe zwei Merkmale auf.",
+     "loesung": "Zum Beispiel: Beim Walzer sind es drei Schritte, und das Paar dreht sich. Bei der Polka hüpft es nach drei Schritten.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Tanzt Polkaschritte zu „O du lieber Augustin“. Was passiert? Erkläre es mit dem Takt.",
+     "loesung": "Zum Beispiel: Die Schritte passen nicht zum Takt. Ein Polkaschritt hat vier Bewegungen in zwei Schlägen. Das Lied hat drei Schläge, darum rutscht der Anfang weg von der betonten Eins.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}
