@@ -1,0 +1,534 @@
+{
+ "thema": "musik/begleiten",
+ "titel": "Hoppe, hoppe Reiter: Unsere Hände hören nicht auf",
+ "kurz": "Die Kinder singen ein Reiterlied, halten mit den Händen den Schlag und spielen dazu ein Klangmuster, das immer gleich bleibt, erst am Körper, dann als Kapelle.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zu einem Lied ein immer gleiches Klangmuster im gleichmäßigen Schlag mitspielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-9",
+    "t": "im vorgegebenen Metrum spielen"
+   }
+  },
+  "kinderziel": "Heute spiele ich zu einem Lied ein Muster, das immer gleich bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gesungenen Lied „Hoppe, hoppe Reiter“",
+     "mass": "gleichmäßig",
+     "inhalt": "den Schlag",
+     "op": "mitpatschen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Lehrkraft, die gegenüber sitzt und vorpatscht",
+     "erw": "auch bei „Sumpf“ weiter, wenn niemand singt, ohne zur Lehrkraft zu schauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einer Musterkarte",
+     "mass": "ohne Änderung vom Anfang bis zum Ende des Liedes",
+     "inhalt": "ein Klangmuster aus zwei Klängen",
+     "op": "wiederholen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Muster „patsch, klatsch“",
+     "erw": "mit dem Muster „patsch, patsch, klatsch, klatsch“ oder mit einem eigenen Muster aus zwei Klängen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Reiterkapelle",
+     "mass": "so leise, dass das Singen zu hören bleibt,",
+     "inhalt": "den eigenen Klang des Musters",
+     "op": "spielen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf den Klanghölzern mit einem Blick zum Nachbarkind",
+     "erw": "auf der Handtrommel als erster Klang jedes Paares"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hände, die nicht aufhören",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt sich in den Kreis und patscht ohne ein Wort langsam und gleichmäßig auf die Oberschenkel. Nickt den Kindern zu, bis alle mitmachen.\nSingt dazu das Lied „Hoppe, hoppe Reiter“ einmal ganz (D-Dur, 4/4).\nPatscht bei „Plumps“ noch einmal und legt die Hände still auf die Knie.\nFragt: „Was haben deine Hände gemacht, während ich gesungen habe?“",
+    "kinder": "Schauen und patschen nach und nach mit.\nHören das Lied, manche singen schon leise mit.\nPatschen bei „Plumps“ noch einmal und halten still.\nSagen zum Beispiel: „Immer weiter“, „Immer gleich schnell“.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/begleiten",
+      "name": "Themenseite Begleiten, Liederwerkzeug mit „Hoppe, hoppe Reiter“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Liedtext und Spielplan"
+     }
+    ],
+    "kommentar": "Die Kinder spielen den gleichmäßigen Schlag, bevor jemand darüber spricht. Die stille Aufforderung sorgt dafür, dass alle genau schauen."
+   },
+   {
+    "phase": "Das Reiterlied lernen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält die Zeichenkarte „hören“ hoch und singt Stück für Stück vor, die Kinder singen nach. Die App kann das auch mit „Vor- und nachsingen“, Tempo 75 %.\nZeigt das Anfangszeichen: „eins, zwei, drei, und“. Zeigt das Stoppzeichen: eine Hand hoch, alle Hände auf die Knie.\nZeigt die Karten „spielen“ und „leise“, singt nun zusammen mit den Kindern und patscht dazu.\nFragt: „Wo singt niemand? Was tun die Hände dort?“",
+    "kinder": "Singen jedes Stück nach.\nProben Anfang und Stopp zweimal ohne Lied.\nSingen und patschen gleichzeitig.\nMerken: Nach „Sumpf“ ist es kurz still, die Hände patschen weiter.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/begleiten",
+      "name": "Themenseite Begleiten, Liederwerkzeug mit „Hoppe, hoppe Reiter“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Erst das Lied sicher, dann das Muster. Die Pause nach „Sumpf“ macht hörbar, dass der Schlag auch ohne Gesang weitergeht."
+   },
+   {
+    "phase": "Wir suchen unser Muster",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet die drei Musterkarten an. Spielt Muster A viermal vor und spricht dazu: „patsch, klatsch, patsch, klatsch“. Alle machen es nach.\nEbenso B: „patsch, patsch, klatsch, klatsch“ und C: „stampf, klatsch, stampf, klatsch“.\nSagt: „Sucht euch zu zweit ein Muster aus. Eins spielt, eins hört: Bleibt es gleich? Dann tauscht ihr.“\nSingt zum Schluss das Lied leise, jedes Paar spielt sein Muster dazu.",
+    "kinder": "Sprechen und spielen jedes Muster nach.\nWählen zu zweit eine Karte und üben leise.\nPrüfen mit dem Daumen: gleich geblieben oder nicht.\nSpielen ihr Muster zum Lied.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterkarten A, B, C"
+     }
+    ],
+    "kommentar": "Jeder Klang liegt auf einem Schlag. So wird aus dem bekannten Patschen ein Muster, ohne dass ein neuer Rhythmus gelernt werden muss.",
+    "auftrag": [
+     "4 Minuten",
+     "Spielt euer Muster immer gleich.",
+     "Zu zweit, erst eins, dann das andere",
+     "Die Musterkarte zum Draufschauen",
+     "Fertig, wenn jedes Kind das Muster viermal ohne Fehler gespielt hat.",
+     "Daumen vom Partnerkind",
+     "Euer Klangmuster"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder nehmen Muster A (patsch, klatsch) und sprechen die Wörter beim Spielen mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder nehmen Muster B oder erfinden ein Muster aus zwei Klängen und spielen es ohne zu sprechen."
+     }
+    ]
+   },
+   {
+    "phase": "Die Reiterkapelle",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Instrumente erst jetzt aus: 6 Handtrommeln und 6 Paar Klanghölzer. Regel: „Instrumente liegen still vor dir, bis ich angezählt habe.“\nZeigt das Kapellenmuster: „bumm, klack, bumm, klack“. Trommeln spielen „bumm“, Hölzer spielen „klack“. Alle üben es viermal ohne Lied.\nZählt „eins, zwei, drei, und“. Die 12 anderen Kinder singen, die Kapelle spielt leise dazu. Bei „Plumps“: ein Schlag der Trommel, dann Stille.\nLässt die Instrumente weitergeben und spielt eine zweite Runde. Ist noch Zeit, tauschen in Runde 3 Trommelkinder und Hölzerkinder ihre Instrumente.",
+    "kinder": "Legen die Instrumente vor sich und warten auf das Zeichen.\nSpielen an ihrer Stelle „bumm“ oder „klack“.\nSingen oder spielen, dann wird getauscht.\nAchten darauf, ob man das Singen noch hört.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Handtrommeln, 6 Paar Klanghölzer"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/begleiten",
+      "name": "Themenseite Begleiten, Liederwerkzeug mit „Hoppe, hoppe Reiter“, Begleitung ausgeschaltet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Liedtext und Spielplan"
+     }
+    ],
+    "kommentar": "Das Muster wird auf zwei Gruppen verteilt. Jede Gruppe muss warten und im richtigen Moment spielen, und jedes Kind erlebt beide Rollen.",
+    "auftrag": [
+     "10 Minuten",
+     "Spiele deinen Klang immer an seiner Stelle.",
+     "Trommelkinder, Hölzerkinder und Singkinder",
+     "Die Lehrkraft spricht leise „bumm, klack“ mit",
+     "Fertig, wenn jedes Kind einmal gesungen und einmal gespielt hat.",
+     "Frage an alle: Habt ihr das Singen gehört?",
+     "Das Lied mit Reiterkapelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder beginnen auf den Klanghölzern und schauen auf das Nachbarkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder spielen die Handtrommel. Sie beginnen jedes Paar und geben so den Schlag an."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Muster auf dem Blatt",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Instrumente in einer Kiste ein, dann erst verteilt sie das Blatt.\nSagt: „Kreuze dein Muster an. Male dann ein eigenes Muster in die vier Kästen.“\nGeht herum und lässt einzelne Kinder ihr Muster leise vorspielen.",
+    "kinder": "Legen die Instrumente in die Kiste.\nKreuzen ihr Muster an.\nMalen in vier Kästen Hände oder Füße.\nSpielen ihr Muster leise vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Mein Muster"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Das gespielte Muster bekommt ein Bild. Wer es selbst malt, muss überlegen, welcher Klang an welcher Stelle steht.",
+    "auftrag": [
+     "5 Minuten",
+     "Kreuze dein Muster an und male ein eigenes.",
+     "Allein",
+     "Die Musterkarten zum Anschauen",
+     "Fertig, wenn ein Kreuz gesetzt ist und in jedem Kasten etwas gemalt ist.",
+     "Spiele dein gemaltes Muster leise vor.",
+     "Das Blatt „Mein Muster“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Blieb es gleich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bittet zwei Paare, ihr Muster ohne Karte vorzuspielen. Die anderen zeigen auf die passende Karte.\nSingt noch einmal „fällt er in den Sumpf“, die Kinder spielen weiter. Fragt: „Was haben eure Hände gemacht, als niemand gesungen hat?“\nDaumenprobe: „Mein Muster ist gleich geblieben.“",
+    "kinder": "Spielen vor und erraten die Karte.\nSagen: „Sie haben weitergemacht.“\nZeigen den Daumen: oben, Mitte, unten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterkarten A, B, C"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen am Ende selbst, was das Muster ausmacht: Es wiederholt sich und bleibt im Schlag, auch wenn der Gesang pausiert."
+   }
+  ],
+  "material": "6 Handtrommeln, 6 Paar Klanghölzer, 1 Kiste zum Einsammeln\nStuhlkreis mit 24 Plätzen, Tafel oder Boden für die drei Musterkarten\nJe Kind: 1 Blatt „Mein Muster“, Buntstifte\nTablet oder Rechner mit Lautsprecher für das Liederwerkzeug (nicht nötig, wenn die Lehrkraft selbst singt)",
+  "notizen": "Plan B\n– Ohne Instrumente: „bumm“ ist ein Patschen auf die Oberschenkel, „klack“ ein leises Klopfen mit zwei Fingerknöcheln auf den Stuhlrand.\n– Ohne Gerät: die Lehrkraft singt selbst, der Anfangston ist der Ton a.\nErwartetes Ergebnis\n– Das Lied hat 12 Takte, das Muster aus vier Klängen läuft also 12-mal. Die Reiterkapelle spielt es 11-mal und bei „Plumps“ im 12. Takt nur einen Schlag. Die meisten halten den Schlag beim Patschen, mit Instrument werden manche schneller. Dann leiser und langsamer beginnen.\nOrganisation\n– Stoppzeichen ist die erhobene Hand. Es wird vor dem ersten Instrument geübt.\n– Lautstärke: Beim Üben nur so laut, dass das Nachbarpaar nicht gestört wird.\n– Niemand muss allein singen oder vorspielen.",
+  "sachanalyse": "Begleiten und Schlag\n– Begleiten heißt, Gesang oder eine führende Melodiestimme auf einem Instrument zu unterstützen oder harmonisch zu ergänzen [[mucdbegl 1]]\n– Ein Lied kann mit Rhythmen begleitet werden, etwa mit Körperklängen oder Rhythmusinstrumenten, mit Grundtönen oder mit Akkorden [[mucblbeg 38]]\n– Der Grundschlag ist der gleichmäßige Puls eines Musikstücks und bildet die Grundlage des Metrums [[mudgrund 1]]\nMuster\n– Patterns sind kurze, wiederkehrende Muster, die in einer Schleife laufen können, während der Grundschlag weitergeht [[muabrun 79]]\n– Für ein solches Muster genügen Patschen auf die Oberschenkel oder Tippen auf den Handrücken, Noten sind nicht nötig [[muabrun 79]]\nVom Körper zum Instrument\n– Eine Begleitung kann zuerst mit Sprechen, Klatschen und Stampfen erarbeitet werden, danach setzen die Instrumentengruppen nacheinander ein [[muawege 9]]\n– Für Anfang und Ende braucht es eindeutige Zeichen, beim Erproben wird leise gearbeitet [[muawege 9]]\n– Zur Liedbegleitung in der Klasse eignen sich zum Beispiel Orff-Instrumente, Alltagsgegenstände und selbst gebaute Instrumente [[muabrun 81]]",
+  "lernvoraussetzungen": "Die Kinder können im Sitzkreis nachsingen und nachmachen und kennen patschen, klatschen und stampfen. Lesen ist nicht nötig, die Muster sind als Bilder dargestellt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein vorgemachtes Klatschen nachmachen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Liedzeilen nachsingen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein Zeichen sofort still sein",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Kinder werden beim Spielen schneller und lauter."
+    },
+    {
+     "t": "Beim Singen vergessen einige die Hände oder beim Spielen den Gesang."
+    },
+    {
+     "t": "Manche halten die Hände an, sobald der Gesang pausiert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Muster „patsch, klatsch“ und Klanghölzer für Kinder, die den Wechsel noch suchen",
+     "art": "diff"
+    },
+    {
+     "t": "Muster mit zwei gleichen Klängen nacheinander oder eigenes Muster für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter patsch, klatsch, stampf beim Spielen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Instrumente erst nach dem Üben mit dem Körper austeilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied „Hoppe, hoppe Reiter“ im Liederwerkzeug anhören und zweimal selbst mit Patschen singen",
+    "tage": 1
+   },
+   {
+    "t": "Musterkarten drucken und das Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "6 Handtrommeln und 6 Paar Klanghölzer bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Musterkarten A, B, C",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -2 300 90' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(76 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g><g transform='translate(152 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(228 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -2 300 90' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(76 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(152 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g><g transform='translate(228 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -2 300 90' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M22 6h14v26c0 5 4 6 10 8s10 4 10 10H22z'/><path d='M6 58h52M10 42l6 6M6 52h9'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>stampf</text></g><g transform='translate(76 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g><g transform='translate(152 0)'><path d='M22 6h14v26c0 5 4 6 10 8s10 4 10 10H22z'/><path d='M6 58h52M10 42l6 6M6 52h9'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>stampf</text></g><g transform='translate(228 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "spielen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Liedtext und Spielplan",
+    "art": "text",
+    "text": "Hoppe, hoppe Reiter (D-Dur, 4/4, ruhig: Tempo 75 %)\n\nHoppe, hoppe Reiter, wenn er fällt, dann schreit er,\nfällt er in den Graben, fressen ihn die Raben,\nfällt er in den Sumpf, macht der Reiter Plumps!\n\nAnfang: „eins, zwei, drei, und“\nIn jedem Takt vier Schläge. Kapelle: bumm (Trommel), klack (Hölzer), bumm, klack.\nNach „Sumpf“ singt niemand. Die Hände spielen weiter.\nSchluss: Bei „Plumps“ ein Schlag, dann Stille.\nStopp: eine Hand hoch."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gleiches Muster, neues Lied",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Nimm dein Muster mit in ein anderes Lied.“\nSingt langsam „Alle meine Entchen, schwimmen auf dem See, schwimmen auf dem See, Köpfchen unter’s Wasser, Schwänzchen in die Höh’“ (D-Dur, 4/4).\nFragt: „Passt dein Muster auch hier? Woran merkst du das?“",
+   "kinder": "Singen mit und spielen ihr Muster mit dem Körper.\nSagen zum Beispiel: „Es passt, weil es immer weitergeht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "kein weiteres Material"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle ihr Muster sicher spielen. Die Kinder erleben, dass dasselbe Muster mehrere Lieder begleiten kann. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Ein Reiterlied mit ruhig laufendem Schlag zeigt, was jede einfache Begleitung braucht: Sie läuft gleichmäßig und wiederholt sich. Das Muster aus zwei Klängen ist die kleinste Form davon und lässt sich auf andere Lieder übertragen.",
+   "gegenwart": "Manche Kinder kennen „Hoppe, hoppe Reiter“ vielleicht als Kniereiterspiel von zu Hause. Auch beim Klatschen zu Musik im Alltag kommt es auf den gleichmäßigen Schlag an. In der Stunde erleben sie, wie man gemeinsam gleich schnell bleibt.",
+   "zukunft": "In Klasse 2 bekommen solche Muster einen Namen und laufen zu mehreren Stimmen. Wer jetzt ein Muster durchhalten kann, während andere singen, kann später eine Begleitstimme neben anderen halten.",
+   "struktur": "Der gleichmäßige Schlag trägt alles. Auf jedem Schlag liegt genau ein Klang, und die Klänge kehren in gleicher Reihenfolge wieder. Das Lied darf pausieren, das Muster läuft weiter.",
+   "zugang": "Die Hände der Lehrkraft beginnen ohne Erklärung, die Kinder steigen über das Nachmachen ein. Die Stille nach „Sumpf“ wird zur Frage, weil man dort hört, ob die Begleitung von allein weiterläuft.",
+   "reduktion": "Gespielt werden nur zwei Körperklänge im Grundschlag und ihre Übertragung auf Trommel und Hölzer. Tonhöhen, Notenwerte und Fachwörter bleiben weg, weil sie erst später dran sind. Dass das Lied mehrere Akkorde hat, spielt für das Muster keine Rolle.",
+   "methodik": "Die Reihenfolge ist Patschen, Singen, Muster, Instrument. So kommt immer nur eine neue Anforderung dazu. Instrumente erst zuletzt, weil sie ablenken, solange das Muster noch nicht im Körper ist. Im Sitzkreis sehen alle den Schlag der anderen.",
+   "diff": "Alle halten den Schlag und spielen ein Muster zum selben Lied. Basis: Muster A mit gesprochenen Wörtern, Klanghölzer mit Blick zum Nachbarkind. Erweitert: Muster B oder ein eigenes, Handtrommel als erster Klang. Die Lehrkraft entscheidet in der Partnerphase: Wer Muster A viermal ruhig spielt, darf wechseln.",
+   "schwierig": "Das Tempo zieht an: stoppen, leise neu anzählen, die Lehrkraft patscht sichtbar langsam. Muster B wird zu A: die Wörter laut mitsprechen lassen. Instrumente klingen vor dem Zeichen: Sie liegen dann eine Runde auf dem Boden, das Kind spielt mit den Händen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gesungenen Lied „Hoppe, hoppe Reiter“ gleichmäßig den Schlag mitpatschen.",
+   "Die Schülerinnen und Schüler können mit einer Musterkarte ohne Änderung vom Anfang bis zum Ende des Liedes ein Klangmuster aus zwei Klängen wiederholen.",
+   "Die Schülerinnen und Schüler können in der Reiterkapelle so leise, dass das Singen zu hören bleibt, den eigenen Klang des Musters spielen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Muster",
+   "s": {
+    "titel": "Mein Muster",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Kreuze dein Muster an.",
+     "text": "+ [Bild 1]\n+ [Bild 2]\n+ [Bild 3]",
+     "nebeneinander": false,
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -2 300 90' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(76 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g><g transform='translate(152 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(228 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g></svg>",
+       "ratio": 0.3
+      },
+      {
+       "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -2 300 90' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(76 0)'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>patsch</text></g><g transform='translate(152 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g><g transform='translate(228 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g></svg>",
+       "ratio": 0.3
+      },
+      {
+       "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -2 300 90' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M22 6h14v26c0 5 4 6 10 8s10 4 10 10H22z'/><path d='M6 58h52M10 42l6 6M6 52h9'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>stampf</text></g><g transform='translate(76 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g><g transform='translate(152 0)'><path d='M22 6h14v26c0 5 4 6 10 8s10 4 10 10H22z'/><path d='M6 58h52M10 42l6 6M6 52h9'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>stampf</text></g><g transform='translate(228 0)'><path d='M20 52 12 34c-1-4 4-6 6-3l6 9V16c0-5 7-5 7 0v34M44 52l8-18c1-4-4-6-6-3l-6 9V16c0-5-7-5-7 0M20 8l-3-4M32 7V2M44 8l3-4'/><text x='32' y='80' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>klatsch</text></g></svg>",
+       "ratio": 0.3
+      }
+     ],
+     "bh": 30,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Male dein eigenes Muster.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 4,
+     "h": 42,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    },
+    {
+     "text": "So gleich ist mein Muster geblieben:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

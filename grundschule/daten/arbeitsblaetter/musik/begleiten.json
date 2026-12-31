@@ -21,7 +21,7 @@
      "typ": "text"
     },
     {
-     "anw": "Patsche den **Grundschlag** zum Lied. Male für jeden Schlag einen Punkt, auch bei der Pause.",
+     "anw": "Patsche den **Grundschlag** zum Lied. Male für jeden Schlag einen Punkt, auch beim langen Ton.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -50,7 +50,7 @@
        "schläfst",
        "du",
        "noch?",
-       "(Pause)"
+       "(lang)"
       ],
       [
        "[●]",

@@ -1,0 +1,608 @@
+{
+ "thema": "musik/orff",
+ "titel": "Fell, Holz oder Metall? Wer klingt da?",
+ "kurz": "Die Kinder fühlen, was schwingt, sortieren die Klasseninstrumente, spielen nach Materialgruppen zu „Summ, summ, summ“ und lösen ein Hörrätsel.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rhythmus- und Melodieinstrumente nach Fell, Holz und Metall unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-25",
+    "t": "Rhythmus- und Melodieinstrumente"
+   }
+  },
+  "kinderziel": "Heute höre und fühle ich, ob Fell, Holz oder Metall klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "nach dem schwingenden Material",
+     "inhalt": "die Instrumente in drei Reifen",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem deutlichen Beispiel im Reifen zum Vergleichen",
+     "erw": "mit der Schellentrommel zwischen zwei Reifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "ohne die Instrumente zu sehen",
+     "mass": "allein nach dem Gehör",
+     "inhalt": "jeden Klang Fell, Holz oder Metall",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine der drei Materialkarten",
+     "erw": "mit einem Satz dazu, woran es zu hören ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Spiel zum Lied „Summ, summ, summ“",
+     "mass": "genau auf das Zeichen der Leitung",
+     "inhalt": "mit der eigenen Materialgruppe",
+     "op": "einsetzen und aufhören"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Grundschlag zusammen mit der Lehrkraft",
+     "erw": "als Leitung mit den drei Materialkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Schellentrommel",
+     "mass": "mit den Wörtern „Fell“ und „Metall“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum sie zu zwei Gruppen passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Fell und auf die Schellen",
+     "erw": "mit einem eigenen Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fell, Holz, Metall im Sprechvers",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spricht langsam vor und macht dazu Körperklänge: „Fell und Holz und Metall, horch genau auf jeden Schall.“ Bei „Fell“ auf die Schenkel patschen, bei „Holz“ klatschen, bei „Metall“ schnipsen oder mit zwei Fingern tippen.\nLässt dreimal mitmachen, erst leise, dann lauter, dann wieder leise.\nHält nacheinander eine Handtrommel, Klanghölzer und eine Triangel hoch, spielt jedes einmal und fragt: „Was zittert hier?“\nLegt die drei Materialkarten dazu.",
+    "kinder": "Sprechen und patschen, klatschen, schnipsen mit.\nAntworten: „Die Haut von der Trommel“, „Das Holz“, „Das Metall“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Materialschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechvers"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommel, 1 Paar Klanghölzer, Triangel"
+     }
+    ],
+    "kommentar": "Der Vers verankert die drei Wörter mit Klang und Bewegung, bevor die Kinder sie zum Sortieren brauchen."
+   },
+   {
+    "phase": "Sortieren: Wohin gehört dein Instrument?",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt drei Reifen mit den Materialschildern in die Mitte, Fell und Metall nebeneinander.\nGibt jeder der sechs Vierergruppen zwei Instrumente: „Spielt leise, fühlt mit einem Finger, was zittert, und legt das Instrument in den Reifen.“\nReicht zum Schluss die Schellentrommel herum: „Klopft, dann schüttelt. Wohin damit?“\nWartet, bis ein Kind vorschlägt, die Reifen zu überlappen oder die Trommel dazwischen zu legen. Kommt kein Vorschlag, schiebt selbst die Reifen für Fell und Metall übereinander.\nFragt: „Warum?“",
+    "kinder": "Spielen nacheinander und berühren Fell, Holz oder Metall.\nLegen die Instrumente ab und sagen: „Die Triangel ist Metall.“\nStreiten freundlich um die Schellentrommel und schlagen „dazwischen“ vor: „Sie hat beides.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Materialschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Gymnastikreifen, 2 Triangeln, Becken, Glockenspiel, Metallophon, Xylofon, 2 Paar Klanghölzer, 4 Handtrommeln, dazu 1 Schellentrommel"
+     }
+    ],
+    "kommentar": "Sortieren verlangt für jedes Instrument eine Entscheidung. Die Schellentrommel bringt die Regel ins Wanken und fordert eine Begründung.",
+    "auftrag": [
+     "9 Minuten",
+     "Spiele, fühle und lege das Instrument in den richtigen Reifen.",
+     "In der Vierergruppe",
+     "Materialschilder und Finger zum Fühlen",
+     "Fertig, wenn alle Instrumente liegen.",
+     "Gemeinsame Probe an jedem Reifen",
+     "Drei sortierte Reifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Instrument spielen und in den Reifen legen, dabei das Material nennen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Schellentrommel prüfen und sagen, was bei welcher Spielweise klingt."
+     }
+    ]
+   },
+   {
+    "phase": "Material-Orchester zu „Summ, summ, summ“",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt die Instrumente nach Reifen auf drei Gruppen: Metall (Triangeln, Becken, Glockenspiel, Metallophon), Holz (Klanghölzer, Xylofon mit einem Stab), Fell (Handtrommeln). Holz und Fell bekommen dazu die übrigen Klanghölzer und Handtrommeln. Glockenspiel, Metallophon und Xylofon spielen nur den Stab c.\nSingt das Lied einmal (F-Dur, 4/4-Takt, gemäßigt) oder spielt es im Liederbuch ab.\nÜbt: Bei „Summ, summ, summ, Bienchen summ herum“ schlägt Metall auf die erste Zählzeit jedes Takts (2 Takte), bei „Ei, wir tun dir nichts zu Leide“ spielt Holz vier Schläge (1 Takt), bei „flieg nur aus in Wald und Heide“ spielt Fell vier Schläge (1 Takt), am Ende wieder Metall (2 Takte). Zählt vor jedem Durchgang „eins zwei drei vier“.\nWer kein Instrument hat, spielt mit seiner Gruppe auf dem Oberschenkel und bekommt beim nächsten Durchgang eines.\nZeigt jedes Mal das Materialschild als Einsatz und die flache Hand zum Aufhören. Gibt dann einem Kind die Schilder.",
+    "kinder": "Singen mit, wer mag.\nSpielen nur, wenn ihr Schild zu sehen ist, und halten sonst still.\nEin Kind leitet und zeigt die Schilder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Materialschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente aus den Reifen, 4 weitere Paar Klanghölzer, 2 weitere Handtrommeln"
+     }
+    ],
+    "kommentar": "Jedes Material bekommt eine eigene Liedzeile. So hören die Kinder die drei Klangfarben nacheinander und müssen aufeinander achten.",
+    "auftrag": [
+     "10 Minuten",
+     "Spiele nur, wenn dein Schild gezeigt wird.",
+     "In deiner Materialgruppe",
+     "Die Schilder und das Zählen der Lehrkraft",
+     "Fertig, wenn das Lied zweimal durch ist.",
+     "Die Gruppen hören einander zu",
+     "Begleitung zu „Summ, summ, summ“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Grundschlag zusammen mit der Lehrkraft spielen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit den Schildern leiten und die Einsätze zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Hörrätsel und Sicherung",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sammelt die Instrumente ein und verteilt das Blatt „Fell, Holz oder Metall?“.\nLässt Aufgabe 1 schreiben.\nStellt sich hinter ein Tuch und spielt für Aufgabe 2 je zweimal: 1 Triangel, 2 Xylofon, 3 Trommel, 4 Klanghölzer.\nLegt eine Schellentrommel für Aufgabe 3 bereit, leise ausprobieren am Pult.\nLässt die Blätter mit dem Partnerkind vergleichen und zeigt dann die Lösungen.",
+    "kinder": "Schreiben die Wörter in die Spalten.\nHören mit geschlossenen Augen und kreuzen an.\nSchnelle Kinder probieren die Schellentrommel aus und schreiben zwei Sätze.\nVergleichen mit dem Partnerkind und bessern aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Fell, Holz oder Metall?"
+     },
+     {
+      "typ": "frei",
+      "name": "Tuch, Triangel, Xylofon, Trommel, Klanghölzer, Schellentrommel"
+     }
+    ],
+    "kommentar": "Ohne Sicht zählt allein der Klang. Das Blatt hält fest, was die Kinder vorher sortiert und gespielt haben.",
+    "auftrag": [
+     "9 Minuten",
+     "Ordne die Wörter und kreuze nach dem Hören an.",
+     "Jedes Kind für sich",
+     "Materialschilder an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Vergleich mit dem Partnerkind und der Lösung",
+     "Blatt „Fell, Holz oder Metall?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 und 2, beim Hörrätsel darf man die Schilder anschauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3 an der Schellentrommel begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Woran hast du es gehört?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Spielt ein letztes Mal verdeckt ein Instrument und fragt: „Fell, Holz oder Metall? Woran hast du es gehört?“\nHält die Schellentrommel hoch: „Wer erklärt, warum sie zwischen zwei Reifen liegt?“\nLässt mit dem Daumen zeigen: „Ich höre die drei Materialien auseinander.“\nBeendet mit dem Sprechvers.",
+    "kinder": "Antworten zum Beispiel: „Das hat lange geklungen, ich glaube Metall.“\nErklären: „Sie hat ein Fell und kleine Metallscheiben.“\nZeigen den Daumen und sprechen den Vers.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, 1 Instrument, Schellentrommel"
+     }
+    ],
+    "kommentar": "Die Frage „woran“ lenkt vom Raten zum bewussten Hören. Der Vers schließt die Stunde dort, wo sie begonnen hat."
+   }
+  ],
+  "material": "3 Gymnastikreifen\n2 Triangeln, 1 Becken, 1 Glockenspiel, 1 Metallophon, 6 Paar Klanghölzer, 1 Xylofon, 6 Handtrommeln, 1 Schellentrommel\nJe Kind: Blatt „Fell, Holz oder Metall?“, Stift\n1 Tuch als Sichtschutz",
+  "notizen": "Plan B\n– Ohne Instrumente: Patschen steht für Fell, Klopfen auf den Holztisch für Holz, das Aneinanderschlagen zweier Löffel für Metall.\n– Kein Xylofon: Holz spielt nur mit Klanghölzern, das Hörrätsel nimmt einen Holzblock.\nErwartetes Ergebnis\n– Fell: Handtrommel. Holz: Klanghölzer, Xylofon. Metall: Triangel, Becken, Glockenspiel, Metallophon. Schellentrommel: Fell und Metall.\nSicherheit\n– Reifen flach in die Mitte legen, niemand steigt hinein.\nOrganisation\n– Stoppzeichen: flache Hand, alle Instrumente in den Schoß.\n– Leise spielen und niemandem ins Ohr schlagen.\n– Wer nicht singen möchte, spielt oder leitet.",
+  "sachanalyse": "Was schwingt?\n– Bei Trommel und Pauke schwingt ein Fell, bei Triangel, Becken, Metallophon und Glockenspiel Metall, bei Xylophon und Rassel Holz [[kintsch 12]]\n– Die Schwingung gelangt durch die Luft zum Ohr [[kintsch 13]]\nDie Instrumente\n– Die Stabspiele sind Xylophon, Metallophon und Glockenspiel [[mucorff]]\n– Die Handtrommel ist eine kleine Trommel, die mit der Hand geschlagen wird [[muchandt]]\n– In die flache Trommel des Tamburins sind Schellen eingelassen [[mucschtr]]\n– Klanghölzer aus Hartholz dienen als Rhythmusinstrument [[mucclav]]\nZwei Arten der Einteilung\n– Hornbostel und Sachs ordneten Instrumente 1914 danach, was den Ton hervorbringt [[muahs]]\n– Bei Idiophonen gibt das Material des Instruments selbst den Ton, etwa bei Becken und Triangel [[muahs]] [[muadidio]]\n– Bei Membranophonen entsteht der Ton durch eine straff gespannte Membran wie das Trommelfell [[muahs]] [[mucmembr]]\n– In der Schellentrommel kommen Trommelfell und Metallschellen zusammen [[mucschtr]]",
+  "lernvoraussetzungen": "Die Kinder können im Kreis leise ein Instrument ausprobieren und auf ein Handzeichen aufhören. Sie lesen kurze Sätze und schreiben Wörter ab.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter Fell, Holz und Metall mit Gegenständen verbinden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "warten, bis die eigene Gruppe an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit geschlossenen Augen genau zuhören",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Farbe oder die Form entscheidet über die Gruppe."
+    },
+    {
+     "t": "Ein Instrument gehört immer nur in eine Gruppe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Deutliches Vergleichsbeispiel im Reifen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Leitung und Begründung an der Schellentrommel für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Das ist Holz, weil …“ anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Instrumente vorab in drei Kisten mischen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Instrumente zusammenstellen und prüfen, ob alle klingen",
+    "tage": 2
+   },
+   {
+    "t": "Materialschilder drucken, Blatt kopieren, Reifen holen",
+    "tage": 1
+   },
+   {
+    "t": "„Summ, summ, summ“ im Liederbuch anhören und die Einsätze einmal selbst klopfen",
+    "tage": 1
+   },
+   {
+    "t": "Tuch oder Kartenständer als Sichtschutz bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Materialschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='24' rx='24' ry='10'/><path d='M8 24v16c0 6 11 10 24 10s24-4 24-10V24'/></svg>"
+     },
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46L50 10M14 54L56 18'/></svg>"
+     },
+     {
+      "v": "Metall",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8L8 52h40'/><path d='M32 8l24 44'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sprechvers",
+    "art": "text",
+    "text": "Fell und Holz und Metall,\nhorch genau auf jeden Schall.\n\n(Fell: patschen, Holz: klatschen, Metall: schnipsen oder mit zwei Fingern tippen)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klang in der Klasse suchen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Findet im Klassenzimmer je einen Gegenstand aus Holz und aus Metall. Klopft leise mit dem Fingerknöchel. Klingt er wie unsere Instrumente?“\nSammelt zwei Funde.",
+   "kinder": "Klopfen leise an Tisch, Heizung oder Dose und vergleichen: „Die Dose klingt heller als der Tisch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Gegenstände im Raum"
+    }
+   ],
+   "kommentar": "Die Unterscheidung nach Material wird auf Alltagsdinge übertragen. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Fell, Holz und Metall stehen für die drei Gruppen, nach denen Kinder das Klasseninstrumentarium zuerst ordnen können. Die Schellentrommel zeigt an einem einzigen Gegenstand, dass eine Ordnung nach Material Grenzen hat und man genauer fragen muss, was gerade schwingt.",
+   "gegenwart": "Trommeln, Triangeln und Klanghölzer begegnen den Kindern im Musikunterricht, Holz und Metall auch am Tisch, am Löffel und an der Dose. Jetzt lernen sie die Instrumente am echten Gegenstand und am Klang genauer kennen.",
+   "zukunft": "Wer nach dem schwingenden Teil fragt, kann später Orchesterinstrumente und Instrumente einer Band ordnen. Auch die Klangfarben für eine Klanggeschichte oder eine Begleitung werden so bewusst gewählt.",
+   "struktur": "Gefragt wird, welches Material schwingt und wie es klingt. Die Kinder beschreiben den Klang an den Klasseninstrumenten selbst. Die Spielweise entscheidet, welcher Teil schwingt. Deshalb gehört ein Instrument mit zwei schwingenden Teilen in zwei Gruppen.",
+   "zugang": "Die Kinder kommen über den Körper in den Vers, dann über Finger und Ohr in das Sortieren. Ein Sichtschutz macht am Ende neugierig, weil nur noch der Klang hilft. Die Frage nach der Schellentrommel stört die Ordnung und ruft nach Erklärung.",
+   "reduktion": "Die wissenschaftliche Einteilung in Idiophone und Membranophone bleibt ungenannt. Wie Fell, Holz und Metall klingen, wird nur an den Klasseninstrumenten verglichen und nicht als Regel formuliert. Stabspiele werden hier nur als Holz oder Metall gesehen, nicht nach Tonhöhe.",
+   "methodik": "Erst wird gefühlt und gehört, dann sortiert, dann gespielt und zuletzt geschrieben. Das Orchester zum Lied sorgt dafür, dass die Materialgruppen mehrfach hintereinander klingen. Das Sortieren im Kreis statt an Tischen lässt alle jede Entscheidung mitverfolgen.",
+   "diff": "Alle sortieren, spielen und lösen das Hörrätsel. Basis hat ein Vergleichsbeispiel im Reifen und die Schilder vor Augen. Erweitert prüft die Schellentrommel, begründet schriftlich und leitet das Orchester. Die Lehrkraft entscheidet beim Sortieren, wer sicher genug für die Leitung ist.",
+   "schwierig": "Kinder sortieren nach Farbe oder Aussehen, etwa nach dem Holzgriff eines Schlägels: fragen, was beim Spielen zittert. Alle spielen gleichzeitig: Stoppzeichen und erst nach Stille weiter. Die Glockenspielstäbe werden für Holz gehalten: mit dem Fingernagel berühren lassen und vergleichen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Vierergruppe nach dem schwingenden Material die Instrumente in drei Reifen einordnen.",
+   "Die Schülerinnen und Schüler können ohne die Instrumente zu sehen allein nach dem Gehör jeden Klang Fell, Holz oder Metall zuordnen.",
+   "Die Schülerinnen und Schüler können im Spiel zum Lied „Summ, summ, summ“ genau auf das Zeichen der Leitung mit der eigenen Materialgruppe einsetzen und aufhören.",
+   "Die Schülerinnen und Schüler können an der Schellentrommel mit den Wörtern „Fell“ und „Metall“ begründen, warum sie zu zwei Gruppen passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fell, Holz oder Metall?",
+   "kurz": "Lehrkraft spielt verdeckt: 1 Triangel, 2 Xylofon, 3 Trommel, 4 Klanghölzer. Die Kinder ordnen nach Material.",
+   "s": {
+    "titel": "Fell, Holz oder Metall?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Instrumente und eine Schellentrommel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Was schwingt: Fell, Holz oder Metall? Schreibe jedes Wort in eine Spalte.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "text": "**Triangel · Xylofon · Trommel · Becken · Klanghölzer · Glockenspiel**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Fell",
+       "Holz",
+       "Metall"
+      ],
+      [
+       "Handtrommel",
+       "[Xylofon]",
+       "[Triangel]"
+      ],
+      [
+       "[Trommel]",
+       "[Klanghölzer]",
+       "[Becken]"
+      ],
+      [
+       "",
+       "",
+       "[Glockenspiel]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Du siehst die Instrumente nicht. Höre und kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Klang",
+       "Fell",
+       "Holz",
+       "Metall"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "[X]"
+      ],
+      [
+       "2",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "3",
+       "[X]",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "[X]",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Klopfe auf die Schellentrommel. Dann schüttle sie. Warum passt sie in zwei Spalten?",
+     "loesung": "Sie hat ein Fell und Schellen aus Metall. Beim Klopfen schwingt das Fell. Beim Schütteln klingen die Schellen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/orff#k2"
+  }
+ ]
+}

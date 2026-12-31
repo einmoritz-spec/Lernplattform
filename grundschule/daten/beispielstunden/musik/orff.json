@@ -1,0 +1,548 @@
+{
+ "thema": "musik/orff",
+ "titel": "Pling oder klack? Lange und kurze Klänge",
+ "kurz": "Die Kinder lauschen dem Becken, bewegen sich zu langen und kurzen Klängen, dämpfen die Triangel und schreiben Klänge als Punkt und Strich auf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Grafische Zeichen für lange und kurze Klänge in Klänge umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "grafische Notationen in Klänge umsetzen,"
+   }
+  },
+  "kinderziel": "Heute höre ich, ob ein Klang lang oder kurz ist, und male und spiele ihn.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Becken, Triangel, Klanghölzern und Handtrommel",
+     "mass": "durch Bewegen passend zur Klangdauer",
+     "inhalt": "lange und kurze Klänge",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei deutlich verschiedenen Klängen (Becken und Klanghölzer)",
+     "erw": "mit allen vier Klängen und geschlossenen Augen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Triangel",
+     "mass": "durch gezieltes Festhalten",
+     "inhalt": "aus einem langen Klang einen kurzen Klang",
+     "op": "machen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Hilfe eines Partnerkinds, das zufasst",
+     "erw": "im Wechsel von lang und kurz nach Ansage eines Partnerkinds"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören",
+     "mass": "mit einem Punkt oder einem Strich",
+     "inhalt": "die Länge eines Klangs",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten „lang“ und „kurz“ zum Vergleichen",
+     "erw": "mit einer eigenen Reihe aus drei Zeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Musizieren in der Gruppe",
+     "mass": "auf das Zeichen der Leitung genau",
+     "inhalt": "das Instrument",
+     "op": "spielen und wieder ruhig halten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Instrument, das ruhig liegt, bis die Hand zeigt",
+     "erw": "als Leitung, die mit der Hand Anfang und Ende zeigt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt im Beutel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt einen Stoffbeutel mit einem kleinen Becken in den Kreis: „Nur kurz fühlen, nicht schauen. Sag ein Wort.“ Der Beutel wandert zügig einmal herum.\nHolt das Becken heraus, hält es am Riemen und schlägt es mit dem Filzschlägel sanft am Rand an.\nSagt: „Gib das Becken erst weiter, wenn du nichts mehr hörst. Alle anderen heben leise die Hand, wenn es still ist.“\nMacht es vor. Dann halten vier Kinder nacheinander das Becken am Riemen, für jedes schlägt sie neu an.\nFragt: „War der Klang lang oder kurz? Woran hast du das gehört?“\nZeigt das Stoppzeichen: flache Hand hoch.",
+    "kinder": "Ertasten: „rund“, „hart“, „kalt“.\nLauschen mit geschlossenen Augen und heben die Hand, wenn nichts mehr klingt. Vier Kinder geben das Becken erst dann weiter.\nAntworten: „Lang. Es hat noch lange gesummt.“\nProbieren das Stoppzeichen: alle sind sofort still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 kleines Becken am Riemen im Stoffbeutel, 1 Filzschlägel"
+     }
+    ],
+    "kommentar": "Das Weitergeben und die stillen Handzeichen verlangen Lauschen bis zum Ende. Nur vier Kinder halten das Becken, damit niemand lange wartet."
+   },
+   {
+    "phase": "Hören mit den Füßen: lang und kurz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Langer Klang: Ihr schleicht, solange ihr ihn hört. Ist er weg, steht ihr still. Kurzer Klang: ein kleiner Hüpfer.“\nSpielt nacheinander Becken, Klanghölzer, Triangel, Handtrommel, dann in neuer Reihenfolge: Klanghölzer, Klanghölzer, Becken, Handtrommel, Triangel.\nWartet nach jedem Klang, bis er verklungen ist.\nHeftet die Bildkarten an die Tafel: Strich „lang“, Punkt „kurz“, und spielt zweimal, während ein Kind auf die Karte zeigt.",
+    "kinder": "Schleichen beim Becken und bei der Triangel, hüpfen bei Klanghölzern und Trommel.\nBleiben stehen, wenn nichts mehr zu hören ist.\nZeigen auf den Strich oder den Punkt und sprechen dazu „laaang“ oder „kurz“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Becken, Triangel, 1 Paar Klanghölzer, Handtrommel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten lang und kurz"
+     }
+    ],
+    "kommentar": "Der ganze Körper misst die Dauer mit. Erst nach dem Bewegen kommen Strich und Punkt als Zeichen dazu."
+   },
+   {
+    "phase": "Forschen: Kann die Triangel auch kurz?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt je Gruppe eine Triangel, ein Paar Klanghölzer und eine Handtrommel; alles liegt still auf dem Tisch.\nMacht die Haltung vor: Triangel an der Schnur, sanft aus dem Handgelenk.\nFragt: „Die Triangel klingt lang. Wie wird ihr Klang kurz? Probiert es aus.“\nSagt: „Drei Kinder haben ein Instrument. Das vierte Kind ist Partner und fasst zu, wenn die Triangel kurz klingen soll.“\nGibt alle zwei Minuten das Zeichen: Jedes Instrument wandert ein Kind weiter.\nLässt am Ende zwei Kinder ihre Lösung zeigen: „Was macht deine Hand?“",
+    "kinder": "Spielen reihum, immer nur ein Instrument zur Zeit.\nHalten die Triangel an der Schnur, schlagen an und fassen dann den Stahlstab an.\nSagen: „Wenn ich anfasse, ist Ruhe.“\nProbieren, ob auch die Klanghölzer lang klingen können.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Triangel, 1 Paar Klanghölzer, 1 Handtrommel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärkeampel"
+     }
+    ],
+    "kommentar": "Die Kinder finden das Dämpfen selbst und spüren dabei das Zittern. Reihum zu spielen hält die Lautstärke klein.",
+    "auftrag": [
+     "10 Minuten",
+     "Mache den Triangelklang lang und dann kurz.",
+     "In der Vierergruppe, reihum",
+     "Vormachen der Lehrkraft, Partnerkind darf zufassen",
+     "Fertig, wenn jedes Kind beides gespielt hat.",
+     "Zwei Kinder zeigen es im Kreis",
+     "Versuch „lang und kurz“ an der Triangel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind schlägt an, das Partnerkind fasst auf ein Nicken hin den Stab an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Allein anschlagen und festhalten, dann nach Ansage „lang“ oder „kurz“ wechseln."
+     }
+    ]
+   },
+   {
+    "phase": "Aufschreiben: Punkt oder Strich",
+    "min": 11,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt die Instrumente wegräumen und verteilt das Blatt „Lang oder kurz?“.\nLiest jeden Auftrag vor und spielt zu Aufgabe 1: 1 Triangel, 2 Klanghölzer, 3 Becken (frei hängend), 4 Handtrommel. Jeden Klang zweimal.\nSpielt zu Aufgabe 2 nacheinander: Klanghölzer, Klanghölzer, Triangel, Handtrommel.\nLässt bei Aufgabe 3 eine eigene Reihe malen und in der Ecke leise auf zwei bereitgelegten Triangeln spielen.\nZeigt die Lösung an der Tafel.",
+    "kinder": "Hören, sagen leise „lang“ oder „kurz“ und malen Strich oder Punkt.\nMalen die vier Zeichen nacheinander.\nMalen eine eigene Reihe und spielen sie, kurz mit Festhalten.\nVergleichen und bessern aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Lang oder kurz?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten lang und kurz"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Triangel, Klanghölzer, Becken, Handtrommel"
+     }
+    ],
+    "kommentar": "Geschrieben wird erst, was schon gehört und bewegt wurde. Punkt und Strich brauchen keine Schrift und lassen sich sofort zurück in Klang verwandeln.",
+    "auftrag": [
+     "9 Minuten",
+     "Höre und male Punkt oder Strich.",
+     "Jedes Kind für sich",
+     "Bildkarten an der Tafel, zweites Vorspielen",
+     "Fertig, wenn Aufgabe 1 und 2 gefüllt sind.",
+     "Vergleich mit der Tafel",
+     "Blatt „Lang oder kurz?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit den Bildkarten neben dem Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 2 und 3: vier Klänge merken und eine eigene Reihe spielen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Punkt-Strich-Musik",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Malt an die Tafel: Strich, Punkt, Punkt, Strich.\nTeilt den Kreis: Sechs Triangeln und das Becken spielen die Striche, sechs Paar Klanghölzer und sechs Handtrommeln die Punkte. Wer kein Instrument hat, klopft die Punkte leise auf den Oberschenkel und tauscht beim zweiten Durchgang.\nZeigt mit dem Finger auf jedes Zeichen und wartet, bis der Strich verklungen ist. Am Ende flache Hand.\nLässt ein Kind erklären: „Wie machst du einen langen Klang kurz?“\nDaumenprobe: „Ich höre, ob ein Klang lang oder kurz ist.“",
+    "kinder": "Spielen, wenn der Finger auf ihr Zeichen zeigt, und hören dann auf.\nEin Kind darf zeigen und leiten.\nSagen: „Ich halte das Instrument fest.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Triangeln, Becken, 6 Paar Klanghölzer, 6 Handtrommeln"
+     }
+    ],
+    "kommentar": "Aus den gemalten Zeichen wird wieder Musik. Damit prüfen die Kinder selbst, ob ihre Zeichen das Gehörte festhalten."
+   }
+  ],
+  "material": "1 kleines Becken am Riemen mit Filzschlägel, 1 Stoffbeutel\nJe Gruppe (6 Gruppen): 1 Triangel, 1 Paar Klanghölzer, 1 Handtrommel\nJe Kind: Blatt „Lang oder kurz?“, Buntstift\nTafel und Magnete",
+  "notizen": "Plan B\n– Ohne Instrumente: langer Klang ist ein gesummtes „mmm“, kurzer Klang ein Klatscher oder ein Klopfen auf den Tisch.\n– Zu wenige Triangeln: eine Gruppe forscht, die anderen summen und stoppen auf Handzeichen.\nErwartetes Ergebnis\n– Becken und Triangel lang, Klanghölzer und Handtrommel kurz. Festhalten macht den Triangelklang kurz.\nSicherheit\n– Schlägel und Klanghölzer bleiben unterhalb des Gesichts.\nOrganisation\n– Stoppzeichen: flache Hand hoch, alle legen das Instrument ab.\n– Leise spielen, kein Instrument dicht am Ohr eines anderen Kindes.\n– Zum Aufräumen holt ein Kind nach dem anderen ein Instrument, ohne dass es klingt.",
+  "sachanalyse": "Wie ein Klang entsteht und endet\n– Klänge und Geräusche entstehen durch schnelles Hin- und Herschwingen [[kintsch 12]]\n– Wird eine Triangel oder ein Trommelfell festgehalten und kann nicht mehr schwingen, ist nichts mehr zu hören [[kintsch 11]]\n– Ein leiser werdender Ton wird dadurch nicht tiefer [[kintsch 12]]\nDie Klangerzeuger der Stunde\n– Die Triangel ist ein zum Dreieck gebogener Stahlstab an einer Schnur und klingt hell [[muatria]]\n– Klanghölzer sind Stäbchen aus Hartholz für den Rhythmus [[mucclav]]\n– Das Becken ist ein Schlaginstrument aus zwei tellerförmigen Metallscheiben [[mucbeck]]\n– Ein einzelnes Becken hängt am Riemen und wird mit einem Filzschlägel am Rand angeschlagen (Stingl 1960) [[mucsting 178–182]]\n– Die Triangel wird sanft aus dem Handgelenk angeschlagen, der Metallstab federt sofort zurück (Stingl 1960) [[mucsting 178–182]]\nKlänge aufschreiben und erkunden\n– Ohne Noten lässt sich ein Klang festhalten, indem Kinder ein eigenes Klangzeichen auf eine Karte malen [[muaschil 51]]\n– Die meisten Instrumente klingen auf mehrere Arten, darum lohnt das Erkunden vor dem gemeinsamen Spiel [[mucschsw 221]]",
+  "lernvoraussetzungen": "Die Kinder können im Kreis sitzen, zuhören und auf ein Handzeichen achten. Lesen ist nicht nötig, die Aufträge werden vorgelesen. Einen Punkt und einen Strich können sie malen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein vereinbartes Handzeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "die Wörter lang und kurz für Zeit verstehen, nicht nur für Größe",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einen Gegenstand vorsichtig halten und weitergeben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lang und kurz wird mit der Größe des Instruments verwechselt."
+    },
+    {
+     "t": "Ein leiser Klang wird für kurz gehalten, obwohl er noch nachklingt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Partnerkind hilft beim Festhalten der Triangel",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Zeichenreihe und Leitung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„lang“ und „kurz“ gedehnt und knapp sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Instrumente vorab in Gruppenkisten legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Becken mit Riemen, Stoffbeutel und Filzschlägel bereitlegen und den Anschlag ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe eine Kiste mit Triangel, Klanghölzern und Handtrommel packen",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Lang oder kurz?“ kopieren und Zeichenkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten lang und kurz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "lang",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 32h48' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "kurz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='9' fill='black'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klangdiktat zu zweit",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind klopft oder summt leise: lang oder kurz. Das andere malt mit dem Finger Strich oder Punkt auf den Tisch. Dann tauschen.“\nSteigert auf zwei Klänge nacheinander.",
+   "kinder": "Summen lang oder klopfen kurz.\nMalen mit dem Finger und lassen nachprüfen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "nur Stimme und Tischplatte"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die beiden Zeichen ohne Instrumente an und wechseln zwischen Spielen und Hören. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Die Klangdauer ist eine der ersten Eigenschaften, an denen Kinder Klänge vergleichen können. Becken und Klanghölzer stehen dabei für alle Instrumente, die nachklingen oder sofort verstummen. An der Triangel lässt sich zeigen, dass die spielende Person die Dauer selbst beeinflusst.",
+   "gegenwart": "Die Kinder können lange und kurze Klänge aus ihrem Alltag sammeln, zum Beispiel Pausenklingel, Klopfen an der Tür und Kirchenglocke. Der Beutel mit dem Becken lenkt die Aufmerksamkeit darauf, wann ein Klang wirklich zu Ende ist.",
+   "zukunft": "Aus Strich und Punkt werden später Notenwerte und Pausen. Wer früh hört, wie lange ein Ton dauert, kann beim gemeinsamen Spiel auf andere achten und gemeinsam aufhören. Auch das Dämpfen wird in höheren Klassen wieder gebraucht.",
+   "struktur": "Ein Klang beginnt mit dem Anschlag und dauert, solange etwas schwingt. Festhalten beendet die Schwingung und damit den Klang. Zeichen halten die Dauer fest: Der Strich steht für Weiterklingen, der Punkt für sofortiges Ende.",
+   "zugang": "Der Weg führt vom Ertasten über das Lauschen zum Bewegen und erst dann zum Zeichen. Die Frage, wann man das Becken weitergeben darf, macht das Zuhören nötig. Jedes Kind kann ohne Fachwörter und ohne Lesen mitmachen.",
+   "reduktion": "Verglichen wird nur lang und kurz, die Tonhöhe und die Lautstärke bleiben außen vor. Die Zeichen sind grob und messen keine Sekunden. Von Schwingung wird nur gesprochen, wenn die Kinder das Zittern selbst spüren.",
+   "methodik": "Das Bewegen steht vor dem Malen, damit die Kinder die ganze Dauer eines Klangs mitmachen, bevor sie ein Zeichen wählen. Die Gruppen erhalten nur drei Instrumente, damit das Zuhören möglich bleibt. Gemalt wird einzeln, gespielt wird zum Schluss gemeinsam nach den Zeichen an der Tafel.",
+   "diff": "Alle lauschen, bewegen sich und malen Zeichen. Basis arbeitet mit zwei deutlich verschiedenen Klängen, den Bildkarten und einem helfenden Partnerkind. Erweitert malt eine eigene Reihe, spielt sie auf der Triangel und darf die Schlussmusik leiten. Entschieden wird beim Forschen: Wer das Dämpfen sofort findet, bekommt die Ansage-Aufgabe.",
+   "schwierig": "Kinder hüpfen beim Becken mit, weil der Anschlag kurz ist: noch einmal gemeinsam bis zum Verklingen lauschen. Die Trommel wird sehr fest geschlagen: Ampel zeigen und mit den Fingern spielen lassen. Kinder fassen die Triangel an der falschen Stelle: Schnur und Stab einmal zeigen und benennen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Becken, Triangel, Klanghölzern und Handtrommel durch Bewegen passend zur Klangdauer lange und kurze Klänge unterscheiden.",
+   "Die Schülerinnen und Schüler können an der Triangel durch gezieltes Festhalten aus einem langen Klang einen kurzen Klang machen.",
+   "Die Schülerinnen und Schüler können beim Hören mit einem Punkt oder einem Strich die Länge eines Klangs aufschreiben.",
+   "Die Schülerinnen und Schüler können beim Musizieren in der Gruppe auf das Zeichen der Leitung genau das Instrument spielen und wieder ruhig halten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lang oder kurz?",
+   "kurz": "Lehrkraft spielt Triangel, Klanghölzer, Becken (frei hängend), Trommel. Dann: Klanghölzer, Klanghölzer, Triangel, Trommel.",
+   "s": {
+    "titel": "Lang oder kurz?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Triangel, Klanghölzer, Becken, Trommel, Buntstift.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzEwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzYwJyB5PSc0JyB3aWR0aD0nMzUwJyBoZWlnaHQ9JzkyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nMTMwJyBjeT0nNTAnIHI9JzE2JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9JzE5MCcgeT0nNjQnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPmt1cno8L3RleHQ+PHJlY3QgeD0nNDkwJyB5PSc0JyB3aWR0aD0nMzUwJyBoZWlnaHQ9JzkyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PGxpbmUgeDE9JzUyMCcgeTE9JzUwJyB4Mj0nNjYwJyB5Mj0nNTAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMTMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzcwMCcgeT0nNjQnIGZvbnQtc2l6ZT0nNDInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPmxhbmc8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1111,
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Höre jeden Klang. Male Punkt oder Strich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTc4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjInIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4xPC90ZXh0PjxyZWN0IHg9JzIyOScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScxNzAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PScyNDcnIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4yPC90ZXh0PjxyZWN0IHg9JzQ1NCcgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScxNzAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc0NzInIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4zPC90ZXh0PjxyZWN0IHg9JzY3OScgeT0nNCcgd2lkdGg9JzIxMCcgaGVpZ2h0PScxNzAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyLjUnLz48dGV4dCB4PSc2OTcnIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz40PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1978,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTc4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nMjInIHk9JzQyJyBmb250LXNpemU9JzM0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJz4xPC90ZXh0PjxsaW5lIHgxPSc0NCcgeTE9JzEwNCcgeDI9JzE3NCcgeTI9JzEwNCcgc3Ryb2tlPSdyZ2IoMjAwLDQwLDQwKScgc3Ryb2tlLXdpZHRoPScxMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHJlY3QgeD0nMjI5JyB5PSc0JyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzE3MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzIuNScvPjx0ZXh0IHg9JzI0NycgeT0nNDInIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snPjI8L3RleHQ+PGNpcmNsZSBjeD0nMzM0JyBjeT0nMTA0JyByPScxNicgZmlsbD0ncmdiKDIwMCw0MCw0MCknLz48cmVjdCB4PSc0NTQnIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNDcyJyB5PSc0MicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+MzwvdGV4dD48bGluZSB4MT0nNDk0JyB5MT0nMTA0JyB4Mj0nNjI0JyB5Mj0nMTA0JyBzdHJva2U9J3JnYigyMDAsNDAsNDApJyBzdHJva2Utd2lkdGg9JzEzJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTAnIGhlaWdodD0nMTcwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PHRleHQgeD0nNjk3JyB5PSc0MicgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+NDwvdGV4dD48Y2lyY2xlIGN4PSc3ODQnIGN5PScxMDQnIHI9JzE2JyBmaWxsPSdyZ2IoMjAwLDQwLDQwKScvPjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "Höre vier Klänge nacheinander. Male sie.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTUwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMTQyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PC9zdmc+",
+     "ratio": 0.1667,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTUwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMTQyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PGNpcmNsZSBjeD0nMTI1JyBjeT0nNzUuMCcgcj0nMTYnIGZpbGw9J3JnYigyMDAsNDAsNDApJy8+PGNpcmNsZSBjeD0nMzQwJyBjeT0nNzUuMCcgcj0nMTYnIGZpbGw9J3JnYigyMDAsNDAsNDApJy8+PGxpbmUgeDE9JzQ5NScgeTE9Jzc1LjAnIHgyPSc2MjAnIHkyPSc3NS4wJyBzdHJva2U9J3JnYigyMDAsNDAsNDApJyBzdHJva2Utd2lkdGg9JzEzJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc3NzAnIGN5PSc3NS4wJyByPScxNicgZmlsbD0ncmdiKDIwMCw0MCw0MCknLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Male eine Reihe. Spiele sie nur auf der Triangel.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTgwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE4MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMTcyJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMi41Jy8+PC9zdmc+",
+     "ratio": 0.2,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: Strich, Punkt, Strich. Beim Punkt halte ich die Triangel gleich fest.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "text": "Wie wird ein Triangelklang kurz? Zeig es.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ],
+   "von": "ab:musik/orff#k1"
+  }
+ ]
+}

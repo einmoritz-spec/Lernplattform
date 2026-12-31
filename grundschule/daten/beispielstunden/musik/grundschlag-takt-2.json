@@ -1,0 +1,462 @@
+{
+ "thema": "musik/grundschlag-takt",
+ "titel": "Zweier oder Dreier? Wir stampfen die starke Eins",
+ "kurz": "Die Kinder hören Trommelmuster, markieren die Eins zu zwei Liedern mit den Fersen und erfinden in Gruppen eine eigene Taktbewegung mit Punktkarten.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zweier- und Dreiertakt in Bewegung spüren und mit starker Eins gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-23",
+    "t": "Grundschlag, Betonung, Grundton"
+   }
+  },
+  "kinderziel": "Heute spüre ich, ob die Musik in Zweiern oder in Dreiern geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Trommelmustern mit geschlossenen Augen",
+     "mass": "durch Mitzählen",
+     "inhalt": "Zweier- und Dreiergruppen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fingern zum Mitzählen",
+     "erw": "und dabei sagen, woran sie die Eins gehört haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu „Hänsel und Gretel“ und „Kuckuck, Kuckuck“",
+     "mass": "mit den Fersen",
+     "inhalt": "die starke Eins",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "im Sitzen mit einem Patschen auf die Eins",
+     "erw": "ohne Vorzählen und mit leisen weiteren Schlägen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit einer großen Bewegung auf der Eins",
+     "inhalt": "eine eigene Taktbewegung",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei bekannten Körperklängen",
+     "erw": "mit drei verschiedenen Körperklängen oder Bewegungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorführen der anderen Gruppen",
+     "mass": "mit Zahlen und einem Grund",
+     "inhalt": "die Taktart",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen von zwei oder drei Fingern",
+     "erw": "mit den Wörtern „Zweiertakt“ oder „Dreiertakt“ und dem Hinweis auf die Eins"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was trommelt da?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt nur: „Augen zu. Zählt still mit.“\nSpielt auf der Handtrommel acht Mal hintereinander „BUM tack“, die BUM laut, etwa im Gehtempo. Dann acht Mal „BUM tack tack“.\nLässt mit den Fingern zeigen, wie viele Schläge immer zusammengehören.\nWiederholt gemischt und verdeckt die Trommel. Fragt: „Woran habt ihr gehört, wo eine neue Gruppe beginnt?“",
+    "kinder": "Schließen die Augen, hören und zählen leise.\nZeigen zwei oder drei Finger.\nAntworten: „Der laute Schlag kommt immer wieder.“ oder „Nach jedem BUM fängt es neu an.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel, Tuch zum Verdecken"
+     }
+    ],
+    "kommentar": "Die Frage lenkt das Hören auf die Wiederkehr des lauten Schlags. Die Fingerprobe zeigt sofort, wer schon Gruppen hört."
+   },
+   {
+    "phase": "Die Eins mit den Füßen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt sich auf die Zehenspitzen und lässt sich auf jede Eins auf die ganze Sohle fallen: „So klingt die starke Eins.“\nSingt „Hänsel und Gretel“ (Zweiertakt) und macht vor: Ferse auf „Hän“, auf „Gre“, auf „irr“ und auf „Wald“, dazwischen leise klatschen.\nSingt dann „Kuckuck, Kuckuck“ (Dreiertakt): Fersen fallen auf „Ku“, danach zweimal leise klatschen.\nZählt vor jedem Lied laut „eins, zwei“ oder „eins, zwei, drei“.\nSagt: „Die Gruppen heißen Takte. Zwei Schläge: Zweiertakt. Drei Schläge: Dreiertakt. Die Eins ist stark.“",
+    "kinder": "Stehen auf den Zehen und lassen sich auf jeder Eins fallen.\nSingen und klatschen die leisen Schläge.\nZählen mit: „eins, zwei“ und „eins, zwei, drei“.\nWiederholen: „Zweiertakt“, „Dreiertakt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Hänsel und Gretel“ (#/musik/lieder/haensel-und-gretel)"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Kuckuck, Kuckuck“ (#/musik/lieder/kuckuck-kuckuck-rufts)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lied- und Zählhilfe für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das Fallenlassen auf die Sohle macht das Gewicht der Eins körperlich. Erst nach beiden Liedern bekommen die Gruppen ihren Namen."
+   },
+   {
+    "phase": "Unsere Taktbewegung",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein, je drei mit Zweier- und drei mit Dreierkarte.\nZeigt das Beispiel: „Eins stampfen, zwei klatschen“ als Zweier, „eins stampfen, zwei klatschen, drei klatschen“ als Dreier, vier Mal ohne Pause.\nSagt: „Erfindet eure eigene Bewegung. Die Eins ist groß und stark, die anderen sind klein. Legt sie mit den Punktkarten.“\nVerabredet das Stopp-Zeichen: ein Schlag auf die Triangel und Hand oben.\nGeht herum, zählt mit und fragt: „Wo ist eure Eins?“",
+    "kinder": "Ziehen eine Gruppenkarte und wählen Bewegungen.\nLegen große und kleine Punktkarten in eine Reihe, zum Beispiel groß, klein, klein, groß, klein, klein.\nÜben vier Takte hintereinander und zählen laut.\nBleiben beim Stopp-Zeichen still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gruppenkarten Zweier und Dreier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Punktkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bewegungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Triangel"
+     }
+    ],
+    "kommentar": "Jede Gruppe muss entscheiden, wo die Eins steht und wie sie sich von den anderen Schlägen abhebt. Die Punktreihe hält die Entscheidung sichtbar, ohne Notenschrift.",
+    "auftrag": [
+     "13 Minuten",
+     "Erfindet eine Taktbewegung für vier Takte und legt sie mit Punktkarten.",
+     "In der Vierergruppe",
+     "Bewegungskarten, Punktkarten, Zählen der Lehrkraft",
+     "Fertig, wenn ihr vier Takte ohne Stocken schafft.",
+     "Eine Gruppe zählt für die andere mit",
+     "Gruppenkarte, Punktkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zwei Bewegungskarten und wiederholt sie, die Eins stampft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt drei verschiedene Bewegungen, die Eins groß, die anderen leise, und erfindet zwei verschiedene Takte, die sich abwechseln."
+     }
+    ]
+   },
+   {
+    "phase": "Vorführen und erraten",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe vier Takte vorführen, ohne laut zu zählen. Vor dem Start hebt die Gruppe die Hände als Zeichen.\nSagt den anderen: „Zählt still. Zweier oder Dreier?“\nFragt: „Woran habt ihr es gemerkt?“\nBei Uneinigkeit spielt die Gruppe noch einmal und die Lehrkraft zählt mit.",
+    "kinder": "Führen vor, die anderen zählen still.\nZeigen zwei oder drei Finger und begründen: „Immer nach drei kommt das große Stampfen.“\nApplaudieren leise.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Punktreihen der Gruppen auf dem Boden"
+     }
+    ],
+    "kommentar": "Die Zuhörenden müssen die Eins selbst finden. So wird aus der Vorführung eine Höraufgabe für alle."
+   },
+   {
+    "phase": "Reflexion: Zwei oder drei?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Singt „Grün, grün, grün“ und klopft auf jede Eins laut. Fragt: „Zweier oder Dreier?“ (Zweier)\nZeigt auf zwei Punktreihen am Boden: „Was sieht man hier, was haben wir gehört?“\nSagt den Satz zum Nachsprechen: „Die Eins ist stark, sie beginnt den Takt.“\nDaumenprobe: „Ich spüre, ob es ein Zweier oder ein Dreier ist.“",
+    "kinder": "Singen mit und zählen leise.\nAntworten: „Zweiertakt, weil nach zwei Schlägen wieder ein starker kommt.“\nSprechen den Satz nach.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Grün, grün, grün“ (#/musik/lieder/gruen-gruen-gruen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Punktreihen der Gruppen"
+     }
+    ],
+    "kommentar": "Ein neues Lied zeigt, ob die Kinder das Hören übertragen. Der gemeinsame Satz sichert den Kern für alle."
+   }
+  ],
+  "material": "1 Handtrommel, 1 Triangel, 1 Tuch\nJe Gruppe (6 Gruppen): Kartensatz Punktkarten, 1 Gruppenkarte, 1 Satz Bewegungskarten\nAbspielgerät für das Liederbuch der App\nFreie Fläche oder Flur, damit sechs Gruppen nebeneinander üben können",
+  "notizen": "Plan B\n– Ohne Trommel und Triangel: mit der Hand auf den Tisch schlagen, Stopp mit Klatschrhythmus „ta ta“.\n– Zu laut beim Erfinden: Gruppen üben nur im Sitzen, mit Patschen statt Stampfen.\n– Zeit knapp: nur drei Gruppen vorführen, die anderen legen ihre Punktreihe aus.\nErwartete Ergebnisse\n– „Hänsel und Gretel“ und „Grün, grün, grün“ sind Zweier, „Kuckuck, Kuckuck“ ist ein Dreier.\n– Gruppenreihen: groß, klein oder groß, klein, klein.\nOrganisation und Sicherheit\n– Stopp-Zeichen: Triangel und Hand oben. Beim Fallenlassen auf die Sohle locker bleiben, nicht springen.\n– Wer nicht vorführen will, zählt für seine Gruppe.",
+  "sachanalyse": "Betonung\n– Menschen hören manche Schläge als gewichtiger, selbst gleiche Metronomklicks lassen sich als „stark, schwach“ hören [[mucfitch]]\n– Die Eins wirkt schwerer als die übrigen Zählzeiten [[mucomts]]\n– In der Zweiergruppe ist der erste Schlag stark, der zweite schwächer; in der Dreiergruppe folgen auf die Eins zwei schwache [[mucharl]]\nTakte und Taktarten\n– Takt ist die durch Taktstriche begrenzte kleinste Einheit eines Stücks und gliedert es [[muctakt]]\n– Im 2/4-Takt stehen zwei Viertel in einem Takt [[muczwei]]\n– Im 3/4-Takt stehen drei Viertel in einem Takt [[mucdrei]]\n– Der Dreiertakt gilt als ungerader Takt [[mucdreier]]\n– Schon Neugeborene reagieren auf das Ausbleiben des erwarteten Schlags auf der Eins; die Forschenden sehen darin eine starke Stütze für angeborene Pulswahrnehmung [[mucwink]]",
+  "lernvoraussetzungen": "Die Kinder können einen gleichmäßigen Schlag klatschen oder gehen. Sie zählen sicher bis vier und arbeiten in Vierergruppen nach einem klaren Auftrag. Noten sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen gleichmäßigen Schlag halten",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge ausprobieren und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "still zählen, während andere vorführen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der lauteste Schlag kommt irgendwann, nicht immer an derselben Stelle."
+    },
+    {
+     "t": "Zählen beginnt beim ersten Ton, auch wenn dieser leise ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Bewegungskarten und Mitzählen der Lehrkraft",
+     "art": "diff"
+    },
+    {
+     "t": "Drei verschiedene Bewegungen und Begründung beim Erraten",
+     "art": "diff"
+    },
+    {
+     "t": "Die Sätze „Die Eins ist stark“ und „Immer nach drei beginnt es neu“ als Hilfe anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorher einteilen und Plätze mit Abstand festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Trommelmuster „BUM tack“ und „BUM tack tack“ im Gehtempo üben",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, je Gruppe einen Satz Punktkarten in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Die drei Lieder in der App einmal mitklopfen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gruppenkarten Zweier und Dreier",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Zweiertakt: 2 Schläge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' fill='black'><circle cx='32' cy='32' r='28'/><circle cx='82' cy='32' r='12'/></svg>"
+     },
+     {
+      "v": "Dreiertakt: 3 Schläge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 136 64' fill='black'><circle cx='32' cy='32' r='28'/><circle cx='82' cy='32' r='12'/><circle cx='118' cy='32' r='12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Punktkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "stark",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='28' fill='black'/></svg>",
+      "n": 4
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='11' fill='black'/></svg>",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lied- und Zählhilfe",
+    "art": "text",
+    "text": "Vor dem Singen den Anfangston geben (Knopf „Anfangston“ in der App).\n\nHänsel und Gretel (Zweiertakt): „eins, zwei“ vorzählen. Eins auf: Hän, Gre, irr, Wald.\nBewegung je Takt: Fersen, klatschen.\n\nKuckuck, Kuckuck (Dreiertakt): „eins, zwei, drei“ vorzählen. Eins auf: Ku, Ku, ruft’s, Wald.\nBewegung je Takt: Fersen, klatschen, klatschen.\n\nGrün, grün, grün (Zweiertakt): Eins auf: Grün, grün, al, Klei."
+   },
+   {
+    "id": "k4",
+    "name": "Bewegungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 6h14v26c0 5 4 6 10 8s10 4 10 10H22z'/><path d='M6 58h52M10 42l6 6M6 52h9'/></svg>"
+     },
+     {
+      "v": "klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "patschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wechselspiel",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Trommelt ohne Ansage erst Zweier, dann plötzlich Dreier.\nSagt: „Stampft die Eins mit. Wer den Wechsel hört, hebt die Hand.“",
+   "kinder": "Stampfen auf die Eins, zählen leise und heben beim Wechsel die Hand.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Handtrommel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen schnell fertig sind. Der Wechsel zwingt dazu, neu auf die Eins zu hören."
+  },
+  "dida": {
+   "exemplar": "Zweier- und Dreiertakt sind die beiden Grundformen, aus denen sich die üblichen Taktarten bauen. Wer an zwei Liedern hört, wann der starke Schlag wiederkehrt, kann an jedem anderen Stück nach derselben Regel suchen.",
+   "gegenwart": "Marschieren beim Umzug und Schunkeln beim Fest haben einen eigenen Takt, auch wenn niemand die Schläge zählt. In der Stunde bekommt das, was der Körper dabei tut, eine Zahl.",
+   "zukunft": "In den nächsten Jahren kommen Taktstriche, 4/4-Takt und der Auftakt hinzu. Sie setzen voraus, dass die Kinder eine Eins hören und die folgenden Schläge ihr zuordnen können.",
+   "struktur": "Ein Takt ist eine wiederkehrende Gruppe von Schlägen, deren erster stark ist. Die Zahl der Schläge bis zur nächsten Eins bestimmt, ob es ein Zweier oder ein Dreier ist. Lautstärke markiert hier das Gewicht.",
+   "zugang": "Die Höraufgabe mit geschlossenen Augen lässt die Kinder vermuten, bevor etwas erklärt wird. Das Fallen auf die Fersen macht den Unterschied zwischen stark und schwach körperlich und gibt jedem Kind eine eigene Antwortmöglichkeit.",
+   "reduktion": "Nur Zweier und Dreier, keine Zählzahlen über drei, keine Notenschrift. Dass die Eins nicht immer lauter gespielt wird, sondern auch nur beim Hören entsteht, bleibt weg. Für die Stunde darf die Eins laut sein, weil so ihr Platz hörbar wird.",
+   "methodik": "Zuerst hören, dann am Körper spüren, dann selbst erfinden. Punktkarten statt Noten halten die Idee fest und lassen sich umlegen. Ein Arbeitsblatt würde den Takt nur ansehen lassen, die Gruppe aber muss ihn halten.",
+   "diff": "Alle erfinden eine Taktbewegung und zählen beim Raten mit. Basis: zwei vorgegebene Bewegungen, die Lehrkraft zählt mit. Erweitert: drei Bewegungen und eine Begründung beim Erraten. Entschieden wird beim ersten Rundgang: Wer die Eins nicht trifft, bekommt Vorzählen und eine einfachere Folge.",
+   "schwierig": "Gruppen lassen die leisen Schläge ungleichmäßig kommen: Lehrkraft zählt leise mit. Beim Dreier fehlt oft der dritte Schlag, dann wird das Wort „drei“ laut gesprochen. Manche halten die letzte Bewegung für die Eins: an der Punktreihe zeigen, wo der große Punkt liegt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Trommelmustern mit geschlossenen Augen durch Mitzählen Zweier- und Dreiergruppen unterscheiden.",
+   "Die Schülerinnen und Schüler können zu „Hänsel und Gretel“ und „Kuckuck, Kuckuck“ mit den Fersen die starke Eins markieren.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit einer großen Bewegung auf der Eins eine eigene Taktbewegung erfinden.",
+   "Die Schülerinnen und Schüler können beim Vorführen der anderen Gruppen mit Zahlen und einem Grund die Taktart bestimmen."
+  ]
+ },
+ "blaetter": []
+}

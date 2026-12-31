@@ -1,0 +1,494 @@
+{
+ "thema": "musik/klanggeschichten",
+ "titel": "Wer kommt da? Igel, Uhu und Dachs bekommen ihren Klang",
+ "kurz": "Die Kinder erfinden in Gruppen ein Motiv für ein Tier, raten einander und spielen es in der Geschichte bei jedem Namen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu Figuren einer Geschichte eigene Motive auf Instrumenten erfinden und spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "auf Instrumenten improvisieren (BO),"
+   }
+  },
+  "kinderziel": "Heute erfinden wir für ein Tier einen Klang, an dem man es erkennt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorspiel hinter dem Tuch",
+     "mass": "mit einem Wort zum Klang",
+     "inhalt": "das gespielte Tier",
+     "op": "erraten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten zum Zeigen",
+     "erw": "und mit „hoch“, „tief“, „schnell“ oder „langsam“ begründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe mit Instrumenten",
+     "mass": "kurz und zum Tier passend",
+     "inhalt": "ein Motiv für eine Figur",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei vorgeschlagenen Spielweisen wählen",
+     "erw": "und eine zweite Fassung für ein ängstliches Tier erfinden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Geschichte bei jedem Namen",
+     "mass": "jedes Mal gleich",
+     "inhalt": "das Motiv der Gruppe",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Schlag auf die Silben des Namens",
+     "erw": "mit Stille davor und danach, ohne Zeichen der Lehrkraft"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer schleicht denn da?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt hinter einem Tuch auf der Rahmentrommel langsame, tiefe Schläge: „Welches Tier könnte das sein? Warum?“\nSpielt danach mit den Klanghölzern schnelle, leise Schläge und fragt wieder.\nLässt die Antworten mit „hoch, tief, schnell, langsam, laut, leise“ begründen und schreibt die sechs Wörter an die Tafel.\nZeigt die Bildkarten Igel, Uhu, Dachs: „Heute bekommt jedes Tier seinen eigenen Klang. Ihr erfindet ihn.“",
+    "kinder": "Lauschen und raten: „Ein Elefant“, „Ein Bär“, „Eine Maus“.\nBegründen: „Weil es langsam und tief ist.“\nSchauen auf die Karten und nennen die Tiere.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, 1 Rahmentrommel, 2 Klanghölzer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Der verdeckte Klang zwingt zum Hören. Die Kinder sammeln selbst die Wörter, mit denen sie später ihr Motiv beschreiben."
+   },
+   {
+    "phase": "Die Geschichte vom Igel Pelle",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest die Geschichte vor. Drei Kinder halten die Tierkarten und heben sie bei „ihrem“ Namen hoch. Alle anderen zählen mit den Fingern nur ein Tier: ein Drittel des Kreises Pelle, ein Drittel Ulla, ein Drittel Bruno.\nFragt: „Wie oft kommt dein Tier vor?“\nErklärt das Motiv: „Ein Motiv ist der eigene Klang einer Figur. Er ist kurz, er passt zum Tier, und er klingt jedes Mal gleich.“ Heftet das Tafelbild an.\nLiest noch einmal. Bei jedem Namen klopfen alle zwei leise Schläge auf den Boden, je einen zu jeder Silbe, und die Stimme wartet.\nZeigt das Stopp-Zeichen: Geschlossene Faust heißt Instrument auf den Teppich.",
+    "kinder": "Heben die Karten und zählen.\nAntworten: „Jedes Tier kommt dreimal.“\nKlopfen bei Pel-le, Ul-la und Bru-no zweimal.\nSprechen die drei Regeln nach: kurz, passend, immer gleich.\nÜben die Faust einmal mit den Händen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Igelgeschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer die Geschichte kennt, weiß, wofür das Motiv gebraucht wird. Das Mitzählen lenkt das Ohr schon auf die Namen, bei denen später gespielt wird."
+   },
+   {
+    "phase": "Unser Motiv entsteht",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Gruppen zu 4 Kindern. Je zwei Gruppen bekommen dasselbe Tier und sitzen weit auseinander. Jede Gruppe holt einen Instrumentenkorb.\nSagt die Schritte: „Zuerst probiert jedes Kind. Dann wählt ihr ein Instrument für alle oder zwei, die zusammen passen. Dann spielt ihr euer Motiv dreimal gleich.“\nGeht herum und fragt: „Ist euer Tier schnell oder langsam? Wie hört man das?“\nGibt nach 9 Minuten das Faust-Zeichen: Jede Gruppe malt ihr Motiv mit Punkten und Strichen auf die Rückseite ihrer Karte.",
+    "kinder": "Probieren Trommel, Klanghölzer, Glockenspiel und Rassel aus.\nSprechen den Namen und klopfen dazu, zum Beispiel „Pel-le“: tock, tock.\nEinigen sich und üben, bis alle dasselbe spielen.\nMalen ihre Zeichen auf die Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Instrumentenkörbe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tierkarten für die Gruppen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Die Regel „dreimal gleich“ macht aus dem Ausprobieren eine Entscheidung. Zwei Gruppen pro Tier zeigen später, dass es mehrere gute Lösungen gibt.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfindet ein Motiv für euer Tier.",
+     "In der Gruppe zu viert",
+     "Schrittkarten und Wörter an der Tafel",
+     "Fertig, wenn ihr dreimal gleich spielt.",
+     "Spielt es der Lehrkraft vor",
+     "Ein Motiv und seine Zeichen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe wählt zwischen zwei Spielweisen, die die Lehrkraft vormacht. Igel: Klanghölzer viermal schnell und leise, oder Rassel zweimal kurz. Uhu: Glockenspiel einmal hoch, einmal tief (ohne Glockenspiel „hu-huu“ mit der Stimme), oder Rassel zweimal lang wie Flügel. Dachs: Trommel zweimal langsam, oder mit der Hand zweimal über die Trommel streichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet zusätzlich, wie das Motiv klingt, wenn das Tier erschrickt."
+     }
+    ]
+   },
+   {
+    "phase": "Erst raten, dann erzählen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Ratespiel: Die Gruppen 1, 3 und 5 spielen nacheinander hinter dem Tuch, in gemischter Reihenfolge, die still angetippt wird. Fragt: „Welches Tier war das? Woran hast du es gehört?“\nErster Durchgang: Liest die Geschichte. Die Gruppen 1, 3 und 5 (Igel, Uhu, Dachs), jetzt ohne Tuch, spielen bei jedem Namen. Alle anderen prüfen: „Klang es jedes Mal gleich?“\nZweiter Durchgang mit den Gruppen 2, 4 und 6.\nFragt: „Beide Igel klingen verschieden. Passen beide? Warum?“",
+    "kinder": "Raten und begründen.\nSpielen ihr Motiv beim Namen, dann ist Stille, dann liest die Stimme weiter.\nHören zu und zeigen mit dem Daumen, ob das Motiv gleich blieb.\nAntworten zum Beispiel: „Unser Igel trippelt, der andere schnuppert.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, Instrumentenkörbe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Igelgeschichte"
+     }
+    ],
+    "kommentar": "Raten zeigt der Gruppe sofort, ob ihr Klang verstanden wird. Im Durchgang mit Geschichte erleben die Kinder, dass das Motiv die Figur ankündigt."
+   },
+   {
+    "phase": "Reflexion: Daran erkenne ich dich",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die sechs bemalten Karten in die Mitte. Fragt: „Welches Motiv hast du noch im Ohr? Summe oder klopfe es.“\nFragt: „Was war an deinem Motiv passend für dein Tier?“\nZeigt auf das Tafelbild und liest mit den Kindern: „Jede Figur hat ihr Motiv.“\nBlitzlicht: „Ein Wort zu deinem Klang.“",
+    "kinder": "Klopfen ein Motiv nach, die anderen nennen das Tier.\nBegründen: „Der Dachs ist schwer, darum die Trommel.“\nLesen den Satz gemeinsam.\nSagen: „leise“, „lustig“, „gemütlich“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "bemalte Tierkarten der Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Nachklopfen ohne Instrument prüft, ob Motive im Gedächtnis geblieben sind. Die Begründung verbindet Klang und Eigenschaft."
+   }
+  ],
+  "material": "6 Instrumentenkörbe mit je: 1 Rahmentrommel oder Handtrommel, 2 Paar Klanghölzer, 1 Rassel\nSo viele Glockenspiele mit Schlägeln, wie vorhanden sind, zuerst in die Körbe der Uhu-Gruppen\nLehrkraft: 1 Tuch zum Verstecken, Magnete\nBuntstifte oder dicke Filzstifte für die Rückseite der Tierkarten",
+  "notizen": "Plan B\n– Zu wenige Instrumente: Die Motive entstehen mit Körperklängen und Tisch: trippeln mit den Fingernägeln, rufen mit der Stimme, stampfen mit den Füßen.\n– Zeit knapp: Nur das Ratespiel und ein Durchgang der Geschichte.\nErwartete Ergebnisse\n– Igel oft schnell und leise, Uhu oft zwei Töne hoch und tief, Dachs oft langsam und tief. Andere Lösungen gelten, wenn die Gruppe sie begründet.\nOrganisation\n– Stopp-Zeichen ist die geschlossene Faust, dann liegen Instrumente und Schlägel auf dem Teppich.\n– Schlägel nur auf das Instrument. Wer nicht vorspielen mag, zeigt die Tierkarte.\n– Wenn möglich, zwei Gruppen in den Nebenraum oder Flur setzen.",
+  "sachanalyse": "Figuren hörbar machen\n– Beim Leitmotiv erhält jede Figur ein eigenes kurzes Motiv, das immer dann erklingt, wenn sie auftritt [[mucpezz 302]]\n– Eine 2. Klasse hat zu den Figuren eines Bilderbuchs eigene kurze Motive erfunden und damit einen Trickfilm vertont [[mucpezz 302, 305]]\n– Auch beim Nachahmen von Geräuschen und Bewegungen soll die musikalische Qualität nicht verloren gehen [[mucpezz 303]]\n– Musik kann Vorgänge der Umwelt durch Tonfolgen, Klänge und Klangfiguren wiedergeben, das heißt Tonmalerei [[muatonm 1]]\n– Die Klangfarbe ist die eigene Art, wie etwas klingt [[mucdwkf 1]]\nMehr als Nachmachen\n– Musik zu einer Geschichte macht nicht immer etwas nach, sie kann auch eine Empfindung ausdrücken oder die Stimmung einer Szene verstärken [[mucbhnat 4]] [[mucpezz 302]]\nGemeinsam gestalten\n– Wer welche Stelle liest und wer welches Instrument spielt, wird so festgelegt, dass alle gleich oft beteiligt sind [[mucnacht 15]]\n– Gestaltungsprinzipien wie Wiederholung, Steigerung und Vorwegnahme helfen beim Überarbeiten [[mucnacht 17]]",
+  "lernvoraussetzungen": "Die Kinder können Schlaginstrumente vorsichtig halten und auf ein Zeichen hin aufhören. Sie kennen die Wörter laut und leise, schnell und langsam. Kurze Arbeit in der Gruppe nach klaren Schritten ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Klanghölzer, Trommel und Glockenspiel so anschlagen, dass sie klingen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Gegensätze schnell und langsam, hoch und tief hören",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe abwechseln und auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für ein Tier muss man sein echtes Geräusch nachmachen."
+    },
+    {
+     "t": "Je lauter und länger ich spiele, desto besser ist das Motiv."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei vorgemachte Spielweisen und das Klopfen der Namenssilben für Gruppen, die nicht beginnen",
+     "art": "diff"
+    },
+    {
+     "t": "Eine Schreckfassung des Motivs für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die sechs Gegensatzwörter bleiben an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Körbe vor der Stunde packen und Gruppen festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Instrumentenkörbe packen und jedes Instrument einmal prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Tierkarten, Schrittkarten und Tafelbild drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Geschichte laut üben und die drei Namen farbig markieren",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen zu vier Kindern festlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Igel Pelle",
+      "r": "",
+      "bild": "bilder/sachunterricht/tiere-winter/steck-igel.webp"
+     },
+     {
+      "v": "Uhu Ulla",
+      "r": "",
+      "bild": "bilder/sachunterricht/voegel/steck-uhu.webp"
+     },
+     {
+      "v": "Dachs Bruno",
+      "r": "",
+      "bild": "bilder/sachunterricht/tiere-winter/steck-dachs.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Igelgeschichte",
+    "art": "text",
+    "text": "Der Herbstwind ist kalt.\nIgel Pelle sucht ein Bett für den Winter.\nOben im Baum sitzt Uhu Ulla.\nUlla ruft: „Frag doch mal unten!“\nUnter der Wurzel wohnt Dachs Bruno.\nPelle klopft leise an.\nBruno gähnt: „Bei mir ist es zu eng.\nHinter dem Schuppen liegt viel Laub.“\nUlla fliegt voraus und zeigt den Weg.\nPelle kriecht tief in das Laub.\n„Gute Nacht“, brummt Bruno.\nDann ist alles still."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Jede Figur hat ihr Motiv.\n\nkurz\npasst zum Tier\nimmer gleich\n\nhoch   tief\nschnell   langsam\nlaut   leise"
+   },
+   {
+    "id": "k4",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Probieren",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "2. Auswählen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "3. Dreimal gleich",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "4. Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tierkarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gruppe 1: Pelle",
+      "r": "",
+      "bild": "bilder/sachunterricht/tiere-winter/steck-igel.webp"
+     },
+     {
+      "v": "Gruppe 2: Pelle",
+      "r": "",
+      "bild": "bilder/sachunterricht/tiere-winter/steck-igel.webp"
+     },
+     {
+      "v": "Gruppe 3: Ulla",
+      "r": "",
+      "bild": "bilder/sachunterricht/voegel/steck-uhu.webp"
+     },
+     {
+      "v": "Gruppe 4: Ulla",
+      "r": "",
+      "bild": "bilder/sachunterricht/voegel/steck-uhu.webp"
+     },
+     {
+      "v": "Gruppe 5: Bruno",
+      "r": "",
+      "bild": "bilder/sachunterricht/tiere-winter/steck-dachs.webp"
+     },
+     {
+      "v": "Gruppe 6: Bruno",
+      "r": "",
+      "bild": "bilder/sachunterricht/tiere-winter/steck-dachs.webp"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Pelle erschrickt",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Erzählt: „Im Laub knackt es laut. Dein Tier erschrickt.“ Fragt: „Wie klingt sein Motiv jetzt? Man soll das Tier trotzdem noch erkennen.“",
+   "kinder": "Verändern ihr Motiv, zum Beispiel schneller, zittrig oder mit Pausen.\nSpielen erst das alte, dann das neue Motiv vor.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Instrumentenkörbe"
+    }
+   ],
+   "kommentar": "Die Kinder verändern eine Eigenschaft und behalten den Rest. So zeigt sich, woran man ein Motiv erkennt. Lohnt sich, wenn beide Durchgänge zügig gelaufen sind."
+  },
+  "dida": {
+   "exemplar": "Das Motiv für Igel, Uhu und Dachs zeigt, wie Musik eine Figur bezeichnet: ein kurzer, wiederkehrender Klang, an dem man sie erkennt. Dasselbe Prinzip begegnet den Kindern später in Hörspielen, Filmen und Werken, die eine Geschichte erzählen.",
+   "gegenwart": "In manchen Serien und Hörspielen meldet sich eine Figur mit ihrer eigenen Melodie, auch wenn man kaum darauf achtet. Hier erfinden sie selbst eine solche Erkennung für Tiere, die sie aus Garten, Wald und Bilderbüchern kennen.",
+   "zukunft": "Wer Figuren mit Motiven ausstattet, kann in Klasse 3 eine Partitur planen und in Klasse 4 eine Hörspielszene gestalten. Auch das Wiedererkennen eines Motivs beim Hören von Orchestermusik baut auf dieser Erfahrung auf.",
+   "struktur": "Eigenschaften des Tiers werden in Eigenschaften des Klangs übersetzt: Größe und Gewicht in Tonhöhe und Instrument, Bewegung in Tempo und Rhythmus. Damit man die Figur wiedererkennt, muss das Motiv jedes Mal gleich bleiben. Die Geschichte bestimmt, wann es erklingt.",
+   "zugang": "Der Klang hinter dem Tuch macht sofort eine Frage auf. Die Silben der Namen geben jeder Gruppe einen Anfang, auch wenn ihr noch nichts einfällt. Bildkarten helfen beim Raten, ohne dass gelesen werden muss.",
+   "reduktion": "Es gibt drei Figuren und nur ein Motiv je Gruppe. Noten, Taktarten und das Wort Leitmotiv bleiben weg, die Kinder sagen Motiv. Stimmungen und Verwandlungen des Motivs kommen erst in der Zugabe vor, weil zuerst das Gleichbleiben gelingen muss.",
+   "methodik": "Erst wird geraten, dann die Geschichte gehört, dann erfunden. So kennen die Gruppen Zweck und Regeln, bevor sie die Instrumente in der Hand haben. Zwei Gruppen je Tier sorgen dafür, dass im Durchgang jedes Tier nur eine Gruppe hat und die andere genau zuhört.",
+   "diff": "Alle erfinden und spielen ein Motiv. Basis: zwei vorgemachte Spielweisen zur Wahl, Namenssilben klopfen, beim Raten auf die Karten zeigen. Erweitert: Schreckfassung und Begründung mit Gegensatzwörtern. Die Lehrkraft entscheidet nach drei Minuten Gruppenarbeit, welche Gruppe die Wahlhilfe braucht.",
+   "schwierig": "Jedes Kind spielt etwas anderes: ein Kind spielt vor, die anderen machen es nach. Das Motiv wird bei jedem Mal länger: an den Namen binden, zwei bis vier Schläge. Die Gruppen übertönen einander: Faust zeigen und eine Runde nur mit Fingerspitzen proben lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vorspiel hinter dem Tuch mit einem Wort zum Klang das gespielte Tier erraten.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit Instrumenten kurz und zum Tier passend ein Motiv für eine Figur erfinden.",
+   "Die Schülerinnen und Schüler können in der Geschichte bei jedem Namen jedes Mal gleich das Motiv der Gruppe spielen."
+  ]
+ },
+ "blaetter": []
+}

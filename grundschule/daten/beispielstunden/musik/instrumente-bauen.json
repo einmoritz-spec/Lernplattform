@@ -1,0 +1,773 @@
+{
+ "thema": "musik/instrumente-bauen",
+ "titel": "Was rasselt da? Wir bauen Rasseln für ein Lied",
+ "kurz": "Die Kinder hören Füllungen heraus, bauen eine eigene Dosenrassel und begleiten damit „Summ, summ, summ“ laut, leise und mit Stopp.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Aus Gebrauchsgegenständen eine Rassel bauen und ihren Klang passend zu einem Lied einsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "experimentelle Klänge mit Musik- und Körperinstrumenten, Naturmaterialien und Gebrauchsgegenständen erzeugen (BO) sowie handlungs- und situationsgerecht anwenden,"
+   }
+  },
+  "kinderziel": "Heute baue ich meine eigene Rassel und spiele damit zu einem Lied.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei versteckt geschüttelten Dosen",
+     "mass": "durch genaues Hinhören",
+     "inhalt": "die Füllungen Reis und Bohnen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Vergleichsdose mit sichtbarem Inhalt",
+     "erw": "und mit einem Wort wie „hell“ oder „dumpf“ beschreiben, was sie hören"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus Dose, Deckel, Klebeband und einer selbst gewählten Füllung",
+     "mass": "fest verschlossen",
+     "inhalt": "eine eigene Rassel",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem schon angesetzten Klebestreifen und genau einem Löffel Füllung",
+     "erw": "und dabei die Füllmenge nach dem gehörten Klang verändern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lied „Summ, summ, summ“",
+     "mass": "im gleichmäßigen Grundschlag",
+     "inhalt": "das Singen mit der Rassel",
+     "op": "begleiten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "erst mit Patschen auf die Oberschenkel und dann mit der Rassel neben einem sicheren Kind",
+     "erw": "und im Wechsel singen und rasseln, ohne schneller zu werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf die Zeichen für laut, leise und Stopp",
+     "mass": "sofort und gemeinsam",
+     "inhalt": "mit der Rassel",
+     "op": "reagieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten vor Augen",
+     "erw": "und selbst als Dirigentin oder Dirigent die Zeichen geben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Geheimnisdose",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt sich in den Kreis und schüttelt ohne ein Wort eine zugeklebte Dose: kurz, kurz, lang.\nLegt den Finger an den Mund und schüttelt sie leise neben dem Ohr von zwei Kindern.\nFragt: „Was könnte da drin sein? Bitte noch nicht aufmachen.“\nSpielt ein Echo: schüttelt zweimal, alle patschen zweimal auf die Oberschenkel. Dann drei Schläge, dann „laut, laut, leise“.\nSagt das Ziel: „Heute baut jedes Kind so eine Dose. Dann rasseln wir zu einem Lied.“",
+    "kinder": "Lauschen und raten zum Beispiel: „Steine“, „Sand“, „Nudeln“.\nPatschen das Echo nach.\nWiederholen mit eigenen Worten, was am Ende da sein soll: eine Rassel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 zugeklebte Dose mit Bohnen"
+     }
+    ],
+    "kommentar": "Die Stunde beginnt mit einem Klang und einem Rätsel. Das Echo übt schon das gemeinsame Anfangen und Aufhören, bevor Instrumente in Kinderhänden sind."
+   },
+   {
+    "phase": "Hörforscher: Reis oder Bohnen?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt zwei gleiche Dosen offen: „Hier ist Reis. Hier sind Bohnen.“ Drückt die Deckel fest zu und schüttelt nacheinander.\nTeilt das Blatt aus und zeigt auf die Tabelle mit den Zeilen 1, 2, 3.\nDreht sich um oder hält ein Tuch davor und schüttelt nach der Karte „Versteckte Reihenfolge“, jede Dose viermal langsam.\nWiederholt jede Probe einmal und löst danach offen auf.",
+    "kinder": "Hören beide Dosen zweimal und zeigen: „Das ist Reis.“\nKreuzen bei jeder Probe in der Zeile 1, 2 oder 3 an.\nVergleichen mit der Auflösung und sagen: „Die Bohnen klingen lauter“ oder „Der Reis rauscht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "Meine Rassel: Womit klingt sie wie?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Versteckte Reihenfolge"
+     },
+     {
+      "typ": "frei",
+      "name": "2 gleiche Dosen mit Deckel, Reis, Bohnen, 1 Tuch"
+     }
+    ],
+    "kommentar": "Zwei gleiche Dosen sorgen dafür, dass nur die Füllung den Unterschied macht. Erst offen vergleichen und dann versteckt prüfen gibt allen ein Hörbild, an das sie sich halten können.",
+    "auftrag": [
+     "6 Minuten",
+     "Höre genau und kreuze an.",
+     "Jedes Kind für sich",
+     "Beide Dosen werden noch einmal mit sichtbarem Inhalt vorgerasselt",
+     "Fertig, wenn in jeder Zeile ein Kreuz steht.",
+     "Gemeinsame Auflösung: Dosen öffnen und zeigen",
+     "Hörtabelle auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sieht den Inhalt beider Dosen, hört sie noch einmal und zeigt erst auf eine, bevor es ankreuzt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt dem Nachbarkind nach der Auflösung ein Wort für jeden Klang, etwa „hell“ oder „dumpf“."
+     }
+    ]
+   },
+   {
+    "phase": "Probierdosen: Welche Füllung will ich?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Vereinbart das Stopp-Zeichen: „Arme hoch heißt: Alle Dosen stehen still auf dem Tisch.“ Übt es zweimal.\nStellt jeder Gruppe drei verschlossene Probierdosen hin: Reis, Bohnen, Nudeln.\nSagt: „Schüttelt nah am Ohr, aber leise. Wählt eine Füllung und kreuzt sie an.“\nFragt an den Tischen: „Welche klingt am leisesten?“",
+    "kinder": "Geben die Dosen im Kreis herum: schütteln, lauschen, weitergeben.\nWählen jedes für sich und kreuzen auf dem Blatt ihre Füllung an.\nLegen bei „Arme hoch“ die Dosen ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "Meine Rassel: Aufgabe zur Füllung"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch 3 verschlossene Probierdosen mit Reis, Bohnen, Nudeln"
+     }
+    ],
+    "kommentar": "Die Wahl der Füllung wird gehört und nicht geraten. Das Stopp-Zeichen wird an wenigen Dosen geübt, solange es noch leise ist.",
+    "auftrag": [
+     "7 Minuten",
+     "Schüttle, höre und wähle deine Füllung.",
+     "In der Vierergruppe mit Weitergeben",
+     "Probierdosen und Bilder auf dem Blatt",
+     "Fertig, wenn deine Füllung angekreuzt ist.",
+     "Du zeigst dem Tischnachbarn dein Kreuz und schüttelst die passende Dose.",
+     "Probierdosen und Ankreuzaufgabe"
+    ]
+   },
+   {
+    "phase": "Ich baue meine Rassel",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht die vier Schritte vor und zeigt sie als Bildkarten: 1 Löffel Füllung, Deckel drauf, Klebeband rundherum, schütteln über dem Tisch.\nGibt je Tisch die Füllungen in Schälchen aus, die Klebestreifen hängen fertig an der Tischkante.\nPrüft jeden Deckel durch Ziehen und klebt nach, bevor geschüttelt wird.\nWer fertig ist, klebt buntes Papier auf die Dose.",
+    "kinder": "Füllen einen gestrichenen Löffel in die Dose.\nDrücken den Deckel zu und kleben das Band einmal ganz herum, das Nachbarkind hält die Dose.\nZeigen die Dose zum Prüfen und schütteln dann leise am Ohr.\nSchmücken die Dose.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Dose mit Deckel, 2 Klebestreifen, buntes Papier; je Tisch Schälchen mit Reis, Bohnen, Nudeln und 2 Teelöffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bauschritte"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/instrumente-bauen?abschnitt=versuche",
+      "name": "Bauanleitungen der Themenseite"
+     }
+    ],
+    "kommentar": "Vier Schritte mit Bild reichen, damit niemand auf Ansagen warten muss. Das Prüfen des Deckels verhindert, dass beim Spielen kleine Teile herausfallen.",
+    "auftrag": [
+     "11 Minuten",
+     "Fülle, schließe und klebe deine Dose zu.",
+     "Jedes Kind baut, das Nachbarkind hält",
+     "Bildkarten mit den vier Schritten",
+     "Fertig, wenn die Lehrkraft den Deckel geprüft hat.",
+     "Deckelprobe durch Ziehen",
+     "Eigene Rassel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt genau einen Löffel. Die Lehrkraft setzt den Anfang des Klebestreifens schon am Deckel an, das Kind drückt ihn ringsum fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hält den Deckel vor dem Zukleben mit der Hand fest zu, schüttelt, nimmt etwas dazu oder heraus und entscheidet nach dem Klang."
+     }
+    ]
+   },
+   {
+    "phase": "Leiser rasseln: Was kann ich ändern?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Ein Baby schläft nebenan. Wie wird eine Rassel leiser?“\nLässt Paare vermuten und mit den Probierdosen zeigen: wenig Reis, viel Reis.\nSagt: „Male in das Feld, was du an deiner Rassel ändern würdest.“\nSammelt zwei Bilder und schüttelt zum Vergleich.",
+    "kinder": "Vermuten: „weniger Reis“, „eine andere Füllung“, „vorsichtiger schütteln“.\nHören die Probierdosen im Vergleich.\nMalen ihre Idee in das Feld auf dem Blatt und zeigen sie dem Partnerkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "Meine Rassel: Aufgabe zum Leiserwerden"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch 2 Probierdosen mit wenig und viel Reis, Buntstifte"
+     }
+    ],
+    "kommentar": "Die Kinder trennen das Ändern am Instrument vom vorsichtigen Spielen. Beides wird gleich beim Dirigieren gebraucht.",
+    "auftrag": [
+     "7 Minuten",
+     "Male, wie deine Rassel leiser wird.",
+     "Erst zu zweit reden, dann allein malen",
+     "Vergleichsdosen auf dem Tisch",
+     "Fertig, wenn ein Bild im Feld ist.",
+     "Partnerkind rät, was geändert wird",
+     "Bild zur leiseren Rassel"
+    ]
+   },
+   {
+    "phase": "Rasseldirigent",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Rasseln auf den Boden vor die Füße legen: „Die Rassel schläft.“\nZeigt die drei Karten und macht sie vor: großer Punkt heißt laut, kleiner Punkt heißt leise, Viereck heißt Stopp und Rassel ablegen.\nDirigiert: leise, laut, Stopp. Dann schneller wechseln.\nGibt drei bis vier Kindern nacheinander die Karten zum Dirigieren.",
+    "kinder": "Nehmen die Rassel erst auf das Zeichen.\nSpielen laut oder leise und halten bei Stopp sofort an.\nDirigieren mit den Karten, die anderen folgen.\nWer nicht vorne stehen möchte, spielt nur mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Dirigierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Rasseln der Kinder"
+     }
+    ],
+    "kommentar": "Die drei Zeichen bewegen sich aus dem Spiel heraus in eine feste Abmachung. Wer selbst dirigiert, merkt, warum alle hinschauen müssen.",
+    "auftrag": [
+     "8 Minuten",
+     "Spiele so, wie die Karte es zeigt.",
+     "Alle zusammen, ein Kind dirigiert",
+     "Bildkarten",
+     "Fertig, wenn mehrere Kinder dirigiert haben.",
+     "Bei Stopp ist es sofort still.",
+     "Dirigierspiel"
+    ]
+   },
+   {
+    "phase": "Rassel unterwegs: Schritt und Schlag",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Stühle zur Seite und geht im ruhigen Tempo: „links, rechts, links, rechts“. Schüttelt bei jedem Schritt einmal.\nLässt alle erst nur gehen, dann mit der Rassel.\nZeigt die Stopp-Karte: stehen bleiben, Rassel still.\nSpricht zum Gehen: „Summ, summ, summ, Bienchen summ herum.“",
+    "kinder": "Gehen im Kreis und schütteln bei jedem Schritt.\nBleiben bei Stopp wie eingefroren stehen.\nSprechen den Vers im Gehen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rasseln der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Dirigierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Im Gehen wird der gleichmäßige Schlag mit dem ganzen Körper gespürt, bevor er beim Singen gebraucht wird. Nach dem ruhigen Malen tut Bewegung gut."
+   },
+   {
+    "phase": "Lied: Summ, summ, summ",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Singt das Lied vor und patscht gleichmäßig auf die Oberschenkel: ein Patsch je Schlag, Tempo wie ruhiges Gehen.\nÜbt die Zeilen zum Nachsingen: „Summ, summ, summ, Bienchen summ herum.“\nLässt alle singen und patschen.\nWechselt zur Rassel: ein Schütteln je Patsch. Zählt „eins, zwei, drei, vier“ und beginnt. Am Ende zeigt die Stopp-Karte.\nTeilt in zwei Hälften: eine singt, eine rasselt, dann tauschen. Zweiter Durchgang leise wie eine Biene weit weg.",
+    "kinder": "Hören zu und patschen mit.\nSingen Zeile für Zeile nach.\nRasseln im Grundschlag zum Singen.\nTauschen die Rollen und spielen beim leisen Durchgang mit kleinen Bewegungen.\nWer nicht singen will, rasselt nur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Summ, summ, summ“ im Liederbuch der App (#/musik/lieder/summ-summ-summ)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Liedtext für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Dirigierkarten"
+     }
+    ],
+    "kommentar": "Das Patschen sichert den Grundschlag, bevor die Rassel dazukommt, weil eine Rassel leicht nachklappert. Die halbe Klasse hört beim Rasseln der anderen, ob es zusammen klingt."
+   },
+   {
+    "phase": "Reflexion: Unser Rasselkonzert",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt das Lied noch einmal ganz spielen: einmal normal, der Schluss leise, dann Stopp.\nFragt: „Was ist in deiner Rassel? Wie klingt sie?“ und „Was hat geholfen, zusammen zu spielen?“\nDaumenprobe: „Ich habe mit den anderen im gleichen Schlag gespielt.“\nSagt, wo die Rasseln bis zum Heimgehen stehen und dass kleine Geschwister zu Hause nicht damit spielen dürfen.",
+    "kinder": "Spielen und singen das Lied.\nSagen zum Beispiel: „In meiner sind Bohnen, die klingen laut.“\nAntworten: „Auf die Karte schauen“, „beim Patschen mitmachen“.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rasseln, Stopp-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Am Ende klingt das, was gebaut wurde. Die Fragen führen auf den Anfang zurück, als man die Füllung nur raten konnte."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rassel-Echo zu zweit",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Macht mit einem Kind vor: Ich schüttle „kurz, kurz, lang“, du antwortest gleich.\nSagt: „Immer abwechselnd, leise.“",
+   "kinder": "Spielen dem Partnerkind ein kurzes Muster vor und ahmen seines nach. Tauschen nach jedem Muster.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rasseln der Kinder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Lied früh sitzt. Die Kinder erfinden eigene Muster und hören einander genau zu."
+  },
+  "material": "Je Kind (24 Kinder): 1 kleine Dose aus Pappe oder Kunststoff mit Deckel ohne scharfe Kanten, 2 Streifen Gewebeklebeband, buntes Papier, Klebestift\nJe Tisch (6 Tische): Schälchen mit Reis, getrockneten Bohnen und Nudeln, 2 Teelöffel, 3 verschlossene Probierdosen, 2 Vergleichsdosen mit wenig und viel Reis, Buntstifte\nLehrkraft: 2 gleiche Dosen mit Reis und Bohnen, 1 zugeklebte Dose, 1 Tuch, 6 Ersatzdosen\nFüllung für alle: je etwa 500 g Reis, 500 g getrocknete Bohnen und 500 g Nudeln\nZusammen etwa 65 kleine Dosen, Bleistifte für die Kreuze",
+  "notizen": "Plan B\n– Ohne Dosen: Alle spielen das Lied mit Patschen, Klatschen und leisem Tischklopfen, gebaut wird ein anderes Mal.\n– Rasseln ohne geprüften Deckel werden nicht gespielt.\n– Ein Deckel hält nicht: Dose in einen kleinen Beutel stecken und zukleben.\nOrganisation und Lautstärke\n– Stopp-Zeichen: beide Arme hoch oder die Stopp-Karte, dann liegt die Rassel still.\n– Außerhalb der Spielzeiten liegt die Rassel auf dem Boden oder in der Tischmitte.\nSicherheit\n– Nichts in Mund, Nase oder Ohren. Rohe Bohnen sind giftig. Heruntergefallene Teile sofort aufsammeln.\n– Nicht direkt ins Ohr eines anderen Kindes schütteln.\n– Rasseln mit kleinem Füllgut nicht an jüngere Geschwister geben.\nErwartetes Ergebnis\n– Hörtabelle: 1 Bohnen, 2 Reis, 3 Bohnen.",
+  "sachanalyse": "Klang und Rassel\n– Ein Klang entsteht, wenn etwas schnell hin und her schwingt; hält man die Schwingung fest, ist nichts mehr zu hören [[kintsch 11–12]]\n– Was schwingt, ist die Schallquelle, zum Beispiel Metall, Holz, Fell, Glas oder Luft [[kintsch 12]]\n– Die Lautstärke hängt davon ab, wie weit etwas ausschlägt [[boeschl18 126]] [[kintsch 11–12]]\n– Eine gefüllte Dose rasselt beim Schütteln, über eine gerippte Wand kann man mit einem Stäbchen auch schrappen [[muawskar 16]]\nMaterial und Bau\n– Für einfache Instrumente reichen Alltagsdinge wie Schraubdeckel, Pappschachteln und Papprollen [[mucdhilf 2–11]]\n– Reis, Bohnen oder Nudeln eignen sich als Füllung einer Rasseldose [[muawskar 16]]\nWas Kinder mitbringen\n– Viele Grundschulkinder halten das eigene Tun für die Ursache des Tons und nicht die Schwingung, auch wenn sie das Schwingen bemerken [[boeschl18 131–132]]\nSicherheit\n– Perlen und andere kleine Teile können verschluckt werden und gehören nicht in die Reichweite von Kleinkindern, etwa jüngeren Geschwistern [[mucdguv 26]]\n– Sehr lautes Spielzeug ist für das empfindliche Gehör kleiner Kinder ungeeignet [[mucdguv 26]]",
+  "lernvoraussetzungen": "Gemeinsames Singen und Patschen ist aus dem Schulalltag bekannt. Deckel schließen und Klebeband andrücken gelingt mit Hilfe. Lesen ist nicht nötig, alle Aufträge werden vorgemacht und mit Bildern gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein vereinbartes Zeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen gleichmäßigen Schlag mit den Händen mitmachen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Klebeband abziehen und andrücken",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Klang kommt vom Schütteln selbst und nicht von etwas, das schwingt.",
+     "b": [
+      "boeschl18",
+      "131–132"
+     ]
+    },
+    {
+     "t": "Mehr Füllung macht die Rassel immer lauter."
+    },
+    {
+     "t": "Rasseln heißt so fest und schnell wie möglich schütteln."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schon angesetzter Klebestreifen und genau ein Löffel für Kinder mit Mühe beim Kleben",
+     "art": "diff"
+    },
+    {
+     "t": "Füllmenge nach Klang verändern und selbst dirigieren für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter laut, leise, Stopp, Reis, Bohnen beim Handeln mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Probierdosen und Klebestreifen vor der Stunde vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Etwa 65 kleine leere Dosen mit passendem Deckel sammeln, Eltern um Hilfe bitten, Dosen mit scharfen Kanten aussortieren",
+    "tage": 14
+   },
+   {
+    "t": "Eine Rassel zur Probe bauen und prüfen, ob der Deckel mit dem Klebeband dicht hält",
+    "tage": 3
+   },
+   {
+    "t": "Probierdosen, Vergleichsdosen und zwei gleiche Hördosen füllen und zukleben, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Das Lied „Summ, summ, summ“ im Liederbuch der App anhören und einmal selbst mitsingen",
+    "tage": 1
+   },
+   {
+    "t": "Klebestreifen zuschneiden und an die Tischkanten hängen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bauschritte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Löffel rein",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Deckel zu",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Zukleben",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "Leise hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Versteckte Reihenfolge",
+    "art": "text",
+    "text": "Nur für die Lehrkraft, verdeckt schütteln:\n1. Bohnen\n2. Reis\n3. Bohnen\nJede Dose viermal langsam schütteln, dann kurz warten."
+   },
+   {
+    "id": "k3",
+    "name": "Dirigierkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3'><circle cx='32' cy='32' r='27' fill='black'/></svg>"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3'><circle cx='32' cy='32' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3'><rect x='10' y='10' width='44' height='44' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Liedtext und Begleitung",
+    "art": "text",
+    "text": "Summ, summ, summ (4/4-Takt, ruhiges Gehtempo)\nSumm, summ, summ,\nBienchen summ herum.\nEi, wir tun dir nichts zu Leide,\nflieg nur aus in Wald und Heide,\nsumm, summ, summ,\nBienchen summ herum.\n\nBegleitung: ein Schütteln auf jeden Schlag, das Lied hat 6 Takte mit je 4 Schlägen.\nBeginn: „eins, zwei, drei, vier“. Ende: Stopp-Karte."
+   }
+  ],
+  "dida": {
+   "gegenwart": "Rasseln kennen die Kinder als Babyspielzeug und als Schüttelei aus dem Klassenschrank. Dass eine Dose aus dem eigenen Zuhause mit ein paar Körnern zum Instrument wird, das zu einem Lied passt, haben viele noch nicht selbst ausprobiert.",
+   "zukunft": "Der gleichmäßige Grundschlag und das Reagieren auf Zeichen tragen jedes spätere Spielen mit Instrumenten. Der Vergleich von Füllungen ist ein erster Schritt dahin, Klang als etwas zu sehen, das man durch Material und Menge verändern kann.",
+   "struktur": "Die Füllung stößt beim Schütteln an die Dosenwand. Welche Füllung und wie viel davon bestimmt, wie es klingt, und wie stark man schüttelt, bestimmt, wie laut es ist. Zum Lied kommt als vierte Größe der Zeitpunkt dazu: Ein Schütteln gehört auf jeden Schlag.",
+   "exemplar": "An der Rassel lässt sich zeigen, wie ein Instrument entsteht: Man sucht Material, baut, hört, ändert und spielt. Dieser Weg wiederholt sich bei jedem selbst gebauten Instrument, nur mit anderem Material.",
+   "zugang": "Die zugeklebte Dose macht neugierig, weil man nur hören und nicht sehen kann. Jedes Kind kommt ohne Lesen hinein, über Lauschen, Nachpatschen und das Schütteln der Probierdosen.",
+   "reduktion": "Gebaut wird nur eine Schüttelrassel mit drei Füllungen. Fachwörter wie Selbstklinger oder Schwingung bleiben weg, weil sie in Klasse 1 nur Wörter wären. Statt Takt und Noten gibt es den Schlag, den man patschen kann.",
+   "methodik": "Erst wird versteckt gehört, dann offen probiert, dann gebaut, weil die Füllung so eine begründete Wahl ist. Das Dirigierspiel liegt vor dem Lied, damit Stopp und leise schon vereinbart sind, wenn gesungen wird. Gebaut wird allein, gehalten zu zweit, damit jedes Kind eine eigene Rassel besitzt und trotzdem niemand beim Kleben allein steht.",
+   "diff": "Alle hören, bauen und spielen. Basis bekommt Vergleichsdosen noch einmal vorgespielt, schon angesetzte Klebestreifen und spielt neben einem sicheren Kind. Erweitert verändert die Füllmenge nach Gehör, beschreibt Klänge mit Wörtern und dirigiert. Entschieden wird am Klebeschritt und beim ersten Patschen: Wer aus dem Schlag fällt, patscht noch eine Runde.",
+   "schwierig": "Die Rasseln klappern dauernd: Sie kommen auf den Boden, bis die Karte erscheint. Beim Lied wird immer schneller geschüttelt: abbrechen, wieder patschen, dann erst rasseln. Ein Deckel geht auf: nicht schimpfen, gemeinsam aufsammeln und doppelt kleben."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können bei versteckt geschüttelten Dosen durch genaues Hinhören die Füllungen Reis und Bohnen unterscheiden.",
+   "Die Schülerinnen und Schüler können aus Dose, Deckel, Klebeband und einer selbst gewählten Füllung fest verschlossen eine eigene Rassel bauen.",
+   "Die Schülerinnen und Schüler können beim Lied „Summ, summ, summ“ im gleichmäßigen Grundschlag das Singen mit der Rassel begleiten.",
+   "Die Schülerinnen und Schüler können auf die Zeichen für laut, leise und Stopp sofort und gemeinsam mit der Rassel reagieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k1",
+   "name": "Meine Rassel: Womit klingt sie wie?",
+   "s": {
+    "titel": "Meine Rassel",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Dose, Deckel, Klebeband und eine Füllung.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Kleine Teile nie an kleine Geschwister geben!",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Baue eine Rassel. Was füllst du ein? Kreuze an.",
+     "loesung": "Zum Beispiel: Reis.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "\n- [Bild 1] Reis\n- [Bild 2] Bohnen\n- [Bild 3] Nudeln",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/ernaehrung/reis.webp",
+       "ratio": 1.316
+      },
+      {
+       "src": "bilder/sachunterricht/ernaehrung/kidneybohnen.webp",
+       "ratio": 0.898
+      },
+      {
+       "src": "bilder/sachunterricht/ernaehrung/nudeln.webp",
+       "ratio": 0.966
+      }
+     ],
+     "bh": 22,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Hör genau hin. Was rasselt? Mache Kreuze.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Rassel",
+       "Reis",
+       "Bohnen"
+      ],
+      [
+       "1",
+       "",
+       "[X]"
+      ],
+      [
+       "2",
+       "[X]",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mache deine Rassel leiser. Was änderst du? Male.",
+     "loesung": "Zum Beispiel: weniger Reis in der Dose.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "n": 1,
+     "h": 32,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ],
+   "von": "ab:musik/instrumente-bauen#k1"
+  }
+ ]
+}

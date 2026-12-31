@@ -1,0 +1,573 @@
+{
+ "thema": "musik/begleiten",
+ "titel": "Offene Hand und Faust: Wir arrangieren und dirigieren",
+ "kurz": "Gruppen bauen zu „Froh zu sein“ aus vier Stimmen eine Begleitung, die nacheinander einsetzt, halten sie in einer Partitur fest und leiten sie selbst.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine mehrstimmige Liedbegleitung in der Gruppe arrangieren und mit vereinbarten Zeichen dirigieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-9",
+    "t": "mit Hilfe vereinbarter und erfundener Zeichen dirigieren"
+   }
+  },
+  "kinderziel": "Heute bauen wir aus vier Stimmen eine eigene Begleitung und leiten sie selbst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer Gruppe mit vier Stimmen",
+     "mass": "im gemeinsamen Schlag",
+     "inhalt": "die eigene Stimme zu „Froh zu sein“",
+     "op": "spielen oder singen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Trommel, den Klanghölzern oder dem Gesang",
+     "erw": "mit den Akkordtönen d, fis, g, h nacheinander als gebrochene Akkorde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Gruppenpartitur",
+     "mass": "mit Anfang und Schluss",
+     "inhalt": "die Reihenfolge der Einsätze",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "nach der vorgeschlagenen Folge Trommel, Grundtöne, Klanghölzer, Gesang",
+     "erw": "mit eigener Folge, einer Pause für eine Stimme und einem Grund dafür"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der eigenen Gruppe",
+     "mass": "für alle gut sichtbar",
+     "inhalt": "Einsatz und Schluss",
+     "op": "anzeigen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden vereinbarten Zeichen für Einsatz und Schluss",
+     "erw": "zusätzlich mit dem Zeichen für leiser oder einem selbst erfundenen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorspiel einer anderen Gruppe",
+     "mass": "mit einem Beispiel aus dem Gehörten",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob Einsätze und Schluss klar waren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Daumen und dem Satzanfang „Den Einsatz habe ich …“",
+     "erw": "mit einem Vorschlag, was die Gruppe beim nächsten Mal ändern kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der stumme Dirigent",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt die Klasse ohne Worte mit der Hand in vier Teile. Gibt jedem Teil nacheinander mit offener Hand ein Zeichen: Teil 1 patscht, Teil 2 klatscht, Teil 3 schnipst oder tippt, Teil 4 summt. Schließt am Ende die Faust.\nFragt: „Woran habt ihr gemerkt, wann ihr dran wart?“\nZeigt dazu die flache Hand, die nach unten geht, für „leiser“.\nHält die drei Zeichen an der Tafel fest und nennt das Ziel.",
+    "kinder": "Machen mit, sobald die Hand auf sie zeigt, und hören bei der Faust auf.\nSagen: „Du hast uns angeschaut“, „Die Faust heißt Stopp“.\nProben die drei Zeichen einmal nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichen zum Dirigieren"
+     }
+    ],
+    "kommentar": "Die Kinder erleben erst, was ein klares Zeichen bewirkt, und benennen es dann. Vier nacheinander einsetzende Teile zeigen schon die Form ihres Arrangements."
+   },
+   {
+    "phase": "Lied und vier Stimmen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt „Froh zu sein bedarf es wenig, und wer froh ist, ist ein König!“ (G-Dur, 4/4, Anfangston hohes d), die Kinder singen nach.\nÜbt beide Schlagstimmen mit allen am Körper und zählt „eins, zwei, drei, vier“: Für die Trommel patschen alle auf 1 und 3, für die Klanghölzer klatschen sie auf 2 und 4.\nSpricht und klopft die Grundtöne: „d, d, g, g“ in jedem Takt.\nZeigt das Gespielte an den Klangbausteinen.",
+    "kinder": "Singen das Lied dreimal.\nPatschen und klatschen auf ihre Schläge.\nSingen „d, d, g, g“ zur Melodie mit.\nEinige probieren es an den Bausteinen.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/begleiten",
+      "name": "Themenseite Begleiten, Liederwerkzeug mit „Froh zu sein bedarf es wenig“, Begleitung ausgeschaltet"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Klangbaustein d, 1 g, 1 Schlägel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stimmen und Tafelbild"
+     }
+    ],
+    "kommentar": "Alle lernen jede Stimme zuerst am Körper. Deshalb kann später jedes Kind eine Stimme übernehmen und der Dirigent weiß, was er leitet."
+   },
+   {
+    "phase": "Wir arrangieren",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet vier Sechsergruppen an vier Plätzen und verteilt Rollenkarten, Instrumente und die Partitur.\nSagt: „Kreuzt an, wer wann spielt. Probt leise. Jedes Kind dirigiert einmal. Wer dirigiert, zählt leise die Takte mit: Vier Takte sind ein Durchgang.“\nGeht herum und fragt: „Wie hört euer Stück auf? Woran merkt es die Trommel?“\nRuft nach 10 Minuten: „Jetzt nur noch eure Endfassung.“",
+    "kinder": "Verteilen die Rollen.\nLegen auf der Partitur fest, welche Stimme in welchem Durchgang spielt.\nProben leise, abwechselnd dirigiert jedes Kind.\nEinigen sich auf die Endfassung und auf ein Kind, das beim Vorspiel dirigiert.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Partitur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 1 Handtrommel, 1 Paar Klanghölzer, Klangbausteine d, fis, g, h, 2 Schlägel"
+     }
+    ],
+    "kommentar": "Die Partitur macht die Entscheidungen sichtbar, sodass die Gruppe über eine Reihenfolge verhandeln kann. Jedes Kind erlebt die Leitung, nicht nur das lauteste.",
+    "auftrag": [
+     "14 Minuten",
+     "Plant, probt und dirigiert euer Stück.",
+     "In der Sechsergruppe mit Rollenkarten",
+     "Partitur und die Zeichen an der Tafel",
+     "Fertig, wenn euer Stück von Anfang bis Schluss klappt.",
+     "Die Gruppe prüft: Waren alle Einsätze klar?",
+     "Unsere Partitur"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe nimmt die vorgeschlagene Folge: ein Durchgang Trommel, dann kommen Grundtöne, Klanghölzer und Gesang dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe wählt eine eigene Folge mit einer Pause für eine Stimme und spielt am Klangbaustein statt d, d, g, g die Akkordtöne d, fis, g, h."
+     }
+    ]
+   },
+   {
+    "phase": "Vorspiel der vier Gruppen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Bittet Gruppe für Gruppe nach vorn und zählt nicht selbst an.\nGibt den Zuhörenden den Auftrag: „Waren Einsätze und Schluss klar?“\nLässt nach jedem Stück mit dem Daumen antworten und nimmt eine kurze Rückmeldung an.",
+    "kinder": "Das dirigierende Kind zählt „eins, zwei, drei, vier“ und zeigt den ersten Einsatz.\nDie Gruppe spielt ihr Stück.\nDie Zuhörenden zeigen den Daumen und sagen zum Beispiel: „Beim dritten Durchgang habe ich den Einsatz gut gesehen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Partitur"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente der Gruppen"
+     }
+    ],
+    "kommentar": "Die Zuhörenden haben eine klare Frage. Wer dirigiert, erfährt sofort, ob das Zeichen ankam."
+   },
+   {
+    "phase": "Reflexion: Was macht ein gutes Zeichen aus?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Welches Zeichen war gut zu verstehen und warum?“ und „Was klang, als eine neue Stimme dazukam?“\nJedes Kind schreibt auf einen Zettel: „Ein gutes Zeichen ist …“",
+    "kinder": "Nennen Beispiele: „Die offene Hand mit Blick“, „Es wurde voller“.\nSchreiben den Satz und geben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel, Stifte"
+     }
+    ],
+    "kommentar": "Der Satz verdichtet die Erfahrung aus Proben und Vorspiel. Die Zettel zeigen der Lehrkraft, was jedes Kind unter Leiten versteht."
+   }
+  ],
+  "material": "4 Handtrommeln, 4 Paar Klanghölzer\nje 4 Klangbausteine d, fis, g und h (oder 4 Glockenspiele) mit 8 Schlägeln, dazu 1 d, 1 g und 1 Schlägel zum Zeigen\nJe Gruppe 1 Blatt „Unsere Partitur“, je Kind 1 Zettel, Stifte\nTablet oder Rechner mit Lautsprecher (nicht nötig, wenn die Lehrkraft selbst singt)",
+  "notizen": "Plan B\n– Zu wenige Instrumente: Trommel patschen, Hölzer klatschen, Grundtöne auf „dum“ singen.\n– Raum zu laut: Zwei Gruppen proben, zwei planen leise auf der Partitur, dann Tausch nach 6 Minuten.\nErwartetes Ergebnis\n– Ein Durchgang sind 4 Takte. Jeder Takt hat D-Dur auf Schlag 1 und 2, G-Dur auf 3 und 4. Gute Stücke beginnen mit einer Stimme und enden gemeinsam auf der Faust.\nOrganisation\n– Stoppzeichen für alle ist die erhobene Hand der Lehrkraft.\n– Beim Proben nur so laut, dass man das eigene Singen hört.\n– Niemand muss allein singen: Zum Gesang gehören immer zwei Kinder.",
+  "sachanalyse": "Leiten\n– Dirigieren heißt, ein Musikstück, ein Orchester oder einen Chor mit den Händen oder mit dem Taktstock zu leiten [[mucddiri 1]]\n– Auch in der Klasse lassen sich Einsätze ohne Worte zeigen, etwa wer gerade an der Reihe ist [[muabrun 79]]\n– Für Anfang und Ende eines Stücks braucht es eindeutige Zeichen [[muawege 9]]\nArrangieren\n– Instrumentengruppen können nacheinander einsetzen, gemeinsam spielen und nacheinander ausgeblendet werden [[muawege 9]]\n– In einem Kanon entsteht Mehrstimmigkeit aus einer Melodie, weil die Stimmen nacheinander einsetzen [[mucdkano 1]]\n– Akkorde lassen sich auf mehrere Kinder verteilen, erklingen ihre Töne nacheinander, spricht man von gebrochenen Akkorden [[mucblbeg 39]]\n– Zu den Hauptstufen in G-Dur gehören die Akkorde G mit g, h, d und D mit d, fis, a [[mucblbeg 38]]\n– Ein Mitspielsatz zu einem Mozartlied sieht zum Beispiel Klangbausteine, Klangstäbe oder Xylophone und Triangel vor, während die Melodie mitgesungen werden kann [[mucmozsp 6]]",
+  "lernvoraussetzungen": "Die Kinder können ein Lied mitsingen, in einer Gruppe Rollen verteilen und auf einfache Zeichen reagieren. Sie haben zu Liedern schon Körperklänge oder Instrumente gespielt. Notenlesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen gleichmäßigen Schlag auch gegen andere Stimmen halten",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Entscheidung aushandeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen beginnen und enden",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das dirigierende Kind zeigt den Einsatz zu spät oder gleichzeitig mit dem Ton."
+    },
+    {
+     "t": "Alle wollen die ganze Zeit spielen, sodass nichts nacheinander einsetzt."
+    },
+    {
+     "t": "Manche beurteilen nur, ob es ihnen gefallen hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgeschlagene Folge und Stimme mit einem Schlagmuster für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gebrochene Akkorde, eigene Folge und erfundenes Zeichen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für die Rückmeldung an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Probeplätze vorbereiten und Instrumente dort bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Den stummen Einstieg und die vier Stimmen einmal selbst ausprobieren",
+    "tage": 2
+   },
+   {
+    "t": "Partitur kopieren, Zeichen- und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Vier Probeplätze festlegen und Instrumente sortieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichen zum Dirigieren",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Einsatz: offene Hand",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Schluss: Faust",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "leiser: Hand runter",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Dirigieren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Trommel: auf 1 und 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klanghölzer: auf 2 und 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grundtöne: d d g g",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gesang",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stimmen und Tafelbild",
+    "art": "text",
+    "text": "Froh zu sein bedarf es wenig (G-Dur, 4/4, ruhig)\nFroh zu sein bedarf es wenig, und wer froh ist, ist ein König!\n\nZählen:        1      2      3      4\nTrommel:     bumm    –    bumm    –\nHölzer:           –    klack    –    klack\nGrundtöne:    d       d       g       g\nErweitert:       d      fis      g       h\n\nWer dirigiert, zählt leise „eins, zwei, drei, vier“ mit. Nach vier Takten beginnt der nächste Durchgang.\nZeichen: offene Hand = Einsatz, Faust = Schluss, flache Hand nach unten = leiser\nSatzanfang: Den Einsatz habe ich … / Ein gutes Zeichen ist …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kanon über den Grundtönen",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Lässt vier Kinder die Grundtöne d, d, g, g spielen.\nWählt ein Kind als Dirigenten: Es zeigt zwei Singgruppen den Einsatz, die zweite nach einem Takt. Später vier Gruppen.",
+   "kinder": "Spielen die Grundtöne durch.\nSingen im Kanon nach dem Zeichen.\nHören, ob die Akkorde auch beim Kanon passen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klangbausteine d und g"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind. Der Kanon passt über dieselben Töne, weil jeder Takt gleich begleitet wird. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Das sehr kurze Lied mit immer gleichem Takt ist ein Baukasten für Begleitung: Jede Stimme passt zu jedem Durchgang. So lässt sich die Form allein durch Einsätze und Schluss gestalten.",
+   "gegenwart": "Dirigenten können Viertklässlern beim Schulchor, bei einer Blaskapelle oder im Fernsehen begegnen. In dieser Stunde stehen sie selbst vor einer Gruppe und führen sie nur mit der Hand.",
+   "zukunft": "Wer eine Form aus Stimmen planen und leiten kann, kann später in der Klassenband oder im Chor eigene Fassungen vorschlagen. Die gebrochenen Akkorde sind der nächste Schritt zum Begleiten mit ganzen Akkorden.",
+   "struktur": "Die Stimmen sind unabhängig voneinander und teilen nur den Schlag und den Akkordwechsel nach zwei Schlägen. Was sich ändert, ist allein, wie viele gleichzeitig spielen, und das entscheidet, wie voll das Stück klingt.",
+   "zugang": "Der stumme Einstieg zeigt, dass eine Hand ohne Worte Musik ordnen kann, und wirft die Frage auf, wie das geht. Die Partitur mit Kreuzen macht diese Ordnung planbar, ohne Noten.",
+   "reduktion": "Das Lied wird nur in seinen zwei Akkorden D und G begleitet, ohne Bordun und Tonarten zu besprechen. Dirigiert werden nur Einsatz, Schluss und leiser. Taktfiguren des Dirigierens bleiben weg, weil sie für vier Gruppen nichts klären.",
+   "methodik": "Alle lernen erst alle Stimmen, dann wird in Sechsergruppen mit festen Rollen gearbeitet. Ein Arrangement im Klassenverband ließe nur wenige mitentscheiden. Das Vorspiel im Kinositz zwingt die Dirigierenden, sich ihrer Gruppe zuzuwenden.",
+   "diff": "Alle planen, spielen und dirigieren. Basis: vorgegebene Folge, ein Schlagmuster, zwei Zeichen. Erweitert: eigene Folge mit Pause, gebrochene Akkorde, drittes Zeichen. Die Lehrkraft entscheidet nach dem ersten Probedurchgang: Hält die Gruppe den Schlag, bekommt sie den Erweiterungsauftrag.",
+   "schwierig": "Zeichen kommen zu spät: auf „vier“ zeigen üben, vor der Eins. Alle spielen sofort gemeinsam: die Partitur auf höchstens eine neue Stimme je Durchgang begrenzen. Die Gruppen übertönen sich: Plätze weit auseinander, mit Fingerkuppen spielen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in einer Gruppe mit vier Stimmen im gemeinsamen Schlag die eigene Stimme zu „Froh zu sein“ spielen oder singen.",
+   "Die Schülerinnen und Schüler können auf der Gruppenpartitur mit Anfang und Schluss die Reihenfolge der Einsätze festlegen.",
+   "Die Schülerinnen und Schüler können vor der eigenen Gruppe für alle gut sichtbar Einsatz und Schluss anzeigen.",
+   "Die Schülerinnen und Schüler können beim Vorspiel einer anderen Gruppe mit einem Beispiel aus dem Gehörten beurteilen, ob Einsätze und Schluss klar waren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Partitur",
+   "s": {
+    "titel": "Unsere Partitur",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Lied:** „Froh zu sein bedarf es wenig“. Ein **Durchgang** ist das Lied einmal ohne Wiederholung, also 4 Takte.\nTrommel: auf 1 und 3. Klanghölzer: auf 2 und 4. Grundtöne: d, d, g, g.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Kreuzt an, welche Stimme in welchem Durchgang spielt. Jede neue Stimme kommt allein dazu.",
+     "loesung": "Zum Beispiel: Trommel 1 bis 6, Grundtöne 2 bis 6, Klanghölzer 3 bis 5, Gesang 4 bis 6.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Stimme",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "Trommel",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Grundtöne",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Klanghölzer",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Gesang",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 7,
+     "kopf": true,
+     "zh": 14,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wie fängt euer Stück an und wie hört es auf? Schreibt die Zeichen auf.",
+     "loesung": "Zum Beispiel: Anfang mit offener Hand zur Trommel. Schluss mit der Faust für alle.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Die Klangbausteine spielen jetzt d, fis, g, h. Welcher Ton passt zu welchem Akkord? Begründet.",
+     "loesung": "d und fis gehören zum Akkord D (d, fis, a). g und h gehören zum Akkord G (g, h, d).",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "spielen"
+     ]
+    }
+   ]
+  }
+ ]
+}

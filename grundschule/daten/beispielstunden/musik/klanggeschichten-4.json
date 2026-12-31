@@ -1,0 +1,719 @@
+{
+ "thema": "musik/klanggeschichten",
+ "titel": "Die Nacht im Zelt: Wir produzieren eine Hörspielszene",
+ "kurz": "Vier Gruppen wählen Geräusche für je einen Teil der Geschichte, proben mit Regie, nehmen auf, überarbeiten und führen das ganze Hörspiel auf.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Hörspielszene mit Stimmen und Geräuschen gestalten, aufnehmen und überarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-11",
+    "t": "fächerverbindende Projekte mit musikalischer Gestaltung unterstützen, z. B. Hörspiel, Klanggeschichte, Video- oder Fotostory (DB) (BO) (BNE),"
+   }
+  },
+  "kinderziel": "Heute machen wir ein Hörspiel, bei dem man alles vor sich sieht, obwohl man nur hört.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören mit geschlossenen Augen",
+     "mass": "anhand einzelner Geräusche",
+     "inhalt": "den Ort und die Handlung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz zu einem Geräusch",
+     "erw": "und erklären, welches Geräusch die Stimmung macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für eine Hörspielszene aus Alltagsdingen und Instrumenten",
+     "mass": "glaubwürdig und sparsam",
+     "inhalt": "passende Geräusche",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für drei Stellen mit den vorgeschlagenen Dingen",
+     "erw": "und eine Atmo sowie ein Geräusch für etwas Unhörbares ergänzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe vor Aufnahmegerät und Klasse",
+     "mass": "ohne die Sprache zu verdecken",
+     "inhalt": "die eigene Szene mit verteilten Rollen",
+     "op": "aufführen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Rolle und dem Zeichen der Regie",
+     "erw": "als Regie alle Einsätze mit Handzeichen leiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Abhören der ersten Aufnahme",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Änderung an der Szene",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Prüffragen als Satzanfang",
+     "erw": "mit zwei Änderungen und dem Vergleich beider Fassungen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Augen zu, wo sind wir?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet alle, die Augen zu schließen oder auf den Boden zu schauen, und macht nacheinander die vier Geräusche von der Karte.\nFragt: „Wo seid ihr gerade? Was passiert? Welches Geräusch hat euch das verraten?“\nWiederholt die vier Geräusche, die Kinder dürfen zusehen: „Womit war das gemacht?“\nSagt: „Ein Hörspiel erzählt nur für die Ohren. Heute macht ihr eines.“",
+    "kinder": "Lauschen ohne zu sprechen.\nBeschreiben ihr Bild, zum Beispiel: „Draußen, jemand öffnet ein Zelt.“\nStaunen, dass ein Säckchen Reis nach Schritten klingen kann.\nSammeln, was ein Hörspiel braucht: Stimmen, Geräusche, Pausen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Einstiegsgeräusche"
+     },
+     {
+      "typ": "frei",
+      "name": "Anorak mit Reißverschluss, Säckchen mit Reis, Butterbrotpapier, Kugelschreiber"
+     }
+    ],
+    "kommentar": "Die Kinder erleben zuerst als Hörende, was Geräusche leisten. Dass sie oft nicht vom echten Vorbild stammen, macht das Erfinden frei."
+   },
+   {
+    "phase": "Die Nacht im Zelt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest die vier Teile ohne Geräusche vor.\nFragt: „Welche Stellen muss man hören, damit man die Geschichte glaubt?“ und „Was läuft die ganze Zeit im Hintergrund?“\nErklärt die Wörter Geräusch und Atmo an der Tafel.\nBildet 4 Gruppen zu 6 Kindern, verlost die Teile und verteilt die Rollenkarten: Erzählen, Figurenstimmen, dreimal Geräusche, Regie. Das Kind mit den Figurenstimmen spricht alle Figuren und verstellt dabei die Stimme.",
+    "kinder": "Hören zu.\nNennen Stellen: Reißverschluss, Schritte, Klirren, Niesen.\nSagen: „Am Anfang hört man die Grillen, später den Regen.“\nVerteilen die Rollen in der Gruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Textkarten: Die Nacht im Zelt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Erst der ganze Bogen, dann der eigene Teil: So weiß jede Gruppe, was davor und danach klingt. Die Rollen verhindern, dass einige nur zuschauen."
+   },
+   {
+    "phase": "Geräuschwerkstatt",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt auf zwei Materialtische Dinge und Instrumente. Jede Gruppe holt höchstens sechs Dinge auf einmal.\nSagt: „Erst unterstreichen, dann ausprobieren. Schließt beim Testen die Augen: Glaubt ihr das Geräusch?“\nGibt Hinweise nur als Frage: „Was klingt wie Kies? Braucht es hier überhaupt ein Geräusch? Wie hört man, dass Bens Herz klopft?“\nZeigt nach 12 Minuten die Faust und lässt die Tabelle fertig ausfüllen.",
+    "kinder": "Lesen ihren Teil mit verteilten Rollen.\nProbieren Dinge und Stimme aus und hören einander mit geschlossenen Augen zu.\nVerwerfen Klänge und wählen neue.\nTragen Stelle, Geräusch, Gegenstand und Name in den Plan ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Geräuschplan"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Materialtische"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Textkarten: Die Nacht im Zelt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Ausprobieren vor dem Aufschreiben hält die Auswahl am Ohr. Die begrenzte Zahl der Dinge zwingt dazu, sich zu entscheiden.",
+    "auftrag": [
+     "15 Minuten",
+     "Findet die Geräusche für euren Teil.",
+     "In der Gruppe zu sechst",
+     "Materialtische und Textkarte",
+     "Fertig, wenn der Geräuschplan ausgefüllt ist.",
+     "Testhören mit geschlossenen Augen",
+     "Geräuschplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Stellen vertonen, die Dinge aus den Vorschlägen auf dem Materialtisch nehmen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine Atmo ergänzen und etwas hörbar machen, das man eigentlich nicht hört, zum Beispiel die Angst."
+     }
+    ]
+   },
+   {
+    "phase": "Proben mit Regie",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt die Gruppen möglichst weit, wenn möglich auch in Flur oder Nebenraum in Sichtweite.\nSagt: „Die Regie zeigt jeden Einsatz. Offene Hand: anfangen. Faust: aufhören. Während jemand spricht, ist das Geräusch leise oder still.“\nHört bei jeder Gruppe einmal zu und fragt: „Habe ich jeden Satz verstanden?“",
+    "kinder": "Proben den Teil mindestens dreimal ganz durch.\nDie Regie zählt still bis drei, gibt das erste Zeichen und am Ende die Faust.\nStellen leiser oder kürzen, wenn ein Satz untergeht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Geräuschplan"
+     },
+     {
+      "typ": "frei",
+      "name": "ausgewählte Dinge und Instrumente"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regiezeichen und Prüffragen"
+     }
+    ],
+    "kommentar": "Erst das wiederholte Durchspielen macht aus Einfällen eine Szene. Die Regie übernimmt, was sonst die Lehrkraft täte.",
+    "auftrag": [
+     "12 Minuten",
+     "Probt eure Szene mit allen Einsätzen.",
+     "In der Gruppe zu sechst",
+     "Regiezeichen und Geräuschplan",
+     "Fertig, wenn ihr zweimal ohne Abbruch durchkommt.",
+     "Die Regie prüft, ob man jeden Satz versteht.",
+     "Aufnahmereife Szene"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Leise wie in der Nacht",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Alle stehen auf. Ich mache ein Geräusch, ihr bewegt euch dazu.“\nRaschelt, tappt, klirrt und niest nacheinander. Zum Schluss Stille: Alle stehen wie ein Zelt.",
+    "kinder": "Schleichen auf der Stelle, ducken sich, schrecken auf, schütteln sich beim Niesen.\nStehen still.",
+    "medien": [],
+    "kommentar": "Nach der langen Gruppenarbeit brauchen Körper und Ohren einen Wechsel. Die Geräusche bleiben beim Thema."
+   },
+   {
+    "phase": "Erste Aufnahme und Abhören",
+    "min": 14,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Erklärt: „Bei der Aufnahme ist der ganze Raum still. Das Mikrofon hört auch Stühle und Flüstern.“\nGibt jeder zuhörenden Gruppe eine Prüffrage.\nNimmt Teil für Teil auf, zählt jeweils mit den Fingern drei, zwei, eins. Je Gruppe sind etwa 3 Minuten Zeit für Aufnahme, Abhören und Rückmeldung.\nSpielt jede Aufnahme sofort vor. Die anderen hören mit geschlossenen Augen und antworten auf ihre Prüffrage.\nDie Gruppe notiert, was sie ändern will.",
+    "kinder": "Spielen ihren Teil vor dem Gerät.\nHören die Aufnahme.\nGeben Rückmeldung: „Den Reißverschluss habe ich gesehen. Die Schritte waren lauter als Ben.“\nSchreiben zwei Änderungen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tablet oder Aufnahmegerät der Schule mit Lautsprecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regiezeichen und Prüffragen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Geräuschplan"
+     }
+    ],
+    "kommentar": "In der Aufnahme hört die Gruppe sich selbst von außen. Die Rückmeldung zuerst von den Zuhörenden zeigt, was ohne Bild ankommt."
+   },
+   {
+    "phase": "Überarbeiten",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Ändert höchstens zwei Dinge. Probiert aus, ob es besser ist.“\nFragt bei den Gruppen: „Was habt ihr geändert? Warum?“",
+    "kinder": "Stellen Lautstärke, Zeitpunkt oder Gegenstand um, streichen überflüssige Geräusche.\nProben die geänderten Stellen und dann den ganzen Teil.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Geräuschplan"
+     },
+     {
+      "typ": "frei",
+      "name": "ausgewählte Dinge und Instrumente"
+     }
+    ],
+    "kommentar": "Die Begrenzung auf zwei Änderungen lenkt auf das Wichtigste. So bleibt der Grund jeder Änderung bewusst.",
+    "auftrag": [
+     "10 Minuten",
+     "Verbessert zwei Stellen und probt neu.",
+     "In der Gruppe zu sechst",
+     "Prüffragen und Notizen",
+     "Fertig, wenn die geänderte Szene einmal ganz gelaufen ist.",
+     "Die Regie prüft mit den Prüffragen.",
+     "Überarbeitete Szene"
+    ]
+   },
+   {
+    "phase": "Uraufführung des ganzen Hörspiels",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt die vier Gruppen in der Reihenfolge der Teile nebeneinander.\nStartet eine einzige Aufnahme und gibt nur zwischen den Teilen ein Zeichen.\nSpielt das ganze Hörspiel vor, alle hören mit geschlossenen Augen.",
+    "kinder": "Führen die vier Teile ohne Unterbrechung auf.\nHalten beim Spielen der anderen die Dinge still.\nHören das Ergebnis.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahmegerät, Dinge und Instrumente"
+     }
+    ],
+    "kommentar": "Aus vier Teilen wird ein Werk. Die Stille der wartenden Gruppen gehört zur Leistung."
+   },
+   {
+    "phase": "Reflexion: Was habt ihr gesehen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Fragt: „Welches Bild hattest du beim Hören vor Augen? Welches Geräusch hat es gemacht?“\nFragt je Gruppe: „Was habt ihr geändert, und war es besser?“\nFragt: „Wann war etwas zu viel?“\nSammelt an der Tafel: gute Geräusche passen, kommen rechtzeitig und verdecken keine Stimme.",
+    "kinder": "Nennen ein Bild und das Geräusch dazu.\nBerichten von einer Änderung und begründen.\nAntworten zum Beispiel: „Als der Regen so laut war.“\nErgänzen die Sammlung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Sammlung am Ende stammt aus eigenen Aufnahmen. Sie lässt sich beim nächsten Hörspiel als Prüfliste nutzen."
+   }
+  ],
+  "material": "1 Tablet oder Aufnahmegerät der Schule mit Lautsprecher, aufgeladen\nJe Gruppe (4 Gruppen): 1 Geräuschplan, 6 Textkarten ihres Teils, Rollenkarten, Stifte\nZwei Materialtische: 2 Anoraks mit Reißverschluss, 2 Säckchen mit Reis, Butterbrotpapier, Zeitung, 2 Kämme, 2 Kugelschreiber, 3 Metalllöffel, 3 Tassen, 2 Drahtsiebe mit getrockneten Erbsen, 2 Rahmentrommeln, 2 Paar Klanghölzer, 1 Glockenspiel mit Schlägeln",
+  "notizen": "Plan B\n– Kein Aufnahmegerät: Die Gruppen spielen hinter einem Tuch oder mit dem Rücken zum Publikum, die anderen hören mit geschlossenen Augen.\n– Zu laut: Zwei Gruppen proben flüsternd nur den Text, während die anderen Geräusche testen, dann Wechsel.\n– Zeit knapp: Nur eine Änderung je Gruppe.\nErwartete Ergebnisse\n– Reißverschluss am Anorak, Schritte mit dem Reissäckchen, Klirren mit Löffel und Tasse, Regen mit Erbsen im Sieb, Grillen mit Kamm, Herzklopfen mit den Fingern auf der Trommel.\nSicherheit\n– Erbsen und Reis bleiben im Sieb oder Säckchen, nichts in Mund, Nase oder Ohr. Verschüttetes sofort aufheben. Tassen nur am Tisch.\nOrganisation\n– Stopp-Zeichen ist die geschlossene Faust.\n– Aufnahmen nur mit Schulgerät und nach den Regeln der Schule zum Datenschutz. Wer nicht sprechen möchte, macht Geräusche oder Regie.",
+  "sachanalyse": "Das Hörspiel\n– Das Hörspiel ist eine „an die technischen Möglichkeiten des Rundfunks gebundene, auf das Akustische ausgerichtete dramatische Gattung“ [[mucdwhsp 1]]\n– Seine Welt entsteht neben Stimmen und Texten vor allem durch Geräusche [[mucaxdg 14]]\n– Geräusche helfen, sich den Raum vorzustellen oder Gefühle zu zeigen, und können eine neue Szene markieren [[mucaxdg 13]]\n– Länger andauernde Hintergrundgeräusche nennt man Atmosphäre, kurz Atmo [[mucaxdg 14]]\nGute Geräusche\n– Es braucht nur die Geräusche, die eine Geschichte glaubwürdig machen, unpassende stören [[mucaxdg 14]]\n– Gute Geräusche fügen sich unauffällig ein, achtet man ständig auf sie, wirken sie überzogen [[mucaxdg 15]]\n– Ein Geräusch muss nicht vom echten Vorbild stammen, Hufschlag lässt sich zum Beispiel mit Kokosnussschalen nachahmen [[mucaxdg 17]]\n– Auch eigentlich Unhörbares wie Angst oder ein Schatten kann hörbar gemacht werden [[mucnacht 17]]\nAufnehmen und gestalten\n– Ein Mikrofon hört anders als ein Mensch, es blendet nichts aus [[mucaxdg 15]]\n– Beim Anhören einer Aufnahme wird geprüft, ob die Klänge passen, zu kurz oder zu lang sind oder die Sprache verdecken, dann wird überarbeitet und neu aufgenommen [[mucnacht 17]]\n– Bei längeren Geschichten kann jede Gruppe einen Teil gestalten, am Ende werden die Teile zusammengefügt [[mucnacht 15]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Dialoge mit verteilten Rollen und können in einer Gruppe selbstständig planen. Sie haben Erfahrung damit, Instrumente auf ein Zeichen hin zu spielen und zu stoppen. Hörspiele kennen sie aus dem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Sätze deutlich und in passender Lautstärke vorlesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Zuhören Geräusche voneinander unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Kritik an einem Ergebnis annehmen und sachlich äußern",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr Geräusche, desto besser ist das Hörspiel."
+    },
+    {
+     "t": "Ein Geräusch muss mit dem echten Gegenstand gemacht werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgeschlagene Dinge, eine feste Rolle und Satzanfänge für die Rückmeldung als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Regie, Atmo und ein Geräusch für Unhörbares als Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Geräusch, Atmo, Einsatz und Regie an der Tafel festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Einverständnis für Tonaufnahmen und Ausweichraum vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Klären, ob für alle Kinder Tonaufnahmen erlaubt sind",
+    "tage": 7
+   },
+   {
+    "t": "Geräuschdinge sammeln oder bei Eltern erbitten",
+    "tage": 5
+   },
+   {
+    "t": "Aufnahme mit dem Schulgerät ausprobieren und das Gerät laden",
+    "tage": 1
+   },
+   {
+    "t": "Textkarten und Rollenkarten drucken, Geräuschplan viermal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Einstiegsgeräusche einmal üben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Einstiegsgeräusche",
+    "art": "text",
+    "text": "Nacheinander, dazwischen jeweils kurz still:\n1. Den Reißverschluss eines Anoraks langsam hochziehen.\n2. Ein Säckchen mit Reis fünfmal drücken, wie Schritte.\n3. Butterbrotpapier leise knüllen.\n4. Einen Kugelschreiber einmal klicken."
+   },
+   {
+    "id": "k2",
+    "name": "Textkarten: Die Nacht im Zelt",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Teil 1: Gute Nacht\nErzählen: Es ist Abend. Mira und Ben schlafen zum ersten Mal im Zelt.\nBen: Mach den Reißverschluss zu!\nErzählen: Im Garten zirpen die Grillen. Weit weg bellt ein Hund.\nMira: Gute Nacht, Ben. Ich mache die Lampe aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Teil 2: Schritte\nErzählen: Mitten in der Nacht wacht Ben auf. Auf dem Kies knirscht es.\nBen: Mira! Hörst du das?\nErzählen: Die Schritte kommen näher. Bens Herz klopft schnell.\nMira: Da klirrt etwas.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Teil 3: Der Schatten\nErzählen: Der Wind rüttelt am Zelt. Es beginnt zu regnen.\nBen: Da ist ein Schatten am Zelt!\nErzählen: Der Schatten bleibt stehen. Wieder klirrt es.\nMira: Ich mache die Lampe an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Teil 4: Besuch\nErzählen: Der Reißverschluss geht langsam auf.\nOma: Hatschi! Ich bringe euch Kakao.\nBen: Oma! Du warst der Schatten!\nErzählen: Alle drei lachen. Sie trinken, und der Regen hört auf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Erzählen",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Figurenstimmen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Geräusche 1",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Geräusche 2",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Geräusche 3 und Atmo",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Regie",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regiezeichen und Prüffragen",
+    "art": "text",
+    "text": "Regiezeichen\nOffene Hand: anfangen\nHand flach nach unten: leiser\nFaust: aufhören\n\nPrüffragen\nVersteht man jeden Satz?\nGlaubt man jedes Geräusch?\nKommt es zur richtigen Zeit?\nIst ein Geräusch überflüssig?\n\nSatzanfänge\nIch habe vor mir gesehen, wie …\nIch würde … ändern, weil …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Vorspann",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Viele Hörspiele beginnen mit einem Erkennungsklang. Erfindet einen, der höchstens zehn Sekunden dauert und an dem man die Nacht im Zelt erkennt.“",
+   "kinder": "Erfinden in der Gruppe einen kurzen Vorspann, zum Beispiel Grillen, Reißverschluss und zwei Töne am Glockenspiel.\nSpielen ihn vor, die Klasse wählt einen für die Aufnahme.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Dinge und Instrumente der Materialtische"
+    }
+   ],
+   "kommentar": "Die Kinder verdichten die Stimmung der ganzen Geschichte in wenige Klänge. Lohnt sich, wenn die Aufnahmen schneller gelingen als geplant."
+  },
+  "dida": {
+   "exemplar": "Die Nacht im Zelt zeigt das Grundproblem jedes Hörspiels: Ort, Bewegung und Gefühl müssen ohne Bild verständlich werden. Wer hier Geräusche auswählt, aufnimmt und prüft, hat ein Verfahren erprobt, das sich auf jeden anderen Text anwenden lässt.",
+   "gegenwart": "Wer Hörspiele zum Einschlafen oder unterwegs hört, fragt selten, wie die Geräusche entstehen. Zelten und unheimliche Geräusche in der Nacht kennen viele Viertklässler aus eigenem Erleben oder aus Geschichten.",
+   "zukunft": "In den folgenden Schuljahren planen die Kinder Audiobeiträge, vertonen Filme und arbeiten mit digitalen Werkzeugen. Dafür brauchen sie das, was hier geübt wird: auswählen, aufnehmen, kritisch anhören und gezielt ändern.",
+   "struktur": "Stimmen tragen die Handlung, einzelne Geräusche zeigen, was geschieht, die Atmo sagt, wo es geschieht. Alles steht in einem Verhältnis von Zeit und Lautstärke: Ein Geräusch wirkt nur, wenn es rechtzeitig kommt und die Sprache nicht verdeckt.",
+   "zugang": "Vier Geräusche bei geschlossenen Augen lassen sofort Bilder entstehen und werfen die Frage auf, womit sie gemacht wurden. Die Auflösung der Geschichte ist harmlos und komisch, so bleibt die Spannung für alle gut auszuhalten.",
+   "reduktion": "Die Geschichte ist vorgegeben und in vier kurze Teile gegliedert, damit die Zeit den Geräuschen gehört. Schnitt, Mischen und Effekte am Gerät bleiben weg. Die Aufnahme dient als Spiegel zum Überarbeiten, nicht als fertiges Rundfunkstück.",
+   "methodik": "Nach dem Hören folgen Planen, Proben, Aufnehmen, Ändern und erneut Aufnehmen. Der zweite Durchgang ist fest eingeplant, weil erst er die Kritik wirksam macht. Die erste Aufnahme geschieht vor allen, damit ein Gerät genügt und jede Gruppe Zuhörende hat.",
+   "diff": "Alle übernehmen eine Rolle und prüfen die Aufnahme. Basis: drei Stellen, vorgeschlagene Dinge, feste Rolle, Satzanfänge. Erweitert: Regie, Atmo, hörbare Angst und zwei begründete Änderungen. Die Lehrkraft entscheidet beim ersten Rundgang, welche Gruppe die Zahl der Stellen verringert.",
+   "schwierig": "Alle Geräusche sind gleich laut: die Regie lässt einen Durchgang nur mit Sprache laufen und setzt die Geräusche einzeln dazu. Gelächter bei der Aufnahme: kurz unterbrechen, gemeinsam bis fünf schweigen, neu beginnen. Streit um Rollen: Die Rollenkarten werden gezogen, getauscht wird erst beim nächsten Hörspiel."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören mit geschlossenen Augen anhand einzelner Geräusche den Ort und die Handlung beschreiben.",
+   "Die Schülerinnen und Schüler können für eine Hörspielszene aus Alltagsdingen und Instrumenten glaubwürdig und sparsam passende Geräusche auswählen.",
+   "Die Schülerinnen und Schüler können in der Gruppe vor Aufnahmegerät und Klasse ohne die Sprache zu verdecken die eigene Szene mit verteilten Rollen aufführen.",
+   "Die Schülerinnen und Schüler können nach dem Abhören der ersten Aufnahme nachvollziehbar eine Änderung an der Szene begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Geräuschplan",
+   "s": {
+    "titel": "Unser Geräuschplan",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Unser Teil** (Nummer und Überschrift):",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "z": 1,
+     "lin": "",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    },
+    {
+     "anw": "Unterstreicht auf der Textkarte, was man hören muss. Tragt es ein und probiert Klänge aus.",
+     "loesung": "Zum Beispiel: Ben sagt „Reißverschluss zu“, ein Zippen, Anorak, Geräusche 1.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Stelle im Text",
+       "Geräusch",
+       "Womit?",
+       "Wer?"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "55,40,48,27",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Atmo passt im Hintergrund? Wie macht ihr sie, damit man die Stimmen noch versteht?",
+     "loesung": "Zum Beispiel: Grillen mit Kamm und Fingernagel, sehr leise und mit Pausen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Hört eure erste Aufnahme. Was ändert ihr? Nennt zwei Änderungen und begründet sie.",
+     "loesung": "Zum Beispiel: Die Schritte leiser, weil man Ben nicht versteht. Das Klirren früher, damit es zum Satz passt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}
