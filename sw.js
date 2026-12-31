@@ -100,7 +100,7 @@ async function ersetzen(c, req, r) {
   await c.put(req, r);
 }
 /* Vogelmodelle (je rund 0,2 MB): Wer in der Sammlung alle 3D-Vögel durchblättert, hätte sonst über 70 MB auf dem Gerät. Die zuletzt geholten bleiben, das Offline-Paket ist nicht betroffen */
-const MODELL = /^grundschule\/bilder\/voegel\/3d\/.+\.v3d$/, MODELLE_HOECHSTENS = 40; let modelleGeholt = 0;
+const MODELL = /^grundschule\/bilder\/voegel\/3d\/.+\.[vb]3d$/, MODELLE_HOECHSTENS = 40; let modelleGeholt = 0;
 async function modelleBegrenzen(c) {
   if (modelleGeholt++ % 5) return; // das Verzeichnis nicht bei jedem Vogel durchgehen
   const l = (await c.keys()).filter((q) => MODELL.test(pfadVon(new URL(q.url)))); // älteste zuerst

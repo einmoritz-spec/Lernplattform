@@ -1,0 +1,10 @@
+"use strict";
+const klemm = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mi = (a, b, t) => a + (b - a) * t, auf = (a, b, x) => { x = klemm((x - a) / (b - a)); return x * x * (3 - 2 * x); };
+const V = { p: (a, b, s = 1) => [a[0] + b[0] * s, a[1] + b[1] * s, a[2] + b[2] * s], m: (a, s) => [a[0] * s, a[1] * s, a[2] * s], k: (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], x: (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], l: a => Math.hypot(a[0], a[1], a[2]), e: a => { const l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; }, mi: (a, b, t) => a.map((x, i) => mi(x, b[i], t)) };
+const zufall = s => () => { s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+/* glatte Kurve durch Stützstellen, u von 0 bis n-1 */
+const kurve = (P, u) => { const n = P.length, i = Math.min(n - 2, Math.max(0, Math.floor(u))), t = u - i, a = P[Math.max(0, i - 1)], b = P[i], c = P[i + 1], d = P[Math.min(n - 1, i + 2)]; return b.map((_, k) => .5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t * t * t)); };
+/* wertweise lineare Tabelle [[x, y], ...] */
+const tafel = (T, x) => { if (x <= T[0][0]) return T[0][1]; for (let i = 1; i < T.length; i++) if (x <= T[i][0]) return mi(T[i - 1][1], T[i][1], (x - T[i - 1][0]) / (T[i][0] - T[i - 1][0])); return T.at(-1)[1]; };
+const rausch = (() => { const h = (x, y, z) => { const s = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return s - Math.floor(s); }; return (x, y, z) => { const i = [x, y, z].map(Math.floor), f = [x - i[0], y - i[1], z - i[2]].map(t => t * t * (3 - 2 * t)); let s = 0; for (let a = 0; a < 8; a++) { const d = [a & 1, a >> 1 & 1, a >> 2]; s += h(i[0] + d[0], i[1] + d[1], i[2] + d[2]) * d.reduce((g, e, k) => g * (e ? f[k] : 1 - f[k]), 1); } return s; }; })();
+module.exports = { klemm, mi, auf, V, zufall, kurve, tafel, rausch };
