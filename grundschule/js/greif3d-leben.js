@@ -165,8 +165,10 @@ const SAETZE = { /* Segler: Folge schneller flacher Schläge, dann lange Gleitst
     rufen: { g: 2.6, d: function () { return 1.0 + this.n * R.takt + .8; }, los: function () { this.n = 3 + Math.floor(w.zz() * R.n); w.blick.kd = w.zw(-.5, .5); w.blick.kn = R.kn; w.blick.kr = 0; }, tu: function (t) { const x = (t - .8) / R.takt, i = Math.floor(x), f = x - i, an = w.puls(t, .05, .7, .8 + this.n * R.takt, 1.5 + this.n * R.takt), drin = t > .8 && i < this.n, ku = drin ? w.puls(f, 0, .06, .16, .26) : 0, kuk = drin ? w.puls(f, .32, .39, .52, .66) : 0, s = Math.max(ku, .85 * kuk); w.naechst = w.T + .8; w.Z.schnabel = R.offen * s; w.Z.kehle = R.kehle * Math.max(ku, kuk); w.Z.kn = w.blick.kn * an + .05 * ku - .04 * kuk; w.Z.kx = 1.2 * an; w.Z.ky = -.7 * an; w.Z.nick = -.20 * an - .03 * s; w.Z.h0 = w.Z.h1 = .85 * an; w.Z.schwanz = .30 * an + .04 * s; w.Z.faecher = .28 * an; w.Z.plust = .08 * an; } }
   }; }
 }, /* Wiedehopf: stochert am Boden mit dem langen Schnabel, auf dem Ast nicht */ wiedehopf: {
-  taten: function (w) { return w.ast ? {} : {
-    picken: { g: 4.5, d: function () { return 1.6 + this.n * .62; }, los: function () { this.n = 3 + Math.floor(w.zz() * 5); this.kd = w.zw(-.3, .3); w.blick.kd = 0; w.blick.kn = 0; w.blick.kr = 0; }, tu: function (t, d) { const e = w.puls(t, 0, .55, d - .7, d - .1), x = (t - .6) / .62, f = x - Math.floor(x), s = t > .6 && x < this.n ? w.puls(f, .05, .3, .5, .9) : 0, stoch = s * Math.sin(t * 2 * Math.PI * 7); w.naechst = w.T + .8; w.Z.halt = 1 - e; w.Z.kd = this.kd * e; w.Z.nick = -.40 * e - .12 * s; w.Z.kn = -.78 * e - .2 * s; w.Z.hv = 1.4 * e + .9 * s + .25 * stoch; w.Z.hh = -1.6 * e - 1.4 * s + .2 * stoch; w.Z.schnabel = .05 * s * Math.max(0, stoch); w.Z.duck = .25 * e; } }
+  taten: function (w) { return {
+    /* Haube wie einen Fächer aufstellen, kurz zeigen, wieder anlegen; beim Rufen halb */
+    haube: { g: 2.2, d: function () { return w.zw(3, 5.5); }, los: function () { w.blick.kd = w.zw(-.6, .6); w.blick.kn = .05; w.blick.kr = 0; }, tu: function (t, d) { const e = w.puls(t, .1, .5, d - 1, d - .3); w.naechst = w.T + .8; w.Z.haube = e; w.Z.hh = .5 * e; w.Z.nick = .05 * e; } },
+    ...(w.ast ? {} : { picken: { g: 4.5, d: function () { return 1.6 + this.n * .62; }, los: function () { this.n = 3 + Math.floor(w.zz() * 5); this.kd = w.zw(-.3, .3); w.blick.kd = 0; w.blick.kn = 0; w.blick.kr = 0; }, tu: function (t, d) { const e = w.puls(t, 0, .55, d - .7, d - .1), x = (t - .6) / .62, f = x - Math.floor(x), s = t > .6 && x < this.n ? w.puls(f, .05, .3, .5, .9) : 0, stoch = s * Math.sin(t * 2 * Math.PI * 7); w.naechst = w.T + .8; w.Z.halt = 1 - e; w.Z.kd = this.kd * e; w.Z.nick = -.40 * e - .12 * s; w.Z.kn = -.78 * e - .2 * s; w.Z.hv = 1.4 * e + .9 * s + .25 * stoch; w.Z.hh = -1.6 * e - 1.4 * s + .2 * stoch; w.Z.schnabel = .05 * s * Math.max(0, stoch); w.Z.duck = .25 * e; } } })
   }; }
 }, falke: {
   taten: function (w) { return {
@@ -274,7 +276,7 @@ function leben(art, wahl = {}) {
   let s = ((wahl.saat || 1 + Math.random() * 1e6 | 0) * 7919 + 13) % 2147483647 || 1; const zz = () => (s = s * 16807 % 2147483647) / 2147483647, zw = (a, b) => a + (b - a) * zz(), wurf = () => zz() < .5 ? 1 : -1;
   for (let i = 0; i < 5; i++) zz();
   const H = leer(), F = {}, neu = (f, d, ...n) => n.forEach(x => F[x] = new Feder(f, d));
-  neu(3.0, 1, "kd", "kn", "kr"); neu(2.6, 1, "kx", "ky", "kz", "hv", "hh", "hs"); neu(1.5, .9, "nick", "duck"); /* kleine, schnelle Vögel */ if (C.flink !== 1) for (const n of ["kd", "kn", "kr", "kx", "ky", "kz", "hv", "hh", "hs", "nick", "duck"]) F[n].f *= C.flink; neu(1.1, 1, "roll", "sx", "sz", "gier"); neu(5, 1, "schnabel", "kehle", "beben", "wedeln", "flattern", "schwirr"); neu(2.2, 1, "hals", "strampel"); neu(1.8, 1, "plust", "lid", "halt");
+  neu(3.0, 1, "kd", "kn", "kr"); neu(2.6, 1, "kx", "ky", "kz", "hv", "hh", "hs"); neu(1.5, .9, "nick", "duck"); /* kleine, schnelle Vögel */ if (C.flink !== 1) for (const n of ["kd", "kn", "kr", "kx", "ky", "kz", "hv", "hh", "hs", "nick", "duck"]) F[n].f *= C.flink; neu(1.1, 1, "roll", "sx", "sz", "gier"); neu(5, 1, "schnabel", "kehle", "beben", "wedeln", "flattern", "schwirr"); neu(2.2, 1, "hals", "strampel"); neu(1.8, 1, "plust", "lid", "halt", "haube");
   neu(2.2, .8, "schwanz", "faecher"); neu(5, .8, "schwanzs"); neu(1.25, 1, "fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "h0", "h1"); neu(1.0, 1, "b0", "b1");
   neu(1.0, 1, "kraft", "stark", "ruettel"); neu(1.7, .72, "px", "py", "pz"); F.halt.setz(1); const LIEGT = SK.LIEGT; if (LIEGT) { neu(3.0, 1, "kw"); neu(5, 1, "stk", "stf", "sth", "hieb"); }
   const Z = {}, blick = { kd: 0, kn: 0, kr: 0 }, bein = [[2, 8.4, -.7, 1, .5], [2, 8.4, -.7, 1, .5]];
@@ -362,7 +364,7 @@ function leben(art, wahl = {}) {
     for (const [n, w] of l) if ((g -= w) <= 0) return n === "fliegen" ? starten() : starte(n); starte("schauen");
   }
 
-  const NULL = ["kx", "ky", "kz", "hv", "hh", "hs", "nick", "duck", "roll", "sx", "sz", "schnabel", "kehle", "plust", "lid", "schwanz", "schwanzs", "faecher", "fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "h0", "h1", "b0", "b1", "px", "py", "pz", "gier", "kraft", "stark", "ruettel", "beben", "wedeln", "flattern", "schwirr", "hals", "strampel"], sitz = {};
+  const NULL = ["kx", "ky", "kz", "hv", "hh", "hs", "nick", "duck", "roll", "sx", "sz", "schnabel", "kehle", "plust", "lid", "schwanz", "schwanzs", "faecher", "fl", "fr", "al", "ar", "hl", "hr", "vl", "vr", "pl", "pr", "last", "h0", "h1", "b0", "b1", "px", "py", "pz", "gier", "kraft", "stark", "ruettel", "beben", "wedeln", "flattern", "schwirr", "hals", "strampel", "haube"], sitz = {};
   function schritt(dt) {
     T += dt; fahrt = 0; Z.stoss = 0; for (const n of NULL) Z[n] = 0; Z.halt = 1; if (LIEGT) Z.stk = Z.stf = Z.sth = Z.hieb = undefined;
     if (F1) fliege(dt); else { if (!tat || T - t0 > tat.dauer) waehle(); if (F1) fliege(0); }
@@ -418,7 +420,7 @@ function leben(art, wahl = {}) {
       if (LIEGT) { h.kw = x.kw; h.x += x.stk; h.schwanz += .07 * x.sth; if (abs(x.hieb) > .001) { const a = klemm(x.hieb), b = klemm(-x.hieb), r = 1 - max(a, b); h.kn *= r; h.kw *= r; h.kd *= r; h.nick += .05 * b - .03 * a; } }
       [h.hv, h.hh, h.hs] = kopfort(h); h.fuss = [0, 1].map(stand); if (LIEGT && abs(x.hieb) > .001) hieb(C, h, x.hieb, boden, platz);
     }
-    h.fl = klemm(h.fl); h.fr = klemm(h.fr); h.faecher = klemm(h.faecher); h.plust = max(0, x.plust); h.kehle = max(0, x.kehle); h.schnabel = max(0, x.schnabel); h.haengt = [klemm(x.h0), klemm(x.h1)];
+    h.fl = klemm(h.fl); h.fr = klemm(h.fr); h.faecher = klemm(h.faecher); h.plust = max(0, x.plust); h.kehle = max(0, x.kehle); h.haube = klemm(x.haube); h.schnabel = max(0, x.schnabel); h.haengt = [klemm(x.h0), klemm(x.h1)];
     const hl = LIEGT && !f ? .55 * auf(.8, 1, klemm(x.hieb)) : 0; h.lid = klemm(max(x.lid, hl, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; h.stoss = Z.stoss || 0 /* „jetzt zugestoßen“, 0 bis 1: eine Tätigkeit setzt Z.stoss, js/vogel3d-fang.js liest es */; const at = sin(T * ZP * .42); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
     const lu = .35 + .65 * w; h.wind = [lu * (.010 * sin(T * 1.3) + .005 * sin(T * 3.1)) + w * .008 * sin(T * 11), 0, lu * .008 * cos(T * 1.7)];
     if (nass) h.linie = 0; if (h.bodenlos) { const b = boden(platz[0], platz[1]); h.y += b; for (const a of h.fuss) a[1] += b * (1 - fest); }

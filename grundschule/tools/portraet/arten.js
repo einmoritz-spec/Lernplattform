@@ -12,7 +12,7 @@ function wahl(g, id) {
   if (g === "tiere") return { gier: 28, ...{ eichhoernchen: { tat: "knabbern", gier: 22 }, feldhamster: { tat: ["maennchen", "aufrichten"], gier: 35 }, murmeltier: { tat: ["maennchen", "aufrichten"], gier: 35 }, schweinswal: { gier: 18 } }[art] };
   if (/-(wasser|flug)$/.test(id)) return null;
   const a = kopf(path.join(__dirname, "../../bilder/voegel/3d", id + ".v3d")), kl = a.wesen?.klettern;
-  if (kl) return { wo: "stamm", kopf: kl, gier: -28 * kl, neig: 4 }; if (art === "mauersegler") return { wo: "flug", gier: 25, neig: 58 };
+  if (kl) return { wo: "stamm", kopf: kl, gier: -28 * kl, neig: 4 }; if (/^(mauersegler|alpensegler)$/.test(art)) return { wo: "flug", gier: 25, neig: 58 };
   if (a.bau === "schwimmer") return { wo: "wasser", gier: 24, neig: 6 }; if (a.bau === "eule") return { wo: "ast", gier: 56, neig: 3, kd: -.4 }; if (a.bau === "greif") return { wo: "ast", gier: 38, neig: 3 };
   if (a.gross) return { wo: AST.has(art) ? "ast" : "boden", gier: 26, neig: 5 }; return { wo: BODEN.has(art) ? "boden" : "ast", gier: 30, neig: 5 };
 }

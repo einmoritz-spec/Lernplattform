@@ -22,7 +22,7 @@ const art = { name: "Sperlingskauz", laenge_cm: 17, spannweite_cm: 36, mcm: .423
     lauffarbe: [222, 214, 196], beinfarbe: [190, 168, 96],
     befiedert: { bis: .95, reihen: 6, L: 1.8, B: .34, dick: .52 },
     bauch: CREME, tarn: { dunkel: [50, 37, 29], braun: [92, 70, 53], hell: [128, 104, 82], weiss: WEISS, unten: [220, 212, 196], baender: [5, 4.5, 4.5], flecken: .55 },
-    gewichte: { schwanz: 4, peilen: 1.6, schauen: 7, kopfdrehen: 1.4, schlafen: .7, rufen: 1.4 },
+    gewichte: { schwanz: 0, peilen: 1.6, schauen: 7, kopfdrehen: 1.4, schlafen: .7, rufen: 1.4 },
     /* gleichmäßige weiche Pfiffe „djü … djü“, dazwischen Schwanzschlagen (Tätigkeit schwanz) */
     vh: { schwanzschlag: 1, flink: 1.6, schlag: 4.4, schlagAbflug: 5.0, bremsschlag: 5.4, rufen: { offen: .2, kehle: .6, kn: .06, reihe: [[0, .25], [1.6, .25], [3.2, .25], [4.8, .25], [6.4, .25]] } }
   }, kleid) };
