@@ -28,7 +28,7 @@ async function backe([id, q, nurHalm, nah, ohneHalm, alt, liste, teil, dazu = []
   const auf2d = () => { const c = document.createElement("canvas"); c.width = c.height = PX; return c; };
   /* Farbe und Deckung in einem Zug, wie in der Nahansicht */
   function male(H, K, punkte, sichtbar, fisch) {
-    B.sonne = H.kipp ? v.e(H.gier < -40 ? [.6, .12, .8] : [.55, .75, .5]) : SONNE; /* Junge im Höhleneingang schauen zum Betrachter: Licht ins Gesicht, wie in js/nah-vogel3d.js */ const leer = () => { gl.viewport(0, 0, PX, PX); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); }; leer(); fisch?.vorn(0, H, null, false);
+    B.sonne = H.kipp ? v.e([.55, .75, .5]) : SONNE; const leer = () => { gl.viewport(0, 0, PX, PX); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); }; leer(); fisch?.vorn(0, H, null, false);
     B.zeichne(H, K, { x: 0, y: 0, w: PX, h: PX, klar: true, vorher: uL => { leer(); if (punkte) { if (!sichtbar) gl.colorMask(false, false, false, false); S.zeichne({ V: K.V, auge: K.auge, uL, sonne: B.sonne }, punkte, { unten: -30, oben: 30 }); gl.colorMask(true, true, true, true); } fisch?.vorher(K.V, K.auge); } }); fisch?.nachher(); fisch?.weg();
     const s = new Uint8Array(PX * PX * 4); gl.readPixels(0, 0, PX, PX, gl.RGBA, gl.UNSIGNED_BYTE, s);
     const c = auf2d(), x = c.getContext("2d"), I = x.createImageData(PX, PX), o = I.data; for (let y = 0; y < PX; y++) for (let X = 0; X < PX; X++) { const i = ((PX - 1 - y) * PX + X) * 4, j = (y * PX + X) * 4, a = s[i + 3]; if (a < 2) continue; for (let n = 0; n < 3; n++) o[j + n] = Math.min(255, s[i + n] * 255 / a); o[j + 3] = a; } x.putImageData(I, 0, 0); return c;
