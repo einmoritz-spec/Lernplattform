@@ -7,7 +7,7 @@ Stand 31.12.2026, seit dem Umbau auf `tools/greif3d` mit einer Datei je Art. Der
 - **Greif:** eine Datei `arten/<id>.js`, als Kopie von `arten/maeusebussard.js`. Sonst wird nichts geändert: nicht `js/greif3d*.js`, nicht die Werkzeuge, nicht die Datei einer anderen Art.
 - **Krähenvogel:** eine Datei `arten/<id>.js`, als Kopie von `arten/rabenkraehe.js`. Körper, Kopf, Schnabel, Flügel und Schwanz kommen aus `arten/_kraehen.js`, die Art nennt nur ihre Abweichungen (Liste im Kopf der Datei).
 - **Anderer großer Vogel** (Reiher, Gans): dasselbe Gerüst, aber Achse, Gelenke, Kopf, Flügeltafeln und Verhalten neu.
-- **Singvogel oder viele Arten auf einmal**: der Baukasten in `tools/vogel3d` ist schneller, siehe dort `LIES_MICH.md`.
+- **Meise, Goldhähnchen, Kletterer, Fink, Ammer, Sperling:** eine Datei `arten/<id>.js`, als Kopie von `arten/blaumeise.js` (rundlich) oder `arten/buchfink.js` (gestreckt). Alles andere kommt aus `arten/_singvogel.js`: Liste der Maße im Kopf der Datei, Farben der großen Federn als Tabelle `vogel.fluegel({ … })`, Verhalten als Satz „singvogel“.
 - **Säugetier**: `tools/saeuger3d`. Von hier gelten nur Vorgehen und Fehlerliste.
 
 ## Maßstab
@@ -121,6 +121,15 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 - Verhalten: `vh.satz: "kraehe"` (Rufen mit Verbeugung, Picken nur am Boden, Schnabelwetzen nur auf dem Ast), `vh.schwanzwippen` (Häufigkeit) für Elster und Häher.
 - Ob eine Art in der Vogelschau am Boden steht, sagt `BODEN` in `js/vogelschau.js`, für die Sammlung `BODEN` in `tools/portraet/arten.js`.
 
+## Singvögel, Form und Farbe
+
+- Farben am Foto ablesen (weiches Licht) und so eintragen, `_singvogel.js` gleicht Helligkeit und Sättigung des Zeichners aus.
+- Zuerst `achse` (Umriss), `kopfmitte` und `kopf`, dann `aufrecht` für die Haltung. Kleine Vögel sind Kugeln: Rumpfhöhe bei der Blaumeise 19, beim Buchfink 15 von 54 Einheiten. Vom Bein ist nur wenig zu sehen.
+- `kopffarbe` gilt bis auf die obere Brust hinunter und muss dort Brust-, Rücken- und Nackenfarbe selbst zurückgeben, sonst franst ein Kragen aus.
+- Kopfform vor den Farben prüfen, von der Seite, schräg und genau von vorn: Schädel rund und breit, Stirn fällt schräg zum Schnabel ab, Kehle voll. Ein eckiger oder schmaler Kopf fällt sofort auf (Blaumeise, erste Fassung). Dafür in `_singvogel.js`: `kopfbreit`, `kopfhoch`, `winkel` (Mundwinkel), `kehle` (0 bis 1, volle Kehle, die fest am Schädel sitzt), `kopfweit` (wie weit Kopffedern dem Schädel folgen, bei Latz und Kragen größer).
+- Linien am Kopf (Augenstreif, Bartstreif) als Linienzug mit Abstand, siehe `zug` in `blaumeise.js`.
+- Flügelbinden: Es ist nur das hintere Drittel jeder Deckenreihe zu sehen, `spitzelang` also .12 bis .18. Reihen im Muster: ar 2 große, 3 mittlere, 4, 6, 7 kleine Decken, 5 Schulterfedern, 10 Bürzel.
+
 ## Singvögel, Verhalten
 
 `vh.satz: "singvogel"` in der Art-Datei, mehr braucht es nicht. Der Satz bringt eigene Grundwerte mit (`SAETZE.singvogel.grund` in `js/greif3d-leben.js`), `vh` der Art nennt nur Abweichungen und hat Vorrang. Tätigkeiten: schauen, ruhen, singen, rufen, huepfen oder laufen, picken (Boden), wetzen (Ast), putzen, schuetteln, strecken, bein, lockern, dazu nach Schalter picken auf dem Ast, knicksen, schwanzwippen, klettern. Häufigkeit und Abschalten über `app.wesen.gewichte`.
@@ -151,6 +160,11 @@ Immer als Verhältnis, nie nach Gefühl. Kopffotos aus der Nähe verzerren, desh
 Immer an die Art anpassen: `nick` (Rumpf waagerecht im Flug), `flugfuss`, `beinMax`, `bein`, `putz`, `flug.kopf`, wie bei Greifen und Krähen. Kletterer: `app.wesen.klettern: 1` (Kleiber -1: +x zeigt am Stamm nach unten). Läufer nur über `vh.laufen`.
 Ort: Ohne `raum` (Heranzoomen, Werkzeuge) bleibt der Vogel auf der Stelle, hüpft selten und klettert nicht. Die Vogelschau gibt Raum mit. Knopfnamen stehen in `TATEN` in `js/vogelschau.js`.
 Ansehen: `node film.js <id> --bogen <ordner>` nimmt die Szenen der Singvögel von selbst, einzeln `huepfen huepfast laufen picken pickast klettern auf bogenflug ab abboden singen wetzen knicksen wippen`.
+
+## Bilder für die Startseite
+
+- `blatt.js` malt Kletterer mit `wesen.klettern: 1` (Baumläufer, Mauerläufer) von selbst senkrecht am Stamm, der Kleiber sitzt normal. `kohlmeise-w` und `sommergoldhaehnchen-w` haben kein eigenes Fernblatt.
+- Arten am Halm haben ein zweites Blatt: `node blatt.js bartmeise --eintrag bartmeise-halm`.
 
 ## Drosseln, Schmätzer, Laubsänger, Stelzen, Würger, Schwalben und Verwandte
 
