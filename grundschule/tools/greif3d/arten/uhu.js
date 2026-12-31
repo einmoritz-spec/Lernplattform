@@ -22,7 +22,7 @@ const art = eulen({ scheitel, ruecken, unten, hose, steiss, buerzel, saat: 12, g
   striche: [ /* dunkle Brauen von der Schnabelwurzel schräg hinauf in die Federohren */ [[[.55, 2.6, .3], [1.6, 4.5, .8], [3.2, 5.7, .9], [4.8, 6.6, .55]], [46, 30, 20], .95],
     /* heller Bogen über dem Schnabel zwischen den Augen */ [[[.6, -1.4, .4], [.55, .8, .35], [.35, 2.6, .25]], [214, 200, 172], .9],
     /* dunkler Keil auf der Stirn */ [[[0, 3.4, .25], [0, 5.0, .6], [0, 7, .9]], [70, 48, 30], .8] ],
-  auge: 1.58, augenort: [.85, 3.1], augenrichtung: [.86, .06, .47], iris: [240, 128, 14], pupille: .45, ring: [34, 24, 18],
+  rund: 1, augevor: .52, auge: 1.58, augenort: [.85, 3.1], augenrichtung: [.95, .05, .17], iris: [240, 128, 14], pupille: .45, ring: [34, 24, 18],
   schnabelform: { gross: 1.15, laenge: 1.05 }, horn: [66, 64, 64], spitz: [44, 42, 44], lippe: [90, 78, 68],
   ohren: { laenge: 7.3, ort: [1.6, 5.0, 4.9], richtung: [-.12, .74, .66], breit: 1.9, zahl: 13, farben: [[40, 27, 18], [128, 94, 62]] },
   fuss: 1.18, beinfarbe: [192, 162, 118], befiedert: { dick: .72, L: 2.6 }, kralle: [46, 36, 30],
