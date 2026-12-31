@@ -30,6 +30,7 @@ const ZEICHEN = {
   wolke: '<svg viewBox="0 0 24 24"><path d="M7 18.5a4 4 0 0 1-.4-8 5.5 5.5 0 0 1 10.6-1.2A4.6 4.6 0 0 1 17 18.5z"/></svg>',
   /* Foto mit Zeitpfeil */
   damals: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9L4 8.5M4 4v4.5h4.5"/><path d="M12 7.8V12l3 2"/></svg>',
+  note: '<svg viewBox="0 0 24 24"><path d="M9 17.5V5.5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg>',
   schild: '<svg viewBox="0 0 24 24"><path d="M12 3.6 21 19H3z"/><path d="M12 9.2v4.6M12 16.3v.1"/></svg>',
   spur: '<svg viewBox="0 0 24 24"><path d="M12 12.2c-2.6 0-5 2.6-5 5 0 1.7 1.2 2.8 2.7 2.8.9 0 1.5-.4 2.3-.4s1.4.4 2.3.4c1.5 0 2.7-1.1 2.7-2.8 0-2.4-2.4-5-5-5z"/><ellipse cx="5.3" cy="11.3" rx="1.6" ry="2.2" transform="rotate(-20 5.3 11.3)"/><ellipse cx="9.3" cy="6.3" rx="1.7" ry="2.5"/><ellipse cx="14.7" cy="6.3" rx="1.7" ry="2.5"/><ellipse cx="18.7" cy="11.3" rx="1.6" ry="2.2" transform="rotate(20 18.7 11.3)"/></svg>',
 };
@@ -58,6 +59,10 @@ const SAMMLUNG = {
   verkehrszeichen: { reiter: "Verkehrszeichen", zeichen: ZEICHEN.schild, ton: false, zeichnung: true, teil: "Zeichen", knopf: "Verkehrszeichen", kurz: "Verkehrszeichen", ic: "foto", live: false, tier: "Verkehrszeichen", tiere: "Verkehrszeichen",
     themen: { "sachunterricht/schulweg": "fuss", "sachunterricht/fahrrad": "rad" },
     fuss: '<span>Zeichnungen: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, gemeinfrei</span><span>Texte nach der <a href="https://www.gesetze-im-internet.de/stvo_2013/" target="_blank" rel="noopener noreferrer">Straßenverkehrs-Ordnung</a></span>' },
+  /* Echte Instrumente mit Foto und Hörbeispiel (tools/instrumente.py) */
+  instrumente: { reiter: "Instrumente", zeichen: ZEICHEN.note, ton: true, zeichnung: true, teil: "Instrument", knopf: "Instrumente", kurz: "Instrumente", ic: "ton", live: false, tier: "Instrument", tiere: "Instrumente",
+    themen: { "musik/orchester": "streicher,holz,blech,schlag", "musik/band-welt": "band,welt", "musik/orff": "orff", "musik/genau-hoeren": "" },
+    fuss: '<span>Fotos: The Metropolitan Museum of Art und <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, Urheber und Lizenz stehen bei jedem Foto</span><span>Hörbeispiele aus einzeln aufgenommenen Tönen zusammengesetzt, Schlagwerk und Trommeln zum Teil als Rhythmus</span>' },
   /* Zeitreihen (tools/frueher.py): ein Eintrag je Sache, die Fotos vom ältesten zum neuesten, was = Jahr. reihe = Wörter für die Zeitreihe (folge) */
   frueher: { reiter: "Früher und heute", teil: "Damals", zeichen: ZEICHEN.damals, ton: false, zeiten: true, knopf: "Früher und heute", kurz: "Früher und heute", ic: "foto", live: false, tier: "Thema", tiere: "Themen", themen: {
     "sachunterricht/frueher-heute": "", "sachunterricht/ortsgeschichte": "orte", "sachunterricht/lebensgeschichte": "kindheit", "sachunterricht/erfindungen": "technik" },
@@ -83,7 +88,7 @@ const nachweis = x => ({ a: "netz", w: x.w, l: x.l, u: web(x.o) });
 const alsFremd = (a, f, t) => ({ id: bildUrl(f, "original"), ...(f.breite ? { breite: f.breite } : {}), titel: a.name + (f.was ? ": " + f.was : ""), bq: nachweis(f), ton: t ? { src: t.u, bq: nachweis(t) } : null,
   hole: async () => { const r = await fetch(bildUrl(f, "original"), { signal: AbortSignal.timeout?.(30000) }); if (!r.ok) throw new Error(r.status); return r.blob(); } });
 /* Fundort einer Aufnahme oder eines Fotos */
-const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : /^https:\/\/commons\.wikimedia\.org\//.test(x.o || "") ? "Wikimedia Commons" : "iNaturalist";
+const woher = x => /^https:\/\/xeno-canto\.org\//.test(x.o || "") ? "xeno-canto" : /^https:\/\/commons\.wikimedia\.org\//.test(x.o || "") ? "Wikimedia Commons" : /metmuseum\.org/.test(x.o || "") ? "Metropolitan Museum of Art" : /versilstudios\.com/.test(x.o || "") ? "Versilian Studios" : /github\.com/.test(x.o || "") ? "GitHub" : "iNaturalist";
 /* Suche: im Namen, in den Suchwörtern oder in dem, was ein Foto zeigt („Feder“) */
 const passt = (a, w) => [a.name, a.latein, a.wort].some(x => norm(x).includes(w)), zeigt = (a, w) => !!a.fotos?.some(f => norm(f.was).includes(w));
 /* Welches Foto einer Art vorn steht: das zum Suchwort w oder zur Gruppe g passende, sonst das erste */

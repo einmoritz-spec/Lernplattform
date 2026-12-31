@@ -89,7 +89,9 @@ Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json
 - Nachweis alter Fotos: „Bundesarchiv, Signatur / Name“, ohne Namen „o. Ang.“.
 - Ab zwei Fotos entsteht von selbst eine Zeitreihe (`folge`, `SAMMLUNG.frueher.reihe`): aufs Arbeitsblatt zum Ordnen mit den Jahreszahlen als Wortspeicher, an die Tafel zum Blättern.
 
+`tools/instrumente.py` schreibt `daten/arten/instrumente.json` (Musik-Themen): Instrumente mit Foto (Metropolitan Museum, Wikimedia Commons) und Hörbeispiel. Die Aufnahmen setzt `tools/instrumentklaenge.py` aus freien Einzeltönen zusammen (`klang/instrumente/`, Quellen stehen oben im Skript). Ein Instrument ohne Foto wird ausgelassen.
+
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `bildsammlungen_test.js` (Wolken, Verkehrszeichen), `artenstimmen_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`, `frueher_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `bildsammlungen_test.js` (Wolken, Verkehrszeichen), `artenstimmen_test.js`, `instrumente_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`, `frueher_test.js`.
 - 3D-Modelle hängen genauso darin, siehe `MODELLE.md` (`js/modelle.js`).
