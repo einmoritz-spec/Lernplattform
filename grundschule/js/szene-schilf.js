@@ -22,11 +22,11 @@ function pflanzen(st, dann) {
 const tagImJahr = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 1)) / 864e5) + 1;
 /* neu: so viel vom Halm dieses Jahres steht schon, gelb: Herbstfärbung von unten nach oben, stroh: alles trocken, rispe: Größe, reif: purpurbraun bis silbrig, alt: Anteil stehender Halme vom Vorjahr */
 function jahrlauf(d) {
-  const n = tagImJahr(d), winter = n < 98 || n >= 335; return { n, winter, neu: weich(96, 186, n) ** .85, gelb: weich(262, 316, n), stroh: winter ? 1 : weich(300, 330, n), rispe: weich(203, 232, n), reif: winter ? 1 : weich(232, 318, n),
+  const n = tagImJahr(d), winter = n < 98 || n >= 335; return { n, winter, neu: weich(96, 186, n) ** .85, gelb: weich(240, 288, n), stroh: winter ? 1 : weich(300, 330, n), rispe: weich(203, 232, n), reif: winter ? 1 : weich(232, 318, n),
     alt: winter ? 1 : 1 - .86 * weich(130, 200, n), blatt: winter ? (n >= 335 ? .5 : .5 - .22 * weich(10, 90, n)) : 1 - .5 * weich(296, 334, n), altRispe: n >= 335 ? 1 : 1 - .85 * weich(50, 165, n), teller: weich(122, 165, n) * (1 - weich(275, 305, n)), bluete: weich(158, 178, n) * (1 - weich(246, 266, n)) };
 }
 const F = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v.map(rgb)]));
-const FARBE = F({ jung: ["#769a56", "#648b52", "#83a85e"], gruen: ["#58804f", "#6f9155", "#4f7850", "#7c9c5a"], gelb: ["#c2a548", "#b59a4c", "#a8984e", "#cdb25c"], stroh: ["#c2ab7c", "#b09a6e", "#d2be92", "#a48f66"], rispeNeu: ["#6d4a4e", "#83605a", "#75504f"], rispeAlt: ["#cbbba4", "#e0d4c0", "#b9a68c"] });
+const FARBE = F({ jung: ["#769a56", "#648b52", "#83a85e"], gruen: ["#58804f", "#6f9155", "#4f7850", "#7c9c5a"], gelb: ["#d9ae3e", "#cda045", "#c0a248", "#e4c45c"], stroh: ["#c2ab7c", "#b09a6e", "#d2be92", "#a48f66"], rispeNeu: ["#6d4a4e", "#83605a", "#75504f"], rispeAlt: ["#cbbba4", "#e0d4c0", "#b9a68c"] });
 
 /* ---------- Ferne: Rücken, Bruchwald, Schilfgürtel am anderen Ufer ---------- */
 function* ebenen(st, neu, gebirge) {
@@ -219,7 +219,7 @@ function* setzen(st) {
 
 /* ---------- Werte des Augenblicks ---------- */
 /* Wasserfarbe tief und flach, Wind je Jahreszeit */
-const WASSER = { fruehling: ["#3d5148", "#6d7a5a", .42], sommer: ["#35503f", "#66794f", .30], herbst: ["#41463c", "#76694a", .50], winter: ["#3f4c56", "#6d756f", .36] };
+const WASSER = { fruehling: ["#3d5148", "#6d7a5a", .42], sommer: ["#35503f", "#66794f", .30], herbst: ["#37505a", "#808460", .42], winter: ["#3f4c56", "#6d756f", .36] };
 function* fertig(st, himmel, c) {
   st0 = st; if (!grafik()) { still(st, himmel, c); return; }
   yield* setzen(st); if (st0 !== st) return; const hi = document.getElementById("szHimmel"), h = st.h, g = st.g, J = jahrlauf(st.d), tag = Math.floor(+st.d / 864e5), [tf, fl, w0] = WASSER[st.jahr], hell = st.mondhell ?? 0, L = st.ton.L, f0 = v => v.map(x => x / 255);

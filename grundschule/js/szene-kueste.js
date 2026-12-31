@@ -14,7 +14,7 @@ const { P, flut, bucht, ort, boden, linie, hoeheB, duenenH } = SzGrund.kueste;
 const KLEID = {
   fruehling: { sand: "#ead9b8", schatten: "#b9a88c", halm: ["#8f9f5e", "#a7b173", "#7b9063", "#c9bd84"], fern: "#9ba873", gruen: "#8d9c62" },
   sommer: { sand: "#f0ddb6", schatten: "#bfa884", halm: ["#7f9a62", "#93a86c", "#6a8b62", "#c5b878"], fern: "#8fa06b", gruen: "#7f965e" },
-  herbst: { sand: "#dfc9a8", schatten: "#a8957a", halm: ["#b5975a", "#c9ab70", "#988458", "#dac08c"], fern: "#ab9a62", gruen: "#9a8b58" },
+  herbst: { sand: "#ecd3a6", schatten: "#b89f78", halm: ["#c9a24e", "#dcba68", "#a89046", "#e8cc86"], fern: "#c0a450", gruen: "#b29a4c" },
   winter: { sand: "#d9d0bd", schatten: "#99958f", halm: ["#c0ab7d", "#d0be95", "#a99a75", "#e0d3b2"], fern: "#b5a888", gruen: "#a89c7e" },
 };
 /* Büschel Strandhafer: viele feine, überhängende Halme aus einem Fuß */
@@ -79,7 +79,7 @@ function pfahl(x, p, dy, wi) {
   const A = x.createLinearGradient(0, -h * .5, 0, 0); A.addColorStop(0, "rgba(44,58,42,0)"); A.addColorStop(1, "rgba(38,50,38,.85)"); x.fillStyle = A; x.fillRect(-b * .5, -h * .5, b, h * .5 + 1); x.fillStyle = wi ? "#f3f7fc" : "rgba(226,218,202,.55)"; x.beginPath(); x.ellipse(0, -h + b * .08, b * .44, b * (wi ? .3 : .15), 0, 0, TAU); x.fill(); x.restore();
 }
 /* Salzwiese vorn links: dichte, niedrige Grasnarbe, im Herbst rötlich */
-const NARBE = { fruehling: ["#83945f", "#98a56c", "#6d8057", "#b8b482"], sommer: ["#7c8f5e", "#93a06c", "#667f56", "#b3af7c"], herbst: ["#9c8d5e", "#aa8f64", "#87794f", "#9d6e55"], winter: ["#a39a7c", "#b6ab8a", "#8d866b", "#c8bd9d"] };
+const NARBE = { fruehling: ["#83945f", "#98a56c", "#6d8057", "#b8b482"], sommer: ["#7c8f5e", "#93a06c", "#667f56", "#b3af7c"], herbst: ["#a8944e", "#bd7048", "#8f8646", "#b34a44"], winter: ["#a39a7c", "#b6ab8a", "#8d866b", "#c8bd9d"] };
 function* salzwiese(x, st, dy, wi) {
   const B = st.breit, S = st.s, w = wuerfel(311), F = NARBE[st.jahr].map(rgb), re = B * (st.held ? .27 : .25), unten = st.hoch, top = u => st.boden(u) + dy, ende = u => top(u) > unten + dy;
   const G = x.createLinearGradient(0, top(0), 0, unten + dy); G.addColorStop(0, css(mix(F[1], [255, 250, 220], .12))); G.addColorStop(1, css(mix(F[0], [52, 62, 46], .35))); x.fillStyle = G; x.beginPath(); x.moveTo(-5, unten + dy + 9); for (let u = -5; u < re && !ende(u); u += 3) x.lineTo(u, top(u) - S * (1.2 * rausch(u / 5, 3) + 3.5 * rausch(u / 38 / S, 9))); x.lineTo(re, unten + dy + 9); x.closePath(); x.fill();
@@ -168,7 +168,7 @@ function grafik() {
 }
 const setze = (n, v) => { if (!U.has(n)) U.set(n, gl.getUniformLocation(pr, n)); const o = U.get(n); if (o === null) return; Array.isArray(v) ? v.length === 2 ? gl.uniform2f(o, ...v) : gl.uniform3f(o, ...v.map(x => klemm(x))) : gl.uniform1f(o, v); };
 /* Wasserfarbe (Tiefe, flach) und Wind je Jahreszeit */
-const MEER = { fruehling: ["#3f7389", "#86b5ae", .34], sommer: ["#2f7896", "#8cc6bb", .22], herbst: ["#456672", "#93a596", .80], winter: ["#4a6577", "#93a7a9", .55] };
+const MEER = { fruehling: ["#3f7389", "#86b5ae", .34], sommer: ["#2f7896", "#8cc6bb", .22], herbst: ["#34728f", "#8ac2bb", .50], winter: ["#4a6577", "#93a7a9", .55] };
 function meer(st) {
   st0 = st; const h = st.h, g = st.g, [tf, fl, wi0] = MEER[st.jahr], tag = Math.floor(+st.d / 864e5), wind = klemm(wi0 + (rausch(tag * 7.7, 3) - .5) * .4), f01 = c => c.map(v => v / 255), K = KLEID[st.jahr], hell = st.mondhell ?? 0, ok = grafik(), D = st.hoch - st.wl;
   if (!el.isConnected) { const hi = document.getElementById("szHimmel"); hi?.insertBefore(el, hi.querySelector(".sz-la")); } el.style.cssText = `top:${st.wl}px;height:${D}px`; const L = st.h.licht;

@@ -48,7 +48,7 @@ const ortAm = d => { const L = ORTE.filter(o => !o.da || o.da()); let h = Math.i
 const NACHT = ["#060b1e", "#0d1836", "#22365f", "#2c4170", [.13, .18, .33]], TAG = ["#9cc3e6", "#cfe2f1", "#f1f1ec", "#fffaf0", [1, 1, 1]];
 const MORGEN = [[-15, ...NACHT], [-9, "#0f1a40", "#2b3a72", "#7f6f98", "#a98699", [.21, .25, .42]], [-4, "#4d6aa6", "#a6a5cb", "#f3b9a8", "#ffc0a0", [.46, .44, .56]], [.5, "#86aad6", "#dccfd8", "#ffd0a2", "#ffd49a", [.82, .70, .64]], [6, "#97bee4", "#d8e2ea", "#fbe9cf", "#fff0cf", [1, .93, .85]], [14, ...TAG]];
 const ABEND = [[-15, ...NACHT], [-9, "#0d1638", "#2a2f66", "#7d5578", "#a86a70", [.19, .20, .37]], [-4, "#2f3f7c", "#8b6b98", "#f0896a", "#ff9a62", [.40, .34, .44]], [.5, "#6f8fc4", "#dcaeb4", "#ffad70", "#ffb866", [.84, .60, .48]], [6, "#92b8df", "#e9dcd6", "#ffdaa2", "#ffe2a4", [1, .88, .74]], [14, ...TAG]];
-const HAUCH = { fruehling: ["#a4cbe8", "#d6e8ee", "#f3f4e8"], sommer: ["#83b8e8", "#c3def3", "#f3f1e6"], herbst: ["#adc4d8", "#dfe2df", "#f5eadb"], winter: ["#adc3da", "#d5e0eb", "#eef0f3"] };
+const HAUCH = { fruehling: ["#a4cbe8", "#d6e8ee", "#f3f4e8"], sommer: ["#83b8e8", "#c3def3", "#f3f1e6"], herbst: ["#79aee2", "#bcdaf0", "#fbeccd"], winter: ["#adc3da", "#d5e0eb", "#eef0f3"] };
 function licht(d, jahr) {
   const s = sonne(d), reihe = s.h < s.mittag ? MORGEN : ABEND, f = Math.min(1, s.max * .8 / 14), H = s.hoehe > 0 ? s.hoehe / f : s.hoehe;   // im Winter steigt die Sonne nur 15°
   let i = 0; while (i < reihe.length - 2 && H > reihe[i + 1][0]) i++;
@@ -179,7 +179,7 @@ const mondAlter = d => (((d - Date.UTC(2000, 0, 6, 18, 14)) / 864e5) % 29.530588
 const KLEID = {
   fruehling: { fels: "#93a193", schnee: .42, wald: "#7c9a72", nadel: ["#4c6e54", "#5a7b5c", "#42634d"], laub: ["#a4bf78", "#b8cd8c", "#8fb06c", "#e6d3cf"], boden: "#8fae67", halm: "#7f9c55" },
   sommer: { fels: "#87988f", schnee: 0, wald: "#5f8765", nadel: ["#38594a", "#456853", "#2f4f43"], laub: ["#5f8d53", "#73a061", "#4d7b4b"], boden: "#7a9c58", halm: "#8d9a55" },
-  herbst: { fels: "#94948d", schnee: .30, wald: "#a68c62", nadel: ["#3f5a4a", "#4b6652"], laub: ["#c98f42", "#b8683a", "#d9b05c", "#a3533a", "#c07a38"], boden: "#a59458", halm: "#b8974f" },
+  herbst: { fels: "#94948d", schnee: .30, wald: "#a68c62", nadel: ["#3f5a4a", "#4b6652"], laub: ["#dc9630", "#c95a2c", "#ecbc44", "#b04428", "#d87e2e"], boden: "#ab9a50", halm: "#c4a04a" },
   winter: { fels: "#8494a8", schnee: .95, wald: "#a9b9ca", nadel: ["#4f6670", "#5b727c", "#465c67"], laub: null, boden: "#eef3f9", halm: "#b9b3a5" },
 };
 const HUEGEL = [
@@ -407,7 +407,7 @@ const FARBE = /*FARBE*/{
   },
 }/**/;
 /* Meer: tief und flach (wie MEER in szene-kueste.js), Sand trocken und nass */
-const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#456672", "#93a596", "#dfc9a8", "#a08f77"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
+const NASS = { fruehling: ["#3f7389", "#86b5ae", "#ead9b8", "#a6977f"], sommer: ["#2f7896", "#8cc6bb", "#f0ddb6", "#a8997e"], herbst: ["#34728f", "#8ac2bb", "#ecd3a6", "#a8957a"], winter: ["#4a6577", "#93a7a9", "#dcd8ce", "#9d9282"] };
 const farben = (ort, st) => FARBE[ort]?.[st.jahr] || [];
 const FLAECHEN = {
   see: st => { const F = farben("see", st); return [...huegel(st, F), spiegeln, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: st.hoch - st.wl, tiefe: 1, baeume: randbaeume(st, wuerfel(91)).map(([x, h]) => [x, st.boden(x) + 6, h]) }]; },

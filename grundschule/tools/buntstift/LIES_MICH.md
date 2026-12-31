@@ -8,4 +8,4 @@ Die lebendige Startseite wird ohne Menü fotografiert und als ruhiges Buntstiftb
 4. `python3 malen.py /tmp/vorlagen /tmp/gemalt [filter]`
 5. `python3 eintragen.py /tmp/gemalt` kopiert die Bilder nach `bilder/buntstift` (Repo Lernplattform-Dateien) und trägt Farben und Plätze der Tiere ein.
 
-Der Filter ist ein Teil des Namens, etwa `wald-winter`. Ändert sich eine Landschaft, vorher ihre alten Dateien in beiden Ordnern löschen. Gebraucht werden Playwright, numpy und OpenCV.
+Der Filter ist ein Teil des Namens, etwa `wald-winter`. Ändert sich eine Landschaft, vorher ihre alten Dateien in beiden Ordnern löschen. Einzelne Jahreszeiten gehen auch, etwa `-herbst-`: `eintragen.py` lässt alles andere stehen. Für den See muss dabei auch `see-sommer-tag` aufgenommen (nicht gemalt) werden, daran misst `malen.py` das Ufer. Gebraucht werden Playwright, numpy und OpenCV.

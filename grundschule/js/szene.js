@@ -115,7 +115,7 @@ function gestirne() {
 /* ---------- Wolken: feine Schleier, vom Licht der Sonne gefärbt ---------- */
 let feld, feldKey = "";
 function* feldBauen() {
-  const B = st.handy ? 200 : 460, H = Math.round(B * .5), key = B + "|" + st.jahr, menge = { winter: .50, herbst: .47, fruehling: .53, sommer: .57 }[st.jahr] ?? .54; if (key === feldKey) return; const neu = new Float32Array(B * H);
+  const B = st.handy ? 200 : 460, H = Math.round(B * .5), key = B + "|" + st.jahr, menge = { winter: .50, herbst: .54, fruehling: .53, sommer: .57 }[st.jahr] ?? .54; if (key === feldKey) return; const neu = new Float32Array(B * H);
   for (let y = 0; y < H; y++) { for (let x = 0; x < B; x++) { const v = y / H, p = 1 / (1.22 - v), u = (x / B - .5) * 3.1 * p + 9, w = p * 3.4, q = fbm(u * .8 + 4, w * 1.1, 3), k = fbm(u * 1.25 + q * 1.5, w * 2.5 + q * 1.1, 6); neu[y * B + x] = weich(menge, menge + .25, k) * weich(0, .16, v) * (1 - weich(.86, 1, v)); } yield; }
   feld = neu; feldKey = key;
 }
@@ -264,7 +264,7 @@ let vornC; function vornMerken(t, h) {
 function fenster(c) { const an = !st.zeit ? 0 : klemm((2 - st.h.H) / 4); if (an < .03) return; const x = st.haus() * breit, y = st.wl + 1 - HUEGEL[3](x, st.s, breit) + 2, s = st.s * 1.05; c.save(); c.translate(x, y); c.scale(s, s); c.globalAlpha = an; c.fillStyle = "#ffd894"; FENSTER.forEach((f, i) => i !== 3 && c.fillRect(...f)); c.globalCompositeOperation = "lighter"; const G = c.createRadialGradient(0, -5, 0, 0, -5, 46); G.addColorStop(0, "rgba(255,180,90,.30)"); G.addColorStop(1, "rgba(255,180,90,0)"); c.fillStyle = G; c.fillRect(-46, -51, 92, 60); c.restore(); }
 
 /* ---------- Teilchen: Schnee, Laub, Blüten, Glühwürmchen ---------- */
-const FARBEN = { herbst: ["#c8812f", "#b4532c", "#d8a54a", "#8f4a2c", "#bd6a2e"], fruehling: ["#f6dbe1", "#f3c9d4", "#fbeef0"], konfetti: ["#d9a441", "#e9d3a0", "#c65f5a", "#5f86a8", "#f2efe8", "#7ea08a"] };
+const FARBEN = { herbst: ["#dc8a28", "#c4502a", "#ecb93e", "#a8402a", "#d8702a"], fruehling: ["#f6dbe1", "#f3c9d4", "#fbeef0"], konfetti: ["#d9a441", "#e9d3a0", "#c65f5a", "#5f86a8", "#f2efe8", "#7ea08a"] };
 const flocke = (() => { let c; return () => { if (c) return c; c = leinwand(64, 64); const x = c.getContext("2d"), g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(.42, "rgba(255,255,255,.9)"); g.addColorStop(.7, "rgba(255,255,255,.3)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return c; }; })();
 /* ein Buchenblatt, ein Blütenblatt, ein Schnipsel um 0,0 */
 function form(c, t) {
@@ -281,7 +281,7 @@ function neu(oben) {
   if (j === "fruehling") return { art: "bluete", x: r() * breit, y: oben ? -10 : r() * sicht, vx: 12, vy: 11 + r() * 11, r: r() * 6, dr: (r() - .5) * 1.8, s: (.5 + r() * .5) * m, f: FARBEN.fruehling[r() * 3 | 0], p: r() * 6 };
   return { art: "wurm", x: r() * breit, y: st.held ? st.held * (.8 + r() * .5) : hoch * (.72 + r() * .27), p: r() * 6, q: r() * 6, v: 4 + r() * 6 };
 }
-const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; if ((st.meer || st.alpen) && st.jahr !== "winter") return 0; return { winter: st.meer ? 90 : 150, herbst: 9, fruehling: 13, sommer: st.nacht > .5 ? 20 : 0 }[st.jahr] * m || 0; };
+const wieViele = () => { if (!bewegt()) return 0; const m = st.handy ? .42 : Math.min(1.6, breit / 1440); if (st.feste.includes("fasching")) return 26 * m; if ((st.meer || st.alpen) && st.jahr !== "winter") return 0; return { winter: st.meer ? 90 : 150, herbst: 16, fruehling: 13, sommer: st.nacht > .5 ? 20 : 0 }[st.jahr] * m || 0; };
 
 /* ---------- Kappen: Schnee und Laub auf Symbolen, Suchfeld und Widgets ---------- */
 let kappen = [];
