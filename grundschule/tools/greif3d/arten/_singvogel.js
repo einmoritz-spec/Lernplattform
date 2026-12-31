@@ -4,6 +4,9 @@
             aufrecht (0 Grad, richtet alles zusammen auf oder legt es flacher: damit die Haltung einstellen)
    Kopf     kopf (1.4 Größe, Krähe 1), kopfmitte ([11.5, 26]), kopfbreit, kopfhoch (1, Scheitel höher), auge (.95 Halbmesser in Einheiten), augenort (Kopfmaß), iris, pupille, ring, ringaussen, ringbreit, augeextra
    Schnabel schnabelform { lang, hoch, tief, dick, first, kinn, haken } im Kopfmaß, etwa die vordersten zwei Drittel sind sichtbar; horn, spitz oder schnabelfarbe(t, hoch, oben) → RGB, lippe, rachen, zunge, borsten (Länge, 0 keine)
+            kopfzone ([27.4, 28.4] Höhe), kopfweit ([4.5, 2.5] Abstand vom Schädel): so weit gilt kopffarbe. Reicht ein Kragen über eine volle Kehle, größer
+            kehle (0; 1 = Kinn und Kehle gehen voll und gerade in die Brust über, gehört fest zum Kopf; nicht über die Achse auffüllen, sonst reißt es bei offenem Schnabel und im Flug)
+            winkel (9.15 Mundwinkel im Kopfmaß; kleiner = weiter unter das Auge. Bei Singvögeln verdecken Federn den Spalt, sonst wirkt er wie ein Draht)
    Federn   feder (1.35 Länge des Kleingefieders), kopffeder (1 Länge am Kopf), dicht (1, größer = lockerer, weniger Federn)
    Flügel   bug (Lage), flrichtung, flbreit (Hülle, etwa Rumpfbreite / 5.8), flhoch, flz (.84 Länge angelegt), hand, hand10 / zu10, finger (0), tief, spann
    Schwanz  schwanz (Länge), schwanzbreit, stufe (.0, minus = Kerbe), faecher, sdeck (Länge der Unterschwanzdecken)
@@ -37,9 +40,9 @@ const SX = t => SB.x + SB.lang * t, tvon = x => klemm((x - SB.x) / SB.lang), kan
 const schmal = l => [l[0], l[1], l[2] * (1 + .75 * auf(7.0, 9.0, l[0]) * auf(33.0, 31.9, l[1]) * auf(27.4, 30.6, l[1]))];
 /* Kopf: runder Schädel, flache Stirn, dicker Schnabelansatz */
 function kopf0(p0) { const p = [p0[0], p0[1] > 33.4 ? 33.4 + (p0[1] - 33.4) / KH : p0[1], p0[2]], q = [p[0], p[1], Math.abs(p[2])], b = KB;
-  let d = kugel(p, [6.2, 33.45, 0], [3.7, 3.1, 3.3 * b], -.04); d = weich(d, kugel(p, [6.1, 32.0, 0], [3.3, 2.75, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.95, 33.3, 0], [2.05, 2.1, 1.85 * b], -.3), 1.0);
+  let d = kugel(p, [5.95, 33.45, 0], [3.6, 3.1, 3.5 * b], -.04); d = weich(d, kugel(p, [6.0, 32.0, 0], [3.3, 2.85, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.8, 32.75, 0], [2.05, 2.0, 2.0 * b], -.3), 1.2); if (S.kehle) d = weich(d, kugel(p, [6.6, 30.7, 0], [2.9 * S.kehle, 2.6, 2.9 * b], 0), 1.2);
   d = weich(d, kegel(p, [8.2, 32.65, 0], [9.9, 32.35, 0], 1.55, 1.0 * SB.dick)[0], .9);
-  d = -weich(-d, kugel(q, [8.35, 33.55, 3.3 * b], [1.5, .8, 1.15], 0), .7); return d; }
+  d = -weich(-d, kugel(q, [8.35, 33.3, 3.6 * b], [1.5, .8, 1.15], 0), .7); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
 const kopfW = p => { const l = schmal(L(p)); return KK * kopf0(l); };
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - .9, SK.KNIE[1] + .5, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .25, SK.FERSE[1] + .7, SK.FERSE[2] * s], S.schenkel || 2.3, .6);
@@ -47,7 +50,7 @@ const genau = p => { let d = rumpf(p); if (p[1] > KM[1] - 6.5) d = weich(d, kopf
 const KISTE = [[ACHSE[0][0] - 3, W([10.4, 0, 0])[0] + 1], [3, W([0, 37.5 + 3 * (KH - 1), 0])[1]], [-12, 12]], { feld, normal } = B.feld(genau, KISTE);
 const bogen = B.bogen(SK);
 /* Mundspalt im Kopfmaß: vom Zahn am Schnabel zum Winkel unter dem vorderen Augenrand */
-const WK = 8.35, SPALT = [...[.35, .3, .25, .2, .15, .1, .05, 0].map(t => [SX(t), kante(t)]), [WK, 31.93], [6.8, 31.65]];
+const WK = S.winkel || 9.15, SPALT = [...[.35, .3, .25, .2, .15, .1, .05, 0].map(t => [SX(t), kante(t)]), [WK, 31.93], [WK - 1.55, 31.72]];
 const spaltL = x => { if (x >= SPALT[0][0]) return SPALT[0][1]; for (let i = 1; i < SPALT.length; i++) if (x >= SPALT[i][0]) { const a = SPALT[i], b = SPALT[i - 1]; return mi(a[1], b[1], (x - a[0]) / (b[0] - a[0])); } return SPALT[SPALT.length - 1][1]; };
 const WINKEL = W([WK, 0, 0])[0], spalt = x => W([0, spaltL(6.2 + (x - KM[0]) / KK), 0])[1];
 const WEICH = .8, kiefer = (x, unten, dy = 0) => { const g = auf(6.9, WK, x), t = klemm((x - WK) / WEICH), r = .5 * Math.sqrt(1 - (1 - t) ** 2), n = auf(1.0, 0, dy); return unten ? g * mi(1, .5 + r, n) : g * (.5 - r) * n; };
@@ -55,7 +58,7 @@ function knochen(p, seite) {
   if (p[1] < SK.KNIE[1] + 2.4 && p[0] > -6) { const s = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, s); if (d < .4 && (t > .25 || rumpf(p) > .2)) return [0, s > 0 ? 8 : 9, auf(.05, .6, t)]; }
   if (p[1] < SK.HALS_A[1] - 3 || p[0] < -3) return p[0] < SK.SCHWANZ[0] + 1 ? [0, 10, auf(SK.SCHWANZ[0] + 1, SK.SCHWANZ[0] - 1, p[0])] : [0, 0, 0];
   let b = 0, d = 1e9; for (let i = -12; i <= 60; i++) { const t = i / 48, c = t < 0 ? V.p([...SK.HALS_A, 0], [...SK.HALS_TA, 0], t * 6) : t > 1 ? V.p([...SK.HALS_H, 0], [...SK.HALS_TH, 0], (t - 1) * 5) : bogen(t), e = Math.hypot(p[0] - c[0], p[1] - c[1]); if (e < d) { d = e; b = t; } }
-  const l = L(p), starr = auf(1.4, .5, kopf(p)) * auf(28.2, 31.4, l[1] + .7 * (l[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k));
+  const l = L(p), starr = auf(1.4, .5, kopf(p)) * auf(27.0, 30.2, l[1] + .7 * (l[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k));
   if (k > 5.9 && l[0] > 6.6) { const dy = l[1] - spaltL(l[0]), u = seite === undefined ? dy < 0 : seite < 0; return [6, 7, kiefer(l[0], u, Math.abs(dy)) * auf(5.9, 6, k) * auf(28.8, 30.2, l[1] + .4 * (l[0] - 8))]; }
   return [i, i + 1, k - i];
 }
@@ -90,7 +93,7 @@ const kahl = (p, A) => { const l = L(p); return Math.hypot(p[0] - A.ort[0], p[1]
 
 /* ==================== 3. Kleingefieder ==================== */
 /* wo auf dem Vogel: u Lage auf der Achse (0 Schwanz, 8 Kopf), v 1 Rücken bis -1 Bauch, bein 0 bis 1 */
-function wo(p, n) { const s = lage(p), x = p[0] - s.c[0], y = p[1] - s.c[1], b = x * s.n[0] + y * s.n[1], r = Math.hypot(b, p[2]) || 1, se = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, se), amBein = p[1] < SK.KNIE[1] + 1.4 ? auf(.6, .1, d) * auf(-.4, .4, rumpf(p)) : 0, l = L(p); return { u: s.u, v: b / r, bein: amBein, t, kopf: auf(4.5, 2.5, kopf(p)) * auf(...(S.kopfzone || [27.4, 28.4]), l[1] + .3 * (l[0] - 6)), s, l }; }
+function wo(p, n) { const s = lage(p), x = p[0] - s.c[0], y = p[1] - s.c[1], b = x * s.n[0] + y * s.n[1], r = Math.hypot(b, p[2]) || 1, se = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, se), amBein = p[1] < SK.KNIE[1] + 1.4 ? auf(.6, .1, d) * auf(-.4, .4, rumpf(p)) : 0, l = L(p); return { u: s.u, v: b / r, bein: amBein, t, kopf: auf(...(S.kopfweit || [4.5, 2.5]), kopf(p)) * auf(...(S.kopfzone || [27.4, 28.4]), l[1] + .3 * (l[0] - 6)), s, l }; }
 const FE = S.feder || 1.35, KF = (S.kopffeder || 1) * mi(1, KK, .75), SCHN = W([9.8, 32.7, 0]);
 const laenge = (p, n, A) => { const w = wo(p, n), l = w.l, schn = Math.hypot(p[0] - SCHN[0], p[1] - SCHN[1], p[2]) / KK; let Le = linear([[0, 2.9], [1.5, 2.9], [3, 2.6], [4.5, 2.4], [5.5, 2.15], [6.4, 1.75], [7.2, 1.35], [8, 1.15]], w.u) * FE; Le = mi(Le, linear([[0, .34], [1.6, .46], [3, .72], [4.4, 1.0], [8, 1.45]], schn) * KF, w.kopf); Le = mi(Le, mi(2.4, 1.0, w.t), w.bein); Le *= 1 + .25 * auf(.5, 1.3, spaltL(l[0]) - l[1]) * auf(30, 30.8, l[1]) * auf(7.0, 8.0, l[0]); Le = mi(Le, Math.min(Le, .5), auf(8.1, 8.9, l[0]) * auf(.1, .4, spaltL(l[0]) - l[1]) * auf(27.5, 28.5, l[1])); const a = Math.hypot(p[0] - A.ort[0], p[1] - A.ort[1], Math.abs(p[2]) - A.ort[2]); return mi(Math.min(Le, .42), Le, auf(1.1, 2.4, a / (S.auge || .95) * .9)); };
 const abstand = p => p[1] < SK.KNIE[1] - 1 && p[0] > -6 && bein(p, p[2] < 0 ? -1 : 1)[0] < .4 ? .21 : mi(.262, .175, auf(30, 32, L(p)[1])) * (S.dicht || 1);
