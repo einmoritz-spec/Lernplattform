@@ -595,7 +595,7 @@ function leben(art, wahl = {}) {
       [h.hv, h.hh, h.hs] = kopfort(h); h.fuss = [0, 1].map(stand); if (LIEGT && abs(x.hieb) > .001) hieb(C, h, x.hieb, boden, platz);
     }
     h.fl = klemm(h.fl); h.fr = klemm(h.fr); h.faecher = klemm(h.faecher); h.plust = max(0, x.plust); h.kehle = max(0, x.kehle); h.haube = klemm(x.haube); h.schnabel = max(0, x.schnabel); h.haengt = [klemm(x.h0), klemm(x.h1)];
-    const hl = LIEGT && !f ? .55 * auf(.8, 1, klemm(x.hieb)) : 0; h.lid = klemm(max(x.lid, hl, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; h.stoss = Z.stoss || 0 /* „jetzt zugestoßen“, 0 bis 1: eine Tätigkeit setzt Z.stoss, js/vogel3d-fang.js liest es */; const at = sin(T * ZP * C.atemtakt); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
+    const hl = LIEGT && !f ? .55 * auf(.8, 1, klemm(x.hieb)) : 0; h.lid = klemm(max(x.lid, hl, lidT < .24 ? sin(PI * lidT / .24) ** 2 : 0)); h.zeit = T; h.stoss = Z.stoss || h.posen?.stoss || 0 /* „jetzt zugestoßen“, 0 bis 1: eine Tätigkeit setzt Z.stoss, js/vogel3d-fang.js liest es */; const at = sin(T * ZP * C.atemtakt); h.atem = 1.5 * (at + .25 * at * at) * (1 - w) + w * .5 * sin(T * ZP * .8); h.nick += .005 * at * (1 - w);
     const lu = .35 + .65 * w; h.wind = [lu * (.010 * sin(T * 1.3) + .005 * sin(T * 3.1)) + w * .008 * sin(T * 11), 0, lu * .008 * cos(T * 1.7)];
     if (nass) h.linie = 0;
     if (WO?.h) { h.y += WO.h; for (const a of h.fuss) { a[1] += WO.h * .94 + .9 * WO.zehen; a[4] = max(a[4], .6 * WO.zehen); } }
