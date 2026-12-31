@@ -18,7 +18,7 @@ function kopffarbe({ x, y, z, r, q }) {
   if (y < .4 && wange < 1 && !(q < 1.15 + .55 * auf(-1.4, -2.8, y) && y < -.75 && x > .8)) return feder(V.mi(WEISS, [222, 228, 230], z * z), kurz);
   if (x > -3.1 && y > 0 && x < 2.8) return feder(V.mi(WEISS, [224, 230, 234], z * z), kurz);
   if (x < -3.0 && y > .2 && x > -5.0 + .2 * y) return feder(V.mi(NAVY, [38, 48, 80], z), { breit: .28 });
-  if (y > -3.35 + .10 * x - .55 * auf(2.2, .8, q) * auf(-.5, 1, x) && (wange < 1.42 || q < 2.2 && x > 0)) return feder(V.mi(NAVY, [34, 44, 74], z), { breit: .28, kehle: auf(-2.2, -3, y) });
+  if (y > -3.35 + .10 * x - .95 * auf(2.2, .8, q) * auf(-.5, 1, x) && (wange < 1.42 || q < 2.2 && x > 0)) return feder(V.mi(NAVY, [34, 44, 74], z), { breit: .28, kehle: auf(-2.2, -3, y) });
   if (x > -1.8 + (r - .5)) return feder(V.mi(GELB, [214, 188, 64], z), { breit: .32, kehle: .8 });
   if (y > .4 && z > .35) return feder([150, 164, 158], { breit: .32 });
   return feder(V.mi(GRUEN, GRUEN2, z));

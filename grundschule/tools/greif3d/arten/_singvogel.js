@@ -58,8 +58,8 @@ function knochen(p, seite) {
   if (p[1] < SK.KNIE[1] + 2.4 && p[0] > -6) { const s = p[2] >= 0 ? 1 : -1, [d, t] = bein(p, s); if (d < .4 && (t > .25 || rumpf(p) > .2)) return [0, s > 0 ? 8 : 9, auf(.05, .6, t)]; }
   if (p[1] < SK.HALS_A[1] - 3 || p[0] < -3) return p[0] < SK.SCHWANZ[0] + 1 ? [0, 10, auf(SK.SCHWANZ[0] + 1, SK.SCHWANZ[0] - 1, p[0])] : [0, 0, 0];
   let b = 0, d = 1e9; for (let i = -12; i <= 60; i++) { const t = i / 48, c = t < 0 ? V.p([...SK.HALS_A, 0], [...SK.HALS_TA, 0], t * 6) : t > 1 ? V.p([...SK.HALS_H, 0], [...SK.HALS_TH, 0], (t - 1) * 5) : bogen(t), e = Math.hypot(p[0] - c[0], p[1] - c[1]); if (e < d) { d = e; b = t; } }
-  const l = L(p), starr = auf(1.4, .5, kopf(p)) * auf(27.0, 30.2, l[1] + .7 * (l[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k));
-  if (k > 5.9 && l[0] > 6.6) { const dy = l[1] - spaltL(l[0]), u = seite === undefined ? dy < 0 : seite < 0; return [6, 7, kiefer(l[0], u, Math.abs(dy)) * auf(5.9, 6, k) * auf(28.8, 30.2, l[1] + .4 * (l[0] - 8))]; }
+  const l = L(p), starr = auf(...(S.starr || [4, 1.6]), kopf(p)) * auf(25.6, 30.6, l[1] + .7 * (l[0] - 6)); b = Math.max(klemm(b) * .92, starr); const k = klemm(b) * 6, i = Math.min(5, Math.floor(k));
+  if (k > 5.9 && l[0] > 6.6) { const dy = l[1] - spaltL(l[0]), u = seite === undefined ? dy < 0 : seite < 0; return [6, 7, kiefer(l[0], u, Math.abs(dy)) * auf(5.9, 6, k) * auf(28.8, 30.5, l[1] + .4 * (l[0] - 8))]; }
   return [i, i + 1, k - i];
 }
 const K = { SK, WINKEL, spalt, kiefer, feld, normal, rumpf, kopf, bein, lage, knochen, bogen, KISTE };
@@ -161,7 +161,7 @@ const FORM = { schmal: [[.94, .88, .86], [.90, .80, .84], [.88, .76, .82], [.86,
 const vhm = (a, b) => { const r = { ...a }; for (const n in b) r[n] = b[n] && typeof b[n] === "object" && !Array.isArray(b[n]) ? vhm(a[n] || {}, b[n]) : b[n]; return r; };
 const VH = vhm({
   nick: -.52,
-  flug: { hub: [.12, .10, .26], amp: [.50, .66, .40], hand: .10, dreh: [.02, .22], pfeil: [.10, .10], last: [.13, .08], faecher: [.42, .22, .9], bob: .9, kopf: [1.7, -1.6, -.05] },
+  flug: { hub: [.12, .10, .26], amp: [.50, .66, .40], hand: .10, dreh: [.02, .22], pfeil: [.10, .10], last: [.13, .08], faecher: [.42, .22, .9], bob: .9, kopf: [1.7, -1.0, -.05] },
   flugfuss: [[-10.5, 1.6, 1.4], [6.6, -9.4, 2.5]], beinMax: Math.hypot(...[0, 1, 2].map(i => SK.KNIE[i] - SK.FERSE[i])) + Math.hypot(...[0, 1, 2].map(i => SK.FERSE[i] - SK.FUSS[i])) - .5, bein: { rast: [1.2, 7.0, .8, .95, .55], streck: [-8.4, 2.8, -.9, .55, 1.15] },
   putz: { brust: { kd: .25, kn: -1.55, kr: .10, hv: 1.9, hh: -2.2, hs: .4, plust: .28, nick: .05 }, schulter: { kd: 1.75, kn: -.8, kr: .10, hv: -1.2, hh: -1.4, hs: 2.0, plust: .15, nick: .03 }, ruecken: { kd: 2.65, kn: -.55, kr: 0, hv: -2.0, hh: -1.0, hs: 1.2, plust: .2, nick: 0 }, fluegel: { kd: 1.68, kn: -.95, kr: .26, hv: -1.1, hh: -2.0, hs: 2.7, plust: .15, nick: 0, roll: .03, fl: .38 } },
   satz: "singvogel"
