@@ -10,10 +10,10 @@ const klemm = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, weich = (a, b, x) 
 function wurf(...k) { let h = 2166136261; for (const c of k.join("|")) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h = h + 0x6D2B79F5 | 0; let t = Math.imul(h ^ h >>> 15, 1 | h); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 /* cm Länge · g Gewicht im Los · loch [Breite, Höhe] cm · bau, brut, nest Tage [von, bis] · ab Beginn des Baus im Frühling [Tag des Jahres von, bis] · kopf Mitte des Kopfs über dem Fuß in cm, a Altvogel (Bild x1), j Jungvogel (Bild x7) */
 const ART = {
-  buntspecht: { cm: 23, g: .40, baum: "buche", loch: [5.6, 6], bau: [14, 20], brut: [11, 13], nest: [20, 24], ab: [88, 108], kopf: { a: [4.5, 3.4], j: [3.5, 3.7] } },
-  schwarzspecht: { cm: 46, g: .28, baum: "buche", loch: [9.6, 13], bau: [24, 28], brut: [12, 14], nest: [25, 29], ab: [70, 88], kopf: { a: [8.5, 7.3], j: [7.6, 7.5] } },
-  mittelspecht: { cm: 21, g: .23, baum: "buche", loch: [5, 5.4], bau: [14, 24], brut: [11, 13], nest: [20, 24], ab: [92, 110], kopf: { a: [4.1, 3.1], j: [3.2, 3.4] } },
-  dreizehenspecht: { cm: 22, g: .09, baum: "fichte", loch: [5.3, 5.6], bau: [14, 22], brut: [11, 13], nest: [22, 25], ab: [100, 116], kopf: { a: [4.3, 3.3], j: [3.4, 3.6] } }
+  buntspecht: { cm: 23, g: .40, baum: "buche", loch: [5.6, 6], bau: [14, 20], brut: [11, 13], nest: [20, 24], ab: [88, 108], kopf: { a: [4.4, 6.2], j: [3.8, 5.3] } },
+  schwarzspecht: { cm: 46, g: .28, baum: "buche", loch: [9.6, 13], bau: [24, 28], brut: [12, 14], nest: [25, 29], ab: [70, 88], kopf: { a: [9, 14.2], j: [8.5, 12.2] } },
+  mittelspecht: { cm: 21, g: .23, baum: "buche", loch: [5, 5.4], bau: [14, 24], brut: [11, 13], nest: [20, 24], ab: [92, 110], kopf: { a: [3.2, 5.4], j: [3.4, 4.8] } },
+  dreizehenspecht: { cm: 22, g: .09, baum: "fichte", loch: [5.3, 5.6], bau: [14, 22], brut: [11, 13], nest: [22, 25], ab: [100, 116], kopf: { a: [4.1, 5.9], j: [3.6, 5.1] } }
 };
 const GUCKT = 9, FLUEGGE = 10;   // so viele Tage schauen die Jungen heraus, so lange bleiben sie danach noch am Baum
 const nummer = d => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), jahrestag = (j, t) => Math.round(Date.UTC(j, 0, 1) / 864e5) + t;
