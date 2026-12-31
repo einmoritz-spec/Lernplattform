@@ -6,7 +6,7 @@ const { mi, auf, V, klemm } = require("../rechnen.js"), schwimmer = require("./_
 module.exports = kleid => {
 const erpel = !kleid, schl = kleid === "schlicht";
 /* ---------- Erpel ---------- */
-const GRUEN = [14, 66, 44], GRUEND = [8, 34, 28], BLAU = [22, 48, 84], KAST = [84, 48, 36], SILBER = [178, 172, 164];
+const GRUEN = [14, 66, 44], GRUEND = [8, 34, 28], BLAU = [22, 48, 84], KAST = [72, 40, 31], SILBER = [178, 172, 164];
 function farbeE({ teil, p, x, y, u, v, z, r, l, zz }) {
   if (teil === "kopf" || teil === "hals") {
     /* Halsring in Höhe über dem Boden, schräg: vorn tiefer */
@@ -15,7 +15,7 @@ function farbeE({ teil, p, x, y, u, v, z, r, l, zz }) {
     if (h > ring - .15 && !(v > .62)) return { c: [232, 230, 224], typ: 0, franse: .5, breit: .34, heb: .08, fall: 0 };
   }
   const brust = auf(4.95, 5.2, u + (r - .5) * .35 - .22 * v);
-  if (brust > .5) { const c = V.mi(V.mi(KAST, [62, 35, 28], z * .8), [104, 62, 44], r * .4); return { c, rand: [122, 82, 62], randb: z > .5 ? .10 : 0, typ: 0, franse: .5, breit: .42, heb: .12 }; }
+  if (brust > .5) { const c = V.mi(V.mi(KAST, [52, 30, 25], z * .8), [90, 53, 39], r * .4); return { c, rand: [104, 68, 52], randb: z > .5 ? .10 : 0, typ: 0, franse: .5, breit: .42, heb: .12 }; }
   if (teil === "steiss" || teil === "buerzel" || u < 1.15) return { c: V.mi([20, 22, 24], [32, 38, 40], z), typ: 0, rand: [42, 58, 58], randb: z > .6 ? .12 : 0, franse: .35, breit: .42, heb: .06 };
   if (teil === "ruecken") return { c: V.mi([118, 108, 100], [92, 82, 74], z * .7 + .3 * auf(3.4, 2, u)), rand: [138, 128, 118], randb: .10, typ: 2, mc: [84, 74, 66], w: 5, franse: .35, breit: .42, heb: .1 };
   if (teil === "hose") return { c: V.mi([168, 162, 154], [140, 130, 122], z), franse: .7, breit: .34, heb: .16, typ: 0 };
@@ -48,7 +48,7 @@ const GLSL = {
   else if(g<1.5){/* Armschwingen: blauer Spiegel, schwarze und weiße Endbinde */if(un)c=mix(HS*2.2,HS*1.6,y);else{float sp=smoothstep(.5,1.5,i);c=mix(HS,mix(SP,SV,smoothstep(.2,.9,ax)*.5+.3*hs(vec2(z,1.))),sp);c=mix(c,SZ,smoothstep(.80,.84,y)*sp);c=mix(c,WE,smoothstep(.90,.93,y)*sp);glz=2.2;}}
   else if(g>5.5&&g<7.5){/* Schirmfedern */c=mix(RU,RA,smoothstep(.55,.95,r)*${erpel ? ".5" : ".9"});c=mix(c,DU,smoothstep(.5,.1,ax)*${erpel ? ".25" : ".5"});}
   else if(g<2.5){float h1=hs(vec2(z,3.));
-    if(ar>4.5&&ar<5.5){/* Schulterfedern */${erpel ? "c=mix(RU*1.15,RA*1.05,.55*h1);c=mix(c,DU*1.2,smoothstep(1.2,3.,i)*.55);c*=1.+.10*sin((y*vL-ax*ax)*9.);c=mix(c,RA*1.15,smoothstep(.82,.97,kr)*.45);" : "c=mix(RU*1.05,DU,h1*.6);float s1=abs(ax/max(pr,.05)-.45)+abs(y-.55)*.6;c=mix(c,RA*.9,smoothstep(.22,.10,s1)*.8);c=mix(c,RA,smoothstep(.78,.92,kr));"}}
+    if(ar>4.5&&ar<5.5){/* Schulterfedern */${erpel ? "c=mix(RU*1.1,RA*1.05,.3+.3*h1);c=mix(c,DU*1.1,smoothstep(1.4,.2,i)*.35);c=mix(c,DU*1.15,smoothstep(3.1,4.2,i)*.85);c*=1.+.07*sin((y*vL-ax*ax)*11.);c=mix(c,RA*1.15,smoothstep(.86,.98,kr)*.28);" : "c=mix(RU*1.05,DU,h1*.6);float s1=abs(ax/max(pr,.05)-.45)+abs(y-.55)*.6;c=mix(c,RA*.9,smoothstep(.22,.10,s1)*.8);c=mix(c,RA,smoothstep(.78,.92,kr));"}}
     else if(ar>9.5){${erpel ? "c=SZ*1.4;" : "c=mix(RU,RA,smoothstep(.7,.9,kr));"}}
     else if(ar<1.5)c=mix(HS*1.1,HS*.85,y);
     else if(ar<2.5){/* große Decken: weiße Binde mit schwarzem Rand vor dem Spiegel */c=DE;c=mix(c,WE,smoothstep(.66,.70,y));c=mix(c,SZ,smoothstep(.88,.91,y));}
