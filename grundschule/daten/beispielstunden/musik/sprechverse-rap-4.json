@@ -1,0 +1,793 @@
+{
+ "thema": "musik/sprechverse-rap",
+ "titel": "Unser Klassenrap: Reime, die in den Beat passen",
+ "kurz": "Gruppen schreiben eine eigene Rap-Strophe, prüfen sie zum Beat und tragen sie mit einem gemeinsamen Refrain vor.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen eigenen Rap in Gruppen nach Schlag, Reim und Betonung schreiben, einüben und vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-5",
+    "t": "Texte von Sprechstücken und Liedern variieren und erfinden (DS)"
+   }
+  },
+  "kinderziel": "Heute schreiben wir in der Gruppe eine eigene Rap-Strophe und tragen sie zum Beat vor.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier gerappter Fassungen",
+     "mass": "an Schlag und Betonung",
+     "inhalt": "die Gründe für einen stolpernden Flow",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der Stelle, an der es hakt",
+     "erw": "mit einem Vorschlag, wie die Zeile fließt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit Reimkarten",
+     "mass": "in vier Zeilen mit Paarreim",
+     "inhalt": "eine Rap-Strophe zu einem selbst gewählten Thema",
+     "op": "schreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "als zwei Zeilen mit Reimwörtern aus der Kartenbank",
+     "erw": "als vier Zeilen mit zusätzlichem Binnenreim"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Proben mit einem Partnerkind als Taktgeber",
+     "mass": "Schlag für Schlag",
+     "inhalt": "die eigenen Zeilen auf die Betonung",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgesprochenem Beispiel der Lehrkraft",
+     "erw": "mit Änderung einer Zeile nach eigenem Hören"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Auftritt",
+     "mass": "deutlich und zum gleichmäßigen Beat",
+     "inhalt": "die Strophe mit dem gemeinsamen Refrain",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "im Gruppenchor oder mit Zeichen und Beat",
+     "erw": "als Wechsel zwischen einzelnen Stimmen und Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören",
+     "mass": "mit einem Lob und einem Tipp zu Flow oder Reim",
+     "inhalt": "den Vortrag einer anderen Gruppe",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir hat gefallen, dass …“",
+     "erw": "mit einer Begründung aus Schlag und Betonung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fließt es oder stolpert es?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Patscht einen ruhigen Beat (patsch, klatsch, patsch, klatsch) und rappt: „Morgens früh, der Wecker schellt, draußen schläft noch halb die Welt.“\nRappt danach: „Der Wecker schellt am Morgen ganz früh, und draußen die Welt ist noch halb am Schlafen.“\nFragt: „Was hat die erste Fassung, was die zweite nicht hat? Erst allein, dann zu zweit.“\nSammelt: Reim, gleich viele Silben, starke Silben auf dem Schlag.",
+    "kinder": "Hören zu und patschen beim zweiten Durchgang mit.\nÜberlegen allein, tauschen sich zu zweit aus.\nSagen: „Beim zweiten Mal passt es nicht in den Schlag.“, „Nur beim ersten Mal reimt es sich.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetext zum Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "Beat mit Händen, keine Musik nötig"
+     }
+    ],
+    "kommentar": "Der hörbare Fehlschlag gibt den Kriterien einen Grund. Die Kinder formulieren sie selbst, bevor sie auf dem Blatt stehen."
+   },
+   {
+    "phase": "Beat und Refrain für alle",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt den Refrain zeilenweise als Echo: „Unsre Klasse, hört mal her, reimen fällt uns gar nicht schwer!“\nTeilt die Klasse: Hälfte A patscht und klatscht den Beat, Hälfte B rappt. Dann Tausch.\nVereinbart: Kein Rap beleidigt oder verspottet jemanden.\nErklärt kurz: Rap gehört zum Hip-Hop, man braucht dafür weder Instrumente noch einen Proberaum.",
+    "kinder": "Sprechen den Refrain nach und patschen.\nWechseln zwischen Beat und Stimme.\nNennen Themen, über die man rappen kann, ohne jemanden zu verletzen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Refrain an der Tafel"
+     }
+    ],
+    "kommentar": "Der gemeinsame Refrain ist die Klammer des Raps und gibt jeder Gruppe sofort etwas, das sie sicher kann."
+   },
+   {
+    "phase": "Themen und Reimwörter",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet Gruppen mit vier bis fünf Kindern, jede Stimme zählt gleich viel.\nVerteilt Themenkarten, Reimkarten und Blätter.\nSagt: „Einigt euch auf ein Thema. Sammelt Wörter und daraus zwei Reimpaare.“\nFragt: „Reimt es wirklich? Sprecht die beiden Wörter nacheinander.“",
+    "kinder": "Wählen ein Thema: Schulweg, Pause, Tiere, Wetter, Sport oder Essen.\nSammeln Wörter und prüfen Reimpaare.\nTragen Thema und Reime auf dem Blatt ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Themenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Reimkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Rap-Werkstatt"
+     }
+    ],
+    "kommentar": "Die Reimpaare stehen vor den Sätzen fest. Das entlastet beim Schreiben, weil jede Zeile ein Ziel hat.",
+    "auftrag": [
+     "10 Minuten",
+     "Wählt ein Thema und sammelt zwei Reimpaare.",
+     "In Gruppen mit vier bis fünf Kindern",
+     "Reimkarten, Themenkarten, Lehrkraft",
+     "Fertig, wenn Thema und zwei Reimpaare notiert sind.",
+     "Reimwörter laut hintereinander sprechen",
+     "Rap-Werkstatt, oberer Teil"
+    ]
+   },
+   {
+    "phase": "Strophe schreiben",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Erst sprechen, dann schreiben. Ein Kind patscht den Beat, eines zählt die Silben mit den Fingern.“\nSagt nach 15 Minuten: „Verteilt für den Auftritt die Rollen: Beat, Zeile 1 und 2, Zeile 3 und 4, Zeichen geben.“\nZeigt an der Beispielzeile: Mor-gens, früh der, We-cker, schellt.\nGeht zu jeder Gruppe und spricht eine Zeile mit Beat mit.\nFragt bei Stolperstellen: „Welche Silbe klingt stark? Liegt sie auf dem Schlag?“",
+    "kinder": "Sprechen Zeilen aus, ändern Wörter und schreiben die beste Fassung.\nPatschen den Beat und prüfen die Silbenzahl.\nUnterstreichen starke Silben und ändern Zeilen, die stolpern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Rap-Werkstatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Reimkarten"
+     }
+    ],
+    "kommentar": "Das laute Probieren beim Schreiben hält Schrift und Klang zusammen. Ohne Beat würden viele Zeilen erst beim Vortrag auffallen.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt vier Zeilen und prüft sie zum Beat.",
+     "In der Gruppe mit verteilten Aufgaben",
+     "Beispielzeilen, Reimkarten, Lehrkraft",
+     "Fertig, wenn vier Zeilen ohne Stolpern zum Beat gesprochen werden.",
+     "Ein Partnerpaar aus der Gruppe prüft mit Patschen",
+     "Rap-Strophe auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Zeilen im Paarreim. Die Reimwörter kommen aus den Reimkarten, die erste Zeilenhälfte spricht die Lehrkraft bei Bedarf mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Zeilen im Paarreim, dazu ein Binnenreim. Die Gruppe ändert mindestens eine Zeile nach dem Probehören."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Beat im Gehen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Räumt Stühle an den Rand. Klatscht den Beat: „Geht auf jeden Schlag einen Schritt. Bei der offenen Hand bleibt ihr stehen.“\nWechselt das Tempo und lässt beim Gehen den Refrain sprechen.",
+    "kinder": "Gehen im Beat und sprechen den Refrain.\nBleiben beim Zeichen sofort stehen.\nWer nicht gehen mag oder kann, patscht am Platz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche im Raum"
+     }
+    ],
+    "kommentar": "Die Bewegung löst die Sitzhaltung auf und übt den gleichmäßigen Schlag mit dem ganzen Körper."
+   },
+   {
+    "phase": "Proben in der Gruppe",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Weist jeder Gruppe einen Probeplatz zu.\nSagt: „Probt: Refrain, eure Strophe, Refrain. Ein Kind gibt den Einsatz: eins, zwei, drei, vier.“\nZeigt, wie man deutlich spricht, ohne zu schreien.\nGibt nach 10 Minuten das Zeichen: „Noch ein Durchgang, dann kommt ihr in den Halbkreis.“",
+    "kinder": "Proben mit Einsatz und Schluss.\nVerteilen Zeilen auf Stimmen.\nHören sich gegenseitig zu und verbessern eine Stelle.\nWer nicht vortragen möchte, übernimmt Beat oder Einsatzzeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Rap-Werkstatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Refrain an der Tafel"
+     }
+    ],
+    "kommentar": "Erst beim mehrmaligen Sprechen werden Zeilen sicher. Die Rollen geben auch zurückhaltenden Kindern eine Aufgabe, ohne sie zum Solo zu drängen.",
+    "auftrag": [
+     "13 Minuten",
+     "Übt Refrain, Strophe, Refrain mit Einsatz und Schluss.",
+     "In der Gruppe am Probeplatz",
+     "Beat eines Kindes, Lehrkraft",
+     "Fertig, wenn zweimal ohne Abbruch geprobt ist.",
+     "Probedurchgang vor einer anderen Gruppe oder der Lehrkraft",
+     "Gruppen-Rap"
+    ]
+   },
+   {
+    "phase": "Auftritt mit Rückmeldung",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Legt die Reihenfolge fest. Alle rappen den Refrain zwischen den Gruppen mit.\nGibt vor jedem Auftritt einer Zuhörergruppe den Auftrag „Ein Lob, ein Tipp: Flow oder Reim?“\nStoppt die Rückmeldung nach einer Minute je Gruppe.",
+    "kinder": "Tragen Refrain und Strophe vor.\nHören zu und geben Lob und Tipp: „Die Reime waren klar.“, „Sprecht die letzte Zeile langsamer.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Refrain an der Tafel"
+     }
+    ],
+    "kommentar": "Der Refrain verbindet alle Gruppen zu einem Stück. Der feste Auftrag beim Zuhören macht die Rückmeldung sachlich."
+   },
+   {
+    "phase": "Reflexion: Was macht unseren Rap rund?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Fragt: „Was hat geholfen, damit eine Zeile fließt?“\nErzählt knapp: Ein Vorläufer des Rap ist der rhythmische Sprechgesang westafrikanischer Erzähler.\nLässt jedes Kind auf einen Zettel schreiben: „Eine Zeile fließt, wenn …“",
+    "kinder": "Nennen Reim, gleiche Silbenzahl, Betonung auf dem Schlag.\nHören zu.\nSchreiben ihren Satz und geben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Der eigene Satz sichert das Kriterium, das aus dem Einstieg hervorging. Die Zettel zeigen, wer Schlag und Betonung schon verbindet."
+   }
+  ],
+  "material": "Je Kind: Blatt „Rap-Werkstatt“, Bleistift, 1 Zettel\nJe Gruppe (5 bis 6 Gruppen): 1 Satz Themenkarten und 1 Satz Reimkarten\nTafel mit Refrain\nKeine Instrumente nötig, wer eine Handtrommel hat, gibt damit den Beat (1 Stück)",
+  "notizen": "Plan B\n– Eine Gruppe findet kein Thema: die Themenkarte „Pause“ und die Reimkarte Haus geben.\n– Zeit knapp: nur zwei Zeilen je Gruppe.\nOrganisation\n– Stopp-Zeichen: offene Hand. Proben in Zimmerlautstärke, Plätze weit auseinander.\n– Keine Beleidigungen, keine Namen von Kindern im Text. Texte vor dem Auftritt kurz lesen.\n– Kein Kind muss allein rappen.\nErwartetes Ergebnis\n– Je Gruppe 2 bis 4 Zeilen mit sauberem Endreim, die ohne Stolpern zum Beat passen.",
+  "sachanalyse": "Rap und Flow\n– Rap ist eine Form des Sprechgesangs, bei der ein Text rhythmisch und oft schnell vorgetragen wird [[mubsrrap]]\n– Der Beat ist die rhythmische Grundlage, auf die in der Regel gerappt wird [[mubsrsoo2]]\n– Durch den Beat zieht sich ein 4/4-Takt wie ein roter Faden [[mubsrsoo1]]\n– Der Flow ist der Sprechrhythmus, der dem Beat angepasst ist [[mubsrflow]]\n– Beim Ausarbeiten eines Raps wird zum Beispiel an Binnenreimen gefeilt, werden Laute und Vokale aufeinander abgestimmt und das Timing geübt [[mubsrflu 46]]\n– Auch ohne Beat geht es: In manchen Wettkämpfen werden vorbereitete Texte ohne Begleitung vorgetragen [[mubsrflu 9]]\n– Das Publikum von Rap reicht bis zu Kindern im Grundschulalter [[mubsrsoo2]]\n– Im Binnenreim liegt der Reim innerhalb einer Zeile [[mubsrbinn]]\nKultur und Geschichte\n– Zum Hip-Hop gehören DJing, Rap, Breakdance und Graffiti [[mubsrogb 12]]\n– Zum Rappen braucht man weder Instrumente noch einen Probenraum [[mubsrseel 22]]\n– Rap hat ältere Wurzeln, etwa im rhythmischen Sprechgesang westafrikanischer Erzähler [[mubsrflu 37]]\nMit Kindern schreiben\n– In einer Werkstatt für 10- bis 22-Jährige zählt jede Stimme gleich viel, und wer noch nicht vortragen will, darf zuerst zuschauen [[mubsrsoo1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Reime und können zu einem Schlag mitklatschen. Sie schreiben kurze Zeilen, arbeiten in Gruppen mit verteilten Aufgaben und geben Rückmeldungen nach Kriterien.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Reimwörter bilden und hören",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu einem gleichmäßigen Schlag sprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und einander zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Text ist ein Rap, sobald er sich reimt, auch wenn er nicht in den Schlag passt."
+    },
+    {
+     "t": "Schnell sprechen wird mit gut rappen verwechselt."
+    },
+    {
+     "t": "Deutsche Wörter würden immer auf der ersten Silbe betont.",
+     "b": [
+      "mubsrwak",
+      ""
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Reimkarten und zwei Zeilen für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Binnenreim für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Betonte Silben beim Patschen hörbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lautes Probieren vor dem Aufschreiben",
+     "art": "methode"
+    },
+    {
+     "t": "Probeplätze und Reihenfolge vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einstiegszeilen und Refrain mit dem Beat selbst laut üben",
+    "tage": 2
+   },
+   {
+    "t": "Themen- und Reimkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen und Probeplätze festlegen, wenn möglich Flur oder Nebenraum mit einplanen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetext zum Einstieg",
+    "art": "text",
+    "text": "Beat: patsch, klatsch, patsch, klatsch.\n\nFassung 1 (fließt):\nMORgens FRÜH, der WEcker SCHELLT,\nDRAUßen SCHLÄFT noch HALB die WELT.\n\nFassung 2 (stolpert, absichtlich):\nDer Wecker schellt am Morgen ganz früh,\nund draußen die Welt ist noch halb am Schlafen."
+   },
+   {
+    "id": "k2",
+    "name": "Refrain an der Tafel",
+    "art": "text",
+    "text": "Refrain (alle), vier Schläge je Zeile:\nUNsre KLASse, HÖRT mal HER,\nREImen FÄLLT uns GAR nicht SCHWER!\n\nAblauf: Refrain, Gruppe 1, Refrain, Gruppe 2 und so weiter, am Ende zweimal Refrain."
+   },
+   {
+    "id": "k3",
+    "name": "Themenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schulweg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tiere",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wetter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sport",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Essen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Reimkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Haus, raus, Maus, aus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ball, Knall, Schall, überall",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hand, Sand, Land, Wand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bein, klein, Stein, fein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nacht, lacht, acht, gemacht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zeit, weit, breit, bereit",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rap ohne Beat",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Präsentation",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Sagt: „Manche Rapper tragen Texte ohne Beat vor. Probiert das mit eurer Strophe.“\nFragt: „Was hilft jetzt beim Zusammenbleiben?“",
+   "kinder": "Tragen die Strophe ohne Patschen vor.\nVergleichen: „Man muss die starken Silben selbst hören.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Rap-Werkstatt"
+    }
+   ],
+   "kommentar": "Lohnt sich bei früh fertigen Gruppen. Ohne Beat muss der Flow allein aus dem Sprechen kommen, das prüft, wie sicher der Text sitzt."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder dieser Klasse hören Rap oder Sprechgesang, oft mit Texten, die nicht für sie gemacht sind. Selbst zu schreiben zeigt, wie ein Text gebaut ist, und gibt Raum für eigene Themen aus dem Schulalltag.",
+   "zukunft": "Reim, Betonung und Vortrag tragen in Deutsch beim Gestalten von Gedichten und in Musik beim Begleiten und Liederschreiben weiter. Wer Texte zum Takt prüft, hört später auch in Liedern genauer hin.",
+   "struktur": "Beat, Flow und Reim hängen zusammen: Der Beat ordnet die Zeit, die betonten Silben müssen auf seine Schläge fallen, der Reim verbindet Zeilen. Ändert man ein Wort, ändern sich Silbenzahl und Betonung und damit der Flow.",
+   "exemplar": "Die vierzeilige Strophe mit Refrain steht für jeden Sprechtext mit fester Form. Das Vorgehen aus Thema, Reimwörtern, Zeilen und Probe lässt sich auf Gedichte, Sprechstücke und Liedstrophen übertragen.",
+   "zugang": "Die zwei Fassungen derselben Idee machen hörbar, was einen Rap trägt. Der Refrain lässt alle sofort mitmachen, die eigenen Themen wecken den Wunsch, selbst zu schreiben.",
+   "reduktion": "Ausgewählt sind vier Schläge, Paarreim und etwa sieben Silben je Zeile. Auftakte, Pausen und dichtere Silbenfolgen bleiben weg, obwohl sie in einem Rap möglich sind. Die feste Form ist eine Starthilfe und gibt den Kindern eine Prüfmöglichkeit. Geschichte und umstrittene Texte werden nur knapp berührt.",
+   "methodik": "Erst hören und rappen, dann schreiben, damit die Form im Ohr ist. Gruppen verteilen Aufgaben, weil Beat halten, Silben zählen und Schreiben gleichzeitig zu viel für ein Kind wären. Ein fertiger Beat aus dem Netz würde das Tempo vorgeben, die eigenen Hände lassen es anpassen.",
+   "diff": "Alle schreiben und tragen vor. Basis: zwei Zeilen mit Reimpaaren von den Karten und Zeilenanfängen mit der Lehrkraft. Erweitert: vier Zeilen, ein Binnenreim, Stimmen wechseln. Entschieden wird nach der ersten Zeile: Stolpert sie beim Patschen, bekommt die Gruppe die Basis.",
+   "schwierig": "Eine Gruppe streitet ums Thema: Münze oder Los entscheidet. Die Zeile ist zu lang: unwichtige Wörter streichen und neu patschen. Ein Kind will nicht vortragen: Es gibt Beat oder Zeichen. Ein Text verspottet jemanden: sofort stoppen und gemeinsam ändern."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich zweier gerappter Fassungen an Schlag und Betonung die Gründe für einen stolpernden Flow erklären.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit Reimkarten in vier Zeilen mit Paarreim eine Rap-Strophe zu einem selbst gewählten Thema schreiben.",
+   "Die Schülerinnen und Schüler können beim Proben mit einem Partnerkind als Taktgeber Schlag für Schlag die eigenen Zeilen auf die Betonung prüfen.",
+   "Die Schülerinnen und Schüler können beim Auftritt deutlich und zum gleichmäßigen Beat die Strophe mit dem gemeinsamen Refrain vortragen.",
+   "Die Schülerinnen und Schüler können beim Zuhören mit einem Lob und einem Tipp zu Flow oder Reim den Vortrag einer anderen Gruppe beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Rap-Werkstatt: Unsere Strophe",
+   "s": {
+    "titel": "Rap-Werkstatt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So passt eine Zeile",
+     "text": "Vier Kästen sind **vier Schläge**. Am besten passen **7 Silben**: zwei, zwei, zwei, eine.\nDie **starke Silbe** steht vorne im Kasten. Zeile 1 und 2 reimen sich, Zeile 3 und 4 auch.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Schlag 1",
+       "Schlag 2",
+       "Schlag 3",
+       "Schlag 4"
+      ],
+      [
+       "Morgens",
+       "früh, der",
+       "Wecker",
+       "schellt,"
+      ],
+      [
+       "draußen",
+       "schläft noch",
+       "halb die",
+       "Welt."
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Wählt ein Thema. Sammelt zwei Reimpaare. Sprecht sie laut.",
+     "loesung": "Schulweg: Haus und aus, Stein und klein.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Thema:",
+       "[Schulweg]",
+       "",
+       ""
+      ],
+      [
+       "Reim 1:",
+       "[Haus]",
+       "und",
+       "[aus]"
+      ],
+      [
+       "Reim 2:",
+       "[Stein]",
+       "und",
+       "[klein]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "24,0,12,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Schreibt Zeile 1 und 2. Ein Schlag je Kasten. Patscht beim Lesen.",
+     "loesung": "Zum Beispiel:",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "[Morgens]",
+       "[lauf ich]",
+       "[aus dem]",
+       "[Haus,]"
+      ],
+      [
+       "[pack im]",
+       "[Gehn mein]",
+       "[Brötchen]",
+       "[aus.]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "anw": "Schreibt Zeile 3 und 4. Unterstreicht die starken Silben. Stolpert eine Zeile? Ändert sie.",
+     "loesung": "Zum Beispiel:",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "[Auf dem]",
+       "[Gehweg]",
+       "[liegt ein]",
+       "[Stein,]"
+      ],
+      [
+       "[glatt und]",
+       "[rund und]",
+       "[winzig]",
+       "[klein.]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    }
+   ]
+  }
+ ]
+}

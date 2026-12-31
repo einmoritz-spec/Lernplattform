@@ -1,0 +1,627 @@
+{
+ "thema": "musik/lieder-lernen",
+ "titel": "Hoch, tief, hinunter: Unsere Hände malen die Melodie",
+ "kurz": "Die Kinder zeigen „Bruder Jakob“ mit der Hand, erkennen die Liedzeilen als Linienbilder und zeichnen eine Melodie selbst auf.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Melodieverlauf eines Liedes mit Hand und Linienbild verfolgen und aufzeichnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-5",
+    "t": "verschiedene Notationen zur Orientierung im Melodieverlauf nutzen (BO)."
+   }
+  },
+  "kinderziel": "Heute zeige und male ich, wo eine Melodie hinauf und hinunter geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Nachsingen von „Bruder Jakob“",
+     "mass": "passend zur Tonhöhe",
+     "inhalt": "den Weg der Melodie mit der Hand",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blick auf die Hand der Lehrkraft",
+     "erw": "ohne Vorbild und mit geschlossenen Augen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Summen einer Liedzeile",
+     "mass": "durch genaues Hinhören",
+     "inhalt": "das passende Linienbild",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Linienbildern zur Wahl",
+     "erw": "mit allen vier Bildern und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit höheren Punkten für höhere Töne",
+     "inhalt": "die Melodie von „Alle meine Entchen“",
+     "op": "aufzeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nur für „Alle meine Entchen“ am Anfang, mit Mitsingen am Platz",
+     "erw": "auch für den Schluss der Strophe mit einer Antwort auf Leas Behauptung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch",
+     "mass": "mit den Wörtern „hinauf“, „hinunter“ und „gleich“",
+     "inhalt": "den Verlauf einer Liedzeile",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern und der Hand zugleich",
+     "erw": "mit dem Unterschied zwischen kleinem Schritt und großem Sprung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Ton-Aufzug",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt das Stabspiel senkrecht, das tiefe Ende unten.\nSpielt tiefes c, dann hohes c: „Wo ist der Aufzug?“ Zeigt unten und oben.\nSpielt c, d, e, f, g langsam hinauf, dann wieder hinunter.\nSpielt g, g, g (bleibt stehen).\nSpielt drei Rätsel, die Kinder zeigen erst nach dem letzten Ton: hinauf, hinunter, gleich.\nHält die Wörter an der Tafel fest.",
+    "kinder": "Machen aus der Hand einen Aufzug: unten am Knie, oben über dem Kopf.\nZeigen die Stufen beim Hören mit.\nRufen „hinauf“, „hinunter“ oder „gleich“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stabspiel oder die eigene Stimme"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder verbinden hoch und tief mit dem Raum, bevor sie ein Bild lesen. Die drei Wörter geben ihnen Sprache für später."
+   },
+   {
+    "phase": "Bruder Jakob mit der Hand",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Summt den Anfangston f wie im Liederbuch.\nSingt jede Zeile vor und malt sie mit der Hand in die Luft, die Kinder singen und malen nach.\nZeile 1: unten, ein Stück höher, noch höher, wieder unten. Zeile 2: in drei Stufen hinauf, oben bleiben. Zeile 3: oben, ein Stück höher, Stufe für Stufe hinunter. Zeile 4: unten, ganz tief, unten.\nSingt das ganze Lied zweimal, beim zweiten Mal summen und nur die Hand zeigt.",
+    "kinder": "Singen nach und malen mit der Hand.\nSummen das ganze Lied und zeigen den Weg.\nSagen zu einer Zeile: „Hier geht es hinauf.“",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-lernen",
+      "name": "Liederbuch: „Bruder Jakob“, Knopf „Vor- und nachsingen“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Liedtext und Handweg"
+     }
+    ],
+    "kommentar": "Die Hand macht den unsichtbaren Verlauf sichtbar. Beim Summen fällt der Text weg, die Aufmerksamkeit liegt auf der Tonhöhe.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Hand der Lehrkraft spiegeln und jede Zeile gleich nachsingen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine Zeile allein für die Klasse in die Luft malen, während alle summen."
+     }
+    ]
+   },
+   {
+    "phase": "Welche Linie ist das?",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet die vier großen Linienbilder an die Tafel und zeigt an einem Beispiel: summen, hören, auf ein Bild tippen.\nGibt jedem Paar vier kleine Linienbilder.\nSagt: „Eins summt leise eine Zeile, das andere legt den Finger auf das Bild. Dann tauscht ihr. Am Ende legt ihr die Bilder in die Reihenfolge des Liedes.“",
+    "kinder": "Summen abwechselnd eine Zeile.\nWählen das Bild und fahren die Linie mit dem Finger nach.\nLegen die vier Bilder in Liedreihenfolge und summen sie durch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Linienbilder für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Linienbilder für die Paare"
+     }
+    ],
+    "kommentar": "Aus der Luftbewegung wird eine stehende Zeichnung. Im Paar muss jedes Kind selbst hören und summen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit den Bildern zu Zeile 1 und Zeile 4 beginnen, erst dann die anderen dazunehmen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle vier Bilder, zu jeder Wahl ein Satz: „Das passt, weil …“"
+     }
+    ],
+    "auftrag": [
+     "8 Minuten",
+     "Summt, hört und findet das Linienbild.",
+     "Zu zweit, abwechselnd",
+     "Handweg wie eben, Bild an der Tafel",
+     "Fertig, wenn die vier Bilder in der Liedreihenfolge liegen.",
+     "Das ganze Lied an den Bildern entlang summen",
+     "gelegte Liedreihe"
+    ]
+   },
+   {
+    "phase": "Melodie auf das Blatt",
+    "min": 11,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus. Aufgabe 1: liest die Zeilen vor, die Kinder dürfen leise summen.\nSingt „Alle meine Entchen“ mit allen, Anfangston d (D-Dur), und zeigt mit der Hand mit.\nMacht an der Tafel den ersten Punkt für „Al“ vor.\nSingt jede Silbe auf Wunsch langsam noch einmal.\nBespricht Leas Satz erst, wenn die Punkte gemalt sind.",
+    "kinder": "Schreiben zu jeder Liedzeile den Buchstaben.\nSingen und malen zu jeder Silbe einen Punkt.\nSchnelle Kinder prüfen Leas Satz und schreiben die Antwort.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Die Melodie als Linie"
+     }
+    ],
+    "kommentar": "Selbst gesetzte Punkte verlangen die Entscheidung höher oder tiefer für jede Silbe. Das vorherige Singen liefert die Kontrolle.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibe die Buchstaben und male die Melodie als Punkte.",
+     "Jedes Kind für sich, leises Summen erlaubt",
+     "Handweg, erster Punkt an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Mit dem Nachbarkind vergleichen und summen",
+     "Arbeitsblatt „Die Melodie als Linie“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2. Die Lehrkraft singt die sechs Silben einzeln und zeigt die Höhe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 1 bis 3 ohne Hilfe, danach die Punkte nachsingen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Stimmt die Linie?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Summt eine Zeile aus „Bruder Jakob“, die Kinder zeigen auf das Bild an der Tafel.\nFragt: „Wohin geht es bei ‚Höh’‘?“\nFragt: „Was hat dir beim Zuhören geholfen: die Hand, das Bild oder das Summen?“\nLässt zum Schluss das Lied mit Handweg singen.",
+    "kinder": "Zeigen auf das passende Bild und sagen: „Es geht hinunter.“\nNennen ihre Hilfe.\nSingen noch einmal und malen mit der Hand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Linienbilder für die Tafel"
+     }
+    ],
+    "kommentar": "Die Rätselzeile zeigt, ob Hören und Bild verbunden sind. Der Schluss führt vom Zeichen zurück zum Klang."
+   }
+  ],
+  "material": "1 Stabspiel (oder nur Stimme)\nJe Kind: Arbeitsblatt, Bleistift, 1 Buntstift\nJe Paar (12): 4 kleine Linienbilder\nTafel, 4 große Linienbilder, Magnete",
+  "notizen": "Plan B\n– Ohne Stabspiel: die Töne selbst auf „du“ singen.\n– Wer im Paar nicht summen mag, zeigt die Zeile nur mit der Hand, das andere rät.\n– Zeit knapp: Aufgabe 3 entfällt.\nErwartete Ergebnisse\n– Blatt, Aufgabe 1: B, D, A, C. Aufgabe 2: vier Schritte hinauf, „Ent“ und „chen“ gleich hoch.\n– Aufgabe 3: Die Melodie geht bei „Höh’“ hinunter.\nOrganisation\n– Stopp-Zeichen: Stabspielschlägel hoch, alle sind still.\n– Beim Summen im Paar Flüsterlautstärke.\n– Niemand muss allein vor der Klasse singen.",
+  "sachanalyse": "Melodie\n– Eine Melodie ist eine Folge von Tönen unterschiedlicher Tonhöhe und Tondauer, die eine geschlossene Einheit bildet [[mubllmel 1]]\n– Eine Phrase ist eine Gruppe von Tönen, die rhythmisch und melodisch eine sinnvolle Einheit bilden [[muadphra 1]]\n– Der Abstand zweier Töne heißt Intervall [[mudomtint 1]]\n– Die Sekunde ist ein kleiner Schritt von einem Halbton oder Ganzton [[mubllsek 1]]\n– In westlicher Musik bewegen sich Melodien eher in Schritten als in Sprüngen [[mudomtspk 1]]\nSichtbar machen\n– Bilder oder Gegenstände können den Verlauf zeigen: Ihre Lage gibt die Tonhöhe an [[mubllbl34 25]]\n– Zu „Bruder Jakob“ lassen sich Bildstreifen zum Melodieverlauf mitzeigen oder ordnen [[mucblgs 15]]\nGedächtnis\n– Erwachsene erkannten eine Stelle eines bekannten Liedes leichter, wenn sie vorher eine andere Stelle gehört hatten, gleich ob gesprochen oder ohne Text gesungen [[mubllper 142]]",
+  "lernvoraussetzungen": "Die Kinder kennen „Bruder Jakob“ und „Alle meine Entchen“ meist aus früheren Jahren. Sie verwenden „laut“ und „leise“ sicher, „hoch“ und „tief“ werden manchmal damit verwechselt. Zu zweit arbeiten sie nach klaren Schritten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein bekanntes Lied mitsingen oder summen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Punkte in vorgegebene Spalten setzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Richtungswörter hinauf und hinunter verstehen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Hoch“ wird mit „laut“ und „tief“ mit „leise“ verwechselt."
+    },
+    {
+     "t": "Die Punkte werden auf einer Höhe gemalt, weil sie der Schreibrichtung folgen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei statt vier Linienbilder und Einzelsilben vorsingen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 und Begründungen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Hinauf, hinunter, gleich an der Tafel mit Pfeilbewegung der Hand",
+     "art": "sprache"
+    },
+    {
+     "t": "Linienbilder vorher schneiden und je Paar bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Handweg zu „Bruder Jakob“ mit der App einmal selbst ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Linienbilder drucken: 1 Satz groß, 12 Sätze klein schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Stabspiel mit c bis hohem c bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Linienbilder für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M4 20H8'/><path d='M13 12H17'/><path d='M22 20H26'/><path d='M31 28H35'/><path d='M40 36H45'/><path d='M52 48H60'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M5 32H16'/><path d='M25 52H36'/><path d='M45 32H60'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M5 44H13'/><path d='M20 35H28'/><path d='M35 26H43'/><path d='M50 44H58'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M5 44H15'/><path d='M23 34H33'/><path d='M43 22H60'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Linienbilder für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M4 20H8'/><path d='M13 12H17'/><path d='M22 20H26'/><path d='M31 28H35'/><path d='M40 36H45'/><path d='M52 48H60'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M5 32H16'/><path d='M25 52H36'/><path d='M45 32H60'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M5 44H13'/><path d='M20 35H28'/><path d='M35 26H43'/><path d='M50 44H58'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' stroke='black' stroke-width='5' stroke-linecap='round'><path d='M5 44H15'/><path d='M23 34H33'/><path d='M43 22H60'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wohin geht die Melodie?\n\nhinauf     hinunter     gleich\n\n(Darunter die vier Linienbilder gemischt, nicht in der Reihenfolge des Liedes)"
+   },
+   {
+    "id": "k4",
+    "name": "Liedtext und Handweg",
+    "art": "text",
+    "text": "Bruder Jakob (Anfangston f wie im Liederbuch)\n\nBruder Jakob, Bruder Jakob,      unten, höher, noch höher, unten\nschläfst du noch? Schläfst du noch?      drei Stufen hinauf\nHörst du nicht die Glocken, hörst du nicht die Glocken?      oben beginnen, hinunter\nDing dang dong, ding dang dong!      unten, ganz tief, unten"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Erfundene Linie summen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Male drei bis fünf Punkte auf die Rückseite. Dein Partnerkind summt sie.“\nFragt: „Klingt es so, wie du gemalt hast?“",
+   "kinder": "Malen eigene Punkte, summen die des anderen Kindes und sagen, wo es hinauf und hinunter ging.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Arbeitsblatts, Bleistift"
+    }
+   ],
+   "kommentar": "Die Richtung kehrt sich um: Aus dem Zeichen wird Klang. Lohnt sich für schnelle Klassen und fehlt dem Stundenziel nicht."
+  },
+  "dida": {
+   "gegenwart": "Sirene, Türgong und Handyton gehen hinauf oder hinunter, und Kinder ahmen das nach, ohne es zu benennen. In der Stunde bekommt diese Erfahrung eine Handbewegung, ein Bild und drei Wörter.",
+   "zukunft": "Höher steht weiter oben: Diese Regel gilt später auch im Notensystem. Wer Linienbilder liest, kann sich in Liedblättern an der Form der Notenreihen orientieren, lange bevor einzelne Notennamen sitzen.",
+   "exemplar": "Die vier Zeilen von „Bruder Jakob“ zeigen auf engem Raum verschiedene Verläufe: ansteigend mit Rückkehr, Stufen hinauf, oben beginnend hinunter und ein tiefer Sprung. Was die Kinder daran üben, lässt sich auf jedes Lied übertragen.",
+   "struktur": "Jede Silbe hat eine Tonhöhe. Aufeinanderfolgende Töne sind höher, tiefer oder gleich, und daraus entsteht die Form einer Zeile. Hand, Linienbild und Punktreihe sind drei Darstellungen derselben Form.",
+   "zugang": "Der Aufzug macht Tonhöhe zu einem Ort, an dem man oben oder unten sein kann. Das Raten ohne Blick auf das Stabspiel zwingt zum Hören. Die bekannten Lieder lassen den Kopf frei für den Verlauf.",
+   "reduktion": "Ausgewählt ist nur die Richtung der Töne. Tondauer, Notennamen, Intervallnamen und Notenlinien bleiben weg. Die Linienbilder vereinfachen die Abstände, die Reihenfolge von höher und tiefer stimmt aber mit dem Lied überein.",
+   "methodik": "Der Weg führt vom ganzen Körper über die Hand zum liegenden Bild und erst dann zum eigenen Zeichen, jeweils mit etwas weniger Stütze. Das Paar steht vor der Einzelarbeit, weil beim Summen für ein anderes Kind jeder Fehler sofort hörbar wird und gemeinsam korrigiert werden kann.",
+   "diff": "Alle zeigen, ordnen und zeichnen. Basis: Vorbild der Hand, zwei Bilder zum Start, Silben einzeln vorgesungen. Erweitert: Zeile allein anzeigen, Wahl begründen, Leas Satz prüfen. Entschieden wird beim Aufzug: Wer bei den drei Rätseln mehrfach danebenliegt, beginnt im Paar mit zwei Bildern.",
+   "schwierig": "Laut wird mit hoch verwechselt: denselben hohen Ton ganz leise spielen und zeigen lassen. Die Kinder ahmen nur die Nachbarhand nach: kurz die Augen schließen lassen. Beim Summen rutscht ein Kind in Sprechtöne: die Zeile gemeinsam mit ihm noch einmal singen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Nachsingen von „Bruder Jakob“ passend zur Tonhöhe den Weg der Melodie mit der Hand zeigen.",
+   "Die Schülerinnen und Schüler können beim Summen einer Liedzeile durch genaues Hinhören das passende Linienbild auswählen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit höheren Punkten für höhere Töne die Melodie von „Alle meine Entchen“ aufzeichnen.",
+   "Die Schülerinnen und Schüler können im Gespräch mit den Wörtern „hinauf“, „hinunter“ und „gleich“ den Verlauf einer Liedzeile beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lieder als Linien: So merkst du die Melodie",
+   "von": "ab:musik/lieder-lernen#k2",
+   "s": {
+    "titel": "Die Melodie als Linie",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Singt „Bruder Jakob“. Zeigt mit der Hand: hoch oder tief.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Welches Bild passt? Schreibe den Buchstaben.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2040%22%20width%3D%22720%22%20height%3D%22160%22%3E%3Crect%20x%3D%221.0%22%20y%3D%221%22%20width%3D%2242%22%20height%3D%2238%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Ctext%20x%3D%227.0%22%20y%3D%2210%22%20font-family%3D%22sans-serif%22%20font-size%3D%228.5%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Cline%20x1%3D%225.9%22%20y1%3D%2215.799999999999997%22%20x2%3D%228.35%22%20y2%3D%2215.799999999999997%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2210.15%22%20y1%3D%2212.599999999999998%22%20x2%3D%2212.6%22%20y2%3D%2212.599999999999998%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2214.4%22%20y1%3D%2215.799999999999997%22%20x2%3D%2216.85%22%20y2%3D%2215.799999999999997%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2218.65%22%20y1%3D%2219.0%22%20x2%3D%2221.1%22%20y2%3D%2219.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2222.9%22%20y1%3D%2220.6%22%20x2%3D%2229.6%22%20y2%3D%2220.6%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2231.4%22%20y1%3D%2227.0%22%20x2%3D%2238.1%22%20y2%3D%2227.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2246.3%22%20y%3D%221%22%20width%3D%2242%22%20height%3D%2238%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Ctext%20x%3D%2252.3%22%20y%3D%2210%22%20font-family%3D%22sans-serif%22%20font-size%3D%228.5%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Cline%20x1%3D%2251.199999999999996%22%20y1%3D%2227.0%22%20x2%3D%2257.9%22%20y2%3D%2227.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2259.699999999999996%22%20y1%3D%2223.799999999999997%22%20x2%3D%2266.39999999999999%22%20y2%3D%2223.799999999999997%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2268.2%22%20y1%3D%2220.6%22%20x2%3D%2274.89999999999999%22%20y2%3D%2220.6%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2276.7%22%20y1%3D%2227.0%22%20x2%3D%2283.39999999999999%22%20y2%3D%2227.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2291.6%22%20y%3D%221%22%20width%3D%2242%22%20height%3D%2238%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Ctext%20x%3D%2297.6%22%20y%3D%2210%22%20font-family%3D%22sans-serif%22%20font-size%3D%228.5%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3Cline%20x1%3D%2296.5%22%20y1%3D%2227.0%22%20x2%3D%22103.19999999999999%22%20y2%3D%2227.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22105.0%22%20y1%3D%2235.0%22%20x2%3D%22111.69999999999999%22%20y2%3D%2235.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22113.5%22%20y1%3D%2227.0%22%20x2%3D%22128.7%22%20y2%3D%2227.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22136.89999999999998%22%20y%3D%221%22%20width%3D%2242%22%20height%3D%2238%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Ctext%20x%3D%22142.89999999999998%22%20y%3D%2210%22%20font-family%3D%22sans-serif%22%20font-size%3D%228.5%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%20font-weight%3D%22bold%22%3ED%3C/text%3E%3Cline%20x1%3D%22141.79999999999998%22%20y1%3D%2220.6%22%20x2%3D%22148.49999999999997%22%20y2%3D%2220.6%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22150.29999999999998%22%20y1%3D%2219.0%22%20x2%3D%22156.99999999999997%22%20y2%3D%2219.0%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22158.79999999999998%22%20y1%3D%2215.799999999999997%22%20x2%3D%22173.99999999999997%22%20y2%3D%2215.799999999999997%22%20stroke%3D%22%231f2937%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E",
+     "ratio": 0.2222222222222222,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "zellen": [
+      [
+       "Bruder Jakob",
+       "B",
+       "Hörst du nicht die Glocken?",
+       "[A]"
+      ],
+      [
+       "Schläfst du noch?",
+       "[D]",
+       "Ding dang dong",
+       "[C]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": false,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,18,0,18",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Singt „Alle meine Entchen“. Male zu jeder Silbe einen Punkt. Höhere Töne kommen weiter nach oben.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2047%22%20width%3D%22720%22%20height%3D%22188%22%3E%3Crect%20x%3D%222.0%22%20y%3D%221%22%20width%3D%22176%22%20height%3D%2236%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2230%22%20x2%3D%22174.0%22%20y2%3D%2230%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2224%22%20x2%3D%22174.0%22%20y2%3D%2224%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2218%22%20x2%3D%22174.0%22%20y2%3D%2218%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2212%22%20x2%3D%22174.0%22%20y2%3D%2212%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%226%22%20x2%3D%22174.0%22%20y2%3D%226%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Ctext%20x%3D%2220.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EAl%3C/text%3E%3Ccircle%20cx%3D%2220.0%22%20cy%3D%2230%22%20r%3D%222.6%22%20fill%3D%22%231f2937%22/%3E%3Ctext%20x%3D%2248.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Ele%3C/text%3E%3Ctext%20x%3D%2276.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Emei%3C/text%3E%3Ctext%20x%3D%22104.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Ene%3C/text%3E%3Ctext%20x%3D%22132.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EEnt%3C/text%3E%3Ctext%20x%3D%22160.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Echen%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2611111111111111,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2047%22%20width%3D%22720%22%20height%3D%22188%22%3E%3Crect%20x%3D%222.0%22%20y%3D%221%22%20width%3D%22176%22%20height%3D%2236%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2230%22%20x2%3D%22174.0%22%20y2%3D%2230%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2224%22%20x2%3D%22174.0%22%20y2%3D%2224%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2218%22%20x2%3D%22174.0%22%20y2%3D%2218%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%2212%22%20x2%3D%22174.0%22%20y2%3D%2212%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%226%22%20x2%3D%22174.0%22%20y2%3D%226%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Ctext%20x%3D%2220.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EAl%3C/text%3E%3Ccircle%20cx%3D%2220.0%22%20cy%3D%2230%22%20r%3D%222.6%22%20fill%3D%22%231f2937%22/%3E%3Ctext%20x%3D%2248.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Ele%3C/text%3E%3Ccircle%20cx%3D%2248.0%22%20cy%3D%2224%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%2276.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Emei%3C/text%3E%3Ccircle%20cx%3D%2276.0%22%20cy%3D%2218%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%22104.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Ene%3C/text%3E%3Ccircle%20cx%3D%22104.0%22%20cy%3D%2212%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%22132.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EEnt%3C/text%3E%3Ccircle%20cx%3D%22132.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%22160.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Echen%3C/text%3E%3Ccircle%20cx%3D%22160.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3C/svg%3E",
+       "ratio": 0.2611111111111111,
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Lea sagt: Am Ende, bei Höh’, geht die Melodie hinauf. Singt und malt die Punkte. Hat Lea recht? Schreibe es auf.",
+     "loesung": "Nein, sie geht hinunter.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2047%22%20width%3D%22720%22%20height%3D%22188%22%3E%3Crect%20x%3D%2216.0%22%20y%3D%221%22%20width%3D%22148%22%20height%3D%2236%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2230%22%20x2%3D%22160.0%22%20y2%3D%2230%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2224%22%20x2%3D%22160.0%22%20y2%3D%2224%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2218%22%20x2%3D%22160.0%22%20y2%3D%2218%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2212%22%20x2%3D%22160.0%22%20y2%3D%2212%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%226%22%20x2%3D%22160.0%22%20y2%3D%226%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Ctext%20x%3D%2234.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3ESchw%C3%A4nz%3C/text%3E%3Ccircle%20cx%3D%2234.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%231f2937%22/%3E%3Ctext%20x%3D%2262.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Echen%3C/text%3E%3Ctext%20x%3D%2290.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Ein%3C/text%3E%3Ctext%20x%3D%22118.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Edie%3C/text%3E%3Ctext%20x%3D%22146.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EH%C3%B6h%E2%80%99%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2611111111111111,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2047%22%20width%3D%22720%22%20height%3D%22188%22%3E%3Crect%20x%3D%2216.0%22%20y%3D%221%22%20width%3D%22148%22%20height%3D%2236%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a94a3%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2230%22%20x2%3D%22160.0%22%20y2%3D%2230%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2224%22%20x2%3D%22160.0%22%20y2%3D%2224%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2218%22%20x2%3D%22160.0%22%20y2%3D%2218%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%2212%22%20x2%3D%22160.0%22%20y2%3D%2212%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Cline%20x1%3D%2220.0%22%20y1%3D%226%22%20x2%3D%22160.0%22%20y2%3D%226%22%20stroke%3D%22%23b9c2cd%22%20stroke-width%3D%220.3%22/%3E%3Ctext%20x%3D%2234.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3ESchw%C3%A4nz%3C/text%3E%3Ccircle%20cx%3D%2234.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%231f2937%22/%3E%3Ctext%20x%3D%2262.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Echen%3C/text%3E%3Ccircle%20cx%3D%2262.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%2290.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Ein%3C/text%3E%3Ccircle%20cx%3D%2290.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%22118.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3Edie%3C/text%3E%3Ccircle%20cx%3D%22118.0%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3Ctext%20x%3D%22146.0%22%20y%3D%2244.5%22%20font-family%3D%22sans-serif%22%20font-size%3D%227.8%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2937%22%3EH%C3%B6h%E2%80%99%3C/text%3E%3Ccircle%20cx%3D%22146.0%22%20cy%3D%2230%22%20r%3D%222.6%22%20fill%3D%22%23c2185b%22/%3E%3C/svg%3E",
+       "ratio": 0.2611111111111111,
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "thema": "musik/lieder-jahr",
+ "titel": "Blumen, Klee, Trauben, Schnee: So klingt unser Jahr",
+ "kurz": "Zum Lied „Es war eine Mutter“ erfinden vier Gruppen Klänge für die Jahreszeiten und spielen sie genau an ihrer Stelle im Lied.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu einem Jahreszeitenlied passende Klänge erzeugen und an der richtigen Stelle einsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "experimentelle Klänge mit Musik- und Körperinstrumenten, Naturmaterialien und Gebrauchsgegenständen erzeugen (BO) sowie handlungs- und situationsgerecht anwenden,"
+   }
+  },
+  "kinderziel": "Heute erfinden wir Klänge für die vier Jahreszeiten und spielen sie zum Lied.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach Vorsingen",
+     "mass": "mit klarem Einsatz",
+     "inhalt": "die zwei Jahreszeitenstrophen von „Es war eine Mutter“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Mitsprechen der Jahreszeiten",
+     "erw": "auswendig und mit dem Einsatz für die Klasse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Instrumenten, Händen oder Stimme",
+     "mass": "passend und deutlich anders als die anderen Gruppen",
+     "inhalt": "einen Klang zur eigenen Jahreszeit",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Auswahl aus zwei Spielweisen",
+     "erw": "mit einem Klang aus zwei Teilen, etwa leise beginnen und wachsen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe beim Singen",
+     "mass": "leise genug für die Singenden",
+     "inhalt": "den Klang an der eigenen Liedstelle",
+     "op": "einsetzen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Handzeichen der Lehrkraft als Einsatz",
+     "erw": "mit dem eigenen Einsatzzeichen für die Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorspielen der Gruppen",
+     "mass": "mit einem Grund",
+     "inhalt": "die Wirkung eines Klangs",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das klang wie …“",
+     "erw": "mit einem Vorschlag, was die Gruppe noch ändern kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Mutter, vier Kinder",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt „Es war eine Mutter“, Strophe 1 und Strophe 3. Macht bei Strophe 3 vor: klatschen, dann dreimal den Oberkörper im Sitzen nach rechts und links drehen.\nFragt: „Wie heißen die vier Kinder im Lied?“\nLegt die vier Jahreszeitenkarten in den Kreis.\nFragt: „Was hört man im Winter? Und im Sommer?“",
+    "kinder": "Hören zu, klatschen mit und drehen sich.\nAntworten: „Frühling, Sommer, Herbst und Winter.“\nNennen Geräusche: „Vögel“, „Bienen“, „Blätter rascheln“, „Schnee knirscht“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Jahreszeitenkarten"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-jahr",
+      "name": "Lied „Es war eine Mutter“ mit Noten"
+     }
+    ],
+    "kommentar": "Das Lied stellt die vier Jahreszeiten selbst vor, so ist die Aufgabe im Lied begründet. Die Geräusche aus der Erinnerung sind der Vorrat für die Klänge."
+   },
+   {
+    "phase": "Lied lernen: Was bringt jede Jahreszeit?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt den Anfangston (D) und zählt „eins, zwei, drei, eins, zwei“, auf „drei“ beginnt das Lied.\nSingt Strophe 1 und 2 zeilenweise vor: „Es war eine Mutter, die hatte vier Kinder, den Frühling, den Sommer, den Herbst und den Winter.“ „Der Frühling bringt Blumen, der Sommer bringt Klee, der Herbst, der bringt Trauben, der Winter den Schnee.“\nZeigt bei Strophe 2 auf die passende Karte.\nSagt: „Jede Jahreszeit hat zwei Takte, das sind zweimal ‚eins, zwei, drei‘.“",
+    "kinder": "Singen jede Zeile nach.\nZeigen beim Singen auf die Karte der Jahreszeit.\nSingen beide Strophen am Stück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedtext und Einsätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Jahreszeitenkarten"
+     }
+    ],
+    "kommentar": "Wer die Stelle seiner Jahreszeit im Lied kennt, kann später pünktlich spielen. Das Zeigen auf die Karte übt den Einsatz schon ohne Instrument."
+   },
+   {
+    "phase": "Klänge suchen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt vier Gruppen ein, gibt jeder ihre Karte und ein Tablett: Frühling Triangeln und Glockenspiele, Sommer Rasseln, Herbst Klanghölzer, Winter Handtrommeln.\nMacht das Stopp-Zeichen aus: Hand hoch, Instrumente auf den Tisch.\nSagt: „Probiert leise. Wie klingen Blumen, Klee, Trauben, Schnee? Sucht einen Klang, den alle in der Gruppe gleich spielen.“\nGeht herum und fragt: „Woran soll man deine Jahreszeit erkennen?“",
+    "kinder": "Probieren verschiedene Spielweisen aus: tippen, schütteln, reiben, streichen.\nEinigen sich auf einen Klang und spielen ihn gemeinsam über zwei Takte (ruhig „eins, zwei, drei, eins, zwei, drei“ sprechen).\nLegen beim Stopp-Zeichen die Instrumente ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppenauftrag"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Tabletts mit Instrumenten, je Kind eines"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Freies Ausprobieren vor dem Festlegen zeigt, dass ein Instrument viele Klänge hat. Die gemeinsame Entscheidung zwingt zum Hinhören.",
+    "auftrag": [
+     "10 Minuten probieren, 2 Minuten üben",
+     "Findet einen Klang für eure Jahreszeit.",
+     "In der Gruppe zu sechst",
+     "Gruppenkarte, Lehrkraft",
+     "Fertig, wenn alle den Klang gleich spielen können.",
+     "Die Gruppe spielt ihn der Lehrkraft leise vor.",
+     "Ein Jahreszeitenklang"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwischen zwei Spielweisen wählen, zum Beispiel tippen oder streichen, und bei „eins“ jedes Takts spielen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen Klang mit Veränderung finden, etwa immer dichter werdend, und in der Gruppe den Einsatz zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Lied und Klänge zusammensetzen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Stellt die Gruppen in der Reihe Frühling, Sommer, Herbst, Winter auf.\nErster Durchgang: Alle singen Strophe 2, jede Gruppe spielt nur in ihren zwei Takten. Lehrkraft zeigt mit der Hand auf die Gruppe.\nZweiter Durchgang: Nach dem Lied spielt jede Gruppe noch einmal allein zwei Takte, die anderen zählen leise zweimal „eins, zwei, drei“ mit.\nFragt: „Hat man die Wörter noch verstanden? Wer muss leiser spielen?“\nDritter Durchgang: Alle singen Strophe 1 und 2, die Klänge kommen bei Strophe 2.\nSchluss: Faust zu, alle still.",
+    "kinder": "Singen mit und spielen nur an ihrer Stelle.\nLassen die anderen Gruppen ausklingen.\nNennen eine Stelle, die leiser werden soll, und probieren es beim letzten Mal.\nWerden bei der Faust still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedtext und Einsätze"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente der Gruppen"
+     }
+    ],
+    "kommentar": "Jede Gruppe muss zugleich singen, warten und den Einsatz treffen. Die feste Reihenfolge im Lied macht das Warten überschaubar."
+   },
+   {
+    "phase": "Reflexion: Was haben wir gehört?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Schließt die Augen. Eine Gruppe spielt ihren Klang noch einmal.“ Lässt nacheinander alle vier Gruppen spielen.\nFragt nach jeder: „Was hast du dir dabei vorgestellt? Warum?“\nFragt: „War unser Lied noch gut zu hören?“\nDaumenprobe: „Ich habe zur richtigen Zeit gespielt.“",
+    "kinder": "Hören mit geschlossenen Augen. Die spielende Gruppe zählt leise mit.\nSagen: „Das klang wie Schnee, weil es leise gewischt hat.“\nSchlagen vor, wo es leiser sein soll.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Jahreszeitenkarten"
+     }
+    ],
+    "kommentar": "Ohne hinzusehen achten die Kinder nur auf den Klang und müssen begründen, was er bei ihnen auslöst. Die Frage nach dem Lied erinnert an die Rücksicht."
+   }
+  ],
+  "material": "Für 24 Kinder: 6 Triangeln oder Glockenspiele, 6 Rasseln, 6 Paar Klanghölzer, 6 Handtrommeln\n4 Tabletts oder Körbe\nFreier Platz für vier Gruppen",
+  "notizen": "Plan B\n– Ohne Instrumente: Frühling tupft mit den Fingern auf den Tisch, Sommer reibt die Handflächen, Herbst schnalzt oder klopft mit den Knöcheln, Winter streicht über die Tischplatte.\n\nErwartetes Ergebnis\n– Vier deutlich verschiedene Klänge, die in je zwei Takten zum Lied erklingen.\n\nOrganisation\n– Stopp-Zeichen: Hand hoch, Instrument auf den Tisch.\n– Zum Probieren vier Ecken nutzen, sonst wird es zu laut. Nie dicht am Ohr spielen.\n– Wer nicht spielen mag, zeigt der Gruppe den Einsatz.",
+  "sachanalyse": "Das Lied\n– Ein Lied ist ein vertontes Gedicht aus einfachen, gleichmäßig gebauten Strophen, die auf dieselbe Melodie gesungen werden [[mubljlied]]\n– Eine Volksweise ist die Melodie eines Volksliedes oder eine volkstümliche Melodie [[mubljvw]]\n– Beim Volkslied ändern sich beim Singen auch Vortragsart, etwa Tempo und Begleitung [[mubljvlk]]\nKlänge zu Jahreszeiten\n– Regen lässt sich mit den Fingern auf Trommel oder Bank darstellen [[muawege 27]]\n– Wind kann mit der Stimme klingen [[muawege 27]]\n– Schnee lässt sich mit der Handfläche, die über die Bank streicht, oder am Glockenspiel spielen [[muawege 27]]\n– Hängende Klangstäbe ergeben „Eiszapfenklänge“ [[muawege 27]]\nSingen\n– Kinder werden zum Singen motiviert, nicht gezwungen [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Namen der vier Jahreszeiten und haben schon mit einfachen Schlaginstrumenten gespielt oder lernen die Handhabung in der Stunde. Sie können in einer Gruppe abwechselnd probieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Jahreszeiten benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ein Instrument vorsichtig spielen und beim Zeichen ablegen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "auf ein Handzeichen warten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein guter Klang muss laut sein."
+    },
+    {
+     "t": "Jedes Instrument kann nur auf eine Art klingen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei vorgegebene Spielweisen zur Auswahl",
+     "art": "diff"
+    },
+    {
+     "t": "Klang mit Veränderung und eigenem Einsatzzeichen",
+     "art": "diff"
+    },
+    {
+     "t": "Klangwörter wie tippen, schütteln, streichen beim Tun sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tabletts vorher füllen und Stopp-Zeichen vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied im Liederbuch der App anhören und Strophe 2 mit den Einsätzen mitsingen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Vier Tabletts mit Instrumenten zusammenstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Jahreszeitenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Frühling: Blumen",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Sommer: Klee",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Herbst: Trauben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='24' cy='26' r='7'/><circle cx='40' cy='26' r='7'/><circle cx='32' cy='38' r='7'/><circle cx='20' cy='38' r='7'/><circle cx='44' cy='38' r='7'/><circle cx='26' cy='50' r='7'/><circle cx='38' cy='50' r='7'/><path d='M32 19V8M32 10q9-6 14 2'/></svg>"
+     },
+     {
+      "v": "Winter: Schnee",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Liedtext und Einsätze",
+    "art": "text",
+    "text": "Es war eine Mutter (G-Dur, 3/4-Takt, Auftakt)\n\n1. Es war eine Mutter, die hatte vier Kinder,\nden Frühling, den Sommer, den Herbst und den Winter.\n\n2. Der Frühling bringt Blumen,   (Gruppe Frühling, Takt 1 und 2)\nder Sommer bringt Klee,   (Gruppe Sommer, Takt 3 und 4)\nder Herbst, der bringt Trauben,   (Gruppe Herbst, Takt 5 und 6)\nder Winter den Schnee.   (Gruppe Winter, Takt 7 und 8)\n\n3. Das Klatschen, das Klatschen, das muss man versteh’n,\nda muss man sich dreimal im Kreise umdreh’n."
+   },
+   {
+    "id": "k3",
+    "name": "Gruppenauftrag",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "1 Probiert leise aus.",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "2 Einigt euch auf einen Klang.",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "3 Spielt ihn zweimal drei Schläge lang.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Hand hoch: Instrumente auf den Tisch.",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wetter im Jahr hinzufügen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Fragt: „Welches Wetter passt noch zum Frühling?“ Lässt Regen mit den Fingern auf den Tisch und Wind mit der Stimme machen.\nSetzt Regen oder Wind als kurzes Vorspiel vor das Lied: viermal „eins, zwei, drei“ zählen.",
+   "kinder": "Tippen Regen oder hauchen Wind, werden beim Zeichen leise und singen dann Strophe 2 mit den Klängen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tischplatte, Stimme"
+    }
+   ],
+   "kommentar": "Ein Vorspiel zeigt, dass Klänge auch einen Anfang gestalten können. Lohnt sich, wenn das Zusammenspiel beim ersten Mal gelingt."
+  },
+  "dida": {
+   "exemplar": "„Es war eine Mutter“ bringt alle vier Jahreszeiten in acht Takten nacheinander. An diesem einen Lied lässt sich zeigen, wie Klänge einen Liedtext deuten und wie Musik eine Reihenfolge hat.",
+   "gegenwart": "Die Kinder erleben den Wechsel der Jahreszeiten an Kleidung, Wetter und Garten und kennen Geräusche dazu: raschelndes Laub, summende Insekten, knirschenden Schnee. Daran können sie ihre Klänge prüfen.",
+   "zukunft": "Passende Klänge an einer bestimmten Stelle zu spielen bereitet Klanggeschichten, Liedbegleitung und das Spielen nach Partitur vor. Auch das Urteil, ob eine Begleitung das Singen stützt oder übertönt, wird dort wieder gebraucht.",
+   "struktur": "Text, Takt und Klang hängen zusammen: Die zweite Strophe nennt vier Dinge in fester Folge, jedes bekommt zwei Takte, und jede Gruppe spielt nur dort. Die Lautstärke des Klangs entscheidet, ob das Lied hörbar bleibt.",
+   "zugang": "Vier Bildkarten und die Frage, wie eine Jahreszeit klingt, machen die Aufgabe greifbar. Gehört wird zuerst das Lied, dann wird mit den Instrumenten probiert, gesprochen wird erst über Gehörtes.",
+   "reduktion": "Ausgewählt sind vier Klänge an vier Stellen. Noten, Rhythmusschrift und eine durchgehende Begleitung bleiben weg. Dass zwei Takte je Jahreszeit reichen, lernen die Kinder durch Mitzählen, die Taktart wird nicht besprochen.",
+   "methodik": "Erst das Lied, dann die Klänge: Wer die Stelle nicht kennt, kann nicht einsetzen. Probiert wird in Gruppen mit je einer Instrumentenart, damit die Auswahl überschaubar bleibt und die vier Klänge sich unterscheiden. Ein gemeinsames Lied führt sie am Ende zusammen.",
+   "diff": "Alle singen, probieren und spielen an ihrer Stelle. Basis: Wahl aus zwei Spielweisen, Spielen auf „eins“, Einsatz nach dem Zeichen der Lehrkraft. Erweitert: Klang mit Veränderung und Einsatz für die Gruppe geben. Entschieden wird beim Probieren daran, wer schon sicher im Takt mitspielt.",
+   "schwierig": "Beim Probieren wird es laut: Lautstärke-Ampel und Stopp-Zeichen nutzen, Gruppen in die Ecken. Gruppen spielen durch, statt zu warten: Nur auf das Handzeichen der Lehrkraft spielen lassen. Die Klänge ähneln sich: nach der Spielweise fragen, nicht nach dem Instrument."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach Vorsingen mit klarem Einsatz die zwei Jahreszeitenstrophen von „Es war eine Mutter“ singen.",
+   "Die Schülerinnen und Schüler können mit Instrumenten, Händen oder Stimme passend und deutlich anders als die anderen Gruppen einen Klang zur eigenen Jahreszeit erfinden.",
+   "Die Schülerinnen und Schüler können in der Gruppe beim Singen leise genug für die Singenden den Klang an der eigenen Liedstelle einsetzen.",
+   "Die Schülerinnen und Schüler können nach dem Vorspielen der Gruppen mit einem Grund die Wirkung eines Klangs beschreiben."
+  ]
+ },
+ "blaetter": []
+}

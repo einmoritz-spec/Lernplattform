@@ -1,0 +1,590 @@
+{
+ "thema": "musik/taenze",
+ "titel": "Schneeflocken im Kreis: Wie tanzen alle zusammen?",
+ "kurz": "Die Kinder tanzen einen Kreistanz zu „Schneeflöckchen, Weißröckchen“ und unterscheiden Kreis, Reihe und Gasse.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Sich in einem einfachen Kreistanz mit anderen synchron zur Musik bewegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-3",
+    "t": "sich synchron zur Musik bewegen"
+   }
+  },
+  "kinderziel": "Heute tanze ich mit allen im Kreis und weiß, wie Kreis, Reihe und Gasse aussehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Lied „Schneeflöckchen, Weißröckchen“",
+     "mass": "in ruhigen Schritten",
+     "inhalt": "den Weg im Kreis nach rechts und zurück",
+     "op": "gehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an der Hand eines sicheren Kindes",
+     "erw": "und beim Zeilenende selbst die Richtung wechseln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Kreistanz",
+     "mass": "ohne zu drängeln",
+     "inhalt": "auf die anderen",
+     "op": "achten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem festen Nachbarkind",
+     "erw": "und beim kleinen Kreis ein suchendes Kind hereinholen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem eigenen Körper",
+     "mass": "auf ein Zeichen",
+     "inhalt": "Kreis, Reihe und Gasse",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachmachen neben einem anderen Kind",
+     "erw": "und vorher sagen, wohin alle schauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "durch Anmalen und Einkreisen",
+     "inhalt": "die Aufstellungen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Kreis und Reihe",
+     "erw": "und eine Gasse von oben zeichnen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Es schneit in der Stille",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt mit den Fingern langsam Schnee fallen und spielt dazu die Melodie aus dem Liederbuch der App.\nSingt die erste Strophe vor und lässt die Zeile „Schneeflöckchen, Weißröckchen“ nachsingen.\nFragt: „Viele Flocken wollen zusammen tanzen. Wie stoßen sie nicht zusammen?“\nVereinbart das Stopp-Zeichen: zweimal klatschen und Hand hoch heißt stehen und leise sein.",
+    "kinder": "Lassen die Finger wie Flocken fallen.\nSingen nach und wiegen sich dazu.\nSchlagen vor: „Alle in eine Richtung“, „Mit Abstand“, „An den Händen“.\nProbieren das Stopp-Zeichen einmal aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Schneeflöckchen, Weißröckchen“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tanzablauf mit Liedtext"
+     }
+    ],
+    "kommentar": "Das Lied ist schon im Ohr, bevor die Füße etwas tun. Die Frage der Flocken macht aus dem Kreis eine Lösung und keine Vorschrift."
+   },
+   {
+    "phase": "Die ersten Flockenwege",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet mit allen einen Kreis mit Handfassung. Alle schauen zur Mitte.\nGeht ohne Musik vor: seitwärts nach rechts, „Schritt und ran“, ein Fuß je Schlag. „Zurück“ geht genauso nach links, niemand dreht sich um.\nSingt Strophe 1 langsam: erste Zeile nach rechts, zweite Zeile zurück.\nZeigt die Bildkarten „rechts herum“ und „zurück“.\nÜbt Strophe 2: erste Zeile sechs sehr kleine Schritte zur Mitte und sechs rückwärts hinaus, zweite Zeile loslassen und einmal langsam am Platz drehen.",
+    "kinder": "Fassen sich locker an den Händen.\nGehen bei Zeile 1 nach rechts und bei Zeile 2 zurück.\nGehen kleine Schritte zur Mitte, heben die Arme und gehen rückwärts hinaus.\nDrehen sich langsam am Platz und finden wieder zur Mitte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tanzablauf mit Liedtext"
+     }
+    ],
+    "kommentar": "Jede Liedzeile bekommt genau einen Weg. So hören die Kinder am Gesang, wann gewechselt wird, und müssen nicht zählen."
+   },
+   {
+    "phase": "Der ganze Flockentanz",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Ergänzt Strophe 3: erste Zeile kleine Kreise zu dritt oder viert suchen, am besten mit den Kindern nebenan, zweite Zeile im kleinen Kreis gehen.\nErgänzt Strophe 4: erste Zeile frei umherschweben, zweite Zeile langsam in die Hocke und „schlafen“.\nHängt die sieben Tanzbilder auf und tanzt mit allen die vier Strophen nacheinander. Das Liederbuch spielt eine Strophe, für jede neu starten.",
+    "kinder": "Finden sich in kleinen Kreisen.\nSchweben einzeln durch den Raum, ohne anzustoßen.\nSinken langsam in die Hocke und bleiben still.\nTanzen alles von vorn und schauen auf die Bilder.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App, je Strophe einmal abspielen"
+     }
+    ],
+    "kommentar": "Die Bildreihe trägt das Gedächtnis. Das stille Ende gibt dem Tanz einen Schluss, den alle gemeinsam spüren.",
+    "auftrag": [
+     "9 Minuten",
+     "Tanzt, wie die Bilder es zeigen.",
+     "Alle zusammen",
+     "Tanzbilder und das Singen",
+     "Fertig, wenn alle am Ende still hocken.",
+     "Schaut euch um: Sind alle still?",
+     "Der ganze Flockentanz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "An der Hand eines sicheren Kindes gehen und beim Drehen nur wiegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mitsingen und beim Zeilenende als Erstes die neue Richtung zeigen."
+     },
+     {
+      "n": "Sitzend",
+      "t": "Wer nicht mittanzen kann, zeigt das passende Tanzbild hoch."
+     }
+    ]
+   },
+   {
+    "phase": "Kreis, Reihe, Gasse",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Ruft nacheinander: „Kreis!“, „Reihe!“, „Gasse!“ und klatscht, bis alle stehen.\nFragt bei jeder Form: „Wohin schaust du?“\nVerteilt das Blatt und liest die drei Aufträge vor. Zeigt am Bild: Die Spitze sagt, wohin ein Kind schaut.",
+    "kinder": "Stellen sich zum Kreis, hintereinander zur Reihe (bei wenig Platz zwei Reihen nebeneinander) und in zwei Reihen gegenüber zur Gasse.\nSagen: „Zur Mitte“, „Nach vorn“, „Zu meinem Gegenüber“.\nMalen die Formen an, kreisen zwei Kinder ein und zeichnen eine Gasse.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1",
+      "name": "So stehen wir beim Tanzen"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Erst steht der eigene Körper in der Form, dann folgt der Blick von oben. Das erleichtert das Lesen der kleinen Zeichnung.",
+    "auftrag": [
+     "7 Minuten",
+     "Male, kreise ein und zeichne.",
+     "Jedes Kind für sich",
+     "Die Aufstellung eben mit allen",
+     "Fertig, wenn die Gasse gezeichnet ist.",
+     "Zeig deinem Nachbarkind deine Gasse",
+     "Blatt „So stehen wir beim Tanzen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreis, Reihe und Gasse anmalen, im Kreis das falsche Kind einkreisen, die Gasse mit Punkten für die Köpfe zeichnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben ganz, in der Gasse auch die Blickrichtung mit Spitzen zeichnen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Tanz in Bildern",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Tanzbilder durcheinander in die Mitte: „Was kam zuerst?“\nFragt: „Was hat geholfen, damit niemand zusammenstößt?“\nFragt: „Welche Form war unser Tanz?“\nDaumenprobe: „Ich habe auf die anderen geachtet.“\nSingt zum Abschied noch einmal Strophe 1.",
+    "kinder": "Legen die Bilder in die richtige Folge.\nSagen: „Alle in eine Richtung“, „Kleine Schritte“, „Hände locker“.\nAntworten: „Erst ein großer Kreis, dann viele kleine, am Schluss alle verteilt.“\nZeigen mit dem Daumen und singen mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzbilder"
+     }
+    ],
+    "kommentar": "Beim Ordnen der Bilder erinnern sich die Kinder an den Ablauf in der richtigen Reihenfolge. Die Frage nach dem Zusammenstoßen greift den Anfang wieder auf."
+   }
+  ],
+  "material": "Turnhalle (Kreis mit etwa 7 m Durchmesser für 24 Kinder), im Klassenzimmer zwei kleinere Kreise\nGerät mit Lautsprecher für das Liederbuch der App\nTanzbilder (1 Satz), Blatt für jedes Kind, Buntstifte und eine feste Unterlage",
+  "notizen": "Plan B\n– Ohne Gerät: selbst singen, ein Schritt je Schlag auf der Trommel oder mit leisem Klatschen.\n– Wenig Platz: zwei kleine Kreise nacheinander, der wartende Kreis singt.\nSicherheit\n– Stühle und Taschen aus dem Weg, Schuhe fest oder rutschfeste Socken.\n– In der Hocke Abstand halten, niemanden ziehen.\nOrganisation\n– Stopp-Zeichen: zweimal klatschen, Hand hoch. Wer es sieht, hört auf und hebt die Hand.\n– Niemand muss allein singen. Wer keine Hand geben möchte, hält ein kurzes Tuch.",
+  "sachanalyse": "Der Kreistanz\n– Beim Kreistanz folgen die Bewegungen einer Kreisbahn [[mubtakr]]\n– Oft schauen dabei alle zur Mitte und halten sich an den Händen [[mubtavk 34–35]]\n– Ein Schneeflöckchentanz führt den Kreis in Tanzrichtung und zurück, zur Mitte, in Drehungen, in kleine Kreise und zuletzt in die Hocke [[muawege 28]]\nWeitere Aufstellungen\n– In der Reihe steht man hintereinander [[mubtavk 34–35]]\n– Eine Gasse ist ein Spalier aus Menschen mit einem Durchgang [[mubtagas]]\nTanz allgemein\n– Tanzen heißt, den Körper rhythmisch und nach Regeln zu Musik zu bewegen [[mubtatanz]]\n– Menschen tanzen aus Freude an der Bewegung oder um etwas auszudrücken [[mubtatanz]]\nAnleiten\n– Zeichnungen und Vormachen machen einen Tanzablauf deutlich [[muawege 9]]\n– Genug Platz und ein sicherer Boden gehören zum Anleiten [[mubtavk 4–5]]",
+  "lernvoraussetzungen": "Die Kinder können im Kreis stehen und einer vorgemachten Bewegung folgen. Lesen ist nicht nötig, die Aufträge werden vorgelesen. Rechts und links sind noch nicht bei allen sicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine vorgemachte Bewegung nachmachen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "anderen die Hand geben oder ein Tuch gemeinsam halten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Liedzeile anhören und nachsingen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Zurückgehen drehen sich manche Kinder um, statt nur die Richtung zu wechseln."
+    },
+    {
+     "t": "Die Gasse wird mit der Reihe verwechselt, weil man in beiden hintereinander steht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Die Richtung mit dem ausgestreckten Arm zeigen und ein Zeichen im Raum als Ziel nennen",
+     "art": "diff"
+    },
+    {
+     "t": "Sichere Kinder zwischen unsichere stellen",
+     "art": "diff"
+    },
+    {
+     "t": "Kreis, Reihe, Gasse beim Stehen jedes Mal laut sagen",
+     "art": "sprache"
+    },
+    {
+     "t": "Raum vor der Stunde freiräumen und das Lied einmal anspielen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Turnhalle oder Raum mit freier Fläche klären",
+    "tage": 3
+   },
+   {
+    "t": "Lied dreimal selbst durchsingen und den Ablauf der vier Strophen mitgehen",
+    "tage": 1
+   },
+   {
+    "t": "Tanzbilder drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tanzbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rechts herum",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "zurück",
+      "r": "",
+      "bild": "zeichen:links"
+     },
+     {
+      "v": "zur Mitte",
+      "r": "",
+      "bild": "zeichen:kreis"
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 32a18 18 0 1 1-8-15'/><path d='M40 7l3 11-11 3'/></svg>"
+     },
+     {
+      "v": "kleiner Kreis",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "schweben",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "schlafen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='36' r='20'/><path d='M20 33q4 4 8 0M34 33q4 4 8 0M26 46q4 2 8 0'/><path d='M46 8h10l-10 10h10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tanzablauf mit Liedtext",
+    "art": "text",
+    "text": "Jede Zeile hat 4 Takte im Dreiertakt. Ein Schritt je Schlag sind 12 Schritte je Zeile. Die Silbe „Schnee“ ist der Auftakt, der erste Schritt kommt auf „flöck“.\n\nStrophe 1\nSchneeflöckchen, Weißröckchen, wann kommst du geschneit?   nach rechts\nDu wohnst in den Wolken, dein Weg ist so weit.   zurück\nStrophe 2\nKomm, setz dich ans Fenster, du lieblicher Stern,   6 Schritte zur Mitte, 6 hinaus\nmalst Blumen und Blätter, wir haben dich gern.   drehen\nStrophe 3\nSchneeflöckchen, du deckst uns die Blümelein zu,   kleine Kreise suchen\ndann schlafen sie sicher in friedlicher Ruh’.   im kleinen Kreis gehen\nStrophe 4\nSchneeflöckchen, Weißröckchen, komm zu uns ins Tal,   frei schweben\ndann bau’n wir den Schneemann und werfen den Ball.   in die Hocke, schlafen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Flocken in der Gasse",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Vormachen",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt zwei Reihen zur Gasse auf, etwa 2 m auseinander. Zu jeder Liedzeile fasst sich das oberste Paar an einer Hand, schwebt langsam durch die Gasse und stellt sich unten wieder an. Alle anderen wiegen sich und singen Strophe 1.",
+   "kinder": "Stehen sich gegenüber, wiegen sich im Dreiertakt und lassen ein Paar nach dem anderen durchschweben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App oder eigene Stimme"
+    }
+   ],
+   "kommentar": "Die Gasse vom Blatt wird sofort getanzt. Lohnt sich, wenn das Zeichnen schnell ging."
+  },
+  "dida": {
+   "exemplar": "Der Flockentanz steht für Gruppentänze, bei denen ein gemeinsamer Raumweg wichtiger ist als schwierige Schritte. An ihm erleben die Kinder, dass eine Aufstellung regelt, wer wohin geht und wohin schaut.",
+   "gegenwart": "Kreisspiele und Singspiele kennen viele Kinder aus dem Kindergarten, und in der Schule stellen sie sich täglich in Kreis oder Reihe auf. Im Januar passt das Schneelied, auch wenn draußen kein Schnee liegt.",
+   "zukunft": "Kreis, Reihe und Gasse kehren in vielen Tänzen wieder. Wer die drei Formen am eigenen Körper erlebt hat, kann später einen Tanzplan von oben lesen und Raumwege selbst festlegen.",
+   "struktur": "Drei Dinge hängen zusammen: die Liedzeile gibt an, wie lange ein Weg dauert, die Aufstellung, wo die Kinder stehen, und die Blickrichtung, wohin sie sich bewegen. Ändert sich die Zeile, ändert sich der Weg.",
+   "zugang": "Fallende Finger und die Frage, wie viele Flocken zusammen tanzen können, führen ohne Erklärung in den Kreis. Gesungen wird mit, niemand muss lesen oder zählen.",
+   "reduktion": "Es bleibt beim Gehen, Drehen und Hocken. Der Dreiertakt wird nicht benannt und kein Walzerschritt verlangt. Die Gasse erscheint nur als Form mit Durchgang, ohne eigene Tanzfiguren.",
+   "methodik": "Die Wege kommen Strophe für Strophe dazu, immer erst ohne, dann mit Gesang. Die Aufstellungen folgen erst nach dem Tanz, weil der Kreis dann schon vertraut ist und Reihe und Gasse sich von ihm abheben. Das Blatt steht spät und sichert, was der Körper gerade getan hat.",
+   "diff": "Alle tanzen den ganzen Ablauf. Basis: an der Hand eines sicheren Kindes, beim Drehen nur wiegen, auf dem Blatt anmalen, im Kreis einkreisen und Punkte für die Gasse setzen. Erweitert: Richtungswechsel anzeigen und die Gasse mit Blickrichtungen zeichnen. Entschieden wird nach Strophe 2: Wer noch zieht oder stockt, bekommt einen sicheren Nachbarn.",
+   "schwierig": "Der Kreis wird eng oder reißt: Stopp-Zeichen, alle strecken die Arme und bauen ihn neu. Manche gehen beim Zurück in die falsche Richtung: auf ein Fenster oder eine Tür als Ziel zeigen. Die kleinen Kreise lassen ein Kind übrig: ein Kreis lädt es ein, das wird vorher so vereinbart."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum Lied „Schneeflöckchen, Weißröckchen“ in ruhigen Schritten den Weg im Kreis nach rechts und zurück gehen.",
+   "Die Schülerinnen und Schüler können im Kreistanz ohne zu drängeln auf die anderen achten.",
+   "Die Schülerinnen und Schüler können mit dem eigenen Körper auf ein Zeichen Kreis, Reihe und Gasse darstellen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt durch Anmalen und Einkreisen die Aufstellungen unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k1",
+   "name": "Wie stehen wir beim Tanzen?",
+   "s": {
+    "titel": "So stehen wir beim Tanzen",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Buntstifte und Platz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgNTQnIHdpZHRoPSc5MDAnIGhlaWdodD0nNTQnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cG9seWdvbiBwb2ludHM9JzYwLjAsMjcuMCA0My42LDE4LjYgNDMuNiwzNS40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzMwLjAnIGN5PScyNy4wJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjx0ZXh0IHg9Jzg2JyB5PSczOCcgZm9udC1zaXplPScyOSc+RWluIEtpbmQgdm9uIG9iZW4uIERpZSBTcGl0emUgemVpZ3QsIHdvaGluIGVzIHNjaGF1dC48L3RleHQ+PC9zdmc+",
+     "ratio": 0.06,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Male an: **Kreis** rot, **Reihe** gelb, **Gasse** blau.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTcnIGhlaWdodD0nMTkyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzIyOScgeT0nNCcgd2lkdGg9JzIxNycgaGVpZ2h0PScxOTInIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjE3JyBoZWlnaHQ9JzE5Micgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTcnIGhlaWdodD0nMTkyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxwb2x5Z29uIHBvaW50cz0nNjMuMCwxMDAuMCA0Ni42LDkxLjYgNDYuNiwxMDguNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMy4wJyBjeT0nMTAwLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScxMTMuMCwxMDAuMCA5Ni42LDkxLjYgOTYuNiwxMDguNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc4My4wJyBjeT0nMTAwLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScxNjMuMCwxMDAuMCAxNDYuNiw5MS42IDE0Ni42LDEwOC40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzEzMy4wJyBjeT0nMTAwLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScyMTMuMCwxMDAuMCAxOTYuNiw5MS42IDE5Ni42LDEwOC40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE4My4wJyBjeT0nMTAwLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczMzcuMCw2OC4wIDM0NS40LDUxLjYgMzI4LjYsNTEuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMzcuMCcgY3k9JzM4LjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczNjQuNyw4NC4wIDM4My4xLDgzLjEgMzc0LjcsNjguNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczOTAuNycgY3k9JzY5LjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczNjQuNywxMTYuMCAzNzQuNywxMzEuNCAzODMuMSwxMTYuOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczOTAuNycgY3k9JzEzMS4wJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMzM3LjAsMTMyLjAgMzI4LjYsMTQ4LjQgMzQ1LjQsMTQ4LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzM3LjAnIGN5PScxNjIuMCcgcj0nMTcnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzMwOS4zLDExNi4wIDI5MC45LDExNi45IDI5OS4zLDEzMS40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzI4My4zJyBjeT0nMTMxLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczMDkuMyw4NC4wIDI5OS4zLDY4LjYgMjkwLjksODMuMScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODMuMycgY3k9JzY5LjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc1MTQuMCw0Ni4wIDQ5Ny42LDM3LjYgNDk3LjYsNTQuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc0ODQuMCcgY3k9JzQ2LjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc1MTQuMCw0Ni4wIDUzMC40LDU0LjQgNTMwLjQsMzcuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1NDQuMCcgY3k9JzQ2LjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc2MTIuMCw5MC4wIDYxMS43LDcxLjYgNTk2LjksNzkuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1OTcuOScgY3k9JzYzLjUnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc2MTIuMCw5MC4wIDYxMi4zLDEwOC40IDYyNy4xLDEwMC41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYyNi4xJyBjeT0nMTE2LjUnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc1MjguMCwxNTYuMCA1MTAuMCwxNTkuNSA1MjAuMywxNzIuNycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1MDQuNCcgY3k9JzE3NC41JyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNTI4LjAsMTU2LjAgNTQ2LjAsMTUyLjUgNTM1LjcsMTM5LjMnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTUxLjYnIGN5PScxMzcuNScgcj0nMTcnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzczMS4wLDgwLjAgNzM5LjQsNjMuNiA3MjIuNiw2My42JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzczMS4wJyBjeT0nNTAuMCcgcj0nMTcnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzczMS4wLDEyMC4wIDcyMi42LDEzNi40IDczOS40LDEzNi40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzczMS4wJyBjeT0nMTUwLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc3ODcuMCw4MC4wIDc5NS40LDYzLjYgNzc4LjYsNjMuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3ODcuMCcgY3k9JzUwLjAnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc3ODcuMCwxMjAuMCA3NzguNiwxMzYuNCA3OTUuNCwxMzYuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3ODcuMCcgY3k9JzE1MC4wJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nODQzLjAsODAuMCA4NTEuNCw2My42IDgzNC42LDYzLjYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODQzLjAnIGN5PSc1MC4wJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nODQzLjAsMTIwLjAgODM0LjYsMTM2LjQgODUxLjQsMTM2LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODQzLjAnIGN5PScxNTAuMCcgcj0nMTcnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48L3N2Zz4=",
+     "ratio": 0.2222222222222222,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTcnIGhlaWdodD0nMTkyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzIyOScgeT0nNCcgd2lkdGg9JzIxNycgaGVpZ2h0PScxOTInIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nMjE3JyBoZWlnaHQ9JzE5Micgcng9JzE2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2Utd2lkdGg9JzInLz48cmVjdCB4PSc2NzknIHk9JzQnIHdpZHRoPScyMTcnIGhlaWdodD0nMTkyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxwb2x5Z29uIHBvaW50cz0nNjMuMCwxMDAuMCA0Ni42LDkxLjYgNDYuNiwxMDguNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMy4wJyBjeT0nMTAwLjAnIHI9JzE3JyBmaWxsPSdyZ2IoMjU1LDIxMyw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMTEzLjAsMTAwLjAgOTYuNiw5MS42IDk2LjYsMTA4LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODMuMCcgY3k9JzEwMC4wJyByPScxNycgZmlsbD0ncmdiKDI1NSwyMTMsNjApJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzE2My4wLDEwMC4wIDE0Ni42LDkxLjYgMTQ2LjYsMTA4LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTMzLjAnIGN5PScxMDAuMCcgcj0nMTcnIGZpbGw9J3JnYigyNTUsMjEzLDYwKScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScyMTMuMCwxMDAuMCAxOTYuNiw5MS42IDE5Ni42LDEwOC40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE4My4wJyBjeT0nMTAwLjAnIHI9JzE3JyBmaWxsPSdyZ2IoMjU1LDIxMyw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMzM3LjAsNjguMCAzNDUuNCw1MS42IDMyOC42LDUxLjYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzM3LjAnIGN5PSczOC4wJyByPScxNycgZmlsbD0ncmdiKDIzMCw3MCw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMzY0LjcsODQuMCAzODMuMSw4My4xIDM3NC43LDY4LjYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzkwLjcnIGN5PSc2OS4wJyByPScxNycgZmlsbD0ncmdiKDIzMCw3MCw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMzY0LjcsMTE2LjAgMzc0LjcsMTMxLjQgMzgzLjEsMTE2LjknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzkwLjcnIGN5PScxMzEuMCcgcj0nMTcnIGZpbGw9J3JnYigyMzAsNzAsNjApJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzMzNy4wLDEzMi4wIDMyOC42LDE0OC40IDM0NS40LDE0OC40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzMzNy4wJyBjeT0nMTYyLjAnIHI9JzE3JyBmaWxsPSdyZ2IoMjMwLDcwLDYwKScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczMDkuMywxMTYuMCAyOTAuOSwxMTYuOSAyOTkuMywxMzEuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODMuMycgY3k9JzEzMS4wJyByPScxNycgZmlsbD0ncmdiKDIzMCw3MCw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMzA5LjMsODQuMCAyOTkuMyw2OC42IDI5MC45LDgzLjEnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjgzLjMnIGN5PSc2OS4wJyByPScxNycgZmlsbD0ncmdiKDIzMCw3MCw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNTE0LjAsNDYuMCA0OTcuNiwzNy42IDQ5Ny42LDU0LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNDg0LjAnIGN5PSc0Ni4wJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNTE0LjAsNDYuMCA1MzAuNCw1NC40IDUzMC40LDM3LjYnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTQ0LjAnIGN5PSc0Ni4wJyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNjEyLjAsOTAuMCA2MTEuNyw3MS42IDU5Ni45LDc5LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTk3LjknIGN5PSc2My41JyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNjEyLjAsOTAuMCA2MTIuMywxMDguNCA2MjcuMSwxMDAuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2MjYuMScgY3k9JzExNi41JyByPScxNycgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNTI4LjAsMTU2LjAgNTEwLjAsMTU5LjUgNTIwLjMsMTcyLjcnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTA0LjQnIGN5PScxNzQuNScgcj0nMTcnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzUyOC4wLDE1Ni4wIDU0Ni4wLDE1Mi41IDUzNS43LDEzOS4zJyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU1MS42JyBjeT0nMTM3LjUnIHI9JzE3JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc3MzEuMCw4MC4wIDczOS40LDYzLjYgNzIyLjYsNjMuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3MzEuMCcgY3k9JzUwLjAnIHI9JzE3JyBmaWxsPSdyZ2IoNzAsMTIwLDIyMCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNzMxLjAsMTIwLjAgNzIyLjYsMTM2LjQgNzM5LjQsMTM2LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzMxLjAnIGN5PScxNTAuMCcgcj0nMTcnIGZpbGw9J3JnYig3MCwxMjAsMjIwKScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc3ODcuMCw4MC4wIDc5NS40LDYzLjYgNzc4LjYsNjMuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3ODcuMCcgY3k9JzUwLjAnIHI9JzE3JyBmaWxsPSdyZ2IoNzAsMTIwLDIyMCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNzg3LjAsMTIwLjAgNzc4LjYsMTM2LjQgNzk1LjQsMTM2LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzg3LjAnIGN5PScxNTAuMCcgcj0nMTcnIGZpbGw9J3JnYig3MCwxMjAsMjIwKScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc4NDMuMCw4MC4wIDg1MS40LDYzLjYgODM0LjYsNjMuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc4NDMuMCcgY3k9JzUwLjAnIHI9JzE3JyBmaWxsPSdyZ2IoNzAsMTIwLDIyMCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nODQzLjAsMTIwLjAgODM0LjYsMTM2LjQgODUxLjQsMTM2LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODQzLjAnIGN5PScxNTAuMCcgcj0nMTcnIGZpbGw9J3JnYig3MCwxMjAsMjIwKScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9zdmc+",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Im Kreis schauen alle zur Mitte. In der Reihe alle gleich. Zwei Kinder schauen falsch herum. Kreise sie ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": []
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc0NDInIGhlaWdodD0nMTkyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ1NCcgeT0nNCcgd2lkdGg9JzQ0MicgaGVpZ2h0PScxOTInIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBvbHlnb24gcG9pbnRzPScyMjUuMCw2My44IDIzNC40LDQ3LjEgMjE1LjYsNDcuMScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyMjUuMCcgY3k9JzMxLjgnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScyNTYuNCw4MS45IDI3NS41LDgxLjcgMjY2LjEsNjUuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODQuMScgY3k9JzY1LjknIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczMTEuOCwxNTAuMSAzMDIuMSwxMzMuNiAyOTIuNiwxNDkuOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODQuMScgY3k9JzEzNC4xJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMjI1LjAsMTM2LjIgMjE1LjYsMTUyLjkgMjM0LjQsMTUyLjknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjI1LjAnIGN5PScxNjguMicgcj0nMTknIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzE5My42LDExOC4xIDE3NC41LDExOC4zIDE4My45LDEzNC42JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzE2NS45JyBjeT0nMTM0LjEnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScxOTMuNiw4MS45IDE4My45LDY1LjQgMTc0LjUsODEuNycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNjUuOScgY3k9JzY1LjknIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc1NjMuMCwxMDAuMCA1NDYuMyw5MC42IDU0Ni4zLDEwOS40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzUzMS4wJyBjeT0nMTAwLjAnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc2MzUuMCwxMDAuMCA2MTguMyw5MC42IDYxOC4zLDEwOS40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYwMy4wJyBjeT0nMTAwLjAnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc3MDcuMCwxMDAuMCA2OTAuMyw5MC42IDY5MC4zLDEwOS40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzY3NS4wJyBjeT0nMTAwLjAnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc3MTUuMCwxMDAuMCA3MzEuNywxMDkuNCA3MzEuNyw5MC42JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzc0Ny4wJyBjeT0nMTAwLjAnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc4NTEuMCwxMDAuMCA4MzQuMyw5MC42IDgzNC4zLDEwOS40JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzgxOS4wJyBjeT0nMTAwLjAnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PC9zdmc+",
+     "ratio": 0.2222222222222222,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc0NDInIGhlaWdodD0nMTkyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ1NCcgeT0nNCcgd2lkdGg9JzQ0MicgaGVpZ2h0PScxOTInIHJ4PScxNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBvbHlnb24gcG9pbnRzPScyMjUuMCw2My44IDIzNC40LDQ3LjEgMjE1LjYsNDcuMScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyMjUuMCcgY3k9JzMxLjgnIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScyNTYuNCw4MS45IDI3NS41LDgxLjcgMjY2LjEsNjUuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODQuMScgY3k9JzY1LjknIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSczMTEuOCwxNTAuMSAzMDIuMSwxMzMuNiAyOTIuNiwxNDkuOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODQuMScgY3k9JzEzNC4xJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9JzI4NC4xJyBjeT0nMTM0LjEnIHI9JzM4JyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNTAsNDUpJyBzdHJva2Utd2lkdGg9JzUnLz48cG9seWdvbiBwb2ludHM9JzIyNS4wLDEzNi4yIDIxNS42LDE1Mi45IDIzNC40LDE1Mi45JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzIyNS4wJyBjeT0nMTY4LjInIHI9JzE5JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPScxOTMuNiwxMTguMSAxNzQuNSwxMTguMyAxODMuOSwxMzQuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScxNjUuOScgY3k9JzEzNC4xJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMTkzLjYsODEuOSAxODMuOSw2NS40IDE3NC41LDgxLjcnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTY1LjknIGN5PSc2NS45JyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNTYzLjAsMTAwLjAgNTQ2LjMsOTAuNiA1NDYuMywxMDkuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1MzEuMCcgY3k9JzEwMC4wJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNjM1LjAsMTAwLjAgNjE4LjMsOTAuNiA2MTguMywxMDkuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2MDMuMCcgY3k9JzEwMC4wJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNzA3LjAsMTAwLjAgNjkwLjMsOTAuNiA2OTAuMywxMDkuNCcgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NzUuMCcgY3k9JzEwMC4wJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nNzE1LjAsMTAwLjAgNzMxLjcsMTA5LjQgNzMxLjcsOTAuNicgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3NDcuMCcgY3k9JzEwMC4wJyByPScxOScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxjaXJjbGUgY3g9Jzc0Ny4wJyBjeT0nMTAwLjAnIHI9JzM4JyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNTAsNDUpJyBzdHJva2Utd2lkdGg9JzUnLz48cG9seWdvbiBwb2ludHM9Jzg1MS4wLDEwMC4wIDgzNC4zLDkwLjYgODM0LjMsMTA5LjQnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODE5LjAnIGN5PScxMDAuMCcgcj0nMTknIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48L3N2Zz4=",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Stellt euch als Gasse auf. Zeichne sie. Male dich rot.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjQwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzI0MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMjMyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjwvc3ZnPg==",
+     "ratio": 0.26666666666666666,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjQwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzI0MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTInIGhlaWdodD0nMjMyJyByeD0nMTYnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZS13aWR0aD0nMicvPjxwb2x5Z29uIHBvaW50cz0nMzAwLjAsODcuMCAzMTEuMCw2OS45IDI4OS4wLDY5LjknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzAwLjAnIGN5PSc1Mi4wJyByPScyMicgZmlsbD0ncmdiKDIzMCw3MCw2MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxwb2x5Z29uIHBvaW50cz0nMzAwLjAsMTUzLjAgMjg5LjAsMTcwLjEgMzExLjAsMTcwLjEnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzAwLjAnIGN5PScxODguMCcgcj0nMjInIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzQ1MC4wLDg3LjAgNDYxLjAsNjkuOSA0MzkuMCw2OS45JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQ1MC4wJyBjeT0nNTIuMCcgcj0nMjInIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cG9seWdvbiBwb2ludHM9JzQ1MC4wLDE1My4wIDQzOS4wLDE3MC4xIDQ2MS4wLDE3MC4xJyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzQ1MC4wJyBjeT0nMTg4LjAnIHI9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc2MDAuMCw4Ny4wIDYxMS4wLDY5LjkgNTg5LjAsNjkuOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2MDAuMCcgY3k9JzUyLjAnIHI9JzIyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHBvbHlnb24gcG9pbnRzPSc2MDAuMCwxNTMuMCA1ODkuMCwxNzAuMSA2MTEuMCwxNzAuMScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2MDAuMCcgY3k9JzE4OC4wJyByPScyMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjwvc3ZnPg==",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    }
+   ],
+   "von": "ab:musik/taenze#k1"
+  }
+ ]
+}

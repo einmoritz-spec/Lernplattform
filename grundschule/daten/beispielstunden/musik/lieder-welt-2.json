@@ -1,0 +1,520 @@
+{
+ "thema": "musik/lieder-welt",
+ "titel": "Blubba wuppi: Unsere Geheimstrophe zu „Bruder Jakob“",
+ "kurz": "Die Kinder klatschen die Silben von „Bruder Jakob“, erfinden in Gruppen eine Strophe in Fantasiewörtern und singen sie vor.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zur Melodie eines Kanons eine eigene Strophe in Fantasiewörtern gestalten und vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "ein altersgerechtes Repertoire an Sprechstücken, Kinder- und Volksliedern (DS) sowie Liedern verschiedener Stilrichtungen, Herkunft, Sprachen und Tongeschlechter (BNE) imitieren und auswendig vortragen"
+   }
+  },
+  "kinderziel": "Heute erfinde ich mit meiner Gruppe eine Strophe, die nur wir verstehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zur Melodie von „Bruder Jakob“",
+     "mass": "im gleichmäßigen Schlag",
+     "inhalt": "die Silben jeder Zeile",
+     "op": "klatschen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeilen 1 und 4 neben einem Partnerkind",
+     "erw": "mit allen vier Zeilen ohne Hilfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreier- oder Vierergruppe",
+     "mass": "passend zur Silbenzahl",
+     "inhalt": "eine Strophe aus Fantasiewörtern",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeilen 1 und 4, die anderen auf „la“",
+     "erw": "mit allen vier Zeilen und einer Bedeutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der Klasse",
+     "mass": "gemeinsam und gut hörbar",
+     "inhalt": "die eigene Strophe",
+     "op": "singen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitsingen oder Klatschen im Takt",
+     "erw": "mit einer passenden Bewegung zu jeder Zeile"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Strophe, die keiner kennt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stimmt den Anfangston an (im Liederbuch der App: Knopf „Anfangston“, F-Dur) und singt mit allen die erste Strophe „Bruder Jakob“ zweimal.\nSingt dann allein die Fantasiestrophe von der Karte, ohne etwas zu erklären.\nFragt: „Was war gleich? Was war anders?“\nNennt das Ziel: „Ihr erfindet eine Geheimstrophe.“",
+    "kinder": "Singen mit.\nHören die Fantasiestrophe und lachen vielleicht.\nSagen: „Die Melodie war gleich.“ „Die Wörter gibt es gar nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Bruder Jakob“"
+     },
+     {
+      "typ": "karten",
+      "ref": "t1",
+      "name": "Fantasiestrophe zum Vorsingen"
+     }
+    ],
+    "kommentar": "Die Kinder hören zuerst, dass die Melodie auch ganz andere Wörter tragen kann."
+   },
+   {
+    "phase": "Wie viele Silben passen hinein?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt jede Zeile von „Bruder Jakob“ einzeln vor und klatscht jede Silbe. Die Kinder singen und klatschen nach.\nFragt: „Wie oft habt ihr geklatscht?“ Schreibt 4, 3, 6, 3 untereinander an die Tafel.\nSingt die Fantasiestrophe noch einmal Zeile für Zeile, alle klatschen mit.",
+    "kinder": "Klatschen und zählen: „Vier“, „drei“, „sechs“, „drei“.\nSingen die Fantasiestrophe nach und merken: Die Zahlen sind dieselben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "t2",
+      "name": "Tafelbild Silben"
+     }
+    ],
+    "kommentar": "Die vier Zahlen sind das Gerüst, an dem sich jede eigene Zeile prüfen lässt."
+   },
+   {
+    "phase": "Die Geheimstrophe entsteht",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt Gruppen zu drei oder vier Kindern ein und verteilt die Blätter.\nErklärt die Regel: „Erfindet Klangwörter wie blubb oder pling. Macht keine echte Sprache und keinen Menschen nach.“\nMacht Zeile 1 an der Tafel gemeinsam vor: ein Wort, vier Silben, klatschen.\nGeht herum, lässt jede Zeile vorklatschen.",
+    "kinder": "Probieren Wörter laut aus, klatschen die Silben und schreiben sie so, wie sie klingen.\nSingen jede fertige Zeile zweimal.\nEinigen sich, was die Strophe bedeutet.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "t2",
+      "name": "Tafelbild Silben"
+     }
+    ],
+    "kommentar": "Fantasiewörter kennen kein richtig oder falsch in der Schreibung. Die Kinder können sich ganz auf Klang und Silbenzahl richten.",
+    "auftrag": [
+     "14 Minuten",
+     "Erfindet Wörter, klatscht sie und singt sie.",
+     "In der Gruppe, jedes Kind schreibt mit",
+     "Silbenzahlen an der Tafel, Blatt mit Feldern",
+     "Fertig, wenn mindestens Zeile 1 und 4 gesungen sind.",
+     "Zeile vorklatschen und Felder vergleichen",
+     "Eine neue Strophe zu „Bruder Jakob“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erfindet die Zeilen 1 und 4. Für die Zeilen 2 und 3 singt ihr „la“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet alle vier Zeilen, sagt, was sie bedeuten, und denkt euch Bewegungen aus."
+     }
+    ]
+   },
+   {
+    "phase": "Geheimstrophen auf die Bühne",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt zwischen den Gruppen immer alle „Bruder Jakob“ auf Deutsch singen.\nGibt für jede Gruppe den Anfangston und zählt „eins, zwei, drei, vier“.\nFragt nach jeder Gruppe: „Was könnte die Strophe bedeuten?“, dann darf die Gruppe auflösen oder ihr Geheimnis behalten.",
+    "kinder": "Singen ihre Strophe gemeinsam. Wer nicht singen mag, klatscht den Takt.\nRaten die Bedeutung bei den anderen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Wechsel von Klassenstrophe und Gruppenstrophe hält alle im Singen und ergibt ein zusammenhängendes Stück."
+   },
+   {
+    "phase": "Reflexion: Wann passen Wörter zur Melodie?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welche Zeile ließ sich gut singen? Wo hat es geholpert?“\nSingt eine holprige Zeile mit allen und zählt nach.\nFragt: „Was muss stimmen, damit Wörter zur Melodie passen?“\nDaumenprobe: „Ich kann prüfen, ob eine Zeile passt.“",
+    "kinder": "Nennen Zeilen: „Die dritte war schwer, sie ist lang.“\nZählen mit den Fingern.\nSagen: „Die Silben müssen so viele sein wie die Töne.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "t2",
+      "name": "Tafelbild Silben"
+     }
+    ],
+    "kommentar": "Die Kinder sprechen die Regel selbst aus, die sie beim Dichten gebraucht haben."
+   }
+  ],
+  "material": "Je Kind 1 Blatt „Unsere Geheimstrophe“ und 1 Bleistift\nLiederbuch der App mit Lautsprecher (Plan B: Lehrkraft stimmt selbst an)\nKeine Instrumente",
+  "notizen": "Plan B\n– Schreiben dauert zu lange: Die Gruppe merkt sich die Wörter und schreibt nur Zeile 1.\nOrganisation\n– Stopp-Zeichen: erhobene Hand. Die Gruppen proben halblaut.\n– Niemand muss allein vorsingen.\nErwartetes Ergebnis\n– Je Gruppe eine Strophe mit 4, 3, 6 und 3 Silben, jede Zeile zweimal gesungen.",
+  "sachanalyse": "Das Lied\n– „Frère Jacques“ ist ein französisches Kinderlied, das im deutschen Sprachraum als „Bruder Jakob“ oder „Meister Jakob“ gesungen wird [[mucblgs 15]]\n– Das Lied ist in vielen anderen Ländern und Sprachen verbreitet und kann als vierstimmiger Kanon gesungen werden [[mucblgs 15]]\n– Zu „Bruder Jakob“ kann jede Gruppe eine neue Strophe in einer Geheimsprache dichten, die nur sie versteht [[mucblgs 14]]\nSingen und Sprachen\n– In einem Versuch mit 60 Erwachsenen schnitt nach 15 Minuten die Gruppe, die ungarische Wendungen nachsang, insgesamt besser ab als die Sprechgruppen [[mublwlud]]\n– Der Versuch prüfte nur Erwachsene und das kurzfristige Lernen von Wendungen [[mublwlud]]\nMehrsprachigkeit\n– Mehrsprachig wächst ein Kind auf, das in seinem engen Umfeld oder zwischen diesem und der Außenwelt mehrere Sprachen erlebt und sich aneignet [[mublwgo2]]\n– Auch ein Aufwachsen in stark dialektgeprägter Umgebung zählt dazu [[mublwgo2]]\n– Mehrsprachigkeit ist nach Gogolin kein Nachteil, sondern ein Vorteil, sofern sie unterstützt wird [[mublwgo2]]",
+  "lernvoraussetzungen": "Die Kinder kennen „Bruder Jakob“ oder lernen es schnell mit. Sie klatschen Silben und schreiben Wörter nach dem Klang.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine bekannte Melodie mitsingen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Silben klatschen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf Wörter einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Wort ist ein Ton, auch wenn es mehrere Silben hat."
+    },
+    {
+     "t": "Geheimsprache wird mit dem Nachmachen einer fremden Sprache verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nur zwei Zeilen dichten, die anderen auf „la“ singen",
+     "art": "diff"
+    },
+    {
+     "t": "Bedeutung und Bewegungen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Schreiben nach Gehör, die Schreibung wird nicht verbessert",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Für jedes Kind ein Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Die Fantasiestrophe zur Melodie von „Bruder Jakob“ einmal singen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "t1",
+    "name": "Fantasiestrophe zum Vorsingen",
+    "art": "text",
+    "text": "Blubba wuppi, blubba wuppi,\nschnorf di bu, schnorf di bu,\nknatter knitter knoffel, knatter knitter knoffel,\nplim plam plum, plim plam plum!"
+   },
+   {
+    "id": "t2",
+    "name": "Tafelbild Silben",
+    "art": "text",
+    "text": "Bruder Jakob: So viele Silben\n\nZeile 1     4     Bru-der Ja-kob\nZeile 2     3     schläfst du noch\nZeile 3     6     hörst du nicht die Glo-cken\nZeile 4     3     ding dang dong\n\nJede Zeile singen wir zweimal."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Geheimstrophe im Kanon",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Wählt die Strophe einer Gruppe, die zustimmt, und bringt sie allen bei. Teilt zwei Hälften: Die zweite beginnt, wenn die erste mit der zweiten Zeile anfängt. Zeigt diesen Einsatz mit der Hand.",
+   "kinder": "Lernen die Strophe durch Nachsingen und singen sie in zwei Gruppen versetzt.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Die eigene Strophe zeigt, was auch „Bruder Jakob“ kann. Lohnt sich, wenn alle Gruppen früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Eine Strophe zu einer bekannten Melodie zu erfinden zeigt, wie Sprache und Melodie ineinandergreifen. „Bruder Jakob“ eignet sich, weil jede Zeile wiederholt wird und so wenig Text ein ganzes Lied füllt.",
+   "gegenwart": "Geheimwörter und Quatschlieder sind vielen Kindern dieses Alters vertraut. Die Stunde nimmt dieses Spiel auf und gibt ihm mit der Silbenzahl eine Form, die man gemeinsam singen kann.",
+   "zukunft": "Wer spürt, wie viele Silben eine Zeile trägt, kann später ein Lied nachdichten oder in einer anderen Sprache mitsingen. Auch das Singen im Kanon baut auf der sicheren Zeile auf.",
+   "struktur": "Die Melodie bleibt, der Text wechselt. Jeder Ton bekommt in diesem Lied eine Silbe, deshalb bestimmt die Melodie die Länge der Zeile. Wörter mit zu vielen oder zu wenigen Silben bringen das Singen aus dem Tritt.",
+   "zugang": "Die unbekannte Fantasiestrophe zur vertrauten Melodie überrascht und wirft die Frage auf, was man an einem Lied austauschen kann. Klatschen macht die Silben greifbar, bevor etwas geschrieben wird.",
+   "reduktion": "Bewusst wird nur die Silbenzahl geprüft. Reim, Betonung und Sinn dürfen offenbleiben. Fantasiewörter ersetzen eine echte Fremdsprache, damit niemand eine Sprache nachäfft oder falsch wiedergibt.",
+   "methodik": "Zählen kommt vor dem Dichten, weil die Gruppe sonst lange Sätze erfindet, die sich nicht singen lassen. Die Silbenfelder auf dem Blatt ersetzen das Schreiben ganzer Zeilen. Vorgetragen wird im Wechsel mit der deutschen Strophe, damit die Klasse nie nur zuhört.",
+   "diff": "Alle klatschen, dichten und tragen vor. Basis: Zeilen 1 und 4 mit sieben Silben, Rest auf „la“. Erweitert: alle Zeilen, Bedeutung und Bewegungen. Die Lehrkraft sieht an der ersten geklatschten Zeile, welche Gruppe eine Hilfe braucht.",
+   "schwierig": "Ein Wort hat eine Silbe zu viel: gemeinsam klatschen und eine Silbe streichen. Die Gruppe ahmt eine echte Sprache spöttisch nach: an die Regel erinnern und zu Klangwörtern wie blubb oder pling lenken. Ein Kind will nicht schreiben: Es klatscht und prüft die Zeilen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zur Melodie von „Bruder Jakob“ im gleichmäßigen Schlag die Silben jeder Zeile klatschen.",
+   "Die Schülerinnen und Schüler können in der Dreier- oder Vierergruppe passend zur Silbenzahl eine Strophe aus Fantasiewörtern erfinden.",
+   "Die Schülerinnen und Schüler können vor der Klasse gemeinsam und gut hörbar die eigene Strophe singen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "2",
+   "name": "Unsere Geheimstrophe",
+   "kurz": "Silbenfelder zur Melodie von „Bruder Jakob“ für eine Strophe in Fantasiewörtern.",
+   "s": {
+    "titel": "Unsere Geheimstrophe",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Erfindet Wörter. In jedes Feld kommt eine Silbe. Oben ist Zeile 1, darunter Zeile 4. Singt beide.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "[Blub]",
+       "[ba]",
+       "[wup]",
+       "[pi]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 15,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3"
+      ],
+      [
+       "[plim]",
+       "[plam]",
+       "[plum]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jetzt Zeile 2 und Zeile 3. Singt dann alles.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3"
+      ],
+      [
+       "[schnorf]",
+       "[di]",
+       "[bu]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "[knat]",
+       "[ter]",
+       "[knit]",
+       "[ter]",
+       "[knof]",
+       "[fel]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 15,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was bedeutet eure Strophe? Schreibe einen Satz.",
+     "loesung": "Zum Beispiel: Wach auf, das Frühstück ist fertig.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

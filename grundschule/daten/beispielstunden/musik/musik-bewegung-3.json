@@ -1,0 +1,530 @@
+{
+ "thema": "musik/musik-bewegung",
+ "titel": "Tücher fliegen, niemand stößt an",
+ "kurz": "Mit Tüchern bewegen sich die Kinder zu einem Dreiertakt-Lied, klären dabei Regeln für den Raum und gestalten in Gruppen einen gemeinsamen Raumweg.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sich mit Tüchern frei zur Musik bewegen und dabei vereinbarte Raumregeln einhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "sich frei zur Musik bewegen,"
+   }
+  },
+  "kinderziel": "Ich bewege mich frei zur Musik, achte auf die anderen und gestalte mit meiner Gruppe einen Weg.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Lied „Kommt ein Vogel geflogen“",
+     "mass": "mit mindestens drei verschiedenen Flugbewegungen",
+     "inhalt": "ein Tuch frei",
+     "op": "bewegen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Vorschlägen hoch werfen, Bogen und Kreisen",
+     "erw": "mit verschiedenen Körperteilen, die das Tuch führen und fangen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Bildern von oben",
+     "mass": "mit Angabe der betroffenen Regel",
+     "inhalt": "Verstöße gegen die Raumregeln",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den ersten beiden Aufgaben des Blattes",
+     "erw": "mit einem eigenen Stoppzeichen ohne Ton und dessen Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit gemeinsamem Anfang und Ende",
+     "inhalt": "einen Raumweg mit Tüchern",
+     "op": "gestalten"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Weg im Kreis und zurück",
+     "erw": "mit zwei verschiedenen Wegen und einer Wiederholung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "während aller Bewegungsphasen",
+     "mass": "aufmerksam und mit Abstand",
+     "inhalt": "die vereinbarten Regeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Regeln an der Tafel",
+     "erw": "mit Blick auf freie Plätze im Raum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Tuch fliegt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Wirft wortlos ein leichtes Tuch hoch und fängt es mit dem Handrücken.\nSingt oder spielt dazu „Kommt ein Vogel geflogen“.\nFragt: „Wie bewegt sich das Tuch, und was davon passt zur Musik?“\nSagt das Ziel: „Ihr erfindet Flugbewegungen. Dafür brauchen wir Platz und Regeln.“",
+    "kinder": "Beschreiben: „Es schwebt“, „es sinkt langsam“, „es dreht sich“.\nMachen die Bewegungen mit der leeren Hand nach.\nÄußern Sorgen: „Wir stoßen uns.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Chiffontuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Kommt ein Vogel geflogen“, 3/4-Takt"
+     }
+    ],
+    "kommentar": "Das Tuch gibt ein Bild für schwebende Bewegung, das zum ruhigen Dreiertakt passt. Die Frage nach dem Platz entsteht aus der Sache und nicht als Vorschrift."
+   },
+   {
+    "phase": "Frei fliegen und Regeln finden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Vereinbart den Stopp: Die Musik hört auf, und die Lehrkraft ruft „Stopp“.\nVerteilt die Tücher und startet das Lied. Eine Strophe ist schnell vorbei, deshalb etwa zwei Minuten lang immer wieder auf „Abspielen“ tippen. Die Kinder gehen frei durch den Raum.\nHält nach der ersten Runde an: „Wo wurde es eng? Welche Regel hilft?“\nHält fest: Abstand halten, rechts aneinander vorbei, nur bis zur Linie vor der Wand, bei Stopp stillstehen. Schreibt die vier Regeln kurz an die Tafel.\nStartet die zweite Runde: „Lasst jetzt auch den Ellenbogen oder den Kopf das Tuch führen.“",
+    "kinder": "Werfen, schwingen und fangen das Tuch und gehen dabei durch den Raum.\nStehen beim Stopp still.\nNennen Probleme und schlagen Regeln vor.\nProbieren in der zweiten Runde neue Bewegungen mit anderen Körperteilen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Chiffontuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebeband als Linie vor den Wänden"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Kommt ein Vogel geflogen“"
+     }
+    ],
+    "kommentar": "Die Regeln entstehen nach dem ersten Versuch, deshalb verstehen die Kinder, wozu sie dienen. Die zweite Runde prüft sie sofort.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Tuch mit den Händen hochwerfen, im Bogen schwingen und im Kreis führen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Tuch mit Ellenbogen, Knie oder Kopf fangen und zum Ende einer Liedzeile zur Ruhe kommen lassen."
+     }
+    ]
+   },
+   {
+    "phase": "Regeln von oben gesehen",
+    "min": 9,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt und erklärt: „Ihr seht den Raum von oben. Jeder Punkt ist ein Kind.“\nLässt Aufgabe 1 zu zweit im Gang nachstellen.\nSieht sich bei Aufgabe 3 die Stoppzeichen der Gruppen an und fragt: „Sieht man das auch mit dem Rücken zu euch?“",
+    "kinder": "Lesen die Regeln, kreisen das passende Bild ein und gehen es zu zweit nach.\nTragen ein, wer welche Regel nicht beachtet hat.\nErfinden in der Gruppe ein Zeichen ohne Ton und begründen es.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Tanzen mit Regeln"
+     }
+    ],
+    "kommentar": "Von oben lässt sich in Ruhe prüfen, was beim Bewegen nebenbei geschieht. Das stille Stoppzeichen zeigt, dass ein Signal auch gesehen werden kann.",
+    "auftrag": [
+     "9 Minuten",
+     "Prüfe die Bilder und erfinde ein Stoppzeichen.",
+     "Allein, Aufgabe 1 zu zweit, Aufgabe 3 in der Gruppe",
+     "Der Regelkasten oben auf dem Blatt",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Mit dem Nachbarkind vergleichen",
+     "Arbeitsblatt „Tanzen mit Regeln“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 und 2 mit dem Regelkasten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auch Aufgabe 3: ein Stoppzeichen ohne Ton erfinden und begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Tuchweg",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernwerkstatt",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt den Auftrag: „Zu viert erfindet ihr einen Weg zu einer Strophe: eine Ausgangsform, ein Weg durch den Raum und eine Schlussform. Alle beginnen und enden gemeinsam.“\nMacht drei Möglichkeiten vor: Kreis, Reihe hintereinander, zwei Paare, die sich begegnen.\nSpielt das Lied immer wieder ab, während die Gruppen in ihrem Bereich proben. Nach jedem Ende beginnt es von vorn.\nLässt nach acht Minuten die halbe Klasse vorführen, die andere schaut zu, dann umgekehrt. Fragt: „Habt ihr gemeinsam aufgehört?“",
+    "kinder": "Wählen eine Ausgangsform und einen Weg.\nProben zum Lied und vereinbaren, wer das Anfangszeichen gibt.\nFühren vor, die anderen achten auf Anfang, Ende und Abstand.\nSagen zum Beispiel: „Ihr habt am Ende alle das Tuch sinken lassen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Chiffontuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Kommt ein Vogel geflogen“"
+     }
+    ],
+    "kommentar": "Aus den freien Einzelbewegungen wird eine abgesprochene Gestaltung. Zwei große Vorführrunden halten die Zeit ein und jede Gruppe wird gesehen.",
+    "auftrag": [
+     "12 Minuten: 8 proben, 4 vorführen",
+     "Erfindet zu viert einen Weg mit Tüchern.",
+     "In der Vierergruppe",
+     "Drei Beispielformen, Lied der App",
+     "Fertig, wenn Anfang und Ende zweimal gemeinsam klappen.",
+     "Die zuschauende Hälfte achtet auf Anfang und Ende.",
+     "Tuchweg zu einer Strophe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreisweg in eine Richtung, am Ende alle das Tuch zu Boden sinken lassen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei verschiedene Wege verbinden und eine Bewegung am Schluss wiederaufnehmen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hat uns geholfen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Regel hat euch heute am meisten geholfen? Woran habt ihr das gemerkt?“\nFragt: „Welche Bewegung mit dem Tuch passte für euch zum Lied?“\nLegt eine Zielscheibe aus Seil oder Kreide: „Wie gut haben wir aufeinander geachtet?“\nSammelt die Tücher zum leise gesungenen Lied ein.",
+    "kinder": "Nennen Regeln mit Beispielen: „Rechts vorbei, sonst wären wir zusammengestoßen.“\nZeigen eine Bewegung, die zum Lied passte.\nLegen einen Stein oder stellen sich an die Zielscheibe.\nFalten die Tücher und bringen sie zurück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil oder Kreide für die Zielscheibe, je Kind 1 Stein"
+     }
+    ],
+    "kommentar": "Die Kinder verbinden Regeln mit dem eigenen Erleben statt sie nur aufzusagen. Das leise Lied beendet die Stunde gemeinsam."
+   }
+  ],
+  "material": "Je Kind: 1 leichtes Chiffontuch, das Blatt, 1 Stein\nLehrkraft: Gerät mit der App und Lautsprecher, Klebeband für eine Linie vor den Wänden, Seil oder Kreide\nBewegungsraum oder leergeräumter Klassenraum",
+  "notizen": "Plan B\n– Ohne Tücher: Zeitungsblatt halbiert oder die offene Hand als Tuch.\n– Ohne Gerät: selbst singen oder summen.\n– Kein Bewegungsraum: in zwei Hälften nacheinander bewegen.\nErwartetes Ergebnis\n– Blatt: Bild B zeigt Regel 2. Punkte 1 und 2 halten keinen Abstand, Punkt 3 ist hinter der Linie. Stoppzeichen zum Beispiel ein hochgehaltenes Tuch.\nSicherheit\n– Tücher nicht um den Hals legen. Schuhe oder Stoppersocken. Kein Tuch auf dem Boden liegen lassen, während gegangen wird.\nOrganisation\n– Stopp: Musik aus und „Stopp“ rufen. Das Zeichen ohne Ton erfinden die Kinder erst beim Blatt. Lautsprecher nur so laut, dass Rufe zu hören sind.\n– Wer nicht mitmachen kann, hält den Stopp, achtet auf die Linie und gibt Rückmeldung.",
+  "sachanalyse": "Tücher und freie Bewegung\n– Frei ist eine Bewegung ohne vorgegebene Schritte, man improvisiert zur Musik [[muawege 27]]\n– Gegenstände wie Tücher können Hemmungen beim Bewegen abbauen [[muawege 9]]\n– Leichte Chiffontücher schweben beim Hochwerfen und lassen sich mit verschiedenen Körperteilen auffangen [[sddguvw 29]]\n– Tücher oder Bänder helfen, das Erfinden an unterschiedliche Voraussetzungen anzupassen [[mubtahh 8]]\nRegeln im Raum\n– Für Begegnungen kann „rechts aneinander vorbei“ vereinbart werden [[sddguvw 33]]\n– Beim Laufen zu einer Wand liegt das Ziel besser auf einer Linie mit Abstand davor [[sddguvw 33]]\n– Auf den Musikstopp hin können die Kinder eine neue Haltung einnehmen [[sddguvw 12–13]]\nGestalten\n– Zum Gestalten dienen unter anderem der Weg durch den Raum, die Wiederaufnahme eines Motivs und Aufstellungen in der Gruppe [[mubeweis]]\n– In der Rhythmik geht es meist darum, dass jede Person eigene Lösungen findet [[mubeweis]]",
+  "lernvoraussetzungen": "Die Kinder können in einer Gruppe einen Ablauf verabreden, kurze Regeln lesen und auf ein Zeichen reagieren. Erfahrung mit freiem Bewegen ist unterschiedlich und wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Regeln lesen und anwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in einer Vierergruppe Vorschläge machen und annehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "ein Tuch werfen und fangen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Frei bewegen heißt, dass keine Regeln gelten."
+    },
+    {
+     "t": "Mit dem Tuch bewegen heißt nur mit den Händen wedeln."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorschläge für Flugbewegungen für zurückhaltende Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgaben mit anderen Körperteilen und zweitem Raumweg",
+     "art": "diff"
+    },
+    {
+     "t": "Abstand, Stopp, Linie als Wörter sichtbar lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Linie vor den Wänden vor der Stunde kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum Lied „Kommt ein Vogel geflogen“ mit mindestens drei verschiedenen Flugbewegungen ein Tuch frei bewegen.",
+   "Die Schülerinnen und Schüler können an Bildern von oben mit Angabe der betroffenen Regel Verstöße gegen die Raumregeln bestimmen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit gemeinsamem Anfang und Ende einen Raumweg mit Tüchern gestalten.",
+   "Die Schülerinnen und Schüler können während aller Bewegungsphasen aufmerksam und mit Abstand die vereinbarten Regeln einhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Chiffontücher ausleihen oder leichte Tücher sammeln, je Kind eines",
+    "tage": 7
+   },
+   {
+    "t": "Bewegungsraum buchen oder Möbel an den Rand stellen",
+    "tage": 1
+   },
+   {
+    "t": "Linie mit Abstand vor den Wänden kleben",
+    "tage": 0
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schatten mit Tuch",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erkunden",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Erklärt: „Ein Kind bewegt sein Tuch langsam, das andere macht es wie ein Schatten nach. Beim Stopp wird getauscht.“\nSpielt die Strophe mehrmals und hält ab und zu mitten im Lied an. Danach beginnt es wieder von vorn.",
+   "kinder": "Führen und folgen mit Abstand und tauschen beim Stopp.\nSagen dem Partnerkind, welche Bewegung leicht nachzumachen war.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Kind 1 Chiffontuch"
+    }
+   ],
+   "kommentar": "Folgen verlangt genaues Hinsehen und zwingt die führende Person zu deutlichen, langsamen Bewegungen. Lohnt sich, wenn die Gruppen früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Die Stunde zeigt an einem Lied, was für jedes freie Bewegen mit vielen Menschen gilt: Eigene Ideen und Rücksicht gehören zusammen. Regeln und Stopp machen die Freiheit erst möglich.",
+   "gegenwart": "Gedränge kennen die Kinder vom Flur und vom Schulhof, wo niemand gern angerempelt wird. Beim Tanzen mit Tüchern wird dieselbe Frage dringlich, weil man nach oben schaut und dabei die anderen leicht übersieht.",
+   "zukunft": "Raumwege, gemeinsamer Anfang und gemeinsames Ende sind die Bausteine für Tänze mit Platzwechsel und für selbst erfundene Choreografien. Das Lesen des Raums von oben bereitet Tanzpläne vor.",
+   "struktur": "Drei Dinge greifen ineinander: die ruhige Dreiergliederung des Liedes, die schwebende Bewegung des Tuchs und der gemeinsam genutzte Raum. Je freier die einzelne Bewegung ist, desto wichtiger werden Abstand, Richtung und Signal.",
+   "zugang": "Ein einzelnes Tuch, das langsam sinkt, lädt zum Zuschauen und Nachahmen ein. Auch zurückhaltende Kinder haben etwas in der Hand, auf das sich die Blicke richten statt auf sie selbst.",
+   "reduktion": "Ausgewählt sind vier Regeln und drei Teile des Weges: Anfang, Weg, Schluss. Feste Schritte, Zählen im Dreiertakt und Paartänze bleiben weg. Die Bilder von oben sind stark vereinfacht und zeigen nur Standort und Richtung, was für die Regeln genügt.",
+   "methodik": "Erst bewegen, dann Regeln benennen, dann am Bild prüfen und danach gestalten. Das Blatt liegt in der Mitte der Stunde, weil es eine Ruhephase bietet und die Regeln vor der Gruppenarbeit festigt. Vorgeführt wird in halben Klassen, damit niemand allein vor allen steht.",
+   "diff": "Alle bewegen sich frei, prüfen die Regeln und gestalten mit. Basis nutzt vorgeschlagene Flugbewegungen und einen Kreisweg. Erweitert führt das Tuch mit anderen Körperteilen, verbindet zwei Wege und erfindet ein stilles Stoppzeichen. Die Lehrkraft entscheidet nach der zweiten Runde, wem sie welche Anregung gibt.",
+   "schwierig": "Alle drängen in die Mitte: Stopp und auf freie Stellen zeigen lassen. Tücher werden zum Werfen auf andere benutzt: nur noch in der Hand führen, bis es ruhig ist. Eine Gruppe streitet über den Weg: jedes Kind darf eine Bewegung bestimmen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Tanzen im Raum: Unsere Regeln und der Stopp",
+   "s": {
+    "titel": "Tanzen mit Regeln",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "von": "ab:musik/musik-bewegung#k3",
+   "bs": [
+    {
+     "titel": "Unsere Regeln",
+     "text": "1. Halte Abstand zu den anderen.\n2. Geht **rechts** aneinander vorbei.\n3. Lauft nur bis zur Linie vor der Wand.\n4. Bei Stopp bleibst du stehen und hältst still.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Punkte sind Kinder. Welches Bild zeigt Regel 2? Kreise ein und geht so.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "partner"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjI2IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIyNiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIyMCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHJlY3QgeD0iMzIwIiB5PSIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIyMCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iNDgiIHk9IjQyIiBmb250LXNpemU9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWYyOTMzIiBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48dGV4dCB4PSIzNDgiIHk9IjQyIiBmb250LXNpemU9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWYyOTMzIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cGF0aCBkPSJNMTQyIDE5MiBDNjcgMTUwLjAgNjcgOTQuMCAxMDguMjUgNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz48cGF0aCBkPSJNMTE1Ljk1Nzc4ODE2MzcyNjc5IDQ0LjE1MjA3MDIzMzI5NjM2TDExMy45NTc1ODUyODQ4NzUzOCA1Ny42MDU2NjQxMTkwNzQwMzVMMTAyLjU0MjQxNDcxNTEyNDYyIDQ2LjM5NDMzNTg4MDkyNTk2NVoiIGZpbGw9IiMxZjI5MzMiLz48cGF0aCBkPSJNMTU4IDM2IEMyMzMgNzguMCAyMzMgMTM0LjAgMTkxLjc1IDE3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjQ3MWEzIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxwYXRoIGQ9Ik0xODQuMDQyMjExODM2MjczMiAxODMuODQ3OTI5NzY2NzAzNjZMMTg2LjA0MjQxNDcxNTEyNDYgMTcwLjM5NDMzNTg4MDkyNTk4TDE5Ny40NTc1ODUyODQ4NzU0IDE4MS42MDU2NjQxMTkwNzQwMloiIGZpbGw9IiMyNDcxYTMiLz48Y2lyY2xlIGN4PSIxNDIiIGN5PSIyMDAiIHI9IjE5IiBmaWxsPSIjMWYyOTMzIi8+PGNpcmNsZSBjeD0iMTU4IiBjeT0iMjgiIHI9IjE5IiBmaWxsPSIjMjQ3MWEzIi8+PHBhdGggZD0iTTQ0MiAxOTIgQzUxNyAxNTAuMCA1MTcgOTQuMCA0NzUuNzUgNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz48cGF0aCBkPSJNNDY4LjA0MjIxMTgzNjI3MzIgNDQuMTUyMDcwMjMzMjk2MzZMNDgxLjQ1NzU4NTI4NDg3NTQgNDYuMzk0MzM1ODgwOTI1OTY1TDQ3MC4wNDI0MTQ3MTUxMjQ2IDU3LjYwNTY2NDExOTA3NDAzNVoiIGZpbGw9IiMxZjI5MzMiLz48cGF0aCBkPSJNNDU4IDM2IEMzODMgNzguMCAzODMgMTM0LjAgNDI0LjI1IDE3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjQ3MWEzIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxwYXRoIGQ9Ik00MzEuOTU3Nzg4MTYzNzI2OCAxODMuODQ3OTI5NzY2NzAzNjZMNDE4LjU0MjQxNDcxNTEyNDYgMTgxLjYwNTY2NDExOTA3NDAyTDQyOS45NTc1ODUyODQ4NzU0IDE3MC4zOTQzMzU4ODA5MjU5OFoiIGZpbGw9IiMyNDcxYTMiLz48Y2lyY2xlIGN4PSI0NDIiIGN5PSIyMDAiIHI9IjE5IiBmaWxsPSIjMWYyOTMzIi8+PGNpcmNsZSBjeD0iNDU4IiBjeT0iMjgiIHI9IjE5IiBmaWxsPSIjMjQ3MWEzIi8+PC9zdmc+",
+     "ratio": 0.37666666666666665,
+     "breite": 46,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjI2IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIyNiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIyMCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHJlY3QgeD0iMzIwIiB5PSIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjIyMCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTViMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+PHRleHQgeD0iNDgiIHk9IjQyIiBmb250LXNpemU9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWYyOTMzIiBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48dGV4dCB4PSIzNDgiIHk9IjQyIiBmb250LXNpemU9IjM4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWYyOTMzIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cGF0aCBkPSJNMTQyIDE5MiBDNjcgMTUwLjAgNjcgOTQuMCAxMDguMjUgNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz48cGF0aCBkPSJNMTE1Ljk1Nzc4ODE2MzcyNjc5IDQ0LjE1MjA3MDIzMzI5NjM2TDExMy45NTc1ODUyODQ4NzUzOCA1Ny42MDU2NjQxMTkwNzQwMzVMMTAyLjU0MjQxNDcxNTEyNDYyIDQ2LjM5NDMzNTg4MDkyNTk2NVoiIGZpbGw9IiMxZjI5MzMiLz48cGF0aCBkPSJNMTU4IDM2IEMyMzMgNzguMCAyMzMgMTM0LjAgMTkxLjc1IDE3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjQ3MWEzIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxwYXRoIGQ9Ik0xODQuMDQyMjExODM2MjczMiAxODMuODQ3OTI5NzY2NzAzNjZMMTg2LjA0MjQxNDcxNTEyNDYgMTcwLjM5NDMzNTg4MDkyNTk4TDE5Ny40NTc1ODUyODQ4NzU0IDE4MS42MDU2NjQxMTkwNzQwMloiIGZpbGw9IiMyNDcxYTMiLz48Y2lyY2xlIGN4PSIxNDIiIGN5PSIyMDAiIHI9IjE5IiBmaWxsPSIjMWYyOTMzIi8+PGNpcmNsZSBjeD0iMTU4IiBjeT0iMjgiIHI9IjE5IiBmaWxsPSIjMjQ3MWEzIi8+PHBhdGggZD0iTTQ0MiAxOTIgQzUxNyAxNTAuMCA1MTcgOTQuMCA0NzUuNzUgNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzLjUiLz48cGF0aCBkPSJNNDY4LjA0MjIxMTgzNjI3MzIgNDQuMTUyMDcwMjMzMjk2MzZMNDgxLjQ1NzU4NTI4NDg3NTQgNDYuMzk0MzM1ODgwOTI1OTY1TDQ3MC4wNDI0MTQ3MTUxMjQ2IDU3LjYwNTY2NDExOTA3NDAzNVoiIGZpbGw9IiMxZjI5MzMiLz48cGF0aCBkPSJNNDU4IDM2IEMzODMgNzguMCAzODMgMTM0LjAgNDI0LjI1IDE3NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjQ3MWEzIiBzdHJva2Utd2lkdGg9IjMuNSIvPjxwYXRoIGQ9Ik00MzEuOTU3Nzg4MTYzNzI2OCAxODMuODQ3OTI5NzY2NzAzNjZMNDE4LjU0MjQxNDcxNTEyNDYgMTgxLjYwNTY2NDExOTA3NDAyTDQyOS45NTc1ODUyODQ4NzU0IDE3MC4zOTQzMzU4ODA5MjU5OFoiIGZpbGw9IiMyNDcxYTMiLz48Y2lyY2xlIGN4PSI0NDIiIGN5PSIyMDAiIHI9IjE5IiBmaWxsPSIjMWYyOTMzIi8+PGNpcmNsZSBjeD0iNDU4IiBjeT0iMjgiIHI9IjE5IiBmaWxsPSIjMjQ3MWEzIi8+PHJlY3QgeD0iMzE2IiB5PSIxIiB3aWR0aD0iMjY4IiBoZWlnaHQ9IjIyMiIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDM5MmIiIHN0cm9rZS13aWR0aD0iNSIvPjwvc3ZnPg==",
+       "ratio": 0.37666666666666665,
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Stopp! Wer hat eine Regel nicht beachtet? Trage ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMjY0IiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjI2NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjIwIiB5PSIyNCIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIyMzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIzIi8+PHRleHQgeD0iMzAwIiB5PSIxOSIgZm9udC1zaXplPSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFmMjkzMyI+V2FuZDwvdGV4dD48cGF0aCBkPSJNMjAgODBINTgwIiBzdHJva2U9IiMxZjI5MzMiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtZGFzaGFycmF5PSIxMiA4Ii8+PHRleHQgeD0iNTY4IiB5PSIxMDgiIGZvbnQtc2l6ZT0iMjYiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiMxZjI5MzMiPkxpbmllPC90ZXh0PjxjaXJjbGUgY3g9IjEzMCIgY3k9IjE5MCIgcj0iMTkiIGZpbGw9IiMxZjI5MzMiLz48dGV4dCB4PSIxMzAiIHk9IjE5OSIgZm9udC1zaXplPSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PGNpcmNsZSBjeD0iMTY5IiBjeT0iMTkwIiByPSIxOSIgZmlsbD0iIzFmMjkzMyIvPjx0ZXh0IHg9IjE2OSIgeT0iMTk5IiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48Y2lyY2xlIGN4PSIzMzAiIGN5PSI1MiIgcj0iMTkiIGZpbGw9IiMxZjI5MzMiLz48dGV4dCB4PSIzMzAiIHk9IjYxIiBmb250LXNpemU9IjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD48Y2lyY2xlIGN4PSIzMDAiIGN5PSIxNjAiIHI9IjE5IiBmaWxsPSIjMWYyOTMzIi8+PHRleHQgeD0iMzAwIiB5PSIxNjkiIGZvbnQtc2l6ZT0iMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0PjxjaXJjbGUgY3g9IjQ5MCIgY3k9IjIxNSIgcj0iMTkiIGZpbGw9IiMxZjI5MzMiLz48dGV4dCB4PSI0OTAiIHk9IjIyNCIgZm9udC1zaXplPSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9ImJvbGQiPjU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.44,
+     "breite": 50,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "zellen": [
+      [
+       "Punkte",
+       "Diese Regel wurde nicht beachtet"
+      ],
+      [
+       "[1 und 2]",
+       "[Regel 1: Abstand halten]"
+      ],
+      [
+       "[3]",
+       "[Regel 3: nur bis zur Linie]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Erfindet ein Stoppzeichen ohne Ton. Warum bemerken es alle?",
+     "loesung": "Zum Beispiel: Ein Tuch hoch halten. Alle können es sehen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "gruppe"
+     ]
+    }
+   ]
+  }
+ ]
+}

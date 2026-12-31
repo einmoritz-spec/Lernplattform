@@ -1,0 +1,557 @@
+{
+ "thema": "musik/lieder-welt",
+ "titel": "Singbar gemacht: Wir dichten die Morgenglocken nach",
+ "kurz": "Die Kinder übertragen die englische Strophe zu „Bruder Jakob“, prüfen sie singend und dichten in Gruppen eine eigene singbare Fassung.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine englische Liedstrophe übertragen und als singbare Nachdichtung zur Melodie gestalten und vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "ein altersgerechtes Repertoire an Sprechstücken, Kinder- und Volksliedern (DS) sowie Liedern verschiedener Stilrichtungen, Herkunft, Sprachen und Tongeschlechter (BNE) imitieren und auswendig vortragen"
+   }
+  },
+  "kinderziel": "Heute dichte ich eine Strophe so nach, dass man sie wirklich singen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Wörterhilfe",
+     "mass": "sinngemäß richtig",
+     "inhalt": "drei englische Liedzeilen",
+     "op": "übertragen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeilen „brother John“ und „Morning bells are ringing“",
+     "erw": "mit allen Zeilen und einem Vergleich mit dem deutschen Liedtext"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zur Melodie von „Bruder Jakob“",
+     "mass": "mit passender Silbenzahl und Betonung",
+     "inhalt": "eine eigene Nachdichtung",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Ändern weniger Wörter der Übertragung",
+     "erw": "mit einer eigenen Szene und vierter Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorsingen",
+     "mass": "an einem Merkmal",
+     "inhalt": "die Fassung einer anderen Gruppe",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Gut zu singen war …, weil …“",
+     "erw": "mit einem Verbesserungsvorschlag zur Betonung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Beispielen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Nachdichtung etwas anderes sagen darf als die Vorlage"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an der eigenen Zeile",
+     "erw": "auch am deutschen Text von „Bruder Jakob“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sagen die Strophen dasselbe?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stimmt „Bruder Jakob“ an: alle singen die deutsche, dann die englische Strophe (Liederbuch der App, F-Dur, 4/4). Bei „brother“ hat das th Stimme, die Zungenspitze liegt an den oberen Zähnen.\nSpricht „Hörst du nicht die Glocken?“ und „Morning bells are ringing“ und fragt: „Sagt das dasselbe?“\nHält die Vermutungen an der Tafel fest.",
+    "kinder": "Singen beide Strophen.\nVermuten: „Beide reden von Glocken.“ „Im Englischen ist es keine Frage.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Bruder Jakob“, Strophen 1 und 3"
+     }
+    ],
+    "kommentar": "Zwei Strophen im Ohr machen den Unterschied zwischen Melodie und Inhalt zur Frage."
+   },
+   {
+    "phase": "Erst der Sinn, dann singen: Passt das?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Verteilt das Blatt, Aufgabe 1 zu zweit.\nLässt danach die Übertragung singen: „Wo klappt es, wo nicht?“\nErklärt am Tafelbild: Nachdichtung heißt frei neu gestalten. Zeigt die schweren Töne durch Stampfen: in jeder Zeile der erste Ton und der erste Ton der zweiten Takthälfte.",
+    "kinder": "Übertragen die Zeilen und zählen Silben.\nSingen: „Morgenglocken läuten passt, Schläfst du ist zu kurz.“\nStampfen und singen „BRU-der JA-kob“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "t1",
+      "name": "Tafelbild Nachdichten"
+     }
+    ],
+    "kommentar": "Die Kinder erleben an der eigenen Übertragung, dass richtig übersetzt noch nicht singbar heißt."
+   },
+   {
+    "phase": "Werkstatt: unsere Nachdichtung",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet Gruppen zu vier Kindern.\nNennt die Regel: Jemand schläft, etwas weckt ihn, der Rest ist frei. Keine Namen von Kindern aus der Schule und nichts, was jemanden verspottet.\nVereinbart halblaute Proben und die erhobene Hand als Stopp.\nHört bei jeder Gruppe eine Zeile an und lässt die schweren Töne stampfen.",
+    "kinder": "Sammeln Ideen, verteilen Aufgaben (schreiben, Silben zählen, stampfen, anstimmen).\nProbieren Zeilen singend aus, ändern sie und tragen sie ins Blatt ein.\nÜben die Strophe zweimal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "t1",
+      "name": "Tafelbild Nachdichten"
+     }
+    ],
+    "kommentar": "Singen ist hier das Prüfwerkzeug: Jede Änderung wird sofort am Klang getestet.",
+    "auftrag": [
+     "13 Minuten",
+     "Dichtet die Strophe frei nach und prüft sie singend.",
+     "In Vierergruppen",
+     "Tafelbild, Wörterhilfe, Stampfen der schweren Töne",
+     "Fertig, wenn drei Zeilen zweimal gesungen sind.",
+     "Silben zählen und singen",
+     "Aufgabe 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit der Übertragung und ändert nur so viel, dass Silben und Betonung passen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eine eigene Szene, etwa mit einem anderen Wecksignal, und eine vierte Zeile mit drei Silben, die ihr auf die Rückseite schreibt."
+     }
+    ]
+   },
+   {
+    "phase": "Vorsingen mit Rückmeldung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Jede Gruppe singt ihre Zeilen (jede zweimal). Gibt Anfangston und Einsatz.\nGibt vorher jeder Gruppe eine Partnergruppe und einen Hörauftrag: Silben passend? Betonung natürlich?\nLässt nach jedem Vortrag eine Rückmeldung geben.",
+    "kinder": "Singen gemeinsam vor, wer nicht singen mag, stampft die schweren Töne.\nSagen zum Beispiel: „Gut zu singen war die dritte Zeile, weil die starke Silbe auf den schweren Ton kam.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "t1",
+      "name": "Tafelbild Nachdichten"
+     }
+    ],
+    "kommentar": "Ein benanntes Merkmal macht die Rückmeldung nützlich und schützt vor bloßem Gefallen oder Nichtgefallen."
+   },
+   {
+    "phase": "Reflexion: Darf man das ändern?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zurück zur Anfangsfrage: „Sagen die deutsche und die englische Strophe dasselbe? Ist das ein Fehler?“\nFragt: „Was habt ihr behalten, was geändert?“\nJedes Kind beendet auf einem Zettel: „Ich habe geändert …, weil …“",
+    "kinder": "Sagen: „Es ist kein Fehler. Man kann frei neu dichten, damit es zur Melodie passt.“\nNennen Änderungen und schreiben den Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Zettel je Kind"
+     }
+    ],
+    "kommentar": "Der eigene Arbeitsschritt wird zur Begründung dafür, warum Liedtexte in verschiedenen Sprachen voneinander abweichen."
+   }
+  ],
+  "material": "Je Kind 1 Blatt „Singbar gemacht“, 1 Stift, 1 Zettel\nLiederbuch der App mit Lautsprecher (Plan B: Lehrkraft stimmt an)\nKeine Instrumente",
+  "notizen": "Plan B\n– Zeit knapp: nur Zeile 3 frei nachdichten.\n– Gruppe findet keinen Anfang: mit „Hallo, Schlafmütz!“ beginnen lassen.\nOrganisation\n– Stopp-Zeichen: erhobene Hand. Proben halblaut.\n– Niemand muss allein vorsingen. Kein Kind wird als Fachkraft für Englisch oder eine andere Sprache vorgeführt.\nErwartetes Ergebnis\n– Je Gruppe mindestens drei singbare Zeilen mit 4, 3 und 6 Silben.",
+  "sachanalyse": "Übersetzen und nachdichten\n– Eine Nachdichtung ist die freie Bearbeitung einer fremdsprachigen Dichtung [[mublwnd]]\n– Der deutschsprachige Text der belgischen Hymne ist eine freie Übertragung aus dem Französischen und aus dem Niederländischen, weshalb es zwei Fassungen gibt [[mublwhym 22]]\nMelodien mit und ohne Text\n– Zur Melodie der finnischen Hymne, die Fredrik Pacius komponierte, wird auch das Nationallied Estlands gesungen [[mublwhym 42]]\n– Die Europahymne kennt amtlich keinen Text und wird nur instrumental gespielt, auch um keine europäische Sprache zu bevorzugen [[mublwhym 15]]\n– Gustav Mahler zitiert die Melodie von „Bruder Jakob“ im 3. Satz seiner 1. Sinfonie in tiefer Basslage und macht daraus einen Trauermarsch [[mubkaraus]]\nBedeutung eines Liedes\n– Nach Dorothee Barth gehören zu einer Kultur Menschen, die teilen, wie sie Dingen Bedeutung geben [[mublwbar 41]]\n– Zu einem Lied kann man fragen, welche Bedeutung es für einen selbst und für andere hat und wer es in welchem Zusammenhang hört [[mublwbar 40–41]]\n– Kinder aus zugewanderten Familien müssen nicht zwangsläufig mit traditionellen Musikstilen des früheren Herkunftslandes konfrontiert werden [[mublwbar 44]]",
+  "lernvoraussetzungen": "Die Kinder singen „Bruder Jakob“ sicher, zählen Silben, haben erste Englischkenntnisse und arbeiten in Gruppen mit verteilten Aufgaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "„Bruder Jakob“ auf Deutsch singen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einfache englische Wörter mit Hilfe verstehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge prüfen und ändern",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Übersetzung muss Wort für Wort gleich sein."
+    },
+    {
+     "t": "Wenn die Silbenzahl stimmt, klingt die Zeile auch gut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nahe an der Übertragung bleiben als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Szene und vierte Zeile als Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Englische Zeilen vorsprechen und Wörterhilfe anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen und Aufgaben vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blätter kopieren und Zettel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Englische Strophe und eine eigene Zeile mit gestampften schweren Tönen ausprobieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "t1",
+    "name": "Tafelbild Nachdichten",
+    "art": "text",
+    "text": "Nachdichten = frei neu gestalten\n\nDie schweren Töne (groß) stampfen wir:\nZeile 1:  BRU-der JA-kob              (4 Silben)\nZeile 2:  SCHLÄFST du NOCH            (3 Silben)\nZeile 3:  HÖRST du nicht die GLO-cken (6 Silben)\n\nPrüfen: Silben zählen, singen, stampfen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nachdichtung im Kanon",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Lässt eine Gruppe, die möchte, ihre Strophe mit vier Zeilen oder mit „ding dang dong“ als Schluss zweistimmig singen. Die zweite Stimme beginnt, wenn die erste bei Zeile 2 ist. Zeigt den Einsatz.",
+   "kinder": "Singen ihre Fassung als Kanon und hören, ob die Wörter verständlich bleiben.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Die Fassung wird an einer weiteren Anforderung geprüft, der Verständlichkeit im mehrstimmigen Singen. Lohnt sich, wenn alle vorgesungen haben."
+  },
+  "dida": {
+   "exemplar": "Die englische Strophe zu „Bruder Jakob“ zeigt im Kleinen, was beim Übertragen jedes Liedtextes geschieht: Sinn, Silbenzahl und Betonung wollen gleichzeitig beachtet sein. Die Zeilen sind so kurz, dass alle drei Proben in einer Stunde möglich sind.",
+   "gegenwart": "Englische Lieder begegnen vielen Viertklässlern, auch wenn sie nicht jedes Wort verstehen. Hier prüfen sie, was die Wörter heißen, und machen daraus etwas Eigenes auf Deutsch.",
+   "zukunft": "Das Abwägen zwischen wörtlich und singbar hilft später beim Vergleichen von Liedfassungen und Gedichtübertragungen. Das Gespür für schwere und leichte Töne wird beim Rap und beim Liederschreiben gebraucht.",
+   "struktur": "Die Melodie legt Silbenzahl und schwere Töne fest. Wer treu übersetzt, muss diese Vorgaben oft verletzen, wer sie einhält, muss Wörter ändern. Die Idee der Strophe kann bleiben, während Bilder und Wörter wechseln.",
+   "zugang": "Die Frage, ob zwei gesungene Strophen dasselbe sagen, entsteht direkt aus dem Klang. Die eigene Übertragung holpert beim Singen und erzeugt so den Wunsch, sie zu verbessern.",
+   "reduktion": "Verwendet wird nur die englische Fassung aus der App, weil die Kinder deren Wörter nachvollziehen können. Reim bleibt freiwillig. Betonung wird auf zwei schwere Töne je Zeile vereinfacht, die man stampfen kann.",
+   "methodik": "Erst nah am Sinn, dann frei: So wissen alle, wovon sie abweichen. Die Gruppe verteilt Schreiben, Zählen und Stampfen, damit auch Kinder mitgestalten, die ungern schreiben oder singen. Die Rückmeldung hört auf ein vorher genanntes Merkmal.",
+   "diff": "Alle übertragen, dichten nach und singen. Basis: nah an der Übertragung, wenige Änderungen. Erweitert: eigene Szene und vierte Zeile. Die Lehrkraft entscheidet nach Aufgabe 1, welche Gruppe den freieren Weg geht.",
+   "schwierig": "Die Gruppe zählt Wörter statt Silben: mitklatschen lassen. Eine betonte Silbe fällt auf einen leichten Ton: stampfen und die Wortstellung tauschen. Es wird nur gereimt und die Idee geht verloren: auf die Frage zurückführen, wer schläft und was weckt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Wörterhilfe sinngemäß richtig drei englische Liedzeilen übertragen.",
+   "Die Schülerinnen und Schüler können zur Melodie von „Bruder Jakob“ mit passender Silbenzahl und Betonung eine eigene Nachdichtung gestalten.",
+   "Die Schülerinnen und Schüler können nach dem Vorsingen an einem Merkmal die Fassung einer anderen Gruppe beurteilen.",
+   "Die Schülerinnen und Schüler können an zwei Beispielen mit eigenen Worten erklären, warum eine Nachdichtung etwas anderes sagen darf als die Vorlage."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "4",
+   "name": "Singbar gemacht",
+   "kurz": "Englische Zeilen sinngemäß übertragen und zur Melodie von „Bruder Jakob“ frei nachdichten.",
+   "s": {
+    "titel": "Singbar gemacht",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Wörterhilfe",
+     "text": "**Are you sleeping?** you = du, sleeping = schlafen\n**brother** = Bruder, **morning** = Morgen, **bells** = Glocken, **ringing** = läuten",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Übertrage den Sinn ins Deutsche. Zähle die Silben deiner Übertragung.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "So steht es im Lied",
+       "So heißt es auf Deutsch",
+       "Silben"
+      ],
+      [
+       "Are you sleeping?",
+       "[Schläfst du?]",
+       "[2]"
+      ],
+      [
+       "brother John",
+       "[Bruder John]",
+       "[3]"
+      ],
+      [
+       "Morning bells are ringing.",
+       "[Morgenglocken läuten.]",
+       "[6]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "62,78,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Dichte frei nach: Jemand schläft, etwas weckt ihn. Eine Silbe je Feld. Wo „schwer“ steht, gehört eine betonte Silbe hin. Singe jede Zeile.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1 schwer",
+       "2",
+       "3 schwer",
+       "4"
+      ],
+      [
+       "[Hal]",
+       "[lo,]",
+       "[Schlaf]",
+       "[mütz!]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "1 schwer",
+       "2",
+       "3 schwer"
+      ],
+      [
+       "[Steh]",
+       "[jetzt]",
+       "[auf!]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "1 schwer",
+       "2",
+       "3",
+       "4",
+       "5 schwer",
+       "6"
+      ],
+      [
+       "[Drau]",
+       "[ßen]",
+       "[ruft]",
+       "[der]",
+       "[Mor]",
+       "[gen]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vergleiche deine Zeilen mit der Übertragung. Was hast du geändert und warum?",
+     "loesung": "Zum Beispiel: Aus den Glocken wurde der rufende Morgen. So passen die betonten Silben auf die schweren Töne, und die Idee vom Wecken bleibt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

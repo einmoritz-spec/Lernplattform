@@ -1,0 +1,568 @@
+{
+ "thema": "musik/kanon",
+ "titel": "Ihr habt das Sagen: „Bruder Jakob“ vierstimmig mit eigenem Schluss",
+ "kurz": "Kinder vereinbaren Zeichen, rechnen die Einsätze aus, leiten den vierstimmigen Kanon selbst und entscheiden, wie er endet.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Einen vierstimmigen Kanon mit vereinbarten und erfundenen Zeichen dirigieren und seinen Schluss gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-6",
+    "t": "mit Hilfe vereinbarter und erfundener Zeichen dirigieren (DB)."
+   }
+  },
+  "kinderziel": "Heute leite ich selbst einen Chor mit vier Stimmen und entscheide, wie unser Lied endet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im vierstimmigen Kanon",
+     "mass": "sicher und in gemäßigter Lautstärke",
+     "inhalt": "die eigene Stimme",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "neben einem sicheren Kind, zunächst in Stimme 1",
+     "erw": "in Stimme 4, die am längsten wartet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Leitung",
+     "mass": "mit klaren und vorher vereinbarten Zeichen",
+     "inhalt": "die Einsätze und den Schluss",
+     "op": "anzeigen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "zwei Gruppen leiten",
+     "erw": "vier Gruppen leiten und zusätzlich die Lautstärke verändern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Regieblatt",
+     "mass": "mit Taktzahlen",
+     "inhalt": "",
+     "op": "berechnen",
+     "nach": "in welchem Takt jede Stimme beginnt und endet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger am Fahrplan, Stimme 2 und 3",
+     "erw": "auch für eine Wiederholung mehr"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Erproben beider Schlüsse",
+     "mass": "mit einem Grund zum Klang",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "welcher Schluss zum Lied passt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Wahl zwischen zwei Satzanfängen",
+     "erw": "mit Bezug auf die Töne f und c"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Lied, das nicht aufhört",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt den Ton f, singt mit der Klasse „Bruder Jakob“ einmal einstimmig.\nTeilt in zwei Gruppen: Kanon, Gruppe 2 beginnt nach zwei Takten. Sagt nur: „Singt, so lange ihr wollt.“ Gibt beide Einsätze, singt dann nicht mit und gibt absichtlich kein Schlusszeichen.\nHebt nach etwa drei Durchgängen beide Hände, falls noch jemand singt, und fragt: „Woran habt ihr gemerkt, dass etwas fehlt? Wer bestimmt, wann Schluss ist?“",
+    "kinder": "Singen einstimmig, dann zweistimmig.\nAntworten: „Es hört nie auf“, „Alle haben verschieden aufgehört“, „Einer muss ein Zeichen geben“.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/kanon",
+      "name": "Liederbuch: Bruder Jakob, Anfangston"
+     }
+    ],
+    "kommentar": "Das fehlende Ende wird zum erlebten Problem. Daraus folgt, wozu eine Leitung und Zeichen gebraucht werden."
+   },
+   {
+    "phase": "Zeichen vereinbaren, vierstimmig werden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt vier Stimmgruppen ein. Sammelt Vorschläge für vier Zeichen: anfangen, nächste Gruppe, leiser, Schluss. Die Klasse wählt je eines.\nZählt „1, 2, 3, 4“ vor und leitet selbst einmal: Stimme 2 nach 2 Takten, Stimme 3 nach 4, Stimme 4 nach 6. Probiert beide Schlüsse aus. Erst Auslaufen: Jede Stimme singt das Lied zweimal und hört auf. Dann Schluss auf Zeichen: Alle singen immer wieder von vorn. Sobald alle vier Gruppen singen, winkt sie mitten in einem Liedteil ab und schließt am Ende die Hand.",
+    "kinder": "Schlagen Zeichen vor, probieren sie aus und einigen sich.\nSingen vierstimmig, hören beim zweiten Schluss den stehenden Klang und beschreiben den Unterschied.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabe für die Leitung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Die zwei Schlüsse"
+     }
+    ],
+    "kommentar": "Beide Schlüsse werden zuerst gehört. So wählen die Kinder später nach dem Klang und nicht nach dem Namen.",
+    "auftrag": [
+     "10 Minuten",
+     "Singt vierstimmig und achtet auf die Zeichen.",
+     "In vier Stimmgruppen",
+     "Vorzählen, Zeichen an der Tafel",
+     "Fertig, wenn beide Schlüsse einmal erklungen sind.",
+     "Jede Gruppe zeigt, bei welchem Zeichen sie begonnen und aufgehört hat",
+     "Vierstimmiger Kanon mit zwei Schlüssen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stimme 1 und 2, neben sicheren Kindern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stimme 3 und 4, die lange warten und den Einsatz selbst mitzählen."
+     }
+    ]
+   },
+   {
+    "phase": "Das Regieblatt planen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt das Regieblatt aus: „Jede Gruppe plant eine eigene Aufführung.“\nLässt erst allein den Fahrplan rechnen, dann in der Gruppe Zeichen und Schluss festlegen. Prüft bei jeder Gruppe die Taktzahl von Stimme 4.",
+    "kinder": "Berechnen Beginn und Ende der Stimmen, vergleichen, legen Zeichen fest, probieren sie stumm aus und begründen ihren Schluss.\nBestimmen, wer leitet; wer nicht leiten möchte, gibt den Anfangston oder beobachtet.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Regieblatt"
+     }
+    ],
+    "kommentar": "Vor dem Leiten wird geplant: Wer die Einsätze rechnerisch kennt, kann beim Dirigieren vorausschauen.",
+    "auftrag": [
+     "9 Minuten",
+     "Plant eure Aufführung auf dem Regieblatt.",
+     "Erst allein, dann in der Vierergruppe",
+     "Tafelzeichen, Fahrplan von Stimme 1",
+     "Fertig, wenn Fahrplan, Zeichen und Schluss feststehen.",
+     "Ein anderes Gruppenmitglied führt die Zeichen stumm vor",
+     "Regieblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fahrplan und Zeichen, Schluss mit Satzanfang „Wir wählen …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich überlegen, in welchem Takt Stimme 4 bei dreimaligem Singen fertig wäre."
+     }
+    ]
+   },
+   {
+    "phase": "Kinder leiten den Chor",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die vier Stimmgruppen auf. Zwei bis drei Regiegruppen leiten nacheinander mit ihrem Blatt, die Lehrkraft singt nur in der schwächsten Stimme mit.\nNach jedem Durchgang fragt sie die Singenden: „Welches Zeichen war klar? Welches nicht?“ Eine Sache darf die Leitung sofort verbessern.",
+    "kinder": "Ein Kind je Gruppe leitet, gibt den Anfangston f weiter, zählt ein, zeigt Einsätze und Schluss.\nDie anderen singen in ihrer Stimme und geben eine Rückmeldung zu den Zeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Regieblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabe für die Leitung"
+     }
+    ],
+    "kommentar": "Die Leitung bekommt eine unmittelbare Antwort: Ein unklares Zeichen ist sofort zu hören.",
+    "auftrag": [
+     "12 Minuten",
+     "Leitet oder singt nach den Zeichen.",
+     "Ganze Klasse, je ein Leitungskind",
+     "Regieblatt, Ton f vom Stabspiel oder Liederbuch",
+     "Fertig, wenn mindestens zwei Aufführungen geklungen haben.",
+     "Rückmeldung der Singenden zu einem Zeichen",
+     "Eigene Aufführung mit Schluss"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie soll unser Stück enden?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Schluss passt zu diesem Lied, und warum?“ Lässt zwei gegensätzliche Begründungen nennen.\nZurück zum Anfang: „Wer bestimmt jetzt das Ende?“\nZielscheibe zu „Meine Zeichen waren zu verstehen“ oder „Ich habe meine Stimme gehalten“.",
+    "kinder": "Begründen, zum Beispiel: „Beim Auslaufen wird es immer dünner“, „Beim Zeichen bleibt ein Klang aus f und c stehen“.\nKleben oder zeichnen ihren Punkt in die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Die zwei Schlüsse"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Beide Lösungen bleiben gültig. Entscheidend ist, dass die Wahl mit dem Gehörten begründet wird."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Glocken als Nachspiel",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt vier Kindern Stabspiele: „Erfindet ein Nachspiel nur mit f und c, vier Takte lang, das immer leiser wird.“",
+   "kinder": "Probieren leise, einigen sich und hängen das Nachspiel an eine Aufführung an. Die Leitung zeigt ihren Beginn.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "4 Stabspiele mit f und c, 4 Schlägel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufführungen gelingen. Das Nachspiel macht aus dem Klang, den der Schluss auf Zeichen ergeben hat, eine eigene Gestaltung."
+  },
+  "material": "Je Kind: Regieblatt, Stift\nGerät für das Liederbuch oder 1 Stabspiel für den Ton f\nTafel für die vier Zeichen und die Zielscheibe\nFür die Reserve: 4 Stabspiele, 4 Schlägel",
+  "notizen": "Plan B\n– Vierstimmig trägt nicht: zweistimmig mit Kind als Leitung, dieselben Zeichen.\n– Wenig Zeit: nur eine Regiegruppe leitet, die anderen Pläne kommen in der nächsten Stunde.\nOrganisation\n– Stopp-Zeichen: beide Hände hoch, alle sofort still. Das ist etwas anderes als das Schlusszeichen.\n– Gruppen leise proben, Zeichen stumm üben.\n– Niemand muss leiten; Rollen: Ton geben, beobachten, singen.\nErwartetes Ergebnis\n– Stimmen beginnen in Takt 1, 3, 5, 7 und sind nach Takt 16, 18, 20, 22 fertig.\n– Gehaltene Töne beim Schluss auf Zeichen: nur f und c. Bei dreimaligem Singen ist Stimme 4 nach Takt 30 fertig.",
+  "sachanalyse": "Schlüsse eines endlosen Kanons\n– Bei einem Zirkelkanon beginnt jede Stimme nach dem Ende wieder von vorn [[mubkazirk]]\n– Auslaufen: Die Zahl der Durchgänge steht vorher fest, die Gruppen hören nacheinander auf [[mubkahejo]]\n– Schluss auf Zeichen: Die Leitung winkt ab, jede Gruppe singt ihren Kanonabschnitt noch zu Ende [[mubkahejo]]\nZusammenklang und Stimmen\n– Beim Komponieren eines zweistimmigen Kanons achtet man auf Konsonanzen, vor allem auf Terzen und Sexten, die Dreiklänge andeuten [[mubkaumn]]\n– Als Kanon trägt „Bruder Jakob“ bis zu vier Stimmen [[mucblgs 15]]\n– Ein Bordun ist ein Basston, der unter der Melodie gleich bleibt, wie bei Dudelsack oder Drehleier [[mucbordun]]\nKanons in der Geschichte\n– Komponisten wie Haydn, Mozart, Beethoven, Schubert und Brahms haben Kanons geschrieben [[mubkaraus]]\n– Gustav Mahler zitiert „Bruder Jakob“ in tiefer Lage in seiner 1. Sinfonie und macht daraus einen Trauermarsch [[mubkaraus]]",
+  "lernvoraussetzungen": "Die Kinder haben Erfahrung mit zweistimmigem Singen und kennen „Bruder Jakob“. Sie können in Zweierschritten weiterzählen, sich in der Gruppe absprechen und vor anderen eine Rolle übernehmen oder eine Aufgabe ohne Auftritt wählen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Stimme im zweistimmigen Kanon halten",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf Dirigierzeichen reagieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zahlen in gleichen Schritten weiterrechnen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Rückmeldung zu einer Sache annehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Leitung muss selbst am lautesten singen."
+    },
+    {
+     "t": "Ein Schluss klingt nur gut, wenn alle denselben Ton singen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Leitung für zwei statt vier Gruppen als Einstieg",
+     "art": "diff"
+    },
+    {
+     "t": "Rollen ohne Auftritt für zurückhaltende Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang für die Begründung an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Ton f vorbereiten und Stehplätze für vier Gruppen planen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Bruder Jakob“ im Liederbuch mit Kanon-Knopf 4 anhören und die Einsätze nach 2, 4 und 6 Takten mitzählen",
+    "tage": 2
+   },
+   {
+    "t": "Regieblatt je Kind kopieren, Leitungskarte drucken",
+    "tage": 1
+   },
+   {
+    "t": "Stabspiel mit dem Ton f oder das Liederbuch bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufgabe für die Leitung",
+    "art": "text",
+    "text": "Bruder Jakob, F-Dur, Anfangston f, vier Schläge je Takt, 8 Takte.\n\n1. Ton f geben.\n2. Ruhig „1, 2, 3, 4“ einzählen.\n3. Stimme 1 beginnt. Stimme 2 nach 2 Takten, Stimme 3 nach 4, Stimme 4 nach 6 Takten.\n4. Den Einsatz immer schon einen Schlag vorher ankündigen.\n5. Auslaufen: Jede Stimme singt das Lied zweimal und hört auf.\n6. Schluss auf Zeichen: Alle singen immer wieder. Wenn alle vier Stimmen singen, winke mitten in einem Liedteil ab. Schließe die Hand, wenn alle ihren letzten Ton halten."
+   },
+   {
+    "id": "k2",
+    "name": "Die zwei Schlüsse",
+    "art": "text",
+    "text": "Auslaufen\nJede Stimme singt das Lied zweimal und hört dann auf.\n\nSchluss auf Zeichen\nAlle singen immer wieder von vorn, bis die Leitung abwinkt. Jede Gruppe singt ihren Teil noch zu Ende und hält den letzten Ton, bis die Leitung die Hand schließt.\n\nUnser Satzanfang: Wir wählen …, weil …"
+   }
+  ],
+  "dida": {
+   "exemplar": "Am vierstimmigen „Bruder Jakob“ lässt sich zeigen, was jedes gemeinsame Musizieren braucht: einen verabredeten Anfang, klare Einsätze und ein gestaltetes Ende. Das Lied ist kurz und bekannt, so bleibt Aufmerksamkeit für das Leiten.",
+   "gegenwart": "Kinder dieser Klasse bestimmen gern mit und erleben bei Konzerten, im Chor oder im Fernsehen Menschen, die dirigieren. Selbst vor der Klasse zu stehen und gehört zu werden, ist für viele eine neue Erfahrung von Verantwortung.",
+   "zukunft": "Vereinbarte Zeichen, vorausschauendes Zählen und Rückmeldungen tragen das Musizieren in Ensembles der weiterführenden Schule. Der gehaltene Schlussklang öffnet den Blick auf Begleitungen mit liegenden Tönen und auf Akkorde.",
+   "struktur": "Die Einsätze liegen zwei Takte auseinander, deshalb enden alle Liedteile gleichzeitig an denselben Stellen. Beim Auslaufen wird der Klang dünner, beim Schluss auf Zeichen bleiben die Endtöne f und c stehen. Die Form bestimmt den Klang des Endes.",
+   "zugang": "Ein Kanon ohne verabredetes Ende bricht hörbar auseinander. Aus diesem Ärgernis entsteht die Frage nach der Leitung. Die Kinder hören beide Lösungen, bevor sie planen, und prüfen ihre Zeichen an der Wirkung auf den eigenen Chor.",
+   "reduktion": "Dirigiert werden Anfang, Einsätze, Lautstärke und Schluss, kein Taktschlagbild. Die Zusammenklänge werden nicht untersucht, nur die Endtöne betrachtet. Stimme steht für Gruppe. Takte werden gezählt, ohne Noten zu lesen.",
+   "methodik": "Erst leitet die Lehrkraft und lässt beide Schlüsse hören, dann planen die Gruppen, dann leiten Kinder. Sofort leiten zu lassen, würde an den Einsätzen scheitern. Alle Stimmen bleiben im selben Raum, weil Leiten ein hörendes Gegenüber braucht.",
+   "diff": "Alle singen, rechnen den Fahrplan und wählen Zeichen. Basis: zwei Gruppen leiten, Satzanfang für die Begründung, Stimme 1 oder 2. Erweitert: vier Gruppen mit Lautstärke leiten, Zusatzrechnung, Stimme 3 oder 4. Entschieden wird nach dem ersten vierstimmigen Durchgang; die Leitung übernimmt, wer möchte.",
+   "schwierig": "Das Leitungskind vergisst einen Einsatz: ein Gruppenkind zählt mit und tippt auf die Schulter. Zeichen kommen zu spät: einen Schlag vorher ankündigen üben. Beim Schluss hören Gruppen mitten im Teil auf: noch einmal erklären, dass jede ihren Teil zu Ende singt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im vierstimmigen Kanon sicher und in gemäßigter Lautstärke die eigene Stimme singen.",
+   "Die Schülerinnen und Schüler können als Leitung mit klaren und vorher vereinbarten Zeichen die Einsätze und den Schluss anzeigen.",
+   "Die Schülerinnen und Schüler können am Regieblatt mit Taktzahlen berechnen, in welchem Takt jede Stimme beginnt und endet.",
+   "Die Schülerinnen und Schüler können nach dem Erproben beider Schlüsse mit einem Grund zum Klang begründen, welcher Schluss zum Lied passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Regieblatt",
+   "s": {
+    "titel": "Unser Regieblatt für „Bruder Jakob“",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "„Bruder Jakob“ hat **8 Takte**. Beim **Auslaufen** singt jede Stimme das Lied **zweimal**, also 16 Takte. Jede Stimme beginnt **2 Takte** nach der vorigen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Ergänze den **Fahrplan** für die vier Stimmen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Stimme",
+       "beginnt in Takt",
+       "ist fertig nach Takt"
+      ],
+      [
+       "1",
+       "1",
+       "16"
+      ],
+      [
+       "2",
+       "[3]",
+       "[18]"
+      ],
+      [
+       "3",
+       "[5]",
+       "[20]"
+      ],
+      [
+       "4",
+       "[7]",
+       "[22]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Erfindet **Zeichen**. Schreibt oder malt sie.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Das will ich sagen",
+       "So zeige ich es"
+      ],
+      [
+       "Achtung, wir fangen an",
+       "[zum Beispiel: eine Hand heben]"
+      ],
+      [
+       "Nächste Gruppe",
+       "[zum Beispiel: auf sie zeigen und nicken]"
+      ],
+      [
+       "Leiser singen",
+       "[zum Beispiel: Hand langsam senken]"
+      ],
+      [
+       "Schluss",
+       "[zum Beispiel: winken, dann Hand schließen]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "**Schluss auf Zeichen:** Alle vier Stimmen singen. Jede singt ihren Teil zu Ende und hält den letzten Ton. „Bruder Jakob“ endet auf **f**, „noch“ auf **c**, „Glocken“ auf **f**, „dong“ auf **f**. Welche Töne klingen?",
+     "loesung": "Nur f und c.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "**Auslaufen** oder **Schluss auf Zeichen**? Begründet eure Wahl.",
+     "loesung": "Zum Beispiel: Schluss auf Zeichen, weil alle zusammen aufhören\nund f und c wie Glocken stehen bleiben.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}
