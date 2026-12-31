@@ -480,7 +480,7 @@ function luft(r, id, ms, dauer, g, erst) {   // g: Würfel des Blocks, damit der
   if (id === "star" && mo > 7 && mo < 12 && (phase(ms) === 3 || phase(ms) === 0)) return [{ id, f: "", schwarm: true, b: bild(""), S: [{ a: 0, d: dauer, z: u => ({ u }) }], fx: [], t: dauer, saat: r() * 99, re }];
   if (IDX[id].f.k0 && r() < .8) {   // Kreisen im Aufwind, dabei langsam weiter
     const n = g() < .22 ? 2 : 1, s = zw(g, .28, .44) * klein, R = zw(r, 60, 105) * klein, um = zw(r, 9, 13), hoch = misch(ya, yb, .6), my = klemm(zw(r, ya + R * .55, hoch), ya + R * .5, Math.max(hoch, ya + R * .5));
-    for (let i = 0; i < n; i++) { const m = neu("", i * 5), p0 = r() * TAU, ry = R * (i ? .8 : 1), D = dauer - 6 - i * 5, spanne = B + 4 * R; stueck(m, D, u => { const q = u / D, w = p0 - u / um * TAU, cx = (re ? -2 * R : B + 2 * R) + dir * spanne * q, X = Math.cos(w) * ry, Y = Math.sin(w) * ry * .5, g = Math.atan2(-Math.cos(w), Math.sin(w)), k = ((Math.round((g + (re ? 0 : 0)) / TAU * 28) % 28) + 28) % 28; return { x: cx + X, y: my + Y - q * 26 + i * 24, fr: "k" + k, re: true, s: s * (1 - .1 * Math.sin(w)), luft: true, al: .95 }; }); M.push(m); } return M;
+    for (let i = 0; i < n; i++) { const m = neu("", i * 5), p0 = r() * TAU, ry = R * (i ? .8 : 1), D = dauer - 6 - i * 5, spanne = B + 4 * R; stueck(m, D, u => { const q = u / D, w = p0 - u / um * TAU, cx = (re ? -2 * R : B + 2 * R) + dir * spanne * q, X = Math.cos(w) * ry, Y = Math.sin(w) * ry * .5, g = Math.atan2(-Math.cos(w), Math.sin(w)), k = (g / TAU * KREIS + KREIS) % KREIS; return { x: cx + X, y: my + Y - q * 26 + i * 24, fr: "k" + Math.round(k) % KREIS, kreis: k, re: true, s: s * (1 - .1 * Math.sin(w)), luft: true, al: .95 }; }); M.push(m); } return M;
   }
   if (id === "turmfalke") {   // Rütteln: steht in der Luft, sackt ab, rüttelt tiefer weiter
     const m = neu("", r() * 8), s = .62 * klein, y0 = zw(r, misch(ya, yb, .45), yb), x1 = (st.handy ? zw(r, .2, .8) : r() < .5 ? zw(r, .08, .24) : zw(r, .74, .9)) * B; m.s = s; let p = { x: x1, y: y0 }; flug(m, rand(r, re, ya, y0), p, { s0: s * .85, s1: s, v: 120 * klein });
@@ -609,6 +609,18 @@ let aktive = [], sicht = [], zuletzt = 0, basis = 0, stand = 0, reaktion = null;
 function bildchen(c, img, f, k, al) { c.globalAlpha = al; if (roh) { const z = SzSchilf.zelle(img, f); if (z) c.drawImage(z, 0, 0, f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); return; }
   if (st.fluss) { const t = c.getTransform(), z = flusszelle(img, f, k * Math.hypot(t.a, t.b)), q = k / z.r; c.drawImage(z, -f[4] * k - q, -f[5] * k - q, z.width * q, z.height * q); return; }
   c.drawImage(img, f[0], f[1], f[2], f[3], -f[4] * k, -f[5] * k, f[2] * k, f[3] * k); }
+/* Kreisen: Es gibt KREIS Bilder je Runde (k0, k1 …), eine Runde dauert um 11 Sekunden. Einzeln gezeigt ruckelt das, deshalb dreht sich der Vogel dazwischen stufenlos weiter:
+   Die Flügel liegen fast in einer Ebene, also lässt sich jedes Bild ein Stück um die Hochachse weiterdrehen (kreisSicht rechnet diese Ebene ins Bild). Die beiden Nachbarbilder werden so auf dieselbe Richtung gebracht und ineinander überblendet.
+   Blick 38 Grad von unten wie in tools/voegel/bilder.js, Seitenneigung im Mittel 12 Grad */
+const KREIS = 28, kreisSicht = g => { const S = Math.sin(38 / 360 * TAU), C = Math.cos(38 / 360 * TAU), s = Math.sin(12 / 360 * TAU), q = Math.cos(12 / 360 * TAU); return new DOMMatrix([Math.cos(g), S * Math.sin(g), Math.sin(g) * q, C * s - S * Math.cos(g) * q, 0, 0]); }, kreisFlaeche = {};
+function kreisbild(c, m, kreis, km, al) {
+  const i = Math.floor(kreis), q = kreis - i, F = [i % KREIS, (i + 1) % KREIS].map(n => m.b.F["k" + n]); if (!F[0] || !F[1]) return false;
+  const t = c.getTransform(), d = Math.hypot(t.a, t.b), x0 = Math.floor(t.e), y0 = Math.floor(t.f), R = Math.ceil(Math.max(...F.map(f => Math.hypot(Math.max(f[4], f[2] - f[4]), Math.max(f[5], f[3] - f[5])) / (f[6] || 1))) * km * d * 1.12) + 2;
+  const x = kreisFlaeche[roh] ||= document.createElement("canvas").getContext("2d", { willReadFrequently: roh }), l = x.canvas; if (Math.min(l.width, l.height) < 2 * R) l.width = l.height = 2 * R + 16; x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, l.width, l.height); x.imageSmoothingQuality = "high"; x.globalCompositeOperation = "lighter";   // „lighter“: Beide Anteile ergeben zusammen genau einen deckenden Vogel
+  F.forEach((f, n) => { const a = n ? q : 1 - q; if (a < .004) return; const k = km / (f[6] || 1), z = roh ? SzSchilf.zelle(m.b.img, f) : flusszelle(m.b.img, f, k * d), v = roh ? 1 : z?.r, o = roh ? 0 : 1; if (!z) return; x.globalAlpha = a;
+    x.setTransform(new DOMMatrix([1, 0, 0, 1, R + t.e - x0, R + t.f - y0]).multiply(kreisSicht(kreis / KREIS * TAU)).multiply(kreisSicht((i + n) / KREIS * TAU).inverse()).scale(k * d / v)); x.drawImage(z, -f[4] * v - o, -f[5] * v - o); });
+  c.save(); c.setTransform(1, 0, 0, 1, x0 - R, y0 - R); c.globalAlpha = al; c.drawImage(l, 0, 0, 2 * R, 2 * R, 0, 0, 2 * R, 2 * R); c.restore(); return true;
+}
 /* Das passende Wendebild. z.gier: 0 nach rechts (oder gespiegelt nach links), 90 vom Betrachter weg, -90 auf ihn zu. Gewöhnliche Flugbilder schauen bei -14 schon etwas her */
 function wendebild(m, z, fr) {
   const g = z.gier < 0 ? misch(-14, -90, z.gier / -90) : misch(-14, 90, z.gier / 90), p = /^f(\d)/.exec(fr)?.[1]; z.blick = -14; if (p === undefined) return null; const b = Math.abs(g + 14) > 8 && wendeblatt(m.b.n); if (!b?.da) return null;
@@ -636,7 +648,7 @@ function maleVogel(c, m, z) {
   } else {
     if (z.unter !== undefined && z.nass) { c.beginPath(); c.rect(-200, -300, 400, 300 + z.linie - Y); c.clip(); c.translate(0, z.unter); }
     if (z.boden) { c.globalAlpha = ein * .2 * (1 - st.dunkelheit * .6); c.fillStyle = "#1d2a1c"; c.beginPath(); c.ellipse(dir * 3 * z.s, .5, f[2] * k * .3, 2.6 * z.s, 0, 0, 7); c.fill(); }
-    const w = z.gier !== undefined && !z.fisch && wendebild(m, z, fr); if (w) { z.rot = (z.rot || 0) + z.neig * dir; f = w.f; k = km / w.q; wimg = w.img; } if (z.rot) c.rotate(z.rot * dir); if (w) { c.scale(dir, 1); bildchen(c, w.img, f, k, ein); } else { c.scale(dir * (z.eng ?? 1), 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); } c.setTransform(c.getTransform().scale(dir, 1));
+    const w = z.gier !== undefined && !z.fisch && wendebild(m, z, fr); if (w) { z.rot = (z.rot || 0) + z.neig * dir; f = w.f; k = km / w.q; wimg = w.img; } if (z.rot) c.rotate(z.rot * dir); if (z.kreis !== undefined && !vor && kreisbild(c, m, z.kreis, km, ein)); else if (w) { c.scale(dir, 1); bildchen(c, w.img, f, k, ein); } else { c.scale(dir * (z.eng ?? 1), 1); if (fv) bildchen(c, img, fv, km / (fv[6] || 1), ein); bildchen(c, img, f, k, fv ? ein * mi : ein); } c.setTransform(c.getTransform().scale(dir, 1));
     if (z.boden) m.nur === "s" ? 0 : halme(c, m, z);
   }
   c.restore(); c.globalAlpha = 1;
@@ -726,5 +738,5 @@ const stoerer = [(a, b) => st && Szene.E.tiere && window.SzTiere?.stoert(a, b) |
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 if (window.StartVorab?.mit("voegel")) index();   // beim Laden: Verzeichnis holen, während die Landschaft noch entsteht
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
-return { sicht: () => sicht, imSchilf, get meer() { return !!st?.meer; }, geladen, bereit: () => !an || !Szene.E.voegel || !!IDX, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
+return { sicht: () => sicht, probe: { luft, wurf, male: maleVogel } /* für Tests */, imSchilf, get meer() { return !!st?.meer; }, geladen, bereit: () => !an || !Szene.E.voegel || !!IDX, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
 })();
