@@ -324,7 +324,7 @@ function leben(art, wahl = {}) {
   function fliege(dt) {
     const f = F1; f.t += dt; blick.kd = 0; blick.kn = 0; blick.kr = 0; naechst = T + 1.2;
     if (f.t < 0 && !f.S) { const e = auf(-DUCK, -.34, f.t); Z.duck = 4.2 * e; Z.nick = -.46 * e; Z.sx = 1.6 * e; Z.halt = 1 - e; Z.kn = .04; Z.kd = 0; Z.schwanz = .06 * e; return; }
-    if (f.land >= 0) { f.land += dt; if (f.land > 2.3) { F1 = null; letzte = "fliegen"; blick.kd = 0; starte(zz() < .5 ? "lockern" : "schauen"); t0 = T; } return; }
+    if (f.land >= 0) { f.land += dt; if (f.land > 2.3) { F1 = null; letzte = "fliegen"; blick.kd = 0; starte(zz() < .5 && TATEN.lockern ? "lockern" : "schauen"); t0 = T; } return; }
     if (!f.S) stueck(null);
     while (f.t >= f.S.T) { const A = ende(f.S), l = f.S.land; f.t -= f.S.T; if (l) { f.land = 0; f.g = 0; F.px.setz(A.p[0], A.v[0]); F.py.setz(A.p[1], A.v[1]); F.pz.setz(A.p[2], A.v[2]); for (const n of ["px", "py", "pz"]) F[n].setz(0); F.kraft.setz(0); return; } stueck(A); }
     const S = f.S; let k = S.k; if (S.kreis && S.T > 9) k = .9 * puls(f.t, S.T * .52, S.T * .52 + .3, S.T * .52 + 1.6, S.T * .52 + 2.2); if (S.kurz) k = puls(f.t, .1, .5, S.T - 1.2, S.T - .6); if (S.land) k = 0; else k = max(k, .92 * (1 - C.segeln)); Z.kraft = k; Z.stark = S.s ? 1 : 0; Z.ruettel = S.r === 1 ? 1 : 0;
