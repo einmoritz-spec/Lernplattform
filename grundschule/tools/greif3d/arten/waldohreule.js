@@ -18,7 +18,7 @@ const art = eulen({ scheitel, ruecken, unten, hose, steiss, buerzel, saat: 13, g
   striche: [ /* weißes X: oben von der Schnabelwurzel schräg auf die Stirn und in die Ohren, unten als helle Zügel schräg hinab */ [[[.35, .2, .4], [.55, 2.2, .6], [1.2, 4.0, .7], [2.0, 5.6, .55]], [244, 238, 222], 1], [[[.4, .2, .35], [1.1, -1.3, .55], [2.2, -2.3, .4]], [224, 212, 186], .9],
     /* dunkle Streifen senkrecht durch die Augen */ [[[1.45, 4.3, .35], [1.3, 3.0, .45]], [40, 26, 18], .9], [[[.95, 2.2, .45], [1.0, 1.0, .5], [1.3, -.1, .25]], [52, 32, 20], .9],
     /* dunkle Stirnmitte */ [[[0, 1.6, .2], [0, 3.8, .45], [0, 7.5, 1.1]], [70, 50, 34], .85] ],
-  rund: 1, augevor: .42, auge: 1.45, augenort: [1.05, 2.8], augenrichtung: [.95, .02, .17], iris: [232, 112, 16], pupille: .72, ring: [40, 26, 18],
+  rund: 1, augevor: .42, auge: 1.45, augenort: [1.05, 2.8], augenrichtung: [.95, .02, .17], iris: [232, 112, 16], pupille: .68, ring: [40, 26, 18],
   schnabelform: { gross: .9, laenge: 1 }, horn: [72, 66, 62], spitz: [52, 48, 46],
   ohren: { laenge: 8.0, ort: [1.7, 6.2, 2.3], richtung: [-.10, .97, .20], breit: 1.5, zahl: 11, farben: [[36, 24, 16], [190, 146, 96]] },
   beinfarbe: [200, 170, 124], fuss: .95, ansichten: { vorn: [90, 3, [0, 12.5, 0], 26, {}] },
